@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00227",
+  "hash": "09590b461c4f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00227.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200,000. AS 2201 requires the auditor, in planning the audit of internal control over financial reporting, to use the same materiality considerations as in planning the audit of the annual financial statements. Honeycomb set that materiality at $1,200,000, so the controls audit uses it too.\n\n**$0.** Materiality does not drop out of the controls audit. The auditor uses it to identify significant accounts and disclosures, those with a reasonable possibility of containing a material misstatement, and applies the same idea of materiality when it judges whether a control deficiency is a material weakness.\n\n**$300,000.** This is 5% × $6,000,000 = $300,000, the benchmark applied to one quarter's pretax income. Honeycomb's reviews of the quarterly information do not set materiality for the annual audit. The controls audit is tied to the annual financial statements, and annual pretax income is about $6,000,000 × 4 = $24,000,000.\n\n**$800,000.** This is tolerable misstatement for receivables, an account-level amount set below materiality to plan the procedures on that one account. It is not materiality for the audit as a whole.\n\n**$1,200,000.** This is the answer: 5% × $24,000,000 = $1,200,000, the materiality for the annual financial statements. Internal control over financial reporting matters because it prevents or detects material misstatements in those statements, so the auditor judges it with the same yardstick, one materiality for both opinions.",
+      "followups": [
+        "How does materiality identify significant accounts for the controls audit?",
+        "Why doesn't AS 2105 use the term performance materiality?",
+        "When would the auditor annualize interim results to set materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00227.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how many materialities an integrated audit has. The answer is one.\n\nIn an integrated audit of an issuer, the auditor gives two opinions, one on the financial statements and one on internal control over financial reporting. AS 2201 requires it, in planning the audit of internal control, to use the same materiality considerations it uses in planning the audit of the annual financial statements. The reason lies in what the controls are for: internal control over financial reporting matters because it prevents or detects material misstatements in those statements, so the yardstick for judging the controls is the same.\n\nThat materiality then runs through the control work:\n\n- **Significant accounts and disclosures** are those with a reasonable possibility of containing a material misstatement, identified using that materiality.\n- **Material weaknesses** are judged with the same idea of materiality.\n\nOther amounts in the stem do other jobs:\n\n| Amount | Its job |\n|---|---|\n| $1,200,000 (5% of annual pretax income) | Materiality for the annual statements, and so for the controls audit |\n| $800,000 | Tolerable misstatement for receivables, set below materiality for one account |\n| $300,000 (5% of one quarter's pretax income) | Not a materiality for this audit; a quarter's results do not set materiality for the annual audit |\n\nSo Honeycomb plans the audit of Polar's internal control with $1,200,000. See [Materiality in an Integrated Audit](/aud/audit-planning-and-risk-assessment/materiality#materiality-in-an-integrated-audit).",
+      "followups": [
+        "Can an issuer audit set materiality for particular items?",
+        "How is a material weakness judged against materiality?",
+        "What does the clearly trivial threshold do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00227.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the engagement.** This is an integrated audit of Polar, an issuer: one audit, two opinions, with AS 2201 governing the audit of internal control over financial reporting.\n2. **Recall the rule.** AS 2201 requires the same materiality considerations in planning the audit of internal control as in planning the audit of the annual financial statements.\n3. **Confirm the annual materiality.** Annual pretax income is about $6,000,000 × 4 = $24,000,000, and 5% × $24,000,000 = $1,200,000, the amount Honeycomb set.\n4. **Rule out the other amounts.** $800,000 is tolerable misstatement for receivables, an account-level amount below materiality. 5% × $6,000,000 = $300,000 uses one quarter, and a quarter's results do not set materiality for the annual audit. $0 would leave no way to identify significant accounts or to judge material weaknesses.\n5. **Answer.** Honeycomb uses $1,200,000.\n\nOn the exam, when an integrated audit question offers several amounts, find the materiality for the annual financial statements; the opinion on internal control uses the same one.",
+      "followups": [
+        "What if Polar's quarterly income were highly seasonal?",
+        "How is tolerable misstatement set for each account?",
+        "Which benchmarks besides pretax income are common for materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00227.mcq-explain-choices": 2,
+    "MCQ-AUD-00227.mcq-concept": 2,
+    "MCQ-AUD-00227.mcq-steps": 2
+  }
+}

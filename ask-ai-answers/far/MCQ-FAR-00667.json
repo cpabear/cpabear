@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00667",
+  "hash": "e8b8d11edf4d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00667.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,000. Interest expense is six months of interest in yen, measured at the average rate for the period: 500,000,000 × 2% × 6/12 = 5,000,000 yen, and 5,000,000 × $0.0068 = $34,000.\n\n**$33,000.** This uses the July 1 rate, when Panda borrowed: 5,000,000 × $0.0066. Interest expense is measured at the rates in effect as it accrues over the six months, approximated by the average rate.\n\n**$34,000.** This is the answer: 5,000,000 yen at the average rate of $0.0068.\n\n**$35,000.** This uses the year-end spot rate: 5,000,000 × $0.0070. That rate remeasures the accrued interest payable to $35,000, but the $1,000 difference is a transaction loss, not interest expense.\n\n**$68,000.** This accrues a full year's interest: 10,000,000 yen × $0.0068. Panda borrowed on July 1, so only six months of interest belong to Year 1.\n\nThe principal is remeasured too, from 500,000,000 × $0.0066 = $3,300,000 to 500,000,000 × $0.0070 = $3,500,000, a $200,000 transaction loss, but none of it is interest expense.",
+      "followups": [
+        "What total transaction loss does Panda report for Year 1?",
+        "How is the interest measured when Panda pays on June 30?",
+        "What if the yen had weakened by year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00667.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between interest expense and transaction gains and losses on a foreign currency loan.\n\nInterest accrues day by day, so its dollar cost is measured at the exchange rates in effect as it accrues. An average rate for the period stands in for those rates. The balances owed at year-end, the principal and the accrued interest payable, are monetary items remeasured at the year-end spot rate, and any difference from the recorded amount is a transaction gain or loss, never interest.\n\nFor Panda's six months:\n\n| Item | Computation | Amount |\n|---|---|---:|\n| Interest in yen | 500,000,000 × 2% × 6/12 | 5,000,000 yen |\n| Interest expense, at the average rate | 5,000,000 × $0.0068 | $34,000 |\n| Interest payable, at the year-end rate | 5,000,000 × $0.0070 | $35,000 |\n| Transaction loss on the interest | $35,000 - $34,000 | $1,000 |\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 34,000\nDr. Foreign currency loss[lo] 1,000\nCr. Interest payable[l] 35,000\n```\n\nThe principal adds a separate $200,000 transaction loss. Panda reports $34,000 of interest expense and $201,000 of transaction losses for Year 1. See [Foreign Currency Loans](/far/special-topics-and-transactions/foreign-currency-issues#foreign-currency-loans).",
+      "followups": [
+        "Why is the principal's loss so much larger?",
+        "Would a yen loan receivable work the same way?",
+        "What entry remeasures the principal at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00667.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the months.** Panda borrowed July 1, so Year 1 has July through December: 6 months.\n2. **Compute interest in yen.** 500,000,000 × 2% × 6/12 = 5,000,000 yen.\n3. **Pick the rate for the expense.** Interest expense uses the rates in effect as it accrues, approximated by the average rate, $0.0068.\n4. **Convert.** 5,000,000 × $0.0068 = $34,000.\n5. **Keep the remeasurement separate.** At year-end the interest payable becomes 5,000,000 × $0.0070 = $35,000; the $1,000 increase is a transaction loss, not interest expense.\n\nOn the exam, compute interest in the foreign currency first, then convert it. Doing both at once invites the wrong rate or the wrong number of months.",
+      "followups": [
+        "What if the loan carried 3% interest instead?",
+        "What if the average rate were $0.0067?",
+        "Where is the $1,000 loss reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00667.mcq-explain-choices": 1,
+    "MCQ-FAR-00667.mcq-concept": 1,
+    "MCQ-FAR-00667.mcq-steps": 1
+  }
+}

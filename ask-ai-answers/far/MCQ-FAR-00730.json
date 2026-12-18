@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00730",
+  "hash": "4027e3f412c8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00730.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $64,000. Each ticket holder paid $250 for benefits worth $90, so $160 of each ticket is a contribution: 400 × $160 = $64,000.\n\n**$36,000.** This is the exchange part of the payments, 400 × $90 = $36,000, which Bruin reports as special event revenue. The contribution is what donors paid above the fair value of what they received.\n\n**$64,000.** This is the answer. Contribution revenue is 400 × ($250 - $90) = 400 × $160 = $64,000.\n\n**$76,000.** This subtracts Bruin's $60 cost instead of the $90 fair value: 400 × ($250 - $60) = $76,000. The split depends on the value of what the donor receives, not on what it cost Bruin to provide. Bruin's cost is reported separately, as costs of direct benefits to donors.\n\n**$100,000.** This treats the whole ticket price as a contribution: 400 × $250 = $100,000. Part of each payment buys the concert and reception, an exchange transaction.\n\nBruin's $60 cost per ticket is there to distract. The 400 × $60 = $24,000 is an expense, costs of direct benefits to donors, not a reduction of either revenue.\n\n```journal\nDr. Cash[a] 100,000\nCr. Contribution revenue[r] 64,000\nCr. Special event revenue[r] 36,000\n```",
+      "followups": [
+        "Is the $24,000 cost a fundraising expense?",
+        "What if 500 tickets had been sold?",
+        "Where do the costs of printing invitations go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00730.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP splits a payment for a fundraising event. A donor who buys a gala or concert ticket is doing two things at once: buying an evening out and making a gift.\n\n| Component | Measured at | Reported as |\n|---|---|---|\n| What the donor receives | Fair value of the benefit | Exchange (special event) revenue |\n| Payment above that | Price minus fair value | Contribution revenue |\n| Cost of providing the benefit | The NFP's cost | Expense: costs of direct benefits to donors |\n\nThe split uses fair value, the value to the donor, never the NFP's cost. A concert and reception worth $90 is $90 of value received whether it cost Bruin $60 or $120 to put on.\n\nFor Bruin's concert, $90 of each ticket is special event revenue and $250 - $90 = $160 is a contribution. For 400 tickets:\n\n- Special event revenue: 400 × $90 = $36,000\n- Contribution revenue: 400 × $160 = $64,000\n- Costs of direct benefits to donors: 400 × $60 = $24,000\n\nThe cost is an expense of its own, neither fundraising nor a reduction of revenue: it is the cost of what the donors bought. The costs of promoting the event, such as invitations, would be fundraising expense. See [Fundraising Events](/far/specialized-reporting/not-for-profit-accounting#fundraising-events).",
+      "followups": [
+        "Why does fair value, not cost, set the split?",
+        "Is special event revenue without donor restrictions?",
+        "Can the concert cost be netted against the ticket revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00730.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the fair value received per ticket.** $90 for the concert and reception.\n2. **Compute the contribution per ticket.** $250 - $90 = $160.\n3. **Multiply by tickets sold.** 400 × $160 = $64,000 of contribution revenue.\n4. **Check the exchange part.** 400 × $90 = $36,000 of special event revenue. Together, $64,000 + $36,000 = $100,000, the cash received.\n5. **Set the cost aside.** 400 × $60 = $24,000 is costs of direct benefits to donors, an expense. It does not change the split.\n\nContribution revenue from the ticket sales is $64,000.\n\nOn the exam, when a question gives both the fair value of the benefit and the NFP's cost, use fair value to split the revenue and use cost only for the expense.",
+      "followups": [
+        "What journal entry records the $24,000 cost?",
+        "What if the fair value of the benefit were $120?",
+        "How does the $36,000 appear in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00730.mcq-explain-choices": 1,
+    "MCQ-FAR-00730.mcq-concept": 1,
+    "MCQ-FAR-00730.mcq-steps": 1
+  }
+}

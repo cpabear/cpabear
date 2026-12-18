@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01041",
+  "hash": "bd81751a0706",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01041.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is synchronizing the clocks of all systems to one time source. Bear had already kept its logs out of the attacker's reach; what it lacked was a way to read them together.\n\n**Storing the logs on storage that cannot be changed once written.** Write-once storage, like hashes of each day's logs, shows whether anything was altered. That protects against an attacker covering tracks, but no entry was altered here. The entries were complete; their times simply disagreed.\n\n**Sending an alert whenever a log is cleared or stops arriving.** These alerts flag covering tracks as it happens, since clearing a log or cutting off its flow are both signs of it. No log was cleared and none stopped. The investigators' problem came afterward, in reading the entries.\n\n**Synchronizing the clocks of all systems to one time source.** This is the answer. Each log stamps its entries with its own system's clock. When the firewall, the VPN server, and the file server disagree by up to nine minutes, a sign-in and a file copy a few minutes apart cannot be put in order. Synchronized clocks let investigators line up events from different logs into one timeline.\n\n**Keeping each system's logs for a longer retention period.** Longer retention keeps older entries available. Every entry the investigators needed was there; they just could not tell which came first.\n\nTaken together, the chapter's log controls answer different questions. Forwarding entries to a SIEM run by others answers whether the attacker can reach the logs, write-once storage and hashes answer whether they were changed, alerts answer whether someone is tampering now, and synchronized clocks answer in what order things happened.",
+      "followups": [
+        "Why should a SIEM be run by different administrators?",
+        "What do hashes of daily logs prove?",
+        "What does an attacker do in the covering tracks stage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01041.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the controls that keep logs useful as evidence after an attack.\n\nThe idea: covering tracks is the last stage of a cyber-attack, and it is aimed at the defender's memory. An attacker with administrator rights can delete or alter logs, turn logging off, or change timestamps, so that investigators cannot tell what was taken or how. Logs kept only on the system they describe are weak evidence, because whoever controls the system controls its logs. But even safe logs are of little use if investigators cannot fit them together.\n\nThe rule: the chapter's controls take logs out of the attacker's reach and keep them readable. Each system sends its entries, as they are written, to a central log server or SIEM administered by different people. Write-once storage or hashes show whether anything was altered. Alerts fire when a log is cleared or a system stops sending. Clocks synchronized across systems let investigators line up events from different logs into one timeline.\n\nApplied to Bear: the first three controls did their job, since nothing was deleted or altered. But the firewall, the VPN server, and the file server kept time on clocks up to nine minutes apart, so the investigators could not tell whether the VPN sign-in came before the file copy. Synchronizing every system's clock to one source is what turns a pile of intact logs into a timeline.\n\nSee [Covering Tracks and Protecting Logs](/isc/security/threats-and-attacks#covering-tracks-and-protecting-logs).",
+      "followups": [
+        "Why are logs kept only on the server weak evidence?",
+        "What should trigger a log alert?",
+        "How does write-once storage protect logs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01041.mcq-explain-choices": 1,
+    "MCQ-ISC-01041.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00294",
+  "hash": "a5b7cecb8302",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00294.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Buying all of Den Builders' stock is both an ownership change and a SRLY event, so under the overlap rule only §382 applies. The §382 limitation is $6,000,000 × 3.5% = $210,000, but the group's NOL deduction is also limited to 80% of its CTI before the deduction, 80% × $250,000 = $200,000. The lower limit controls: $250,000 - $200,000 = $50,000.\n\n**$40,000.** This deducts the full $210,000 §382 limitation: $250,000 - $210,000. The group's own 80% limit, $200,000, is lower, so it controls.\n\n**$50,000.** This is the answer. The group deducts $200,000, and $500,000 - $200,000 = $300,000 of the NOL carries forward.\n\n**$230,000.** This limits the deduction to Den Builders' $20,000 contribution to CTI, a SRLY limit without the 80% piece: $250,000 - $20,000. The overlap rule turns off the SRLY limit when a member joins within six months of an ownership change.\n\n**$234,000.** This applies the SRLY limit, 80% × $20,000 = $16,000: $250,000 - $16,000. Den Builders joined at the time of its ownership change, so only §382 applies.\n\nDen Builders' $20,000 contribution is there to set the SRLY trap. Under the overlap rule, it plays no part.",
+      "followups": [
+        "What if the group's CTI were $400,000 instead?",
+        "Why does the overlap rule turn off SRLY?",
+        "What happens to the $300,000 left over?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00294.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the overlap rule together with the group's 80% limit.\n\nThe idea: when a group buys a loss corporation outright, the purchase is both an ownership change under §382 and a SRLY event, and the overlap rule applies only §382. But §382 is only a cap on the old loss; it does not replace the 80% limit that every post-2017 NOL deduction faces. The group deducts the lower of the two.\n\nThe rules:\n\n- §382 caps the annual use of pre-change losses at the value of the loss corporation's stock times the long-term tax-exempt rate.\n- Under the overlap rule, if the corporation joins the group within six months of an ownership change, only §382 applies, not the SRLY rule.\n- The NOL deduction is limited to 80% of the group's CTI before the deduction.\n\n| Limit | Computation | Amount |\n|---|---|---:|\n| §382 | $6,000,000 × 3.5% | $210,000 |\n| Group's 80% limit | 80% × $250,000 | 200,000 |\n| SRLY (turned off by the overlap rule) | 80% × $20,000 | Not applied |\n| Deduction (lower of the two that apply) | | $200,000 |\n\nCTI is $250,000 - $200,000 = $50,000, and $300,000 of the NOL carries forward. See [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
+      "followups": [
+        "What counts as an ownership change under §382?",
+        "What if Panda had owned 72% of Den Builders for years?",
+        "Which stock value is used in the §382 formula?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00294.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide which regime applies.** Panda buys 100% of Den Builders, an ownership change, and Den Builders joins the group at the same time. The overlap rule applies §382 only.\n2. **Compute the §382 limitation.** $6,000,000 × 3.5% = $210,000.\n3. **Compute the group's 80% limit.** 80% × $250,000 = $200,000.\n4. **Take the lowest of the NOL and the two limits.** $500,000, $210,000, and $200,000: the deduction is $200,000.\n5. **Compute CTI.** $250,000 - $200,000 = $50,000.\n6. **Carry forward the rest.** $500,000 - $200,000 = $300,000.\n\nThe answer is $50,000.\n\nOn the exam, compute both the §382 limit and the 80% limit every time. Whichever is lower controls, and it is not always §382.",
+      "followups": [
+        "How much tax does the group pay for 2026?",
+        "What if the long-term tax-exempt rate were 3%?",
+        "Can the carried NOL offset other members' income later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00294.mcq-explain-choices": 1,
+    "MCQ-TCP-00294.mcq-concept": 1,
+    "MCQ-TCP-00294.mcq-steps": 1
+  }
+}

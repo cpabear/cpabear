@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01003",
+  "hash": "ca497073f9ea",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01003.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $3,000. Section 704(c) sends the built-in loss at contribution to the contributing partner, and §724 keeps that built-in loss capital if the partnership sells the property within 5 years. The decline after the contribution is shared and takes its character from how the partnership holds the land.\n\n**$0; $23,000.** This lets Kodiak's purpose decide the character of all of Blake's loss. Kodiak holds the land as inventory, so a sale would normally give ordinary loss, but §724 stops a partner from turning a capital loss into an ordinary one by contributing the property to a dealer partnership. The built-in loss stays capital for 5 years.\n\n**$20,000; $3,000.** This is the answer. Blake is allocated the whole $20,000 built-in loss, capital under §724, and half of the $6,000 decline after the contribution, ordinary because the land is inventory to Kodiak.\n\n**$23,000; $0.** This gets the amount right but makes all of it capital. Section 724 reaches only the built-in loss at contribution, $90,000 - $70,000. The $3,000 of Blake's loss that arose while Kodiak held the land takes the land's character in Kodiak's hands.\n\n**$26,000; $0.** This gives Blake the entire loss as capital. Only the built-in loss belongs to Blake alone; the $6,000 decline happened after both partners were in, so it is shared equally, and it is ordinary.\n\n| Part of the loss | Amount | Allocated to | Character |\n|---|---|---|---|\n| Built-in loss at contribution | $20,000 | Blake | Capital (§724) |\n| Decline while Kodiak held it | $6,000 | $3,000 each | Ordinary |",
+      "followups": [
+        "What if Kodiak sold the land six years later?",
+        "How does §724 treat contributed inventory?",
+        "Does depreciation recapture carry over to the partnership too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01003.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests two rules that keep a contributed property's built-in loss with the contributing partner. The idea: when a partner contributes property worth less than its basis, the loss happened while the partner owned it. The partnership rules make sure that loss stays the partner's, in amount and in character, instead of being shared or converted by the partnership's business.\n\nThe rules, from the chapter's table:\n\n- **§704(c):** built-in gain or loss at contribution is allocated to the contributing partner when the partnership sells the property.\n- **§724:** built-in loss on contributed capital loss property stays capital for 5 years. (Contributed unrealized receivables stay ordinary, and contributed inventory stays ordinary for 5 years.)\n\nBlake's land was a capital asset to him, with a built-in loss of $90,000 - $70,000 = $20,000. Kodiak, a developer, holds it as inventory and sells it two years later for $64,000, a $26,000 loss. Under §704(c), the first $20,000 is Blake's, and under §724 it is capital because the sale came within 5 years. The other $6,000 arose while Kodiak held the land, so it is shared equally, $3,000 each, and it is ordinary because the land is Kodiak's inventory. Blake reports a $20,000 capital loss and a $3,000 ordinary loss.\n\nSee [Built-In Gain on Contributed Property](/tcp/entity-tax-compliance/partnerships#built-in-gain-on-contributed-property).",
+      "followups": [
+        "What if the land had a built-in gain instead?",
+        "Which §704(c) methods can a partnership choose?",
+        "How long does §724 keep contributed inventory ordinary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01003.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find Kodiak's total loss.** $90,000 basis - $64,000 price = $26,000.\n2. **Find the built-in loss at contribution.** $90,000 - $70,000 = $20,000, allocated to Blake under §704(c).\n3. **Split the rest.** $26,000 - $20,000 = $6,000 of decline after the contribution, shared equally: $3,000 each.\n4. **Find the character of the built-in loss.** A capital asset to Blake, sold within 5 years, so §724 makes the $20,000 capital.\n5. **Find the character of the rest.** Inventory to Kodiak, so the $3,000 is ordinary.\n\nBlake has a $20,000 capital loss and a $3,000 ordinary loss. On the exam, split the result at the contribution date before deciding character.",
+      "followups": [
+        "What does Alex report from this sale?",
+        "What if the land had been inventory to Blake?",
+        "Does §704(c) treat built-in gains the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01003.mcq-explain-choices": 2,
+    "MCQ-TCP-01003.mcq-concept": 2,
+    "MCQ-TCP-01003.mcq-steps": 2
+  }
+}

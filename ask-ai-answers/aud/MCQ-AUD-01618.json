@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01618",
+  "hash": "d33f6fec7fa4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01618.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is paid invoices and purchase contracts in Panda's name. Seeing a machine proves that it exists, not that Panda owns it, and equipment has no title document, so purchase documents in Panda's name are the evidence of ownership.\n\n**Insurance policies covering the machines against loss.** A company insures machines it leases as well as those it owns, because a lease often makes the lessee responsible for loss. Coverage shows that Panda bears the risk, not that it holds title. The mistake is treating any document that names Panda as proof of ownership.\n\n**Maintenance records Panda keeps for each machine.** A lessee services the machines it uses, so maintenance records show use and upkeep. Panda's two leased machines would have the same kind of records.\n\n**Certificates of title registered for each machine.** Certificates of title are the ownership evidence for vehicles. The mistake is carrying that rule over to equipment: packaging machines have no title document, so there is nothing to examine.\n\n**Paid invoices and purchase contracts in Panda's name.** This is the answer. A purchase contract naming Panda as the buyer, and the vendor's invoice that Panda paid, show that Panda bought the machine rather than leasing or borrowing it. That is what the rights assertion asks about.\n\n| Asset | Evidence of ownership |\n|---|---|\n| Land and buildings | Recorded deed, title insurance policy, property tax bills |\n| Vehicles | Certificates of title |\n| Equipment | Paid vendor invoices and purchase contracts |\n\nThe plant tour already supports existence, but a leased machine looks the same on the plant floor as an owned one, so it cannot settle ownership.",
+      "followups": [
+        "How should Panda report the two leased machines?",
+        "What evidence shows that Panda owns its warehouse?",
+        "How does the auditor spot leased equipment recorded as owned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01618.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rights and obligations assertion for PP&E, and the difference between existence and ownership.\n\nThe idea is simple: being able to see and touch an asset shows that it exists, not that the entity owns it. A machine on the plant floor might be leased, or lent by a supplier for a trial, and it would look exactly the same. So the auditor tests ownership separately, with documents that show title.\n\nThe best evidence depends on the kind of asset:\n\n- **Land and buildings:** the deed, compared with the copy recorded in the county's public records, supported by the title insurance policy and property tax bills addressed to the entity.\n- **Vehicles:** certificates of title.\n- **Equipment:** no title document exists, so paid vendor invoices and purchase contracts in the entity's name serve the same purpose.\n\nThe test also runs the other way. Equipment used under a lease does not belong in owned PP&E; under ASC 842, the lessee reports it as a right-of-use asset. Reading lease agreements and reviewing rent and lease expense helps the auditor tell the two apart.\n\nApplied to Panda: the plant tour supports existence for the machines in the register. For ownership, packaging machines are equipment, so the auditor examines the paid invoices and purchase contracts that show Panda bought them. Insurance and maintenance records show only that Panda uses the machines and bears their risks, which a lessee also does.\n\nSee [Evidence of Ownership](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#evidence-of-ownership).",
+      "followups": [
+        "How does the auditor check a deed to land?",
+        "Why are property tax bills useful evidence for buildings?",
+        "Do assets pledged as collateral stay on Panda's books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01618.mcq-explain-choices": 1,
+    "MCQ-AUD-01618.mcq-concept": 1
+  }
+}

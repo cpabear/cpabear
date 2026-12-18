@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00601",
+  "hash": "b9add6951a72",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00601.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A change from LIFO to FIFO for its inventory.\" It is the only ordinary change in accounting principle in the list, and changes in principle are applied retrospectively.\n\n**A change from double-declining-balance to straight-line depreciation.** A change in depreciation method is a change in estimate effected by a change in principle. It is applied prospectively: the book value at the date of the change is depreciated by the new method over the remaining life, and earlier years stay as they were.\n\n**A change in the estimated useful life of its delivery trucks.** This is a change in estimate, based on new information. It is applied prospectively, in the current and future periods.\n\n**A change from FIFO to LIFO for its inventory.** This is a change in principle, but it is the exception to retrospective application. LIFO layers for earlier years usually cannot be reconstructed, so the beginning inventory of the year of change becomes the first LIFO layer, and no cumulative adjustment is made.\n\n**A change from LIFO to FIFO for its inventory.** This is the answer. A change away from LIFO has no reconstruction problem, because FIFO costs for earlier years can be determined. It follows the general rule: Panda restates the prior periods presented as if FIFO had always been used and adjusts beginning retained earnings of the earliest period presented for the cumulative effect, net of tax.",
+      "followups": [
+        "Why can't LIFO layers be rebuilt for earlier years?",
+        "What must Panda disclose about the change to FIFO?",
+        "How is the cumulative effect of a principle change computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00601.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which accounting changes reach back into prior periods. The idea behind retrospective application is comparability: when a company changes principles, every period presented should look as if the new principle had always been used.\n\n| Change | Treatment |\n|---|---|\n| Change in estimate | Prospective |\n| Change in estimate effected by a change in principle (depreciation method) | Prospective |\n| Change in principle | Retrospective |\n| Change to LIFO | From the beginning inventory of the year of change, no cumulative adjustment |\n\nA change in principle is applied retrospectively: Panda restates the prior-period statements presented, adjusts the beginning retained earnings of the earliest period presented for the cumulative effect on earlier periods, net of tax, and discloses why the new principle is preferable.\n\nThe change to LIFO is the exception because retrospective application would need LIFO layers for every earlier year, and those usually cannot be reconstructed. So the beginning inventory in the year of change becomes the first LIFO layer. A change from LIFO has no such problem: FIFO costs for earlier periods can be determined, so it follows the general rule. That is why the LIFO-to-FIFO change is the one Panda applies retrospectively. See [Changes in Accounting Principle](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-principle).",
+      "followups": [
+        "What if retrospective application is impracticable?",
+        "Are indirect effects like royalties restated too?",
+        "Why isn't a depreciation method change retrospective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00601.mcq-explain-choices": 1,
+    "MCQ-FAR-00601.mcq-concept": 1,
+    "MCQ-FAR-00601.mcq-remember": 1
+  }
+}

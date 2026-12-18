@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01076",
+  "hash": "c1369fe4ebb2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01076.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a subscription liability for cloud-based permitting software. Capital-related debt is debt attributable to acquiring, constructing, or improving the capital assets the government reports, and that includes lease and subscription liabilities.\n\n**Notes issued to pay a court judgment against the city.** The notes paid a judgment, an operating cost, so they financed no capital asset. They reduce unrestricted net position.\n\n**Bonds that built schools owned by a separate school district.** The bonds did build capital assets, but not the city's. The schools appear in the school district's statements, so the city has no related asset to net the debt against, and the bonds reduce unrestricted net position.\n\n**A subscription liability for cloud-based permitting software.** This is the answer. The subscription gives the city a right-to-use subscription asset, which is reported with its capital assets. The liability that finances that asset is capital-related debt, just as a lease liability is for a right-to-use lease asset.\n\n**Bonds issued to fund the city's pension plan.** Pension obligation bonds finance pension contributions, not capital assets, so they reduce unrestricted net position. They are one of the usual reasons a government's unrestricted net position is negative.",
+      "followups": [
+        "Is a lease liability for office space capital-related too?",
+        "What if the school bonds had built the city's own library?",
+        "Where does the subscription asset appear on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01076.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which debts count as capital-related in computing net investment in capital assets.\n\nThe idea: net investment in capital assets nets the government's capital assets against the debt that paid for them. So a debt belongs in the calculation only if a capital asset of this government stands behind it. Debt that paid for operations, judgments, or pensions has nothing to net against, and neither does debt for assets someone else owns.\n\nThe rule: capital-related debt is the outstanding borrowings attributable to acquiring, constructing, or improving the capital assets the government reports, including unamortized premiums and discounts, and including lease and subscription liabilities that finance right-to-use assets.\n\n| Counts as capital-related debt | Does not count |\n|---|---|\n| Bonds and notes issued to build or buy capital assets | Debt issued for operations or to cover a deficit |\n| Lease and subscription liabilities | Pension obligation bonds |\n| Unamortized premiums and discounts on that debt | Debt for capital assets the government does not own |\n| | The portion attributable to unspent proceeds |\n\nOf the four liabilities, only the subscription liability has a matching asset on the city's statement of net position: the right-to-use subscription asset for the permitting software. The judgment notes, the school bonds, and the pension obligation bonds all fall into unrestricted net position. See [The Rule](/bar/governmental-transactions-and-items/net-position-and-components#the-rule).",
+      "followups": [
+        "How are unspent bond proceeds handled in this calculation?",
+        "Why do pension obligation bonds push unrestricted net position down?",
+        "Are refunding bonds capital-related?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01076.mcq-explain-choices": 1,
+    "MCQ-BAR-01076.mcq-concept": 1,
+    "MCQ-BAR-01076.mcq-remember": 1
+  }
+}

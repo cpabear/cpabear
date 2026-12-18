@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00054",
+  "hash": "e9b019413b7a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00054.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is acting as an advocate for the client. Testifying as an expert in support of the damages Polar claims from a competitor puts the auditor on Polar's side of a dispute, which is advocacy.\n\n**Having a mutual or conflicting interest with the client.** This principle concerns relationships such as a financial interest in the client, where the auditor's own interests line up with or run against the client's. Testifying for the client's position is a different problem: the auditor is promoting the client's case, not holding a stake in it.\n\n**Auditing its own work for the client.** Self-review arises when the auditor would later audit something it produced, such as records, systems, or valuations. Testimony in a patent lawsuit is not a product the audit evaluates.\n\n**Functioning as management or an employee of the client.** This principle covers making decisions or performing management functions for the client. An expert witness supports the client's position in court; it does not run the client's business.\n\n**Acting as an advocate for the client.** This is the answer. Supporting the client's claim in a lawsuit makes the auditor its advocate. That principle is why legal services and expert services unrelated to the audit are on the list of services prohibited for issuer audit clients.\n\nPolar's willingness to approve the service is there to distract. Audit committee preapproval applies only to permitted services. For a prohibited service, no approval or safeguard makes it acceptable.",
+      "followups": [
+        "What are the nine prohibited services for issuer audit clients?",
+        "Can the audit committee approve a prohibited service?",
+        "What is the SEC's general standard of independence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00054.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four principles behind the SEC's independence rules.\n\nThe SEC states a general standard: an auditor is not independent if it is not capable of exercising objective and impartial judgment on all issues in the engagement, or if a reasonable investor with knowledge of all relevant facts would conclude that it is not. Behind the specific rules are four principles. An auditor should not:\n\n1. have a mutual or conflicting interest with the audit client;\n2. audit its own work;\n3. function as management or as an employee of the audit client; or\n4. act as an advocate for the audit client.\n\nThe principles explain most of the list of services prohibited for issuer audit clients:\n\n| Service | Why it is prohibited |\n|---|---|\n| Bookkeeping, systems design, valuations | The auditor would audit its own work |\n| Management functions or human resources | The auditor would act as management |\n| Broker-dealer or investment banking services | The auditor would promote the client's securities and could profit from them |\n| Legal services and expert services unrelated to the audit | The auditor would act as the client's advocate |\n\nAn expert witness testifying in support of Polar's damages claim is promoting Polar's position in a dispute. That is advocacy, and it is why expert services unrelated to the audit are prohibited for an issuer audit client. Because the service is on the prohibited list, the SEC does not weigh safeguards and the audit committee cannot permit it. See [SEC Independence Rules](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#sec-independence-rules).",
+      "followups": [
+        "How does the SEC approach differ from the AICPA's?",
+        "Why is internal audit outsourcing prohibited for issuers?",
+        "Does the SEC rule list every relationship that impairs independence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00054.mcq-explain-choices": 1,
+    "MCQ-AUD-00054.mcq-concept": 1,
+    "MCQ-AUD-00054.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00432",
+  "hash": "07cb5b6a8c93",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00432.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. When a debtor settles debt by transferring an asset, it records two separate gains: first a gain or loss on disposing of the asset, then a gain on restructuring for the excess of the debt's carrying amount over the asset's fair value.\n\nThe debt's carrying amount includes the accrued interest: $600,000 + $60,000 = $660,000.\n\n**$120,000.** This compares the land's fair value with the principal alone: $600,000 - $480,000 = $120,000. The $60,000 of accrued interest is part of the debt settled, so it belongs in the carrying amount.\n\n**$130,000.** This is the gain on disposition of the land, $480,000 - $350,000 = $130,000. Panda reports it, but separately. It is not the gain on restructuring.\n\n**$180,000.** This is the answer: $660,000 - $480,000 = $180,000.\n\n**$310,000.** This is Panda's total gain, measured against the land's book value: $660,000 - $350,000 = $310,000. Panda first adjusts the land to fair value, which produces the $130,000 gain on disposition, and only the remaining $180,000 is a gain on restructuring.\n\n```journal\nDr. Notes payable[l] 600,000\nDr. Interest payable[l] 60,000\nCr. Land[a] 350,000\nCr. Gain on disposition of land[g] 130,000\nCr. Gain on restructuring[g] 180,000\n```",
+      "followups": [
+        "How would the answer change if Panda issued shares instead?",
+        "Why is the land remeasured to fair value first?",
+        "What if the land settled only part of the debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00432.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a troubled debt restructuring settled by transferring an asset. Panda gives up land worth $480,000 to wipe out a debt of $660,000. Two different things happened, and Panda reports them separately:\n\n1. **It disposed of land.** The land was carried at $350,000 but was worth $480,000. Panda first adjusts the land to fair value and recognizes an ordinary gain on disposition: $480,000 - $350,000 = $130,000.\n2. **It settled debt for less than it owed.** The debt's carrying amount, including accrued interest, is $600,000 + $60,000 = $660,000. Settling it with an asset worth $480,000 gives a gain on restructuring of $660,000 - $480,000 = $180,000.\n\nThe split shows how much of the total gain came from the land's rise in value, which Panda would have recognized on any sale, and how much came from the bank's concession.\n\n| Gain | Measured as | Amount |\n|---|---|--:|\n| Disposition of land | Fair value less book value | $130,000 |\n| Restructuring | Debt carrying amount less fair value of land | 180,000 |\n| Total | | $310,000 |\n\nThe gain on restructuring is $180,000. See [Transfer of Assets](/far/liabilities/long-term-liabilities-and-bonds#transfer-of-assets).",
+      "followups": [
+        "Why is accrued interest part of the debt's carrying amount?",
+        "How does an equity transfer differ from this?",
+        "What if the land's book value exceeded its fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00432.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the debt's carrying amount.** Principal plus accrued interest: $600,000 + $60,000 = $660,000.\n2. **Adjust the land to fair value.** $480,000 - $350,000 = $130,000, a gain on disposition, reported separately.\n3. **Compute the gain on restructuring.** Debt carrying amount less the land's fair value: $660,000 - $480,000 = $180,000.\n4. **Check the total.** $130,000 + $180,000 = $310,000, which equals the $660,000 debt less the land's $350,000 book value.\n\nPanda reports a gain on restructuring of $180,000.\n\nOn the exam, a question about a transferred asset often offers the disposition gain and the total gain as choices. Read which gain is asked for. The line between the two is the asset's fair value: below it is the gain on disposition, above it the gain on restructuring.",
+      "followups": [
+        "What entry records this settlement?",
+        "What if the land were carried at $500,000?",
+        "Is the bank's interest rate relevant to this gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00432.mcq-explain-choices": 1,
+    "MCQ-FAR-00432.mcq-concept": 1,
+    "MCQ-FAR-00432.mcq-steps": 1
+  }
+}

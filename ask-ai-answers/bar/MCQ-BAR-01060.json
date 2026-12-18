@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01060",
+  "hash": "7d009e6d4cb1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01060.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,770,000. Starting from the funds' $8,000,000, remove the capital outlay, add depreciation, and charge public safety its share of the fleet fund's loss.\n\n**$7,770,000.** This is the answer: $8,000,000 - $700,000 capital outlay + $450,000 depreciation + $20,000 = $7,770,000. The fleet fund billed $300,000 + $300,000 = $600,000 for services that cost $640,000, a $40,000 loss, so the departments were undercharged. Public safety received half the billings, so its expenses rise by $40,000 × 50% = $20,000.\n\n**$7,790,000.** This charges public safety with the fleet fund's whole $40,000 loss: $8,000,000 - $700,000 + $450,000 + $40,000. The look-back adjustment allocates the loss in proportion to the billings, and public works received the other half.\n\n**$8,020,000.** This keeps the $700,000 of capital outlay as an expense and records no depreciation: $8,000,000 + $20,000. Government-wide, the police vehicles are capital assets, and the expense is their depreciation, not their purchase price.\n\n**$8,470,000.** This adds depreciation without removing the capital outlay: $8,000,000 + $450,000 + $20,000. The outlay bought assets, so government-wide it is not an expense; keeping it alongside depreciation charges for the vehicles twice.",
+      "followups": [
+        "What if the fleet fund had made a $40,000 profit?",
+        "How does the fleet fund's net position enter governmental activities?",
+        "Why is depreciation added here but subtracted in the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01060.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a function's expenditures in the funds become its expenses in the statement of activities, combining the capital asset adjustments with the internal service fund's look-back adjustment.\n\n**Capital assets.** The funds charged the $700,000 of police vehicles as capital outlay. Government-wide, the vehicles are capital assets, so the outlay comes out of expenses and the year's depreciation, $450,000, goes in.\n\n**The look-back adjustment.** The fleet fund's billings to departments are eliminated, and its actual cost is charged to the functions it served instead, in proportion to what it billed each. The fleet fund billed $600,000 for services that cost $640,000, a $40,000 loss, so the departments were undercharged and their expenses rise.\n\n| Public safety | Amount |\n|---|--:|\n| Expenditures in the governmental funds | $8,000,000 |\n| Remove capital outlay | (700,000) |\n| Add depreciation | 450,000 |\n| Remove fleet fund billing | (300,000) |\n| Add share of fleet fund's actual cost: $640,000 × 50% | 320,000 |\n| Expenses in the statement of activities | $7,770,000 |\n\nThe last two lines net to $20,000, public safety's half of the $40,000 loss. Mind the direction: here depreciation is added because the question asks for expenses, while in the reconciliation of the change in net position the same depreciation is subtracted. See [Internal Service Fund Adjustments](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#internal-service-fund-adjustments).",
+      "followups": [
+        "What if public safety had received 75% of the billings?",
+        "Would a fleet fund profit reduce public safety expenses?",
+        "Where is the fleet fund's loss reported government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01060.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the funds.** Public safety expenditures: $8,000,000.\n2. **Remove capital outlay.** $8,000,000 - $700,000 = $7,300,000.\n3. **Add depreciation.** $7,300,000 + $450,000 = $7,750,000.\n4. **Find the fleet fund's result.** Billings $300,000 + $300,000 = $600,000, against costs of $640,000: a $40,000 loss. A loss means the departments were undercharged.\n5. **Allocate the loss.** Public safety's share of the billings: $300,000 ÷ $600,000 = 50%. $40,000 × 50% = $20,000, added to its expenses.\n6. **Total.** $7,750,000 + $20,000 = $7,770,000.\n\nThe answer is $7,770,000.\n\nOn the exam, check whether the question asks for a function's expenses or for net position. The same items move them in opposite directions: removing capital outlay lowers expenses and raises net position.",
+      "followups": [
+        "What would public works' adjustment be?",
+        "What if the fleet fund's costs had been $560,000?",
+        "How would a donated police vehicle change public safety's expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01060.mcq-explain-choices": 1,
+    "MCQ-BAR-01060.mcq-concept": 1,
+    "MCQ-BAR-01060.mcq-steps": 1
+  }
+}

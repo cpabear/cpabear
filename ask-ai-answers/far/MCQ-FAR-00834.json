@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00834",
+  "hash": "2a6023b1d3a4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00834.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3.18. The if-converted method adds back the interest expense conversion would have avoided, net of tax. For bonds issued at a premium, that is the coupon minus the premium amortized: $80,000 - $8,000 = $72,000.\n\n**$3.18.** This is the answer. After tax, the add-back is $72,000 × (1 - 0.25) = $54,000. Diluted EPS is ($900,000 + $54,000) ÷ (250,000 + 50,000) = $954,000 ÷ 300,000 = $3.18. The incremental EPS, $54,000 ÷ 50,000 = $1.08, is below basic EPS of $900,000 ÷ 250,000 = $3.60, so the bonds are dilutive.\n\n**$3.20.** This adds back the after-tax cash coupon, $80,000 × (1 - 0.25) = $60,000: $960,000 ÷ 300,000 = $3.20. Net income reflects interest expense, not the cash paid, and premium amortization reduced that expense to $72,000.\n\n**$3.22.** This adds the premium amortization to the coupon, as for a discount: ($80,000 + $8,000) × (1 - 0.25) = $66,000, and $966,000 ÷ 300,000 = $3.22. Amortizing a premium reduces interest expense; only discount amortization increases it.\n\n**$3.24.** This adds back the $72,000 of interest expense before tax: $972,000 ÷ 300,000 = $3.24. Interest is deductible, so without it Polar would have paid $18,000 more tax. Only $54,000 is added back.\n\nThe bonds' $2,100,000 market value at December 31 is there to distract. The if-converted method uses the interest expense recognized and the conversion shares, not the bonds' value.",
+      "followups": [
+        "What if the bonds had been issued at a discount?",
+        "Why use interest expense instead of the cash coupon?",
+        "What if the bonds converted into 100,000 shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00834.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the if-converted method when convertible bonds were issued at a premium.\n\n**The idea.** The numerator of diluted EPS adds back the cost the company would have avoided if the bonds had been converted. That cost is the **interest expense** that reduced net income, not the cash coupon. When bonds are issued at a premium or discount, the two differ.\n\n**The rule:**\n\n| Bonds issued at | Interest expense | Add-back compared with the coupon |\n|---|---|---|\n| A discount | Coupon plus discount amortized | Larger |\n| A premium | Coupon minus premium amortized | Smaller |\n\nEither way, the add-back is net of tax, and the shares added are the same conversion shares.\n\n**Applied to Polar.**\n\n- Interest expense: $80,000 - $8,000 = $72,000\n- After tax: $72,000 × (1 - 0.25) = $54,000\n- Shares added: 50,000\n- Incremental EPS: $54,000 ÷ 50,000 = $1.08, below basic EPS of $3.60, so dilutive\n- Diluted EPS: ($900,000 + $54,000) ÷ 300,000 = $3.18\n\nThe bonds' market value plays no part. See [Bonds Issued at a Discount or Premium](/far/specialized-reporting/public-company-reporting#bonds-issued-at-a-discount-or-premium).",
+      "followups": [
+        "How does the if-converted method handle convertible preferred stock?",
+        "What if the bonds had been outstanding only half the year?",
+        "Which method applies to options and warrants?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00834.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute basic EPS.** $900,000 ÷ 250,000 = $3.60.\n2. **Find the interest expense.** For a premium, expense is the coupon minus the amortization: $80,000 - $8,000 = $72,000.\n3. **Put it after tax.** $72,000 × (1 - 0.25) = $54,000.\n4. **Add the conversion shares.** 50,000 shares, outstanding all year, so counted in full.\n5. **Test for dilution.** $54,000 ÷ 50,000 = $1.08, below $3.60, so the bonds are dilutive.\n6. **Compute diluted EPS.** ($900,000 + $54,000) ÷ (250,000 + 50,000) = $954,000 ÷ 300,000 = $3.18.\n\nPolar reports diluted EPS of $3.18.\n\nOn the exam, \"premium\" means subtract the amortization from the coupon, and \"discount\" means add it. Then tax-affect the result before adding it back.",
+      "followups": [
+        "What would the add-back be with no premium at all?",
+        "What if the tax rate were 21%?",
+        "Would a higher market value ever change diluted EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00834.mcq-explain-choices": 1,
+    "MCQ-FAR-00834.mcq-concept": 1,
+    "MCQ-FAR-00834.mcq-steps": 1
+  }
+}

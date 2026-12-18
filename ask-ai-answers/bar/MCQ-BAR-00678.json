@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00678",
+  "hash": "cf8742d717b6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00678.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($50,000). Year 3 OCI shows the year's $10,000 translation gain and a $60,000 reclassification adjustment for the whole CTA released on the sale: $10,000 - $60,000 = -$50,000.\n\n**($60,000).** This reports only the reclassification adjustment. Year 3 OCI also includes the $10,000 translation gain that arose during the year, before the sale.\n\n**($50,000).** This is the answer. The CTA at the sale date is $50,000 + $10,000 = $60,000, all of it released into net income as part of the gain: $900,000 - $870,000 + $60,000 = $90,000. OCI nets the $10,000 gain that arose in Year 3 against the $60,000 reclassification.\n\n**($40,000).** This reclassifies only the $50,000 opening balance: $10,000 - $50,000 = -$40,000. The CTA released on the sale is the whole balance on that date, including the $10,000 that arose in Year 3.\n\n**$10,000.** This leaves out the reclassification adjustment. The $60,000 CTA is released into net income as part of the gain on the sale, so OCI shows it as a reclassification, or the same gain would be counted twice in comprehensive income.",
+      "followups": [
+        "What gain does Bear report in net income?",
+        "Why is the reclassification negative here?",
+        "What if the CTA had been a $60,000 debit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00678.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reclassification adjustment that accompanies a release of the CTA.\n\nThe idea: comprehensive income should count each exchange gain once. Grizzly Deutschland's translation gains were reported in OCI in the years they arose, $50,000 before Year 3 and $10,000 during it. When Bear sells the subsidiary, those gains become part of the gain on the sale in net income. Unless OCI takes them back out in the same year, they would be counted again.\n\nThe rule: on the sale of the entire investment, the whole CTA is removed from AOCI and reported in net income as part of the gain or loss, and OCI shows a reclassification adjustment of the same amount.\n\n```journal\nDec 31, Year 3\nDr. Cash[a] 900,000\nDr. AOCI (Translation Adjustment)[e] 60,000\nCr. Net Assets of Grizzly Deutschland GmbH[a] 870,000\nCr. Gain on Sale of Grizzly Deutschland GmbH[g] 90,000\n```\n\n| Year 3 OCI from Grizzly Deutschland | Amount |\n|---|--:|\n| Translation gain arising during the year | $10,000 |\n| Reclassification adjustment: CTA released into the gain on the sale | (60,000) |\n| Net other comprehensive loss | ($50,000) |\n\nThe sale's effect on Year 3 comprehensive income is the $90,000 gain in net income less the $60,000 reclassification, or $30,000, which is just the excess of the price over the carrying amount. See [Releasing the Cumulative Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#releasing-the-cumulative-translation-adjustment).",
+      "followups": [
+        "Where is the reclassification adjustment presented?",
+        "What if Bear sold only 30% and kept control?",
+        "How does a debit CTA change the gain on sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00678.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the CTA at the sale date.** $50,000 opening credit + $10,000 Year 3 gain = $60,000 credit.\n2. **Record the gain in net income.** $900,000 - $870,000 + $60,000 = $90,000 gain, with the whole CTA released into it.\n3. **Start Year 3 OCI with the year's adjustment.** A $10,000 translation gain.\n4. **Subtract the reclassification adjustment.** The whole $60,000 released: $10,000 - $60,000 = -$50,000.\n\nThe answer is ($50,000).\n\nOn the exam, the reclassification equals the entire CTA on the sale date, including the current year's adjustment, not just the opening balance.",
+      "followups": [
+        "What is the sale's total effect on comprehensive income?",
+        "What if the sale happened on January 1, Year 3?",
+        "How does the $90,000 gain break down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00678.mcq-explain-choices": 1,
+    "MCQ-BAR-00678.mcq-concept": 1,
+    "MCQ-BAR-00678.mcq-steps": 1
+  }
+}

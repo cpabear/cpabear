@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01836",
+  "hash": "6fb13517e7f6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01836.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. In the general fund, property taxes collected more than 60 days after year-end are a deferred inflow at year-end and become revenue in the year they are collected.\n\n**$0.** This applies the accrual basis, under which the whole net levy of $7,760,000 is revenue of fiscal Year 2, the year for which it was levied. That is the government-wide answer. The general fund also requires availability, so part of the levy spills into fiscal Year 3.\n\n**$200,000.** This is the answer. The $200,000 collected in October, Year 2, came more than 60 days after June 30, so it was not available at year-end. It sat in deferred inflows of resources (unavailable revenue) and becomes revenue in fiscal Year 3, when it is collected.\n\n**$260,000.** This picks the wrong slice. The $260,000 collected from July 1 through August 29 arrived within 60 days, so it was available at year-end and was revenue of fiscal Year 2.\n\n**$460,000.** This counts everything collected in fiscal Year 3, $260,000 + $200,000. Only the part collected after the availability period was deferred; the rest was already fiscal Year 2 revenue.\n\n| Collected | Amount | General fund revenue of |\n|---|--:|---|\n| During fiscal Year 2 | $7,300,000 | Fiscal Year 2 |\n| July 1 to August 29, Year 2 | 260,000 | Fiscal Year 2 |\n| October, Year 2 | 200,000 | Fiscal Year 3 |\n| Estimated uncollectible | 240,000 | Never (allowance) |",
+      "followups": [
+        "What does the government-wide statement report for fiscal Year 3?",
+        "What entry records the October collection itself?",
+        "How much fiscal Year 2 general fund revenue does the levy produce?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01836.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the modified accrual basis splits one property tax levy between two fiscal years. Revenue belongs to the year for which the taxes are levied, but the general fund counts only what is available, so the slice that is paid late waits.\n\nThe rule: property tax revenue is recognized in the period for which the taxes are levied, net of estimated uncollectible amounts. In the governmental funds it must also be available, which for property taxes generally means collected within 60 days after year-end. At year-end, the fund moves the part that will be collected later out of revenue and into a deferred inflow of resources (unavailable revenue). When that part is collected in the next year, the fund debits the deferred inflow and credits revenue of that year.\n\nApplied to Grizzly County: the net levy is $8,000,000 - $240,000 = $7,760,000. Fiscal Year 2 fund revenue is $7,300,000 + $260,000 = $7,560,000. The $200,000 collected in October was deferred at June 30, Year 2, and becomes revenue of fiscal Year 3 when it is collected. Government-wide, all $7,760,000 was fiscal Year 2 revenue, so none of this levy is revenue there in fiscal Year 3.\n\nThe chapter's [Example](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#example) shows the year-end entry and the next year's entries for the same pattern.",
+      "followups": [
+        "How is the estimated uncollectible amount recorded?",
+        "What if the October collections came in August instead?",
+        "How does the government-wide statement report this levy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01836.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the net levy.** $8,000,000 × 3% = $240,000 uncollectible, so $8,000,000 - $240,000 = $7,760,000.\n2. **Mark the availability cutoff.** Fiscal Year 2 ends June 30, Year 2, so the 60-day period runs to August 29.\n3. **Sort the collections.** During fiscal Year 2: $7,300,000. By August 29: $260,000. October: $200,000. Check: $7,300,000 + $260,000 + $200,000 = $7,760,000.\n4. **Assign them to fiscal years.** The first two are fiscal Year 2 revenue, $7,560,000. The October amount was a deferred inflow at year-end.\n5. **Recognize it when collected.** In October, Year 2, which falls in fiscal Year 3, the deferred inflow becomes $200,000 of revenue.\n\nFiscal Year 3 revenue from the levy is $200,000. On the exam, check that the collections add up to the net levy before you sort them.",
+      "followups": [
+        "What deferred inflow does Grizzly report at June 30, Year 2?",
+        "How would the answer change on the accrual basis?",
+        "What if the last $200,000 were collected in August?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01836.mcq-explain-choices": 1,
+    "MCQ-BAR-01836.mcq-concept": 1,
+    "MCQ-BAR-01836.mcq-steps": 1
+  }
+}

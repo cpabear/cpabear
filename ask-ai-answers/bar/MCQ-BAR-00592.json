@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00592",
+  "hash": "e25572d30ea8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00592.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $510,000. Only the prototype work is R&D, so it takes its 50% share of the salaries and of the building depreciation, plus the materials it consumed.\n\n**$460,000.** This leaves out the building depreciation: $800,000 × 50% + $60,000 = $460,000. R&D includes a reasonable allocation of indirect costs clearly related to it. Panda allocates the depreciation on the engineers' time, so the prototype work carries $100,000 × 50% = $50,000.\n\n**$510,000.** This is the answer. The prototype work's share of salaries is $800,000 × 50% = $400,000 and of depreciation $100,000 × 50% = $50,000, so $400,000 + $50,000 + materials $60,000 = $510,000.\n\n**$690,000.** This adds the quality control share: salaries $800,000 × 20% = $160,000 and depreciation $100,000 × 20% = $20,000, so $510,000 + $180,000 = $690,000. Routine quality control testing of products in commercial production supports operations and is not R&D.\n\n**$780,000.** This adds the engineering follow-through share: salaries $800,000 × 30% = $240,000 and depreciation $100,000 × 30% = $30,000, so $510,000 + $270,000 = $780,000. Engineering follow-through in an early phase of commercial production is production start-up, not R&D.\n\nThe salaries and depreciation for the other 50% of the engineers' time are production costs, not R&D.",
+      "followups": [
+        "Why is the building's depreciation allocated rather than all R&D?",
+        "What if the engineers spent 70% on prototypes?",
+        "Is engineering follow-through ever R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00592.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to split shared costs between R&D and other activities.\n\nThe idea: the same engineers, in the same building, can do R&D one day and support production the next. ASC 730 counts only the share of their cost that goes into R&D. So the salaries and the building costs have to be divided by what the engineers actually worked on.\n\nThe rule: R&D expense includes the salaries of employees engaged in R&D, materials consumed, and a reasonable allocation of indirect costs clearly related to R&D. Designing and testing preproduction prototypes is R&D. Engineering follow-through in an early phase of commercial production and routine quality control testing are not.\n\n| Activity | Share of time | Salaries | Depreciation | R&D? |\n|---|--:|--:|--:|---|\n| Prototypes | 50% | $400,000 | $50,000 | Yes |\n| Engineering follow-through | 30% | 240,000 | 30,000 | No |\n| Quality control testing | 20% | 160,000 | 20,000 | No |\n| Total | 100% | $800,000 | $100,000 | |\n\nR&D expense is the prototype row plus the materials it consumed: $400,000 + $50,000 + $60,000 = $510,000. The follow-through and quality control shares are production costs. See [Personnel, Contract Services, and Indirect Costs](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#personnel-contract-services-and-indirect-costs).",
+      "followups": [
+        "Would general corporate overhead be allocated to R&D too?",
+        "What if the prototypes were for an existing product?",
+        "How are the production shares of salaries reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00592.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the R&D activity.** Designing and testing preproduction prototypes is R&D. Engineering follow-through in early commercial production and routine quality control testing are not.\n2. **Allocate salaries.** $800,000 × 50% = $400,000 to the prototypes.\n3. **Allocate depreciation.** Panda allocates the building depreciation on the engineers' time, so $100,000 × 50% = $50,000.\n4. **Add materials.** The materials consumed in building the prototypes: $60,000.\n5. **Total.** $400,000 + $50,000 + $60,000 = $510,000.\n\nThe answer is $510,000.\n\nOn the exam, when one department does several kinds of work, use the time split for every shared cost the stem says follows it. Each wrong choice here comes from dropping a share or adding one.",
+      "followups": [
+        "What if some prototype materials were still on hand?",
+        "What if Panda also bought single-use prototype equipment?",
+        "How much of the salaries is not R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00592.mcq-explain-choices": 1,
+    "MCQ-BAR-00592.mcq-concept": 1,
+    "MCQ-BAR-00592.mcq-steps": 1
+  }
+}

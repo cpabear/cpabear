@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01121",
+  "hash": "1b0c48397887",
+  "answers": [
+    {
+      "id": "MCQ-REG-01121.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. Under a decree executed before 2019, alimony is taxable to the payee, but child support never is, and only payments in cash or by check can be alimony.\n\n**$0.** This applies the rule for instruments executed after 2018, under which alimony is neither deductible nor taxable. Kara's decree was executed in 2016, so the old rule applies, and her alimony is income.\n\n**$18,000.** This is the answer. Each $2,500 payment is $1,000 of child support and $1,500 of alimony: $1,500 × 12 = $18,000.\n\n**$27,000.** This adds the $9,000 car to the $18,000 of alimony. A payment counts as alimony only if it is made in cash or by check, so a transfer of property under the decree is not alimony. A transfer of property between former spouses under a divorce is not taxable to the one who receives it.\n\n**$30,000.** This includes all $2,500 a month: $2,500 × 12. The $1,000 designated as child support is never taxable to the payee, whenever the decree was executed.\n\nHer former husband's side mirrors hers: he deducts the same $18,000 as an adjustment to income.",
+      "followups": [
+        "What if the decree had been modified in 2022?",
+        "How is a payment drop at a child's 18th birthday treated?",
+        "Can her former husband deduct the car's value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01121.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a payee treats payments under a divorce decree executed before 2019. For those decrees, alimony moves income from the payor to the payee: the payor deducts it, and the payee includes it. Under instruments executed after 2018, neither happens.\n\nThe rules for a pre-2019 instrument: a payment is alimony only if it is made in cash or by check under a written divorce or separation instrument, the instrument does not label it as something other than alimony, the spouses do not live in the same household when it is paid, and the obligation ends at the payee's death. Child support is never deductible or taxable, whenever the agreement was signed.\n\nApplied to Kara: the 2016 decree means the old treatment applies. The $1,000 designated as child support is excluded. The $1,500 balance meets every test (paid by check, under a written decree, while living apart, and ending at her death), so $1,500 × 12 = $18,000 is alimony she includes in income. The car is property, not cash, so it is not alimony.\n\nSee [Alimony](/reg/taxation-of-individuals/adjustments-and-deductions#alimony).",
+      "followups": [
+        "What if the decree had been executed in 2020?",
+        "Are payments made while sharing a home alimony?",
+        "How does a child-related reduction affect alimony?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01121.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the decree date.** Executed in 2016, before 2019, so alimony is taxable to Kara.\n2. **Separate the child support.** $1,000 of each payment is designated child support, which is never taxable.\n3. **Compute the alimony.** $2,500 - $1,000 = $1,500 a month, and $1,500 × 12 = $18,000.\n4. **Test the car.** It is property, not cash or a check, so it is not alimony: $0.\n5. **Total.** $18,000 + $0 = $18,000.\n\nThe answer is $18,000. On the exam, check the decree date first, then strip out child support and anything not paid in cash.",
+      "followups": [
+        "What if the decree designated no child support?",
+        "Does the payor's deduction always equal the payee's income?",
+        "What if they lived in the same house all year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01121.mcq-explain-choices": 1,
+    "MCQ-REG-01121.mcq-concept": 1,
+    "MCQ-REG-01121.mcq-steps": 1
+  }
+}

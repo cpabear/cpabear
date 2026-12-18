@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01645",
+  "hash": "71acc7306591",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01645.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is less evidence than for the investment, but enough to reach a conclusion. The evidence the auditor needs rises and falls with the assessed risk, but it never falls to nothing.\n\n**The same evidence as for the Level 3 investment.** This ignores the link between risk and evidence. The investment is a significant risk built on unobservable inputs, while the accrued utilities come from January bills for December service. Requiring the same evidence for both would overaudit the routine accrual.\n\n**Management's written representation alone.** The auditor does obtain written representations that the methods, significant assumptions, and data used in making the estimates are appropriate. But representations support the auditor's other evidence and never replace it, whatever the risk.\n\n**Tests of details, since every estimate is a significant risk.** Not every estimate is a significant risk; only one near the top of the spectrum of inherent risk may be. The tests-of-details requirement applies to a substantive-only response to a significant risk, such as the Level 3 investment, not to a low-risk accrual.\n\n**Less than for the investment, but enough to reach a conclusion.** This is the answer. For estimates with lower risk and complexity, less evidence is needed to conclude that they are reasonable, but the auditor still needs enough to support the conclusion. Here the January bills themselves may supply much of it.\n\nThe conclusion itself is the same for every estimate: whether the estimate and its related disclosures are reasonable in the context of the framework or are misstated.",
+      "followups": [
+        "What disclosures matter when estimation uncertainty is high?",
+        "What do written representations about estimates cover?",
+        "What evidence would suit the Level 3 investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01645.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor concludes on estimates and how much evidence that conclusion needs.\n\nThe idea: not every estimate deserves the same effort. A routine accrual based on a bill that has already arrived is close to a known amount, while a fair value built on unobservable inputs can swing widely. The auditor matches its work to the risk, but every conclusion still needs support.\n\nThe rule: at the end of the audit, the auditor decides whether each estimate and its related disclosures are reasonable in the context of the framework or are misstated. For estimates with lower risk and complexity, less evidence is needed to reach this conclusion, but the auditor still needs enough to support it. The auditor also obtains written representations that the methods, significant assumptions, and data used are appropriate, which support but do not replace the evidence.\n\nApply it to Polar. The accrued utilities of $45,000 are based on January bills for December service and assessed as low risk, so the auditor needs less evidence, and the bills themselves go a long way. The $3,800,000 Level 3 investment is a significant risk, so it calls for more persuasive evidence, including tests of details if the response is only substantive. The auditor reaches a supported conclusion on both, with very different amounts of work.\n\nSee [Concluding on Estimates](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#concluding-on-estimates).",
+      "followups": [
+        "Why must disclosures be evaluated along with the amount?",
+        "Which estimates count as lower risk and complexity?",
+        "How does the auditor treat an omitted required disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01645.mcq-explain-choices": 1,
+    "MCQ-AUD-01645.mcq-concept": 1
+  }
+}

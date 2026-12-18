@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01073",
+  "hash": "5a793f876c20",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01073.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. The jail bond payment raises net investment in capital assets by $400,000, the equipment purchase raises it by $250,000, and depreciation lowers it by $600,000: $400,000 + $250,000 - $600,000 = $50,000.\n\n**($600,000).** This counts only depreciation, as if paying cash for an asset or for capital debt left the components unchanged. Each of those payments moves an amount from unrestricted net position into net investment in capital assets.\n\n**($350,000).** This leaves out the jail bond payment: $250,000 - $600,000 = ($350,000). Paying down capital-related debt reduces the debt against the assets, so net investment in capital assets rises by the $400,000 paid, while unrestricted net position falls by the same amount.\n\n**($200,000).** This leaves out the equipment purchase: $400,000 - $600,000 = ($200,000). Buying a capital asset with unrestricted cash adds $250,000 of capital assets with no related debt.\n\n**$50,000.** This is the answer. The $300,000 payment on the pension obligation bonds changes no component: the cash paid and the liability reduced both belong to unrestricted net position, so they offset there.",
+      "followups": [
+        "How does the jail bond payment affect total net position?",
+        "What if the equipment were bought with a note instead?",
+        "Why does depreciation reduce total net position but debt payments do not?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01073.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how ordinary transactions move amounts between the components of net position.\n\nThe idea: think of each component as a bucket. Net investment in capital assets holds capital assets less the debt that paid for them; unrestricted holds most of the cash and the debts with no related asset. A transaction that swaps one item for another moves an amount between buckets or within one bucket, while an expense such as depreciation shrinks a bucket and total net position with it.\n\nThe rule, transaction by transaction:\n\n| Transaction | Net investment in capital assets | Unrestricted | Total net position |\n|---|--:|--:|--:|\n| Jail bond principal paid, $400,000 | +$400,000 | ($400,000) | $0 |\n| Equipment bought for cash, $250,000 | +250,000 | (250,000) | 0 |\n| Pension obligation bond principal paid, $300,000 | 0 | 0 | 0 |\n| Depreciation, $600,000 | (600,000) | 0 | (600,000) |\n| Net effect | +$50,000 | ($650,000) | ($600,000) |\n\nPaying the jail bonds lowers the debt against the assets, so the component rises. Buying equipment with cash converts unrestricted cash into a capital asset with no debt. Paying the pension obligation bonds reduces cash and a liability that both sit in unrestricted net position, so nothing moves. Depreciation lowers the capital assets' carrying amount, and total net position falls with it. See [Paying Down Capital Debt](/bar/governmental-transactions-and-items/net-position-and-components#paying-down-capital-debt).",
+      "followups": [
+        "What entry records the jail bond payment?",
+        "How does selling a capital asset move the components?",
+        "Why are pension obligation bonds not capital-related?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01073.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Jail bond principal, $400,000.** Capital-related debt falls, so net investment in capital assets rises by $400,000.\n2. **Equipment bought with unrestricted cash, $250,000.** A capital asset with no related debt is added, so the component rises by $250,000.\n3. **Pension obligation bond principal, $300,000.** The bonds are not capital-related, and the cash was unrestricted, so the component does not change.\n4. **Depreciation, $600,000.** The carrying amount of capital assets falls, so the component falls by $600,000.\n5. **Net the effects.** $400,000 + $250,000 + $0 - $600,000 = $50,000.\n\nThe answer is an increase of $50,000.\n\nOn the exam, ask two questions of each transaction: does it touch a capital asset, and does it touch capital-related debt? If neither, it does not affect net investment in capital assets.",
+      "followups": [
+        "How much does unrestricted net position change here?",
+        "What if the jail bonds were paid from restricted cash?",
+        "How would an asset bought with a lease change step 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01073.mcq-explain-choices": 1,
+    "MCQ-BAR-01073.mcq-concept": 1,
+    "MCQ-BAR-01073.mcq-steps": 1
+  }
+}

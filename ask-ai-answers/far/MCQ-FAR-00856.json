@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00856",
+  "hash": "9ac3f3a58fe3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00856.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.00. Before the transactions, Cub's equity is $2,000,000 - $1,200,000 = $800,000. Issuing the stock adds $200,000 to cash and to equity, and retiring the notes takes $200,000 out of cash and out of liabilities. Afterward, total assets are back at $2,000,000, liabilities are $1,000,000, and equity is $1,000,000, so the debt-to-equity ratio is $1,000,000 ÷ $1,000,000 = 1.00.\n\n**1.00.** This is the answer.\n\n**1.25.** This reduces liabilities to $1,000,000 but leaves equity at $800,000: $1,000,000 ÷ $800,000. It records only the use of the cash. The stock issue raised equity by $200,000, so both parts of the ratio change.\n\n**1.50.** This is the ratio before the transactions, $1,200,000 ÷ $800,000. It may come from noticing that total assets end where they started. Assets are unchanged, but the financing behind them shifted from debt to equity.\n\n**2.00.** This divides total assets by equity, $2,000,000 ÷ $1,000,000, which is the equity multiplier. The debt-to-equity ratio divides total liabilities by equity. The two are linked: the multiplier is 1 plus the debt-to-equity ratio, 1 + 1.00 = 2.00.\n\nExchanging debt for equity lowers leverage without changing the size of the company.",
+      "followups": [
+        "What would the debt-to-assets ratio be after the swap?",
+        "Why is the equity multiplier 1 plus debt-to-equity?",
+        "What if Cub used the cash to buy equipment instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00856.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The debt-to-equity ratio compares what a company owes with what its owners have invested: total liabilities ÷ total equity. A ratio of 1.0 means debt and equity are equal, and higher values mean greater financial risk.\n\nA transaction can move the ratio by changing liabilities, equity, or both. Cub's two transactions together swap $200,000 of debt for $200,000 of equity:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 200,000\nCr. Common stock[e] 200,000\n```\n\n```journal\nDec 31, Year 2\nDr. Notes payable[l] 200,000\nCr. Cash[a] 200,000\n```\n\nCash comes in and goes straight out, so total assets stay at $2,000,000. But both parts of the ratio move:\n\n| | Before | After |\n|---|---:|---:|\n| Total liabilities | $1,200,000 | $1,000,000 |\n| Total equity | 800,000 | 1,000,000 |\n| Debt-to-equity | 1.50 | 1.00 |\n\nLeverage falls from 1.50 to 1.00 without the company getting any bigger or smaller, so the answer is 1.00. The same swap lowers the equity multiplier (assets ÷ equity) from 2.50 to 2.00 and the debt-to-assets ratio from 0.60 to 0.50. See [Debt-to-Equity Ratio](/far/specialized-reporting/financial-ratio-analysis#debt-to-equity-ratio).",
+      "followups": [
+        "Why does a higher debt-to-equity ratio mean more risk?",
+        "How do lenders use debt-to-equity in loan covenants?",
+        "What would a stock buyback funded with debt do instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00856.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find equity before the transactions.** $2,000,000 - $1,200,000 = $800,000.\n2. **Record the stock issue.** Cash and equity each rise by $200,000, so equity becomes $1,000,000.\n3. **Record the retirement of the notes.** Cash and liabilities each fall by $200,000, so liabilities become $1,000,000 and total assets return to $2,000,000.\n4. **Check the equation.** $1,000,000 of liabilities + $1,000,000 of equity = $2,000,000 of assets.\n5. **Compute the ratio.** $1,000,000 ÷ $1,000,000 = 1.00.\n\nOn the exam, for any ratio \"after the transactions,\" write down each transaction's effect on assets, liabilities, and equity before computing anything. Every other choice here comes from missing one of those effects or using the wrong formula.",
+      "followups": [
+        "What was the debt-to-assets ratio before and after?",
+        "What if Cub had kept the cash instead of retiring notes?",
+        "How does this swap change the equity multiplier?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00856.mcq-explain-choices": 1,
+    "MCQ-FAR-00856.mcq-concept": 1,
+    "MCQ-FAR-00856.mcq-steps": 1
+  }
+}

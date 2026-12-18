@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00315",
+  "hash": "8df9060cfb11",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00315.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $145,000. Customer deposits are a liability from the day they are received until they are refunded or forfeited, so the account rolls forward: $120,000 + $450,000 - $400,000 - $25,000 = $145,000.\n\n**$25,000.** This uses only the Year 1 activity, $450,000 - $400,000 - $25,000, and drops the $120,000 of deposits held at January 1. Those deposits are still owed unless they were refunded or forfeited.\n\n**$145,000.** This is the answer: the beginning balance plus deposits received, less deposits refunded and deposits forfeited.\n\n**$170,000.** This leaves the forfeited deposits in the liability: $120,000 + $450,000 - $400,000. Once a customer keeps a keg past a year and forfeits the deposit, Kodiak no longer owes it. The $25,000 comes out of the liability and is accounted for as the price of the kegs those customers kept.\n\n**$545,000.** This treats the $400,000 of refunds as an expense rather than a reduction of the liability: $120,000 + $450,000 - $25,000. A refund returns the customer's own money and settles what Kodiak owed.",
+      "followups": [
+        "How is a forfeited deposit different from a refund?",
+        "Is customer deposits payable current or noncurrent?",
+        "How does a deposit differ from unearned revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00315.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a refundable deposit is accounted for. The idea is simple: cash Kodiak expects to give back is not Kodiak's to keep, so it is a liability, not revenue.\n\nA **refundable deposit** differs from a customer advance. With an advance, the company expects to earn the cash by performing. With a deposit, it expects to return it. Either way the cash creates a present obligation when it arrives. The deposit stays a liability until one of two things happens:\n\n- **Refunded.** The customer returns the keg and gets the $30 back. The payment settles the liability.\n- **Forfeited.** The customer keeps the keg too long and loses the deposit. Kodiak no longer owes it, so it comes out of the liability, and Kodiak accounts for it as the price of the keg the customer kept.\n\nSo the balance is a rollforward like any liability:\n\n| | Amount |\n|---|---:|\n| Balance, January 1, Year 1 | $120,000 |\n| Deposits received | 450,000 |\n| Deposits refunded | (400,000) |\n| Deposits forfeited | (25,000) |\n| Balance, December 31, Year 1 | $145,000 |\n\nThe answer is $145,000. See [Customer Advances and Refundable Deposits](/far/liabilities/current-liabilities-and-contingencies#customer-advances-and-refundable-deposits).",
+      "followups": [
+        "Why isn't the deposit revenue when Kodiak collects it?",
+        "What entry records a keg deposit refund?",
+        "Are customer advances rolled forward the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00315.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** Deposits owed at January 1, Year 1: $120,000.\n2. **Add deposits received.** Every new deposit is cash Kodiak may have to return: $120,000 + $450,000 = $570,000.\n3. **Subtract refunds.** Returning a deposit settles the liability: $570,000 - $400,000 = $170,000.\n4. **Subtract forfeitures.** A forfeited deposit is no longer owed: $170,000 - $25,000 = $145,000.\n5. **Answer.** Customer deposits payable at December 31, Year 1: $145,000.\n\nOn the exam, set up any liability account as a T-account or rollforward: beginning balance, plus increases, less each kind of decrease. A choice usually tests a missing line.",
+      "followups": [
+        "Where does the $25,000 of forfeited deposits go?",
+        "What if Kodiak had recorded the deposits as revenue?",
+        "Would a utility's security deposit work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00315.mcq-explain-choices": 1,
+    "MCQ-FAR-00315.mcq-concept": 1,
+    "MCQ-FAR-00315.mcq-steps": 1
+  }
+}

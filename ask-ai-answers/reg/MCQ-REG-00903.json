@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00903",
+  "hash": "63f6ce8ab2dd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00903.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Derek may ask to be reinstated after 5 years. Disbarment takes away the right to practice before the IRS, and a disbarred practitioner may ask for reinstatement after 5 years.\n\n**Keeps the right to practice, publicly reprimanded.** That describes censure, the mildest sanction: a public reprimand that leaves the right to practice in place. Disbarment is the most severe. The mistake is confusing the two ends of the scale.\n\n**May ask for reinstatement after 5 years.** This is the answer. Disbarment ends Derek's right to practice before the IRS, and he must wait 5 years before he may ask for it back.\n\n**Right returns at the end of a set period.** Losing the right to practice for a set period is a suspension. Disbarment does not end on its own: Derek must ask for reinstatement. The mistake is confusing suspension with disbarment.\n\n**May still represent his spouse.** The limited practice rules let family members, employees, and officers appear for a taxpayer without enrollment, but those rights are not available to a person who is suspended or disbarred. Derek cannot get around his disbarment this way.\n\n| Sanction | Effect on the right to practice |\n|---|---|\n| Censure | Kept; public reprimand |\n| Suspension | Lost for a set period |\n| Disbarment | Lost; may ask for reinstatement after 5 years |\n| Monetary penalty | Up to the gross income from the conduct, alone or with another sanction |\n\nDerek's 12 years as an enrolled agent do not change the effect of the sanction. Misappropriating money clients gave him for their taxes is one of Circular 230's examples of disreputable conduct.",
+      "followups": [
+        "Could OPR also impose a monetary penalty on Derek?",
+        "What other conduct counts as disreputable under Circular 230?",
+        "Can OPR penalize Derek's firm as well?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00903.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the sanctions the IRS Office of Professional Responsibility (OPR) may impose under Circular 230.\n\nThe idea: OPR polices who may practice before the IRS. Its sanctions range from a public warning to taking away the right to practice, and it can add a money penalty.\n\nThe rule: for incompetence, disreputable conduct, or a willful violation, OPR may impose:\n\n- **Censure:** a public reprimand; the practitioner keeps the right to practice.\n- **Suspension:** loss of the right to practice for a set period.\n- **Disbarment:** loss of the right to practice; the practitioner may ask for reinstatement after 5 years.\n- **Monetary penalty:** up to the gross income derived from the conduct, on the practitioner, the firm, or both, alone or with another sanction.\n\nDisreputable conduct includes misappropriating money a client gave the practitioner to pay its taxes, giving false or misleading information to the IRS, and willfully failing to file one's own return. A person who is suspended or disbarred also loses the limited practice rights that otherwise let family members and employees appear for a taxpayer.\n\nApplied here, Derek misappropriated his clients' tax money, which is disreputable conduct, and OPR chose disbarment. He loses the right to practice, may not represent even his spouse under the family rule, and may ask for reinstatement after 5 years.\n\nSee [Sanctions](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#sanctions).",
+      "followups": [
+        "What is the most OPR can impose as a monetary penalty?",
+        "How does censure differ from suspension?",
+        "Is willfully failing to file one's own return disreputable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00903.mcq-explain-choices": 1,
+    "MCQ-REG-00903.mcq-concept": 1
+  }
+}

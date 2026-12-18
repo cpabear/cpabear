@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00695",
+  "hash": "4293b8b0fa26",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00695.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. Section 291 takes 20% of the lesser of the building's gain or its depreciation, and here the gain is the smaller figure.\n\n**$12,000.** This is the answer. The building's adjusted basis is $1,000,000 - $400,000 = $600,000, so its gain is $660,000 - $600,000 = $60,000. Straight-line depreciation leaves no §1250 recapture, so §291 makes 20% of the lesser of the $60,000 gain or the $400,000 of depreciation ordinary: 20% × $60,000 = $12,000.\n\n**$20,000.** This applies the 20% to the land's gain as well: 20% × ($60,000 + $40,000) = $20,000. Land is not depreciable, so §291 reaches only the gain on the building. The land's $240,000 - $200,000 = $40,000 gain is all §1231 gain.\n\n**$60,000.** This makes the building's whole gain ordinary, as §1245 would for equipment. A building is §1250 property, and §291 makes only 20% of the depreciation-related gain ordinary.\n\n**$80,000.** This takes 20% of all $400,000 of depreciation. The base is the lesser of the gain or the depreciation, and the building's gain is only $60,000. Depreciation the sale did not recover cannot produce ordinary income.\n\nAfter the $12,000 of §291 income, the building's other $60,000 - $12,000 = $48,000 and the land's $40,000 are §1231 gain.",
+      "followups": [
+        "Why is the land's gain not subject to §291?",
+        "What if the building had sold for $1,500,000?",
+        "How would an individual treat this same building gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00695.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how §291 is measured when a corporation sells a building and its land together.\n\nIn plain English, §291 is about depreciation. It converts 20% of the gain that comes from past depreciation into ordinary income for a C corporation. Two things limit it: only depreciable property counts, so land is out, and only gain the sale actually produced counts, so the base can never exceed the building's own gain.\n\nThe rules:\n\n1. Split the sale price between the building and the land, and compute each gain separately.\n2. On the building, §1250 recapture is zero for straight-line depreciation.\n3. §291 ordinary income is **20%** of the lesser of the building's **gain** or its **depreciation** (less any §1250 recapture).\n4. The rest of the building's gain, and all of the land's, is §1231 gain.\n\n| Part | Gain | §291 ordinary income | §1231 gain |\n|---|---:|---:|---:|\n| Building ($660,000 - $600,000) | $60,000 | $12,000 | $48,000 |\n| Land ($240,000 - $200,000) | 40,000 | 0 | 40,000 |\n| Total | $100,000 | $12,000 | $88,000 |\n\nThe building's gain, $60,000, is far below its $400,000 of depreciation, so the gain sets the base: 20% × $60,000 = $12,000. That is why the answer is $12,000. See [Corporations: The §291 Add-On](/tcp/property-transactions/gains-and-losses-on-asset-disposition#corporations-the-291-add-on).",
+      "followups": [
+        "When is the depreciation the smaller figure instead?",
+        "Does §291 apply to an S corporation?",
+        "How does §1245 property sold by a corporation differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00695.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the building from the land.** The price splits $660,000 for the building and $240,000 for the land.\n2. **Building's adjusted basis.** $1,000,000 - $400,000 = $600,000.\n3. **Building's gain.** $660,000 - $600,000 = $60,000.\n4. **Check §1250 recapture.** Straight-line, so $0.\n5. **Find the §291 base.** The lesser of the $60,000 gain or the $400,000 of depreciation: $60,000.\n6. **Apply 20%.** 20% × $60,000 = $12,000 of ordinary income.\n7. **Leave the land alone.** The land's gain is $240,000 - $200,000 = $40,000, all §1231 gain, because land is not depreciable.\n\nAnswer: $12,000.\n\nOn a combined sale of land and building, compute the building's gain on its own before taking any percentage. The land's gain never enters §291.",
+      "followups": [
+        "What if Bear had sold the land at a loss?",
+        "What is Bear's total §1231 gain on the sale?",
+        "What if Bear had claimed accelerated depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00695.mcq-explain-choices": 2,
+    "MCQ-TCP-00695.mcq-concept": 2,
+    "MCQ-TCP-00695.mcq-steps": 2
+  }
+}

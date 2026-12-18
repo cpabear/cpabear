@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00053",
+  "hash": "e67adafa0838",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00053.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $270,000. Loss from discontinued operations has two parts, the division's operating loss and the impairment loss from writing it down to fair value less costs to sell, and the total is reported net of tax.\n\n**$120,000.** This reports only the operating loss, net of tax: $160,000 × 75%. It skips the write-down. A component held for sale is measured at the lower of its carrying amount or fair value less costs to sell, and that impairment loss is part of discontinued operations.\n\n**$232,500.** This measures the impairment at fair value without deducting the costs to sell: $1,500,000 - $1,350,000 = $150,000, so ($160,000 + $150,000) × 75% = $232,500. The write-down is to fair value less costs to sell, $1,300,000.\n\n**$270,000.** This is the answer. Fair value less costs to sell is $1,350,000 - $50,000 = $1,300,000, so the impairment loss is $1,500,000 - $1,300,000 = $200,000. With the $160,000 operating loss, the pretax loss is $360,000. The 25% tax benefit is $90,000, leaving $270,000.\n\n**$360,000.** This is the pretax total. Discontinued operations are reported net of their income tax effect.\n\nThe $900,000 of pretax income from continuing operations is there to distract. It is reported above discontinued operations and plays no part in the calculation.",
+      "followups": [
+        "What if fair value less costs to sell rose next quarter?",
+        "Does the division keep being depreciated after October 1?",
+        "Can the impairment loss be shown in the notes instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00053.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure the results of a discontinued operation that is held for sale at year-end.\n\nOnce a component is classified as held for sale, Bear expects to recover its cost by selling it, not by using it. So it is measured at the **lower of its carrying amount or fair value less costs to sell**, and any write-down is an impairment loss. That loss belongs in discontinued operations, alongside the component's own results.\n\nLoss from discontinued operations therefore has two parts, each reported net of tax:\n\n1. Income or loss from operations of the component for the period\n2. Gain or loss on disposal, including any impairment loss recognized when the component is classified as held for sale\n\n| Bear's restaurant division | Pretax | Net of 25% tax |\n|---|---:|---:|\n| Loss from operations | $160,000 | $120,000 |\n| Impairment loss ($1,500,000 - $1,300,000) | 200,000 | 150,000 |\n| **Loss from discontinued operations** | **$360,000** | **$270,000** |\n\nThe write-down:\n\n```journal\nDec 31, Year 2\nDr. Loss on impairment (discontinued operations)[lo] 200,000\nCr. Net assets of discontinued component[a] 200,000\n```\n\nThe total, $270,000, is reported below income from continuing operations. The impairment may be shown on the face of the income statement or disclosed in the notes. See [Measuring and Presenting the Results](/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results).",
+      "followups": [
+        "Why are costs to sell deducted from fair value?",
+        "What if fair value less costs to sell exceeded $1,500,000?",
+        "How would Bear present the two parts on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00053.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find fair value less costs to sell.** $1,350,000 - $50,000 = $1,300,000.\n2. **Compare it with the carrying amount.** $1,300,000 is below $1,500,000, so the division is written down. Impairment loss: $1,500,000 - $1,300,000 = $200,000.\n3. **Add the operating loss.** $160,000 + $200,000 = $360,000 pretax loss.\n4. **Apply the tax.** Tax benefit: $360,000 × 25% = $90,000. Net loss: $360,000 - $90,000 = $270,000.\n5. **Ignore continuing operations.** The $900,000 is reported above discontinued operations and does not change this figure.\n\nLoss from discontinued operations, net of tax: $270,000.\n\nOn the exam, for any component held for sale at year-end, compare fair value less costs to sell with the carrying amount. Forgetting the costs to sell is the mistake behind the $232,500 choice.",
+      "followups": [
+        "What is Bear's net income for Year 2?",
+        "How much income tax expense goes with continuing operations?",
+        "What if the costs to sell were $200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00053.mcq-explain-choices": 1,
+    "MCQ-FAR-00053.mcq-concept": 1,
+    "MCQ-FAR-00053.mcq-steps": 1
+  }
+}

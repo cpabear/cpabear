@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00927",
+  "hash": "124116d3f28a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00927.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the VendorBankAccounts table with AddedOn and ApprovedBy. It records, for every account, when it was added and who approved it, which is the evidence needed to catch an unapproved change of bank details.\n\n**Declaring TaxID as NOT NULL and UNIQUE.** This closes a different finding: it refuses a second vendor record with the same TIN, such as Tundra Supply's two records. It stores nothing about when an account was added or who approved it.\n\n**A VendorBankAccounts table with AddedOn and ApprovedBy.** This is the answer. The original BankAccount1 and BankAccount2 fields are a repeating group that breaks first normal form, and they leave nowhere to record each account's history. The new table holds one row per account, keyed by VendorID and AccountNumber, with both AddedOn and ApprovedBy required. A query can then list every account whose approver is not the treasurer, or that was added just before a large payment.\n\n**A Buyers table with each buyer's ApprovalLimit.** This cures the transitive dependency of BuyerName on BuyerID and supports the approval policy for purchase orders of $15,000 or more. It has nothing to do with who approves changes to vendors' bank details.\n\n**A foreign key from POLines to PurchaseOrders.** This keeps every PO line attached to an existing order, which becomes possible once PONumber is declared the primary key. It does not touch vendor bank accounts.\n\nEach feature of the corrected design closes one finding, and only VendorBankAccounts addresses bank account changes.",
+      "followups": [
+        "Why can't the original design hold a third bank account?",
+        "How would a test of vendor and employee accounts work?",
+        "What else should Polar do about the shared TIN?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00927.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how fixing a first normal form problem can also create audit evidence, using the solution to Polar Inc.'s purchasing database example.\n\nIn plain English, storing bank accounts in numbered columns (BankAccount1, BankAccount2) caps how many accounts a vendor can have and leaves no place to say when each account appeared or who approved it. A fraudster who changes a vendor's bank details to divert payments leaves no trail.\n\nThe rule: a table is in **first normal form** only if it has no repeating groups. The fix for a repeating group is a child table with one row per item. Here, the child table can also carry facts about each account: the date it was added and who approved it.\n\nApplied to Polar: the corrected design's VendorBankAccounts table holds one row per account, keyed by VendorID and AccountNumber, with AddedOn and ApprovedBy both required. The dictionary says the treasurer must approve bank account changes, so the auditor can query for accounts whose approver is not the treasurer and look closely at accounts added shortly before large payments. Tests that compare vendor accounts with employee accounts also read one column instead of two, so none is missed, such as Tundra Supply's second account, 4004-58.\n\nSee [Solution](/isc/data-management/normalization-and-database-review#solution).",
+      "followups": [
+        "What fixes the duplicate Tundra Supply vendor records?",
+        "Why confirm the genuine bank account through a known contact?",
+        "What does the Buyers table fix in the corrected design?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00927.mcq-explain-choices": 1,
+    "MCQ-ISC-00927.mcq-concept": 1
+  }
+}

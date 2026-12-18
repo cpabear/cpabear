@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00734",
+  "hash": "ca8693b7647c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00734.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. A donee takes over the donor's basis, and with it the donor's depreciation, so recapture counts the depreciation both of them claimed.\n\n**$0.** This treats the gift like a transfer at death, which wipes out the earlier depreciation. A gift does not reset basis: Jamie took her father's adjusted basis, and the recapture built into it came along.\n\n**$7,000.** This is the draft's figure, which recaptures only Jamie's own depreciation and calls the other $13,000 §1231 gain. Her basis reflects her father's $48,000 of depreciation too, so recapture counts it.\n\n**$20,000.** This is the answer. Jamie's basis started at her father's $60,000 - $48,000 = $12,000; the skid steer was worth $30,000 at the gift, more than that, so the dual basis rule does not apply. Her own $7,000 of depreciation brings basis to $5,000, and the $25,000 sale produces a $20,000 gain. The depreciation reflected in that basis is $48,000 + $7,000 = $55,000, more than the gain, so all $20,000 is §1245 ordinary income.\n\n**$55,000.** This recaptures all of the depreciation she and her father claimed. Recapture is the lesser of the depreciation or the gain, and the gain is only $20,000.\n\nThe $30,000 value at the time of the gift does not enter the computation. It matters only to confirm that the donor's basis carries over.",
+      "followups": [
+        "What if the skid steer had been worth $10,000 at the gift?",
+        "Why does the gift itself trigger no recapture?",
+        "What records should the reviewer request from Jamie's father?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00734.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a gift carries the donor's history to the donee, including recapture.\n\nA gift does not reset anything. The donee takes the donor's adjusted basis and holding period, and since that basis was reduced by the donor's depreciation, the donor's depreciation comes along too. The gift itself triggers no recapture, but when the donee sells, §1245 recaptures the depreciation that both of them claimed, up to the gain. (If the property had been worth less than the donor's basis at the time of the gift, a loss would be measured from that lower value under the dual basis rule. Here the $30,000 value exceeds the $12,000 basis.)\n\n| Jamie's skid steer | Amount |\n|---|---:|\n| Father's cost | $60,000 |\n| Father's depreciation | (48,000) |\n| Jamie's starting basis | $12,000 |\n| Jamie's depreciation | (7,000) |\n| Adjusted basis at sale | $5,000 |\n| Gain on a $25,000 sale | $20,000 |\n| Depreciation reflected in basis: $48,000 + $7,000 | $55,000 |\n\nRecapture is the lesser of $20,000 or $55,000, so the whole $20,000 is ordinary income, computed in Form 4797, Part III. The draft started the skid steer's history at the gift and found only $7,000.\n\nInheritance is the contrast: a transfer at death erases the decedent's depreciation. The answer is $20,000. See [Inherited and Gifted Property](/tcp/property-transactions/how-to-review-asset-disposition-schedules#inherited-and-gifted-property).",
+      "followups": [
+        "How would recapture differ if Jamie had inherited the loader?",
+        "Does Jamie's holding period include her father's?",
+        "Why do the donee's own records miss the recapture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00734.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the donor's adjusted basis.** $60,000 - $48,000 = $12,000.\n2. **Check the dual basis rule.** The $30,000 value at the gift is above $12,000, so the donor's basis carries over for gain and loss alike.\n3. **Subtract the donee's depreciation.** $12,000 - $7,000 = $5,000.\n4. **Compute the gain.** $25,000 - $5,000 = $20,000.\n5. **Total the depreciation reflected in basis.** Father's $48,000 + Jamie's $7,000 = $55,000.\n6. **Apply the §1245 limit.** Lesser of the $20,000 gain or the $55,000 of depreciation: $20,000 of ordinary income, and no §1231 gain.\n\nAnswer: $20,000.\n\nThe draft's total gain was right; only its split was wrong. On the exam, when a gift is involved, ask whose depreciation sits inside the basis you just computed.",
+      "followups": [
+        "What if Jamie had sold the loader for $70,000?",
+        "Where does the donee get the donor's depreciation figures?",
+        "Would §179 expensing by her father also be recaptured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00734.mcq-explain-choices": 2,
+    "MCQ-TCP-00734.mcq-concept": 2,
+    "MCQ-TCP-00734.mcq-steps": 2
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01184",
+  "hash": "c02a1e3a0f31",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01184.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to take no action, since the report disclaims any duty to update. An examination report on a forecast states that the practitioner has no responsibility to update the report for events and circumstances occurring after its date, and the customer's departure in March, Year 4, is exactly such an event.\n\n**Reissue the report with an adverse opinion on the forecast.** The opinion addressed two things as of November 16, Year 3: whether the forecast was presented in accordance with the AICPA's guidelines, and whether the assumptions provided a reasonable basis for it. A customer leaving months later does not change that evaluation, and the firm has no duty to revisit it.\n\n**Notify the lenders that the report should no longer be used.** Steps to prevent further reliance on a report are for facts that existed at the report date and come to light later. The customer's departure did not exist on November 16; it happened afterward.\n\n**Take no action, since the report disclaims any duty to update.** This is the answer. The report never promised the forecast would be achieved. It warned that \"there will usually be differences between the forecasted and actual results, because events and circumstances frequently do not occur as expected, and those differences may be material,\" and it stated that the practitioner has no responsibility to update it.\n\n**Add a paragraph to the report describing the customer's departure.** That would be updating the report for a later event, which the report says the firm will not do. Its caveat already tells readers that actual results usually differ from the forecast, possibly materially.",
+      "followups": [
+        "What does the opinion on a forecast actually cover?",
+        "What if the customer had left before November 16?",
+        "Can a forecast be reviewed instead of examined?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01184.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an examination of a forecast promises, and for how long. A forecast is management's best estimate of the future, and the future rarely goes as planned. So the practitioner does not vouch for the results. It vouches for the presentation and the reasonableness of the assumptions, as of the report date, and says so.\n\nAn examination report on a forecast under AT-C 305 and AT-C 205 differs from the chapter's emissions report in two ways:\n\n- **The opinion** covers whether the forecast is presented, in all material respects, in accordance with the guidelines for the presentation of a forecast established by the AICPA, and whether the underlying assumptions provide a reasonable basis for management's forecast. It does not say the forecast will be achieved.\n- **The caveat and the update disclaimer:** \"There will usually be differences between the forecasted and actual results, because events and circumstances frequently do not occur as expected, and those differences may be material.\" The report also states that the practitioner has no responsibility to update it for events and circumstances occurring after its date.\n\nHoneycomb & Hollow's opinion was dated November 16, Year 3. Bear's largest customer left in March, Year 4, an event after the report date that makes actual results fall short. The report already warned that results would differ and disclaimed any duty to update, so the firm takes no action. See [Examination Report on a Forecast](/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report-on-a-forecast).",
+      "followups": [
+        "How does a projection's opinion differ from a forecast's?",
+        "Who may use an examined forecast?",
+        "Does the caveat appear in every forecast examination report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01184.mcq-explain-choices": 1,
+    "MCQ-AUD-01184.mcq-concept": 1,
+    "MCQ-AUD-01184.mcq-remember": 1
+  }
+}

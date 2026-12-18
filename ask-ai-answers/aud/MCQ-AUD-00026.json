@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00026",
+  "hash": "f6d0bfa5d5c3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00026.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is nothing further, since the method is acceptable. The first step under the subordination of judgment interpretation is to ask whether the supervisor's position is an acceptable alternative that does not materially misrepresent the facts. Straight-line depreciation is acceptable under GAAP for this equipment and does not materially misrepresent Panda's results, so the threat is at an acceptable level.\n\n**Nothing further, since the method is acceptable.** This is the answer. A difference in preference between two acceptable methods is not a material misrepresentation, and going along with the supervisor's acceptable choice is not subordinating her judgment.\n\n**Raise her preference with the CFO and the audit committee.** Escalation to higher levels comes only after the member concludes that the supervisor's position would result in a material misrepresentation and a discussion with the supervisor has not resolved it. Neither is the case here.\n\n**Tell the company's external auditor about the disagreement.** Communicating with third parties is considered only at the end of the sequence, when a material misrepresentation remains unresolved after escalation within the company.\n\n**Document the disagreement and consider leaving the company.** These are also last-step measures for an unresolved material misrepresentation. A choice between two acceptable methods never reaches them.\n\nHer reason for preferring double-declining-balance, that it better matches the equipment's usage, may be a sound accounting view. But the interpretation asks whether the supervisor's choice misrepresents the facts, not whether hers is better.",
+      "followups": [
+        "What if straight-line would materially misstate Panda's results?",
+        "Does she still have to raise it with her supervisor?",
+        "Which Code rule forbids subordinating her judgment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00026.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first step of the subordination of judgment interpretation, the step that screens out ordinary disagreements.\n\nThe Integrity and Objectivity Rule forbids a member to subordinate his or her judgment to others. For a member in business, that means not going along with a supervisor's accounting that the member believes is materially wrong. But accounting often allows more than one acceptable answer, and a member whose supervisor picks a different acceptable method has not been asked to compromise her integrity.\n\nSo the interpretation begins with a filter:\n\n| The supervisor's position | What the member does |\n|---|---|\n| An acceptable alternative that does not materially misrepresent the facts | Nothing further; the threat is at an acceptable level |\n| Would result in a material misrepresentation | Discuss it with the supervisor, take it to higher levels, and if it is still unresolved, consider documenting it, leaving, communicating with third parties, and consulting counsel |\n\nAt Panda, the supervisor insists on straight-line depreciation, which is acceptable under GAAP for the equipment and does not materially misrepresent Panda's results. The staff accountant's preference for double-declining-balance may be reasonable, but the case stops at the first row, so she does nothing further. See [Members in Business: Disagreeing With a Supervisor](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#members-in-business-disagreeing-with-a-supervisor).",
+      "followups": [
+        "How would the steps run if straight-line were misleading?",
+        "Who counts as the appropriate higher levels at Panda?",
+        "Does the rule bind members in business as well?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00026.mcq-explain-choices": 1,
+    "MCQ-AUD-00026.mcq-concept": 1,
+    "MCQ-AUD-00026.mcq-remember": 1
+  }
+}

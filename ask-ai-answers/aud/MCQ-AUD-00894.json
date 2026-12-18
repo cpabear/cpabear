@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00894",
+  "hash": "48cbce6de9ce",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00894.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is pervasive, because it affects a substantial portion of the statements. An effect confined to specific accounts is still pervasive if it represents a substantial portion of the financial statements, and an understatement equal to 40% of Bear's reported total assets does.\n\n**Not pervasive, because it is confined to specific accounts.** Confinement settles only the first of three tests. An effect is pervasive if it is not confined to specific elements, accounts, or items; if it is confined but represents a substantial portion of the statements; or, for a disclosure, if it is fundamental to users' understanding. Bear's misstatement fails the first test but meets the second, and one is enough.\n\n**Pervasive, because it affects a substantial portion of the statements.** This is the answer. The error touches only the investment account and the related income statement line, but the understatement equals 40% of total assets, a substantial portion of the statements. The problem is a misstatement that Bear refuses to correct, and its effect is material and pervasive, so the auditor would express an adverse opinion.\n\n**Not pervasive, because the auditor has sufficient appropriate evidence.** Having the evidence answers a different question: it tells the auditor the problem is a misstatement rather than a scope limitation. It says nothing about how far the effect reaches.\n\n**Pervasive, because every misstatement of net income is pervasive.** Pervasiveness depends on how far the effect reaches, not on which line it touches. A misstatement of net income confined to one minor item can be material but not pervasive.\n\nThe 70% figure is a distraction if read as the test. It is the size of the account, not of the error. What counts is the misstatement itself: had the equity-method amount been close to cost, the same error in the same account could have been material but not pervasive.",
+      "followups": [
+        "What if the understatement were only 3% of assets?",
+        "How would the answer change if this were a scope limitation?",
+        "What does the Basis for Adverse Opinion section include here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00894.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes the effect of a problem pervasive, the second of the two questions behind every modified opinion. The first asks what the problem is: the statements are materially misstated, or the auditor could not obtain sufficient appropriate evidence. The second asks how big it is:\n\n| | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Statements are materially misstated | Qualified opinion | Adverse opinion |\n| Auditor could not obtain sufficient appropriate evidence | Qualified opinion | Disclaimer of opinion |\n\nIn plain English, a pervasive effect is one that reaches the statements as a whole rather than one corner of them. The rule gives three ways to get there. An effect is pervasive if it is:\n\n1. Not confined to specific elements, accounts, or items\n2. Confined to specific items, but a substantial portion of the financial statements\n3. For a disclosure, fundamental to users' understanding of the statements\n\nThe second path is the one candidates forget. An error can sit in a single account and still be pervasive if it is large enough relative to the statements as a whole.\n\nBear's case runs through both questions. The auditor has the evidence it needs, and Bear refuses to correct the error, so the problem is a misstatement. The misstatement is confined to the investment account and one income statement line, so the first path does not apply. But the understatement equals 40% of Bear's reported total assets, which is a substantial portion of the statements, so the second path does. The size of the misstatement decides it, not the size of the account. The effect is pervasive, and a material, pervasive misstatement leads to an adverse opinion. See [Modified Opinions](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#modified-opinions).",
+      "followups": [
+        "Can a single omitted disclosure make the effect pervasive?",
+        "What does an adverse opinion say about the statements?",
+        "How does a disclaimer differ from an adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00894.mcq-explain-choices": 2,
+    "MCQ-AUD-00894.mcq-concept": 2,
+    "MCQ-AUD-00894.mcq-remember": 2
+  }
+}

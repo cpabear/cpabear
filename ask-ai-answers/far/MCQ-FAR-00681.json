@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00681",
+  "hash": "b13984ee6767",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00681.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $75,000; $0. The customer's suit is a loss contingency that existed at year-end, so its resolution adjusts Year 1. Bear's patent suit is a gain contingency, recognized only when realized, and it was realized in Year 2.\n\n**$50,000; $0.** The gain is handled correctly, but the loss is left at the original accrual. The court order is evidence about an obligation that existed at year-end, so Bear raises its Year 1 loss by $25,000 to $75,000.\n\n**$50,000; $200,000.** This reverses the two rules. It leaves the loss contingency unadjusted and recognizes the gain contingency in Year 1. The customer's suit adjusts Year 1; the patent settlement is a gain realized in Year 2.\n\n**$75,000; $0.** This is the answer. The court order confirms a Year 1 loss of $75,000, a recognized subsequent event. The patent settlement is disclosed in the Year 1 statements, and the $200,000 gain is recognized in Year 2.\n\n**$75,000; $200,000.** The loss is right, but this also recognizes the patent settlement in Year 1. A gain contingency is recognized only when it is realized, and the settlement came after year-end.\n\nCounsel's year-end view that Bear would probably win about $150,000 is there to distract: however probable, a gain contingency is not recognized before it is realized.",
+      "followups": [
+        "Why are gain and loss contingencies treated differently?",
+        "How does Bear disclose the patent settlement?",
+        "What if Bear had been the defendant in the patent suit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00681.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one-sided limit on recognized subsequent events: a lawsuit settled after year-end adjusts the statements only when the company is the defendant.\n\n**Defendant: a loss contingency.** Bear's customer sued over a product failure in November, Year 1, so the obligation existed at the balance sheet date. The February court order is better evidence of its amount, a recognized (Type I) event. Bear raises its $50,000 accrual by $25,000:\n\n```journal\nDec 31, Year 1\nDr. Loss from litigation[lo] 25,000\nCr. Estimated liability[l] 25,000\n```\n\n**Plaintiff: a gain contingency.** Bear's patent suit also existed at year-end, but gain contingencies are not recognized until they are realized. A settlement reached after year-end is realized after year-end, so Bear records no receivable and no gain in Year 1. It discloses the settlement and recognizes the $200,000 gain in Year 2.\n\nThe asymmetry comes from ASC 450: reflecting a gain contingency in the statements might recognize income before it is realized, while a loss that existed at year-end belongs in the year-end statements once its amount is known. That is why counsel's view at year-end that a win was probable does not change the answer.\n\nYear 1 shows a $75,000 litigation loss and no litigation gain. See [Gain Contingencies Resolved After Year-End](/far/special-topics-and-transactions/subsequent-events#gain-contingencies-resolved-after-year-end).",
+      "followups": [
+        "What if the competitor had agreed to pay in December, Year 1?",
+        "What litigation liability does Bear report at year-end?",
+        "What will Bear's Year 2 income statement show for the suits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00681.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the customer's suit.** Bear is the defendant, and the product failure happened in November, Year 1. It is a loss contingency that existed at year-end, so the February court order is a recognized event.\n2. **Compute the Year 1 loss.** The court ordered $75,000, and the draft accrued $50,000, so Bear adds $75,000 - $50,000 = $25,000. The Year 1 litigation loss is $75,000.\n3. **Classify the patent suit.** Bear is the plaintiff, so it is a gain contingency, recognized only when realized.\n4. **Find when it was realized.** The competitor agreed to pay in February, Year 2, so the gain belongs to Year 2. The Year 1 litigation gain is $0, and counsel's $150,000 estimate does not change that.\n5. **Answer in the order asked.** Loss, then gain: $75,000; $0.\n\nOn the exam, first ask which side of each suit the company is on. Defendant: adjust. Plaintiff: disclose and wait.",
+      "followups": [
+        "When does Bear record the $200,000 gain?",
+        "What if the court had ordered Bear to pay only $40,000?",
+        "How would a suit over a January accident be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00681.mcq-explain-choices": 1,
+    "MCQ-FAR-00681.mcq-concept": 1,
+    "MCQ-FAR-00681.mcq-steps": 1
+  }
+}

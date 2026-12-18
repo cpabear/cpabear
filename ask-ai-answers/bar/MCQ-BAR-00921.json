@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00921",
+  "hash": "b508e16ec1b0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00921.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"In the fiduciary fund statements, with the city's own fiduciary funds.\" A fiduciary component unit is reported in the statement of fiduciary net position and the statement of changes in fiduciary net position, together with the primary government's own fiduciary funds.\n\n**In its own column in the government-wide statements, as a discretely presented unit.** Discrete presentation applies to component units that are not fiduciary. A fiduciary component unit is never included in the government-wide statements, because its resources belong to the plan's members.\n\n**In the fiduciary fund statements, with the city's own fiduciary funds.** This is the answer. The retirement system is part of Bear City's reporting entity, and it is fiduciary, so it joins the city's own fiduciary funds in the two fiduciary statements.\n\n**In the governmental fund statements, as a blended component unit.** Blending treats a component unit's resources as the primary government's own. The plan's resources are held for its members, so they are reported only in the fiduciary statements.\n\n**In the notes only, because the plan is legally separate from the city.** Legal separation does not keep a component unit out of the statements. The plan is part of the reporting entity, so it is reported in the statements, not just disclosed.",
+      "followups": [
+        "Is the retirement system ever in the government-wide statements?",
+        "What columns do the fiduciary statements present?",
+        "How is a non-fiduciary component unit reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00921.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where a fiduciary component unit is reported.\n\nThe idea: a legally separate pension plan can still be part of a government's reporting entity, as a component unit. But its resources belong to the plan's members, not to the government, so it is reported the way the government's own fiduciary funds are: only in the fiduciary fund statements, never in the government-wide statements.\n\nThe rule: fiduciary funds present exactly two statements, with a column for each fiduciary fund type, and any fiduciary component units are reported in them together with the primary government's own fiduciary funds.\n\n| Statement | What it shows |\n|---|---|\n| Statement of fiduciary net position | Assets, deferred outflows, liabilities, deferred inflows, and net position at the end of the period |\n| Statement of changes in fiduciary net position | Additions to and deductions from net position during the period |\n\nThe Bear City Employees' Retirement System is legally separate, administered through a qualifying trust, and a fiduciary component unit. So it is not discretely presented, not blended, and not left to the notes: it appears in the city's statement of fiduciary net position and statement of changes in fiduciary net position, with the city's own fiduciary funds. See [Required Financial Statements](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#required-financial-statements).",
+      "followups": [
+        "What are a pension plan's additions and deductions?",
+        "What net position caption does a pension plan use?",
+        "Why are fiduciary inflows not called revenues?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00921.mcq-explain-choices": 1,
+    "MCQ-BAR-00921.mcq-concept": 1,
+    "MCQ-BAR-00921.mcq-remember": 1
+  }
+}

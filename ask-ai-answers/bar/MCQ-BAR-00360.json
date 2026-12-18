@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00360",
+  "hash": "6ec120ca555d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00360.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. Under the conservative strategy, Polar borrows the full $3,000,000 peak long term and pays interest on it all year, then earns some of it back by investing the funds it does not need between peaks: $210,000 - $60,000 = $150,000.\n\n**$75,000.** This is the matching strategy's cost: it borrows only the average seasonal need, $1,500,000, short term at 5%, so $1,500,000 × 5% = $75,000. The conservative strategy does not use the bank at all.\n\n**$105,000.** This charges the 7% long-term rate on only the average need: $1,500,000 × 7% = $105,000. Under the conservative strategy, the long-term debt covers the full $3,000,000 peak all year, so Polar pays 7% on all of it.\n\n**$150,000.** This is the answer. Interest is $3,000,000 × 7% = $210,000. The unused funds are $3,000,000, $2,000,000, $0, and $1,000,000 in the four quarters, an average of $1,500,000, which earns $1,500,000 × 4% = $60,000 in Treasury bills. Net cost: $210,000 - $60,000 = $150,000.\n\n**$210,000.** This is the gross interest. It leaves out the $60,000 Polar earns on Treasury bills between peaks.\n\nThe conservative plan costs $75,000 more than matching, in two parts: borrowing at 7% to hold Treasury bills that earn 4% costs 3% × $1,500,000 = $45,000, and paying 7% rather than 5% on the average seasonal need costs 2% × $1,500,000 = $30,000. What the extra cost buys is freedom from refinancing risk.",
+      "followups": [
+        "When is the conservative strategy's extra cost worth paying?",
+        "What if Treasury bills earned 5% instead of 4%?",
+        "How does this compare with Panda's conservative plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00360.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the conservative strategy costs and why.\n\nThe idea: a conservative company does not want to depend on a bank at its busiest time. So it raises enough long-term money to cover its highest seasonal need and keeps it all year. Between peaks, the money it does not need sits in Treasury bills. It pays the long-term rate on the whole peak and earns the lower Treasury bill rate on the part it is not using.\n\nThe rule: net interest cost = long-term interest on the peak - Treasury bill income on the average unused funds.\n\n| Quarter | Seasonal need | Unused funds |\n|---|---:|---:|\n| First | $0 | $3,000,000 |\n| Second | 1,000,000 | 2,000,000 |\n| Third | 3,000,000 | 0 |\n| Fourth | 2,000,000 | 1,000,000 |\n| Average | $1,500,000 | $1,500,000 |\n\nPolar pays $3,000,000 × 7% = $210,000 and earns $1,500,000 × 4% = $60,000, so its net cost is $150,000.\n\nThe matching strategy would borrow the average $1,500,000 short term at 5%, for $75,000. The conservative plan costs twice as much because it pays a long-term rate on money it holds idle part of the year, and earns less on that money than it pays. In exchange, Polar never has to borrow from a bank to fund its peak, so it carries no refinancing risk. Higher cost for lower risk is the conservative strategy in one line, and it is why the answer is $150,000. See [Comparing the Three Strategies at Panda Industries](/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries).",
+      "followups": [
+        "Why does the conservative strategy have the lowest return on equity?",
+        "How does the conservative strategy affect the current ratio?",
+        "What would matching cost if bank rates rose to 7%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00360.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Interest on the long-term debt.** The conservative strategy borrows the full peak for the whole year: $3,000,000 × 7% = $210,000.\n2. **Unused funds each quarter.** Peak minus that quarter's need: $3,000,000 - $0 = $3,000,000; $3,000,000 - $1,000,000 = $2,000,000; $3,000,000 - $3,000,000 = $0; $3,000,000 - $2,000,000 = $1,000,000.\n3. **Average unused funds.** ($3,000,000 + $2,000,000 + $0 + $1,000,000) ÷ 4 = $1,500,000. A shortcut: peak minus average need, $3,000,000 - $1,500,000.\n4. **Treasury bill income.** $1,500,000 × 4% = $60,000.\n5. **Net interest cost.** $210,000 - $60,000 = $150,000.\n\nThe answer is $150,000.\n\nThe 5% bank rate does not enter the conservative strategy's cost; it is there for the comparison with matching, which would pay $1,500,000 × 5% = $75,000. On the exam, check which strategy the question asks about before picking up a rate.",
+      "followups": [
+        "What if Treasury bills earned only 2%?",
+        "How much more does conservative cost than matching here?",
+        "Does the conservative strategy carry any interest rate risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00360.mcq-explain-choices": 1,
+    "MCQ-BAR-00360.mcq-concept": 1,
+    "MCQ-BAR-00360.mcq-steps": 1
+  }
+}

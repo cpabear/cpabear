@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01402",
+  "hash": "c080c985c2ea",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01402.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is private-purpose trust fund; excluded. Unclaimed property belongs to its owners, not the county, so holding it is a fiduciary activity; the irrevocable trust makes the fund a trust fund; and fiduciary funds are left out of the government-wide statements.\n\n**Private-purpose trust fund; excluded.** This is the answer. The county holds the property for its owners, individuals outside the government, in an irrevocable trust whose assets are protected from the county's creditors. A private-purpose trust fund reports trust arrangements that benefit individuals, private organizations, or other governments, and escheat property held for its owners is the usual example. Because the resources belong to others, the fund appears only in the fiduciary fund statements.\n\n**Private-purpose trust fund; included.** The fund is right, but the government-wide statements show the governmental and business-type activities of the county itself. Fiduciary resources cannot support the county's programs, so they are excluded.\n\n**Permanent fund; included.** A permanent fund also invests resources it must keep intact, which makes it the natural confusion. But a permanent fund holds the government's own resources, such as a donor's gift whose earnings support its programs or its residents. Unclaimed property is not the county's: it belongs to the owners who may claim it. Had a donor given the county $800,000 to keep intact, a permanent fund would be right, even if the earnings paid for another government's equipment or for scholarships, because under GASB 84 a gift the county receives is never a fiduciary activity.\n\n**Custodial fund; excluded.** The exclusion is right, but a custodial fund holds resources for others that are not held in a qualifying trust, such as taxes collected for another government. These resources are in an irrevocable trust protected from the county's creditors, so they go in a trust fund.\n\n| Resources | Whose are they? | Fund | Government-wide |\n|---|---|---|---|\n| A donor's gift, principal kept intact | The county's | Permanent fund | Included |\n| Unclaimed property, in a qualifying trust | The owners' | Private-purpose trust fund | Excluded |\n| Taxes collected for others, no trust | Other governments' | Custodial fund | Excluded |",
+      "followups": [
+        "Which fund reports a donated scholarship endowment?",
+        "How does an investment trust fund differ from this?",
+        "What does CIPPOE stand for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01402.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how a fiduciary fund is chosen and where it is reported.\n\nIn plain English, when a government holds resources that belong to someone else, it acts as a trustee, not as the owner. Those resources go in fiduciary funds, and because they are not the government's to use, they stay out of the statements that show the government's own activities.\n\nThe rule: fiduciary funds report resources the government holds in a trust or custodial capacity for others, and they are excluded from the government-wide statements. Among them, a private-purpose trust fund reports trust arrangements whose principal and income benefit individuals, private organizations, or other governments, such as escheat property held in trust for its owners. A custodial fund holds resources for others outside a qualifying trust. A permanent fund looks similar to a trust, with resources invested and kept intact, but it is a governmental fund because it holds the government's own resources. That is why a gift never goes in a private-purpose trust fund: under GASB 84, a donation the government receives is a voluntary nonexchange transaction, which is never a fiduciary activity.\n\nApplied to Grizzly County: the unclaimed property belongs to its owners, and the county holds it in an irrevocable trust protected from its creditors. That is a private-purpose trust fund, reported only in the fiduciary fund statements and excluded from the government-wide statements.\n\nThe fund types are listed in [Fiduciary Funds (CIPPOE)](/far/specialized-reporting/governmental-accounting#fiduciary-funds-cippoe), and the contrast with a permanent fund is in [Choosing the Right Fund](/far/specialized-reporting/governmental-accounting#choosing-the-right-fund).",
+      "followups": [
+        "What basis of accounting does a private-purpose trust fund use?",
+        "When is a custodial fund the right choice?",
+        "Why is a donated scholarship fund not a trust fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01402.mcq-explain-choices": 2,
+    "MCQ-FAR-01402.mcq-concept": 2,
+    "MCQ-FAR-01402.mcq-remember": 1
+  }
+}

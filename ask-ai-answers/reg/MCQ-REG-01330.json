@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01330",
+  "hash": "ab393acfbcec",
+  "answers": [
+    {
+      "id": "MCQ-REG-01330.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the manufacturer with its plant in State M and its customers elsewhere. A single sales factor apportions income by the sales ratio alone, so it lowers the share of a company whose property and payroll are in the state but whose customers are not.\n\n**Manufacturer with its plant in State M.** This is the answer. Its State M property and payroll factors are high, and its sales factor is low. Under equal weighting, the high factors pull its average up; under a single sales factor, only the low sales ratio counts, so its State M percentage, and its tax, fall.\n\n**Retailer with everything in State M.** All three of its factors are 100%. Any formula apportions 100% of its income to State M, so the change does nothing for it. The mistake is thinking that every in-state business gains from the change.\n\n**Distributor at 30% across the board.** With every factor at 30%, the average is 30% and the sales factor alone is 30%. Its share does not change. The weights matter only when the factors differ.\n\n**Manufacturer with its plant elsewhere.** Its State M sales factor is high, and its property and payroll factors are low. A single sales factor drops the low factors, so its State M percentage rises, and it pays more. This choice reverses the effect.\n\nThe pattern to remember: a sales-heavy formula shifts tax toward the states where customers are and away from the states where factories and employees are, which is why states use it to attract in-state investment.",
+      "followups": [
+        "How does a double-weighted sales factor formula work?",
+        "Which formula favors a company selling into State M from elsewhere?",
+        "How is a sale of goods assigned to a state?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01330.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why states move from an equally weighted three-factor formula to a sales-heavy or single sales factor formula, and who wins and who loses.\n\nThe idea: the three factors measure different kinds of activity in a state. Property and payroll measure where a company makes things; sales measure where its customers are. Changing the weights changes which kind of activity drives the tax.\n\nThe rule: an equally weighted formula averages the property, payroll, and sales factors. A double-weighted formula counts sales twice and divides by four. A single sales factor uses the sales ratio alone. A sales-heavy formula shifts tax toward the states where a company's customers are and away from the states where its factories and employees are, which is why states use it to attract in-state investment.\n\nApplied to the four companies: the State M manufacturer that sells elsewhere has high property and payroll factors but a low sales factor, so switching to sales alone lowers its State M percentage and tax. The retailer with everything in State M has 100% in every factor, and the distributor has 30% in every factor, so neither changes. The out-of-state manufacturer selling into State M has a high sales factor and low property and payroll factors, so its State M tax rises.\n\nThe chapter's [Comprehensive example](/reg/taxation-of-entities/state-and-local-taxation#comprehensive-example) shows the three formulas side by side, and [Weighted and single sales factor formulas](/reg/taxation-of-entities/state-and-local-taxation#weighted-and-single-sales-factor-formulas) explains the shift.",
+      "followups": [
+        "How do the formulas compare in the comprehensive example?",
+        "How is a double-weighted apportionment percentage computed?",
+        "Where are sales of goods assigned in the sales factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01330.mcq-explain-choices": 1,
+    "MCQ-REG-01330.mcq-concept": 1
+  }
+}

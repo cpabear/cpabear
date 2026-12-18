@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00966",
+  "hash": "521435f438dc",
+  "answers": [
+    {
+      "id": "MCQ-REG-00966.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,000. Kodiak recovers compensatory damages for the extra cost of the substitute repair plus consequential damages for the lost profit, which Cub could foresee, but no punitive damages.\n\n**$6,000.** This is the compensatory part alone: $26,000 - $20,000. It leaves out the $15,000 lost profit. Consequential damages are recoverable when they were reasonably foreseeable when the contract was made, and Kodiak told Cub about the order at that time.\n\n**$21,000.** This is the answer: $6,000 of extra repair cost plus $15,000 of foreseeable lost profit. Kodiak also met its duty to mitigate: it hired the cheapest firm available at once, and no firm could have finished in time to save the order.\n\n**$31,000.** This adds the $10,000 of punitive damages. Punitive damages are generally not available for breach of contract. They are possible only when the breach also involves a tort such as fraud, and Cub simply refused to do the job.\n\n**$41,000.** This counts the full $26,000 paid to the substitute plus the $15,000 lost profit. Kodiak would have paid Cub $20,000 for the same overhaul, so only the extra $6,000 is a loss caused by the breach.\n\n| Item | Recoverable? | Amount |\n|---|---|---|\n| Extra cost of substitute ($26,000 - $20,000) | Yes, compensatory | $6,000 |\n| Lost profit on the order | Yes, foreseeable when contracting | $15,000 |\n| Punitive damages | No, no tort | $0 |\n| Total | | $21,000 |",
+      "followups": [
+        "What if Cub had not known about the customer's order?",
+        "What if Kodiak had hired a $30,000 firm instead?",
+        "When is a liquidated damages clause enforceable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00966.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how damages for breach of contract are measured, and the limits on them.\n\nThe idea: contract damages aim to give the injured party the benefit of its bargain, no more and no less. They are not meant to punish the party who breached.\n\nThe rule: **compensatory damages** put the injured party where it would have been if the contract had been performed. **Consequential damages**, losses that flow from the breach, are recoverable only if they were **reasonably foreseeable** when the contract was made. The injured party must **mitigate**, taking reasonable steps to limit its losses. **Punitive damages** are generally not available for breach of contract; they are possible only when the breach also involves a tort such as fraud.\n\nApplied here: had Cub performed, Kodiak would have paid $20,000. It paid $26,000 for the cheapest substitute, so its compensatory damages are $6,000. Kodiak told Cub about the order when they made the contract, so the $15,000 lost profit was foreseeable, and since no firm could finish in time, Kodiak could not have avoided it. Cub's refusal was an ordinary breach, with no fraud, so there are no punitive damages. Kodiak recovers $6,000 + $15,000 = $21,000.\n\nThe exam tip in [Remedies for Breach](/reg/business-law/contracts#remedies-for-breach) applies directly: check foreseeability and mitigation before computing damages.",
+      "followups": [
+        "When can a court order specific performance?",
+        "What if Kodiak had waited a week before hiring a substitute?",
+        "When is a liquidated damages amount a penalty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00966.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the compensatory damages.** Kodiak would have paid Cub $20,000 and instead paid $26,000: $26,000 - $20,000 = $6,000.\n2. **Test the lost profit for foreseeability.** Kodiak told Cub about the order and its $15,000 profit when the contract was made, so the loss was reasonably foreseeable.\n3. **Test it for mitigation.** Kodiak hired the cheapest firm at once, and no firm could finish before March 20, so the loss could not have been avoided. Add $15,000.\n4. **Drop the punitive damages.** Cub's refusal was an ordinary breach with no tort, so the $10,000 is not recoverable.\n5. **Total.** $6,000 + $15,000 = $21,000.\n\nKodiak recovers $21,000. On the exam, run every claimed loss through two filters, foreseeability and mitigation, and strike punitive damages unless the facts show a tort such as fraud.",
+      "followups": [
+        "What if Kodiak had not mentioned the order to Cub?",
+        "How would a higher substitute price change the damages?",
+        "Could Kodiak get specific performance instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00966.mcq-explain-choices": 1,
+    "MCQ-REG-00966.mcq-concept": 1,
+    "MCQ-REG-00966.mcq-steps": 1
+  }
+}

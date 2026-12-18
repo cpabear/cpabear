@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00286",
+  "hash": "13eeaeb833e0",
+  "answers": [
+    {
+      "id": "MCQ-REG-00286.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($1,500), a loss. Sarah's December 1 sale produced a $3,000 loss ($7,000 - $10,000), and buying identical shares 14 days later made it a wash sale. The loss was disallowed and added to the basis of the new shares: $7,500 + $3,000 = $10,500. Selling them for $9,000 gives $9,000 - $10,500 = ($1,500).\n\n**($1,500).** This is the answer, as computed above. The loss is long-term, because the holding period of the shares bought in January 2024 tacks on to the replacement shares.\n\n**($1,000).** This uses the $10,000 cost of the shares sold in December: $9,000 - $10,000. The replacement shares' basis starts from their own $7,500 cost and then adds the $3,000 disallowed loss.\n\n**$1,500.** This uses only the $7,500 paid for the replacement shares: $9,000 - $7,500. The disallowed loss belongs in their basis; leaving it out would lose the $3,000 for good.\n\n**$2,000.** This uses the $7,000 price of the December sale as basis: $9,000 - $7,000. What Sarah received for the old shares is not what she paid for the new ones. The new shares' basis starts from the $7,500 she paid.\n\nAs a check, Sarah paid $10,000 + $7,500 = $17,500 for the shares and received $7,000 + $9,000 = $16,000, a $1,500 loss in all, which is exactly what she deducts.",
+      "followups": [
+        "What if Sarah had waited 31 days to buy back?",
+        "Why is the 2026 loss long-term?",
+        "What if the March sale had been for $11,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00286.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the wash sale rule with a later sale of the replacement shares.\n\nA wash sale disallows a loss when substantially identical stock is bought within 30 days before or after the sale. The disallowed loss is not lost. It is added to the basis of the replacement shares, and the old shares' holding period tacks on to them, so the loss comes back when the replacement shares are sold.\n\n$$\\text{Basis of Replacement Shares} = \\text{Cost of Replacement Shares} + \\text{Disallowed Loss}$$\n\n| Date | Event | Result |\n|---|---|---|\n| December 1, 2025 | Sells for $7,000 (basis $10,000) | $3,000 loss, disallowed |\n| December 15, 2025 | Buys for $7,500 | Basis $7,500 + $3,000 = $10,500 |\n| March 10, 2026 | Sells for $9,000 | $9,000 - $10,500 = ($1,500) |\n\nThe holding period runs from January 2024, so the 2026 loss is long-term. Over both trades, Sarah paid $17,500 for shares she sold for $16,000, a $1,500 loss, and that is exactly what she deducts. The wash sale rule moved the deduction to 2026 but did not erase it. See [Stock Acquired in a Wash Sale](/reg/property-transactions/determination-of-basis#stock-acquired-in-a-wash-sale).",
+      "followups": [
+        "Does a purchase before the sale also start a wash sale?",
+        "What was Sarah's recognized loss for 2025?",
+        "What if Sarah's IRA had made the December 15 purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00286.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the December 1 loss.** $7,000 - $10,000 = ($3,000).\n2. **Test for a wash sale.** Identical shares were bought December 15, 14 days later, within 30 days. The $3,000 loss is disallowed.\n3. **Compute the replacement shares' basis.** $7,500 cost + $3,000 disallowed loss = $10,500.\n4. **Compute the March 10 result.** $9,000 - $10,500 = ($1,500).\n5. **Classify it.** The holding period from January 2024 tacks on, so the loss is long-term.\n\nAs a check, total paid ($10,000 + $7,500 = $17,500) minus total received ($7,000 + $9,000 = $16,000) is $1,500, the same loss.",
+      "followups": [
+        "What if Sarah had bought only 50 shares on December 15?",
+        "What if she had sold the new shares for $10,500?",
+        "When does the replacement shares' holding period begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00286.mcq-explain-choices": 1,
+    "MCQ-REG-00286.mcq-concept": 1,
+    "MCQ-REG-00286.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01107",
+  "hash": "d927c1c4e675",
+  "answers": [
+    {
+      "id": "MCQ-REG-01107.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Ada, whose husband died in 2024 and whose stepson lives with her. Qualifying surviving spouse requires a death in one of the two preceding years, no remarriage, and a dependent child or stepchild in the home all year, and only Ada meets every test.\n\n**Ada.** For 2026, the two preceding years are 2024 and 2025, and her husband died in 2024. She has not remarried, she pays all the costs of the home, and her dependent stepson lives there all year. A stepchild counts the same as a child. Ada files as a qualifying surviving spouse for 2026 and gets the joint brackets and standard deduction.\n\n**Bo.** His wife died in 2025, which is within the window, but the person in his home is his dependent mother. Qualifying surviving spouse requires a dependent child or stepchild. Bo's mother can make him a head of household instead.\n\n**Cy.** His timing and his son would qualify him, but he remarried in 2026. A taxpayer who has remarried by the end of the year cannot use the status. Cy files with his new wife, jointly or separately.\n\n**Di.** Her husband died in 2023, so her two years were 2024 and 2025. By 2026 the status has expired. With her dependent son at home, Di files as head of household.\n\n| Taxpayer | Death within 2 prior years? | Dependent child or stepchild? | Not remarried? |\n|---|---|---|---|\n| Ada | Yes (2024) | Yes | Yes |\n| Bo | Yes (2025) | No (mother) | Yes |\n| Cy | Yes (2025) | Yes | No |\n| Di | No (2023) | Yes | Yes |",
+      "followups": [
+        "What filing status does Ada use in 2027?",
+        "Does a qualifying surviving spouse get the joint credit threshold?",
+        "What is Ada's filing status in the year her husband died?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01107.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the requirements for qualifying surviving spouse.\n\nThe idea: a surviving spouse raising a child loses a spouse but keeps the household. The tax law lets that survivor keep the joint brackets and standard deduction for a short time, the two years after the year of death. In the year of death itself, the survivor files jointly.\n\nThe rule has five requirements:\n\n1. The spouse died in one of the two preceding tax years.\n2. The taxpayer has not remarried by the end of the current year.\n3. The taxpayer's home is the main home, for the entire year, of a dependent child or stepchild.\n4. The taxpayer paid more than half the cost of keeping up that home.\n5. The taxpayer could have filed a joint return with the spouse for the year of death.\n\nApplied to the four taxpayers for 2026: Ada's husband died in 2024, she has not remarried, and her dependent stepson lives with her all year, so she qualifies. Bo's dependent is his mother, which fails the third requirement. Cy remarried in 2026, which fails the second. Di's husband died in 2023, outside the two-year window. Bo and Di would file as head of household, since each has a qualifying person, and Cy files with his new wife.\n\nSee [2. Qualifying Surviving Spouse (QSS)](/reg/taxation-of-individuals/filing-status#2-qualifying-surviving-spouse-qss) for the timeline example.",
+      "followups": [
+        "Does a dependent parent ever qualify someone for QSS?",
+        "What status follows once the two QSS years end?",
+        "Must a joint return have been filed for the death year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01107.mcq-explain-choices": 1,
+    "MCQ-REG-01107.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01599",
+  "hash": "f0c417a38ac7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01599.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is sales recorded for goods that have not been shipped. Billing is supposed to invoice a customer only after matching the sales order to the shipping document, and Panda's clerk skips the shipping document.\n\n**Customers without approved credit.** The clerk bills from the sales order only after the credit department approves it, and shipping ships only approved orders. Credit approval still comes before billing and shipping, so this risk is controlled.\n\n**Payments stolen by lapping.** Lapping is a cash receipts scheme: an employee who handles payments and posts customer accounts steals one customer's payment and covers it with the next one. The split between the person who opens the mail, the cashier, and accounts receivable prevents it. Preparing invoices does not touch cash.\n\n**Sales recorded for goods not shipped.** This is the answer. Without the bill of lading, the clerk has no evidence that the goods left the building. An order that is backordered, still waiting in the warehouse, or later cancelled is invoiced anyway, and because Panda records a sale when it invoices, revenue and receivables are overstated. Near year-end, a sale shipped in January can land in December.\n\n**Shipments never billed.** Billing every approved order at once errs toward billing too much, not too little: every order that shipping could ship has already been billed. Unbilled shipments are a completeness risk, which the auditor would test by tracing bills of lading to the sales journal.\n\nThe monthly reconciliation of the general ledger to the subsidiary ledger would not catch the problem either, because each early invoice is posted to both ledgers, and they still agree.",
+      "followups": [
+        "What does the bill of lading prove in the revenue cycle?",
+        "How would the auditor test for sales billed before shipment?",
+        "Why must credit approval come before shipping?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01599.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the division of duties and the matching of documents in the revenue cycle. The idea is simple: each function produces a document, and the next function acts only when it has the right document in hand, so no one can create a sale that did not happen.\n\nThe chapter divides the work among sales order, credit approval, shipping (which prepares the bill of lading), billing, accounts receivable, cash receipts, and general accounting. The rule for billing is that it invoices the customer by matching the sales order to the shipping document. The sales order shows what the customer asked for; the bill of lading shows what actually left. Only the match shows that a sale has taken place.\n\nAt Panda, billing works from the approved sales order alone. Credit approval is intact, and so is the cash side, but the step that ties billing to shipment is missing. Any approved order that has not shipped, whether backordered, still in the warehouse, or later cancelled, is invoiced and recorded as a sale. Revenue and receivables are overstated, which matters most near year-end, where the error becomes a cutoff problem. The ledger reconciliation cannot catch it, because both ledgers record the same invoice.\n\nSee [Controls in the Revenue Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#controls-in-the-revenue-cycle).",
+      "followups": [
+        "Who should approve write-offs of uncollectible accounts?",
+        "How does the remittance list help control cash receipts?",
+        "Why does the cashier never record customer payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01599.mcq-explain-choices": 1,
+    "MCQ-AUD-01599.mcq-concept": 1
+  }
+}

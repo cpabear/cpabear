@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00911",
+  "hash": "30f8181cd909",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00911.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,900,000. Net position equals assets plus deferred outflows of resources, less liabilities and deferred inflows of resources: $28,000,000 + $400,000 - $15,200,000 - $300,000 = $12,900,000.\n\n**$1,800,000.** This is current assets less current liabilities: $3,000,000 - $1,200,000 = $1,800,000. That is the current financial resources view of a governmental fund. An enterprise fund uses the economic resources focus, so its capital assets, revenue bonds, and net pension liability are all in the fund.\n\n**$12,100,000.** This subtracts the deferred outflows instead of adding them: $28,000,000 - $400,000 - $15,200,000 - $300,000 = $12,100,000. Deferred outflows of resources sit with assets and increase net position; deferred inflows sit with liabilities and decrease it.\n\n**$12,800,000.** This leaves out both deferred items: $28,000,000 - $15,200,000 = $12,800,000. The net position equation includes deferred outflows and deferred inflows, so both must be counted.\n\n**$12,900,000.** This is the answer. Assets are $3,000,000 + $25,000,000 = $28,000,000. Liabilities are $1,200,000 + $12,000,000 + $2,000,000 = $15,200,000. Then $28,000,000 + $400,000 - $15,200,000 - $300,000 = $12,900,000.",
+      "followups": [
+        "Does a current portion of the bonds change net position?",
+        "Why are pension items reported in an enterprise fund?",
+        "Where do deferred outflows appear on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00911.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the net position equation and the measurement focus behind a proprietary fund's statement of net position.\n\nThe idea: a proprietary fund uses the economic resources measurement focus and the accrual basis, so its statement of net position looks like a business's balance sheet, with two extra elements. Deferred outflows of resources are consumptions of resources that belong to a future period, and they add to net position like assets. Deferred inflows of resources are acquisitions that belong to a future period, and they reduce net position like liabilities.\n\nThe rule:\n\n$$\\text{Net Position} = \\text{Assets} + \\text{Deferred Outflows} - \\text{Liabilities} - \\text{Deferred Inflows}$$\n\nFor the electric utility fund:\n\n| | Amount |\n|---|--:|\n| Current assets | $3,000,000 |\n| Capital assets, net | 25,000,000 |\n| Deferred outflows related to pensions | 400,000 |\n| Current liabilities | (1,200,000) |\n| Revenue bonds payable, noncurrent | (12,000,000) |\n| Net pension liability | (2,000,000) |\n| Deferred inflows related to pensions | (300,000) |\n| Total net position | $12,900,000 |\n\nEvery line is in the fund: capital assets, long-term bonds, and the net pension liability included. A governmental fund would leave the long-term items out. See [Statement of Net Position](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-net-position).",
+      "followups": [
+        "How would a governmental fund present these same items?",
+        "Is the net pension liability current or noncurrent?",
+        "How is net investment in capital assets computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00911.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the assets.** $3,000,000 + $25,000,000 = $28,000,000.\n2. **Add the deferred outflows.** $28,000,000 + $400,000 = $28,400,000.\n3. **Total the liabilities.** $1,200,000 + $12,000,000 + $2,000,000 = $15,200,000. The net pension liability counts, because a proprietary fund reports long-term liabilities.\n4. **Subtract the liabilities and the deferred inflows.** $28,400,000 - $15,200,000 - $300,000 = $12,900,000.\n5. **Check against the wrong turns.** Subtracting the $400,000 of deferred outflows would give $12,100,000, and dropping both deferred items would give $28,000,000 - $15,200,000 = $12,800,000. Neither follows the equation.\n\nThe answer is $12,900,000.\n\nOn the exam, set the equation out as two groups before you add anything: assets with deferred outflows on one side, liabilities with deferred inflows on the other. A deferred outflow is never subtracted.",
+      "followups": [
+        "What if the deferred inflows were $700,000?",
+        "Why must this statement be classified?",
+        "Do board designations change total net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00911.mcq-explain-choices": 1,
+    "MCQ-BAR-00911.mcq-concept": 1,
+    "MCQ-BAR-00911.mcq-steps": 1
+  }
+}

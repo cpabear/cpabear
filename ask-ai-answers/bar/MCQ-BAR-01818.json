@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01818",
+  "hash": "1909c3ca1f76",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01818.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $540,000. Under GASB 101, unused leave is a liability when it is attributable to services already rendered, accumulates, and is more likely than not to be used or paid, and some kinds of leave are recognized only when used.\n\n**$360,000.** This leaves out all of the sick leave, 12,000 × $30. That was the result under the old GASB 16 rules, which accrued sick leave only if it would be paid at termination. GASB 101 also recognizes sick leave that is more likely than not to be used as time off.\n\n**$540,000.** This is the answer: the 12,000 vacation hours plus the 6,000 sick leave hours that history shows will be used, 18,000 × $30.\n\n**$564,000.** This adds the directors' 800 hours of unlimited leave. Unlimited leave is one of the types recognized only when it is used, so nothing is accrued for it at year-end.\n\n**$960,000.** This includes all 20,000 hours of accumulated sick leave. Accumulating is only one of the three tests; the leave must also be more likely than not to be used or paid. History shows that only 6,000 of the hours will be used.\n\n| Leave | Hours recognized | Why |\n|---|--:|---|\n| Vacation | 12,000 | Meets all three tests |\n| Sick leave | 6,000 | Only the hours expected to be used |\n| Unlimited leave | 0 | Recognized when used |",
+      "followups": [
+        "How is parental leave recognized under GASB 101?",
+        "What if sick leave were paid out at termination?",
+        "How do floating holidays differ from fixed-date holidays?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01818.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests GASB 101's recognition rule for compensated absences. The idea: a government owes its employees for leave they have already earned and will probably take or be paid for, whatever the leave is called.\n\nThe rule: a liability is recognized for leave that has been used but not yet paid, and for unused leave that meets three tests: it is attributable to services already rendered, it accumulates (carries forward), and it is more likely than not to be used for time off or otherwise paid or settled. GASB 101 replaced the old GASB 16 rule, under which sick leave was accrued only if it would be paid at termination. Some leave waits for a later event: parental, military, and jury duty leave until it commences, and unlimited leave and fixed-date holidays until used.\n\nApplied to Polar: all 12,000 vacation hours meet the tests. Sick leave accumulates, but only the 6,000 hours history shows will be used are more likely than not to be used. The directors' unlimited leave waits until it is taken. The liability is 18,000 × $30 = $540,000.\n\nSee [Recognition](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition-1) under Compensated Absences (GASB 101).",
+      "followups": [
+        "How is leave used but not yet paid measured?",
+        "Is sick leave credited toward a pension included?",
+        "How does a government judge \"more likely than not\"?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01818.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the vacation.** Earned, carries forward, all expected to be used or paid: 12,000 hours.\n2. **Test the sick leave.** It accumulates, but only 6,000 of the 20,000 hours are more likely than not to be used: 6,000 hours.\n3. **Test the unlimited leave.** Recognized only when used: 0 hours.\n4. **Measure.** (12,000 + 6,000) × $30 = $540,000.\n\nThe liability is $540,000. On the exam, run each type of leave through the three tests, then check the list of leave recognized only when it begins or is used.",
+      "followups": [
+        "How would salary-related payments change the amount?",
+        "What if 8,000 sick hours were expected to be used?",
+        "Which leave types wait until they commence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01818.mcq-explain-choices": 1,
+    "MCQ-BAR-01818.mcq-concept": 1,
+    "MCQ-BAR-01818.mcq-steps": 1
+  }
+}

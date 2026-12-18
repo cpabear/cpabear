@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01010",
+  "hash": "a21ec3829f07",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01010.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 120.0%. Grizzly's proportionate share is 1.5% × ($900,000,000 - $700,000,000) = 1.5% × $200,000,000 = $3,000,000, and $3,000,000 ÷ $2,500,000 = 120.0%.\n\n**14.0%.** This is contributions as a percentage of covered payroll, $350,000 ÷ $2,500,000, a ratio in the schedule of employer contributions. The question asks about the proportionate share schedule.\n\n**77.8%.** This is the plan's fiduciary net position as a percentage of the total pension liability, $700,000,000 ÷ $900,000,000. It is the last column of the same schedule, but it describes the plan as a whole, the same for every employer, not Grizzly's share compared with its payroll.\n\n**83.3%.** This inverts the ratio: $2,500,000 ÷ $3,000,000. The proportionate share goes on top, and covered payroll below.\n\n**120.0%.** This is the answer. A cost-sharing employer reports a share of the collective net pension liability, so first find the collective amount, then Grizzly's 1.5% of it, then relate that share to Grizzly's own covered payroll.",
+      "followups": [
+        "How is a cost-sharing employer's proportion usually determined?",
+        "What does Grizzly's contributions schedule compare?",
+        "Why is the funded ratio the same for every employer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01010.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the RSI schedule a cost-sharing employer presents in place of the full rollforward.\n\nThe idea: in a cost-sharing plan, many employers pool their obligations, so no single employer has a pension liability of its own to roll forward. Each reports a share of the plan's collective net pension liability, usually based on its share of contributions, and its RSI is built around that share.\n\nThe schedule of the employer's proportionate share of the net pension liability shows, for each of ten years:\n\n| Column | Grizzly |\n|---|--:|\n| Proportion of the collective net pension liability | 1.5% |\n| Proportionate share (amount) | $3,000,000 |\n| Covered payroll | $2,500,000 |\n| Proportionate share as a percentage of covered payroll | 120.0% |\n| Plan fiduciary net position as a percentage of the total pension liability | 77.8% |\n\nThe collective net pension liability is $900,000,000 - $700,000,000 = $200,000,000, and Grizzly's share is 1.5% × $200,000,000 = $3,000,000. Relating it to Grizzly's own covered payroll gives $3,000,000 ÷ $2,500,000 = 120.0%. The last column, 77.8%, is the plan's funded ratio, the same for every employer. The $350,000 contribution belongs in the separate schedule of employer contributions. See [Schedules for Cost-Sharing Employers](/bar/governmental-financial-statements/required-supplementary-information#schedules-for-cost-sharing-employers).",
+      "followups": [
+        "As of what date is this schedule measured?",
+        "How does a single employer's first schedule differ?",
+        "What would a proportion of 2.0% change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01010.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the collective net pension liability.** $900,000,000 - $700,000,000 = $200,000,000.\n2. **Find Grizzly's proportionate share.** 1.5% × $200,000,000 = $3,000,000.\n3. **Divide by covered payroll.** $3,000,000 ÷ $2,500,000 = 120.0%.\n4. **Set aside the contributions.** The $350,000 belongs to the schedule of employer contributions, where it is 14.0% of covered payroll.\n\nThe answer is 120.0%.\n\nOn the exam, apply the proportion to the collective net pension liability, not to the total pension liability. And do not be put off by a ratio above 100%: a pension liability can easily exceed a year's payroll.",
+      "followups": [
+        "Where does the $350,000 contribution appear?",
+        "How is the plan's 77.8% funded ratio computed?",
+        "What if the plan's fiduciary net position fell to $600,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01010.mcq-explain-choices": 1,
+    "MCQ-BAR-01010.mcq-concept": 1,
+    "MCQ-BAR-01010.mcq-steps": 1
+  }
+}

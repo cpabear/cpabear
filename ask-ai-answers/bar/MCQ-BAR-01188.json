@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01188",
+  "hash": "7029e4d0aefc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01188.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. Fines are imposed nonexchange revenues, recognized when the government has an enforceable legal claim, here when the court imposes the fine, net of estimated uncollectible amounts: $800,000 × 75% = $600,000.\n\n**$540,000.** This applies the 60-day availability test: $450,000 + $90,000. That is the general fund's amount. The government-wide statements use the accrual basis, so the $60,000 to be collected later in Year 3 is also Year 2 revenue.\n\n**$600,000.** This is the answer: the fines imposed in Year 2 less the 25% estimated to be uncollectible, $800,000 - $200,000 = $600,000. The collectible fines, $450,000 + $90,000 + $60,000 = $600,000, are all revenue, however much was collected by year-end.\n\n**$670,000.** This adds the $70,000 of fines expected from the trials still under way. The city has no enforceable legal claim to those fines until the court imposes them in Year 3.\n\n**$800,000.** This reports the fines at their gross amount. Imposed nonexchange revenues are reported net of estimated uncollectible amounts, so the $200,000 expected never to be collected is an allowance, not revenue.",
+      "followups": [
+        "What would the general fund report as fines revenue?",
+        "What entry records the fines when the court imposes them?",
+        "Do fines have a time requirement like property taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01188.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when imposed nonexchange revenues other than property taxes become revenue.\n\nFines, penalties, and forfeitures are imposed nonexchange revenues: assessments on people, not tied to an exchange. Property taxes, also imposed, wait for the period for which they are levied. Fines have no such time requirement. They are recognized when the government has an **enforceable legal claim**, for a fine when the court imposes it, net of estimated uncollectible amounts. In the governmental funds, they must also be available.\n\n| Item | Government-wide | General fund |\n|---|---|---|\n| Collected in Year 2, $450,000 | Revenue | Revenue |\n| Expected within 60 days, $90,000 | Revenue | Revenue |\n| Expected later in Year 3, $60,000 | Revenue | Deferred inflow |\n| Estimated uncollectible, $200,000 | Allowance | Allowance |\n| Expected from trials still under way, $70,000 | Nothing yet | Nothing yet |\n\nWhen the court imposes the fines:\n\n```journal\nYear 2\nDr. Fines Receivable[a] 800,000\nCr. Allowance for Uncollectible Fines[ca] 200,000\nCr. Fines Revenue[r] 600,000\n```\n\nSo government-wide revenue is $600,000, and the general fund would report $540,000. The pending trials give the city no claim yet: until a court imposes a fine, there is nothing to enforce. See [Fines and Penalties](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#fines-and-penalties).",
+      "followups": [
+        "How would the general fund record the $60,000 at year-end?",
+        "Are parking tickets treated the same way?",
+        "When does the $70,000 become revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01188.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the trigger.** Fines are revenue when the court imposes them, net of estimated uncollectible amounts.\n2. **Take the fines imposed in Year 2.** $800,000.\n3. **Subtract the allowance.** $800,000 × 25% = $200,000, so $800,000 - $200,000 = $600,000.\n4. **Skip the availability test.** The government-wide statements use the accrual basis, so the $60,000 to be collected after 60 days still counts.\n5. **Exclude the pending trials.** The $70,000 has not been imposed, so the city has no enforceable claim.\n\nThe answer is $600,000.\n\nOn the exam, expected collection dates matter only for the general fund. For the government-wide statements, start from what was imposed and take off the uncollectible estimate.",
+      "followups": [
+        "What if the city estimated 10% uncollectible instead?",
+        "When does the $60,000 become general fund revenue?",
+        "Is a penalty on late taxes recognized the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01188.mcq-explain-choices": 1,
+    "MCQ-BAR-01188.mcq-concept": 1,
+    "MCQ-BAR-01188.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00090",
+  "hash": "6b0a8010dbaf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00090.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $433,000: cash, net receivables, inventory, prepaid insurance, and the AFS debt securities Panda plans to sell in March, Year 3.\n\n**$393,000.** This leaves out the AFS debt securities: $433,000 - $40,000. The bonds do not mature until Year 9, but an AFS debt security's classification depends on when management expects to turn it into cash, by selling it or collecting it at maturity, not on its term. Panda plans to sell these within the year, so they are current.\n\n**$433,000.** This is the answer: $70,000 + $134,000 + $180,000 + $9,000 + $40,000 = $433,000. Each item will be converted to cash, sold, or consumed within one year.\n\n**$448,000.** This adds the deferred tax asset: $433,000 + $15,000. Deferred tax assets are always classified as noncurrent, whenever the temporary differences behind them are expected to reverse. They are reported with other noncurrent assets.\n\n**$483,000.** This adds the sinking fund: $433,000 + $50,000. Cash set aside to retire bonds due in Year 6 is restricted for a long-term purpose, so it is reported with investments and funds, even though it is cash.\n\nThe $12,000 cash surrender value of officers' life insurance is in no choice, and it is not current either: it belongs with investments and funds.",
+      "followups": [
+        "What if Panda planned to hold the AFS bonds to maturity?",
+        "Why are deferred tax assets always noncurrent?",
+        "How is the cash surrender value of life insurance reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00090.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between current and noncurrent assets, and three items whose classification is not what it first seems.\n\nCurrent assets are those expected to be **converted to cash, sold, or consumed within one year** (or the operating cycle, if longer). Everything else is noncurrent, grouped into investments and funds, property, plant, and equipment, intangible assets, and other noncurrent assets.\n\nThree of Panda's items test the edges of that rule:\n\n| Item | Tempting view | Classification | Why |\n|---|---|---|---|\n| AFS bonds maturing in Year 9 | Noncurrent, by maturity | Current | Management plans to sell them in March, Year 3 |\n| Sinking fund cash | Current, because it is cash | Investments and funds | Restricted to retire long-term debt |\n| Deferred tax asset | Current, if it reverses soon | Other noncurrent assets | Always noncurrent, by rule |\n\nThe cash surrender value of officers' life insurance also belongs in investments and funds.\n\nThe remaining items are plainly current: cash, receivables net of the allowance, inventory, and insurance prepaid for Year 3. So current assets are $70,000 + $134,000 + $180,000 + $9,000 + $40,000 = $433,000. The noncurrent items, the $50,000 sinking fund, the $12,000 cash surrender value, and the $15,000 deferred tax asset, appear below the current section. See [Noncurrent Assets](/far/financial-statement-presentation/balance-sheet#noncurrent-assets).",
+      "followups": [
+        "What else belongs in investments and funds?",
+        "Would a 10-year bond held to maturity ever become current?",
+        "Where do operating lease right-of-use assets go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00090.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the dividing line.** Panda's operating cycle is shorter than a year, so the line is one year after December 31, Year 2.\n2. **Take the plainly current items.** Cash $70,000, net receivables $134,000, inventory $180,000, and prepaid insurance for Year 3 $9,000: $70,000 + $134,000 + $180,000 + $9,000 = $393,000.\n3. **Classify the AFS debt securities by management's plan.** Panda plans to sell them in March, Year 3, so the $40,000 is current, despite the Year 9 maturity. Running total: $393,000 + $40,000 = $433,000.\n4. **Exclude restricted cash.** The $50,000 sinking fund retires bonds due in Year 6, a long-term purpose, so it goes in investments and funds.\n5. **Exclude the deferred tax asset.** It is always noncurrent: $15,000 to other noncurrent assets.\n6. **Exclude the cash surrender value.** The $12,000 belongs in investments and funds.\n7. **Total current assets: $433,000.**\n\nOn the exam, the word \"cash\" in an item's name does not make it current. Ask whether it is free to pay this year's bills.",
+      "followups": [
+        "What would Panda's total investments and funds be?",
+        "What if the sinking fund retired bonds due next year?",
+        "What is working capital if current liabilities are $200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00090.mcq-explain-choices": 1,
+    "MCQ-FAR-00090.mcq-concept": 1,
+    "MCQ-FAR-00090.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00852",
+  "hash": "194bfb28bb73",
+  "answers": [
+    {
+      "id": "MCQ-REG-00852.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $117,500. Gifts to a private operating foundation are deductible under the same rules as gifts to a public charity, so Sarah's long-term capital gain property counts at its $120,000 fair market value, up to 30% of AGI, less the floor of 0.5% of AGI.\n\n**$27,500.** This values the shares at their $30,000 basis, less the $2,500 floor. Basis is the rule for appreciated property other than publicly traded stock given to a nonoperating foundation. The Kodiak Wildlife Museum is an operating foundation, so the shares count at fair market value even though they are not publicly traded.\n\n**$97,500.** This caps the gift at the 20% limit for capital gain property given to a nonoperating foundation: 20% × $500,000 = $100,000, less the $2,500 floor. Gifts to an operating foundation follow the 30% limit.\n\n**$117,500.** This is the answer. Sarah held the shares six years, so they are long-term capital gain property, deductible at their $120,000 value. The 30% limit is 30% × $500,000 = $150,000, which the gift does not reach. The floor is 0.5% × $500,000 = $2,500, so the deduction is $120,000 - $2,500 = $117,500.\n\n**$120,000.** This omits the floor. Starting in 2026, itemized charitable deductions are allowed only to the extent they exceed 0.5% of AGI, here $2,500.\n\nThe fact that the shares are closely held is the bait. It matters only for a gift to a nonoperating foundation, where it would cut the deduction to basis.",
+      "followups": [
+        "What if Sarah had given publicly traded stock instead?",
+        "How does the museum's 85% spending test work?",
+        "Does the museum still face the self-dealing rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00852.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a donor's deduction changes when the recipient is a private operating foundation rather than a nonoperating one.\n\nIn plain English, the Code treats a donor to an operating foundation, which spends its money running its own programs, as if the gift went to a public charity. The lower limits and the basis rule are kept for nonoperating foundations, which mostly make grants.\n\n| Gift of long-term capital gain property | Operating foundation or public charity | Nonoperating foundation |\n|---|---|---|\n| Amount counted | Fair market value | Basis, unless publicly traded stock |\n| AGI limit | 30% | 20% |\n\nFrom 2026, the result is also reduced by the floor of 0.5% of AGI.\n\nApply it to Sarah. She held the shares six years, so they are long-term capital gain property. The museum is an operating foundation, so the shares count at $120,000, not the $30,000 basis, and it does not matter that they are not publicly traded. The 30% limit is 30% × $500,000 = $150,000, so nothing is cut back. After the floor of 0.5% × $500,000 = $2,500, the deduction is $120,000 - $2,500 = $117,500.\n\nHad Sarah given the same shares to a nonoperating foundation, they would count only at their $30,000 basis. See [Private operating foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-operating-foundations).",
+      "followups": [
+        "Would a gift to a donor-advised fund be treated alike?",
+        "What happens to a gift above the 30% limit?",
+        "Why does the operating label change the donor's deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00852.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the property.** Sarah held the shares six years and they are worth more than her basis, so they are long-term capital gain property.\n2. **Classify the recipient.** The Kodiak Wildlife Museum is a private operating foundation, so the public charity rules apply.\n3. **Value the gift.** Fair market value: $120,000. The basis rule for shares that are not publicly traded applies only to nonoperating foundations.\n4. **Apply the AGI limit.** 30% × $500,000 = $150,000. The $120,000 gift is under it.\n5. **Compute the floor.** 0.5% × $500,000 = $2,500.\n6. **Subtract the floor.** $120,000 - $2,500 = $117,500.\n\nThe answer is $117,500.\n\nOn the exam, classify the recipient before you value the property. \"Operating\" or \"nonoperating\" decides both the value counted and the percentage limit.",
+      "followups": [
+        "What if Sarah's AGI were $300,000 instead?",
+        "What if the museum were a nonoperating foundation?",
+        "What if Sarah gave $120,000 of cash instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00852.mcq-explain-choices": 1,
+    "MCQ-REG-00852.mcq-concept": 1,
+    "MCQ-REG-00852.mcq-steps": 1
+  }
+}

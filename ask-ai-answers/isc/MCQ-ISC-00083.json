@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00083",
+  "hash": "f2dca2cb6f40",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00083.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is A1.3, testing of recovery plan procedures. Restoring a sample of backups and comparing record counts and totals with production tests whether backup data is complete and can be restored, which is what A1.3 names.\n\n**A1.2, backup processes and recovery infrastructure.** A1.2 covers putting backups, environmental protections, software, and recovery infrastructure in place. Panda's backups themselves map here. Showing that they can actually be restored is the subject of A1.3.\n\n**A1.3, testing of recovery plan procedures.** This is the answer. A1.3 calls for testing the recovery plan procedures, including whether backup data is complete and can be restored. Restoring to a test server shows the backups can be restored; comparing record counts and totals with production shows they are complete.\n\n**A1.1, monitoring and managing processing capacity.** A1.1 concerns capacity to meet demand. A test restore says nothing about whether the system can handle its workload.\n\n**The common criteria, which apply in every SOC 2® examination.** The common criteria do apply throughout, but testing whether backups can be restored is named in the availability criteria themselves, in A1.3, so that is the more direct match.\n\nIf Panda skipped a required quarterly restore test, that would be an operating deviation.",
+      "followups": [
+        "Which controls in this chapter map to A1.2?",
+        "Why compare record counts and totals with production?",
+        "Can a Type 1 report test this control's operation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00083.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the three availability criteria in a SOC 2® examination divide the work.\n\nWhen a SOC 2® engagement includes the availability category, three criteria apply in addition to the common criteria. One way to see them is as three stages: enough capacity, protection in place, and proof that recovery works.\n\n| Criterion | Covers | Examples from the chapter |\n|---|---|---|\n| A1.1 | Monitoring and managing processing capacity to meet demand | Capacity monitoring, adding capacity when needed |\n| A1.2 | Environmental protections, software, data backup processes, and recovery infrastructure | Backups, offsite storage, replication, recovery sites, UPS and generators |\n| A1.3 | Testing recovery plan procedures, including whether backup data is complete and can be restored | Test restores, recovery plan tests |\n\nThe line between A1.2 and A1.3 is the one this question turns on. Taking backups and keeping them off site puts protection in place, so it maps to A1.2. Restoring those backups to a test server and comparing record counts and totals with production shows that the data is complete and can be restored, so it maps to A1.3.\n\nPanda's quarterly test restore is a test of the recovery procedures, so the answer is A1.3. See [Availability Controls in a SOC 2® Engagement](/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement).",
+      "followups": [
+        "Which criterion covers a UPS and a generator?",
+        "Where does capacity monitoring fit among the criteria?",
+        "What would make this control a design deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00083.mcq-explain-choices": 1,
+    "MCQ-ISC-00083.mcq-concept": 1,
+    "MCQ-ISC-00083.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00549",
+  "hash": "b9b47fa14343",
+  "answers": [
+    {
+      "id": "MCQ-REG-00549.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500. Ava sold Polar Co. stock at a $4,000 loss on November 20 and bought the same number of Polar shares on December 5, 15 days later. That is a wash sale, so the $4,000 loss is disallowed and added to the basis of the new shares. The remaining long-term items net to a $1,500 loss ($2,000 - $500), which is within the $3,000 annual limit, so Ava deducts all of it against her wages.\n\n**$1,500.** This is the answer: the $2,000 bond loss less the $500 Panda gain.\n\n**$2,000.** This leaves the $500 Panda gain out of the netting. Gains and losses within the long-term group are netted before the annual limit applies.\n\n**$3,000.** This counts the Polar loss: $4,000 + $2,000 - $500 = a $5,500 net loss, limited to $3,000. The Polar purchase came within 30 days after the sale, so that loss is disallowed and never enters the 2026 netting.\n\n**$5,500.** This ignores both the wash sale rule and the $3,000 annual limit on deducting a net capital loss.\n\nThe Grizzly bonds do not trigger the wash sale rule, even though bonds are securities, because Ava bought no replacement bonds. Her $90,000 of wages matters only as the ordinary income her net capital loss offsets.",
+      "followups": [
+        "What if Ava had bought the Polar shares on December 22?",
+        "What if Ava's husband had bought the Polar shares?",
+        "Would buying Grizzly bonds back have changed the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00549.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the wash sale rule with capital loss netting and the annual limit.\n\nThe order matters. First decide which losses count this year: a wash sale loss is disallowed and added to the basis of the replacement shares, so it never enters that year's netting. Then net what remains by group, and only then apply the annual limit of $3,000 ($1,500 for a married individual filing separately) to any net capital loss.\n\n| Item | Wash sale? | Enters 2026 netting |\n|---|---|---:|\n| Polar Co. stock, $4,000 loss | Yes, identical shares bought 15 days later | $0 |\n| Grizzly Inc. bonds, $2,000 loss | No, no replacement bought | (2,000) |\n| Panda Industries stock, $500 gain | Not a loss | 500 |\n| Net long-term capital loss | | ($1,500) |\n\nAll of Ava's assets were held more than one year, so everything is in the long-term group. The $1,500 net loss is under the $3,000 limit, so she deducts all of it against her wages, with nothing left to carry forward. The disallowed $4,000 is not lost: it raises the basis of the December 5 shares and comes back when she sells them. See [Wash Sales (§1091)](/reg/taxation-of-individuals/loss-limitations#wash-sales-1091).",
+      "followups": [
+        "What holding period do Ava's new Polar shares get?",
+        "What if Ava filed married filing separately?",
+        "What if the Polar loss had been on bitcoin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00549.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each loss for a wash sale.** Polar: sold November 20, identical shares bought December 5, 15 days later. That is a wash sale, so the $4,000 loss is disallowed and added to the new shares' basis. Grizzly bonds: no replacement, so the $2,000 loss stands.\n2. **Group what is left.** Every asset was held more than one year, so all items are long-term: a $2,000 loss and a $500 gain.\n3. **Net the group.** $500 - $2,000 = a $1,500 net long-term capital loss.\n4. **Apply the annual limit.** Ava files single, so the limit is $3,000, and $1,500 is within it.\n5. **Deduct.** All $1,500 offsets her wages, and nothing carries forward.\n\nThe answer is $1,500.\n\nOn the exam, strike out wash sale losses before netting. A disallowed loss left in the netting can push the total past the $3,000 limit and change the answer.",
+      "followups": [
+        "What if the Panda sale had been a $500 loss?",
+        "What if Ava had bought back only half the Polar shares?",
+        "How would a short-term gain change the netting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00549.mcq-explain-choices": 1,
+    "MCQ-REG-00549.mcq-concept": 1,
+    "MCQ-REG-00549.mcq-steps": 1
+  }
+}

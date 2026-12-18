@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00416",
+  "hash": "7e57a6f291bd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00416.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $380,000; $20,000. The cash rebate and the bowl look alike, but a rebate gives money back and reduces revenue, while the bowl is a premium whose cost is expensed.\n\n**$380,000; $20,000.** This is the answer. Gross sales are 100,000 × $4 = $400,000. Expected rebates are 100,000 × 20% = 20,000 at $1, or $20,000, so net sales revenue is $400,000 - $20,000 = $380,000. Expected bowls are 100,000 × 50% ÷ 5 = 10,000, at $2 each, or $20,000 of premium expense.\n\n**$380,000; $100,000.** This gets revenue right but charges $2 for every box top expected back: 50,000 × $2 = $100,000. It takes 5 box tops to earn a bowl, so 50,000 box tops earn 10,000 bowls.\n\n**$388,000; $20,000.** This deducts only the 12,000 rebates paid: $400,000 - $12,000. All rebates expected on Year 1 sales reduce Year 1 revenue. The 8,000 still to be paid, $8,000, are a refund liability.\n\n**$400,000; $40,000.** This treats the rebates as premium expense: $20,000 of rebates plus $20,000 of bowls. A cash rebate refunds part of the price, so it is variable consideration that reduces revenue rather than adding to expense.",
+      "followups": [
+        "What is Panda's refund liability at year-end?",
+        "How would the bowls be treated as a material right?",
+        "What if customers sent $0.50 with their box tops?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00416.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between a **cash rebate** and a **premium offer**, which reach the income statement in different places.\n\n- **Cash rebate.** The customer gets money back, so the rebate refunds part of the price. Under ASC 606 it is variable consideration: at the sale, the company estimates the rebates it expects to pay, recognizes revenue net of them, and records a refund liability.\n- **Premium, under the cost-accrual approach.** The customer gets goods, a bowl. Their cost is premium expense, estimated and accrued in the period of the sale, with an estimated premium liability for those not yet sent.\n\n| | Rebate | Bowl |\n|---|---|---|\n| Expected | 100,000 × 20% = 20,000 rebates | 100,000 × 50% ÷ 5 = 10,000 bowls |\n| Amount | 20,000 × $1 = $20,000 | 10,000 × $2 = $20,000 |\n| Where it goes | Reduces revenue | Premium expense |\n| Year 1 result | $400,000 - $20,000 = $380,000 net sales | $20,000 premium expense |\n\nThe two happen to cost the same $20,000, but one lowers revenue and the other adds expense. The 12,000 rebates paid do not change revenue; they reduce the refund liability, leaving $8,000. So the answer is $380,000; $20,000. See [Cash Rebates](/far/liabilities/commitments-and-warranties#cash-rebates).",
+      "followups": [
+        "Why is a rebate variable consideration but a bowl isn't?",
+        "How would a change in the rebate estimate be recorded?",
+        "What if a bowl took 4 box tops?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00416.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Gross sales.** 100,000 × $4 = $400,000.\n2. **Expected rebates.** 100,000 × 20% = 20,000, at $1 each: $20,000.\n3. **Net sales revenue.** $400,000 - $20,000 = $380,000. The 12,000 rebates paid only reduce the refund liability, leaving $8,000.\n4. **Expected box tops.** 100,000 × 50% = 50,000.\n5. **Expected bowls.** 50,000 ÷ 5 = 10,000.\n6. **Premium expense.** 10,000 × $2 = $20,000.\n7. **Answer in the order asked.** Revenue, then premium expense: $380,000; $20,000.\n\nOn the exam, ask what the customer gets back. Cash reduces revenue; goods create an expense.",
+      "followups": [
+        "What is Panda's refund liability at December 31?",
+        "What if 30% of buyers were expected to claim rebates?",
+        "How is the premium liability measured at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00416.mcq-explain-choices": 1,
+    "MCQ-FAR-00416.mcq-concept": 1,
+    "MCQ-FAR-00416.mcq-steps": 1
+  }
+}

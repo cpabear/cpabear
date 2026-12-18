@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01493",
+  "hash": "d4eb3b5bccd0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01493.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4: the license, the installation, the support, and the training. Each promise is a separate performance obligation when it is capable of being distinct and separately identifiable within the contract.\n\n**1.** This treats the whole package as one obligation because it has one price. A single price does not combine promises. The contract is analyzed promise by promise, and the price is allocated later, in Step 4.\n\n**3.** This combines the license with the installation because Kodiak cannot use the software until it is installed. That misreads the first test: a customer can benefit from a good together with resources readily available to it, and installation that several other firms offer is readily available. The installation is also routine and does not modify the software, so the second test is met too. The two stay separate.\n\n**4.** This is the answer. The license works on its own once installed, the installation is routine and available elsewhere, and the support and the training are sold separately and do not change the software. None of the three conditions that combine promises (a significant integration service, significant modification or customization, or high interdependence) is present.\n\n**6.** This counts each year of support as its own obligation: the license, the installation, the training, and three years of support. Support provided the same way each month for three years is a series of distinct services that are substantially the same, with the same pattern of transfer, and a series counts as one performance obligation.\n\nIf the installation had significantly customized the software, the license and the installation would combine, and the count would drop to three.",
+      "followups": [
+        "How is the $400,000 split among the four obligations?",
+        "When does Panda recognize revenue for the support?",
+        "What makes two promised items highly interdependent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01493.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to count performance obligations, the step that drives everything after it. The idea: a contract is broken into the promises the customer could treat as separate things, and each one is accounted for on its own.\n\nThe rule: a promised good or service is a separate performance obligation only if it is distinct, which requires both of these:\n\n1. **Capable of being distinct.** The customer can benefit from it on its own or together with resources readily available to it, such as services other firms sell.\n2. **Separately identifiable.** The promise is separable from the other promises. It fails when the seller provides a significant integration service, when one item significantly modifies or customizes another, or when the items are highly interdependent.\n\nApplied to Panda's package: Kodiak needs installation before it can use the software, but several other firms offer installation, so the license is capable of being distinct. The installation is routine and does not modify the software, so neither item fails the second test. The support and the training are sold separately and leave the software unchanged. The three years of support are the same service each month, a series that counts as one obligation. That makes four: license, installation, support, and training.\n\nThe chapter's [Example: Bear Co. Software Bundle](/bar/technical-accounting-assets-and-revenue/revenue-recognition#example-bear-co-software-bundle) shows the contrast, where significant customization combines the license and the implementation. See also [Counting Performance Obligations](/bar/technical-accounting-assets-and-revenue/revenue-recognition#counting-performance-obligations).",
+      "followups": [
+        "Why does customization combine a license with its implementation?",
+        "What is a significant integration service?",
+        "How is a production line with many machines counted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01493.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List every promise.** Software license, installation, three years of help-desk support, and a training course.\n2. **Test each for capable of being distinct.** The license can be used once installed, and installation is readily available from other firms. Installation, support, and training are each sold separately by Panda or others. All four pass.\n3. **Test each for separately identifiable.** There is no integration service, no modification (the installation is routine), and no high interdependence. All four pass.\n4. **Apply the series rule.** Support is the same service each month for three years, so it is one obligation, not three or thirty-six.\n5. **Count.** License 1 + installation 1 + support 1 + training 1 = 4 performance obligations.\n\nThe contract has 4 performance obligations. On the exam, list the promises first, ask the two distinct questions of each, and look for customization or integration before combining anything.",
+      "followups": [
+        "How would Panda allocate the $400,000 among these four?",
+        "What if the training changed how the software works?",
+        "Is the license revenue recognized at a point in time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01493.mcq-explain-choices": 1,
+    "MCQ-BAR-01493.mcq-concept": 1,
+    "MCQ-BAR-01493.mcq-steps": 1
+  }
+}

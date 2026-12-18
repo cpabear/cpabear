@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00755",
+  "hash": "d79d1fe6f605",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00755.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the board minutes approving the repurchase and its terms. Equity transactions require approval by the board, so the board's own record of that approval is the primary evidence that the repurchase was authorized.\n\n**The transfer agent's confirmation of the shares outstanding at year-end.** The confirmation is strong, independent evidence of how many shares are issued and outstanding after the repurchase. But it reports the result, not who approved the transaction.\n\n**The canceled check paying the shareholder $600,000 for the shares.** The canceled check supports the payment and its amount. A check can be issued for a purchase no one authorized, so it says nothing about approval.\n\n**The board minutes approving the repurchase and its terms.** This is the answer. Issuances, repurchases, dividends, and splits all require approval by the board or the shareholders, so the minutes are where authorization is recorded. The auditor vouches the repurchase to the board's authorization, and the minutes should show the terms the board approved.\n\n**Management's written representation that the board approved it.** A representation from management supports other evidence but does not replace it. It is management's statement about the board's approval, while the minutes are the board's own record of it.\n\nEach of the other three supports a different assertion. The auditor would use all of them: the minutes for authorization, the canceled check for the payment, and the transfer agent's confirmation for the shares outstanding.",
+      "followups": [
+        "What does the transfer agent confirm in an equity audit?",
+        "What other equity transactions need board approval?",
+        "How is a treasury stock purchase vouched?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00755.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor matches each piece of evidence to the assertion it supports, in the equity audit.\n\nEquity transactions are few, large, and governed by documents. Because they require approval by the board or the shareholders, board minutes are a primary source of evidence: they should show the authorization of stock issuances and repurchases, the declaration of dividends, and stock splits. The auditor vouches stock issuances and treasury stock purchases to the board authorization and to the cash receipt or payment, and, where there is a transfer agent, confirms the shares outstanding directly with the agent.\n\nEach source answers a different question about Bear's repurchase:\n\n| Evidence | What it shows |\n|---|---|\n| Board minutes | The repurchase was authorized, on stated terms |\n| Canceled check | $600,000 was paid to the shareholder |\n| Transfer agent's confirmation | The shares outstanding after the repurchase |\n| Management's representation | Management's assertion, which supports but does not replace the others |\n\nThe question asks only about authorization. Payment and share counts show that the transaction happened and what it did, and a representation is secondhand. The board minutes are the direct record of the board's approval, so they provide the best evidence that the repurchase was authorized. See [Authorization and Documents](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#authorization-and-documents).",
+      "followups": [
+        "Why is a management representation weaker than the minutes?",
+        "What do the articles of incorporation add here?",
+        "Why does the equity audit lean so heavily on documents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00755.mcq-explain-choices": 1,
+    "MCQ-AUD-00755.mcq-concept": 1,
+    "MCQ-AUD-00755.mcq-remember": 1
+  }
+}

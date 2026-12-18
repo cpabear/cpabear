@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01428",
+  "hash": "2afed539f059",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01428.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that no business user approves changes before they go live. Change management requires approval by both IT and the business owner, and Bear has only IT's.\n\n**No one independent of the programmer moves changes into production.** The facts say the opposite: an IT operations staff member, not the programmer who wrote the change, moves it into production. Assuming the most common weakness without reading the stem closely leads here.\n\n**Changes are not tested before they reach production.** Each change is tested in a separate test environment first, one of the key elements of change management.\n\n**No business user approves changes before they go live.** This is the answer. The IT manager's approval shows that a change works technically, but the controller and the revenue staff learn of it only after it is in production. No one who understands how revenue should be calculated and recorded confirms that the change does what the business needs, so a mistaken or inappropriate change could affect revenue before accounting knew about it.\n\n**Changes are not recorded in a change log.** Bear records every step, from the request to the move into production, in its change log.\n\nA quick checklist for questions like this one:\n\n| Key element | Bear's process |\n|---|---|\n| Formal change request | Yes |\n| Testing in a separate environment | Yes |\n| Approval by IT | Yes |\n| Approval by the business owner | No |\n| Migration by someone other than the programmer | Yes |\n| Documentation of each step | Yes |",
+      "followups": [
+        "Why does the controller's approval matter for revenue changes?",
+        "How should emergency changes be approved?",
+        "Does packaged software need the same change controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01428.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the key elements of change management, one of the three IT processes that general IT controls address. The idea: every change to a program that processes transactions should be authorized, tested, approved, and documented before it reaches the live system, so that the code running in production is the code the business wanted.\n\nThe rule: the key elements are formal change requests, testing in a separate environment, approval by both IT and the business owner, separation of the development, testing, and production environments, and a rule that the person who wrote a change is not the person who moves it into production. Each element closes a different gap. IT's approval addresses whether a change works technically; the business owner's approval addresses whether it does what the business needs.\n\nApplied to Bear: the process has a written request, separate testing, IT approval, migration by operations staff rather than the programmer, and a change log. The one missing element is business approval, since the controller and the revenue staff hear about changes only after they are live. Because the revenue module is custom software that Bear's own programmers change, the gap matters: a change to how revenue is calculated could reach production without anyone in accounting confirming it.\n\nSee [Managing Program and Other Changes](/aud/internal-control/information-technology-controls#managing-program-and-other-changes).",
+      "followups": [
+        "Why must the programmer not migrate his or her own change?",
+        "Do change controls apply to converting data to a new system?",
+        "What does the auditor do if change controls are weak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01428.mcq-explain-choices": 1,
+    "MCQ-AUD-01428.mcq-concept": 1
+  }
+}

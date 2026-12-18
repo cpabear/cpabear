@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01866",
+  "hash": "e3054fd9c7f4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01866.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to include the comments and explain why the auditor disagrees. A GAGAS report presents the audited entity's side as well as the auditor's, and when the two conflict, the auditor either modifies the report or explains the disagreement.\n\n**Leave the comments out, since they conflict with the finding.** The views of responsible officials go into the report whether or not the auditor agrees with them. The mistake is thinking only agreeable comments belong in the report. Conflicting comments are the ones readers most need to see, next to the auditor's response.\n\n**Include the comments and explain why the auditor disagrees.** This is the answer. The auditor evaluated the director's comments and still disagrees, so the report includes the written comments, as a copy or a summary, and explains the reasons for the disagreement.\n\n**Include the comments without responding to them.** This gets halfway. The comments do go in the report, but when the auditor disagrees, GAGAS requires the report to explain the reasons. Without that, a reader cannot tell why the finding stands.\n\n**Remove the finding, since the officials dispute it.** The auditor modifies the report only when the comments are valid and supported by sufficient, appropriate evidence. The director offered an assertion, not time records or other evidence, so the finding stays.\n\n| Situation | What the report does |\n|---|---|\n| Comments valid and supported by evidence | Modify the report |\n| Auditor disagrees with the comments | Include them and explain the disagreement |\n| Officials comment only orally | Include a summary the officials have verified |\n| Officials refuse or do not comment in time | Issue without comments and say so |",
+      "followups": [
+        "Must the report include the county's planned corrective actions?",
+        "How does the auditor usually obtain officials' views?",
+        "What are the four elements of a GAGAS finding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01866.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the GAGAS requirement to report the views of responsible officials. The idea: a government audit report is read by legislators, grantors, and the public, so fairness requires that it show the audited entity's side of each finding, not just the auditor's.\n\nThe rule: the auditor obtains and reports the views of responsible officials on the findings, conclusions, and recommendations, and on any planned corrective actions, usually by giving them a draft. Written comments go into the report as a copy or a summary; oral comments go in as a summary the officials verify. When the comments conflict with the findings, the auditor evaluates them. If they are valid and supported by sufficient, appropriate evidence, the auditor modifies the report. If the auditor disagrees, the report explains the reasons for the disagreement. If the entity refuses to comment or cannot do so within a reasonable time, the report says the entity did not provide comments.\n\nApplied here: Grizzly County's finance director disputes the finding in writing but offers no time records or other evidence that the $90,000 of salaries belonged to the grant. The auditor evaluated the comments and still disagrees, so the finding stays, and the report includes the director's comments with an explanation of why the auditor disagrees.\n\nThe chapter works a similar dispute over competitive bids in [Views of Responsible Officials](/aud/attestation-and-review-engagements/governmental-auditing#views-of-responsible-officials).",
+      "followups": [
+        "What if the director had supplied the time records?",
+        "Must written comments be included word for word?",
+        "What if officials cannot comment within a reasonable time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01866.mcq-explain-choices": 1,
+    "MCQ-AUD-01866.mcq-concept": 1
+  }
+}

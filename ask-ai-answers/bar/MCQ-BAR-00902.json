@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00902",
+  "hash": "6d8b28d0a513",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00902.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $285,000. Noncapital financing activities hold the operating grant, the transfer out, and the interest on the bank loan used for operations: $500,000 - $200,000 - $15,000 = $285,000.\n\n**$285,000.** This is the answer. The state operating grant is an operating grant received, the transfer to the General Fund is not for capital, and the bank loan was used to meet operating cash needs, so it is debt not related to capital assets. Interest on that kind of debt goes with it in noncapital financing.\n\n**$300,000.** This leaves out the $15,000 of interest on the bank loan: $500,000 - $200,000 = $300,000. Under FASB, interest paid is an operating cash flow, but a proprietary fund reports interest with the borrowing it relates to. Debt not related to capital assets, and the interest on it, is noncapital financing.\n\n**$345,000.** This adds the $60,000 of interest received: $285,000 + $60,000 = $345,000. In a proprietary fund, interest and dividends received are investing inflows, not financing.\n\n**$1,285,000.** This adds the $1,000,000 federal capital grant: $285,000 + $1,000,000 = $1,285,000. Grants for capital purposes are capital and related financing inflows. Only operating grants are noncapital financing.\n\nThe $400,000 of interest paid on the revenue bonds that built the terminal is capital-related debt service, so it belongs in capital and related financing activities too.",
+      "followups": [
+        "What is net capital and related financing cash flow here?",
+        "Where would principal repaid on the bank loan go?",
+        "How would FASB classify each of these cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00902.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests GASB's four-category statement of cash flows, and in particular what belongs in **noncapital financing activities**.\n\nThe idea: GASB sorts financing cash flows by what the money is for. Borrowing and other support tied to capital assets go in one category; everything else that finances the fund's operations goes in another. Interest follows its debt, so interest paid lands in the same category as the borrowing it relates to.\n\nThe rule: noncapital financing activities include operating grants and subsidies received; transfers to and from other funds, other than for capital; and borrowing and repayment of debt not related to capital assets, along with the interest on it. Capital grants, capital debt, and its interest go to capital and related financing. Interest and dividends received go to investing.\n\n| Cash flow | Amount | Category |\n|---|--:|---|\n| State operating grant received | $500,000 | Noncapital financing |\n| Transfer out to the General Fund | (200,000) | Noncapital financing |\n| Interest on a short-term bank loan for operations | (15,000) | Noncapital financing |\n| Interest on revenue bonds for the terminal | (400,000) | Capital and related financing |\n| Interest received on investments | 60,000 | Investing |\n| Federal capital grant for a runway | 1,000,000 | Capital and related financing |\n\nNet cash provided by noncapital financing activities: $500,000 - $200,000 - $15,000 = $285,000. See [Statement of Cash Flows](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-cash-flows).",
+      "followups": [
+        "Why does GASB put interest received in investing?",
+        "Where would a transfer in for runway construction go?",
+        "Is the operating grant ever an operating cash flow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00902.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what belongs in noncapital financing.** Operating grants, transfers not for capital, and debt not related to capital assets, with its interest.\n2. **Pick out the matching items.** The state operating grant, $500,000; the transfer out, ($200,000); and the interest on the operating bank loan, ($15,000).\n3. **Exclude the rest.** Interest on the terminal revenue bonds and the runway grant are capital and related financing. Interest received is investing.\n4. **Add the noncapital financing items.** $500,000 - $200,000 - $15,000 = $285,000.\n\nThe answer is $285,000.\n\nOn the exam, classify interest paid by asking what the debt financed. Debt for capital assets carries its interest into capital and related financing; any other debt carries its interest into noncapital financing.",
+      "followups": [
+        "What is net cash from investing activities here?",
+        "What if the bank loan had bought equipment?",
+        "Does a transfer out ever go in capital financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00902.mcq-explain-choices": 1,
+    "MCQ-BAR-00902.mcq-concept": 1,
+    "MCQ-BAR-00902.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00927",
+  "hash": "6e66374d778e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00927.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A 10-year schedule of money-weighted investment returns.\" GASB Statement No. 67 requires a single-employer plan to present the annual money-weighted rate of return on plan investments, net of investment expense, as RSI.\n\n**A 10-year schedule of the employer's pension expense.** Pension expense is the employer's measure, which Bear City reports in its own statements. The plan's RSI tracks the net pension liability, contributions, and investment returns.\n\n**A budgetary comparison schedule for the pension trust fund.** Budgetary comparisons are required only for the general fund and major special revenue funds with legally adopted annual budgets. A pension trust fund is neither.\n\n**A 10-year schedule of plan investments at historical cost.** Plan investments are generally reported at fair value, and no RSI schedule reports them at cost.\n\n**A 10-year schedule of money-weighted investment returns.** This is the answer. It is one of the plan's 10-year RSI schedules, along with changes in the net pension liability, the components of the net pension liability and related ratios, and actual compared with actuarially determined contributions, when those are calculated.",
+      "followups": [
+        "What ratios appear in the plan's RSI?",
+        "Where does the plan disclose the net pension liability?",
+        "What counts as investment expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00927.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a pension plan, as opposed to the employer, presents as required supplementary information.\n\nThe idea: the plan and the employer look at the same pension from different sides. The plan reports what it holds and how its funding and investments are doing. The employer reports its own cost, pension expense, and its obligation. Each presents information about its own side.\n\nUnder GASB 67, a single-employer plan presents these 10-year RSI schedules:\n\n1. Changes in the net pension liability.\n2. The components of the net pension liability and related ratios, including the net pension liability as a percentage of covered payroll.\n3. Actual contributions compared with actuarially determined contributions, when those are calculated.\n4. The annual money-weighted rate of return on plan investments, net of investment expense.\n\n| Choice | Where it belongs |\n|---|---|\n| Employer's pension expense | Bear City as employer, in its own statements |\n| Budgetary comparison | The general fund and major special revenue funds with legally adopted annual budgets |\n| Investments at historical cost | Nowhere: plan investments are generally reported at fair value |\n| Money-weighted investment returns | The plan's RSI |\n\nSo the plan presents a 10-year schedule of money-weighted investment returns. See [The Plan's Net Pension Liability](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#the-plans-net-pension-liability).",
+      "followups": [
+        "What does the plan disclose in its notes?",
+        "How does the plan measure fiduciary net position?",
+        "Who reports the net pension liability on the face of statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00927.mcq-explain-choices": 1,
+    "MCQ-BAR-00927.mcq-concept": 1,
+    "MCQ-BAR-00927.mcq-remember": 1
+  }
+}

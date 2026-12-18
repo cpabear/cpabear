@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00596",
+  "hash": "d695b0094891",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00596.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $720,000. The set has no employees and no processes, so it is not a business, and Polar accounts for an asset acquisition: its total cost, including the legal and closing costs, is spread over the assets by relative fair value, with no goodwill.\n\n**$600,000.** This records the building at its fair value, as a business combination would. Polar paid $1,160,000 for assets worth $1,000,000, and in a business combination the $160,000 excess would be goodwill. An asset acquisition recognizes no goodwill, so the excess, along with the transaction costs, is spread over the assets.\n\n**$675,000.** This allocates the cost by Kodiak's carrying amounts: $450,000 / $800,000 = 56.25%, and 56.25% × $1,200,000 = $675,000. The seller's carrying amounts play no role; the cost is allocated by relative fair values.\n\n**$696,000.** This allocates only the $1,160,000 price, 60% × $1,160,000 = $696,000, and expenses the $40,000 of legal and closing costs, as a business combination would. In an asset acquisition, transaction costs are part of the cost of the assets.\n\n**$720,000.** This is the answer. The cost is $1,160,000 + $40,000 = $1,200,000. The building is $600,000 of the $1,000,000 combined fair value, or 60%, so it gets 60% × $1,200,000 = $720,000. Land gets $360,000 and equipment $120,000.\n\nKodiak's carrying amounts are there to distract: Polar records nothing at the seller's book values.",
+      "followups": [
+        "Why does an asset acquisition never produce goodwill?",
+        "What if the set had a substantive process?",
+        "Would a price below fair value create a gain here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00596.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first decision in any purchase of a group of assets: is it a business? The answer changes the accounting.\n\nIf the set is a business, ASC 805's acquisition method applies: each asset at fair value, transaction costs expensed, and any excess of the price over the identifiable net assets recorded as goodwill. If it is not a business, the purchase is an asset acquisition, which works like buying any asset at cost. The cost is the price plus the transaction costs, and that one cost is spread over the assets in proportion to their fair values. No goodwill and no gain can arise, because the allocation always uses up exactly the cost.\n\n| Feature | Business combination | Asset acquisition |\n|---|---|---|\n| Each asset recorded at | Fair value | Share of total cost, by relative fair value |\n| Excess of price over fair value | Goodwill | Spread over the assets |\n| Transaction costs | Expensed | Capitalized |\n\nPolar's set has no employees and no processes, so it is not a business. Its cost is $1,160,000 + $40,000 = $1,200,000, and the fair values set each asset's share:\n\n| Asset | Fair value | Share | Allocated cost |\n|---|---:|---:|---:|\n| Land | $300,000 | 30% | $360,000 |\n| Building | 600,000 | 60% | 720,000 |\n| Equipment | 100,000 | 10% | 120,000 |\n| Total | $1,000,000 | 100% | $1,200,000 |\n\nSo the building is recorded at $720,000. See [Business or Asset Acquisition?](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-or-asset-acquisition).",
+      "followups": [
+        "How does the screen test decide whether a set is a business?",
+        "How is contingent consideration handled in an asset acquisition?",
+        "What happens to in-process R&D in an asset acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00596.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide which method applies.** The set has no employees and no processes, so it is not a business. Polar accounts for an asset acquisition: cost allocated by relative fair value, no goodwill.\n2. **Find the total cost.** Price plus transaction costs: $1,160,000 + $40,000 = $1,200,000.\n3. **Add the fair values.** $300,000 + $600,000 + $100,000 = $1,000,000.\n4. **Find the building's share.** $600,000 / $1,000,000 = 60%.\n5. **Allocate the cost.** 60% × $1,200,000 = $720,000.\n6. **Check the total.** Land: 30% × $1,200,000 = $360,000. Equipment: 10% × $1,200,000 = $120,000. $360,000 + $720,000 + $120,000 = $1,200,000.\n\nThe answer is $720,000.\n\nOn the exam, once a stem says the set is not a business, put the transaction costs into the cost and ignore the seller's carrying amounts.",
+      "followups": [
+        "What would Polar record for the land?",
+        "How would the entry differ if the set were a business?",
+        "Why is equipment recorded above its $100,000 fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00596.mcq-explain-choices": 1,
+    "MCQ-BAR-00596.mcq-concept": 1,
+    "MCQ-BAR-00596.mcq-steps": 1
+  }
+}

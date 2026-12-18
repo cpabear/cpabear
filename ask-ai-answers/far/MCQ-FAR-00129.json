@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00129",
+  "hash": "16a82c97b286",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00129.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $135,000: the $70,000 beginning balance plus a $65,000 net increase in cash and cash equivalents. Operating activities provided $200,000, investing used $55,000, and financing used $80,000.\n\n**$135,000.** This is the answer. Operating: $200,000 + $40,000 - $15,000 - $25,000 = $200,000. Investing: $65,000 - $120,000 = -$55,000. Financing: -$50,000 - $30,000 = -$80,000. Net increase: $200,000 - $55,000 - $80,000 = $65,000, and $70,000 + $65,000 = $135,000.\n\n**$150,000.** This leaves the $15,000 gain in operating activities, so operating cash flows are $215,000 and the ending balance becomes $150,000. The full $65,000 of proceeds is already in investing, so the gain is subtracted from net income to avoid counting it twice.\n\n**$165,000.** This adds the $15,000 gain to net income instead of subtracting it, overstating operating cash flows by $30,000: $135,000 + $30,000. The gain is part of the land proceeds already reported in investing, so it is subtracted.\n\n**$185,000.** This adds the $25,000 increase in accounts receivable instead of subtracting it, overstating operating cash flows by $50,000: $135,000 + $50,000. Sales that customers have not yet paid for brought in no cash.\n\nThe $300,000 building acquired by issuing common stock is there to distract. No cash moved, so it is left out of the statement and disclosed as a noncash investing and financing activity.",
+      "followups": [
+        "How would Grizzly disclose the building acquired for stock?",
+        "Why is the gain subtracted if the land sale brought cash?",
+        "What if the land had been sold at a $15,000 loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00129.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the statement as a whole. The statement of cash flows reconciles the beginning and ending cash balances: the beginning balance, plus the net cash from operating, investing, and financing activities, equals the ending balance. To find the ending balance, build each section and add them to the beginning balance.\n\nEach item goes to one place:\n\n| Grizzly Inc. | Amount |\n|---|---:|\n| Operating: $200,000 + $40,000 - $15,000 - $25,000 | $200,000 |\n| Investing: $65,000 - $120,000 | (55,000) |\n| Financing: -$50,000 - $30,000 | (80,000) |\n| Net increase in cash and cash equivalents | 65,000 |\n| Cash and cash equivalents, January 1, Year 2 | 70,000 |\n| Cash and cash equivalents, December 31, Year 2 | $135,000 |\n\nThe land sale shows the link between the sections: the full $65,000 of proceeds is an investing inflow, so the $15,000 gain inside net income is subtracted in operating activities. Without that, $15,000 of the proceeds would be counted twice.\n\nThe building acquired for common stock is a significant noncash investing and financing activity. It never touches the statement's totals; Grizzly discloses it in a supplemental schedule or in the notes. See [A Complete Statement](/far/financial-statement-presentation/statement-of-cash-flows#a-complete-statement).",
+      "followups": [
+        "Why are the equipment purchase and land sale shown separately?",
+        "What if Grizzly's cash included restricted cash?",
+        "Is interest on the note payable also financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00129.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Operating activities.** Start with net income and adjust: $200,000 + $40,000 depreciation - $15,000 gain - $25,000 increase in receivables = $200,000.\n2. **Investing activities.** Land sale proceeds less the equipment purchase: $65,000 - $120,000 = -$55,000.\n3. **Financing activities.** Note repayment and dividends paid: -$50,000 - $30,000 = -$80,000.\n4. **Leave out the noncash item.** The building acquired for common stock moved no cash; it is disclosed, not reported in the statement.\n5. **Net change.** $200,000 - $55,000 - $80,000 = $65,000 increase.\n6. **Ending balance.** $70,000 + $65,000 = $135,000.\n\nOn the exam, make sure every item lands in exactly one place. The gain is the item most likely to be counted twice.",
+      "followups": [
+        "What if Grizzly had paid $30,000 of dividends in stock?",
+        "Where would the gain appear under the direct method?",
+        "How would a decrease in receivables change the ending balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00129.mcq-explain-choices": 1,
+    "MCQ-FAR-00129.mcq-concept": 1,
+    "MCQ-FAR-00129.mcq-steps": 1
+  }
+}

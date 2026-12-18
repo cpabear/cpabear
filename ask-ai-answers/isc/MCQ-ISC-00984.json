@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00984",
+  "hash": "2090fc60915b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00984.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to confirm each change with the vendor at a number obtained independently. A clerk who can change bank accounts and also record and release invoices could redirect a real vendor's payments, so the changes already made need checking with the real vendor now.\n\n**Call each vendor at the number in its vendor record.** The same access that let a clerk change a bank account lets her change the phone number too. A call to the number in the record could reach the person who redirected the payments, who would confirm the change.\n\n**Confirm each at a number obtained independently.** A number from a source the clerks could not have altered reaches the real vendor, who can say whether it asked for the change. Any change the vendor did not request would call for restoring the account and investigating the payments made to it.\n\n**Ask the clerks to explain.** The clerks are the people whose access created the risk. Their explanation is inquiry, and a clerk who redirected payments would have a ready answer.\n\n**Wait for next month's change report.** A monthly review of vendor master changes by someone outside AP and Purchasing is a sound control going forward. These two changes already happened and may be redirecting payments now, so waiting lets any loss grow.",
+      "followups": [
+        "Why is the clerks' vendor access a control gap?",
+        "Who should review the monthly vendor change report?",
+        "What other analysis can detect fictitious vendors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00984.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a finding in the reconciliation turns into action, including action on what has already happened. Recommendations usually fix the process going forward, but a control gap that has been used may already have caused a loss, and that needs follow-up now.\n\nAt Polar Inc., the narrative says AP staff have view-only access to the vendor master file, but the ERP roles were never set up that way: a control gap. The clerks used the access, making 11 of October's 38 vendor master changes, including 2 bank account changes. A clerk who can change a vendor's bank account and also record and release its invoices could redirect that vendor's payments to herself.\n\nThe recommendations work on two levels:\n\n- **Going forward:** remove vendor master rights from AP roles, route every change through the vendor master team and its callback, and have someone outside AP and Purchasing review the monthly change report.\n- **Now:** confirm each of the two bank account changes with the vendor at an independently obtained number.\n\nThe number must be independent because the same access that changed the bank account could have changed the phone number in the record. Only a number from outside the record reliably reaches the real vendor.\n\nSee [Solution: The Reconciliation](/isc/data-management/reconciling-and-improving-processes#solution-the-reconciliation).",
+      "followups": [
+        "What does the vendor master team's callback involve?",
+        "How is the email approval finding classified?",
+        "What compensating control could cover the gap meanwhile?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00984.mcq-explain-choices": 1,
+    "MCQ-ISC-00984.mcq-concept": 1
+  }
+}

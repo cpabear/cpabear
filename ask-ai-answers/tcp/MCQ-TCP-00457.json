@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00457",
+  "hash": "e6e291b0ce0c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00457.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. With no depreciation reserve required, depreciation is divided between the trust and its beneficiaries in proportion to the accounting income allocated to each. Sam receives $60,000 of the $80,000, or 75%.\n\n**$0.** This leaves all of the depreciation with the trust because the trust owns the building. Ownership does not decide it. Without a reserve, the deduction follows the accounting income.\n\n**$4,000.** This is the trust's share: $16,000 × $20,000 / $80,000 = $4,000, based on the income it accumulated. It is the right computation for the wrong party.\n\n**$12,000.** This is the answer: $16,000 × $60,000 / $80,000 = $12,000. Sam deducts it on his own return, and the trust deducts the other $4,000.\n\n**$16,000.** This gives Sam all of the depreciation because he receives most of the income. The division is proportional, so the trust keeps the share that matches the $20,000 it accumulated.\n\nThe result would differ if the instrument required the trustee to set aside income as a reserve for depreciation. Then the deduction would go first to the trust, up to the amount of the reserve.",
+      "followups": [
+        "What if the instrument required a $16,000 reserve?",
+        "Does a required reserve reduce accounting income?",
+        "What if the trustee had distributed all $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00457.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who gets the depreciation deduction on property a trust owns. The idea is that the deduction follows the income the property produces: when the trust keeps some of the income and pays out the rest, the depreciation is shared the same way.\n\n| Situation | Who deducts depreciation |\n|---|---|\n| No reserve required by the instrument or state law | The trust and the beneficiaries, in proportion to the accounting income allocated to each |\n| The instrument requires a depreciation reserve | The trust first, up to the amount of the reserve |\n\nThe Polar Rental Trust's instrument is silent, and state law requires no reserve, so the proportional rule applies:\n\n| Party | Accounting income | Share | Depreciation |\n|---|---:|---:|---:|\n| Sam | $60,000 | 75% | $12,000 |\n| Trust | 20,000 | 25% | 4,000 |\n| Total | $80,000 | 100% | $16,000 |\n\nSam deducts $12,000 on his own return. The base for the split is accounting income, the amount the trust instrument and state law make available to the income beneficiaries, not DNI or taxable income. See [Other Deduction Rules](/tcp/entity-tax-compliance/trusts#other-deduction-rules).",
+      "followups": [
+        "Does a simple trust split depreciation the same way?",
+        "How does a reserve change accounting income?",
+        "What other deductions does a trust divide or limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00457.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for a reserve.** The instrument says nothing about depreciation, and state law requires no reserve, so depreciation is divided in proportion to accounting income.\n2. **Find Sam's share of accounting income.** $60,000 / $80,000 = 75%.\n3. **Find the trust's share.** $20,000 / $80,000 = 25%.\n4. **Allocate the depreciation to Sam.** $16,000 × 75% = $12,000.\n5. **Allocate the rest to the trust.** $16,000 × 25% = $4,000, and $12,000 + $4,000 = $16,000.\n\nThe answer is $12,000.\n\nRead the reserve sentence first. If the instrument requires a reserve, the trust takes the deduction first, up to the reserve, and the proportional split no longer decides it.",
+      "followups": [
+        "What if Sam had received only $40,000?",
+        "What does the trust deduct if it distributes nothing?",
+        "Where does Sam claim his share of the depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00457.mcq-explain-choices": 1,
+    "MCQ-TCP-00457.mcq-concept": 1,
+    "MCQ-TCP-00457.mcq-steps": 1
+  }
+}

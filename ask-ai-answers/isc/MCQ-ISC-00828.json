@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00828",
+  "hash": "2db4bf48b989",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00828.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a SOC 1® report on the provider's controls. A SOC 1® report covers a service organization's controls relevant to its customers' financial reporting, and the billing application's pricing and invoice controls feed Panda's revenue.\n\n**A SOC 1® report.** This is the answer. Panda needs assurance over controls that affect amounts in its financial statements. Because the controller wants to know the controls operated effectively throughout the year, the right version is a Type 2 report, which covers a stated period.\n\n**A SOC 2® report.** A SOC 2® report addresses security, availability, and the other Trust Services categories. Those matter for a cloud service, but they are not aimed at the customer's financial reporting. The mistake is picking the report most often linked with cloud providers rather than the one that fits the need.\n\n**A bridge letter.** A bridge letter from the provider's management states whether the system or controls changed materially between the end of a report's period and a later date. It is management's own statement, not examined by a service auditor, and it supplements a report rather than replacing one.\n\n**The list of complementary user entity controls.** These are controls the provider assumes its customers perform. They tell Panda what it must do itself, not whether the provider's controls work.\n\nThe number of customers billed each month is background. Whatever the volume, the question is which report addresses controls relevant to financial reporting.",
+      "followups": [
+        "What is the difference between a Type 1 and Type 2 report?",
+        "What are complementary user entity controls?",
+        "When would Panda want a SOC 2 report instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00828.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a cloud customer gets assurance over the controls its provider runs. Under the shared responsibility model, moving to the cloud divides control duties: the provider secures the cloud itself, and the customer secures its data, its users' access, and its configuration. But the customer still needs to know that the provider's share of the controls works, and it cannot test those controls itself.\n\nThe usual source of that assurance is the provider's SOC reports:\n\n- A **SOC 1®** report covers controls relevant to the customer's financial reporting.\n- A **SOC 2®** report covers security, availability, and the other Trust Services categories.\n\nThe reports also list **complementary user entity controls (CUECs)**, controls the provider assumes the customer performs. The customer reads the report and confirms that it actually performs the CUECs and every other control that remains its responsibility.\n\nApplied to Panda: the SaaS billing application calculates the prices and invoices that become Panda's revenue, so the provider's controls over them are relevant to Panda's financial reporting. Panda requests a SOC 1® report, a Type 2 report since it wants evidence that the controls operated throughout the year, and then checks that it performs the CUECs the report lists.\n\nSee [The Shared Responsibility Model](/isc/information-systems/it-infrastructure#the-shared-responsibility-model).",
+      "followups": [
+        "What does security of the cloud mean?",
+        "Who handles identity and access management under SaaS?",
+        "What if the report period ends before Panda's year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00828.mcq-explain-choices": 1,
+    "MCQ-ISC-00828.mcq-concept": 1
+  }
+}

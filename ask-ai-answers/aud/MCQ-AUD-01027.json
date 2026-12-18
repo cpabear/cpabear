@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01027",
+  "hash": "0aeaf31c1868",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01027.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is corrected misstatements, other than clearly trivial ones, found by the audit. For issuers, AS 1301 has the auditor communicate corrected misstatements, other than clearly trivial ones, that might not have been detected except through the audit procedures, whether or not they are material.\n\n**Uncorrected misstatements, but only if material individually or in total.** The cutoff for communicating uncorrected misstatements is clearly trivial, not materiality. Immaterial uncorrected misstatements are communicated too, and for an issuer the auditor gives the audit committee the schedule of uncorrected misstatements presented to management.\n\n**Corrected misstatements that Polar's own controls had already caught.** Misstatements that Polar's controls detected on their own show the controls working. AS 1301 targets corrected misstatements that might not have been detected except through the audit, because those are the ones that reveal something about the company's process.\n\n**Corrected misstatements, other than clearly trivial ones, found by the audit.** This is the answer. A corrected misstatement no longer affects the statements, but the fact that only the auditor found it tells the audit committee something about Polar's own financial reporting process and controls. The auditor communicates these misstatements and discusses what they imply about that process.\n\n**Every uncorrected misstatement, including any the auditor judged clearly trivial.** Clearly trivial misstatements are not accumulated in the first place, so they are not part of what is communicated. The floor is clearly trivial, not zero.\n\nFor a nonissuer, the rule on corrected misstatements is narrower: AU-C 260 asks for the material ones that the audit brought to management's attention, unless everyone charged with governance also manages the entity.",
+      "followups": [
+        "What else goes with uncorrected misstatements to the committee?",
+        "How does the nonissuer rule on corrected misstatements differ?",
+        "Why are clearly trivial misstatements not accumulated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01027.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests which misstatements the auditor reports to the audit committee. The committee oversees financial reporting, so it needs to know two things: what is still wrong with the statements, and what management fixed only because the auditor found it. The first tells it about the statements; the second tells it about the company's own process.\n\nThe auditor accumulates every misstatement found during the audit other than those that are clearly trivial, and asks management to correct them. For those management declines to correct, the auditor communicates each misstatement and its effect, with material ones identified individually, the aggregate effect including prior periods, and a request that they be corrected. The cutoff is clearly trivial, not materiality, under both sets of standards.\n\nCorrected misstatements are where the standards differ:\n\n| | Nonissuer (AU-C 260) | Issuer (AS 1301) |\n|---|---|---|\n| Uncorrected misstatements | All except clearly trivial, material or not | All except clearly trivial, plus the schedule presented to management |\n| Corrected misstatements | Material ones the audit brought to management's attention, unless everyone charged with governance manages the entity | All except clearly trivial that might not have been detected except through the audit, material or not, with a discussion of their implications |\n\nPolar is an issuer, so its auditor communicates the corrected misstatements, other than clearly trivial ones, that the audit found and Polar's controls might have missed. Misstatements Polar's own controls caught are not in that group, and uncorrected misstatements are not limited to material ones. See [Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#uncorrected-misstatements).",
+      "followups": [
+        "Can the audit committee direct management to correct immaterial misstatements?",
+        "Do prior-period uncorrected misstatements enter the aggregate effect?",
+        "Do audit-found corrections suggest a control deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01027.mcq-explain-choices": 2,
+    "MCQ-AUD-01027.mcq-concept": 2,
+    "MCQ-AUD-01027.mcq-remember": 2
+  }
+}

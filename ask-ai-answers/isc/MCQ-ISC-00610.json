@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00610",
+  "hash": "840f517e09a3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00610.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Panda may use ISO/IEC 27001, if the framework is suitable and available to users. Management selects the control criteria in a SOC for Cybersecurity examination, and the Trust Services Criteria are one suitable choice among several.\n\n**Panda may not, since the Trust Services Criteria are required.** The Trust Services Criteria for security, availability, and confidentiality are one suitable set of control criteria, not the only one. The chapter names the NIST Cybersecurity Framework and ISO/IEC 27001 as other frameworks management may use.\n\n**Panda may not, since ISO/IEC 27001 is not issued by the AICPA.** Criteria need not come from the AICPA. What matters is whether a framework is suitable for evaluating the controls and available to the report's users, and frameworks from other bodies can meet both tests.\n\n**Panda may, if the framework is suitable and available to users.** This is the answer. Management selects the control criteria used to evaluate whether the controls within its cybersecurity risk management program were effective to achieve its cybersecurity objectives. ISO/IEC 27001 can serve if it is suitable and available to the report's users, here Panda's investors and lenders.\n\n**Panda may, but the report is then restricted to Panda's management.** A SOC for Cybersecurity report is a general-use report. Using suitable and available criteria from another body does not restrict it, and Panda can still give the report to its investors and lenders.\n\nThe choice of control criteria changes nothing about the description, which is still measured against the description criteria for a cybersecurity risk management program. Panda's years with ISO/IEC 27001 explain why management wants it, but they are not what makes it acceptable.",
+      "followups": [
+        "Why is a SOC for Cybersecurity report general use?",
+        "Which criteria measure Panda's description of its program?",
+        "Could Panda use ISO/IEC 27001 in a SOC 2® examination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00610.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who chooses the control criteria in a SOC for Cybersecurity examination and what limits that choice.\n\nA SOC for Cybersecurity examination measures two things with two sets of criteria. Management's description of its cybersecurity risk management program is measured against the AICPA's description criteria for such a program. The controls within the program are measured against control criteria, and those management selects.\n\nThe rule: management may use the Trust Services Criteria for security, availability, and confidentiality, or another framework that is suitable and available to users, such as the NIST Cybersecurity Framework or ISO/IEC 27001. Two tests decide it, and neither asks who issued the framework:\n\n- **Suitable:** the framework is fit for evaluating whether the controls were effective to achieve the entity's cybersecurity objectives.\n- **Available to users:** the report's users can get the criteria, so they can understand what the controls were measured against.\n\nPanda's security team already manages information security under ISO/IEC 27001, and management prefers it to the Trust Services Criteria. That is a permitted choice, provided the framework passes both tests. Nothing about it narrows the audience: the report stays general use, so Panda can give it to its investors and lenders as planned.",
+      "followups": [
+        "What three parts make up a SOC for Cybersecurity report?",
+        "How do the description criteria differ from DC section 200?",
+        "Why wouldn't a SOC 2® report fit Panda's investors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00610.mcq-explain-choices": 1,
+    "MCQ-ISC-00610.mcq-concept": 1,
+    "MCQ-ISC-00610.mcq-remember": 1
+  }
+}

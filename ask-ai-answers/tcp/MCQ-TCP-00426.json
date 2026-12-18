@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00426",
+  "hash": "947e29c0edd4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00426.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000; $10,000. The mortgage Grizzly assumes exceeds the land's basis, so Sarah recognizes §357(c) gain, and that gain brings the basis of her new shares up to zero instead of below it. Her total stock basis stays at $10,000.\n\n**$0; $0.** This nets the $35,000 mortgage against all of Sarah's basis, $10,000 + $20,000 - $35,000 = -$5,000, and stops at zero without recognizing any gain. Basis cannot go below zero, and §357(c) deals with that by treating liabilities in excess of the property's basis as gain. The gain lifts the new shares' basis to zero; it never cuts into her existing $10,000.\n\n**$0; $30,000.** This ignores the mortgage and simply adds the land's $20,000 basis to her $10,000. A liability the corporation assumes is treated as money Sarah receives: it reduces the basis of her stock, and any excess over the property's basis is gain.\n\n**$5,000; $0.** This compares the mortgage with the land's basis plus her existing stock basis: $35,000 - ($20,000 + $10,000) = $5,000. Section 357(c) compares the liabilities only with the adjusted basis of the property transferred, $20,000, so the gain is $15,000 and her old shares keep their $10,000.\n\n**$15,000; $10,000.** This is the answer. The gain is $35,000 - $20,000 = $15,000, long-term capital gain because she has held the land as an investment for years, and it goes on her own return, not the K-1. The new shares take $20,000 - $35,000 + $15,000 = $0, so her total stock basis is $10,000 + $0 = $10,000.\n\nThe land's $90,000 FMV is there to distract: it enters neither the gain nor the basis. And because the mortgage was placed on the land five years ago, not in anticipation of the transfer, §357(b) does not treat the whole liability as boot.",
+      "followups": [
+        "What is Grizzly's basis in the land afterward?",
+        "Why isn't the §357(c) gain on Sarah's K-1?",
+        "What if the mortgage were placed just before the transfer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00426.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a shareholder contributes property subject to a liability larger than the property's basis.\n\nIn plain English, when Grizzly takes over Sarah's mortgage, she is relieved of a debt, which works like receiving cash. Usually that relief just lowers the basis of the stock she gets for the property. But basis cannot go below zero, so when the debt is bigger than the property's basis, the excess is taxed now.\n\nThe rules:\n\n1. Sarah controls Grizzly, so the contribution is tax-free under §351, and the new shares take the property's adjusted basis, reduced by the liabilities Grizzly assumes.\n2. Under §357(c), liabilities assumed in excess of the adjusted basis of the property transferred are gain. The test looks only at the property contributed, not at stock the shareholder already owns.\n3. The gain is added back to the new shares' basis, which lands at zero.\n4. The property's FMV plays no part.\n\n| Sarah's contribution | Amount |\n|---|---:|\n| Land's adjusted basis | $20,000 |\n| Less mortgage assumed | (35,000) |\n| Plus §357(c) gain | 15,000 |\n| Basis of the new shares | $0 |\n| Existing stock basis | 10,000 |\n| Stock basis after the contribution | $10,000 |\n\nThe gain takes its character from the land, a capital asset she has held for years, so it is long-term capital gain. It is Sarah's own gain, not a corporate item, so it goes on her return rather than the K-1. Grizzly takes the land at $20,000 + $15,000 = $35,000. Exercise 1 treats Dana's mortgaged land the same way in [the solution to Exercise 1](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution).",
+      "followups": [
+        "How does §357(b) differ from §357(c)?",
+        "What if the mortgage were less than the land's basis?",
+        "How would a partner's contribution of this land differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00426.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check §351.** Sarah owns all of Grizzly's stock, so the contribution qualifies and is tax-free apart from §357(c).\n2. **Compare the mortgage with the land's basis.** $35,000 - $20,000 = $15,000 of excess. Use the land's basis alone; Sarah's existing $10,000 of stock basis does not enter this test.\n3. **Recognize the excess as gain.** $15,000 of §357(c) gain, long-term capital gain because the land is an investment she has held for years.\n4. **Compute the basis of the new shares.** Land's basis $20,000 - mortgage assumed $35,000 + gain recognized $15,000 = $0.\n5. **Add her existing basis.** $10,000 + $0 = $10,000.\n6. **Set aside the FMV.** The land's $90,000 value enters neither figure.\n7. **Answer in the order asked.** Gain first, then basis: $15,000; $10,000.\n\nOn the exam, when a contribution carries a mortgage, compare the mortgage with the basis of the property contributed before you touch any other basis. That one comparison decides whether there is gain.",
+      "followups": [
+        "What if the mortgage had been $18,000?",
+        "How does this contribution show on Form 7203?",
+        "What if Sarah's existing stock basis were zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00426.mcq-explain-choices": 1,
+    "MCQ-TCP-00426.mcq-concept": 1,
+    "MCQ-TCP-00426.mcq-steps": 1
+  }
+}

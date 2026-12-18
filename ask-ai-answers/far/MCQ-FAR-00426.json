@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00426",
+  "hash": "24e3884f9688",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00426.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $808,000. Warrants that can be exercised only by surrendering the bond are nondetachable: the holder cannot keep the bond and sell the warrant, so the two are one security, treated like convertible bonds, and all of the proceeds are debt.\n\n**$768,392.** This splits the proceeds by relative fair values, as for detachable warrants. The bonds alone would be worth $800,000 × 97% = $776,000 and the warrants $40,000, so the bonds' share would be $808,000 × $776,000 ÷ $816,000 = $768,392. Nondetachable warrants cannot be separated from the bonds, so nothing goes to equity.\n\n**$776,000.** This records the bonds at their estimated value without the warrants, which is only an input to the allocation used for detachable warrants. Here the bonds and warrants are recorded together at the full proceeds.\n\n**$800,000.** This records the bonds at face and leaves out the $8,000 premium. The bonds sold at 101, so they start above face.\n\n**$808,000.** This is the answer: $800,000 of face plus an $8,000 premium, all debt, with nothing allocated to additional paid-in capital.\n\nThe investment banker's estimates are there to distract. They would matter only if the warrants were detachable.\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 808,000\nCr. Bonds payable[l] 800,000\nCr. Premium on bonds payable[l] 8,000\n```",
+      "followups": [
+        "Why are convertible bonds recorded entirely as debt?",
+        "How is the $8,000 premium amortized?",
+        "What wording signals that warrants are detachable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00426.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between detachable and nondetachable warrants, and the test is whether the warrant can live apart from the bond.\n\n- **Detachable warrants** can be traded separately. The issuer has sold two securities, so the proceeds are split by relative fair values, and the warrants' share goes to additional paid-in capital.\n- **Nondetachable warrants** can be exercised only by surrendering the bond. The holder can keep the bond or get the stock, never both, which is the position of a holder of a convertible bond. So the bonds are treated like convertible bonds: all of the proceeds are recorded as debt, and nothing is allocated to equity.\n\n| | Detachable | Nondetachable |\n|---|---|---|\n| Securities sold | Two | One |\n| Proceeds to debt | Bonds' relative fair value share | All |\n| Proceeds to equity | Warrants' share | None |\n\nKodiak's warrants can be exercised only by surrendering the bond, so they are nondetachable. The full $808,000 is debt: $800,000 of face and an $8,000 premium, amortized over the 10 years. The banker's estimates of $776,000 and $40,000 would drive the split only for detachable warrants.\n\nThat is why the answer is $808,000. See [Bonds Issued with Detachable Warrants](/far/liabilities/long-term-liabilities-and-bonds#bonds-issued-with-detachable-warrants).",
+      "followups": [
+        "How would detachable warrants change the carrying amount?",
+        "Is convertible debt ever split between debt and equity?",
+        "Does the premium make interest expense rise or fall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00426.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the warrants.** They can be exercised only by surrendering the bond, so they are nondetachable.\n2. **Apply the nondetachable rule.** The bonds and warrants are one security, accounted for like convertible bonds: all of the proceeds are debt.\n3. **Find the proceeds.** $800,000 × 101% = $808,000.\n4. **Split into face and premium.** Face is $800,000, and the premium is $808,000 - $800,000 = $8,000.\n5. **Set aside the banker's estimates.** The $776,000 value of the bonds alone and the $40,000 value of the warrants would be used only to allocate proceeds for detachable warrants.\n\nKodiak's bonds start at a carrying amount of $808,000.\n\nOn the exam, read how the warrants work before computing anything. \"Only by surrendering the bond\" means nondetachable. When the warrants are nondetachable, fair values given for an allocation are there to tempt you.",
+      "followups": [
+        "What if the warrants could be traded separately?",
+        "What entry does Kodiak record at issuance?",
+        "Why are the banker's fair value estimates ignored?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00426.mcq-explain-choices": 1,
+    "MCQ-FAR-00426.mcq-concept": 1,
+    "MCQ-FAR-00426.mcq-steps": 1
+  }
+}

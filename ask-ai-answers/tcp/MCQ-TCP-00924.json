@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00924",
+  "hash": "241c51ed51f0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00924.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000; $900,000. Only Jordan's half of the community property is included in his gross estate, but both halves take a new basis equal to their value at his death.\n\n**$0; $900,000.** This mixes up inclusion with the marital deduction. Jordan's half passes to Casey, so it qualifies for the marital deduction and bears no estate tax, but it is still included in his gross estate first. Inclusion is also what gives it a new basis.\n\n**$450,000; $600,000.** This applies the rule for spouses who hold property as joint tenants with right of survivorship: the decedent's half steps up to $450,000, and the survivor's half keeps its $150,000 cost. Community property gets a better result.\n\n**$450,000; $900,000.** This is the answer. Half of the $900,000 value, $450,000, is included in Jordan's estate. Both halves of community property step up, so Casey's basis is $450,000 for Jordan's half plus $450,000 for her own half, or $900,000.\n\n**$900,000; $900,000.** This includes the whole value in Jordan's estate, as if both halves could step up only if both were included. Casey owned half of the community property herself, so only Jordan's half is included, even though both halves step up.\n\n| | Community property | Spousal joint tenancy |\n|---|---:|---:|\n| Included in Jordan's gross estate | $450,000 | $450,000 |\n| Basis of Jordan's half | $450,000 | $450,000 |\n| Basis of Casey's own half | $450,000 | $150,000 |\n| Casey's total basis | $900,000 | $600,000 |",
+      "followups": [
+        "What if they held the stock as tenants by the entirety?",
+        "Does the marital deduction affect Casey's basis?",
+        "What if the stock had fallen in value instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00924.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The idea: when someone dies, inherited property generally takes a basis equal to its value at death, which wipes out the built-in gain. How much of a married couple's property gets that fresh basis depends on how they hold title.\n\nThe rules:\n\n- In community property states, property acquired during the marriage is owned equally by the spouses, so 50% is included in the first spouse's gross estate.\n- For community property, both halves receive a basis step-up, even though only half is included.\n- For spouses holding property as joint tenants with right of survivorship, only the decedent's half is included, and only that half steps up.\n\nApplied here: the stock cost $300,000 and is worth $900,000 at Jordan's death. His half, $450,000, is included in his estate, and because it passes to Casey, the marital deduction keeps it from being taxed. Because the stock is community property, Casey's own half steps up too, so her basis in all of it is $900,000. She could sell the next day with no gain. Under spousal joint tenancy, her basis would have been only $600,000, leaving $300,000 of gain on the same sale.\n\nSee [Forms of Ownership](/tcp/personal-financial-planning#forms-of-ownership).",
+      "followups": [
+        "How is joint tenancy between siblings included in an estate?",
+        "What is tenancy by the entirety?",
+        "Why does the basis step-up matter for a later sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00924.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the value at death.** The stock is worth $900,000.\n2. **Find the amount included.** Community property belongs half to each spouse, so Jordan's estate includes $900,000 × 50% = $450,000.\n3. **Step up Jordan's half.** Casey's basis in the half she inherits is its $450,000 value at death.\n4. **Step up Casey's own half.** For community property, the survivor's half also steps up, to $450,000.\n5. **Add the halves.** $450,000 + $450,000 = $900,000.\n\nThe answer is $450,000; $900,000. On the exam, check the form of ownership before figuring basis: community property steps up both halves, spousal joint tenancy only one.",
+      "followups": [
+        "What would Casey's gain be if she sold for $950,000?",
+        "How would joint tenancy change Casey's basis?",
+        "What if Casey had died first instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00924.mcq-explain-choices": 1,
+    "MCQ-TCP-00924.mcq-concept": 1,
+    "MCQ-TCP-00924.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00365",
+  "hash": "38e8d868e2e7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00365.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $75,000. Claims and a loss are both probable, and the loss is the cost of repairing the 500 e-bikes not yet fixed: 500 × $150 = $75,000.\n\n**$0.** This waits for a claim to be filed. An unasserted claim is accrued when its assertion is probable and, once asserted, a loss is probable and reasonably estimable. Counsel expects claims and expects Kodiak to lose them, so both conditions are met.\n\n**$75,000.** This is the answer. Of the 600 e-bikes sold, 100 have already been repaired, leaving 600 - 100 = 500. At $150 each, the remaining repairs cost $75,000.\n\n**$90,000.** This is 600 × $150, which includes the 100 e-bikes already repaired. Their 100 × $150 = $15,000 was paid and expensed in Year 1, so no obligation remains for them, and accruing it again would count it twice.\n\n**$900,000.** This is 500 × $1,800, measuring the loss at the e-bikes' selling price as if Kodiak would refund every remaining sale. Kodiak plans to repair the brakes, so the loss is the cost of the repairs.\n\nThe $1,800 selling price is there to distract; the planned remedy, a $150 repair, sets the estimate.",
+      "followups": [
+        "What if counsel thought claims were unlikely to be made?",
+        "What if Kodiak planned refunds instead of repairs?",
+        "Where does the $15,000 already spent appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00365.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the unasserted-claim test with the usual measurement of a probable loss.\n\n**Step one: will claims be asserted?** An unasserted claim is one no one has made yet, though the event behind it, here the faulty brakes, has already happened. If assertion is not probable, nothing is accrued or disclosed. Counsel expects claims once owners learn of the defect, so assertion is probable.\n\n**Step two: the usual test on the outcome.** Counsel expects Kodiak to lose the claims, so a loss is probable. The planned repair cost gives a reasonable estimate. Both accrual conditions are met.\n\n**Measuring the loss.** The accrual covers only the obligation that remains at year-end. The 100 e-bikes already repaired cost $15,000, which Kodiak paid and expensed in Year 1. The remaining 500 will cost $150 each:\n\n```journal\nDec 31, Year 1\nDr. Loss from product defects[lo] 75,000\nCr. Estimated liability for product defects[l] 75,000\n```\n\nThe measure is what Kodiak expects to spend to resolve the claims, the repairs, not the $1,800 selling price. So Kodiak accrues 500 × $150 = $75,000. See [Unasserted Claims](/far/liabilities/contingencies-and-commitments#unasserted-claims).",
+      "followups": [
+        "What if the loss were only reasonably possible?",
+        "What if an insurer agreed to cover the repairs?",
+        "What if the repair cost were a range instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00365.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check assertion.** Counsel expects claims once owners learn of the defect, so assertion is probable. Move on.\n2. **Check the outcome.** Counsel expects Kodiak to lose, so a loss is probable, and the planned $150 repair cost makes it reasonably estimable. Accrue.\n3. **Count the units still to fix.** 600 sold - 100 already repaired = 500.\n4. **Price the repairs.** 500 × $150 = $75,000.\n5. **Exclude what is already settled.** The 100 × $150 = $15,000 for the repaired e-bikes was paid and expensed in Year 1, so it is not part of the liability.\n6. **Ignore the selling price.** Kodiak is repairing, not refunding, so the $1,800 price is irrelevant.\n7. **Answer.** Accrue $75,000.\n\nOn the exam, measure the liability by the remedy the company plans and only for what remains undone at year-end.",
+      "followups": [
+        "What if 200 e-bikes had already been repaired?",
+        "What would the journal entry be at year-end?",
+        "Does the accrual cover e-bikes sold in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00365.mcq-explain-choices": 1,
+    "MCQ-FAR-00365.mcq-concept": 1,
+    "MCQ-FAR-00365.mcq-steps": 1
+  }
+}

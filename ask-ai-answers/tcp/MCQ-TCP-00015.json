@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00015",
+  "hash": "98f26f96399e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00015.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,500. The minimum tax credit can reduce regular tax only down to that year's tentative minimum tax, so Kim uses $3,500 in 2027 and carries the rest forward.\n\n**$0.** This uses the entire $9,000 credit in 2027. The credit cannot push the tax below the $48,500 tentative minimum tax, so it can take only $52,000 - $48,500 = $3,500 off Kim's regular tax.\n\n**$3,500.** This is the credit Kim uses in 2027, the excess of her regular tax over her tentative minimum tax. The question asks what is left for 2028.\n\n**$5,500.** This is the answer. All $9,000 of Kim's 2026 AMT came from the ISO exercise, a deferral item, so all of it is credit. She uses $3,500 in 2027, pays $48,500, and carries $9,000 - $3,500 = $5,500 forward, with no time limit.\n\n**$9,000.** This assumes the credit must wait until the ISO shares are sold. The credit can be used in any later year in which regular tax exceeds the tentative minimum tax, whether or not the shares have been sold.\n\nKim's still holding the shares at the end of 2027 is there to distract: it does not block the credit. A later sale would help, though. The negative adjustment in the year of sale lowers the tentative minimum tax and widens the gap the credit can fill.",
+      "followups": [
+        "What if Kim's 2027 tentative minimum tax were $55,000?",
+        "Can the minimum tax credit be carried back?",
+        "How does selling the ISO shares free up more credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00015.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the minimum tax credit is used in later years.\n\nThe idea: AMT caused by timing differences, such as an ISO exercise, is often just tax paid early. The minimum tax credit gives it back in later years, against regular tax, but in a way that never creates new AMT.\n\nThe rules:\n\n- AMT caused by deferral items becomes a credit; AMT caused by exclusion items does not.\n- The credit carries forward indefinitely, with no carryback.\n- In a later year, it reduces regular tax only by the amount that regular tax exceeds that year's tentative minimum tax. Whatever is not used keeps carrying forward.\n\n| Kim's credit | Amount |\n|---|---:|\n| Credit from 2026, all from the ISO exercise | $9,000 |\n| 2027 regular tax | $52,000 |\n| 2027 tentative minimum tax | $48,500 |\n| Credit usable in 2027, $52,000 - $48,500 | $3,500 |\n| Carryforward to 2028, $9,000 - $3,500 | $5,500 |\n\nKim pays $48,500 for 2027, exactly her tentative minimum tax, so the credit could go no further. That is why the answer is $5,500. See [The Minimum Tax Credit](/tcp/individual-compliance-and-tax-planning/#the-minimum-tax-credit).",
+      "followups": [
+        "What if part of Kim's 2026 AMT came from state taxes?",
+        "Why can't the credit reduce tax below the tentative minimum tax?",
+        "How did Kim's ISO exercise cause AMT in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00015.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Size the credit.** All $9,000 of the 2026 AMT came from the ISO exercise, a deferral item, so the credit is $9,000.\n2. **Find the 2027 limit.** Regular tax minus tentative minimum tax: $52,000 - $48,500 = $3,500.\n3. **Use the lesser.** $3,500 is less than $9,000, so Kim uses $3,500 and pays $48,500.\n4. **Carry the rest forward.** $9,000 - $3,500 = $5,500 to 2028.\n\nAnswer: $5,500.\n\nRead the last line of the stem twice. The credit used and the credit carried forward are both among the choices, and together they add up to the total credit.",
+      "followups": [
+        "What if Kim's 2027 regular tax had been $60,000?",
+        "Which AMT items never produce a credit?",
+        "How long can Kim carry the credit forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00015.mcq-explain-choices": 1,
+    "MCQ-TCP-00015.mcq-concept": 1,
+    "MCQ-TCP-00015.mcq-steps": 1
+  }
+}

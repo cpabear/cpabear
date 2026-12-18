@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01446",
+  "hash": "e530af9154f6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01446.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. The conversion reconciliation compares record counts and control totals from the old system with the new one, then explains the differences with the exception report. Whatever the exception report does not explain must be investigated.\n\n**$0.** This stops at the record counts. The old system held 5,240 invoices and the new ERP 5,236, a difference of 4, which is exactly the 4 rejected invoices on the exception report. But agreeing counts do not show that amounts came through unchanged, and the totals differ by more than the rejected invoices.\n\n**$8,000.** This is the answer. The totals differ by $7,815,000 - $7,778,000 = $37,000. The 4 rejected invoices explain $29,000 of that, leaving $37,000 - $29,000 = $8,000 unexplained.\n\n**$29,000.** This is the part of the difference that the exception report does explain: the 4 invoices the ERP rejected for missing customer numbers. The question asks for the part it leaves unexplained.\n\n**$37,000.** This is the whole difference in totals, before taking out the $29,000 of rejected invoices. It overstates what remains to be investigated.\n\n| Item | Invoices | Total |\n|---|---:|---:|\n| Old system at cutover | 5,240 | $7,815,000 |\n| New ERP after load | 5,236 | $7,778,000 |\n| Difference | 4 | $37,000 |\n| Rejected on exception report | 4 | $29,000 |\n| Unexplained | 0 | $8,000 |\n\nBecause the counts agree, the $8,000 most likely comes from amounts changed in the move, or from a lost invoice offset by a duplicated one. The $8,120,000 December 31 balance is not needed.",
+      "followups": [
+        "What else must happen before the old system is retired?",
+        "Does the auditor also need to understand the old system?",
+        "Why do counts and totals catch different errors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01446.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests conversion controls: the controls over moving data from an old system to a new one.\n\nIn plain English, when an entity replaces a system, its open invoices, master records, quantities, and balances have to be copied across. Anything can happen in the copy: records dropped, loaded twice, or changed. Conversion controls show that what arrived matches what left.\n\nThe rule: typical conversion controls:\n\n1. **Reconcile record counts and control totals** from the old system to the new one at cutover.\n2. **Compare account balances** before and after.\n3. **Clear the exception reports** from the data load.\n4. **Have someone independent of the project approve the results** before the old system is retired.\n\nCounts and totals catch different problems. A count catches records lost or duplicated; a total also catches amounts changed. That is why both are needed.\n\nApplied to Ursa: the counts agree once the 4 rejected invoices are counted (5,240 - 5,236 = 4). The totals do not: $7,815,000 - $7,778,000 = $37,000, of which the rejected invoices explain $29,000. The remaining $8,000, with every invoice accounted for by count, points to amounts changed in the move, or to a lost invoice offset by a duplicated one. Ursa must find it and load the 4 rejected invoices before the results are approved. For the auditor, the conversion is itself a point where misstatements can arise, so its understanding of the year's process covers it, along with the old system that processed receivables before April 1.\n\nSee [When the Process Changes During the Year](/aud/internal-control/business-processes-and-walkthroughs#when-the-process-changes-during-the-year).",
+      "followups": [
+        "How does the auditor cover the months before April 1?",
+        "Why does a new system raise the risk of misstatement?",
+        "What would a walkthrough of the new ERP not show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01446.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the difference in counts.** 5,240 invoices in the old system - 5,236 in the new ERP = 4 invoices.\n2. **Explain the count with the exception report.** The report lists 4 rejected invoices, so the counts reconcile: 4 - 4 = 0.\n3. **Find the difference in totals.** $7,815,000 - $7,778,000 = $37,000.\n4. **Take out what the exception report explains.** The 4 rejected invoices total $29,000: $37,000 - $29,000 = $8,000.\n5. **Ignore the noise.** The $8,120,000 December 31 balance has nothing to do with the cutover.\n\nThe unexplained difference is $8,000. On the exam, reconcile counts and totals separately: agreeing counts never prove that the amounts came through unchanged.",
+      "followups": [
+        "What if the counts had differed by 5 invoices?",
+        "What other conversion controls should Ursa have?",
+        "Who should approve the reconciliation results?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01446.mcq-explain-choices": 1,
+    "MCQ-AUD-01446.mcq-concept": 1,
+    "MCQ-AUD-01446.mcq-steps": 1
+  }
+}

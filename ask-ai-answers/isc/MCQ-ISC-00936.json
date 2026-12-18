@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00936",
+  "hash": "e0d7222d1d17",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00936.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no rows at all. `WHERE` runs before `GROUP BY`, and when it keeps nothing, there is nothing to group, so a grouped query returns an empty result.\n\n**One row with a NULL total.** This is what a query with aggregate functions and no `GROUP BY` returns when no rows qualify: one row, with `COUNT` as 0 and `SUM` as NULL. Adding `GROUP BY` changes that. Each result row is a group, and no rows form no groups.\n\n**One row for each customer.** Groups come from the rows that survive `WHERE`, not from the customers in the Invoices table or the Customers table. No invoice has the status Opened, so no customer gets a group.\n\n**An error.** A filter that matches nothing is valid SQL. The database runs the query and returns an empty result without complaint, which is what makes a typo like this dangerous.\n\n**No rows at all.** This is the answer. The misspelled status matches none of the values in the column (Paid, Open, and Disputed), `WHERE` keeps no invoices, and `GROUP BY` has nothing to form groups from.\n\nAn empty result can look like a clean one: no customers with open invoices. Before concluding that, run `SELECT DISTINCT Status FROM Invoices` to see the values the column actually holds, and confirm that the filter matches one of them.",
+      "followups": [
+        "What would the query return without GROUP BY?",
+        "Why does COUNT return 0 but SUM return NULL?",
+        "How does COALESCE(SUM(Amount), 0) change an empty total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00936.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what aggregate queries return when the filter keeps nothing. The idea: an aggregate summarizes the rows it is given, and when there are none, what comes back depends on whether the query groups.\n\nThe rules:\n\n- **No `GROUP BY`.** The whole filtered table is one group, so the query always returns one row. `COUNT` reports 0, and `SUM`, `AVG`, `MIN`, and `MAX` report NULL, since there is nothing to add, average, or compare.\n- **With `GROUP BY`.** Each result row is a group built from rows that passed `WHERE`. No rows means no groups, so the query returns no rows at all.\n\nApplied here, `WHERE Status = 'Opened'` matches none of Bear's invoices, whose statuses are Paid, Open, and Disputed. With `GROUP BY CustomerID`, there are no groups, and the result is empty.\n\nThe risk for an auditor is that an empty result reads as \"none exist\" when the filter itself may be wrong, through a misspelled status or a code the system does not use. A filter that matches nothing is as likely to be wrong as right. Check the column's real values with `SELECT DISTINCT Status FROM Invoices` before accepting an empty result. The chapter covers this in [Aggregates Over No Rows](/isc/data-management/sql-queries#aggregates-over-no-rows).",
+      "followups": [
+        "Why is an empty result risky in an audit?",
+        "Could a blank total be mistaken for zero?",
+        "How do I see which statuses the column holds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00936.mcq-explain-choices": 1,
+    "MCQ-ISC-00936.mcq-concept": 1
+  }
+}

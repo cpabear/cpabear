@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00115",
+  "hash": "262cc8efb92e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00115.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $335,000. In Year 1, absorption income exceeded variable income by $260,000 - $235,000 = $25,000, the fixed overhead deferred in the inventory built that year. Moon Bear ended Year 2 with no inventory, so that inventory was sold in Year 2, and the $25,000 was released into absorption cost of goods sold. Year 2 absorption income is therefore $25,000 lower than variable income: $310,000 + $25,000 = $335,000.\n\n**$285,000.** This subtracts the $25,000 again, $310,000 - $25,000, as if inventory had grown in Year 2 as it did in Year 1. Inventory fell to zero in Year 2, so absorption income is the lower one.\n\n**$310,000.** This assumes production equaled sales in Year 2. Inventory fell from its Year 1 level to zero, so Year 2 released the fixed overhead deferred in Year 1.\n\n**$335,000.** This is the answer. As a check, both methods earn the same total over the two years, because all the inventory built in Year 1 was sold by the end of Year 2: $260,000 + $310,000 = $570,000, and $570,000 - $235,000 = $335,000.\n\n**$360,000.** This adds back $25,000 for the deferral in Year 1 and another $25,000 for its release in Year 2: $310,000 + $50,000. Only the release affects Year 2; the deferral already showed up in Year 1's incomes.",
+      "followups": [
+        "Why do the two-year totals have to match?",
+        "What if Moon Bear had ended Year 2 with some inventory?",
+        "Which method shows higher income when inventory falls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00115.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the idea that absorption and variable costing differ only in timing. Over the life of the inventory, both methods expense the same fixed overhead and report the same total income. They differ only in which year the fixed overhead is expensed.\n\nThe rule: absorption income - variable income = change in inventory units × fixed overhead per unit, when the rate per unit is the same in both years.\n\n- **Year 1:** inventory grew from zero. Absorption costing deferred fixed overhead in it, so its income was higher by $260,000 - $235,000 = $25,000.\n- **Year 2:** inventory fell back to zero. The same units, at the same rate, were sold, so absorption costing released exactly the $25,000 it had deferred, and its income was $25,000 lower.\n\n| Operating income | Year 1 | Year 2 | Total |\n|---|---:|---:|---:|\n| Absorption costing | $260,000 | $310,000 | $570,000 |\n| Variable costing | 235,000 | 335,000 | 570,000 |\n| Difference | $25,000 | ($25,000) | $0 |\n\nThe chapter's Kodiak Partners example shows the same pattern: absorption income was $40,000 higher in Year 1 and $40,000 lower in Year 2, and both methods reported $400,000 over the two years. See [Worked Example: Kodiak Partners, Two Years](/bar/business-analysis-historical/activity-based-and-variable-costing#worked-example-kodiak-partners-two-years).",
+      "followups": [
+        "Why must the rate per unit be the same both years?",
+        "Which income would a manager prefer in Year 1?",
+        "How much inventory did Year 1 build at $10 a unit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00115.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the Year 1 difference.** $260,000 - $235,000 = $25,000. Absorption income was higher, so $25,000 of fixed overhead was deferred in the inventory built in Year 1.\n2. **Trace that inventory.** Moon Bear began Year 1 and ended Year 2 with no inventory, so the Year 1 inventory was sold in Year 2.\n3. **Find the Year 2 difference.** With the same rate per unit, selling that inventory releases the same $25,000 into absorption cost of goods sold, so absorption income is $25,000 lower in Year 2.\n4. **Solve for variable costing income.** $310,000 + $25,000 = $335,000.\n5. **Check with the totals.** Absorption: $260,000 + $310,000 = $570,000. Variable: $235,000 + $335,000 = $570,000.\n\nThe answer is $335,000.\n\nOn the exam, \"no inventory at the start and at the end\" of a span of years means the two methods' totals for that span are equal, which is often the quickest route to a missing figure.",
+      "followups": [
+        "Why does absorption income fall when inventory falls?",
+        "Would the totals still match if the rate changed?",
+        "What if Year 2 had ended with Year 2 units in stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00115.mcq-explain-choices": 1,
+    "MCQ-BAR-00115.mcq-concept": 1,
+    "MCQ-BAR-00115.mcq-steps": 1
+  }
+}

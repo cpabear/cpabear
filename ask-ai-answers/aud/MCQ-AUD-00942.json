@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00942",
+  "hash": "67a4b65a54e5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00942.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,500. Of the two differences Sun Bear reports, only the returned goods are an error in Bear's records; the check is a timing difference.\n\n**$0.** This treats both differences as timing differences. The check is one, but the returned goods are not. Bear received them on December 22, Year 1, before year-end, and never issued a credit memo, so at December 31 Bear's records still charged Sun Bear for goods Bear had already taken back. That is a real error, not a matter of timing.\n\n**$2,500.** This is the answer. The returned goods reached Bear before year-end, so Bear should have credited Sun Bear's account. Bear's correct receivable is $48,250 - $2,500 = $45,750, and the recorded $48,250 is overstated by $2,500. The auditor also considers the related overstatement of sales.\n\n**$6,000.** This reverses the analysis. Sun Bear mailed the check on December 29, and Bear deposited it on January 4, Year 2. At December 31 Bear had not received it, and Bear records cash when it receives it, so Bear was right to show the $6,000 as still owed. Sun Bear's lower balance reflects only the check in transit.\n\n**$8,500.** This treats the whole gap between the two balances as a misstatement: $48,250 - $39,750 = $8,500, which is the $6,000 check plus the $2,500 return. An exception is not automatically a misstatement. The auditor investigates each difference, and the $6,000 part is timing.",
+      "followups": [
+        "How would the auditor confirm the check was in transit?",
+        "What is lapping, and how would a reply reveal it?",
+        "What if Bear received the returned goods in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00942.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an auditor reads a confirmation reply that reports differences.\n\nA reply that disagrees with the client's balance is an **exception**, and AU-C 505 requires the auditor to investigate every exception to decide whether it indicates a misstatement. Exceptions come in two broad kinds:\n\n| Kind | What happened | Is the client's balance wrong? |\n|---|---|---|\n| Timing difference | The customer and the client record the same event on different dates, such as a check mailed before year-end and received after it | No |\n| Error | The client failed to record something that happened before year-end, such as returned goods received but never credited | Yes |\n\nThe auditor tells them apart with the client's own documents: cash receipts and deposits after year-end, shipping records, and receiving reports for returned goods. A reply can also point to fraud, which the auditor considers too.\n\nApply that to Sun Bear's two differences:\n\n- **The $6,000 check** was mailed December 29 and deposited January 4. Bear records cash when it receives it, so at December 31 Bear correctly still showed the amount as owed. Timing difference.\n- **The $2,500 of returned goods** reached Bear on December 22, and no credit memo was issued. Bear should have credited Sun Bear before year-end. Error.\n\nBear's correct receivable is $48,250 - $2,500 = $45,750, so the recorded balance is overstated by $2,500. See [Reading Sun Bear's Reply](/aud/completing-the-audit-and-reporting/sample-audit-letters#reading-sun-bears-reply).",
+      "followups": [
+        "When would a confirmation exception suggest fraud?",
+        "Could a confirmation difference reveal a control deficiency?",
+        "What documents show when returned goods arrived?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00942.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the gap.** Bear shows $48,250 and Sun Bear reports $39,750, a difference of $48,250 - $39,750 = $8,500. Sun Bear's two items explain it fully: $6,000 + $2,500 = $8,500.\n2. **Classify the $6,000 check.** Sun Bear mailed it December 29, Year 1, and Bear deposited it January 4, Year 2. Bear had not received it at December 31, so the amount was still owed on Bear's books. This is a timing difference, and Bear's balance needs no change for it.\n3. **Classify the $2,500 return.** Bear received the goods December 22, Year 1, before year-end, and issued no credit memo. Bear should have credited Sun Bear at year-end. This is an error in Bear's records.\n4. **Compute the correct balance.** $48,250 - $2,500 = $45,750.\n5. **Compute the overstatement.** $48,250 - $45,750 = $2,500.\n\nBear's receivable from Sun Bear is overstated by $2,500.\n\nOn the exam, compare each date with the balance sheet date from the client's side: when did Bear receive the cash or the goods? Anything Bear received before year-end and failed to record is an error; anything still on its way at year-end is timing.",
+      "followups": [
+        "Would the answer change if the check arrived December 31?",
+        "Does the uncredited return overstate sales too?",
+        "What if Sun Bear had not replied at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00942.mcq-explain-choices": 1,
+    "MCQ-AUD-00942.mcq-concept": 1,
+    "MCQ-AUD-00942.mcq-steps": 1
+  }
+}

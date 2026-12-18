@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00100",
+  "hash": "03ebdcf27db6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00100.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $71,250. Under the production method, the by-product is recorded in inventory at its NRV, which reduces the joint cost, and the rest is allocated to the main products by relative sales value at split-off.\n\n**$70,000.** This deducts the by-product's full $8,000 sales value: ($120,000 - $8,000) × 62.5% = $70,000. The production method deducts the by-product's net realizable value, $8,000 less $2,000 of selling and delivery costs, or $6,000.\n\n**$71,250.** This is the answer. The joint cost to allocate is $120,000 - $6,000 = $114,000. Product M has $100,000 of the $160,000 sales value at split-off, or 62.5%, and $114,000 × 62.5% = $71,250.\n\n**$75,000.** This allocates the full $120,000 with no deduction for the by-product: $120,000 × 62.5%. That fits the sales method, which records nothing until the by-product is sold. Sun Bear records its by-product when it is produced, which reduces the joint cost.\n\n**$79,800.** This allocates by pounds: 7,000 of the 10,000 pounds, or 70%, of $114,000. Sun Bear allocates by relative sales value at split-off.",
+      "followups": [
+        "How much joint cost goes to Product N?",
+        "How would the sales method report the by-product?",
+        "What makes the residue a by-product, not a joint product?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00100.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a by-product affects the allocation of joint costs.\n\nA joint process can yield main products, each with significant value, and a by-product, whose sales value is small compared with theirs. The by-product does not take a share of joint cost the way the main products do. Instead, one of two methods applies:\n\n| Method | By-product recorded | Effect |\n|---|---|---|\n| Production method | When it is produced | Its NRV goes to inventory and is deducted from the joint cost before allocation |\n| Sales method | When it is sold | Nothing until then; net proceeds go to other income or reduce cost of goods sold |\n\nSun Bear uses the production method, so the residue's NRV comes off the top. Its NRV is $8,000 - $2,000 = $6,000, which leaves $120,000 - $6,000 = $114,000 of joint cost for the main products. That is allocated by relative sales value at split-off, $160,000 in all:\n\n| Product | Sales value at split-off | Share | Joint cost |\n|---|---:|---:|---:|\n| M | $100,000 | 62.5% | $71,250 |\n| N | 60,000 | 37.5% | 42,750 |\n| **Total** | **$160,000** | | **$114,000** |\n\nThe by-product's $6,000 of inventory and the main products' $114,000 together account for all $120,000. Product M receives $71,250. See [Joint Products and By-Products](/bar/business-analysis-historical/costing-methods#joint-products-and-by-products).",
+      "followups": [
+        "Why is the by-product valued at NRV, not sales value?",
+        "Why are pounds a poor allocation basis here?",
+        "When would the NRV method replace sales value at split-off?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00100.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the by-product's NRV.** $8,000 sales value - $2,000 selling and delivery costs = $6,000.\n2. **Reduce the joint cost.** Under the production method, $120,000 - $6,000 = $114,000 is left to allocate.\n3. **Total the main products' sales value at split-off.** $100,000 + $60,000 = $160,000.\n4. **Find Product M's share.** $100,000 ÷ $160,000 = 62.5%.\n5. **Allocate.** $114,000 × 62.5% = $71,250.\n\nThe answer is $71,250.\n\nAs a check, Product N gets $114,000 × 37.5% = $42,750, and $71,250 + $42,750 + $6,000 = $120,000. The pounds, 7,000 and 3,000, are there for a wrong choice; the question names sales value at split-off as the basis.",
+      "followups": [
+        "What would Product M get under the sales method?",
+        "Where does the $6,000 of by-product inventory appear?",
+        "How should Sun Bear decide whether to process M further?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00100.mcq-explain-choices": 1,
+    "MCQ-BAR-00100.mcq-concept": 1,
+    "MCQ-BAR-00100.mcq-steps": 1
+  }
+}

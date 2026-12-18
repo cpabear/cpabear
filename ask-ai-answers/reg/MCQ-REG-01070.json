@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01070",
+  "hash": "9e13159ac75d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01070.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39,600. A sport utility vehicle rated over 6,000 pounds escapes the passenger automobile caps, but its Section 179 deduction has its own limit, $32,000 for 2026, and MACRS then applies to the basis that remains.\n\n**$12,300.** This treats the SUV as a passenger automobile and applies the first-year cap without bonus depreciation. At 6,800 pounds, it is over the 6,000-pound line, so the annual caps do not apply.\n\n**$32,000.** This stops after Section 179. Expensing part of the cost does not end the year's deductions: the remaining $70,000 - $32,000 = $38,000 is depreciated under MACRS in 2026 too.\n\n**$39,600.** Section 179 first, $32,000. Bonus depreciation next, none, because Panda elected out for 5-year property. Then MACRS on the $38,000 left: $38,000 × 20% = $7,600. Total: $39,600.\n\n**$70,000.** This expenses the whole cost, as for ordinary equipment. The SUV limit caps Section 179 for this vehicle at $32,000, however large Panda's business income or the general dollar limit.\n\nHad Panda not elected out of bonus depreciation, 100% bonus depreciation on the $38,000 left after Section 179 would have made the 2026 deduction the full $70,000.",
+      "followups": [
+        "What if the SUV were used only 40% for business?",
+        "What if the vehicle weighed 5,800 pounds?",
+        "Is a heavy SUV still listed property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01070.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the vehicle rules in the chapter's quick reference: which caps apply to which vehicles, and how Section 179 combines with MACRS.\n\nThe idea: the tax law limits deductions for vehicles that lend themselves to personal use. Passenger automobiles have annual dollar caps on depreciation. Heavier sport utility vehicles fall outside those caps, but they have a separate ceiling on how much of their cost can be expensed under Section 179.\n\nThe rule: a sport utility vehicle with a gross vehicle weight rating over 6,000 pounds is not a passenger automobile, so the annual caps do not apply. Its Section 179 expense is limited to $32,000 for 2026. When more than one provision applies to the same asset, Section 179 comes first, then bonus depreciation on the remaining basis, then regular MACRS on whatever is left.\n\nApplied here: Panda's SUV is rated 6,800 pounds and used 100% for business. Panda expenses $32,000 under Section 179. It elected out of bonus depreciation for 5-year property, so the remaining $38,000 goes to MACRS. As the year's only addition, placed in service in April, the SUV uses the half-year convention: $38,000 × 20% = $7,600. The total is $39,600.\n\nSee [Recovery Periods and Eligibility](/reg/property-transactions/how-to-review-a-depreciation-schedule#recovery-periods-and-eligibility) for the indexed amounts and the eligibility table.",
+      "followups": [
+        "What are the 2026 passenger automobile caps?",
+        "Can a land improvement be expensed under Section 179?",
+        "How is the bonus rate set for 2026 property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01070.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the vehicle.** An SUV rated 6,800 pounds is over 6,000 pounds: no passenger automobile caps, but the $32,000 Section 179 limit applies.\n2. **Take Section 179 first.** The largest amount allowed: $32,000.\n3. **Apply bonus depreciation to the rest.** Panda elected out for 5-year property: $0.\n4. **Compute MACRS on the remaining basis.** $70,000 - $32,000 = $38,000. Half-year convention, first-year rate 20%: $38,000 × 20% = $7,600.\n5. **Add.** $32,000 + $7,600 = $39,600.\n\nPanda's 2026 deduction is $39,600. On the exam, check a vehicle's weight first, because it decides which limit applies.",
+      "followups": [
+        "What would the deduction be without the election out?",
+        "What is the SUV's 2027 MACRS deduction?",
+        "What if Panda's business income were only $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01070.mcq-explain-choices": 1,
+    "MCQ-REG-01070.mcq-concept": 1,
+    "MCQ-REG-01070.mcq-steps": 1
+  }
+}

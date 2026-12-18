@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01848",
+  "hash": "23ced8e451d1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01848.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,139,000. Converting fund expenditures to government-wide expenses removes items that are assets or debt reductions under accrual, adds accrual costs the fund never recorded, and adjusts for timing differences.\n\n**$1,989,000.** This removes the $600,000 capital outlay but forgets to add depreciation. Government-wide, the capital assets are capitalized and their cost is expensed over their lives, here $150,000 for the year: $1,989,000 + $150,000 = $2,139,000.\n\n**$2,127,000.** This subtracts the $6,000 increase in accrued interest instead of adding it. Interest that accrued by year-end but is not yet due is an expense under accrual even though the fund has not recorded it, so an increase in accrued interest raises expense above the $80,000 expenditure.\n\n**$2,139,000.** This is the answer: $2,820,000 - $600,000 + $150,000 - $200,000 - $12,000 + $6,000 - $25,000.\n\n**$2,189,000.** This adds the $25,000 decrease in compensated absences instead of subtracting it. The fund's expenditure is the leave that matured, and the government-wide expense is the leave earned. When the unmatured liability falls, employees earned $25,000 less than matured, so expense is $25,000 below the expenditure.\n\n| Adjustment | Amount |\n|---|--:|\n| Total fund expenditures | $2,820,000 |\n| Remove capital outlay | (600,000) |\n| Add depreciation | 150,000 |\n| Remove debt principal | (200,000) |\n| Remove the increase in supplies inventory | (12,000) |\n| Add the increase in accrued interest | 6,000 |\n| Subtract the decrease in compensated absences | (25,000) |\n| **Government-wide expenses** | **$2,139,000** |",
+      "followups": [
+        "What if supplies inventory had decreased instead?",
+        "How would the consumption method change the supplies adjustment?",
+        "What adjustments does a governmental fund lease require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01848.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the conversion of governmental fund expenditures to government-wide expenses.\n\nThe idea: the general fund and the statement of activities measure the same year's spending differently. The fund counts current financial resources used; the government-wide statements count economic resources consumed. The conversion starts from the fund's expenditures and adjusts each item where the two measures differ.\n\nThe rule: remove capital outlay and add depreciation; remove debt principal, which only reduces a liability under accrual; for supplies under the purchase method, subtract an increase in inventory (or add a decrease); add an increase in accrued interest (or subtract a decrease); and add an increase in the unmatured compensated absences liability (or subtract a decrease). The direction of each adjustment follows from asking whether accrual expense is more or less than what the fund recorded.\n\nApplied here:\n\n- **Capital.** -$600,000 + $150,000.\n- **Principal.** -$200,000.\n- **Supplies.** Inventory rose $12,000, so only $128,000 of the $140,000 bought was used: -$12,000.\n- **Interest.** Expense is $80,000 + $6,000 = $86,000: +$6,000.\n- **Compensated absences.** The unmatured liability fell, so leave earned was $25,000 less than leave matured: -$25,000.\n\n$2,820,000 - $600,000 + $150,000 - $200,000 - $12,000 + $6,000 - $25,000 = $2,139,000.\n\nSee [Converting Fund Expenditures to Government-Wide Expenses](/bar/governmental-transactions-and-items/expenditures-and-expenses#converting-fund-expenditures-to-government-wide-expenses).",
+      "followups": [
+        "Why is principal removed but interest kept?",
+        "What if accrued interest payable had fallen?",
+        "Does a short-term lease need a conversion adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01848.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with fund expenditures.** $2,820,000.\n2. **Swap capital outlay for depreciation.** $2,820,000 - $600,000 + $150,000 = $2,370,000.\n3. **Remove principal.** $2,370,000 - $200,000 = $2,170,000.\n4. **Adjust supplies.** Inventory rose $32,000 - $20,000 = $12,000, so subtract it: $2,170,000 - $12,000 = $2,158,000.\n5. **Adjust interest.** Accrued interest rose $6,000, so add it: $2,158,000 + $6,000 = $2,164,000.\n6. **Adjust compensated absences.** The unmatured liability fell $25,000, so subtract it: $2,164,000 - $25,000 = $2,139,000.\n\nGovernment-wide expenses are $2,139,000. On the exam, decide each sign by asking whether accrual expense is higher or lower than the expenditure.",
+      "followups": [
+        "Would the supplies adjustment differ under the consumption method?",
+        "What if the compensated absences liability had risen instead?",
+        "How would a new equipment lease change the conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01848.mcq-explain-choices": 1,
+    "MCQ-BAR-01848.mcq-concept": 1,
+    "MCQ-BAR-01848.mcq-steps": 1
+  }
+}

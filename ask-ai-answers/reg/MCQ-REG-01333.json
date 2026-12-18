@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01333",
+  "hash": "18f304368d90",
+  "answers": [
+    {
+      "id": "MCQ-REG-01333.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,840,000. A C corporation's income is taxed twice: once to the corporation when it earns the gain, and again to the shareholders when it distributes what is left as dividends.\n\n**$1,000,000.** This is 20% × $5,000,000, the tax if the fund were a limited partnership. A partnership pays no tax, and the gain passes through to the investors as long-term capital gain. A C corporation does not pass its gain through, so this leaves out the corporate layer entirely.\n\n**$1,050,000.** This is the corporate tax alone: 21% × $5,000,000. It stops before the second layer. Once the corporation distributes its after-tax cash, the investors owe tax on the dividends.\n\n**$1,840,000.** This is the answer. The corporation pays $1,050,000, leaving $5,000,000 - $1,050,000 = $3,950,000 to distribute. The investors pay 20% × $3,950,000 = $790,000. Total: $1,050,000 + $790,000 = $1,840,000.\n\n**$2,050,000.** This taxes the dividends as if the investors received the full gain: $1,050,000 + 20% × $5,000,000. The corporation can distribute only what remains after its own tax, so the dividends are $3,950,000.\n\n| Structure | Entity tax | Investor tax | Total |\n|---|---:|---:|---:|\n| C corporation | $1,050,000 | $790,000 | $1,840,000 |\n| Limited partnership | $0 | $1,000,000 | $1,000,000 |\n\nThe $840,000 difference is the cost of the second layer, and it is a large part of why most venture funds are partnerships.",
+      "followups": [
+        "Why can't the fund just be an S corporation?",
+        "Would a C corporation fund get the QSBS exclusion?",
+        "How do limited partners report the fund's gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01333.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why venture funds are organized as partnerships: pass-through taxation means fund income is taxed once, to the investors, while a C corporation's income is taxed twice.\n\nIn plain English, a C corporation is a taxpayer in its own right. It pays tax on what it earns, and when it hands the after-tax profit to its owners as dividends, they pay tax again. A partnership, including an LLC taxed as a partnership, pays no income tax. Its items flow through to the partners on Schedule K-1 and keep their character, so a long-term gain at the fund is a long-term gain to each partner.\n\nThe rule, applied to the fund:\n\n- **As a C corporation:** corporate tax of 21% on the gain, then a 20% tax on the qualified dividends paid from what is left.\n- **As a limited partnership:** no entity tax; each investor pays 20% on a share of the long-term capital gain.\n\nHere the C corporation pays 21% × $5,000,000 = $1,050,000 and distributes $3,950,000, on which the investors pay $790,000, for a total of $1,840,000. The partnership route costs $1,000,000. The partnership also gives a clean split between a managing general partner and passive limited partners, and flexible profit allocations.\n\nSee [Venture capital fund structure](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#venture-capital-fund-structure).",
+      "followups": [
+        "What does the general partner do in a venture fund?",
+        "Is the management fee deductible by limited partners?",
+        "Why not organize the fund as a general partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01333.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Tax the gain at the corporate level.** 21% × $5,000,000 = $1,050,000.\n2. **Find the cash left to distribute.** $5,000,000 - $1,050,000 = $3,950,000.\n3. **Tax the dividends to the investors.** 20% × $3,950,000 = $790,000.\n4. **Add the two layers.** $1,050,000 + $790,000 = $1,840,000.\n5. **Compare with a partnership, as a check.** 20% × $5,000,000 = $1,000,000, taxed once. The C corporation costs $840,000 more.\n\nThe total tax as a C corporation is $1,840,000. On the exam, when a C corporation distributes its earnings, compute the dividend on the after-tax amount, never on the pre-tax income.",
+      "followups": [
+        "What if the corporation kept the cash instead?",
+        "Would the answer change if the stock were QSBS?",
+        "How would the gain be reported if the fund were an LLC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01333.mcq-explain-choices": 1,
+    "MCQ-REG-01333.mcq-concept": 1,
+    "MCQ-REG-01333.mcq-steps": 1
+  }
+}

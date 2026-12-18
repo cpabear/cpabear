@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00808",
+  "hash": "fe34e87161cd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00808.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. In a part-sale, part-gift transfer, the buyer's basis is the greater of the price she paid or the seller's adjusted basis: the greater of $60,000 or $90,000.\n\n**$60,000.** This is the price Sasha paid. Her cost would be her basis only if it were at least Kai's basis. Because the transfer is partly a gift, she takes the greater of the price or Kai's basis.\n\n**$90,000.** This is the answer. Kai's $90,000 basis is greater than the $60,000 price, and no gift tax was paid to add to it. For figuring a loss, Sasha's basis could not exceed the land's $250,000 value at the transfer, a limit that does not bind here.\n\n**$150,000.** This adds the price to Kai's basis: $60,000 + $90,000. The buyer's basis is the greater of the two, not their sum.\n\n**$250,000.** This is the land's fair market value. Part of the transfer is a gift, and the gift element carries the giver's basis, not a stepped-up value.\n\nOn Kai's side, the price is below his basis, so he has no gain, and because the transfer is partly a gift, he has no loss either. The $250,000 - $60,000 = $190,000 excess is a gift to Sasha.",
+      "followups": [
+        "Why doesn't Kai have a $30,000 loss?",
+        "What if Sasha had paid $100,000?",
+        "How would gift tax paid change Sasha's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00808.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the buyer's basis after a bargain sale to a family member.\n\nIn plain English, when a sister buys land from her brother for far less than it is worth, she is partly a buyer and partly a recipient of a gift. Her basis reflects both roles: she keeps the larger of what she paid and the basis a gift would have carried to her.\n\nThe rules:\n\n- The buyer's basis is the greater of the price paid or the seller's adjusted basis, increased by any gift tax paid on the appreciation.\n- For figuring a loss on a later sale, that basis cannot exceed the property's value at the transfer.\n- The seller compares the price with his entire basis, so he has a gain only if the price exceeds it, and never a loss.\n\n| Item | Amount |\n|---|---:|\n| Price Sasha paid | $60,000 |\n| Kai's adjusted basis | 90,000 |\n| Sasha's basis: the greater | $90,000 |\n| Gift: $250,000 - $60,000 | $190,000 |\n\nKai has no gain, since $60,000 is below his $90,000 basis, and no loss, since part of the transfer is a gift. That differs from a sale at fair market value below basis to a sibling, where §267 would disallow a real loss and the buyer would take a cost basis. Here there is no loss to disallow, and Sasha takes Kai's basis.\n\nSo Sasha's basis for figuring gain is $90,000. See [Bargain Sales to Family Members](/tcp/property-transactions/related-party-transactions#bargain-sales-to-family-members).",
+      "followups": [
+        "What is Sasha's basis for figuring a loss?",
+        "What if Sasha later sold the land for $80,000?",
+        "What if gift tax had been paid on the transfer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00808.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recognize the transaction.** A sale to a sister for $60,000 of land worth $250,000: part sale, part gift.\n2. **Kai's side.** The $60,000 price is below his $90,000 basis, so he has no gain, and no loss because the transfer is partly a gift. The gift is $250,000 - $60,000 = $190,000.\n3. **Compare the two candidates for Sasha's basis.** Price paid: $60,000. Kai's adjusted basis: $90,000.\n4. **Take the greater.** $90,000.\n5. **Add any gift tax.** None was paid, so nothing is added.\n6. **Check the loss limit.** For figuring a loss, basis cannot exceed the $250,000 value at the transfer. $90,000 is below it, so the limit would not bind even for a loss.\n\nAnswer: $90,000.\n\nIn a bargain sale to family, \"greater of\" sets the buyer's basis. Adding the two figures or using the value are the usual traps.",
+      "followups": [
+        "What gain would Sasha have selling for $250,000?",
+        "What if Kai's basis had been $50,000?",
+        "How large is Kai's gift to Sasha?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00808.mcq-explain-choices": 1,
+    "MCQ-TCP-00808.mcq-concept": 1,
+    "MCQ-TCP-00808.mcq-steps": 1
+  }
+}

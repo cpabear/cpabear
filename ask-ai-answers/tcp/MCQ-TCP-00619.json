@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00619",
+  "hash": "e20dd0a14de4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00619.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $26,000. Section 751 looks through the sale of the interest to the hot assets, and in a sale both the cash-method receivables and all of the inventory count.\n\n**$0.** This treats the whole $150,000 - $120,000 = $30,000 gain as capital gain, as if a partnership interest were just a capital asset. Section 751 makes the part of the gain attributable to receivables and inventory ordinary income, because Morgan would have had ordinary income on them if Grizzly had sold them.\n\n**$6,000.** This counts the inventory, $66,000 - $60,000 = $6,000, but leaves out the receivables. A cash-method partnership has not yet taxed its receivables, so their $0 basis carries $20,000 - $0 = $20,000 of ordinary income. They are unrealized receivables, the first kind of hot asset.\n\n**$20,000.** This counts the receivables but leaves out the inventory, probably because it is worth only $66,000 ÷ $60,000 = 110% of its basis. The \"substantially appreciated\" test applies only to certain distributions. In a sale of an interest, all inventory items are hot assets, whatever their appreciation.\n\n**$26,000.** This is the answer. The receivables carry $20,000 of ordinary income and the inventory $6,000, so $26,000 of Morgan's $30,000 gain is ordinary income. The remaining $4,000, from the land, is capital gain.\n\nThe cash in Morgan's share has no gain, and the land's $4,000 gain is capital, so neither adds to the ordinary income.",
+      "followups": [
+        "What if Grizzly used the accrual method?",
+        "How would installment payments change Morgan's reporting?",
+        "What if the inventory were worth less than its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00619.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **§751**, the hot asset rule for a sale of a partnership interest.\n\nIn plain English, a partnership interest is a capital asset, but selling it should not turn ordinary income into capital gain. If Grizzly had collected its receivables or sold its inventory, Morgan's share of that income would have been ordinary. So the part of her gain that comes from those assets stays ordinary when she sells the interest, and only the rest is capital.\n\nThe rule: compute the total gain (amount realized minus outside basis), then measure the ordinary income the hot assets would produce if the partnership sold them at FMV. That amount is ordinary; the remainder is capital. For a sale, hot assets are **unrealized receivables** (including a cash-method partnership's receivables and depreciation recapture) and **all inventory items**, appreciated substantially or not.\n\n| Morgan's 20% share | FMV | Basis | Gain | Character |\n|---|---:|---:|---:|---|\n| Cash | $24,000 | $24,000 | $0 | None |\n| Accounts receivable | 20,000 | 0 | 20,000 | Ordinary (hot) |\n| Inventory | 66,000 | 60,000 | 6,000 | Ordinary (hot) |\n| Land held for investment | 40,000 | 36,000 | 4,000 | Capital |\n| Total | $150,000 | $120,000 | $30,000 | |\n\nMorgan's $30,000 gain is $26,000 of ordinary income and $4,000 of capital gain. See [Hot Assets (§751)](/tcp/entity-tax-planning/tax-planning-for-partnerships#hot-assets-751).",
+      "followups": [
+        "When does the substantially appreciated test matter?",
+        "Is depreciation recapture a hot asset too?",
+        "Would collecting the receivables before the sale help Morgan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00619.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the total gain.** Grizzly has no liabilities, so the amount realized is the $150,000 of cash: $150,000 - $120,000 = $30,000.\n2. **Identify the hot assets.** Cash-method receivables are unrealized receivables. Inventory is a hot asset in a sale, whatever its appreciation. Cash and land are not.\n3. **Measure the receivables' ordinary income.** $20,000 - $0 = $20,000.\n4. **Measure the inventory's ordinary income.** $66,000 - $60,000 = $6,000.\n5. **Total the ordinary income.** $20,000 + $6,000 = $26,000.\n6. **Find the capital gain as the remainder.** $30,000 - $26,000 = $4,000, which matches the land's $40,000 - $36,000.\n\nAnswer: $26,000.\n\nIn a §751 question, compute the ordinary part asset by asset, then get the capital part by subtraction. Checking that the capital part matches the cold assets' gain catches most slips.",
+      "followups": [
+        "What if Morgan had sold her interest for $140,000?",
+        "How would a §754 election help Morgan's buyer?",
+        "What if Morgan's outside basis were $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00619.mcq-explain-choices": 1,
+    "MCQ-TCP-00619.mcq-concept": 1,
+    "MCQ-TCP-00619.mcq-steps": 1
+  }
+}

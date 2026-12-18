@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00955",
+  "hash": "7aa26f2a2ca0",
+  "answers": [
+    {
+      "id": "MCQ-REG-00955.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bilateral; executory. How a contract was formed (a promise for a promise, or a promise for an act) is fixed when it is made, while executed or executory depends on whether any performance is still owed.\n\n**Bilateral; executed.** The first half is right: Bear promised to pay in exchange for Polar's promise to install the shelving. The second half is wrong. Polar has finished, but Bear's $8,000 payment is not due until May 15. A contract is executed only when both parties have fully performed.\n\n**Bilateral; executory.** This is the answer. A promise was exchanged for a promise on March 1, so the contract is bilateral. On May 1, Bear still owes its payment, so performance is still owed by at least one party, which makes the contract executory.\n\n**Unilateral; executed.** This makes two mistakes. A unilateral contract is a promise exchanged for an act, formed only when the act is done, but Bear bargained for Polar's promise, not just the finished shelving. And with Bear's payment still owed, the contract is not executed.\n\n**Unilateral; executory.** The second half is right, but the first is not. It is tempting to call the contract unilateral because Polar has now done the work, but performance does not change how the contract was formed. Polar was bound by its promise from March 1.\n\n| Label | Question it answers | Here |\n|---|---|---|\n| Bilateral or unilateral | What was exchanged for the promise? | Polar's promise, so bilateral |\n| Executed or executory | Is any performance still owed? | Bear's payment, so executory |",
+      "followups": [
+        "When would this contract become executed?",
+        "How is an implied-in-fact contract different from an express one?",
+        "Can a unilateral contract offer be revoked after performance starts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00955.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two ways of describing a contract, which answer different questions.\n\nThe first is how the contract was formed. A **bilateral** contract is a promise exchanged for a promise, and both parties are bound as soon as the promises are exchanged. A **unilateral** contract is a promise exchanged for an act, and it is formed only when the act is performed. To tell them apart, ask what the offeror wanted in return: a promise, or the finished act.\n\nThe second is how far performance has gone. A contract is **executory** while at least one party still owes performance, and **executed** once both parties have fully performed.\n\nApplied here: on March 1, Bear promised $8,000 in exchange for Polar's promise to install the shelving, so the contract is bilateral, and it stays bilateral after Polar does the work. On May 1, Polar has performed, but Bear's payment is not due until May 15. Because Bear still owes performance, the contract is executory. It becomes executed when Bear pays.\n\nThese labels sit beside the others the chapter uses, such as valid, void, voidable, and unenforceable, in [Types of Contracts](/reg/business-law/contracts#types-of-contracts).",
+      "followups": [
+        "Is a contract signed by a minor void or voidable?",
+        "What makes a contract unenforceable rather than void?",
+        "What is a quasi-contract, and when does a court impose one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00955.mcq-explain-choices": 1,
+    "MCQ-REG-00955.mcq-concept": 1
+  }
+}

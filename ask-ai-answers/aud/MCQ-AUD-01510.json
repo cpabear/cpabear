@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01510",
+  "hash": "4dd62e1715d7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01510.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the proposal is inappropriate: substantive procedures are required, though effective controls may reduce them. Whatever the assessed risk, the auditor performs substantive procedures for the relevant assertions of each material class of transactions, account balance, and disclosure.\n\n**Appropriate, because control risk is assessed as low.** This treats low control risk as a reason to skip substantive work. Low control risk lets the auditor reduce substantive procedures, not drop them. The risk assessment is a judgment that could be wrong, and internal control has inherent limitations, including the possibility that management overrides it.\n\n**Appropriate, if management represents in writing.** A written representation is management's word on paper. It adds no evidence about whether the controls worked or whether the $3,400,000 balance is right, and no representation removes the requirement for substantive procedures on a material account balance.\n\n**Inappropriate, because substantive procedures are required, though they may be reduced.** This is the answer. Accounts payable is material, so its relevant assertions need substantive procedures. The tested controls still matter: with control risk low and no significant risk, the auditor may rely more on substantive analytical procedures, do some work at an interim date, or use smaller samples.\n\n**Inappropriate, because effective controls cannot reduce the procedures.** This reaches the right conclusion for the wrong reason. Effective controls do reduce substantive testing; that is much of the point of testing them. They can reduce it, but never eliminate it.",
+      "followups": [
+        "What else must the auditor do in every audit?",
+        "How does a significant risk change the required procedures?",
+        "Do PCAOB standards state this rule differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01510.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule that substantive procedures are always required. Tests of controls tell the auditor whether the client's safeguards work; substantive procedures go straight to the numbers. However good the controls look, the auditor still checks the numbers themselves.\n\nThe rule: whatever the assessed risk of material misstatement, the auditor designs and performs substantive procedures for the relevant assertions of each material class of transactions, account balance, and disclosure. PCAOB standards say the same for each relevant assertion of each significant account and disclosure. Two reasons support it:\n\n- The risk assessment is a judgment, and it could be wrong.\n- Internal control has inherent limitations, including the possibility that management overrides it.\n\nSo effective controls can reduce substantive testing, but they can never eliminate it.\n\nApplied to Polar: the auditor tested the controls over purchases and cash disbursements and assessed control risk as low for payables. That supports less substantive work on the $3,400,000 balance, such as relying more on substantive analytical procedures or testing smaller samples. It does not support none, because accounts payable is a material account balance. A written representation from management cannot fill the gap either.\n\nThe chapter covers this rule, along with the closing process and significant risk requirements, in [Why Substantive Procedures Are Always Required](/aud/audit-evidence-and-procedures/substantive-procedures#why-substantive-procedures-are-always-required).",
+      "followups": [
+        "What does the closing process requirement involve?",
+        "Can substantive analytical procedures alone ever be enough?",
+        "Why can't a management representation replace substantive work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01510.mcq-explain-choices": 1,
+    "MCQ-AUD-01510.mcq-concept": 1
+  }
+}

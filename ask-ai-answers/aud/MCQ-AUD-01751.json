@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01751",
+  "hash": "914ac6b74149",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01751.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is going concern section; explanatory paragraph. Current AICPA standards give substantial doubt its own section in a nonissuer's report, and PCAOB standards require an explanatory paragraph in an issuer's report.\n\n**Going concern section; explanatory paragraph.** This is the answer. Under AU-C 570, Bear's report presents the matter in a separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern.\" Under AS 2415, Grizzly's report includes an explanatory paragraph. Neither changes the opinion.\n\n**Going concern section; emphasis paragraph.** Bear's half is right. The mistake is on Grizzly's side: under PCAOB standards an emphasis paragraph is the auditor's choice, for matters such as significant related party transactions or an unusually important subsequent event. Substantial doubt is one of the situations that require explanatory language, so the paragraph is not optional.\n\n**Emphasis-of-matter paragraph; explanatory paragraph.** Grizzly's half is right. The mistake is on Bear's side: going concern used to be reported in an emphasis-of-matter paragraph, but under current AICPA standards substantial doubt has its own section and is no longer on the list of required emphasis-of-matter paragraphs.\n\n**Emphasis-of-matter paragraph; emphasis paragraph.** Both halves are wrong. This applies the older AICPA treatment to Bear and treats the issuer's going concern language as discretionary.\n\n| Company | Standards | Where the substantial doubt goes |\n|---|---|---|\n| Bear Co. (nonissuer) | AICPA, AU-C 570 | Separate going concern section |\n| Grizzly Industries (issuer) | PCAOB, AS 2415 | Explanatory paragraph |\n\nThe causes of the doubt, recurring losses and covenant violations, do not affect where it is reported.",
+      "followups": [
+        "What other situations require an explanatory paragraph for issuers?",
+        "What emphasis paragraphs may a PCAOB auditor add by choice?",
+        "How does each framework report adopting a new credit loss standard?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01751.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how AICPA and PCAOB standards differ in reporting substantial doubt about going concern, a contrast the chapter sets side by side.\n\nThe idea: both frameworks want readers to see clearly when the auditor has substantial doubt that the company can continue as a going concern, and neither treats it as a reason to modify the opinion when the disclosure is adequate. They differ in vocabulary and placement.\n\nThe rules:\n\n- **Nonissuers (AICPA).** Under the current AU-C 570, substantial doubt is reported in its own section, headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern.\" Going concern used to be on the list of required emphasis-of-matter paragraphs, but it no longer is.\n- **Issuers (PCAOB).** PCAOB standards do not use the terms \"emphasis of matter\" or \"other matter.\" They require explanatory paragraphs in specific situations, including substantial doubt (AS 2415), a change in accounting principle or the correction of a material misstatement (AS 2820), and a division of responsibility with a referred-to auditor (AS 1206). Emphasis paragraphs are optional.\n\nApplied here: Bear is a nonissuer, so its report has a separate going concern section. Grizzly is an issuer, so its report has an explanatory paragraph. In both cases the matter is adequately disclosed and the opinion is not modified.\n\nThe chapter's comparison table is in [Explanatory and Emphasis Paragraphs (Issuers)](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#explanatory-and-emphasis-paragraphs-issuers).",
+      "followups": [
+        "Does an issuer's auditor ever use an other-matter paragraph?",
+        "When does a PCAOB report divide responsibility with another auditor?",
+        "How do issuer filings handle a predecessor's report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01751.mcq-explain-choices": 1,
+    "MCQ-AUD-01751.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00816",
+  "hash": "2498fe7a0ddd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00816.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. Tax law uses the specific charge-off method, so the income tax basis reports credit losses when specific accounts are written off: $25,000 in Year 2.\n\n**$6,000.** This is the increase in the GAAP allowance, $16,000 - $10,000. The income tax basis keeps no allowance at all, so its change has no effect.\n\n**$16,000.** This is the GAAP allowance at year-end. The income tax basis has no allowance for expected credit losses, and a year-end balance would not be the year's expense in any case.\n\n**$25,000.** This is the answer: the accounts actually written off in Year 2. With no allowance, each write-off is deducted directly when it happens.\n\n**$31,000.** This is GAAP credit loss expense, the write-offs plus the increase in the allowance: $25,000 + $16,000 - $10,000 = $31,000. The income tax basis follows the tax return, which deducts only the accounts written off.",
+      "followups": [
+        "Why does GAAP expense exceed the write-offs here?",
+        "How do warranty costs differ on the income tax basis?",
+        "Would Panda report receivables net of an allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00816.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of the standard differences between GAAP and the income tax basis: credit losses.\n\nUnder GAAP, a company estimates the credit losses it expects on its receivables and carries an allowance for them. Credit loss expense is the amount needed to bring the allowance to its required ending balance, which equals the write-offs plus the increase in the allowance. For Panda: $25,000 + ($16,000 - $10,000) = $31,000.\n\nTax law allows no deduction for expected losses. It uses the specific charge-off method: a credit loss is deducted when a specific account is written off. Income tax basis statements use the methods of the return, so they carry no allowance and report credit loss expense equal to the write-offs.\n\n| | GAAP | Income tax basis |\n|---|---|---|\n| Allowance for credit losses | Yes, for expected losses | None |\n| Year 2 credit loss expense | $31,000 | $25,000 |\n\nOn the income tax basis, the write-offs themselves are the expense. In summary, for the year:\n\n```journal\nDr. Credit loss expense[x] 25,000\nCr. Accounts receivable[a] 25,000\n```\n\nThat is why the answer is $25,000. See [Income Tax Basis](/far/specialized-reporting/modified-cash-basis#income-tax-basis).",
+      "followups": [
+        "What other items are deducted only when paid?",
+        "Why are there no deferred taxes on this basis?",
+        "How do write-offs affect converting cash collections to revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00816.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the basis.** Income tax basis, accrual method. The statements follow the methods of the return.\n2. **Apply the tax rule for credit losses.** Tax law deducts a credit loss only when a specific account is written off. There is no allowance.\n3. **Take the write-offs.** $25,000 of accounts were written off in Year 2.\n4. **Set aside the GAAP figures.** The allowance balances of $10,000 and $16,000, and the GAAP expense of $25,000 + $16,000 - $10,000 = $31,000, do not apply.\n5. **Answer.** Credit loss expense is $25,000.\n\nOn the exam, the GAAP allowance figures are the distractors in an income tax basis credit loss question. Look for the write-offs.",
+      "followups": [
+        "What if the GAAP allowance had decreased instead?",
+        "How much higher is tax basis income than GAAP's here?",
+        "What would Panda's income tax basis statement be titled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00816.mcq-explain-choices": 1,
+    "MCQ-FAR-00816.mcq-concept": 1,
+    "MCQ-FAR-00816.mcq-steps": 1
+  }
+}

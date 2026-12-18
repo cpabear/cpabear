@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00042",
+  "hash": "1dcc06667c7c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00042.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Periodicity, because Grizzly reports on artificial time periods.\" The $12,000 premium has to be split only because Grizzly's life is divided into quarters and years.\n\n**Periodicity, because Grizzly reports on artificial time periods.** This is the answer. The policy runs from October 1, Year 2, through September 30, Year 3, across several reporting periods. Because Grizzly reports quarterly, it must decide how much of the premium belongs to each: $12,000 / 12 = $1,000 a month, so $3,000 for the quarter ended December 31, Year 2, with $9,000 left as prepaid insurance.\n\n**Going concern, because Grizzly expects to operate for the full policy term.** Going concern supports carrying the unexpired premium as an asset, since Grizzly expects to be around to use the coverage. But it is the division of time into reporting periods that requires the allocation.\n\n**Monetary unit, because the premium is measured in stable dollars.** The monetary unit assumption explains why amounts are not adjusted for changes in purchasing power. It has nothing to do with dividing a cost among periods.\n\n**Economic entity, because the policy is Grizzly's and not its owners'.** The economic entity assumption decides whose transactions are reported. The policy is clearly Grizzly's; the question is how to spread its cost over time.",
+      "followups": [
+        "What is Grizzly's insurance expense for Year 2 as a whole?",
+        "How does periodicity relate to the matching principle?",
+        "Is the $9,000 of prepaid insurance a current asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00042.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the periodicity assumption and why it creates the need to allocate.\n\nPeriodicity says the life of a business can be divided into artificial time periods, such as months, quarters, and years. That is what makes interim and annual reporting possible. Once there are periods, any cost that spans more than one has to be divided among them, which is where deferrals and systematic allocation come from.\n\nGrizzly pays for a full year of coverage up front, so the payment is an asset:\n\n```journal\nOct 1, Year 2\nDr. Prepaid insurance[a] 12,000\nCr. Cash[a] 12,000\n```\n\nAt the end of the quarter, three months of coverage have been used: $12,000 × 3/12 = $3,000.\n\n```journal\nDec 31, Year 2\nDr. Insurance expense[x] 3,000\nCr. Prepaid insurance[a] 3,000\n```\n\nThe other $9,000 stays as prepaid insurance for the nine months ahead. Without separate reporting periods, there would be nothing to allocate. The other assumptions answer different questions: whose transactions (economic entity), whether the business will keep operating (going concern), and in what unit (monetary unit). That is why the answer is periodicity. See [Underlying Assumptions](/far/introduction-and-conceptual-framework/conceptual-framework#underlying-assumptions).",
+      "followups": [
+        "What adjusting entry is needed at March 31, Year 3?",
+        "Does periodicity explain accruals as well as deferrals?",
+        "Why does going concern support the prepaid asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00042.mcq-explain-choices": 1,
+    "MCQ-FAR-00042.mcq-concept": 1,
+    "MCQ-FAR-00042.mcq-remember": 1
+  }
+}

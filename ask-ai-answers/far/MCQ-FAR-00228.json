@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00228",
+  "hash": "d9040ff79bd8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00228.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $885,000. FIFO cost of goods sold equals LIFO cost of goods sold less the increase in the LIFO reserve during the year: $55,000 - $40,000 = $15,000, and $900,000 - $15,000 = $885,000.\n\n**$845,000.** This subtracts the whole ending reserve: $900,000 - $55,000. The reserve is the cumulative difference since Bear adopted LIFO. Only the $15,000 increase in it arose in Year 2 and affects Year 2 cost of goods sold.\n\n**$885,000.** This is the answer. Purchases are the same under either method: $900,000 + $230,000 - $200,000 = $930,000. FIFO inventory is LIFO inventory plus the reserve: $240,000 at January 1 and $285,000 at December 31. FIFO cost of goods sold is $240,000 + $930,000 - $285,000 = $885,000.\n\n**$900,000.** This assumes the cost flow method changes only the balance sheet. Purchases do not change with the method, so any difference in the inventory balances flows straight into cost of goods sold.\n\n**$915,000.** This adds the $15,000 increase instead of subtracting it. A growing reserve means FIFO inventory grew more than LIFO inventory did ($45,000 against $30,000), so more cost stayed on the balance sheet under FIFO and less went to cost of goods sold.\n\nThe $1,400,000 of sales is there to distract: sales do not depend on the cost flow method.",
+      "followups": [
+        "What if the LIFO reserve had decreased instead?",
+        "Why must purchases be the same under both methods?",
+        "How much higher is FIFO gross profit than LIFO's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00228.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines the LIFO reserve with the inventory rollforward. The LIFO reserve is the difference between inventory at FIFO (or current cost) and inventory at LIFO. LIFO companies commonly disclose it, which lets readers restate their results on a FIFO basis.\n\nThe link is the inventory identity: beginning inventory + purchases - cost of goods sold = ending inventory. Purchases do not depend on the cost flow method, so if FIFO's inventory balances differ from LIFO's, its cost of goods sold must differ too.\n\n| | LIFO | FIFO (LIFO plus the reserve) |\n|---|---:|---:|\n| Beginning inventory | $200,000 | $240,000 |\n| Purchases | 930,000 | 930,000 |\n| Ending inventory | (230,000) | (285,000) |\n| Cost of goods sold | $900,000 | $885,000 |\n\nThe shortcut: FIFO cost of goods sold = LIFO cost of goods sold - the increase in the reserve (or + a decrease). Here the reserve grew by $15,000, so FIFO cost of goods sold is $15,000 lower. A growing reserve usually signals rising prices, when LIFO sends the newest, highest costs to cost of goods sold. See [LIFO Layers and Dollar-Value LIFO](/far/assets/inventory#lifo-layers-and-dollar-value-lifo).",
+      "followups": [
+        "What is the LIFO conformity rule?",
+        "How does dollar-value LIFO track inventory layers?",
+        "What would FIFO gross profit be for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00228.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Back into purchases from the LIFO numbers.** Purchases = cost of goods sold + ending inventory - beginning inventory = $900,000 + $230,000 - $200,000 = $930,000.\n2. **Restate inventory at FIFO.** Add the reserve: January 1, $200,000 + $40,000 = $240,000; December 31, $230,000 + $55,000 = $285,000.\n3. **Compute FIFO cost of goods sold.** $240,000 + $930,000 - $285,000 = $885,000.\n4. **Check with the shortcut.** The reserve rose $55,000 - $40,000 = $15,000, and $900,000 - $15,000 = $885,000.\n\nOn the exam, only the change in the reserve during the year touches that year's cost of goods sold; the balance is cumulative.",
+      "followups": [
+        "What is the cumulative effect of LIFO on pretax income?",
+        "What if the ending reserve were $30,000?",
+        "What does a growing LIFO reserve say about prices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00228.mcq-explain-choices": 1,
+    "MCQ-FAR-00228.mcq-concept": 1,
+    "MCQ-FAR-00228.mcq-steps": 1
+  }
+}

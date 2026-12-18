@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01230",
+  "hash": "c254fcca7184",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01230.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $168,000: $600,000 less expenditures of $380,000 + $52,000 = $432,000, with no encumbrance left outstanding, $600,000 - $432,000 = $168,000.\n\n**$128,000.** This leaves the canceled $40,000 encumbered: $600,000 - $432,000 - $40,000 = $128,000. Canceling an order reverses its remaining encumbrance, which frees that part of the appropriation. The $90,000 order was reversed for $50,000 when the equipment arrived and for the other $40,000 when the rest was canceled.\n\n**$130,000.** This subtracts the whole $90,000 purchase order as if it had all been spent: $600,000 - $380,000 - $90,000 = $130,000. Only the $52,000 invoice became an expenditure. No expenditure is recorded for goods that never arrive.\n\n**$168,000.** This is the answer. Expenditures are the $380,000 of costs that were not encumbered plus the $52,000 invoice for the equipment received. Outstanding encumbrances are zero, because the order was partly filled and the rest canceled.\n\n**$170,000.** This records the equipment at its $50,000 estimate: $600,000 - $380,000 - $50,000 = $170,000. The expenditure is the $52,000 invoice, so the overrun uses $2,000 more of the appropriation than was set aside.",
+      "followups": [
+        "What entry records the cancellation?",
+        "What if the city had not canceled the rest?",
+        "Why does the $2,000 overrun need no extra entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01230.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a canceled order does to the encumbrance and the appropriation.\n\nThe idea: an encumbrance is a hold on part of the appropriation for an order. When goods arrive, the hold for that part comes off and the actual cost goes on as an expenditure. When the rest of the order is canceled, nothing will arrive, so the remaining hold simply comes off, and that authority is free to spend again. No expenditure is recorded for goods that never arrive.\n\nThe rule: on a partial delivery, reverse the encumbrance for the estimated cost of the part received and record the expenditure at the actual invoice. On cancellation, reverse the remaining encumbrance. Then:\n\n$$\\text{Available Appropriation} = \\text{Appropriations} - \\text{Expenditures} - \\text{Outstanding Encumbrances}$$\n\nThe parks department's order runs like this:\n\n```journal\nDr. Encumbrances[bud] 90,000\nCr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 90,000\n```\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 50,000\nCr. Encumbrances[bud] 50,000\n```\n\n```journal\nDr. Expenditures[xp] 52,000\nCr. Vouchers Payable[l] 52,000\n```\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 40,000\nCr. Encumbrances[bud] 40,000\n```\n\nNothing remains encumbered, and expenditures total $380,000 + $52,000 = $432,000, so $600,000 - $432,000 - $0 = $168,000 remains available. In the end, the order used only the $52,000 actual cost of what arrived. See [Partial Deliveries and Canceled Orders](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#partial-deliveries-and-canceled-orders).",
+      "followups": [
+        "Why is the encumbrance reversed at $50,000, not $52,000?",
+        "How much of the $90,000 is freed in total?",
+        "Can the freed authority be spent on something else?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01230.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the final appropriation.** $600,000.\n2. **Total the expenditures.** Costs not encumbered, $380,000, plus the equipment received at its actual invoice, $52,000: $380,000 + $52,000 = $432,000.\n3. **Find outstanding encumbrances.** $90,000 encumbered, less $50,000 reversed for the equipment received, less $40,000 reversed on cancellation: $90,000 - $50,000 - $40,000 = $0.\n4. **Compute what is available.** $600,000 - $432,000 - $0 = $168,000.\n\nThe answer is $168,000.\n\nOn the exam, once an order is fully received or canceled, forget its estimate. Only the actual invoices count against the appropriation.",
+      "followups": [
+        "How would a second, open $30,000 order change the answer?",
+        "What if the invoice had been $47,000?",
+        "How is the parks department's spending compared with its budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01230.mcq-explain-choices": 1,
+    "MCQ-BAR-01230.mcq-concept": 1,
+    "MCQ-BAR-01230.mcq-steps": 1
+  }
+}

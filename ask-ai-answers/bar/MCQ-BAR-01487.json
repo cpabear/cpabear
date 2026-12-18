@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01487",
+  "hash": "e125ba6595a9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01487.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $340,000 of capitalized software costs and $15,000 in inventory. Between technological feasibility and general release, ASC 985-20 capitalizes the cost of the product masters, while copying and packaging from those masters is an inventory cost.\n\n**$300,000; $15,000.** This gets inventory right but expenses the $40,000 of documentation and training materials. A product master is the completed version of the software, documentation, and training materials, ready for copying, so all three are capitalized when produced between feasibility and release.\n\n**$340,000; $0.** This capitalizes the product masters correctly but expenses all $60,000 of duplication and packaging as incurred. Those are inventory costs: they become cost of sales only when the copies are sold, so the 2,500 unsold copies stay in inventory.\n\n**$340,000; $15,000.** This is the answer. The product masters cost $300,000 + $40,000 = $340,000. Of the 10,000 copies, 7,500 were sold, so 2,500 × $6 = $15,000 remains in inventory.\n\n**$340,000; $60,000.** This leaves every copy in inventory. The $45,000 for the 7,500 copies sold (7,500 × $6) has moved to cost of sales.\n\n| Cost | Treatment |\n|---|---|\n| Coding and testing, $300,000 | Capitalized software |\n| Documentation and training materials, $40,000 | Capitalized software |\n| Duplication of copies sold, $45,000 | Cost of sales |\n| Duplication of unsold copies, $15,000 | Inventory |\n| Customer support, $25,000 | Expensed |",
+      "followups": [
+        "Where is amortization of the $340,000 reported?",
+        "Are training materials for Panda's own staff capitalized?",
+        "What if the documentation were finished after general release?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01487.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line ASC 985-20 draws between building a product and making copies of it. Building the master is development; copying it is manufacturing.\n\nThe rule: between technological feasibility and general release, the costs of producing the product masters are capitalized. A product master is the completed version of the software, documentation, and training materials, ready for copying, and coding and testing after feasibility are part of its cost. Three kinds of cost are not capitalized as software:\n\n- Costs before technological feasibility, which are research and development.\n- Costs of duplicating the software, documentation, and training materials from the product masters, and of physically packaging the product. These are inventory costs, charged to cost of sales as units are sold.\n- Maintenance and customer support after release, which are expensed.\n\nFor Panda, coding and testing ($300,000) and the documentation and training materials ($40,000) were produced between March 31 and July 1, so $340,000 is capitalized. The $60,000 of duplication and packaging goes to inventory: $45,000 for the 7,500 copies sold moves to cost of sales, and $15,000 for the 2,500 unsold copies remains. The $25,000 of support is expensed.\n\nSee [Which Costs Are Capitalized](/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized-1).",
+      "followups": [
+        "Why are duplication costs inventory instead of software?",
+        "Is coding after general release capitalized?",
+        "How do these rules compare with internal-use software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01487.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the capitalization window.** Technological feasibility on March 31 to general release on July 1.\n2. **Total the product master costs.** Coding and testing $300,000 + documentation and training materials $40,000 = $340,000 capitalized.\n3. **Compute total duplication cost.** 10,000 copies × $6 = $60,000, all inventory when incurred.\n4. **Move sold copies to cost of sales.** 7,500 × $6 = $45,000.\n5. **Find ending inventory.** $60,000 - $45,000 = $15,000, or 2,500 × $6.\n6. **Expense support.** The $25,000 is a period expense.\n\nPanda capitalizes $340,000 and keeps $15,000 in inventory. On the exam, sort each cost into making the master or making copies before you place it.",
+      "followups": [
+        "When does amortization of the $340,000 begin?",
+        "How is customer support after release reported?",
+        "What if half the documentation was written before feasibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01487.mcq-explain-choices": 1,
+    "MCQ-BAR-01487.mcq-concept": 1,
+    "MCQ-BAR-01487.mcq-steps": 1
+  }
+}

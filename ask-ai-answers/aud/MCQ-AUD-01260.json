@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01260",
+  "hash": "8e77f535c12f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01260.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The firm's 401(k) plan for its employees.\" The firm itself is a covered member, and the definition expressly includes the firm's employee benefit plans.\n\n**The firm's 401(k) plan.** This is the answer. A 401(k) plan for the firm's employees is one of its employee benefit plans, so it is a covered member. If the plan held Panda stock, for example, that would be a direct financial interest of a covered member.\n\n**A Denver manager who works only on other clients.** The office rule makes every partner in the office where the lead engagement partner primarily practices a covered member. It does not reach managers or staff in that office who have no role on the engagement.\n\n**A Chicago staff accountant who gave Panda 40 hours of tax help.** The nonattest services category covers a partner or manager who provides nonattest services to the attest client once those services reach 10 hours in a fiscal year. A staff accountant is outside that category no matter how many hours he or she works.\n\n**A Chicago manager who gave Panda 9 hours of consulting.** This manager has the right rank for the nonattest category but has not reached the 10-hour threshold, so he or she is not yet a covered member.\n\n| Category | Who it reaches |\n|---|---|\n| Engagement team | Everyone on the team |\n| Position to influence | For example, the engagement partner's supervisor |\n| Nonattest services | Partners and managers, at 10 hours or more in a fiscal year |\n| Lead partner's office | Partners only |\n| The firm | Including its employee benefit plans |\n| Controlled entities | Entities any of the above can control |",
+      "followups": [
+        "Who is in a position to influence the engagement?",
+        "Must network firms be independent of Panda?",
+        "Are a covered member's family members also restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01260.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who is a covered member: the people and entities whose relationships with an attest client can impair the firm's independence.\n\nThe idea: not everyone in a large firm can affect an audit, so the Code aims its strictest rules at those who can: the people doing or overseeing the work, those who know the client through other services, those who work closely with the lead partner, and the firm itself.\n\nThe rule: a covered member is:\n\n- an individual on the attest engagement team;\n- an individual in a position to influence the engagement, such as a supervisor of the engagement partner;\n- a partner or manager who provides nonattest services to the attest client, once those services reach 10 hours in a fiscal year;\n- a partner in the office where the lead attest engagement partner primarily practices;\n- the firm, including its employee benefit plans; and\n- an entity whose policies any of the above can control.\n\nApplied to Panda: the 401(k) plan is one of the firm's employee benefit plans, so it is covered. The Denver manager is in the right office but is not a partner. The Chicago staff accountant provided plenty of nonattest hours but is neither a partner nor a manager. The Chicago manager has the right rank but only 9 hours. Each misses one element of a category, which is how exam questions on this list usually work.\n\nThe list of covered members, with the rules on network firms, is in [Who Must Be Independent](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#who-must-be-independent).",
+      "followups": [
+        "Are a covered member's family members also restricted?",
+        "Who is in a position to influence an engagement?",
+        "What is a network firm?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01260.mcq-explain-choices": 1,
+    "MCQ-AUD-01260.mcq-concept": 1
+  }
+}

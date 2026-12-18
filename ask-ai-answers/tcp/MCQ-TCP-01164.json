@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01164",
+  "hash": "66771cfb3a4c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01164.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $170,000. Section 1250 recaptures as ordinary income only excess depreciation, the amount by which accelerated depreciation exceeded straight-line, and the rest of the gain on the building is §1231 gain.\n\n**$0.** This recaptures depreciation up to the whole $230,000 gain, as §1245 would for equipment. An apartment building is §1250 property, and §1250 is gentler: it recaptures only the $60,000 of depreciation above straight-line.\n\n**$136,000.** This takes the $60,000 of §1250 recapture and then also makes 20% of the remaining $170,000, or $34,000, ordinary under §291. That add-on applies only to C corporations, which get no capital gain rate preference. Dana is an individual.\n\n**$170,000.** This is the answer. Dana's adjusted basis was $600,000 - $330,000 = $270,000, so the gain was $500,000 - $270,000 = $230,000. Excess depreciation was $330,000 - $270,000 = $60,000, and the gain covers it, so $60,000 is §1250 ordinary income. The other $170,000 is §1231 gain.\n\n**$230,000.** This treats the whole gain as §1231 gain, the usual result for a building depreciated straight-line, such as one placed in service after 1986. Dana used an accelerated method, so the excess over straight-line is recaptured as ordinary income.\n\n| Layer | Amount | Character |\n|---|---:|---|\n| Excess depreciation | $60,000 | §1250 ordinary income |\n| Rest of the gain | 170,000 | §1231 gain |\n| Total gain | $230,000 | |",
+      "followups": [
+        "Why is §1250 recapture rare for newer buildings?",
+        "How would a C corporation treat the same sale?",
+        "What if the building had sold for $300,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01164.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the §1250 recapture rule for depreciable real property.\n\nThe idea: §1245 takes back all depreciation on equipment sold at a gain. Buildings get gentler treatment. Section 1250 takes back only the extra benefit from accelerated depreciation, the amount by which the depreciation claimed exceeded what straight-line would have allowed.\n\nThe rules:\n\n- §1250 ordinary income = the lesser of the gain or the excess depreciation.\n- Excess depreciation = depreciation taken - straight-line depreciation.\n- The rest of the gain is §1231 gain.\n- Buildings placed in service after 1986 must use straight-line (27.5 years for residential rental property, 39 years for nonresidential real property), so §1250 recapture on them is usually zero. It arises mainly on older buildings that used accelerated methods.\n\nApplied to Dana: the apartment building's adjusted basis was $270,000, so the gain was $230,000. Excess depreciation was $330,000 - $270,000 = $60,000, which the gain covers, so $60,000 is ordinary income and the remaining $170,000 is §1231 gain.\n\nSee [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-1) under Section 1250 Depreciation Recapture (Real Property).",
+      "followups": [
+        "What is unrecaptured §1250 gain?",
+        "Can bonus depreciation create §1250 recapture today?",
+        "How does §291 change this for a C corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01164.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the adjusted basis.** $600,000 - $330,000 = $270,000.\n2. **Compute the gain.** $500,000 - $270,000 = $230,000.\n3. **Find the excess depreciation.** $330,000 claimed - $270,000 straight-line = $60,000.\n4. **Apply §1250.** Lesser of the $230,000 gain or the $60,000 excess = $60,000 of ordinary income.\n5. **Find the §1231 gain.** $230,000 - $60,000 = $170,000. Dana is an individual, so §291 does not apply, and nothing more is ordinary.\n\nThe answer is $170,000. On the exam, check how a building was depreciated before computing recapture: straight-line means no §1250 recapture.",
+      "followups": [
+        "What if Dana had used straight-line depreciation?",
+        "What if the gain were only $40,000?",
+        "How much would a C corporation treat as ordinary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01164.mcq-explain-choices": 2,
+    "MCQ-TCP-01164.mcq-concept": 2,
+    "MCQ-TCP-01164.mcq-steps": 2
+  }
+}

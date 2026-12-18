@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01013",
+  "hash": "e94ce0e9d2d2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01013.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the sale of the delivery truck. Derecognition removes an item from the statements when it no longer meets one of the recognition criteria, and once the dealer owns the truck, Bear no longer has a right to its benefits.\n\n**Bear sells a delivery truck to a used-vehicle dealer.** This is the answer. An asset is a present right of an entity to an economic benefit. After the sale, that right belongs to the dealer, so the truck no longer meets the definition of an asset, and Bear removes its cost and accumulated depreciation and recognizes any gain or loss.\n\n**Equipment Bear still uses becomes fully depreciated.** The mistake is equating a fully depreciated asset with no asset. The equipment still produces benefits for Bear, so it still meets the definition of an asset. Depreciation allocates cost; it does not end the right.\n\n**Land Bear holds for a future plant rises in value.** A change in value is a measurement question. Bear still owns the land, so it stays recognized, and because land is carried at historical cost, Bear does not even write it up.\n\n**A patent Bear still uses is written down for impairment.** Impairment reduces the amount at which the patent is measured, but Bear still holds the right to use it. The patent stays on the balance sheet at its lower carrying amount.\n\nThe pattern: derecognition happens when the right or obligation itself goes away, as through a sale, a collection, or a settlement. Changes in amount, whether from depreciation, market prices, or impairment, are questions of measurement.",
+      "followups": [
+        "What are the three recognition criteria?",
+        "Why did Chapter 5 drop relevance as a separate criterion?",
+        "When is a liability derecognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01013.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Recognition and derecognition are two ends of the same test. An item comes onto the balance sheet when it meets the recognition criteria, and it comes off when it stops meeting them. Shrinking in value is not the same as going away.\n\nThe rule: an item is recognized when it meets the definition of an element of financial statements, is measurable with a relevant measurement attribute, and can be depicted and measured with faithful representation. Derecognition is the reverse: an asset, liability, or equity item is removed when it no longer meets any one of those three criteria. For example, a receivable that has been collected no longer meets the definition of an asset.\n\nApplied here: when Bear sells the delivery truck, its present right to the truck's economic benefits passes to the dealer, so the truck fails the definition of an asset and is derecognized. The other three events change how assets are measured, not whether they exist. Fully depreciated equipment still in use, land that has risen in value, and an impaired patent are all still Bear's rights to economic benefits, so each stays on the books: the equipment at cost less accumulated depreciation, the land at historical cost, and the patent at its written-down amount.\n\nSee [Recognition and Derecognition](/far/introduction-and-conceptual-framework/conceptual-framework#recognition-and-derecognition).",
+      "followups": [
+        "Is disclosure in the notes a substitute for recognition?",
+        "What happens when an item cannot be measured faithfully?",
+        "Are the recognition criteria subject to materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01013.mcq-explain-choices": 1,
+    "MCQ-FAR-01013.mcq-concept": 1,
+    "MCQ-FAR-01013.mcq-remember": 1
+  }
+}

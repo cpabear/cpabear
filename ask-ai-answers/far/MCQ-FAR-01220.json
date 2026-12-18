@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01220",
+  "hash": "3c70e9166060",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01220.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $525,771. Under the effective interest method, each year's interest expense is the carrying amount at the start of the year times the market rate at issuance, and the premium amortized is the cash interest less that expense.\n\n**$519,927.** This applies the 8% market rate to the $500,000 face amount, giving $40,000 of expense and $10,000 of amortization each year, so $539,927 - $20,000 = $519,927. The rate belongs on the carrying amount, which is above face while a premium remains, so expense is higher and amortization smaller.\n\n**$523,956.** This is straight-line amortization. The $39,927 premium spread over five years is $7,985 a year, or $15,971 for two years, and $539,927 - $15,971 = $523,956. Straight-line is allowed only when it is not materially different, and Kodiak uses the effective interest method.\n\n**$525,771.** This is the answer. Year 1 expense is $539,927 × 8% = $43,194, so $50,000 - $43,194 = $6,806 is amortized, leaving $533,121. Year 2 expense is $533,121 × 8% = $42,650, so $7,350 is amortized, leaving $525,771.\n\n**$533,121.** This is the carrying amount at the end of Year 1. It stops one year short: Year 2 amortizes another $7,350.\n\nThe rise in the market rate to 9% is not used. Bonds payable are carried at amortized cost, using the rate at issuance, so later changes in market rates do not change the carrying amount.",
+      "followups": [
+        "What is Kodiak's interest expense for Year 3?",
+        "Why does premium amortization grow each year?",
+        "How would a discount bond's schedule differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01220.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the effective interest method for a bond issued at a premium.\n\nA premium means investors paid more than face, $539,927 for $500,000 of bonds, because the 10% coupon beats the 8% market rate. Kodiak will repay only $500,000 at maturity, so the extra $39,927 is, in effect, returned to investors a little at a time through the coupons. Each year, part of the $50,000 cash payment is interest expense and part reduces the premium.\n\nThe rule: interest expense is the carrying amount at the start of the period times the market rate at issuance, and amortization is the cash interest less interest expense. The carrying amount falls each year until it reaches face at maturity.\n\nFor Kodiak:\n\n| Year | Beginning Carrying Amount | Interest Expense (8%) | Cash Paid (10%) | Premium Amortized | Ending Carrying Amount |\n|---|--:|--:|--:|--:|--:|\n| 1 | $539,927 | $43,194 | $50,000 | $6,806 | $533,121 |\n| 2 | 533,121 | 42,650 | 50,000 | 7,350 | 525,771 |\n\nThe carrying amount at December 31, Year 2, is $525,771. The bonds are carried at amortized cost, so the later rise in market rates to 9% does not change it.\n\nThe chapter builds the same kind of schedule for a discount bond in [Amortizing a Discount or Premium](/far/liabilities/long-term-liabilities-and-bonds#amortizing-a-discount-or-premium).",
+      "followups": [
+        "What journal entry does Kodiak record on December 31, Year 2?",
+        "When may Kodiak use the straight-line method instead?",
+        "What will the carrying amount be at maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01220.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cash interest.** $500,000 × 10% = $50,000 a year.\n2. **Year 1 expense.** $539,927 × 8% = $43,194.\n3. **Year 1 amortization.** $50,000 - $43,194 = $6,806. Carrying amount: $539,927 - $6,806 = $533,121.\n4. **Year 2 expense.** $533,121 × 8% = $42,650.\n5. **Year 2 amortization.** $50,000 - $42,650 = $7,350. Carrying amount: $533,121 - $7,350 = $525,771.\n\nThe carrying amount at December 31, Year 2, is $525,771. On the exam, build the schedule one row at a time, and ignore market rates after issuance.",
+      "followups": [
+        "What is the Year 2 journal entry for the interest payment?",
+        "How much premium remains after Year 2?",
+        "What if Kodiak paid interest semiannually instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01220.mcq-explain-choices": 1,
+    "MCQ-FAR-01220.mcq-concept": 1,
+    "MCQ-FAR-01220.mcq-steps": 1
+  }
+}

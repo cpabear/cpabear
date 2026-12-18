@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01424",
+  "hash": "9bf2fb3401d0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01424.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the notes fund assets that will not turn into cash. Refinancing risk is the risk that a lender declines to renew a loan the borrower cannot repay from its own operations.\n\n**A rate that resets with the market.** This is interest rate risk. If short-term rates rise, the notes cost more when they are renewed, but the bank still renews them. Seasonal borrowing on a floating line carries the same exposure under the matching strategy, so it is not what leaves the aggressive plan unable to repay.\n\n**Less cash and safety stock.** This is operating risk. Lean current assets mean more stockouts and less ability to ride out a slow quarter. It affects sales and profit, not whether Kodiak can repay a bank.\n\n**A lower current ratio.** This is a result of moving debt into current liabilities, and it can trigger covenant risk if a loan agreement sets a minimum current ratio. It describes the balance sheet, not the cause of the repayment problem.\n\n**Assets that will not turn into cash.** This is the answer. Permanent current assets are always being replaced: when Kodiak sells a unit of its base inventory, it buys another. So those assets never release cash to repay the $3,000,000 of notes, which Kodiak would still owe at its seasonal low. Seasonal borrowing, by contrast, is repaid from the season's own collections.\n\nThe chapter lists four risks of the aggressive plan: refinancing, interest rate, operating, and covenant. Each wrong choice here points to one of the other three.",
+      "followups": [
+        "How can Kodiak reduce its refinancing risk?",
+        "Why does seasonal borrowing fall to zero under matching?",
+        "What does a rise in short-term rates do to Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01424.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests refinancing risk, the first risk the chapter names for the aggressive working capital strategy, and how it differs from the strategy's other risks.\n\nThe idea in plain English: a short-term loan is safe when the asset it pays for turns into the cash that repays it. A seasonal build-up of inventory does that: it sells, the receivables are collected, and the loan is paid off. A permanent level of inventory and receivables never does, because the business replaces it as fast as it sells it. Money borrowed short term to carry that level must be borrowed again every time the loan comes due.\n\nThe rule: under matching, permanent current assets are financed long term, so short-term borrowing falls to zero at the seasonal low. Under the aggressive strategy, part of the permanent current assets is financed with short-term debt that must be rolled over, so the company owes money even at its low point. If the bank declines to renew, it must find long-term funds in a hurry or shrink the business.\n\nApplied to Kodiak: the $3,000,000 of 90-day notes funds permanent current assets, so Kodiak would owe it even at its seasonal low, with no seasonal collections to pay it off. That is why its CFO says Kodiak could not simply repay the notes. Interest rate, operating, and covenant risk are separate risks of the same plan.\n\nSee [Reading the Trade-Off](/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off).",
+      "followups": [
+        "What kind of company can safely lean aggressive?",
+        "How does covenant risk arise from the aggressive plan?",
+        "What does the matching strategy owe at its seasonal low?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01424.mcq-explain-choices": 1,
+    "MCQ-BAR-01424.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00969",
+  "hash": "71112262563c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00969.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Overstated; overstated.\" Capitalizing a repair moves its cash payment from operating activities to investing activities. Total cash is right, but $40,000 is in the wrong section, which overstates both net cash from operations and net cash used in investing.\n\n**No effect; no effect.** Total cash is right, but the payment is reported in the wrong section of the statement. A maintenance payment is an operating outflow, not a purchase of equipment.\n\n**No effect; overstated.** This sees the extra investing outflow but treats operating cash flows as unaffected. The $40,000 was left out of operating activities, so operating cash flows are overstated by $40,000.\n\n**Understated; overstated.** This runs the operating effect the wrong way. Moving the payment out of operating activities makes operating cash flows higher, not lower.\n\n**Overstated; overstated.** This is the answer. Under the indirect method, net income is overstated by $36,000: the $40,000 expense is missing, and $4,000 of depreciation was taken on it. Adding back the $4,000 of depreciation brings the overstatement of operating cash flows to the full $40,000. And the $40,000 reported as a purchase of equipment overstates net cash used in investing by the same amount.\n\nThe two errors offset, so net change in cash is unaffected, which is why the error does not show up in a cash reconciliation.",
+      "followups": [
+        "Why does adding back depreciation fix only part of it?",
+        "What would the error do to net income?",
+        "How would the direct method show this error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00969.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines a capitalization error from the PP&E testing with the statement of cash flows.\n\n**The capitalization error.** Routine maintenance keeps an asset in working order without extending its life or adding capacity, so it is an expense. Polar recorded it as an addition to equipment, and the register depreciated it, $4,000 for the year.\n\n**Where the cash goes.** The statement of cash flows classifies a payment by what it bought. A payment for maintenance is an operating outflow; a payment for equipment is an investing outflow. Polar's error moved $40,000 from one section to the other:\n\n| | As reported | Correct | Effect |\n|---|---|---|---|\n| Operating activities | No maintenance outflow | $40,000 outflow | Overstated by $40,000 |\n| Investing activities | $40,000 outflow for equipment | No outflow | Overstated by $40,000 |\n| Net change in cash | | | No effect |\n\n**Why the indirect method gets the full $40,000.** Net income is too high by $36,000 ($40,000 of expense missing, less $4,000 of depreciation that should not exist). The indirect method then adds back depreciation, including the $4,000, so net cash from operations is too high by $36,000 + $4,000 = $40,000.\n\nThe chapter notes that the additions line in a rollforward is not the cash paid; here the additions line also included a payment that was never an investment at all. See [Testing Additions](/far/accounting-basics/reconciling-inventory-ppe-and-payables#testing-additions).",
+      "followups": [
+        "What entry corrects the capitalized maintenance?",
+        "How does capitalizing a cost raise operating cash flow?",
+        "What if the error had expensed a real equipment purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00969.mcq-explain-choices": 1,
+    "MCQ-FAR-00969.mcq-concept": 1,
+    "MCQ-FAR-00969.mcq-remember": 1
+  }
+}

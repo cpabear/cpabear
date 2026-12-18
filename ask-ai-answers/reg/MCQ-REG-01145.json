@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01145",
+  "hash": "6e9f6e616d9c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01145.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $71,000. Each K-1 item goes where it would go if the partner earned it directly, and the ordinary business income, rental real estate income, and guaranteed payments all go on Schedule E, Part II.\n\n**$45,000.** This counts only the ordinary business income. That income is on Schedule E, Part II, but so are the rental real estate income and the guaranteed payments passed through on the K-1.\n\n**$51,000.** This leaves out the $20,000 of guaranteed payments, as if they went only on Schedule SE. Guaranteed payments are ordinary income reported on Schedule E, Part II. Because they are for services, they are also self-employment income on Schedule SE, but that is in addition to Schedule E, not instead of it.\n\n**$65,000.** This leaves out the $6,000 of rental real estate income, as if it belonged in Part I. Part I is for rental property the taxpayer owns directly; a share of rental real estate income passed through on a K-1 goes in Part II, where the passive activity rules apply.\n\n**$71,000.** This is the answer: $45,000 + $6,000 + $20,000.\n\nThe other items go elsewhere:\n\n| K-1 item | Where it goes |\n|---|---|\n| Interest, $1,500, and qualified dividends, $2,500 | Schedule B |\n| Net long-term capital gain, $3,000 | Schedule D |\n| Tax-exempt interest, $1,000 | Form 1040, line 2a (reported, not taxed) |\n| Cash distributions, $25,000 | Not income; they reduce basis |",
+      "followups": [
+        "How much of Ava's K-1 income is self-employment income?",
+        "Why must tax-exempt interest be reported at all?",
+        "Do the passive rules apply to Ava's rental income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01145.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the translation from Schedule K-1 to Form 1040. The partnership does the bookkeeping, but each item lands on the partner's return where it would have gone if the partner had earned it directly, so the character of every item survives the trip.\n\nThe rule, from the chapter's table:\n\n- Ordinary business income, rental real estate income, and guaranteed payments go on Schedule E, Part II. The passive activity rules apply to the rental income, and guaranteed payments for services also go on Schedule SE.\n- Interest and dividends go on Schedule B, and capital gains and losses on Schedule D.\n- Tax-exempt interest goes on Form 1040, line 2a, reported but not taxed.\n- Distributions are not income; they reduce basis.\n\nApplied to Ava: Schedule E, Part II gets $45,000 of ordinary business income, $6,000 of rental real estate income, and $20,000 of guaranteed payments, $71,000 in all. The $1,500 of interest and $2,500 of dividends go on Schedule B, the $3,000 gain on Schedule D, and the $1,000 of exempt interest on line 2a. The $25,000 of distributions is not reported as income anywhere.\n\nSee [Where K-1 Items Go on Form 1040](/reg/taxation-of-individuals/pass-through-entity-reporting#where-k-1-items-go-on-form-1040).",
+      "followups": [
+        "Where would a §1231 gain on the K-1 go?",
+        "Where does a partner claim foreign taxes paid?",
+        "What K-1 information goes on Form 8995?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01145.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the Schedule E, Part II items.** Ordinary business income, rental real estate income, and guaranteed payments.\n2. **Add them.** $45,000 + $6,000 + $20,000 = $71,000.\n3. **Route the rest.** Interest of $1,500 and dividends of $2,500 to Schedule B; the $3,000 capital gain to Schedule D; the $1,000 of tax-exempt interest to Form 1040, line 2a.\n4. **Exclude the distributions.** The $25,000 is not income; it reduces Ava's basis.\n5. **Note the extra stop.** Because Ava is a general partner, her $45,000 share and her $20,000 of guaranteed payments also go on Schedule SE.\n\nAva reports $71,000 on Schedule E, Part II. On the exam, route each K-1 line separately instead of adding up the whole K-1.",
+      "followups": [
+        "What would change if Ava were a limited partner?",
+        "How much do these K-1 items add to Ava's AGI?",
+        "Where would a charitable contribution on the K-1 go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01145.mcq-explain-choices": 1,
+    "MCQ-REG-01145.mcq-concept": 1,
+    "MCQ-REG-01145.mcq-steps": 1
+  }
+}

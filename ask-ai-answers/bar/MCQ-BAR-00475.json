@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00475",
+  "hash": "2b6d19491e04",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00475.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the year's changes in goodwill by reportable segment. The notes reconcile goodwill acquired, impaired, and disposed of during the year, for each reportable segment.\n\n**The fair value of the goodwill in each reporting unit.** Goodwill cannot be measured on its own; it is tested through the fair value of the reporting unit as a whole. The notes give goodwill's carrying amount and the changes in it, not a fair value for goodwill.\n\n**The amortization goodwill would have had over 10 years.** Only a private company that elects the alternative amortizes goodwill. A public business entity neither amortizes goodwill nor discloses what amortization would have been.\n\n**The undiscounted cash flows of each reporting unit.** Undiscounted cash flows belong to the ASC 360 recoverability test for long-lived assets. The goodwill test compares the unit's fair value with its carrying amount and never uses them.\n\n**The year's changes in goodwill by reportable segment.** This is the answer. Bear's two acquisitions and its impairment loss are exactly the kinds of change the reconciliation shows, segment by segment. The notes also describe the facts and amounts of the impairment.",
+      "followups": [
+        "What else must the notes say about indefinite-lived intangibles?",
+        "Where does the impairment loss appear in the income statement?",
+        "Would a disposal of a business show in the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00475.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the notes must say about goodwill.\n\nFor a public business entity, goodwill changes for three main reasons: a business combination adds it, an impairment reduces it, and a disposal takes part of it away. The notes lay those changes out by reportable segment, so readers can see what moved and where in the company it happened.\n\n| Item | Presentation |\n|---|---|\n| Goodwill | A separate line item on the balance sheet |\n| Goodwill impairment losses | A separate line item in the income statement, within continuing operations |\n| Notes | Changes in goodwill during the year (acquisitions, impairments, disposals) by reportable segment; the facts and amounts of any impairment; the carrying amounts of indefinite-lived intangibles by major class |\n\nFor Bear, the reconciliation shows, for each of its three reportable segments, goodwill at the start of Year 3, the goodwill added by the two acquisitions, the impairment loss, and goodwill at year-end. The notes also describe the impairment.\n\nEach wrong choice borrows from somewhere else: a fair value of goodwill alone is not measured, amortization belongs to the private company alternative, and undiscounted cash flows belong to the ASC 360 test. See [Presentation and Disclosure](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#presentation-and-disclosure).",
+      "followups": [
+        "How is goodwill shown on the balance sheet?",
+        "Are indefinite-lived intangibles reconciled by segment too?",
+        "What is the difference between a reporting unit and a segment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00475.mcq-explain-choices": 1,
+    "MCQ-BAR-00475.mcq-concept": 1,
+    "MCQ-BAR-00475.mcq-remember": 1
+  }
+}

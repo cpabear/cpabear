@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00406",
+  "hash": "ba7bbd3267cc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00406.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,168. Paying on day 10 instead of day 2 keeps the same discount and delays each day's $29,400 net payment by 8 days, cutting borrowing by $235,200, which saves $21,168 a year at 9%.\n\n**$0.** This assumes the payment date stops mattering once Kodiak takes the discount. The discount is the same on day 10 as on day 2, so paying on day 2 gains nothing and puts money out 8 days sooner, keeping $235,200 more drawn on the line.\n\n**$21,168.** This is the answer. Kodiak buys $10,950,000 ÷ 365 = $30,000 a day and pays the net amount, 98% × $30,000 = $29,400. Delaying each payment 8 days cuts borrowing by 8 × $29,400 = $235,200, which saves $235,200 × 9% = $21,168.\n\n**$21,600.** This uses the gross invoice amount: 8 × $30,000 = $240,000, and $240,000 × 9% = $21,600. Kodiak pays the net amount after the 2% discount, $29,400 a day.\n\n**$26,460.** This counts 10 days of savings: 10 × $29,400 = $294,000, and $294,000 × 9% = $26,460. Kodiak already waits 2 days, so paying on day 10 delays each payment by 8 days.\n\nThe 25% tax rate is there to distract. The question asks for the increase in pretax income.",
+      "followups": [
+        "What would the saving be after tax?",
+        "Does the same rule apply when no discount is offered?",
+        "How do electronic payments help with timing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00406.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the timing rule for payables: pay on the last day of the discount period when taking the discount, and on the due date when not, never earlier.\n\nThe discount is the same whether Kodiak pays on day 2 or day 10. Paying early buys nothing and only puts money out sooner, and that money has to come from somewhere, here the bank line at 9%. So every day Kodiak pays early inside the discount period has a cost and no benefit.\n\nIn numbers, the saving from paying later = net payment a day × days of delay × the borrowing rate:\n\n| Item | Kodiak |\n|---|---:|\n| Purchases a day ($10,950,000 ÷ 365) | $30,000 |\n| Net payment a day (98%) | $29,400 |\n| Days of delay (day 2 to day 10) | 8 |\n| Reduction in borrowing (8 × $29,400) | $235,200 |\n| Interest saved a year (9%) | $21,168 |\n\nThe same idea applies without a discount: under net 30, paying on day 20 gives up 10 days of free credit. Electronic payments make the timing easy to manage, because a company can schedule each payment to arrive on its last day. See [Paying on the Right Day](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#paying-on-the-right-day).",
+      "followups": [
+        "What if Kodiak skipped the discount and paid on day 30?",
+        "What would paying after day 30 cost Kodiak?",
+        "How would this change Kodiak's days payables outstanding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00406.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Purchases a day.** $10,950,000 ÷ 365 = $30,000.\n2. **Net payment a day.** $30,000 × 98% = $29,400, since Kodiak takes the discount either way.\n3. **Days of delay.** From day 2 to day 10: 8 days.\n4. **Reduction in borrowing.** 8 × $29,400 = $235,200.\n5. **Interest saved.** $235,200 × 9% = $21,168.\n6. **Ignore the tax rate.** The question asks for pretax income.\n\nThe answer is $21,168.\n\nOn the exam, count only the added days of delay, from the current payment day to the new one, not from the invoice date.",
+      "followups": [
+        "What if Kodiak paid on day 5 instead?",
+        "Why use the net payment instead of the invoice amount?",
+        "What would paying on day 1 cost Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00406.mcq-explain-choices": 1,
+    "MCQ-BAR-00406.mcq-concept": 1,
+    "MCQ-BAR-00406.mcq-steps": 1
+  }
+}

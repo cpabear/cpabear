@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00798",
+  "hash": "1d9ef2f10404",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00798.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the board routinely approves the CEO's proposals without any debate. Dominant influence shows in how decisions are made, and little or no debate among management and the board about proposals a related party initiates is one of its signs: the CEO's transactions escape independent review.\n\n**An earnings-based bonus in the CEO's contract.** An earnings-based bonus is an incentive to manage earnings, a fraud risk factor in its own right. But it describes what motivates the CEO, not whether others defer to the CEO on decisions.\n\n**Supplies bought at list prices from the CEO's brother's company.** This is a related party transaction to identify, test, and disclose. Buying at list prices does not show that the CEO's proposals escape review.\n\n**The board approves the CEO's proposals without debate.** This is the answer. A board that does not question what the CEO brings is not checking the CEO, which is what dominant influence looks like.\n\n**An audit committee of two independent directors.** Independent directors on an audit committee are a check on a dominant owner, not a sign of dominance.\n\nThe 60% stake is there to distract. It makes the CEO a principal owner, but ownership alone does not show dominance; behavior does.",
+      "followups": [
+        "What are the other signs of dominant influence?",
+        "How does the auditor respond to a dominant related party?",
+        "Is dominant influence a sign of fraud by itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00798.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to recognize a related party with dominant influence, and why it matters.\n\nIn plain English, dominant influence means one person can push through transactions that no one else reviews. That raises the risk of fraud, so AU-C 550 requires the auditor, when it identifies fraud risk factors, including a related party with dominant influence, to consider them in identifying and assessing the risks of material misstatement due to fraud.\n\nOwnership alone does not show dominance; behavior does. The chapter's signs:\n\n- The related party has vetoed significant business decisions made by management or those charged with governance.\n- Significant transactions are referred to it for final approval.\n- Management and the board engage in little or no debate about business proposals it initiates.\n- Transactions involving it, or a close member of its family, are rarely reviewed and approved independently.\n\nKodiak's CEO founded the company and owns 60%, which makes the CEO a principal owner but proves nothing about dominance. The fact that shows it is behavioral: the board routinely approves the CEO's proposals without any debate. The other facts describe an incentive, a related party transaction, and a governance check. See [Related Parties with Dominant Influence](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#related-parties-with-dominant-influence).",
+      "followups": [
+        "What extra procedures respond to dominant influence?",
+        "Are owner-managed companies always higher risk?",
+        "Why is an earnings-based bonus a separate risk factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00798.mcq-explain-choices": 1,
+    "MCQ-AUD-00798.mcq-concept": 1,
+    "MCQ-AUD-00798.mcq-remember": 1
+  }
+}

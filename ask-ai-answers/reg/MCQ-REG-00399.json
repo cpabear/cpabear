@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00399",
+  "hash": "1b491fe1af6d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00399.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,000. Sol's six payments returned 6 × $5,000 = $30,000 of his $52,000 investment tax free, and he died before recovering the other $52,000 - $30,000 = $22,000. With no refund feature, nothing more is payable, so the unrecovered investment is deductible on his final return.\n\n**$0.** This treats the unrecovered investment as lost at death. When payments stop at death before the investment is recovered, and nothing more is payable under the contract, the unrecovered amount is deductible on the annuitant's final return.\n\n**$22,000.** This is the answer. $52,000 investment - $30,000 recovered through six excluded payments = $22,000.\n\n**$30,000.** This is the part Sol already recovered tax free through the exclusion ratio. Deducting it would give him a second tax benefit for the same dollars. The deduction is for what he did not recover.\n\n**$52,000.** This deducts the whole investment, ignoring the $30,000 already excluded from the six payments he received.\n\nThe 62.5% ratio and the $8,000 payment produce the $5,000 excluded each year: 62.5% × $8,000 = $5,000. Sol died before the 2026 payment, so the final return has no annuity income, only the deduction.",
+      "followups": [
+        "What if Sol had outlived his life expectancy?",
+        "How much of each payment was taxable to Sol?",
+        "What period does Sol's final return cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00399.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to an annuity investment when the annuitant dies early.\n\nIn plain English, the exclusion ratio returns the investment tax free, a slice at a time, over the annuitant's life expectancy. It adjusts at both ends. Someone who outlives the life expectancy has recovered everything, so every later payment is fully taxable. Someone who dies early gets a deduction for what was never recovered, so the investment is not lost for tax purposes.\n\nThe rule: if the annuitant dies before recovering the full investment and nothing more is payable under the contract, the unrecovered investment is deductible on the annuitant's final return. A life annuity with no refund feature fits, because payments simply stop.\n\n| Item | Amount |\n|---|---:|\n| Investment | $52,000 |\n| Less recovered through six payments, 2020 through 2025: 6 × (62.5% × $8,000) | (30,000) |\n| Unrecovered at death, deductible | $22,000 |\n\nSol's 2026 final return deducts $22,000. See [Annuities and the Exclusion Ratio](/reg/taxation-of-individuals/gross-income#annuities-and-the-exclusion-ratio).",
+      "followups": [
+        "Why are payments fully taxable after the investment is recovered?",
+        "What was Sol's expected return under his contract?",
+        "How does the simplified method differ from the exclusion ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00399.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount excluded from each payment.** 62.5% × $8,000 = $5,000, as the question also says. The other $8,000 - $5,000 = $3,000 of each payment was taxable.\n2. **Count the payments received.** 2020 through 2025: 6 payments.\n3. **Compute the investment recovered.** 6 × $5,000 = $30,000.\n4. **Compute the unrecovered investment.** $52,000 - $30,000 = $22,000.\n5. **Confirm nothing more is payable.** The annuity has no refund feature and payments stop at death, so the $22,000 is deductible on Sol's 2026 final return.\n6. **Check.** Of the 6 × $8,000 = $48,000 Sol received, $30,000 was excluded and 6 × $3,000 = $18,000 was taxed. The $30,000 excluded plus the $22,000 deduction equals his $52,000 investment, so in the end all of it comes back tax free.\n\nOn the exam, count the payments carefully: \"2020 through 2025\" is six years, not five.",
+      "followups": [
+        "What if Sol had died after ten payments?",
+        "What if the 2026 payment had arrived before he died?",
+        "What if Sol had lived to receive twelve payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00399.mcq-explain-choices": 1,
+    "MCQ-REG-00399.mcq-concept": 1,
+    "MCQ-REG-00399.mcq-steps": 1
+  }
+}

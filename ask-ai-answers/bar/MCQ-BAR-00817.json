@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00817",
+  "hash": "4b0b85fdbc02",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00817.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,630,000. Additions are $4,150,000, deductions are $2,820,000, and the participant loan activity only moves money within the plan: $19,300,000 + $4,150,000 - $2,820,000 = $20,630,000.\n\n**$20,230,000.** This deducts the $400,000 of new participant loans: $20,630,000 - $400,000. A loan moves money from investments to notes receivable from participants. The participant owes it back, so net assets do not change.\n\n**$20,630,000.** This is the answer. Additions: participant contributions $3,000,000 + employer contributions $1,400,000 + rollovers $250,000 + interest and dividends $600,000 - net depreciation $1,100,000 = $4,150,000. Deductions: benefits paid $2,700,000 + administrative expenses $120,000 = $2,820,000.\n\n**$20,780,000.** This adds the $150,000 of loan principal repayments: $20,630,000 + $150,000. A repayment turns part of a note receivable back into cash or investments, so it does not increase net assets either.\n\n**$22,830,000.** This adds the $1,100,000 of net depreciation instead of subtracting it: $20,630,000 + $2,200,000. A decline in the fair value of the plan's investments reduces net assets.",
+      "followups": [
+        "Is interest on participant loans an addition?",
+        "What happens to net assets if a loan defaults?",
+        "Why are rollovers an addition for this plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00817.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the statement of changes in net assets for a defined contribution plan, and in particular which activity changes net assets and which only moves money around inside the plan.\n\nThe idea: net assets change only when money comes into the plan from outside, leaves it for good, or changes in value. Moving money from one plan asset to another changes nothing.\n\n| Item | Effect on net assets |\n|---|---|\n| Participant and employer contributions | Addition |\n| Rollovers from other plans | Addition |\n| Interest and dividends | Addition |\n| Net depreciation in fair value | Reduces additions |\n| Benefits paid and administrative expenses | Deductions |\n| New loans to participants | None: investments become notes receivable |\n| Loan principal repayments | None: notes receivable become cash or investments |\n\nParticipant loans are the trap. When a participant borrows, the plan sells investments and records a note receivable, an amount the participant owes back. When the participant repays principal, the note shrinks and the cash is reinvested. Neither step is an addition or a deduction.\n\nFor Panda: additions are $3,000,000 + $1,400,000 + $250,000 + $600,000 - $1,100,000 = $4,150,000, deductions are $2,700,000 + $120,000 = $2,820,000, and net assets at December 31, Year 3, are $19,300,000 + $4,150,000 - $2,820,000 = $20,630,000. See [Defined Contribution Plan Example](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#defined-contribution-plan-example).",
+      "followups": [
+        "How are participant loans measured on the statement of net assets?",
+        "How do a 401(k)'s additions differ from a pension plan's?",
+        "Where do forfeitures show up on this statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00817.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the contributions and rollovers.** $3,000,000 + $1,400,000 + $250,000 = $4,650,000.\n2. **Net the investment results.** Interest and dividends of $600,000 less net depreciation of $1,100,000 = a net investment loss of $500,000.\n3. **Total the additions.** $4,650,000 - $500,000 = $4,150,000.\n4. **Total the deductions.** $2,700,000 + $120,000 = $2,820,000.\n5. **Leave out the loan activity.** New loans ($400,000) and principal repayments ($150,000) move money between investments and notes receivable. They are neither additions nor deductions.\n6. **Roll forward.** $19,300,000 + $4,150,000 - $2,820,000 = $20,630,000.\n\nThe answer is $20,630,000.\n\nOn the exam, ask of each item whether money entered the plan, left the plan, or just changed form. Only the first two, plus changes in value, move net assets.",
+      "followups": [
+        "What are notes receivable from participants at year-end?",
+        "How does net depreciation appear on the statement?",
+        "What if a $30,000 participant loan went into default?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00817.mcq-explain-choices": 1,
+    "MCQ-BAR-00817.mcq-concept": 1,
+    "MCQ-BAR-00817.mcq-steps": 1
+  }
+}

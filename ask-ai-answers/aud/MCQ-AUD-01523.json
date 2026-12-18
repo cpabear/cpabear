@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01523",
+  "hash": "470e864714c4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01523.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Treat the difference as a potential misstatement.\" A difference that the auditor cannot explain and corroborate means the analytical procedure has not given the planned assurance.\n\n**Accept the expense, explanation is plausible.** A plausible story is still only a story. The chapter is direct: an explanation alone is not evidence. The auditor must corroborate it, and Polar has no work orders, invoices, or insurance claims for storm damage, while the auditor's other procedures do not support it either.\n\n**Obtain a written representation.** A written representation comes from management, the same source as the explanation. It does not supply the corroborating evidence the explanation lacks, so it cannot close the gap.\n\n**Raise the threshold.** The threshold is set before the comparison, based on materiality and the assurance the procedure must give. Raising it after seeing an $85,000 difference would let any result pass, which defeats the reason for setting it in advance.\n\n**Treat the difference as a potential misstatement.** This is the answer. The auditor has inquired, tried to corroborate the explanation, and performed other procedures, all without success. The $85,000 is evaluated with the other misstatements found in the audit, and the auditor usually performs tests of details on repairs and maintenance, such as vouching recorded repairs to invoices.",
+      "followups": [
+        "How should the auditor document this procedure?",
+        "What if the explanation had been corroborated?",
+        "Why is an explanation alone not evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01523.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the last step of a substantive analytical procedure: investigating significant differences.\n\nThe idea: a difference above the threshold is a question the auditor must answer with evidence. Management's answer is a starting point, not the end of the work.\n\nThe rule: the auditor investigates any difference above the threshold. For each one, the auditor:\n\n1. Inquires of management for an explanation\n2. Corroborates the explanation with evidence; an explanation alone is not evidence\n3. Performs other procedures if the explanation cannot be corroborated\n\nA difference that cannot be explained and corroborated means the procedure has not provided the planned assurance. The auditor treats it as a potential misstatement, evaluates it with the other misstatements found in the audit, and usually performs tests of details on the account.\n\nApplied to Polar: recorded repairs exceed the expectation by $85,000, more than the $40,000 threshold. The controller blames a storm, but there are no work orders, invoices, or insurance claims for storm damage, and the auditor's other procedures do not back the story up. So the $85,000 is a potential misstatement, and the auditor tests the details of the account. Neither a representation from management nor a higher threshold makes up for the missing evidence.\n\nSee [Step 5: Investigate Significant Differences](/aud/audit-evidence-and-procedures/analytical-procedures#step-5-investigate-significant-differences).",
+      "followups": [
+        "What must be documented for a substantive analytical procedure?",
+        "Why investigate an expected change that did not happen?",
+        "How does the threshold relate to performance materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01523.mcq-explain-choices": 1,
+    "MCQ-AUD-01523.mcq-concept": 1
+  }
+}

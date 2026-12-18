@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00338",
+  "hash": "90dada135571",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00338.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,400,000. Panda pays the $80 spot price for all 100,000 barrels and gains $10 a barrel on the 60,000 barrels it hedged.\n\n**$7,000,000.** This prices all 100,000 barrels at the $70 futures price: 100,000 × $70. Only 60,000 barrels are hedged. The other 40,000 cost the $80 spot price.\n\n**$7,400,000.** This is the answer. Spot purchase: 100,000 × $80 = $8,000,000. Gain on the futures: ($80 - $70) × 60,000 = $600,000. Net cost: $8,000,000 - $600,000 = $7,400,000. Put another way, the hedged barrels cost 60,000 × $70 = $4,200,000 and the rest cost 40,000 × $80 = $3,200,000.\n\n**$8,000,000.** This is the cost at the spot price, leaving out the $600,000 gain on the futures that offsets the higher price.\n\n**$8,600,000.** This treats the futures as a loss: $8,000,000 + $600,000. Panda agreed to buy at $70, so when the price rises to $80, the contracts are worth $10 a barrel to it, a gain.\n\nThe $68 spot price on the day Panda bought the futures is there to distract. The hedge locks in the futures price, $70, not the spot price on the day the contracts were made.",
+      "followups": [
+        "What if the spot price had fallen to $60?",
+        "Why doesn't the $68 spot price matter?",
+        "How would a producer hedge against falling prices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00338.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a futures contract hedges market (price) risk for a buyer. Panda needs oil next quarter and fears the price will rise. By buying futures, it agrees now to buy at $70 a barrel. If the market price rises, the contracts gain value, and that gain offsets the higher price Panda pays for the oil itself. If the price fell instead, the contracts would lose value, offsetting the saving. Either way, the hedged barrels end up costing the futures price.\n\nThe rule: net cost = the cost at the spot price - the gain on the futures (or + the loss). For a buyer, futures gain when the spot price rises above the futures price.\n\n| | Barrels | Price | Amount |\n|---|---:|---:|---:|\n| Oil bought at spot | 100,000 | $80 | $8,000,000 |\n| Gain on futures | 60,000 | $10 | (600,000) |\n| Net cost | | | $7,400,000 |\n\nThe hedge covers only 60,000 of the 100,000 barrels. Those cost an effective $70; the other 40,000 bear the full $80. Panda kept part of its exposure, so it pays an average of $74 a barrel rather than $70. The answer is $7,400,000. See [Market (Price) Risk](/bar/business-analysis-prospective/risk-management#market-price-risk).",
+      "followups": [
+        "How does Grizzly's oil example in the chapter work?",
+        "What kinds of prices does market risk cover?",
+        "What would Panda pay if the price fell to $65?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00338.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Price all the oil at spot.** Panda buys 100,000 barrels at $80: 100,000 × $80 = $8,000,000.\n2. **Find the gain or loss per barrel on the futures.** Panda agreed to buy at $70 and the market is at $80, so the contracts gain $80 - $70 = $10 a barrel.\n3. **Apply it to the hedged barrels only.** $10 × 60,000 = $600,000 gain.\n4. **Net the two.** $8,000,000 - $600,000 = $7,400,000.\n5. **Check by parts.** Hedged: 60,000 × $70 = $4,200,000. Unhedged: 40,000 × $80 = $3,200,000. Total: $4,200,000 + $3,200,000 = $7,400,000.\n\nThe answer is $7,400,000.\n\nOn the exam, cross out the spot price on the day the hedge was placed ($68 here). Only the futures price and the spot price at settlement matter.",
+      "followups": [
+        "What would the net cost be if all barrels were hedged?",
+        "Is a futures hedge a share response under COSO?",
+        "What is Panda's average cost per barrel?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00338.mcq-explain-choices": 1,
+    "MCQ-BAR-00338.mcq-concept": 1,
+    "MCQ-BAR-00338.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00977",
+  "hash": "303c9f19f710",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00977.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Grizzly must approve each change for the provider's controls to work. A complementary user entity control is a control the provider assumed its user entities would perform when it designed its system, and the report's control objectives depend on it.\n\n**The service auditor tested Grizzly's approval.** The service auditor examines the provider's controls. Complementary user entity controls operate at the user entities, outside the scope of that examination, so they are listed but not tested.\n\n**The provider approves rate changes for Grizzly.** The provider processes the changes Grizzly sends. Approving a raise is Grizzly's decision, and the report says so by listing it as a control Grizzly must perform.\n\n**Grizzly must approve each change.** The provider's system was built assuming that every rate change it receives has been approved. If Grizzly sent an unapproved raise, the provider would process it faithfully and none of its controls would catch it. So Grizzly performs the approval, and anyone relying on the report, such as Grizzly's auditor, needs evidence that it does.\n\n**Grizzly need not approve because the report is Type 2.** A Type 2 report adds tests of the operating effectiveness of the provider's controls over a period. It covers the provider's side only and does not relieve Grizzly of the user controls it assumes.\n\nOutsourcing moves the work but not the responsibility.",
+      "followups": [
+        "Why does outsourced payroll call for a SOC 1® report?",
+        "How does a Type 1 report differ from a Type 2?",
+        "What else should Grizzly do to oversee the provider?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00977.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a company keeps when it outsources a process. Outsourcing to a service organization can cut cost through scale, but the company keeps responsibility for the process. The controls it needs are due diligence and service levels, a SOC 1® Type 2 report on the provider's controls, and the complementary user entity controls the report assumes.\n\nComplementary user entity controls are controls that the provider's management, in designing its system, assumed user entities would perform, and that are needed, along with the provider's own controls, to meet the control objectives. The provider lists them in its system description so users know what is expected of them. The service auditor does not test them, because they operate at the user entities.\n\nFor Grizzly, the provider calculates pay from the rates Grizzly sends. Its controls make sure the rates it receives are processed accurately; they cannot tell whether a raise was ever approved. That is why the report lists approval of each rate change as Grizzly's job. If Grizzly skips it, the provider's clean report gives no protection against an improper raise. Grizzly approves each change and keeps evidence of the approval, which its auditor would look for.\n\nSee [Choosing Improvements](/isc/data-management/reconciling-and-improving-processes#choosing-improvements).",
+      "followups": [
+        "Why would a SOC 2® report not suit outsourced payroll?",
+        "What does an internal shared-service center change?",
+        "Which tasks stay with Polar if it outsources invoice entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00977.mcq-explain-choices": 1,
+    "MCQ-ISC-00977.mcq-concept": 1
+  }
+}

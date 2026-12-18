@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01729",
+  "hash": "91b75eebe4f3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01729.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the auditor will obtain an understanding of internal control to design procedures, not to opine on it. A financial statement audit looks at internal control only as a basis for planning its work, and the engagement letter says so.\n\n**Test key controls and express an opinion.** This describes a different engagement. An opinion on whether internal control is effective comes from an engagement to report on internal control, not from an audit of the financial statements. Bear's letter states that the understanding of internal control is not for the purpose of expressing an opinion on the effectiveness of Bear's internal control.\n\n**Obtain an understanding to design procedures, not to opine.** This is the answer. Among the auditor's responsibilities, the letter lists obtaining an understanding of internal control relevant to the audit in order to design audit procedures that are appropriate in the circumstances.\n\n**Rely on management's own assessment.** The letter makes management responsible for designing, implementing, and maintaining internal control, but the auditor obtains its own understanding. Nothing in the terms lets the auditor substitute management's view for it.\n\n**Report every deficiency to the bank in writing.** The letter promises a written communication of significant deficiencies and material weaknesses, addressed to the audit committee. Lesser deficiencies are not part of that written letter, and the communication is meant for management, those charged with governance, and others within Bear, not for outside parties such as a bank.\n\nThe $185,000 fee is an optional term under Other Matters and has nothing to do with the answer.",
+      "followups": [
+        "What else must the engagement letter state?",
+        "Why is fraud harder to detect than error?",
+        "Which letter reports the deficiencies the auditor finds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01729.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the engagement letter says about internal control, which is really a statement about the limits of a financial statement audit.\n\nThe idea: the auditor needs to know how Bear's controls work so it can judge where misstatements are likely and decide what procedures to perform. That understanding is a planning tool. It is not an evaluation that ends in an opinion on whether the controls are good.\n\nThe rule: the engagement letter lists the auditor's responsibilities. One of them is to obtain an understanding of internal control relevant to the audit in order to design audit procedures that are appropriate in the circumstances, but not for the purpose of expressing an opinion on the effectiveness of the entity's internal control. The letter adds that the auditor will communicate in writing any significant deficiencies or material weaknesses it identifies during the audit. Because the letter must also describe the inherent limitations of an audit and of internal control, it makes no promise that the audit will find every problem.\n\nApplied to Bear: the bank asks whether the audit says anything about Bear's controls. Under the terms Bear signed, the audit gives no opinion on them. The auditor understands the controls to plan its work and reports significant deficiencies and material weaknesses to the audit committee. A bank that wants assurance on internal control would need a separate engagement that reports on it.\n\nSee [Engagement Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#engagement-letter).",
+      "followups": [
+        "Who must the auditor agree the terms of the audit with?",
+        "Which terms in an engagement letter are optional?",
+        "Does a recurring audit need a new letter each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01729.mcq-explain-choices": 1,
+    "MCQ-AUD-01729.mcq-concept": 1
+  }
+}

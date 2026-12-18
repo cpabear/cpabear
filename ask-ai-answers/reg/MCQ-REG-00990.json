@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00990",
+  "hash": "1934cfc1c150",
+  "answers": [
+    {
+      "id": "MCQ-REG-00990.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,500. Advance payments of the premium tax credit are reconciled on Form 8962, and beginning in 2026 a taxpayer repays the full excess of the advance payments over the allowable credit, with no cap.\n\n**$0.** This treats the advance payments as final. They are estimates based on projected income, and the taxpayer reconciles them with the credit actually allowed when filing. Ava's insurer received more than she is allowed, so she owes something back.\n\n**$2,500.** This is Ava's allowable credit, not her repayment. She keeps the $2,500 she is entitled to and repays only what was paid beyond it.\n\n**$3,500.** This is the answer. Her insurer received $6,000 of advance payments, her allowable credit is $2,500, and the excess is $6,000 - $2,500 = $3,500. The One Big Beautiful Bill Act removed the cap on repaying excess advance payments beginning in 2026, so she repays all of it.\n\n**$6,000.** This repays every advance payment, as if Ava had lost the credit entirely. Her household income of 350% of the poverty line is within the range eligible for 2026, and she had no offer of employer coverage, so she keeps the $2,500 she is allowed.\n\n| Item | Amount |\n|---|---:|\n| Advance payments to the insurer | $6,000 |\n| Allowable credit on Form 8962 | (2,500) |\n| Excess advance payments repaid | $3,500 |",
+      "followups": [
+        "What if her allowable credit exceeded the advance payments?",
+        "Would Ava qualify with income at 450% of the poverty line?",
+        "Can Ava get the credit if an employer offers affordable coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00990.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how advance payments of the premium tax credit are reconciled, and the 2026 change in how much a taxpayer must pay back.\n\nThe idea: the premium tax credit helps people pay for coverage bought on an exchange. Because premiums are due all year, most people do not wait for their tax return: the credit is estimated from projected income and paid in advance directly to the insurer. When the year ends, the taxpayer compares the advance payments with the credit actually allowed on real income.\n\nThe rule: the premium tax credit under §36B is refundable and is reconciled on Form 8962. If the allowable credit is larger than the advance payments, the taxpayer gets the difference. If it is smaller, the excess advance payments are repaid. Beginning in 2026, the One Big Beautiful Bill Act removed the cap on that repayment, so a taxpayer whose income turns out higher than estimated repays the full excess. For 2026, the credit is again generally limited to households with income up to 400% of the poverty line.\n\nApplied to Ava: her actual income of 350% of the poverty line keeps her eligible, but it supports only a $2,500 credit. Her insurer received $6,000, so she repays $6,000 - $2,500 = $3,500 in full.\n\nSee [The Premium Tax Credit](/reg/business-law/government-regulation-of-business#the-premium-tax-credit).",
+      "followups": [
+        "Is the premium tax credit refundable?",
+        "What if Ava enrolled through an income-based special enrollment period?",
+        "Who is ineligible because of an employer's offer of coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00990.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm eligibility.** Ava bought exchange coverage, had no offer of employer coverage, and her income of 350% of the poverty line is within the 2026 range. She is allowed a credit.\n2. **Identify the two figures.** Advance payments to her insurer: $6,000. Allowable credit on Form 8962: $2,500.\n3. **Compute the excess.** $6,000 - $2,500 = $3,500.\n4. **Apply the repayment rule.** Beginning in 2026, there is no cap on repaying excess advance payments, so the full excess is repaid.\n\nAva repays $3,500. On the exam, reconcile by comparing the advance payments to the allowable credit, and remember that from 2026 the repayment is never capped.",
+      "followups": [
+        "What if the advance payments had been $2,000 instead?",
+        "Where does Ava report the reconciliation?",
+        "Does income above 400% of the poverty line change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00990.mcq-explain-choices": 1,
+    "MCQ-REG-00990.mcq-concept": 1,
+    "MCQ-REG-00990.mcq-steps": 1
+  }
+}

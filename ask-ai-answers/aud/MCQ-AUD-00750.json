@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00750",
+  "hash": "62c78f58fe7e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00750.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. The auditor builds the expected ending balance from the items it can support, net income and dividends declared, and investigates whatever is left over.\n\n**$120,000.** This is the answer. The expected ending balance is $4,000,000 + $900,000 - $250,000 = $4,650,000. The ledger shows $4,770,000, so $4,770,000 - $4,650,000 = $120,000 of credits came from other direct entries, such as a prior period adjustment or the cumulative effect of adopting a new accounting standard. Those entries bypass the income statement, so the auditor examines their support closely.\n\n**$130,000.** This leaves out the dividends. Without them the expected balance is $4,000,000 + $900,000 = $4,900,000, and the ledger's $4,770,000 falls $130,000 short of it. Dividends declared reduce retained earnings, so all $250,000 belongs in the expected change.\n\n**$180,000.** This also charges the treasury stock purchase to retained earnings: $4,650,000 - $60,000 = $4,590,000, and $4,770,000 - $4,590,000 = $180,000. Under the cost method, treasury stock goes to its own contra-equity account, so the $60,000 explains none of the change in retained earnings.\n\n**$770,000.** This is the total change in retained earnings, $4,770,000 - $4,000,000. Most of it is explained by net income and dividends, which the auditor has already agreed to the audited income statement and the board's declaration. Only the unexplained part needs investigating.\n\nThe $50,000 of dividends still unpaid at year-end is a distractor. A dividend reduces retained earnings when the board declares it, and the unpaid part is a liability, dividends payable, so the full $250,000 is subtracted either way.",
+      "followups": [
+        "What kinds of entries could make up the $120,000?",
+        "Why do entries that bypass the income statement need scrutiny?",
+        "Would a dividend declared after year-end be included?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00750.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the auditor's analysis of the change in retained earnings. Retained earnings should move for only a few reasons: net income or loss, dividends declared, prior period adjustments, and a few other direct entries, such as the cumulative effect of adopting a new accounting standard. The auditor explains as much of the change as it can with amounts it has already supported, then looks closely at the rest. Any entry other than net income and dividends deserves that close look, because it goes straight to equity without passing through the income statement.\n\nFor Polar, the rollforward looks like this:\n\n| Item | Amount |\n|---|---:|\n| Retained earnings, January 1, Year 1 | $4,000,000 |\n| Add: audited net income | 900,000 |\n| Less: dividends declared | (250,000) |\n| Expected balance, December 31, Year 1 | $4,650,000 |\n| Balance in the general ledger | 4,770,000 |\n| Other direct credits to investigate | $120,000 |\n\nTwo facts in the stem do not belong in the rollforward. Dividends reduce retained earnings when declared, whether or not they have been paid, so the $50,000 still unpaid is a liability and changes nothing here. And under the cost method, the $60,000 of treasury stock is recorded in its own contra-equity account, so it does not touch retained earnings at all.\n\nThe auditor would vouch the $120,000 of other credits to their support, such as documentation for a prior period adjustment, and also check for restrictions on retained earnings, such as a loan covenant that limits dividends, to make sure they are disclosed. The amount to investigate is $120,000. See [Retained Earnings and Restrictions](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#retained-earnings-and-restrictions).",
+      "followups": [
+        "How does the auditor test the dividends declared?",
+        "What should the auditor do about a covenant limiting dividends?",
+        "Where is treasury stock reported under the cost method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00750.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** Retained earnings were $4,000,000 at January 1, Year 1.\n2. **Add audited net income.** $4,000,000 + $900,000 = $4,900,000.\n3. **Subtract dividends declared, paid or not.** $4,900,000 - $250,000 = $4,650,000. The $50,000 still unpaid at year-end is dividends payable, a liability; it does not change retained earnings.\n4. **Leave out the treasury stock.** The $60,000 buyback, recorded under the cost method, sits in a contra-equity account, not in retained earnings.\n5. **Compare with the ledger.** $4,770,000 - $4,650,000 = $120,000.\n6. **Read the difference.** The ledger is $120,000 higher than the expected balance, so $120,000 of credits came from other direct entries, such as a prior period adjustment. Because they bypass the income statement, the auditor examines their support.\n\nThe auditor should investigate $120,000 of other direct entries.\n\nOn the exam, roll retained earnings forward with dividends declared, not dividends paid, and keep cost-method treasury stock out of it.",
+      "followups": [
+        "What if the ledger balance had been below the expected amount?",
+        "Do treasury shares receive the dividends declared?",
+        "Does a net loss change the rollforward steps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00750.mcq-explain-choices": 2,
+    "MCQ-AUD-00750.mcq-concept": 2,
+    "MCQ-AUD-00750.mcq-steps": 2
+  }
+}

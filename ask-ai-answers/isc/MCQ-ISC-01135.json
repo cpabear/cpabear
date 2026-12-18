@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01135",
+  "hash": "be3936aec65b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01135.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a system requirement, since it is needed to comply with law.\" In a SOC 2® engagement, Polar's objectives are its service commitments and its system requirements, and specifications that come from laws and regulations are system requirements even when no customer was promised anything.\n\n**As a service commitment.** Service commitments are declarations management makes to user entities and others about the system, in contracts, service level agreements, or published statements. Polar made no declaration about keeping access logs, so the specification is not a commitment, however much it protects customers.\n\n**As outside Polar's objectives.** This assumes only promises to customers count. System requirements cover how the system should function to meet commitments, to meet commitments to vendors and business partners, to comply with laws and regulations, and to achieve other relevant objectives. The regulation brings the logging specification within Polar's objectives.\n\n**As a control objective, as in SOC 1®.** Control objectives specified by management are the criteria of a SOC 1® engagement, which concerns controls relevant to user entities' financial reporting. In SOC 2®, the objectives are expressed as service commitments and system requirements.\n\n**As a system requirement.** This is the answer. The six-year retention is a specification, set in Polar's logging policy, of how the system must function to comply with a regulation. The Trust Services Criteria are evaluated against it just as they are against Polar's promises to customers.",
+      "followups": [
+        "What is an example of a service commitment for availability?",
+        "Where are system requirements usually documented?",
+        "How do the Trust Services Criteria use the entity's objectives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01135.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two parts of a SOC 2® service organization's objectives: service commitments and system requirements.\n\nThe idea: a SOC 2® examination asks whether controls provide reasonable assurance that the service organization achieves its objectives. Those objectives are not only what it promises customers. They also include what the system must do because of its other obligations, such as laws.\n\nThe rule:\n\n- **Service commitments** are declarations management makes to user entities and others about the system, in contracts, service level agreements, or published statements such as a security practices statement.\n- **System requirements** are specifications about how the system should function to meet those commitments, to meet commitments to vendors and business partners, to comply with laws and regulations, and to achieve other relevant objectives. They are set in policies, procedures, and system designs.\n\nThe Trust Services Criteria refer throughout to the \"entity's objectives,\" and in SOC 2® those objectives are achieving the service commitments and system requirements.\n\nApplied here: no contract or published statement mentions log retention, so it is not a service commitment. But a regulation requires it, and Polar's logging policy specifies how the system meets that requirement. That makes six-year log retention a system requirement, part of the objectives against which the service auditor evaluates Polar's controls.\n\nSee [Service Commitments and System Requirements](/isc/soc-engagements/planning-and-performing-soc-engagements#service-commitments-and-system-requirements) in the chapter.",
+      "followups": [
+        "Is a 99.95% uptime promise a commitment or a requirement?",
+        "How are availability criteria tied to Polar's uptime promise?",
+        "Do SOC 1® engagements use service commitments too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01135.mcq-explain-choices": 1,
+    "MCQ-ISC-01135.mcq-concept": 1
+  }
+}

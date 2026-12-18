@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00386",
+  "hash": "8fe95281db86",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00386.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $15,000. After the cash, Sarah has $45,000 of basis for two properties that carry $60,000 of Grizzly's basis, and the inventory is served first, at Grizzly's basis.\n\n**$15,000; $30,000.** This fills the land first, at Grizzly's $30,000, and gives the inventory what is left. The order runs the other way: basis left after cash goes first to unrealized receivables and inventory, up to the partnership's basis, and only the rest to other property.\n\n**$22,500; $22,500.** This splits the $45,000 in proportion to Grizzly's bases, $30,000 each, so half to each. The inventory is not part of a proportional split; it takes its full $30,000 first, and only the land is cut.\n\n**$30,000; $15,000.** This is the answer. The cash reduces Sarah's basis to $60,000 - $15,000 = $45,000, with no gain. The inventory takes Grizzly's $30,000 basis, and the land gets the remaining $45,000 - $30,000 = $15,000. Her outside basis falls to zero.\n\n**$30,000; $30,000.** This carries over Grizzly's basis in both, $60,000 in all. In a nonliquidating distribution, the properties together cannot take more than the outside basis left after cash, $45,000, so the land must be cut.\n\nThe FMVs, $35,000 for the inventory and $50,000 for the land, are there to distract. In a nonliquidating distribution, bases come from Grizzly's bases, limited by Sarah's outside basis, and value does not enter.",
+      "followups": [
+        "If Sarah sells the inventory in three years, is the gain ordinary?",
+        "What would a §754 election let Grizzly adjust here?",
+        "What if the inventory's basis were $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00386.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the nonliquidating distribution rules with the order in which outside basis is assigned to several kinds of property.\n\nIn a nonliquidating distribution, the partner recognizes no gain unless cash exceeds outside basis, and property takes the partnership's basis, limited to the outside basis left after cash. When that remaining basis cannot cover every property, an order applies:\n\n1. **Cash** comes out of outside basis first.\n2. **Unrealized receivables and inventory** take the partnership's basis next.\n3. **Other property** gets whatever is left.\n\nPutting ordinary income property first keeps its basis whole, so the ordinary income built into it is not increased; the cut falls on capital property like land.\n\n| Sarah's outside basis | Amount |\n|---|---:|\n| Before the distribution | $60,000 |\n| Less cash | (15,000) |\n| Left after cash | $45,000 |\n| To inventory, at Grizzly's basis | (30,000) |\n| To the land | $15,000 |\n| Outside basis after | $0 |\n\nSo the inventory takes $30,000 and the land $15,000. The land's basis is $15,000 below Grizzly's $30,000; with a §754 election, Grizzly would increase the basis of its remaining property by that $15,000. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/partnerships#nonliquidating-distributions).",
+      "followups": [
+        "How would this differ in a liquidating distribution?",
+        "What if Sarah's outside basis were $100,000?",
+        "How is a decrease spread between two parcels of land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00386.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the cash.** $60,000 - $15,000 = $45,000. Cash is less than basis, so no gain.\n2. **Assign basis to the inventory first.** Grizzly's basis, $30,000. $45,000 covers it.\n3. **Find what is left.** $45,000 - $30,000 = $15,000.\n4. **Assign the rest to the land.** $15,000, less than Grizzly's $30,000, which is allowed in a nonliquidating distribution limited by outside basis.\n5. **Confirm outside basis.** $45,000 - $30,000 - $15,000 = $0.\n6. **Answer in the order asked.** Inventory, then land: $30,000; $15,000.\n\nAnswer: $30,000; $15,000.\n\nWhen basis runs short, protect the inventory first and let the land absorb the cut. The proportional split is the trap.",
+      "followups": [
+        "What if the cash distributed were $40,000?",
+        "What if Grizzly distributed only the cash and inventory?",
+        "What if Sarah sells the land later for $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00386.mcq-explain-choices": 1,
+    "MCQ-TCP-00386.mcq-concept": 1,
+    "MCQ-TCP-00386.mcq-steps": 1
+  }
+}

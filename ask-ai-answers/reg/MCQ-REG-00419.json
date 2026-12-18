@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00419",
+  "hash": "e5d841301466",
+  "answers": [
+    {
+      "id": "MCQ-REG-00419.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,600. Otto's provisional income is $26,000 + $2,000 + $12,000 = $40,000, above the $34,000 second base amount. The taxable portion is the lesser of 85% of the benefits ($20,400) or 85% × ($40,000 - $34,000) = $5,100 plus the smaller of 50% of the benefits ($12,000) or $4,500: $5,100 + $4,500 = $9,600.\n\n**$5,100.** This is only the first piece, 85% of provisional income above $34,000. Above the second base amount, the computation also adds the smaller of 50% of the benefits or $4,500.\n\n**$7,900.** This leaves the $2,000 of municipal bond interest out of provisional income: $26,000 + $12,000 = $38,000, then 85% × $4,000 = $3,400, plus $4,500 = $7,900. Tax-exempt interest is added back in measuring provisional income.\n\n**$9,600.** This is the answer. The two-piece computation gives $9,600, which is less than $20,400, so the 85% ceiling does not apply.\n\n**$20,400.** This is 85% × $24,000, the most of the benefits that can be taxable. The taxable portion is the lesser of that ceiling or the two-piece computation, and the computation gives less.\n\nThe son's $5,000 gift is there to distract. Gifts are excluded from gross income and play no part in provisional income.",
+      "followups": [
+        "What if Otto were married filing jointly with this income?",
+        "Why doesn't the gift count in provisional income?",
+        "When would 85% of the benefits be the taxable amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00419.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the top band of the Social Security computation, where up to 85% of benefits can be taxable.\n\nProvisional income is the measuring stick: AGI before the benefits, plus tax-exempt interest, plus half of the benefits. For a single filer, the base amounts are $25,000 and $34,000. Above $34,000, the taxable portion is the **lesser** of:\n\n- 85% of the benefits, or\n- the sum of two pieces: 85% of provisional income above $34,000, plus the smaller of 50% of the benefits or $4,500 ($6,000 MFJ).\n\nThe $4,500 is the most that could be taxed in the middle band: 50% × ($34,000 - $25,000) = $4,500. The 85% piece then reaches provisional income above the second base amount.\n\n| Step | Otto |\n|---|---:|\n| Provisional income: $26,000 + $2,000 + 50% × $24,000 | $40,000 |\n| 85% × ($40,000 - $34,000) | $5,100 |\n| Smaller of 50% × $24,000 or $4,500 | 4,500 |\n| Two-piece total | $9,600 |\n| Ceiling: 85% × $24,000 | $20,400 |\n| Taxable: the lesser | $9,600 |\n\nThe $5,000 gift is excluded and never enters provisional income. See [Retirement Income and Social Security](/reg/taxation-of-individuals/gross-income#retirement-income-and-social-security).",
+      "followups": [
+        "What if Otto's provisional income were $30,000?",
+        "Does the senior deduction change this computation?",
+        "How does married filing separately change the base amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00419.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Half of the benefits.** 50% × $24,000 = $12,000.\n2. **Provisional income.** $26,000 pension + $2,000 municipal interest + $12,000 = $40,000. Leave out the gift; it is excluded.\n3. **Find the band.** $40,000 is above the $34,000 second base amount for a single filer.\n4. **First piece.** 85% × ($40,000 - $34,000) = 85% × $6,000 = $5,100.\n5. **Second piece.** Smaller of $12,000 or $4,500 = $4,500.\n6. **Add the pieces.** $5,100 + $4,500 = $9,600.\n7. **Compare with the ceiling.** 85% × $24,000 = $20,400. Lesser of $9,600 or $20,400 = $9,600.\n\nOn the exam, finish with the comparison in step 7. When provisional income is far above $34,000, the two-piece total can pass 85% of the benefits, and then the ceiling is the answer.",
+      "followups": [
+        "What if Otto's pension had been $36,000?",
+        "What if his benefits had been $10,000?",
+        "What if his municipal interest had been $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00419.mcq-explain-choices": 1,
+    "MCQ-REG-00419.mcq-concept": 1,
+    "MCQ-REG-00419.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01307",
+  "hash": "d67a68eaada6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01307.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is planning its procedures on Bear's opening balances. The review of the predecessor's audit documentation comes after acceptance, and it informs the successor's own work on the opening balances, the consistency of accounting policies, and the planning of the first audit.\n\n**Deciding whether to accept.** This mixes up the two contacts with the predecessor. The required inquiry, about integrity, disagreements, fraud, and the reasons for the change, comes before acceptance and feeds the acceptance decision. The review of documentation usually comes after acceptance, as it does here: Honeycomb has already accepted the engagement.\n\n**Citing the predecessor's work in the opinion.** The successor's report may not refer to the predecessor's report or work as a basis, in part, for the successor's own opinion. The review can inform Honeycomb's procedures, but it cannot be cited as support for its opinion.\n\n**Planning its procedures on the opening balances.** This is the answer. The predecessor's analyses of balance sheet accounts and its work on contingencies are matters of continuing significance. What Honeycomb learns may change the nature, timing, and extent of its own procedures on the opening balances, for example by letting it test less than it otherwise would. The procedures and the conclusions remain Honeycomb's alone.\n\n**Evaluating whether the predecessor complied with GAAS.** The successor is not reviewing the predecessor's audit to grade it. It reads the documentation to plan its own audit, and its conclusions on the opening balances come from its own procedures.\n\n| Contact with the predecessor | Timing | Required? | Purpose |\n|---|---|---|---|\n| Inquiry | Before acceptance | Yes | Acceptance decision |\n| Review of documentation | After acceptance | No | Opening balances, consistency, planning |",
+      "followups": [
+        "Who decides which workpapers the successor may copy?",
+        "What letters may the predecessor request before granting access?",
+        "Does the review replace the successor's own opening balance procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01307.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the successor does with the predecessor's audit documentation. The idea is simple: the predecessor has already audited last year's balance sheet, which holds this year's opening balances. Seeing that work helps the successor plan, but it does not do the successor's work for it.\n\nThe rule: once the engagement is accepted, the successor may ask management to authorize the predecessor to allow a review of its documentation, under AU-C 510. The predecessor decides, as a matter of judgment, what to make available and what may be copied, and it ordinarily shows documentation of matters of continuing significance, such as analyses of balance sheet accounts and work on contingencies. It may first ask the client for a consent and acknowledgment letter and the successor for a letter on how the documentation will be used. What the successor learns may change the nature, timing, and extent of its procedures on opening balances, but the procedures and conclusions are the successor's alone, and its report may not refer to the predecessor's work as a basis, in part, for its opinion.\n\nApplied to Bear: Honeycomb has accepted the engagement and reviewed the predecessor's account analyses and contingency work. The best use of that review is planning its own procedures on Bear's opening balances.\n\nSee [Reviewing the Predecessor's Audit Documentation](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#reviewing-the-predecessors-audit-documentation).",
+      "followups": [
+        "Is the successor required to review the predecessor's workpapers?",
+        "What is a consent and acknowledgment letter for?",
+        "Can the review reduce testing of opening fixed assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01307.mcq-explain-choices": 1,
+    "MCQ-AUD-01307.mcq-concept": 1
+  }
+}

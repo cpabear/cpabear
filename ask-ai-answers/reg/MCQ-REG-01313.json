@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01313",
+  "hash": "afb93af3ce14",
+  "answers": [
+    {
+      "id": "MCQ-REG-01313.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Lin's health insurance premiums included in line 7. Premiums an S corporation pays for a more-than-2% shareholder are part of that shareholder's wages, so for an officer like Lin they belong in compensation of officers.\n\n**Distributions in other deductions.** Distributions are never deductible. They come off page 1, raising ordinary business income, and go on Schedule K, line 16d, where they reduce the shareholders' basis.\n\n**Penalty in taxes.** A penalty for late payroll deposits is a penalty paid to a government, which is never deductible (§162(f)), even though it relates to payroll taxes. It moves to Schedule K, line 16c, as a nondeductible expense.\n\n**Lin's health insurance in line 7.** This is correct as reported. Lin owns 60%, well over 2%, so the premiums Panda pays for her are included in her W-2 wages. As officer wages they are deducted on line 7 and stay in ordinary business income. If software flags them, the reviewer clears the message with a note rather than changing the return.\n\n**Stock gain in other income.** Stock held three years as an investment is a capital asset, so its gain is a long-term capital gain. It comes off page 1 and is separately stated on Schedule K, line 8a, where each shareholder nets it with his or her own capital gains and losses.\n\nThe checklist's lesson is to expect at least one item that is correct as reported. Here the owners' pay is in the right place; the distributions to the owners are not.",
+      "followups": [
+        "How would a partnership report health insurance for a partner?",
+        "What does the checklist say about checking allocations?",
+        "Why is a payroll deposit penalty not deductible as a tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01313.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the review checklist's step of following the money to the owners, and the habit of expecting some items to be correct as reported.\n\nThe idea: an S corporation pays its working shareholders in two ways. Wages are compensation, deductible on page 1. Distributions are a payout of profits already taxed to the shareholders, never deductible. Benefits paid for a more-than-2% shareholder, such as health insurance, are treated as part of that shareholder's wages, so they stay with compensation.\n\nThe rule: shareholder-officers' wages go on line 7, and an S corporation includes health insurance premiums for a more-than-2% shareholder in that shareholder's W-2 wages. Distributions go on Schedule K, line 16d. The checklist also reminds the reviewer to pull out nondeductible items, such as penalties, and separately stated items, such as capital gains.\n\nApplied to Panda: Lin owns 60% and is an officer, so her premiums belong in line 7 as part of her compensation, and that item needs only a note. The distributions in other deductions, the payroll penalty in taxes, and the stock gain in other income all need changes.\n\nSee the [Review checklist](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#review-checklist).",
+      "followups": [
+        "Where does the penalty go after correction?",
+        "Does moving the stock gain change Schedule K, line 18?",
+        "Why must an S corporation pay its working owners wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01313.mcq-explain-choices": 1,
+    "MCQ-REG-01313.mcq-concept": 1
+  }
+}

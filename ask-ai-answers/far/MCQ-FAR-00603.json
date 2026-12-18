@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00603",
+  "hash": "9b41c6924c25",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00603.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Reduce inventory and retained earnings at January 1, Year 3, by $30,000.\" Polar can compute the cumulative effect of the change at January 1, Year 3, but not the effect on Year 2 itself, so it applies weighted-average as of the earliest date that is practicable.\n\n**Restate Year 2, reducing retained earnings at January 1, Year 2, by $30,000.** Restating Year 2 would need weighted-average inventory at December 31, Year 1, to compute Year 2's beginning inventory and cost of goods sold, and the flood destroyed the records for it. The amount is also misplaced: $30,000 is the difference at the end of Year 2, not at its start.\n\n**Apply weighted-average prospectively, starting from January 1, Year 3, FIFO costs.** This is the fallback for when even the cumulative effect cannot be determined. Polar can compute weighted-average inventory at December 31, Year 2, so it can determine the cumulative effect and must use it.\n\n**Reduce inventory and retained earnings at January 1, Year 3, by $30,000.** This is the answer. When the cumulative effect on all prior periods can be determined but the effect on each prior period presented cannot, the new principle is applied to the carrying amounts at the beginning of the earliest period for which that is practicable, here the current year, with the offset to retained earnings at that date. Year 2 stays on FIFO, and Polar discloses why retrospective application was impracticable and how it applied the change.\n\n**Report a $30,000 cumulative-effect loss in Year 3 net income.** A change in principle never runs its cumulative effect through current income. The effect on earlier years goes to retained earnings.\n\n```journal\nJan 1, Year 3\nDr. Retained earnings[e] 30,000\nCr. Inventory[a] 30,000\n```",
+      "followups": [
+        "What counts as impracticable under ASC 250?",
+        "Is high cost a reason to skip retrospective application?",
+        "What must Polar disclose about the change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00603.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when retrospective application of a change in principle is impracticable.\n\nNormally a change in principle is applied retrospectively: every period presented is restated, and the effect on earlier years adjusts retained earnings at the start of the earliest period presented. ASC 250 allows less only when that is truly impracticable: the entity cannot apply the principle after every reasonable effort, it would need assumptions about management's past intent that cannot be substantiated, or it would need significant estimates that cannot be separated from hindsight. Cost or inconvenience alone is not enough.\n\nWhen it is impracticable, the change goes back as far as it can:\n\n| What the entity can determine | How it applies the change |\n|---|---|\n| The cumulative effect, but not each prior period's effect | Adjust carrying amounts at the start of the earliest practicable period, with the offset to retained earnings |\n| Not even the cumulative effect | Apply the new principle prospectively from the earliest date practicable |\n\nPolar's records for Year 1 and earlier are gone, so it cannot compute weighted-average inventory at December 31, Year 1, and cannot restate Year 2's cost of goods sold. It can compute weighted-average inventory at December 31, Year 2, $30,000 below FIFO. That puts Polar in the first row: it reduces inventory and retained earnings at January 1, Year 3, by $30,000, leaves Year 2 on FIFO, and discloses why. See [When Retrospective Application Is Impracticable](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#when-retrospective-application-is-impracticable).",
+      "followups": [
+        "When would Polar apply weighted-average purely prospectively?",
+        "Why is a change to LIFO usually prospective?",
+        "What would full retrospective application have required here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00603.mcq-explain-choices": 1,
+    "MCQ-FAR-00603.mcq-concept": 1,
+    "MCQ-FAR-00603.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00120",
+  "hash": "f0d39949ffc7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00120.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. Toni's amount at risk falls to negative $10,000 at the end of 2026, and §465(e) recaptures a negative amount at risk as income, up to the losses allowed in earlier years.\n\n**$0.** This tests the distribution only against basis. Toni's basis of $30,000 + $5,000 = $35,000 covers the $15,000 distribution, so it is tax-free under the basis rules. Recapture is a separate test that looks at the amount at risk, and the distribution pushes that below zero.\n\n**$10,000.** This is the answer. The amount at risk was $0 at the end of 2025, rises by the $5,000 of income, and falls by the $15,000 distribution: $0 + $5,000 - $15,000 = negative $10,000. Toni includes $10,000 in gross income, well within the $20,000 of losses allowed in 2024 and 2025.\n\n**$15,000.** This recaptures the whole distribution and leaves out the $5,000 of income allocated in 2026, which raises the amount at risk before it is measured at year end.\n\n**$20,000.** This recaptures all of the losses deducted earlier. Those losses only cap the recapture. The amount included is how far the amount at risk is below zero, $10,000.\n\nThe recaptured $10,000 is not lost: it becomes a deduction from the partnership in 2027, allowed as Toni's amount at risk increases.",
+      "followups": [
+        "Why is the distribution still tax-free under the basis rules?",
+        "When can Toni deduct the recaptured $10,000?",
+        "What if Toni's earlier losses had totaled only $8,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00120.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests at-risk recapture, the rule that keeps an investor from deducting losses funded by nonrecourse borrowing and then taking the borrowed cash out tax-free.\n\nBasis and the amount at risk can split apart. Basis includes a partner's share of nonrecourse debt; the amount at risk does not. So a distribution can be tax-free under the basis rules yet push the amount at risk below zero.\n\nThe rule in §465(e): if the amount at risk in an activity is below zero at the end of a year, the taxpayer includes the negative amount in gross income. The inclusion cannot exceed the losses allowed from the activity in earlier years, less amounts already recaptured. The recaptured amount is then treated as a deduction from the activity in the next year, subject to the at-risk limit.\n\n| Toni, 2026 | Basis | At risk |\n|---|---:|---:|\n| Start of year | $30,000 | $0 |\n| Income allocated | 5,000 | 5,000 |\n| Cash distributed | (15,000) | (15,000) |\n| End of year | $20,000 | ($10,000) |\n\nBasis stays positive, so the distribution itself is tax-free. The amount at risk ends at negative $10,000, within the $20,000 of losses allowed in 2024 and 2025, so Toni includes $10,000 in 2026 gross income. That $10,000 becomes a suspended at-risk deduction carried to 2027. See [When the Amount at Risk Falls Below Zero](/tcp/passive-activity-and-at-risk-loss-limitations/#when-the-amount-at-risk-falls-below-zero).",
+      "followups": [
+        "How does recapture differ from gain on a distribution over basis?",
+        "What if Kodiak had allocated $15,000 of income instead?",
+        "Does recapture apply if the debt were recourse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00120.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the amount at risk at the end of 2025.** $0, after $20,000 of losses cleared the at-risk limit.\n2. **Add the 2026 income.** $0 + $5,000 = $5,000.\n3. **Subtract the 2026 distribution.** $5,000 - $15,000 = negative $10,000 at year end.\n4. **Check the cap.** Recapture cannot exceed the losses allowed in earlier years, less amounts already recaptured: $20,000 - $0 = $20,000. The $10,000 is within it.\n5. **Include the negative amount in income.** Toni reports $10,000 of gross income for 2026.\n6. **Confirm the basis result separately.** Basis: $30,000 + $5,000 - $15,000 = $20,000, still positive, so the distribution is tax-free under the basis rules. Recapture applies anyway.\n7. **Carry the deduction.** The $10,000 becomes a suspended at-risk deduction from the partnership in 2027.\n\nAnswer: $10,000.\n\nOn the exam, a distribution to a partner with plenty of basis but nothing at risk is the classic recapture setup. Measure the amount at risk at year end, after both the income and the distribution.",
+      "followups": [
+        "Why doesn't Toni's $30,000 share of the debt count at risk?",
+        "What if the distribution had been only $4,000?",
+        "How does Toni's 2027 income free the $10,000 deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00120.mcq-explain-choices": 1,
+    "MCQ-TCP-00120.mcq-concept": 1,
+    "MCQ-TCP-00120.mcq-steps": 1
+  }
+}

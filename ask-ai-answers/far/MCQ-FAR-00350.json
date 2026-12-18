@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00350",
+  "hash": "e8e00382ded0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00350.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $57,000: vested vacation of $24,000, vested sick pay of $8,000, submitted medical claims of $15,000, and claims incurred but not reported of $10,000.\n\n**$32,000.** This includes the compensated absences, $24,000 + $8,000, but no self-insurance liability, as if self-insuring never created one. Self-insurance creates no liability for future losses, but claims for care already received are owed, whether submitted or not.\n\n**$47,000.** This leaves out the $10,000 of claims incurred but not reported: $24,000 + $8,000 + $15,000. The care was received in Year 1, so the loss event has happened. Those claims are accrued even though employees have not submitted them yet.\n\n**$49,000.** This leaves out the sick pay: $24,000 + $15,000 + $10,000. The sick pay exception covers only days that accumulate without vesting. Days paid in cash when an employee leaves vest, so they must be accrued like vacation.\n\n**$57,000.** This is the answer: $24,000 + $8,000 + $15,000 + $10,000.\n\nNo choice includes the $30,000 of expected claims for care in Year 2, and none should. That care has not happened, so no past event has created an obligation.",
+      "followups": [
+        "What if the sick days were lost when employees left?",
+        "Why can't Grizzly accrue the expected Year 2 claims?",
+        "What entry records the self-insurance accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00350.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two accruals that both turn on one idea: a liability needs a past event.\n\n**Compensated absences.** Accrue when the obligation relates to services already rendered, the rights vest or accumulate, payment is probable, and the amount is reasonably estimable. Sick pay that accumulates but does not vest need not be accrued. Sick pay that vests, such as days paid in cash when an employee leaves, must be.\n\n**Self-insurance.** Choosing to bear a risk is not an obligation. Before a loss event, there is nothing to accrue. After it, claims are accrued when probable and reasonably estimable, including claims incurred but not reported.\n\n| Item | Past event? | Accrue |\n|---|---|---:|\n| Vested vacation earned | Yes, work already done | $24,000 |\n| Sick days paid in cash on leaving (vested) | Yes, work already done | 8,000 |\n| Medical claims submitted | Yes, care received | 15,000 |\n| Claims for Year 1 care not yet submitted | Yes, care received | 10,000 |\n| Expected claims for Year 2 care | No | 0 |\n| Total | | $57,000 |\n\nThe stem says every item is probable and estimable, so the deciding test is the past event, and only the Year 2 claims fail it. Grizzly reports $57,000 of liabilities for these items. See [Self-Insurance](/far/liabilities/current-liabilities-and-contingencies#self-insurance).",
+      "followups": [
+        "How are IBNR claims usually estimated?",
+        "What if the vacation days lapsed at year-end?",
+        "What if a storm damaged a self-insured warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00350.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Vacation.** Vested days earned but not taken: accrue $24,000.\n2. **Sick pay.** Paid in cash when an employee leaves, so it vests: accrue $8,000.\n3. **Submitted medical claims.** Care received in Year 1, not yet paid: accrue $15,000.\n4. **Unsubmitted claims for Year 1 care.** The loss event happened in Year 1, and the amount is estimable: accrue $10,000.\n5. **Expected Year 2 claims.** The care has not happened: accrue $0.\n6. **Add.** $24,000 + $8,000 + $15,000 + $10,000 = $57,000.\n\nThe answer is $57,000. On the exam, when a question says every item is probable and estimable, the only test left is whether a past event created the obligation and, for sick pay, whether it vests.",
+      "followups": [
+        "What if vacation days accumulated but did not vest?",
+        "How much is the self-insurance liability alone?",
+        "What entry records the compensated absences?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00350.mcq-explain-choices": 1,
+    "MCQ-FAR-00350.mcq-concept": 1,
+    "MCQ-FAR-00350.mcq-steps": 1
+  }
+}

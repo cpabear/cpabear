@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00435",
+  "hash": "575d26ee6a0b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00435.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Grizzly is not in financial difficulty, so the change is not a troubled debt restructuring. The 10% test decides between modification and extinguishment, and here the terms are not substantially different, so the change is a modification with no gain.\n\nThe test: the note was issued at par, so the remaining cash flows under the original terms are worth $1,000,000 at the original 9% rate. The new cash flows are worth $919,000 at the same rate. The difference is $81,000, and $81,000 ÷ $1,000,000 = 8.1%, less than 10%.\n\n**$0.** This is the answer. In a modification, the note stays on the books at its $1,000,000 carrying amount, no gain or loss is recognized, and a new effective rate that equates the new payments with that amount, here 6.5%, applies from now on.\n\n**$17,000.** This treats the change as an extinguishment and records the new note at its $983,000 fair value: $1,000,000 - $983,000 = $17,000. Extinguishment accounting applies only when the present values differ by at least 10%.\n\n**$81,000.** This records the difference in present values as a gain. That difference only decides whether the terms are substantially different; it is never itself recorded.\n\n**$100,000.** This is the undiscounted interest Grizzly will save: 2.5% × $1,000,000 × 4 years = $100,000. In a modification, the savings show up over the remaining term through lower interest expense, not as a gain now.\n\nThe $983,000 fair value and the 7% market rate are there to distract. They would matter only in an extinguishment.",
+      "followups": [
+        "What if the new cash flows were worth $890,000?",
+        "How would a fee paid to the lender be treated here?",
+        "What will Grizzly's interest expense be for Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00435.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when debt terms change and the borrower is not in trouble. Without financial difficulty there is no troubled debt restructuring, so the question becomes whether the change is big enough to treat the old debt as retired and new debt as issued.\n\nThe rule (ASC 470-50): the new terms are **substantially different** if the present value of the cash flows under the new terms differs by **at least 10%** from the present value of the remaining cash flows under the original terms, both discounted at the **original effective interest rate**.\n\n| | Extinguishment (10% or more) | Modification (under 10%) |\n|---|---|---|\n| Old debt | Derecognized | Kept on the books |\n| New debt | Recorded at fair value | Carrying amount continues; new effective rate applied prospectively |\n| Gain or loss | Recognized now | None |\n\nFor Grizzly, the old cash flows are worth $1,000,000 (the note was issued at par, so at 9% they equal face), and the new cash flows $919,000. The $81,000 difference is 8.1%, under 10%. So the change is a modification: the note stays at $1,000,000, no gain is recognized, and future interest expense uses the rate that equates the new payments with $1,000,000, which is 6.5%. Grizzly gets the benefit of the lower rate year by year, through lower interest expense.\n\nThat is why the answer is $0. See [Modification or Extinguishment](/far/liabilities/long-term-liabilities-and-bonds#modification-or-extinguishment).",
+      "followups": [
+        "Why is the original rate used, not the current 7%?",
+        "How are third-party costs treated in a modification?",
+        "When would the $983,000 fair value matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00435.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Rule out a troubled debt restructuring.** Grizzly is not in financial difficulty, so the 10% test applies.\n2. **Find the present value of the old cash flows at the original rate.** The note was issued at par at 9%, so its remaining cash flows are worth $1,000,000 at 9%.\n3. **Take the present value of the new cash flows at the same rate.** The stem gives it: $919,000.\n4. **Compute the difference.** $1,000,000 - $919,000 = $81,000, and $81,000 ÷ $1,000,000 = 8.1%.\n5. **Classify.** 8.1% is less than 10%, so the terms are not substantially different: a modification.\n6. **Apply modification accounting.** No gain or loss. The note stays at $1,000,000, and from now on interest expense uses the new effective rate, 6.5%.\n\nGrizzly recognizes a gain of $0.\n\nOn the exam, discount both sets of cash flows at the original effective rate for the 10% test. The current market rate and the new note's fair value come into play only after the test says extinguishment.",
+      "followups": [
+        "What if the difference were exactly 10%?",
+        "How would the answer change if Grizzly were in financial difficulty?",
+        "What entry, if any, does Grizzly record on January 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00435.mcq-explain-choices": 1,
+    "MCQ-FAR-00435.mcq-concept": 1,
+    "MCQ-FAR-00435.mcq-steps": 1
+  }
+}

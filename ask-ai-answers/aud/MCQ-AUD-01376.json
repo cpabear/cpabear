@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01376",
+  "hash": "b388b994bb64",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01376.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is complexity. Complexity is the inherent risk factor for information that is hard to prepare or calculate, and a consolidation of 24 subsidiaries in nine currencies with thousands of intercompany eliminations is a classic case.\n\n**Complexity.** Each subsidiary's statements must be translated from its own functional currency, and thousands of intercompany sales, loans, and dividends must be found and eliminated. Every step is a chance for an error even when every underlying number is known. The chapter lists complex consolidations among the examples of this factor.\n\n**Subjectivity.** Subjectivity arises when measurement calls for judgment that limits objectivity, as with fair value estimates, allowances, and impairment tests. The stem says the amounts need no estimates, so there is little room for judgment.\n\n**Change.** Change covers events or conditions that alter the business or its reporting, such as acquisitions, new accounting standards, and new systems. Panda's subsidiaries, systems, and accounting policies have not changed in five years.\n\n**Uncertainty.** Uncertainty applies to amounts that cannot be measured precisely, such as litigation outcomes, long-range forecasts, and warranty reserves. Records at fixed prices can be measured precisely.\n\n| Factor | Present at Panda? |\n|---|---|\n| Complexity | Yes: many entities, currencies, and eliminations |\n| Subjectivity | No: no estimates |\n| Change | No: nothing new in five years |\n| Uncertainty | No: fixed prices |\n\nThe $900 million of revenue says nothing about which factor applies.",
+      "followups": [
+        "Can one account raise several inherent risk factors at once?",
+        "What is the fifth inherent risk factor?",
+        "Would a new acquisition change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01376.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the inherent risk factors from SAS 145, the characteristics of events or conditions that affect how likely an assertion is to be misstated.\n\nIn plain English, inherent risk is how easily a balance could go wrong before any control checks it, and the factors name the reasons. Some information is hard to work out, some depends on judgment, some is new, some cannot be pinned down, and some invites bias or fraud.\n\nThe rule: inherent risk is the susceptibility of an assertion to a misstatement that could be material, before considering any related controls. The auditor assesses it by considering five factors:\n\n- **Complexity:** information that is hard to prepare or calculate\n- **Subjectivity:** limits on objectivity because judgment is needed\n- **Change:** events or conditions that alter the business or its reporting\n- **Uncertainty:** amounts that cannot be measured precisely\n- **Susceptibility to misstatement due to management bias or other fraud risk factors:** pressure or opportunity to shade the numbers or misappropriate assets\n\nApplied to Panda: translating the statements of 24 subsidiaries and eliminating thousands of intercompany transactions is hard to get right, even though each number is known. That is complexity. The stem closes off the others: no estimates means little subjectivity or uncertainty, and nothing has changed in five years. The auditor then places the risk on the spectrum by weighing likelihood and magnitude together.\n\nThe chapter's section on [Inherent Risk and the Inherent Risk Factors](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#inherent-risk-and-the-inherent-risk-factors) gives examples of each factor.",
+      "followups": [
+        "How do likelihood and magnitude set the spectrum position?",
+        "Why is inherent risk assessed before considering controls?",
+        "Which factor do fair value estimates usually raise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01376.mcq-explain-choices": 1,
+    "MCQ-AUD-01376.mcq-concept": 1
+  }
+}

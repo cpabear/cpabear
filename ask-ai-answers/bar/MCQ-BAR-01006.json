@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01006",
+  "hash": "37f835aae570",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01006.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,700,000. Roll each side forward for the year, then subtract: a total pension liability of $53,200,000 less plan fiduciary net position of $38,500,000.\n\n**$11,700,000.** This subtracts the $3,000,000 of benefit payments from the total pension liability but not from plan fiduciary net position: $53,200,000 - $41,500,000 = $11,700,000. The plan pays benefits out of its assets, so the payments reduce both sides.\n\n**$14,000,000.** This is the beginning balance: $50,000,000 - $36,000,000 = $14,000,000. The schedule rolls the net pension liability forward for the year's changes, and the question asks for the end of Year 4.\n\n**$14,700,000.** This is the answer. The total pension liability is $50,000,000 + $2,500,000 + $3,700,000 - $3,000,000 = $53,200,000. Plan fiduciary net position is $36,000,000 + $2,100,000 + $900,000 + $2,600,000 - $3,000,000 - $100,000 = $38,500,000. The difference is $14,700,000.\n\n**$17,700,000.** This subtracts benefit payments from plan fiduciary net position but not from the total pension liability: $56,200,000 - $38,500,000 = $17,700,000. Paying a benefit settles part of the liability as well as using plan assets.\n\nCovered payroll of $16,000,000 is there to distract. It does not enter the net pension liability; the schedule uses it only in a related ratio, the net pension liability as a percentage of covered payroll, about 91.9% here.",
+      "followups": [
+        "What is the plan's funded ratio at the end of Year 4?",
+        "Why do employee contributions increase fiduciary net position?",
+        "Where would a change of assumptions appear here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01006.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the schedule of changes in the net pension liability rolls each side forward.\n\nThe idea: the net pension liability is the gap between what the employer has promised its employees and what the plan holds to pay them. Each side moves during the year for its own reasons, so the schedule rolls each forward separately and subtracts at the end.\n\n| Side | Increased by | Decreased by |\n|---|---|---|\n| Total pension liability | Service cost, interest | Benefit payments |\n| Plan fiduciary net position | Employer and employee contributions, net investment income | Benefit payments, administrative expense |\n\nChanges of benefit terms, changes of assumptions, and differences between expected and actual experience also change the total pension liability, in either direction; Bear City reports none for Year 4. Benefit payments appear on both sides, because paying a retiree settles part of the liability and uses plan assets at the same time.\n\nNet pension liability = total pension liability - plan fiduciary net position.\n\nFor Bear City's Year 4:\n\n| | Amount |\n|---|--:|\n| Total pension liability, ending | $53,200,000 |\n| Plan fiduciary net position, ending | 38,500,000 |\n| Net pension liability, ending | $14,700,000 |\n\nThe total pension liability is $50,000,000 + $2,500,000 + $3,700,000 - $3,000,000, and plan fiduciary net position is $36,000,000 + $2,100,000 + $900,000 + $2,600,000 - $3,000,000 - $100,000. See [Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated)](/bar/governmental-financial-statements/required-supplementary-information#example-schedule-of-changes-in-net-pension-liability-three-years-accumulated).",
+      "followups": [
+        "Why are benefit payments on both sides of the schedule?",
+        "What would an experience gain do to the liability?",
+        "Which ratios follow the net pension liability in the schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01006.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Roll forward the total pension liability.** Beginning $50,000,000 + service cost $2,500,000 + interest $3,700,000 - benefit payments $3,000,000 = $53,200,000.\n2. **Roll forward plan fiduciary net position.** Beginning $36,000,000 + employer contributions $2,100,000 + employee contributions $900,000 + net investment income $2,600,000 - benefit payments $3,000,000 - administrative expense $100,000 = $38,500,000.\n3. **Subtract.** $53,200,000 - $38,500,000 = $14,700,000.\n4. **Set aside covered payroll.** The $16,000,000 is used only in the related ratio: $14,700,000 ÷ $16,000,000 ≈ 91.9%.\n\nThe answer is $14,700,000.\n\nOn the exam, check that benefit payments came out of both columns. Dropping them from either side produces one of the wrong choices.",
+      "followups": [
+        "What is the net change in the total pension liability?",
+        "How would a $1,000,000 assumption change alter the answer?",
+        "What is plan fiduciary net position as a percentage here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01006.mcq-explain-choices": 1,
+    "MCQ-BAR-01006.mcq-concept": 1,
+    "MCQ-BAR-01006.mcq-steps": 1
+  }
+}

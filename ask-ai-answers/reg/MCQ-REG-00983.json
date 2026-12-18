@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00983",
+  "hash": "91a27c05fabf",
+  "answers": [
+    {
+      "id": "MCQ-REG-00983.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the president, who signed the checks and knowingly paid suppliers instead. The trust fund recovery penalty reaches a person who was both responsible, with authority over which bills get paid, and willful, knowingly choosing not to pay the withheld taxes.\n\n**Payroll clerk.** The clerk prepared the Forms 941 but had no say over which bills were paid. Preparing returns is not authority over payments, so the clerk is not a responsible person.\n\n**30% shareholder.** Owning stock does not by itself make someone responsible. This shareholder held no office and took no part in running Kodiak, so there was no authority over payments.\n\n**Treasurer.** The treasurer could sign checks, so the treasurer had the authority a responsible person needs. But the penalty also requires a willful failure to pay, and someone who did not know, and had no reason to know, that the taxes were unpaid did not act willfully.\n\n**President.** This is the answer. The president had authority over Kodiak's payments and, knowing the taxes were unpaid, chose to pay suppliers instead. That is both responsibility and willfulness.\n\n| Person | Authority over payments? | Willful? | Liable? |\n|---|---|---|---|\n| Payroll clerk | No | Not reached | No |\n| 30% shareholder | No | Not reached | No |\n| Treasurer | Yes | No | No |\n| President | Yes | Yes | Yes |\n\nThe penalty is personal and equals 100% of the unpaid withheld income tax and employee FICA, so the IRS can collect it from the president even though Kodiak has gone out of business.",
+      "followups": [
+        "Does the penalty include Kodiak's matching share of FICA?",
+        "Can a bookkeeper ever be a responsible person?",
+        "Why are withheld taxes called trust fund taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00983.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who can be held personally liable when a business fails to pay over the taxes it withheld from its employees.\n\nThe idea: the income tax and employee FICA an employer withholds are not the employer's money. It holds them in trust for the government. If the business spends them on other bills instead, the law lets the IRS look past the business to the people who made that choice.\n\nThe rule: the IRS can assess a penalty equal to 100% of the unpaid trust fund taxes against any responsible person who willfully failed to pay them. A responsible person has authority over the business's payments, such as an owner, officer, or bookkeeper with that power. Willful means the person knew the taxes were unpaid and chose not to pay them. The penalty is personal, so it survives the failure of the business, and it does not reach the employer's own matching FICA or its FUTA tax.\n\nApplied to Kodiak: the payroll clerk and the passive shareholder had no authority over payments. The treasurer had authority but no reason to know the taxes were unpaid, so there was no willful failure. The president had authority and knowingly paid suppliers instead, so the president is liable even though Kodiak has closed.\n\nSee [The Trust Fund Recovery Penalty](/reg/business-law/government-regulation-of-business#the-trust-fund-recovery-penalty).",
+      "followups": [
+        "How is the amount of the penalty computed?",
+        "Can the IRS assess the penalty against more than one person?",
+        "Does the penalty apply to unpaid FUTA tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00983.mcq-explain-choices": 1,
+    "MCQ-REG-00983.mcq-concept": 1
+  }
+}

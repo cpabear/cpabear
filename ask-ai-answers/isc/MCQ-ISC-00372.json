@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00372",
+  "hash": "ebf99af70385",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00372.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that it lets Panda choose safeguards suited to its size and risks. The Security Rule is flexible and risk-based: each covered entity picks safeguards that fit its size and risks, starting from a risk analysis.\n\n**It requires every covered entity to buy the same specific products.** The Security Rule sets standards, not a product list. It requires administrative, physical, and technical safeguards for ePHI, and each covered entity decides how to meet them.\n\n**It sets safeguards only for entities with 500 or more patients.** No size threshold limits the Security Rule; it applies to every covered entity and business associate that holds ePHI. The 500 figure comes from the Breach Notification Rule, where it decides whether HHS is notified at the same time as the individuals.\n\n**It leaves safeguards to Panda and does not require a risk analysis.** The first half is right: the choice of safeguards is Panda's. The second half is wrong. That choice starts from a risk analysis, which the rule requires as part of the security management process.\n\n**It lets Panda choose safeguards suited to its size and risks.** This is the answer. Panda is a small practice with ePHI, so the Security Rule applies in full, but Panda decides which safeguards are reasonable for an organization of its size facing its risks, starting from a risk analysis.\n\nPanda's 3,000 patients and $20,000 budget are there to distract. They bear on which safeguards are reasonable for Panda, not on whether the rule applies or which products it must buy.",
+      "followups": [
+        "What are examples of administrative safeguards?",
+        "Does the Security Rule cover Panda's paper records?",
+        "Where does the risk analysis fit in the Security Rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00372.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the Security Rule's approach: flexible and risk-based rather than prescriptive.\n\nThe idea: a two-doctor practice and a hospital system both hold ePHI, but they face different risks and have very different resources. A rule that named specific products would be too much for one and too little for the other, and would go stale as technology changed. So the Security Rule states what must be protected and the kinds of safeguards required, and leaves each covered entity to choose how, based on its own risk analysis.\n\nThe Security Rule requires safeguards that protect the confidentiality, integrity, and availability of ePHI, in three categories:\n\n| Category | Examples |\n|---|---|\n| Administrative | Security management process and risk analysis, workforce training, contingency planning, business associate agreements |\n| Physical | Facility access controls, workstation use and security, device and media controls |\n| Technical | Access controls, audit controls, integrity controls, authentication, transmission security |\n\nFlexibility has a floor. The risk analysis is not optional; it is part of the security management process, and the safeguards Panda chooses must rest on it. Nor is there a size exemption: the rule applies to every covered entity and business associate that holds ePHI.\n\nPanda is a small practice that bills electronically and keeps ePHI, so the rule applies. It does not have to buy any particular product, but it must analyze its risks and choose safeguards that fit its size and those risks. See [The Three HIPAA Rules](/isc/regulations-standards-and-frameworks/#the-three-hipaa-rules).",
+      "followups": [
+        "Is workforce training an administrative or technical safeguard?",
+        "Do business associates follow the Security Rule too?",
+        "What three properties of ePHI does the rule protect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00372.mcq-explain-choices": 1,
+    "MCQ-ISC-00372.mcq-concept": 1,
+    "MCQ-ISC-00372.mcq-remember": 1
+  }
+}

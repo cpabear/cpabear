@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01031",
+  "hash": "4deb6900b931",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01031.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is evidence that the CFO altered a reserve to meet a bonus target. Discussing matters with management first is usually sensible, but not when the matter concerns management's own competence or integrity.\n\n**A proposed adjustment to the allowance for credit losses.** Proposed adjustments are routinely discussed with management first. Management decides whether to record them, and it may have information that changes the amount.\n\n**Delays in receiving the inventory reconciliations from the controller.** A significant difficulty such as a delay is normally discussed with management first. That gives management a chance to explain or fix the problem before the committee hears of it.\n\n**The planned timing of the year-end inventory observation.** The timing of fieldwork is a practical matter the auditor coordinates with management, so there is no reason to keep it from management.\n\n**Evidence that the CFO altered a reserve to meet a bonus target.** This is the answer. The matter calls the CFO's integrity into question, and giving the CFO a preview would let the person under suspicion shape the story, or the evidence, before the committee hears it. It is also possible fraud involving management, which the auditor communicates to those charged with governance. So it goes straight to Bear's audit committee.",
+      "followups": [
+        "Is altering a reserve for a bonus considered fraud?",
+        "Should the full board hear about the CFO's conduct?",
+        "Would a proposed adjustment ever skip management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01031.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the auditor should skip its usual step of discussing a matter with management before raising it with those charged with governance.\n\nThe idea: the auditor often talks to management first, to clarify the facts and give management a chance to provide information. That works when management is a reliable source on the matter. It does not work when management is the subject of the matter.\n\nThe rule in AU-C 260: discussing a matter with management before communicating it to those charged with governance may not be appropriate when the matter concerns management's **competence or integrity**. Such matters go directly to those charged with governance. Fraud involving management, or any fraud that causes a material misstatement, is also communicated to those charged with governance.\n\nApplied to Bear's four matters:\n\n- The proposed adjustment, the controller's delays, and the timing of the inventory observation are ordinary matters where management's input helps. The auditor discusses them with management first.\n- Evidence that the CFO altered a reserve to earn a bonus points to possible fraud by management and calls the CFO's integrity into question. Previewing it with the CFO would undercut the committee's oversight.\n\nSo the CFO's reserve is the matter to raise with the audit committee without first discussing it with management. The chapter's own example, evidence that a CFO manipulated an estimate, makes the same point in [Who Receives the Communication](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#who-receives-the-communication).",
+      "followups": [
+        "What if the matter questioned the controller's competence?",
+        "Must this communication be in writing?",
+        "Why discuss routine matters with management first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01031.mcq-explain-choices": 1,
+    "MCQ-AUD-01031.mcq-concept": 1,
+    "MCQ-AUD-01031.mcq-remember": 1
+  }
+}

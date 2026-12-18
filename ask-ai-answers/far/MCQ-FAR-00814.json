@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00814",
+  "hash": "ae8219433b42",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00814.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $220,000. A modified cash basis statement reports cash plus only the accrual items the entity has chosen to record. Bear records inventory and equipment, net of depreciation, but not receivables or prepaids: $85,000 + $60,000 + $75,000 = $220,000.\n\n**$220,000.** This is the answer: cash of $85,000, inventory of $60,000, and equipment net of accumulated depreciation, $120,000 - $45,000 = $75,000.\n\n**$226,000.** This includes the $6,000 of prepaid insurance. Bear's policy does not record prepaid expenses, so the insurance was an expense when paid.\n\n**$260,000.** This includes the $40,000 of receivables. Bear's modified cash basis records revenue when collected, so uncollected accounts are not assets.\n\n**$265,000.** This reports the equipment at its $120,000 cost: $85,000 + $60,000 + $120,000. Because Bear capitalizes and depreciates equipment, it reports the equipment net of the $45,000 of accumulated depreciation.\n\nThe bank loan and the payables are there to distract: they are liabilities, so they do not affect total assets. Bear reports the $50,000 loan as a liability, and its policy leaves the $25,000 of supplier payables out entirely.",
+      "followups": [
+        "How did Bear record the bank loan proceeds?",
+        "Would accrued income taxes appear on this statement?",
+        "How would Bear's equity convert to the accrual basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00814.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes on a modified cash basis balance sheet equivalent. The modified cash basis starts with cash and adds only the accrual treatments the entity has chosen, applied consistently and described in the notes. So the statement of assets, liabilities, and equity holds cash plus the items Bear's policies record, and nothing else, even when Bear's records track other balances.\n\nSort each item by Bear's policies:\n\n| Item | Bear's policy | In total assets? |\n|---|---|---|\n| Cash, $85,000 | Always recorded | Yes |\n| Accounts receivable, $40,000 | Not recorded | No |\n| Inventory, $60,000 | Recorded as an asset | Yes |\n| Equipment, $120,000 less $45,000 | Capitalized and depreciated | Yes, net: $75,000 |\n| Prepaid insurance, $6,000 | Not recorded | No |\n| Bank loan, $50,000 | Recorded as a liability | No, a liability |\n| Payables to suppliers, $25,000 | Not recorded | No |\n\nTotal assets are $85,000 + $60,000 + $75,000 = $220,000.\n\nThe chapter's Kodiak Partners statement works the same way: cash plus equipment net of accumulated depreciation, with the note payable among the liabilities. See [Example: Preparing Modified Cash Basis Statements](/far/specialized-reporting/modified-cash-basis#example-preparing-modified-cash-basis-statements).",
+      "followups": [
+        "Why can different entities choose different modifications?",
+        "What title fits Bear's income statement equivalent?",
+        "How would a pure cash basis statement differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00814.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what Bear records.** Its policies record equipment net of depreciation, inventory, bank loans, and income taxes. Receivables, supplier payables, and prepaids are not recorded.\n2. **Start with cash.** $85,000.\n3. **Add inventory.** $60,000.\n4. **Add equipment, net.** Bear capitalizes and depreciates equipment, so it is reported net of accumulated depreciation, not at cost: $120,000 - $45,000 = $75,000.\n5. **Leave out the rest.** Receivables ($40,000) and prepaid insurance ($6,000) are not recorded; the loan and the payables are liabilities.\n6. **Total.** $85,000 + $60,000 + $75,000 = $220,000.\n\nOn the exam, a modified cash basis question states the entity's policies. Use them as a checklist: anything not on the list is handled on the cash basis.",
+      "followups": [
+        "What if Bear's policy also recorded receivables?",
+        "How would accrual-basis total assets differ here?",
+        "Why is the equipment reported net of depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00814.mcq-explain-choices": 1,
+    "MCQ-FAR-00814.mcq-concept": 1,
+    "MCQ-FAR-00814.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00103",
+  "hash": "a248de3076d6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00103.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,220. Service department costs reach jobs through the production departments' rates, so Assembly's rate must include its share of Maintenance and Personnel, allocated by the direct method.\n\n**$1,800.** This uses Assembly's own overhead alone: $300,000 ÷ 20,000 = $15 an hour, and 120 × $15 = $1,800. Service department costs are product costs too, and they belong in Assembly's rate.\n\n**$2,040.** This adds only Maintenance's $40,000 to Assembly's overhead: $340,000 ÷ 20,000 = $17, and 120 × $17 = $2,040. Assembly also receives its share of Personnel's cost, 30 of the 50 production employees, or $30,000.\n\n**$2,130.** This divides by each service department's total usage, including the other service department's: Assembly gets 2,000 ÷ 8,000 = 25% of Maintenance's $120,000 ($30,000) and 30 ÷ 60 = 50% of Personnel's $50,000 ($25,000). The rate becomes $355,000 ÷ 20,000 = $17.75, and 120 × $17.75 = $2,130. The direct method uses the production departments' usage alone.\n\n**$2,220.** This is the answer. Assembly receives 2,000 ÷ 6,000 × $120,000 = $40,000 from Maintenance and 30 ÷ 50 × $50,000 = $30,000 from Personnel. Its overhead is $300,000 + $40,000 + $30,000 = $370,000, the rate is $370,000 ÷ 20,000 = $18.50, and 120 × $18.50 = $2,220.\n\nThe 80 machine hours in Machining are there to distract. They are charged at Machining's own rate, not Assembly's.",
+      "followups": [
+        "How much service cost goes to Machining?",
+        "Why do service costs belong in production department rates?",
+        "What if Grizzly used the step-down method instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00103.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question ties together two ideas: allocating service department costs, and computing a departmental overhead rate.\n\nService departments such as Maintenance and Personnel never touch a job, but their costs are product costs. So before a plant computes its departmental rates, it allocates each service department's costs to the production departments. Each production department's rate then covers its own overhead plus what it received, and jobs pick up the service costs through those rates.\n\nGrizzly uses the direct method, which allocates each service department only to the production departments, on their usage alone:\n\n| Service department | Base used | Assembly's share | To Assembly |\n|---|---|---:|---:|\n| Maintenance, $120,000 | 4,000 + 2,000 = 6,000 production hours | 2,000/6,000 | $40,000 |\n| Personnel, $50,000 | 20 + 30 = 50 production employees | 30/50 | 30,000 |\n\nThen the departmental rate and the job's charge:\n\n- Assembly's overhead: $300,000 + $40,000 + $30,000 = $370,000.\n- Rate: $370,000 ÷ 20,000 direct labor hours = $18.50.\n- Job 75: 120 Assembly labor hours × $18.50 = $2,220.\n\nPersonnel's 2,000 maintenance hours and Maintenance's 10 employees drop out of the bases, because the direct method ignores service between service departments. Job 75's 80 machine hours go through Machining's rate, a separate computation. See [Allocating Service Department Costs](/bar/business-analysis-historical/costing-methods#allocating-service-department-costs).",
+      "followups": [
+        "Why does Assembly apply overhead on labor hours?",
+        "How do departmental rates differ from a plantwide rate?",
+        "What does the step-down method do with Personnel's hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00103.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Allocate Maintenance by the direct method.** Production hours: 4,000 + 2,000 = 6,000. Assembly's share: 2,000 ÷ 6,000 × $120,000 = $40,000.\n2. **Allocate Personnel by the direct method.** Production employees: 20 + 30 = 50. Assembly's share: 30 ÷ 50 × $50,000 = $30,000.\n3. **Total Assembly's overhead.** $300,000 + $40,000 + $30,000 = $370,000.\n4. **Compute Assembly's rate.** $370,000 ÷ 20,000 direct labor hours = $18.50.\n5. **Apply it to Job 75.** 120 Assembly labor hours × $18.50 = $2,220.\n\nThe answer is $2,220.\n\nA review question like this chains two computations. On the exam, finish the allocation before you divide, and apply each department's rate only to the base the job used in that department.",
+      "followups": [
+        "What if Assembly estimated 25,000 labor hours?",
+        "Which service costs does Machining receive?",
+        "Why are Personnel's maintenance hours left out of the base?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00103.mcq-explain-choices": 1,
+    "MCQ-BAR-00103.mcq-concept": 1,
+    "MCQ-BAR-00103.mcq-steps": 1
+  }
+}

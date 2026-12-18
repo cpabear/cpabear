@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01200",
+  "hash": "52b9e85429ac",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01200.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. The destruction of the warehouse is an involuntary conversion, and once the insurance claim is settled, the gain above the carrying amount is realized, whether or not the cash has arrived or the proceeds will be reinvested.\n\n**$0.** This defers the gain because Kodiak will spend the proceeds on a new warehouse. An involuntary conversion is a disposal like a sale, so its gain or loss is recognized even if the proceeds go into a replacement. Before settlement, the excess would have been a gain contingency, but the December 15 settlement realized it.\n\n**$130,000.** This subtracts the $20,000 deductible from the $400,000 settlement and then the carrying amount: $380,000 - $250,000. The deductible was already taken out, since the settlement is the $420,000 replacement cost less the deductible.\n\n**$150,000.** The carrying amount is $600,000 - $350,000 = $250,000. The $400,000 settlement was final on December 15, Year 1, so the gain is realized in Year 1: $400,000 - $250,000 = $150,000. The January payment only collects the receivable.\n\n**$170,000.** This uses the $420,000 replacement cost as the proceeds: $420,000 - $250,000. The insurer pays replacement cost less the deductible, so Kodiak receives $400,000.\n\nHad the claim still been open at December 31, Kodiak would have recognized a receivable only up to the $250,000 loss, if recovery was probable, and shown no gain until the settlement.",
+      "followups": [
+        "What if the claim had settled in February, Year 2?",
+        "How does business interruption insurance differ?",
+        "What entry records the fire and the settlement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01200.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests insurance proceeds that exceed the carrying amount of a destroyed asset. Property policies often pay replacement cost, which can be well above the carrying amount of an older building, so insurance can turn a loss into a gain.\n\nThe idea: the destruction of an asset is an involuntary conversion, a disposal like a sale. Its gain or loss is recognized even if the proceeds are spent on a replacement. But while the claim is still open, the timing follows the contingency rules.\n\nThe rule:\n\n- When the asset is destroyed, the company writes off its carrying amount.\n- If a recovery is probable, it recognizes a receivable, but only up to the loss recognized, so the net loss can fall to zero.\n- Any expected recovery above that amount is a **gain contingency**, recognized only when realized, typically when the claim is settled.\n\nApplied to Kodiak: the fire destroyed a warehouse carried at $600,000 - $350,000 = $250,000. Kodiak and the insurer signed a final settlement of $400,000 on December 15, Year 1, so by year-end the gain was no longer contingent. Kodiak reports a gain of $400,000 - $250,000 = $150,000 in Year 1 and a $400,000 receivable at December 31, collected in January. The plan to rebuild does not defer the gain.\n\nThe chapter covers this in [Insurance Proceeds Above a Loss](/far/liabilities/contingencies-and-commitments#insurance-proceeds-above-a-loss).",
+      "followups": [
+        "What if the insurer had only accepted the claim by year-end?",
+        "Is the gain deferred if Kodiak rebuilds?",
+        "How is insurance for lost profits treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01200.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the carrying amount.** $600,000 - $350,000 = $250,000.\n2. **Find the proceeds.** Replacement cost $420,000 less the $20,000 deductible: $400,000, the settlement amount.\n3. **Check realization.** The final settlement was signed on December 15, Year 1, so the gain is realized in Year 1; the January cash does not matter.\n4. **Compute the gain.** $400,000 - $250,000 = $150,000.\n5. **Ignore the rebuilding plan.** Reinvesting the proceeds does not defer the gain.\n\nThe answer is $150,000. On the exam, find the settlement date first: settled by year-end, the whole gain is recognized; still open, only a receivable up to the loss.",
+      "followups": [
+        "What if the settlement came after the statements were issued?",
+        "How would Kodiak record the receivable?",
+        "What if the proceeds were less than the carrying amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01200.mcq-explain-choices": 1,
+    "MCQ-FAR-01200.mcq-concept": 1,
+    "MCQ-FAR-01200.mcq-steps": 1
+  }
+}

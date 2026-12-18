@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00354",
+  "hash": "d58abfa29834",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00354.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $122,000. Taylor's entire interest ended and the parties elected to close the books, so his shares are allocated their share of the income actually earned through April 30. That income and the February distribution adjust his basis before the sale.\n\n**$62,000.** This allocates all $100,000 earned through April 30 to Taylor: basis of $100,000 + $100,000 - $12,000 = $188,000, and a gain of $62,000. His 400 of 1,000 shares carry only 40% of it, or $40,000.\n\n**$66,000.** This allocates income per share, per day: $730,000 × 120/365 = $240,000, and 40% of that is $96,000, for a basis of $184,000. With the election to close the books, Taylor's share comes from the income actually earned through April 30.\n\n**$110,000.** This leaves out the $12,000 distribution: basis of $140,000 and a gain of $110,000. The tax-free February distribution reduced Taylor's basis before the sale.\n\n**$122,000.** This is the answer. Taylor is allocated 40% × $100,000 = $40,000. His basis is $100,000 + $40,000 - $12,000 = $128,000, and $250,000 - $128,000 = $122,000 of capital gain.\n\nClosing the books moves $96,000 - $40,000 = $56,000 of income from Taylor to Jamie and raises Taylor's gain by the same amount. Jamie's shares are allocated 40% of the $630,000 earned after April 30, or $252,000.",
+      "followups": [
+        "Who had to agree to close the books here?",
+        "Why might Taylor want the books closed?",
+        "What is Jamie's stock basis at the end of 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00354.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the election to close the books when a shareholder sells his entire interest, and how the allocation sets the seller's basis.\n\nBy default, an S corporation allocates income per share, per day, which spreads the year's income evenly. When the seller's entire interest ends, the corporation and all affected shareholders, here Taylor and Jamie, can instead elect to close the books as of the sale date and allocate actual results to each period. That matters when income is uneven, as it is here: Bear Co. earned only $100,000 of its $730,000 through April 30.\n\nEither way, the income allocated to the shares sold adjusts their basis immediately before the sale, along with any distributions received on them earlier in the year.\n\n| Taylor | Per-day method | Books closed |\n|---|---:|---:|\n| Income allocated | $96,000 | $40,000 |\n| Basis: $100,000 + income - $12,000 | $184,000 | $128,000 |\n| Gain on the $250,000 sale | $66,000 | $122,000 |\n\nEvery dollar of income allocated to Taylor raises his basis and lowers his gain by a dollar, so his total is the same either way: $96,000 + $66,000 = $162,000, and $40,000 + $122,000 = $162,000. What changes is the mix of ordinary income and capital gain.\n\nThey elected to close the books, so the answer is $122,000. See [Allocating Income After a Shareholder Sells](/tcp/entity-tax-compliance/s-corporations#allocating-income-after-a-shareholder-sells).",
+      "followups": [
+        "Could Taylor close the books if he sold only half?",
+        "How is Jamie's share of the year figured?",
+        "What if the distribution had been paid after the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00354.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the method.** Taylor sold his entire interest, and the parties elected to close the books, so income is allocated from actual results.\n2. **Allocate the income earned through the sale date.** Taylor's 400 of 1,000 shares carry 40%: 40% × $100,000 = $40,000.\n3. **Adjust basis in order.** Income first, then the distribution: $100,000 + $40,000 = $140,000, less $12,000 = $128,000.\n4. **Compute the gain.** $250,000 - $128,000 = $122,000 capital gain.\n5. **Check Jamie's side.** 40% × ($730,000 - $100,000) = 40% × $630,000 = $252,000 for the rest of the year.\n\nAnswer: $122,000.\n\nWhen a question gives both a full-year figure and the income earned through the sale date, check whether the books were closed before you choose which one to use.",
+      "followups": [
+        "What would the per-day method have given Taylor?",
+        "Is Taylor's $40,000 of income ordinary or capital?",
+        "Must Taylor attach Form 7203 for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00354.mcq-explain-choices": 1,
+    "MCQ-TCP-00354.mcq-concept": 1,
+    "MCQ-TCP-00354.mcq-steps": 1
+  }
+}

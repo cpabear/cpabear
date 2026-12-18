@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00442",
+  "hash": "ad754fb68143",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00442.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is replay attack; timestamps or one-time tokens in each login message. The attacker captured a valid login message and sent it again later, and a message that is valid only once cannot be reused.\n\n**Replay attack; timestamps or one-time tokens in each login message.** This is the answer. Resending captured authentication data to impersonate the user is a replay attack. A timestamp, a sequence number, or a one-time token makes each login message good for one use only, so the server rejects the resent copy as stale.\n\n**Replay attack; stronger encryption of the login message.** The technique is right, but the defense is not. The attacker never decrypted the message or learned the password; the attacker only resent it exactly as captured. Stronger encryption makes the message harder to read, but the attacker never needed to read it.\n\n**Race condition; timestamps or one-time tokens in each login message.** The defense is right, but the technique is not. A race condition exploits the gap between when a system checks a condition and when it acts on it, usually by sending many requests at once. This attacker resent one captured message later.\n\n**Covert channel; stronger encryption of the login message.** Both halves are wrong. A covert channel moves information out through a path not meant for communication, such as timing patterns. This attack gets in, by resending a valid login, and encryption would not stop it anyway.\n\nThe word \"encrypted\" in the stem is what makes the encryption choices tempting. The message was already encrypted, and the attack still worked, which is the point: encryption alone does not stop a replay.",
+      "followups": [
+        "How does a one-time token stop a replay attack?",
+        "What other techniques does input validation prevent?",
+        "How does a covert channel move data out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00442.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the replay attack and why its defense is about freshness, not secrecy.\n\nIn plain English, a replay attack is a recording played back. The attacker captures valid authentication data or a valid message as it crosses the network and sends it again later. If the server accepts anything that was once valid, the replayed message works just as well as the original, and the attacker is in.\n\nThe key point is that the attacker does not need to understand the message. It can be encrypted with the strongest algorithm available; the attacker never decrypts it, only resends it. So encryption on its own does not help. The chapter's defense is to make each message usable only once:\n\n- A **timestamp**, so the server rejects a message that is too old.\n- A **sequence number**, so the server rejects a number it has already seen.\n- A **one-time token**, so the server rejects a token that has been used.\n\nOn Polar's network, the attacker recorded a user's encrypted login message and later sent the same message to the server, which accepted it and logged the attacker in as the user, all without the attacker ever learning the password. That is a replay attack. It is not a race condition, which exploits the gap between a check and an action, or a covert channel, which moves data out through a hidden path. A timestamp or one-time token in each login message would have made the captured copy stale, so it is the best defense. See [Cyber-Attack Techniques](/isc/security/threats-and-attacks#cyber-attack-techniques).",
+      "followups": [
+        "Which techniques does input validation prevent?",
+        "How does a race condition exploit timing?",
+        "What is return-oriented programming?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00442.mcq-explain-choices": 1,
+    "MCQ-ISC-00442.mcq-concept": 1,
+    "MCQ-ISC-00442.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01754",
+  "hash": "77d134f9f2a8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01754.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Yes; no.\" Bear City can impose its will through its power over the authority's management, but nothing ties the city's finances to the authority.\n\n**Yes; yes.** The first half is right, but the second treats control as a financial tie. A financial benefit or burden relationship exists only if the city can access the authority's resources, must finance its deficits or provide support, or is obligated for its debt. The authority keeps its surplus and repays its own bonds, and a copy of its audited statements gives the city information, not money or an obligation.\n\n**Yes; no.** This is the answer. The power to appoint and dismiss the people who manage the authority's day-to-day operations is one of the five powers that show the ability to impose will, and any one is enough. There is no benefit or burden, for the reasons above.\n\n**No; yes.** This gets both halves backward. The city's power over the executive director is a way to impose will, and the city has no right to the authority's resources and no obligation for its debt or deficits.\n\n**No; no.** This stops at the board. Removal only for cause does not show the power to impose will, and the city does not approve the budget or ticket prices, so it is easy to conclude the city has no control. But hiring and firing management is a separate power, and it is enough on its own.\n\nBecause the city appoints a voting majority and can impose its will, it is financially accountable, and the Sports Authority is a component unit. The benefit or burden link is not needed when the city can impose its will.",
+      "followups": [
+        "How should Bear City present the Sports Authority?",
+        "What if the city could remove board members at will?",
+        "Would guaranteeing the authority's bonds create a burden?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01754.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two links that, together with appointing a voting majority of the board, make a primary government **financially accountable** for an organization.\n\nThe idea: appointing a board is not control if the appointees then act on their own. So GASB 14 asks for something more: either the government can steer the organization (impose its will) or its finances are tied to the organization (a financial benefit or burden). Either one is enough.\n\nThe rule: a primary government can **impose its will** if it has any one of these powers:\n\n1. Removing appointed board members at will\n2. Modifying or approving the budget\n3. Modifying or approving rate or fee changes\n4. Vetoing, overruling, or modifying other board decisions\n5. Appointing, hiring, reassigning, or dismissing those who manage day-to-day operations\n\nA **financial benefit or burden** exists if the government can access the organization's resources, must finance its deficits or provide support, or is obligated in some manner for its debt.\n\nApplied to the Sports Authority: the city can remove board members only for cause and does not approve the budget or ticket prices, so the first four powers are absent. But the city manager appoints and may dismiss the executive director, which is the fifth power, so the city can impose its will. On the financial side, the authority keeps its surplus and repays its own debt, and receiving its audited statements is no financial tie, so there is no benefit or burden. The answer is Yes; no, and the authority is a component unit.\n\nSee [Imposing Will and Financial Benefit or Burden](/bar/governmental-financial-statements/financial-reporting-entity#imposing-will-and-financial-benefit-or-burden).",
+      "followups": [
+        "Why does removal for cause not count as imposing will?",
+        "What if the city only received the authority's surplus?",
+        "Is appointing a board majority ever enough by itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01754.mcq-explain-choices": 1,
+    "MCQ-BAR-01754.mcq-concept": 1
+  }
+}

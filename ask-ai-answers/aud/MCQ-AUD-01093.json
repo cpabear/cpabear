@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01093",
+  "hash": "8e82f717b06a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01093.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the review is not designed to identify significant deficiencies or material weaknesses. The engagement letter for a review describes the limitations of the engagement, and this is one of them.\n\n**The review will provide reasonable assurance that the interim information is free of misstatement.** Reasonable assurance comes from an audit. A review provides limited assurance and does not support an opinion, so promising reasonable assurance would misdescribe the engagement.\n\n**The review is not designed to identify significant deficiencies or material weaknesses.** This is the answer. A review is not designed to provide assurance on internal control or to identify significant deficiencies or material weaknesses. The letter can add that any that come to the auditor's attention will still be communicated.\n\n**The review will express a qualified opinion on any material misstatement it finds.** A review expresses a conclusion, not an opinion. When the interim information materially departs from the framework and management will not correct it, the auditor modifies the report with an exception in the conclusion, not a qualified opinion.\n\n**The review will test the operating effectiveness of Grizzly's key controls.** A review consists mainly of analytical procedures and inquiries. It rests on an understanding of internal control, but it does not include tests of the operating effectiveness of controls.",
+      "followups": [
+        "What else must the engagement letter cover?",
+        "Who signs the engagement letter for a review?",
+        "What happens to a deficiency the auditor notices anyway?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01093.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the understanding the auditor reaches with the client before a review. Because a review is so much narrower than an audit, the risk is that management, or a lender, expects more than it gives. The engagement letter heads that off.\n\nThe auditor establishes an understanding with management, and with those charged with governance when appropriate, and documents it in writing, usually in an engagement letter. It covers:\n\n1. **The objective** of the engagement.\n2. **Management's responsibilities:** for the interim information, for internal control over financial reporting, for making records and personnel available, and for providing written representations.\n3. **The auditor's responsibilities.**\n4. **The limitations of the engagement:** a review does not provide a basis for an opinion, and it is not designed to provide assurance on internal control or to identify significant deficiencies or material weaknesses.\n\nThe limitations are the part most likely to be misunderstood, which is why they go in writing. They come with one qualification: the auditor still communicates any significant deficiencies or material weaknesses that come to its attention.\n\nFor Grizzly, the letter should say the review is not designed to identify significant deficiencies or material weaknesses. Promises of reasonable assurance, an opinion, or tests of controls would describe an audit. See [Agreeing on the Terms of the Review](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#agreeing-on-the-terms-of-the-review).",
+      "followups": [
+        "Must the understanding include those charged with governance?",
+        "What written representations will management provide?",
+        "Does a review report mention internal control at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01093.mcq-explain-choices": 1,
+    "MCQ-AUD-01093.mcq-concept": 1,
+    "MCQ-AUD-01093.mcq-remember": 1
+  }
+}

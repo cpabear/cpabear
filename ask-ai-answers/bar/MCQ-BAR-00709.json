@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00709",
+  "hash": "028598c8ef6d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00709.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $69,000: $50,000 of interest on the loan plus a $19,000 loss on the swap. Because Grizzly did not designate the swap as a hedge, every change in its fair value goes to earnings.\n\n**$31,000.** This treats the swap's change in value as a gain: $50,000 - $19,000. But Grizzly pays 5% fixed and receives SOFR. When SOFR falls to 4%, Grizzly expects to pay 1% more than it receives in Years 2 and 3, so the swap becomes a liability and its change in value is a loss.\n\n**$50,000.** This leaves out the swap's loss, as if the swap were a designated cash flow hedge with its change in fair value in OCI. Without a hedge designation, the change goes to earnings.\n\n**$69,000.** This is the answer. Interest on the loan is $1,000,000 × 5% = $50,000. The swap's two legs both use 5% for Year 1, so there is no settlement. The swap's fair value falls from zero to a $19,000 liability, a $19,000 loss: $50,000 + $19,000 = $69,000.\n\n**$70,000.** This measures the swap at the undiscounted net payments Grizzly expects: 1% × $1,000,000 = $10,000 a year for Years 2 and 3, or $20,000. The swap is carried at fair value, the present value of those payments, which is $19,000.\n\nEconomically, Grizzly barely moved: the lower SOFR will cut its loan interest in Years 2 and 3 by about what the swap costs. Without hedge accounting, though, the swap's loss lands in Year 1 and the savings land later. That mismatch is what hedge accounting fixes.",
+      "followups": [
+        "Why does a falling SOFR make the swap a liability?",
+        "What entry records the swap's Year 1 loss?",
+        "When would the $19,000 go to OCI instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00709.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the default accounting for a derivative: without a hedge designation, it is carried at fair value, and every change in its fair value goes to earnings in the period it occurs.\n\nGrizzly's swap is meant to fix the interest on its variable-rate loan, and economically it works: if SOFR falls, Grizzly pays less on the loan and more on the swap. But the two sides reach earnings at different times:\n\n| Item | When it hits earnings |\n|---|---|\n| Swap's change in fair value | Now: a $19,000 loss in Year 1 |\n| Lower loan interest at 4% | Later: Years 2 and 3, as the interest is incurred |\n\nAt December 31, Year 1, SOFR resets to 4%. Grizzly will pay 5% and receive 4% on the swap for two years, so the swap is a liability, valued at the present value of those net payments, $19,000:\n\n```journal\nDec 31, Year 1\nDr. Loss on Interest Rate Swap[lo] 19,000\nCr. Interest Rate Swap[l] 19,000\n```\n\nYear 1 interest on the loan is $1,000,000 × 5% = $50,000, and the swap had no Year 1 settlement because both legs used 5%. So Year 1 earnings bear $50,000 + $19,000 = $69,000.\n\nEarnings swing even though Grizzly reduced its risk. A cash flow hedge designation, documented at inception, would have sent the $19,000 to OCI instead, to be reclassified as the hedged interest payments affect earnings. See [Derivatives Without Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#derivatives-without-hedge-accounting).",
+      "followups": [
+        "How would a cash flow hedge designation change Year 1?",
+        "What happens to the swap liability in Year 2?",
+        "Does the loan's lower rate ever offset the swap loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00709.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Year 1 loan interest.** $1,000,000 × 5% = $50,000.\n2. **Check for a Year 1 swap settlement.** Grizzly pays 5% fixed and receives SOFR of 5%, so the legs cancel: no settlement.\n3. **Decide whether the swap is an asset or a liability.** SOFR resets to 4%. Grizzly will pay 5% and receive 4% in Years 2 and 3, a net payment of 1% × $1,000,000 = $10,000 a year, so the swap is a liability.\n4. **Measure the change in fair value.** The swap started at zero and is now a $19,000 liability, the present value of those payments: a $19,000 loss.\n5. **Send the loss to earnings.** The swap is not designated as a hedge, so the whole change goes to earnings, not OCI.\n6. **Add.** $50,000 + $19,000 = $69,000.\n\nThe answer is $69,000.\n\nOn the exam, ask first whether a derivative is designated as a hedge. If it is not, every change in its fair value goes to earnings, however well it offsets a risk.",
+      "followups": [
+        "What if SOFR had risen to 6% instead?",
+        "How is the $19,000 present value computed?",
+        "What is Grizzly's net cash cost in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00709.mcq-explain-choices": 1,
+    "MCQ-BAR-00709.mcq-concept": 1,
+    "MCQ-BAR-00709.mcq-steps": 1
+  }
+}

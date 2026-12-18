@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00408",
+  "hash": "82e769084423",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00408.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $210,000. Read each document for the condition, the likelihood, and the amount: two of the four matters are liabilities.\n\n**$130,000.** This accrues the $100,000 minimum of the injury suit's range, plus the $30,000 guarantee. The minimum is used only when no amount in the range is a better estimate than any other. Counsel names $180,000 as the most likely amount, so that is accrued.\n\n**$180,000.** This accrues the injury suit correctly but leaves out the guarantee because default is remote. A guarantee of an unrelated party's debt is recognized at inception at the fair value of the obligation to stand ready, even when payment is remote. An arm's-length fee from an unrelated party is that fair value: $30,000.\n\n**$210,000.** This is the answer: $180,000 for the injury suit plus the $30,000 guarantee liability.\n\n**$460,000.** This adds the board's $250,000 \"reserve\" for a possible price war: $210,000 + $250,000. A possible price war next year is a general business risk. No condition exists at year-end that obligates Panda to anyone, so nothing is accrued, whatever the board directs.\n\nThe $2,000,000 suit is there to distract. Counsel calls an unfavorable outcome remote, so it is neither accrued nor disclosed. The guarantee is different: guarantees of others' debt are disclosed even when remote, here with the $1,000,000 maximum potential payment. Panda also discloses a reasonably possible additional loss on the injury suit of up to $300,000 - $180,000 = $120,000.",
+      "followups": [
+        "How is the $30,000 guarantee liability reduced over time?",
+        "What if the guarantee were for a subsidiary's loan?",
+        "How could the board show the price war risk properly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00408.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the Analysis task: reviewing supporting documents to decide what is recognized, what is disclosed, and what is neither. Each document gets the same questions. What is the condition, and when did it arise? What kind of item is it: a loss contingency, a guarantee, a commitment, an estimate, or a general business risk? How likely is a loss, in the source's own words? And what is the amount?\n\n| Document | Classification | Liability |\n|---|---|---:|\n| Injury suit: probable, $100,000 to $300,000, $180,000 most likely | Probable loss with a best estimate | $180,000 |\n| $2,000,000 suit, remote | Remote loss: neither accrued nor disclosed | 0 |\n| Board's \"reserve\" for a possible price war | General business risk, not a contingency | 0 |\n| Guarantee of an unrelated dealer's loan, $30,000 fee | Stand-ready obligation at fair value | 30,000 |\n| Total | | $210,000 |\n\nThree rules do most of the work. When a range has a best estimate, accrue it; the minimum is only for a range with no better amount. A guarantee of an unrelated party's debt is recognized at inception at the fair value of the obligation to stand ready, measured by an arm's-length fee, even when default is remote, and it is disclosed with its $1,000,000 maximum. And a board's direction to set up a reserve does not create a liability when there is no present obligation to anyone.\n\nSo the answer is $210,000. See [Reviewing Supporting Documentation](/far/liabilities/commitments-and-warranties#reviewing-supporting-documentation).",
+      "followups": [
+        "What disclosure goes with the injury suit's accrual?",
+        "Why isn't the remote suit disclosed like the guarantee?",
+        "When are guarantees disclosed but not recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00408.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Injury suit.** Probable, with a range of $100,000 to $300,000 and a most likely amount of $180,000. Accrue the best estimate: $180,000.\n2. **$2,000,000 suit.** Remote. No accrual and no disclosure: $0.\n3. **Price war reserve.** A possible future price war is a general business risk with no present obligation: $0, whatever the board directs.\n4. **Guarantee.** An unrelated dealer's loan, guaranteed for an arm's-length fee. Recognize the stand-ready obligation at the $30,000 fee received on December 31, Year 1. No time has passed, so none of it has been earned: $30,000.\n5. **Total.** $180,000 + $0 + $0 + $30,000 = $210,000.\n\nThe answer is $210,000. The note also gives the injury suit's reasonably possible additional loss of up to $120,000 ($300,000 - $180,000) and the guarantee's $1,000,000 maximum potential payment.\n\nOn the exam, treat \"reserve\" in board minutes as a warning sign: check that a real obligation exists before accruing anything.",
+      "followups": [
+        "What if counsel had named no best estimate?",
+        "What if the guarantee covered a subsidiary's loan?",
+        "How should the board's reserve request be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00408.mcq-explain-choices": 1,
+    "MCQ-FAR-00408.mcq-concept": 1,
+    "MCQ-FAR-00408.mcq-steps": 1
+  }
+}

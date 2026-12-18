@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01347",
+  "hash": "83512df54996",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01347.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the partner takes responsibility for resolving the difference under the firm's policies. Differences of opinion within the team are resolved through the firm's process, not by rank or by running out of time.\n\n**The partner takes responsibility for resolving the difference.** This is the answer. The team follows the firm's policies for dealing with and resolving differences of opinion. The engagement partner takes responsibility for the resolution and determines that the conclusions are documented and implemented.\n\n**The manager's view prevails because of rank.** Seniority does not decide a technical question. The senior's concern about an accrual is exactly the kind of issue the firm's policies exist to resolve, and the partner, not the manager, is responsible for the outcome.\n\n**The senior's analysis is removed from the file.** The partner determines that the conclusions are documented. Erasing one side of a significant judgment would leave the file unable to show how the difference was resolved, which defeats the purpose of documenting it.\n\n**The partner dates the report now and settles it next year.** The partner does not date the auditor's report until every difference of opinion is resolved. A question about whether a liability should be accrued affects this year's statements, so it cannot wait.\n\nThe fact that no engagement quality review is required tests whether you know the dating rule applies anyway. It does: the rule that the report is not released until a required engagement quality review is complete is a separate, additional restriction.",
+      "followups": [
+        "What if the engagement quality reviewer disagreed instead?",
+        "How must the partner handle a consultation's conclusions?",
+        "Whom can the team consult on a difficult matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01347.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how differences of opinion on an engagement are resolved.\n\nThe idea: auditors sometimes disagree about a judgment, and the firm needs a reliable way to settle the disagreement before the report goes out, with a record of how it was settled.\n\nThe rule: differences of opinion can arise within the team, or between the team and the engagement quality reviewer or someone the team consulted. The team follows the firm's policies for dealing with and resolving them. The engagement partner takes responsibility for their resolution and determines that the conclusions are documented and implemented. The partner does not date the auditor's report until every difference is resolved. When an engagement quality review is required, the partner also does not release the report until that review is complete.\n\nApplied to Kodiak: the senior thinks the lawsuit calls for an accrual, and the manager thinks disclosure is enough. Neither the manager's rank nor the absence of an engagement quality review changes the process. The difference goes through the firm's policies, the partner takes responsibility for the resolution, the conclusion is documented and carried out in the audit of Kodiak's lawsuit accounting, and the report is not dated until the matter is settled.\n\nSee [Consultation and Differences of Opinion](/aud/audit-planning-and-risk-assessment/planning-the-audit#consultation-and-differences-of-opinion).",
+      "followups": [
+        "Should the partner consult the national office on this lawsuit?",
+        "What changes when an engagement quality review is required?",
+        "Who must agree on the conclusions of a consultation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01347.mcq-explain-choices": 1,
+    "MCQ-AUD-01347.mcq-concept": 1
+  }
+}

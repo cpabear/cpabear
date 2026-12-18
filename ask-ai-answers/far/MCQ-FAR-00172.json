@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00172",
+  "hash": "6400f5f9af30",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00172.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 22.0%. The effective tax rate is income tax expense divided by pretax income. Bear's reconciliation runs from tax at the statutory rate, $2,000,000 × 21% = $420,000, to income tax expense of $420,000 + $60,000 - $50,000 + $10,000 = $440,000, and $440,000 ÷ $2,000,000 = 22.0%.\n\n**20.0%.** This divides income taxes paid by pretax income: $400,000 ÷ $2,000,000. The effective rate uses income tax expense. Taxes paid are a separate disclosure, broken down by federal, state, and foreign.\n\n**21.0%.** This is the statutory rate, $420,000 ÷ $2,000,000, the starting point of the reconciliation. The reconciling items are what move Bear's rate away from it.\n\n**21.5%.** This leaves out the nondeductible fines: ($420,000 + $60,000 - $50,000) ÷ $2,000,000 = $430,000 ÷ $2,000,000. The fines reduce pretax income but are not deductible, so they save no tax and add $10,000 to tax expense in the reconciliation.\n\n**22.0%.** This is the answer. State and local taxes add $60,000, the research credit reduces tax by $50,000, and the fines add $10,000, so expense is $440,000 and the effective rate is 22.0%.\n\nThe $400,000 of taxes paid is there to distract. It would matter for the income taxes paid disclosure, not for the effective rate.",
+      "followups": [
+        "How does each item appear as a percentage?",
+        "What is the 5% threshold for Bear's reconciliation?",
+        "Why do nondeductible items increase tax expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00172.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the effective tax rate and the rate reconciliation that explains it.\n\nThe effective tax rate is income tax expense divided by pretax income. It rarely equals the statutory rate, because some items raise tax (state taxes, nondeductible expenses) and others lower it (tax credits). The rate reconciliation, which a public business entity presents in a table in both dollars and percentages, walks from tax at the statutory rate to reported income tax expense, one item at a time.\n\nEach reconciling item is a tax effect, so the direction is what it does to tax:\n\n- **State and local income tax** adds tax on top of the federal amount.\n- **A research credit** reduces tax dollar for dollar.\n- **Nondeductible fines** are expenses in pretax income that save no tax, so they push tax above 21% of pretax income.\n\nBear's reconciliation:\n\n| Rate reconciliation | Amount | Percent |\n|---|---:|---:|\n| Tax at the federal statutory rate ($2,000,000 × 21%) | $420,000 | 21.0% |\n| State and local income tax, net of federal effect | 60,000 | 3.0% |\n| Tax credits: research credit | (50,000) | (2.5%) |\n| Nondeductible items: fines | 10,000 | 0.5% |\n| Income tax expense and effective rate | $440,000 | 22.0% |\n\nEach percentage is the dollar amount divided by pretax income, and the percentages add to the effective rate just as the dollars add to expense. Income taxes paid, $400,000, is a separate disclosure and plays no part. See [Income Taxes (ASU 2023-09)](/far/financial-statement-presentation/notes-to-financial-statements#income-taxes-asu-2023-09).",
+      "followups": [
+        "Which reconciling items must be shown by their nature?",
+        "How would a valuation allowance change affect the rate?",
+        "Do private companies present this table too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00172.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute tax at the statutory rate.** $2,000,000 × 21% = $420,000.\n2. **Apply each reconciling item by its direction.** State and local tax increases tax: + $60,000. The research credit decreases it: - $50,000. Nondeductible fines increase it: + $10,000.\n3. **Compute income tax expense.** $420,000 + $60,000 - $50,000 + $10,000 = $440,000.\n4. **Divide by pretax income.** $440,000 ÷ $2,000,000 = 22.0%.\n5. **Check with percentages.** Divide each item by $2,000,000: 21.0% + 3.0% - 2.5% + 0.5% = 22.0%.\n6. **Set aside taxes paid.** The $400,000 paid is a separate disclosure. Dividing it by pretax income gives 20.0%, which is not the effective rate.\n\nThe answer is 22.0%.\n\nOn the exam, when a question lists every reconciling item as a positive amount, as this one does, decide each one's direction yourself. Credits reduce tax; state taxes and nondeductible items increase it.",
+      "followups": [
+        "What if the research credit were $80,000?",
+        "What if the fines had been deductible?",
+        "What if state taxes were $100,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00172.mcq-explain-choices": 1,
+    "MCQ-FAR-00172.mcq-concept": 1,
+    "MCQ-FAR-00172.mcq-steps": 1
+  }
+}

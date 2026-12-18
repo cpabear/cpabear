@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00748",
+  "hash": "1e4431f4ace9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00748.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000: contributions of $735,000, including $15,000 of donated services, less expenses of $585,000, including the same $15,000, and the $40,000 endowment loss.\n\n**($90,000).** This subtracts the $200,000 board designation: $110,000 - $200,000. A designation sets aside net assets within the without donor restrictions class. It is neither an expense nor a change in total net assets.\n\n**$20,000.** This subtracts the $90,000 released from restriction on top of the literacy expenses: $110,000 - $90,000. A release moves net assets from one class to the other and leaves the total unchanged. The literacy expenses themselves are already subtracted.\n\n**$110,000.** This is the answer. Contributions: $600,000 + $120,000 + $15,000 = $735,000. Expenses: $90,000 + $480,000 + $15,000 = $585,000. Then the endowment loss: $735,000 - $585,000 - $40,000 = $110,000.\n\n**$150,000.** This leaves out the $40,000 endowment loss: $110,000 + $40,000. Unrealized losses on an NFP's investments are reported in its statement of activities, here as a decrease in net assets with donor restrictions.\n\nThe donated accounting services qualify for recognition, because they need specialized skills and Bruin would otherwise buy them, but they add $15,000 of revenue and $15,000 of expense, so their net effect is zero.",
+      "followups": [
+        "How does the total split between the two classes?",
+        "Why doesn't a release change total net assets?",
+        "Would unskilled volunteer hours change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00748.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what changes total net assets and what only moves amounts between the classes.\n\nThe idea: total net assets change only when the NFP gains or uses up resources. Revenues, gains, expenses, and losses do that. Reclassifications and earmarks inside net assets do not.\n\n| Item | Effect on total net assets |\n|---|---|\n| Contributions, restricted or not | Increase |\n| Donated services that qualify | Equal revenue and expense: no net effect |\n| Expenses | Decrease |\n| Investment losses, including unrealized | Decrease |\n| Net assets released from restrictions | None: moves from one class to the other |\n| Board designations | None: an earmark within without donor restrictions |\n\nApplied to Bruin, by class:\n\n| | Without donor restrictions | With donor restrictions | Total |\n|---|---:|---:|---:|\n| Contributions | $615,000 | $120,000 | $735,000 |\n| Released from restrictions | 90,000 | (90,000) | 0 |\n| Expenses | (585,000) | | (585,000) |\n| Endowment loss | | (40,000) | (40,000) |\n| Change in net assets | $120,000 | ($10,000) | $110,000 |\n\nThe board designation changes neither class. The donated accounting services are in both the $615,000 of contributions and the $585,000 of expenses. See [Putting It Together: Statement of Activities](/far/specialized-reporting/not-for-profit-accounting#putting-it-together-statement-of-activities).",
+      "followups": [
+        "Where is the board designation disclosed?",
+        "Why are all expenses in the without donor restrictions column?",
+        "How would a gain on the endowment be classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00748.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add all contributions.** $600,000 + $120,000 = $720,000, plus the $15,000 of donated accounting services, which qualify because they need specialized skills Bruin would otherwise buy: $735,000.\n2. **Subtract all expenses.** $90,000 + $480,000 = $570,000, plus the $15,000 of donated services recorded as expense: $585,000.\n3. **Subtract the endowment loss.** Unrealized losses go in the statement of activities: $40,000.\n4. **Ignore reclassifications.** The $90,000 release and the $200,000 board designation move amounts within net assets and do not change the total.\n5. **Compute.** $735,000 - $585,000 - $40,000 = $110,000.\n\nThe change in total net assets for Year 2 is $110,000.\n\nOn the exam, when a question asks about total net assets, skip releases and designations entirely. They matter only when the question asks about one class.",
+      "followups": [
+        "What if Bruin had a $25,000 unrealized gain instead?",
+        "Where does the $40,000 loss appear in the statement?",
+        "How would a $50,000 release change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00748.mcq-explain-choices": 1,
+    "MCQ-FAR-00748.mcq-concept": 1,
+    "MCQ-FAR-00748.mcq-steps": 1
+  }
+}

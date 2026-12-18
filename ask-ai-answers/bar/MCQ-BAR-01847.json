@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01847",
+  "hash": "f206bdbfbffc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01847.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the county selects the award winners, using the grantor's criteria. Under GASB 24, a pass-through grant is the recipient's revenue and expenditures unless the recipient is only a cash conduit, and choosing subrecipients is administrative involvement.\n\n**Holds the money in its own bank account.** Every pass-through recipient receives the money before passing it on, including a cash conduit. Custody of the cash is not administrative or direct financial involvement, so this fact alone does not bring the grant into the governmental funds.\n\n**Must remit within 30 days.** A deadline for passing the money on describes how the money is transmitted, not any role in running the program. A cash conduit can be under the same deadline.\n\n**Writes and mails the checks.** Writing the checks is exactly what a cash conduit does: it merely transmits the grantor's money. The clerical work of making payments is not administrative involvement.\n\n**Selects the award winners.** This is the answer. GASB 24 treats choosing which subrecipients or projects qualify as administrative involvement, even when the government applies criteria the grantor set. With that involvement, Polar takes part in running the program, so it reports the grant as revenue and its payments to the organizations as expenditures in a governmental fund.\n\n| Fact | Involvement? |\n|---|---|\n| Holding the cash | No |\n| Remittance deadline | No |\n| Writing the checks | No |\n| Selecting subrecipients | Yes, administrative |\n| Monitoring compliance | Yes, administrative |\n| Paying a matching share | Yes, direct financial |\n| Liability for disallowed costs | Yes, direct financial |",
+      "followups": [
+        "What does a custodial fund report for a cash conduit?",
+        "Would a local matching requirement change the answer?",
+        "How are payments to other governments classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01847.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line GASB 24 draws between a government that runs a pass-through program and one that only passes the money along.\n\nThe idea: when a government receives grant money it must hand on to others, the accounting depends on its role. If it helps run the program, the grant is its own activity. If it is only a pipe for the cash, the money is not its revenue or its spending.\n\nThe rule: a cash pass-through grant is reported as revenue and expenditures of the recipient government, unless the government serves only as a cash conduit, merely transmitting the grantor's money with no administrative or direct financial involvement. Administrative involvement includes monitoring subrecipients for compliance, choosing which subrecipients or projects qualify (even under the grantor's criteria), and having discretion over how the money is allocated. Direct financial involvement includes paying part of the program's costs under a matching requirement or being liable for disallowed costs. A cash conduit reports the money in a custodial fund, as additions and deductions.\n\nApplied here: holding the money, remitting it within 30 days, and writing the checks are all things a conduit does. Selecting the award winners is administrative involvement, even though the grantor set the criteria, so Polar reports revenue and expenditures in its governmental funds.\n\nSee [Pass-Through Grants](/bar/governmental-transactions-and-items/expenditures-and-expenses#pass-through-grants).",
+      "followups": [
+        "What if federal rules fixed each organization's award?",
+        "Is monitoring subrecipients enough by itself?",
+        "How would an enterprise fund report a pass-through grant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01847.mcq-explain-choices": 1,
+    "MCQ-BAR-01847.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01829",
+  "hash": "5843584334e8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01829.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. An internal service fund whose main participants are enterprise funds is reported in the business-type activities column, so its transfers with enterprise funds are eliminated there, and its transfers with governmental funds cross the columns and go on the transfers line.\n\n**($350,000).** This is the governmental activities amount. The general fund sends $500,000 to business-type activities and receives $150,000 back, a net outflow of $350,000 for governmental activities. Business-type activities report the same amount as an inflow, and the two offset in the total column.\n\n**($50,000).** This treats the garage fund as part of governmental activities, as most internal service funds are. On that view, the general fund's $300,000 to the garage is eliminated and the water utility's $100,000 to it crosses the columns: $200,000 - $100,000 - $150,000 = ($50,000). But enterprise funds are the garage's main customers, so it sits with business-type activities.\n\n**$0.** This eliminates every transfer. Only transfers within a column are eliminated. Transfers between governmental and business-type activities stay on the transfers line and net to zero only in the total column.\n\n**$350,000.** This is the answer: $300,000 to the garage fund + $200,000 to the transit fund - $150,000 from the electric utility to the general fund.\n\n| Transfer | Columns | Treatment |\n|---|---|---|\n| General fund to garage fund, $300,000 | Governmental to business-type | Transfers line |\n| General fund to transit fund, $200,000 | Governmental to business-type | Transfers line |\n| Water utility to garage fund, $100,000 | Business-type only | Eliminated |\n| Electric utility to general fund, $150,000 | Business-type to governmental | Transfers line |\n| General fund to debt service fund, $500,000 | Governmental only | Eliminated |",
+      "followups": [
+        "How does the garage fund report the transfer for the lift?",
+        "How would a general fund loan to the garage appear?",
+        "Where does the garage fund appear in the fund statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01829.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an internal service fund's government-wide column depends on its customers. The idea: most internal service funds serve governmental departments, so they are folded into governmental activities. A fund that mostly serves the utilities belongs with them instead.\n\nThe rule: when enterprise funds are the predominant or only participants in an internal service fund, GASB 34 reports that fund's assets and liabilities in the business-type activities column. In the fund statements it is still an internal service fund; only its government-wide column changes. Because the elimination rules depend on columns, not fund types, its transfers and balances with enterprise funds are now eliminated within business-type activities, and its transfers and balances with governmental funds cross the columns, appearing on the transfers line and as internal balances.\n\nApplied here: the garage fund serves the water, sewer, and electric utilities, so it is in business-type activities. The crossing transfers are the general fund's $300,000 to the garage and $200,000 to the transit fund, and the electric utility's $150,000 to the general fund. The water utility's transfer to the garage and the general fund's transfer to the debt service fund stay within one column and are eliminated. Business-type activities report $300,000 + $200,000 - $150,000 = $350,000 on the transfers line.\n\nThe chapter's section on [Internal Service Funds That Mainly Serve Enterprise Funds](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#internal-service-funds-that-mainly-serve-enterprise-funds) works an example with a loan.",
+      "followups": [
+        "What if the garage mainly served city departments?",
+        "What do governmental activities report on the transfers line?",
+        "Are the garage's billings to the utilities eliminated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01829.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Place the garage fund.** Its main customers are enterprise funds, so it is in business-type activities.\n2. **Place every other fund.** Governmental: general fund and debt service fund. Business-type: transit fund, water utility, and electric utility.\n3. **Eliminate same-column transfers.** Water utility to garage, $100,000, and general fund to debt service fund, $500,000.\n4. **Sign the crossing transfers from the business-type side.** In: $300,000 to the garage and $200,000 to the transit fund. Out: $150,000 from the electric utility to the general fund.\n5. **Net them.** $300,000 + $200,000 - $150,000 = $350,000.\n\nThe answer is $350,000 for business-type activities, with ($350,000) for governmental activities. On the exam, place an internal service fund by its customers before you sort any of its transfers.",
+      "followups": [
+        "Is a general fund advance to the garage an internal balance?",
+        "Does the transfers line change total net position?",
+        "How is the lift transfer reported in the garage's own statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01829.mcq-explain-choices": 1,
+    "MCQ-BAR-01829.mcq-concept": 1,
+    "MCQ-BAR-01829.mcq-steps": 1
+  }
+}

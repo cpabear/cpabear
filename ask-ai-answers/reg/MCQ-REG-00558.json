@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00558",
+  "hash": "91a96bf36f6b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00558.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500. Mia owes no tax, so only the refundable portion of the child tax credit helps her, and it is the lesser of $1,700 per child or 15% of earned income above $2,500: 15% × ($12,500 - $2,500) = $1,500.\n\n**$1,500.** This is the answer. The per-child cap is 2 × $1,700 = $3,400, and the earned income limit is 15% × $10,000 = $1,500. The smaller amount, $1,500, is refundable.\n\n**$1,875.** This applies 15% to all $12,500 of wages. Only earned income above $2,500 counts, so the base is $10,000, not $12,500.\n\n**$3,400.** This allows the $1,700 per-child maximum for both children and stops there. The refundable portion is also limited by earned income, and that limit, $1,500, is lower.\n\n**$4,400.** This treats the whole 2 × $2,200 credit as refundable. Only the refundable portion can be paid out to someone with no tax; the other $4,400 - $1,500 = $2,900 has no tax to offset and is lost.\n\nMia's head of household status does not change the computation here. Her income is far below the $200,000 point where the credit starts to phase out.",
+      "followups": [
+        "How much would Mia need to earn for the full $3,400?",
+        "Is the credit for other dependents refundable too?",
+        "Is the $1,700 refundable cap indexed each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00558.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the refundable portion of the child tax credit.\n\nThe child tax credit is $2,200 per qualifying child for 2026, but most of it is nonrefundable: it can reduce tax to zero and no further. For a family with little or no tax, part of it can be paid out anyway. That refundable portion is the smaller of two amounts:\n\n| Limit | Rule for 2026 | Mia |\n|---|---|---:|\n| Per-child cap | $1,700 × number of qualifying children | $3,400 |\n| Earned income limit | 15% × (earned income - $2,500) | $1,500 |\n\nThe earned income limit ties the refund to work: nothing is refundable until earnings pass $2,500, and the refundable amount grows by 15 cents for each dollar earned above that.\n\nMia's tax before credits is $0, so the nonrefundable part of her $4,400 credit is worth nothing. Her refundable portion is the lesser of $3,400 and $1,500, so $1,500. With wages of $25,000, the limit would be 15% × $22,500 = $3,375, still just under the cap. See [Child Tax Credit and Credit for Other Dependents](/reg/taxation-of-individuals/tax-computation-and-credits#child-tax-credit-and-credit-for-other-dependents).",
+      "followups": [
+        "What if Mia had three qualifying children?",
+        "Does each child need an SSN for the refundable part?",
+        "How does the earned income credit differ from this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00558.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the tentative credit.** 2 × $2,200 = $4,400.\n2. **Note the tax.** Mia's tax before credits is $0, so the nonrefundable part has nothing to offset. Only the refundable portion matters.\n3. **Compute the per-child cap.** 2 × $1,700 = $3,400.\n4. **Compute the earned income limit.** $12,500 - $2,500 = $10,000, and 15% × $10,000 = $1,500.\n5. **Take the smaller.** $1,500 is less than $3,400, so $1,500 is refundable.\n6. **Answer.** Mia receives $1,500, and the other $4,400 - $1,500 = $2,900 of the credit is lost.\n\nOn the exam, when a taxpayer owes no tax, go straight to the refundable limits and take the lesser of them.",
+      "followups": [
+        "What if Mia's wages were $30,000?",
+        "What happens to the $2,900 that is not refunded?",
+        "Does Mia's filing status affect the refundable amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00558.mcq-explain-choices": 1,
+    "MCQ-REG-00558.mcq-concept": 1,
+    "MCQ-REG-00558.mcq-steps": 1
+  }
+}

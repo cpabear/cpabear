@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01085",
+  "hash": "c5e1c84e9c68",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01085.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the finding that Note 1 says inventory is costed on FIFO while the inventory note shows a LIFO reserve. A LIFO reserve exists only for inventory costed on LIFO, so the two notes cannot both be right.\n\n**Covenant violation with a qualifying waiver; debt noncurrent.** This is consistent. Debt that is callable because of a covenant violation is current unless the lender has waived its right to demand repayment for more than one year. The note describes a qualifying waiver, so noncurrent classification agrees with it. Without the waiver, this would be an inconsistency.\n\n**January fire disclosed; no Year 2 loss recorded.** This is consistent. A fire after year-end is a condition that arose after the balance sheet date, a nonrecognized subsequent event. Disclosing it without recording a loss is the required treatment.\n\n**Probable $80,000 loss disclosed and accrued.** This is consistent. A probable, reasonably estimable loss is both accrued and disclosed. The error to look for is the opposite: a probable, estimable loss that is disclosed but not accrued.\n\n**FIFO in Note 1, LIFO reserve in the inventory note.** This is the answer. The LIFO reserve is the excess of FIFO cost over LIFO cost, and only entities that use LIFO disclose one. Either Note 1 misstates the cost flow method or the inventory note does, and the accountant must find out which and check that the inventory amounts reflect the method actually used.\n\nA good review habit: for every policy in Note 1, ask whether the numbers and the other notes reflect it.",
+      "followups": [
+        "What should next year's debt maturities tie to?",
+        "Where should depreciation expense in the PP&E note agree?",
+        "What omissions should a review of the notes look for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01085.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to review the notes against the statements, a common simulation task. The idea: the notes and the statements describe the same facts, so anything they say about the same item must agree. An inconsistency means one of them is wrong.\n\nThe rule, as the chapter lays out the review:\n\n- **Tie the numbers.** Totals in the notes should equal the related balance sheet lines, and next year's debt maturities should equal the current portion of long-term debt.\n- **Check the policies against the accounting.** If Note 1 says inventory is costed on FIFO, the inventory amounts should reflect FIFO.\n- **Look for omissions,** such as a probable, estimable loss that is disclosed but not accrued.\n- **Check classification language,** such as callable debt shown as noncurrent without a qualifying waiver.\n\nApplied to Kodiak: the covenant finding includes a qualifying waiver, so noncurrent classification is right. The January fire is a nonrecognized subsequent event, correctly disclosed and not recorded. The $80,000 probable loss is correctly accrued and disclosed. But a LIFO reserve can exist only under LIFO, so it contradicts a Note 1 that says FIFO. That is the policy check failing, and Kodiak must correct it.\n\nSee [Reviewing the Notes Against the Statements](/far/financial-statement-presentation/notes-to-financial-statements#reviewing-the-notes-against-the-statements).",
+      "followups": [
+        "What if the covenant waiver were for only six months?",
+        "How should the inventory note's total compare with the balance sheet?",
+        "Is a missing use-of-estimates statement an error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01085.mcq-explain-choices": 1,
+    "MCQ-FAR-01085.mcq-concept": 1,
+    "MCQ-FAR-01085.mcq-remember": 1
+  }
+}

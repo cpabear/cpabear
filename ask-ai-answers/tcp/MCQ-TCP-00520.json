@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00520",
+  "hash": "9a0077c3fac0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00520.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. A liquidating corporation is taxed as if it sold each distributed asset, and when the asset is subject to a liability, its value is treated as no less than the liability: $130,000 - $40,000 = $90,000.\n\n**$0.** This reasons that land worth less than its mortgage gives Kim no net value, so there is nothing to tax. Panda is still taxed as if it sold the land, and §336(b) treats the price as at least the $130,000 mortgage.\n\n**$30,000.** This counts only the $130,000 - $100,000 = $30,000 by which the mortgage exceeds the land's value. The whole $130,000 is treated as the land's value, and the gain is that amount less the $40,000 basis.\n\n**$60,000.** This uses the land's actual value: $100,000 - $40,000 = $60,000. Because Kim takes the land subject to a larger liability, its value is treated as no less than $130,000.\n\n**$90,000.** This is the answer. Under §336(a), Panda recognizes gain as if it sold the land at FMV. Under §336(b), that FMV is treated as no less than the $130,000 nonrecourse mortgage. The gain is $130,000 - $40,000 = $90,000, the same result Panda would have if the lender foreclosed on the land.\n\nKim's $150,000 stock basis and the $200,000 of cash are there to distract: they matter for Kim's own gain on her stock, not for Panda's gain on the land.",
+      "followups": [
+        "Why can't Panda avoid gain on underwater property?",
+        "What if the mortgage were only $70,000?",
+        "Does the same floor apply to a partnership liquidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00520.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a liability on distributed property affects a liquidating corporation's gain.\n\nThe idea: when a corporation distributes property in liquidation, it is taxed as if it sold the property at FMV (§336(a)). If the property carries a liability larger than its value, a sale or foreclosure would relieve the corporation of the whole liability, and the amount realized would be at least that liability. The law matches that result: when property is distributed subject to a liability, or the shareholder assumes one, its FMV is treated as no less than the liability (§336(b)). A corporation cannot dodge gain by distributing property that is underwater.\n\n| Panda's land | Amount |\n|---|---:|\n| Actual FMV | $100,000 |\n| Nonrecourse mortgage Kim takes it subject to | $130,000 |\n| Deemed FMV: the greater of the two | $130,000 |\n| Adjusted basis | (40,000) |\n| Panda's gain | $90,000 |\n\nOn the shareholder's side, the liability works the other way: Kim's amount realized under §331 is the value of what she receives less the liabilities she takes the property subject to. That affects her gain on the stock, not Panda's gain on the land. See [Liabilities in a Liquidation](/tcp/entity-tax-planning/formation-and-liquidation#liabilities-in-a-liquidation).",
+      "followups": [
+        "Why does foreclosure give the same $90,000 result?",
+        "How do liabilities work when a partnership liquidates?",
+        "Would §336(b) matter if the land were worth $200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00520.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with §336(a).** Panda is taxed as if it sold the land at its FMV.\n2. **Compare the FMV with the liability.** Actual FMV is $100,000, but Kim takes the land subject to a $130,000 mortgage.\n3. **Apply §336(b).** The FMV is treated as no less than the liability, so the deemed FMV is $130,000.\n4. **Compute the gain.** $130,000 - $40,000 basis = $90,000.\n5. **Set aside the shareholder facts.** The $200,000 of cash and Kim's $150,000 stock basis go into Kim's own gain, not Panda's.\n\nAnswer: $90,000.\n\nOn the exam, whenever distributed property carries a liability, compare the liability with the stated FMV and use the larger one as the deemed sale price.",
+      "followups": [
+        "What if the land's actual value were $160,000?",
+        "What if Kim assumed the mortgage personally instead?",
+        "Does the cash Panda distributes produce any gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00520.mcq-explain-choices": 1,
+    "MCQ-TCP-00520.mcq-concept": 1,
+    "MCQ-TCP-00520.mcq-steps": 1
+  }
+}

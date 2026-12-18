@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01311",
+  "hash": "2bc6f2325420",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01311.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the variance is reported when the purchasing manager acts. Measuring the materials price variance at purchase is the more common method and the better control.\n\n**Raw Materials carried at actual price.** This is backward. When the price variance is recorded at purchase, Raw Materials is debited at standard (actual quantity × standard price), and the difference between actual and standard cost goes to the Materials Price Variance account. Carrying all raw materials at the same standard price is part of the method's convenience.\n\n**Variances add up for materials used.** This is the advantage of measuring at use. When the price variance covers only the pounds used, the price and quantity variances add up exactly to the difference between the actual cost of the materials used and their standard cost. Measured at purchase, the price variance also covers materials still in the storeroom.\n\n**Market price kept out of the quantity variance.** That is true, but under both methods. The quantity variance is always priced at the standard price, so a change in market price cannot leak into it, whenever the price variance is measured. It is not an advantage of one method over the other.\n\n**Reported when the purchasing manager acts.** This is the answer. Kodiak holds materials for months. Measured at use, a price paid above standard would show up only as production draws the lot, long after the buyer made the decision. Measured at purchase, it is reported when the price is paid, while the purchasing manager can still respond.",
+      "followups": [
+        "What does the journal entry for a purchase look like?",
+        "When do the two methods give the same price variance?",
+        "Who answers for the materials quantity variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01311.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the timing of the materials price variance. The price variance is AQ × (AP - SP), and the AQ in it depends on when the variance is measured: the quantity purchased if it is measured at purchase, the quantity used if it is measured at use.\n\nThe two methods have different strengths:\n\n| Feature | At purchase | At use |\n|---|---|---|\n| Quantity in the formula | Purchased | Used |\n| Raw Materials carried at | Standard cost | Actual cost |\n| Main advantage | Reports the variance when the buyer acts | Variances add up to the cost difference for materials used |\n\nMeasuring at purchase is the more common method and the better control, because it reports the variance when the purchasing manager pays the price, not later when production happens to draw the materials. It also lets all raw materials be carried at standard. The quantity variance, (AQ used - SQ allowed) × SP, is the same under both methods.\n\nApplied to Kodiak: it buys in large lots and uses them over several months, so measuring at use would spread the price variance over those months and delay the signal. Measuring at purchase puts the whole variance in the month the price was paid. When purchases equal usage, the two methods give the same answer, so the choice matters most for a company like Kodiak.\n\nSee [Direct Materials Variances](/bar/business-analysis-historical/variance-analysis#direct-materials-variances).",
+      "followups": [
+        "How big is the gap between the two price variances?",
+        "Why does Raw Materials stay at standard under the purchase method?",
+        "How do I spot which method an exam question uses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01311.mcq-explain-choices": 1,
+    "MCQ-BAR-01311.mcq-concept": 1
+  }
+}

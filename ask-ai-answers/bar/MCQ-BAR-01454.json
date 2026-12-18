@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01454",
+  "hash": "1faa5e4f2c71",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01454.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 182,000 room-nights. Income elasticity gives the percentage change in quantity demanded for a given percentage change in income, so the forecast change in quantity is the elasticity times the change in income.\n\n**182,000 room-nights.** This is the answer. Quantity changes by 1.8 × -5% = -9%, so room-nights fall to 200,000 × 0.91 = 182,000. An elasticity above 1 marks a luxury, whose demand falls faster than income.\n\n**190,000 room-nights.** This assumes demand falls 5%, in step with incomes. That would be true only with an income elasticity of exactly 1. At 1.8, demand falls 1.8 times as fast as income.\n\n**194,444 room-nights.** This divides instead of multiplying: 5% ÷ 1.8 = 2.78%, and 200,000 × (1 - 0.0278) is about 194,444. Income elasticity puts the change in quantity on top, so the change in quantity is the elasticity times the change in income.\n\n**218,000 room-nights.** This moves demand up by 9%, as it would for an inferior good, whose income elasticity is negative. Cub's elasticity is positive, so falling incomes cut demand.\n\n| Income elasticity | Type of good | Demand when incomes fall 5% |\n|---|---|---|\n| 1.8 (above 1) | Luxury | Falls about 9% |\n| Between 0 and 1 | Necessity | Falls less than 5% |\n| Below 0 | Inferior | Rises |\n\nThe $250 room rate does not enter the forecast, because Cub keeps it unchanged.",
+      "followups": [
+        "How would a necessity's sales hold up in this recession?",
+        "What income elasticity would leave room-nights unchanged?",
+        "How should Cub use this forecast in its plans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01454.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how income elasticity predicts the effect of a recession on a company's sales.\n\nIn plain English, income elasticity tells you how much demand moves when buyers' incomes move. Its sign tells you whether a good is normal or inferior, and for a normal good its size tells you whether it is a necessity or a luxury.\n\nThe rule:\n\nIncome elasticity = % change in quantity demanded ÷ % change in income\n\n- Above 1: a luxury. Demand changes by a larger percentage than income, so it falls harder in a recession.\n- Between 0 and 1: a necessity. Demand falls, but by a smaller percentage than income.\n- Below 0: an inferior good. Demand rises when incomes fall.\n\nApplied to Cub: resort stays have an income elasticity of 1.8, so they are a luxury. A 5% fall in income changes quantity by 1.8 × -5% = -9%. Last year's 200,000 room-nights become 200,000 × 0.91 = 182,000, a drop of 18,000. This is why the chapter treats income elasticity as a planning tool: it tells Cub how hard a downturn will hit its sales, so it can set its staffing and borrowing accordingly. The room rate stays at $250, so it plays no part in the forecast.\n\nSee [Necessities and Luxuries](/bar/business-analysis-prospective/economic-and-market-influences#necessities-and-luxuries).",
+      "followups": [
+        "How do I compute income elasticity from past data?",
+        "Why are groceries considered a necessity?",
+        "What would happen to an inferior good's sales here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01454.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the formula.** Income elasticity = % change in quantity ÷ % change in income.\n2. **Solve for the change in quantity.** % change in quantity = 1.8 × -5% = -9%.\n3. **Apply it to last year's volume.** 200,000 × (1 - 0.09) = 200,000 × 0.91 = 182,000 room-nights.\n4. **Check the direction.** The elasticity is positive and above 1, so demand should fall, and by more than the 5% fall in income. A 9% drop fits.\n5. **Leave out the rate.** The $250 room rate does not change, so it does not enter the forecast.\n\nCub should expect 182,000 room-nights. On the exam, multiply the elasticity by the change in income; dividing is the usual slip.",
+      "followups": [
+        "What if incomes fell 8% instead?",
+        "How would Cub's room revenue change at $250 a night?",
+        "What elasticity would make the drop exactly 5%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01454.mcq-explain-choices": 1,
+    "MCQ-BAR-01454.mcq-concept": 1,
+    "MCQ-BAR-01454.mcq-steps": 1
+  }
+}

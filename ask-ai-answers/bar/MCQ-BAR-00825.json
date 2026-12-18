@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00825",
+  "hash": "298318662656",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00825.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $19,000,000. The two net asset statements must agree. The statement of changes gives ending net assets of $19,200,000, and working back through the statement of net assets: investments = net assets - other assets + liabilities = $19,200,000 - $400,000 + $200,000 = $19,000,000.\n\n**$18,600,000.** This subtracts the liabilities instead of adding them back: $19,200,000 - $400,000 - $200,000. Net assets are assets minus liabilities, so total assets are larger than net assets by what the plan owes.\n\n**$18,800,000.** This subtracts the other assets but ignores the liabilities: $19,200,000 - $400,000. Total assets must exceed net assets by the $200,000 the plan owes, so investments are $200,000 higher.\n\n**$19,000,000.** This is the answer. Ending net assets: $18,000,000 + ($700,000 + $1,300,000 + $1,500,000) - ($2,200,000 + $100,000) = $19,200,000. Total assets: $19,200,000 + $50,000 + $150,000 = $19,400,000. Investments: $19,400,000 - $300,000 - $60,000 - $40,000 = $19,000,000.\n\n**$19,400,000.** This adds back the liabilities but does not subtract the other assets, so it is total assets. The receivables and cash are assets, but they are not investments.\n\nThe $17,500,000 of accumulated plan benefits is there to distract. It is not a liability on the statement of net assets and does not enter the calculation.",
+      "followups": [
+        "What is the plan's funded status at December 31, Year 3?",
+        "Why aren't accumulated plan benefits a liability here?",
+        "Which items make up the plan's additions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00825.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the plan's two net asset statements tie together.\n\nThe idea: the statement of changes in net assets available for benefits explains how net assets moved from the start of the year to the end. Its ending balance must equal net assets on the statement of net assets at year-end. So when every other line of the statement of net assets is known, the missing one can be solved for.\n\nThe rule:\n\n- Ending net assets = beginning net assets + additions - deductions.\n- Net assets = total assets - liabilities, and accumulated plan benefits are not a liability.\n\n| Statement of changes | Amount |\n|---|---:|\n| Net assets, January 1 | $18,000,000 |\n| Additions ($700,000 + $1,300,000 + $1,500,000) | 3,500,000 |\n| Deductions ($2,200,000 + $100,000) | (2,300,000) |\n| Net assets, December 31 | $19,200,000 |\n\n| Statement of net assets | Amount |\n|---|---:|\n| Investments at fair value | To be found |\n| Other assets ($300,000 + $60,000 + $40,000) | 400,000 |\n| Liabilities ($50,000 + $150,000) | (200,000) |\n| Net assets available for benefits | $19,200,000 |\n\nInvestments = $19,200,000 + $200,000 - $400,000 = $19,000,000. The $17,500,000 of accumulated plan benefits is compared with net assets to show the funded status, but it is not on this statement. See [Statement of Net Assets Available for Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-net-assets-available-for-benefits).",
+      "followups": [
+        "How do the two net asset statements connect each year?",
+        "Why is the amount due to the broker a liability?",
+        "What if the plan had a receivable for securities sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00825.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Roll forward net assets.** Additions: $700,000 + $1,300,000 + $1,500,000 = $3,500,000. Deductions: $2,200,000 + $100,000 = $2,300,000. Ending net assets: $18,000,000 + $3,500,000 - $2,300,000 = $19,200,000.\n2. **Add back the liabilities to get total assets.** Liabilities: $50,000 + $150,000 = $200,000. Total assets: $19,200,000 + $200,000 = $19,400,000.\n3. **Subtract the other assets.** Contributions receivable, accrued interest and dividends, and cash: $300,000 + $60,000 + $40,000 = $400,000. Investments: $19,400,000 - $400,000 = $19,000,000.\n4. **Leave out the obligation.** The $17,500,000 of accumulated plan benefits is not a liability on this statement.\n\nThe answer is $19,000,000.\n\nOn the exam, when a question asks for one line of the statement of net assets, find net assets first from the statement of changes, then work backward: add the liabilities and subtract the other assets.",
+      "followups": [
+        "What if the broker had been paid before year-end?",
+        "Are employer contributions recorded on the accrual basis?",
+        "How are investments shown by type on this statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00825.mcq-explain-choices": 1,
+    "MCQ-BAR-00825.mcq-concept": 1,
+    "MCQ-BAR-00825.mcq-steps": 1
+  }
+}

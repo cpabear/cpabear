@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00875",
+  "hash": "3bd0c6ae3d27",
+  "answers": [
+    {
+      "id": "MCQ-REG-00875.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,025,000. State B apportions 27.5% of Grizzly's $3,000,000 of business income, or $825,000, and adds the $200,000 of nonbusiness rent from the building located in State B: $825,000 + $200,000 = $1,025,000.\n\n**$825,000.** This is the apportioned business income alone. The rent from the State B office building is nonbusiness income allocated entirely to State B, where the building sits, so it must be added.\n\n**$893,750.** This apportions all $3,250,000 of income, rent and dividends included: 27.5% × $3,250,000 = $893,750. Nonbusiness income is allocated to one state, not apportioned.\n\n**$900,000.** This weights the three factors equally: (20% + 10% + 40%) ÷ 3 = 23.33%, and 23.33% × $3,000,000 = $700,000, plus the $200,000 of rent. State B double-weights sales, so the sales ratio counts twice and the sum is divided by four.\n\n**$1,025,000.** This is the answer. The ratios are property $2,000,000 ÷ $10,000,000 = 20%, payroll $600,000 ÷ $6,000,000 = 10%, and sales $8,000,000 ÷ $20,000,000 = 40%. The apportionment percentage is (20% + 10% + 40% + 40%) ÷ 4 = 27.5%, so State B's business income is 27.5% × $3,000,000 = $825,000, and the $200,000 of rent is added to it.\n\nThe $50,000 of nonbusiness dividends goes to State A, Grizzly's commercial domicile, so State B taxes none of it.",
+      "followups": [
+        "What if the rental building were in State A?",
+        "Why does double-weighting sales raise State B's share here?",
+        "What if Grizzly were commercially domiciled in State B?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00875.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the full computation of state taxable income: apportion the business income, then add the nonbusiness income allocated to the state.\n\nIn plain English, a state taxes two pieces of a multistate corporation's income. It takes a formula share of the business income, which is earned across many states, and it takes all of any nonbusiness income that UDITPA assigns to it.\n\n| Piece | Rule | Grizzly's State B amount |\n|---|---|---:|\n| Business income | Apportioned by State B's formula | 27.5% × $3,000,000 = $825,000 |\n| Nonbusiness rent from real property | Allocated to the state where the property is located | $200,000 |\n| Nonbusiness dividends | Allocated to the commercial domicile, State A | $0 |\n| State B taxable income | | $1,025,000 |\n\nState B's formula double-weights sales: the sales ratio counts twice and the sum of the four is divided by four. Grizzly's ratios are 20% for property, 10% for payroll, and 40% for sales, so the percentage is (20% + 10% + 40% + 40%) ÷ 4 = 27.5%.\n\nThe rent comes from an office building in State B, so all of it is allocated to State B. The dividends go to State A, Grizzly's commercial domicile. See [Computing state taxable income](/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income).",
+      "followups": [
+        "What would State A's taxable income include?",
+        "How is the property factor valued?",
+        "What if State B used a single sales factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00875.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the three ratios.** Property: $2,000,000 ÷ $10,000,000 = 20%. Payroll: $600,000 ÷ $6,000,000 = 10%. Sales: $8,000,000 ÷ $20,000,000 = 40%.\n2. **Apply the double-weighted formula.** (20% + 10% + 40% + 40%) ÷ 4 = 110% ÷ 4 = 27.5%.\n3. **Apportion the business income.** 27.5% × $3,000,000 = $825,000.\n4. **Allocate the nonbusiness income.** The $200,000 of rent goes to State B, where the building is located. The $50,000 of dividends goes to State A, the commercial domicile.\n5. **Add State B's allocated income.** $825,000 + $200,000 = $1,025,000.\n\nThe answer is $1,025,000.\n\nOn the exam, keep nonbusiness income out of the apportionment base, then add only the items allocated to the state you are computing.",
+      "followups": [
+        "What if Grizzly's State B sales were $10,000,000?",
+        "What if the dividends were business income?",
+        "What if Grizzly's State B payroll were $1,200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00875.mcq-explain-choices": 1,
+    "MCQ-REG-00875.mcq-concept": 1,
+    "MCQ-REG-00875.mcq-steps": 1
+  }
+}

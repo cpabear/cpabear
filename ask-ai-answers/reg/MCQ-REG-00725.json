@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00725",
+  "hash": "3a2aba69b23a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00725.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000: the land's $30,000 adjusted basis plus Jordan's 20% share of the nonrecourse mortgage, $20,000.\n\n**$30,000.** This stops at the land's basis and leaves out partnership liabilities. Every partner's outside basis includes a share of them, and a limited partner shares nonrecourse debt.\n\n**$40,000.** This takes 20% of the $50,000 recourse loan, $10,000, and none of the mortgage: the reverse of the rules. Jordan bears no risk on the recourse loan, while the nonrecourse mortgage is shared by profit shares.\n\n**$50,000.** This is the answer. The contribution is tax free, so Jordan's basis starts with the land's $30,000 adjusted basis, not its $70,000 fair market value. The $50,000 recourse loan goes entirely to the general partner, the only one liable for it. The $100,000 nonrecourse mortgage is shared by profit shares: 20% × $100,000 = $20,000. $30,000 + $20,000 = $50,000.\n\n**$60,000.** This takes 20% of both liabilities: 20% × ($100,000 + $50,000) = $30,000, added to the $30,000 basis of the land. Recourse debt is allocated to the partners who bear the economic risk of loss, and Jordan, as a limited partner, bears none.\n\nThe land's $70,000 fair market value is there to distract. Sun Bear also takes the land at Jordan's $30,000 basis.",
+      "followups": [
+        "What if the mortgage were recourse debt instead?",
+        "Does Jordan recognize any of the land's $40,000 appreciation?",
+        "What if Jordan had guaranteed the bank loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00725.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the formation rules with the liability rules for a limited partner.\n\nFirst, formation. Contributing property for a partnership interest is generally tax free, and basis carries over: Jordan's outside basis starts with the land's $30,000 adjusted basis, and Sun Bear takes the land at $30,000. The $70,000 fair market value does not enter either basis.\n\nSecond, liabilities. Every partner's outside basis includes a share of partnership liabilities, but the two kinds are shared differently:\n\n| Liability | Who shares it | Jordan's share |\n|---|---|---:|\n| $50,000 recourse bank loan | Partners bearing the economic risk of loss, here only the general partner | $0 |\n| $100,000 nonrecourse mortgage | All partners, by profit shares | 20% × $100,000 = $20,000 |\n\nA limited partner is not personally liable for recourse debt he has not guaranteed, so none of the bank loan is his. No partner bears the risk on nonrecourse debt, so even a limited partner shares it.\n\nJordan's outside basis is $30,000 + $20,000 = $50,000. That is why the answer is $50,000. See [Basis and liabilities](/reg/taxation-of-entities/limited-partnership#basis-and-liabilities).",
+      "followups": [
+        "Would Jordan's mortgage share also count as at risk?",
+        "What if Sun Bear repaid half the mortgage?",
+        "What is the general partner's share of the liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00725.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the land's adjusted basis.** $30,000. The contribution is tax free, and the $70,000 fair market value plays no part. The land carries no debt, so nothing is subtracted.\n2. **Allocate the recourse loan.** Only the general partner is liable, so all $50,000 goes to the general partner. Jordan's share is $0.\n3. **Allocate the nonrecourse mortgage.** It is shared by profit shares: 20% × $100,000 = $20,000.\n4. **Add.** $30,000 + $20,000 = $50,000.\n\nJordan's outside basis is $50,000.\n\nOn the exam, in a limited partnership question, sort the liabilities into recourse and nonrecourse before multiplying by anyone's percentage.",
+      "followups": [
+        "What if Jordan's interest were 40%?",
+        "What if Jordan had contributed $30,000 of cash instead?",
+        "What is Sun Bear's basis in the contributed land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00725.mcq-explain-choices": 1,
+    "MCQ-REG-00725.mcq-concept": 1,
+    "MCQ-REG-00725.mcq-steps": 1
+  }
+}

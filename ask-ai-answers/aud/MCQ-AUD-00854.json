@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00854",
+  "hash": "9eba57401332",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00854.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to withdraw or disclaim, and reconsider its other representations. AS 2201 treats a failure to obtain the required representations as a limitation on the scope of the audit, and in an audit of internal control that leaves only two choices.\n\n**A qualified opinion because of the scope limitation.** There is no qualified opinion on internal control. A scope limitation in that audit leads to withdrawal or a disclaimer, which is stricter than in an audit of the financial statements alone.\n\n**An adverse opinion, because a material weakness must exist.** An adverse opinion responds to a material weakness, and the refusal does not establish one. What it does is limit the scope of the audit: the auditor cannot know whether management found deficiencies and kept them back.\n\n**An unmodified opinion, since its tests found no material weakness.** The auditor's tests do not replace the required representation. Management may have identified deficiencies the tests did not reach, and by refusing to represent that it disclosed them all, management leaves that question open.\n\n**Withdraw or disclaim, and reconsider its other representations.** This is the answer. The refusal is a scope limitation, so the auditor withdraws from the engagement or disclaims an opinion on internal control. It also evaluates what the refusal means for its ability to rely on management's other representations, including those obtained in the audit of the financial statements.\n\nManagement's conclusion that internal control is effective, and the clean test results, are there to make an unmodified opinion look safe. Neither fills the gap the refusal leaves.",
+      "followups": [
+        "How does the refusal affect the financial statement opinion?",
+        "Why is there no qualified opinion on internal control?",
+        "What other representations does AS 2201 require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00854.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when management refuses a required representation in an integrated audit.\n\nAmong the representations AS 2201 adds is that management has disclosed to the auditor all deficiencies in internal control it identified, separately identifying significant deficiencies and material weaknesses. Management works with its controls every day, and the auditor tests only part of them. If management will not say it has shared everything it found, the auditor cannot tell whether a known deficiency, perhaps a material weakness, is being held back.\n\nThe response in an audit of internal control is stricter than for the financial statements:\n\n| Audit of an issuer | Effect of a refused representation |\n|---|---|\n| Financial statements (AS 2805) | A scope limitation that precludes an unqualified opinion; ordinarily a disclaimer or withdrawal, though a qualified opinion may be appropriate depending on the representation and the circumstances |\n| Internal control (AS 2201) | A scope limitation that leaves only withdrawal or a disclaimer; no qualified opinion is available |\n\nThe auditor also evaluates what the refusal means for its ability to rely on management's other representations.\n\nGrizzly's management concluded that its internal control is effective, and the auditor's tests found no material weakness, but neither result answers what management may know and refused to disclose. So the auditor withdraws or disclaims an opinion on internal control, and reconsiders management's other representations, including those for the financial statements. See [Representations in an Integrated Audit](/aud/completing-the-audit-and-reporting/written-representations#representations-in-an-integrated-audit).",
+      "followups": [
+        "Which deficiencies must management identify separately?",
+        "When would an adverse opinion on internal control apply?",
+        "Does the refusal call management's integrity into question?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00854.mcq-explain-choices": 1,
+    "MCQ-AUD-00854.mcq-concept": 1,
+    "MCQ-AUD-00854.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01857",
+  "hash": "6cbf28b34aae",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01857.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to trace 25 selected invoices' dates to their aging categories. A finding in an agreed-upon procedures report must be a fact that another practitioner would reach by doing the same procedure, and only a specific procedure produces such a fact.\n\n**Review the aged trial balance for reasonableness.** Reasonableness is a judgment. Two practitioners could review the same trial balance and come away with different views, and the finding could only be something like \"the balances appear reasonable,\" wording the chapter says an agreed-upon procedures report avoids because it implies assurance.\n\n**Evaluate whether the allowance for credit losses is adequate.** Deciding that an allowance is adequate is a conclusion about the subject matter. An agreed-upon procedures engagement gives no opinion or conclusion; users draw their own from the findings.\n\n**Trace 25 selected invoices' dates to their aging categories.** This is the answer. The procedure tells the practitioner exactly what to do, and the result is a fact: either every date agrees with its aging category, reported as \"We found no exceptions,\" or some do not, and each exception is described. The chapter's sample does this in procedure 3, reporting invoices 3318 and 3402 as misaged.\n\n**Obtain an understanding of Sun Bear's credit approval policies.** An understanding is not a result that can be stated as a finding. Nothing about it could be reproduced by another practitioner and reported as a fact.\n\nThe $410,000 of receivables and the 260 customers set the scene but do not affect which procedure is properly worded.",
+      "followups": [
+        "Who agrees that the procedures are appropriate?",
+        "Must the report be restricted to First Den Bank?",
+        "How should the report describe the two misaged invoices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01857.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the kind of findings an agreed-upon procedures report presents, and what that means for how the procedures are written.\n\nThe idea: in an agreed-upon procedures engagement the practitioner gives no assurance. The engaging party agrees to the procedures, the practitioner performs them, and the report lists what was found. Users draw their own conclusions. That only works if the findings are facts, not the practitioner's opinions in disguise.\n\nThe rule: each finding states a fact that another practitioner would reach by performing the same procedure, such as \"We found no exceptions\" or a specific description of each exception. The report never says that amounts are \"fairly stated\" or \"accurate,\" and it avoids vague wording such as \"nothing came to our attention\" or \"we noted the amounts were reasonable,\" because those imply assurance. A procedure that asks for a judgment, a conclusion, or a general review cannot produce that kind of finding.\n\nApplied to Sun Bear: tracing the dates of 25 selected invoices to their aging categories yields a factual result, either no exceptions or a list of specific ones, like the two misaged invoices in the chapter's sample. Reviewing for reasonableness, judging the adequacy of the allowance, and obtaining an understanding of credit policies would all lead to judgments that the engagement does not give.\n\nThe sample report and the discussion of its findings are in [Agreed-Upon Procedures Report](/aud/attestation-and-review-engagements/sample-accountant-reports#agreed-upon-procedures-report).",
+      "followups": [
+        "Of whom must Honeycomb & Hollow be independent?",
+        "Can the bank share the report with another lender?",
+        "Must the report list exceptions below a certain amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01857.mcq-explain-choices": 1,
+    "MCQ-AUD-01857.mcq-concept": 1
+  }
+}

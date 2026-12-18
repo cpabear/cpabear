@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00693",
+  "hash": "542f34f7cab2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00693.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,000. Market X is Polar's principal market, so fair value uses its price, less only the cost to transport the commodity there: ($50 - $2) × 1,000 = $48,000.\n\n**$45,000.** This deducts the transaction costs as well as the transport costs: ($50 - $3 - $2) × 1,000 = $45,000. Transaction costs, such as commissions, belong to the sale, not to the commodity, so they are never deducted in measuring fair value.\n\n**$47,000.** This deducts the $3 transaction cost instead of the $2 transport cost: ($50 - $3) × 1,000 = $47,000. It is the other way around: transport cost is deducted because location is a characteristic of the asset.\n\n**$48,000.** This is the answer: Market X's $50 price less the $2 transport cost, times 1,000 units.\n\n**$55,000.** This uses Market Y: ($56 - $1) × 1,000 = $55,000. Market Y would leave Polar more after all costs, $56 - $4 - $1 = $51 a unit against $50 - $3 - $2 = $45 in Market X, but that comparison matters only when there is no principal market. When a principal market exists, its price is used even if a better price is available elsewhere.\n\nMarket Y's figures are there to distract. Once the stem names Market X as the principal market, Market Y's price and costs play no part.",
+      "followups": [
+        "What if neither market were Polar's principal market?",
+        "Why are transport costs deducted but commissions are not?",
+        "Does the principal market rule apply to liabilities too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00693.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which market's price fair value uses, and which costs come out of that price.\n\n**Which market.** Fair value is measured using the price in one market:\n\n1. The **principal market**, the one with the greatest volume and level of activity for the asset. If one exists, its price is used, even if another market offers a better price.\n2. The **most advantageous market**, used only when there is no principal market: the market that leaves the most after transaction and transport costs.\n\n**Which costs.** The two kinds of costs are treated differently:\n\n| Cost | Used to choose the most advantageous market? | Deducted in measuring fair value? |\n|---|---|---|\n| Transaction costs | Yes | No: they belong to the sale |\n| Transport costs | Yes | Yes: location is a characteristic of the asset |\n\nPolar has a principal market, Market X, so there is no search for a better one. Market Y's higher price ($56) and its better net proceeds ($51 a unit against $45) do not matter. Fair value is Market X's price less transport costs only: ($50 - $2) × 1,000 = $48,000. See [Principal Market vs. Most Advantageous Market](/far/special-topics-and-transactions/fair-value-measurement#principal-market-vs-most-advantageous-market).",
+      "followups": [
+        "How is the most advantageous market chosen?",
+        "What counts as a transaction cost?",
+        "Why does location count as a characteristic of the asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00693.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the market.** The stem names Market X as the principal market, the one with the greatest volume and level of activity. With a principal market, Polar uses its price and does not compare markets.\n2. **Start from the quoted price.** Market X quotes $50 a unit.\n3. **Deduct transport costs.** Location is a characteristic of the asset, so the $2 cost to get the commodity to Market X comes out: $50 - $2 = $48 a unit.\n4. **Leave transaction costs out of it.** The $3 transaction cost belongs to the sale, not the commodity, so it is not deducted.\n5. **Multiply by the units.** $48 × 1,000 = $48,000.\n\nThe answer is $48,000.\n\nOn the exam, look for the words \"principal market\" or \"greatest volume\" before computing net proceeds. If a principal market exists, comparing markets is a distraction.",
+      "followups": [
+        "What would fair value be if Market Y were principal?",
+        "How do I find each market's net proceeds?",
+        "Does the $3 commission ever affect the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00693.mcq-explain-choices": 1,
+    "MCQ-FAR-00693.mcq-concept": 1,
+    "MCQ-FAR-00693.mcq-steps": 1
+  }
+}

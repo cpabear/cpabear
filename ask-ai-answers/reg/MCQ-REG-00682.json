@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00682",
+  "hash": "0723613abe52",
+  "answers": [
+    {
+      "id": "MCQ-REG-00682.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,652. Net earnings from self-employment are $80,000 × 92.35% = $73,880, self-employment tax is $73,880 × 15.3% = $11,304, and Marcus deducts half of it, $5,652, as an adjustment to income.\n\n**$5,228.** This subtracts the $6,000 of health insurance before computing the tax: ($80,000 - $6,000) × 92.35% × 15.3% ÷ 2. The self-employed health insurance deduction is an adjustment to income, and adjustments to income do not reduce net earnings from self-employment, which start from Schedule C net profit.\n\n**$5,652.** This is the answer: $11,304 ÷ 2.\n\n**$6,120.** This applies 15.3% to the full $80,000 and halves it: $80,000 × 15.3% ÷ 2. SE tax is computed on 92.35% of net profit, which stands in for the deduction an employer gets for its half of the payroll taxes.\n\n**$11,304.** This is the whole self-employment tax. Marcus owes all of it, but only half is deductible as an adjustment to income.\n\nThe $184,500 wage base does not limit anything here: $73,880 is well under it, so the full 12.4% Social Security rate applies along with the 2.9% Medicare rate.",
+      "followups": [
+        "What if Marcus's net profit were $250,000?",
+        "Does the half-SE-tax deduction reduce his QBI?",
+        "When does the 0.9% additional Medicare tax apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00682.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how self-employment tax is figured and what reduces it.\n\nA sole proprietor pays self-employment (SE) tax as the owner's version of both halves of Social Security and Medicare, the employer's and the employee's. The computation:\n\n1. Start with Schedule C net profit.\n2. Multiply by 92.35% to get net earnings from self-employment.\n3. Apply 12.4% Social Security, up to the wage base, and 2.9% Medicare, with no cap.\n4. Deduct half of the SE tax as an adjustment to income on Schedule 1.\n\nThe order matters. Net earnings from self-employment start from Schedule C net profit, so only expenses on Schedule C reduce SE tax. Adjustments to income, such as the self-employed health insurance deduction and the half-SE-tax deduction itself, come later on the return and do not reduce it.\n\n| Step | Amount |\n|---|---:|\n| Schedule C net profit | $80,000 |\n| × 92.35% = net earnings from self-employment | 73,880 |\n| × 15.3% = SE tax (under the $184,500 wage base) | 11,304 |\n| ÷ 2 = deduction for half of SE tax | $5,652 |\n\nThe $6,000 of health insurance lowers Marcus's AGI but plays no part in this computation. See [Self-Employment Tax](/reg/taxation-of-entities/sole-proprietorship#self-employment-tax).",
+      "followups": [
+        "Why does the computation use 92.35% of net profit?",
+        "How does an S corporation owner avoid some of this tax?",
+        "Would a home office deduction lower Marcus's SE tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00682.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net profit.** $80,000 from Schedule C. The health insurance is an adjustment to income, so it does not reduce this figure.\n2. **Find net earnings from self-employment.** $80,000 × 92.35% = $73,880.\n3. **Check the wage base.** $73,880 is under $184,500, and Marcus had no wages, so all of it takes the full 15.3%.\n4. **Compute SE tax.** $73,880 × 15.3% = $11,304.\n5. **Take half.** $11,304 ÷ 2 = $5,652.\n\nOn the exam, apply 92.35% before 15.3%, and do not subtract any adjustment to income from net profit first. Both slips have their own wrong choice in this question.",
+      "followups": [
+        "What if Marcus also earned $150,000 of wages?",
+        "How does the half-SE-tax deduction affect Marcus's AGI?",
+        "Which form does Marcus use to compute SE tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00682.mcq-explain-choices": 1,
+    "MCQ-REG-00682.mcq-concept": 1,
+    "MCQ-REG-00682.mcq-steps": 1
+  }
+}

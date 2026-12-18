@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01170",
+  "hash": "828e2b0d4bdc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01170.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an unmodified opinion, since other evidence filled the gap. A scope limitation exists only when the service auditor cannot obtain sufficient appropriate evidence and other procedures do not fill the gap.\n\n**An unmodified opinion, since other evidence filled the gap.** This is the answer. The lost tickets created a problem the service auditor solved: the code repository's deployment history and the change advisory board's minutes recorded every production change for January through April. With sufficient appropriate evidence that the disclosure of changes is complete, and the rest of the description meeting the criteria, nothing calls for a modification.\n\n**A qualified opinion for the possible effects of the lost tickets.** This treats lost records as an automatic scope limitation. A qualification for possible effects is for evidence the service auditor could not obtain by other means, when the possible effects could be material but are confined. Here it obtained the evidence.\n\n**A qualified opinion stating that changes were omitted.** This treats the situation as a known misstatement. The service auditor found no omitted change, so there is nothing to describe as omitted.\n\n**A disclaimer of opinion, since the original records are gone.** A disclaimer is for a scope limitation whose possible effects could be both material and pervasive. There is no limitation here at all, let alone a pervasive one.\n\n| Situation | Opinion on the description |\n|---|---|\n| Records missing, but other evidence suffices | Unmodified (no limitation) |\n| Evidence unobtainable, possible effects material but confined | Qualified for the possible effects |\n| Evidence unobtainable, possible effects material and pervasive | Disclaimer |\n\nThe number of customers does not affect the answer.",
+      "followups": [
+        "What if the board's minutes covered only February and March?",
+        "How does a scope limitation differ from a misstatement?",
+        "What if management had refused to show the change tickets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01170.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between missing records and a scope limitation on the description.\n\nThe idea: a misstatement is a known difference between the description and the criteria. A scope limitation is an unknown: evidence the service auditor cannot get, so it cannot tell whether a disclosure is complete. Lost records are not automatically a limitation, because the service auditor first looks for other evidence.\n\nThe rule: when the service auditor cannot obtain sufficient appropriate evidence about part of the description and other procedures do not fill the gap, it considers how far the possible effects reach. If they could be material but are confined to a specific part of the description, it expresses a qualified opinion for the possible effects. If they could be both material and pervasive, it disclaims an opinion. When management imposes the limitation, the service auditor also considers withdrawing, where law or regulation permits.\n\nApplied here: a storage failure destroyed four months of change tickets, so the service auditor could not use them to check whether the one significant change the description reports was the only one. But the deployment history and the board's minutes together record every production change for those months, and they gave the service auditor sufficient appropriate evidence that no other significant change occurred. The gap was filled, so there is no limitation. Since the rest of the description meets the criteria, the opinion on the description is unmodified.\n\nSee [Scope Limitations on the Description](/isc/soc-engagements/evaluating-the-system-description#scope-limitations-on-the-description).",
+      "followups": [
+        "When would the service auditor disclaim an opinion instead?",
+        "Why consider withdrawal when management imposes the limitation?",
+        "Can a scope limitation lead to an adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01170.mcq-explain-choices": 1,
+    "MCQ-ISC-01170.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01220",
+  "hash": "8722be5ff5b5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01220.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The report date; the report date.\" The date on the service auditor's report marks how far its responsibility for events runs, and management's written representations carry the same date.\n\n**The report date; the report date.** This is the answer. Honeycomb & Hollow considers subsequent events up to September 9, Year 2, and Kodiak's written representations are dated September 9 too, so they reach right up to the end of the service auditor's work.\n\n**The end of the period; the report date.** The representation half is right, but the end of the period, June 30, sets what the report covers, not how far the service auditor's responsibility for events runs. Events after June 30 and up to September 9 can still matter, for example one that reveals a condition that existed during the period.\n\n**The end of the period; the end of the period.** Both halves stop too early. Representations dated June 30 would leave a gap of more than two months before the report date, during which the service auditor was still gathering evidence.\n\n**The date the tests ended; the report date.** Finishing the tests on August 28 does not end the service auditor's responsibility. Evidence was still arriving until September 9, when management delivered its final description and assertion, and events in between are considered.\n\nThe October 1 date, when Kodiak starts sending out the report, plays no part. The report date was set by when the service auditor had sufficient appropriate evidence, and it fixes both answers.",
+      "followups": [
+        "What is the earliest date the report could bear?",
+        "Why is the test completion date too early?",
+        "How does the period end differ from the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01220.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the service auditor's report is dated and what the date means.\n\nThe idea: the report date is the point up to which the service auditor stands behind its work. Anything it learns up to that date can affect the report, and management's representations must reach that far too, or there would be a gap between what management confirmed and what the service auditor relied on.\n\nThe rule: the service auditor considers subsequent events up to the report date, and management's written representations carry the same date. The report is dated no earlier than the date on which the service auditor has obtained sufficient appropriate evidence to support its opinion, including management's final description and written assertion, the completed tests, and its review of its own documentation. Two other dates are easy to confuse with the report date: the end of the period, which sets what the report covers, and the date the tests are finished, which is too early if management's final description or assertion arrives later.\n\nApplied here: Kodiak's period ended June 30, Year 2, the tests ended August 28, and the final description and signed assertion arrived September 9, the report date. Subsequent events are considered through September 9, and the representations are dated September 9.\n\nSee [Dating the Report](/isc/soc-engagements/reporting-on-soc-engagements#dating-the-report) for Bear Co.'s example.",
+      "followups": [
+        "Could the report be dated September 1?",
+        "Does the period end limit what the opinion covers?",
+        "Why must the final assertion arrive before the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01220.mcq-explain-choices": 1,
+    "MCQ-ISC-01220.mcq-concept": 1
+  }
+}

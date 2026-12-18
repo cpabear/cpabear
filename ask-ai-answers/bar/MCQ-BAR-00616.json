@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00616",
+  "hash": "3a302f2d1d36",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00616.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Under U.S. GAAP the noncontrolling interest is measured at fair value, so goodwill includes a portion attributable to it: the NCI's fair value less its share of the identifiable net assets, $350,000 - 25% × $1,240,000 = $350,000 - $310,000 = $40,000.\n\n**$0.** This treats all of the goodwill as Polar's, which happens when the NCI is measured at its proportionate share of the identifiable net assets, a method IFRS permits. U.S. GAAP requires fair value, so goodwill includes a noncontrolling portion.\n\n**$40,000.** This is the answer.\n\n**$77,500.** This splits total goodwill by ownership: 25% × $310,000. Total goodwill is ($1,200,000 + $350,000) - $1,240,000 = $310,000, but Polar paid $16 a share and the NCI's shares are worth $14, so goodwill is not shared 75% and 25%. Each party's portion is its own fair value less its share of the net assets.\n\n**$90,000.** This values the NCI's 25,000 shares at the $16 Polar paid: 25,000 × $16 = $400,000, and $400,000 - $310,000 = $90,000. Polar's price includes a premium for control that the noncontrolling shares do not carry.\n\nPolar's portion is $1,200,000 - 75% × $1,240,000 = $1,200,000 - $930,000 = $270,000, and $270,000 + $40,000 = $310,000.",
+      "followups": [
+        "What is the total goodwill Polar recognizes?",
+        "Where does the NCI appear in the balance sheet?",
+        "What if both groups paid $16 a share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00616.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests full goodwill: how goodwill is shared between the parent and the noncontrolling interest.\n\nThe idea: Polar controls Kodiak with 75%, so it records 100% of Kodiak's identifiable assets and liabilities and records the 25% it does not own as a noncontrolling interest in equity. U.S. GAAP measures that NCI at its acquisition-date fair value, usually from the market price of the shares Polar did not buy. Because the NCI comes in at fair value rather than at its share of the net assets, part of the goodwill belongs to it. This is often called full goodwill.\n\nThe rule: each party's goodwill is its own fair value less its share of the identifiable net assets.\n\n| | Polar (75%) | NCI (25%) | Total |\n|---|---:|---:|---:|\n| Fair value | $1,200,000 | $350,000 | $1,550,000 |\n| Share of $1,240,000 net assets | (930,000) | (310,000) | (1,240,000) |\n| Goodwill | $270,000 | $40,000 | $310,000 |\n\nWhy not 75% and 25%? Polar paid $16 a share, which includes a premium for control, while the noncontrolling shares trade at $14. The premium is Polar's alone, so Polar's portion of goodwill is larger than its ownership share. See [Noncontrolling Interest](/bar/technical-accounting-combinations-and-reporting/business-combinations#noncontrolling-interest).",
+      "followups": [
+        "How would IFRS's proportionate method change goodwill?",
+        "Why might NCI shares be worth less per share?",
+        "What entry records this acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00616.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the NCI's fair value.** 25,000 shares × $14 = $350,000. Do not use Polar's $16.\n2. **Find the NCI's share of the identifiable net assets.** 25% × $1,240,000 = $310,000.\n3. **Compute the NCI's goodwill.** $350,000 - $310,000 = $40,000.\n4. **Check against the total.** Total goodwill: ($1,200,000 + $350,000) - $1,240,000 = $310,000. Polar's portion: $1,200,000 - 75% × $1,240,000 = $270,000. $270,000 + $40,000 = $310,000.\n\nThe answer is $40,000.\n\nOn the exam, do not split goodwill by ownership percentage. Compute each party's portion from its own fair value.",
+      "followups": [
+        "What if the NCI's fair value were $310,000?",
+        "What if Kodiak's net assets were worth $1,600,000?",
+        "How would a previously held interest change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00616.mcq-explain-choices": 1,
+    "MCQ-BAR-00616.mcq-concept": 1,
+    "MCQ-BAR-00616.mcq-steps": 1
+  }
+}

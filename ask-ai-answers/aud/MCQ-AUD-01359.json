@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01359",
+  "hash": "a45a92ae1335",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01359.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to concentrate on the risks that could lead to a material misstatement. Business risk is broader than the risk of material misstatement, so the auditor is not responsible for identifying or assessing every business risk, only for those that could reach the financial statements.\n\n**Concentrate on risks that could lead to a material misstatement.** This is the answer. Grizzly's list is useful raw material, but the auditor filters it. The largest customer's financial difficulty is a clear example: the customer owes Grizzly $2 million at year-end, so the allowance for credit losses may be understated.\n\n**Assess each risk, since the auditor must identify all business risks.** The auditor has no such responsibility. Many business risks never reach the statements, and assessing all 40 would not make the audit better.\n\n**Treat each risk as a risk of material misstatement.** This makes the two terms the same, but business risk is the broader one. It includes the risk of material misstatement, but much of it, such as the founder's retirement in five years, may matter to the business without creating any risk of misstatement in the Year 2 statements.\n\n**Consider only risks with an immediate effect on this year's statements.** This is too narrow. Some business risks have a longer-term effect that still matters to the audit. A shrinking customer base combined with a weak economy, for example, may eventually raise substantial doubt about the entity's ability to continue as a going concern.\n\nThe board's approval of the report in October does not change how the auditor uses it.",
+      "followups": [
+        "How does a customer's bankruptcy affect the allowance?",
+        "Why isn't the auditor responsible for all business risks?",
+        "What business risks come with expanding into new countries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01359.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between business risk and the risk of material misstatement.\n\n**The idea.** A business faces many threats to its plans, and most have nothing to do with whether its financial statements are right. The auditor is not the entity's risk manager. It looks at business risks through one lens: could this make the statements materially wrong?\n\n**The rule.** Business risks are conditions, events, or actions that could keep the entity from achieving its objectives or carrying out its strategies. Business risk is broader than the risk of material misstatement: it includes that risk, but many business risks never reach the statements, so the auditor is not responsible for identifying or assessing all of them. The auditor's interest is in the business risks that could lead to a material misstatement, whether their effect is immediate or longer-term, such as conditions that may eventually raise going concern doubts.\n\n**Applied here.** Grizzly's report lists 40 business risks. The auditor works through them for the ones that could reach the statements. The troubled customer's $2 million balance bears directly on the allowance for credit losses. The founder's retirement in five years may matter to the business but creates no risk of misstatement in the Year 2 statements.\n\nSee [Business Risks and Risks of Material Misstatement](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#business-risks-and-risks-of-material-misstatement).",
+      "followups": [
+        "How does a strategy like rapid expansion create business risks?",
+        "What longer-term effects of business risk matter to the audit?",
+        "Where do objectives and strategies fit among internal factors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01359.mcq-explain-choices": 1,
+    "MCQ-AUD-01359.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01033",
+  "hash": "460c7aac6b48",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01033.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is blocking the clerks' computers from running PowerShell. Fileless malware writes no program file and works through scripting tools already on the computer, so the defense has to limit or watch that behavior rather than scan files.\n\n**Daily signature-based antivirus scans of each computer's files.** This is the control fileless malware is built to beat. It runs in memory and writes no program file to disk, so a scan of files for known signatures finds nothing to flag, whether it runs daily or hourly.\n\n**Blocking the clerks' computers from running PowerShell.** This is the answer. Limits on who may run scripting tools are one of the chapter's defenses against fileless malware. The malware Kodiak fears runs through PowerShell, and the clerks, who never write scripts, lose nothing when it is blocked.\n\n**Restarting every computer automatically each night.** A restart does clear fileless malware from memory, which makes this choice tempting. But the malware can do its work during the day before the restart, and attackers often add a scheduled task or a registry setting that starts it again afterward.\n\n**Keeping weekly backups of each computer's files.** Backups help Kodiak recover files after a loss. They do nothing to stop code from running in memory and sending data out, and the files themselves may never be touched.\n\nThe full-disk encryption in the facts protects data on a lost or stolen computer and plays no part against malware running on a computer in use. The chapter's other defenses, endpoint detection and response tools that flag unusual use of scripting tools and logging of the commands they run, would complement the block.",
+      "followups": [
+        "How does endpoint detection and response spot fileless malware?",
+        "Why can't antivirus software find a logic bomb?",
+        "What controls over program changes stop logic bombs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01033.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests fileless malware and why its defenses look at behavior rather than files.\n\nThe idea: traditional antivirus software works like a wanted poster. It scans files and compares them with signatures of known malware. Fileless malware gives it nothing to look at, because it never writes a program file to disk. It runs in memory and uses tools the operating system already has, such as PowerShell, which administrators use every day.\n\nThe rule: the defenses against fileless malware watch and limit behavior. The chapter names three: endpoint detection and response (EDR) tools that flag unusual use of scripting tools, limits on who may run those tools, and logging of the commands they run. A restart clears the malware from memory, but attackers often add a scheduled task or a registry setting that starts it again, so restarts are not a defense.\n\nApplied to Kodiak: the clerks use email, spreadsheets, and the ERP system, and none of them writes scripts. That makes the second defense easy and cheap. Blocking PowerShell on their computers takes away the tool the malware needs without getting in the way of anyone's work. More frequent file scans would still find nothing, nightly restarts would be undone by a scheduled task, and backups and disk encryption protect against other risks entirely.\n\nSee [Logic Bombs and Fileless Malware](/isc/security/threats-and-attacks#logic-bombs-and-fileless-malware).",
+      "followups": [
+        "Why do attackers add scheduled tasks to fileless malware?",
+        "Who usually plants a logic bomb?",
+        "How is fileless malware different from a rootkit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01033.mcq-explain-choices": 1,
+    "MCQ-ISC-01033.mcq-concept": 1
+  }
+}

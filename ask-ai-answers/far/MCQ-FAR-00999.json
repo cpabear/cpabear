@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00999",
+  "hash": "9e2ca7e480fb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00999.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the notes to the financial statements. A complete set of GAAP financial statements is five statements plus the notes, and the notes are an integral part of the statements, not a supplement to them.\n\n**Management's discussion and analysis.** MD&A is management's narrative about the year's results, liquidity, and outlook. It sits in the annual report beside the statements, but it is not one of the statements or part of their notes.\n\n**The independent auditor's report.** The report gives the auditor's opinion on whether the statements are fairly presented. The auditor writes it, while the financial statements, notes included, are management's. The opinion is about the statements, not part of them.\n\n**The chief executive's letter.** The letter is other information in the annual report, usually a summary of the year and the company's plans in the chief executive's own words. It is not part of the financial statements.\n\n**The notes to the financial statements.** This is the answer. The notes explain the amounts on the face of the statements and give information that appears nowhere else, such as the inventory method Grizzly uses or a heavy dependence on one customer.\n\n| Item | Part of the financial statements? |\n|---|---|\n| The five statements | Yes |\n| Notes | Yes |\n| MD&A | No |\n| Auditor's report | No |\n| Chief executive's letter | No |\n\nThe exchange listing and the unmodified opinion do not change the answer: they describe Grizzly and its audit, not what makes up the statements.",
+      "followups": [
+        "What kind of information appears only in the notes?",
+        "Can net income and OCI share one continuous statement?",
+        "Which statement shows how each equity account changed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00999.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes up a complete set of financial statements.\n\nThe idea: an annual report holds a lot of material, but only part of it is the financial statements. The statements are management's formal report of the entity's financial position, results, and cash flows, and the notes travel with them because the numbers alone do not tell the whole story.\n\nThe rule: a complete set of GAAP financial statements includes the statement of financial position (balance sheet), the income statement, the statement of comprehensive income, the statement of cash flows, and the statement of changes in stockholders' equity, plus the notes. The income statement and the statement of comprehensive income may be combined into one continuous statement. The notes are part of the financial statements, and some information appears only there.\n\nApplied to Grizzly: its annual report already contains the five statements. Of the other items, only the notes belong to the financial statements. MD&A and the chief executive's letter are other information that accompanies the statements, and the auditor's report is the auditor's opinion on them.\n\nSee [A Complete Set of Financial Statements](/far/introduction-and-conceptual-framework/introduction#a-complete-set-of-financial-statements) and, for the role of the notes, [Core Presentation Ideas Tested in FAR](/far/introduction-and-conceptual-framework/introduction#core-presentation-ideas-tested-in-far).",
+      "followups": [
+        "Which statement shows where cash came from and went?",
+        "Where does accumulated other comprehensive income appear?",
+        "Would a customer concentration show on the face of the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00999.mcq-explain-choices": 1,
+    "MCQ-FAR-00999.mcq-concept": 1,
+    "MCQ-FAR-00999.mcq-remember": 1
+  }
+}

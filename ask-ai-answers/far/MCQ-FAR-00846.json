@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00846",
+  "hash": "f90aded241a2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00846.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Increase; no effect.\" Paying $100,000 of accounts payable lowers cash and current liabilities by the same amount, and the two measures react differently to equal changes: working capital is a difference, while the current ratio is a quotient.\n\nBefore the payment, the current ratio is $750,000 ÷ $500,000 = 1.50 and working capital is $750,000 - $500,000 = $250,000. After it, the ratio is $650,000 ÷ $400,000 = 1.625 and working capital is $650,000 - $400,000 = $250,000.\n\n**Decrease; decrease.** This sees only the cash leaving. Accounts payable fall by the same $100,000, so working capital stays at $250,000, and the ratio rises from 1.50 to 1.625 rather than falling.\n\n**Decrease; no effect.** The working capital half is right, but this looks only at the drop in current assets. Current liabilities fall by the same amount, and because the ratio starts above 1.0, the $100,000 is a larger share of the $500,000 denominator (20%) than of the $750,000 numerator (13.3%). Shrinking the denominator by the larger share raises the ratio.\n\n**No effect; no effect.** Equal changes leave a difference unchanged, but not a ratio. Subtracting the same amount from both parts of a ratio above 1.0 pushes it higher.\n\n**Increase; no effect.** This is the answer. The current ratio rises from 1.50 to 1.625, and working capital stays at $250,000.\n\nHad Panda's ratio started below 1.0, the same payment would have lowered it. A company near a current ratio covenant can use this effect to improve the ratio at year-end, which is one reason analysts look at working capital and cash flows as well.",
+      "followups": [
+        "What if Panda borrowed $100,000 short-term instead?",
+        "Would this payment lower a current ratio below 1.0?",
+        "How would the payment affect Panda's quick ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00846.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one transaction can move two liquidity measures in different ways.\n\n**Working capital** is current assets minus current liabilities, a dollar difference. **The current ratio** is current assets divided by current liabilities, a quotient. A transaction that changes both sides by the same amount leaves the difference alone but moves the quotient:\n\n- Paying a current liability with cash raises a current ratio above 1.0 and lowers one below 1.0.\n- Borrowing short-term cash does the reverse.\n\nThe reason is proportion. When current assets exceed current liabilities, a given dollar amount is a larger share of the liabilities than of the assets, so taking it out of both shrinks the denominator faster than the numerator.\n\nFor Panda:\n\n| | Before | After paying $100,000 |\n|---|---:|---:|\n| Current assets | $750,000 | $650,000 |\n| Current liabilities | $500,000 | $400,000 |\n| Working capital | $250,000 | $250,000 |\n| Current ratio | 1.50 | 1.625 |\n\nThe current ratio increases and working capital does not change, so the answer is \"Increase; no effect.\" The chapter's Bear Co. example works the same way: paying $60,000 of payables lifts its ratio from 1.60 to 1.75, with working capital steady at $180,000. See [Current Ratio](/far/specialized-reporting/financial-ratio-analysis#current-ratio).",
+      "followups": [
+        "Why can a very high current ratio be a bad sign?",
+        "Does collecting a receivable change the current ratio?",
+        "Why might a company pay its payables just before year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00846.mcq-explain-choices": 1,
+    "MCQ-FAR-00846.mcq-concept": 1,
+    "MCQ-FAR-00846.mcq-remember": 1
+  }
+}

@@ -1,0 +1,499 @@
+/* A round gear button in the navbar, before search, that opens the reader
+   settings panel. It sits 0.5rem from search (0.75rem on phones), as far as
+   the Ask AI toggle after search sits from it. */
+.wrapper {
+  position: relative;
+  display: flex;
+  flex: none;
+  align-items: center;
+  padding: 0 0.25rem 0 var(--ifm-navbar-item-padding-horizontal);
+}
+
+@media (max-width: 996px) {
+  .wrapper {
+    padding: 0 0.5rem 0 0;
+  }
+
+  /* Docusaurus pins the search container to the right edge on phones with
+     absolute positioning, which would put it on top of this button. Let it
+     flow after the button instead. */
+  :global(.navbar__items--right) > :global([class*="navbarSearchContainer"]) {
+    position: static;
+  }
+}
+
+.toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.toggle:hover,
+.toggle[aria-expanded="true"] {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.toggle:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.panel {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  z-index: var(--ifm-z-index-dropdown);
+  width: 17rem;
+  padding: 0.35rem 0.9rem;
+  border-radius: var(--ifm-global-radius);
+  background: var(--ifm-dropdown-background-color);
+  box-shadow: var(--ifm-global-shadow-md);
+}
+
+.panel[hidden] {
+  display: none;
+}
+
+/* Phones: a bottom sheet (Base UI's Drawer) instead of the panel. The page
+   dims behind it, and the sheet slides up from the bottom edge. Its bottom
+   runs on past the screen by --bleed, so an upward overswipe shows sheet
+   rather than a gap. */
+.backdrop {
+  position: fixed;
+  inset: 0;
+  min-height: 100dvh;
+  background: #000000;
+  opacity: calc(0.3 * (1 - var(--drawer-swipe-progress)));
+  transition: opacity 450ms cubic-bezier(0.32, 0.72, 0, 1);
+  z-index: calc(var(--ifm-z-index-fixed) + 10);
+}
+
+[data-theme="dark"] .backdrop {
+  opacity: calc(0.6 * (1 - var(--drawer-swipe-progress)));
+}
+
+.backdrop[data-starting-style],
+.backdrop[data-ending-style] {
+  opacity: 0;
+}
+
+.backdrop[data-swiping] {
+  transition-duration: 0ms;
+}
+
+.backdrop[data-ending-style] {
+  transition-duration: calc(var(--drawer-swipe-strength) * 400ms);
+}
+
+.viewport {
+  position: fixed;
+  inset: 0;
+  z-index: calc(var(--ifm-z-index-fixed) + 11);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.sheet {
+  --bleed: 3rem;
+  box-sizing: border-box;
+  width: 100%;
+  max-height: calc(85vh + var(--bleed));
+  margin-bottom: calc(-1 * var(--bleed));
+  padding: 0.5rem 1.25rem
+    calc(1rem + env(safe-area-inset-bottom, 0px) + var(--bleed));
+  border-radius: 1rem 1rem 0 0;
+  background: var(--ifm-dropdown-background-color);
+  color: var(--ifm-font-color-base);
+  box-shadow: 0 -4px 24px rgb(0 0 0 / 12%);
+  outline: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  transform: translateY(var(--drawer-swipe-movement-y));
+  transition: transform 450ms cubic-bezier(0.32, 0.72, 0, 1);
+  will-change: transform;
+}
+
+.sheet[data-starting-style],
+.sheet[data-ending-style] {
+  transform: translateY(calc(100% - var(--bleed) + 2px));
+}
+
+.sheet[data-swiping] {
+  user-select: none;
+}
+
+.sheet[data-ending-style] {
+  transition-duration: calc(var(--drawer-swipe-strength) * 400ms);
+}
+
+/* The grab handle: a short rounded bar at the top center */
+.handle {
+  width: 2.5rem;
+  height: 0.3rem;
+  margin: 0 auto 0.5rem;
+  border-radius: 0.15rem;
+  background: var(--ifm-color-emphasis-300);
+}
+
+.sheetContent {
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.sheetHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 0.25rem;
+}
+
+.sheetTitle {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: var(--ifm-letter-spacing-headings);
+}
+
+.sheetClose {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  margin-right: -0.4rem;
+  border-radius: 50%;
+  color: var(--ifm-navbar-link-color);
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.sheetClose:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.sheetClose:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* In the sheet, the settings get a little more room for fingers */
+.sheet .label,
+.sheet .value,
+.sheet .hint {
+  font-size: 0.9rem;
+}
+
+.sheet .segment {
+  padding: 0.5rem 0.5rem;
+  font-size: 0.9rem;
+}
+
+/* One section per setting, divided by a hairline */
+.section {
+  padding: 0.75rem 0;
+}
+
+.section + .section {
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 0.6rem;
+}
+
+.label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--ifm-color-emphasis-800);
+}
+
+.value {
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.hint {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--ifm-color-emphasis-700);
+}
+
+/* Slider with a small and a large A on either side */
+.sliderRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+}
+
+.glyphSmall,
+.glyphLarge {
+  flex: none;
+  /* Line up with the slider track, not the tick row below it */
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.glyphSmall {
+  font-size: 0.75rem;
+}
+
+.glyphLarge {
+  font-size: 1.15rem;
+}
+
+@media (min-width: 997px) {
+  .glyphLarge {
+    font-size: 1rem;
+  }
+}
+
+.sliderTrack {
+  flex: 1;
+  min-width: 0;
+}
+
+/* The range input. The filled part of the track runs up to the thumb
+   (--fill is set inline). Rail: 3px. Thumb: a plain 11px dot with no ring. */
+.slider {
+  display: block;
+  width: 100%;
+  height: 1.5rem;
+  margin: 0;
+  background: transparent;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.slider::-webkit-slider-runnable-track {
+  height: 3px;
+  border-radius: 1.5px;
+  background: linear-gradient(
+    to right,
+    var(--cpab-link-accent) var(--fill),
+    var(--ifm-color-emphasis-300) var(--fill)
+  );
+}
+
+.slider::-moz-range-track {
+  height: 3px;
+  border-radius: 1.5px;
+  background: linear-gradient(
+    to right,
+    var(--cpab-link-accent) var(--fill),
+    var(--ifm-color-emphasis-300) var(--fill)
+  );
+}
+
+.slider::-webkit-slider-thumb {
+  width: 11px;
+  height: 11px;
+  margin-top: -4px;
+  border: none;
+  border-radius: 50%;
+  background: var(--cpab-link-accent);
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.slider::-moz-range-thumb {
+  width: 11px;
+  height: 11px;
+  border: none;
+  border-radius: 50%;
+  background: var(--cpab-link-accent);
+}
+
+.slider:focus {
+  outline: none;
+}
+
+/* Keyboard focus: a soft halo around the dot */
+.slider:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px
+    color-mix(in srgb, var(--cpab-link-accent) 30%, transparent);
+}
+
+.slider:focus-visible::-moz-range-thumb {
+  box-shadow: 0 0 0 4px
+    color-mix(in srgb, var(--cpab-link-accent) 30%, transparent);
+}
+
+/* One tick per stop, centered under each thumb position (the thumb's center
+   travels from 5.5px to the width minus 5.5px), set a little below the thumb.
+   The default stop is taller. */
+.ticks {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 4px;
+  padding: 0 4.5px;
+}
+
+.tick {
+  width: 2px;
+  height: 5px;
+  border-radius: 1px;
+  background: var(--ifm-color-emphasis-400);
+}
+
+.tickDefault {
+  height: 7px;
+  background: var(--ifm-color-emphasis-700);
+}
+
+.reset {
+  display: block;
+  margin: 0.4rem 0 0 auto;
+  padding: 0.15rem 0;
+  border: none;
+  background: none;
+  font: inherit;
+  font-size: 0.8rem;
+  color: var(--ifm-color-primary);
+  cursor: pointer;
+}
+
+.reset:hover:not(:disabled) {
+  text-decoration: underline;
+}
+
+.reset:disabled {
+  color: var(--ifm-color-emphasis-500);
+  cursor: default;
+}
+
+.reset:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* Appearance: two segments, Light and Dark, on a gray track that holds
+   both. The current mode's segment is raised: white with a soft shadow in
+   light mode, and a lighter gray in dark mode. No borders or rings. */
+.segmented {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 6px;
+  background: var(--ifm-color-emphasis-200);
+}
+
+[data-theme="dark"] .segmented {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.segment {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.5rem;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--ifm-color-emphasis-700);
+  cursor: pointer;
+  transition:
+    background-color var(--ifm-transition-fast),
+    box-shadow var(--ifm-transition-fast),
+    color var(--ifm-transition-fast);
+}
+
+.segment svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.segment:hover {
+  background: rgb(255 255 255 / 50%);
+  color: var(--ifm-font-color-base);
+}
+
+[data-theme="dark"] .segment:hover {
+  background: rgb(255 255 255 / 5%);
+}
+
+.segment[aria-pressed="true"] {
+  background: #ffffff;
+  color: var(--ifm-font-color-base);
+  box-shadow:
+    0 1px 2px rgb(0 0 0 / 10%),
+    0 1px 4px rgb(0 0 0 / 6%);
+}
+
+[data-theme="dark"] .segment[aria-pressed="true"] {
+  background: var(--ifm-color-emphasis-200);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 40%);
+}
+
+.segment:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+/* Practice questions: the label and the switch on one row, and the
+   description under them, across the panel */
+.switchRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.switch {
+  position: relative;
+  flex: none;
+  width: 2.25rem;
+  height: 1.25rem;
+  padding: 0;
+  border: none;
+  border-radius: 0.625rem;
+  background: var(--ifm-color-emphasis-400);
+  cursor: pointer;
+  transition: background-color var(--ifm-transition-fast);
+}
+
+.switch[aria-checked="true"] {
+  background: var(--cpab-link-accent);
+}
+
+.switchThumb {
+  position: absolute;
+  top: 0.15rem;
+  left: 0.15rem;
+  width: 0.95rem;
+  height: 0.95rem;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2);
+  transition: transform var(--ifm-transition-fast);
+}
+
+.switch[aria-checked="true"] .switchThumb {
+  transform: translateX(1rem);
+}
+
+.switch:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01248",
+  "hash": "3ee6221b93a8",
+  "answers": [
+    {
+      "id": "MCQ-REG-01248.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. A loss suspended for lack of basis is allowed once basis is restored, but any part still suspended when the partner disposes of the interest is lost.\n\n**$0.** This reads the disposal rule too broadly, as if the sale wiped out the whole suspended loss. The loss is lost only to the extent basis has not been restored by the time of the sale. Jamie's 2026 income items gave her $4,000 of basis before she sold, and that much of the loss is deductible.\n\n**$3,000.** This restores basis only by the $3,000 share of ordinary business income. Tax-exempt interest is also an income item that increases basis under BASE, so the $1,000 counts too, and the basis available is $4,000.\n\n**$4,000.** This is the answer. Basis rises from $0 by $3,000 of ordinary income and $1,000 of tax-exempt interest, to $4,000. That absorbs $4,000 of the $7,000 suspended loss and brings basis back to $0. The remaining $3,000 is never deductible.\n\n**$7,000.** This deducts the whole suspended loss on Jamie's final return, as if the $5,000 sale price restored basis. Sale proceeds do not add to basis; they are compared with basis to find the gain on the sale. Losses suspended for lack of basis cannot be deducted on the final return.\n\nAfter the loss, Jamie's basis is $0, so the $5,000 she receives for her interest is all gain on the sale.",
+      "followups": [
+        "What if Grizzly's liabilities had increased during 2026?",
+        "Would a cash contribution before the sale have helped?",
+        "Which loss limits apply after the basis limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01248.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the **basis limit on partnership losses** and what happens to a suspended loss when the partner sells.\n\n**The idea.** A partner cannot deduct more loss than his or her investment in the partnership, measured by outside basis. Losses beyond basis are not gone; they wait until the partner has more basis. But the wait ends when the partner leaves: whatever is still suspended then is lost.\n\n**The rule.** A partner deducts passed-through losses only to the extent of outside basis. The excess is suspended and carries forward indefinitely until basis is restored by contributions, income allocations, or a larger share of liabilities. Losses suspended for lack of basis are lost if the partner disposes of the interest before restoring basis; they cannot be deducted on the final return. A loss that passes the basis test then faces the at-risk, passive activity, and excess business loss limits.\n\n**Applied here.** Jamie starts 2026 with $0 basis and a $7,000 suspended loss. Her shares of ordinary income ($3,000) and tax-exempt interest ($1,000) restore $4,000 of basis before the December 31 sale, so $4,000 of the loss is allowed. The other $3,000 is lost when she sells.\n\nSee [Limits on deducting partnership losses](/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses).",
+      "followups": [
+        "Does a distribution during the year reduce the loss allowed?",
+        "How does an increase in liabilities restore basis?",
+        "How long can a suspended loss carry forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01248.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $0, with a $7,000 suspended loss carried in from 2025.\n2. **Add 2026 income items.** $3,000 ordinary income + $1,000 tax-exempt interest = $4,000 of basis.\n3. **Subtract distributions.** None, so basis stays at $4,000.\n4. **Apply the suspended loss.** Deduct the lesser of the $7,000 loss and the $4,000 of basis: $4,000. Basis returns to $0.\n5. **Account for the rest.** $7,000 - $4,000 = $3,000 is still suspended when Jamie sells, so it is lost.\n\nAnswer: $4,000. Exam habit: on a sale, restore basis with the year's income first, then deduct suspended losses, then compute the gain.",
+      "followups": [
+        "What gain does Jamie recognize on the sale?",
+        "What if Jamie received a $1,000 distribution in 2026?",
+        "What if her 2026 income share were $9,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01248.mcq-explain-choices": 1,
+    "MCQ-REG-01248.mcq-concept": 1,
+    "MCQ-REG-01248.mcq-steps": 1
+  }
+}

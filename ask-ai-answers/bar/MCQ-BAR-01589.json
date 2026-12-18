@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01589",
+  "hash": "cbc85bbe3a91",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01589.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,440. ASC 830 measures intercompany profit at the exchange rate on the date of the sale, and the rule applies to a downstream sale from the parent to the subsidiary just as it does to an upstream sale.\n\n**$7,200.** This measures the sale at the $1.20 year-end rate: (£140,000 × $1.20 - $150,000) × 40% = $18,000 × 40%. The pound's later fall does not change the profit, which was earned, and fixed in dollars, on September 1.\n\n**$8,320.** This uses the $1.22 average rate: (£140,000 × $1.22 - $150,000) × 40% = $20,800 × 40%. An average is a permitted approximation of the rates on the sale dates, useful when there are many sales, but here there is one sale on a known date, at $1.24.\n\n**$9,440.** This is the answer. Bear recorded the sale at £140,000 × $1.24 = $173,600, against a cost of $150,000, so its profit was $23,600. Grizzly still holds 40% of the goods, so $23,600 × 40% = $9,440 of profit is unrealized.\n\n**$23,600.** This eliminates the profit on all the goods. Grizzly resold 60% to outside customers before year-end, so that part of the profit has been realized by the group. Only the profit in the goods still inside the group is eliminated.\n\nThe elimination removes the profit from inventory:\n\n```journal\nDec 31, Year 2\nDr. Cost of Goods Sold[x] 9,440\nCr. Inventory[a] 9,440\n```",
+      "followups": [
+        "What if Grizzly had paid for the goods in January?",
+        "How would an upstream sale from Grizzly be measured?",
+        "When is an average rate acceptable for eliminating profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01589.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which exchange rate measures unrealized intercompany profit when goods cross a currency border inside the group.\n\nThe idea: when one member of the group sells inventory to another at a profit and the buyer still holds the goods at year-end, the group has not earned that profit yet, so consolidation removes it. With a foreign subsidiary, the profit could be measured at several rates. ASC 830 fixes it at the rate on the date of the sale, because that is when the profit was earned and the buyer's cost was set.\n\nThe rule: eliminate unrealized intercompany profit at the exchange rate on the date of the sale or transfer, with reasonable averages or approximations allowed. Later rate changes do not change the amount. The same rule applies to upstream sales (subsidiary to parent) and downstream sales (parent to subsidiary).\n\nApplied here: Bear's downstream sale brought in £140,000 × $1.24 = $173,600 for goods that cost $150,000, a $23,600 profit. Grizzly still holds 40% of the goods, so $9,440 is unrealized. The year-end rate of $1.20 and the average of $1.22 do not enter the calculation.\n\nSee [Eliminating Intercompany Profit](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#eliminating-intercompany-profit).",
+      "followups": [
+        "What is the consolidation entry for this elimination?",
+        "Why does the year-end rate not affect the profit?",
+        "How does the chapter's upstream example differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01589.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the sale at the rate on its date.** £140,000 × $1.24 = $173,600.\n2. **Compute Bear's profit.** $173,600 - $150,000 = $23,600.\n3. **Find the share still held.** Grizzly holds 40% of the goods at year-end.\n4. **Compute the unrealized profit.** $23,600 × 40% = $9,440.\n5. **Set aside the later rates.** The $1.22 average and the $1.20 year-end rate do not change the amount.\n\nBear eliminates $9,440. Exam habit: lock in the rate on the sale date first, then apply the share of the goods still held.",
+      "followups": [
+        "What if Grizzly held all the goods at year-end?",
+        "How would an upstream sale at the same rates be measured?",
+        "How is the elimination entry written?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01589.mcq-explain-choices": 1,
+    "MCQ-BAR-01589.mcq-concept": 1,
+    "MCQ-BAR-01589.mcq-steps": 1
+  }
+}

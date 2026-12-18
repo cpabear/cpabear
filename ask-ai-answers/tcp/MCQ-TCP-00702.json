@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00702",
+  "hash": "e678cbbcbf4c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00702.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000. For QSBS acquired after July 4, 2025, the exclusion steps up with the holding period, and a sale after 4 years but before 5 excludes 75% of the gain.\n\n**$0.** This applies the rule for older stock, which needs a holding period of more than 5 years before any gain is excluded. Riley bought in September 2025, after July 4, 2025, so the newer schedule applies: 50% at 3 years, 75% at 4, and 100% at 5.\n\n**$500,000.** This is the part of the gain that stays taxable, 25% × $2,000,000 = $500,000, not the part that is excluded. That $500,000 is taxed at a maximum 28% rate.\n\n**$1,000,000.** This uses the 50% exclusion for stock held at least 3 years: 50% × $2,000,000. A sale in November 2029 comes about 4 years and 2 months after the purchase, which raises the exclusion to 75%.\n\n**$1,500,000.** This is the answer. The gain is $2,500,000 - $500,000 = $2,000,000, well under the per-issuer cap. Held at least 4 years but less than 5, the stock earns a 75% exclusion: 75% × $2,000,000 = $1,500,000.\n\nThe other facts confirm that the stock qualifies: Panda is a domestic C corporation in manufacturing, not an excluded service business, the stock was newly issued, and its $30 million of gross assets is under the $75,000,000 limit for newer stock. Holding until September 2030 would exclude the entire gain.",
+      "followups": [
+        "What if Riley waited until October 2030 to sell?",
+        "Is the excluded gain an AMT preference?",
+        "What if Panda were a consulting firm?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00702.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the §1202 exclusion for qualified small business stock (QSBS) acquired after July 4, 2025.\n\nIn plain English, §1202 rewards investors in successful small companies by letting them exclude some or all of their gain. OBBBA made the reward come sooner for newer stock: instead of waiting more than 5 years for anything, an investor earns a partial exclusion after 3 years that grows each year until 5.\n\nThe rules for QSBS:\n\n1. Stock of a domestic **C corporation**, acquired at original issuance, whose gross assets were within the limit when the stock was issued, with at least 80% of its assets in an active qualified business (most service businesses cannot qualify).\n2. For stock acquired **after July 4, 2025**, the exclusion is:\n\n| Held at least | Exclusion |\n|---|---:|\n| 3 years | 50% |\n| 4 years | 75% |\n| 5 years | 100% |\n\n3. The gain left taxable under a partial exclusion is taxed at a maximum 28% rate.\n\nRiley bought in September 2025 and plans to sell in November 2029, about 4 years and 2 months later. The gain of $2,500,000 - $500,000 = $2,000,000 is under the per-issuer cap, so 75% × $2,000,000 = $1,500,000 is excluded and $500,000 is taxed at up to 28%. That is why the answer is $1,500,000. See [Section 1202 Qualified Small Business Stock](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1202-qualified-small-business-stock).",
+      "followups": [
+        "How does §1202 differ from §1244?",
+        "What is the gross assets limit for newer stock?",
+        "Can a corporation claim the §1202 exclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00702.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm QSBS.** Newly issued stock of a domestic C corporation in manufacturing, with $30 million of gross assets at issuance, under the $75,000,000 limit, and meeting the active business requirement.\n2. **Pick the schedule.** Acquired in September 2025, after July 4, 2025, so the 3, 4, and 5 year schedule applies.\n3. **Measure the holding period.** September 2025 to November 2029 is about 4 years and 2 months: at least 4 years, less than 5.\n4. **Find the percentage.** 75%.\n5. **Compute the gain.** $2,500,000 - $500,000 = $2,000,000, well under the per-issuer cap.\n6. **Compute the exclusion.** 75% × $2,000,000 = $1,500,000. The other $500,000 is taxable at a maximum 28%.\n\nAnswer: $1,500,000.\n\nCheck the acquisition date first on any §1202 question. Stock acquired on or before July 4, 2025, follows the older more-than-5-years rule, and the choices usually include its result.",
+      "followups": [
+        "How much tax-free gain if Riley sold in October 2028?",
+        "What if Panda's gross assets had been $80 million?",
+        "What happens if Riley sells before 3 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00702.mcq-explain-choices": 2,
+    "MCQ-TCP-00702.mcq-concept": 2,
+    "MCQ-TCP-00702.mcq-steps": 2
+  }
+}

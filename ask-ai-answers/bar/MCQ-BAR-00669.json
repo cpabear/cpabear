@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00669",
+  "hash": "d129a7325fc2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00669.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $425,000. Polar applies the equity method to Bruin's translated statements. Its shares of net income and of the translation adjustment both increase the investment, and dividends reduce it at the dollars received.\n\n**$415,000.** This leaves out Polar's share of the translation gain: $400,000 + $30,000 - $15,000 = $415,000. An equity method investor records its share of the investee's OCI, including the translation adjustment, in both the investment account and its own OCI: 25% × $40,000 = $10,000.\n\n**$425,000.** This is the answer: the $400,000 opening balance, plus 25% × $120,000 = $30,000 of equity in earnings, plus 25% × $40,000 = $10,000 of translation gain, less the dividend of 25% × CAD 80,000 = CAD 20,000 × $0.75 = $15,000. $400,000 + $30,000 + $10,000 - $15,000 = $425,000.\n\n**$440,000.** This leaves out the dividend: $400,000 + $30,000 + $10,000 = $440,000. Dividends from an equity method investee are a return of the investment and reduce its carrying amount.\n\n**$455,000.** This adds the whole translation gain: $400,000 + $30,000 + $40,000 - $15,000 = $455,000. Polar owns 25% of Bruin, so it records only its 25% share, $10,000.\n\nTwo facts are there to distract. The $350,000 Polar paid years ago is already built into the $400,000 carrying amount. The $0.78 year-end rate does not apply to the dividend, which reduces the investment at the $0.75 rate on the day it was received.",
+      "followups": [
+        "What entries does Polar record for Bruin's Year 2 results?",
+        "What happens to Polar's $10,000 when it sells the shares?",
+        "Why isn't the dividend translated at the year-end rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00669.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a foreign investee under the equity method.\n\nThe idea: the foreign currency rules apply to any foreign entity whose results a company reports, not only to consolidated subsidiaries. Polar does not apply the equity method to Bruin's Canadian dollar figures. It first takes Bruin's statements translated into U.S. dollars under the same rules, and only then applies its 25% to the dollar amounts.\n\nThe rule: the investor's share of the investee's translated net income goes to its own net income, and its share of the investee's translation adjustment goes to its own OCI. Both are added to the investment account. Dividends reduce the investment at the dollar amount received.\n\nFor Polar in Year 2:\n\n```journal\nDec 31, Year 2\nDr. Investment in Bruin Canada Ltd.[a] 40,000\nCr. Equity in Earnings of Bruin Canada Ltd.[r] 30,000\nCr. OCI: Translation Adjustment[oci] 10,000\n```\n\n```journal\nDr. Cash[a] 15,000\nCr. Investment in Bruin Canada Ltd.[a] 15,000\n```\n\nThe investment ends the year at $400,000 + $40,000 - $15,000 = $425,000. The $10,000 sits in Polar's AOCI until Polar sells the investment, when it is released into the gain or loss on the sale. See [A Foreign Investee Under the Equity Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#a-foreign-investee-under-the-equity-method).",
+      "followups": [
+        "How does Polar's OCI show the $10,000?",
+        "What if Bruin had a translation loss instead?",
+        "Does a partial sale release part of Polar's $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00669.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the carrying amount.** $400,000 at January 1, Year 2. The $350,000 original cost is already reflected in it.\n2. **Add the share of net income.** 25% × $120,000 = $30,000.\n3. **Add the share of the translation gain.** 25% × $40,000 = $10,000, which also goes to Polar's OCI.\n4. **Subtract the dividend at the dollars received.** 25% × CAD 80,000 = CAD 20,000, and CAD 20,000 × $0.75 = $15,000.\n5. **Total.** $400,000 + $30,000 + $10,000 - $15,000 = $425,000.\n\nThe answer is $425,000.\n\nOn the exam, think of the investment account as Polar's share of Bruin's translated equity: whatever moves Bruin's equity in dollars, income, translation adjustments, or dividends, moves the investment by Polar's percentage.",
+      "followups": [
+        "What if the dividend were received when the rate was $0.78?",
+        "Where does the $30,000 appear in Polar's income statement?",
+        "How would a translation loss change the ending balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00669.mcq-explain-choices": 1,
+    "MCQ-BAR-00669.mcq-concept": 1,
+    "MCQ-BAR-00669.mcq-steps": 1
+  }
+}

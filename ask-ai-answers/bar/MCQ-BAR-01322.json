@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01322",
+  "hash": "c89295eee819",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01322.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000 unfavorable. The labor yield variance prices the hours used above or below the hours allowed at the weighted-average standard rate of the standard mix.\n\n**$6,000 unfavorable.** This is the labor mix variance, not the yield variance. At the standard 25% and 75% mix, 2,200 hours would have been 550 senior and 1,650 junior hours. The studio used 150 more senior hours, (700 - 550) × $80 = $12,000 U, and 150 fewer junior hours, (1,500 - 1,650) × $40 = $6,000 F, for $6,000 U. It measures the cost of leaning on senior designers, not the total hours.\n\n**$10,000 unfavorable.** This is the answer. The 40 projects allow 40 × 50 = 2,000 hours, and the studio used 2,200. Each of the 200 extra hours costs the weighted-average standard rate, 25% × $80 + 75% × $40 = $50, so the yield variance is $10,000 U.\n\n**$12,000 unfavorable.** This prices the 200 extra hours at a simple average of the two rates, ($80 + $40) ÷ 2 = $60. The standard staffing is mostly junior designers, so the weighted average, $50, is the right rate.\n\n**$16,000 unfavorable.** This is the whole labor efficiency variance: senior (700 - 500) × $80 = $16,000 U and junior (1,500 - 1,500) × $40 = $0. It combines the $6,000 mix variance and the $10,000 yield variance.\n\nThe $42 actually paid to junior designers is a distraction here. Mix and yield both use standard rates, so the $2 an hour above standard shows up only in the labor rate variance, 1,500 × $2 = $3,000 U.",
+      "followups": [
+        "What was the studio's labor rate variance for September?",
+        "Why do mix and yield add up to the efficiency variance?",
+        "What would a favorable labor mix variance mean here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01322.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the labor yield variance, the labor version of the materials yield variance.\n\nThe idea: when staff at different pay grades can do the same work, the labor efficiency variance has two parts. One is staffing with a different blend of grades than the standard assumes, the mix. The other is using more or fewer total hours than the output allows, the yield. The yield variance isolates the second, as if every hour had been worked at the standard blend.\n\nThe rule is the materials formula with hours in place of pounds:\n\nLabor yield variance = (total actual hours - total standard hours allowed) × weighted-average standard rate\n\nThe weighted-average standard rate is the standard rates weighted by the standard mix, not by the actual mix and not a simple average.\n\nApplied to Polar's studio: 40 projects at 50 hours allow 2,000 hours, and the studio used 2,200. The standard mix of 25% seniors at $80 and 75% juniors at $40 gives a $50 rate, so the yield variance is 200 × $50 = $10,000 unfavorable. The mix variance, $6,000 unfavorable, shows the extra cost of using more senior hours, and together they make the $16,000 unfavorable labor efficiency variance. The juniors' actual $42 rate belongs to the rate variance.\n\nThe chapter's Kodiak Partners example in [Labor Mix and Yield Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#labor-mix-and-yield-variances) works the same split.",
+      "followups": [
+        "Did leaning on senior designers save any hours?",
+        "How is the labor mix variance computed here?",
+        "Who should answer for the labor yield variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01322.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the hours allowed.** 40 projects × 50 hours = 2,000 hours.\n2. **Find the hours used.** 700 + 1,500 = 2,200 hours, or 200 hours over.\n3. **Compute the weighted-average standard rate.** 25% × $80 + 75% × $40 = $20 + $30 = $50.\n4. **Compute the yield variance.** 200 × $50 = $10,000 U.\n5. **Check with the mix variance.** At the standard mix, 2,200 hours are 550 senior and 1,650 junior: (700 - 550) × $80 + (1,500 - 1,650) × $40 = $12,000 U - $6,000 F = $6,000 U. Efficiency: (700 - 500) × $80 + (1,500 - 1,500) × $40 = $16,000 U, which equals $6,000 + $10,000.\n6. **Set aside the actual rate.** The $42 paid to juniors goes to the rate variance.\n\nThe answer is $10,000 unfavorable. On the exam, weight the standard rates by the standard mix, never by a simple average.",
+      "followups": [
+        "What if the studio had used 2,000 hours in total?",
+        "How would a $45 standard junior rate change this?",
+        "What is the total labor variance for September?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01322.mcq-explain-choices": 1,
+    "MCQ-BAR-01322.mcq-concept": 1,
+    "MCQ-BAR-01322.mcq-steps": 1
+  }
+}

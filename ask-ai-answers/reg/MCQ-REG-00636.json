@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00636",
+  "hash": "1119392572df",
+  "answers": [
+    {
+      "id": "MCQ-REG-00636.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $2,500. The $5,000 of HSA distributions paid qualified medical expenses, so it is excluded from gross income, and the same expenses cannot also be deducted. Only the $7,000 Rex paid from his checking account counts on Schedule A: $7,000 - (7.5% × $60,000) = $7,000 - $4,500 = $2,500.\n\n**$0; $2,500.** This is the answer.\n\n**$0; $7,500.** This is the draft's treatment: it excludes the distributions and also deducts the expenses they paid, $12,000 - $4,500. Expenses paid with a tax-free HSA distribution cannot also be deducted, so the $5,000 comes off Schedule A.\n\n**$5,000; $2,500.** This includes distributions that paid qualified medical expenses. They are excluded on Form 8889; what Rex gives up is the deduction for the same expenses, not the exclusion.\n\n**$5,000; $7,500.** This treats the distributions as taxable so that the expenses become deductible. The exclusion is not elective: a distribution that pays qualified medical expenses is excluded, and those expenses are not deductible.\n\nThe correction lowers itemized deductions by $7,500 - $2,500 = $5,000, so the reviewer then compares Rex's new total with the $16,100 standard deduction.",
+      "followups": [
+        "What if Rex had used the HSA money for a vacation?",
+        "Do Rex's own HSA contributions reduce AGI?",
+        "What if Rex's AGI were $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00636.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines HSA distributions with the medical expense deduction, and the rule that links them: no double benefit.\n\nAn HSA distribution that pays qualified medical expenses is excluded from gross income on Form 8889. Because those dollars come out tax free, the expenses they paid cannot also be deducted on Schedule A. Only medical expenses paid with other money count toward the itemized deduction, and then only the part above 7.5% of AGI.\n\n| Rex's medical expenses | Paid with | Treatment |\n|---|---|---|\n| $5,000 | HSA distributions | Excluded; not deductible |\n| $7,000 | His checking account | Itemized deduction above the 7.5% floor |\n\nThe floor is 7.5% × $60,000 = $4,500, so the deduction is $7,000 - $4,500 = $2,500. The draft deducted $12,000 - $4,500 = $7,500, claiming the HSA-paid expenses a second time.\n\nThe exclusion is not elective: Rex cannot treat the distributions as taxable to make the expenses deductible. And once the correction lowers itemized deductions by $5,000, the reviewer compares the new total with the $16,100 standard deduction to see whether itemizing still pays. See [HSA Distributions on Form 1099-SA](/reg/taxation-of-individuals/how-to-review-form-1040#hsa-distributions-on-form-1099-sa).",
+      "followups": [
+        "What if Rex's other itemized deductions were small?",
+        "Whose medical bills can Rex's HSA pay tax free?",
+        "Why can't Rex choose to tax the distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00636.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the expenses by how they were paid.** $5,000 with HSA distributions and $7,000 from checking.\n2. **Treat the HSA distributions.** They paid qualified medical expenses, so they are excluded: $0 of income.\n3. **Remove the HSA-paid expenses from Schedule A.** $12,000 - $5,000 = $7,000 counts.\n4. **Compute the floor.** 7.5% × $60,000 = $4,500.\n5. **Compute the deduction.** $7,000 - $4,500 = $2,500.\n6. **Answer in the order asked.** $0; $2,500.\n\nItemized deductions fall by $7,500 - $2,500 = $5,000, so check the new total against the $16,100 standard deduction.\n\nOn the exam, follow each medical dollar to its source. A dollar from an HSA is excluded once and deducted never.",
+      "followups": [
+        "What if Rex had paid $9,000 from checking?",
+        "Does Rex's age matter for the HSA exclusion?",
+        "What if the HSA had paid all $12,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00636.mcq-explain-choices": 1,
+    "MCQ-REG-00636.mcq-concept": 1,
+    "MCQ-REG-00636.mcq-steps": 1
+  }
+}

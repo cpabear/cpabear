@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00066",
+  "hash": "530cf7e62b16",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00066.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A manufacturer whose common stock trades on an exchange.\" The expense disaggregation disclosures apply only to public business entities.\n\n**A privately held manufacturer that borrows from several banks.** Having lenders does not make a company a public business entity. The disclosures do not apply to private companies, whoever their lenders are.\n\n**A nongovernmental, not-for-profit hospital.** Not-for-profit entities are excluded from the expense disaggregation requirements, however large they are.\n\n**A city that operates an electric utility.** A city follows GASB standards, not FASB standards, so FASB's disclosure requirements do not apply to it, even for a business-type activity such as a utility.\n\n**A manufacturer whose common stock trades on an exchange.** This is the answer. A company whose shares trade on an exchange is a public business entity, and public business entities must provide the disclosures.",
+      "followups": [
+        "When do the disclosures first apply to a calendar-year company?",
+        "What must a public business entity disclose under the standard?",
+        "Does the standard change the face of the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00066.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the scope of the expense disaggregation disclosures in ASU 2024-03.\n\nThe disclosures were written for investors in public companies, who asked what is inside functional captions such as cost of sales and selling, general, and administrative expenses. So the standard reaches only **public business entities**. It does not apply to private companies or not-for-profit entities, and state and local governments follow GASB standards rather than FASB's.\n\n| Entity | Covered? | Why |\n|---|---|---|\n| Manufacturer with exchange-traded stock | Yes | A public business entity |\n| Private manufacturer with bank loans | No | A private company; borrowing from banks does not make it public |\n| Nongovernmental, not-for-profit hospital | No | Not-for-profit entities are excluded |\n| City with an electric utility | No | Governments follow GASB, not FASB |\n\nFor the entities it covers, the standard applies to annual reporting periods beginning after December 15, 2026, and to interim periods within annual reporting periods beginning after December 15, 2027. A calendar-year public company first includes the disclosures in its 2027 annual financial statements. See [Expense Disaggregation Disclosures (ASU 2024-03)](/far/financial-statement-presentation/income-statement#expense-disaggregation-disclosures-asu-2024-03).",
+      "followups": [
+        "What does the tabular note have to show?",
+        "Does the standard require a total for selling expenses?",
+        "When does ASU 2024-03 become eligible for testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00066.mcq-explain-choices": 1,
+    "MCQ-FAR-00066.mcq-concept": 1,
+    "MCQ-FAR-00066.mcq-remember": 1
+  }
+}

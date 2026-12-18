@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00994",
+  "hash": "3a36d314ae94",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00994.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,157,500. Total equity changes by comprehensive income (net income plus OCI), by transactions with owners, and by dividends: $2,636,000 + $591,000 + $1,500 + $400,000 - $225,000 - $246,000 = $3,157,500.\n\n**$3,156,000.** This leaves out the $1,500 of other comprehensive income. OCI does not go to retained earnings, but it does go to accumulated other comprehensive income, a component of equity, so it raises total equity.\n\n**$3,157,500.** This is the answer: every change in every column of the equity statement, added up. Net income and dividends go to retained earnings, OCI to AOCI, the stock issue to common stock ($10,000) and additional paid-in capital ($390,000), and the buyback to treasury stock.\n\n**$3,382,500.** This leaves out the treasury stock: $3,157,500 + $225,000. Buying back shares returns cash to owners and reduces equity by their cost, through the treasury stock column.\n\n**$3,403,500.** This leaves out the dividends: $3,157,500 + $246,000. Declaring a dividend reduces retained earnings, and Bear paid it in the same year.",
+      "followups": [
+        "Which column of the equity statement does OCI go to?",
+        "What was Bear's comprehensive income for Year 2?",
+        "How does the balance sheet show the treasury stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00994.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the statement of changes in stockholders' equity read as one total. Equity is the owners' stake, and it changes for only two kinds of reasons: the company's income, and transactions with its owners.\n\n- **Comprehensive income** is net income plus other comprehensive income. Net income goes to retained earnings and OCI to accumulated other comprehensive income, but both raise total equity.\n- **Transactions with owners** are stock issued (up), treasury stock bought (down), and dividends declared (down).\n\nBear's Year 2 roll-forward, the Total column of its equity statement:\n\n| Change | Amount |\n|---|---:|\n| Total equity, December 31, Year 1 | $2,636,000 |\n| Net income | 591,000 |\n| Other comprehensive income | 1,500 |\n| Issued 10,000 shares at $40 | 400,000 |\n| Bought 5,000 treasury shares at $45 | (225,000) |\n| Cash dividends, $1.20 per share | (246,000) |\n| Total equity, December 31, Year 2 | $3,157,500 |\n\nThe answer, $3,157,500, is also the total stockholders' equity line on Bear's December 31, Year 2, balance sheet, and the sum of its five components: $210,000 + $1,190,000 + $1,966,000 + $16,500 - $225,000. See [Statements of Changes in Stockholders' Equity](/far/financial-statement-presentation/sample-financial-statements#statements-of-changes-in-stockholders-equity).",
+      "followups": [
+        "Why does OCI raise equity but not retained earnings?",
+        "How does the stock issue split between common stock and APIC?",
+        "Could I find net income from the change in equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00994.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning equity.** $2,636,000.\n2. **Add comprehensive income.** Net income $591,000 + OCI $1,500 = $592,500. Running total: $2,636,000 + $592,500 = $3,228,500.\n3. **Add the stock issued.** $3,228,500 + $400,000 = $3,628,500.\n4. **Subtract the treasury stock bought.** $3,628,500 - $225,000 = $3,403,500.\n5. **Subtract the dividends.** $3,403,500 - $246,000 = $3,157,500.\n6. **Answer.** Total stockholders' equity at December 31, Year 2, is $3,157,500.\n\nOn the exam, list every change in equity with its sign before you add. Each wrong choice here drops exactly one item.",
+      "followups": [
+        "What if the dividend were declared but unpaid at year-end?",
+        "Which of these changes go through retained earnings?",
+        "How does this total tie to the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00994.mcq-explain-choices": 1,
+    "MCQ-FAR-00994.mcq-concept": 1,
+    "MCQ-FAR-00994.mcq-steps": 1
+  }
+}

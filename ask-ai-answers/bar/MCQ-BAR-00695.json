@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00695",
+  "hash": "9ef9c6cbfcf8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00695.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27,500. Half of Sun Bear's €50,000 profit is still in Bear's inventory, and it is measured at the $1.10 rate on the date of the sale: €25,000 × $1.10 = $27,500.\n\n**$27,500.** This is the answer. Profit on the sale: €200,000 - €150,000 = €50,000. Bear still holds half the goods, so €25,000 is unrealized. At the $1.10 rate on October 1: $27,500.\n\n**$28,000.** This uses the $1.12 average rate for Year 2: €25,000 × $1.12. Intercompany profit is eliminated at the rate on the date of the sale. An average is acceptable only as an approximation of the rates on the sale dates, and here there is one sale on a known date.\n\n**$28,750.** This uses the $1.15 year-end rate: €25,000 × $1.15. Later rate changes do not change the profit eliminated, because the profit was earned, and Bear's dollar cost fixed, on October 1.\n\n**$55,000.** This eliminates all of the profit: €50,000 × $1.10. Bear resold half the goods to outside customers, so that half of the profit is realized. Only the profit in the goods Bear still holds is eliminated.\n\nThe $140,000 Bear received from outside customers is there to distract. It confirms that half the goods left the group, but it plays no part in the calculation.",
+      "followups": [
+        "At what amount does the inventory appear after elimination?",
+        "Does the same rule apply to a downstream sale?",
+        "What entry eliminates the $27,500?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00695.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which exchange rate measures unrealized intercompany profit when a foreign subsidiary sells to its parent.\n\nThe idea: the profit was earned on the day of the sale, and on that day Bear fixed its dollar cost for the goods: €200,000 × $1.10 = $220,000. Whatever the euro does afterward, Bear's dollar cost does not change, so neither does the profit built into it. ASC 830 therefore measures the profit to eliminate at the exchange rate on the date of the sale, with reasonable averages or approximations allowed.\n\nThe method: find the profit in euros, keep only the part still in the buyer's inventory, and convert it at the sale-date rate.\n\n| Goods Bear still holds | Euros | Rate | Dollars |\n|---|--:|---|--:|\n| Bear's cost | €100,000 | $1.10 | $110,000 |\n| Sun Bear's cost | 75,000 | 1.10 | 82,500 |\n| Unrealized profit | €25,000 | | $27,500 |\n\nThe elimination:\n\n```journal\nDec 31, Year 2\nDr. Cost of Goods Sold[x] 27,500\nCr. Inventory[a] 27,500\n```\n\nThe inventory is left at $82,500, which is Sun Bear's own cost at the same rate. The half Bear sold to outside customers is realized, so its profit stays. See [Eliminating Intercompany Profit](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#eliminating-intercompany-profit).",
+      "followups": [
+        "Would the rule differ for a sale from Bear to Sun Bear?",
+        "What if Bear had sold all the goods by year-end?",
+        "When can an average rate stand in for the sale date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00695.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the profit on the sale in euros.** €200,000 - €150,000 = €50,000.\n2. **Keep the unrealized part.** Bear still holds half the goods: €50,000 × 1/2 = €25,000.\n3. **Pick the rate.** Intercompany profit is measured at the rate on the date of the sale: $1.10 on October 1.\n4. **Convert.** €25,000 × $1.10 = $27,500.\n5. **Check against the inventory.** Bear carries the goods it holds at €100,000 × $1.10 = $110,000, and Sun Bear's cost of them is €75,000 × $1.10 = $82,500. $110,000 - $82,500 = $27,500.\n\nThe answer is $27,500.\n\nOn the exam, look for the sale-date rate in any intercompany profit question; the average and year-end rates beside it are usually there to tempt you.",
+      "followups": [
+        "What is the inventory's consolidated carrying amount?",
+        "How would a downstream sale change the calculation?",
+        "Is the $140,000 resale price ever relevant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00695.mcq-explain-choices": 1,
+    "MCQ-BAR-00695.mcq-concept": 1,
+    "MCQ-BAR-00695.mcq-steps": 1
+  }
+}

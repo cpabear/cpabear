@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00971",
+  "hash": "108d3b914f01",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00971.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The change in the water utility's net position.\" The major fund analysis explains the significant changes in the balance or net position and the results of each major fund, and the water utility is a major enterprise fund.\n\n**The change in the nonmajor special revenue fund's balance.** Nonmajor funds need no analysis in MD&A, even when a balance falls by half. GASB proposed an analysis of nonmajor funds in the aggregate but dropped it from the final standard.\n\n**The change in the internal service funds' net position.** Internal service funds are never major funds, so the major fund analysis does not cover them.\n\n**The change in the pension trust fund's net position.** A fiduciary fund is not a major fund either. The major fund analysis covers the major governmental and enterprise funds.\n\n**The change in the water utility's net position.** This is the answer. Panda City's major funds are the general fund, which is always major, the major capital projects fund, and the major water utility. For each, management explains significant changes in fund balance or net position and results, including restrictions, commitments, and assignments that significantly affect the availability of resources. Of the four choices, only the water utility is one of them.\n\nThe halving of the nonmajor fund's balance is there to distract: the size of a change does not bring a nonmajor fund into the analysis.",
+      "followups": [
+        "What should the water utility's analysis typically cover?",
+        "Can the major fund analysis refer to the government-wide analysis?",
+        "Must the general fund always be analyzed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00971.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which funds the major fund analysis in MD&A covers.\n\nThe idea: MD&A's detailed analyses have two parts. The government-wide analysis explains the big picture for governmental and business-type activities. The major fund analysis then drops to the funds that matter most to readers, one at a time. Funds outside that group do not get their own explanation, however much they changed.\n\nThe rule: management explains the significant changes in the fund balance or net position and results of each major fund, including restrictions, commitments, and assignments that significantly affect the availability of fund resources for future use. Nonmajor funds need no analysis.\n\n| Panda City fund | Major? | Analyzed in MD&A? |\n|---|---|---|\n| General fund | Always | Yes |\n| Capital projects fund | Yes | Yes |\n| Water utility enterprise fund | Yes | Yes |\n| Six special revenue funds | No | No |\n| Two internal service funds | Never major | No |\n| Pension trust fund | Fiduciary funds are not major funds | No |\n\nFor a major enterprise fund like the water utility, the analysis typically explains changes in operating income, rate changes, and capital investment. That is why the answer is the change in the water utility's net position. See [Section 3: Detailed Analyses](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-3-detailed-analyses).",
+      "followups": [
+        "What does the analysis say about a major capital projects fund?",
+        "What does the general fund analysis typically explain?",
+        "Do commitments of fund balance need discussion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00971.mcq-explain-choices": 1,
+    "MCQ-BAR-00971.mcq-concept": 1,
+    "MCQ-BAR-00971.mcq-remember": 1
+  }
+}

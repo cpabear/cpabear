@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00711",
+  "hash": "bfcfc7b6fe68",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00711.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Under the fair value option, every change in an asset's fair value is reported in earnings. The other comprehensive income exception covers only a liability's change caused by the entity's own credit risk. Grizzly's note is an asset, and the credit risk is Kodiak's, so the whole decline is a loss: $500,000 - $470,000 = $30,000.\n\n**$0.** This treats the whole change as other comprehensive income, as for an available-for-sale debt security. Electing the fair value option sends changes in fair value to earnings.\n\n**$12,000.** This sends the $18,000 credit-related part to other comprehensive income and reports the rest, $30,000 - $18,000 = $12,000, as a loss. That split applies only to a liability's instrument-specific credit risk, the entity's own credit. A borrower's credit on an asset the entity holds gets no such treatment.\n\n**$18,000.** This reports only the credit-related part, as if the part caused by interest rates went to other comprehensive income. The whole change in an asset's fair value is reported in earnings, whatever caused it.\n\n**$30,000.** This is the answer: the full $30,000 decline, $18,000 from Kodiak's credit and $12,000 from higher market rates, is a loss in net income.\n\nThe split between credit and interest rates is there to distract. It would matter if Grizzly were the borrower measuring its own liability, but not for a note receivable.",
+      "followups": [
+        "If Kodiak elected the option, how would it report this?",
+        "Why does the OCI rule cover only liabilities?",
+        "Can Grizzly revoke the election after this loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00711.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reach of the one exception in the fair value option.\n\nUnder the fair value option, an entity measures an eligible financial asset or financial liability at fair value and reports **changes in fair value in earnings**. There is one exception: for a **liability**, the part of the change caused by the entity's **own instrument-specific credit risk** goes to other comprehensive income. Without it, a company whose own credit worsened would report a gain, because its debt would be worth less.\n\nThe exception is about the entity's own credit on its own debt, and nothing else:\n\n| Item under the option | Change from interest rates | Change from credit risk |\n|---|---|---|\n| Liability (the entity's own debt) | Net income | Other comprehensive income, for the entity's own credit |\n| Asset (a note the entity holds) | Net income | Net income |\n\nGrizzly holds the note, so it is an asset, and the credit that worsened is Kodiak's, the borrower's. A loss from a borrower's weaker credit is a real loss to the holder, and there is nothing odd about reporting it in earnings. So the whole $30,000 decline, $500,000 - $470,000, is a loss in net income: $18,000 from Kodiak's credit and $12,000 from higher market rates. See [Fair Value Option](/far/special-topics-and-transactions/fair-value-measurement#fair-value-option).",
+      "followups": [
+        "What happens if Kodiak's credit improves next year?",
+        "When could Grizzly have elected the option for the note?",
+        "Does the exception apply to bonds the entity issued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00711.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total change.** $500,000 - $470,000 = $30,000 decline.\n2. **Decide whether it is a gain or a loss.** The note is Grizzly's asset, so a decline in its fair value is a loss.\n3. **Ask whether any part goes to other comprehensive income.** Only a liability's change caused by the entity's own credit risk does. The note is an asset, and the credit risk is Kodiak's, so nothing is split off.\n4. **Report the whole change in net income.** $18,000 from Kodiak's credit + $12,000 from market rates = $30,000 loss.\n\n```journal\nDec 31, Year 2\nDr. Unrealized loss (fair value option)[lo] 30,000\nCr. Note receivable[a] 30,000\n```\n\nThe answer is $30,000.\n\nOn the exam, before splitting a fair value change, ask two questions: is it a liability, and is the credit risk the entity's own? Both must be yes.",
+      "followups": [
+        "How would the entry look if fair value rose?",
+        "What if the whole decline came from interest rates?",
+        "At what amount is the note reported at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00711.mcq-explain-choices": 1,
+    "MCQ-FAR-00711.mcq-concept": 1,
+    "MCQ-FAR-00711.mcq-steps": 1
+  }
+}

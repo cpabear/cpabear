@@ -1,0 +1,379 @@
+---
+uid: aud-controls-in-business-processes-practice
+chapter: aud-controls-in-business-processes
+title: Controls in Business Processes Practice Set
+sidebar_label: Controls in Business Processes
+description: Practice questions on controls in business processes for the AUD section of the CPA exam, grouped by the sections of the Controls in Business Processes chapter.
+---
+
+These questions practice the [Controls in Business Processes](/aud/internal-control/controls-in-business-processes) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## Automated and Manual Controls in the Flow {/* #automated-and-manual-controls-in-the-flow */}
+
+These questions test [Automated and Manual Controls in the Flow](/aud/internal-control/controls-in-business-processes#automated-and-manual-controls-in-the-flow).
+
+<MultipleChoice id="MCQ-AUD-01449">
+
+Grizzly Inc.'s ERP rejects any vendor invoice whose number has already been entered for the same vendor, and any invoice from a vendor that is not in the vendor master file. Only the vendor master team can add vendors to that file. Which type of transaction-level control is the ERP's rejection of these invoices?
+
+- Authorization and approval
+  > An authorization is approval by someone with authority before a transaction proceeds, such as the budget holder's approval of a requisition. An edit check approves nothing: it checks the invoice's data against records already in the system.
+- Physical or logical
+  > Logical controls restrict who can reach assets or systems, such as the roles that let only the vendor master team add vendors. That restriction is a separate control; rejecting a duplicate or unknown-vendor invoice is a check of the data.
+- Reconciliation
+  > A reconciliation compares two records after the fact, such as vendor statements with the payables subledger. These edit checks act on each invoice as it is entered, before anything is recorded.
+- [o] Verification
+  > Edit checks that reject unknown vendors and duplicate invoice numbers verify each invoice's data against what the system already holds, the same kind of control as the three-way match. They are preventive: the invoice is never recorded.
+
+The blueprint names five kinds of transaction-level controls: authorizations and approvals, verifications, reconciliations, physical or logical controls, and segregation of duties. A verification checks a transaction against other data before it is recorded. The three-way match compares an invoice with the purchase order and the receiving record, and edit checks compare it with the vendor master file and with invoices already entered. Grizzly's edit checks are preventive verifications: a duplicate invoice, or one from an unknown vendor, never reaches the records. The rule that only the vendor master team can add vendors is a separate, logical control, which keeps the vendor master file reliable enough for the unknown-vendor check to mean something.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01450">
+
+Panda Industries' ERP pays a vendor invoice only if it agrees with the purchase order and the receiving record within 2%. In an October walkthrough, Panda's auditor watched the ERP block an invoice priced 5% above its purchase order. Tests of general IT controls then showed that Panda's programmers can change the ERP's configuration in production without approval and that no one reviews those changes. Panda has about 1,200 active vendors. What does the walkthrough show about the three-way match?
+
+- That it worked as designed all year, because automated controls work the same way every time
+  > An automated control works the same way every time only if nobody can change its program or configuration. Panda's programmers can change the configuration without approval, so the October result does not reach the other months.
+- That it is not effectively designed, because a 2% tolerance is too wide
+  > A 2% tolerance is a precise setting, far tighter than one that lets 10% differences through. The weakness lies in the general IT controls behind the match, not in the match's design.
+- [o] That it worked as designed in October, but not how it worked at other times
+  > The walkthrough shows that the match exists and works, so it is implemented. Because its configuration can be changed without approval or review, it may have worked differently before or after October, and one observation cannot show otherwise.
+- Nothing about it, because an automated control cannot be tested until its ITGCs are effective
+  > The walkthrough is still evidence that the match was in place and working in October. Ineffective general IT controls limit how far that evidence reaches; they do not erase it.
+
+An automated control works the same way every time, so seeing it work once shows how it works, provided nobody can change its program or configuration or get around it. That proviso is the job of the general IT controls over access and program changes, so an automated control is never more reliable than the ITGCs behind it. Panda's walkthrough shows that the match is implemented and that it blocked a 5% difference in October. With configuration changes made without approval or review, the tolerance could have been widened, or the match switched off, at any other time in the year, so the auditor needs other evidence before drawing any conclusion about the rest of the year. The number of vendors does not bear on the conclusion.
+
+</MultipleChoice>
+
+## Controls in the Cash Receipts Process {/* #controls-in-the-cash-receipts-process */}
+
+These questions test [Controls in the Cash Receipts Process](/aud/internal-control/controls-in-business-processes#controls-in-the-cash-receipts-process).
+
+<MultipleChoice id="MCQ-AUD-01451">
+
+At Kodiak Corp., a mailroom clerk opens the mail, lists each customer check on a remittance list, and endorses it for deposit only. The cashier deposits the checks intact each day, and the receivables clerk posts customer accounts from the remittance advices. One day the mailroom clerk pockets a \$4,800 check and its remittance advice before listing them. Kodiak has about 900 customers. Which control would most likely bring the theft to light?
+
+- [o] Monthly statements mailed to customers by someone outside receivables
+  > The customer's account still shows the \$4,800 as unpaid. When the customer sees its statement and objects, the question goes to someone independent of receivables, who finds a payment that never reached the account.
+- A daily comparison of the remittance list with the validated deposit slip
+  > The stolen check was never listed, so the list and the deposit agree. This comparison catches checks lost after they are listed, not before.
+- A monthly bank reconciliation by someone who neither handles cash nor posts receivables
+  > The check is in neither Kodiak's cash records nor the bank's, so the reconciliation shows no difference. A reconciliation finds differences between two records, not an omission both share.
+- A daily comparison of the remittance list with the postings to customer accounts
+  > The check was never listed and never posted, so the list and the postings agree as well. Like the comparison with the deposit, it starts after the point where the check was taken.
+
+Each cash receipts control covers a different point in the flow. Listing and endorsing checks on arrival makes any check that goes missing afterward visible, and comparing the list with the deposit and with the postings catches checks diverted or misposted after they are listed. A check taken before it is listed leaves no trace in the list, the deposit, the postings, or the bank's records, so every comparison among them agrees. The one record that still shows the problem is the customer's own account, which the payment never reached. Statements sent by someone outside receivables, with customers' questions going to that person, bring out exactly that kind of payment. The number of customers does not change the answer.
+
+</MultipleChoice>
+
+## Controls in the Payroll Process {/* #controls-in-the-payroll-process */}
+
+These questions test [Controls in the Payroll Process](/aud/internal-control/controls-in-business-processes#controls-in-the-payroll-process).
+
+<MultipleChoice id="MCQ-AUD-01452">
+
+At Grizzly Inc., human resources approves pay rates, but payroll clerks can also change rates in the employee master file. A payroll clerk raises a friend's hourly rate from \$24 to \$31 without HR's approval. The friend is a current employee who works every hour recorded, and supervisors approve all hours. Which control would most directly detect the change?
+
+- Supervisors' approval of each employee's hours before payroll runs
+  > The friend works every hour recorded, so the hours are right. Approving hours does nothing about the rate they are paid at.
+- Comparison of the payroll register with HR's list of active employees
+  > The friend is an active employee, so the name appears on both lists. This comparison addresses pay to people who do not work for Grizzly, not pay at the wrong rate.
+- [o] Review of the master file's change log by someone outside payroll
+  > The rate change is recorded in the master file's change log. Someone independent of payroll who reviews the log against HR's approvals finds a change that HR never approved.
+- Treasury's monthly reconciliation of the payroll bank account
+  > The bank paid exactly what payroll sent, so the reconciliation shows no difference.
+
+Payroll's two main risks are paying people who do not work for the entity and paying the wrong amount. The amount depends on hours and rates. Supervisors' approval addresses the hours. HR's approval of rates and its exclusive control of the master file address the rates, and a review of the master file's change log by someone outside payroll detects a rate change that went around HR. Grizzly's design is already weak, since payroll can change the file it pays from, so the change-log review is the control that would catch the clerk. A department manager's review of each pay run's register for her own staff could also notice an unusual amount after the fact.
+
+</MultipleChoice>
+
+## Controls in the Inventory and Production Process {/* #controls-in-the-inventory-and-production-process */}
+
+These questions test [Controls in the Inventory and Production Process](/aud/internal-control/controls-in-business-processes#controls-in-the-inventory-and-production-process).
+
+<MultipleChoice id="MCQ-AUD-01453">
+
+At Polar Inc., the storekeeper has custody of the raw materials storeroom and also keeps the perpetual inventory records. Each quarter she counts the storeroom and adjusts the records to agree with her count. The storeroom is locked, and only storeroom staff may enter. Which change would most improve the design of these controls?
+
+- Count the storeroom monthly instead of quarterly, with the storekeeper counting
+  > More frequent counts by the same person add nothing independent. She could still hide a shortage by adjusting the records to whatever she counts.
+- [o] Give the records to someone without custody, with independent counts
+  > With the records kept by someone without custody, and counts taken by people independent of both, a shortage shows up as a difference that someone other than the storekeeper must investigate and approve before the records change.
+- Restrict entry to the storeroom further, to the storekeeper alone
+  > A tighter lock keeps others out, but the risk here is the storekeeper herself, who already holds the goods, the records, and the count.
+- Investigate material usage variances from standard each month
+  > Variance analysis can point to wrong quantities charged to production, but it is broad and indirect, and it does nothing about a storekeeper who can make the records agree with what is on hand.
+
+In the inventory and production process, each movement of goods should be authorized and recorded, and the records should be kept apart from the goods. The perpetual records are kept by people without custody of the goods, people independent of both compare them with physical counts, and differences are investigated and approved before the records are adjusted. A shortage then becomes a difference that someone else must explain. Polar's storekeeper holds the goods, keeps the records, and takes the count, so she could take materials and adjust the records to match what is left. The lock keeps others out but not her.
+
+</MultipleChoice>
+
+## Controls Over Property and Equipment {/* #controls-over-property-and-equipment */}
+
+These questions test [Controls Over Property and Equipment](/aud/internal-control/controls-in-business-processes#controls-over-property-and-equipment).
+
+<MultipleChoice id="MCQ-AUD-01454">
+
+Sloth Security's maintenance managers sometimes charge purchases of new equipment to repairs and maintenance expense to stay within their capital budgets. Internal audit plans a physical verification of equipment at two of Sloth's eight locations this year. Which procedure most directly addresses the risk that this practice creates?
+
+- Tracing items on the fixed asset register to the equipment on the floor
+  > Starting from the register tests existence. Equipment that was expensed never reached the register, so a test that starts there cannot find it.
+- Reconciling the fixed asset register to the general ledger
+  > Expensed equipment is in neither the register nor the property accounts in the ledger, so the two still agree.
+- Recalculating depreciation on a sample of register entries
+  > Recalculating depreciation tests amounts already on the register. It cannot find equipment that was never added.
+- [o] Tracing equipment on the floor to the fixed asset register
+  > Starting from the equipment on hand and looking for each item on the register finds assets that were bought but never recorded, which is the completeness problem that expensing creates.
+
+Physical verification compares the fixed asset register with the assets on hand in both directions, and each direction addresses a different assertion. Tracing from the register to the floor finds assets recorded but no longer there, a problem of existence. Tracing from the floor to the register finds assets on hand but never recorded, often because their cost was expensed, a problem of completeness. Sloth's managers expense new equipment, so it is on the floor but not on the register, and only the floor-to-register direction can find it. Accounting's review of how large repair and maintenance invoices are coded, under the capitalization policy, would address the same risk earlier.
+
+</MultipleChoice>
+
+## The Risk and Control Matrix {/* #the-risk-and-control-matrix */}
+
+These questions test [The Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#the-risk-and-control-matrix).
+
+<MultipleChoice id="MCQ-AUD-01455">
+
+A staff auditor drafts one row of Polar Inc.'s risk and control matrix: "Shipments never billed; completeness of revenue; the billing supervisor reviews the shipments-not-invoiced report." The senior says the row does not yet describe the control well enough to evaluate and test. Which information should the staff auditor add to the row?
+
+- [o] Its frequency, its type, and the evidence it leaves
+  > A matrix describes each control by who performs it, how often, whether it is automated or manual and preventive or detective, and what evidence it leaves. The draft names the performer but none of the rest.
+- The sample size the auditor will use to test its operation
+  > A sample size is a decision about the auditor's own test, made later and recorded against the row. It does not describe how the control works.
+- The total revenue Polar recorded in the prior year
+  > Prior-year revenue may help in setting materiality, but it says nothing about how this control operates.
+- Management's written representation that the control operates
+  > A representation is a form of inquiry, not part of the control's description. The row needs facts about how the control works, which the walkthrough confirms.
+
+A risk and control matrix links each what-could-go-wrong and its assertion to the control that addresses it, and describes the control well enough to evaluate and test: who performs it, how often, whether it is automated or manual and preventive or detective, and what evidence it leaves. The draft names the risk, the assertion, the performer, and the action, but not that the review is daily, manual, and detective, or that it leaves an initialed report in a review log. Those facts tell the auditor how to judge the design and, later, how to test the control's operation. The conclusions on design and implementation, and any tests, are then recorded against the row.
+
+</MultipleChoice>
+
+## Choosing the Controls to Test {/* #choosing-the-controls-to-test */}
+
+These questions test [Choosing the Controls to Test](/aud/internal-control/controls-in-business-processes#choosing-the-controls-to-test).
+
+<MultipleChoice id="MCQ-AUD-01456">
+
+Kodiak Corp.'s auditor plans to rely on controls for the occurrence, accuracy, and cutoff of revenue and wants to test as few controls as it can. Kodiak's general IT controls have been tested and are effective. The risk and control matrix maps the following controls to revenue. Which one control should the auditor select as the key control?
+
+- The sales director's monthly review of sales by region against budget
+  > A comparison of totals with budget is broad and imprecise. It would catch only large, sustained errors, not a wrong price or date on individual invoices.
+- [o] The ERP's billing of confirmed shipments at order prices, dated at shipment
+  > One automated control addresses all three assertions: it bills only confirmed shipments (occurrence), at shipped quantities and order prices (accuracy), dated at shipment (cutoff). With effective general IT controls, it may need only one test.
+- The billing supervisor's daily review of shipments with no matching invoice
+  > This review looks for shipments that were never billed, a completeness risk. It does nothing about invoices for goods not shipped or billed at the wrong price.
+- The monthly reconciliation of the receivables subledger to the general ledger
+  > A wrong or fictitious invoice reaches the subledger and the ledger the same way, so the reconciliation does not address occurrence, accuracy, or cutoff.
+
+When several controls address a risk, the auditor need not test them all. It tests the controls important to its conclusion, preferring ones that address the risk directly and precisely, that cover several assertions or locations at once, and that need less evidence to test. Kodiak's automated invoicing control acts on every invoice and addresses occurrence, accuracy, and cutoff together, and with effective general IT controls it may need only one test, so it is the efficient key control. The budget review is too imprecise, the unbilled-shipments review addresses completeness, and the reconciliation finds only differences between two records.
+
+</MultipleChoice>
+
+## Design and Implementation Versus Operating Effectiveness {/* #design-and-implementation-versus-operating-effectiveness */}
+
+These questions test [Design and Implementation Versus Operating Effectiveness](/aud/internal-control/controls-in-business-processes#design-and-implementation-versus-operating-effectiveness).
+
+<MultipleChoice id="MCQ-AUD-01457">
+
+Panda Industries is a nonissuer. Its auditor has identified the controls below and has evaluated the design and implementation of each. Substantive procedures alone can provide sufficient appropriate evidence for every relevant assertion. For which control must the auditor also test operating effectiveness?
+
+- A control over journal entries, which the auditor must identify in every audit
+  > Controls over journal entries must be identified, and their design and implementation evaluated, in every audit. Their operation must be tested only if the auditor relies on them.
+- A control over a significant risk, for which a substantive response is planned
+  > A control over a significant risk must be identified and its design and implementation evaluated. With a substantive response planned and no reliance, its operation need not be tested.
+- [o] A control the auditor plans to rely on to reduce substantive tests
+  > Relying on a control to assess control risk below the maximum and reduce substantive work requires evidence that the control operated effectively throughout the period of reliance.
+- A control the auditor saw operate on one transaction in a walkthrough
+  > A walkthrough is how design and implementation are usually evaluated. Seeing a control in a walkthrough does not create a requirement to test its operation; reliance does.
+
+In every audit, the auditor evaluates the design and implementation of the controls it identifies: controls over significant risks, controls over journal entries, controls whose operating effectiveness it plans to test, and others it judges appropriate. Testing operating effectiveness is a further step, required when the auditor plans to rely on a control, when substantive procedures alone cannot provide sufficient appropriate evidence, and in an integrated audit. Panda is a nonissuer and substantive procedures are enough, so only the control the auditor plans to rely on must be tested, across the period of reliance.
+
+</MultipleChoice>
+
+## Is the Control Effectively Designed? {/* #is-the-control-effectively-designed */}
+
+These questions test [Is the Control Effectively Designed?](/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed).
+
+<MultipleChoice id="MCQ-AUD-01458">
+
+At Honey Entertainment, the accounts payable clerk who adds and changes vendors in the vendor master file also reviews the weekly report of vendor master changes and initials it to show that each change was authorized. The report lists every change, comes from a system log that users cannot edit, and is reviewed within two days of the week's end. What should the auditor conclude about the design of the review?
+
+- Effectively designed, because the report is complete and reviewed promptly
+  > Complete information and prompt review answer two of the design questions. Neither helps when the reviewer is checking her own work.
+- [o] Not effectively designed, because the clerk reviews her own changes
+  > A control assigned to someone with incompatible duties is not effectively designed. The clerk could add a fictitious vendor and then approve the change herself.
+- Not effectively designed, because vendor changes should be reviewed daily
+  > A weekly review completed within two days is timely for vendor changes. The weakness is who performs the review, not when.
+- No conclusion is possible until the review is tested across the year
+  > Design is concluded from the control's description and the walkthrough. Testing operation across the year is a separate step, needed only for reliance.
+
+A control is effectively designed if, operated as prescribed by people with the necessary authority and competence, it can prevent, or detect and correct, a material misstatement. One of the design questions concerns the performer: is the control assigned to someone independent of the work it checks? A control assigned to someone with incompatible duties is not effectively designed, however complete its information and however prompt its timing. Honey's clerk reviews the changes she made herself, so the review would never catch a fictitious vendor she added. Assigning the review to someone who cannot change the vendor master would fix the design.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01459">
+
+Each month, Cub Entertainment's sales director reviews a list of every credit memo issued that month and agrees each one to an approved return or dispute record. An accounting assistant builds the list by typing each credit memo from the ERP into a spreadsheet, and no one checks the list against the ERP. The sales director has no access to billing, and credit memos total about \$2 million a year. Which aspect of the review's design is weakest?
+
+- The precision of the review
+  > The director agrees every credit memo on the list to an approved return or dispute, so the review is precise about the items it sees.
+- The timing of the review
+  > A monthly review lets errors be found and corrected before the statements are prepared.
+- The independence of the reviewer
+  > The director has no access to billing, so she is not checking her own work.
+- [o] The information the review uses
+  > The review is only as good as the list, which is typed by hand and never checked against the ERP. A credit memo left off or typed wrong would never reach the director.
+
+Among the design questions, information asks whether the information a control uses is complete and accurate. Cub's review is precise, timely, and performed by someone independent, but it works from a hand-built list that no one agrees to the ERP. A credit memo left off the list, by error or on purpose, is never reviewed, so the review cannot be counted on to cover every credit. The design would be sound if the director worked from a system report whose logic is tested, or if someone agreed the spreadsheet's count and total to the ERP. The annual total of credit memos does not change the analysis.
+
+</MultipleChoice>
+
+## Has It Been Placed in Operation? {/* #has-it-been-placed-in-operation */}
+
+These questions test [Has It Been Placed in Operation?](/aud/internal-control/controls-in-business-processes#has-it-been-placed-in-operation).
+
+<MultipleChoice id="MCQ-AUD-01460">
+
+Ursa Security, a nonissuer, has an ERP that is set to reject any vendor invoice whose number matches an invoice already entered for the same vendor. The AP supervisor says the check has worked for years, and last year's audit workpapers concluded that it was implemented. Which procedure would best allow Ursa's auditor to conclude that the check is implemented this year?
+
+- [o] Having a clerk enter a duplicate invoice and seeing the ERP reject it
+  > Reperforming the check on a current transaction shows that it exists and works now. That corroborates the supervisor's statement, which inquiry alone cannot do.
+- Asking the AP clerks whether the ERP has ever rejected a duplicate invoice
+  > Asking more people is still inquiry, and inquiry alone never establishes that a control is implemented.
+- Relying on last year's conclusion, since the supervisor reports no changes
+  > Implementation is determined with procedures applied to a current transaction. Last year's conclusion and the supervisor's assurance are not evidence about this year.
+- Reading the ERP vendor's user manual, which describes the duplicate check
+  > A manual shows that the software can perform the check, not that Ursa has it switched on and is using it.
+
+A control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting evidence of performance, observing the control, or reperforming it. For an automated edit check, the most direct procedure is to try a transaction the check should stop, just as a walkthrough may ask a clerk to change a locked price field. Last year's conclusion and the supervisor's assurance do not speak to this year, and a software manual shows what the system can do, not what Ursa's ERP is set to do.
+
+</MultipleChoice>
+
+## Documenting the Conclusion {/* #documenting-the-conclusion */}
+
+These questions test [Documenting the Conclusion](/aud/internal-control/controls-in-business-processes#documenting-the-conclusion).
+
+<MultipleChoice id="MCQ-AUD-01461">
+
+Kodiak Corp., a nonissuer, requires its controller to approve each manual journal entry to revenue in the ERP before it posts. In the walkthrough, the auditor inspected the three manual revenue entries made in October, found the controller's approval before posting on each, and concluded that the control is effectively designed and implemented. Kodiak's general IT controls have been tested and are effective. Which statement belongs in the auditor's conclusion about what the result means for the audit plan?
+
+- The walkthrough also supports the approval's operating effectiveness for the year
+  > That extension applies to an automated control backed by effective general IT controls. A manual approval depends on a person doing it each time, so October's entries say nothing about other months.
+- Control risk for the occurrence of revenue can now be assessed below the maximum
+  > Design and implementation support the risk assessment, not reliance. Control risk stays at the maximum until operating effectiveness is tested.
+- No further work on the approval is needed, because the ERP requires it
+  > The ERP routes each entry to the controller, but the review itself is manual. Whether she examined each entry with care throughout the year is a question of operation.
+- [o] Reliance would require testing a sample of entries across the year
+  > The approval is manual, so evidence that it operated throughout the period takes a sample of entries from across the period of reliance. Until then, control risk stays at the maximum.
+
+AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control, and a good conclusion also says what the result means for the audit plan. For an automated control with effective general IT controls, the walkthrough can also support operating effectiveness for the year. A manual control is different: the controller must review every entry, every month, and October's three entries show only that she did so then. So the conclusion records that reliance would require a sample of entries across the period, and that until then control risk stays at the maximum. Approval of manual entries is also one of the journal entry controls AU-C 315 requires the auditor to identify in every audit.
+
+</MultipleChoice>
+
+## When the Answer Is No {/* #when-the-answer-is-no */}
+
+These questions test [When the Answer Is No](/aud/internal-control/controls-in-business-processes#when-the-answer-is-no).
+
+<MultipleChoice id="MCQ-AUD-01462">
+
+Polar Inc., a nonissuer, lets the buyers who issue purchase orders also record the receipt of goods in its ERP. Polar's auditor concludes that the three-way match, which relies on those receiving records, is not effectively designed to address the occurrence of purchases, since a buyer could order from a vendor and record a receipt for goods that never arrived. Which response by the auditor is most appropriate?
+
+- Test the operating effectiveness of the match to see how often it failed
+  > A control that is not effectively designed is neither relied on nor tested. Even operating perfectly, it could not meet its objective, so testing its operation would show nothing useful.
+- [o] Look for other controls over the same risk and evaluate their design
+  > The auditor looks for other controls that address the risk, such as a count of goods at the dock by someone outside purchasing, and evaluates their design and implementation.
+- Move substantive tests of purchases to an interim date and reduce sample sizes
+  > The response goes the other way: more persuasive procedures, at or near year-end, over larger samples or whole populations.
+- Communicate the deficiency only if it proves to be a material weakness
+  > Significant deficiencies, not only material weaknesses, are communicated in writing to those charged with governance. The auditor first evaluates severity, alone and in combination with other deficiencies.
+
+When a control is not effectively designed, the auditor does not rely on it or test it, and control risk for the affected assertions is at the maximum. The auditor then looks for other controls that address the same risk and evaluates their design and implementation. It changes the nature, timing, and extent of substantive procedures: more persuasive procedures, at or near year-end, over larger samples or whole populations. It considers fraud, since a buyer who can record receipts has the opportunity to have a vendor paid for goods never delivered. And it evaluates severity, communicating significant deficiencies and material weaknesses in writing to those charged with governance.
+
+</MultipleChoice>
+
+## The Client's Process Narrative {/* #the-clients-process-narrative */}
+
+These questions test [The Client's Process Narrative](/aud/internal-control/controls-in-business-processes#the-clients-process-narrative).
+
+<MultipleChoice id="MCQ-AUD-01463">
+
+Panda Industries' revenue disaggregation note is prepared from the ERP's sales-by-product-line report, which the controller runs at year-end and copies into the note. Panda's revenue is about \$58 million, in four product lines. In walking revenue through to the financial statements, which procedure best addresses whether the report is a reliable source for the note?
+
+- [o] Agreeing the report's total to the ledger and tracing an invoice into it
+  > Agreeing the total shows that the report captures all recorded revenue, and tracing an invoice into it shows that a sale lands in the right product line. Together they address the completeness and accuracy of the report's data.
+- Inspecting the controller's approval of manual journal entries to revenue
+  > This control addresses manual entries to the ledger. It does not show that the report feeding the note is complete or classifies sales correctly.
+- Confirming year-end receivables balances with a sample of customers
+  > Confirmations address the existence of receivables. They say nothing about how revenue is split among product lines.
+- Asking the controller whether the report has ever contained errors
+  > Inquiry alone does not show that the report is complete and accurate.
+
+A significant process runs past the ledger to the financial statements and disclosures, as Bear Co.'s order-to-cash process ends with its revenue disaggregation note. When a disclosure comes from a system report, the auditor needs evidence that the report's data are complete and accurate. Agreeing the report's total to revenue in the general ledger shows that it is complete, and tracing a transaction into it shows that sales are classified in the right product line, the same procedures the Bear Co. walkthrough applied to its note. Inquiry, the approval of journal entries, and confirmations do not address the report. The amount of revenue and the number of product lines do not change the procedure.
+
+</MultipleChoice>
+
+## Walkthrough Notes: Sales Order SO-48213 {/* #walkthrough-notes-sales-order-so-48213 */}
+
+These questions test [Walkthrough Notes: Sales Order SO-48213](/aud/internal-control/controls-in-business-processes#walkthrough-notes-sales-order-so-48213).
+
+<MultipleChoice id="MCQ-AUD-01464">
+
+In a walkthrough at Grizzly Inc., the auditor traces an order from a customer whose credit limit is \$80,000. On the order date, the customer's open balance was \$61,500, including \$9,000 more than 60 days past due. The order was for 90 tents at \$210 and 50 stoves at \$95. The warehouse later shipped everything but 10 stoves, which were backordered. Grizzly's ERP is set to hold any order that would take a customer's balance over its credit limit. By what amount did the order take the customer over its limit when it was entered?
+
+- \$0
+  > This compares the order alone, \$23,650, with the \$80,000 limit. The credit check compares the limit with the balance the order would create: the open balance plus the order.
+- \$4,200
+  > This prices only the quantities shipped, 40 stoves. The check runs when the order is entered, before anything ships, so it uses the full order of 50 stoves.
+- [o] \$5,150
+  > The order is 90 × \$210 = \$18,900 plus 50 × \$95 = \$4,750, or \$23,650. The open balance plus the order is \$61,500 + \$23,650 = \$85,150, which is \$5,150 over the \$80,000 limit.
+- \$14,150
+  > This adds the \$9,000 past due to the open balance, but the \$61,500 already includes it, so it is counted twice.
+
+A credit check compares the customer's exposure after the order, its open balance plus the new order, with its credit limit at the moment the order is entered. The order is 90 × \$210 = \$18,900 for the tents plus 50 × \$95 = \$4,750 for the stoves, or \$23,650. The exposure is \$61,500 + \$23,650 = \$85,150, which is \$5,150 over the \$80,000 limit, so a check working as designed should have held the order. If the walkthrough finds that it was not held, the auditor asks why, for example whether the check is switched off for some customers. The backorder does not change the computation, and the past-due amount is already in the open balance, though it is worth noting for the valuation of receivables.
+
+</MultipleChoice>
+
+## Risk and Control Matrix {/* #risk-and-control-matrix */}
+
+These questions test [Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#risk-and-control-matrix).
+
+<MultipleChoice id="MCQ-AUD-01465">
+
+Polar Inc.'s warehouse system sends each day's shipments to its ERP in a nightly interface. The ERP invoices each shipment it receives at the shipped quantity and the sales order price, and dates the invoice with the ship date. Polar's terms are FOB shipping point. A staff auditor's risk and control matrix maps this control to the occurrence, accuracy, cutoff, and completeness of revenue. Which mapping should the senior question?
+
+- Occurrence, because the invoice date can differ from the order date
+  > The order date does not matter. Invoicing only shipments the warehouse recorded means each billed sale happened, so the control does address occurrence.
+- Accuracy, because a customer's purchase order may show a different price
+  > The control bills at the price on Polar's sales order, not the customer's purchase order, and at the quantity shipped. That is what accuracy requires, so the mapping holds.
+- Cutoff, because the ERP posts invoices to the ledger only once a night
+  > Each invoice carries the ship date, so a shipment on the last day of the year is recorded in that year even though it posts overnight. The mapping to cutoff holds.
+- [o] Completeness, because it can bill only shipments that reach the ERP
+  > A shipment lost in the interface is never invoiced, and nothing in this control would notice. Completeness needs another control, such as a review of shipments with no matching invoice.
+
+Each feature of an automated invoicing control maps to an assertion. Invoicing only shipments the warehouse recorded addresses occurrence, billing shipped quantities at sales order prices addresses accuracy, and dating each invoice with the ship date addresses cutoff under FOB shipping point terms. Completeness is the control's limit: it can bill only shipments that reach the ERP. If the interface drops a shipment, the sale is never recorded and the control cannot notice, so the matrix should map completeness to a separate control, such as a daily review of a report of shipments with no matching invoice.
+
+</MultipleChoice>
+
+## Solution {/* #solution */}
+
+These questions test [Solution](/aud/internal-control/controls-in-business-processes#solution).
+
+<MultipleChoice id="MCQ-AUD-01466">
+
+Sloth Security, a nonissuer, documents a control in which the AP supervisor reviews a daily ERP report of goods received with no matching vendor invoice and accrues or clears each item. The report is complete and accurate, and the supervisor is independent of purchasing and receiving. In the walkthrough, the auditor learns that the supervisor left in June. Since then the report has gone each morning to her old email address, which no one reads. What should the auditor conclude about the control?
+
+- Not effectively designed, because the report goes to a mailbox no one reads
+  > The design, a daily review of a complete report by an independent supervisor, is sound. A report that reaches no one is a failure to perform the control, not a flaw in how it was designed.
+- Effectively designed and implemented, because the ERP still produces the report
+  > Producing the report is only the first step. The control is the review, and no one has performed it since June.
+- [o] Effectively designed, but not placed in operation since June
+  > The review would address unrecorded liabilities if someone performed it, but no one does. A properly designed control that does not operate as designed is a deficiency in operation.
+- Not effectively designed, because a detective review cannot address completeness
+  > A detective control can address completeness when it starts from the population that should be recorded. This report starts from goods received, which is exactly that population.
+
+A control is effectively designed if, operated as prescribed, it could prevent or detect a material misstatement, and it is placed in operation if it exists and the entity is using it. Sloth's review starts from goods received, the population that should be recorded, uses a complete and accurate report, and is assigned to someone independent, so its design is sound. But no one has performed it since June, so it has not been in operation since then: a deficiency in operation affecting the completeness of payables and the related costs. Control risk for completeness is at the maximum, the auditor evaluates the deficiency's severity, and it expands its search for unrecorded liabilities at year-end. A review that resumes later in the year cannot be relied on for the months it was missed.
+
+</MultipleChoice>

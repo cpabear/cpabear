@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01100",
+  "hash": "41a186f17cec",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01100.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Debit Fund Balance (Unassigned); credit Fund Balance (Committed).\" The ordinance meets both tests for committing a stabilization amount, and setting aside fund balance is a reclassification, not a use of resources.\n\n**Debit Fund Balance (Unassigned); credit Fund Balance (Committed).** This is the answer. The ordinance is formal action of the board, the highest level of decision-making authority, and it limits the money to a specific circumstance not expected to occur routinely: a governor's disaster declaration. So the $2,000,000 moves from unassigned, where it had been, to committed.\n\n```journal\nDr. Fund Balance (Unassigned)[e] 2,000,000\nCr. Fund Balance (Committed)[e] 2,000,000\n```\n\n**Debit Fund Balance (Unassigned); credit Fund Balance (Restricted).** Restricted fund balance needs a constraint from outside parties, a constitution, or enabling legislation, and the stem rules those out. The board can rescind its own ordinance, so its constraint is a commitment, not a restriction.\n\n**Debit Fund Balance (Unassigned); credit Fund Balance (Assigned).** GASB 54 does not report stabilization amounts as assigned. This one meets the committed criteria; one that did not would stay in unassigned.\n\n**Debit Expenditures; credit Fund Balance (Committed).** Setting aside fund balance uses no resources: no cash leaves and nothing is bought. A reclassification moves amounts between classifications and never involves expenditures, so total fund balance does not change.",
+      "followups": [
+        "What entry would rescinding the ordinance require?",
+        "How would a revenue shortfall trigger change the classification?",
+        "What happens to the committed amount when a disaster occurs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01100.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two rules: how a stabilization amount is classified, and how a reclassification is recorded.\n\n**Classifying the set-aside.** GASB 54 classifies stabilization (\"rainy day\") amounts by the source of the constraint, with a high bar for committed:\n\n| Circumstance | Classification |\n|---|---|\n| Required by enabling legislation, a constitution, or an outside party | Restricted |\n| Formal action of the highest decision-making authority, with specific circumstances for use not expected to occur routinely | Committed |\n| Neither | Unassigned (in the general fund) |\n\nPolar's ordinance is formal action of the board, and a governor's disaster declaration is a specific circumstance not expected to recur routinely, unlike an ordinary revenue shortfall. Nothing outside requires the set-aside. So the $2,000,000 is committed.\n\n**Recording it.** A reclassification moves amounts between fund balance classifications. It never involves revenues or expenditures, and it never changes total fund balance. The money had been unassigned, so the entry takes it out of unassigned and puts it in committed:\n\n```journal\nDr. Fund Balance (Unassigned)[e] 2,000,000\nCr. Fund Balance (Committed)[e] 2,000,000\n```\n\nSee [Stabilization Arrangements](/bar/governmental-transactions-and-items/fund-balances-and-components#stabilization-arrangements).",
+      "followups": [
+        "What would make this set-aside restricted instead?",
+        "Does the committed amount appear in net position?",
+        "What must the notes say about this arrangement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01100.mcq-explain-choices": 1,
+    "MCQ-BAR-01100.mcq-concept": 1,
+    "MCQ-BAR-01100.mcq-remember": 1
+  }
+}

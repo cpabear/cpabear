@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01108",
+  "hash": "9249f418e6b4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01108.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $285,000. A change in useful life or salvage value is a change in accounting estimate, applied prospectively: the carrying amount at the date of the change, less the revised salvage value, is spread over the revised remaining life.\n\n**$150,000.** This keeps the original estimates: ($4,800,000 - $300,000) ÷ 30 = $150,000. That was the right depreciation for Years 1 through 8, but from Year 9 the revised life and salvage value apply.\n\n**$231,000.** This applies the new estimates as if they had held from the start: ($4,800,000 - $180,000) ÷ 20 = $231,000, using a revised total life of 8 + 12 = 20 years. A change in estimate does not reach back to the original cost. It starts from the carrying amount at the date of the change.\n\n**$275,000.** This uses the right carrying amount and remaining life but keeps the original $300,000 salvage value: ($3,600,000 - $300,000) ÷ 12 = $275,000. The revised salvage value of $180,000 is the one subtracted.\n\n**$285,000.** This is the answer. Depreciation for Years 1 through 8 was $150,000 × 8 = $1,200,000, so the carrying amount at the start of Year 9 is $4,800,000 - $1,200,000 = $3,600,000. From Year 9: ($3,600,000 - $180,000) ÷ 12 = $285,000 a year.\n\nThe $6,500,000 replacement cost is there to distract. Depreciation allocates historical cost, so a current replacement cost plays no part.",
+      "followups": [
+        "Why isn't a catch-up adjustment recorded for Years 1 through 8?",
+        "What would Year 9 depreciation be if only the life changed?",
+        "When would replacement cost matter for a capital asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01108.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a government accounts for a change in an asset's useful life or salvage value.\n\nThe idea: useful lives and salvage values are estimates, and better information about the future should change the future, not rewrite the past. So the government takes the asset as it stands today, its carrying amount, and spreads what is left to depreciate over the years it now expects.\n\nThe rule, under GASB 100: a change in useful life or salvage value is a change in accounting estimate, applied **prospectively**. The carrying amount at the date of the change, less the revised salvage value, is spread over the revised remaining life. Depreciation already recorded is not restated, and no catch-up adjustment is made.\n\n| Period | Basis | Annual depreciation |\n|---|---|--:|\n| Years 1 to 8 | ($4,800,000 - $300,000) ÷ 30 | $150,000 |\n| Years 9 to 20 | ($3,600,000 - $180,000) ÷ 12 | $285,000 |\n\nThe carrying amount at the start of Year 9 is $4,800,000 - ($150,000 × 8) = $3,600,000. The totals tie out: $1,200,000 over the first eight years plus $285,000 × 12 = $3,420,000 over the last twelve is $4,620,000, the cost less the revised salvage value of $180,000. Year 9 depreciation is $285,000. See [Changes in Useful Life](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#changes-in-useful-life).",
+      "followups": [
+        "Does the modified approach use the same prospective treatment?",
+        "What if the review had extended the garage's life instead?",
+        "Would a revised salvage value alone be applied prospectively too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01108.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the original annual depreciation.** ($4,800,000 - $300,000) ÷ 30 = $150,000.\n2. **Compute accumulated depreciation through Year 8.** $150,000 × 8 = $1,200,000.\n3. **Find the carrying amount at the start of Year 9.** $4,800,000 - $1,200,000 = $3,600,000.\n4. **Subtract the revised salvage value.** $3,600,000 - $180,000 = $3,420,000 left to depreciate.\n5. **Spread it over the revised remaining life.** $3,420,000 ÷ 12 = $285,000.\n\nThe answer is $285,000.\n\nOn the exam, a change in estimate always starts from the carrying amount at the date of the change. Use the new salvage value and the remaining life, not the new total life.",
+      "followups": [
+        "What is the garage's carrying amount at the end of Year 9?",
+        "What if the salvage value had stayed at $300,000?",
+        "How much total depreciation will the garage ever record?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01108.mcq-explain-choices": 1,
+    "MCQ-BAR-01108.mcq-concept": 1,
+    "MCQ-BAR-01108.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00916",
+  "hash": "5d45afa8a919",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00916.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500; $150. Only the $5,000 spent on the car is nonqualified, and only its earnings portion, 30%, is taxable and subject to the 10% additional tax.\n\n**$1,500; $150.** This is the answer. Tuition, fees, books, supplies, a computer, and room and board for a full-time student are qualified: $35,000. The $5,000 for the car is not. Of that $5,000, 30% is earnings: $1,500 of income and 10% × $1,500 = $150 of additional tax.\n\n**$1,950; $195.** This treats the $1,500 laptop as nonqualified: ($5,000 + $1,500) × 30% = $1,950. Computers used by the student are qualified higher education expenses.\n\n**$5,000; $500.** This taxes the whole nonqualified $5,000. Every distribution is part contributions and part earnings in the account's proportion, and the contributions part, 70%, comes back tax-free because it was made with after-tax dollars.\n\n**$5,250; $525.** This treats the $12,500 of room and board as nonqualified: ($5,000 + $12,500) × 30% = $5,250. Room and board is a qualified expense for a student enrolled at least half-time, and Quinn is full time.\n\n| Expense | Qualified? |\n|---|---|\n| Tuition and fees, $20,000 | Yes |\n| Books and supplies, $1,000 | Yes |\n| Laptop, $1,500 | Yes |\n| Room and board, $12,500 | Yes (at least half-time) |\n| Car, $5,000 | No |",
+      "followups": [
+        "What if Quinn had received a $5,000 tax-free scholarship?",
+        "Would private high school tuition count as qualified?",
+        "Can the mother change the beneficiary to Quinn's sibling?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00916.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which expenses a 529 plan can pay tax-free, and how a partly nonqualified distribution is taxed.\n\nThe idea: a 529 plan's growth is tax-free when it pays for education. Money spent on anything else gives up that benefit, but only for the earnings, because the contributions were made with after-tax dollars.\n\nThe rule: qualified higher education expenses are tuition, fees, books, supplies, equipment, computers, and room and board for a student enrolled at least half-time. Every distribution is part contributions and part earnings, in the same proportion as the whole account. When part of a distribution is not used for qualified expenses, the earnings portion of that part is ordinary income and bears a 10% additional tax, unless an exception, such as tax-free scholarships, death, or disability, applies.\n\nApplied to Quinn's mother: $35,000 of the $40,000 went to qualified expenses, and $5,000 went to a car. The account is $30,000 ÷ $100,000 = 30% earnings, so $5,000 × 30% = $1,500 is ordinary income to her, with a $150 additional tax. The other $3,500 of the car money is a tax-free return of contributions.\n\nThe chapter's [Qualified Tuition Programs (529 Plans)](/tcp/personal-financial-planning#qualified-tuition-programs-529-plans) table lists the qualified expenses and the exceptions.",
+      "followups": [
+        "What if Quinn were enrolled less than half-time?",
+        "How much can a 529 plan pay for K-12 expenses?",
+        "Can leftover 529 money move to Quinn's Roth IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00916.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the expenses.** Qualified: $20,000 + $1,000 + $1,500 + $12,500 = $35,000. Nonqualified: the $5,000 for the car.\n2. **Find the earnings share.** $30,000 ÷ $100,000 = 30%.\n3. **Taxable earnings.** $5,000 × 30% = $1,500, ordinary income to the mother as the account owner.\n4. **Additional tax.** No scholarship, death, or disability exception applies: 10% × $1,500 = $150.\n5. **Contributions.** The other $5,000 × 70% = $3,500 comes back tax-free.\n\nThe answer is $1,500; $150. On the exam, mark each expense as qualified or not, then tax only the earnings share of the nonqualified total.",
+      "followups": [
+        "What if the account were half earnings?",
+        "What if the mother spent $8,000 on the car?",
+        "What if Quinn received a $2,000 tax-free scholarship?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00916.mcq-explain-choices": 1,
+    "MCQ-TCP-00916.mcq-concept": 1,
+    "MCQ-TCP-00916.mcq-steps": 1
+  }
+}

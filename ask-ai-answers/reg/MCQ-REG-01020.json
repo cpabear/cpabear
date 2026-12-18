@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01020",
+  "hash": "728c0d7ebfaa",
+  "answers": [
+    {
+      "id": "MCQ-REG-01020.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Grizzly may treat Polar's failure to respond as a repudiation. A party that gets no adequate assurance within a reasonable time, not more than 30 days, after a proper written demand may treat the contract as repudiated.\n\n**Grizzly breached by not paying the deposit.** Once a party with reasonable grounds for insecurity demands adequate assurance in writing, it may suspend its own performance until the assurance arrives. Grizzly's demand on May 1 let it hold back the June 1 deposit.\n\n**Grizzly must wait until September 1.** Waiting for the delivery date is exactly what the adequate assurance rule spares Grizzly. Polar's failure to give assurance within 30 days is itself a repudiation, so Grizzly need not wait to see whether Polar will perform.\n\n**Grizzly may treat the silence as a repudiation.** This is the answer. Missed deliveries to other customers gave Grizzly reasonable grounds for insecurity, its demand was in writing, and 35 days passed with no response. Grizzly may cancel and buy the salmon elsewhere.\n\n**Grizzly may cancel only on an express statement.** A repudiation can be an express statement that a party will not perform, but it does not have to be. Failure to provide adequate assurance after a proper demand counts as one too.",
+      "followups": [
+        "What could Grizzly recover if salmon costs more elsewhere?",
+        "Can a repudiating party take back its repudiation?",
+        "What if Polar had sent assurance on day 20?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01020.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the right to demand adequate assurance of performance, the UCC's tool for a party who fears, but does not know, that the other side will not perform.\n\n**The idea.** A buyer who hears its seller is in trouble should not have to keep paying and wait for a delivery that may never come. Nor should it be able to walk away on a rumor. The UCC lets it ask for reassurance, pause while it waits, and treat silence as a refusal.\n\n**The rule.** When reasonable grounds for insecurity arise about the other party's performance, a party may demand adequate assurance in writing and suspend its own performance until it receives it. Failure to provide adequate assurance within a reasonable time, not more than 30 days, is a repudiation. Once there is a repudiation, the other party may treat the contract as breached and pursue any remedy.\n\n**Applied here.**\n\n- Polar's missed deliveries to other customers gave Grizzly reasonable grounds for insecurity.\n- Grizzly demanded assurance in writing on May 1, so it could suspend its own performance, including the June 1 deposit.\n- By June 5, 35 days had passed with no reply, more than the 30-day limit.\n\nPolar's silence is a repudiation, and Grizzly may cancel and buy the salmon elsewhere.\n\nSee [Anticipatory Repudiation and Adequate Assurance](/reg/business-law/sales-article-of-the-ucc#anticipatory-repudiation-and-adequate-assurance).",
+      "followups": [
+        "What can a party do after an express repudiation?",
+        "When can a repudiation no longer be retracted?",
+        "How would Grizzly's cover damages be measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01020.mcq-explain-choices": 1,
+    "MCQ-REG-01020.mcq-concept": 1
+  }
+}

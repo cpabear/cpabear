@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00925",
+  "hash": "b97099cc9c8d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00925.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $485. Taylor's log meets the general record-keeping rule for every expense, but lodging and any other expense of $75 or more also need documentary evidence, such as a receipt.\n\n**$420.** This counts only the airfare, the one expense with a receipt. A receipt is not required for every expense. For an expense under $75, other than lodging, a log kept at the time that records the amount, time and place, and business purpose is enough, so the $30 and $35 taxi fares count.\n\n**$485.** This is the answer: the $420 airfare with its receipt, plus the $30 and $35 taxi fares, each under $75 and recorded in the log. The lodging and the dry cleaning are left out because neither has a receipt.\n\n**$555.** This adds the $70 of lodging because it is under $75. The $75 threshold does not apply to lodging: any lodging cost needs documentary evidence, such as the hotel's bill, whatever the amount.\n\n**$640.** This counts every expense on the strength of the log. The log satisfies §274(d), but the receipt rule is an added requirement for lodging and for any other expense of $75 or more, so the $70 of lodging and the $85 of dry cleaning are not substantiated.\n\n| Expense | Amount | Receipt needed? | Substantiated? |\n|---|---:|---|---|\n| Airfare | $420 | Yes, $75 or more | Yes |\n| Lodging | $70 | Yes, any lodging | No |\n| Dry cleaning | $85 | Yes, $75 or more | No |\n| Taxi fares | $30 and $35 | No, each under $75 | Yes |",
+      "followups": [
+        "Could Taylor estimate her business mileage at year-end?",
+        "What records does a business gift require?",
+        "What happens to a deduction that is not substantiated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00925.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the substantiation rules for travel expenses.\n\nThe idea: the taxpayer bears the burden of proving every deduction, and for travel, gifts, and listed property the Code is stricter than usual, because these expenses are easy to overstate and hard for the IRS to check. Records made at the time are required, and for larger items, so is documentary evidence.\n\nThe rule: §274(d) requires adequate records or sufficient evidence of the amount, the time and place, and the business purpose of each travel expense, with no estimates allowed. On top of that, documentary evidence, such as a receipt, is required for any lodging cost and for any other expense of $75 or more. An expense that fails its rule can be disallowed even if it was real.\n\nApplied to Taylor: her log, written at the time, covers the amount, date, place, and business purpose of every expense, so the §274(d) records are in place. The receipt rule then sorts the expenses. The $420 airfare is $75 or more but has a receipt. The two taxi fares are each under $75 and are not lodging, so the log is enough. The $70 of lodging needs a receipt at any amount, and the $85 of dry cleaning is $75 or more, so neither is substantiated. The total substantiated is $420 + $30 + $35 = $485.\n\nThe chapter's section on [Substantiation](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#substantiation) lists the rules for each kind of item.",
+      "followups": [
+        "What does a $250 charitable gift require?",
+        "When does a noncash gift need a qualified appraisal?",
+        "Can the burden of proof ever shift to the IRS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00925.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the general records.** Travel falls under §274(d). Taylor's log, kept at the time, records the amount, date, place, and business purpose of every expense, so that rule is met.\n2. **Flag lodging.** Lodging always needs documentary evidence. The $70 night has no receipt, so it is out.\n3. **Flag other expenses of $75 or more.** The $420 airfare has a receipt, so it stays. The $85 of dry cleaning has none, so it is out.\n4. **Keep the small expenses.** The taxi fares of $30 and $35 are each under $75, so the log is enough.\n5. **Add what is left.** $420 + $30 + $35 = $485.\n\nThe answer is $485. On the exam, ask two questions of each expense: is it lodging, and is it $75 or more? A yes to either means it needs a receipt.",
+      "followups": [
+        "What if Taylor had kept the hotel bill?",
+        "Is the $75 test applied to each expense separately?",
+        "What if the log left out the business purpose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00925.mcq-explain-choices": 1,
+    "MCQ-REG-00925.mcq-concept": 1,
+    "MCQ-REG-00925.mcq-steps": 1
+  }
+}

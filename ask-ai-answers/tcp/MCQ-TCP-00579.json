@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00579",
+  "hash": "ba695f7e7dcf",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00579.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,025. Excess net passive income is net passive income times the share of passive investment income that exceeds 25% of gross receipts: $140,000 × $60,000 ÷ $160,000 = $52,500, taxed at 21%.\n\n**$11,025.** This is the answer. Twenty-five percent of $400,000 of gross receipts is $100,000, so the $160,000 of interest and dividends exceeds it by $60,000, three-eighths of the passive investment income. Net passive income is $160,000 - $20,000 of directly connected expenses = $140,000. Three-eighths of that is $52,500, which is below the $150,000 of taxable income, and 21% × $52,500 = $11,025.\n\n**$12,600.** This is 21% × $60,000, the excess of passive investment income over 25% of gross receipts. That excess only sets the fraction. The tax base is net passive income times the excess's share of passive investment income.\n\n**$29,400.** This is 21% × $140,000, all of the net passive income. Only the part in proportion to the excess over 25% of gross receipts is taxed; the passive income up to the 25% line is not.\n\n**$33,600.** This is 21% × $160,000, all of the passive investment income, before the directly connected expenses and without the excess fraction.\n\nThe fact that 2026 is the first year over 25% is there to distract. The §1375 tax applies in every year the test is failed while the corporation has AE&P; three consecutive years matter only for ending the election.",
+      "followups": [
+        "What if Panda had no accumulated E&P?",
+        "How would three years like this affect Panda's election?",
+        "Does the §1375 tax reduce what passes through?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00579.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the excess net passive income tax of §1375, the cost an S corporation with C corporation earnings pays for having too much passive income.\n\nIn plain English, Congress did not want a former C corporation with old earnings to become an S corporation and sit on investments. So if it still has accumulated E&P and its passive investment income (royalties, most rents, dividends, interest, annuities) is more than 25% of gross receipts, it pays a 21% corporate tax on the \"excess\" part of its net passive income. The tax applies every year the test is failed, not only after three years.\n\nThe formula:\n\n$$\\text{Excess net passive income} = \\text{NPI} \\times \\frac{\\text{PII} - 25\\% \\times \\text{gross receipts}}{\\text{PII}}$$\n\nIt cannot exceed taxable income computed as if the corporation were a C corporation.\n\n| Panda's figures | Amount |\n|---|---:|\n| Passive investment income (PII) | $160,000 |\n| 25% of $400,000 gross receipts | 100,000 |\n| Excess PII | 60,000 |\n| Net passive income ($160,000 - $20,000) | 140,000 |\n| Excess net passive income ($140,000 × 60/160) | 52,500 |\n| Tax at 21% | $11,025 |\n\nThe $52,500 is below the $150,000 of taxable income, so the tax is $11,025. Eliminating the $50,000 of AE&P would stop the tax for later years. See [Planning Around Termination](/tcp/entity-tax-planning/tax-planning-for-s-corporations#planning-around-termination).",
+      "followups": [
+        "Which receipts count as passive investment income?",
+        "How can Panda eliminate its accumulated E&P?",
+        "Are rents always passive investment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00579.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the tax applies.** Panda has $50,000 of AE&P, and its passive investment income is more than 25% of gross receipts.\n2. **Compute 25% of gross receipts.** 25% × $400,000 = $100,000.\n3. **Compute the excess passive investment income.** $160,000 - $100,000 = $60,000.\n4. **Compute net passive income.** $160,000 - $20,000 = $140,000.\n5. **Compute excess net passive income.** $140,000 × $60,000 ÷ $160,000 = $52,500.\n6. **Check the taxable income limit.** $52,500 is less than $150,000, so it stands.\n7. **Apply the rate.** 21% × $52,500 = $11,025.\n\nAnswer: $11,025.\n\nThe 25% test uses gross amounts; the expenses come in only at step 4, when you figure the tax base.",
+      "followups": [
+        "What if Panda's taxable income had been $40,000?",
+        "What if passive investment income had been $100,000?",
+        "What if the directly connected expenses were $60,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00579.mcq-explain-choices": 1,
+    "MCQ-TCP-00579.mcq-concept": 1,
+    "MCQ-TCP-00579.mcq-steps": 1
+  }
+}

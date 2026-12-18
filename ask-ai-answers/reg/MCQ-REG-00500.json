@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00500",
+  "hash": "1eb7e7c51e15",
+  "answers": [
+    {
+      "id": "MCQ-REG-00500.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,000. Tom's gross income is $40,000 of wages plus $12,000 of tips, and he has no adjustments, so his AGI is $52,000. The qualified tips deduction and the car loan interest deduction are both deductions from AGI: they reduce taxable income, not AGI.\n\n**$37,500.** This subtracts both deductions in computing AGI: $52,000 - $12,000 - $2,500 = $37,500. Both are claimed on Schedule 1-A and subtracted from AGI, in addition to the standard deduction.\n\n**$40,000.** This leaves the tips out of gross income, as if the tips deduction were an exclusion. Qualified tips are still gross income, still subject to Social Security and Medicare taxes; the deduction for them comes after AGI.\n\n**$49,500.** This subtracts the car loan interest as an adjustment: $52,000 - $2,500 = $49,500. The car loan interest deduction is available whether or not Tom itemizes, but that does not make it an adjustment. It is a deduction from AGI.\n\n**$52,000.** This is the answer. $40,000 + $12,000 = $52,000, with nothing to subtract above the line.\n\nThe deductions do matter one step later. With the 2026 single standard deduction of $16,100, Tom's taxable income would be $52,000 - $16,100 - $12,000 - $2,500 = $21,400, but the question asks only for AGI.",
+      "followups": [
+        "Why does it matter whether a deduction reduces AGI?",
+        "Which deductions are adjustments to income?",
+        "Can Tom take both deductions with the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00500.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where on the return a deduction is taken, which decides whether it lowers AGI.\n\n| Layer | Examples | Effect |\n|---|---|---|\n| Adjustments (above the line) | Educator expenses, student loan interest, HSA contributions, half of SE tax | Reduce AGI |\n| Standard or itemized deduction | The larger of the two | Reduce taxable income |\n| Deductions with or without itemizing | QBI; for 2025 through 2028, the senior, tips, overtime, and car loan interest deductions | Reduce taxable income, not AGI |\n\nThe newer deductions are easy to misfile. The tips and car loan interest deductions are available whether or not the taxpayer itemizes, which makes them look like adjustments, but they are subtracted from AGI, on Schedule 1-A. They reduce taxable income but do not help with AGI-based floors and phase-outs. And the tips themselves stay in gross income; the deduction does not exclude them.\n\nSo Tom's AGI is simply his gross income, $40,000 of wages + $12,000 of tips = $52,000, with no adjustments to subtract. See [Deductions Available With or Without Itemizing](/reg/taxation-of-individuals/adjustments-and-deductions#deductions-available-with-or-without-itemizing).",
+      "followups": [
+        "Do these deductions phase out using AGI or MAGI?",
+        "How does the exam treat wages that might include tips?",
+        "Is the non-itemizer charitable deduction in this group?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00500.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute gross income.** Wages of $40,000 + qualified tips of $12,000 = $52,000. Tips are income even though they qualify for a deduction.\n2. **Subtract adjustments.** Tom has none.\n3. **Set the two deductions aside.** The tips deduction ($12,000, under the $25,000 cap) and the car loan interest deduction ($2,500, under the $10,000 cap) are deductions from AGI, claimed on Schedule 1-A.\n4. **State AGI.** $52,000 - $0 = $52,000.\n\nThe answer is $52,000. On the exam, when a question asks for AGI, stop after the adjustments. The 2025-2028 deductions, the QBI deduction, and the standard or itemized deductions all come after AGI.",
+      "followups": [
+        "What if Tom's tips were $30,000?",
+        "What if Tom also paid $2,000 of student loan interest?",
+        "What if Tom's car were used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00500.mcq-explain-choices": 1,
+    "MCQ-REG-00500.mcq-concept": 1,
+    "MCQ-REG-00500.mcq-steps": 1
+  }
+}

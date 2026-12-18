@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01098",
+  "hash": "16cd7ec1a1bb",
+  "answers": [
+    {
+      "id": "MCQ-REG-01098.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,500; ($800). Digital assets are property: they are ordinary income at fair market value when received for services or as rewards, and a later disposition produces capital gain or loss measured from that value.\n\n**$500; $5,200.** This leaves the client's payment untaxed until Nia gives up the units and then treats them as having no basis. Units received for services are self-employment income at their $6,000 value when received, and that value becomes their basis.\n\n**$6,000; ($800).** This gets the client's payment and the exchange right but leaves out the $500 of mining rewards. Mining rewards are ordinary income at their fair market value when the taxpayer gains control of them.\n\n**$6,500; ($800).** This is the answer. Ordinary income is $6,000 + $500 = $6,500. Exchanging units with a $6,000 basis for a token worth $5,200 is a $5,200 - $6,000 = ($800) capital loss, short-term because she held the units for about seven months.\n\n**$6,500; $0.** This treats the exchange of one digital asset for another as nontaxable, like a like-kind exchange. Exchanging a digital asset for a different one is a taxable disposition, and §1031 applies only to real property.\n\nThe bitcoin plays no part: buying a digital asset with cash and holding it is not a taxable event, so its $400 increase in value is not reported until Nia sells, exchanges, or spends it.",
+      "followups": [
+        "What is Nia's basis in the new token?",
+        "Would spending the units on a laptop be taxable?",
+        "Is the client's payment subject to self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01098.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the tax treatment of digital assets. The one rule that explains most of the results is that the IRS treats a digital asset as property, not currency.\n\nFrom that rule:\n\n- **Receipt can be income.** Digital assets received for services are compensation (self-employment income for a contractor, reported on Schedule C), and staking rewards, mining rewards, and hard-fork airdrops are ordinary income. Each is measured at fair market value when the taxpayer gains control, and that value becomes basis.\n- **Disposition is a sale.** Selling for dollars, exchanging for a different digital asset, or spending on goods or services produces capital gain or loss: amount realized minus basis. There is no like-kind exchange, because §1031 covers only real property.\n- **Buying and holding is not taxable,** and neither is moving units between one's own wallets.\n\nFor Nia, the client's units are $6,000 of income and take a $6,000 basis, and the mining rewards are $500 of ordinary income, for $6,500. The October exchange realizes $5,200 against a $6,000 basis: an $800 short-term capital loss. The bitcoin bought with cash produces nothing yet.\n\nSee [Digital Assets](/reg/taxation-of-individuals/gross-income#digital-assets).",
+      "followups": [
+        "How is a hard-fork airdrop taxed?",
+        "Which forms report Nia's exchange?",
+        "Can an NFT be taxed at the 28% rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01098.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Client payment.** Units for services: $6,000 of ordinary (self-employment) income, and a basis of $6,000.\n2. **Mining rewards.** Fair market value when she gains control: $500 of ordinary income.\n3. **Total ordinary income.** $6,000 + $500 = $6,500.\n4. **The exchange.** The amount realized is the new token's $5,200 value: $5,200 - $6,000 basis = ($800), a short-term capital loss.\n5. **The bitcoin.** Bought with cash and held: no taxable event.\n\nThe answer is $6,500; ($800). On the exam, give each transaction its own line and ask whether it is a receipt (ordinary income at fair market value) or a disposition (gain or loss measured from basis).",
+      "followups": [
+        "What if the new token were worth $7,000?",
+        "When does the new token's holding period start?",
+        "What if Nia later sold the mining rewards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01098.mcq-explain-choices": 1,
+    "MCQ-REG-01098.mcq-concept": 1,
+    "MCQ-REG-01098.mcq-steps": 1
+  }
+}

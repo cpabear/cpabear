@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00374",
+  "hash": "0f35f4ac50b2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00374.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,500. The five regional accounts hold 5 × $120,000 = $600,000. Sweeping them daily into a central account leaves $100,000 in total, freeing $600,000 - $100,000 = $500,000. Invested in Treasury bills, that earns $500,000 × 4% = $20,000 a year, and after the $7,500 cost of the transfers, the net benefit is $12,500.\n\n**$12,500.** This is the answer, valuing the $500,000 freed at the 4% Treasury bill rate and subtracting the cost.\n\n**$16,500.** This frees all $600,000: $600,000 × 4% - $7,500 = $24,000 - $7,500 = $16,500. The five accounts still need $100,000 in total, so only $500,000 is freed.\n\n**$20,000.** This is the interest on the $500,000 freed, before the $7,500 a year the transfers cost.\n\n**$27,500.** This values the cash freed at the bank line's 7%: $500,000 × 7% - $7,500 = $35,000 - $7,500 = $27,500. Freed cash is worth the borrowing rate only when it repays borrowing. Polar has nothing drawn on its line, so the cash earns the 4% Treasury bill rate.\n\nBeyond the interest, pooling gives Polar's treasurer one balance to invest and one to borrow against.",
+      "followups": [
+        "When would the 7% rate be the right one to use?",
+        "How is concentration banking different from zero-balance accounts?",
+        "What if each account needed $40,000 to operate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00374.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests concentration banking and how to value the cash it frees.\n\nThe idea: a company that collects through many regional banks ends each day with idle money scattered across them. Concentration banking sweeps those balances, by automated transfer, into one central account each day. The regional accounts keep only what they need, and the treasurer gets one balance to invest and one to borrow against.\n\nThe value takes two steps. First, cash freed = idle balances now - balances still needed: 5 × $120,000 - $100,000 = $500,000. Second, the yearly benefit is that cash times the rate it will actually earn or save, less the yearly cost.\n\nWhich rate applies depends on what Polar does with the cash:\n\n| Use of freed cash | Rate | Applies to Polar? |\n|---|---|---|\n| Repay borrowing | Borrowing rate, 7% | No, nothing is drawn on the line |\n| Invest | Treasury bill rate, 4% | Yes |\n\nSo the benefit is $500,000 × 4% = $20,000 a year, less $7,500 for the transfers, or $12,500.\n\nThe chapter's Panda example works the same way: four regional accounts with $600,000 of idle balances in total, run with $100,000, free $500,000, worth $20,000 a year at a 4% Treasury bill rate. That is why the answer is $12,500. See [Concentration Banking and Zero-Balance Accounts](/bar/business-analysis-prospective/working-capital-management#concentration-banking-and-zero-balance-accounts).",
+      "followups": [
+        "What if Polar had $500,000 drawn on its line?",
+        "Is concentration banking on the collection or the payment side?",
+        "What transfer cost would wipe out the benefit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00374.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Idle balances now.** 5 accounts × $120,000 = $600,000.\n2. **Cash freed.** $600,000 - $100,000 left in the accounts = $500,000.\n3. **Pick the rate.** Polar has nothing drawn on its bank line, so the cash is invested in Treasury bills at 4%, not used to save 7% interest.\n4. **Annual earnings.** $500,000 × 4% = $20,000.\n5. **Net benefit.** $20,000 - $7,500 = $12,500.\n\nThe answer is $12,500.\n\nOn the exam, check whether the company owes anything before using a borrowing rate. Freed cash is worth the borrowing rate when it repays debt, and the investment rate when there is nothing to repay.",
+      "followups": [
+        "What if the sweeps cost $25,000 a year?",
+        "What if the accounts could run with $50,000 in total?",
+        "How would zero-balance accounts free cash on the payment side?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00374.mcq-explain-choices": 1,
+    "MCQ-BAR-00374.mcq-concept": 1,
+    "MCQ-BAR-00374.mcq-steps": 1
+  }
+}

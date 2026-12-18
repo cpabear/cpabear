@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00205",
+  "hash": "28b94d1e8ebc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00205.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is April, Year 2, through March, Year 3. A rolling budget adds a new period as each period ends, so it always covers a full planning horizon. Cub drops January, February, and March of Year 2 as each ends and adds January, February, and March of Year 3.\n\n**April, Year 2, through March, Year 3.** This is the answer: twelve months, starting with the first month that has not yet ended.\n\n**January through December, Year 2.** This keeps the original annual budget unchanged. That is how a traditional annual budget works, but a rolling budget drops each month as it ends and adds a new one.\n\n**April through December, Year 2.** This drops the months that have ended without adding new ones, so the horizon shrinks to nine months. A rolling budget always covers a full twelve months.\n\n**April, Year 2, through December, Year 3.** This adds a whole new year at once, giving a 21-month horizon. A rolling budget adds one period for each period that ends.\n\nThe price of this approach is more administrative effort: Cub has to update its budget every month.",
+      "followups": [
+        "What would the budget cover after the June update?",
+        "Can a rolling budget be updated quarterly instead?",
+        "Why is a full planning horizon useful?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00205.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rolling, or continuous, budget. An annual budget prepared at the start of the year looks twelve months ahead in January but only one month ahead in December. A rolling budget fixes that by adding a new period each time a period ends, so management always sees a full planning horizon.\n\nThe rule: with a 12-month rolling budget updated monthly, each update drops the month just ended and adds the same month a year later.\n\n| Update after | Month dropped | Month added | Budget covers |\n|---|---|---|---|\n| January, Year 2 | January, Year 2 | January, Year 3 | February, Year 2, through January, Year 3 |\n| February, Year 2 | February, Year 2 | February, Year 3 | March, Year 2, through February, Year 3 |\n| March, Year 2 | March, Year 2 | March, Year 3 | April, Year 2, through March, Year 3 |\n\nThe trade-off is effort: someone has to update the budget every month, which an annual budget avoids. After the March update, Cub's budget covers April, Year 2, through March, Year 3. See [Budget Approaches](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#budget-approaches).",
+      "followups": [
+        "How is a rolling budget different from a flexible one?",
+        "Does a rolling budget remove budgetary slack?",
+        "What does a rolling budget cost compared with an annual one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00205.mcq-explain-choices": 1,
+    "MCQ-BAR-00205.mcq-concept": 1,
+    "MCQ-BAR-00205.mcq-remember": 1
+  }
+}

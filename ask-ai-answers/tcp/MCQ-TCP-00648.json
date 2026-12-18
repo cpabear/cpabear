@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00648",
+  "hash": "aa54d18518c9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00648.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $274,000. Kodiak received no boot for the $14,000 of exchange expenses to reduce, so all of it is added to the basis of the rental building.\n\n**$246,000.** This subtracts the expenses from basis, $260,000 - $14,000, as if they were boot received. Expenses Kodiak pays add to its investment in the new property; with no boot to reduce, they work like boot given.\n\n**$260,000.** This carries over the land's basis and drops the expenses, as if they were deductible. Exchange expenses are not deducted, and when there is no boot to absorb them, they go into basis.\n\n**$274,000.** This is the answer. The land's $260,000 basis plus the $14,000 of expenses is $274,000. Check: Kodiak's amount realized is $400,000 - $14,000 = $386,000, its realized gain is $386,000 - $260,000 = $126,000, all deferred, and $400,000 - $126,000 = $274,000.\n\n**$400,000.** This is the building's FMV, which would be its basis only if the exchange were taxable. The $126,000 realized gain is deferred and keeps basis below value.",
+      "followups": [
+        "What if Kodiak had also received $5,000 of cash?",
+        "How do the expenses change Kodiak's realized gain?",
+        "Does the land's holding period tack onto the building?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00648.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where exchange expenses go when the taxpayer receives no boot.\n\nExchange expenses, such as commissions and closing costs, are never deducted. They reduce the amount realized, like selling expenses on a sale. Then they are applied in a set order: first against any cash or other boot received, and whatever is left over is added to the basis of the new property, just like boot given. The idea is that money spent to complete the exchange is part of the taxpayer's investment in what it received.\n\nKodiak received nothing but the building, so the first step has nothing to work on, and all $14,000 goes to basis:\n\n| Kodiak | Amount |\n|---|---:|\n| Building received | $400,000 |\n| Less exchange expenses | (14,000) |\n| Amount realized | $386,000 |\n| Adjusted basis of land | (260,000) |\n| Realized gain, all deferred | $126,000 |\n| Basis: $260,000 + $14,000 | $274,000 |\n\nThe usual check confirms it: the building's $400,000 FMV less the $126,000 deferred gain is $274,000. The chapter's Bear Co. example makes the same point: with no cash received, its $10,000 of expenses raised the new land's basis from $200,000 to $210,000. See [Exchange Expenses](/tcp/property-transactions/nontaxable-disposition-of-assets#exchange-expenses).",
+      "followups": [
+        "Why do leftover expenses act like boot given?",
+        "Would a qualified intermediary's fee be treated the same?",
+        "Are commissions on a cash sale handled the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00648.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount realized.** $400,000 - $14,000 = $386,000.\n2. **Find the realized gain.** $386,000 - $260,000 = $126,000.\n3. **Check for boot.** No cash or other property was received, and neither property carries debt, so recognized gain is $0 and all $126,000 is deferred.\n4. **Apply the expenses.** With no boot to reduce, all $14,000 is added to basis.\n5. **Find the basis.** $260,000 - $0 + $14,000 + $0 = $274,000.\n6. **Check.** $400,000 FMV - $126,000 deferred gain = $274,000.\n\nAnswer: $274,000.\n\nThe FMV-minus-deferred-gain check is the quickest way to catch a basis error when expenses are involved: it works only if the expenses were taken out of the amount realized.",
+      "followups": [
+        "Is the building's basis split with the land beneath it?",
+        "What if Kodiak's expenses had been $40,000?",
+        "Can Kodiak deduct any of the $14,000 now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00648.mcq-explain-choices": 1,
+    "MCQ-TCP-00648.mcq-concept": 1,
+    "MCQ-TCP-00648.mcq-steps": 1
+  }
+}

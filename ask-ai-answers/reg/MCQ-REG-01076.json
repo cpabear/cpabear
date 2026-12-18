@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01076",
+  "hash": "16e5a6f87e19",
+  "answers": [
+    {
+      "id": "MCQ-REG-01076.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $10,000 loss. An asset placed in service and disposed of in the same year gets no depreciation at all, neither MACRS nor bonus depreciation, so its basis on the sale is its full cost.\n\n**$0; $10,000 loss.** With no depreciation, basis stays at $80,000, and the sale for $70,000 produces a loss of $80,000 - $70,000 = $10,000. The decline in value shows up as a loss on the sale, reported on Form 4797, rather than as depreciation.\n\n**$11,432; $1,432 gain.** This correctly denies bonus depreciation but still claims first-year MACRS: $80,000 × 14.29% = $11,432, leaving basis of $68,568 and a gain of $1,432. The same-year rule denies MACRS too.\n\n**$80,000; $10,000 loss.** This fixes the sale but leaves the bonus depreciation on the schedule, so the same cost would be deducted twice: once as depreciation and again through a basis that was never reduced. No depreciation is allowed, so basis stays at cost, and only the $10,000 loss is deducted.\n\n**$80,000; $70,000 gain.** This is the draft. It claims 100% bonus depreciation, reducing basis to $0, and reports all $70,000 of proceeds as gain. Bonus depreciation is not allowed for property bought and sold in the same year.\n\nThe equipment also comes out of Grizzly's 40% test for the mid-quarter convention, which can change the convention for every other 2026 addition.",
+      "followups": [
+        "How does this sale affect Grizzly's 40% test?",
+        "What if Grizzly had sold the equipment in January 2027?",
+        "What if the equipment had sold for $85,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01076.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule for an asset placed in service and disposed of in the same year.\n\nThe idea: depreciation spreads an asset's cost over the years it is used. When a business buys and sells an asset within one tax year, there is no later year to spread anything over, and the sale itself measures how much value the asset lost. So the tax law allows no depreciation and lets the gain or loss on the sale do the work.\n\nThe rule: an asset placed in service and disposed of in the same year gets no depreciation at all: no MACRS, and no bonus depreciation either. Its basis on the sale is its full cost, so any decline in value shows up as a loss on the sale. The asset is also left out of the 40% test for the mid-quarter convention, which can change the convention for every other addition. A draft that depreciates such an asset, or counts it in the test, needs correcting.\n\nApplied here: Grizzly bought the equipment in March and sold it in September 2026. It gets no depreciation, so basis stays at $80,000, and the $70,000 sale produces a $10,000 loss. The draft's $80,000 of bonus depreciation and its $70,000 gain both come off.\n\nSee [Assets Bought and Sold in the Same Year](/reg/property-transactions/how-to-review-a-depreciation-schedule#assets-bought-and-sold-in-the-same-year).",
+      "followups": [
+        "Does this rule apply to an asset scrapped the same year?",
+        "Which other assets are left out of the 40% test?",
+        "How is an asset sold in a later year depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01076.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the same-year disposal.** Placed in service in March 2026 and sold in September 2026.\n2. **Set depreciation.** No MACRS and no bonus depreciation: $0.\n3. **Find basis.** Cost with no depreciation: $80,000.\n4. **Compute the gain or loss.** Proceeds of $70,000 minus basis of $80,000: a loss of $80,000 - $70,000 = $10,000.\n5. **Fix the rest of the schedule.** Remove the bonus depreciation and take the equipment out of the 40% test.\n\nGrizzly reports $0 of depreciation and a $10,000 loss. On the exam, check the disposal date of every addition before computing any first-year depreciation.",
+      "followups": [
+        "What if the equipment had sold for $90,000?",
+        "Would the mid-quarter convention change the answer?",
+        "Where is the loss reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01076.mcq-explain-choices": 1,
+    "MCQ-REG-01076.mcq-concept": 1,
+    "MCQ-REG-01076.mcq-steps": 1
+  }
+}

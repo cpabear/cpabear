@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00833",
+  "hash": "6b8e43c68992",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00833.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200. Amounts excluded through a dependent care FSA reduce the credit's expense cap dollar for dollar, so the comparison is the FSA's tax savings against the credit Casey gives up.\n\n**$600.** This figures the credit-only option on the $6,000 cap: 20% × $6,000 = $1,200, and $1,800 - $1,200 = $600. The $6,000 cap applies to two or more qualifying individuals. Casey has one child, so the cap is $3,000 and the credit alone is worth only $600.\n\n**$1,200.** This is the answer. Excluding $7,500 at a 24% rate saves $1,800 of income tax. The exclusion wipes out the $3,000 cap, so no credit remains. Claiming the credit instead would save 20% × $3,000 = $600. The FSA wins by $1,800 - $600 = $1,200.\n\n**$1,300.** This subtracts the FSA from Casey's expenses rather than from the cap. On that reasoning, $8,000 - $7,500 = $500 of day care still earns a 20% credit of $100, so the FSA plan would save $1,900. But the excluded amount comes off the $3,000 cap itself, leaving a cap of zero, so the $500 earns no credit.\n\n**$1,800.** This counts the FSA's savings but compares them with nothing. Choosing the FSA means giving up the $600 credit Casey could otherwise claim, so the extra savings are $600 less.\n\n| Option | Income tax saved |\n|---|---|\n| Dependent care FSA ($7,500 excluded at 24%) | $1,800 |\n| Credit alone (20% × $3,000) | $600 |\n| Difference | $1,200 |\n\nCounting payroll tax, the FSA saves even more, since salary reductions through a cafeteria plan escape FICA too.",
+      "followups": [
+        "What if Casey had two children instead of one?",
+        "Does the FSA also save Casey's FICA tax?",
+        "How does the credit rate fall to 20% at higher AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00833.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a dependent care FSA interacts with the child and dependent care credit. Both help pay for day care, but the same dollars cannot get both benefits, so a family has to compare them.\n\nThe rule: starting in 2026, a dependent care FSA lets an employee exclude up to $7,500 of wages a year ($3,750 for married filing separately), an amount fixed in the statute and not indexed. The credit is a percentage of qualifying expenses up to $3,000 for one dependent or $6,000 for two or more, and the rate falls to a 20% floor at higher incomes. Any amount excluded through the FSA comes off the expense cap itself, dollar for dollar, not off the total expenses.\n\nFor Casey, the FSA excludes $7,500, which saves 24% × $7,500 = $1,800 of income tax. The exclusion exceeds the $3,000 cap for one child, so the cap drops to zero and no credit remains, even for the $500 of day care the FSA does not cover. Skipping the FSA and claiming the credit would save 20% × $3,000 = $600. The FSA saves $1,200 more, and its payroll tax savings widen the gap. For most middle- and higher-income families, the exclusion beats the 20% credit.\n\nSee [Flexible Spending Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#flexible-spending-accounts).",
+      "followups": [
+        "When would the credit beat the dependent care FSA?",
+        "Is the $7,500 exclusion limit indexed for inflation?",
+        "Can a family use both the FSA and the credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00833.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Figure the FSA's savings.** Excluding $7,500 at a 24% rate: 24% × $7,500 = $1,800.\n2. **Check what credit survives the FSA.** One child gives a $3,000 expense cap. Subtract the exclusion from the cap: $3,000 - $7,500 is below zero, so the cap is $0 and no credit remains.\n3. **Figure the credit-only option.** Expenses of $8,000 exceed the $3,000 cap, so the credit is 20% × $3,000 = $600.\n4. **Compare.** $1,800 - $600 = $1,200.\n\nThe FSA saves $1,200 more income tax. On the exam, always subtract the FSA exclusion from the cap, not from the expenses, and check which cap the number of dependents sets.",
+      "followups": [
+        "What if Casey excluded only $2,000 through the FSA?",
+        "How much FICA would the $7,500 exclusion save?",
+        "What credit rate applies at an AGI of $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00833.mcq-explain-choices": 1,
+    "MCQ-TCP-00833.mcq-concept": 1,
+    "MCQ-TCP-00833.mcq-steps": 1
+  }
+}

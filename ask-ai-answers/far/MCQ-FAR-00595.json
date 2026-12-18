@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00595",
+  "hash": "061fbd1835ac",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00595.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. A 40% likelihood fails the more-likely-than-not recognition test, so Kodiak recognizes none of the benefit, and the whole $80,000 it claimed is a liability for unrecognized tax benefits.\n\n**$0.** This relies on the low chance of an examination. The recognition test assumes the tax authority will examine the position with full knowledge of all relevant information, so the odds of being audited, or of the deduction being noticed, play no part.\n\n**$16,800.** This multiplies the benefit by the tax rate: $80,000 × 21%. The $80,000 is already a reduction in taxes, not a deduction from income, so it is the amount at stake as it stands.\n\n**$48,000.** This recognizes part of the benefit in proportion to the 40% likelihood: $80,000 × 40% = $32,000 recognized, and $80,000 - $32,000 = $48,000 unrecognized. A position that fails step 1 gets no benefit at all, and the measurement step is never reached.\n\n**$80,000.** This is the answer. The position's likelihood of being sustained on its technical merits is 40%, not more than 50%, so it fails recognition. Kodiak recognizes no benefit and records a liability for the full $80,000 claimed on its return.\n\nTwo facts are there to distract: the 21% rate, since the benefit is already stated in tax, and the advisers' view that the deduction will probably never be challenged.\n\n```journal\nDec 31, Year 1\nDr. Income tax expense[x] 80,000\nCr. Liability for unrecognized tax benefits[l] 80,000\n```",
+      "followups": [
+        "What if the likelihood had been 60% instead?",
+        "When could Kodiak recognize this benefit later?",
+        "How is interest on this liability accrued and classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00595.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the recognition step for uncertain tax positions, and in particular the assumption that the tax authority will examine.\n\nUncertain tax positions follow two steps, in order:\n\n1. **Recognition.** A benefit is recognized only if the position is more likely than not (more than 50%) to be sustained on examination, based on its technical merits. The company must assume the tax authority will examine the position with full knowledge of all relevant information.\n2. **Measurement.** For a position that passes, recognize the largest amount of benefit with a cumulative probability of more than 50% of being realized on settlement.\n\nThe examination assumption matters here. Kodiak's advisers think the deduction will probably never be challenged, but that is detection risk, and the recognition test ignores it. Judged on its technical merits alone, the position has a 40% chance of being sustained, which fails step 1. A failed position gets no benefit, so step 2 is never reached, and there is no partial recognition based on the 40%.\n\nKodiak claimed $80,000 of tax savings on its return and recognizes none of it, so it records a liability for unrecognized tax benefits of $80,000, with a charge to income tax expense. If the statute of limitations later expires, or the position is settled or comes to meet the threshold, Kodiak recognizes the benefit in that period. See [Uncertain Tax Positions](/far/special-topics-and-transactions/accounting-for-income-taxes#uncertain-tax-positions).",
+      "followups": [
+        "Why does the test ignore the chance of an audit?",
+        "How is a position measured once it passes recognition?",
+        "What if a court later ruled in Kodiak's favor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00595.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply step 1, recognition.** Is the position more than 50% likely to be sustained on its technical merits? Kodiak estimates 40%, so no.\n2. **Ignore detection risk.** The test assumes the tax authority examines with full knowledge, so the advisers' view that a challenge is unlikely changes nothing.\n3. **Skip step 2.** A position that fails recognition gets no benefit, so no measurement is needed.\n4. **Compute the liability.** Benefit claimed on the return - benefit recognized = $80,000 - $0 = $80,000.\n5. **Check the units.** The $80,000 is a reduction in taxes already, so do not multiply it by the 21% rate.\n\nOn the exam, settle recognition before anything else. Probabilities, audit odds, and tax rates in the stem are often there to pull you into a calculation the rule never reaches.",
+      "followups": [
+        "What if the $80,000 were a deduction, not a tax reduction?",
+        "What entry records Kodiak's liability?",
+        "What if the statute of limitations expires in Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00595.mcq-explain-choices": 1,
+    "MCQ-FAR-00595.mcq-concept": 1,
+    "MCQ-FAR-00595.mcq-steps": 1
+  }
+}

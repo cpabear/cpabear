@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00820",
+  "hash": "5e8c95c11d17",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00820.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$1,410,000; no effect.\" When forfeitures reduce the employer's contribution, the plan reports as employer contributions only what Kodiak actually pays in, and applying the forfeitures moves money already in the plan into participants' accounts, so net assets do not change.\n\n**$1,410,000; no effect.** This is the answer. Kodiak pays $1,500,000 - $90,000 = $1,410,000 into the plan, and that is the addition. The $90,000 of forfeitures was already part of net assets; applying it to the Year 3 match moves it from unallocated forfeitures into participants' accounts.\n\n**$1,410,000; $90,000 decrease.** The employer contributions are right, but applying forfeitures takes nothing out of the plan. The $90,000 stays in net assets, now in participants' accounts instead of unallocated.\n\n**$1,500,000; no effect.** This reports the full formula amount, counting the $90,000 of forfeitures as if Kodiak had contributed it. That money was already in the plan, counted as an addition when it was first contributed, so counting it again would overstate the additions.\n\n**$1,500,000; $90,000 decrease.** This grosses up both sides: it reports the full match as an employer contribution and the forfeitures applied as a deduction. The net change comes out the same, but both lines are wrong. Only the $1,410,000 Kodiak paid is an addition, and applying forfeitures is not a deduction.\n\nThe participants' $3,200,000 of contributions is there to distract. It is a separate addition and does not affect either part of the answer.",
+      "followups": [
+        "When did the $90,000 first enter the plan's net assets?",
+        "How does the plan disclose unused forfeitures?",
+        "What if forfeitures paid administrative expenses instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00820.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a plan reports employer contributions when forfeitures are used to reduce them.\n\nThe idea: forfeitures are money already in the plan, left behind by participants who left before they were fully vested. When the plan document says forfeitures reduce the employer's contribution, the employer's formula amount is met partly with that money and partly with new cash. Only the new cash comes from outside the plan.\n\nThe rule: the plan reports as employer contributions only the amount the employer actually pays in. Applying forfeitures is neither an addition nor a deduction; it moves money from unallocated forfeitures into participants' accounts.\n\n| Kodiak's Year 3 match | Amount | Treatment in the plan |\n|---|---:|---|\n| Formula amount | $1,500,000 | Not reported as such |\n| Met with forfeitures already in the plan | (90,000) | No effect on net assets |\n| Paid in by Kodiak | $1,410,000 | Employer contributions, an addition |\n\nCounting the full $1,500,000 would overstate the additions, because the $90,000 was already counted when it was first contributed. The participants' $3,200,000 is a separate addition with no bearing on either part of the answer. So the plan reports employer contributions of $1,410,000, and applying the forfeitures has no effect on net assets. See [Forfeitures](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#forfeitures).",
+      "followups": [
+        "How do forfeitures arise in the first place?",
+        "Do unused forfeitures stay in net assets at year-end?",
+        "Would reallocating forfeitures to participants change net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00820.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what Kodiak actually paid.** Formula match $1,500,000 - forfeitures applied $90,000 = $1,410,000.\n2. **Report that as employer contributions.** $1,410,000. The $90,000 came from inside the plan, not from Kodiak.\n3. **Find the effect of applying the forfeitures.** The $90,000 was already in net assets as unallocated forfeitures. Applying it moves it into participants' accounts, so there is no effect on net assets.\n4. **Set aside the participant contributions.** The $3,200,000 is a separate addition and enters neither part of the answer.\n\nThe answer is \"$1,410,000; no effect.\"\n\nOn the exam, an employer contribution is what crosses into the plan from the employer. Money already inside the plan is never contributed twice.",
+      "followups": [
+        "What are total contributions for Year 3?",
+        "How were the forfeitures created in earlier years?",
+        "What if the plan held unused forfeitures at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00820.mcq-explain-choices": 1,
+    "MCQ-BAR-00820.mcq-concept": 1,
+    "MCQ-BAR-00820.mcq-steps": 1
+  }
+}

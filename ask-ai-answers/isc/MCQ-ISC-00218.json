@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00218",
+  "hash": "6cb63bda0124",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00218.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that BuyerName repeats data held elsewhere and depends on BuyerID, not the PO. The dictionary's source element says the name is copied from Employees, and BuyerID, already in PurchaseOrders, determines it: a transitive dependency that third normal form removes.\n\n**BuyerName is a foreign key, so it should be declared `REFERENCES Employees`.** A foreign key holds the parent's primary key, here the employee number, and BuyerID already holds it. A name is not a key.\n\n**BuyerName repeats data held elsewhere and depends on BuyerID, not the PO.** This is the answer. The name describes the buyer, not the order, so it depends on the PO number only through BuyerID, a non-key field. Copies of one fact can disagree, as buyer 31's two names, \"Dana Cole\" and \"D. Cole,\" show in Polar Inc.'s purchasing database. The fix is to drop BuyerName and read the name from Employees through BuyerID.\n\n**BuyerName is calculated, so the dictionary should record its formula.** Copying a value is not calculating one. A calculated field, such as a line total, is worked out from other data; this field is the same fact stored in two tables.\n\n**BuyerName is an alternate key, so it should be declared `UNIQUE`.** A buyer issues many purchase orders, so the name must repeat across them. `UNIQUE` would allow each buyer only one PO.\n\nThe clue is the word \"copied.\" A source that says a value is copied from another table is a signal to look for redundancy, and then to ask whether the copy records anything about its own row. A price charged can differ from the list price; a buyer's name records nothing that BuyerID does not.",
+      "followups": [
+        "Why is UnitPrice kept while BuyerName is dropped?",
+        "What does a dictionary's source element record?",
+        "How would an examiner find a buyer listed under two names?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00218.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a data dictionary helps an examiner find redundancy, and how to tell a redundant copy from a value that only looks copied.\n\nThe idea: the data dictionary describes each field, including where its values come from. A source that says \"copied from another table\" means the same fact may now live in two places. Normalization then asks whether the copy describes the record it sits in or is a second copy of a fact about something else.\n\nThe rule is third normal form: no non-key field may depend on another non-key field. In PurchaseOrders, the key is the PO number. BuyerID, the buyer's employee number, depends on the PO. BuyerName depends on BuyerID, not on the PO itself, and that chain is a transitive dependency.\n\nA contrast sharpens the test:\n\n| Field | Looks like a copy of | Records something new about its row? | Verdict |\n|---|---|---|---|\n| InvoiceLines.UnitPrice | Products.ListPrice | Yes: the price charged, which can differ | Keep |\n| PurchaseOrders.BuyerName | Employees' name field | No: BuyerID already identifies the buyer | Redundant |\n\nApplied to Panda, the dictionary entry is the signal, and the dependency confirms it: BuyerName repeats data held elsewhere and depends on BuyerID, not the PO. The risk is real, not theoretical. Polar Inc.'s purchasing database shows buyer 31 as \"Dana Cole\" on two POs and \"D. Cole\" on a third. The fix is to drop BuyerName and read the name from Employees through BuyerID. See [Third Normal Form](/isc/data-management/normalization-and-database-review#third-normal-form).",
+      "followups": [
+        "What risk did buyer 31's two names create for Polar?",
+        "Should BuyerID be declared a foreign key to Employees?",
+        "Which other dictionary elements help find design problems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00218.mcq-explain-choices": 1,
+    "MCQ-ISC-00218.mcq-concept": 1,
+    "MCQ-ISC-00218.mcq-remember": 1
+  }
+}

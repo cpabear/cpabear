@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00307",
+  "hash": "b8fc35af21e5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00307.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000; $40,000. Bear Co. takes the land at its $110,000 value, so its own loss on selling for $100,000 is $10,000, and Kodiak Realty's $40,000 loss on the distribution, deferred in 2026, is taken into account in 2027.\n\n**$10,000; $0.** Bear Co.'s figure is right, but this drops Kodiak Realty's loss by applying §311(a), which bars a corporation from deducting a loss on property it distributes to an outside shareholder. Between members, the distribution is an intercompany transaction, §311(a) does not disallow the loss, and the loss is deferred instead.\n\n**$10,000; $40,000.** This is the answer. Kodiak Realty's loss is $110,000 - $150,000 = $40,000, deferred while the land stays in the group. Bear Co.'s basis is the land's $110,000 fair market value, so its 2027 loss is $110,000 - $100,000 = $10,000. That sale is Bear Co.'s corresponding item, so the matching rule takes Kodiak Realty's $40,000 into account the same year.\n\n**$50,000; $0.** This gives Bear Co. Kodiak Realty's $150,000 basis, $150,000 - $100,000 = $50,000, and drops Kodiak Realty's loss. The group total happens to be right, but the split is wrong: Bear Co. takes distributed property at its fair market value, and Kodiak Realty's loss is deferred, not disallowed.\n\n**$50,000; $40,000.** This gives Bear Co. the $150,000 carryover basis and also takes Kodiak Realty's loss into account, counting the $40,000 decline twice. The group would report $90,000 of loss on land that fell only $50,000 in value.\n\nThe group's total loss is $10,000 + $40,000 = $50,000, the land's $150,000 original basis less the $100,000 price.",
+      "followups": [
+        "Is Kodiak Realty's $40,000 loss capital or ordinary?",
+        "What if Bear Co. still held the land in 2028?",
+        "How does this change Bear Co.'s basis in Kodiak Realty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00307.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a distribution of property that has **lost** value, from one member to another.\n\nIn plain English, the group as one company bought land for $150,000 and sold it for $100,000, a $50,000 loss. Passing the land from Kodiak Realty to Bear Co. as a dividend along the way should not change that total, and the consolidated return rules make sure it does not.\n\nOutside a group, a corporation that distributes property worth less than its basis cannot deduct the loss (§311(a)), and the shareholder takes the property at its fair market value (§301(d)). The decline before the distribution would simply vanish. Between members, the regulations change the first rule: the distributing member's loss is an intercompany item, deferred rather than disallowed, and taken into account under the matching and acceleration rules. The receiving member still takes the property at fair market value.\n\n| | Kodiak Realty | Bear Co. | Group |\n|---|---:|---:|---:|\n| 2026 distribution | $0 (loss of $40,000 deferred) | $0 | $0 |\n| 2027 outside sale | ($40,000) | ($10,000) | ($50,000) |\n\nBear Co.'s own loss is $110,000 - $100,000 = $10,000. Its sale outside the group triggers the matching rule, so Kodiak Realty takes its $40,000 into account in 2027. See [Distributions of Property Between Members](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#distributions-of-property-between-members).",
+      "followups": [
+        "How does a gain on a property distribution compare?",
+        "Why isn't the loss disallowed between members?",
+        "What happens if Kodiak Realty leaves before Bear Co. sells?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00307.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Kodiak Realty's item on the distribution.** $110,000 - $150,000 = $40,000 loss.\n2. **Decide 2026.** The land stays in the group, and §311(a) does not disallow a loss between members, so the loss is deferred.\n3. **Set Bear Co.'s basis.** Fair market value at the distribution: $110,000.\n4. **Compute Bear Co.'s own 2027 loss.** $110,000 - $100,000 = $10,000.\n5. **Apply the matching rule.** The land has left the group, so Kodiak Realty takes its whole $40,000 loss into account in 2027.\n6. **Check the group total.** $10,000 + $40,000 = $50,000 = $150,000 - $100,000.\n\nAnswer: $10,000; $40,000.\n\nTwo traps sit in this question: carrying Kodiak Realty's basis over to Bear Co., and applying the outside-shareholder rule of §311(a). Step 6 is a useful check, but making both mistakes at once still totals $50,000, so confirm each member's figure on its own.",
+      "followups": [
+        "What if Bear Co. sold the land for $130,000?",
+        "How much does Bear Co. exclude as a dividend?",
+        "What if the land were worth $160,000 at the distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00307.mcq-explain-choices": 1,
+    "MCQ-TCP-00307.mcq-concept": 1,
+    "MCQ-TCP-00307.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00903",
+  "hash": "13e01a49e8d7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00903.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000. Capital and related financing activities gather every cash flow tied to the buses: $3,000,000 + $1,500,000 + $50,000 - $4,200,000 - $800,000 - $350,000 = ($800,000), so net cash used is $800,000.\n\n**$450,000.** This leaves out the $350,000 of interest paid on the revenue bonds: ($800,000) + $350,000 = ($450,000). Under FASB, interest paid is an operating cash flow, but in a proprietary fund interest on capital-related debt is a capital and related financing outflow.\n\n**$800,000.** This is the answer. Inflows: bond proceeds $3,000,000, the capital grant $1,500,000, and the sale of old buses $50,000, for $4,550,000. Outflows: the bus purchases $4,200,000, principal $800,000, and interest $350,000, for $5,350,000. $4,550,000 - $5,350,000 = ($800,000).\n\n**$850,000.** This leaves out the $50,000 from selling the old buses: ($800,000) - $50,000 = ($850,000). Under FASB, sale proceeds from equipment are investing inflows, but in a proprietary fund buying and selling capital assets are both capital and related financing activities.\n\n**$2,300,000.** This leaves out the $1,500,000 federal capital grant: ($800,000) - $1,500,000 = ($2,300,000). Grants for capital purposes are capital and related financing inflows. Only operating grants go to noncapital financing.\n\nThe rest goes elsewhere: the state operating grant and the transfer in for operations ($600,000 + $400,000 = $1,000,000) are noncapital financing, and the $120,000 of interest received is investing.",
+      "followups": [
+        "What is net cash from noncapital financing activities here?",
+        "Where would a transfer in to buy buses go?",
+        "How would FASB classify the bus purchases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00903.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **capital and related financing** category, the one that most separates a GASB statement of cash flows from a FASB one.\n\nThe idea: a proprietary fund groups everything about getting, paying for, and disposing of its capital assets in one place. Buying the asset, borrowing to pay for it, receiving grants for it, servicing that debt, and selling the asset later all tell one story, so GASB reports them together instead of scattering them across operating, investing, and financing as FASB does.\n\nThe rule: capital and related financing activities include buying, building, or selling capital assets; capital grants and contributions received; transfers for capital purposes; and proceeds of capital debt and the principal and interest paid on it.\n\n| Cash flow | Amount |\n|---|--:|\n| Proceeds from revenue bonds | $3,000,000 |\n| Federal capital grant | 1,500,000 |\n| Proceeds from sale of old buses | 50,000 |\n| Purchase of buses | (4,200,000) |\n| Principal paid on revenue bonds | (800,000) |\n| Interest paid on revenue bonds | (350,000) |\n| Net cash used by capital and related financing activities | ($800,000) |\n\nThree items that FASB would put elsewhere stay here under GASB: the interest paid (FASB: operating), the bus purchases and the sale proceeds (FASB: investing). The state operating grant and the operations transfer are noncapital financing, and the interest received is investing. See [Example](/bar/governmental-financial-statements/proprietary-funds-financial-statements#example-1).",
+      "followups": [
+        "Why does GASB keep capital debt separate from other borrowing?",
+        "Where would a gain on the old buses appear?",
+        "How are capital assets acquired through a lease shown?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00903.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the capital items.** Bond proceeds, bus purchases, the capital grant, principal and interest on the bus bonds, and the sale of old buses.\n2. **Total the inflows.** $3,000,000 + $1,500,000 + $50,000 = $4,550,000.\n3. **Total the outflows.** $4,200,000 + $800,000 + $350,000 = $5,350,000.\n4. **Net them.** $4,550,000 - $5,350,000 = ($800,000), net cash used.\n5. **Place the rest.** The operating grant and operations transfer, $1,000,000, are noncapital financing. Interest received, $120,000, is investing.\n\nThe answer is $800,000.\n\nOn the exam, unlearn three FASB habits: interest paid in operating, and capital asset purchases and sale proceeds in investing. Under GASB, all three go to capital and related financing when the debt or the asset is capital.",
+      "followups": [
+        "What is net cash from investing activities for the transit fund?",
+        "What if the bonds funded operations instead of buses?",
+        "Would principal on an operating loan go here too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00903.mcq-explain-choices": 1,
+    "MCQ-BAR-00903.mcq-concept": 1,
+    "MCQ-BAR-00903.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00080",
+  "hash": "ed3b829b858a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00080.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is yes; no. The tested 24-hour recovery meets the 36-hour recovery time objective (RTO), but nightly backups miss the 4-hour recovery point objective (RPO).\n\n**Yes; yes.** The RTO part is right. But with backups only at midnight, a failure late in the day loses nearly 24 hours of sales data, six times the 4-hour RPO.\n\n**Yes; no.** This is the answer. The RTO asks how fast the system comes back: a test showed 24 hours, inside 36. The RPO asks how much data can be lost: up to 24 hours with nightly backups, far beyond 4.\n\n**No; yes.** Both parts are reversed. A warm site often takes days, which may make \"no\" look right for the RTO, but this one was tested at 24 hours, within the 36-hour objective. And nightly backups cannot meet a 4-hour RPO.\n\n**No; no.** The RPO is missed, but the RTO is not: the tested 24-hour recovery fits within 36 hours.\n\nThe trap is judging the site by its label. Warm sites can take hours to days, but here the tested time decides. Panda needs backups or replication at least every 4 hours; its recovery site can stay as it is.",
+      "followups": [
+        "What backup schedule would meet the 4-hour RPO?",
+        "Would a hot site help Panda here?",
+        "Why does copying backups to the warm site not fix the RPO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00080.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests that the two recovery objectives are separate tests, each answered by a different part of the design.\n\n| Objective | Asks | Answered by | Panda |\n|---|---|---|---|\n| Recovery time objective, 36 hours | How fast must the system come back? | The recovery site and restore process | Tested at 24 hours: met |\n| Recovery point objective, 4 hours | How much data can be lost, measured in time? | How often data is backed up or replicated | Nightly: up to 24 hours lost, not met |\n\nThe RTO is the longest acceptable time to restore a function. Warm sites take hours to days, so a warm site is not automatically too slow or fast enough; it depends on the objective and on what testing shows. Panda's test showed 24 hours, inside the 36-hour RTO.\n\nThe RPO is the largest acceptable data loss, measured in time, and it sets the backup frequency. The chapter's exam tip makes the point directly: with an RPO of 1 hour, a nightly backup is not enough. With an RPO of 4 hours, it is not enough either, since a failure just before midnight loses almost a full day of sales.\n\nSo the answer is yes; no. The fix is backups or replication at least every 4 hours, not a different recovery site. See [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
+      "followups": [
+        "Why is a mismatch like this a design deficiency?",
+        "Where should the more frequent backups be stored?",
+        "How does maximum tolerable downtime fit in?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00080.mcq-explain-choices": 1,
+    "MCQ-ISC-00080.mcq-concept": 1,
+    "MCQ-ISC-00080.mcq-remember": 1
+  }
+}

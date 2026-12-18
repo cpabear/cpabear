@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01040",
+  "hash": "e99a9a1c1c51",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01040.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is privilege escalation. The attacker moved from an ordinary account to administrator-level access, which is the escalation of privileges stage.\n\n**Gaining access.** The attacker gained access earlier, when he signed in to Polar's network with the technician's phished password. Signing in as the administrator came later, from inside.\n\n**Maintaining access.** Maintaining access means installing backdoors, rootkits, or new accounts so that the access survives reboots and password changes. The attacker took over an existing account but has set up nothing designed to persist.\n\n**Network exploitation.** Network exploitation is moving through the network to reach other systems and the data the attacker wants, then taking or damaging it. The attacker has not yet opened any data; the step so far was about rights, not data.\n\n**Privilege escalation.** This is the answer. The technician's account had one narrow power, resetting other users' passwords. The attacker used it to take over an IT administrator's account and gained full rights over Polar's servers. Moving from an ordinary account to administrator-level access is escalation of privileges, whatever the route.\n\n| Step | Stage |\n|---|---|\n| Phishing the technician's password and signing in | Gaining access |\n| Resetting the administrator's password and signing in as the administrator | Escalation of privileges |\n| Not yet done: backdoors or new accounts | Maintaining access |\n| Not yet done: reaching the data | Network exploitation |\n\nCatching the attack now matters: the earlier in the chain the defender breaks it, the less damage it does, and an alert at this stage can stop the attacker before any data leaves.",
+      "followups": [
+        "What comes after escalation of privileges?",
+        "How does the Cyber Kill Chain describe the same steps?",
+        "Why is reconnaissance hard to detect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01040.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the stages a cyber-attack moves through, and specifically the step from getting in to getting power.\n\nThe idea: getting into a network with an ordinary user's password rarely gives an attacker what he wants, because ordinary accounts can reach little. So the attacker's next move is to get more rights, by exploiting a flaw or, as here, by using the limited powers of the account he has to take over a stronger one.\n\nThe rule: the blueprint's stages are reconnaissance (gathering information about the target), gaining access (getting in), escalation of privileges (moving from an ordinary account to administrator-level access), maintaining access (backdoors, rootkits, or new accounts that survive reboots and password changes), network exploitation (moving through the network to the data and taking or damaging it), and covering tracks (deleting or altering logs). The earlier the defender detects and breaks the attack, the less damage it does.\n\nApplied to Polar: phishing the technician and signing in was gaining access. The technician's account could only reset passwords, but that was enough to take over an IT administrator's account, and with it full rights over Polar's servers. That jump in rights is escalation of privileges. The attacker has not yet built a way to stay in or touched any data, so the later stages have not begun, and an alert now could stop the attack before any data leaves.\n\nSee [Stages of a Cyber-Attack](/isc/security/threats-and-attacks#stages-of-a-cyber-attack).",
+      "followups": [
+        "What happens in the maintaining access stage?",
+        "What is the command and control step?",
+        "How does an attacker cover tracks after an intrusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01040.mcq-explain-choices": 1,
+    "MCQ-ISC-01040.mcq-concept": 1
+  }
+}

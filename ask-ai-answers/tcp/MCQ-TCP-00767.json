@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00767",
+  "hash": "7e792874e528",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00767.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; ordinary income. When the partners took the §179 deduction, the partnership does not compute the gain on a sale; each partner computes it, and §1245 recaptures the §179 deduction up to the gain.\n\n**$30,000; ordinary income.** This is the answer. Blake's basis in his share of the machine is his $40,000 share of the cost less his $40,000 §179 deduction, or $0. His $30,000 share of the price is all gain, and it is less than his $40,000 deduction, so §1245 recaptures all of it as ordinary income on his own Form 4797.\n\n**$30,000; §1231 gain.** This computes the gain correctly but treats it as §1231 gain. A §179 deduction is recaptured under §1245 like other depreciation, up to the gain.\n\n**$40,000; ordinary income.** This recaptures Blake's whole §179 deduction. Recapture cannot exceed the gain, and his share of the price is only $30,000.\n\n**$75,000; ordinary income.** This reports the partnership's whole price as Blake's gain. Blake reports only his 40% share, from the figures on his K-1: 40% × $75,000 = $30,000.\n\nThe K-1 reports the price, cost, and deduction without a gain figure for exactly this reason. The draft assumed the gain was inside ordinary business income and so left it off the return entirely.",
+      "followups": [
+        "Why doesn't the partnership compute this gain itself?",
+        "What if the machine had sold for $120,000?",
+        "Where does Blake report the recapture on Form 4797?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00767.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the exception to how pass-through entities report recapture.\n\nNormally, a partnership or S corporation computes the recapture on the assets it sells, and that recapture reaches the owner as ordinary income inside the K-1's ordinary business income. Property on which the owners took the §179 deduction is the exception. The deduction was taken on each owner's own return, so the entity reports the sale's details, and each owner computes the gain.\n\n| Blake's share | Amount |\n|---|---:|\n| Share of the sales price | $30,000 |\n| Share of cost | $40,000 |\n| Less his §179 deduction | (40,000) |\n| Basis | $0 |\n| Gain | $30,000 |\n| §1245 recapture: lesser of gain or $40,000 | $30,000 |\n\nSo the reviewer cannot assume the K-1's ordinary business income already holds the gain. A K-1 that shows the price, cost, and §179 deduction but no gain is a signal that the partner must compute the gain on his own Form 4797.\n\nThe answer is $30,000 of ordinary income. See [Gains and Losses from Pass-Through Entities](/tcp/property-transactions/how-to-review-asset-disposition-schedules#gains-and-losses-from-pass-through-entities).",
+      "followups": [
+        "How does a K-1's net §1231 gain reach the owner?",
+        "What limits apply to a §1231 loss from a K-1?",
+        "Would an S corporation shareholder handle this the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00767.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Read the K-1's §179 figures.** Share of price $30,000, share of cost $40,000, share of §179 deduction $40,000, and no gain reported.\n2. **Compute Blake's basis.** $40,000 - $40,000 = $0.\n3. **Compute his gain.** $30,000 - $0 = $30,000.\n4. **Apply §1245.** Lesser of the $30,000 gain or the $40,000 §179 deduction: $30,000 of ordinary income.\n5. **Find any §1231 gain.** $30,000 - $30,000 = $0.\n6. **Answer in the order asked.** $30,000; ordinary income.\n\nOn the exam, when a K-1 reports a sales price and §179 figures without a gain, the partner computes the gain. Leaving it off is the error this kind of question targets.",
+      "followups": [
+        "What if Kodiak had claimed bonus depreciation instead?",
+        "How would a reviewer spot this on the K-1?",
+        "Why was the draft wrong to rely on ordinary business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00767.mcq-explain-choices": 2,
+    "MCQ-TCP-00767.mcq-concept": 2,
+    "MCQ-TCP-00767.mcq-steps": 2
+  }
+}

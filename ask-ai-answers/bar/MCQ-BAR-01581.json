@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01581",
+  "hash": "892ea3627fd6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01581.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $321,400. Under the temporal method, monetary liabilities take the current rate and nonmonetary liabilities keep their historical rates, so the work is sorting each liability by how it will be settled.\n\n**$315,000.** This remeasures all three liabilities at the current rate: MXN 6,300,000 × $0.050. The mistake is treating the advances from customers as monetary. Panda will settle them by delivering goods, not by paying a fixed number of pesos, so they are deferred revenue, a nonmonetary item, and keep the $0.058 rate from when the cash came in.\n\n**$321,400.** This is the answer. Accounts payable of MXN 1,500,000 × $0.050 = $75,000 and the note of MXN 4,000,000 × $0.050 = $200,000 are monetary. The advances are nonmonetary: MXN 800,000 × $0.058 = $46,400. The total is $321,400.\n\n**$340,200.** This uses the Year 2 average rate for everything: MXN 6,300,000 × $0.054. The average rate belongs to revenues and most expenses. Balance sheet items take either the current rate or a historical rate.\n\n**$381,400.** This keeps the note at its $0.065 issue rate ($260,000), as if a long-term liability were nonmonetary. The note will be repaid in a fixed number of pesos, so it is monetary and takes the current rate, however long its term.\n\n| Liability | Monetary? | Rate | Dollars |\n|---|---|---|---:|\n| Accounts payable | Yes | $0.050 current | $75,000 |\n| Advances from customers | No | $0.058 historical | 46,400 |\n| Note payable | Yes | $0.050 current | 200,000 |\n| Total | | | $321,400 |",
+      "followups": [
+        "Why is deferred revenue nonmonetary under the temporal method?",
+        "How would translation change Panda's total liabilities?",
+        "Does the note payable create a remeasurement gain or loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01581.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which rate each balance takes under the temporal method, the method used when a subsidiary's functional currency is the parent's reporting currency.\n\nThe idea: remeasurement produces the dollar amounts Panda would have reported had it kept its books in dollars from the start. An item that will be settled in a fixed number of pesos changes in dollar value as the peso moves, so it is restated at the current rate. An item that will be settled some other way, such as by delivering goods, was fixed in dollars when it arose and stays there.\n\nThe rule: monetary assets and liabilities (cash, receivables, payables, debt) take the current rate. Nonmonetary items (inventory at cost, fixed assets, prepaid expenses, deferred revenue) keep their historical rates. The test is how the item is settled, not whether it is current or long-term.\n\nApplied here: accounts payable and the bank note are both paid in pesos, so both take the $0.050 year-end rate: $75,000 and $200,000. The advances from customers will be settled by shipping goods, so they are deferred revenue and keep the $0.058 rate from when the cash was received: $46,400. Total liabilities are $321,400. The $0.054 average rate is not used for any balance sheet item.\n\nThe chapter's table of rates is in [Remeasurement: The Temporal Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#remeasurement-the-temporal-method).",
+      "followups": [
+        "Which assets are monetary under the temporal method?",
+        "Where does the remeasurement gain or loss go?",
+        "What rate applies to cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01581.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the method.** Panda's functional currency is the dollar, so its peso books are remeasured under the temporal method.\n2. **Sort each liability.** Accounts payable and the bank note are paid in a fixed number of pesos: monetary. Advances from customers are settled by delivering goods: nonmonetary (deferred revenue).\n3. **Remeasure the monetary liabilities at the current rate.** MXN 1,500,000 × $0.050 = $75,000. MXN 4,000,000 × $0.050 = $200,000.\n4. **Remeasure the advances at their historical rate.** MXN 800,000 × $0.058 = $46,400.\n5. **Add.** $75,000 + $200,000 + $46,400 = $321,400.\n\nTotal liabilities are $321,400. Exam habit: ask of each balance whether it will be settled in a fixed number of currency units; if yes, current rate, and if no, historical.",
+      "followups": [
+        "Why does the average rate not apply to liabilities?",
+        "How would prepaid insurance be remeasured?",
+        "Which rate applies to Panda's sales revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01581.mcq-explain-choices": 1,
+    "MCQ-BAR-01581.mcq-concept": 1,
+    "MCQ-BAR-01581.mcq-steps": 1
+  }
+}

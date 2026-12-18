@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00452",
+  "hash": "131cc4c88ec0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00452.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. Stock issued for property is recorded at the fair value of the stock issued or of the property received, whichever is more readily determinable, and an actively traded stock's quoted price beats an appraisal.\n\n**$80,000.** This is the par value of the shares: 8,000 × $10 = $80,000. Par is a legal amount that sets the credit to Common Stock. It says nothing about what the land is worth.\n\n**$300,000.** This is what the seller paid for the land. The seller's old cost is not Grizzly's cost and is not a current fair value, so it plays no part in Grizzly's entry.\n\n**$340,000.** This uses the appraisal. An appraisal is one expert's estimate. Grizzly's stock trades actively, so its quoted price is the more readily determinable and more reliable measure of what Grizzly gave up.\n\n**$360,000.** This is the answer: 8,000 shares × $45 quoted price = $360,000. Par goes to Common Stock and the rest to APIC:\n\n```journal\nDr. Land[a] 360,000\nCr. Common Stock[e] 80,000\nCr. Additional Paid-in Capital[e] 280,000\n```",
+      "followups": [
+        "When would the appraisal be the better measure?",
+        "How is stock issued to an attorney for services measured?",
+        "Why doesn't the seller's cost matter to Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00452.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure an asset bought with the company's own stock. When no cash changes hands, there is no price paid in dollars, so the accountant has to find the most reliable evidence of the exchange's value.\n\nThe rule: stock issued for property or services is recorded at the **fair value of the consideration received** or the **fair value of the stock issued**, whichever is more readily determinable. In an arm's-length exchange the two should be close, so the choice comes down to which number is more reliable. A quoted price in an active market is better evidence than an appraisal, which is an estimate.\n\nFor Grizzly, the two candidates are:\n\n| Measure | Amount | Evidence |\n|---|---:|---|\n| Fair value of the stock issued | 8,000 × $45 = $360,000 | Quoted price, active market |\n| Fair value of the land | $340,000 | Independent appraisal |\n\nThe stock's price is the more readily determinable, so the land is recorded at $360,000. Common Stock is credited for par, 8,000 × $10 = $80,000, and APIC for the other $280,000. The seller's $300,000 cost is history from someone else's books, and par is only a legal amount, so neither measures the land. See [Issuing Stock for Noncash Consideration](/far/equity/stockholders-equity#issuing-stock-for-noncash-consideration).",
+      "followups": [
+        "Why is a quoted price more reliable than an appraisal?",
+        "How does this rule apply to nonemployee services?",
+        "What does par value actually represent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00452.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the possible measures.** The stock issued: 8,000 × $45 = $360,000. The land received: the $340,000 appraisal.\n2. **Pick the more readily determinable one.** Grizzly's stock trades actively, so its quoted price is more reliable than an appraisal: $360,000.\n3. **Set aside what does not measure fair value.** The seller's $300,000 cost and the $80,000 of par are not measures of the land's value today.\n4. **Split the credit.** Common Stock gets par: 8,000 × $10 = $80,000. APIC gets the rest: $360,000 - $80,000 = $280,000.\n\nGrizzly records the land at $360,000.\n\nOn the exam, look for the words \"actively traded\" or \"quoted price.\" They signal that the stock's fair value is the measure, even when an appraisal of the asset is also given.",
+      "followups": [
+        "What would APIC be if the par were $1?",
+        "How would no-par stock change this entry?",
+        "Does this rule apply to buildings and equipment too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00452.mcq-explain-choices": 1,
+    "MCQ-FAR-00452.mcq-concept": 1,
+    "MCQ-FAR-00452.mcq-steps": 1
+  }
+}

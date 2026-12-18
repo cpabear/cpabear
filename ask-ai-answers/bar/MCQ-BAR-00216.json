@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00216",
+  "hash": "4eaea2f2567b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00216.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $650,000. A bundle of four Standard lanterns and one Deluxe earns contribution margin of 4 × ($20 - $12) + ($50 - $20) = $32 + $30 = $62 on revenue of 4 × $20 + $50 = $130. Breakeven is $310,000 ÷ $62 = 5,000 bundles, and 5,000 × $130 = $650,000.\n\n**$620,000.** This uses a simple average of the two CM ratios: Standard $8 ÷ $20 = 40%, Deluxe $30 ÷ $50 = 60%, and (40% + 60%) ÷ 2 = 50%, so $310,000 ÷ 50% = $620,000. The Standard lantern, with the lower ratio, brings in most of the revenue ($80 of every $130), so the weighted ratio is lower, about 47.7%.\n\n**$650,000.** This is the answer. In ratio form: $310,000 ÷ ($62 ÷ $130) = $650,000.\n\n**$704,545.** This weights the CM ratios by units: 80% × 40% + 20% × 60% = 44%, and $310,000 ÷ 44% = $704,545. A CM ratio applies to sales dollars, so its weights must be shares of revenue, not shares of units. The Standard is 80% of the units but only about 62% of the revenue.\n\n**$875,000.** This finds the right breakeven volume, 5,000 bundles × 5 = 25,000 lanterns, but prices it at a simple average of $35, ($20 + $50) ÷ 2. At the four-to-one mix, the average price is $130 ÷ 5 = $26, and 25,000 × $26 = $650,000.",
+      "followups": [
+        "How many of each lantern does Panda sell at breakeven?",
+        "What if the mix shifted to three Standards per Deluxe?",
+        "How would I compute the weighted CM per lantern?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00216.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests multi-product breakeven in sales dollars, which uses the weighted-average contribution margin ratio.\n\nThe idea: when a company sells several products, there is no single breakeven point until you fix the sales mix. Each product keeps a different share of each sales dollar, so the company's overall CM ratio depends on how much of the revenue each product brings in.\n\nThe rule: the weighted-average CM ratio is total contribution margin divided by total revenue at the planned mix. The easiest way to find it is with a composite unit, a bundle that holds the products in the mix.\n\n| | Standard (4) | Deluxe (1) | Bundle |\n|---|---:|---:|---:|\n| Revenue | $80 | $50 | $130 |\n| Contribution margin | $32 | $30 | $62 |\n| CM ratio | 40% | 60% | 47.7% |\n\nBreakeven sales are $310,000 ÷ ($62 ÷ $130) = $650,000, the same as 5,000 bundles × $130. That is 20,000 Standard and 5,000 Deluxe lanterns.\n\nAny shortcut that skips the weighting goes wrong. A simple average of the ratios (50%) ignores that the lower-ratio Standard brings in most of the revenue, so it understates breakeven sales. Weighting the ratios by units (44%) uses the wrong weights and overstates them. See [Several Products and the Sales Mix](/bar/business-analysis-prospective/planning-techniques#several-products-and-the-sales-mix).",
+      "followups": [
+        "Why are ratios weighted by revenue, not units?",
+        "How does breakeven change if the mix shifts toward Deluxe?",
+        "What is breakeven in total lanterns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00216.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find each product's contribution margin.** Standard: $20 - $12 = $8. Deluxe: $50 - $20 = $30.\n2. **Build a bundle at the mix.** Four Standard and one Deluxe.\n3. **Find the bundle's contribution margin.** 4 × $8 + $30 = $62.\n4. **Find the bundle's revenue.** 4 × $20 + $50 = $130.\n5. **Find breakeven in bundles.** $310,000 ÷ $62 = 5,000 bundles.\n6. **Convert to sales dollars.** 5,000 × $130 = $650,000.\n7. **Check.** 20,000 Standard × $8 + 5,000 Deluxe × $30 = $160,000 + $150,000 = $310,000, exactly the fixed costs.\n\nThe answer is $650,000.\n\nOn the exam, the bundle method avoids the weighting traps: it builds the mix into one unit, so you never have to decide whether to weight by units or by revenue.",
+      "followups": [
+        "How much revenue would earn $62,000 of operating income?",
+        "What if the Deluxe price rose to $60?",
+        "How do I solve this with the weighted CM ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00216.mcq-explain-choices": 1,
+    "MCQ-BAR-00216.mcq-concept": 1,
+    "MCQ-BAR-00216.mcq-steps": 1
+  }
+}

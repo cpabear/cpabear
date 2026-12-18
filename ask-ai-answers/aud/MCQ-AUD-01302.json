@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01302",
+  "hash": "9d42f2afc3ca",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01302.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a review under the SSAEs, with a report that gives a conclusion on the statement. A greenhouse gas statement is subject matter other than historical financial statements, so it falls under the attestation standards, and limited assurance means a review.\n\n**A review under the SSAEs; a conclusion.** This is the answer. An attestation review under AT-C 210 gives limited assurance on subject matter such as greenhouse gas emissions, and its report gives a conclusion on the subject matter or an assertion. It is what the customer asked for, and no more.\n\n**A review under the SSARSs; a conclusion.** The level of service is right but the standards are wrong. The SSARSs' review standard, AR-C 90, covers reviews of financial statements. An emissions statement is not a financial statement, so the review is an attestation review under the SSAEs.\n\n**An examination under the SSAEs; an opinion.** The standards are right but the level is wrong. An examination (AT-C 205 or 206) gives reasonable assurance and an opinion. The customer asked for limited assurance, and Ursa wants no more work than that requires.\n\n**Agreed-upon procedures under the SSAEs; findings and a conclusion.** Agreed-upon procedures (AT-C 215) give no assurance. The report lists the procedures performed and the findings, and the users draw their own conclusions; the practitioner gives no opinion or conclusion.\n\n| Attestation engagement | Assurance | Report |\n|---|---|---|\n| Examination | Reasonable | Opinion |\n| Review | Limited | Conclusion |\n| Agreed-upon procedures | None | Procedures and findings |\n\nThe firm's audit of Ursa's financial statements does not change which standards govern the emissions statement.",
+      "followups": [
+        "What would an examination report on the emissions statement say?",
+        "Is independence required for an attestation review?",
+        "How would agreed-upon procedures on emissions work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01302.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three levels of attestation service and how to match them to a user's request.\n\nThe idea: the same ladder of assurance that applies to financial statements, reasonable, limited, or none, also applies to other kinds of information. When the subject matter is something other than historical financial statements, such as emissions data, compliance with a contract, or the effectiveness of controls, the engagement is an attestation engagement under the SSAEs.\n\nThe rule: attestation engagements come in three levels:\n\n- an **examination** (AT-C 205 or 206), which gives reasonable assurance and an opinion;\n- a **review** (AT-C 210), which gives limited assurance and a conclusion on the subject matter or an assertion; and\n- **agreed-upon procedures** (AT-C 215), which give no assurance: the report lists the procedures and findings, and users draw their own conclusions.\n\nIndependence is required for all three.\n\nApplied here: Ursa's statement of greenhouse gas emissions is not a financial statement, so the SSARSs do not apply. The customer asked for limited assurance, and Ursa wants no more work than that requires, so the fit is a review under AT-C 210, and the firm's report will give a conclusion on the statement. That the firm also audits Ursa's financial statements does not change the standards that govern the emissions engagement.\n\nSee [Other Engagements: Attestation and Accounting and Review Services](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services).",
+      "followups": [
+        "How does a review differ from agreed-upon procedures?",
+        "What would an examination add for Ursa's customer?",
+        "Which standards govern a review of Ursa's financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01302.mcq-explain-choices": 1,
+    "MCQ-AUD-01302.mcq-concept": 1
+  }
+}

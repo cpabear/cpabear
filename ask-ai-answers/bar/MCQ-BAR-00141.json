@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00141",
+  "hash": "5cf7cf3aa6d1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00141.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,120 F; $4,800 U. The variable overhead variances use whatever base overhead is applied on, here machine hours, so the labor hours in the stem enter neither one.\n\n**$1,680 U; $4,800 U.** The first amount compares actual overhead with the flexible budget for standard hours: $121,680 - (10,000 × $12) = $1,680. That is the total variable overhead variance, spending and efficiency combined. The spending variance uses the budget for actual machine hours, 10,400 × $12 = $124,800.\n\n**$3,120 F; $3,600 U.** The spending variance is right, but the efficiency variance counts the 300 extra labor hours: 300 × $12 = $3,600. Kodiak applies variable overhead on machine hours, so the efficiency variance counts extra machine hours.\n\n**$3,120 F; $4,680 U.** This prices the 400 extra machine hours at the actual rate, $121,680 ÷ 10,400 = $11.70: 400 × $11.70 = $4,680. The efficiency variance uses the $12 standard rate, so the rate difference stays in the spending variance.\n\n**$3,120 F; $4,800 U.** This is the answer. Spending: $121,680 - (10,400 × $12) = $121,680 - $124,800 = -$3,120, favorable. The 5,000 units allow 5,000 × 2 = 10,000 machine hours, so efficiency is (10,400 - 10,000) × $12 = $4,800 unfavorable.\n\nThe 7,800 and 7,500 labor hours are there to distract. They would give a labor efficiency variance, but they say nothing about overhead applied on machine time.",
+      "followups": [
+        "When would labor hours drive the overhead efficiency variance?",
+        "What does the favorable spending variance say about Kodiak?",
+        "Why is the efficiency variance priced at the standard rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00141.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the variable overhead variances and the base they follow.\n\nVariable overhead is applied on a base, such as labor hours or machine hours, at a standard rate per hour of that base. Its two variances mirror the labor variances, using that base:\n\n- **Spending variance** = actual variable overhead - (actual hours × standard rate). It captures paying more or less for supplies and power, or using more or less of them per hour.\n- **Efficiency variance** = (actual hours - standard hours allowed) × standard rate. It is the overhead that the extra or fewer hours of the base are assumed to drive.\n\nThe \"hours\" are hours of whatever base the overhead follows. Kodiak applies it on machine hours, so:\n\n| Amount | Computation | Result |\n|---|---|---:|\n| Actual variable overhead | Given | $121,680 |\n| Actual machine hours × standard rate | 10,400 × $12 | $124,800 |\n| Standard machine hours allowed × standard rate | 5,000 × 2 × $12 | $120,000 |\n\nFrom the first amount to the second is the spending variance, $3,120 favorable: Kodiak spent $11.70 per machine hour against a standard of $12. From the second to the third is the efficiency variance, $4,800 unfavorable. The labor hours would matter only if overhead were applied on labor. See [Variable Overhead Variances](/bar/business-analysis-historical/variance-analysis#variable-overhead-variances).",
+      "followups": [
+        "Does the efficiency variance show wasted supplies?",
+        "Why does the base matter for the efficiency variance?",
+        "How do variable overhead variances mirror labor variances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00141.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the base.** Kodiak applies variable overhead on machine hours, so set the labor hours aside.\n2. **Budget for actual machine hours.** 10,400 × $12 = $124,800.\n3. **Spending variance.** $121,680 - $124,800 = -$3,120, or $3,120 favorable.\n4. **Standard machine hours allowed.** 5,000 units × 2 = 10,000 hours.\n5. **Efficiency variance.** (10,400 - 10,000) × $12 = $4,800, unfavorable.\n6. **Check the total.** $121,680 - $120,000 = $1,680 U, which equals $4,800 U less $3,120 F.\n\nThe answer is $3,120 F; $4,800 U.\n\nOn the exam, when a stem gives two kinds of hours, find the one overhead is applied on before you compute anything. The other is there to distract.",
+      "followups": [
+        "What was Kodiak's actual cost per machine hour?",
+        "What if Kodiak had run 9,800 machine hours?",
+        "What if overhead were applied on labor hours instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00141.mcq-explain-choices": 1,
+    "MCQ-BAR-00141.mcq-concept": 1,
+    "MCQ-BAR-00141.mcq-steps": 1
+  }
+}

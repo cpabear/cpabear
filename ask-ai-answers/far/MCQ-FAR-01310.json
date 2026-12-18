@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01310",
+  "hash": "e07d5f410551",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01310.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000; $1,005,000. An error in previously issued statements is corrected by a prior period adjustment to opening retained earnings, net of tax. It never runs through current-year income.\n\n**$155,000; $1,005,000.** This runs the $45,000 after-tax correction through Year 3 income ($200,000 - $45,000). Ending retained earnings lands on the same $1,005,000, which is what makes the mistake tempting, but Year 3 income is wrong: the duplicate sale belongs to Year 2, so it is corrected through retained earnings at January 1, Year 3.\n\n**$200,000; $990,000.** This gets Year 3 income right but subtracts the correction before tax: $900,000 - $60,000 + $200,000 - $50,000 = $990,000. Grizzly paid $15,000 of tax on the duplicate sale ($60,000 × 25%) and will get it back by amending its return, so retained earnings is overstated by only $45,000.\n\n**$200,000; $1,005,000.** Year 3 income is unaffected. Restated opening retained earnings is $900,000 - $45,000 = $855,000, and ending retained earnings is $855,000 + $200,000 - $50,000 = $1,005,000.\n\n**$200,000; $1,050,000.** This ignores the error: $900,000 + $200,000 - $50,000. Opening retained earnings is overstated by the after-tax effect of the duplicate sale and must be corrected.\n\nThe correcting entry:\n\n```journal\nJan 1, Year 3\nDr. Retained earnings[e] 45,000\nDr. Income tax refund receivable[a] 15,000\n    Cr. Accounts receivable[a] 60,000\n```",
+      "followups": [
+        "How would the statement of retained earnings present this?",
+        "What if the tax return had reported the sale once?",
+        "What if Grizzly presented Year 2 for comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01310.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a company corrects an error in previously issued financial statements.\n\nThe idea: an error means last year's statements were wrong when they were issued. The fix belongs to last year, not this one, so it goes straight into the retained earnings that last year's income built, and current income stays clean.\n\nThe rule: a material error in prior-period statements is corrected by restatement. The prior-period statements presented are restated, and the cumulative effect on earlier periods is a prior period adjustment to the beginning balance of retained earnings, net of tax, for the earliest period presented. The correction never runs through current-year income.\n\nApplied to Grizzly:\n\n- The duplicate sale overstated Year 2 pretax income by $60,000. The tax return reported it too, so Grizzly overpaid $15,000 of tax and will recover it, leaving an after-tax overstatement of $45,000.\n- Grizzly presents only Year 3, so the adjustment goes to retained earnings at January 1, Year 3: $900,000 - $45,000 = $855,000 as restated.\n- Year 3 net income stays at $200,000.\n- Ending retained earnings is $855,000 + $200,000 - $50,000 = $1,005,000.\n\nThe statement of retained earnings shows the beginning balance as previously reported, the prior period adjustment, and the restated beginning balance, then net income and dividends. See [Error Corrections](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections).",
+      "followups": [
+        "What if the error had understated Year 2 income?",
+        "How would the correction differ with comparative statements?",
+        "Is a change from cash basis to accrual an error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01310.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify.** A sale recorded twice in Year 2 is an error in previously issued statements, corrected through opening retained earnings, not Year 3 income.\n2. **Pretax effect.** Year 2 pretax income was overstated by $60,000.\n3. **Tax effect.** The return reported it too, so Grizzly overpaid $60,000 × 25% = $15,000 and will recover it.\n4. **After-tax effect.** $60,000 - $15,000 = $45,000.\n5. **Restate opening retained earnings.** $900,000 - $45,000 = $855,000.\n6. **Year 3 net income.** Unchanged at $200,000.\n7. **Ending retained earnings.** $855,000 + $200,000 - $50,000 = $1,005,000.\n\nThe answer is $200,000; $1,005,000. Exam habit: when a question asks for both income and ending retained earnings, make sure the correction sits in the opening balance, not in income.",
+      "followups": [
+        "What entry records the correction at January 1, Year 3?",
+        "Why does the tax refund reduce the adjustment?",
+        "How would the statement of retained earnings show this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01310.mcq-explain-choices": 1,
+    "MCQ-FAR-01310.mcq-concept": 1,
+    "MCQ-FAR-01310.mcq-steps": 1
+  }
+}

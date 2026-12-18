@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00121",
+  "hash": "e8600da55d76",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00121.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $68.00. Operation costing traces materials to each batch and charges conversion cost only for the operations the batch goes through. Batch 42's materials are $12,000 ÷ 300 = $40 a tent, and its two operations add $8 + $20 = $28.\n\n**$68.00.** This is the answer: $40 + $28 = $68. In total, $12,000 + (300 × $28) = $12,000 + $8,400 = $20,400, and $20,400 ÷ 300 = $68.\n\n**$70.00.** This averages the materials of both batches, ($9,000 + $12,000) ÷ 500 = $42 a tent, and adds $28. Operation costing traces materials to each batch because they differ from batch to batch.\n\n**$72.40.** This averages all the costs of both batches over all 500 tents, as process costing would. Batch 41 costs $9,000 + (200 × $34) = $15,800 and Batch 42 costs $20,400, so ($15,800 + $20,400) ÷ 500 = $72.40. Operation costing keeps each batch's materials and operations separate.\n\n**$74.00.** This also charges Seam Sealing's $6 to Batch 42: $40 + $8 + $20 + $6. A batch is charged only for the operations it goes through, and the family tents skipped Seam Sealing.\n\nThe $5 selling cost per tent is there to distract: selling costs are period costs and are not part of the tents' cost.",
+      "followups": [
+        "What does one tent in Batch 41 cost?",
+        "How would job order costing handle these batches?",
+        "Why trace materials, but not conversion costs, to batches?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00121.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests operation costing, the hybrid of job order and process costing built for batches that differ in their materials but go through the same standard operations.\n\n- **Like job order costing,** it traces direct materials to each batch, or work order, because materials differ from batch to batch.\n- **Like process costing,** it accumulates conversion costs (direct labor and overhead) by operation, computes one conversion cost per unit for each operation, and charges it to every unit that passes through.\n\nA batch's cost is its own materials plus the conversion cost of each operation it goes through.\n\n| | Batch 41 (200 tents) | Batch 42 (300 tents) |\n|---|---:|---:|\n| Materials | $9,000 | $12,000 |\n| Cutting at $8 | 1,600 | 2,400 |\n| Sewing at $20 | 4,000 | 6,000 |\n| Seam Sealing at $6 | 1,200 | Not used |\n| Total | $15,800 | $20,400 |\n| Per tent | $79.00 | $68.00 |\n\nBatch 42 costs $68.00 a tent. Process costing would average both batches at ($15,800 + $20,400) ÷ 500 = $72.40, hiding the differences in materials and operations. Job order costing would get the batch costs right but track labor and overhead batch by batch, more record keeping than identical operations need. See [Operation Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#operation-costing).",
+      "followups": [
+        "What kinds of products suit operation costing?",
+        "Are selling costs ever part of a batch's cost?",
+        "How is each operation's conversion cost per unit found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00121.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Trace Batch 42's materials.** $12,000 for 300 tents: $12,000 ÷ 300 = $40 a tent.\n2. **List the operations it went through.** Cutting and Sewing only, not Seam Sealing.\n3. **Add their conversion costs.** $8 + $20 = $28 a tent.\n4. **Add materials and conversion.** $40 + $28 = $68.00 a tent.\n5. **Check in total.** $12,000 + (300 × $28) = $12,000 + $8,400 = $20,400, and $20,400 ÷ 300 = $68.00.\n\nThe answer is $68.00.\n\nLeave out the $5 selling cost; it is a period cost. On the exam, read which operations each batch passes through before adding conversion costs, and never pool the batches' materials.",
+      "followups": [
+        "What would Batch 42 cost if it were seam sealed?",
+        "What is the total cost of Batch 41?",
+        "How would process costing value these tents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00121.mcq-explain-choices": 1,
+    "MCQ-BAR-00121.mcq-concept": 1,
+    "MCQ-BAR-00121.mcq-steps": 1
+  }
+}

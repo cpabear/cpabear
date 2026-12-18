@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00312",
+  "hash": "debbc50d9e4c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00312.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Chris and Kim qualify for the full $500,000 joint exclusion, and their realized gain is $560,000.\n\n**$60,000.** This is the answer. Amount realized: $1,000,000 - $40,000 = $960,000. Adjusted basis: $340,000 + $60,000 kitchen = $400,000. Gain: $960,000 - $400,000 = $560,000. On a joint return, either spouse may meet the ownership test, and Chris has owned the house since 2019. Both spouses must meet the use test, and both have lived there for more than 2 of the 5 years before the sale: Chris since 2019, Kim since early 2023. They exclude $500,000 and recognize $560,000 - $500,000 = $60,000 as a long-term capital gain.\n\n**$100,000.** This leaves out the $40,000 of selling costs: $1,000,000 - $400,000 = $600,000, and $600,000 - $500,000 = $100,000. Selling expenses reduce the amount realized, and so the gain.\n\n**$120,000.** This leaves the $60,000 kitchen out of basis: $960,000 - $340,000 = $620,000, and $620,000 - $500,000 = $120,000. A capital improvement increases the home's adjusted basis.\n\n**$310,000.** This allows only the $250,000 exclusion because the house is in Chris's name alone: $560,000 - $250,000 = $310,000. For the $500,000 joint exclusion, only one spouse needs to meet the ownership test, as long as both meet the use test.",
+      "followups": [
+        "What if Kim had moved in only a year before the sale?",
+        "What if Chris had used a bedroom as a home office?",
+        "What if Chris had excluded gain on another home last year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00312.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who must meet which test for the $500,000 joint exclusion on the sale of a principal residence. A single taxpayer excludes up to $250,000 by owning the home and using it as a principal residence for at least 2 of the 5 years before the sale. On a joint return the maximum is $500,000, and the two tests split between the spouses:\n\n| Test | Who must meet it | Chris and Kim |\n|---|---|---|\n| Ownership, 2 of the 5 years | Either spouse | Chris, owner since 2019 |\n| Use, 2 of the 5 years | Both spouses | Chris since 2019; Kim since early 2023 |\n\nSo keeping the title in one spouse's name does not cut the exclusion in half. What matters for the second spouse is having lived there, and Kim has, for more than 3 years by the late 2026 sale. Neither has excluded gain on another home, so the once-every-2-years limit is no obstacle either.\n\nThe gain itself: the amount realized is $1,000,000 - $40,000 = $960,000, and the basis is $340,000 + $60,000 = $400,000, for a gain of $560,000. The $500,000 exclusion leaves $60,000, a long-term capital gain. See [Sale of a Principal Residence (§121)](/reg/property-transactions/gains-and-losses#sale-of-a-principal-residence-121).",
+      "followups": [
+        "Do the 2 years of use need to be consecutive?",
+        "How does the partial exclusion work on a joint return?",
+        "Is the $60,000 taxed at the 0/15/20% rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00312.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Amount realized.** $1,000,000 - $40,000 of selling costs = $960,000.\n2. **Adjusted basis.** $340,000 cost + $60,000 kitchen = $400,000.\n3. **Realized gain.** $960,000 - $400,000 = $560,000.\n4. **Ownership test.** On a joint return, either spouse may meet it. Chris has owned the house since 2019: met.\n5. **Use test.** Both spouses must meet it. Chris has lived there since 2019 and Kim since early 2023, more than 3 years before the late 2026 sale: met.\n6. **Apply the exclusion.** Neither has excluded gain on another home, so the full $500,000 joint exclusion applies.\n7. **Recognized gain.** $560,000 - $500,000 = $60,000.\n\nOn a married couple's home sale, ask \"who owned it?\" and \"who lived there?\" separately. One owner is enough, but both spouses must have lived there.",
+      "followups": [
+        "What if the house had been a vacation home until 2021?",
+        "What if they had sold for $850,000 instead?",
+        "Would a loss on selling the house be deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00312.mcq-explain-choices": 1,
+    "MCQ-REG-00312.mcq-concept": 1,
+    "MCQ-REG-00312.mcq-steps": 1
+  }
+}

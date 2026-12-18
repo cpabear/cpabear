@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00293",
+  "hash": "c28862f15f1d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00293.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is operations. COSO places safeguarding assets against loss within the operations objectives, and badge readers and cameras that keep inventory from leaving without authorization are there to protect an asset.\n\n**Compliance.** Compliance objectives concern adherence to the laws and regulations that apply to Grizzly. No law requires the badge readers; they exist to protect inventory.\n\n**Operations.** This is the answer. Operations objectives cover effective and efficient operations, including financial performance goals and safeguarding assets against loss. Keeping inventory from walking out the door is safeguarding.\n\n**Reporting.** The control does help the financial statements, because inventory that cannot be stolen is still there when the records say it is. That link is why the auditor cares about it. But the support for reporting is indirect, and COSO treats safeguarding assets as mainly an operations objective.\n\n**Strategic.** Strategic objectives belong to COSO's enterprise risk management framework, not to the internal control framework. *Internal Control: Integrated Framework* has three categories only: operations, reporting, and compliance.\n\nSo the control mainly serves operations, and it matters to a financial statement auditor because it protects the existence of inventory.",
+      "followups": [
+        "Why does the auditor care about an operations control?",
+        "Could one control serve more than one category?",
+        "Does reporting cover more than the financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00293.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests COSO's three categories of objectives, and where safeguarding assets fits among them.\n\nCOSO defines internal control as a process, effected by the board, management, and other personnel, designed to provide reasonable assurance regarding the achievement of objectives relating to operations, reporting, and compliance. Every control serves at least one of those objectives:\n\n| Objective category | What it covers |\n|---|---|\n| Operations | Effective and efficient operations, including financial performance goals and safeguarding assets against loss |\n| Reporting | Reliable internal and external reporting, financial and nonfinancial |\n| Compliance | Adherence to laws and regulations that apply to the entity |\n\nThe detail that decides this question is in the first row: safeguarding assets against loss is an operations objective. It is not a category of its own, and it is not mainly a reporting objective, even though protecting assets helps keep the records right.\n\nA financial statement auditor cares mainly about the reporting objective, but an operations control matters to the auditor when it affects the statements. The chapter's own example is this one: a control that restricts access to the warehouse is an operations control that also protects the existence of inventory.\n\nGrizzly's badge readers and cameras keep inventory from being removed without authorization. That is safeguarding an asset, so the control mainly serves operations. \"Strategic\" is not one of the framework's categories; it comes from COSO's enterprise risk management framework. See [What Internal Control Is](/aud/internal-control/coso-framework#what-internal-control-is).",
+      "followups": [
+        "What does \"reasonable assurance\" mean in COSO's definition?",
+        "Who carries out internal control at Grizzly?",
+        "What would a compliance control at the warehouse look like?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00293.mcq-explain-choices": 1,
+    "MCQ-AUD-00293.mcq-concept": 1,
+    "MCQ-AUD-00293.mcq-remember": 1
+  }
+}

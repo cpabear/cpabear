@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01253",
+  "hash": "7d36e4cb1c0f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01253.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. A limited partner's losses are generally passive and offset only passive income, but when the partner disposes of the entire interest in a fully taxable sale to an unrelated party, all of the activity's losses, both those suspended from earlier years and the current year's, are freed.\n\n**$0.** This treats the suspended losses as lost when Pat sells. Passive losses are never forfeited because they were suspended. They carry forward, and the sale of the entire interest is exactly the event that frees them.\n\n**$10,000.** This keeps applying the passive limit and lets the losses offset only the $10,000 gain, which is passive income from Kodiak. After a fully taxable disposition of the whole interest, the losses that remain after offsetting the gain are treated as nonpassive and offset Pat's wages.\n\n**$24,000.** This frees the losses suspended from earlier years but leaves out the $6,000 loss Kodiak allocated for 2026. The current year's loss from the activity is freed along with the carryforward.\n\n**$30,000.** This is the answer: $24,000 + $6,000. The losses first offset the $10,000 gain, and the remaining $20,000 offsets Pat's $120,000 of wages.\n\nThe conditions matter. The sale must be of Pat's entire interest, it must be fully taxable, and the buyer must be unrelated. Pat's $120,000 of wages and the year Pat became a partner do not change the amount.",
+      "followups": [
+        "What if Pat sold the interest to a relative?",
+        "What if Pat sold only half the interest?",
+        "Is the gain on the sale passive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01253.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens to suspended passive losses when a limited partner gets out of the activity.\n\nThe idea: the passive loss rules do not deny losses, they delay them. A limited partner who does not materially participate can use the losses only against passive income. Whatever cannot be used is suspended and carried forward, waiting for passive income or for the end of the investment. Once the partner sells out completely, the losses no longer need to be held back, because the partner's economic result from the activity is final.\n\nThe rule: passive losses offset only passive income until the partner disposes of the interest. On a fully taxable disposition of the entire interest to an unrelated party, all losses from the activity, those carried forward and those for the year of sale, are freed. They first offset income and gain from the activity, and the excess is deductible against any other income.\n\nApplied to Pat: Pat never worked in Kodiak, so the losses were passive, and with no other passive activities, $24,000 was suspended by January 1, 2026. The October 1 sale is of the whole interest, fully taxable, to an unrelated buyer. So the $24,000 and the $6,000 for 2026 are all deductible: $10,000 against the gain and $20,000 against wages, $30,000 in all.\n\nSee [Passive activity treatment](/reg/taxation-of-entities/limited-partnership#passive-activity-treatment) in the chapter.",
+      "followups": [
+        "How else could Pat have used the suspended losses?",
+        "Does a limited partner ever materially participate?",
+        "Can portfolio income from Kodiak absorb these losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01253.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the losses.** Pat is a limited partner who never worked in Kodiak, so the losses are passive.\n2. **Total the losses from the activity.** $24,000 suspended + $6,000 for 2026 = $30,000.\n3. **Test the disposition.** Pat sold the entire interest, in a fully taxable sale, to an unrelated buyer. All three conditions are met, so every loss from Kodiak is freed.\n4. **Offset the activity's own income first.** The $10,000 gain absorbs $10,000 of the losses.\n5. **Deduct the rest against other income.** $30,000 - $10,000 = $20,000 offsets Pat's wages.\n6. **Add up the deduction.** $10,000 + $20,000 = $30,000.\n\nPat deducts $30,000 of Kodiak losses for 2026. On the exam, when a passive investor sells, check the three conditions first, then free every loss from that activity.",
+      "followups": [
+        "What if Pat had $5,000 of passive income elsewhere?",
+        "What if Pat had kept the interest instead?",
+        "Would the answer change if Pat had worked 600 hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01253.mcq-explain-choices": 1,
+    "MCQ-REG-01253.mcq-concept": 1,
+    "MCQ-REG-01253.mcq-steps": 1
+  }
+}

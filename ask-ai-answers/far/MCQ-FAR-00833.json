@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00833",
+  "hash": "87f38b316529",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00833.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3.08. With the preferred stock assumed converted, there are no preferred dividends to subtract, and 60,000 more common shares are outstanding: $800,000 ÷ 260,000 = $3.08.\n\n**$2.62.** This adds the 60,000 conversion shares but leaves the $120,000 of preferred dividends subtracted: $680,000 ÷ 260,000 = $2.62. If the preferred stock had been converted, there would have been no preferred dividends, so they are added back.\n\n**$2.96.** This adds back the dividends net of tax, as for bond interest: $680,000 + $120,000 × (1 - 0.25) = $770,000, and $770,000 ÷ 260,000 = $2.96. Preferred dividends are not tax-deductible, so converting the stock would not change Kodiak's tax, and the full $120,000 is added back.\n\n**$3.08.** This is the answer. Basic EPS subtracted the $120,000 dividend; diluted EPS adds it back, which leaves net income of $800,000, and adds 20,000 × 3 = 60,000 shares. $800,000 ÷ (200,000 + 60,000) = $3.08.\n\n**$3.40.** This is basic EPS: ($800,000 - $120,000) ÷ 200,000 = $3.40. The convertible preferred's incremental EPS is $120,000 ÷ 60,000 = $2.00, less than $3.40, so it is dilutive and must be included.\n\nThe 25% tax rate is there to distract. Nothing in this computation is tax-affected, because preferred dividends are paid out of income after tax.",
+      "followups": [
+        "What if the preferred dividend had not been declared?",
+        "When would convertible preferred stock be antidilutive?",
+        "What if each share converted into 5 common shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00833.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **if-converted method** for **convertible preferred stock**, and how it differs from convertible bonds.\n\n**The idea.** Diluted EPS shows what EPS would have been if the preferred stock had become common stock. If it had, two things change: the preferred dividends would not exist, so nothing would be subtracted for them, and there would be more common shares.\n\n**The rule.** The numerator adds back the preferred dividends that were subtracted in basic EPS, with **no tax adjustment**, because preferred dividends are not tax-deductible. The denominator adds the conversion shares. The security is included only if its incremental EPS is below EPS without it.\n\n| | Convertible bonds | Convertible preferred |\n|---|---|---|\n| Numerator add-back | Interest expense, net of tax | Preferred dividends, in full |\n| Denominator | Conversion shares | Conversion shares |\n\n**Applied to Kodiak.**\n\n- Basic EPS: ($800,000 - $120,000) ÷ 200,000 = $3.40\n- Add-back: $120,000; added shares: 20,000 × 3 = 60,000\n- Incremental EPS: $120,000 ÷ 60,000 = $2.00, below $3.40, so dilutive\n- Diluted EPS: $800,000 ÷ 260,000 = $3.08\n\nAdding back the full dividend simply returns the numerator to net income, $800,000. See [If-Converted Method (Convertible Securities)](/far/specialized-reporting/public-company-reporting#if-converted-method-convertible-securities).",
+      "followups": [
+        "Why are bond interest add-backs net of tax but dividends not?",
+        "What if the preferred had been issued on July 1?",
+        "How do options and convertibles combine in one diluted EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00833.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute basic EPS.** Income available to common shareholders: $800,000 - $120,000 = $680,000. $680,000 ÷ 200,000 = $3.40.\n2. **Find the numerator add-back.** Assumed conversion removes the preferred dividend: add back $120,000, with no tax effect, because dividends are not deductible.\n3. **Find the added shares.** 20,000 preferred shares × 3 = 60,000 common shares, outstanding all year, so counted in full.\n4. **Test for dilution.** Incremental EPS = $120,000 ÷ 60,000 = $2.00, below $3.40, so the preferred is dilutive.\n5. **Compute diluted EPS.** ($680,000 + $120,000) ÷ (200,000 + 60,000) = $800,000 ÷ 260,000 = $3.08.\n\nKodiak reports diluted EPS of $3.08.\n\nOn the exam, a tax rate in a convertible preferred question is usually there to tempt a net-of-tax add-back. Tax-affect bond interest, never preferred dividends.",
+      "followups": [
+        "What would diluted EPS be with a $200,000 dividend?",
+        "Does basic EPS change if the preferred is convertible?",
+        "What if net income were only $300,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00833.mcq-explain-choices": 1,
+    "MCQ-FAR-00833.mcq-concept": 1,
+    "MCQ-FAR-00833.mcq-steps": 1
+  }
+}

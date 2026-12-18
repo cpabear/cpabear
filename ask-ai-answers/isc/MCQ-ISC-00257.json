@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00257",
+  "hash": "260ddc1510aa",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00257.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4. `EXISTS` keeps a customer, once, if the subquery finds at least one open invoice for it, and four customers have one.\n\n**1.** This counts the customers with no open invoice, which is what `NOT EXISTS` would return: Sun Bear Sporting. `EXISTS` keeps the customers for which the subquery does find a row.\n\n**4.** This is the answer. Polar Inc. (5003), Grizzly Inc. (5002 and 5005), Panda Industries (5008), and Kodiak Partners (5006) each have at least one open invoice. Sun Bear Sporting has no invoices at all. `EXISTS` asks only whether a row is found, so Grizzly counts once.\n\n**5.** This counts the matched open invoices, as an inner join on the same condition would: five rows, with Grizzly counted once for each of its two. `EXISTS` never repeats an outer row.\n\n**6.** This counts the six open invoices, including orphan invoice 5007. The query counts rows of Customers, and customer 199 has no row there.\n\nPanda's disputed invoice 5004 does not matter either way: Panda qualifies through its open invoice 5008.",
+      "followups": [
+        "How would NOT EXISTS find customers with no invoices?",
+        "Does SELECT 1 in the subquery matter?",
+        "Why is NOT EXISTS safer than NOT IN?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00257.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how `EXISTS` differs from a join: it answers a yes-or-no question for each outer row, so it never repeats one.\n\n`EXISTS (subquery)` is true when the subquery finds at least one row. The subquery here refers to the outer row (`i.CustomerID = c.CustomerID`), so in effect it runs once for each customer. What the subquery selects does not matter, only whether it finds a row.\n\n| Customer | Open invoices | `EXISTS` | Rows an inner join would return |\n|---|---|---|---:|\n| Polar Inc. | 5003 | True | 1 |\n| Grizzly Inc. | 5002, 5005 | True | 2 |\n| Panda Industries | 5008 | True | 1 |\n| Kodiak Partners | 5006 | True | 1 |\n| Sun Bear Sporting | None | False | 0 |\n\n`COUNT(*)` counts the customers that pass: 4. A join on the same condition would count 5, because Grizzly matches twice. And because the query starts from Customers, orphan invoice 5007 cannot be counted at all. That makes `EXISTS` the natural way to ask which customers have at least one of something without inflating the count. See [EXISTS and NOT EXISTS](/isc/data-management/sql-joins-and-query-review#exists-and-not-exists).",
+      "followups": [
+        "Can EXISTS ever return an unknown result?",
+        "How would COUNT(DISTINCT) fix the join version?",
+        "Which customers does NOT EXISTS return here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00257.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify what is counted.** The outer query reads Customers, so `COUNT(*)` counts customers, at most 5.\n2. **Read the subquery.** For each customer, it looks for an invoice with the same CustomerID and a status of Open.\n3. **Test each customer.** Polar (101): 5003, yes. Grizzly (102): 5002 and 5005, yes. Panda (103): 5008, yes (its disputed 5004 is not needed). Kodiak (104): 5006, yes. Sun Bear (105): no invoices, no.\n4. **Count once per customer.** `EXISTS` is simply true or false, so Grizzly counts once: 1 + 1 + 1 + 1 = 4.\n5. **Check for orphans.** Invoice 5007 (customer 199) is open, but there is no customer 199 to count.\n\nOn the exam, for `EXISTS`, count the outer rows that pass, not the inner rows that match.",
+      "followups": [
+        "What if the subquery dropped the Open status test?",
+        "How many rows would the inner join return?",
+        "Would Sun Bear count if it had a paid invoice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00257.mcq-explain-choices": 1,
+    "MCQ-ISC-00257.mcq-concept": 1,
+    "MCQ-ISC-00257.mcq-steps": 1
+  }
+}

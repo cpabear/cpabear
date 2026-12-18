@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00069",
+  "hash": "caa990bc1d12",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00069.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000. Only two of the four items are OCI: the $30,000 translation loss and the $12,000 prior service cost.\n\n**$22,000.** This nets the $20,000 remeasurement gain against the OCI items: $42,000 - $20,000. That subsidiary's functional currency is the U.S. dollar, Bear's reporting currency, so its statements are remeasured, not translated, and remeasurement gains and losses go to net income.\n\n**$30,000.** This counts the translation loss but leaves out the prior service cost. Prior service cost from a plan amendment is recognized first in OCI and amortized into pension expense in later years.\n\n**$42,000.** This is the answer: $30,000 + $12,000. The euro subsidiary's statements are translated into dollars, so the translation loss goes to OCI, and prior service cost not yet recognized in pension expense is a pension adjustment in OCI.\n\n**$47,000.** This adds the $5,000 transaction loss: $42,000 + $5,000. A loss on a payable denominated in yen is a foreign currency transaction loss, and it goes to net income.\n\nThe test for the two subsidiaries is the functional currency. When it differs from the reporting currency, the statements are translated and the adjustment goes to OCI. When it is the parent's currency, the subsidiary is remeasured and the result goes to net income.",
+      "followups": [
+        "Why does remeasurement go to net income instead of OCI?",
+        "How does prior service cost later leave OCI?",
+        "What would the OCI be net of a 25% tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00069.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between OCI and net income for foreign currency and pension items. OCI is a short list (the chapter's PUFI: pension adjustments, unrealized AFS and cash flow hedge amounts, foreign currency translation, and instrument-specific credit risk), and three kinds of foreign currency result look alike but land in different places:\n\n| Item | When it arises | Where it goes |\n|---|---|---|\n| Translation adjustment | The subsidiary's functional currency differs from the reporting currency, so its statements are translated | OCI |\n| Remeasurement gain or loss | The subsidiary's functional currency is the parent's currency | Net income |\n| Transaction gain or loss | A receivable or payable is denominated in a foreign currency | Net income |\n\nPension adjustments follow their own pattern: prior service cost from a plan amendment is recognized first in OCI, then amortized into pension expense over later years.\n\nApplied to Bear:\n\n- The $30,000 translation loss on the euro subsidiary is OCI.\n- The $12,000 prior service cost not yet in pension expense is OCI.\n- The $20,000 remeasurement gain and the $5,000 transaction loss on the yen payable go to net income.\n\nOther comprehensive loss before tax is $30,000 + $12,000 = $42,000. See [What Goes in OCI](/far/financial-statement-presentation/comprehensive-income#what-goes-in-oci).",
+      "followups": [
+        "How would Bear present these items net of tax?",
+        "Does the remeasurement gain still count in comprehensive income?",
+        "Are net actuarial losses handled like prior service cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00069.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item: is it on the OCI list?**\n   - Translation loss on the euro subsidiary, $30,000: the functional currency is not the reporting currency, so this is a translation adjustment. OCI.\n   - Remeasurement gain, $20,000: the functional currency is the U.S. dollar, so the subsidiary is remeasured. Net income.\n   - Transaction loss on the yen payable, $5,000: a foreign currency transaction. Net income.\n   - Prior service cost, $12,000: a pension adjustment not yet in pension expense. OCI.\n2. **Add the OCI items.** $30,000 + $12,000 = $42,000, both losses.\n3. **Check the sign and the tax basis.** Both items are losses, so the total is an other comprehensive loss. The question asks for it before income taxes, so no tax effect is applied.\n\nThe answer is $42,000.\n\nOn the exam, find the functional currency first: it decides whether a foreign subsidiary's result is a translation adjustment in OCI or a remeasurement gain or loss in net income.",
+      "followups": [
+        "What if the yen payable were a receivable instead?",
+        "Would amortizing the prior service cost change OCI?",
+        "How does the tax effect change the OCI line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00069.mcq-explain-choices": 1,
+    "MCQ-FAR-00069.mcq-concept": 1,
+    "MCQ-FAR-00069.mcq-steps": 1
+  }
+}

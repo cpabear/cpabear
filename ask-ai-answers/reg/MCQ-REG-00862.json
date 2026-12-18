@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00862",
+  "hash": "46adaace8a8f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00862.mcq-explain-choices.v3",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $378,000. Starting in 2026, a covered employee for §4960 includes any current employee, so Polar University pays the 21% excise tax on each of the seven employees' pay above $1,000,000. The excess totals $1,800,000, and 21% × $1,800,000 = $378,000.\n\n**$336,000.** This covers only this year's five highest-paid employees: ($500,000 + $400,000 + $300,000 + $200,000 + $200,000) × 21% = $1,600,000 × 21% = $336,000. Before 2026, a covered employee was one of the five highest-paid employees for the year or anyone who had been covered in an earlier year after 2016. Starting in 2026, any current employee is covered, so the general counsel and the dean count too.\n\n**$378,000.** This is the answer. Each employee's pay above $1,000,000 is $500,000 + $400,000 + $300,000 + $200,000 + $200,000 + $100,000 + $100,000 = $1,800,000. At 21%, the tax is $378,000. The university owes it, not the employees.\n\n**$1,638,000.** This treats $1,000,000 as one threshold for the whole group: ($8,800,000 of total pay - $1,000,000) × 21% = $7,800,000 × 21% = $1,638,000. The threshold applies to each employee's pay separately.\n\n**$1,848,000.** This applies 21% to all $8,800,000 of pay. The tax reaches only the part of each employee's pay above $1,000,000.\n\nThe statement that none of the pay is for medical services rules out the one carve-out: pay to a licensed medical professional, such as a doctor or nurse, for medical services does not count.",
+      "followups": [
+        "Would a university doctor's pay for treating patients count?",
+        "What if the dean had been paid $950,000?",
+        "Does §4960 apply to a public charity too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00862.mcq-concept.v3",
+      "preset": "mcq-concept",
+      "text": "This question tests the §4960 excise tax on excess compensation paid by exempt organizations, as changed by OBBBA starting in 2026.\n\nIn plain English, an exempt organization that pays an employee more than $1,000,000 owes a 21% excise tax on the excess. The organization pays it, not the employee. The rule:\n\n- **Rate and base.** 21% of compensation above $1,000,000 paid to a covered employee, measured employee by employee.\n- **Pay left out.** Pay to a licensed medical professional, such as a doctor, nurse, or veterinarian, for medical or veterinary services does not count.\n- **Covered employees.** Before 2026, the five highest-paid employees for the year plus anyone who had been a covered employee in an earlier year after 2016. Starting in 2026, any current employee, and any former employee who was employed in a year after 2016.\n\nFor Polar University's 2026 pay:\n\n| Employee | Pay above $1,000,000 |\n|---|---:|\n| President | $500,000 |\n| Football coach | 400,000 |\n| Chief investment officer | 300,000 |\n| Basketball coach | 200,000 |\n| Provost | 200,000 |\n| General counsel | 100,000 |\n| Dean of the business school | 100,000 |\n| Total | $1,800,000 |\n\nAll seven are covered under the 2026 rule, and none of the pay is for medical services, so the tax is 21% × $1,800,000 = $378,000. See [Excise taxes on large organizations](/reg/taxation-of-entities/tax-exempt-organizations#excise-taxes-on-large-organizations).",
+      "followups": [
+        "What changed in the college endowment tax for 2026?",
+        "Is a former employee still a covered employee?",
+        "Would pay of exactly $1,000,000 be taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00862.mcq-steps.v3",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the covered employees.** Starting in 2026, any current employee is covered, so all seven count, not only the five highest-paid.\n2. **Check for pay that does not count.** None of the pay is for medical services, so nothing is left out.\n3. **Find each employee's pay above $1,000,000.** President $500,000, football coach $400,000, chief investment officer $300,000, basketball coach $200,000, provost $200,000, general counsel $100,000, dean $100,000.\n4. **Add the excess.** $500,000 + $400,000 + $300,000 + $200,000 + $200,000 + $100,000 + $100,000 = $1,800,000.\n5. **Apply the rate.** 21% × $1,800,000 = $378,000.\n\nPolar University owes $378,000 of §4960 excise tax for 2026.\n\nOn the exam, apply the $1,000,000 threshold to each employee separately, and check the year. For a year before 2026, the covered employees are the five highest-paid for the year plus anyone covered in an earlier year after 2016.",
+      "followups": [
+        "How would the tax differ for 2025?",
+        "Why are the coaches covered employees at all?",
+        "Does the employee owe any of the excise tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00862.mcq-explain-choices": 3,
+    "MCQ-REG-00862.mcq-concept": 3,
+    "MCQ-REG-00862.mcq-steps": 3
+  }
+}

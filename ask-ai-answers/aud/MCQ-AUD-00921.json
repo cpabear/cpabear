@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00921",
+  "hash": "13c4c4c453ed",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00921.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a statement that the auditor is required to be independent. A nonissuer disclaimer strips out everything that suggests the auditor has a basis for an opinion, but the independence statement survives. It moves to the auditor's responsibilities section.\n\n**A statement that the evidence obtained is sufficient and appropriate.** This is dropped. The whole reason for a disclaimer is that the auditor could not obtain sufficient appropriate evidence, so a sentence claiming the evidence is sufficient would contradict the report.\n\n**A description of reasonable assurance and of the audit procedures.** These are omitted. The auditor's responsibilities section is cut down to what the auditor's responsibility is (to audit under GAAS and issue a report) and why it could not meet it. The description of reasonable assurance, the bulleted procedures, and the paragraph about communicating with those charged with governance all go.\n\n**A section describing the key audit matters.** Key audit matters are not reported with a disclaimer, unless law or regulation requires them. Describing individual matters could suggest the auditor obtained more evidence than it did.\n\n**A statement that the auditor is required to be independent.** This is the answer. In an unmodified report, the independence statement sits in the Basis for Opinion section, inside the paragraph that says the audit was conducted under GAAS and the evidence is sufficient. A disclaimer drops that paragraph, so the independence sentence moves to the end of the auditor's responsibilities section: \"We are required to be independent of Bear Co. and to meet our other ethical responsibilities, in accordance with the relevant ethical requirements relating to our audit.\"\n\nThat withdrawal is not practicable only settles that the auditor reports rather than withdraws. It does not change what a disclaimer contains.",
+      "followups": [
+        "Does an issuer disclaimer keep the independence statement too?",
+        "Why does the opening say \"were engaged to audit\"?",
+        "Can a nonissuer disclaimer include an Other Information section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00921.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a nonissuer report changes when the auditor disclaims an opinion. The principle is simple: anything that would suggest the auditor has a basis for an opinion comes out, and the statements about who is responsible for what stay in.\n\n| Kept in a nonissuer disclaimer | Dropped or changed |\n|---|---|\n| Responsibilities of Management section | \"We have audited\" becomes \"We were engaged to audit\" |\n| A Basis for Disclaimer of Opinion section explaining why | The opinion is replaced by \"We do not express an opinion\" |\n| Auditor's responsibilities, cut to the responsibility and why it could not be met | The statement that the evidence is sufficient and appropriate |\n| The statement that the auditor is required to be independent and meet its other ethical responsibilities | Reasonable assurance, the bulleted procedures, and the governance communication paragraph |\n| | Key audit matters and any Other Information section |\n\nThe independence statement is the one item that moves. Normally it is part of the Basis for Opinion paragraph that says the audit was conducted under GAAS. That paragraph is gone in a disclaimer, so the independence sentence follows the shortened description of the auditor's responsibility instead. The issuer version keeps independence too, in its Basis for Disclaimer of Opinion section, alongside management's responsibility and the firm's PCAOB registration.\n\nFor Bear Co., the refused access to its two largest subsidiaries makes the possible effects material and pervasive, withdrawal is not practicable, and the auditor disclaims. The report therefore keeps the statement that the auditor is required to be independent, and drops the evidence statement, the description of reasonable assurance and procedures, and key audit matters. See [Disclaimer of Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#disclaimer-of-opinion).",
+      "followups": [
+        "What does the issuer disclaimer leave out that the nonissuer keeps?",
+        "Why are key audit matters dropped with a disclaimer?",
+        "Could the auditor disclaim if it found a known misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00921.mcq-explain-choices": 2,
+    "MCQ-AUD-00921.mcq-concept": 2,
+    "MCQ-AUD-00921.mcq-remember": 2
+  }
+}

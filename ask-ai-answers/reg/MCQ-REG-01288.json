@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01288",
+  "hash": "88e53822d219",
+  "answers": [
+    {
+      "id": "MCQ-REG-01288.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,000. With accumulated E&P, a distribution comes first from AAA, then from E&P as a dividend, then from remaining stock basis, and any excess is capital gain. A negative AAA must be made up by later income before any distribution can come out of it.\n\n**$0.** This treats the whole $40,000 as tax free up to Sarah's stock basis, the rule for an S corporation with no accumulated E&P. Polar has $25,000 of E&P from its C corporation years, so the part of the distribution beyond AAA is a dividend.\n\n**$10,000.** This uses only the year's $30,000 of income as AAA, as if the ($12,000) balance had disappeared at year end. AAA carries over, negative balance and all, so the income first makes up the $12,000 deficit, leaving AAA of $18,000.\n\n**$16,000.** This adds the $6,000 of tax-exempt interest to AAA: ($12,000) + $30,000 + $6,000 = $24,000. Tax-exempt income increases stock basis but has no effect on AAA.\n\n**$22,000.** This is the answer. AAA before the distribution is ($12,000) + $30,000 = $18,000. The first $18,000 is tax free, and the remaining $22,000 comes from E&P and is a dividend. E&P of $25,000 is enough to cover it.\n\n| Layer | Amount | Treatment |\n|---|---:|---|\n| AAA | $18,000 | Tax free, reduces basis |\n| Accumulated E&P | 22,000 | Dividend, no basis reduction |\n| Total distribution | $40,000 | |\n\nSarah's stock basis goes from $86,000 ($50,000 + $30,000 + $6,000) to $68,000, and Polar's E&P falls to $3,000.",
+      "followups": [
+        "What if Polar distributed $50,000 instead?",
+        "How does the dividend affect Sarah's stock basis?",
+        "What is Polar's AAA after the distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01288.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order in which a distribution comes out of an S corporation that still has accumulated E&P from its C corporation years, when AAA starts the year below zero.\n\nThe idea: AAA tracks income the shareholders have already been taxed on but have not yet received, so distributing it is tax free. Accumulated E&P is income earned as a C corporation that has never been taxed to the shareholders, so distributing it is a dividend. AAA always goes first. Losses can push AAA below zero, and a negative AAA means there is no previously taxed income left to distribute until later income makes up the deficit.\n\nThe rule for ordering:\n\n1. **AAA:** tax free to the extent of stock basis, and it reduces basis.\n2. **Accumulated E&P:** dividend income, with no basis reduction.\n3. **Remaining stock basis:** tax-free return of capital.\n4. **Excess:** capital gain.\n\nApplied to Polar: AAA begins at ($12,000). The $30,000 of ordinary income first makes up the deficit, leaving AAA of $18,000 before the year-end distribution; the $6,000 of tax-exempt interest does not count. The first $18,000 of the $40,000 is tax free, and the remaining $22,000 comes from the $25,000 of E&P as a dividend.\n\nThe chapter sets out the layers in [Distribution ordering when accumulated E&P exists](/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists).",
+      "followups": [
+        "What if Polar had always been an S corporation?",
+        "When would part of the distribution be capital gain?",
+        "Why does the dividend not reduce Sarah's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01288.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with AAA on January 1.** ($12,000).\n2. **Add the year's income that counts for AAA.** Ordinary business income of $30,000: ($12,000) + $30,000 = $18,000. Leave out the $6,000 of tax-exempt interest.\n3. **Apply the distribution to AAA.** The first $18,000 of the $40,000 is tax free.\n4. **Apply the rest to accumulated E&P.** $40,000 - $18,000 = $22,000, which is less than the $25,000 of E&P, so all $22,000 is a dividend.\n5. **Check stock basis.** $50,000 + $30,000 + $6,000 = $86,000, less the $18,000 from AAA, leaves $68,000. The dividend does not reduce basis.\n\nThe dividend is $22,000. On the exam, bring AAA up to date for the year's income before you apply a year-end distribution, and remember that a negative balance has to be filled first.",
+      "followups": [
+        "What is Polar's AAA at the end of 2026?",
+        "What if E&P had been only $15,000?",
+        "What would the answer be with no negative opening AAA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01288.mcq-explain-choices": 1,
+    "MCQ-REG-01288.mcq-concept": 1,
+    "MCQ-REG-01288.mcq-steps": 1
+  }
+}

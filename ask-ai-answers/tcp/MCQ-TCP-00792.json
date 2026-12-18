@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00792",
+  "hash": "8a18e1706e6b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00792.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $32,000. A sale between spouses falls under §1041, not the §267 loss rule. Taylor recognizes no loss, Rowan takes his $80,000 basis, and her sale for $48,000 produces a $32,000 loss.\n\n**$0; $7,000.** This applies the §267 related party rule, which would give Rowan a cost basis of $55,000 and a loss of $55,000 - $48,000 = $7,000. Section 267 defers to §1041 for spouses, and under §1041 Rowan takes Taylor's $80,000 basis.\n\n**$0; $32,000.** This is the answer. Under §1041, no gain or loss is recognized on a transfer to a spouse, even a sale for full value, so Taylor recognizes nothing for 2026. Rowan is treated as receiving the shares by gift, with Taylor's $80,000 basis carrying over whatever their value. She recognizes $80,000 - $48,000 = $32,000, a long-term capital loss because Taylor's holding period since 2019 tacks on.\n\n**$25,000; $7,000.** This treats the sale as one between unrelated parties: Taylor deducts $80,000 - $55,000 = $25,000, and Rowan measures her loss from her $55,000 cost. A transfer between spouses produces no gain or loss.\n\n**$25,000; $32,000.** This lets Taylor deduct his loss and also gives Rowan his basis, counting the $25,000 decline twice. Under §1041, Taylor recognizes nothing.\n\nThe couple loses nothing over the two years: the $25,000 decline while Taylor held the shares and the $7,000 decline while Rowan held them are both deducted, by Rowan, in 2027.",
+      "followups": [
+        "What if Rowan sold the shares for $90,000?",
+        "Would §1041 apply if Rowan were a nonresident alien?",
+        "Why is Rowan's loss long-term after a short holding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00792.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a sale between spouses differs from a sale to any other related party.\n\nIn plain English, spouses are related parties under §267, but the Code treats a transfer between them as if it stayed in one pocket. Section 267 steps aside and §1041 takes over: nothing is recognized on the transfer, and the receiving spouse steps into the transferring spouse's shoes. So a loss between spouses is postponed, not lost.\n\n| | Sale to a spouse (§1041) | Sale to another related party (§267) |\n|---|---|---|\n| Seller's gain or loss | None recognized | Loss disallowed |\n| Buyer's basis | Seller's basis, even when value is below it | Buyer's cost |\n| Buyer's holding period | Seller's tacks on | Starts at purchase |\n| Buyer's later loss | Measured from the seller's basis | Measured from the buyer's cost |\n\nApplied to Taylor and Rowan: Taylor recognizes no loss in 2026, although he received $55,000 for shares with an $80,000 basis. Rowan takes the $80,000 basis and Taylor's holding period from 2019, so her 2027 sale for $48,000 produces an $80,000 - $48,000 = $32,000 long-term capital loss.\n\nSo the answer is $0; $32,000. See [Sales Between Spouses](/tcp/property-transactions/related-party-transactions#sales-between-spouses).",
+      "followups": [
+        "What if Taylor and Rowan had divorced before the sale?",
+        "How would the answer change if Rowan were Taylor's sister?",
+        "Does §1041 also keep Taylor from recognizing a gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00792.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule.** Rowan is Taylor's wife. Section 267 defers to §1041 for spouses, so the §267 loss disallowance does not apply.\n2. **Taylor's 2026 result.** Under §1041, no gain or loss is recognized on a transfer to a spouse, even a sale for full value. His $80,000 - $55,000 = $25,000 decline is not recognized: $0.\n3. **Rowan's basis.** She takes Taylor's $80,000 basis, even though the shares were worth only $55,000. Her $55,000 payment is not her basis.\n4. **Rowan's holding period.** Taylor's holding period from 2019 tacks on, so the shares are long-term in her hands.\n5. **Rowan's 2027 result.** $48,000 - $80,000 = ($32,000), a long-term capital loss.\n6. **Answer in the order asked.** $0; $32,000.\n\nThe moment the buyer is a spouse, switch from §267 to §1041: no loss for the seller, and carryover basis and holding period for the buyer.",
+      "followups": [
+        "Why isn't Rowan's $55,000 payment her basis?",
+        "What would Rowan recognize on a sale for $70,000?",
+        "Would the result be the same for a former spouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00792.mcq-explain-choices": 1,
+    "MCQ-TCP-00792.mcq-concept": 1,
+    "MCQ-TCP-00792.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01043",
+  "hash": "583edf28b46a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01043.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is interest on municipal bonds the trust holds. Accounting income follows the trust instrument and then state law, not the tax law, so tax-exempt interest is income, while gains, stock dividends, and stock splits belong to corpus.\n\n**Interest on municipal bonds.** This is the answer. Interest, dividends, and rents go to income. Whether the interest is taxable does not matter for accounting income: tax-exempt interest is part of what Dana receives, even though it stays out of taxable income.\n\n**Gain on the sale of shares.** Capital gains usually go to corpus unless the trust instrument allocates them to income. Here the instrument is silent, so state law puts the gain in corpus, where it adds to the property Pat will receive.\n\n**A stock dividend.** A dividend paid in shares rather than cash is part of the principal investment, so it goes to corpus. A cash dividend on the same shares would be income.\n\n**New shares from a split.** A split only divides the same investment into more shares. Nothing new comes in, so the new shares stay in corpus.\n\n| Receipt | Goes to |\n|---|---|\n| Interest, including tax-exempt interest | Income (Dana) |\n| Cash dividends and rents | Income (Dana) |\n| Capital gains | Corpus (Pat), unless the instrument says otherwise |\n| Stock dividends and stock splits | Corpus (Pat) |",
+      "followups": [
+        "How are trustee fees split between income and corpus?",
+        "What if the instrument allocated capital gains to income?",
+        "Does depreciation reduce accounting income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01043.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests trust accounting income: the amount the income beneficiary is entitled to, as distinct from taxable income.\n\nA trust with an income beneficiary and a remainderman has to draw a line between the two. Whatever counts as income goes to Dana now; whatever counts as corpus stays in the trust for Pat. The tax law does not draw that line. The trust instrument does first, and where it is silent, state law does, usually a version of the Uniform Principal and Income Act.\n\nThe usual allocations are: interest, dividends, and rents to income, including tax-exempt interest; capital gains to corpus unless the instrument allocates them to income; stock dividends and stock splits to corpus, because they are part of the principal investment; and trustee fees split between the two, often half each under state law.\n\nThe Bear Family Trust's instrument is silent, so state law applies. The municipal bond interest is income and goes to Dana, even though it is tax-exempt. The gain, the stock dividend, and the new shares from the split all stay in corpus for Pat.\n\nThe chapter's section on [Trust Accounting Income](/tcp/entity-tax-compliance/trusts#trust-accounting-income) lists the typical allocations in a table.",
+      "followups": [
+        "How does accounting income differ from DNI?",
+        "Why do capital gains usually go to corpus?",
+        "Who bears trustee fees charged to corpus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01043.mcq-explain-choices": 1,
+    "MCQ-TCP-01043.mcq-concept": 1
+  }
+}

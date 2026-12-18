@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00295",
+  "hash": "a8ea04ed7e38",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00295.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $28,000. Grizzly writes the patent down to fair value at December 31, Year 4, amortizes the new basis in Year 5, and ignores the later recovery in fair value.\n\n**$25,000.** This writes the patent down to $35,000 but keeps amortizing at the original $10,000 a year: $35,000 - $10,000. After a write-down, the $35,000 is a new cost basis, amortized over the 5 remaining years at $7,000 a year.\n\n**$28,000.** This is the answer. At December 31, Year 4, the carrying amount is $90,000 - ($10,000 × 4) = $50,000. Undiscounted cash flows of $45,000 do not recover it, so Grizzly writes the patent down to its $35,000 fair value, a $15,000 loss. Year 5 amortization is $35,000 ÷ 5 = $7,000, leaving $28,000.\n\n**$36,000.** This writes the patent down to its $45,000 of undiscounted cash flows and amortizes $45,000 ÷ 5 = $9,000 in Year 5. The undiscounted cash flows only decide whether the patent is impaired. The loss is measured against fair value.\n\n**$48,000.** This writes the patent back up to its recovered fair value. Under U.S. GAAP, an impairment loss on an intangible held for use is never reversed.",
+      "followups": [
+        "What if undiscounted cash flows had been $55,000?",
+        "What is the carrying amount at December 31, Year 6?",
+        "How would Grizzly record the $15,000 loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00295.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens after a finite-lived intangible is impaired: the write-down sets a new cost basis, and the loss is never reversed.\n\nThe idea: once Grizzly writes the patent down to fair value, the written-down amount becomes the patent's cost from then on. Amortization starts fresh from it, and a later rise in fair value does not change it, because U.S. GAAP never reverses an impairment loss on an intangible held for use.\n\nThe rule has three parts:\n\n1. **Test for recoverability.** If the undiscounted future cash flows are below the carrying amount, the asset is impaired.\n2. **Measure the loss.** Write the asset down to fair value.\n3. **Carry on from the new basis.** Amortize the fair value over the remaining useful life, and never write it back up.\n\nFor Grizzly:\n\n| Date | Event | Carrying amount |\n|---|---|---:|\n| Dec 31, Year 4 | Four years of amortization at $10,000 a year | $50,000 |\n| Dec 31, Year 4 | Cash flows of $45,000 fail to recover $50,000; write down to fair value | 35,000 |\n| Dec 31, Year 5 | Amortize $35,000 ÷ 5 = $7,000 | 28,000 |\n\nThe $48,000 fair value at December 31, Year 5, is ignored, so the carrying amount is $28,000. See [Impairment of Finite-Lived Intangibles](/far/assets/intangible-assets#impairment-of-finite-lived-intangibles).",
+      "followups": [
+        "What if the remaining life were revised to 7 years?",
+        "Would a later drop in fair value trigger another test?",
+        "Is goodwill impairment ever reversed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00295.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the annual amortization.** $90,000 ÷ 9 = $10,000.\n2. **Find the carrying amount at December 31, Year 4.** Four years: $10,000 × 4 = $40,000. $90,000 - $40,000 = $50,000.\n3. **Test for recoverability.** Undiscounted cash flows of $45,000 are less than $50,000, so the patent is impaired.\n4. **Measure the loss.** Write down to fair value: $50,000 - $35,000 = $15,000 loss. The new basis is $35,000.\n5. **Amortize the new basis in Year 5.** $35,000 ÷ 5 remaining years = $7,000.\n6. **Find the Year 5 carrying amount.** $35,000 - $7,000 = $28,000.\n7. **Ignore the recovery.** The $48,000 fair value at December 31, Year 5, is not recorded, because impairment losses are never reversed.\n\nOn the exam, after a write-down, recompute amortization from the new basis and the remaining life. The old annual amount no longer applies.",
+      "followups": [
+        "What if Year 4 fair value had been $40,000?",
+        "What if cash flows had exactly equaled $50,000?",
+        "Why does Year 5 amortization drop to $7,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00295.mcq-explain-choices": 1,
+    "MCQ-FAR-00295.mcq-concept": 1,
+    "MCQ-FAR-00295.mcq-steps": 1
+  }
+}

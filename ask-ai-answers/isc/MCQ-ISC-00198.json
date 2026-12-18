@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00198",
+  "hash": "99b594b495a6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00198.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a delete anomaly. Grizzly's table stored facts about clients only on billing rows, so removing the client's only billing removed everything Grizzly knew about the client.\n\n**An update anomaly.** An update anomaly arises when a fact stored on several rows is changed on some of them but not all, so the table gives two answers. Nothing was changed here. The client's details were lost through a deletion.\n\n**An insert anomaly.** An insert anomaly is the reverse problem: a fact cannot be recorded until an unrelated fact exists, such as a new client with no billings yet. Grizzly's client details had been recorded; the trouble came when the row holding them was removed.\n\n**A delete anomaly.** This is the answer. Deleting one fact, the canceled billing, also destroyed other facts, the client's address and payment terms, because the client had no record of its own apart from its billings. It is what happens in Bear Co.'s old spreadsheet when Kodiak Partners' only invoice, 5006, is voided and the file no longer knows that Kodiak exists.\n\n**An orphan record.** An orphan is a child record whose foreign key points to a parent that does not exist, a referential integrity problem. Grizzly's single table has no foreign keys, and nothing is left pointing to a missing parent: the client's details are simply gone.\n\nThe fix is normalization. The client's name, address, and payment terms move to a Clients table keyed by a client ID, and the billings table keeps the client ID as a foreign key. Canceling a billing then leaves the client in Clients.",
+      "followups": [
+        "How would Grizzly's table show an update anomaly?",
+        "Which normal form does the single billings table break?",
+        "What fields would the new Clients table hold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00198.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three anomalies that come from storing facts about different things in one table.\n\nThe idea: when a table mixes facts about two kinds of things, here clients and billings, the facts about one kind live only on the rows of the other. Each row repeats the client's details, and the client has no row of its own. That design breaks down in three predictable ways, each named for the operation that goes wrong:\n\n| Anomaly | What goes wrong | Bear Co.'s old spreadsheet |\n|---|---|---|\n| Update | A fact stored on several rows is changed on only some | Polar Inc. shows two credit limits, $40,000 and $50,000 |\n| Insert | A fact cannot be recorded until an unrelated fact exists | Sun Bear Sporting, with no invoices, has nowhere to hold its credit limit |\n| Delete | Deleting one fact destroys another | Voiding invoice 5006 erases Kodiak Partners |\n\nGrizzly's case is the third row. The client's address and payment terms existed only on the row for its single billing, so when the clerk deleted that row, the only copy of the client's details went with it. That is a delete anomaly, not an orphan record: an orphan is a child row whose foreign key points to a missing parent, and Grizzly's table has no foreign keys at all.\n\nNormalization is the cure. The client's details move to a Clients table keyed by a client ID, the billings table keeps the client ID as a foreign key, and a canceled billing no longer takes the client with it. See [Anomalies: Why Normalize](/isc/data-management/normalization-and-database-review#anomalies-why-normalize).",
+      "followups": [
+        "Why does a separate Clients table prevent all three anomalies?",
+        "Does normalizing also fix the insert anomaly here?",
+        "What does \"each fact in exactly one place\" mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00198.mcq-explain-choices": 1,
+    "MCQ-ISC-00198.mcq-concept": 1,
+    "MCQ-ISC-00198.mcq-remember": 1
+  }
+}

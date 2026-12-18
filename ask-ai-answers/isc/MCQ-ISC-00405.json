@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00405",
+  "hash": "9f540d457a50",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00405.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Evaluate, Direct and Monitor (EDM). The board evaluates the options for Polar's technology strategy, directs management by setting priorities and how much I&T risk Polar will accept, and monitors whether results meet that direction. Those three verbs are COBIT's definition of governance, and EDM is its governance domain.\n\n**Evaluate, Direct and Monitor (EDM).** This is the answer. Governance, usually the board's job, evaluates stakeholder needs, directs the enterprise by setting priorities, and monitors performance. Polar's board does all three: it reviews the options, sets priorities and risk appetite, and checks results against its direction.\n\n**Align, Plan and Organize (APO).** APO is a management domain. In it, management plans and organizes I&T in line with the direction it receives, for example by building the strategy, architecture, and budgets. The board is setting that direction, which is governance.\n\n**Deliver, Service and Support (DSS).** DSS is a management domain covering the delivery and operation of I&T services day to day. The board does not run operations.\n\n**Monitor, Evaluate and Assess (MEA).** This is the trap, because its name contains \"monitor\" and \"evaluate\" too. MEA is management's own monitoring of performance and compliance, such as the IT compliance team's work, which the stem includes for contrast. The board's monitoring of results against its own direction is part of governance, in EDM.",
+      "followups": [
+        "Where would the IT compliance team's work fall?",
+        "How many governance and management objectives does COBIT have?",
+        "Which governance system principle separates the board from management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00405.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests COBIT 2019's starting point: governance and management are different activities, and its five domains are built on that split.\n\nThe idea: the board and management both look at technology, but they do different jobs. The board decides where the enterprise should go and checks whether it got there. Management does the work of getting there.\n\nThe rule:\n\n- **Governance** evaluates stakeholder needs, directs the enterprise by setting priorities, and monitors performance. Its objectives sit in one domain, **Evaluate, Direct and Monitor (EDM)**.\n- **Management** plans, builds, runs, and monitors activities in line with that direction, in four domains: **Align, Plan and Organize (APO)**, **Build, Acquire and Implement (BAI)**, **Deliver, Service and Support (DSS)**, and **Monitor, Evaluate and Assess (MEA)**.\n\nTogether the five domains hold COBIT's 40 governance and management objectives.\n\n| Who at Polar | Activity | Domain |\n|---|---|---|\n| Board | Reviews options, sets priorities and risk appetite, checks results against its direction | EDM |\n| IT compliance team | Monitors IT controls against policy and reports to management | MEA |\n\nBoth rows include monitoring, which is the trap. The board's monitoring of results against the direction it set is governance, so it belongs to EDM. The answer is Evaluate, Direct and Monitor. See [COBIT 2019](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cobit-2019).",
+      "followups": [
+        "What work falls in the BAI domain?",
+        "Is setting risk appetite governance or management?",
+        "Where does COBIT meet the NIST CSF?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00405.mcq-explain-choices": 1,
+    "MCQ-ISC-00405.mcq-concept": 1,
+    "MCQ-ISC-00405.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01589",
+  "hash": "5fe365ba04d3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01589.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the $12,000 deposit recorded December 31 that the bank credited on January 9. Deposits in transit should reach the bank within a day or two after year-end, and one that takes more than a week deserves a question.\n\n**$41,000 check dated December 29, cleared January 5.** A check written a few days before year-end and cleared early in January is ordinary float. That is why checks appear on the outstanding list at all: the books record them when they are written, and the bank records them when they clear. Tracing the check to the cutoff bank statement shows it was real and cleared on time.\n\n**$126,000 deposit recorded December 31, credited January 2.** This is the expected timing for a deposit made on the last day of the year. Its size may draw the eye, but the size of a deposit in transit is not the warning sign; the delay is.\n\n**$7,500 check dated December 30, cleared January 6.** Checks mailed at year-end usually clear within about a week, so this one is normal. Checks held back until well into January would clear much later, often after the cutoff period ends.\n\n**$12,000 deposit recorded December 31, credited January 9.** A deposit made at year-end does not normally take nine days to reach the bank. The delay suggests the receipts may have been recorded in December though the cash arrived in January, which overstates year-end cash. The auditor asks why, and can examine the deposit detail to see when the receipts actually came in.\n\nThe test is reliable because the bank sends the cutoff statement directly to the auditor, so the client cannot alter the dates on it.",
+      "followups": [
+        "How can the cutoff statement reveal checks left off the list?",
+        "How long a period does a cutoff bank statement cover?",
+        "When should an outstanding check be investigated further?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01589.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor uses the cutoff bank statement to test the reconciling items on a year-end bank reconciliation.\n\nThe idea: a reconciliation explains why the bank's balance and the book balance differ on one date. The differences, outstanding checks and deposits in transit, should clear up quickly after year-end. If they do, they were real timing differences. If one lingers, it may not be what it claims to be.\n\nThe rule: the auditor agrees the balance per bank to the bank confirmation and the balance per books to the general ledger, recalculates the reconciliation, traces outstanding checks to checks that cleared after year-end, and traces deposits in transit to deposits the bank recorded shortly after year-end. The evidence for the tracing is a cutoff bank statement, covering a short period after year-end, that the bank sends directly to the auditor. Checks that are unusually large or long outstanding are investigated, and a deposit that takes a week to appear deserves a question.\n\nApplied to Panda: both checks cleared within about a week, and the $126,000 deposit reached the bank on January 2, all as expected. The $12,000 deposit did not appear until January 9. That delay suggests the receipts may have been recorded in December before the cash arrived, which would overstate year-end cash, so the auditor follows it up.\n\nSee [Testing the Bank Reconciliation](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#testing-the-bank-reconciliation).",
+      "followups": [
+        "Why must the bank send the cutoff statement directly?",
+        "How would a proof of cash help with this account?",
+        "Could a delayed deposit in transit be part of kiting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01589.mcq-explain-choices": 1,
+    "MCQ-AUD-01589.mcq-concept": 1
+  }
+}

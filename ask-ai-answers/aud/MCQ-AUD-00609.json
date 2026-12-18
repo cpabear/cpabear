@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00609",
+  "hash": "fea89a0c00e2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00609.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is nonstatistical, because sampling risk was not measured. AU-C 530 defines statistical sampling by two features: random selection of the sample items, and a statistical technique to evaluate the results, including a measurement of sampling risk. Grizzly's auditor has the first and not the second.\n\n**Statistical, because the items were selected at random.** Random selection is only half the definition. However carefully the 70 invoices were chosen, evaluating the results by judgment makes the sample nonstatistical.\n\n**Statistical, because the misstatements were projected.** Every sample projects its misstatements to the population, statistical or not. Projection gives an estimate of the misstatement; measuring sampling risk means also computing an allowance for it, which the auditor did not do.\n\n**Nonstatistical, because sampling risk was not measured.** This is the answer. The auditor compared the projection with tolerable misstatement by judgment, without an allowance for sampling risk. Nonstatistical sampling is acceptable when properly applied, so this is a description of the approach, not a criticism of it.\n\n**Not audit sampling.** The procedure was applied to 70 of the invoices, less than 100% of the population, and the results were projected to the population. That is audit sampling. Judging the results instead of measuring sampling risk decides only which kind of sampling it is.",
+      "followups": [
+        "What is an allowance for sampling risk?",
+        "Is nonstatistical sampling weaker evidence than statistical?",
+        "How would the auditor make this sample statistical?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00609.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the definition of a statistical sample. Under AU-C 530, a sample is statistical only if it has both of two features:\n\n1. **Random selection** of the sample items, and\n2. **A statistical technique to evaluate the results**, including a measurement of sampling risk.\n\nA sample that lacks either one is nonstatistical. Random selection gives every item a known chance of being chosen, which is what lets probability theory describe how far the sample's result could be from the population's. The statistical evaluation is the step that actually puts a number on that distance. Without it, sampling risk is considered by judgment but not measured.\n\nGrizzly's auditor drew 70 vendor invoices with a random number generator, so the first feature is there. But it compared the projected misstatement with tolerable misstatement by judgment, without computing an allowance for sampling risk, so the second is missing. That makes the sample nonstatistical. It is still audit sampling, and properly applied it is acceptable: neither approach gives better evidence. To make it statistical, the auditor would evaluate the results with a technique that measures sampling risk, such as PPS or classical variables sampling. See [What Makes a Sample Statistical](/aud/audit-sampling/audit-sampling-concepts#what-makes-a-sample-statistical).",
+      "followups": [
+        "What are the benefits of statistical sampling?",
+        "Why can't haphazard selection support a statistical sample?",
+        "Should a nonstatistical sample be smaller than a statistical one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00609.mcq-explain-choices": 1,
+    "MCQ-AUD-00609.mcq-concept": 1,
+    "MCQ-AUD-00609.mcq-remember": 1
+  }
+}

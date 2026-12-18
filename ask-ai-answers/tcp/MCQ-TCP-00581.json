@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00581",
+  "hash": "ae5a2027ccb1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00581.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. The land sale adds only its $20,000 gain to gross receipts, not its $400,000 price, so gross receipts are $380,000, the 25% limit is $95,000, and the $100,000 of interest and dividends exceeds it by $5,000.\n\n**$0.** This counts the land's whole $400,000 price: gross receipts of $760,000 and a limit of $190,000, which the $100,000 of passive income would not reach. Gross receipts from sales of capital assets other than stock and securities count only to the extent of capital gain net income. A corporation cannot dilute its passive income by selling an asset for a large price.\n\n**$5,000.** This is the answer. Gross receipts are $260,000 of product sales + $100,000 of interest and dividends + $20,000 of capital gain net income ($400,000 - $380,000) = $380,000. Twenty-five percent of that is $95,000, and $100,000 - $95,000 = $5,000.\n\n**$10,000.** This leaves the land sale out of gross receipts entirely: $360,000 × 25% = $90,000, and $100,000 - $90,000 = $10,000. The sale does count, but only by its $20,000 of capital gain net income.\n\n**$25,000.** This adds the $20,000 gain to passive investment income as well: $120,000 - $95,000. Passive investment income means royalties, rents, dividends, interest, and annuities. A gain on land is none of these.\n\nThe plan failed: the sale helped by only $5,000 of room, and Grizzly still fails the test for 2026. Because Grizzly has AE&P, it owes the §1375 tax for the year.",
+      "followups": [
+        "What if Grizzly had sold stock instead of land?",
+        "How much more gain would Grizzly need to pass?",
+        "What is Grizzly's §1375 tax base for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00581.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how sales of capital assets count in the gross receipts side of the 25% passive investment income test.\n\nIn plain English, an S corporation with accumulated E&P wants passive investment income to stay at or below 25% of gross receipts. Raising gross receipts is one way to get there, and selling a big asset looks like an easy way to raise them. The Code closes that door: a sale of a capital asset counts only by its gain, not its price.\n\nThe rules, as the chapter states them:\n\n- Gross receipts from sales of capital assets other than stock and securities count only to the extent of **capital gain net income**.\n- Receipts from sales of stock or securities count only to the extent of the **gains**.\n- A gain on property is not passive investment income, which covers royalties, rents, dividends, interest, and annuities.\n\n| Grizzly's 2026 receipts | Gross receipts | Passive investment income |\n|---|---:|---:|\n| Product sales | $260,000 | $0 |\n| Interest and dividends | 100,000 | 100,000 |\n| Land sale ($400,000 price, $20,000 gain) | 20,000 | 0 |\n| Total | $380,000 | $100,000 |\n\nTwenty-five percent of $380,000 is $95,000, so passive investment income is $5,000 over. The sale helped by its gain alone, and Grizzly still fails the test. Selling at a larger gain, or removing its AE&P, would work where a large price cannot. See [What Counts in the Passive Income Test](/tcp/entity-tax-planning/tax-planning-for-s-corporations#what-counts-in-the-passive-income-test).",
+      "followups": [
+        "What does failing the test for 2026 cost Grizzly?",
+        "Do active rents help with the 25% test?",
+        "How would an AE&P-first election help Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00581.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the land's capital gain.** $400,000 - $380,000 = $20,000. With no other capital gains or losses, capital gain net income is $20,000.\n2. **Count the sale in gross receipts at its gain.** A capital asset other than stock or securities counts only to the extent of capital gain net income: $20,000.\n3. **Total gross receipts.** $260,000 + $100,000 + $20,000 = $380,000.\n4. **Compute the 25% limit.** 25% × $380,000 = $95,000.\n5. **Total passive investment income.** Interest and dividends, $100,000. The land gain is not passive investment income.\n6. **Compute the excess.** $100,000 - $95,000 = $5,000.\n\nAnswer: $5,000.\n\nWhen a question shows a big sale late in the year to fix the test, count only the gain. The price is the trap.",
+      "followups": [
+        "What if the land's basis had been $300,000?",
+        "What if Grizzly had $50,000 of other capital losses?",
+        "What if the interest and dividends were $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00581.mcq-explain-choices": 1,
+    "MCQ-TCP-00581.mcq-concept": 1,
+    "MCQ-TCP-00581.mcq-steps": 1
+  }
+}

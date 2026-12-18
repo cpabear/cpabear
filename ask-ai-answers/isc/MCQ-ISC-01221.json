@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01221",
+  "hash": "68b9e0786b65",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01221.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The description and suitability of design as of November 30.\" A Type 1 report's scope and opinion speak as of a date and stop at the description and the suitability of design.\n\n**The description, design, and operating effectiveness as of November 30.** A Type 1 report never addresses operating effectiveness, at a date or over a period. The service auditor states that it did not perform any procedures regarding the operating effectiveness of the controls and, accordingly, does not express an opinion on it.\n\n**The description and design from February through November 30.** The matters are right, but the timing is not. A Type 1 opinion speaks as of a specified date. Controls in place since February do not turn a Type 1 report into one covering a period.\n\n**Operating effectiveness throughout the year ended November 30.** An opinion on operating effectiveness throughout a period is what a Type 2 report adds, together with a description of the tests and their results. A Type 1 report has neither.\n\n**The description and suitability of design as of November 30.** This is the answer. Honeycomb & Hollow's unmodified opinion says that the description presents Kodiak's system as of November 30, Year 2, in accordance with the description criteria, and that the controls stated in it were suitably designed as of that date.\n\nWhat the report leaves out matters to readers: a Type 1 report shows that controls were suitably designed and in place on one date, but gives no evidence of how consistently they operated.",
+      "followups": [
+        "What does Section IV contain in a Type 1 report?",
+        "Why can't a user auditor reduce control risk with Type 1?",
+        "How is a Type 1 report's restricted use worded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01221.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a Type 1 report covers and what it leaves out.\n\nThe idea: a Type 1 report is a snapshot. It tells users that, on one date, the system was described properly and the controls were designed in a way that could meet the criteria. It says nothing about whether the controls actually worked over time.\n\nThe rule: a Type 1 report is built from the same elements as a Type 2 report, with differences. Its scope and opinion speak as of a date, not throughout a period, and they stop at the description and the suitability of design. The service auditor states that it did not perform any procedures regarding the operating effectiveness of the controls and, accordingly, does not express an opinion on it. There is no description of tests of operating effectiveness and results; the section that would hold them lists the control objectives or criteria and the related controls only.\n\nApplied here: Kodiak's first SOC 2® report is a Type 1 report as of November 30, Year 2. The unmodified opinion covers the description and the suitability of design as of that date. That the controls were in place from February does not extend the opinion to a period, and the report gives no evidence that they operated. A customer who wants to know that the controls worked needs a Type 2 report covering a period.\n\nSee [What a Type 1 Report Leaves Out](/isc/soc-engagements/reporting-on-soc-engagements#what-a-type-1-report-leaves-out).",
+      "followups": [
+        "What does a Type 2 report add to a Type 1?",
+        "Does a Type 1 report still list the CUECs?",
+        "Who are the specified parties of a Type 1 report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01221.mcq-explain-choices": 1,
+    "MCQ-ISC-01221.mcq-concept": 1
+  }
+}

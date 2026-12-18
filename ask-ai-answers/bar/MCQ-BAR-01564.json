@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01564",
+  "hash": "8ec45dd9b624",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01564.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. When the parent sells shares and keeps control, the sale is an equity transaction: the NCI grows by the carrying amount of the shares sold, and there is no gain, loss, or remeasurement.\n\n**$300,000.** This is the carrying amount of the shares sold, 15% × $2,000,000. It is the increase in the NCI, not the new balance. The existing $200,000 noncontrolling interest is still there, so the new balance is $200,000 + $300,000.\n\n**$450,000.** This remeasures the entire 25% noncontrolling interest at the appraisal, 25% × $1,800,000. Fair value matters only when control changes. While Bear keeps control, the NCI stays at carrying amounts and is adjusted only for the change in ownership.\n\n**$470,000.** This adds the $270,000 price to the existing $200,000, as if the NCI were credited with whatever the buyers paid. The NCI is adjusted by the carrying amount of the shares, $300,000, and the $30,000 by which the price falls short of that amount reduces Bear's additional paid-in capital.\n\n**$500,000.** This is the answer: $200,000 + (15% × $2,000,000) = $500,000, which equals the NCI's new 25% share of Polar's $2,000,000 carrying amount.\n\n```journal\nDr. Cash[a] 270,000\nDr. Additional Paid-In Capital[e] 30,000\nCr. Noncontrolling Interest[e] 300,000\n```",
+      "followups": [
+        "What if Bear had sold the shares for $350,000?",
+        "How would a sale that left Bear with 40% differ?",
+        "Does goodwill change when Bear sells shares and keeps control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01564.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a parent accounts for a change in its ownership while it keeps control.\n\nThe idea: as long as Bear controls Polar, the consolidated group is the same before and after the sale. Bear has only moved 15% of Polar from its own share to the outside owners. A deal among the group's owners is an equity transaction, like issuing shares, so it produces no gain or loss.\n\nThe rule: when the parent keeps control, it adjusts the NCI's carrying amount for the change in ownership and records any difference between the price and that adjustment in additional paid-in capital. There is no gain or loss, and goodwill and the subsidiary's net assets do not change. Nothing is remeasured to fair value.\n\nApplied to Polar: the 15% sold carries $300,000 of Polar's $2,000,000 of net assets, so the NCI rises from $200,000 to $500,000. Bear received $270,000, $30,000 less than the carrying amount it gave up, so its APIC decreases by $30,000. The $1,800,000 appraisal plays no part, because nothing is remeasured while control is kept.\n\nThe contrast is a loss of control, which is treated as a sale, with a gain or loss in net income.\n\nSee [Control Is Kept: An Equity Transaction](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-kept-an-equity-transaction).",
+      "followups": [
+        "How does buying shares back from the NCI work?",
+        "What changes if the sale leaves Bear without control?",
+        "Why does the shortfall go to APIC instead of a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01564.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for control.** Bear goes from 90% to 75%, so it keeps control, and the sale is an equity transaction.\n2. **Compute the carrying amount of the shares sold.** 15% × $2,000,000 = $300,000.\n3. **Add it to the existing NCI.** $200,000 + $300,000 = $500,000.\n4. **Check the result.** The NCI now owns 25%: 25% × $2,000,000 = $500,000.\n5. **Put the difference in APIC.** $270,000 - $300,000 = a $30,000 decrease in APIC, with no gain or loss.\n6. **Ignore the appraisal.** Nothing is remeasured while control is kept.\n\nThe NCI is $500,000. On the exam, decide first whether control is kept or lost; that one answer decides whether fair values matter at all.",
+      "followups": [
+        "What journal entry records the sale?",
+        "What if the price had exceeded the carrying amount?",
+        "Would the answer change if Bear sold 50% instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01564.mcq-explain-choices": 1,
+    "MCQ-BAR-01564.mcq-concept": 1,
+    "MCQ-BAR-01564.mcq-steps": 1
+  }
+}

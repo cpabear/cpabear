@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00307",
+  "hash": "55ae00904f1a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00307.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $67,200. The loop is rework, and its cost is the time spent on the invoices that go around it: 400 failures a month at 21 minutes each, for a year, at $40 an hour.\n\n**$5,600.** This is one month's cost: 400 × 21 = 8,400 minutes, or 140 hours, × $40 = $5,600. The question asks for a year, so it needs to be multiplied by 12.\n\n**$48,000.** This counts only the buyers' 15 minutes a failure: 400 × 15 = 6,000 minutes, or 100 hours a month; 100 × 12 = 1,200 hours × $40 = $48,000. The clerks' 6 minutes are part of the rework too.\n\n**$67,200.** This is the answer. 2,000 × 20% = 400 failures a month, each taking 15 + 6 = 21 minutes: 8,400 minutes, or 140 hours, a month. 140 × 12 = 1,680 hours a year, and 1,680 × $40 = $67,200.\n\n**$336,000.** This applies the 21 minutes to all 2,000 invoices: 2,000 × 21 = 42,000 minutes, or 700 hours a month; 700 × 12 = 8,400 hours × $40 = $336,000. Only the 20% that fail the first match go around the loop.\n\nMeasuring the loop is half of the chapter's improvement for rework. The other half is to fix the cause upstream: nearly all failures come from out-of-date purchase order prices, so keeping prices current would let invoices pass the first match, rather than staffing the exception queue the loop feeds.",
+      "followups": [
+        "What would the loop cost if failures fell to 5%?",
+        "How does the chapter's BPMN diagram show rework?",
+        "Is resolving exceptions non-value-adding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00307.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests reading a rework loop on a flowchart and putting a cost on it.\n\nThe idea: on a flowchart, an arrow pointing back to an earlier step is rework. Every item that goes around the loop is handled again, and the extra handling is a cost the process carries every month. The chapter's checklist says what to do with a loop: fix the cause upstream, and measure the loop.\n\nThe rule for measuring it: the cost is the number of items that go around the loop, times the time each takes, times the cost of that time.\n\n| Item | Amount |\n|---|---:|\n| Invoices failing the first match each month: 2,000 × 20% | 400 |\n| Minutes per failure: buyer 15 + clerk 6 | 21 |\n| Hours a month: 400 × 21 = 8,400 minutes ÷ 60 | 140 |\n| Hours a year: 140 × 12 | 1,680 |\n| Cost a year: 1,680 × $40 | $67,200 |\n\nApplied to Kodiak, the arrow from \"Buyer resolves exception\" back to \"ERP matches invoice\" costs $67,200 a year. The measurement points to the fix. Nearly all failures come from out-of-date purchase order prices, so keeping prices current would let invoices pass the first match. That removes the cause rather than staffing the exception queue the loop feeds, the same reasoning the chapter applies to Polar's own loop, where 225 of 1,500 invoices a month fail the first match. See [Reading a Model for Improvements](/isc/data-management/business-process-models#reading-a-model-for-improvements).",
+      "followups": [
+        "What else might make invoices fail the first match?",
+        "How is rework classed in value-added analysis?",
+        "Why fix the cause instead of adding buyers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00307.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the items in the loop.** Only failed matches go around: 2,000 × 20% = 400 invoices a month.\n2. **Find the time per failure.** Buyer 15 minutes + clerk 6 minutes = 21 minutes.\n3. **Compute the monthly time.** 400 × 21 = 8,400 minutes, and 8,400 ÷ 60 = 140 hours.\n4. **Convert to a year.** 140 × 12 = 1,680 hours.\n5. **Apply the rate.** Both roles cost $40 an hour: 1,680 × $40 = $67,200.\n\nThe answer is $67,200.\n\nOn the exam, check three things before choosing: which items enter the loop (the 20%, not all 2,000), whose time counts (both the buyer's and the clerk's), and the period asked for (a year, not a month). Each trap choice misses one of them.",
+      "followups": [
+        "What if the clerk's time cost $30 an hour?",
+        "How would current PO prices change the cost?",
+        "What if 10% of invoices failed instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00307.mcq-explain-choices": 1,
+    "MCQ-ISC-00307.mcq-concept": 1,
+    "MCQ-ISC-00307.mcq-steps": 1
+  }
+}

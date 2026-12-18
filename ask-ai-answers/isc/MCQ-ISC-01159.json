@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01159",
+  "hash": "3ab3162042d3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01159.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to present it as a CSOC under DC7, among the controls assumed at the provider. Under infrastructure as a service, physical security of the data centers is on the provider's side of the shared responsibility line, and a carved-out provider's controls appear as CSOCs.\n\n**As Polar's own control under DC5.** This is one of the two common errors the chapter names: describing the provider's physical security as if the service organization performed it. No Polar employee has been inside the data centers, so the statement presents a control Polar does not perform. Where the system runs does not decide who performs the control.\n\n**As a CSOC under DC7.** This is the answer. The provider secures its data centers, hardware, network, and virtualization layer. Because Polar presents the provider by the carve-out method, the description lists physical access to the data centers among the types of controls Polar assumes the provider performs, and the service auditor does not test them.\n\n**As a CUEC under DC6.** CUECs are controls the system's design assumes user entities perform. Polar's customers have nothing to do with securing the provider's data centers.\n\n**Not at all.** Carving out a provider keeps its detailed controls out of the description and out of testing, but DC7 still asks for the nature of its services, each criterion its controls are meant to meet, and the CSOCs. Leaving physical security out entirely would hide a control Polar's commitments depend on.\n\n| Side of the line under IaaS | Examples | Where described |\n|---|---|---|\n| Provider | Data centers, hardware, network, virtualization layer | DC7, as CSOCs |\n| Polar | Operating systems, virtual networks and firewall rules, storage settings, keys it manages, access | DC5, as Polar's own controls |\n\nThe $55,000 monthly bill does not affect the answer.",
+      "followups": [
+        "Who patches the operating system under IaaS?",
+        "How would the line move under platform as a service?",
+        "What is the other common shared responsibility error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01159.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the shared responsibility model and where each control goes in the description.\n\nWhen a company runs its system in a public cloud, some of the security work is the cloud provider's and some is the company's. The provider looks after the buildings, the machines, and the layer that runs the virtual servers; the company looks after what it builds on top. The description has to put each control on the right side.\n\nThe rule: under infrastructure as a service (IaaS), the provider secures its data centers, hardware, network, and virtualization layer, while the customer is responsible for operating systems and their patches, virtual networks and firewall rules, storage settings, encryption keys it manages, and access. Controls on the provider's side are presented under DC7, as CSOCs when the provider is carved out. Controls on the service organization's side are its own, described under DC5 and tested by the service auditor, even when performed in the provider's console. The chapter names two common errors: treating everything in the cloud as the provider's job, and describing the provider's physical security as if the service organization performed it.\n\nApplied to Polar: the draft makes the second error. Badge readers, guards, and cameras at the provider's data centers are the provider's controls, and no Polar employee has ever been inside one. Presenting them as Polar's own control under DC5 states a control Polar does not perform. Because the provider is carved out, the description should present physical access to the data centers as a CSOC under DC7.\n\nSee [Shared Responsibility With a Cloud Provider](/isc/soc-engagements/the-system-description#shared-responsibility-with-a-cloud-provider).",
+      "followups": [
+        "Is configuring firewall rules Polar's control or the provider's?",
+        "Does the service auditor test the provider's physical security?",
+        "Is a cloud provider always a subservice organization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01159.mcq-explain-choices": 1,
+    "MCQ-ISC-01159.mcq-concept": 1
+  }
+}

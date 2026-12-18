@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00582",
+  "hash": "4262aa428aa6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00582.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Polar's cyber insurer. When an incident is rated critical or high, the communication protocol escalates it at once to executives, legal counsel, and the cyber insurer, and the insurer is the one outside party on that list.\n\n**Affected customers.** Notices to affected people go out as the law requires, once the team knows whose data, if anyone's, was taken. The stem says the team does not yet know whether any customer data was taken, so there is no one to notify yet.\n\n**Polar's cyber insurer.** This is the answer. A high-severity rating triggers escalation: the incident commander activates the team, and executives, legal counsel, and the insurer are told. The insurer is told this early because policies require prompt notice, late notice can jeopardize coverage, and many policies require the insured to use the insurer's approved forensic firms and lawyers from the start.\n\n**The state attorney general.** State breach laws often require notice to the attorney general, but only once a notifiable breach is established, and that is a question for legal counsel. Polar has not established a breach yet.\n\n**Major news outlets.** Media notice is required only in particular cases, such as a HIPAA breach affecting more than 500 residents of a state. It comes with the external notices, not at escalation.\n\nThe key phrase is \"before any external notices required by law are decided.\" The protocol separates escalation, which happens at once, from external notices, which follow once the facts and the law are clear.",
+      "followups": [
+        "Who notifies the insurer under Polar's plan?",
+        "What happens to a medium-severity incident under the protocol?",
+        "What if the policy requires approved forensic firms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00582.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the communication protocol: who is told what, and when.\n\nThe protocol has two stages, and they run on different clocks:\n\n| Stage | When | Who is told |\n|---|---|---|\n| Escalation | As soon as an incident is rated critical or high | The incident commander activates the team; executives, legal counsel, and the cyber insurer are notified |\n| External notice | As required, once the team and counsel establish what was compromised and which laws apply | Regulators, affected people, customers |\n\nMedium and low incidents stay with the response team, with routine reporting.\n\nThe insurer belongs in the first stage even though it is outside the organization. Policies require the insured to notify the insurer quickly, and late notice can jeopardize coverage. Many policies also require the insured to use the insurer's approved forensic firms, lawyers, and notification vendors, so the insurer needs to know before those are hired.\n\nExternal notices are different. They depend on facts the team often does not have at escalation: whether personal data was taken, whose, and how much. They also depend on legal analysis of which regimes apply.\n\nPolar's incident is high severity: an attacker controls a privileged account, which is the chapter's own example of a high rating. The team does not yet know whether customer data was taken, so customers, the attorney general, and the media cannot yet be told anything required by law. The one outside party to notify now is the cyber insurer. See [Communication and Escalation](/isc/confidentiality-privacy-and-incident-response/incident-response#communication-and-escalation).",
+      "followups": [
+        "How quickly is a high-severity incident's team activated?",
+        "Why can late notice to the insurer jeopardize coverage?",
+        "What deadlines apply once external notice is required?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00582.mcq-explain-choices": 1,
+    "MCQ-ISC-00582.mcq-concept": 1,
+    "MCQ-ISC-00582.mcq-remember": 1
+  }
+}

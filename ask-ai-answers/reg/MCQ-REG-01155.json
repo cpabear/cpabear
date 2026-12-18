@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01155",
+  "hash": "2ddd6c9dbc9c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01155.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $38,000. A loss that clears basis is next limited to the amount at risk, which counts cash and qualified nonrecourse financing for real estate but not other nonrecourse debt.\n\n**$8,000.** This counts only the cash Dan contributed. Qualified nonrecourse financing, generally a commercial lender's loan secured by the real property, is an exception to the nonrecourse rule: Dan's $30,000 share of the bank mortgage is at risk even though no one is personally liable for it.\n\n**$14,000.** This counts the $6,000 furniture note and leaves out the $30,000 mortgage, which reverses the rule. The mortgage is qualified nonrecourse financing and counts. The note is ordinary nonrecourse debt and does not.\n\n**$38,000.** This is the answer: $8,000 of cash plus the $30,000 share of qualified nonrecourse financing.\n\n**$40,000.** This counts every liability, which is how basis works. Dan's basis is $8,000 + $30,000 + $6,000 = $44,000, enough to clear the whole $40,000 loss at the first hurdle. But the at-risk amount leaves out the $6,000 of ordinary nonrecourse debt, so $2,000 of the loss is stopped at the second hurdle.\n\n| Item | Basis | At risk |\n|---|---:|---:|\n| Cash contributed | $8,000 | $8,000 |\n| Share of qualified nonrecourse mortgage | 30,000 | 30,000 |\n| Share of ordinary nonrecourse note | 6,000 | 0 |\n| Total | $44,000 | $38,000 |\n\nThe $38,000 that clears the at-risk limit then faces the passive activity rules, because Grizzly's business is a rental.",
+      "followups": [
+        "What if Dan were personally liable for the furniture note?",
+        "When can Dan deduct the suspended $2,000?",
+        "How would the passive rules treat the $38,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01155.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the second hurdle, the at-risk rules of §465. The idea is that a taxpayer should deduct losses only up to the amount he could actually lose. Basis counts a partner's share of all partnership debt, but some of that debt puts nothing of his at stake, so the at-risk amount is often smaller.\n\nThe rule: the amount at risk generally includes cash and the adjusted basis of property contributed, amounts borrowed for the activity for which the taxpayer is personally liable, amounts borrowed and secured by property not used in the activity, and qualified nonrecourse financing for real estate, generally a commercial lender's loan secured by the real property. Other nonrecourse debt does not count. That is the usual gap between basis and at risk.\n\nApplied to Dan: his basis is $8,000 of cash plus his $30,000 and $6,000 shares of the two liabilities, or $44,000, so the whole $40,000 loss clears basis. His amount at risk is the $8,000 of cash plus the $30,000 share of the bank mortgage, which is qualified nonrecourse financing, or $38,000. The furniture note is ordinary nonrecourse debt and does not count. So $38,000 of the loss clears the at-risk limit, and $2,000 is suspended until his amount at risk increases.\n\nThe chapter lists what counts in [Hurdle 2: At Risk (§465)](/reg/taxation-of-individuals/loss-limitations#hurdle-2-at-risk-465).",
+      "followups": [
+        "Why does nonrecourse debt add to basis but not at risk?",
+        "What would increase Dan's amount at risk next year?",
+        "How does an S corporation shareholder's basis differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01155.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute basis.** Cash plus Dan's share of all liabilities: $8,000 + $30,000 + $6,000 = $44,000.\n2. **Apply the basis hurdle.** The $40,000 loss is less than $44,000, so all of it clears basis.\n3. **Compute the amount at risk.** Cash counts ($8,000). The bank mortgage is qualified nonrecourse financing for real estate, so it counts ($30,000). The furniture note is ordinary nonrecourse debt, so it does not. At risk: $8,000 + $30,000 = $38,000.\n4. **Apply the at-risk hurdle.** The loss allowed is the lesser of $40,000 and $38,000, or $38,000; the other $40,000 - $38,000 = $2,000 is suspended.\n\nThe answer is $38,000. On the exam, make two columns, basis and at risk, and decide for each liability whether it goes in one or both.",
+      "followups": [
+        "Which hurdle does the $38,000 face next?",
+        "What if Dan's share of the loss were $50,000?",
+        "Does recourse debt count toward Dan's amount at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01155.mcq-explain-choices": 1,
+    "MCQ-REG-01155.mcq-concept": 1,
+    "MCQ-REG-01155.mcq-steps": 1
+  }
+}

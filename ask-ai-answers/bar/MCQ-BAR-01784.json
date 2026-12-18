@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01784",
+  "hash": "1fe526928047",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01784.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the fuel tax revenue that state law requires counties to spend on roads. Restricted fund balance carries constraints the county cannot remove on its own, and a requirement in another government's laws is one of them.\n\n**Property taxes set aside by ordinance.** The board is the county's highest level of decision-making authority, and an ordinance is formal action, so this amount is committed. The constraint is real, but the board imposed it and can remove it with another ordinance. A constraint the government places on itself is restricted only when it comes through enabling legislation that outsiders can enforce.\n\n**Sales taxes the finance director earmarked.** The board has authorized the finance director to assign amounts, so the earmark expresses intent and makes the amount assigned. An official's earmark is the weakest constraint among the classifications that carry one.\n\n**A road emergency amount under an informal policy.** A stabilization amount is restricted only if an outside party, a constitution, or enabling legislation requires it, and committed only if formal action limits it to specific circumstances that are not expected to occur routinely. An informal policy does neither, so the amount stays in unassigned fund balance. It is not assigned either: GASB 54 does not let a stabilization amount that fails those tests be reported as assigned.\n\n**Fuel tax revenue that state law requires counties to spend on roads.** The state is an outside party from the county's point of view, and its law binds the county. The county cannot lift the requirement on its own, so the unspent amount is restricted fund balance.",
+      "followups": [
+        "What is enabling legislation?",
+        "Are bond covenant reserves restricted or committed?",
+        "How do restricted amounts appear in net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01784.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes fund balance restricted. The idea: some constraints are ones the government chose and could undo; others are imposed on it, and it cannot walk away from them. Only the second kind is a restriction.\n\nThe rule: restricted fund balance carries constraints that come from\n\n- **outside parties**: creditors through debt covenants, grantors, contributors, or the laws of other governments; or\n- **a constitution or enabling legislation**: a law the government itself passes that both authorizes a revenue and legally requires it to be used for a specific purpose that outsiders can enforce.\n\nAny other constraint the government imposes on itself is weaker: committed if the highest level of decision-making authority acts formally, assigned if the governing body or an authorized official expresses intent.\n\nApplied to Polar County: the state law requiring counties to spend fuel tax revenue on roads is a law of another government, so the unspent amount is restricted. The property taxes are committed by the board's ordinance, the sales taxes are assigned by the finance director, and the informal emergency amount stays unassigned because it meets neither the restricted nor the committed criteria for stabilization amounts.\n\nThe chapter's [Restricted](/bar/governmental-transactions-and-items/fund-balances-and-components#restricted) section defines the sources of restrictions.",
+      "followups": [
+        "Can the county's own law ever create a restriction?",
+        "Are unspent grant funds always restricted?",
+        "Which is spent first, restricted or unrestricted money?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01784.mcq-explain-choices": 1,
+    "MCQ-BAR-01784.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00423",
+  "hash": "5ad0750e969c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00423.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is end-to-end governance system. The consultant's point is about reach: Bear's governance system must cover all of the information and technology used throughout the enterprise, wherever it sits, not only the systems the IT department runs. That is the end-to-end principle.\n\n**Holistic approach.** The holistic approach is about building the governance system from different kinds of components, such as structures, policies, skills, and information, that work together. The consultant's point is not about what the system is made of but about how far it reaches.\n\n**Governance distinct from management.** This principle separates the board's governance from management's work, with separate structures for each. Bear's problem is not who does which job. It is that some of the enterprise's technology, the cloud applications sales and marketing subscribed to, sits outside the system entirely.\n\n**End-to-end governance system.** This is the answer. An end-to-end governance system covers all of the enterprise's information and technology, not just the IT function. Cloud applications that business units buy on their own, and the customer data they hold, are part of the enterprise's I&T, so Bear's governance system must reach them.\n\n**Provide stakeholder value.** This principle says the governance system exists to satisfy stakeholder needs and create value from I&T. Ungoverned customer data might well threaten that value, but the principle explains why the system exists, not what it must cover.",
+      "followups": [
+        "How should Bear bring the cloud applications under governance?",
+        "What does the holistic approach require?",
+        "What are the three governance framework principles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00423.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the end-to-end governance system principle, one of COBIT 2019's six governance system principles.\n\nThe idea: technology no longer lives only in the IT department. Business units sign up for cloud applications with a credit card, and those applications hold real enterprise data, often customer data. If the governance system covers only what IT runs, everything else goes ungoverned, and the risks follow the data wherever it sits.\n\nThe rule: under the end-to-end principle, the governance system covers all of the enterprise's information and technology, not just the IT function. It sits among the six governance system principles:\n\n| Principle | What it says |\n|---|---|\n| Provide stakeholder value | The system satisfies stakeholder needs and creates value from I&T |\n| Holistic approach | The system is built from components of different types working together |\n| Dynamic governance system | The system adapts when design factors change |\n| Governance distinct from management | Separate activities, separate structures |\n| Tailored to enterprise needs | The system is customized using design factors |\n| **End-to-end governance system** | **The system covers all of the enterprise's I&T** |\n\nBear's governance system reaches only the systems its IT department runs. Sales and marketing have subscribed to cloud applications on their own, and nobody governs the customer data in them. The consultant's advice, that the system must cover all information and technology throughout the enterprise wherever it sits, is the end-to-end principle. See [Governance System Principles (Six)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#governance-system-principles-six).",
+      "followups": [
+        "What does the dynamic governance system principle mean?",
+        "How do system principles differ from framework principles?",
+        "Which design factor covers using cloud services?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00423.mcq-explain-choices": 1,
+    "MCQ-ISC-00423.mcq-concept": 1,
+    "MCQ-ISC-00423.mcq-remember": 1
+  }
+}

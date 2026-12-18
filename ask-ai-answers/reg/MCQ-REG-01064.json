@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01064",
+  "hash": "b04c91fb4993",
+  "answers": [
+    {
+      "id": "MCQ-REG-01064.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $170,000; $20,000. Form 4562 adds last year's carryover to this year's tentative deduction and then limits the total to taxable income from the active conduct of the business.\n\n**$150,000; $0.** This is the draft, with line 10 blank. The validation check exists to catch exactly this: line 10 must equal line 13 of the 2025 Form 4562, which shows $40,000. Leaving it out loses a deduction Polar has room for this year.\n\n**$150,000; $40,000.** This keeps the carryover alive but never uses it. A carryover is deducted in the next year that has room under the business income limit, and 2026 has $170,000 - $150,000 = $20,000 of room.\n\n**$170,000; $20,000.** The tentative deduction of $150,000 plus the $40,000 carryover is $190,000. The business income limit is $170,000, so line 12 is $170,000, and line 13 carries $190,000 - $170,000 = $20,000 to 2027.\n\n**$190,000; $0.** This adds the carryover but skips the business income limit on line 11. Section 179 cannot exceed taxable income from the active conduct of a trade or business, so $20,000 must wait another year.\n\nThe $95,000 of book depreciation plays no part in any of these lines.\n\n| Form 4562 line | Amount |\n|---|---:|\n| 9, tentative deduction | $150,000 |\n| 10, carryover from 2025 | $40,000 |\n| 11, business income limit | $170,000 |\n| 12, Section 179 deduction | $170,000 |\n| 13, carryover to 2027 | $20,000 |",
+      "followups": [
+        "How long can a Section 179 carryover be kept?",
+        "Why should Section 179 be fixed last in a review?",
+        "What other validation checks does tax software run?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01064.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the validation checks tax software runs on Form 4562, and the carryover check in particular.\n\nThe idea: a validation check tests whether the return agrees with itself and with last year's return. Section 179 is limited by the taxpayer's business income, and any amount elected above that limit is not lost; it carries forward. The carryover works only if someone brings it into the next year's form, so software compares this year's line 10 with last year's line 13.\n\nThe rule: the deduction on line 12 is the tentative deduction for this year's property (line 9, within the dollar limit) plus the carryover (line 10), but no more than the business income limit (line 11). Whatever is left over goes on line 13 and carries to the next year.\n\nApplied here: the draft left line 10 blank, though Polar's 2025 form carried $40,000 forward. With the carryover entered, the total is $150,000 + $40,000 = $190,000, and the $170,000 business income limit caps the deduction at $170,000. The remaining $20,000 carries to 2027. The fix is to supply the missing input and rerun the form, never to type over line 12 or suppress the message.\n\nSee [Validation Checks and Diagnostics](/reg/property-transactions/how-to-review-a-depreciation-schedule#validation-checks-and-diagnostics) for the full list of checks and how to work each message.",
+      "followups": [
+        "How is a diagnostic different from a validation check?",
+        "What if Polar's business income were $250,000?",
+        "Does bonus depreciation reduce the business income limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01064.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the tentative deduction.** Polar elected $150,000, within the dollar limit, so line 9 is $150,000.\n2. **Enter the carryover.** Line 10 must equal line 13 of the 2025 Form 4562: $40,000.\n3. **Add them.** $150,000 + $40,000 = $190,000.\n4. **Apply the business income limit.** Line 11 is $170,000. Line 12 is the smaller of $190,000 and $170,000: $170,000.\n5. **Figure the new carryover.** Line 13 is $190,000 - $170,000 = $20,000.\n\nPolar reports $170,000 on line 12 and $20,000 on line 13. On the exam, always bring last year's carryover into the computation before applying the business income limit.",
+      "followups": [
+        "What if the dollar limit were below $150,000?",
+        "Is the business income limit figured before Section 179?",
+        "Where does the deduction go on Form 1120?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01064.mcq-explain-choices": 1,
+    "MCQ-REG-01064.mcq-concept": 1,
+    "MCQ-REG-01064.mcq-steps": 1
+  }
+}

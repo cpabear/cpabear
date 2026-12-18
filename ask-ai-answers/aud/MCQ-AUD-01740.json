@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01740",
+  "hash": "dd7a60d85a4a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01740.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the audited statements will be readily available to the bank when the schedule is issued. That is the representation AU-C 725 adds when supplementary information is issued apart from the audited financial statements.\n\n**Management believes the schedule is fairly presented.** Management makes this representation in every engagement to report on supplementary information, whether or not the information is presented with the statements. It belongs in Bear's letter, but the separate issuance is not what adds it.\n\n**The bank has agreed to read the schedule only with the statements.** Management cannot represent what a third party will do, and the standard does not require readers to use the statements. It requires that they be able to get them.\n\n**The schedule will go only to the bank.** Nothing requires Bear to limit who receives the schedule. The concern is that whoever uses it can also get the audited statements it relates to.\n\n**The audited statements will be readily available to the bank.** This is the answer. When the supplementary information is not presented with the audited statements, management represents that it will make the audited statements readily available to the intended users no later than the date it issues the information and the auditor's report on it. Bear sends the schedule to its bank two weeks after issuing the statements, so the statements must be available to the bank by then.\n\nThe $5,000,000 credit line explains why the bank wants the schedule but does not change the representation.",
+      "followups": [
+        "What other representations cover supplementary information?",
+        "What if Bear changed how it prepared the schedule?",
+        "Are these representations dated as of the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01740.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the representations management makes when the auditor reports on supplementary information, and the one that applies only when that information is issued separately.\n\nThe idea: the auditor's report on supplementary information says it is fairly stated in relation to the financial statements as a whole. That makes sense only if the reader can see the statements. So when the schedule travels without the statements, management promises that the reader can get them.\n\nThe rule: when the auditor reports on supplementary information in relation to the financial statements as a whole, AU-C 725 requires written representations covering management's acknowledgment of its responsibility for presenting the information under the applicable criteria; its belief that the information, including its form and content, is fairly presented; whether the methods of measurement or presentation changed from the prior period, and why; and any significant assumptions or interpretations. When the information is not presented with the audited statements, management also represents that it will make the audited statements readily available to the intended users no later than the date it issues the information and the auditor's report on it. These items join the letter, dated as of the report date.\n\nApplied to Bear: the schedule of sales by product line goes to the bank two weeks after the statements are issued, without them. The usual representations apply, and management adds that the audited statements will be readily available to the bank no later than when Bear issues the schedule and the report.\n\nSee [Representations About Supplementary Information](/aud/completing-the-audit-and-reporting/sample-audit-letters#representations-about-supplementary-information).",
+      "followups": [
+        "Does the auditor audit the schedule as a separate statement?",
+        "What if Bear changed its methods this year?",
+        "Who signs these added representations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01740.mcq-explain-choices": 1,
+    "MCQ-AUD-01740.mcq-concept": 1
+  }
+}

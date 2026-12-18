@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01661",
+  "hash": "af476b332321",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01661.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $530,000. Program revenues are a function's charges for services plus the grants, contributions, and earnings restricted to it; unrestricted resources are general revenues.\n\n**$450,000.** This counts the admission fees and the donation but leaves out the $80,000 of permanent fund earnings. Investment earnings are usually general revenues, but not when they are legally restricted to a program. The permanent fund's agreement restricts these to park maintenance, so they are program revenue.\n\n**$530,000.** This is the answer: $300,000 of admission fees (charges for services), $150,000 from a donation restricted to playground equipment (a capital contribution), and $80,000 of restricted permanent fund earnings.\n\n**$730,000.** This adds the $200,000 of investment earnings on cash held for the parks. The city may use those earnings for any purpose, so they are general revenues. Where the cash came from does not matter; only a legal restriction to a program does.\n\n**$930,000.** This adds the $400,000 state grant. The grant is restricted to parks and public health, but a multipurpose grant is program revenue only if the grant award or application identifies the amount for each program. This one specifies no amounts, so it is a general revenue.\n\n| Inflow | Classification | Program revenue |\n|---|---|---|\n| Admission fees | Charges for services | $300,000 |\n| Restricted permanent fund earnings | Program revenue | $80,000 |\n| Playground donation | Capital contribution | $150,000 |\n| Multipurpose grant, no amounts | General revenue | None |\n| Unrestricted investment earnings | General revenue | None |",
+      "followups": [
+        "What if the grant award specified $250,000 for parks?",
+        "Are fines and forfeitures charges for services?",
+        "Which column holds the playground donation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01661.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which inflows are program revenues of a function, and which are general revenues.\n\nThe idea: program revenues are the resources a function brings in itself or that come tied to it. They reduce the net cost of the function. Anything the government is free to spend anywhere is a general revenue, reported below the functions.\n\nThe rules:\n\n- **Charges for services** belong to the function that generates them: fees, licenses and permits, fines, and the like.\n- **Grants and contributions** are program revenues only when they are restricted to a function. A multipurpose grant counts only if the award or application identifies the amount for each program.\n- **Investment earnings** are general revenues unless legally restricted to a program, as the earnings of a permanent fund can be under its agreement.\n\nApplied to Bear City's parks: the admission fees ($300,000) are charges for services. The donation restricted to playground equipment ($150,000) is a capital contribution. The permanent fund's earnings ($80,000) are restricted to park maintenance, so they are program revenue too. That makes $530,000. The parks and public health grant names no amounts, and the $200,000 of other investment earnings can be used for anything, so both are general revenues.\n\nSee [Classifying Program Revenues](/bar/governmental-financial-statements/government-wide-financial-statements#classifying-program-revenues) in the chapter.",
+      "followups": [
+        "Is a payment from another government for services a charge?",
+        "Why are all taxes general revenues?",
+        "How is an unrestricted state aid grant reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01661.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Charges for services.** The parks generate the admission fees: $300,000.\n2. **Restricted contributions.** The playground donation is restricted to a capital purpose of the function: $300,000 + $150,000 = $450,000.\n3. **Restricted earnings.** The permanent fund's agreement restricts its earnings to park maintenance: $450,000 + $80,000 = $530,000.\n4. **Test the multipurpose grant.** No amount is identified for each program, so the $400,000 is a general revenue.\n5. **Test the other earnings.** The city may use them for any purpose, so the $200,000 is a general revenue.\n\nProgram revenues are $530,000. On the exam, ask two questions of every inflow: did the function generate it, or is it restricted to the function?",
+      "followups": [
+        "How much of these inflows would be general revenues?",
+        "What if the donation were for park operations instead?",
+        "What if the grant gave $250,000 to parks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01661.mcq-explain-choices": 1,
+    "MCQ-BAR-01661.mcq-concept": 1,
+    "MCQ-BAR-01661.mcq-steps": 1
+  }
+}

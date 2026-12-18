@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00804",
+  "hash": "177fc30ec547",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00804.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a CPA firm advising a Bear Co. user entity on vendor risk. Practitioners providing services to user entities and business partners are among the specified parties of a SOC 2® report, provided they have the knowledge and understanding the report requires.\n\n**A bank deciding whether to lend money to Bear Co.** The bank's interest is in Bear Co.'s finances, its ability to repay, not in using Bear Co.'s payroll system. It is not a user entity, not a business partner subject to risks arising from interactions with the system, and not one of the other specified parties.\n\n**A CPA firm advising a Bear Co. user entity on vendor risk.** This is the answer. The firm serves one of Bear Co.'s customers, and assessing a vendor like Bear Co. is exactly the work the report supports. The restricted use paragraph names practitioners providing services to user entities and business partners, so the firm fits, as long as it understands the service, the system, internal control, the complementary controls, the criteria, and the risks.\n\n**A fund deciding whether to invest in Bear Co.'s shares.** Investors are not among the specified parties of a SOC 2® report. Like the bank, the fund cares about Bear Co. as an investment, not as a service provider. A general-use SOC 3® report is the one meant for readers like them.\n\n**Visitors to Bear Co.'s website who want to see its controls.** A SOC 2® report is restricted to specified parties, and the paragraph ends by stating that it is not intended to be used by anyone else. It is not posted for anyone to read. Bear Co. could post a SOC 3® report instead.\n\nThe unmodified opinion does not widen the circle. A clean SOC 2® report is just as restricted as a modified one.",
+      "followups": [
+        "Could a prospective Bear Co. client receive the report?",
+        "Is a payroll regulator a specified party?",
+        "What would a SOC 3® report give the fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00804.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who the specified parties of a SOC 2® report are.\n\nThe idea: a SOC 2® report is restricted, but its circle is wider than a SOC 1® report's, because more kinds of readers have a stake in a service organization's security, availability, and the other categories. What ties the circle together is a connection to the system itself, plus enough background to read the report sensibly.\n\nThe restricted use paragraph in the AICPA's illustrative SOC 2® report names:\n\n- Management of the service organization.\n- User entities of the system during some or all of the period.\n- Business partners subject to risks arising from interactions with the system.\n- Practitioners providing services to those user entities and business partners.\n- Prospective user entities and business partners.\n- Regulators.\n\nEach must have sufficient knowledge and understanding of the nature of the service, how the system interacts with others, internal control and its limitations, CUECs and CSOCs, user entity responsibilities, the applicable Trust Services Criteria, and the risks to the service commitments and system requirements. The paragraph ends by stating that the report is not intended to be used by anyone else. Readers without that connection or background, such as investors or the general public, are who a SOC 3® report is for.\n\nOf the four parties asking Bear Co. for a copy, the bank and the fund are interested in Bear Co.'s finances, and website visitors are the general public. Only the CPA firm advising a Bear Co. user entity on vendor risk is a practitioner serving a user entity, so it is the one that may receive the report as a specified party. See [Restricted Use of a SOC 2® Report](/isc/soc-engagements/reporting-on-soc-engagements#restricted-use-of-a-soc-2-report).",
+      "followups": [
+        "How does the SOC 1® list of specified parties differ?",
+        "What knowledge must a specified party have?",
+        "Why can't a SOC 2® report be posted online?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00804.mcq-explain-choices": 1,
+    "MCQ-ISC-00804.mcq-concept": 1,
+    "MCQ-ISC-00804.mcq-remember": 1
+  }
+}

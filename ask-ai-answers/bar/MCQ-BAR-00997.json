@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00997",
+  "hash": "bb84e082ac0c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00997.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As supplementary information, not RSI.\" Only the comparisons GASB requires are RSI: the general fund and each major special revenue fund with a legally adopted annual budget. The Library Fund is nonmajor, so its comparison is voluntary, and a voluntary comparison is supplementary information outside RSI.\n\n**As supplementary information, not RSI.** This is the answer. The county may present the Library Fund comparison, typically with the nonmajor fund schedules in an annual comprehensive financial report, but it is not part of RSI.\n\n**As RSI, like the general fund schedule.** RSI covers the required comparisons. The Library Fund has a legally adopted annual budget, but it is nonmajor, so no comparison is required for it, and its schedule is not RSI.\n\n**As a basic financial statement, after the fund statements.** GASB 103 removed the option to present budgetary comparisons as basic financial statements, even for the required ones. A voluntary schedule is not a basic statement either.\n\n**As a note to the basic financial statements.** A budgetary comparison is a schedule, not a note disclosure. The notes do not present budget-to-actual comparisons for individual funds.",
+      "followups": [
+        "What if the Library Fund became a major fund?",
+        "Where are the Road Fund schedule's variances explained?",
+        "Why don't capital projects funds need comparisons?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00997.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between required and voluntary budgetary comparisons, and where each is presented.\n\nThe idea: GASB requires a comparison only for the main operating funds. A government may show more, and many do, but what it adds by choice is not required, so it cannot carry the \"required\" label of RSI. It is presented as supplementary information instead.\n\nThe rule: a budgetary comparison is required for the general fund and for each major special revenue fund that has a legally adopted annual budget, and those schedules are RSI. A comparison for any other budgeted fund, such as a nonmajor special revenue fund, is optional and, if presented, is supplementary information outside RSI.\n\n| Fund | Major? | Legally adopted annual budget? | Presented as |\n|---|---|---|---|\n| General fund | Always | Yes | RSI |\n| Road Fund | Yes | Yes | RSI |\n| Library Fund | No | Yes | Supplementary information, if the county chooses |\n\nThe Library Fund's budget alone does not make its comparison required; the fund must also be major. That is why the answer is supplementary information, not RSI. See [Which Funds Require a Comparison](/bar/governmental-financial-statements/budgetary-comparison-reporting#which-funds-require-a-comparison).",
+      "followups": [
+        "Does a debt service fund with a budget need a comparison?",
+        "What if the Road Fund had no annual budget?",
+        "Can a budgetary comparison ever be a basic statement now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00997.mcq-explain-choices": 1,
+    "MCQ-BAR-00997.mcq-concept": 1,
+    "MCQ-BAR-00997.mcq-remember": 1
+  }
+}

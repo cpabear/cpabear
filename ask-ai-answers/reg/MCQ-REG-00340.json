@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00340",
+  "hash": "dbd552dd2fe7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00340.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is December 2026, when it was ready. Property is placed in service when it is ready and available for its specifically assigned function, whether or not it is being used, and equipment that must be installed is placed in service when installation and testing are complete. For the oven, that was December 28, 2026.\n\n**October 2026, when Cub ordered it.** An order makes nothing ready to bake. The order or contract date can matter for a different question, when property is acquired, which sets the bonus depreciation rate. It does not decide when depreciation begins.\n\n**November 2026, when Cub paid for it.** Payment is a cash event. Depreciation follows the asset's readiness for use, not the date the bill is paid.\n\n**December 2026, when it was ready.** This is the answer. Installation and testing were finished on December 28, so the oven was ready for its assigned function and was placed in service in December 2026. It belongs on the 2026 schedule, and as a fourth-quarter addition it also counts in the 40% test for the mid-quarter convention.\n\n**January 2027, when Cub first used it.** This is the draft's date, and it is the trap. Actual use is not required: an asset that is ready and available is in service even while it sits idle. Using January 2027 would move the oven's first year of depreciation from 2026 to 2027.\n\nThe December 10 delivery date is there to distract as well. A delivered oven that still has to be installed and tested is not yet ready.",
+      "followups": [
+        "Does the oven count in the 2026 mid-quarter test?",
+        "What bonus rate applies to the oven?",
+        "How is a building's placed-in-service date set?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00340.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when depreciation begins. Every asset on a depreciation schedule needs a placed-in-service date, and the reviewer ties that date to the right source document.\n\nIn plain English, an asset goes into service when it is ready to do its job, not when it is ordered, paid for, or first switched on. The rule: property is placed in service when it is in a state of readiness and availability for its specifically assigned function, whether or not the business has started using it. Equipment that must be installed is placed in service when installation and testing are complete.\n\n| Event at Cub | Date | Placed in service? |\n|---|---|---|\n| Ordered | October 20, 2026 | No |\n| Paid | November 5, 2026 | No |\n| Delivered | December 10, 2026 | No, not yet installed |\n| Installed, tested, ready to bake | December 28, 2026 | Yes |\n| First used | January 8, 2027 | Already in service |\n\nSo the oven was placed in service in December 2026. The order date still has a job, just a different one: for property bought under a binding contract, the contract date decides when the property was acquired, which sets the bonus depreciation rate. The reviewer moves the oven onto the 2026 schedule, where, as a fourth-quarter addition, it also counts in the 40% test. See [The Review, Step by Step](/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule).",
+      "followups": [
+        "What if testing had finished on January 3, 2027?",
+        "Does an idle machine keep getting depreciation?",
+        "Which document supports the placed-in-service date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00340.mcq-explain-choices": 1,
+    "MCQ-REG-00340.mcq-concept": 1,
+    "MCQ-REG-00340.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00971",
+  "hash": "be1eebde363e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00971.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is none, because the income and the deduction offset. When a member pays another member interest, rent, or a service fee that it deducts in the same year, the two sides cancel out inside CTI, which is already the single-corporation result.\n\n**None, because the income and the deduction offset.** This is the answer. Bear Co.'s $30,000 of interest income and Cub Supply's $30,000 deduction both fall in 2026. Added together in the members' totals, they net to zero, just as a loan between two divisions of one company would.\n\n**Subtract Bear Co.'s $30,000 of interest income.** This is a one-sided elimination. Removing the income while leaving Cub Supply's deduction in CTI understates CTI by $30,000.\n\n**Add back Cub Supply's $30,000 interest deduction.** The mirror-image error. Removing the deduction while leaving Bear Co.'s income in CTI overstates CTI by $30,000.\n\n**Defer the interest until Cub Supply repays the loan.** Deferral is for a payment the paying member does not deduct yet, such as a fee it capitalizes into a building it is constructing. Then the payee's profit waits until the payer depreciates the asset. Cub Supply deducts the interest now, so there is nothing to wait for.\n\nThe $500,000 of principal is not income to anyone; lending and repaying it moves cash between members without any tax effect.",
+      "followups": [
+        "What if Cub Supply capitalized the interest into a building?",
+        "How are intercompany management fees treated?",
+        "Does intercompany rent need any adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00971.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how intercompany services, rent, and interest are handled.\n\n**The idea.** A loan between two divisions of one company produces no income: the interest one division pays the other is just money moving inside the business. A consolidated return gets the same answer automatically, because it adds both members' results together.\n\n**The rule.** When one member performs services for another, rents it property, or lends it money, the payee's income and the payer's deduction usually fall in the same year and cancel out in CTI. No adjustment is needed, but both sides must stay in. Removing only the income, or only the deduction, is a common error. The exception is a payment the payer capitalizes instead of deducting, such as a fee for work on a building it is constructing: then the payee's net profit is deferred and taken into account as the payer depreciates the asset.\n\n**Applied here.** Bear Co. reports $30,000 of interest income and Cub Supply deducts $30,000 of interest expense, both in 2026. Combined, they net to zero, so the group makes no adjustment. Taking out either side alone would misstate CTI by $30,000.\n\nThe chapter covers this in [Services, Rent, and Interest](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#services-rent-and-interest) and lists the one-sided elimination among its [Common Traps](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#common-traps).",
+      "followups": [
+        "When is a fee paid between members deferred?",
+        "How was the interest handled in the chapter's worked case?",
+        "What if Bear Co. capitalized costs of doing the work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00971.mcq-explain-choices": 1,
+    "MCQ-TCP-00971.mcq-concept": 1
+  }
+}

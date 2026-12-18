@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00264",
+  "hash": "ead5b8c78d24",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00264.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is diagnostic analytics. The analyst took a known decline and traced it to its cause, the venue closed for repairs, which answers why it happened.\n\n**Descriptive analytics.** Descriptive analytics reports what happened, such as the 12% decline itself. The analyst went further and found its cause.\n\n**Predictive analytics.** Predictive analytics forecasts what will happen, such as next quarter's ticket sales. The analyst explained a decline that has already happened.\n\n**Prescriptive analytics.** Prescriptive analytics recommends what to do, such as how to make up for the closed venue. The analyst has explained the decline but has not recommended an action.\n\n**Diagnostic analytics.** This is the answer. Diagnostic analytics asks why something happened. Breaking the decline down by venue, event type, and sales channel to find that most of it came from one closed venue is diagnostic work.",
+      "followups": [
+        "What would a predictive step look like for Cub?",
+        "Which stage comes after predictive analytics?",
+        "Is breaking results down by segment always diagnostic?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00264.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four stages of analytics and how to tell them apart by the question each one answers.\n\n| Stage | Question it answers | Cub example |\n|---|---|---|\n| Descriptive | What happened? | Ticket sales fell 12% |\n| Diagnostic | Why did it happen? | Most of the drop came from the venue closed for repairs |\n| Predictive | What will happen? | A forecast of next quarter's sales |\n| Prescriptive | What should we do about it? | A recommendation on the venue's events |\n\nThe idea: the stages build on one another. A company needs to know what happened, then why, before it can forecast what will happen and decide what to do. The first two look back at results that already exist; the last two look ahead.\n\nThe analyst here started from a descriptive fact, the 12% decline, and broke it down by venue, event type, and sales channel until the cause appeared. That is diagnosis: explaining a result that has already happened. Nothing in the work forecasts the next quarter or recommends an action, so it has not reached the predictive or prescriptive stage. The answer is diagnostic analytics. See [Predictive Analytics](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#predictive-analytics).",
+      "followups": [
+        "What models does predictive analytics usually use?",
+        "What would make this analysis prescriptive?",
+        "Where does a classification model fit among the stages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00264.mcq-explain-choices": 1,
+    "MCQ-BAR-00264.mcq-concept": 1,
+    "MCQ-BAR-00264.mcq-remember": 1
+  }
+}

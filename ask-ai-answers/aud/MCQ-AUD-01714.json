@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01714",
+  "hash": "753de0bac017",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01714.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the statement that the auditor concludes on substantial doubt about going concern. A nonissuer report spells out management's and the auditor's going concern responsibilities in their own sections, and an issuer report with no going concern doubt says nothing about it.\n\n**Reasonable assurance about material misstatement.** Both reports say this. Polar's report states that the auditor's objectives are to obtain reasonable assurance about whether the financial statements as a whole are free from material misstatement. Bear's report says, in Basis for Opinion, that PCAOB standards require the firm to plan and perform the audit to obtain reasonable assurance. The mistake is thinking the compact issuer report leaves this out.\n\n**Examining evidence on a test basis.** Both reports say this too. It is one of the bullets in Polar's section on the auditor's responsibilities, and Bear's Basis for Opinion says the procedures included examining, on a test basis, evidence regarding the amounts and disclosures.\n\n**Concluding on substantial doubt about going concern.** This is the answer. Polar's report lists, among the auditor's responsibilities, concluding whether conditions or events raise substantial doubt about the company's ability to continue as a going concern for a reasonable period of time. Its management section adds that management must evaluate the same question within one year after the date the statements are available to be issued. Bear's issuer report has neither statement.\n\n**No opinion on internal control effectiveness.** Both reports say this. Polar's report says the auditor obtains an understanding of internal control, but not to express an opinion on its effectiveness. Bear's report says the same, after noting that Bear is not required to have an audit of internal control and the firm was not engaged to perform one.\n\n| Statement | Polar (nonissuer) | Bear (issuer) |\n|---|---|---|\n| Reasonable assurance | Yes | Yes |\n| Evidence examined on a test basis | Yes | Yes |\n| Auditor concludes on going concern | Yes | No |\n| No opinion on internal control | Yes | Yes |",
+      "followups": [
+        "What elements appear only in the issuer report?",
+        "How long a period must management evaluate for going concern?",
+        "Does the issuer report describe management's responsibilities at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01714.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the nonissuer and issuer versions of the standard report divide up the same message. Both say the audit gave reasonable assurance, describe the work in general terms, and state that there is no opinion on internal control. They differ in how much they spell out about responsibilities.\n\nThe nonissuer report, under AU-C 700, gives management and the auditor separate sections. The management section says management prepares the statements, maintains internal control over their preparation, and evaluates whether there is substantial doubt about going concern within one year after the date the statements are available to be issued. The auditor's section explains reasonable assurance, defines materiality, lists the main procedures, and ends the list with concluding whether there is substantial doubt about going concern for a reasonable period of time.\n\nThe issuer report, under AS 3101, packs the responsibilities into two sentences at the top of Basis for Opinion and then describes the audit in a short paragraph. It adds elements the nonissuer report lacks, such as PCAOB registration, critical audit matters, and auditor tenure, but it has no going concern statements when there is no substantial doubt.\n\nSo in Polar's and Bear's reports, three of the statements appear in both, and only the going concern conclusion is unique to Polar's.\n\nThe [Unmodified Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion) section shows both versions side by side.",
+      "followups": [
+        "Where does the issuer report state the firm's PCAOB registration?",
+        "Which sections does the nonissuer report have, in order?",
+        "What does the auditor tenure statement say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01714.mcq-explain-choices": 1,
+    "MCQ-AUD-01714.mcq-concept": 1
+  }
+}

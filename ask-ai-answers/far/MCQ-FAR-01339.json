@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01339",
+  "hash": "78b87ae104ac",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01339.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a debit to Foreign currency loss and a credit to Accounts receivable. A receivable in a currency that weakens loses dollar value, and the loss goes to net income.\n\n**Accounts receivable; foreign currency gain.** This is the entry for a stronger pound. Here the pound fell from $1.25 to $1.21, so the £400,000 will bring in fewer dollars. Debiting the receivable would raise it when its dollar value has actually fallen.\n\n**Other comprehensive income; accounts receivable.** The credit to the receivable is right, but the debit is not. Foreign currency transaction gains and losses are reported in net income. Other comprehensive income is where the translation adjustment from converting a foreign subsidiary's statements goes, a BAR topic.\n\n**Sales revenue; accounts receivable.** This treats the rate change as a change in the sale. Revenue is recorded once, at the spot rate on the transaction date ($500,000 here), and is never adjusted. Later rate changes affect only the receivable.\n\n**Foreign currency loss; accounts receivable.** This is the answer. The receivable is remeasured from £400,000 × $1.25 = $500,000 to £400,000 × $1.21 = $484,000, so Kodiak records a $16,000 loss:\n\n```journal\nDec 31, Year 1\nDr. Foreign currency loss[lo] 16,000\n    Cr. Accounts receivable[a] 16,000\n```\n\nThe forward rate of $1.23 plays no part. The receivable is remeasured at the spot rate, and Kodiak has no forward contract.",
+      "followups": [
+        "What entry would Kodiak make when it collects on March 1?",
+        "When do foreign currency adjustments go to other comprehensive income?",
+        "What if the pound had risen to $1.29 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01339.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the balance sheet date adjustment for a foreign currency receivable.\n\nThe idea: once Kodiak records the sale, the revenue is fixed, but the receivable is a promise to receive pounds. Its dollar value moves with the exchange rate, so at each balance sheet date Kodiak updates it to what the pounds are worth now.\n\nThe rule: monetary items denominated in a foreign currency (cash, receivables, and payables) are adjusted to the current spot rate at the balance sheet date. The change is a foreign currency transaction gain or loss, reported in net income: not in other comprehensive income, and not in revenue. The spot rate is used, not a forward rate.\n\nApplied to Kodiak: the receivable was recorded at £400,000 × $1.25 = $500,000. At December 31, the pound is worth $1.21, so the receivable is worth £400,000 × $1.21 = $484,000. The pound has weakened, and the receivable has lost $16,000. Kodiak debits Foreign currency loss and credits Accounts receivable for $16,000. Sales revenue stays at $500,000.\n\nThe chapter works the same adjustment for a stronger pound in [Balance Sheet Date](/far/special-topics-and-transactions/foreign-currency-issues#balance-sheet-date).",
+      "followups": [
+        "Why isn't the forward rate used to remeasure the receivable?",
+        "What happens to this receivable's value in Year 2?",
+        "Does the foreign currency loss reduce gross profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01339.mcq-explain-choices": 1,
+    "MCQ-FAR-01339.mcq-concept": 1,
+    "MCQ-FAR-01339.mcq-remember": 1
+  }
+}

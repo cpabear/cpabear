@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00607",
+  "hash": "aac6e54211f7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00607.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Record no entry in the books.\" The missed accrual counterbalanced when the Year 2 books were closed, so no account balance is wrong in Year 3.\n\n**Debit interest expense and credit interest payable for $8,000.** This records the missed accrual now, as if Bear still owed the interest. Bear paid it in January, Year 2, so there is no liability, and Year 3 interest expense, the $6,000 recorded to date, has nothing to do with the error.\n\n**Debit retained earnings and credit interest expense for $8,000.** This is the entry Bear would have made had it found the error during Year 2, before closing. By March, Year 3, the Year 2 interest expense account has been closed, and the error has already reversed in retained earnings.\n\n**Debit retained earnings and credit interest payable for $8,000.** This sets up a liability that no longer exists and reduces a retained earnings balance that is already correct.\n\n**Record no entry in the books.** This is the answer. The missed accrual understated Year 1 interest expense, overstating Year 1 income and retained earnings by $8,000. Charging the January payment to Year 2 expense overstated Year 2 interest expense by the same $8,000. Once the Year 2 books were closed, retained earnings at December 31, Year 2, was correct, and so is every balance in the ledger.\n\nNo entry does not mean nothing is done. Because Year 2 is presented for comparison, Bear restates the Year 2 statements: Year 2 interest expense is $8,000 lower, and retained earnings at January 1, Year 2, is reduced by $8,000.",
+      "followups": [
+        "What if Bear had found the error in December, Year 2?",
+        "Why is Year 2 restated if no entry is needed?",
+        "Which errors never counterbalance on their own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00607.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests counterbalancing errors and how the timing of discovery decides the correction.\n\nSome errors fix themselves over two periods. A missed accrual is one: the expense is left out of the year it belongs to and lands in the next year when the cash is paid. One year's income is overstated and the next year's understated by the same amount, so once the second year's books are closed, retained earnings is right.\n\n| Item | Year 1 | Year 2 |\n|---|---|---|\n| Interest expense | Understated $8,000 | Overstated $8,000 |\n| Net income | Overstated $8,000 | Understated $8,000 |\n| Retained earnings, end of year | Overstated $8,000 | Correct |\n\nWhen the error is found decides the entry:\n\n- **During Year 2, before closing:** retained earnings is still overstated, so Bear would debit retained earnings and credit interest expense for $8,000.\n- **After the Year 2 books are closed:** every ledger balance is already right, so no entry is needed.\n\nBear found it in March, Year 3, so it records nothing. Restatement is a separate matter from the ledger: Year 2 is presented for comparison, so its statements are restated, with $8,000 less interest expense and retained earnings at January 1, Year 2, reduced by $8,000. See [Counterbalancing Errors](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#counterbalancing-errors).",
+      "followups": [
+        "How does an inventory error counterbalance?",
+        "What if Bear presented only Year 3?",
+        "Is a missed prepaid expense also counterbalancing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00607.mcq-explain-choices": 1,
+    "MCQ-FAR-00607.mcq-concept": 1,
+    "MCQ-FAR-00607.mcq-remember": 1
+  }
+}

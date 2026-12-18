@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01350",
+  "hash": "7c3073fd0121",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01350.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is March 23, Year 2. For an issuer, AS 1000 requires the final audit file to be assembled no later than 14 days after the report release date, and Polar's release date is March 9.\n\n**March 16, Year 2.** This counts 14 days from the report date, March 2. The period runs from the report release date, the date the auditor grants the client permission to use the report, which here is a week later.\n\n**March 23, Year 2.** This is the answer: March 9 plus 14 days. The 14-day period applies to issuer audits under AS 1000.\n\n**April 23, Year 2.** This applies the former PCAOB period of 45 days: 22 days left in March after March 9, plus 23 in April. AS 1000 replaced the 45 days with 14, and older study materials may still show 45.\n\n**May 8, Year 2.** This is 60 days after the release date, the AICPA period for nonissuer audits: 22 days in March, 30 in April, and 8 in May. Polar is an issuer, so the PCAOB rule applies.\n\n| | AICPA (nonissuers) | PCAOB (issuers) |\n|---|---|---|\n| Documentation completion | 60 days after report release | 14 days after report release |\n| Retention | At least 5 years from report release | 7 years from report release |",
+      "followups": [
+        "How long must Honeycomb retain Polar's audit documentation?",
+        "What may not happen after the completion date?",
+        "What belongs in the current file versus the permanent file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01350.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the deadline for assembling the final audit file, and which standard sets it.\n\nThe idea: once the report is out, the auditor gets a short window to finish organizing the file, and after that the record is locked. Nothing may be deleted or discarded until the retention period ends.\n\nThe rule depends on who the client is:\n\n| | AICPA (nonissuers) | PCAOB (issuers) |\n|---|---|---|\n| Documentation completion date | No later than 60 days after the report release date | No later than 14 days after the report release date |\n| Retention | At least 5 years from the report release date | 7 years from the report release date |\n\nTwo details matter. First, both periods run from the **report release date**, the date the auditor grants the client permission to use the report, not the report date. Second, the PCAOB's 14 days came with AS 1000, replacing the former 45 days.\n\nApplied to Polar: Polar is an issuer, so the PCAOB rule applies. The report is dated March 2, Year 2, but released March 9, Year 2. Fourteen days after March 9 is March 23, Year 2. The report date and the December 31 year-end are distractors.\n\nSee [Audit Documentation Basics](/aud/audit-planning-and-risk-assessment/planning-the-audit#audit-documentation-basics).",
+      "followups": [
+        "Until when must Honeycomb keep Polar's documentation?",
+        "Whom must the documentation be sufficient for?",
+        "What goes in the permanent file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01350.mcq-explain-choices": 1,
+    "MCQ-AUD-01350.mcq-concept": 1
+  }
+}

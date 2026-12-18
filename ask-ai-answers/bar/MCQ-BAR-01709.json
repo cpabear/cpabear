@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01709",
+  "hash": "8953b4e939ee",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01709.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is management's discussion and analysis. MD&A is required supplementary information (RSI), and it is the one piece of RSI that comes before the basic financial statements. The rest of RSI follows the notes.\n\n**Summary of significant accounting policies.** This is the first note in practice, which makes it easy to picture at the front of the report. But the notes are the third part of the basic financial statements, after the government-wide and fund statements, so the policies note follows the statements rather than preceding them.\n\n**Budgetary comparison schedule.** Under GASB 103, budgetary comparison schedules are always RSI, presented after the notes. The option to present one as a basic financial statement is gone, and it never comes ahead of the statements.\n\n**Schedule of changes in the net pension liability.** The 10-year pension schedules are RSI too, and they also come after the notes. The mistake is assuming that all RSI is grouped together at the front.\n\n**Management's discussion and analysis.** This is the answer. MD&A introduces and explains the statements that follow, so it is placed ahead of them, even though, like the rest of RSI, it sits outside the basic financial statements and receives only limited audit procedures.\n\n| Item | Category | Placement |\n|---|---|---|\n| MD&A | RSI | Before the basic financial statements |\n| Government-wide and fund statements | Basic financial statements | First within the basic statements |\n| Notes, starting with the accounting policies | Basic financial statements | After the statements |\n| Budgetary, pension, OPEB, and modified approach schedules | RSI | After the notes |",
+      "followups": [
+        "Are the notes covered by the auditor's opinion?",
+        "Where do combining statements for nonmajor funds go?",
+        "Is a budgetary comparison ever a basic financial statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01709.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a government's financial report is put together: what belongs to the basic financial statements, what is required supplementary information (RSI), and where each piece sits.\n\nGASB requires two kinds of material. The basic financial statements are the core: the government-wide statements, the fund financial statements, and the notes. The notes explain the totals, so they are part of the statements and are covered by the auditor's opinion. RSI is also required by GASB, but it sits outside the basic statements and receives only limited audit procedures.\n\nThe placement rule is simple once you know it. MD&A is RSI, but it comes before the basic financial statements, because it introduces them. All other RSI comes after the notes: the budgetary comparison schedules (always RSI under GASB 103), the pension and OPEB schedules, and the modified approach schedules for infrastructure. Within the notes, GASB does not prescribe an order, but the summary of significant accounting policies comes first in practice.\n\nApplied to Grizzly County, the general fund's budgetary comparison schedule and the 10-year schedule of changes in the net pension liability are RSI after the notes. The policies note opens the notes, which follow the statements. Only MD&A comes before the basic financial statements.\n\nThe chapter lays out the structure in [Where the Notes Fit](/bar/governmental-financial-statements/notes-to-financial-statements#where-the-notes-fit).",
+      "followups": [
+        "Which notes usually follow the accounting policies note?",
+        "Does the auditor give an opinion on MD&A?",
+        "Where do the modified approach schedules appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01709.mcq-explain-choices": 1,
+    "MCQ-BAR-01709.mcq-concept": 1
+  }
+}

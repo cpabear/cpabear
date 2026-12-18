@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00926",
+  "hash": "5bd8f2545308",
+  "answers": [
+    {
+      "id": "MCQ-REG-00926.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Ava, the individual with a net worth of $12 million. The net worth limit for shifting the burden of proof applies only to corporations, partnerships, and trusts; individuals face no limit.\n\n**Ava, an individual worth $12 million.** This is the answer. She introduced credible evidence and meets every other condition: she complied with the substantiation requirements, kept the required records, and cooperated with the IRS. Her wealth does not matter, so the burden on the factual issue shifts to the IRS.\n\n**Kodiak Partners, a partnership worth $9 million.** A corporation, partnership, or trust can shift the burden only if its net worth is no more than $7 million. Kodiak meets every other condition, but its $9 million net worth keeps the burden with it.\n\n**Polar Co., a corporation worth $4 million without the required records.** Polar is under the net worth limit, but keeping all the records the Code requires is a separate condition. Failing it keeps the burden with Polar.\n\n**Grizzly Trust, worth $2 million, without substantiation.** Complying with the substantiation requirements for the item is a condition of its own. A small net worth cannot make up for missing substantiation.\n\n| Condition | Ava | Kodiak | Polar | Grizzly Trust |\n|---|---|---|---|---|\n| Credible evidence | Yes | Yes | Yes | Yes |\n| Substantiation | Yes | Yes | Yes | No |\n| Records and cooperation | Yes | Yes | No | Yes |\n| Within the net worth limit | No limit applies | No | Yes | Yes |",
+      "followups": [
+        "Who bears the burden when the IRS uses statistical reconstruction?",
+        "What is the IRS's burden of production on penalties?",
+        "Does refusing an IRS interview affect the burden?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00926.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests §7491, the exception that shifts the burden of proof on a factual issue from the taxpayer to the IRS.\n\nThe idea: the taxpayer normally has to prove the income, deductions, and credits on a return. But a taxpayer who has substantiated its items, kept good records, and cooperated should not lose a close factual dispute just because the burden sits on its side. §7491 moves the burden to the IRS for that taxpayer, while keeping the benefit away from large entities.\n\nThe rule: in a court proceeding, the burden of proof on a factual issue shifts to the IRS if the taxpayer introduces credible evidence on the issue and meets three conditions. First, the taxpayer complied with the substantiation requirements for the item. Second, it kept all the records the Code requires and cooperated with the IRS's reasonable requests. Third, a corporation, partnership, or trust has a net worth of no more than $7 million. Individuals face no net worth limit.\n\nApplied here: Ava meets every condition, and as an individual she is not subject to the net worth test, so her burden shifts even at $12 million. Kodiak Partners fails the net worth limit, Polar fails the record-keeping condition, and Grizzly Trust fails the substantiation condition, so each keeps the burden.\n\nThe chapter's section on [When the Burden of Proof Shifts to the IRS](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#when-the-burden-of-proof-shifts-to-the-irs) also covers two related rules that favor taxpayers.",
+      "followups": [
+        "Does the burden shift apply to legal issues too?",
+        "What counts as cooperating with the IRS?",
+        "Who must prove reasonable cause in a penalty case?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00926.mcq-explain-choices": 1,
+    "MCQ-REG-00926.mcq-concept": 1
+  }
+}

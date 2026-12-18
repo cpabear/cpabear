@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00939",
+  "hash": "dc0c99218e38",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00939.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $496,000. In a periodic system, cost of goods sold is beginning inventory plus net purchases less the counted ending inventory, and net purchases are purchases plus freight-in less returns and discounts.\n\n**$496,000.** This is the answer. Net purchases are $520,000 + $12,000 - $14,000 - $7,000 = $511,000, so cost of goods sold is $80,000 + $511,000 - $95,000 = $496,000.\n\n**$503,000.** This leaves the $7,000 of purchase discounts in cost, using net purchases of $518,000. Discounts taken reduce what Bear paid for the goods, so they reduce net purchases.\n\n**$505,000.** This adds the $9,000 of freight-out, using net purchases of $520,000. Delivering goods to customers is a selling expense; only freight-in, the cost of bringing goods in, is part of the cost of inventory.\n\n**$510,000.** This ignores the $14,000 of purchase returns and allowances, using net purchases of $525,000. Goods sent back to suppliers, and allowances on goods kept, are not part of the cost of goods available for sale.\n\nThe $800,000 of net sales is there to distract: the identity does not use sales. Sales would matter only for an estimate, such as the gross profit method, which tests the count rather than replacing it.",
+      "followups": [
+        "Where does freight-out go on the income statement?",
+        "Why do purchase discounts reduce net purchases?",
+        "How could net sales help test the count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00939.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into net purchases in a periodic inventory rollforward. A periodic system has no running record of cost of goods sold. Instead, the count sets ending inventory, and cost of goods sold is whatever the identity leaves over:\n\nCost of goods sold = beginning inventory + net purchases - ending inventory\n\nNet purchases come from the ledger's purchase accounts, and the rule is that they hold everything it cost to buy the goods and bring them in, less anything given back:\n\n| Item | Treatment |\n|---|---|\n| Purchases | Added |\n| Freight-in | Added, a cost of getting goods ready for sale |\n| Purchase returns and allowances | Subtracted |\n| Purchase discounts taken | Subtracted |\n| Freight-out | Left out, a selling expense |\n\nFor Bear, net purchases are $520,000 + $12,000 - $14,000 - $7,000 = $511,000. Goods available for sale are $80,000 + $511,000 = $591,000, and with $95,000 counted at year-end, cost of goods sold is $496,000.\n\nNet sales of $800,000 do not enter the computation. They would come in only to estimate what should be on hand, as a check on the count. See [Rollforwards Under a Periodic System](/far/accounting-basics/reconciling-inventory-ppe-and-payables#rollforwards-under-a-periodic-system).",
+      "followups": [
+        "How does the gross profit method estimate ending inventory?",
+        "Why isn't shrinkage recorded separately in a periodic system?",
+        "What is Bear's gross profit for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00939.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net purchases.** Start with purchases, add freight-in, and subtract returns and discounts: $520,000 + $12,000 - $14,000 - $7,000 = $511,000.\n2. **Set aside what does not belong.** Freight-out is a selling expense, and net sales are not part of the identity.\n3. **Find goods available for sale.** $80,000 + $511,000 = $591,000.\n4. **Subtract ending inventory.** The count sets it: $591,000 - $95,000 = $496,000.\n\nThe answer is $496,000.\n\nOn the exam, a periodic cost of goods sold question often lists every freight and purchase account together. Go down the list and mark each one in, out, or not part of cost before you add anything.",
+      "followups": [
+        "What is Bear's gross profit rate for Year 2?",
+        "How would an overstated count affect cost of goods sold?",
+        "Where do purchase returns appear in the rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00939.mcq-explain-choices": 1,
+    "MCQ-FAR-00939.mcq-concept": 1,
+    "MCQ-FAR-00939.mcq-steps": 1
+  }
+}

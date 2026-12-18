@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01298",
+  "hash": "9691f80a999a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01298.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Interest is classified by how the borrowed money was spent, not by what secures the loan, and investment interest expense passes through in full for each partner to limit.\n\n**$0.** This leaves all of the interest on page 1, as if every loan of a business were business debt. The term loan put $100,000 into corporate bonds held for investment, so the interest on that part is investment interest expense, separately stated on Schedule K, line 13c.\n\n**$5,000.** This applies the investment interest limit at the partnership level, capping the expense at the $5,000 of bond interest. The limit depends on each partner's own net investment income, so it applies on the partners' returns. Kodiak reports the full $6,000, and the $5,000 of bond interest separately as interest income.\n\n**$6,000.** This is the answer. One-fourth of the term loan's proceeds ($100,000 of $400,000) bought the bonds, so one-fourth of its interest is investment interest: $24,000 × $100,000 ÷ $400,000 = $6,000.\n\n**$24,000.** This classifies the term loan by its collateral, the stock portfolio. Under the tracing rules, a loan secured by investments can produce business interest, and three-fourths of this loan bought business equipment. That $18,000, and the $10,000 on the building mortgage, are business interest on page 1.\n\n| Loan | Business interest, page 1 | Investment interest, line 13c |\n|---|---:|---:|\n| Term loan | $18,000 | $6,000 |\n| Mortgage | $10,000 | $0 |\n| Total | $28,000 | $6,000 |",
+      "followups": [
+        "How does this reclassification change ordinary business income?",
+        "Does moving it change the Analysis of Net Income (Loss)?",
+        "What documents show how loan proceeds were used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01298.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the interest tracing rules: interest follows the use of the borrowed money.\n\nIn plain terms, a loan's interest takes on the character of what the loan paid for. Debt that financed equipment, inventory, or payroll produces business interest, deducted on page 1. Debt that financed investments, such as stocks or bonds held for investment, produces investment interest expense, which is separately stated (line 13c of Form 1065, line 12c of Form 1120-S). It is separately stated because each owner may deduct investment interest only up to his or her own net investment income. What secures the loan does not matter, so a loan secured by a stock portfolio can produce business interest, and a loan secured by a building can produce investment interest.\n\nWhen one loan's proceeds have more than one use, the interest is split in proportion. Kodiak's $400,000 term loan bought $300,000 of equipment and $100,000 of bonds, so its $24,000 of interest is $18,000 of business interest and $6,000 of investment interest. The mortgage bought the office building, so its $10,000 is business interest. Kodiak reports the full $6,000 on line 13c: the partnership does not apply the investment interest limit, even though it earned $5,000 of bond interest.\n\nA reviewer traces each loan to the use of its proceeds, usually from the loan documents and bank statements, because the software classifies interest by the account it was posted to. See [Interest expense: business or investment](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#interest-expense-business-or-investment).",
+      "followups": [
+        "Why does moving investment interest leave line 18 unchanged?",
+        "How do the partners report the $5,000 of bond interest?",
+        "Does Kodiak apply the business interest expense limit itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01298.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Trace each loan to its use.** Term loan: $300,000 for equipment (business) and $100,000 for bonds (investment). Mortgage: the office building (business).\n2. **Split the term loan's interest by use.** Investment share: $100,000 ÷ $400,000 = 1/4. $24,000 × 1/4 = $6,000 of investment interest; $24,000 - $6,000 = $18,000 of business interest.\n3. **Classify the mortgage.** All $10,000 is business interest on page 1.\n4. **Ignore the collateral.** The stock portfolio securing the term loan does not change the split.\n5. **Do not apply the limit at the partnership level.** The $5,000 of bond interest is separately stated income; each partner limits investment interest on his or her own return.\n6. **Answer.** Schedule K, line 13c: $6,000.\n\nExam habit: list each loan with the use of its proceeds, and never sort interest by collateral.",
+      "followups": [
+        "How much interest stays on page 1?",
+        "What if the term loan had financed only bonds?",
+        "How would an S corporation report the same interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01298.mcq-explain-choices": 1,
+    "MCQ-REG-01298.mcq-concept": 1,
+    "MCQ-REG-01298.mcq-steps": 1
+  }
+}

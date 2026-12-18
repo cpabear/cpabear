@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01260",
+  "hash": "8644707222f6",
+  "answers": [
+    {
+      "id": "MCQ-REG-01260.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. When an LLC taxed as a corporation elects to be disregarded, it is treated as liquidating, and a liquidating corporation recognizes gain as if it had sold its assets at fair market value.\n\n**$0.** This treats the change like a move into corporate status, which is generally tax free under §351. Moving out is different: the corporation is treated as distributing all of its assets and liabilities to its member in complete liquidation, which is taxable when the member is an individual.\n\n**$180,000.** This is the answer. Kodiak Holdings recognizes gain equal to the fair market value of its assets less their adjusted basis: $500,000 - $320,000 = $180,000, reported on its final Form 1120.\n\n**$300,000.** This subtracts Dana's $200,000 basis in her interest from the value of the assets. Her basis measures her own gain or loss as the member receiving the liquidating distribution. The corporation's gain is measured by its own basis in the assets, $320,000.\n\n**$500,000.** This treats the full fair market value as gain, with no basis. The corporation is taxed only on the appreciation in its assets.\n\nDana also recognizes gain or loss on her interest, measured against her $200,000 basis, so the appreciation is taxed twice: once in the corporation and once in her hands. That double tax is why moving out of corporate status is expensive.",
+      "followups": [
+        "How would Dana measure her own gain on the liquidation?",
+        "Was Kodiak Holdings allowed to change classification in 2026?",
+        "Is a partnership electing corporate status taxed the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01260.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the deemed transactions behind a change of classification. An election is more than new paperwork: the regulations treat the LLC as carrying out transactions on the day the election takes effect, and those transactions decide who is taxed.\n\nThe idea: moving into corporate status is usually tax free, because the owners are treated as forming a corporation they control. Moving out is treated as a liquidation, and a corporate liquidation is taxed at both levels.\n\nThe rule: when an LLC taxed as a corporation elects to be disregarded, the corporation is treated as distributing all of its assets and liabilities to its single member in complete liquidation. The corporation recognizes gain as if it had sold its assets at fair market value, and the member recognizes gain or loss on his or her interest. When the member is an individual, the liquidation is taxable.\n\nApplied here: Kodiak Holdings is treated as distributing assets worth $500,000, with an adjusted basis of $320,000, to Dana. It recognizes $180,000 of gain on its final Form 1120. Dana's $200,000 basis in her interest matters only for her own gain, not the corporation's. From January 1, 2026, the LLC's activity goes on Dana's own return.\n\nSee [Tax effect of changing classification](/reg/taxation-of-entities/limited-liability-company#tax-effect-of-changing-classification).",
+      "followups": [
+        "Why is moving into corporate status usually tax free?",
+        "How is a corporation-to-partnership election taxed?",
+        "Where does Kodiak's income go after the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01260.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the change.** Kodiak Holdings moves from C corporation to disregarded entity, with an individual as its only member.\n2. **Name the deemed transaction.** The corporation is treated as distributing all of its assets and liabilities to Dana in complete liquidation on January 1, 2026.\n3. **Apply the liquidation rule.** A liquidating corporation recognizes gain as if it had sold its assets at fair market value.\n4. **Compute the gain.** $500,000 fair market value - $320,000 adjusted basis = $180,000.\n5. **Set aside the member's figures.** Dana's $200,000 basis in her interest goes into her own gain or loss, not the corporation's.\n\nKodiak Holdings reports $180,000 of gain on its final Form 1120. On the exam, ask which way the LLC is moving: into corporate status is usually tax free, and out of it is a taxable liquidation.",
+      "followups": [
+        "Why is the appreciation taxed twice here?",
+        "What if Kodiak had elected partnership status instead?",
+        "Could Kodiak elect corporate status again in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01260.mcq-explain-choices": 1,
+    "MCQ-REG-01260.mcq-concept": 1,
+    "MCQ-REG-01260.mcq-steps": 1
+  }
+}

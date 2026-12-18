@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01596",
+  "hash": "50eeb84b0677",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01596.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $44,000 gain. A derivative with no hedge designation is carried at fair value, and every change goes to earnings in the period it occurs, so Year 2 records the change from the Year 1 balance to settlement.\n\n**$4,000 loss.** This subtracts the $24,000 liability from the $20,000 settlement, as if Grizzly had to pay off the liability. A forward has no separate debt to repay: the liability was simply the forward's negative value, and by March 31, that value had turned into a $20,000 receipt.\n\n**$20,000 gain.** This is the forward's result over its whole life. It would be the Year 2 gain only if nothing had been recognized in Year 1. But the forward was carried at fair value, so the $24,000 loss was already in Year 1 earnings.\n\n**$24,000 gain.** This eliminates the Year 1 liability but leaves out the $20,000 Grizzly receives. The forward's value moved all the way from -$24,000 to +$20,000.\n\n**$44,000 gain.** This is right. The change in value is $20,000 - (-$24,000) = $44,000.\n\n```journal\nMar 31, Year 2\nDr. Cash[a] 20,000\nDr. Forward Contract[l] 24,000\nCr. Gain on Forward Contract[g] 44,000\n```\n\n| Year | Change in fair value | Earnings |\n|---|---|---:|\n| Year 1 | $0 to -$24,000 | $24,000 loss |\n| Year 2 | -$24,000 to +$20,000 | $44,000 gain |\n| Total | | $20,000 gain |\n\nBecause Grizzly does not use diesel, the normal purchases exception does not apply, and the forward is a derivative.",
+      "followups": [
+        "What entry did Grizzly record at December 31, Year 1?",
+        "What if Grizzly used diesel in its business?",
+        "How would a cash flow hedge designation change Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01596.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the default accounting for a derivative that is not designated as a hedge. Every derivative goes on the balance sheet at fair value. Without hedge accounting, each change in that fair value is reported in earnings in the period it occurs: an increase is a debit to the derivative and a credit to a gain, and a decrease is a debit to a loss and a credit to the derivative or a derivative liability.\n\nSo a derivative's result is spread over the periods in which its value moves, not saved for settlement. Each year's gain or loss is the change from the last recorded balance.\n\nGrizzly's forward to buy diesel at $2.50 lost value when diesel prices fell in Year 1. Its fair value went from zero to a $24,000 liability, a $24,000 loss in Year 1 earnings. By March 31, Year 2, diesel was $2.60, so the forward was worth ($2.60 - $2.50) × 200,000 = $20,000 to Grizzly, which it received in cash. Year 2's change in fair value is from -$24,000 to +$20,000, a $44,000 gain. The two years together equal the $20,000 Grizzly actually received.\n\nThe forward is a derivative, not a normal purchase, because Grizzly does not use diesel and will settle net in cash. Its earnings swing between years even though the overall result is a modest gain.\n\nSee [Derivatives Without Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#derivatives-without-hedge-accounting).",
+      "followups": [
+        "Why does the default create a timing mismatch for hedgers?",
+        "What makes a fuel contract a normal purchase?",
+        "How is a futures contract settled differently from a forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01596.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the Year 1 balance.** The forward is a $24,000 liability at December 31, Year 1; that loss is already in Year 1 earnings.\n2. **Value the forward at settlement.** ($2.60 - $2.50) × 200,000 gallons = $20,000, which Grizzly receives.\n3. **Measure the Year 2 change.** From -$24,000 to +$20,000: $24,000 + $20,000 = $44,000 increase.\n4. **Send it to earnings.** There is no hedge designation, so the whole change is a Year 2 gain.\n5. **Check the total.** -$24,000 + $44,000 = $20,000, the cash received.\n\nThe answer is a $44,000 gain. On the exam, treat each period's gain or loss as the change from the last recorded fair value, and use the total over the contract's life as a check.",
+      "followups": [
+        "What if diesel had sold for $2.45 at settlement?",
+        "How is the forward presented at December 31, Year 1?",
+        "Would the answer change for a futures contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01596.mcq-explain-choices": 1,
+    "MCQ-BAR-01596.mcq-concept": 1,
+    "MCQ-BAR-01596.mcq-steps": 1
+  }
+}

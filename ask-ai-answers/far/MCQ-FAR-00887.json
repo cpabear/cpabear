@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00887",
+  "hash": "3df809381d03",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00887.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Discount on bonds payable.\" A contra account carries the opposite balance of the account it reduces. The discount reduces bonds payable, which has a credit balance, so the discount's normal balance is a debit.\n\n**Accumulated depreciation.** This is a contra account, but a contra-asset. It reduces equipment and other assets, which have debit balances, so its own normal balance is a credit.\n\n**Discount on bonds payable.** This is the answer. It is a contra-liability: it arises when bonds are issued for less than their face value and reduces their carrying amount, so it has a debit balance.\n\n**Allowance for credit losses.** This is also a contra-asset. It reduces accounts receivable, which has a debit balance, so its own normal balance is a credit.\n\n**Premium on bonds payable.** This is not a contra account at all. A premium adds to bonds payable rather than reducing it, so it is an adjunct account with a credit balance, like the liability it belongs to.\n\nThe question pairs two contra-assets, which have credit balances, with two bond accounts, only one of which reduces the bonds. Treasury stock would also fit the description: it is a contra-equity account with a debit balance.",
+      "followups": [
+        "Why does a premium have a credit balance?",
+        "Which contra account reduces equity?",
+        "How is the discount shown with bonds payable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00887.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests contra accounts and their normal balances.\n\nA contra account reduces the carrying amount of a related account, so it carries the opposite balance. That one rule gives every contra account's normal balance:\n\n| Contra account | Reduces | Related account's balance | Contra's balance |\n|---|---|---|---|\n| Accumulated depreciation | Equipment | Debit | Credit |\n| Allowance for credit losses | Accounts receivable | Debit | Credit |\n| Discount on bonds payable | Bonds payable | Credit | Debit |\n| Treasury stock | Total equity | Credit | Debit |\n\nContra-assets have credit balances. Contra-liabilities and contra-equity accounts have debit balances, because they reduce accounts with credit balances.\n\nThe premium on bonds payable is easy to mix up with the discount. It is tied to bonds payable in the same way, but it adds to the bonds instead of reducing them, so it is an adjunct account with the same credit balance as the bonds.\n\nOf the four choices, only the discount on bonds payable is a contra account with a debit balance. See [Normal Balances at a Glance](/far/accounting-basics/types-of-accounts#normal-balances-at-a-glance).",
+      "followups": [
+        "How does DEALER help with normal balances?",
+        "What is a contra-revenue account's normal balance?",
+        "Why keep contra accounts instead of reducing the asset directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00887.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Contra means \"opposite.\" A contra account takes the opposite balance of the account it reduces:\n\n| Reduces | Examples | Contra's balance |\n|---|---|---|\n| An asset (debit) | Accumulated depreciation, allowance for credit losses | Credit |\n| A liability or equity (credit) | Discount on bonds payable, treasury stock | Debit |\n\nThen use DEALER for the related account's side: dividends, expenses, and assets are debits; liabilities, equity, and revenues are credits.\n\nThe trap is the premium on bonds payable. It sits beside the discount and sounds like its twin, but it adds to the bonds, so it is an adjunct with a credit balance, not a contra account.",
+      "followups": [
+        "Do losses have debit or credit balances?",
+        "Where do contra-assets appear on the balance sheet?",
+        "Is a discount on a note payable also a contra account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00887.mcq-explain-choices": 1,
+    "MCQ-FAR-00887.mcq-concept": 1,
+    "MCQ-FAR-00887.mcq-remember": 1
+  }
+}

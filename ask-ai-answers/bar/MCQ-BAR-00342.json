@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00342",
+  "hash": "8676824c1cfb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00342.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,120,000. With the euro at $1.02, the right to sell at $1.08 is worth using: €2,000,000 × $1.08 = $2,160,000, less the $40,000 premium (€2,000,000 × $0.02).\n\n**$2,000,000.** This sells the euros at the $1.02 spot rate, €2,000,000 × $1.02 = $2,040,000, and subtracts the $40,000 premium. Grizzly would not sell at $1.02 when its option lets it sell at $1.08.\n\n**$2,120,000.** This is the answer: $2,160,000 - $40,000 = $2,120,000. Grizzly exercises because $1.08 beats the $1.02 market rate.\n\n**$2,160,000.** This is the proceeds from exercising the option but leaves out the $40,000 premium. The premium is part of the option's cost, so it reduces what Grizzly nets.\n\n**$2,180,000.** This is what the forward contract would have produced: €2,000,000 × $1.09. Grizzly chose the option, so the forward rate does not apply.\n\nIn this outcome, the forward would have done $2,180,000 - $2,120,000 = $60,000 better. The option comes out ahead only if the euro rises: above $1.11, Grizzly would let it lapse, sell at the market rate, and net more than the forward's $2,180,000.",
+      "followups": [
+        "At what spot rate would the option and forward tie?",
+        "Why not let the option lapse at $1.02?",
+        "How could a natural hedge help Grizzly instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00342.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a currency option hedges an expected foreign-currency receipt, and how it differs from a forward contract.\n\nGrizzly will receive €2,000,000 and fears the euro will weaken, so that the euros buy fewer dollars. An **option to sell** euros at $1.08 gives Grizzly the right, but not the obligation, to sell at that rate. It sets a floor under the proceeds, and Grizzly keeps the upside if the euro strengthens. The premium is the price of that flexibility. A **forward contract** locks in a rate, with no premium and no upside.\n\nThe rule: the holder exercises when the option's rate beats the market rate and lets it lapse otherwise; either way, the premium is a cost.\n\n| Spot when paid | Option to sell at $1.08 | Forward at $1.09 |\n|---|---:|---:|\n| $1.02 (exercise) | $2,160,000 - $40,000 = $2,120,000 | $2,180,000 |\n| $1.15 (let it lapse) | $2,300,000 - $40,000 = $2,260,000 | $2,180,000 |\n\nAt the actual spot rate of $1.02, the market is worse than $1.08, so Grizzly exercises and nets $2,120,000. The forward would have done better in this outcome, but the option would have won if the euro had risen. See [Currency Risk](/bar/business-analysis-prospective/risk-management#currency-risk).",
+      "followups": [
+        "Why would Grizzly choose an option over the forward?",
+        "How does an option to buy euros work?",
+        "Is the premium refunded if the option lapses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00342.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the premium.** €2,000,000 × $0.02 = $40,000.\n2. **Decide whether to exercise.** The option lets Grizzly sell at $1.08; the market pays $1.02. Selling at $1.08 is better, so Grizzly exercises.\n3. **Compute the proceeds.** €2,000,000 × $1.08 = $2,160,000.\n4. **Subtract the premium.** $2,160,000 - $40,000 = $2,120,000.\n5. **Set aside the forward.** Grizzly did not choose the $1.09 forward, so it does not enter the calculation.\n\nThe answer is $2,120,000.\n\nOn the exam, compare the option's rate with the spot rate before computing anything. Exercise only if the option gives the better deal, and subtract the premium either way.",
+      "followups": [
+        "What would Grizzly net if the spot rate were $1.12?",
+        "Why is the premium subtracted even when exercised?",
+        "What would the forward have locked in for Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00342.mcq-explain-choices": 1,
+    "MCQ-BAR-00342.mcq-concept": 1,
+    "MCQ-BAR-00342.mcq-steps": 1
+  }
+}

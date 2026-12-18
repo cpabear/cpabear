@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01113",
+  "hash": "5a9f85aa75fe",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01113.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,500,000. Net capital assets are historical cost less accumulated depreciation and amortization, across every class: $67,000,000 - $18,500,000 = $48,500,000.\n\n**$46,000,000.** This leaves out the $2,500,000 of construction in progress: $48,500,000 - $2,500,000 = $46,000,000. An unfinished project is a capital asset; it is just not depreciated until it is placed in service.\n\n**$47,500,000.** This leaves out the $1,000,000 net lease asset: $48,500,000 - $1,000,000 = $47,500,000. A lessee's right-to-use lease asset is a capital asset, reported net of its accumulated amortization.\n\n**$48,500,000.** This is the answer: land $3,000,000 + buildings $14,000,000 + infrastructure $28,000,000 + construction in progress $2,500,000 + lease asset $1,000,000 = $48,500,000.\n\n**$49,000,000.** This reports the lease asset at its full $1,500,000 cost: $48,500,000 + $500,000 = $49,000,000. Lease assets are amortized, so the $500,000 of accumulated amortization is subtracted.\n\nThe $700,000 of routine repairs and maintenance is there to distract. Repairs that keep buildings running are an expense of the year, not an addition to capital assets.",
+      "followups": [
+        "Why isn't land reduced by accumulated depreciation?",
+        "How is the lease asset disclosed in the capital asset note?",
+        "Are subscription assets included in net capital assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01113.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to calculate net capital assets in the government-wide statement of net position.\n\nThe idea: net capital assets show what is left of the cost of everything the government owns or has the right to use for providing services. Every class counts, whether or not it is depreciated.\n\nThe rule:\n\n$$\\text{Net capital assets} = \\text{Historical cost} - \\text{Accumulated depreciation and amortization}$$\n\napplied to every class: land and construction in progress (which carry no accumulated depreciation), buildings, infrastructure, and lease assets.\n\n| Class | Cost | Accumulated depreciation or amortization | Net |\n|---|--:|--:|--:|\n| Land | $3,000,000 | $0 | $3,000,000 |\n| Buildings | 20,000,000 | 6,000,000 | 14,000,000 |\n| Infrastructure | 40,000,000 | 12,000,000 | 28,000,000 |\n| Construction in progress | 2,500,000 | 0 | 2,500,000 |\n| Lease asset (equipment) | 1,500,000 | 500,000 | 1,000,000 |\n| Total | $67,000,000 | $18,500,000 | $48,500,000 |\n\nRoutine repairs and maintenance are an expense, so the $700,000 does not enter the table. The common errors are leaving out construction in progress or the lease asset, or forgetting that lease assets are amortized. See [Calculating Net Capital Assets](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#calculating-net-capital-assets).",
+      "followups": [
+        "How would infrastructure under the modified approach change this?",
+        "What entry records amortization of the lease asset?",
+        "Which of these classes are never depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01113.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Land.** Not depreciated: $3,000,000.\n2. **Buildings.** $20,000,000 - $6,000,000 = $14,000,000.\n3. **Infrastructure.** $40,000,000 - $12,000,000 = $28,000,000.\n4. **Construction in progress.** Not depreciated until placed in service: $2,500,000.\n5. **Lease asset.** $1,500,000 - $500,000 = $1,000,000.\n6. **Set aside the repairs.** The $700,000 is an expense.\n7. **Add the classes.** $3,000,000 + $14,000,000 + $28,000,000 + $2,500,000 + $1,000,000 = $48,500,000.\n8. **Check by totals.** Cost $67,000,000 - accumulated depreciation and amortization $18,500,000 = $48,500,000.\n\nThe answer is $48,500,000.\n\nOn the exam, list every class before subtracting anything, so construction in progress and lease assets are not forgotten.",
+      "followups": [
+        "What if the CIP project were placed in service at year-end?",
+        "Where would a capitalized art collection appear here?",
+        "What are the most common errors in this calculation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01113.mcq-explain-choices": 1,
+    "MCQ-BAR-01113.mcq-concept": 1,
+    "MCQ-BAR-01113.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00477",
+  "hash": "054be7c0df86",
+  "answers": [
+    {
+      "id": "MCQ-REG-00477.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,530. Points on the loan to buy Joy's main home are deductible in full in 2026, $4,500. Points to refinance the vacation home's mortgage are spread over the new loan's 360 months, and 3 of those months fall in 2026: $3,600 ÷ 360 × 3 = $30.\n\n**$280.** This spreads both payments over their loans: the purchase points over 180 months, $4,500 ÷ 180 × 10 = $250 for March through December, plus the $30 of refinancing points. Points on a loan to buy, build, or improve the main home, secured by it, are the exception to spreading: they are deductible in full in the year paid.\n\n**$3,850.** This reverses the two rules: it deducts the $3,600 of refinancing points in full and spreads the purchase points, $250. Only points on a loan to buy, build, or improve the main home are deductible at once. Refinancing points, and points on a loan for a second home, are deducted over the loan's term.\n\n**$4,500.** This deducts the purchase points correctly but leaves out the refinancing points. They are not lost or held until the loan ends: they are deducted ratably, $3,600 ÷ 360 = $10 a month, from the month the loan begins.\n\n**$4,530.** This is the answer. $4,500 + $30 = $4,530. The other $3,600 - $30 = $3,570 of refinancing points will be deducted over the rest of the loan.\n\nThe 15-year term of the purchase loan does not matter, because those points are deducted at once.",
+      "followups": [
+        "What if Joy sells the vacation home in 2030?",
+        "Would points on a loan to remodel her main home qualify?",
+        "What if points were not customary in her area?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00477.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Points are prepaid interest: a charge paid to the lender up front, usually in exchange for a lower rate. Prepaid interest is normally deducted over the life of the loan, not when it is paid. The Code makes one exception, for a loan on the main home.\n\n| Points paid on | Deducted |\n|---|---|\n| A loan to buy, build, or improve the main home, secured by it | In full in the year paid, if charging points is an established practice in the area and the amount is normal there |\n| A refinancing, or a loan for a second home | Ratably over the loan's term |\n\nIf the home is sold and the loan paid off early, any points not yet deducted are deducted in that year.\n\nJoy has one payment in each row. The $4,500 on the loan to buy her main home meets the exception: the loan is secured by the home, and points are an established practice in her area. All $4,500 is deductible in 2026. The $3,600 to refinance the vacation home's mortgage is spread over 360 months, $10 a month, and the loan ran for October, November, and December of 2026, so $30 is deductible. Her deduction is $4,500 + $30 = $4,530. See [Points on a Home Mortgage](/reg/taxation-of-individuals/adjustments-and-deductions#points-on-a-home-mortgage).",
+      "followups": [
+        "Why are points treated as prepaid interest?",
+        "Is a vacation home a qualified residence?",
+        "What if Joy took the standard deduction instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00477.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the points by loan.** The $4,500 was paid on a loan to buy Joy's main home, secured by it, where points are customary. The $3,600 was paid to refinance the vacation home's mortgage.\n2. **Deduct the purchase points in full.** They meet the main-home exception: $4,500 for 2026. The loan's 15-year term does not matter.\n3. **Find the monthly amount of the refinancing points.** A 30-year loan has 30 × 12 = 360 months: $3,600 ÷ 360 = $10 a month.\n4. **Count the months in 2026.** The loan began October 1: October, November, and December, or 3 months. 3 × $10 = $30.\n5. **Add.** $4,500 + $30 = $4,530.\n\nThe answer is $4,530. On the exam, sort points with one question: was the loan used to buy, build, or improve the main home that secures it? Those points are deducted at once. Points on a refinancing or on a second home's loan are spread over the loan.",
+      "followups": [
+        "What if the refinanced loan had a 20-year term?",
+        "How much of the $3,600 is deductible in 2027?",
+        "What if the vacation home points were on a purchase loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00477.mcq-explain-choices": 1,
+    "MCQ-REG-00477.mcq-concept": 1,
+    "MCQ-REG-00477.mcq-steps": 1
+  }
+}

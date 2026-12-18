@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00930",
+  "hash": "4d95fe937fac",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00930.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a description of the nature of the omitted information. Under AU-C 705, the basis section always describes what is missing, and includes the missing information itself only when that is practicable. Here it is not.\n\n**The omitted disclosures, prepared by the auditor from Bear's records.** Including omitted information is required only when it is practicable and the auditor has sufficient appropriate evidence about it. It is not practicable when management has not prepared the disclosures or when they would be unduly voluminous in relation to the report. Bear's pension notes fail on both counts: management has not prepared them, and they would run to several pages. And the auditor does not prepare the disclosures for management.\n\n**A description of the nature of the omitted information.** This is the answer. The Basis for Qualified Opinion section explains that the statements omit the defined benefit pension plan disclosures GAAP requires, so readers know what is missing and why the opinion is qualified, without the auditor writing the notes itself.\n\n**A statement that the auditor could not obtain evidence about the plan.** That is how a scope limitation is described. Nothing kept the auditor from evidence; management simply left required disclosures out of the statements, which is a departure from GAAP.\n\n**Nothing, because the opinion paragraph refers to the omission.** The opinion only points to the basis section (\"except for the effects of the matter described in the Basis for Qualified Opinion section\"). The basis section must explain the reason for the modification, and for omitted information that means at least describing its nature.",
+      "followups": [
+        "When would the auditor include the omitted disclosures?",
+        "What does the qualified opinion sentence say here?",
+        "Could omitted pension disclosures ever call for an adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00930.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the Basis for Qualified Opinion section says when the departure from GAAP is an omitted disclosure in a nonissuer's statements.\n\nIn plain English: readers should know what management left out. Where the auditor can reasonably supply the missing information, it does. Where it cannot, because management never prepared it or it would swamp the report, the auditor tells readers what kind of information is missing and stops there.\n\nThe rule under AU-C 705:\n\n1. **Always:** describe the nature of the omitted information.\n2. **When practicable, and the auditor has sufficient appropriate evidence about it:** include the information itself.\n3. **Not practicable** when management has not prepared the disclosures or when they would be unduly voluminous in relation to the report.\n\nApplied to Bear:\n\n| Test | Bear's pension notes |\n|---|---|\n| Material? Pervasive? | Material, not pervasive: qualified opinion |\n| Prepared by management? | No, and management refuses |\n| Length | Several pages: unduly voluminous |\n| Practicable to include? | No |\n\nSo the basis section describes the nature of the omitted pension disclosures without including them. See [Omitted Disclosures and Statements](/aud/completing-the-audit-and-reporting/sample-audit-reports#omitted-disclosures-and-statements).",
+      "followups": [
+        "Why doesn't the auditor just prepare the pension notes?",
+        "What makes this omission material but not pervasive?",
+        "How does this compare with a missing cash flow statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00930.mcq-explain-choices": 1,
+    "MCQ-AUD-00930.mcq-concept": 1,
+    "MCQ-AUD-00930.mcq-remember": 1
+  }
+}

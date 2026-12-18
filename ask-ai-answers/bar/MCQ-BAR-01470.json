@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01470",
+  "hash": "49166a47e6db",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01470.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is rising raw material costs that squeeze the unit's earnings. An impairment indicator is an event that suggests the reporting unit's fair value may have fallen, and cost increases that cut earnings do exactly that.\n\n**A sustained rise in Panda's share price.** The indicator is a sustained decrease in share price. A rise points the other way: the market values Panda's business more, not less. The mistake is remembering that share price matters without remembering the direction.\n\n**A drop in interest rates that lowers Panda's borrowing costs.** Macroeconomic indicators include unfavorable interest rate changes. Lower rates and cheaper borrowing help the unit, so they do not suggest impairment.\n\n**Revenue for the unit that met its annual budget.** The financial performance indicator is declining actual or planned revenue or earnings. Revenue that meets plan is evidence that the unit's value is holding up.\n\n**Rising raw material costs that squeeze the unit's earnings.** This is the answer. Cost factors, such as rising raw material, labor, or other costs that squeeze earnings, are one of the categories of indicators for goodwill. Lower earnings mean lower expected cash flows and possibly a lower fair value.\n\nNote what an indicator does and does not mean. It does not mean the goodwill is impaired. It means Panda must look harder, and if the event makes it more likely than not that the unit's fair value is below its carrying amount, Panda tests the goodwill before its October 1 date.",
+      "followups": [
+        "Which indicators apply only to indefinite-lived intangibles?",
+        "Does an indicator always require a quantitative test?",
+        "What if no indicators arise all year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01470.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the impairment indicators for goodwill.\n\nGoodwill is tested on a fixed annual date, but the business keeps changing in between. Indicators are the warning signs that a reporting unit's fair value may have dropped below its carrying amount. They tell the entity when to test between annual dates, and they are also the inputs to the optional qualitative assessment.\n\nThe goodwill indicators are assessed for the reporting unit and fall into these categories:\n\n| Category | Example |\n|---|---|\n| Macroeconomic conditions | A deteriorating economy, unfavorable interest rate changes |\n| Industry and market | More competition, declining market multiples |\n| Cost factors | Rising raw material or labor costs that squeeze earnings |\n| Financial performance | Declining actual or planned revenue or earnings |\n| Entity-specific events | Loss of key personnel or a major customer |\n| Reporting unit events | A planned sale of part of the unit |\n| Share price | A sustained decrease |\n\nEach category describes something that hurts the unit's value. That is the test to apply: does the event make it more likely that the unit's fair value has fallen?\n\nApplied to Panda: rising raw material costs squeeze earnings, a cost factor, so they are an indicator. A higher share price, cheaper borrowing, and revenue on budget all suggest the unit is doing well. An indicator only means Panda has to look harder; it does not prove impairment, and the absence of indicators never excuses the annual test.\n\nSee [Impairment Indicators](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-indicators) in the chapter.",
+      "followups": [
+        "What indicators apply to an indefinite-lived trademark?",
+        "How does the qualitative assessment use these indicators?",
+        "Must Panda test goodwill if no indicators arise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01470.mcq-explain-choices": 1,
+    "MCQ-BAR-01470.mcq-concept": 1
+  }
+}

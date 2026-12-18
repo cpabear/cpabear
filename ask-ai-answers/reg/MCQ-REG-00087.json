@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00087",
+  "hash": "af61bfe92c90",
+  "answers": [
+    {
+      "id": "MCQ-REG-00087.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to notify the FTC no later than 30 days after discovering the breach. The Safeguards Rule requires notice to the FTC within 30 days of discovering a breach that exposes unencrypted information about 500 or more customers, and Polar's stolen laptop held unencrypted information about 650 clients.\n\n**Nothing, because the Safeguards Rule applies to banks, not to tax preparers.** Tax preparers are treated as financial institutions under the Gramm-Leach-Bliley Act. That brings Polar under the FTC's Safeguards Rule, which also requires it to protect client information and keep a written information security plan.\n\n**Notify the FTC no later than 30 days after discovering the breach.** This is the answer. The information was unencrypted, and 650 clients is over the 500-customer threshold. The 30 days run from discovery, which for Polar was the morning after the theft.\n\n**Notify the FTC, but only if 1,000 or more clients were affected.** This names the right agency with the wrong threshold. The rule is triggered at 500 customers, not 1,000, so a breach affecting 650 clients requires notice.\n\n**Notify the IRS Office of Professional Responsibility within 10 days.** This sends the notice to the wrong place. OPR enforces Circular 230 and does not receive notices under the Safeguards Rule. The rule is the FTC's, and so is the notice.\n\nThe fact that the data included Social Security numbers and return information adds to the seriousness, but the notice duty turns on three facts: the information was unencrypted, it covered 500 or more customers, and Polar discovered the breach.",
+      "followups": [
+        "What if the laptop's data had been encrypted?",
+        "What must a written information security plan cover?",
+        "Can Polar share return information without written consent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00087.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a tax preparer's duty to safeguard client data, which comes from federal privacy law rather than from the tax rules.\n\nA tax return preparer holds exactly the kind of information identity thieves want: names, Social Security numbers, income. So federal law treats tax preparers like financial institutions, with duties to protect that information and to report when it is exposed. Three layers of rules apply to client information:\n\n| Rule | What it requires |\n|---|---|\n| §6713 and §7216 | No disclosure or use of return information without the client's written consent, except as the regulations allow |\n| Gramm-Leach-Bliley Act | Protect the security and confidentiality of client information and keep a written information security plan |\n| FTC Safeguards Rule | Notify the FTC within 30 days of discovering a breach that exposes unencrypted information about 500 or more customers |\n\nThe question tests the last row. Polar's laptop held unencrypted names, Social Security numbers, and return information for 650 clients. All three conditions are met: the data was unencrypted, 650 is at least 500, and Polar discovered the breach the next morning. Polar must notify the FTC no later than 30 days after that discovery. See [Duties to Protect Client Information](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#duties-to-protect-client-information).",
+      "followups": [
+        "Would a breach of 400 clients need FTC notice?",
+        "What exceptions let a preparer disclose return information?",
+        "What does the AICPA Code add to these duties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00087.mcq-explain-choices": 1,
+    "MCQ-REG-00087.mcq-concept": 1,
+    "MCQ-REG-00087.mcq-remember": 1
+  }
+}

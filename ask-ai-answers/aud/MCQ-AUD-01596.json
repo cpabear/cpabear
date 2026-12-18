@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01596",
+  "hash": "260435cbcbfe",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01596.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is developing an independent estimate. When the auditor, or its specialist, builds a model with its own assumptions and compares the result with management's amount, it is developing an independent estimate, either a point estimate or a range.\n\n**Developing an independent estimate.** The specialist does not work inside Grizzly's model. It selects its own cash flow projections and discount rate from market data, builds a separate model, and compares the result with Grizzly's $6,200,000. That gives the auditor an amount, independent of management's process, against which to judge the reported value.\n\n**Testing how management measured the fair value.** This approach works through Grizzly's own model: the auditor tests the method, the significant assumptions such as the discount rate and projected cash flows, and the data. It would be the answer if the specialist had evaluated Grizzly's model and assumptions rather than replacing them.\n\n**Using evidence from events after year-end.** This approach relies on later events, such as a sale of the stake, or of a comparable company, after year-end at a price that corroborates the year-end value. The specialist's model is built on conditions at the measurement date, not on a later transaction.\n\n**Testing controls over the valuation process.** Tests of controls ask whether Grizzly's process for making the estimate works as designed. Building a separate model tests the amount itself.\n\nThe $5,000,000 cost has no bearing on the approach; fair value is measured at the year-end date.",
+      "followups": [
+        "When would the auditor test management's model instead?",
+        "Why do Level 3 measurements call for attention to bias?",
+        "How does a later comparable sale corroborate fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01596.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the approaches the auditor can use to audit a fair value measurement.\n\nThe idea: fair value is an accounting estimate. The auditor cannot simply look up a Level 3 value, so it gets comfortable with the number in one of a few ways: by checking how management got there, by getting there independently, or by looking at what happened later.\n\nThe rule: under AU-C 540 (as revised by SAS 143) and, for issuers, PCAOB AS 2501, the auditor tests how management measured fair value, develops an independent estimate, or uses evidence from events after year-end. How much work is needed depends on the judgment involved, and the fair value hierarchy is a good guide to the risk. Level 3 values come from models with unobservable inputs, so the auditor tests the method, the significant assumptions, and the data, or develops its own estimate, often with a valuation specialist, and pays close attention to sensitivity and bias.\n\nApplied to Grizzly: the stake is a Level 3 measurement. The specialist sets aside Grizzly's model, builds one with assumptions drawn from market data, and compares the result with Grizzly's $6,200,000. That is an independent estimate.\n\nSee [Fair Value: Audit Considerations](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#fair-value-audit-considerations).",
+      "followups": [
+        "How does the auditor test Level 1 security prices?",
+        "What disclosures does the auditor check for Level 3 values?",
+        "Is the auditor responsible for predicting later market moves?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01596.mcq-explain-choices": 1,
+    "MCQ-AUD-01596.mcq-concept": 1
+  }
+}

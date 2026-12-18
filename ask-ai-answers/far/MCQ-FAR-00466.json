@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00466",
+  "hash": "e725ae13efb9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00466.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000; $200,000. The land is remeasured to fair value on the declaration date, with the gain in income, and the dividend is then recorded at that fair value.\n\n**$0; $140,000.** This records the dividend at the land's carrying amount and skips the remeasurement. A property dividend is measured at the fair value of the asset distributed, so the land is first written up to $200,000.\n\n**$0; $200,000.** This records the dividend at fair value but keeps the $60,000 increase out of income, as if it were part of the transaction with owners. The remeasurement of the land is a separate event, and its gain is reported in income. Only the distribution itself is a transaction with owners.\n\n**$60,000; $140,000.** This recognizes the gain but records the dividend at the old carrying amount. Once the land is remeasured, its carrying amount is $200,000, and the dividend is recorded at that amount.\n\n**$60,000; $200,000.** This is the answer. The gain is $200,000 - $140,000 = $60,000, and retained earnings is debited for the $200,000 fair value.\n\n```journal\nNov 1, Year 2\nDr. Land[a] 60,000\nCr. Gain on Appreciation of Land[g] 60,000\n```\n\n```journal\nNov 1, Year 2\nDr. Retained Earnings[e] 200,000\nCr. Property Dividends Payable[l] 200,000\n```",
+      "followups": [
+        "What if the land's fair value were below carrying amount?",
+        "What entry does Kodiak make on January 15, Year 3?",
+        "What is the net effect on retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00466.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests property dividends: dividends paid with noncash assets instead of cash.\n\nThe idea: giving away land is economically like selling it at fair value and paying the cash out as a dividend. So the company first recognizes the gain or loss it would have had on a sale, then records the dividend at what the stockholders actually receive, the asset's fair value.\n\nThe rule has two steps, both on the declaration date:\n\n1. **Remeasure the asset to fair value,** with the gain or loss recognized in income.\n2. **Record the dividend at fair value,** debiting retained earnings and crediting Property Dividends Payable, a liability.\n\nOn the distribution date, Property Dividends Payable is debited and the asset credited.\n\nFor Kodiak:\n\n| Step | Amount | Where it goes |\n|---|---:|---|\n| Write the land up: $200,000 - $140,000 | $60,000 | Gain in Year 2 income |\n| Record the dividend at fair value | $200,000 | Debit to retained earnings |\n\nRetained earnings falls by a net $140,000, the land's old carrying amount, once the gain closes into it. But the gain and the dividend are reported separately: the income statement shows $60,000 of gain, and the dividend is $200,000. That is why the answer is $60,000; $200,000. See [Property Dividends](/far/equity/stockholders-equity#property-dividends).",
+      "followups": [
+        "Why is the remeasurement gain reported in income?",
+        "Is the property dividends payable a liability before distribution?",
+        "How does a property dividend differ from a stock dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00466.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remeasure the land on the declaration date.** $200,000 fair value - $140,000 carrying amount = $60,000 gain, reported in Year 2 income.\n2. **Record the dividend at fair value.** Debit retained earnings and credit Property Dividends Payable for $200,000.\n3. **Answer in the order asked.** The question says \"respectively,\" so the gain comes first, then the debit to retained earnings: $60,000; $200,000.\n\nThe answer is $60,000; $200,000.\n\nOn the exam, work property dividends in two steps, both on the declaration date: remeasure the asset, then record the dividend at fair value. The distribution date in Year 3 only removes the land and the liability.",
+      "followups": [
+        "Does it matter that the land was held as an investment?",
+        "Which date is used to measure fair value?",
+        "How does the dividend appear in the Year 2 balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00466.mcq-explain-choices": 1,
+    "MCQ-FAR-00466.mcq-concept": 1,
+    "MCQ-FAR-00466.mcq-steps": 1
+  }
+}

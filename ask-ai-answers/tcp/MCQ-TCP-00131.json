@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00131",
+  "hash": "89d20c380f1a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00131.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. Passive income and losses are netted first, so the $8,000 of Kodiak income absorbs part of the rental loss, and the allowance, $10,000 at Reese's MAGI, covers $10,000 of the $18,000 that remains.\n\n**$0.** This assumes the allowance is lost when there is passive income. Passive income is netted first, and the allowance then applies to the net passive loss that remains.\n\n**$2,000.** This reduces the $10,000 allowance by the $8,000 of passive income: $10,000 - $8,000 = $2,000. Passive income absorbs part of the rental loss, but it does not shrink the allowance itself.\n\n**$8,000.** This is the part of the loss that offsets the Kodiak income, which is passive income, not nonpassive. The allowance then lets more of the loss offset nonpassive income.\n\n**$10,000.** This is the answer. The allowance is $25,000 - 50% × ($130,000 - $100,000) = $25,000 - $15,000 = $10,000. Net passive loss: $26,000 - $8,000 = $18,000, all from the rental. The allowance covers $10,000 of it against nonpassive income, and $18,000 - $10,000 = $8,000 stays suspended.\n\nIn all, Reese uses $18,000 of the rental loss in 2026: $8,000 against the partnership income and $10,000 against wages and other nonpassive income.",
+      "followups": [
+        "What if Kodiak had allocated a loss instead of income?",
+        "What if Reese's MAGI were $100,000?",
+        "Could Reese use the allowance for a limited partnership rental?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00131.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the $25,000 allowance interacts with passive income. The order matters, and it is easy to get backward.\n\nIn plain English, passive income gets the first chance to absorb passive losses. The allowance is a backstop for what is left: it lets rental losses that passive income could not absorb offset wages and other nonpassive income.\n\nThe rule: the year's passive income and losses are netted first. The allowance then covers what is left of the losses from rentals in which the taxpayer actively participates, up to the phased-out amount. Passive income uses up rental losses before the allowance does, but it does not reduce the allowance itself.\n\nAt $130,000 of MAGI, Reese's allowance is $25,000 - 50% × $30,000 = $10,000.\n\n| Reese | Amount |\n|---|---:|\n| Rental loss | ($26,000) |\n| Kodiak income (passive) | 8,000 |\n| Net passive loss | ($18,000) |\n| Covered by the allowance | 10,000 |\n| Suspended | ($8,000) |\n\nReese deducts $10,000 against nonpassive income, the answer. Counting the netting, $18,000 of the rental loss is used in 2026, and $8,000 carries forward. See [Limits on the $25,000 Allowance](/tcp/passive-activity-and-at-risk-loss-limitations/#limits-on-the-25000-allowance).",
+      "followups": [
+        "Why doesn't passive income reduce the allowance?",
+        "What if Reese had $20,000 of passive income?",
+        "What happens to the allowance at $150,000 of MAGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00131.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the allowance.** MAGI over $100,000: $130,000 - $100,000 = $30,000. Reduction: 50% × $30,000 = $15,000. Allowance: $25,000 - $15,000 = $10,000.\n2. **Net the passive basket.** Rental loss $26,000 - Kodiak income $8,000 = $18,000 net passive loss, all from the rental.\n3. **Apply the allowance to the net loss.** The lesser of $10,000 and $18,000: $10,000 offsets nonpassive income.\n4. **Suspend the rest.** $18,000 - $10,000 = $8,000 carries forward.\n5. **Check the total.** $8,000 against passive income + $10,000 against nonpassive income + $8,000 suspended = $26,000, the whole loss.\n\nAnswer: $10,000.\n\nOn the exam, net passive income first, then apply the allowance. Never subtract passive income from the allowance.",
+      "followups": [
+        "What if Reese's MAGI were $155,000?",
+        "What if the Kodiak income were $16,000?",
+        "Is the suspended $8,000 still tied to the rental house?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00131.mcq-explain-choices": 1,
+    "MCQ-TCP-00131.mcq-concept": 1,
+    "MCQ-TCP-00131.mcq-steps": 1
+  }
+}

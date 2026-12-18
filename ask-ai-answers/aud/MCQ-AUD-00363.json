@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00363",
+  "hash": "015d0316a6e9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00363.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the provider's relevant controls and the Panda controls that complement them. When part of a process runs at a service organization, the auditor's understanding covers both sides of the work.\n\n**Only Panda's own controls.** The provider maintains pay rates, calculates pay and withholdings, and issues payments, so most of the processing behind payroll expense happens there. Controls at a service organization that processes the entity's transactions are part of the entity's system of internal control for the audit. The auditor cannot leave them out because they sit in another company.\n\n**Only the provider's controls.** Outsourcing the processing does not outsource every control. The provider's controls usually assume that Panda performs complementary controls of its own, such as approving pay rate changes and reviewing the payroll registers. If Panda skips them, the provider can process payroll exactly as designed and still pay the wrong rates.\n\n**The provider's relevant controls and the Panda controls that complement them.** This is the answer. Payroll expense is a significant class of transactions, so the auditor follows the payroll process wherever it runs: the provider's controls over the transactions, usually through a SOC 1 report, and the complementary user entity controls the provider assumes Panda performs.\n\n**Only the provider's security controls described in its SOC 2 report.** A SOC 2 report addresses the Trust Services Criteria, not financial reporting. The auditor needs the controls over payroll transactions, usually from a SOC 1 report, plus Panda's complementary controls.",
+      "followups": [
+        "What are complementary user entity controls?",
+        "Why is a SOC 1 report the usual source here?",
+        "What if Panda never reviews its payroll registers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00363.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how far the auditor's understanding of a process reaches when part of it is outsourced.\n\nThe auditor starts from the significant classes of transactions and asks which process creates them and which systems handle the data. Panda's payroll expense is significant, and the process that creates it runs mostly at the provider: pay rates sit in the provider's records, and the provider calculates pay and withholdings and issues the payments. The process does not stop at Panda's door, so the understanding does not stop there either.\n\nThe rule: when part of a process runs at a service organization, the understanding includes the provider's relevant controls and the user entity controls that complement them. The two halves are designed to work together.\n\n| Side | Examples | Usual source |\n|---|---|---|\n| Service organization | Controls over calculating pay and withholdings and issuing payments | A SOC 1 report |\n| Panda, the user entity | Approving pay rate changes, reviewing payroll registers | The auditor's understanding of Panda's own controls |\n\nA SOC 2 report covers the Trust Services Criteria rather than financial reporting, so it is not where the payroll processing controls are found. And the provider's controls alone are not enough, because they assume Panda does its part. So the understanding includes both. See [From Significant Accounts to Processes](/aud/internal-control/business-processes-and-walkthroughs#from-significant-accounts-to-processes).",
+      "followups": [
+        "Which systems usually support the payroll process?",
+        "How does the auditor pick which processes to understand?",
+        "Does outsourcing payroll change what could go wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00363.mcq-explain-choices": 1,
+    "MCQ-AUD-00363.mcq-concept": 1,
+    "MCQ-AUD-00363.mcq-remember": 1
+  }
+}

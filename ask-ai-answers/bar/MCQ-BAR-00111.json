@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00111",
+  "hash": "ad6baf9bc792",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00111.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a maker of many products in batches of 20 to 20,000 units. ABC earns its cost when products consume activities in proportions that differ from their volumes, and very different batch sizes guarantee that.\n\n**A bottler that makes one soft drink in a continuous process.** With one product, all overhead belongs to that product however it is spread, so ABC would add cost without changing the answer.\n\n**A plant whose overhead is a small share of manufacturing cost.** When overhead is a small part of cost, assigning it more precisely changes product costs very little, so ABC may not earn back the cost of designing and running it.\n\n**A plant whose products use every activity in proportion to volume.** If every product consumes every activity in proportion to its volume, a volume-based rate already assigns overhead the way ABC would.\n\n**A maker of many products in batches of 20 to 20,000 units.** This is the answer. A batch of 20 needs a setup just as a batch of 20,000 does, so the small-batch products cause far more setups and other batch-level activities per unit than their volumes suggest. A single volume-based rate undercosts them and overcosts the large-batch products, which is the distortion ABC corrects.",
+      "followups": [
+        "What symptom suggests a company's product costs are distorted?",
+        "Does ABC work for service firms too?",
+        "Why does ABC cost more to run than one rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00111.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when activity-based costing is worth what it costs. ABC is more expensive to design and run than a single plantwide rate: someone has to define the activities, track the drivers, and update the rates. It pays off only when it changes product costs enough to change decisions.\n\nThe chapter names three conditions:\n\n- **Overhead is a large share of total cost.** Otherwise, more precise overhead barely moves product costs.\n- **Products differ** in batch sizes, complexity, or the support they need, so they consume activities in proportions that differ from their volumes.\n- **Decisions rest on product cost:** pricing, product mix, or outsourcing.\n\nThe second condition is the heart of it. If every product used every activity in proportion to its volume, a volume-based rate and ABC would assign the same costs. The maker of many products in batches of 20 to 20,000 is the opposite case: a batch of 20 and a batch of 20,000 need the same setup, so the small batches cause far more batch-level cost per unit than a volume-based rate charges them.\n\nEach wrong choice fails a condition. The bottler has one product, so there is nothing to misallocate between products. The plant with small overhead fails the first condition, and the plant whose products use activities in proportion to volume fails the second. See [When ABC Is Worth It](/bar/business-analysis-historical/activity-based-and-variable-costing#when-abc-is-worth-it).",
+      "followups": [
+        "What is the telltale symptom of distorted product costs?",
+        "Can ABC results mislead a keep-or-drop decision?",
+        "How does ABC treat facility-level costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00111.mcq-explain-choices": 1,
+    "MCQ-BAR-00111.mcq-concept": 1,
+    "MCQ-BAR-00111.mcq-remember": 1
+  }
+}

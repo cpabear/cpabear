@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00250",
+  "hash": "769a8a994a63",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00250.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that each added order shipped is associated with about $3.20 of added cost. Read each coefficient together with its t statistic or p-value, and read each fit statistic for what it measures.\n\n**The model explains 90% of the variation.** 0.900 is Multiple R, the square root of R Square. The share of the variation the model explains is R Square, 0.810, or 81%.\n\n**Each added temporary worker raises cost by about $150.** The coefficient is 150, but its t statistic is only 0.50 and its p-value 0.620, far above 0.05. The data give no reason to think temporary workers affect shipping cost at all, so the coefficient should not be read as an effect.\n\n**Adding more drivers would improve the model.** R Square rises whenever a variable is added, even one that is pure noise, because the model bends to fit the sample. Adjusted R Square and the p-values are the tests of whether a variable belongs.\n\n**Each added order is associated with about $3.20 of cost.** This is the answer. The orders coefficient is 3.20, with a t of 3.20 ÷ 0.40 = 8.00 and a p-value below 0.001, so it is significant. It measures the change in monthly cost for each added order with package weight and temporary workers held constant.",
+      "followups": [
+        "What does the standard error of 4,200 tell Sun Bear?",
+        "Should Sun Bear drop temporary workers from the model?",
+        "How is each t statistic computed from this output?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00250.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to read a multiple regression output, the way an exam exhibit shows it.\n\nThe idea: the output has two parts. The regression statistics say how well the model fits as a whole. The coefficient table says what each driver contributes and whether the data support it.\n\n| Item | What it means | Sun Bear's output |\n|---|---|---|\n| Multiple R | Square root of R Square | 0.900 |\n| R Square | Share of the variation in cost the model explains | 0.810, or 81% |\n| Adjusted R Square | R Square with a penalty for each variable; use it to compare models | 0.792 |\n| Standard Error | Typical size of a prediction miss | About $4,200 |\n| Coefficient | Change in cost for a one-unit change in the driver, others held constant | $3.20 per order |\n| t Stat and P-value | Significant if t is above about 2 or p is below 0.05 | Orders: 8.00 and 0.000 |\n\nApplying it: orders shipped (p = 0.000) and package weight (p = 0.001) are significant drivers; temporary workers (p = 0.620) are not, so their coefficient of 150 says nothing reliable. The orders coefficient means each added order is associated with about $3.20 more monthly cost, holding the other drivers constant. That is the conclusion the output supports. The 90% reading confuses Multiple R with R Square, and the claim that more drivers would help mistakes a rising R Square for a better model. See [Reading Regression Output](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output).",
+      "followups": [
+        "What does the intercept of 12,500 mean here?",
+        "Why use adjusted R Square to compare models?",
+        "How would I predict one warehouse's cost from this output?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00250.mcq-explain-choices": 1,
+    "MCQ-BAR-00250.mcq-concept": 1,
+    "MCQ-BAR-00250.mcq-remember": 1
+  }
+}

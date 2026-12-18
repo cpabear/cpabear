@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00572",
+  "hash": "b9b2ed85d0d4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00572.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,200. The land's recognized built-in gain is its $120,000 built-in gain at conversion, which fits under both the NUBIG left and the taxable income limit, so the tax is 21% × $120,000 = $25,200.\n\n**$6,300.** This is 21% × $30,000, the land's appreciation after conversion: $350,000 sale price - $320,000 FMV at conversion. That is exactly the part of the gain the tax does not reach. The built-in gain is what existed on January 1, 2024: $320,000 - $200,000 = $120,000.\n\n**$14,700.** This is 21% × $70,000: it subtracts the $50,000 recognized in 2025 from the land's own $120,000 built-in gain. Earlier recognized gain counts against the NUBIG ceiling, not against each asset's built-in gain. NUBIG left is $200,000 - $50,000 = $150,000, which is more than the land's $120,000, so it does not cut it.\n\n**$21,000.** This is 21% × $100,000: it nets the $20,000 loss on the machine against the land's $120,000. The machine was bought in 2025, after conversion, so its loss is not a recognized built-in loss. Only assets held on the first day of the first S year produce recognized built-in gain or loss.\n\n**$25,200.** This is the answer. The land's gain is $350,000 - $200,000 = $150,000, and its recognized built-in gain is the lesser of that gain or its $120,000 built-in gain at conversion. The $120,000 is within the $150,000 of NUBIG left and the $400,000 of taxable income, so the tax is 21% × $120,000 = $25,200.\n\nThe 2026 sale is in the recognition period, 2024 through 2028. After it, only $150,000 - $120,000 = $30,000 of NUBIG remains for the rest of the period.",
+      "followups": [
+        "What if the machine had been held at conversion?",
+        "How much NUBIG is left for 2027 and 2028?",
+        "What if taxable income had been only $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00572.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limits on the built-in gains tax. The tax exists so a C corporation cannot elect S status and then sell its appreciated assets free of corporate tax. It reaches only the appreciation that built up while the corporation was a C corporation, and only if that gain is recognized within the 5-year recognition period.\n\nSeveral limits work together, and the tax falls on the smallest result:\n\n| Limit | Bear's figures |\n|---|---|\n| Gain on the land | $350,000 - $200,000 = $150,000 |\n| Land's built-in gain at conversion | $320,000 - $200,000 = $120,000 |\n| NUBIG left after 2025 | $200,000 - $50,000 = $150,000 |\n| Taxable income, as a C corporation | $400,000 |\n\nThe first two set the land's recognized built-in gain: the lesser of the gain or the built-in gain at conversion, $120,000. The $30,000 of appreciation after conversion is S corporation gain that passes through once. NUBIG is an overall ceiling for the whole period, so the $50,000 recognized in 2025 uses up part of NUBIG; it does not shrink the land's own built-in gain. Taxable income is an annual limit, and at $400,000 it does not bind.\n\nOnly assets held at conversion count, so the loss on the machine bought in 2025 offsets nothing. The tax is 21% × $120,000 = $25,200. See [How the Tax Works](/tcp/entity-tax-planning/tax-planning-for-s-corporations#how-the-tax-works).",
+      "followups": [
+        "Why does NUBIG net every asset, losses included?",
+        "Do the shareholders report the full $150,000 gain?",
+        "What happens to built-in gain the taxable income limit blocks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00572.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the recognition period.** Bear converted January 1, 2024, so the period runs through 2028. The 2026 sale is inside it.\n2. **Compute the gain on the land.** $350,000 - $200,000 = $150,000.\n3. **Compute the land's built-in gain at conversion.** $320,000 - $200,000 = $120,000.\n4. **Take the lesser.** Recognized built-in gain is the lesser of $150,000 or $120,000: $120,000. The other $30,000 is appreciation after conversion.\n5. **Ignore the machine.** It was bought in 2025, so its $20,000 loss is not a recognized built-in loss.\n6. **Check the NUBIG ceiling.** $200,000 - $50,000 recognized in 2025 = $150,000 left. $120,000 fits.\n7. **Check the taxable income limit.** $400,000 is more than $120,000, so it does not bind.\n8. **Apply the rate.** 21% × $120,000 = $25,200.\n\nAnswer: $25,200.\n\nTest each asset's own limit first, then the NUBIG ceiling. Earlier years' gains reduce the ceiling, never an asset's built-in gain.",
+      "followups": [
+        "What if the land had sold for $300,000?",
+        "What if Bear had recognized $100,000 in 2025?",
+        "Would the tax apply if Bear sold the land in 2029?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00572.mcq-explain-choices": 1,
+    "MCQ-TCP-00572.mcq-concept": 1,
+    "MCQ-TCP-00572.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00602",
+  "hash": "abb81be177f9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00602.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000; $0. The $7,000 went directly from Vera's IRA to a public charity, and she is over 70½, so it is a qualified charitable distribution (QCD): excluded from gross income, and for that reason not deductible.\n\n**$11,000; $0.** This is the answer. The taxable IRA distribution is $18,000 - $7,000 = $11,000. The return reports $18,000 as the gross distribution and $11,000 as the taxable amount, with \"QCD\" noted, and Schedule A drops the $7,000.\n\n**$11,000; $7,000.** This excludes the QCD and also deducts it. The price of the exclusion is that the gift is not also deductible as a charitable contribution, so claiming both counts the same $7,000 twice.\n\n**$18,000; $0.** This denies the deduction but misses the exclusion, taxing the whole distribution as box 2a shows it. Custodians often report the whole distribution as taxable; the return, not the form, applies the exclusion.\n\n**$18,000; $7,000.** This is the draft's treatment: tax the distribution, then deduct the gift. The QCD exclusion is not optional. The $7,000 is left out of income, and no deduction is allowed for it.\n\nExcluding beats deducting for Vera even though she itemizes. The exclusion lowers her AGI by $7,000, which also lowers her medical and charitable floors, while a deduction would leave AGI where it was.",
+      "followups": [
+        "Does the $7,000 count toward Vera's required minimum distribution?",
+        "What if Vera had received the cash and written a check?",
+        "Could Vera make a QCD to a donor-advised fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00602.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the qualified charitable distribution. An IRA owner who is 70½ or older can have the custodian pay part of a distribution straight to a charity. That part is excluded from gross income, up to an annual limit, and it counts toward the owner's required minimum distribution. The price of the exclusion is that the gift is not also deductible.\n\nVera's transfer meets every condition: she is 74, the money comes from a traditional IRA, the custodian paid it directly, and Polar University is a public charity. So:\n\n| Line | Draft | Corrected |\n|---|---:|---:|\n| Gross IRA distribution | $18,000 | $18,000 |\n| Taxable IRA distribution | 18,000 | 11,000 |\n| Charitable deduction for the $7,000 | 7,000 | 0 |\n\nHer Form 1099-R shows all $18,000 as taxable in box 2a, because the custodian reports the whole distribution. The return reports the gross distribution, leaves the QCD out of the taxable amount, and notes \"QCD\" beside it, as the Form 1040 instructions direct.\n\nFor an owner who itemizes, the exclusion is usually worth more than the deduction because it keeps AGI lower, and AGI drives the medical and charitable floors and the taxation of Social Security benefits. Vera's AGI falls by $7,000. See [Qualified Charitable Distributions](/reg/taxation-of-individuals/how-to-review-form-1040#qualified-charitable-distributions).",
+      "followups": [
+        "Which charities cannot receive a QCD?",
+        "Can a QCD come from a 401(k) plan?",
+        "What is the annual limit on QCDs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00602.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the transfer.** Vera is 74, so 70½ or older. The money comes from a traditional IRA. The custodian sent it directly to the charity, and Polar University is a public charity. It is a QCD.\n2. **Find the taxable distribution.** $18,000 gross, less the $7,000 QCD: $18,000 - $7,000 = $11,000. Her IRA holds no basis, so the rest is fully taxable.\n3. **Remove the deduction.** An amount excluded as a QCD cannot also be deducted, so the charitable deduction for the $7,000 is $0.\n4. **Fix the lines.** Report $18,000 as the gross distribution and $11,000 as the taxable amount, noting \"QCD,\" and take the $7,000 off Schedule A.\n5. **Answer in the order asked.** $11,000; $0.\n\nBox 2a does not settle the taxable amount here. The custodian showed all $18,000 as taxable, but the exclusion is applied on the return.\n\nOn the exam, when money moves from an IRA to a charity, check the conditions (age, an IRA, a direct transfer, a public charity) before deciding anything about Schedule A.",
+      "followups": [
+        "How much does the correction lower Vera's AGI?",
+        "What if Vera were 69 instead of 74?",
+        "Why does the custodian report all $18,000 as taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00602.mcq-explain-choices": 1,
+    "MCQ-REG-00602.mcq-concept": 1,
+    "MCQ-REG-00602.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00593",
+  "hash": "2c1c25e49e79",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00593.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Birch & Burrow audited the subsidiary's statements under GAAS and issued an unrestricted report. Making reference is a choice, available only when conditions are met. Generally, the referred-to auditor must have audited the component's financial statements under GAAS or PCAOB standards and issued a report that is not restricted, and the component's statements must use the same financial reporting framework as the group, or the group auditor must evaluate the adjustments.\n\n**Reviewed the statements under SSARS and issued a review report.** Making reference requires an audit of the component's financial statements. A review provides only limited assurance, so the group auditor cannot rest part of its opinion on it.\n\n**Audit report restricted to use by the subsidiary's lender.** The referred-to auditor's report must not be restricted, so a report limited to the lender cannot support making reference.\n\n**Audited under GAAS and issued an unrestricted report.** This is the answer. Every condition is met: an audit of the component's statements under GAAS, an unrestricted report, the same framework as the group, and a satisfactory evaluation of the firm's competence and independence.\n\n**Audited IFRS statements, with no one evaluating the adjustments to U.S. GAAP.** The component must use the same framework as the group, or the group auditor must evaluate the adjustments. Neither is true here.\n\nWhen a condition fails, the partner cannot make reference and would instead be involved in the work on the component.",
+      "followups": [
+        "If Birch & Burrow is not named, what does the report say?",
+        "Must the group auditor still evaluate a referred-to auditor?",
+        "What if the subsidiary used IFRS and the adjustments were evaluated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00593.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the conditions for making reference to a referred-to auditor in a group audit.\n\nMaking reference means the group auditor's report says that part of the group was audited by another auditor and gives the size of that part, and the opinion on that part rests on the other auditor's report. It is the one way to divide responsibility for the opinion, so it is allowed only when the other auditor's work can bear that weight. Generally:\n\n1. The referred-to auditor audited the component's financial statements under GAAS or PCAOB standards.\n2. Its report is not restricted.\n3. The component's statements use the same financial reporting framework as the group, or the group auditor evaluates the adjustments.\n\nEven then, the group auditor evaluates the referred-to auditor's competence and independence. And making reference is always a choice, never an obligation: if a condition fails, or the partner prefers, the partner is involved in the work on the component instead.\n\n| Birch & Burrow's work | Condition that fails |\n|---|---|\n| Review under SSARS | Not an audit |\n| Audit report restricted to the lender | Restricted report |\n| Audit of IFRS statements, adjustments not evaluated | Different framework, not evaluated |\n| Audit under GAAS, unrestricted report | None |\n\nApplied to Grizzly: the partner has already evaluated Birch & Burrow's competence and independence, and the group reports under U.S. GAAP. Only the audit under GAAS with an unrestricted report meets every condition, so that is the situation in which the partner may make reference. See [Two Ways to Work With Another Auditor](/aud/audit-evidence-and-procedures/using-the-work-of-others#two-ways-to-work-with-another-auditor).",
+      "followups": [
+        "How does the report describe the referred-to auditor's part?",
+        "Is making reference ever required?",
+        "Can an issuer's auditor divide responsibility the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00593.mcq-explain-choices": 1,
+    "MCQ-AUD-00593.mcq-concept": 1,
+    "MCQ-AUD-00593.mcq-remember": 1
+  }
+}

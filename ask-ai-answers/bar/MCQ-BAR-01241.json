@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01241",
+  "hash": "4d4d1051a6fd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01241.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $278,000: the Year 3 appropriation less expenditures of $72,000 + $2,600,000 = $2,672,000 and outstanding encumbrances of $50,000, $3,000,000 - $2,672,000 - $50,000 = $278,000.\n\n**$278,000.** This is the answer. Because Year 2 appropriations lapsed, the sweeper order was closed at the end of Year 2 and re-established against the Year 3 appropriation. When the sweeper arrived, the city reversed the $70,000 encumbrance and recorded a $72,000 expenditure, so the sweeper uses $72,000 of Year 3 authority. The $50,000 of Year 3 orders still open also ties up authority.\n\n**$280,000.** This charges the sweeper at its $70,000 estimate: $3,000,000 - $70,000 - $2,600,000 - $50,000 = $280,000. The expenditure is the $72,000 invoice, so the sweeper uses $2,000 more of the appropriation than was set aside.\n\n**$328,000.** This leaves out the $50,000 of Year 3 purchase orders still open: $3,000,000 - $2,672,000 = $328,000. Open orders tie up part of the appropriation even though they are not yet expenditures.\n\n**$350,000.** This charges the sweeper to Year 2: $3,000,000 - $2,600,000 - $50,000 = $350,000. Because appropriations lapsed, the order was re-established against the Year 3 appropriation, and the sweeper's cost uses that appropriation, in the year it arrived.",
+      "followups": [
+        "What if Year 2 appropriations had not lapsed?",
+        "How is the $50,000 of open orders reported at year-end?",
+        "What entries record the sweeper's arrival?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01241.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines lapsing appropriations with the available appropriation formula.\n\nThe idea: when appropriations lapse, an open order at year-end loses its spending authority. If the government still wants the goods, it carries the order into the new year by re-establishing the encumbrance against the new year's appropriation. From then on, the order is part of the new year's budget like any other: when the goods arrive, the encumbrance comes off at the estimate and the expenditure goes on at the actual cost.\n\nThe rule:\n\n$$\\text{Available Appropriation} = \\text{Appropriations} - \\text{Expenditures} - \\text{Outstanding Encumbrances}$$\n\nThe encumbrance is reversed at its estimated amount, and the expenditure is recorded at the actual invoice. Any difference simply uses more or less of the appropriation.\n\n| Item | Amount |\n|---|--:|\n| Year 3 appropriation | $3,000,000 |\n| Less: sweeper, at the $72,000 invoice | (72,000) |\n| Less: other Year 3 expenditures | (2,600,000) |\n| Less: Year 3 orders still open | (50,000) |\n| Available at the end of Year 3 | $278,000 |\n\nThe sweeper's $70,000 encumbrance is gone by year-end, replaced by the $72,000 expenditure, so it appears only once, at the invoice amount. See [Outstanding Encumbrances](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#outstanding-encumbrances).",
+      "followups": [
+        "What entries re-establish the sweeper order in Year 3?",
+        "How is the sweeper reported in the Year 2 statements?",
+        "Is the $50,000 of open orders a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01241.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Place the sweeper in Year 3.** Year 2 appropriations lapsed, so the order was re-established against the Year 3 appropriation of $3,000,000.\n2. **Record the sweeper at actual.** The encumbrance comes off at $70,000, and the expenditure is the $72,000 invoice.\n3. **Total Year 3 expenditures.** $72,000 + $2,600,000 = $2,672,000.\n4. **Find outstanding encumbrances.** The sweeper's encumbrance was reversed when it arrived, so only the $50,000 of Year 3 orders remains.\n5. **Compute what is available.** $3,000,000 - $2,672,000 - $50,000 = $278,000.\n\nThe answer is $278,000.\n\nOn the exam, a re-established encumbrance belongs to the new year's appropriation. Treat it like any order issued that year: estimate off, actual on.",
+      "followups": [
+        "What if the sweeper's invoice had been $65,000?",
+        "What if other expenditures had reached $2,900,000?",
+        "Why isn't the encumbrance reversed at $72,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01241.mcq-explain-choices": 1,
+    "MCQ-BAR-01241.mcq-concept": 1,
+    "MCQ-BAR-01241.mcq-steps": 1
+  }
+}

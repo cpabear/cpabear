@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00247",
+  "hash": "4cd68369a108",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00247.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. The group's loss is measured as a whole, then allocated only to its long-lived assets, in proportion to their carrying amounts.\n\nThe group's carrying amount is $50,000 + $150,000 + $600,000 + $1,200,000 = $2,000,000. Undiscounted cash flows of $1,700,000 are less than that, so the group is impaired, and the loss is $2,000,000 - $1,550,000 = $450,000.\n\n**$100,000.** This allocates the $300,000 shortfall of undiscounted cash flows ($2,000,000 - $1,700,000) instead of the loss: $300,000 × 600/1,800. That shortfall only shows that the group is impaired; the loss is measured with fair value.\n\n**$135,000.** This spreads the $450,000 over all $2,000,000 of the group's assets: $450,000 × 600/2,000. The receivables and inventory are measured under their own standards and absorb none of the loss. Only the long-lived assets do.\n\n**$150,000.** This is the answer. The equipment and building total $600,000 + $1,200,000 = $1,800,000, and the equipment's share is 600/1,800, or one-third: $450,000 × 1/3 = $150,000. The building takes the other $300,000.\n\n**$225,000.** This splits the $450,000 equally between the equipment and the building. The loss is allocated pro rata by carrying amounts, and the building's carrying amount is twice the equipment's.\n\nNeither the equipment's nor the building's fair value can be determined without undue cost and effort, so the fair value limit does not come into play.",
+      "followups": [
+        "What if the equipment's fair value were known to be $500,000?",
+        "Why don't receivables and inventory absorb the loss?",
+        "What is an asset group, exactly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00247.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an impairment loss is **allocated within an asset group**. The idea: when assets produce cash flows only together, like the equipment and building of one plant, the test is run on the group, the lowest level at which cash flows are largely independent of other assets' cash flows. The loss is measured for the group, then spread over its assets.\n\nThe chapter gives three rules for spreading it:\n\n1. Only the group's **long-lived assets** absorb the loss. Current assets such as receivables and inventory are measured under their own standards first and are not written down by the test.\n2. The loss is allocated **pro rata by relative carrying amounts**.\n3. No asset goes **below its own fair value** when that fair value can be determined without undue cost and effort.\n\nFor Kodiak, the group fails the recoverability test ($1,700,000 of undiscounted cash flows against a $2,000,000 carrying amount), and the loss is $2,000,000 - $1,550,000 = $450,000:\n\n| Asset | Carrying amount | Share | Loss |\n|---|---:|---:|---:|\n| Equipment | $600,000 | 1/3 | $150,000 |\n| Building | $1,200,000 | 2/3 | $300,000 |\n| Total | $1,800,000 | | $450,000 |\n\nThe third rule does not apply, because neither asset's fair value can be determined without undue cost and effort. So the equipment takes $150,000. See [Allocating an Impairment Loss to an Asset Group](/far/assets/property-plant-and-equipment#allocating-an-impairment-loss-to-an-asset-group).",
+      "followups": [
+        "How does the fair value limit change an allocation?",
+        "What are the equipment and building carried at afterward?",
+        "Why is the test applied to the whole plant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00247.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the group's carrying amount.** $50,000 + $150,000 + $600,000 + $1,200,000 = $2,000,000.\n2. **Test recoverability.** $1,700,000 of undiscounted cash flows is less than $2,000,000, so the group is impaired.\n3. **Measure the loss.** $2,000,000 - $1,550,000 fair value = $450,000.\n4. **Pick the assets that absorb it.** Only the long-lived ones: equipment $600,000 and building $1,200,000, a total of $1,800,000.\n5. **Allocate by carrying amount.** Equipment: $450,000 × $600,000 / $1,800,000 = $150,000. Building: $450,000 × $1,200,000 / $1,800,000 = $300,000.\n6. **Check the fair value limit.** Neither fair value can be determined without undue cost and effort, so nothing is reallocated.\n\nThe answer is $150,000.\n\nOn the exam, measure the loss with the whole group, current assets included, but allocate it only over the long-lived assets.",
+      "followups": [
+        "What if the group's fair value were $1,900,000?",
+        "What journal entry records the allocated losses?",
+        "Why are current assets in the test but not the allocation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00247.mcq-explain-choices": 1,
+    "MCQ-FAR-00247.mcq-concept": 1,
+    "MCQ-FAR-00247.mcq-steps": 1
+  }
+}

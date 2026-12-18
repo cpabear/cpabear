@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00781",
+  "hash": "680081cf4755",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00781.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000; $0. Morgan owns 60% of Kodiak Partners, so she and the partnership are related under §707(b). The gain on Parcel A is ordinary because the land will not be a capital asset in Morgan's hands, and the loss on Parcel B is disallowed.\n\n**$0; $0.** This disallows the loss but treats Parcel A's $150,000 gain as capital gain because the land was an investment to the partnership. Under §707(b), the character depends on what the property is in the buyer's hands, and Morgan will subdivide it and sell lots to customers.\n\n**$0; $40,000.** This treats Morgan as an unrelated buyer: the gain stays capital, and the loss on Parcel B is deducted. A partner who owns more than 50% of the capital or profits is related to the partnership.\n\n**$150,000; $0.** This is the answer. Parcel A's gain is $250,000 - $100,000 = $150,000, ordinary income because Morgan will hold the land for sale to customers. Parcel B's loss is $100,000 - $140,000 = ($40,000), disallowed on a sale to a more-than-50% partner.\n\n**$150,000; $40,000.** This makes the gain ordinary but deducts the loss. Both §707(b) rules apply to the same buyer, and a loss on a sale between a partnership and a more-than-50% partner is disallowed.\n\nSelling at fair market value does not save the loss. The rule applies whatever the price.",
+      "followups": [
+        "What is Morgan's basis in Parcel B?",
+        "What if Morgan owned exactly 50% of Kodiak?",
+        "Can Morgan use the disallowed loss on a later sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00781.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests §707(b), which carries the related party idea over to partnerships with two separate rules.\n\nIn plain English, a controlling partner and her partnership are close enough that the Code will not let them create a deductible loss, or turn ordinary income into capital gain, by moving property between themselves.\n\nWhen a partner owns more than 50% of the partnership's capital or profits, directly or constructively:\n\n| Sale between them | Result |\n|---|---|\n| At a loss | The loss is disallowed |\n| At a gain, on property that is not a capital asset in the buyer's hands | The gain is ordinary income |\n\nThe character test looks forward, to the buyer, not back to how the seller held the property.\n\nApplied to Kodiak and Morgan, who owns 60%:\n\n- **Parcel A:** $250,000 - $100,000 = $150,000 gain. Morgan will subdivide the land into lots for customers, so it is not a capital asset in her hands, and the gain is ordinary.\n- **Parcel B:** $100,000 - $140,000 = $40,000 loss, disallowed. Morgan's basis is her $100,000 cost, and if she later sells at a gain, the disallowed loss can reduce it, as under §267.\n\nSo Kodiak has $150,000 of ordinary income and no deductible loss. See [IRC §707(b): Partnerships](/tcp/property-transactions/related-party-transactions#irc-707b-partnerships).",
+      "followups": [
+        "Does §707(b) apply between two commonly owned partnerships?",
+        "Is ownership measured by capital or by profits?",
+        "Would §1239 apply if Kodiak sold Morgan a building?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00781.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the relationship.** Morgan owns 60% of Kodiak's capital and profits, more than 50%, so both sales fall under §707(b).\n2. **Compute the result on Parcel A.** $250,000 - $100,000 = $150,000 gain.\n3. **Classify Parcel A's gain by the buyer's use.** Morgan will subdivide the land and sell lots to customers, so it is not a capital asset in her hands. The $150,000 is ordinary income, even though the land was an investment to Kodiak.\n4. **Compute the result on Parcel B.** $100,000 - $140,000 = ($40,000).\n5. **Apply the loss rule.** A loss on a sale between a partnership and a more-than-50% partner is disallowed, so Kodiak deducts $0. Morgan takes a $100,000 cost basis.\n6. **Answer in the order asked.** Ordinary income $150,000; deductible loss $0.\n\nOn the exam, a §707(b) gain question turns on what the property will be to the buyer. The seller's purpose in holding it does not decide the character.",
+      "followups": [
+        "What if Morgan held Parcel A as an investment?",
+        "What if Morgan later sells Parcel B for $130,000?",
+        "Does the fair market value price change anything here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00781.mcq-explain-choices": 1,
+    "MCQ-TCP-00781.mcq-concept": 1,
+    "MCQ-TCP-00781.mcq-steps": 1
+  }
+}

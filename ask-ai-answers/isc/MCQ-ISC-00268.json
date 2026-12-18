@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00268",
+  "hash": "accbd69faf5b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00268.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no rows. Adding PaymentDate to `GROUP BY` makes the date part of the definition of a duplicate, and each duplicate pair was paid on two different dates.\n\n**No rows.** This is the answer. H-1001 was paid on October 5 (9001) and November 23 (9006); invoice 552 on October 12 (9002) and November 2 (9004). Grouping by date as well puts every payment in a group of its own, each with a count of 1, and `HAVING COUNT(*) > 1` drops them all.\n\n**One row, for vendor 302's invoice 552.** This is the result of the original query, which compared invoice numbers exactly and so missed payment 9006. The cleaned key would catch H-1001 too, but the dates split both pairs.\n\n**Two rows, for invoices H-1001 and 552.** This is the result of the improved query without PaymentDate. Adding the date to `GROUP BY` changes what counts as a duplicate.\n\n**Four rows, one for each payment of a duplicated invoice.** `GROUP BY` still collapses rows into groups; adding a column does not list the payments behind each group. And with the date added, no group has more than one row.\n\nThe test now reports nothing and looks clean, which is worse than an error. To show the dates, keep the grouping as it was and add `MIN(PaymentDate)` and `MAX(PaymentDate)`, or join the duplicate keys back to Payments to list each payment.",
+      "followups": [
+        "How would MIN and MAX of PaymentDate look in the query?",
+        "How do I join the duplicate keys back to Payments?",
+        "Would a self-join find the same pairs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00268.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what `GROUP BY` really does in a duplicate test: every column in it becomes part of the definition of a duplicate.\n\nA duplicate-payment query groups payments that agree on every grouping column and keeps the groups with `COUNT(*) > 1`. Group by vendor, cleaned invoice number, and amount, and a duplicate means the same invoice paid twice. Add PaymentDate, and a duplicate means the same invoice paid twice on the same day.\n\n| Grouping | Payments 9001 and 9006 | Payments 9002 and 9004 | Rows returned |\n|---|---|---|---:|\n| Vendor, cleaned invoice, amount | One group of 2 | One group of 2 | 2 |\n| Same, plus PaymentDate | October 5 and November 23: two groups of 1 | October 12 and November 2: two groups of 1 | 0 |\n\nReal duplicates are rarely paid on the same day, so the extra column empties the result, and the query returns no rows. The analyst wanted to see the dates, not to redefine the test. Aggregates such as `MIN(PaymentDate)` and `MAX(PaymentDate)` show the dates without splitting the groups. See [Example: Duplicate Payments](/isc/data-management/sql-joins-and-query-review#example-duplicate-payments).",
+      "followups": [
+        "Would grouping on REPLACE also catch H1001 without the dash?",
+        "What duplicates does the improved query still miss?",
+        "Why is a test that returns nothing a risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00268.mcq-explain-choices": 1,
+    "MCQ-ISC-00268.mcq-concept": 1,
+    "MCQ-ISC-00268.mcq-remember": 1
+  }
+}

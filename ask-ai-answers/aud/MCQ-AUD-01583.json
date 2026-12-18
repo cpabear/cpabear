@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01583",
+  "hash": "24d52ab81216",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01583.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Customer accounts with credit balances need separate treatment.\" PPS samples recorded dollars, and its weaknesses come from that design. Credit balances in a debit population are one of them.\n\n**Credit balances need separate treatment.** This is the answer. PPS lines up debit balances in a running total and picks dollars from it. A credit balance does not fit that total, so the auditor sets it aside and deals with it separately. It is a cousin of PPS's main weakness: items recorded at small amounts are unlikely to be selected, and items recorded at zero or not at all cannot be, which makes PPS poor at finding understatements.\n\n**Sample size depends on the standard deviation.** This describes classical variables sampling, whose sample size rests on an estimate of the population's variability. Not needing that estimate is one of PPS's advantages: its size depends on the recorded balance, tolerable misstatement, expected misstatement, and the confidence level.\n\n**Separate stratification step.** PPS stratifies automatically. Because each dollar is a sampling unit, a large item is more likely to be selected, and any item at least as large as the interval is certain to be.\n\n**Selection must wait for the full population.** The reverse is true. The auditor can apply the interval to transactions as they are processed, so selection can begin before the complete population is available.\n\nPPS has one more weakness worth knowing: when many misstatements exist, the allowance for sampling risk grows quickly and the result can be overly conservative.",
+      "followups": [
+        "Why can't PPS find unrecorded liabilities?",
+        "When is classical variables sampling a better choice than PPS?",
+        "What happens to PPS when many misstatements are expected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01583.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the strengths and weaknesses of PPS sampling, which both come from one design choice: each recorded dollar is a sampling unit.\n\nThe idea: because PPS picks dollars, an item's chance of selection is proportional to its recorded amount. That is a strength for large items and a weakness for small, zero, or credit balances.\n\nThe rule, as the chapter sets it out:\n\n| Advantages | Disadvantages |\n|---|---|\n| Efficient when few misstatements are expected | Small items are rarely selected and unrecorded items never are, so it is poor at finding understatements |\n| Emphasizes large items automatically, with no separate stratification | Credit balances in a debit population need separate treatment |\n| Sample size does not depend on the standard deviation | Many misstatements make the allowance for sampling risk grow quickly |\n| Selection can begin before the complete population is available | |\n\nApplied to Polar's receivables: the need to treat credit balances separately is the one disadvantage among the choices. The other three describe classical variables sampling or reverse PPS's advantages. For an overstatement concern such as the existence of receivables, PPS remains a strong choice.\n\nSee [Advantages and Disadvantages](/aud/audit-sampling/sampling-for-substantive-tests#advantages-and-disadvantages).",
+      "followups": [
+        "Why is PPS efficient when few misstatements are expected?",
+        "Why is PPS well suited to testing existence of receivables?",
+        "Which classical method works when records are unreliable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01583.mcq-explain-choices": 1,
+    "MCQ-AUD-01583.mcq-concept": 1
+  }
+}

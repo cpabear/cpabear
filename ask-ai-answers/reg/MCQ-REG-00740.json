@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00740",
+  "hash": "df1f3469bf19",
+  "answers": [
+    {
+      "id": "MCQ-REG-00740.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $32,850. Polar Ventures elected to be taxed as a C corporation, so its income is taxed twice: once at the corporate level, and again when the members receive the after-tax income as dividends.\n\n**$11,850.** This counts only the members' tax: 15% × $79,000 = $11,850. A C corporation pays its own tax on its income before it distributes anything.\n\n**$21,000.** This counts only the corporate tax: 21% × $100,000 = $21,000. The members are taxed again when the remaining income is paid to them as dividends.\n\n**$32,850.** This is the answer. The corporation pays 21% × $100,000 = $21,000, leaving $100,000 - $21,000 = $79,000 to distribute. The members pay 15% × $79,000 = $11,850 on the dividends. The total is $21,000 + $11,850 = $32,850.\n\n**$36,000.** This taxes the full $100,000 as dividends: $21,000 + (15% × $100,000) = $36,000. The members can receive only what is left after the corporate tax, $79,000.\n\nThe fact that none of the members works in the business rules out wages, which the LLC could have deducted. All $100,000 is taxed at the corporate level first.",
+      "followups": [
+        "How would the members be taxed under partnership classification?",
+        "What if Polar Ventures distributed nothing in 2026?",
+        "How would wages to a member change the total tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00740.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests double taxation, the cost of having an LLC taxed as a C corporation.\n\nA C corporation is a separate taxpayer. It pays tax on its own income at the 21% corporate rate. When it distributes what is left as dividends, the shareholders pay tax again on what they receive, so the same profit is taxed twice. An LLC taxed as a partnership, by contrast, pays no entity-level tax: its income passes through and is taxed once, on the members' own returns.\n\n| Layer | Taxed as a C corporation | Taxed as a partnership |\n|---|---|---|\n| Entity | 21% × $100,000 = $21,000 | None |\n| Owners | 15% × $79,000 = $11,850 on the dividends | Their shares of the $100,000, at their own rates |\n| Total | $32,850 | One layer of tax |\n\nPolar Ventures elected C corporation status on Form 8832, so the corporate rules apply. It pays $21,000 of corporate tax, distributes the remaining $79,000, and the members pay $11,850 on the dividends, for a total of $32,850. Had it kept its default partnership classification, the $100,000 would have been taxed only once. See [How classification drives the analysis](/reg/taxation-of-entities/limited-liability-company#how-classification-drives-the-analysis).",
+      "followups": [
+        "Why would an LLC choose C corporation status anyway?",
+        "How long must Polar Ventures stay a C corporation?",
+        "Would an S election avoid the corporate-level tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00740.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the classification.** Polar Ventures elected C corporation status on Form 8832, so it pays tax at the entity level, and its distributions are dividends.\n2. **Compute the corporate tax.** 21% × $100,000 = $21,000.\n3. **Find what is left to distribute.** $100,000 - $21,000 = $79,000.\n4. **Compute the members' tax on the dividends.** 15% × $79,000 = $11,850.\n5. **Add the two layers.** $21,000 + $11,850 = $32,850.\n\nThe combined rate is $32,850 ÷ $100,000 = 32.85%, against a single layer of tax at the members' own rates had the LLC kept its partnership classification.\n\nOn the exam, apply the dividend rate to the after-tax amount. Subtract the corporate tax before taxing the dividends, or the second layer comes out too high.",
+      "followups": [
+        "What if the dividend rate were 20% instead?",
+        "What if Polar Ventures distributed only half its after-tax income?",
+        "What is the total if taxable income were $200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00740.mcq-explain-choices": 1,
+    "MCQ-REG-00740.mcq-concept": 1,
+    "MCQ-REG-00740.mcq-steps": 1
+  }
+}

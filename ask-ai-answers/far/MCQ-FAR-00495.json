@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00495",
+  "hash": "0e58078be483",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00495.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Sloth pays less than its share of recorded capital, and the partners agreed to attribute the goodwill to Sloth, so the existing partners' capital sets the value of the business.\n\n**$40,000.** This credits Sloth with only the cash it contributed. The partners agreed that Sloth also brings goodwill, an established client base, and the goodwill method records it and credits it to Sloth.\n\n**$48,000.** This takes 20% of the existing partners' $240,000 of capital, as if their capital were the whole partnership. Their capital is the remaining 80%, so the whole is larger: $240,000 ÷ 80% = $300,000.\n\n**$56,000.** This applies the bonus method: 20% of the $150,000 + $90,000 + $40,000 = $280,000 of capital after the contribution. Under the goodwill method, nothing is taken from Bear and Polar; Sloth's capital is 20% of the value implied by the existing partners' capital.\n\n**$60,000.** This is the answer. Bear and Polar's $240,000 is 80% of an implied total of $300,000, so Sloth's 20% is $60,000: $40,000 of cash and $20,000 of goodwill.\n\nThe entry:\n\n```journal\nDr. Cash[a] 40,000\nDr. Goodwill[a] 20,000\nCr. Sloth, Capital[e] 60,000\n```\n\nBear's and Polar's capital stay at $150,000 and $90,000, so the 60:40 profit-and-loss ratio is not used.",
+      "followups": [
+        "How do I know the goodwill goes to Sloth?",
+        "What would Bear's capital be under the bonus method?",
+        "Why do the existing partners' balances set the value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00495.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the goodwill method when the goodwill belongs to the new partner.\n\nThe goodwill method records goodwill so that each partner's capital reflects the implied value of the business. Which side's numbers imply that value depends on whether the new partner pays more or less than its share of recorded capital:\n\n| Situation | Value of the business | Goodwill credited to |\n|---|---|---|\n| New partner pays more than its share | New partner's contribution ÷ its share | Existing partners |\n| New partner pays less than its share | Existing partners' capital ÷ their share | New partner |\n\nSloth's 20% of recorded capital after its contribution would be 20% × $280,000 = $56,000, more than the $40,000 it pays, and the partners agree Sloth brings an established client base. So the goodwill is Sloth's, and the existing partners' capital is the basis for valuing the business. Their $240,000 is the remaining 80%:\n\n- Implied total capital: $240,000 ÷ 80% = $300,000\n- Sloth's 20%: $60,000\n- Goodwill brought in by Sloth: $60,000 - $40,000 = $20,000\n\nBear's and Polar's capital do not change. Capital is then $150,000 + $90,000 + $60,000 = $300,000, of which Sloth holds 20%. See [Goodwill Method](/far/equity/partnerships#goodwill-method).",
+      "followups": [
+        "What if Sloth contributed $80,000 for 20%?",
+        "What entry records Sloth's admission?",
+        "How would the bonus method treat Sloth's client base?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00495.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test who gets the goodwill.** Recorded capital after the contribution is $150,000 + $90,000 + $40,000 = $280,000. Sloth's 20% of that would be $56,000, more than the $40,000 it pays, so Sloth is the partner bringing goodwill.\n2. **Value the business from the existing partners' capital.** Bear and Polar keep 80%: $240,000 ÷ 80% = $300,000.\n3. **Compute Sloth's capital.** 20% × $300,000 = $60,000.\n4. **Compute the goodwill.** $60,000 - $40,000 of cash = $20,000.\n5. **Check.** $150,000 + $90,000 + $60,000 = $300,000, and $60,000 ÷ $300,000 = 20%.\n\nSloth's capital balance is $60,000.\n\nOn the exam, when the goodwill goes to the new partner, divide the old partners' capital by the old partners' share, not the new partner's contribution by its share.",
+      "followups": [
+        "What if Sloth were admitted for a 25% interest?",
+        "Does the 60:40 ratio matter here at all?",
+        "Which partners' capital changes when Sloth is admitted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00495.mcq-explain-choices": 1,
+    "MCQ-FAR-00495.mcq-concept": 1,
+    "MCQ-FAR-00495.mcq-steps": 1
+  }
+}

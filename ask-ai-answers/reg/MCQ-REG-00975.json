@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00975",
+  "hash": "55677f3a79b5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00975.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $43,500. To redeem collateral before the secured party disposes of it, the debtor must pay the entire debt plus the secured party's expenses.\n\n**$9,500.** This is the two missed payments of $6,000 plus the $3,500 of expenses, as if Grizzly could simply catch up on what it missed. Polar Bank accelerated the loan under the loan agreement, so the entire $40,000 is due, and redemption means paying the entire debt.\n\n**$40,000.** This pays the full debt but leaves out Polar Bank's expenses: $2,500 to repossess the equipment and $1,000 to advertise the sale. The debtor must cover those as well.\n\n**$43,500.** This is the answer: $40,000 + $2,500 + $1,000.\n\n**$55,000.** This is what the equipment is worth. Redemption is measured by what Grizzly owes, not by the collateral's value. If Polar Bank sold the equipment instead, Grizzly would be entitled to any surplus over the expenses and the debt.\n\nThe right to redeem lasts only until the collateral is sold, so a debtor that wants to keep it must pay before the sale.",
+      "followups": [
+        "What would Grizzly receive if the equipment sold for $55,000?",
+        "Could Polar Bank keep the equipment instead of selling it?",
+        "What if Polar Bank breached the peace to repossess?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00975.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the debtor's right to redeem collateral after a default.\n\nThe idea: repossession does not end the debtor's ownership at once. Until the secured party sells or otherwise disposes of the collateral, the debtor can get it back by paying the creditor in full, which leaves the creditor where it would have been had the debtor paid on time.\n\nThe rule: after a default, the secured party may repossess without going to court if it can do so without a breach of the peace, then dispose of the collateral in a commercially reasonable manner after giving the debtor reasonable notice. Until the collateral is sold, the debtor may redeem it by paying the entire debt plus the secured party's expenses.\n\nApplied here: Polar Bank accelerated the loan, as the agreement allowed, so the entire $40,000 is due, not just the $6,000 of missed payments. Its expenses so far are $2,500 for the repossession and $1,000 for advertising the sale. Grizzly must pay $40,000 + $3,500 = $43,500 before the sale to get the equipment back. That is a good trade for Grizzly, since the equipment is worth $55,000.\n\nThe chapter covers redemption, sale, and strict foreclosure in [Default](/reg/business-law/debtor-creditor-relationships#default).",
+      "followups": [
+        "How are sale proceeds applied if Polar Bank sells instead?",
+        "Who pays if the sale brings less than the debt?",
+        "When can a secured party keep the collateral instead of selling?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00975.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the debt due.** Polar Bank accelerated the loan, so the whole balance is due: $40,000, not the $6,000 of missed payments.\n2. **Add the secured party's expenses.** Repossession $2,500 + advertising $1,000 = $3,500.\n3. **Total the redemption price.** $40,000 + $3,500 = $43,500.\n4. **Set aside the collateral's value.** The $55,000 value tells you redeeming is worthwhile for Grizzly, but it does not change what Grizzly must pay.\n\nThe answer is $43,500. On the exam, check first whether the debt was accelerated, then add every expense the secured party has incurred.",
+      "followups": [
+        "How much surplus would a $55,000 sale produce?",
+        "Can Grizzly still redeem after the auction ends?",
+        "What if another creditor held a junior security interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00975.mcq-explain-choices": 1,
+    "MCQ-REG-00975.mcq-concept": 1,
+    "MCQ-REG-00975.mcq-steps": 1
+  }
+}

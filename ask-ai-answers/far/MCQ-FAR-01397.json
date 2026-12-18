@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01397",
+  "hash": "0f63633eeeaa",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01397.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $230,000; $90,000. Two kinds of deferred inflow are in play: taxes paid before the levy year are deferred in both views, while taxes of the current levy that are not yet available are deferred only in the governmental funds.\n\n**$90,000; $90,000.** The government-wide amount is right, but this puts the General Fund on the accrual basis. The fund uses modified accrual, so the $140,000 of Year 1 taxes expected in April and May, more than 60 days after year-end, is not available and is a deferred inflow in the fund.\n\n**$140,000; $0.** This handles the availability test correctly but treats the $90,000 of Year 2 taxes paid in Year 1 as Year 1 revenue. Property taxes are revenue of the year for which they are levied, whenever the cash arrives, so taxes paid early are a deferred inflow in both views until Year 2 begins.\n\n**$230,000; $90,000.** This is the answer. The General Fund defers $140,000 + $90,000 = $230,000. Governmental activities defer only the $90,000 paid early, because the accrual basis has no availability test.\n\n**$230,000; $230,000.** The General Fund amount is right, but this carries the 60-day test into the government-wide statements. There, the $140,000 is revenue of Year 1, because it is part of the Year 1 levy and is expected to be collected.\n\n| Item | General Fund | Governmental activities |\n|---|---:|---:|\n| Year 1 taxes due after 60 days | $140,000 | $0 |\n| Year 2 taxes paid in Year 1 | 90,000 | 90,000 |\n| Deferred inflows | $230,000 | $90,000 |\n\nThe $60,000 expected to be uncollectible is in neither column: it goes to the allowance for uncollectible taxes.",
+      "followups": [
+        "When does the $90,000 become revenue?",
+        "What entry records the taxes paid in December?",
+        "Do both views report the same Year 1 revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01397.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between the two deferred inflows that property taxes create.\n\nIn plain English, a deferred inflow for property taxes means \"resources we have, but revenue of another period.\" That can happen for two opposite reasons. Owners may pay before the year the taxes finance, so the revenue belongs to the next year. Or owners may pay so long after year-end that a governmental fund cannot count the money as available this year.\n\nThe rule: property taxes are revenue of the year for which they are levied, in both the governmental funds and the government-wide statements. Taxes collected before that year are a deferred inflow of resources in both views until the year begins. Separately, the governmental funds apply the availability test of modified accrual: taxes of the current levy not collected within 60 days after year-end are a deferred inflow in the funds only. The government-wide statements have no availability test.\n\nApplied to Bear City: the $90,000 of Year 2 taxes paid in Year 1 arose before the levy year, so both views defer it. The $140,000 of Year 1 taxes expected in April and May arises after the levy year and fails the 60-day test, so only the General Fund defers it. The General Fund reports $230,000 and governmental activities $90,000.\n\nThe chapter sets the two side by side in [Property Taxes Collected in Advance](/far/specialized-reporting/governmental-accounting#property-taxes-collected-in-advance).",
+      "followups": [
+        "What entry moves the $90,000 to revenue in Year 2?",
+        "Does the 60-day test apply to other revenues?",
+        "How would governmental activities report the $140,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01397.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the deferrals by cause.** One is taxes paid before the levy year; the other is current-year taxes that are not available.\n2. **Taxes paid early.** The $90,000 of Year 2 taxes paid in Year 1 is a deferred inflow in both views.\n3. **Taxes not available.** The $140,000 of Year 1 taxes expected more than 60 days after year-end is a deferred inflow in the General Fund only.\n4. **Set aside the uncollectible amount.** The $60,000 goes to the allowance and is in neither total.\n5. **Add each view.** General Fund: $140,000 + $90,000 = $230,000. Governmental activities: $90,000.\n\nThe answer is $230,000; $90,000. Exam habit: for every deferred inflow, ask whether it arose before the levy year (both views) or after it (funds only).",
+      "followups": [
+        "How is the $140,000 recognized in Year 2?",
+        "What if owners paid the early taxes in January instead?",
+        "Would the uncollectible amount ever become revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01397.mcq-explain-choices": 1,
+    "MCQ-FAR-01397.mcq-concept": 1,
+    "MCQ-FAR-01397.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00546",
+  "hash": "fff9470d5059",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00546.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Grizzly's 12% discount is larger than both the 5% safe harbor and the 2% of issuance costs it avoids, so the plan is compensatory, and the entire discount is compensation cost: 12% × $50 = $6 a share, and 20,000 × $6 = $120,000.\n\n**$0.** This treats the plan as noncompensatory. Grizzly's plan does pass two of the three conditions: it is open to all employees with six months of service, and its only option-like feature, the right to withdraw for a full refund before the purchase, is one a noncompensatory plan may have. But all three conditions must be met, and the 12% discount fails the condition on terms.\n\n**$70,000.** This recognizes only the part of the discount above the 5% safe harbor: (12% - 5%) × $50 × 20,000 = $70,000. Once a discount cannot be justified, the whole discount is compensation cost, not just the excess.\n\n**$100,000.** This subtracts the 2% of avoided issuance costs: (12% - 2%) × $50 × 20,000 = $100,000. Avoided issuance costs justify a discount only when the discount is no larger than those costs. A larger discount makes all of it compensation cost.\n\n**$120,000.** This is the answer. Employees pay 88% × $50 = $44 a share, a discount of $50 - $44 = $6, and 20,000 × $6 = $120,000. The cost is recognized over the January 1 to June 30 offering period, so all of it falls in Year 1.",
+      "followups": [
+        "What if the discount had been exactly 5%?",
+        "Would a look-back make this plan compensatory even without a discount?",
+        "How is the cost spread over the offering period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00546.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an employee stock purchase plan (ESPP) is compensation, and how much compensation it is.\n\nThe idea: an ESPP that gives employees nothing more than any shareholder could get is not paying them, so no cost is recognized. Once the plan gives employees something extra, the whole benefit is pay.\n\nA plan is noncompensatory only if it meets all three conditions. Here is Grizzly's plan against them:\n\n| Condition | Grizzly's plan | Met? |\n|---|---|---|\n| Discount no more than 5%, or no more than the per-share issuance costs avoided | 12% discount; avoided costs about 2% | No |\n| Substantially all employees who meet limited employment qualifications may participate | All employees with six months of service | Yes |\n| No option features beyond those allowed | No look-back; withdrawal for a refund is allowed | Yes |\n\nOne failure is enough to make the plan compensatory. And the rule is all or nothing: when the discount cannot be justified, the **entire** discount is compensation cost, not just the part above 5% or above the avoided costs.\n\nEmployees bought 20,000 shares at 88% of $50, or $44, so the discount is $6 a share and the cost is 20,000 × $6 = $120,000, recognized over the January 1 to June 30 offering period, all in Year 1. See [Employee Stock Purchase Plans](/bar/technical-accounting-assets-and-revenue/stock-compensation#employee-stock-purchase-plans).",
+      "followups": [
+        "What option features may a noncompensatory plan have?",
+        "Why is the whole discount compensation, not just the excess?",
+        "What if avoided issuance costs were 12% of the price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00546.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the discount.** The discount is 100% - 88% = 12%. It exceeds the 5% safe harbor and the 2% of avoided issuance costs, so it fails the condition on terms.\n2. **Conclude on the plan.** One failed condition makes the plan compensatory, even though participation and option features pass.\n3. **Find the price employees paid.** 88% × $50 = $44 a share.\n4. **Find the discount per share.** $50 - $44 = $6, the entire discount.\n5. **Multiply by the shares bought.** 20,000 × $6 = $120,000.\n6. **Place it in time.** The offering period runs January 1 to June 30, Year 1, so all of the cost is Year 1 cost.\n\nThe answer is $120,000.\n\nOn the exam, a failed discount test is all or nothing. Do not subtract the 5% safe harbor or the avoided issuance costs from the discount.",
+      "followups": [
+        "What if employees had bought at 96% of market?",
+        "Does the refund right make the plan compensatory?",
+        "What if the offering period ended in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00546.mcq-explain-choices": 1,
+    "MCQ-BAR-00546.mcq-concept": 1,
+    "MCQ-BAR-00546.mcq-steps": 1
+  }
+}

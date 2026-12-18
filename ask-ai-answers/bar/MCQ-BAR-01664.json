@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01664",
+  "hash": "12186543f851",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01664.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $950,000. Converting the governmental funds' net change in fund balances to the change in net position means undoing every item the two bases treat differently.\n\n**$950,000.** This is the answer: $1,000,000 + $4,000,000 - $2,500,000 + $1,500,000 - $3,000,000 - $50,000. Capital outlay is capitalized, depreciation is added, the principal payment comes out, the bond proceeds become a liability, and the increase in accrued interest is expensed.\n\n**$1,050,000.** This adds the $50,000 increase in accrued interest instead of subtracting it. On the full accrual basis, interest that has built up by year-end is an expense even though it is not yet due, so it reduces the change in net position.\n\n**$3,450,000.** This capitalizes the capital outlay but never records depreciation. Once capital outlay becomes a capital asset, its cost reaches expense through depreciation, here $2,500,000 for all of governmental activities' capital assets.\n\n**$3,950,000.** This leaves the $3,000,000 of bond proceeds as an inflow. In the government-wide statements, borrowing creates a liability and does not increase net position, so the proceeds must come out.\n\n| Adjustment | Effect |\n|---|---:|\n| Capitalize capital outlay | +$4,000,000 |\n| Record depreciation | -$2,500,000 |\n| Remove principal payment | +$1,500,000 |\n| Remove bond proceeds | -$3,000,000 |\n| Accrue interest increase | -$50,000 |\n| Net adjustment | -$50,000 |",
+      "followups": [
+        "Which worksheet entries make these adjustments?",
+        "Why does a principal payment increase net position here?",
+        "How much did bonds payable change during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01664.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests converting governmental fund results to the full accrual basis, the first step in preparing the government-wide statements.\n\nThe idea: governmental funds measure flows of current financial resources, so they treat buying a capital asset, borrowing, and repaying debt as spending or receiving money. The government-wide statements measure economic resources, so those same events only swap one asset or liability for another. The conversion undoes the fund treatment, item by item.\n\nThe rule, as the chapter's checklist puts it: capitalize capital outlay, add depreciation, remove debt principal payments, accrue interest and other expenses, and turn bond proceeds into a liability.\n\nApplied to Bear County, starting from the $1,000,000 net change in fund balances:\n\n- Capitalize the capital outlay: +$4,000,000.\n- Record depreciation: -$2,500,000.\n- Remove the principal payment, which only reduced a liability: +$1,500,000.\n- Turn the bond proceeds into a liability: -$3,000,000.\n- Accrue the $50,000 increase in interest payable: -$50,000.\n\nThe change in net position is $950,000. See [Step 1: Convert to Full Accrual](/bar/governmental-financial-statements/government-wide-financial-statements#step-1-convert-to-full-accrual) in the chapter for the worksheet entries.",
+      "followups": [
+        "How do these adjustments affect the statement of net position?",
+        "Why do governmental funds not accrue interest on bonds?",
+        "How is beginning net position found from fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01664.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the funds' result.** Net change in fund balances: $1,000,000.\n2. **Capitalize capital outlay.** $1,000,000 + $4,000,000 = $5,000,000.\n3. **Record depreciation.** $5,000,000 - $2,500,000 = $2,500,000.\n4. **Remove the principal payment.** It reduces the bond liability: $2,500,000 + $1,500,000 = $4,000,000.\n5. **Remove the bond proceeds.** They become a liability: $4,000,000 - $3,000,000 = $1,000,000.\n6. **Accrue the interest increase.** $1,000,000 - $50,000 = $950,000.\n\nThe change in net position is $950,000. On the exam, run the same five-item checklist every time, and give each adjustment its sign before adding.",
+      "followups": [
+        "What if accrued interest had fallen by $50,000?",
+        "What would total expenses of governmental activities include?",
+        "Would unspent bond proceeds change this answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01664.mcq-explain-choices": 1,
+    "MCQ-BAR-01664.mcq-concept": 1,
+    "MCQ-BAR-01664.mcq-steps": 1
+  }
+}

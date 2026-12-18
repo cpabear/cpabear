@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01006",
+  "hash": "40ce711e4c16",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01006.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is April 9, Year 1, at 3:00 p.m., and June 5, Year 1. The GDPR gives the controller 72 hours to notify the supervisory authority, while HIPAA allows up to 60 days after discovery to notify affected individuals.\n\n**April 9 at 3:00 p.m.; April 9 at 3:00 p.m.** The GDPR deadline is right, but it applies the GDPR's 72 hours to HIPAA. HIPAA requires notice to each affected individual without unreasonable delay and no later than 60 days after discovery. It has no 72-hour rule.\n\n**April 9 at 3:00 p.m.; June 5.** This is the answer. For its Irish telehealth patients, Grizzly Health is a GDPR controller, so it notifies Ireland's Data Protection Commission within 72 hours of becoming aware: 3:00 p.m. on April 6 plus 72 hours is 3:00 p.m. on April 9. Under HIPAA it is a covered entity with a breach of unsecured PHI, so the outer limit is 60 days after April 6: 24 days remain in April, 31 in May, and 5 more reach June 5.\n\n**May 6; June 5.** The HIPAA date is right, but one month is the GDPR's deadline for answering a data subject's request, not for reporting a breach. Breach notice to the supervisory authority is due in 72 hours.\n\n**June 5; June 5.** This applies HIPAA's 60 days to the GDPR. The GDPR clock is far shorter: 72 hours to notify the supervisory authority.\n\nThe high risk also requires Grizzly Health to tell the Irish patients without undue delay under the GDPR, and the 900 affected patients mean HHS is notified at the same time as the patients under HIPAA. No card data was exposed, so PCI DSS plays no part.",
+      "followups": [
+        "When must Grizzly Health notify the media under HIPAA?",
+        "What does PCI DSS require when card data is exposed?",
+        "Would encrypted records have changed these notices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01006.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how one organization subject to several sources must run each one's breach clock separately.\n\nThe idea: HIPAA, the GDPR, and PCI DSS come from different places, and each sets its own rules for a breach. When one breach touches data covered by more than one, the organization does not pick one set of rules. It meets each one.\n\nThe rules for this breach:\n\n- **GDPR.** The controller notifies the supervisory authority within 72 hours of becoming aware of the breach, unless it is unlikely to result in a risk to individuals. It also tells the individuals without undue delay when the risk is high.\n- **HIPAA.** For a breach of unsecured PHI, a covered entity notifies each affected individual without unreasonable delay and no later than 60 days after discovery, and notifies HHS at the same time when 500 or more people are affected.\n- **PCI DSS** sets no deadline for telling cardholders; its incident response plan covers notifying the payment brands and the acquirer when card data is involved.\n\nApplied to Grizzly Health: it markets telehealth to people in Ireland, so the GDPR covers those 70 patients' data, and it is the controller. Its deadline for the Data Protection Commission is 72 hours after 3:00 p.m. on April 6: 3:00 p.m. on April 9, Year 1. As a covered entity that bills electronically, it must notify all 900 patients under HIPAA by June 5, Year 1, 60 days after discovery. No card data was exposed, so PCI DSS adds nothing here.\n\nThe chapter works through a similar breach in [One Organization Under All Three](/isc/regulations-standards-and-frameworks#one-organization-under-all-three).",
+      "followups": [
+        "What is Ursa Cloud called under each of the three sources?",
+        "Why does the GDPR apply without an EU office?",
+        "What makes PHI unsecured under HIPAA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01006.mcq-explain-choices": 1,
+    "MCQ-ISC-01006.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01721",
+  "hash": "c2536ddcca09",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01721.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Consequently, we were unable to determine whether any adjustments to these amounts were necessary.\" A scope limitation leaves the auditor not knowing whether the amounts are wrong, and the basis section ends its description of the matter by saying exactly that.\n\n**\"Consequently, we were unable to determine...\"** This is the answer. The Basis for Qualified Opinion section identifies the $3,000,000 investment and the $250,000 share of net income, says the firm was denied access to Fjord Bear AB's financial information, management, and auditors, and closes with this sentence. The opinion then refers to the \"possible effects\" of the matter.\n\n**\"Had Bear Co. stated the investment properly...\"** This quantifies the effects of a known misstatement, as in the inventory sample. Here nothing is known to be misstated. The firm cannot say the investment is wrong, let alone by how much.\n\n**\"The effects... have not been determined.\"** This sentence belongs to a known misstatement whose amounts management has not measured, as in the adverse report on the unconsolidated subsidiary. It assumes the statements are wrong, which the firm does not know here.\n\n**\"...we have not been able to obtain a basis for an audit opinion.\"** This is the reasoning of a disclaimer, which fits possible effects that are pervasive. Bear's limitation reaches one asset and one line of the income statement, so the firm still has a basis for a qualified opinion, and the GAAS paragraph ends with \"our qualified audit opinion.\"\n\n| Sentence | Report it belongs to |\n|---|---|\n| Unable to determine whether adjustments were necessary | Qualified, scope limitation |\n| Net income would have been reduced by... | Known misstatement, quantified |\n| Effects have not been determined | Known misstatement, not measured |\n| No basis for an audit opinion | Disclaimer |",
+      "followups": [
+        "How does the issuer version word the same qualification?",
+        "Why can't the opinion qualify for the scope limitation itself?",
+        "Does the nonissuer report still say it followed GAAS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01721.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the language of a qualified opinion caused by a scope limitation. The idea is that the auditor is not saying anything is wrong; it is saying it could not find out. Every sentence of the report has to fit that state of knowledge.\n\nThe nonissuer rule, shown in the Fjord Bear AB sample adapted from AU-C 705, works in three places. The opinion says the statements are fairly presented \"except for the possible effects of the matter described in the Basis for Qualified Opinion section of our report.\" The basis section describes the matter, the amounts involved, and why evidence could not be obtained, then ends: \"Consequently, we were unable to determine whether any adjustments to these amounts were necessary.\" The GAAS paragraph still states, without qualification, that the audit followed GAAS and that the evidence obtained supports \"our qualified audit opinion.\"\n\nApplied to Bear: the firm could not verify the $3,000,000 carrying amount or the $250,000 share of net income. It has no misstatement to quantify, no unmeasured misstatement to mention, and enough evidence on everything else to give an opinion. Only the \"unable to determine\" sentence fits.\n\nSee [Qualified Opinion: Scope Limitation](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-scope-limitation).",
+      "followups": [
+        "What does \"Except as discussed above\" mean in the issuer report?",
+        "When would this limitation lead to a disclaimer?",
+        "How does a misstatement qualification word its opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01721.mcq-explain-choices": 1,
+    "MCQ-AUD-01721.mcq-concept": 1
+  }
+}

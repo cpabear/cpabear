@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01168",
+  "hash": "4af8dbe7f6c5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01168.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a change without reasonable justification. Either presentation method can be appropriate, but switching from the inclusive to the carve-out method partway through the engagement needs a good reason, and nothing about Kingfisher's role changed.\n\n**Inappropriate information.** This kind covers content that does not belong in the description, such as puffery like \"world-class security\" or controls for a Trust Services category that is not in scope. A carve-out presentation is a recognized method, and its disclosures (Kingfisher's services, the criteria its controls are meant to meet, and the CSOCs) can be evaluated against DC7.\n\n**An omission of necessary information.** The carve-out method is designed to leave out a subservice organization's detailed controls, so that omission is not the problem. The problem is why and when Grizzly switched.\n\n**A change without reasonable justification.** This is the answer. Kingfisher provides the same services as before. The only new fact is that the service auditor found deviations in Kingfisher's physical access controls, and the switch would take those controls, and their deviations, out of the examination. Avoiding unfavorable test results is not a reasonable justification.\n\n**A misstatement of fact.** A misstatement of fact is an untrue statement, such as describing a control that was never implemented. Nothing the carve-out presentation says about Kingfisher is false.\n\n| Kind of misstatement | Example |\n|---|---|\n| Inappropriate information | \"World-class security,\" or controls for a category not in scope |\n| Omission of necessary information | A missing CUEC, CSOC, incident, or change |\n| Change without reasonable justification | Switching from inclusive to carve-out partway through for no good reason |\n| Misstatement of fact | A described control that was never implemented |\n\nThe number of customers plays no part in the answer.",
+      "followups": [
+        "What must a description include for a carved-out vendor?",
+        "Would this misstatement lead to a qualified or adverse opinion?",
+        "How are uncorrected misstatements evaluated together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01168.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the service auditor classifies a description misstatement: a difference between the description and the criteria, including an omission.\n\nIn plain English, the description has to be accurate, complete, and free of empty claims, and it should not change course without a reason. The SOC 2® guide sorts the ways it can fall short into four kinds:\n\n- **Inappropriate information**, such as puffery or controls for a category not in scope.\n- **Omission of necessary information**, such as a missing commitment, CUEC, CSOC, incident, change, or subsequent event.\n- **A change without reasonable justification**, such as switching a subservice organization from the inclusive to the carve-out method partway through the engagement without good reason.\n- **A misstatement of fact**, such as a control described that has not been implemented.\n\nApplied here: Grizzly presented Kingfisher by the inclusive method in prior years and in its first draft, and Kingfisher's services and role did not change. The switch came right after the service auditor's tests found deviations in Kingfisher's controls, and it would take those controls out of the examination. A switch with no basis in the system is a change without reasonable justification. Nothing in the carve-out presentation is false, and the method's normal omissions are not the issue.\n\nThe service auditor asks management to restore the inclusive presentation. If management refuses, it judges whether the misstatement is material, alone or with the other uncorrected misstatements, and modifies the opinion on the description if it is.\n\nThe four kinds and the comparison steps are in [Comparing the Description to the Criteria](/isc/soc-engagements/evaluating-the-system-description#comparing-the-description-to-the-criteria).",
+      "followups": [
+        "How does the comparison worksheet find omissions?",
+        "Why isn't an unperformed control reported as a deviation?",
+        "What is the difference between a misstatement and a scope limitation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01168.mcq-explain-choices": 1,
+    "MCQ-ISC-01168.mcq-concept": 1
+  }
+}

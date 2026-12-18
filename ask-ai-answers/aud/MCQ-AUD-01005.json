@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01005",
+  "hash": "27b7e0d570ed",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01005.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is performing a walkthrough of a sale from initiation through recording. In the top-down approach, the step after identifying significant accounts and relevant assertions is understanding the likely sources of misstatement, and the auditor usually does that with walkthroughs.\n\n**Confirming year-end receivable balances.** Confirmations are substantive evidence about receivables, mainly their existence. They say nothing about how a sale is initiated, processed, and recorded, or where in that flow an occurrence or cutoff error could arise.\n\n**Performing a walkthrough of a sale.** This is the answer. Following one sale from initiation through recording, using the same documents and technology as Grizzly's personnel, shows the auditor how the process actually works and where it could go wrong. That is exactly what the auditor needs before choosing which controls address occurrence and cutoff.\n\n**Testing the operating effectiveness of every revenue control.** The top-down approach does not test every control. It selects the controls that address the risk of misstatement for each relevant assertion, and it selects them only after understanding the likely sources of misstatement. Testing everything first gets the order and the scope wrong.\n\n**Reevaluating the control environment and other entity-level controls.** The auditor has already evaluated entity-level controls, an earlier step. They do not trace how a sale is processed, so going back to them would not show where a misstatement in revenue could arise.",
+      "followups": [
+        "What does a walkthrough actually involve?",
+        "How does the auditor decide how much evidence each control needs?",
+        "When can the auditor use the work of internal auditors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01005.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the top-down approach in AS 2201, and the purpose of the step where the auditor understands the likely sources of misstatement.\n\nThe idea is to work from the big picture down to the specific controls that matter, so effort goes where the risk is:\n\n1. Begin at the financial statement level, with the overall risks to ICFR.\n2. Evaluate entity-level controls.\n3. Identify significant accounts and disclosures and their relevant assertions.\n4. Understand the likely sources of misstatement, usually by performing walkthroughs that follow a transaction from initiation through recording.\n5. Select the controls to test, and test their design and operating effectiveness.\n\nGrizzly's auditor has finished the first three steps: entity-level controls are evaluated, and revenue is a significant account with occurrence and cutoff as relevant assertions. The next step is the fourth. A walkthrough of a sale, using the documents and technology Grizzly's own people use, shows the auditor where a fictitious sale could be recorded or a sale could land in the wrong period. With that understanding, the auditor can pick the controls that address those risks.\n\nConfirmations are substantive procedures, testing every control skips the selection the approach requires, and entity-level controls were step two. See [The Top-Down, Risk-Based Approach](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-top-down-risk-based-approach).",
+      "followups": [
+        "Why does the approach start at the financial statement level?",
+        "What is a relevant assertion?",
+        "How does timing affect the tests of selected controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01005.mcq-explain-choices": 1,
+    "MCQ-AUD-01005.mcq-concept": 1,
+    "MCQ-AUD-01005.mcq-remember": 1
+  }
+}

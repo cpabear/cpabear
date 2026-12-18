@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00821",
+  "hash": "c732a67e2297",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00821.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"40 days after quarter-end; a review.\" Accelerated filers have 40 days to file a 10-Q, and the quarterly statements are reviewed, not audited.\n\n**40 days after quarter-end; a review.** This is the answer. Large accelerated and accelerated filers both file each 10-Q within 40 days after the quarter ends, so Polar's 10-Q for the quarter ended March 31, Year 2, is due 40 days later. The condensed interim statements in it are unaudited, but the independent auditor reviews them.\n\n**40 days after quarter-end; an audit.** The deadline is right, but 10-Q financial statements are not audited. Only the annual statements in the 10-K are audited; the quarterly statements are reviewed.\n\n**45 days after quarter-end; a review.** The auditor's role is right, but 45 days is the 10-Q deadline for a non-accelerated filer. Polar is an accelerated filer, so it has 40 days.\n\n**75 days after quarter-end; a review.** This borrows the wrong form's deadline. 75 days is an accelerated filer's deadline for its annual report on Form 10-K, counted from fiscal year-end, not a quarterly deadline.",
+      "followups": [
+        "Is a 10-Q filed for the fourth quarter?",
+        "What does Item 2 of the 10-Q contain?",
+        "What periods do the 10-Q income statements cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00821.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two basic facts about Form 10-Q: when it is due, and what the auditor does with it.\n\n**The 10-Q in plain English.** It is the quarterly report that keeps investors informed between annual reports. It is filed for each of the first three fiscal quarters only; the 10-K covers the fourth quarter. Its financial statements are condensed and **unaudited**, but the independent auditor **reviews** them.\n\n**The deadlines.** Like the 10-K, the 10-Q deadline depends on filer category, but the two larger categories share one deadline:\n\n| Filer type | 10-Q due after quarter-end | 10-K due after year-end |\n|---|---|---|\n| Large accelerated filer | 40 days | 60 days |\n| Accelerated filer | 40 days | 75 days |\n| Non-accelerated filer | 45 days | 90 days |\n\n**Applying it to Polar.** Polar is an accelerated filer, so its 10-Q for the quarter ended March 31, Year 2, is due 40 days after March 31. Its condensed interim statements get a review, not an audit. That gives \"40 days after quarter-end; a review.\" See [Form 10-Q (Quarterly Report)](/far/specialized-reporting/public-company-reporting#form-10-q-quarterly-report).",
+      "followups": [
+        "Which items are in Part I of the 10-Q?",
+        "How is income tax expense figured in a quarter?",
+        "Which balance sheets does a 10-Q present?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00821.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the form.** The question is about a quarterly report for the quarter ended March 31, so it is a Form 10-Q, not the 10-K. That rules out any deadline counted from fiscal year-end, such as 75 days.\n2. **Identify the filer category.** Polar is an accelerated filer.\n3. **Find the 10-Q deadline.** Large accelerated and accelerated filers have 40 days after quarter-end; non-accelerated filers have 45. Polar has 40 days.\n4. **Find the auditor's involvement.** 10-Q financial statements are unaudited, but the independent auditor reviews them. Only the annual statements in the 10-K are audited.\n5. **Answer in the order asked.** Deadline first, then the auditor's role: 40 days after quarter-end; a review.\n\nOn the exam, keep the two sets of deadlines apart. For the 10-K, every category has its own number (60, 75, 90). For the 10-Q, the two accelerated categories share 40 days, and only non-accelerated filers get 45.",
+      "followups": [
+        "What if Polar were a non-accelerated filer?",
+        "What is Polar's deadline for its annual 10-K?",
+        "What does Part II of the 10-Q cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00821.mcq-explain-choices": 1,
+    "MCQ-FAR-00821.mcq-concept": 1,
+    "MCQ-FAR-00821.mcq-steps": 1
+  }
+}

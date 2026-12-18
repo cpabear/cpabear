@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00676",
+  "hash": "ee6eaf6f7b64",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00676.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $58,000. The lawsuit settlement and the inventory sale give evidence about conditions that existed at year-end, so both adjust Year 1. The fire is a new event of Year 2.\n\n**$40,000.** This adjusts for the lawsuit, $90,000 - $50,000 = $40,000, but not the inventory. The January sale for $52,000 net is evidence that the inventory's net realizable value had already fallen below its $70,000 cost at year-end, so the $18,000 write-down belongs in Year 1.\n\n**$58,000.** This is the answer: $40,000 more litigation loss plus $70,000 - $52,000 = $18,000 of inventory write-down.\n\n**$108,000.** This records the whole $90,000 settlement as a new loss, plus the $18,000 write-down. The draft statements already include the $50,000 accrual, so only the $40,000 increase reduces pretax income.\n\n**$178,000.** This also records the $120,000 fire loss: $58,000 + $120,000. The fire is a condition that arose after the balance sheet date, so it is a nonrecognized event. Panda discloses its nature and estimated effect if material but does not adjust Year 1.",
+      "followups": [
+        "How should Panda disclose the warehouse fire?",
+        "What if the fire had happened on December 30, Year 1?",
+        "What if the customer's injury had happened in January, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00676.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to sort subsequent events into the two types and adjust only for the first.\n\nThe question to ask of each event is when its cause arose. A recognized (Type I) event gives more evidence about a condition that existed at the balance sheet date, so the statements are adjusted. A nonrecognized (Type II) event reflects a condition that arose after that date, so it is at most disclosed.\n\n| Event | Cause arose | Type | Year 1 effect |\n|---|---|---|---:|\n| Lawsuit settled for $90,000 | Injury in October, Year 1 | I | $90,000 - $50,000 = $40,000 |\n| Inventory sold for $52,000 net | Value had fallen by year-end | I | $70,000 - $52,000 = $18,000 |\n| Warehouse fire, $120,000 | February, Year 2 | II | $0, disclosed if material |\n\nBoth Type I adjustments improve an estimate that was already in the statements. The litigation accrual moves from $50,000 to $90,000, and the inventory is written down to its $52,000 net realizable value:\n\n```journal\nDr. Loss from litigation[lo] 40,000\nCr. Estimated liability[l] 40,000\n```\n\n```journal\nDr. Cost of goods sold[x] 18,000\nCr. Inventory[a] 18,000\n```\n\nPretax income falls by $40,000 + $18,000 = $58,000. See [Type I: Recognized Subsequent Events](/far/special-topics-and-transactions/subsequent-events#type-i-recognized-subsequent-events).",
+      "followups": [
+        "Why does the inventory sale count as a recognized event?",
+        "What does a disclosure of a nonrecognized event include?",
+        "When is a customer bankruptcy after year-end recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00676.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the lawsuit.** The injury happened in October, Year 1, so the settlement is a recognized event. Adjustment: $90,000 - $50,000 already accrued = $40,000.\n2. **Classify the inventory sale.** The sale confirms that net realizable value had fallen below cost by year-end, also a recognized event. Write-down: $70,000 - $52,000 = $18,000.\n3. **Classify the fire.** It happened in February, Year 2, a new condition. It is nonrecognized: no adjustment, and disclosure if material.\n4. **Add the Year 1 adjustments.** $40,000 + $18,000 = $58,000.\n\nOn the exam, when a draft already includes an accrual, adjust by the difference, not by the full settlement.",
+      "followups": [
+        "What litigation liability does Panda report at year-end?",
+        "At what amount is the inventory reported at December 31, Year 1?",
+        "In which year is the fire loss recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00676.mcq-explain-choices": 1,
+    "MCQ-FAR-00676.mcq-concept": 1,
+    "MCQ-FAR-00676.mcq-steps": 1
+  }
+}

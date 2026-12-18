@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01143",
+  "hash": "8e0addcd0208",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01143.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the fire. Deferral of gain on insurance proceeds under §1033 is elective, while §1031 and a direct conversion under §1033 defer gain whether or not the taxpayer wants them to.\n\n**A fire, with the insurance reinvested.** This is the answer. When property is destroyed and the owner receives insurance proceeds, §1033 lets the owner elect to defer the gain by reinvesting in qualifying replacement property. Polar can simply not make the election and report the gain in 2026, even though it does reinvest the proceeds. The new plant then takes a basis equal to its cost.\n\n**An exchange of land for a warehouse.** This is a like-kind exchange under §1031, which is mandatory when its requirements are met. Polar cannot elect out. To recognize the gain, it would have to sell the land for cash and buy the warehouse in a separate transaction.\n\n**A deferred exchange through a qualified intermediary.** A deferred exchange is still a §1031 exchange. Using a QI and meeting the 45-day and 180-day deadlines puts the transaction inside §1031, and once it is inside, nonrecognition applies automatically.\n\n**A condemnation for another lot.** When the government transfers replacement property instead of cash, the conversion is direct. No gain is recognized whether or not the owner elects; the election matters only when proceeds are received.\n\n| Transaction | Rule | Deferral |\n|---|---|---|\n| Like-kind exchange, simultaneous or deferred | §1031 | Mandatory |\n| Involuntary conversion, proceeds received | §1033 | Elective |\n| Involuntary conversion, direct | §1033 | Mandatory |",
+      "followups": [
+        "What if the fire produced a loss instead of a gain?",
+        "How long does Polar have to buy replacement property?",
+        "Does §1031 also defer losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01143.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the main differences between the two nonrecognition rules: whether deferral is automatic or a choice. The idea: §1031 is a rule about what a transaction is. If the taxpayer exchanges qualifying real property for qualifying real property, the gain or loss is deferred, whatever the taxpayer would prefer. Section 1033 is relief for an owner that did not choose to give up its property, so the Code lets the owner decide whether to use it.\n\nThe rules from the chapter:\n\n- **Section 1031** is mandatory when its requirements are met, for simultaneous and deferred exchanges alike.\n- **Section 1033** lets an owner whose property is destroyed, stolen, condemned, or sold under threat of condemnation **elect** to defer gain by reinvesting the proceeds within the replacement period. It applies only to gains.\n- In a **direct conversion**, where the owner receives replacement property instead of cash, nonrecognition is mandatory.\n\nPolar would rather recognize its gains now, against its net operating loss carryforward. Its two §1031 exchanges defer gain no matter what, and so does the condemnation that brought it another lot. Only the fire, where Polar received insurance proceeds, leaves the choice to Polar: by not electing §1033, it reports the gain in 2026, and the new plant takes a cost basis.\n\nSee [Involuntary Conversions (IRC §1033)](/tcp/property-transactions/nontaxable-disposition-of-assets#involuntary-conversions-irc-1033).",
+      "followups": [
+        "What events count as involuntary conversions?",
+        "What basis does the new plant take if Polar elects?",
+        "How is a theft loss on business property treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01143.mcq-explain-choices": 1,
+    "MCQ-TCP-01143.mcq-concept": 1
+  }
+}

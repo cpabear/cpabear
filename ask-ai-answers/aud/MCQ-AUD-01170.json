@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01170",
+  "hash": "383c0b001d72",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01170.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to issue no review report, because the review is incomplete. AR-C 90 requires written representations from management for all statements and periods covered by the review report. Without them the review cannot be completed, and no review report may be issued on an incomplete review.\n\n**Issue no review report, because the review is incomplete.** This is the answer. The representation letter is required review evidence, so the CEO's refusal leaves the review incomplete however clean the other procedures were.\n\n**Issue a review report with a qualified conclusion.** A review does not modify its conclusion for missing evidence. A qualified conclusion answers a known material departure, and none was found.\n\n**Issue a review report that disclaims a conclusion.** In an audit, a refusal to provide written representations can lead to a disclaimer of opinion, but a review has no disclaimer.\n\n**Issue an unmodified report, since the procedures found no departures.** Clean results from inquiry and analytical procedures do not replace the written representations. The inquiries were mostly oral, and the letter is what puts management's key answers in writing.\n\nThe bank's March 31 deadline is there to distract; a deadline does not change what a review requires. The accountant should also consider withdrawing and whether the refusal raises doubts about management's integrity.",
+      "followups": [
+        "What representations does the letter usually contain?",
+        "Who should sign Grizzly's representation letter?",
+        "Could the CPA offer a compilation instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01170.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the representation letter is essential to a review. A review's evidence comes mainly from inquiry and analytical procedures, and the inquiries are mostly oral. The representation letter puts management's key answers in writing and makes its responsibilities explicit: that it has fulfilled its responsibility for the statements, recorded all transactions, provided all relevant information, answered every inquiry fully and truthfully, disclosed its related parties, any known fraud, any noncompliance with laws, and the information relevant to going concern, and accounted for subsequent events. Without it, the review cannot be completed.\n\nA review also has no way to report around missing evidence:\n\n| Problem | Review response |\n|---|---|\n| A known material departure | Qualified or adverse conclusion |\n| Procedures that cannot be completed, such as a refused representation letter or unanswered key inquiries | No review report is issued |\n\nThere is no review disclaimer. That is the difference from an audit, where a refusal to provide written representations can lead to a disclaimer of opinion.\n\nGrizzly's inquiries and analytical procedures found no departures, but the CEO refuses to sign the letter. The review is incomplete, so Birch & Burrow issues no review report, whatever the bank's deadline. It should also consider withdrawing and whether the refusal raises doubts about management's integrity. See [Written Representations](/aud/attestation-and-review-engagements/accounting-and-review-services#written-representations).",
+      "followups": [
+        "What date should the representation letter carry?",
+        "What other refusals leave a review incomplete?",
+        "Which periods must the letter cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01170.mcq-explain-choices": 1,
+    "MCQ-AUD-01170.mcq-concept": 1,
+    "MCQ-AUD-01170.mcq-remember": 1
+  }
+}

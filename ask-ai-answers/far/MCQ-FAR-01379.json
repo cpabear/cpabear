@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01379",
+  "hash": "9834829b8e52",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01379.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. A recipient that holds assets for a beneficiary the donor named reports contribution revenue if it has variance power or is financially interrelated with the beneficiary; otherwise it is an agent and reports a liability.\n\n**$60,000.** This is the answer. The gift for Bear Haven comes with no power to redirect it, and Bruin and Bear Haven are not financially interrelated, so Bruin holds the $60,000 as an agent, with a liability to Bear Haven.\n\n**$100,000.** This also treats the $40,000 gift for Bear Valley Hospital as a liability: $60,000 + $40,000. Bruin has no variance power over that gift, but it is financially interrelated with the hospital, so the gift is Bruin's contribution revenue, and the hospital reports an interest in Bruin's net assets.\n\n**$160,000.** This treats the $100,000 gift for Polar University as a liability because the donor named Polar: $60,000 + $100,000. The donor explicitly gave Bruin the unilateral power to redirect the gift, which is variance power, so the gift is Bruin's contribution.\n\n**$200,000.** This treats every gift that names a beneficiary as an agency transaction. Variance power and a financial interrelationship each make a gift the recipient's contribution, so only one of the three is a liability.\n\n| Gift | Variance power? | Interrelated? | Bruin reports |\n|---|---|---|---|\n| Polar, $100,000 | Yes | No | Contribution revenue |\n| Bear Haven, $60,000 | No | No | Liability |\n| Bear Valley, $40,000 | No | Yes | Contribution revenue |",
+      "followups": [
+        "How does Polar University report the $100,000 gift?",
+        "What makes two NFPs financially interrelated?",
+        "How does Bear Haven report its $60,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01379.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a recipient reports gifts it receives for someone else.\n\n**The idea.** A community foundation that takes in money earmarked for another charity may be a real recipient of a gift, or just a pass-through. It is a real recipient if it can decide where the money goes, or if it is so closely tied to the beneficiary that the gift stays, in effect, within the same group. Otherwise it is only holding the money for the beneficiary.\n\n**The rule.** The recipient records contribution revenue if either:\n\n- the donor explicitly gave it **variance power**, the unilateral power to redirect the assets to another beneficiary, or\n- the recipient and the beneficiary are **financially interrelated**: one can influence the other's operating and financial decisions, and one has an ongoing economic interest in the other's net assets.\n\nIf neither applies, the recipient is an agent and records a liability to the specified beneficiary.\n\n**Applied here.** The Polar gift carries variance power and the Bear Valley gift goes to an interrelated hospital, so both are Bruin's contribution revenue ($140,000). The Bear Haven gift meets neither test, so Bruin reports a $60,000 liability.\n\nSee [Transfers Through Intermediaries](/far/specialized-reporting/not-for-profit-accounting#transfers-through-intermediaries).",
+      "followups": [
+        "What if the donor kept the right to redirect the gift?",
+        "How does Bear Valley Hospital report its gift?",
+        "Does Polar recognize anything before Bruin pays it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01379.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask of each gift: variance power?** Only the Polar gift ($100,000) has it, so it is Bruin's contribution revenue.\n2. **Ask of the others: financially interrelated?** Bruin and Bear Valley Hospital are, so the $40,000 is also Bruin's contribution revenue.\n3. **Whatever is left is an agency transaction.** The $60,000 for Bear Haven: Bruin records cash and a liability to Bear Haven.\n4. **Check the total.** Revenue $100,000 + $40,000 = $140,000; liability $60,000; together $200,000 of cash received.\n\nBruin's liability to specified beneficiaries is $60,000. On the exam, follow the two questions in order: variance power first, then financial interrelationship.",
+      "followups": [
+        "What entry does Bruin make when it pays Bear Haven?",
+        "How does Bear Haven report its right to the gift?",
+        "What if Bruin were interrelated with Bear Haven too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01379.mcq-explain-choices": 1,
+    "MCQ-FAR-01379.mcq-concept": 1,
+    "MCQ-FAR-01379.mcq-steps": 1
+  }
+}

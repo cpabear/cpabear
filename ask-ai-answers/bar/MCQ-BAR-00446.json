@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00446",
+  "hash": "e134d73c2721",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00446.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. Under the current rate method, the subsidiary's net assets of €10,000,000 are translated at a rate $0.04 higher at the end of Year 2 than at the start, so their dollar value rises by €10,000,000 × $0.04 = $400,000, reported in other comprehensive income.\n\n**($400,000).** The amount is right, but the sign is reversed. The subsidiary holds more euro assets than euro liabilities, a net asset position. When the euro strengthens from $1.06 to $1.10, those net assets are worth more dollars, so the adjustment is a positive $400,000, not a loss.\n\n**$0.** This holds the adjustment back until Polar sells the subsidiary. Translation adjustments are recognized in other comprehensive income each period as rates change. A later sale reclassifies the amount accumulated in equity into net income, as part of the gain or loss on the sale, but that does not delay the Year 2 adjustment.\n\n**$400,000.** This is the answer. Net assets were €16,000,000 - €6,000,000 = €10,000,000 all year, since the subsidiary broke even and paid no dividends. At $1.06 they were worth $10,600,000, and at $1.10 they are worth $11,000,000, a $400,000 increase.\n\n**$640,000.** This translates only the assets at the new rate: €16,000,000 × $0.04 = $640,000. The current rate method translates the liabilities at the current rate too, and their dollar value rises by €6,000,000 × $0.04 = $240,000. The adjustment is $640,000 - $240,000 = $400,000, which is the net assets times the rate change.\n\nThe adjustment is translation exposure: it changes Polar's reported equity but not its cash flows, which is why it goes to other comprehensive income rather than net income.",
+      "followups": [
+        "What if the euro had fallen to $1.02 instead?",
+        "What is economic exposure, and does Polar face it?",
+        "How is translation exposure different from transaction exposure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00446.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests translation exposure and the current rate method.\n\nThe idea: when a U.S. parent owns a foreign subsidiary that keeps its books in euros, the parent must translate the subsidiary's statements into dollars to consolidate them. If the euro moves, the same euro balance sheet is worth a different number of dollars, even though nothing happened to the subsidiary's business. That change is translation exposure.\n\nThe rule: when the subsidiary's functional currency is its local currency, ASC 830 calls for the current rate method:\n\n| Item | Rate |\n|---|---|\n| Assets and liabilities | Current (balance sheet) rate |\n| Revenues and expenses | Rates when they occurred (a weighted-average rate in practice) |\n| Equity | Historical rates |\n\nBecause assets and liabilities move with the current rate while equity stays at historical rates, the statement does not balance on its own. The plug is the translation adjustment, which goes to other comprehensive income, not net income. The adjustment is driven by net assets: a net asset position gains when the foreign currency strengthens and loses when it weakens.\n\nFor Polar's subsidiary, net assets stayed at €16,000,000 - €6,000,000 = €10,000,000 all year, because it broke even and paid no dividends. Translated:\n\n| Date | Net assets in dollars |\n|---|--:|\n| Start of Year 2, €10,000,000 × $1.06 | $10,600,000 |\n| End of Year 2, €10,000,000 × $1.10 | $11,000,000 |\n| Translation adjustment | $400,000 |\n\nThat is why the answer is $400,000 in other comprehensive income. See [Currency Exchange Risk](/bar/business-analysis-prospective/economic-and-market-influences#currency-exchange-risk).",
+      "followups": [
+        "Does translation exposure change Polar's cash flows?",
+        "Which rate translates the subsidiary's revenues and expenses?",
+        "What happens to the accumulated adjustment if Polar sells the subsidiary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00446.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the method.** The subsidiary's functional currency is the euro, so Polar translates under the current rate method, and the translation adjustment goes to other comprehensive income.\n2. **Find net assets.** €16,000,000 of assets - €6,000,000 of liabilities = €10,000,000.\n3. **Check whether net assets changed.** The subsidiary broke even and paid no dividends, so net assets were €10,000,000 at both the start and the end of Year 2.\n4. **Find the rate change.** $1.10 - $1.06 = $0.04 per euro, a stronger euro.\n5. **Multiply.** €10,000,000 × $0.04 = $400,000.\n6. **Set the direction.** A net asset position gains when the foreign currency strengthens, so the adjustment is a positive $400,000.\n7. **Cross-check.** €10,000,000 × $1.10 = $11,000,000 at the end, less €10,000,000 × $1.06 = $10,600,000 at the start, is $400,000.\n\nThe answer is $400,000.\n\nOn the exam, multiply the rate change by net assets, not total assets. Liabilities are translated at the current rate too, so their change offsets part of the assets' change.",
+      "followups": [
+        "What if the subsidiary had liabilities larger than its assets?",
+        "How does the adjustment show up in consolidated equity?",
+        "Why aren't translation adjustments reported in net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00446.mcq-explain-choices": 2,
+    "MCQ-BAR-00446.mcq-concept": 2,
+    "MCQ-BAR-00446.mcq-steps": 2
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00929",
+  "hash": "ea70854d5112",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00929.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Nothing, since the solved line makes them agree by construction.\" A rollforward that solves for one of its lines agrees with the ledger no matter what the ledger shows. Any error in the ledger is absorbed into the solved figure.\n\n**Nothing, since the solved line makes them agree by construction.** This is the answer. Collections were entered as whatever amount made the schedule end at $227,000, so the agreement was built in. It is evidence of nothing about the ledger or about collections.\n\n**That the ledger balance is right, since every other line is sourced.** The sourced lines are only part of the test. The solved collections figure absorbs whatever difference exists, so the rollforward would agree whether the ledger is right or not.\n\n**That collections are right, since the rollforward ties to the ledger.** The collections figure was chosen to make the rollforward agree, so the agreement cannot confirm it. Collections on account come from the cash receipts journal.\n\n**That both are right, if collections are less than total cash receipts.** Total cash receipts include cash sales and other receipts that never touched receivables, so a solved figure below the $950,000 total proves nothing. It could still be wrong by any amount.\n\nThe fix is to source the last line too: take collections on account from the cash receipts journal, separated from cash sales and other receipts, and include any recoveries reinstated. The rollforward then produces an ending balance that can be compared with the ledger, and a difference is where the investigation starts.",
+      "followups": [
+        "Which parts of the $950,000 are not collections on account?",
+        "Why must recoveries reinstated get their own line?",
+        "When is solving for a line acceptable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00929.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A rollforward is evidence only if each of its lines comes from a source independent of the account being tested. The beginning balance is agreed to last period's closing balance, and each activity line comes from its own journal or documents. The computed ending balance is then compared with the general ledger. If they agree, the activity and the balance support each other; if not, the difference is where the investigation starts.\n\nSolving for a line breaks that. If collections are entered as the figure that makes the schedule end at the ledger balance, the schedule must agree with the ledger, whatever the ledger says. Any error in the ledger, such as an unposted credit memo or an unsupported manual entry, slides silently into the solved figure. The chapter calls this a plug, and it is one of the two forms of the most common trap.\n\n| Line | How it is set | What agreement shows |\n|---|---|---|\n| Sourced from a journal | Independently | The line and the ledger support each other |\n| Solved as a balancing figure | To force agreement | Nothing |\n\nThe chapter's Polar exercise shows the cost. The staff solved for collections and got a figure $5,600 short of the collections on account in the cash receipts journal. Rebuilt from sources, the rollforward showed that the ledger held $4,600 the documents did not support, and that a $1,000 recovery line was missing.\n\nSolving for a missing amount is still how you answer an exam question when a fact is withheld. It is just not a review procedure. See [The Rollforward Identity](/far/accounting-basics/reconciliations-and-rollforwards#the-rollforward-identity).",
+      "followups": [
+        "What other form does the plug trap take?",
+        "How should Polar separate collections from other receipts?",
+        "What did the rebuilt Polar rollforward reveal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00929.mcq-explain-choices": 1,
+    "MCQ-FAR-00929.mcq-concept": 1,
+    "MCQ-FAR-00929.mcq-remember": 1
+  }
+}

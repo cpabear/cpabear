@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00532",
+  "hash": "310edad1e769",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00532.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $288,000. The bonus is constrained, so the transaction price is $900,000. The equipment's share is $900,000 × ($800,000 ÷ $1,000,000) = $720,000, and 40% of that is $288,000.\n\n**$288,000.** This is the answer. Installation and maintenance have not begun, so they add nothing for Year 1.\n\n**$312,000.** This adds the $60,000 bonus to the equipment's allocation: ($720,000 + $60,000) × 40% = $312,000. Kodiak has never built equipment of this type and has no basis for predicting the outcome. With no experience to rely on, it cannot conclude that a significant reversal probably will not occur, so the constraint excludes the bonus.\n\n**$320,000.** This applies 40% to the equipment's $800,000 standalone selling price. The standalone selling prices total $1,000,000 against a $900,000 price, so the $100,000 discount is spread across all three obligations, leaving $720,000 for the equipment.\n\n**$360,000.** This applies the equipment's 40% progress to the whole $900,000 price. Installation and maintenance are separate performance obligations, and none of their work has been done.\n\nEach wrong choice skips one step of the model: the constraint, the allocation, or the separation of the obligations.",
+      "followups": [
+        "What if Kodiak had met the target on most similar contracts?",
+        "When are installation and maintenance revenue recognized?",
+        "How is the discount shared among the three obligations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00532.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question walks one contract through Steps 3, 4, and 5 of the model, and each step rules out a wrong choice.\n\n**Step 3, the transaction price.** The $60,000 bonus is variable consideration, included only to the extent it is probable that a significant reversal will not occur. Limited experience with similar contracts raises the risk of a reversal, and Kodiak has none with this type of equipment. So the bonus is excluded, and the transaction price is the fixed $900,000.\n\n**Step 4, allocation.** The price is allocated by relative standalone selling price, which spreads the $100,000 discount over all three obligations:\n\n| Obligation | SSP | Share | Allocated |\n|---|--:|--:|--:|\n| Custom equipment | $800,000 | 80% | $720,000 |\n| Installation | 50,000 | 5% | 45,000 |\n| Maintenance | 150,000 | 15% | 135,000 |\n| Total | $1,000,000 | 100% | $900,000 |\n\n**Step 5, recognition.** The equipment has no alternative use to Kodiak, and Kodiak has a right to payment for work to date, so it is recognized over time: $720,000 × 40% = $288,000. Installation and maintenance have not begun.\n\nThe contrast with the chapter's Bear Co. contract is the bonus. Bear had met the output level on 9 of its last 10 similar contracts, so it included its bonus. Kodiak has no record at all and must leave its bonus out until the uncertainty resolves. That is why the answer is $288,000. See [Putting It Together: A Multi-Element Contract](/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract).",
+      "followups": [
+        "How would the bonus be allocated if it were included?",
+        "What entry records the $288,000?",
+        "Why is the equipment recognized over time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00532.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the transaction price.** Kodiak has never built equipment of this type and has no basis for predicting the output level, so it cannot conclude that a significant reversal probably will not occur. The $60,000 bonus is constrained, and the price is $900,000.\n2. **Total the standalone selling prices.** $800,000 + $50,000 + $150,000 = $1,000,000.\n3. **Allocate to the equipment.** $800,000 ÷ $1,000,000 = 80%, and $900,000 × 80% = $720,000.\n4. **Apply progress.** The equipment is 40% complete: $720,000 × 40% = $288,000.\n5. **Add the other obligations.** Installation and maintenance have not begun: $0.\n6. **Total.** $288,000.\n\nThe answer is $288,000.\n\nOn the exam, multi-element questions reward going in order. Settle the price, then the allocation, then the timing, and each distractor falls away at its own step.",
+      "followups": [
+        "What amount is allocated to the installation?",
+        "How much maintenance revenue is recognized per quarter later?",
+        "What if the equipment were 100% complete at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00532.mcq-explain-choices": 1,
+    "MCQ-BAR-00532.mcq-concept": 1,
+    "MCQ-BAR-00532.mcq-steps": 1
+  }
+}

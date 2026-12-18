@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00830",
+  "hash": "3da1831d3546",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00830.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($3.60). The current year's cumulative preferred dividend is added to the loss from continuing operations, because the preferred shareholders' claim comes ahead of the common shareholders, who bear both the loss and the dividend.\n\n**($3.60).** This is the answer. The dividend is $30,000 whether or not it was declared, because the preferred stock is cumulative. The loss attributable to common shareholders is $150,000 + $30,000 = $180,000, and $180,000 ÷ 50,000 = ($3.60).\n\n**($3.00).** This leaves out the preferred dividend because the board did not declare it: $150,000 ÷ 50,000. The current year's dividend on cumulative preferred stock is deducted whether or not it is declared.\n\n**($2.40).** This subtracts the dividend from the loss, making the loss smaller: ($150,000 - $30,000) ÷ 50,000. The dividend belongs to the preferred shareholders, so it makes the common shareholders' loss larger, not smaller.\n\n**$1.40.** This is basic EPS for net income: ($100,000 - $30,000) ÷ 50,000 = $1.40. Panda reports that figure too, but the question asks for the continuing operations line, which is a loss.\n\nThe three lines tie together: ($3.60) for continuing operations plus $5.00 for discontinued operations ($250,000 ÷ 50,000) equals $1.40 for net income.",
+      "followups": [
+        "Why isn't the dividend subtracted from discontinued operations?",
+        "What if the preferred stock were noncumulative?",
+        "Would options change diluted loss per share here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00830.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how preferred dividends work in basic EPS when a company has a loss and discontinued operations.\n\n**The idea.** Preferred shareholders have a claim that comes ahead of the common shareholders. When the company loses money, the common shareholders bear the whole loss, and the preferred dividend still comes ahead of them. So the dividend makes the common shareholders' loss larger.\n\n**The rule.**\n\n- The preferred dividend for the period (for cumulative stock, the current year's dividend, declared or not) is subtracted from income from continuing operations and from net income. When there is a loss, subtracting it means adding it to the loss.\n- The per-share amount for discontinued operations is that line divided by the shares, with no dividend adjustment.\n\n**Applied to Panda:**\n\n| Line | Numerator | Basic per share |\n|---|---:|---:|\n| Loss from continuing operations, plus the $30,000 dividend | ($180,000) | ($3.60) |\n| Discontinued operations | 250,000 | 5.00 |\n| Net income, less the $30,000 dividend | $70,000 | $1.40 |\n\nThe per-share amounts add across, ($3.60) + $5.00 = $1.40, because the dividend reduces both the continuing operations line and net income. The continuing operations line is ($3.60). See [Net Losses and Discontinued Operations](/far/specialized-reporting/public-company-reporting#net-losses-and-discontinued-operations).",
+      "followups": [
+        "Which line is the control number for antidilution?",
+        "What if the board had declared and paid the dividend?",
+        "Must the discontinued operations per-share amount be on the face?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00830.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the preferred dividend for the period.** The stock is cumulative, so the current year's $30,000 counts even though the board declared nothing.\n2. **Adjust the continuing operations line.** Add the dividend to the loss: $150,000 + $30,000 = $180,000 loss attributable to common shareholders.\n3. **Divide by the weighted average shares.** $180,000 ÷ 50,000 = $3.60, a loss, shown as ($3.60).\n4. **Check with the other lines.** Discontinued operations: $250,000 ÷ 50,000 = $5.00, with no dividend adjustment. Net income: ($100,000 - $30,000) ÷ 50,000 = $1.40. And ($3.60) + $5.00 = $1.40, so the lines tie.\n5. **Answer.** Basic loss per share from continuing operations is ($3.60).\n\nOn the exam, read which line the question asks for. When a stem gives both a loss from continuing operations and positive net income, one choice is nearly always the net income figure.",
+      "followups": [
+        "What if Panda had 60,000 weighted average shares?",
+        "What would net income per share be without the dividend?",
+        "How would the lines look with a $50,000 dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00830.mcq-explain-choices": 1,
+    "MCQ-FAR-00830.mcq-concept": 1,
+    "MCQ-FAR-00830.mcq-steps": 1
+  }
+}

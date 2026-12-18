@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00474",
+  "hash": "ca3cf67ced71",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00474.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a stateful inspection firewall. Kingfisher needs a firewall that knows which connections employees started, so it can admit the replies and refuse everything else, without reading content. Tracking connections is exactly what stateful inspection adds.\n\n**Packet-filtering firewall.** This is the simplest type, but it is too simple for the need. It judges each packet on its own header, one packet at a time, and keeps no record of the connections in progress. So it cannot tell a genuine reply to an employee's request from unsolicited traffic that happens to use the same addresses and ports.\n\n**Stateful inspection firewall.** This is the answer. It examines headers plus the state of each connection, so it admits replies to connections started from inside and refuses unsolicited inbound traffic. It does not read content, which Kingfisher does not need, and it is the simplest type that meets the rule.\n\n**Web application firewall.** A WAF protects a particular web application by inspecting the web requests sent to it, blocking attacks such as SQL injection. It is not built to manage employees' outbound connections to the internet.\n\n**Application-level (proxy) firewall.** A proxy firewall relays traffic on the user's behalf and examines its content. It could do the job, but content inspection is more than Kingfisher needs, and it is slower. The stem asks for the simplest type that meets the need.\n\nThe two qualifiers in the stem do the sorting: \"does not need to examine content\" rules out the proxy and the WAF, and \"replies to a connection an employee started\" rules out the packet filter.",
+      "followups": [
+        "What would a next-generation firewall add here?",
+        "When would a packet-filtering firewall be enough?",
+        "Should Kingfisher's rule set end with a default deny?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00474.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the firewall types and what each one examines.\n\nA firewall allows or blocks traffic between networks according to rules. The types differ in how much of the traffic they examine, and the more a firewall reads, the more it can catch, though reading content makes a proxy slower.\n\n| Type | What it examines | Strength and limit |\n|---|---|---|\n| Packet-filtering | Each packet's header, one at a time | Fast and simple; no record of connections, no content |\n| Stateful inspection | Headers plus the state of each connection | Admits replies to inside connections, refuses unsolicited traffic; no content |\n| Application-level (proxy) | Content of traffic for specific applications | Can block malicious content; slower |\n| Next-generation (NGFW) | Stateful inspection plus application and user awareness, usually with intrusion prevention | Several layers in one device |\n| Web application firewall | Web requests to one application | Blocks SQL injection and cross-site scripting |\n\nKingfisher's rule depends on memory: to know that an inbound packet is a reply, the firewall has to remember that an employee started that connection. A packet filter has no such memory. A stateful firewall keeps a record of each connection, so it can apply the rule. The proxy, next-generation, and web application firewalls add awareness of content or applications, which Kingfisher has said it does not need. So the simplest type that meets the need is a stateful inspection firewall. See [Firewall Types](/isc/security/mitigation#firewall-types).",
+      "followups": [
+        "Which firewall type could block malicious content?",
+        "Does a stateful firewall stop malware in a reply?",
+        "Where would Kingfisher place a WAF?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00474.mcq-explain-choices": 1,
+    "MCQ-ISC-00474.mcq-concept": 1,
+    "MCQ-ISC-00474.mcq-remember": 1
+  }
+}

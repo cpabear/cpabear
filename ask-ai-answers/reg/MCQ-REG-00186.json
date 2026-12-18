@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00186",
+  "hash": "bfa7ead34e82",
+  "answers": [
+    {
+      "id": "MCQ-REG-00186.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. The credit before the phase-out is 50% × $60,000 = $30,000, and Grizzly's 6 full-time equivalents above 10 reduce it by 6/15, or $12,000.\n\n**$10,800.** This reduces the credit by 16/25, dividing all of Grizzly's FTEs by 25: $30,000 × 16/25 = $19,200 off, leaving $10,800. The reduction counts only the FTEs above 10 and divides them by 15. Zero credit at 25 FTEs is where the formula ends, not how it is computed.\n\n**$12,000.** This keeps 6/15 of the credit instead of taking it away: 6/15 × $30,000 = $12,000. The 6/15 is the reduction, so Grizzly keeps the other 9/15.\n\n**$18,000.** This is the answer. Grizzly is a taxable employer, so the credit starts at 50% of the $60,000 of premiums it pays (not the $80,000 total), or $30,000. It has 16 - 10 = 6 FTEs above 10, so the size reduction is 6/15 × $30,000 = $12,000. Its average wages are below the indexed amount, so there is no wage reduction. The credit is $30,000 - $12,000 = $18,000.\n\n**$30,000.** This is the full credit with no phase-out. With 16 FTEs, Grizzly has 6 more than 10, so its credit is reduced by 6/15.\n\nThe $20,000 of premiums the employees pay plays no part in the credit; it only confirms that Grizzly pays more than half of the premiums.",
+      "followups": [
+        "What if Grizzly's wages were one-fifth above the indexed amount?",
+        "At how many FTEs does the credit disappear?",
+        "Can Grizzly claim the credit again in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00186.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the small business health care credit phases out as an employer gets larger.\n\nThe full credit, 50% of the employer's premium contributions for a taxable employer, goes only to the smallest, lowest-paying employers. The credit shrinks in two ways, each figured on the credit before any reduction, and the two reductions are added together:\n\n| Reduction | Begins above | Fraction of the credit lost | Credit gone at |\n|---|---|---|---|\n| Size | 10 FTEs | (FTEs - 10) ÷ 15 | 25 FTEs |\n| Wages | An indexed average wage amount | Excess wages ÷ that amount | Twice that amount |\n\nThe size fraction runs over the 15 FTEs between 10 and 25, which is why it divides by 15.\n\nGrizzly is taxable and pays $60,000 of the premiums, so its credit before the phase-out is 50% × $60,000 = $30,000. With 16 FTEs, it is 6 above 10 and loses 6/15, or 40%, which is $12,000. Its wages are below the indexed amount, so there is no wage reduction. The credit is $30,000 - $12,000 = $18,000. See [Phase-Out of the Credit](/reg/business-law/government-regulation-of-business#phase-out-of-the-credit).",
+      "followups": [
+        "How is the wage reduction measured?",
+        "What if both reductions applied at once?",
+        "What must Grizzly do to qualify for the credit at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00186.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the base.** Use only the premiums Grizzly pays: $60,000. The employees' $20,000 does not count.\n2. **Apply the rate.** Grizzly is a taxable employer, so the rate is 50%: 50% × $60,000 = $30,000.\n3. **Compute the size reduction.** FTEs above 10: 16 - 10 = 6. Fraction: 6 ÷ 15 = 40%. Reduction: 40% × $30,000 = $12,000.\n4. **Compute the wage reduction.** Average wages are below the indexed amount, so it is $0.\n5. **Subtract.** $30,000 - $12,000 - $0 = $18,000.\n\nThe answer is $18,000.\n\nOn the exam, test the size fraction at both ends: it must take nothing at 10 FTEs and everything at 25. (FTEs - 10) ÷ 15 passes both tests; FTEs ÷ 25 fails the first. Then check by the fraction kept: 9/15 × $30,000 = $18,000.",
+      "followups": [
+        "What if Grizzly had 22 FTEs instead?",
+        "What if Grizzly were tax-exempt?",
+        "What if Grizzly had only 10 FTEs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00186.mcq-explain-choices": 1,
+    "MCQ-REG-00186.mcq-concept": 1,
+    "MCQ-REG-00186.mcq-steps": 1
+  }
+}

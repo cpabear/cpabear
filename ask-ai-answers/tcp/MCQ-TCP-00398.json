@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00398",
+  "hash": "81032ecb37de",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00398.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,000. Debt basis carries over from last year at $18,000 and rises only by the net increase, which counts the loss carried in from 2025 as one of the year's decreases.\n\n**$37,000.** This is the answer. The net increase is $30,000 of income less the $5,000 distribution and the $6,000 loss carried in: $30,000 - $5,000 - $6,000 = $19,000. It restores debt basis first: $18,000 + $19,000 = $37,000, still below the $60,000 face.\n\n**$43,000.** This leaves the carried-forward loss out of the net increase: $18,000 + ($30,000 - $5,000) = $43,000. A loss suspended under the basis limit is treated as a loss of the next year, so it is one of 2026's decreases.\n\n**$48,000.** This restores debt basis by all $30,000 of income: $18,000 + $30,000. Only the net increase restores debt basis, and the distribution and the carried loss come out first.\n\n**$60,000.** This is the staff's beginning balance, the note's face. Debt basis carries over from last year's Form 7203 at $18,000. Starting at face would let basis that earlier losses already used support new deductions.\n\nThe rest of the income, $30,000 - $19,000 = $11,000, goes to stock basis. The distribution reduces it to $6,000, and the carried loss uses that $6,000, so Pat deducts the whole $6,000 in 2026 and her stock basis ends at zero.",
+      "followups": [
+        "What if Panda repaid $20,000 of the note in 2026?",
+        "Why does the draft's $60,000 overstate Pat's deductions?",
+        "What if Pat had no loss carried forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00398.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two checks a reviewer makes on S corporation debt basis: the beginning balance and the net increase that restores it.\n\nFirst, carryforwards. Beginning debt basis should equal last year's ending debt basis on Form 7203, not the note's face. Earlier losses reduced Pat's debt basis to $18,000, and starting over at $60,000 would let the same basis support deductions twice.\n\nSecond, restoration. A reduction in debt basis is reversed only by a **net increase**: the amount by which the year's income items exceed all of the year's decreases, including distributions, nondeductible expenses, losses, and losses carried in from earlier years. A net increase restores debt basis first, up to the face, before it increases stock basis.\n\n| Pat's 2026 | Amount |\n|---|---:|\n| Ordinary business income | $30,000 |\n| Less distribution | (5,000) |\n| Less loss carried in from 2025 | (6,000) |\n| Net increase | $19,000 |\n| Debt basis: $18,000 + $19,000 | $37,000 |\n\nThe carried loss counts because a loss suspended under the basis limit is treated as a loss of the next year. It also goes through the stock basis schedule in the usual order: stock basis gets the other $11,000 of income, the distribution reduces it to $6,000, and the loss uses that $6,000.\n\nSo Pat's debt basis at year-end is $37,000. See [S Corporation Debt Basis](/tcp/entity-tax-compliance/how-to-review-basis-schedules#s-corporation-debt-basis).",
+      "followups": [
+        "Do nondeductible expenses reduce the net increase too?",
+        "What happens once debt basis reaches the note's face?",
+        "Where does the reviewer find last year's ending balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00398.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from last year's ending balances.** Stock basis $0, debt basis $18,000, loss carried in $6,000. Ignore the draft's $60,000.\n2. **Compute the net increase.** $30,000 - $5,000 - $6,000 = $19,000.\n3. **Restore debt basis first.** $18,000 + $19,000 = $37,000, which is under the $60,000 face, so all of it goes to debt basis.\n4. **Give the rest of the income to stock basis.** $30,000 - $19,000 = $11,000.\n5. **Apply the distribution.** $11,000 - $5,000 = $6,000, with no gain.\n6. **Apply the carried loss.** It uses the $6,000, so Pat deducts all of it and stock basis ends at zero.\n\nAnswer: $37,000.\n\nOn the exam, a draft's beginning balance is the first thing to test. If it does not match last year's ending figure, every line below it is suspect.",
+      "followups": [
+        "What if Panda had distributed $25,000 instead?",
+        "How would a $10,000 distribution change debt basis?",
+        "What is Pat's stock basis at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00398.mcq-explain-choices": 1,
+    "MCQ-TCP-00398.mcq-concept": 1,
+    "MCQ-TCP-00398.mcq-steps": 1
+  }
+}

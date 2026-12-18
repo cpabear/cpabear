@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01199",
+  "hash": "5f327f863c1b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01199.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a city official with suitable skill will oversee the service. Before providing any nonaudit service, a GAGAS auditor must determine that management has designated an individual with suitable skill, knowledge, or experience to oversee the service and accept responsibility for its results.\n\n**That the city's audit committee has preapproved the service.** Audit committee preapproval of services is an SEC and PCAOB requirement for issuer audits. GAGAS looks instead at who in the audited entity will oversee the service and take responsibility for it.\n\n**That the GAO has approved the service in writing.** The GAO issues the Yellow Book, but it does not approve individual engagements or services. The auditor applies the independence framework and the nonaudit service requirements itself.\n\n**That staff who are not on the audit engagement team will perform the service.** Using separate staff can be a safeguard against some threats, but GAGAS does not require it. The condition GAGAS requires concerns management's oversight of the service.\n\n**That a city official with suitable skill will oversee the service.** This is the answer. Calculating depreciation for the statements the firm audits is a nonaudit service. Bear City must designate someone who understands the service well enough to oversee it and who accepts responsibility for the results, so that the firm does not end up making management's decisions.\n\nMeeting that condition is necessary but not the whole job. The auditor also evaluates the threats the service creates, such as auditing its own depreciation figures, and applies safeguards where needed; if the threats cannot be reduced to an acceptable level, the auditor declines the service. And the auditor may never assume management responsibilities.",
+      "followups": [
+        "What counts as assuming a management responsibility under GAGAS?",
+        "What if no city official has the needed skill?",
+        "How does GAGAS's independence framework work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01199.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests GAGAS's approach to nonaudit services. An auditor who also does work for the client risks auditing its own work or drifting into management's role. GAGAS, which is stricter than the AICPA Code in places, guards against that in two ways.\n\nFirst, the **independence conceptual framework**: the auditor identifies threats to independence, evaluates their significance, and applies safeguards to eliminate them or reduce them to an acceptable level. If safeguards cannot do that, the auditor declines or withdraws.\n\nSecond, two rules specific to nonaudit services:\n\n- The auditor may **never assume management responsibilities** for the audited entity.\n- Before providing any nonaudit service, the auditor must determine that management has **designated an individual with suitable skill, knowledge, or experience** to oversee the service and accept responsibility for its results.\n\nThe second rule keeps decisions with the entity. The auditor can do the calculations, but someone at the entity must understand them well enough to judge them and must own the result.\n\nBear City wants Honeycomb & Hollow to calculate depreciation for statements the firm audits. Before agreeing, the firm must confirm that a city official with suitable skill will oversee the service and accept responsibility for the results, then evaluate the remaining threats under the framework. Audit committee preapproval is an SEC and PCAOB idea for issuers, and the GAO does not approve services. See [Ethics and Independence](/aud/attestation-and-review-engagements/governmental-auditing#ethics-and-independence).",
+      "followups": [
+        "What are GAGAS's five ethical principles?",
+        "Is GAGAS stricter than the AICPA Code on nonaudit services?",
+        "When must the auditor decline a nonaudit service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01199.mcq-explain-choices": 1,
+    "MCQ-AUD-01199.mcq-concept": 1,
+    "MCQ-AUD-01199.mcq-remember": 1
+  }
+}

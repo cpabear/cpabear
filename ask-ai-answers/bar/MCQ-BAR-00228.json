@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00228",
+  "hash": "81d020a95b8f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00228.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 18,000 filters. The price falls to $80 × 0.90 = $72, so the contribution margin falls from $80 - $56 = $24 to $72 - $56 = $16 a filter. To hold operating income, Polar must earn the same total contribution margin as now, 12,000 × $24 = $288,000, and $288,000 ÷ $16 = 18,000 filters.\n\n**11,250 filters.** This is breakeven at the new price, $180,000 ÷ $16. It covers fixed costs but drops operating income to zero, not the current $288,000 - $180,000 = $108,000.\n\n**13,200 filters.** This assumes volume must rise by the same 10% that the price falls: 12,000 × 1.10. The cut takes $8 out of a $24 margin, a third of it, so volume must rise by half.\n\n**13,333 filters.** This holds total revenue constant: 12,000 × $80 = $960,000, and $960,000 ÷ $72 = 13,333. Each extra filter still costs $56 in variable costs, so the same revenue spread over more filters earns less margin, and income falls.\n\n**18,000 filters.** This is the answer. To check: 18,000 × $16 = $288,000 of contribution margin, less $180,000 of fixed costs, is $108,000, the same as now.",
+      "followups": [
+        "What if the cut also required a $32,000 ad campaign?",
+        "Why does a 10% cut need 50% more volume?",
+        "How deep a cut could Polar afford at 15,000 filters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00228.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second test of a price change: what volume the company needs at the new price just to hold operating income where it is.\n\nThe idea: a price cut lowers the margin on every unit, including the ones the company would have sold anyway. When the margin is small relative to the price, even a modest cut takes a big bite out of it, so volume has to rise a lot to make up the difference.\n\nThe rule:\n\nVolume to hold operating income = Current total contribution margin ÷ New contribution margin per unit\n\nIf the price change also changes fixed costs, add the change in fixed costs to the numerator.\n\n| | Now | After a 10% cut |\n|---|---:|---:|\n| Price | $80 | $72 |\n| Contribution margin per filter | $24 | $16 |\n| Filters needed for $288,000 of CM | 12,000 | 18,000 |\n\nThe cut takes $8 out of a $24 margin, a third of it, so Polar must sell half again as many filters, 18,000, just to stay at $108,000 of operating income. Unless marketing expects volume to rise by more than 50%, the cut lowers income. The chapter's Bear Co. example makes the same point: cutting the Standard cooler's price $10 takes a quarter of its $40 margin and needs a third more volume. See [Testing a Price Change](/bar/business-analysis-prospective/planning-techniques#testing-a-price-change).",
+      "followups": [
+        "Why doesn't holding revenue constant hold income constant?",
+        "How would higher fixed costs change the required volume?",
+        "What volume would a 5% price cut require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00228.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the current contribution margin.** $80 - $56 = $24 a filter.\n2. **Find the current total.** 12,000 × $24 = $288,000. Operating income is $288,000 - $180,000 = $108,000.\n3. **Find the new price.** $80 × 0.90 = $72.\n4. **Find the new contribution margin.** $72 - $56 = $16 a filter.\n5. **Find the volume that keeps total contribution margin.** $288,000 ÷ $16 = 18,000 filters.\n6. **Check.** 18,000 × $16 - $180,000 = $108,000, unchanged.\n\nThe answer is 18,000 filters, 50% more than now.\n\nOn the exam, a quick way to see the scale: required volume rises by the ratio of the old margin to the new one, $24 ÷ $16 = 1.5.",
+      "followups": [
+        "What would income be at 16,000 filters?",
+        "How would the answer change if variable costs fell $4?",
+        "What is Polar's breakeven at the new price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00228.mcq-explain-choices": 1,
+    "MCQ-BAR-00228.mcq-concept": 1,
+    "MCQ-BAR-00228.mcq-steps": 1
+  }
+}

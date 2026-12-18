@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01357",
+  "hash": "45bc9a4c5889",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01357.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. The expected present value technique starts from the probability-weighted expected cash flow and reflects risk exactly once.\n\n**$243,056.** This deducts the $7,500 risk adjustment and then discounts at 8%, a rate that already includes a risk premium: $262,500 × 0.925926. Risk is counted twice, which understates fair value.\n\n**$250,000.** This is the answer. The expected cash flow is $270,000; less the $7,500 risk adjustment, it is $262,500; discounted at the 5% risk-free rate, $262,500 × 0.952381 = $250,000. Discounting the unadjusted $270,000 at the 8% risk-adjusted rate gives the same amount, because both routes reflect the same risk once.\n\n**$257,143.** This discounts the $270,000 expected cash flow at the 5% risk-free rate without the risk adjustment: $270,000 × 0.952381. Risk is left out, which overstates fair value.\n\n**$278,571.** This uses the most likely amount, $300,000, less the risk adjustment: $292,500 × 0.952381. The expected present value technique uses the probability-weighted average of all the outcomes, not the single most likely one.\n\n| Cash flow | Risk adjustment | Rate | Result |\n|---|---|---|---|\n| $262,500 | Deducted | 5% | $250,000, risk counted once |\n| $270,000 | None | 8% | $250,000, risk counted once |\n| $262,500 | Deducted | 8% | $243,056, risk counted twice |\n| $270,000 | None | 5% | $257,143, risk left out |",
+      "followups": [
+        "What is the discount rate adjustment technique?",
+        "How would this change for a payment in two years?",
+        "Why is the most likely amount ignored here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01357.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the expected present value technique and how it reflects risk.\n\nThe idea: when a cash flow could turn out several ways, one approach is to average the possible outcomes, weighting each by its probability, and then discount. But an average still carries risk: market participants would pay less for an uncertain $270,000 than for a certain one. That risk has to be priced in, once.\n\nThe rule: the expected cash flow is the probability-weighted average of the possible outcomes. Risk is then reflected in one of two ways: discount the expected cash flow at a rate that adds market participants' risk premium to the risk-free rate, or deduct a risk adjustment from the cash flow and discount at the risk-free rate. Counting risk twice, or leaving it out, misstates fair value.\n\nApplied here: the expected cash flow is 25% × $120,000 + 50% × $300,000 + 25% × $360,000 = $270,000. Panda deducts the $7,500 risk adjustment and discounts at the 5% risk-free rate: $262,500 × 0.952381 = $250,000. The other route, $270,000 × 0.925926 at the 8% rate, gives the same $250,000. The most likely amount, $300,000, plays no part.\n\nSee [Expected Cash Flows](/far/special-topics-and-transactions/fair-value-measurement#expected-cash-flows).",
+      "followups": [
+        "Which approach does the expected present value technique belong to?",
+        "When is the discount rate adjustment technique used instead?",
+        "How do option pricing models fit the income approach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01357.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Weight each outcome.** 25% × $120,000 = $30,000; 50% × $300,000 = $150,000; 25% × $360,000 = $90,000.\n2. **Add them.** Expected cash flow = $30,000 + $150,000 + $90,000 = $270,000.\n3. **Deduct the risk adjustment.** $270,000 - $7,500 = $262,500.\n4. **Discount at the risk-free rate.** One year at 5%: $262,500 × 0.952381 = $250,000.\n5. **Check the other route.** $270,000 × 0.925926 = $250,000, the same amount, so risk is counted once either way.\n\nFair value is $250,000. On the exam, count how many times risk enters: in the cash flow or in the rate, never both and never neither.",
+      "followups": [
+        "What if the payment came in two years instead?",
+        "What if the risk adjustment were $10,000?",
+        "Why not discount the $300,000 most likely amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01357.mcq-explain-choices": 1,
+    "MCQ-FAR-01357.mcq-concept": 1,
+    "MCQ-FAR-01357.mcq-steps": 1
+  }
+}

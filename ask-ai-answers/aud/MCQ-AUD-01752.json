@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01752",
+  "hash": "b91eb696dea0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01752.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is audit; limited procedures. The pension note is part of the basic financial statements, which the firm audits, while the ten-year schedule of contributions is required supplementary information (RSI), which the firm does not audit.\n\n**Audit; audit.** This assumes that anything the GASB requires is part of the basic financial statements. The GASB does require the schedule, but as information that accompanies the statements, not as part of them. Being required is what makes it RSI rather than optional supplementary information; it does not bring it inside the opinion.\n\n**Audit; limited procedures.** This is the answer. Notes are an integral part of the basic financial statements, so the pension note, including the $42,000,000 net pension liability, is audited and covered by the opinion. The schedule of contributions gets the three limited procedures: inquiry of management about how it was prepared, comparison with the statements and what the firm learned in the audit, and written representations. The firm gives no opinion or assurance on it.\n\n**Limited procedures; audit.** This swaps the two. A candidate who thinks of the notes as commentary and the ten-year table as hard numbers might pick it, but the category depends on where the standard setter puts the information, not on how it looks.\n\n**Limited procedures; limited procedures.** This treats everything about pensions as RSI. Pension and OPEB schedules are RSI, but the note on the same plan is part of the statements, so the firm audits it.\n\n| Item | Category | Firm's work |\n|---|---|---|\n| Pension note | Part of the basic financial statements | Audit |\n| Ten-year schedule of contributions | RSI | Limited procedures |\n\nThe $60,000,000 covered payroll plays no part in the classification.",
+      "followups": [
+        "Is the schedule of changes in net pension liability also RSI?",
+        "What does the report say about the schedule of contributions?",
+        "Is the MD&A treated the same way as the pension schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01752.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what required supplementary information is and where it sits relative to the basic financial statements. In plain English: some information must travel with the financial statements without being part of them. The auditor audits the statements, notes included, but only applies limited procedures to that accompanying information.\n\n**The rule.** Required supplementary information (RSI) is information that a designated accounting standard setter, such as the GASB or the FASB, requires to accompany the basic financial statements. The standard setter considers it essential for placing the statements in context, but it is not part of them. For governments, RSI includes management's discussion and analysis, budgetary comparison schedules for the general fund and major special revenue funds with legally adopted annual budgets, and pension and OPEB schedules, such as the schedule of changes in the net pension liability and the schedule of contributions. The notes, by contrast, are an integral part of the basic financial statements.\n\n**Applied here.** Bear City's pension information is split. The note that describes the plan and reports the $42,000,000 net pension liability is part of the basic financial statements, so the firm audits it. The ten-year schedule of contributions is RSI, so the firm applies limited procedures (inquiry, comparison, and written representations) and gives no opinion or assurance on it. The pension amounts and the covered payroll do not change either category.\n\nSee [Required Supplementary Information](/aud/completing-the-audit-and-reporting/supplementary-information#required-supplementary-information).",
+      "followups": [
+        "How does RSI differ from other supplementary information?",
+        "Why are budgetary comparison schedules always RSI now?",
+        "What happens if Bear City omits the schedule of contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01752.mcq-explain-choices": 1,
+    "MCQ-AUD-01752.mcq-concept": 1
+  }
+}

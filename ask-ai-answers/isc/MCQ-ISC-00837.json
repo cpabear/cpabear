@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00837",
+  "hash": "86c32958c04d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00837.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a $25,000 payment was duplicated or added on the way. Comparing the record count and the dollar total on both sides of an interface shows not just that something went wrong, but what kind of error it was.\n\n**A payment was lost on the way to the bank.** A lost payment would leave the bank with fewer records and a smaller total than Bear sent. Here the bank has more of both: 213 payments against 212, and $1,871,300 against $1,846,300.\n\n**A $25,000 payment was duplicated or added on the way.** This is the answer. The bank has exactly one more payment and exactly $25,000 more ($1,871,300 - $1,846,300 = $25,000). One extra record of $25,000 matches the single $25,000 payment to Polar being sent or processed twice, or a $25,000 payment being inserted. Either way, Bear must find it and stop it.\n\n**A payment's amount was altered on the way, with no payment added.** Altering an amount changes the dollar total but leaves the count alone. The count rose by one, so a record was added.\n\n**The transfer was complete and accurate, since every payment arrived.** Every payment Bear sent may well have arrived, but that is only half the test. An interface must also deliver data without duplicating or adding to it, and the bank received a payment Bear did not send.\n\n| Pattern at the receiving end | Count | Total | Likely cause |\n|---|---|---|---|\n| Record lost | Lower | Lower | Dropped on the way |\n| Record duplicated or added | Higher | Higher | Sent twice or inserted |\n| Amount altered | Same | Different | Changed on the way |",
+      "followups": [
+        "What other controls belong on an interface?",
+        "What happens to records that fail an interface's edit checks?",
+        "How would a hash total help on this interface?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00837.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests interface controls. An ERP system exchanges data with many other systems: e-commerce sites, banks, customers and suppliers, payroll providers, and data warehouses. Each connection is an interface, and every interface is a control point. Data must arrive complete, accurate, and authorized, and it must not be duplicated or lost on the way.\n\nThe chapter lists the typical interface controls: record counts and control totals compared on both sides, edit checks on incoming data, error queues that someone reviews, and reconciliations between the two systems. Counts and totals do the most work here, because together they reveal the type of error. A record lost lowers both the count and the total. A record duplicated or added raises both. An amount changed on the way moves the total but not the count.\n\nBear's comparison shows one more payment and $25,000 more at the bank than Bear sent: 213 - 212 = 1, and $1,871,300 - $1,846,300 = $25,000. Both moved up, by exactly one $25,000 record, so a $25,000 payment, most likely the one to Polar, was sent twice or added. The comparison does its job only if someone follows up and stops the extra payment.\n\nSee [Systems That Interact with ERP and AIS](/isc/information-systems/enterprise-and-accounting-information-systems#systems-that-interact-with-erp-and-ais).",
+      "followups": [
+        "Why is an unreviewed error queue a completeness risk?",
+        "Which systems commonly exchange data with an ERP system?",
+        "How is EDI different from other interfaces?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00837.mcq-explain-choices": 1,
+    "MCQ-ISC-00837.mcq-concept": 1
+  }
+}

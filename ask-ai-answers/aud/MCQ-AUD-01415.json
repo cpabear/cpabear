@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01415",
+  "hash": "4ae442e47b3f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01415.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the CFO having one wire sent without the second approval, giving no reason. Override is management deliberately going around a control that works for everyone else; the other three choices describe controls that are poorly designed or not operating, which are deficiencies.\n\n**Second approval never set up in the banking software.** A control that was never put in place is a deficiency in its design or implementation. Nobody went around anything, because there was no working control to go around.\n\n**Officers approve without reading the invoices.** Here the control exists, but it is not operating as intended, because the approvers are not doing the review their approval is supposed to represent. That is a deficiency in operation.\n\n**CFO had one wire sent without the second approval.** This is the answer. The two-officer approval works for the other wires Kodiak sends each month. The CFO, from above the system, had staff skip it for one wire and gave no reason. That is override: the control operates effectively, and management chooses to bypass it.\n\n**Treasurer can set up payees and release wires.** Letting one person both create payees and send money is a classic segregation-of-duties weakness, a design deficiency. It creates an opportunity for fraud, but it does not involve management overriding a working control.\n\nThe distinction matters to the auditor. Deficiencies can be found by testing controls. Override cannot, because the controls test clean for everyone except the person who bypassed them. That is why the risk of override is treated as a significant risk on every audit and met with the three required procedures.",
+      "followups": [
+        "When is bypassing a control management intervention instead?",
+        "Why can't the auditor set aside the risk of override?",
+        "Which procedures respond to the risk of override?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01415.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between management override and a control deficiency.\n\nThe idea: a control can fail in two very different ways. It can be broken, because it was badly designed or is not being performed. Or it can work perfectly for everyone while someone with enough authority simply steps around it. The first is a deficiency; the second is override.\n\nThe rule: management override is management's ability to manipulate accounting records and prepare fraudulent financial statements by overriding controls that otherwise appear to be operating effectively. The control system cannot prevent it, because management sits above the system. A deficiency, by contrast, means a control is poorly designed or not operating. AU-C 240 and AS 2401 treat the risk of override as present in every entity and as a significant risk that cannot be set aside.\n\nApplied to Kodiak: the second approval missing from the software, approvals given without reading the invoices, and a treasurer who both sets up payees and releases wires are all deficiencies, because the control itself is flawed. The CFO's instruction to send one wire without the second approval, with no reason, is override, because the approval works for every other wire and management chose to bypass it.\n\nSee [Management Override: A Risk in Every Audit](/aud/internal-control/limitations-of-controls-and-management-override#management-override-a-risk-in-every-audit).",
+      "followups": [
+        "Why don't clean tests of controls reduce override risk?",
+        "What are the three common methods of override?",
+        "How does override risk differ from the revenue recognition presumption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01415.mcq-explain-choices": 1,
+    "MCQ-AUD-01415.mcq-concept": 1
+  }
+}

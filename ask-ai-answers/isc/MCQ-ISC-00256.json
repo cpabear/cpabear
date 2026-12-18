@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00256",
+  "hash": "0f3c4b237390",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00256.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,400. The subquery averages all six claims, $900, and only one Sales claim is above it.\n\n**$1,400.** This is the answer. The subquery has no `WHERE` clause of its own, so it averages every claim in the table: ($300 + $850 + $650 + $1,400 + $1,500 + $700) ÷ 6 = $5,400 ÷ 6 = $900. The outer query keeps Sales claims above $900, and only the $1,400 claim qualifies.\n\n**$2,250.** This compares the Sales claims with the Sales average, ($300 + $850 + $650 + $1,400) ÷ 4 = $3,200 ÷ 4 = $800, and adds $850 + $1,400 = $2,250. That treats the outer `WHERE Department = 'Sales'` as if it also filtered the subquery. It does not: the subquery has its own `WHERE` clause, and here it has none.\n\n**$2,900.** This totals every claim above $900, $1,400 + $1,500, including Finance's $1,500 claim. The outer `WHERE` keeps only Sales claims.\n\n**An error, because `WHERE` cannot use an aggregate function.** An aggregate cannot sit directly in a `WHERE` clause, but this one is inside its own `SELECT`. The subquery computes the average first, and the outer `WHERE` compares each row with the single value it returns.",
+      "followups": [
+        "How would I compare each claim with its department's average?",
+        "Why can't AVG(Amount) go directly in WHERE?",
+        "What if the subquery returned more than one row?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00256.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a subquery that returns one value, and the rule that the outer query's filters do not reach inside it.\n\n`WHERE` works row by row, so on its own it cannot compare a row with an average. A subquery solves that: `(SELECT AVG(Amount) FROM Expenses)` runs by itself, returns one number, and the outer query uses it as if it had been typed into the condition. Two rules keep such a query honest: the subquery must return exactly one value, and its population is set only by its own `WHERE` clause.\n\n| Benchmark | Subquery | Value | Sales claims above it | Total |\n|---|---|---:|---|---:|\n| All claims (this query) | `SELECT AVG(Amount) FROM Expenses` | $900 | $1,400 | $1,400 |\n| Sales claims only | Adds `WHERE Department = 'Sales'` | $800 | $850 and $1,400 | $2,250 |\n\nIn this query, the outer `WHERE Department = 'Sales'` limits which claims are tested, but the benchmark is the average of all six claims, $5,400 ÷ 6 = $900. Only the $1,400 Sales claim exceeds it, so the query returns $1,400. Read the inner query as carefully as the outer one, because it decides what every row is measured against. See [Subqueries That Return One Value](/isc/data-management/sql-joins-and-query-review#subqueries-that-return-one-value).",
+      "followups": [
+        "When should a comparison use IN instead of >?",
+        "Does the outer WHERE ever filter the subquery?",
+        "Why is the subquery allowed to use AVG?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00256.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Work out the subquery first.** It has no `WHERE` clause, so it averages all six claims: $300 + $850 + $650 + $1,400 + $1,500 + $700 = $5,400, and $5,400 ÷ 6 = $900.\n2. **Apply the outer filters.** Keep rows where Department = 'Sales' and Amount > $900. The Sales claims are $300 (no), $850 (no), $650 (no), and $1,400 (yes).\n3. **Sum what is left.** Only $1,400 remains.\n4. **Answer.** The query returns $1,400.\n\nOn the exam, work out the subquery's value on its own, using only its own `WHERE` clause, before you look at the outer query.",
+      "followups": [
+        "What would the query return for Finance claims?",
+        "How does the Sales-only average change the answer?",
+        "What if a claim equaled exactly $900?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00256.mcq-explain-choices": 1,
+    "MCQ-ISC-00256.mcq-concept": 1,
+    "MCQ-ISC-00256.mcq-steps": 1
+  }
+}

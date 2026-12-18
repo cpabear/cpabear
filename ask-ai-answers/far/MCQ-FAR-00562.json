@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00562",
+  "hash": "bc71a1f0af2b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00562.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $520,000; $240,000. The landlord's allowance is a lease incentive, so it reduces the ROU asset, and the improvements Grizzly owns are recorded at their full cost.\n\n**$520,000; $240,000.** This is the answer. The allowance was received at commencement, so the ROU asset is the $600,000 lease liability less the $80,000 incentive: $520,000. Grizzly owns the improvements, so they are recorded at their $240,000 cost.\n\n**$600,000; $160,000.** This nets the allowance against the improvements: $240,000 - $80,000. The allowance is a payment from the lessor that reduces the cost of the lease, not the cost of the improvements.\n\n**$600,000; $240,000.** This keeps the allowance out of both, as a separate deferred credit, the way the old lease standard handled it. Under current lease accounting, an incentive received at or before commencement is subtracted from the ROU asset.\n\n**$680,000; $240,000.** This adds the allowance to the ROU asset, as if it were a payment Grizzly made at commencement. Payments the lessee makes at or before commencement are added; incentives it receives are subtracted.\n\nThe 12-year useful life is there to distract: it affects amortization, not the initial amounts. Grizzly will amortize the improvements over the shorter 8-year lease term, $240,000 ÷ 8 = $30,000 a year.",
+      "followups": [
+        "What if the landlord paid the allowance a year later?",
+        "How does the incentive change Grizzly's yearly lease cost?",
+        "How are the improvements amortized each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00562.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a tenant improvement allowance, a payment the landlord makes toward the tenant's build-out. The accounting depends on who owns the improvements. When the lessee owns them, as Grizzly does, two separate things happen:\n\n- **The improvements** are Grizzly's own assets. They are recorded as leasehold improvements at their full cost and amortized over the shorter of their useful life and the remaining lease term. The allowance does not reduce their cost.\n- **The allowance** is a lease incentive: a payment from the lessor that reduces the cost of the lease. An allowance received at or before commencement is subtracted from the ROU asset; one the lessor will pay later reduces the lease payments used to measure the liability.\n\nGrizzly's entries:\n\n```journal\nDr. Right-of-use asset[a] 520,000\nDr. Cash[a] 80,000\nCr. Lease liability[l] 600,000\n```\n\n```journal\nDr. Leasehold improvements[a] 240,000\nCr. Cash[a] 240,000\n```\n\nSo the ROU asset is $600,000 - $80,000 = $520,000, and the leasehold improvements are $240,000. Because the incentive lowers the ROU asset, it lowers lease cost over the eight years rather than the cost of the improvements. See [Tenant Improvement Allowances](/far/special-topics-and-transactions/lease-accounting#tenant-improvement-allowances).",
+      "followups": [
+        "Is a lease incentive receivable part of the lease payments?",
+        "Why doesn't the allowance reduce the improvements' cost?",
+        "How would a broker's commission change the ROU asset here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00562.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the lease liability.** $600,000, with no payments made at or before commencement.\n2. **Classify the allowance.** It is a payment from the landlord toward improvements Grizzly owns, so it is a lease incentive.\n3. **Measure the ROU asset.** Subtract the incentive received at commencement: $600,000 - $80,000 = $520,000.\n4. **Measure the leasehold improvements.** Grizzly owns them, so record their full cost: $240,000. The allowance does not reduce it.\n5. **Answer in the order asked.** $520,000; $240,000.\n\nLater, the improvements are amortized over the shorter of their 12-year life and the 8-year lease term: $240,000 ÷ 8 = $30,000 a year.\n\nOn the exam, ask who paid whom. Cash received from the lessor reduces the ROU asset; cash the lessee spends on improvements it owns is recorded at cost.",
+      "followups": [
+        "What is the improvements' carrying amount after Year 1?",
+        "Does the allowance change the lease liability?",
+        "Does Grizzly report the allowance as income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00562.mcq-explain-choices": 1,
+    "MCQ-FAR-00562.mcq-concept": 1,
+    "MCQ-FAR-00562.mcq-steps": 1
+  }
+}

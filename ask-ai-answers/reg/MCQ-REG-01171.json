@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01171",
+  "hash": "92cf259ce3d7",
+  "answers": [
+    {
+      "id": "MCQ-REG-01171.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$700 refund; $2,400 owed.\" The premium tax credit is refundable, and starting in 2026, any excess advance payment must be repaid in full.\n\n**No effect; no effect.** This treats the advance payments as final. They are based on projected income and are reconciled with the credit figured on the return, so a difference in either direction shows up on the return.\n\n**No effect; $2,400 owed.** This gets Hugo right but treats the premium tax credit as nonrefundable for Fay. If it were nonrefundable, her extra $700 would have no tax to offset and would be lost. The premium tax credit is one of the refundable credits, so it is paid out even to someone who owes no tax.\n\n**$700 refund; part of $2,400 owed, up to a cap.** This gets Fay right but applies the old law to Hugo. Before 2026, repayment of excess advance payments was capped based on income. OBBBA removed those caps starting in 2026, so the whole excess is repaid.\n\n**$700 refund; $2,400 owed.** This is the answer. Fay's credit exceeds her advance payments by $700, and because the credit is refundable, she receives the $700 even with no tax. Hugo's advance payments exceed his credit by $2,400, and he must repay all of it as additional tax.\n\n| Taxpayer | Comparison | Effect on the 2026 return |\n|---|---|---|\n| Fay | Credit exceeds advance payments by $700 | $700 refundable credit |\n| Hugo | Advance payments exceed credit by $2,400 | $2,400 added to tax, in full |",
+      "followups": [
+        "Which other credits are refundable?",
+        "Who receives the advance payments of the credit?",
+        "Why does it matter whether a credit is refundable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01171.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two features of the premium tax credit: it is refundable, and its advance payments are reconciled on the return.\n\nIn plain English, most people who buy insurance through a Marketplace exchange receive the premium tax credit during the year, paid straight to their insurer and based on the income they expect. The return then figures the real credit from actual income. If the real credit is larger, the taxpayer gets the difference; if it is smaller, the taxpayer pays the difference back.\n\nThe rules:\n\n- **Refundable.** The premium tax credit is a refundable credit. Like the earned income credit, it is treated like a tax payment, so the part that exceeds the tax is refunded.\n- **Repayment.** Excess advance payments are added to the tax. Starting in 2026, OBBBA requires any excess to be repaid in full; the old income-based caps on repayment no longer apply.\n\nApplied to Fay and Hugo: neither owes tax before credits. Fay's credit is $700 more than her advance payments, and because the credit is refundable, she receives $700. Hugo received $2,400 more in advance payments than his credit allows, so his return shows $2,400 of tax, and no cap reduces it.\n\nThe chapter's table of refundable and nonrefundable credits, and its note on the premium tax credit, are in [Refundable and Nonrefundable Credits](/reg/taxation-of-individuals/tax-computation-and-credits#refundable-and-nonrefundable-credits).",
+      "followups": [
+        "In what order are refundable and nonrefundable credits applied?",
+        "Is the lifetime learning credit refundable?",
+        "What happens to an unused nonrefundable credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01171.mcq-explain-choices": 1,
+    "MCQ-REG-01171.mcq-concept": 1
+  }
+}

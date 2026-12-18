@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00850",
+  "hash": "d27e3e3a13ef",
+  "answers": [
+    {
+      "id": "MCQ-REG-00850.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,004. Net investment income is $300,000 + $100,000 - $40,000 = $360,000, and the §4940 excise tax is 1.39% × $360,000 = $5,004.\n\n**$5,004.** This is the answer. The base is the foundation's interest, dividends, and net capital gains from investments, less the expenses of producing that income. Contributions received and grants paid stay out of it.\n\n**$5,560.** This leaves out the $40,000 of investment expenses: 1.39% × $400,000 = $5,560. The tax is on net investment income, so the expenses of managing the investments come off.\n\n**$11,954.** This counts the $500,000 of contributions as investment income: 1.39% × ($360,000 + $500,000) = 1.39% × $860,000 = $11,954. Gifts the foundation receives are not investment income.\n\n**$75,600.** This applies the 21% corporate rate: 21% × $360,000 = $75,600. A private foundation's net investment income bears the §4940 excise tax at 1.39%, not the corporate income tax.\n\nThe $250,000 of grants to local schools is there to distract. Grants are charitable distributions, which count toward the foundation's minimum distribution requirement; they are not expenses of producing investment income.",
+      "followups": [
+        "Does a public charity pay this tax on its investments?",
+        "Do the grants satisfy the 5% minimum distribution?",
+        "Is unrelated business income taxed separately from this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00850.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the §4940 excise tax on a private foundation's net investment income.\n\nIn plain English, a private foundation pays no regular income tax on its investments, but because a small group controls it, the Code charges it a small excise tax on what those investments earn. Public charities do not pay it.\n\nThe rule: the tax is 1.39% of net investment income, which is the foundation's interest, dividends, and net capital gains from investments, less the expenses of producing that income.\n\n| Item | In the base? | Amount |\n|---|---|---:|\n| Interest and dividends | Yes | $300,000 |\n| Net capital gains on investments | Yes | 100,000 |\n| Expenses of managing investments | Subtracted | (40,000) |\n| Contributions received | No: gifts are not investment income | |\n| Grants paid | No: charitable distributions, not investment expenses | |\n| Net investment income | | $360,000 |\n\nThe tax is 1.39% × $360,000 = $5,004.\n\nKeep the two flows apart. Money coming in as gifts and going out as grants is the foundation's charitable work; the tax looks only at its investments. The grants matter elsewhere, toward the minimum distribution of about 5% of investment assets. See [Private foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-foundations).",
+      "followups": [
+        "What other excise taxes apply to private foundations?",
+        "Would a private operating foundation pay this tax too?",
+        "Who are the foundation's disqualified persons?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00850.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the investment income.** Interest and dividends of $300,000 and net capital gains of $100,000: $300,000 + $100,000 = $400,000.\n2. **Subtract the expenses of producing it.** $400,000 - $40,000 = $360,000 of net investment income.\n3. **Leave out the rest.** The $500,000 of contributions are gifts, not investment income. The $250,000 of grants are charitable distributions, not investment expenses.\n4. **Apply the §4940 rate.** 1.39% × $360,000 = $5,004.\n\nThe answer is $5,004.\n\nOn the exam, a table that mixes gifts, grants, and investment items is testing whether you can find the investment items. Mark them before you compute anything.",
+      "followups": [
+        "What if investment expenses were $60,000 instead?",
+        "Would $400,000 of grants change the tax?",
+        "How does the 1.39% rate compare with the college endowment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00850.mcq-explain-choices": 1,
+    "MCQ-REG-00850.mcq-concept": 1,
+    "MCQ-REG-00850.mcq-steps": 1
+  }
+}

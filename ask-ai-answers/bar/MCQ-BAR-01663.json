@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01663",
+  "hash": "9e6c5ed2d1b4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01663.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. Transfers within one activity type are eliminated, and transfers between governmental and business-type activities are reported, net, on one transfers line.\n\n**$0.** This eliminates every transfer as interfund activity. Only transfers between funds of the same activity type are eliminated. The $500,000 from the water utility and the $300,000 to the parking facilities cross between governmental and business-type activities, so they appear on the transfers line.\n\n**$200,000.** This is the answer. Governmental activities received $500,000 from the water utility and sent $300,000 to the parking facilities: $500,000 - $300,000 = $200,000, a net transfer in that increases their net position.\n\n**$500,000.** This counts the transfer in from the water utility and ignores the $300,000 transfer out to the parking facilities. Both cross activity types, and the single transfers line in each column shows their net effect.\n\n**$800,000.** This adds the two transfers that cross activity types. One flows into governmental activities and the other flows out, so they offset rather than add.\n\n| Transfer | Between | Treatment |\n|---|---|---|\n| General fund to debt service fund | Two governmental funds | Eliminated |\n| General fund to capital projects fund | Two governmental funds | Eliminated |\n| General fund to parking facilities | Governmental and business-type | Transfers line, out |\n| Water utility to general fund | Business-type and governmental | Transfers line, in |\n\nBusiness-type activities report ($200,000) on the same line, and the total column shows zero.",
+      "followups": [
+        "Where does the transfers line sit in the statement?",
+        "How would a water purchase by the general fund be reported?",
+        "What if the parking transfer had been $600,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01663.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the government-wide statements handle transfers between funds.\n\nThe idea: the government-wide statements present the government as two activity types, governmental and business-type. Money moved between funds of the same type only moves from one pocket to another inside a column, so it disappears. Money moved between the two types changes each column's resources, so it is shown.\n\nThe rule:\n\n- Transfers within the same activity type are eliminated.\n- Transfers between governmental and business-type activities are reported on one line, \"Transfers,\" below the general revenues, netting to zero in the total column.\n- Interfund services provided and used, such as a department buying water from the utility at its regular rates, are not transfers; they stay as revenue and expense.\n\nApplied to Bear City: the $1,200,000 to the debt service fund and the $700,000 to the capital projects fund move money between governmental funds, so they are eliminated. The $500,000 from the water utility comes into governmental activities, and the $300,000 to the parking facilities goes out. Governmental activities report a net $200,000 on the transfers line, business-type activities report ($200,000), and the total is zero.\n\nSee [Interfund Eliminations](/bar/governmental-financial-statements/government-wide-financial-statements#interfund-eliminations) in the chapter.",
+      "followups": [
+        "How are interfund receivables between activity types reported?",
+        "How is internal service fund activity reported?",
+        "How do transfers appear in the total column?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01663.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each transfer.** Two are between governmental funds; two cross between governmental and business-type activities.\n2. **Eliminate the internal ones.** The $1,200,000 and the $700,000 stay inside governmental activities and drop out.\n3. **Start with the transfers in.** From the water utility: $500,000.\n4. **Subtract the transfers out.** To the parking facilities: $500,000 - $300,000 = $200,000.\n5. **Check the other column.** Business-type activities show ($200,000), so the total column is zero.\n\nGovernmental activities report $200,000 of transfers. On the exam, mark each transfer \"same column\" or \"across columns\" before netting anything.",
+      "followups": [
+        "What would business-type activities report on the transfers line?",
+        "Would a general fund payment for water be a transfer?",
+        "Where do transfers sit relative to unusual or infrequent items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01663.mcq-explain-choices": 1,
+    "MCQ-BAR-01663.mcq-concept": 1,
+    "MCQ-BAR-01663.mcq-steps": 1
+  }
+}

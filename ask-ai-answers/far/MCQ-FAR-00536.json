@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00536",
+  "hash": "dd770cca1301",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00536.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. The nonrefundable enrollment fees are an advance payment for the one-year memberships, so they are earned as the year passes. Members pay the fee again to renew, so the period is the one-year term, not the expected three-year stay.\n\n**$48,000.** This recognizes only the dues, 400 × $40 × 3 = $48,000, and leaves all of the enrollment fees as a liability. The fees are earned over the year of membership, and three months of it fall in Year 1.\n\n**$52,000.** This spreads the fees over the three-year expected stay: $48,000 × 3/36 = $4,000, plus $48,000 of dues. The period extends over expected renewals only when the renewal option is a material right. Members here pay the fee again to renew, so renewals give no material right.\n\n**$60,000.** This is the answer. Dues: 400 × $40 × 3 = $48,000. Fees: 400 × $120 = $48,000, of which 3/12, or $12,000, is earned. $48,000 + $12,000 = $60,000.\n\n**$96,000.** This recognizes all of the enrollment fees when members join: $48,000 + $48,000. Enrolling a member transfers no service, so it is not a performance obligation, and the fee cannot be recognized when the enrollment work is done.\n\nThe $20,000 of enrollment costs does not affect revenue: it is expensed, or capitalized if it meets the criteria for costs to fulfill a contract.",
+      "followups": [
+        "What if renewing members did not pay the fee again?",
+        "How much of the enrollment fees is a contract liability?",
+        "Can the enrollment costs be capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00536.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Many contracts start with a fee the customer pays once and cannot get back, such as a health club's joining fee. The fee is often tied to work at the start, such as enrolling the member. But that work transfers nothing to the customer, so it is not a performance obligation, and the fee cannot be recognized when the work is done.\n\nInstead, a **nonrefundable upfront fee** is an **advance payment for the future goods or services** in the contract, recognized as they are provided. The period depends on renewals:\n\n| Renewal terms | Recognition period |\n|---|---|\n| Renewal requires paying the fee again | The contract term |\n| Customer can renew without the fee, and that option is a material right | The contract term plus expected renewals |\n\nCub's members pay the $120 fee again to renew, so renewals carry no material right. Each fee is earned over its one-year membership, even though members stay three years on average:\n\n- Fees: 400 × $120 = $48,000, earned at $4,000 a month. October through December: $12,000.\n- Dues: 400 × $40 × 3 months = $48,000.\n- Year 1 revenue: $48,000 + $12,000 = $60,000, with $36,000 of fees still a contract liability.\n\nSee [Nonrefundable Upfront Fees](/far/special-topics-and-transactions/revenue-recognition#nonrefundable-upfront-fees).",
+      "followups": [
+        "How does a material right extend the recognition period?",
+        "What journal entry records the enrollment fees received?",
+        "Why isn't enrolling a member a performance obligation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00536.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Year 1 dues.** October through December is 3 months: 400 × $40 × 3 = $48,000.\n2. **Compute the total enrollment fees.** 400 × $120 = $48,000.\n3. **Set the recognition period for the fees.** Members pay the fee again to renew, so there is no material right; the period is the one-year membership, not the three-year expected stay.\n4. **Compute fees earned in Year 1.** $48,000 × 3/12 = $12,000.\n5. **Add.** $48,000 + $12,000 = $60,000.\n\nThe other $36,000 of fees is a contract liability at December 31, Year 1, and the $20,000 of enrollment costs does not affect revenue.\n\nOn the exam, check the renewal terms before choosing the period: a fee paid again on each renewal is spread over the contract term only.",
+      "followups": [
+        "What revenue do the fees produce in Year 2?",
+        "What if the memberships began on July 1?",
+        "How would monthly memberships change the fee's period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00536.mcq-explain-choices": 1,
+    "MCQ-FAR-00536.mcq-concept": 1,
+    "MCQ-FAR-00536.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01551",
+  "hash": "7f9216da509c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01551.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $380,000; $1,080,000. U.S. GAAP measures the noncontrolling interest at its acquisition-date fair value, usually from the market price of the shares the acquirer did not buy, and goodwill includes the NCI's portion (full goodwill).\n\n**$300,000; $1,000,000.** This measures the NCI at its 40% share of the identifiable net assets: 40% × $2,500,000 = $1,000,000, which gives goodwill of $2,800,000 - $2,500,000 = $300,000, Polar's portion only. IFRS permits this proportionate method, but U.S. GAAP does not.\n\n**$380,000; $1,080,000.** This is the answer. The NCI is 40,000 × $27 = $1,080,000. Goodwill is ($1,800,000 + $1,080,000) - $2,500,000 = $380,000.\n\n**$500,000; $1,200,000.** This values the noncontrolling shares at the $30 Polar paid: 40,000 × $30 = $1,200,000, and goodwill of $3,000,000 - $2,500,000. Polar's price per share includes a premium for control, which the noncontrolling shares, trading at $27, do not carry.\n\n**$880,000; $1,080,000.** The NCI is right, but goodwill is measured against the $2,000,000 carrying amount of Kodiak's net assets: $2,880,000 - $2,000,000. Polar records 100% of the identifiable net assets at fair value, $2,500,000.\n\nThe $380,000 of goodwill splits unevenly: Polar's portion is $1,800,000 - 60% × $2,500,000 = $300,000, and the NCI's is $1,080,000 - 40% × $2,500,000 = $80,000. The split is not 60% and 40% because Polar paid a control premium.",
+      "followups": [
+        "Where is the noncontrolling interest presented in the balance sheet?",
+        "Why can the NCI's per-share value be below Polar's price?",
+        "How would a bargain purchase be computed with this NCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01551.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the noncontrolling interest (NCI) is measured when the acquirer obtains control with less than 100% of the shares.\n\nThe idea: Polar controls all of Kodiak, so it records all of Kodiak's identifiable assets and liabilities, not just 60% of them. The 40% it does not own belongs to outside shareholders and appears in equity as the NCI.\n\nThe rules under U.S. GAAP:\n\n- **100% of the net assets.** The acquirer records 100% of the identifiable assets and liabilities at fair value.\n- **NCI at fair value.** The NCI is measured at its acquisition-date fair value, usually based on the market price of the shares the acquirer did not buy, and presented in equity, separately from the parent's equity.\n- **Full goodwill.** Goodwill = consideration + fair value of NCI - identifiable net assets, so it includes the NCI's portion.\n- **Control premium.** The NCI's fair value per share may be lower than the acquirer's price per share, because that price can include a premium for control.\n\nApplied to Polar: the NCI is 40,000 shares × $27 = $1,080,000, not 40,000 × $30 and not 40% of the net assets. Goodwill is ($1,800,000 + $1,080,000) - $2,500,000 = $380,000, of which $80,000 belongs to the NCI.\n\nThe chapter works a similar 80% example in [Noncontrolling Interest](/bar/technical-accounting-combinations-and-reporting/business-combinations#noncontrolling-interest).",
+      "followups": [
+        "How does IFRS measure the noncontrolling interest differently?",
+        "What journal entry records this acquisition?",
+        "How much goodwill belongs to Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01551.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the NCI at fair value.** Use the market price of the shares Polar did not buy: 40,000 × $27 = $1,080,000.\n2. **Add the consideration.** $1,800,000 + $1,080,000 = $2,880,000.\n3. **Use the fair value of 100% of the net assets.** $2,500,000, not the $2,000,000 carrying amount.\n4. **Compute goodwill.** $2,880,000 - $2,500,000 = $380,000.\n5. **Check the split.** Polar: $1,800,000 - $1,500,000 = $300,000. NCI: $1,080,000 - $1,000,000 = $80,000. Total: $380,000.\n\nGoodwill is $380,000 and the NCI is $1,080,000. On the exam, value the NCI from the noncontrolling shares' own price, not the acquirer's price per share, which includes the control premium.",
+      "followups": [
+        "What if the NCI's shares traded at $30?",
+        "How does the NCI appear in the acquisition entry?",
+        "What would goodwill be under the IFRS method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01551.mcq-explain-choices": 1,
+    "MCQ-BAR-01551.mcq-concept": 1,
+    "MCQ-BAR-01551.mcq-steps": 1
+  }
+}

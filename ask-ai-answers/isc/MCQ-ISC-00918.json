@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00918",
+  "hash": "81768c869e89",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00918.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 12; RequisitionID and ItemCode. First normal form gives every item on every requisition a row of its own, and once a requisition's number repeats on several rows, only the pair of requisition and item identifies each row.\n\n**5; RequisitionID.** This keeps one row per requisition, which leaves a list such as \"4410 Printer Paper, 30 boxes; 4475 Toner, 6 units\" in a single cell. A field holding a list is not atomic, the very thing first normal form forbids, so the table is not yet in 1NF.\n\n**12; ItemCode.** The row count is right, but item 4410 is on three requisitions, so it would appear on three rows. A key must be unique, so ItemCode alone cannot be it.\n\n**12; RequisitionID.** The row count is right, but after the split each requisition number repeats on every one of its items. Requisition 304 alone would have four rows, so the old key no longer identifies a row.\n\n**12; RequisitionID and ItemCode.** This is the answer: 2 + 3 + 1 + 4 + 2 = 12 rows, and because no item appears twice on one requisition, each pair is unique. It is the same shape as Bear Co.'s first normal form table, keyed by (InvoiceID, ProductID).\n\nRequestedBy and Department still repeat on each requisition's rows. They depend on RequisitionID alone, part of the key, which second normal form fixes next.",
+      "followups": [
+        "What if an item could appear twice on one requisition?",
+        "Which fields should move out in second normal form?",
+        "Are numbered columns like Item1 and Item2 a 1NF problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00918.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests first normal form, the first step in normalizing data that started life in a spreadsheet.\n\nIn plain English, each cell should hold one fact, and each row should be identifiable. A cell holding a list of items breaks this: you cannot sort, total, or search the items without picking the text apart.\n\nThe rule: a table is in **first normal form (1NF)** when every field holds a single, atomic value, there are no repeating groups (a list in one cell, or numbered columns such as Item1 and Item2), and each row is identified by a key. The fix is one row per item, and the key becomes whatever combination of fields now identifies a row.\n\nApplied to Grizzly: the Items cell becomes one row for each item on each requisition, 2 + 3 + 1 + 4 + 2 = 12 rows, with ItemCode and Quantity in their own columns. RequisitionID now repeats on each requisition's rows, and ItemCode repeats because item 4410 is on three requisitions, so neither works alone. Together they identify each row, since no item appears twice on one requisition: the key is (RequisitionID, ItemCode).\n\nFirst normal form makes the data queryable but often increases redundancy for now, as RequestedBy and Department repeat. The chapter's [First Normal Form](/isc/data-management/normalization-and-database-review#first-normal-form) section walks through the same split for Bear Co.'s invoices.",
+      "followups": [
+        "Why does 1NF make redundancy worse before it gets better?",
+        "What is a composite key?",
+        "How would second normal form split this table?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00918.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the 1NF problem.** The Items cell holds a list, so each item needs its own row.\n2. **Count the rows.** One row per item on each requisition: 2 + 3 + 1 + 4 + 2 = 12.\n3. **Test RequisitionID as the key.** Each requisition now has several rows (304 has four), so the number repeats. Not unique.\n4. **Test ItemCode as the key.** Item 4410 is on three requisitions, so the code repeats. Not unique.\n5. **Test the pair.** No item appears twice on one requisition, so each (RequisitionID, ItemCode) pair occurs once. That pair is the key.\n6. **Set aside the extras.** RequestedBy and Department affect neither the count nor the key.\n\nThe answer is 12; RequisitionID and ItemCode. Exam habit: after splitting a list into rows, retest the old key, because it usually repeats now.",
+      "followups": [
+        "What key would work if items could repeat on a requisition?",
+        "Is RequisitionID still useful after the split?",
+        "What does the table look like after second normal form?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00918.mcq-explain-choices": 1,
+    "MCQ-ISC-00918.mcq-concept": 1,
+    "MCQ-ISC-00918.mcq-steps": 1
+  }
+}

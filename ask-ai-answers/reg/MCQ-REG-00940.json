@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00940",
+  "hash": "bfa06c805a92",
+  "answers": [
+    {
+      "id": "MCQ-REG-00940.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is giving Kodiak's figures to an insurance agent seeking clients. A preparer may not disclose or use a client's return information without the client's written consent, except in situations the regulations allow.\n\n**Filing Kodiak's return with the IRS.** Filing the return is the reason Kodiak gave Panda the information, and the regulations allow it without consent.\n\n**Giving the return to a reviewing partner.** Sharing return information with others in the firm who work on the return is allowed. A partner who reviews the return before filing is working on it.\n\n**Producing the return under a court order.** Responding to a court order is one of the allowed disclosures, so Panda does not need Kodiak's consent to comply.\n\n**Giving Kodiak's figures to an insurance agent.** This is the answer. The agent is an outsider who wants the information to sell policies, a purpose that has nothing to do with preparing or filing the return. Panda needs Kodiak's written consent first. Without it, the disclosure brings a civil penalty under §6713 and can be a crime under §7216.\n\nOther duties cover the same information. As a financial institution under the Gramm-Leach-Bliley Act, Panda must safeguard it and keep a written information security plan, and the AICPA Code bars members from disclosing confidential client information without consent, with exceptions such as complying with a valid subpoena or summons and taking part in a peer review.",
+      "followups": [
+        "Does oral consent satisfy the written consent rule?",
+        "What exceptions does the AICPA Code allow?",
+        "What must Panda do after a data breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00940.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the statutory protection for tax return information. The idea: a client gives a preparer sensitive information to get a return prepared, and the law keeps the preparer from using it for anything else without permission.\n\nThe rule: a preparer may not disclose or use a client's return information without the client's **written consent**, except in situations the regulations allow, such as filing the return, responding to a court order, or sharing it with others in the firm who work on the return. Unauthorized disclosure brings a civil penalty under §6713 and can be a crime under §7216.\n\nApplied to Panda:\n\n- Filing the return with the IRS is the engagement itself. No consent is needed.\n- A partner reviewing the return before filing works on the return. No consent is needed.\n- A court order is an allowed exception. No consent is needed.\n- An insurance agent wants Kodiak's figures to find customers. That serves no purpose of the engagement, so Kodiak's written consent is required.\n\nTwo other sets of duties overlap with this one. The Gramm-Leach-Bliley Act treats preparers as financial institutions, so Panda must safeguard client data and keep a written information security plan. The AICPA Code of Professional Conduct separately bars members from disclosing confidential client information without consent.\n\nSee [Duties to Protect Client Information](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#duties-to-protect-client-information) in the chapter.",
+      "followups": [
+        "What does the FTC Safeguards Rule require after a breach?",
+        "How do the §6713 and §7216 penalties differ?",
+        "Can Panda share the return with its own staff?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00940.mcq-explain-choices": 2,
+    "MCQ-REG-00940.mcq-concept": 2
+  }
+}

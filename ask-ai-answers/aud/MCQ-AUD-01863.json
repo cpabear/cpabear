@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01863",
+  "hash": "e079938bccb3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01863.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to obtain an external peer review at least every three years. Every audit organization that performs GAGAS engagements needs one, and a CPA firm that already follows the AICPA's quality management standards does not need a second system.\n\n**Design a separate quality management system for GAGAS work.** The current Yellow Book does require a system of quality management, but a firm that already follows the quality management standards of the AICPA, the IAASB, or the PCAOB does not build a second one. It complies with those standards plus a few GAGAS-specific requirements. The mistake is assuming GAGAS work needs a system of its own.\n\n**Have the GAO approve its system before its first GAGAS audit.** The GAO, headed by the Comptroller General, issues the Yellow Book, but it does not approve individual audit organizations or their systems. The outside check on a firm's system is the external peer review.\n\n**Obtain an external peer review of its system every year.** This gets the frequency wrong. GAGAS requires an external peer review at least once every three years, so an annual review goes beyond what the standard requires.\n\n**Obtain an external peer review at least every three years.** This is the answer. GAGAS requires each audit organization to obtain an external peer review at least once every three years, whatever share of its practice the GAGAS work makes up.\n\nThe 15% share of the firm's practice is a detail that does not change any of these requirements.",
+      "followups": [
+        "What are the three possible peer review ratings?",
+        "Must the firm make its separate findings letter public?",
+        "Who else can ask to see the firm's peer review report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01863.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how GAGAS keeps audit organizations' work up to standard. The idea: readers of government audit reports need confidence that the audit organization has a working system for doing quality work, and that someone outside the organization checks that system regularly.\n\nThe rule has two parts. First, the current revision of the Yellow Book replaced the old system of quality control with a system of quality management, built around a quality risk assessment like the one in the AICPA's quality management standards. A CPA firm that already follows the quality management standards of the AICPA, the IAASB, or the PCAOB does not need a second system; it complies with those standards plus a few GAGAS-specific requirements. Second, each audit organization must obtain an external peer review at least once every three years.\n\nApplied here: Honeycomb & Hollow already runs a system under the AICPA's quality management standards, so it keeps that system and adds the GAGAS-specific requirements rather than designing a new one. What GAGAS does require is the external peer review at least once every three years. The GAO sets the standards but does not approve any firm's system, and the fact that GAGAS work will be only about 15% of the practice does not change the requirement.\n\nThe chapter covers this in [Quality Management and Peer Review](/aud/attestation-and-review-engagements/governmental-auditing#quality-management-and-peer-review), followed by the peer review ratings and who must see the report.",
+      "followups": [
+        "What does a pass with deficiencies rating mean?",
+        "How does an internal audit organization share its peer review report?",
+        "What makes a peer review rating fail?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01863.mcq-explain-choices": 1,
+    "MCQ-AUD-01863.mcq-concept": 1
+  }
+}

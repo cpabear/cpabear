@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01331",
+  "hash": "738233854d07",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01331.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reasonable assurance that the reports the firm issues are appropriate in the circumstances. Under SQMS 1, a firm's system of quality management aims at reasonable assurance, not certainty, and it is about the firm's own work, not its clients' statements.\n\n**Absolute assurance.** This overstates the level. No system can guarantee that every engagement is flawless, so SQMS 1 asks for reasonable assurance: high, but not absolute. The mistake is assuming that a well-designed system removes all risk of a deficient engagement.\n\n**Reasonable assurance that the reports are appropriate.** This is one of the two parts of the objective. The system aims to give the firm reasonable assurance that (1) the firm and its personnel fulfill their responsibilities under professional standards and applicable legal and regulatory requirements, and perform engagements in accordance with them, and (2) the engagement reports issued by the firm or its engagement partners are appropriate in the circumstances.\n\n**Free of material misstatement.** This borrows the auditor's goal on a single audit, where the auditor seeks reasonable assurance about whether the client's financial statements are free of material misstatement. The firm's system works one level up: it is about whether the firm and its people do their work properly and issue appropriate reports on all engagements, including reviews and compilations.\n\n**Limited assurance about ethics.** This mixes up two things. Limited assurance is the level of a review engagement, not the level the system aims for. And ethical requirements are only part of what the system covers; the first part of the objective reaches all of the firm's responsibilities under professional standards and applicable law and regulation.\n\n| Feature | The firm's system (SQMS 1) | One audit |\n|---|---|---|\n| Level of assurance | Reasonable | Reasonable |\n| About what | The firm's compliance and the appropriateness of its reports | The client's financial statements |",
+      "followups": [
+        "Which engagements does SQMS 1 apply to?",
+        "Why can't a quality system give absolute assurance?",
+        "What are the eight components of the system?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01331.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a firm's system of quality management is for. In plain English: the system is the firm's way of making sure, as far as it reasonably can, that its people do their work properly and that the reports going out the door are the right ones.\n\n**The rule.** SQMS 1, *A Firm's System of Quality Management*, applies to every firm that performs engagements under the SASs, SSARSs, or SSAEs. The system's objective is to provide the firm with reasonable assurance that:\n\n- the firm and its personnel fulfill their responsibilities under professional standards and applicable legal and regulatory requirements, and perform engagements in accordance with them; and\n- the engagement reports issued by the firm or its engagement partners are appropriate in the circumstances.\n\nReasonable assurance is high but not absolute. No system can guarantee that every engagement is flawless.\n\n**Applied here.** Honeycomb & Hollow performs audits, reviews, and compilations, all under AICPA standards, so SQMS 1 covers its whole practice. The objective is stated at the firm level and at the reasonable assurance level. That rules out absolute assurance, limited assurance, and any statement about a client's financial statements, which is the goal of an individual audit rather than of the firm's system. The firm's size and number of offices affect how elaborate its system is, not what the system is for.\n\nSee [The Firm's System of Quality Management](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-firms-system-of-quality-management).",
+      "followups": [
+        "How does a small firm's system differ from a large one's?",
+        "Who is ultimately responsible for the firm's system?",
+        "When did firms have to implement SQMS 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01331.mcq-explain-choices": 1,
+    "MCQ-AUD-01331.mcq-concept": 1
+  }
+}

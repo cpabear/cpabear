@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01083",
+  "hash": "5dd8c3a439a7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01083.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000: the hotel tax proceeds, constrained by enabling legislation, plus the debt service reserve, required by creditors, $150,000 + $200,000 = $350,000.\n\n**$150,000.** This counts the hotel tax but leaves out the debt service reserve, perhaps because the city agreed to the bond covenants itself. Agreeing to a covenant does not make it the city's own constraint. The bondholders are creditors, outside parties, and the city cannot remove their requirement on its own, so the $200,000 is restricted.\n\n**$200,000.** This counts the reserve but leaves out the hotel tax, because the city passed the law itself. A law the government passes can still restrict: enabling legislation that authorizes a revenue and legally requires its use for a specific purpose that outsiders can enforce creates a restriction. The hotel tax ordinance does both.\n\n**$350,000.** This is the answer. Both items carry constraints the city cannot lift by itself: $150,000 + $200,000 = $350,000.\n\n**$450,000.** This adds the $100,000 the council set aside for road repairs: $350,000 + $100,000 = $450,000. A set-aside by the council's own ordinance is committed fund balance, because the council can remove it by the same type of action. No outside party can enforce it.\n\nThe finance director's $60,000 earmark for software is not part of any choice. It expresses intent by an official, so it is assigned fund balance.",
+      "followups": [
+        "What makes the hotel tax enabling legislation rather than a commitment?",
+        "What if a state law required the tourism spending instead?",
+        "Would the debt service reserve be restricted net position too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01083.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes fund balance restricted: a constraint the government cannot remove on its own.\n\nThe idea: the strength of a constraint depends on who can lift it. If the city can undo a limit by passing another ordinance, the money is not truly locked. If someone outside the city's control can insist the money be used a certain way, it is.\n\nThe rule: restricted fund balance carries constraints imposed by **outside parties** (creditors through debt covenants, grantors, contributors, or the laws of other governments) or by **constitutional provisions or enabling legislation**. Enabling legislation is a law the government itself passes that both authorizes a revenue, such as a tax, and legally requires it to be used for a specific purpose that outsiders can enforce. That outside enforceability is what separates it from an ordinary commitment.\n\n| Item | Who imposed the constraint | Classification |\n|---|---|---|\n| Hotel tax proceeds, $150,000 | Enabling legislation | Restricted |\n| Debt service reserve, $200,000 | Bondholders (creditors) | Restricted |\n| Road repairs, $100,000 | Council ordinance | Committed |\n| Software, $60,000 | Finance director | Assigned |\n\nRestricted fund balance is $150,000 + $200,000 = $350,000. See [Restricted](/bar/governmental-transactions-and-items/fund-balances-and-components#restricted).",
+      "followups": [
+        "Can a grantor's restriction ever be lifted by the city?",
+        "How does a commitment get removed?",
+        "Is unspent grant money always restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01083.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask who imposed each constraint.** For each item, decide whether an outside party, the city's own law that outsiders can enforce, the council, or an official limits its use.\n2. **Hotel tax proceeds.** The ordinance that levied the tax legally requires them to be used for tourism promotion, and outsiders can enforce it. That is enabling legislation: restricted, $150,000.\n3. **Debt service reserve.** Required by bond covenants, so imposed by creditors: restricted, $200,000.\n4. **Road repairs.** Set aside by the council's own ordinance, which the council can undo: committed, not restricted.\n5. **Software.** Earmarked by the finance director: assigned, not restricted.\n6. **Add the restricted items.** $150,000 + $200,000 = $350,000.\n\nThe answer is $350,000.\n\nOn the exam, test every constraint with one question: can the government remove it on its own? If not, it is restricted.",
+      "followups": [
+        "How would these amounts be classified in net position?",
+        "How would a state motor fuel tax for roads be classified?",
+        "Where does an encumbrance of the hotel tax money go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01083.mcq-explain-choices": 1,
+    "MCQ-BAR-01083.mcq-concept": 1,
+    "MCQ-BAR-01083.mcq-steps": 1
+  }
+}

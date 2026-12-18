@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00637",
+  "hash": "5e8bccad5da5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00637.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,150,000. Equity at risk counts equity that participates significantly in profits and losses, voting or not, and leaves out any amount the entity financed for its own investors: $1,200,000 + $800,000 + ($400,000 - $250,000) = $2,150,000.\n\n**$1,350,000.** This leaves out the $800,000 of preferred units because they carry no votes: $1,200,000 + $150,000 = $1,350,000. Votes are not the test. The preferred units share significantly in Kodiak's profits and losses, so they absorb losses and are at risk.\n\n**$2,000,000.** This drops all of the third investor's $400,000: $1,200,000 + $800,000 = $2,000,000. Only the $250,000 the investor borrowed from Kodiak is excluded. The other $150,000 is the investor's own money, and it would be lost if Kodiak failed.\n\n**$2,150,000.** This is the answer: Bear's $1,200,000, the preferred investor's $800,000, and the $150,000 of the third investor's payment that Kodiak did not finance.\n\n**$2,400,000.** This counts every dollar paid for equity: $1,200,000 + $800,000 + $400,000 = $2,400,000. But the $250,000 Kodiak lent to the third investor is Kodiak's own money coming back to it. Money the entity hands its investors so they can buy its equity does not absorb the entity's losses, so it is not at risk.\n\nThe $25,000,000 of total assets does not change the amount, but it shows why the amount matters: $2,150,000 / $25,000,000 = 8.6%, below 10%, so Kodiak's equity is presumed insufficient, and Kodiak is presumed to be a VIE unless it can show otherwise.",
+      "followups": [
+        "Is equity at risk of 10% or more always sufficient?",
+        "What if Kodiak had paid the investor a fee instead?",
+        "Why don't votes matter for equity at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00637.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure equity investment at risk, the figure behind the first VIE condition.\n\nThe idea: equity is meant to be a cushion that absorbs an entity's losses before anyone else is hurt. Only money that would actually be lost belongs in the cushion. If Kodiak lends an investor the money to buy its units, Kodiak has simply passed its own cash around, and no outside money stands behind those units.\n\nThe rule:\n\n- **Include** equity investments that participate significantly in the entity's profits and losses, even if they carry no votes.\n- **Exclude** amounts the entity, or another party involved with it, provided to the investor, such as fees, and amounts financed for the investor, such as a loan from the entity.\n\nApplied to Kodiak:\n\n| Investment | Paid | At risk |\n|---|--:|--:|\n| Bear's voting common units | $1,200,000 | $1,200,000 |\n| Nonvoting preferred units that share significantly in profits and losses | 800,000 | 800,000 |\n| Third investor's voting common units, $250,000 borrowed from Kodiak | 400,000 | 150,000 |\n| Total | $2,400,000 | $2,150,000 |\n\nThe amount then feeds the 10% presumption: equity at risk of less than 10% of total assets is presumed insufficient unless the entity can show otherwise. Kodiak's $2,150,000 is 8.6% of its $25,000,000 of assets, so Kodiak is presumed to be a VIE. See [Measuring Equity at Risk](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#measuring-equity-at-risk).",
+      "followups": [
+        "Why does insufficient equity make an entity a VIE?",
+        "When would preferred units not count as at risk?",
+        "What other conditions make an entity a VIE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00637.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with Bear's units.** Voting common units paid for with Bear's own money: $1,200,000 at risk.\n2. **Test the preferred units.** They carry no votes, but they share significantly in Kodiak's profits and losses, so they count: $800,000.\n3. **Strip out what Kodiak financed.** The third investor paid $400,000, but $250,000 of it was borrowed from Kodiak. Only $400,000 - $250,000 = $150,000 is at risk.\n4. **Add.** $1,200,000 + $800,000 + $150,000 = $2,150,000.\n5. **Compare with total assets.** $2,150,000 / $25,000,000 = 8.6%. That is below 10%, so Kodiak's equity is presumed insufficient, and Kodiak is presumed to be a VIE unless it shows otherwise.\n\nThe answer is $2,150,000.\n\nOn the exam, ask two questions of each piece of equity: does it share significantly in losses, and whose money paid for it? Votes matter for neither.",
+      "followups": [
+        "Does the 8.6% make Kodiak a VIE for certain?",
+        "What if Kodiak's total assets were $20,000,000?",
+        "How would I find Kodiak's primary beneficiary next?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00637.mcq-explain-choices": 1,
+    "MCQ-BAR-00637.mcq-concept": 1,
+    "MCQ-BAR-00637.mcq-steps": 1
+  }
+}

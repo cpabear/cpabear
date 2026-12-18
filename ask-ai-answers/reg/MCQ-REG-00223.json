@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00223",
+  "hash": "e2720f89d3cf",
+  "answers": [
+    {
+      "id": "MCQ-REG-00223.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. In winding up, Grizzly pays its creditors first, including Ada for her loan, then the preferred shareholders' liquidation preference, and the common shareholders receive what is left: $900,000 - $350,000 - $200,000 = $350,000.\n\n**$350,000.** This is the answer. The creditors get $300,000 + $50,000 = $350,000, the preferred shareholders get their $200,000 liquidation preference, and the remaining $350,000 goes to the common shareholders. Ada receives her $50,000 as a creditor and then her part of the $350,000 as a common shareholder.\n\n**$400,000.** This treats Ada's loan as part of her investment as a shareholder and pays only the $300,000 of outside debt: $900,000 - $300,000 - $200,000 = $400,000. A shareholder who lends money to the corporation is a creditor for that loan and is paid before any shareholder.\n\n**$450,000.** This deducts the preferred stock's $100,000 par value instead of its liquidation preference: $900,000 - $350,000 - $100,000 = $450,000. In a dissolution, the preferred shareholders receive their $200,000 liquidation preference.\n\n**$550,000.** This pays the creditors and then gives everything else to the common shareholders: $900,000 - $350,000 = $550,000. The preferred stock's liquidation preference must be paid before anything goes to the common shareholders.",
+      "followups": [
+        "What if Grizzly had only $500,000 of cash?",
+        "Does Ada's loan rank behind the outside creditors?",
+        "What does the board do before the shareholders approve dissolution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00223.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of payment when a corporation winds up after dissolution.\n\nIn plain English, everyone the corporation owes is paid before any owner, and among the owners, those with a preference come first.\n\n| Order | Who | Grizzly |\n|---|---|---:|\n| 1 | Creditors, including shareholders who lent money to the corporation | $350,000 |\n| 2 | Preferred shareholders, up to their liquidation preference | 200,000 |\n| 3 | Common shareholders, whatever remains | 350,000 |\n| | Total cash | $900,000 |\n\nTwo details decide this question. First, Ada holds two positions. Her $50,000 loan makes her a creditor for that amount, so it is paid with the outside creditors' $300,000, ahead of all shareholders, and her shares then entitle her to part of what the common shareholders receive. Second, preferred shareholders receive their liquidation preference in a dissolution, not par value. The preference is $200,000, so the $100,000 par value plays no part.\n\nSo the common shareholders receive $900,000 - $350,000 - $200,000 = $350,000. See [Dissolution](/reg/business-law/business-structures#dissolution).",
+      "followups": [
+        "What are the three ways a corporation can dissolve?",
+        "What filing completes a voluntary dissolution?",
+        "How does a partnership's winding up order compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00223.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pay the outside creditors.** $300,000.\n2. **Pay Ada's loan as a creditor.** A shareholder who lends to the corporation is a creditor for that loan: $50,000. Creditors in total: $300,000 + $50,000 = $350,000. Cash left: $900,000 - $350,000 = $550,000.\n3. **Pay the preferred shareholders' liquidation preference.** Use the $200,000 preference, not the $100,000 par value. Cash left: $550,000 - $200,000 = $350,000.\n4. **Give the rest to the common shareholders.** $350,000.\n5. **Check the total.** $350,000 to creditors + $200,000 to preferred + $350,000 to common = $900,000, all of the cash.\n\nThe common shareholders receive $350,000.\n\nOn the exam, scan the facts for a shareholder or partner who is also a lender. That loan is paid with the creditors, before any owner.",
+      "followups": [
+        "What if the liquidation preference equaled par value?",
+        "How much does Ada receive in total?",
+        "What if the cash were only $450,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00223.mcq-explain-choices": 1,
+    "MCQ-REG-00223.mcq-concept": 1,
+    "MCQ-REG-00223.mcq-steps": 1
+  }
+}

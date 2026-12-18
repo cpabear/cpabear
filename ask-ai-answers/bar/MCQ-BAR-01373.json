@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01373",
+  "hash": "ccf125cb4ac2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01373.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $69,602. A capital budgeting NPV uses after-tax cash flows, not net income, and leaves out sunk costs. The analyst's figure breaks both rules.\n\n**($157,845).** This removes the $20,000 feasibility study but still discounts net income: $37,500 × 3.790787 - $300,000. Net income is after a $60,000 depreciation charge that is not a cash outflow. Depreciation affects cash only through the tax it saves, so the $60,000 must be added back.\n\n**$49,602.** This uses the right cash flow, $97,500 a year, but keeps the study in the investment: $369,602 - $320,000. The study was paid last month and stays paid whether or not Panda buys the machine, so it is a sunk cost and stays out of the comparison.\n\n**$69,602.** The annual cash flow is $110,000 × 75% + $60,000 × 25% = $82,500 + $15,000 = $97,500, the same as net income of $37,500 plus depreciation of $60,000. Its present value is $97,500 × 3.790787 = $369,602, and the investment is the $300,000 price: $369,602 - $300,000 = $69,602.\n\n**$116,987.** This ignores income taxes, discounting the $110,000 of pre-tax savings: $110,000 × 3.790787 - $300,000. The savings are taxed at 25%, and depreciation gives back only $15,000 of tax a year.\n\n| Step | NPV |\n|---|---:|\n| Analyst's NPV | ($177,845) |\n| Add back depreciation ($60,000 × 3.790787) | +$227,447 |\n| Remove the sunk study | +$20,000 |\n| Correct NPV | $69,602 |\n\nThe corrections turn a decision to reject into a decision to accept.",
+      "followups": [
+        "What other items does the review checklist look for?",
+        "Would an opportunity cost belong in the analysis?",
+        "How should the controller state the conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01373.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the review checklist for a planning analysis, in particular framing the decision as a comparison and using after-tax cash flows.\n\nThe idea: before trusting an analysis, a reviewer checks that it compares the right things in the right way. Two mistakes are common: including a cost that has already been incurred, which no decision can change, and discounting accounting income instead of cash, which treats depreciation as if it were money leaving the business.\n\nThe rules from the checklist:\n\n- **Frame the decision as a comparison.** Include only the costs and benefits that differ between the alternatives. Sunk costs stay out.\n- **Time and discount the cash flows.** Use after-tax cash flows, count depreciation only through the tax it saves, and discount multi-year benefits.\n\nFor Panda, the $20,000 study was paid last month whether or not Panda buys the machine, so the investment is the $300,000 price. The annual cash flow is $110,000 × 75% + $60,000 × 25% = $97,500, not the $37,500 of net income. The NPV is $97,500 × 3.790787 - $300,000 = $69,602. The analyst's ($177,845) would have rejected a machine that earns more than Panda's 10% required return.\n\nSee [Reviewing a Planning Analysis](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reviewing-a-planning-analysis).",
+      "followups": [
+        "What does stressing the assumptions add to the review?",
+        "Why is depreciation added back to net income?",
+        "How would a 21% tax rate change the NPV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01373.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Drop the sunk cost.** The $20,000 study is already paid; the investment is $300,000.\n2. **Compute after-tax savings.** $110,000 × 75% = $82,500.\n3. **Compute the depreciation tax shield.** $60,000 × 25% = $15,000.\n4. **Add them.** $82,500 + $15,000 = $97,500 a year. As a check, net income of $37,500 plus depreciation of $60,000 is also $97,500.\n5. **Discount.** $97,500 × 3.790787 = $369,602.\n6. **Subtract the investment.** $369,602 - $300,000 = $69,602.\n\nThe correct NPV is $69,602. On the exam, when you see net income in an NPV, add back depreciation, and strike out any cost already paid.",
+      "followups": [
+        "At what annual savings would the NPV be zero?",
+        "Which assumption should the controller stress first?",
+        "Why is the feasibility study irrelevant if it was useful?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01373.mcq-explain-choices": 1,
+    "MCQ-BAR-01373.mcq-concept": 1,
+    "MCQ-BAR-01373.mcq-steps": 1
+  }
+}

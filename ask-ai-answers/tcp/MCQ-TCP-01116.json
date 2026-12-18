@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01116",
+  "hash": "8b84a649ea7b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01116.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,000 of ordinary income. Repaying a shareholder loan whose basis losses have reduced produces income, the year's net income restores that basis first, and an open account produces ordinary income rather than capital gain.\n\n**$14,000 of ordinary income.** This is the answer. The 2026 income of $2,000 restores Kim's debt basis from $4,000 to $6,000 before the repayment is measured. The full $20,000 repayment less $6,000 of basis leaves $14,000, and because the advance is an open account with no note, it is ordinary income.\n\n**$14,000 of long-term capital gain.** The amount is right, but the character is wrong. Capital gain treatment applies when the loan is evidenced by a note. Repaying an open account is not a sale or exchange, so the income is ordinary.\n\n**$16,000 of ordinary income.** This measures the repayment against the $4,000 of debt basis at the start of the year: $20,000 - $4,000. Net income for the year of a repayment restores debt basis before the repayment is measured, so the basis is $6,000.\n\n**$20,000 of ordinary income.** This treats the whole repayment as income, as if Kim had no basis left in the advance. She still has $6,000 of debt basis, which she recovers tax-free.\n\n| Step | Amount |\n|---|---:|\n| Debt basis at the start of 2026 | $4,000 |\n| Restored by 2026 net income | 2,000 |\n| Debt basis when repaid | 6,000 |\n| Repayment | 20,000 |\n| Income ($20,000 - $6,000) | $14,000 |\n\nNet income restores debt basis before stock basis, which is why Kim's stock basis stays at zero here. A written note would have turned the same $14,000 into long-term capital gain.",
+      "followups": [
+        "How would a partial repayment be taxed?",
+        "What if Grizzly had waited until 2027 to repay?",
+        "Why does a note change the character of the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01116.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the repayment of a shareholder loan whose basis losses have reduced. The idea: when losses pass through beyond stock basis, they reduce debt basis instead, so the shareholder has already deducted part of the loan. If the corporation then repays the full face amount, the shareholder gets back more than the remaining basis, and the excess is income.\n\nThe rules:\n\n- **Amount.** A full repayment produces income equal to the repayment less the reduced debt basis; a partial repayment produces income in the same proportion.\n- **Restoration.** Net income restores debt basis before stock basis, and income for the year of a repayment restores it before the repayment is measured.\n- **Character.** The income is capital gain if the loan is evidenced by a note and ordinary income if it is an open account.\n\nApplied to Kim: losses cut her basis in the $20,000 advance to $4,000. Grizzly's $2,000 of 2026 income restores it to $6,000 before the December repayment. The $20,000 repayment produces $14,000 of income, and because there is no note, it is ordinary. Timing matters: if Grizzly had waited until its income restored more of the basis, the income would have been smaller.\n\nThe chapter explains the planning in [Repaying a Shareholder Loan](/tcp/entity-tax-planning/tax-planning-for-s-corporations#repaying-a-shareholder-loan).",
+      "followups": [
+        "Does the repayment affect Kim's stock basis?",
+        "How do losses split between stock and debt basis?",
+        "What if Grizzly earned $16,000 in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01116.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with debt basis.** $4,000 at the beginning of 2026.\n2. **Restore it with the year's income.** Net income restores debt basis before stock basis: $4,000 + $2,000 = $6,000.\n3. **Measure the repayment.** $20,000 repaid - $6,000 of basis = $14,000.\n4. **Decide the character.** An open account with no note: ordinary income.\n\nKim recognizes $14,000 of ordinary income. On the exam, restore debt basis with the year's income before you measure the repayment, then check whether there is a note.",
+      "followups": [
+        "What if Kim held a written note instead?",
+        "How would a $5,000 partial repayment be taxed?",
+        "What if Grizzly had no income in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01116.mcq-explain-choices": 1,
+    "MCQ-TCP-01116.mcq-concept": 1,
+    "MCQ-TCP-01116.mcq-steps": 1
+  }
+}

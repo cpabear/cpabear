@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01781",
+  "hash": "359a7d3bf834",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01781.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Material in the aggregate, though none is material alone. The auditor evaluates uncorrected misstatements individually and in the aggregate, and all three of Bear's misstatements overstate pretax income: $140,000 + $95,000 + $110,000 = $345,000, more than the $300,000 materiality.\n\n**Material in the aggregate, though none is material alone.** This is the answer. The largest misstatement, $140,000, is less than half of materiality, so none is material on its own. Together they exceed materiality, and no qualitative factor is needed to reach that conclusion.\n\n**Immaterial, because each misstatement is below materiality.** This stops at the individual evaluation. The auditor also considers whether the uncorrected misstatements are material in the aggregate, and here the total is $45,000 over materiality.\n\n**Immaterial, because the accrual error offsets the two overstatements.** This gets the direction of the accrual error wrong. Understated accrued wages mean wage expense is understated, so pretax income is overstated. Netting it against the others gives $140,000 - $95,000 + $110,000 = $155,000, which wrongly looks immaterial.\n\n**Immaterial, because the projected amount is only an estimate.** Leaving out the projected misstatement gives $140,000 + $95,000 = $235,000. But a projected misstatement is the auditor's best estimate of the misstatement in the receivables population, and it is evaluated with the others. It carries sampling risk, so the true amount could be larger.\n\n| Misstatement | Effect on pretax income |\n|---|---|\n| Inventory overstated | Overstated $140,000 |\n| Accrued wages understated | Overstated $95,000 |\n| Receivables and revenue overstated (projected) | Overstated $110,000 |\n| Total | Overstated $345,000 |",
+      "followups": [
+        "Can an overstatement of expenses offset an overstatement of revenue?",
+        "What if management corrects only the inventory misstatement?",
+        "How do prior-period misstatements enter the aggregate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01781.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the evaluation of uncorrected misstatements individually and in the aggregate.\n\nThe idea: small errors add up. Several misstatements, none of which would mislead a user by itself, can together distort the statements enough to matter. So the auditor looks at each one and at the total.\n\nThe rule: the auditor considers whether the uncorrected misstatements are material individually or in the aggregate, considering their size and nature in relation to particular accounts, classes of transactions, and disclosures, and to the financial statements as a whole. The aggregate includes the effect of uncorrected misstatements from prior periods that carry into the current year. Misstatements that affect different totals are kept apart: a misclassification between two income statement lines is evaluated against those lines, not added to misstatements that change income.\n\nApplied to Bear: each of the three misstatements changes pretax income, and each overstates it. Overstated ending inventory means cost of sales is too low, understated accrued wages mean wage expense is too low, and the projected receivables misstatement comes with overstated revenue. None reaches $300,000 alone, but together they total $345,000. The statements are materially misstated in the aggregate, and if Bear will not correct the misstatements, the auditor modifies the opinion.\n\nSee [Then Evaluate Individually and in the Aggregate](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#then-evaluate-individually-and-in-the-aggregate) for the rules on offsetting and on misstatements that affect different totals.",
+      "followups": [
+        "Should the auditor reassess materiality before this evaluation?",
+        "Which opinion follows if the misstatements stay uncorrected?",
+        "Could a misstatement below materiality be material by itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01781.mcq-explain-choices": 1,
+    "MCQ-AUD-01781.mcq-concept": 1
+  }
+}

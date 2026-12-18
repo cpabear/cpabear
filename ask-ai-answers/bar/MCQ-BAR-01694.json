@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01694",
+  "hash": "04eef7165179",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01694.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Capital and related financing; noncapital financing.\" A proprietary fund classifies interest paid by the kind of borrowing it is paid on: capital debt in capital and related financing, other debt in noncapital financing.\n\n**Capital and related financing; noncapital financing.** This is the answer. The note financed fire trucks, which are capital assets, so its $90,000 of interest goes with the note and the trucks in capital and related financing activities. The bank loan covered payroll, so it is borrowing not related to capital assets, and its $12,000 of interest is a noncapital financing outflow.\n\n**Capital and related financing; capital and related financing.** This puts all interest paid in one category, perhaps because the chapter's water utility example shows interest on revenue bonds there. Those bonds financed capital assets. Interest on a loan for operating needs follows that loan into noncapital financing.\n\n**Capital and related financing; operating.** The first half is right, but the second applies FASB's rule, which puts interest paid in operating activities. GASB's statement has a noncapital financing category for borrowing not tied to capital assets and the interest on it.\n\n**Operating; operating.** This is the FASB classification for both payments. A proprietary fund's four-category statement moves interest paid out of operating activities entirely.\n\nThe $40,000 of interest received is an investing inflow, another place GASB differs from FASB, which reports it as operating.",
+      "followups": [
+        "Where does the bank loan's principal repayment go?",
+        "How is the fire truck purchase itself classified?",
+        "Where would an operating grant from the state go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01694.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a proprietary fund's statement of cash flows sorts interest paid among its four categories.\n\nThe idea: GASB's statement groups each borrowing with what it paid for. Debt that bought capital assets belongs with the assets in capital and related financing; debt that funded day-to-day needs belongs in noncapital financing. Interest follows its debt.\n\nThe rule: proprietary funds use the direct method and four categories. Operating activities are cash received from customers and other funds for services and cash paid to employees and suppliers. Noncapital financing activities include operating grants, transfers not for capital, and borrowing not related to capital assets, with the interest on it. Capital and related financing activities include buying, building, or selling capital assets, capital grants, transfers for capital, and the proceeds of capital debt with the principal and interest paid on it. Investing activities are buying and selling investments and interest and dividends received. FASB, by contrast, puts interest paid and received in operating activities.\n\nApplied to the airport: the fire truck note financed capital assets, so its $90,000 of interest is a capital and related financing outflow. The payroll loan is noncapital, so its $12,000 of interest is a noncapital financing outflow. The $40,000 of interest received is an investing inflow.\n\nSee [Statement of Cash Flows](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-cash-flows), which compares the GASB and FASB classifications in a table.",
+      "followups": [
+        "Does GASB allow the indirect method for proprietary funds?",
+        "Where do capital grants go in the cash flow statement?",
+        "How would FASB classify the purchase of the fire trucks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01694.mcq-explain-choices": 1,
+    "MCQ-BAR-01694.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00225",
+  "hash": "6527d76b261e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00225.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Understated; overstated.\" Leaving goods out of the Year 1 count understates ending inventory, which overstates Year 1 cost of goods sold and understates Year 1 net income. The same $15,000 then understates Year 2 beginning inventory, which reverses the effect.\n\n**Overstated; understated.** This runs both effects the wrong way, as if goods had been counted twice. An understated ending inventory raises cost of goods sold, so Year 1 net income is too low, not too high.\n\n**Understated; no effect.** This gets Year 1 right but misses that Year 1's ending inventory is Year 2's beginning inventory. The understated beginning inventory understates Year 2 cost of goods sold, so Year 2 is affected too.\n\n**Understated; understated.** This carries the Year 1 effect forward in the same direction. In Year 2 the error sits in beginning inventory, where it lowers cost of goods sold and raises net income.\n\n**Understated; overstated.** This is the answer. In Year 1, cost of goods sold is $15,000 too high, so net income is $15,000 too low. In Year 2, beginning inventory and cost of goods sold are $15,000 too low, so net income is $15,000 too high.\n\nBecause the Year 2 count was correct, the two errors cancel: retained earnings are correct at December 31, Year 2.",
+      "followups": [
+        "What if the Year 1 count had included goods twice?",
+        "How is retained earnings affected at the end of Year 1?",
+        "Would a perpetual system have caught this error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00225.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an inventory error flows through two years. Cost of goods sold is beginning inventory plus purchases less ending inventory, and this year's ending inventory becomes next year's beginning inventory. So a single counting error hits net income twice, in opposite directions.\n\nThe rule: an error in ending inventory moves net income in the same direction, and an error in beginning inventory moves it in the opposite direction.\n\n| | Year 1 | Year 2 |\n|---|---|---|\n| Inventory error | Ending inventory understated by $15,000 | Beginning inventory understated by $15,000 |\n| Cost of goods sold | Overstated | Understated |\n| Net income | Understated | Overstated |\n| Retained earnings at year-end | Understated | Correct |\n\nIn Year 1, subtracting a too-small ending inventory leaves too much in cost of goods sold. In Year 2, starting from a too-small beginning inventory leaves too little in cost of goods sold. The error counterbalances: by the end of Year 2, retained earnings are right, even though each year's net income was wrong by $15,000. See [Rollforwards and Count Reconciliations](/far/assets/inventory#rollforwards-and-count-reconciliations).",
+      "followups": [
+        "How does the error affect Year 1 working capital?",
+        "How does a purchases cutoff error differ from a count error?",
+        "Would income taxes change the direction of the effects?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00225.mcq-explain-choices": 1,
+    "MCQ-FAR-00225.mcq-concept": 1,
+    "MCQ-FAR-00225.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00460",
+  "hash": "99e01de15f1e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00460.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,100. Rosa loses the deduction only for the months in which she or her husband was eligible for an employer-subsidized health plan, October through December. January through September is 9 months × $900 = $8,100.\n\n**$0.** This disallows the whole year because her husband became eligible for an employer plan in October. The test is applied month by month, so it reaches only October, November, and December.\n\n**$2,700.** This reverses the rule, deducting only October through December: 3 × $900 = $2,700. Those are the months when a subsidized employer plan was available, so they are the months disallowed.\n\n**$8,100.** This is the answer. A self-employed individual may deduct premiums for herself, her spouse, and her dependents, up to the net self-employment income of the business, but not for any month in which she or her spouse is eligible for an employer-subsidized plan. The 9 months before October qualify, and $8,100 is far below Rosa's $60,000 of net profit.\n\n**$10,800.** This deducts all 12 months because her husband did not enroll. The test is eligibility, not enrollment. Once he could join his employer's subsidized plan, Rosa's premiums for those months stopped qualifying.",
+      "followups": [
+        "What if Rosa's net profit had been only $5,000?",
+        "What if her husband's employer plan were not subsidized?",
+        "Is this deduction an adjustment or an itemized deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00460.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the self-employed health insurance deduction, one of several adjustments that give self-employed people a benefit an employer would otherwise provide.\n\nThe rule has three parts:\n\n- **What counts.** 100% of health insurance premiums for the taxpayer, spouse, and dependents.\n- **The income limit.** The deduction cannot exceed the net self-employment income of the business that sponsors the plan.\n- **The monthly eligibility test.** No deduction for any month in which the taxpayer or spouse is eligible for an employer-subsidized health plan. Eligibility is enough; no one has to enroll.\n\nRosa's year splits in two:\n\n| Months | Employer plan available? | Premiums | Deductible |\n|---|---|---:|---:|\n| January to September | No | $8,100 | $8,100 |\n| October to December | Yes, through her husband's job | 2,700 | 0 |\n| Total | | $10,800 | $8,100 |\n\nThe $8,100 is far below her $60,000 of net profit, so the income limit does not bind. Rosa deducts $8,100 as an adjustment to income. See [Self-Employed Adjustments](/reg/taxation-of-individuals/adjustments-and-deductions#self-employed-adjustments).",
+      "followups": [
+        "What other adjustments do self-employed people get?",
+        "How is the deduction for half of SE tax figured?",
+        "Do premiums for Rosa's dependents count too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00460.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the monthly premium.** $10,800 ÷ 12 = $900.\n2. **Mark the months when an employer plan was available.** From October 1, her husband was eligible for his employer's subsidized plan, so October, November, and December are out, even though he did not enroll.\n3. **Count the qualifying months.** January through September: 9.\n4. **Compute the premiums for those months.** 9 × $900 = $8,100.\n5. **Apply the income limit.** The deduction cannot exceed the business's net self-employment income, $60,000. $8,100 is under it.\n\nThe answer is $8,100. On the exam, read \"eligible\" literally: a spouse's chance to join a subsidized plan disallows those months even if no one signs up.",
+      "followups": [
+        "What if her husband's job started on December 1?",
+        "What if Rosa's business had a loss for the year?",
+        "How is Rosa's maximum SEP contribution figured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00460.mcq-explain-choices": 1,
+    "MCQ-REG-00460.mcq-concept": 1,
+    "MCQ-REG-00460.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01089",
+  "hash": "824c7180af99",
+  "answers": [
+    {
+      "id": "MCQ-REG-01089.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $645. Only the cost of group-term coverage above $50,000 is income, measured with the IRS's Table I rates for the months of coverage.\n\n**$645.** This is the answer. Nell had $200,000 - $50,000 = $150,000 of excess coverage, or 150 units of $1,000, for 10 months (March through December): 150 × $0.43 × 10 = $645.\n\n**$665.** This adds the $20 Grizzly pays for the coverage on Nell's husband. Coverage on a spouse or dependent is excluded as a de minimis fringe when the death benefit is $2,000 or less, as it is here.\n\n**$774.** This uses 12 months: 150 × $0.43 × 12. Nell was covered only from March 1, so the cost is computed for 10 months.\n\n**$860.** This applies the rate to all $200,000 of coverage: 200 × $0.43 × 10. The cost of the first $50,000 of coverage is excluded under §79.\n\nThe $1,400 Grizzly actually pays in premiums plays no part. The amount included always comes from Table I, whether the employer's cost is higher or lower. Grizzly reports the $645 as wages in box 1 of Form W-2 (and in box 12 with code C), and it is subject to Social Security and Medicare taxes.",
+      "followups": [
+        "What if Nell paid $100 toward the coverage?",
+        "Which age sets the Table I rate?",
+        "What if her husband's coverage were $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01089.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the §79 exclusion for group-term life insurance. An employer can provide life coverage tax free, but only the cost of the first $50,000. The cost of coverage above that is taxable wages.\n\nThe cost is set by the IRS, not by the employer's invoice. Table I in the regulations gives a monthly cost per $1,000 of coverage based on the employee's age at the end of the year. The employee includes the Table I rate, times each $1,000 of coverage above $50,000, times the months of coverage, less any after-tax amount the employee paid for it.\n\nCoverage on a spouse or dependent is a separate question: it is excluded only as a de minimis fringe, when the death benefit is $2,000 or less.\n\nFor Nell, who is 57 at year-end, the rate is $0.43. She has 150 units of excess coverage, and she was covered for the 10 months after her March 1 hire: 150 × $0.43 × 10 = $645. She paid nothing, so nothing is subtracted. The $2,000 of coverage on her husband is de minimis and excluded, and Grizzly's $1,400 premium cost is irrelevant.\n\nSee [Group-Term Life Insurance Above $50,000](/reg/taxation-of-individuals/gross-income#group-term-life-insurance-above-50000).",
+      "followups": [
+        "Is the excess cost subject to Social Security tax?",
+        "What does code C in box 12 mean?",
+        "What if Nell turned 60 in December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01089.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the excess coverage.** $200,000 - $50,000 = $150,000, or 150 units of $1,000.\n2. **Pick the rate.** Nell is 57 at year-end: $0.43 per $1,000 per month.\n3. **Count the months.** March 1 through December 31 = 10 months.\n4. **Multiply.** 150 × $0.43 × 10 = $645.\n5. **Subtract employee payments.** Nell paid nothing: $645 - $0 = $645.\n6. **Check the spouse coverage.** A $2,000 death benefit is de minimis: $0.\n\nThe answer is $645. On the exam, ignore the employer's premium cost and build the amount from units, rate, and months.",
+      "followups": [
+        "What if coverage had started on July 1?",
+        "How would $60 of after-tax payments change it?",
+        "What if Nell had only $50,000 of coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01089.mcq-explain-choices": 1,
+    "MCQ-REG-01089.mcq-concept": 1,
+    "MCQ-REG-01089.mcq-steps": 1
+  }
+}

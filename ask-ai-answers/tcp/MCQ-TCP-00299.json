@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00299",
+  "hash": "e413284735c7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00299.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $25,000 loss. Kodiak Realty's $40,000 loss on the sale to Cub Supply is deferred in 2026, and in 2027 it is taken into account along with Cub Supply's own $15,000 gain on the outside sale.\n\n**$0; $25,000 loss.** This is the answer. In 2026 the land stays in the group, so Kodiak Realty's loss ($160,000 - $200,000 = $40,000) waits and the group reports nothing. In 2027 Cub Supply reports $175,000 - $160,000 = $15,000 of gain, and Kodiak Realty takes its $40,000 loss into account: $15,000 - $40,000 = $25,000 net loss. That is a single corporation's result, $175,000 - $200,000.\n\n**$0; $15,000 gain.** This treats Kodiak Realty's loss as permanently disallowed, as it can be on a sale to a related party outside a consolidated group. Inside the group, an intercompany loss is deferred, not disallowed, so it comes back when the land leaves.\n\n**$0; $40,000 loss.** This takes Kodiak Realty's deferred loss into account but leaves out Cub Supply's own $15,000 gain. Cub Supply's basis is the $160,000 it paid, so it does have a gain on selling for $175,000.\n\n**$40,000 loss; $15,000 gain.** This deducts Kodiak Realty's loss in 2026, when it sells to Cub Supply. An intercompany loss waits until the land leaves the group, just as a gain does.\n\nThe question asks for 2026 first, then 2027, and only the choice that deducts the loss at the intercompany sale shows anything for 2026. The real test is the 2027 figure.",
+      "followups": [
+        "Why isn't the loss disallowed like a related party loss?",
+        "What if Cub Supply sold the land for $150,000?",
+        "Is the $25,000 net loss long-term or short-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00299.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an intercompany **loss** is treated. In plain English, the group is treated as one corporation that bought land for $200,000 and sold it to an outsider for $175,000. Moving the land between two members along the way changes nothing, so the group's loss is $25,000, reported when the land actually leaves.\n\nThe rule: an intercompany loss works the same way as an intercompany gain. It is deferred while the property stays in the group and taken into account when B sells it outside the group. It is not disallowed, as a loss on a sale to a related party outside a consolidated group can be.\n\n| Year | Kodiak Realty, seller | Cub Supply, buyer | Group |\n|---|---:|---:|---:|\n| 2026 | $0 | $0 | $0 |\n| 2027 | ($40,000) | $15,000 | ($25,000) |\n\nCub Supply keeps its $160,000 cost basis and reports its own $15,000 gain. The matching rule then takes Kodiak Realty's whole $40,000 loss into account, because the land has left the group. The net $25,000 loss equals $175,000 - $200,000. See [Land and Other Property Held by the Group](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#land-and-other-property-held-by-the-group).",
+      "followups": [
+        "Does the same treatment apply to an inventory loss?",
+        "What if Kodiak Realty distributed the land instead of selling it?",
+        "How does the group's holding period work here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00299.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Kodiak Realty's intercompany item.** $160,000 - $200,000 = $40,000 loss.\n2. **Decide 2026.** The land is still in the group, so the loss is deferred. Group total: $0.\n3. **Compute Cub Supply's 2027 item.** Its basis is its $160,000 cost: $175,000 - $160,000 = $15,000 gain.\n4. **Take Kodiak Realty's loss into account.** The land has left the group, so the whole $40,000 loss comes in in 2027.\n5. **Net the two.** $15,000 - $40,000 = $25,000 loss.\n6. **Check against one corporation.** $175,000 - $200,000 = $25,000 loss.\n\nAnswer: $0; $25,000 loss.\n\nOn the exam, a loss between members is the easiest place to slip into the related party disallowance rule. In a consolidated group, think \"deferred,\" never \"disallowed.\"",
+      "followups": [
+        "What if the land never left the group?",
+        "What would each member report if the price were $210,000?",
+        "What happens to the loss if Kodiak Realty leaves the group?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00299.mcq-explain-choices": 1,
+    "MCQ-TCP-00299.mcq-concept": 1,
+    "MCQ-TCP-00299.mcq-steps": 1
+  }
+}

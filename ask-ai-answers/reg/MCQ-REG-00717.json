@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00717",
+  "hash": "fa4e4ac54279",
+  "answers": [
+    {
+      "id": "MCQ-REG-00717.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000; $7,000. The cash reduces Sarah's basis to $22,000, the equipment takes Grizzly's $15,000 basis, and $7,000 of outside basis remains.\n\n**$15,000; $7,000.** This is the answer. Cash comes first: $30,000 - $8,000 = $22,000, and because the cash does not exceed her basis, she has no gain. The equipment takes the partnership's $15,000 basis, which her remaining $22,000 covers, so her outside basis falls to $22,000 - $15,000 = $7,000.\n\n**$15,000; $15,000.** The equipment's basis is right, but this forgets the $8,000 of cash: $30,000 - $15,000. Cash distributed reduces outside basis, and it comes first.\n\n**$20,000; $2,000.** This gives the equipment its $20,000 fair market value: $22,000 - $20,000 = $2,000. Distributed property takes the partnership's basis, $15,000, as long as the partner's remaining outside basis covers it. Value plays no part.\n\n**$22,000; $0.** This gives the equipment all of Sarah's remaining basis, the rule for a liquidating distribution, which ends the partner's interest. In a current distribution her interest continues, so the property takes only the partnership's basis, and she keeps the rest of her outside basis.",
+      "followups": [
+        "What if Sarah's basis had been only $18,000?",
+        "Why can a current distribution not produce a loss?",
+        "What if Grizzly had distributed $40,000 of cash instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00717.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a current (nonliquidating) distribution of cash and property divides a partner's basis.\n\nThe idea: in a current distribution, the partner stays in the partnership, so she keeps whatever outside basis the distribution does not use. Property simply carries its basis from the partnership to her, as long as her outside basis can cover it. Only a liquidating distribution, which ends her interest, pushes all of her remaining basis into what she receives.\n\nThe rules, applied in order:\n\n1. Cash reduces outside basis first. Cash in excess of basis is gain.\n2. Property takes the partnership's basis, limited to the outside basis remaining after the cash, and reduces outside basis by that amount.\n\n| Step | Basis in equipment | Outside basis |\n|---|---:|---:|\n| Before the distribution | | $30,000 |\n| $8,000 of cash | | 22,000 |\n| Equipment, at Grizzly's $15,000 basis | $15,000 | 7,000 |\n\nThe equipment's $20,000 value does not enter either basis. Had this been a liquidating distribution, the equipment would have taken all $22,000. Because it is a current one, the answer is $15,000; $7,000. See [Nonliquidating (current) distributions](/reg/taxation-of-entities/general-partnership#nonliquidating-current-distributions).",
+      "followups": [
+        "What if Grizzly's basis in the equipment were $25,000?",
+        "How would a drop in Sarah's liability share change this?",
+        "When can a liquidating distribution produce a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00717.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the cash.** $30,000 - $8,000 = $22,000. The cash does not exceed her basis, so Sarah has no gain.\n2. **Give the equipment the partnership's basis.** $15,000, limited to her remaining $22,000 of outside basis. It fits, so her basis in the equipment is $15,000.\n3. **Reduce outside basis by the equipment's basis.** $22,000 - $15,000 = $7,000.\n4. **Ignore the fair market value.** The $20,000 value affects neither basis.\n5. **Answer in the order asked.** Equipment first, then outside basis: $15,000; $7,000.\n\nOn the exam, before you pick a basis for distributed property, ask whether the partner's interest continues. If it does, the property takes the partnership's basis; if it ends, the property takes whatever basis is left.",
+      "followups": [
+        "What if the cash distributed had been $20,000?",
+        "What if this had been a liquidating distribution?",
+        "How does BASE treat this distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00717.mcq-explain-choices": 1,
+    "MCQ-REG-00717.mcq-concept": 1,
+    "MCQ-REG-00717.mcq-steps": 1
+  }
+}

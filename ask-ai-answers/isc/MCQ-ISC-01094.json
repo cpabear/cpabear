@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01094",
+  "hash": "d6ac3b046f1a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01094.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($10,000). A control's value is the ALE before it, less the ALE after it, less its annual cost, and here encryption lowers the exposure factor rather than the rate of breaches.\n\n**($10,000).** This is the answer. Before encryption, the SLE is $2,000,000 × 40% = $800,000, and once every two years is an ARO of 0.5, so the ALE is $400,000. After encryption, the SLE is $2,000,000 × 25% = $500,000 and the ALE is $250,000. The value is $400,000 - $250,000 - $160,000 = ($10,000). The control removes $150,000 of expected loss a year but costs $160,000.\n\n**$140,000.** This skips the ARO. It compares the single loss expectancies, $800,000 - $500,000 = $300,000, and deducts the $160,000 cost. A breach is expected only once every two years, so the annual saving is half of $300,000.\n\n**$150,000.** This is the reduction in ALE, $400,000 - $250,000, before the cost of the control. The value of a control is what it saves less what it costs each year.\n\n**$440,000.** This reads once every two years as twice a year, an ARO of 2 instead of 1 ÷ 2 = 0.5. That makes the ALEs $1,600,000 and $1,000,000, and the value $600,000 - $160,000 = $440,000.\n\n| | SLE | ARO | ALE |\n|---|---|---|---|\n| Before encryption | $800,000 | 0.5 | $400,000 |\n| After encryption | $500,000 | 0.5 | $250,000 |\n\nThe 60,000 records are already built into the value and exposure factor estimates, so they do not enter the calculation.",
+      "followups": [
+        "What if encryption also cut the breach rate in half?",
+        "How is an exposure factor estimated?",
+        "Why are ALE inputs often rough estimates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01094.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests quantitative risk analysis: putting a yearly number on breach risk and on the value of a control.\n\nIn plain English, you estimate how much one breach would cost and how often breaches happen, multiply the two to get an expected cost per year, and then ask whether a control saves more each year than it costs.\n\nThe rule from the chapter:\n\n- **Single loss expectancy (SLE)** = asset value × exposure factor, the share of the value one occurrence destroys.\n- **Annualized rate of occurrence (ARO)** = how many times a year the event is expected; once every five years is 0.2.\n- **Annualized loss expectancy (ALE)** = SLE × ARO.\n- **Value of a control** = ALE before - ALE after - annual cost of the control.\n\nA control can lower the SLE as well as the ARO, as encryption does when it removes notification costs.\n\nApplied to Grizzly: encryption does not make breaches rarer, so the ARO stays at 0.5. It lowers the exposure factor from 40% to 25%, cutting the SLE from $800,000 to $500,000 and the ALE from $400,000 to $250,000. That $150,000 a year of risk reduction is less than the $160,000 annual cost, so the value is ($10,000). On these estimates encryption is not worth its cost, though the inputs are rough, so a small negative value is a reason to look harder at the estimates rather than a final verdict.\n\nSee [Putting a Number on Breach Risk](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#putting-a-number-on-breach-risk).",
+      "followups": [
+        "What ARO corresponds to once every ten years?",
+        "Can one control lower both the SLE and the ARO?",
+        "What does a negative control value tell management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01094.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the SLE before encryption.** $2,000,000 × 40% = $800,000.\n2. **Convert the frequency to an ARO.** Once every two years is 1 ÷ 2 = 0.5.\n3. **Compute the ALE before encryption.** $800,000 × 0.5 = $400,000.\n4. **Find the SLE after encryption.** The exposure factor falls to 25%: $2,000,000 × 25% = $500,000.\n5. **Compute the ALE after encryption.** The ARO does not change: $500,000 × 0.5 = $250,000.\n6. **Subtract the ALE after and the annual cost.** $400,000 - $250,000 - $160,000 = ($10,000).\n\nThe annual value is ($10,000): encryption costs $10,000 a year more than the risk it removes. On the exam, note which factor the control changes, the exposure factor or the ARO, before computing anything.",
+      "followups": [
+        "What if encryption cost $120,000 a year instead?",
+        "How would cutting the ARO to 0.25 change the answer?",
+        "Why isn't the number of records in the formula?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01094.mcq-explain-choices": 1,
+    "MCQ-ISC-01094.mcq-concept": 1,
+    "MCQ-ISC-01094.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01157",
+  "hash": "bf137bbf3e25",
+  "answers": [
+    {
+      "id": "MCQ-REG-01157.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. A rental loss first offsets passive income, and an owner who actively participates may then deduct up to $25,000 more against nonpassive income, an allowance that phases out between $100,000 and $150,000 of modified AGI.\n\n**$4,000.** This lets only the passive income absorb the loss, as if Lena's allowance were gone. The allowance shrinks by 50% of modified AGI over $100,000, so at $138,000 it falls by $19,000, not by all $25,000. She still has $6,000.\n\n**$6,000.** This is the allowance alone. It forgets that passive losses can always offset passive income, and Lena has $4,000 of it from the limited partnership. That income absorbs the first $4,000 of the rental loss before the allowance is needed.\n\n**$10,000.** This is the answer: $4,000 against passive income plus the $6,000 allowance against nonpassive income.\n\n**$18,000.** This applies the full $25,000 allowance with no phase-out, which would cover the whole loss. At $138,000 of modified AGI, the allowance is $25,000 - 50% × ($138,000 - $100,000) = $6,000.\n\n| Step | Amount |\n|---|---:|\n| Rental loss | $18,000 |\n| Absorbed by passive income | (4,000) |\n| Remaining passive loss | 14,000 |\n| Allowance after phase-out | (6,000) |\n| Suspended | $8,000 |\n\nThe $8,000 suspended loss carries forward until Lena has more passive income or sells the house.",
+      "followups": [
+        "At what modified AGI would Lena's allowance disappear?",
+        "What if Lena owned only 5% of the house?",
+        "What happens to the $8,000 if she sells the house?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01157.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the $25,000 rental real estate allowance and how it fits with the basic passive rule. The idea is that rental activities are passive, so their losses normally wait for passive income. The law makes a limited exception for middle-income owners who take part in managing their own rentals.\n\nThe rule: passive losses can always offset passive income. Beyond that, an individual who owns at least 10% of a rental real estate activity and actively participates in it, a lower bar than material participation that is met by approving tenants and setting rents, may deduct up to $25,000 of rental losses against nonpassive income each year. The allowance shrinks by 50% of modified AGI over $100,000 and is gone at $150,000.\n\nApplied to Lena: her $18,000 rental loss first offsets her $4,000 of net income from the limited partnership, leaving $14,000. She owns the house outright and actively participates, so the allowance applies, but her modified AGI of $138,000 cuts it to $25,000 - 50% × $38,000 = $6,000. She deducts $4,000 + $6,000 = $10,000 in 2026 and suspends the other $8,000.\n\nThe chapter covers the allowance and its phase-out in [The $25,000 Rental Real Estate Allowance](/reg/taxation-of-individuals/loss-limitations#the-25000-rental-real-estate-allowance).",
+      "followups": [
+        "How does active participation differ from material participation?",
+        "Could dividends from the partnership absorb the rental loss?",
+        "How does the allowance work for married couples?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01157.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Offset passive income first.** The rental loss is passive: $18,000 - $4,000 of limited partnership income = $14,000 still unused.\n2. **Check eligibility for the allowance.** Lena owns 100% of the house, at least 10%, and actively participates, so she qualifies.\n3. **Compute the phase-out.** $138,000 - $100,000 = $38,000 over the threshold; 50% × $38,000 = $19,000.\n4. **Compute the allowance.** $25,000 - $19,000 = $6,000, which is less than the $14,000 left.\n5. **Add the pieces.** $4,000 + $6,000 = $10,000 deductible; $18,000 - $10,000 = $8,000 suspended.\n\nThe answer is $10,000. On the exam, use passive income before the allowance, and halve the excess of modified AGI over $100,000.",
+      "followups": [
+        "What if Lena's modified AGI were $155,000?",
+        "What if Lena had no passive income?",
+        "When can Lena use the suspended $8,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01157.mcq-explain-choices": 1,
+    "MCQ-REG-01157.mcq-concept": 1,
+    "MCQ-REG-01157.mcq-steps": 1
+  }
+}

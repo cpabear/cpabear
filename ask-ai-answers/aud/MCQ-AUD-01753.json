@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01753",
+  "hash": "6074918bc495",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01753.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is catching a schedule that is missing, inconsistent, or clearly noncompliant. The limited procedures on RSI are designed to find information that is omitted, inconsistent, or clearly not prepared according to the prescribed guidelines, and they provide no assurance.\n\n**Give limited assurance, as a review would.** This mixes up limited procedures with limited assurance. A review engagement gives limited assurance; the limited procedures on RSI give none. The other-matter paragraph says the auditor does not express an opinion or provide any assurance on the information.\n\n**Support an opinion in relation to the statements.** That opinion belongs to supplementary information the auditor is engaged to report on under AU-C 725. It calls for more work, such as reconciling the information to the underlying records and evaluating its completeness. RSI gets no opinion of any kind.\n\n**Catch a schedule that is missing, inconsistent, or clearly noncompliant.** This is the answer. Inquiry about how the OPEB schedule was prepared, comparison with management's answers, the basic financial statements, and what the firm learned in the audit, and written representations are enough to spot a schedule that is absent, does not agree with the statements, or plainly departs from the GASB's guidelines. They are not enough to support assurance.\n\n**Detect material misstatements, as an audit would.** Detecting material misstatement is the purpose of an audit, and the firm does not audit RSI. It does not test the schedule's amounts, recompute the actuarial figures, or set a materiality for it.\n\nThe $18,000,000 size of the OPEB liability does not change the nature of the procedures.",
+      "followups": [
+        "What does the auditor ask management about for RSI?",
+        "What happens if the procedures find an inconsistency?",
+        "Is the MD&A subject to the same limited procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01753.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the limited procedures on RSI are and what they can and cannot do. In plain English: the auditor checks that the required information is there, hangs together with the audited statements, and looks prepared the way the standard setter says, but it does not audit the figures.\n\n**The rule.** The auditor applies three limited procedures to RSI:\n\n1. Inquire of management about the methods used to prepare the information, including whether it follows the prescribed guidelines, whether the methods changed from the prior period and why, and any significant assumptions or interpretations.\n2. Compare the information for consistency with management's responses, the basic financial statements, and other knowledge obtained during the audit.\n3. Obtain written representations from management about the information.\n\nThese procedures are designed to catch information that is missing, inconsistent, or clearly not prepared according to the guidelines. They provide no assurance, which is why the report says the auditor does not express an opinion or provide any assurance on the RSI.\n\n**Applied here.** Grizzly County's schedule of changes in its total OPEB liability is RSI. The firm's procedures look for a schedule that is missing, inconsistent with the statements or the audit, or clearly out of line with the GASB's guidelines. They are not a review, not an audit, and not the basis for an \"in relation to\" opinion.\n\nSee [Limited Procedures](/aud/completing-the-audit-and-reporting/supplementary-information#limited-procedures).",
+      "followups": [
+        "What if management won't answer questions about the schedule?",
+        "How does the report describe these limited procedures?",
+        "Why doesn't RSI get an \"in relation to\" opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01753.mcq-explain-choices": 1,
+    "MCQ-AUD-01753.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00481",
+  "hash": "26dac5988b86",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00481.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $340,000. The stage in which a cost is incurred decides its treatment, not who is paid. The consulting firm's configuring, coding, and testing are application development work, capitalized as external direct costs: $300,000 + $40,000 = $340,000.\n\n**$300,000.** This expenses the $40,000 of testing. Testing before the system goes live is part of the application development stage; capitalization stops only once all substantial testing is done and the software is ready for its intended use.\n\n**$340,000.** This is the answer: configuring, coding, and testing the chosen package, all done after management committed to funding and before the system was ready for use.\n\n**$400,000.** This adds the $60,000 for evaluating alternative packages and recommending one. Evaluating alternatives and selecting a vendor are preliminary project stage activities, expensed even when an outside firm does the work. Management committed to funding only after the recommendation.\n\n**$470,000.** This capitalizes everything paid to the firm. A fee paid to an outsider is capitalized only when it is for application development work: the $45,000 of training is always expensed, and the $25,000 of support after go-live is post-implementation work, expensed too.\n\nKodiak expenses $60,000 + $45,000 + $25,000 = $130,000 of the fees.",
+      "followups": [
+        "Would Kodiak's own employees' coding be capitalized too?",
+        "Is a vendor's software license an external direct cost?",
+        "What if the firm's training came before go-live?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00481.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether paying an outsider changes the treatment of internal-use software costs. It does not. Fees paid to consultants are one of the three qualifying kinds of cost (external direct costs of materials and services), but like every other cost, they are capitalized only when incurred during the application development stage and not for training or maintenance.\n\nThe three stages decide each fee:\n\n| Firm's service | Stage | Treatment |\n|---|---|---|\n| Evaluating packages and recommending one, $60,000 | Preliminary project | Expense |\n| Configuring and coding the chosen package, $300,000 | Application development | Capitalize |\n| Testing before go-live, $40,000 | Application development | Capitalize |\n| Training warehouse staff, $45,000 | Training, always expensed | Expense |\n| Support after go-live, $25,000 | Post-implementation | Expense |\n\nCapitalization began when management committed to funding, after the firm recommended a package, and stopped when the tested system went live, ready for its intended use. The fees for work inside that window total $300,000 + $40,000 = $340,000.\n\nThe chapter's Bear Co. ERP example works the same way: the outside consultant's coding and the testing before go-live are capitalized, and the vendor evaluation, training, and post-launch fixes are expensed. See [Example: Bear Co. Builds an ERP System](/bar/technical-accounting-assets-and-revenue/internally-developed-software#example-bear-co-builds-an-erp-system).",
+      "followups": [
+        "What if the firm also converted Kodiak's old data?",
+        "Does a purchased package follow the same rules?",
+        "When does Kodiak begin amortizing the $340,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00481.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the window.** Capitalization starts when management commits to funding a project it judges probable of completion, here after the firm recommended a package. It stops when the system is ready for its intended use, when it went live after testing.\n2. **Place each fee.**\n   - Evaluating packages and recommending one: before the commitment, preliminary stage, expense $60,000.\n   - Configuring and coding the chosen package: application development, capitalize $300,000.\n   - Testing before go-live: application development, capitalize $40,000.\n   - Training warehouse staff: always expensed, $45,000.\n   - Support after go-live: post-implementation, expense $25,000.\n3. **Add the capitalized fees.** $300,000 + $40,000 = $340,000.\n4. **Check.** $340,000 capitalized + $130,000 expensed = $470,000 paid to the firm.\n\nThe answer is $340,000.\n\nOn the exam, set aside who did the work and ask what the work was and when it happened.",
+      "followups": [
+        "What entry would Kodiak record for the fees?",
+        "Is post-launch support ever capitalized as an enhancement?",
+        "How would payroll of Kodiak's own testers be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00481.mcq-explain-choices": 1,
+    "MCQ-BAR-00481.mcq-concept": 1,
+    "MCQ-BAR-00481.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00751",
+  "hash": "c61a42f881db",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00751.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to decline and select its own items from the full population. The service auditor, not the service organization, chooses which items to test.\n\n**Test the 25 tickets, since the IT manager knows the population best.** Knowing the population is no substitute for an unbiased selection. A set of items management chooses, however well meant, shows only the items management chose to show, and it could leave out, intentionally or not, the changes that skipped approval.\n\n**Test the 25 tickets and obtain a representation that they are typical.** A representation does not turn management's selection into a sample. The items still did not each have a chance of being selected by a method the service auditor controls, so they cannot represent the 600 changes.\n\n**Decline and select its own items from the full population.** This is the answer. The service auditor selects items from the whole population for the whole period, at random, systematically from a random start (every 24th change, say), or by another method that gives every item a chance of selection. That way the selection represents the population and Bear cannot predict which changes will be tested.\n\n**Test the 25 tickets and add 15 more selected at random.** Adding random items does not fix the 25 chosen by management, and 15 random items alone are fewer than the 25 the methodology calls for.\n\nDeclining the selection does not mean refusing help. Once the service auditor has chosen its items, the IT manager can still retrieve the tickets for it, which saves the time she was trying to save.",
+      "followups": [
+        "What is systematic selection from a random start?",
+        "Can items be selected at an interim date?",
+        "Why must Bear be unable to predict the selection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00751.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who selects the items in a test of controls, and how.\n\nThe idea: a sample is useful because it lets a small number of items stand in for the whole population. That only works if the items were picked in a way that gives every item a chance and that the service organization cannot steer. Items someone hand-picked stand only for themselves.\n\nThe rule: the service auditor chooses which items to test. It selects them from the whole population for the whole period by a method that gives every item a chance of selection:\n\n- at random,\n- systematically from a random start (every 10th change, say), or\n- by another method that gives every item a chance,\n\nso that the selection represents the population and the service organization cannot predict it. A set of items management chooses is not a sample of the population.\n\nApplied to Bear Co.: the population is the period's 600 production changes, and the methodology calls for 25. The IT manager's 25 pre-pulled tickets were chosen by Bear, so whatever their quality, they cannot show how the approval control worked across all 600. If Bear's process had a weakness, such as some changes skipping approval, a hand-picked set is exactly where those changes could be missing. Adding a representation or a few random items does not cure that.\n\nSo the service auditor declines the offered tickets and selects its own 25 from the full population, though it can still let the IT manager retrieve the tickets it selects. See [Selecting the Items](/isc/soc-engagements/evaluating-soc-2-controls#selecting-the-items).",
+      "followups": [
+        "What population check comes before selecting the items?",
+        "Does the selection have to cover the whole period?",
+        "What if the IT manager's tickets show a deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00751.mcq-explain-choices": 1,
+    "MCQ-ISC-00751.mcq-concept": 1,
+    "MCQ-ISC-00751.mcq-remember": 1
+  }
+}

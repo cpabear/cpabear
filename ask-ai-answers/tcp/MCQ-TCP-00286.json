@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00286",
+  "hash": "7d900d0fca9d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00286.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Cub Supply and Honey Supply. Every member other than the common parent must be owned at 80% of vote and value by other members, and only stock held by members counts.\n\n**Cub Supply only.** This counts only stock that one member owns 80% of by itself. Stock held by several members is combined: Cub Supply's 65% plus Bear Co.'s 15% of Honey Supply is 80%, which meets the test.\n\n**Cub Supply, Honey Supply, and Den Builders.** This counts Polar's 70% of Den Builders. Bear Co. owns only 50% of Polar, so Polar is not a member, and its stock does not count toward the 80% test. Members own only Bear Co.'s 15% of Den Builders.\n\n**Cub Supply, Honey Supply, Den Builders, and Polar Inc.** This treats Polar as a member because Bear Co. owns half of it. A member must be owned at 80% of vote and value, and 50% is not enough. Without Polar, Den Builders falls out too.\n\n**Cub Supply and Honey Supply.** This is the answer. Bear Co. owns all of Cub Supply directly, and Cub Supply and Bear Co. together own 80% of Honey Supply.\n\nEach corporation has a single class of stock, so vote and value move together, and one percentage settles both tests.",
+      "followups": [
+        "What if Bear Co. owned 80% of Polar?",
+        "Does exactly 80% satisfy the test?",
+        "What if Honey Supply had nonvoting preferred stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00286.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how ownership is combined, and what cannot be combined, in building an affiliated group.\n\nThe idea: membership is decided link by link. A corporation joins only if members already in the group own 80% of it. Once in, its own stock holdings count toward the next link. A corporation that is not a member is a dead end: what it owns does not count.\n\nThe rules:\n\n1. The common parent directly owns at least 80% of the vote and value of at least one includible corporation.\n2. Every other member is owned at the same level by one or more members, directly. Members' stakes are added together.\n3. Stock held by anyone outside the group, whether an individual or a corporation that is not a member, never counts.\n\nWork it from the top down:\n\n| Corporation | Stock held by members | Member? |\n|---|---|---|\n| Cub Supply | Bear Co. 100% | Yes |\n| Honey Supply | Cub Supply 65% + Bear Co. 15% = 80% | Yes |\n| Polar | Bear Co. 50% | No |\n| Den Builders | Bear Co. 15% (Polar's 70% does not count) | No |\n\nDen Builders looks 85% owned within the family of corporations, but 70% of it sits with Polar, which is not a member. The group is Bear Co., Cub Supply, and Honey Supply. See [The Affiliated Group](/tcp/entity-tax-compliance/consolidated-returns#the-affiliated-group).",
+      "followups": [
+        "Must the parent directly own at least one subsidiary?",
+        "Could Polar and Den Builders form their own group?",
+        "What if Cub Supply owned only 60% of Honey Supply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00286.mcq-explain-choices": 1,
+    "MCQ-TCP-00286.mcq-concept": 1,
+    "MCQ-TCP-00286.mcq-remember": 1
+  }
+}

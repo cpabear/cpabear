@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00174",
+  "hash": "bec6d96032eb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00174.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,400 unfavorable. The crew decision moved three variances: a favorable labor rate variance from the lower wage, and unfavorable labor efficiency and variable overhead efficiency variances from the extra hours.\n\n**$1,200 unfavorable.** This nets the labor rate and efficiency variances, $8,000 U - $6,800 F, which is the change in payroll: 3,400 × $18 = $61,200 against the standard 3,000 × $20 = $60,000. It leaves out the variable overhead driven by the 400 extra hours.\n\n**$4,400 unfavorable.** This is the answer. Labor rate: 3,400 × ($18 - $20) = $6,800 F. Labor efficiency: (3,400 - 3,000) × $20 = $8,000 U. Variable overhead efficiency: 400 × $8 = $3,200 U. Net: $8,000 + $3,200 - $6,800 = $4,400 U.\n\n**$6,800 favorable.** This is the labor rate variance alone. The lower wage came with 400 extra hours, which cost more than the wage saved.\n\n**$11,200 unfavorable.** This counts the cost of the extra hours for labor and overhead, $8,000 + $3,200, but leaves out the $6,800 the lower wage saved.\n\nThe crew's work met quality standards, so there is no rework or return cost to add; the decision is judged on these three variances.",
+      "followups": [
+        "Why include variable overhead in judging the crew?",
+        "What if training brings the crew up to standard?",
+        "Who should answer for the efficiency variance here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00174.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to judge a decision whose effects spread across interrelated variances, here a cheaper but slower crew.\n\nA lower wage shows up as a favorable labor rate variance, and the saving is real. But if the crew is slower, the extra hours show up as an unfavorable labor efficiency variance, and when overhead is applied on labor hours, as an unfavorable variable overhead efficiency variance too. The decision is judged on all of them together, never on the rate variance alone, and never on payroll alone.\n\n| Variance | Computation | Amount |\n|---|---|---:|\n| Labor rate | 3,400 × ($18 - $20) | $6,800 F |\n| Labor efficiency | (3,400 - 3,000) × $20 | $8,000 U |\n| Variable overhead efficiency | (3,400 - 3,000) × $8 | $3,200 U |\n| Net effect of the crew decision | | $4,400 U |\n\nThe 3,000 standard hours come from 2,000 units × 1.5 hours. Payroll was only $1,200 over standard ($61,200 against $60,000), which makes the crew look nearly free, but the 400 extra hours also drove $3,200 of overhead. The cheaper crew cost Grizzly $4,400 more than standard. See [Case 2: A New, Untrained Crew](/bar/business-analysis-historical/mix-yield-and-sales-variances#case-2-a-new-untrained-crew).",
+      "followups": [
+        "Why is the rate variance based on actual hours?",
+        "When could a slower crew still pay off?",
+        "What other decisions start a chain of linked variances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00174.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the standard hours allowed.** 2,000 units × 1.5 hours = 3,000 hours.\n2. **Compute the labor rate variance.** 3,400 × ($18 - $20) = -$6,800, favorable.\n3. **Compute the labor efficiency variance.** (3,400 - 3,000) × $20 = $8,000, unfavorable.\n4. **Compute the variable overhead efficiency variance.** 400 extra hours × $8 = $3,200, unfavorable.\n5. **Net them.** $8,000 + $3,200 - $6,800 = $4,400 unfavorable.\n\nThe answer is $4,400 unfavorable.\n\nOn the exam, when overhead is applied on labor hours, every extra labor hour costs both the wage and the overhead rate: here $20 + $8 = $28 at standard, so 400 hours × $28 = $11,200 against the $6,800 the lower wage saved.",
+      "followups": [
+        "What if the crew had made 2,200 units?",
+        "Why use 3,400 hours for the rate variance?",
+        "How does payroll compare with standard labor cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00174.mcq-explain-choices": 1,
+    "MCQ-BAR-00174.mcq-concept": 1,
+    "MCQ-BAR-00174.mcq-steps": 1
+  }
+}

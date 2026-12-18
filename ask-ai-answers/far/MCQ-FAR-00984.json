@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00984",
+  "hash": "4a96bb4aaf4c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00984.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $197,000. Total income tax expense is current tax expense plus deferred tax expense, and deferred tax expense is the part of the deferred tax liability's increase that relates to items in net income: $177,000 + $20,000 = $197,000.\n\n**$157,000.** This subtracts the deferred tax from the current tax: $177,000 - $20,000. An increase in a deferred tax liability means more tax will be owed later on income already reported, so it adds to income tax expense.\n\n**$177,000.** This is only the current tax expense, the tax owed on Year 2's taxable income. The $20,000 increase in the deferred tax liability from depreciation is deferred tax expense and belongs in income tax expense too.\n\n**$197,000.** This is the answer. The liability rose $157,500 - $137,000 = $20,500. Of that, $500 relates to the unrealized gains in OCI, so the depreciation part is $20,500 - $500 = $20,000, and total expense is $177,000 + $20,000 = $197,000.\n\n**$197,500.** This treats the whole $20,500 increase as deferred tax expense. The $500 is the tax on unrealized gains that Bear reports in other comprehensive income, so it is charged to OCI along with the gains, not to income tax expense.\n\nThe entries make the split visible:\n\n```journal\nDec 31, Year 2\nDr. Income tax expense[x] 197,000\nCr. Income taxes payable[l] 177,000\nCr. Deferred tax liability[l] 20,000\n```\n\n```journal\nDec 31, Year 2\nDr. OCI (tax effect)[oci] 500\nCr. Deferred tax liability[l] 500\n```",
+      "followups": [
+        "How much income tax did Bear actually pay in Year 2?",
+        "What is Bear's effective tax rate for Year 2?",
+        "Why does the $500 go to OCI instead of expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00984.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how income tax expense is built from two parts, and where the tax on OCI goes.\n\n**Current tax expense** is the tax owed on this year's taxable income. **Deferred tax expense** is the change in deferred tax balances caused by temporary differences, items that are taxed in a different year from the one in which they reach the books. Bear's depreciation is faster for tax than for books, so it pays less tax now and will pay more later. As that difference grows, the deferred tax liability grows, and the increase is deferred tax expense.\n\nThe catch is that tax follows the item it relates to. Bear's unrealized gains on available-for-sale securities are reported in OCI, not net income, so the tax on them is charged to OCI too. Only the deferred tax on items in net income is part of income tax expense.\n\nBear's deferred tax liability, from Note 5:\n\n| Source | Year 1 | Year 2 | Increase | Goes to |\n|---|---:|---:|---:|---|\n| Property, plant, and equipment | $132,000 | $152,000 | $20,000 | Income tax expense |\n| Unrealized gains on AFS securities | 5,000 | 5,500 | 500 | OCI |\n| Total | $137,000 | $157,500 | $20,500 | |\n\nSo income tax expense is $177,000 current + $20,000 deferred = $197,000, the amount on Bear's income statement. The $500 instead reduces OCI, which is why Bear's Year 2 OCI is $1,500 net of tax rather than $2,000. See [Selected Notes](/far/financial-statement-presentation/sample-financial-statements#selected-notes).",
+      "followups": [
+        "How does deferred tax expense appear in operating cash flows?",
+        "What happens to the $5,500 when the securities are sold?",
+        "Why is Bear's effective tax rate exactly 25%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00984.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the change in the deferred tax liability.** $157,500 - $137,000 = $20,500 increase.\n2. **Remove the part that belongs to OCI.** $500 of the increase is tax on unrealized gains reported in OCI, so it is charged to OCI: $20,500 - $500 = $20,000.\n3. **Treat the rest as deferred tax expense.** The $20,000 increase from depreciation is tax Bear will owe later on income already in its books, so it is deferred tax expense.\n4. **Add current tax expense.** $177,000 + $20,000 = $197,000.\n5. **Answer.** Total income tax expense for Year 2 is $197,000.\n\nA quick check from the chapter's statements: Bear has no permanent differences, so its expense should be 25% of its $788,000 of income before income taxes, and $788,000 × 25% = $197,000.\n\nOn the exam, when a deferred tax balance changes, ask which statement the underlying item went to. Tax on an item in OCI goes to OCI, not to income tax expense.",
+      "followups": [
+        "What if the deferred tax liability had decreased?",
+        "How does Note 5 split the deferred tax liability?",
+        "What if the AFS securities had an unrealized loss instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00984.mcq-explain-choices": 1,
+    "MCQ-FAR-00984.mcq-concept": 1,
+    "MCQ-FAR-00984.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00868",
+  "hash": "582427a93310",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00868.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Each year's RMD is the balance at the end of the prior year divided by the life expectancy factor for the age the owner reaches during the year.\n\nEllery was born in 1951, so Ellery reaches 75 in 2026. The balance that counts is the one on December 31, 2025.\n\n**$18,566.** This divides $492,000 by 26.5, the factor at 73. Age 73 is Ellery's applicable age, which decided when RMDs started, but each year uses the factor for that year's age.\n\n**$19,000.** This divides the November 30, 2026, balance of $467,400 by 24.6. The RMD is fixed by the prior year-end balance; a decline during 2026 does not reduce it.\n\n**$19,294.** This divides $492,000 by 25.5, the factor at 74, the age Ellery reached in 2025. The 2026 RMD uses the age reached in 2026.\n\n**$20,000.** This is the answer: $492,000 ÷ 24.6 = $20,000.\n\nEllery must take the $20,000 by December 31, 2026. Only the first RMD, for the year an owner reaches the applicable age, may wait until April 1 of the next year, and for Ellery that was the 2024 RMD.",
+      "followups": [
+        "What is the penalty if Ellery takes only $15,000?",
+        "Can Ellery convert part of the IRA after taking the RMD?",
+        "When does someone born in 1960 start RMDs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00868.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a required minimum distribution is computed.\n\n**The idea.** Tax-deferred money in a traditional IRA cannot stay there forever. Starting at the applicable age, the owner must take out a slice each year, sized to spread the account over the owner's remaining life expectancy.\n\n**The rule.** RMDs start at age 73 for people born from 1951 through 1959, and at 75 for people born in 1960 or later. Each year's RMD is the account balance at the end of the prior year divided by a life expectancy factor from the IRS tables, the factor for the age the owner reaches that year. It must be taken by December 31; only the first RMD may wait until April 1 of the next year. Missing it brings a 25% excise tax on the shortfall, reduced to 10% if corrected in time.\n\n**Applied here.** Ellery, born in 1951, reached 73 in 2024 and reaches 75 in 2026. The December 31, 2025, balance was $492,000, and the factor at 75 is 24.6, so the 2026 RMD is $492,000 ÷ 24.6 = $20,000. The November 2026 balance is irrelevant: the prior year-end balance sets the year's RMD. It is due by December 31, 2026.\n\nSee [Required Minimum Distributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#required-minimum-distributions).",
+      "followups": [
+        "Why can delaying a first RMD cost more tax?",
+        "Can an RMD be rolled over to another IRA?",
+        "How does the excise tax drop to 10%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00868.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the age for the year.** Born in 1951, Ellery reaches 75 in 2026.\n2. **Pick the factor.** The factor at 75 is 24.6.\n3. **Pick the balance.** Use December 31, 2025: $492,000. Ignore the 2026 balance.\n4. **Divide.** $492,000 ÷ 24.6 = $20,000.\n5. **Set the deadline.** This is not Ellery's first RMD, so it is due by December 31, 2026.\n\nThe 2026 RMD is $20,000. On the exam, match the factor to the age reached this year and the balance to the end of last year.",
+      "followups": [
+        "What if Ellery had been born in 1960?",
+        "How would Ellery's first RMD deadline have worked?",
+        "Does a December withdrawal count toward the RMD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00868.mcq-explain-choices": 1,
+    "MCQ-TCP-00868.mcq-concept": 1,
+    "MCQ-TCP-00868.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00546",
+  "hash": "913ef330d53d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00546.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Bear uses five specified trucks for three years and decides their routes.\" A contract contains a lease only if it conveys the right to control the use of an identified asset for a period of time. That takes two things: an identified asset, and a customer that directs how the asset is used and obtains substantially all of its economic benefits.\n\n**Polar supplies rail cars of a stated type and often swaps them at little cost.** This fails the identified asset test. Polar can substitute cars during the period of use and benefits from doing so, so its substitution right is substantive. With no identified asset, Bear is buying a service, not leasing any particular car.\n\n**Polar delivers Bear's goods each day using whichever of its trucks it chooses.** No truck is identified, and Bear does not direct the use of any truck: Polar decides which ones to send. The chapter uses this exact contrast. Delivery with whatever trucks the supplier chooses is a service.\n\n**Bear uses five specified trucks for three years and decides their routes.** This is the answer. The trucks are specified in the contract, so they are identified assets. Bear decides how and for what purpose they are used (their routes) and obtains substantially all of their economic benefits during the three years. Bear controls their use, so the contract contains a lease.\n\n**Bear buys 20% of a power plant's output, and Polar decides how the plant runs.** A portion of a larger asset's capacity is an identified asset only if it is physically distinct or is substantially all of the asset's capacity. A 20% share of output is neither. On top of that, Polar, not Bear, directs how the plant is used. Bear is buying power, not leasing the plant.",
+      "followups": [
+        "What makes a supplier's substitution right substantive?",
+        "Is it still a lease if Polar decides the routes?",
+        "When is one floor of a building an identified asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00546.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the definition of a lease. A lease is a contract that conveys the right to control the use of an identified asset for a period of time in exchange for consideration. In plain English, the customer gets a specific asset and runs it as if it were its own for a while.\n\nBoth of these tests must be met:\n\n| Test | What to ask | Fails when |\n|---|---|---|\n| Identified asset | Is a specific asset named in the contract, or implicitly specified? | The supplier has a substantive right to swap the asset, or the customer gets a share of capacity that is neither physically distinct nor substantially all of it |\n| Right to control the use | Does the customer direct how and for what purpose the asset is used, and obtain substantially all of its economic benefits? | The supplier decides how the asset is used |\n\nA substitution right is substantive when the supplier has the practical ability to swap the asset and would benefit economically from doing so.\n\nApplying the tests: the rail cars fail the first, because Polar can and does swap them cheaply. The delivery contract fails both, because Polar picks the trucks and runs them. The power plant contract fails both, because 20% of the output is not physically distinct or substantially all of the capacity, and Polar runs the plant. Only the truck contract passes: five specified trucks, with Bear deciding their routes and getting substantially all of their benefits for three years. That is why Bear's use of the five specified trucks contains a lease. See [What Is a Lease?](/far/special-topics-and-transactions/lease-accounting#what-is-a-lease)",
+      "followups": [
+        "When is part of an asset's capacity an identified asset?",
+        "What does Bear record once the truck contract is a lease?",
+        "Can one contract hold both a lease and a service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00546.mcq-explain-choices": 1,
+    "MCQ-FAR-00546.mcq-concept": 1,
+    "MCQ-FAR-00546.mcq-remember": 1
+  }
+}

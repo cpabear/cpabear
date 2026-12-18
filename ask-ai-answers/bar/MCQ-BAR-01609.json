@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01609",
+  "hash": "bf0932722800",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01609.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. An intermediate lessor keeps accounting for the head lease as a lessee and accounts for an operating sublease as a lessor, with straight-line income and the commission spread over the sublease term.\n\n**($1,000).** This uses the $60,000 Sloth pays in Year 3 as sublease income: $60,000 - $60,000 - $1,000. Income from an operating sublease is straight-line over the sublease term, ($60,000 + $66,000 + $72,000) ÷ 3 = $66,000 a year, even though the payments rise. The $6,000 earned in Year 3 beyond the cash received is a receivable for accrued rent.\n\n**$5,000.** This is the answer: $66,000 of sublease income, less the head lease's $60,000 straight-line lease cost, less $1,000 of the commission.\n\n**$6,000.** This leaves out the commission. Initial direct costs of an operating lease are deferred and expensed over the lease term: $3,000 ÷ 3 = $1,000 a year.\n\n**$65,000.** This drops the head lease cost, as if the sublease ended Bear's own lease. Polar has not released Bear, so Bear still owes the head lease payments. It keeps its right-of-use asset and lease liability and keeps recognizing $60,000 of lease cost a year. Only a sales-type or direct financing sublease would remove the right-of-use asset, and even then the lease liability stays.\n\n| Item | Year 3 |\n|---|---:|\n| Sublease income, straight-line | $66,000 |\n| Head lease cost | (60,000) |\n| Commission, one third | (1,000) |\n| Net | $5,000 |",
+      "followups": [
+        "What if the sublease had been a sales-type lease?",
+        "When would a sublease of this warehouse be sales-type?",
+        "Where does the extra $6,000 of Year 3 income go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01609.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an intermediate lessor accounts for a sublease.\n\nThe idea: when Bear subleases the warehouse, it does not escape its own lease. It still owes Polar, so it keeps its lessee accounting for the head lease and adds lessor accounting for the sublease, treating the two as separate contracts.\n\nThe rule: unless the original lessor releases it, the intermediate lessor keeps accounting for the head lease as a lessee and accounts for the sublease separately, as a lessor. It classifies the sublease by reference to the underlying asset, not its right-of-use asset. If the sublease is operating, it keeps the right-of-use asset and the lease liability and recognizes sublease income straight-line. If the sublease is sales-type or direct financing, it derecognizes the right-of-use asset and records a net investment, but the lease liability stays either way.\n\nApplied to Bear: three years is a small part of the warehouse's 35-year remaining economic life, and the payments are far less than its fair value, so the sublease is operating, even though it covers all of Bear's remaining right of use. Bear's Year 3 income statement shows the head lease cost of $60,000, sublease income of $198,000 ÷ 3 = $66,000, and $1,000 of the commission, which an operating lessor spreads over the term. The net is $5,000.\n\nSee [Subleases](/bar/technical-accounting-combinations-and-reporting/leases#subleases).",
+      "followups": [
+        "When does an intermediate lessor stop accounting for the head lease?",
+        "Why compare the sublease with the warehouse itself?",
+        "How would a direct financing sublease change Bear's balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01609.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the sublease against the warehouse.** Three years of a 35-year remaining economic life, with payments far below fair value: operating.\n2. **Keep the head lease.** Polar has not released Bear, so Bear keeps its lessee accounting: lease cost of $60,000 a year.\n3. **Compute sublease income straight-line.** $60,000 + $66,000 + $72,000 = $198,000, and $198,000 ÷ 3 = $66,000 a year.\n4. **Spread the commission.** $3,000 ÷ 3 = $1,000 a year.\n5. **Net it.** $66,000 - $60,000 - $1,000 = $5,000.\n\nBear reports $5,000. On the exam, set up the head lease and the sublease as two separate contracts before you net anything.",
+      "followups": [
+        "What is Bear's net amount for Year 4?",
+        "Does Bear still report its lease liability after subleasing?",
+        "What if Polar released Bear from the head lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01609.mcq-explain-choices": 1,
+    "MCQ-BAR-01609.mcq-concept": 1,
+    "MCQ-BAR-01609.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01132",
+  "hash": "bb5a8b9f0e52",
+  "answers": [
+    {
+      "id": "MCQ-REG-01132.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Interest on acquisition debt is deductible only on debt up to a limit, and debt incurred on or before December 15, 2017 keeps the older $1,000,000 limit.\n\n**$30,000.** This applies the $750,000 limit: $48,000 × 750,000/1,200,000 = $30,000. That limit applies to acquisition debt incurred after December 15, 2017. Owen and Pia borrowed in 2015, so their mortgage keeps the $1,000,000 limit.\n\n**$40,000.** This is the answer. The $1,200,000 average balance exceeds the $1,000,000 limit, so only a proportionate share of the interest is deductible: $48,000 × 1,000,000/1,200,000 = $40,000.\n\n**$43,000.** This adds the $3,000 of home equity loan interest to $40,000. A home equity loan produces deductible interest only if its proceeds buy, build, or substantially improve the home that secures it. Paying off credit cards does none of these, so the interest is nondeductible personal interest, even though the loan is secured by the home.\n\n**$48,000.** This deducts all of the mortgage interest. The grandfathered limit is more generous than $750,000, but it is still a limit: interest on the $200,000 of debt above $1,000,000 is not deductible.\n\n| Debt | Limit | Deductible interest |\n|---|---|--:|\n| 2015 mortgage, $1,200,000 average balance | $1,000,000 | $40,000 |\n| Home equity loan used for credit cards | Not acquisition debt | $0 |",
+      "followups": [
+        "What if they had bought the home in 2020?",
+        "Would a home equity loan for a new roof qualify?",
+        "What limit applies if a married person files separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01132.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the limit on qualified residence interest. The idea: the tax law subsidizes borrowing to buy, build, or improve a home, but only up to a ceiling, and not borrowing against a home for other purposes.\n\nThe rules:\n\n- Interest on **acquisition indebtedness** secured by a qualified residence (the main home and one other home) is an itemized deduction.\n- The limit is **$750,000** of acquisition debt ($375,000 married filing separately). Debt incurred on or before December 15, 2017 keeps the older **$1,000,000** limit ($500,000 MFS).\n- When the debt exceeds the limit, only a share of the interest is deductible: interest × (limit ÷ average balance).\n- A home equity loan produces deductible interest only if its proceeds buy, build, or substantially improve the home that secures it.\n\nApplied here: Owen and Pia's mortgage dates from 2015, so the $1,000,000 limit applies. Their average balance of $1,200,000 is over it, so they deduct $48,000 × 1,000,000/1,200,000 = $40,000. The home equity loan paid off credit cards, so its $3,000 of interest is personal interest, which is not deductible.\n\nSee [Qualified Residence Interest](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-residence-interest).",
+      "followups": [
+        "Are mortgage insurance premiums deductible in 2026?",
+        "Does interest on a vacation home mortgage qualify?",
+        "How are points on a purchase loan deducted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01132.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each debt.** The 2015 mortgage bought the main home, so it is acquisition debt. The home equity loan paid off credit cards, so it is not.\n2. **Pick the limit.** The mortgage was incurred on or before December 15, 2017, so the limit is $1,000,000.\n3. **Compare with the balance.** The average balance of $1,200,000 exceeds $1,000,000.\n4. **Prorate the interest.** $48,000 × ($1,000,000 ÷ $1,200,000) = $48,000 × 5/6 = $40,000.\n5. **Drop the personal interest.** The $3,000 on the home equity loan is not deductible.\n\nOwen and Pia deduct $40,000. On the exam, check when the debt was incurred before choosing the limit.",
+      "followups": [
+        "What if the average balance were $900,000?",
+        "How would the answer change under the $750,000 limit?",
+        "Can they deduct the credit card interest anywhere?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01132.mcq-explain-choices": 1,
+    "MCQ-REG-01132.mcq-concept": 1,
+    "MCQ-REG-01132.mcq-steps": 1
+  }
+}

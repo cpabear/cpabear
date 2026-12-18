@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01780",
+  "hash": "eb2e0b67e8b2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01780.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to perform more procedures, or ask management to examine the affected areas. When accumulated misstatements approach materiality, the risk that misstatements not yet found would push the total over materiality may be too high.\n\n**Conclude that the statements are not materially misstated.** This compares the $370,000 found so far with the $400,000 materiality as if nothing else could be wrong. Payables, inventory pricing, and cutoff are still being tested, and only $30,000 of room is left, so misstatements not yet found could easily take the total past materiality.\n\n**Raise materiality.** Materiality is reassessed in light of the entity's actual results before the final evaluation. It is not raised to make room for the misstatements the auditor has found; that would defeat its purpose.\n\n**Defer any change until all of the testing is complete.** The auditor watches the running total during the audit, not only at the end. If it waits, the remaining tests stay designed for a lower risk than the auditor now faces, and the evidence they produce may not be enough.\n\n**Perform more procedures, or ask management to examine the affected areas.** This is the answer. The auditor can extend its own testing, or ask management to examine the affected class of transactions or account balance, find the cause, and correct what it finds. After management's examination, the auditor performs procedures to determine whether misstatements remain.\n\nThe $20,000 clearly trivial threshold decides which misstatements are accumulated. It plays no part in this response.",
+      "followups": [
+        "What must the auditor do after management examines an area?",
+        "How is the clearly trivial threshold usually set?",
+        "Why keep a record of misstatements management corrected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01780.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor uses the running total of accumulated misstatements during the audit.\n\nThe idea: the misstatements the auditor has found are only part of the picture. Because the auditor tests samples rather than everything, some misstatements always go undetected. The closer the misstatements found get to materiality, the less room is left for the undetected ones before the statements as a whole are materially misstated.\n\nThe rule: the auditor accumulates every misstatement identified during the audit except those that are clearly trivial, and asks management to correct them. If the accumulated misstatements approach materiality, the risk that undetected misstatements would push the total over materiality may be too high, and the auditor performs more procedures or asks management to examine the affected area.\n\nApplied to Polar: the accumulated misstatements are $370,000 against materiality of $400,000, about 93% of it, with only $30,000 of room left. Payables, inventory pricing, and revenue cutoff are still being tested. The auditor cannot conclude now that the statements are fairly stated, and it cannot raise materiality to make room. It responds by expanding its procedures, or by asking management to examine the affected areas and then testing the result.\n\nSee [Accumulating Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#accumulating-misstatements) for how corrected and uncorrected misstatements are recorded and why.",
+      "followups": [
+        "Does management's examination of an area replace audit procedures?",
+        "Why is clearly trivial a lower bar than not material?",
+        "What if management declines to correct the misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01780.mcq-explain-choices": 1,
+    "MCQ-AUD-01780.mcq-concept": 1
+  }
+}

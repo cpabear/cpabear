@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01698",
+  "hash": "60ba4ff5c332",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01698.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Special revenue fund. An activity is fiduciary only when its assets do not come from the government's own-source revenues and the government is not involved in deciding how they are used; this program fails both tests, so it is the city's own.\n\n**Special revenue fund.** The program is funded by 1% of Bear City's sales tax, which is the city's own-source revenue, and the council has committed that revenue to a specified purpose by ordinance. A specific revenue source committed to a purpose other than debt service or capital projects is what a special revenue fund reports. The $1,200,000 is revenue of the fund, and the $950,000 of grants are expenditures.\n\n**Custodial fund.** Custodial funds take fiduciary activities that are not held in a qualifying trust. The mistake is assuming that money paid out to individuals must be held for them. GASB 84 excludes assets derived from the government's own-source revenues, and city staff decide who is eligible, which is administrative involvement. Either fact alone keeps the program out of the fiduciary funds.\n\n**Private-purpose trust fund.** This is tempting because the money goes to individuals, a typical private-purpose trust beneficiary. But a trust fund needs a qualifying trust, and the money sits in an ordinary bank account. Even in a trust, assets from the city's own sales tax would not be fiduciary.\n\n**Permanent fund.** A permanent fund reports resources that must be kept intact, with only the earnings spent for the government's programs. Bear City spends the tax money itself each year, so nothing is held permanently.",
+      "followups": [
+        "What if the program were funded by private donations?",
+        "Would a state grant passed to home buyers be fiduciary?",
+        "What counts as administrative involvement under GASB 84?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01698.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the GASB 84 test for a fiduciary activity. The idea: a fiduciary fund reports resources the government holds for someone else, not resources it raises and spends on its own programs, even when those programs pay money to outsiders.\n\nThe rule has two parts. First, the government must control the assets. Second, outside pension and OPEB plans, both of these must hold:\n\n1. The assets are not derived from the government's own-source revenues or from its nonexchange transactions, such as grants and donations, except a pass-through grant in which it has no administrative or direct financial involvement.\n2. The assets are held in a trust in which the government is not a beneficiary, or they benefit others and the government has no administrative involvement (such as deciding eligibility) or direct financial involvement (such as matching funds).\n\nApplied here: Bear City controls the money, but it comes from the city's own sales tax, so the first condition fails. City staff also decide who is eligible, which is administrative involvement, so the second fails as well. The program is the city's own, and because a specific revenue source is committed to a specified purpose, it goes in a special revenue fund, with the tax as revenue and the grants as expenditures.\n\nThe chapter's section on [Identifying a Fiduciary Activity](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#identifying-a-fiduciary-activity) lists both conditions.",
+      "followups": [
+        "How does the control test apply to a state-run pension plan?",
+        "When is a pass-through grant a fiduciary activity?",
+        "Which fund holds donated scholarship money under GASB 84?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01698.mcq-explain-choices": 1,
+    "MCQ-BAR-01698.mcq-concept": 1
+  }
+}

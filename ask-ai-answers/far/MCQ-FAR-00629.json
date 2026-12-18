@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00629",
+  "hash": "2adec570e1e0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00629.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $765,000. Stock issued in an acquisition is recorded at fair value, split between par and additional paid-in capital (APIC), and only the costs of issuing the shares reduce APIC.\n\n**$730,000.** This also deducts the $35,000 of legal and advisory fees: $765,000 - $35,000. Those are acquisition-related costs, expensed as incurred. Only the costs of issuing the shares reduce APIC.\n\n**$765,000.** This is the answer. The shares' fair value is 20,000 × $40 = $800,000. Par of 20,000 × $1 = $20,000 goes to common stock, leaving $780,000 for APIC, and the $15,000 cost of registering and issuing the shares reduces APIC to $765,000.\n\n**$780,000.** This ignores the $15,000 of registration and issue costs: $800,000 - $20,000. Costs of issuing equity securities reduce APIC; they are neither an expense nor part of the investment.\n\n**$785,000.** This credits the whole fair value, less the issue costs, to APIC: $800,000 - $15,000. The $20,000 par value of the shares is credited to common stock, not APIC.\n\nBear's entry:\n\n```journal\nJan 1, Year 1\nDr. Investment in Polar[a] 800,000\nDr. Acquisition expense[x] 35,000\nCr. Common stock[e] 20,000\nCr. Additional paid-in capital[e] 765,000\nCr. Cash[a] 50,000\n```",
+      "followups": [
+        "Do the legal fees ever become part of goodwill?",
+        "How would debt issue costs be treated instead?",
+        "At what amount does Bear record its investment in Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00629.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how acquisition-related costs are treated, and the one exception for the cost of issuing securities.\n\nThe consideration transferred is what the acquirer gives the sellers, measured at fair value. Costs paid to others to get the deal done are not part of it.\n\n- **Acquisition-related costs** (finder's fees, advisory, legal, and accounting fees, and due diligence costs) are expensed as incurred. They are never part of the consideration or of goodwill.\n- **Costs of issuing the securities** used to pay for the acquisition are the exception. They follow the related standard: stock issue costs reduce APIC, and debt issue costs reduce the carrying amount of the debt.\n\nFor Bear:\n\n| Cost | Amount | Treatment |\n|---|---:|---|\n| Legal and advisory fees | $35,000 | Acquisition expense in Year 1 |\n| Registering and issuing the shares | 15,000 | Reduces APIC |\n\nThe shares are recorded at their fair value, 20,000 × $40 = $800,000: $20,000 of par to common stock and $780,000 to APIC. The $15,000 of issue costs brings the APIC increase to $780,000 - $15,000 = $765,000. The investment, and the consideration used to measure goodwill, stays at $800,000. See [Acquisition-Related Costs](/far/special-topics-and-transactions/business-combinations#acquisition-related-costs).",
+      "followups": [
+        "Why aren't acquisition costs added to goodwill?",
+        "How are due diligence costs treated?",
+        "What if Bear had paid with bonds instead of shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00629.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the shares issued.** 20,000 × $40 = $800,000.\n2. **Credit par to common stock.** 20,000 × $1 = $20,000.\n3. **Credit the rest to APIC.** $800,000 - $20,000 = $780,000.\n4. **Deduct the stock issue costs.** $780,000 - $15,000 = $765,000.\n5. **Set aside the legal and advisory fees.** The $35,000 is acquisition expense in Year 1 and does not touch APIC.\n\nOn the exam, sort every cost in an acquisition question into two piles: costs of issuing the securities, which reduce APIC or the debt, and everything else, which is expensed.",
+      "followups": [
+        "What is Bear's total acquisition expense for Year 1?",
+        "Does the $15,000 affect the goodwill computation?",
+        "What if the shares had a $5 par value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00629.mcq-explain-choices": 1,
+    "MCQ-FAR-00629.mcq-concept": 1,
+    "MCQ-FAR-00629.mcq-steps": 1
+  }
+}

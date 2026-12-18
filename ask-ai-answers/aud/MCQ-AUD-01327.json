@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01327",
+  "hash": "50bb71b4e085",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01327.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"In writing to the board and management; orally or in writing to management.\" AU-C 265 sends significant deficiencies in writing to those charged with governance and to management, and sends lesser deficiencies that merit management's attention to management, in either form.\n\n**In writing to the board and management; orally or in writing to management.** This is the answer. The journal entry deficiency goes in writing to Panda's board, which oversees its financial reporting, and in writing to management. The three lesser deficiencies merit only management's attention, so the firm may discuss them with management or put them in writing.\n\n**In writing to the board only; in writing to the board and to management.** The first part leaves out management. Significant deficiencies also go to management in writing, unless communicating them directly to management would be inappropriate, as when management is involved in the problem. Nothing here suggests that. The lesser deficiencies also need not go to the board, since they do not merit its attention.\n\n**Orally to the board and management; orally or in writing to management.** The second part is fine, but a significant deficiency must be communicated in writing. Discussing it orally, even at a board meeting, does not satisfy the requirement.\n\n**In writing to the board and management; no communication required.** The first part is right, but the second skips a requirement. Deficiencies that are not significant but are important enough to merit management's attention are communicated to management, orally or in writing.\n\n| Deficiency | To the board | To management |\n|---|---|---|\n| Significant deficiency or material weakness | In writing | In writing, unless inappropriate |\n| Other deficiencies that merit management's attention | Not required | Orally or in writing |\n\nPanda's size, 140 employees, does not change any of this.",
+      "followups": [
+        "When would writing to management directly be inappropriate?",
+        "What must the written communication to the board include?",
+        "Must a remediated significant deficiency still be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01327.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who receives each kind of deficiency communication, and in what form.\n\nThe idea: the more serious the deficiency, the higher it goes and the more formal the communication. Those charged with governance need a written record of the serious problems; management, which runs the controls day to day, needs to hear about the smaller ones too.\n\nThe rule: under AU-C 265, the auditor communicates the significant deficiencies and material weaknesses identified during the audit in writing to those charged with governance, including those remediated during the audit, those discussed orally, and those reported in a prior year that remain uncorrected. The auditor also communicates them in writing to management, unless communicating them directly to management would be inappropriate, for example when management is involved in the problem. Other deficiencies important enough to merit management's attention go to management, orally or in writing.\n\nApplied here: Panda has one significant deficiency and three lesser deficiencies, and nothing suggests management is involved. The significant deficiency goes in writing to the board and to management. The three lesser deficiencies go to management, and the firm chooses whether to discuss them or write them up.\n\nSee [Communicating Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies).",
+      "followups": [
+        "What is the deadline for the written communication?",
+        "Can the auditor write that no significant deficiencies exist?",
+        "What does the written communication need to contain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01327.mcq-explain-choices": 1,
+    "MCQ-AUD-01327.mcq-concept": 1
+  }
+}

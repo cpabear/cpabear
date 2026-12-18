@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01404",
+  "hash": "54dbec0083ac",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01404.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Control environment.\" The CEO's conduct sets the tone at the top, and the control environment is the foundation every other component rests on.\n\n**Control environment.** The CEO tells managers the controls are only for the auditors, bypasses the second approval himself, and never disciplines anyone who ignores a control. Each of these undercuts a control environment principle: the commitment to integrity and ethical values (Principle 1) and holding individuals accountable for their internal control responsibilities (Principle 5). Employees take their cue from what leaders do, not from what the policy says.\n\n**Risk assessment.** Risk assessment is the entity's process for identifying and analyzing risks to its objectives. Nothing in the facts concerns how Grizzly identifies risks, analyzes them, or considers fraud and change.\n\n**Control activities.** This is the tempting answer, because the CEO skips a control activity. But the purchasing controls are well designed, and the problem is not their design: it is leadership that treats them as optional. A strong set of control activities will not last long under leaders who ignore them, so the weakness starts in the control environment and spreads to the activities.\n\n**Monitoring activities.** Internal audit still tests selected purchasing controls each year, so Grizzly still evaluates its controls. The CEO's conduct is about the tone leadership sets, not about how controls are evaluated.\n\nThe annual testing by internal audit is a distractor: monitoring may find that controls are being bypassed, but it cannot fix a poor tone at the top.",
+      "followups": [
+        "What are the five control environment principles?",
+        "How does board independence support the control environment?",
+        "Is the CEO's bypassing an example of management override?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01404.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the control environment, the component COSO treats as the foundation of internal control.\n\nThe idea in plain English: people follow leaders. If the CEO treats controls as paperwork for the auditors and skips them when it suits him, employees learn that controls are optional, and even well-designed controls stop working.\n\nThe rule: the control environment is the set of standards, processes, and structures that provide the basis for carrying out internal control across the organization, often called the tone at the top. It has five principles:\n\n1. Commitment to integrity and ethical values\n2. Board independence from management and oversight of internal control\n3. Structures, reporting lines, and appropriate authorities and responsibilities\n4. Commitment to attract, develop, and retain competent individuals\n5. Holding individuals accountable for their internal control responsibilities\n\nApplied to Grizzly: the CEO's remarks and his own bypassing of the second approval undercut Principle 1, and never disciplining anyone undercuts Principle 5. The purchasing controls are well designed, and internal audit still tests them, but those strengths sit on a weak foundation. That is why the control environment, not control activities or monitoring, is the component most directly weakened.\n\nThe chapter lists the five principles, with an example of a strong environment, in [Control Environment](/aud/internal-control/coso-framework#control-environment).",
+      "followups": [
+        "What would a strong tone at the top look like?",
+        "How does the audit committee fit into the control environment?",
+        "Which principle covers attracting and keeping competent staff?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01404.mcq-explain-choices": 1,
+    "MCQ-AUD-01404.mcq-concept": 1
+  }
+}

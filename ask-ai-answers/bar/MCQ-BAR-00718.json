@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00718",
+  "hash": "133eddd850d8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00718.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $936,000; $36,000. Under U.S. GAAP, the machine is recorded at the $1,040,000 Grizzly paid, and the $40,000 hedge gain waits in AOCI, reclassified into earnings as the machine is depreciated.\n\n**$900,000; $0.** This moves the $40,000 gain out of AOCI and into the machine's cost, recording the machine at the hedged price of $1,000,000 and depreciating it to $900,000. Under U.S. GAAP, a cash flow hedge does not adjust the asset's cost.\n\n**$936,000; $0.** The carrying amount is right, but this reclassifies the whole $40,000 into earnings when the machine is bought. Buying the machine does not affect earnings; depreciation does, over 10 years, so the gain is reclassified a tenth at a time.\n\n**$936,000; $36,000.** This is the answer. Carrying amount: $1,040,000 - $1,040,000 ÷ 10 = $1,040,000 - $104,000 = $936,000. AOCI: $40,000 - $40,000 ÷ 10 = $40,000 - $4,000 = $36,000.\n\n**$936,000; $40,000.** This leaves the whole gain in AOCI until the machine is sold. The gain is reclassified as the machine affects earnings, and depreciation affects earnings every year, starting in Year 2.\n\nThe result shows the hedge working: depreciation of $104,000 less the $4,000 reclassified is $100,000, the depreciation on a $1,000,000 machine, the price Grizzly locked in.",
+      "followups": [
+        "Why doesn't the gain reduce the machine's cost?",
+        "How would a hedge of inventory be reclassified instead?",
+        "What if Grizzly depreciated the machine over 5 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00718.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a cash flow hedge of a forecasted purchase of a long-lived asset, where the purchase itself does not affect earnings.\n\nThe idea: Grizzly locked in a price of $1,000,000 for a machine priced in euros. The euro rose, so the machine cost $1,040,000, but the forward gained $40,000. The hedge works only if that gain reaches earnings when the extra cost does. The extra cost reaches earnings through depreciation over 10 years, so the gain should too.\n\nThe rule under U.S. GAAP:\n\n1. The forward's gain goes to OCI and accumulates in AOCI, as in any cash flow hedge.\n2. The asset is recorded at the price actually paid. The gain does **not** adjust its cost.\n3. The amount in AOCI is reclassified into earnings when the asset affects earnings: for a machine, as it is depreciated; for materials, as the inventory made with them is sold.\n\nFor Year 2:\n\n| Machine | Amount |\n|---|--:|\n| Cost | $1,040,000 |\n| Depreciation, $1,040,000 ÷ 10 | (104,000) |\n| Carrying amount, December 31, Year 2 | $936,000 |\n\n| AOCI from the hedge | Amount |\n|---|--:|\n| Gain on the forward | $40,000 |\n| Reclassified, $40,000 ÷ 10 | (4,000) |\n| Balance, December 31, Year 2 | $36,000 |\n\n```journal\nDec 31, Year 2\nDr. Other Comprehensive Income[oci] 4,000\nCr. Depreciation Expense[x] 4,000\n```\n\nNet depreciation in earnings is $104,000 - $4,000 = $100,000, a tenth of the $1,000,000 price Grizzly hedged. See [Hedging a Forecasted Purchase](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#hedging-a-forecasted-purchase).",
+      "followups": [
+        "What entry records the forward's settlement?",
+        "What if the euro had fallen to $0.97?",
+        "How is a hedge of a copper purchase reclassified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00718.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the machine at the price paid.** €1,000,000 × $1.04 = $1,040,000. The hedge gain does not adjust the cost.\n2. **Confirm the gain.** ($1.04 - $1.00) × €1,000,000 = $40,000, in AOCI.\n3. **Depreciate for Year 2.** $1,040,000 ÷ 10 = $104,000. Carrying amount: $1,040,000 - $104,000 = $936,000.\n4. **Reclassify the gain as the machine is depreciated.** One tenth of the life has passed: $40,000 ÷ 10 = $4,000 moves from AOCI to earnings, reducing depreciation expense.\n5. **Find AOCI.** $40,000 - $4,000 = $36,000.\n6. **Answer in the order asked.** $936,000; $36,000.\n\nThe answer is $936,000; $36,000.\n\nCheck: net depreciation is $104,000 - $4,000 = $100,000, a tenth of the $1,000,000 hedged price. On the exam, if the net expense matches what the hedged price would produce, the reclassification is right.",
+      "followups": [
+        "What is AOCI from the hedge at the end of Year 3?",
+        "Where is the $4,000 reclassification presented?",
+        "Why isn't the whole gain reclassified when the machine is bought?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00718.mcq-explain-choices": 1,
+    "MCQ-BAR-00718.mcq-concept": 1,
+    "MCQ-BAR-00718.mcq-steps": 1
+  }
+}

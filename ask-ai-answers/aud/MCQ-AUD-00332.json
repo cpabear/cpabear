@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00332",
+  "hash": "ee5bf508768c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00332.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is confirming the terms of large year-end sales directly with customers. The nature of a procedure is its type and the source of its evidence, and this change takes the evidence about the sales' terms from customers outside Bear rather than from Bear's own records.\n\n**Selecting 60 journal entries for testing instead of 25.** This tests more items with the same procedure. That changes the extent, not the nature.\n\n**Confirming the terms of large year-end sales directly with customers.** This is the answer. Obtaining evidence about the terms of the sales from independent outside sources, rather than relying on the client's records, changes the nature of the procedures and makes them more persuasive. Relying more on independent outside sources, such as confirmations, is the chapter's first example of changing nature.\n\n**Performing receivables procedures at year-end instead of at an interim date.** Moving work closer to year-end, when override is most likely, changes the timing of procedures.\n\n**Sending confirmations to more customers than in the prior year.** The word \"confirmations\" makes this sound like nature, but the procedure was already being performed last year. Sending more of them changes the extent.\n\nAll four are sensible responses to elevated override risk, and the chapter's Bear example uses several of them. The question asks only which dimension each one changes.",
+      "followups": [
+        "How does unpredictability change the nature of procedures?",
+        "Why is year-end the riskiest time for override?",
+        "When might the auditor rely less on controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00332.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor adjusts its strategy when the risk of override is elevated. The three required procedures are a floor, not a ceiling. When the risk is higher than usual, for example because of new management, intense pressure to meet targets, or weak oversight by the board, the auditor adjusts the nature, timing, and extent of its procedures.\n\n| Dimension | What it means | Examples from the chapter |\n|---|---|---|\n| Nature | The type of procedure and the source of evidence | More evidence from independent outside sources, such as confirmations; tests management would not expect |\n| Timing | When the work is done | More work at or near year-end; some procedures without advance notice |\n| Extent | How much is done | Larger samples; journal entry testing widened to more accounts, locations, or periods |\n\nIf controls are vulnerable to override, the auditor may also rely less on them and take a more substantive approach.\n\nBear has a new CEO and CFO and aggressive growth targets, so its auditor makes all three kinds of change. Moving receivables work to year-end is timing. Testing 60 entries instead of 25 and confirming with more customers are extent, since each does more of something already planned. Confirming the terms of large year-end sales directly with customers gets evidence about those terms from outside Bear rather than from its records, so it is the change in nature. See [Effect on the Overall Audit Strategy](/aud/internal-control/limitations-of-controls-and-management-override#effect-on-the-overall-audit-strategy).",
+      "followups": [
+        "What conditions make override risk higher than usual?",
+        "Are the three required procedures still performed here?",
+        "Why does outside evidence make procedures more persuasive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00332.mcq-explain-choices": 1,
+    "MCQ-AUD-00332.mcq-concept": 1,
+    "MCQ-AUD-00332.mcq-remember": 1
+  }
+}

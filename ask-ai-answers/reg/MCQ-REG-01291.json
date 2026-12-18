@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01291",
+  "hash": "7b5d3730ccbf",
+  "answers": [
+    {
+      "id": "MCQ-REG-01291.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. When losses and deductions exceed basis, the available basis is spread over all of the loss and deduction items in proportion to their size. Nondeductible expenses come off basis first and are not part of that proration.\n\n**$0.** This applies all of the basis to the ordinary loss first, leaving nothing for the capital loss. The limit does not fall on any one item first; each item is allowed in the ratio of basis to total losses.\n\n**$5,000.** This is the answer. The $4,000 of penalties reduce basis from $24,000 to $20,000. The losses total $30,000 + $10,000 = $40,000, so the ratio is $20,000 ÷ $40,000 = 50%, and 50% of the $10,000 capital loss, $5,000, is allowed.\n\n**$6,000.** This prorates the full $24,000 of basis, $24,000 ÷ $40,000 = 60%, before subtracting the penalties. Nondeductible expenses reduce basis before losses, so they shrink the basis available to prorate.\n\n**$10,000.** This applies the basis to the capital loss first because it is separately stated. Separately stated losses share in the proration with the ordinary loss; they do not get priority.\n\n| Item | Amount | Allowed (50%) | Suspended |\n|---|---:|---:|---:|\n| Ordinary business loss | $30,000 | $15,000 | $15,000 |\n| Long-term capital loss | 10,000 | 5,000 | 5,000 |\n| Total | $40,000 | $20,000 | $20,000 |\n\nThe suspended $5,000 of capital loss keeps its character and will come back as a capital loss when Lin has basis. Lin's $20,000 of other capital gains means the $5,000 allowed this year is fully usable on his return.",
+      "followups": [
+        "How would charitable contributions fit into the proration?",
+        "When the capital loss returns, is it still a capital loss?",
+        "What if Lin also had $6,000 of debt basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01291.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the basis limit is allocated when a shareholder's losses exceed basis. The idea is fairness among items: no single loss gets first claim on the shareholder's basis, so each one is allowed in proportion to its size, and each keeps its character.\n\nThe rules:\n\n- **Nondeductible expenses first.** Penalties, the disallowed 50% of meals, and similar items reduce basis before any loss. They are not part of the proration.\n- **Proration of the rest.** The remaining basis is spread over all of the year's loss and deduction items, separately stated items included: the ordinary loss, capital and §1231 losses, the §179 deduction, and charitable contributions. Each is allowed in the ratio of basis to total losses and deductions.\n- **Character carries over.** The disallowed part of each item is suspended and keeps its character, so a suspended capital loss comes back as a capital loss.\n\nApplied to Lin: the $4,000 of penalties take basis from $24,000 to $20,000. The losses total $40,000, so 50% of each is allowed: $15,000 of the ordinary loss and $5,000 of the long-term capital loss. The other $15,000 of ordinary loss and $5,000 of capital loss are suspended. His $20,000 of other capital gains absorb the $5,000 allowed, so it is fully deductible this year.\n\nThe chapter explains the proration in [Allocating a loss that exceeds basis](/reg/taxation-of-entities/s-corporation#allocating-a-loss-that-exceeds-basis).",
+      "followups": [
+        "What happens to the suspended losses if Lin sells his stock?",
+        "Do the penalties ever become deductible later?",
+        "What if Panda had no penalties this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01291.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with basis before nondeductible expenses and losses.** $24,000, already adjusted for income and distributions.\n2. **Subtract nondeductible expenses.** $24,000 - $4,000 = $20,000 available for losses.\n3. **Total the losses and deductions.** $30,000 + $10,000 = $40,000.\n4. **Compare.** Losses of $40,000 exceed basis of $20,000, so prorate.\n5. **Compute the ratio.** $20,000 ÷ $40,000 = 50%.\n6. **Apply it to the capital loss.** 50% × $10,000 = $5,000 allowed, and $5,000 suspended.\n7. **Check the ordinary loss.** 50% × $30,000 = $15,000 allowed. $15,000 + $5,000 = $20,000, all of Lin's basis.\n\nLin deducts $5,000 of the capital loss. On the exam, take nondeductible expenses off basis before you compute the ratio, and put every loss and deduction item in the denominator.",
+      "followups": [
+        "How much of the ordinary loss is suspended?",
+        "Would a §179 deduction join the proration?",
+        "What if the penalties had been $8,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01291.mcq-explain-choices": 1,
+    "MCQ-REG-01291.mcq-concept": 1,
+    "MCQ-REG-01291.mcq-steps": 1
+  }
+}

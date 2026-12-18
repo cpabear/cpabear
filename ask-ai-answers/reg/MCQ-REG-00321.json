@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00321",
+  "hash": "3b275905ffe1",
+  "answers": [
+    {
+      "id": "MCQ-REG-00321.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,375. The office building is 39-year nonresidential real property, depreciated straight-line under the mid-month convention, and only the part of the price allocated to the building is depreciable: ($1,170,000 - $195,000) ÷ 39 × 4.5/12 = $9,375.\n\n**$8,333.** This starts depreciation in September, the first full month: $25,000 × 4/12. The mid-month convention treats the building as placed in service in the middle of August, so the first year gets half of August as well, 4.5 months in all.\n\n**$9,375.** This is the answer. Basis is $1,170,000 - $195,000 = $975,000. A full year's depreciation is $975,000 ÷ 39 = $25,000. Half of August plus September through December is 4.5 months: $25,000 × 4.5/12 = $9,375.\n\n**$11,250.** This depreciates the land along with the building: $1,170,000 ÷ 39 = $30,000, and $30,000 × 4.5/12 = $11,250. Land is never depreciable, so the $195,000 allocated to it comes out first.\n\n**$12,500.** This applies the half-year convention, $25,000 × 6/12. The half-year convention does not apply to 27.5- and 39-year real property, which uses the mid-month convention.\n\nThe $12,000 of office furniture is a distractor. It is 7-year property with its own convention and does not change the building's deduction. The exact day in August does not matter either: under the mid-month convention, any day in August gives half of August.",
+      "followups": [
+        "What if the building were an apartment building?",
+        "What is the building's depreciation for 2027?",
+        "Which convention does the office furniture use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00321.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how MACRS depreciates a building in its first year.\n\nBuildings get the simplest MACRS treatment, with rules that set them apart from equipment:\n\n| Feature | 39-year nonresidential real property |\n|---|---|\n| Method | Straight-line |\n| Convention | Mid-month: treated as placed in service in the middle of its month |\n| Land | Never depreciable, so the price allocated to it comes out first |\n\nAn office building is nonresidential real property, so its recovery period is 39 years. (Residential rental property, such as an apartment building, uses 27.5 years.) The mid-month convention treats Panda's building as placed in service in the middle of August, whatever the day, so 2026 gets half of August plus September through December, 4.5 months.\n\nPanda's depreciable basis is the price less the land, $1,170,000 - $195,000 = $975,000. A full year's straight-line depreciation is $975,000 ÷ 39 = $25,000, and the first year's is $25,000 × 4.5/12 = $9,375.\n\nThe half-year convention, the default for equipment, furniture, and other property, never applies to 27.5- and 39-year real property. That is why the furniture bought the same month follows a different rule and stays out of this computation. See [Mid-Month Convention](/reg/property-transactions/cost-recovery-depreciation-and-amortization#mid-month-convention).",
+      "followups": [
+        "How many months does a January building get?",
+        "How does the 80% test classify a mixed-use building?",
+        "Can the building take bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00321.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the building.** An office building is 39-year nonresidential real property: straight-line, mid-month convention.\n2. **Remove the land.** $1,170,000 - $195,000 = $975,000 of depreciable basis.\n3. **Compute a full year.** $975,000 ÷ 39 = $25,000.\n4. **Count the months.** Placed in service in August, so half of August plus September, October, November, and December: 0.5 + 4 = 4.5 months.\n5. **Prorate.** $25,000 × 4.5/12 = $9,375.\n6. **Leave out the furniture.** The $12,000 of furniture is separate 7-year property and does not affect the building.\n\nThe answer is $9,375. On the exam, a quick way to count a building's first-year months is 12.5 minus the month number: August is month 8, so 12.5 - 8 = 4.5.",
+      "followups": [
+        "What if Panda placed the building in service in February?",
+        "What if the appraisal put $300,000 on the land?",
+        "How is depreciation figured in the year of sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00321.mcq-explain-choices": 2,
+    "MCQ-REG-00321.mcq-concept": 2,
+    "MCQ-REG-00321.mcq-steps": 2
+  }
+}

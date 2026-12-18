@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01374",
+  "hash": "cb4b5ea6e9bc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01374.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000; $320,000. Contributed services are recognized if they create or enhance a nonfinancial asset, or if they need specialized skills that the provider has and that would otherwise be purchased. Services that build an asset become part of its cost.\n\n**$0; $200,000.** This records none of the donated labor and capitalizes only the purchased materials. Services that create or enhance a nonfinancial asset are recognized whether or not they need specialized skills, and the construction firm's labor created the addition.\n\n**$120,000; $200,000.** This recognizes the labor as contribution revenue but charges it to expense. When a contributed service creates a nonfinancial asset, the NFP records the asset instead of an expense, so the labor belongs in the addition's cost.\n\n**$120,000; $320,000.** This is the answer. The labor's $120,000 fair value is contribution revenue and part of the addition's cost, along with the $200,000 of materials Polar bought.\n\n**$125,000; $320,000.** This also counts the alumni callers' time, 500 hours × $10 = $5,000. Calling graduates for gifts needs no specialized skills and creates no nonfinancial asset, so it meets neither test and is not recognized.\n\n```journal\nDr. Buildings[a] 320,000\n    Cr. Cash[a] 200,000\n    Cr. Contribution revenue (donated services)[r] 120,000\n```",
+      "followups": [
+        "Would a volunteer CPA's accounting work be recognized?",
+        "How is depreciation on the addition reported?",
+        "Does a doctor answering phones meet the skills test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01374.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an NFP records services that volunteers and firms donate.\n\n**The idea.** Most volunteer time is valuable but goes unrecorded, because it is hard to measure and the NFP would not otherwise pay for it. Two kinds of services are recorded: those that leave the NFP with a new or better asset, and skilled work the NFP would otherwise have to buy.\n\n**The rule.** Contributed services are recognized as contribution revenue, at fair value, only if either:\n\n1. they create or enhance a nonfinancial asset, or\n2. they require specialized skills, the provider has those skills, and the services would typically be purchased if not donated.\n\nThe debit is an expense, or an asset when the service created or enhanced a nonfinancial asset.\n\n**Applied here.** The construction firm's labor created the health center addition, so it meets the first test: $120,000 of contribution revenue, capitalized with the $200,000 of materials for a $320,000 addition. The alumni callers' work needs no specialized skills and builds no asset, so their $5,000 of time is not recorded.\n\nSee [Contributed Services](/far/specialized-reporting/not-for-profit-accounting#contributed-services).",
+      "followups": [
+        "How are donated professional services recorded when expensed?",
+        "Must unrecognized volunteer time be described anywhere?",
+        "How is a donated attorney's work valued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01374.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the construction labor.** It created a nonfinancial asset (the addition): recognize at fair value, $120,000.\n2. **Test the alumni callers.** No specialized skills and no asset created: not recognized.\n3. **Contribution revenue from services.** $120,000.\n4. **Decide where the labor's debit goes.** It created the addition, so it is capitalized, not expensed.\n5. **Cost of the addition.** Materials $200,000 + donated labor $120,000 = $320,000.\n\nThe answer is $120,000; $320,000. On the exam, run each service through the two tests separately, then ask whether the debit is an asset or an expense.",
+      "followups": [
+        "What entry records the addition?",
+        "What if a CPA had donated accounting services?",
+        "How would the callers' time be described, if at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01374.mcq-explain-choices": 1,
+    "MCQ-FAR-01374.mcq-concept": 1,
+    "MCQ-FAR-01374.mcq-steps": 1
+  }
+}

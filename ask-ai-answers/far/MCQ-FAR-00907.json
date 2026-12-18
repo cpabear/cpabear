@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00907",
+  "hash": "d89e06cc1993",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00907.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500. The register's error flowed into the ledger's depreciation, so the ledger needs the depreciation the register missed, and only that.\n\n**$0.** This treats the error as the register's alone because the ledger's $120,000 cost is right. But the ledger takes its depreciation from the register, which depreciated only $90,000, so the register's error flowed into the ledger's depreciation expense.\n\n**$1,500.** This is the answer. The register left out the $30,000 of installation, which is part of the machine's cost. Six months of depreciation on it is $30,000 ÷ 10 × 6/12 = $1,500.\n\n**$3,000.** This takes a full year of depreciation on the missing $30,000: $30,000 ÷ 10. The machine was placed in service on July 1, and depreciation starts that month, so Year 2 has six months.\n\n**$6,000.** This is the whole Year 2 depreciation on $120,000: $120,000 ÷ 10 × 6/12. The ledger already holds the $4,500 the register computed on $90,000 ($90,000 ÷ 10 × 6/12), so only $6,000 - $4,500 = $1,500 is added.\n\nThe $40,000 materiality figure does not enter the computation. The error is known and measured, and the question asks what corrects the ledger.\n\n```journal\nDec 31, Year 2\nDr. Depreciation expense[x] 1,500\nCr. Accumulated depreciation[ca] 1,500\n```",
+      "followups": [
+        "Why is the installation cost part of the machine's cost?",
+        "What if the machine had been placed in service April 1?",
+        "Does the ledger's cost account need any correction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00907.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The rule here is a refinement of how differences are classified. Normally a subledger error is fixed in the subledger, with no ledger entry. But for fixed assets and other accounts where the ledger takes amounts from the subledger, an error in the subledger can flow into the ledger. The chapter's instruction: correct the subledger first, then check what the ledger took from it.\n\nGrizzly's ledger recorded the machine's cost correctly at $120,000, including the $30,000 of installation. The register, which computes depreciation and posts it to the ledger, recorded only the $90,000 invoice price. So two things are true at once:\n\n| Record | Cost | Year 2 depreciation |\n|---|---:|---:|\n| Register, as recorded | $90,000 | $4,500 |\n| Correct | $120,000 | $6,000 |\n\nThe ledger's cost needs nothing, but its depreciation came from the register and is $1,500 too low. Fixing the register (adding the $30,000) is not enough on its own: the depreciation already posted for Year 2 stays short unless the ledger is corrected too.\n\nThe amount is six months of depreciation on the missing cost, $30,000 ÷ 10 × 6/12 = $1,500, recorded as a debit to depreciation expense and a credit to accumulated depreciation. That is why the answer is $1,500, not $0, and not a full year or the whole asset's depreciation. See [Classifying a Difference](/far/accounting-basics/reconciliations-and-rollforwards#classifying-a-difference).",
+      "followups": [
+        "How would a fixed asset rollforward reveal this error?",
+        "When is a subledger error fixed with no ledger entry?",
+        "What if the register had overstated the cost instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00907.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the correct cost.** The machine cost $120,000, including the $30,000 of installation.\n2. **Compute correct Year 2 depreciation.** Straight-line over 10 years, starting July 1, so six months: $120,000 ÷ 10 × 6/12 = $6,000.\n3. **Compute what the register posted.** It depreciated only the $90,000 invoice price: $90,000 ÷ 10 × 6/12 = $4,500. That is the amount in the ledger.\n4. **Take the difference.** $6,000 - $4,500 = $1,500. The shortcut gives the same: $30,000 ÷ 10 × 6/12 = $1,500.\n5. **Record it.** Debit depreciation expense $1,500 and credit accumulated depreciation $1,500, after correcting the register's cost.\n\nThe $40,000 materiality figure plays no part in the computation.\n\nOn the exam, when a subledger feeds the ledger, ask what the ledger took from it. The ledger's own cost can be right while its depreciation is wrong.",
+      "followups": [
+        "What would Year 3 depreciation on the machine be?",
+        "Why does depreciation start in July here?",
+        "What if installation had been expensed in the ledger too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00907.mcq-explain-choices": 1,
+    "MCQ-FAR-00907.mcq-concept": 1,
+    "MCQ-FAR-00907.mcq-steps": 1
+  }
+}

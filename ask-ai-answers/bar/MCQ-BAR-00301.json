@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00301",
+  "hash": "a632f552a74b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00301.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,962. NPV counts every incremental after-tax cash flow and nothing else: $32,000 × 3.790787 + $7,500 × 0.620921 - $120,000 = $121,305 + $4,657 - $120,000 = $5,962.\n\n**($2,038).** This also subtracts the $8,000 acoustic study: $5,962 - $8,000. That money was spent last year and stays spent whether or not Cub buys the system. A sunk cost is not an incremental cash flow, so it has no place in the NPV.\n\n**$1,305.** This leaves out the salvage value: $121,305 - $120,000. Selling the system at the end of Year 5 brings in cash, $7,500 after tax, and that terminal cash flow is worth $4,657 today.\n\n**$5,962.** This is the answer. The annual flows already include the depreciation tax savings, so they are used as given. The system will be fully depreciated, so the whole $10,000 sale price is a taxable gain, and Cub keeps $10,000 × (1 - 25%) = $7,500.\n\n**$7,514.** This discounts the full $10,000 sale price: $10,000 × 0.620921 = $6,209, and $121,305 + $6,209 - $120,000 = $7,514. With a carrying amount of zero, the entire price is taxed at 25%, so only $7,500 reaches Cub.\n\nThe NPV is positive, so Cub should buy the system. Charging the sunk study to the project would flip the decision and reject a project that creates value.",
+      "followups": [
+        "What if the system had a $4,000 carrying amount at sale?",
+        "Why is the depreciation already inside the $32,000?",
+        "Would the study cost count if it were not yet paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00301.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which cash flows belong in an NPV. The rule is that NPV uses **incremental after-tax cash flows**: the cash that changes because the project goes ahead, measured after tax.\n\nThree ideas from the chapter do the work here:\n\n- **Operating cash flows are after tax, including the depreciation tax shield.** Cub's $32,000 a year already includes the tax saved by depreciation, so it is used as given.\n- **Salvage is a terminal cash flow, after tax.** A fully depreciated asset has no carrying amount left, so its whole sale price is a taxable gain: $10,000 × (1 - 25%) = $7,500.\n- **Sunk costs are irrelevant.** The $8,000 study was paid last year. Buying or not buying the system cannot change it.\n\n| Cash flow | When | Amount | Factor | Present value |\n|---|---|---:|---:|---:|\n| System cost | Today | ($120,000) | 1.000000 | ($120,000) |\n| Operating cash flows | Years 1 to 5 | 32,000 a year | 3.790787 | 121,305 |\n| After-tax salvage | End of Year 5 | 7,500 | 0.620921 | 4,657 |\n| Acoustic study | Last year | Sunk | | 0 |\n| NPV | | | | $5,962 |\n\nA positive NPV means the system earns more than Cub's 10% required return, so Cub should accept it. See [Net Present Value (NPV)](/bar/business-analysis-prospective/investment-alternatives#net-present-value-npv).",
+      "followups": [
+        "How would added working capital enter this NPV?",
+        "What does an NPV of exactly zero mean?",
+        "Why do we discount at the required return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00301.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the initial outlay.** The system costs $120,000 today. The $8,000 study is sunk, so it stays out.\n2. **Discount the annual cash flows.** They are already after tax and include the depreciation tax savings: $32,000 × 3.790787 = $121,305.\n3. **Find the after-tax salvage.** Fully depreciated, so the whole price is taxable: $10,000 × (1 - 25%) = $7,500.\n4. **Discount the salvage.** It arrives at the end of Year 5: $7,500 × 0.620921 = $4,657.\n5. **Net them.** $121,305 + $4,657 - $120,000 = $5,962.\n\nThe answer is $5,962.\n\nOn the exam, test every amount in the stem with one question: does it change if the project goes ahead? Money already spent does not, so it stays out of the NPV.",
+      "followups": [
+        "What is the system's profitability index?",
+        "How is the after-tax salvage found if it is not fully depreciated?",
+        "Should Cub buy the system at this NPV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00301.mcq-explain-choices": 1,
+    "MCQ-BAR-00301.mcq-concept": 1,
+    "MCQ-BAR-00301.mcq-steps": 1
+  }
+}

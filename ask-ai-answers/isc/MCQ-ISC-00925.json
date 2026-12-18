@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00925",
+  "hash": "eb56cb0ce0c8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00925.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the rule that an invoice's payments in total do not exceed its amount. It adds up rows in Payments and compares the total with a field in Invoices, and no declared constraint adds anything up.\n\n**No two payments share the same PaymentID.** This compares one value across rows, which is exactly the job of the primary key, or a `UNIQUE` constraint. Declaring PaymentID the primary key applies it.\n\n**Each payment's InvoiceID matches an existing invoice.** This looks up one row in another table, which is what a foreign key does. Declaring Payments.InvoiceID a foreign key to Invoices, with enforcement on, applies it.\n\n**Each payment's AmountPaid is greater than zero.** This is a condition on a field of the row being saved, so `CHECK (AmountPaid > 0)` applies it.\n\n**An invoice's payments in total do not exceed its amount.** This is the answer. Because an invoice can be paid in installments, the rule needs the sum of every payment row for that invoice, compared with the invoice's amount in another table. A `CHECK` sees only the row being saved, `UNIQUE` and the primary key compare one value, and a foreign key finds one row. So the rule falls to a trigger or the application.\n\n| Rule | What applies it |\n|---|---|\n| Unique PaymentID | Primary key or `UNIQUE` |\n| InvoiceID exists | Foreign key |\n| AmountPaid above zero | `CHECK` |\n| Payments within the invoice amount | A trigger or the application |\n\nBecause triggers can be switched off and applications bypassed, the examiner also tests the data with a query.",
+      "followups": [
+        "What query would find overpaid invoices?",
+        "Why can a disabled trigger leave bad data behind?",
+        "Could a CHECK compare PaymentDate with the invoice's date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00925.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which business rules a database's declared constraints can apply, and which need something else.\n\nIn plain English, each kind of constraint looks at a narrow piece of the data. None of them can add up a group of rows, so a rule about a total has to be applied by code: a trigger in the database or a check in the application.\n\nThe rule:\n\n- A `CHECK` tests a condition on the fields of the row being saved, and can do arithmetic with them, but in most databases it cannot look at other rows or tables.\n- `UNIQUE` and the primary key compare one value across rows.\n- A foreign key looks up one row in another table.\n\nRules that add up rows, or compare a row with rows elsewhere, are applied by a trigger or the application, and both can be switched off or bypassed. So the examiner finds out where each such rule is applied and tests the data with a query.\n\nApplied to Panda: unique PaymentIDs need a primary key, a valid InvoiceID needs a foreign key, and a positive AmountPaid needs a `CHECK`. The overpayment rule needs the sum of an invoice's installments compared with the invoice's amount, so no constraint can apply it. Panda needs a trigger or the application, and the examiner should run a query that totals payments by invoice and lists any invoice whose payments exceed its amount.\n\nSee [Rules That Span Rows or Tables](/isc/data-management/normalization-and-database-review#rules-that-span-rows-or-tables).",
+      "followups": [
+        "How should an examiner treat a rule applied by the application?",
+        "Can a CHECK compare two fields in the same row?",
+        "Which rule keeps a stored invoice total correct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00925.mcq-explain-choices": 1,
+    "MCQ-ISC-00925.mcq-concept": 1
+  }
+}

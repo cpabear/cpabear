@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00668",
+  "hash": "11cface7309a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00668.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000: $395,000 + $84,000 + $21,000 - $100,000. Net income per books is after all $120,000 of income tax expense, so Kodiak adds back the federal part, current and deferred, and leaves the state part alone.\n\n**$379,000.** This adds back only the current federal tax: $395,000 + $84,000 - $100,000. Deferred federal income tax expense is also federal income tax on the books, and none of it is deductible, so the $21,000 is added back too.\n\n**$394,000.** This adds back the state income tax instead of the deferred federal tax: $395,000 + $84,000 + $15,000 - $100,000. State income tax is deductible on the federal return, just as the books expense it, so it is not a book-tax difference.\n\n**$400,000.** This is the answer. Add $84,000 + $21,000 = $105,000 of federal income tax expense, then subtract the $100,000 of tax depreciation in excess of book depreciation, a deduction on the return that is not on the books.\n\n**$415,000.** This adds back all $120,000 of income tax expense, state included: $395,000 + $120,000 - $100,000. Only federal income tax is added back.",
+      "followups": [
+        "Why is deferred federal tax expense added back too?",
+        "What if the $395,000 were income before tax?",
+        "Is the depreciation difference permanent or temporary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00668.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which income tax expense Schedule M-1 adds back.\n\nSchedule M-1 starts with net income per books, which is after all income tax expense. Federal income tax is never deductible on the federal return (§275), so all federal income tax expense on the books, current and deferred, is added back. State income tax is different: it is deductible for federal purposes, and when it is accrued and paid in the same year, the books and the return deduct it together, so there is no difference to adjust.\n\n| Part of Kodiak's income tax expense | Deductible on the federal return? | Schedule M-1 |\n|---|---|---:|\n| Current federal, $84,000 | No | Add $84,000 |\n| Deferred federal, $21,000 | No | Add 21,000 |\n| Current state, $15,000 | Yes | None |\n\nThe remaining item is the $100,000 of tax depreciation in excess of book depreciation. That is a deduction on the return not on the books, so it is subtracted.\n\n$395,000 + $105,000 - $100,000 = $400,000. See [Schedule M-1 Format](/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format).",
+      "followups": [
+        "What if Kodiak's books showed a deferred federal tax benefit?",
+        "Does federal income tax expense create deferred tax?",
+        "How would the depreciation difference reverse later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00668.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the starting point.** $395,000 is net income per books, after all $120,000 of income tax expense.\n2. **Sort the tax expense.** Federal: $84,000 current + $21,000 deferred = $105,000. State: $15,000.\n3. **Add back the federal tax.** $395,000 + $105,000 = $500,000.\n4. **Leave the state tax alone.** It is deductible on the return as it is on the books.\n5. **Subtract the excess tax depreciation.** $500,000 - $100,000 = $400,000.\n\nOn the exam, when income tax expense is broken into pieces, add back every federal piece, current or deferred, and none of the state pieces.",
+      "followups": [
+        "What if book depreciation exceeded tax depreciation instead?",
+        "What if all $120,000 were federal income tax?",
+        "What would Kodiak's book income before tax be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00668.mcq-explain-choices": 1,
+    "MCQ-REG-00668.mcq-concept": 1,
+    "MCQ-REG-00668.mcq-steps": 1
+  }
+}

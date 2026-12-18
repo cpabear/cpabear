@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00952",
+  "hash": "2440a4f87762",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00952.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is No; no: the data set is neither relevant nor complete. It holds an invoice that does not belong and misses one that does, even though its record count matches the population.\n\n**Yes; yes.** The result has six rows, the same as the number of open invoices, which can make it look right. But the rows are not the same six. Disputed invoice 5004 is in, and open invoice 5007 is out. A matching record count alone proves nothing; the control total, $115,500 against $110,000 of open invoices, shows the difference.\n\n**Yes; no.** The data set is incomplete, because open invoice 5007 is missing. But it is not relevant either. The population is open invoices, and the result also holds disputed invoice 5004, a row the procedure does not need.\n\n**No; yes.** Disputed invoice 5004 does make the data set not relevant, but it is not complete either. The inner join drops invoice 5007, which is open, because its customer, 199, has no row in Customers.\n\n**No; no.** This is the answer. `Status <> 'Paid'` matches the objective only if every invoice is open or paid, and the table also holds Disputed, so 5004 slips in. The inner join drops 5007, so a confirmation that belongs in the population is never sent.\n\n| Invoices | Status | In population? | In result? |\n|---|---|---|---|\n| 5002, 5003, 5005, 5006, 5008 | Open | Yes | Yes |\n| 5007 | Open | Yes | No (no customer) |\n| 5004 | Disputed | No | Yes |\n| 5001 | Paid | No | No |\n\nThe fix is `WHERE i.Status = 'Open'` with a left join from Invoices, followed by a reconciliation of both the count and the total to the source.",
+      "followups": [
+        "Would a left join alone fix both problems?",
+        "What does the checklist say to check first?",
+        "Why does the inner join drop invoice 5007?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00952.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the chapter's two standards for a retrieved data set. A data set is relevant if it is the population the procedure needs: the right table, columns, period, and kind of transaction. It is complete if nothing that belongs in that population was left out. One query can fail both tests at once, and the failures can hide each other.\n\nThe chapter's checklist works through a query in processing order: start from the objective, check the source, check each join, check each `WHERE` condition against the objective exactly, check the summaries, and reconcile the output's record count and control total to an independent source.\n\nApplied here, the objective is the six open invoices. The join step finds the first problem: an inner join drops invoice 5007, whose customer does not exist, so the result is incomplete. The `WHERE` step finds the second: `Status <> 'Paid'` was written on the belief that invoices are only open or paid, but Disputed is a third status, so invoice 5004 comes in and the result is not relevant. The two errors offset in the row count, six rows either way, which is why the last step reconciles the control total too: $115,500 in the result against $110,000 of open invoices. See [Examining a Query for Relevance and Completeness](/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness).",
+      "followups": [
+        "How do I check which statuses a column holds?",
+        "What makes a source table authoritative?",
+        "Why reconcile the control total as well as the count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00952.mcq-explain-choices": 1,
+    "MCQ-ISC-00952.mcq-concept": 1
+  }
+}

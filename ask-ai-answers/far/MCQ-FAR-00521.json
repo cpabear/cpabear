@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00521",
+  "hash": "dc41355ca55f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00521.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000. Kodiak satisfies the obligation over time but cannot reasonably measure progress, and it expects to recover its costs. In that case it recognizes revenue equal to the costs incurred, with no gross profit, until it can measure progress.\n\n**$0.** This defers all revenue until progress can be measured. That would hide work Kodiak is doing on a vessel the customer controls as it is built. When costs are expected to be recovered, revenue equal to the costs incurred is recognized in the meantime.\n\n**$1,500,000.** This is the answer: revenue equals the $1,500,000 of costs incurred, so Year 1 gross profit is zero.\n\n**$1,800,000.** This measures progress with the preliminary estimate: $1,500,000 ÷ $5,000,000 = 30%, and 30% × $6,000,000 = $1,800,000. Kodiak does not consider that estimate reliable, and progress is measured only when it can be reasonably measured.\n\n**$2,000,000.** This uses the amount billed and collected. Billings do not determine revenue. Collecting $2,000,000 against $1,500,000 of revenue leaves a $500,000 contract liability.\n\nThe preliminary $5,000,000 estimate and the $2,000,000 billed are both there to distract.",
+      "followups": [
+        "What happens once Kodiak can reliably estimate total costs?",
+        "Why is the extra $500,000 collected a contract liability?",
+        "Would the answer change if nothing had been billed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00521.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Measuring progress on an over-time obligation needs reliable information, such as a dependable estimate of total costs for the cost-to-cost method. Early in a contract for a new kind of project, a company may not have it. Recognizing a full margin on a guess would overstate profit, but recognizing nothing would hide work being done for a customer who controls it.\n\nASC 606 takes a middle path:\n\n| Situation | Revenue recognized |\n|---|---|\n| Progress can be reasonably measured | Measured progress × transaction price, cumulatively |\n| Progress cannot be reasonably measured, costs expected to be recovered | Equal to the costs incurred (zero gross profit) |\n\nThe company stays on the second row until it can measure progress. In the first year it can, it measures progress normally, and cumulative revenue catches up the profit on all the work done to date.\n\nKodiak's vessel is controlled by the customer as it is built, so revenue is recognized over time. The design is new, the only estimate of total costs is one Kodiak does not consider reliable, and Kodiak expects to recover its costs. So Year 1 revenue equals the $1,500,000 of costs incurred. The $2,000,000 collected exceeds that revenue by $500,000, a contract liability. See [When Progress Cannot Be Reasonably Measured](/far/special-topics-and-transactions/revenue-recognition#when-progress-cannot-be-reasonably-measured).",
+      "followups": [
+        "Why not use the preliminary $5,000,000 estimate?",
+        "Which over-time criterion does the vessel meet?",
+        "Does gross profit stay at zero for the whole contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00521.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the pattern.** The customer controls the vessel as it is built, so the obligation is satisfied over time.\n2. **Ask whether progress can be measured.** The design is new and the only estimate of total costs is unreliable, so Kodiak cannot reasonably measure its progress.\n3. **Ask whether costs will be recovered.** Yes, Kodiak expects to recover them.\n4. **Recognize revenue equal to costs.** Costs incurred in Year 1 are $1,500,000, so revenue is $1,500,000 and gross profit is $1,500,000 - $1,500,000 = $0.\n5. **Set aside the distractors.** The $5,000,000 estimate would give $1,500,000 ÷ $5,000,000 × $6,000,000 = $1,800,000, but it is not reliable. The $2,000,000 billed affects only the contract balance: $2,000,000 - $1,500,000 = a $500,000 contract liability.\n\nOn the exam, \"cannot reasonably measure its progress\" together with \"expects to recover the costs\" means revenue equals the costs incurred.",
+      "followups": [
+        "What journal entries record Year 1 revenue and costs?",
+        "What if Year 2 brings a reliable estimate of total costs?",
+        "How does this differ from a contract expected to lose money?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00521.mcq-explain-choices": 1,
+    "MCQ-FAR-00521.mcq-concept": 1,
+    "MCQ-FAR-00521.mcq-steps": 1
+  }
+}

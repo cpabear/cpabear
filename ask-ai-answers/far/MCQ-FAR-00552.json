@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00552",
+  "hash": "347f67d3acc6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00552.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $315,000. Only incremental costs, those Kodiak would not have incurred had the lease not been obtained, are initial direct costs added to the ROU asset.\n\n**$315,000.** This is the answer: the $300,000 lease liability plus the $15,000 broker's commission. The commission was due only if the lease was signed, so it is incremental.\n\n**$319,000.** This also adds the $4,000 of allocated staff salaries. Kodiak would have paid its real estate staff whether or not the lease was signed, so their time is not an incremental cost, even though they spent it on this lease.\n\n**$321,000.** This also adds the $6,000 of legal fees for negotiating the terms. Kodiak owes its attorneys for negotiating whether or not the lease is signed, so those fees are expensed as incurred.\n\n**$325,000.** This adds every cost related to the lease: $300,000 + $15,000 + $6,000 + $4,000. Being related to the lease is not enough. Only the incremental commission qualifies.\n\nThe 6% incremental borrowing rate is there to distract: the lease liability is given, so nothing needs to be discounted.",
+      "followups": [
+        "Is a payment to the existing tenant an initial direct cost?",
+        "How does the commission reach expense over the lease term?",
+        "What if Kodiak also received a lease incentive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00552.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as an initial direct cost. Initial direct costs are added to the ROU asset and spread over the lease term with it, while other costs are expensed at once, so the line matters. The test is a \"but for\" test: would Kodiak have incurred the cost if the lease had not been obtained?\n\n| Cost | Incurred without the lease? | Treatment |\n|---|---|---|\n| Broker's commission, due only if signed | No | Initial direct cost, added to the ROU asset |\n| Attorneys' fees for negotiating terms | Yes | Expensed as incurred |\n| Allocated salaries of Kodiak's own staff | Yes | Expensed as incurred |\n\nThe rule: initial direct costs are only the incremental costs of a lease. A broker's commission qualifies, and so does a payment to an existing tenant to give up its lease so the new lease can be signed. Legal and tax advice, the cost of negotiating the terms, and the salaries and overhead of the lessee's own employees do not, even when they relate to the lease, because they would have been paid if the deal had fallen through.\n\nKodiak's ROU asset is the $300,000 lease liability plus the $15,000 commission, $315,000. The other $6,000 + $4,000 = $10,000 is expensed as incurred. See [What Counts as an Initial Direct Cost](/far/special-topics-and-transactions/lease-accounting#what-counts-as-an-initial-direct-cost).",
+      "followups": [
+        "Why are the lessee's own salaries never initial direct costs?",
+        "Would rent paid at signing also go into the ROU asset?",
+        "Do tax advice fees count as initial direct costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00552.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the lease liability.** $300,000, given. Payments are due at year-end, so nothing was paid at commencement, and there is no incentive.\n2. **Test each cost: would Kodiak have paid it without the lease?**\n   - Broker's commission, $15,000: due only if the lease was signed, so no. It is an initial direct cost.\n   - Legal fees for negotiating, $6,000: owed whether or not the lease is signed. Expense.\n   - Allocated staff salaries, $4,000: paid anyway. Expense.\n3. **Add the initial direct cost.** $300,000 + $15,000 = $315,000.\n4. **Expense the rest.** $6,000 + $4,000 = $10,000, expensed as incurred.\n\nThe ROU asset is $315,000.\n\nOn the exam, words like \"allocates\" and \"negotiating\" signal a cost that would have been paid anyway. Look for a cost that is due only if the lease is signed.",
+      "followups": [
+        "How is the $15,000 commission spread over the six years?",
+        "What journal entry records the ROU asset here?",
+        "Would a finder's fee owed only on signing qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00552.mcq-explain-choices": 1,
+    "MCQ-FAR-00552.mcq-concept": 1,
+    "MCQ-FAR-00552.mcq-steps": 1
+  }
+}

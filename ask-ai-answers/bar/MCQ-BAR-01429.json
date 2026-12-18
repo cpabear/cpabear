@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01429",
+  "hash": "dc3ce95750b1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01429.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $530,000. Net float, disbursement float minus collection float, equals the available bank balance minus the book balance, so the book balance is the bank balance minus net float.\n\n**$350,000.** This subtracts the $150,000 of disbursement float from the bank balance and stops. Outstanding checks do make the bank balance higher than the books, but deposits not yet available make it lower by $180,000, which must be added back.\n\n**$470,000.** This reverses the sign. It treats net float as a positive $30,000 and subtracts it. Here collection float ($180,000) exceeds disbursement float ($150,000), so the bank shows less than the books, and the books are higher than $500,000.\n\n**$530,000.** This is the answer. Disbursement float is 3 × $50,000 = $150,000 and collection float is 2 × $90,000 = $180,000, so net float is a negative $30,000. The book balance is $500,000 plus $30,000, or $530,000.\n\n**$680,000.** This adds back the $180,000 of collection float but leaves out the $150,000 of disbursement float. Checks Kodiak has written that have not cleared are still in its bank account, so they must come off the bank balance to reach the books.\n\nThe day the checks spend in Kodiak's office comes before they are deposited and recorded, so it affects neither balance. It would matter for a lockbox decision, not for net float.",
+      "followups": [
+        "What does positive net float let a company do?",
+        "What is check kiting, and why is it fraud?",
+        "How has electronic clearing changed float?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01429.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests net float: how the gap between a company's book balance and its available bank balance comes from checks in transit in both directions.\n\nThe idea: when Kodiak writes a check, its books show the payment at once, but the money stays in its bank account until the check clears. For those days, the bank shows more than the books: disbursement float. When Kodiak deposits a customer's check, its books show the cash at once, but the bank does not make it available for a few days. For those days, the bank shows less than the books: collection float.\n\nThe rule: net float = disbursement float - collection float = available bank balance - book balance. Collection float here counts only the days from deposit to availability; mail and processing time come before the checks reach either balance.\n\nApplied to Kodiak: disbursement float is 3 × $50,000 = $150,000 and collection float is 2 × $90,000 = $180,000, so net float is a negative $30,000. The bank shows $30,000 less than the books, and with $500,000 available at the bank, the book balance is $530,000. The day in Kodiak's office is before deposit, so it is in neither balance.\n\nSee [Disbursement Float and Net Float](/bar/business-analysis-prospective/working-capital-management#disbursement-float-and-net-float).",
+      "followups": [
+        "What if Kodiak's checks took 5 days to clear?",
+        "How does a lockbox change collection float?",
+        "Why does mail time not affect net float?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01429.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Disbursement float.** 3 days × $50,000 = $150,000. This makes the bank balance higher than the books.\n2. **Collection float at the bank.** 2 days × $90,000 = $180,000. This makes the bank balance lower than the books.\n3. **Net float.** $150,000 - $180,000 = a negative $30,000.\n4. **Relate the balances.** Net float = bank balance - book balance, so book balance = bank balance - net float.\n5. **Solve.** $500,000 - (a negative $30,000) = $500,000 + $30,000 = $530,000.\n6. **Ignore the office day.** It comes before deposit and recording.\n\nKodiak's book balance is $530,000. On the exam, write the identity first, then check the sign: a larger collection float means the bank shows less than the books.",
+      "followups": [
+        "What would the bank show if the book balance were $400,000?",
+        "How would faster check clearing change net float?",
+        "What if Kodiak's deposits were available after 1 day?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01429.mcq-explain-choices": 1,
+    "MCQ-BAR-01429.mcq-concept": 1,
+    "MCQ-BAR-01429.mcq-steps": 1
+  }
+}

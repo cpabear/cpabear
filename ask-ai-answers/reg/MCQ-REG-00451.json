@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00451",
+  "hash": "4f7226aa2c11",
+  "answers": [
+    {
+      "id": "MCQ-REG-00451.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,250. Jamie's limit is the $8,750 family limit plus the $1,000 catch-up for age 55 or older, $9,750, and his employer's $1,500 uses part of it: $9,750 - $1,500 = $8,250.\n\n**$3,900.** This starts from the $4,400 self-only limit: $4,400 + $1,000 - $1,500 = $3,900. Jamie is covered by a family HDHP, so the $8,750 family limit applies.\n\n**$7,250.** This leaves out the catch-up: $8,750 - $1,500 = $7,250. Jamie is 56, and an HSA owner age 55 or older adds $1,000 to the limit.\n\n**$8,250.** This is the answer. The employer's $1,500 is excluded from Jamie's income, so it is not deducted again, but it counts against the same annual limit. Jamie's own contributions are deductible only up to what is left: $9,750 - $1,500 = $8,250.\n\n**$9,000.** This deducts everything Jamie put in. With his employer's $1,500, contributions total $9,000 + $1,500 = $10,500, which is $750 over the $9,750 limit. That $750 is an excess contribution, subject to a 6% excise tax unless he withdraws it, with its earnings, by the due date of his return.",
+      "followups": [
+        "How is the employer's $1,500 taxed to Jamie?",
+        "What if Jamie were 54 instead of 56?",
+        "What happens to the $750 Jamie overcontributed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00451.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the HSA contribution limit and how employer contributions fit into it.\n\nA taxpayer covered by a high-deductible health plan, and by no other health coverage that is not an HDHP, may contribute to a health savings account and deduct the contribution as an adjustment. Three rules set the deduction:\n\n- **The annual limit depends on coverage.** For 2026, $4,400 for self-only coverage and $8,750 for family coverage.\n- **Age 55 or older adds a catch-up.** $1,000, an amount fixed by statute.\n- **Employer contributions share the limit.** They are excluded from the employee's income rather than deducted, so they are not deducted a second time, but they use up part of the same limit.\n\nApplied to Jamie:\n\n| Item | Amount |\n|---|---:|\n| Family limit | $8,750 |\n| Catch-up (age 56) | 1,000 |\n| Total limit | $9,750 |\n| Less: employer contribution | (1,500) |\n| Room for Jamie's deduction | $8,250 |\n\nJamie contributed $9,000, more than the $8,250 of room, so he deducts $8,250, and the other $750 is an excess contribution. Between his own deduction and his employer's exclusion, $9,750 of contributions escape tax, exactly the limit. See [Health Savings Accounts (HSAs)](/reg/taxation-of-individuals/adjustments-and-deductions#health-savings-accounts-hsas).",
+      "followups": [
+        "Which health plans now count as HDHPs?",
+        "How are HSA withdrawals for medical bills taxed?",
+        "What if Jamie had coverage for only part of the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00451.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the limit for the coverage.** Jamie has family HDHP coverage all year: $8,750.\n2. **Add the catch-up.** He is 56, so add $1,000: $8,750 + $1,000 = $9,750.\n3. **Subtract the employer's contribution.** It is excluded from his income and counts against the same limit: $9,750 - $1,500 = $8,250.\n4. **Compare with what Jamie contributed.** He put in $9,000, more than $8,250, so his deduction is $8,250.\n5. **Note the excess.** $9,000 - $8,250 = $750 is an excess contribution, subject to a 6% excise tax unless withdrawn, with its earnings, by the due date of his return.\n\nThe answer is $8,250. On the exam, let the employer's contribution use up the limit first; the taxpayer deducts the lesser of his own contributions or what is left.",
+      "followups": [
+        "What if Jamie had self-only coverage instead?",
+        "What if his employer had contributed nothing?",
+        "How can Jamie avoid the tax on the $750 excess?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00451.mcq-explain-choices": 1,
+    "MCQ-REG-00451.mcq-concept": 1,
+    "MCQ-REG-00451.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00229",
+  "hash": "10e2d6e761fe",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00229.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,900. Polar uses FIFO, so it costs the 300 units on hand at the latest prices and then applies the lower of cost and NRV.\n\n**$5,700.** This subtracts the normal profit margin from NRV: ($23 - $4) × 300 = $19 × 300. NRV less a normal profit is the floor in the lower of cost or market rule. Lower of cost and NRV has no floor.\n\n**$6,200.** This costs the 300 units at LIFO: 200 × $20 + 100 × $22 = $4,000 + $2,200. Under FIFO, the oldest units were sold, so the 300 left come from the September purchase at $25.\n\n**$6,300.** This uses replacement cost, 300 × $21, which is market under the lower of cost or market rule. That rule applies only to LIFO and the retail method; Polar uses FIFO, so it compares cost with NRV.\n\n**$6,900.** This is the answer. Units on hand: 200 + 300 + 500 - 700 = 300, all from the September 15 purchase at $25, so FIFO cost is 300 × $25 = $7,500. NRV is ($26 - $3) × 300 = $23 × 300 = $6,900. NRV is lower, so inventory is $6,900, after a $600 write-down.\n\nReplacement cost and the normal profit margin are both there to distract: they matter only under lower of cost or market.",
+      "followups": [
+        "What entry records the $600 write-down?",
+        "What if the selling price were $30 a unit?",
+        "What if NRV were above $25 a unit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00229.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines a cost flow method with the rule for measuring inventory after cost. It takes two steps, each from a different section of the chapter.\n\n**Cost.** Under periodic FIFO, the oldest costs go to cost of goods sold, so ending inventory is the newest units. Polar had 1,000 units available and sold 700, leaving 300, all from the 500 bought on September 15 at $25: a cost of $7,500.\n\n**The measurement test.** Which rule applies depends on the cost flow method: LIFO and the retail method use lower of cost or market, while FIFO and every other method use lower of cost and net realizable value. NRV is the estimated selling price less the costs to complete and sell.\n\n| | Per unit | 300 units |\n|---|---:|---:|\n| FIFO cost | $25 | $7,500 |\n| NRV ($26 - $3) | 23 | 6,900 |\n| Lower of cost and NRV | 23 | 6,900 |\n\nNRV is below cost, so Polar writes the inventory down by $600:\n\n```journal\nDec 31, Year 2\nDr. Loss on inventory write-down[lo] 600\nCr. Inventory[a] 600\n```\n\nUnder FIFO, the $21 replacement cost and the $4 normal profit margin play no part. See [Subsequent Measurement](/far/assets/inventory#subsequent-measurement).",
+      "followups": [
+        "Why does FIFO leave the newest costs in inventory?",
+        "Can the $600 write-down be reversed next year?",
+        "Which methods still use lower of cost or market?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00229.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the units on hand.** 200 + 300 + 500 = 1,000 available, and 1,000 - 700 sold = 300.\n2. **Cost them at FIFO.** The oldest units were sold, so the 300 left come from the $25 purchase: 300 × $25 = $7,500.\n3. **Pick the measurement rule.** FIFO uses the lower of cost and NRV.\n4. **Compute NRV.** $26 - $3 = $23 a unit, and 300 × $23 = $6,900.\n5. **Take the lower.** $6,900 is below $7,500, so inventory is $6,900, after a $600 write-down.\n\nOn the exam, settle the cost flow method first: it decides both the cost of the units on hand and which measurement test applies.",
+      "followups": [
+        "What is Polar's cost of goods sold before the write-down?",
+        "What if 400 units were on hand instead?",
+        "How would lower of cost or market treat these numbers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00229.mcq-explain-choices": 1,
+    "MCQ-FAR-00229.mcq-concept": 1,
+    "MCQ-FAR-00229.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01136",
+  "hash": "7537e31e3bf8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01136.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $530,000. A loss realized in a like-kind exchange is never recognized, and cash the taxpayer pays is boot given, which adds to the basis of the new property.\n\n**$450,000.** This is the warehouse's fair market value. It would be Kodiak's basis only if the $80,000 loss were recognized and the warehouse treated as a purchase. Section 1031 defers losses as well as gains, so the loss stays in the basis of the warehouse.\n\n**$470,000.** This subtracts the $30,000 of cash from basis, the treatment for boot received. Kodiak paid the cash, so it is boot given, and boot given increases basis: $500,000 + $30,000, not $500,000 - $30,000.\n\n**$500,000.** This carries over the land's basis and stops. It leaves out the $30,000 Kodiak paid, which is part of its investment in the warehouse just as the land is.\n\n**$530,000.** This is the answer. Basis is $500,000 - $0 boot received + $30,000 boot given + $0 gain recognized = $530,000. The check works: the warehouse's $450,000 fair market value plus the $80,000 deferred loss is $530,000.\n\nThe realized loss comes from comparing what Kodiak received with everything it gave: $450,000 - ($500,000 + $30,000) = ($80,000). Paying cash cannot trigger a gain or loss on the like-kind property, and losses are never recognized in a like-kind exchange in any case, so the whole loss is deferred. Kodiak gets the benefit of it later, through a smaller gain or a larger loss when it disposes of the warehouse.",
+      "followups": [
+        "How could Kodiak have deducted the $80,000 loss?",
+        "What if Kodiak received $30,000 instead of paying it?",
+        "Does the land's holding period carry over to the warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01136.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how basis works when a like-kind exchange produces a loss and the taxpayer pays cash. The idea: a like-kind exchange postpones the tax result, whatever it is. A gain is not taxed now, and a loss is not deducted now; either one is carried into the new property's basis.\n\nThe rules from the chapter:\n\n- Realized gain or loss = FMV of property received + boot received - adjusted basis of property given - boot given.\n- Losses are never recognized in a like-kind exchange; a realized loss is deferred in full.\n- Basis of new property = adjusted basis of old property - boot received + boot given + gain recognized.\n- Check: the new property's basis equals its FMV minus a deferred gain, or plus a deferred loss.\n\nKodiak gave land with a $500,000 basis plus $30,000 of cash and received a warehouse worth $450,000. Its realized loss is $450,000 - $500,000 - $30,000 = ($80,000), and none of it is recognized. The cash Kodiak paid is boot given, so its basis is $500,000 + $30,000 = $530,000, which matches $450,000 + $80,000. The land's four-year holding period also tacks onto the warehouse.\n\nA taxpayer that wants to deduct the loss has to stay out of §1031, for example by selling the land for cash in a separate transaction. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
+      "followups": [
+        "Does §1033 defer losses the way §1031 does?",
+        "How is the deferred loss eventually recovered?",
+        "What if Kodiak had also received a truck?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01136.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total what Kodiak gave.** Land basis $500,000 + cash paid $30,000 = $530,000.\n2. **Compute realized gain or loss.** $450,000 warehouse - $530,000 = ($80,000), a realized loss.\n3. **Apply the loss rule.** Losses are never recognized in a like-kind exchange, so the recognized loss is $0 and the whole $80,000 is deferred.\n4. **Compute basis.** $500,000 - $0 boot received + $30,000 boot given + $0 gain recognized = $530,000.\n5. **Check it.** $450,000 FMV + $80,000 deferred loss = $530,000.\n\nThe answer is $530,000. On the exam, always run the FMV check: a deferred loss is added to FMV, and a deferred gain is subtracted.",
+      "followups": [
+        "What if the land's FMV were above its basis?",
+        "What holding period does the warehouse take?",
+        "How would selling the land for cash change the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01136.mcq-explain-choices": 1,
+    "MCQ-TCP-01136.mcq-concept": 1,
+    "MCQ-TCP-01136.mcq-steps": 1
+  }
+}

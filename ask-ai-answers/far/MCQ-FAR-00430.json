@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00430",
+  "hash": "aace503672bf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00430.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4.00. The agreement defines times interest earned as earnings before interest and taxes divided by interest expense, so both the interest and the income tax expense must be added back to net income: $180,000 + $60,000 + $80,000 = $320,000.\n\n**2.25.** This divides net income by interest expense: $180,000 ÷ $80,000 = 2.25. Net income is after both interest and taxes, so it understates the earnings available to cover interest.\n\n**3.00.** This adds back the income tax expense but not the interest: ($180,000 + $60,000) ÷ $80,000 = $240,000 ÷ $80,000 = 3.00. Pretax income is still after interest, so the $80,000 must be added back as well.\n\n**3.25.** This adds back the interest but not the income tax expense: ($180,000 + $80,000) ÷ $80,000 = $260,000 ÷ $80,000 = 3.25. Earnings before interest and taxes is before both.\n\n**4.00.** This is the answer: $320,000 ÷ $80,000 = 4.00, above the 3.0 the agreement requires, so Kodiak meets the covenant.\n\nThe $50,000 of dividends and the 1.6 current ratio are there to distract: neither enters times interest earned. Dividends are a distribution of earnings, not an expense deducted in reaching net income.",
+      "followups": [
+        "What happens if Kodiak had failed this covenant?",
+        "Why use the agreement's definition instead of a textbook one?",
+        "How is a current ratio covenant tested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00430.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to check a debt covenant. Lenders write conditions into loan agreements, and a common one is minimum interest coverage: the borrower's earnings must cover its interest several times over. Violating a covenant is a technical default, which can make the debt callable and force it into current liabilities, so getting the ratio right matters.\n\nThe rule: compute each ratio with the **definitions in the agreement**, which may differ from textbook definitions, then compare the result with the required level.\n\nKodiak's agreement defines times interest earned as earnings before interest and taxes divided by interest expense. Net income is what is left after both interest and taxes, so build back up from it:\n\n| Item | Amount |\n|---|--:|\n| Net income | $180,000 |\n| Add income tax expense | 60,000 |\n| Add interest expense | 80,000 |\n| Earnings before interest and taxes | $320,000 |\n\nTimes interest earned = $320,000 ÷ $80,000 = 4.00, above the 3.0 minimum, so Kodiak complies. The dividends and the current ratio are not part of this computation.\n\nDividing net income by interest would give 2.25 and wrongly signal a violation. That is why the answer is 4.00. See [Debt Covenants](/far/liabilities/long-term-liabilities-and-bonds#debt-covenants).",
+      "followups": [
+        "What exceptions keep callable debt noncurrent?",
+        "Can a borrower be in default with every payment made?",
+        "How is a debt-to-equity covenant computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00430.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the agreement's definition.** Times interest earned = earnings before interest and taxes ÷ interest expense.\n2. **Start from net income.** $180,000.\n3. **Add back income tax expense.** $180,000 + $60,000 = $240,000, which is pretax income.\n4. **Add back interest expense.** $240,000 + $80,000 = $320,000, which is earnings before interest and taxes.\n5. **Divide by interest expense.** $320,000 ÷ $80,000 = 4.00.\n6. **Compare with the covenant.** 4.00 is at least 3.0, so Kodiak meets it.\n\nKodiak's times interest earned under the agreement is 4.00.\n\nOn the exam, set aside the facts the ratio does not use, here the dividends and the current ratio, before you start adding. Then build earnings back up from net income one expense at a time, so neither add-back is missed.",
+      "followups": [
+        "Why don't dividends affect times interest earned?",
+        "What if the agreement required coverage of 4.5?",
+        "What happens to the loan if a covenant is violated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00430.mcq-explain-choices": 1,
+    "MCQ-FAR-00430.mcq-concept": 1,
+    "MCQ-FAR-00430.mcq-steps": 1
+  }
+}

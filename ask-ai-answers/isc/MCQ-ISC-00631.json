@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00631",
+  "hash": "c08ed2477526",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00631.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to decline the change, since it lacks a reasonable justification. Once an engagement is under way, the service auditor agrees to a change in its terms only for a reasonable justification, and dropping a control objective because the opinion on it would likely be modified is a standard example of a request without one.\n\n**Agree, since management specifies the control objectives in SOC 1®.** Management does specify the control objectives, but once the engagement is under way, a change in its terms needs a reasonable justification, such as a change in circumstances that affects users' needs. Avoiding a modified opinion is not one.\n\n**Agree, if Bear Co. revises its assertion to match the narrower scope.** A revised assertion would match the narrower scope, but it would not supply a reason for the change. Making the paperwork consistent does not justify the request.\n\n**Decline the change, since it lacks a reasonable justification.** This is the answer. Bear Co. gives no reason except that it expects the opinion on the payroll tax deposit objective to be qualified. That is exactly the kind of request the AICPA's guidance says lacks a reasonable justification. If Bear Co. will not let the original engagement continue, the service auditor withdraws where law or regulation permits and considers whether it must report the circumstances to others.\n\n**Agree, and describe the removed objective in other information.** Other information is not covered by the opinion, so moving the objective there would still keep the deviations out of the opinion. It does not justify the change.",
+      "followups": [
+        "What would count as a reasonable justification here?",
+        "How does this rule apply to switching subservice methods?",
+        "What if Bear Co. insists on removing the objective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00631.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a service organization may change the terms of a SOC engagement after it has begun.\n\nThe idea: a SOC report is useful only if its scope reflects what users need, not what will produce the cleanest opinion. If management could drop whatever part of an engagement was going badly, every report would look clean and few would mean much.\n\nThe rule: the service auditor agrees to a change in the terms of an engagement only if there is a reasonable justification for it, such as a change in circumstances that affects users' needs. The AICPA's guidance gives examples of requests that lack one:\n\n- Dropping a control objective because the opinion on it would likely be modified.\n- Switching a subservice organization from the inclusive to the carve-out method to keep deviations found there out of the report.\n\nIf management will not let the original engagement continue, the service auditor withdraws where law or regulation permits and considers whether it must report the circumstances to anyone.\n\nBear Co.'s request fits the first example exactly. Honeycomb & Hollow found deviations in the controls over timely payroll tax deposits, and Bear Co. wants the objective removed for no reason except the expected qualification. Nothing about users' needs has changed, so the service auditor should decline the change.",
+      "followups": [
+        "Must the service auditor report the circumstances to anyone?",
+        "How are deviations reported in the description of tests?",
+        "Does management choose the control objectives before the engagement starts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00631.mcq-explain-choices": 1,
+    "MCQ-ISC-00631.mcq-concept": 1,
+    "MCQ-ISC-00631.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01788",
+  "hash": "741c77948ece",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01788.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Unmodified; adverse. The opinion on the financial statements follows whether they are fairly presented, and in an integrated audit a material weakness requires an adverse opinion on internal control over financial reporting even when the statements are fairly stated.\n\n**Unmodified; adverse.** This is the answer. The auditor responded to the weakness by assessing control risk higher and doubling its price tests, which found no material misstatement, so the statements receive an unmodified opinion. The material weakness, still present at year-end, requires an adverse opinion on internal control.\n\n**Qualified; adverse.** This treats the control weakness as if it were a misstatement. A control deficiency changes the auditor's work, not the opinion on the statements. The statements are fairly presented, so there is nothing to qualify.\n\n**Unmodified; qualified.** A material weakness does not lead to a qualified opinion on internal control, even when it is confined to one area such as inventory. It requires an adverse opinion.\n\n**Unmodified; unmodified.** This assumes the expanded testing cured the control problem. The substantive tests support the opinion on the statements, but the review of price changes is still missing at year-end, and that weakness drives the opinion on internal control.\n\nThe two opinions answer two different questions: are the statements fairly presented, and is internal control effective? The answers can differ, as they do here.",
+      "followups": [
+        "How must the material weakness be communicated to the audit committee?",
+        "How does a control deficiency change the substantive tests?",
+        "Would a nonissuer's auditor give an opinion on internal control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01788.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a material weakness affects the audit and, in an integrated audit, the auditor's reports.\n\nThe idea: a control problem and a misstatement are different things. A weak control means errors could get through; it does not mean they did. The auditor responds to the weak control with more and better substantive evidence, and if that evidence shows the statements are right, they get a clean opinion. In an integrated audit, though, the auditor also reports on the controls themselves, and that report has to reflect the weakness.\n\nThe rule: control deficiencies change the nature, timing, and extent of the remaining work. When a control the auditor planned to rely on does not work, the auditor assesses control risk higher and obtains more persuasive substantive evidence: larger samples, more testing at year-end, and more reliable types of evidence. In an integrated audit of an issuer, a material weakness also requires an adverse opinion on internal control over financial reporting, even if the financial statements are fairly stated.\n\nApplied to Grizzly: the missing review of price changes led the auditor to assess control risk higher and double its price tests. Those tests found no material misstatement, so the statements are fairly presented and the opinion on them is unmodified. The weakness still existed at year-end, so the opinion on internal control is adverse.\n\nSee [Effect on the Audit](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#effect-on-the-audit).",
+      "followups": [
+        "Why test at year-end rather than at an interim date?",
+        "Can a control deficiency alone modify the financial statement opinion?",
+        "How is the material weakness described in the internal control report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01788.mcq-explain-choices": 1,
+    "MCQ-AUD-01788.mcq-concept": 1
+  }
+}

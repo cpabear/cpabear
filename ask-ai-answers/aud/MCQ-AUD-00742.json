@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00742",
+  "hash": "561f3b8174bf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00742.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that purchasing controls are weak and vendor statements are unavailable. Confirming payables is not required, because vendor invoices and statements usually provide reliable outside evidence. It earns its cost when that evidence is missing or the risk is high.\n\n**Purchasing controls are weak and vendor statements are unavailable.** This is the answer. Weak controls raise the risk that liabilities went unrecorded, and with no vendor statements the auditor lacks the usual outside evidence about what Polar owes. A confirmation fills the gap by getting that evidence directly from the vendors.\n\n**Purchasing controls are strong and vendor statements all reconcile.** Here the auditor already has reliable evidence: controls that work and outside statements that agree with Polar's records. Confirmation would add little.\n\n**Most year-end balances were paid in January and agree to invoices.** Payments after year-end that agree with invoices support the recorded balances. But payables confirmations are aimed at completeness, at what was not recorded, so this fact makes them no more necessary.\n\n**Polar's accounts receivable have already been confirmed this year.** Receivable confirmations address the existence of amounts customers owe Polar. They say nothing about whether Polar's payables are complete, so they neither require nor replace a payables confirmation.\n\nThe chapter adds a third trigger: the auditor suspects the client is holding back invoices.",
+      "followups": [
+        "Which vendors would the auditor confirm in this case?",
+        "Why is a vendor statement weaker than a confirmation?",
+        "Does the auditor state the balance on the request?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00742.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an auditor confirms accounts payable. Payables confirmations are not required, and auditors use them less often than receivable confirmations, because the auditor can usually get reliable outside evidence from vendor invoices and statements.\n\nThe reason lies in the risk. For payables, the concern is understatement: bills the client left unrecorded. Outside documents the vendors send, and procedures such as the search for unrecorded liabilities, usually address that well. A confirmation adds most where that ordinary evidence is weak. The chapter names three situations:\n\n- Controls are weak.\n- Vendor statements are not available.\n- The auditor suspects the client is holding back invoices.\n\nWhen the auditor does confirm, the design follows the completeness risk: it selects major and regular vendors from a list of every vendor the client used during the year, including those with small or zero recorded balances, and usually sends a blank form asking the vendor to fill in the amount owed.\n\nFor Polar, only one choice matches the triggers, and it matches two of the three at once: weak purchasing controls and no vendor statements. Strong controls with statements that reconcile, balances paid in January, or confirmations of receivables all point to evidence the auditor already has or to a different assertion. See [Confirming Accounts Payable](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#confirming-accounts-payable).",
+      "followups": [
+        "Why are receivable confirmations used more often than payables?",
+        "What makes a zero-balance vendor worth confirming?",
+        "How do vendor statements reveal unrecorded invoices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00742.mcq-explain-choices": 1,
+    "MCQ-AUD-00742.mcq-concept": 1,
+    "MCQ-AUD-00742.mcq-remember": 1
+  }
+}

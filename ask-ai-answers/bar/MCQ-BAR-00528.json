@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00528",
+  "hash": "f03988dd2f95",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00528.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000: six months of payroll processing at $4,000 ($24,000), plus six months of the setup fee, which is recognized over the 36 months Kodiak is expected to buy the service: $36,000 × 6/36 = $6,000.\n\n**$24,000.** This recognizes the monthly fees but none of the setup fee: 6 × $4,000. The setup fee is not revenue when charged, but it is not deferred indefinitely either. It is an advance payment for the services, recognized as they are provided.\n\n**$30,000.** This is the answer: 6 × ($4,000 + $1,000) = $30,000, where $36,000 ÷ 36 months = $1,000 a month.\n\n**$42,000.** This spreads the setup fee over the one-year initial term: $36,000 × 6/12 = $18,000, plus $24,000. Because Kodiak can renew without paying the fee again and Grizzly has concluded that option is a material right, the fee also pays in part for the renewals. It is recognized over the three years Kodiak is expected to buy the service.\n\n**$60,000.** This recognizes the whole $36,000 setup fee at signing, plus $24,000. Setting up Kodiak's account is an activity that transfers no service to Kodiak, so the fee is not revenue when it is charged, even though it is nonrefundable.\n\nAt December 31, Year 1, $36,000 - $6,000 = $30,000 of the fee remains a contract liability.",
+      "followups": [
+        "What if Kodiak had to pay the setup fee again on renewal?",
+        "What if setup transferred a distinct service to Kodiak?",
+        "How much of the fee is recognized in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00528.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests nonrefundable upfront fees and how a renewal option stretches their recognition period.\n\nThe idea: a setup fee feels like income the moment it is paid, since the customer cannot get it back. But revenue follows what the customer receives, and setting up an account gives the customer nothing on its own. The fee is really an advance payment for the service that follows.\n\nThe rule: if the activity the fee covers transfers no good or service to the customer, the fee is an advance payment for the future goods or services in the contract and is recognized as those are provided. If the customer can renew without paying the fee again and that option is a material right, the fee also pays in part for the renewals, so it is recognized over the period the customer is expected to keep buying. If the activity did transfer a distinct good or service, it would be a separate performance obligation instead.\n\n| Facts about the fee | Recognition period |\n|---|---|\n| Setup transfers nothing; no material right to renew | The contract term |\n| Setup transfers nothing; renewal option is a material right | The period the customer is expected to keep buying |\n| Setup transfers a distinct good or service | A separate performance obligation |\n\nGrizzly's fee falls in the middle row: 36 months, $1,000 a month. Year 1 covers six months of service, July through December: 6 × $4,000 + 6 × $1,000 = $30,000. See [Nonrefundable Upfront Fees](/bar/technical-accounting-assets-and-revenue/revenue-recognition#nonrefundable-upfront-fees).",
+      "followups": [
+        "Why doesn't nonrefundable mean recognized at once?",
+        "What if Kodiak were expected to renew only once?",
+        "How is the fee shown on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00528.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the setup fee.** Setting up the account transfers no service, so the $36,000 is an advance payment for the payroll service, not revenue at signing.\n2. **Find the recognition period.** Renewal without a new setup fee is a material right, and Kodiak is expected to renew twice: 3 years, or 36 months.\n3. **Monthly share of the fee.** $36,000 ÷ 36 = $1,000.\n4. **Count the Year 1 months.** July 1 to December 31: 6 months.\n5. **Monthly fees earned.** 6 × $4,000 = $24,000.\n6. **Setup fee earned.** 6 × $1,000 = $6,000.\n7. **Add.** $24,000 + $6,000 = $30,000.\n\nThe answer is $30,000.\n\nOn the exam, \"renew without paying the fee again\" plus \"material right\" means the fee runs over the expected customer period, not the initial term. Without the material right, it would run over the one-year contract.",
+      "followups": [
+        "What would Year 1 revenue be with no renewal option?",
+        "What entry records the $36,000 at signing?",
+        "What if Kodiak were expected to renew five times?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00528.mcq-explain-choices": 1,
+    "MCQ-BAR-00528.mcq-concept": 1,
+    "MCQ-BAR-00528.mcq-steps": 1
+  }
+}

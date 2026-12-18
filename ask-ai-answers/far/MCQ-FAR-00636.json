@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00636",
+  "hash": "c7e69d721b3a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00636.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $340,000. Consolidation adds 100% of both companies' payables and then eliminates the full $30,000 that Bear owes Polar, because the group cannot owe money to itself.\n\n**$304,000.** This includes only 70% of Polar's payables: $250,000 + 70% × $120,000 - $30,000 = $304,000. A consolidated balance sheet includes all of a controlled subsidiary's liabilities, whatever the parent owns. The noncontrolling interest's 30% share of Polar shows up in equity, not as a cut to Polar's line items.\n\n**$340,000.** This is the answer. Combined payables are $250,000 + $120,000 = $370,000. The $30,000 Bear owes Polar is eliminated against Polar's receivable from Bear, leaving $340,000 owed to outsiders.\n\n**$349,000.** This eliminates only 70% of the intercompany payable: $370,000 - 70% × $30,000 = $349,000. Intercompany balances are eliminated in full, whatever the ownership percentage. The whole $30,000 is a debt within the group.\n\n**$370,000.** This adds the two companies' payables without any elimination. The $30,000 is money one member of the group owes another, so it is not a liability of the group.\n\nPolar's $90,000 of accounts receivable does not enter the payables figure. It matters only for consolidated receivables, where the same $30,000 comes out, leaving Polar's $60,000 due from outsiders.",
+      "followups": [
+        "What is consolidated accounts receivable here?",
+        "Why is the 70% ownership ignored in the elimination?",
+        "Would intercompany interest also be eliminated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00636.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Consolidated statements report the parent and its subsidiaries as if they were one company. One company cannot owe money to itself, so any balance between members of the group has to come out.\n\nThe worksheet does this in two moves. First it adds the parent's and the subsidiary's balances line by line, 100% of each, even when the parent owns less than all of the subsidiary. Then it posts elimination entries for intercompany items, and those are also eliminated at 100%, regardless of the ownership percentage. The parent's ownership share matters only for splitting the subsidiary's equity and income with the noncontrolling interest.\n\nHere, Bear's $250,000 of payables includes $30,000 owed to Polar, and Polar's receivables include the matching $30,000. The elimination removes both sides:\n\n```journal\nDec 31, Year 1\nDr. Accounts payable (Bear)[l] 30,000\nCr. Accounts receivable (Polar)[a] 30,000\n```\n\nConsolidated accounts payable is $250,000 + $120,000 - $30,000 = $340,000, all of it owed to outside suppliers. The elimination changes no income, because it touches only the balance sheet. See [The Consolidation Worksheet](/far/special-topics-and-transactions/consolidated-financial-statements#the-consolidation-worksheet).",
+      "followups": [
+        "What are the three kinds of worksheet eliminations?",
+        "Does eliminating intercompany balances change consolidated net income?",
+        "How is an intercompany loan eliminated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00636.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add both companies' payables in full.** $250,000 + $120,000 = $370,000. Consolidation takes 100% of the subsidiary's liabilities, so the 70% ownership does not cut Polar's balance.\n2. **Find the intercompany balance.** Bear owes Polar $30,000 for services. Polar's payables are all owed to outsiders, so there is nothing to remove from its side.\n3. **Eliminate it in full.** The whole $30,000 comes out, not 70% of it: $370,000 - $30,000 = $340,000.\n4. **Ignore what the question does not ask about.** Polar's $90,000 of receivables affects consolidated receivables, not payables.\n\nConsolidated accounts payable is $340,000.\n\nOn the exam, when a consolidation question gives an ownership percentage, ask whether it is needed at all. For line items and intercompany eliminations, it never is: both are taken at 100%.",
+      "followups": [
+        "When does the ownership percentage matter in consolidation?",
+        "What if Polar also owed Bear $10,000?",
+        "Where does the noncontrolling interest appear in the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00636.mcq-explain-choices": 1,
+    "MCQ-FAR-00636.mcq-concept": 1,
+    "MCQ-FAR-00636.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00047",
+  "hash": "c15348910510",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00047.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $235,000. Under ASC 360, the impairment loss on a machine held for use and the gain on selling a warehouse both go in operating income; interest and dividends do not.\n\n**$210,000.** This moves the $25,000 gain on the warehouse below operating income: $235,000 - $25,000. It treats every gain as nonoperating, but a gain or loss on the sale of property, plant, and equipment is included in operating income whenever the statement presents that subtotal.\n\n**$213,000.** This is income before income taxes: $235,000 - $30,000 + $8,000. Interest expense and dividend revenue are nonoperating, reported below operating income.\n\n**$235,000.** This is the answer: $1,500,000 - $900,000 - $350,000 - $40,000 + $25,000 = $235,000. Gross profit of $600,000, less selling, general, and administrative expenses and the impairment loss, plus the gain on the warehouse.\n\n**$250,000.** This moves both the $40,000 impairment loss and the $25,000 gain below operating income: $1,500,000 - $900,000 - $350,000. Both come from property, plant, and equipment the business uses, so both are operating items.",
+      "followups": [
+        "Why is a gain on investments nonoperating but this one operating?",
+        "Where would an impairment on an asset held for sale go?",
+        "Does the single-step format show this distinction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00047.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests an exception to the usual split between operating and nonoperating items.\n\nMost gains and losses are \"other\" items, below operating income in a multiple-step statement: interest, dividends, and gains and losses on investments. Property, plant, and equipment is different. A manufacturer buys, uses, wears out, and eventually sells its machines and warehouses as part of running the business. So ASC 360 requires two items to be included in operating income whenever the statement presents that subtotal:\n\n- a gain or loss on the sale of property, plant, and equipment, and\n- an impairment loss on an asset held for use.\n\n| Item | Where it goes |\n|---|---|\n| Selling, general, and administrative expenses, $350,000 | Operating |\n| Impairment loss on a machine held for use, $40,000 | Operating |\n| Gain on sale of a warehouse, $25,000 | Operating |\n| Interest expense, $30,000 | Below operating income |\n| Dividend revenue, $8,000 | Below operating income |\n\nGross profit is $1,500,000 - $900,000 = $600,000, and operating income is $600,000 - $350,000 - $40,000 + $25,000 = $235,000. See [Single-Step and Multiple-Step Formats](/far/financial-statement-presentation/income-statement#single-step-and-multiple-step-formats).",
+      "followups": [
+        "Is a loss on a lawsuit operating or nonoperating?",
+        "What if the warehouse had been sold at a loss?",
+        "Why are dividends received treated as nonoperating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00047.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute gross profit.** $1,500,000 - $900,000 = $600,000.\n2. **Classify the remaining items.** Selling, general, and administrative expenses are operating. The impairment loss on a machine held for use and the gain on the warehouse are property, plant, and equipment items, which ASC 360 puts in operating income. Interest expense and dividend revenue are nonoperating.\n3. **Deduct the operating expenses and loss.** $600,000 - $350,000 - $40,000 = $210,000.\n4. **Add the operating gain.** $210,000 + $25,000 = $235,000.\n5. **Check against the distractor.** Income before income taxes would be $235,000 - $30,000 + $8,000 = $213,000, which is not what the question asks.\n\nOperating income: $235,000.\n\nOn the exam, the words \"gain\" and \"loss\" do not decide where a line goes. Ask what the asset is: property, plant, and equipment is operating, and investments are not.",
+      "followups": [
+        "What is Grizzly's income before income taxes?",
+        "Would a gain on selling stock investments be operating?",
+        "Where would an earthquake loss go in this statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00047.mcq-explain-choices": 1,
+    "MCQ-FAR-00047.mcq-concept": 1,
+    "MCQ-FAR-00047.mcq-steps": 1
+  }
+}

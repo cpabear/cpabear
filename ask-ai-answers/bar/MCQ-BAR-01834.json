@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01834",
+  "hash": "ac433dd11904",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01834.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $350,000 receivable and $90,000 of deferred inflows. Sales tax is derived tax revenue, so the fund records a receivable for all tax on Year 2 sales, and the availability test decides only whether the credit is revenue or a deferred inflow.\n\n**$260,000; $0.** This records a receivable only for the tax that will be available. The $90,000 from annual filers is also tax on Year 2 sales, so it meets the accrual criteria and is a receivable. Because it arrives after 60 days, the credit goes to deferred inflows.\n\n**$325,000; $90,000.** This nets the $25,000 a retailer paid for January, Year 3, sales against the receivable. That payment is for sales that have not happened yet, so it is a separate liability. The tax still owed on Year 2 sales is unaffected.\n\n**$350,000; $0.** This records the full receivable but skips the availability test. In the general fund, the $90,000 remitted April 15 is outside the 60-day period, so it is a deferred inflow of resources (unavailable revenue).\n\n**$350,000; $90,000.** This is the answer. The receivable is $260,000 + $90,000 = $350,000. The $260,000 due January 20 is available and is revenue; the $90,000 due in April is offset by a deferred inflow.\n\n```journal\nDec 31, Year 2\nDr. Sales Tax Receivable[a] 350,000\nCr. Sales Tax Revenue[r] 260,000\nCr. Deferred Inflows of Resources (Unavailable Revenue)[di] 90,000\n```",
+      "followups": [
+        "How would the government-wide statements report the $90,000?",
+        "What entry records the $25,000 early payment?",
+        "When does the $90,000 become general fund revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01834.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests derived tax revenue in a governmental fund. A sales tax belongs to the period of the sales it is levied on, no matter when retailers send the cash. The fund then asks a second question: will the cash arrive soon enough to pay this year's bills?\n\nThe rule: derived tax revenue is recognized when the underlying exchange occurs, net of estimated refunds, and the asset is recognized when the exchange occurs or cash is received, whichever is first. In a governmental fund, the revenue must also be available. Tax that will be collected after the availability period is still recorded as a receivable, with a deferred inflow of resources (unavailable revenue) in place of revenue. Cash received before the underlying sale is a liability.\n\nApplied to Polar County: all the tax on Year 2 sales not yet received, $260,000 + $90,000 = $350,000, is a receivable at year-end. The $260,000 arrives January 20, within 60 days, so it is revenue. The $90,000 arrives April 15, so it is a deferred inflow. The $25,000 paid for January, Year 3, sales is a liability, separate from the receivable. The $2,800,000 remitted during Year 2 is already in cash and plays no part in the year-end balances.\n\nThe chapter's two journal entries in [Derived Tax Revenue: Sales Tax](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#derived-tax-revenue-sales-tax) show both cases.",
+      "followups": [
+        "How are expected sales tax refunds handled?",
+        "What if the state collected the tax and shared it?",
+        "Would the deferred inflow appear government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01834.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the tax on Year 2 sales not yet received.** January 20: $260,000. April 15: $90,000.\n2. **Compute the receivable.** $260,000 + $90,000 = $350,000.\n3. **Apply the 60-day test.** January 20 is within 60 days, so that tax is revenue. April 15 is not, so $90,000 is a deferred inflow.\n4. **Handle the early payment separately.** The $25,000 for January, Year 3, sales is a liability; it does not reduce the receivable.\n5. **Ignore the cash already remitted.** The $2,800,000 received during Year 2 is not in the year-end balances.\n\nThe receivable is $350,000 and deferred inflows are $90,000. On the exam, record a receivable for every dollar of tax on the year's sales first, then split the credit between revenue and deferred inflows.",
+      "followups": [
+        "What is Polar's Year 2 general fund sales tax revenue?",
+        "How does the $90,000 change government-wide revenue?",
+        "What entry records the April collection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01834.mcq-explain-choices": 1,
+    "MCQ-BAR-01834.mcq-concept": 1,
+    "MCQ-BAR-01834.mcq-steps": 1
+  }
+}

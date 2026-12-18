@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01479",
+  "hash": "5db9c0d5d237",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01479.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the appraiser's competence, capabilities, and objectivity. An outside appraiser hired by Grizzly is a management's specialist, and the auditor evaluates the specialist before using the work as evidence.\n\n**Nothing more, since the appraiser is an external source.** This puts the appraiser in the wrong row of the sources table. External sources, such as a bank answering a confirmation, are independent of the entity. The appraiser was engaged and paid by Grizzly to produce information Grizzly uses in its own financial statements, which makes the appraiser management's specialist.\n\n**The appraiser's independence under the rules that apply to auditors.** Independence rules govern the auditor, not specialists that management hires. What the auditor evaluates for management's specialist is objectivity: whether anything, such as an interest in the outcome or a relationship with management, could bias the work.\n\n**The appraiser's competence, capabilities, and objectivity.** This is the answer. The auditor evaluates whether the appraiser has the expertise and the means to do the work and can do it without bias. It then obtains an understanding of what the appraiser did and evaluates whether the work is appropriate evidence for the assertion, here the building's valuation.\n\n**Whether the fee is in line with what other appraisers charge.** The size of the fee is Grizzly's business, not a test of the evidence. What could matter is the fee's terms: a fee that rose with the value found could sway the appraiser. A fixed $12,000 fee does not depend on the value.",
+      "followups": [
+        "How is a management's specialist different from an external source?",
+        "What could make an appraiser's objectivity doubtful?",
+        "What does the auditor check about the appraiser's work itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01479.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor uses evidence from a **management's specialist**, one of the sources of evidence the blueprint names.\n\nIn plain English: when management hires an expert, such as an actuary or an appraiser, to produce a number for its financial statements, that number comes to the auditor through management. The auditor cannot accept it just because an outsider produced it. It judges both the expert and the work.\n\nThe rule, as the chapter's sources table sets it out: for a management's specialist, the auditor evaluates\n\n- the specialist's **competence, capabilities, and objectivity**,\n- **what the specialist did**, and\n- whether the work is **appropriate evidence for the assertion**.\n\nThat differs from an external source, such as a bank confirmation, where the auditor looks at the source's reputation and independence from the entity and whether the information reached the auditor without alteration.\n\nApplied to Grizzly: Grizzly engaged the appraiser to value a building for its own impairment testing, so the appraiser is management's specialist. Before using the $7,500,000 valuation, the auditor evaluates the appraiser's competence, capabilities, and objectivity, then understands what the appraiser did and judges whether the work supports the building's valuation. The fixed fee raises no objectivity concern, and the independence rules for auditors do not apply to the appraiser.\n\nSee [Sources of Audit Evidence](/aud/audit-evidence-and-procedures/audit-evidence#sources-of-audit-evidence) for the full table.",
+      "followups": [
+        "How does the auditor test entity-produced reports before using them?",
+        "What makes evidence from external sources more reliable?",
+        "Is an actuary's pension valuation also a management's specialist's work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01479.mcq-explain-choices": 1,
+    "MCQ-AUD-01479.mcq-concept": 1
+  }
+}

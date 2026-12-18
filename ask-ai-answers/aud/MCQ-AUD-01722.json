@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01722",
+  "hash": "d766f950be44",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01722.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion for the possible effects of the matter. The limitation comes from circumstances, not from Polar, and its possible effects are material but not pervasive.\n\n**An unqualified opinion with a critical audit matter.** A critical audit matter describes an especially challenging area of an audit that supports the opinion; it is not a substitute for modifying the opinion. Without evidence about a material investment, the firm has no basis for an unqualified opinion.\n\n**A qualified opinion for the possible effects.** This is the answer. As in the Fjord Bear AB sample, the issuer report qualifies the opinion \"except for the effects of the adjustments, if any, as might have been determined to be necessary,\" explains the matter in a paragraph after the opinion, and begins the scope paragraph in Basis for Opinion with \"Except as discussed above.\"\n\n**An adverse opinion.** An adverse opinion says the statements do not present fairly, which requires a known misstatement with pervasive effects. The firm does not know whether the investment or the equity in earnings is misstated.\n\n**A disclaimer, as required for scope limitations.** AS 3105's general rule to disclaim applies when restrictions imposed by the client significantly limit the scope of the audit. Polar gave the firm access to everything in its control; a foreign government holds the records. With possible effects confined to one investment and one line of income, the firm qualifies instead.\n\nThe $5,000,000 investment is about 8% of Polar's $60,000,000 of total assets, which helps show that the possible effects are confined.",
+      "followups": [
+        "What would change if Polar itself refused access?",
+        "Where else must the issuer report refer to the limitation?",
+        "When would this limitation lead to a disclaimer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01722.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the source of a scope limitation affects the opinion in an issuer audit. The idea is that the auditor cares not only about what evidence is missing but about why. A limitation caused by circumstances is a practical obstacle. A restriction the client imposes raises questions about what the client does not want the auditor to see.\n\nThe PCAOB rule in AS 3105: when restrictions imposed by the client significantly limit the scope of the audit, the auditor generally should disclaim an opinion. When the limitation arises from circumstances, the auditor qualifies or disclaims depending on how significant the possible effects are. A qualified issuer report refers to the limitation in two places: the opinion paragraph (\"except for the effects of the adjustments, if any, as might have been determined to be necessary\") and the scope paragraph, which begins \"Except as discussed above.\"\n\nApplied to Polar: the distributor's records were seized by a foreign government, and Polar's management gave the firm full access to everything it controls, so the limitation comes from circumstances. Its possible effects reach one investment and Polar's equity in the distributor's earnings, which is material but not pervasive. The firm qualifies its opinion, just as Honeycomb & Hollow LLP did for Bear's investment in Fjord Bear AB.\n\nSee [Qualified Opinion: Scope Limitation](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-scope-limitation).",
+      "followups": [
+        "How does a nonissuer report word this qualification?",
+        "Why are client-imposed restrictions treated more severely?",
+        "Does the qualified issuer report include critical audit matters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01722.mcq-explain-choices": 1,
+    "MCQ-AUD-01722.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01530",
+  "hash": "6c67eeb35261",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01530.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. The prepared file should reconcile to the source totals after allowing for every documented change. Whatever is left over is unexplained.\n\n**$40,000.** This is the amount of the duplicated rows the auditor removed. It is the explained part of the difference, not the unexplained part. Each removal was documented, so it is a reconciling item.\n\n**$120,000.** This is the answer. The source system reported $18,450,000, and the loaded file holds $18,290,000, a total difference of $160,000. The documented removal explains $40,000, leaving $160,000 - $40,000 = $120,000 with no explanation. The record counts tell the same story: 52,300 - 140 = 52,160 invoices expected, against 52,100 loaded, so 60 invoices are missing.\n\n**$160,000.** This is the whole difference between the source and the loaded file. It forgets that part of the gap, the $40,000 of duplicates, was removed on purpose and documented.\n\n**$200,000.** This adds the $40,000 removal to the $160,000 gap instead of subtracting it. Removing the duplicates lowered the file's total, so it accounts for part of the gap rather than adding to it.\n\n| Item | Invoices | Amount |\n|---|---:|---:|\n| Source system | 52,300 | $18,450,000 |\n| Less documented duplicates | (140) | (40,000) |\n| Expected in prepared file | 52,160 | $18,410,000 |\n| Loaded file | 52,100 | 18,290,000 |\n| Unexplained | 60 | $120,000 |\n\nTolerable misstatement of $400,000 plays no part. The $120,000 is a hole in the population, not a misstatement, and the auditor resolves it before running the analysis.",
+      "followups": [
+        "What could cause records to drop during loading?",
+        "Why must every transformation be documented?",
+        "What if the removed rows were real duplicate invoices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01530.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule that prepared data must still reconcile to the source after extract, transform, and load (ETL).\n\nThe idea: every step between the client's system and the auditor's analysis can lose or change records. Extraction can miss records or periods, transformation can drop rows while cleaning, and loading can truncate or corrupt records on import. If the file being analyzed is not the whole population, a clean result means little.\n\nThe rule: document every transformation, and confirm that the prepared data still reconcile to the source totals, both record counts and dollar totals. Documented changes become reconciling items; anything left over must be explained before the analysis runs.\n\nAt Panda, one change was documented: 140 duplicated rows totaling $40,000. So the prepared file should hold 52,160 invoices and $18,410,000. The loaded file holds 52,100 invoices and $18,290,000, so 60 invoices and $120,000 are unaccounted for. They might be rows whose text dates failed to convert, or records lost when the file was loaded. Either way, the auditor finds out before relying on the file.\n\nThe $400,000 tolerable misstatement is a distraction: missing records are a gap in the population, not a misstatement to measure against tolerable misstatement.\n\nSee [Transforming Data](/aud/audit-evidence-and-procedures/audit-data-analytics#transforming-data).",
+      "followups": [
+        "What does cleaning usually involve in the transform stage?",
+        "How do control totals help at the extract stage?",
+        "What risks arise at the load stage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01530.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total difference.** Source total less loaded total: $18,450,000 - $18,290,000 = $160,000.\n2. **List the documented changes.** The auditor removed 140 duplicated rows totaling $40,000 and documented each one. Converting dates changes no amounts.\n3. **Subtract the explained part.** $160,000 - $40,000 = $120,000.\n4. **Check the record counts too.** Expected: 52,300 - 140 = 52,160 invoices. Loaded: 52,100. Missing: 52,160 - 52,100 = 60 invoices.\n5. **Ignore what does not belong.** Tolerable misstatement of $400,000 does not enter the reconciliation; a missing record is a gap in the population, not a misstatement.\n\nThe unexplained difference is $120,000. Exam habit: reconcile from the source, take out each documented change, and treat whatever remains as unexplained until it is resolved.",
+      "followups": [
+        "What if the loaded file held more than expected?",
+        "Should the auditor run the analysis before resolving the gap?",
+        "How should the reconciliation be documented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01530.mcq-explain-choices": 1,
+    "MCQ-AUD-01530.mcq-concept": 1,
+    "MCQ-AUD-01530.mcq-steps": 1
+  }
+}

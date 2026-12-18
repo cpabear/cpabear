@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00540",
+  "hash": "29d634ff4165",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00540.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,100,000: the beginning contract liability plus billings, less the $600,000 still unearned at year-end: $500,000 + $1,200,000 - $600,000.\n\n**$1,100,000.** This is the answer. For subscriptions billed in advance, every dollar billed enters the contract liability and leaves it as revenue when the service is provided. Whatever was available during the year and is not still unearned at year-end must have been earned.\n\n**$1,200,000.** This reports the year's billings as revenue. Subscriptions billed in advance are revenue only as the service is provided over each term, so billings and revenue do not line up in time.\n\n**$1,250,000.** This is the revenue in the ledger. It implies an ending contract liability of $500,000 + $1,200,000 - $1,250,000 = $450,000, but the recomputation from the contracts shows $600,000 still unearned. Panda recognized $150,000 too much.\n\n**$1,300,000.** This reverses the beginning and ending balances: $600,000 + $1,200,000 - $500,000. Revenue is the beginning balance plus billings less the ending balance.\n\nThe correcting entry moves the excess back to the contract liability:\n\n```journal\nDec 31, Year 2\nDr. Subscription Revenue[r] 150,000\nCr. Contract Liability[l] 150,000\n```",
+      "followups": [
+        "What dashboard signal would have flagged this error?",
+        "How is the $600,000 recomputed from the contracts?",
+        "What if the ledger's ending balance had been $700,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00540.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the roll-forward of a contract liability, the simple arithmetic behind many revenue analytics.\n\nThe idea: for a business that bills in advance, the contract liability holds what customers have paid for but not yet received. Billings add to it, and revenue draws it down. So once the starting balance, the billings added, and the correct ending balance are known, revenue is whatever must have been drawn out.\n\nThe rule: the ending contract liability equals the beginning balance plus billings minus the revenue recognized from it. Rearranged, revenue equals the beginning balance plus billings minus the ending balance. Revenue that outruns billings must show up as a falling contract liability.\n\n| | Ledger | Correct |\n|---|--:|--:|\n| Beginning contract liability | $500,000 | $500,000 |\n| Billings | 1,200,000 | 1,200,000 |\n| Less: ending contract liability | (450,000) | (600,000) |\n| Revenue | $1,250,000 | $1,100,000 |\n\nThe recomputation from the subscription contracts is the independent evidence: $600,000 of service is still owed at December 31, Year 2. The ledger's ending balance is $150,000 too low, so its revenue is $150,000 too high. Panda should report $1,100,000 of subscription revenue. See [Using Data Analytics to Detect Revenue Errors](/bar/technical-accounting-assets-and-revenue/revenue-recognition#using-data-analytics-to-detect-revenue-errors).",
+      "followups": [
+        "Why does revenue outrunning billings shrink the contract liability?",
+        "How would the error show on a quarterly dashboard?",
+        "What causes revenue to be released too early?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00540.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the roll-forward.** Beginning contract liability + billings - revenue = ending contract liability.\n2. **Solve for revenue.** Revenue = beginning balance + billings - ending balance.\n3. **Use the correct ending balance.** The recomputation shows $600,000 still unearned, not the ledger's $450,000.\n4. **Compute.** $500,000 + $1,200,000 - $600,000 = $1,100,000.\n5. **Measure the error.** Ledger revenue of $1,250,000 - $1,100,000 = $150,000 overstated, which matches the $600,000 - $450,000 = $150,000 understatement of the contract liability.\n6. **Correct the ledger.** Move $150,000 from subscription revenue back to the contract liability, bringing it to $450,000 + $150,000 = $600,000.\n\nThe answer is $1,100,000.\n\nOn the exam, trust the balance recomputed from the contracts over the ledger's, and solve the roll-forward for whatever is unknown.",
+      "followups": [
+        "What entry corrects Panda's ledger?",
+        "What if billings had been $1,400,000?",
+        "How does a roll-forward work for a receivable instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00540.mcq-explain-choices": 1,
+    "MCQ-BAR-00540.mcq-concept": 1,
+    "MCQ-BAR-00540.mcq-steps": 1
+  }
+}

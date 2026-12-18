@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01160",
+  "hash": "601206f33c1c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01160.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $112,000. The excess business loss limit nets all of the taxpayer's business income and losses, both spouses' on a joint return, and disallows the net loss above the threshold for that year and filing status.\n\n**$112,000.** This is the answer. Net business loss: $700,000 - $60,000 = $640,000. The 2027 joint threshold is $528,000, so $640,000 - $528,000 = $112,000 is disallowed.\n\n**$128,000.** This uses the 2026 joint threshold: $640,000 - $512,000. The threshold is indexed each year, and the loss arises in 2027, so the 2027 amount of $528,000 applies.\n\n**$172,000.** This leaves out Ava's $60,000 of partnership income: $700,000 - $528,000. The limit looks at the net result of all of a noncorporate taxpayer's trades or businesses combined, and on a joint return that includes both spouses' businesses.\n\n**$376,000.** This uses the $264,000 threshold for a single filer: $640,000 - $264,000. A joint return uses the joint threshold, which for 2027 is $528,000.\n\n| Item | Amount |\n|---|---:|\n| Ivo's sole proprietorship loss | ($700,000) |\n| Ava's partnership income | 60,000 |\n| Net business loss | ($640,000) |\n| 2027 joint threshold | 528,000 |\n| Excess business loss | $112,000 |\n\nThe wages and dividends never enter the computation: they are not business income for this limit. The $112,000 carries forward as part of the couple's net operating loss.",
+      "followups": [
+        "Would a passive loss be included in this computation?",
+        "Do wages ever count as business income for this limit?",
+        "How is the $112,000 NOL used in 2028?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01160.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the fourth hurdle for business losses, the excess business loss limit of §461(l). The idea is that even a loss that has cleared basis, at risk, and the passive rules should not wipe out an unlimited amount of nonbusiness income, such as wages and investment income, in a single year.\n\nThe rule: after the first three hurdles, a noncorporate taxpayer's net business loss for the year, business deductions minus business income and gains combined across all businesses, is deductible only up to an indexed threshold. Wages do not count as business income. The excess is disallowed for the year and carries forward as part of the taxpayer's net operating loss. OBBBA made the limit permanent and reset the threshold: $256,000 ($512,000 joint) for 2026 and $264,000 ($528,000 joint) for 2027.\n\nApplied to Ivo and Ava: on their joint return, Ivo's $700,000 loss and Ava's $60,000 of partnership income combine into a $640,000 net business loss. Their wages and dividends do not count. The 2027 joint threshold is $528,000, so $112,000 is disallowed for 2027 and becomes part of their NOL, and $528,000 offsets their other income.\n\nThe chapter covers the limit in [Hurdle 4: Excess Business Loss (§461(l))](/reg/taxation-of-individuals/loss-limitations#hurdle-4-excess-business-loss-461l).",
+      "followups": [
+        "Why are wages left out of the excess business loss?",
+        "What limits the NOL deduction in later years?",
+        "What is the 2026 threshold for a single filer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01160.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the right threshold.** The year is 2027 and the return is joint: $528,000.\n2. **Combine both spouses' business results.** Ivo's $700,000 loss less Ava's $60,000 of partnership income = a $640,000 net business loss.\n3. **Leave out nonbusiness income.** The $600,000 of wages and $20,000 of dividends do not count.\n4. **Compute the excess.** $640,000 - $528,000 = $112,000.\n5. **Carry it forward.** The $112,000 becomes part of the couple's NOL carryforward to 2028.\n\nThe answer is $112,000. On the exam, circle the year and filing status before choosing the threshold, since questions often give more than one.",
+      "followups": [
+        "What if Ava's partnership had a $60,000 loss instead?",
+        "How much of the NOL could they deduct in 2028?",
+        "Would a limited partnership loss enter this computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01160.mcq-explain-choices": 1,
+    "MCQ-REG-01160.mcq-concept": 1,
+    "MCQ-REG-01160.mcq-steps": 1
+  }
+}

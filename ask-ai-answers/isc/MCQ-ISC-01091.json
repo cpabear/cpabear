@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01091",
+  "hash": "06d02268fa9f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01091.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to encrypt each email automatically before it leaves Bear. DLP's last step is enforcing policy, and the action should match what the policy actually requires: this transfer is allowed, but only in encrypted form.\n\n**Block each email and tell the sender to find another channel.** Blocking suits data that must not leave at all. Bear's policy expressly allows HR to send these files to the benefits administrator, so blocking would stop permitted work and push staff toward workarounds.\n\n**Encrypt each email automatically before it leaves Bear.** This is the answer. Encrypting is one of the enforcement actions DLP tools offer, along with blocking, quarantining, and alerting. It delivers the file at once, so enrollments are not held up, and it meets the policy's condition that the data never leave unencrypted.\n\n**Quarantine each email until the security team reviews it.** Quarantine holds a message for a person to decide, which suits transfers that may or may not be allowed. These are known to be allowed, and several reviews a day would delay enrollments without adding protection.\n\n**Allow each email and send an alert to the security team.** An alert tells the security team after the fact, but the Social Security numbers would still leave in plaintext, which is exactly what the policy forbids.\n\nThe first two DLP steps are already working: the tool inspects content (it recognizes Social Security numbers) and considers context (HR staff sending to the administrator's domain). The same content sent anywhere else should still be blocked, which is how DLP uses context to treat identical data differently.",
+      "followups": [
+        "What is the difference between network and endpoint DLP?",
+        "Why must DLP rules follow the data classification scheme?",
+        "What happens when DLP cannot read an encrypted file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01091.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a DLP tool works and, in particular, how it enforces policy.\n\nIn plain English, DLP is a guard at the exits that looks at what is leaving, asks who is taking it and where, and then decides what to do. The decision does not have to be yes or no: the guard can also hold the package for a supervisor, seal it, or let it through and report it.\n\nThe rule from the chapter: DLP tools work in three steps.\n\n1. **Inspect content** for patterns such as card numbers, Social Security numbers, or document labels.\n2. **Consider context**, such as who is sending, to whom, and where.\n3. **Enforce policy** by blocking, quarantining, encrypting, or alerting.\n\nDLP is only as good as its rules, which must track the organization's data classification scheme.\n\nApplied to Bear: the tool already recognizes the content (Social Security numbers) and the context (HR staff sending to the benefits administrator's domain). Bear's policy allows this transfer, but only encrypted, and delays hurt enrollments. Of the four actions, only encryption lets the email go at once while meeting the policy. Blocking and quarantining stop or delay permitted work, and an alert lets plaintext data leave.\n\nSee [Data Loss Prevention (DLP)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#data-loss-prevention-dlp).",
+      "followups": [
+        "Where does network DLP sit, and what does it watch?",
+        "Which DLP type catches copies to USB drives?",
+        "What should DLP do with password-protected attachments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01091.mcq-explain-choices": 1,
+    "MCQ-ISC-01091.mcq-concept": 1
+  }
+}

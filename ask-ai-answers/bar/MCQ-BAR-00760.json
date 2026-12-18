@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00760",
+  "hash": "264c2911a41a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00760.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Panda installed costly fixtures that last 15 years and cannot be moved. Reasonably certain is a high threshold that rests on economic incentives, and these fixtures give Panda a real one: value it would lose by leaving.\n\n**The renewal rent will be the market rent at the time of renewal.** An option at market rent gives Panda no economic incentive to renew. If it left, it could lease a similar store on the same terms, so renewing saves it nothing.\n\n**Panda's managers have said they intend to stay at the location for many years.** Management's intent is not enough. Intentions can change; the judgment rests on what Panda would gain by renewing or give up by leaving.\n\n**Panda has renewed about half of its past store leases.** Past practice can inform the judgment but does not decide it, and a record of renewing half the time shows no strong pull either way.\n\n**Panda installed costly fixtures that last 15 years and cannot be moved.** This is the answer. When the renewal option can be exercised, at the end of Year 5, the fixtures will still have about ten years of useful life. Panda would give up that value by leaving, which is a significant asset-based incentive to renew.",
+      "followups": [
+        "How would a renewal rent well below market change this?",
+        "What if the fixtures lasted only five years?",
+        "When does Panda reassess the lease term after commencement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00760.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a lessee judges whether it is reasonably certain to exercise an option.\n\nThe idea: options to renew, terminate, or buy can change the lease term, the lease payments, and even the classification, so the bar for counting on one is high. The question is not what the lessee hopes or plans, but whether its economics would push it to exercise the option.\n\nThe rule: reasonably certain is a high threshold based on economic incentives. The lessee weighs factors of four kinds:\n\n| Kind of factor | Examples that create an incentive to exercise |\n|---|---|\n| Contract-based | Renewal rent well below market, a large penalty for terminating, a purchase price well below expected fair value |\n| Asset-based | Significant leasehold improvements that will still have value when the option can be exercised; high costs to remove or relocate |\n| Market-based | Market rents for comparable assets well above the option rent |\n| Entity-based | An asset that is specialized, essential to the lessee's operations, or hard to replace |\n\nPast practice can inform the judgment but does not decide it, and an option at market rent gives no incentive by itself. Management's stated intent does not establish an incentive either.\n\nPanda's fixtures are an asset-based factor: they last 15 years, cannot be moved, and will still have about ten years of value at the renewal date. That is why they most strongly support concluding that Panda is reasonably certain to renew. See [Judging Whether an Option Is Reasonably Certain](/bar/technical-accounting-combinations-and-reporting/leases#judging-whether-an-option-is-reasonably-certain).",
+      "followups": [
+        "If Panda is reasonably certain, what is the lease term?",
+        "How does a termination option fit this test?",
+        "Could a store be essential enough to count as entity-based?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00760.mcq-explain-choices": 1,
+    "MCQ-BAR-00760.mcq-concept": 1,
+    "MCQ-BAR-00760.mcq-remember": 1
+  }
+}

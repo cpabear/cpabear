@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01078",
+  "hash": "8c51be62be57",
+  "answers": [
+    {
+      "id": "MCQ-REG-01078.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,996. MACRS table rates apply to the asset's unadjusted basis, its cost less bonus depreciation and any Section 179 deduction, and 2026 is the furniture's third recovery year.\n\n**$4,283.** This applies the third-year rate to the basis left after the earlier MACRS deductions. The 2024 deduction was $40,000 × 14.29% = $5,716 and the 2025 deduction $40,000 × 24.49% = $9,796, leaving $24,488, and $24,488 × 17.49% = $4,283. The table rates already build in the decline in basis, so applying them to a reduced basis counts the earlier years twice.\n\n**$6,996.** This is the answer. The unadjusted basis is $100,000 - $60,000 = $40,000. With 2024 as year 1 and 2025 as year 2, 2026 is year 3, at 17.49%: $40,000 × 17.49% = $6,996.\n\n**$9,796.** This uses the second-year rate, 24.49%, which was 2025's rate. The half-year convention makes 2024, the year the furniture was placed in service, its first recovery year, even though it was in service for only part of that year.\n\n**$17,490.** This applies 17.49% to the full $100,000 cost. The $60,000 of bonus depreciation already recovered part of the cost, so only $40,000 is left for MACRS.\n\nThe $70,000 book carrying amount plays no part: tax depreciation follows the tax basis and the MACRS tables, not the books.\n\n| Year | Recovery year | Rate | MACRS deduction |\n|---|---|---:|---:|\n| 2024 | 1 | 14.29% | $5,716 |\n| 2025 | 2 | 24.49% | $9,796 |\n| 2026 | 3 | 17.49% | $6,996 |",
+      "followups": [
+        "What would the 2027 deduction be for the furniture?",
+        "How would a Section 179 deduction have changed the MACRS basis?",
+        "What if Polar had elected out of bonus depreciation in 2024?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01078.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a reviewer checks the depreciation on assets carried forward from earlier years. Those rows usually raise no software message, because nothing about them looks wrong, so the reviewer recomputes each one from the source data.\n\nThe idea is that MACRS tables do the declining balance arithmetic for you. Each year's rate is a percentage of the same starting figure, so you never reduce the base for depreciation already taken.\n\nThe rule: a MACRS table rate applies to the asset's unadjusted basis, which is its cost less any Section 179 deduction and any bonus depreciation, but not less earlier years' MACRS. Under the half-year convention, the year the asset was placed in service is its first recovery year, so an asset placed in service in 2024 is in its third recovery year in 2026.\n\nApplied here: Polar's furniture cost $100,000, and the $60,000 of bonus depreciation leaves an unadjusted basis of $40,000. 2024 was year 1 and 2025 year 2, so 2026 is year 3, at 17.49%: $40,000 × 17.49% = $6,996. The book carrying amount does not enter the tax computation.\n\nThe exercise runs the same check on Kodiak's carried-forward assets: its 2024 furniture, with $20,000 of MACRS basis, gets $20,000 × 17.49% = $3,498, and its 2024 computers get $16,000 × 19.20% = $3,072. See [Source Data](/reg/property-transactions/reviewing-a-depreciation-schedule#source-data) and the check of the rows with no message in the [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "Why do table rates ignore earlier years' depreciation?",
+        "How do I find an asset's recovery year?",
+        "What happens in the year the furniture is sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01078.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the unadjusted basis.** Cost less bonus depreciation: $100,000 - $60,000 = $40,000. No Section 179 deduction was claimed.\n2. **Count the recovery years.** Under the half-year convention, 2024 is year 1, 2025 is year 2, and 2026 is year 3.\n3. **Pick the rate.** The third-year rate for 7-year property is 17.49%.\n4. **Apply it to the unadjusted basis.** $40,000 × 17.49% = $6,996.\n5. **Ignore the noise.** The $70,000 book carrying amount and the earlier MACRS deductions do not change the base.\n\nThe 2026 deduction is $6,996. Exam habit: write the recovery year beside each carried-forward asset before you pick a rate.",
+      "followups": [
+        "What were the 2024 and 2025 MACRS deductions?",
+        "How would the mid-quarter convention change these rates?",
+        "What if the furniture were 5-year property instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01078.mcq-explain-choices": 1,
+    "MCQ-REG-01078.mcq-concept": 1,
+    "MCQ-REG-01078.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00807",
+  "hash": "ee4cfbab0c6b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00807.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,385,000. Plan investments are generally reported at fair value, but a defined contribution plan has two exceptions, and this question tests both: fully benefit-responsive investment contracts at contract value, and participant loans as notes receivable at unpaid principal plus accrued interest.\n\n**$9,080,000.** This leaves out the participant loans: $9,385,000 - $305,000 = $9,080,000. Participant loans are not investments, but they are still plan assets, reported as notes receivable from participants.\n\n**$9,360,000.** This measures the participant loans at their $280,000 fair value instead of $305,000: $9,385,000 - $25,000. Notes receivable from participants are measured at their unpaid principal plus accrued interest.\n\n**$9,385,000.** This is the answer: the mutual funds at fair value, the investment contract at its contract value, the participant loans at unpaid principal plus accrued interest, and the employer contributions receivable, less the accrued administrative expenses. $8,000,000 + $1,000,000 + $305,000 + $120,000 - $40,000 = $9,385,000.\n\n**$9,435,000.** This measures the investment contract at its $1,050,000 fair value: $9,385,000 + $50,000. A fully benefit-responsive investment contract held by a defined contribution plan is measured at contract value, the amount participants would receive if they transacted under the contract.\n\nTwo of the seven lines, the contract's fair value and the loans' fair value, are there to distract: each is a real number about a real asset, but not the measure the plan reports.",
+      "followups": [
+        "Are participant loans shown among the plan's investments?",
+        "Is interest on participant loans an addition?",
+        "Would a defined benefit plan use contract value too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00807.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a defined contribution plan measures its assets: fair value as the rule, with two exceptions.\n\nThe idea: the statement of net assets shows what the plan has available to pay benefits. For most investments, fair value is the right measure. For two kinds of assets in a defined contribution plan, another amount better reflects what the plan holds for participants.\n\n| Asset | Measured at |\n|---|---|\n| Investments generally, such as mutual funds | Fair value |\n| Fully benefit-responsive investment contracts | Contract value, the amount participants would receive if they transacted under the contract |\n| Participant loans | Unpaid principal plus accrued interest, as notes receivable from participants (not investments) |\n| Contributions receivable | The amount owed to the plan at year-end |\n\nNet assets are the total assets less the liabilities, such as accrued administrative expenses.\n\n| Polar Inc. 401(k) Plan, December 31, Year 2 | Amount |\n|---|---:|\n| Mutual funds, at fair value | $8,000,000 |\n| Investment contract, at contract value | 1,000,000 |\n| Notes receivable from participants | 305,000 |\n| Employer contributions receivable | 120,000 |\n| Less: accrued administrative expenses | (40,000) |\n| Net assets available for benefits | $9,385,000 |\n\nThe fair values of the contract ($1,050,000) and of the loans ($280,000) are not used. See [Measuring Plan Assets](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#measuring-plan-assets).",
+      "followups": [
+        "Where do the mutual funds fall in the fair value hierarchy?",
+        "Do participant loans change net assets when they are made?",
+        "What liabilities appear on a plan's statement of net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00807.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the investments at fair value.** Mutual funds: $8,000,000.\n2. **Apply the contract value exception.** The fully benefit-responsive investment contract goes in at its $1,000,000 contract value, not its $1,050,000 fair value.\n3. **Add the participant loans as notes receivable.** Use unpaid principal plus accrued interest, $305,000, not the $280,000 fair value.\n4. **Add the receivable.** Employer contributions receivable: $120,000.\n5. **Total the assets.** $8,000,000 + $1,000,000 + $305,000 + $120,000 = $9,425,000.\n6. **Subtract the liabilities.** $9,425,000 - $40,000 of accrued administrative expenses = $9,385,000.\n\nThe answer is $9,385,000.\n\nOn the exam, when a defined contribution plan's list shows two values for the same asset, ask which measure the plan uses: contract value for a fully benefit-responsive contract, and unpaid principal plus accrued interest for participant loans.",
+      "followups": [
+        "What if the plan were a defined benefit plan?",
+        "Where do participant loans appear on the statement?",
+        "What other liabilities might a plan report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00807.mcq-explain-choices": 1,
+    "MCQ-BAR-00807.mcq-concept": 1,
+    "MCQ-BAR-00807.mcq-steps": 1
+  }
+}

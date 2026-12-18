@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00715",
+  "hash": "fdef8d62a354",
+  "answers": [
+    {
+      "id": "MCQ-REG-00715.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Honey's ordinary business income is $100,000, Riley's 30% share of it is $30,000 of QBI, and 20% × $30,000 = $6,000.\n\n**$3,000.** This deducts the $50,000 of distributions in computing ordinary business income: ($100,000 - $50,000) × 30% × 20% = $3,000. Distributions are withdrawals of income the partners are already taxed on, and they are never deductible.\n\n**$5,400.** This deducts the $10,000 of charitable contributions on page 1: ($100,000 - $10,000) × 30% × 20% = $5,400. Contributions are separately stated, because each partner's deduction depends on his or her own AGI, and they are not QBI items.\n\n**$6,000.** This is the answer. Ordinary business income is $400,000 - $150,000 - $80,000 - $40,000 - $30,000 = $100,000. Riley's QBI is 30% × $100,000 = $30,000, and 20% of that is $6,000. The overall limit, 20% × $120,000 = $24,000 (Riley has no net capital gain), is far higher, so $6,000 is the deduction.\n\n**$8,400.** This leaves the guaranteed payment in: ($100,000 + $40,000) × 30% × 20% = $8,400. Honey deducts the $40,000 paid to Avery, which reduces the income Riley shares.",
+      "followups": [
+        "Is Avery's guaranteed payment QBI to Avery?",
+        "What if Riley's taxable income were only $25,000?",
+        "Where does Riley claim the QBI deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00715.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: computing ordinary business income on Form 1065, and using a partner's share of it to compute the QBI deduction.\n\nFirst, ordinary business income nets only the items every partner treats the same way. The guaranteed payment is deducted there, as compensation. Charitable contributions are separately stated, because they depend on each partner's AGI, and distributions are never deductible.\n\nSecond, the QBI deduction is computed on each partner's own return. Below the threshold, it is the lesser of 20% of QBI and 20% of taxable income minus net capital gain. A partner's QBI is the share of ordinary business income; separately stated items such as contributions are not QBI, and neither are guaranteed payments.\n\n| Step | Amount |\n|---|---:|\n| Sales | $400,000 |\n| Cost of goods sold | (150,000) |\n| Employee wages | (80,000) |\n| Guaranteed payment to Avery | (40,000) |\n| Regular MACRS depreciation | (30,000) |\n| Ordinary business income | $100,000 |\n| Riley's 30% share, the QBI | $30,000 |\n| 20% of QBI | $6,000 |\n\nThe overall limit is 20% × $120,000 = $24,000, so the deduction is $6,000. That is why it is the answer. See [Qualified business income (QBI) deduction](/reg/taxation-of-entities/general-partnership#qualified-business-income-qbi-deduction).",
+      "followups": [
+        "Is Riley's share of income self-employment income?",
+        "What if Honey also had a $20,000 capital gain?",
+        "Why are charitable contributions separately stated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00715.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute ordinary business income.** $400,000 - $150,000 - $80,000 - $40,000 - $30,000 = $100,000. Deduct the guaranteed payment; leave out the contributions (separately stated) and the distributions (never deductible).\n2. **Find Riley's QBI.** 30% × $100,000 = $30,000.\n3. **Take 20% of QBI.** 20% × $30,000 = $6,000.\n4. **Compute the overall limit.** Riley has no net capital gain: 20% × $120,000 = $24,000.\n5. **Take the lesser.** $6,000 is less than $24,000. Below the threshold, no W-2 wage or property limit applies.\n\nRiley's QBI deduction is $6,000.\n\nOn the exam, a QBI question built on a Form 1065 list is two questions in one. Get ordinary business income right first: every wrong choice here comes from an error on page 1.",
+      "followups": [
+        "What is Riley's share of the charitable contributions?",
+        "What if Riley's share were 50%?",
+        "How do the distributions affect Riley's outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00715.mcq-explain-choices": 1,
+    "MCQ-REG-00715.mcq-concept": 1,
+    "MCQ-REG-00715.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00458",
+  "hash": "74308d9975a9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00458.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,200,000. The $700,000 shortfall exceeds the $500,000 of goodwill, so the loss stops at $500,000, and the identifiable net assets stay at $3,200,000.\n\n**$3,000,000.** This writes the whole unit down to its $3,000,000 fair value, pushing the $200,000 of shortfall beyond goodwill onto the other assets. The goodwill test never writes down the unit's other assets. They are tested under their own rules, and Panda has already done that and found none impaired.\n\n**$3,200,000.** This is the answer. Carrying amount: $3,200,000 + $500,000 = $3,700,000. Shortfall: $3,700,000 - $3,000,000 = $700,000. The loss is capped at goodwill, $500,000, so goodwill goes to zero and $3,700,000 - $500,000 = $3,200,000 remains.\n\n**$3,500,000.** This compares fair value with the carrying amount excluding goodwill: $3,200,000 - $3,000,000 = $200,000 loss, and $3,700,000 - $200,000 = $3,500,000. The test compares fair value with the unit's carrying amount including goodwill, which gives a $700,000 shortfall.\n\n**$3,700,000.** This applies the ASC 360 recoverability test: the $3,900,000 of undiscounted cash flows exceeds the $3,700,000 carrying amount, so there would be no loss. The goodwill test is one step, carrying amount against fair value, so the undiscounted cash flows are there to distract.",
+      "followups": [
+        "What entry records the $500,000 loss?",
+        "What if Panda's other assets had a $100,000 impairment?",
+        "Where is the goodwill impairment loss reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00458.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cap on a goodwill impairment loss, and what happens to a shortfall larger than goodwill.\n\nThe goodwill test asks one question: is the reporting unit, including goodwill, carried at more than it is worth? If so, the loss is the shortfall, but no more than the unit's goodwill. Goodwill absorbs the loss; the unit's other assets do not.\n\n| | Amount |\n|---|---:|\n| Identifiable net assets | $3,200,000 |\n| Goodwill | 500,000 |\n| Carrying amount of the unit | $3,700,000 |\n| Fair value of the unit | 3,000,000 |\n| Shortfall | $700,000 |\n| Loss, capped at goodwill | $500,000 |\n\nUnder the current single-step test, a shortfall larger than goodwill is not pushed onto the unit's other assets; goodwill simply goes to zero, and the other $200,000 goes unrecognized by this test. The other assets are tested under their own rules, the indefinite-lived test or ASC 360 for long-lived assets, and when they are tested at the same time as goodwill, they are tested first. Panda has done that and found nothing, so they stay at $3,200,000.\n\n```journal\nDr. Goodwill Impairment Loss[lo] 500,000\nCr. Goodwill[a] 500,000\n```\n\nAfter the test, the unit's net assets, including goodwill, are carried at $3,200,000. See [Example 2: Shortfall Exceeds Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-2-shortfall-exceeds-goodwill).",
+      "followups": [
+        "Could a goodwill loss ever exceed the goodwill balance?",
+        "Which rules test the unit's long-lived assets?",
+        "Is the unrecognized $200,000 ever recognized later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00458.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the unit's carrying amount, including goodwill.** $3,200,000 + $500,000 = $3,700,000.\n2. **Compute the shortfall.** $3,700,000 - $3,000,000 = $700,000.\n3. **Apply the cap.** Goodwill is $500,000, less than the shortfall, so the loss is $500,000 and goodwill goes to zero.\n4. **Leave the other assets alone.** The extra $200,000 is not recognized by the goodwill test, and Panda has already tested the other assets and found none impaired.\n5. **Compute the carrying amount after the test.** $3,700,000 - $500,000 = $3,200,000.\n\nThe answer is $3,200,000.\n\nOn the exam, when fair value falls far below the carrying amount, compare the shortfall with goodwill before writing the loss; the cap is the usual trap.",
+      "followups": [
+        "What if the unit's fair value were $3,400,000?",
+        "Which assets are tested before the goodwill test?",
+        "What if goodwill had been $900,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00458.mcq-explain-choices": 1,
+    "MCQ-BAR-00458.mcq-concept": 1,
+    "MCQ-BAR-00458.mcq-steps": 1
+  }
+}

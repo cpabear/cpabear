@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01183",
+  "hash": "76fb238c578c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01183.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to describe the inherent limitation in a paragraph of the report. When there are significant inherent limitations in measuring the subject matter against the criteria, the examination report describes them, and the opinion is unaffected.\n\n**Express a qualified opinion because of the measurement uncertainty.** A qualified opinion answers a material misstatement or a scope limitation. The criteria in Note 1 set out the estimation method, Note 2 discloses that other methods could give materially different amounts, and the examination found no material misstatement. Uncertainty that the criteria address and the notes disclose is neither a misstatement nor a limit on the work.\n\n**Describe the inherent limitation in a paragraph of the report.** This is the answer. Estimating withdrawals from unmetered wells is a significant inherent limitation in measuring the subject matter, just as incomplete scientific knowledge of emissions factors is in the chapter's greenhouse gas report. The report describes it in its own paragraph, and the opinion stays unmodified.\n\n**Add an alert restricting the report's use to Bear's management.** A restricted-use alert depends on whether the criteria are available to users. Bear publishes the schedule and its notes, including the criteria, on its website, so the report is for general use.\n\n**Disclaim an opinion, since the amounts cannot be measured exactly.** A disclaimer answers an inability to obtain sufficient appropriate evidence. Honeycomb & Hollow obtained the evidence it needed; the uncertainty lies in the measurement itself. Many subject matters cannot be measured exactly, and the criteria and the inherent limitations paragraph deal with that.\n\nThe written assertion from management makes an assertion-based report possible, but it does not affect how the uncertainty is reported.",
+      "followups": [
+        "Where in the report does the limitation paragraph appear?",
+        "When would the report need a restricted-use alert?",
+        "What would make the firm qualify its opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01183.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the optional element of an examination report: the description of significant inherent limitations. Some subject matters cannot be measured precisely. Emissions depend on emissions factors drawn from incomplete science, and water drawn from wells without meters has to be estimated. Users should know that before they rely on the numbers, but the imprecision is not the practitioner's finding of an error.\n\nThe rule, as the chapter presents it: every attestation report names the subject matter, the criteria, and the responsible party, and when significant inherent limitations exist in measuring or evaluating the subject matter against the criteria, the examination report describes them. The chapter's sample does it in its fourth paragraph: \"As described in Note 2, emissions data are subject to measurement uncertainty, because the scientific knowledge used to determine emissions factors is incomplete and different acceptable measurement methods can produce materially different amounts.\"\n\nThe paragraph does not change the opinion. Other things do:\n\n| Situation | Effect on the report |\n|---|---|\n| Significant inherent limitation | Paragraph describing it; opinion unmodified |\n| Material misstatement | Qualified or adverse opinion |\n| Unable to obtain sufficient evidence | Qualified opinion or disclaimer |\n| Criteria available only to specified parties | Alert restricting use |\n\nBear's unmetered wells are a significant inherent limitation, disclosed in Note 2. The firm found no material misstatement and obtained the evidence it needed, and the criteria are published. So the report describes the limitation in a paragraph and gives an unmodified opinion.",
+      "followups": [
+        "Is the limitations paragraph required or optional?",
+        "Who is the responsible party for Bear's schedule?",
+        "How does a restricted-use alert get triggered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01183.mcq-explain-choices": 1,
+    "MCQ-AUD-01183.mcq-concept": 1,
+    "MCQ-AUD-01183.mcq-remember": 1
+  }
+}

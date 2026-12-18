@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01629",
+  "hash": "b9abba041143",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01629.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to discuss it as a known trend reasonably likely to affect results. MD&A is management's view of the company, and it looks forward as well as back, with emphasis on known trends, events, and uncertainties that are reasonably likely to affect the future.\n\n**Discuss it as a known trend.** This is the answer. Management knows the patent expires early in Year 3 and expects competition to reduce the product's revenue materially. That is a known trend or uncertainty reasonably likely to affect future results, so MD&A discusses it even though Year 2's sales grew 8%.\n\n**Discuss it as a critical accounting estimate.** Critical accounting estimates are estimates in the financial statements that involve a significant level of uncertainty and have had or are reasonably likely to have a material effect, such as a warranty liability for a new product. The expected loss of revenue is not an amount Panda estimates in its statements. It is a development MD&A explains as a trend.\n\n**Leave it out, since MD&A explains only results already reported.** This treats MD&A as a backward-looking summary. Its objective is to help investors understand financial condition and results, including what is reasonably likely to change them. A decline that has not happened yet but is expected is exactly what the emphasis on known trends is for.\n\n**Disclose it only among the risk factors.** Risk factors (Item 105) describe what makes an investment speculative or risky, and the patent expiration may well appear there too. But disclosure in one item does not satisfy another: Item 303 requires MD&A to discuss known trends that are reasonably likely to have a material effect.",
+      "followups": [
+        "What belongs in the liquidity and capital resources discussion?",
+        "Is GASB's MD&A the same as SEC MD&A?",
+        "What makes an accounting estimate critical?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01629.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the forward-looking side of MD&A (Regulation S-K Item 303). MD&A is management's explanation of the financial statements, written so investors can see the company through the eyes of management. Its objective is to give the information needed to understand the company's financial condition, changes in it, and results of operations, with emphasis on known trends, events, and uncertainties that are reasonably likely to affect the future.\n\nMD&A covers three areas:\n\n- **Liquidity and capital resources,** including material cash requirements.\n- **Results of operations,** including significant components of revenue and expense and the reasons for material changes.\n- **Critical accounting estimates,** the uncertain estimates that have had or are reasonably likely to have a material effect.\n\nHistorical results alone can mislead when management already knows something that will change them. Panda's product sold well in Year 2, but its patent expires early in Year 3, and management expects competition to cut the product's revenue materially. An investor reading only the Year 2 numbers would miss that. So Panda discusses the expected decline in MD&A as a known trend or uncertainty, even though Year 2's results do not show it yet.\n\nSee [MD&A (Item 303)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#mda-item-303).",
+      "followups": [
+        "Where are off-balance-sheet arrangements discussed in MD&A?",
+        "Does MD&A still include a contractual obligations table?",
+        "Which Regulation S-K item covers market risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01629.mcq-explain-choices": 1,
+    "MCQ-BAR-01629.mcq-concept": 1
+  }
+}

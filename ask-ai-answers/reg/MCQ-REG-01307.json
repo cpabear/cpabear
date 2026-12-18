@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01307",
+  "hash": "b8bc3b77e61a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01307.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. A partnership reports each partner's full share of ordinary business loss; the basis, at-risk, and passive activity limits depend on the partner's own situation and are applied on the partner's return.\n\n**$0.** This applies the passive activity loss rules inside the partnership. Whether Sarah materially participates, and whether she has passive income elsewhere, are facts about Sarah, not about Polar's business. She applies the passive rules on her own return, where they may well keep her from deducting the loss this year, but Polar still reports it.\n\n**$30,000.** This caps the loss at Sarah's amount at risk. The at-risk limit is an owner-level limit, computed from her own amount at risk, so it is applied on her return.\n\n**$40,000.** This caps the loss at Sarah's basis in her partnership interest. The basis limit is also an owner-level limit. Polar reports the full share, and Sarah limits her deduction to her basis on her own return.\n\n**$60,000.** This is the answer: 50% × $120,000. Polar reports Sarah's full distributive share, and the limits apply in order on her return: basis first, then at risk, then passive activity.\n\n| Limit | Applied by | Result for Sarah |\n|---|---|---|\n| Basis | Sarah | $40,000 allowed so far |\n| At risk | Sarah | $30,000 allowed so far |\n| Passive activity | Sarah | No passive income, so none deductible in 2026 |\n\nThe general split: a limit on the business's own deductions, such as the 50% limit on business meals or the disallowance of entertainment, is applied before ordinary business income is computed. A limit that depends on the owner is left to the owner, and the item passes through in full.",
+      "followups": [
+        "Which limits does the partnership apply on page 1?",
+        "Who makes the election out of bonus depreciation?",
+        "Do the §179 limits apply at both levels?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01307.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which limits a pass-through entity applies itself and which it leaves to the owners.\n\nThe idea: the owners report the income, but some limits are about the business and some are about the owner. A limit on what the business itself may deduct is built into the entity's own computation. A limit that depends on the owner's own facts, such as how much he has invested or whether he works in the business, can only be applied by the owner.\n\nThe rule: entity-level limits include the 50% limit on business meals, the disallowance of entertainment, and the limit on business interest expense, so page 1 already reflects them. Owner-level limits include the percentage-of-AGI limits on charitable contributions, the investment interest limit, and the basis, at-risk, passive activity, and excess business loss limits. The §179 limits apply at both levels. The entity passes owner-level items through in full for each owner to limit.\n\nApplied here: Polar has a $120,000 ordinary business loss, and Sarah's 50% share is $60,000. Her basis ($40,000), her amount at risk ($30,000), and her lack of participation and passive income are all her own facts. Polar reports $60,000 on her K-1, and Sarah works through the basis, at-risk, and passive limits on her own return.\n\nSee [Elections and limits: entity or owner](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#elections-and-limits-entity-or-owner).",
+      "followups": [
+        "Can a partner make his own depreciation elections?",
+        "Who chooses between deducting or crediting foreign taxes?",
+        "Where does the charitable contribution limit apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01307.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Sarah's share.** 50% × $120,000 = $60,000.\n2. **Sort the limits.** Basis, at risk, and passive activity all depend on Sarah's own facts, so they are owner-level limits.\n3. **Apply no owner-level limit on the K-1.** Polar reports the full $60,000 loss in box 1.\n4. **Leave the limits to Sarah.** On her return, basis allows $40,000, the at-risk limit then allows $30,000, and the passive rules allow none of it without passive income.\n\nPolar reports $60,000. On the exam, ask whose facts a limit depends on: the business's or the owner's.",
+      "followups": [
+        "Is the 50% meals limit applied on Sarah's return?",
+        "Would the answer change if Sarah materially participated?",
+        "Who applies the business interest expense limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01307.mcq-explain-choices": 1,
+    "MCQ-REG-01307.mcq-concept": 1,
+    "MCQ-REG-01307.mcq-steps": 1
+  }
+}

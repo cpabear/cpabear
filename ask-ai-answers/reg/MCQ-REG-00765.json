@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00765",
+  "hash": "63acc13166d2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00765.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $40,000. Dana and Lee transfer property for stock and together own 100% of Sun Bear immediately afterward, so Section 351 applies and no gain is recognized. Dana's stock takes the $40,000 basis of the land she gave up, and Sun Bear takes the land at Dana's $40,000 carryover basis.\n\n**$40,000; $40,000.** This is the answer. With no boot, Dana's stock basis equals her basis in the land, and the corporation's basis in the land carries over from her.\n\n**$40,000; $100,000.** This gives Sun Bear a fair market value basis in the land. In a Section 351 exchange, the corporation takes the transferor's basis, so Dana's $60,000 of untaxed appreciation stays in the land.\n\n**$100,000; $40,000.** This gives Dana a fair market value basis in her stock. Because she recognizes no gain, her stock basis is the basis of the land she transferred, not its value.\n\n**$100,000; $100,000.** This treats the exchange as taxable, as if Dana recognized $60,000 of gain and both she and Sun Bear stepped up to value. Dana and Lee together control Sun Bear (at least 80%) immediately after the transfer, so Section 351 defers the gain.\n\nLee's transfer of equipment is not asked about, but it is what makes the control test work: the transferors are counted together. Lee's stock and Sun Bear's equipment each take his $90,000 basis.",
+      "followups": [
+        "Why does Lee's transfer matter to Dana's result?",
+        "What if Dana and Lee together owned only 70%?",
+        "What happens if Sun Bear later sells the land for $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00765.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the tax-free formation of a corporation under Section 351.\n\nThe idea: when people move property into a corporation they control, they have only changed the form of their investment, so the tax law defers any gain or loss. The rule: when one or more persons transfer property to a corporation for its stock and together control it (own at least 80%) immediately afterward, no gain or loss is generally recognized.\n\nThe deferral is preserved through basis, twice:\n\n| Who | Basis |\n|---|---|\n| Shareholder's stock | The basis of the property transferred, adjusted for any boot |\n| Corporation's property | The transferor's basis carries over |\n\nDana and Lee together own 100% of Sun Bear, so both transfers qualify. Neither receives any other property, and Sun Bear assumes no liabilities, so there is no boot.\n\n| Item | Dana | Lee |\n|---|---:|---:|\n| Basis of property transferred | $40,000 | $90,000 |\n| Stock basis | 40,000 | 90,000 |\n| Sun Bear's basis in the property | 40,000 | 90,000 |\n\nDana's $60,000 of untaxed appreciation ($100,000 - $40,000) now sits in two places: in her stock and in Sun Bear's land. Either will be taxed when sold. So Dana's stock basis is $40,000, and Sun Bear's basis in the land is $40,000. See [Formation](/reg/taxation-of-entities/c-corporation#formation).",
+      "followups": [
+        "What does \"control\" mean for Section 351?",
+        "Why does the deferred gain show up twice?",
+        "Does Lee recognize the $10,000 of appreciation on his equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00765.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for control.** Dana and Lee transfer property for stock and together own 100% of Sun Bear immediately afterward, at least 80%, so Section 351 applies.\n2. **Check for boot.** Neither receives any other property, and Sun Bear assumes no liabilities, so there is no boot and no gain is recognized.\n3. **Find Dana's stock basis.** It equals the basis of the property she transferred: $40,000.\n4. **Find Sun Bear's basis in the land.** It carries over from Dana: $40,000.\n5. **Answer in the order asked.** Dana's stock, then Sun Bear's land: $40,000; $40,000.\n\nThe land's $100,000 value and the 50-share split do not enter the basis computation. Values matter only in deciding what each transferor receives, not what the basis is.\n\nOn the exam, when no boot is received, both bases in a Section 351 exchange are the transferor's old basis.",
+      "followups": [
+        "What would Lee's stock basis be?",
+        "What is Sun Bear's basis in the equipment?",
+        "What is Dana's deferred gain on the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00765.mcq-explain-choices": 1,
+    "MCQ-REG-00765.mcq-concept": 1,
+    "MCQ-REG-00765.mcq-steps": 1
+  }
+}

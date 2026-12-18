@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01046",
+  "hash": "aa74809c6ab2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01046.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is spoofing; authentication. The payment system believes any sender that claims to be the ERP system, so the threat is someone pretending to be that system, and the missing check is authentication.\n\n**Tampering; integrity.** Tampering is changing data or code without authorization, and it defeats integrity. A fraudulent batch would change what gets paid, which makes this tempting. But the weakness the team found is not that existing data can be altered; it is that the system never checks who is sending a batch. The mistake is naming the threat by its result instead of by the weakness it exploits.\n\n**Spoofing; integrity.** The category is right, but the property is not. Integrity is what tampering defeats. Spoofing, pretending to be another user or system, defeats authentication.\n\n**Spoofing; authentication.** This is the answer. Any computer on Panda's network can label a batch as coming from the ERP system and be believed. Pretending to be another system is spoofing, and the property it defeats is authentication, which would make the ERP system prove its identity before the payment system accepts its batches.\n\n**Elevation of privilege; authorization.** Elevation of privilege is a user gaining rights that were never granted, and it defeats authorization. That assumes the system knows who the user is and fails to check what the user may do. Here the system never establishes who the sender is at all.\n\nThe facts about encryption and logging rule out two other categories: encryption answers information disclosure, and logging answers repudiation. Neither helps when the system cannot tell a real sender from a fake one.",
+      "followups": [
+        "How do authentication and authorization differ?",
+        "What controls answer a repudiation threat?",
+        "What four questions does threat modeling answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01046.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests STRIDE, a threat modeling method, and the link between each STRIDE category and the security property it defeats.\n\nThe idea: threat modeling is a structured way to find and address the threats to a system, ideally while it is being designed. STRIDE gives the team six categories to check, and each is the opposite of a security property, which makes them easier to tell apart.\n\nThe rule:\n\n| STRIDE category | What it is | Property it defeats |\n|---|---|---|\n| Spoofing | Pretending to be another user or system | Authentication |\n| Tampering | Changing data or code without authorization | Integrity |\n| Repudiation | Denying an action the system cannot disprove | Non-repudiation |\n| Information disclosure | Exposing data | Confidentiality |\n| Denial of service | Making a system unavailable | Availability |\n| Elevation of privilege | Gaining rights never granted | Authorization |\n\nApplied to Panda: the new payment system accepts a batch from any computer on the network that labels it as coming from the ERP system, without verifying the sender. Anything that makes that claim is believed, so the threat is someone pretending to be the ERP system: spoofing. The property that should have stopped it is authentication between the two systems. Panda's encryption answers information disclosure and its logging answers repudiation, but neither tells a real sender from a fake one. Finding this during design, before the system pays anything, is what threat modeling is for.\n\nSee [Threat Modeling and the Threat Landscape](/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape).",
+      "followups": [
+        "How does PASTA differ from STRIDE?",
+        "What is an attack tree?",
+        "What new threats come with adopting AI tools?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01046.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "STRIDE is its own memory aid: **S**poofing, **T**ampering, **R**epudiation, **I**nformation disclosure, **D**enial of service, **E**levation of privilege. To match each to the property it defeats, pair it with what the culprit would say:\n\n- **Spoofing:** \"I'm someone else.\" (authentication)\n- **Tampering:** \"I changed it quietly.\" (integrity)\n- **Repudiation:** \"It wasn't me.\" (non-repudiation)\n- **Information disclosure:** \"I saw what I shouldn't have.\" (confidentiality)\n- **Denial of service:** \"No one can get in.\" (availability)\n- **Elevation of privilege:** \"I can do more than I'm allowed.\" (authorization)\n\nThe unverified sender says \"I'm the ERP system,\" which is \"I'm someone else\": spoofing, which defeats authentication.\n\nThe trap is elevation of privilege. A spoofer lies about who it is; an elevator is known to the system and gets more rights than it was granted.",
+      "followups": [
+        "Which STRIDE category does an audit log answer?",
+        "How does tampering differ from spoofing?",
+        "What does elevation of privilege look like in practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01046.mcq-explain-choices": 1,
+    "MCQ-ISC-01046.mcq-concept": 1,
+    "MCQ-ISC-01046.mcq-remember": 1
+  }
+}

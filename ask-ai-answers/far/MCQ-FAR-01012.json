@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01012",
+  "hash": "5a058849f6e0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01012.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $83,000. Comprehensive income is the change in equity from nonowner sources, so it equals net income plus other comprehensive income and leaves out every transaction with owners.\n\n**$58,000.** This subtracts the $25,000 of dividends from $83,000. Dividends are distributions to owners. They reduce equity, but outside comprehensive income.\n\n**$83,000.** This is the answer: $90,000 of net income, less the $15,000 unrealized loss on AFS debt securities, plus the $8,000 foreign currency translation gain. Both of those are other comprehensive income items, for a net OCI loss of $7,000.\n\n**$90,000.** This stops at net income. Comprehensive income is broader: it also picks up OCI items such as unrealized gains and losses on AFS debt securities and translation adjustments.\n\n**$108,000.** This is the total change in equity: $83,000 + $50,000 - $25,000. It wrongly includes the stock issued, an investment by owners, and the dividends, a distribution to owners.\n\n| Change in equity | Amount | In comprehensive income? |\n|---|---:|---|\n| Net income | $90,000 | Yes |\n| Unrealized loss on AFS debt securities | (15,000) | Yes, OCI |\n| Translation gain | 8,000 | Yes, OCI |\n| Stock issued | 50,000 | No, investment by owners |\n| Dividends declared | (25,000) | No, distribution to owners |\n| Total change in equity | $108,000 | |",
+      "followups": [
+        "What are other examples of OCI items?",
+        "Is a treasury stock purchase part of comprehensive income?",
+        "How does comprehensive income differ from net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01012.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Equity can change for only two kinds of reasons. Either owners put resources in or take them out, or the business itself gains or loses net assets. Comprehensive income measures the second kind.\n\nThe rule: comprehensive income is the change in equity during a period from nonowner sources. It includes net income plus other comprehensive income (OCI) items, such as unrealized gains and losses on available-for-sale debt securities, foreign currency translation adjustments, and pension adjustments. Investments by owners increase equity and distributions to owners, such as dividends and treasury stock purchases, decrease it, but neither is part of comprehensive income. Together, comprehensive income and the owner transactions account for every change in equity.\n\nApplied here: Grizzly's net income is $90,000. Its OCI items are the $15,000 unrealized loss on AFS debt securities and the $8,000 translation gain, a net OCI loss of $7,000. Comprehensive income is $90,000 - $7,000 = $83,000. The $50,000 of stock issued and the $25,000 of dividends are transactions with owners. Adding them gives the full $108,000 change in equity, but they stay out of comprehensive income.\n\nSee [Other Elements](/far/introduction-and-conceptual-framework/conceptual-framework#other-elements).",
+      "followups": [
+        "Where does accumulated OCI appear in the balance sheet?",
+        "How do I find comprehensive income from beginning and ending equity?",
+        "Are pension adjustments part of comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01012.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $90,000.\n2. **Find the OCI items.** The unrealized loss on AFS debt securities (-$15,000) and the translation gain (+$8,000): net OCI = -$7,000.\n3. **Add OCI to net income.** $90,000 - $7,000 = $83,000.\n4. **Exclude owner transactions.** The $50,000 of stock issued and the $25,000 of dividends change equity, but they come from owners, not from nonowner sources.\n\nComprehensive income is $83,000. Exam habit: sort each change in equity into owner or nonowner first, and put only the nonowner changes into comprehensive income.",
+      "followups": [
+        "What if Grizzly had also bought treasury stock?",
+        "What is Grizzly's total change in equity for Year 2?",
+        "Does it matter whether the dividends were paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01012.mcq-explain-choices": 1,
+    "MCQ-FAR-01012.mcq-concept": 1,
+    "MCQ-FAR-01012.mcq-steps": 1
+  }
+}

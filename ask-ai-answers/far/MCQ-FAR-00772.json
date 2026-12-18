@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00772",
+  "hash": "9ca44aa1faf9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00772.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $185,941. The pledge's carrying amount grows by a year of accretion and falls by the installment collected, which leaves the present value of the two installments still due.\n\n**$172,325.** This subtracts the $100,000 collected from the original present value of $272,325 but records no accretion. As the payment dates approach, the discount unwinds by 5% of the carrying amount: $272,325 × 5% = $13,616 in Year 2.\n\n**$177,087.** This discounts the two remaining installments for two and three years, as on the date of the promise: $100,000 × (0.907029 + 0.863838) = $177,087. At December 31, Year 2, a year has passed, so they are due in one and two years.\n\n**$185,941.** This is the answer. The original present value is $100,000 × (0.952381 + 0.907029 + 0.863838) = $272,325. Add $13,616 of accretion and subtract the $100,000 collected: $272,325 + $13,616 - $100,000 = $185,941. That equals the remaining installments discounted for one and two years: $100,000 × (0.952381 + 0.907029) = $185,941.\n\n**$200,000.** This is the face amount of the two remaining installments. A multi-year pledge is carried at present value, and $200,000 - $185,941 = $14,059 of discount remains.\n\nThe $13,616 of accretion is contribution revenue with donor restrictions, the class of the original literacy pledge, not interest income.",
+      "followups": [
+        "Why is the accretion contribution revenue rather than interest?",
+        "How much accretion will Bruin report in Year 3?",
+        "How would the pledge be split in a classified statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00772.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a multi-year pledge is carried after the year it is recorded.\n\nIn plain English, a pledge recorded at present value moves toward its face amount as the payment dates get closer, and it drops each time the donor pays. At any balance sheet date, the carrying amount is simply the present value of the installments still to come.\n\nThe rules:\n\n- The pledge is first measured at the present value of the cash the NFP expects to receive.\n- Each year, the discount is accreted with the interest method, the rate times the carrying amount, and the increase is contribution revenue in the pledge's original class.\n- Collections reduce the receivable.\n\n| Pledge, Year 2 | Amount |\n|---|---:|\n| Carrying amount, December 31, Year 1 | $272,325 |\n| Accretion: $272,325 × 5% | 13,616 |\n| Installment collected | (100,000) |\n| Carrying amount, December 31, Year 2 | $185,941 |\n\n```journal\nDec 31, Year 2\nDr. Discount on pledges receivable[ca] 13,616\nCr. Contributions with donor restrictions[r] 13,616\n```\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 100,000\nCr. Pledges receivable[a] 100,000\n```\n\nThe roll-forward and a fresh present value of the remaining installments give the same $185,941, which is a useful check. See [Checks and Common Traps](/far/specialized-reporting/nfp-statement-of-financial-position#checks-and-common-traps).",
+      "followups": [
+        "What is the remaining discount at December 31, Year 2?",
+        "Which class holds the $13,616 of accretion?",
+        "What if Bruin expected to collect only 95%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00772.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the pledge when made.** $100,000 × (0.952381 + 0.907029 + 0.863838) = $100,000 × 2.723248 = $272,325.\n2. **Accrete the discount for Year 2.** $272,325 × 5% = $13,616.\n3. **Subtract the installment collected.** Kodiak paid $100,000 on December 31, Year 2.\n4. **Find the carrying amount.** $272,325 + $13,616 - $100,000 = $185,941.\n5. **Check it.** Two installments remain, due in one and two years: $100,000 × (0.952381 + 0.907029) = $185,941.\n\nPledges receivable, net, is $185,941.\n\nOn the exam, when a question gives several factors, the check in step 5 is quick and catches both a missing accretion and a factor for the wrong number of periods.",
+      "followups": [
+        "What entry records the Year 2 accretion?",
+        "What would the carrying amount be at December 31, Year 3?",
+        "Where is the discount shown on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00772.mcq-explain-choices": 1,
+    "MCQ-FAR-00772.mcq-concept": 1,
+    "MCQ-FAR-00772.mcq-steps": 1
+  }
+}

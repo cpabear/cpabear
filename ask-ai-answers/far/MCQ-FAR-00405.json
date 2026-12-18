@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00405",
+  "hash": "66d904eafdcf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00405.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $36,000. Premiums inventory is the mugs Panda bought and still has; the estimated premium liability is the cost of mugs customers are still expected to claim. One is an asset and the other a liability, and they are measured separately.\n\nThe counts first. Panda expects 240,000 × 50% ÷ 4 = 30,000 mugs to be claimed. Customers returned 72,000 labels, earning 72,000 ÷ 4 = 18,000 mugs, all sent. So 30,000 - 18,000 = 12,000 mugs are still to be claimed. Panda bought 20,000 mugs, so 20,000 - 18,000 = 2,000 are on hand.\n\n**$6,000; $30,000.** This gets inventory right but accrues only for the 10,000 expected mugs Panda has not yet bought (30,000 - 20,000), at $3 each. The liability covers all 12,000 mugs still to be claimed, whether or not they are already in the warehouse; the 2,000 on hand are a separate asset.\n\n**$6,000; $36,000.** This is the answer: 2,000 × $3 = $6,000 of inventory, and 12,000 × $3 = $36,000 of liability.\n\n**$6,000; $90,000.** This accrues the cost of all 30,000 mugs expected: 30,000 × $3. That is Panda's premium expense for Year 1. The 18,000 mugs already sent are no longer owed.\n\n**$60,000; $36,000.** This leaves inventory at the cost of all 20,000 mugs bought: 20,000 × $3. The 18,000 mugs sent left inventory and were charged to premium expense.",
+      "followups": [
+        "What is Panda's Year 1 premium expense?",
+        "What entries record buying and sending the mugs?",
+        "Can the mugs on hand offset the liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00405.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cost-accrual approach to premiums when the company buys premiums ahead of claims, so both an asset and a liability appear on the balance sheet.\n\nUnder this approach, the company estimates how many premiums will be claimed and accrues their full cost in the period of the sale. Three things happen during the year: buying premiums adds to premiums inventory, an asset; sending premiums moves their cost from inventory to premium expense; and at year-end, the cost of premiums still expected to be claimed is accrued as premium expense and an estimated premium liability.\n\nFor Panda, at $3 a mug, the 20,000 mugs bought:\n\n```journal\nYear 1\nDr. Premiums inventory[a] 60,000\nCr. Cash[a] 60,000\n```\n\nThe 18,000 mugs sent (72,000 labels ÷ 4):\n\n```journal\nYear 1\nDr. Premium expense[x] 54,000\nCr. Premiums inventory[a] 54,000\n```\n\nThe 12,000 mugs still expected (30,000 expected, from 240,000 × 50% ÷ 4, less 18,000 sent):\n\n```journal\nDec 31, Year 1\nDr. Premium expense[x] 36,000\nCr. Estimated premium liability[l] 36,000\n```\n\nPremiums inventory ends at $60,000 - $54,000 = $6,000, and the liability is $36,000. Total premium expense is $54,000 + $36,000 = $90,000, the full cost of the 30,000 mugs expected. The inventory and the liability are reported separately, not netted, so the answer is $6,000; $36,000. See [Premium Offers](/far/liabilities/commitments-and-warranties#premium-offers).",
+      "followups": [
+        "Why aren't the mugs on hand netted against the liability?",
+        "What if customers paid $1 with their labels?",
+        "How would ASC 606's material right approach differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00405.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Mugs expected to be claimed.** 240,000 × 50% = 120,000 labels; 120,000 ÷ 4 = 30,000 mugs.\n2. **Mugs already sent.** 72,000 labels ÷ 4 = 18,000, matching the 18,000 sent.\n3. **Mugs still to be claimed.** 30,000 - 18,000 = 12,000.\n4. **Estimated premium liability.** 12,000 × $3 = $36,000.\n5. **Mugs on hand.** 20,000 bought - 18,000 sent = 2,000.\n6. **Premiums inventory.** 2,000 × $3 = $6,000.\n7. **Answer in the order asked.** Inventory, then liability: $6,000; $36,000.\n\nAs a check, premium expense is 30,000 × $3 = $90,000: $54,000 for mugs sent plus $36,000 accrued.\n\nOn the exam, compute the liability from expected claims and the inventory from purchases. The two counts never mix.",
+      "followups": [
+        "What if Panda expected 60% of labels back?",
+        "How is the purchase of mugs recorded?",
+        "What premium expense does Panda report for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00405.mcq-explain-choices": 1,
+    "MCQ-FAR-00405.mcq-concept": 1,
+    "MCQ-FAR-00405.mcq-steps": 1
+  }
+}

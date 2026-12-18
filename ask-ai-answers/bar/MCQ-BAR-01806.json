@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01806",
+  "hash": "ab86244709a5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01806.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $85,000. Under GASB, bond issuance costs are expensed when incurred, with one exception: prepaid bond insurance, which is an asset.\n\n**$0.** This defers all of the costs and amortizes them over the life of the bonds. Because the bonds were issued on the last day of the year, no amortization would fall in Year 1. That is how FASB treats a business's debt issuance costs, but GASB requires governments to expense issuance costs, other than prepaid insurance, when incurred.\n\n**$85,000.** This is the answer: underwriting fees of $60,000 plus legal fees of $25,000. Both are issuance costs, so both are expensed in Year 1.\n\n**$125,000.** This expenses the $40,000 of prepaid bond insurance too. The insurance covers the bonds' payments over their whole life, so it is reported as an asset and expensed over the life of the debt.\n\n**$135,000.** This treats the $50,000 discount ($5,000,000 × 1%) as an issuance cost alongside the three payments. The discount is not a cost paid to anyone: it is the difference between face and proceeds, reported with the bonds and amortized as additional interest expense over their life, starting in Year 2.\n\n| Item | Amount | Government-wide treatment |\n|---|--:|---|\n| Underwriting fees | $60,000 | Expense in Year 1 |\n| Legal fees | 25,000 | Expense in Year 1 |\n| Prepaid bond insurance | 40,000 | Asset, expensed over the bonds' life |\n| Discount | 50,000 | Reduces the bonds' carrying amount; amortized to interest expense |\n\nThis is the government-wide rule. In a governmental fund, issuance costs are expenditures and the discount is an other financing use.",
+      "followups": [
+        "How would the capital projects fund record these costs?",
+        "How is the discount amortized after Year 1?",
+        "What if the bonds were issued at a premium instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01806.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the government-wide statements treat the costs of issuing bonds. Issuing debt costs money: underwriters, lawyers, and sometimes an insurer that guarantees the payments. The question is whether these costs are expenses now or assets spread over the bonds' life.\n\nThe rule under GASB: bond issuance costs are expensed when incurred, except prepaid insurance, which is reported as an asset and expensed over the life of the bonds. A discount or premium is not an issuance cost at all. It is reported with the bonds and amortized as an adjustment to interest expense, by the effective interest method, or straight-line when the results are not materially different.\n\nApplied to Bear City: the underwriting fees ($60,000) and legal fees ($25,000) are expensed in Year 1, for $85,000. The $40,000 of insurance is an asset. The $50,000 discount reduces the bonds' carrying amount to $4,950,000 and becomes interest expense over the next 10 years.\n\nThis differs from FASB, under which a business amortizes debt issuance costs into interest expense over the term of the debt. See [Bonds: Government-Wide Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#bonds-government-wide-entries).",
+      "followups": [
+        "How is the discount shown on the statement of net position?",
+        "When may Bear use straight-line amortization?",
+        "Would an enterprise fund expense these costs the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01806.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the costs paid to issue the bonds.** Underwriting fees $60,000, legal fees $25,000, prepaid bond insurance $40,000.\n2. **Expense the issuance costs other than insurance.** $60,000 + $25,000 = $85,000, all in Year 1.\n3. **Set aside the prepaid insurance.** The $40,000 is an asset, expensed over the 10-year life of the bonds. None falls in Year 1, because the bonds were issued on December 31.\n4. **Keep the discount separate.** $5,000,000 × 1% = $50,000, reported with the bonds (carrying amount $4,950,000) and amortized as interest expense from Year 2.\n\nExpense for issuance costs is $85,000. On the exam, sort every amount into issuance cost, insurance, or discount and premium before adding.",
+      "followups": [
+        "What entry records the bond issue government-wide?",
+        "How does the discount change the carrying amount over time?",
+        "Would an enterprise fund treat these costs the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01806.mcq-explain-choices": 1,
+    "MCQ-BAR-01806.mcq-concept": 1,
+    "MCQ-BAR-01806.mcq-steps": 1
+  }
+}

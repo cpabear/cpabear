@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00147",
+  "hash": "72759584cd92",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00147.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. An installment sale of the entire interest to an unrelated party is a qualifying disposition, but the suspended losses are released year by year in the ratio of the gain recognized to the gross profit: $60,000 × $25,000 ÷ $100,000 = $15,000.\n\n**$15,000.** This is the answer. Ellery recognizes $25,000 of the $100,000 gross profit in 2026, which is 25%, so 25% of the $60,000 is released.\n\n**$25,000.** This releases an amount equal to the gain recognized in 2026. The release applies the ratio of the gain recognized to the gross profit to the suspended losses; it does not follow the dollar amount of gain.\n\n**$45,000.** This is the share that stays suspended: $60,000 - $15,000. The 25% of the gross profit recognized in 2026 releases 25% of the losses, and the other 75% waits for later payments.\n\n**$60,000.** This releases all the losses, as in a sale for cash. On an installment sale, they are released as the gain is recognized, over the four years of payments.",
+      "followups": [
+        "What if Ellery recognized $40,000 of gain in 2026?",
+        "Would a sale to Ellery's daughter release anything?",
+        "How do the released losses offset Ellery's income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00147.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an installment sale releases suspended passive losses.\n\nIn plain English, a fully taxable sale of a whole interest to an unrelated buyer normally frees all the suspended losses at once, because the investment is over. An installment sale spreads the gain over the years the payments come in, so the release of the losses is spread the same way. Losses and gain come out in step.\n\nThe rule: on an installment sale of the entire interest to an unrelated party, suspended losses are released each year in proportion to the gain recognized that year, using the ratio of the year's recognized gain to the total gross profit.\n\n| Ellery, 2026 | Amount |\n|---|---:|\n| Gain recognized | $25,000 |\n| Gross profit | $100,000 |\n| Ratio | 25% |\n| Suspended losses | $60,000 |\n| Released: 25% × $60,000 | $15,000 |\n| Still suspended | $45,000 |\n\nThe other $45,000 is released in later years as the payments bring in the remaining $75,000 of gain. Released losses are then used like any released loss: first against passive income, including the gain on the sale, and the rest against any income. See [Disposition of a Passive Activity](/tcp/passive-activity-and-at-risk-loss-limitations/#disposition-of-a-passive-activity).",
+      "followups": [
+        "How much is released over the four years in total?",
+        "What if the buyer were Ellery's brother?",
+        "How does death release suspended losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00147.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm a qualifying disposition.** Entire interest, unrelated buyer, reported on the installment method: the losses are released as the gain is recognized.\n2. **Compute the ratio.** Gain recognized in 2026 ÷ gross profit: $25,000 ÷ $100,000 = 25%.\n3. **Apply it to the suspended losses.** 25% × $60,000 = $15,000 released in 2026.\n4. **Carry the rest.** $60,000 - $15,000 = $45,000, released as the remaining $75,000 of gain is recognized.\n5. **Check the whole sale.** Over the four years the recognized gain adds up to the $100,000 gross profit, so the ratios add up to 100% and all $60,000 is released by the last payment.\n\nAnswer: $15,000.\n\nOn the exam, apply the ratio to the losses, not the gain. When the gross profit and the suspended losses differ, as here, a choice equal to the year's gain is the trap.",
+      "followups": [
+        "How much is released if $50,000 of gain is recognized in 2027?",
+        "Does the released $15,000 offset the $25,000 gain first?",
+        "What if Ellery sold only half the interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00147.mcq-explain-choices": 1,
+    "MCQ-TCP-00147.mcq-concept": 1,
+    "MCQ-TCP-00147.mcq-steps": 1
+  }
+}

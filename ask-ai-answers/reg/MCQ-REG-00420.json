@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00420",
+  "hash": "d66012813dcf",
+  "answers": [
+    {
+      "id": "MCQ-REG-00420.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000: the $15,000 of punitive damages, plus the $5,000 of the medical reimbursement that Uma deducted in 2025. The rest of the compensatory damages is excluded.\n\n**$5,000.** This gets the medical recovery right but leaves out the punitive damages. Punitive damages are always taxable, even when the lawsuit is about a physical injury.\n\n**$15,000.** This excludes all of the compensatory damages. They are excluded under §104(a)(2), except to the extent they reimburse medical expenses deducted in an earlier year. That part is income under the tax benefit rule.\n\n**$20,000.** This is the answer. $15,000 + $5,000 = $20,000. Uma's 2025 itemized deductions exceeded her standard deduction by more than $20,000, so the whole $5,000 medical deduction reduced her tax.\n\n**$26,000.** This includes the whole $11,000 of reimbursed medical expenses: $15,000 + $11,000. Only $5,000 was deducted: $11,000 - 7.5% × $80,000 = $11,000 - $6,000 = $5,000. The $6,000 below the floor never reduced her tax, so its recovery is not income.",
+      "followups": [
+        "What if Uma had taken the standard deduction in 2025?",
+        "What if her itemized excess had been only $3,000?",
+        "Are emotional distress damages from the accident excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00420.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: the exclusion for physical injury damages and the tax benefit rule.\n\n**Physical injury damages.** Compensatory damages for a personal physical injury are excluded under §104(a)(2). Punitive damages are not; they are always taxable.\n\n**The tax benefit rule (§111).** Recovering an amount deducted in an earlier year is income to the extent the earlier deduction reduced tax. Here it overrides the physical injury exclusion: if part of the settlement reimburses medical expenses Uma already deducted, excluding that part too would give her two tax benefits for the same expense.\n\n| Part of the settlement | Treatment | Included |\n|---|---|---:|\n| Compensatory damages other than the medical reimbursement | Excluded | $0 |\n| Reimbursement of the $6,000 below the 7.5% floor | Never deducted, so excluded | 0 |\n| Reimbursement of the $5,000 deducted in 2025 | Income under the tax benefit rule | 5,000 |\n| Punitive damages | Always taxable | 15,000 |\n| Total | | $20,000 |\n\nHer 2025 deduction was $11,000 - 7.5% × $80,000 = $5,000, and because her itemized deductions exceeded the standard deduction by more than $20,000, all $5,000 reduced her tax. So Uma includes $20,000. See [The Tax Benefit Rule](/reg/taxation-of-individuals/gross-income#the-tax-benefit-rule).",
+      "followups": [
+        "How does the tax benefit rule apply to state tax refunds?",
+        "Why are punitive damages never excluded?",
+        "What if Uma's 2025 AGI had been $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00420.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the settlement.** $80,000 of compensatory damages (including the $11,000 medical reimbursement) and $15,000 of punitive damages.\n2. **Punitive damages.** Always taxable: $15,000.\n3. **Find how much medical expense was deducted in 2025.** Floor: 7.5% × $80,000 = $6,000. Deducted: $11,000 - $6,000 = $5,000.\n4. **Apply the tax benefit rule.** Her itemized deductions exceeded the standard deduction by more than $20,000, so all $5,000 reduced her tax. Include $5,000.\n5. **Exclude the rest of the compensatory damages.** $80,000 - $5,000 = $75,000 is excluded under §104(a)(2).\n6. **Add.** $15,000 + $5,000 = $20,000.\n\nOn the exam, when damages reimburse an expense, check whether that expense was deducted in an earlier year.",
+      "followups": [
+        "What if Uma's 2025 medical expenses had been $8,000?",
+        "What if there had been no punitive damages?",
+        "In which year does Uma report the $5,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00420.mcq-explain-choices": 1,
+    "MCQ-REG-00420.mcq-concept": 1,
+    "MCQ-REG-00420.mcq-steps": 1
+  }
+}

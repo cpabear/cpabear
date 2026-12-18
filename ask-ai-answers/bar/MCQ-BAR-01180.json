@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01180",
+  "hash": "797e59010484",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01180.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as neither a receivable nor revenue. Raising $500,000 from other donors is a contingency, an eligibility requirement of a voluntary nonexchange transaction, and until Bear City meets it, the city has no asset and no revenue.\n\n**As a receivable and a deferred inflow of $1,000,000.** This treats the matching requirement as a time requirement. A deferred inflow is used only when the passage of time is all that is missing. Here the city must still act, by raising the rest of the $500,000, so it has no receivable yet.\n\n**As a receivable and revenue of $600,000.** This recognizes the promise in proportion to the matching gifts raised so far: $300,000 ÷ $500,000 × $1,000,000 = $600,000. The foundation pays nothing until the full $500,000 is raised, so no part of the contingency has been met. Here the condition is all or nothing.\n\n**As neither a receivable nor revenue.** This is the answer. A voluntary nonexchange transaction produces an asset when all eligibility requirements are met or cash is received, whichever is first. Neither has happened: the city has raised only $300,000 of the $500,000, and the foundation has paid nothing.\n\n**As revenue of $1,000,000, with restricted net position.** This treats the matching requirement as a purpose restriction. Using the money for a library is a purpose restriction, which affects only how net position is classified. Raising $500,000 first is a contingency, which delays recognition.",
+      "followups": [
+        "What changes once the city raises the full $500,000?",
+        "What if the foundation paid the $1,000,000 in advance?",
+        "Does the library purpose ever delay the revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01180.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between an eligibility requirement and a purpose restriction in a voluntary nonexchange transaction.\n\nA private donation is a voluntary nonexchange transaction. The government recognizes the asset when all eligibility requirements are met or cash is received, whichever comes first, and the revenue when all eligibility requirements are met. There are four eligibility requirements: required characteristics of recipients, time requirements, reimbursements, and, for voluntary transactions only, **contingencies**, under which the provider gives the resources only after the recipient takes a specified action.\n\nA purpose restriction is different. It says what the money must be spent on. It does not delay revenue; it shows up as restricted net position.\n\n| Term of the promise | Kind | Effect |\n|---|---|---|\n| Raise $500,000 from other donors first | Contingency (an eligibility requirement) | No receivable or revenue until met |\n| Use the money for a library | Purpose restriction | Restricted net position once recognized |\n\nAt the end of fiscal Year 2, Bear City has raised $300,000, not the $500,000 required, and the foundation has paid nothing. With an eligibility requirement unmet and no cash received, the city reports neither a receivable nor revenue. When it reaches $500,000, it will recognize a $1,000,000 receivable and revenue, with the library purpose shown as restricted net position. See [Recognition on the Accrual Basis](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#recognition-on-the-accrual-basis).",
+      "followups": [
+        "Could a state-mandated program ever have a contingency?",
+        "What if the gift could be spent only in Year 5?",
+        "Is the $300,000 already raised recognized as revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01180.mcq-explain-choices": 1,
+    "MCQ-BAR-01180.mcq-concept": 1,
+    "MCQ-BAR-01180.mcq-remember": 1
+  }
+}

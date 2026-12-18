@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00947",
+  "hash": "c37b36ccbd41",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00947.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,000. With every line of each rollforward known except the disposal, solve each one for what the machine took out with it.\n\n**$0.** This leaves the $30,000 transfer out of the cost rollforward: $480,000 + $90,000 - $530,000 = $40,000 of cost removed. With $22,000 of accumulated depreciation, book value would be $18,000, and the $41,000 sale would show a $23,000 gain, not a loss. The transfer added to equipment, so the machine removed must have cost $70,000.\n\n**$3,000.** This uses the $26,000 increase in accumulated depreciation ($236,000 - $210,000) as the amount removed for the machine, for a book value of $44,000. But depreciation added $48,000 during the year, so the machine took $210,000 + $48,000 - $236,000 = $22,000 out with it.\n\n**$7,000.** This is the answer. Cost removed is $480,000 + $90,000 + $30,000 - $530,000 = $70,000. Accumulated depreciation removed is $210,000 + $48,000 - $236,000 = $22,000. Book value is $70,000 - $22,000 = $48,000, and the $41,000 sale produces a $7,000 loss.\n\n**$29,000.** This compares the proceeds with the machine's cost, $70,000 - $41,000, and ignores its accumulated depreciation. A gain or loss is measured against book value.",
+      "followups": [
+        "What journal entry records this sale?",
+        "Why does the CIP transfer count as an addition?",
+        "How would a second disposal change this method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00947.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rollforward identity used in reverse: beginning balance, plus increases, less decreases, equals ending balance. When every line but one is known, the missing line can be solved for.\n\nProperty, plant, and equipment has two rollforwards, and a disposal shows up in both:\n\n| | Cost | Accumulated depreciation |\n|---|---:|---:|\n| Beginning | $480,000 | $210,000 |\n| Purchases | 90,000 | |\n| Transfer from construction in progress | 30,000 | |\n| Depreciation | | 48,000 |\n| Disposal (solved for) | (70,000) | (22,000) |\n| Ending | $530,000 | $236,000 |\n\nThe transfer is an increase in equipment, so it belongs in the cost rollforward with the purchases. Depreciation is the only increase in accumulated depreciation, so the disposal is what depreciation added that the ending balance does not show.\n\nThe machine's book value is $70,000 - $22,000 = $48,000, and selling it for $41,000 gives a $7,000 loss.\n\nIn a real reconciliation, the chapter warns, a rollforward line is sourced from a document, never solved for: a solved-for line agrees by construction and proves nothing. On the exam, though, solving for the missing line is exactly how a question like this is answered. See [Corrected Rollforward and Entries](/far/accounting-basics/reconciling-inventory-ppe-and-payables#corrected-rollforward-and-entries).",
+      "followups": [
+        "Why shouldn't a real rollforward line be solved for?",
+        "How does an impairment fit into these rollforwards?",
+        "What would the sale's investing cash flow be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00947.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Solve the cost rollforward for the disposal.** $480,000 + $90,000 + $30,000 - disposal = $530,000, so the machine cost $600,000 - $530,000 = $70,000.\n2. **Solve the accumulated depreciation rollforward.** $210,000 + $48,000 - disposal = $236,000, so the machine carried $258,000 - $236,000 = $22,000.\n3. **Find book value.** $70,000 - $22,000 = $48,000.\n4. **Compare with the proceeds.** $41,000 - $48,000 = a $7,000 loss.\n\nThe entry that recorded the sale:\n\n```journal\nDr. Cash[a] 41,000\nDr. Accumulated depreciation[ca] 22,000\nDr. Loss on sale of equipment[lo] 7,000\nCr. Equipment[a] 70,000\n```\n\nOn the exam, list every increase in each account before solving. A transfer from construction in progress is easy to miss, and it changes the cost removed.",
+      "followups": [
+        "What if depreciation had been $40,000 instead?",
+        "How would a gain change the entry?",
+        "Where does the $41,000 go on the cash flow statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00947.mcq-explain-choices": 1,
+    "MCQ-FAR-00947.mcq-concept": 1,
+    "MCQ-FAR-00947.mcq-steps": 1
+  }
+}

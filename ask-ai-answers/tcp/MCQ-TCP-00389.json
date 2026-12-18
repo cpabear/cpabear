@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00389",
+  "hash": "cfcb6a02a522",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00389.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,000; $4,000. Depreciation recapture on Kodiak's equipment is an unrealized receivable, a hot asset under §751, so Sam's share of it is ordinary income, carved out of his $80,000 - $60,000 = $20,000 total gain.\n\n**$0; $20,000.** This treats the equipment as a plain §1231 asset with no hot-asset element and makes the whole gain capital. For §751, unrealized receivables include depreciation recapture. If Kodiak sold the equipment at FMV, its $180,000 - $100,000 = $80,000 gain would be §1245 recapture, and Sam's share of that is ordinary.\n\n**$16,000; $4,000.** This is the answer. The equipment's $80,000 gain at FMV is all recapture, because it is less than the $250,000 - $100,000 = $150,000 of depreciation taken. Sam's 20% share is $16,000 of ordinary income, and the rest of his gain, $20,000 - $16,000 = $4,000, is capital gain.\n\n**$16,000; $20,000.** This gets the ordinary part right and then reports the whole $20,000 gain as capital on top of it, $36,000 in all. The §751 amount is part of Sam's total gain, not an addition to it, so the capital gain is only what remains: $4,000.\n\n**$30,000; ($10,000).** This uses all $150,000 of depreciation as the recapture: 20% × $150,000 = $30,000, leaving a $10,000 capital loss. Recapture is limited to the gain the equipment would produce on a sale at FMV, $80,000, so Sam's share is $16,000.\n\nThe land is not a hot asset. Its $20,000 of appreciation is where Sam's capital gain comes from: 20% × $20,000 = $4,000.",
+      "followups": [
+        "Is inventory also a hot asset under §751?",
+        "What if the equipment's FMV were $300,000?",
+        "How would a §754 election affect Pat here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00389.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the seller's gain on a partnership interest with the hot-asset rule of §751, where the hot asset is depreciation recapture rather than inventory.\n\nA partner who sells his interest generally has capital gain. But if the partnership holds assets that would produce ordinary income when sold, the part of the seller's gain that comes from them is ordinary. Those hot assets are unrealized receivables and inventory, and for this purpose unrealized receivables include depreciation recapture: the ordinary income the partnership would have if it sold depreciated property at FMV.\n\n| Kodiak's assets | Basis | FMV | Gain at FMV | Character | Sam's 20% |\n|---|---:|---:|---:|---|---:|\n| Equipment | $100,000 | $180,000 | $80,000 | §1245 recapture (less than $150,000 of depreciation) | $16,000 ordinary |\n| Land | 200,000 | 220,000 | 20,000 | Capital | 4,000 capital |\n| Total | $300,000 | $400,000 | $100,000 | | $20,000 |\n\nSam's gain on the sale, $80,000 - $60,000 = $20,000, matches his 20% share of the $100,000 of gain inside Kodiak. The part from the equipment's recapture, $16,000, is ordinary income, and the remaining $4,000 is capital gain. The equipment's $250,000 cost matters only to confirm that the whole $80,000 gain is recapture. See [The Seller's Gain or Loss](/tcp/entity-tax-compliance/partnerships#the-sellers-gain-or-loss).",
+      "followups": [
+        "Why is recapture treated as an unrealized receivable?",
+        "What if Kodiak also had cash-basis receivables?",
+        "Would Sam ever have a capital loss with §751 income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00389.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Sam's total gain.** $80,000 - $60,000 = $20,000. Kodiak has no liabilities to add to the amount realized.\n2. **Find the depreciation taken.** $250,000 cost - $100,000 adjusted basis = $150,000.\n3. **Find the equipment's gain at FMV.** $180,000 - $100,000 = $80,000.\n4. **Find the recapture.** The lesser of the gain, $80,000, or the depreciation taken, $150,000: $80,000, all ordinary.\n5. **Take Sam's share.** 20% × $80,000 = $16,000 of ordinary income under §751.\n6. **Find the capital gain.** $20,000 - $16,000 = $4,000.\n7. **Answer in the order asked.** Ordinary, then capital: $16,000; $4,000.\n\nAnswer: $16,000; $4,000.\n\nRecapture is capped twice: by the depreciation taken and by the gain at FMV. Take the smaller before you apply the partner's share.",
+      "followups": [
+        "What if the equipment's FMV were only $120,000?",
+        "What if Sam's price were $70,000?",
+        "What if the land's FMV were $180,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00389.mcq-explain-choices": 1,
+    "MCQ-TCP-00389.mcq-concept": 1,
+    "MCQ-TCP-00389.mcq-steps": 1
+  }
+}

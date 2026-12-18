@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00423",
+  "hash": "46446ab41445",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00423.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $337,639. The bonds sell for the present value of their cash flows at the market rate, and the debt issue costs are then deducted directly from that carrying amount.\n\nThe price: 20 semiannual coupons of $400,000 × 6% ÷ 2 = $12,000, discounted at 8% ÷ 2 = 4%. The face amount is worth $400,000 × 0.456387 = $182,555, and the coupons $12,000 × 13.590326 = $163,084, for an issue price of $345,639.\n\n**$337,639.** This is the answer: $345,639 - $8,000 = $337,639. Debt issue costs are presented as a direct deduction from the carrying amount of the debt, just like a discount.\n\n**$344,162.** This values the coupons with the annuity due factor, $12,000 × 14.133939 = $169,607, and then deducts the issue costs: $182,555 + $169,607 - $8,000 = $344,162. Bond interest is paid at the end of each period, so the ordinary annuity factor applies.\n\n**$345,639.** This is the issue price before issue costs. It leaves the $8,000 out of the carrying amount, as if the costs were a separate deferred asset. The chapter's rule is that they are a direct deduction from the debt, not an asset.\n\n**$392,000.** This treats the bonds as issued at par and deducts the issue costs: $400,000 - $8,000. The 6% coupon is below the 8% market rate, so the bonds sell at a discount of $400,000 - $345,639 = $54,361.\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 337,639\nDr. Discount on bonds payable[cl] 54,361\nDr. Debt issue costs[cl] 8,000\nCr. Bonds payable[l] 400,000\n```",
+      "followups": [
+        "How are the issue costs amortized over the bonds' life?",
+        "Why do issue costs raise the effective interest rate?",
+        "Where does the discount appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00423.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two things that both reduce a bond's carrying amount at issuance: a discount and debt issue costs.\n\n**The discount.** The 6% coupon is below the 8% market rate, so investors pay less than face. The price is the present value of the cash flows at 4% per half-year: $400,000 × 0.456387 + $12,000 × 13.590326 = $182,555 + $163,084 = $345,639, a discount of $54,361.\n\n**The issue costs.** Legal, accounting, and underwriting fees are presented as a **direct deduction** from the carrying amount of the debt, not as a deferred asset. In effect Kodiak received only $345,639 - $8,000 = $337,639 for its promise to pay $400,000 plus the coupons, so that is the amount it carries.\n\n| Item | Amount |\n|---|--:|\n| Bonds payable, face | $400,000 |\n| Less unamortized discount | (54,361) |\n| Less unamortized debt issue costs | (8,000) |\n| Carrying amount | $337,639 |\n\nBoth the discount and the issue costs are amortized to interest expense by the effective interest method. Because Kodiak's net proceeds are lower, its effective rate is a little above 4% per half-year, so the issue costs raise the cost of the borrowing. The chapter's Grizzly example in [Carrying Value and Issue Costs](/far/liabilities/long-term-liabilities-and-bonds#carrying-value-and-issue-costs) shows the same effect.\n\nThat is why the answer is $337,639.",
+      "followups": [
+        "Why aren't issue costs reported as an asset?",
+        "How do issue costs affect a gain on early retirement?",
+        "What is the carrying amount at maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00423.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set up the semiannual terms.** Coupon: $400,000 × 6% ÷ 2 = $12,000. Periods: 10 × 2 = 20. Market rate per period: 8% ÷ 2 = 4%.\n2. **Value the face amount.** $400,000 × 0.456387 = $182,555.\n3. **Value the coupons with the ordinary annuity factor.** Interest is paid at the end of each period: $12,000 × 13.590326 = $163,084.\n4. **Add for the issue price.** $182,555 + $163,084 = $345,639. The discount is $400,000 - $345,639 = $54,361.\n5. **Deduct the issue costs.** $345,639 - $8,000 = $337,639.\n\nThe carrying amount immediately after issuance is $337,639.\n\nOn the exam, the carrying amount of bonds is face, minus any unamortized discount and issue costs, or plus any unamortized premium and minus issue costs. Issue costs always reduce it, whether the bonds sold at a discount or a premium.",
+      "followups": [
+        "What would change if the bonds sold at a premium?",
+        "How much cash did Kodiak actually keep from the issue?",
+        "Is the annuity due factor ever used for bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00423.mcq-explain-choices": 1,
+    "MCQ-FAR-00423.mcq-concept": 1,
+    "MCQ-FAR-00423.mcq-steps": 1
+  }
+}

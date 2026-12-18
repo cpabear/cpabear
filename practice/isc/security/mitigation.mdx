@@ -1,0 +1,429 @@
+---
+uid: isc-mitigation-practice
+chapter: isc-mitigation
+title: Security Mitigation Practice Set
+sidebar_label: Security Mitigation
+description: Practice questions on security mitigation for the ISC section of the CPA exam, grouped by the sections of the Security Mitigation chapter.
+---
+
+These questions practice the [Security Mitigation](/isc/security/mitigation) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## Segmentation and Isolation {/* #segmentation-and-isolation */}
+
+These questions test [Segmentation and Isolation](/isc/security/mitigation#segmentation-and-isolation).
+
+<MultipleChoice id="MCQ-ISC-01048">
+
+Kingfisher Industries runs an industrial control system that operates the furnaces at its main plant. An attack on the system could endanger workers, so Kingfisher wants no network connection of any kind between the control system and any other network, including its corporate network and the internet. Kingfisher accepts that software updates will have to be carried to the system by hand. Which technique meets this goal?
+
+- A VLAN for the control system on the plant's existing network
+  > A VLAN separates traffic logically, but the control system would still share a physical network with other systems, so a network connection would remain.
+- [o] An air gap around the control system
+  > An air gap is complete physical isolation from other networks, which is what Kingfisher wants. It is also why updates must be carried to the system by hand.
+- A DMZ between the control system and the internet
+  > A DMZ is a perimeter network for public-facing services, between the internet and the internal network. The control system is not a public service, and a DMZ still connects it to other networks.
+- Microsegmentation around each of the control system's servers
+  > Microsegmentation gives each workload its own security policy, but the workloads stay connected to a network. Kingfisher wants no connection at all.
+
+Segmentation divides a network into zones with their own access rules, so an attacker who gets into one zone cannot move freely to the others. The techniques differ in how complete the separation is. VLANs separate traffic logically on the same physical network, a DMZ holds public-facing services between the internet and the internal network, and microsegmentation draws boundaries around individual workloads. All three leave the protected system connected to a network, with rules about what may pass. An air gap is complete physical isolation, the technique used for highly sensitive industrial control systems. Its price is convenience: updates and data must be carried across by hand, which Kingfisher has accepted.
+
+</MultipleChoice>
+
+## Endpoint Security {/* #endpoint-security */}
+
+These questions test [Endpoint Security](/isc/security/mitigation#endpoint-security).
+
+<MultipleChoice id="MCQ-ISC-01049">
+
+Grizzly Inc. issues smartphones to its 80 field sales representatives, who use them for email and customer records. Last month a representative left her phone in a taxi, and IT had no way to erase it. Grizzly has also learned that several representatives turned off the screen lock on their phones. Grizzly wants one control that enforces security settings on every phone and lets IT erase a lost phone remotely. Which endpoint control meets this need?
+
+- Antivirus and anti-malware software
+  > Antivirus detects and removes malicious software. It neither enforces settings such as a screen lock nor erases a lost phone.
+- Host-based firewall
+  > A host-based firewall controls the traffic into and out of the device. It does not enforce a screen lock or erase a phone.
+- Device encryption
+  > Encryption protects stored data if a phone is lost, but it cannot require a screen lock or erase a phone remotely, and a phone with no screen lock opens for whoever finds it.
+- [o] Mobile device management (MDM)
+  > MDM enforces security settings on mobile devices, such as a required screen lock, and allows IT to wipe a lost or stolen device remotely.
+
+Each endpoint control has its own job: antivirus removes malware, a host-based firewall controls the device's traffic, encryption protects stored data, and EDR watches for suspicious behavior and responds. Mobile device management is the control that manages phones centrally: it enforces security settings on each device and allows a remote wipe. Grizzly's two problems, a lost phone it could not erase and screen locks turned off, are both MDM's job. Encryption still matters, and MDM is a common way to require it on every phone.
+
+</MultipleChoice>
+
+## Intrusion Detection and Prevention {/* #intrusion-detection-and-prevention */}
+
+These questions test [Intrusion Detection and Prevention](/isc/security/mitigation#intrusion-detection-and-prevention).
+
+<MultipleChoice id="MCQ-ISC-01050">
+
+Panda Industries' online store takes customer orders around the clock. Today an intrusion detection system (IDS) watches a copy of the traffic to the order servers and alerts the security team, which reviews each alert within an hour. Panda plans to replace it with an intrusion prevention system (IPS), placed inline in front of the order servers, that uses the same signatures. Which risk becomes more significant after the change?
+
+- [o] Legitimate orders blocked by false positives
+  > An IPS sits in the traffic path and drops what it flags. When it flags legitimate traffic, the order is blocked rather than merely reported, which is the main risk of an IPS.
+- Alerts that no one acts on in time
+  > This is the main risk of an IDS, which only alerts people. An IPS blocks traffic itself, so the change makes Panda less dependent on how fast the team responds.
+- More false alarms for the security team to review
+  > With the same signatures, the IPS flags the same traffic the IDS flagged, so the number of false alarms does not grow. What changes is the consequence of each one.
+- New attacks that match no known signature
+  > Both devices use the same signatures, so this risk is the same before and after the change. Anomaly-based detection is what catches some new attacks.
+
+An IDS and an IPS can detect the same things; what differs is what happens next. An IDS is passive: it watches a copy of the traffic and alerts people, so its main risk is alerts that no one acts on in time. An IPS is inline: it blocks what it flags, so its main risk is blocking legitimate traffic. With the same signatures, Panda's IPS will flag the same traffic its IDS did, but a false positive that used to be an alert the team dismissed will now be a customer's order dropped. For a store open around the clock, that is the trade-off Panda accepts for stopping attacks automatically.
+
+</MultipleChoice>
+
+## Firewall Types {/* #firewall-types */}
+
+These questions test [Firewall Types](/isc/security/mitigation#firewall-types).
+
+<MultipleChoice id="MCQ-ISC-01051">
+
+Polar Inc.'s perimeter firewall is a next-generation firewall with 40 rules, each blocking a port or address that Polar's security team has identified as dangerous. Its last rule allows all other traffic. The team reviews the rules each quarter. A remote-access tool that attackers have started using communicates over a port that none of the 40 rules mentions. Which change best addresses the weakness in Polar's rule set?
+
+- Adding a rule that blocks the port the new tool uses
+  > This closes one gap after it is found, but the rule set still lets through anything not yet identified as dangerous, so the next new tool gets through the same way.
+- Reviewing the rules every month instead of every quarter
+  > More frequent reviews add blocking rules sooner, but the last rule still allows anything the team has not identified, however often it looks.
+- [o] Ending the rule set by denying anything not explicitly allowed
+  > A sound rule set ends by denying anything not explicitly allowed, so traffic the team has not approved, including the new tool's, is blocked by default.
+- Replacing the next-generation firewall with a stateful inspection firewall
+  > A next-generation firewall already includes stateful inspection, and any firewall follows its rules. With a last rule that allows everything, a stateful firewall passes the tool's traffic too.
+
+Whatever its type, a firewall does what its rules say. Polar's rules work like a denylist: they block traffic known to be dangerous and allow everything else, so any threat the team has not yet identified passes. A sound rule set works the other way, like an allowlist: it permits the traffic the business needs and ends by denying anything not explicitly allowed. The new tool's traffic is then blocked because no rule permits it, not because someone noticed the tool first.
+
+</MultipleChoice>
+
+## Vulnerability Management {/* #vulnerability-management */}
+
+These questions test [Vulnerability Management](/isc/security/mitigation#vulnerability-management).
+
+<MultipleChoice id="MCQ-ISC-01052">
+
+Grizzly Inc. runs automated vulnerability scans of all of its servers each month, ranks the findings by CVSS score, and patches critical findings within 7 days. Its audit committee asks whether an attacker who got into the network could actually reach the customer database by exploiting weaknesses one after another. Which activity would best answer the committee's question?
+
+- Scanning every server weekly instead of monthly
+  > More frequent scans list known weaknesses sooner, but scanning is non-intrusive: it lists potential weaknesses without trying to exploit them.
+- [o] Hiring skilled testers for a penetration test
+  > Penetration testers try to exploit weaknesses as a real attacker would, so the test shows what an attacker could actually do, such as reach the customer database.
+- Looking up each finding's CVE identifier
+  > A CVE identifier is a standard name for a publicly known vulnerability. It helps the team look up a finding but says nothing about whether an attacker could use it to reach the database.
+- Adding credentialed scans of every server
+  > Credentialed scans find more vulnerabilities and report fewer false positives, but they still only list weaknesses. They do not try to exploit them.
+
+Vulnerability scanning and penetration testing are often confused. Scanning is automated and non-intrusive: tools check systems for known weaknesses and list them, frequently, such as weekly or monthly. Penetration testing is intrusive: skilled testers try to exploit weaknesses as a real attacker would, periodically, such as annually, and show what an attacker could actually do. Grizzly's scanning, ranking, and patching already find and fix known weaknesses. The committee is asking what an attacker could achieve, which only a penetration test shows. The two activities complement each other; neither replaces the other.
+
+</MultipleChoice>
+
+## Credentialed and Uncredentialed Scans {/* #credentialed-and-uncredentialed-scans */}
+
+These questions test [Credentialed and Uncredentialed Scans](/isc/security/mitigation#credentialed-and-uncredentialed-scans).
+
+<MultipleChoice id="MCQ-ISC-01053">
+
+Kodiak Corp. sets up an account for its vulnerability scanner with administrator rights on all 300 of its workstations, so that credentialed scans can read each workstation's installed software and patch levels. The scans run every Sunday night. Which practice should Kodiak apply to the scanner's account?
+
+- Sharing its password with the help desk for support calls
+  > Help desk use would spread an account with administrator rights on every workstation to many people and tasks. The scanner's account should be used only by the scanner.
+- Excluding its sign-ins from logging to keep the logs small
+  > The account is privileged, and use of a privileged account should be logged, so that misuse of it can be noticed.
+- Using the backup system's account so fewer accounts exist
+  > Fewer accounts sounds safer, but one account shared by two systems is used for more than scanning, and its use can no longer be limited to the scanner or traced to it.
+- [o] Storing its strong password in a password vault
+  > The account has broad rights on every system it scans, so it is a privileged account and needs the same protection as one, starting with a strong password kept in a vault.
+
+A credentialed scan signs in with an account set up for the scanner, so it can read installed software, patch levels, and configuration settings directly. To do that on every system it scans, the account usually needs broad rights, which makes it a privileged account: whoever steals it can sign in to all 300 workstations as an administrator. It needs the same protection as any privileged account: a strong password kept in a vault, use limited to the scanner, and logging. Sharing the account with the help desk or another system breaks the limit on its use, and leaving its sign-ins out of the logs removes the means of spotting misuse.
+
+</MultipleChoice>
+
+## Layered Security and Defense in Depth {/* #layered-security-and-defense-in-depth */}
+
+These questions test [Layered Security and Defense in Depth](/isc/security/mitigation#layered-security-and-defense-in-depth).
+
+<MultipleChoice id="MCQ-ISC-01054">
+
+To strengthen defense in depth around its financial data, Illini Security installs cameras that record everyone who enters its server room. It also adopts a policy that managers review their staff's access to the general ledger each quarter, using a report that the ERP system produces. How should Illini classify the cameras and the quarterly access reviews by type of control, respectively?
+
+- [o] Physical; administrative
+  > Cameras protect the physical environment, which makes them physical controls. A policy of periodic access reviews is a procedure carried out by people, which makes it administrative.
+- Physical; technical
+  > The cameras are physical, but the access review is a policy carried out by managers. Reading a report from the ERP system does not make the review a technical control.
+- Technical; administrative
+  > Cameras are electronic, but they guard the physical environment, like locked doors, guards, and badge readers, which makes them physical controls.
+- Technical; technical
+  > This treats both controls as technical because each uses technology. Cameras guard the physical environment, and the access review is a policy carried out by people.
+
+Defense in depth combines layers of different controls, and the controls come in three broad types. Physical controls protect the physical environment: locked doors, guards, cameras, and badge readers. Technical (logical) controls are built into technology: firewalls, encryption, access controls, IDS and IPS, and anti-malware. Administrative controls are policies, procedures, and people controls: security policies, training, background checks, and segregation of duties. A camera is electronic, but what it protects is the server room, so it is physical. The quarterly access review is a policy carried out by managers, so it is administrative, even though they read a system report to do it.
+
+</MultipleChoice>
+
+## Least Privilege, Zero Trust, Allowlisting, and Need to Know {/* #least-privilege-zero-trust-allowlisting-and-need-to-know */}
+
+These questions test [Least Privilege, Zero Trust, Allowlisting, and Need to Know](/isc/security/mitigation#least-privilege-zero-trust-allowlisting-and-need-to-know).
+
+<MultipleChoice id="MCQ-ISC-01055">
+
+Panda Industries' sales dashboard displays figures from two summary tables in its general ledger database, which it reaches through a service account. The account can read, change, and delete the data in those two tables, although the dashboard only displays it. The dashboard is used by 25 sales managers. Panda changes the account so that it can only read the two tables. Which principle is Panda applying?
+
+- Need to know
+  > Need to know limits which information a person can see. The account still reaches the same two tables; what changes is its level of access, from changing and deleting to reading only.
+- Zero trust
+  > Least privilege is one of zero trust's ideas, but zero trust as a whole is about verifying every request rather than trusting any user, device, or location by default. Panda has changed what the account may do, not how requests are checked.
+- [o] Least privilege
+  > Least privilege gives users and systems only the minimum access their duties need. The dashboard only reads data, so read-only access is the minimum.
+- Defense in depth
+  > Defense in depth adds layers of different controls, so that one failure does not expose an asset. Panda has not added a layer; it has cut the rights of one account.
+
+Least privilege gives users and systems only the minimum access needed for their duties, and it applies to service accounts as much as to people. An account that can change or delete general ledger data, when its only job is to display it, is a risk: if the dashboard or the account is compromised, an attacker can alter the ledger. Read-only access is all the dashboard needs. Need to know is the close cousin: it limits which information a person can see, while least privilege limits the level of access (read, change, approve). Here the tables stay the same and the level drops, so the principle is least privilege.
+
+</MultipleChoice>
+
+## Zero Trust {/* #zero-trust */}
+
+These questions test [Zero Trust](/isc/security/mitigation#zero-trust).
+
+<MultipleChoice id="MCQ-ISC-01056">
+
+Bear Co. is moving to a zero trust architecture. Its security architect proposes encrypting the traffic between Bear's own servers and monitoring it continuously, though that traffic never leaves Bear's data center and every user already signs in with multi-factor authentication. A manager asks why traffic inside the data center needs this protection. Which principle best supports the architect's proposal?
+
+- Verify explicitly
+  > Verifying explicitly means authenticating and authorizing every request using signals such as identity and device health. The proposal protects and watches traffic rather than checking requests.
+- [o] Assume breach
+  > Assuming breach means designing as if an attacker is already inside, using segmentation, encryption, and continuous monitoring to limit the damage, so traffic inside the data center is protected too.
+- Use least privilege
+  > Least privilege grants the minimum access for the minimum time. The proposal does not change anyone's access.
+- Need to know
+  > Need to know limits which information each person can see. Encryption keeps an intruder from reading the traffic, but the proposal does not change which employees may see which data.
+
+Zero trust drops the idea of a trusted inside and rests on three ideas: verify explicitly, use least privilege, and assume breach. Assume breach answers the manager's question. The traditional "castle and moat" approach trusted traffic inside the perimeter, so an attacker who got in could move freely and read what passed between servers. Zero trust designs as if an attacker is already inside, so it uses segmentation, encryption, and continuous monitoring to limit the damage. Multi-factor authentication makes a break-in harder, but it does nothing to protect internal traffic from an attacker who gets in another way.
+
+</MultipleChoice>
+
+## Technology Acceptable Use Policies {/* #technology-acceptable-use-policies */}
+
+These questions test [Technology Acceptable Use Policies](/isc/security/mitigation#technology-acceptable-use-policies).
+
+<MultipleChoice id="MCQ-ISC-01057">
+
+Grizzly Inc.'s acceptable use policy prohibits installing unauthorized software on company computers and sets out discipline for violations. Its opening line says it applies to "all employees of Grizzly Inc." A contractor working on Grizzly's ERP upgrade installs an unauthorized file-sharing program on a company laptop and argues that the policy does not apply to him. Which revision to the policy would best address his argument?
+
+- Adding file-sharing programs to the list of prohibited activities
+  > The policy already prohibits installing unauthorized software, which covers the program. Naming it adds nothing if the policy does not bind the person who installed it.
+- Giving notice that Grizzly may monitor use of its systems
+  > Notice of monitoring tells users their use may be reviewed. It is a sound section to have, but it does not change who must follow the policy.
+- Setting stricter discipline for installing unauthorized software
+  > The consequences section can apply only to people the policy covers. Stricter discipline still would not reach a contractor outside its scope.
+- [o] Extending the policy's scope to contractors and vendors
+  > The scope section says who the policy applies to, such as employees, contractors, and vendors, and which systems. Grizzly's covers only employees, so contractors fall outside it.
+
+An acceptable use policy sets the rules for how employees and other users may use the organization's technology, and it gives the organization a basis for discipline when the rules are broken. That basis reaches only the people the policy covers, which its scope section defines. Grizzly's rules on prohibited activities and consequences are sound, but its scope names only employees, so a contractor using a company laptop can argue the rules are not his. Extending the scope to contractors and vendors closes the gap.
+
+</MultipleChoice>
+
+## BYOD and Mobile Devices {/* #byod-and-mobile-devices */}
+
+These questions test [BYOD and Mobile Devices](/isc/security/mitigation#byod-and-mobile-devices).
+
+<MultipleChoice id="MCQ-ISC-01058">
+
+Polar Inc. lets employees read work email and files on their personal phones. Each phone must be enrolled in Polar's mobile device management system, have a six-digit passcode and encryption turned on, and keep work data in a managed container that Polar can wipe remotely. An attacker recently took over an employee's phone through a security flaw that the phone's maker had fixed in an update eight months earlier. The employee had never installed the update. Which additional BYOD requirement would most likely have prevented the attack?
+
+- A passcode of at least ten digits on every enrolled phone
+  > A passcode protects the data on a phone that is lost or stolen. The attacker came in through an unpatched flaw in the phone's software, not by guessing the passcode, so a longer one would not have helped.
+- [o] A minimum operating system version and current updates
+  > Requiring a current operating system with its updates before granting access keeps outdated, vulnerable phones away from work data. The employee's phone would have been refused until she installed the fix.
+- Access to work data only through approved apps
+  > Approved apps keep corporate data out of apps the organization has not approved. The flaw was in the phone's own operating system, which every app runs on, so approved apps would not have closed it.
+- A written statement of what Polar can see on each phone
+  > A clear statement of what the organization can and cannot see or erase answers employees' privacy concerns. It does nothing to make an outdated phone safer.
+
+A BYOD policy has to make up for the control an organization gives up over devices it does not own, and each risk has its own response. A passcode, encryption, and remote wipe protect a lost or stolen phone; containerization separates work data from personal data; approved apps keep corporate data out of other apps; and a clear statement answers privacy concerns. Outdated, insecure devices call for a minimum operating system version with current updates before access is granted. The flaw the attacker used had been fixed eight months earlier, so that requirement would have kept the phone away from Polar's data until the employee updated it.
+
+</MultipleChoice>
+
+## COSO Frameworks for Cyber Risk {/* #coso-frameworks-for-cyber-risk */}
+
+These questions test [COSO Frameworks for Cyber Risk](/isc/security/mitigation#coso-frameworks-for-cyber-risk).
+
+<MultipleChoice id="MCQ-ISC-01059">
+
+Grizzly Inc. uses COSO's *Managing Cyber Risk in a Digital Age* to assess its cyber risks. It also engages a service auditor to report on its cybersecurity controls under the Trust Services Criteria, whose common criteria restate the 17 principles of COSO's *Internal Control - Integrated Framework*, grouped under that framework's five components. Which of the following is one of the five components under which the common criteria are grouped?
+
+- Governance and culture
+  > Governance and culture is one of the five enterprise risk management components that *Managing Cyber Risk in a Digital Age* applies. In the internal control framework, board oversight and the tone at the top fall under the control environment.
+- Performance
+  > Performance is the enterprise risk management component in which cyber risks are identified, assessed, prioritized, and given responses. It belongs to the framework the cyber risk guide applies, not to the internal control framework.
+- [o] Risk assessment
+  > Risk assessment is one of the internal control framework's five components, with the control environment, control activities, information and communication, and monitoring activities.
+- Review and revision
+  > Review and revision is the enterprise risk management component for watching for changes and improving the approach. The internal control framework's similar component is monitoring activities.
+
+COSO has two frameworks that matter here. *Managing Cyber Risk in a Digital Age* applies the five components of COSO's enterprise risk management framework: governance and culture, strategy and objective-setting, performance, review and revision, and information, communication, and reporting. The Trust Services Criteria's common criteria follow the *Internal Control - Integrated Framework* instead, whose five components are the control environment, risk assessment, control activities, information and communication, and monitoring activities. Only risk assessment is an internal control component; the other three choices are enterprise risk management components.
+
+</MultipleChoice>
+
+## Choosing a Risk Response {/* #choosing-a-risk-response */}
+
+These questions test [Choosing a Risk Response](/isc/security/mitigation#choosing-a-risk-response).
+
+<MultipleChoice id="MCQ-ISC-01060">
+
+Panda Industries outsources its payment card processing to a specialist provider. The contract requires the provider to reimburse Panda for the costs of any breach at the provider, and Panda also buys a cyber insurance policy with a \$250,000 deductible. Two years later, the provider is breached, and the card numbers of 40,000 Panda customers are exposed. Under COSO's enterprise risk management framework, which response did Panda choose when it outsourced the processing, and who must answer to Panda's customers for the exposure of their data, respectively?
+
+- Avoid; the provider
+  > Avoiding a risk means exiting or not starting the activity. Panda still takes its customers' cards; it changed who processes them. And the responsibility to the customers stays with Panda.
+- Avoid; Panda
+  > Panda does still answer to its customers, but outsourcing is not avoidance. Panda kept the activity of accepting cards and moved part of the risk's consequences to the provider.
+- Share; the provider
+  > Outsourcing does share the risk, but sharing moves part of the financial consequences, not the responsibility. The customers gave their card numbers to Panda.
+- [o] Share; Panda
+  > Outsourcing to a specialist provider shares the risk, as the insurance does. Panda still answers to its customers when their data is exposed, though it can recover costs from the provider and the insurer.
+
+COSO's framework names five responses: accept, avoid, pursue, reduce, and share. Outsourcing a function to a specialist provider and buying cyber insurance both share a risk, moving part of its financial consequences to another party, here through the provider's promise to reimburse breach costs and the insurer's coverage. Sharing does not move responsibility. Panda collected its customers' card numbers, so it still answers to them when their data is exposed at the provider.
+
+</MultipleChoice>
+
+## Preventive, Detective, and Corrective Controls {/* #preventive-detective-and-corrective-controls */}
+
+These questions test [Preventive, Detective, and Corrective Controls](/isc/security/mitigation#preventive-detective-and-corrective-controls).
+
+<MultipleChoice id="MCQ-ISC-01061">
+
+Kingfisher Industries installs an intrusion prevention system (IPS) at its internet gateway and an intrusion detection system (IDS) on its internal network. Both systems use the same library of attack signatures, which the vendor updates daily, and the security team investigates every alert within an hour. What is the primary classification of the IPS and the IDS, respectively?
+
+- [o] Preventive; detective
+  > An IPS blocks traffic that matches an attack pattern before it can do harm, so it is preventive. An IDS only raises an alert about an attack that is under way or has happened, so it is detective.
+- Preventive; corrective
+  > The IPS is preventive, but the IDS does not limit damage or restore operations. It only alerts. What the security team does after an alert, such as isolating a machine, is a separate, corrective control.
+- Preventive; preventive
+  > The IPS is preventive, but the IDS blocks nothing. It finds an event during or after it, so it cannot stop the event from happening.
+- Detective; detective
+  > An IPS does inspect traffic for attack patterns, as an IDS does, but its primary purpose is to block the traffic it matches. Stopping an event before it happens makes it preventive.
+
+Controls are classified by when they act. A preventive control stops an event before it happens, a detective control discovers an event during or after it, and a corrective control limits the damage and restores normal operations. An IPS and an IDS may recognize attacks the same way, even with the same signatures, but the IPS blocks the matching traffic, which makes it preventive, while the IDS only alerts, which makes it detective. The shared signature library and the hour in which alerts are investigated do not change either classification.
+
+</MultipleChoice>
+
+## Log Analysis and SIEM {/* #log-analysis-and-siem */}
+
+These questions test [Log Analysis and SIEM](/isc/security/mitigation#log-analysis-and-siem).
+
+<MultipleChoice id="MCQ-ISC-01062">
+
+After a breach, Grizzly Inc.'s investigators combine the logs of its firewall, VPN gateway, and file server to trace the attacker's path. Each system sends its logs as they are written to a central store that administrators cannot alter, and the store keeps them for two years. The investigators find that the systems' clocks differ by up to 11 minutes, so they cannot tell whether a large download from the file server came before or after a suspicious VPN sign-in. Which practice would have prevented this problem?
+
+- Keeping the logs for seven years instead of two
+  > Retention keeps logs available for an incident that comes to light months later. Grizzly still has every log it needs; the trouble is that their times disagree.
+- [o] Synchronizing all clocks to one time source
+  > When every system's clock follows a common time source, events recorded by different systems can be put in the order in which they happened.
+- Correlating the logs in a SIEM instead of by hand
+  > A SIEM links events from different sources into one pattern, but it relies on the times each system records. With clocks up to 11 minutes apart, its correlation could put the events in the wrong order too.
+- Recording each user's actions in greater detail
+  > More detail tells the investigators more about each event, but not when it happened relative to events on the other systems.
+
+Logs are evidence only if they can be trusted: every system's clock must follow a common time source, the logs must be protected from change by the people whose actions they record, and they must be kept long enough to investigate an incident found later. Grizzly met the last two requirements but not the first. With synchronized clocks, the firewall, VPN, and file server entries could be merged into one timeline showing whether the download followed the sign-in.
+
+</MultipleChoice>
+
+## Identification and Authentication {/* #identification-and-authentication */}
+
+These questions test [Identification and Authentication](/isc/security/mitigation#identification-and-authentication).
+
+<MultipleChoice id="MCQ-ISC-01063">
+
+Kodiak Corp. tests a facial recognition system for its data center before buying it. During the trial, enrolled employees made 2,000 attempts to enter, and 40 of those attempts were rejected. People who were not enrolled made 400 attempts, and 6 of those attempts were accepted. The vendor reports a crossover error rate of 1.80% for the system. What were the system's false acceptance rate and false rejection rate in the trial, respectively?
+
+- 0.25%; 1.67%
+  > This divides each count by all 2,400 attempts: 6 ÷ 2,400 and 40 ÷ 2,400. Each rate takes only its own group's attempts as the base.
+- 0.30%; 10.00%
+  > This divides each error count by the other group's attempts: 6 ÷ 2,000 and 40 ÷ 400. False acceptances are measured against the attempts by people who are not authorized, and false rejections against the attempts by people who are.
+- [o] 1.50%; 2.00%
+  > The false acceptance rate is 6 ÷ 400 = 1.50% of the attempts by people who were not enrolled. The false rejection rate is 40 ÷ 2,000 = 2.00% of the attempts by enrolled employees.
+- 2.00%; 1.50%
+  > These are the right two rates in the wrong order. Rejecting enrolled employees is false rejection, and accepting people who are not enrolled is false acceptance.
+
+The false acceptance rate is the share of unauthorized users wrongly let in: 6 ÷ 400 = 1.50%. The false rejection rate is the share of authorized users wrongly kept out: 40 ÷ 2,000 = 2.00%. The vendor's crossover error rate, the point at which the two rates are equal, is used to compare systems' accuracy and plays no part in computing the trial's rates.
+
+</MultipleChoice>
+
+## Unique User IDs and Accountability {/* #unique-user-ids-and-accountability */}
+
+These questions test [Unique User IDs and Accountability](/isc/security/mitigation#unique-user-ids-and-accountability).
+
+<MultipleChoice id="MCQ-ISC-01064">
+
+Bear Co.'s database has a built-in administrator account that cannot be removed or renamed. Bear's five database administrators each use their own user IDs for daily work, but all five know the built-in account's password, which has not changed in two years, and they use the account for certain upgrades. Bear's internal auditors note that the database's log cannot show which administrator used the built-in account to make a given change. Which control best addresses the auditors' concern?
+
+- [o] A password vault that logs each checkout under a personal ID
+  > Each administrator checks the password out under his or her own ID, the vault records who had it and when, and the password is changed after each use, so every use of the built-in account traces to one person.
+- Changing the built-in account's shared password every 90 days
+  > Changing the password on a schedule limits how long a leaked password works, but all five administrators would learn each new password, and the log would still show only the built-in account.
+- Reviewing the built-in account's activity in the log every week
+  > A review can find only what the log records, and the log records the built-in account, not the person using it. Reviewing it more often does not add the missing name.
+- Allowing the built-in account to sign in only during business hours
+  > An account restriction limits when the account can be used, not who uses it. Any of the five administrators could still use it during the day without being identified.
+
+Accountability ties each action in the logs to the person who took it, and a shared account breaks that link. The rule is one ID per person. Where a system requires a shared account, such as a built-in administrator account, it is controlled: the password is kept in a vault, each person checks it out under his or her own ID, the vault records who had it and when, and the password is changed after each use. Bear could then match each change made with the built-in account to the administrator who held the password at the time.
+
+</MultipleChoice>
+
+## Phishing-Resistant MFA {/* #phishing-resistant-mfa */}
+
+These questions test [Phishing-Resistant MFA](/isc/security/mitigation#phishing-resistant-mfa).
+
+<MultipleChoice id="MCQ-ISC-01065">
+
+Kodiak Corp. requires employees who sign in remotely to enter a password and then approve a push notification in an authenticator app. At 2 a.m. one night, an employee received more than 30 approval requests within a few minutes and finally tapped Approve to make them stop. An attacker who had bought her password online then signed in. What is this tactic called, and which change would most directly blunt it, respectively?
+
+- SIM swapping; number matching
+  > SIM swapping moves a victim's phone number to the attacker's SIM card to intercept codes sent by text message. This attacker sent push requests to the employee's own phone until she gave in.
+- SIM swapping; a longer password
+  > Both parts are wrong. The tactic is not SIM swapping, since no text message codes were involved, and the attacker already held her password, so a longer one would not have stopped the requests.
+- MFA fatigue; a longer password
+  > The tactic is MFA fatigue, but the attacker already held her password. A longer password does nothing once an attacker has it, and the approval requests would still have reached her phone.
+- [o] MFA fatigue; number matching
+  > Flooding a user with approval requests until she taps Approve is MFA fatigue. Number matching makes the user type a number shown on the sign-in screen into the app, and she cannot see the attacker's screen, so a tired tap no longer approves the sign-in.
+
+Push notifications stop an attacker who has only a stolen password, but an attacker who has the password can send approval requests over and over until a tired or confused user taps Approve. This tactic is MFA fatigue. Number matching blunts it: the user must type into the app a number shown on the screen where the sign-in started, which a user who did not start the sign-in cannot see. SIM swapping is a different attack, aimed at codes sent by text message. Phishing-resistant methods, such as FIDO2 security keys, go further and remove the step a user can be tricked into.
+
+</MultipleChoice>
+
+## Authorization Models {/* #authorization-models */}
+
+These questions test [Authorization Models](/isc/security/mitigation#authorization-models).
+
+<MultipleChoice id="MCQ-ISC-01066">
+
+Grizzly Inc.'s four network administrators each have one user ID, which holds full administrator rights across Grizzly's network. They use these accounts all day, including to read email and browse the web. Grizzly uses role-based access control, and managers review all access every quarter. Which change would best reduce the risk that a phishing email gives an attacker administrator rights?
+
+- Access reviews each month instead of each quarter
+  > Reviews confirm that people still need the access they have, and the administrators do need their rights. More frequent reviews would not change the fact that the accounts they use for email hold those rights.
+- [o] Separate accounts used only for administrative work
+  > With separate accounts, the administrators read email and browse the web with ordinary accounts. A phishing email that takes over one of those gets only ordinary rights, because the administrator accounts are never used for email.
+- Discretionary access control by each system's owner
+  > Switching to a model in which owners grant access changes who grants it, not the fact that the accounts used for email hold full rights. It would also give up the central control of the role-based model.
+- Logging every administrator action in a central SIEM
+  > Logging what privileged accounts do helps detect misuse after it starts. It does not reduce the chance that a phished account carries administrator rights.
+
+Privileged accounts get tighter treatment than ordinary ones: separate accounts used only for administrative work, MFA, logging of what they do, and access granted only for the time it is needed. Grizzly's administrators read email and browse the web with accounts that hold full rights, so one phishing email that takes over such an account hands the attacker the network. With separate accounts, the account exposed to email and the web holds only ordinary rights. Access reviews and logging still matter, but neither changes what a phished everyday account can do.
+
+</MultipleChoice>
+
+## Rule-Based and Attribute-Based Access Control {/* #rule-based-and-attribute-based-access-control */}
+
+These questions test [Rule-Based and Attribute-Based Access Control](/isc/security/mitigation#rule-based-and-attribute-based-access-control).
+
+<MultipleChoice id="MCQ-ISC-01067">
+
+Polar Inc.'s network administrator configures its firewall with an ordered list of rules: allow web traffic to the public web server, allow email traffic to the mail gateway, and block everything else. The firewall checks every incoming connection against the same list, whoever sends it. Polar's accounting system, by contrast, grants permissions through job roles such as Staff Accountant and Controller. Which access control model does the firewall use?
+
+- Attribute-based access control
+  > Attribute-based access control decides each request by weighing a policy against attributes of the user, the resource, the action, and the environment, such as department, approval limit, and device health. The firewall applies one fixed list of rules to every connection.
+- Discretionary access control
+  > Under discretionary access control, the owner of each resource decides who may use it. The firewall's rules are set centrally by the network administrator.
+- [o] Rule-based access control
+  > Rule-based access control applies rules an administrator sets to every request, whoever makes it. A firewall's rule list is the standard example.
+- Role-based access control
+  > Role-based access control attaches permissions to job roles, as Polar's accounting system does. The firewall's rules ignore the sender's job, and the shared abbreviation RBAC makes the two easy to mix up.
+
+Rule-based access control applies rules an administrator sets to every request, whoever makes it, such as a firewall's rule list or a rule that no one may sign in to a system on weekends. Role-based access control, which Polar's accounting system uses, attaches permissions to job roles instead. Both are sometimes abbreviated RBAC, so read the scenario, not the acronym. Attribute-based access control weighs attributes of the user, resource, action, and environment against a policy, and discretionary access control leaves access to each resource's owner.
+
+</MultipleChoice>

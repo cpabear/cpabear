@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01388",
+  "hash": "29142f98dc31",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01388.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a subpoena issued to the auditor in Bear's lawsuit. The auditor's duty of confidentiality ordinarily prevents reporting fraud outside the entity, and a subpoena is one of the few exceptions.\n\n**A subpoena.** This is the answer. The exceptions are a legal or regulatory requirement, a subpoena, a successor auditor's inquiries, and government audit requirements. A subpoena in the lawsuit against the former controller is a legal demand for the information, so confidentiality gives way.\n\n**A request from a bank.** A lender considering a loan has a real interest in knowing about the fraud, which makes this choice tempting. But interest is not an exception. Confidentiality protects Bear's information, and the bank can ask Bear.\n\n**A call from a reporter.** Public interest in a story does not override the duty of confidentiality. The auditor's communications about fraud go to the entity's management and those charged with governance, not to the press.\n\n**An inquiry from a supplier.** Like the bank, a supplier deciding on credit wants the information but has no claim to it from the auditor. A credit decision is not one of the exceptions.\n\nInside Bear, the auditor's communications were right: fraud by the controller, a member of management, goes to an appropriate level of management and to those charged with governance, here the audit committee, whatever the amount. The $600,000 does not change the rules for reporting outside the entity.",
+      "followups": [
+        "When must fraud be communicated to those charged with governance?",
+        "What may the auditor tell a successor auditor about fraud?",
+        "Should immaterial employee theft be reported to management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01388.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the auditor's communications about fraud, and the limit on reporting outside the entity.\n\nThe idea: the auditor tells the people inside the entity who can act on a fraud, and otherwise keeps the client's information confidential. Outsiders get it only when a legal requirement or the standards make room for it.\n\nThe rule: if the auditor has identified fraud, or has information indicating that fraud may exist, it brings the matter to the attention of an appropriate level of management on a timely basis. Fraud involving management, employees with significant roles in internal control, or anyone else when the fraud causes a material misstatement is also communicated to those charged with governance. Reporting outside the entity is ordinarily prevented by confidentiality, unless one of these calls for it:\n\n- A legal or regulatory requirement\n- A subpoena\n- A successor auditor's inquiries\n- Government audit requirements\n\nApplied to Bear: the controller is part of management, so the auditor properly told both management and the audit committee. Of the four outside parties in the question, only the subpoena in Bear's lawsuit against the former controller falls within an exception. A bank, a supplier, and a reporter may want the information, but their requests are not exceptions; they can ask Bear.\n\nSee [7. Communicate](/aud/audit-planning-and-risk-assessment/fraud-risk#7-communicate).",
+      "followups": [
+        "Who counts as an appropriate level of management?",
+        "Is fraud by a clerk communicated to the audit committee?",
+        "When would the auditor consider withdrawing after finding fraud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01388.mcq-explain-choices": 1,
+    "MCQ-AUD-01388.mcq-concept": 1
+  }
+}

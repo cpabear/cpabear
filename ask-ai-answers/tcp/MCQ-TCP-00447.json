@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00447",
+  "hash": "fa7dcb3527f8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00447.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $32,000. With the 65-day election, payments made through March 6, 2027, count as made on December 31, 2026. The February 20 payment qualifies, and the March 20 payment does not.\n\n**$20,000.** This counts only the payments made during 2026. It ignores the election, which pulls the $12,000 paid on February 20, 2027, back into 2026.\n\n**$32,000.** This is the answer. The 65th day of 2027 is March 6: 31 days in January + 28 in February + 6 in March = 65. The $12,000 paid on February 20 falls inside the window, so 2026 distributions are $20,000 + $12,000 = $32,000. That is less than the $50,000 of DNI, and DNI has no tax-exempt income, so the deduction is $32,000.\n\n**$40,000.** This also counts the $8,000 paid on March 20: $20,000 + $12,000 + $8,000. March 20 is the 79th day of 2027, past the window, so that payment counts only for 2027.\n\n**$50,000.** This deducts all of DNI. DNI is the ceiling on the deduction, not the deduction itself. The trust deducts only what it distributed, or is treated as distributing, for 2026.\n\nThe trust is taxed on the $50,000 - $32,000 = $18,000 of DNI it kept, less its $100 exemption, and the February payment cannot be counted again for 2027.",
+      "followups": [
+        "What is the trust's taxable income for 2026?",
+        "Can a simple trust make the 65-day election?",
+        "How is the March 20 payment treated in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00447.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the 65-day election, a timing tool for complex trusts.\n\nIncome a trust keeps is taxed at compressed rates: for 2026, the 37% rate applies to a trust's taxable income over $16,000. Income distributed to beneficiaries in lower brackets is taxed to them instead, so a trustee wants the distribution deduction set just right. The difficulty is that the year's income is not known until the year is over.\n\nThe 65-day election solves that. A complex trust can elect to treat distributions made within the **first 65 days** of the next year as made on the **last day** of the current year. The trustee can look at the final numbers and then distribute what it wants carried out for that year. A payment counted for the earlier year cannot be counted again for the later one.\n\nFor a calendar-year trust in 2027, the window closes on March 6: 31 days in January, 28 in February, and 6 in March.\n\n| Payment | Date | Counts for |\n|---|---|---|\n| $20,000 | During 2026 | 2026 |\n| $12,000 | February 20, 2027 | 2026, by election |\n| $8,000 | March 20, 2027 | 2027 |\n\nDistributions for 2026 are $32,000, below the $50,000 of DNI, so the deduction is $32,000. See [The Trust as a Conduit](/tcp/entity-tax-compliance/trusts#the-trust-as-a-conduit).",
+      "followups": [
+        "Does Pat report the February payment for 2026?",
+        "Does the net investment income tax apply to the trust?",
+        "Why does keeping income in a trust cost so much?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00447.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the end of the 65-day window.** January has 31 days and February 2027 has 28, for 59. Six more days reach 65, so the window ends March 6, 2027.\n2. **Sort the 2027 payments.** February 20 is inside the window, so the $12,000 counts as paid on December 31, 2026. March 20 is outside it, so the $8,000 counts for 2027.\n3. **Total the 2026 distributions.** $20,000 + $12,000 = $32,000.\n4. **Compare with DNI.** $32,000 is less than the $50,000 of DNI, so DNI does not limit the deduction.\n5. **Remove tax-exempt income.** DNI is all taxable interest, so there is nothing to remove.\n6. **State the deduction.** $32,000.\n\nThe answer is $32,000.\n\nOn the exam, count the days rather than relying on a remembered date: 31 + 28 + 6 = 65 in a normal year, and in a leap year February has 29 days, so the window ends a day earlier.",
+      "followups": [
+        "What if the second payment had been made on March 6?",
+        "What if DNI had been only $25,000?",
+        "How much interest does Pat report for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00447.mcq-explain-choices": 1,
+    "MCQ-TCP-00447.mcq-concept": 1,
+    "MCQ-TCP-00447.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00534",
+  "hash": "6052ff8ae19e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00534.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is weak evidence for the portal, because the test did not cover it. The first question about any test is whether it covered the systems within the engagement's scope, and Bear's examination covers the customer payroll portal, which the test left out.\n\n**Weak evidence for the portal, because the test did not cover it.** This is the answer. A penetration test of the corporate website and email system says little about the payroll portal and the systems that support it. However good the test was, it examined different systems.\n\n**Strong evidence, because the testers were qualified and independent.** Qualified, independent testers matter, and Bear's pass that question. But they cannot make a test relevant to a system they never examined.\n\n**Strong evidence, because the test was performed within the past year.** The test was performed last month, which meets an annual frequency. Timing cannot make up for a test that left the in-scope system out.\n\n**Weak evidence, because a black-box test simulates only outsiders.** This reaches the right conclusion for the wrong reason. A black-box test, starting from public information, is a legitimate approach that simulates an outside attacker, which suits controls over outside threats. The problem is what it covered, not how it was designed.",
+      "followups": [
+        "What should Bear do to support the portal's controls?",
+        "Would a gray-box test of the portal be better evidence?",
+        "Which criterion covers protection against outside threats?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00534.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a CPA evaluates an entity's penetration test as evidence.\n\nThe idea: a test report is evidence about the systems the test examined, and only those. A strong test of the wrong systems says little about the right ones. So before weighing anything else, the CPA checks what the test covered.\n\nThe rule: when a CPA uses an entity's scan or penetration test, four questions apply.\n\n| Question | Bear's test | Passes? |\n|---|---|---|\n| Did it cover the systems within the scope of the engagement? | Covered the website and email, not the payroll portal | No |\n| Was it performed as often as policy requires? | Annual, performed last month | Yes |\n| Were the testers qualified and independent? | Qualified testers from an independent firm | Yes |\n| Were findings fixed or formally accepted on time? | Not stated | Not at issue |\n\nThe test's black-box design, starting from nothing beyond public information, is not a weakness either. It simulates an outside attacker, which fits controls over outside threats.\n\nBear's examination covers the customer payroll portal and the systems that support it. The test passes the frequency and tester questions but fails the first, so it provides little evidence about the portal's controls. To rely on penetration testing for the portal, the service auditor would need a test that covered it.\n\nSo the report is weak evidence for the portal, because the test did not cover it.",
+      "followups": [
+        "How do black-box, gray-box, and white-box tests differ?",
+        "Which Trust Services Criterion names penetration testing?",
+        "Do vulnerability scans face the same four questions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00534.mcq-explain-choices": 1,
+    "MCQ-ISC-00534.mcq-concept": 1,
+    "MCQ-ISC-00534.mcq-remember": 1
+  }
+}

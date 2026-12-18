@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00986",
+  "hash": "a93273e9c19c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00986.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is financial control; employee. Pay, expenses, tools, and the chance of profit or loss are financial control facts, and here every one of them points toward an employee.\n\n**Behavioral control; employee.** The direction is right, but the category is wrong. Behavioral control looks at whether the business gives detailed instructions on how, when, and where to work and trains the worker in its methods. The facts here are about money and tools, not instructions.\n\n**Relationship of the parties; employee.** Again the direction is right but the category is wrong. The relationship category looks at employee benefits, written contracts, whether the relationship is indefinite or has a set end date, and whether the work is a key part of the regular business.\n\n**Financial control; independent contractor.** The category is right, but the direction is reversed. Financial facts point toward a contractor when the worker invests in her own equipment, pays her own expenses, can make or lose money, and offers services to the public. Grizzly's worker has the opposite on every count.\n\n**Financial control; employee.** This is the answer. A regular hourly wage, reimbursed expenses, tools supplied by the business, and no real chance of profit or loss all show that Grizzly controls the business side of the work.\n\nNo single category decides the question. The IRS weighs the evidence from all three, and a contract label such as \"independent contractor\" does not control if the facts point the other way.",
+      "followups": [
+        "What facts would show behavioral control here?",
+        "Can a written contract make her an independent contractor?",
+        "How can Grizzly get an IRS ruling on her status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00986.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the IRS's common law control test for deciding whether a worker is an employee or an independent contractor for employment taxes.\n\nThe idea: a business that controls only the result of the work is dealing with a contractor. A business that has the right to control what work is done and how it is done is dealing with an employee. Because control is hard to see directly, the IRS looks at evidence in three categories.\n\nThe rule:\n\n- **Behavioral control:** detailed instructions on how, when, and where to work, and training in the business's methods, point toward an employee.\n- **Financial control:** regular wages, reimbursed expenses, and tools provided by the business, with no real chance of profit or loss, point toward an employee. A worker who invests in her own equipment, pays her own expenses, can make or lose money, and offers services to the public points toward a contractor.\n- **Relationship of the parties:** benefits, an indefinite relationship, and work that is a key part of the regular business point toward an employee; a written contract for a specific project with a set end date points toward a contractor.\n\nApplied to Grizzly's network worker, the hourly wage, reimbursed expenses, supplied laptop and software, and lack of any chance of profit or loss are all financial control facts, and all point toward an employee. No single factor decides the question, but these weigh heavily.\n\nSee [The Common Law Control Test](/reg/business-law/government-regulation-of-business#the-common-law-control-test).",
+      "followups": [
+        "Does the FLSA use the same test?",
+        "What if she also worked for many other clients?",
+        "Which workers are classified by statute instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00986.mcq-explain-choices": 1,
+    "MCQ-REG-00986.mcq-concept": 1
+  }
+}

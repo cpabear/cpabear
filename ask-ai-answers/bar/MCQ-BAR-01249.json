@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01249",
+  "hash": "bcf3e566cc07",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01249.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.50. Total asset turnover is net revenue divided by average total assets, so both the numerator and the denominator need a step of preparation.\n\n**1.36.** This divides net revenue of $3,000,000 by ending total assets of $2,200,000. Revenue is earned over the whole year, while a balance sheet is a snapshot, so the denominator is the average of the beginning and ending balances.\n\n**1.50.** This is the answer. Net revenue is $3,160,000 - $160,000 = $3,000,000. Average total assets are ($1,800,000 + $2,200,000) ÷ 2 = $2,000,000. $3,000,000 ÷ $2,000,000 = 1.50.\n\n**1.58.** This uses gross sales of $3,160,000 in place of net revenue. Sales returns and allowances reduce revenue, and the ratio is built on net revenue, the revenue the company keeps.\n\n**1.67.** This divides net revenue by beginning total assets of $1,800,000. As with the ending balance, one snapshot does not represent the assets used during the whole year when both balances are given.\n\nPolar earned $1.50 of revenue for each dollar of assets. Net income is not part of this ratio, but it connects to it: return on assets of $240,000 ÷ $2,000,000 = 12.0% equals the net profit margin of 8.0% ($240,000 ÷ $3,000,000) times the turnover of 1.50, the first two terms of the DuPont model.",
+      "followups": [
+        "How does asset turnover fit into the DuPont model?",
+        "When should I use the ending balance instead of the average?",
+        "What would raise Polar's asset turnover without more sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01249.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the activity ratios, which measure how hard a company makes its assets work. Total asset turnover asks how many dollars of revenue each dollar of assets produces.\n\nThe rule is: total asset turnover = net revenue ÷ average total assets. Two details matter. The numerator is net revenue, after returns and allowances, because that is the revenue the company keeps. The denominator is an average, because a turnover ratio divides a flow for the whole year by a balance sheet amount, and one balance sheet is only a snapshot. Use the average of the beginning and ending balances when both are given, and the ending balance only when it is all you have.\n\nFor Polar, net revenue is $3,160,000 - $160,000 = $3,000,000, and average total assets are ($1,800,000 + $2,200,000) ÷ 2 = $2,000,000, so the turnover is 1.50. The number means little on its own. It is most useful against Polar's own trend or against competitors in the same industry.\n\nAsset turnover is also the middle term of the DuPont model, so it links efficiency to return: Polar's net profit margin of 8.0% times its turnover of 1.50 gives its return on assets of 12.0%.\n\nSee [Activity and Efficiency Ratios](/bar/business-analysis-historical/financial-statement-analysis#activity-and-efficiency-ratios).",
+      "followups": [
+        "How is inventory turnover different from total asset turnover?",
+        "Why do turnover ratios use average balances?",
+        "What does a falling asset turnover usually signal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01249.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net revenue.** Gross sales less returns and allowances: $3,160,000 - $160,000 = $3,000,000.\n2. **Average the asset balances.** Both balances are given, so average them: ($1,800,000 + $2,200,000) ÷ 2 = $2,000,000.\n3. **Divide.** $3,000,000 ÷ $2,000,000 = 1.50.\n4. **Set aside the extra fact.** Net income is used for return on assets, $240,000 ÷ $2,000,000 = 12.0%, not for turnover.\n\nThe answer is 1.50. On the exam, whenever a ratio divides an income statement flow by a balance sheet amount and both balances are given, average them.",
+      "followups": [
+        "What was Polar's return on assets for Year 2?",
+        "What was Polar's net profit margin?",
+        "How would selling idle equipment change the turnover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01249.mcq-explain-choices": 1,
+    "MCQ-BAR-01249.mcq-concept": 1,
+    "MCQ-BAR-01249.mcq-steps": 1
+  }
+}

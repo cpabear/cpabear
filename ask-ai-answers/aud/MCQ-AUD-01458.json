@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01458",
+  "hash": "bc4211894264",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01458.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the review is not effectively designed, because the clerk reviews her own changes. A control assigned to someone with incompatible duties fails the design test, however good its other features.\n\n**Effectively designed, because the report is complete and prompt.** Complete information and prompt review do answer two of the design questions: information and timing. But a design must pass all of them. A reviewer checking her own work fails the performer question, and the other strengths cannot make up for it.\n\n**Not effectively designed, because the clerk reviews her own changes.** This is the answer. The review exists to catch unauthorized vendor changes. The clerk who makes the changes could add a fictitious vendor, or change a real vendor's bank account, and then initial the report as if each change were authorized. Even performed exactly as prescribed, the review would not catch her.\n\n**Not effectively designed, because the review should be daily.** This reaches the right conclusion for the wrong reason. A weekly review finished within two days of the week's end is timely for vendor changes. The weakness is who performs the review, not when.\n\n**No conclusion until the review is tested across the year.** This mixes up design with operating effectiveness. Design is concluded from the control's description and the walkthrough. A test across the year is a separate step, needed only if the auditor plans to rely on the control.\n\nThe fix is a reviewer who cannot change the vendor master, so the person checking the changes is independent of the person making them.",
+      "followups": [
+        "Is this a design or an operation deficiency?",
+        "What other design questions should the auditor ask?",
+        "How should the auditor respond to this deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01458.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the design questions: whether the person who performs a control is independent of the work it checks.\n\nThe idea: a review is meant to be a second pair of eyes. If the reviewer is the same person whose work is being reviewed, there is no second pair of eyes, and the review cannot catch her own errors or fraud.\n\nThe rule: a control is effectively designed if, operated as prescribed by people with the necessary authority and competence, it can prevent, or detect and correct, a material misstatement in the assertion it addresses. The auditor works through seven questions: risk, coverage, precision, timing, performer, information, and follow-up. On the performer question, a control assigned to someone with incompatible duties is not effectively designed. A \"no\" to any question is a design deficiency.\n\nApplied to Honey: the review passes several questions. The report is complete, it comes from a log users cannot edit, and it is reviewed within two days. But the reviewer is the clerk who makes the vendor changes. She could add a fictitious vendor and approve it herself, and the review would never catch it. So the review is not effectively designed. Giving it to someone who cannot change the vendor master would fix the design.\n\nSee [Is the Control Effectively Designed?](/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed).",
+      "followups": [
+        "What if the reviewer lacked the needed competence?",
+        "How does precision differ from coverage?",
+        "Why does the report's source matter for design?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01458.mcq-explain-choices": 1,
+    "MCQ-AUD-01458.mcq-concept": 1
+  }
+}

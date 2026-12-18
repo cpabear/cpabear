@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01211",
+  "hash": "1d2c2e63eaa8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01211.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a nonprofit that expended $1,200,000 of federal awards passed through by a state. A single audit is required when a non-federal entity expends $1,000,000 or more of federal awards in its fiscal year, and awards received through a pass-through entity count.\n\n**A nonprofit that expended $1,200,000 passed through by a state.** This is the answer. A nonprofit is a non-federal entity, and money a state passes through to it as a subrecipient is a federal award to it, just like a grant received directly from a federal agency. Its $1,200,000 of expenditures meets the $1,000,000 threshold.\n\n**A city awarded $3,000,000 that expended $900,000.** This looks at the award instead of the spending. The trigger is federal awards expended during the fiscal year, not the amount awarded or received. The city spent $900,000, below $1,000,000, so no single audit is required this year, although its records must remain available to federal agencies, pass-through entities, and the GAO.\n\n**A for-profit company that expended $5,000,000 under federal research contracts.** The amount is large, but Subpart F applies only to non-federal entities: states, local governments, Indian tribes, institutions of higher education, and nonprofits. A for-profit company is outside it.\n\n**A nonprofit with $700,000 of grants and $500,000 earned as a vendor.** This adds vendor fees to federal awards. Payments an entity earns as a contractor, selling goods or services under someone else's award, are not federal awards to it. Only the $700,000 of grants counts, and that is below the threshold. Adding the $500,000 to reach $1,200,000 is the mistake.",
+      "followups": [
+        "Why did the threshold change from $750,000?",
+        "How does a pass-through entity tell a subrecipient from a contractor?",
+        "Do noncash awards like food commodities count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01211.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who must have a single audit and what counts toward the threshold. The Single Audit Act replaces a stream of agency-by-agency audits with one audit of the whole entity, but only for entities that spend enough federal money.\n\nThe rule has three parts:\n\n- **Who:** non-federal entities, meaning states, local governments, Indian tribes, institutions of higher education, and nonprofits. For-profit entities are outside Subpart F.\n- **What counts:** federal awards, whether received directly from a federal agency or as a subrecipient through a pass-through entity. Payments earned as a contractor, selling goods or services under someone else's award, are not federal awards.\n- **How much:** $1,000,000 or more of federal awards **expended** during the fiscal year, for fiscal years beginning on or after October 1, 2024. The amount awarded or received does not matter.\n\nApplied to the four entities:\n\n| Entity | Federal awards expended | Single audit? |\n|---|---|---|\n| Nonprofit with pass-through awards | $1,200,000 | Yes |\n| City awarded $3,000,000 | $900,000 | No |\n| For-profit company | Not a non-federal entity | No |\n| Nonprofit with grants and vendor fees | $700,000 | No |\n\nOnly the nonprofit with $1,200,000 of pass-through awards expended meets every part of the test, so it must have a single audit (or, in limited cases, a program-specific audit). See [When Is a Single Audit Required?](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#when-is-a-single-audit-required)",
+      "followups": [
+        "What happens to an entity below the $1,000,000 threshold?",
+        "When can an entity choose a program-specific audit?",
+        "How are federal loan programs counted toward the threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01211.mcq-explain-choices": 1,
+    "MCQ-AUD-01211.mcq-concept": 1,
+    "MCQ-AUD-01211.mcq-remember": 1
+  }
+}

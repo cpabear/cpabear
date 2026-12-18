@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00341",
+  "hash": "0903a481f05e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00341.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,992. A decrease in the estimated cash flows of an asset retirement obligation is discounted at the original credit-adjusted risk-free rate, 6%, for the periods left until settlement. From the beginning of Year 5 to the end of Year 10 is 6 periods: $200,000 × 0.704961 = $140,992.\n\n**$0.** This leaves the obligation unchanged until the facility is removed. A revised estimate of the cash flows adjusts the liability, and the asset retirement cost, in the period the estimate changes.\n\n**$126,034.** This discounts the decrease at the current 8% rate: $200,000 × 0.630170. The current rate is used for increases, which add a new layer to the obligation. A decrease reduces layers already recorded, so it is discounted at the rate used when the obligation was first recognized.\n\n**$140,992.** This is the answer: $200,000 × 0.704961, the present value of the decrease at the original 6% for 6 periods.\n\n**$200,000.** This reduces the obligation by the undiscounted change. The obligation is carried at present value, so the change in it is a present value too.\n\nThe reduction comes off the asset retirement cost as well:\n\n```journal\nJan 1, Year 5\nDr. Asset retirement obligation[l] 140,992\nCr. Storage facility (asset retirement cost)[a] 140,992\n```",
+      "followups": [
+        "What if the estimate had increased by $200,000?",
+        "How does the reduction change future depreciation?",
+        "Why is no gain recognized on the decrease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00341.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change in the estimated retirement cost is measured for an asset retirement obligation (ARO).\n\nIn plain English: an ARO is carried at the present value of the future retirement cost. When the estimate of that cost changes, the liability changes by the present value of the change, and the asset retirement cost moves with it, so the change flows through future depreciation rather than hitting income at once.\n\nThe rule is in the rate:\n\n| Revision | Discount rate | Why |\n|---|---|---|\n| Increase in estimated cash flows | Current credit-adjusted risk-free rate | Adds a new layer to the obligation, measured like a new liability |\n| Decrease in estimated cash flows | Original rate used when the obligation was first recognized | Reduces the layer already recorded, at the rate it was recorded at |\n\nThe periods run from the revision to the settlement date.\n\nApplied to Panda: the estimate falls by $200,000, so use the original 6%. The removal is due at the end of Year 10, and the revision happens at the beginning of Year 5, leaving 6 periods (Years 5 through 10). $200,000 × 0.704961 = $140,992. Panda reduces both the ARO and the storage facility's asset retirement cost by $140,992. From Year 5 on, accretion is computed on the reduced liability, and depreciation on the reduced asset retirement cost. See [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20).",
+      "followups": [
+        "How does ASC 420 treat a revised exit cost estimate?",
+        "What is accretion's rate after the revision?",
+        "How is the settlement gain or loss measured later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00341.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide the direction.** The estimate falls by $200,000: a decrease.\n2. **Pick the rate.** A decrease is discounted at the original rate, 6%, not the current 8%.\n3. **Count the periods.** From the beginning of Year 5 to the end of Year 10: Years 5, 6, 7, 8, 9, and 10, or 6 periods.\n4. **Pick the factor.** Present value of $1, 6 periods, 6%: 0.704961.\n5. **Compute.** $200,000 × 0.704961 = $140,992.20, or $140,992.\n6. **Record it.** Reduce the ARO and the asset retirement cost by $140,992.\n\nThe answer is $140,992. On the exam, remember the ARO rate rule by direction: up uses the current rate, down uses the original rate.",
+      "followups": [
+        "What if the revision came at the beginning of Year 7?",
+        "What if the original rate had been 8%?",
+        "How much lower is Year 5 accretion after the revision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00341.mcq-explain-choices": 1,
+    "MCQ-FAR-00341.mcq-concept": 1,
+    "MCQ-FAR-00341.mcq-steps": 1
+  }
+}

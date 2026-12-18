@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01178",
+  "hash": "5f8f881641e1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01178.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($400,000); $0. The subsidy to the transit fund crosses into business-type activities, so it reduces the change in net position of governmental activities, while the transfer to the debt service fund is eliminated. For the primary government as a whole, transfers net to zero.\n\n**($650,000); ($650,000).** This treats both transfers as if the resources left the city: $400,000 + $250,000 = $650,000. A transfer moves resources among the city's own funds, so neither changes the net position of the primary government as a whole.\n\n**($650,000); $0.** This gets the total right but keeps the $250,000 transfer to the debt service fund in governmental activities. Both funds are governmental, so the transfer out and the transfer in are eliminated within that column and have no net effect.\n\n**($400,000); ($400,000).** This treats the transit subsidy as an expense of the primary government. It is a transfer between the two columns, ($400,000) for governmental activities and $400,000 for business-type activities, and the two offset in the total column.\n\n**($400,000); $0.** This is the answer. The change in net position of governmental activities falls by the $400,000 on the transfers line, that of business-type activities rises by the same amount, and the total primary government is unaffected.",
+      "followups": [
+        "How does the transit fund report the $400,000 in its fund statements?",
+        "What entry eliminates the debt service transfer?",
+        "How does the general fund report these in its own statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01178.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what interfund transfers do to net position in the government-wide statement of activities.\n\nThe idea: the statement of activities has a column for governmental activities, one for business-type activities, and a total for the primary government. A transfer moves the city's own resources from one fund to another. It can make one column richer and the other poorer, but it cannot make the city as a whole richer or poorer.\n\nThe treatment depends on where the two funds sit:\n\n| Transfer | Governmental activities | Business-type activities | Total |\n|---|--:|--:|--:|\n| General fund to transit fund (enterprise), $400,000 | ($400,000) | $400,000 | $0 |\n| General fund to debt service fund (governmental), $250,000 | Eliminated | | |\n\nThe transit subsidy crosses the columns, so it goes on the transfers line: it lowers the change in net position of governmental activities and raises that of business-type activities by the same amount, netting to zero in the total. The debt service transfer is eliminated, because its transfer out and transfer in are in the same column.\n\nSo the effects are ($400,000) for governmental activities and $0 for the total primary government. See [Step 3: The Result](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#step-3-the-result).",
+      "followups": [
+        "Why is the debt service transfer eliminated?",
+        "How do internal balances compare with the transfers line?",
+        "What if the subsidy went to an internal service fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01178.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Place each fund.** The general fund and the debt service fund are governmental activities. The transit fund, an enterprise fund, is business-type activities.\n2. **Eliminate the transfer within a column.** The $250,000 to the debt service fund is a transfer out and a transfer in, both in governmental activities, so it is eliminated with no net effect.\n3. **Carry the crossing transfer to the transfers line.** The $400,000 to the transit fund: ($400,000) for governmental activities and $400,000 for business-type activities.\n4. **Total the primary government.** ($400,000) + $400,000 = $0.\n5. **Answer in the order asked.** Governmental activities, then the total: ($400,000); $0.\n\nOn the exam, transfers never change the total primary government column. A choice that shows a total effect from transfers alone can be ruled out.",
+      "followups": [
+        "What would business-type activities show for these transfers?",
+        "What if the debt service fund sent money to the transit fund?",
+        "What if the general fund also lent the transit fund cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01178.mcq-explain-choices": 1,
+    "MCQ-BAR-01178.mcq-concept": 1,
+    "MCQ-BAR-01178.mcq-steps": 1
+  }
+}

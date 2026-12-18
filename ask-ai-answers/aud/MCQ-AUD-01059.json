@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01059",
+  "hash": "5f85a644b2c3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01059.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to treat it as the correction of a misstatement, with an emphasis-of-matter paragraph. ASC 250 treats a change from a principle that is not generally accepted to one that is as the correction of an error. Grizzly's old practice misstated its earlier statements, and the restatement of Year 1 is material, so the auditor's report includes an emphasis-of-matter paragraph about the correction.\n\n**As a voluntary change in principle that management must justify as preferable.** Preferability is a question only when an entity chooses between two acceptable principles. Expensing material equipment purchases was never acceptable, so there is no choice to justify.\n\n**As a change in accounting estimate, applied prospectively from Year 2 on.** A change in estimate revises a judgment, such as a useful life, based on new information. Moving from an unacceptable method to GAAP corrects an error, and the prior period is restated, as Grizzly has done.\n\n**As a reclassification, which needs no paragraph in the auditor's report.** A reclassification changes where amounts are presented. Grizzly's change alters the amounts themselves: costs that were expensed are now capitalized and depreciated.\n\n**As the correction of a misstatement, with an emphasis-of-matter paragraph.** This is the answer. The paragraph appears in its own section, describes the correction, refers to the note that explains it, and states that the opinion is not modified. The auditor evaluates the restatement and its disclosure as it would any other correction.\n\nThat the change raises Year 2 net income has nothing to do with how it is classified.",
+      "followups": [
+        "Would an issuer's auditor use an explanatory paragraph instead?",
+        "How long does the emphasis paragraph stay in later reports?",
+        "What if Grizzly hadn't restated Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01059.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a classification rule: not every switch in accounting method is a change in accounting principle.\n\nA change in accounting principle is a move from one **generally accepted** principle to another. The entity had two acceptable choices and picked a different one. ASC 250 treats a move from a principle that is **not** generally accepted to one that is as the **correction of an error**. The old method was never acceptable, so the earlier statements were misstated, and the change fixes them.\n\n| Kind of change | What it is | Accounting | Report |\n|---|---|---|---|\n| Acceptable to acceptable | Change in principle | Generally retrospective; voluntary changes need a preferability justification | Emphasis-of-matter paragraph if material |\n| Unacceptable to acceptable | Correction of an error | Restate the prior periods presented | Emphasis-of-matter paragraph about the correction if material |\n| New information about a judgment | Change in estimate | Prospective | No paragraph |\n\nGrizzly expensed every equipment purchase under $40,000 per item, and those purchases were material in total, so the practice was not in accordance with GAAP. Capitalizing and depreciating the equipment is a move from unacceptable to acceptable: a correction of an error. No preferability justification is involved, Grizzly restates Year 1, and because the effect is material, the auditor's report includes an emphasis-of-matter paragraph about the correction of a material misstatement in previously issued statements. See [From an Unacceptable Principle to an Acceptable One](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#from-an-unacceptable-principle-to-an-acceptable-one).",
+      "followups": [
+        "Why does ASC 250 reserve \"restatement\" for error corrections?",
+        "How does a reclassification differ from this change?",
+        "Is the opinion ever modified for a correction like this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01059.mcq-explain-choices": 1,
+    "MCQ-AUD-01059.mcq-concept": 1,
+    "MCQ-AUD-01059.mcq-remember": 1
+  }
+}

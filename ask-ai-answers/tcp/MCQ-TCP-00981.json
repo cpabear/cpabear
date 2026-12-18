@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00981",
+  "hash": "2bd3ea32e4ae",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00981.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the C corporation that owns 3% of Bear Co.'s stock. An S corporation may have only eligible shareholders, and a corporation is never one, however small its stake.\n\n**C corporation owning 3%.** Eligible shareholders are individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations. Corporations and partnerships are not on the list, and there is no exception for a small holding. While the C corporation owns any Bear Co. stock, Bear Co. cannot elect.\n\n**Resident alien.** This one tempts candidates who remember \"U.S. citizens\" but forget \"or residents.\" An individual who is a U.S. resident is an eligible shareholder without being a citizen. Only a nonresident alien is barred.\n\n**105 shareholders, including a mother and five descendants.** The 100-shareholder limit counts members of a family as one shareholder. The six family members count as one, so Bear Co. has 99 other individuals plus one family, or 100 shareholders. That is the maximum, not over it.\n\n**Business purpose for a June 30 fiscal year.** An S corporation generally uses a calendar year, but a business purpose for a fiscal year, or a §444 election, is an exception. The tax year is not one of the eligibility requirements, so it does not bar the election.\n\n| Fact | Rule it touches | Bars the election? |\n|---|---|---|\n| C corporation owns 3% | Eligible shareholders | Yes |\n| Resident alien shareholder | Eligible shareholders | No |\n| 105 holders, 6 in one family | 100-shareholder limit | No |\n| Fiscal year with a business purpose | Tax year | No |",
+      "followups": [
+        "Does nonvoting common stock count as a second class?",
+        "Can an estate hold S corporation stock?",
+        "What if the C corporation sold its shares before electing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00981.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who may own an S corporation. Because an S corporation's income is taxed to its owners rather than to the corporation, the law keeps the ownership simple and limits it to owners whose tax can be traced.\n\nThe rule: a corporation can elect and keep S status only if it is a domestic corporation with:\n\n- no more than 100 shareholders, counting members of a family as one;\n- only eligible shareholders: individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations, but not partnerships, corporations, or nonresident aliens; and\n- one class of stock, though differences in voting rights alone are allowed.\n\nSeparately, an S corporation generally must use a calendar year unless it has a business purpose for a fiscal year or makes a §444 election.\n\nApplied to Bear Co.: the C corporation is an ineligible shareholder, and the rule has no minimum stake, so a 3% holding bars the election. The resident alien is eligible because residents qualify alongside citizens. The mother and her five descendants count as one shareholder, which brings Bear Co. to exactly 100. The fiscal year is a tax-year question with its own exception, not an eligibility test.\n\nThe chapter's [Eligibility in Brief](/tcp/entity-tax-compliance/s-corporations#eligibility-in-brief) section sums up these requirements, and the next section shows what happens to the year when an election ends.",
+      "followups": [
+        "When does an election end if a partnership buys shares?",
+        "How is income split between the S and C short years?",
+        "Who must consent to closing the books after a termination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00981.mcq-explain-choices": 1,
+    "MCQ-TCP-00981.mcq-concept": 1
+  }
+}

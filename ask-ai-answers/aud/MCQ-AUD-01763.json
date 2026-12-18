@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01763",
+  "hash": "a78a5c1ae4ee",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01763.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is April 1 through December 31. Two timing factors add to the evidence about a control: testing it over a longer period, and testing it closer to year-end, the date the ICFR opinion speaks to. This period is the only one that is best on both.\n\n**April 1 through December 31.** Nine months, ending at year-end. It is as long as the longest alternative and reaches the as-of date, so the sample shows how the control worked over a long stretch, right up to December 31, Year 2.\n\n**December 1 through December 31.** This is as close to year-end as a period can be, which is a strength, but one month is short. A sample from a single month shows less about whether the control operates effectively over time.\n\n**January 1 through March 31.** This period has neither strength: it is short, and it ends nine months before year-end. It gives the least evidence about whether the control was effective on December 31.\n\n**January 1 through September 30.** This is as long as the answer's period, but it stops three months short of year-end. The auditor would then have to decide what additional evidence it needs about October through December, the remaining period, so this plan gives less evidence as of year-end than one that runs to December 31.\n\n| Period | Length | Ends at year-end? |\n|---|---|---|\n| April 1 to December 31 | 9 months | Yes |\n| December 1 to December 31 | 1 month | Yes |\n| January 1 to March 31 | 3 months | No, 9 months before |\n| January 1 to September 30 | 9 months | No, 3 months before |\n\nThe sample size is the same in each plan, so it does not tip the comparison. Only the timing does.",
+      "followups": [
+        "What decides how much roll-forward evidence is needed?",
+        "What if Polar replaced the control in October?",
+        "Must a superseded control be tested for the ICFR opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01763.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the timing of control tests affects the evidence for an opinion on ICFR.\n\nThe idea: the ICFR opinion says whether controls were effective on one date, the fiscal year-end. Evidence from early in the year is old news by then, and evidence from a short window shows little about whether the control works consistently. The best evidence covers a long stretch that reaches the as-of date.\n\nThe rule: testing a control over a longer period gives more evidence than testing it over a short one, and testing closer to year-end gives more evidence than testing earlier in the year. The auditor balances the two, testing close enough to year-end to support an opinion as of that date, over a period long enough to show that the control operates effectively. When it tests at an interim date, it determines what additional evidence it needs about the remaining period, considering the control's risk, the interim results, the length of the remaining period, and possible changes in ICFR.\n\nApplied to Polar's daily review: April through December is nine months long and ends at year-end, so it wins on both factors. January through September is just as long but leaves three months to roll forward. December alone is close but short, and the first quarter is short and early. With the same sample size in every plan, the timing decides.\n\nThe chapter's section [Timing of Tests and Changes in Controls](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#timing-of-tests-and-changes-in-controls) covers timing, roll-forward evidence, and controls replaced during the year.",
+      "followups": [
+        "How does the auditor roll forward interim test results?",
+        "Can a control replaced before year-end support an unqualified opinion?",
+        "Why does the ICFR opinion speak as of year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01763.mcq-explain-choices": 1,
+    "MCQ-AUD-01763.mcq-concept": 1
+  }
+}

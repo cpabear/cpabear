@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01224",
+  "hash": "ac5f624829b8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01224.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Debit; $50,000.\" Planned inflows of $6,400,000 + $300,000 = $6,700,000 fall short of planned outflows of $6,250,000 + $500,000 = $6,750,000 by $50,000, and a planned deficit is a debit to Budgetary Fund Balance.\n\n**Debit; $50,000.** This is the answer. Budgetary Fund Balance is the balancing figure: ($6,400,000 + $300,000) - ($6,250,000 + $500,000) = -$50,000. A negative result is a planned deficit, so it goes on the debit side with the other planned inflows to balance the entry.\n\n**Debit; $350,000.** This leaves out the estimated transfer in: $6,400,000 - ($6,250,000 + $500,000) = -$350,000. The $300,000 expected from the special revenue fund is an estimated other financing source, debited in the budget entry along with estimated revenues.\n\n**Credit; $150,000.** This compares only estimated revenues with appropriations: $6,400,000 - $6,250,000 = $150,000, a surplus. The budget entry also records the estimated transfers in and out, and the $500,000 transfer out more than wipes out that surplus once the $300,000 transfer in is added.\n\n**Credit; $450,000.** This leaves out the estimated transfer out: ($6,400,000 + $300,000) - $6,250,000 = $450,000. The $500,000 transfer to the debt service fund is an estimated other financing use, credited in the budget entry along with appropriations.\n\nThe full entry:\n\n```journal\nDr. Estimated Revenues[bud] 6,400,000\nDr. Estimated Other Financing Sources[bud] 300,000\nDr. Budgetary Fund Balance[bud] 50,000\nCr. Appropriations[bud] 6,250,000\nCr. Estimated Other Financing Uses[bud] 500,000\n```",
+      "followups": [
+        "How would the entry change with a $200,000 transfer out?",
+        "What does a debit balance in Budgetary Fund Balance mean?",
+        "How is this entry closed at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01224.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to record a budget that includes transfers, and how Budgetary Fund Balance balances it.\n\nThe idea: the budget entry puts the whole plan on the books. Everything the county expects to receive is on one side, and everything it is authorized to pay out is on the other. Transfers between funds are part of that plan, even though they are not revenues or expenditures. If the planned outflows are larger, the county plans to draw down its fund balance, a planned deficit.\n\nThe rule: expected inflows (Estimated Revenues and Estimated Other Financing Sources) are debits, authorized outflows (Appropriations and Estimated Other Financing Uses) are credits, and Budgetary Fund Balance is the balancing figure:\n\n$$\\text{Budgetary Fund Balance} = (\\text{Estimated Revenues} + \\text{Estimated OFS}) - (\\text{Appropriations} + \\text{Estimated OFU})$$\n\nA positive result is a planned surplus and is credited. A negative result is a planned deficit and is debited.\n\n| Side | Item | Amount |\n|---|---|--:|\n| Inflows | Estimated revenues | $6,400,000 |\n| | Estimated transfer in | 300,000 |\n| | Total | $6,700,000 |\n| Outflows | Appropriations | $6,250,000 |\n| | Estimated transfer out | 500,000 |\n| | Total | $6,750,000 |\n| Difference | Planned deficit | ($50,000) |\n\nGrizzly debits Budgetary Fund Balance $50,000. See [Example: Original Budget With a Deficit and Transfers](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#example-original-budget-with-a-deficit-and-transfers).",
+      "followups": [
+        "Are transfers in and out recorded as revenues or expenditures?",
+        "What happens to this deficit when the budget is amended?",
+        "Does the planned deficit reduce reported fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01224.mcq-explain-choices": 1,
+    "MCQ-BAR-01224.mcq-concept": 1,
+    "MCQ-BAR-01224.mcq-remember": 1
+  }
+}

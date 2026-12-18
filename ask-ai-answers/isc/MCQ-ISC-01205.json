@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01205",
+  "hash": "028a20ae028a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01205.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.5%. Items kept under valid legal holds are not deviations, and once the sample is extended, all 40 items are evaluated together.\n\n**2.5%.** This is the answer. The 3 items on legal hold were handled as the control provides: the service auditor inspected hold notices approved by the general counsel, dated before the deletion due dates, and recorded in the register. That leaves one deviation, the skipped deletion script. Its cause was isolated, so the service auditor tested 15 more contracts and found nothing else: 1 / 40 = 2.5%.\n\n**4.0%.** This divides the one deviation by the original sample of 25: 1 / 25 = 4.0%. Extending the sample means the service auditor evaluates all 40 items together, not the first 25 alone.\n\n**10.0%.** This counts the 3 legal holds as deviations: 4 / 40 = 10.0%. A legal hold is an exception the control itself provides for. Once corroborated, those items show the control working as designed, not failing.\n\n**16.0%.** This makes both mistakes, counting the legal holds and ignoring the extension: 4 / 25 = 16.0%.\n\nThe 220 contracts in the population do not enter the rate either; a sample deviation rate divides deviations by items sampled. The one deviation is still reported in the results with the 40 contracts tested, and because the control serves both C1.2 and P4.3, it is evaluated against each criterion as a single deviation.",
+      "followups": [
+        "What if a hold notice was dated after the due date?",
+        "Why may the sample be extended only for isolated causes?",
+        "How would the results entry describe this deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01205.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two parts of evaluating a deletion control: separating items the control handles from true deviations, and measuring the deviation rate after an extended sample.\n\nThe idea: not every item that looks wrong is an exception. A control that provides for legal holds is working when it keeps data under a valid hold. But management's explanation is only evidence to corroborate, so the service auditor inspects the hold notices before treating the items as handled.\n\nThe rule: an item kept under a documented, approved legal hold that was in place before the deletion due date is neither a design deficiency nor an operating deviation. A real deviation with an isolated cause in a sample of 25 lets the service auditor test 15 more items and evaluate all 40 together; the control is supported only if nothing else turns up. When one control serves two criteria, its failure is one deviation, evaluated against each.\n\nApplied to Bear: 4 of 25 clients still had data. Three were on legal holds that the service auditor corroborated, so they are not deviations. The fourth was a skipped script with an isolated cause. After 15 more contracts came back clean, the rate is 1 / 40 = 2.5%, which is evaluated against the tolerable rate for both C1.2 and P4.3. The deviation is still reported in the results.\n\nThe chapter's [Case 4: Confidentiality and Privacy](/isc/soc-engagements/soc-2-control-cases#case-4-confidentiality-and-privacy) works through the same evidence at Polar Inc.",
+      "followups": [
+        "Why query all tickets closed without a script log?",
+        "Do the legal holds appear in the results entry?",
+        "Is 1 deviation in 40 within the usual tolerable rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01205.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the 4 exceptions.** Three clients' data was kept under legal holds approved by the general counsel, dated before the deletion due dates, and recorded in the register. Those items are the control working as designed. One item, the skipped script, is a deviation.\n2. **Count the items sampled.** The original 25 plus the 15 added after the isolated deviation: 25 + 15 = 40.\n3. **Count the deviations.** The 15 added items had no exceptions, so the total stays at 1.\n4. **Compute the rate.** 1 / 40 = 2.5%.\n5. **Ignore the population.** The 220 contracts are what the sample was drawn from; the rate divides by the 40 items tested.\n\nThe answer is 2.5%. On the exam, corroborate and set aside the items the control itself provides for before you count deviations.",
+      "followups": [
+        "What rate would 2 deviations in 40 give?",
+        "Could 1 deviation in 25 be accepted without extending?",
+        "How is one deviation evaluated against both C1.2 and P4.3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01205.mcq-explain-choices": 1,
+    "MCQ-ISC-01205.mcq-concept": 1,
+    "MCQ-ISC-01205.mcq-steps": 1
+  }
+}

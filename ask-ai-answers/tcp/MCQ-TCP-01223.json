@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01223",
+  "hash": "06ecd9e47cb7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01223.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to sell the land to an unrelated buyer and let Reese buy a similar parcel. Section 267 disallows a loss on any sale to a related party, so the only plan that saves Logan's loss is one in which the buyer is not related to him.\n\n**Sell to Reese at an appraised price.** An independent appraisal shows the price is fair market value, which matters in a bargain sale, where it measures the gift. It does nothing for §267. The rule disallows a loss on a sale to a related party even at fair market value and with a good business reason, and a daughter is a lineal descendant.\n\n**Sell to Polar.** Logan owns only 45% of Polar directly, which looks like it is below the line. But under §267(c) he is treated as owning his daughter's 10%, so he owns 55%, and a loss on a sale to a corporation he owns more than 50% of is disallowed. This is the chapter's warning: count constructive ownership before concluding that two parties are not related.\n\n**Sell to Reese, who resells later.** Logan's loss is disallowed at the first sale. When Reese later sells to an unrelated buyer, his disallowed loss can reduce her gain, but Logan never deducts it, and if she sells at a loss, it gives no benefit at all.\n\n**Sell to an unrelated buyer while Reese buys a similar parcel.** This is the answer. A sale on the open market is outside §267, so Logan recognizes his $300,000 - $220,000 = $80,000 capital loss. Reese can buy land in the same area separately, so the family still owns property there.",
+      "followups": [
+        "What if Logan owned only 40% of Polar?",
+        "Is a sale to Logan's brother-in-law a related party sale?",
+        "Can Reese use Logan's disallowed loss on a later sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01223.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the chapter's planning advice for a client who wants to deduct a loss on property the family would like to keep.\n\nThe idea: §267 is mechanical. It disallows a loss on any sale or exchange with a related party, even at fair market value and even with a sound business reason. Planning cannot make a related sale work; it can only change the buyer.\n\nThe rules that drive the planning:\n\n- **Related parties under §267** include family members (siblings, a spouse, ancestors, and lineal descendants) and a corporation the seller owns more than 50% of, directly or constructively.\n- **Constructive ownership** adds a family member's shares in full, so an owner just under 50% may still be related once a child's or spouse's shares are counted.\n- **The disallowed loss** is never deducted by the seller. Only the related buyer can use it, and only to reduce a gain on a later sale to an unrelated party.\n\nThe chapter's advice follows: sell to an unrelated buyer on the open market, and if the family wants similar property, let the related person buy a similar asset separately.\n\nApplied here: a sale to Reese fails, whatever the appraisal says. A sale to Polar fails too, because Logan's 45% plus Reese's 10% makes 55%. A sale to Reese followed by her resale fails, because Logan never deducts the loss. Selling to an unrelated buyer lets Logan recognize his $80,000 capital loss, and Reese can still buy a parcel in the area.\n\nSee [Planning Considerations](/tcp/property-transactions/related-party-transactions#planning-considerations).",
+      "followups": [
+        "When is a sale below fair market value partly a gift?",
+        "How could Logan get his Polar ownership below the line?",
+        "Are in-laws related parties under §267?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01223.mcq-explain-choices": 1,
+    "MCQ-TCP-01223.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00608",
+  "hash": "63eca49b2c89",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00608.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. A contribution of mortgaged property is tax-free only until the partner's net relief from the debt exceeds his basis.\n\n**$0.** This treats every contribution as tax-free under §721. When the partnership assumes a partner's debt, the relief is treated as a distribution of money to the partner, and money distributed in excess of basis is gain. Section 721 does not override that.\n\n**$15,000.** This is the answer. Grizzly's assumption of the $100,000 mortgage is a deemed distribution of $100,000 to Jordan. As a 25% partner, he picks up 25% × $100,000 = $25,000 of the partnership's new liability, a deemed contribution of money. His net relief is $100,000 - $25,000 = $75,000, which exceeds his $60,000 basis in the building by $75,000 - $60,000 = $15,000. That excess is gain, and his outside basis is zero.\n\n**$40,000.** This compares the whole mortgage with Jordan's basis: $100,000 - $60,000 = $40,000. Jordan does not shed all of the debt; as a partner he keeps a $25,000 share of it, so his net relief is only $75,000.\n\n**$75,000.** This is the net debt relief itself. Relief up to Jordan's $60,000 basis just reduces his basis to zero. Only the $15,000 beyond it is gain.\n\nThe building's $400,000 FMV is there to distract. It explains why Jordan gets a 25% interest, but the gain depends only on his basis and the debt.",
+      "followups": [
+        "How much should Jordan pay down the mortgage first?",
+        "Is the $15,000 gain capital or ordinary?",
+        "What would change if Jordan's liability share were 60%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00608.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how liabilities enter a contribution of property, and when they make an otherwise tax-free contribution taxable.\n\nIn plain English, the Code treats partnership debt like cash. When the partnership takes over a partner's debt, the partner is treated as receiving cash equal to the debt he no longer owes. When the partner takes on a share of the partnership's debt, he is treated as contributing cash. The two offset, and only the net relief matters. Like any cash distribution, net relief is tax-free up to the partner's basis, and any excess is gain.\n\n| Jordan's outside basis | Amount |\n|---|---:|\n| Basis in the building contributed | $60,000 |\n| Plus share of Grizzly's new liability (25% × $100,000) | 25,000 |\n| Less mortgage assumed by Grizzly | (100,000) |\n| Result before the gain | ($15,000) |\n\nBasis cannot go below zero, so the $15,000 shortfall is gain and Jordan's outside basis is zero.\n\nThe planning point is the chapter's \"watch liabilities\" strategy. Each dollar Jordan pays down before contributing cuts the mortgage by a dollar and his share of it by 25 cents, so his net relief falls by 75 cents. A paydown of $15,000 ÷ 75% = $20,000 leaves net relief of 75% × $80,000 = $60,000, exactly his basis, and no gain. See [Planning Points for Contributions](/tcp/entity-tax-planning/tax-planning-for-partnerships#planning-points-for-contributions).",
+      "followups": [
+        "Why is debt relief treated as a cash distribution?",
+        "Would a bigger share of the debt help Jordan?",
+        "What is Jordan's outside basis after paying down $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00608.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with Jordan's basis in the building.** $60,000.\n2. **Measure the debt relief.** Grizzly assumes the $100,000 mortgage: a deemed distribution of $100,000.\n3. **Measure Jordan's share of the new partnership liability.** 25% × $100,000 = $25,000, a deemed contribution of money.\n4. **Net the two.** $100,000 - $25,000 = $75,000 of net relief.\n5. **Compare net relief with basis.** $75,000 - $60,000 = $15,000 in excess of basis.\n6. **Recognize the excess as gain.** Jordan has $15,000 of gain, and his outside basis is zero.\n\nAnswer: $15,000.\n\nOn mortgaged-property contributions, always net the partner's own share of the debt against the relief before comparing with basis. Comparing the gross mortgage with basis is the most common wrong turn.",
+      "followups": [
+        "What if Grizzly had $40,000 of other liabilities?",
+        "What if Jordan's basis in the building were $90,000?",
+        "What if Jordan contributed $15,000 of cash too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00608.mcq-explain-choices": 1,
+    "MCQ-TCP-00608.mcq-concept": 1,
+    "MCQ-TCP-00608.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00169",
+  "hash": "3633ec7955de",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00169.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,000. The query keeps only payments dated later than their vendor's InactiveDate. Payments 2 ($8,000) and 4 ($5,000) qualify: $8,000 + $5,000 = $13,000.\n\n**$13,000.** This is the answer. Payment 2, on April 20, came after vendor 410 was deactivated on March 31. Payment 4, on August 5, came after vendor 420 was deactivated on June 30. Payment 1 came before its vendor's deactivation, payment 3 on the same day, and payment 5 went to an active vendor, so none of those is kept.\n\n**$15,000.** This also counts payment 3: $13,000 + $2,000 = $15,000. Payment 3 was made on June 30, the day vendor 420 was deactivated. The query's condition is `p.PaymentDate > v.InactiveDate`, later than, and a date is not later than itself.\n\n**$18,000.** This counts every payment to the two deactivated vendors: $3,000 + $8,000 + $2,000 + $5,000 = $18,000. It includes payment 1, made on March 15, before vendor 410 was deactivated, and payment 3, made on the day. The query compares each payment's date with its own vendor's InactiveDate, so payments made while a vendor was active drop out.\n\n**$20,000.** This also counts payment 5, the $7,000 payment to vendor 430: $13,000 + $7,000 = $20,000. Vendor 430 is active, so its InactiveDate is NULL. Comparing a date with NULL gives unknown, not true, so `WHERE` drops the row, which is right for an active vendor.\n\nThe $13,000 calls for follow-up: who approved paying vendors that Kodiak had retired, and to which bank accounts did the money go?",
+      "followups": [
+        "Why does a NULL InactiveDate drop the active vendor?",
+        "Which control would have stopped these payments?",
+        "Could the same query test purchase orders too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00169.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the chapter's query for payments to deactivated vendors works, including how it treats NULL.\n\nDeactivating a vendor keeps its row in Vendors, and a foreign key checks only that the row exists, so payments can still be recorded against a retired vendor. The examiner tests the data with a query that joins each payment to its vendor and keeps the payments dated after the vendor's InactiveDate:\n\n```sql\nSELECT p.PaymentID, p.VendorID, p.PaymentDate, p.Amount\nFROM Payments AS p\nJOIN Vendors AS v ON p.VendorID = v.VendorID\nWHERE p.PaymentDate > v.InactiveDate;\n```\n\nTwo details decide the result. The comparison is strictly \"later than,\" so a payment on the deactivation date itself is not kept. And for a vendor still in use, InactiveDate is NULL, the comparison is unknown, and `WHERE` keeps only rows where the condition is true, so the active vendor's payments drop out, as they should.\n\n| Payment | PaymentDate against InactiveDate | Kept? |\n|---:|---|---|\n| 1 | March 15, before March 31 | No |\n| 2 | April 20, after March 31 | Yes, $8,000 |\n| 3 | June 30, the same day as June 30 | No |\n| 4 | August 5, after June 30 | Yes, $5,000 |\n| 5 | September 1, compared with NULL: unknown | No |\n\nThe payments returned total $8,000 + $5,000 = $13,000. Payments to inactive vendors matter because a dormant vendor record that nobody watches is a convenient place to send a fraudulent payment, so each one is followed up.",
+      "followups": [
+        "Would a trigger make this query unnecessary?",
+        "Does the join drop payments to vendors not in Vendors?",
+        "Why keep vendor rows instead of deleting them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00169.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the query's condition.** It joins each payment to its vendor and keeps rows where PaymentDate is later than that vendor's InactiveDate. \"Later than\" is strict, and a comparison with NULL is unknown, so that row is dropped.\n\n2. **List each vendor's InactiveDate.** Vendor 410: March 31. Vendor 420: June 30. Vendor 430: NULL, because it is active.\n\n3. **Test each payment.**\n   - Payment 1, vendor 410, March 15: before March 31. Dropped.\n   - Payment 2, vendor 410, April 20: after March 31. Kept, $8,000.\n   - Payment 3, vendor 420, June 30: the same day, not later. Dropped.\n   - Payment 4, vendor 420, August 5: after June 30. Kept, $5,000.\n   - Payment 5, vendor 430, September 1: compared with NULL, unknown. Dropped.\n\n4. **Total the kept payments.** $8,000 + $5,000 = $13,000.\n\nThe answer is $13,000.\n\nExam tip: in a date comparison, look for the row that falls exactly on the cutoff date and check whether the operator is `>` or `>=`. Then look for the NULL: an active record's missing date drops out of any comparison.",
+      "followups": [
+        "What total would >= give instead of >?",
+        "Why would a retired vendor still receive payments?",
+        "What makes a dormant vendor a fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00169.mcq-explain-choices": 1,
+    "MCQ-ISC-00169.mcq-concept": 1,
+    "MCQ-ISC-00169.mcq-steps": 1
+  }
+}

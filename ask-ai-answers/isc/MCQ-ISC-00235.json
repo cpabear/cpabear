@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00235",
+  "hash": "e99e401dfbc2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00235.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000. `WHERE` keeps the four Sales rows, and `AVG` ignores employee 22's NULL but counts employee 24's zero: ($4,500 + $1,500 + $0) ÷ 3 = $2,000.\n\n**$1,500.** This treats the NULL as zero and divides $6,000 by all four Sales rows. `AVG` ignores NULLs, so the bonus that has not been set is left out of the count as well as the total.\n\n**$2,000.** This is the answer. Three Sales bonuses have values, $4,500, $1,500, and $0, totaling $6,000, and $6,000 ÷ 3 = $2,000.\n\n**$2,250.** This averages the four bonuses that have values in the whole table, ($4,500 + $1,500 + $0 + $3,000) ÷ 4 = $9,000 ÷ 4, ignoring the `WHERE` clause that limits the query to Sales.\n\n**$3,000.** This leaves out the zero as well as the NULL, dividing $6,000 by 2. A zero is a known amount, a bonus of nothing, so `AVG` counts it.\n\nThe difference between NULL and zero is the whole question. NULL means the bonus is unknown; zero means it is known to be nothing. For the same four Sales rows, `COUNT(*)` would return 4 and `COUNT(Bonus)` 3, and that gap is a quick measure of missing data.",
+      "followups": [
+        "How would COALESCE change this average?",
+        "Does MIN(Bonus) return the zero or skip it?",
+        "What would SUM(Bonus) return for the Sales rows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00235.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how aggregate functions treat NULL, and how that differs from how they treat zero.\n\nIn plain English, NULL means \"not known yet\" and zero means \"known to be nothing.\" SQL takes that difference seriously. The rule: every aggregate function except `COUNT(*)` ignores NULLs. `AVG` adds the values present and divides by how many values there are, so a NULL leaves both the total and the count. A zero is a value, so it stays in both.\n\n| Employee | Bonus | Counted by `AVG`? |\n|---:|---:|---|\n| 21 | $4,500 | Yes |\n| 22 | NULL | No, unknown |\n| 23 | $1,500 | Yes |\n| 24 | $0 | Yes, a known amount |\n\nThe query first keeps the Sales rows with `WHERE`, so employee 25 in Finance never reaches the average. Then `AVG` works on the three values: $6,000 ÷ 3 = $2,000. That is why the answer is $2,000.\n\nWhether $2,000 is the right figure for a procedure is a separate question. It is the average of the bonuses that have been set. If the analyst wanted to treat the unset bonus as zero, `COALESCE(Bonus, 0)` would make it count, and the average would be $6,000 ÷ 4 = $1,500. Either way, comparing `COUNT(*)` (4) with `COUNT(Bonus)` (3) shows at once that one bonus is missing. See [COUNT, SUM, AVG, MIN, and MAX](/isc/data-management/sql-queries#count-sum-avg-min-and-max).",
+      "followups": [
+        "What would MAX(Bonus) return for the Sales rows?",
+        "Why is COUNT(*) the only aggregate that counts NULLs?",
+        "How would I list the employees with no bonus set?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00235.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply WHERE.** `Department = 'Sales'` keeps employees 21, 22, 23, and 24. Employee 25, in Finance, drops out.\n2. **Set aside the NULL.** `AVG` ignores NULLs, so employee 22's unset bonus is left out of both the total and the count.\n3. **Keep the zero.** Employee 24's $0 is a known value, so it stays in.\n4. **Add.** $4,500 + $1,500 + $0 = $6,000.\n5. **Divide by the values counted.** $6,000 ÷ 3 = $2,000.\n\nThe answer is $2,000.\n\nOn the exam, work out the divisor separately from the total: NULLs leave both, zeros stay in both. Most of the wrong averages come from dividing by the wrong number.",
+      "followups": [
+        "What divisor would COUNT(*) give for these rows?",
+        "What if employee 24's bonus were NULL too?",
+        "What would the average be for the whole table?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00235.mcq-explain-choices": 1,
+    "MCQ-ISC-00235.mcq-concept": 1,
+    "MCQ-ISC-00235.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00485",
+  "hash": "96a633e71861",
+  "answers": [
+    {
+      "id": "MCQ-REG-00485.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. Quinn's deduction has two parts: 20% of his $50,000 of QBI, $10,000, and 20% of his $10,000 of qualified REIT dividends, $2,000. The $12,000 total is under the overall limit of 20% × $80,000 = $16,000.\n\n**$10,000.** This is 20% of QBI alone. Section 199A has a second part for investors: 20% of qualified REIT dividends, figured separately and added to the QBI part.\n\n**$12,000.** This is the answer. $10,000 + $2,000 = $12,000, which does not reach the $16,000 ceiling.\n\n**$13,000.** This also takes 20% of the $5,000 of bank interest, adding $1,000. Interest not allocable to a business is an investment item, not QBI, and only qualified REIT dividends get the separate investor part.\n\n**$16,000.** This is 20% of taxable income before the deduction, which is only the ceiling. The deduction is the lesser of that ceiling or the QBI and REIT parts together, $12,000.\n\nQuinn's $31,100 of wages is not QBI either: wages earned as an employee never are.",
+      "followups": [
+        "Would the REIT part survive above the threshold?",
+        "Is a guaranteed payment from Grizzly Partners QBI?",
+        "Does the deduction reduce Quinn's AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00485.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Section 199A has two parts. The main one is the QBI deduction: 20% of qualified business income from a sole proprietorship, partnership, or S corporation. The second, simpler part is for investors: 20% of **qualified REIT dividends**, the ordinary dividends of a real estate investment trust. Capital gain dividends and dividends taxed as qualified dividends are left out.\n\nThe REIT part is not QBI. It is figured separately, and the SSTB rules and the W-2 wage and property limit never apply to it, so it is available at any income. It does share the overall limit: the two parts together cannot exceed 20% of taxable income before the QBI deduction, minus net capital gain.\n\n| Quinn's income | Counts? | 20% |\n|---|---|---:|\n| $50,000 of QBI from Grizzly Partners | Yes, QBI part | $10,000 |\n| $10,000 of qualified REIT dividends | Yes, REIT part | 2,000 |\n| $31,100 of wages | No | 0 |\n| $5,000 of bank interest | No | 0 |\n| Total | | $12,000 |\n\nThe ceiling is 20% × $80,000 = $16,000, which does not bind, so Quinn deducts $12,000. See [Qualified REIT Dividends](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-reit-dividends).",
+      "followups": [
+        "What counts as an investment item for QBI?",
+        "Can the REIT part push the total past the ceiling?",
+        "What if Quinn's taxable income were only $55,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00485.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify QBI.** Only the $50,000 from the landscaping partnership. Wages and bank interest are not QBI.\n2. **Compute the QBI part.** 20% × $50,000 = $10,000.\n3. **Compute the REIT part.** 20% × $10,000 = $2,000.\n4. **Add the parts.** $10,000 + $2,000 = $12,000.\n5. **Compute the ceiling.** Quinn has no net capital gain, so it is 20% × $80,000 = $16,000.\n6. **Take the lesser.** $12,000.\n\nThe answer is $12,000. On the exam, list every item of income and sort it into QBI, qualified REIT dividends, or neither before applying any percentage.",
+      "followups": [
+        "Do REIT capital gain dividends get the 20% too?",
+        "What if Quinn also had $5,000 of net capital gain?",
+        "What if his REIT dividends were $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00485.mcq-explain-choices": 1,
+    "MCQ-REG-00485.mcq-concept": 1,
+    "MCQ-REG-00485.mcq-steps": 1
+  }
+}

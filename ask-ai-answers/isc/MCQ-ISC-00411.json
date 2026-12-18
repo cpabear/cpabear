@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00411",
+  "hash": "e219ed707d9b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00411.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is information. Kodiak has the committee, the experienced members, and the policy, but the committee receives no reports on project costs, schedules, or risks. COBIT treats the information an enterprise produces and uses, including governance information such as reports, as a component of its own, and it is the one missing here.\n\n**Organizational structures.** The IT steering committee is the decision-making body, and it exists and meets monthly. The structure is in place; what it lacks is what it needs to decide well.\n\n**People, skills, and competencies.** The committee's members have the experience to judge technology projects, so the skills are there. Skilled people still cannot judge a project's performance from reports they never receive.\n\n**Principles, policies, and procedures.** Kodiak's policy already requires the committee to approve every technology project over $250,000 and every extension of one. The rule exists; the committee lacks the facts to apply it.\n\n**Information.** This is the answer. The information component covers the information the enterprise produces and uses, including governance information such as reports and plans. With no reports on cost, schedule, or risk, the committee approves budgets and extensions without knowing how projects are performing. The fix is regular reporting to the committee.\n\nThe $250,000 threshold and the monthly meetings are details that show the policy and the structure are working as designed, which helps isolate the real gap.",
+      "followups": [
+        "What reports should the steering committee receive?",
+        "Which component covers the technology that produces reports?",
+        "How is this different from a skills weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00411.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the information component, one of the seven components COBIT 2019 says make up a governance system.\n\nThe idea: decision-makers can only decide as well as their information allows. A committee with authority, skill, and a clear mandate still approves blindly if nobody tells it how projects are doing. COBIT gives information its own place among the components for that reason, rather than treating it as a by-product of the others.\n\nThe rule: COBIT's seven components are processes; organizational structures; principles, policies, and procedures; information; culture, ethics, and behavior; people, skills, and competencies; and services, infrastructure, and applications. The information component is the information the enterprise produces and uses, including governance information such as reports and plans. The components must work together, so a gap in one can undo the others.\n\nKodiak lines up like this:\n\n| Component | Status |\n|---|---|\n| Organizational structures | In place: a steering committee that meets monthly |\n| People, skills, and competencies | In place: members experienced in judging projects |\n| Principles, policies, and procedures | In place: approval required over $250,000 and for extensions |\n| **Information** | Missing: no reports on cost, schedule, or risk |\n\nBecause the committee approves budgets and extensions without knowing how projects are performing, the weakest component is information, and the remedy is regular reporting on cost, schedule, and risk. See [Components of a Governance System (Seven)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#components-of-a-governance-system-seven).",
+      "followups": [
+        "Which COBIT principle says components must work together?",
+        "Is a steering committee a process or a structure?",
+        "What does the culture component cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00411.mcq-explain-choices": 1,
+    "MCQ-ISC-00411.mcq-concept": 1,
+    "MCQ-ISC-00411.mcq-remember": 1
+  }
+}

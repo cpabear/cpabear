@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01271",
+  "hash": "ada86d849ee5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01271.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $80,000. Under a noncancellable contract, an amount that is due is an unconditional right to payment, a receivable, and a contract liability arises when consideration is received or due, whichever comes first.\n\n**$0; $30,000.** This records only the $30,000 of cash. Because the contract cannot be canceled, Panda's right to the full $80,000 became unconditional on December 20, the due date. The unpaid $50,000 is a receivable, and Panda owes the customer a machine for the whole $80,000.\n\n**$50,000; $30,000.** This records the receivable but caps the liability at the cash received. A contract liability covers consideration received or due. All $80,000 was due on December 20, so the liability is $80,000.\n\n**$50,000; $80,000.** This is the answer. On December 20 Panda recorded an $80,000 receivable and an $80,000 contract liability. Collecting $30,000 reduced the receivable to $50,000; the contract liability stays at $80,000 until the machine is delivered.\n\n**$80,000; $80,000.** This gets the liability right but forgets the $30,000 collected, which reduces the receivable.\n\n```journal\nDec 20, Year 1\nDr. Accounts receivable[a] 80,000\n    Cr. Contract liability[l] 80,000\n```\n\n```journal\nDec 20, Year 1\nDr. Cash[a] 30,000\n    Cr. Accounts receivable[a] 30,000\n```\n\nNo revenue is recognized in Year 1, because the machine is delivered in Year 2.",
+      "followups": [
+        "What if the contract could be canceled before delivery?",
+        "What would Panda record on December 1, when it invoiced?",
+        "What entry is made when the machine is delivered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01271.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a receivable and a contract liability when the customer is billed before the seller performs. A receivable is an unconditional right to consideration: only the passage of time stands between the seller and payment. A contract liability is the seller's obligation to transfer goods or services for which it has received consideration, or for which consideration is due.\n\nThe rule: when a customer pays, or an amount becomes due under a contract the customer cannot cancel, before the entity transfers the goods, the entity records a contract liability at that point, together with the cash or the receivable. The liability becomes revenue when the goods are delivered.\n\nPanda's contract is noncancellable, and the $80,000 came due on December 20. From that date, Panda had an unconditional right to $80,000 and an obligation to deliver the machine, so it recorded both an $80,000 receivable and an $80,000 contract liability. The customer paid $30,000, leaving a $50,000 receivable. At December 31, Year 1, Panda reports a $50,000 receivable and an $80,000 contract liability. The liability becomes revenue on February 15, Year 2, when Panda delivers the machine.\n\nSee [Contract Assets and Contract Liabilities](/far/special-topics-and-transactions/revenue-recognition#contract-assets-and-contract-liabilities).",
+      "followups": [
+        "How does a contract asset differ from a receivable?",
+        "When does a contract asset become a receivable?",
+        "Would an invoice not yet due be recorded at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01271.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the amount is due.** The contract is noncancellable, and the $80,000 was payable on December 20, so Panda's right became unconditional then.\n2. **Record the receivable and the liability.** Accounts receivable $80,000; contract liability $80,000.\n3. **Apply the cash.** $80,000 - $30,000 collected = $50,000 receivable.\n4. **Check for revenue.** The machine is delivered in Year 2, so there is no revenue in Year 1, and the contract liability stays at $80,000.\n5. **Set aside the cost.** The $55,000 machine stays in inventory until delivery.\n\nThe answer is $50,000; $80,000. On the exam, ask whether the amount was due under a noncancellable contract before recording anything.",
+      "followups": [
+        "What if the customer had paid all $80,000?",
+        "What changes when the machine is delivered in February?",
+        "How would a cancellable contract change the December 20 entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01271.mcq-explain-choices": 1,
+    "MCQ-FAR-01271.mcq-concept": 1,
+    "MCQ-FAR-01271.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00216",
+  "hash": "1423c01a37cc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00216.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is premiums on a qualified long-term care policy. They count as medical expenses, up to an age-based limit, and so can be part of an itemized medical deduction.\n\n**Premiums on a qualified long-term care policy.** This is the answer. Qualified long-term care premiums count as medical expenses up to the age-based limit for Pat's age. Combined with her other medical expenses, they are deductible to the extent the total exceeds 7.5% of AGI.\n\n**Premiums on a disability income policy.** Disability income coverage pays for lost earnings, not medical care, so its premiums are personal and not deductible. Paying them with after-tax dollars has a different payoff: any benefits are tax-free.\n\n**Premiums on a term life policy on her own life.** Life insurance premiums are personal expenses and are not deductible. The tax break comes on the other side: the death benefit is generally income tax-free.\n\n**Premiums on an umbrella liability policy.** Umbrella liability premiums are personal expenses and are not deductible.\n\nPat's age, 58, matters only for the long-term care limit, which is age-based.",
+      "followups": [
+        "Could a self-employed Pat deduct LTC premiums above the line?",
+        "What does an umbrella liability policy cover?",
+        "How are disability benefits taxed if Pat paid after tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00216.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the tax treatment of insurance premiums, and why only one of these four can be deducted.\n\nIn plain English, the tax law treats insurance premiums as personal costs unless the insurance pays for medical care. Long-term care insurance pays for nursing home, assisted living, and home health care, so qualified premiums count as medical expenses. Disability, life, and umbrella coverage pay for lost earnings, a death, or a lawsuit, none of which is medical care.\n\nThe rules from the chapter:\n\n| Premiums | Deductible? | Where the tax break is instead |\n|---|---|---|\n| Qualified long-term care | Yes, as medical expenses up to an age-based limit, above 7.5% of AGI | Benefits are also generally tax-free |\n| Disability income | No | Benefits are tax-free if the premiums were paid with after-tax dollars |\n| Term life | No | The death benefit is generally income tax-free |\n| Umbrella liability | No | None |\n\nSo the long-term care premiums are the only ones that can count toward an itemized deduction. Even then, Pat's total medical expenses, including the capped premiums, must exceed 7.5% of AGI before any of it is deductible. See [Long-Term Care Insurance](/tcp/personal-financial-planning/#long-term-care-insurance).",
+      "followups": [
+        "What does long-term care insurance pay for?",
+        "How much do disability policies usually replace?",
+        "Why do disability benefits depend on who paid the premiums?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00216.mcq-explain-choices": 1,
+    "MCQ-TCP-00216.mcq-concept": 1,
+    "MCQ-TCP-00216.mcq-remember": 1
+  }
+}

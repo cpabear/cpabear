@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00508",
+  "hash": "55724be6f2ee",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00508.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. A §721 contribution is tax-free unless the partner's net liability relief exceeds the basis of everything she contributed, and Kim's $90,000 of net relief exceeds her $50,000 basis by $40,000.\n\n**$0.** This treats a §721 contribution as always tax-free. The partnership's assumption of the mortgage is treated as a distribution of cash to Kim, and when that net deemed cash exceeds her basis, she recognizes gain.\n\n**$40,000.** This is the answer. Bruin assumes the $120,000 mortgage, and Kim picks up a 25% share of it, $30,000, so her net relief is $120,000 - $30,000 = $90,000. The basis of what she contributed is $40,000 for the land plus $10,000 of cash, $50,000. Her gain is $90,000 - $50,000 = $40,000, and her outside basis is $50,000 - $90,000 + $40,000 = $0.\n\n**$50,000.** This leaves the $10,000 of cash out of the basis contributed: $90,000 - $40,000 = $50,000. Net liability relief is compared with the basis of everything Kim contributed, cash included.\n\n**$70,000.** This applies the corporate rule of §357(c), comparing the full $120,000 mortgage with Kim's $50,000 basis. A partner keeps her share of the partnership's debt, so only her net relief of $90,000 counts.\n\nThe mortgage's history, placed five years ago to finance improvements, does not change the answer. It would matter in a corporate formation, where it shows the liability has a business purpose; the partnership rule looks only at net relief and basis.",
+      "followups": [
+        "What if Kim's share of the mortgage were $60,000?",
+        "Why is liability relief treated as a cash distribution?",
+        "Would Kim recognize gain in a corporate formation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00508.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how liabilities work when a partner contributes encumbered property to a partnership under §721.\n\nIn plain English: when the partnership takes over Kim's mortgage, she is relieved of a debt, which the tax law treats as if the partnership handed her cash. But Kim is also a partner, so she takes back a share of that same debt, which is treated as if she contributed cash. Only the net amount counts. If that net deemed cash exceeds her basis in what she contributed, the excess is gain, just as a cash distribution above basis would be.\n\nThe rules:\n\n- Outside basis = basis of property and cash contributed - liabilities the partnership assumes + the partner's share of partnership liabilities.\n- Gain arises only if net liability relief exceeds the basis of everything the partner contributed. Basis cannot go below zero.\n\n| Kim's outside basis | Amount |\n|---|---:|\n| Land and cash contributed: $40,000 + $10,000 | $50,000 |\n| Less: mortgage assumed by Bruin | (120,000) |\n| Plus: Kim's 25% share of the mortgage | 30,000 |\n| Before gain | (40,000) |\n| Gain recognized | 40,000 |\n| Outside basis | $0 |\n\nHer net relief of $90,000 exceeds her $50,000 basis by $40,000, so she recognizes $40,000 of gain. Bruin takes a carryover $40,000 basis in the land. See [Partnership (§721)](/tcp/entity-tax-planning/formation-and-liquidation#partnership-721).",
+      "followups": [
+        "Does §721 have a control requirement like §351?",
+        "What if Bruin had other liabilities too?",
+        "Can a partner recognize a loss on contribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00508.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the basis Kim contributed.** Land $40,000 + cash $10,000 = $50,000.\n2. **Find the liability relief.** Bruin assumes the $120,000 mortgage.\n3. **Find Kim's share of the mortgage.** Given as $30,000 (25% of $120,000), and Bruin has no other debts.\n4. **Find her net relief.** $120,000 - $30,000 = $90,000.\n5. **Compare with basis.** $90,000 - $50,000 = $40,000 of net relief above basis, which is her gain.\n6. **Check her outside basis.** $50,000 - $120,000 + $30,000 + $40,000 = $0.\n\nAnswer: $40,000.\n\nOn the exam, net the liability before you compare it with basis, and include cash in the basis contributed. Skipping either step lands on one of the wrong amounts.",
+      "followups": [
+        "What if Kim had a 50% interest instead?",
+        "How much cash would avoid gain entirely?",
+        "What is Bruin's basis in the land afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00508.mcq-explain-choices": 1,
+    "MCQ-TCP-00508.mcq-concept": 1,
+    "MCQ-TCP-00508.mcq-steps": 1
+  }
+}

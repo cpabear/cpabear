@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00402",
+  "hash": "11a846953101",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00402.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 11.00%. Grizzly pays $120,000 of interest and a $45,000 warehouse fee, $165,000 in all, on the $1,500,000 the lender advances.\n\n**8.00%.** This is the stated rate. Grizzly pays the $45,000 warehouse fee only to secure the loan, so it is a cost of the borrowing and belongs in the effective rate.\n\n**8.25%.** This divides the $165,000 annual cost by the full $2,000,000 value of the lumber: $165,000 ÷ $2,000,000 = 8.25%. The lender advances only 75%, so Grizzly can use $1,500,000.\n\n**11.00%.** This is the answer. The advance is 75% × $2,000,000 = $1,500,000. Interest is 8% × $1,500,000 = $120,000, and with the $45,000 fee the annual cost is $165,000: $165,000 ÷ $1,500,000 = 11.00%.\n\n**13.67%.** This charges interest on the full lumber value: 8% × $2,000,000 = $160,000, plus $45,000 = $205,000, and $205,000 ÷ $1,500,000 = 13.67%. The lender charges interest only on what it advances.\n\nThe $6,000 of insurance is there to distract. Grizzly would insure the lumber with or without the loan, so it is not a cost of borrowing.",
+      "followups": [
+        "Why do lenders advance only part of inventory's value?",
+        "What if Grizzly used a field warehouse instead?",
+        "How does this compare with a bank line's cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00402.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the effective rate on a loan secured by inventory, and which costs belong in it.\n\nAny loan's effective rate is its annual cost, including fees, divided by the money the borrower can actually use. Two features of inventory loans matter here. Lenders advance only part of the inventory's value, because the goods must still be sold and might fetch much less in a forced sale. And the arrangements that give the lender control, such as a public warehouse, charge fees the borrower pays only because it is borrowing.\n\nA cost belongs in the rate only if the borrowing causes it:\n\n| Item | Cost of the loan? | Amount |\n|---|---|---:|\n| Interest (8% × $1,500,000) | Yes | $120,000 |\n| Warehouse fee | Yes: paid only to secure the loan | 45,000 |\n| Insurance | No: paid with or without the loan | 0 |\n| Annual cost | | $165,000 |\n\nThe usable funds are the advance, 75% × $2,000,000 = $1,500,000, so the effective rate is $165,000 ÷ $1,500,000 = 11.00%. A warehouse receipt gives the lender the most control over its collateral, but here the fee adds 3 percentage points to the 8% stated rate. See [Financing with Inventory](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-inventory).",
+      "followups": [
+        "Why is a warehouse receipt loan safest for the lender?",
+        "What if the lender advanced 80% instead?",
+        "Which goods suit warehouse receipt financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00402.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Advance.** 75% × $2,000,000 = $1,500,000.\n2. **Interest.** 8% × $1,500,000 = $120,000.\n3. **Add the costs the loan causes.** $120,000 + $45,000 warehouse fee = $165,000. Leave out the $6,000 of insurance, which Grizzly pays anyway.\n4. **Rate.** $165,000 ÷ $1,500,000 = 11.00%.\n\nThe answer is 11.00%.\n\nOn the exam, test each cost with one question: would the company pay it without the loan? If so, leave it out.",
+      "followups": [
+        "What if the warehouse fee were $30,000?",
+        "How would a commitment fee enter the rate?",
+        "When is a costly secured loan still worth taking?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00402.mcq-explain-choices": 1,
+    "MCQ-BAR-00402.mcq-concept": 1,
+    "MCQ-BAR-00402.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00656",
+  "hash": "10150f6b2827",
+  "answers": [
+    {
+      "id": "MCQ-REG-00656.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is add $15,000. In the year of sale, the return reports the whole gain from cost, while the books report only the gain since the last remeasurement. Polar adds the difference, which reverses the $15,000 it subtracted in 2025.\n\n**Add $15,000.** This is the answer. Tax gain: $110,000 - $80,000 = $30,000. Book gain in 2026: $110,000 - $95,000 = $15,000. Taxable income is $30,000 - $15,000 = $15,000 higher than book income, so Polar adds $15,000.\n\n**Add $30,000.** This adds the entire tax gain, as if the books showed no gain in 2026. But $15,000 of it is already in 2026 book income, so only the $15,000 the books recognized in 2025 is added.\n\n**Subtract $15,000.** This repeats the 2025 direction. In 2025 the books had an unrealized gain the return ignored, so Polar subtracted it. In the year of sale, the return reports more gain than the books, so the adjustment is an addition.\n\n**No adjustment.** This assumes the gains match because both the books and the return show a gain in 2026. They measure it from different starting points: the books from the $95,000 carrying amount, the return from the $80,000 cost.\n\nOver the two years, both the books and the return report $30,000 of gain in total, which is why the difference is temporary.",
+      "followups": [
+        "What if Polar had sold the shares for $90,000?",
+        "What adjustment did Polar make on its 2025 Schedule M-1?",
+        "Is the $30,000 tax gain a capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00656.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the temporary difference created by stock carried at fair value.\n\nUnder GAAP, stock a corporation holds as an investment, without significant influence, is generally remeasured to fair value at each balance sheet date when its fair value is readily determinable, and the unrealized gain or loss goes into net income. The tax law recognizes a gain or loss only when the stock is sold, measured from its cost. So the books report the gain as the price moves, and the return reports all of it at the sale.\n\nOn Schedule M-1, an unrealized gain is subtracted while the stock is held. In the year of sale, the return reports the whole gain from cost and the books only the change since the last remeasurement, so the adjustment reverses the earlier ones:\n\n| Year | Book gain | Tax gain | Schedule M-1 |\n|---|---:|---:|---|\n| 2025 | $15,000 | $0 | Subtract $15,000 |\n| 2026 | 15,000 | 30,000 | Add $15,000 |\n| Total | $30,000 | $30,000 | $0 |\n\nBoth columns total $30,000, so the difference is temporary. For 2026, Polar adds $15,000. See [Investments Carried at Fair Value](/reg/taxation-of-entities/book-tax-differences#investments-carried-at-fair-value).",
+      "followups": [
+        "How is an unrealized loss handled on Schedule M-1?",
+        "Does an equity method investment work the same way?",
+        "Does this difference create a deferred tax liability in 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00656.mcq-explain-choices": 1,
+    "MCQ-REG-00656.mcq-concept": 1,
+    "MCQ-REG-00656.mcq-remember": 1
+  }
+}

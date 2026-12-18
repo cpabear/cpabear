@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01026",
+  "hash": "a0a8741fe111",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01026.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000; $12,000. A loss passes the basis, at-risk, and passive activity limits in order, and each limit sees only what cleared the one before.\n\n**$0; $12,000.** The at-risk amount is right, but this suspends all $18,000 that clears the at-risk limit under the passive rules. Passive losses are allowed to the extent of passive income, and Taylor's other activity produces $5,000, so $5,000 is deductible.\n\n**$5,000; $0.** This counts the $12,000 seller note as at risk. A nonrecourse note given to the seller is not at risk; only Taylor's $18,000 of cash is. With the note counted, all $30,000 would clear the at-risk limit, and the passive limit would suspend $25,000 instead of $13,000.\n\n**$5,000; $12,000.** This is the answer. Basis allows $30,000 ($10,000 suspended under §704(d)), the amount at risk allows $18,000 ($12,000 suspended under §465), and $5,000 of passive income allows $5,000 ($13,000 suspended under §469).\n\n**$5,000; $22,000.** This applies the at-risk limit to the whole $40,000 loss: $40,000 - $18,000 = $22,000. The $10,000 that the basis limit already stopped never reaches the at-risk limit, so the at-risk suspension is $30,000 - $18,000 = $12,000.\n\n| Limit | Loss in | Allowed | Suspended |\n|---|---:|---:|---:|\n| Basis (§704(d)) | $40,000 | $30,000 | $10,000 |\n| At-risk (§465) | $30,000 | $18,000 | $12,000 |\n| Passive (§469) | $18,000 | $5,000 | $13,000 |\n\nTaylor's $90,000 of wages cannot absorb a passive loss.",
+      "followups": [
+        "What are Taylor's basis and amount at risk now?",
+        "How does each suspended amount come back later?",
+        "Would the excess business loss limit apply here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01026.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the split of a pass-through loss among the loss limits, a task the blueprint names for an individual's return. A loss passes the limits in a fixed order, and each limit sees only what cleared the one before.\n\nThe rule: first basis (§704(d) for a partner), which includes the partner's share of all partnership liabilities. Second, at-risk (§465), which counts cash, property basis, recourse debt, and qualified nonrecourse financing, but not other nonrecourse debt, such as a note to a seller. Third, passive activity (§469): passive losses offset only passive income, never wages. Fourth, the excess business loss limit (§461(l)). Basis and the amount at risk fall by the loss that cleared them, even when a later limit suspends it.\n\nApplied here, Taylor's $30,000 basis includes the $12,000 seller note, so $30,000 clears basis and $10,000 is suspended. Only his $18,000 of cash is at risk, so $18,000 clears and $12,000 is suspended under the at-risk rules. The $18,000 is passive; it offsets the $5,000 from his other passive activity, so he deducts $5,000 and $13,000 is suspended under §469. His wages do not help. His basis and amount at risk both end at zero.\n\nSee [The Four Loss Limits](/tcp/entity-tax-compliance/how-to-review-basis-schedules#the-four-loss-limits).",
+      "followups": [
+        "Which forms show each limit's computation?",
+        "Why is seller financing not at risk?",
+        "What if the debt were qualified nonrecourse financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01026.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Basis limit.** Outside basis is $30,000 ($18,000 of cash + the $12,000 note). Allowed: $30,000. Suspended: $40,000 - $30,000 = $10,000.\n2. **At-risk limit on the $30,000.** At risk: $18,000 of cash only. Allowed: $18,000. Suspended: $30,000 - $18,000 = $12,000.\n3. **Passive limit on the $18,000.** Passive income: $5,000. Allowed: $5,000. Suspended: $18,000 - $5,000 = $13,000.\n4. **Check the total.** $10,000 + $12,000 + $13,000 + $5,000 = $40,000.\n\nThe answer is $5,000; $12,000. On the exam, build a three-row table and carry only the allowed amount from each row into the next.",
+      "followups": [
+        "What if Taylor's other activity earned $20,000?",
+        "How would a personal guarantee of the note change at-risk?",
+        "What is Taylor's amount at risk at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01026.mcq-explain-choices": 1,
+    "MCQ-TCP-01026.mcq-concept": 1,
+    "MCQ-TCP-01026.mcq-steps": 1
+  }
+}

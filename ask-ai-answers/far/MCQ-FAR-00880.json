@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00880",
+  "hash": "9eda5e77a890",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00880.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $306,000. Liabilities are reported net of their contra-liabilities and with their adjunct accounts added: $45,000 + $9,000 + ($200,000 + $6,000) + ($50,000 - $4,000) = $306,000.\n\n**$294,000.** This subtracts the $6,000 premium as if it were a contra account, carrying the bonds at $194,000. A premium has a credit balance and adds to the bonds' carrying amount, so the bonds are carried at $206,000.\n\n**$297,000.** This leaves out the $9,000 of unearned revenue, perhaps because its name sounds like revenue. Cash received before it is earned is an obligation to the customer, so it is a liability until Bear performs.\n\n**$306,000.** This is the answer: accounts payable $45,000, unearned revenue $9,000, the bonds at $206,000 including the premium, and the note at $46,000 net of its discount.\n\n**$314,000.** This adds the $4,000 discount on the note as if it were a liability: $45,000 + $9,000 + $206,000 + $50,000 + $4,000. The discount is a contra-liability with a debit balance, so it reduces the note to $46,000.\n\nThe allowance for credit losses and treasury stock are there to distract. The allowance has a credit balance like a liability, but it is a contra-asset that reduces receivables. Treasury stock is a contra-equity account.",
+      "followups": [
+        "Why does a premium on bonds have a credit balance?",
+        "When does unearned revenue stop being a liability?",
+        "How would the note's discount appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00880.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests contra and adjunct liability accounts, and which credit balances are liabilities at all.\n\nA liability's carrying amount can be built from more than one account. A **contra-liability** has a debit balance and reduces the liability it belongs to. A discount on bonds payable is the usual example, arising when bonds are issued for less than their face value, and a discount on a note payable works the same way. A **premium** on bonds payable is not a contra account: it has a credit balance and adds to the bonds, so it is sometimes called an adjunct account.\n\n| Liability | Face amount | Related account | Carrying amount |\n|---|---:|---|---:|\n| Bonds payable | $200,000 | Premium, adds $6,000 | $206,000 |\n| Note payable | 50,000 | Discount, subtracts $4,000 | 46,000 |\n\nAdd the two other liabilities, accounts payable of $45,000 and unearned revenue of $9,000 (an obligation to perform for customers who paid in advance), and total liabilities are $45,000 + $9,000 + $206,000 + $46,000 = $306,000.\n\nA credit balance alone does not make an account a liability. The allowance for credit losses has a credit balance, but it is a contra-asset that reduces receivables. Treasury stock, with its debit balance, is contra-equity and has nothing to do with liabilities. See [Contra-Liabilities](/far/accounting-basics/types-of-accounts#contra-liabilities).",
+      "followups": [
+        "How do contra-liabilities fit the accounting equation?",
+        "What makes the allowance for credit losses a contra-asset?",
+        "Why are premiums called adjunct accounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00880.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the liabilities and their related accounts.** Accounts payable, unearned revenue, bonds payable with its premium, and note payable with its discount. The allowance for credit losses (a contra-asset) and treasury stock (contra-equity) are not liabilities.\n2. **Carry the bonds with their premium.** The premium is an adjunct account with a credit balance: $200,000 + $6,000 = $206,000.\n3. **Carry the note net of its discount.** The discount is a contra-liability with a debit balance: $50,000 - $4,000 = $46,000.\n4. **Add everything.** $45,000 + $9,000 + $206,000 + $46,000 = $306,000.\n5. **Answer.** Total liabilities are $306,000.\n\nOn the exam, tag each account in a trial balance with its type and normal balance before adding anything. A premium adds, a discount subtracts, and an account's name (\"revenue,\" \"allowance\") is not its type.",
+      "followups": [
+        "What if the bonds had been issued at a discount instead?",
+        "Where does treasury stock appear on the balance sheet?",
+        "Which of these accounts carry debit balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00880.mcq-explain-choices": 1,
+    "MCQ-FAR-00880.mcq-concept": 1,
+    "MCQ-FAR-00880.mcq-steps": 1
+  }
+}

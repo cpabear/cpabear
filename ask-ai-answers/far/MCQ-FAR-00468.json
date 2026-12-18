@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00468",
+  "hash": "372d0689f306",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00468.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. A 30% stock dividend is large (more than 20% to 25% of the shares outstanding), so it is recorded at par value only, and the whole amount goes to Common Stock Dividend Distributable.\n\n**$0.** This is the answer. Cub distributes 300,000 × 30% = 90,000 shares, and retained earnings is debited and Common Stock Dividend Distributable credited for their par, 90,000 × $2 = $180,000. Nothing is left over for APIC.\n\n**$180,000.** This is the right measure for a large stock dividend, the par of the 90,000 new shares, but it goes to the wrong account. Par is credited to Common Stock Dividend Distributable, not to APIC.\n\n**$900,000.** This uses the $12 original issue price and credits APIC for $10 a share above par: 90,000 × $10 = $900,000. A stock dividend brings in no new capital, so the original issue price is not used.\n\n**$3,420,000.** This records the dividend at its fair value, 90,000 × $40 = $3,600,000, and credits APIC for the excess over par: $3,600,000 - $180,000 = $3,420,000. That is the treatment for a small stock dividend. A 30% dividend is large, so it is recorded at par.\n\n```journal\nDr. Retained Earnings[e] 180,000\nCr. Common Stock Dividend Distributable[e] 180,000\n```\n\nWhen the shares are distributed, Cub debits Common Stock Dividend Distributable and credits Common Stock for $180,000.",
+      "followups": [
+        "Why is a large stock dividend recorded at par?",
+        "How is a large stock dividend like a stock split?",
+        "What would a 10% stock dividend credit to APIC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00468.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a large stock dividend and why it is recorded differently from a small one.\n\nThe idea: when a company issues a lot of new shares at once, the market price per share falls, much as it does in a split. Recording the new shares at the old market price would overstate what moved out of retained earnings. So a large stock dividend is recorded at par only.\n\nThe rule:\n\n| Size | Measure | Debit | Credits |\n|---|---|---|---|\n| Small: less than 20% to 25% | Fair value of the new shares | Retained earnings | Common Stock Dividend Distributable for par; APIC for the excess |\n| Large: more than 20% to 25% | Par value of the new shares | Retained earnings | Common Stock Dividend Distributable for par |\n\nA large stock dividend never touches APIC. Common Stock Dividend Distributable is reported in equity until the shares are distributed, when it is moved to Common Stock.\n\nCub's 30% dividend is large. It distributes 300,000 × 30% = 90,000 shares, so retained earnings is debited and Common Stock Dividend Distributable credited for 90,000 × $2 = $180,000. The $40 market price and the $12 original issue price are not used, and APIC is credited for $0. See [Stock Dividends](/far/equity/stockholders-equity#stock-dividends).",
+      "followups": [
+        "What is a stock split effected in the form of a dividend?",
+        "How does the stock dividend affect total equity?",
+        "Where is Common Stock Dividend Distributable reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00468.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the dividend.** 30% is more than 20% to 25%, so it is large and recorded at par.\n2. **Count the new shares.** 300,000 × 30% = 90,000.\n3. **Measure at par.** 90,000 × $2 = $180,000, debited to retained earnings.\n4. **Find the credits.** The whole $180,000 goes to Common Stock Dividend Distributable. Nothing is left for APIC.\n\nCub credits APIC for $0.\n\nOn the exam, a question that asks for the APIC credit on a stock dividend is usually testing the size rule. A large dividend's answer is $0, however high the market price.",
+      "followups": [
+        "What if the dividend were 15% instead?",
+        "What is the common stock balance after distribution?",
+        "How many shares are outstanding after the dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00468.mcq-explain-choices": 1,
+    "MCQ-FAR-00468.mcq-concept": 1,
+    "MCQ-FAR-00468.mcq-steps": 1
+  }
+}

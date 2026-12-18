@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01266",
+  "hash": "e5bf50b09442",
+  "answers": [
+    {
+      "id": "MCQ-REG-01266.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $320,000. Worthless stock is normally a capital loss, treated as a sale on the last day of the year, but a corporation's stock in an affiliated operating subsidiary produces an ordinary loss.\n\n**$20,000.** This treats both stocks as capital losses, so the losses can offset only the $20,000 capital gain. Polar owns all of Cub, and Cub earns nearly all its gross receipts from selling goods, so Cub is an affiliated corporation and its stock produces a $300,000 ordinary loss.\n\n**$300,000.** This takes the ordinary loss on Cub but allows nothing for the Den stock, as if a loss on stock had to wait until the stock was sold. A security that becomes wholly worthless is treated as sold for $0 on December 31, 2026, so the $50,000 capital loss arises in 2026 and offsets the $20,000 capital gain. Only a security that is partly worthless waits for a sale.\n\n**$320,000.** This is the answer: the $300,000 ordinary loss on Cub plus the $20,000 of the Den capital loss that offsets the capital gain. The other $30,000 of the Den loss is a net capital loss, carried back 3 years and forward 5.\n\n**$350,000.** This treats the Den stock as ordinary too. The ordinary loss rule requires at least 80% of the voting power and value, and Polar owns only 30% of Den. Its loss is capital, and a corporation's capital losses never offset ordinary income.\n\n| Stock | Ownership | Character | Reduces 2026 income by |\n|---|---|---|---:|\n| Cub Co. | 100%, operating company | Ordinary | $300,000 |\n| Den Corp. | 30%, investment | Capital | 20,000 |",
+      "followups": [
+        "What if Polar owned 80% of Den instead?",
+        "Where does Polar use the remaining $30,000 capital loss?",
+        "What if Cub earned mostly interest and rents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01266.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a corporation deducts stock that becomes worthless, and the exception for stock of an affiliated subsidiary.\n\nThe idea: stock is a capital asset, so losing it is normally a capital loss, the same as selling it for nothing. But a parent that owns an operating subsidiary is really running that business, so when the subsidiary fails, the law lets the parent deduct the loss like any other business loss.\n\nThe rules, from the chapter:\n\n- A security held as a capital asset that becomes **wholly worthless** is treated as sold for $0 on the **last day** of the tax year. The loss is capital, usable only against capital gains, with any net capital loss carried back 3 years and forward 5.\n- Stock of an **affiliated** corporation produces an **ordinary** loss. Affiliated means the taxpayer owns at least 80% of the voting power and value, and the subsidiary earns more than 90% of its gross receipts from sources other than passive income such as interest, dividends, rents, and royalties.\n\nApplied to Polar: Cub is 100% owned and earns nearly all its receipts from selling goods, so the $300,000 loss is ordinary and fully deductible. Den is only 30% owned, so its $50,000 loss is capital. It offsets the $20,000 capital gain, and the remaining $30,000 is carried back and forward. Taxable income falls by $320,000.\n\nSee [Worthless stock and bonds](/reg/taxation-of-entities/c-corporation#worthless-stock-and-bonds) for both rules.",
+      "followups": [
+        "How would a worthless receivable from Den be treated?",
+        "What if the Den stock were only partly worthless?",
+        "Is the $30,000 carryover short-term or long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01266.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the Cub stock.** Polar owns 100%, and Cub earns nearly all its receipts from selling goods, so Cub is affiliated. Its $300,000 loss is ordinary.\n2. **Classify the Den stock.** Polar owns 30%, below 80%, so the $50,000 loss is capital, treated as a sale on December 31, 2026.\n3. **Net the capital items.** $20,000 capital gain - $50,000 capital loss = $30,000 net capital loss. The loss offsets the whole $20,000 gain.\n4. **Total the reduction.** $300,000 ordinary loss + $20,000 of capital loss used = $320,000.\n5. **Carry the rest.** The $30,000 net capital loss is carried back 3 years and forward 5.\n\nTaxable income falls by $320,000. On the exam, decide the character of each worthless stock before netting anything.",
+      "followups": [
+        "To which year does Polar carry the $30,000 first?",
+        "What if Polar owned 85% of Den?",
+        "Why does the affiliated test look at passive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01266.mcq-explain-choices": 1,
+    "MCQ-REG-01266.mcq-concept": 1,
+    "MCQ-REG-01266.mcq-steps": 1
+  }
+}

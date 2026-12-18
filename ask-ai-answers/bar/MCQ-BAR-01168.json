@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01168",
+  "hash": "a15ecf7e17f0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01168.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. The disclosure covers interfund balances not expected to be repaid within one year of the statement date, December 31, Year 2, so anything due by December 31, Year 3, is left out.\n\n**$100,000.** This is the installment due on June 30, Year 3. It falls within one year of the statement date, so it is part of what will be repaid soon, the opposite of what the disclosure asks for.\n\n**$300,000.** This is the answer. The transit fund advance of $400,000 is repaid in four $100,000 installments, on June 30 of Years 3, 4, 5, and 6. The last three, 3 × $100,000 = $300,000, fall after December 31, Year 3.\n\n**$400,000.** This treats the whole advance as not repayable within one year because it is a long-term advance. The first installment, due June 30, Year 3, is within one year of the statement date: $400,000 - $100,000 = $300,000.\n\n**$545,000.** This is the total of all interfund receivables: $120,000 + $400,000 + $25,000 = $545,000. The notes do show interfund balances by fund, but the separate disclosure asked about covers only amounts not expected to be repaid within one year. The parking fund loan is due in April, Year 3, and the special revenue fund repays its $25,000 in January, Year 3, both within the year.",
+      "followups": [
+        "How is the $400,000 advance shown on the balance sheet?",
+        "What other interfund balance disclosures does GASB 38 require?",
+        "Why is the parking fund loan left out of the disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01168.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests GASB 38's note disclosures for interfund balances.\n\nThe face of the governmental funds balance sheet shows interfund balances only in totals: \"due from other funds\" among current assets and \"advances to other funds\" as long-term. GASB 38 requires the notes to fill in the detail:\n\n- the amounts due from other funds, by individual major fund, with the other funds in groups;\n- the purpose of the balances; and\n- the amount of any balances not expected to be repaid within one year of the statement date.\n\nThe last item tells readers how much of the general fund's resources are tied up in other funds for more than a year. It is measured from the statement date by when each amount will actually be repaid, so an advance that is long-term as a whole still has an installment due within the year.\n\n| Receivable | Due | Within one year of December 31, Year 2? |\n|---|---|---|\n| Parking fund loan, $120,000 | April, Year 3 | Yes |\n| Transit advance, first installment, $100,000 | June 30, Year 3 | Yes |\n| Transit advance, other three installments, $300,000 | June 30, Years 4, 5, and 6 | No |\n| Special revenue fund, $25,000 | January, Year 3 | Yes |\n\nOnly $300,000 is not expected to be repaid within one year. See [Nonroutine Transfers and Note Disclosures](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#nonroutine-transfers-and-note-disclosures).",
+      "followups": [
+        "What do the notes say about interfund transfers?",
+        "Which of these balances are reported as due from other funds?",
+        "How much nonspendable fund balance does the advance create?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01168.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fix the cutoff.** The statement date is December 31, Year 2, so \"within one year\" means by December 31, Year 3.\n2. **Test the short-term balances.** The parking fund loan ($120,000, due April, Year 3) and the special revenue fund balance ($25,000, repaid January, Year 3) both fall before the cutoff. Exclude them.\n3. **Lay out the advance's installments.** Four installments of $100,000, on June 30 of Years 3, 4, 5, and 6.\n4. **Exclude the installment before the cutoff.** June 30, Year 3, falls before December 31, Year 3: $400,000 - $100,000 = $300,000.\n5. **Total what is left.** $300,000.\n\nThe answer is $300,000.\n\nOn the exam, write each payment date against the cutoff before adding. An advance reported as long-term can still have an installment due within the year.",
+      "followups": [
+        "What if the installments began on June 30, Year 4?",
+        "What if the advance were repaid in one sum in Year 6?",
+        "How are these balances treated in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01168.mcq-explain-choices": 1,
+    "MCQ-BAR-01168.mcq-concept": 1,
+    "MCQ-BAR-01168.mcq-steps": 1
+  }
+}

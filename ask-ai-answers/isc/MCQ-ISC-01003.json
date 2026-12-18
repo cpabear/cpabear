@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01003",
+  "hash": "98010444f909",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01003.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Implement strong access control measures. PCI DSS v4.0.1 places Requirement 9, restrict physical access to cardholder data, under that goal with Requirements 7 and 8.\n\n**Protect account data.** This goal is tempting, since locking up card data protects it. But the goal holds only Requirements 3 and 4: protecting stored account data and protecting cardholder data with strong cryptography when it travels over open, public networks. Physical access controls sit elsewhere.\n\n**Implement strong access control measures.** This is the answer. The goal holds Requirement 7 (access by business need to know), Requirement 8 (identify users and authenticate access), and Requirement 9 (restrict physical access to cardholder data). Badge readers, a visitor log, and a locked safe all control who can physically reach card data.\n\n**Build and maintain a secure network and systems.** This goal holds Requirements 1 and 2: network security controls and secure configurations of system components. A badge reader on a door and a safe for paper forms are physical controls, not network or system settings.\n\n**Regularly monitor and test networks.** This goal holds Requirements 10 and 11: logging and monitoring access to system components and cardholder data, and testing the security of systems and networks. The visitor log sounds like monitoring, but it records who enters a room, which is part of restricting physical access under Requirement 9.\n\n| Goal | Requirements |\n|---|---|\n| Build and maintain a secure network and systems | 1, 2 |\n| Protect account data | 3, 4 |\n| Maintain a vulnerability management program | 5, 6 |\n| Implement strong access control measures | 7, 8, 9 |\n| Regularly monitor and test networks | 10, 11 |\n| Maintain an information security policy | 12 |",
+      "followups": [
+        "Which requirement covers protecting card data in transmission?",
+        "What does Requirement 7 restrict that Requirement 9 does not?",
+        "Under which goal does malware protection fall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01003.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how PCI DSS v4.0.1 organizes its 12 requirements under six goals.\n\nThe idea: the 12 requirements are easier to remember as six pairs or groups, each answering one question about a security program. How is the network built? How is the data itself protected? How are weaknesses managed? Who gets in? How is the environment watched and tested? What policies hold it together?\n\nThe rule: the access control goal, Implement strong access control measures, is the only goal with three requirements:\n\n- Requirement 7: restrict access to system components and cardholder data by business need to know.\n- Requirement 8: identify users and authenticate access to system components.\n- Requirement 9: restrict physical access to cardholder data.\n\nThe other goals each hold two requirements, except the last, which holds only Requirement 12 on organizational policies and programs.\n\nApplied to Kodiak: badge readers on the server room door, a visitor log for the room, and a safe for paper forms with card numbers all limit who can physically get to card data. That is Requirement 9, so it falls under the access control goal. The fact that these steps ultimately protect the data does not move them under Protect account data, which holds only Requirements 3 and 4, the rules for stored data and data in transmission.\n\nThe chapter lays out all six goals in [The 12 Requirements, Grouped by Six Goals](/isc/regulations-standards-and-frameworks#the-12-requirements-grouped-by-six-goals).",
+      "followups": [
+        "What do Requirements 5 and 6 cover?",
+        "Who decides how Kodiak proves compliance with these requirements?",
+        "Which requirement covers network security controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01003.mcq-explain-choices": 1,
+    "MCQ-ISC-01003.mcq-concept": 1
+  }
+}

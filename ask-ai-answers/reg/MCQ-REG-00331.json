@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00331",
+  "hash": "606688e06f61",
+  "answers": [
+    {
+      "id": "MCQ-REG-00331.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $31,500. The customer lists, the covenant not to compete, and the goodwill are all Section 197 intangibles, amortized straight-line over 180 months from the month of acquisition: ($360,000 + $180,000 + $90,000) ÷ 180 = $630,000 ÷ 180 = $3,500 a month, for the 9 months from April through December.\n\n**$21,000.** This takes half a year of amortization, $630,000 ÷ 15 × 1/2, as the half-year convention would for equipment. Section 197 amortization has no half-year convention. It runs by the month, starting with the month of acquisition.\n\n**$27,000.** This leaves out the goodwill: $540,000 ÷ 180 × 9. In financial statements goodwill is generally not amortized, but for tax, goodwill acquired in buying a business is a Section 197 intangible amortized over 15 years like the others.\n\n**$28,000.** This starts amortization in May, the first full month: $3,500 × 8. Amortization begins with the month of acquisition, so April counts in full even though the purchase was on April 10.\n\n**$31,500.** This is the answer: $3,500 × 9 = $31,500.\n\nThe covenant's 3-year term is there to distract. A covenant not to compete entered into in connection with buying a business is amortized over 15 years, however short its actual term.",
+      "followups": [
+        "What if Cub Records later abandoned the customer lists?",
+        "Is a patent Cub develops itself a Section 197 intangible?",
+        "What would the full-year amortization be in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00331.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests Section 197 amortization. When a business buys another business, much of the price often goes to intangibles. Rather than argue over each one's useful life, the tax law gives most of them a single rule.\n\nThe rule: **Section 197 intangibles** are amortized **straight-line over 15 years (180 months)**, beginning in the **month of acquisition**. They include goodwill and going-concern value; customer lists, supplier relationships, and workforce in place; covenants not to compete entered into in connection with buying a business; franchises, trademarks, and trade names; patents, copyrights, and custom software acquired as part of a business; and government licenses and permits.\n\nTwo points decide this question. The 15 years apply whatever the asset's actual life, so the 3-year covenant gets 15 years too. And amortization is monthly, so the month of acquisition counts in full, with no half-year convention.\n\n| Intangible | Cost | Monthly: cost ÷ 180 |\n|---|---:|---:|\n| Customer lists | $360,000 | $2,000 |\n| Covenant not to compete | 180,000 | 1,000 |\n| Goodwill | 90,000 | 500 |\n| Total | $630,000 | $3,500 |\n\nApril through December is 9 months: $3,500 × 9 = $31,500. See [Section 197 Intangibles](/reg/property-transactions/cost-recovery-depreciation-and-amortization#section-197-intangibles).",
+      "followups": [
+        "Is off-the-shelf software a Section 197 intangible?",
+        "Can Cub amortize goodwill it builds up itself?",
+        "Are government licenses and permits Section 197 intangibles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00331.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the Section 197 intangibles.** Customer lists, a covenant not to compete signed in buying the business, and goodwill all qualify.\n2. **Add their costs.** $360,000 + $180,000 + $90,000 = $630,000.\n3. **Find the monthly amount.** Every Section 197 intangible uses 180 months, whatever its actual term: $630,000 ÷ 180 = $3,500.\n4. **Count the months in 2026.** Amortization starts in the month of acquisition, so April counts: April through December is 9 months.\n5. **Compute.** $3,500 × 9 = $31,500.\n\nThe answer is $31,500. On the exam, count months, not half years, for intangibles: 12 minus the month number, plus 1. For April, 12 - 4 + 1 = 9.",
+      "followups": [
+        "What if the purchase had closed on December 28?",
+        "What if the covenant had cost $360,000 instead?",
+        "How much amortization is left after 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00331.mcq-explain-choices": 1,
+    "MCQ-REG-00331.mcq-concept": 1,
+    "MCQ-REG-00331.mcq-steps": 1
+  }
+}

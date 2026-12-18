@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00565",
+  "hash": "3f146be344e3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00565.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $285,992. Polar is reasonably certain not to terminate, so the lease term runs the full six years, and the penalty is not a lease payment.\n\n**$203,233.** This uses only the four years before Polar may terminate: $60,000 × 3.387211. Periods covered by a termination option the lessee is reasonably certain not to exercise are part of the lease term.\n\n**$218,491.** This treats the lease as ending after Year 4 with the penalty paid: $203,233 + $20,000 × 0.762895 = $203,233 + $15,258. That would be right only if Polar expected to terminate. A termination penalty is a lease payment only when the lease term reflects the lessee terminating.\n\n**$285,992.** This is the answer: six end-of-year payments at 7%, $60,000 × 4.766540 = $285,992.\n\n**$301,250.** This adds the discounted penalty to the full six years: $285,992 + $15,258. The two are inconsistent. Polar either stays six years or terminates and pays the penalty, not both, and since it is reasonably certain to stay, it does not expect to pay the penalty.\n\nThe present value of $1 factors are there to distract: with no penalty in the lease payments, only the six-period annuity factor is used.",
+      "followups": [
+        "How does a renewal option affect the lease term?",
+        "What is Polar's Year 1 interest on this liability?",
+        "Would the penalty ever affect the ROU asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00565.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an option to terminate affects the lease term and the lease payments. The lease term is meant to reflect how long the lessee expects to use the asset, so it looks past the contract's exit points to what the lessee is likely to do.\n\nThe lease term is:\n\n- the noncancelable period,\n- plus periods covered by an option to extend that the lessee is reasonably certain to exercise,\n- plus periods covered by an option to terminate that the lessee is reasonably certain **not** to exercise.\n\nA termination penalty is a lease payment only if the lease term reflects the lessee exercising the termination option. The term and the payments must tell the same story.\n\n| Polar's expectation | Lease term | Penalty a lease payment? | Liability |\n|---|---|---|--:|\n| Reasonably certain not to terminate (the facts) | 6 years | No | $60,000 × 4.766540 = $285,992 |\n| Expects to terminate after Year 4 | 4 years | Yes | $60,000 × 3.387211 + $20,000 × 0.762895 = $218,491 |\n\nPolar is reasonably certain not to terminate, so the term is six years, the penalty stays out, and the lease liability is $285,992. See [Lease Term](/far/special-topics-and-transactions/lease-accounting#lease-term).",
+      "followups": [
+        "How is a purchase option treated in the lease payments?",
+        "What is the lease liability at the end of Year 1?",
+        "Could a lease with a termination option be short-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00565.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the lease term.** Polar may terminate after Year 4 but is reasonably certain not to, so the last two years are included: 6 years.\n2. **List the lease payments.** Six payments of $60,000. The $20,000 penalty is left out, because the lease term does not assume Polar terminates.\n3. **Pick the rate.** The implicit rate is not readily determinable, so use the 7% incremental borrowing rate.\n4. **Pick the factor.** End-of-year payments for 6 periods: the ordinary annuity factor, 4.766540.\n5. **Discount.** $60,000 × 4.766540 = $285,992.\n\nThe lease liability is $285,992.\n\nOn the exam, decide the lease term first. It then tells you whether a termination penalty belongs in the lease payments.",
+      "followups": [
+        "How would the liability change if termination were likely?",
+        "Does a termination option affect the economic life test?",
+        "Why are the four-period factors in the table at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00565.mcq-explain-choices": 1,
+    "MCQ-FAR-00565.mcq-concept": 1,
+    "MCQ-FAR-00565.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00788",
+  "hash": "a1bf48a2d735",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00788.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,000. Sasha's basis is her own $35,000 cost, and she sells for $28,000, so she recognizes her own $7,000 loss. Kai's disallowed loss can only reduce a gain, so it adds nothing.\n\n**$0.** This treats property bought from a related party as unable to produce any loss for the buyer. Only the seller's loss is disallowed. Sasha paid $35,000, and the further decline in value while she held the shares is her own capital loss.\n\n**$7,000.** This is the answer: $28,000 - $35,000 = ($7,000). Kai and Sasha are siblings, so Kai's loss on the 2025 sale was disallowed, but that does not touch Sasha's own loss.\n\n**$15,000.** This is Kai's disallowed loss, $35,000 - $50,000. Kai could never deduct it, and it never becomes deductible by Sasha. It could only have reduced a gain on her later sale.\n\n**$22,000.** This adds Kai's $15,000 to Sasha's $7,000, which is the same as giving Sasha Kai's $50,000 basis: $50,000 - $28,000. Her basis is her cost, and the disallowed loss can never create or increase a loss. A carryover basis is the rule for a sale between spouses, not between siblings.",
+      "followups": [
+        "What if Sasha had sold the shares for $55,000?",
+        "Is Sasha's $7,000 loss short-term or long-term?",
+        "What if Kai had sold the shares to his wife?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00788.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a buyer from a related party later sells at a loss, the third of the chapter's three outcomes.\n\nIn plain English, the seller's disallowed loss is like a coupon the buyer holds. It can shrink a gain on a later sale to an unrelated party, but it can never create or enlarge a loss. If the buyer sells at a loss, the coupon expires worthless, and the buyer simply reports her own loss, measured from her own cost.\n\n| Buyer's later sale | Result |\n|---|---|\n| Gain larger than the disallowed loss | Gain minus the disallowed loss |\n| Gain equal to or smaller than the disallowed loss | No gain and no loss |\n| Loss | Only the buyer's own loss; the disallowed loss provides no benefit |\n\nApplied to Sasha:\n\n- Kai's 2025 sale: $35,000 - $50,000 = ($15,000), disallowed because siblings are related under §267.\n- Sasha's basis: her $35,000 cost.\n- Sasha's 2027 sale: $28,000 - $35,000 = ($7,000), a loss, so she lands in the last row.\n\nShe recognizes her own $7,000 capital loss, and Kai's $15,000 is gone for good. The family lost $22,000 of value on the shares, but only $7,000 is ever deducted. See [Scenario 3: Loss on the Later Sale](/tcp/property-transactions/related-party-transactions#scenario-3-loss-on-the-later-sale).",
+      "followups": [
+        "How would a $60,000 sale price change the result?",
+        "When does Sasha's holding period begin?",
+        "Why does a sale between spouses turn out differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00788.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the relationship.** Kai and Sasha are siblings, who are family under §267, so the related party rules apply.\n2. **Compute Kai's loss on the 2025 sale.** $35,000 - $50,000 = ($15,000), disallowed.\n3. **Set Sasha's basis.** Her basis is her cost, $35,000, not Kai's $50,000.\n4. **Compute Sasha's result on the 2027 sale.** $28,000 - $35,000 = ($7,000), a loss.\n5. **Decide whether Kai's loss helps.** The disallowed loss can only reduce a gain. Sasha has a loss, so it provides no benefit and expires.\n\nAnswer: Sasha recognizes a $7,000 loss.\n\nCompute the buyer's result from the buyer's own cost first. Bring in the seller's disallowed loss only if that result is a gain.",
+      "followups": [
+        "What if Sasha sold the shares for $40,000 instead?",
+        "Is Sasha's loss a capital loss?",
+        "Does Kai get any benefit when Sasha sells?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00788.mcq-explain-choices": 1,
+    "MCQ-TCP-00788.mcq-concept": 1,
+    "MCQ-TCP-00788.mcq-steps": 1
+  }
+}

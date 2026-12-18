@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01793",
+  "hash": "aefd09a99af8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01793.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion, because Bear accounted for the change improperly. The opinion is modified when something is wrong with a change in principle, and an inappropriate method of accounting for the change is one of those problems.\n\n**Unmodified, with an emphasis-of-matter paragraph on the change.** This is the report for a change that meets every criterion: a generally accepted principle, justified as preferable, properly accounted for, and adequately disclosed. Bear's change fails one test. ASC 250 applies a change in inventory method retrospectively, and Bear did not.\n\n**Unmodified, with the paragraph repeated until all years use the new method.** This borrows the treatment for a change that GAAP accounts for prospectively, such as a change in depreciation method, where the paragraph stays in later reports until every period presented uses the new principle. A change from first-in, first-out to weighted-average cost is applied retrospectively, so prospective application is an error, not an alternative.\n\n**Adverse, because the change was not applied to all periods presented.** This answers the right problem with the wrong severity. An adverse opinion requires effects that are material and pervasive, and the effect here is material but not pervasive.\n\n**Qualified, because the change was accounted for improperly.** This is the answer. Bear's new method is generally accepted, justified as preferable, and disclosed, but leaving Year 1 on first-in, first-out when retrospective application is practicable is an inappropriate method of accounting for the change. The two years are not comparable, the effect is material but not pervasive, and the opinion is qualified.\n\nThe inventory turnover does not affect the report.",
+      "followups": [
+        "What if management could not justify weighted-average as preferable?",
+        "When is a consistency paragraph needed in later years?",
+        "What if the effect were material and pervasive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01793.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a change in accounting principle leads to a modified opinion rather than an emphasis-of-matter paragraph.\n\nIn plain English: a properly made change in principle is not a problem. The auditor points it out so readers know the comparison between years was affected. The opinion changes only if the change itself was made badly.\n\nThe rule: the auditor evaluates whether the new principle is generally accepted, whether the method of accounting for the change is appropriate, whether management has justified a voluntary change as preferable, and whether the disclosure is adequate. If all four hold and the effect is material, the report on a nonissuer includes an emphasis-of-matter paragraph and the opinion is not modified. If any one fails and the effect is material, the auditor expresses a qualified or adverse opinion. Under ASC 250, most changes in principle are applied retrospectively, adjusting the prior periods presented as if the new principle had always been used.\n\nApplied to Bear: weighted-average cost is generally accepted, management justified it, and the note describes it. But Bear applied the change only from January 1, Year 2, leaving Year 1 unadjusted even though retrospective application is practicable. That is an inappropriate method of accounting for the change. The effect is material but not pervasive, so the opinion is qualified.\n\nSee [Reporting a Consistency Matter](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-a-consistency-matter) and [Change in Accounting Principle](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#change-in-accounting-principle).",
+      "followups": [
+        "Which changes in principle are accounted for prospectively?",
+        "How long does the paragraph stay for a retrospective change?",
+        "Would an issuer's report differ for this change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01793.mcq-explain-choices": 1,
+    "MCQ-AUD-01793.mcq-concept": 1
+  }
+}

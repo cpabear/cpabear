@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00381",
+  "hash": "1fcb89696727",
+  "answers": [
+    {
+      "id": "MCQ-REG-00381.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,725. The binding contract signed November 4, 2024, makes the machine property acquired before January 20, 2025, so it stays on the old phase-down schedule, which allows no bonus depreciation for such property placed in service after 2026. Placed in service in 2027, the machine gets only MACRS: $250,000 × 14.29% = $35,725.\n\n**$35,725.** This is the answer: no bonus depreciation, no Section 179 election, and the half-year convention for the year's only addition, placed in service in February.\n\n**$78,580.** This applies the 20% rate: $250,000 × 20% = $50,000, plus MACRS on $200,000, $28,580. That rate covers property acquired before January 20, 2025, and placed in service in 2026. The machine went into service in 2027, after the phase-down ended.\n\n**$121,435.** This applies the 40% rate: $250,000 × 40% = $100,000, plus MACRS on $150,000, $21,435. That rate covered such property placed in service in 2025. The rate follows the year the machine was placed in service, here 2027.\n\n**$250,000.** This applies the 100% rate because the machine was delivered in 2027. Property bought under a written binding contract is acquired when the contract is signed, here in 2024, so the permanent 100% rate is not available. Writing off the full cost would overstate the deduction by $250,000 - $35,725 = $214,275.",
+      "followups": [
+        "What if the contract had been signed on January 25, 2025?",
+        "What if delivery had happened in December 2026?",
+        "Could Kodiak still elect Section 179 for the machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00381.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the bonus depreciation rate is set: by when the property was acquired and when it was placed in service.\n\nThe permanent 100% rate applies to property acquired after January 19, 2025. Property acquired earlier stays on the old phase-down, which depends on the year it is placed in service:\n\n| Acquired before January 20, 2025, and placed in service in | Bonus rate |\n|---|---:|\n| 2025 | 40% |\n| 2026 | 20% |\n| After 2026 | 0% |\n\nA written binding contract fixes the acquisition date on the day it is signed, however long delivery takes.\n\nKodiak Corp.'s contract was signed November 4, 2024, so the machine was acquired before January 20, 2025, even though it arrived in 2027. Placed in service after the phase-down ended, it gets no bonus depreciation at all. With no Section 179 election and the half-year convention, its 2027 deduction is $250,000 × 14.29% = $35,725. Kodiak Coffee's roasting line in the exercise, under a December 2024 contract but placed in service in 2026, got 20% for the same reason. See [Summary](/reg/property-transactions/reviewing-a-depreciation-schedule#summary).",
+      "followups": [
+        "What if the machine had gone into service in 2025?",
+        "Does a delivery delay ever change the acquisition date?",
+        "What is the machine's basis after 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00381.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the acquisition date.** The written binding contract was signed November 4, 2024, so the machine was acquired then, before January 20, 2025.\n2. **Find the placed-in-service year.** February 2027.\n3. **Find the bonus rate.** Property acquired before January 20, 2025, gets 40% if placed in service in 2025, 20% in 2026, and nothing after 2026. For 2027: 0%.\n4. **Check Section 179.** Kodiak made no election.\n5. **Apply MACRS.** The machine is the only 2027 addition, placed in service in February, so the half-year convention applies: $250,000 × 14.29% = $35,725.\n\nThe answer is $35,725. On the exam, a binding contract question needs two dates, the contract date and the placed-in-service date. Write both down before picking a rate.",
+      "followups": [
+        "What if Kodiak had elected $100,000 of Section 179?",
+        "What would a 2026 placement have changed?",
+        "How would a reviewer document a correct 0% rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00381.mcq-explain-choices": 1,
+    "MCQ-REG-00381.mcq-concept": 1,
+    "MCQ-REG-00381.mcq-steps": 1
+  }
+}

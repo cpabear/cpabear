@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01098",
+  "hash": "2bfa9f7c37b3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01098.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Quality (P7). P7 requires personal information to be kept accurate, complete, and relevant, and Bear makes credit decisions from incomes that are years out of date.\n\n**Collection (P3).** P3 requires personal information to be collected only for the purposes identified. Bear's notice says it collects income to set credit limits, and that is what it collects it for. Nothing in the facts suggests Bear collects more than it needs.\n\n**Use, retention, and disposal (P4).** P4 requires personal information to be used only for the stated purposes, kept only as long as needed, and disposed of securely. Bear uses income only to set credit limits, the stated purpose, and it still needs the data while the accounts are open. Stale data is not the same as data kept too long.\n\n**Access (P5).** P5 lets people see and correct their personal information. Bear's customers can do both online, so the access process works. That few customers use it does not shift Bear's own duty to keep the data accurate onto them.\n\n**Quality (P7).** This is the answer. Sixty percent of the incomes on file are more than five years old, Bear never asks for updates, and the figures still drive credit limits. Information that no longer reflects the customer is not accurate or relevant for the purpose it serves.\n\nThe privacy criteria are easiest to sort by asking which stage of the data's life the problem sits in: collecting it (P3), using and keeping it (P4), letting people see it (P5), or keeping it right (P7). Here collection, use, and access all work, and the failure is in keeping the data right.",
+      "followups": [
+        "Which criterion covers notifying customers of a breach?",
+        "How does P1 Notice differ from P6 Disclosure and notification?",
+        "Which criterion covers handling privacy complaints?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01098.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the SOC 2® privacy criteria, P1 to P8, and which one a finding falls under.\n\nIn plain English, the privacy criteria follow personal information through its life: telling people what you will do with it, getting consent, collecting it, using and keeping it, letting people see it, sharing it, keeping it accurate, and checking that all of this happens. A finding belongs to whichever stage broke down.\n\nThe rule from the chapter:\n\n| Criteria | Topic |\n|---|---|\n| P1 | Notice |\n| P2 | Choice and consent |\n| P3 | Collection |\n| P4 | Use, retention, and disposal |\n| P5 | Access |\n| P6 | Disclosure and notification |\n| P7 | Quality |\n| P8 | Monitoring and enforcement |\n\nP7, quality, requires personal information to be kept accurate, complete, and relevant.\n\nApplied to Bear: it tells customers why it collects income (P1 and P3 are met), uses income only to set credit limits (P4 is met), and lets customers view and correct their data (P5 is met). What fails is accuracy: 60% of the incomes on file are more than five years old, Bear never asks for updates, and the stale figures still set credit limits. That is a quality failure under P7. The practical fix is to ask customers to confirm their incomes from time to time, and before changing a limit.\n\nSee [Privacy (P1-P8)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#privacy-p1-p8).",
+      "followups": [
+        "What does P2 Choice and consent require?",
+        "Which criterion applies if Bear used incomes for marketing?",
+        "How would an auditor walk through Bear's data quality procedure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01098.mcq-explain-choices": 1,
+    "MCQ-ISC-01098.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01819",
+  "hash": "a8b6dd2207a1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01819.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $168,000. Tax-basis statements follow the tax return, so a C corporation reports the tax currently due on the year's taxable income and records no deferred taxes.\n\n**$0.** This treats Grizzly like a partnership, which pays no income tax and so records none. Grizzly is a C corporation that owes tax on its taxable income, and its tax-basis statements report that tax as an expense.\n\n**$150,000.** This is the cash Grizzly paid in estimated taxes. Using cash paid would be a cash-basis idea. Grizzly's return is on the accrual method, and the expense for Year 2 is the tax on Year 2's taxable income, whether or not it has been paid. The $18,000 still owed is a liability at year-end.\n\n**$168,000.** This is the answer: $800,000 × 21% = $168,000, the tax currently due.\n\n**$199,500.** This adds the $31,500 of deferred tax expense GAAP would record: $168,000 + $31,500. Deferred taxes arise from temporary differences between GAAP and tax amounts. Tax-basis statements use MACRS depreciation, the same as the return, and they do not record deferred taxes.\n\n| Amount | Tax basis | GAAP |\n|---|---|---|\n| Current tax, $800,000 × 21% | $168,000 | $168,000 |\n| Deferred tax expense | Not recorded | $31,500 |\n| Income tax expense | $168,000 | $199,500 |",
+      "followups": [
+        "How would Grizzly report the $18,000 still owed?",
+        "Why does the tax basis use MACRS instead of straight-line?",
+        "What other items differ between tax-basis and GAAP statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01819.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the income tax basis treats income taxes. The idea: tax-basis statements are built from the tax return, so they show what the return shows and leave out GAAP's adjustments for timing differences.\n\nThe rule: under the tax basis, the statements follow the rules used on the entity's income tax return. Depreciation uses tax methods such as MACRS, bad debts are generally deducted under the direct write-off method, and deferred taxes are not recorded. A C corporation that owes tax therefore reports income tax expense equal to the tax currently due for the year.\n\nApplied to Grizzly:\n\n- Taxable income is $800,000 and the rate is 21%, so the tax for Year 2 is $168,000.\n- GAAP would add $31,500 of deferred tax expense because MACRS depreciation exceeds straight-line depreciation. On the tax basis, the statements use MACRS too, and deferred taxes are not recorded.\n- The $150,000 of estimated payments is cash. It reduces the tax payable at year-end to $18,000 but does not set the expense.\n\nIncome tax expense is $168,000.\n\nThe chapter's section on the [Tax Basis](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#tax-basis) compares the tax basis with GAAP for depreciation, bad debts, and deferred taxes.",
+      "followups": [
+        "How do tax-basis statements treat bad debts?",
+        "Must the notes quantify the differences from GAAP?",
+        "How is the opinion on tax-basis statements worded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01819.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the framework and the entity.** Income tax basis; a C corporation, so it owes income tax.\n2. **Compute the current tax.** $800,000 × 21% = $168,000.\n3. **Deal with deferred taxes.** The tax basis records none, so leave out the $31,500 GAAP would add.\n4. **Set aside the cash paid.** The $150,000 of estimated payments affects the year-end payable, $168,000 - $150,000 = $18,000, not the expense.\n5. **Report the expense.** Income tax expense is $168,000.\n\nThe answer is $168,000. On the exam, when the framework is the tax basis, strike any deferred tax amount before you compute.",
+      "followups": [
+        "How would GAAP report Grizzly's Year 2 tax expense?",
+        "What should Note 1 say about deferred taxes?",
+        "Where does the $18,000 appear in the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01819.mcq-explain-choices": 1,
+    "MCQ-AUD-01819.mcq-concept": 1,
+    "MCQ-AUD-01819.mcq-steps": 1
+  }
+}

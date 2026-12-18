@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00775",
+  "hash": "4a870e576d25",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00775.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5 days; no. The alert leaves 25 points of headroom, which lasts 5 days at peak growth, and Panda needs 7 days to add capacity.\n\n**5 days; no.** This is the answer. The warning period is the headroom above the threshold divided by the peak growth rate: (100% - 75%) / 5 points a day = 5 days. Adding capacity takes 7 days, so even an alert answered the moment it fires leaves Panda 7 - 5 = 2 days short. A control that would fail even if performed perfectly is a design deficiency for A1.1.\n\n**5 days; yes.** The warning period is right, but the design conclusion skips the comparison that matters. The design works only if the warning period is longer than the time needed to add capacity, and 5 days is shorter than 7. That the alert always reached the operations team shows the control operated; it cannot fix a design that warns too late.\n\n**15 days; yes.** This divides the threshold itself by the growth rate: 75 / 5 = 15. But usage is already at 75% when the alert fires. The only room left is the 25 points above the threshold.\n\n**20 days; yes.** This divides all of capacity by the growth rate: 100 / 5 = 20, as if usage started from zero when the alert fired. It ignores the 75% already used.\n\nTwo facts are there to distract. The 99.9% availability commitment is what the control serves, but the warning-period test does not use it. And the alert's perfect operating record answers a question about operation, not design.",
+      "followups": [
+        "What threshold would give Panda enough warning?",
+        "How would the service auditor test the alerts' operation?",
+        "Why is this A1.1 rather than A1.3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00775.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to judge the design of a capacity alert under A1.1, which asks the entity to monitor and manage its processing capacity so it can meet demand.\n\nThe idea: a capacity alert is only useful if it buys enough time. When usage crosses the threshold, the clock starts, and the team must add capacity before usage reaches 100%. The time the alert buys is the warning period; the time the team needs is the lead time.\n\nThe rule: the warning period is the headroom above the threshold divided by how fast usage grows at peak. The design is suitable only if the warning period is longer than the time needed to add capacity. If it is shorter, even an alert answered the moment it arrives leaves the system full before new capacity is ready, and that is a design deficiency for A1.1. Only once the design passes does the service auditor turn to operation, testing a sample of alerts for a timely response.\n\n| Item | Panda |\n|---|---|\n| Headroom above the threshold | 100% - 75% = 25 points |\n| Warning period at peak growth | 25 / 5 = 5 days |\n| Time needed to add capacity | 7 days |\n| Suitably designed? | No, 2 days short |\n\nSo the answer is 5 days; no. The alert's record of firing every time does not help, because operation cannot cure a design that warns too late. A lower threshold, such as 60%, would give (100% - 60%) / 5 = 8 days, enough to cover the 7 days needed. See [Testing Capacity Monitoring](/isc/soc-engagements/soc-2-control-cases#testing-capacity-monitoring).",
+      "followups": [
+        "What if Panda could add capacity in 4 days?",
+        "What counts as a deviation once the design is suitable?",
+        "Does the 99.9% commitment affect the design test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00775.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the headroom.** The alert fires at 75%, so the room left is 100% - 75% = 25 percentage points.\n2. **Find the warning period.** At peak, usage grows 5 points a day: 25 / 5 = 5 days from the alert until capacity is used up.\n3. **Compare with the lead time.** Panda needs 7 days to add capacity. 5 days of warning is less than 7 days needed, so capacity runs out 7 - 5 = 2 days before new capacity arrives.\n4. **Decide on design.** A control that would fail even if every alert were answered at once is not suitably designed. That is a design deficiency for A1.1, whatever the alerts' operating record.\n5. **Set aside the extra facts.** The 99.9% availability commitment and the alert reaching the team every time do not enter the computation.\n6. **Answer in the order asked.** The question says \"respectively\": the warning period first, then the design conclusion. The answer is 5 days; no.\n\nOn the exam, divide the headroom, not the threshold. Choices of 15 days (75 / 5) and 20 days (100 / 5) are built from the two common slips.",
+      "followups": [
+        "Would a 70% threshold be low enough?",
+        "How would a faster way to add capacity fix the design?",
+        "Would one unanswered alert be a design deficiency too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00775.mcq-explain-choices": 1,
+    "MCQ-ISC-00775.mcq-concept": 1,
+    "MCQ-ISC-00775.mcq-steps": 1
+  }
+}

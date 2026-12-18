@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00269",
+  "hash": "086b8866a299",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00269.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $15,000. A transfer between categories is recorded at fair value, and on a transfer from held-to-maturity to available-for-sale, the unrealized holding gain at that date goes to OCI.\n\n**$0; $0.** This carries the bonds over at their $420,000 amortized cost, as if they kept their held-to-maturity measurement. Once they are available-for-sale, they are reported at fair value, so the $15,000 gap must be recognized somewhere, and for AFS bonds that is OCI.\n\n**$0; $15,000.** This is the answer. The bonds move to AFS at their $435,000 fair value, and the unrealized gain over amortized cost is $435,000 - $420,000 = $15,000. Net income is unaffected, and the gain goes to OCI, as it would for any AFS security.\n\n**$0; $25,000.** This measures the gain from the $410,000 purchase price, $435,000 - $410,000. The $420,000 - $410,000 = $10,000 of discount amortization since purchase is already in interest income, so the unrealized gain is measured from amortized cost.\n\n**$15,000; $0.** This is the treatment for a transfer into trading, where the unrealized gain goes to net income at once. A transfer from held-to-maturity to available-for-sale sends it to OCI.\n\nThe entry:\n\n```journal\nDec 31, Year 2\nDr. Investment in AFS securities[a] 435,000\nCr. Investment in HTM securities[a] 420,000\nCr. Unrealized gain on AFS (OCI)[oci] 15,000\n```",
+      "followups": [
+        "What if the bonds moved into trading instead?",
+        "Can this transfer taint Bear's other held-to-maturity bonds?",
+        "What happens to the $15,000 when the bonds are sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00269.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests transfers of debt securities between categories.\n\nClassification is set when a bond is bought, but intent can change. When it does, the security moves to its new category at its **fair value** on the transfer date, and the unrealized holding gain or loss at that moment goes where the new category would have put it:\n\n| Transfer | Unrealized gain or loss at the transfer date |\n|---|---|\n| Into trading (from AFS or HTM) | Net income at once, including any amount held in AOCI |\n| Out of trading | Already in net income, so not reversed |\n| HTM to AFS | OCI |\n| AFS to HTM | Stays in AOCI and is amortized over the remaining life as a yield adjustment |\n\nBear's bonds go from held-to-maturity to available-for-sale. AFS securities send unrealized gains to OCI, so the gain at the transfer date does too. It is measured from amortized cost, the bonds' carrying amount and the basis for their interest income: $435,000 - $420,000 = $15,000. Net income is unaffected.\n\nThe chapter also warns that moving bonds out of held-to-maturity is a serious matter: outside narrow exceptions, it calls into question the intent to hold the rest of the HTM portfolio and can taint it.\n\nThat is why the answer is $0; $15,000. See [Transfers Between Categories](/far/assets/investments#transfers-between-categories).",
+      "followups": [
+        "How is a transfer from AFS to held-to-maturity handled?",
+        "Why is a transfer recorded at fair value?",
+        "When can held-to-maturity bonds be sold without tainting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00269.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the transfer.** Held-to-maturity to available-for-sale.\n2. **Measure at fair value.** The bonds move to AFS at $435,000.\n3. **Find the unrealized gain.** Fair value minus amortized cost: $435,000 - $420,000 = $15,000. Use amortized cost, not the $410,000 price, because the $10,000 of discount amortization is already in interest income.\n4. **Send it where AFS would.** For a transfer into AFS, the gain goes to OCI: $15,000.\n5. **Check net income.** Nothing from the transfer reaches net income: $0.\n6. **Answer in the order asked.** Net income first, then OCI: $0; $15,000.\n\nOn the exam, ask where the new category would put the gain. Into trading means net income; into available-for-sale means OCI.",
+      "followups": [
+        "What if fair value were $400,000 at the transfer?",
+        "How is interest income measured after the transfer?",
+        "What entry records the transfer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00269.mcq-explain-choices": 1,
+    "MCQ-FAR-00269.mcq-concept": 1,
+    "MCQ-FAR-00269.mcq-steps": 1
+  }
+}

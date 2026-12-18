@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00065",
+  "hash": "1b5c3ae7e79f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00065.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is points on a loan to buy the home Wren lives in. Points are prepaid interest, normally deducted over the loan's life, and only that loan fits the exception that lets them be deducted in full when paid.\n\n**Home equity loan used to buy a car.** These points are not deductible at all. Interest on home equity debt is qualified residence interest only when the loan is used to buy, build, or substantially improve the home. A loan secured by the house but spent on a car does not qualify, so neither its interest nor its points can be deducted.\n\n**Loan to buy a vacation cabin.** The immediate deduction applies only to the principal residence. Points on a loan for a second home are deducted over the life of the loan.\n\n**Loan to refinance the home Wren lives in.** A refinance does not buy, build, or improve the home, so its points are spread over the new loan's term. The exception is the part of the proceeds used to improve the main home.\n\n**Loan to buy the home Wren lives in.** This is the answer. The loan buys Wren's principal residence and is secured by it, paying points is an established practice in the area, and the amount is no more than is generally charged there. Every condition is met, so Wren deducts the points in full in 2026.\n\nThe stem's conditions (points figured as a percentage of the loan, an established practice, a normal amount, each loan secured by its home) hold for all four loans, so they do not separate the choices. The use of each loan does.",
+      "followups": [
+        "How does Wren deduct points over a loan's term?",
+        "What if part of the refinance paid for a new roof?",
+        "Do points matter if Wren takes the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00065.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when points can be deducted in full. Points are interest paid up front when the loan is made, so they are **prepaid interest**, and prepaid interest is normally deducted over the periods it covers: the life of the loan.\n\nThere is one exception, for buying a home to live in. Points are deductible in full in the year paid when:\n\n1. The loan is to buy, build, or improve the taxpayer's **principal residence**,\n2. It is **secured by that home**,\n3. Paying points is an **established practice** in the area, and\n4. The amount is no more than is **generally charged** there.\n\n| Loan | Treatment of points |\n|---|---|\n| Buy, build, or improve the principal residence | Deductible in full when paid |\n| Refinance of the principal residence | Over the loan's term, except the part used to improve the home |\n| Buy a second home | Over the loan's term |\n| Home equity loan used for anything other than the home | Not deductible |\n\nWren's four loans all meet the practice and amount conditions and are secured, so the difference is each loan's purpose. Only the loan to buy the home Wren lives in passes every test. The home equity loan for a car fails most completely, because its interest is not qualified residence interest at all. And all of this matters only because Wren itemizes. See [Prepaid Interest and Points](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#prepaid-interest-and-points).",
+      "followups": [
+        "Why are points treated as interest?",
+        "Is a January mortgage installment paid in December prepaid?",
+        "Why are points on a refinance spread out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00065.mcq-explain-choices": 1,
+    "MCQ-TCP-00065.mcq-concept": 1,
+    "MCQ-TCP-00065.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00973",
+  "hash": "756c61a1a2a3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00973.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear Co.'s sale of all of the Cub Supply stock to an outsider. The acceleration rule takes a deferred item into account when the matching rule can no longer work, most often because the seller or the buyer leaves the group.\n\n**Cub Supply sells the land to Bear Co. for its value.** Bear Co. is a member, so the land is still inside the group. The sale is a second intercompany transaction: Cub Supply's own gain is deferred, and Kodiak Realty's gain keeps waiting until the land leaves the group.\n\n**Cub Supply leases the land to an unrelated tenant.** Leasing produces rent, not a disposition. Cub Supply still holds the land, and the matching rule can still work when the land is eventually sold.\n\n**Bear Co. sells 15% of the Cub Supply stock to an outsider.** Bear Co. keeps 85% of the stock, which still meets the 80% vote and value test, so Cub Supply stays a member. Both members and the land remain in the group, and the gain stays deferred.\n\n**Bear Co. sells all of the Cub Supply stock to an outsider.** This is the answer. Cub Supply leaves the group still holding the land, so a later sale by Cub Supply could never be matched with Kodiak Realty's gain. The acceleration rule takes the $70,000 into account immediately before Cub Supply leaves, on the group's 2027 return.\n\nThe test to ask: after this event, can the buyer's later sale still be matched inside the group? If yes, the gain waits. If not, it is accelerated.",
+      "followups": [
+        "What if Bear Co. sold all of Kodiak Realty's stock instead?",
+        "Does the accelerated gain change Bear Co.'s basis in any stock?",
+        "What if Bear Co. sold 25% of the Cub Supply stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00973.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when the acceleration rule replaces the matching rule.\n\n**The idea.** The matching rule defers a seller's gain until the buyer does something that would produce income for a single corporation, such as selling the property outside the group. That only works while both members and the property stay in the group. If the buyer leaves, its later sale will be reported on its own separate return, and there will be nothing on the group's return to match.\n\n**The rule.** When the matching rule can no longer work, because the seller or the buyer is leaving the group or because the property leaves in a way that will never produce a matching item for the buyer, the acceleration rule takes the seller's remaining deferred item into account immediately before the event.\n\n**Applied here.** Kodiak Realty's $70,000 gain is deferred while Cub Supply holds the land. A sale of the land to Bear Co. keeps it inside the group; a lease is not a disposition; and a sale of 15% of Cub Supply's stock leaves Bear Co. with 85%, enough to keep Cub Supply a member. Only the sale of all the Cub Supply stock takes the buyer out of the group with the land, so only that event accelerates the gain onto the group's 2027 return.\n\nSee [The Acceleration Rule](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-acceleration-rule).",
+      "followups": [
+        "Does the rule apply when the selling member leaves?",
+        "How is acceleration handled for depreciable property?",
+        "What happens to an excess loss account when a member leaves?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00973.mcq-explain-choices": 1,
+    "MCQ-TCP-00973.mcq-concept": 1
+  }
+}

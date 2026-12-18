@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01337",
+  "hash": "28edd32ab267",
+  "answers": [
+    {
+      "id": "MCQ-REG-01337.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000. Qualified small business stock must be issued by a C corporation, so only the shares Sarah bought after Cub's S election ended can qualify, and their exclusion depends on how long she held them.\n\n**$0.** This treats every share of a company that was ever an S corporation as ineligible. The rule looks at each share when it is issued. The 2026 shares were issued while Cub was an S corporation and never qualify, but the 2027 shares were issued by a C corporation, at original issuance, when its gross assets were $30 million, well under the $75 million limit, and Cub runs a qualified business.\n\n**$1,500,000.** This is the answer. Only the 2027 shares qualify. Sarah held them from August 1, 2027, to October 15, 2030, more than 3 years but less than 4, so she excludes 50% × $3,000,000 = $1,500,000.\n\n**$3,000,000.** This gives the 2027 shares a 100% exclusion. For stock acquired after July 4, 2025, the full exclusion takes at least 5 years of holding; after 3 years it is 50%.\n\n**$4,500,000.** This applies 50% to the whole $9,000,000 gain, including the 2026 shares. Stock issued while a company is an S corporation never qualifies, even after the company becomes a C corporation, so the $6,000,000 gain on those shares is fully taxable.\n\n| Shares | Issued by | Gain | Excluded |\n|---|---|---:|---:|\n| 2026 | S corporation | $6,000,000 | $0 |\n| 2027 | C corporation | $3,000,000 | $1,500,000 |",
+      "followups": [
+        "Why did the preferred stock sale end Cub's S election?",
+        "What if Sarah had bought the 2027 shares from Kodiak?",
+        "Is the taxable 2027 gain taxed at up to 28%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01337.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first requirement for qualified small business stock: it must be stock of a C corporation when it is issued. It also shows one cost of starting a venture-backed company as an S corporation.\n\nThe idea: §1202 rewards investment in small C corporations. Stock issued while a company is an S corporation never qualifies, even after the company becomes a C corporation, so each share is judged by the company's status on the day it was issued. Stock that does qualify must also be acquired at original issuance, from a corporation whose gross assets are no more than $75 million (for stock issued after July 4, 2025) and that uses at least 80% of its assets in a qualified business, and it must be held by a noncorporate holder. For stock acquired after July 4, 2025, the exclusion is 50% after 3 years, 75% after 4, and 100% after 5.\n\nApplied to Sarah: the 2026 shares were issued while Cub was an S corporation, so their $6,000,000 gain is fully taxable. Cub's S election ended when it sold preferred stock to a partnership, which is both a second class of stock and an ineligible shareholder. The 2027 shares came from a C corporation and meet every test. Held about 3 years and 2 months, they get a 50% exclusion: $1,500,000.\n\nSee [Qualifying for the QSBS exclusion](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#qualifying-for-the-qsbs-exclusion).",
+      "followups": [
+        "Which businesses cannot be a qualified business for QSBS?",
+        "What if Cub had been a C corporation from the start?",
+        "How does the exclusion pass through a venture fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01337.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the shares by the issuer's status at issuance.** The 2026 shares were issued by an S corporation, so they are never QSBS. The 2027 shares were issued by a C corporation.\n2. **Check the 2027 shares against the other tests.** Original issuance, gross assets of $30 million (under $75 million), and a robotics business: they qualify.\n3. **Measure the holding period.** August 1, 2027, to October 15, 2030, is about 3 years and 2 months, so the exclusion is 50%.\n4. **Check the cap.** The $3,000,000 gain is far below the per-company cap.\n5. **Compute the exclusion.** 50% × $3,000,000 = $1,500,000.\n6. **Account for the rest.** $9,000,000 - $1,500,000 = $7,500,000 is included in gross income.\n\nSarah excludes $1,500,000. On the exam, test QSBS share by share, as of the day each block was issued.",
+      "followups": [
+        "What if Sarah sold the 2027 shares in September 2032?",
+        "What gross assets limit applied before July 5, 2025?",
+        "Would the answer change if Cub ran an accounting practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01337.mcq-explain-choices": 1,
+    "MCQ-REG-01337.mcq-concept": 1,
+    "MCQ-REG-01337.mcq-steps": 1
+  }
+}

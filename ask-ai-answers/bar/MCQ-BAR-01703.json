@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01703",
+  "hash": "e08a8bebe7b3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01703.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,690,000. Fiduciary funds use the accrual basis, so benefits are deductions in the year they are due, and investment fees are not deductions at all.\n\n**$3,540,000.** This adds the cash paid: $3,100,000 + $180,000 + $260,000. It puts benefits on the cash basis. The $3,100,000 includes $200,000 paid for benefits owed at the start of the year, which were deductions of the prior year, and it leaves out the $350,000 owed at year-end, which is a deduction of this year.\n\n**$3,690,000.** This is the answer. Benefits for the year are $3,100,000 - $200,000 + $350,000 = $3,250,000. Adding refunds of $180,000 and administrative expenses of $260,000 gives $3,690,000.\n\n**$3,890,000.** This adds the $350,000 owed at year-end but does not take out the $200,000 owed at the start: $3,100,000 + $350,000 + $180,000 + $260,000. That counts the opening payable twice, once last year when it was accrued and again this year when it was paid.\n\n**$4,090,000.** This gets benefits right but adds the $400,000 of investment management fees. Under GASB 67, investment expense is netted against investment income within additions. Only the costs of running the plan, such as staff and actuarial fees, are administrative expense among the deductions.\n\nThe $6,200,000 of contributions is an addition and plays no part in deductions.",
+      "followups": [
+        "What journal entry records benefits owed at year-end?",
+        "How would the $400,000 of fees be reported?",
+        "Are refunds owed at year-end also deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01703.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the statement of changes in fiduciary net position reports as deductions, and when. The idea: the statement shows what flowed into and out of the beneficiaries' resources during the year, measured on the accrual basis rather than by cash.\n\nThe rule: deductions are benefit payments, refunds of contributions, and administrative expenses, recognized when incurred. A benefit owed to a retiree at year-end is a deduction of that year, with a benefits payable liability, even if it is paid after year-end. Investment expense is not a deduction; it reduces net investment income among the additions.\n\nApplied here: the fund paid $3,100,000 of benefits in cash, but $200,000 of that settled the payable at July 1, Year 1, for benefits that were deductions of the prior year. Another $350,000 was owed at June 30, Year 2. So benefits for the year are $3,100,000 - $200,000 + $350,000 = $3,250,000. Total deductions are $3,250,000 + $180,000 of refunds + $260,000 of administrative expenses = $3,690,000. The $400,000 of investment management fees goes in additions as a reduction of investment income.\n\nThe chapter's example in [Statement of Changes in Fiduciary Net Position](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#statement-of-changes-in-fiduciary-net-position) shows the full statement, from additions to ending net position.",
+      "followups": [
+        "How does the statement of changes reach ending net position?",
+        "What counts as administrative expense in a pension plan?",
+        "Are employer contributions due at year-end also accrued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01703.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with benefits paid in cash.** $3,100,000.\n2. **Take out last year's benefits.** The $200,000 payable at July 1, Year 1, was a deduction of the prior year: $3,100,000 - $200,000 = $2,900,000.\n3. **Add this year's unpaid benefits.** The $350,000 payable at June 30, Year 2, is a deduction of this year: $2,900,000 + $350,000 = $3,250,000.\n4. **Add the other deductions.** Refunds of $180,000 and administrative expenses of $260,000: $3,250,000 + $180,000 + $260,000 = $3,690,000.\n5. **Leave out what is not a deduction.** Contributions are additions, and the $400,000 of investment management fees reduces net investment income within additions.\n\nTotal deductions are $3,690,000. On the exam, convert a cash payment to the accrual basis by subtracting the opening payable and adding the closing one.",
+      "followups": [
+        "What would total deductions be on the cash basis?",
+        "Where do the investment management fees go?",
+        "How would refunds owed at year-end change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01703.mcq-explain-choices": 1,
+    "MCQ-BAR-01703.mcq-concept": 1,
+    "MCQ-BAR-01703.mcq-steps": 1
+  }
+}

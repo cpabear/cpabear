@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00476",
+  "hash": "f7c03727cf18",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00476.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $690,000. Issuing the rights needs only a memo entry. When rights are exercised, the company records an ordinary stock issuance at the exercise price, and expired rights need no entry.\n\n**$690,000.** This is the answer. Ten rights buy one share, so the 300,000 rights exercised bought 300,000 ÷ 10 = 30,000 shares at $24, or $720,000. Par is 30,000 × $1 = $30,000, credited to Common Stock, and APIC is $720,000 - $30,000 = $690,000.\n\n**$720,000.** This credits the whole proceeds to APIC: 30,000 × $24 = $720,000. The $1 par of each new share is credited to Common Stock, as in any issuance.\n\n**$870,000.** This records the new shares at the $30 market price: 30,000 × ($30 - $1) = $870,000. When rights are exercised, the issuance is recorded at the exercise price, the cash actually received. The $30 market price is there to distract.\n\n**$920,000.** This assumes all 400,000 rights were exercised, buying 40,000 shares: 40,000 × ($24 - $1) = $920,000. The 100,000 rights that expired produce no entry, so only 30,000 shares were issued.\n\n```journal\nDr. Cash[a] 720,000\nCr. Common Stock[e] 30,000\nCr. Additional Paid-in Capital[e] 690,000\n```",
+      "followups": [
+        "Why does issuing the rights need only a memo entry?",
+        "What entry is made when the rights expire?",
+        "How are preemptive rights related to stock rights?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00476.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests stock rights issued to existing stockholders.\n\nThe idea: stock rights (or warrants) let current stockholders buy more shares at a set price, often below market, so they can keep their percentage of the company. Handing out the rights costs the company nothing and brings in nothing, so there is nothing to record until someone uses them.\n\nThe rule:\n\n| Event | Entry |\n|---|---|\n| Rights issued to existing stockholders | Memo entry only |\n| Rights exercised | Ordinary stock issuance at the exercise price: par to Common Stock, the excess to APIC |\n| Rights expire | No entry |\n\nThe market price of the stock is not used. The company records what it actually received, the exercise price.\n\nFor Bear, one right per share gave out 400,000 rights. Holders exercised 300,000 of them, and at ten rights per share they bought 30,000 shares for $24 each, $720,000 in cash. Common Stock receives the par, 30,000 × $1 = $30,000, and APIC receives $720,000 - $30,000 = $690,000. The 100,000 rights that expired on June 30 leave no trace in the accounts. See [Stock Rights and Subscriptions](/far/equity/stockholders-equity#stock-rights-and-subscriptions).",
+      "followups": [
+        "How do stock rights differ from stock subscriptions?",
+        "Do unexercised rights ever create APIC?",
+        "Why isn't the $30 market price used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00476.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the shares issued.** 300,000 rights exercised ÷ 10 rights per share = 30,000 shares.\n2. **Compute the cash received.** 30,000 × $24 exercise price = $720,000.\n3. **Credit Common Stock for par.** 30,000 × $1 = $30,000.\n4. **Credit APIC for the rest.** $720,000 - $30,000 = $690,000.\n5. **Check the other events.** Issuing the rights on March 1 was a memo entry, and the 100,000 rights that expired need no entry.\n\nBear credits APIC for $690,000.\n\nOn the exam, convert rights to shares before multiplying by a price. Rights-per-share ratios are an easy place to slip by a factor of ten.",
+      "followups": [
+        "What if only 200,000 rights were exercised?",
+        "How many shares are outstanding after June 30?",
+        "What if the par value were $5?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00476.mcq-explain-choices": 1,
+    "MCQ-FAR-00476.mcq-concept": 1,
+    "MCQ-FAR-00476.mcq-steps": 1
+  }
+}

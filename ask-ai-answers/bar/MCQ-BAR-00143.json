@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00143",
+  "hash": "e3d7b16636bf",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00143.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,500 U; $12,000 F. The spending variance compares actual fixed overhead with the budget, and the production volume variance compares the budget with overhead applied to the standard hours allowed.\n\n**$4,500 U; $12,000 U.** The spending variance is right, but the volume variance is favorable. Output allowed 12,800 hours, more than the 12,000-hour denominator, so Panda applied more fixed overhead than it budgeted.\n\n**$4,500 U; $12,000 F.** This is the answer. Spending: $184,500 - $180,000 = $4,500 unfavorable. Volume: $180,000 - (12,800 × $15) = $180,000 - $192,000 = -$12,000, favorable, or (12,000 - 12,800) × $15.\n\n**$4,500 U; $16,500 F.** This applies fixed overhead to the 13,100 actual machine hours: 13,100 × $15 = $196,500, which is $16,500 above the budget. Overhead is applied to the standard hours allowed for the output, 12,800.\n\n**$7,500 F; $12,000 F.** The $7,500 is the net overapplied overhead, $192,000 applied less $184,500 incurred. The spending variance compares actual fixed overhead with the budget, not with the amount applied.\n\nThe two variances together equal the $7,500 overapplied: $12,000 F less $4,500 U. The favorable volume variance reflects capacity used beyond plan; it does not mean fixed costs were lower.",
+      "followups": [
+        "Why aren't the 13,100 actual hours used for fixed overhead?",
+        "Who answers for the fixed overhead spending variance?",
+        "What if output had allowed only 11,500 hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00143.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two fixed overhead variances, and why fixed overhead has no efficiency variance.\n\nFixed overhead is a budgeted lump sum. No quantity of it is used efficiently or wastefully, so it has two variances, each answering one question:\n\n- **Spending (budget) variance** = actual fixed overhead - budgeted fixed overhead. Did Panda pay what it planned?\n- **Production volume variance** = budgeted fixed overhead - (standard hours allowed × fixed overhead rate). Did output use the capacity the rate assumed?\n\nStandard costing applies fixed overhead at $15 per standard machine hour allowed. When output allows more hours than the 12,000-hour denominator, more overhead is applied than budgeted, and the volume variance is favorable.\n\n| Amount | Computation | Result |\n|---|---|---:|\n| Actual fixed overhead | Given | $184,500 |\n| Budgeted fixed overhead | Given | $180,000 |\n| Applied | 12,800 × $15 | $192,000 |\n\nFrom actual to budget is the spending variance, $4,500 unfavorable. From budget to applied is the volume variance, $12,000 favorable. The 13,100 actual machine hours play no part: they would matter for variable overhead efficiency, but fixed overhead does not change with hours worked. See [Fixed Overhead Variances](/bar/business-analysis-historical/variance-analysis#fixed-overhead-variances).",
+      "followups": [
+        "What does a favorable production volume variance signal?",
+        "Is the production volume variance a measure of cost control?",
+        "How does the denominator level affect the $15 rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00143.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spending variance.** $184,500 actual - $180,000 budget = $4,500. Actual is higher, so unfavorable.\n2. **Applied fixed overhead.** Use standard hours allowed, not actual hours: 12,800 × $15 = $192,000.\n3. **Production volume variance.** $180,000 budget - $192,000 applied = -$12,000, or $12,000 favorable. The same result comes from (12,000 - 12,800) × $15.\n4. **Check the total.** Actual $184,500 - applied $192,000 = -$7,500, overapplied, which equals $12,000 F less $4,500 U.\n\nThe answer is $4,500 U; $12,000 F.\n\nOn the exam, actual hours never enter the fixed overhead variances. The three numbers are actual cost, the budget, and standard hours allowed × the rate.",
+      "followups": [
+        "How would variable costing report November's fixed overhead?",
+        "What if actual fixed overhead had been $178,000?",
+        "How is the $7,500 overapplied closed at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00143.mcq-explain-choices": 1,
+    "MCQ-BAR-00143.mcq-concept": 1,
+    "MCQ-BAR-00143.mcq-steps": 1
+  }
+}

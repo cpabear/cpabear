@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01230",
+  "hash": "52155427a1fb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01230.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the schedule of findings and questioned costs. It is the auditor's own document, prepared with its reports; the other three choices are documents the county prepares.\n\n**The schedule of expenditures of federal awards.** The auditee prepares the SEFA, just as it prepares its financial statements. The auditor audits it and reports on whether it is fairly stated in relation to the financial statements as a whole.\n\n**The summary schedule of prior audit findings.** The auditee prepares this schedule, which reports the status of findings from earlier audits. The auditor follows up on prior findings and, if the schedule materially misrepresents the status of one, reports that as a current-year finding.\n\n**The corrective action plan for current-year findings.** Management is responsible for fixing the problems the audit found, so the auditee prepares a corrective action plan for each current-year finding, including the two in the major program.\n\n**The schedule of findings and questioned costs.** This is the answer. The auditor prepares it in three parts: a summary of the auditor's results, the financial statement findings required under GAGAS, and the federal award findings and questioned costs.\n\nThe whole package goes to the Federal Audit Clearinghouse with the data collection form (Form SF-SAC), and the auditee and the auditor each complete and sign their parts of the form.",
+      "followups": [
+        "What does the summary of the auditor's results include?",
+        "When is the reporting package due?",
+        "What if the prior findings schedule is wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01230.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who prepares each document in the single audit reporting package. The package mixes the auditee's documents with the auditor's. The auditee prepares its own records and its responses to the audit; the auditor prepares its reports and the record of what the audit found.\n\n| Document | Prepared by |\n|---|---|\n| Financial statements | Auditee |\n| Schedule of expenditures of federal awards (SEFA) | Auditee |\n| Summary schedule of prior audit findings | Auditee |\n| Corrective action plan for each current-year finding | Auditee |\n| Auditor's reports | Auditor |\n| Schedule of findings and questioned costs | Auditor |\n| Data collection form (Form SF-SAC) | Each completes and signs its own part |\n\nThe schedule of findings and questioned costs records what the audit found, in three parts: a summary of the auditor's results, the financial statement findings required under GAGAS, and the federal award findings and questioned costs. That makes it the auditor's work. The summary schedule of prior audit findings and the corrective action plan are the auditee's answers to the audit: where its earlier findings stand, and how it will fix the new ones.\n\nSo, of the four choices, only the schedule of findings and questioned costs is prepared by the auditor. The package is submitted electronically to the Federal Audit Clearinghouse. See [The Auditee's Documents](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-auditees-documents).",
+      "followups": [
+        "What does the data collection form summarize?",
+        "How does the auditor check the prior findings schedule?",
+        "What does each federal award finding present?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01230.mcq-explain-choices": 1,
+    "MCQ-AUD-01230.mcq-concept": 1,
+    "MCQ-AUD-01230.mcq-remember": 1
+  }
+}

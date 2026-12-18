@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00068",
+  "hash": "ac10bdcc1b7d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00068.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a private letter ruling the IRS issued to another taxpayer. Substantial authority is an objective test, and the regulations list the sources that count. Private letter rulings are on the list; treatises, articles, and professional opinions are not.\n\n**A private letter ruling the IRS issued to another taxpayer.** This is the answer. A private letter ruling binds the IRS only for the taxpayer who requested it, so Bear cannot rely on it as a ruling of its own. But the regulations list private letter rulings, along with technical advice memoranda, among the authorities that count toward substantial authority. Bear may weigh it.\n\n**A leading tax treatise whose author concludes the position is correct.** A treatise is secondary authority: it explains the law but is not law. The cases, regulations, and rulings it cites can count, but the author's own conclusions do not, however respected the treatise.\n\n**A legal opinion from Bear's own tax counsel supporting the position.** Opinions of tax professionals, including the taxpayer's own counsel, are not authority. Reliance on such advice may matter for a reasonable cause and good faith defense, which is a separate question from whether the position has substantial authority.\n\n**A tax journal article by a former IRS official endorsing the position.** Journal articles are not authority, whoever writes them. The author's former IRS role does not turn an article into an IRS pronouncement.",
+      "followups": [
+        "Does a revenue ruling count toward substantial authority?",
+        "How much weight does a proposed regulation carry?",
+        "Could counsel's opinion support a reasonable cause defense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00068.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as authority when a taxpayer judges whether a position has **substantial authority**, the standard an undisclosed position must meet to avoid the substantial understatement penalty.\n\nIn plain English, substantial authority is an objective weighing of sources: the authorities for the position against those against it. Only certain sources go on the scale, and they all come from the government. A private expert's opinion, however good, does not.\n\n| Counts as authority | Does not count |\n|---|---|\n| The Code and other statutes; tax treaties and Treasury's explanations of them | Treatises |\n| Proposed, temporary, and final regulations | Journal articles |\n| Revenue rulings and revenue procedures | Legal opinions |\n| Court cases | Opinions of other tax professionals |\n| Committee reports and the Joint Committee's \"Blue Book\" | |\n| Private letter rulings and technical advice memoranda | |\n| IRS notices, announcements, and press releases | |\n\nA private letter ruling issued to another taxpayer cannot be cited as precedent and does not bind the IRS for Bear, but it is still on the list, so Bear may weigh it. The treatise, the article, and counsel's opinion are all private writings, so none of them counts, however well reasoned. See [Authoritative Hierarchy](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#authoritative-hierarchy).",
+      "followups": [
+        "How likely must a position be for substantial authority?",
+        "Who may rely on a revenue ruling?",
+        "What is primary versus secondary authority?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00068.mcq-explain-choices": 1,
+    "MCQ-REG-00068.mcq-concept": 1,
+    "MCQ-REG-00068.mcq-remember": 1
+  }
+}

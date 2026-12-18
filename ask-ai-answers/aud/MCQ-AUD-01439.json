@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01439",
+  "hash": "87f5f6209d61",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01439.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the estimation process may be unreliable, which bears on the Year 2 risks. Comparing last year's estimate with what actually happened tells management, and the auditor, how good the process is.\n\n**The estimation process may be unreliable.** This is the answer. Grizzly's write-offs of the Year 1 receivables were $650,000, against an allowance of $400,000: a shortfall of $250,000 in a stable economy with a stable customer base. Nothing outside the process explains the gap, which suggests that the method, the data, or the assumptions may be flawed, or biased toward a low allowance. The auditor uses that in identifying and assessing the risks of material misstatement in the Year 2 estimate, for example by looking harder at the loss rates management selects.\n\n**The Year 1 statements contain an error.** An estimate is not an error just because its outcome differs. If the Year 1 allowance was reasonable on the information available when it was made, the Year 1 statements are not misstated. The review of outcomes looks forward, at the process, not backward at last year's judgment.\n\n**The comparison is irrelevant, because Year 1 was audited.** The prior-year audit does not make the outcome irrelevant. AU-C 540 has the auditor understand how management reviews the outcomes of past estimates, because that review is one of the best signs of how reliable the process is now.\n\n**The Year 2 allowance should be increased by $250,000.** The Year 2 allowance is a new estimate, built from the receivables and conditions at December 31, Year 2. Adding last year's shortfall to it mechanically confuses two different estimates. What the shortfall should change is how closely the auditor examines the Year 2 method, data, and assumptions.\n\nThe $9,800,000 of Year 2 receivables is not needed to answer.",
+      "followups": [
+        "What controls should cover the loss rate assumptions?",
+        "How do method, data, and assumptions differ?",
+        "What if write-offs had been far below the allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01439.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the process behind an accounting estimate, and in particular management's review of how past estimates turned out.\n\nIn plain English, an estimate such as the allowance for credit losses does not come from a stream of transactions; it comes from a process of judgment. That process can be good or bad, and the best evidence of which is how its past estimates compared with what really happened.\n\nThe rule: AU-C 540 (as revised by SAS 143) requires the auditor to understand how management makes its estimates: how it identifies the need for them, how it selects the methods, assumptions, and data it uses, how it addresses estimation uncertainty, the controls over the process, and how it reviews the outcomes of past estimates. PCAOB AS 2501 has a similar requirement. A well-designed process has a control over each input and compares last year's estimate with what followed.\n\nApplied to Grizzly: the allowance was $400,000, and the receivables it covered produced $650,000 of write-offs, $250,000 more, in a stable economy. That points to a weakness in the method, data, or assumptions, or to bias. The auditor carries that into its assessment of the Year 2 estimate. It does not treat Year 1 as an error, because an estimate that was reasonable on the information available when it was made is not misstated simply because the outcome differed.\n\nSee [Processes Behind Accounting Estimates](/aud/internal-control/business-processes-and-walkthroughs#processes-behind-accounting-estimates).",
+      "followups": [
+        "Which control addresses the completeness of the aging data?",
+        "Is a forecast adjustment a method or an assumption?",
+        "Who should review management's loss rate assumptions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01439.mcq-explain-choices": 1,
+    "MCQ-AUD-01439.mcq-concept": 1
+  }
+}

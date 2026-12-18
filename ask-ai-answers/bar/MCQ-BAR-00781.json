@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00781",
+  "hash": "4051205df85c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00781.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Duration; instant.\" Depreciation builds up over Year 2, so it is a duration. The ending cash balance is measured on one date, December 31, Year 2, so it is an instant, even though it appears on the statement of cash flows.\n\n**Duration; duration.** This treats every amount on the statement of cash flows as a flow. The ending cash balance is measured at a point in time, so its element is an instant wherever it appears.\n\n**Duration; instant.** This is the answer. The $300,000 of depreciation accumulated from January 1 to December 31, Year 2, so its context has a start date and an end date. The $900,000 of cash is a balance at December 31, Year 2, so its context has a single date.\n\n**Instant; duration.** This reverses the two. Depreciation accumulates over the year, a duration, while the cash balance is measured on a single date, an instant.\n\n**Instant; instant.** This tags every amount at the period-end date. Depreciation is a flow over the year, so its element has a duration period type, with a start date and an end date.\n\nThe $1,100,000 of cash provided by operating activities is there to distract. It is a duration too, but the question asks only about depreciation and the ending cash balance.",
+      "followups": [
+        "What period type does inventory at year-end carry?",
+        "What is a balance type in XBRL?",
+        "Is beginning cash on the cash flow statement an instant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00781.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the period type of an XBRL element.\n\nThe idea: every tagged amount needs a time attached, and amounts come in two kinds. Some are balances, measured at a moment. Others are flows, built up over a span of time. The taxonomy fixes which kind each element is:\n\n| Period type | What it measures | Dated with | Examples |\n|---|---|---|---|\n| Instant | A balance at a point in time | A single date | Cash, inventory, total assets |\n| Duration | A flow over a span of time | A start date and an end date | Revenues, net income, depreciation, cash provided by operating activities |\n\nThe rule that decides this question: the period type follows what the amount measures, not which statement shows it. The statement of cash flows is mostly flows, but it ends with a balance, cash at the end of the period, and that amount is an instant just as it is on the balance sheet.\n\nFor Polar, depreciation of $300,000 is an expense that built up from January 1 to December 31, Year 2, a duration. Cash of $900,000 is what Polar held on December 31, Year 2, an instant. That is why the answer is \"Duration; instant.\" See [Facts, Contexts, and Period Types](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#facts-contexts-and-period-types).",
+      "followups": [
+        "What else does a fact's context identify?",
+        "What units can an XBRL fact carry?",
+        "What is an element's data type?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00781.mcq-explain-choices": 1,
+    "MCQ-BAR-00781.mcq-concept": 1,
+    "MCQ-BAR-00781.mcq-remember": 1
+  }
+}

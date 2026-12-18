@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01134",
+  "hash": "693b88ab0dc0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01134.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000; $65,000. Section 1031 defers gain only on exchanges of real property, so a trade of one cryptocurrency for another is a taxable sale, and the property received takes a basis equal to its fair market value.\n\n**$0; $40,000.** This treats the trade as a like-kind exchange: no gain recognized and the bitcoin's basis carried over to the ether. Since the Tax Cuts and Jobs Act, §1031 applies only to real property held for business or investment, and digital assets never qualify. Two coins that look alike are still not real property.\n\n**$25,000; $40,000.** This taxes the gain correctly but keeps the old $40,000 basis. A carryover basis is how a deferral rule preserves gain for later. Here the gain has already been taxed, so the ether takes a basis equal to its $65,000 fair market value. Keeping $40,000 would tax the same $25,000 again when Riley sells the ether.\n\n**$25,000; $65,000.** This is the answer. Riley's amount realized is the ether's $65,000 value, so her gain is $65,000 - $40,000 = $25,000, long-term because she held the bitcoin for three years. The ether's basis is $65,000, and its holding period starts on the day of the trade.\n\n**$65,000; $65,000.** This taxes the whole value of the ether as gain, as if Riley had no investment in the bitcoin. Gain is always the amount realized minus the adjusted basis, so her $40,000 basis comes off first.\n\nA quick check for any fully taxable exchange: the new property's basis is its fair market value, because no gain is left to defer.",
+      "followups": [
+        "Would trading bitcoin for an NFT be taxed the same way?",
+        "What if Riley traded the bitcoin for rental real estate?",
+        "Does trading equipment for equipment still qualify under §1031?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01134.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which property can be exchanged tax-free under §1031. Since the Tax Cuts and Jobs Act of 2017, like-kind exchange treatment is limited to real property held for use in a trade or business or for investment. Anything else traded for other property is a sale.\n\nThe chapter states the rule for digital assets flatly: they never qualify. Trading one cryptocurrency for another, or for an NFT, is a taxable sale of the asset given up, measured at the fair market value of what is received. That gives the usual results of a sale:\n\n- **Gain:** the fair market value received minus the adjusted basis of the asset given up.\n- **Basis of what is received:** its fair market value, because no gain is deferred.\n- **Holding period:** a new one starts on the day of the trade.\n\nRiley gives up bitcoin with a $40,000 basis and receives ether worth $65,000. Her gain is $65,000 - $40,000 = $25,000, recognized in 2026 and long-term because she held the bitcoin for three years. The ether takes a $65,000 basis. That she held both coins as investments does not help her: holding for investment matters only when the property is real property.\n\nThe table in [Qualifying Property](/tcp/property-transactions/nontaxable-disposition-of-assets#qualifying-property) lists what does and does not qualify for §1031.",
+      "followups": [
+        "Does a 30-year lease on a building count as real property?",
+        "Can foreign real estate be exchanged for U.S. real estate?",
+        "Why does dealer property fail to qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01134.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether §1031 applies.** Bitcoin and ether are digital assets, not real property, so the trade is a taxable sale of the bitcoin.\n2. **Find the amount realized.** It is the fair market value of what Riley receives: $65,000.\n3. **Compute the gain.** $65,000 - $40,000 basis = $25,000, all recognized. She held the bitcoin three years, so the gain is long-term.\n4. **Set the basis of the ether.** Nothing is deferred, so the basis is its fair market value, $65,000, with a new holding period.\n\nThe answer is $25,000; $65,000. On the exam, ask first whether the property is real property held for business or investment; if it is not, treat the trade as a sale.",
+      "followups": [
+        "What if the ether were worth less than $40,000?",
+        "What if she sold the bitcoin for cash first?",
+        "Would trading farmland for an apartment building qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01134.mcq-explain-choices": 1,
+    "MCQ-TCP-01134.mcq-concept": 1,
+    "MCQ-TCP-01134.mcq-steps": 1
+  }
+}

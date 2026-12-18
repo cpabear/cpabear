@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00217",
+  "hash": "ebea2aabf89e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00217.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; under his will, through probate. Tenancy in common has no right of survivorship, and each owner's estate includes his own share at its value.\n\n**$300,000; under his will, through probate.** This is the answer. Ben held a one-half interest, so his estate includes $600,000 × 50% = $300,000, with no fractional-interest discount. With no right of survivorship, his interest passes under his will to his son, through probate.\n\n**$300,000; to Cara, without probate.** This gets the amount right but gives Cara a right of survivorship. Tenants in common have none, so Ben's interest passes under his will.\n\n**$480,000; under his will, through probate.** This applies the contribution rule for joint tenants who are not spouses: Ben paid $160,000 ÷ $200,000 = 80% of the price, and 80% × $600,000 = $480,000. A tenant in common's estate includes his own share, whoever paid for the land.\n\n**$480,000; to Cara, without probate.** This treats the land as held in joint tenancy with right of survivorship. Tenants in common have no survivorship rights, and the contribution rule does not apply to them.\n\nWho paid how much of the price is there to pull toward the joint tenancy rule. Ben's son takes a $300,000 basis in the half he inherits.",
+      "followups": [
+        "What if Ben and Cara had been joint tenants?",
+        "Why does Ben's interest go through probate?",
+        "How does tenancy by the entirety differ from this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00217.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how tenancy in common differs from joint tenancy with right of survivorship, both in how a share passes and in how much is included in the gross estate.\n\nIn plain English, tenants in common each own a separate fractional share, which each can sell or leave to anyone, just like property owned alone. Nothing passes automatically to the other owner. Joint tenants with right of survivorship, by contrast, hold the property together, and the survivor takes it all at a death.\n\nThe rules from the chapter:\n\n| Ownership | How the decedent's interest passes | Included in the gross estate |\n|---|---|---|\n| Tenancy in common | By will or intestacy, through probate | The decedent's share |\n| JTWROS, not spouses | To the surviving owners, without probate | In proportion to the decedent's contribution to the price |\n| JTWROS, spouses | To the survivor, without probate | 50% |\n\nBen and Cara are tenants in common with one-half interests. Ben's estate includes his half at its value: $600,000 × 50% = $300,000, with no fractional-interest discount, as the question directs. His interest passes under his will to his son, through probate. The 80% of the price Ben paid would matter only under the JTWROS contribution rule; had they been joint tenants, $480,000 would have been included and the land would have passed to Cara outside probate. So the answer is $300,000; under his will, through probate. See [Forms of Ownership](/tcp/personal-financial-planning/#forms-of-ownership).",
+      "followups": [
+        "Which forms of ownership avoid probate?",
+        "What basis does Ben's son take in the half?",
+        "What creditor protection does tenancy by the entirety give?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00217.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the form of ownership.** Tenancy in common, one-half interests, no right of survivorship.\n2. **Pick the inclusion rule.** A tenant in common's estate includes his own share, whoever paid.\n3. **Value Ben's share.** $600,000 × 50% = $300,000, with no fractional-interest discount.\n4. **Decide how it passes.** No survivorship, so under his will, through probate, to his son.\n5. **Set aside the contribution facts.** Ben's $160,000 of the $200,000 price would matter only for joint tenants who are not spouses.\n\nAnswer: $300,000; under his will, through probate.\n\nExam tip: tenancy in common behaves like sole ownership of a fraction. If you would not use the contribution rule for property Ben owned alone, do not use it here.",
+      "followups": [
+        "How much would be included under JTWROS?",
+        "What if Ben had died without a will?",
+        "What if Cara had died first instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00217.mcq-explain-choices": 1,
+    "MCQ-TCP-00217.mcq-concept": 1,
+    "MCQ-TCP-00217.mcq-steps": 1
+  }
+}

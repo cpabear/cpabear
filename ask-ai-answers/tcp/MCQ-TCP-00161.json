@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00161",
+  "hash": "818b09fa087d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00161.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $640,000. The daughter takes Morgan's $400,000 basis, increased by the part of the gift tax attributable to the stock's appreciation.\n\n**$400,000.** This uses only Morgan's carryover basis. When the donor pays gift tax, the donee's basis is increased by the portion of the tax attributable to the net appreciation.\n\n**$635,440.** This divides the $600,000 of appreciation by the stock's $1,000,000 value: $392,400 × $600,000 ÷ $1,000,000 = $235,440, plus $400,000. The denominator is the amount of the gift, its FMV less the annual exclusion: $981,000.\n\n**$640,000.** This is the answer. Net appreciation is $1,000,000 - $400,000 = $600,000. The increase is $392,400 × $600,000 ÷ $981,000 = $240,000, and $400,000 + $240,000 = $640,000.\n\n**$792,400.** This adds all of the gift tax to basis: $400,000 + $392,400. Only the part attributable to the net appreciation increases it.\n\nEven after the increase, the daughter has $1,000,000 - $640,000 = $360,000 of built-in gain that a step-up at Morgan's death would have erased.",
+      "followups": [
+        "What if Morgan had paid no gift tax?",
+        "How would a marital deduction change the fraction?",
+        "What if the stock were worth less than its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00161.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the donee's basis when the donor pays gift tax on appreciated property.\n\nA donee generally takes over the donor's basis, a **carryover basis**, so the built-in gain moves with the gift. When the donor pays gift tax, part of that tax was charged on appreciation the donee will be taxed on again at a sale, so the law adds that part to basis:\n\nIncrease = gift tax paid × net appreciation ÷ amount of the gift\n\nNet appreciation is FMV less the donor's basis. The amount of the gift is FMV less the annual exclusion and any marital or charitable deduction, the same amount the tax was charged on.\n\n| Item | Amount |\n|---|---:|\n| FMV | $1,000,000 |\n| Morgan's basis | (400,000) |\n| Net appreciation | $600,000 |\n| Amount of the gift ($1,000,000 - $19,000) | $981,000 |\n| Increase ($392,400 × $600,000 ÷ $981,000) | $240,000 |\n| Daughter's basis ($400,000 + $240,000) | $640,000 |\n\nSince $392,400 ÷ $981,000 is exactly 40%, the increase is 40% of the $600,000 appreciation. The gift moves future growth out of Morgan's estate, but the daughter still carries $360,000 of built-in gain. See [Giving Appreciated Property](/tcp/gift-taxation/#giving-appreciated-property).",
+      "followups": [
+        "Why use the gift amount after the annual exclusion?",
+        "What basis would the daughter get if Morgan died instead?",
+        "Why is only part of the gift tax added to basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00161.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net appreciation.** FMV $1,000,000 - basis $400,000 = $600,000.\n2. **Find the amount of the gift.** FMV $1,000,000 - annual exclusion $19,000 = $981,000.\n3. **Compute the tax attributable to appreciation.** $392,400 × $600,000 ÷ $981,000 = $240,000.\n4. **Add it to the carryover basis.** $400,000 + $240,000 = $640,000.\n\nAnswer: $640,000.\n\nA quick check: the tax here is 40% of the $981,000 gift, so the increase is simply 40% × $600,000 = $240,000. When the gift tax is a flat 40% of the gift, the increase is 40% of the appreciation.",
+      "followups": [
+        "What gain does the daughter have selling at $1,100,000?",
+        "What if Morgan's basis had been $900,000?",
+        "Would the increase differ if Morgan had exclusion left?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00161.mcq-explain-choices": 1,
+    "MCQ-TCP-00161.mcq-concept": 1,
+    "MCQ-TCP-00161.mcq-steps": 1
+  }
+}

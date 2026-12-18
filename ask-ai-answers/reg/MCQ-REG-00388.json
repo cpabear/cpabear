@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00388",
+  "hash": "5ca1ea6b4104",
+  "answers": [
+    {
+      "id": "MCQ-REG-00388.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $124,000: the $90,000 salary, the bitcoin at its $30,000 value when Lina received it, and the $4,000 of club dues Panda paid for her.\n\n**$94,000.** This counts only the salary and the dues ($90,000 + $4,000), as if a bonus paid in bitcoin were taxed only when Lina sells it. Compensation paid in property, including a digital asset, is income at its fair market value when the employee receives it.\n\n**$120,000.** This leaves out the club dues: $90,000 + $30,000. When an employer pays an employee's personal expense, the payment is compensation, and no exclusion covers dues for a personal country club membership.\n\n**$124,000.** This is the answer. $90,000 + $30,000 + $4,000 = $124,000. The $30,000 also becomes Lina's basis in the bitcoin.\n\n**$127,000.** This values the bonus at the $33,000 Lina later received for the bitcoin: $90,000 + $33,000 + $4,000. Compensation is measured on the day the property is received. The $33,000 - $30,000 = $3,000 rise after that is a separate capital gain, reported in 2027 when she sells.\n\nThe March 2027 sale is there to distract. It belongs on Lina's 2027 return, not in her 2026 compensation.",
+      "followups": [
+        "What is Lina's basis in the bitcoin?",
+        "Why is the 2027 gain short-term?",
+        "Are tips included in gross income too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00388.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rule that all compensation for services is gross income, whatever form it takes.\n\nIn plain English, an employee paid in bitcoin, or whose employer pays a personal bill for her, has been paid just as surely as one paid in cash. The tax law looks at the value the employee receives.\n\nThe rule has three parts:\n\n- **Cash, property, or digital assets.** Compensation paid in property, including a digital asset such as bitcoin, is income at its fair market value when the employee receives it.\n- **Basis.** That value becomes the employee's basis in the property, so only later appreciation is gain when it is sold.\n- **Personal expenses.** An employer's payment of an employee's personal expense, such as club dues for personal recreation, is compensation unless a specific exclusion covers it.\n\n| Item | 2026 gross income |\n|---|---:|\n| Salary | $90,000 |\n| Bitcoin bonus, at its value when received | 30,000 |\n| Personal club dues paid by Panda | 4,000 |\n| Total | $124,000 |\n\nThe bitcoin's value lands in two different years. The $30,000 is compensation in 2026. The $33,000 - $30,000 = $3,000 increase is a capital gain on her 2027 return, short-term because she held the bitcoin for less than a year. See [Wages, Salaries, Bonuses, and Tips](/reg/taxation-of-individuals/gross-income#wages-salaries-bonuses-and-tips).",
+      "followups": [
+        "How is bitcoin paid to an independent contractor taxed?",
+        "Does the overtime deduction reduce gross income?",
+        "Are staking rewards taxed the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00388.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what Panda gave Lina in 2026.** A $90,000 salary, 0.5 bitcoin, and $4,000 of personal club dues.\n2. **Value the bitcoin when received.** It was worth $30,000 on the day Lina got it, so that is the compensation. The $33,000 sale price belongs to 2027.\n3. **Test the club dues.** A personal expense the employer pays is compensation, and no exclusion covers club dues: include $4,000.\n4. **Add.** $90,000 + $30,000 + $4,000 = $124,000.\n5. **Note the basis for later.** Lina's basis in the bitcoin is $30,000, so the 2027 sale gives a $33,000 - $30,000 = $3,000 short-term capital gain on her 2027 return.\n\nOn the exam, when a question gives both a value at receipt and a later sale price, the value at receipt is the compensation, and the sale belongs to its own year.",
+      "followups": [
+        "What if Lina had sold the bitcoin in December 2026?",
+        "What if the bitcoin fell to $25,000 by March?",
+        "Where does Lina report the bitcoin bonus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00388.mcq-explain-choices": 1,
+    "MCQ-REG-00388.mcq-concept": 1,
+    "MCQ-REG-00388.mcq-steps": 1
+  }
+}

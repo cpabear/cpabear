@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00377",
+  "hash": "ba0a536bc191",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00377.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Increase; increase.\" With an inverted yield curve, the 90-day notes cost 7.5% against 6% for the long-term debt, so interest rises by $2,000,000 × 1.5% = $30,000 a year. And financing permanent current assets with notes that must be renewed every quarter adds refinancing risk, whatever the rates.\n\n**Decrease; increase.** This assumes short-term debt is cheaper, as it usually is. Here the yield curve is inverted, and the notes cost 1.5 percentage points more than the long-term debt. The risk half is right.\n\n**Decrease; decrease.** Both halves run the wrong way. Short-term debt costs more here, and rolling notes over every 90 days adds refinancing risk rather than removing it.\n\n**Increase; decrease.** The cost half is right, but this treats the shorter maturity as safer. Permanent current assets will not turn into cash to repay the notes, so Kodiak must renew them every 90 days. If the bank declines, Kodiak must find long-term money in a hurry.\n\n**Increase; increase.** This is the answer. The proposal moves Kodiak from the matching strategy toward the aggressive one, which normally trades more risk for lower interest. With an inverted curve, Kodiak takes on the risk and pays more too.",
+      "followups": [
+        "What if the notes cost 5% instead?",
+        "Why does matching finance permanent current assets long term?",
+        "What other risks come with rolling over notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00377.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a common trap: assuming short-term debt is always cheaper.\n\nThe idea: the aggressive strategy finances part of the permanent current assets with short-term debt. Its usual reward is a lower interest cost, because short-term rates are normally below long-term rates. Its cost is refinancing risk: the money is tied up in assets that will not turn into cash, so the notes must be rolled over, and the company depends on the bank renewing them.\n\nThose two effects do not depend on the same thing:\n\n| Effect | Depends on | Kodiak |\n|---|---|---|\n| Interest cost | The shape of the yield curve | Inverted: 7.5% against 6%, so interest rises by $2,000,000 × 1.5% = $30,000 a year |\n| Refinancing risk | Whether permanent needs are financed short term | Yes: notes renewed every 90 days, so the risk rises |\n\nThe saving comes and goes with the yield curve; the risk comes with the strategy. When the curve is inverted, short-term debt costs more, and the aggressive move adds risk without the saving. Kodiak would pay more and carry more risk.\n\nThat is why the answer is \"Increase; increase.\" See [Common Traps](/bar/business-analysis-prospective/working-capital-management#common-traps).",
+      "followups": [
+        "When does an aggressive strategy make sense?",
+        "What does interest rate risk add to the picture?",
+        "How much interest does each option cost a year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00377.mcq-explain-choices": 1,
+    "MCQ-BAR-00377.mcq-concept": 1,
+    "MCQ-BAR-00377.mcq-remember": 1
+  }
+}

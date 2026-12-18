@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00003",
+  "hash": "c6cbd3824f98",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00003.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 42.4%. Grow each Year 2 amount from its own Year 1 base, then express gross profit as a percentage of Year 2 revenue.\n\n**42.4%.** This is the answer. Revenue is $800,000 × 1.25 = $1,000,000, and cost of goods sold is $480,000 × 1.20 = $576,000. Gross profit is $1,000,000 - $576,000 = $424,000, and $424,000 ÷ $1,000,000 = 42.4%.\n\n**45.0%.** This starts from Year 1's 40.0% margin ($320,000 ÷ $800,000) and adds the 5-point gap between 25% revenue growth and 20% cost growth. The growth rates apply to different bases, $800,000 and $480,000, so they cannot be added to a margin. Compute the amounts first.\n\n**53.0%.** This divides Year 2 gross profit of $424,000 by Year 1 revenue of $800,000. A common-size percentage uses the same period's revenue as its base.\n\n**57.6%.** This is cost of goods sold as a percentage of revenue: $576,000 ÷ $1,000,000. That is the common-size figure for cost of goods sold. The gross margin is what is left: 100% - 57.6% = 42.4%.\n\nThe 10% growth in operating expenses is there to distract. Operating expenses sit below gross profit, so they affect the operating margin, not the gross margin.",
+      "followups": [
+        "Why did the gross margin rise in Year 2?",
+        "What would the margin be if costs also grew 25%?",
+        "What base does a common-size balance sheet use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00003.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the chapter's two basic methods. Horizontal analysis tracks one item across periods; vertical analysis expresses each item within one period as a percentage of a base.\n\nOn the income statement, the base for vertical analysis is net revenue, so every line becomes a percentage of that year's revenue. That makes margins comparable across years and across companies of different sizes. The rule: Common-size % = Line item ÷ Base amount × 100, with the base taken from the same period.\n\nThe question gives growth rates, which are horizontal facts, and asks for a margin, which is vertical. So the work goes in that order:\n\n| Item | Year 1 | Growth | Year 2 | % of Year 2 revenue |\n|---|---:|---:|---:|---:|\n| Net revenue | $800,000 | 25% | $1,000,000 | 100.0% |\n| Cost of goods sold | 480,000 | 20% | 576,000 | 57.6% |\n| Gross profit | $320,000 | | $424,000 | 42.4% |\n\nThe gross margin is 42.4%, the answer, up from 40.0% in Year 1. It rose because revenue grew faster than cost of goods sold, but the size of the rise cannot be read from the growth rates; it comes only from the amounts. Operating expenses are below gross profit, so their growth does not touch this figure.",
+      "followups": [
+        "How do common-size statements help compare two companies?",
+        "What does it mean when COGS grows faster than revenue?",
+        "What was the growth rate of gross profit itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00003.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Grow revenue from its Year 1 base.** $800,000 × 1.25 = $1,000,000.\n2. **Grow cost of goods sold from its own base.** $480,000 × 1.20 = $576,000.\n3. **Compute Year 2 gross profit.** $1,000,000 - $576,000 = $424,000.\n4. **Divide by the same year's revenue.** $424,000 ÷ $1,000,000 = 42.4%.\n5. **Skip the operating expenses.** They come after gross profit and do not change the gross margin.\n\nThe answer is 42.4%.\n\nCheck the direction: Year 1's margin was $320,000 ÷ $800,000 = 40.0%. Revenue grew faster than costs, so the margin should rise, and 42.4% does.\n\nOn the exam, turn growth rates into dollar amounts before computing any ratio. Shortcuts that add or subtract percentages with different bases lead straight to a wrong choice.",
+      "followups": [
+        "Why can't I add the growth-rate gap to the margin?",
+        "What is cost of goods sold as a common-size percentage?",
+        "How would the operating expense growth affect operating margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00003.mcq-explain-choices": 1,
+    "MCQ-BAR-00003.mcq-concept": 1,
+    "MCQ-BAR-00003.mcq-steps": 1
+  }
+}

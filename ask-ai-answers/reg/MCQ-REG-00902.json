@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00902",
+  "hash": "41d7ecceb654",
+  "answers": [
+    {
+      "id": "MCQ-REG-00902.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the preparer, but not Ava. The preparer committed a willful violation, while Ava met her supervisory duty under §10.36 by keeping adequate procedures in force and acting promptly.\n\n**Neither, because the firm had adequate procedures.** A firm's procedures bear on whether the supervisor met her duty. They do not excuse the person who broke the rule. The preparer knowingly charged a contingent fee for preparing an original return, a willful violation of Circular 230.\n\n**Ava only.** Section 10.36 does not move one person's violation onto the manager. It makes the manager answerable for her own failures of supervision, and Ava had none. The mistake is reading \"principal authority\" as automatic responsibility for everything that happens in the firm.\n\n**Both the preparer and Ava.** A manager is subject to discipline under §10.36 only when two things come together: her own willful, reckless, or grossly incompetent failure (to adopt procedures, to see that they are followed, or to act promptly on a known problem) and a pattern or practice of noncompliance in the firm. One violation is not a pattern, and Ava acted within a week.\n\n**The preparer, but not Ava.** This is the answer. A fee equal to 15% of the refund on an original return is a prohibited contingent fee, and charging it knowingly is a willful violation. Ava kept adequate procedures in place, checked that they were followed, and corrected the lone violation promptly.\n\nCompare the chapter's Kodiak Tax Group example, where the managing partner adopted no procedures at all and preparers withheld clients' records for two filing seasons. That is the kind of case §10.36 reaches.",
+      "followups": [
+        "What if Ava had waited months to correct the fee?",
+        "Who is responsible if a firm names no one?",
+        "Why are the §10.33 best practices not enforced by discipline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00902.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests §10.36, the duty of those who oversee a firm's tax practice.\n\nThe idea: a firm's leaders are responsible for the system, not for every individual act. They must build and run a compliance system. If they do, one employee's lapse stays that employee's problem.\n\nThe rule: anyone who has or shares principal authority and responsibility for overseeing a firm's tax practice must take reasonable steps to make sure the firm has adequate procedures for complying with Circular 230 and that those procedures are followed. The manager is subject to discipline in either of two cases:\n\n1. Through willfulness, recklessness, or gross incompetence, she fails to put adequate procedures in place or to see that they are followed, and people in the firm engage in a pattern or practice of noncompliance.\n2. She knows or should know of such a pattern or practice and, through willfulness, recklessness, or gross incompetence, fails to take prompt action to correct it.\n\nApplied here, Panda Tax Partners has adequate procedures, and Ava checks that they are followed, so the first case fails. One contingent fee on one return is not a pattern or practice, and Ava corrected it within a week, so the second case fails too. The preparer, who knowingly charged the prohibited fee, remains subject to discipline for a willful violation.\n\nSee [Procedures to Ensure Compliance](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#procedures-to-ensure-compliance).",
+      "followups": [
+        "Can a manager be disciplined for violations she did not commit?",
+        "Which contingent fees does Circular 230 allow?",
+        "What sanctions could OPR impose on the preparer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00902.mcq-explain-choices": 1,
+    "MCQ-REG-00902.mcq-concept": 1
+  }
+}

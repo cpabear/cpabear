@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00506",
+  "hash": "5dc62e3ad9ca",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00506.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3: the integrated production line (the six machines, installation, and control software together), the training course, and the remote monitoring.\n\n**1.** This combines everything because the contract has one price. A single price does not combine promises. The training and the monitoring are sold separately and are not inputs to the line, so each is its own performance obligation.\n\n**2.** This folds the training into the production line because the course is about the line. A standard course that Grizzly sells separately and that does not change the line is distinct, whatever its subject.\n\n**3.** This is the answer. Grizzly is responsible for integrating the machines, installation, and software into a working line that meets Panda's output specifications. That significant integration service makes them inputs to one combined output, so together they are one performance obligation. The training is distinct, and the three years of monitoring are a series of similar services that count as one obligation: 1 + 1 + 1 = 3.\n\n**10.** This counts every item on its own: 6 machines + installation + software + training + monitoring = 10. Each machine and the installation is capable of being distinct, since Grizzly sells the machines separately and other firms install. But being capable of being distinct is only the first test. Grizzly's integration service means they are not separately identifiable within the contract.\n\nThe facts that Grizzly sells each machine separately and that other firms offer installation are true but do not decide the count: they pass the first test, and the second test decides.",
+      "followups": [
+        "Why is the monitoring one obligation and not 36?",
+        "What if Panda integrated the machines itself?",
+        "How would the $9,000,000 be allocated among the three?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00506.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the significant integration service, one of the three conditions that combine promises into a single performance obligation.\n\nThe idea: when a seller is hired to deliver a finished system, the customer is buying the system, not a pile of parts. The machines, labor, and software are the seller's inputs, and the seller's job of making them work together is what the customer is paying for.\n\nThe rule: a promise is a separate performance obligation only if it is capable of being distinct and separately identifiable within the contract. The second test fails when the seller provides a significant integration service, when one item significantly modifies another, or when the items are highly interdependent. A series of similar services delivered over time, such as monitoring month after month, counts as one obligation.\n\n| Promise | Capable of being distinct? | Separately identifiable? | Obligations |\n|---|---|---|---|\n| Six machines, installation, control software | Yes | No: integrated into one line | 1 |\n| Training course | Yes, sold separately | Yes, does not change the line | 1 |\n| Three years of remote monitoring | Yes, sold separately | Yes | 1 (a series) |\n\nIn a contract to sell a machine on its own, the machine would be distinct. Here Grizzly has promised a working line that meets Panda's output specifications and is responsible for the integration, so the machines, installation, and software are not separable from one another. The training and the monitoring stand apart from that work. The contract has 3 performance obligations. See [Counting Performance Obligations](/bar/technical-accounting-assets-and-revenue/revenue-recognition#counting-performance-obligations).",
+      "followups": [
+        "When are items highly interdependent?",
+        "Would a customized training course change the count?",
+        "How is a combined obligation like the line recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00506.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the promises.** Six machines, installation, control software, a training course, and three years of remote monitoring.\n2. **Apply the first test.** Grizzly sells the machines separately, other firms offer installation, and the course and monitoring are sold separately. Every promise is capable of being distinct.\n3. **Apply the second test to the line.** Grizzly is responsible for integrating the machines, installation, and software into a working line that meets Panda's output specifications. That significant integration service makes them inputs to one output: 1 obligation.\n4. **Check the training.** A standard course sold separately that does not change the line: 1 obligation.\n5. **Check the monitoring.** Three years of similar monitoring services form a series: 1 obligation.\n6. **Add.** 1 + 1 + 1 = 3.\n\nThe answer is 3.\n\nOn the exam, words like \"responsible for integrating\" signal that the items they name are combined, however separately those items could be sold. Count the integrated output once, then test each remaining promise on its own.",
+      "followups": [
+        "What if the training heavily customized the line's software?",
+        "Does the one contract price affect the count?",
+        "What changes if the monitoring were not sold separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00506.mcq-explain-choices": 1,
+    "MCQ-BAR-00506.mcq-concept": 1,
+    "MCQ-BAR-00506.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00010",
+  "hash": "65f266b537a5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00010.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is community cloud. The four counties share one cloud environment, open only to local governments bound by the same state security policy, and they share its cost. A cloud shared by organizations with common requirements, and closed to everyone else, is a community cloud.\n\n**Public cloud.** A public cloud is shared by many unrelated customers and run by a provider. This environment is not open to the public: only governments subject to one security policy may use it.\n\n**Community cloud.** This is the answer. The counties have a common requirement, protecting criminal justice records under the same state policy, and they share an environment limited to organizations with that requirement. The chapter's own example of such a community is government agencies with shared compliance needs.\n\n**Private cloud hosted by a third party.** A private cloud is dedicated to a single organization, whether it sits on that organization's premises or is hosted by a third party. A third party does run this environment, which makes the choice tempting, but four separate counties share it, so it is not dedicated to one.\n\n**Hybrid cloud.** A hybrid cloud combines public and private clouds, with data and applications moving between them. The counties use one cloud for one purpose and have moved nothing else, so there is nothing for it to be combined with.\n\nThe facts that the counties hired a provider and share the cost do not decide the model. The deployment model turns on who shares the cloud.",
+      "followups": [
+        "What if only Grizzly County used this environment?",
+        "Why might the counties avoid a public cloud?",
+        "Can a third party run a community cloud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00010.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four cloud deployment models, which describe who shares the cloud environment.\n\n| Deployment model | Who shares it | Typical use |\n|---|---|---|\n| Public cloud | Many unrelated customers, on infrastructure run by a provider | Cost-effective standard workloads |\n| Private cloud | One organization only, on its premises or hosted by a third party | Strict security or regulatory requirements |\n| Community cloud | Organizations with common requirements, such as government agencies | Shared compliance needs |\n| Hybrid cloud | A combination of public and private clouds, with data and applications moving between them | Sensitive data kept private, other workloads in the public cloud |\n\nThe key is to ask who may use the environment, not who runs it or where it is. A provider can run the infrastructure under more than one of these models.\n\nThe counties' environment is open to a defined group: local governments subject to one state security policy. That is more than one organization, so it is not private, and far narrower than the general public, so it is not public. The members share a compliance requirement, which is exactly what defines a community cloud. And nothing else has moved to the cloud, so there is no mix of public and private to make it hybrid.\n\nSo the deployment model is a community cloud. It lets organizations bound by the same rules share the cost of an environment built to meet those rules, which is why government agencies are the chapter's example. See [Cloud Deployment Models](/isc/information-systems/it-infrastructure#cloud-deployment-models).",
+      "followups": [
+        "How is hybrid cloud different from multi-cloud?",
+        "When does an organization choose a private cloud?",
+        "How does Bear Co.'s hybrid setup in the chapter work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00010.mcq-explain-choices": 1,
+    "MCQ-ISC-00010.mcq-concept": 1,
+    "MCQ-ISC-00010.mcq-remember": 1
+  }
+}

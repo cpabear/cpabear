@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00271",
+  "hash": "389c022a0750",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00271.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Grizzly Inc. only. Sun Bear Sporting's $80,000 is compared with a NULL limit, which makes the condition unknown, and `HAVING` keeps only groups whose condition is true.\n\n**No customers.** A NULL limit affects only Sun Bear's own group. Grizzly's $75,000 of open invoices is still compared with its $60,000 limit in the normal way, and that comparison is true.\n\n**Grizzly Inc. and customer 199.** Invoice 5007 never reaches the `HAVING` test. The original query uses an inner join between Customers and Invoices, and customer 199 has no row in Customers, so the join drops the invoice.\n\n**Grizzly Inc. and Sun Bear Sporting.** This treats the NULL limit as zero, or as a limit any balance exceeds. NULL means unknown or missing, so $80,000 > NULL is unknown, not true, and the group is dropped.\n\n**Grizzly Inc. only.** This is the answer. Grizzly owes $75,000 against $60,000. Polar ($18,000 against $50,000), Panda ($15,500 against $30,000), and Kodiak Partners ($7,000 against $20,000) are under their limits. Sun Bear's $80,000 now joins to its customer row, but its NULL limit makes the test unknown.\n\nThe customer with no approved limit and the largest balance is exactly the one the report cannot show. Adding `OR c.CreditLimit IS NULL` to `HAVING` brings it in.",
+      "followups": [
+        "Would the rewritten left join query list Sun Bear now?",
+        "Why does Polar's paid invoice not count toward its balance?",
+        "What should the credit manager do about Sun Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00271.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a NULL behaves in a `HAVING` comparison: exactly as it does in `WHERE`.\n\nNULL means unknown or missing, not zero. Any comparison with NULL, such as $80,000 > NULL, is unknown, and `HAVING`, like `WHERE`, keeps only the groups whose condition is true. So a group whose limit is NULL can never be reported by `SUM(i.Amount) > c.CreditLimit`, however large its balance.\n\n| Customer | Open and disputed total | Credit limit | `SUM(i.Amount) > c.CreditLimit` |\n|---|---:|---:|---|\n| Polar Inc. | $18,000 | $50,000 | False |\n| Grizzly Inc. | $75,000 | $60,000 | True |\n| Panda Industries | $15,500 | $30,000 | False |\n| Kodiak Partners | $7,000 | $20,000 | False |\n| Sun Bear Sporting | $80,000 | NULL | Unknown |\n\nOnly Grizzly's comparison is true, so the result lists Grizzly Inc. only. The inner join also keeps invoice 5007 out, since customer 199 has no row in Customers. This is the gap the chapter names in the credit limit example: a customer whose CreditLimit is NULL could never be reported. A complete exception report adds `OR c.CreditLimit IS NULL`. See [Example: Customers Over Their Credit Limit](/isc/data-management/sql-joins-and-query-review#example-customers-over-their-credit-limit).",
+      "followups": [
+        "Does SUM skip NULL amounts the same way?",
+        "Why is NULL different from a zero credit limit?",
+        "Where else in the chapter does a NULL hide a row?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00271.mcq-explain-choices": 1,
+    "MCQ-ISC-00271.mcq-concept": 1,
+    "MCQ-ISC-00271.mcq-remember": 1
+  }
+}

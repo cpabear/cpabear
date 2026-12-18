@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00828",
+  "hash": "ccf8da9d2a22",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00828.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"How Polar's contributions are allocated to accounts.\" A defined contribution plan adds disclosures about how its individual accounts work, including how employer contributions are allocated to participants' accounts.\n\n**How Polar's contributions are allocated to accounts.** This is the answer. In a defined contribution plan, each participant's benefit is the account balance, so readers need to know how money gets into the accounts. The plan also discloses how participants can direct their investments and the amount and treatment of forfeited nonvested balances.\n\n**The plan's significant actuarial assumptions and changes in them.** Actuarial assumptions measure accumulated plan benefits, which only a defined benefit plan reports. A defined contribution plan has no benefit obligation to measure.\n\n**The benefits the PBGC would guarantee if the plan terminated.** PBGC guarantees, like the priority order of claims on termination, are defined benefit disclosures. A defined contribution plan's participants are entitled to their account balances.\n\n**Net appreciation in fair value broken down by type of investment.** ASU 2015-12 removed this disclosure. Older materials still list it, but plans now report net appreciation without breaking it down by type of investment.",
+      "followups": [
+        "What disclosures do both kinds of plan make?",
+        "What must the plan disclose about forfeitures?",
+        "Is the 5% investment disclosure still required?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00828.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which note disclosures a defined contribution plan makes.\n\nThe idea: the notes explain the plan to participants and regulators, and what needs explaining depends on what the plan promises. A defined contribution plan promises contributions into individual accounts, so its distinctive disclosures explain how the accounts work. A defined benefit plan promises a benefit, so its distinctive disclosures explain the obligation and its funding.\n\nBoth kinds disclose a description of the plan, accounting policies, investments with the fair value hierarchy, federal income tax status, transactions with related parties, and risks and uncertainties. Then each adds its own:\n\n| Added by a defined contribution plan | Added by a defined benefit plan |\n|---|---|\n| How employer contributions are allocated to participants' accounts | Accumulated plan benefits and the factors that changed them, if not presented as statements |\n| How participants can direct their investments | Significant actuarial assumptions and changes in them |\n| The amount and treatment of forfeited nonvested balances | Funding policy, priority order of claims on termination, and PBGC-guaranteed benefits |\n\nNeither kind still discloses net appreciation by type of investment or individual investments of 5% or more of net assets; ASU 2015-12 removed both. So the disclosure the Polar Inc. 401(k) Plan must make is how Polar's contributions are allocated to accounts. See [Note Disclosures](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#note-disclosures).",
+      "followups": [
+        "Why don't defined contribution plans disclose actuarial assumptions?",
+        "When is the tax status disclosure required?",
+        "What related-party transactions does a plan disclose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00828.mcq-explain-choices": 1,
+    "MCQ-BAR-00828.mcq-concept": 1,
+    "MCQ-BAR-00828.mcq-remember": 1
+  }
+}

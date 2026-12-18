@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01235",
+  "hash": "10b2e6c5a4eb",
+  "answers": [
+    {
+      "id": "MCQ-REG-01235.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,717. SE tax applies 15.3% to 92.35% of Schedule C net profit, and net profit is figured without any deduction for the owner's withdrawals.\n\n**$8,478.** This subtracts the $30,000 Theo withdrew, as if it were a salary: ($90,000 - $30,000) × 92.35% × 15.3% = $8,478. A sole proprietor is not an employee of his own business. Money he takes out for living expenses is a withdrawal of profit, not a wage or a business expense, so it does not reduce net profit or SE tax.\n\n**$12,717.** This is the answer. Net profit is $210,000 - $120,000 = $90,000. Net earnings from self-employment are $90,000 × 92.35% = $83,115, below the $184,500 wage base, so the full 15.3% applies: $83,115 × 15.3% = $12,717.\n\n**$13,282.** This adds the $4,000 of interest from Theo's personal savings: ($90,000 + $4,000) × 92.35% × 15.3% = $13,282. The interest is investment income reported elsewhere on his return. It is not earned in the business and is not part of net earnings from self-employment.\n\n**$13,770.** This applies 15.3% to the full $90,000 of net profit and skips the 92.35% factor. SE tax is computed on 92.35% of net profit, a reduction that stands in for the deduction an employer gets for its half of FICA.\n\nTheo then deducts half of the $12,717, or $6,358, as an adjustment to income on Schedule 1. That deduction does not reduce net earnings from self-employment.",
+      "followups": [
+        "What if net profit exceeded the wage base?",
+        "When does the 0.9% additional Medicare tax apply?",
+        "How would an S corporation change Theo's payroll taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01235.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how self-employment tax is figured for a sole proprietor. The idea: an employee and an employer split Social Security and Medicare taxes, but a sole proprietor is both, so he pays both halves on the business's profit. Because he is not his own employee, what he takes out of the business is not a deductible salary; the tax applies to the profit itself.\n\nThe rule: start with Schedule C net profit and multiply it by 92.35%. Apply 12.4% Social Security up to the wage base and 2.9% Medicare with no cap. Half of the SE tax is deductible as an adjustment to income, not on Schedule C, and adjustments to income do not reduce net earnings from self-employment. Investment income outside the business is not part of the base.\n\nApplied to Theo:\n\n- Net profit: $210,000 - $120,000 = $90,000. The employees' wages are among the expenses; Theo's $30,000 of withdrawals are not.\n- Net earnings: $90,000 × 92.35% = $83,115, below the $184,500 wage base.\n- SE tax: $83,115 × 15.3% = $12,717.\n- The $4,000 of savings interest is not self-employment income.\n\nHe deducts half, $6,358, on Schedule 1.\n\nThe chapter works the steps in [Self-employment tax](/reg/taxation-of-entities/sole-proprietorship#self-employment-tax).",
+      "followups": [
+        "Does the half SE tax deduction reduce Schedule C profit?",
+        "Does the QBI deduction reduce SE tax?",
+        "Does self-employed health insurance reduce SE tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01235.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net profit.** $210,000 - $120,000 = $90,000. Do not subtract the $30,000 of withdrawals.\n2. **Leave out nonbusiness income.** The $4,000 of savings interest is not self-employment income.\n3. **Apply 92.35%.** $90,000 × 92.35% = $83,115.\n4. **Check the wage base.** $83,115 is below $184,500, so the full 12.4% applies.\n5. **Apply 15.3%.** $83,115 × 15.3% = $12,717.\n6. **Note the deduction.** Half, $6,358, is an adjustment to income.\n\nTheo's SE tax is $12,717. On the exam, build net profit from business receipts and expenses only, then apply 92.35% before the rates.",
+      "followups": [
+        "What if net profit were $250,000 instead?",
+        "Where does Theo compute his SE tax?",
+        "Do the employees' wages reduce Theo's SE tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01235.mcq-explain-choices": 1,
+    "MCQ-REG-01235.mcq-concept": 1,
+    "MCQ-REG-01235.mcq-steps": 1
+  }
+}

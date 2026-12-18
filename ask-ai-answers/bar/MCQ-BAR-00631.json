@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00631",
+  "hash": "a9390657d606",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00631.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. Under ASC 805-60, a newly formed joint venture applies a new basis of accounting: it measures its identifiable net assets at fair value and its total net assets at the fair value of 100% of its equity. The excess, $8,000,000 - $7,400,000 = $600,000, is goodwill.\n\n**$0.** This carries over the venturers' basis, as if no new basis applied. Under ASC 805-60, the joint venture starts fresh at fair value in its own statements, and the excess of its equity's fair value over its identifiable net assets is goodwill.\n\n**$600,000.** This is the answer.\n\n**$2,400,000.** This is the step-up of the identifiable net assets from the venturers' carrying amounts to fair value: $7,400,000 - $5,000,000. That step-up goes to the individual assets and liabilities, not to goodwill.\n\n**$3,000,000.** This compares the equity's fair value with the venturers' $5,000,000 carrying amounts. The identifiable net assets are measured at fair value first, so goodwill is only the excess over $7,400,000.",
+      "followups": [
+        "What if the identifiable net assets were $8,300,000?",
+        "Does a joint venture formation have an acquirer?",
+        "Which joint ventures follow ASC 805-60?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00631.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the new basis of accounting a joint venture applies at formation under ASC 805-60.\n\nThe idea: forming a joint venture is not a business combination, because the venturers control it jointly and no party obtains control. Even so, the joint venture does not carry over its venturers' old book values. Under ASC 805-60, added by ASU 2023-05 for joint ventures formed on or after January 1, 2025, it records what it received at fair value in its own statements.\n\nThe rule:\n\n- Measure the identifiable net assets at fair value, with the same exceptions as a business combination.\n- Measure total net assets at the fair value of 100% of the joint venture's equity.\n- An excess of the equity's fair value over the identifiable net assets is goodwill.\n- An excess of the identifiable net assets over the equity's fair value is an adjustment to additional paid-in capital, not a gain.\n\n| | Amount |\n|---|---:|\n| Fair value of 100% of the equity | $8,000,000 |\n| Identifiable net assets at fair value | (7,400,000) |\n| Goodwill | $600,000 |\n\nThe venturers' $5,000,000 carrying amounts play no role in the joint venture's new basis. See [Related Topic: Joint Venture Formations](/bar/technical-accounting-combinations-and-reporting/business-combinations#related-topic-joint-venture-formations).",
+      "followups": [
+        "How is this goodwill like goodwill in an acquisition?",
+        "What exceptions to fair value carry over to joint ventures?",
+        "How does ASC 805-60 differ from a bargain purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00631.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the framework.** A jointly controlled new venture is not a business combination; ASC 805-60 gives it a new basis of accounting.\n2. **Measure total net assets.** The fair value of 100% of the equity: $8,000,000.\n3. **Measure the identifiable net assets.** At fair value: $7,400,000.\n4. **Compare.** $8,000,000 - $7,400,000 = $600,000. The equity is worth more, so the excess is goodwill.\n5. **Ignore the old basis.** The venturers' $5,000,000 is not used.\n\nThe answer is $600,000.\n\nOn the exam, if the comparison comes out the other way, the excess goes to additional paid-in capital, never to a gain.",
+      "followups": [
+        "What if the equity were worth $7,000,000?",
+        "Where does the $2,400,000 step-up appear?",
+        "Would one venturer's control change the accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00631.mcq-explain-choices": 1,
+    "MCQ-BAR-00631.mcq-concept": 1,
+    "MCQ-BAR-00631.mcq-steps": 1
+  }
+}

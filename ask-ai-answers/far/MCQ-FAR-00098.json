@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00098",
+  "hash": "9086367edcad",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00098.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $910,000: equity attributable to Grizzly of $820,000 plus the $90,000 noncontrolling interest.\n\n**$820,000.** This leaves out the noncontrolling interest: $910,000 - $90,000. $820,000 is the equity attributable to Grizzly, the parent. In a consolidated balance sheet, the noncontrolling interest is reported within equity, separately from the parent's equity, so total equity includes it.\n\n**$890,000.** This leaves out accumulated other comprehensive income: $910,000 - $20,000. AOCI is a separate component of equity, even though the gains in it are unrealized. Its credit balance adds to equity.\n\n**$900,000.** This treats the common stock dividend distributable as a liability: $910,000 - $10,000. A declared stock dividend will be settled in shares, not assets, so it stays in equity until the shares are issued.\n\n**$910,000.** This is the answer: $100,000 + $400,000 + $350,000 + $20,000 + $10,000 - $60,000 = $820,000 attributable to Grizzly, plus $90,000 of noncontrolling interest.\n\nThe $25,000 of cash dividends payable belongs in no part of equity: declaring a cash dividend creates an obligation to transfer assets, so it is a current liability.",
+      "followups": [
+        "Why isn't a declared stock dividend a liability?",
+        "Where does the noncontrolling interest appear within equity?",
+        "What makes up accumulated other comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00098.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs in the equity section, especially in a consolidated balance sheet.\n\nEquity is the residual interest in assets after deducting liabilities. So the test for each balance is simple: does it oblige the company to transfer assets? If it does, it is a liability. If it does not, it belongs in equity, as an addition or, for a contra account, a deduction.\n\n| Balance | Where it goes | Amount in equity |\n|---|---|---:|\n| Common stock | Equity | $100,000 |\n| Additional paid-in capital | Equity | 400,000 |\n| Retained earnings | Equity | 350,000 |\n| AOCI (credit balance) | Equity | 20,000 |\n| Stock dividend distributable | Equity: settled in shares | 10,000 |\n| Treasury stock | Deducted from equity | (60,000) |\n| **Equity attributable to Grizzly** | | **$820,000** |\n| Noncontrolling interest | Equity, shown separately from the parent's | 90,000 |\n| **Total equity** | | **$910,000** |\n| Cash dividends payable | Current liability: settled in cash | |\n\nThe noncontrolling interest is the equity in consolidated subsidiaries that the parent does not own. It is still equity of the consolidated entity, so it is part of total equity, presented on its own line apart from the parent's equity. See [Stockholders' Equity](/far/financial-statement-presentation/balance-sheet#stockholders-equity).",
+      "followups": [
+        "How does declaring a cash dividend change total equity?",
+        "Why is treasury stock subtracted rather than shown as an asset?",
+        "Is noncontrolling interest ever reported as a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00098.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the contributed capital.** Common stock $100,000 + APIC $400,000 = $500,000.\n2. **Add retained earnings.** $500,000 + $350,000 = $850,000.\n3. **Add AOCI.** Its credit balance adds to equity: $850,000 + $20,000 = $870,000.\n4. **Add the stock dividend distributable.** It will be settled in shares, so it is equity: $870,000 + $10,000 = $880,000.\n5. **Subtract treasury stock.** $880,000 - $60,000 = $820,000, the equity attributable to Grizzly.\n6. **Add the noncontrolling interest.** In a consolidated balance sheet it is part of equity: $820,000 + $90,000 = $910,000.\n7. **Leave out cash dividends payable.** The $25,000 is a current liability.\n\nOn the exam, sort each balance with one question: will it be settled by giving up assets? If so, it is a liability, not equity.",
+      "followups": [
+        "What if AOCI had a debit balance instead?",
+        "How does treasury stock affect shares outstanding?",
+        "When does the stock dividend distributable leave equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00098.mcq-explain-choices": 1,
+    "MCQ-FAR-00098.mcq-concept": 1,
+    "MCQ-FAR-00098.mcq-steps": 1
+  }
+}

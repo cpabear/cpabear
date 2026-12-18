@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01056",
+  "hash": "2bda2fba13e7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01056.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $15,000. The general fund charges the full cost as a capital outlay expenditure, while the government-wide statements capitalize the sweeper and reduce net position only by six months of depreciation.\n\n**$15,000; $15,000.** The fund balance amount treats the general fund as if it capitalized and depreciated the sweeper, as the government-wide statements do. A governmental fund measures current financial resources and records no capital assets, so it reports the full $300,000 as a capital outlay expenditure in the year of purchase.\n\n**$300,000; $15,000.** This is the answer. Fund balance falls by the $300,000 of cash spent. Government-wide, cash falls and capital assets rise by $300,000, so only depreciation reduces net position: $300,000 ÷ 10 × 6/12 = $15,000.\n\n**$300,000; $30,000.** The net position amount charges a full year of depreciation, $300,000 ÷ 10 = $30,000. The city depreciates from the date of purchase, and the sweeper was in service only from July 1 to December 31, six months.\n\n**$300,000; $300,000.** The net position amount treats the purchase as an expense, the way the fund treats it as an expenditure. Government-wide, cash is exchanged for a capital asset of equal value, so the purchase alone does not change net position; only depreciation does.",
+      "followups": [
+        "How does the reconciliation show this purchase?",
+        "What if the sweeper had been bought with bond proceeds?",
+        "What will Year 3's depreciation be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01056.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the core difference between the two measurement focuses, applied to a capital asset purchase.\n\nGovernmental funds report **current financial resources** on the modified accrual basis. Cash spent on a sweeper is gone from the resources available to spend, so the general fund reports a $300,000 capital outlay expenditure, and fund balance falls by the full cost. The fund never records the sweeper as an asset or depreciates it.\n\nThe government-wide statements report **economic resources** on the accrual basis. Buying the sweeper swaps one asset for another: cash down $300,000, capital assets up $300,000. The cost reaches net position over the sweeper's useful life through depreciation: $300,000 ÷ 10 = $30,000 a year, or $15,000 for the six months from July 1 to December 31, Year 2.\n\n| Effect in Year 2 | General fund | Governmental activities |\n|---|--:|--:|\n| Purchase | $300,000 expenditure | No effect |\n| Depreciation | None | $15,000 expense |\n| Reduction | $300,000 | $15,000 |\n\nIn the reconciliation of the net change in fund balances to the change in net position, the $300,000 of capital outlay is added back and the $15,000 of depreciation is subtracted. So the reductions are $300,000 and $15,000, respectively. See [Why Conversion Is Needed](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#why-conversion-is-needed).",
+      "followups": [
+        "Why don't governmental funds record capital assets?",
+        "How would selling the sweeper later be reported?",
+        "In later years, how does the sweeper affect the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01056.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fund balance.** The general fund reports the full cost as a capital outlay expenditure: $300,000.\n2. **Government-wide, the purchase.** Cash falls $300,000 and capital assets rise $300,000, so net position does not change.\n3. **Annual depreciation.** $300,000 ÷ 10 years = $30,000 a year, with no salvage value.\n4. **Months in service in Year 2.** July 1 to December 31: 6 months.\n5. **Year 2 depreciation.** $30,000 × 6/12 = $15,000, the reduction in net position.\n6. **Answer in the order asked.** Fund balance first, then net position: $300,000; $15,000.\n\nThe answer is $300,000; $15,000.\n\nOn the exam, a capital asset bought by a governmental fund always reduces fund balance by its full cost in the year of purchase; only the government-wide side needs a depreciation calculation.",
+      "followups": [
+        "What if the purchase had been on January 1?",
+        "What worksheet entries convert this purchase?",
+        "How would a donated sweeper be reported instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01056.mcq-explain-choices": 1,
+    "MCQ-BAR-01056.mcq-concept": 1,
+    "MCQ-BAR-01056.mcq-steps": 1
+  }
+}

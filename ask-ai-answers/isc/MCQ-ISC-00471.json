@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00471",
+  "hash": "d6d94ea4fe30",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00471.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is IPS; preventive control. Kingfisher wants a device that sits in the traffic path and drops attacks automatically, which is an intrusion prevention system, and a control that stops an attack before it succeeds is preventive.\n\n**IDS; detective control.** The classification fits an IDS, but the device does not fit the need. An IDS is passive: it watches a copy of the traffic and raises alerts for people to investigate. It cannot drop traffic before it reaches the servers.\n\n**IDS; preventive control.** Both halves are wrong. An IDS detects and alerts; it does not block anything, so it neither meets Kingfisher's requirement nor counts as a preventive control.\n\n**IPS; detective control.** The device is right, but the classification is not. An IPS does detect attacks, since it has to recognize traffic before it can drop it. But its purpose is to block that traffic before it reaches the servers, so its primary classification is preventive.\n\n**IPS; preventive control.** This is the answer. An IPS sits inline, directly in the traffic path, and automatically drops or blocks traffic that matches attack signatures. Stopping the attack before it succeeds makes it a preventive control.\n\nThe stem's last sentence confirms the choice. The main risk of an IPS is blocking legitimate traffic (false positives), and Kingfisher has accepted that price. The main risk of an IDS, alerts that no one acts on in time, is the one Kingfisher is trying to avoid by blocking automatically.",
+      "followups": [
+        "Can an IPS also use anomaly-based detection?",
+        "Why does an IDS watch only a copy of the traffic?",
+        "Why would a company accept an IPS's false positives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00471.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between an intrusion detection system and an intrusion prevention system, and how each is classified.\n\nBoth look for suspicious activity in network traffic. The difference is what they do when they find it, which follows from where they sit:\n\n| Feature | IDS | IPS |\n|---|---|---|\n| What it does | Detects suspicious activity and raises an alert | Detects suspicious activity and blocks it |\n| Placement | Passive: watches a copy of the traffic | Inline: sits directly in the traffic path |\n| Response | Alerts people to investigate | Drops or blocks the traffic automatically |\n| Main risk | Alerts that no one acts on in time | Blocking legitimate traffic (false positives) |\n\nThe chapter's exam tip ties each to a control type: an IDS detects and alerts, so it is a detective control; an IPS detects and blocks, so it is a preventive control. A single control can play more than one role, and an IPS certainly detects, but when a question asks for the primary classification, choose the control's main purpose. An IPS exists to stop attacks.\n\nKingfisher's requirements read like the IPS column: it must sit directly in the path of incoming traffic, automatically drop traffic that matches known attack signatures before it reaches the servers, and Kingfisher accepts occasional blocking of legitimate traffic. So it should install an IPS, which is primarily a preventive control. See [Intrusion Detection and Prevention](/isc/security/mitigation#intrusion-detection-and-prevention).",
+      "followups": [
+        "Which device would notify the security team instead?",
+        "Why is antivirus classified in all three control types?",
+        "Do next-generation firewalls include intrusion prevention?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00471.mcq-explain-choices": 1,
+    "MCQ-ISC-00471.mcq-concept": 1,
+    "MCQ-ISC-00471.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00450",
+  "hash": "43b62c120c2c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00450.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. Only the franchise and the customer list have finite lives; the trademark and the broadcast license are indefinite-lived and are not amortized.\n\n**$50,000.** This amortizes only the customer list ($200,000 ÷ 4 = $50,000) and treats the franchise as indefinite-lived. Some franchises are indefinite-lived, but only those renewed routinely at little cost without material changes. Panda's franchise is a 10-year contract with no right of renewal, so its life ends in 10 years and it is amortized.\n\n**$90,000.** This is the answer. Franchise: $400,000 ÷ 10 = $40,000. Customer list: $200,000 ÷ 4 = $50,000. Total: $40,000 + $50,000 = $90,000. The trademark and the license add nothing, because renewals that Panda expects to make at little cost count toward their useful lives, and nothing else limits them.\n\n**$202,500.** This also amortizes the trademark over the 8 years left on its registration: $900,000 ÷ 8 = $112,500, and $90,000 + $112,500 = $202,500. The registration term is not the trademark's life. Panda can renew it every 10 years at little cost and intends to, so the renewals count and no factor limits the life.\n\n**$210,000.** This also amortizes the broadcast license over its 5 remaining years: $600,000 ÷ 5 = $120,000, and $90,000 + $120,000 = $210,000. Regulators routinely renew the license at little cost without material changes, and Panda plans to keep renewing it, so it is indefinite-lived.\n\nThe 8 years left on the registration and the 5 years left on the license are there to distract: cheap, expected renewals make both lives indefinite.",
+      "followups": [
+        "What if renewing the license required material changes?",
+        "Is acquired in-process R&D amortized right away?",
+        "How are the trademark and license tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00450.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to tell an indefinite-lived intangible from a finite-lived one, because only finite-lived intangibles are amortized.\n\nAn intangible has an indefinite useful life when no legal, regulatory, contractual, competitive, economic, or other factor limits the period over which it is expected to contribute to cash flows. \"Indefinite\" does not mean \"infinite\": it means management cannot see a limit. A legal term alone does not set that limit when the entity expects to renew at little cost without material modifications. Those renewals count toward the useful life, which can make it indefinite.\n\n| Asset | Anything limiting its life? | Year 1 amortization |\n|---|---|---:|\n| Trademark | No: renewable every 10 years at little cost, and Panda intends to renew | $0 |\n| Broadcast license | No: routinely renewed at little cost without material changes | $0 |\n| Franchise | Yes: a 10-year contract with no right of renewal | $40,000 |\n| Customer list | Yes: cash flows for 4 years | $50,000 |\n\nThe franchise and the customer list are amortized straight-line: $400,000 ÷ 10 + $200,000 ÷ 4 = $90,000. The trademark and the license are carried at cost, not amortized, and tested for impairment at least annually instead. That is why the answer is $90,000. See [What Makes an Intangible Indefinite-Lived](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#what-makes-an-intangible-indefinite-lived).",
+      "followups": [
+        "How often must Panda reassess these useful lives?",
+        "What happens if renewing the trademark becomes expensive?",
+        "Why does goodwill count as indefinite-lived?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00450.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the assets by life.** For each one, ask whether any legal, regulatory, contractual, competitive, or economic factor limits its life, counting renewals expected at little cost.\n2. **Trademark.** Renewable every 10 years at little cost, and Panda intends to renew indefinitely: indefinite-lived, no amortization.\n3. **Broadcast license.** Routinely renewed at little cost without material changes, and Panda plans to keep renewing: indefinite-lived, no amortization.\n4. **Franchise.** A 10-year contract with no right of renewal: finite-lived. $400,000 ÷ 10 = $40,000.\n5. **Customer list.** Cash flows for 4 years: finite-lived. $200,000 ÷ 4 = $50,000.\n6. **Add the finite-lived amounts.** $40,000 + $50,000 = $90,000.\n\nThe answer is $90,000.\n\nOn the exam, cross out the remaining legal term of any asset the entity can and will renew cheaply; that term is not its useful life.",
+      "followups": [
+        "What if the franchise could be renewed at little cost?",
+        "What if Panda decided not to renew the trademark?",
+        "Are the trademark and license carried at cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00450.mcq-explain-choices": 1,
+    "MCQ-BAR-00450.mcq-concept": 1,
+    "MCQ-BAR-00450.mcq-steps": 1
+  }
+}

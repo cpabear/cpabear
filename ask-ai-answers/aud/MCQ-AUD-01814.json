@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01814",
+  "hash": "76aead9cafb4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01814.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000; $80,000. Every uncorrected misstatement still in the June 30 balance sheet counts for liabilities, but only those that belong to Year 2 count for the six months' expenses.\n\n**$80,000; $80,000.** This drops the $40,000 Year 1 consulting invoice from liabilities. A misstatement from the preceding year that was never corrected does not go away: the liability is still unrecorded at June 30, and the auditor includes it in the evaluation.\n\n**$120,000; $80,000.** This is the answer. Liabilities are understated by $30,000 + $50,000 + $40,000 = $120,000. Expenses for the six months are understated by the June commissions and the March legal work, $30,000 + $50,000 = $80,000.\n\n**$120,000; $120,000.** This treats the December, Year 1, consulting work as a Year 2 expense. The work was done in Year 1, so it is a Year 1 expense. It understates liabilities at June 30 but not the six months' expenses.\n\n**$140,000; $100,000.** This includes the $20,000 understatement of accrued interest. Bear corrected it after the auditor pointed it out, so it is no longer an uncorrected misstatement.\n\n| Item | Liabilities at June 30 | Expenses, six months |\n|---|---:|---:|\n| June commissions | $30,000 | $30,000 |\n| March legal work | $50,000 | $50,000 |\n| December, Year 1, consulting | $40,000 | $0 |\n| Accrued interest (corrected) | $0 | $0 |\n| Total | $120,000 | $80,000 |",
+      "followups": [
+        "What if Bear refuses to record any of these items?",
+        "How does the auditor judge whether the total is material?",
+        "Does the corrected interest error matter for the annual audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01814.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates uncorrected misstatements in a review. The idea: a departure from the framework is not always one large item. Small errors add up, and errors from earlier periods that nobody fixed are still sitting in the current numbers.\n\nThe rule: as the review goes on, the auditor accumulates the misstatements it identifies and evaluates those the entity has not corrected, individually and in the aggregate, to decide whether material modifications should be made. In judging materiality, it considers the nature, cause, and amount of the misstatements; whether they originated in the preceding year or in earlier interim periods of the current year; the materiality judgments made in the current or prior year's audit; and their potential effect on future interim or annual periods.\n\nApplied to Bear: three items remain uncorrected. All three understate June 30 liabilities, for $120,000. Two of them, the June commissions and the March legal work, are Year 2 expenses, for $80,000; the December, Year 1, consulting work belongs to Year 1. The interest error was corrected, so it drops out. If these totals are material and Bear will not record the items, the auditor modifies the review report, as for any other material departure from the framework.\n\nSee [Evaluating Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#evaluating-uncorrected-misstatements).",
+      "followups": [
+        "What if each item alone were immaterial but the total material?",
+        "Why does it matter where a misstatement originated?",
+        "What if Bear records only the June commissions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01814.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Drop corrected items.** Bear corrected the $20,000 interest understatement, so leave it out.\n2. **Liabilities at June 30.** Every uncorrected item is still unrecorded at June 30: $30,000 + $50,000 + $40,000 = $120,000.\n3. **Expenses for the six months.** Include only work done in Year 2: June commissions of $30,000 + March legal work of $50,000 = $80,000.\n4. **Leave out the prior-year expense.** The December, Year 1, consulting work is a Year 1 expense, so it adds nothing to Year 2 expenses.\n5. **Ignore unused facts.** The $14 million of revenue does not enter the totals.\n\nThe answer is $120,000; $80,000. On the exam, ask two questions of each item: is it still unrecorded at the balance sheet date, and does it belong to the current period?",
+      "followups": [
+        "What if Bear recorded the March invoice before the review ended?",
+        "How would an uncorrected revenue overstatement from Year 1 count?",
+        "What if the legal work had been done in July?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01814.mcq-explain-choices": 1,
+    "MCQ-AUD-01814.mcq-concept": 1,
+    "MCQ-AUD-01814.mcq-steps": 1
+  }
+}

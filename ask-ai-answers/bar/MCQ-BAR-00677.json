@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00677",
+  "hash": "ae9a6e7d385d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00677.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. The NCI's share of the translation adjustment is carried in the NCI balance, so the NCI equals 20% of Cub's translated net assets: 20% × £800,000 × $1.25 = 20% × $1,000,000 = $200,000.\n\n**$200,000.** This is the answer. With no fair value adjustments or goodwill, Cub's translated equity equals its translated net assets, $1,000,000, and that equity already includes the translation adjustment. The NCI's 20% of it is $200,000.\n\n**$204,800.** This translates the net assets at the Year 4 average rate: £800,000 × $1.28 = $1,024,000, and 20% × $1,024,000 = $204,800. Assets and liabilities are translated at the year-end rate; the average rate is for income.\n\n**$214,000.** This is 20% of Cub's common stock and retained earnings without its translation adjustment: 20% × ($420,000 + $650,000) = 20% × $1,070,000 = $214,000. Cub's translated equity also holds a $70,000 debit translation adjustment ($1,000,000 - $1,070,000), and the NCI's 20% of it, $14,000, is part of the NCI balance: $214,000 - $14,000 = $200,000.\n\n**$224,000.** This translates the net assets at the $1.40 historical rate of the common stock: £800,000 × $1.40 = $1,120,000, and 20% × $1,120,000 = $224,000. Under the current rate method, net assets take the year-end rate; only the common stock keeps $1.40.\n\nThe $1.28 average rate is there to distract: no income statement figure is needed.",
+      "followups": [
+        "Where does Bear's 80% of the $70,000 debit go?",
+        "Why does Cub's common stock stay at $1.40?",
+        "What is the NCI's share of Year 4 comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00677.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the translation adjustment is shared with a noncontrolling interest on the balance sheet.\n\nThe idea: the NCI owns 20% of Cub, so it bears 20% of the exchange rate effect. Its share of each year's translation adjustment is attributed to it, just like its share of net income, and stays in the NCI balance. Only Bear's 80% is in the AOCI line of Bear's equity.\n\nCub's translated equity, with the NCI's share:\n\n| Cub's translated equity | Total | NCI (20%) |\n|---|--:|--:|\n| Common stock, £300,000 × $1.40 | $420,000 | $84,000 |\n| Retained earnings, carried forward | 650,000 | 130,000 |\n| Translation adjustment (the plug) | (70,000) | (14,000) |\n| Total, equal to net assets of £800,000 × $1.25 | $1,000,000 | $200,000 |\n\nBecause the NCI shares in every line, including the translation adjustment, its balance is simply 20% of Cub's translated net assets at the year-end rate. That shortcut holds here because there were no fair value adjustments or goodwill at the acquisition.\n\nThe other $56,000 of the debit, Bear's 80%, sits in Bear's AOCI. The $214,000 choice is the classic slip: it forgets that the NCI shares the loss too. See [When the Subsidiary Is Not Wholly Owned](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#when-the-subsidiary-is-not-wholly-owned).",
+      "followups": [
+        "Why is the translation adjustment a debit here?",
+        "How does consolidated OCI show the NCI's share?",
+        "What if Bear sold 10% of Cub and kept control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00677.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Translate Cub's net assets at the year-end rate.** £800,000 × $1.25 = $1,000,000.\n2. **Take the NCI's share.** 20% × $1,000,000 = $200,000.\n3. **Check through equity.** Common stock: £300,000 × $1.40 = $420,000. Retained earnings: $650,000. Together, $1,070,000. Translation adjustment: $1,000,000 - $1,070,000 = a $70,000 debit.\n4. **Split the adjustment.** NCI: 20% × $70,000 = $14,000. Bear: 80% × $70,000 = $56,000, in Bear's AOCI.\n5. **Confirm.** 20% × ($420,000 + $650,000) - $14,000 = $214,000 - $14,000 = $200,000.\n\nThe answer is $200,000.\n\nOn the exam, when there are no fair value adjustments or goodwill, the NCI is its percentage of the subsidiary's translated net assets at the year-end rate. That one multiplication avoids the equity accounts entirely.",
+      "followups": [
+        "What would Bear's AOCI from Cub be?",
+        "What if the pound were worth $1.40 at year-end?",
+        "How was the $650,000 of retained earnings built up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00677.mcq-explain-choices": 1,
+    "MCQ-BAR-00677.mcq-concept": 1,
+    "MCQ-BAR-00677.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01559",
+  "hash": "62102e966d86",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01559.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is examining payroll changes for evidence that the HR manager approved them. The sampling method has to fit the procedure: attribute sampling for a test of controls, variables sampling for a test of details.\n\n**Confirming receivable balances.** Confirmation is a test of details. The auditor wants to know how many dollars the balance is overstated by, which is a variables question, so the method is variables sampling.\n\n**Recomputing inventory extensions.** Recomputing quantity times price checks the dollar accuracy of the inventory balance. The result is a dollar error to project, which makes it a test of details evaluated with variables sampling.\n\n**Examining payroll changes for HR approval.** This is the answer. Approval is a control, and each payroll change either carries the HR manager's approval or it does not. The auditor counts how often the control fails and compares that deviation rate with the tolerable rate, which is attribute sampling.\n\n**Vouching equipment additions to invoices.** Vouching tests whether the recorded amounts are supported. Measuring overstatement in dollars makes it a test of details, so it calls for variables sampling.\n\n| Procedure | Kind of test | What is measured | Method |\n|---|---|---|---|\n| Confirming receivables | Test of details | Dollars of misstatement | Variables |\n| Recomputing extensions | Test of details | Dollars of misstatement | Variables |\n| Payroll change approval | Test of controls | Rate of deviation | Attribute |\n| Vouching additions | Test of details | Dollars of misstatement | Variables |",
+      "followups": [
+        "What is a dual-purpose test?",
+        "Is probability-proportional-to-size sampling a variables method?",
+        "How are deviations and misstatements evaluated in one sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01559.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor matches the sampling method to the objective of the procedure.\n\nThe idea: some questions are answered with a count, and some with a dollar amount. Whether a control works is a question of how often it fails. Whether a balance is right is a question of how many dollars it is off.\n\nThe rule: the sampling method (attributes or variables) must fit the objective of the procedure (a test of controls or a test of details).\n\n- **Attribute sampling** goes with a **test of controls**. It measures the rate of deviation from a control, a yes-or-no characteristic, to decide whether the control is operating effectively enough to rely on.\n- **Variables sampling** goes with a **test of details**. It measures the dollar amount of misstatement, to decide whether an account balance or class of transactions is materially misstated. It includes classical variables sampling and probability-proportional-to-size sampling.\n\nApplied to Panda's four samples: confirming receivables, recomputing inventory extensions, and vouching equipment additions all ask how many dollars a balance is misstated by, so they use variables sampling. Only the payroll changes are examined for a control, the HR manager's approval, and each change either has it or does not. That sample is evaluated as a deviation rate, with attribute sampling.\n\nSee [Matching the Method to the Procedure](/aud/audit-sampling/audit-sampling-concepts#matching-the-method-to-the-procedure).",
+      "followups": [
+        "What counts as a deviation in a test of controls?",
+        "Can a nonstatistical sample use attribute sampling?",
+        "Which chapter covers attribute sampling in detail?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01559.mcq-explain-choices": 1,
+    "MCQ-AUD-01559.mcq-concept": 1
+  }
+}

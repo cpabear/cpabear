@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00276",
+  "hash": "5072c76def55",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00276.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is `'301-H-1001'`. The functions run from the inside out: `TRIM` removes the trailing space, `UPPER` capitalizes the h, and `CONCAT` joins the vendor ID, a dash, and the cleaned invoice number.\n\n**`'301H-1001'`.** This leaves out the dash the query adds between the parts. `CONCAT` joins all three of its arguments, including the `'-'` in the middle.\n\n**`'301-H1001'`.** This removes the dash inside the invoice number as well. `UPPER` and `TRIM` change only capitals and spaces at the ends; removing that dash would take `REPLACE`.\n\n**`'301-H-1001'`.** This is the answer. `TRIM('h-1001 ')` gives `'h-1001'`, `UPPER` gives `'H-1001'`, and `CONCAT(301, '-', 'H-1001')` gives `'301-H-1001'`.\n\n**`'301-h-1001 '`.** This is the key with no cleaning. The functions inside `CONCAT` run first, so the small h and the trailing space are gone before the parts are joined.\n\nThe key for payment 9006 now equals payment 9001's, so a `GROUP BY` on the key puts the two payments together. Because the key includes the vendor, it also keeps the same invoice number from two different vendors apart.",
+      "followups": [
+        "What key does payment 9001 get?",
+        "Why include the vendor ID in the key at all?",
+        "How would SQL Server write this CONCAT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00276.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how nested string functions build a matching key.\n\nA matching key turns messy fields into one clean value that duplicates share. Nested functions are worked from the inside out, each on the result of the one inside it:\n\n| Step | Function | Result |\n|---|---|---|\n| 1 | `TRIM('h-1001 ')` | `'h-1001'` |\n| 2 | `UPPER('h-1001')` | `'H-1001'` |\n| 3 | `CONCAT(301, '-', 'H-1001')` | `'301-H-1001'` |\n\n`TRIM` removes spaces at the start and end, `UPPER` turns small letters into capitals, and `CONCAT` joins its arguments in order, including the literal dash. None of them touches the dash inside the invoice number, so the key keeps it.\n\nPayment 9001's invoice number, H-1001, gives the same key, `'301-H-1001'`, so grouping on the key finds the duplicate that the exact comparison in the duplicate payments example missed. Including the vendor keeps the same invoice number from two vendors apart. A duplicate keyed as H1001, without the dash, would still get a different key. See [Example: Duplicate Payments](/isc/data-management/sql-joins-and-query-review#example-duplicate-payments).",
+      "followups": [
+        "How would REPLACE make H1001 match H-1001?",
+        "What key would payment 9002 get?",
+        "Can GROUP BY use a computed key like this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00276.mcq-explain-choices": 1,
+    "MCQ-ISC-00276.mcq-concept": 1,
+    "MCQ-ISC-00276.mcq-remember": 1
+  }
+}

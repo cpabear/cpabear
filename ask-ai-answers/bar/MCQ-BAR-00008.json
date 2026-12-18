@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00008",
+  "hash": "36c2316cc84d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00008.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 50.0 days. Inventory turnover is cost of goods sold over average inventory, and days in inventory is 365 divided by that turnover.\n\n**7.3 days.** This is the inventory turnover itself: $1,460,000 ÷ $200,000 = 7.3 times a year. It stops one step short. The question asks for days, so divide 365 by 7.3.\n\n**33.3 days.** This uses net sales: $2,190,000 ÷ $200,000 = 10.95, and 365 ÷ 10.95 = 33.3 days. Inventory is carried at cost, so the turnover must use cost of goods sold, which is measured at cost too. Sales include the markup and overstate the turnover.\n\n**50.0 days.** This is the answer. Average inventory is ($170,000 + $230,000) ÷ 2 = $200,000. Turnover is $1,460,000 ÷ $200,000 = 7.3 times, and 365 ÷ 7.3 = 50.0 days.\n\n**57.5 days.** This divides cost of goods sold by ending inventory: $1,460,000 ÷ $230,000 = 6.35, and 365 ÷ 6.35 = 57.5 days. When both balances are given, a turnover ratio uses their average.\n\nNet sales are there to distract. They belong in receivables turnover and the gross margin, not in this ratio.",
+      "followups": [
+        "How would LIFO change Polar's days in inventory?",
+        "What was Polar's gross margin for Year 2?",
+        "Is 50 days in inventory good or bad?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00008.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests inventory turnover and days in inventory, the activity ratios that show how long goods sit before they are sold.\n\nThe idea: inventory turnover counts how many times a year a company sells through and replaces its average stock. Days in inventory turns that count into an average holding period. Both sides of the turnover must be measured the same way. Inventory sits on the balance sheet at cost, so the numerator is cost of goods sold, not sales, which include the markup. And because cost of goods sold covers the whole year while inventory is a snapshot, the denominator averages the beginning and ending balances.\n\nThe rules: Inventory turnover = Cost of goods sold ÷ Average inventory, and Days in inventory = 365 ÷ Inventory turnover.\n\n| Step | Polar |\n|---|---:|\n| Average inventory: ($170,000 + $230,000) ÷ 2 | $200,000 |\n| Inventory turnover: $1,460,000 ÷ $200,000 | 7.3 times |\n| Days in inventory: 365 ÷ 7.3 | 50.0 days |\n\nSo Polar holds its goods for 50.0 days on average, the answer. Whether that is good depends on its industry and its own trend; a grocer and a jeweler would show very different numbers. And if Polar used LIFO, an analyst comparing it with a FIFO competitor would first restate it with the LIFO reserve.",
+      "followups": [
+        "Why does receivables turnover use sales but inventory turnover COGS?",
+        "How does a growing inventory balance affect days in inventory?",
+        "What would days in inventory be using ending inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00008.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Average the inventory.** ($170,000 + $230,000) ÷ 2 = $200,000.\n2. **Compute inventory turnover with cost of goods sold.** $1,460,000 ÷ $200,000 = 7.3 times.\n3. **Convert to days.** 365 ÷ 7.3 = 50.0 days.\n4. **Leave out net sales.** They are not part of either ratio.\n5. **Check that both sides match.** The numerator, cost of goods sold, and the denominator, inventory, are both at cost and cover the same year.\n\nThe answer is 50.0 days.\n\nA quick check: 365 ÷ 50 = 7.3, so the turnover and the days agree. On the exam, watch for a choice equal to the turnover itself; it is the right first step reported as the final answer.",
+      "followups": [
+        "How is total asset turnover computed differently?",
+        "What would a faster inventory turnover suggest about Polar?",
+        "How do I restate turnover for a LIFO company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00008.mcq-explain-choices": 1,
+    "MCQ-BAR-00008.mcq-concept": 1,
+    "MCQ-BAR-00008.mcq-steps": 1
+  }
+}

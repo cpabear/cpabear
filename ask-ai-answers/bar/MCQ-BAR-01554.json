@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01554",
+  "hash": "023f20856711",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01554.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $440,000. A measurement period adjustment changes the provisional asset or liability and adjusts goodwill, and when the tax bases carry over, a change in an asset's fair value changes the deferred tax liability as well.\n\n**$400,000.** This lowers goodwill by both the $80,000 equipment increase and the $20,000 deferred tax increase: $500,000 - $80,000 - $20,000. A deferred tax liability reduces the identifiable net assets, so an increase in it raises goodwill rather than lowering it.\n\n**$420,000.** This lowers goodwill by the full $80,000 and ignores the tax effect. The equipment's fair value rises but its tax basis does not, so the taxable temporary difference grows by $80,000 and the deferred tax liability by 25% × $80,000 = $20,000.\n\n**$440,000.** This is the answer. The identifiable net assets rise by $80,000 - $20,000 = $60,000, so goodwill falls to $500,000 - $60,000 = $440,000.\n\n**$500,000.** This leaves goodwill at its provisional amount, as if the appraisal were a post-acquisition event. The appraisal reports the equipment's value on March 1 and arrives within one year, so it is a measurement period adjustment.\n\n```journal\nAug 15, Year 1\nDr. Equipment[a] 80,000\nCr. Deferred Tax Liability[l] 20,000\nCr. Goodwill[a] 60,000\n```\n\nGrizzly also records, in Year 1, the extra depreciation on the $80,000 from March 1, calculated as if the accounting had been complete on the acquisition date.",
+      "followups": [
+        "How is the extra depreciation on the $80,000 recorded?",
+        "What if the appraisal arrived in April of Year 2?",
+        "What if the equipment were worth $80,000 less instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01554.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests measurement period adjustments, and how they carry through to deferred taxes.\n\nThe idea: valuations of an acquired business often are not finished by the first reporting date, so the acquirer records provisional amounts and corrects them as the appraisals arrive. Because goodwill is the residual, any correction to an identifiable asset or liability, including the deferred taxes that come with it, flows through to goodwill.\n\nThe rules:\n\n- **What qualifies.** Only new information about facts and circumstances that existed at the acquisition date, obtained within the measurement period, which never lasts more than one year.\n- **How it is recorded.** The provisional asset or liability changes and goodwill is adjusted, in the period the adjustment is determined, without restating prior periods.\n- **Deferred taxes.** When the tax bases carry over, a higher fair value is a larger taxable temporary difference, so the deferred tax liability, measured at the enacted rate, rises too, and goodwill absorbs the net change.\n\nApplied to Grizzly: the August 15 appraisal shows the equipment's March 1 value was $80,000 higher, well within one year. The tax basis does not change, so the deferred tax liability rises by 25% × $80,000 = $20,000. The identifiable net assets rise by $60,000, and goodwill falls from $500,000 to $440,000.\n\nThe chapter covers the adjustment in [Measurement Period Adjustments](/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments) and the deferred taxes in [Deferred Income Taxes](/bar/technical-accounting-combinations-and-reporting/business-combinations#deferred-income-taxes).",
+      "followups": [
+        "What events after March 1 would not adjust goodwill?",
+        "How are prior periods presented after the adjustment?",
+        "When does the measurement period end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01554.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the appraisal.** It reports the equipment's value on March 1 and arrives within one year: a measurement period adjustment that adjusts goodwill.\n2. **Record the asset change.** Equipment rises by $80,000.\n3. **Record the tax effect.** The tax basis is unchanged, so the deferred tax liability rises by 25% × $80,000 = $20,000.\n4. **Find the net change in identifiable net assets.** $80,000 - $20,000 = $60,000 increase.\n5. **Adjust goodwill.** $500,000 - $60,000 = $440,000.\n6. **Check impairment.** None.\n\nGoodwill is $440,000. On the exam, whenever an acquired asset's value changes and the tax bases carried over, adjust the deferred tax before you touch goodwill.",
+      "followups": [
+        "What journal entry records this adjustment?",
+        "What if Grizzly's tax rate were 21%?",
+        "How would a decrease in the equipment's value change goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01554.mcq-explain-choices": 1,
+    "MCQ-BAR-01554.mcq-concept": 1,
+    "MCQ-BAR-01554.mcq-steps": 1
+  }
+}

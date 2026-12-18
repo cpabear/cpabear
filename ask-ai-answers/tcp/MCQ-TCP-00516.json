@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00516",
+  "hash": "abe2a13065a1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00516.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,200; $174,800. The 2026 liquidation falls inside Sun Bear's 5-year recognition period, so the $120,000 of gain that existed at conversion is taxed at 21%, and the tax passes through to Dana as a loss.\n\n**$0; $200,000.** This treats a liquidating distribution as outside the built-in gains tax. Gain an S corporation recognizes on distributing property in liquidation is recognized built-in gain when it falls within the recognition period, which for Sun Bear runs from January 1, 2024, through December 31, 2028.\n\n**$16,800; $183,200.** This taxes the $400,000 - $320,000 = $80,000 of appreciation since the conversion: 21% × $80,000 = $16,800, and $200,000 - $16,800 = $183,200. The tax works the other way round. It applies to the $120,000 of gain that existed at conversion, and appreciation after the conversion is free of it.\n\n**$25,200; $174,800.** This is the answer. Sun Bear recognizes $400,000 - $200,000 = $200,000 of gain on distributing the land, of which $320,000 - $200,000 = $120,000 is built-in gain. The tax is 21% × $120,000 = $25,200. It passes through to Dana as a loss of the same character as the gain, so the net gain from the land is $200,000 - $25,200 = $174,800.\n\n**$25,200; $200,000.** The tax is right, but the second amount leaves it out. Sun Bear pays the tax, and it passes through to Dana as a loss, which reduces the net gain she reports.\n\nThe fact that Sun Bear's taxable income, figured as if it were a C corporation, exceeds its built-in gain is there so the taxable income limit does not reduce the tax.",
+      "followups": [
+        "What if Sun Bear liquidated in 2029 instead?",
+        "What if the land were now worth only $280,000?",
+        "How does Dana's stock basis change after this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00516.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the built-in gains tax, the cost a former C corporation carries into its first five S years, and how it applies in a liquidation.\n\nThe idea: a C corporation that elects S status brings its C corporation appreciation with it. If the law ignored that, a C corporation could elect S status and sell its assets the next day with only one level of tax. So for 5 years starting on its first day as an S corporation, the corporation pays tax at 21% on any gain it recognizes that existed at conversion. A liquidating distribution counts, because the corporation recognizes gain on it as if it sold the asset.\n\nThe limits:\n\n- Only the gain that existed at conversion is taxed; later appreciation is not.\n- The taxed amount for a year cannot exceed the corporation's taxable income figured as if it were a C corporation, and the total cannot exceed its net unrealized built-in gain at conversion.\n- The tax passes through to the shareholders as a loss with the same character as the gain.\n\n| Sun Bear's land | Amount |\n|---|---:|\n| Gain on the distribution: $400,000 - $200,000 | $200,000 |\n| Built-in gain at conversion: $320,000 - $200,000 | $120,000 |\n| Built-in gains tax: 21% × $120,000 | $25,200 |\n| Net gain passed through to Dana: $200,000 - $25,200 | $174,800 |\n\nThe liquidation in 2026 is inside the period that ends December 31, 2028, so the answer is $25,200 of tax and $174,800 of net gain to Dana. See [Built-In Gains Tax in a Liquidation](/tcp/entity-tax-planning/formation-and-liquidation#built-in-gains-tax-in-a-liquidation).",
+      "followups": [
+        "When does Sun Bear's recognition period begin and end?",
+        "What if Sun Bear's taxable income were only $50,000?",
+        "Does Dana pay a second tax on her stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00516.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the recognition period.** Sun Bear's first S day was January 1, 2024, so the 5-year period runs through December 31, 2028. The 2026 liquidation falls inside it.\n2. **Find the gain on the distribution.** $400,000 - $200,000 = $200,000.\n3. **Find the built-in gain at conversion.** $320,000 - $200,000 = $120,000. The other $80,000 arose after conversion and is not subject to the tax.\n4. **Check the limits.** Taxable income as a C corporation exceeds the built-in gain, and the land was Sun Bear's only built-in gain asset, so all $120,000 is taxed.\n5. **Compute the tax.** 21% × $120,000 = $25,200.\n6. **Find the net gain to Dana.** The tax passes through as a loss: $200,000 - $25,200 = $174,800.\n\nAnswer: $25,200; $174,800.\n\nOn the exam, measure built-in gain with the value on the first S day, not the value when the asset is sold or distributed.",
+      "followups": [
+        "What if the land were worth $300,000 at conversion?",
+        "What is the character of the $25,200 loss?",
+        "Would electing S status in 2020 avoid the tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00516.mcq-explain-choices": 1,
+    "MCQ-TCP-00516.mcq-concept": 1,
+    "MCQ-TCP-00516.mcq-steps": 1
+  }
+}

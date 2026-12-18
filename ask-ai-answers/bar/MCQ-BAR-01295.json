@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01295",
+  "hash": "c2f2f73c035c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01295.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. Joint costs are sunk by the split-off point, so the decision to process further compares only the added revenue with the separable costs of processing further.\n\n**$8,000.** This is the answer. Yogurt brings $45,000 instead of the $15,000 the skim milk sells for at split-off, so revenue rises $30,000. Processing costs $22,000. Income rises $30,000 - $22,000 = $8,000.\n\n**$11,000.** This computes the yogurt's profit after its share of joint cost: $45,000 - $22,000 - $12,000. It makes two mistakes. It treats the $12,000 of joint cost as if processing further caused it, though Polar incurs it either way, and it ignores the $15,000 Polar gives up by not selling the skim milk at split-off.\n\n**$23,000.** This is the yogurt's price less the separable cost, $45,000 - $22,000. It forgets that processing further means giving up the $15,000 Polar would earn by selling the skim milk at split-off.\n\n**$30,000.** This is the added revenue alone, $45,000 - $15,000. It forgets the $22,000 cost of turning skim milk into yogurt.\n\n| | Sell at split-off | Process further | Difference |\n|---|---:|---:|---:|\n| Revenue | $15,000 | $45,000 | $30,000 |\n| Separable cost | $0 | $22,000 | ($22,000) |\n| Joint cost allocated | $12,000 | $12,000 | $0 |\n| Income | $3,000 | $11,000 | $8,000 |\n\nThe allocated joint cost matters for valuing inventory and reporting product margins, not for this decision.",
+      "followups": [
+        "How are joint costs allocated for inventory costing?",
+        "What if yogurt sold for only $35,000?",
+        "How is a by-product's value recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01295.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the sell-or-process-further decision for a joint product.\n\nA joint process makes several products at once, and the costs up to the split-off point, the joint costs, cannot be traced to any one product. For inventory costing, they are allocated by physical units, by relative sales value at split-off, or by net realizable value. But by the time the products split off, the joint costs have been spent. Whatever Polar does with the skim milk, it has already paid to separate the milk.\n\nThe rule from the chapter: joint costs are sunk by the time the products split off, so they play no part in deciding whether to sell a product at split-off or process it further. Process it further only if the added revenue exceeds the separable costs.\n\nFor Polar:\n\n- Added revenue: $45,000 for yogurt - $15,000 for skim milk at split-off = $30,000\n- Separable cost of making yogurt: $22,000\n- Increase in operating income: $30,000 - $22,000 = $8,000\n\nPolar should process the skim milk into yogurt. The $12,000 of joint cost allocated to the skim milk is the same under either choice, so it drops out.\n\nSee [Joint Products and By-Products](/bar/business-analysis-historical/costing-methods#joint-products-and-by-products) for the allocation methods and the decision rule.",
+      "followups": [
+        "What yogurt price would make Polar indifferent?",
+        "Why are value-based allocations preferred to physical units?",
+        "How does the NRV method allocate joint costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01295.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify what changes.** Revenue and the separable cost change; the joint cost does not.\n2. **Added revenue.** $45,000 - $15,000 = $30,000.\n3. **Added cost.** $22,000 to process skim milk into yogurt.\n4. **Net effect.** $30,000 - $22,000 = $8,000 increase in operating income.\n5. **Ignore the joint cost.** The $12,000 allocation is the same whichever choice Polar makes.\n\nOperating income rises by $8,000. On the exam, cross out allocated joint costs in any sell-or-process-further question, then compare added revenue with added cost.",
+      "followups": [
+        "What if the separable cost were $32,000?",
+        "How would the $12,000 allocation be computed by NRV?",
+        "Is a joint cost ever relevant to a decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01295.mcq-explain-choices": 1,
+    "MCQ-BAR-01295.mcq-concept": 1,
+    "MCQ-BAR-01295.mcq-steps": 1
+  }
+}

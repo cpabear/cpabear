@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00723",
+  "hash": "f93ec59fe582",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00723.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $80,000. Kodiak's promise is conditional, and Bruin has not yet overcome the barrier, so nothing is revenue. The cash Bruin holds is a refundable advance.\n\n**$0; $80,000.** This is the answer. The promise has a barrier (enrolling 500 children by June 30, Year 2) and a right of release and return if Bruin falls short. Bruin had enrolled 320 children by December 31, Year 1, short of the barrier. The $80,000 it received must be returned if it fails, so it is a liability, not revenue.\n\n**$0; $200,000.** This gets revenue right but records the whole $200,000 promise as a receivable and a liability. Only the cash actually advanced is a refundable advance. The unpaid $200,000 - $80,000 = $120,000 of a conditional promise is not recorded at all; Bruin discloses it in the notes.\n\n**$80,000; $0.** This treats the cash as earned when received. Cash paid on a conditional promise before the barrier is overcome is not Bruin's to keep, so it is a liability until the barrier is met.\n\n**$200,000; $0.** This treats the enrollment target as a restriction on how the money is used and recognizes the whole promise now. A restriction limits use; a barrier with a right of release and return makes the promise conditional, and a conditional promise is not recognized until the barrier is overcome.\n\nProgress toward the barrier does not count here: 320 of 500 children earns nothing, because Kodiak owes nothing unless Bruin reaches 500.",
+      "followups": [
+        "What entry does Bruin make when it enrolls 500 children?",
+        "Why is cost-reimbursement revenue recognized piece by piece but not this?",
+        "What does Bruin disclose about the $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00723.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests conditional promises to give, and what happens to cash a donor pays before the condition is met.\n\n**What makes a promise conditional.** It needs both a barrier, something the NFP must achieve before it is entitled to the assets, and a right of return or release if it fails. Kodiak's promise has both: Bruin must enroll 500 children by June 30, Year 2, and if it falls short, Kodiak owes nothing more and gets back what it advanced. A stipulation about how money is spent, by contrast, is only a restriction and does not delay recognition.\n\n**Before the barrier is overcome.** No revenue and no receivable. Cash received in advance is a liability, a refundable advance, because Bruin may have to give it back. The unpaid part of the promise is not recorded; it is disclosed in the notes.\n\n```journal\nNovember, Year 1\nDr. Cash[a] 80,000\nCr. Refundable advance[l] 80,000\n```\n\n**When the barrier is overcome.** The advance becomes revenue, and the unpaid $120,000 becomes an unconditional promise. Because the gift is for the literacy program, the revenue is with donor restrictions, released as Bruin spends it on the program:\n\n```journal\nDr. Refundable advance[l] 80,000\nDr. Pledges receivable[a] 120,000\nCr. Contribution revenue (with donor restrictions)[r] 200,000\n```\n\nAt December 31, Year 1, Bruin had enrolled 320 children, short of the barrier, so contribution revenue is $0 and the refundable advance is $80,000. See [Conditional Gifts Received in Advance](/far/specialized-reporting/not-for-profit-accounting#conditional-gifts-received-in-advance).",
+      "followups": [
+        "How is a condition different from a restriction?",
+        "What if Kodiak had paid nothing in advance?",
+        "What if Bruin enrolls only 450 children by June 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00723.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for a condition.** Kodiak pays only if Bruin enrolls 500 children by June 30, Year 2 (a barrier), and owes nothing more, with any advance returned, if Bruin falls short (a right of release and return). The promise is conditional.\n2. **Check whether the barrier was overcome in Year 1.** Bruin had 320 children at December 31, Year 1. The barrier is 500, so it has not been overcome.\n3. **Contribution revenue for Year 1.** No part of a conditional promise is recognized before the barrier is overcome: $0.\n4. **Classify the cash received.** The $80,000 advance must be returned if Bruin fails, so it is a refundable advance, a liability: $80,000.\n5. **Handle the unpaid part.** $200,000 - $80,000 = $120,000 is not recorded. Bruin discloses it as a conditional promise.\n6. **Answer in the order asked.** Revenue first, then the advance: $0; $80,000.\n\nOn the exam, watch for partial progress. A barrier like a head count is overcome all at once, so reaching part of it earns nothing.",
+      "followups": [
+        "What if the promise had no right of return or release?",
+        "How would Bruin record returning the advance?",
+        "What if Kodiak had paid the full $200,000 upfront?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00723.mcq-explain-choices": 1,
+    "MCQ-FAR-00723.mcq-concept": 1,
+    "MCQ-FAR-00723.mcq-steps": 1
+  }
+}

@@ -1,0 +1,371 @@
+/* Sample auditor's report. On wide screens the report sits on a sheet marked
+   only by a soft shadow; on phones it flows with the page, set off by its
+   letterhead rule and spacing rather than a box. Its ink is the body text
+   color and its rules the book's neutral grays; the letterhead mark and the
+   Sample label are in the text color; and changed wording is highlighted in the book's yellow
+   (--cpab-highlight in custom.css), with dark text in both modes. */
+
+.frame {
+  --report-ink-soft: #5c6169;
+  --report-rule: #dadde1;
+  --report-shadow: 0 1px 2px rgba(28, 30, 33, 0.05),
+    0 10px 32px -12px rgba(28, 30, 33, 0.22);
+  --report-button: rgba(28, 30, 33, 0.06);
+  --report-mark-block: rgba(254, 249, 37, 0.3);
+  --report-mark-edge: #d9cf00;
+
+  margin: 0 0 calc(var(--ifm-leading) * 2);
+}
+
+[data-theme="dark"] .frame {
+  --report-ink-soft: #a5abb3;
+  --report-rule: #3a3c40;
+  --report-shadow: 0 1px 2px rgba(0, 0, 0, 0.5),
+    0 12px 36px -10px rgba(0, 0, 0, 0.85);
+  --report-button: rgba(255, 255, 255, 0.08);
+  --report-mark-block: rgba(241, 235, 0, 0.12);
+  --report-mark-edge: #c9c400;
+}
+
+/* Label and highlight control above the report */
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.9rem;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--report-ink-soft);
+}
+
+.toolbarLabel {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.6rem;
+}
+
+.sampleTag {
+  font-weight: 600;
+  color: var(--ifm-font-color-base);
+}
+
+.highlightToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.3rem 0.75rem;
+  border: none;
+  border-radius: 999px;
+  background: var(--report-button);
+  color: var(--report-ink-soft);
+  font: inherit;
+  cursor: pointer;
+  transition: color 0.15s, background-color 0.15s;
+}
+
+.highlightToggle:hover {
+  color: var(--ifm-font-color-base);
+}
+
+.highlightToggle[aria-pressed="true"] {
+  background: var(--cpab-highlight);
+  color: var(--cpab-highlight-text);
+}
+
+.highlightToggle:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+/* The report */
+.paper {
+  padding: 2.75rem 3.25rem 3rem;
+  border-radius: 4px;
+  box-shadow: var(--report-shadow);
+  color: var(--ifm-font-color-base);
+  font-family: var(--cpab-font-body);
+  font-size: 0.97em;
+  line-height: 1.62;
+  letter-spacing: normal;
+  font-optical-sizing: auto;
+}
+
+.paper p {
+  margin: 0 0 0.95em;
+}
+
+.paper ul,
+.paper ol {
+  margin: 0 0 0.95em;
+  padding-left: 1.6em;
+}
+
+.paper li > ol {
+  margin: 0.35em 0 0;
+}
+
+.paper li {
+  margin-bottom: 0.35em;
+}
+
+.paper li > p {
+  margin: 0;
+}
+
+/* Letterhead */
+.letterhead {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  padding-bottom: 0.9rem;
+  margin-bottom: 2.25rem;
+  border-bottom: 1px solid var(--report-rule);
+}
+
+.firmIdentity {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.firmMark {
+  flex: none;
+  width: 2.05em;
+  height: 2.05em;
+  fill: none;
+  stroke: var(--ifm-font-color-base);
+  stroke-width: 1.6;
+  stroke-linejoin: round;
+}
+
+.firmName {
+  font-size: 1.11em;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.firmTagline,
+.firmAddress {
+  font-size: 0.845em;
+  line-height: 1.35;
+  color: var(--report-ink-soft);
+}
+
+.firmAddress {
+  text-align: right;
+}
+
+/* Title, addressee, and section headings */
+.paper .title {
+  margin-bottom: 1.5rem;
+  font-size: 1.155em;
+  font-weight: 600;
+  text-align: center;
+}
+
+.paper .addressee {
+  margin-bottom: 1.6rem;
+}
+
+.paper .heading {
+  margin: 1.5rem 0 0.45rem;
+  font-weight: 600;
+}
+
+.paper .subheading {
+  margin-top: 1.1rem;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.body > :first-child {
+  margin-top: 0;
+}
+
+/* Signature block */
+.signatureBlock {
+  margin-top: 2rem;
+}
+
+.signatureBlock p {
+  margin: 0;
+}
+
+.paper .signature {
+  margin-bottom: 0.6rem;
+  font-family: "Mrs Saint Delafield", "Segoe Script", "Brush Script MT",
+    "Snell Roundhand", cursive;
+  font-size: 2.165em;
+  font-weight: 400;
+  line-height: 1.15;
+  color: var(--ifm-font-color-base);
+}
+
+/* Letters: date line, inside address, closing, and signatures */
+.paper .letterDate {
+  margin-bottom: 1.4rem;
+}
+
+.recipient {
+  display: flex;
+  flex-direction: column;
+  margin: 0 0 1.6rem;
+  font-style: normal;
+}
+
+.letterSignature {
+  margin: 1.6rem 0 1.4rem;
+}
+
+.letterSignature p,
+.signatureGroup p {
+  margin: 0;
+}
+
+.paper .closing {
+  margin-bottom: 0.1rem;
+}
+
+.signatureGroup {
+  margin: 1.6rem 0 1.4rem;
+}
+
+.signatureRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(13em, 1fr));
+  gap: 0.75rem 2rem;
+}
+
+.signatureRow .letterSignature {
+  margin: 0;
+}
+
+/* Reply forms, such as the response part of a confirmation request */
+.replyForm {
+  margin: 2rem 0 0;
+  padding-top: 1.4rem;
+  border-top: 1px dashed var(--report-ink-soft);
+}
+
+.fillIn {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6em;
+  margin: 0.55em 0;
+}
+
+.fillIn > span:first-child {
+  flex: none;
+  min-width: 4.5em;
+}
+
+.fillInLine {
+  flex: 1;
+  max-width: 20em;
+  border-bottom: 1px solid var(--report-ink-soft);
+  transform: translateY(-0.2em);
+}
+
+/* Changed wording. Spacing stays the same when highlighting is off, so the
+   text does not shift when the reader toggles it. */
+.changed {
+  padding: 0.05em 0.12em;
+  margin: 0 -0.12em;
+  border-radius: 2px;
+  background: transparent;
+  color: inherit;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: background-color 0.15s;
+}
+
+.highlightOn .changed {
+  background: var(--cpab-highlight);
+  color: var(--cpab-highlight-text);
+}
+
+.changedBlock {
+  padding: 0.55rem 0.75rem 0.05rem;
+  margin: 0 -0.75rem 0.95em;
+  border-left: 3px solid transparent;
+  border-radius: 0 3px 3px 0;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.changedBlock > :last-child {
+  margin-bottom: 0.5rem;
+}
+
+.highlightOn .changedBlock {
+  border-left-color: var(--report-mark-edge);
+  background: var(--report-mark-block);
+}
+
+/* A changed block already carries the highlight, so inline marks inside it
+   would double up. */
+.highlightOn .changedBlock .changed {
+  background: transparent;
+  color: inherit;
+}
+
+@media (max-width: 996px) {
+  .paper {
+    padding: 2.25rem 2.25rem 2.5rem;
+  }
+}
+
+/* Phones and small tablets: no sheet. The report uses the full text column and
+   is framed by its letterhead rule and a closing rule. */
+@media (max-width: 768px) {
+  .paper {
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    font-size: 0.94em;
+  }
+
+  .signatureBlock,
+  .letterBody {
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--report-rule);
+  }
+
+  .letterBody > :last-child {
+    margin-bottom: 0;
+  }
+
+  .changedBlock {
+    padding-left: 0.6rem;
+    padding-right: 0.6rem;
+    margin-left: -0.6rem;
+    margin-right: -0.6rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .letterhead {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 1.75rem;
+  }
+
+  .firmAddress {
+    padding-left: 2.65rem;
+    text-align: left;
+  }
+}
+
+@media print {
+  .toolbar {
+    display: none;
+  }
+
+  .paper {
+    box-shadow: none;
+  }
+}

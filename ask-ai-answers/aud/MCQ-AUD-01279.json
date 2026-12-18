@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01279",
+  "hash": "12e26af484c9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01279.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to design procedures from Grizzly's own assessed risks. Assuming one engagement is just like another is a judgment-making shortcut, and the fix is to make the judgment the shortcut skipped: decide the nature, timing, and extent of procedures in the circumstances of this engagement.\n\n**Use the copied program, since the products are similar.** This is the shortcut itself. Similar products do not mean similar risks. Grizzly ships most of its products to distributors on consignment, so some of its inventory sits at distributors and its revenue generally waits until the distributors sell. The other client's program was not built for those risks.\n\n**Use it but increase every sample size.** More testing of the wrong things does not fix the program. Larger samples drawn for procedures that never look at consigned goods still never look at them.\n\n**Design procedures from Grizzly's own assessed risks.** This replaces the shortcut with a real judgment. A first-year audit starts from an understanding of Grizzly and its risks, including the consignment arrangements, and the procedures respond to them.\n\n**Use it once the CFO confirms the businesses are alike.** This adds a second shortcut: accepting management's explanation without corroboration. The CFO's word also cannot change the fact that Grizzly sells on consignment.\n\nThe similar headcount does not matter. Size says nothing about the risks that drive the procedures.",
+      "followups": [
+        "What other judgment-making shortcuts does the chapter list?",
+        "What must be documented when evidence contradicts a conclusion?",
+        "How does time pressure lead to mental shortcuts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01279.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests judgment-making shortcuts.\n\nThe idea: under time or cognitive pressure, auditors fall back on mental shortcuts. The chapter names three: accepting management's first explanation without corroboration, rolling forward last year's workpapers without asking whether conditions have changed, and assuming this engagement is just like another one. Each saves time by skipping the judgment the engagement calls for.\n\nThe rule behind the answer is the definition of professional judgment: informed decisions about the appropriate course of action in the circumstances of the engagement. The nature, timing, and extent of procedures are among the central judgments, so they must come from this client's facts, not another client's.\n\nAt Grizzly, the manager copied another manufacturing client's program on the assumption that the audits would be alike. But Grizzly ships most of its products on consignment, which puts inventory at distributors and delays revenue until the distributors sell. A program built for a different business would miss those risks, and larger samples or the CFO's assurance would not fix that. The procedures should be designed from Grizzly's own assessed risks.\n\nThe standards also push back on shortcuts in a specific way: when the auditor identifies information inconsistent with the final conclusion on a significant matter, the auditor must document how the inconsistency was addressed.\n\nSee [Judgment-Making Shortcuts](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#judgment-making-shortcuts).",
+      "followups": [
+        "Is rolling forward last year's workpapers always a shortcut?",
+        "How do shortcuts differ from unconscious biases?",
+        "Why does deadline pressure encourage shortcuts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01279.mcq-explain-choices": 1,
+    "MCQ-AUD-01279.mcq-concept": 1,
+    "MCQ-AUD-01279.mcq-remember": 1
+  }
+}

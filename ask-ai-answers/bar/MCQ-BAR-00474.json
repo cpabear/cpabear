@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00474",
+  "hash": "78e67b3ccf3b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00474.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000; $300,000. The business sold takes 40% of the goodwill, $400,000, which leaves a $100,000 gain, and the retained unit, with $600,000 of goodwill left, is then impaired by $300,000.\n\n**($500,000); $0.** This includes all $1,000,000 of the unit's goodwill in the business sold: $2,000,000 - $1,500,000 - $1,000,000 = ($500,000). With no goodwill left, there is nothing to impair. Only the business's share, based on relative fair values, goes with it.\n\n**$100,000; $0.** This gets the gain right, then compares the retained unit's $3,000,000 fair value with the $2,700,000 carrying amount of its identifiable net assets alone, finding no shortfall. The goodwill test compares fair value with the carrying amount including the $600,000 of remaining goodwill: $3,300,000.\n\n**$100,000; $300,000.** This is the answer. Goodwill to the business: $1,000,000 × $2,000,000 ÷ $5,000,000 = $400,000. Gain: $2,000,000 - $1,500,000 - $400,000 = $100,000. Retained unit: $2,700,000 + $600,000 = $3,300,000 carrying amount, $300,000 above its $3,000,000 fair value and less than its $600,000 of goodwill.\n\n**$500,000; $700,000.** This leaves goodwill out of the sale: $2,000,000 - $1,500,000 = $500,000 gain. All $1,000,000 then stays with the unit, and the shortfall becomes $3,700,000 - $3,000,000 = $700,000. A business sold from a reporting unit takes a share of its goodwill.",
+      "followups": [
+        "How much goodwill does the unit carry after the test?",
+        "Why is the remaining goodwill tested right after the sale?",
+        "What if the business had been run on its own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00474.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: allocating goodwill to a business sold from a reporting unit, and testing the goodwill that stays behind.\n\n**The sale.** When a business that was integrated into a reporting unit is sold, part of the unit's goodwill goes with it, based on the relative fair values of the business sold and the part kept. That goodwill is part of the carrying amount disposed of, so it reduces the gain.\n\n**The test.** The goodwill left with the unit is then tested for impairment with the single-step test: the retained unit's carrying amount, including goodwill, against its fair value, with the loss capped at goodwill.\n\n| Step | Computation | Result |\n|---|---|---:|\n| Business's share of fair value | $2,000,000 ÷ ($2,000,000 + $3,000,000) | 40% |\n| Goodwill sold | 40% × $1,000,000 | $400,000 |\n| Gain on sale | $2,000,000 - $1,500,000 - $400,000 | $100,000 |\n| Goodwill kept | $1,000,000 - $400,000 | $600,000 |\n| Retained unit's carrying amount | $2,700,000 + $600,000 | $3,300,000 |\n| Impairment loss | $3,300,000 - $3,000,000, below the $600,000 cap | $300,000 |\n\n```journal\nJun 30, Year 2\nDr. Cash[a] 2,000,000\nCr. Net Assets of Business Sold[a] 1,500,000\nCr. Goodwill[a] 400,000\nCr. Gain on Disposal[g] 100,000\n```\n\n```journal\nDr. Goodwill Impairment Loss[lo] 300,000\nCr. Goodwill[a] 300,000\n```\n\nGoodwill ends at $300,000. See [Disposal of Part of a Reporting Unit](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#disposal-of-part-of-a-reporting-unit).",
+      "followups": [
+        "Would selling a warehouse instead change the allocation?",
+        "How would Bear disclose these goodwill changes?",
+        "Where do the gain and the loss appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00474.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the business's share of fair value.** $2,000,000 ÷ ($2,000,000 + $3,000,000) = 40%.\n2. **Allocate goodwill to the business.** 40% × $1,000,000 = $400,000.\n3. **Compute the gain.** $2,000,000 - ($1,500,000 + $400,000) = $100,000.\n4. **Find the goodwill kept.** $1,000,000 - $400,000 = $600,000.\n5. **Test the retained unit.** Carrying amount: $2,700,000 + $600,000 = $3,300,000. Shortfall: $3,300,000 - $3,000,000 = $300,000.\n6. **Apply the cap.** $300,000 is less than the $600,000 of goodwill, so the loss is $300,000.\n7. **Answer in the order asked.** Gain, then impairment loss: $100,000; $300,000.\n\nOn the exam, the goodwill that leaves with the business lowers both the gain and the goodwill left to impair, so get the allocation right before moving to the test.",
+      "followups": [
+        "What if goodwill were $500,000 before the sale?",
+        "Why does the allocation use fair values, not carrying amounts?",
+        "Would a private company test this goodwill the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00474.mcq-explain-choices": 1,
+    "MCQ-BAR-00474.mcq-concept": 1,
+    "MCQ-BAR-00474.mcq-steps": 1
+  }
+}

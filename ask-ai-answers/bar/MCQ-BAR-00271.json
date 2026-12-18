@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00271",
+  "hash": "525b2ae4ce5f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00271.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 9.67%. New shares cost more than retained earnings because Panda receives the price less flotation costs. Next year's dividend, $1.60 × 1.05 = $1.68, divided by net proceeds of $40 × 90% = $36 is 4.67%, and 4.67% + 5% growth = 9.67%.\n\n**9.00%.** This divides the $1.60 dividend just paid by the full $40 price, 4.00%, and adds 5%. It makes two mistakes: the model needs next year's dividend, and a new share brings in only $36, not $40.\n\n**9.20%.** This uses next year's $1.68 dividend over the $40 market price: 4.20% + 5% = 9.20%. That is Panda's cost of retained earnings, which carry no flotation costs. New shares net only $36.\n\n**9.44%.** This uses the right $36 of net proceeds but the $1.60 dividend already paid: $1.60 ÷ $36 = 4.44%, plus 5%. The dividend in the model is next year's, so grow $1.60 by 5% first.\n\n**9.67%.** This is the answer: $1.68 ÷ $36 = 4.67%, and 4.67% + 5% = 9.67%.\n\nThe gap between 9.67% and the 9.20% cost of retained earnings, about 0.47 percentage points, is what the flotation costs add.",
+      "followups": [
+        "Why don't retained earnings have flotation costs?",
+        "When should I use CAPM instead of this model?",
+        "How do flotation costs create a break point in WACC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00271.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the dividend growth model and how flotation costs raise the cost of new equity.\n\nShareholders have no contract that states their return, so the cost of equity has to be estimated. If dividends grow at a constant rate, a shareholder's return is the dividend yield plus that growth:\n\n$$k_e = \\frac{D_1}{P_0} + g$$\n\nThe dividend on top is next year's expected dividend. When a question gives the dividend just paid instead, grow it one year: $1.60 × 1.05 = $1.68.\n\nThe denominator depends on where the equity comes from. Retained earnings are already in the company, so their cost uses the market price. When Panda sells new shares, it does not keep the full price: flotation (issuance) costs come out first. The same dividends must be paid on less money raised, so the cost is higher, and the denominator becomes the net proceeds.\n\n| Source | Dividend | Denominator | Cost |\n|---|---|---|---|\n| Retained earnings | $1.68 | $40 market price | 4.20% + 5% = 9.20% |\n| New common stock | $1.68 | $40 × 90% = $36 | 4.67% + 5% = 9.67% |\n\nPanda is financing the expansion with new shares, so its cost is 9.67%. That higher rate matters beyond this question: once a company's retained earnings run out and it must issue shares, its weighted average cost of capital steps up. See [Cost of Common Equity](/bar/business-analysis-prospective/capital-structure#cost-of-common-equity).",
+      "followups": [
+        "What if the question gave next year's dividend directly?",
+        "Why does the model add the growth rate?",
+        "Is the cost of new equity used in the break point?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00271.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Grow the dividend one year.** The $1.60 was just paid, so next year's dividend is $1.60 × 1.05 = $1.68.\n2. **Find the net proceeds of a new share.** Flotation costs are 10% of the price: $40 × (1 - 10%) = $36.\n3. **Compute the dividend yield.** $1.68 ÷ $36 = 0.0467, or 4.67%.\n4. **Add growth.** 4.67% + 5% = 9.67%.\n\nThe answer is 9.67%.\n\nOn the exam, check two phrases before computing. \"Just paid\" means grow the dividend first. \"New shares\" or \"flotation costs\" means divide by the net proceeds, not the market price.",
+      "followups": [
+        "What would flotation costs of 5% give instead?",
+        "How would the cost of retained earnings be computed here?",
+        "Why is next year's dividend used, not this year's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00271.mcq-explain-choices": 1,
+    "MCQ-BAR-00271.mcq-concept": 1,
+    "MCQ-BAR-00271.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00189",
+  "hash": "84a0a8ac79bc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00189.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $860,000. Solve the receivables rollforward for the one missing line: $150,000 + $900,000 + $2,000 - $15,000 - $7,000 - $170,000 = $860,000.\n\n**$858,000.** This leaves the recovery out of the rollforward: $860,000 - $2,000 = $858,000. Reinstating the account adds $2,000 to receivables, and collecting it is part of the cash collected on account. Leaving out both halves understates collections by $2,000.\n\n**$860,000.** This is the answer. Receivables rose by credit sales of $900,000 and the $2,000 reinstated account, and fell by $15,000 of credit memos, $7,000 of write-offs, and the collections. Whatever makes the account go from $150,000 to $170,000 is the collections: $860,000.\n\n**$867,000.** This treats the write-offs as collections: $860,000 + $7,000 = $867,000. A write-off removes an account from receivables and the allowance with no cash coming in, so it is a separate decrease.\n\n**$875,000.** This ignores the credit memos: $860,000 + $15,000 = $875,000. Returns and allowances reduce what customers owe, so they decrease receivables, but no cash is collected.\n\nThe $60,000 of cash sales is there to distract. Cash sales never pass through accounts receivable, so they are not collections on account.",
+      "followups": [
+        "Where else do the $7,000 of write-offs show up?",
+        "What if the recovered account were collected next year?",
+        "Why do credit memos reduce accounts receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00189.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the accounts receivable rollforward, a favorite simulation format because it can solve for any one missing amount.\n\nA rollforward explains how a balance moved from the beginning of the period to the end. For accounts receivable, the lines are:\n\n| Accounts receivable | Amount |\n|---|---:|\n| Beginning balance | $150,000 |\n| Add: credit sales | 900,000 |\n| Add: recoveries reinstated | 2,000 |\n| Less: credit memos for returns and allowances | (15,000) |\n| Less: write-offs | (7,000) |\n| Less: cash collected on account | ? |\n| **Ending balance** | **$170,000** |\n\nThe increases total $150,000 + $900,000 + $2,000 = $1,052,000, and the known decreases $15,000 + $7,000 = $22,000. Collections are whatever brings the column to $170,000: $1,052,000 - $22,000 - $170,000 = $860,000.\n\nThree items need care. A **recovery** passes through receivables twice: reinstating the account adds $2,000, and collecting it is part of the $860,000. A **write-off** is a decrease with no cash. And **cash sales** never touch receivables, so the $60,000 stays out entirely.\n\nSee [Rollforwards and Reconciliations](/far/assets/cash-and-receivables#rollforwards-and-reconciliations).",
+      "followups": [
+        "How would I solve for credit sales instead?",
+        "What entries record the reinstatement and collection?",
+        "How does the subledger tie to the control account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00189.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what increased receivables.** Beginning balance $150,000, credit sales $900,000, and the reinstated account $2,000: $150,000 + $900,000 + $2,000 = $1,052,000.\n2. **List the known decreases.** Credit memos $15,000 and write-offs $7,000: $15,000 + $7,000 = $22,000.\n3. **Subtract the known decreases.** $1,052,000 - $22,000 = $1,030,000 that was either collected or is still owed.\n4. **Subtract the ending balance.** $1,030,000 - $170,000 = $860,000 collected on account.\n5. **Leave out the cash sales.** The $60,000 never passed through receivables.\n\nOn the exam, a rollforward question often lists an item that never enters the account, such as cash sales here. Before you add a line, ask whether it changes the receivables balance.",
+      "followups": [
+        "What was total cash received from customers this year?",
+        "What if the write-offs had been $10,000?",
+        "Do write-offs affect cash collected from customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00189.mcq-explain-choices": 1,
+    "MCQ-FAR-00189.mcq-concept": 1,
+    "MCQ-FAR-00189.mcq-steps": 1
+  }
+}

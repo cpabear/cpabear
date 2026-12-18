@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01655",
+  "hash": "1d24c0a7a094",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01655.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an adverse opinion because of the inadequate disclosure. Substantial doubt remains, U.S. GAAP requires the notes to disclose it, and management's refusal is a departure from the framework whose effect the auditor judged material and pervasive.\n\n**Unmodified with a going concern section.** This is the report when substantial doubt remains and the notes disclose it adequately. Honey's notes describe the suit but leave out the substantial doubt, so the condition for an unmodified opinion is missing. A going concern section in the report cannot make up for disclosure missing from the notes.\n\n**Qualified opinion because of the inadequate disclosure.** The reason is right, but the degree is wrong. Inadequate disclosure leads to a qualified opinion when the effect is material but not pervasive. The auditor concluded that this omission's effect is material and pervasive.\n\n**Adverse opinion because of the inadequate disclosure.** This is the answer. Leaving out the disclosure of substantial doubt is a departure from GAAP, and a departure whose effect is material and pervasive calls for an adverse opinion.\n\n**Disclaimer because the outcome is uncertain.** A disclaimer follows a scope limitation with possible effects that are material and pervasive. Honey's lawyer responded fully, so the auditor has the evidence it needs. The lawyer's inability to predict the outcome is the uncertainty the disclosure should describe, not a gap in the audit evidence.\n\nKeep the two questions apart: the litigation question (does the auditor have the evidence, and is the suit properly accounted for and disclosed?) and the going concern question (does substantial doubt remain, and is it disclosed?).",
+      "followups": [
+        "What if Honey's insurer had agreed to cover the claim?",
+        "Over what period is going concern evaluated?",
+        "What would the report say if the disclosure were adequate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01655.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how litigation that threatens an entity's survival affects the report when management will not disclose the going concern doubt.\n\nThe idea: a suit large enough to exceed an entity's resources raises two separate questions. One is about the litigation itself: is it properly accounted for and disclosed, and does the auditor have the evidence it needs? The other is about going concern: does substantial doubt remain after management's plans, and is it disclosed?\n\nThe rule:\n\n- A lawsuit that could exceed the entity's resources is a condition that can raise substantial doubt about its ability to continue as a going concern for one year after the date the statements are issued (or available to be issued). The auditor works under AU-C 570 as well as AU-C 501.\n- A lawyer's inability to predict the outcome is an uncertainty, not a scope limitation.\n- If substantial doubt remains and the notes disclose it adequately, the opinion is unmodified, with a separate going concern section.\n- If the disclosure is inadequate, the opinion is qualified or adverse for a departure from the framework, depending on pervasiveness.\n\nApplied to Honey: the lawyer answered, so the evidence is there. Substantial doubt remains, the insurer has denied coverage, and management refuses to disclose the doubt. The auditor judged the omission's effect material and pervasive, so the opinion is adverse.\n\nSee [Litigation That Threatens Going Concern](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#litigation-that-threatens-going-concern).",
+      "followups": [
+        "What management plans could alleviate the substantial doubt?",
+        "What if the omission's effect were not pervasive?",
+        "Could an emphasis-of-matter paragraph replace the going concern section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01655.mcq-explain-choices": 1,
+    "MCQ-AUD-01655.mcq-concept": 1
+  }
+}

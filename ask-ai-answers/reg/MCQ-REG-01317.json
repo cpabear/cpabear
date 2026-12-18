@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01317",
+  "hash": "f006ccc622e8",
+  "answers": [
+    {
+      "id": "MCQ-REG-01317.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that buying land from Marcus at fair value would be self-dealing. A private operating foundation is still a private foundation, so most private foundation rules, including the self-dealing rules, apply to it.\n\n**It is a public charity because it runs its own museum.** Running its own programs is what makes Kodiak an operating foundation, not a public charity. Its donors get the deduction rules for gifts to a public charity, but Kodiak itself is still a private foundation, funded and controlled by a small group.\n\n**It must also distribute about 5% of its investment assets.** This applies the minimum distribution requirement of a nonoperating foundation. For an operating foundation, the 85% spending test takes its place. Kodiak meets that test by spending 90% of its adjusted net income on the museum, so its $8,000,000 of investment assets brings no separate payout requirement.\n\n**Buying land from Marcus would be self-dealing.** This is the answer. Marcus founded Kodiak and is its largest contributor, so he is a substantial contributor and a disqualified person. Most transactions between a private foundation and a disqualified person are prohibited, and a sale of land is one of them, even at a fair price.\n\n**Cash gifts are deductible only up to 30% of AGI.** The 30% limit applies to cash given to a private nonoperating foundation. Gifts to a private operating foundation are deductible under the same rules as gifts to a public charity, up to 60% of AGI for cash.",
+      "followups": [
+        "Who counts as a disqualified person for Kodiak?",
+        "How are gifts of appreciated land to Kodiak valued?",
+        "What tests must an operating foundation meet besides 85%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01317.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what changes, and what does not, when a private foundation is an operating foundation. The idea: a private operating foundation runs its own charitable programs, such as a museum, rather than writing checks to other charities. The label helps its donors, but it does not free the foundation from most private foundation rules.\n\nThe rule:\n\n- **To qualify,** the foundation spends substantially all (85%) of its adjusted net income, or of its minimum investment return if that is less, directly on its own programs, and meets one of three tests based on its assets, endowment, or support.\n- **Donors** deduct gifts under the public charity rules: up to 60% of AGI for cash, and long-term capital gain property at fair market value, up to 30% of AGI.\n- **The minimum distribution requirement** does not apply, because the 85% spending test takes its place.\n- **Everything else stays.** It is still a private foundation, so the self-dealing rules and most of the other private foundation rules apply.\n\nApplied to Kodiak: spending 90% of its income on the museum meets the spending test, so it has no separate 5% payout, and its donors get the 60% limit for cash. But Marcus, its founder and largest contributor, is a disqualified person, so a sale of land between him and Kodiak would be self-dealing, whatever the price.\n\nSee [Private operating foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-operating-foundations).",
+      "followups": [
+        "What makes a foundation nonoperating instead?",
+        "Could Marcus's daughter sell land to Kodiak?",
+        "Which annual return does Kodiak file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01317.mcq-explain-choices": 1,
+    "MCQ-REG-01317.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00395",
+  "hash": "b8d29dc3c331",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00395.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 360 units. Daily usage is 12,000 ÷ 300 = 40 units, so normal demand during the 6-day lead time is 240 units. Adding 120 units of safety stock, the level with the lowest total cost, gives a reorder point of 360.\n\n**120 units.** This is the best level of safety stock, not the reorder point. The reorder point adds normal demand during the lead time: 40 × 6 + 120 = 360.\n\n**240 units.** This is the reorder point with no safety stock. Kodiak would run 60 units short 30% of the time and 120 units short 10% of the time, an expected 30 units per order. Over 10 orders that is 300 units, which cost 300 × $5 = $1,500 a year in rush shipping.\n\n**300 units.** This holds 60 units of safety stock, costing 60 × $3 = $180 a year, and still leaves Kodiak 60 units short 10% of the time, or 6 units per order: 6 × 10 × $5 = $300. Total $480. Adding another 60 units costs $180 more to hold and saves the remaining $300 of stockouts, so it pays.\n\n**360 units.** This is the answer. With 120 units of safety stock, Kodiak never runs short, and holding them costs 120 × $3 = $360 a year, the lowest of the three totals ($1,500, $480, and $360).",
+      "followups": [
+        "What if each unit short cost only $2?",
+        "Why multiply the shortage by the number of orders?",
+        "How does the order size relate to the 10 orders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00395.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reorder point and how to choose safety stock when demand during the lead time is uncertain.\n\nThe reorder point is the inventory level at which to place the next order. If demand were certain, it would be just enough to cover usage until the order arrives. Because demand during the lead time varies, companies hold safety stock: extra inventory that costs money to hold but avoids the cost of running short.\n\n$$\\text{Reorder point} = \\text{Daily usage} \\times \\text{Lead time in days} + \\text{Safety stock}$$\n\nTo choose safety stock, add for each level the annual holding cost and the expected annual stockout cost (expected shortage per order × orders a year × cost per unit short), and pick the lowest total. Kodiak's daily usage is 12,000 ÷ 300 = 40 units, so normal demand during the lead time is 240.\n\n| Safety stock | Reorder point | Expected shortage per order | Stockout cost | Holding cost | Total |\n|---:|---:|---:|---:|---:|---:|\n| 0 | 240 | 30 units | $1,500 | $0 | $1,500 |\n| 60 | 300 | 6 units | 300 | 180 | 480 |\n| 120 | 360 | 0 units | 0 | 360 | 360 |\n\nThe rule is marginal: add safety stock while the holding cost of the next block is less than the stockout cost it saves. The last 60 units cost $180 to hold and save $300, so Kodiak holds 120 units, and the reorder point is 360 units. See [Reorder Point and Safety Stock](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#reorder-point-and-safety-stock).",
+      "followups": [
+        "What if a stockout meant a lost sale instead?",
+        "Does the order size affect the reorder point?",
+        "Is safety stock part of average inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00395.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Daily usage.** 12,000 ÷ 300 = 40 units.\n2. **Normal lead-time demand.** 40 × 6 = 240 units.\n3. **Levels to test.** Lead-time demand can be 240, 300, or 360, so test safety stock of 0, 60, and 120 units.\n4. **No safety stock.** Short 60 units 30% of the time and 120 units 10% of the time: 0.3 × 60 + 0.1 × 120 = 30 units per order. Annual cost: 30 × 10 orders × $5 = $1,500.\n5. **60 units.** Short 60 units 10% of the time: 0.1 × 60 = 6 units per order, and 6 × 10 × $5 = $300. Holding: 60 × $3 = $180. Total: $480.\n6. **120 units.** Never short. Holding: 120 × $3 = $360. Total: $360.\n7. **Pick the lowest and convert.** 120 units of safety stock, so the reorder point is 240 + 120 = 360 units.\n\nThe answer is 360 units.\n\nOn the exam, check whether the question asks for safety stock or the reorder point; a wrong choice is often the other one.",
+      "followups": [
+        "What if Kodiak placed 20 orders a year?",
+        "How do I find the expected shortage per order?",
+        "Would a $6 holding cost change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00395.mcq-explain-choices": 1,
+    "MCQ-BAR-00395.mcq-concept": 1,
+    "MCQ-BAR-00395.mcq-steps": 1
+  }
+}

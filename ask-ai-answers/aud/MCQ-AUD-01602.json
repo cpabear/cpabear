@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01602",
+  "hash": "79457e76606d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01602.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,850,000. Under FOB shipping point, control passes when the goods ship; under FOB destination, when they are delivered. Each sale belongs in the year control passed, whatever date Panda recorded it.\n\n**$4,755,000.** This removes Sale 2, which was recorded on December 29 but not delivered until January 2, and stops there. Sales 1 and 3 passed control in Year 1 but were recorded in January, so they must be added. A cutoff test looks at shipments on both sides of year-end because errors run both ways.\n\n**$4,790,000.** This uses the delivery date for every sale: it removes Sale 2 and adds Sale 3 but leaves out Sale 1. Sale 1 was shipped FOB shipping point on December 30, so control passed then, even though the goods arrived on January 3.\n\n**$4,850,000.** This is the answer: $4,800,000 + $60,000 + $35,000 - $45,000. Sales 1 and 3 are Year 1 revenue recorded late, and Sale 2 is Year 2 revenue recorded early.\n\n**$4,895,000.** This uses the shipping date for every sale: it adds Sales 1 and 3 but keeps Sale 2. Sale 2 was shipped FOB destination, so control did not pass until delivery on January 2.\n\n| Sale | Control passed | Recorded in | Adjustment |\n|---|---|---|---|\n| 1 | Dec. 30, at shipment (FOB shipping point) | Year 2 | +$60,000 |\n| 2 | Jan. 2, at delivery (FOB destination) | Year 1 | -$45,000 |\n| 3 | Dec. 30, at delivery (FOB destination) | Year 2 | +$35,000 |",
+      "followups": [
+        "How would these errors affect Year 1 receivables?",
+        "Why review credit memos recorded after year-end?",
+        "What if Sale 3 had been shipped FOB shipping point?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01602.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests sales cutoff: whether sales near year-end are recorded in the period in which they were earned. In plain English, a sale belongs to the year in which the customer got control of the goods, not the year in which someone happened to enter it.\n\nUnder ASC 606, revenue from selling goods is recognized when control passes to the customer. For shipped goods, that usually depends on the shipping terms: FOB shipping point transfers control at shipment, and FOB destination at delivery. The auditor examines shipping documents for the last few days before and the first few days after year-end and compares them with the dates and terms of the recorded sales.\n\nApplied to Panda: Sale 1 shipped FOB shipping point on December 30, so control passed in Year 1, but Panda recorded it in January. Sale 2 was shipped FOB destination and delivered on January 2, so it is Year 2 revenue that Panda recorded in December. Sale 3 was shipped FOB destination and delivered on December 30, so it is Year 1 revenue recorded in January. Corrected revenue is $4,800,000 + $60,000 - $45,000 + $35,000 = $4,850,000. Because the test covers both sides of year-end, it finds sales recorded too early and too late.\n\nSee [Cutoff](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#cutoff).",
+      "followups": [
+        "How can a consignment shipment slip past a cutoff test?",
+        "Which assertion does a sale recorded too late violate?",
+        "What if Sale 2 had been shipped FOB shipping point?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01602.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find when control passed for each sale.** FOB shipping point passes control at shipment; FOB destination at delivery.\n   - Sale 1: shipped December 30, FOB shipping point, so Year 1.\n   - Sale 2: delivered January 2, FOB destination, so Year 2.\n   - Sale 3: delivered December 30, FOB destination, so Year 1.\n2. **Compare with the date recorded.** Sale 1 (Year 1) was recorded in January, so Year 1 is understated. Sale 2 (Year 2) was recorded in December, so Year 1 is overstated. Sale 3 (Year 1) was recorded in January, so Year 1 is understated.\n3. **Add the Year 1 sales recorded late.** $4,800,000 + $60,000 + $35,000 = $4,895,000.\n4. **Remove the Year 2 sale recorded early.** $4,895,000 - $45,000 = $4,850,000.\n\nYear 1 revenue is $4,850,000. On the exam, list each sale's terms, the date control passed, and the date recorded, and adjust only where the years differ.",
+      "followups": [
+        "How would cost of goods sold change for these errors?",
+        "What is the effect on December 31 receivables?",
+        "How many days around year-end should the auditor test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01602.mcq-explain-choices": 1,
+    "MCQ-AUD-01602.mcq-concept": 1,
+    "MCQ-AUD-01602.mcq-steps": 1
+  }
+}

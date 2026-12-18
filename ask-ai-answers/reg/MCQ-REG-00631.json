@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00631",
+  "hash": "3e340c443f9a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00631.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,200. The $4,000 sent directly from Gil's IRA to his church is a qualified charitable distribution, so his taxable IRA distribution is $10,000 - $4,000 = $6,000. Provisional income is $20,000 + $6,000 + (50% × $20,000) = $36,000, above the $34,000 second base amount for a single filer, so the taxable amount is the lesser of 85% × $20,000 = $17,000 or 85% × ($36,000 - $34,000) + $4,500 = $6,200.\n\n**$5,500.** This applies the 50% formula: 50% × ($36,000 - $25,000) = $5,500. That formula applies only between the base amounts. Gil's provisional income of $36,000 is above $34,000, so the 85% formula applies.\n\n**$6,200.** This is the answer: $1,700 + $4,500 = $6,200, less than the $17,000 cap.\n\n**$9,600.** This is the draft's computation, which counts the $4,000 sent to the church as income. With a $10,000 taxable IRA distribution, provisional income is $20,000 + $10,000 + $10,000 = $40,000, giving 85% × $6,000 + $4,500 = $9,600. A QCD is excluded from gross income, so it is left out of provisional income too.\n\n**$17,000.** This is 85% × $20,000, the most that can ever be taxable. The taxable amount is the lesser of that cap or what the formula gives.\n\nThe QCD lowers Gil's AGI by $4,000 directly and by $9,600 - $6,200 = $3,400 more through the benefits.",
+      "followups": [
+        "What if Gil had kept the whole $10,000?",
+        "How is the QCD shown on Gil's return?",
+        "What if Gil had $3,000 of municipal bond interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00631.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two rules from the chapter: the qualified charitable distribution and the taxation of Social Security benefits. An item that changes AGI also changes provisional income, so one correction can move two lines.\n\nFirst, the QCD. Gil is 74, the money came from a traditional IRA, the custodian paid it directly, and the church is a public charity. So the $4,000 is excluded from gross income, and his taxable IRA distribution is $6,000, not the draft's $10,000.\n\nSecond, provisional income: AGI before the benefits, plus tax-exempt interest, plus half of the benefits. Because the QCD is excluded from gross income, it stays out of provisional income too.\n\n| Item | Draft | Corrected |\n|---|---:|---:|\n| Pension | $20,000 | $20,000 |\n| Taxable IRA distribution | 10,000 | 6,000 |\n| Half of the benefits | 10,000 | 10,000 |\n| Provisional income | $40,000 | $36,000 |\n| Taxable benefits | $9,600 | $6,200 |\n\nBoth figures are above the $34,000 second base amount, so the 85% formula applies: the lesser of 85% of the benefits ($17,000) or 85% of the excess over $34,000 plus $4,500. Corrected, that is 85% × $2,000 + $4,500 = $6,200.\n\nSo the QCD lowers AGI by $4,000 directly and by $3,400 more through the benefits, $7,400 in all. See [Qualified Charitable Distributions](/reg/taxation-of-individuals/how-to-review-form-1040#qualified-charitable-distributions).",
+      "followups": [
+        "Why is a QCD left out of provisional income?",
+        "Does the QCD count toward Gil's required minimum distribution?",
+        "What are the base amounts for a joint return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00631.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the transfer.** Gil is 74, the money came from his traditional IRA, the custodian paid the church directly, and the church is a public charity: a $4,000 QCD.\n2. **Correct the IRA distribution.** $10,000 - $4,000 = $6,000 taxable, since the IRA holds no basis.\n3. **Find AGI before the benefits.** Pension $20,000 + IRA $6,000 = $26,000. There is no tax-exempt interest and no adjustment.\n4. **Add half of the benefits.** 50% × $20,000 = $10,000, so provisional income is $26,000 + $10,000 = $36,000.\n5. **Place it against the base amounts.** For a single filer, $25,000 and $34,000. At $36,000, Gil is above the second, so use the 85% formula.\n6. **Apply the formula.** 85% × ($36,000 - $34,000) = $1,700. Add the smaller of 50% of the benefits ($10,000) or $4,500: $1,700 + $4,500 = $6,200.\n7. **Apply the cap.** 85% × $20,000 = $17,000. The lesser is $6,200.\n\nOn the exam, fix every income item before computing taxable benefits. An exclusion found earlier on the return, such as a QCD, changes provisional income too.",
+      "followups": [
+        "What if Gil had sent $6,000 to the church?",
+        "How much does the correction lower Gil's AGI?",
+        "What if Gil were married filing jointly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00631.mcq-explain-choices": 1,
+    "MCQ-REG-00631.mcq-concept": 1,
+    "MCQ-REG-00631.mcq-steps": 1
+  }
+}

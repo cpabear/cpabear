@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00996",
+  "hash": "3443c7ec5bfd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00996.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"In the notes to required supplementary information.\" The budgetary comparison schedule is RSI, and GASB 103 requires explanations of significant variances in both of its variance columns, original to final as well as final to actual, in the notes to RSI.\n\n**In the notes to the basic financial statements.** Those notes disclose significant violations of finance-related legal provisions. A legally authorized budget amendment is not a violation, and public safety spending stayed within the final appropriation, so nothing here belongs in them. Budget variances are explained with the schedule they come from.\n\n**In the auditor's report on the financial statements.** The auditor's report does not explain the government's results. The auditor applies limited procedures to RSI and does not express an opinion on it.\n\n**Nowhere, since only final-to-actual variances are explained.** GASB 103 requires explanations of significant variances in both variance columns. A $900,000 change in the budget during the year is exactly the kind of change readers need explained.\n\n**In the notes to required supplementary information.** This is the answer. The notes to RSI explain why the council raised the public safety appropriation: police overtime at a series of city events.",
+      "followups": [
+        "What would the notes to the basic statements disclose instead?",
+        "Does the original-to-final column ever show decreases?",
+        "What if spending had exceeded the final appropriation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00996.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where budget variances are explained under GASB 103.\n\nThe idea: an explanation lives with the schedule it explains. The budgetary comparison schedule is RSI, so its variances are explained in the notes to RSI. And because GASB 103 made both variance columns required, readers deserve to know why the budget changed during the year as much as why actual results missed the final budget.\n\nThe rule: significant variances in both columns, original to final and final to actual, are explained in the notes to RSI. The notes to the basic financial statements are for something else: significant violations of finance-related legal provisions, with the actions taken to address them.\n\n| Item | Where it goes |\n|---|---|\n| Significant original-to-final variance | Notes to RSI |\n| Significant final-to-actual variance | Notes to RSI |\n| Excess of expenditures over appropriations | Notes to RSI |\n| Significant violation of finance-related legal provisions | Notes to the basic financial statements, with actions taken |\n\nBear City's $900,000 amendment is a significant original-to-final variance. It was legally authorized and spending stayed within it, so there is no violation and nothing for the notes to the basic statements. That is why the answer is the notes to RSI. See [Presentation Under GASB 103](/bar/governmental-financial-statements/budgetary-comparison-reporting#presentation-under-gasb-103).",
+      "followups": [
+        "Is the schedule covered by the auditor's opinion?",
+        "How would a $900,000 overrun be disclosed instead?",
+        "Where does RSI sit in the annual report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00996.mcq-explain-choices": 1,
+    "MCQ-BAR-00996.mcq-concept": 1,
+    "MCQ-BAR-00996.mcq-remember": 1
+  }
+}

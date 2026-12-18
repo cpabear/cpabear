@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00974",
+  "hash": "24ec221f409d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00974.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Search the subledger and the GRNI list for the invoice.\" An invoice missing from one vendor's account is not necessarily unrecorded. It may have been posted to another vendor's account, or accrued as goods received not invoiced from the December 21 receiving report. Only if it is in neither place is it an unrecorded liability.\n\n**Record the invoice, since the vendor's statement lists it.** The invoice may already be recorded elsewhere. Recording it again would count the $4,800 liability twice and invite a duplicate payment.\n\n**Ask Sun Bear to remove the invoice from its statement.** Grizzly received the goods on December 21, so it owes for them. The vendor's statement is not wrong to list the invoice.\n\n**Treat the invoice as a timing difference on Sun Bear's side.** A vendor-side timing difference is something the vendor has not yet recorded, such as a payment in the mail or a debit memo it has not yet credited. Here the vendor has recorded the invoice, and the question is whether Grizzly has.\n\n**Search the subledger and the GRNI list for the invoice.** This is the answer. The search decides the fix:\n\n- Found in another vendor's account: move it to Sun Bear's account within the subledger, with no ledger entry.\n- Found in the GRNI accrual: replace the accrual with the payable.\n- Found nowhere: record it as a new liability.",
+      "followups": [
+        "What entry replaces a GRNI accrual with the payable?",
+        "Why is a misposted invoice not a ledger error?",
+        "What if Grizzly had received the goods in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00974.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a habit the chapter's payables exercise teaches: before calling any invoice unrecorded, search every place it could already be.\n\nA vendor statement reconciliation compares the vendor's records with one account in Grizzly's subledger. An invoice that shows on the vendor's side but not in that account looks unrecorded, but there are three possibilities, and each has a different fix:\n\n| Where the search finds it | What it is | Fix |\n|---|---|---|\n| Another vendor's account | Subledger posting error | Move it within the subledger, no ledger entry |\n| The GRNI accrual | Accrued before the invoice was entered | Replace the accrual with the payable |\n| Nowhere | Unrecorded liability | Record it |\n\nThe chapter's exercise shows why this matters. The staff called Sun Bear Packaging's invoice SB-5480 unrecorded and proposed recording it, but it was already in the account of Sun Bear Plastics, a different vendor. Recording it again would have double counted $4,200 and invited a duplicate payment. Here, Grizzly received the goods on December 21, so the receiving report may also have put them on the GRNI list.\n\nOnly after both searches come up empty is the $4,800 a new liability. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
+      "followups": [
+        "How does a GRNI list get built at year-end?",
+        "What happened with invoice SB-5480 in the exercise?",
+        "How would a duplicate payment be caught later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00974.mcq-explain-choices": 1,
+    "MCQ-FAR-00974.mcq-concept": 1,
+    "MCQ-FAR-00974.mcq-remember": 1
+  }
+}

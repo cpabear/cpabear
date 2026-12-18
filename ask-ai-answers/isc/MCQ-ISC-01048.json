@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01048",
+  "hash": "ea274ab7cd4b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01048.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"An air gap around the control system.\" Kingfisher wants no network connection at all, and the air gap is the only segmentation technique that cuts a system off completely.\n\n**A VLAN on the plant's existing network.** A VLAN separates traffic logically on the same physical network. The control system's traffic would be kept apart from other traffic by configuration, but it would still run over shared cables and switches, so a network connection would remain. The mistake is treating logical separation as physical separation.\n\n**An air gap around the control system.** An air gap is complete physical isolation from other networks, the technique used for highly sensitive industrial control systems. With no connection, no attack can reach the system over a network. The cost is the one Kingfisher has accepted: updates and data must be carried across by hand.\n\n**A DMZ between the control system and the internet.** A DMZ is a perimeter network between the internet and the internal network, for services the public must reach, such as web servers. The control system is not a public service, and a DMZ exists to connect what sits in it to the internet under firewall rules. The mistake is picking a familiar segmentation term rather than the one that fits.\n\n**Microsegmentation around each server.** Microsegmentation draws fine-grained boundaries around individual workloads, giving each its own security policy, and it is common in cloud environments. It limits what each server can talk to, but the servers stay on a network. The mistake is confusing finer segmentation with no connection at all.\n\n| Technique | Separation | Still connected? |\n|---|---|---|\n| VLAN | Logical, on shared hardware | Yes |\n| DMZ | Perimeter zone for public services | Yes |\n| Microsegmentation | Around each workload | Yes |\n| Air gap | Complete physical isolation | No |",
+      "followups": [
+        "What is lateral movement, and how does segmentation limit it?",
+        "When would a DMZ be the right choice?",
+        "Why is microsegmentation common in cloud environments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01048.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Segmentation is about containment. If an attacker gets into one part of a network, segmentation keeps them from moving freely to the rest, which is called lateral movement. This question tests the fact that segmentation techniques differ in how complete the separation is.\n\nThe rule: network segmentation divides a network into smaller zones, each with its own access rules. The four techniques run from partial to total:\n\n- **VLANs** separate traffic logically on the same physical network.\n- **A DMZ** is a perimeter network between the internet and the internal network for public-facing services.\n- **Microsegmentation** puts fine-grained boundaries around individual workloads, common in cloud environments.\n- **An air gap** is complete physical isolation from other networks.\n\nThe first three still connect the protected system to a network and control what may pass. Only the air gap removes the connection.\n\nApplied to Kingfisher: the furnace control system is a highly sensitive industrial control system, the classic case for an air gap, and Kingfisher has said it wants no network connection of any kind. That rules out every technique that works by filtering traffic. The trade-off is that nothing reaches the system except by hand, including software updates, which Kingfisher has accepted.\n\nThe chapter's section on [Segmentation and Isolation](/isc/security/mitigation#segmentation-and-isolation) compares the four techniques with an example of each.",
+      "followups": [
+        "Which technique fits a public-facing web server?",
+        "How did segmentation protect Kingfisher's finance systems from malware?",
+        "How does a VLAN differ from microsegmentation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01048.mcq-explain-choices": 1,
+    "MCQ-ISC-01048.mcq-concept": 1
+  }
+}

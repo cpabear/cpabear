@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00626",
+  "hash": "2ca8b75a6127",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00626.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39,000. Each step-up is expensed the way its asset is used: the inventory step-up with the goods sold, the building step-up over its remaining life, and the land and goodwill not at all.\n\n**$9,000.** This records a year's depreciation on the building step-up, $180,000 ÷ 20 = $9,000, but leaves out the inventory. Three-quarters of the stepped-up goods were sold in Year 1, so 75% × $40,000 = $30,000 of the step-up becomes cost of goods sold.\n\n**$39,000.** This is the answer: $30,000 of cost of goods sold on the inventory step-up plus $9,000 of depreciation on the building step-up.\n\n**$42,500.** This also depreciates the land step-up over 20 years: $70,000 ÷ 20 = $3,500, and $39,000 + $3,500 = $42,500. Land is not depreciated, so its step-up stays at $70,000 for as long as the group holds the land.\n\n**$49,000.** This expenses the whole $40,000 inventory step-up in Year 1, plus the $9,000. A quarter of the goods were still on hand at year-end, so $10,000 of the step-up stays in inventory until they are sold in Year 2.\n\nThe $120,000 of goodwill is there to distract. Grizzly is a public business entity, so it does not amortize goodwill, and the goodwill was not impaired.",
+      "followups": [
+        "What expense do these adjustments add in Year 2?",
+        "Why does the worksheet record the step-ups again each year?",
+        "How is a finite-lived intangible's fair value expensed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00626.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to fair value adjustments after the acquisition date.\n\nA stepped-up asset costs the group more than it cost the subsidiary, so as the asset is used up, the group has more expense. The subsidiary keeps its own books at its old carrying amounts unless it elects pushdown accounting, so the step-ups exist only in the consolidation worksheet. Each year the worksheet records them again and then records the expense they have caused.\n\nEach adjustment is expensed the way its asset is used:\n\n| Step-up | Expensed as | Year 1 expense |\n|---|---|---:|\n| Inventory, $40,000 | Cost of goods sold when the goods are sold | 75% × $40,000 = $30,000 |\n| Building, $180,000 | Depreciation over the 20-year remaining life | $180,000 ÷ 20 = $9,000 |\n| Land, $70,000 | Never depreciated | $0 |\n| Goodwill, $120,000 | Not amortized by a public business entity | $0 |\n| Total | | $39,000 |\n\nThe remaining $10,000 of the inventory step-up becomes cost of goods sold in Year 2, when the rest of the goods are sold, and the building's $9,000 continues each year over its remaining life. See [Fair Value Adjustments in Later Years](/far/special-topics-and-transactions/business-combinations#fair-value-adjustments-in-later-years).",
+      "followups": [
+        "How much building step-up remains after Year 2?",
+        "How does the worksheet handle prior years' depreciation in Year 2?",
+        "What journal entry records the Year 1 expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00626.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Inventory step-up.** Three-quarters of the goods were sold in Year 1: 75% × $40,000 = $30,000 to cost of goods sold. The other $10,000 waits for Year 2.\n2. **Building step-up.** Straight-line over the 20-year remaining life with no residual value: $180,000 ÷ 20 = $9,000 of depreciation.\n3. **Land step-up.** Land is not depreciated: $0.\n4. **Goodwill.** A public business entity does not amortize goodwill, and it was not impaired: $0.\n5. **Add.** $30,000 + $9,000 = $39,000.\n\nOn the exam, sort the step-ups before computing anything: those that are used up (inventory, buildings, equipment, finite-lived intangibles) and those that are not (land, goodwill, indefinite-lived intangibles).",
+      "followups": [
+        "What is the total Year 2 expense from these step-ups?",
+        "Why does the inventory step-up go to cost of goods sold?",
+        "What if all of the inventory had been sold in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00626.mcq-explain-choices": 1,
+    "MCQ-FAR-00626.mcq-concept": 1,
+    "MCQ-FAR-00626.mcq-steps": 1
+  }
+}

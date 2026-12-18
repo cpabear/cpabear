@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00987",
+  "hash": "5b4a9c20f65b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00987.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,650,000. The original budget is the first complete appropriated budget, which includes changes legally authorized before the fiscal year begins and appropriations that a law carries over automatically from prior years.\n\n**$20,000,000.** This is only the budget the council adopted in June. The $400,000 supplemental appropriation was approved before July 1, so it is part of the original budget, and so is the $250,000 carried over automatically by city law.\n\n**$20,400,000.** This adds the supplemental appropriation but leaves out the carryover: $20,000,000 + $400,000. Appropriations that a law rolls forward automatically from prior years, such as amounts for encumbrances outstanding at the end of the prior year, are included in the original budget.\n\n**$20,650,000.** This is the answer: $20,000,000 adopted + $400,000 approved before the year began + $250,000 carried over by law = $20,650,000.\n\n**$21,250,000.** This adds the $600,000 approved during the year: $20,650,000 + $600,000. That makes it the final budget. Changes made during the year appear in the final budget column and in the original-to-final variance column, which here shows a $600,000 increase.\n\nThe $21,100,000 of actual expenditures is there to distract. Actual spending is compared with the final budget in the final-to-actual column; it plays no part in the original budget.",
+      "followups": [
+        "What would the final-to-actual variance be here?",
+        "Why is the encumbrance carryover in the original budget?",
+        "What if the council approved more appropriations after year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00987.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB defines the original budget, which is not simply the budget as it stood on the first day of the year.\n\nThe idea: the original budget is meant to show what the legislative body authorized going into the year. So it captures everything that was in place when the year began, whether it came from the main budget vote, a later vote before the year started, or a law that carries money forward on its own. Anything authorized for the year after it starts goes to the final budget.\n\nThe rule: the original budget is the first complete appropriated budget. It includes reserves, transfers, allocations, supplemental appropriations, and other legally authorized changes made before the fiscal year begins, and appropriations that a law carries over automatically from prior years. The final budget adds all legally authorized changes applicable to the year, whenever they are made.\n\n| Appropriations | Original budget | Final budget |\n|---|---:|---:|\n| Adopted in June, Year 1 | $20,000,000 | $20,000,000 |\n| Supplemental appropriation before July 1 | 400,000 | 400,000 |\n| Automatic carryover for prior-year encumbrances | 250,000 | 250,000 |\n| Added during the year for public safety | | 600,000 |\n| Total | $20,650,000 | $21,250,000 |\n\nThe original-to-final variance column shows the $600,000 increase. That is why the answer is $20,650,000. See [Original and Final Budget Amounts](/bar/governmental-financial-statements/budgetary-comparison-reporting#original-and-final-budget-amounts).",
+      "followups": [
+        "What if the carryover needed a separate council vote?",
+        "What if the $400,000 had been approved in August, Year 1?",
+        "Where does Bear City explain the $600,000 change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00987.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recall the definition.** The original budget is the first complete appropriated budget, plus legally authorized changes made before the fiscal year begins and appropriations carried over automatically by law.\n2. **Start with the adopted budget.** $20,000,000, adopted in June, Year 1.\n3. **Add the change made before the year began.** The $400,000 supplemental appropriation was approved before July 1, Year 1: $20,000,000 + $400,000 = $20,400,000.\n4. **Add the automatic carryover.** City law carried forward $250,000 for prior-year encumbrances: $20,400,000 + $250,000 = $20,650,000.\n5. **Set aside what belongs elsewhere.** The $600,000 added during the year goes to the final budget, $20,650,000 + $600,000 = $21,250,000. The $21,100,000 of actual spending belongs in the actual column.\n\nThe answer is $20,650,000.\n\nOn the exam, sort each change by when it was authorized: before the year begins, or carried over by law, means original; during or after the year, if it applies to that year, means final.",
+      "followups": [
+        "Why isn't actual spending compared with the original budget?",
+        "Is a favorable expenditure variance under or over budget?",
+        "Would a mid-year transfer between functions change the original budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00987.mcq-explain-choices": 1,
+    "MCQ-BAR-00987.mcq-concept": 1,
+    "MCQ-BAR-00987.mcq-steps": 1
+  }
+}

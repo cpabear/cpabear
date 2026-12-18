@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00208",
+  "hash": "a22679e22b7d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00208.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is April 1, 2037. Sam, born in 1961, has an applicable age of 75, which he reaches in 2036, and his first RMD may wait until April 1 of the following year.\n\n**April 1, 2034.** This uses age 72, the applicable age before SECURE 2.0: Sam turns 72 in 2033, and April 1 of the next year is 2034. For someone born in 1960 or later, the applicable age is 75.\n\n**April 1, 2035.** This uses age 73, the applicable age for people born from 1951 through 1959: Sam turns 73 in 2034. Sam, born in 1961, has an applicable age of 75.\n\n**December 31, 2036.** This is the usual year-end deadline for an RMD, applied to the year Sam turns 75. The first RMD, for the year the owner reaches the applicable age, may wait until April 1 of the next year.\n\n**April 1, 2037.** This is the answer. Sam turns 75 in 2036, so his first RMD is for 2036, and he may delay it until April 1, 2037.\n\nIf he does delay, he must take two RMDs in 2037: the delayed one for 2036 and the one for 2037, due by December 31. He has retired, so no still-working delay applies, and his Roth IRA has no lifetime RMDs.",
+      "followups": [
+        "Is delaying the first RMD to April 2037 wise?",
+        "Does the still-working delay ever apply to an IRA?",
+        "When must Sam take RMDs from his Roth IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00208.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when required minimum distributions begin from a traditional IRA.\n\nIn plain English, a traditional IRA lets money grow tax-deferred for decades, but not forever. Once the owner reaches the \"applicable age,\" the account must start paying out each year so the deferred income is eventually taxed. SECURE 2.0 raised the age in steps, so the owner's birth year decides it, and the first year has a short grace period.\n\nThe rules from the chapter:\n\n| Born | Applicable age |\n|---|---|\n| 1951 through 1959 | 73 |\n| 1960 or later | 75 |\n\n- RMDs must begin by **April 1 of the year after** the owner reaches the applicable age.\n- Later RMDs are due by December 31 each year, so delaying the first one into April means two RMDs in that year.\n- The still-working delay covers only the current employer's plan, and Roth IRAs have no lifetime RMDs.\n\nSam was born in 1961, so his applicable age is 75. He turns 75 in 2036, so his first RMD is for 2036 and may wait until April 1, 2037. His 401(k) is now in a traditional IRA and he has retired, so no delay applies; his Roth IRA needs no RMDs at all. See [Traditional IRA](/tcp/personal-financial-planning/#traditional-ira).",
+      "followups": [
+        "What is the applicable age for someone born in 1955?",
+        "Do Roth 401(k) accounts require lifetime RMDs?",
+        "What if Sam still worked for Bear Co.?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00208.mcq-explain-choices": 1,
+    "MCQ-TCP-00208.mcq-concept": 1,
+    "MCQ-TCP-00208.mcq-remember": 1
+  }
+}

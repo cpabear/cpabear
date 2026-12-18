@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00358",
+  "hash": "d5598d3582fc",
+  "answers": [
+    {
+      "id": "MCQ-REG-00358.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. Software acquired with a business is a Section 197 intangible unless it is off-the-shelf software. The custom order-management system is amortized over 180 months from July, $90,000 ÷ 180 × 6 = $3,000, and the off-the-shelf software is depreciated over 36 months from July, $36,000 ÷ 36 × 6 = $6,000. In all, $3,000 + $6,000 = $9,000.\n\n**$4,200.** This amortizes both over 180 months: $126,000 ÷ 180 × 6 = $4,200. Off-the-shelf software is excluded from Section 197 even when it comes with the purchase of a business, so it keeps its 36-month period.\n\n**$9,000.** This is the answer. Each kind of software gets its own treatment, and both start in July, when Polar bought the business, so 2026 has 6 months.\n\n**$16,200.** This reverses the two treatments: the custom system over 36 months ($90,000 ÷ 36 × 6 = $15,000) and the off-the-shelf software over 180 months ($36,000 ÷ 180 × 6 = $1,200). Custom software acquired with a business is the Section 197 intangible; the off-the-shelf software is the one depreciated over 36 months.\n\n**$21,000.** This depreciates both over 36 months: $126,000 ÷ 36 × 6 = $21,000. Software acquired as part of buying a business, other than off-the-shelf software, is a Section 197 intangible.\n\nPolar's elections simply take bonus depreciation and Section 179 off the table, so each kind of software is recovered over its own period.",
+      "followups": [
+        "What if Polar had bought the custom system on its own?",
+        "Could the off-the-shelf licenses have taken bonus depreciation?",
+        "Where does each amount go on the forms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00358.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how software acquired in a business purchase splits into two treatments.\n\nThe deciding question is whether the software is off-the-shelf: readily available to the general public, licensed on a nonexclusive basis, and not substantially modified.\n\n- **Off-the-shelf software** is never a Section 197 intangible, even when it comes with a business. It is depreciated straight-line over 36 months from the month placed in service.\n- **Other software acquired as part of buying a business**, such as a system the seller built for its own use, is a Section 197 intangible, amortized over 180 months from the month acquired, like the goodwill that comes with it.\n\n| Polar's software | Treatment | 2026, July through December |\n|---|---|---:|\n| Order-management system the seller developed, $90,000 | Section 197, 180 months | $90,000 ÷ 180 × 6 = $3,000 |\n| Off-the-shelf office software licenses, $36,000 | 36-month straight-line | $36,000 ÷ 36 × 6 = $6,000 |\n| Total | | $9,000 |\n\nPolar elected out of bonus depreciation and made no Section 179 election, so neither first-year deduction changes the result. On the schedule, the $3,000 belongs with amortization and the $6,000 with depreciation. See [Computer Software](/reg/property-transactions/how-to-review-a-depreciation-schedule#computer-software).",
+      "followups": [
+        "Is software bought on its own ever a Section 197 intangible?",
+        "Can the off-the-shelf licenses be expensed under Section 179?",
+        "What if the purchase had closed in March?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00358.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the software.** The order-management system was developed by the seller and came with the business: a Section 197 intangible. The office software is off-the-shelf: excluded from Section 197 and depreciated over 36 months.\n2. **Count the months.** Both start in July: July through December = 6 months.\n3. **Amortize the custom system.** $90,000 ÷ 180 = $500 a month, × 6 = $3,000.\n4. **Depreciate the off-the-shelf software.** $36,000 ÷ 36 = $1,000 a month, × 6 = $6,000.\n5. **Add.** $3,000 + $6,000 = $9,000.\n\nThe answer is $9,000. On the exam, when software comes with a business, ask \"off-the-shelf?\" first. That one question decides between 36 and 180 months.",
+      "followups": [
+        "What would the 2027 deduction be for both kinds?",
+        "Would goodwill from the purchase be amortized the same way?",
+        "What if Polar had not elected out of bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00358.mcq-explain-choices": 1,
+    "MCQ-REG-00358.mcq-concept": 1,
+    "MCQ-REG-00358.mcq-steps": 1
+  }
+}

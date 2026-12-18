@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01033",
+  "hash": "83442ed31fcf",
+  "answers": [
+    {
+      "id": "MCQ-REG-01033.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the shares of stock held in a taxable brokerage account. Inherited property generally takes a basis equal to its fair market value at death, but income in respect of a decedent (IRD), income the decedent earned but had not yet reported, keeps the decedent's basis instead.\n\n**Shares of stock in a taxable account.** This is the answer. Stock is ordinary inherited property. It does not represent income her father earned and never reported, so its basis becomes its value at his death, stepped up if it rose and stepped down if it fell.\n\n**Traditional 401(k) balance.** This is IRD. Pre-tax contributions and the earnings on them were never taxed, so her father's basis in them is zero. Dana takes that basis and reports each withdrawal as ordinary income, just as he would have.\n\n**Unpaid year-end bonus.** This is IRD. Her father earned the bonus before he died but had not received it, so it was never in his income. Dana reports it as ordinary income when she collects it. A basis equal to its value would let earned income escape tax entirely.\n\n**Installment note from a sale of land.** This is IRD too. Her father had sold the land and was reporting the gain as he collected. Dana takes his basis in the note and reports the rest of the gain as she collects, with the same character it would have had for him.\n\nIf any of the IRD items also bore estate tax, Dana may deduct the estate tax attributable to it.",
+      "followups": [
+        "How is IRD taxed if it also bore estate tax?",
+        "What basis does inherited stock take after a decline?",
+        "Is inherited stock long-term if sold right away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01033.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests **income in respect of a decedent (IRD)** and why it is an exception to the fair market value rule. The idea: inherited property normally gets a fresh basis equal to its value at death, so appreciation that built up during the decedent's life is never taxed as income. That works for investment property, but not for income the decedent had already earned and never reported. If an unpaid bonus or a 401(k) balance got a basis equal to its value, that income would never be taxed by anyone.\n\nThe rule: IRD includes amounts the decedent earned or was entitled to but had not yet included in income, such as traditional IRA and 401(k) balances, unpaid wages, and installment sale receivables. The heir takes the decedent's basis, often zero for pre-tax retirement accounts, and reports the income as it is received, with the same character it would have had for the decedent. If the IRD also bore estate tax, the heir may deduct the estate tax attributable to it.\n\nApplied to Dana: the 401(k), the unpaid bonus, and the installment note all represent income her father earned but had not reported, so each keeps his basis, and Dana reports the income as she collects it. The stock is different: it is an investment, not unreported income, so it takes a basis equal to its value at his death.\n\nSee [Income in Respect of a Decedent](/reg/property-transactions/determination-of-basis#income-in-respect-of-a-decedent).",
+      "followups": [
+        "What deduction applies when IRD also bore estate tax?",
+        "What character does Dana's installment note income have?",
+        "How does a gift of stock differ from inheriting it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01033.mcq-explain-choices": 1,
+    "MCQ-REG-01033.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00710",
+  "hash": "426f1d714f90",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00710.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The fair value of a building written down for impairment.\" It is the only choice measured under ASC 820, and it is measured at fair value only when an impairment occurs, which makes it nonrecurring. For a nonrecurring measurement, Kodiak discloses the reason for the measurement.\n\n**The grant-date value of stock options awarded to employees.** Share-based payment awards are measured under their own standard, ASC 718, which is outside ASC 820, so the ASC 820 disclosures do not apply.\n\n**The net realizable value used to measure its inventory.** Net realizable value resembles fair value but is a different measure, outside ASC 820.\n\n**The fair value of equipment used to classify a lease.** Fair value used to classify or measure a lease follows ASC 842, which is also outside ASC 820, even though the standard calls it fair value.\n\n**The fair value of a building written down for impairment.** This is the answer. An impaired long-lived asset is written down to fair value measured under ASC 820, and only in the period of the impairment, so the measurement is nonrecurring. Besides the reason for the measurement, Kodiak discloses its level and, for a Level 2 or Level 3 measurement, the techniques and inputs used.",
+      "followups": [
+        "What other disclosures does the impaired building need?",
+        "What is an example of a recurring measurement?",
+        "How is a hedge fund interest at NAV classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00710.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: the scope of ASC 820 and the disclosures for a nonrecurring measurement.\n\n**Scope.** ASC 820 applies wherever another standard calls for fair value, with exceptions. Share-based payment awards (ASC 718) and lease classification and measurement (ASC 842) follow their own standards, and measurements such as net realizable value for inventory resemble fair value but are not fair value. So three of Kodiak's measurements never reach the ASC 820 disclosures at all.\n\n**Recurring or nonrecurring.** A recurring measurement is made every period, as for investments carried at fair value. A nonrecurring one happens only when circumstances call for it, such as an impaired long-lived asset written down to fair value.\n\n**Disclosures.** Every fair value measurement is disclosed with its level. Level 2 and Level 3 measurements add the techniques and inputs; Level 3 adds quantitative information about significant unobservable inputs; recurring Level 3 measurements at public entities add a reconciliation of balances; and a nonrecurring measurement adds the reason for the measurement.\n\nThe building is measured at fair value under ASC 820, and only because it was impaired, so it is the nonrecurring measurement, and Kodiak discloses why it was made. See [Disclosures](/far/special-topics-and-transactions/fair-value-measurement#disclosures).",
+      "followups": [
+        "Why isn't net realizable value a fair value?",
+        "Does a recurring Level 3 measurement need a reconciliation?",
+        "Is a goodwill impairment measurement nonrecurring too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00710.mcq-explain-choices": 1,
+    "MCQ-FAR-00710.mcq-concept": 1,
+    "MCQ-FAR-00710.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00226",
+  "hash": "1aedfc9c23a1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00226.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $115,000. Every misstatement above the $20,000 clearly trivial threshold is accumulated in full: $45,000 + $70,000 = $115,000.\n\n**$0.** This treats clearly trivial as another word for immaterial and accumulates only misstatements as large as performance materiality ($350,000) or overall materiality ($500,000). None of the four is that large, but that is not the test. The clearly trivial amount is much smaller than materiality, and everything above it is accumulated.\n\n**$75,000.** This treats the $20,000 threshold like a deductible: ($45,000 - $20,000) + ($70,000 - $20,000) = $25,000 + $50,000 = $75,000. The threshold only decides which misstatements are accumulated. One above it counts at its full amount.\n\n**$115,000.** This is the answer. The $45,000 and $70,000 misstatements exceed $20,000, so both are accumulated in full. At the end of the audit, Honeycomb evaluates the uncorrected misstatements against overall materiality of $500,000.\n\n**$138,000.** This adds all four: $8,000 + $15,000 + $45,000 + $70,000 = $138,000. The $8,000 and $15,000 misstatements are below the clearly trivial threshold, inconsequential even when added together, so they are not accumulated.\n\nPerformance materiality of $350,000 is used to design procedures, not to sort misstatements, so it plays no part in this answer.",
+      "followups": [
+        "What happens to the $115,000 at the end of the audit?",
+        "Could a misstatement under $20,000 ever be accumulated?",
+        "Is the clearly trivial amount documented too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00226.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the clearly trivial threshold, the smallest of the amounts the auditor sets. It is not another way of saying immaterial. It marks off misstatements so small that they would be inconsequential even added together, and everything above it is collected for evaluation.\n\nKodiak's three amounts, from largest to smallest, each have a different job:\n\n| Amount | Kodiak | Used for |\n|---|---:|---|\n| Overall materiality | $500,000 | Evaluating the total of uncorrected misstatements at the end |\n| Performance materiality | $350,000 | Designing procedures, with a cushion for undetected misstatements |\n| Clearly trivial threshold | $20,000 | Deciding which misstatements to accumulate |\n\nThe rule has two parts. A misstatement below the threshold is left out. A misstatement above it is accumulated in full, not just the part above the threshold, and evaluated with the others found during the audit.\n\nApplied here, the $8,000 and $15,000 misstatements fall below $20,000 and are left out. The $45,000 and $70,000 misstatements are accumulated, for a total of $45,000 + $70,000 = $115,000. Whatever of that remains uncorrected is evaluated at the end against overall materiality of $500,000.\n\nSo Honeycomb accumulates $115,000. See [Tolerable Misstatement](/aud/audit-planning-and-risk-assessment/materiality#tolerable-misstatement).",
+      "followups": [
+        "Why is clearly trivial not the same as immaterial?",
+        "How does tolerable misstatement differ from performance materiality?",
+        "Are corrected misstatements still accumulated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00226.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount that sorts misstatements.** Of the three amounts, the clearly trivial threshold, $20,000, decides what is accumulated. Overall materiality ($500,000) is for evaluating the total at the end, and performance materiality ($350,000) is for designing procedures.\n2. **Drop the misstatements below it.** $8,000 and $15,000 are below $20,000, so they are clearly trivial and are not accumulated.\n3. **Keep the rest at their full amounts.** $45,000 and $70,000 are above $20,000. Each is accumulated in full, with nothing subtracted for the threshold.\n4. **Add them.** $45,000 + $70,000 = $115,000.\n\nHoneycomb accumulates $115,000 and, at the end of the audit, evaluates the uncorrected misstatements against overall materiality of $500,000.\n\nOn the exam, when a stem gives three amounts, sort them by job before you calculate: one plans the work, one sorts the misstatements, and one judges the total.",
+      "followups": [
+        "Would a deliberate $8,000 misstatement be accumulated?",
+        "Why isn't performance materiality used to sort misstatements?",
+        "Where does tolerable misstatement fit in a sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00226.mcq-explain-choices": 1,
+    "MCQ-AUD-00226.mcq-concept": 1,
+    "MCQ-AUD-00226.mcq-steps": 1
+  }
+}

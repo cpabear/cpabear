@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00641",
+  "hash": "15ecafb1b2bf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00641.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 75. With misstatement expected, the denominator is tolerable misstatement less the expected misstatement times the expansion factor. A 5% risk of incorrect acceptance means 95% confidence, so the factors are 3.00 and 1.6: $200,000 - ($25,000 × 1.6) = $160,000, and $4,000,000 × 3.00 ÷ $160,000 = 75.\n\n**60.** This ignores the expected misstatement: $4,000,000 × 3.00 ÷ $200,000 = 60. That would be the right size if the auditor expected none. Expecting $25,000 calls for a larger sample, so that the upper misstatement limit can still come in at or below tolerable misstatement if the misstatements found are no larger than expected.\n\n**69.** This subtracts the $25,000 without the expansion factor: $4,000,000 × 3.00 ÷ $175,000 = 68.6, rounded up to 69. The expansion factor allows for the extra sampling risk the expected misstatements bring, so the $25,000 is first multiplied by 1.6.\n\n**75.** This is the answer. $25,000 × 1.6 = $40,000 is set aside, leaving $160,000 in the denominator. Then $4,000,000 × 3.00 = $12,000,000, and $12,000,000 ÷ $160,000 = 75. The sampling interval is $4,000,000 ÷ 75, about $53,333.\n\n**96.** This multiplies the expected misstatement by the reliability factor instead of the expansion factor: $25,000 × 3.00 = $75,000, leaving $125,000, and $12,000,000 ÷ $125,000 = 96. The reliability factor belongs only in the numerator.\n\nThe 90% factors, 2.31 and 1.5, are in the stem to distract. They would apply only at a 10% risk of incorrect acceptance.",
+      "followups": [
+        "Why is the reliability factor still the zero-misstatement one?",
+        "What if the misstatements found exceed the $25,000 expected?",
+        "How does the expansion factor change with confidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00641.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how expected misstatement changes a PPS sample. When the auditor expects to find some misstatement, the sample has to be large enough that, if the misstatements found are no larger than expected, the upper misstatement limit still comes in at or below tolerable misstatement. The AICPA's audit sampling guide does this by setting aside part of tolerable misstatement for the expected misstatement, enlarged by an expansion factor for the extra sampling risk those misstatements bring:\n\nSample size = Recorded balance × Reliability factor ÷ [Tolerable misstatement - (Expected misstatement × Expansion factor)]\n\nBoth factors depend on the confidence level, and the reliability factor is still the one for zero misstatements:\n\n| Confidence level | Reliability factor | Expansion factor |\n|---|---|---|\n| 95% | 3.00 | 1.6 |\n| 90% | 2.31 | 1.5 |\n\nSetting part of tolerable misstatement aside shrinks the denominator, which shrinks the interval and enlarges the sample.\n\nFor Polar Inc., a 5% risk of incorrect acceptance means 95% confidence. The amount set aside is $25,000 × 1.6 = $40,000, leaving $160,000, and the sample is $4,000,000 × 3.00 ÷ $160,000 = 75, compared with 60 had no misstatement been expected. The interval falls from about $66,667 to about $53,333. See [Sample Size When Misstatements Are Expected](/aud/audit-sampling/sampling-for-substantive-tests#sample-size-when-misstatements-are-expected).",
+      "followups": [
+        "Where do the expansion factors come from?",
+        "What if expected misstatement nearly equaled tolerable misstatement?",
+        "How does a smaller interval leave room for misstatements found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00641.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Convert the risk to confidence.** 100% - 5% = 95%.\n2. **Pick both factors at 95%.** Reliability factor 3.00, for zero misstatements; expansion factor 1.6.\n3. **Set aside room for the expected misstatement.** $25,000 × 1.6 = $40,000.\n4. **Find the denominator.** $200,000 - $40,000 = $160,000.\n5. **Compute the numerator.** $4,000,000 × 3.00 = $12,000,000.\n6. **Divide.** $12,000,000 ÷ $160,000 = 75.\n7. **Check the interval.** $4,000,000 ÷ 75 ≈ $53,333, smaller than the $66,667 interval with no misstatement expected, as it should be.\n\nThe auditor should use a sample of 75.\n\nOn the exam, the expansion factor touches only the expected misstatement, and the reliability factor touches only the recorded balance. Keep each in its place and the 69 and 96 traps fall away.",
+      "followups": [
+        "What would the sample be at 90% confidence?",
+        "How would $50,000 of expected misstatement change the size?",
+        "How does the smaller interval change basic precision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00641.mcq-explain-choices": 1,
+    "MCQ-AUD-00641.mcq-concept": 1,
+    "MCQ-AUD-00641.mcq-steps": 1
+  }
+}

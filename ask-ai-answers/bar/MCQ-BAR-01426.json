@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01426",
+  "hash": "de92c2d20308",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01426.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Cutting days of inventory frees a day of cost of goods sold for each day cut, the freed cash saves interest at the rate of the debt it repays, and the lever's own cost and tax come off before the effect on net income.\n\n**$15,000.** This is the answer. Cost of goods sold per day is $18,250,000 ÷ 365 = $50,000, so 15 days free $750,000. Repaying the bank line saves $750,000 × 8% = $60,000. Less the $40,000 of added costs, pretax income rises $20,000, and net income rises $20,000 × 75% = $15,000.\n\n**$20,000.** This is the gain before tax. Both the interest saved and the added ordering and freight costs change taxable income, so net income rises by only 75% of the $20,000.\n\n**$37,500.** This converts the 15 days at sales per day, $27,375,000 ÷ 365 = $75,000, freeing $1,125,000 and saving $90,000 of interest. Inventory is carried at cost, so a day of DIO is worth a day of cost of goods sold. The result, ($90,000 - $40,000) × 75% = $37,500, is too high.\n\n**$45,000.** This is the after-tax interest saving, $60,000 × 75%, with the $40,000 cost of ordering more often left out. Every lever has a price, and this one's price is the added ordering and freight.\n\nThe rate matters too: Kodiak has $4,000,000 drawn, more than enough to absorb the $750,000, so the freed cash is worth the line's 8%.",
+      "followups": [
+        "What if Kodiak had nothing drawn on its line?",
+        "How much would collecting 15 days faster save?",
+        "What other costs come with holding less inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01426.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a day of the cash conversion cycle is worth, and how to weigh the cash a lever frees against what the lever costs.\n\nThe idea: cutting the cycle releases cash, and released cash is worth the interest it saves or earns. But a day of inventory and a day of receivables are not worth the same amount. Inventory sits on the books at cost, so a day of DIO is worth a day of cost of goods sold. Receivables sit at selling price, so a day of DSO is worth a day of sales.\n\nThe rule: cash freed = days cut × the daily amount for that balance. The annual benefit is the cash freed × the rate on the debt repaid, or the rate earned on the investment. The net benefit is that amount less the lever's added costs, and less tax for the effect on net income.\n\nApplied to Kodiak: cost of goods sold per day is $18,250,000 ÷ 365 = $50,000, so cutting 15 days frees $750,000. Repaying the 8% bank line saves $60,000 a year. Ordering more often costs $40,000, so pretax income rises $20,000 and net income $15,000. The chapter warns that each lever has a price: holding less inventory means more frequent orders and more stockouts.\n\nSee [What Each Day Is Worth](/bar/business-analysis-prospective/working-capital-management#what-each-day-is-worth).",
+      "followups": [
+        "Why is a day of receivables worth a day of sales?",
+        "What does paying suppliers later cost a company?",
+        "How do I combine several levers into one cash figure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01426.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cost of goods sold per day.** $18,250,000 ÷ 365 = $50,000.\n2. **Cash freed.** 15 days × $50,000 = $750,000.\n3. **Interest saved.** Kodiak repays the 8% line: $750,000 × 8% = $60,000.\n4. **Subtract the lever's cost.** $60,000 - $40,000 = $20,000 before tax.\n5. **Apply tax.** $20,000 × (1 - 25%) = $15,000.\n\nNet income rises by $15,000. On the exam, check which daily figure goes with the balance you change, and finish with the lever's cost and tax.",
+      "followups": [
+        "What if Kodiak would invest the cash at 4% instead?",
+        "How many days must Kodiak cut to break even?",
+        "What would a 15-day cut in DSO free?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01426.mcq-explain-choices": 1,
+    "MCQ-BAR-01426.mcq-concept": 1,
+    "MCQ-BAR-01426.mcq-steps": 1
+  }
+}

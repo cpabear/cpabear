@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00040",
+  "hash": "481132da40ea",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00040.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,000. Each item follows its own measurement attribute: the securities add $10,000, the inventory write-down subtracts $4,000, the truck sale adds a $7,000 gain, and the land adds nothing.\n\n**$3,000.** This leaves the equity securities at cost: -$4,000 + $7,000. Equity securities with readily determinable fair values are measured under an exit price system, remeasured to fair value at each reporting date with the change in net income, so the $10,000 increase counts.\n\n**$13,000.** This is the answer: $10,000 - $4,000 + $7,000 = $13,000. The securities' $10,000 increase in fair value goes to net income, the inventory write-down to net realizable value reduces income by $4,000, and the truck sale produces a gain of $22,000 - $15,000 = $7,000.\n\n**$17,000.** This leaves out the inventory write-down: $10,000 + $7,000. An asset should not be reported above what is recoverable through use or sale, so FIFO inventory is written down to net realizable value, and the $4,000 reduces income.\n\n**$33,000.** This writes the land up to its appraised value: $13,000 + $20,000. Land stays at historical cost, an entry price system, so the $20,000 increase is not recognized.",
+      "followups": [
+        "What if the securities were AFS debt securities instead?",
+        "Why are equity securities remeasured but land is not?",
+        "Could the land ever be written down below cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00040.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the measurement systems in Chapter 6 reach income, along with the difference between revenue and a gain.\n\n- **Exit price system.** The item is remeasured to its current exit price at each reporting date. Equity securities with readily determinable fair values work this way, and the change goes to net income.\n- **Entry price system.** The item stays at cost, allocated over time where it is used up. Land stays at historical cost and is not written up when its value rises.\n- **The common premise.** An asset should not be reported above what is recoverable through use or sale. That is why FIFO inventory is written down to net realizable value even though it is otherwise carried at cost.\n- **Gains.** The delivery truck is equipment Polar used, so selling it produces a gain, reported net as the proceeds less the carrying amount.\n\n| Item | Treatment | Effect on pretax income |\n|---|---|---:|\n| Equity securities | Remeasured to fair value | +$10,000 |\n| FIFO inventory | Written down to net realizable value | -$4,000 |\n| Delivery truck | Gain: $22,000 - $15,000 | +$7,000 |\n| Land | Stays at cost | $0 |\n| Total | | +$13,000 |\n\nSee [Measurement](/far/introduction-and-conceptual-framework/conceptual-framework#measurement).",
+      "followups": [
+        "Why is the truck sale a gain rather than revenue?",
+        "How does the fair value hierarchy apply to the securities?",
+        "Which assets does GAAP measure at exit prices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00040.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Equity securities.** They have readily determinable fair values, so they are remeasured to fair value, with the change in net income: +$10,000.\n2. **Inventory.** FIFO inventory is carried at the lower of cost and net realizable value, so the write-down reduces income: -$4,000. Running total: $10,000 - $4,000 = $6,000.\n3. **Truck.** Gain = proceeds - carrying amount = $22,000 - $15,000 = $7,000. Running total: $6,000 + $7,000 = $13,000.\n4. **Land.** It stays at historical cost, so the $20,000 rise in appraised value is not recognized: $0.\n5. **Total.** $10,000 - $4,000 + $7,000 + $0 = $13,000.\n\nOn the exam, name each item's measurement attribute before touching its number. The appraisal on the land and the gross proceeds from the truck are amounts that never reach income as they stand.",
+      "followups": [
+        "What if the truck had sold for $12,000?",
+        "Why isn't the $22,000 counted as income?",
+        "How is the securities' fair value increase recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00040.mcq-explain-choices": 1,
+    "MCQ-FAR-00040.mcq-concept": 1,
+    "MCQ-FAR-00040.mcq-steps": 1
+  }
+}

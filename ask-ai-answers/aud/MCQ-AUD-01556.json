@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01556",
+  "hash": "23369d7a358a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01556.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 12% and 15%. When the group auditor makes reference, its report gives the size of the part audited by the referred-to auditor, here as percentages of the consolidated totals for the same items.\n\n**7.5%; 24%.** This crosses the items: $6,000,000 of assets divided by $80,000,000 of consolidated revenues gives 7.5%, and $12,000,000 of revenues divided by $50,000,000 of consolidated assets gives 24%. Each amount must be compared with the consolidated total of the same item.\n\n**12%; 15%.** This is the answer. Assets: $6,000,000 / $50,000,000 = 12%. Revenues: $12,000,000 / $80,000,000 = 15%.\n\n**13.6%; 17.6%.** This divides by the consolidated totals less the subsidiary's own amounts: $6,000,000 / $44,000,000 = 13.6% and $12,000,000 / $68,000,000 = 17.6%. The report states the subsidiary's share of the consolidated totals themselves.\n\n**88%; 85%.** These are the shares Birch & Burrow did not audit: 100% - 12% and 100% - 15%. The report describes the part the referred-to auditor audited.\n\nThe subsidiary's $1,500,000 of net income is not needed, since the report here states its share of total assets and total revenues. The opinion on that part of the group rests on Birch & Burrow's report.",
+      "followups": [
+        "When can the report name Birch & Burrow?",
+        "What conditions must be met before making reference?",
+        "Could the report give dollar amounts instead of percentages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01556.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an auditor's report says when the group auditor makes reference to a referred-to auditor.\n\nThe idea: making reference is the one way an auditor's report divides responsibility. Because the opinion on part of the group rests on another auditor's report, readers need to know how big that part is.\n\nThe rule: when the group auditor makes reference, the report says that part of the group was audited by another auditor and gives the size of that part, in dollar amounts or percentages. The referred-to auditor is named only with its permission and when its report is presented with the group auditor's report. Making reference is a choice, available only when conditions are met, such as an audit under GAAS or PCAOB standards with a report that is not restricted.\n\nApplied to Panda: the subsidiary's statements reflect $6,000,000 of the $50,000,000 consolidated total assets, or 12%, and $12,000,000 of the $80,000,000 consolidated total revenues, or 15%. The report states those percentages. Net income is not part of the measure here. Contrast a component auditor on the engagement team: the report would not mention it at all, and the group engagement partner would take full responsibility.\n\nSee [Two Ways to Work With Another Auditor](/aud/audit-evidence-and-procedures/using-the-work-of-others#two-ways-to-work-with-another-auditor).",
+      "followups": [
+        "Does making reference modify the opinion?",
+        "Must the group auditor evaluate Birch & Burrow's independence?",
+        "How would a component auditor be treated instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01556.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the measure.** The report gives the size of the part the referred-to auditor audited, here as percentages of consolidated total assets and consolidated total revenues.\n2. **Compute the asset share.** Subsidiary assets divided by consolidated total assets: $6,000,000 / $50,000,000 = 12%.\n3. **Compute the revenue share.** Subsidiary revenues divided by consolidated total revenues: $12,000,000 / $80,000,000 = 15%.\n4. **Set aside what the measure does not use.** The subsidiary's $1,500,000 of net income is not part of either percentage.\n5. **Check the direction.** The percentages describe the part Birch & Burrow audited, not the remaining 88% and 85% of the group.\n\nThe report states 12% and 15%, respectively. On the exam, match each numerator to the consolidated total of the same item before you divide.",
+      "followups": [
+        "What if the subsidiary's statements used IFRS?",
+        "When is Birch & Burrow named in the report?",
+        "What does the group auditor still evaluate about Birch & Burrow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01556.mcq-explain-choices": 1,
+    "MCQ-AUD-01556.mcq-concept": 1,
+    "MCQ-AUD-01556.mcq-steps": 1
+  }
+}

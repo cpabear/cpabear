@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00289",
+  "hash": "fddf4ddeaf5f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00289.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Use retained earnings first and borrow the rest.\" Under the pecking order theory, Cub spends its $5,000,000 of retained earnings first and borrows the other $2,000,000. New stock comes only as a last resort.\n\n**Use retained earnings first and borrow the rest.** This is the answer. Internal funds come first because using them sends no signal to investors. The $7,000,000 - $5,000,000 = $2,000,000 still needed comes next from debt, which signals much less than a stock issue.\n\n**Borrow the full $7,000,000 to maximize the tax shield.** Maximizing the interest tax shield is the logic of M&M with corporate taxes. Under the pecking order, Cub spends its own retained earnings before it borrows.\n\n**Issue $7,000,000 of new common stock to avoid more debt.** New common stock is the last resort, because investors read an issue as a sign that managers think the shares are overpriced, and the price tends to fall when an issue is announced.\n\n**Raise debt and new equity in its target proportions.** Financing toward a target mix is what the trade-off theory predicts. The pecking order theory holds that there is no target: a company's debt ratio is simply the result of how much outside money it has needed.\n\nThe managers' belief that the shares are fairly priced does not change the answer. Investors cannot see the park's projections, so they would still read a stock issue as a sign of overpricing. That gap in information is what drives the order.",
+      "followups": [
+        "Why does a stock issue signal overpricing?",
+        "When would Cub issue new stock under this theory?",
+        "Why do profitable companies often borrow the least?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00289.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the pecking order theory of financing.\n\nThe theory starts from information asymmetry: managers know more about the company's prospects than outside investors do. Investors know this too, so they read a new stock issue as a sign that managers think the shares are overpriced, and the stock price tends to fall when an issue is announced. Borrowing sends a much weaker signal, and spending retained earnings sends none.\n\nTo avoid that cost, companies finance new investment in an order of preference:\n\n1. Retained earnings\n2. Debt\n3. New common stock, only as a last resort\n\nThere is no target capital structure under this view. A company's debt ratio is the result of how much outside money it has needed in the past. That explains why the most profitable companies, which could most easily carry debt, often borrow the least: their own earnings pay for their investments.\n\n| | Trade-off theory | Pecking order theory |\n|---|---|---|\n| Driving force | Tax shield against costs of distress | Information asymmetry |\n| Target mix? | Yes | No |\n| How a company raises money | Moves toward its target mix | Internal funds, then debt, then new equity |\n\nFor Cub, $5,000,000 comes from retained earnings and the remaining $2,000,000 from borrowing. It would issue stock only if it could not borrow on acceptable terms. See [The Pecking Order Theory](/bar/business-analysis-prospective/capital-structure#the-pecking-order-theory).",
+      "followups": [
+        "What if Cub's retained earnings covered all $7,000,000?",
+        "Why does borrowing signal less than issuing stock?",
+        "What pattern does the trade-off theory struggle to explain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00289.mcq-explain-choices": 1,
+    "MCQ-BAR-00289.mcq-concept": 1,
+    "MCQ-BAR-00289.mcq-remember": 1
+  }
+}

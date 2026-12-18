@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01005",
+  "hash": "1adff212898c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01005.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Ada breached her duty of loyalty by taking an opportunity that belonged to Bear. Officers owe the corporation a duty of loyalty, which includes not taking for themselves business opportunities that belong to the corporation.\n\n**Duty of loyalty.** This is the answer. Ada learned of the building through her job, the building is exactly the kind of property Bear buys, Bear was looking in that neighborhood, and Bear had the cash. The opportunity was Bear's, and Ada took it for herself without telling Bear.\n\n**Duty of care.** The duty of care asks whether a manager acted with the care an ordinarily prudent person would use and made informed decisions for the entity. Ada did not make a careless decision on Bear's behalf; she put her own interest ahead of Bear's. That is a loyalty problem, not a care problem. The mistake is naming the wrong duty.\n\n**Business judgment rule.** The rule protects directors and officers who make decisions for the corporation in good faith, on an informed basis, and in the honest belief that the decision serves the corporation. It does not protect decisions tainted by a conflict of interest, and Ada's purchase served only Ada.\n\n**Her own savings.** Using her own money explains how she could buy the building, but it does not make the opportunity hers. The breach lies in taking what belonged to Bear, not in how she paid for it.\n\nThe profit she made on the resale does not decide whether she breached the duty; taking the opportunity does.",
+      "followups": [
+        "How does the duty of care differ from loyalty?",
+        "Would a director who took the opportunity face the same rule?",
+        "Do LLC managers owe the same duty of loyalty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01005.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the duty of loyalty, one of the fiduciary duties managers owe their business. The idea is simple: someone who runs a business for others must put the business first. When a manager's own interest and the business's interest collide, the manager may not quietly choose her own.\n\nThe rule: directors, officers, general partners, and LLC managers owe the entity duties of care, loyalty, and good faith. The **duty of loyalty** requires them to put the entity's interests first and to avoid self-dealing, conflicts of interest, and **taking business opportunities that belong to the entity**. The business judgment rule does not protect decisions tainted by a conflict of interest.\n\nApplied to Ada: as a vice president, she is an officer and owes Bear the duty of loyalty. She learned of the building through her work; buying and renovating apartment buildings is Bear's business; Bear was looking in that very neighborhood; and Bear had the cash. Every sign points to an opportunity that belonged to Bear. By buying it herself without telling Bear, she put her interest ahead of the corporation's. Paying with her own savings does not change that, and the business judgment rule gives her no shelter because she had a conflict of interest.\n\nThe chapter's table of duties and its discussion of the business judgment rule are in [Fiduciary Duties of Managers](/reg/business-law/business-structures#fiduciary-duties-of-managers).",
+      "followups": [
+        "What does the duty of good faith add?",
+        "When does the business judgment rule protect a director?",
+        "Can a director ever do business with her own corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01005.mcq-explain-choices": 1,
+    "MCQ-REG-01005.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00465",
+  "hash": "2fb2fca6640a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00465.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,900. The elevator counts as a medical expense to the extent its cost exceeds the increase in the home's value, $30,000 - $10,000 = $20,000. With $400 of upkeep and $3,000 of other expenses, the total is $23,400, and Hugo deducts the part above 7.5% of AGI: $23,400 - $7,500 = $15,900.\n\n**$0.** This treats the elevator as an ordinary home improvement, leaving $400 + $3,000 = $3,400, under the $7,500 floor. An improvement made mainly for medical care, on a doctor's advice, is a medical expense to the extent its cost exceeds the increase in the home's value.\n\n**$13,400.** This subtracts 10% of AGI, $10,000, the floor for personal casualty losses: $23,400 - $10,000 = $13,400. The floor for medical expenses is 7.5% of AGI.\n\n**$15,500.** This leaves out the $400 to operate and maintain the elevator: $23,000 - $7,500 = $15,500. The costs of operating and maintaining equipment installed for medical care are medical expenses too, even when none of its cost counted.\n\n**$15,900.** This is the answer: $20,000 + $400 + $3,000 = $23,400, the floor is $100,000 × 7.5% = $7,500, and $23,400 - $7,500 = $15,900.",
+      "followups": [
+        "What if the elevator added $30,000 to the home's value?",
+        "Do entrance ramps add to a home's value?",
+        "What if Hugo's AGI were $200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00465.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a home improvement made for medical care is treated.\n\nWhen a taxpayer installs equipment or makes an improvement mainly for medical care, such as an elevator for a patient with a heart condition, part of what he pays comes back to him as a more valuable home. So the cost counts as a medical expense only to the extent it exceeds the increase in the home's value. Two related points:\n\n- Improvements that make a home accessible to a person with a disability, such as entrance ramps, wider doorways, and grab bars, usually add no value, so their full cost counts.\n- The costs of operating and maintaining the equipment count in full, even when none of its cost did.\n\nThe result then goes into the regular medical computation: qualifying expenses, less 7.5% of AGI.\n\n| Item | Amount |\n|---|---:|\n| Elevator: $30,000 cost - $10,000 increase in value | $20,000 |\n| Operating and maintenance | 400 |\n| Other unreimbursed medical expenses | 3,000 |\n| Qualifying expenses | $23,400 |\n| Less: 7.5% × $100,000 | (7,500) |\n| Deduction | $15,900 |\n\nSee [Home Improvements and Travel for Medical Care](/reg/taxation-of-individuals/adjustments-and-deductions#home-improvements-and-travel-for-medical-care).",
+      "followups": [
+        "Does travel for medical care count as well?",
+        "How much lodging counts on a trip for medical care?",
+        "What if the appraiser found no increase in value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00465.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the elevator's medical portion.** Cost less the increase in the home's value: $30,000 - $10,000 = $20,000.\n2. **Add the upkeep.** Operating and maintenance costs count in full: $400.\n3. **Add the other medical expenses.** $3,000.\n4. **Total.** $20,000 + $400 + $3,000 = $23,400.\n5. **Compute the floor.** $100,000 × 7.5% = $7,500.\n6. **Subtract.** $23,400 - $7,500 = $15,900.\n\nThe answer is $15,900. On the exam, an appraisal figure in a medical question is a signal: subtract the increase in value from the cost, then treat the result like any other medical bill.",
+      "followups": [
+        "What if Hugo paid $1,000 for upkeep instead?",
+        "What if Hugo had $9,000 of other medical expenses?",
+        "Can Hugo deduct the elevator with the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00465.mcq-explain-choices": 1,
+    "MCQ-REG-00465.mcq-concept": 1,
+    "MCQ-REG-00465.mcq-steps": 1
+  }
+}

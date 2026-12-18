@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00991",
+  "hash": "2022b0c17ff8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00991.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,500; $5,500. The unrealized gain is $460,000 - $438,000 = $22,000. It is not taxed until the securities are sold, so Bear records a deferred tax liability of 25% × $22,000 = $5,500 and charges that tax to OCI along with the gain, leaving $22,000 - $5,500 = $16,500 in accumulated other comprehensive income.\n\n**$5,500; $16,500.** This reverses the two amounts. The deferred tax liability is the tax on the gain, 25% of $22,000, and AOCI is the 75% that remains.\n\n**$16,500; $5,500.** This is the answer. AOCI holds the gain net of tax, and the tax that will be owed when the gain is realized is a deferred tax liability until then.\n\n**$22,000; $0.** This reports the whole gain in AOCI and records no tax. The gain will be taxed when Bear sells the securities, so the tax on it is a deferred tax liability now, and OCI is reported net of tax.\n\n**$22,000; $5,500.** This records the deferred tax liability but leaves AOCI at the gross gain. The tax is charged to OCI along with the gain, so AOCI is net of tax.\n\nThese amounts match Bear's December 31, Year 2, balance sheet: AOCI of $16,500, and $5,500 of deferred taxes on unrealized gains in Note 5.",
+      "followups": [
+        "What happens to the deferred tax when the securities are sold?",
+        "How did Year 2's OCI change AOCI from Year 1?",
+        "Why aren't AFS gains taxed until the securities are sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00991.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an unrealized gain on available-for-sale debt securities reaches the balance sheet, and how its tax follows it.\n\nBear carries its AFS debt securities at fair value. The difference between fair value and amortized cost is an unrealized gain: it raises the asset, but it has not been realized in a sale, so it goes to other comprehensive income rather than net income and builds up in accumulated other comprehensive income (AOCI) in equity.\n\nThe tax follows the gain. The gain will be taxed when the securities are sold, so Bear owes nothing on it now but will later. That future tax is a deferred tax liability, and because the gain sits in OCI, the tax on it is charged to OCI too. AOCI therefore holds the gain net of tax.\n\n| Item | Amount |\n|---|---:|\n| Fair value | $460,000 |\n| Less amortized cost | (438,000) |\n| Unrealized gain | 22,000 |\n| Deferred tax liability: 25% × $22,000 | 5,500 |\n| AOCI, net of tax: $22,000 - $5,500 | 16,500 |\n\nSo Bear reports AOCI of $16,500 and a deferred tax liability of $5,500, the amounts on its balance sheet and in Note 5. The securities themselves appear at $460,000, with the $438,000 amortized cost in the caption. See [Selected Notes](/far/financial-statement-presentation/sample-financial-statements#selected-notes).",
+      "followups": [
+        "Why are these securities classified as noncurrent?",
+        "How does a reclassification adjustment change AOCI?",
+        "Where is the deferred tax liability reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00991.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the unrealized gain.** Fair value $460,000 - amortized cost $438,000 = $22,000.\n2. **Compute the tax on it.** 25% × $22,000 = $5,500. The gain is taxed only when the securities are sold, so this is a deferred tax liability.\n3. **Net the gain of tax for AOCI.** The tax is charged to OCI with the gain: $22,000 - $5,500 = $16,500, which is also $22,000 × 75%.\n4. **Answer in the order asked.** AOCI first, then the deferred tax liability: $16,500; $5,500.\n\nOn the exam, compute AOCI from the cumulative gain (fair value less amortized cost), not from one year's change, because AOCI is a running balance.",
+      "followups": [
+        "What if Bear's tax rate were 21%?",
+        "How would a sale of the securities affect AOCI?",
+        "What journal entry records the tax on the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00991.mcq-explain-choices": 1,
+    "MCQ-FAR-00991.mcq-concept": 1,
+    "MCQ-FAR-00991.mcq-steps": 1
+  }
+}

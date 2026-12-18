@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01031",
+  "hash": "3d9aa1f61462",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01031.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear Canada's payable to a Canadian supplier, in U.S. dollars. A transaction gain or loss arises only on a receivable or payable denominated in a currency other than the holder's functional currency. Where the customer or supplier is located does not matter.\n\n**Bear's payable in U.S. dollars.** Bear owes a fixed number of U.S. dollars, its own functional currency. Whatever happens to the Canadian dollar, Bear pays the same amount, so there is no gain or loss. The mistake is looking at where the supplier is instead of the currency of the invoice.\n\n**Bear Canada's receivable in Canadian dollars from a U.S. customer.** Bear Canada will collect a fixed number of Canadian dollars, its own functional currency. The customer in the United States bears the exchange risk. The mistake is again looking at the counterparty's location.\n\n**Bear Canada's payable in U.S. dollars.** This is the answer. The supplier is local, but the payable is denominated in U.S. dollars, a foreign currency to Bear Canada. Bear Canada remeasures it at the current rate and reports the change in net income.\n\n**Bear Canada's receivable from Bear in Canadian dollars.** Bear Canada is owed its own functional currency, so it has no exchange risk. The mistake is assuming the parent's currency, the U.S. dollar, is the one that matters for the subsidiary. Here the risk falls on Bear, which owes Canadian dollars and would have the transaction gain or loss on its payable.",
+      "followups": [
+        "Does Bear have a gain or loss on its payable?",
+        "Where are Bear Canada's transaction gains and losses reported?",
+        "Are transaction gains part of revenue or cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01031.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which balances produce foreign currency transaction gains and losses.\n\nThe idea: exchange risk comes from the currency a balance will be settled in, not from who the other party is or where it is located. If the amount is fixed in your own functional currency, a change in exchange rates cannot change what you will pay or receive.\n\nThe rule: a transaction gain or loss arises only on a receivable or payable denominated in a currency other than the entity's functional currency. The rule works the same way from any functional currency. A Canadian subsidiary whose functional currency is the Canadian dollar has transaction gains and losses on a payable in U.S. dollars, even though the U.S. dollar is its parent's currency. The gains and losses are reported in net income, within income from continuing operations.\n\nApplied to the four balances:\n\n- Bear's payable in U.S. dollars: Bear's own currency, so no gain or loss.\n- Bear Canada's receivable in Canadian dollars from a U.S. customer: its own currency, so no gain or loss.\n- Bear Canada's payable in U.S. dollars to a Canadian supplier: a foreign currency to Bear Canada, so it is remeasured and produces a gain or loss.\n- Bear Canada's receivable from Bear in Canadian dollars: its own currency, so no gain or loss for Bear Canada.\n\nSee [Which Transactions Produce Gains and Losses](/far/financial-statement-presentation/income-statement#which-transactions-produce-gains-and-losses).",
+      "followups": [
+        "What does \"denominated\" mean for a receivable or payable?",
+        "Is the aggregate transaction gain or loss disclosed?",
+        "Who bears the risk on an invoice in the seller's currency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01031.mcq-explain-choices": 1,
+    "MCQ-FAR-01031.mcq-concept": 1,
+    "MCQ-FAR-01031.mcq-remember": 1
+  }
+}

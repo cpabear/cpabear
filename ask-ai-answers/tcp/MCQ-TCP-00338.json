@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00338",
+  "hash": "1fbdca1fa041",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00338.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000; $40,000. Jordan's $40,000 contribution raises his stock basis but not AAA, so AAA covers only part of the distribution, and the next layer is a dividend.\n\n**$0; $15,000.** This adds the contribution to AAA, making it $10,000 + $20,000 + $40,000 = $70,000, which would cover the whole $60,000 tax-free and leave basis at $75,000 - $60,000 = $15,000. A contribution is not income, so it increases stock basis but not AAA.\n\n**$25,000; $15,000.** This gets the dividend right but reduces basis by the whole $60,000: $75,000 - $60,000 = $15,000. The $25,000 taxed as a dividend out of AE&P does not reduce stock basis.\n\n**$25,000; $40,000.** This is the answer. AAA is $10,000 + $20,000 = $30,000, so the first $30,000 is tax-free. The next $25,000 is a dividend that exhausts AE&P. The last $5,000 is a tax-free return of basis. Jordan's basis of $15,000 + $40,000 + $20,000 = $75,000 falls by the $30,000 from AAA and the $5,000 return of basis, to $40,000.\n\n**$30,000; $45,000.** This treats everything beyond AAA as a dividend, $60,000 - $30,000 = $30,000, with basis falling only by the $30,000 from AAA. AE&P is only $25,000, so the dividend stops there, and the last $5,000 comes out of basis tax-free.\n\nNone of the distribution is capital gain: after the AAA layer, Jordan still has $45,000 of basis, far more than the $5,000 that reaches it.",
+      "followups": [
+        "Why doesn't a contribution increase AAA?",
+        "What if Bear Co. elected to distribute AE&P first?",
+        "What is Bear Co.'s AAA at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00338.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why AAA and stock basis can differ, and how that difference creates a dividend even when the shareholder's basis is large.\n\nAAA measures income already taxed to the shareholders during the S years and not yet distributed. Stock basis measures everything the shareholder has invested and been taxed on. A contribution of cash is an investment, not income, so it raises basis but not AAA. It is one of three differences between the two accounts, along with tax-exempt income, which never enters AAA, and losses, which can push AAA below zero but stop basis at zero.\n\nThat matters because distributions from a corporation with AE&P come out of AAA first, then AE&P, then basis:\n\n| Layer | Available | From the $60,000 | Treatment |\n|---|---:|---:|---|\n| AAA ($10,000 + $20,000) | $30,000 | $30,000 | Tax-free; reduces basis |\n| AE&P | 25,000 | 25,000 | Dividend; basis unchanged |\n| Remaining basis | 45,000 | 5,000 | Tax-free; reduces basis |\n\nBasis is $15,000 + $40,000 + $20,000 = $75,000. The layers that reduce it total $30,000 + $5,000 = $35,000, so it ends at $40,000. The answer is $25,000; $40,000.\n\nThe lesson: contributing cash and taking it back out in the same year does not move it ahead of AE&P. See [What AAA Leaves Out](/tcp/entity-tax-compliance/s-corporations#what-aaa-leaves-out).",
+      "followups": [
+        "Would a property contribution increase AAA either?",
+        "What if Bear Co. also had $5,000 of tax-exempt interest?",
+        "How much AE&P is left after the distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00338.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Update AAA for income only.** $10,000 + $20,000 = $30,000. The $40,000 contribution does not enter AAA.\n2. **Update stock basis for the contribution and the income.** $15,000 + $40,000 + $20,000 = $75,000.\n3. **Take the first layer from AAA.** $30,000 is tax-free. Basis: $75,000 - $30,000 = $45,000. Left to distribute: $60,000 - $30,000 = $30,000.\n4. **Take the next layer from AE&P.** Only $25,000 of AE&P exists, so $25,000 is a dividend, and basis stays at $45,000. Left: $30,000 - $25,000 = $5,000.\n5. **Return basis with the rest.** $5,000 is tax-free and reduces basis to $45,000 - $5,000 = $40,000.\n6. **Answer in the order asked.** Dividend, then ending basis: $25,000; $40,000.\n\nCap each layer at what is in it. The dividend layer can never be larger than AE&P, however much of the distribution is left.",
+      "followups": [
+        "What if Bear Co. had distributed $120,000 instead?",
+        "How would the answer change without the contribution?",
+        "Is any of the distribution taxable as capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00338.mcq-explain-choices": 1,
+    "MCQ-TCP-00338.mcq-concept": 1,
+    "MCQ-TCP-00338.mcq-steps": 1
+  }
+}

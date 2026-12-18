@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01728",
+  "hash": "b6ae937342ad",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01728.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $64,500,000. Net capital assets roll forward from the beginning balance: add the year's acquisitions, including the right-to-use lease asset, and subtract disposals and depreciation and amortization. Commitments are described but not added.\n\n**$63,000,000.** This leaves out the $1,500,000 right-to-use lease asset: $60,000,000 + $6,500,000 - $500,000 - $3,000,000 = $63,000,000. A lessee's lease asset is an intangible capital asset, and MD&A's capital asset activity includes intangible right-to-use assets.\n\n**$64,500,000.** This is the answer: $60,000,000 + $6,500,000 + $1,500,000 - $500,000 - $3,000,000 = $64,500,000.\n\n**$65,000,000.** This forgets the equipment sold. A disposal removes the asset's carrying amount from capital assets. Leaving it in gives $60,000,000 + $6,500,000 + $1,500,000 - $3,000,000 = $65,000,000, as if the county still owned the equipment.\n\n**$68,500,000.** This adds the $4,000,000 of construction commitments. The commitments are for work not yet performed, so there is no asset yet. MD&A describes significant commitments to acquire capital assets in its narrative, but they do not belong in the balance.\n\n| Item | Amount |\n|---|---:|\n| Beginning balance, net | $60,000,000 |\n| Buildings and infrastructure acquired | 6,500,000 |\n| Right-to-use lease asset | 1,500,000 |\n| Equipment sold, carrying amount | (500,000) |\n| Depreciation and amortization | (3,000,000) |\n| Ending balance, net | $64,500,000 |",
+      "followups": [
+        "How should the section describe the construction commitments?",
+        "What long-term financing activity belongs in this section?",
+        "Can MD&A just refer readers to the capital asset note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01728.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the capital asset part of MD&A's section on significant capital asset and long-term financing activity. The idea: readers want to know what the government built, bought, and gave up during the year, and how its stock of capital assets changed as a result.\n\nThe rule, under GASB 103: this section describes the year's significant capital asset activity, which includes additions, disposals, and changes in commitments to acquire capital assets, including intangible right-to-use assets. It also covers significant long-term financing activity, such as new debt, leases, PPPs, and SBITAs, changes in credit ratings, and changes in debt limits. The section may summarize the capital asset and long-term liability notes and refer readers to them for detail.\n\nApplied to Grizzly County, the summary rolls the balance forward. The $6,500,000 of buildings and infrastructure and the $1,500,000 lease asset are additions, because a lessee's right-to-use asset is an intangible capital asset. The equipment sold removes its $500,000 carrying amount, and depreciation and amortization reduce the balance by $3,000,000. That leaves $64,500,000. The $4,000,000 of construction commitments is for work not yet performed, so the narrative mentions it, but it does not change the balance.\n\nThe chapter's section [Section 4: Significant Capital Asset and Long-Term Financing Activity](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-4-significant-capital-asset-and-long-term-financing-activity) shows Panda City's rollforwards of capital assets and long-term liabilities.",
+      "followups": [
+        "Where does a credit rating downgrade go in MD&A?",
+        "How is the long-term liabilities rollforward presented?",
+        "Does the new lease also belong in long-term financing activity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01728.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** Capital assets, net: $60,000,000.\n2. **Add the year's acquisitions.** Buildings and infrastructure of $6,500,000 and the right-to-use lease asset of $1,500,000, an intangible capital asset: $60,000,000 + $6,500,000 + $1,500,000 = $68,000,000.\n3. **Subtract disposals at carrying amount.** The equipment sold had a carrying amount of $500,000: $68,000,000 - $500,000 = $67,500,000.\n4. **Subtract depreciation and amortization.** $67,500,000 - $3,000,000 = $64,500,000.\n5. **Leave out the commitments.** The $4,000,000 of construction commitments is for work not yet done. MD&A describes it, but it is not an asset.\n\nCapital assets, net, at the end of Year 2 are $64,500,000. On the exam, write the rollforward as beginning balance plus additions minus disposals minus depreciation, and ask of each extra item whether it is an asset yet.",
+      "followups": [
+        "What if the sale proceeds were given instead?",
+        "How would the long-term liabilities rollforward look?",
+        "Is a subscription asset under a SBITA a capital asset too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01728.mcq-explain-choices": 1,
+    "MCQ-BAR-01728.mcq-concept": 1,
+    "MCQ-BAR-01728.mcq-steps": 1
+  }
+}

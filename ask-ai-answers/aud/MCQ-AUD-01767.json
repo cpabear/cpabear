@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01767",
+  "hash": "37d3b18381d1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01767.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to express an adverse opinion that describes the weakness management left out. A material weakness at year-end makes ICFR ineffective whatever management says, and when management's assessment omits the weakness, the auditor's report says so and describes it.\n\n**Express an unqualified opinion, since management concluded that ICFR is effective.** Under AS 2201 the auditor opines on the effectiveness of ICFR directly, not on management's assessment of it. The auditor found a material weakness at December 31, Year 2, so ICFR was not effective. Management's disagreement does not change that, and management itself may not conclude that ICFR is effective when a material weakness exists.\n\n**Express a qualified opinion that excepts the warranty liability controls.** There is no qualified opinion on ICFR. ICFR is either effective or it is not, and a single material weakness means it is not. This mistake borrows the qualified opinion from reporting on financial statements.\n\n**Express an adverse opinion that describes the weakness management left out.** A material weakness calls for an adverse opinion. The adverse report includes the definition of a material weakness, states that one or more have been identified, and identifies them as described in management's assessment. Because Grizzly's assessment does not include the warranty weakness, the report says so and describes it.\n\n**Disclaim an opinion, since management's report on ICFR is not complete.** A disclaimer, or withdrawal, responds to a restriction on the scope of the engagement. Nothing restricted Grizzly's audit: the auditor had the evidence it needed and used it to find the weakness. Management's omission leads to a report that points it out, not to a refusal to give an opinion.\n\n| Situation | Opinion on ICFR |\n|---|---|\n| No material weakness | Unqualified |\n| One or more material weaknesses | Adverse |\n| Restriction on the scope of the engagement | Disclaimer, or withdrawal |",
+      "followups": [
+        "What must management's report on ICFR include?",
+        "How must the auditor communicate this material weakness?",
+        "What if management had described the weakness itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01767.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the forms of the opinion on ICFR and what an adverse report must contain.\n\nThe idea: the auditor's opinion on ICFR is its own conclusion about the controls, not a review of what management says about them. If the controls had a material weakness at year-end, the opinion is adverse, and readers learn about the weakness even if management's report is silent.\n\nThe rule: the opinion on ICFR has only three forms. It is unqualified when no material weakness exists, adverse when one or more material weaknesses exist, and a disclaimer, or withdrawal, when the scope of the engagement is restricted. There is no qualified opinion. When the opinion is adverse, the report includes the definition of a material weakness, states that one or more material weaknesses have been identified, and identifies them as described in management's assessment. If management's assessment does not include a material weakness the auditor found, the report says so and describes it.\n\nApplied to Grizzly: the warranty liability weakness existed at December 31, Year 2, and nothing restricted the scope, so the opinion is adverse. Management's report calls ICFR effective and leaves the weakness out, so the auditor's report states that the weakness is not in management's assessment and describes it.\n\nThe chapter's section [The Opinion on Internal Control](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#the-opinion-on-internal-control) has the table of opinions.",
+      "followups": [
+        "When does a scope restriction lead to a disclaimer?",
+        "Can significant deficiencies alone cause an adverse opinion?",
+        "Does an adverse ICFR opinion change the financial statement opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01767.mcq-explain-choices": 1,
+    "MCQ-AUD-01767.mcq-concept": 1
+  }
+}

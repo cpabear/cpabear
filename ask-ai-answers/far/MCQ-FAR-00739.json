@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00739",
+  "hash": "fcfb43f06126",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00739.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000: $500,000 of contributions, $30,000 of investment return, and $90,000 released from restrictions, less $540,000 of expenses.\n\n**($20,000).** This also subtracts the $100,000 board designation: $80,000 - $100,000. A designation earmarks net assets within the without donor restrictions class. It is not an expense and does not move anything to the other class.\n\n**($10,000).** This leaves out the $90,000 released from restrictions: $80,000 - $90,000. The lecture series costs are in program services, in the without donor restrictions column with every other expense, so the release must be added there to cover them.\n\n**$80,000.** This is the answer. $500,000 + $30,000 + $90,000 = $620,000 of revenues and releases, less expenses of $420,000 + $80,000 + $40,000 = $540,000: $620,000 - $540,000 = $80,000.\n\n**$100,000.** This adds the $20,000 endowment gain: $80,000 + $20,000. Unappropriated return on a donor-restricted endowment stays in net assets with donor restrictions.\n\nThe $150,000 of contributions restricted to the lecture series also belongs in the other column. Net assets with donor restrictions change by $150,000 + $20,000 - $90,000 = $80,000, so total net assets increase by $160,000.",
+      "followups": [
+        "How does the release appear in each column?",
+        "Why doesn't the board designation change net assets?",
+        "What if the endowment gain had been appropriated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00739.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how the statement of activities builds the change in net assets without donor restrictions. The pattern that makes NFP statements work: every expense sits in the without donor restrictions column, and releases move restricted resources into that column to pay for the restricted spending.\n\n| | Without donor restrictions | With donor restrictions |\n|---|---:|---:|\n| Contributions | $500,000 | $150,000 |\n| Investment return | 30,000 | 20,000 |\n| Net assets released from restrictions | 90,000 | (90,000) |\n| Program services | (420,000) | |\n| Management and general | (80,000) | |\n| Fundraising | (40,000) | |\n| Change in net assets | $80,000 | $80,000 |\n\nThree points decide the answer:\n\n- **The release is added.** The $90,000 of lecture series costs is in program services, in the without donor restrictions column. Spending the gifts for the donors' purpose satisfies that much of the restriction, and the release brings $90,000 across to cover the costs.\n- **The endowment gain stays restricted.** Return on a donor-restricted endowment remains with donor restrictions until it is appropriated for spending.\n- **The board designation is not a transaction.** Earmarking $100,000 for a building keeps it in the without donor restrictions class. Only donors create restrictions.\n\nTotal net assets increase by $80,000 + $80,000 = $160,000. See [Putting It Together: Statement of Activities](/far/specialized-reporting/not-for-profit-accounting#putting-it-together-statement-of-activities).",
+      "followups": [
+        "Where is the board designation shown, if anywhere?",
+        "What if the lecture series ran next year instead?",
+        "Would the release change total net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00739.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **List revenues without donor restrictions.** Contributions, $500,000, and investment return on unrestricted investments, $30,000.\n2. **Add the release.** The $90,000 of lecture series costs paid from the restricted gifts satisfied that much restriction: +$90,000.\n3. **Total the additions.** $500,000 + $30,000 + $90,000 = $620,000.\n4. **Subtract all expenses.** $420,000 + $80,000 + $40,000 = $540,000. The lecture series costs are already in the $420,000 of program services, so they are not subtracted again.\n5. **Compute the change.** $620,000 - $540,000 = $80,000.\n6. **Leave out the other items.** The $150,000 of restricted contributions and the $20,000 unappropriated endowment gain belong to net assets with donor restrictions. The $100,000 board designation moves nothing.\n\nChange in net assets without donor restrictions: $80,000.\n\nOn the exam, check every restricted item for a release. Restricted money spent this year shows up twice in the without donor restrictions column: as an expense, and as a release that covers it.",
+      "followups": [
+        "What if only $60,000 of lecture series costs were paid?",
+        "What is the change in net assets with donor restrictions?",
+        "Would an underwater endowment loss change this answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00739.mcq-explain-choices": 2,
+    "MCQ-FAR-00739.mcq-concept": 2,
+    "MCQ-FAR-00739.mcq-steps": 2
+  }
+}

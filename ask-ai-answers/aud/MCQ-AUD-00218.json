@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00218",
+  "hash": "445b15c9766c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00218.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is equipment overstated, because an impairment is unrecorded. Expecting to dispose of an asset well before the end of its useful life is an indicator that its carrying amount may not be recoverable. Equipment carried at $4,000,000 that the board has decided to sell for scrap is likely impaired, so it must be tested for impairment at December 31, Year 2.\n\n**Equipment overstated, because an impairment is unrecorded.** This is the answer. The board approved the plan in December, Year 2, so the condition existed at the balance sheet date. Scrap value is likely far below the $4,000,000 carrying amount, and if Polar has not written the equipment down, it is overstated.\n\n**Equipment understated, because depreciation has been too high.** This gets the direction wrong. A plan to scrap the equipment early shortens its useful life and points to an impairment, both of which lower the carrying amount. Nothing in the facts suggests past depreciation was excessive.\n\n**No risk for Year 2, since the plant does not close until Year 3.** The plan was approved in Year 2, and the conditions that point to impairment existed at December 31, Year 2. The closing date does not postpone the risk; the decision is what matters.\n\n**Revenue overstated, since the plant's sales will stop next year.** Sales the plant made in Year 2 really occurred. Lower future sales are a business risk, not a misstatement of Year 2 revenue.\n\nThe fact that management had not mentioned the plan is not a distraction. It shows why the auditor reads the minutes: they can reveal decisions that inquiry alone would miss, and the silence is something the auditor should follow up on.",
+      "followups": [
+        "Why did reading the minutes matter if management was asked?",
+        "What else might board minutes reveal for the audit?",
+        "Is the closure a business risk, a misstatement risk, or both?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00218.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: board minutes as a source of information, and business risks that reach the statements immediately.\n\n**The source.** Board minutes are the primary record of what the board discussed and approved. They can reveal plans management has not mentioned in the auditor's inquiries, which is exactly what happened here.\n\n**The business risk.** Business risks come from the entity's objectives and strategies. Many never reach the statements, and some reach them only in later years, but some have an immediate effect. The auditor concentrates on those that could lead to a material misstatement now.\n\nA decision to close the East plant in March, Year 3, and sell its equipment for scrap has an immediate effect. Disposing of assets well before the end of their useful lives is an indicator that their carrying amount may not be recoverable. The equipment is carried at $4,000,000, and it is headed for scrap, so the auditor expects its recoverable value to be far lower. That calls for an impairment test at December 31, Year 2, and raises the risk that the equipment is overstated.\n\nThe timing works like this:\n\n| Date | Event | Effect on the Year 2 statements |\n|---|---|---|\n| December, Year 2 | Board approves the closure | The impairment indicator exists at year-end |\n| March, Year 3 | Plant closes | Does not postpone the Year 2 risk |\n\nThe plant's Year 2 sales really happened, so revenue is not the risk, and nothing suggests depreciation was too high. See [Business Risks and Risks of Material Misstatement](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#business-risks-and-risks-of-material-misstatement).",
+      "followups": [
+        "What other sources might reveal plans management didn't mention?",
+        "How do strategic decisions like closures create business risks?",
+        "Which business risks only reach later years' statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00218.mcq-explain-choices": 1,
+    "MCQ-AUD-00218.mcq-concept": 1,
+    "MCQ-AUD-00218.mcq-remember": 1
+  }
+}

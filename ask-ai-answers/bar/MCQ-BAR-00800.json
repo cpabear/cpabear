@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00800",
+  "hash": "6e5e7bb6b95b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00800.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Separately for both years.\" Training meets the revenue test in Year 2, and a segment that becomes reportable through the quantitative tests is shown separately in the prior-period comparatives too, unless restating is impracticable.\n\n**In all other for both years.** This tests only Training's external revenue: $1,300,000 - $300,000 = $1,000,000, below the $1,200,000 threshold. The revenue test includes intersegment sales, so Training's full $1,300,000 is compared with 10% × $12,000,000 = $1,200,000, and it passes.\n\n**Separately for both years.** This is the answer. Training is reportable in Year 2 because $1,300,000 is at least $1,200,000; meeting one test is enough, so its profit and assets falling short does not matter. Because it became reportable through the quantitative tests, Polar restates the Year 1 comparative data to show Training separately, which is practicable since the data are available at little cost.\n\n**Separately for both years, only if management elects to.** Training meets the revenue test, so reporting it is required, not elective. Management's option to report a segment separately because the information would be useful applies to segments that meet none of the tests.\n\n**Separately for Year 2, and in all other for Year 1.** This leaves the comparative year as originally reported. When a segment becomes reportable because of the quantitative tests, prior-period data are restated to show it separately, even though it met no test in that period, unless that is impracticable.",
+      "followups": [
+        "What if restating Year 1 had been impracticable?",
+        "What if Training had fallen below the tests in Year 3?",
+        "Does the 75% test use Training's $1,300,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00800.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how the revenue test counts intersegment sales, and what happens to prior years when a segment newly becomes reportable.\n\n**The revenue test.** A segment is reportable if its revenue, including intersegment sales, is at least 10% of the combined revenue of all operating segments, also including intersegment sales. Both sides count the same sales, so the comparison is consistent. Training's $1,300,000, of which $300,000 is intersegment, is compared with 10% × $12,000,000 = $1,200,000, and it passes. One test is enough, so its profit and assets do not matter.\n\n**Newly reportable segments.** The tests are applied every year, so segments move. ASC 280 keeps the years presented comparable:\n\n| Change | Treatment |\n|---|---|\n| A segment newly meets a threshold | Restate the prior-period comparatives to show it separately, unless impracticable |\n| A reportable segment drops below the thresholds | Keep it separate if it was reportable last period and management judges it of continuing significance |\n\nTraining is in the first row. It met no test in Year 1, but showing it in all other for Year 1 and separately for Year 2 would leave readers unable to compare the two years. The data are available at little cost, so restating is practicable.\n\nSo Polar shows Training separately for Year 2 and restates Year 1 to match, which is why the answer is \"Separately for both years.\" See [Changes in Reportable Segments](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#changes-in-reportable-segments).",
+      "followups": [
+        "When is restating prior data impracticable?",
+        "How does a reorganization differ from a newly reportable segment?",
+        "Which test uses external revenue only?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00800.mcq-explain-choices": 1,
+    "MCQ-BAR-00800.mcq-concept": 1,
+    "MCQ-BAR-00800.mcq-remember": 1
+  }
+}

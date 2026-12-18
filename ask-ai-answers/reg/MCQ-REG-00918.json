@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00918",
+  "hash": "ba39af1a4eee",
+  "answers": [
+    {
+      "id": "MCQ-REG-00918.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The PCAOB, which oversees registered public company auditors.\" Each regulator has its own reach, and the auditing standards and inspections for public company audits belong to the PCAOB.\n\n**The AICPA, through peer review.** The AICPA sets professional standards and oversees the peer review programs most boards rely on, and its Code binds its voluntary members. But public company audits answer to a different body: their standards and inspections come from the PCAOB, not from AICPA peer review.\n\n**The PCAOB.** This is the answer. The PCAOB covers firms registered to audit public companies, and its authority includes the auditing standards for those audits, inspections, and sanctions. Kodiak is registered and audits two public companies, so the PCAOB sets the standards for that work and inspects it.\n\n**The SEC, under Rule 102(e).** Rule 102(e) lets the SEC suspend or bar an accountant from practicing before the SEC. It is a disciplinary tool, not a source of auditing standards or a program of inspections.\n\n**The State X board, through permit renewal.** The board licenses Kodiak's partners, issues the firm's permit, requires peer review to renew it, and can discipline licensees up to revocation. It does not write public company auditing standards or inspect public company audits.\n\n| Regulator | Who it covers | Main authority |\n|---|---|---|\n| State board | Every CPA and firm licensed in the state | Licensing, CPE, peer review requirements, discipline |\n| AICPA | Members only | Professional standards, Code, peer review programs, expulsion |\n| SEC | Accountants who practice before the SEC | Suspension or bar under Rule 102(e) |\n| PCAOB | Firms registered to audit public companies | Auditing standards, inspections, sanctions |\n\nThe private company audits and the partners' AICPA membership do not change the answer.",
+      "followups": [
+        "Can the PCAOB revoke a partner's CPA license?",
+        "What can the SEC do under Rule 102(e)?",
+        "Does Kodiak still need peer review for its private audits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00918.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how state boards fit with the other bodies that regulate accountants.\n\nThe idea: no single regulator oversees everything a CPA does. Each body reaches a particular group for a particular purpose, and one CPA firm can answer to several at once, depending on its work.\n\nThe rule: state boards of accountancy cover every CPA and CPA firm licensed in the jurisdiction, with authority over licensing, CPE, peer review requirements, and discipline up to revocation. The AICPA covers only its voluntary members and handles professional standards, the Code of Professional Conduct, peer review programs, and expulsion from membership. The SEC covers accountants who practice before the SEC and may suspend or bar them under Rule 102(e). The PCAOB covers firms registered to audit public companies, with authority over the auditing standards for those audits, inspections, and sanctions. The IRS Office of Professional Responsibility covers anyone who practices before the IRS and imposes Circular 230 sanctions, from censure to disbarment.\n\nApplied to Kodiak: because it is registered with the PCAOB and audits public companies, the PCAOB sets the standards for those audits and inspects them. The State X board still licenses the partners and permits the firm, the AICPA's Code still binds the partners who are members, and the SEC can bar an accountant from practice before it. None of those three sets the standards for, or inspects, Kodiak's public company audits.\n\nThe chapter's table of regulators is in [How State Boards Fit With Other Regulators](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#how-state-boards-fit-with-other-regulators).",
+      "followups": [
+        "Who sanctions a CPA for misconduct before the IRS?",
+        "Can the AICPA discipline a CPA who is not a member?",
+        "Can several regulators sanction a CPA for the same conduct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00918.mcq-explain-choices": 2,
+    "MCQ-REG-00918.mcq-concept": 2
+  }
+}

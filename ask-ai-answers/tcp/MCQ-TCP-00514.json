@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00514",
+  "hash": "48a7bf85bbe6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00514.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. Kodiak owns at least 80% of Cub, so the distribution to Kodiak is tax-free under §332, but the distribution to the minority shareholders is taxed as in any liquidation.\n\n**$0.** This extends §332 nonrecognition to all of Cub's distributions. Only the 80% parent gets that treatment. On property distributed to minority shareholders, the subsidiary recognizes gain as if it sold the property.\n\n**$90,000.** This is the answer. Cub recognizes no gain on land A, distributed to Kodiak, its 85% parent. On land B, distributed to the minority shareholders, it recognizes $150,000 - $60,000 = $90,000 of gain.\n\n**$350,000.** This reverses the rule, taxing the gain on land A ($850,000 - $500,000 = $350,000) and exempting land B. The distribution to the 80% parent is the one that is tax-free.\n\n**$440,000.** This taxes both distributions, $350,000 + $90,000, as in an ordinary liquidation. Because Kodiak owns at least 80% of Cub's vote and value, Cub recognizes no gain on the land it distributes to Kodiak.\n\nKodiak takes a $500,000 carryover basis in land A. The minority shareholders recognize capital gain or loss on their stock and take a $150,000 FMV basis in land B.",
+      "followups": [
+        "What if Kodiak owned only 75% of Cub?",
+        "What if land B had been worth less than its basis?",
+        "Does Kodiak inherit Cub's tax attributes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00514.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a subsidiary liquidation under §332, and its limit: the tax-free treatment belongs only to the parent.\n\nThe idea: when a parent liquidates a subsidiary it controls, the assets simply move within the same corporate group, so there is nothing to tax yet. Outsiders who own the rest of the stock are leaving the group, so their part of the liquidation is taxed normally.\n\nThe rule:\n\n- When a parent owns at least 80% of a subsidiary's vote and value, neither recognizes gain or loss on the property distributed to the parent. The parent takes a carryover basis and inherits the subsidiary's tax attributes.\n- On property distributed to minority shareholders, the subsidiary recognizes gain (but not loss), and the minority shareholders recognize capital gain or loss under §331.\n\n| Cub's distribution | To | Treatment | Cub's gain |\n|---|---|---|---:|\n| Land A: FMV $850,000, basis $500,000 | Kodiak, 85% parent | §332: no gain | $0 |\n| Land B: FMV $150,000, basis $60,000 | Minority shareholders, 15% | Taxed as if sold | $90,000 |\n\nKodiak's 85% clears the 80% test, so only land B produces gain to Cub: $150,000 - $60,000 = $90,000. See [C Corporation](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation).",
+      "followups": [
+        "How do the minority shareholders figure their gain?",
+        "What if Cub had paid the minority in cash instead?",
+        "What if land A were worth less than its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00514.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test §332.** Kodiak owns 85% of Cub's vote and value, at least 80%, so the distribution to Kodiak qualifies.\n2. **Land A, to Kodiak.** No gain to Cub. ($850,000 - $500,000 = $350,000 of appreciation carries over in Kodiak's $500,000 basis.)\n3. **Land B, to the minority.** Cub is taxed as if it sold the land: $150,000 - $60,000 = $90,000.\n4. **Add Cub's recognized gain.** $0 + $90,000 = $90,000.\n\nAnswer: $90,000.\n\nOn the exam, split a subsidiary liquidation by who gets each asset. Assets going to the 80% parent are tax-free; assets going to anyone else produce gain as in an ordinary liquidation, though no loss.",
+      "followups": [
+        "How much appreciation does Kodiak defer in land A?",
+        "What if the minority shareholders were corporations too?",
+        "Is the liquidation taxable to Kodiak itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00514.mcq-explain-choices": 1,
+    "MCQ-TCP-00514.mcq-concept": 1,
+    "MCQ-TCP-00514.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00786",
+  "hash": "77dee47871b4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00786.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,000. Ana owns 40%, and her son Ben is treated as owning her stock, so both are more-than-2% shareholders whose premiums go into W-2 wages: $9,000 + $7,000 = $16,000.\n\n**$9,000.** This includes only Ana's premiums, looking at direct ownership alone. The 2% test counts stock a person owns or is treated as owning under the constructive ownership rules of §318, which treat a child as owning a parent's stock. Ben owns nothing himself but is treated as owning Ana's 40%.\n\n**$16,000.** This is the answer. Ana ($9,000) and Ben ($7,000) are more-than-2% shareholders, so Polar includes their premiums in their W-2 wages. Nora's and Lee's premiums stay tax-free fringe benefits.\n\n**$21,000.** This also includes Lee's $5,000: $16,000 + $5,000. Lee owns exactly 2%, and he is unrelated to Ana, so he owns nothing by attribution. The test is more than 2%, so he is treated as an ordinary employee.\n\n**$22,000.** This also includes Nora's $6,000: $16,000 + $6,000. Nora is Ana's sister, and §318 attributes stock among spouses, children, grandchildren, and parents, but not between siblings. Nora owns no stock and is treated as owning none.\n\nAna and Ben may each deduct their included premiums as self-employed health insurance if they are not eligible for another employer's plan.",
+      "followups": [
+        "What if Lee had owned 3% for one day in 2026?",
+        "Would Ana's father be treated as owning her stock?",
+        "Can Ben deduct the $7,000 on his own return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00786.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who counts as a more-than-2% shareholder for fringe benefits. A more-than-2% shareholder is treated like a partner, so health insurance the S corporation pays for that person is included in W-2 wages instead of being tax free. The 2% test looks through the family and across the whole year, so an owner cannot avoid it by putting relatives on the payroll.\n\nThe rule: a person is a more-than-2% shareholder if he or she owns, or is treated as owning under §318, more than 2% of the stock on any day of the year. Section 318 treats an individual as owning stock owned by a spouse, children, grandchildren, and parents, but not by siblings or grandparents.\n\n| Employee | Owns | Treated as owning | More than 2%? | Premiums in wages |\n|---|---|---|---|---:|\n| Ana | 40% | 40% | Yes | $9,000 |\n| Ben, her son | None | 40% (his mother's) | Yes | 7,000 |\n| Nora, her sister | None | None (no sibling attribution) | No | 0 |\n| Lee, unrelated | 2% | 2% | No (not more than 2%) | 0 |\n\nPolar includes $9,000 + $7,000 = $16,000 in W-2 wages. Nora's and Lee's premiums are excluded like any other employee's. See [Who is a more-than-2% shareholder](/reg/taxation-of-entities/s-corporation#who-is-a-more-than-2-shareholder).",
+      "followups": [
+        "What if Ana had sold down to 1% in June?",
+        "Would Ana's spouse be treated the same as Ben?",
+        "Do grandparents get attribution from a grandchild's stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00786.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test Ana.** She owns 40% directly, more than 2%. Include her $9,000.\n2. **Test Ben through attribution.** He owns nothing, but as Ana's son he is treated as owning her 40% under §318. Include his $7,000.\n3. **Test Nora through attribution.** She owns nothing, and §318 does not attribute stock between siblings. Exclude her $6,000.\n4. **Test Lee.** He owns exactly 2% and has no related shareholders. Exactly 2% is not more than 2%. Exclude his $5,000.\n5. **Add the included premiums.** $9,000 + $7,000 = $16,000.\n\nOn the exam, test each employee in two passes: direct ownership first, then the family members whose stock §318 attributes (spouse, children, grandchildren, parents). Then check the threshold carefully, since \"more than 2%\" excludes exactly 2%.",
+      "followups": [
+        "What if Lee were Ana's grandson?",
+        "What if Ben owned 1% of the stock himself?",
+        "How do Ana and Ben report the included premiums?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00786.mcq-explain-choices": 1,
+    "MCQ-REG-00786.mcq-concept": 1,
+    "MCQ-REG-00786.mcq-steps": 1
+  }
+}

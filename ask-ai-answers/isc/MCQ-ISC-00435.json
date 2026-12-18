@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00435",
+  "hash": "c50a5257d2d1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00435.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is vishing. A caller who pretends to be from the bank's fraud department to get the online banking password is using voice phishing.\n\n**Business email compromise.** BEC impersonates an executive or vendor, usually by email and often from a hijacked or spoofed account, to get staff to send money or change payment details. This attack came by telephone, and the caller asked for a password, not a payment.\n\n**Smishing.** Smishing is phishing by text message. The attacker here spoke to the clerk on a voice call.\n\n**Vishing.** This is the answer. Vishing is phishing by phone: the attacker impersonates a trusted party, here the bank's fraud department, and uses a believable story, a fraudulent transfer in progress, to pressure the victim into giving up information.\n\n**Whaling.** Whaling is spear phishing aimed at senior executives, and it arrives by email. The target here is a payroll clerk, and the attack came by phone, so both the target and the medium are wrong.\n\nThe urgent story about a transfer under way is the usual tool of social engineering: it pushes the victim to act before thinking. The defense is training plus a procedure: hang up and call the bank back at a number already on file.",
+      "followups": [
+        "How is pretexting related to this phone call?",
+        "What makes deepfake impersonation harder to catch than vishing?",
+        "Why does calling back at a known number work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00435.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to tell social engineering attacks apart. Social engineering manipulates people rather than technology, and the chapter's attacks differ mainly in two ways: the medium the attack uses and who it targets.\n\n| Attack | Medium | Target |\n|---|---|---|\n| Phishing | Email | Many people at once |\n| Spear phishing | Email | A particular person or organization |\n| Whaling | Email | Senior executives |\n| Business email compromise | Email | Staff who send money or change payment details |\n| Vishing | Phone call | Whoever answers |\n| Smishing | Text message | Whoever reads it |\n\nSo the first question in any scenario is how the attacker reached the victim. A voice call narrows the field to vishing, or to deepfake impersonation if the voice is an AI-generated copy of someone the victim knows.\n\nThe Kingfisher clerk received a telephone call from a man claiming to work in the bank's fraud department, who asked for the online banking password to stop a supposed fraudulent transfer. A phone call that impersonates a trusted party to extract information is vishing.\n\nBecause social engineering targets people, technical controls cannot fully stop it. The chapter's key control is security awareness training together with procedures, here the rule to hang up and call the bank back at a number already on file. See [Social Engineering](/isc/security/threats-and-attacks#social-engineering).",
+      "followups": [
+        "How is baiting different from the other social engineering attacks?",
+        "Would this call also count as pretexting?",
+        "Why can't technical controls fully stop social engineering?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00435.mcq-explain-choices": 1,
+    "MCQ-ISC-00435.mcq-concept": 1,
+    "MCQ-ISC-00435.mcq-remember": 1
+  }
+}

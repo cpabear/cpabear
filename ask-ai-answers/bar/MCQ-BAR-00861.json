@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00861",
+  "hash": "32dde2085ce3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00861.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200,000. The January 20 payment is due no more than a month after year-end and its resources were already in the debt service fund, so Bear City may recognize it in Year 2, and its policy says it will. The March 1 interest does not qualify.\n\n**$0.** This applies the general rule that debt service is an expenditure when due, and both payments are due in Year 3. The rule has one option, and Bear City's policy is to use it: when resources for debt service due early in the next year, no more than a month after year-end, have already been provided to the debt service fund, the expenditure and liability may be recognized in the current year.\n\n**$1,200,000.** This is the answer. The January 20 payment is due within a month after December 31, and the cash was transferred in December, so both conditions for early recognition are met.\n\n**$1,400,000.** This adds four months of interest on the March payment, September through December: $300,000 × 4/6 = $200,000, and $1,200,000 + $200,000 = $1,400,000. Governmental funds do not accrue interest on long-term debt as it builds up. The March 1 payment is recognized when due.\n\n**$1,500,000.** This recognizes the whole March payment because its cash was also transferred in December: $1,200,000 + $300,000. Having the resources on hand is only one of the two conditions. The payment is due two months after year-end, past the one-month limit, so it is a Year 3 expenditure.",
+      "followups": [
+        "How does the general fund report the December transfer?",
+        "What if Bear City's policy were not to recognize early?",
+        "How do the government-wide statements report the March interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00861.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the debt service exception to the \"when due\" rule.\n\n**The general rule.** In a governmental fund, principal and interest on general long-term debt are expenditures when they are due, not as interest accrues. A fund reports only what it must pay from current resources, and debt service not yet due is not a current claim.\n\n**The option.** If a government has already provided the resources to the debt service fund for debt service due early in the next year, no more than a month after year-end, it may recognize the expenditure and the liability in the current year. The resources and the payment then land in the same year. Both conditions must hold.\n\n| Payment | Due | Resources provided in Year 2? | Within a month of year-end? | Year 2 expenditure |\n|---|---|---|---|--:|\n| Principal and interest | January 20, Year 3 | Yes | Yes | $1,200,000 |\n| Interest | March 1, Year 3 | Yes | No | $0 |\n\nBear City's policy is to use the option whenever GASB allows it, so the debt service fund reports $1,200,000 of Year 2 debt service expenditures and a matching liability. The March interest stays a Year 3 expenditure, even though four months of it built up in Year 2. The government-wide statements accrue that interest; the fund does not. See [Expenditure Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#expenditure-recognition).",
+      "followups": [
+        "Why don't governmental funds accrue interest on bonds?",
+        "What if the January payment were due February 15?",
+        "Is the early recognition option required or optional?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00861.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the general rule.** Debt service is an expenditure when due. Both payments are due in Year 3, so the starting point is $0 for Year 2.\n2. **Test the January 20 payment.** Resources provided to the debt service fund in Year 2: yes, transferred in December. Due no more than a month after year-end: January 20 is 20 days after December 31, so yes. Bear City's policy is to recognize early: $1,200,000.\n3. **Test the March 1 payment.** Resources provided: yes. Due within a month: no, March 1 is two months out. It stays a Year 3 expenditure: $0.\n4. **Ignore the accrual.** The $300,000 × 4/6 = $200,000 of interest that built up from September through December is not recorded in the fund.\n5. **Add.** $1,200,000 + $0 = $1,200,000.\n\nThe answer is $1,200,000.\n\nOn the exam, the early option needs two yeses: resources already in the debt service fund, and a due date no more than a month after year-end.",
+      "followups": [
+        "What entry records the early recognition?",
+        "What if the transfer had come in January instead?",
+        "Does the general fund report the transfer as an expenditure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00861.mcq-explain-choices": 1,
+    "MCQ-BAR-00861.mcq-concept": 1,
+    "MCQ-BAR-00861.mcq-steps": 1
+  }
+}

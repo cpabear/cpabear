@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01121",
+  "hash": "d2d601801edd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01121.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an emphasis-of-matter paragraph stating that the basis is not GAAP. A report on tax-basis statements includes this paragraph, usually headed \"Basis of Accounting.\"\n\n**An opinion on whether the statements are fairly presented in accordance with GAAP.** The opinion addresses the special-purpose framework, the income tax basis of accounting described in Note 1, not GAAP. An opinion on GAAP is added only for regulatory-basis statements intended for general use.\n\n**An alert restricting the report's use to Kodiak's partners and its bank.** A restricted-use alert is required for contractual-basis statements and for regulatory-basis statements not intended for general use. Tax-basis statements may be used generally, so the report carries no alert, even though the stem names the people who receive the statements.\n\n**An emphasis-of-matter paragraph stating that the basis is not GAAP.** This is the answer. The paragraph states that the statements are prepared in accordance with the income tax basis, refers to Note 1, which describes it, and states that the basis is a basis of accounting other than GAAP. It also says the opinion is not modified with respect to this matter.\n\n**A paragraph quantifying how the tax-basis amounts differ from GAAP amounts.** The statements must describe how the basis differs from GAAP, but the effects of the differences need not be quantified, and the report does not quantify them either.\n\nThe list of users, Kodiak's partners and its bank, is there to tempt the alert. Who receives the statements does not decide whether the report restricts its use; the framework does.",
+      "followups": [
+        "Does the Basis of Accounting paragraph modify the opinion?",
+        "What if the statements were on a contractual basis instead?",
+        "How would the opinion paragraph name the tax basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01121.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the standard pieces of a report on tax-basis financial statements.\n\nA report under AU-C 800 follows the usual form of an audit report, adjusted to make clear that the statements are not GAAP statements. For the tax basis, that means:\n\n- **The opinion** says the statements are presented fairly, in all material respects, in accordance with the income tax basis of accounting described in Note 1. It does not refer to GAAP.\n- **A Basis of Accounting paragraph**, an emphasis-of-matter paragraph, refers to the note that describes the basis and states that it is a basis of accounting other than GAAP.\n- **No restricted-use alert.** The alert is required only for a contractual basis and for a regulatory basis not intended for general use. No alert is required for the cash, tax, or other basis.\n\nThe differences from GAAP are described in the statements' notes but not quantified, and the report does not quantify them either.\n\nKodiak's statements follow the income tax basis, are described in Note 1, and are fairly presented. So the report gives an opinion on the income tax basis and includes the Basis of Accounting paragraph. It has no GAAP opinion, no quantification of differences, and no alert, even though only the partners and the bank receive the statements. See [When the Report Restricts Its Use](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#when-the-report-restricts-its-use).",
+      "followups": [
+        "What titles should Kodiak's tax-basis statements use?",
+        "Who controls who receives a restricted-use report?",
+        "Would a qualified opinion still name the tax basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01121.mcq-explain-choices": 1,
+    "MCQ-AUD-01121.mcq-concept": 1,
+    "MCQ-AUD-01121.mcq-remember": 1
+  }
+}

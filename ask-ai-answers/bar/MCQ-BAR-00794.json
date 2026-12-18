@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00794",
+  "hash": "4e1d518398ac",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00794.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"At FIFO, with the LIFO reserve as a reconciling item.\" Segment amounts follow the CODM's measure, and the reconciliation to consolidated assets bridges the difference.\n\n**At FIFO, with no reconciliation to consolidated assets.** FIFO is the right measure, but the total of the segments' assets must be reconciled to consolidated assets, with each significant reconciling item identified and described. The reconciliation is what lets readers connect the CODM's numbers to the balance sheet.\n\n**At FIFO, with the LIFO reserve as a reconciling item.** This is the answer. Kodiak's CODM reviews segment inventory at FIFO, so the segment assets are reported at FIFO. The $400,000 LIFO reserve, recorded only at the corporate level, is a significant reconciling item between total segment assets and consolidated assets.\n\n**At FIFO, with the LIFO reserve shown in all other.** The all other category holds the operating segments that are not reportable, here Kodiak's two small segments. A consolidation adjustment such as the LIFO reserve is a separate reconciling item, and all other appears on its own line, apart from the other reconciling items.\n\n**At LIFO, the basis used in the consolidated balance sheet.** Segment amounts follow the measure reported to the CODM, even when it differs from the way GAAP is applied in the consolidated statements. Kodiak's CODM reviews inventory at FIFO, so LIFO is the wrong basis for the segment note.",
+      "followups": [
+        "How would the asset reconciliation be laid out?",
+        "Must allocated assets follow any particular basis?",
+        "What other totals must the segment note reconcile?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00794.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how segment amounts are measured and reconciled.\n\nThe idea: the segment note shows the company as management sees it, so each segment amount is whatever the CODM uses, even when that differs from GAAP as applied in the consolidated statements. Readers still need to connect those amounts to the audited totals, so the company reconciles them.\n\nThe rules:\n\n- **Measurement.** Each amount reported for a segment is the measure reported to the CODM. Adjustments made in preparing the consolidated statements are included in segment amounts only if the CODM's measure includes them. A segment's assets include only the assets in the CODM's measure.\n- **Reconciliation.** The company reconciles the reportable segments' totals to consolidated revenue, consolidated income before income taxes and discontinued operations, consolidated assets, and every other significant item it discloses, identifying and describing each significant reconciling item. The \"all other\" category appears on its own line, separate from the other reconciling items.\n\nFor Kodiak, the asset reconciliation runs in this order: total assets of the reportable segments (inventory at FIFO), then all other (the two small segments) on its own line, then the $400,000 LIFO reserve as a reconciling item, arriving at consolidated assets.\n\nThe CODM's FIFO measure decides the segment amounts, and the reconciliation carries the LIFO reserve. That is why the answer is FIFO, with the LIFO reserve as a reconciling item. See [Measuring and Reconciling Segment Amounts](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#measuring-and-reconciling-segment-amounts).",
+      "followups": [
+        "Must the CODM's measure follow GAAP at all?",
+        "What if the CODM reviewed inventory at LIFO?",
+        "Are corporate expenses handled the same way in profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00794.mcq-explain-choices": 1,
+    "MCQ-BAR-00794.mcq-concept": 1,
+    "MCQ-BAR-00794.mcq-remember": 1
+  }
+}

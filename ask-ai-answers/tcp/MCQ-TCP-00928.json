@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00928",
+  "hash": "b2b2e1c779fe",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00928.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $190,000. A post-2017 NOL carries forward only, and each year's deduction is limited to 80% of taxable income before the NOL deduction, so you must track how much NOL is left after each year.\n\n**$130,000.** This deducts the full 2026 limit of 80% × $650,000 = $520,000. But the 2025 deduction already used $240,000 of the $700,000 NOL, so only $460,000 is left. The deduction is the lesser of the 80% limit and the NOL remaining.\n\n**$190,000.** This is the answer. In 2025, Panda deducts 80% × $300,000 = $240,000, leaving $460,000. In 2026, the limit of $520,000 exceeds the remaining NOL, so Panda deducts all $460,000: $650,000 - $460,000 = $190,000.\n\n**$250,000.** This deducts all $300,000 of 2025 income, as if the NOL had no annual limit, leaving $400,000 for 2026: $650,000 - $400,000 = $250,000. Only NOLs from tax years beginning before 2018 escape the 80% limit. The 2024 NOL is limited in every year it is carried to.\n\n**$440,000.** This first carries the loss back 2 years, using $150,000 in 2022 and $100,000 in 2023, which leaves $450,000. After the 2025 deduction of $240,000, only $210,000 remains for 2026. The 2-year carryback belongs to pre-2018 NOLs and farming losses; an ordinary 2024 NOL carries forward only.\n\n| Year | Income before NOL | 80% limit | NOL deducted | NOL left |\n|---|---:|---:|---:|---:|\n| 2025 | $300,000 | $240,000 | $240,000 | $460,000 |\n| 2026 | $650,000 | $520,000 | $460,000 | $0 |",
+      "followups": [
+        "What if the 2024 NOL were a farming loss?",
+        "How would a 2017 NOL change the order of deductions?",
+        "What is Panda's 2025 taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00928.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a post-2017 NOL is used in later years. The idea: a loss can shelter future profits, but the Code limits how fast. A corporation can carry its loss forward without a time limit, but it must still pay tax on at least 20% of each year's income.\n\nThe rule for NOLs from tax years beginning after 2017:\n\n- **No carryback**, except a 2-year carryback for farming losses.\n- **Indefinite carryforward.**\n- **An 80% limit:** the NOL deduction cannot exceed 80% of taxable income computed before the NOL deduction.\n\nSo each year, the deduction is the smaller of the NOL still unused and 80% of that year's income, and the NOL left falls by whatever was deducted.\n\nApplied to Panda: the 2024 NOL cannot go back to 2022 or 2023, so that income is irrelevant. In 2025, the limit is 80% × $300,000 = $240,000, and the NOL falls to $460,000. In 2026, the limit is 80% × $650,000 = $520,000, which is more than the $460,000 left, so the remaining NOL is the binding amount. Taxable income is $650,000 - $460,000 = $190,000.\n\nThe chapter's table of rules and its examples are in [Carryforward and the 80% Limit](/tcp/entity-tax-compliance/c-corporations#carryforward-and-the-80-limit).",
+      "followups": [
+        "Why do TCP NOL questions always give real dates?",
+        "How do pre-2018 and post-2017 NOLs combine in one year?",
+        "How does a §382 limit interact with the 80% limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00928.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the NOL.** It arose in 2024, after 2017: no carryback, indefinite carryforward, 80% limit. Ignore the 2022 and 2023 income.\n2. **Deduct in 2025.** Limit: 80% × $300,000 = $240,000. The NOL exceeds it, so deduct $240,000.\n3. **Update the NOL left.** $700,000 - $240,000 = $460,000.\n4. **Find the 2026 limit.** 80% × $650,000 = $520,000.\n5. **Deduct the smaller amount.** The $460,000 left is less than $520,000, so deduct $460,000.\n6. **Compute taxable income.** $650,000 - $460,000 = $190,000.\n\nTaxable income for 2026 is $190,000. On the exam, keep a running balance of the NOL year by year, and compare it with the 80% limit before you deduct.",
+      "followups": [
+        "What would 2025's taxable income be?",
+        "What if 2026 income were only $400,000?",
+        "How would a pre-2018 NOL be deducted alongside this one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00928.mcq-explain-choices": 1,
+    "MCQ-TCP-00928.mcq-concept": 1,
+    "MCQ-TCP-00928.mcq-steps": 1
+  }
+}

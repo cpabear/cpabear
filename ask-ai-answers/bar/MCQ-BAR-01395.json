@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01395",
+  "hash": "d9db496f5ff9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01395.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,464. When mutually exclusive projects have unequal lives and the job will continue, compare them by equivalent annual annuity (EAA): each NPV divided by the annuity factor for that project's own life.\n\n**$5,623.** This divides System A's $30,000 NPV by the eight-period factor, 5.334926, perhaps to put both systems on an eight-year basis. But System A earns its $30,000 over four years, so its EAA uses the four-period factor. To cover eight years, Cub would have to buy System A twice.\n\n**$7,500.** This divides System A's NPV by four years. That ignores interest: $7,500 a year for four years is worth less than $30,000 today. Dividing by the annuity factor, 3.169865, gives the level amount whose present value equals the NPV.\n\n**$8,997.** This is System B's EAA, $48,000 ÷ 5.334926. Choosing B because its NPV is larger ignores that B runs twice as long. Per year of service, B adds $8,997 and A adds $9,464, so A is the better choice.\n\n**$9,464.** This is the answer: $30,000 ÷ 3.169865 = $9,464, the higher of the two EAAs.\n\nA replacement chain confirms it. Buying System A now and again in four years gives $30,000 + $30,000 × 0.683013 = $50,490 of NPV over eight years, more than System B's $48,000.",
+      "followups": [
+        "Why can't I compare the two NPVs directly?",
+        "When should I use equivalent annual cost instead?",
+        "How does the replacement chain check work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01395.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to compare mutually exclusive projects with unequal lives. Comparing NPVs assumes the alternatives cover the same span of time. When Cub will run the theater indefinitely and replace whichever system it picks, an eight-year system's NPV looks bigger partly because it runs twice as long. That is not a fair comparison.\n\nThe rule: convert each NPV into an equivalent annual annuity, the level amount received every year of the project's own life whose present value equals the NPV. EAA = NPV ÷ annuity factor for the project's life. Choose the higher EAA. When alternatives differ only in cost, the same idea gives an equivalent annual cost, and the lower one wins.\n\nApplied to Cub, at 10%:\n\n| System | NPV | Life | Annuity factor | EAA |\n|---|---:|---:|---:|---:|\n| A | $30,000 | 4 years | 3.169865 | $9,464 |\n| B | $48,000 | 8 years | 5.334926 | $8,997 |\n\nSystem A adds more value per year, so Cub should choose it even though its NPV is lower. Buying A twice over eight years confirms this: $30,000 + $30,000 × 0.683013 = $50,490, more than B's $48,000.\n\nThe chapter's section on [Mutually Exclusive Projects with Unequal Lives](/bar/business-analysis-prospective/investment-alternatives#mutually-exclusive-projects-with-unequal-lives) works a similar example.",
+      "followups": [
+        "What is an equivalent annual cost?",
+        "Does EAA matter if the system will not be replaced?",
+        "What if both systems lasted four years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01395.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the problem.** The systems are mutually exclusive, last four and eight years, and will be replaced indefinitely. Their NPVs cover different spans, so compare them per year.\n2. **Compute System A's EAA.** $30,000 ÷ 3.169865 = $9,464.\n3. **Compute System B's EAA.** $48,000 ÷ 5.334926 = $8,997.\n4. **Choose the higher EAA.** $9,464 is more than $8,997, so choose System A.\n5. **Check with a replacement chain.** A twice: $30,000 + $30,000 × 0.683013 = $50,490, more than B's $48,000 over the same eight years.\n\nThe answer is $9,464. On the exam, when lives differ and the job continues, divide each NPV by its own life's annuity factor before comparing.",
+      "followups": [
+        "What NPV would System B need to tie System A?",
+        "How would I compare two systems by cost alone?",
+        "Why use the annuity factor instead of dividing by years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01395.mcq-explain-choices": 1,
+    "MCQ-BAR-01395.mcq-concept": 1,
+    "MCQ-BAR-01395.mcq-steps": 1
+  }
+}

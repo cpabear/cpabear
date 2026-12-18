@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00611",
+  "hash": "2377375fbe68",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00611.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is risk of overreliance; effectiveness. The sample made Kodiak's approval control look better than it is: the auditor concluded the control works, while the population's deviation rate is well above the tolerable rate. That is the risk of assessing control risk too low, also called the risk of overreliance, and it threatens the audit's effectiveness.\n\n**Risk of overreliance; efficiency.** The risk is named correctly, but its effect is wrong. Relying on a control that does not work leads to too little substantive testing, which can leave material misstatements undetected and end in an inappropriate opinion. That is an effectiveness problem, not just extra cost.\n\n**Risk of underreliance; efficiency.** This is the opposite case, where the sample suggests a control fails when it works. Efficiency is the right effect for that risk, but Kodiak's sample made a failing control look effective.\n\n**Risk of incorrect acceptance; effectiveness.** The effect is right, but this is the matching risk in a test of details, where a materially misstated balance looks fairly stated. Testing purchase orders for the required approval is a test of controls.\n\n**Risk of overreliance; effectiveness.** This is the answer: the right risk for a test of controls, paired with the right consequence.",
+      "followups": [
+        "How does overreliance lead to too little substantive testing?",
+        "What happens to the audit when underreliance occurs?",
+        "Which risk would a test of details have here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00611.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four sampling risks and which of them threaten the opinion. Sampling risk can push the auditor's conclusion in either direction, and the consequences are not equal.\n\n| Procedure | Risk to effectiveness (wrong opinion) | Risk to efficiency (extra work) |\n|---|---|---|\n| Test of controls | Assessing control risk too low (overreliance) | Assessing control risk too high (underreliance) |\n| Test of details | Incorrect acceptance | Incorrect rejection |\n\nThe effectiveness risks are the ones where the sample makes things look better than they are. If the auditor relies on a control that does not work, it cuts back substantive testing it actually needed, and a material misstatement can slip through to the opinion. The efficiency risks make things look worse than they are: the auditor does more work than needed, and that extra work usually shows the population was fine. They cost time, not the opinion, which is why sample size planning focuses on the effectiveness risks.\n\nKodiak's auditor ran a test of controls and concluded the approval control works, though the population's deviation rate is well above the tolerable rate. The sample made the control look better than it is, so this is the risk of overreliance, and it threatens effectiveness. See [The Four Sampling Risks](/aud/audit-sampling/audit-sampling-concepts#the-four-sampling-risks).",
+      "followups": [
+        "How does the auditor hold down the risk of overreliance?",
+        "Why are the efficiency risks called self-correcting?",
+        "What confidence level goes with a 5% risk of overreliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00611.mcq-explain-choices": 1,
+    "MCQ-AUD-00611.mcq-concept": 1,
+    "MCQ-AUD-00611.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00124",
+  "hash": "bc8138269331",
+  "answers": [
+    {
+      "id": "MCQ-REG-00124.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. Sam may disaffirm the lease, but a minor remains liable for the reasonable value of necessaries he actually received, and shelter for a minor living on his own is a necessary: 3 months × $1,000 = $3,000.\n\n**$0.** This applies disaffirmance with no exception. Sam can cancel the lease, but he cannot walk away from the value of necessaries already furnished. He lives on his own without his parents' support, so the apartment was a necessary, and he owes for the shelter he used.\n\n**$3,000.** This is the answer. Sam owes the reasonable value of what he received, not the contract price. He received 3 months of shelter, and similar apartments rent for $1,000 a month, so 3 × $1,000 = $3,000. This liability rests on quasi-contract, which prevents unjust enrichment, not on the lease he disaffirmed.\n\n**$3,600.** This uses the $1,200 contract rent: 3 × $1,200. Once Sam disaffirms, the lease's price no longer binds him. The reasonable value of necessaries may be less than the contract price, and here it is $200 a month less.\n\n**$14,400.** This enforces the whole lease: 12 × $1,200. A minor who disaffirms owes nothing for necessaries not yet furnished, so the 9 months after Sam moved out drop out entirely, and the 3 months he stayed are priced at reasonable value.",
+      "followups": [
+        "What else counts as a necessary for a minor?",
+        "Could Polar enforce the lease if Sam were 18?",
+        "When must a minor disaffirm a contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00124.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules about minors that work together.\n\nFirst, a minor may disaffirm (cancel) most contracts, so a contract with a minor is voidable at the minor's option. Once the minor disaffirms, the adult on the other side cannot enforce it.\n\nSecond, a minor remains liable for the reasonable value of necessaries, such as food and shelter, that he actually receives. This liability is quasi-contractual: the law imposes it to prevent unjust enrichment, not because the contract binds the minor. Two limits follow from that:\n\n| What the minor received | What he owes after disaffirming |\n|---|---|\n| Necessaries already furnished | Their reasonable value, which may be less than the contract price |\n| Necessaries not yet furnished | Nothing |\n\nSam is 17 and lives on his own with no support from his parents, so the apartment is a necessary. Disaffirming ends Polar's claim to $1,200 a month for 12 months. What remains is the value of the shelter Sam used: 3 months at the $1,000 market rent, or $3,000. Polar loses both the $200 a month premium in the lease and the 9 months Sam never used. See [Capacity and Legality](/reg/business-law/contracts#capacity-and-legality).",
+      "followups": [
+        "Why is the minor's liability called quasi-contract?",
+        "Can the adult landlord disaffirm the lease instead?",
+        "Can an intoxicated person also avoid a contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00124.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check capacity.** Sam is 17, a minor, so he may disaffirm the lease. Once he does, Polar cannot enforce its terms.\n2. **Ask whether the lease covered a necessary.** Sam lives on his own with no support from his parents, so shelter is a necessary. He stays liable for the reasonable value of necessaries he actually received.\n3. **Count what he received.** He lived in the apartment for 3 months. The 9 months after he moved out were never furnished, so they do not count.\n4. **Price it at reasonable value, not the contract rate.** Similar apartments rent for $1,000 a month, so use $1,000, not the $1,200 in the lease.\n5. **Compute.** 3 months × $1,000 = $3,000.\n\nOn the exam, when a question about a minor gives both a contract price and a market value for a necessary, it is usually testing whether you use the reasonable value.",
+      "followups": [
+        "What if Sam had stayed 5 months instead?",
+        "What if similar apartments rented for $900 a month?",
+        "Does Polar get anything for the 9 empty months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00124.mcq-explain-choices": 1,
+    "MCQ-REG-00124.mcq-concept": 1,
+    "MCQ-REG-00124.mcq-steps": 1
+  }
+}

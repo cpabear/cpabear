@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01365",
+  "hash": "67cbbfa5217a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01365.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The with donor restrictions column grows with restricted contributions and restricted investment return, and it shrinks with losses on restricted investments and with net assets released from restrictions.\n\n**$30,000.** This is the answer: $120,000 of restricted contributions, less the $15,000 endowment loss, less $75,000 of releases ($55,000 spent on the clinic plus the $20,000 pledge whose time restriction expired).\n\n**$45,000.** This leaves out the $15,000 endowment loss: $120,000 - $75,000. The loss belongs to a donor-restricted endowment, so it is reported in net assets with donor restrictions. The endowment is still above its original gift, but even an underwater endowment's losses stay in that class.\n\n**$50,000.** This leaves out the release of the pledge: $120,000 - $55,000 - $15,000. Because the Year 1 pledge was due in Year 2, it carried an implied time restriction and was reported with donor restrictions in Year 1. When it came due in Year 2, the restriction expired and $20,000 was released.\n\n**$85,000.** This leaves out the release for the clinic: $120,000 - $20,000 - $15,000. When Bear Haven spent $55,000 of restricted gifts on the clinic, the purpose restriction was satisfied. The expense is reported in the without donor restrictions column, so the $55,000 is released there.\n\nThe $250,000 of unrestricted contributions and the $310,000 of program services expense belong to the without donor restrictions column and do not affect the answer.",
+      "followups": [
+        "What is the change in net assets without donor restrictions here?",
+        "When is a time restriction on a pledge released?",
+        "Can a same-year restricted gift skip the restricted column?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01365.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the statement of activities tracks each class of net assets, especially the release of restrictions.\n\n**The idea.** An NFP keeps two columns: resources donors have limited and resources they have not. Expenses always go in the without donor restrictions column. So when restricted money is spent for its purpose, or a time restriction runs out, the amount moves across from the restricted column to cover it. That move is called net assets released from restrictions.\n\n**The rule.** The change in net assets with donor restrictions equals restricted contributions and investment returns, minus net assets released from restrictions. A purpose restriction is released as the money is spent for the purpose, and a time restriction when the time passes, as when a pledge comes due.\n\n**Applied here.**\n\n- Restricted contributions: +$120,000\n- Loss on the permanent endowment's investments: -$15,000\n- Released for clinic costs: -$55,000\n- Released when the Year 1 pledge came due: -$20,000\n\nThe change is $30,000. The $75,000 of releases shows up as an increase in the without donor restrictions column, which also carries the clinic costs.\n\nSee [Statement of Activities](/far/specialized-reporting/not-for-profit-accounting#statement-of-activities).",
+      "followups": [
+        "What journal entry records a release from restriction?",
+        "Why are expenses never in the restricted column?",
+        "What if the endowment had fallen below its original gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01365.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the restricted items.** Restricted contributions ($120,000), the endowment loss ($15,000), clinic spending from restricted gifts ($55,000), and the Year 1 pledge that came due ($20,000).\n2. **Add restricted inflows.** +$120,000.\n3. **Subtract restricted losses.** $120,000 - $15,000 = $105,000.\n4. **Subtract releases.** Purpose met: $55,000. Time restriction expired: $20,000. Total releases: $75,000.\n5. **Compute the change.** $105,000 - $75,000 = $30,000.\n6. **Set aside the unrestricted items.** The $250,000 of unrestricted gifts and the $310,000 of program expense sit in the other column.\n\nThe change in net assets with donor restrictions is $30,000. On the exam, list every event that touches the restricted column, including releases, before you add anything.",
+      "followups": [
+        "How would the without donor restrictions column look?",
+        "Is collecting the pledge cash itself a release?",
+        "Where are unappropriated endowment gains reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01365.mcq-explain-choices": 1,
+    "MCQ-FAR-01365.mcq-concept": 1,
+    "MCQ-FAR-01365.mcq-steps": 1
+  }
+}

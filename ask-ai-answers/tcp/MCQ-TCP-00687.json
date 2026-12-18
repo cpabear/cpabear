@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00687",
+  "hash": "c63a0eeafc1f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00687.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. A purchased customer list is a §197 intangible, which is §1245 property, so its gain is ordinary up to the amortization taken and §1231 gain above that.\n\n**$0.** This treats the whole gain as ordinary income. Recapture is limited to the $50,000 of amortization taken, and the gain above it is §1231 gain.\n\n**$20,000.** This is the answer. The list's adjusted basis is $150,000 - $50,000 = $100,000, so the gain is $170,000 - $100,000 = $70,000. The first $50,000, equal to the amortization, is §1245 ordinary income, and the other $70,000 - $50,000 = $20,000, the excess of the price over the list's $150,000 cost, is §1231 gain.\n\n**$50,000.** This is the recapture, the part of the gain equal to the amortization taken. It is ordinary income, not §1231 gain.\n\n**$70,000.** This leaves amortization out of recapture, as if only depreciation of tangible property were recaptured. Amortizable §197 intangibles, such as patents, customer lists, and purchased goodwill, are §1245 property, and §1245 recaptures amortization as well as depreciation.\n\nThe customer list was bought in 2022, used in Bear's business, and sold in 2027, so it was held more than one year, which makes the $20,000 §1231 gain rather than ordinary income.",
+      "followups": [
+        "Would purchased goodwill be treated the same way?",
+        "What if Bear had sold the list for $90,000?",
+        "How does the $20,000 enter the §1231 netting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00687.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests whether §1245 recapture reaches intangible assets.\n\nIn plain English, recapture is about undoing a tax benefit. Amortization of a purchased intangible reduces ordinary income each year just as depreciation does, so when the intangible sells at a gain, the amortization is taxed back as ordinary income in the same way.\n\nThe rule: **§1245 property** includes tangible personal property used in a business and **amortizable §197 intangibles**, such as patents, customer lists, and purchased goodwill. Gain on §1245 property is ordinary income up to **all** depreciation and amortization taken, and any gain above that is §1231 gain.\n\nBear's customer list:\n\n| Item | Amount |\n|---|---:|\n| Cost allocated to the list | $150,000 |\n| §197 amortization | (50,000) |\n| Adjusted basis | $100,000 |\n| Gain ($170,000 - $100,000) | $70,000 |\n| §1245 recapture (lesser of gain or amortization) | $50,000 |\n| §1231 gain | $20,000 |\n\nThe §1231 gain equals the price above the list's cost, $170,000 - $150,000 = $20,000, the same pattern as equipment sold above cost. That is why the answer is $20,000. See [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule).",
+      "followups": [
+        "Are single-purpose agricultural structures §1245 property too?",
+        "Does §1245 apply to buildings?",
+        "What if Bear had held the list only ten months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00687.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the asset.** A customer list acquired with a business is an amortizable §197 intangible, which is §1245 property.\n2. **Compute the adjusted basis.** $150,000 - $50,000 = $100,000.\n3. **Compute the gain.** $170,000 - $100,000 = $70,000.\n4. **Apply §1245 recapture.** The lesser of the $70,000 gain or the $50,000 of amortization: $50,000 of ordinary income.\n5. **Find the §1231 gain.** $70,000 - $50,000 = $20,000. Check: $170,000 - $150,000 = $20,000 above cost.\n\nAnswer: $20,000.\n\nOn the exam, read \"amortization\" as \"depreciation\" for recapture purposes. The rule does not care whether the deduction came from a machine or a customer list.",
+      "followups": [
+        "What if the list sold for only $120,000?",
+        "What if Bear sold the list for an installment note?",
+        "How much ordinary income does Bear report in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00687.mcq-explain-choices": 2,
+    "MCQ-TCP-00687.mcq-concept": 2,
+    "MCQ-TCP-00687.mcq-steps": 2
+  }
+}

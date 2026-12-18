@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01027",
+  "hash": "3d760838fcfb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01027.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an alignment goal. In the goals cascade, alignment goals state what I&T must deliver to support the enterprise goals, and the CIO's goal is exactly that: I&T's part in the board's compliance goal.\n\n**A stakeholder driver.** Drivers, such as changes in strategy, regulation, or technology, shape what stakeholders need and start the cascade. The new privacy rules are Polar's driver. The CIO's goal comes two steps later.\n\n**An enterprise goal.** Enterprise goals are goals for the business, and compliance with external laws and regulations, the board's priority, is one of COBIT's 13. The trap is the wording: the CIO's goal repeats \"compliance with external laws and regulations.\" But it speaks of I&T compliance and of I&T's support for the business's compliance, which makes it a goal for I&T, the next step down.\n\n**An alignment goal.** This is the answer. COBIT defines 13 alignment goals, and I&T compliance and support for business compliance with external laws and regulations is one of them. It translates the enterprise goal into what I&T must deliver.\n\n**A management objective.** MEA03, Managed Compliance With External Requirements, is the management objective that the cascade leads Polar to emphasize. The alignment goal points to it; it is not the objective itself.\n\n| Step | Polar's example |\n|---|---|\n| Stakeholder drivers and needs | New privacy rules; stricter expectations |\n| Enterprise goal | Compliance with external laws and regulations |\n| Alignment goal | I&T compliance and support for business compliance |\n| Objective | MEA03, Managed Compliance With External Requirements |",
+      "followups": [
+        "How many enterprise goals does COBIT define?",
+        "What alignment goal follows from managed business risk?",
+        "Which domain holds MEA03?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01027.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests COBIT 2019's goals cascade, which turns broad stakeholder needs into priorities among the 40 governance and management objectives.\n\nThe idea: \"comply with the law\" is too broad to tell a CIO where to focus. The cascade narrows it in steps, from what stakeholders need, to what the business must achieve, to what I&T must deliver, to the specific objectives to emphasize.\n\nThe rule: the cascade has four steps.\n\n1. **Stakeholder drivers and needs.** Changes in strategy, regulation, or technology shape what stakeholders need.\n2. **Enterprise goals.** The needs become goals for the business. COBIT defines 13, organized by the four dimensions of a balanced scorecard: financial, customer, internal, and growth.\n3. **Alignment goals.** The enterprise goals become goals for I&T, stating what I&T must deliver. COBIT defines 13 of these too.\n4. **Governance and management objectives.** The enterprise gives priority to the objectives that serve its most important alignment goals.\n\nApplied to Polar: the new privacy rules are a driver, and the board's priority, compliance with external laws and regulations, is an enterprise goal. The CIO's goal, I&T compliance and support for business compliance with external laws and regulations, is the alignment goal, and MEA03 is the objective it leads to. This is the same chain the chapter traces for Bear Co.\n\nSee [The Goals Cascade](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#the-goals-cascade).",
+      "followups": [
+        "What are the balanced scorecard dimensions COBIT uses?",
+        "Why are enterprise goals also a design factor?",
+        "Would a cybersecurity driver cascade the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01027.mcq-explain-choices": 1,
+    "MCQ-ISC-01027.mcq-concept": 1
+  }
+}

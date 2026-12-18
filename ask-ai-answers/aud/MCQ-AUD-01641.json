@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01641",
+  "hash": "0f07a82de855",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01641.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. When management's amount falls outside the auditor's range, the misstatement is at least the distance to the nearest end of the range, and an understated allowance means understated expense and overstated income.\n\n**$0.** This treats the allowance as a balance sheet number only. The allowance for credit losses is built through credit loss expense, so raising it from $260,000 to $290,000 adds $30,000 of expense and lowers pretax income.\n\n**$22,500.** This applies the 25% tax rate: $30,000 x (1 - 0.25) = $22,500. That would be the effect on net income. The question asks about income before income taxes, so the tax rate does not enter.\n\n**$30,000.** This is the answer. Grizzly's $260,000 is below the auditor's range of $290,000 to $350,000. The nearest end is $290,000, so the allowance is understated by at least $290,000 - $260,000 = $30,000, and pretax income is overstated by the same amount.\n\n**$60,000.** This measures from the midpoint of the range: ($290,000 + $350,000) / 2 = $320,000, and $320,000 - $260,000 = $60,000. Every amount in the range is reasonable, so the auditor can support a misstatement only to the nearest end.\n\nThe $75,000 of write-offs during the year does not enter the computation. Write-offs reduce the allowance and the receivables together, but the comparison is between the year-end allowance and the auditor's range. The auditor records the $30,000 on the summary of misstatements as a judgmental misstatement.",
+      "followups": [
+        "What if the allowance were above the auditor's range?",
+        "How do judgmental misstatements differ from factual ones?",
+        "Would a supported point estimate of $300,000 change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01641.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor measures a misstatement when management's estimate falls outside the auditor's range, and what that misstatement does to income.\n\nThe idea: every amount inside a range the auditor has supported with evidence is reasonable. So when management's amount falls outside the range, the auditor can say only that the estimate is off by the distance to the closest reasonable amount, the nearest end of the range. Anything more would treat some reasonable amounts as wrong.\n\nThe rule: the misstatement is at least the difference between management's amount and the nearest end of the range, and it goes on the summary of misstatements as a judgmental misstatement. If the evidence instead supports an auditor's point estimate, the whole difference from that point estimate is the misstatement.\n\nApply it to Grizzly. The allowance of $260,000 sits below the auditor's range of $290,000 to $350,000. The nearest end is $290,000, so the allowance is understated by at least $30,000. Because the allowance is built through credit loss expense, the expense is understated by $30,000, and Year 2 income before income taxes is overstated by $30,000. The write-offs during the year and the 25% tax rate do not change the pretax answer.\n\nSee [When Management's Amount Falls Outside the Range](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-managements-amount-falls-outside-the-range).",
+      "followups": [
+        "What if the evidence supported a point estimate instead?",
+        "Does an allowance below the range suggest management bias?",
+        "Why not measure the misstatement from the range's midpoint?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01641.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Locate management's amount.** Grizzly records $260,000. The auditor's range is $290,000 to $350,000, so $260,000 is below the range.\n2. **Pick the nearest end.** The low end, $290,000, is closest to $260,000.\n3. **Measure the minimum misstatement.** $290,000 - $260,000 = $30,000. The allowance is understated by at least $30,000.\n4. **Carry it to income.** Raising the allowance by $30,000 adds $30,000 of credit loss expense, so income before income taxes is overstated by $30,000.\n5. **Set aside the facts the rule does not use.** The $75,000 of write-offs does not affect the year-end comparison, and the 25% tax rate matters only for net income: $30,000 x 0.75 = $22,500 would be the effect on net income.\n\nPretax income is overstated by at least $30,000. On the exam, measure to the nearest end of the range, never to the midpoint or the far end, and check whether the question asks about pretax or net income.",
+      "followups": [
+        "What would the effect on net income be?",
+        "What if Grizzly recorded $370,000 instead?",
+        "Where does the auditor record this $30,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01641.mcq-explain-choices": 1,
+    "MCQ-AUD-01641.mcq-concept": 1,
+    "MCQ-AUD-01641.mcq-steps": 1
+  }
+}

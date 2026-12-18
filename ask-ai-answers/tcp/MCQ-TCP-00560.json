@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00560",
+  "hash": "f39e81366404",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00560.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Section 318 does not attribute stock between siblings, so Alex owns only his own shares: 60 of 100 (60%) before and 30 of 70 (42.9%) after. That is less than 50% and less than 80% × 60% = 48%, so the redemption is substantially disproportionate and an exchange. His basis in the 30 shares redeemed is $120,000 × 30/60 = $60,000, and his capital gain is $180,000 - $60,000 = $120,000.\n\n**$0.** This attributes Jordan's shares to Alex, which would leave him owning 100% and make the redemption a dividend. Brothers are not related under §318, which covers a spouse, children, grandchildren, and parents.\n\n**$60,000.** This subtracts Alex's basis in all 60 shares: $180,000 - $120,000. Only the $60,000 basis of the 30 shares redeemed is recovered; the rest stays with the 30 shares he keeps.\n\n**$120,000.** This is the answer. Exchange treatment applies despite Polar's $500,000 of E&P, which stops mattering once the redemption passes a §302(b) test.\n\n**$180,000.** This treats the whole payment as gain. In an exchange, Alex recovers the basis of the shares redeemed first.\n\nAlex's seat on the board is there to distract. It would matter only for waiving family attribution in a complete termination.",
+      "followups": [
+        "What if Jordan were Alex's son instead?",
+        "Why doesn't staying a director hurt Alex here?",
+        "What is Alex's basis in his remaining 30 shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00560.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the substantially disproportionate redemption test and the limits of family attribution.\n\nIn plain English, a redemption is treated as a sale only if it really shrinks the shareholder's stake. Section 318 counts close family's shares as the shareholder's own when measuring that, but not every relative counts. Siblings and grandparents are left out.\n\nThe rules:\n\n- **Substantially disproportionate (§302(b)(2)):** after the redemption, the shareholder owns less than 50% of the voting power and less than 80% of the percentage owned before.\n- **§318 attribution** covers a spouse, children, grandchildren, and parents, but not siblings or grandparents.\n- In an exchange, the shareholder recovers the basis of the shares redeemed and has capital gain on the rest.\n\n| Alex (no attribution from Jordan) | Before | After |\n|---|---:|---:|\n| Shares owned | 60 of 100 | 30 of 70 |\n| Percentage | 60% | 42.9% |\n\nBoth tests are met: 42.9% is below 50% and below 80% × 60% = 48%. Alex has an exchange: $180,000 - ($120,000 × 30/60) = $180,000 - $60,000 = $120,000 of capital gain. See [Stock Redemptions](/tcp/entity-tax-planning/tax-planning-for-c-corporations#stock-redemptions).",
+      "followups": [
+        "How would Polar's E&P matter if the tests failed?",
+        "Which relatives does §318 leave out besides siblings?",
+        "What is the meaningful reduction test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00560.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply attribution.** Jordan is Alex's brother, and §318 does not attribute between siblings. Alex owns 60 of 100, or 60%.\n2. **Ownership after.** 30 of the 70 shares still outstanding: 42.9%.\n3. **Test substantially disproportionate.** Below 50%: yes. Below 80% × 60% = 48%: yes. The redemption is an exchange.\n4. **Basis of the shares redeemed.** $120,000 × 30/60 = $60,000.\n5. **Gain.** $180,000 - $60,000 = $120,000 of capital gain.\n6. **Set aside the E&P and the board seat.** Once the redemption passes a §302(b) test, Polar's $500,000 of E&P no longer matters, and staying a director matters only for waiving family attribution in a complete termination.\n\nAnswer: $120,000.\n\nBefore applying attribution, check who the relative is. Siblings and grandparents are the usual traps.",
+      "followups": [
+        "Would redeeming only 20 shares still qualify?",
+        "What if Alex's basis in his 60 shares were $400,000?",
+        "How much would Alex report if this were a dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00560.mcq-explain-choices": 1,
+    "MCQ-TCP-00560.mcq-concept": 1,
+    "MCQ-TCP-00560.mcq-steps": 1
+  }
+}

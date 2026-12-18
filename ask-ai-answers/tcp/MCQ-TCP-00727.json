@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00727",
+  "hash": "094d6d1ba61a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00727.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. The fixed-asset roll-forward shows an asset missing from the schedule, and scrapping it produces an ordinary loss of its remaining basis.\n\n**$0.** This treats the scrapping as a nonevent because nothing was sold and no cash came in. Abandoning or scrapping business property is a disposition, and the basis left in it is deductible.\n\n**$8,000.** This is the answer. Disposals for the year are $2,400,000 + $350,000 - $2,520,000 = $230,000. The two sales on the schedule account for $180,000, so a $50,000 asset is missing: the machine. Its adjusted basis is $50,000 - $42,000 = $8,000, and with no proceeds, that is an $8,000 ordinary loss in Part II of Form 4797.\n\n**$50,000.** This deducts the machine's cost. Polar already deducted $42,000 of it as depreciation, so only $8,000 of basis is left. Deducting the full cost would count the $42,000 twice.\n\n**$188,000.** This takes all $230,000 of the year's disposals as the machine's cost and subtracts its depreciation: $230,000 - $42,000. The two sales already on the schedule account for $180,000 of the disposals, which leaves $50,000 for the machine.",
+      "followups": [
+        "What if the machine had been traded in instead?",
+        "Which other documents reveal missing dispositions?",
+        "Why does the $42,000 of depreciation reduce the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00727.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the completeness pass: finding dispositions the draft schedule never picked up.\n\nThe idea is to test the schedule from the other side. A disposition schedule is usually built from the book system's disposal report, and assets that are junked, traded in, or lost never reach it. The tax depreciation schedule catches them, because every asset removed from it during the year belongs on the disposition schedule. The check is a roll-forward: beginning cost plus additions minus disposals should equal ending cost.\n\n| Polar's tax fixed assets | Cost |\n|---|---:|\n| Beginning cost | $2,400,000 |\n| Additions | 350,000 |\n| Less ending cost | (2,520,000) |\n| Disposals implied | $230,000 |\n| Disposals on the draft schedule | (180,000) |\n| Missing | $50,000 |\n\nOnce the missing asset is found, the rule for scrapping applies: equipment junked during the year produces an ordinary loss of its remaining basis. Basis is cost less the depreciation already claimed, $50,000 - $42,000 = $8,000, and with no proceeds, the whole $8,000 is the loss, entered in Part II of Form 4797.\n\nSo the loss to add is $8,000. See [Completeness: Find Every Disposition](/tcp/property-transactions/how-to-review-asset-disposition-schedules#completeness-find-every-disposition).",
+      "followups": [
+        "Why test completeness before checking amounts?",
+        "How do Forms 1099-S and 1099-B help with completeness?",
+        "What if Polar had sold the machine for $3,000 as scrap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00727.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Roll the tax fixed assets forward.** Beginning cost + additions - ending cost = disposals: $2,400,000 + $350,000 - $2,520,000 = $230,000.\n2. **Compare with the schedule.** The two sales listed have a cost of $180,000, so $230,000 - $180,000 = $50,000 of cost is unaccounted for.\n3. **Trace the difference.** The reviewer ties the $50,000 to the packaging machine scrapped in August.\n4. **Find the machine's adjusted basis.** $50,000 cost - $42,000 of tax depreciation = $8,000.\n5. **Compute the loss.** Proceeds of $0 - basis of $8,000 = an $8,000 loss.\n6. **Characterize and place it.** Scrapping produces an ordinary loss, entered in Part II of Form 4797.\n\nAnswer: $8,000.\n\nWhen a roll-forward does not tie, the difference is the cost of the missing asset, not its loss. Subtract the asset's depreciation before deducting anything.",
+      "followups": [
+        "Does a scrapped machine get depreciation in its final year?",
+        "Where does the Part II loss go on Form 1120?",
+        "What if the roll-forward difference were $60,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00727.mcq-explain-choices": 1,
+    "MCQ-TCP-00727.mcq-concept": 1,
+    "MCQ-TCP-00727.mcq-steps": 1
+  }
+}

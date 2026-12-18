@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00561",
+  "hash": "fdaee85d270c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00561.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is leaving the marketing vendor uninformed of the erasure. Every other step meets the GDPR's rules; this one leaves the customer's email address with a vendor to which Illini disclosed it.\n\n**Confirming her identity before acting on the request.** A controller with reasonable doubts about who is asking may ask for information to confirm the requester's identity (Article 12(6)). A code sent to the address on her account is a proportionate check, and it keeps her data from an impostor.\n\n**Deleting her records 13 days after her request arrived.** The GDPR requires the controller to act without undue delay and within one month of receiving the request (Article 12(3)). April 2 to April 15 is 13 days, well within that period.\n\n**Sending the reply 18 days after the request arrived.** April 2 to April 20 is 18 days, also within one month, and the reply told her what action was taken. Nothing here departs from the rules.\n\n**Leaving the marketing vendor uninformed of the erasure.** This is the answer. When a controller erases data, Article 19 requires it to tell each recipient to whom it disclosed the data, unless that proves impossible or involves disproportionate effort. Nothing suggests either here: Illini uses the vendor for its own newsletters and can reach it easily. The vendor still holds her email address, so the erasure is incomplete.\n\nIllini should notify the vendor, and its procedure should list the recipients to be told of each erasure.",
+      "followups": [
+        "When could Illini extend the one-month deadline?",
+        "What if telling the vendor took disproportionate effort?",
+        "Which privacy criterion covers requests to see or correct data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00561.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to walk through a data subject request and compare each step with the GDPR's rules.\n\nRequests from people to see, correct, or erase their personal data make a good privacy walkthrough, because the requirements are specific and each step leaves a record. Privacy criterion P5 covers access and correction, and the GDPR sets out how a controller must handle these requests. Three rules drive most questions:\n\n- **Timing.** Act without undue delay and within one month of receiving the request. The controller may extend that by two further months for complex or numerous requests, but must tell the person of the extension, with reasons, within the first month (Article 12(3)).\n- **Identity.** With reasonable doubts about who is asking, the controller may ask for information to confirm the requester's identity (Article 12(6)).\n- **Recipients.** When it corrects or erases data, the controller tells each recipient to whom it disclosed the data, unless that proves impossible or involves disproportionate effort (Article 19).\n\n| Illini's step | Rule | Result |\n|---|---|---|\n| Identity confirmed April 3 with a code to her address | Article 12(6) | Meets it |\n| Records deleted April 15, 13 days after receipt | Article 12(3) | Meets it |\n| Reply sent April 20, 18 days after receipt | Article 12(3) | Meets it |\n| Newsletter vendor never told | Article 19 | Departs from it |\n\nThe vendor received her email address from Illini and still holds it, and nothing suggests telling it would be impossible or disproportionate. Leaving the vendor uninformed is the departure. See [Walking Through a Data Subject Request](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#walking-through-a-data-subject-request).",
+      "followups": [
+        "How did Kingfisher's erasure example handle its catalog vendor?",
+        "What should Illini's erasure procedure list from now on?",
+        "What records should a data subject request leave behind?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00561.mcq-explain-choices": 1,
+    "MCQ-ISC-00561.mcq-concept": 1,
+    "MCQ-ISC-00561.mcq-remember": 1
+  }
+}

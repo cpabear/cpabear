@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00990",
+  "hash": "7561469c1774",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00990.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A commercial bank.\" Nearly all of a bank's assets and liabilities are financial instruments, with maturities spread across every range and no distinct operating cycle, so a split between current and noncurrent tells readers little. Banks usually present an unclassified balance sheet that lists items roughly in order of liquidity.\n\n**A warehouse retailer.** A retailer buys inventory and sells it within a short operating cycle, and readers judge its liquidity by its working capital. It presents a classified balance sheet, as Costco does.\n\n**An electric utility.** Plant makes up most of a utility's assets, about three quarters for Con Edison, but utilities still report current assets and current liabilities. Con Edison's balance sheet is classified, with plant and long-term debt set apart in sections of their own.\n\n**A consumer electronics maker.** A manufacturer has a clear operating cycle, from buying components to collecting from customers, and classifies its balance sheet, as Apple does.\n\n**A commercial bank.** This is the answer. JPMorgan Chase's balance sheet has no current and noncurrent groups. It starts with cash and deposits with banks and moves through securities, trading assets, and loans, and on the other side it starts with deposits.",
+      "followups": [
+        "Why does a bank's equity look so small against its assets?",
+        "How does a bank report its allowance for loan losses?",
+        "What is the largest liability on a bank's balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00990.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a balance sheet is classified and when it is not.\n\nA **classified** balance sheet splits assets and liabilities into current and noncurrent, with a subtotal for each current group. The split lets readers judge liquidity: whether the current assets that turn into cash within a year (or the operating cycle) will cover the liabilities due in that time. Most commercial and industrial companies present one, because that comparison means something for them. Bear Co., Apple, Costco, and Con Edison all do.\n\nAn **unclassified** balance sheet has no current and noncurrent groups. It lists assets and liabilities roughly in order of liquidity, starting with cash. Banks and other financial institutions usually present one, because nearly everything they hold and owe is a financial instrument (loans, securities, deposits, and borrowings) with maturities spread across every range and no operating cycle to anchor a current group. A line drawn at one year would tell readers little.\n\n| Entity | Balance sheet | Why |\n|---|---|---|\n| Retailer, manufacturer | Classified | Clear operating cycle; working capital matters |\n| Utility | Classified | Current items are still reported, though plant dominates |\n| Commercial bank | Unclassified, in order of liquidity | Nearly all financial instruments, no distinct operating cycle |\n\nSo a commercial bank is the entity most likely to present an unclassified balance sheet, as JPMorgan Chase does. See [How Industries Differ](/far/financial-statement-presentation/sample-financial-statements#how-industries-differ).",
+      "followups": [
+        "In what order does JPMorgan Chase list its assets?",
+        "How does Con Edison's balance sheet set apart its plant?",
+        "What share of a bank's assets is equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00990.mcq-explain-choices": 1,
+    "MCQ-FAR-00990.mcq-concept": 1,
+    "MCQ-FAR-00990.mcq-remember": 1
+  }
+}

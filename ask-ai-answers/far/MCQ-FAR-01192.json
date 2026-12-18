@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01192",
+  "hash": "e652db2189ae",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01192.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Understated; no effect. Netting a recovery against a liability shrinks both sides of the balance sheet, but it leaves net income unchanged, because the recovery may reduce the related loss in the income statement anyway.\n\n**No effect; no effect.** This treats netting as an acceptable presentation. It is not: offsetting requires amounts owed between the same two parties. Kodiak owes the plaintiff $400,000, and the insurer owes Kodiak $300,000. They are different parties, so the liability must be reported at $400,000.\n\n**No effect; overstated.** This makes two mistakes. It accepts the netted liability, and it assumes the income statement must show the gross $400,000 loss. In fact the liability is wrong and the income statement is right: a recognized recovery may reduce the related loss, so a $100,000 net loss is acceptable.\n\n**Understated; overstated.** This gets the liability right but assumes income must show the gross $400,000 loss. The recovery may be presented as a reduction of the loss, so net income is unaffected.\n\n**Understated; no effect.** Kodiak should report a $400,000 liability and a $300,000 insurance receivable. Netting leaves a $100,000 liability and no receivable, so liabilities, and assets, are each understated by $300,000. The income statement shows a $100,000 net loss either way: $400,000 - $300,000.\n\nNetting never changes income, only the size of the balance sheet.",
+      "followups": [
+        "What would the correct journal entry have been?",
+        "What if the insurer had not yet accepted the claim?",
+        "Does a policy limit change the receivable here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01192.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a recovery is reported gross. The idea: a liability to a plaintiff and a receivable from an insurer are two separate claims with two separate parties, so the balance sheet shows both.\n\nThe rule:\n\n- The liability is measured on its own.\n- A probable recovery is a separate asset, recognized up to the loss recognized.\n- The two are reported **gross**. Offsetting requires amounts owed between the same two parties, a condition almost never met with insurance.\n- In the income statement, the recovery may reduce the related loss.\n\nApplied to Kodiak: the probable loss is $400,000, and the insurer has accepted the claim, so a recovery of $400,000 - $100,000 = $300,000 is probable. Kodiak should report a $400,000 litigation liability and a $300,000 insurance receivable, with a $100,000 net loss in income:\n\n```journal\nDec 31, Year 1\nDr. Litigation loss[lo] 100,000\nDr. Insurance receivable[a] 300,000\n    Cr. Litigation liability[l] 400,000\n```\n\nBy netting, Kodiak reported a $100,000 liability and no receivable. Total liabilities are understated by $300,000, and so are total assets. Net income is unaffected, because the $100,000 net loss is what Kodiak would have reported anyway.\n\nThe chapter explains gross reporting in [Insurance and Other Recoveries](/far/liabilities/contingencies-and-commitments#insurance-and-other-recoveries).",
+      "followups": [
+        "When is offsetting a receivable against a liability allowed?",
+        "Would the answer change without the insurer's written acceptance?",
+        "What if the expected recovery exceeded the loss recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01192.mcq-explain-choices": 1,
+    "MCQ-FAR-01192.mcq-concept": 1,
+    "MCQ-FAR-01192.mcq-remember": 1
+  }
+}

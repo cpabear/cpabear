@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00891",
+  "hash": "5a6ec994e132",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00891.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the CAMs do not alter the opinion on the statements as a whole. The CAM section opens with standard language that defines critical audit matters, states that communicating them does not alter in any way the opinion on the financial statements, taken as a whole, and states that the auditor is not, by communicating them, providing separate opinions on the CAMs or on the accounts or disclosures to which they relate.\n\n**That management has reviewed and agrees with each CAM described.** Management does not approve the CAM section. The auditor decides which matters are CAMs and how to describe them, although it provides a draft of the report to the audit committee.\n\n**That each CAM is the subject of a separate opinion on its accounts.** The required language says the opposite. A CAM is not a second, narrower opinion on an account such as revenue or goodwill; the auditor states that it is not providing separate opinions on the CAMs or the accounts they relate to.\n\n**That the CAMs are the only risks of material misstatement identified.** CAMs are drawn from the matters communicated to the audit committee and must meet both tests, material and especially challenging, so they are not a complete list of the risks the audit addressed. The section makes no such claim.\n\n**That the CAMs do not alter the opinion on the statements as a whole.** This is the answer. The introduction tells readers that the unqualified opinion on Grizzly's statements stands as it is. A CAM is not a sign that something is wrong, and it does not narrow or qualify the opinion.\n\nThe number of CAMs does not matter: two or ten, the section opens with the same statement.",
+      "followups": [
+        "Who decides which matters become CAMs?",
+        "Does a CAM signal that something is wrong?",
+        "What must the report describe for each CAM?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00891.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the standard language at the top of the CAM section, and why it is there. An investor reading about a CAM might think the auditor is flagging a problem, or giving a special opinion on that one account. The introduction heads off both readings.\n\nThe rule: the CAM section opens with standard language that:\n\n1. Defines critical audit matters.\n2. States that communicating them does not alter in any way the opinion on the financial statements, taken as a whole.\n3. States that the auditor is not, by communicating them, providing separate opinions on the CAMs or on the accounts or disclosures to which they relate.\n\nTwo more points keep CAMs in their place. The auditor, not management, decides which matters are CAMs and how to describe them. And CAMs are matters communicated to the audit committee that relate to material accounts or disclosures and involved especially challenging, subjective, or complex judgment, not a full list of the risks the audit addressed.\n\nGrizzly's report describes two CAMs alongside an unqualified opinion. Its CAM section must say that communicating them does not alter that opinion on the statements as a whole, so that is the answer. The other choices describe a management sign-off, separate opinions, and a complete list of risks, none of which the section claims. See [CAM Wording and Documentation](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#cam-wording-and-documentation).",
+      "followups": [
+        "Does the audit committee see the CAMs before release?",
+        "Which matters must be documented as CAM candidates?",
+        "What if the auditor finds no CAMs at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00891.mcq-explain-choices": 1,
+    "MCQ-AUD-00891.mcq-concept": 1,
+    "MCQ-AUD-00891.mcq-remember": 1
+  }
+}

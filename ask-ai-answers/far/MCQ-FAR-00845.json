@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00845",
+  "hash": "35f9be067808",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00845.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The options left out of diluted EPS as antidilutive.\" ASC 260 requires a description of potentially dilutive securities that were excluded from diluted EPS because they were antidilutive for the period.\n\n**Diluted EPS recomputed to include the antidilutive options.** Antidilutive securities are excluded from diluted EPS, and no figure that includes them is required. Including them would raise EPS, which defeats the purpose of showing potential dilution. Panda describes the excluded options instead.\n\n**The average market price of its stock for each quarter.** The average market price is an input to the treasury stock method, but it is not one of the required EPS disclosures.\n\n**Basic and diluted EPS for each of its operating segments.** EPS is reported for the entity as a whole, on the face of the income statement, for income from continuing operations and net income. Segment disclosures do not include EPS.\n\n**The options left out of diluted EPS as antidilutive.** This is the answer. Options that were antidilutive this year could dilute EPS in a later year, for example if the stock price rises above their exercise price. Describing them lets readers judge that future dilution.",
+      "followups": [
+        "What else must the EPS disclosures include?",
+        "Would out-of-the-money warrants be disclosed the same way?",
+        "Where is EPS for discontinued operations reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00845.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **EPS disclosure requirements** under ASC 260.\n\n**The idea.** Diluted EPS shows the dilution from securities that lowered EPS this year. But readers also want to know what could dilute EPS later. Securities left out as antidilutive are exactly those: they did not dilute this year, but they may in a future year. So ASC 260 asks the company to describe them.\n\n**The rule.** ASC 260 requires:\n\n- basic and diluted EPS on the face of the income statement, for income from continuing operations and net income\n- EPS for discontinued operations, on the face of the income statement or in the notes\n- a **reconciliation** of the numerators and denominators of the basic and diluted computations\n- a **description of potentially dilutive securities excluded** from diluted EPS because they were antidilutive for the periods presented\n\n**Applied to Panda.** Some of Panda's options were left out of Year 2 diluted EPS as antidilutive, so Panda must describe them. It does not recompute EPS to include them, disclose its average stock prices, or report EPS by segment. See [EPS Disclosure Requirements](/far/specialized-reporting/public-company-reporting#eps-disclosure-requirements).",
+      "followups": [
+        "What does the basic-to-diluted reconciliation show?",
+        "When are options antidilutive?",
+        "How is incremental EPS computed for each security?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00845.mcq-explain-choices": 1,
+    "MCQ-FAR-00845.mcq-concept": 1,
+    "MCQ-FAR-00845.mcq-remember": 1
+  }
+}

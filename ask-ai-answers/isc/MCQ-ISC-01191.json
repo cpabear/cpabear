@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01191",
+  "hash": "0913a6e61e31",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01191.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to treat them as changes missing from the population that bypassed approval. Tracing the deployment log into the list tested completeness, and the gap it found is also evidence about the control.\n\n**As outside the test, since the population is the change system's list.** A sample speaks only for the population it was drawn from. If the 6 deployments are left out, they never have a chance of selection, and a clean sample says nothing about them. Defining the population as whatever the list happens to hold defeats the completeness check.\n\n**As a reason to raise the sample from the list to 40 changes.** Extending a sample estimates the rate of failures not yet seen. A bigger sample from the same incomplete list still could not pick any of the 6, and it does nothing about deviations already known.\n\n**As errors in the log, since the change system holds the official record.** The list is information produced by Polar, and the service auditor tests its reliability against an independent source. The deployment pipeline's log is that source. Dismissing the source when it disagrees turns the test upside down.\n\n**As changes missing from the population that bypassed approval.** This is the answer. A deployment with no ticket never entered the change system, so the list was incomplete, and each such change went to production outside the approval control. The service auditor investigates the cause, tests further if it could reach other changes, weighs the 6 in deciding whether CC8.1 was met, and reports them in the results.",
+      "followups": [
+        "How does tracing from the log test completeness?",
+        "What if the log and the list had agreed?",
+        "How should the results describe the 6 deployments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01191.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the completeness of the population. A sample can speak only for the population it was drawn from. If the list of changes leaves some out, those changes never had a chance of selection, and a clean sample says nothing about them.\n\nSo before selecting anything, the service auditor evaluates whether the population is complete and accurate. The list is information produced by the service organization, so the service auditor checks the period and filters of the query or report that produced it and compares it with an independent source. Tracing items from the independent source into the list is what tests completeness.\n\nThe chapter's own example is this test: agreeing the change system's list to the deployment pipeline's log. There, the two agreed. Here, 6 deployments on the log have no change ticket, which means two things at once:\n\n- The population is incomplete, so a sample of 25 from the list could never test those 6.\n- Each of the 6 is a change made outside the approval control, a deviation the service auditor already knows about.\n\nThe service auditor therefore investigates the 6, weighs them in its evaluation of CC8.1, and reports them in the results, whatever the sample shows.\n\nSee [Is the Population Complete?](/isc/soc-engagements/evaluating-soc-2-controls#is-the-population-complete).",
+      "followups": [
+        "How does the service auditor test a report a control uses?",
+        "Why check the period and filters of the query?",
+        "Does vouching items from the list test completeness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01191.mcq-explain-choices": 1,
+    "MCQ-ISC-01191.mcq-concept": 1
+  }
+}

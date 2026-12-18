@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00214",
+  "hash": "25b2cce9d05c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00214.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. The expenses used to figure an education credit cannot also support a tax-free 529 distribution, and the largest lifetime learning credit uses $10,000 of expenses.\n\n**$12,000.** This is the answer. Qualified expenses are $14,000 of tuition and fees plus $8,000 of room and board for a full-time student, $22,000. The lifetime learning credit is 20% of up to $10,000 of expenses, so the largest credit, $2,000, uses $10,000 of tuition. $22,000 - $10,000 = $12,000.\n\n**$18,000.** This sets aside $4,000, the expenses behind the full AOTC: $22,000 - $4,000 = $18,000. Ari's daughter is a graduate student, and the AOTC covers only the first 4 years of postsecondary education. The lifetime learning credit is the one available, and its maximum uses $10,000.\n\n**$20,000.** This subtracts the $2,000 credit itself: $22,000 - $2,000 = $20,000. What must be set aside is the $10,000 of expenses used to figure the credit, not the credit.\n\n**$22,000.** This counts all of the costs. Expenses used to figure an education credit cannot also support a tax-free 529 distribution.\n\nThe 529 pays the other $14,000 - $10,000 = $4,000 of tuition and the $8,000 of room and board. The daughter has no scholarships, so nothing else reduces the expenses.",
+      "followups": [
+        "Why can't a graduate student claim the AOTC?",
+        "Is the lifetime learning credit per student or per return?",
+        "What if the daughter had a $3,000 scholarship?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00214.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a 529 plan coordinates with the lifetime learning credit, and why the AOTC does not apply.\n\nIn plain English, the same dollar of education expense can earn only one tax benefit. If Ari uses tuition to figure an education credit, those dollars cannot also justify a tax-free 529 distribution. The amount to set aside is the expenses the credit is based on, not the credit itself. And a graduate student is past the first 4 years of postsecondary education, so the only credit available is the lifetime learning credit.\n\nThe rules from the chapter:\n\n| Feature | AOTC | Lifetime learning credit |\n|---|---|---|\n| Maximum credit | $2,500 per student | $2,000 per return |\n| Expenses behind the maximum | $4,000 | $10,000 (20% of up to $10,000) |\n| Eligible students | First 4 years, at least half-time | Any postsecondary course |\n\nExpenses that support a tax-free 529 distribution are the student's qualified expenses (including room and board for a student enrolled at least half-time), less tax-free scholarships and less expenses used to figure an education credit.\n\n| Ari's daughter, 2026 | Amount |\n|---|---:|\n| Tuition and required fees | $14,000 |\n| Room and board | 8,000 |\n| Qualified expenses | $22,000 |\n| Less scholarships | 0 |\n| Less tuition used for the largest LLC | (10,000) |\n| Largest tax-free 529 distribution | $12,000 |\n\nSee [Coordinating 529 Plans with Education Credits](/tcp/personal-financial-planning/#coordinating-529-plans-with-education-credits).",
+      "followups": [
+        "Is the lifetime learning credit refundable?",
+        "What MAGI range phases out the education credits?",
+        "Do job-skills courses qualify for the lifetime learning credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00214.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the 529-qualified expenses.** Tuition and fees $14,000 + room and board $8,000 for a full-time student = $22,000.\n2. **Subtract tax-free scholarships.** None, so $22,000.\n3. **Pick the credit.** A graduate student is past the first 4 years, so the AOTC is out; Ari claims the lifetime learning credit.\n4. **Find the expenses behind the largest LLC.** 20% of up to $10,000, so $10,000 of tuition gives the $2,000 maximum.\n5. **Subtract the credit expenses.** $22,000 - $10,000 = $12,000.\n6. **See what the 529 pays.** The other $4,000 of tuition and the $8,000 of room and board.\n\nAnswer: $12,000.\n\nExam tip: subtract the expenses that figure the credit, never the credit. For the full AOTC that is $4,000; for the full lifetime learning credit it is $10,000.",
+      "followups": [
+        "What if tuition and fees were only $8,000?",
+        "What if the daughter were a college sophomore?",
+        "How much is the largest lifetime learning credit here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00214.mcq-explain-choices": 1,
+    "MCQ-TCP-00214.mcq-concept": 1,
+    "MCQ-TCP-00214.mcq-steps": 1
+  }
+}

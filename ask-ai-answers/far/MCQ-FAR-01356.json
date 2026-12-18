@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01356",
+  "hash": "255dc5a6b3df",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01356.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,150,000. The market approach values Cub's equity with a market multiple from comparable public companies, and Panda's investment is its share of that value.\n\n**$1,350,000.** This is 15% of the $9,000,000 carrying amount of Cub's equity. Book value is an accounting amount built from historical costs, not a price drawn from market transactions, so it is not fair value.\n\n**$3,150,000.** This is the answer. Cub's net income of $1,500,000 times the price-to-earnings ratio of 14 gives an equity value of $21,000,000, and Panda's 15% of it is $3,150,000.\n\n**$5,460,000.** This applies the price-to-earnings ratio to EBITDA: $2,600,000 × 14 × 15%. A multiple must be applied to the measure it was computed from. A price-to-earnings ratio relates share price to net income; EBITDA goes with an enterprise value multiple, such as EV/EBITDA.\n\n**$21,000,000.** This is the value of all of Cub's equity, $1,500,000 × 14. It skips the last step: Panda owns 15% of the shares, so its investment is worth 15% of that amount.\n\nThe $2,700,000 Panda paid is an entry price from the past, not a current exit price, so it plays no part either.",
+      "followups": [
+        "How does matrix pricing value a bond?",
+        "When would a quoted price replace market multiples here?",
+        "Which approach uses current replacement cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01356.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the market approach, one of the three valuation approaches in ASC 820.\n\nThe idea: to learn what something would sell for, look at what similar things sell for. When the item itself has no quoted price, as with shares of a private company, prices of comparable items stand in for it.\n\nThe rule: the market approach uses prices and other information from market transactions involving identical or comparable assets or liabilities. Its techniques include quoted prices, matrix pricing for debt securities, and market multiples, such as the price-to-earnings (P/E) or EV/EBITDA ratios of comparable companies.\n\nApplied here: Cub's shares do not trade, but comparable public companies trade at 14 times net income, and market participants would price Cub the same way. Cub's equity is worth $1,500,000 × 14 = $21,000,000. Panda holds 15%, so its investment is worth $21,000,000 × 15% = $3,150,000. EBITDA is the wrong base for a P/E ratio, and neither the carrying amount of Cub's equity nor Panda's $2,700,000 cost is a market price.\n\nSee [Market Approach](/far/special-topics-and-transactions/fair-value-measurement#market-approach).",
+      "followups": [
+        "How does the income approach differ from the market approach?",
+        "Can an entity use the market and income approaches together?",
+        "What if Cub's shares later listed on an exchange?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01356.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the technique.** Market multiples: the market approach.\n2. **Match the multiple to its base.** A price-to-earnings ratio goes with net income, $1,500,000, not EBITDA.\n3. **Value all of Cub's equity.** $1,500,000 × 14 = $21,000,000.\n4. **Take Panda's share.** $21,000,000 × 15% = $3,150,000.\n5. **Drop the rest.** The $9,000,000 carrying amount of Cub's equity and the $2,700,000 Panda paid are not market prices.\n\nFair value is $3,150,000. On the exam, check that each multiple is applied to the measure it was built from, then apply the ownership share last.",
+      "followups": [
+        "What other techniques belong to the market approach?",
+        "What if comparable companies traded at 12 times earnings?",
+        "Why isn't Panda's cost the fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01356.mcq-explain-choices": 1,
+    "MCQ-FAR-01356.mcq-concept": 1,
+    "MCQ-FAR-01356.mcq-steps": 1
+  }
+}

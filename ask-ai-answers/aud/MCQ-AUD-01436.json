@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01436",
+  "hash": "cf2df9e4e015",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01436.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is processing. In the skeleton every business process shares, processing is where the system matches, posts, and summarizes transactions, and where the errors it catches are corrected.\n\n**Authorization.** Authorization is approval of the transaction: here, the approved purchase order that let the buyer order the goods in the first place. The clerk who fixes the purchase order number approves nothing. She corrects a data error so that the invoice can be matched to documents that already authorize it.\n\n**Recording.** Recording is entering the transaction in the first place, which at Panda is the scan of the vendor invoice into the ERP. That step happened before the rejection. Because the clerk \"fixes the record,\" this choice is tempting, but correcting an entry the system has rejected comes after recording and is part of processing.\n\n**Processing.** This is the answer. The ERP tries to match the invoice to the purchase order and the receiving report, rejects it when the purchase order number does not exist, and matches and posts it once the clerk resubmits it. The rejection, the correction, and the resubmission all happen in processing, the stage where errors are corrected.\n\n**Reporting.** Reporting is the transaction's arrival in the general ledger, the financial statements, and the disclosures. The correction happens before the invoice posts at all, so it cannot be reporting.\n\nPlacing a step in the right stage matters because it tells the auditor what could go wrong there. A correction can introduce a new error, such as matching the invoice to the wrong purchase order, so the auditor would ask who may correct rejected invoices and whether anyone reviews the corrections. The 3,000 invoices a month do not change the answer.",
+      "followups": [
+        "Who should be allowed to correct rejected invoices?",
+        "What could go wrong at the authorization stage?",
+        "How would a walkthrough check the correction step?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01436.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the five stages every business process shares, and where the correction of errors fits among them.\n\nIn plain English, a business process is the path from an economic event to a line in the financial statements. Whatever the process, the path has the same steps:\n\n1. **Initiated:** the event starts, such as a need for goods or a customer's order.\n2. **Authorized:** someone with authority approves it, such as a purchase order or a credit approval.\n3. **Recorded:** the transaction is entered, such as an invoice scanned or keyed into the ERP.\n4. **Processed:** the system matches, prices, posts, and summarizes it, and errors are corrected.\n5. **Reported:** it reaches the general ledger, the financial statements, and the disclosures.\n\nAU-C 315 requires the auditor to understand this flow, and the accounting records and IT that support it, for each significant class of transactions, account balance, and disclosure. PCAOB AS 2110 asks the same of an issuer's auditor.\n\nApplied to Panda: the vendor invoice was recorded when it was scanned. The ERP then tried to match it, rejected it for a purchase order number that does not exist, and accepted it once a clerk fixed the number and resubmitted it. All of that happens inside processing, before the invoice posts. Knowing the stage points the auditor to the right risk: corrections are a place where new errors can enter, so the auditor asks who can make them and who reviews them.\n\nSee [What a Business Process Is to the Auditor](/aud/internal-control/business-processes-and-walkthroughs#what-a-business-process-is-to-the-auditor).",
+      "followups": [
+        "What are information-processing controls?",
+        "Which stage does a credit check belong to?",
+        "How do entity-level controls differ from transaction controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01436.mcq-explain-choices": 1,
+    "MCQ-AUD-01436.mcq-concept": 1
+  }
+}

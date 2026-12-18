@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00851",
+  "hash": "cd46266cf49f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00851.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the representation that management knows of no fraud involving management or employees with key control roles. Any such fraud matters to the audit whatever its size, so the agreed materiality limit does not reach it.\n\n**No fraud involving management or employees with key control roles.** This is the answer. Fraud by management or by employees with significant roles in internal control tells the auditor something about management's integrity and the reliability of everything else in the audit. Even a small fraud by the controller would matter for that reason, so the $20,000 floor cannot apply. The chapter states this rule for every audit, and AS 2805 spells it out for issuers.\n\n**Litigation and claims accounted for and disclosed.** Litigation and claims are reflected in amounts and disclosures in the financial statements, so this representation may be limited to material matters under the agreed definition.\n\n**Subsequent events adjusted or disclosed.** Subsequent events matter to the extent they affect the financial statements, so the materiality limit may apply here too.\n\n**Recorded receivables are valid claims.** This one is about a specific amount in the balance sheet, which is exactly the kind of representation a materiality limit is designed for.\n\nThe rule behind the answer: many representations may be limited to matters that are material, individually or collectively, once management and the auditor agree on what material means. The limit does not apply to representations that are not tied to amounts, such as management's acknowledgment of its responsibilities or the availability of all records, or to representations about fraud by management or employees with significant roles in internal control.",
+      "followups": [
+        "Does the materiality limit cover fraud by other employees?",
+        "Why must management and the auditor agree on materiality?",
+        "Which other representations are never limited by materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00851.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how materiality limits the representation letter.\n\nMost representations concern amounts in the financial statements, and a letter that had to cover every trivial item would be hard to sign honestly. So many representations may be limited to matters that are material, individually or collectively, provided management and the auditor have agreed on what material means for this purpose. Representation letters often include a paragraph defining it, as Bear's does with its $20,000 floor.\n\nTwo kinds of representation sit outside the limit:\n\n| Representation | Limited by materiality? |\n|---|---|\n| About amounts and disclosures: litigation, subsequent events, receivables | May be |\n| Not tied to amounts: management's responsibilities, availability of all records | No |\n| Fraud involving management or employees with significant roles in internal control | No |\n\nThe fraud exception exists because such fraud is not mainly about the dollars. Fraud at the top of the organization, or by the people who run the controls, undermines the auditor's view of management's integrity and the reliability of the whole audit, regardless of size. AS 2805 states this explicitly.\n\nLitigation, subsequent events, and receivables all describe things that show up in the statements' amounts and disclosures, so Bear's $20,000 floor may apply to them. The representation that applies regardless of amount is that management knows of no fraud involving management or employees with key control roles. See [Representations the Auditor Must Request](/aud/completing-the-audit-and-reporting/written-representations#representations-the-auditor-must-request).",
+      "followups": [
+        "What are the required representations about fraud?",
+        "Is the materiality paragraph required in every letter?",
+        "How does a small fraud affect the rest of the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00851.mcq-explain-choices": 1,
+    "MCQ-AUD-00851.mcq-concept": 1,
+    "MCQ-AUD-00851.mcq-remember": 1
+  }
+}

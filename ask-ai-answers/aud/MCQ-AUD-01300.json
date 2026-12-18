@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01300",
+  "hash": "268aa50df281",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01300.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the county that expended $1,100,000 of federal awards. Under the Uniform Guidance's current threshold, a nonfederal entity that expends $1,000,000 or more of federal awards in a fiscal year must have a single audit. Each wrong choice measures something other than federal awards expended.\n\n**City: $700,000 federal plus $2,000,000 state-funded.** Adding the state-funded grants gives $2,700,000, which looks well over the line. But the threshold counts federal awards only. The city's $700,000 of federal awards is below $1,000,000, so no single audit is required.\n\n**Not-for-profit that expended $800,000 of federal awards.** This choice applies the former threshold of $750,000. Under the current threshold of $1,000,000, $800,000 falls short.\n\n**Not-for-profit that expended $600,000 of $1,500,000 in awards.** The test is federal awards expended during the year, not the amount awarded. The entity spent only $600,000, so it is below the threshold even though its awards total $1,500,000.\n\n**County that expended $1,100,000 of federal awards.** This is the answer. $1,100,000 is more than $1,000,000, so the county must have a single audit, covering both its financial statements and its compliance for major federal programs.\n\n| Entity | Federal awards expended | Single audit? |\n|---|---|---|\n| City | $700,000 | No |\n| Not-for-profit (former threshold trap) | $800,000 | No |\n| Not-for-profit (awarded, not expended) | $600,000 | No |\n| County | $1,100,000 | Yes |",
+      "followups": [
+        "What does a single audit test besides the financial statements?",
+        "Do Government Auditing Standards apply to a single audit?",
+        "What if the county had expended exactly $1,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01300.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the single audit threshold under the Uniform Guidance.\n\nThe idea: an organization that spends federal money under many programs could face a separate audit for each one. The single audit replaces those with one audit of the whole entity, required once its federal spending is large enough.\n\nThe rule: a nonfederal entity that expends $1,000,000 or more of federal awards in a fiscal year must have a single audit under the Uniform Guidance. The single audit covers both the financial statements and compliance for major federal programs. Three details decide most exam questions:\n\n- Only **federal** awards count; grants funded by a state or local government do not.\n- The test is awards **expended** in the year, not awards received or approved.\n- The threshold is **$1,000,000**, up from the former $750,000.\n\nApplied here: the city expended only $700,000 of federal awards, and its state-funded grants do not count. One not-for-profit expended $800,000, which met the old threshold but not the current one. The other expended $600,000 of its $1,500,000 in awards, and only the amount expended counts. The county expended $1,100,000 of federal awards, so only the county must have a single audit.\n\nSee [Types of Audit Engagements](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#types-of-audit-engagements).",
+      "followups": [
+        "Does a single audit include an opinion on compliance?",
+        "How does a single audit relate to Government Auditing Standards?",
+        "What standards govern a compliance audit required by a state grant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01300.mcq-explain-choices": 1,
+    "MCQ-AUD-01300.mcq-concept": 1
+  }
+}

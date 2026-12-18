@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00859",
+  "hash": "a35cfe7ef1ea",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00859.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A1.1, monitoring and managing processing capacity.\" The availability category has three criteria, and a control that tracks use against demand and adds capacity is the subject of A1.1.\n\n**A1.1, monitoring and managing processing capacity.** A1.1 calls for the entity to monitor and manage processing capacity so it can meet demand, adding capacity when needed. Bear compares server and storage use with forecasts each month and adds capacity past 75%, which is exactly that.\n\n**A1.2, backup processes and recovery infrastructure.** A1.2 covers environmental protections, software, data backup processes, and recovery infrastructure, including offsite backups and alternate processing sites. Those controls deal with recovering from a disruption. Adding servers for growing demand is about capacity; the mistake is lumping all infrastructure together.\n\n**A1.3, testing of recovery plan procedures.** A1.3 covers testing the recovery plan, including whether backup data is complete and can be restored. Comparing use with forecasts tests no recovery procedure.\n\n**Processing integrity, complete and timely processing.** Processing integrity is a separate SOC 2 category, about whether system processing is complete, valid, accurate, timely, and authorized. A system short of capacity may process slowly, but capacity management is named in the availability criteria themselves.\n\n| Criterion | Subject | Example control |\n|---|---|---|\n| A1.1 | Processing capacity | Monthly comparison of use with forecasts |\n| A1.2 | Protections, backups, recovery infrastructure | UPS, offsite backups, recovery site |\n| A1.3 | Recovery testing | Quarterly test restores |\n\nBecause this is a Type 2 examination, the auditor will also test whether the comparison was actually made each month of the period. A skipped month would be an operating deviation; having no capacity control at all would be a design deficiency.",
+      "followups": [
+        "What would a skipped monthly capacity review be?",
+        "Which criterion covers a UPS and a backup generator?",
+        "Do the common criteria still apply in an availability engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00859.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A system can be fully backed up and still be unavailable if it simply runs out of room or processing power. That is why the SOC 2 availability criteria start with capacity before turning to backups and recovery.\n\nThe rule: when a SOC 2 engagement includes the availability category, the service auditor evaluates controls over the availability service commitments and system requirements. Three criteria apply in addition to the common criteria:\n\n- **A1.1:** the entity monitors and manages processing capacity so it can meet demand, adding capacity when needed.\n- **A1.2:** the entity puts in place and maintains environmental protections, software, data backup processes, and recovery infrastructure, including offsite backups and alternate processing sites.\n- **A1.3:** the entity tests its recovery plan procedures, including whether backup data is complete and can be restored.\n\nApplied to Bear: IT compares server and storage use with forecasts of demand each month and adds capacity when use passes 75%. That is monitoring and managing processing capacity, so the control maps to A1.1. It has nothing to do with backups or recovery infrastructure (A1.2) or with recovery testing (A1.3). In a Type 2 examination, the auditor tests both whether the control is suitably designed and whether it operated throughout the period.\n\nSee [Availability Controls in a SOC 2® Engagement](/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement).",
+      "followups": [
+        "Which criterion covers quarterly test restores?",
+        "Are backups kept at the production site a design deficiency?",
+        "How does a Type 2 report differ from a Type 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00859.mcq-explain-choices": 1,
+    "MCQ-ISC-00859.mcq-concept": 1
+  }
+}

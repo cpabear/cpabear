@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00794",
+  "hash": "76e41aaa2005",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00794.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Inquired of the manager and inspected sign-offs for 10 of the 52 weeks.\" It is the only entry that gives evidence the weekly review actually took place during the period, and it states both the nature of the tests and their extent.\n\n**Inquired of the security manager about how the weekly review is performed.** Inquiry alone never supports a conclusion that a control operated effectively. The manager's description of the review tells the service auditor how it is supposed to work, not whether it happened each week. Inquiry must be combined with observation, inspection, or reperformance.\n\n**Inspected the security policy that requires a weekly review and sign-off.** A policy is evidence about design: it shows the control exists on paper. It gives no evidence that any review was done during the year, so it cannot support a result about operation.\n\n**Inquired of the manager and inspected sign-offs for 10 of the 52 weeks.** This is the answer. The inspection of signed-off reports for a sample of weeks drawn from the period is evidence that the control operated, and the inquiry supports it. The entry also says what was done and how much: inquiry plus inspection, 10 of 52 weeks. With no missing sign-offs in the sample, \"No exceptions noted\" follows.\n\n**Obtained management's written representation that every review was done.** A representation is management's own statement, not a test of the control. The results in a SOC 2® report must rest on the service auditor's procedures, and management saying the control worked is not the service auditor finding that it did.\n\nEach wrong choice is something real that a service auditor might obtain. None of them, alone, tests whether the control operated.",
+      "followups": [
+        "How would an exception for a missed week be written?",
+        "What other test could support this control's operation?",
+        "Why must the entry state the number of weeks tested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00794.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the test performed column must say, and which tests can support a conclusion that a control operated.\n\nEach entry in a SOC 2® Type 2 report's description of tests has four parts:\n\n| Column | Content |\n|---|---|\n| Criterion | The Trust Services criterion the control addresses |\n| Control | The control, as stated in the description |\n| Test performed | The nature of the test and the sample tested |\n| Results | \"No exceptions noted,\" or a factual description of each exception |\n\nThe test performed must be one that can show the control operated. The four tests of controls are inquiry (asking personnel), observation (watching the control performed), inspection (examining documents, records, or settings), and reperformance (performing the control independently). Inquiry alone is never enough; it is always combined with one of the other three.\n\nTwo other things look like evidence but are not tests of operation. A policy shows how the control was designed, not whether anyone followed it. A management representation is a statement, not a procedure.\n\nPolar's control is a weekly review with a sign-off, so the sign-offs are the record of the control operating. Inspecting them for a sample of weeks across the year, together with inquiry of the manager, tests operation directly. The entry \"Inquired of the manager and inspected sign-offs for 10 of the 52 weeks\" states the nature and extent of that testing, and it supports \"No exceptions noted.\" See [What Each Entry Contains](/isc/soc-engagements/reporting-on-soc-engagements#what-each-entry-contains).",
+      "followups": [
+        "When would observation be the better test?",
+        "What makes reperformance different from inspection?",
+        "Does a Type 1 report include a test performed column?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00794.mcq-explain-choices": 1,
+    "MCQ-ISC-00794.mcq-concept": 1,
+    "MCQ-ISC-00794.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01247",
+  "hash": "131b1ad20e6b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01247.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 16.0%. Operating margin divides operating income, the profit before interest and taxes, by net revenue.\n\n**14.0%.** This deducts the $50,000 of interest expense, giving earnings before taxes of $350,000 ÷ $2,500,000. Interest is a financing cost, so it comes below operating income.\n\n**16.0%.** This is the answer. Operating income is $2,500,000 - $1,500,000 - $600,000 = $400,000, and $400,000 ÷ $2,500,000 = 16.0%.\n\n**20.0%.** This divides operating income by average total assets of $2,000,000. Dividing by assets gives a return, like return on assets. A margin always divides by net revenue.\n\n**40.0%.** This is the gross margin, gross profit of $1,000,000 ÷ $2,500,000. It stops before selling, general, and administrative expenses, which operating income also deducts.\n\n| Margin | Profit measure | Amount | Percentage of revenue |\n|---|---|---:|---:|\n| Gross margin | Gross profit | $1,000,000 | 40.0% |\n| Operating margin | Operating income | 400,000 | 16.0% |\n| Pretax margin | Earnings before taxes | 350,000 | 14.0% |\n| Net profit margin | Net income | 262,500 | 10.5% |\n\nThe 25% tax rate and average total assets are not needed for the operating margin. They give the net profit margin of 10.5% and return on assets of $262,500 ÷ $2,000,000 = 13.1%.",
+      "followups": [
+        "What was Cub's return on assets for Year 2?",
+        "Why is interest left out of operating income?",
+        "How would a 30% tax rate change the net margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01247.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the profitability margins, which show how much of each dollar of revenue survives each layer of cost. Each margin divides a different profit measure by the same base, net revenue:\n\n- **Gross margin:** gross profit ÷ net revenue.\n- **Operating margin:** operating income ÷ net revenue.\n- **Net profit margin:** net income ÷ net revenue.\n\nOperating income is what is left after cost of goods sold and operating expenses, before interest and income taxes. That makes the operating margin a measure of how well the business itself runs, whatever its financing or taxes. Two companies with the same operations but different amounts of debt have the same operating margin and different net margins.\n\nFor Cub, operating income is $2,500,000 - $1,500,000 - $600,000 = $400,000, and $400,000 ÷ $2,500,000 = 16.0%. Interest of $50,000 then brings pretax income to $350,000, and taxes at 25% bring net income to $262,500, a net margin of 10.5%. Average total assets belong to the return measures: return on assets divides net income by average total assets, so it is a return, not a margin.\n\nThe ratios are listed in [Profitability Ratios](/bar/business-analysis-historical/financial-statement-analysis#profitability-ratios).",
+      "followups": [
+        "How does operating margin fit into the DuPont model?",
+        "What is the difference between a margin and a return?",
+        "Why might gross margin rise while operating margin falls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01247.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find gross profit.** $2,500,000 - $1,500,000 = $1,000,000.\n2. **Deduct operating expenses.** $1,000,000 - $600,000 = $400,000 of operating income.\n3. **Stop before interest and taxes.** Operating income is measured before both, so the $50,000 of interest and the 25% tax rate stay out.\n4. **Divide by net revenue.** $400,000 ÷ $2,500,000 = 0.16, or 16.0%.\n\nThe answer is 16.0%. On the exam, work the income statement down to the line the ratio names, and divide every margin by net revenue.",
+      "followups": [
+        "What was Cub's net profit margin?",
+        "What would the margin be if SG&A were $700,000?",
+        "How does the operating margin differ from the gross margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01247.mcq-explain-choices": 1,
+    "MCQ-BAR-01247.mcq-concept": 1,
+    "MCQ-BAR-01247.mcq-steps": 1
+  }
+}

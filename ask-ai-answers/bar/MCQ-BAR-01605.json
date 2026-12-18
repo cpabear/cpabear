@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01605",
+  "hash": "027253a95e89",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01605.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to reclassify the $25,000 loss into Year 1 earnings immediately. When it becomes probable that a forecasted transaction will not occur by the end of the originally specified period or within two months after, the amount in AOCI is released at once.\n\n**Keep it in AOCI until the purchase affects earnings.** This is the general rule when hedge accounting ends, and it would apply to a short delay. But Panda documented the purchase for March, Year 2, so the window runs through May 31, Year 2. A purchase now expected in September is probable not to occur within it.\n\n**Reclassify it into Year 1 earnings immediately.** This is right. The two-month window is the line. Because the purchase is now expected months after the window closes, the exception applies, and the loss leaves AOCI on December 31, Year 1, even though Panda still expects to buy the gas.\n\n**Keep it in AOCI, then add it to the cost of the gas.** Under U.S. GAAP, the amount in AOCI does not adjust the cost of an asset bought in a hedged purchase. And here the delay releases the loss now in any case.\n\n**Amortize it through September.** Amortization over a remaining life is the treatment for fair value hedge adjustments to a hedged item's carrying amount. A cash flow hedge's AOCI amount either waits for the transaction or, as here, is reclassified at once.\n\n| Situation after discontinuance | Amount in AOCI |\n|---|---|\n| Transaction still expected within the period or the two months after | Stays until the transaction affects earnings |\n| Transaction probable not to occur in that window | Reclassified to earnings immediately |",
+      "followups": [
+        "What if the purchase slipped only to April, Year 2?",
+        "What happens to the forward's later changes in fair value?",
+        "How is a discontinued fair value hedge handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01605.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens to amounts in AOCI when a cash flow hedge is discontinued. Hedge accounting stops prospectively when the derivative expires or is terminated, the hedge is no longer highly effective, or the entity removes the designation. Stopping does not undo what is already recorded.\n\nThe rule for a cash flow hedge:\n\n- The amount in AOCI generally stays there and is reclassified when the forecasted transaction affects earnings, as it would have been if the hedge had continued.\n- The exception: if it becomes probable that the forecasted transaction will not occur by the end of the originally specified period or within two months after, the amount is reclassified into earnings immediately.\n\nA delay alone does not trigger the exception if the transaction is still expected within that two-month cushion. A longer delay does, even when the transaction will eventually happen, because the hedge was documented for a specific period.\n\nPanda documented the gas purchase for March, Year 2, so the cushion runs to May 31, Year 2. On December 31, Year 1, Panda postpones the purchase to September, Year 2. It is now probable that the purchase will not occur by May 31, so the $25,000 loss is reclassified into Year 1 earnings at once. Had Panda expected the purchase in April or May, the loss would have stayed in AOCI until the gas affected earnings.\n\nSee [Discontinuing Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#discontinuing-hedge-accounting).",
+      "followups": [
+        "What happens to fair value hedge adjustments when hedging stops?",
+        "What if Panda simply removed the designation instead?",
+        "Would a one-month delay change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01605.mcq-explain-choices": 1,
+    "MCQ-BAR-01605.mcq-concept": 1
+  }
+}

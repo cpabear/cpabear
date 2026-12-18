@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00437",
+  "hash": "63a948389c31",
+  "answers": [
+    {
+      "id": "MCQ-REG-00437.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,300. Gross income for the qualifying relative test is income that is not exempt from tax, and rental income counts at its gross receipts: $2,500 of savings interest + $4,800 of rents = $7,300.\n\n**$3,100.** This counts the rental income net of expenses: $2,500 + ($4,800 - $4,200) = $2,500 + $600 = $3,100. For this test, rental income counts at its gross receipts, with no deduction for taxes, repairs, or depreciation.\n\n**$7,300.** This is the answer. The $2,500 of savings interest is taxable, and the $4,800 of rents counts in full. Nothing else Milo received is gross income.\n\n**$10,300.** This adds the $3,000 of interest on bonds issued by his state: $7,300 + $3,000 = $10,300. That interest is tax-exempt, and tax-exempt income is not gross income, so it does not count toward the limit.\n\n**$23,300.** This adds the $16,000 of Social Security benefits: $7,300 + $16,000 = $23,300. Benefits that are not taxable are not gross income for the test, however large they are.\n\nBecause $7,300 is not less than the $5,300 limit, Milo fails the gross income test, and Leah cannot claim him even though she provides more than half of his support. The $3,100 mistake matters for that reason: it would have let him pass.",
+      "followups": [
+        "What if part of Milo's benefits were taxable?",
+        "Could Leah file as head of household because of Milo?",
+        "What if Milo had moved in with Leah?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00437.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the gross income test for a qualifying relative: the relative's gross income must be less than the exemption amount, $5,300 for 2026.\n\nTwo ideas drive the test:\n\n- **Only income that is not exempt from tax counts.** Tax-exempt interest, gifts, and Social Security benefits that are not taxable are left out, however large. A relative who lives mostly on nontaxable benefits can pass easily.\n- **Some income counts before expenses.** Rental income counts at its gross receipts, with no deduction for taxes, repairs, or depreciation, and business income counts at gross sales less the cost of goods sold.\n\n| Milo's item | Amount | Counts? |\n|---|---:|---|\n| Social Security benefits, none taxable | $16,000 | No |\n| Interest on a savings account | 2,500 | Yes |\n| Interest on bonds issued by his state | 3,000 | No, tax-exempt |\n| Rents from the garage apartment | 4,800 | Yes, at gross receipts |\n| Property taxes, repairs, and depreciation on the apartment | 4,200 | Not subtracted |\n\nMilo's gross income for the test is $2,500 + $4,800 = $7,300. That is not less than $5,300, so he fails, and Leah cannot claim him as a dependent even though she provides more than half of his support. The rental expenses, which would cut his net rent to $600, do not help him here. See [The Gross Income Test](/reg/taxation-of-individuals/filing-status#the-gross-income-test).",
+      "followups": [
+        "How does business income count for this test?",
+        "Does a qualifying child face a gross income test?",
+        "What if Milo were a partner in a partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00437.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what Milo received.** Social Security benefits $16,000, savings interest $2,500, state bond interest $3,000, and rents $4,800.\n2. **Drop what is not gross income.** The Social Security benefits are not taxable, and the interest on his state's bonds is tax-exempt, so neither counts.\n3. **Keep the taxable interest.** The $2,500 of savings interest counts.\n4. **Count the rent at gross receipts.** The rents count at $4,800, with no deduction for the $4,200 of property taxes, repairs, and depreciation.\n5. **Add.** $2,500 + $4,800 = $7,300.\n6. **Compare with the limit.** $7,300 is not less than $5,300, so Milo fails the gross income test, and Leah cannot claim him.\n\nThe answer is $7,300.\n\nOn the exam, read each item in a gross income test for two things: is it taxable at all, and is it measured before or after expenses?",
+      "followups": [
+        "What if the rents were $2,700 for the year?",
+        "Do gifts Milo receives count toward the limit?",
+        "Does unemployment compensation count as gross income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00437.mcq-explain-choices": 1,
+    "MCQ-REG-00437.mcq-concept": 1,
+    "MCQ-REG-00437.mcq-steps": 1
+  }
+}

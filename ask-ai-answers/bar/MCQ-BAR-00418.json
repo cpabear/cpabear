@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00418",
+  "hash": "d4390c791bd3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00418.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.33. Inventory is not a quick asset, so cutting it leaves quick assets at $4,000,000, while repaying $2,000,000 of bank borrowing lowers current liabilities to $3,000,000: $4,000,000 ÷ $3,000,000 = 1.33.\n\n**0.80.** This is the quick ratio before the change: ($1,000,000 + $3,000,000) ÷ ($2,000,000 + $3,000,000) = $4,000,000 ÷ $5,000,000 = 0.80. Inventory is not in the ratio, but the repayment changes its denominator.\n\n**1.20.** This keeps the $2,000,000 freed as cash: ($1,000,000 + $2,000,000 + $3,000,000) ÷ $5,000,000 = 1.20. Sun Bear uses the cash to repay the bank, so cash ends where it started and current liabilities fall.\n\n**1.33.** This is the answer. Quick assets: cash $1,000,000 + receivables $3,000,000 = $4,000,000. Current liabilities: payables $2,000,000 + bank borrowing ($3,000,000 - $2,000,000) = $3,000,000. $4,000,000 ÷ $3,000,000 = 1.33.\n\n**2.67.** This is the current ratio after the change: ($1,000,000 + $3,000,000 + $4,000,000) ÷ $3,000,000 = $8,000,000 ÷ $3,000,000 = 2.67. It includes the remaining inventory, which the quick ratio leaves out.\n\nThe 0.5% price increase is there to distract. It affects income, not these balances.",
+      "followups": [
+        "Why isn't inventory a quick asset?",
+        "Would the current ratio change if the cash were kept?",
+        "How does just-in-time change days inventory outstanding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00418.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how freeing cash from inventory, and using it to repay debt, changes the liquidity ratios.\n\nThe quick ratio measures the ability to pay current liabilities from assets that turn into cash quickly, such as cash and receivables, leaving out inventory. Cutting inventory does not change quick assets by itself. What changes the ratio is how the freed cash is used. Here it repays bank borrowing, so quick assets end where they started and current liabilities fall.\n\n| | Before | After the change |\n|---|---:|---:|\n| Cash | $1,000,000 | $1,000,000 |\n| Receivables | 3,000,000 | 3,000,000 |\n| Inventory | 6,000,000 | 4,000,000 |\n| Current liabilities | 5,000,000 | 3,000,000 |\n| Quick ratio | 0.80 | 1.33 |\n| Current ratio | 2.00 | 2.67 |\n\nBoth ratios rise, because Sun Bear has paid off a current liability with an asset it no longer needs to hold. Working capital stays at $5,000,000 ($10,000,000 - $5,000,000 before, $8,000,000 - $3,000,000 after). The suppliers' price increase reduces income but does not change these balances. As in the chapter's Panda example, just-in-time's value lies partly in the cash it releases. See [Just-in-Time](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#just-in-time).",
+      "followups": [
+        "What if the cash retired long-term debt instead?",
+        "How do the quick and current ratios differ?",
+        "Is the price increase worth the cash released?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00418.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Quick assets before.** Cash $1,000,000 + receivables $3,000,000 = $4,000,000.\n2. **Current liabilities before.** Payables $2,000,000 + bank borrowing $3,000,000 = $5,000,000, for a quick ratio of 0.80.\n3. **Apply just-in-time.** Inventory falls $2,000,000 and cash rises $2,000,000.\n4. **Apply the repayment.** Cash falls $2,000,000, back to $1,000,000, and bank borrowing falls to $1,000,000.\n5. **Quick assets after.** $1,000,000 + $3,000,000 = $4,000,000.\n6. **Current liabilities after.** $2,000,000 + $1,000,000 = $3,000,000.\n7. **Quick ratio.** $4,000,000 ÷ $3,000,000 = 1.33.\n\nThe answer is 1.33.\n\nOn the exam, follow the cash: when a question frees cash and then spends it, the ratio changes through what the cash pays for.",
+      "followups": [
+        "What if Sun Bear repaid only $1,000,000?",
+        "What happens to working capital after the change?",
+        "How would the ratios look if the cash bought inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00418.mcq-explain-choices": 1,
+    "MCQ-BAR-00418.mcq-concept": 1,
+    "MCQ-BAR-00418.mcq-steps": 1
+  }
+}

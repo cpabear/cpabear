@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01439",
+  "hash": "c670dcf429bd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01439.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.0 times. DuPont analysis writes ROE as net profit margin × total asset turnover × equity multiplier, so turnover can be found once the equity multiplier is known.\n\n**1.5 times.** This treats 0.5 as the debt-to-assets ratio. If liabilities were half of assets, equity would be the other half and the multiplier 1 ÷ 0.5 = 2.0, giving 24% ÷ (8% × 2.0) = 1.5. But 0.5 is debt to equity: liabilities are half of equity, so the multiplier is 1.5.\n\n**2.0 times.** The equity multiplier is 1 + debt-to-equity = 1 + 0.5 = 1.5. Then 24% = 8% × turnover × 1.5, so turnover = 24% ÷ 12% = 2.0.\n\n**3.0 times.** This divides ROE by the margin, 24% ÷ 8% = 3.0, and stops. That 3.0 is turnover and the equity multiplier together. Leaving out leverage credits all of Bear's ROE to margin and turnover.\n\n**6.0 times.** This uses the debt-to-equity ratio itself as the multiplier: 24% ÷ (8% × 0.5) = 6.0. The multiplier is assets divided by equity, and since assets are liabilities plus equity, it is always 1 plus the debt-to-equity ratio, never less than 1.\n\nA check on the answer:\n\n| Component | Value |\n|---|---:|\n| Net profit margin | 8% |\n| Total asset turnover | 2.0 |\n| Return on assets (8% × 2.0) | 16% |\n| Equity multiplier | 1.5 |\n| ROE (16% × 1.5) | 24% |",
+      "followups": [
+        "What would ROE be if Bear's debt-to-equity rose to 1.0?",
+        "How does DuPont show whether leverage drove ROE?",
+        "Can two companies with equal ROE differ in risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01439.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests DuPont analysis, which breaks return on equity into three levers so you can see where the return comes from: ROE = net profit margin × total asset turnover × equity multiplier.\n\n- **Net profit margin** (net income ÷ net sales) is profitability.\n- **Total asset turnover** (net sales ÷ average total assets) is efficiency.\n- **Equity multiplier** (average total assets ÷ average total equity) is leverage.\n\nEach fraction's denominator cancels the next one's numerator, so the product is net income ÷ average equity. Because the identity always holds, you can solve for any one lever if you know ROE and the other two.\n\nApplied to Bear: the equity multiplier comes from the debt-to-equity ratio. Assets equal liabilities plus equity, so assets ÷ equity = 1 + liabilities ÷ equity = 1 + 0.5 = 1.5. Then 24% = 8% × turnover × 1.5, so turnover = 24% ÷ 12% = 2.0 times.\n\nBear's 24% ROE comes from a modest 8% margin and a turnover of 2.0, together a 16% return on assets, plus light leverage that lifts 16% to 24%.\n\nThe chapter's [DuPont Analysis](/far/specialized-reporting/financial-ratio-analysis#dupont-analysis) section works the model forward, and [Equity Multiplier](/far/specialized-reporting/financial-ratio-analysis#equity-multiplier) shows why the multiplier is 1 plus debt-to-equity.",
+      "followups": [
+        "How would a stock buyback change each DuPont lever?",
+        "What if Bear's margin fell to 6%?",
+        "How do you tell which lever drove a change in ROE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01439.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Convert debt-to-equity to the equity multiplier.** 1 + 0.5 = 1.5.\n2. **Set up DuPont.** 24% = 8% × turnover × 1.5.\n3. **Combine the known levers.** 8% × 1.5 = 12%.\n4. **Solve for turnover.** 24% ÷ 12% = 2.0 times.\n5. **Check.** 8% × 2.0 × 1.5 = 24%, which matches the ROE given.\n\nTotal asset turnover is 2.0 times. On the exam, when leverage is given as debt-to-equity, add 1 to get the equity multiplier before plugging it into DuPont.",
+      "followups": [
+        "What if the ratio given were debt-to-assets of 0.5?",
+        "What is Bear's return on assets?",
+        "What if Bear's turnover fell to 1.5?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01439.mcq-explain-choices": 1,
+    "MCQ-FAR-01439.mcq-concept": 1,
+    "MCQ-FAR-01439.mcq-steps": 1
+  }
+}

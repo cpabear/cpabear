@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00284",
+  "hash": "dff91f1209f7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00284.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $546,000. Adjusted basis is cost plus capital improvements minus depreciation and other recoveries. Replacing the warehouse's entire roof is a capital improvement, so its $60,000 is added. Repainting the interior and fixing a door keep the building in its ordinary operating condition, so they are deducted as repairs. The year's $14,000 of depreciation comes off: $500,000 + $60,000 - $14,000 = $546,000.\n\n**$486,000.** This deducts the roof as a repair: $500,000 - $14,000. Replacing an entire roof restores a major part of the building, so its cost is capitalized and added to basis.\n\n**$546,000.** This is the answer, as computed above.\n\n**$554,000.** This also capitalizes the $8,000 of interior painting: $546,000 + $8,000. Painting keeps the building in its ordinary operating condition, so it is deducted as a repair.\n\n**$560,000.** This adds the roof but leaves out the year's depreciation: $500,000 + $60,000. Depreciation reduces adjusted basis every year, and the $14,000 here already includes depreciation on the new roof.",
+      "followups": [
+        "Is a new HVAC system an improvement or a repair?",
+        "What if Polar had patched only part of the roof?",
+        "How much does Polar deduct for the painting and door?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00284.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: the line between capitalizing and expensing a cost, and adjusted basis.\n\nA cost that creates or improves an asset is capitalized: added to basis and recovered through depreciation. A cost that only keeps property in its ordinary operating condition is expensed in the current year.\n\n| Capitalize | Expense |\n|---|---|\n| Improvements that better, restore, or adapt property to a new use | Routine repairs and maintenance |\n| A new roof, HVAC system, or structural change | Painting, patching, and cleaning |\n\nAdjusted basis then follows from what was capitalized:\n\n$$\\text{Adjusted Basis} = \\text{Cost} + \\text{Capital Improvements} - \\text{Depreciation and Other Recoveries}$$\n\nFor Polar's warehouse, the $60,000 roof replacement restores a major part of the building, so it is a capital improvement. The $8,000 of interior painting and the $2,000 door repair are routine, and Polar deducts them for 2026. The $14,000 of depreciation, which already includes the new roof, reduces basis: $500,000 + $60,000 - $14,000 = $546,000. See [Capitalize or Expense?](/reg/property-transactions/determination-of-basis#capitalize-or-expense).",
+      "followups": [
+        "Would adding a new wing to the warehouse be capitalized?",
+        "How does the new roof get recovered over time?",
+        "Why isn't the painting added to basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00284.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with adjusted basis at January 1.** $500,000.\n2. **Sort the 2026 costs.** Roof replacement, $60,000: capital improvement. Interior painting, $8,000: repair, deducted. Loading dock door, $2,000: repair, deducted.\n3. **Add the improvement.** $500,000 + $60,000 = $560,000.\n4. **Subtract the year's depreciation.** The $14,000 already includes depreciation on the new roof: $560,000 - $14,000 = $546,000.\n\nOn the exam, sort every cost into capitalize or expense before you add anything, and subtract the year's depreciation when the question asks for basis at year-end.",
+      "followups": [
+        "What if Polar had also replaced the HVAC system?",
+        "What is Polar's 2026 deduction for repairs?",
+        "What would basis be if depreciation were $16,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00284.mcq-explain-choices": 1,
+    "MCQ-REG-00284.mcq-concept": 1,
+    "MCQ-REG-00284.mcq-steps": 1
+  }
+}

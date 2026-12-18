@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00013",
+  "hash": "04798aac21f6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00013.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0.80. The interest burden is earnings before taxes divided by EBIT: the share of operating income left after interest. EBT = $300,000 - $60,000 = $240,000, and $240,000 ÷ $300,000 = 0.80.\n\n**0.20.** This is interest expense over EBIT: $60,000 ÷ $300,000. It is the share of operating income that goes to lenders, the complement of the interest burden (1 - 0.80). The ratio in the model is the share kept, EBT ÷ EBIT.\n\n**0.60.** This is net income over EBIT: $180,000 ÷ $300,000. It combines two terms, the interest burden and the tax burden (0.80 × 0.75 = 0.60). The interest burden stops at earnings before taxes.\n\n**0.75.** This is the tax burden: net income of $240,000 - $60,000 = $180,000, divided by EBT of $240,000. It measures the effect of taxes, not interest.\n\n**0.80.** This is the answer: $240,000 ÷ $300,000 = 0.80.\n\nRevenue, average assets, and average equity serve the other three terms. They are not needed for the interest burden, but they let you check the whole model: 0.75 × 0.80 × 15% × 1.25 × 2.0 = 22.5%, which matches $180,000 ÷ $800,000.",
+      "followups": [
+        "What does a falling interest burden ratio tell an analyst?",
+        "How do the five components multiply back to ROE?",
+        "What is Kodiak's net profit margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00013.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the five-component DuPont model, which splits the net profit margin into three pieces so an analyst can see what eats into operating income.\n\nThe idea: of every dollar of operating income (EBIT), some goes to lenders as interest, some goes to the government as tax, and the rest is net income for the owners. The five-component model measures each step as the share kept.\n\nThe rule:\n\nROE = (Net income ÷ EBT) × (EBT ÷ EBIT) × (EBIT ÷ Revenue) × (Revenue ÷ Avg assets) × (Avg assets ÷ Avg equity)\n\n| Component | Measures | Kodiak |\n|---|---|---:|\n| Net income ÷ EBT | Tax burden | $180,000 ÷ $240,000 = 0.75 |\n| EBT ÷ EBIT | Interest burden | $240,000 ÷ $300,000 = 0.80 |\n| EBIT ÷ Revenue | Operating margin | $300,000 ÷ $2,000,000 = 15% |\n| Revenue ÷ Avg assets | Asset turnover | $2,000,000 ÷ $1,600,000 = 1.25 |\n| Avg assets ÷ Avg equity | Financial leverage | $1,600,000 ÷ $800,000 = 2.0 |\n\nEBT is EBIT less interest, $300,000 - $60,000 = $240,000, so the interest burden is 0.80, the answer. Kodiak keeps 80% of its operating income after paying its lenders.\n\nThe names can mislead: a \"burden\" ratio closer to 1.0 means a lighter burden. The interest burden and the leverage term also pull against each other. Debt raises the leverage term, 2.0 here, but the interest it carries lowers the interest burden ratio, offsetting part of the boost. See [Five-Component DuPont Model](/bar/business-analysis-historical/financial-statement-analysis#five-component-dupont-model).",
+      "followups": [
+        "Why is a higher interest burden ratio actually better?",
+        "What would the interest burden be with no debt?",
+        "How do the first three components relate to net profit margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00013.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recall the formula.** Interest burden = EBT ÷ EBIT.\n2. **Compute EBT.** EBIT less interest: $300,000 - $60,000 = $240,000.\n3. **Divide.** $240,000 ÷ $300,000 = 0.80.\n4. **Check against the other terms.** Net income is $240,000 - $60,000 of tax = $180,000. Tax burden 0.75 × interest burden 0.80 × operating margin 0.15 × turnover 1.25 × leverage 2.0 = 0.225, and $180,000 ÷ $800,000 = 22.5%. The model ties out.\n5. **Interpret.** Kodiak keeps 80 cents of each dollar of operating income after paying its lenders, and the other 20 cents goes to interest.\n\nThe answer is 0.80.\n\nOn the exam, write the five ratios as a chain, where each term's denominator is the next term's numerator: net income, EBT, EBIT, revenue, assets, equity. The interest burden is the link from EBIT down to EBT.",
+      "followups": [
+        "How would more debt change Kodiak's interest burden?",
+        "What is Kodiak's tax rate implied by the tax burden?",
+        "How do the three- and five-component models connect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00013.mcq-explain-choices": 1,
+    "MCQ-BAR-00013.mcq-concept": 1,
+    "MCQ-BAR-00013.mcq-steps": 1
+  }
+}

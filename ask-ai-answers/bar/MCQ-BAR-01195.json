@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01195",
+  "hash": "b10d650c1aad",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01195.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,100,000; $0. Government-wide, the donated land is recorded at its acquisition value, the price the county would pay to acquire equivalent land on the date of the gift, and the same amount is revenue. The land is not a current financial resource, so the general fund reports no revenue.\n\n**$0; $0.** This records no revenue in either statement. The general fund amount is right, but a donated capital asset is a voluntary nonexchange transaction, recognized as revenue (a capital contribution) in the government-wide statements when the county receives it.\n\n**$700,000; $0.** This uses the developer's cost from years earlier. A donated capital asset is measured at its acquisition value on the date of the gift; what the donor paid does not matter.\n\n**$1,050,000; $0.** This uses the price at which the land could be sold, an exit price. Acquisition value is an entry price: what the county would pay to acquire land with equivalent service potential, $1,100,000.\n\n**$1,100,000; $0.** This is the answer. The $20,000 of recording fees is a general fund expenditure, not a reduction of the donation revenue.",
+      "followups": [
+        "Does the land appear anywhere in the general fund?",
+        "What if the developer donated a building instead?",
+        "Why isn't the land a current financial resource?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01195.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a donated capital asset is measured and why the two sets of statements report it so differently.\n\nA developer that gives a county land makes a **voluntary nonexchange transaction**. In the government-wide statements, the county records the land at its **acquisition value**: the price it would pay on the date of the gift to acquire an asset with equivalent service potential. It recognizes the same amount as revenue, a capital contribution, when it receives the land. Acquisition value is an entry price, so neither the donor's old cost nor the price the land could be sold for is the measure.\n\n| Value given | Amount | Used? |\n|---|--:|---|\n| Developer's cost | $700,000 | No: the donor's historical cost |\n| Price to acquire equivalent land | 1,100,000 | Yes: acquisition value |\n| Price the land could be sold for | 1,050,000 | No: an exit price |\n\nGovernment-wide, the county records:\n\n```journal\nYear 2\nDr. Land[a] 1,100,000\nCr. Capital Contributions[r] 1,100,000\n```\n\nThe governmental funds use the current financial resources measurement focus. Land cannot be spent to pay the year's bills, so the general fund records neither the land nor any revenue; its only entry is the $20,000 of recording fees, an expenditure. So the answer is $1,100,000 government-wide and $0 in the general fund. See [Endowments and Donated Capital Assets](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#endowments-and-donated-capital-assets).",
+      "followups": [
+        "Would the land be depreciated after the gift?",
+        "Why is acquisition value an entry price?",
+        "What if the gift were cash earmarked for buying land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01195.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the gift.** Donated land is a voluntary nonexchange transaction, and all eligibility requirements are met when the county receives it.\n2. **Pick the measure.** Acquisition value, the price the county would pay to acquire equivalent land on the gift date: $1,100,000. Not the developer's $700,000 cost or the $1,050,000 exit price.\n3. **Government-wide revenue.** The same amount as the asset: $1,100,000.\n4. **General fund revenue.** The land is not a current financial resource, so there is no revenue: $0. The $20,000 of recording fees is an expenditure.\n5. **Answer in the order asked.** $1,100,000; $0.\n\nThe answer is $1,100,000; $0.\n\nOn the exam, a donated capital asset never produces general fund revenue. When three values are given, pick the one that answers \"What would we pay to get it?\"",
+      "followups": [
+        "What would the general fund report for the recording fees?",
+        "What if equivalent land would cost only $900,000?",
+        "What if the developer had donated equipment instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01195.mcq-explain-choices": 1,
+    "MCQ-BAR-01195.mcq-concept": 1,
+    "MCQ-BAR-01195.mcq-steps": 1
+  }
+}

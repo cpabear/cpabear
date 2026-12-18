@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00738",
+  "hash": "3df1af20db16",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00738.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to examine every account created during those two weeks of coverage. The cause touched every account the covering administrator created, so the service auditor identifies the whole affected group rather than sampling further.\n\n**Select 15 more accounts at random and evaluate all 40 together.** Extending a random sample suits a deviation with a one-time cause, where finding nothing more helps confirm it was isolated. Here the cause is the administrator not knowing the rule for two weeks. That cause affected every account he created in that window, and more random items drawn from the whole year would mostly land outside it and add little.\n\n**Examine every account created during those two weeks of coverage.** This is the answer. All 3 deviations cluster around one person and one window, the chapter's sign of a systematic cause. Examining every account created in those two weeks shows the full extent of the failure, which the service auditor then reports with the number of items tested.\n\n**Obtain management's written statement that no other accounts lack approval.** A representation is no substitute for evidence the service auditor can get directly. The affected accounts exist in the system and can be examined.\n\n**Conclude the control was effective, since he no longer covers the help desk.** Fixing the cause going forward does not change what happened during the period. And 3 deviations in a sample of 25 are far more than a sample of that size can support, since samples are planned on the expectation of none.\n\nOnce the affected accounts are examined, the service auditor reports the deviations and evaluates whether CC6.2 was met, considering any other controls that address the risk in time.",
+      "followups": [
+        "What if the deviations were spread across different administrators?",
+        "How would the results describe the two-week examination?",
+        "Is this a design deficiency since he didn't know the rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00738.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between an isolated and a systematic deviation, and how that difference decides what the service auditor does next.\n\nThe idea: once a deviation's cause is known, the next question is how far that cause could reach. A one-time slip reaches one item. A cause tied to a person, a period, a system change, or a location reaches every item it touched. The response should match the reach.\n\nThe rule:\n\n| | Isolated | Systematic |\n|---|---|---|\n| Cause | One-time, such as a ticket closed by mistake | Affects every item it touches, such as a broken interface |\n| Response | Extend the sample; finding nothing more helps confirm it | Identify and examine every affected item, since more random sampling adds little |\n| Warning sign | Scattered, unrelated | Clustered in one month, location, or employee |\n\nApplied to Bear Co.: all 3 accounts without approval were created by the same administrator during the two weeks he covered the help desk, and he did not know approval was required. Every account he created in that window was exposed to the same cause. The efficient and persuasive response is to examine all of them. Management's written statement would not be evidence, and his return to his usual role does not erase the deviations.\n\nSo the next step is to examine every account created during those two weeks of coverage, report the deviations with the number of items tested, and evaluate whether CC6.2 was met. See [Isolated or Systematic](/isc/soc-engagements/evaluating-soc-2-controls#isolated-or-systematic).",
+      "followups": [
+        "Why does extra random sampling add little here?",
+        "What clusters suggest a systematic cause?",
+        "How does the auditor decide whether CC6.2 was still met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00738.mcq-explain-choices": 1,
+    "MCQ-ISC-00738.mcq-concept": 1,
+    "MCQ-ISC-00738.mcq-remember": 1
+  }
+}

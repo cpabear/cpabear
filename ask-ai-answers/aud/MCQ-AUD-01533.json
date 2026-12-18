@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01533",
+  "hash": "011748e03965",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01533.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Accounts payable is a liability with a credit balance, so its roll-forward adds credits and subtracts debits.\n\n**$40,000.** This is the answer. Beginning balance plus credits minus debits: $640,000 + $7,300,000 - $7,180,000 = $760,000. The trial balance shows $720,000, so the file produces $40,000 more than the ledger. The file either holds credits that never posted or is missing debits that did.\n\n**$80,000.** This is the change in the trial balance over the year, $720,000 - $640,000. It compares the two balances without using the file at all, so it cannot reveal whether the file is complete.\n\n**$120,000.** This is the file's net activity, $7,300,000 - $7,180,000. It is one input to the roll-forward, but it leaves out the beginning balance and the comparison with the trial balance.\n\n**$200,000.** This rolls payables forward as if they were an asset, adding debits and subtracting credits: $640,000 + $7,180,000 - $7,300,000 = $520,000, which is $200,000 below the $720,000 trial balance. Debits decrease a liability, so the signs are reversed.\n\n| Step | Amount |\n|---|---:|\n| Beginning balance | $640,000 |\n| Add credits in the file | 7,300,000 |\n| Less debits in the file | (7,180,000) |\n| Ending balance per file | $760,000 |\n| Trial balance | 720,000 |\n| Difference | $40,000 |\n\nThe January 12, Year 3, close date does not enter the roll-forward. It matters later, when the auditor filters for entries posted after the close but dated in Year 2.",
+      "followups": [
+        "How would the roll-forward work for an asset account?",
+        "What should the auditor do about the $40,000 difference?",
+        "How are post-closing entries identified in the file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01533.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first of two steps that make journal entry analytics trustworthy: proving the journal entry file is complete.\n\nThe idea: auditors test journal entries in every audit as a response to the risk of management override, and analytics let them examine every entry in the year. But if the file is missing entries, the analysis could miss exactly the ones that matter. So before selecting anything, the auditor proves that the file accounts for every change in each account.\n\nThe rule is a roll-forward. For each account, the beginning balance (agreed to the prior year's audited balances) plus the debits and minus the credits in the file should equal the ending balance in the trial balance. For an account with a credit balance, such as a liability, the credits add and the debits subtract. Any difference means the file is missing entries or holds entries the ledger does not, and the auditor resolves it first.\n\nAt Grizzly, accounts payable started at $640,000. Credits of $7,300,000 add and debits of $7,180,000 subtract, giving $760,000. The trial balance shows $720,000, so the file and the ledger differ by $40,000. Until that is explained, the auditor cannot rely on the file to select entries.\n\nSee [Journal Entry Analytics](/aud/audit-evidence-and-procedures/audit-data-analytics#journal-entry-analytics).",
+      "followups": [
+        "Why does the beginning balance come from audited statements?",
+        "What fraud characteristics do auditors look for in entries?",
+        "Why do I need both posting and effective dates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01533.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the audited beginning balance.** Accounts payable: $640,000.\n2. **Decide the signs.** Payables are a liability with a credit balance, so credits increase the balance and debits decrease it.\n3. **Roll forward.** $640,000 + $7,300,000 - $7,180,000 = $760,000.\n4. **Compare with the trial balance.** $760,000 - $720,000 = $40,000.\n5. **Set aside what is not needed.** The close date is for the post-closing filter, not the roll-forward.\n\nThe file fails to reconcile by $40,000. Exam habit: before computing, write down whether the account normally carries a debit or a credit balance, then add the side that increases it.",
+      "followups": [
+        "What if the file produced less than the trial balance?",
+        "How would I roll forward an allowance account?",
+        "Does the roll-forward need to cover every account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01533.mcq-explain-choices": 1,
+    "MCQ-AUD-01533.mcq-concept": 1,
+    "MCQ-AUD-01533.mcq-steps": 1
+  }
+}

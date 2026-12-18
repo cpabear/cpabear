@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00136",
+  "hash": "0ce9fa34401a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00136.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. Compensatory damages put Panda where it would have been if Cub had performed, which is the extra cost of the cheapest reasonable substitute: $68,000 - $60,000 = $8,000. Panda's other losses fail one of the two limits on damages, mitigation and foreseeability.\n\n**$8,000.** This is the answer. Cub's repudiation left Panda needing the same roof. Two equally qualified roofers bid, and the lower bid, $68,000, was $8,000 more than Cub's $60,000 price. That is what Cub's breach cost Panda.\n\n**$15,000.** This uses the $75,000 Panda actually paid: $75,000 - $60,000. Panda had a duty to mitigate and cannot recover losses it could reasonably have avoided. Choosing the higher of two equally good bids for no reason cost an avoidable $75,000 - $68,000 = $7,000.\n\n**$18,000.** This adds the $10,000 of lost rent to the $8,000. Lost rent from a delayed tenant is a consequential damage, recoverable only if it was reasonably foreseeable when the contract was made. Cub did not know, and had no reason to know, about the tenant.\n\n**$25,000.** This ignores both limits: $75,000 - $60,000 = $15,000, plus the $10,000 of lost rent. It charges Cub for the avoidable $7,000 and for the unforeseeable rent.",
+      "followups": [
+        "What if Panda had a good reason to pick the $75,000 roofer?",
+        "What if Panda had told Cub about the tenant?",
+        "Could Panda get specific performance instead of damages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00136.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how contract damages are measured and the two limits on them.\n\nCompensatory damages put the injured party where it would have been if the contract had been performed. When a contractor walks away before starting, that usually means the extra cost of getting the same work from someone else.\n\nTwo limits keep damages from going further:\n\n- **Mitigation.** The injured party must take reasonable steps to limit its losses and cannot recover damages it could reasonably have avoided.\n- **Foreseeability.** Consequential damages, losses that flow from the breach, are recoverable only if they were reasonably foreseeable when the contract was made.\n\n| Panda's loss | Amount | Recoverable? |\n|---|---|---|\n| Cheapest reasonable substitute over the contract price: $68,000 - $60,000 | $8,000 | Yes |\n| Extra cost of the pricier roofer: $75,000 - $68,000 | $7,000 | No, avoidable |\n| Lost rent from the delayed tenant | $10,000 | No, unforeseeable when the contract was made |\n\nPanda's damages are $8,000. The test for foreseeability looks back to when the contract was made, so it does not matter that the lost rent was real and flowed from the breach. Cub had no reason to know about the tenant. See [Remedies for Breach](/reg/business-law/contracts#remedies-for-breach).",
+      "followups": [
+        "When are punitive damages available for breach?",
+        "What is anticipatory repudiation?",
+        "How do liquidated damages fit with these limits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00136.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the contract price.** Cub agreed to do the job for $60,000.\n2. **Find the cheapest reasonable substitute.** Panda received bids of $68,000 and $75,000 from equally qualified roofers. The duty to mitigate limits Panda to the lower one: $68,000.\n3. **Compute compensatory damages.** $68,000 - $60,000 = $8,000.\n4. **Drop the avoidable cost.** Panda paid $75,000 for no particular reason. The extra $75,000 - $68,000 = $7,000 could have been avoided, so it is not recoverable.\n5. **Test the consequential loss.** The $10,000 of lost rent flowed from the delay, but Cub did not know, and had no reason to know, about the tenant when the contract was made. It was not reasonably foreseeable, so it is not recoverable.\n6. **Total.** $8,000.\n\nOn the exam, when a question gives two substitute prices, look for the reason behind the choice. Without a good reason for the higher one, damages are measured with the lower.",
+      "followups": [
+        "What if the only bid had been $75,000?",
+        "Did Panda have to wait until the job's due date to sue?",
+        "What would rescission and restitution give Panda instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00136.mcq-explain-choices": 1,
+    "MCQ-REG-00136.mcq-concept": 1,
+    "MCQ-REG-00136.mcq-steps": 1
+  }
+}

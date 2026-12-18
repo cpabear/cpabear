@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00563",
+  "hash": "d26ca90c9870",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00563.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $32,000. The repricing is a modification of unvested options, so its incremental cost, ($7 - $3) × 6,000 = $24,000, is added to the $40,000 of original cost not yet recognized ($60,000 - $20,000). The $64,000 total is spread over the 2 remaining years: $32,000 in each of Years 2 and 3.\n\n**$20,000.** This ignores the repricing and keeps recognizing the original $60,000 / 3 = $20,000 a year. Lowering the exercise price gives the employees $24,000 of extra value, and that is compensation too.\n\n**$32,000.** This is the answer: ($40,000 + $24,000) / 2 = $32,000.\n\n```journal\nDec 31, Year 2\nDr. Compensation Expense[x] 32,000\nCr. Additional Paid-In Capital (Stock Options)[e] 32,000\n```\n\n**$41,000.** This treats the whole $42,000 fair value of the repriced options (6,000 × $7) as incremental cost: ($40,000 + $42,000) / 2 = $41,000. The employees gave up options worth $3 each, so only the $4 increase per option is new value.\n\n**$44,000.** This expenses the $24,000 of incremental cost at once, as for vested options, on top of the original $20,000 for the year: $20,000 + $24,000 = $44,000. These options are unvested, so the incremental cost is spread over the remaining service period with the original cost not yet recognized.\n\nTotal cost over the three years is $20,000 + $32,000 + $32,000 = $84,000: the original $60,000 plus the $24,000 of incremental value.",
+      "followups": [
+        "What if the options had already vested?",
+        "What if the repriced options were worth $2?",
+        "How would the exercise entry reflect the repricing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00563.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a modification of an **unvested** award is spread over the remaining service.\n\nThe idea: a repricing is treated as an exchange of the old options for new ones. The employees give up options worth $3 each just before the change and receive options worth $7, so they gain $4 per option, $24,000 in all. That gain is extra compensation. Because the employees still have to work until the end of Year 3 to earn the options, the extra cost is earned over that remaining service, along with the original cost not yet recognized.\n\nThe rule:\n\n- Incremental cost = fair value after the modification less fair value immediately before.\n- For an unvested award, add it to the unrecognized grant-date cost and spread the total over the remaining service period.\n- The original grant-date cost is still recognized in full.\n\n| | Amount |\n|---|--:|\n| Original grant-date cost (6,000 × $10) | $60,000 |\n| Less: recognized in Year 1 | (20,000) |\n| Original cost not yet recognized | $40,000 |\n| Incremental cost ($4 × 6,000) | 24,000 |\n| Cost for Years 2 and 3 | $64,000 |\n| Per year (2 years) | $32,000 |\n\nHad the options been vested, the $24,000 would have been expensed at once instead. See [Example: Bear Co. Reprices Its Options](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-reprices-its-options).",
+      "followups": [
+        "Why isn't the incremental cost expensed at once here?",
+        "What if Bear had canceled the options instead?",
+        "Does the original cost change after a repricing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00563.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Original cost.** 6,000 × $10 = $60,000, at $20,000 a year. Recognized in Year 1: $20,000.\n2. **Unrecognized original cost.** $60,000 - $20,000 = $40,000.\n3. **Incremental cost.** Fair value after less fair value just before: ($7 - $3) × 6,000 = $24,000.\n4. **Pool the remaining cost.** $40,000 + $24,000 = $64,000.\n5. **Spread over the remaining service.** The options cliff-vest at the end of Year 3, so 2 years remain: $64,000 / 2 = $32,000.\n6. **Check the total.** $20,000 + $32,000 + $32,000 = $84,000 = $60,000 + $24,000.\n\nThe answer is $32,000.\n\nOn the exam, a repricing of unvested options pools two amounts: the original cost still unrecognized and the incremental cost. Spread the pool, not just the increment.",
+      "followups": [
+        "What is the Year 3 expense?",
+        "What if the repricing came on January 1, Year 3?",
+        "How much ends up in APIC for the options?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00563.mcq-explain-choices": 1,
+    "MCQ-BAR-00563.mcq-concept": 1,
+    "MCQ-BAR-00563.mcq-steps": 1
+  }
+}

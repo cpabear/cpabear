@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00069",
+  "hash": "5308b0a63c6d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00069.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 15,000. One shift cannot reach the target, so the answer must come from the two-shift fixed costs and must fall inside the two-shift range. Each board contributes $40 - $25 = $15.\n\n**8,000.** This is the breakeven point on one shift, $120,000 ÷ $15. It leaves out the $60,000 target, which the contribution margin must also cover.\n\n**11,000.** This is the breakeven point with two shifts, $165,000 ÷ $15. It also leaves out the target operating income.\n\n**12,000.** This uses one shift's fixed costs: ($120,000 + $60,000) ÷ $15 = 12,000. But one shift can make only 10,000 boards, so the result falls outside the range where $120,000 of fixed costs applies, and it is not a solution. At its 10,000-board limit, one shift earns only 10,000 × $15 - $120,000 = $30,000.\n\n**15,000.** This is the answer: ($165,000 + $60,000) ÷ $15 = 15,000 boards, which is above 10,000 and so inside the two-shift range. Check: 15,000 × $15 = $225,000, less $165,000, leaves $60,000.",
+      "followups": [
+        "Where are Moon Bear's two breakeven points?",
+        "What if the target were only $20,000?",
+        "Should Moon Bear ever sell 10,500 boards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00069.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests CVP analysis when fixed costs step up. The breakeven and target-profit formulas assume one level of fixed costs. A step-fixed cost, such as a second shift, creates a higher level above some volume, and each level holds only within its own range.\n\nThe rule: compute the answer at each level of fixed costs, and keep only a result that falls inside the range where that level applies. A result outside its own range is not a solution.\n\n| | One shift | Two shifts |\n|---|---|---|\n| Range | Up to 10,000 boards | Above 10,000 boards |\n| Fixed costs | $120,000 | $165,000 |\n| Boards for the $60,000 target | ($120,000 + $60,000) ÷ $15 = 12,000 | ($165,000 + $60,000) ÷ $15 = 15,000 |\n| Inside its range? | No | Yes |\n\nThe one-shift result, 12,000 boards, is more than one shift can make, so it is thrown out; at its 10,000-board limit, one shift earns only $150,000 - $120,000 = $30,000. The two-shift result, 15,000 boards, lies above 10,000, so it holds.\n\nThe same logic gives Moon Bear two breakeven points, 8,000 boards on one shift and 11,000 with two. Just above 10,000 boards, adding the second shift would turn a $30,000 profit into a loss. See [Breakeven When Fixed Costs Step Up](/bar/business-analysis-historical/managerial-and-cost-accounting#breakeven-when-fixed-costs-step-up).",
+      "followups": [
+        "Can a company really have two breakeven points?",
+        "What volume makes the second shift worth adding?",
+        "Is a second shift a step-fixed cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00069.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Contribution margin.** $40 - $25 = $15 a board.\n2. **Try one shift.** ($120,000 + $60,000) ÷ $15 = 12,000 boards.\n3. **Check the range.** One shift makes at most 10,000 boards, so 12,000 is outside its range and not a solution. At 10,000 boards, one shift earns only 10,000 × $15 - $120,000 = $30,000.\n4. **Try two shifts.** ($165,000 + $60,000) ÷ $15 = $225,000 ÷ $15 = 15,000 boards.\n5. **Check the range.** 15,000 is above 10,000, inside the two-shift range, so it holds.\n6. **Verify.** 15,000 × $15 = $225,000, and $225,000 - $165,000 = $60,000.\n\nThe answer is 15,000 boards.\n\nOn the exam, whenever a question gives a capacity limit and a second level of fixed costs, check every result against the range it came from.",
+      "followups": [
+        "What is the breakeven point with two shifts?",
+        "How much profit does one shift earn at full capacity?",
+        "What if one shift could make 12,000 boards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00069.mcq-explain-choices": 1,
+    "MCQ-BAR-00069.mcq-concept": 1,
+    "MCQ-BAR-00069.mcq-steps": 1
+  }
+}

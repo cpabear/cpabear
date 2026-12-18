@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01173",
+  "hash": "fb4dc9fa28d7",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01173.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 99.00%. September has 43,200 minutes, the unannounced outage took 432 of them, and the commitment excludes announced maintenance.\n\n**98.72%.** This counts the 2 hours of announced maintenance as downtime: 432 + 120 = 552 minutes, and (43,200 - 552) / 43,200 = 98.72%. Grizzly's commitment excludes maintenance announced at least 72 hours in advance, and this window was announced a week earlier.\n\n**99.00%.** This is the answer. September has 30 × 24 × 60 = 43,200 minutes. The outage lasted 7 × 60 + 12 = 432 minutes. Availability was (43,200 - 432) / 43,200 = 42,768 / 43,200 = 99.00%.\n\n**99.03%.** This uses a 31-day month: 31 × 24 × 60 = 44,640 minutes, and (44,640 - 432) / 44,640 = 99.03%. September has 30 days.\n\n**99.10%.** This subtracts only the part of the outage beyond what the commitment allows. The allowance is 0.1% of 43,200 = 43.2 minutes, the excess is 432 - 43.2 = 388.8 minutes, and (43,200 - 388.8) / 43,200 = 99.10%. Availability counts all unannounced downtime; the allowance only tells you whether the commitment was met.\n\nWhy it matters for DC4: the outage came from a control failure (a failed configuration change) and caused a significant failure to meet the availability commitment, ten times the allowed downtime. The disclosure gives its nature, timing, extent, and disposition, and the month's availability beside the 99.9% commitment shows the extent. The $18,000 of service credits is part of the disposition, not the calculation.",
+      "followups": [
+        "What else must Grizzly's DC4 disclosure say about the outage?",
+        "Would a 30-minute outage have been a system incident?",
+        "Does disclosing the outage settle the opinions on the controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01173.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the DC4 disclosure of an availability incident and how its extent is measured.\n\nThe idea: SOC 2® system incidents are not only breaches. An outage that causes a significant failure to meet an availability commitment is a system incident, and users need to know how big it was. The month's availability beside the commitment tells them in one number.\n\nThe rule: DC4 requires disclosure of incidents that resulted from controls that were not suitably designed or operating effectively, or that otherwise caused a significant failure to achieve a service commitment or system requirement. For each, the description gives the nature, timing, extent (or effect), and disposition.\n\nApplied here: Grizzly's 99.9% commitment allows 0.1% of September's 43,200 minutes, or 43.2 minutes, of unannounced downtime. The failed configuration change caused 432 minutes, ten times that, so the outage qualifies on both grounds: a control failure and a significant failure of the commitment. Announced maintenance is excluded by the commitment's own terms, so availability was (43,200 - 432) / 43,200 = 99.00%. A suitable disclosure would say that on September 14 a failed configuration change made the platform unavailable for 7 hours and 12 minutes, that September availability was 99.00% against a 99.9% commitment, and that affected customers received service credits, along with any steps Grizzly took to prevent a repeat.\n\nThe chapter works the same calculation for Polar's March outage in the case's [Solution](/isc/soc-engagements/evaluating-the-system-description#solution).",
+      "followups": [
+        "Why doesn't it matter that this was not a security breach?",
+        "What did Polar's March disclosure say?",
+        "What if the maintenance was announced only 24 hours ahead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01173.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the minutes in the month.** September has 30 days: 30 × 24 × 60 = 43,200 minutes.\n2. **Convert the outage to minutes.** 7 hours and 12 minutes = 7 × 60 + 12 = 432 minutes.\n3. **Decide what counts as downtime.** The 2-hour window was announced a week ahead, more than the 72 hours the commitment requires, so it is excluded. Only the 432 minutes count.\n4. **Compute availability.** (43,200 - 432) / 43,200 = 42,768 / 43,200 = 99.00%.\n5. **Compare with the commitment.** The commitment allows 0.1% × 43,200 = 43.2 minutes. The outage was 432 / 43.2 = 10 times that, a significant failure, so DC4 requires disclosure.\n6. **Set aside the extra facts.** The $18,000 of service credits belongs in the disposition, not the calculation.\n\nThe disclosure should report 99.00%. On the exam, count the days in the month before you multiply, and read the commitment's exclusions before you add up downtime.",
+      "followups": [
+        "How would the answer change in a 31-day month?",
+        "How many minutes would a 99.95% commitment allow?",
+        "Is the outage disclosed if no control failed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01173.mcq-explain-choices": 1,
+    "MCQ-ISC-01173.mcq-concept": 1,
+    "MCQ-ISC-01173.mcq-steps": 1
+  }
+}

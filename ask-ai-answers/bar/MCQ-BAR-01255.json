@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01255",
+  "hash": "033a0b390ee3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01255.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.33. Under ASC 450, a loss contingency that is probable and can be reasonably estimated is accrued, while one that is only reasonably possible is disclosed in the notes. Only the first lawsuit changes the balance sheet.\n\n**1.50.** This records neither lawsuit, so it is the ratio before considering them: $600,000 ÷ $400,000. The first lawsuit meets both tests for accrual, probable and reasonably estimable, so it must be recorded.\n\n**1.75.** This adds the $100,000 liability but leaves equity at $400,000: $700,000 ÷ $400,000. The accrual has two sides. The debit is a loss, which reduces net income and so retained earnings, and equity falls to $300,000.\n\n**2.33.** This is the answer. Accruing the probable loss raises liabilities to $700,000 and lowers equity to $300,000, and $700,000 ÷ $300,000 = 2.33.\n\n**5.67.** This accrues both lawsuits: liabilities of $850,000 and equity of $150,000. A reasonably possible loss is disclosed, not accrued, so the $150,000 stays out of the balance sheet.\n\n| Lawsuit | Likelihood | Reporting | Effect on the balance sheet |\n|---|---|---|---|\n| First | Probable and estimable | Accrued and disclosed | Liabilities up $100,000, equity down $100,000 |\n| Second | Reasonably possible | Disclosed only | None |\n\nThe second lawsuit still matters to an analyst. It appears only in the notes, so a ratio computed from the balance sheet will never find it. If that loss occurred too, debt-to-equity would rise to 5.67.",
+      "followups": [
+        "How is a remote loss contingency reported?",
+        "How would a lawsuit settled after year-end be treated?",
+        "How would the accrual change debt-to-assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01255.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why some events appear in the notes but not in the amounts, and what that does to ratios. ASC 450 sorts loss contingencies by likelihood:\n\n- **Probable and reasonably estimable:** accrued as a liability and a loss, and disclosed.\n- **Reasonably possible:** disclosed in the notes, not accrued.\n- **Remote:** generally not reported.\n\nThe idea is that the statements record obligations that are likely and measurable, and the notes warn about risks that are real but not likely enough to record.\n\nFor Grizzly, the first lawsuit is probable and estimated at $100,000, so it is accrued:\n\n```journal\nDr. Loss from Litigation[lo] 100,000\n    Cr. Estimated Litigation Liability[l] 100,000\n```\n\nThe liability raises total liabilities to $700,000, and the loss closes to retained earnings, so equity falls to $300,000. Debt-to-equity is $700,000 ÷ $300,000 = 2.33. The second lawsuit, only reasonably possible, appears in the notes alone and leaves the ratio unchanged.\n\nThat is the analyst's point in this section: a ratio computed from the statements cannot see what is only in the notes. Reading them shows that Grizzly's debt-to-equity would jump to 5.67 if the second lawsuit went against it too. The same section covers subsequent events, where a condition that arose after year-end is disclosed without being recognized.\n\nSee [Events Reported Only in the Notes](/bar/business-analysis-historical/financial-statement-analysis#events-reported-only-in-the-notes).",
+      "followups": [
+        "How are subsequent events after year-end treated?",
+        "Why is a remote loss usually not reported?",
+        "Would the current ratio change from this accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01255.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each lawsuit.** The first is probable and reasonably estimable, so it is accrued. The second is reasonably possible, so it is disclosed only and changes no amount.\n2. **Adjust liabilities.** The accrual adds the estimated liability: $600,000 + $100,000 = $700,000.\n3. **Adjust equity.** The loss reduces net income and so retained earnings: $400,000 - $100,000 = $300,000.\n4. **Compute debt-to-equity.** $700,000 ÷ $300,000 = 2.33.\n\nThe answer is 2.33. On the exam, remember that every accrued loss has two sides: it adds to liabilities and takes from equity.",
+      "followups": [
+        "What would debt-to-assets be after the accrual?",
+        "What if both losses were probable and estimable?",
+        "What if the second loss were remote instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01255.mcq-explain-choices": 1,
+    "MCQ-BAR-01255.mcq-concept": 1,
+    "MCQ-BAR-01255.mcq-steps": 1
+  }
+}

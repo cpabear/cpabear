@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01107",
+  "hash": "6a98eedba543",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01107.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,938. A note with an unreasonably low stated rate is recorded at the present value of its cash flows at the market rate, and the effective interest method then applies the market rate to that carrying amount.\n\n**$6,000.** This is only the stated interest Bear collects, $200,000 × 3%. Because the note was recorded at $174,229, below its face amount, interest income also includes the amortization of the $25,771 discount.\n\n**$7,938.** This is the discount amortization alone, $13,938 - $6,000. It leaves out the $6,000 of stated interest, which is interest income as well.\n\n**$13,938.** This is the answer. The note's present value is $200,000 × 0.793832 + $6,000 × 2.577097 = $158,766 + $15,463 = $174,229, and 8% of that is $13,938.\n\n**$16,000.** This applies the 8% market rate to the $200,000 face amount. Bear's investment in the note is its carrying amount, $174,229, not its face, and the effective interest method applies the market rate to the carrying amount.\n\nOver the three years, interest income grows as the carrying amount climbs toward $200,000. The Year 1 entry:\n\n```journal\nDec 31, Year 1\nDr. Cash[a] 6,000\nDr. Discount on notes receivable[ca] 7,938\n    Cr. Interest income[r] 13,938\n```",
+      "followups": [
+        "What sales revenue does Bear record on January 1, Year 1?",
+        "What is the note's carrying amount after Year 1?",
+        "When can Bear skip discounting a note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01107.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to account for a note receivable whose stated rate is unreasonably low.\n\nThe idea: a 3% note when the market charges 8% means part of the price Bear charged is really hidden financing. To keep sales and interest honest, Bear splits the note: the present value of its cash flows is the sale, and the rest is interest earned over the note's life.\n\nThe rule: an interest-bearing note at a market rate is recorded at face. A non-interest-bearing note, or one with an unreasonably low stated rate, is recorded at the present value of its future cash receipts, discounted at the market rate. The difference from face is a discount, amortized to interest income under the effective interest method: each year's interest income is the market rate times the carrying amount at the start of the year.\n\nApplied to Bear: the cash flows are $200,000 at maturity and $6,000 of interest each year. Their present value at 8% is $200,000 × 0.793832 + $6,000 × 2.577097 = $174,229, so Bear records sales revenue of $174,229 and a $25,771 discount. Year 1 interest income is $174,229 × 8% = $13,938: $6,000 received in cash and $7,938 of discount amortization, which raises the carrying amount to $182,167.\n\nSee [Notes Receivable](/far/assets/cash-and-receivables#notes-receivable).",
+      "followups": [
+        "What would Year 2 interest income be?",
+        "How would an established cash price change the measurement?",
+        "Why not record the note at its $200,000 face amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01107.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the principal.** $200,000 × 0.793832 = $158,766.\n2. **Value the stated interest.** $200,000 × 3% = $6,000 a year, paid at year-end, an ordinary annuity: $6,000 × 2.577097 = $15,463.\n3. **Add for the carrying amount.** $158,766 + $15,463 = $174,229.\n4. **Apply the market rate.** $174,229 × 8% = $13,938.\n5. **Split it, as a check.** $6,000 is cash; $13,938 - $6,000 = $7,938 is discount amortization.\n6. **Answer.** Interest income for Year 1 is $13,938.\n\nExam habit: apply the market rate to the carrying amount, never to the face, and treat interest paid at year-end as an ordinary annuity.",
+      "followups": [
+        "What is the carrying amount at December 31, Year 1?",
+        "What if interest were paid at the start of each year?",
+        "How much sales revenue does Bear record?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01107.mcq-explain-choices": 1,
+    "MCQ-FAR-01107.mcq-concept": 1,
+    "MCQ-FAR-01107.mcq-steps": 1
+  }
+}

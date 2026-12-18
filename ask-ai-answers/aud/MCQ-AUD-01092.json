@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01092",
+  "hash": "96ee7b19f463",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01092.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is limited assurance; a conclusion that no material modifications are known. A review of interim financial information consists mainly of analytical procedures and inquiries, so it supports only limited assurance, and the report expresses a conclusion rather than an opinion.\n\n**Limited assurance; a conclusion that no material modifications are known.** This is the answer. The report says that, based on the review, the auditor is not aware of any material modifications that should be made for the interim information to conform with the applicable framework.\n\n**Limited assurance; an opinion that the information is fairly presented.** The first half is right, but a review does not support an opinion. The report gives a conclusion and states that no opinion is expressed.\n\n**Reasonable assurance; a conclusion that no material modifications are known.** The second half is right, but reasonable assurance comes only from an audit, with tests of details and evidence from outside the entity that a review generally does not obtain.\n\n**Reasonable assurance; an opinion that the information is fairly presented.** That describes an audit. A review is substantially narrower in scope.\n\nThat Bear will send the interim information and the report to its lender changes neither half. The level of assurance and the form of the report follow from the work done, not from who reads the report.",
+      "followups": [
+        "Why can't a review support an opinion?",
+        "What procedures make up most of a review?",
+        "Does the review report say the work was less than an audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01092.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a review is and what its report says. In plain English, an audit gathers enough evidence for the auditor to say the statements are fairly presented. A review gathers much less, mostly by asking questions and looking for odd relationships in the numbers, so the auditor can only say whether anything came to its attention that needs fixing.\n\n| Characteristic | Audit | Review of interim financial information |\n|---|---|---|\n| Assurance | Reasonable | Limited |\n| What the report expresses | An opinion: \"present fairly, in all material respects\" | A conclusion: \"not aware of any material modifications that should be made\" |\n| Main procedures | Risk assessment, tests of controls, substantive tests of details, analytical procedures | Analytical procedures and inquiries |\n| Evidence from outside the entity | Confirmations, observation, inspection of external documents | Generally not obtained |\n\nThe review gives the auditor a basis for reporting whether it is aware of any material modifications that should be made for the interim information to conform with the applicable framework. It is not designed to find all material misstatements, and the report does not say the information is fairly presented.\n\nBear's quarterly review is a review under AU-C 930, so it provides limited assurance, and the report expresses a conclusion that the auditor is not aware of any material modifications. Sending the report to a lender changes neither. See [What a Review Is](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#what-a-review-is).",
+      "followups": [
+        "How is the conclusion worded in the review report?",
+        "Is a review designed to find all material misstatements?",
+        "What happens if the review finds a needed modification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01092.mcq-explain-choices": 1,
+    "MCQ-AUD-01092.mcq-concept": 1,
+    "MCQ-AUD-01092.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01296",
+  "hash": "60443216243a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01296.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000 decrease; no change. Moving a rental to Form 8825 takes its net income, not its gross rent, off page 1, and Schedule K, line 18, still includes that income through line 2.\n\n**$16,000 decrease; no change.** This moves the $20,000 of utilities for Grizzly's own production floor along with the rental's expenses: $60,000 - $14,000 - $6,000 - $4,000 - $20,000 = $16,000. Those utilities are an expense of the manufacturing business, so they stay on page 1. Only the expenses that belong to the rented space move.\n\n**$36,000 decrease; no change.** This is the answer. The $60,000 of rent and the rental's depreciation, property taxes, and insurance ($24,000) move to Form 8825, so ordinary business income falls by $36,000. The $36,000 reappears on Schedule K, line 2, and line 18 includes line 2, so the total is unchanged.\n\n**$36,000 decrease; $36,000 decrease.** This gets ordinary business income right but assumes the rental drops out of the reconciliation. Net rental real estate income is still income of the S corporation; it just moves from line 1 to line 2, and line 18 includes both.\n\n**$60,000 decrease; no change.** This moves the gross rent and leaves the rental's $24,000 of expenses on page 1. The expenses that belong to the rental go to Form 8825 with its income, so ordinary business income changes by the rental's net income.\n\n| Line | Effect of the correction |\n|---|---|\n| Schedule K, line 1 | Falls by $36,000 |\n| Schedule K, line 2 | Rises by $36,000 |\n| Schedule K, line 18 | No change |",
+      "followups": [
+        "Why is net rental real estate income separately stated?",
+        "Where would rent from leasing equipment be reported?",
+        "Does the Analysis of Net Income (Loss) change on Form 1065?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01296.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between a business's trade or business activity and a rental activity it also carries on.\n\nPage 1 of Form 1120-S and Form 1065 is for trade or business income and expenses only. When the entity also rents out real estate, such as space in its own building that it does not need, the rental is a separate activity. Its rent and the expenses that belong to it (depreciation on the rented space, property taxes, insurance, and repairs) go on Form 8825, and the net income or loss goes to Schedule K, line 2. It is separately stated because rental real estate is generally a passive activity, and each owner applies the passive activity rules on his or her own return.\n\nTwo consequences follow for a reviewer:\n\n- Ordinary business income changes by the rental's net income, not its gross rent, because both the rent and its expenses move.\n- Schedule K, line 18, does not change, because it includes line 2 as well as line 1.\n\nFor Grizzly, the $60,000 of rent less the leased space's depreciation ($14,000), property taxes ($6,000), and insurance ($4,000) is $36,000 of net rental real estate income. Ordinary business income falls by $36,000, and line 18 stays the same. The utilities for Grizzly's own production floor are a cost of its manufacturing business, so they stay on page 1.\n\nSee [Rental real estate and Form 8825](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#rental-real-estate-and-form-8825).",
+      "followups": [
+        "What if the rental produced a net loss instead?",
+        "Where does rent from leasing equipment go on Schedule K?",
+        "How does a reviewer spot a rental buried on page 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01296.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rental items.** Rent of $60,000 and the leased space's depreciation ($14,000), property taxes ($6,000), and insurance ($4,000).\n2. **Leave the business items.** The $20,000 of utilities for Grizzly's own production floor stays on page 1.\n3. **Compute the rental's net income.** $60,000 - $14,000 - $6,000 - $4,000 = $36,000.\n4. **Effect on ordinary business income.** Removing $60,000 of income and $24,000 of expenses lowers it by $60,000 - $24,000 = $36,000.\n5. **Effect on Schedule K, line 18.** Line 1 falls by $36,000 and line 2 rises by $36,000; line 18 includes both, so it does not change.\n6. **Answer.** $36,000 decrease; no change.\n\nExam habit: when an item moves from page 1 to another Schedule K income line, expect line 18 to stay the same.",
+      "followups": [
+        "What if the rental's expenses exceeded its rent?",
+        "Would the answer change for a partnership on Form 1065?",
+        "Do repairs on the rented space move to Form 8825 too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01296.mcq-explain-choices": 1,
+    "MCQ-REG-01296.mcq-concept": 1,
+    "MCQ-REG-01296.mcq-steps": 1
+  }
+}

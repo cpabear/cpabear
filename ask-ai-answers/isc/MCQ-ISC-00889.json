@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00889",
+  "hash": "4e8a8ae246b2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00889.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4. Counting customers from invoice data means following each open invoice's CustomerID to the Customers table, because a foreign key value that matches no customer does not name a customer at all.\n\n**2.** This counts only the customers whose invoices are all open: Grizzly Inc. (5002 and 5005) and Kodiak Partners (5006). The question asks for at least one open invoice, and Polar Inc. and Panda Industries each have one, beside a paid invoice (5001) and a disputed invoice (5004).\n\n**4.** This is the answer. The six open invoices point to CustomerIDs 101, 102, 103, 104, and 199. The first four are Polar Inc., Grizzly Inc., Panda Industries, and Kodiak Partners. Customer 199 is not in the Customers table.\n\n**5.** This counts the distinct CustomerIDs on the open invoices, read from the Invoices table alone. That list includes 199, but no customer 199 exists. Invoice 5007 is an orphan, a child record with no parent, not a fifth customer.\n\n**6.** This counts open invoices instead of customers. Grizzly Inc. has two open invoices, and the orphan 5007 adds another, so six open invoices come from only four real customers.\n\n| Customer | Open invoices |\n|---|---|\n| Polar Inc. (101) | 5003 |\n| Grizzly Inc. (102) | 5002, 5005 |\n| Panda Industries (103) | 5008 |\n| Kodiak Partners (104) | 5006 |\n| Sun Bear Sporting (105) | None |\n| No such customer (199) | 5007 |",
+      "followups": [
+        "Why is invoice 5007 a problem for the credit manager?",
+        "How would an enforced foreign key handle invoice 5007?",
+        "Would a report joining invoices to customers show invoice 5007?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00889.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the tables of a relational database are linked, and what the sample database's planted orphan means.\n\nBear Co.'s database splits its data into tables, each about one kind of thing. Customers holds one row per customer, and Invoices one row per invoice. They are linked by a foreign key: each invoice's CustomerID holds the primary key of a row in Customers. To answer a question about customers from invoice data, you follow that link from each invoice to the customer it names.\n\nThe rule that makes the link reliable is referential integrity: every foreign key value must match an existing record in the parent table. A child record whose value matches nothing is an orphan. Invoice 5007 is one. It carries CustomerID 199, but Customers has no row 199, so the invoice names no customer Bear knows, with no credit limit to check and no address to send a statement to.\n\nHere, the six open invoices lead to five CustomerIDs: 101, 102, 103, 104, and 199. Only the first four are customers, so the count is 4. Sun Bear Sporting, customer 105, has no invoices, which breaks no rule: a customer need not have invoices.\n\n[The Sample Database](/isc/data-management/relational-databases#the-sample-database) sets out all four tables and both planted problems, and [Referential Integrity](/isc/data-management/relational-databases#referential-integrity) explains how an enforced foreign key refuses an orphan.",
+      "followups": [
+        "What does Sun Bear Sporting's NULL credit limit mean?",
+        "Which table is the parent and which is the child?",
+        "How can an auditor list every orphan invoice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00889.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the open invoices.** Status is Open on 5002, 5003, 5005, 5006, 5007, and 5008: six invoices. Invoice 5001 is Paid and 5004 is Disputed, so both drop out.\n2. **Read each one's CustomerID.** 5002 and 5005 show 102, 5003 shows 101, 5006 shows 104, 5007 shows 199, and 5008 shows 103. The distinct values are 101, 102, 103, 104, and 199: five IDs.\n3. **Match each ID to Customers.** 101 is Polar Inc., 102 is Grizzly Inc., 103 is Panda Industries, and 104 is Kodiak Partners. 199 has no row in Customers, so invoice 5007 is an orphan.\n4. **Count the customers that matched.** 5 IDs - 1 orphan = 4 customers.\n\nThe answer is 4. On the exam, count from the parent table, not from the foreign key values in the child table: a value that matches no parent is a problem to report, not a record to count.",
+      "followups": [
+        "What if Disputed invoices counted as open too?",
+        "How much is owed on the orphan invoice?",
+        "Why is Sun Bear Sporting left out of the count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00889.mcq-explain-choices": 1,
+    "MCQ-ISC-00889.mcq-concept": 1,
+    "MCQ-ISC-00889.mcq-steps": 1
+  }
+}

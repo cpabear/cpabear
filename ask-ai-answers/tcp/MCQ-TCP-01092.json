@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01092",
+  "hash": "8f1591b6eba3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01092.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $56,000. When rates are about to rise, deductions are worth more in the later, higher-rate years, and electing out of bonus depreciation is how a corporation pushes depreciation into those years.\n\n**$0.** This assumes timing does not matter because Bear deducts $1,000,000 either way. With the rate rising to 28% in 2027, each dollar deducted after 2026 saves 28 cents instead of 21 cents.\n\n**$14,000.** This compares the later deductions under the election, 28% × $800,000 = $224,000, with bonus depreciation's 21% × $1,000,000 = $210,000. It forgets that electing out still leaves $200,000 of MACRS depreciation in 2026, worth 21% × $200,000 = $42,000.\n\n**$56,000.** This is the answer. Electing out saves $42,000 + $224,000 = $266,000, against $210,000 with bonus depreciation, a difference of $56,000, or 7% × $800,000.\n\n**$70,000.** This applies the 7-point rate difference to the whole $1,000,000. Only the $800,000 that moves out of 2026 gains the higher rate; the $200,000 of 2026 MACRS is deducted at 21% under both plans.\n\nA closing note: the comparison ignores the time value of money. Waiting years for $800,000 of deductions has a real cost, so a corporation would compare present values before electing out.",
+      "followups": [
+        "What if the rate were falling to 15% instead?",
+        "Can Bear elect out for only some classes of property?",
+        "How does §179 expensing differ from bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01092.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basic timing rule applied to a timing tool. The idea in plain English: when rates are going up, take income now and deductions later; when rates are going down, do the reverse. A deduction is worth the rate of the year it is taken.\n\nThe rule for the tool: OBBBA made 100% bonus depreciation permanent for property acquired after January 19, 2025, but a corporation can elect out, class by class, and depreciate the property under regular MACRS instead. Electing out spreads the deductions over later years.\n\nApplied to Bear: with bonus depreciation, all $1,000,000 is deducted in 2026 at 21%, saving $210,000. Electing out leaves $200,000 in 2026, saving $42,000, and moves $800,000 into 2027 through 2031, when the rate is 28%, saving $224,000. The total rises to $266,000, which is $56,000 more. Bear's large taxable income matters only because it lets Bear use the deductions in every year. The trade-off is time: most of the deductions arrive years later.\n\nSee [Timing Tools](/tcp/entity-tax-planning/tax-planning-for-c-corporations#timing-tools) and [The Basic Rule](/tcp/entity-tax-planning/tax-planning-for-c-corporations#the-basic-rule).",
+      "followups": [
+        "How should Bear time income when rates are rising?",
+        "Why might a corporation with NOLs elect out of bonus?",
+        "How does the §163(j) limit treat depreciation now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01092.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value bonus depreciation.** All $1,000,000 deducted in 2026 at 21%: $210,000.\n2. **Value the 2026 MACRS deduction if Bear elects out.** 21% × $200,000 = $42,000.\n3. **Value the later MACRS deductions.** 28% × $800,000 = $224,000.\n4. **Total the elect-out plan.** $42,000 + $224,000 = $266,000.\n5. **Compare.** $266,000 - $210,000 = $56,000. Check: 7% × $800,000 = $56,000.\n\nThe answer is $56,000. On the exam, apply the rate difference only to the deductions that actually move between years.",
+      "followups": [
+        "What if the new rate were 25% instead of 28%?",
+        "How would present values change the comparison?",
+        "Should Bear also shift income when rates rise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01092.mcq-explain-choices": 1,
+    "MCQ-TCP-01092.mcq-concept": 1,
+    "MCQ-TCP-01092.mcq-steps": 1
+  }
+}

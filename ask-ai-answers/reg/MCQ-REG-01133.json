@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01133",
+  "hash": "debb2dbf67b6",
+  "answers": [
+    {
+      "id": "MCQ-REG-01133.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,120. Points paid to refinance are deducted ratably over the loan's term, and when the home is sold and the loan paid off early, the points not yet deducted are deducted in that year.\n\n**$120.** This takes six months of the yearly share, $240 × 6/12, for the half year the loan was outstanding in 2026. That would be the 2026 amount only if the loan continued. Because Max paid it off at closing, there is no later year to spread the rest over, so all the remaining points are deducted now.\n\n**$240.** This deducts a full year's share, as if nothing had happened to the loan. The ratable schedule ends when the loan ends.\n\n**$3,120.** This is the answer. The points were $3,600, and Max deducted $240 for 2024 and $240 for 2025, leaving $3,600 - $480 = $3,120 to deduct for 2026.\n\n**$3,600.** This deducts all of the points for 2026, including the $480 already deducted for 2024 and 2025. The same points cannot be deducted twice.\n\n| Year | Points deducted |\n|---|--:|\n| 2024 | $240 |\n| 2025 | $240 |\n| 2026 (loan paid off) | $3,120 |\n| Total | $3,600 |\n\nThe $520,000 sale price affects Max's gain on the home, not his points.",
+      "followups": [
+        "What if the original loan had been to buy the home?",
+        "How are points on a second home's mortgage deducted?",
+        "Can Max deduct points if he takes the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01133.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when mortgage points are deducted. The idea: points are prepaid interest, and prepaid interest is normally spread over the period it pays for, the life of the loan.\n\nThe rules:\n\n- Points paid for the use of money are prepaid interest, deducted ratably over the term of the loan.\n- The exception: points on a loan to buy, build, or improve the taxpayer's main home, secured by that home, are deductible in full in the year paid, if charging points is an established practice in the area and the amount is normal there.\n- Points paid to **refinance** a mortgage, or on a loan for a second home, are spread over the loan's term.\n- If the home is sold and the loan paid off early, any points not yet deducted are deducted in that year.\n\nApplied to Max: he paid $3,600 of points to refinance, so they were spread over 15 years at $240 a year. He deducted $240 for 2024 and $240 for 2025. When he sold the home and paid off the loan on June 30, 2026, the schedule ended, and the remaining $3,600 - $480 = $3,120 became deductible for 2026.\n\nSee [Points on a Home Mortgage](/reg/taxation-of-individuals/adjustments-and-deductions#points-on-a-home-mortgage).",
+      "followups": [
+        "Why are purchase points deductible all at once?",
+        "What if Max had kept the home through 2026?",
+        "Are refinancing points on a vacation home treated the same?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01133.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the points.** They were paid to refinance, so they are spread over the loan's term.\n2. **Find the yearly share.** $3,600 ÷ 15 years = $240.\n3. **Total what was already deducted.** 2024 and 2025: $240 × 2 = $480.\n4. **Find what is left.** $3,600 - $480 = $3,120.\n5. **Apply the payoff rule.** The loan was paid off on June 30, 2026, so the whole remaining $3,120 is deducted for 2026, not just a half-year share.\n\nMax deducts $3,120. On the exam, when a loan ends early, ask how much of the points is still undeducted.",
+      "followups": [
+        "What would Max deduct for 2026 if he kept the loan?",
+        "How would points on a new home purchase be treated?",
+        "Does the sale price affect the points deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01133.mcq-explain-choices": 1,
+    "MCQ-REG-01133.mcq-concept": 1,
+    "MCQ-REG-01133.mcq-steps": 1
+  }
+}

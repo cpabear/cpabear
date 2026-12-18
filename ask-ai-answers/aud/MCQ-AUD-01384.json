@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01384",
+  "hash": "9a44b086e079",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01384.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the controls reduce the opportunity, but not the pressure, and can be overridden. Internal controls act mainly on the opportunity side of the fraud triangle.\n\n**They remove it, because fraud needs all three conditions.** The three conditions are generally present when fraud occurs, so this choice reasons that strong controls break the triangle. But controls reduce opportunity rather than eliminate it, and management can override controls that otherwise appear effective. A controller is part of management, so the opportunity is never fully gone.\n\n**They reduce the opportunity, but not the pressure, and can be overridden.** This is the answer. Strong controls make fraud harder to commit and conceal. They leave the controller's bonus, an incentive or pressure, untouched, and they cannot change anyone's attitude or rationalization. Management override is why fraud risk survives even well-designed controls, and why it is treated as a fraud risk in every audit.\n\n**They remove the controller's pressure.** This mixes up the sides of the triangle. The pressure comes from the bonus tied to the earnings target, and it is the same whatever controls exist. Controls make a fraud harder to commit, but they do not remove the reason to commit one.\n\n**They do not matter.** This goes too far the other way. Opportunity is one of the three conditions, and controls are the main way an entity reduces it. That is also why, for each assessed fraud risk, the auditor evaluates the design and implementation of the related controls.\n\nThe four years with the same auditor are background; they do not affect the answer.",
+      "followups": [
+        "Why is management override a risk in every audit?",
+        "Which fraud risk factors point to an attitude or rationalization?",
+        "Does a fraud risk mean the auditor must test controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01384.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the fraud triangle and what internal controls can and cannot do about it.\n\nThe idea: people commit fraud when they have a reason to, a way to, and a way to justify it to themselves. Controls can reach only one of the three.\n\nThe rule: the fraud triangle describes three conditions generally present when fraud occurs.\n\n| Condition | What it means | Bear's facts |\n|---|---|---|\n| Incentive or pressure | A reason to commit fraud | The controller's bonus tied to an earnings target |\n| Opportunity | Circumstances that allow fraud | Reduced by strong controls, but management can override them |\n| Attitude or rationalization | A mindset that justifies the act | Not addressed by controls |\n\nInternal controls act mainly on opportunity. Strong controls reduce it, but they cannot remove pressure or rationalization, and management can override controls that otherwise appear effective.\n\nApplied to Bear: the tested controls over journal entries and cash disbursements make fraud harder to commit and conceal. They do nothing about the bonus pressure on the controller, and because the controller is part of management, he may be able to override them. So the risk of material misstatement due to fraud remains, and the auditor still performs the procedures that respond to management override.\n\nSee [The Fraud Triangle](/aud/audit-planning-and-risk-assessment/fraud-risk#the-fraud-triangle).",
+      "followups": [
+        "What are common examples of incentives or pressures?",
+        "Which three procedures respond to management override?",
+        "How do controls affect the opportunity for misappropriation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01384.mcq-explain-choices": 1,
+    "MCQ-AUD-01384.mcq-concept": 1
+  }
+}

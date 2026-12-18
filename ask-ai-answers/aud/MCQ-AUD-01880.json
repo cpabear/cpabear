@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01880",
+  "hash": "22798c92e11e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01880.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the report on Bear Co.'s loan covenants issued with its audit. Compliance is incidental only in a report given in connection with a financial statement audit under AU-C 806; in the other settings it is a principal objective.\n\n**Single audit of Bruin Community Foundation's major programs.** A single audit is a compliance audit under AU-C 935, performed with GAGAS and the Uniform Guidance. Compliance is a principal objective: the auditor identifies the requirements for each major program, assesses the risk of material noncompliance, tests internal control over compliance, and tests compliance itself. The mistake is assuming that because the firm also audits Bruin's financial statements, the compliance work rides along with that audit.\n\n**Report on Bear Co.'s loan covenants.** This is the answer. An AU-C 806 report is a by-product of the financial statement audit. The auditor relies on the evidence it already gathered, plans no separate compliance procedures, and gives only negative assurance on covenants that relate to accounting matters. The report itself notes that the audit was not directed primarily toward obtaining knowledge of compliance.\n\n**Examination of Kodiak Corp.'s compliance.** An examination under AT-C 315 ends in an opinion on compliance, so the firm needs reasonable assurance and plans procedures aimed directly at the regulator's rules. Choosing it confuses being the client's auditor with relying on the audit.\n\n**Agreed-upon procedures on Polar Inc.'s reimbursement requests.** Agreed-upon procedures on compliance also fall under AT-C 315. The procedures are agreed in advance and aimed directly at compliance, even though the report gives findings rather than an opinion. The mistake is reading \"no opinion\" as \"incidental.\"\n\n| Engagement | Standard | Compliance is |\n|---|---|---|\n| Covenant report with the audit | AU-C 806 | Incidental |\n| Examination or agreed-upon procedures | AT-C 315 | Principal |\n| Single audit of major programs | AU-C 935 | Principal |",
+      "followups": [
+        "Can a non-auditor issue an AU-C 806 report?",
+        "Why is a review of compliance not allowed?",
+        "What does an AU-C 806 report say about compliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01880.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first decision in any compliance engagement: is compliance incidental to other work, or is it the principal objective?\n\nIn plain English, a CPA can comment on compliance as a side effect of another job or as the point of the engagement. When it is a side effect, the CPA uses evidence gathered for the other job and plans nothing extra. When it is the point, the CPA designs procedures to answer the compliance question directly.\n\nThe rule maps onto three standards:\n\n- **AU-C 806.** Compliance is incidental. The financial statement auditor relies on audit evidence, plans no separate compliance procedures, and gives negative assurance on accounting-related covenants or regulatory terms.\n- **AT-C 315.** Compliance is principal. The practitioner examines compliance and gives an opinion, or performs agreed-upon procedures and reports findings.\n- **AU-C 935.** Compliance is principal. Under a governmental audit requirement such as the Uniform Guidance, the auditor gives an opinion on compliance for each major program.\n\nApplied here, Honeycomb & Hollow audits all four clients, but that fact does not decide the question. Only Bear Co.'s covenant report comes out of the audit itself. Bruin's single audit, Kodiak's examination, and Polar's agreed-upon procedures each make compliance the objective, so the firm plans procedures aimed at it.\n\nThe chapter's map of the settings is in [Three Settings for Compliance Reporting](/aud/attestation-and-review-engagements/reporting-on-compliance#three-settings-for-compliance-reporting).",
+      "followups": [
+        "Which setting applies if Bear's lender wants an opinion?",
+        "What does a single audit's compliance opinion cover?",
+        "When must a nonprofit have a single audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01880.mcq-explain-choices": 1,
+    "MCQ-AUD-01880.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00243",
+  "hash": "c6d4ce655da9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00243.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Kodiak's CEO dominates the board and has overridden controls in the past. That risk is pervasive: it concerns management's integrity and the control environment, so it could affect many assertions at once.\n\n**Level 3 investments may be overvalued because the valuation model is complex.** Complexity raises inherent risk, but this risk concerns one assertion, valuation, for one account. It calls for further audit procedures aimed at that assertion.\n\n**Sales shipped in the last week may be recorded in the wrong period.** This is a cutoff risk for one class of transactions. The auditor addresses it with assertion-level procedures such as cutoff testing.\n\n**The CEO dominates the board and has overridden controls in the past.** This is the answer. Doubts about management's integrity and a weak control environment are the chapter's examples of financial statement level risks. A CEO who dominates the board weakens its oversight, and one who has overridden controls before could do so again in any account. The auditor responds with overall responses: emphasizing professional skepticism, assigning more experienced staff, increasing supervision, and building unpredictability into the procedures.\n\n**The warranty reserve for a newly launched product may be understated.** Uncertainty about a new product's claims affects the valuation and completeness of one liability. It is an assertion-level risk, even though the uncertainty raises its inherent risk.\n\nThe other three risks may well be serious, but each can be pinned to a specific account and assertion. Seriousness does not make a risk pervasive; breadth does.",
+      "followups": [
+        "What overall responses fit a dominant CEO?",
+        "Is going concern doubt a financial statement level risk?",
+        "When does a pervasive risk make the audit impossible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00243.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two levels at which the auditor identifies and assesses risks.\n\n- **Financial statement level** risks are pervasive: they relate to the statements as a whole and could affect many assertions. The chapter's examples are a weak control environment, doubts about management's integrity, and going concern problems. They call for **overall responses**, such as emphasizing professional skepticism, assigning more experienced staff, increasing supervision, and building unpredictability into the procedures.\n- **Assertion level** risks relate to specific classes of transactions, account balances, and disclosures, such as the valuation of inventory. They call for **further audit procedures** aimed at those assertions.\n\nThe test is breadth, not severity. A risk can be very large and still belong to one assertion.\n\n| Kodiak's risk | Where it points | Level |\n|---|---|---|\n| Complex Level 3 valuation model | Valuation of one account | Assertion |\n| Last-week sales in the wrong period | Cutoff of one class of transactions | Assertion |\n| CEO dominates the board, has overridden controls | Management and the control environment | Financial statement |\n| New product's warranty reserve | Valuation and completeness of one liability | Assertion |\n\nA CEO who dominates the board and has overridden controls before raises doubts about integrity and weakens the control environment, and override could reach any account. That is why it is the risk at the financial statement level, calling for an overall response. See [Financial Statement Level and Assertion Level](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#financial-statement-level-and-assertion-level).",
+      "followups": [
+        "How does a weak control environment change the timing of work?",
+        "What makes an assertion a relevant assertion?",
+        "Which further audit procedures fit a cutoff risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00243.mcq-explain-choices": 1,
+    "MCQ-AUD-00243.mcq-concept": 1,
+    "MCQ-AUD-00243.mcq-remember": 1
+  }
+}

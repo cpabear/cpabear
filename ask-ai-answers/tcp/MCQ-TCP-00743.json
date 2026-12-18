@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00743",
+  "hash": "39766172ad29",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00743.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. The gross profit percentage is fixed in the year of sale, computed after the recapture recognized up front, and it applies only to principal.\n\n**$24,000.** This is the answer. The adjusted basis was $210,000 - $150,000 = $60,000. All $150,000 of recapture was recognized in 2024, so gross profit is $300,000 - $60,000 - $150,000 = $90,000 on a $300,000 contract price, a gross profit percentage of 30%. For 2026: $80,000 × 30% = $24,000 of §1231 gain.\n\n**$26,880.** This applies the 30% to the interest as well as the principal: ($80,000 + $9,600) × 30%. The $9,600 is interest income, reported in full on its own, not a payment of the price.\n\n**$64,000.** This uses the draft's 80%, which is the whole gain before recapture divided by the contract price: $240,000 ÷ $300,000. The $150,000 of recapture was already taxed in 2024, so it is added to basis before the percentage is computed. Using 80% taxes the recapture a second time as the payments come in.\n\n**$80,000.** This treats each principal payment as all gain. Part of each payment recovers the $60,000 basis and the $150,000 already reported as recapture.\n\nKodiak also reports the $9,600 of interest separately, as interest income.",
+      "followups": [
+        "How should the reviewer verify the 2026 principal received?",
+        "What would trigger all of the deferred gain early?",
+        "Why is recapture never deferred on an installment sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00743.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the later years of an installment sale, where errors often come from a software conversion.\n\nThe installment method spreads gain over the years payments arrive, but recapture does not wait: it is recognized in full in the year of sale. So the gross profit percentage is computed in the year of sale on the gain after recapture, and that percentage stays fixed for the life of the note.\n\n| Year-of-sale computation | Amount |\n|---|---:|\n| Selling price | $300,000 |\n| Adjusted basis: $210,000 - $150,000 | (60,000) |\n| Recapture recognized in 2024 | (150,000) |\n| Gross profit | $90,000 |\n| Contract price | $300,000 |\n| Gross profit percentage | 30% |\n\nEach later year, Form 6252 applies that 30% to the principal received. Interest is separate: it is interest income, reported in full.\n\nThree errors are common in later years: a percentage recomputed from the gain before recapture, which taxes the recapture twice; interest counted as a payment of the price; and a later event, such as a sale of the note, that goes unrecorded. Kodiak's draft has the first: its 80% is the $240,000 total gain over $300,000.\n\nFor 2026, Kodiak reports $80,000 × 30% = $24,000 of §1231 gain and, separately, $9,600 of interest income. The reviewer checks the percentage against the 2024 Form 6252 rather than a fresh computation, and the principal against the note's amortization schedule. See [Installment Sales After the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#installment-sales-after-the-year-of-sale).",
+      "followups": [
+        "What if Kodiak sold the note to a bank in 2026?",
+        "Would the percentage change if the buyer prepaid in 2026?",
+        "What if the buyer were Kodiak's controlled entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00743.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the adjusted basis at sale.** $210,000 - $150,000 = $60,000.\n2. **Find the total gain.** $300,000 - $60,000 = $240,000.\n3. **Take out the recapture.** The $150,000 of §1245 recapture was recognized in 2024, so it is added to basis for the installment computation.\n4. **Compute gross profit.** $300,000 - $60,000 - $150,000 = $90,000.\n5. **Compute the gross profit percentage.** $90,000 ÷ $300,000 contract price = 30%.\n6. **Apply it to 2026 principal only.** $80,000 × 30% = $24,000.\n7. **Report the interest separately.** $9,600 of interest income, in full.\n\nAnswer: $24,000.\n\nA check across the whole sale: 30% × $60,000 down payment + 30% × $240,000 note = $18,000 + $72,000 = $90,000, the gross profit. A percentage that would bring in more than the gain left after recapture is wrong.",
+      "followups": [
+        "How much gain did Kodiak report in 2024 in total?",
+        "Where does the 2026 gain go on Form 4797?",
+        "What would the note's basis be at the end of 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00743.mcq-explain-choices": 1,
+    "MCQ-TCP-00743.mcq-concept": 1,
+    "MCQ-TCP-00743.mcq-steps": 1
+  }
+}

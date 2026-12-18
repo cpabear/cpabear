@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01250",
+  "hash": "b18056c92f58",
+  "answers": [
+    {
+      "id": "MCQ-REG-01250.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000; $0. In a liquidating distribution, the partner's whole remaining outside basis is allocated to the assets received, and a loss is allowed only when nothing but cash, unrealized receivables, and inventory is received.\n\n**$12,000; $0.** This gives the land the partnership's $12,000 basis, which is the rule for property in a current distribution, and leaves $13,000 of Dana's basis with nowhere to go. When the interest ends, all of the remaining basis must be allocated to the assets received, so the land can take more than the partnership's basis.\n\n**$12,000; $13,000.** This gives the land the partnership's basis and claims the leftover $13,000 as a loss. A partner can recognize a loss on liquidation only when she receives nothing but cash, unrealized receivables, and inventory. Dana also received land, which absorbs the leftover basis instead.\n\n**$22,000; $0.** This subtracts the inventory's $18,000 fair market value: $50,000 - $10,000 - $18,000. Inventory takes the partnership's basis, $15,000, never more, so $25,000 is left for the land.\n\n**$25,000; $0.** This is the answer. Cash comes first: $50,000 - $10,000 = $40,000. The inventory takes its $15,000 partnership basis: $40,000 - $15,000 = $25,000. The land takes the remaining $25,000, more than Kodiak's $12,000 basis, and Dana recognizes no loss.\n\nThe land's $30,000 fair market value plays no part. The cash did not exceed Dana's basis, so she recognizes no gain either.",
+      "followups": [
+        "What if Dana had received only the cash and inventory?",
+        "What if the cash had been $60,000?",
+        "What is the character of a loss on liquidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01250.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how basis is allocated in a **liquidating distribution**, and when a loss is allowed.\n\n**The idea.** When a partner's interest ends, her outside basis has to go somewhere: into the assets she takes away or, in limited cases, into a recognized loss. Inventory and unrealized receivables can never take more than the partnership's basis in them. Any other property soaks up whatever basis is left, so a loss is possible only when no such property is received.\n\n**The rule.** In a liquidating distribution, cash reduces outside basis first, and cash in excess of basis is gain. Unrealized receivables and inventory then take the partnership's basis in them. Any other property takes the remaining outside basis. A loss is recognized only when the partner receives nothing but cash, unrealized receivables, and inventory, and their total is less than outside basis.\n\n**Applied here.** Dana's $50,000 basis falls to $40,000 for the cash, then to $25,000 for the inventory's $15,000 carryover basis. Because she also received land, the land takes the remaining $25,000, more than Kodiak's $12,000 basis in it, and no loss is recognized.\n\nSee [Liquidating distributions](/reg/taxation-of-entities/general-partnership#liquidating-distributions).",
+      "followups": [
+        "How are current distributions of property treated differently?",
+        "Would the land's basis change if it were worth $10,000?",
+        "What if Kodiak had liabilities that Dana shared?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01250.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with outside basis.** $50,000.\n2. **Subtract the cash.** $50,000 - $10,000 = $40,000. The cash does not exceed basis, so no gain.\n3. **Give the inventory its partnership basis.** $15,000, not its $18,000 value: $40,000 - $15,000 = $25,000 left.\n4. **Check for other property.** Dana also received land, so no loss is possible.\n5. **Give the land the remaining basis.** $25,000, even though Kodiak's basis was $12,000.\n6. **Loss.** $0.\n\nAnswer: $25,000; $0. Exam habit: in a liquidation, first ask whether any property other than cash, receivables, and inventory was received; if so, there is no loss.",
+      "followups": [
+        "What if the land's partnership basis were $40,000?",
+        "What if Dana received $55,000 of cash instead?",
+        "What if Dana's interest had ended with only cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01250.mcq-explain-choices": 1,
+    "MCQ-REG-01250.mcq-concept": 1,
+    "MCQ-REG-01250.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00800",
+  "hash": "b41aeb26434c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00800.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A note describing how the basis differs from GAAP.\" Special purpose framework statements must never be mistaken for GAAP statements, and the notes are where they explain the basis.\n\n**A statement of cash flows.** This is not required. A special purpose framework must present the equivalents of a balance sheet and an income statement, and explain changes in owners' equity in a separate statement or in the notes. A statement of cash flows is not on that list.\n\n**Statement titles that match the titles of GAAP statements.** This is the opposite of the rule. Titles must distinguish the statements from GAAP statements, usually by naming the basis, as in \"Statement of revenues and expenses (modified cash basis).\" Unmodified titles such as \"balance sheet\" or \"income statement\" suggest GAAP, so they are avoided.\n\n**A note quantifying the effect of each difference from GAAP.** This goes one step too far. The notes must describe how the basis differs from GAAP, but the effects of the differences need not be quantified. Kodiak can say that it records revenue when collected rather than when earned without stating the dollar effect.\n\n**A note describing how the basis differs from GAAP.** This is the answer. The notes must describe the basis of accounting and its main differences from GAAP, and for items similar to GAAP items, give similar disclosures. For Kodiak, that means explaining which accrual treatments its modified cash basis adopts and which it leaves out.",
+      "followups": [
+        "What title should Kodiak use for its income statement equivalent?",
+        "How must Kodiak explain changes in partners' capital?",
+        "What disclosures apply to items similar to GAAP items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00800.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the presentation rules for special purpose framework statements. The idea is simple: statements prepared on a basis other than GAAP must not look like GAAP statements. Two tools do that work, the titles and the notes.\n\n| Topic | Rule |\n|---|---|\n| Required statements | The equivalents of a balance sheet and an income statement |\n| Changes in owners' equity | Explained in a separate statement or in the notes |\n| Statement of cash flows | Not required |\n| Titles | Must distinguish the statements from GAAP statements |\n| Notes | Describe the basis and how it differs from GAAP; the effects need not be quantified |\n\nFor Kodiak Partners on the modified cash basis, the set is a statement of assets, liabilities, and equity (modified cash basis), a statement of revenues and expenses (modified cash basis), an explanation of changes in partners' capital, and notes. The notes tell readers what the basis is, for example that revenue is recorded when collected and equipment is capitalized and depreciated, and how that differs from GAAP. They describe each difference without putting a dollar amount on it, which would mean measuring the GAAP figures the basis exists to avoid.\n\nThat is why the answer is a note describing how the basis differs from GAAP. See [Presentation Rules and Statement Titles](/far/specialized-reporting/modified-cash-basis#presentation-rules-and-statement-titles).",
+      "followups": [
+        "Which bases count as special purpose frameworks?",
+        "Why avoid titles like \"balance sheet\" here?",
+        "How do cash basis titles differ from modified cash basis titles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00800.mcq-explain-choices": 1,
+    "MCQ-FAR-00800.mcq-concept": 1,
+    "MCQ-FAR-00800.mcq-remember": 1
+  }
+}

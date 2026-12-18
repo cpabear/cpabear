@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00414",
+  "hash": "e1b3e5977892",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00414.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $32,050. Tighter standards lose $182,500 of contribution margin but save $189,800 of bad debts and $24,750 of carrying cost.\n\n**($515,450).** This subtracts the $730,000 of lost sales instead of the margin on them: -$730,000 + $189,800 + $24,750 = -$515,450. When sales fall, their variable costs go away too, so only the contribution margin is lost: $730,000 × 25% = $182,500.\n\n**($135,850).** This counts only the bad debts on the lost sales: 3% × $730,000 = $21,900, giving -$182,500 + $21,900 + $24,750 = -$135,850. The lower 1% rate applies to all remaining sales, so bad debts fall from $273,750 to $83,950, a saving of $189,800.\n\n**$7,300.** This leaves out the lower investment in receivables: $189,800 - $182,500 = $7,300. Collecting in 40 days on smaller sales frees $247,500 at variable cost, worth $24,750 a year at 10%.\n\n**$32,050.** This is the answer: -$182,500 + $189,800 + $24,750 = $32,050.\n\nThe $1,200,000 of fixed costs is there to distract. Fixed costs do not change, so they play no part in the incremental analysis.",
+      "followups": [
+        "Why do fixed costs drop out of the analysis?",
+        "What if bad debts fell only to 2%?",
+        "Why use 75% of the drop in receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00414.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the credit policy analysis run in reverse: tightening standards gives up some sales in exchange for lower bad debts and a smaller investment in receivables.\n\nTurning away weaker customers loses the margin on their sales, but it also cuts the bad debt rate on every remaining sale and speeds up collections. Each effect is priced the same way as for a looser policy:\n\n1. **Contribution margin lost:** lost sales × the contribution margin ratio. Fixed costs do not change.\n2. **Bad debts saved:** current bad debts less new bad debts on all remaining sales.\n3. **Carrying cost saved:** the drop in receivables × the variable cost ratio × the required return.\n\nDaily sales fall from $9,125,000 ÷ 365 = $25,000 to $8,395,000 ÷ 365 = $23,000, so receivables fall from 50 × $25,000 = $1,250,000 to 40 × $23,000 = $920,000.\n\n| Item | Amount |\n|---|---:|\n| Contribution margin lost ($730,000 × 25%) | ($182,500) |\n| Bad debts saved ($273,750 - $83,950) | 189,800 |\n| Carrying cost saved ($330,000 × 75% × 10%) | 24,750 |\n| Change in pretax income | $32,050 |\n\nTighter standards pay here because the lower bad debt rate applies to all of Sun Bear's remaining sales, not just to the customers it turns away. See [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
+      "followups": [
+        "How does this compare with loosening standards?",
+        "Which of the five Cs would Sun Bear raise the bar on?",
+        "Would the aging schedule improve after tightening?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00414.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lost sales.** 8% × $9,125,000 = $730,000, leaving sales of $8,395,000.\n2. **Contribution margin lost.** $730,000 × 25% = $182,500.\n3. **Bad debts.** Now: 3% × $9,125,000 = $273,750. After: 1% × $8,395,000 = $83,950. Saved: $189,800.\n4. **Receivables.** Daily sales are $25,000 now and $23,000 after. Balances: 50 × $25,000 = $1,250,000 and 40 × $23,000 = $920,000. Drop: $330,000.\n5. **Carrying cost saved.** $330,000 × 75% = $247,500, and $247,500 × 10% = $24,750.\n6. **Net.** -$182,500 + $189,800 + $24,750 = $32,050.\n\nThe answer is $32,050.\n\nOn the exam, a fall in sales costs only its contribution margin; never subtract the lost sales themselves.",
+      "followups": [
+        "What if the 10% were charged on the full balance?",
+        "How do I turn DSO into a receivables balance?",
+        "What sales drop would make tightening break even?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00414.mcq-explain-choices": 1,
+    "MCQ-BAR-00414.mcq-concept": 1,
+    "MCQ-BAR-00414.mcq-steps": 1
+  }
+}

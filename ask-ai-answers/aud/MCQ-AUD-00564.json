@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00564",
+  "hash": "d34cd84822ad",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00564.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is higher; lower. Compared with a formatted form, a blank form makes each reply more reliable but usually draws fewer replies.\n\n**Lower; lower.** The first half is wrong. A blank form is the more reliable of the two positive forms, because the customer has to supply the balance from its own records rather than agree to Kodiak's figure.\n\n**Lower; higher.** This reverses both effects. It describes the formatted form compared with the blank one: easier to answer, so more customers respond, but a busy respondent may sign next to the amount shown without checking it.\n\n**Higher; lower.** This is the answer. With no amount on the form, the customer cannot simply agree; it has to look up what it owes, so its reply reflects its own records. That extra effort is also why fewer customers get around to responding.\n\n**Higher; higher.** The reliability half is right, but the effort that makes a blank reply reliable also makes customers less likely to reply at all. Reliability and response rate pull in opposite directions here.\n\nBoth forms are positive confirmations, so either way the auditor expects a reply in every case and follows up on nonresponses.",
+      "followups": [
+        "When would the auditor choose the formatted form instead?",
+        "Why is a negative confirmation weaker than either form?",
+        "What does the auditor do when a positive request goes unanswered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00564.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the trade-off between the two forms of positive confirmation.\n\nA positive confirmation asks the confirming party to respond in every case, whether or not it agrees. It comes in two forms, which differ in how much work they ask of the respondent:\n\n| Form | What the respondent sees | Reliability | Response rate |\n|---|---|---|---|\n| Blank (open) | No amount; it fills in the balance | Higher | Lower |\n| Formatted (closed) | The recorded balance; it agrees or describes any difference | Lower, since a busy respondent may sign without checking | Higher |\n\nBoth effects come from one fact: the blank form makes the respondent do the work. Because the customer must find the balance in its own records, the number it writes is independent evidence, not an echo of the client's figure. But because finding it takes effort, more customers set the request aside, and the auditor has more nonresponses to follow up and cover with alternative procedures.\n\nApplied to Kodiak: compared with the formatted form, the blank form raises the reliability of each response and lowers the expected response rate, so the answer is higher; lower. See [Positive Confirmations](/aud/audit-evidence-and-procedures/external-confirmations#positive-confirmations).",
+      "followups": [
+        "Why are blank forms common when confirming accounts payable?",
+        "Which form suits high-risk, material balances?",
+        "Is a formatted request more reliable than a negative one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00564.mcq-explain-choices": 1,
+    "MCQ-AUD-00564.mcq-concept": 1,
+    "MCQ-AUD-00564.mcq-remember": 1
+  }
+}

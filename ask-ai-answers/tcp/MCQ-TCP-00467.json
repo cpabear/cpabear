@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00467",
+  "hash": "1ecde72545f5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00467.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $65,000. The charitable deduction is taken in figuring taxable income before the distribution deduction, so it reduces DNI. The capital gain allocated to corpus stays out.\n\n**$64,900.** This removes the capital gain from taxable income before the distribution deduction, $79,900 - $15,000, but does not add back the $100 exemption. DNI adds the exemption back.\n\n**$65,000.** This is the answer. Taxable income before the distribution deduction is $60,000 + $20,000 + $15,000 - $5,000 - $10,000 - $100 = $79,900, and DNI is $79,900 + $100 - $15,000 = $65,000. Put another way, $80,000 of interest and dividends - $5,000 of fees - $10,000 to charity.\n\n**$75,000.** This ignores the charitable deduction: $65,000 + $10,000. A contribution the instrument authorizes and the trust pays out of gross income is deducted before DNI is figured, so it reduces DNI.\n\n**$80,000.** This leaves the $15,000 gain in DNI: $65,000 + $15,000. A gain allocated to corpus and not distributed is excluded from DNI and taxed to the trust.\n\nThe payment to Polar University carries out no DNI, because a charity is not a beneficiary for this purpose. And because the trust has no tax-exempt income, all $10,000 of the gift is deductible.",
+      "followups": [
+        "What is the trust's taxable income if nothing else is distributed?",
+        "What if some of the trust's income were tax-exempt?",
+        "Could the trustee count a 2027 gift for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00467.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests where a charitable contribution fits in the DNI computation.\n\nA complex trust deducts, with no percentage limit, a charitable contribution its instrument authorizes and that it pays out of gross income. That deduction is taken in figuring taxable income before the distribution deduction, so it flows into DNI and reduces it. Income the trust gives to charity is not available to its beneficiaries, so it does not belong in the income measured for them.\n\nA charity is not treated as a beneficiary, though. The gift carries out no DNI and takes no part in the tier rules.\n\n| Step | Amount |\n|---|---:|\n| Taxable interest and qualified dividends: $60,000 + $20,000 | $80,000 |\n| Long-term capital gain | 15,000 |\n| Trustee fees | (5,000) |\n| Charitable deduction | (10,000) |\n| Exemption, complex trust | (100) |\n| Taxable income before the distribution deduction | $79,900 |\n| Add: exemption | 100 |\n| Subtract: capital gain allocated to corpus | (15,000) |\n| DNI | $65,000 |\n\nThe trust has no tax-exempt income, so no part of the gift is treated as paid from it, and the full $10,000 is deductible.\n\nDNI is $65,000. See [Charitable Contributions From Gross Income](/tcp/entity-tax-compliance/trusts#charitable-contributions-from-gross-income).",
+      "followups": [
+        "What if a beneficiary then received $70,000?",
+        "Can a simple trust make a charitable gift?",
+        "How is a gift split when some income is tax-exempt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00467.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute gross income.** $60,000 + $20,000 + $15,000 = $95,000.\n2. **Subtract the trustee fees.** $95,000 - $5,000 = $90,000. With no tax-exempt income, all of the fees are deductible.\n3. **Subtract the charitable deduction.** The instrument permits the gift, it is paid from the year's income, and there is no tax-exempt income to prorate, so all $10,000 is deductible: $90,000 - $10,000 = $80,000.\n4. **Subtract the exemption.** It is a complex trust, so $100: $80,000 - $100 = $79,900, taxable income before the distribution deduction.\n5. **Add back the exemption.** $79,900 + $100 = $80,000.\n6. **Subtract the capital gain allocated to corpus.** $80,000 - $15,000 = $65,000.\n\nDNI is $65,000.\n\nA charitable gift and a distribution to a beneficiary enter at different points. The gift reduces DNI itself. A distribution leaves DNI alone and is limited by it.",
+      "followups": [
+        "Does the gift alone make the trust complex?",
+        "What if the gain were allocated to income?",
+        "How much of a $70,000 distribution could the trust deduct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00467.mcq-explain-choices": 2,
+    "MCQ-TCP-00467.mcq-concept": 2,
+    "MCQ-TCP-00467.mcq-steps": 2
+  }
+}

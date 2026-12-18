@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00239",
+  "hash": "439d348bb549",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00239.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,799. The price moves two things at once: the investment, and the depreciation tax shield, because a higher price means more depreciation and more tax saved.\n\n**$284,309.** This discounts only the after-tax savings: $100,000 × 75% = $75,000, and $75,000 × 3.790787 = $284,309. It leaves out the depreciation tax shield, which is part of the cash flow at any price.\n\n**$341,171.** This is the present value of the cash flows at the quoted price: ($75,000 + $15,000) × 3.790787 = $341,171, with the shield held at $300,000 ÷ 5 × 25% = $15,000. A higher price raises depreciation and the tax it saves, so the shield grows with the price.\n\n**$350,799.** This is the answer. At a price of P, depreciation is P ÷ 5 and the shield is 25% × P ÷ 5 = 0.05P. The NPV is zero when ($75,000 + 0.05P) × 3.790787 = P, or $284,309 + 0.189539P = P. So P = $284,309 ÷ 0.810461 = $350,799, about 17% above the quote.\n\n**$379,079.** This ignores income taxes and discounts the $100,000 of pre-tax savings: $100,000 × 3.790787 = $379,079. The savings are taxed at 25%, and the depreciation tax shield gives back only part of that tax.",
+      "followups": [
+        "What is the machine's NPV at the quoted $300,000 price?",
+        "Why does a higher price raise the annual cash flow?",
+        "How would a 30% tax rate change the highest price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00239.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the flip value for the investment itself: the highest price at which the project still earns its required return.\n\nThe idea: a flip value is the value of one assumption at which the NPV is exactly zero. For most assumptions you solve for it directly, but the price is special. Raising it raises the cost, and it also raises depreciation, which saves tax. So the price shows up on both sides of the equation.\n\nThe rule: the annual after-tax cash flow is the after-tax savings plus the tax rate times depreciation. At the quoted price, that is $75,000 + 25% × $60,000 = $90,000 a year, and the NPV is $90,000 × 3.790787 - $300,000 = $41,171. At a price of P, depreciation is P ÷ 5, so the shield is 0.05P, and the NPV is zero when:\n\n($75,000 + 0.05P) × 3.790787 = P\n\nThat gives $284,309 + 0.189539P = P, so P = $284,309 ÷ 0.810461 = $350,799.\n\nSun Bear can pay up to about $350,799, roughly 17% above the quote, before the machine stops earning 10%. The answer is higher than $341,171, the present value of the cash flows at the quoted price, because every extra dollar of price brings back part of itself through the tax shield. The shortcut of $341,171 would be right only if the shield stayed fixed. See [Where the Decision Flips](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#where-the-decision-flips).",
+      "followups": [
+        "Why isn't the highest price just $341,171?",
+        "What would the highest price be with no income taxes?",
+        "How far could Bear Co.'s investment rise before its NPV flips?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00239.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the after-tax savings.** $100,000 × (1 - 25%) = $75,000 a year.\n2. **Write the tax shield in terms of the price.** Depreciation is P ÷ 5, so the shield is 25% × P ÷ 5 = 0.05P a year.\n3. **Set the NPV to zero.** ($75,000 + 0.05P) × 3.790787 - P = 0.\n4. **Multiply out.** $75,000 × 3.790787 = $284,309, and 0.05 × 3.790787 = 0.189539, so $284,309 + 0.189539P = P.\n5. **Solve for P.** $284,309 = P × (1 - 0.189539) = 0.810461P, so P = $284,309 ÷ 0.810461 = $350,799.\n6. **Prove it.** At $350,799, the shield is 0.05 × $350,799 = $17,540, and ($75,000 + $17,540) × 3.790787 = $350,799, so the NPV is zero.\n\nThe answer is $350,799, about 17% above the $300,000 quote.\n\nOn the exam, when the assumption you are solving for also drives depreciation, it appears on both sides of the equation. Collect the P terms before you divide.",
+      "followups": [
+        "What if the pre-tax savings were only $90,000 a year?",
+        "Why is the shield 5% of the price each year?",
+        "How much NPV does each $10,000 off the price add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00239.mcq-explain-choices": 1,
+    "MCQ-BAR-00239.mcq-concept": 1,
+    "MCQ-BAR-00239.mcq-steps": 1
+  }
+}

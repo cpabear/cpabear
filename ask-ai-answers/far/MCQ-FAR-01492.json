@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01492",
+  "hash": "3b53236e6f10",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01492.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the valid check void recorded in the subledger but not the ledger. Entries go only where the general ledger is wrong; subledger errors are fixed in the subledger, and timing differences clear on their own.\n\n**Check mailed December 30.** This is a payment in transit, a timing difference on the vendor's side. Grizzly recorded the payment when the check left its control, which is right. The vendor records it when the check arrives, and the item clears with no entry.\n\n**Invoice in the wrong vendor's account.** This is a subledger error. The invoice is already in the subledger's total and in the ledger, only in the wrong vendor's account. It is moved to the right account within the subledger. Recording it again in the ledger would count it twice.\n\n**Debit memo not yet credited.** Grizzly recorded the return correctly. The vendor is behind, so the item is a timing difference that clears when the vendor issues its credit memo. Reversing the memo to agree with the vendor would make Grizzly's records wrong.\n\n**Check void in the subledger only.** This is the answer. The void reinstated the payable in the subledger, but the ledger still treats the check as a payment, so ledger cash and accounts payable are both understated. The ledger is the record that is wrong, so it gets the entry: debit cash, credit accounts payable.\n\n| Item | Classification | Fix |\n|---|---|---|\n| Check in the mail | Timing, vendor side | None |\n| Misposted invoice | Subledger error | Move it in the subledger |\n| Uncredited debit memo | Timing, vendor side | None; request the credit |\n| Unposted void | Ledger error | Ledger entry |",
+      "followups": [
+        "What if the void was recorded in the ledger only?",
+        "How would the unposted void show on the bank reconciliation?",
+        "Which cutoff errors need an entry in both records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01492.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the review checklist's rule that entries go only where the ledger is wrong. Every reconciling item is traced to its source and classified before anyone decides on an entry.\n\nThe classifications, and what each needs:\n\n- **Ledger error:** correct the general ledger with an entry.\n- **Subledger or outside-record error:** correct that record; no ledger entry.\n- **Timing difference:** no entry if the cutoff is right; it clears next period.\n- **Cutoff error:** record the item in the right period.\n- **Unexplained:** investigate until explained; never plug.\n\nApply them to Grizzly's items. The check mailed December 30 is a payment in transit, a timing difference on the vendor's side. The invoice in the wrong vendor's account is a subledger error, fixed by moving it. The debit memo the vendor has not credited is timing on the vendor's side too. Only the void is a ledger error: the subledger shows it and the ledger does not, so ledger cash and accounts payable are understated and need a debit to cash and a credit to accounts payable.\n\nThe trap is expecting every difference to produce an entry. Booking entries for timing items, or for errors in another record, makes the ledger wrong in order to match.\n\nSee [Review Checklist](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-checklist).",
+      "followups": [
+        "Why reconcile each vendor rather than the net total?",
+        "What follow-through do timing items need next period?",
+        "How should an unexplained difference be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01492.mcq-explain-choices": 1,
+    "MCQ-FAR-01492.mcq-concept": 1,
+    "MCQ-FAR-01492.mcq-remember": 1
+  }
+}

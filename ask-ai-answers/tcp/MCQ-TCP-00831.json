@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00831",
+  "hash": "e2bf62e895c2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00831.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $95,000. The foreign earned income exclusion covers only earned income (wages, salaries, and self-employment income), up to the year's maximum.\n\n**$70,000.** This excludes only the salary. Earned income is pay for personal services, and that includes net self-employment income as well as wages. The $25,000 from consulting in Country Z qualifies too.\n\n**$95,000.** This is the answer: $70,000 + $25,000 of foreign earned income, which is below the $132,900 maximum, so all of it is excluded.\n\n**$105,000.** This adds the $4,000 of interest and $6,000 of dividends. Investment income is not earned income, even when it comes from abroad, so it stays taxable on Finley's U.S. return.\n\n**$132,900.** This excludes the full maximum. The maximum is a ceiling, not an allowance: the exclusion is the lesser of the maximum or foreign earned income, here $95,000.\n\nTwo other rules apply here. The $10,000 of investment income is taxed at the rates that would apply if the excluded $95,000 were still included (the stacking rule). And the exclusion does not reach self-employment tax, so the $25,000 of consulting income is still subject to it unless a totalization agreement with Country Z provides otherwise.",
+      "followups": [
+        "How would the physical presence test apply to Finley?",
+        "Is the excluded consulting income still subject to self-employment tax?",
+        "What if Finley's earned income exceeded $132,900?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00831.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what income the foreign earned income exclusion covers.\n\nThe idea: U.S. citizens are taxed on worldwide income, even while living abroad. The exclusion relieves people who work abroad from U.S. income tax on their pay for that work, up to a yearly ceiling. It is aimed at earnings from work, not at investment income.\n\nThe rule: a taxpayer with a foreign tax home who meets the bona fide residence test or the physical presence test (330 full days in 12 consecutive months) can exclude foreign earned income up to the maximum, $132,900 for 2026, prorated for a partial qualifying year. Earned income means wages, salaries, and self-employment income; interest, dividends, and pensions do not qualify. The remaining income is taxed at the rates that would apply if the excluded income were included.\n\nApplied to Finley: a bona fide resident for all of 2026, so the full maximum is available. Foreign earned income is the $70,000 salary plus the $25,000 of consulting income, $95,000, all of it excludable. The $10,000 of interest and dividends stays taxable.\n\nSee [Income Earned Outside the U.S.](/tcp/individual-compliance-and-tax-planning#income-earned-outside-the-us).",
+      "followups": [
+        "How is the remaining income taxed under the stacking rule?",
+        "Can Finley claim a foreign tax credit on excluded wages?",
+        "What would change if Finley moved abroad mid-year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00831.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm eligibility.** Foreign tax home and bona fide residence for all of 2026, so the full $132,900 maximum applies.\n2. **List foreign earned income.** Salary $70,000 + net self-employment income $25,000 = $95,000.\n3. **Set aside investment income.** The $4,000 of interest and $6,000 of dividends are not earned income.\n4. **Compare with the maximum.** The lesser of $95,000 or $132,900 is $95,000.\n5. **Note what stays taxable.** The $10,000 of investment income, taxed at stacked rates, and self-employment tax on the $25,000 of consulting income.\n\nThe answer is $95,000. On the exam, sort each item into earned or unearned income before applying the ceiling.",
+      "followups": [
+        "What if Finley were abroad for only 200 days?",
+        "Could Finley also claim a housing amount?",
+        "Would a totalization agreement change Finley's self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00831.mcq-explain-choices": 1,
+    "MCQ-TCP-00831.mcq-concept": 1,
+    "MCQ-TCP-00831.mcq-steps": 1
+  }
+}

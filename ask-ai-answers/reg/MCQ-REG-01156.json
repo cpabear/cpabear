@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01156",
+  "hash": "4ec23c3735ba",
+  "answers": [
+    {
+      "id": "MCQ-REG-01156.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Ed, who works 60 hours in a store he ran full time from 2016 through 2021. A taxpayer materially participates by meeting any one of the seven tests, and one of them looks back at prior years rather than at this year's hours.\n\n**Gil (90 hours in each of six businesses).** Gil works 540 hours in all, but the 500-hour test applies to one activity at a time. The fourth test adds up hours in significant participation activities, but a business counts as one only if he works more than 100 hours in it. At 90 hours each, none counts, and with full-time managers he fails the other tests too.\n\n**Hal (60 hours in a consulting firm).** Consulting is a personal service activity, so Hal could meet the sixth test with material participation in any 3 prior years. He has only 2, 2024 and 2025. His 60 hours beside full-time partners meet none of the hour-based tests.\n\n**Jo (sole owner, 80 hours).** Owning the shop does not make Jo a material participant. She works fewer than 100 hours, her two employees each work far more, so her participation is not substantially all of it, and as a first-year owner she has no prior years to count.\n\n**Ed (ran the store from 2016 through 2021).** This is the answer. The fifth test is material participation in any 5 of the 10 prior years. Ed ran the store full time for 6 of the 10 years from 2016 through 2025, so the store is a nonpassive activity for him in 2026, however few hours he works now.\n\nThe lesson: check the prior-year tests before writing off a taxpayer who works few hours this year.",
+      "followups": [
+        "Which tests can a limited partner meet?",
+        "Can a rental be nonpassive if the owner works 600 hours?",
+        "What is a significant participation activity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01156.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests material participation, which decides whether a business is passive. The idea is that the passive activity rules target investors who do not run the business. A taxpayer who is involved in its operations on a regular, continuous, and substantial basis materially participates, and the business is nonpassive for him.\n\nThe rule: a taxpayer materially participates by meeting any one of seven tests. The most familiar is more than 500 hours during the year. Others compare his hours with everyone else's (substantially all of the participation, or more than 100 hours and no less than anyone else), add up hours across significant participation activities (each over 100 hours, more than 500 in total), or look at the past: material participation in any 5 of the prior 10 years, or, for a personal service activity, in any 3 prior years.\n\nApplied here: Ed ran his store full time from 2016 through 2021, 6 of the 10 years before 2026, so he meets the five-of-ten test even at 60 hours. Gil's six businesses each get only 90 hours, so none is a significant participation activity. Hal's consulting firm is a personal service activity, but he has only 2 prior years. Jo owns her shop but works only 80 hours beside full-time employees.\n\nThe chapter's table of all seven tests is in [Material Participation](/reg/taxation-of-individuals/loss-limitations#material-participation).",
+      "followups": [
+        "Why can a limited partner meet only three tests?",
+        "What makes someone a real estate professional?",
+        "What if Gil worked 110 hours in each business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01156.mcq-explain-choices": 1,
+    "MCQ-REG-01156.mcq-concept": 1
+  }
+}

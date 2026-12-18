@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00813",
+  "hash": "3528e184a7bf",
+  "answers": [
+    {
+      "id": "MCQ-REG-00813.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Interest is classified by how the borrowed money was spent, not by what secures the loan. The warehouse mortgage ($12,000) and the loan that paid for inventory ($3,000) financed the business: $12,000 + $3,000 = $15,000.\n\n**$12,000.** This keeps only the first warehouse mortgage and also removes the $3,000 of interest on the bank loan secured by the stock portfolio. That loan's proceeds paid suppliers for inventory, so under the tracing rules its interest is business interest and stays on page 1.\n\n**$15,000.** This is the answer. The two loans whose proceeds went into the business produce $15,000 of business interest. The other two, $4,000 + $5,000 = $9,000, bought investments, so their interest is investment interest expense on Schedule K, line 12c.\n\n**$16,000.** This classifies interest by collateral, keeping both warehouse mortgages on page 1: $12,000 + $4,000. The second mortgage bought corporate bonds held for investment, so its $4,000 is investment interest expense, even though the warehouse secures it.\n\n**$24,000.** This leaves all of the interest on page 1. Interest on debt used to buy investments is separately stated, because each shareholder may deduct investment interest only up to his or her own net investment income.\n\nThe correction raises ordinary business income by $9,000 but leaves Schedule K, line 18, unchanged, because line 18 subtracts the investment interest either way.",
+      "followups": [
+        "How does a reviewer find out how loan proceeds were used?",
+        "What if the margin loan had paid for equipment?",
+        "Why does each shareholder limit investment interest separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00813.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the interest tracing rules. In plain English, interest takes its character from what the borrowed money bought. Collateral is just the lender's protection; it says nothing about how the money was used.\n\nThe rule: interest on debt whose proceeds went into the business, for equipment, inventory, payroll, or the business's own building, is a business expense on page 1. Interest on debt whose proceeds bought investments, such as stocks or bonds held for investment, is **investment interest expense**, separately stated on Schedule K, line 12c of Form 1120-S. It is separately stated because each shareholder may deduct it only up to his or her own net investment income.\n\n| Loan | Secured by | Proceeds used for | Treatment |\n|---|---|---|---|\n| Mortgage | Warehouse | The warehouse | Business, $12,000 |\n| Second mortgage | Warehouse | Corporate bonds | Investment, $4,000 |\n| Margin loan | Stock portfolio | More stock | Investment, $5,000 |\n| Bank loan | Stock portfolio | Inventory | Business, $3,000 |\n\nThe table pairs each type of collateral with each use, which is the point: a loan secured by the building can produce investment interest, and a loan secured by stock can produce business interest. Grizzly deducts $12,000 + $3,000 = $15,000 on page 1. Because the software classifies interest by the account the preparer used, the reviewer traces each loan to the use of its proceeds through the loan documents and bank statements. See [Interest expense: business or investment](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#interest-expense-business-or-investment).",
+      "followups": [
+        "Does moving investment interest change Schedule K, line 18?",
+        "Where does a partnership report investment interest expense?",
+        "What if one loan's proceeds were split between uses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00813.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ignore the collateral.** The \"secured by\" facts are there to mislead; only the use of the proceeds matters.\n2. **Pick out the business uses.** Buying the warehouse: $12,000. Paying suppliers for inventory: $3,000.\n3. **Add them.** $12,000 + $3,000 = $15,000 stays on page 1.\n4. **Pick out the investment uses.** Corporate bonds: $4,000. More stock: $5,000. Together $4,000 + $5,000 = $9,000 of investment interest expense, moved to Schedule K, line 12c.\n5. **Check the total.** $15,000 + $9,000 = $24,000, the amount the draft deducted.\n\nThe answer is $15,000. On the exam, when a table lists both what secures a loan and what it paid for, cover the collateral column and classify from the use alone.",
+      "followups": [
+        "How much does ordinary business income rise after this fix?",
+        "What if the second mortgage had paid for new equipment?",
+        "How does each shareholder use the $9,000 on line 12c?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00813.mcq-explain-choices": 1,
+    "MCQ-REG-00813.mcq-concept": 1,
+    "MCQ-REG-00813.mcq-steps": 1
+  }
+}

@@ -1,0 +1,136 @@
+---
+uid: far
+id: index
+slug: /far
+title: Financial Accounting and Reporting (FAR)
+---
+
+# Introduction to FAR
+
+The **Financial Accounting and Reporting (FAR)** section of the CPA Exam tests whether you can prepare, review, and correct financial statements under U.S. generally accepted accounting principles (GAAP). It is the most content-heavy section of the exam, and most candidates find it the most technical. This page explains what the 2027 blueprint covers, where the rules come from, and how this textbook is organized so you can plan your study.
+
+FAR is one of three Core sections of the Uniform CPA Examination, along with AUD (Auditing and Attestation) and REG (Taxation and Regulation). Each candidate also takes one Discipline section: BAR (Business Analysis and Reporting), ISC (Information Systems and Controls), or TCP (Tax Compliance and Planning). In most jurisdictions, you must pass all four sections within a rolling 30-month window.
+
+:::info[Exam Structure]
+
+The FAR exam is **4 hours** long and contains **50 multiple-choice questions (MCQs)** and **7 task-based simulations (TBSs)**. MCQs and TBSs each count for **50%** of the score. The questions come in five testlets: two of 25 MCQs each, then three of simulations (2, 3, and 2 TBSs).
+
+Core sections can be scheduled year-round. In 2027 the exam moves to a new delivery platform: no exams are given July 1-11, 2027, and testing resumes on the new platform July 12, 2027. The switch changes the interface, not what is tested. For about 12 months after it, while the AICPA recalibrates questions, Core scores are released once after each testing window instead of on a rolling basis. For example, a FAR exam taken July 12 to September 30, 2027, has a target score release date of October 19, 2027. Check the AICPA's score release page before you schedule, because these target dates can change.
+
+:::
+
+---
+
+## What the 2027 Blueprint Covers {/* #what-the-2027-blueprint-covers */}
+
+The American Institute of CPAs (AICPA) publishes a blueprint for each section. The **2027 CPA Exam Blueprints** take effect on January 1, 2027, and organize FAR into three content areas:
+
+| Content Area | Description | Approximate Weight |
+|---|---|---|
+| **Area I: Financial Reporting** | General-purpose financial statements for for-profit and not-for-profit entities (including consolidated statements and foreign currency transaction gains and losses), state and local government concepts, public company reporting (Forms 10-Q, 10-K, and 8-K; earnings per share), special purpose frameworks, and financial ratios and performance metrics | 30%-40% |
+| **Area II: Select Balance Sheet Accounts** | Cash, trade receivables, inventory, property, plant, and equipment (PP&E), investments, intangible assets, payables and accrued liabilities, long-term debt, and equity | 30%-40% |
+| **Area III: Select Transactions** | Accounting changes and error corrections, contingencies and commitments, revenue recognition, income taxes, fair value measurement, lessee accounting, and subsequent events | 25%-35% |
+
+A few related topics are split between FAR and BAR. Consolidation procedures stay in FAR (Area I, Group A, Topic 6): you may be asked to prepare or correct consolidated statements, including the adjustments and eliminations, for wholly owned subsidiaries and for subsidiaries with a noncontrolling interest. The acquisition method for business combinations, goodwill and other indefinite-lived intangible assets (including impairment), variable interest entities, foreign currency translation, stock compensation, and lessor accounting are tested in BAR. This book still covers business combinations and foreign currency in FAR because consolidation and foreign currency transactions build on them.
+
+The blueprint also weights questions by skill level. FAR tests the first three levels and not the highest, Evaluation:
+
+| Skill Level | Approximate Weight |
+|---|---|
+| Remembering and Understanding | 5%-15% |
+| Application | 45%-55% |
+| Analysis | 35%-45% |
+| Evaluation | Not tested in FAR |
+
+:::note[Testing before January 1, 2027?]
+
+This book still applies. The only 2027 change to FAR adds National Council on Governmental Accounting (NCGA) Statements and Interpretations to the state and local government references. The AICPA says the change does not significantly change what is tested, and the content areas and weights are the same as in 2026.
+
+:::
+
+For a section-by-section summary, see the [2027 blueprint guide](/blueprint/2027). The official blueprints are on the AICPA's website at **aicpa-cima.com**.
+
+---
+
+## Where the Rules Come From {/* #where-the-rules-come-from */}
+
+The FAR blueprint lists the sources its questions are drawn from: the FASB Accounting Standards Codification and the FASB Concepts Statements; the Securities Exchange Act of 1934 and the SEC's Regulations S-X and S-K; AU-C Section 800, which describes special purpose frameworks; the GASB Codification, GASB Statements, and NCGA Statements and Interpretations; and current accounting textbooks. The sections below explain how these fit together.
+
+### U.S. GAAP and the FASB {/* #us-gaap-and-the-fasb */}
+
+U.S. GAAP is the body of authoritative standards for financial reporting by nongovernmental entities in the United States. The **Financial Accounting Standards Board (FASB)** sets these standards and publishes them in the **Accounting Standards Codification (ASC)**, a single source that organizes all authoritative GAAP by topic. You will see ASC topic numbers throughout this book, such as ASC 606 (Revenue from Contracts with Customers), ASC 842 (Leases), ASC 820 (Fair Value Measurement), and ASC 450 (Contingencies).
+
+ASC 105 recognizes only two levels of GAAP. **Authoritative** GAAP is the ASC, plus, for SEC registrants, the rules and interpretive releases of the Securities and Exchange Commission (SEC). Everything else is **nonauthoritative**, including widely recognized industry practice, FASB Concepts Statements, AICPA Issues Papers, International Financial Reporting Standards (IFRS), and textbooks. When the ASC does not address a transaction, first look for ASC guidance on similar transactions and apply it by analogy. Turn to nonauthoritative sources only after that.
+
+On the exam, apply the ASC unless the question tells you to use another framework, such as the cash basis or the income tax basis. These special purpose frameworks are described in AU-C Section 800 and covered in the chapter on the modified cash basis and other special purpose frameworks.
+
+### The SEC {/* #the-sec */}
+
+The **SEC** has legal authority over financial reporting by publicly traded companies. Under the Securities Exchange Act of 1934, registrants file annual reports on Form 10-K, quarterly reports on Form 10-Q, and current reports on Form 8-K, which the public company reporting chapter covers. The SEC generally relies on the FASB to set accounting standards, but it issues its own rules and guidance:
+
+- **Regulation S-X**: form and content of financial statements
+- **Regulation S-K**: disclosures outside the financial statements
+- **Staff Accounting Bulletins (SABs)**: interpretive guidance from the SEC staff
+
+### The GASB {/* #the-gasb */}
+
+The **Governmental Accounting Standards Board (GASB)** sets GAAP for state and local governments. FAR tests only the foundations: the measurement focus and basis of accounting used in fund and government-wide statements, and which fund a government should use to record an activity. The detailed governmental reporting rules are BAR topics.
+
+### IFRS {/* #ifrs */}
+
+The **International Accounting Standards Board (IASB)** issues IFRS. The FAR blueprint does not list IFRS among its references, so FAR questions are answered under U.S. GAAP.
+
+---
+
+## How to Study FAR {/* #how-to-study-far */}
+
+**Build the foundation first.** Start with the conceptual framework and the financial statement elements before moving to topics such as leases or income taxes. Knowing why a rule exists makes it much easier to remember.
+
+**Master journal entries.** FAR is built on the accounting equation, Assets = Liabilities + Equity, and nearly every topic comes back to a journal entry. Practice writing them by hand. For example, if Bear Co. issues 10,000 shares of \$1 par common stock at \$15 per share:
+
+```journal
+Dr. Cash[a]                   150,000
+    Cr. Common Stock[e]           10,000
+    Cr. Additional Paid-in Capital[e] 140,000
+```
+
+**Use active recall.** Passive reading is not enough. After studying a topic, close the book and write down everything you remember, revisit the topic a few days later, and use flashcards for key definitions and formulas.
+
+**Practice under exam conditions.** The exam includes multiple-choice questions (MCQs) and task-based simulations (TBSs). Both formats reward speed and accuracy, so time yourself.
+
+**Study in proportion to weight.** Spending three weeks on governmental accounting while ignoring revenue recognition would be a strategic error. Do not skip not-for-profit topics, though. They are unfamiliar to most candidates, and the blueprint tests the not-for-profit financial statements, contributions, and functional expense reporting in some depth.
+
+---
+
+## How This Textbook Is Organized {/* #how-this-textbook-is-organized */}
+
+The FAR chapters build from foundations to specialized topics. The sidebar groups them as follows:
+
+| Part | Topics |
+|---|---|
+| **Introduction and Conceptual Framework** | Financial reporting foundations, the conceptual framework |
+| **Financial Statement Presentation** | Income statement, comprehensive income, balance sheet, statement of cash flows, statement of changes in stockholders' equity, notes to financial statements, sample financial statements |
+| **Assets** | Cash and receivables, inventory, PP&E, investments, intangible assets |
+| **Liabilities** | Current liabilities, contingencies and commitments, long-term liabilities and bonds |
+| **Equity** | Stockholders' equity, partnerships |
+| **Special Topics and Transactions** | Revenue recognition, leases, income taxes, accounting changes and error corrections, business combinations, consolidated financial statements, foreign currency, subsequent events, fair value measurement |
+| **Specialized Reporting** | Not-for-profit accounting, governmental accounting, modified cash basis, public company reporting, financial ratio analysis |
+| **Accounting Basics** | Types of accounts, adjusting journal entries, reconciliations and rollforwards |
+
+If your debits and credits are rusty, read the first two Accounting Basics chapters first. The third and fourth, [Reconciliations and Rollforwards](./accounting-basics/reconciliations-and-rollforwards.md) and [Reconciling Inventory, PP&E, and Payables](./accounting-basics/reconciling-inventory-ppe-and-payables.md), work bank, receivables, inventory, PP&E, and payables reconciliations from source data to the adjusting entries, the Analysis-level work of Area II; they draw on the asset and liability chapters, so read them after those.
+
+### Conventions {/* #conventions */}
+
+- **Journal entries** appear as formatted tables, with debits listed first and credits indented.
+- **Dollar amounts** use the \$ symbol (for example, \$50,000).
+- **Formulas** are typeset in math notation, such as $\text{Net Income} = \text{Revenue} - \text{Expenses}$.
+- **Company names** in examples are bear-themed (for example, Bear Co., Polar Co., Grizzly Inc., Kodiak Partners, Panda Industries, Cub Entertainment, Sloth Security, Bruin Community Foundation, Polar University, and Bear Valley Hospital).
+- **Callout boxes** highlight exam tips and common traps.
+
+---
+
+## Getting Started {/* #getting-started */}
+
+Many candidates underestimate FAR because they already know accounting. The exam tests the specific rules, exceptions, and edge cases that go beyond introductory coursework, so read each chapter with fresh eyes.
+
+Turn to the next chapter, **Financial Reporting Foundations**, to see how the financial statements fit together. The **Conceptual Framework for Financial Reporting** chapter follows it and lays the foundation that every other FAR topic rests on.

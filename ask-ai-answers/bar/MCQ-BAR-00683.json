@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00683",
+  "hash": "7d666c00ac5d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00683.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,057,500. Sloth's functional currency is the dollar, so its euro books are remeasured: cash and receivables at the $1.20 current rate, inventory and equipment at their historical rates.\n\n**$1,057,500.** This is the answer. Cash and receivables are monetary: (€100,000 + €200,000) × $1.20 = $360,000. Inventory at cost is nonmonetary: €150,000 × $1.15 = $172,500. Equipment is nonmonetary: €500,000 × $1.05 = $525,000. Total: $360,000 + $172,500 + $525,000 = $1,057,500.\n\n**$1,065,000.** This remeasures inventory at the current rate, €150,000 × $1.20 = $180,000, as if it were monetary. Inventory carried at cost will be sold, not collected as a fixed number of euros, so it keeps the $1.15 rate from when it was bought. The $7,500 difference is exactly that mistake.\n\n**$1,121,000.** This applies the $1.18 weighted-average rate to all €950,000 of assets. The average rate is for revenues and most expenses, which happen through the year. A balance sheet item is either a monetary claim at today's rate or a cost at the rate when it arose.\n\n**$1,140,000.** This takes all €950,000 at $1.20, which is the current rate method, right only if the euro were Sloth's functional currency. Sloth's functional currency is the dollar, so its statements are remeasured, not translated.\n\nThe accounts payable of €120,000 are there to distract. They are a monetary liability, remeasured at $1.20 to $144,000, but they do not change total assets.",
+      "followups": [
+        "What would Sloth's remeasured net assets be?",
+        "Where does the balancing remeasurement figure go?",
+        "What rate would Sloth's depreciation expense take?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00683.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a remeasured balance sheet is built under the temporal method.\n\nThe idea: Sloth keeps its books in euros, but its business runs in dollars, so its statements are remeasured to show what it would have reported in dollar books. In dollar books, cash and receivables are worth whatever their euros bring today, while inventory and equipment sit at what they cost in dollars when they were bought.\n\nThe rule: monetary items at the current rate, nonmonetary items at historical rates, and the balancing figure, the remeasurement gain or loss, in net income.\n\n| Asset | Euros | Kind | Rate | Dollars |\n|---|--:|---|---|--:|\n| Cash | €100,000 | Monetary | $1.20 current | $120,000 |\n| Accounts receivable | 200,000 | Monetary | 1.20 current | 240,000 |\n| Inventory, at cost | 150,000 | Nonmonetary | 1.15 historical | 172,500 |\n| Equipment, net | 500,000 | Nonmonetary | 1.05 historical | 525,000 |\n| Total assets | €950,000 | | | $1,057,500 |\n\nThe weighted average is a rate for the income statement, not the balance sheet. Translating every asset at the current rate would be right only if the euro were Sloth's functional currency. The layout matches the chapter's Panda example, where cash and receivables take the current rate and inventory and fixed assets keep historical rates. See [Example: Bear Co. Remeasures Panda Industries](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#example-bear-co-remeasures-panda-industries).",
+      "followups": [
+        "How does the Panda example find its remeasurement gain?",
+        "What if Sloth's functional currency were the euro?",
+        "Would equity securities at fair value take $1.20?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00683.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the method.** The books are in euros and the functional currency is the dollar, so Sloth is remeasured with the temporal method.\n2. **Sort the assets.** Monetary: cash and accounts receivable. Nonmonetary: inventory at cost and equipment.\n3. **Remeasure the monetary assets at the current rate.** (€100,000 + €200,000) × $1.20 = $360,000.\n4. **Remeasure inventory at its historical rate.** €150,000 × $1.15 = $172,500.\n5. **Remeasure equipment at its historical rate.** €500,000 × $1.05 = $525,000.\n6. **Add them.** $360,000 + $172,500 + $525,000 = $1,057,500.\n\nThe answer is $1,057,500.\n\nOn the exam, label each balance sheet line monetary or nonmonetary before you multiply anything. Here the accounts payable and the average rate are both given, and neither enters total assets.",
+      "followups": [
+        "At what amount are the accounts payable remeasured?",
+        "What if the equipment had been bought at $1.20?",
+        "How does the balancing figure affect net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00683.mcq-explain-choices": 1,
+    "MCQ-BAR-00683.mcq-concept": 1,
+    "MCQ-BAR-00683.mcq-steps": 1
+  }
+}

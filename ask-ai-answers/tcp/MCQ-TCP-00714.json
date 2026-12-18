@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00714",
+  "hash": "ce4634e601f3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00714.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000 long-term capital gain. Trading bitcoin for ether is a taxable disposition, and because Riley takes her father's basis, she also takes his holding period.\n\n**$0.** This treats a swap of one digital asset for another as nontaxable. Digital assets are property, and trading one for another is a taxable disposition, measured by the value of what is received: the ether's $100,000.\n\n**$10,000 long-term capital gain.** This gives Riley a basis equal to the bitcoin's $90,000 value when she received it: $100,000 - $90,000 = $10,000. That is the rule for inherited property. A donee takes the donor's basis when the property is worth more than that basis at the time of the gift, so Riley's basis is her father's $30,000.\n\n**$70,000 short-term capital gain.** This gets the amount right but starts Riley's holding period in May 2027, when she received the gift, making a July 2027 sale short-term. A donee who takes the donor's basis also takes the donor's holding period.\n\n**$70,000 long-term capital gain.** This is the answer. Riley's basis is her father's $30,000, so her gain is $100,000 - $30,000 = $70,000. Her holding period includes his, which began in 2023, so the bitcoin has been held more than one year and the gain is long-term.\n\nThat no gift tax is due is there to distract; it plays no part in Riley's basis here. Riley's basis in the ether is its $100,000 value, and her holding period for it starts fresh.",
+      "followups": [
+        "What if Riley had inherited the bitcoin instead?",
+        "What if Riley sold the ether a month later?",
+        "Would buying a car with the bitcoin also be taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00714.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: how digital assets are taxed, and what a donee inherits from the donor besides the property.\n\nIn plain English, a gift moves property without a sale, so the donor's investment history travels with it. Riley steps into her father's shoes: his cost becomes her basis, and his time holding the bitcoin counts as hers. When she then swaps the bitcoin for ether, that swap is a sale like any other.\n\nThe rules:\n\n1. Digital assets are **property**, not currency, and trading one digital asset for another is a **taxable disposition**.\n2. A donee whose basis is the **donor's basis** (because the property was worth more than that basis at the gift) adds the **donor's holding period** to her own.\n3. A holding period of more than one year gives long-term treatment.\n\n| Item | Riley's exchange |\n|---|---|\n| Amount realized | $100,000 (value of the ether) |\n| Basis | $30,000 (father's cost) |\n| Gain | $70,000 |\n| Holding period | From 2023, through her father: more than one year |\n| Character | Long-term capital gain |\n\nInherited property would work differently, with a basis equal to value at death and automatic long-term treatment. A gift keeps the donor's numbers. That is why the answer is $70,000 long-term capital gain. See [Holding Period](/tcp/property-transactions/gains-and-losses-on-asset-disposition#holding-period).",
+      "followups": [
+        "How are digital assets classified for tax purposes?",
+        "Does an heir also take the decedent's holding period?",
+        "Can an NFT be taxed at the 28% rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00714.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the disposition.** Riley exchanged bitcoin for ether. Trading one digital asset for another is taxable.\n2. **Find the amount realized.** The ether's fair market value: $100,000.\n3. **Find Riley's basis.** The bitcoin was worth $90,000 at the gift, more than her father's $30,000 basis, so Riley takes his $30,000 basis.\n4. **Compute the gain.** $100,000 - $30,000 = $70,000.\n5. **Find the holding period.** Riley takes the donor's basis, so she adds his holding period, which began in 2023. July 2027 is more than one year later.\n6. **Set the character.** Long-term capital gain.\n\nAnswer: $70,000 long-term capital gain.\n\nOn a gift question, decide basis and holding period together. When the donor's basis carries over, the donor's holding period comes with it.",
+      "followups": [
+        "What if the father had bought the bitcoin in 2027?",
+        "How much gain if the ether were worth $85,000?",
+        "When does Riley's holding period for the ether begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00714.mcq-explain-choices": 1,
+    "MCQ-TCP-00714.mcq-concept": 1,
+    "MCQ-TCP-00714.mcq-steps": 1
+  }
+}

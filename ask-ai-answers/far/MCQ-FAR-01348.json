@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01348",
+  "hash": "d080c8cdfc03",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01348.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3.00; $2.00. A stock split after year-end is a nonrecognized event, but it restates EPS for every period presented, while a cash dividend declared after year-end changes no EPS figure.\n\n**$2.75; $2.00.** This subtracts the cash dividend from Year 2 income: ($1,440,000 - $120,000) ÷ 480,000 = $2.75, where $120,000 is 480,000 × $0.25. The dividend was declared on February 8, Year 3, so it is not a Year 2 event, and in any case dividends on common stock are a distribution of income, not a deduction from the income available to common shareholders. Only preferred dividends reduce that income.\n\n**$3.00; $2.00.** This is the answer. The split doubles the share count to 480,000 for both years: $1,440,000 ÷ 480,000 = $3.00 for Year 2 and $960,000 ÷ 480,000 = $2.00 for Year 1.\n\n**$3.00; $4.00.** This restates Year 2 but leaves the comparative Year 1 figure on the old 240,000 shares: $960,000 ÷ 240,000 = $4.00. The restatement covers all periods presented, so Year 1 must also use 480,000 shares, or the two years would not be comparable.\n\n**$6.00; $4.00.** This ignores the split: $1,440,000 ÷ 240,000 and $960,000 ÷ 240,000. A split effected before the statements are issued changes the share count without changing Polar's resources, so EPS is computed on the new share count.\n\n| Year | Net income | Shares after split | Basic EPS |\n|---|---:|---:|---:|\n| Year 2 | $1,440,000 | 480,000 | $3.00 |\n| Year 1 | $960,000 | 480,000 | $2.00 |",
+      "followups": [
+        "What if Polar sold new shares in February, Year 3?",
+        "Does a 10% stock dividend work the same way?",
+        "How should Polar report the cash dividend in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01348.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the one nonrecognized subsequent event that still changes a number in the statements. Most events after year-end are new developments, so they are disclosed and the statements stay as they were. A stock split or stock dividend is different: it changes the number of shares without changing the company's resources, so per-share figures on the old count would no longer compare with later ones.\n\nThe rule: when a stock split or stock dividend occurs after the balance sheet date but before the statements are issued, the company discloses it and computes EPS for all periods presented on the new share count. A cash dividend declared in the same window is also disclosed, but it does not change the number of shares, so it does not restate EPS.\n\nApplied to Polar: the 2-for-1 split turns 240,000 shares into 480,000, and both years presented use that count. Year 2 EPS is $1,440,000 ÷ 480,000 = $3.00, and Year 1 EPS is $960,000 ÷ 480,000 = $2.00. The $0.25 cash dividend on the post-split shares, $120,000 in all, is not a Year 2 liability and leaves both EPS figures unchanged.\n\nThe chapter's section on [Classifying Events in Practice](/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice) sets this exception beside other common events.",
+      "followups": [
+        "Why does a share sale after year-end not restate EPS?",
+        "What if the split came after the statements were issued?",
+        "How is a cash dividend declared in December reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01348.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the events.** Both are nonrecognized, but the split changes the share count, so EPS for every period presented is restated. The cash dividend does not touch EPS.\n2. **Restate the shares.** 240,000 × 2 = 480,000 shares for Year 2 and for Year 1.\n3. **Compute Year 2 EPS.** $1,440,000 ÷ 480,000 = $3.00.\n4. **Compute Year 1 EPS.** $960,000 ÷ 480,000 = $2.00.\n5. **Leave the cash dividend out.** The $120,000 (480,000 × $0.25) is not subtracted from income; Polar discloses it.\n\nBasic EPS is $3.00 for Year 2 and $2.00 for Year 1. Exam habit: when a split or stock dividend follows year-end, apply it to every year in the comparative statements, not just the latest.",
+      "followups": [
+        "What if the split were 3-for-2 instead?",
+        "Would a reverse stock split also restate EPS?",
+        "Is the cash dividend a Year 2 liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01348.mcq-explain-choices": 1,
+    "MCQ-FAR-01348.mcq-concept": 1,
+    "MCQ-FAR-01348.mcq-steps": 1
+  }
+}

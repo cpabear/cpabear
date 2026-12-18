@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00599",
+  "hash": "054afe2fbfa3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00599.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the deduction for qualified overtime compensation. It is one of the OBBBA deductions on Schedule 1-A, which Form 1040 subtracts after AGI, on line 13a, so it lowers taxable income without changing AGI.\n\n**The deduction for half of self-employment tax.** This is an adjustment to income on Schedule 1, line 15. Adjustments are subtracted to reach AGI, so it reduces both AGI and taxable income.\n\n**The deduction for qualified overtime compensation.** This is the answer. Schedule 1-A holds the four temporary deductions (qualified tips, qualified overtime, car loan interest, and the senior deduction), and its total goes on line 13a, below AGI, like the QBI deduction on line 13b.\n\n**The deduction for HSA contributions the taxpayer made.** These are figured on Form 8889 and claimed as an adjustment on Schedule 1, line 13, so they reduce AGI.\n\n**The deduction for self-employed health insurance.** This is an adjustment on Schedule 1, line 17, so it reduces AGI too.\n\nThe placement matters to a reviewer. An overtime deduction entered as a Schedule 1 adjustment understates AGI, and with it the medical floor, the SALT phase-down, and the other AGI-based limits. The fix is to move it to Schedule 1-A.\n\nOn the exam, \"Schedule 1\" and \"Schedule 1-A\" are easy to mix up, so check which one a deduction sits on before deciding whether it touches AGI.",
+      "followups": [
+        "Where does the QBI deduction go on Form 1040?",
+        "Do the Schedule 1-A deductions phase out with income?",
+        "What goes wrong if overtime is entered on Schedule 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00599.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where a deduction sits on Form 1040, because that decides whether it touches AGI. The form works in two stages:\n\n1. Total income (line 9) minus the adjustments from Schedule 1 (line 10) gives **AGI** (line 11a).\n2. AGI minus the deductions on lines 12e through 13b (totaled on line 14) gives **taxable income** (line 15).\n\nA deduction in the first stage lowers both AGI and taxable income. A deduction in the second stage lowers only taxable income.\n\n| Deduction | Where | Reduces AGI? |\n|---|---|---|\n| Half of self-employment tax | Schedule 1, line 15 | Yes |\n| Self-employed health insurance | Schedule 1, line 17 | Yes |\n| HSA contributions the taxpayer made | Form 8889; Schedule 1, line 13 | Yes |\n| Qualified overtime compensation | Schedule 1-A; line 13a | No |\n\nThe OBBBA deductions on Schedule 1-A (qualified tips, qualified overtime, car loan interest, and the senior deduction) all sit in the second stage, along with the itemized or standard deduction, the non-itemizer charitable deduction, and the QBI deduction. So the overtime deduction is the only choice that reduces taxable income without reducing AGI.\n\nThe difference is not cosmetic. AGI drives the medical floor, the SALT phase-down, and other limits, so a below-the-line deduction entered as an adjustment understates AGI and skews everything that depends on it. See [Where Items Go on the 2026 Form 1040](/reg/taxation-of-individuals/how-to-review-form-1040#where-items-go-on-the-2026-form-1040).",
+      "followups": [
+        "Is the non-itemizer charitable deduction above or below AGI?",
+        "Does the senior deduction also come after AGI?",
+        "Which line shows AGI on the 2026 Form 1040?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00599.mcq-explain-choices": 1,
+    "MCQ-REG-00599.mcq-concept": 1,
+    "MCQ-REG-00599.mcq-remember": 1
+  }
+}

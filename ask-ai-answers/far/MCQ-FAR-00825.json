@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00825",
+  "hash": "88e4dc13bbe6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00825.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $320,000. When a LIFO base layer is liquidated during a quarter and is expected to be replaced by year-end, interim cost of goods sold carries the expected replacement cost: 10,000 × $32 = $320,000.\n\n**$120,000.** This is the difference between the expected replacement cost and the base layer cost: 10,000 × ($32 - $20). Panda records that amount as a liability until it replaces the units. It is part of cost of goods sold, not the whole of it.\n\n**$200,000.** This charges the old base layer cost, 10,000 × $20, as the annual statements would for a permanent liquidation. Panda expects to replace the units before year-end, so at year-end the liquidation will not exist. Charging the low layer cost would give the first quarter a profit the year will not have.\n\n**$300,000.** This uses the current cost at March 31, 10,000 × $30. The interim rule uses the cost Panda expects to pay to replace the units, $32 per unit, not the cost on the quarter's last day.\n\n**$320,000.** This is the answer. Cost of goods sold includes the expected replacement cost, 10,000 × $32 = $320,000. Panda credits inventory for the $200,000 layer cost and a liability for the $120,000 difference, which it clears when it buys the replacement units.",
+      "followups": [
+        "What happens to the liability when Panda replaces the units?",
+        "What if Panda did not expect to replace the layer?",
+        "What if Panda had sold 15,000 units from the layer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00825.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the interim rule for a **temporary LIFO liquidation**.\n\n**The idea in plain English.** Under LIFO, the units sold are charged at the cost of the newest layers. If a company dips into an old base layer after prices have risen, cost of goods sold suddenly carries old, low costs, and profit jumps. If the company will rebuild that layer before year-end, the jump in profit will not exist in the annual statements. ASC 270 treats each quarter as an integral part of the year, so it keeps the quarter from showing a profit the year will not have.\n\n**The rule.** A LIFO company that sells part of a base layer during a quarter and expects to replace it by year-end charges cost of goods sold with the **expected replacement cost**, not the old layer cost. It records the difference as a liability until the inventory is replaced.\n\n**Applied to Panda.** The units sold came from a base layer at $20, and Panda expects to replace them before December 31 at $32. The current cost of $30 at March 31 is not the measure; the expected replacement cost is.\n\n```journal\nMar 31, Year 2\nDr. Cost of goods sold[x] 320,000\nCr. Inventory[a] 200,000\nCr. Liability for LIFO replacement[l] 120,000\n```\n\nInventory drops by the layer's cost, 10,000 × $20 = $200,000, and the liability holds the $120,000 Panda will pay above that to restore the layer. That is why first-quarter cost of goods sold for these units is $320,000. See [Inventory in Interim Periods](/far/specialized-reporting/public-company-reporting#inventory-in-interim-periods).",
+      "followups": [
+        "Would the annual statements show this liquidation at all?",
+        "How are interim inventory declines in value handled?",
+        "Does this rule apply to FIFO inventory too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00825.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the liquidation is temporary.** Panda sold 10,000 units from a base layer and expects to replace them before December 31, Year 2. The liquidation is temporary, so the interim rule applies.\n2. **Pick the right cost.** Cost of goods sold uses the expected replacement cost, $32 per unit. The $20 layer cost and the $30 current cost at March 31 are not used for cost of goods sold.\n3. **Compute cost of goods sold.** 10,000 × $32 = $320,000.\n4. **Split the credit.** Inventory is reduced by the layer's cost, 10,000 × $20 = $200,000. The difference, $320,000 - $200,000 = $120,000, is a liability until the units are replaced.\n5. **Answer.** Panda includes $320,000 in first-quarter cost of goods sold for these units.\n\nOn the exam, a stem with three different unit costs (layer cost, current cost, and expected replacement cost) is testing whether you can pick the expected replacement cost.",
+      "followups": [
+        "What if only half the layer were expected to be replaced?",
+        "What if Panda expected the replacement cost to be $28?",
+        "Would a permanent liquidation use the $20 layer cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00825.mcq-explain-choices": 1,
+    "MCQ-FAR-00825.mcq-concept": 1,
+    "MCQ-FAR-00825.mcq-steps": 1
+  }
+}

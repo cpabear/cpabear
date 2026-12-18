@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00113",
+  "hash": "8e5d00616a50",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00113.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $155,000. Cash collected on a receivable is classified by where the receivable came from, and two of Panda's inflows are collections from customers: the $60,000 on the customer's note and the $95,000 from the factor.\n\n**$95,000.** This counts only the factor's cash and treats the customer's two-year note as investing because of its term. A note received from a customer for a sale of inventory arose from operations, so collecting it is operating whatever its term.\n\n**$155,000.** This is the answer: $60,000 + $95,000. Selling trade receivables to a factor in a transfer accounted for as a sale turns them into cash much as a customer's payment would, so the $95,000 is treated as a collection from customers.\n\n**$195,000.** This adds the $40,000 collected on the supplier loan: $155,000 + $40,000. A loan Panda made to a supplier is an investment, so making it was an investing outflow and collecting its principal is an investing inflow.\n\n**$225,000.** This adds the $70,000 bank loan, as if pledging receivables were a sale: $155,000 + $70,000. Pledged receivables stay on Panda's books, and the cash is borrowed, a financing inflow.\n\nThe $100,000 face amount of the factored receivables is there to distract. The cash flow is the $95,000 received; the $5,000 difference is a loss on the sale, not a cash flow.",
+      "followups": [
+        "Is interest on the supplier loan operating or investing?",
+        "How is the $5,000 loss handled under the indirect method?",
+        "What if the factoring were not accounted for as a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00113.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to classify cash collected on receivables. The rule is to look at where the receivable came from, not at its term or its form.\n\n- **A receivable from a customer, for goods or services:** operating, whatever its term. A two-year note a customer signs for inventory is still a collection from a customer.\n- **A loan the entity made** to a supplier, an officer, or another company: investing. Making the loan is an investing outflow, and collecting its principal is an investing inflow.\n- **Interest on either kind:** operating.\n\nThe same logic covers receivables turned into cash before they are due. What matters is whether the receivables leave the books:\n\n| Arrangement | Receivables | Cash flow |\n|---|---|---|\n| Sold to a factor, accounted for as a sale | Removed | Operating, like a collection from customers |\n| Pledged as collateral for a bank loan | Stay on the books | Financing, the proceeds of a loan |\n\nFor Panda, the customer's note ($60,000) and the factoring ($95,000) are operating, for $155,000. The supplier loan collection ($40,000) is investing, and the bank loan ($70,000) is financing. The $5,000 by which the factored receivables' face amount exceeded the cash is a loss on the sale, which uses no cash. See [Receivables From Customers Versus Loans](/far/financial-statement-presentation/statement-of-cash-flows#receivables-from-customers-versus-loans).",
+      "followups": [
+        "How is making a loan to an officer classified?",
+        "Is interest collected on a customer's note operating?",
+        "Is a five-year note from a customer still operating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00113.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Customer's two-year note, $60,000.** It arose from a sale of inventory, so collecting it is a collection from a customer: operating.\n2. **Supplier loan, $40,000.** Panda lent the money, so collecting the principal is investing. Leave it out.\n3. **Factoring, $95,000.** The receivables were sold in a transfer accounted for as a sale, so the cash received is treated as a collection from customers: operating. Use the $95,000 of cash, not the $100,000 face amount.\n4. **Bank loan, $70,000.** Pledging receivables keeps them on the books, and the cash is borrowed: financing. Leave it out.\n5. **Add the operating inflows.** $60,000 + $95,000 = $155,000.\n\nOn the exam, ask who owed the entity and why. If the debtor is a customer who bought goods or services, the collection is operating, whatever the note's term.",
+      "followups": [
+        "Where does the $70,000 bank loan appear?",
+        "How would repaying the bank loan be classified?",
+        "Where did Panda report the loan when it was made?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00113.mcq-explain-choices": 1,
+    "MCQ-FAR-00113.mcq-concept": 1,
+    "MCQ-FAR-00113.mcq-steps": 1
+  }
+}

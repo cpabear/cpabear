@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00950",
+  "hash": "153a7995ae0e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00950.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a letter stating that no material weaknesses were identified. AU-C 265 permits that communication, provided it describes the limited purpose of the auditor's consideration of internal control, while it bars the other three.\n\n**A letter stating that no significant deficiencies were identified.** Prohibited. AU-C 265 does not allow a written communication saying that no significant deficiencies were identified. The audit considered internal control only as a basis for designing audit procedures and was not designed to find every deficiency, so readers could take such a statement as assurance that Polar's controls are sound.\n\n**A letter stating that no material weaknesses were identified.** This is the answer. The standards allow a no-material-weakness communication (AU-C 265, Exhibit B) when management asks for one. It must explain the limited purpose of the auditor's consideration of internal control, make clear that material weaknesses may exist that were not identified, and restrict its use, like any communication about internal control.\n\n**A letter stating that Polar's internal control is operating effectively.** A financial statement audit does not support any opinion on the effectiveness of internal control. The auditor considers internal control only to design its procedures, and the engagement letter says so. A statement that controls are effective would require a separate examination of internal control.\n\n**A letter stating that no deficiencies in internal control were identified.** If the auditor may not state that no significant deficiencies were identified, it certainly may not state that it found no deficiencies of any kind. This is an even broader claim of the same forbidden sort.\n\nThe timing, after the report is released, does not change the answer. What matters is what the letter may say.",
+      "followups": [
+        "Why is \"no material weakness\" allowed but not \"no significant deficiency\"?",
+        "What engagement would support an opinion on Polar's controls?",
+        "Can a deficiency letter say none is a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00950.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an auditor may say in writing about internal control after a financial statement audit.\n\nThe idea: in a financial statement audit, the auditor considers internal control only as a basis for designing audit procedures, not to express an opinion on it, and that consideration is not designed to find all deficiencies. Any written statement about internal control must not suggest more assurance than that.\n\nThe chapter draws the lines this way:\n\n| Written statement | Allowed? |\n|---|---|\n| Significant deficiencies and material weaknesses identified, described with their potential effects | Required |\n| No material weaknesses were identified during the audit | Allowed, if it describes the limited purpose of the auditor's consideration (AU-C 265, Exhibit B) |\n| A letter reporting significant deficiencies that says none of them is considered a material weakness | Allowed |\n| No significant deficiencies were identified | Not allowed |\n| Internal control is effective | Not allowed: requires an examination of internal control |\n\nThe reason for the ban on a \"no significant deficiencies\" statement is that it could be misread as assurance that the controls are sound, which a limited consideration cannot give.\n\nPolar's audit found neither material weaknesses nor significant deficiencies, and management wants something in writing for the board. The auditor may issue a letter stating that no material weaknesses were identified, with the explanation of the limited purpose of its work. It may not say that no significant deficiencies, or no deficiencies at all, were found, and it cannot vouch for effectiveness. See [Communication of Internal Control Deficiencies](/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).",
+      "followups": [
+        "What does the no-material-weakness letter need to say?",
+        "Who receives Polar's internal control letter?",
+        "Does the no-material-weakness letter carry a restricted-use alert?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00950.mcq-explain-choices": 1,
+    "MCQ-AUD-00950.mcq-concept": 1,
+    "MCQ-AUD-00950.mcq-remember": 1
+  }
+}

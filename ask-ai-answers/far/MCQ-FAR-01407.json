@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01407",
+  "hash": "15bd3818aac8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01407.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $12,000. The pure cash basis expenses a purchase when it is paid, while the modified cash basis capitalizes long-lived assets and depreciates them over their useful lives.\n\n**$0; $0.** This gets the pure cash basis right but treats the modified cash basis the same way, as if the truck were an expense of Year 1. Capitalizing and depreciating long-lived assets is the most common modification, and it is the one this basis makes, so Year 2 bears depreciation.\n\n**$0; $12,000.** This is the answer. The pure cash basis expensed the full $60,000 when Polar paid it on January 1, Year 1, so nothing is left for Year 2. The modified cash basis deducts one year of straight-line depreciation: $60,000 ÷ 5 = $12,000.\n\n**$12,000; $12,000.** This depreciates the truck under the pure cash basis too. The pure cash basis has no depreciation: it records an expense only when cash is paid, so the whole cost was an expense of Year 1.\n\n**$60,000; $12,000.** This gets the modified cash basis right but puts the pure cash basis expense in the wrong year. The cash went out on January 1, Year 1, so the $60,000 is an expense of Year 1, not Year 2.\n\nThe truck's $38,000 fair value plays no part: neither basis carries the truck at fair value.",
+      "followups": [
+        "What would each basis report as truck expense in Year 1?",
+        "How would the truck appear on the modified cash basis statement?",
+        "What if Polar had bought the truck on July 1, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01407.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between the pure cash basis and the modified cash basis for long-lived assets.\n\nThe idea: the pure cash basis records revenue when cash comes in and expenses when cash goes out. That is simple and objective, but it distorts performance. A truck used for five years becomes a large expense in the year it is bought and costs nothing in the years it actually helps earn revenue.\n\nThe rule: the modified cash basis starts with the cash basis and adds selected accrual treatments, each with substantial support, which generally means it applies the GAAP treatment to the item. Capitalizing long-lived assets and depreciating them is the most common modification.\n\nApplied to Polar: on the pure cash basis, the $60,000 paid on January 1, Year 1, is a Year 1 expense, and Year 2 bears nothing. On a modified cash basis that capitalizes and depreciates long-lived assets, the truck is an asset, and each year from Year 1 through Year 5 bears $60,000 ÷ 5 = $12,000 of depreciation. So Year 2 shows $0 under the pure cash basis and $12,000 under the modified cash basis. Neither basis uses the truck's fair value.\n\nThe chapter explains this in [Cash Basis and Modified Cash Basis](/far/specialized-reporting/modified-cash-basis#cash-basis-and-modified-cash-basis).",
+      "followups": [
+        "What other modifications have substantial support?",
+        "Can an entity choose which modifications to make?",
+        "Why does revaluing assets to appraised value lack support?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01407.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the two treatments.** The pure cash basis expenses a purchase when it is paid. The modified cash basis here capitalizes the truck and depreciates it.\n2. **Pure cash basis, Year 2.** The $60,000 was paid on January 1, Year 1, so it was all Year 1 expense. Year 2 expense: $0.\n3. **Modified cash basis, annual depreciation.** $60,000 cost - $0 salvage = $60,000; $60,000 ÷ 5 years = $12,000 a year.\n4. **Modified cash basis, Year 2.** The truck was in service all of Year 2, so Year 2 bears a full $12,000.\n5. **Ignore the fair value.** Neither basis carries the truck at its $38,000 fair value.\n\nThe answer is $0; $12,000. On the exam, compare the year asked about with the year the cash was paid before you apply either basis.",
+      "followups": [
+        "What is the truck's carrying amount at December 31, Year 2?",
+        "How would a July 1 purchase change Year 1 depreciation?",
+        "What would the pure cash basis report in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01407.mcq-explain-choices": 1,
+    "MCQ-FAR-01407.mcq-concept": 1,
+    "MCQ-FAR-01407.mcq-steps": 1
+  }
+}

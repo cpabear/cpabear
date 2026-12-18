@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00542",
+  "hash": "71ce0c1b8262",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00542.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ask how the files are encrypted at rest, since TLS covers only transit. The provider's statement confuses the two states of data, and each state needs its own controls.\n\n**Accept the statement, because TLS encrypts each file before it is stored.** TLS does not reach storage at all. It encrypts data only while it crosses the network. The provider's server decrypts each file on arrival, and from then on the file is stored however the provider chooses, encrypted or not.\n\n**Accept the statement, because TLS also protects each file's integrity.** TLS does protect integrity, but only in transit. Neither its encryption nor its integrity check follows the file onto the provider's disks, and an integrity check would not make a stored file confidential in any case.\n\n**Ask how the files are encrypted at rest, since TLS covers only transit.** This is the answer. Payroll files kept for seven years are data at rest, which needs its own controls: full-disk or database encryption, encrypted backups, and access controls. Bear's reviewer should ask for evidence of them, for example in the provider's SOC 2® report.\n\n**Reject the portal, because TLS 1.3 uses only slow asymmetric encryption.** This misdescribes TLS. It uses asymmetric cryptography only to authenticate the server and agree on a session key, then fast symmetric encryption for the data. The portal is a sound control for transit; the gap is storage.\n\nThe seven-year retention is the detail to notice: the files spend moments in transit and years at rest.",
+      "followups": [
+        "What controls protect data at rest?",
+        "Should the provider also encrypt its backups?",
+        "How would a SOC 2® report show encryption at rest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00542.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two states of data, at rest and in transit, and the fact that each needs its own controls.\n\n| State | What it means | Common controls |\n|---|---|---|\n| In transit | Data moving across a network | TLS (as in HTTPS), VPNs, secure file transfer |\n| At rest | Data stored on disks, in databases, or on backup media | Full-disk encryption, database encryption, encrypted backups |\n\n**Transport Layer Security (TLS)** protects the trip. It uses asymmetric cryptography to authenticate the server and agree on a session key, then symmetric encryption for the data, and it protects the data's integrity along the way. When the data arrives, the receiving server decrypts it, and TLS's job is over. What happens to the file on the server's disk is a separate question, answered by a separate set of controls.\n\nBear's payroll files cross the portal once and then sit on the provider's file servers for seven years. The portal's TLS 1.3 covers the crossing well. It says nothing about the seven years, so the provider's claim that the stored files are encrypted too does not follow. Bear's reviewer should neither accept the claim nor reject a sound transit control. The right response is to ask how the files are encrypted at rest and to look for evidence, such as the provider's SOC 2® report. See [Data at Rest and Data in Transit](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#data-at-rest-and-data-in-transit).",
+      "followups": [
+        "What did TLS replace, and why?",
+        "How does TLS agree on a session key?",
+        "What else besides encryption protects stored files?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00542.mcq-explain-choices": 1,
+    "MCQ-ISC-00542.mcq-concept": 1,
+    "MCQ-ISC-00542.mcq-remember": 1
+  }
+}

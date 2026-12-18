@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00717",
+  "hash": "e0365d6b7734",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00717.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. Kodiak's interest on the loan is $3,000,000 × 5% = $150,000, and the $30,000 net swap payment is reclassified from AOCI into interest expense, locking in the 6% fixed rate.\n\n**$120,000.** This subtracts the swap settlement from the loan interest: $150,000 - $30,000. But Kodiak pays 6% fixed and receives SOFR of 5%, so Kodiak is the one paying the net settlement. The amount reclassified from AOCI adds to interest expense.\n\n**$150,000.** This is only the interest on the loan at 5%. In a cash flow hedge, the swap's losses wait in AOCI until the hedged interest payment affects earnings. In Year 2 that happens, so the $30,000 is reclassified into interest expense.\n\n**$151,429.** This is the result without hedge accounting: the $150,000 of loan interest plus the swap's Year 2 fair value loss of $30,000 - $28,571 = $1,429, with the Year 1 loss of $28,571 already taken in Year 1 earnings. As a designated cash flow hedge, the swap's fair value changes go to OCI instead.\n\n**$180,000.** This is the answer: $150,000 + $30,000 = $180,000, which is 6% of $3,000,000, the fixed rate Kodiak locked in.",
+      "followups": [
+        "What was Kodiak's interest expense for Year 1?",
+        "What if SOFR had risen to 7% instead?",
+        "Why is the swap's Year 1 fair value $28,571?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00717.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a cash flow hedge turns variable-rate debt into fixed-rate debt in the income statement.\n\nKodiak's pay-fixed, receive-SOFR swap offsets the variability in its interest payments: when SOFR falls, Kodiak pays less on the loan but pays the difference on the swap. In a cash flow hedge:\n\n1. The swap is carried at fair value on the balance sheet.\n2. Its changes in fair value go to OCI and accumulate in AOCI.\n3. AOCI is reclassified into earnings, in the same line as the hedged item, when the hedged interest affects earnings.\n\nHere is how the swap moves through the two years:\n\n| | Year 1 | Year 2 |\n|---|--:|--:|\n| Swap's change in fair value, to OCI | $28,571 loss | $1,429 loss |\n| Swap liability at year-end | $28,571 | $0, settled for $30,000 |\n| AOCI at year-end | $28,571 debit | $0 |\n\nIn Year 2 Kodiak pays the net settlement of (6% - 5%) × $3,000,000 = $30,000, which settles the swap liability, and reclassifies the $30,000 from AOCI:\n\n```journal\nDec 31, Year 2\nDr. Interest Expense[x] 30,000\nCr. Other Comprehensive Income[oci] 30,000\n```\n\nInterest expense is $150,000 on the loan plus $30,000 reclassified, $180,000, or 6% of $3,000,000. See [Example: Polar Inc. Hedges Variable-Rate Debt](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#example-polar-inc-hedges-variable-rate-debt).",
+      "followups": [
+        "How would a fair value hedge treat this loan?",
+        "Can the settlement go straight to interest expense?",
+        "What is in AOCI at the end of Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00717.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Year 2 loan interest.** SOFR resets to 5%: $3,000,000 × 5% = $150,000.\n2. **Compute the Year 2 swap settlement.** Kodiak pays 6% fixed and receives 5%: (6% - 5%) × $3,000,000 = $30,000, paid by Kodiak.\n3. **Follow the swap through AOCI.** The swap's Year 1 loss of $28,571 went to OCI. In Year 2 its liability grows to the full $30,000 Kodiak is about to pay, a further $1,429 loss to OCI: $28,571 + $1,429 = $30,000 in AOCI.\n4. **Reclassify when the hedged interest hits earnings.** The Year 2 interest payment affects earnings, so the $30,000 moves from AOCI to interest expense.\n5. **Add.** $150,000 + $30,000 = $180,000.\n\nThe answer is $180,000.\n\nCheck: $180,000 ÷ $3,000,000 = 6%, the swap's fixed rate. On the exam, a pay-fixed cash flow hedge that works should leave interest expense at the fixed rate.",
+      "followups": [
+        "What if Kodiak had not designated the swap?",
+        "What entries record the Year 2 settlement?",
+        "Why does the liability grow to $30,000 before settlement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00717.mcq-explain-choices": 1,
+    "MCQ-BAR-00717.mcq-concept": 1,
+    "MCQ-BAR-00717.mcq-steps": 1
+  }
+}

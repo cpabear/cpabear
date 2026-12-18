@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00642",
+  "hash": "139e65a13816",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00642.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $280,000. Drew sold the land within 2 years of the exchange, so the gain Morgan deferred becomes taxable in 2027, the year of his sale.\n\n**$0.** This assumes Morgan keeps her deferral because she still owns the building. In an exchange between related parties, both must hold what they received for 2 years, and a disposition by either one ends the deferral.\n\n**$30,000.** This is the land's rise in value after the exchange, $430,000 - $400,000. That appreciation is part of Drew's own sale. Morgan's gain is the gain she deferred in the exchange, not the later appreciation of property she no longer owns.\n\n**$280,000.** This is the answer. Morgan deferred $400,000 - $120,000 = $280,000 in June 2026. A brother and a sister are related parties, Drew sold 15 months after the exchange, and no exception applies, so the $280,000 is taxed to Morgan in 2027. She does not amend her 2026 return: the gain is taken into account in the year of the later disposition.\n\n**$310,000.** This adds the $30,000 of appreciation after the exchange to Morgan's $280,000 deferred gain. Morgan recognizes only the gain she deferred.\n\nHad Drew waited until after June 2028, or had he died before selling, the exchange would have stood.",
+      "followups": [
+        "Which exceptions protect a sale within the 2 years?",
+        "What if Morgan had sold the building instead?",
+        "Who counts as a related party for this rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00642.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the 2-year rule for like-kind exchanges between related parties.\n\nWithout the rule, a family could use §1031 to shift basis. The relative with low-basis property swaps it for a relative's high-basis property, and the one who now holds the low-basis land, but with a high carryover basis, sells it for cash with little gain. The family has cashed out while the low-basis owner's gain stays deferred.\n\nThe rule: if the parties are related, both must keep the property they received for at least 2 years. If either disposes of it sooner, the exchange is disqualified, and the gain that was deferred becomes taxable in the year of the later disposition. Exceptions apply for dispositions after the death of either party, for involuntary conversions, and when tax avoidance was not a principal purpose.\n\n| Date | Event | Morgan's result |\n|---|---|---|\n| June 2026 | Exchange with her brother | $400,000 - $120,000 = $280,000 deferred |\n| September 2027 | Drew sells the land, 15 months later | $280,000 recognized in 2027 |\n| After June 2028 | The 2-year period would have ended | A sale then would not affect Morgan |\n\nSo Morgan recognizes $280,000 in 2027. The amount is fixed at the exchange; what Drew later sells the land for does not change it. See [Related Party Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#related-party-exchanges).",
+      "followups": [
+        "What if Morgan had swapped with an unrelated friend?",
+        "Could Morgan avoid the gain by showing no tax motive?",
+        "How does the rule work with a qualified intermediary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00642.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the parties are related.** A brother and a sister are related, so both must hold the property received for 2 years.\n2. **Measure the time.** Exchange in June 2026, Drew's sale in September 2027: 15 months, less than 2 years.\n3. **Check the exceptions.** Neither party died, the sale was not an involuntary conversion, and the question rules out the rest.\n4. **Find Morgan's deferred gain.** $400,000 - $120,000 = $280,000.\n5. **Pick the year.** The gain is taxed in the year of Drew's disposition, 2027, not on an amended 2026 return.\n6. **Leave out the later appreciation.** The $30,000 rise in the land's value after the exchange belongs to Drew's sale, not to Morgan.\n\nAnswer: $280,000.\n\nIn a related party question, the party who kept her property is taxed on the gain she deferred at the exchange, nothing more, in the year the other party sells.",
+      "followups": [
+        "What if Drew had sold the land in August 2028?",
+        "Does Drew also have taxable gain on his sale?",
+        "What if Drew had died before selling the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00642.mcq-explain-choices": 2,
+    "MCQ-TCP-00642.mcq-concept": 2,
+    "MCQ-TCP-00642.mcq-steps": 2
+  }
+}

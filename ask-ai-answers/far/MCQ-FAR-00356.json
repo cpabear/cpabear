@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00356",
+  "hash": "d1cbf508d8c3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00356.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The chance of the event is more than remote but less than likely.\" ASC 450 sorts future events into three categories, and reasonably possible is the middle one.\n\n**The chance of the future event occurring is slight.** This is the definition of remote, the lowest category. A remote loss is generally neither accrued nor disclosed, though guarantees of the debts of others are disclosed even when remote.\n\n**The chance of the event is more than remote but less than likely.** This is the answer. Reasonably possible covers everything between remote and probable. A reasonably possible loss is disclosed with an estimate or range, or a statement that no estimate can be made, and a reasonably possible gain may be disclosed. Neither is recognized.\n\n**The future event is likely to occur, though it is not certain.** This is the definition of probable, the highest category. A probable loss is accrued if its amount can be reasonably estimated.\n\n**The loss has occurred, but its amount cannot be reasonably estimated.** This describes a measurement problem, not a likelihood. A loss that has occurred is probable. Estimability is the second test for accrual, a separate question that matters once a loss is probable. Because this loss cannot be estimated, it is disclosed rather than accrued, but it is still in the probable category.\n\nThe choice about a loss that cannot be estimated is the one to watch: it mixes up how likely a loss is with how well it can be measured.",
+      "followups": [
+        "What exactly must a reasonably possible loss disclosure say?",
+        "Is there a percentage cutoff for probable?",
+        "Why are guarantees disclosed even when remote?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00356.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "ASC 450 asks two separate questions about a loss contingency, and this question checks that they stay separate.\n\n**First, how likely is the future event?** There are three categories:\n\n- **Probable:** likely to occur.\n- **Reasonably possible:** more than remote but less than likely.\n- **Remote:** the chance of occurring is slight.\n\n**Second, once a loss is probable, can its amount be reasonably estimated?** This is about measurement, not likelihood.\n\nThe two answers together decide the accounting:\n\n| Likelihood | Estimable? | Treatment |\n|---|---|---|\n| Probable | Yes | Accrue |\n| Probable | No | Disclose, saying an estimate cannot be made |\n| Reasonably possible | Either | Disclose, with an estimate or range if possible |\n| Remote | Either | Generally nothing, except guarantees of others' debts |\n\nThe definition this question asks for is the middle category: more than remote, less than likely. The choice about a loss that cannot be estimated sounds like a middle ground, but it answers the second question, not the first. A loss that has occurred is probable, whatever the trouble measuring it. See [Three Likelihood Categories](/far/liabilities/contingencies-and-commitments#three-likelihood-categories).",
+      "followups": [
+        "How is \"probable\" different from \"more likely than not\"?",
+        "What happens when a probable loss later becomes estimable?",
+        "Are gains sorted into the same three categories?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00356.mcq-explain-choices": 1,
+    "MCQ-FAR-00356.mcq-concept": 1,
+    "MCQ-FAR-00356.mcq-remember": 1
+  }
+}

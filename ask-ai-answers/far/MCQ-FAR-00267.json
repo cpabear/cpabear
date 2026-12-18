@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00267",
+  "hash": "7b32fc276b5f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00267.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $410,184. Held-to-maturity bonds are reported at amortized cost less an allowance for lifetime expected credit losses.\n\n**$410,184.** This is the answer. Interest income for Year 1 is $417,318 × 5% = $20,866, and cash interest is $400,000 × 6% = $24,000, so $24,000 - $20,866 = $3,134 of premium is amortized. Amortized cost is $417,318 - $3,134 = $414,184, and after the $4,000 allowance the bonds are reported at $410,184.\n\n**$413,318.** This subtracts the allowance from the $417,318 price, $417,318 - $4,000, without amortizing the premium. A year of amortization has already reduced the carrying amount by $3,134.\n\n**$414,184.** This is amortized cost before the allowance. Held-to-maturity securities follow the current expected credit loss (CECL) model, so the $4,000 of lifetime expected credit losses is recorded as an allowance through net income and reduces the amount reported.\n\n**$416,452.** This adds the $3,134 of amortization to the price instead of subtracting it, $417,318 + $3,134 - $4,000, as if the bonds had been bought at a discount. A premium is amortized down toward the $400,000 face amount.\n\nThe $405,000 fair value is there to distract. Held-to-maturity bonds are not remeasured to fair value, and the allowance comes from expected credit losses, not from the gap between fair value and amortized cost.",
+      "followups": [
+        "What entry records the $4,000 allowance?",
+        "How would the bonds be reported if classified available-for-sale?",
+        "Can expected credit losses on Treasuries be zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00267.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two adjustments that turn a held-to-maturity bond's price into its balance sheet amount: amortizing the premium and recording the allowance for credit losses.\n\n**Amortized cost.** Panda paid $417,318 for bonds that will repay $400,000. Under the effective interest method, interest income is the carrying amount times the 5% yield, and the excess of the 6% cash interest over that income amortizes the premium, moving the carrying amount down toward face.\n\n**The allowance.** Held-to-maturity securities are financial assets at amortized cost, so they follow the CECL model in ASC 326-20. An allowance for lifetime expected credit losses is recorded through net income and adjusted at each reporting date, as with trade receivables:\n\n```journal\nDec 31, Year 1\nDr. Credit loss expense[x] 4,000\nCr. Allowance for credit losses (HTM)[ca] 4,000\n```\n\nPutting the two together:\n\n| Item | Amount |\n|---|---:|\n| Price, January 1, Year 1 | $417,318 |\n| Less premium amortization ($24,000 cash - $20,866 income) | (3,134) |\n| Amortized cost, December 31, Year 1 | $414,184 |\n| Less allowance for credit losses | (4,000) |\n| Reported amount | $410,184 |\n\nFair value plays no part, which is why the $405,000 is not used. See [Held-to-Maturity Securities](/far/assets/investments#held-to-maturity-securities).",
+      "followups": [
+        "What if expected credit losses rise next year?",
+        "When is a held-to-maturity allowance first recorded?",
+        "What entry records Year 1 interest and amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00267.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 interest income.** $417,318 × 5% = $20,866 (rounded).\n2. **Cash interest.** $400,000 × 6% = $24,000.\n3. **Premium amortization.** $24,000 - $20,866 = $3,134.\n4. **Amortized cost.** $417,318 - $3,134 = $414,184.\n5. **Subtract the allowance.** $414,184 - $4,000 = $410,184.\n6. **Ignore fair value.** The $405,000 fair value is not used for held-to-maturity bonds.\n7. **Check the direction.** Amortized cost of $414,184 sits between the $417,318 price and the $400,000 face amount, moving toward face, as a premium bond's should.\n\nThe bonds are reported at $410,184.\n\nOn the exam, a bond bought above face has a premium, so its carrying amount falls toward face each year. If amortized cost moves away from face, the sign is wrong.",
+      "followups": [
+        "What would Year 2 interest income be?",
+        "How does an HTM allowance differ from an AFS allowance?",
+        "Where does the $4,000 credit loss expense appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00267.mcq-explain-choices": 1,
+    "MCQ-FAR-00267.mcq-concept": 1,
+    "MCQ-FAR-00267.mcq-steps": 1
+  }
+}

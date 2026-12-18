@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01591",
+  "hash": "3ef7b525a31d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01591.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the reply reporting a balance $4,200 lower than Panda's records because of a payment made on December 15. Lapping leaves a diverted payment uncredited until a later customer's payment covers it, so the customer believes it owes less than the client's records show.\n\n**A balance $4,200 lower, citing a December 15 payment.** The customer says it paid; Panda's records say it still owes. Under lapping, the employee kept that payment and has not yet covered it with someone else's. A payment made two weeks before year-end should have been posted long before December 31, so this is not a payment in transit. The auditor follows up by comparing the deposit slip detail with the postings to the customer's account.\n\n**A balance $4,200 higher, citing goods received December 30.** Here the customer thinks it owes more than Panda's records show, as when a shipment has not yet been billed or recorded. That points to a cutoff question on the sales side. Lapping works the other way: it leaves the client's records too high.\n\n**A dispute over damaged goods.** The customer agrees it has not paid and objects to the amount it owes. That bears on the valuation of the receivable and whether a credit memo is needed, not on a diverted payment.\n\n**No reply.** A customer that answers neither request calls for alternative procedures, such as examining cash received after year-end. Silence alone says nothing about lapping.\n\nThe $2,600,000 of receivables and the 40 requests set the scope of the test; they do not change what a lapping reply looks like.",
+      "followups": [
+        "How do deposit slip comparisons detect lapping?",
+        "Why does a lapping shortage tend to grow over time?",
+        "How does segregation of duties prevent lapping?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01591.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how lapping shows up in evidence from outside the client's records.\n\nThe idea: lapping hides the theft of a customer's payment by applying later payments to the earlier customer's account. Customer A's payment is stolen; Customer B's payment is credited to A; Customer C's payment is credited to B; and so on. The shortage never disappears. It just moves to whichever customer paid most recently and has not yet been covered.\n\nThe rule: lapping requires an employee who handles cash receipts and can post to customer accounts. The auditor detects it by comparing the names, dates, and amounts on the detailed deposit slips, or the remittance list, with the postings to individual customer accounts, looking for payments posted to the wrong customer or posted days after the cash arrived. Confirming receivables can also expose it, because customers whose payments were diverted report balances lower than the client's records show.\n\nApplied to Panda: the employee opens the mail, prepares the deposit, and posts payments, the combination lapping needs. A reply reporting a balance $4,200 lower than Panda's records, for a payment made December 15, is the pattern a diverted payment leaves. Because the payment was made well before year-end, it cannot be explained as cash in transit.\n\nSee [Lapping](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#lapping).",
+      "followups": [
+        "What procedure should follow this confirmation reply?",
+        "How does lapping differ from kiting?",
+        "Can required vacations help expose lapping?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01591.mcq-explain-choices": 1,
+    "MCQ-AUD-01591.mcq-concept": 1
+  }
+}

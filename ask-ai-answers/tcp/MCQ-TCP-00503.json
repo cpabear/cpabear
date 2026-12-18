@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00503",
+  "hash": "5cf59a90aec0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00503.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $120,000. The election is treated as Sam contributing the LLC's equipment and loan to a new corporation for its stock, a §351 exchange in which §357(c) taxes the $40,000 by which the loan exceeds the equipment's basis.\n\n**$0; $80,000.** This treats the election as a change of label with no tax effect. A change in classification is treated as a transaction: Sam is deemed to transfer the equipment and the loan to a new corporation, and §357(c) applies to that transfer.\n\n**$40,000; $80,000.** The gain is right, but the basis leaves it out. The corporation's basis in property received in a §351 exchange is the transferor's basis plus the gain he recognizes: $80,000 + $40,000 = $120,000.\n\n**$40,000; $120,000.** This is the answer. Sam owns all of the stock, so §351 applies. The $120,000 loan exceeds the $80,000 basis of the equipment by $40,000, which Sam recognizes as gain. The corporation's basis in the equipment is $80,000 + $40,000 = $120,000, and Sam's stock basis is $80,000 - $120,000 + $40,000 = $0.\n\n**$120,000; $200,000.** This treats the change as a taxable sale at the equipment's $200,000 FMV, with the corporation taking a cost basis. Because Sam is treated as receiving all of the stock, the deemed transfer qualifies under §351, and only the excess of the loan over basis is taxed. ($120,000 is also the loan itself, which would be the gain only if the whole loan were boot.)\n\nThe detail that the loan was taken out three years ago to expand the business matters in one way: it has a business purpose, so §357(b) does not turn the whole loan into boot. Only the §357(c) excess is taxed.",
+      "followups": [
+        "What if the loan had been only $70,000?",
+        "What if Sam had borrowed the money for a vacation?",
+        "What is Sam's basis in his new stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00503.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when an entity changes how it is taxed. A check-the-box election is not just a new label: the tax law treats it as the transaction that would produce the new classification.\n\nWhen a disregarded entity elects to be taxed as a corporation, its owner is treated as contributing all of the entity's assets and liabilities to a new corporation in exchange for its stock. That is a §351 exchange, and the usual §351 rules follow, including §357(c): if the liabilities the corporation takes on exceed the basis of the assets, the excess is gain.\n\nFor Sam's LLC:\n\n| Item | Amount |\n|---|---:|\n| Basis of the equipment transferred | $80,000 |\n| Loan the corporation takes on | 120,000 |\n| Gain under §357(c): $120,000 - $80,000 | $40,000 |\n| Corporation's basis in the equipment: $80,000 + $40,000 | $120,000 |\n| Sam's stock basis: $80,000 - $120,000 + $40,000 | $0 |\n\nSam is the only owner, so he has control and §351 applies; the deemed exchange is not a taxable sale. The loan was taken out years earlier to expand the business, so §357(b) does not make it boot in full. Only the excess of the loan over basis is taxed, so the answer is $40,000 of gain and a $120,000 basis. See [Default Classification and the Check-the-Box Election](/tcp/entity-tax-planning/formation-and-liquidation#default-classification-and-the-check-the-box-election).",
+      "followups": [
+        "What if a two-member LLC elected corporate status instead?",
+        "How long before the LLC could change classification again?",
+        "What if the corporation later elected to be a partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00503.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recast the election.** Sam is treated as contributing the equipment and the $120,000 loan to a new corporation for all of its stock.\n2. **Check §351.** Sam owns 100% of the stock immediately afterward, so the exchange qualifies.\n3. **Check §357(b).** The loan financed an expansion three years ago, so it has a business purpose and is not boot.\n4. **Apply §357(c).** Liabilities of $120,000 exceed the $80,000 basis by $120,000 - $80,000 = $40,000, which is gain.\n5. **Find the corporation's basis.** Sam's basis plus gain recognized: $80,000 + $40,000 = $120,000.\n6. **Check Sam's stock basis.** $80,000 - $120,000 + $40,000 = $0.\n\nAnswer: $40,000; $120,000.\n\nOn the exam, any time a business changes form, ask what transaction the change is treated as. A disregarded entity becoming a corporation is a §351 contribution, liabilities included.",
+      "followups": [
+        "What is the gain if the loan were $90,000?",
+        "Would the result differ if Sam formed a new corporation?",
+        "What if the LLC also held $50,000 of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00503.mcq-explain-choices": 1,
+    "MCQ-TCP-00503.mcq-concept": 1,
+    "MCQ-TCP-00503.mcq-steps": 1
+  }
+}

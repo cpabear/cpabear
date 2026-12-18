@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01668",
+  "hash": "70b64b3952d4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01668.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to search no further but respond to facts it learns of. The report date, March 5, ends the auditor's responsibility to search for subsequent events, but not its duty to act on facts that come to its attention.\n\n**Extend its procedures to March 20.** This ties the search to the release date. The search runs through the date of the auditor's report, not the date the auditor gives the entity permission to use it. The auditor would extend its procedures only if it redated the report.\n\n**Search no further, but respond to facts it learns of.** This is the answer. After the report date, the auditor has no obligation to perform any audit procedures on the statements. If a fact comes to its attention that existed at the report date and, had it been known then, might have caused it to revise the report, it must deal with it before releasing the report.\n\n**Obtain written representations dated March 20.** Written representations are dated as of the date of the auditor's report, March 5. A new letter as of a later date goes with redating the whole report.\n\n**Search no further, and ignore facts it learns of.** This gets the first half right but drops the duty to act. A subsequently discovered fact that comes to light before release is discussed with management, and the auditor determines whether the statements need revision before the report goes out.\n\nUrsa's March 25 issue date and the lender's March 31 deadline have no effect on the auditor's responsibility.",
+      "followups": [
+        "What does the auditor do if management revises before release?",
+        "How is the earliest report date determined?",
+        "What changes once the report has been released?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01668.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the report date means for the auditor's responsibility. The idea: the auditor cannot keep searching forever, so the date on its report marks how far its work reaches. After that date, it is not on duty to look, but it cannot ignore what it learns.\n\nThe rules:\n\n- The auditor's report is dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence, including evidence that the complete financial statements have been prepared and that management has taken responsibility for them.\n- That date ends the auditor's responsibility to search for subsequent events. After it, the auditor has no obligation to perform any audit procedures on the statements.\n- The auditor responds only to subsequently discovered facts: facts that become known to it after the report date and that, had they been known at that date, might have caused it to revise the report. The response depends on whether the report has been released.\n\nApplied to Ursa: the report is dated March 5, so the search ends then. The planned release date of March 20, Ursa's issue date of March 25, and the lender's March 31 deadline do not move it. Between March 5 and March 20 the auditor performs no further procedures, but if a fact that existed at March 5 comes to its attention, it discusses the matter with management before releasing the report.\n\nSee [The Report Date Ends the Search](/aud/completing-the-audit-and-reporting/subsequent-events#the-report-date-ends-the-search).",
+      "followups": [
+        "What is the report release date?",
+        "What if the auditor learns of a fact after March 20?",
+        "Through what date does Ursa evaluate subsequent events?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01668.mcq-explain-choices": 1,
+    "MCQ-AUD-01668.mcq-concept": 1
+  }
+}

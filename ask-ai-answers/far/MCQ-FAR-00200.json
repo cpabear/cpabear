@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00200",
+  "hash": "3f56346db452",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00200.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $41,150. On the bank side, the adjusted balance is the balance per bank plus deposits in transit, less outstanding checks, plus the $350 the bank charged in error. Working back reverses each step: $38,600 - $4,200 + $7,100 - $350 = $41,150.\n\n**$35,350.** This works back with the deposits in transit and the outstanding checks on the wrong sides: $38,600 + $4,200 - $7,100 - $350 = $35,350. Reaching the adjusted balance, deposits in transit are added to the bank's figure and outstanding checks subtracted, because the bank has not yet recorded either. Working back from the adjusted balance reverses both: subtract the deposits and add back the checks.\n\n**$41,150.** This is the answer. As a check, $41,150 + $4,200 - $7,100 + $350 = $38,600, the adjusted balance.\n\n**$41,500.** This leaves out the bank error: $38,600 - $4,200 + $7,100 = $41,500. The bank charged Bear for another customer's check, so its balance is $350 too low. The reconciliation adds $350 to the bank's balance, and working back subtracts it.\n\n**$41,850.** This treats the bank error as a deduction from the bank's balance, so working back adds it: $41,500 + $350 = $41,850. The wrong charge made the bank's balance too low, not too high, so the reconciliation adds it back.\n\nAll three items here are bank-side items. None requires an entry in Bear's books: the deposits and checks clear when the bank catches up, and the bank reverses its own error.",
+      "followups": [
+        "Why does the bank error get added to the bank balance?",
+        "What if the bank error had been a $350 overcredit?",
+        "Which of these items need journal entries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00200.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the bank side of a reconciliation, run in reverse.\n\nA bank reconciliation brings the bank's balance and the books' balance to the same adjusted cash balance. The bank side adjusts for items the bank does not yet know about, or got wrong:\n\n| Bank-side item | Effect on the balance per bank |\n|---|---|\n| Deposits in transit | Add: Bear recorded them, the bank has not |\n| Outstanding checks | Subtract: Bear recorded them, the bank has not paid them |\n| Bank error charging Bear for another customer's check | Add: the bank's balance is too low |\n\nSo the relationship is:\n\nAdjusted balance = balance per bank + deposits in transit - outstanding checks + bank error\n\nFor Bear: $38,600 = balance per bank + $4,200 - $7,100 + $350. Solving, the balance per bank is $38,600 - $4,200 + $7,100 - $350 = $41,150.\n\nThe idea to hold onto is that every reconciling item has a direction for a reason. When you work forward, follow the table. When you work back from the adjusted balance, reverse each sign, and check the result by working forward again: $41,150 + $4,200 - $7,100 + $350 = $38,600. See [Bank Reconciliations](/far/assets/cash-and-receivables#bank-reconciliations).",
+      "followups": [
+        "How would a book-side error be handled instead?",
+        "What does Bear do about the bank's error?",
+        "How do I find deposits in transit from monthly totals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00200.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the bank-side formula.** Adjusted balance = balance per bank + deposits in transit - outstanding checks + bank error.\n2. **Plug in the known amounts.** $38,600 = balance per bank + $4,200 - $7,100 + $350.\n3. **Combine the reconciling items.** $4,200 - $7,100 + $350 = -$2,550, so $38,600 = balance per bank - $2,550.\n4. **Solve.** Balance per bank = $38,600 + $2,550 = $41,150.\n5. **Check by working forward.** $41,150 + $4,200 - $7,100 + $350 = $38,600.\n\nOn the exam, write the reconciliation forward first, then solve for the missing figure. Reversing the signs in your head is where mistakes creep in.",
+      "followups": [
+        "Would a $90 error in Bear's books change the answer?",
+        "What if deposits in transit were $5,000 instead?",
+        "How would an NSF check change this computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00200.mcq-explain-choices": 1,
+    "MCQ-FAR-00200.mcq-concept": 1,
+    "MCQ-FAR-00200.mcq-steps": 1
+  }
+}

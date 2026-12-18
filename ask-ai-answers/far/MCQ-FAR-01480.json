@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01480",
+  "hash": "380bec7088d3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01480.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$14,000; $34,000.\" Cost and accumulated depreciation must be reconciled separately, because a net comparison hides any error that moves both columns by the same amount.\n\nTake each error in turn. The grinder was scrapped and removed from the register, but the ledger still carries it: $14,000 of cost and $14,000 of accumulated depreciation. The impairment sits only in the ledger, and Grizzly records impairment in accumulated depreciation, so it adds $20,000 to that column alone.\n\n**$0; $20,000.** This explains the $20,000 net difference with the impairment alone and misses the grinder. A fully depreciated asset has no book value, so leaving it in the ledger changes neither record's net book value, which is exactly why a net comparison cannot find it.\n\n**$14,000; $14,000.** This counts the grinder in both columns but leaves out the impairment. Recorded in accumulated depreciation, the impairment adds $20,000 there and nothing to cost.\n\n**$14,000; $20,000.** This counts the grinder's cost but forgets its accumulated depreciation. Scrapping an asset removes both, so leaving the entry out leaves both in the ledger.\n\n**$14,000; $34,000.** This is the answer: cost differs by the grinder's $14,000, and accumulated depreciation by $14,000 + $20,000 = $34,000.\n\n| Error | Cost | Accumulated depreciation | Net book value |\n|---|---:|---:|---:|\n| Grinder still in ledger | $14,000 | $14,000 | $0 |\n| Impairment only in ledger | | 20,000 | (20,000) |\n| Ledger over register | $14,000 | $34,000 | ($20,000) |\n\nThe grinder is a ledger error and takes a journal entry. The impairment is a register error, corrected in the register with no ledger entry.",
+      "followups": [
+        "What entry removes the grinder from the ledger?",
+        "Why must the register record the impairment too?",
+        "What if the grinder still had a book value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01480.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why a property, plant, and equipment reconciliation compares cost and accumulated depreciation separately.\n\nThe idea: net book value is cost less accumulated depreciation, so two records can agree on net book value while disagreeing on both columns. A net comparison checks only the difference between two numbers; it says nothing about whether the numbers themselves are right. Small net differences can hide large gross ones, and some errors have no net effect at all.\n\nThe rule: reconcile cost and accumulated depreciation separately, by class and by asset. Then fix each difference in the record that is wrong: a ledger error takes a journal entry, and a register error is corrected in the register.\n\nApplied here: the scrapped grinder is still in the ledger at $14,000 of cost and $14,000 of accumulated depreciation, with no effect on net book value. The impairment was recorded in the ledger's accumulated depreciation but never in the register, adding $20,000 to that column alone. So the ledger exceeds the register by $14,000 in cost and $34,000 in accumulated depreciation, and the two net to the $20,000 difference in net book value. Looking only at that $20,000, a reviewer would find the impairment and never see the grinder.\n\nThe chapter's Grizzly exercise finds the same pattern, an $8,000 net difference built from differences of $65,000 and $57,000, in [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-3).",
+      "followups": [
+        "How does a missing impairment affect next year's depreciation?",
+        "Which record gets corrected for a missed retirement?",
+        "What source document supports a scrapped asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01480.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set up two columns.** Reconcile cost and accumulated depreciation separately, not net book value.\n2. **Grinder, scrapped but still in the ledger.** Cost +$14,000; accumulated depreciation +$14,000, since it is fully depreciated.\n3. **Impairment, only in the ledger.** Grizzly records impairment in accumulated depreciation: cost $0; accumulated depreciation +$20,000.\n4. **Total each column.** Cost: $14,000. Accumulated depreciation: $14,000 + $20,000 = $34,000.\n5. **Check against the net difference.** $14,000 - $34,000 = -$20,000, so the ledger's net book value is $20,000 lower, as given.\n\nThe ledger exceeds the register by $14,000 in cost and $34,000 in accumulated depreciation. On the exam, prove your column totals back to the net difference.",
+      "followups": [
+        "Which of the two errors needs a ledger entry?",
+        "What if Grizzly recorded impairment as a reduction of cost?",
+        "How does a net comparison miss the grinder?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01480.mcq-explain-choices": 1,
+    "MCQ-FAR-01480.mcq-concept": 1,
+    "MCQ-FAR-01480.mcq-steps": 1
+  }
+}

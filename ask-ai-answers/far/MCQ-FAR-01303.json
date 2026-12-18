@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01303",
+  "hash": "9e9ad5e2c3cb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01303.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000. Under ASU 2023-09, a public business entity's rate reconciliation shows separately, by nature, any reconciling item of at least 5% of pretax income multiplied by the statutory rate; smaller items outside the eight categories are grouped as other adjustments.\n\n**$42,000.** This is the answer. The tax at the statutory rate is $4,000,000 × 21% = $840,000, the amount the reconciliation starts from, and 5% of it is $42,000.\n\n**$45,000.** This takes 5% of reported income tax expense, $900,000. The reconciliation explains how the statutory amount becomes reported expense, and its threshold is measured against the statutory amount, not the end result.\n\n**$50,000.** This takes 5% of income taxes paid, $1,000,000. A 5% test applies to income taxes paid too, but it decides which individual jurisdictions are listed in the income taxes paid disclosure. It does not set the threshold for the rate reconciliation.\n\n**$200,000.** This takes 5% of pretax income without applying the statutory rate. The threshold is 5% of the tax at the statutory rate.\n\n| Test | Base | Bear's threshold |\n|---|---|--:|\n| Rate reconciliation items | Pretax income × statutory rate, $840,000 | $42,000 |\n| Jurisdictions in income taxes paid | Total income taxes paid, $1,000,000 | $50,000 |",
+      "followups": [
+        "What must an entity that is not a PBE disclose instead?",
+        "What are the eight categories in the rate reconciliation?",
+        "Which older income tax disclosures were removed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01303.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rate reconciliation required by ASU 2023-09. A public business entity explains in a table, in both percentages and dollar amounts, how tax at the statutory rate becomes its reported income tax expense, so investors can see why the effective rate differs.\n\nThe rule: the reconciliation starts from pretax income from continuing operations times the statutory rate and uses eight specific categories, such as state and local income tax, foreign tax effects, tax credits, changes in valuation allowances, and nontaxable or nondeductible items. Any reconciling item equal to at least 5% of pretax income times the statutory rate must be shown separately by its nature. Smaller items outside the categories are grouped as other adjustments. Entities that are not public business entities describe their significant reconciling items in words instead.\n\nBear's statutory amount is $4,000,000 × 21% = $840,000, so the threshold is $840,000 × 5% = $42,000. An item outside the categories of $42,000 or more gets its own line; a smaller one goes into other adjustments. Bear's reported expense of $900,000 and its taxes paid of $1,000,000 are not the base.\n\nSee [Income Tax Disclosures (ASU 2023-09)](/far/special-topics-and-transactions/accounting-for-income-taxes#income-tax-disclosures-asu-2023-09).",
+      "followups": [
+        "What is Bear's effective tax rate for Year 2?",
+        "How must Bear split its income taxes paid?",
+        "What do all entities disclose about pretax income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01303.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the base.** Pretax income from continuing operations times the statutory rate: $4,000,000 × 21% = $840,000.\n2. **Apply the threshold.** $840,000 × 5% = $42,000.\n3. **Set aside the other figures.** Reported tax expense ($900,000) is where the reconciliation ends, not its base, and income taxes paid ($1,000,000) has its own 5% test, for jurisdictions.\n4. **Apply the result.** An item outside the eight categories of $42,000 or more is shown separately by its nature; a smaller one is grouped with other adjustments.\n\nThe smallest such item is $42,000. On the exam, start every rate reconciliation question from pretax income times the statutory rate.",
+      "followups": [
+        "How would nontaxable municipal interest appear in Bear's reconciliation?",
+        "What is Bear's effective tax rate in percentage terms?",
+        "Which jurisdictions must appear in Bear's income taxes paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01303.mcq-explain-choices": 1,
+    "MCQ-FAR-01303.mcq-concept": 1,
+    "MCQ-FAR-01303.mcq-steps": 1
+  }
+}

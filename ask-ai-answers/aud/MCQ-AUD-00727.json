@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00727",
+  "hash": "4492b70f263c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00727.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $72,000. Bear expensed the whole $80,000 cost of the roof in Year 1, when it should have capitalized it and recorded one year of depreciation, $80,000 ÷ 10 = $8,000. Expense is overstated, and pretax income understated, by $80,000 - $8,000 = $72,000.\n\n**$0.** This treats the error as a matter of classification only, as if moving the cost from repairs expense to depreciation expense left the total unchanged. It does not: expensing puts all $80,000 into Year 1, while capitalizing puts in only $8,000.\n\n**$8,000.** This is the depreciation Bear should have recorded on the roof, not the misstatement. The overstated expense is the $80,000 charged to repairs less that $8,000.\n\n**$72,000.** This is the answer. A new roof that extends the warehouse's useful life is a capital expenditure. Correcting the error removes $80,000 of repairs and maintenance expense and adds $8,000 of depreciation expense, a net decrease in Year 1 expense of $72,000, so pretax income rises by $72,000.\n\n**$80,000.** This leaves out the depreciation Bear would have recorded had it capitalized the roof. Capitalizing it adds $8,000 of depreciation expense for Year 1, so income was understated by less than the full cost.\n\nThe February 10 payment date is a distractor. The roof was finished, and placed in service, on January 1, Year 1, which is what earns a full year of depreciation. When Bear paid the contractor does not affect the amount.",
+      "followups": [
+        "What if the roof were finished on July 1, Year 1?",
+        "How does the auditor find capital items left in repairs?",
+        "Which costs to a building should stay in repairs expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00727.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between a capital expenditure and a repair, and the income effect of putting a cost on the wrong side of it. A cost that makes an asset last longer, do more, or work better benefits future years, so it is capitalized and spread over those years through depreciation. A cost that only maintains an asset or restores it to its previous condition is expensed as incurred.\n\nThe rule the auditor applies: costs that **extend an asset's useful life, increase its capacity, or improve its efficiency** are capitalized. Because those costs sometimes end up in expense, one of the most productive PP&E procedures looks outside PP&E entirely: the auditor scans repairs and maintenance expense for large or unusual charges and examines the invoices. When it finds a capital item there, it proposes reclassifying the cost and also considers the depreciation from the date the asset was placed in service. Expensing a capital item understates both assets and income.\n\nFor Bear, the comparison is:\n\n| Year 1 expense | As recorded | As corrected |\n|---|---:|---:|\n| Repairs and maintenance | $80,000 | $0 |\n| Depreciation on the roof | 0 | 8,000 |\n| Total | $80,000 | $8,000 |\n\nThe roof extends the warehouse's life, so it is a building improvement, depreciated straight-line over 10 years with no salvage value: $80,000 ÷ 10 = $8,000 for Year 1, a full year because it was finished on January 1. Recorded expense of $80,000 against correct expense of $8,000 means expense is overstated, and pretax income understated, by $72,000. See [Searching Repairs Expense for Capital Items](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#searching-repairs-expense-for-capital-items).",
+      "followups": [
+        "Is repainting the warehouse a repair or an improvement?",
+        "How can data analytics help scan repairs expense?",
+        "What if Bear had capitalized an ordinary repair instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00727.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the cost.** The new roof extends the warehouse's useful life, so it is a capital expenditure, not a repair.\n2. **Compute what Year 1 should show.** The roof was finished on January 1, Year 1, so it gets a full year of straight-line depreciation over 10 years with no salvage value: $80,000 ÷ 10 = $8,000.\n3. **Compute what Year 1 does show.** $80,000 of repairs and maintenance expense, and no depreciation on the roof.\n4. **Find the overstatement of expense.** $80,000 - $8,000 = $72,000.\n5. **Translate it to income.** Expense overstated by $72,000 means pretax income is understated by $72,000. Income taxes are ignored, and the February 10 payment date does not change the amount.\n\nThe auditor's proposed adjustment capitalizes the roof and records the year's depreciation:\n\n```journal\nDecember 31, Year 1\nDr. Building Improvements[a] 80,000\nDr. Depreciation Expense[x] 8,000\nCr. Repairs and Maintenance Expense[x] 80,000\nCr. Accumulated Depreciation[ca] 8,000\n```\n\nBear's Year 1 pretax income is understated by $72,000.\n\nOn the exam, the income effect of expensing a capital item is the cost expensed minus the depreciation that should have been recorded, not the full cost.",
+      "followups": [
+        "How would the error affect Year 2 pretax income?",
+        "What is the roof's carrying amount at December 31, Year 1?",
+        "What does the error do to Bear's total assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00727.mcq-explain-choices": 2,
+    "MCQ-AUD-00727.mcq-concept": 2,
+    "MCQ-AUD-00727.mcq-steps": 2
+  }
+}

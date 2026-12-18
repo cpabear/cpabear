@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01367",
+  "hash": "2fcdcd3e8663",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01367.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 36.0%. R Square is the share of the variation in the dependent variable that the model explains, so the share left unexplained is 1 - R Square.\n\n**20.0%.** This subtracts Multiple R, 0.800, from 1. Multiple R is the square root of R Square, the correlation between the model's predictions and the actual results. It is not itself a share of the variation, so 1 - 0.800 has no meaning here.\n\n**36.0%.** R Square is 0.640, so the model explains 64% of the variation in energy cost across the venues and leaves 1 - 0.640 = 0.360, or 36%, unexplained, to factors the model does not include.\n\n**40.2%.** This subtracts adjusted R Square, 0.598, from 1. Adjusted R Square charges a penalty for each added variable, which makes it the right measure for comparing models with different numbers of variables. It is not the share of this sample's variation that the model explains; R Square is.\n\n**64.0%.** This is R Square itself, the share explained. The question asks for the other side, the share unexplained.\n\n| Statistic | Value | What it tells you |\n|---|---:|---|\n| Multiple R | 0.800 | Square root of R Square |\n| R Square | 0.640 | Share of variation explained |\n| Adjusted R Square | 0.598 | R Square with a penalty for each variable |\n| Standard Error | 1,850 | Typical prediction miss, in dollars |",
+      "followups": [
+        "How do I tell which of the three drivers matter?",
+        "When should I compare models by adjusted R Square?",
+        "What does the standard error of 1,850 mean in practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01367.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to read the summary statistics at the top of a regression output.\n\nThe idea: a regression tries to explain why the dependent variable, here each venue's monthly energy cost, differs from one observation to the next. Some of that variation the drivers account for; the rest comes from things the model leaves out.\n\nThe rules:\n\n- **R Square** is the share of the variation the model explains, and 1 - R Square is the share it leaves unexplained.\n- **Multiple R** is the square root of R Square.\n- **Adjusted R Square** charges a penalty for each added variable; use it to compare models with different numbers of variables.\n- **Standard Error** (of the estimate) is the typical size of a prediction miss, in the dependent variable's units.\n\nFor Cub, R Square is 0.640, so the three drivers explain 64% of the variation in energy cost across the 30 venues, and 36% is unexplained. Multiple R of 0.800 is the square root of 0.640, and adjusted R Square of 0.598 sits lower because it charges for each of the three drivers. A typical prediction misses by about $1,850. The next step would be the coefficients table, to see which drivers have p-values below 0.05.\n\nSee [Reading Regression Output](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#reading-regression-output).",
+      "followups": [
+        "What does a p-value below 0.05 tell me?",
+        "Does a higher R Square always mean a better model?",
+        "How is the t statistic computed from the output?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01367.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find R Square in the output.** It is 0.640. Do not confuse it with Multiple R (0.800) or adjusted R Square (0.598).\n2. **Read it as the share explained.** The model explains 64% of the variation in energy cost.\n3. **Subtract from 1.** 1 - 0.640 = 0.360.\n4. **Convert to a percentage.** 36.0% is left unexplained.\n5. **Check with Multiple R.** 0.800 × 0.800 = 0.640, which confirms R Square.\n\nThe answer is 36.0%. On the exam, locate R Square by its label first; three of the four choices come from reading the wrong line.",
+      "followups": [
+        "What share would be unexplained if Multiple R were 0.9?",
+        "Why is adjusted R Square lower than R Square?",
+        "Would dropping a driver raise adjusted R Square?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01367.mcq-explain-choices": 1,
+    "MCQ-BAR-01367.mcq-concept": 1,
+    "MCQ-BAR-01367.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00895",
+  "hash": "80e6c81c8757",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00895.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Understated; overstated.\" Polar credited the whole $18,000 to service revenue, but only two of the six months were earned by December 31. The $18,000 × 4/6 = $12,000 for services not yet performed should be unearned revenue, a liability, so without the adjustment liabilities are $12,000 too low and net income $12,000 too high.\n\n**No effect; overstated.** This sees that revenue is too high but misses the other side of the entry. The $12,000 for services not yet performed is an obligation to the customer, so it belongs in unearned revenue. Leaving it in revenue understates liabilities.\n\n**Overstated; understated.** This is the effect of a missed adjustment under the usual recording, a credit to unearned revenue: the liability would stay too high, and the $6,000 earned would never reach revenue. Polar credited revenue instead, so its missed adjustment runs the other way.\n\n**Understated; no effect.** This sees the missing liability but misses where the credit went. The $12,000 that should be a liability was recorded as revenue, so net income is overstated by the same amount.\n\n**Understated; overstated.** This is the answer. Polar has earned $18,000 × 2/6 = $6,000. The other $12,000 should have been moved from revenue to unearned revenue at December 31:\n\n```journal\nDec 31, Year 1\nDr. Service revenue[r] 12,000\nCr. Unearned revenue[l] 12,000\n```\n\nWithout that entry, liabilities are understated and net income overstated by $12,000. Left uncorrected, the error reverses in Year 2, when Polar earns the $12,000 without recording it as revenue.",
+      "followups": [
+        "What happens to Year 2 net income if this isn't corrected?",
+        "Does the omission affect Polar's total assets?",
+        "How much revenue should Polar report for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00895.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the first recording of cash decides the direction of a deferral adjustment.\n\nWhen a customer pays in advance, the services not yet performed are an obligation, unearned revenue. Companies record the cash in one of two ways, and the year-end adjustment depends on which:\n\n| Cash first credited to | Adjustment at year-end | A missed adjustment leaves |\n|---|---|---|\n| Unearned revenue (liability) | Move the earned part to revenue | Liabilities overstated, income understated |\n| Service revenue | Move the unearned part back to a liability | Liabilities understated, income overstated |\n\nThe adjusted balances end up the same either way. Only the entry, and the effect of missing it, differ.\n\nPolar credited service revenue for all $18,000. By December 31 it had performed two of the six months, $6,000, so the other $18,000 × 4/6 = $12,000 should move back to unearned revenue. Without that entry, revenue and net income are $12,000 too high and liabilities $12,000 too low: understated; overstated. See [Why Adjusting Entries Matter](/far/accounting-basics/adjusting-journal-entries#why-adjusting-entries-matter).",
+      "followups": [
+        "How does the same idea apply to prepaid expenses?",
+        "What if Polar had credited unearned revenue at first?",
+        "Why do both methods give the same adjusted balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00895.mcq-explain-choices": 1,
+    "MCQ-FAR-00895.mcq-concept": 1,
+    "MCQ-FAR-00895.mcq-remember": 1
+  }
+}

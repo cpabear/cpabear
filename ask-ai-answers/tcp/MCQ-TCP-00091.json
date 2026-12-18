@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00091",
+  "hash": "cbd21646b83c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00091.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200. The excise tax for a missed RMD is 25% of the shortfall, reduced to 10% when the client takes the missed amount and files Form 5329 within the correction window: 10% × ($30,000 - $18,000) = $1,200.\n\n**$0.** This assumes correcting the shortfall removes the tax. A timely correction only cuts the rate from 25% to 10%. The tax goes away only if the IRS waives it for a reasonable error that is being corrected, and the IRS considers a waiver only when the client asks, which Leslie did not.\n\n**$1,200.** This is the answer. Shortfall: $30,000 - $18,000 = $12,000. Leslie withdrew it in March 2027 and filed Form 5329 with the 2026 return, long before the window closes at the end of 2028, and the IRS had sent no notice that would close it sooner. So the rate is 10%: 10% × $12,000 = $1,200.\n\n**$3,000.** This applies the full 25% rate: 25% × $12,000. Leslie corrected within the window, so the reduced 10% rate applies.\n\n**$7,500.** This applies 25% to the whole RMD: 25% × $30,000. The tax applies only to the amount that should have been distributed but was not, $12,000, and at 10% once corrected.\n\nThe $12,000 withdrawn in March 2027 is taxable income for 2027, the year Leslie received it.",
+      "followups": [
+        "How would Leslie request a waiver of the tax?",
+        "What if the IRS had mailed a deficiency notice first?",
+        "Can the missed $12,000 be rolled into a Roth IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00091.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the excise tax for a missed RMD and how correcting the shortfall reduces it.\n\nThe idea: the law wants the required amount out of the IRA each year, so a shortfall draws a penalty tax, but the penalty is cut when the client fixes the mistake promptly.\n\n| Situation | Excise tax on the shortfall |\n|---|---:|\n| Shortfall not corrected in time | 25% |\n| Missed amount taken and Form 5329 filed within the correction window | 10% |\n| IRS waives it for a reasonable error being corrected, on the client's request | 0% |\n\nThe correction window generally ends with the second year after the year of the shortfall, or earlier if the IRS assesses the tax or mails a deficiency notice first.\n\nLeslie's 2026 RMD was $30,000 and $18,000 came out, so the shortfall is $12,000. Leslie withdrew it in March 2027 and filed Form 5329 with the 2026 return, well inside a window that runs to the end of 2028, with no IRS notice. Leslie did not ask for a waiver, so the 10% rate applies: 10% × $12,000 = $1,200. The $12,000 itself is 2027 income, because that is when Leslie received it. See [Required Minimum Distributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#required-minimum-distributions).",
+      "followups": [
+        "Why can't an RMD be rolled over?",
+        "Do the first dollars out each year count toward the RMD?",
+        "What if Leslie found the error in 2029?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00091.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the shortfall.** Required $30,000 - withdrawn $18,000 = $12,000.\n2. **Check the correction.** Leslie took the missing $12,000 and filed Form 5329 with the 2026 return. The window for a 2026 shortfall runs to the end of 2028, and no IRS notice closed it sooner, so the correction is timely.\n3. **Pick the rate.** Corrected in time: 10% instead of 25%. No waiver was requested, so the tax is not removed.\n4. **Compute.** 10% × $12,000 = $1,200.\n\nAnswer: $1,200.\n\nApply the excise tax to the shortfall, not the whole RMD, and then ask whether the correction came within the window.",
+      "followups": [
+        "What would Leslie owe without the correction?",
+        "In which year is the $12,000 taxed?",
+        "Could Leslie have avoided the tax entirely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00091.mcq-explain-choices": 1,
+    "MCQ-TCP-00091.mcq-concept": 1,
+    "MCQ-TCP-00091.mcq-steps": 1
+  }
+}

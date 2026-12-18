@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00131",
+  "hash": "2c582a599b0b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00131.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Bear must also disclose the changes in its other equity components and in shares outstanding.\" When both a balance sheet and an income statement are presented, GAAP requires disclosure of the changes in each separate component of stockholders' equity and in the number of shares outstanding (ASC 505-10-50-2).\n\n**The statement of retained earnings is enough, because it reports net income and dividends.** A statement of retained earnings covers one component. Bear's stock issuance, treasury stock purchase, and OCI changed other components, and those changes must be shown too.\n\n**Bear must also disclose the changes in its other equity components and in shares outstanding.** This is the answer. Bear must add the changes in common stock, additional paid-in capital, treasury stock, and AOCI, and in the number of shares, either in a statement of changes in stockholders' equity or in the notes.\n\n**Bear may omit the changes in AOCI, because the statement of comprehensive income reports them.** The statement of comprehensive income reports the year's OCI, not the reconciliation of the AOCI balance from the beginning of the year to the end. AOCI is a separate component of equity and is reconciled like the others.\n\n**Bear must present the changes in a separate statement, because note disclosure is not permitted.** The changes may be disclosed in the notes. Most entities use a separate statement because it is clearer, not because the rule requires one.",
+      "followups": [
+        "What columns does a statement of changes in equity have?",
+        "Why are shares outstanding part of the disclosure?",
+        "How does the AOCI column tie to comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00131.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what GAAP requires for changes in equity. The balance sheet shows equity at two dates, and the income statement explains only part of the change between them. GAAP fills the gap: when both a balance sheet and an income statement are presented, the entity must disclose the changes in **each separate component** of stockholders' equity, and in the number of shares outstanding (ASC 505-10-50-2).\n\nThree points follow from the rule:\n\n- **Every component, not just retained earnings.** Preferred and common stock, additional paid-in capital, retained earnings, AOCI, treasury stock, and, in consolidated statements, the noncontrolling interest.\n- **Shares as well as dollars.** The statement usually adds a share column beside each class of stock.\n- **A statement or the notes.** The disclosure may be a separate statement or a note. Most entities choose the columnar statement, with a column for each component and a row for each type of transaction.\n\nBear's statement of retained earnings reconciles only one component. Its stock issuance, treasury stock purchase, and OCI changed common stock, additional paid-in capital, treasury stock, and AOCI, and none of those changes is reconciled anywhere. That is why Bear must also disclose the changes in its other equity components and in shares outstanding. See [What the Statement Must Show](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#what-the-statement-must-show).",
+      "followups": [
+        "What does the columnar format look like?",
+        "Does the noncontrolling interest get its own column?",
+        "Can a stock split appear only in the share column?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00131.mcq-explain-choices": 1,
+    "MCQ-FAR-00131.mcq-concept": 1,
+    "MCQ-FAR-00131.mcq-remember": 1
+  }
+}

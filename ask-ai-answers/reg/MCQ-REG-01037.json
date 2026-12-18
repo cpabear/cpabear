@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01037",
+  "hash": "05431cce4661",
+  "answers": [
+    {
+      "id": "MCQ-REG-01037.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,850. Organizational and start-up costs are separate categories, each with its own $5,000 immediate deduction, its own $50,000 phase-out, and 180-month amortization of the rest.\n\n**$3,430.** This lumps the two categories together: $65,000 + $3,600 = $68,600, which is over $55,000, so nothing is deducted at once, and $68,600 ÷ 180 × 9 = $3,430. The categories are never combined, so the small organizational costs keep their full deduction.\n\n**$3,600.** This deducts the organizational costs but treats start-up costs above $55,000 as lost. The phase-out removes only the immediate $5,000 deduction. All $65,000 of start-up costs is still amortized over 180 months.\n\n**$6,850.** This is the answer. Organizational costs of $3,600 are under $5,000 and deducted in full. Start-up costs of $65,000 are $15,000 over $50,000, which wipes out the $5,000 deduction, so all $65,000 is amortized: $65,000 ÷ 180 × 9 = $3,250. Total: $3,600 + $3,250 = $6,850.\n\n**$11,600.** This ignores the phase-out on start-up costs: it deducts $5,000 now, amortizes the other $60,000 for $3,000 in 2026, and adds the $3,600 of organizational costs. Every dollar of start-up costs above $50,000 reduces the $5,000, so at $65,000 nothing is left.\n\n| Category | Total | Deducted at once | Amortized, 9 months | 2026 deduction |\n|---|---:|---:|---:|---:|\n| Organizational | $3,600 | $3,600 | $0 | $3,600 |\n| Start-up | 65,000 | 0 | 3,250 | 3,250 |\n| Total | | | | $6,850 |",
+      "followups": [
+        "What if start-up costs were exactly $52,000?",
+        "Are stock underwriting fees organizational costs?",
+        "When does amortization begin for these costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01037.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the treatment of **organizational and start-up costs**. Organizational costs create the legal entity, such as legal and state filing fees to incorporate. Start-up costs investigate or prepare the business before it opens, such as market research and advertising the opening. The law lets a small amount of each be deducted at once and the rest recovered over time.\n\nThe rule, applied to each category separately:\n\n1. Deduct up to $5,000 in the year the business begins.\n2. Reduce the $5,000 dollar for dollar by the category's costs above $50,000, so it disappears at $55,000.\n3. Amortize the rest ratably over 180 months, beginning with the month the business begins.\n\nApplied to Kodiak, which began in April, giving 9 months in 2026: the $3,600 of organizational costs is under $5,000, so all of it is deducted. The $65,000 of start-up costs is past $55,000, so there is no immediate deduction, and all $65,000 is amortized: $65,000 ÷ 180 × 9 = $3,250. The total is $6,850. Because the categories are separate, the large start-up costs do not touch the deduction for the organizational costs. When Kodiak expects to become profitable does not matter.\n\nSee [Organizational and Start-Up Costs](/reg/property-transactions/determination-of-basis#organizational-and-start-up-costs).",
+      "followups": [
+        "How much would Kodiak deduct in 2027?",
+        "Which costs count as neither organizational nor start-up?",
+        "Does a $52,000 start-up total keep any immediate deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01037.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the months.** April through December 2026: 9 months.\n2. **Organizational costs.** $3,600 is under $50,000, so the full $5,000 deduction is available, and it covers all $3,600. Nothing is left to amortize.\n3. **Start-up deduction.** $65,000 - $50,000 = $15,000 over the threshold, more than $5,000, so the immediate deduction is $0.\n4. **Start-up amortization.** $65,000 ÷ 180 × 9 = $3,250.\n5. **Total.** $3,600 + $3,250 = $6,850.\n\nKodiak deducts $6,850. On the exam, run each category through the three steps on its own, and count months from the month the business begins.",
+      "followups": [
+        "What is Kodiak's start-up amortization for a full year?",
+        "What if organizational costs were $53,000?",
+        "What if Kodiak had begun business on January 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01037.mcq-explain-choices": 1,
+    "MCQ-REG-01037.mcq-concept": 1,
+    "MCQ-REG-01037.mcq-steps": 1
+  }
+}

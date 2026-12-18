@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01229",
+  "hash": "73ae3e2e5c26",
+  "answers": [
+    {
+      "id": "MCQ-REG-01229.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,525. Under the standard mileage rate, a sole proprietor deducts business miles times the rate, and the rate takes the place of the car's actual operating costs.\n\n**$6,525.** This is the answer: 9,000 business miles × $0.725 = $6,525. Driving between Bear Co.'s office and client sites is business travel, and the rate already covers the gas, insurance, repairs, and depreciation that go with those miles.\n\n**$8,865.** This adds the business share of the gas and insurance on top of the standard mileage amount. Business use is 9,000 ÷ 15,000 = 60%, and 60% × ($2,400 + $1,500) = $2,340, so $6,525 + $2,340 = $8,865. The two methods are alternatives: Jamie deducts either actual costs or the standard rate, never both for the same operating costs.\n\n**$9,425.** This counts the 4,000 miles between Jamie's home and her office as business miles: 13,000 × $0.725 = $9,425. Commuting between home and a regular workplace is a personal expense, however necessary the drive is. Jamie has no home office, so those trips run from her residence to her regular workplace.\n\n**$10,875.** This applies the rate to all 15,000 miles. The 2,000 miles of personal errands are plainly personal use, and the commuting miles are personal too, so neither counts.\n\n| Miles | Purpose | Deductible? |\n|---|---|---|\n| 9,000 | Office to client sites | Yes |\n| 4,000 | Home to office | No, commuting |\n| 2,000 | Personal errands | No |",
+      "followups": [
+        "How would Jamie figure the deduction using actual costs?",
+        "Why is commuting to the office not deductible?",
+        "Are business travel meals deductible too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01229.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a sole proprietor deducts the cost of using a car in the business. The idea: only business driving counts, and the owner measures its cost in one of two ways.\n\nThe rule: vehicle expenses are deductible on Schedule C using either actual costs or the standard mileage rate. Under actual costs, the owner deducts the business-use percentage of gas, insurance, repairs, depreciation, and the like. Under the standard mileage rate, the owner multiplies business miles by the rate, which stands in for those operating costs, so they are not deducted again. Either way, commuting between home and a regular workplace is a personal expense, and so is personal driving.\n\nApplied to Jamie:\n\n- Business miles are the 9,000 driven between the office and client sites.\n- The 4,000 miles between home and the office are commuting, and the 2,000 miles of errands are personal.\n- At 72.5 cents a mile, the deduction is 9,000 × $0.725 = $6,525.\n- The $2,400 of gas and $1,500 of insurance are already built into the rate, so they add nothing.\n\nThe chapter lists vehicle expenses among the [Deductible business expenses](/reg/taxation-of-entities/sole-proprietorship#deductible-business-expenses) and commuting among the [Nondeductible expenses](/reg/taxation-of-entities/sole-proprietorship#nondeductible-expenses).",
+      "followups": [
+        "Is the owner's health insurance deducted on Schedule C?",
+        "What makes an expense ordinary and necessary?",
+        "Is airfare to an out-of-town trade show deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01229.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the miles.** Business: 9,000 (office to client sites). Commuting: 4,000. Personal: 2,000.\n2. **Drop the nonbusiness miles.** Commuting between home and a regular workplace is personal, so only the 9,000 business miles count.\n3. **Apply the rate.** 9,000 × $0.725 = $6,525.\n4. **Ignore the actual operating costs.** The $2,400 of gas and $1,500 of insurance are covered by the rate, so nothing is added.\n\nJamie deducts $6,525. On the exam, sort the miles first, then remember that the standard mileage rate replaces gas, insurance, repairs, and depreciation.",
+      "followups": [
+        "What business-use percentage would actual costs use here?",
+        "Does a trip from the office to a client count?",
+        "Which travel costs are fully deductible on a business trip?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01229.mcq-explain-choices": 1,
+    "MCQ-REG-01229.mcq-concept": 1,
+    "MCQ-REG-01229.mcq-steps": 1
+  }
+}

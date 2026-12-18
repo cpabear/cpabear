@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00031",
+  "hash": "784ecfccd1ac",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00031.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.50x. Net debt is all borrowings less unrestricted cash, $2,250,000, and EBITDA is $900,000.\n\n**2.17x.** This leaves out the $300,000 current portion of long-term debt, so net debt becomes $2,400,000 - $450,000 = $1,950,000, and $1,950,000 ÷ $900,000 = 2.17x. The agreement counts all borrowings, current and noncurrent. Debt due within a year is still debt.\n\n**2.40x.** This also subtracts the $90,000 of restricted cash: $2,700,000 - $450,000 - $90,000 = $2,160,000, and $2,160,000 ÷ $900,000 = 2.40x. The agreement subtracts only unrestricted cash, because cash set aside for equipment purchases is not available to repay the loan.\n\n**2.50x.** This is the answer. EBITDA is $420,000 + $90,000 + $140,000 + $250,000 = $900,000. Net debt is $300,000 + $2,400,000 = $2,700,000 of borrowings less $450,000 of unrestricted cash, or $2,250,000. The ratio is $2,250,000 ÷ $900,000 = 2.50x, inside the 3.0 limit.\n\n**3.00x.** This divides total debt by EBITDA, $2,700,000 ÷ $900,000 = 3.00x, without subtracting any cash. That is gross leverage, but the covenant is written on net debt.\n\nThe restricted cash is the fact most likely to cause an error. It is real cash on the balance sheet, but the agreement's definition leaves it out.",
+      "followups": [
+        "Would paying a dividend change Polar's net leverage?",
+        "Why do some agreements add finance lease liabilities to debt?",
+        "How close is Polar to its covenant on gross leverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00031.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests net leverage, the ratio of net debt to EBITDA.\n\nThe idea behind net debt is simple: a company could use the cash it holds to pay down debt today, so lenders often measure leverage on debt less cash. Like EBITDA, net debt has no GAAP definition. Each agreement spells it out, and the details move the ratio:\n\n- **Which debt counts.** Definitions usually include both the current and the noncurrent portions of borrowings, and some add finance lease liabilities.\n- **Which cash counts.** Many subtract only unrestricted cash, since cash set aside for a specific purpose cannot repay the loan.\n\nPolar's agreement includes all borrowings and subtracts only unrestricted cash:\n\n| Item | Amount |\n|---|---:|\n| Current portion of long-term debt | $300,000 |\n| Long-term debt, less current portion | 2,400,000 |\n| Less: unrestricted cash and cash equivalents | (450,000) |\n| Net debt | $2,250,000 |\n| EBITDA ($420,000 + $90,000 + $140,000 + $250,000) | $900,000 |\n| Net debt ÷ EBITDA | 2.50x |\n\nThe $90,000 of restricted cash stays out because the agreement subtracts only unrestricted cash. On total debt, Polar's leverage would be 3.00x, right at the limit, so the definition decides how much room Polar has. That is why the answer is 2.50x. See [Net Debt and Net Leverage](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#net-debt-and-net-leverage).",
+      "followups": [
+        "Why does holding more cash widen the gap between the ratios?",
+        "What if the restricted cash were released next year?",
+        "How does net leverage compare across companies with different cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00031.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute EBITDA.** $420,000 + $90,000 + $140,000 + $250,000 = $900,000.\n2. **Add up all borrowings.** The agreement counts current and noncurrent debt: $300,000 + $2,400,000 = $2,700,000.\n3. **Subtract unrestricted cash only.** $2,700,000 - $450,000 = $2,250,000. The $90,000 restricted for equipment purchases is not subtracted.\n4. **Divide.** $2,250,000 ÷ $900,000 = 2.50x.\n5. **Compare with the limit.** 2.50x is below 3.0, so Polar meets the covenant.\n\nThe answer is 2.50x.\n\nOn the exam, check each piece of the definition against the facts given: which debt is in, and which cash comes out. The wrong choices here each break one piece of Polar's definition.",
+      "followups": [
+        "What would the ratio be if restricted cash were subtracted?",
+        "How would a $200,000 dividend change net leverage?",
+        "Is the current portion of debt ever left out of net debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00031.mcq-explain-choices": 1,
+    "MCQ-BAR-00031.mcq-concept": 1,
+    "MCQ-BAR-00031.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01494",
+  "hash": "fa6b57131bbf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01494.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Cross-referencing bank deposits to the cash receipts journal.\" A payment that was never recorded is missing from all of Panda's own records, so only a comparison with an independent source can reveal it.\n\n**Cross-referencing bank deposits to the cash receipts journal.** This is the answer. The bank statements list every deposit, whether or not Panda recorded it. Tracing deposits from the bank statements to the journal finds items recorded in one place but missing from the other, which is exactly the concern.\n\n**Scanning receipt numbers for gaps and duplicates.** Sequence gap analysis works when documents carry numbers before they are recorded. Panda's remittance advices are not prenumbered, and its system assigns a number only when a receipt is recorded. A payment that was never recorded never gets a number, so it leaves no gap.\n\n**Comparing the record count with the system's log.** The 9,140 records already agree with the log, and the log lists only receipts that were recorded. A payment never entered is missing from both, so the counts still agree.\n\n**Checking the earliest and latest receipt dates.** Date range coverage detects a truncated period, such as data that starts February 1. It cannot find individual payments missing from inside the period.\n\n| Test | What it detects | Finds unrecorded receipts here? |\n|---|---|---|\n| Record counts | Missing or duplicated records | No |\n| Date range coverage | Truncated periods | No |\n| Sequence gap analysis | Missing or renumbered documents | No, numbers are assigned on recording |\n| Cross-referencing | Items in one system but not another | Yes |",
+      "followups": [
+        "Why trace from the bank statements rather than the journal?",
+        "When would sequence gap analysis work for cash receipts?",
+        "Why can totals agree while records are missing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01494.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the finer completeness tests the auditor uses when totals alone cannot show that nothing is missing.\n\nIn plain English, an extract can agree with the system in every way and still be incomplete, because the system itself can be missing items. To find those, the auditor needs something outside the system to compare against.\n\nThe rule: the chapter lists four finer completeness tests.\n\n- **Record counts:** compare the number of records with the source system's log, to find missing or duplicated records.\n- **Date range coverage:** check the earliest and latest dates against the audit period, to find truncated periods.\n- **Sequence gap analysis:** check document numbers for gaps and duplicates, to find missing or renumbered documents.\n- **Cross-referencing:** compare the population with an independent source, such as bank statements, to find items recorded in one system but missing from another.\n\nApplied to Panda: the concern is payments that reached the bank but were never recorded. The record count already agrees with the log, but the log contains only recorded receipts. Date range coverage looks at the edges of the period, not inside it. Sequence gap analysis fails because receipts are numbered only when they are recorded, so an unrecorded payment leaves no gap. Only cross-referencing the deposits on the bank statements to the cash receipts journal compares Panda's records with an independent source, so only it can reveal the missing payments.\n\nSee [Testing Completeness in More Detail](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#testing-completeness-in-more-detail) for the table of tests and a prenumbered invoice example.",
+      "followups": [
+        "What could a gap in prenumbered invoices mean?",
+        "Why doesn't agreement with the ledger prove completeness?",
+        "What independent source could test sales completeness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01494.mcq-explain-choices": 1,
+    "MCQ-AUD-01494.mcq-concept": 1
+  }
+}

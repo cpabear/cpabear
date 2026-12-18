@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00002",
+  "hash": "816c42c242f5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00002.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 135.0. A trend index divides each year's amount by the base year's amount and multiplies by 100: $270,000 ÷ $200,000 × 100 = 135.0.\n\n**35.0.** This is the percentage increase since Year 1: ($270,000 - $200,000) ÷ $200,000 = 35%. An index states the whole Year 3 amount against the base, so it keeps the base's 100. An index of 135.0 and a 35% increase since the base say the same thing in two forms, but the question asks for the index.\n\n**42.2.** This divides operating expenses by Year 3 sales: $270,000 ÷ $640,000 = 42.2%. That is a common-size figure from vertical analysis, which compares items within one year. A trend index compares one item across years.\n\n**114.4.** This uses Year 2 as the base: $270,000 ÷ $236,000 × 100 = 114.4. The question sets Year 1 as the base, and every year's index is measured against that same base.\n\n**135.0.** This is the answer: $270,000 ÷ $200,000 × 100 = 135.0.\n\nThe sales row is not needed for this index, but it shows why analysts index every line to the same base: sales have a Year 3 index of 128.0 ($640,000 ÷ $500,000), so operating expenses grew faster than sales.",
+      "followups": [
+        "What is the Year 2 trend index for operating expenses?",
+        "How many index points did operating expenses gain in Year 3?",
+        "Why should a base year have a positive amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00002.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests trend indexes, a form of horizontal analysis built for three or more periods.\n\nThe idea: a string of year-to-year percentages is hard to read, because each one has a different base. An index fixes one year, usually the first one shown, at 100 and states every other year against it. Then you can read growth since the base at a glance and compare lines with each other.\n\nThe rule: Trend index = Current year amount ÷ Base year amount × 100.\n\nFor Panda, with Year 1 as the base:\n\n| Item | Year 1 | Year 2 | Year 3 |\n|---|---:|---:|---:|\n| Sales | 100.0 | 112.0 | 128.0 |\n| Operating expenses | 100.0 | 118.0 | 135.0 |\n\nOperating expenses in Year 3 are $270,000 ÷ $200,000 × 100 = 135.0, so 135.0 is the answer. Because both lines share one base, the table also shows the finding an analyst is after: operating expenses outgrew sales in both years.\n\nOne caution: a change in an index is measured in points of the base year. Operating expenses rose 17 points from Year 2 to Year 3, but their growth that year was $34,000 ÷ $236,000 = 14.4%. Only a change from the base year reads directly as a percentage. See [Trend Indexes and a Base Year](/bar/business-analysis-historical/financial-statement-analysis#trend-indexes-and-a-base-year).",
+      "followups": [
+        "What happens to operating income when expenses outgrow sales?",
+        "Why not use Year 2 as the base year?",
+        "How does a trend index differ from a common-size percentage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00002.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the base year.** The question names Year 1: operating expenses of $200,000.\n2. **Find the current year's amount.** Year 3 operating expenses: $270,000.\n3. **Divide by the base.** $270,000 ÷ $200,000 = 1.35.\n4. **Multiply by 100.** 1.35 × 100 = 135.0.\n5. **Compare with sales, if useful.** Sales index: $640,000 ÷ $500,000 × 100 = 128.0, so operating expenses grew faster than sales.\n\nThe answer is 135.0.\n\nCheck it: an index of 135.0 means operating expenses are 35% above the base year. If the result came out under 100 for an item that grew, the base and current amounts were swapped.\n\nOn the exam, read whether the choices are indexes or percentage changes. An index keeps the base's 100; a percentage change subtracts it. Here 35.0 and 135.0 differ by exactly that.",
+      "followups": [
+        "What is the Year 3 trend index for sales?",
+        "Can I compare indexes built on two different base years?",
+        "How do I find the growth rate for Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00002.mcq-explain-choices": 1,
+    "MCQ-BAR-00002.mcq-concept": 1,
+    "MCQ-BAR-00002.mcq-steps": 1
+  }
+}

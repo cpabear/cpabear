@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01687",
+  "hash": "270e931993eb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01687.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $75,000. Whether an item is a misstatement is the auditor's judgment: a disputed item stays in the evaluation unless management's reasons show it is not a misstatement after all, and corrected items drop out.\n\n**$40,000.** This counts only the two items management agrees with: $25,000 + $15,000. It treats management's disagreement as decisive. Management may record its view in the letter, but the warranty item stays on the summary, and in the evaluation, because the auditor was not persuaded.\n\n**$75,000.** This is the answer: $25,000 + $15,000 + $35,000. The two agreed items and the disputed warranty item are uncorrected misstatements. The inventory item drops out because the supplier invoice showed the auditor's figure was wrong, and the depreciation was corrected.\n\n**$95,000.** This adds the $20,000 inventory item: $75,000 + $20,000. Management disputed that item too, but this time its reasons, backed by the supplier invoice, showed there was no misstatement, and the auditor agreed. An item that is not a misstatement has no place in the evaluation.\n\n**$105,000.** This adds the $30,000 of depreciation management recorded: $75,000 + $30,000. A misstatement that management corrected is no longer uncorrected, so it is not on the summary attached to the letter or in this evaluation.\n\n| Item | Amount | Included? |\n|---|---:|---|\n| Accrued expenses | $25,000 | Yes, agreed and uncorrected |\n| Sales cutoff | $15,000 | Yes, agreed and uncorrected |\n| Warranty liability | $35,000 | Yes, disputed but the auditor is not persuaded |\n| Inventory cost | $20,000 | No, shown not to be a misstatement |\n| Depreciation | $30,000 | No, corrected |\n\nThe $300,000 materiality is what the auditor then weighs the $75,000 against; it does not change which items count.",
+      "followups": [
+        "How does management word its disagreement in the letter?",
+        "Must the auditor tell the audit committee about these items?",
+        "Why is the summary attached to the representation letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01687.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how disputed items on the summary of uncorrected misstatements are handled.\n\nThe idea: management represents that the effects of uncorrected misstatements are immaterial, and a summary of them is attached to the letter. Sometimes management does more than decline to correct an item: it argues that the item is not a misstatement at all. Management gets to say so, but it does not get to decide.\n\nThe rule: a disputed item stays on the summary, and management may add wording such as \"We do not agree that items X and Y constitute misstatements because...\" with its reasons. Whether an item is a misstatement is the auditor's judgment. The auditor considers management's reasons, and unless they show that the item is not a misstatement after all, the auditor includes it when it evaluates whether uncorrected misstatements are material, individually and in the aggregate. A misstatement that management has corrected is no longer part of that evaluation.\n\nApplied to Ursa: the accrued expenses ($25,000) and the sales cutoff error ($15,000) are agreed and uncorrected. The warranty item ($35,000) is disputed, but the auditor was not persuaded, so it stays. The inventory item ($20,000) goes, because the supplier invoice showed it was never a misstatement. The depreciation ($30,000) was recorded. The total evaluated is $25,000 + $15,000 + $35,000 = $75,000.\n\nSee [Uncorrected Misstatements Management Disputes](/aud/completing-the-audit-and-reporting/written-representations#uncorrected-misstatements-management-disputes).",
+      "followups": [
+        "Who else hears about the uncorrected misstatements?",
+        "Does management's disagreement change what the summary contains?",
+        "What does management represent about uncorrected misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01687.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the accumulated misstatements.** Five items: $25,000, $15,000, $35,000, $20,000, and $30,000.\n2. **Remove corrected items.** Management recorded the $30,000 of depreciation, so it is no longer uncorrected.\n3. **Judge each disputed item.** Management's reasons on the $35,000 warranty item did not persuade the auditor, so it stays. The supplier invoice showed the $20,000 inventory item is not a misstatement, so it goes.\n4. **Keep the agreed, uncorrected items.** The $25,000 of accrued expenses and the $15,000 sales cutoff error stay.\n5. **Add them up.** $25,000 + $15,000 + $35,000 = $75,000.\n\nThe auditor evaluates $75,000 of uncorrected misstatements, individually and in the aggregate. On the exam, ask two questions of each item: was it corrected, and is it still a misstatement in the auditor's judgment?",
+      "followups": [
+        "What if the auditor accepted the warranty estimate as reasonable?",
+        "What if management had corrected the warranty item?",
+        "Would a disputed item ever leave the summary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01687.mcq-explain-choices": 1,
+    "MCQ-AUD-01687.mcq-concept": 1,
+    "MCQ-AUD-01687.mcq-steps": 1
+  }
+}

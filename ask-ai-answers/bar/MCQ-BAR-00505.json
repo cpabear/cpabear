@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00505",
+  "hash": "3c7585c39723",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00505.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Software plus implementation that heavily customizes it.\" Every item in the four contracts is capable of being distinct, so the question turns on the second test: whether each promise is separately identifiable within the contract.\n\n**A machine plus routine installation that other vendors offer.** Routine installation does not change the machine, and other vendors could perform it. The machine and the installation are each distinct, so the contract has two performance obligations.\n\n**Software plus implementation that heavily customizes it.** This is the answer. When one item significantly modifies or customizes another, the customer is buying one combined output, the customized software, and the license and implementation are inputs to it. They fail the separately identifiable test and form a single performance obligation, even though someone else could perform the implementation.\n\n**A software license plus two years of standard support.** Standard support that is sold separately and not tied to any customization leaves the software as it is. It is distinct from the license.\n\n**Equipment plus an operator course sold separately.** A training course sold separately that does not change the equipment is distinct from it. That the course is about the equipment does not make the two interdependent.\n\nThree conditions make promises fail the second test: a significant integration service, significant modification or customization of one item by another, and high interdependence. Only the heavy customization meets one of them.",
+      "followups": [
+        "What if the implementation were only routine setup?",
+        "What makes two items highly interdependent?",
+        "Can other vendors offering a service ever combine it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00505.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to count performance obligations, the step every later step depends on.\n\nThe idea: a contract often lists several items, but what matters is what the customer is really buying. If the items are separate things the customer could use without the seller weaving them together, each is its own performance obligation. If the seller is turning them into one combined product, they are one obligation.\n\nThe rule: a promised good or service is distinct, and so a separate performance obligation, only if both tests are met:\n\n1. **Capable of being distinct:** the customer can benefit from it on its own or together with resources readily available to it.\n2. **Distinct within the context of the contract:** the promise is separately identifiable from the other promises.\n\nThe second test fails when the seller provides a significant integration service, when one item significantly modifies or customizes another, or when the items are highly interdependent.\n\nAll four contracts pass the first test: machines, software, support, and courses each have value alone or with resources the customer can get. Three also pass the second, because routine installation, standard support, and a separately sold course leave the main item as it was. The software contract does not. Implementation that heavily customizes the software produces a single output, the customized system, with the license and the implementation as inputs to it.\n\nSo the two promises are combined only in the contract for software plus implementation that heavily customizes it. See [Counting Performance Obligations](/bar/technical-accounting-assets-and-revenue/revenue-recognition#counting-performance-obligations).",
+      "followups": [
+        "How is the price allocated once promises are combined?",
+        "When is a combined software obligation recognized over time?",
+        "What is a significant integration service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00505.mcq-explain-choices": 1,
+    "MCQ-BAR-00505.mcq-concept": 1,
+    "MCQ-BAR-00505.mcq-remember": 1
+  }
+}

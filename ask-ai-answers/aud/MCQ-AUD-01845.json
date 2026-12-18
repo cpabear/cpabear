@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01845",
+  "hash": "798c3f2066d0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01845.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an unmodified conclusion, with an optional emphasis-of-matter paragraph. When management's plans alleviate the substantial doubt and the notes disclose the matter adequately, there is nothing to modify and no required going concern section, but the accountant may still draw attention to the note.\n\n**Unmodified, with an optional emphasis-of-matter paragraph.** This is the answer. The binding loan extension alleviated the doubt, and Polar's note adequately describes the conditions, management's evaluation, and the extension. The conclusion stays unmodified, and whether to add an emphasis-of-matter paragraph is the accountant's choice.\n\n**Unmodified, with a required section on going concern.** The section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" is required only when substantial doubt remains after management's plans and the notes disclose it adequately. Here the plan alleviated the doubt, so the section is not required.\n\n**Qualified, because the conditions had raised substantial doubt.** A qualified conclusion answers a material departure from the framework, such as inadequate going concern disclosure. Conditions that once raised doubt are not a departure when the doubt is alleviated and the note discloses them adequately.\n\n**Unmodified, with any mention of the matter prohibited.** Nothing bars the accountant from drawing attention to an adequately disclosed matter. An emphasis-of-matter paragraph is permitted here, though not required.\n\n| Situation | Review report |\n|---|---|\n| Doubt remains, adequate disclosure | Unmodified, plus a going concern section |\n| Doubt alleviated, adequate disclosure | Unmodified; emphasis of matter optional |\n| Inadequate disclosure | Qualified or adverse |\n\nThe $2,500,000 loan and the nine-month due date explain why doubt arose; the extension is what resolves it.",
+      "followups": [
+        "What would change if the lender had not extended the loan?",
+        "What if the note left out management's plan?",
+        "Can the going concern section say doubt \"may\" exist?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01845.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a review report handles going concern when management's plans alleviate the doubt.\n\nThe idea: a review is not designed to find threats to an entity's survival, but an accountant who sees them cannot ignore them. What the report says depends on two things: whether substantial doubt remains after management's plans, and whether the notes disclose the matter adequately.\n\nThe rule: when the framework requires management to evaluate going concern, as GAAP does, the accountant performs review procedures on whether the going concern basis of accounting is appropriate, management's evaluation, management's plans, and the adequacy of the disclosures. Then:\n\n- Doubt remains and is adequately disclosed: unmodified conclusion plus a separate going concern section.\n- Management's plans alleviate the doubt and the notes disclose the matter adequately: unmodified conclusion, with an emphasis-of-matter paragraph optional.\n- Disclosure is inadequate, whether or not the doubt remains: qualified or adverse conclusion.\n\nApplied to Polar: recurring losses and a $2,500,000 loan due in nine months raised substantial doubt. The lender's binding three-year extension alleviated it, and the note adequately describes the conditions, management's evaluation, and the extension. That is the middle case, so the conclusion is unmodified and the accountant decides whether to add an emphasis-of-matter paragraph.\n\nSee [Going Concern in a Review](/aud/attestation-and-review-engagements/accounting-and-review-services#going-concern-in-a-review).",
+      "followups": [
+        "What heading does the going concern section use?",
+        "How far ahead does GAAP's going concern evaluation look?",
+        "When would the conclusion be adverse rather than qualified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01845.mcq-explain-choices": 1,
+    "MCQ-AUD-01845.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00892",
+  "hash": "0407f028126b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00892.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,350,000. A self-insurance internal service fund may charge other funds an amount based on an actuarial method, plus a reasonable provision for expected future catastrophe losses: $1,250,000 + $100,000 = $1,350,000. Only that much is operating revenue.\n\n**$1,180,000.** This caps revenue at the year's claims expense. The limit on charges is not the claims actually incurred: it is the actuarially determined amount (or historical cost information), adjusted over a reasonable period so revenues and expenses are about equal, plus the catastrophe provision. The $1,180,000 is the fund's operating expense for the year, not a ceiling on its revenue.\n\n**$1,250,000.** This uses the actuarial amount but leaves out the $100,000 provision for future catastrophe losses. GASB 10 allows the charge to include a reasonable provision of that kind, so it counts as operating revenue too.\n\n**$1,350,000.** This is the answer: the $1,250,000 actuarial amount plus the $100,000 catastrophe provision. Charges within that limit are interfund services, operating revenue of the internal service fund and expenditures or expenses of the funds that pay them.\n\n**$1,500,000.** This reports the whole billing as revenue. The $1,500,000 - $1,350,000 = $150,000 charged above the limit is not a price for insurance. The internal service fund reports it as a transfer in, a noncapital subsidy under GASB 103, below operating income, and the paying funds report $150,000 of transfers out.",
+      "followups": [
+        "How do the paying funds record the $150,000?",
+        "What if the charges fell short of claims for several years?",
+        "Why is a transfer into the fund a noncapital subsidy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00892.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limit GASB 10 puts on what a self-insurance internal service fund may charge other funds.\n\nThe idea: an internal service fund that runs a self-insurance program bills each department a premium. If the government could bill any amount it liked, the fund could pile up resources well beyond the cost of insurance, and the departments' costs would be overstated. So the standard ties the \"price\" to the real cost of the risk.\n\nThe rule: total charges to other funds must be based on an actuarial method or historical cost information, adjusted over a reasonable period so the fund's revenues and expenses are about equal, and may include a reasonable provision for expected future catastrophe losses. Charges within that limit are interfund services: operating revenue of the fund. Anything above the limit is a transfer, reported by both sides. A shortfall works the other way: if charges fail to recover the full cost of claims over a reasonable period, the deficit is charged back to the other funds as expenditures or expenses.\n\nFor Grizzly County:\n\n| Piece of the $1,500,000 billing | Amount | Reported as |\n|---|--:|---|\n| Actuarial amount | $1,250,000 | Operating revenue |\n| Catastrophe provision | 100,000 | Operating revenue |\n| Excess over the limit | 150,000 | Transfer in, a noncapital subsidy |\n\n```journal\nYear 2\nDr. Due from Other Funds[a] 1,500,000\nCr. Charges for Services[r] 1,350,000\nCr. Transfer In[tr] 150,000\n```\n\nOperating revenue is $1,350,000. See [Internal Service Funds for Self-Insurance](/bar/governmental-financial-statements/proprietary-funds-financial-statements#internal-service-funds-for-self-insurance).",
+      "followups": [
+        "Where does claims expense appear in the fund's operating statement?",
+        "Could the fund use historical cost instead of an actuarial method?",
+        "How would the departments' funds report the excess?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00892.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the charge limit.** Actuarial amount plus the reasonable catastrophe provision: $1,250,000 + $100,000 = $1,350,000.\n2. **Compare the billing with the limit.** The fund billed $1,500,000, which exceeds the limit by $1,500,000 - $1,350,000 = $150,000.\n3. **Classify each piece.** Charges up to the limit are interfund services, so $1,350,000 is operating revenue. The $150,000 excess is a transfer in, reported as a noncapital subsidy below operating income, and the paying funds report $150,000 of transfers out.\n4. **Set aside the claims.** The $1,180,000 of claims is the fund's operating expense. It does not cap the charge, because the limit rests on the actuarial amount, not on the claims of one year.\n\nThe answer is $1,350,000.\n\nOn the exam, read \"billed\" or \"charged\" as the starting point, not the answer. Find the actuarial or historical cost amount, add any catastrophe provision, and treat the rest as a transfer.",
+      "followups": [
+        "What is the fund's operating income from these figures?",
+        "What if the county billed only $1,100,000?",
+        "Is the catastrophe provision always allowed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00892.mcq-explain-choices": 1,
+    "MCQ-BAR-00892.mcq-concept": 1,
+    "MCQ-BAR-00892.mcq-steps": 1
+  }
+}

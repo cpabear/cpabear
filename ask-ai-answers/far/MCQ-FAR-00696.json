@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00696",
+  "hash": "0446ef43cc84",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00696.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. The cost approach starts from what it would cost today to replace the machine's service capacity and deducts physical deterioration and both kinds of obsolescence: $300,000 - $90,000 - $20,000 - $10,000 = $180,000.\n\n**$130,000.** This starts from the $250,000 Grizzly paid six years ago: $250,000 - $90,000 - $20,000 - $10,000 = $130,000. The cost approach uses current replacement cost, $300,000, not historical cost.\n\n**$140,000.** This is the carrying amount, historical cost less Grizzly's own depreciation. Fair value is a current, market-based measure, and Grizzly's depreciation is not the market's measure of the machine's deterioration.\n\n**$180,000.** This is the answer: $300,000 of current replacement cost, less $90,000 of physical deterioration and $20,000 + $10,000 = $30,000 of functional and economic obsolescence.\n\n**$210,000.** This deducts only physical deterioration: $300,000 - $90,000 = $210,000. Under the cost approach, replacement cost is also reduced for functional and economic obsolescence.\n\nThe $250,000 original cost and the $140,000 carrying amount are there to distract: neither enters a cost approach measurement.",
+      "followups": [
+        "How does the income approach differ from the cost approach?",
+        "How does the chapter's 40% remaining life example work?",
+        "Why isn't the carrying amount a fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00696.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cost approach, one of the three valuation approaches in ASC 820. It is often used for specialized tangible assets, which rarely trade.\n\nThe idea: a market participant would pay no more for an existing asset than it would cost to get the same service capacity today, less what the existing asset lacks compared with a new one. So the cost approach starts from **current replacement cost** and deducts every kind of loss in value:\n\nFair value = replacement cost - physical deterioration - functional obsolescence - economic obsolescence\n\nApplied to Grizzly's machine:\n\n| Item | Amount |\n|---|---:|\n| Current replacement cost | $300,000 |\n| Less physical deterioration | (90,000) |\n| Less functional obsolescence | (20,000) |\n| Less economic obsolescence | (10,000) |\n| Fair value | $180,000 |\n\nTwo numbers in the stem play no part. The $250,000 Grizzly paid six years ago is a historical cost, and the $140,000 carrying amount reflects that cost less Grizzly's own depreciation. Fair value is a current, market-based measure, so both are set aside, and the answer is $180,000. See [Cost Approach](/far/special-topics-and-transactions/fair-value-measurement#cost-approach).",
+      "followups": [
+        "What kinds of assets suit the cost approach?",
+        "How do the three valuation approaches differ?",
+        "Can Grizzly use more than one approach for this machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00696.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from current replacement cost.** A new machine with the same service capacity costs $300,000 today. Use this, not the $250,000 paid six years ago.\n2. **Deduct physical deterioration.** $300,000 - $90,000 = $210,000.\n3. **Deduct functional obsolescence.** $210,000 - $20,000 = $190,000.\n4. **Deduct economic obsolescence.** $190,000 - $10,000 = $180,000.\n5. **Ignore the book figures.** The $140,000 carrying amount reflects historical cost and Grizzly's own depreciation, so it does not enter the measurement. Fair value is a current, market-based measure.\n\nThe answer is $180,000.\n\nOn the exam, start the cost approach from today's replacement cost and take off all three kinds of loss. A choice that stops after physical deterioration, or starts from original cost, is a trap.",
+      "followups": [
+        "What if functional obsolescence were zero?",
+        "Why start from replacement cost, not original cost?",
+        "Which approach would a machine with an active resale market use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00696.mcq-explain-choices": 1,
+    "MCQ-FAR-00696.mcq-concept": 1,
+    "MCQ-FAR-00696.mcq-steps": 1
+  }
+}

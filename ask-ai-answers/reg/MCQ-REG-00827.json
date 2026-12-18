@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00827",
+  "hash": "9cb301517e15",
+  "answers": [
+    {
+      "id": "MCQ-REG-00827.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $380,000. W-2 wages follow the payroll. An S corporation's shareholder-employees are employees, so Grizzly's wages to Dana count. Partners are not employees, so Kodiak's guaranteed payment to Jordan does not.\n\n**$300,000; $300,000.** This leaves out Dana's wages. A shareholder who works for an S corporation is its employee, paid through payroll with a Form W-2, so her $80,000 is W-2 wages: Grizzly reports $300,000 + $80,000 = $380,000.\n\n**$300,000; $380,000.** This is the answer. Kodiak reports only the $300,000 paid to its employees. Grizzly reports its $300,000 of employee wages plus the $80,000 paid to Dana.\n\n**$380,000; $300,000.** This reverses the two rules, counting Jordan's guaranteed payment and leaving out Dana's wages. A guaranteed payment to a partner is not wages, while an S corporation shareholder's pay through payroll is.\n\n**$380,000; $380,000.** This counts Jordan's guaranteed payment as W-2 wages. A partner cannot be an employee of the partnership and receives no Form W-2, so the $80,000 guaranteed payment is not W-2 wages.\n\nThe two owners did the same work for the same amount; only the form of the business changes the answer. One point holds for both: neither Jordan's guaranteed payment nor Dana's wages is QBI to the owner who receives it.",
+      "followups": [
+        "Is Dana's $80,000 qualified business income to her?",
+        "Does Kodiak's guaranteed payment reduce its QBI?",
+        "What if Grizzly paid Dana only through distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00827.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as W-2 wages, one of the figures a pass-through entity reports to its owners for the QBI deduction.\n\nIn plain English, W-2 wages are exactly what the name says: wages paid to employees and reported on Forms W-2. So the question is who counts as an employee.\n\n| Owner | Paid as | Employee? | W-2 wages? |\n|---|---|---|---|\n| Dana, S corporation shareholder | Wages through payroll | Yes | Yes |\n| Jordan, partner | Guaranteed payment | No | No |\n\nAn S corporation's shareholders who work in the business are its employees, so their wages go through payroll and count. A partner cannot be an employee of his own partnership, so a partnership never pays a partner wages; pay for services is a guaranteed payment instead.\n\nApply it:\n\n- Kodiak: $300,000 of employee wages. The $80,000 guaranteed payment is left out. W-2 wages are $300,000.\n- Grizzly: $300,000 of employee wages + $80,000 to Dana = $380,000.\n\nSeparately, neither owner's pay is QBI to that owner: an S corporation shareholder's reasonable compensation and a partner's guaranteed payments are excluded from the recipient's QBI, although the entity's deduction for them still reduces QBI. See [Section 199A information for the owners](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#section-199a-information-for-the-owners).",
+      "followups": [
+        "Does Jordan's guaranteed payment count as self-employment income?",
+        "What else does the K-1 statement report for QBI?",
+        "What if Kodiak had put Jordan on its payroll?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00827.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Kodiak's employees.** $300,000 paid through payroll to employees who own no part of the business: W-2 wages.\n2. **Kodiak's partner.** Jordan's $80,000 is a guaranteed payment. Partners are not employees, so it is not W-2 wages. Kodiak's total: $300,000.\n3. **Grizzly's employees.** $300,000 paid through payroll to nonowners: W-2 wages.\n4. **Grizzly's shareholder.** Dana is a shareholder-employee paid $80,000 through payroll. She is an employee, so it counts: $300,000 + $80,000 = $380,000.\n5. **Answer in the order asked.** Kodiak first, then Grizzly: $300,000; $380,000.\n\nOn the exam, the choices for a \"respectively\" question often include the reversed pair. Write down which entity comes first before reading the choices.",
+      "followups": [
+        "What if Grizzly also paid Dana a $20,000 bonus through payroll?",
+        "Is FICA withheld from a partner's guaranteed payment?",
+        "Why does an S corporation need to pay owners reasonable wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00827.mcq-explain-choices": 1,
+    "MCQ-REG-00827.mcq-concept": 1,
+    "MCQ-REG-00827.mcq-steps": 1
+  }
+}

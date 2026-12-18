@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00145",
+  "hash": "d709afb5fbba",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00145.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,500 unfavorable. Variable costing expenses fixed overhead as incurred and applies none of it to units, so the only fixed overhead variance it can show is spending.\n\n**$0.** Variable costing does not apply fixed overhead to units, but it still compares actual fixed overhead with the budget. Sun Bear spent $122,500 against a $120,000 budget, a $2,500 overrun.\n\n**$2,500 unfavorable.** This is the answer: $122,500 actual - $120,000 budget. With nothing applied, there is no production volume variance.\n\n**$9,000 unfavorable.** This is the production volume variance, (8,000 - 7,400) × $15. It arises only when fixed overhead is applied to units, as in Sun Bear's absorption costing reports for outsiders.\n\n**$11,500 unfavorable.** This is the total underapplied fixed overhead under absorption costing: $122,500 less 7,400 × $15 = $111,000 applied. Variable costing applies no fixed overhead, so nothing is underapplied.\n\nThe $15 rate, the 8,000-hour denominator, and the 7,400 standard hours belong to the external reports. The internal variable costing report uses only the budget and the actual amount.",
+      "followups": [
+        "Why does variable costing have no production volume variance?",
+        "What would the absorption costing report show in total?",
+        "Is the spending variance the same under both methods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00145.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the production volume variance exists only when fixed overhead is applied to units.\n\nThe production volume variance is fixed overhead left unapplied, or overapplied, because output differed from the denominator level. It needs one thing to exist: fixed overhead applied to units at a rate.\n\n- **Absorption costing** applies fixed overhead per unit, so it has two fixed overhead variances: spending and production volume.\n- **Variable costing** treats fixed manufacturing overhead as a period cost, expensed in full as incurred. Nothing is applied to units, so nothing is left unabsorbed. Its only fixed overhead variance is spending, actual against the budget.\n\n| Report | Spending variance | Production volume variance | Total |\n|---|---:|---:|---:|\n| Absorption costing (external) | $2,500 U | $9,000 U | $11,500 U |\n| Variable costing (internal) | $2,500 U | None | $2,500 U |\n\nThe spending variance is $122,500 - $120,000 in both reports, because it compares actual fixed overhead with a budget that does not depend on how overhead is applied. Only the absorption report adds (8,000 - 7,400) × $15 = $9,000 for capacity left unused. See [The Denominator Level and Variable Costing](/bar/business-analysis-historical/variance-analysis#the-denominator-level-and-variable-costing).",
+      "followups": [
+        "Why does absorption costing apply fixed overhead to units?",
+        "Which report shows the cost of unused capacity?",
+        "Do variable overhead variances change under variable costing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00145.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read which report the question asks about.** The internal report, which uses variable costing.\n2. **Drop the volume variance.** Variable costing applies no fixed overhead to units, so the $15 rate and the 7,400 standard hours do not come into it.\n3. **Compute the spending variance.** $122,500 actual - $120,000 budget = $2,500. Actual exceeds the budget, so unfavorable.\n\nThe answer is $2,500 unfavorable.\n\nFor contrast, the absorption costing report would show $122,500 - (7,400 × $15) = $122,500 - $111,000 = $11,500 underapplied: the same $2,500 spending variance plus a $9,000 production volume variance, (8,000 - 7,400) × $15.\n\nOn the exam, when a stem describes two reporting bases, mark the one the question asks about. Figures that exist only under the other basis are usually among the wrong choices.",
+      "followups": [
+        "What if output had allowed 8,000 standard hours?",
+        "How is fixed overhead expensed under variable costing?",
+        "What if actual fixed overhead had been $118,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00145.mcq-explain-choices": 1,
+    "MCQ-BAR-00145.mcq-concept": 1,
+    "MCQ-BAR-00145.mcq-steps": 1
+  }
+}

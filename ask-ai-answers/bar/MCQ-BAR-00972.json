@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00972",
+  "hash": "86cfc2f6bf85",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00972.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The capital asset and long-term financing activity section.\" GASB 103 lists changes in credit ratings, along with commitments for capital expenditures and debt limitations, in the section on significant capital asset and long-term financing activity.\n\n**The financial summary.** The financial summary presents condensed government-wide amounts for the current and prior years. A credit rating is not one of its elements.\n\n**The detailed analyses.** The detailed analyses explain why net position, results, and major fund balances changed. The downgrade did not change any of those amounts this year.\n\n**The currently known facts, decisions, or conditions section.** This is the strongest distractor. That section covers facts expected to affect future financial position, and a lower rating may well raise Panda City's future borrowing costs. But GASB 103 names changes in credit ratings as part of the capital asset and long-term financing section, so that is where the downgrade goes.\n\n**The capital asset and long-term financing activity section.** This is the answer. The section describes the year's significant long-term financing activity, including changes in credit ratings and debt limits that could affect planned facilities or services. The downgrade from AA to A belongs there.\n\nThe facts that Panda City issued no new debt and that its debt limit did not change are there to distract. The section reports a rating change even in a year with no new borrowing.",
+      "followups": [
+        "What capital asset activity does this section describe?",
+        "Would a change in the debt limit go here too?",
+        "Can this section refer to the long-term liabilities note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00972.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the fourth of MD&A's five sections covers: significant capital asset and long-term financing activity.\n\nThe idea: this section tells readers what the government built, bought, sold, and borrowed during the year, and anything that changed its standing as a borrower. A credit rating is a judgment about the government's debt, so a change in it is long-term financing news, even when no bonds were issued.\n\nThe rule: the section describes the year's significant capital asset activity (additions, disposals, and changes in commitments to acquire capital assets, including intangible right-to-use assets) and significant long-term financing activity (new debt, leases, PPPs, and SBITAs, changes in credit ratings, and changes in debt limits that could affect planned facilities or services). It may summarize the capital asset and long-term liability notes and refer readers to them for detail.\n\n| MD&A section | What it covers | Does the downgrade fit? |\n|---|---|---|\n| Financial summary | Condensed government-wide amounts, two years | No |\n| Detailed analyses | Why balances and results changed | No: no amounts changed |\n| Capital asset and long-term financing activity | Capital assets, debt, and credit ratings | Yes: named there |\n| Currently known facts, decisions, or conditions | What is expected to affect future results | Close, but ratings are named in the section above |\n\nThat is why the answer is the capital asset and long-term financing activity section. See [Section 4: Significant Capital Asset and Long-Term Financing Activity](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-4-significant-capital-asset-and-long-term-financing-activity).",
+      "followups": [
+        "Does this section list new leases and SBITAs?",
+        "How detailed should the capital asset discussion be?",
+        "What does the currently known facts section include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00972.mcq-explain-choices": 1,
+    "MCQ-BAR-00972.mcq-concept": 1,
+    "MCQ-BAR-00972.mcq-remember": 1
+  }
+}

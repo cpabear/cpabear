@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01138",
+  "hash": "7afee6a89050",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01138.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000,000. An employer in a cost-sharing plan reports its proportionate share of the plan's collective net pension liability: 2.5% × ($1,500,000,000 - $1,100,000,000) = $10,000,000.\n\n**$7,000,000.** This subtracts Polar's $3,000,000 of contributions from its share: $10,000,000 - $3,000,000. Contributions made during the measurement period are already in the plan's fiduciary net position, so the $1,100,000,000 reflects them. Subtracting them again counts them twice.\n\n**$10,000,000.** This is the answer. The collective net pension liability is $1,500,000,000 - $1,100,000,000 = $400,000,000, and Polar's 2.5% share is $400,000,000 × 2.5% = $10,000,000.\n\n**$37,500,000.** This is Polar's share of the total pension liability alone: $1,500,000,000 × 2.5%. The net pension liability subtracts the plan's fiduciary net position, the assets held in trust to pay the benefits.\n\n**$400,000,000.** This is the plan's entire collective net pension liability. In a cost-sharing plan, many employers pool their obligations, and each reports only its proportionate share, usually based on its share of contributions.",
+      "followups": [
+        "How would contributions after the measurement date be reported?",
+        "What if the plan's assets exceeded its total pension liability?",
+        "Does the general fund report any of the $10,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01138.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an employer in a cost-sharing pension plan measures its net pension liability under GASB 68.\n\nThe idea: the plan owes retirees more than it holds, and the shortfall falls on the employers that participate. In a cost-sharing plan, many employers pool their obligations and assets, so no one employer's liability can be measured on its own. Each reports a slice of the plan's collective shortfall.\n\nThe rule: for a plan administered through a qualifying trust,\n\n$$\n\\text{Net Pension Liability} = \\text{Total Pension Liability} - \\text{Plan Fiduciary Net Position}\n$$\n\nThe total pension liability is the actuarial present value of projected benefit payments attributed to past service. The fiduciary net position is the plan's net assets, measured mostly at fair value. A cost-sharing employer reports its **proportionate share** of the collective result, usually based on its share of contributions.\n\nFor Polar:\n\n| Step | Amount |\n|---|--:|\n| Collective total pension liability | $1,500,000,000 |\n| Less plan fiduciary net position | (1,100,000,000) |\n| Collective net pension liability | $400,000,000 |\n| Polar's proportion | 2.5% |\n| **Polar's net pension liability** | **$10,000,000** |\n\nPolar's $3,000,000 of contributions during the measurement period already sits inside the fiduciary net position, so it needs no separate adjustment. See [Recognition](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition).",
+      "followups": [
+        "How is a single-employer plan's net pension liability different?",
+        "Which discount rate measures the total pension liability?",
+        "How are Polar's contributions reported in its governmental funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01138.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note the plan type.** Polar is one employer in a cost-sharing plan, so it reports a proportionate share of the plan's collective amount, not the whole.\n2. **Find the collective net pension liability.** Total pension liability less fiduciary net position: $1,500,000,000 - $1,100,000,000 = $400,000,000.\n3. **Apply Polar's proportion.** $400,000,000 × 2.5% = $10,000,000.\n4. **Check the contributions.** The $3,000,000 was paid during the measurement period, so it is already part of the $1,100,000,000. No adjustment.\n\nThe answer is $10,000,000.\n\nAs a check, applying 2.5% to each balance gives the same result: $37,500,000 - $27,500,000 = $10,000,000. On the exam, watch for contributions the stem mentions separately: during the measurement period, they are already counted; after it, they are a deferred outflow of resources.",
+      "followups": [
+        "How would Polar split the liability between its activities?",
+        "Where does Polar report its pension expense?",
+        "What makes a trust qualifying under GASB 68?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01138.mcq-explain-choices": 1,
+    "MCQ-BAR-01138.mcq-concept": 1,
+    "MCQ-BAR-01138.mcq-steps": 1
+  }
+}

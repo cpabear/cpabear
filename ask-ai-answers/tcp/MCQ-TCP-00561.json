@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00561",
+  "hash": "916ae0174184",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00561.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $222,000; $160,000. Panda ends a business it actively conducted for more than 5 years and did not acquire in a taxable transaction, distributes the proceeds under a plan in the same year, and keeps running another such business, so the distribution is in partial liquidation. That makes the redemption an exchange for Sam, an individual, even though it is pro rata, but not for Polar, a corporation.\n\n**$0; $160,000.** This tests Sam only at the shareholder level, where a pro rata redemption is a dividend. Partial liquidation is judged at the corporate level, and it gives exchange treatment to any shareholder that is not a corporation.\n\n**$150,000; $160,000.** This subtracts the $90,000 basis of all 60 of Sam's shares: $240,000 - $90,000. Only the basis of the 12 shares redeemed, $90,000 × 12/60 = $18,000, is recovered.\n\n**$222,000; $0.** This gives Polar exchange treatment as well. A corporate shareholder cannot use the partial liquidation test, and a pro rata redemption meets none of the shareholder-level tests, so Polar's $160,000 is a dividend.\n\n**$222,000; $160,000.** This is the answer. Sam receives 60% × $400,000 = $240,000 for 12 shares, and $240,000 - $18,000 = $222,000. Polar receives 40% × $400,000 = $160,000, a dividend out of Panda's ample E&P.",
+      "followups": [
+        "Why can't Polar use the partial liquidation test?",
+        "Does Panda pay tax on selling the delivery business?",
+        "What if Panda had bought the delivery business 3 years ago?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00561.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests partial liquidations, the one redemption test judged at the corporate level.\n\nIn plain English, a pro rata redemption normally looks just like a dividend, because no shareholder's stake shrinks. But when the corporation itself genuinely contracts, by closing or selling a whole business and paying out the proceeds, the Code treats the payout to individual owners as a sale of stock, even when it is pro rata. Corporate shareholders do not get this treatment.\n\nThe safe harbor for a distribution in partial liquidation:\n\n- The corporation stops conducting a business it actively conducted for at least 5 years and did not acquire in a taxable transaction during that time.\n- It distributes that business's assets or the proceeds of selling them, under a plan, within the year the plan is adopted or the next year.\n- It still actively conducts another such business afterward.\n\nThe redemption is then an exchange for a shareholder that is **not a corporation**, whether or not it is pro rata.\n\n| Shareholder | Proceeds | Shares redeemed | Basis recovered | Result |\n|---|---:|---:|---:|---|\n| Sam (individual) | $240,000 | 12 of 60 | $18,000 | $222,000 capital gain |\n| Polar Inc. (corporation) | 160,000 | 8 of 40 | | $160,000 dividend |\n\nPanda is taxed on the delivery business's gain either way. The benefit goes to individual owners, who recover basis and have capital gain instead of a dividend. See [Partial Liquidations](/tcp/entity-tax-planning/tax-planning-for-c-corporations#partial-liquidations).",
+      "followups": [
+        "How long must the ended business have operated?",
+        "What if Panda distributed the delivery assets themselves?",
+        "What if Panda adopted the plan in 2026 but paid in 2028?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00561.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for partial liquidation.** The delivery business ran 8 years (over 5), Panda started it, it ended under a 2026 plan with the proceeds paid in 2026, and the retail business continues. It qualifies.\n2. **Split the $400,000.** Sam: 60% × $400,000 = $240,000. Polar: 40% × $400,000 = $160,000.\n3. **Shares redeemed.** 20% of each holding: Sam 12 of 60, Polar 8 of 40.\n4. **Sam's basis recovered.** $90,000 × 12/60 = $18,000.\n5. **Sam's capital gain.** He is not a corporation, so he has an exchange: $240,000 - $18,000 = $222,000.\n6. **Polar's result.** A corporation cannot use partial liquidation treatment, and a pro rata redemption fails every shareholder-level test, so the $160,000 is a dividend.\n7. **Answer in the order asked.** $222,000; $160,000.\n\nIn a partial liquidation question, sort the shareholders first: owners that are not corporations get exchange treatment, and corporations are tested as in any other redemption.",
+      "followups": [
+        "What is Sam's basis in his remaining 48 shares?",
+        "What if Sam's basis in all 60 shares were $300,000?",
+        "Would selling the retail business instead also qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00561.mcq-explain-choices": 1,
+    "MCQ-TCP-00561.mcq-concept": 1,
+    "MCQ-TCP-00561.mcq-steps": 1
+  }
+}

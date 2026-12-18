@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00882",
+  "hash": "bb763f953971",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00882.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $900,000. The general fund reports only the part of the settlement that matured in Year 2, while governmental activities report the whole obligation as an expense when the county incurs it.\n\n**$300,000; $300,000.** This gets the general fund right but applies the modified accrual rule to the government-wide statements too. Governmental activities use full accrual, so the entire $900,000 settlement is a Year 2 expense, with the unpaid $600,000 reported as a liability.\n\n**$300,000; $900,000.** This is the answer. In the general fund, claims and judgments are expenditures only as they mature and become payable from current resources, and only the $300,000 paid in December matured in Year 2. Government-wide, the county incurred a $900,000 obligation in November, Year 2.\n\n**$600,000; $900,000.** This adds the $300,000 due June 30, Year 3, because it is due within a year: $300,000 + $300,000. Being due within a year decides only how the government-wide liability is split between current and noncurrent. A governmental fund recognizes the amount when it matures, and on December 31, Year 2, that installment was not yet due.\n\n**$900,000; $900,000.** This records the whole settlement in the general fund, as full accrual would. Under modified accrual, the $600,000 not yet due is a long-term liability reported only in the government-wide statements.",
+      "followups": [
+        "How would the settlement show in the reconciliation?",
+        "What if the June installment were due January 15?",
+        "Where is the $600,000 liability reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00882.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the same obligation is measured in a governmental fund and in the government-wide statements.\n\nThe idea: the general fund asks what Grizzly County had to pay out of this year's resources, while governmental activities ask what obligations the county took on this year. A settlement agreed in November, Year 2, is a Year 2 cost in full, but only the installment due in Year 2 draws on Year 2's resources.\n\nThe rule: under modified accrual, claims and judgments are long-term obligations, recognized as expenditures only as they mature and become payable. Under full accrual, the whole obligation is an expense when incurred.\n\n| Year 2 | General fund | Governmental activities |\n|---|--:|--:|\n| Expenditure or expense | $300,000 | $900,000 |\n| Liability at December 31 | $0 | $600,000, of which $300,000 is due within one year |\n\nThe general fund's entry in December:\n\n```journal\nDecember, Year 2\nDr. Expenditures: Claims and Judgments[xp] 300,000\nCr. Cash[a] 300,000\n```\n\nThe two remaining installments become general fund expenditures in Year 3 and Year 4 as each comes due. So the answer is $300,000; $900,000. See [Expenditure Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#expenditure-recognition).",
+      "followups": [
+        "Do compensated absences follow the same rule?",
+        "How does the general fund report the June, Year 3, payment?",
+        "What if the December installment had gone unpaid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00882.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lay out the obligation.** A $900,000 settlement agreed in November, Year 2, payable $300,000 in December, Year 2, and $300,000 on June 30 of Year 3 and of Year 4.\n2. **General fund, modified accrual.** Claims and judgments are expenditures only as they mature. At December 31, Year 2, only the December installment had come due: $300,000.\n3. **Governmental activities, full accrual.** The county incurred the whole obligation in Year 2: an expense of $900,000, with an unpaid liability of $900,000 - $300,000 = $600,000 at year-end.\n4. **Answer in the order asked.** General fund, then governmental activities: $300,000; $900,000.\n\nOn the exam, when a question asks for a fund amount and a government-wide amount together, work each basis on its own. A choice with the same number twice usually applies one basis to both.",
+      "followups": [
+        "How is the $600,000 split between current and noncurrent?",
+        "What if the whole $900,000 were due in December?",
+        "What fund liability does the general fund report at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00882.mcq-explain-choices": 1,
+    "MCQ-BAR-00882.mcq-concept": 1,
+    "MCQ-BAR-00882.mcq-steps": 1
+  }
+}

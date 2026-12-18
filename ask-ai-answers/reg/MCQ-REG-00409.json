@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00409",
+  "hash": "55592043927e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00409.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $87,300: the $80,000 salary, the $5,000 bonus check available on December 30, the $300 of interest credited on December 31, and the $2,000 client check received on December 31. The bonus payable only in March 2027 is 2027 income.\n\n**$82,300.** This leaves out the $5,000 bonus check because Dana collected it in January: $80,000 + $300 + $2,000. The check was available for pickup on December 30, so she constructively received it in 2026. A taxpayer cannot defer income by declining to pick it up.\n\n**$85,300.** This leaves out the client's $2,000 check because her bank had closed: $80,000 + $5,000 + $300. A check is income when it is received, even if it arrives too late to deposit until the next year.\n\n**$87,300.** This is the answer. $80,000 + $5,000 + $300 + $2,000 = $87,300.\n\n**$89,300.** This also includes the $2,000 bonus approved in December but payable only in March 2027. Constructive receipt requires that the amount be made available, and Dana could not be paid or draw on this bonus in any form during 2026.\n\nThe interest is 2026 income even though Dana left it in the account until February: it was credited to her account on December 31, which made it available.",
+      "followups": [
+        "What if the bonus check had been mailed and arrived January 2?",
+        "Can Dana defer the interest by not withdrawing it?",
+        "What if the client's check had arrived January 2, 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00409.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests constructive receipt, the rule that keeps a cash-method taxpayer from choosing which year to report income.\n\nIn plain English, a cash-method taxpayer reports income when she receives it, but receiving it means more than holding the money. Income is taxable when it is credited to the taxpayer's account, set apart, or otherwise made available without substantial restriction. If Dana could have had the money in 2026 just by asking for it, it is 2026 income.\n\nThe test is availability, not collection:\n\n| Item | Available in 2026? | 2026 income |\n|---|---|---:|\n| Salary | Paid | $80,000 |\n| Bonus check, available December 30 | Yes: constructively received | 5,000 |\n| Interest credited December 31 | Yes: credited to her account | 300 |\n| Client's check, received December 31 | Yes: actually received | 2,000 |\n| Bonus payable only in March 2027 | No | 0 |\n| Total | | $87,300 |\n\nThe doctrine has a limit: it does not reach an amount the payer has not yet made available. The March bonus was approved in December, but Dana could not be paid or draw on it until 2027, so it is 2027 income. See [Constructive Receipt](/reg/taxation-of-individuals/gross-income#constructive-receipt).",
+      "followups": [
+        "How does assignment of income differ from constructive receipt?",
+        "What if the December bonus check carried a substantial restriction?",
+        "Is a check income when received or when cashed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00409.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Salary.** Paid during 2026: $80,000.\n2. **Bonus check available December 30.** Constructively received in 2026, although collected January 3: $5,000.\n3. **Interest credited December 31.** Credited to her account, so available: $300.\n4. **Client's check received December 31.** Actually received; the deposit date does not matter: $2,000.\n5. **Bonus payable in March 2027.** Not available in any form in 2026: $0.\n6. **Add.** $80,000 + $5,000 + $300 + $2,000 = $87,300.\n\nOn the exam, ask of each item whether the taxpayer could have had the money that year without restriction. If so, it is income that year.",
+      "followups": [
+        "What if the first bonus became available only on January 2?",
+        "What if the interest were credited on January 1, 2027?",
+        "How is a final paycheck handled when a taxpayer dies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00409.mcq-explain-choices": 1,
+    "MCQ-REG-00409.mcq-concept": 1,
+    "MCQ-REG-00409.mcq-steps": 1
+  }
+}

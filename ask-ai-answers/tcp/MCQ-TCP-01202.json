@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01202",
+  "hash": "9a6c2b40c763",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01202.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000; $6,000. A casualty is a disposition, so recapture comes first, and only the gain above the recapture goes to the casualty netting.\n\n**$0; $0.** This treats the gain as deferred under §1033, as if nothing needed reporting. Deferral is elective and requires replacement property, and Kodiak closed the operation and will not replace the loader, so the whole $96,000 gain is recognized.\n\n**$0; $96,000.** This treats the whole casualty gain as §1231 gain. An involuntary conversion is a disposition for recapture purposes just as a sale is, so §1245 recaptures the depreciation first.\n\n**$90,000; $6,000.** This is the answer. The loader's basis is zero after 100% bonus depreciation, so the gain is $96,000. Section 1245 makes the gain ordinary up to the $90,000 of depreciation, and the $6,000 above the original cost returns to Form 4684 for the casualty netting. With no casualty losses to net against it, it joins the main §1231 netting.\n\n**$96,000; $0.** This treats the whole gain as recapture. Recapture is limited to the depreciation taken, so the $6,000 by which the insurance exceeds the loader's $90,000 cost is not recaptured.\n\nThe message was right to flag the loader: an asset retired in the tax ledger as a casualty with no entry on Form 4684 is a missing disposition. Panda's forklift in the chapter is the same case, except that its insurance was less than its depreciation, so all of its gain was recapture.",
+      "followups": [
+        "What if Kodiak bought a replacement loader in time?",
+        "What if the insurer had paid only $70,000?",
+        "How would a casualty loss on another asset change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01202.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how a casualty gain on depreciated equipment is characterized.\n\nThe idea: insurance proceeds for destroyed property are an amount realized, just like a sales price. If they exceed the property's basis, the business has a gain, and because depreciation gave it ordinary deductions, the gain is ordinary first, up to that depreciation. Only what is left takes the casualty treatment.\n\nThe rule: a casualty is reported on Form 4684, Section B. For depreciable business property held more than one year, the gain runs through Form 4797, Part III, where §1245 recaptures all depreciation, bonus included, up to the gain. Any gain above the recapture returns to Form 4684, where casualty gains and losses are netted among themselves. A net casualty gain joins the main §1231 netting, and a net casualty loss is ordinary. Section 1033 can defer a gain only if the taxpayer elects it and replaces the property.\n\nApplied to Kodiak: the loader's basis is zero, so the $96,000 of insurance is a $96,000 gain. Kodiak will not replace the loader, so nothing is deferred. The first $90,000, equal to the depreciation, is §1245 ordinary income, and the other $6,000 is a casualty gain. Kodiak has no casualty losses, so the $6,000 net casualty gain joins the §1231 netting.\n\nThe chapter resolves the same kind of message for Panda's forklift in the [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution-1) to Exercise 2.",
+      "followups": [
+        "How is a net casualty loss treated?",
+        "What if the insurer paid less than the depreciation?",
+        "Where does the $6,000 go on the forms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01202.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the basis.** $90,000 cost - $90,000 of 100% bonus depreciation = $0.\n2. **Compute the gain.** $96,000 of insurance - $0 = $96,000. Kodiak will not replace the loader, so there is no §1033 deferral.\n3. **Recapture first.** The §1245 recapture is the lesser of the $96,000 gain or the $90,000 of depreciation: $90,000 of ordinary income.\n4. **Find the rest.** $96,000 - $90,000 = $6,000 of casualty gain, which returns to Form 4684.\n5. **Net the casualties.** Kodiak has no casualty losses, so the $6,000 is a net casualty gain and joins the main §1231 netting.\n\nThe answer is $90,000; $6,000. On the exam, run every casualty through recapture before you net it.",
+      "followups": [
+        "What if Kodiak also had a $10,000 casualty loss?",
+        "Why doesn't the $6,000 count as recapture?",
+        "What if Kodiak had held the loader under one year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01202.mcq-explain-choices": 2,
+    "MCQ-TCP-01202.mcq-concept": 2,
+    "MCQ-TCP-01202.mcq-steps": 2
+  }
+}

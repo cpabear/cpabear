@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00815",
+  "hash": "c601762f3348",
+  "answers": [
+    {
+      "id": "MCQ-REG-00815.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. A partnership whose partners' interests change during the year closes its books at the change unless the partners agree to prorate the year's items. Kodiak's partners did not agree, so Ana is allocated 30% of the income actually earned while she was a partner: 30% × $150,000 = $45,000.\n\n**$45,000.** This is the answer. Closing the books at June 30 splits the year into two periods, and Ana shares only in the first.\n\n**$54,300.** This prorates the year's income by day: $365,000 ÷ 365 = $1,000 a day, × 181 days through June 30 × 30% = $54,300. That is the S corporation's default method. A partnership prorates only if its partners agree to.\n\n**$64,500.** This is Ben's share, 30% × $215,000 = $64,500, the income earned after June 30. Ana shares only in the income earned while she was a partner.\n\n**$109,500.** This gives Ana a full year's 30% share: 30% × $365,000 = $109,500. Her interest ended on June 30, so the income earned after that date goes to Ben.\n\nTogether, Ana's $45,000 and Ben's $64,500 make up the full $109,500 that belongs to the 30% interest. The reviewer checks the K-1s against the date of the sale and the method the partners actually chose.",
+      "followups": [
+        "What if the partners had agreed to prorate the year?",
+        "Does an S corporation close its books by default?",
+        "What does a reviewer check the K-1 allocations against?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00815.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partnership allocates income when a partner's interest changes during the year, and how that default differs from an S corporation's.\n\nIn plain English, a partnership's default follows the books: income earned before the sale belongs to the seller, and income earned after it to the buyer. Spreading the year's income evenly by day is allowed, but only if the partners agree to it. An S corporation works the other way around.\n\n| | Default method | Alternative |\n|---|---|---|\n| Partnership | Close the books at the change | Prorate the year's items, if the partners agree |\n| S corporation | Per share, per day | Close the books, by election with the affected shareholders' consent |\n\nKodiak's partners did not agree to prorate, so Kodiak closes its books at the end of the day on June 30:\n\n- Ana: 30% × $150,000 earned through June 30 = $45,000\n- Ben: 30% × $215,000 earned after June 30 = $64,500\n\nHad the partners agreed to prorate, Ana would have been allocated $365,000 ÷ 365 × 181 days × 30% = $54,300. That is the number to watch for, because it is the right answer for an S corporation with the same facts. So Ana's K-1 reports $45,000. See [Allocations when ownership changes](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#allocations-when-ownership-changes).",
+      "followups": [
+        "Why does the software need the date of every transfer?",
+        "What would Ben's K-1 report under proration?",
+        "Who consents to closing the books in an S corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00815.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the entity and the default.** Kodiak is a partnership, so it closes its books at the change unless the partners agree to prorate.\n2. **Check for an agreement.** The partners did not agree to prorate, so the books close at the end of June 30.\n3. **Take the income for Ana's period.** $150,000 was earned from January 1 through June 30.\n4. **Apply her share.** 30% × $150,000 = $45,000.\n5. **Check with Ben's share.** 30% × $215,000 = $64,500, and $45,000 + $64,500 = $109,500, which is 30% of the year's $365,000.\n\nThe answer is $45,000. On the exam, the entity type decides the default: a partnership closes its books unless the partners agree to prorate, and an S corporation prorates per share, per day unless it elects to close the books.",
+      "followups": [
+        "How many days did Ana hold her interest in 2026?",
+        "What if Kodiak were an S corporation instead?",
+        "Does closing the books apply to separately stated items too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00815.mcq-explain-choices": 1,
+    "MCQ-REG-00815.mcq-concept": 1,
+    "MCQ-REG-00815.mcq-steps": 1
+  }
+}

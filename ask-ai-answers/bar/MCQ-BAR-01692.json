@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01692",
+  "hash": "100132fac65c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01692.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As an unusual or infrequent item, reported on its own line.\" GASB 103 requires an item that is unusual in nature or infrequent in occurrence to be reported separately, and one of the two is enough.\n\n**As an operating expense, since it is not both unusual and infrequent.** Requiring both conditions was the test for extraordinary items under the old GASB 34 format. GASB 103 uses \"or,\" so a loss that is only infrequent still goes in the unusual or infrequent items section.\n\n**As an unusual or infrequent item, reported on its own line.** This is the answer. The hail loss is infrequent in occurrence, which meets the definition. It appears after the subtotal income (loss) before unusual or infrequent items, as the last flow before the increase or decrease in fund net position, and the notes name the program or function it relates to and say whether management controlled it.\n\n**As an extraordinary item, after the other nonoperating items.** Extraordinary items no longer exist. GASB 103 replaced both special and extraordinary items with the single category of unusual or infrequent items.\n\n**As a special item, because it is infrequent in occurrence.** Special items are gone too. Even under the old format, a special item had to be within management's control, and the storm was not.\n\nOlder review materials may still show special and extraordinary items. For the 2027 exam, the only separate category at the bottom of the statement is unusual or infrequent items.",
+      "followups": [
+        "What subtotal comes right before unusual or infrequent items?",
+        "What do the notes say about an unusual or infrequent item?",
+        "Would a loss within management's control be reported differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01692.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the bottom of the GASB 103 operating statement: unusual or infrequent items.\n\nThe idea: a reader judging a fund's results wants to see one-time events, such as storm damage, apart from the recurring flows. GASB 103 gives them their own place at the end of the statement.\n\nThe rule: unusual or infrequent items are transactions or events that are unusual in nature or infrequent in occurrence. Either condition is enough. Each one is shown separately as the last flow before the increase (decrease) in fund net position, below the subtotal income (loss) before unusual or infrequent items. The notes say which program or function the item relates to and whether it was within management's control. This category replaced the special and extraordinary items of the superseded GASB 34 format.\n\nThe full order is: operating revenues and expenses, operating income (loss), noncapital subsidies, operating income (loss) and noncapital subsidies, other nonoperating revenues and expenses, income (loss) before unusual or infrequent items, unusual or infrequent items, and the increase (decrease) in fund net position.\n\nApplied to Grizzly County: the hail loss is infrequent in occurrence, though not unusual in nature, so it qualifies. The utility reports the $600,000 loss on its own line after income before unusual or infrequent items, and the notes say it was outside management's control.\n\nSee [The Required Format](/bar/governmental-financial-statements/proprietary-funds-financial-statements#the-required-format).",
+      "followups": [
+        "Where did transfers go in the superseded GASB 34 format?",
+        "Where do capital contributions go in the GASB 103 format?",
+        "What subtotal comes right after the noncapital subsidies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01692.mcq-explain-choices": 1,
+    "MCQ-BAR-01692.mcq-concept": 1
+  }
+}

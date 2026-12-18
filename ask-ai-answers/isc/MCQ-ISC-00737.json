@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00737",
+  "hash": "b89a33cc114c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00737.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to reassess the risks of a misstated description and failed controls. A deviation caused by an intentional act of service organization personnel widens the service auditor's concern beyond the one control.\n\n**Reassess the risks of a misstated description and failed controls.** This is the answer. The administrator created an account for himself without approval and then backdated the approval ticket to hide it. When a deviation is caused by fraud by service organization personnel, the service auditor goes back and reassesses the risks that the description is misstated and that controls were not suitably designed or did not operate effectively. Someone willing to falsify one record may have circumvented other controls too, so the evidence planned for the rest of the engagement may need to change.\n\n**Accept management's conclusion that the backdating was a one-time lapse.** Management's explanation is evidence to corroborate, never a conclusion to accept, and deliberate concealment makes unverified explanations even less reliable. Backdating a ticket is not a lapse at all; it is an intentional act.\n\n**Extend the sample by 15 accounts and evaluate all 40 together.** Extending the sample suits a single deviation with an isolated, innocent cause, such as an interrupted task. An intentional act raises wider questions about the description and other controls, which more items from the same population cannot answer.\n\n**Withdraw from the engagement, since fraud has been discovered.** Fraud by personnel does not by itself require withdrawal. The service auditor first reassesses the risks and considers the effect on the engagement.\n\nThe deviation itself is still evaluated as well: an unapproved administrator account in the payroll system is a failure of the CC6.2 control, and privileged access weighs heavily in deciding whether the criterion was met.",
+      "followups": [
+        "How does fraud change the evidence planned for other controls?",
+        "Would an innocent backdating mistake be treated differently?",
+        "Does an intentional deviation always mean CC6.2 was not met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00737.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the service auditor does when investigating a deviation's nature and cause turns up an intentional act.\n\nThe idea: most deviations are mistakes, and the service auditor's job is to measure how far a mistake reaches. A deliberate act is different. It shows that someone inside the service organization was willing to get around a control and hide it, and that calls into question more than the control where it was caught.\n\nThe rule, from AT-C section 320 as the SOC 2 guide applies it: the service auditor investigates the **nature and cause** of every deviation and then decides whether the deviations are acceptable, whether more testing is needed, or whether the control did not operate effectively. In addition, a deviation caused by fraud by service organization personnel sends the service auditor back to reassess the risks that the description is misstated and that controls were not suitably designed or did not operate effectively.\n\nApplied to Bear Co.:\n\n- **Nature:** an administrator account created without the required prior approval.\n- **Cause:** the system administrator created it for himself and backdated the approval ticket so it would look approved. That is deliberate circumvention plus concealment.\n- **Response:** besides evaluating the deviation under CC6.2, the service auditor reassesses risk across the engagement, because the same person may have altered other records or controls.\n\nWithdrawal is not automatic, and extending the sample or accepting management's account would treat a deliberate act like an innocent slip.\n\nSo the service auditor reassesses the risks of a misstated description and of controls that were not suitably designed or did not operate effectively. See [Nature and Cause](/isc/soc-engagements/evaluating-soc-2-controls#nature-and-cause).",
+      "followups": [
+        "What are the possible causes of a deviation?",
+        "How does the auditor corroborate management's explanation?",
+        "What qualitative factors weigh on whether CC6.2 was met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00737.mcq-explain-choices": 1,
+    "MCQ-ISC-00737.mcq-concept": 1,
+    "MCQ-ISC-00737.mcq-remember": 1
+  }
+}

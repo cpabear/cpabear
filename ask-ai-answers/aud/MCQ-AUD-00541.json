@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00541",
+  "hash": "7b0f15f5d389",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00541.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is occurrence. The query starts from recorded Year 2 revenue and looks for the shipment that supports each invoice. That is the database version of vouching, and it tests whether the recorded sales actually happened.\n\n**Completeness.** Completeness runs the other way: start from shipments and look for the invoices. A shipment with no invoice is a possible unbilled, unrecorded sale, as in the chapter's Grizzly Inc. example. This query cannot find sales missing from the invoices table, because it starts from the invoices that are there.\n\n**Cutoff.** Cutoff concerns sales recorded in the wrong period, such as a December invoice for goods shipped in January. Testing it means comparing the invoice dates of matched records with their shipment dates. This query looks only for invoices with no match at all.\n\n**Occurrence.** This is the answer. An invoice with no shipment may record a sale that never happened. And because the shipments table runs through February, Year 3, an unmatched Year 2 invoice is not merely a late shipment; two months after year-end, it still has no shipment at all.\n\n**Classification.** Classification asks whether transactions were recorded in the proper accounts. Matching invoices to shipments says nothing about which accounts were used.",
+      "followups": [
+        "How would the query change to test cutoff instead?",
+        "Why does the shipments table run past year-end?",
+        "What could explain an invoice with no shipment besides fraud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00541.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a database query maps to an assertion. Two ideas combine.\n\n**Relational databases.** Bear's data sit in related tables. The order number links them, and in the invoices table it is a foreign key, a field that refers to the primary key of another table. Because a normalized database stores each fact once, answering an audit question usually means joining tables through their keys, and a join can list the records in one table that have no match in the other.\n\n**Direction.** Which table the query starts from decides what it tests:\n\n| Start from | Look for | Unmatched items suggest | Assertion |\n|---|---|---|---|\n| Recorded invoices | Supporting shipments | Sales that never happened | Occurrence |\n| Shipments | Recorded invoices | Sales never billed or recorded | Completeness |\n\nStarting from the accounting records and looking for support is vouching. Starting from the underlying activity and looking for the record is tracing.\n\nBear's auditor starts from invoices recorded as Year 2 revenue and lists those whose order number has no match in the shipments table. Because the shipments table runs through February, Year 3, a Year 2 invoice that is still unmatched is not a timing difference; it has no shipment at all, which may mean the sale never occurred. So the query most directly tests occurrence. See [Relational Databases](/aud/audit-evidence-and-procedures/audit-data-analytics#relational-databases).",
+      "followups": [
+        "What is the difference between a primary and a foreign key?",
+        "Why does normalization mean auditors must join tables?",
+        "Could one query test both occurrence and completeness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00541.mcq-explain-choices": 1,
+    "MCQ-AUD-00541.mcq-concept": 1,
+    "MCQ-AUD-00541.mcq-remember": 1
+  }
+}

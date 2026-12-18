@@ -1,0 +1,713 @@
+---
+uid: far-intangible-assets
+---
+
+# Intangible Assets
+
+Intangible assets are **long-lived assets without physical substance**: patents, copyrights, trademarks, franchises, software licenses, and goodwill. For many modern companies they are worth more than all the property and equipment on the balance sheet, yet many of the most valuable ones, such as a brand built over decades, never appear there at all. The accounting turns on two questions. Was the intangible **purchased** or **developed internally**? And is its useful life **finite** or **indefinite**? FAR focuses on finite-lived intangibles, purchased software, and cloud computing arrangements; goodwill impairment, other indefinite-lived intangibles, internally developed software, and research and development are covered in more depth in BAR. This chapter covers recognition, amortization, impairment, software and cloud computing, and a few special cases.
+
+## Recognizing Intangible Assets {/* #recognizing-intangible-assets */}
+
+Common intangibles and their typical lives:
+
+| Intangible                 | Description                                                                                   | Typical Life                     |
+| -------------------------- | --------------------------------------------------------------------------------------------- | -------------------------------- |
+| **Patent**                 | Exclusive right to manufacture, use, or sell an invention                                     | Legal: 20 years                  |
+| **Copyright**              | Exclusive right to reproduce and sell artistic or literary works                              | Legal: creator's life + 70 years |
+| **Trademark or trade name** | Symbol, word, or phrase identifying a product or company                                     | Often indefinite (renewable)     |
+| **Franchise or license**   | Right to operate under another company's brand, or to use its property                        | Contract term                    |
+| **Goodwill**               | Excess of the price paid for a business over the fair value of its net identifiable assets    | Indefinite                       |
+
+Whether an intangible is recognized depends mainly on how it was obtained:
+
+| Source                                                          | Treatment                                                                |
+| --------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| **Purchased** from a third party                                 | Capitalize at cost, including costs to get it ready for use               |
+| **Acquired in a business combination**                           | Recognize identifiable intangibles at fair value, apart from goodwill    |
+| **Internally developed**                                        | Generally **expensed as incurred**, including research and development (R&D), advertising, and employee training |
+
+The logic for expensing internally developed intangibles is that their costs are hard to separate from the cost of running the business. Under ASC 350-30, costs of developing, maintaining, or restoring intangibles that are not specifically identifiable, that have indeterminate lives, or that are inherent in a continuing business are expensed as incurred. That is why internally generated **goodwill**, **brands**, and **customer lists** are never capitalized under U.S. generally accepted accounting principles (GAAP). The direct costs of obtaining legal protection for an internally developed intangible, such as the legal and registration fees for a patent, are capitalized. So are the legal costs of successfully defending a patent; if the defense fails, the costs are expensed and the patent is written off.
+
+<MultipleChoice id="MCQ-FAR-00288">
+
+Panda Industries incurred each of the following costs in Year 2. Which of them should Panda capitalize as an intangible asset?
+
+- Salaries of engineers who designed a new product in Panda's laboratory
+  > These are research and development costs, which are expensed as incurred, even when the work leads to a valuable product or patent.
+- Costs of a campaign to build a customer list for Panda's new product line
+  > A customer list that Panda develops internally is never capitalized. Only a customer list bought from a third party or acquired in a business combination is recognized.
+- [o] Legal and filing fees to obtain a patent on a process Panda developed
+  > The direct costs of obtaining legal protection for an internally developed intangible, such as patent legal and registration fees, are capitalized as the cost of the patent.
+- Costs of opening a new sales office in another state
+  > These are start-up costs, which are expensed as incurred for financial reporting, even though tax law allows part of them to be amortized.
+
+Internally developed intangibles are generally expensed as incurred, because their costs are hard to separate from the cost of running the business. The exception is the direct cost of securing legal rights, such as the fees to register a patent, which Panda capitalizes and amortizes over the shorter of the patent's useful life and its legal life.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-00289">
+
+Panda Industries' patent had a cost of \$150,000 and accumulated amortization of \$60,000 at December 31, Year 2, after Year 2 amortization was recorded. During Year 2, Panda paid \$25,000 in legal fees to defend the patent against a competitor's claim that it was invalid. On December 31, Year 2, the court ruled the patent invalid, and Panda does not plan to appeal. What amount should Panda report as the patent, net of accumulated amortization, in its December 31, Year 2, balance sheet?
+
+- [o] \$0
+  > The defense failed, so the patent no longer gives Panda an exclusive right. Panda writes off its \$90,000 carrying amount and expenses the \$25,000 of legal fees.
+- \$25,000
+  > This writes off the patent but keeps the legal fees as an asset, as if patent legal costs were always capitalized. The costs of defending a patent are capitalized only when the defense succeeds.
+- \$90,000
+  > This expenses the legal fees but keeps the patent on the books. A patent ruled invalid has no future benefit, so its carrying amount is written off.
+- \$115,000
+  > This capitalizes the legal fees and keeps the patent, the treatment for a successful defense. Here the defense failed.
+
+The legal costs of a successful defense are capitalized because they protect a right that still has value. When the defense fails, the costs are expensed and the patent is written off. Panda charges \$115,000 to Year 2 income: the \$25,000 of legal fees and a \$90,000 loss on the patent (\$150,000 - \$60,000).
+
+```journal
+Dec 31, Year 2
+Dr. Accumulated amortization (patent)[ca] 60,000
+Dr. Loss on patent write-off[lo] 90,000
+    Cr. Patent[a] 150,000
+```
+
+</MultipleChoice>
+
+### Intangibles Bought with Other Assets {/* #intangibles-bought-with-other-assets */}
+
+A company sometimes buys an intangible together with other assets for a single price, such as a patent and the machine that uses it, in a deal that is not the purchase of a business. This is an **asset acquisition**, and two rules set it apart from a business combination. First, the assets are recorded at **cost**, which includes the direct costs of the acquisition, such as legal fees, and the total cost is allocated to the assets in proportion to their **relative fair values**. Second, an asset acquisition never creates goodwill or a gain: if the price is above or below the assets' total fair value, the allocation simply spreads the difference over them. In a business combination, by contrast, the identifiable assets are recorded at fair value, transaction costs are expensed, and any excess of the price over the fair value of the net assets is goodwill.
+
+Panda Industries pays \$190,000 for a patent and a specialized machine from another manufacturer, plus \$10,000 of legal fees. The patent's fair value is \$150,000 and the machine's is \$100,000. Panda allocates the \$200,000 total cost by relative fair value: 60% (\$150,000 ÷ \$250,000), or \$120,000, to the patent and 40%, or \$80,000, to the machine:
+
+```journal
+Dr. Patent[a] 120,000
+Dr. Machinery[a] 80,000
+    Cr. Cash[a] 200,000
+```
+
+The patent is then amortized from its \$120,000 cost, not from its fair value.
+
+<MultipleChoice id="MCQ-FAR-00290">
+
+On March 1, Year 2, Kodiak Corp. paid \$230,000 to buy a patent and the equipment used to make the patented product from another company, in a purchase that is not a business combination. Kodiak also paid \$10,000 of legal fees to complete the purchase. At the purchase date, the patent's fair value was \$180,000 and the equipment's was \$120,000. What amount should Kodiak record as the cost of the patent?
+
+- \$120,000
+  > This records the equipment at its full fair value and gives the patent what is left. In an asset acquisition, the total cost is allocated to all the assets in proportion to their fair values, so neither is recorded at fair value.
+- [o] \$144,000
+  > The total cost of \$240,000, including the legal fees, times the patent's share of the total fair value (\$180,000 ÷ \$300,000 = 60%).
+- \$148,000
+  > This allocates the \$230,000 price by relative fair value but adds all of the legal fees to the patent. The fees are a cost of acquiring both assets, so they are part of the total cost being allocated.
+- \$180,000
+  > This records the patent at its fair value, as in a business combination. In an asset acquisition, assets are recorded at cost, and Kodiak paid less than their total fair value.
+
+In an asset acquisition, cost includes the direct costs of the acquisition, so Kodiak's total cost is \$230,000 + \$10,000 = \$240,000. It is allocated by relative fair value: the patent gets 60%, or \$144,000, and the equipment 40%, or \$96,000. No goodwill and no gain arise, even though the assets' total fair value of \$300,000 exceeds their cost.
+
+</MultipleChoice>
+
+## Finite-Lived Intangibles: Amortization {/* #finite-lived-intangibles-amortization */}
+
+A finite-lived intangible is amortized over the **shorter of** its economic life and its legal life. Use the **straight-line method** unless another pattern better reflects how the benefits are used up. Intangibles usually have no residual value, so the entire cost is generally amortized.
+
+$$
+\text{Amortization period} = \min(\text{Economic life},\; \text{Legal life})
+$$
+
+Bear Co. acquires a patent from an independent inventor for \$120,000 and pays \$5,000 in legal fees to register it:
+
+```journal
+Dr. Patent[a]                        125,000
+    Cr. Cash[a]                          125,000
+```
+
+The patent has 16 years remaining on its legal life, but Bear expects the technology to be useful for only 8 years, so the amortization period is 8 years:
+
+$$
+\text{Annual amortization} = \frac{\$125{,}000}{8} = \$15{,}625
+$$
+
+```journal
+Dr. Amortization expense[x]          15,625
+    Cr. Accumulated amortization (patent)[ca]  15,625
+```
+
+Many companies credit the patent account directly instead of using accumulated amortization; either presentation is acceptable. If Bear later concludes the useful life is shorter or longer, it amortizes the remaining carrying amount over the revised remaining life. That is a change in estimate, applied prospectively.
+
+<MultipleChoice id="MCQ-FAR-00291">
+
+On January 1, Year 1, Bear Co. bought a patent for \$240,000. The patent had 12 years of legal life remaining, but Bear expected it to provide benefits for only 8 years. On January 1, Year 3, Bear paid \$54,000 in legal fees to successfully defend the patent against an infringement claim. Bear's estimate of the patent's useful life did not change. Bear amortizes the patent on a straight-line basis with no residual value. What amount should Bear report as patent amortization expense for Year 3?
+
+- \$25,400
+  > This amortizes over the 12-year legal life: \$200,000 left at January 1, Year 3, plus \$54,000, spread over 10 years. A patent is amortized over the shorter of its legal life and its useful life, which is 8 years.
+- \$30,000
+  > This expenses the defense costs and keeps amortizing only the original cost (\$240,000 ÷ 8). The legal costs of a successful patent defense are capitalized.
+- \$36,750
+  > This adds the defense costs but amortizes them over the full 8-year life (\$54,000 ÷ 8 = \$6,750). Only 6 years of the patent's useful life remain at January 1, Year 3.
+- [o] \$39,000
+  > The carrying amount at January 1, Year 3, is \$180,000 (\$240,000 less two years at \$30,000), and the \$54,000 of defense costs raises it to \$234,000, amortized over the remaining 6 years.
+
+Bear amortizes the patent over its 8-year useful life, the shorter of the useful and legal lives: \$30,000 a year for Years 1 and 2, leaving \$180,000. The successful defense costs are added to the patent, giving \$234,000, which is amortized over the 6 years that remain: \$234,000 ÷ 6 = \$39,000. Had the defense failed, Bear would have expensed the legal fees and written the patent off.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-00292">
+
+On January 1, Year 1, Bear Co. bought a patent for \$96,000. The patent had 15 years of legal life remaining, and Bear expected it to provide benefits for 8 years. Bear amortizes the patent on a straight-line basis with no residual value. On January 1, Year 4, Bear decided to replace the patented process sooner than planned and revised the patent's remaining useful life to 3 years. The patent's carrying amount is recoverable. What amount should Bear report as patent amortization expense for Year 4?
+
+- \$12,000
+  > This keeps the original amortization (\$96,000 ÷ 8). A revised useful life changes amortization from the date of the revision.
+- [o] \$20,000
+  > The carrying amount at January 1, Year 4, is \$60,000 (\$96,000 less three years at \$12,000), amortized over the 3 years that remain.
+- \$28,000
+  > This applies the revised 6-year total life from the start and catches up the difference in Year 4: \$16,000 for Year 4 plus \$12,000 for Years 1 to 3. A change in estimate is applied prospectively, with no catch-up.
+- \$32,000
+  > This spreads the original \$96,000 cost over the 3 remaining years, ignoring the \$36,000 already amortized. Only the remaining carrying amount is left to amortize.
+
+A change in useful life is a change in estimate, applied prospectively. Bear amortized \$12,000 a year for Years 1 through 3 over the 8-year useful life, the shorter of the useful and legal lives, leaving \$60,000. From Year 4, that amount is spread over the 3 remaining years: \$60,000 ÷ 3 = \$20,000. Earlier years are not restated.
+
+</MultipleChoice>
+
+### Residual Value {/* #residual-value */}
+
+The statement that intangibles usually have no residual value is more than a habit: ASC 350-30 requires it unless specific conditions are met. The residual value of a finite-lived intangible is assumed to be **zero** unless the asset is expected to have a useful life to another entity at the end of its useful life to the company **and** either a third party has **committed to buy** it at that time or its residual value can be determined from an **existing market** for the asset that is expected to still exist then. Management's own estimate of what it could sell the asset for is not enough. When a residual value is allowed, it is the expected fair value at the end of the useful life less any disposal costs, and it is deducted from cost before amortizing.
+
+Grizzly Inc. pays \$300,000 for a 10-year license to distribute a product line. It expects to use the license for 6 years, and a competitor has signed an agreement to buy the license from Grizzly for \$60,000 at the end of Year 6. Annual amortization is \$40,000 ((\$300,000 - \$60,000) ÷ 6). Without the competitor's commitment, and with no market for such licenses, the residual value would be zero, and amortization would be \$50,000 (\$300,000 ÷ 6), whatever Grizzly expected to sell the license for.
+
+<MultipleChoice id="MCQ-FAR-00293">
+
+On January 1, Year 2, Polar Co. paid \$360,000 for a 16-year license to manufacture a product, plus \$20,000 of legal fees to transfer the license to its name. Polar expects to use the license for 8 years and then sell it to another manufacturer for about \$60,000, by its own estimate. No buyer has committed to purchase the license, and licenses of this kind are not traded in any market. Polar amortizes the license on a straight-line basis. What amount should Polar report as amortization expense for Year 2?
+
+- \$23,750
+  > This amortizes over the 16-year term of the license. An intangible is amortized over the shorter of its legal or contractual life and its useful life to the company, here 8 years.
+- \$40,000
+  > This deducts Polar's \$60,000 estimate as a residual value. Residual value is assumed to be zero unless a third party has committed to buy the asset or an existing market gives its value, and neither is true here.
+- \$45,000
+  > This leaves the \$20,000 of legal fees out of the license's cost. The costs of acquiring the license and putting it in Polar's name are capitalized.
+- [o] \$47,500
+  > The \$380,000 cost, including the legal fees, amortized over the 8-year useful life with no residual value.
+
+The license costs \$360,000 + \$20,000 = \$380,000. It is amortized over the shorter of its 16-year contractual life and its 8-year useful life. Its residual value is zero, because no third party has committed to buy it and no market exists to measure its value; management's own estimate does not qualify. \$380,000 ÷ 8 = \$47,500.
+
+</MultipleChoice>
+
+## Impairment of Finite-Lived Intangibles {/* #impairment-of-finite-lived-intangibles */}
+
+Finite-lived intangibles follow the **same two-step test** as property, plant, and equipment (PP&E) under Accounting Standards Codification (ASC) 360. When a triggering event suggests the carrying amount may not be recoverable, compare the carrying amount with the **undiscounted** future cash flows. If the cash flows are lower, write the asset down to **fair value**.
+
+Grizzly Inc. holds a patent with a carrying amount of \$80,000. After a competitor's breakthrough, expected undiscounted future cash flows are \$60,000 and fair value is \$45,000. The patent fails the recoverability test (\$60,000 is less than \$80,000), so the loss is \$35,000 (\$80,000 - \$45,000):
+
+```journal
+Dr. Impairment loss[lo]               35,000
+    Cr. Accumulated amortization (patent)[ca]  35,000
+```
+
+The \$45,000 becomes the new cost basis and is amortized over the remaining useful life. Under U.S. GAAP, impairment losses on intangibles held for use are **never reversed**.
+
+<MultipleChoice id="MCQ-FAR-00294">
+
+On January 1, Year 1, Grizzly Inc. bought a patent for \$180,000. The patent had 15 years of legal life remaining, and Grizzly expected it to provide benefits for 10 years. Grizzly amortizes the patent on a straight-line basis with no residual value. At December 31, Year 3, a competitor's new product led Grizzly to test the patent for recoverability. It estimated undiscounted future cash flows from the patent of \$130,000 and a fair value of \$110,000. What amount, if any, should Grizzly report as an impairment loss on the patent in its Year 3 income statement?
+
+- [o] \$0
+  > After three years of amortization at \$18,000, the carrying amount is \$126,000. The undiscounted cash flows of \$130,000 exceed it, so the patent passes the recoverability test, and no loss is recognized.
+- \$16,000
+  > This writes the patent down to fair value (\$126,000 - \$110,000) without first applying the recoverability test. A loss is recognized only when the undiscounted cash flows are less than the carrying amount.
+- \$34,000
+  > This tests the carrying amount before Year 3 amortization (\$144,000), which the cash flows do not recover. The test applies to the carrying amount at December 31, Year 3, after the year's amortization.
+- \$70,000
+  > This compares fair value with the patent's original cost. The recoverability test and any loss use the carrying amount, cost less accumulated amortization.
+
+The patent is amortized over the shorter of its useful and legal lives, 10 years, at \$18,000 a year, so its carrying amount at December 31, Year 3, is \$126,000. Because the undiscounted future cash flows (\$130,000) exceed that amount, the carrying amount is recoverable, and Grizzly recognizes no impairment loss, even though fair value is lower. Grizzly continues to amortize the \$126,000 over the remaining 7 years.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-00295">
+
+On January 1, Year 1, Grizzly Inc. bought a patent for \$90,000 and began amortizing it on a straight-line basis over its 9-year useful life, which is shorter than its legal life. At December 31, Year 4, after recording Year 4 amortization, Grizzly tested the patent for recoverability because sales of the patented product had fallen. The patent's undiscounted future cash flows were \$45,000, its fair value was \$35,000, and its remaining useful life was still 5 years. By December 31, Year 5, its fair value had recovered to \$48,000. What amount should Grizzly report as the carrying amount of the patent in its December 31, Year 5, balance sheet?
+
+- \$25,000
+  > This keeps amortizing at the original \$10,000 a year. After the write-down, the \$35,000 new basis is amortized over the 5 remaining years, \$7,000 a year.
+- [o] \$28,000
+  > The patent is written down to its \$35,000 fair value at December 31, Year 4, and Year 5 amortization of \$7,000 (\$35,000 ÷ 5) leaves \$28,000.
+- \$36,000
+  > This writes the patent down to its \$45,000 of undiscounted cash flows and amortizes \$9,000 (\$45,000 ÷ 5) in Year 5. Those cash flows only decide whether the patent is impaired; the write-down is to fair value.
+- \$48,000
+  > This writes the patent back up to its recovered fair value. Under U.S. GAAP, an impairment loss on an intangible held for use is never reversed.
+
+At December 31, Year 4, the carrying amount is \$50,000 (\$90,000 less four years at \$10,000). The undiscounted cash flows of \$45,000 do not recover it, so Grizzly writes the patent down to its \$35,000 fair value, a \$15,000 loss. The \$35,000 becomes the new cost basis, amortized over the 5 remaining years at \$7,000 a year, and the later recovery in fair value is not recognized.
+
+</MultipleChoice>
+
+## Indefinite-Lived Intangibles and Goodwill {/* #indefinite-lived-intangibles-and-goodwill */}
+
+An intangible has an **indefinite** life when no legal, regulatory, contractual, competitive, or economic factor limits the period over which it will generate cash flows. Examples include a trademark the entity intends and is able to renew indefinitely and a broadcast license that can be renewed at little cost. Indefinite-lived intangibles are **not amortized**. Instead, they are tested for impairment **at least annually**, and more often if a triggering event occurs, by comparing carrying amount with fair value (after an optional qualitative assessment). Each period the entity also reassesses whether the life is still indefinite; if it has become finite, the entity tests the asset for impairment and then amortizes it over its remaining useful life. An impairment loss alone does not make the life finite: an impaired trademark is written down to fair value and keeps being tested, not amortized, unless something now limits its life.
+
+**Goodwill** arises only in a **business combination**, when the price paid exceeds the fair value of the identifiable net assets acquired:
+
+$$
+\text{Goodwill} = \text{Consideration transferred} - \text{Fair value of identifiable net assets}
+$$
+
+If Panda Industries pays \$2,000,000 for a business whose identifiable assets have a fair value of \$2,800,000 and whose liabilities have a fair value of \$1,200,000, the identifiable net assets are \$1,600,000 and goodwill is \$400,000.
+
+Goodwill is not amortized by public companies. It is tested for impairment at the reporting unit level at least annually, and any loss is limited to the goodwill balance and never reversed. Private companies may elect to amortize goodwill on a straight-line basis over 10 years or less. The details of goodwill and indefinite-lived intangible impairment testing are BAR topics; see [Indefinite-Lived Intangible Assets](../../bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets.md).
+
+<MultipleChoice id="MCQ-FAR-00296">
+
+Bear Co., a public business entity, reported each of the following assets at December 31, Year 1, without amortizing it. Which of them should Bear begin to amortize in Year 2?
+
+- Goodwill recognized when Bear acquired a business in Year 1
+  > A public business entity does not amortize goodwill. It tests goodwill for impairment at least annually; only private companies may elect to amortize it.
+- A broadcast license it can renew at little cost and intends to renew indefinitely
+  > No legal, regulatory, or economic factor limits the period over which the license will produce cash flows, so it remains indefinite-lived and is not amortized.
+- A trademark whose fair value fell below its carrying amount during Year 2
+  > A decline in fair value calls for an impairment loss, which writes the trademark down to fair value. It does not by itself limit the trademark's life, so the trademark is still not amortized.
+- [o] A trademark that a new competitor now limits to five more years of cash flows
+  > The annual reassessment shows that competition now limits the trademark's life, so it is finite-lived. Bear tests it for impairment and then amortizes it over the five years that remain.
+
+Indefinite-lived intangibles are not amortized, but each period the entity reassesses whether the life is still indefinite. Once a legal, regulatory, contractual, competitive, or economic factor limits the life, the asset is finite-lived: it is tested for impairment and then amortized prospectively over its remaining useful life.
+
+</MultipleChoice>
+
+## Purchased Software {/* #purchased-software */}
+
+Software that a company buys or licenses from a vendor to run its own business is **internal-use software** (ASC 350-40), an intangible asset. Its cost includes the purchase or license price and the external costs of getting the software ready for use, such as installation, configuration, coding, and testing. Training and data conversion are expensed as incurred, because they prepare the company's people and records, not the software. The capitalized cost is amortized on a straight-line basis over the software's estimated useful life, starting when the software is ready for its intended use, and it is tested for impairment like other long-lived assets.
+
+Polar Co. buys a perpetual license for warehouse software for \$60,000. It pays a consultant \$15,000 to configure and test the software, spends \$5,000 training employees, and spends \$3,000 converting old data. It capitalizes \$75,000 (\$60,000 + \$15,000) and expenses the \$8,000 of training and data conversion:
+
+```journal
+Dr. Software[a]                       75,000
+Dr. Training and data conversion expense[x]  8,000
+    Cr. Cash[a]                           83,000
+```
+
+Over a five-year useful life, annual amortization is \$15,000 (\$75,000 ÷ 5).
+
+Software a company **develops** itself, whether for internal use or for sale to customers, follows separate capitalization rules (ASC 350-40 and ASC 985-20) that are tested in BAR; see [Internally Developed Software](../../bar/technical-accounting-assets-and-revenue/internally-developed-software.md).
+
+<MultipleChoice id="MCQ-FAR-00297">
+
+On March 1, Year 2, Polar Co. bought a perpetual license for accounting software to use in its own business for \$90,000. It paid an outside consultant \$30,000 to install and configure the software and \$6,000 to test it, spent \$8,000 training employees, and spent \$4,000 converting data from its old system. The software was ready for its intended use on July 1, Year 2. Polar amortizes software on a straight-line basis over five years with no residual value. What amount should Polar report as the carrying amount of the software in its December 31, Year 2, balance sheet?
+
+- \$100,800
+  > This takes a full year of amortization (\$25,200). Amortization begins when the software is ready for its intended use, July 1, so Year 2 has six months.
+- \$105,000
+  > This starts amortization on March 1, when Polar bought the license. Amortization begins when the software is ready for use, so the four months of installation and testing are not included.
+- [o] \$113,400
+  > Polar capitalizes \$126,000 (\$90,000 + \$30,000 + \$6,000) and amortizes it for six months: \$126,000 ÷ 5 × 6/12 = \$12,600.
+- \$124,200
+  > This capitalizes the training and data conversion, for a cost of \$138,000 less \$13,800 of amortization. Training and data conversion are expensed as incurred, because they prepare Polar's people and records, not the software.
+
+The cost of purchased internal-use software is the license price plus the external costs of getting the software ready for use: \$90,000 + \$30,000 + \$6,000 = \$126,000. The \$8,000 of training and \$4,000 of data conversion are expensed. Amortization of \$25,200 a year starts July 1, so Year 2 bears \$12,600, and the carrying amount is \$113,400.
+
+</MultipleChoice>
+
+### Software Bought with Maintenance and Training {/* #software-bought-with-maintenance-and-training */}
+
+Vendors often sell a software license as a package with other elements, such as a year of maintenance (help desk support and fixes), training, or data conversion, all for one price. Only the license is internal-use software. ASC 350-40 requires the buyer to allocate the price among all the elements in proportion to their fair values, based on objective evidence such as the prices at which the vendor sells each element separately, not necessarily the separate prices the contract happens to list. The license's share is capitalized and amortized. Training and data conversion are expensed as incurred, and maintenance is expensed over the period it covers, so a year of maintenance paid in advance is a prepaid expense until then.
+
+Bear Co. pays \$96,000 for a license bundled with one year of maintenance and on-site training. The vendor sells the three separately for \$90,000, \$20,000, and \$10,000, a total of \$120,000, so each element is assigned 80% of its separate price (\$96,000 ÷ \$120,000). Bear capitalizes \$72,000 for the license, records the \$16,000 allocated to maintenance as a prepaid expense recognized over the year, and expenses the \$8,000 allocated to training when the training takes place.
+
+<MultipleChoice id="MCQ-FAR-00298">
+
+On January 1, Year 2, Grizzly Inc. paid a vendor \$110,000 for a perpetual license to use accounting software in its own business, bundled with one year of maintenance and a training course for its staff. The contract lists prices of \$100,000 for the license, \$5,000 for maintenance, and \$5,000 for training. The vendor sells the license, a year of maintenance, and the course separately for \$96,000, \$18,000, and \$6,000, respectively, and Grizzly uses those prices as their fair values. What amount should Grizzly capitalize as internal-use software?
+
+- [o] \$88,000
+  > The license's share of the price, based on relative fair values: \$110,000 × \$96,000 ÷ \$120,000.
+- \$96,000
+  > This records the license at its separate selling price. The \$110,000 Grizzly paid is allocated to the elements in proportion to their fair values, so the license gets 80% of what Grizzly actually paid.
+- \$100,000
+  > This uses the price the contract lists for the license. The allocation is based on objective evidence of each element's fair value, not on the prices a contract happens to state.
+- \$110,000
+  > This capitalizes the whole price. Maintenance and training are separate elements, so their shares, \$16,500 and \$5,500, are not part of the software's cost.
+
+The elements' fair values total \$120,000, so Grizzly allocates the \$110,000 price as follows: the license 80% (\$88,000), maintenance 15% (\$16,500), and training 5% (\$5,500). It capitalizes the license, records the maintenance as a prepaid expense recognized over the year, and expenses the training when it takes place.
+
+</MultipleChoice>
+
+## Cloud Computing Arrangements {/* #cloud-computing-arrangements */}
+
+Many companies no longer install software at all. They pay a vendor a subscription to use software hosted on the vendor's servers. The first question in a **cloud computing arrangement (CCA)** is whether the company has bought a software license or a service:
+
+- If the customer has the contractual right to take possession of the software at any time without significant penalty, **and** it is feasible for the customer to run the software on its own hardware (or a third party's), the arrangement includes a **software license**. The customer accounts for the license as purchased internal-use software, as above.
+- Otherwise, the arrangement is a **service contract**. The subscription fees are expensed as the service is received.
+
+Even in a service contract, the customer often pays significant **implementation costs** to configure and integrate the hosted software. Under ASU 2018-15, the customer applies the internal-use software stage model to those costs:
+
+| Stage | Treatment |
+|-------|-----------|
+| **Preliminary project stage** (evaluating alternatives, selecting a vendor) | Expense |
+| **Application development stage** (configuration, integration, testing) | **Capitalize** |
+| **Post-implementation and operation stage** (training, maintenance) | Expense |
+
+Capitalized implementation costs are **not** an intangible asset. They are presented in the same balance sheet line as prepaid hosting fees, amortized on a straight-line basis over the term of the hosting arrangement (including renewals the customer is reasonably certain to exercise), and the amortization is presented in the same income statement line as the hosting fees. Amortization begins when the hosted software, or a module of it, is ready for its intended use and runs to the end of that term. They are tested for impairment under the same long-lived asset model as purchased software.
+
+Kodiak Partners signs a three-year hosting arrangement that is a service contract. It spends \$6,000 evaluating vendors, \$36,000 configuring and testing the hosted software, and \$4,000 training staff. Kodiak expenses the \$10,000 of evaluation and training costs and capitalizes \$36,000:
+
+```journal
+Dr. Prepaid hosting implementation costs[a] 36,000
+    Cr. Cash[a]                                 36,000
+```
+
+Each year it amortizes \$12,000 (\$36,000 ÷ 3) to the same expense line as its hosting fees:
+
+```journal
+Dr. Hosting service expense[x]          12,000
+    Cr. Prepaid hosting implementation costs[a] 12,000
+```
+
+:::note[Coming change: ASU 2025-06]
+
+ASU 2025-06 removes the project stages from the internal-use software guidance, including for CCA implementation costs. Capitalization will start when management has authorized and committed to funding the project and it is probable that the project will be completed and the software will perform its intended function. ASU 2025-06 is eligible for testing starting January 1, 2028. Through December 31, 2027, the stage model above is the tested rule.
+
+:::
+
+<MultipleChoice id="MCQ-FAR-00299">
+
+On January 1, Year 2, Polar Co. signed a three-year agreement to use a vendor's hosted inventory software. The agreement is a service contract: Polar has no right to take possession of the software. Polar incurred the following costs related to the arrangement:
+
+| Cost | Amount |
+|---|---:|
+| Consultant's evaluation of competing vendors, before Polar chose this one | \$15,000 |
+| Configuring the hosted software and integrating it with Polar's systems | 60,000 |
+| Testing the configured software before go-live | 18,000 |
+| Training employees to use the software | 9,000 |
+| Monthly hosting fees for Year 2 | 36,000 |
+
+What amount should Polar capitalize as implementation costs of the arrangement?
+
+- [o] \$78,000
+  > The configuration and integration (\$60,000) and the testing (\$18,000) are application development stage costs, which are capitalized.
+- \$87,000
+  > This also capitalizes the \$9,000 of training. Training is a post-implementation cost and is expensed as incurred.
+- \$93,000
+  > This also capitalizes the \$15,000 evaluation of vendors. Evaluating alternatives and selecting a vendor are preliminary project stage activities, which are expensed.
+- \$114,000
+  > This also capitalizes the \$36,000 of hosting fees. Fees for the hosting service itself are expensed as the service is received; only implementation costs are capitalized.
+
+A cloud computing arrangement that is a service contract has no software asset, but its implementation costs follow the internal-use software stage model. Polar capitalizes the application development costs, \$60,000 + \$18,000 = \$78,000, as a prepaid asset presented with prepaid hosting fees, and amortizes them over the three-year hosting term, \$26,000 a year, in the same income statement line as the hosting fees.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-00300">
+
+On January 1, Year 2, Bear Co. signed a three-year hosting arrangement for a vendor's software that is a service contract. Bear may renew the arrangement for two more years and, because of its large investment in implementation, is reasonably certain to do so. Bear capitalized \$90,000 of implementation costs, and the hosted software was ready for its intended use on July 1, Year 2. What amount should Bear report as capitalized implementation costs in its December 31, Year 2, balance sheet?
+
+- \$60,000
+  > This takes a full year of amortization over the three-year noncancelable term (\$30,000). Amortization starts when the software is ready for use, and the term includes the renewal Bear is reasonably certain to exercise.
+- \$72,000
+  > This leaves out the renewal and amortizes over the 30 months from July 1, Year 2, to the end of the noncancelable term (\$18,000 for six months). The term includes renewals that Bear is reasonably certain to exercise.
+- [o] \$80,000
+  > With the renewal, the term runs through December 31, Year 6, so 54 months remain on July 1, Year 2. Six months of amortization is \$10,000 (\$90,000 × 6/54).
+- \$81,000
+  > This amortizes over five full years from July 1, Year 2 (\$9,000 for six months). The arrangement ends December 31, Year 6, so only 54 months remain when the software is ready for use.
+
+Capitalized implementation costs of a hosting arrangement that is a service contract are amortized on a straight-line basis over the term of the arrangement, including renewals the customer is reasonably certain to exercise, starting when the software is ready for its intended use. Bear's term ends December 31, Year 6, and amortization starts July 1, Year 2, so 54 months remain: \$90,000 × 6/54 = \$10,000, leaving \$80,000, presented with prepaid hosting fees.
+
+</MultipleChoice>
+
+### Cash Flows of a Hosting Arrangement {/* #cash-flows-of-a-hosting-arrangement */}
+
+The presentation rules for a hosting arrangement that is a service contract keep everything about it together, and the statement of cash flows follows the same pattern. The customer classifies cash paid for capitalized implementation costs **the same way as cash paid for the hosting fees**. The fees pay for a service, so both are **operating** cash flows, even though the implementation costs are capitalized as an asset. Purchased software is different: cash paid for a software license, an intangible asset, is an **investing** cash flow, like cash paid for equipment.
+
+In the example above, every payment Kodiak Partners makes is an operating cash outflow: the \$6,000 of vendor evaluation and \$4,000 of training it expensed, the \$36,000 of implementation costs it capitalized, and its hosting fees. Had Kodiak instead paid \$36,000 for a perpetual license to run the software on its own servers, that payment would have been an investing outflow.
+
+<MultipleChoice id="MCQ-FAR-00301">
+
+During Year 2, Polar Co. made the following payments:
+
+| Payment | Amount |
+|---|---:|
+| Perpetual license for inventory software installed on Polar's own servers | \$50,000 |
+| Fees for a hosted payroll system that is a service contract, including \$12,000 paid in December for January, Year 3 | 48,000 |
+| Implementation costs for the payroll system, capitalized | 60,000 |
+| Training employees to use the payroll system | 9,000 |
+
+What amount should Polar report as cash outflows for investing activities in its Year 2 statement of cash flows?
+
+- [o] \$50,000
+  > Only the software license. It is an intangible asset bought for use in the business, so the cash paid for it is an investing outflow.
+- \$62,000
+  > This adds the \$12,000 of hosting fees paid in advance. A prepayment for a service is an operating cash flow, even though it creates a prepaid asset at year-end.
+- \$110,000
+  > This adds the \$60,000 of capitalized implementation costs. Cash paid for implementation costs of a hosting arrangement is classified like the hosting fees, as an operating cash flow, even though the costs are capitalized.
+- \$158,000
+  > This treats every payment for the hosted payroll system, fees and implementation costs alike, as a purchase of software. The arrangement is a service contract, so its fees and implementation costs are operating cash flows.
+
+Purchased internal-use software is an intangible asset, and cash paid to acquire it is an investing outflow: \$50,000. The payroll system is a hosting arrangement that is a service contract. Its fees, including the prepayment, are operating outflows; so are the capitalized implementation costs, which follow the fees, and the training, which is expensed. Operating outflows for these items total \$48,000 + \$60,000 + \$9,000 = \$117,000.
+
+</MultipleChoice>
+
+## Franchises {/* #franchises */}
+
+When a franchisee pays an initial franchise fee, it records an **intangible asset** at the **present value** of the payments and amortizes it over the period of expected benefit, usually the franchise term.
+
+Bear Co. acquires a franchise from a national chain. The initial fee is \$50,000, payable \$10,000 at signing and \$10,000 at the end of each of the next four years. The appropriate discount rate is 8%:
+
+$$
+\text{PV of remaining payments} = \$10{,}000 \times 3.3121 = \$33{,}121
+$$
+
+$$
+\text{Franchise cost} = \$10{,}000 + \$33{,}121 = \$43{,}121
+$$
+
+```journal
+Dr. Franchise[a]                      43,121
+Dr. Discount on note payable[cl]       6,879
+    Cr. Cash[a]                           10,000
+    Cr. Note payable[l]                   40,000
+```
+
+Over a 20-year franchise term, annual amortization is \$2,156 (\$43,121 ÷ 20). The \$6,879 discount is recognized as interest expense over the four years of the note.
+
+<MultipleChoice id="MCQ-FAR-00302">
+
+On January 1, Year 1, Kodiak Corp. bought a 10-year franchise for an initial fee of \$60,000. It paid \$20,000 at signing and signed a non-interest-bearing note for the rest, payable in four annual installments of \$10,000 beginning December 31, Year 1. The appropriate interest rate is 8%. Kodiak also pays the franchisor a continuing fee of 3% of sales, which came to \$15,000 for Year 1. Present value factors at 8% for four periods are:
+
+| Factor | Value |
+|---|---:|
+| Present value of an ordinary annuity of \$1 | 3.312127 |
+| Present value of an annuity due of \$1 | 3.577097 |
+
+Kodiak amortizes the franchise on a straight-line basis over its term. What amount should Kodiak report for the franchise, net of accumulated amortization, in its December 31, Year 1, balance sheet?
+
+- \$29,809
+  > This records only the present value of the note (\$33,121) and amortizes it over 10 years: \$33,121 - \$3,312 = \$29,809. The \$20,000 paid at signing is part of the franchise's cost too.
+- [o] \$47,809
+  > The franchise costs \$53,121 (\$20,000 + \$10,000 × 3.312127), and a year of amortization over 10 years (\$5,312) leaves \$47,809.
+- \$50,194
+  > This uses the annuity due factor: \$20,000 + (\$10,000 × 3.577097) = \$55,771, less \$5,577 of amortization. The first installment is due at the end of the first year, December 31, Year 1, so the installments are an ordinary annuity.
+- \$54,000
+  > This records the franchise at the \$60,000 total of the payments. A non-interest-bearing note is recorded at its present value; the \$6,879 difference is interest, recognized over the four years of the note.
+
+The initial franchise fee is capitalized at the present value of the payments: \$20,000 + \$10,000 × 3.312127 = \$53,121. Amortization over the 10-year term is \$5,312 a year, so the net franchise is \$47,809 at the end of Year 1. The continuing fee is an expense as sales occur, and the note's discount becomes interest expense, not part of the franchise's amortization.
+
+</MultipleChoice>
+
+## Costs That Are Always Expensed {/* #costs-that-are-always-expensed */}
+
+Two categories of cost look like they create long-term benefits but are expensed as incurred.
+
+**Start-up and organization costs** (ASC 720), such as the costs of opening a new facility or forming a new entity, are expensed as incurred for financial reporting, even though tax law allows part of them to be amortized.
+
+**Research and development costs** (ASC 730) are expensed as incurred, including salaries, materials, contract research performed by others, and a reasonable allocation of indirect costs. Equipment and facilities bought for R&D are capitalized only if they have an **alternative future use**; the depreciation on them is then R&D expense. Items with no alternative future use are expensed when acquired. Intangible R&D acquired in a business combination is the main exception: it is recognized at fair value as an indefinite-lived intangible until the project is completed or abandoned. R&D is covered in depth in BAR; see [Research and Development Costs](../../bar/technical-accounting-assets-and-revenue/research-and-development-costs.md).
+
+<MultipleChoice id="MCQ-FAR-00303">
+
+In Year 2, Kodiak Corp. prepared to open a new distribution center, which began operating on January 2, Year 3. Before the opening, Kodiak incurred the following costs:
+
+| Cost | Amount |
+|---|---:|
+| Conveyor equipment for the center | \$300,000 |
+| Training the center's new employees | 40,000 |
+| Rent on the building for the months before the opening | 25,000 |
+
+On its tax return, Kodiak will amortize the training and rent over 15 years as start-up costs. Ignore depreciation. What amount should Kodiak report as expense in Year 2 for these costs?
+
+- \$0
+  > This defers the start-up costs as an asset, as the tax return does. For financial reporting, start-up costs are expensed as incurred.
+- \$25,000
+  > This capitalizes the training as a cost of getting the center ready. Training prepares people, not an asset, and it is a start-up cost, expensed as incurred.
+- [o] \$65,000
+  > The training (\$40,000) and the rent before the opening (\$25,000) are start-up costs, expensed as incurred. The equipment is capitalized.
+- \$365,000
+  > This treats the equipment as a start-up cost. The cost of buying long-lived assets is capitalized as property, plant, and equipment, even when the assets are bought for a new facility.
+
+Start-up costs, such as training new employees and paying rent before a new facility opens, are expensed as incurred under ASC 720, even though tax law lets them be amortized. The equipment is not a start-up cost: Kodiak capitalizes it as property, plant, and equipment at \$300,000 and depreciates it once it is placed in service.
+
+</MultipleChoice>
+
+### Advertising Costs {/* #advertising-costs */}
+
+Advertising builds brands and customer lists, but those are internally developed intangibles, so advertising does not create an intangible asset. Apart from a narrow exception for some direct-response advertising, ASC 720-35 leaves only one question: **when** it is expensed. The answer depends on the kind of cost.
+
+The costs of **producing** advertising, such as filming a television commercial or designing a print campaign, are expensed either **as incurred** or **the first time the advertising takes place**. The company chooses one of the two policies and applies it consistently to similar advertising. Under either policy, the costs are not spread over the months the advertising runs or the years it is expected to raise sales. The costs of **communicating** advertising, such as television airtime or magazine space, are expensed when the advertising runs, not when they are paid, so airtime paid for in advance is prepaid advertising, an asset, until it is used.
+
+Polar Co. expenses production costs the first time the advertising takes place. In November, Year 1, it pays \$45,000 to produce a commercial and \$60,000 for airtime: \$20,000 for December, Year 1, and \$40,000 for January and February, Year 2. The commercial first airs in December. Polar's Year 1 advertising expense is \$65,000: the \$45,000 of production costs, because the commercial first ran in December, and the \$20,000 of airtime used. The \$40,000 of airtime for January and February is prepaid advertising at December 31, Year 1.
+
+<MultipleChoice id="MCQ-FAR-00304">
+
+Kodiak Corp. expenses advertising production costs the first time the advertising takes place. In November, Year 1, it paid \$36,000 to produce a series of print advertisements, which first appeared in magazines on February 1, Year 2, and will run for 12 months. Kodiak expects the campaign to increase its sales for three years. What amount of the production costs should Kodiak report as expense in Year 2?
+
+- \$0
+  > This expenses the production costs in Year 1, when they were paid. That is the other permitted policy; Kodiak expenses them when the advertising first runs, which is in Year 2.
+- \$12,000
+  > This amortizes the costs over the three years the campaign is expected to raise sales, as if they created an intangible asset. Advertising is expensed, either as incurred or the first time it runs.
+- \$33,000
+  > This spreads the costs over the 12 months the advertisements run, 11 of which fall in Year 2. Production costs are not spread over the run; under Kodiak's policy, all of them are expensed when the advertising first appears.
+- [o] \$36,000
+  > Under Kodiak's policy, all of the production costs are expensed when the advertising first takes place, February 1, Year 2.
+
+Production costs of advertising are expensed either as incurred or the first time the advertising takes place. Kodiak chose the second policy, so it carries the \$36,000 as a prepaid asset at December 31, Year 1, and expenses all of it on February 1, Year 2, when the advertisements first appear. The expected three-year benefit does not matter, because advertising does not create an intangible asset.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-00305">
+
+Grizzly Inc. expenses advertising production costs as incurred. During Year 1, it made each of the following payments. Which of them should Grizzly report as an asset at December 31, Year 1?
+
+- [o] Airtime paid in December for commercials scheduled to air in January
+  > The costs of communicating advertising are expensed when the advertising runs. Until the commercials air in January, the payment is prepaid advertising.
+- Production of a commercial completed in December that will first air in March
+  > Grizzly expenses production costs as incurred, so this cost is expensed in Year 1 even though the commercial has not aired. Only under the other policy would it be deferred until March.
+- A December campaign expected to win customers for the next three years
+  > Advertising is expensed even when it is expected to bring in customers for years. The customer relationships it builds are internally developed intangibles, which are not capitalized.
+- Magazine space for an advertisement that ran in the December issue
+  > The advertisement has run, so the cost of the space has been used and is expensed in Year 1.
+
+Advertising does not create an intangible asset; ASC 720-35 decides only when it is expensed. Production costs are expensed as incurred or the first time the advertising takes place, as the company's policy dictates, and Grizzly's policy is as incurred. Communication costs, such as airtime and magazine space, are expensed when the advertising runs. So the only asset at December 31, Year 1, is the airtime for January's commercials, reported as prepaid advertising.
+
+</MultipleChoice>
+
+## Crypto Assets {/* #crypto-assets */}
+
+A **crypto asset** (such as bitcoin or ether) is a digital asset recorded on a blockchain. Because it is not cash, a financial instrument, or tangible property, it is an **intangible asset**. Under ASC 350-60, added by ASU 2023-08 and eligible for testing since January 1, 2025, a crypto asset is measured at **fair value**, with changes recognized in **net income**, when it meets **all** of the following conditions:
+
+1. It meets the definition of an intangible asset.
+2. It does **not** give the holder enforceable rights to underlying goods, services, or other assets.
+3. It is created or resides on a distributed ledger based on blockchain or similar technology.
+4. It is secured through cryptography.
+5. It is fungible.
+6. It is **not** created or issued by the reporting entity or its related parties.
+
+Bear Co. holds 5 bitcoin purchased at \$30,000 each. At year-end, the fair value is \$35,000 per bitcoin, an unrealized gain of \$25,000 (5 × \$5,000):
+
+```journal
+Dec 31
+Dr. Crypto assets[a] 25,000
+    Cr. Unrealized gain on crypto assets[g] 25,000
+```
+
+Crypto assets measured at fair value are presented separately from other intangibles on the balance sheet, and their remeasurement gains and losses are presented separately from changes in other intangibles in the income statement. A crypto asset that does **not** meet all six conditions, such as a non-fungible token (NFT), follows the general intangible asset guidance: it is carried at cost less impairment.
+
+<MultipleChoice id="MCQ-FAR-00306">
+
+At December 31, Year 2, Bear Co. holds each of the following digital assets. Which of them should Bear measure at fair value, with changes in fair value recognized in net income?
+
+- A non-fungible token that represents a piece of digital art
+  > An NFT is unique, so it fails the condition that the asset be fungible. It follows the general intangible asset guidance and is carried at cost less impairment.
+- Tokens created and issued by one of Bear's related parties
+  > A crypto asset created or issued by the reporting entity or its related parties is outside the fair value guidance.
+- Tokens that each entitle the holder to redeem one ounce of gold
+  > A token that gives its holder an enforceable right to underlying goods or other assets fails the second condition, so it is outside the fair value guidance.
+- [o] Bitcoin bought on a crypto exchange as an investment
+  > Bitcoin meets all six conditions: it is an intangible asset, gives no claim on underlying assets, resides on a blockchain, is secured through cryptography, is fungible, and was not created by Bear or its related parties.
+
+ASC 350-60 measures a crypto asset at fair value through net income only when it meets all six conditions: it is an intangible asset; it gives no enforceable rights to underlying goods, services, or other assets; it resides on a blockchain or similar distributed ledger; it is secured through cryptography; it is fungible; and it was not created or issued by the entity or its related parties. A holding that fails any condition follows the general intangible asset guidance and is carried at cost less impairment.
+
+</MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Category                                    | Amortization                   | Impairment Test                            |
+| ------------------------------------------- | ------------------------------ | ------------------------------------------ |
+| Finite-lived intangible                     | Shorter of legal and economic life, usually straight-line | Two-step test (same as PP&E); no reversal |
+| Indefinite-lived intangible (other than goodwill) | None                     | Compare carrying amount with fair value at least annually |
+| Goodwill                                    | None (private company alternative: 10 years or less) | At least annually at the reporting unit level (BAR) |
+| Purchased internal-use software             | Straight-line over useful life | Same as PP&E                               |
+| CCA implementation costs (service contract) | Straight-line over the hosting term, with hosting expense | Same as PP&E                   |
+| R&D and start-up costs                      | Not applicable (expensed as incurred) | Not applicable                      |
+| Crypto assets (qualifying)                  | None (fair value through net income) | Not applicable (remeasured each period) |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice id="MCQ-FAR-00307">
+
+On April 1, Year 2, Panda Industries bought a patent from its inventor for \$100,000 and paid \$8,000 of legal and registration fees to transfer it to Panda's name. The patent had 12 years of legal life remaining, and Panda expected it to provide benefits for 9 years. Panda amortizes patents on a straight-line basis from the date it acquires them, with no residual value. What amount should Panda report as the patent, net of accumulated amortization, in its December 31, Year 2, balance sheet?
+
+- \$96,000
+  > This takes a full year of amortization (\$12,000). Panda owned the patent for only nine months of Year 2.
+- [o] \$99,000
+  > The \$108,000 cost, including the fees, less nine months of amortization over the 9-year useful life (\$108,000 ÷ 9 × 9/12 = \$9,000).
+- \$101,250
+  > This amortizes over the 12-year legal life (\$9,000 a year, or \$6,750 for nine months). A patent is amortized over the shorter of its legal life and its useful life, here 9 years.
+- \$102,000
+  > This takes half a year of amortization, as a tax depreciation convention would. Panda amortizes from the date it acquired the patent, so Year 2 has nine months.
+
+The patent's cost includes the legal and registration fees to transfer it: \$100,000 + \$8,000 = \$108,000. It is amortized over the shorter of its 12-year legal life and its 9-year useful life: \$108,000 ÷ 9 = \$12,000 a year. April 1 to December 31 is nine months, so Year 2 amortization is \$9,000, and the net patent is \$108,000 - \$9,000 = \$99,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-00308">
+
+Bear Co. bought a trademark for \$120,000 several years ago and has not amortized it, because Bear intended and was able to renew its registration indefinitely. The trademark has never been impaired. On January 1, Year 3, Bear decided to phase out the product line sold under the trademark and to stop using the trademark at the end of Year 10, eight years later. The registration has 10 years left before its next renewal. An impairment test on January 1, Year 3, showed the trademark's fair value to be \$140,000. Bear amortizes finite-lived intangibles on a straight-line basis with no residual value. What amount should Bear report as amortization expense for the trademark in Year 3?
+
+- \$0
+  > This keeps treating the trademark as indefinite-lived. Once a factor limits its life, here Bear's plan to stop using it, the trademark is finite-lived and is amortized.
+- \$12,000
+  > This amortizes over the 10 years left on the registration. Bear will use the trademark for only 8 years, and an intangible is amortized over the shorter of its legal life and its useful life.
+- [o] \$15,000
+  > The \$120,000 carrying amount, which is not impaired, amortized over the 8 years Bear will use the trademark.
+- \$17,500
+  > This writes the trademark up to its \$140,000 fair value before amortizing it. An impairment test can only reduce the carrying amount; a fair value above it is ignored.
+
+When an indefinite-lived intangible's life becomes finite, the entity tests it for impairment and then amortizes it prospectively over its remaining useful life. The fair value of \$140,000 exceeds the \$120,000 carrying amount, so there is no impairment loss and the trademark stays at \$120,000. Its remaining useful life is 8 years, shorter than the 10 years left on the registration: \$120,000 ÷ 8 = \$15,000 a year.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-00309">
+
+Polar Co. bought a license for software to use in its own business for \$100,000, paid a consultant \$20,000 to install and test it, and spent \$5,000 training employees to use it. The software was ready for its intended use on January 1, Year 1, and Polar amortizes it on a straight-line basis over five years with no residual value. At December 31, Year 2, after recording Year 2 amortization, a decline in the software's usefulness led Polar to test it for recoverability. Polar estimated undiscounted future cash flows from the software of \$65,000 and a fair value of \$50,000. What amount should Polar report as an impairment loss on the software in its Year 2 income statement?
+
+- \$7,000
+  > This writes the software down to its undiscounted cash flows (\$72,000 - \$65,000). The undiscounted cash flows only decide whether the asset is impaired; the loss is measured against fair value.
+- \$15,000
+  > This is the difference between the undiscounted cash flows and fair value. The loss is the excess of the carrying amount over fair value.
+- [o] \$22,000
+  > The carrying amount of \$72,000 (\$120,000 less two years at \$24,000) is not recoverable from \$65,000 of undiscounted cash flows, so it is written down to the \$50,000 fair value.
+- \$25,000
+  > This capitalizes the \$5,000 of training, for a cost of \$125,000 and a carrying amount of \$75,000. Training is expensed as incurred, because it prepares Polar's people, not the software.
+
+The software's cost is the license plus the external costs of getting it ready for use: \$100,000 + \$20,000 = \$120,000; the training is expensed. Amortization is \$24,000 a year, so the carrying amount at December 31, Year 2, is \$72,000. Purchased software is tested for impairment like other long-lived assets. The undiscounted cash flows of \$65,000 are less than \$72,000, so the software is impaired, and the loss is \$72,000 - \$50,000 = \$22,000. The \$50,000 becomes the new cost basis, amortized over the remaining three years.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-00310">
+
+Grizzly Inc. signed a three-year contract to use a vendor's hosted project management software for \$40,000 a year. The contract lets Grizzly take possession of the software at any time without significant penalty, and Grizzly could run it on its own servers or have another company host it. How should Grizzly account for the arrangement?
+
+- As a service contract, with the fees expensed over the term
+  > An arrangement is a service contract only when the customer cannot take possession of the software without significant penalty or cannot feasibly run it elsewhere. Grizzly meets both conditions for a license.
+- [o] As a software license, accounted for as internal-use software
+  > Grizzly can take possession of the software without significant penalty and can feasibly run it on its own or another company's hardware, so the arrangement includes a software license.
+- As a lease, with a right-of-use asset and a lease liability
+  > Licenses of internal-use software are intangible assets and are outside the lease standard. Grizzly accounts for the license as purchased internal-use software.
+- As a service contract, with the fees capitalized as a prepaid asset
+  > This is a license, not a service contract. Even in a service contract, the hosting fees are expensed as the service is received; only implementation costs are capitalized.
+
+A cloud computing arrangement includes a software license when the customer has the contractual right to take possession of the software at any time without significant penalty and it is feasible for the customer to run the software on its own hardware or a third party's. Grizzly's contract meets both conditions, so Grizzly accounts for the license as purchased internal-use software, an intangible asset amortized over its useful life. Had either condition failed, the arrangement would be a service contract, with the fees expensed as the service is received.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-00311">
+
+On January 1, Year 1, Kodiak Corp. paid \$40,000 in cash for a 10-year franchise to operate a restaurant under a national brand, and it amortizes the franchise on a straight-line basis over its term, starting January 1, Year 1. Before the restaurant opened on February 1, Year 1, Kodiak spent \$12,000 training its staff. Kodiak also pays the franchisor a continuing fee of 4% of sales, and its Year 1 sales were \$500,000. What total amount should Kodiak report as expense for these items in Year 1?
+
+- \$18,000
+  > This adds the \$20,000 continuing fee to the cost of the franchise and amortizes it with the initial fee (\$60,000 ÷ 10 + \$12,000). The continuing fee pays for the current year's rights and is expensed as the sales occur.
+- \$25,200
+  > This capitalizes the training as part of the franchise (\$52,000 ÷ 10 + \$20,000). Training before the opening is a start-up cost, expensed as incurred.
+- \$32,000
+  > This leaves out amortization of the franchise. A franchise with a 10-year term is a finite-lived intangible, amortized over its term.
+- [o] \$36,000
+  > Amortization of \$4,000 (\$40,000 ÷ 10), the \$12,000 of training, and the \$20,000 continuing fee (4% × \$500,000).
+
+The initial franchise fee is capitalized and amortized over the 10-year term: \$40,000 ÷ 10 = \$4,000. The training before the opening is a start-up cost, expensed as incurred under ASC 720. The continuing fee, 4% × \$500,000 = \$20,000, is an expense as the sales occur. Total expense: \$4,000 + \$12,000 + \$20,000 = \$36,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-FAR-00312">
+
+On March 1, Year 2, Bear Co. bought 20 units of a crypto asset that meets all the conditions for measurement at fair value, paying \$1,000 a unit. On November 15, Year 2, Bear sold 5 units for \$1,100 a unit. The fair value was \$1,300 a unit at December 31, Year 2, and \$1,250 a unit when Bear issued its financial statements in February, Year 3. What total gain on crypto assets should Bear report in its Year 2 income statement?
+
+- \$500
+  > This carries the crypto asset at cost and recognizes only the gain on the units sold (5 × \$100). A crypto asset that meets all six conditions is remeasured to fair value through net income.
+- \$4,500
+  > This remeasures the 15 units still held (15 × \$300) but leaves out the \$500 gain on the 5 units sold in November.
+- [o] \$5,000
+  > The \$500 gain on the units sold plus the \$4,500 gain from remeasuring the 15 units held at year-end.
+- \$6,000
+  > This remeasures all 20 units to the year-end fair value (20 × \$300). Bear sold 5 units in November for \$1,100 each, so their gain is only \$100 a unit.
+
+Qualifying crypto assets are measured at fair value, with changes in fair value recognized in net income. The 5 units sold produce a gain of 5 × (\$1,100 - \$1,000) = \$500. The 15 units held at year-end are remeasured to \$1,300, a gain of 15 × \$300 = \$4,500. Bear's Year 2 gain is \$500 + \$4,500 = \$5,000. The decline to \$1,250 after year-end is a Year 3 change and does not affect Year 2.
+
+</MultipleChoice>

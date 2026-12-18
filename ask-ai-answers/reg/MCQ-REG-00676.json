@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00676",
+  "hash": "0b37ec4ef8d2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00676.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,600: half of the client meals ($1,500), half of the travel meals ($600), and all of the holiday party ($2,500). The basketball tickets and the on-premises lunches are $0.\n\n**$4,600.** This is the answer: $1,500 + $600 + $2,500. Client meals and meals while traveling on business are 50% deductible, and a holiday party for all employees is 100% deductible.\n\n**$5,000.** This deducts half of the basketball tickets, $400, as if they were meals: $4,600 + $400. Tickets to a sporting event are entertainment, which is not deductible at all, even with a clear business purpose.\n\n**$5,100.** This deducts half of the on-premises lunches, $500, under the rule through 2025: $4,600 + $500. Starting in 2026, meals an employer provides on its premises for its own convenience are not deductible.\n\n**$7,700.** This deducts every meal in full and leaves out only the tickets: $3,000 + $1,200 + $2,500 + $1,000. Client and travel meals stay at 50%, and the on-premises lunches are now $0.\n\nThe question's statement that every item had a clear business purpose, was documented, and was not lavish clears the general requirements, so the answer turns only on the percentage for each kind of meal.",
+      "followups": [
+        "Can Bear Co.'s employees still exclude the on-premises lunches?",
+        "What if Jamie was not present at the client meals?",
+        "Are meals sold to customers also disallowed from 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00676.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the deductible percentage for each kind of business meal and for entertainment.\n\nA business meal is deductible only when it has a clear business purpose, is not lavish, and the owner or an employee is present. Even then, the percentage depends on the kind of meal:\n\n| Jamie's item | Rule | Deducted |\n|---|---|---:|\n| Meals with clients, $3,000 | 50% | $1,500 |\n| Meals while traveling on business, $1,200 | 50% | 600 |\n| Holiday party for all employees, $2,500 | 100% | 2,500 |\n| Basketball tickets for clients, $800 | Entertainment: 0% | 0 |\n| On-premises lunches for the employer's convenience, $1,000 | 0% starting in 2026 | 0 |\n| Total | | $4,600 |\n\nTwo rules catch candidates. Entertainment, such as sporting events, golf, or concerts, is never deductible, however clear the business purpose. And starting in 2026, meals an employer provides for its own convenience or through an on-site eating facility are no longer deductible at all, even though employees may still exclude them from income. See [Business Meals and Entertainment](/reg/taxation-of-entities/sole-proprietorship#business-meals-and-entertainment).",
+      "followups": [
+        "Is a golf outing with a client deductible?",
+        "Are personal meals ever deductible on Schedule C?",
+        "How much of business travel lodging is deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00676.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Client meals.** 50%: 50% × $3,000 = $1,500.\n2. **Travel meals.** 50%: 50% × $1,200 = $600.\n3. **Holiday party for all employees.** 100%: $2,500.\n4. **Basketball tickets.** Entertainment: $0.\n5. **On-premises lunches for Bear Co.'s convenience.** Not deductible starting in 2026: $0.\n6. **Total.** $1,500 + $600 + $2,500 = $4,600.\n\nOn the exam, sort each item into 100%, 50%, or 0% before you multiply. The year matters: on-premises meals for the employer's convenience moved to 0% in 2026.",
+      "followups": [
+        "What if Jamie took clients to a concert instead?",
+        "What would a 2025 question have allowed for the lunches?",
+        "What if the client meals were lavish?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00676.mcq-explain-choices": 1,
+    "MCQ-REG-00676.mcq-concept": 1,
+    "MCQ-REG-00676.mcq-steps": 1
+  }
+}

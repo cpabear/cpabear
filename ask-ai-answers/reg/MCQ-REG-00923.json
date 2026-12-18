@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00923",
+  "hash": "639648fedfb6",
+  "answers": [
+    {
+      "id": "MCQ-REG-00923.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $460,000. The 6-year period applies only when the omission is more than 25% of the gross income stated in the return, and for a business that base is gross receipts before cost of goods sold, plus any other income.\n\n**$60,000.** This takes 25% of taxable income: $1,800,000 + $40,000 - $1,200,000 - $400,000 = $240,000, and 25% of that is $60,000. The test uses gross income stated in the return, before any deductions, so neither cost of goods sold nor operating expenses come out.\n\n**$160,000.** This uses the usual meaning of gross income for a seller of goods: sales less cost of sales, $600,000, plus $40,000 of interest, or $640,000. For this test, a trade or business uses gross receipts, before subtracting cost of goods sold. The larger base means more must be left out before the 6-year period applies.\n\n**$450,000.** This takes 25% of sales alone. The base is all the gross income stated in the return, so the $40,000 of interest income belongs in it too.\n\n**$460,000.** This is the answer. Stated gross income is $1,800,000 + $40,000 = $1,840,000, and 25% of it is $460,000. An omission of exactly $460,000 is 25%, which is not more than 25%, so the general 3-year period still applies. Any larger omission brings in the 6-year period.\n\n| Base used | Amount | 25% of base |\n|---|---:|---:|\n| Taxable income | $240,000 | $60,000 |\n| Gross profit plus interest | $640,000 | $160,000 |\n| Sales only | $1,800,000 | $450,000 |\n| Gross receipts plus interest | $1,840,000 | $460,000 |",
+      "followups": [
+        "What if Grizzly disclosed the omitted sales on the return?",
+        "Does the 6-year period cover the whole return?",
+        "What if the omission were fraudulent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00923.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to measure an omission of gross income for the 6-year assessment period.\n\nThe idea: the IRS normally has 3 years to assess more tax, but it gets 6 when a return leaves out a large share of income. Whether the share is large depends on what it is compared with, and the Code picks a generous base for a business.\n\nThe rule: the 6-year period applies when a return omits more than 25% of the gross income stated in the return. For a trade or business, gross income here means gross receipts, the amounts received from selling goods or services, before subtracting cost of goods sold. That is larger than the usual meaning of gross income for a seller of goods, sales less cost of sales, so a business must leave out more before the 6-year period applies. An item disclosed on the return in a way adequate to tell the IRS its nature and amount does not count as omitted.\n\nApplied to Grizzly: its stated gross income is $1,800,000 of sales plus $40,000 of interest, or $1,840,000. Cost of goods sold and operating expenses are ignored. Twenty-five percent of $1,840,000 is $460,000, and the test is \"more than\" 25%, so Grizzly could leave off up to $460,000 of sales and the IRS would still have only 3 years.\n\nThe chapter's section on [Measuring an Omission of Gross Income](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#measuring-an-omission-of-gross-income) works a similar example.",
+      "followups": [
+        "Why does the test use gross receipts for a business?",
+        "How long does the IRS have if no return is filed?",
+        "Does disclosure keep the 3-year period for an omitted item?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00923.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the base.** For a business, the 25% test uses the gross income stated in the return, measured as gross receipts before cost of goods sold, plus other income.\n2. **Add the stated gross income.** Sales of $1,800,000 + interest of $40,000 = $1,840,000.\n3. **Ignore the deductions.** Cost of goods sold of $1,200,000 and operating expenses of $400,000 do not reduce the base.\n4. **Take 25%.** 25% × $1,840,000 = $460,000.\n5. **Apply \"more than.\"** The 6-year period applies only to an omission of more than 25%, so an omission of exactly $460,000 still leaves the 3-year period.\n\nThe answer is $460,000. On the exam, write down the base before you compute: gross receipts plus other income, with nothing subtracted.",
+      "followups": [
+        "What if Grizzly had omitted $470,000 of sales?",
+        "Would omitted interest income count toward the 25%?",
+        "When would a 6-year period end for Grizzly's 2026 return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00923.mcq-explain-choices": 1,
+    "MCQ-REG-00923.mcq-concept": 1,
+    "MCQ-REG-00923.mcq-steps": 1
+  }
+}

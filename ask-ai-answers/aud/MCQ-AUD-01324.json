@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01324",
+  "hash": "469e26ca5afa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01324.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The misstatement that could result could not be material.\" A material weakness needs a reasonable possibility of a **material** misstatement, and severity depends on both likelihood and magnitude. Here the likelihood is there, but the magnitude is not.\n\n**The misstatement that could result could not be material.** This is the answer. Magnitude depends on the amounts exposed to the deficiency. Payments from the fund total $18,000 for the year, so even if every one of them were improper, the misstatement would be far below the $250,000 materiality.\n\n**The auditor's tests found no misstatement.** Severity depends on what could happen, not on whether a misstatement occurred. A material weakness can exist even when the auditor's tests find nothing, so clean results do not support the conclusion.\n\n**Petty cash is not susceptible to loss or fraud.** The opposite is true. Cash is highly susceptible to loss and fraud, which raises the likelihood of a misstatement. That is part of why the auditor judged a misstatement more than remotely possible.\n\n**More than remotely possible but not probable.** This reads \"reasonable possibility\" as \"probable.\" A reasonable possibility means more than remote. If a material misstatement were more than remotely possible, the deficiency would be a material weakness whether or not it was probable.\n\n| Factor | Kodiak's petty cash |\n|---|---|\n| Likelihood | More than remote: one person handles everything, and cash is susceptible to fraud |\n| Magnitude | At most $18,000 for the year, against $250,000 materiality |\n| Result | Not a material weakness; the auditor then judges whether it merits the attention of those charged with governance |",
+      "followups": [
+        "What would make this a significant deficiency instead?",
+        "How do compensating controls affect the classification?",
+        "Must this deficiency be communicated to management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01324.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two factors that drive the classification of a control deficiency: likelihood and magnitude.\n\nThe idea: a deficiency is serious only if it could lead to a misstatement that matters. A control gap that is easy to exploit but can only affect small amounts is a nuisance, not a threat to the financial statements as a whole.\n\nThe rule: a material weakness is a deficiency, or combination of deficiencies, such that there is a reasonable possibility that a material misstatement of the financial statements will not be prevented, or detected and corrected, on a timely basis. \"Reasonable possibility\" means more than remote. The auditor considers both the likelihood that the deficiency could lead to a misstatement and the magnitude of the misstatement that could result, and severity depends on what could happen, not on whether a misstatement actually occurred.\n\nApplied here: the office manager keeps, approves, and reconciles the petty cash fund alone, so a misstatement is more than remotely possible. But only $18,000 passes through the fund in a year, and materiality is $250,000. No misstatement this deficiency could cause would be material, so it cannot be a material weakness. It is still a deficiency, and the auditor judges whether it merits the attention of those charged with governance (a significant deficiency) or only management's.\n\nSee [Internal Control Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#internal-control-deficiencies).",
+      "followups": [
+        "What is the definition of a significant deficiency?",
+        "Can several small deficiencies add up to a material weakness?",
+        "How is a deficiency in internal control defined?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01324.mcq-explain-choices": 1,
+    "MCQ-AUD-01324.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00428",
+  "hash": "39f45c805039",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00428.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 10.24%. Expected inflation is (130.0 - 125.0) ÷ 125.0 = 4%, and under the exact Fisher relationship, 1 + nominal rate = 1.06 × 1.04 = 1.1024, so the nominal rate is 10.24%.\n\n**1.92%.** This divides instead of multiplying: 1.06 ÷ 1.04 - 1 = 1.92%. Dividing removes inflation from a nominal rate to find a real rate, as in the chapter's Bear Co. bond example. Here the real rate is known and the nominal rate is needed, so the two factors are multiplied.\n\n**10.00%.** This adds the 6% real rate and 4% inflation, the approximate version of the Fisher equation. The question asks for the exact version, which also includes the cross term, 6% × 4% = 0.24%.\n\n**10.08%.** This measures inflation from the ending index: 5.0 ÷ 130.0 = 3.85%, and 1.06 × 1.0385 - 1 = 10.08%. A percentage change is measured from the starting value, so inflation is 5.0 ÷ 125.0 = 4%.\n\n**10.24%.** This is the answer: 1.06 × 1.04 - 1 = 10.24%. The approximation of 10% understates it a little.\n\nKodiak's 7% borrowing rate is there to distract. What it costs Kodiak to borrow does not change the nominal return needed to deliver a 6% real return.",
+      "followups": [
+        "How do I find the real rate from a nominal rate?",
+        "Why does the exact version add the cross term?",
+        "When is the approximate Fisher equation good enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00428.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the Fisher relationship between nominal and real rates of return.\n\nThe idea: a nominal return counts dollars, and a real return counts purchasing power. If prices rise 4% this year, an investment has to grow 4% just to buy what it bought before, and more than that to leave Kodiak better off.\n\nThe rules:\n\n- Inflation from a price index is the change divided by the starting level: (130.0 - 125.0) ÷ 125.0 = 4%.\n- **Approximate Fisher equation:** real rate ≈ nominal rate - inflation rate, so nominal ≈ real + inflation.\n- **Exact Fisher relationship:** (1 + nominal rate) = (1 + real rate) × (1 + inflation rate).\n\nApplied to Kodiak: 1.06 × 1.04 = 1.1024, so the investment must earn a nominal 10.24%.\n\nWhy the exact answer is a little more than 6% + 4%: picture $100 invested. To keep pace with prices, it must grow to $104. To earn 6% of real growth on top, Kodiak needs 6% more on that $104, not on the original $100: $104 × 1.06 = $110.24. The extra $0.24 is the cross term, 6% × 4%.\n\nThe direction of the calculation matters too. To go from a nominal rate to a real one, divide, as in the chapter's example, where a 7% bond with 3% inflation earns (1.07 ÷ 1.03) - 1 = 3.88% real. To go from real to nominal, as here, multiply. See [Real and Nominal Values](/bar/business-analysis-prospective/economic-and-market-influences#real-and-nominal-values).",
+      "followups": [
+        "How does a real price differ from a real rate?",
+        "What happens to bond prices when expected inflation rises?",
+        "Which price index is the broadest measure of inflation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00428.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find expected inflation from the index.** (130.0 - 125.0) ÷ 125.0 = 5.0 ÷ 125.0 = 4%.\n2. **Write the exact Fisher relationship.** (1 + nominal rate) = (1 + real rate) × (1 + inflation rate).\n3. **Multiply the factors.** 1.06 × 1.04 = 1.1024.\n4. **Subtract 1.** 1.1024 - 1 = 0.1024, or 10.24%.\n5. **Check with the approximation.** 6% + 4% = 10%. The exact rate should be slightly higher, by the cross term 6% × 4% = 0.24%, and it is.\n6. **Set aside the borrowing rate.** The 7% does not enter.\n\nThe answer is 10.24%.\n\nOn the exam, the word \"exact\" or \"approximate\" in the stem decides between choices like 10.00% and 10.24%, so find it before you compute.",
+      "followups": [
+        "What if the index were expected to reach 131.25?",
+        "What real return does a 10.24% investment earn at 5% inflation?",
+        "How would I solve this with the approximate equation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00428.mcq-explain-choices": 1,
+    "MCQ-BAR-00428.mcq-concept": 1,
+    "MCQ-BAR-00428.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00871",
+  "hash": "317be1a65985",
+  "answers": [
+    {
+      "id": "MCQ-REG-00871.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800,000. With the State P sales thrown back, State M's sales factor is ($2,000,000 + $2,000,000) ÷ $8,000,000 = 50%, the apportionment percentage is (60% + 70% + 50%) ÷ 3 = 60%, and 60% × $3,000,000 = $1,800,000.\n\n**$1,500,000.** This uses the sales factor alone: 50% × $3,000,000 = $1,500,000. State M uses an equally weighted three-factor formula, so property and payroll count too.\n\n**$1,550,000.** This leaves out the throwback, so the sales factor is only $2,000,000 ÷ $8,000,000 = 25%: (60% + 70% + 25%) ÷ 3 × $3,000,000 = $1,550,000. Bear has no nexus in State P, so the $2,000,000 shipped there from State M is thrown back into State M's numerator.\n\n**$1,800,000.** This is the answer. The State M numerator holds the $2,000,000 delivered in State M plus the $2,000,000 thrown back from State P. The denominator stays at total sales of $8,000,000. The sales factor is 50%, and the average of 60%, 70%, and 50% is 60%.\n\n**$2,300,000.** This also throws back the $4,000,000 of State N sales, for a 100% sales factor: (60% + 70% + 100%) ÷ 3 × $3,000,000 = $2,300,000. Bear has a sales office in State N and files returns there, so it is taxable in State N, and those sales stay assigned to State N.\n\nThe throwback changes only the numerator. Total sales everywhere are $8,000,000 either way.",
+      "followups": [
+        "What if State M had no throwback rule?",
+        "Does a throwback change the property or payroll factor?",
+        "What if Bear only solicited orders in State P?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00871.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the throwback rule, which fills a gap in assigning sales of goods to the state of delivery.\n\nIn plain English, a sale of goods normally counts in the sales factor of the state where the goods are delivered. But if the seller is not taxable in that state, the income from those sales would be taxed nowhere. The throwback rule sends such sales back to the state the goods were shipped from, so some state taxes them.\n\nThe rule under UDITPA: a sale shipped from an office, warehouse, or factory in the state to a customer in a state where the seller is not taxable is added to the numerator of the shipping state. The denominator does not change.\n\n| Customers in | Sales | Bear taxable there? | Counts in State M's numerator? |\n|---|---:|---|---|\n| State M | $2,000,000 | Yes | Yes, delivered there |\n| State N | 4,000,000 | Yes, office and returns | No |\n| State P | 2,000,000 | No nexus | Yes, thrown back |\n| Total | $8,000,000 | | $4,000,000 |\n\nThe sales factor is $4,000,000 ÷ $8,000,000 = 50%. With equal weights, the apportionment percentage is (60% + 70% + 50%) ÷ 3 = 60%, and State M's share of business income is 60% × $3,000,000 = $1,800,000. See [Throwback sales](/reg/taxation-of-entities/state-and-local-taxation#throwback-sales).",
+      "followups": [
+        "Are sales to the U.S. government thrown back too?",
+        "Does every state have a throwback rule?",
+        "What happens to the throwback under a single sales factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00871.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start the sales numerator with in-state deliveries.** $2,000,000 delivered to customers in State M.\n2. **Check each other state for taxability.** Bear has an office and files returns in State N, so it is taxable there: no throwback. Bear has no nexus in State P, so it is not taxable there.\n3. **Throw back the State P sales.** They were shipped from State M, so add them: $2,000,000 + $2,000,000 = $4,000,000.\n4. **Compute the sales factor.** The denominator is all sales: $2,000,000 + $4,000,000 + $2,000,000 = $8,000,000. $4,000,000 ÷ $8,000,000 = 50%.\n5. **Average the three factors.** (60% + 70% + 50%) ÷ 3 = 180% ÷ 3 = 60%.\n6. **Apportion the business income.** 60% × $3,000,000 = $1,800,000.\n\nThe answer is $1,800,000.\n\nOn the exam, a throwback question always turns on one fact per state: is the seller taxable there? Mark each destination state before you touch the numbers.",
+      "followups": [
+        "What if State M double-weighted the sales factor?",
+        "What if the State P sales were $3,000,000?",
+        "What if Bear's payroll factor were 40%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00871.mcq-explain-choices": 1,
+    "MCQ-REG-00871.mcq-concept": 1,
+    "MCQ-REG-00871.mcq-steps": 1
+  }
+}

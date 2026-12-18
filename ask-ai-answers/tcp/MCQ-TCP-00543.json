@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00543",
+  "hash": "65290de2c697",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00543.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. Sales of goods are sourced to the destination state, so State X starts with its own customers' $3,000,000. Panda ships from State X into State Z, which cannot tax it, so State X's throwback rule adds those $3,000,000 to its numerator: ($3,000,000 + $3,000,000) ÷ $12,000,000 = 50%. The tax is 9% × 50% × $4,000,000 = $180,000.\n\n**$90,000.** This sources the State Z sales to State Z and stops there: $3,000,000 ÷ $12,000,000 = 25%, and 9% × 25% × $4,000,000 = $90,000. That would be right with neither rule, but State X has a throwback rule.\n\n**$120,000.** This drops the State Z sales from the denominator: $3,000,000 ÷ $9,000,000 = 33.33%, and 9% × 33.33% × $4,000,000 = $120,000. That is the throwout rule. A throwback state adds the sales to its numerator instead, which raises its share more.\n\n**$144,000.** This apportions income by the 40% payroll factor: 9% × 40% × $4,000,000. State X uses a single sales factor, so payroll does not affect its share. The payroll fact is there to distract.\n\n**$180,000.** This is the answer. Becoming taxable in State Z, or shipping from a state without a throwback rule, would bring the State X tax down to $90,000.",
+      "followups": [
+        "What if Panda became taxable in State Z?",
+        "How does a throwout rule change the computation?",
+        "Why can't State Z tax Panda's sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00543.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how sales of goods are sourced for the sales factor, and what a throwback rule does with sales into a state that cannot tax the seller.\n\nIn plain English, under a single sales factor, a state's share of income is its share of sales. A sale of goods belongs to the state where the goods are delivered. But if the seller is not taxable there, that sale would be taxed nowhere. A throwback state closes the gap by pulling those sales back into its own numerator when the goods ship from it.\n\nThe rules:\n\n- **Destination sourcing:** sales of goods go to the state where the goods are delivered to the customer.\n- **Throwback:** sales shipped from the state into a state that cannot tax the seller are added to the origin state's numerator.\n- **Throwout:** such sales are removed from the denominator instead, which raises the share less.\n\n| State X sales factor | Numerator | Denominator | Share |\n|---|---:|---:|---:|\n| Neither rule | $3,000,000 | $12,000,000 | 25% |\n| Throwout | 3,000,000 | 9,000,000 | 33.33% |\n| Throwback (State X's rule) | 6,000,000 | 12,000,000 | 50% |\n\nState X's tax is 9% × 50% × $4,000,000 = $180,000. Panda could avoid the throwback by becoming taxable in State Z or by shipping from a state that has neither rule. See [Sourcing Sales for the Sales Factor](/tcp/entity-tax-planning/tax-planning-for-c-corporations#sourcing-sales-for-the-sales-factor).",
+      "followups": [
+        "How could Panda avoid State X's throwback rule?",
+        "How are receipts from services sourced instead?",
+        "What protects a seller from a state's income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00543.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Source each sale to its destination.** State X customers: $3,000,000. Other states where Panda is taxable: $6,000,000. State Z: $3,000,000.\n2. **Apply the throwback rule.** Panda is not taxable in State Z, and the goods ship from State X, so the $3,000,000 of State Z sales go into State X's numerator.\n3. **Compute the sales factor.** ($3,000,000 + $3,000,000) ÷ $12,000,000 = 50%. The denominator keeps all sales.\n4. **Apportion the income.** 50% × $4,000,000 = $2,000,000.\n5. **Apply State X's rate.** 9% × $2,000,000 = $180,000.\n\nAnswer: $180,000.\n\nThrowback changes the numerator; throwout changes the denominator. Note which rule the state has before computing, and ignore payroll and property in a single sales factor state.",
+      "followups": [
+        "What would the tax be under a throwout rule?",
+        "What if Panda shipped half its State Z sales from elsewhere?",
+        "Do the $6,000,000 of other sales ever count for State X?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00543.mcq-explain-choices": 1,
+    "MCQ-TCP-00543.mcq-concept": 1,
+    "MCQ-TCP-00543.mcq-steps": 1
+  }
+}

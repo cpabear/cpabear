@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00121",
+  "hash": "d21474b4d3d4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00121.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no, because the plan and the signed letter already show compliance. AU-C 230 asks for enough documentation, not for everything, and it is unnecessary to document compliance separately, as in a checklist, when documents already in the file demonstrate it.\n\n**Yes, because each GAAS requirement needs its own record of compliance.** No such rule exists. The auditor need not keep a separate record of compliance with a requirement when other documents in the file already show it. A requirement to log every requirement would bury the file in paper without telling a reviewer anything new.\n\n**Yes, because the experienced auditor standard calls for a checklist.** The experienced auditor standard asks whether an outsider could understand the procedures, evidence, and significant judgments. It does not prescribe any particular form, and it is already met here: an experienced auditor reading Ursa's file would see the audit plan and the signed engagement letter.\n\n**No, because the plan and the signed letter already show compliance.** This is the answer. The documented audit plan demonstrates that the audit was planned, and the engagement letter signed by Ursa's CFO demonstrates that the terms of the engagement were agreed with management. A checklist would only repeat what those documents show.\n\n**No, because planning and the engagement terms need not be documented.** This reaches \"no\" for the wrong reason. Both must be documented. The point is that the plan and the signed letter are that documentation, so a separate checklist adds nothing.\n\nThe new manager's instinct, more paper means a better file, is the misconception the question targets.",
+      "followups": [
+        "What material can be left out of the final file?",
+        "Does the auditor have to document every judgment made?",
+        "Can the audit file replace Ursa's own accounting records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00121.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limits of the documentation requirement. In plain English, the file must be sufficient, not exhaustive: it should let an outsider understand the audit, and anything that adds nothing to that understanding is not required.\n\nThe chapter states the limits directly:\n\n- It is neither necessary nor practicable to document every matter the auditor considered or every judgment made.\n- The auditor need not keep a separate record, such as a checklist, showing compliance with a requirement when other documents in the file already demonstrate it. An adequately documented audit plan shows that the audit was planned, and a signed engagement letter shows that the terms were agreed.\n- The final file need not include superseded drafts, notes reflecting incomplete or preliminary thinking, earlier copies corrected for errors, or duplicates.\n\nNone of this lowers the experienced auditor standard. It only recognizes that a document already in the file can do double duty: the audit plan is both the plan and the evidence that planning happened.\n\nAt Ursa, the file contains a documented audit plan and an engagement letter signed by the CFO. Together they demonstrate both matters the manager wants a checklist for. Adding the checklist would duplicate what the file already shows, so it is not required. See [What the File Need Not Contain](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-the-file-need-not-contain).",
+      "followups": [
+        "Should superseded drafts of workpapers be kept?",
+        "What must the file show for each audit procedure?",
+        "Why is a signed engagement letter enough evidence of terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00121.mcq-explain-choices": 1,
+    "MCQ-AUD-00121.mcq-concept": 1,
+    "MCQ-AUD-00121.mcq-remember": 1
+  }
+}

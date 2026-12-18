@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01509",
+  "hash": "abafb67da880",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01509.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 39.0 days. Days sales outstanding is receivables divided by the period's revenue, times the days in the period, and correcting a credit sale recorded in error changes both the receivables and the revenue.\n\n**39.0 days.** The side-agreement shipments come out of both revenue and receivables. Revenue becomes $3,640,000 - $910,000 = $2,730,000, and receivables become $2,080,000 - $910,000 = $1,170,000. $1,170,000 ÷ $2,730,000 × 91 = 39.0 days, in line with the 38 to 40 days of the first three quarters.\n\n**52.0 days.** This is the DSO on the dashboard before the correction: $2,080,000 ÷ $3,640,000 × 91. The question asks for the corrected figure, and the side-agreement shipments should never have been recorded as revenue.\n\n**69.3 days.** This removes the shipments from revenue but leaves them in receivables: $2,080,000 ÷ $2,730,000 × 91. Under the side agreements, the distributors owe nothing until they resell the goods, so the receivables are reversed along with the revenue.\n\n**156.4 days.** This uses 365 days with a quarter's revenue: $1,170,000 ÷ $2,730,000 × 365. The days in the formula must match the revenue period. For a year, use 365; for a quarter, use the quarter's revenue and about 91 days.\n\nWhy the shipments are not revenue: the distributors may return anything they cannot sell, and Panda has no basis for estimating those returns, so the constraint on variable consideration excludes the revenue entirely. Because the corrected DSO falls back into the normal range, the side agreements explain the whole rise.",
+      "followups": [
+        "What other errors would push DSO up at year-end?",
+        "Which other analytic would flag these shipments?",
+        "What if Panda could estimate the returns reliably?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01509.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to read and correct days sales outstanding, one of the ratios a revenue dashboard uses to flag errors.\n\nThe idea: receivables and revenue normally move together, so the number of days it takes to collect stays fairly steady. When DSO jumps, revenue may have been recorded that customers are not paying for on normal terms, and the jump points to where to look.\n\nThe rule: DSO is accounts receivable divided by revenue for the period, times the days in the period, using 365 days for a year and about 91 for a quarter. A sudden rise suggests revenue that customers have not accepted or are not yet obligated to pay, such as shipments ahead of demand or side agreements that extend payment terms. Once the documents show the cause, the revenue is corrected under the five-step model. A side agreement that lets distributors return unsold goods makes the consideration variable, and with no basis for estimating the returns, the constraint excludes the revenue.\n\nApplied to Panda: the $910,000 of side-agreement shipments is not revenue, and because the distributors owe nothing until they resell, the receivables go too. Corrected DSO is ($2,080,000 - $910,000) ÷ ($3,640,000 - $910,000) × 91 = $1,170,000 ÷ $2,730,000 × 91 = 39.0 days. That matches the earlier quarters, so the side agreements account for the whole jump to 52 days.\n\nSee [Using Data Analytics to Detect Revenue Errors](/bar/technical-accounting-assets-and-revenue/revenue-recognition#using-data-analytics-to-detect-revenue-errors).",
+      "followups": [
+        "What does a falling contract liability suggest?",
+        "How would a cutoff test catch these shipments?",
+        "How is DSO computed for a full year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01509.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether the shipments are revenue.** Distributors may return unsold goods, and Panda cannot estimate the returns, so the constraint excludes the $910,000.\n2. **Decide whether the receivables stand.** The distributors owe nothing until they resell, so the $910,000 of receivables is reversed too.\n3. **Correct revenue.** $3,640,000 - $910,000 = $2,730,000.\n4. **Correct receivables.** $2,080,000 - $910,000 = $1,170,000.\n5. **Compute DSO for the quarter.** $1,170,000 ÷ $2,730,000 = 0.428571, and 0.428571 × 91 = 39.0 days.\n\nCorrected DSO is 39.0 days. On the exam, match the days to the revenue period, and adjust both receivables and revenue whenever the error was recorded as a credit sale.",
+      "followups": [
+        "What was the DSO before the correction?",
+        "What if only the revenue had been reversed?",
+        "How should Panda record the reversal of these shipments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01509.mcq-explain-choices": 1,
+    "MCQ-BAR-01509.mcq-concept": 1,
+    "MCQ-BAR-01509.mcq-steps": 1
+  }
+}

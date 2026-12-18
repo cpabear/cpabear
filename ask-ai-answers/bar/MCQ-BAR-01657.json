@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01657",
+  "hash": "2a5ba67ce69e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01657.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000,000. In the net position format, assets plus deferred outflows of resources, less liabilities and deferred inflows of resources, equal net position.\n\n**$19,000,000.** This subtracts the $2,500,000 of deferred outflows along with the deferred inflows: $64,000,000 - $2,500,000 - $38,000,000 - $4,500,000. Deferred outflows of resources work like assets in the equation: they increase net position, so they are added.\n\n**$21,500,000.** This subtracts both deferred inflows but leaves out the deferred outflows: $64,000,000 - $38,000,000 - $4,500,000. Deferred outflows are a separate element of the statement, reported after assets, and they belong in the total.\n\n**$24,000,000.** This is the answer: $64,000,000 + $2,500,000 - $38,000,000 - $3,000,000 - $1,500,000. Both the property taxes levied for Year 3 and the pension amounts are deferred inflows.\n\n**$26,000,000.** This is assets less liabilities, $64,000,000 - $38,000,000, as if the statement had only those two elements. A government's statement of net position has five: assets, deferred outflows of resources, liabilities, deferred inflows of resources, and net position.\n\nThe $5,000,000 due within one year is a presentation detail. Long-term liabilities show the amounts due within one year and the amounts due later separately, but the split does not change total liabilities or net position.",
+      "followups": [
+        "What would the balance sheet format look like here?",
+        "Can liabilities be listed in order of liquidity?",
+        "How is net position split into its components?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01657.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the format of the statement of net position, which has more elements than a business balance sheet.\n\nThe idea: besides assets and liabilities, a government reports deferred outflows of resources, which raise net position, and deferred inflows of resources, which lower it. Net position is what is left after all four.\n\nThe rule: GASB encourages the net position format:\n\n$$\n\\text{Assets} + \\text{Deferred outflows} - \\text{Liabilities} - \\text{Deferred inflows} = \\text{Net position}\n$$\n\nA balance sheet format, in which assets plus deferred outflows equal liabilities plus deferred inflows plus net position, is also allowed. Either way, assets and liabilities may be listed in order of liquidity or classified as current and noncurrent, and long-term liabilities show the amounts due within one year separately from those due later.\n\nApplied to Grizzly County: assets of $64,000,000 plus deferred outflows of $2,500,000 give $66,500,000. Liabilities of $38,000,000 and deferred inflows of $3,000,000 + $1,500,000 = $4,500,000 total $42,500,000. Net position is $66,500,000 - $42,500,000 = $24,000,000. The $5,000,000 due within one year changes how liabilities are shown, not the total.\n\nSee [Format](/bar/governmental-financial-statements/government-wide-financial-statements#format) in the chapter.",
+      "followups": [
+        "Can assets be classified as current and noncurrent instead?",
+        "Would net position differ under the balance sheet format?",
+        "What are the three components of net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01657.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the equation.** Assets + deferred outflows - liabilities - deferred inflows = net position.\n2. **Start with assets.** $64,000,000.\n3. **Add deferred outflows of resources.** The pension deferred outflows raise net position: $64,000,000 + $2,500,000 = $66,500,000.\n4. **Subtract liabilities.** $66,500,000 - $38,000,000 = $28,500,000. The $5,000,000 due within one year is already in the total, so it is not subtracted again.\n5. **Subtract deferred inflows of resources.** The Year 3 property taxes and the pension amounts: $3,000,000 + $1,500,000 = $4,500,000, so $28,500,000 - $4,500,000 = $24,000,000.\n\nTotal net position is $24,000,000. On the exam, place each item in the equation, with its sign, before doing any arithmetic.",
+      "followups": [
+        "What if the deferred outflows were $4,000,000 instead?",
+        "How would the balance sheet format present these amounts?",
+        "Which component would the pension amounts affect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01657.mcq-explain-choices": 1,
+    "MCQ-BAR-01657.mcq-concept": 1,
+    "MCQ-BAR-01657.mcq-steps": 1
+  }
+}

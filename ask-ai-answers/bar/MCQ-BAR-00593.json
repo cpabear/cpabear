@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00593",
+  "hash": "6a3c2566bf52",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00593.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $550,000. Who owns the results decides the treatment. Research on Bear's own projects is Bear's R&D, whoever performs it; research Bear performs for Polar, which owns the results, is a contract cost.\n\n**$300,000.** This subtracts Polar's $250,000 fee from Bear's own R&D: $550,000 - $250,000 = $300,000. The fee is revenue from the contract, matched with the $200,000 of contract costs. It does not recover any of the cost of Bear's own research.\n\n**$400,000.** This leaves out the university's $150,000 of fees. Contract services that outside parties perform for the entity's own R&D are R&D expense, just as if Bear's staff had done the work.\n\n**$550,000.** This is the answer: Bear's research staff $400,000 + the university's research on Bear's project $150,000 = $550,000.\n\n**$750,000.** This adds the $200,000 of research Bear performed for Polar: $550,000 + $200,000 = $750,000. R&D performed under contract for another party that owns the results is a cost of contract services, not R&D expense.\n\nThe two outside relationships point in opposite directions. The university works for Bear, so its fees are Bear's R&D. Bear works for Polar, so that research is Polar's, and Bear's costs on it are contract costs.",
+      "followups": [
+        "Would Polar report its $250,000 payment as R&D expense?",
+        "What if Bear kept the rights to the Polar research?",
+        "What does Bear earn on the Polar contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00593.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two directions contract research can run, and why ownership of the results decides each one.\n\nThe idea: R&D expense measures a company's investment in its own future products and processes. When Bear pays a university to research Bear's project, the knowledge belongs to Bear, so it is Bear's R&D, even though Bear's staff did not do the work. When Bear does research that Polar owns, the knowledge belongs to Polar, so for Bear it is a service sold for a fee.\n\nThe rule:\n\n| Arrangement | Who owns the results | Bear reports |\n|---|---|---|\n| University researches Bear's project | Bear | R&D expense (contract services) |\n| Bear researches for Polar | Polar | Cost of contract services, matched with the contract revenue |\n\nR&D expense includes contract services that outside parties perform for the entity's own R&D. Work a company performs under contract for another party that owns the results is not its R&D; its costs are matched with the contract revenue under the revenue guidance.\n\nFor Bear, R&D expense is $400,000 + $150,000 = $550,000. The $200,000 spent on Polar's research is cost of contract services, matched against the $250,000 fee. See [R&D Performed for Others and Funded R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#rd-performed-for-others-and-funded-rd).",
+      "followups": [
+        "Does Polar's fee reduce Bear's R&D expense?",
+        "How does a funding arrangement differ from this contract?",
+        "Would equipment bought only for the Polar work be R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00593.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort by who owns the results.** Bear owns the results of its staff's work and of the university's work. Polar owns the results of the contract research.\n2. **Bear's own research.** Staff salaries $400,000 + university fees $150,000 = $550,000, all R&D expense.\n3. **The Polar contract.** The $200,000 of costs are cost of contract services, not R&D.\n4. **The fee.** Polar's $250,000 is contract revenue, matched with the $200,000. It does not reduce R&D expense.\n\nThe answer is $550,000.\n\nOn the exam, the word \"contract\" alone does not tell you the answer. Ask which way the work flows: a contract Bear pays for its own project is R&D, and a contract Bear is paid for, with someone else owning the results, is not.",
+      "followups": [
+        "What if the university's work were for a client of Bear?",
+        "What journal entry records the Polar contract costs?",
+        "How would Bear's income statement show the Polar contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00593.mcq-explain-choices": 1,
+    "MCQ-BAR-00593.mcq-concept": 1,
+    "MCQ-BAR-00593.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00326",
+  "hash": "934c6e915ec6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00326.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a documentation update, because a new process replaced the old one. Polar stopped writing checks for a good reason, and dual approval in the bank portal now covers the payment risk, so step 6 and the flowchart need rewriting for ACH.\n\n**A deviation, because the controller no longer signs checks.** A deviation is a well-designed control that should have been performed and was not. Since March 2026 there are no checks, so there is nothing for the controller to sign. The control did not fail; the process it controlled is gone.\n\n**A control gap, because payments are no longer approved by anyone.** The premise is wrong. Payments are still approved: the treasurer approves each batch in the bank portal, and the bank requires a second user, so no single person can send a payment alone.\n\n**A documentation update, because a new process replaced the old one.** This is the answer. A documentation update fits a process that changed for an acceptable reason with the risk still covered. Moving from checks to ACH is an acceptable change, and the treasurer's approval in the portal replaces the controller's signature. The response is to update the documentation and to assess and test the new control.\n\n**An inefficiency, because uploading the file adds a step to the process.** An inefficiency is a step with no control purpose. The export, upload, and treasurer's approval are how payments are now made and approved, so they are the process, not waste.\n\nThe classification does not end the work. The new control has never been assessed, and the notes show weaknesses in it: the payment file sits in a shared folder where it could be altered, and no one compares the bank batch with the ERP's payment proposal.",
+      "followups": [
+        "How should Polar protect the payment file in the shared folder?",
+        "What should be compared before the treasurer approves the batch?",
+        "Would ACH with no approval at all be a control gap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00326.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the documentation update, the classification for a difference that reflects a legitimate change rather than a problem.\n\nThe idea in plain English: documentation drifts. Processes change for good reasons, such as new systems or new ways of paying, and the narrative and flowchart are not always updated. When the old control has disappeared because the thing it controlled has disappeared, and a new control now covers the same risk, the process is not broken. The documentation is just out of date.\n\nThe rule: a difference is a documentation update when the process changed for an acceptable reason and the risk is still covered. The response is to update the documentation and to assess and test any new control.\n\n| Question | Polar's payments |\n|---|---|\n| Did the process change for an acceptable reason? | Yes, Polar moved from checks to ACH in March 2026 |\n| Is the payment risk still covered? | Yes, the treasurer approves each batch, and the bank requires a second user |\n| Is any old control being skipped? | No, there are no checks left to sign |\n\nSo step 6's controller signature is not a deviation, since nothing is skipped, and not a control gap, since payments are still approved. The difference is a documentation update: rewrite step 6 and the flowchart for ACH.\n\nThat is only the start, because the new control is untested. The case's solution recommends agreeing the batch's count and total to the ERP's payment proposal before the treasurer approves, or sending the file from the ERP to the bank over a secured connection, restricting the shared folder, and testing the new controls. See [The Walkthrough Notes](/isc/data-management/reconciling-and-improving-processes#the-walkthrough-notes).",
+      "followups": [
+        "Why does a documentation update still need testing?",
+        "What weaknesses did the team find in the ACH process?",
+        "How is a documentation update different from a deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00326.mcq-explain-choices": 1,
+    "MCQ-ISC-00326.mcq-concept": 1,
+    "MCQ-ISC-00326.mcq-remember": 1
+  }
+}

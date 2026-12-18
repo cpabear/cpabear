@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00558",
+  "hash": "015495d10639",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00558.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $23,763. The current portion of a lease liability is the amount by which the liability will be reduced in the next 12 months: the principal part of Year 2's payment.\n\nFirst, the balance at December 31, Year 1. Interest is $126,371 × 6% = $7,582, so the liability is $126,371 + $7,582 - $30,000 = $103,953.\n\n**$22,418.** This is the principal repaid in Year 1: $30,000 - $7,582. That reduction has already happened. The current portion looks forward to the payment due during Year 2.\n\n**$23,763.** This is the answer. Year 2 interest will be $103,953 × 6% = $6,237, so Year 2's $30,000 payment reduces the liability by $30,000 - $6,237 = $23,763.\n\n**$30,000.** This is the whole Year 2 payment. Its $6,237 of interest accrues during Year 2, so it is not part of the liability at December 31, Year 1. Only the principal part is a current liability.\n\n**$80,190.** This is the noncurrent portion: $103,953 - $23,763. It is what will remain after Year 2's payment.\n\nThe 7-year useful life is there to distract: it affects amortization of the ROU asset, not the liability.",
+      "followups": [
+        "How would an operating lease liability be split?",
+        "What is the current portion at the end of Year 2?",
+        "Can finance and operating lease liabilities share a line item?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00558.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a lease liability is split in a classified balance sheet. A lease liability is split like any other debt: the current portion is the amount by which the liability will be reduced in the next 12 months, and the rest is noncurrent. Operating lease liabilities are split the same way.\n\nThe trap is that the next payment is not the current portion. Each payment covers interest and principal, and the interest in next year's payment has not accrued yet at the balance sheet date. Only the principal part reduces the liability that exists today.\n\n| Piece | Computation | Amount |\n|---|---|--:|\n| Liability, December 31, Year 1 | $126,371 + $7,582 - $30,000 | $103,953 |\n| Year 2 interest | $103,953 × 6% | $6,237 |\n| Current portion | $30,000 - $6,237 | $23,763 |\n| Noncurrent portion | $103,953 - $23,763 | $80,190 |\n\nThe $6,237 of Year 2 interest becomes a liability only as it accrues during Year 2. That is why the current portion is $23,763. See [Current and Noncurrent Portions](/far/special-topics-and-transactions/lease-accounting#current-and-noncurrent-portions).",
+      "followups": [
+        "Why isn't Year 2's interest a liability yet?",
+        "How does the maturity analysis show these same payments?",
+        "Where are finance lease ROU assets presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00558.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 interest.** $126,371 × 6% = $7,582.\n2. **Liability at December 31, Year 1.** $126,371 + $7,582 - $30,000 = $103,953.\n3. **Year 2 interest.** $103,953 × 6% = $6,237.\n4. **Principal in Year 2's payment.** $30,000 - $6,237 = $23,763. This is the current portion.\n5. **Noncurrent portion.** $103,953 - $23,763 = $80,190.\n6. **Check.** The two portions add back to the year-end liability: $23,763 + $80,190 = $103,953. The $6,237 of Year 2 interest is in neither, because it has not accrued yet.\n\nThe current portion at December 31, Year 1, is $23,763.\n\nOn the exam, the current portion of any amortizing debt is next year's principal, so compute next year's interest first and subtract it from next year's payment.",
+      "followups": [
+        "What would the noncurrent portion be at the end of Year 2?",
+        "How does an amortization schedule show this split?",
+        "Does the equipment's useful life affect the liability at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00558.mcq-explain-choices": 1,
+    "MCQ-FAR-00558.mcq-concept": 1,
+    "MCQ-FAR-00558.mcq-steps": 1
+  }
+}

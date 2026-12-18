@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00646",
+  "hash": "7a5d929e9cb6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00646.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $125,000. Polar keeps control, so the issue is an equity transaction. Kodiak's net assets grow to $2,000,000 + $600,000 = $2,600,000, Polar's stake falls to 75,000 / 120,000 = 62.5%, and the NCI becomes 37.5% × $2,600,000 = $975,000, up $975,000 - $500,000 = $475,000. The rest of the cash, $600,000 - $475,000 = $125,000, is credited to Polar's APIC.\n\n**$0.** This credits all $600,000 to the NCI. But the NCI is adjusted only to its new 37.5% share of Kodiak's net assets, an increase of $475,000. The other $125,000 belongs to Polar's equity, because the new investors paid more than the carrying amount of the stake they received.\n\n**$125,000.** This is the answer:\n\n```journal\nApr 1, Year 3\nDr. Cash[a] 600,000\nCr. Noncontrolling Interest[e] 475,000\nCr. Additional Paid-In Capital[e] 125,000\n```\n\n**$350,000.** This adjusts the NCI to 37.5% of Kodiak's net assets before the issue: 37.5% × $2,000,000 = $750,000, an increase of $250,000, leaving $600,000 - $250,000 = $350,000 for APIC. The NCI's new share is of the net assets after the issue, which include the $600,000 of new cash.\n\n**$375,000.** This is Polar's 62.5% share of the new cash: 62.5% × $600,000 = $375,000. It ignores that Polar's share of Kodiak's existing $2,000,000 of net assets fell from 75% to 62.5%, a decrease of 12.5% × $2,000,000 = $250,000. Net of that decrease, $375,000 - $250,000 = $125,000.",
+      "followups": [
+        "What if Kodiak sold the shares for $300,000?",
+        "Why is no gain recognized on the issue?",
+        "What if the issue had cost Polar control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00646.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a subsidiary, not the parent, issues new shares to outsiders.\n\nThe idea: the parent's percentage falls even though it bought and sold nothing. If it keeps control, nothing has left the group; new owners have simply joined. So, as with any change in ownership while control is kept, there is no gain or loss. The new cash is split between the NCI and the parent's equity according to who ends up owning it.\n\nThe rule: the subsidiary's net assets grow by the cash received, the NCI is adjusted to its new percentage of those net assets, and the difference between the cash and the change in the NCI goes to the parent's additional paid-in capital.\n\n| | Before | After |\n|---|--:|--:|\n| Kodiak's shares outstanding | 100,000 | 120,000 |\n| Polar's percentage (75,000 shares) | 75% | 62.5% |\n| Kodiak's net assets | $2,000,000 | $2,600,000 |\n| NCI (25%, then 37.5%) | $500,000 | $975,000 |\n| Polar's share (75%, then 62.5%) | $1,500,000 | $1,625,000 |\n\nThe NCI rises by $475,000, and the other $125,000 of the $600,000 goes to Polar's APIC, matching the $125,000 increase in Polar's share. Polar gains because the new shares sold for $600,000 / 20,000 = $30 each, more than their share of Kodiak's carrying amount, $2,000,000 / 100,000 = $20 a share. Had they sold for less, Polar's APIC would have decreased. See [Shares Issued by the Subsidiary](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#shares-issued-by-the-subsidiary).",
+      "followups": [
+        "When would the issue decrease Polar's APIC?",
+        "Does goodwill change when Kodiak issues shares?",
+        "How is this like Polar selling shares itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00646.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Polar's new percentage.** Kodiak's shares grow to 100,000 + 20,000 = 120,000. Polar owns 75,000 / 120,000 = 62.5%, so the NCI owns 37.5%. Polar keeps control, so this is an equity transaction with no gain or loss.\n2. **Find Kodiak's new net assets.** $2,000,000 + $600,000 = $2,600,000.\n3. **Adjust the NCI to its new share.** 37.5% × $2,600,000 = $975,000. Increase: $975,000 - $500,000 = $475,000.\n4. **Credit the rest to APIC.** $600,000 - $475,000 = $125,000.\n5. **Check with Polar's share.** Before: 75% × $2,000,000 = $1,500,000. After: 62.5% × $2,600,000 = $1,625,000. Increase: $125,000.\n\nThe answer is $125,000.\n\nOn the exam, use the net assets after the issue when you compute the NCI's new share. The cash just received is part of what the NCI now owns a slice of.",
+      "followups": [
+        "What entry records the issue in consolidation?",
+        "What if the 20,000 shares sold for $500,000?",
+        "Does any of the $125,000 reach net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00646.mcq-explain-choices": 1,
+    "MCQ-BAR-00646.mcq-concept": 1,
+    "MCQ-BAR-00646.mcq-steps": 1
+  }
+}

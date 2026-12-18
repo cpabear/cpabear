@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00067",
+  "hash": "668cf31f875d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00067.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000; $4,000. Revenue is measured once, at the spot rate on the sale date, and the receivable's change in value through December 31 is a transaction gain in Year 2.\n\n**$110,000; $0.** The revenue is right, but this defers the exchange effect until collection. A receivable in Swiss francs is a monetary item, remeasured at the year-end rate, with the change in Year 2 net income.\n\n**$110,000; $2,000.** This measures the gain all the way to settlement: 100,000 francs × ($1.12 - $1.10). Year 2 reports the change only through December 31. The drop from $1.14 to $1.12 in Year 3 is a $2,000 loss in Year 3.\n\n**$110,000; $4,000.** This is the answer. Sales revenue is 100,000 francs × $1.10 = $110,000. At December 31, the receivable is worth 100,000 francs × $1.14 = $114,000, a $4,000 gain.\n\n**$114,000; $0.** This remeasures the sale itself at the year-end rate, putting the exchange gain into revenue. Revenue is fixed at the rate on the transaction date; later changes are transaction gains and losses.\n\nThe March 1, Year 3, issue date is there to distract. Collecting before the statements are issued does not change Year 2's amounts: the receivable is measured at the December 31 rate, and the January decline belongs to Year 3.",
+      "followups": [
+        "What entry does Polar make on February 1, Year 3?",
+        "What if the franc had weakened to $1.05 by year-end?",
+        "Where is the transaction gain reported on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00067.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between the revenue from a foreign-currency sale and the transaction gain or loss on the receivable it creates.\n\nWhen Polar sells for Swiss francs, two things happen. It earns revenue, measured once at the spot rate on the sale date. And it holds a receivable, a monetary item whose dollar value moves with the franc until it is collected. GAAP keeps the two apart: the revenue never changes, and every later change in the receivable's dollar value is a foreign currency transaction gain or loss, recognized in the period it happens.\n\nThe sale:\n\n```journal\nDec 1, Year 2\nDr. Accounts receivable[a] 110,000\nCr. Sales revenue[r] 110,000\n```\n\nThe franc strengthened from $1.10 to $1.14 by year-end, so the receivable is now worth $114,000:\n\n```journal\nDec 31, Year 2\nDr. Accounts receivable[a] 4,000\nCr. Foreign currency transaction gain[g] 4,000\n```\n\nIn Year 3, Polar collects $112,000 for a receivable carried at $114,000 and recognizes a $2,000 loss. Revenue stays at $110,000 throughout. See [Which Transactions Produce Gains and Losses](/far/financial-statement-presentation/income-statement#which-transactions-produce-gains-and-losses).",
+      "followups": [
+        "What if the customer had agreed to pay in U.S. dollars?",
+        "Why isn't the exchange gain part of revenue?",
+        "What is the net effect of the rate changes overall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00067.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the revenue.** 100,000 francs × $1.10 = $110,000, at the rate on the sale date. It never changes.\n2. **Remeasure the receivable at year-end.** 100,000 francs × $1.14 = $114,000.\n3. **Find the Year 2 gain.** $114,000 - $110,000 = $4,000. The franc strengthened while Polar was owed francs, so it is a gain.\n4. **Set aside Year 3.** At collection, 100,000 francs × $1.12 = $112,000, a $2,000 loss in Year 3. The March 1 issue date does not pull it into Year 2.\n5. **Answer in the order asked.** Revenue first, then the gain: $110,000; $4,000.\n\nOn the exam, a foreign-currency sale gives two separate numbers: revenue at the sale-date rate and the gain or loss on the receivable. A choice that changes the revenue is wrong.",
+      "followups": [
+        "What if the year-end rate had been $1.08?",
+        "How would a purchase in francs differ?",
+        "What does Polar report for this sale in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00067.mcq-explain-choices": 1,
+    "MCQ-FAR-00067.mcq-concept": 1,
+    "MCQ-FAR-00067.mcq-steps": 1
+  }
+}

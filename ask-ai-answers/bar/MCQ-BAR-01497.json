@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01497",
+  "hash": "e8ccee5ce150",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01497.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $440,000. When an estimate of variable consideration changes, the part of the change that relates to work already done is recognized in the period of the change, as a cumulative catch-up, so Year 2 revenue is cumulative revenue at the new price less what Year 1 already recognized.\n\n**$360,000.** This applies the new $1,200,000 transaction price only to the 30% of the work done in Year 2. The higher price also applies to the 40% finished in Year 1, and that $80,000 catch-up ($200,000 × 40%) belongs in Year 2, the period of the change: $360,000 + $80,000 = $440,000.\n\n**$440,000.** This is the answer. Cumulative revenue is $1,200,000 × 70% = $840,000. Year 1 recognized $1,000,000 × 40% = $400,000. Year 2 revenue is $840,000 - $400,000 = $440,000.\n\n**$500,000.** This recognizes Year 2's share of the fixed price, $1,000,000 × 30% = $300,000, plus the whole $200,000 bonus. Once the bonus is no longer constrained, it becomes part of the transaction price and is recognized as the work progresses. With the work 70% done, only $140,000 of the bonus has been earned.\n\n**$840,000.** This is cumulative revenue through Year 2, not Year 2's revenue. The $400,000 recognized in Year 1 must come out.\n\nThe $750,000 billed does not affect revenue under cost-to-cost; it affects only the contract asset or liability.",
+      "followups": [
+        "What if the permits had been denied in Year 2?",
+        "Would Grizzly restate Year 1 revenue for the bonus?",
+        "What contract asset or liability does Grizzly report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01497.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests updating variable consideration over the life of a contract. The idea: an estimate made at inception is only a starting point. As facts change, the seller updates the transaction price, and revenue catches up for the work already done.\n\nThe rule: at the end of each reporting period, the seller updates its estimate of variable consideration, including its assessment of the constraint, to reflect the facts at that date. The part of the change that relates to goods or services already transferred is recognized as revenue, or as a reduction of revenue, in the period of the change. Earlier periods are not restated.\n\nFor Grizzly, the bonus was constrained out at the end of Year 1, when permitting was uncertain, so Year 1 revenue used a $1,000,000 price: 40% × $1,000,000 = $400,000. Once the permits are issued, Grizzly can conclude that a significant reversal probably will not occur, and the transaction price becomes $1,200,000. Cumulative revenue at 70% complete is $840,000, so Year 2 revenue is $840,000 - $400,000 = $440,000. That includes an $80,000 catch-up for the bonus on Year 1's work ($200,000 × 40%).\n\nSee [Updating the Estimate Each Period](/bar/technical-accounting-assets-and-revenue/revenue-recognition#updating-the-estimate-each-period) and [Measuring Progress](/bar/technical-accounting-assets-and-revenue/revenue-recognition#measuring-progress).",
+      "followups": [
+        "How does a retroactive volume rebate get updated each quarter?",
+        "What if the estimate of total costs also changed?",
+        "How is a price change split across several obligations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01497.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 revenue.** The bonus is constrained, so the price is $1,000,000: $1,000,000 × 40% = $400,000.\n2. **Update the transaction price at the end of Year 2.** The constraint no longer excludes the bonus: $1,000,000 + $200,000 = $1,200,000.\n3. **Cumulative revenue to date.** $1,200,000 × 70% = $840,000.\n4. **Subtract revenue already recognized.** $840,000 - $400,000 = $440,000.\n5. **Check the pieces.** Fixed price for Year 2's work: $1,000,000 × 30% = $300,000. Bonus earned to date: $200,000 × 70% = $140,000. $300,000 + $140,000 = $440,000.\n6. **Ignore billings.** The $750,000 billed does not change revenue.\n\nYear 2 revenue is $440,000. On the exam, compute cumulative revenue at the current transaction price and subtract what earlier years recognized.",
+      "followups": [
+        "What contract asset does Grizzly report at December 31, Year 2?",
+        "What if the warehouse is finished late after all?",
+        "How would a revised cost estimate change this computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01497.mcq-explain-choices": 1,
+    "MCQ-BAR-01497.mcq-concept": 1,
+    "MCQ-BAR-01497.mcq-steps": 1
+  }
+}

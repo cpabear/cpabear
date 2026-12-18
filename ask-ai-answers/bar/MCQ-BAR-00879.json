@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00879",
+  "hash": "ba49eb5c9a5a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00879.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $640,000: $500,000 beginning fund balance + $3,000,000 of revenues - $3,200,000 of expenditures + $300,000 transfer in + $40,000 of sale proceeds.\n\n**$300,000.** This stops at the excess (deficiency) line. Revenues of $2,400,000 + $600,000 = $3,000,000, less expenditures of $2,300,000 + $900,000 = $3,200,000, leave a $200,000 deficiency, and $500,000 - $200,000 = $300,000. It leaves out the other financing sources: the $300,000 transfer in and the $40,000 from the grader also increase fund balance.\n\n**$490,000.** This subtracts the $150,000 of open encumbrances: $640,000 - $150,000. Encumbrances are budgetary commitments, not expenditures or liabilities, so they do not reduce total fund balance. They affect only how part of it is classified.\n\n**$600,000.** This leaves out the $40,000 from selling the used grader: $640,000 - $40,000. In a governmental fund, proceeds from selling a capital asset are an other financing source, or miscellaneous revenue if small. Either way they increase fund balance.\n\n**$640,000.** This is the answer. The net change in fund balance is -$200,000 + $300,000 + $40,000 = $140,000, and $500,000 + $140,000 = $640,000.",
+      "followups": [
+        "How would the open encumbrances be classified in fund balance?",
+        "Why is capital outlay an expenditure here?",
+        "What closing entry updates fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00879.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the governmental fund operating statement builds to ending fund balance.\n\nThe statement follows a fixed order: revenues, then expenditures, then the excess (deficiency) of revenues over expenditures, then other financing sources and uses, then the net change in fund balance, which is added to beginning fund balance. Every flow above that bottom line counts, including those below the excess (deficiency) line.\n\n| Road fund, year ended September 30, Year 2 | Amount |\n|---|--:|\n| Motor fuel tax revenue | $2,400,000 |\n| Intergovernmental revenue: state road grant | 600,000 |\n| Total revenues | 3,000,000 |\n| Expenditures: public works | (2,300,000) |\n| Expenditures: capital outlay | (900,000) |\n| Deficiency of revenues over expenditures | (200,000) |\n| Transfer in from the general fund | 300,000 |\n| Proceeds from the sale of a capital asset | 40,000 |\n| Net change in fund balance | 140,000 |\n| Fund balance, October 1, Year 1 | 500,000 |\n| Fund balance, September 30, Year 2 | $640,000 |\n\nThe $150,000 of encumbrances does not appear on this statement at all. An encumbrance is a budgetary commitment for a purchase order not yet filled: not an expenditure and not a liability. It stays inside fund balance and affects only its classification (restricted, committed, or assigned). See [Worked Example: Grizzly County General Fund](/bar/governmental-financial-statements/governmental-funds-financial-statements#worked-example-grizzly-county-general-fund).",
+      "followups": [
+        "Why is the grader sale not ordinary revenue?",
+        "How would the balance sheet show this fund balance?",
+        "What if the ordered goods arrived before year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00879.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the revenues.** $2,400,000 + $600,000 = $3,000,000.\n2. **Total the expenditures.** $2,300,000 + $900,000 = $3,200,000. Capital outlay is an expenditure in a governmental fund.\n3. **Find the excess (deficiency).** $3,000,000 - $3,200,000 = -$200,000.\n4. **Add the other financing sources.** Transfer in of $300,000 + sale proceeds of $40,000 = $340,000.\n5. **Find the net change.** -$200,000 + $340,000 = $140,000.\n6. **Add beginning fund balance.** $500,000 + $140,000 = $640,000.\n7. **Leave out the encumbrances.** They are not expenditures, so the $150,000 changes nothing.\n\nThe answer is $640,000.\n\nOn the exam, when a list of balances includes encumbrances, set them aside before adding anything: they never change total fund balance.",
+      "followups": [
+        "What entry closes the road fund's accounts?",
+        "What if the grader sale were reported as miscellaneous revenue?",
+        "Can a special revenue fund report unassigned fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00879.mcq-explain-choices": 1,
+    "MCQ-BAR-00879.mcq-concept": 1,
+    "MCQ-BAR-00879.mcq-steps": 1
+  }
+}

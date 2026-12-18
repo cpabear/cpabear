@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00372",
+  "hash": "7e567e548bfc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00372.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a cylinder. A cylinder represents a file or database, and the employee master file is a stored file the system reads. Each of the other symbols matches a different element of the same payroll process, which is how the question is built.\n\n**A cylinder.** This is the answer. The master file holds each employee's pay rate, and the system looks the rate up there when it calculates pay. Stored data, whether a master file or a database, takes a cylinder.\n\n**A diamond.** A diamond represents a decision. In this process it belongs to the payroll manager's choice whether to release the payroll run, a point with two possible paths out.\n\n**A parallelogram.** A parallelogram represents a document or other input or output. In this process it belongs to the approved time sheets the clerk enters. (Traditional audit flowcharts draw a document with a wavy bottom edge; the chapter uses the parallelogram for the same job.)\n\n**A rectangle.** A rectangle represents a processing step. In this process it belongs to the clerk's entry of the time sheets, and also to the system's lookup of the pay rate, which is a step that reads the file. The file itself is storage, not a step.\n\nThe fifth standard symbol, a rounded box, marks the start or end of the process.",
+      "followups": [
+        "How would the release decision's two branches be drawn?",
+        "What gaps can the right symbols make visible?",
+        "Why is the employee master file an indirect data flow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00372.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the standard flowchart symbols.\n\nFlowcharts show a process with a few shapes linked by arrows, and each shape tells the reader what kind of thing it is:\n\n| Symbol | Represents | In Grizzly's payroll process |\n|---|---|---|\n| Rounded box | Start or end | Where the process begins and ends |\n| Rectangle | A processing step | The clerk's entry of time sheets; the system's pay rate lookup |\n| Diamond | A decision | The payroll manager's decision to release the run |\n| Parallelogram | A document or other input or output | The approved time sheets |\n| Cylinder | A file or database | The employee master file |\n\nThe symbols matter because they let a reader see at a glance where data are stored, where decisions are made, and where a branch is missing. A cylinder in the right place also reminds the auditor that a stored file feeds the process, and that the pay rate on every paycheck depends on it. A diamond with only one branch, or a document that leads nowhere, stands out the same way.\n\nThe employee master file is stored data that the system reads during processing, so it is drawn as a cylinder. See [Documenting a Process](/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process).",
+      "followups": [
+        "How does a process diagram differ from a flowchart?",
+        "When is a narrative a better choice?",
+        "What questions does a good flowchart raise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00372.mcq-explain-choices": 1,
+    "MCQ-AUD-00372.mcq-concept": 1,
+    "MCQ-AUD-00372.mcq-remember": 1
+  }
+}

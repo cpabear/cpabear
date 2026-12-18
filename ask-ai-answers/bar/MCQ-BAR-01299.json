@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01299",
+  "hash": "3f1b10b1cc8a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01299.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,400. The minimum order size cuts Eastway's orders and deliveries by 240 each, and each activity's cost falls at its rate, while the gross margin and service calls stay the same.\n\n**$14,400.** This counts only the order processing saved, 240 × $60. Each order is delivered separately, so 240 fewer orders also mean 240 fewer deliveries at $150 each.\n\n**$36,000.** This counts only the deliveries saved, 240 × $150, and leaves out the $60 of order processing on each of the 240 orders.\n\n**$50,400.** This is the answer: 240 × ($60 + $150) = $14,400 + $36,000. Service call costs of 90 × $50 = $4,500 do not change.\n\n**$150,300.** This is Eastway's customer profit after the change, $180,000 - $29,700, not the increase. Its current customer profit is $180,000 - $80,100 = $99,900, so the increase is $50,400.\n\n| Activity | Now | Proposed |\n|---|---:|---:|\n| Orders at $60 | $21,600 | $7,200 |\n| Deliveries at $150 | $54,000 | $18,000 |\n| Service calls at $50 | $4,500 | $4,500 |\n| Total activity cost | $80,100 | $29,700 |\n| Customer profit | $99,900 | $150,300 |\n\nThe $600,000 of sales is not needed, because the gross margin is given.",
+      "followups": [
+        "How would a delivery fee compare with a minimum order?",
+        "Why not spread customer costs in proportion to sales?",
+        "Should Polar drop a customer with low customer profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01299.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests customer profitability analysis, activity-based costing applied to customers instead of products.\n\nThe idea: two customers that buy the same amount can cost very different amounts to serve. One that orders in a few large, planned lots causes little order processing and few deliveries; one that orders in many small lots causes much more. Those selling and administrative costs never enter inventory, but they decide what each customer really earns.\n\nThe rule: customer profit = gross margin on the customer's purchases - the cost of the activities the customer causes, each charged at its activity rate (orders, deliveries, service calls). The analysis supports internal decisions on prices, minimum order sizes, and service levels.\n\nApplied to Polar: Eastway now causes 360 orders at $60, 360 deliveries at $150, and 90 service calls at $50, or $80,100, leaving a customer profit of $99,900. A minimum order size that brings orders and deliveries down to 120 each cuts the activity cost to $29,700, so customer profit rises to $150,300. The increase is $50,400, which is 240 fewer orders and deliveries at $210 each. Gross margin is unchanged because Eastway buys the same goods.\n\nThe chapter's section on [Activity-Based Costing for Customers](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-for-customers) works a comparison of two grocery chains.",
+      "followups": [
+        "Are customer activity costs ever included in inventory?",
+        "What else could Polar do besides a minimum order size?",
+        "Why might some activity costs not fall with fewer orders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01299.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the change in each driver.** Orders: 360 - 120 = 240 fewer. Deliveries: one per order, so also 240 fewer. Service calls: no change.\n2. **Price the savings.** Orders: 240 × $60 = $14,400. Deliveries: 240 × $150 = $36,000.\n3. **Add them.** $14,400 + $36,000 = $50,400.\n4. **Confirm with the full computation.** Now: $180,000 - ($21,600 + $54,000 + $4,500) = $99,900. Proposed: $180,000 - ($7,200 + $18,000 + $4,500) = $150,300. Increase: $150,300 - $99,900 = $50,400.\n\nCustomer profit rises by $50,400. On the exam, when a question asks for a change, price only the drivers that change, then confirm with the before and after totals if time allows.",
+      "followups": [
+        "What is Eastway's customer profit before the change?",
+        "What if service calls also fell by two thirds?",
+        "How would a fee per delivery affect customer profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01299.mcq-explain-choices": 1,
+    "MCQ-BAR-01299.mcq-concept": 1,
+    "MCQ-BAR-01299.mcq-steps": 1
+  }
+}

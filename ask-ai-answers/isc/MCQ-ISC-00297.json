@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00297",
+  "hash": "203ce1db0e1c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00297.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to send shipment data from the warehouse system to the ERP electronically. The keying errors come from typing data that already exists in the warehouse system, and capturing it once removes the keying, and with it the errors.\n\n**Have the supervisor review every invoice instead of a sample.** A full review would catch more errors, but it finds them after they are made. It adds cost and leaves the cause in place: data that already exists electronically is still keyed by hand.\n\n**Send shipment data from the warehouse system to the ERP electronically.** This is the answer. The flowchart shows a manual input of data the warehouse system already holds, the pattern the chapter's checklist calls manual re-keying, with the typical improvement \"capture the data once.\" An interface, with record counts reconciled between the two systems, removes the keying cost and the errors it causes, and lets the supervisor's review move to the interface's exceptions.\n\n**Add a second billing clerk so that invoices are keyed faster.** More staff relieves a bottleneck, but speed is not the problem here. A second clerk keying the same data by hand would make the same kind of errors.\n\n**Stop printing packing slips and have the clerk key from the warehouse screen.** This changes the source the clerk reads from, not how invoice data reaches the ERP. The data would still be keyed by hand, so the errors would remain.\n\nAll three wrong choices treat the symptom. Only the interface removes the step where the errors arise.",
+      "followups": [
+        "Where would the supervisor's review move after the change?",
+        "How does duplicate data entry differ from re-keying?",
+        "Is the re-keying step non-value-adding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00297.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests reading a flowchart for the root cause of a problem, here manual re-keying.\n\nThe idea: when a process makes errors, there are two kinds of fixes. One catches the errors after they happen, with more review or more people. The other removes the step that causes them. Reading a model for improvements means finding that step.\n\nThe rule: the chapter's checklist names manual re-keying, a manual input of data that already exists electronically, as something to look for on a diagram, and its typical improvement is to capture the data once. In value-added terms, re-keying is non-value-adding: the invoice must be created, but the data need not be typed again.\n\n| Step on Kodiak's flowchart | What it shows |\n|---|---|\n| Warehouse system records the shipment | The data already exists electronically |\n| Clerk keys customer, items, and quantities from the packing slip | Manual input of that same data: the source of the errors |\n| Supervisor reviews a sample of invoices | Catches some errors after they are made |\n\nThe root cause is the keying itself. An interface from the warehouse system to the ERP, with record counts reconciled between the two systems, removes it, and the supervisor's review can move to the interface's exceptions. A full review, a second clerk, or keying from a screen instead of a slip all leave the manual input in place. See [Reading a Model for Improvements](/isc/data-management/business-process-models#reading-a-model-for-improvements).",
+      "followups": [
+        "What other problems does the checklist say to look for?",
+        "How would the improved flowchart look?",
+        "What control should watch over the new interface?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00297.mcq-explain-choices": 1,
+    "MCQ-ISC-00297.mcq-concept": 1,
+    "MCQ-ISC-00297.mcq-remember": 1
+  }
+}

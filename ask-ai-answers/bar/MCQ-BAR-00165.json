@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00165",
+  "hash": "cfba21358bf9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00165.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000 favorable. The market size variance measures what the change in the whole market would have meant at Panda's budgeted share.\n\n**$60,000 favorable.** This is the sales quantity variance, (33,000 - 30,000) × $20 = 3,000 crates × $20. It combines the market size variance with the unfavorable market share variance.\n\n**$60,000 unfavorable.** This is the market share variance. Panda's share fell from 12% to 33,000 ÷ 300,000 = 11%, so (11% - 12%) × 300,000 × $20 = 3,000 crates × $20 = $60,000 U.\n\n**$110,000 favorable.** This applies Panda's actual 11% share to the 50,000-crate growth in the market: 50,000 × 11% × $20. The size variance holds share at the budgeted 12%, so that the loss of share stays in the market share variance.\n\n**$120,000 favorable.** This is the answer. The market grew from 250,000 to 300,000 crates, 50,000 more. At the budgeted 12% share that is 6,000 crates, × $20 = $120,000 F.\n\nThe two parts reconcile: $120,000 F - $60,000 U = $60,000 F, the quantity variance. Had Panda held its 12% share, it would have sold 36,000 crates instead of 33,000. Its sales beat budget only because the market grew; it lost ground to its competitors.",
+      "followups": [
+        "Is the market size variance controllable by management?",
+        "What does the $60,000 unfavorable share variance signal?",
+        "Why does the share variance use the actual market?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00165.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the market size variance, the part of the sales quantity variance that comes from the whole market growing or shrinking.\n\nThe idea is to separate the tide from the swimming. When the market grows, a company that merely keeps its share sells more, and that gain owes nothing to how it competed. The market size variance measures it by holding the company's share at budget:\n\nMarket size variance = (Actual market units - Budgeted market units) × Budgeted share × Budgeted average CM per unit\n\nIts partner, the market share variance, applies the change in share to the actual market, so the two add up to the sales quantity variance.\n\n| Variance | Computation | Amount |\n|---|---|---:|\n| Market size | (300,000 - 250,000) × 12% × $20 | $120,000 F |\n| Market share | (11% - 12%) × 300,000 × $20 | $60,000 U |\n| Sales quantity | (33,000 - 30,000) × $20 | $60,000 F |\n\nPanda's sales beat budget by 3,000 crates, which looks like good news. The split shows a market that grew enough to bring Panda 6,000 extra crates, and a loss of share that gave half of them back. The market size variance is $120,000 favorable.",
+      "followups": [
+        "Who answers for the $60,000 unfavorable share variance?",
+        "What data does a company need to compute these?",
+        "How would a shrinking market change the signs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00165.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the change in market size.** 300,000 - 250,000 = 50,000 crates.\n2. **Apply the budgeted share.** 50,000 × 12% = 6,000 crates.\n3. **Price at the budgeted CM.** 6,000 × $20 = $120,000. The market grew, so the variance is favorable.\n\nThe answer is $120,000 favorable.\n\nTo check: Panda's actual share was 33,000 ÷ 300,000 = 11%, so the share variance is (11% - 12%) × 300,000 × $20 = $60,000 U, and $120,000 F - $60,000 U = $60,000 F, which matches the sales quantity variance of 3,000 × $20.\n\nOn the exam, notice that Panda's own sales figures do not enter the size variance at all: the change in the market and the budgeted share carry all the information.",
+      "followups": [
+        "How many crates would Panda sell at its budgeted share?",
+        "What is Panda's market share variance?",
+        "Why not use the actual 11% share in step 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00165.mcq-explain-choices": 1,
+    "MCQ-BAR-00165.mcq-concept": 1,
+    "MCQ-BAR-00165.mcq-steps": 1
+  }
+}

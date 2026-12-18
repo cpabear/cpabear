@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01191",
+  "hash": "12ebd96785ef",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01191.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $126,000. Canceling an installment note is a disposition under §453B, and when the obligor is related to the seller, the note is valued at no less than its face amount, so all of the deferred gain is triggered.\n\n**$0.** This is the draft's treatment. Casey thinks of the cancellation as a gift to her son, not a sale. But the installment method defers gain only while she holds the note. Canceling it ends the deferral, and the disposition belongs on the 2026 schedule even though the land was sold in 2024.\n\n**$96,000.** This measures the gain from the note's $150,000 FMV: $150,000 - $54,000. FMV is the measure for a gift or a cancellation, but because Blake is Casey's son, a related person, the FMV is treated as no less than the $180,000 face.\n\n**$105,000.** This applies the 70% gross profit percentage to the $150,000 FMV. The gain on a disposition of a note is its value less its basis, not a percentage of its value, and the value here is at least the face.\n\n**$126,000.** This is the answer. The note's basis is the $180,000 balance less the 70% of it that is gain not yet reported, or $54,000. The value is the $180,000 face, so the gain is $180,000 - $54,000 = $126,000, exactly the gain still deferred. It is long-term capital gain, the character of the land Casey sold.",
+      "followups": [
+        "What if Casey had died and Blake inherited the note?",
+        "What if Casey had sold the note to a bank?",
+        "How is the note's basis computed after each payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01191.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when a seller disposes of an installment note before collecting it.\n\nThe idea: the installment method lets a seller defer gain because the cash has not arrived yet. That reason lasts only while the seller holds the note. Once she sells it, gives it away, or cancels it, §453B triggers the deferred gain in that year.\n\nThe rule: the note's basis is its unpaid balance less the gain not yet reported on it. On a sale, the gain or loss is the amount realized less that basis; on a gift or other disposition, it is the note's FMV less that basis. Canceling a note owed by a related person counts its FMV as at least its face. The gain has the character of the property originally sold. A transfer at death is not a disposition: the heir reports the gain as the payments arrive.\n\nApplied here: Casey's gross profit percentage is 70%, so the $180,000 balance carries $126,000 of unreported gain and $54,000 of basis. Canceling the note as a gift is a disposition, and because Blake is her son, the note is valued at its $180,000 face, not its $150,000 FMV. Casey recognizes $126,000 of long-term capital gain in 2026, and the disposition belongs on the 2026 schedule even though the land was sold two years earlier.\n\nSee [Selling or Giving Away the Note](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-or-giving-away-the-note).",
+      "followups": [
+        "How is a sale of the note to a bank measured?",
+        "Does a transfer of the note at death trigger gain?",
+        "What character does gain on a §1231 sale's note have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01191.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gross profit percentage.** ($300,000 - $90,000) ÷ $300,000 = 70%.\n2. **Find the unpaid balance.** $240,000 note - $60,000 collected in 2025 = $180,000.\n3. **Compute the note's basis.** $180,000 × (100% - 70%) = $54,000.\n4. **Value the note.** A gift or cancellation uses FMV, $150,000, but Blake is related, so the value is at least the $180,000 face.\n5. **Compute the gain.** $180,000 - $54,000 = $126,000, long-term capital gain like the land.\n\nThe answer is $126,000. On the exam, when a note is canceled, check first whether the obligor is related: if so, use the face amount.",
+      "followups": [
+        "What if the note's FMV had exceeded its face?",
+        "How much gain would collecting every payment have produced?",
+        "What if Casey canceled the note after the 2026 payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01191.mcq-explain-choices": 1,
+    "MCQ-TCP-01191.mcq-concept": 1,
+    "MCQ-TCP-01191.mcq-steps": 1
+  }
+}

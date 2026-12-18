@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00639",
+  "hash": "bf75ff2d1eab",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00639.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $865,000. Consolidation removes the $150,000 intercompany sale from cost of goods sold, then adds back the profit still sitting in Polar's ending inventory: $1,000,000 - $150,000 + $15,000 = $865,000.\n\n**$865,000.** This is the answer. Bear's profit on the sale was $150,000 - $100,000 = $50,000. Polar still holds 30% of the goods, so 30% × $50,000 = $15,000 of that profit is unrealized. Eliminating the sale lowers cost of goods sold by $150,000, and deferring the unrealized profit raises it by $15,000.\n\n**$900,000.** This defers the whole $50,000 profit: $1,000,000 - $150,000 + $50,000. Only the profit on goods still inside the group is unrealized. Polar sold the other 70% to outside customers, so the group has earned the $35,000 of profit on them.\n\n**$1,000,000.** This simply adds the two companies' cost of goods sold, $600,000 + $400,000, with no eliminations. A group cannot sell to itself, so the intercompany sale and its cost must come out.\n\n**$1,015,000.** This defers the $15,000 of unrealized profit but never eliminates the $150,000 intercompany sale: $1,000,000 + $15,000. Both steps are needed.\n\nThe 80% ownership is there to distract. Intercompany sales and profits are eliminated in full whatever the ownership percentage. Because this sale is downstream, Bear recorded the profit, so the whole $15,000 reduces Bear's share of income and none of it touches the noncontrolling interest.",
+      "followups": [
+        "What would consolidated sales be in this question?",
+        "How would an upstream sale change who bears the $15,000?",
+        "What happens to the $15,000 when Polar sells the goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00639.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "From the group's point of view, selling goods to an affiliate is just moving inventory from one warehouse to another. Profit is earned only when the goods are sold to an outside customer. So consolidation removes the intercompany sale and its cost of goods sold, and it removes any profit left in the buyer's ending inventory.\n\nThe book does this in two entries. First, eliminate the intercompany sale against cost of goods sold, at the full $150,000:\n\n```journal\nDec 31, Year 2\nDr. Sales (Bear)[r] 150,000\nCr. Cost of goods sold[x] 150,000\n```\n\nSecond, eliminate the unrealized profit in ending inventory: ($150,000 - $100,000) × 30% = $15,000.\n\n```journal\nDec 31, Year 2\nDr. Cost of goods sold[x] 15,000\nCr. Inventory (Polar)[a] 15,000\n```\n\nTogether they cut consolidated cost of goods sold by $150,000 - $15,000 = $135,000, so it is $1,000,000 - $135,000 = $865,000. Polar's remaining goods then sit in consolidated inventory at Bear's original cost.\n\nThe direction of the sale decides who bears the elimination, not how much is eliminated. This sale is downstream, from parent to subsidiary, so Bear recorded the profit, and the whole $15,000 reduces Bear's share of income. The 80% ownership does not enter the amount. See [Downstream Sale (Parent to Subsidiary)](/far/special-topics-and-transactions/consolidated-financial-statements#downstream-sale-parent-to-subsidiary).",
+      "followups": [
+        "Why does the 80% ownership not reduce the elimination?",
+        "How is Polar's ending inventory reported in the consolidated balance sheet?",
+        "What if the profit were given as a markup on cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00639.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the two companies' cost of goods sold.** $600,000 + $400,000 = $1,000,000.\n2. **Eliminate the intercompany sale.** The sale and its cost of goods sold come out at the selling price: $1,000,000 - $150,000 = $850,000.\n3. **Find the profit on the sale.** $150,000 - $100,000 = $50,000.\n4. **Find the unrealized part.** Polar still holds 30% of the goods: 30% × $50,000 = $15,000.\n5. **Defer it.** Unrealized profit in ending inventory increases cost of goods sold: $850,000 + $15,000 = $865,000.\n\nConsolidated cost of goods sold is $865,000.\n\nA quick check: consolidated sales fall by $150,000 and cost of goods sold by $135,000, so consolidated gross profit is $15,000 lower than the companies' combined amount, exactly the profit still in Polar's inventory. Leave the 80% out: it matters only for who bears the elimination.",
+      "followups": [
+        "What if Polar had held 60% of the goods?",
+        "Which journal entry defers the unrealized profit?",
+        "How much of Bear's profit did the group earn in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00639.mcq-explain-choices": 1,
+    "MCQ-FAR-00639.mcq-concept": 1,
+    "MCQ-FAR-00639.mcq-steps": 1
+  }
+}

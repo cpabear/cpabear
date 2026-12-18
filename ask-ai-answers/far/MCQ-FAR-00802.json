@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00802",
+  "hash": "7025082d3dd2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00802.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $115,000. Bear's modified cash basis records revenue and most expenses when cash changes hands, but it capitalizes equipment and treats the loan as a liability.\n\n**$70,000.** This deducts the full $48,000 cost of the equipment, as the pure cash basis would: $310,000 - $190,000 - $48,000 - $2,000 = $70,000. Bear capitalizes the equipment, so only depreciation reaches income: $48,000 ÷ 8 × 6/12 = $3,000 for the half year since July 1.\n\n**$105,000.** This deducts the $10,000 principal repayment. Because Bear records the loan as a liability, repaying principal reduces the liability, not income, just as the $40,000 of loan proceeds increased the liability, not revenue.\n\n**$108,000.** This accrues the $7,000 of unpaid wages. Bear's policy does not accrue wages, so they are an expense in Year 3, when they are paid.\n\n**$115,000.** This is the answer: $310,000 collected, less $190,000 paid for salaries, rent, and supplies, $3,000 of depreciation, and $2,000 of interest paid. $310,000 - $190,000 - $3,000 - $2,000 = $115,000.\n\nThe $40,000 of loan proceeds is there to distract: borrowing records a liability, not revenue, so it never touches income.",
+      "followups": [
+        "Why is the equipment depreciated for only six months?",
+        "What if Bear's policy accrued interest too?",
+        "How does Bear report the loan at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00802.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the modified cash basis builds its statement of revenues and expenses. The starting point is the cash basis: revenue when cash is collected, expenses when cash is paid. Then the entity adds the accrual treatments it has chosen, and each one changes how certain cash flows reach income.\n\nBear's policies sort every item:\n\n| Item | Treatment under Bear's policies | Effect on Year 2 income |\n|---|---|---:|\n| Collections from customers | Revenue when collected | +$310,000 |\n| Salaries, rent, and supplies paid | Expense when paid | -$190,000 |\n| Equipment bought | Capitalized and depreciated | -$3,000 |\n| Loan proceeds and principal repaid | Change the liability | None |\n| Interest paid | Expense when paid, not accrued | -$2,000 |\n| Wages owed at year-end | Not accrued | None until paid |\n\nTwo of Bear's policies keep large cash flows out of income: the $48,000 equipment purchase becomes an asset that is depreciated, $48,000 ÷ 8 × 6/12 = $3,000 for Year 2, and the loan is a liability, so neither the $40,000 borrowed nor the $10,000 repaid is revenue or expense. The policies Bear did not adopt, accruing wages and interest, leave those costs on the cash basis: the $2,000 of interest paid counts in Year 2, and the $7,000 of December wages waits until Year 3.\n\nThe result is $310,000 - $190,000 - $3,000 - $2,000 = $115,000. The chapter's Kodiak Partners example works the same way: see [Example: Preparing Modified Cash Basis Statements](/far/specialized-reporting/modified-cash-basis#example-preparing-modified-cash-basis-statements).",
+      "followups": [
+        "What would Bear's income be on the pure cash basis?",
+        "What other items might Bear choose to accrue?",
+        "What title goes on Bear's balance sheet equivalent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00802.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash collected.** $310,000 from customers is revenue on the modified cash basis.\n2. **Deduct operating costs paid.** $190,000 for salaries, rent, and supplies.\n3. **Replace the equipment purchase with depreciation.** Bear capitalizes the $48,000, so deduct only depreciation from July 1: $48,000 ÷ 8 = $6,000 a year, and $6,000 × 6/12 = $3,000.\n4. **Leave the loan out of income.** The $40,000 of proceeds and the $10,000 principal repayment change the liability.\n5. **Deduct interest paid.** Bear does not accrue interest, so the $2,000 paid on December 31 is the expense.\n6. **Leave out unpaid wages.** Bear does not accrue wages, so the $7,000 waits until it is paid in Year 3.\n7. **Compute.** $310,000 - $190,000 - $3,000 - $2,000 = $115,000.\n\nOn the exam, read the entity's stated policies first, then sort each item: capitalized, a liability, or expensed when paid.",
+      "followups": [
+        "What if Bear bought the equipment on January 1?",
+        "What if Bear accrued the December wages?",
+        "How does Bear's statement title differ from a GAAP title?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00802.mcq-explain-choices": 1,
+    "MCQ-FAR-00802.mcq-concept": 1,
+    "MCQ-FAR-00802.mcq-steps": 1
+  }
+}

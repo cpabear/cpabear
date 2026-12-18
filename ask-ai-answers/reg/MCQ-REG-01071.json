@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01071",
+  "hash": "073ff39a6c7b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01071.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Section 179 covers only property acquired by purchase, which rules out property from a related person (for an individual, a spouse, ancestors, and lineal descendants) and property with a carryover basis, such as a gift. Used property qualifies if it was purchased.\n\n**$8,000.** This counts only the new welder, as if used property could not be expensed. Used property qualifies as long as it passes the purchase test, so the trailer counts too.\n\n**$20,000.** The trailer from her brother ($12,000) and the welder from a dealer ($8,000) qualify. A brother is not on the family list for this rule, so the trailer is purchased property even though it is used.\n\n**$33,000.** This counts the forklift ($25,000) and the welder but leaves out the trailer, which turns the family list upside down. Ancestors, including a mother, are on the list; brothers and sisters are not.\n\n**$45,000.** This counts everything Nina paid for: forklift, trailer, and welder. It misses that buying from her mother is not a purchase for Section 179, whatever price she paid.\n\nThe compressor fails under every reading: a gift takes its basis from the donor, and property with a carryover basis is not purchased.\n\n| Item | From | Purchased for Section 179? |\n|---|---|---|\n| Forklift | Mother (an ancestor) | No |\n| Trailer | Brother | Yes |\n| Welder | Dealer | Yes |\n| Compressor | Gift from uncle | No |",
+      "followups": [
+        "Can a corporation expense equipment bought from its parent?",
+        "Does the forklift qualify for bonus depreciation?",
+        "What about equipment Nina inherits from her uncle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01071.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the purchase requirement for Section 179.\n\nThe idea: the table in the chapter says which classes of property qualify for Section 179, but how an asset was acquired matters too. Section 179 is meant for buying business property, not for moving property within a family or a corporate group, so the Code defines purchase narrowly, and some acquisitions do not count even when money changes hands.\n\nThe rule: Section 179 covers only property acquired by purchase. Property does not qualify if it was acquired from a related person whose losses on a sale to the taxpayer would be disallowed, with an individual's family limited for this purpose to a spouse, ancestors, and lineal descendants; by one member of a controlled group of corporations from another; with a basis carried over from the transferor, as with a gift; or from a decedent. Used property qualifies if it was purchased. The same purchase test decides whether used property gets bonus depreciation.\n\nApplied here: the forklift came from Nina's mother, an ancestor, so it is not purchased. The compressor was a gift with a carryover basis, so it is not purchased either. Her brother is not on the family list, so the used trailer qualifies, and the new welder from a dealer plainly does. Nina may expense up to $12,000 + $8,000 = $20,000.\n\nSee [Section 179 Property Must Be Purchased](/reg/property-transactions/how-to-review-a-depreciation-schedule#section-179-property-must-be-purchased).",
+      "followups": [
+        "Would a trailer bought from her daughter qualify?",
+        "How is the forklift depreciated instead?",
+        "Does used property bought from a stranger get bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01071.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each item for a purchase.** Ask who it came from and how its basis was set.\n2. **Forklift, from her mother.** A mother is an ancestor, a related person: not purchased. $0.\n3. **Trailer, from her brother.** Siblings are not on the family list: purchased. $12,000.\n4. **Welder, from a dealer.** Purchased from an unrelated seller: $12,000 + $8,000 = $20,000.\n5. **Compressor, a gift.** Carryover basis: not purchased. $0.\n6. **Check the limits.** Business income is far above $20,000, and the dollar limit does not bind.\n\nNina may expense $20,000. On the exam, check how each asset was acquired before checking whether its class qualifies.",
+      "followups": [
+        "What if Nina bought the forklift from her aunt?",
+        "What if Nina had bought the compressor from her uncle?",
+        "How does the business income limit work for Nina?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01071.mcq-explain-choices": 1,
+    "MCQ-REG-01071.mcq-concept": 1,
+    "MCQ-REG-01071.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00186",
+  "hash": "00d06e659f8a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00186.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. An early withdrawal from a SIMPLE IRA within the first 2 years of participation bears a 25% additional tax instead of 10%.\n\n**$0.** This applies the exception for employees who leave a job in or after the year they turn 55. Lee, at 56, would meet the age test, but that exception belongs to employer plans such as a 401(k). A SIMPLE IRA is an IRA, and IRAs have no such exception.\n\n**$1,200.** This uses the usual 10% rate: $12,000 × 10% = $1,200. Lee first participated in September 2025 and withdrew in June 2026, inside the first 2 years, so the rate is 25%.\n\n**$2,400.** This uses 20%: $12,000 × 20% = $2,400. Twenty percent is the rate an employer plan must withhold from a distribution paid to an employee, not the rate of any additional tax.\n\n**$3,000.** This is the answer. Lee is under 59½, no exception applies, and the withdrawal falls within 2 years of first participating: $12,000 × 25% = $3,000.\n\nThe $12,000 is also ordinary income, since the account holds no basis. Buying a boat is not an exception to the additional tax.",
+      "followups": [
+        "When does Lee's 2-year period end?",
+        "What rate would apply to a withdrawal in 2028?",
+        "Would the answer change if Lee were 60?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00186.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the higher additional tax on early SIMPLE IRA withdrawals, and why the age-55 exception does not help.\n\nIn plain English, a SIMPLE IRA is sponsored by an employer, but the money sits in an IRA in the employee's name, so the IRA withdrawal rules apply. Congress added one extra deterrent: an employee who pulls money out within the first 2 years of participating pays a steeper additional tax, so the plan is not used as a short-term savings account.\n\nThe rules from the chapter:\n\n1. Withdrawals from a SIMPLE IRA follow the IRA rules: ordinary income, with a 10% additional tax before 59½ unless an exception applies.\n2. During the first **2 years** of an employee's participation, the additional tax is **25%** instead of 10%.\n3. The exception for employees who leave a job in or after the year they turn 55 applies only to employer plans, not to IRAs, SIMPLE IRAs included.\n\n| Fact | Effect |\n|---|---|\n| Lee is 56, under 59½ | Additional tax applies unless an exception covers it |\n| Lee left Kodiak at 56 | No help: the age-55 exception is for employer plans, not IRAs |\n| First participated September 2025, withdrew June 2026 | Inside the 2-year period: 25% rate |\n| $12,000 withdrawn, no basis | All ordinary income |\n\nThe additional tax is $12,000 × 25% = $3,000. See [SEP and SIMPLE IRAs](/tcp/personal-financial-planning/#sep-and-simple-iras).",
+      "followups": [
+        "What if Lee's account had been in a 401(k) instead?",
+        "Would a SEP IRA withdrawal face the 25% rate?",
+        "Which employers can sponsor a SIMPLE IRA plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00186.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the age.** Lee is 56, under 59½, so the additional tax applies unless an exception covers the withdrawal.\n2. **Test the age-55 exception.** It applies only to distributions from an employer plan, such as a 401(k). A SIMPLE IRA is an IRA, so it does not apply.\n3. **Look for another exception.** Buying a boat is not one.\n4. **Measure the participation period.** Lee began in September 2025 and withdrew in June 2026, less than 2 years later.\n5. **Pick the rate.** Inside the first 2 years, the SIMPLE IRA rate is 25%, not 10%.\n6. **Compute the additional tax.** $12,000 × 25% = $3,000.\n\nAnswer: $3,000.\n\nExam tip: when a question gives the date an employee started participating in a SIMPLE IRA, it is almost always testing the 2-year rule.",
+      "followups": [
+        "How much of the $12,000 is ordinary income?",
+        "What if Lee had waited until October 2027?",
+        "What would Lee owe if the account were a 401(k)?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00186.mcq-explain-choices": 1,
+    "MCQ-TCP-00186.mcq-concept": 1,
+    "MCQ-TCP-00186.mcq-steps": 1
+  }
+}

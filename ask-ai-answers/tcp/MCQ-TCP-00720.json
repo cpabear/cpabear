@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00720",
+  "hash": "a997ef8e73d2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00720.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000; $32,000. Jesse's §1244 loss is ordinary only up to the $100,000 joint limit, and the excess is a capital loss that runs through the normal capital loss rules.\n\n**$100,000; $32,000.** This is the answer. Jesse bought the shares directly from Honey Security for money, and Honey had received only $600,000 for its stock, within $1,000,000, so the stock is §1244 stock. The worthless shares are treated as sold on the last day of 2027, for a $140,000 loss. The first $100,000 is ordinary. The other $140,000 - $100,000 = $40,000 is a long-term capital loss, since Jesse held the shares from 2023. It offsets Rowan's $5,000 gain, leaving $40,000 - $5,000 = $35,000 of net capital loss, of which $3,000 is deducted against ordinary income and $35,000 - $3,000 = $32,000 carries over to 2028.\n\n**$100,000; $35,000.** This nets the capital loss against Rowan's gain but leaves out the $3,000 of net capital loss deductible against ordinary income each year.\n\n**$100,000; $37,000.** This deducts $3,000 against ordinary income but skips the first step, offsetting Rowan's $5,000 capital gain: $40,000 - $3,000 = $37,000. Capital losses offset capital gains first, then up to $3,000 of ordinary income.\n\n**$140,000; $0.** This treats the whole loss as ordinary. Section 1244 limits the ordinary loss to $100,000 a year on a joint return, and any loss above the limit is a capital loss.\n\nThat Honey failed in May does not change the year or the holding period: worthless stock is treated as sold on December 31.",
+      "followups": [
+        "What if Jesse and Rowan filed separate returns?",
+        "What if Jesse had bought the shares from a founder?",
+        "How will the $32,000 carryover be used in 2028?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00720.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the §1244 ordinary loss limit with the regular capital loss rules.\n\nIn plain English, §1244 turns a loss on small business stock into an ordinary loss, but only up to an annual limit. Whatever is left over is a capital loss, and it goes through the usual capital loss path: it offsets capital gains first, then up to $3,000 of other income, and any rest carries forward.\n\nThe rules:\n\n1. §1244 stock: issued by a domestic corporation whose total capitalization was $1,000,000 or less, for money or property, to the original holder, with an active business.\n2. Worthless stock is treated as sold on the **last day of the taxable year**.\n3. The ordinary loss is limited to **$50,000** a year, or **$100,000** on a joint return. Any loss above the limit is a **capital loss**.\n4. A capital loss offsets capital gains, then up to $3,000 of ordinary income; the rest carries forward.\n\n| Step | Amount |\n|---|---:|\n| Loss on Jesse's shares | $140,000 |\n| §1244 ordinary loss (joint limit) | (100,000) |\n| Long-term capital loss | 40,000 |\n| Offset Rowan's capital gain | (5,000) |\n| Net capital loss | 35,000 |\n| Deducted against ordinary income | (3,000) |\n| Carryover to 2028 | $32,000 |\n\nThat is why the answer is $100,000; $32,000. See [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-3).",
+      "followups": [
+        "Why is the $40,000 a long-term loss?",
+        "Can S corporation stock qualify under §1244?",
+        "Does the active business test look back five years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00720.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Qualify the stock.** Newly issued to Jesse for $140,000 by a domestic operating company with $600,000 of total capitalization and an active business: §1244 stock.\n2. **Measure the loss.** Worthless in 2027, treated as sold on December 31, 2027: a $140,000 loss.\n3. **Apply the joint limit.** $100,000 is ordinary.\n4. **Find the capital loss.** $140,000 - $100,000 = $40,000, long-term because the shares were held since 2023.\n5. **Offset capital gains.** $40,000 - Rowan's $5,000 gain = $35,000 net capital loss.\n6. **Deduct up to $3,000.** $35,000 - $3,000 = $32,000.\n7. **Answer in the order asked.** Ordinary loss first, then carryover: $100,000; $32,000.\n\nAnswer: $100,000; $32,000.\n\nWhen a §1244 loss exceeds the limit, the question usually keeps going. Follow the excess through capital gains, then the $3,000, before you stop.",
+      "followups": [
+        "What if Rowan's capital gain had been $50,000?",
+        "What if the shares had cost $90,000?",
+        "What is the limit for a single filer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00720.mcq-explain-choices": 1,
+    "MCQ-TCP-00720.mcq-concept": 1,
+    "MCQ-TCP-00720.mcq-steps": 1
+  }
+}

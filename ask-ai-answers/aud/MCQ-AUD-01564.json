@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01564",
+  "hash": "2381e6803135",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01564.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to test 100 purchase orders instead of 50. Sampling risk exists only because the auditor looks at part of the population, so only a larger sample reduces it; the other steps reduce nonsampling risk.\n\n**Test 100 purchase orders instead of 50.** This is the answer. The larger the sample, the more closely its deviation rate is likely to track the rate in all 6,000 purchase orders, so the chance that the sample leads to a different conclusion from a test of the whole population falls. Testing every purchase order would eliminate sampling risk.\n\n**Have a senior review the work on every sampled item.** Supervision catches errors such as a staff auditor overlooking a missing approval. That is nonsampling risk. It does nothing about whether the 50 purchase orders happen to look better or worse than the population.\n\n**Define in writing what counts as a deviation first.** This is good planning, and the auditor should define a deviation before testing begins. It reduces the risk of misjudging the evidence, a nonsampling risk, not the risk that the sample is unrepresentative.\n\n**Assign staff trained in Grizzly's approval process.** Trained staff are less likely to miss or misread a deviation, another nonsampling risk. The same 50 items are just as likely to differ from the population as before.\n\n| Step | Risk it reduces |\n|---|---|\n| Larger sample | Sampling risk |\n| Senior review | Nonsampling risk |\n| Defining a deviation first | Nonsampling risk |\n| Trained staff | Nonsampling risk |",
+      "followups": [
+        "Can a larger sample ever reduce nonsampling risk?",
+        "Is choosing the wrong population a sampling or nonsampling risk?",
+        "Does testing every purchase order eliminate all audit risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01564.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between sampling risk and nonsampling risk, and what reduces each.\n\nThe idea: there are two ways a sample-based conclusion can go wrong. The sample can happen to be unlike the population, which is the price of not looking at everything. Or the auditor can make a mistake that has nothing to do with which items were drawn.\n\nThe rule:\n\n- **Sampling risk** is the risk that the auditor's conclusion from a sample differs from the conclusion the auditor would reach if the entire population were tested. Larger samples reduce it, and testing 100% of the items eliminates it.\n- **Nonsampling risk** is the risk of a wrong conclusion for any other reason: choosing a procedure that cannot detect the problem, misreading the evidence, or failing to recognize a deviation. A larger sample does nothing for it. Adequate planning, supervision, and the firm's quality management reduce it.\n\nApplied to Grizzly: the partner wants less sampling risk, so the only lever is sample size. Testing 100 purchase orders instead of 50 makes the sample more likely to reflect all 6,000. Senior review, a written definition of a deviation, and trained staff all make the auditor less likely to mishandle the evidence. They are worth doing, but they reduce nonsampling risk.\n\nSee [Sampling Risk and Nonsampling Risk](/aud/audit-sampling/audit-sampling-concepts#sampling-risk-and-nonsampling-risk).",
+      "followups": [
+        "Why can vouching recorded payables never find unrecorded ones?",
+        "What are the four kinds of sampling risk?",
+        "Does nonstatistical sampling have more nonsampling risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01564.mcq-explain-choices": 1,
+    "MCQ-AUD-01564.mcq-concept": 1
+  }
+}

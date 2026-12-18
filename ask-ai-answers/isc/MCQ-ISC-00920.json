@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00920",
+  "hash": "93b02584cac1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00920.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is UsefulLife. Under Kodiak's policy, the useful life belongs to the asset class, so it reaches AssetID only through AssetClass, a non-key field. That is a transitive dependency, which third normal form forbids.\n\n**AcquisitionDate.** Each asset was acquired on its own date, so the date is a fact about the asset, and AssetID determines it directly. Two assets in the same class can have different dates.\n\n**Cost.** Each asset's cost is a fact about that asset and varies from asset to asset, so it also depends directly on the key.\n\n**UsefulLife.** This is the answer. AssetID determines AssetClass, and AssetClass determines UsefulLife (5 years for every vehicle, 7 for every piece of furniture). The life describes the class, not the asset. Stored on every asset row, it repeats on an average of 300 rows per class (3,600 assets in 12 classes), so a change to one class's life must be made on every one of its rows, and a missed row leaves the class with two lives.\n\n**AssetClass.** This names the middle of the chain rather than its end. Each asset belongs to one class, so AssetID determines AssetClass directly. AssetClass is the field that UsefulLife depends on, and it stays in FixedAssets as a foreign key to a new AssetClasses table, just as CustomerID stays in Bear Co.'s Invoices.\n\nThe table passes first and second normal form: every field holds one value, and a single-field key cannot have a partial dependency.",
+      "followups": [
+        "What would the AssetClasses table look like?",
+        "What if some assets had useful lives of their own?",
+        "Why can't this table have a partial dependency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00920.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests third normal form and the transitive dependency it removes.\n\nIn plain English, every field in a table should describe the thing the key identifies. When a field describes something else that the row merely refers to, such as the asset's class, it belongs in that other thing's table.\n\nThe rule: a table is in **third normal form (3NF)** when it is in second normal form and no non-key field depends on another non-key field. A chain in which the key determines field A and field A determines field B is a **transitive dependency**. The fix moves B to a table keyed by A and leaves A behind as a foreign key.\n\nApplied to Kodiak's FixedAssets table: AssetID determines AssetClass, and the policy of one life per class means AssetClass determines UsefulLife. So UsefulLife depends on the key only through AssetClass. The table is already in 2NF, because its key is a single field. Moving UsefulLife to an AssetClasses table keyed by AssetClass stores each class's life once, so a policy change is one edit and every asset in the class follows it. AcquisitionDate and Cost describe the asset itself and stay.\n\nIt is the same pattern as Bear Co.'s Invoices table, where CustomerName and CreditLimit depended on CustomerID. See [Third Normal Form](/isc/data-management/normalization-and-database-review#third-normal-form).",
+      "followups": [
+        "How do I tell a foreign key from a transitive dependency?",
+        "Is the split into AssetClasses lossless?",
+        "What anomalies does storing UsefulLife on each asset cause?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00920.mcq-explain-choices": 1,
+    "MCQ-ISC-00920.mcq-concept": 1
+  }
+}

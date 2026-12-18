@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00895",
+  "hash": "71cfe2d66982",
+  "answers": [
+    {
+      "id": "MCQ-REG-00895.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. The $7,500 limit is shared by all of Nina's IRAs, and traditional contributions count against it first. Her $5,000 traditional contribution fits within the limit, and because her MAGI is below the phase-out range, all of it is deductible even though she is an active participant in a 401(k).\n\n**$0.** This denies the deduction because Nina participates in her employer's 401(k). Active participation does not bar the deduction; it only phases it out over a MAGI range. Nina's MAGI is below that range, so nothing is phased out.\n\n**$4,500.** This lets the Roth contribution use the limit first: $7,500 - $3,000 = $4,500 of room left for the traditional IRA. The order runs the other way. Traditional contributions count first, and the Roth IRA gets only what is left, so the excess sits in the Roth IRA, not the traditional one.\n\n**$5,000.** This is the answer. The traditional contribution uses $5,000 of the $7,500 limit, and all of it is deductible. That leaves $7,500 - $5,000 = $2,500 for the Roth IRA, so $3,000 - $2,500 = $500 of the Roth contribution is an excess contribution. It carries a 6% excise tax for each year it stays in the account at year-end, unless Nina withdraws it, with its earnings, by the due date of her return, including extensions.\n\n**$7,500.** This adds the two contributions, $8,000, and deducts up to the limit, as though Roth contributions were deductible. They never are. Only the $5,000 traditional contribution can be deducted.\n\nHer $60,000 of wages is far more than the contributions, so the compensation limit plays no part, and at 35 she gets no catch-up contribution.",
+      "followups": [
+        "How does Nina avoid the 6% tax on the excess?",
+        "What if Nina's MAGI fell inside the phase-out range?",
+        "Does Roth eligibility phase out at higher MAGI too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00895.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how traditional and Roth IRAs share one annual limit, and when a traditional contribution is deductible.\n\n**One limit per person.** A taxpayer with earned income may contribute up to the annual limit, $7,500 for 2026, across all of her IRAs, traditional and Roth together. A second account does not bring a second limit.\n\n**Traditional first.** Traditional contributions count against the limit first. The Roth limit is whatever is left, so when the two together run over the limit, the excess sits in the Roth IRA.\n\n**Deductibility.** A traditional contribution within the limit is fully deductible unless the taxpayer is an active participant in an employer plan. Even then, the deduction phases out only over a MAGI range. Roth contributions are never deductible.\n\n| Nina's contribution | Amount | Within the limit | Result |\n|---|---:|---:|---|\n| Traditional IRA | $5,000 | $5,000 | Fully deductible |\n| Roth IRA | 3,000 | 2,500 | $500 excess |\n| Total | $8,000 | $7,500 | |\n\nNina is an active participant in her 401(k), but her MAGI is below the phase-out range, so the whole $5,000 traditional contribution is deductible. The $500 that does not fit is an excess Roth contribution, which carries a 6% excise tax unless she withdraws it, with its earnings, by the due date of her return, including extensions. The deduction is $5,000. See [IRA Contributions](/reg/taxation-of-individuals/adjustments-and-deductions#ira-contributions).",
+      "followups": [
+        "Is the 6% excise tax charged again next year?",
+        "What if both contributions had gone to Roth IRAs?",
+        "How does a nondeductible traditional contribution create basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00895.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the limit.** Nina is 35, so there is no catch-up contribution: her 2026 limit is $7,500, shared by her traditional and Roth IRAs. Her $60,000 of wages is more than enough compensation to support it.\n2. **Apply the traditional contribution first.** $5,000 is within the $7,500 limit, so all of it is a regular traditional contribution.\n3. **Test the deduction.** Nina is an active participant in her employer's 401(k), so check the phase-out. Her MAGI is below the range, so nothing is phased out: $5,000 is deductible.\n4. **Give the Roth what is left.** $7,500 - $5,000 = $2,500 of room for the Roth IRA. She contributed $3,000, so $3,000 - $2,500 = $500 is an excess contribution.\n5. **Deal with the excess.** Roth contributions are never deductible, so the excess does not change the deduction. It carries a 6% excise tax, $500 × 6% = $30, for each year it stays in the IRA at year-end, unless she withdraws it with its earnings by the due date of her return, including extensions.\n6. **Answer.** Nina deducts $5,000.\n\nOn the exam, when a taxpayer contributes to both kinds of IRA, fill the limit with the traditional contribution first; the Roth IRA takes only what is left.",
+      "followups": [
+        "What if Nina were 52 instead of 35?",
+        "Could a contribution made in April 2027 count for 2026?",
+        "What if Nina had put $8,000 in the traditional IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00895.mcq-explain-choices": 1,
+    "MCQ-REG-00895.mcq-concept": 1,
+    "MCQ-REG-00895.mcq-steps": 1
+  }
+}

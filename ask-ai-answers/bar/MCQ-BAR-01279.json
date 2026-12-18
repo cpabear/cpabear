@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01279",
+  "hash": "929acb0af06a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01279.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,000. A flexible budget restates the budget for the activity actually achieved, using the budgeted cost behavior: the fixed cost stays, and the variable cost is recomputed at actual hours.\n\n**$9,000.** This is only the variable part, $1.50 × 6,000. A flexible budget flexes the variable cost but keeps the $4,000 of fixed cost, which Panda incurs whatever its hours.\n\n**$11,500.** This is the static budget, $4,000 + ($1.50 × 5,000), set for the 5,000 hours Panda planned. Panda used 6,000 hours, and 1,000 more hours should cost $1,500 more. Comparing actual cost with the static budget mixes that volume effect with spending.\n\n**$12,600.** This is the actual cost, the amount being evaluated, not the benchmark. The flexible budget says what the cost should have been at 6,000 hours, so that actual cost can be compared with it.\n\n**$13,000.** This is the answer: $4,000 + ($1.50 × 6,000) = $4,000 + $9,000.\n\n| Measure | Machine hours | Maintenance cost |\n|---|---:|---:|\n| Static budget | 5,000 | $11,500 |\n| Flexible budget | 6,000 | $13,000 |\n| Actual | 6,000 | $12,600 |\n\nAgainst the flexible budget, Panda spent $400 less than it should have for 6,000 hours, a favorable flexible budget variance. Against the static budget it looks $1,100 over, but $1,500 of that gap is just the cost of the extra hours.",
+      "followups": [
+        "How was the $4,000 plus $1.50 formula estimated?",
+        "What would the flexible budget be at 4,500 hours?",
+        "Why is the static budget a poor benchmark here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01279.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the flexible budget, the benchmark that turns a budget into a control tool.\n\nThe idea: a budget set at the start of the month assumes a level of activity. If the plant runs more hours than planned, it should spend more on anything variable, and that is not a failure of cost control. To judge spending fairly, you need a budget for the hours actually worked.\n\nThe rule: a static budget is set for the activity planned. A flexible budget restates the budget for the activity actually achieved, using the budgeted cost behavior:\n\nFlexible budget = Fixed cost + (Variable rate × Actual activity)\n\nThis is the cost formula from the high-low method, applied to actual activity instead of planned activity.\n\nApplied to Panda: the formula is $4,000 plus $1.50 per machine hour. At the 6,000 hours actually used, the flexible budget is $4,000 + $9,000 = $13,000. Actual cost of $12,600 is $400 below it, so Panda spent less than it should have for the hours it worked. The static budget of $11,500, for 5,000 hours, would make Panda look $1,100 over budget, but only because it worked 1,000 more hours than planned.\n\nThe chapter's [Variance Analysis](/bar/business-analysis-historical/managerial-and-cost-accounting#variance-analysis) section introduces flexible budgets, and the cost formula comes from [Separating Mixed Costs: The High-Low Method](/bar/business-analysis-historical/managerial-and-cost-accounting#separating-mixed-costs-the-high-low-method).",
+      "followups": [
+        "Why does a static budget mislead when volume changes?",
+        "How would Panda budget maintenance for a whole year?",
+        "Does the fixed $4,000 ever change in a flexible budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01279.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the cost formula.** $4,000 fixed plus $1.50 per machine hour.\n2. **Use actual activity, not planned.** Panda used 6,000 hours; the 5,000 planned hours belong to the static budget.\n3. **Compute the variable part.** $1.50 × 6,000 = $9,000.\n4. **Add the fixed part.** $4,000 + $9,000 = $13,000.\n5. **Compare, if asked.** Actual $12,600 - flexible $13,000 = $400 under, favorable. The static budget would be $4,000 + $7,500 = $11,500.\n\nThe flexible budget is $13,000. On the exam, the flexible budget always uses actual activity with budgeted rates; actual cost never goes into it.",
+      "followups": [
+        "How would the answer change at 5,500 hours?",
+        "What if actual cost had been $13,500?",
+        "How do I compute the flexible budget variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01279.mcq-explain-choices": 1,
+    "MCQ-BAR-01279.mcq-concept": 1,
+    "MCQ-BAR-01279.mcq-steps": 1
+  }
+}

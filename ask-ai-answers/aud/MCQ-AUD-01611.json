@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01611",
+  "hash": "6f7e086ea3a2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01611.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. Inventory is written down item by item to net realizable value, the selling price less the costs to sell, and January sales made before the report date are evidence of it.\n\n**$0.** This compares the totals: cost of $95,000 against net realizable value of $48,000 + $28,000 + $19,000 = $95,000. Polar applies the rule item by item, so Alpine's $8,000 cushion cannot cover the shortfalls on Birch and Cedar.\n\n**$5,000.** This compares cost with the selling price and forgets the costs to sell. Birch then looks fine, since $31,000 is above its $30,000 cost, and Cedar's write-down comes out at $25,000 - $20,000 = $5,000. Net realizable value deducts the costs to sell, which changes both.\n\n**$6,000.** This writes down only Cedar, the product that sold for less than its cost, and does it correctly: $25,000 - $19,000. It misses Birch, which sold above cost but not by enough to cover its $3,000 of costs to sell. The test is net realizable value, not the selling price.\n\n**$8,000.** This is the answer. Birch: $31,000 - $3,000 = $28,000, which is $2,000 below cost. Cedar: $20,000 - $1,000 = $19,000, which is $6,000 below cost. Alpine needs nothing. The total is $2,000 + $6,000 = $8,000.\n\n| Product | Cost | Net realizable value | Write-down |\n|---|---:|---:|---:|\n| Alpine | $40,000 | $48,000 | $0 |\n| Birch | $30,000 | $28,000 | $2,000 |\n| Cedar | $25,000 | $19,000 | $6,000 |\n| Total | $95,000 | $95,000 | $8,000 |\n\nThe 20% normal profit margin is not used. It matters only under the lower of cost or market rule, which applies to LIFO and the retail method, not to Polar's FIFO inventory.",
+      "followups": [
+        "How does the auditor test the cost half of valuation?",
+        "Why are January sales evidence of year-end value?",
+        "How would LIFO change the measurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01611.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor uses sales after year-end to test the net realizable value half of inventory valuation.\n\nThe idea: inventory should not sit on the balance sheet at more than the company will get for it. If a product's selling price, after the costs of selling it, falls short of its cost, the shortfall is a loss to recognize now, not when the goods are sold.\n\nThe rule: inventory under FIFO or average cost is measured at the lower of cost and net realizable value, the selling price less the costs to complete and sell. The auditor tests cost by vouching unit costs and tests net realizable value by comparing carrying amounts with selling prices after year-end, less those costs. An item that sold in January for less than its cost needs a write-down, and so does one whose January price, less its costs to sell, falls below cost.\n\nApplied to Polar, item by item: Alpine's net realizable value of $48,000 is above its $40,000 cost. Birch's $28,000 is $2,000 below its $30,000 cost, and Cedar's $19,000 is $6,000 below its $25,000 cost. The auditor expects a write-down of $8,000. The normal profit margin belongs to the lower of cost or market rule, which FIFO inventory does not use.\n\nSee [Valuation](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#valuation).",
+      "followups": [
+        "What other evidence supports net realizable value?",
+        "How does the auditor find obsolete or slow-moving goods?",
+        "Who decides the obsolescence reserve, management or the auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01611.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find each product's net realizable value.** Selling price less costs to sell: Alpine $52,000 - $4,000 = $48,000; Birch $31,000 - $3,000 = $28,000; Cedar $20,000 - $1,000 = $19,000.\n2. **Compare each with cost.** Alpine: $48,000 is above $40,000, so no write-down. Birch: $30,000 - $28,000 = $2,000. Cedar: $25,000 - $19,000 = $6,000.\n3. **Add the write-downs.** $0 + $2,000 + $6,000 = $8,000.\n4. **Set aside the unused fact.** The 20% normal profit margin applies only under lower of cost or market, not to FIFO inventory.\n\nThe write-down is $8,000. On the exam, when the stem says item by item, build a small table and never let one item's cushion offset another's shortfall.",
+      "followups": [
+        "What if Cedar had not sold by the report date?",
+        "Do costs to complete count in net realizable value?",
+        "How does the write-down affect cost of sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01611.mcq-explain-choices": 1,
+    "MCQ-AUD-01611.mcq-concept": 1,
+    "MCQ-AUD-01611.mcq-steps": 1
+  }
+}

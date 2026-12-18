@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00428",
+  "hash": "61491f96b232",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00428.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is gray-hat hacker. She probed Polar's portal without permission, but with no malicious intent: she took nothing, asked for nothing, and reported the flaw.\n\n**Black-hat hacker.** A black hat breaks in for gain or to cause harm. The researcher copied no data, demanded no payment, and told Polar about the flaw so it could be fixed. Probing without permission does not make someone a black hat when the intent is not malicious.\n\n**Gray-hat hacker.** This is the answer. A gray hat probes without the owner's permission but without malicious intent. Her good intentions show in what she did afterward, and her lack of permission shows in what she did first. Reporting the flaw does not turn unauthorized probing into authorized testing.\n\n**Hacktivist.** A hacktivist attacks to promote a political or social cause. The stem says she promoted no cause, which rules this out.\n\n**White-hat hacker.** A white hat tests systems with the owner's permission, as a penetration tester does. Polar never gave permission, and permission is what separates a white hat from the rest. A helpful report after the fact does not supply it.\n\nThe SQL injection flaw is only a detail of what she found. The type of flaw plays no part in how she is classified.",
+      "followups": [
+        "What would make a penetration tester a white-hat hacker?",
+        "How do script kiddies differ from gray-hat hackers?",
+        "Why do NIST publications use the word \"adversary\"?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00428.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the chapter sorts hackers, which comes down to two facts: whether the person had the owner's permission, and what the person intended.\n\n\"Hacker,\" \"attacker,\" and \"adversary\" all mean someone who tries to compromise a system. Within that group, hackers are sometimes labeled by hat color:\n\n| Label | Permission from the owner? | Intent |\n|---|---|---|\n| White hat (ethical hacker) | Yes | Test the system, as a penetration tester does |\n| Gray hat | No | Not malicious |\n| Black hat | No | Gain or harm |\n\nPermission is the first fork. Only a white hat has it, so anyone who probes without it is either gray or black, and intent decides between those two.\n\nApply that to the researcher. She had no connection to Polar and never asked, so she cannot be a white hat, however helpful her report. Her conduct shows no malicious intent: she copied no data, asked for no payment, and sent a description of the flaw to Polar's security team so it could be fixed. That rules out black hat. She also promoted no cause, so she is not a hacktivist, a label defined by motivation rather than permission. Probing without permission but without malice makes her a gray-hat hacker. See [Types of Threat Agents](/isc/security/threats-and-attacks#types-of-threat-agents).",
+      "followups": [
+        "Is a gray-hat hacker an internal or external threat?",
+        "What motivates hacktivists compared with organized crime?",
+        "How sophisticated are script kiddies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00428.mcq-explain-choices": 1,
+    "MCQ-ISC-00428.mcq-concept": 1,
+    "MCQ-ISC-00428.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01686",
+  "hash": "0d93055c7ee1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01686.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the representation that management intends to sell the division and defer capital spending. Beyond the representations required on every audit, the auditor requests additional ones when they are needed to support other evidence, and management's plans when there is substantial doubt about going concern are a leading example.\n\n**All transactions have been recorded and reflected in the statements.** This is one of the representations about management's responsibilities, together with preparing and fairly presenting the statements and providing all relevant information and access. The auditor requests it on every audit, so the going concern doubt does not add it.\n\n**All subsequent events requiring adjustment or disclosure were reflected.** The subsequent events representation is one of the specific matters requested on every audit. It matters to Kodiak, but it would be in the letter even if Kodiak were healthy.\n\n**The methods and assumptions in accounting estimates are appropriate.** The representation on accounting estimates is also requested on every audit. Going concern doubts may make some estimates harder, but this representation is not the one the circumstances add.\n\n**Management intends to sell the division and defer capital spending.** This is the answer. Whether management will carry out its plans is a matter of intent that exists only in management's mind, so a written representation is an important part of the evidence. It supports, but does not replace, the auditor's own evaluation of whether the plans can be carried out.\n\nThe $1,400,000 net loss is background. It helps explain the doubt but does not change which representations are requested.",
+      "followups": [
+        "Is a representation about plans enough to remove the doubt?",
+        "What other intentions call for an additional representation?",
+        "Can materiality limit the representations in this letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01686.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between the representations required on every audit and the additional ones the auditor requests when the circumstances call for them.\n\nThe idea: some matters come up on every audit, so the letter always covers them. Others arise only in some engagements, and when the evidence on them depends on what management knows or intends, the auditor asks management to put that in writing too.\n\nThe rule: on every audit, management represents its responsibilities (preparing the statements, providing all information and access, recording all transactions), its knowledge of fraud and noncompliance, and its belief about specific matters: uncorrected misstatements, litigation and claims, accounting estimates, related parties, and subsequent events. The auditor requests additional representations when they are needed to support other evidence, such as management's plans when there is substantial doubt about going concern, or its intent and ability to carry out a planned course of action.\n\nApplied to Kodiak: the losses and the loan default raise substantial doubt, and management's response is a plan to sell a division and defer capital spending. That plan is intent, which only management can confirm, so the auditor requests a representation about it. The other three choices are required representations that would be in the letter in any case.\n\nSee [Representations the Auditor Must Request](/aud/completing-the-audit-and-reporting/written-representations#representations-the-auditor-must-request).",
+      "followups": [
+        "Which representations does materiality not limit?",
+        "What fraud representations are required on every audit?",
+        "What must management represent about related parties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01686.mcq-explain-choices": 1,
+    "MCQ-AUD-01686.mcq-concept": 1
+  }
+}

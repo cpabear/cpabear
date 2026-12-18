@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00753",
+  "hash": "cb75b2026c6b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00753.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000; without donor restrictions. A contributed nonfinancial asset is recognized at its fair value on the date of the gift, and only a donor can restrict it.\n\n**$60,000; without donor restrictions.** This uses the rancher's cost. What the donor paid years ago says nothing about the land's value today. Bruin records the gift at fair value, whatever the donor's cost.\n\n**$150,000; without donor restrictions.** This uses the county's assessed value. An assessment is set for property taxes, a different purpose, and is not fair value. The independent appraisal is the best evidence of fair value here.\n\n**$180,000; with donor restrictions.** The amount is right, but the class is not. The plan to build a reading center is the board's own decision, which it can change. The rancher imposed no restriction, and a gift of a long-lived asset is without donor restrictions unless the donor says how long it must be used.\n\n**$180,000; without donor restrictions.** This is the answer. The land is recognized at its $180,000 appraised fair value, and with no donor restriction on its use or sale, the gift is without donor restrictions, whatever the board plans.\n\n```journal\nDr. Land[a] 180,000\nCr. Contributions of nonfinancial assets[r] 180,000\n```\n\nThe statement of activities shows the gift on its own line, apart from contributions of cash and other financial assets.",
+      "followups": [
+        "Why is the board's building plan not a restriction?",
+        "When would a land gift be with donor restrictions?",
+        "How is the land shown in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00753.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two separate decisions for a gift of a nonfinancial asset: how much to record and which class of net assets it belongs to.\n\n**Amount.** A contributed nonfinancial asset is recognized at its fair value on the date of the gift. The donor's cost is history, and an assessed value is set for taxes. An independent appraisal is the best evidence of what the land is worth today, so Bruin records $180,000.\n\n**Class.** Only a donor can restrict a gift. A board plan, however firm, is an internal decision the board can reverse, so it never moves resources into the restricted class. And a long-lived asset given with no donor stipulation about how long it must be used is a contribution without donor restrictions. The rancher placed no conditions or restrictions on the land, so the gift is without donor restrictions.\n\n**Presentation.** The statement of activities reports contributions of nonfinancial assets on their own line, apart from gifts of cash and other financial assets.\n\n```journal\nDr. Land[a] 180,000\nCr. Contributions of nonfinancial assets[r] 180,000\n```\n\nGrizzly's donated 40 acres follow the same rule in [Contributed Land](/far/specialized-reporting/nfp-statement-of-financial-position#3-contributed-land): fair value from an independent appraisal, without donor restrictions, on a line of its own.",
+      "followups": [
+        "How should Bruin show the board's plan for the land?",
+        "What if the donor required the land be kept ten years?",
+        "Does land change the liquidity note's financial assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00753.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the measure.** A contributed nonfinancial asset is recorded at fair value on the date of the gift.\n2. **Pick the best evidence of fair value.** The rancher's $60,000 cost is out of date, and the $150,000 assessed value is set for property taxes. The independent appraisal, $180,000, is the fair value.\n3. **Look for a donor restriction.** The rancher gave the land with no conditions and no restrictions on its use or sale.\n4. **Set aside the board's plan.** Building a reading center is the board's decision, not the donor's, so it does not restrict the gift.\n5. **Answer in the order asked.** The amount first, then the class: $180,000; without donor restrictions.\n\nOn the exam, a question that mentions a board's plans or designation is usually testing whether you know that only a donor can impose a restriction.",
+      "followups": [
+        "What entry records the donated land?",
+        "Where does the land appear on the statement of financial position?",
+        "How would the board show its plan for the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00753.mcq-explain-choices": 1,
+    "MCQ-FAR-00753.mcq-concept": 1,
+    "MCQ-FAR-00753.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00292",
+  "hash": "e1a6e582b04f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00292.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3.00. A 10% fall in sales cuts EBIT by the degree of operating leverage times 10%, and DOL = $1,000,000 ÷ $400,000 = 2.5. EBIT falls 25%, from $400,000 to $300,000, and times interest earned is $300,000 ÷ $100,000 = 3.0.\n\n**2.67.** This applies the degree of total leverage, $1,000,000 ÷ ($400,000 - $100,000) = 3.33, to EBIT. A 33.3% drop leaves EBIT of about $266,667, and $266,667 ÷ $100,000 = 2.67. Total leverage measures the effect of sales on EPS. The effect on EBIT comes from operating leverage alone.\n\n**3.00.** This is the answer.\n\n**3.60.** This lowers EBIT by only 10%, to $360,000. Fixed operating costs do not fall with sales, so EBIT falls faster than sales: contribution margin drops $100,000 while fixed costs stay at $600,000.\n\n**4.00.** This is the ratio at the expected level of sales, $400,000 ÷ $100,000. The 10% shortfall in sales reduces EBIT, while interest stays fixed.\n\nA direct check: contribution margin falls 10% to $900,000, fixed costs stay at $1,000,000 - $400,000 = $600,000, and EBIT is $900,000 - $600,000 = $300,000.",
+      "followups": [
+        "By what percentage would EPS fall here?",
+        "What if sales came in 10% higher instead?",
+        "Would a 3.0 minimum coverage covenant be breached?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00292.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question connects operating leverage with interest coverage.\n\nFixed operating costs make EBIT swing more than sales, and the degree of operating leverage measures by how much. Interest is fixed too, so when EBIT falls, the cushion over interest shrinks with it. A sales shortfall reaches interest coverage through operating leverage alone; financial leverage comes in only on the way from EBIT to EPS.\n\nThe rules:\n\n- DOL = Contribution margin ÷ EBIT\n- Percentage change in EBIT = DOL × percentage change in sales\n- Times interest earned = EBIT ÷ Interest expense\n\n| | Expected | Sales 10% lower |\n|---|--:|--:|\n| Contribution margin | $1,000,000 | $900,000 |\n| Fixed operating costs | (600,000) | (600,000) |\n| EBIT | $400,000 | $300,000 |\n| Interest | $100,000 | $100,000 |\n| Times interest earned | 4.0 | 3.0 |\n\nWith a DOL of 2.5, a 10% fall in sales cuts EBIT by 25%. Contribution margin moves in step with sales only because prices and cost structure stay the same, which is why the question says so. Times interest earned falls from 4.0 to 3.0, the kind of drop that matters when a loan covenant sets a minimum coverage. See [Operating and Financial Leverage](/bar/business-analysis-prospective/capital-structure#operating-and-financial-leverage).",
+      "followups": [
+        "What is Panda's degree of financial leverage?",
+        "Why do fixed costs make EBIT swing more than sales?",
+        "How does DSCR differ from times interest earned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00292.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute DOL.** $1,000,000 ÷ $400,000 = 2.5.\n2. **Find the change in EBIT.** 2.5 × 10% = 25% lower.\n3. **Find the new EBIT.** $400,000 × (1 - 25%) = $300,000. Check: contribution margin falls to $900,000, fixed costs stay at $600,000, and EBIT is $300,000.\n4. **Compute times interest earned.** Interest stays at $100,000: $300,000 ÷ $100,000 = 3.0.\n\nThe answer is 3.00.\n\nOn the exam, match the degree of leverage to the line you need: DOL for EBIT, DTL for EPS. Times interest earned uses EBIT, so only DOL applies.",
+      "followups": [
+        "What sales drop would cut coverage to 2.0?",
+        "What is Panda's degree of total leverage?",
+        "Why doesn't interest change when sales fall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00292.mcq-explain-choices": 1,
+    "MCQ-BAR-00292.mcq-concept": 1,
+    "MCQ-BAR-00292.mcq-steps": 1
+  }
+}

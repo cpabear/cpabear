@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00886",
+  "hash": "9a042bbdf0e7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00886.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is nonpassive, because together the spouses work more than 500 hours on the rentals. Cameron qualifies as a real estate professional, which takes the rentals out of the automatic passive rule, and material participation in the combined rental activity counts both spouses' hours.\n\n**Passive, Cameron alone at 500 hours or less.** Cameron's own 300 hours would not meet test 1, but a spouse's hours count toward material participation. Pat's 250 hours bring the total to 550.\n\n**Passive, Pat does not qualify.** On a joint return, one spouse must meet both qualifying tests alone, and only one needs to. Cameron spends 1,000 hours in a real property business in which Cameron materially participates, more than 750, and all of Cameron's personal services are in real property businesses. Pat's teaching does not undo that.\n\n**Passive, the manager works more.** The manager's 400 hours would matter under a test that compares the owner's participation with others', such as test 3. Test 1, more than 500 hours, compares no one, and the spouses' 550 hours meet it.\n\n**Nonpassive, spouses together over 500 hours.** This is the answer. Cameron qualifies, the election makes the three buildings one activity, and 300 + 250 = 550 hours meets the 500-hour test. The $40,000 loss offsets the couple's other income.\n\nNote the split: a spouse's hours count toward material participation, but not toward the 750-hour and more-than-half tests that decide who is a real estate professional.",
+      "followups": [
+        "What if Cameron and Pat had not made the election?",
+        "Do employee hours count toward the 750-hour test?",
+        "Could Pat's hours alone make Pat a professional?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00886.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the real estate professional exception and the two separate steps it takes.\n\nThe idea: rentals are passive by definition, which would be harsh on people whose real job is real estate. So a real estate professional is not automatically passive in rentals, but must still materially participate in them, as any business owner must.\n\nThe rule, §469(c)(7): to qualify for the year, the taxpayer must spend more than 750 hours in real property trades or businesses in which the taxpayer materially participates, and more than half of all personal services must be in those businesses. On a joint return, one spouse must meet both tests alone. Qualifying is only the first step: each rental is nonpassive only if the taxpayer also materially participates in it. Most real estate professionals elect to treat all their rental real estate as one activity. A spouse's hours count toward material participation, though not toward the qualifying tests.\n\nApplied to Cameron and Pat: Cameron qualifies with 1,000 development hours, Cameron's only work. The election makes the three buildings one activity, and the spouses' 300 + 250 = 550 hours meet the 500-hour test. The rental loss is nonpassive and offsets their other income. Their high MAGI does not matter, because the phase-out applies only to the $25,000 allowance.\n\nSee [Exception 2: Real Estate Professionals](/tcp/passive-activity-and-at-risk-loss-limitations#exception-2-real-estate-professionals).",
+      "followups": [
+        "Why do most real estate professionals aggregate their rentals?",
+        "Does a brokerage count as a real property business?",
+        "Does the excess business loss limit apply to this loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00886.mcq-explain-choices": 1,
+    "MCQ-TCP-00886.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00449",
+  "hash": "ee78a3ad1139",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00449.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,410,000. Total stockholders' equity is capital stock plus APIC, retained earnings, and AOCI, less treasury stock, and two of Kodiak's balances come off the total.\n\n**$1,410,000.** This is the answer. Common stock, APIC, and retained earnings total $100,000 + $900,000 + $600,000 = $1,600,000. Subtract the $40,000 debit balance in AOCI and the $150,000 of treasury stock: $1,600,000 - $40,000 - $150,000 = $1,410,000.\n\n**$1,490,000.** This adds the AOCI balance instead of subtracting it: $1,600,000 + $40,000 - $150,000 = $1,490,000. AOCI is an equity account with a normal credit balance. A debit balance means accumulated other comprehensive losses exceed gains, so it reduces equity.\n\n**$1,560,000.** This leaves treasury stock out, as if it were an asset: $1,600,000 - $40,000 = $1,560,000. A company cannot own itself, so the cost of its reacquired shares is a deduction from equity, not an asset.\n\n**$1,710,000.** This adds treasury stock as if it were a component of capital: $1,600,000 - $40,000 + $150,000 = $1,710,000. Buying back shares paid cash out to owners and reduced equity, so treasury stock is contra-equity.\n\nThe $50,000 of dividends payable is there to distract. It is a liability, created when the board declared the dividend, and the declaration already reduced retained earnings, so it is neither added nor subtracted again.",
+      "followups": [
+        "What kinds of items create a debit balance in AOCI?",
+        "Why isn't treasury stock reported as an asset?",
+        "Which components make up contributed capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00449.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what stockholders' equity is made of and which balances add to it or come off it. Equity is the owners' residual claim on the company's net assets: what owners paid in, what the company earned and kept, and a few adjustments.\n\nThe book's formula is:\n\n$$\\text{Stockholders' equity} = \\text{Capital stock} + \\text{APIC} + \\text{Retained earnings} + \\text{AOCI} - \\text{Treasury stock}$$\n\nApplied to Kodiak's balances:\n\n| Component | Amount | Effect |\n|---|---:|---|\n| Common stock, $1 par | $100,000 | Adds |\n| Additional paid-in capital | 900,000 | Adds |\n| Retained earnings | 600,000 | Adds |\n| AOCI, debit balance | (40,000) | Subtracts: accumulated losses |\n| Treasury stock, at cost | (150,000) | Subtracts: contra-equity |\n| **Total stockholders' equity** | **$1,410,000** | |\n\nTwo signs need care. AOCI usually has a credit balance; a debit balance is a net accumulated loss, such as unrealized losses on AFS debt securities, and it lowers equity. Treasury stock is the cost of the company's own shares bought back, a deduction because a company cannot own itself.\n\nDividends payable are not part of equity at all. The declaration moved that amount out of retained earnings and into liabilities, so the $600,000 of retained earnings is already net of it. That leaves $1,410,000. See [Components of Equity](/far/equity/stockholders-equity#components-of-equity).",
+      "followups": [
+        "How is earned capital different from contributed capital?",
+        "What would a deficit in retained earnings do here?",
+        "Is treasury stock under the par value method shown differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00449.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the accounts.** Common stock, APIC, retained earnings, AOCI, and treasury stock are equity accounts. Dividends payable is a liability, so set it aside.\n2. **Add the components with credit balances.** $100,000 + $900,000 + $600,000 = $1,600,000.\n3. **Subtract the debit balance in AOCI.** A debit balance is an accumulated other comprehensive loss: $1,600,000 - $40,000 = $1,560,000.\n4. **Subtract treasury stock.** It is a deduction from equity: $1,560,000 - $150,000 = $1,410,000.\n\nTotal stockholders' equity is $1,410,000.\n\nOn the exam, check each account's normal balance in a trial-balance question. Equity accounts carrying a debit balance, such as treasury stock, a debit AOCI, or a deficit in retained earnings, come off the total.",
+      "followups": [
+        "When did the dividend reduce retained earnings?",
+        "What if AOCI had a $40,000 credit balance instead?",
+        "Where is treasury stock shown in the equity section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00449.mcq-explain-choices": 1,
+    "MCQ-FAR-00449.mcq-concept": 1,
+    "MCQ-FAR-00449.mcq-steps": 1
+  }
+}

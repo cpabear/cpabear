@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00827",
+  "hash": "be75209c3086",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00827.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,830,000. Additions are the items that increase the plan's net assets from outside it: contributions, rollovers, interest on participant loans, and investment income. $3,000,000 + $1,300,000 + $200,000 + $30,000 + $400,000 + $900,000 = $5,830,000.\n\n**$5,630,000.** This leaves out the $200,000 of rollovers. Money participants bring in from other plans increases this plan's net assets, and a defined contribution plan reports rollovers from other plans as an addition.\n\n**$5,710,000.** This leaves out the $120,000 withheld from December pay. Plan statements are prepared on the accrual basis, so participant contributions withheld from pay are owed to the plan at year-end and belong in Year 3's additions, even though the cash arrived in January, Year 4. At December 31, Year 3, the $120,000 is a contribution receivable.\n\n**$5,800,000.** This leaves out the $30,000 of interest on notes receivable from participants. The loans themselves do not change net assets, but the interest participants pay on them is an addition, usually reported on its own line as interest income on notes receivable from participants.\n\n**$5,830,000.** This is the answer: contributions of $3,000,000 + $1,300,000 = $4,300,000, rollovers of $200,000, loan interest of $30,000, and investment income of $400,000 + $900,000 = $1,300,000.\n\nThree items are there to distract. The $250,000 of new loans only moves money from investments to notes receivable from participants. The $600,000 of transfers between investment options only changes how participants' accounts are invested. Neither changes net assets. The $2,000,000 of benefits paid is a deduction, not a reduction of additions.",
+      "followups": [
+        "What is the plan's net increase in net assets for Year 3?",
+        "What if a participant loan went into default?",
+        "Where does the $120,000 appear on the year-end statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00827.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as an addition on a defined contribution plan's statement of changes in net assets available for benefits.\n\nThe idea: the statement explains why net assets changed during the year. Only activity that changes the total belongs on it. Money coming in from outside the plan, or earned by it, is an addition. Money going out to participants or for plan expenses is a deduction. Money that only moves from one asset to another inside the plan is neither.\n\nThe rule: additions are investment income (interest, dividends, rents), net appreciation in fair value of investments, employer contributions, participant contributions, and, in a defined contribution plan, rollovers from other plans. The statements are on the accrual basis, so contributions owed to the plan at year-end count even if the cash comes later.\n\n| Item | Treatment |\n|---|---|\n| Participant contributions, including $120,000 withheld in December | Addition, $3,000,000 |\n| Employer contributions | Addition, $1,300,000 |\n| Rollovers from other plans | Addition, $200,000 |\n| Interest on notes receivable from participants | Addition, $30,000 |\n| Dividends and net appreciation | Additions, $400,000 + $900,000 |\n| New loans to participants | Neither: investments become notes receivable |\n| Transfers between investment options | Neither: only the mix of investments changes |\n| Benefits paid | Deduction |\n\nTotal additions are $5,830,000. Participant loans are the item most often misplaced: making a loan or receiving a principal repayment changes nothing, but the interest is an addition. See [Defined Contribution Plan Example](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#defined-contribution-plan-example).",
+      "followups": [
+        "How are participant loans measured on the balance sheet?",
+        "When is an employer contribution receivable at year-end?",
+        "Do forfeitures count as employer contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00827.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item.** Additions increase net assets from outside the plan or from its earnings. Deductions pay participants or expenses. Movements inside the plan are neither.\n2. **Add the contributions.** Participant $3,000,000 (the $120,000 withheld in December is included, because the plan uses the accrual basis) + employer $1,300,000 = $4,300,000.\n3. **Add the rollovers.** $200,000 from other plans: $4,300,000 + $200,000 = $4,500,000.\n4. **Add the loan interest.** $30,000: $4,500,000 + $30,000 = $4,530,000.\n5. **Add investment income.** Dividends $400,000 + net appreciation $900,000 = $1,300,000: $4,530,000 + $1,300,000 = $5,830,000.\n6. **Leave out the rest.** New loans ($250,000) and transfers between investment options ($600,000) move money within the plan. Benefits paid ($2,000,000) are a deduction.\n\nThe answer is $5,830,000.\n\nOn the exam, ask of each item, \"Did the plan's total go up?\" A loan, a repayment, or a switch between funds only rearranges what the plan already holds.",
+      "followups": [
+        "How would net depreciation instead of appreciation change additions?",
+        "What deductions besides benefits paid might the plan report?",
+        "What if the plan received the $120,000 in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00827.mcq-explain-choices": 2,
+    "MCQ-BAR-00827.mcq-concept": 2,
+    "MCQ-BAR-00827.mcq-steps": 2
+  }
+}

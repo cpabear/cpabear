@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00433",
+  "hash": "f24c6141e873",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00433.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is economic exposure. Sloth never handles a yen, but a weaker yen makes its Japanese competitor's systems cheaper in dollars, which threatens Sloth's competitive position and long-run cash flows.\n\n**Economic exposure.** This is the answer. The competitor's costs are in yen while it sells in dollars. When the yen weakens, each dollar of its U.S. sales converts into more yen, so it can cut its dollar prices and still earn as many yen. Sloth may then have to cut its own prices or lose sales.\n\n**No exchange rate exposure.** Dealing only in dollars removes transaction exposure, and having no foreign operations removes translation exposure. But exchange rates can still change Sloth's competitive position and future sales, so it is exposed even without any foreign currency on its books.\n\n**Transaction exposure.** This comes from receivables and payables in a foreign currency, which change in dollar value before they are settled. Sloth has none, because it invoices its customers and pays its suppliers in dollars.\n\n**Translation exposure.** This comes from translating a foreign subsidiary's statements into dollars for consolidation. Sloth makes and sells everything in the United States and has no foreign operations.",
+      "followups": [
+        "What would give Sloth transaction exposure?",
+        "How does a strong dollar affect U.S. exporters?",
+        "Would a stronger yen help or hurt Sloth?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00433.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three ways exchange rates affect a business, and especially the one that needs no foreign currency at all.\n\nThe idea: two of the exposures show up in the accounting records. A foreign currency receivable or payable changes in dollar value, or a foreign subsidiary's balance sheet is worth more or fewer dollars. The third is about competition. A company can be hurt by exchange rates simply because a rival's costs are in another currency.\n\nThe chapter's three types:\n\n| Exposure | Comes from | Example |\n|---|---|---|\n| Transaction | Receivables and payables in a foreign currency | Grizzly invoices a customer in euros, and the euro weakens before collection |\n| Translation | Translating a foreign subsidiary's statements for consolidation | A yen balance sheet is worth fewer dollars after the yen falls |\n| Economic | Exchange rates changing competitive position and long-run cash flows | A strong dollar makes U.S. exports more expensive abroad |\n\nSloth deals only in dollars, so it has no transaction exposure, and it has no foreign subsidiary, so it has no translation exposure. But its main competitor makes its systems in Japan and sells them in the United States. A weaker yen lowers the competitor's costs measured in dollars, so it can undercut Sloth's prices. Sloth's future sales and margins depend on the yen even though it never handles one, which is why the answer is economic exposure. See [Currency Exchange Risk](/bar/business-analysis-prospective/economic-and-market-influences#currency-exchange-risk).",
+      "followups": [
+        "How does a forward contract remove transaction exposure?",
+        "Where is a translation adjustment reported?",
+        "How is net transaction exposure measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00433.mcq-explain-choices": 1,
+    "MCQ-BAR-00433.mcq-concept": 1,
+    "MCQ-BAR-00433.mcq-remember": 1
+  }
+}

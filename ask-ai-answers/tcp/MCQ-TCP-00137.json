@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00137",
+  "hash": "8fdd19ef7a23",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00137.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. A fully taxable sale of the entire interest to an unrelated buyer releases all $70,000, which first offsets the $25,000 gain on the sale, then the $15,000 of other passive income. Only the rest is nonpassive.\n\n**$30,000.** This is the answer. $70,000 - $25,000 - $15,000 = $30,000, deductible against wages, interest, or any other income.\n\n**$45,000.** This offsets the gain on the sale, $70,000 - $25,000 = $45,000, but skips the $15,000 of income from Taylor's other passive activity. The released losses offset other passive income before any nonpassive income.\n\n**$55,000.** This offsets the other passive income, $70,000 - $15,000 = $55,000, but skips the $25,000 gain on the sale, which the activity's own losses offset first.\n\n**$70,000.** This treats all of the suspended losses as nonpassive. Release does not skip the ordering: the losses first offset the gain on the sale and the other passive income.\n\nAll $70,000 is used in 2026 either way. The order decides only which income it offsets, and so how much reaches wages and interest.",
+      "followups": [
+        "What if Taylor sold to a sibling instead?",
+        "How would an installment sale change the release?",
+        "What if the sale produced a $10,000 loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00137.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the release of suspended losses when a taxpayer disposes of a passive activity.\n\nIn plain English, the passive rules delay losses; they do not destroy them. When the taxpayer finally gets out of the activity for good, in a real sale to an outsider, the economic result is known, so the suspended losses are freed. They still follow an order: first against passive income, then against everything else.\n\nThe rule: a fully taxable disposition of the entire interest in a passive activity to an unrelated party releases all suspended losses from that activity. They first offset any gain on the sale and other passive income; the rest is treated as a nonpassive loss, deductible against any type of income.\n\n| Taylor, 2026 | Amount |\n|---|---:|\n| Suspended losses released | $70,000 |\n| Against the gain on the sale | (25,000) |\n| Against other passive income | (15,000) |\n| Nonpassive loss | $30,000 |\n\nTaylor's sale qualifies on all three counts: fully taxable, the entire interest, an unrelated buyer. The $30,000 left after the passive income can offset Taylor's wages and interest. See [Disposition of a Passive Activity](/tcp/passive-activity-and-at-risk-loss-limitations/#disposition-of-a-passive-activity).",
+      "followups": [
+        "What if Taylor sold only half the interest?",
+        "How are suspended losses treated when the owner dies?",
+        "Does a gift release the suspended losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00137.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the disposition.** Taylor sells the entire interest, to an unrelated buyer, in a fully taxable sale. All three conditions are met, so all $70,000 of suspended losses is released.\n2. **Offset the gain on the sale first.** The gain comes from the activity itself: $70,000 - $25,000 = $45,000 left.\n3. **Offset other passive income next.** The $15,000 of net income from Taylor's other passive activity: $45,000 - $15,000 = $30,000 left.\n4. **Treat the rest as nonpassive.** The $30,000 offsets wages, interest, or any other income.\n5. **Check the total.** $25,000 + $15,000 + $30,000 = $70,000, so every dollar of the suspended losses is used in 2026. The order decides only which income each dollar offsets.\n\nAnswer: $30,000.\n\nOn the exam, when released losses are in play, subtract every passive amount in the stem before you count what reaches wages.",
+      "followups": [
+        "How much of the $70,000 is used in 2026 in total?",
+        "What if Taylor had no other passive income?",
+        "Is the gain on the sale passive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00137.mcq-explain-choices": 1,
+    "MCQ-TCP-00137.mcq-concept": 1,
+    "MCQ-TCP-00137.mcq-steps": 1
+  }
+}

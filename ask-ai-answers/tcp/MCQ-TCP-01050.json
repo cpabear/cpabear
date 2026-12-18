@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01050",
+  "hash": "33393dc8499b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01050.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. When a trust terminates, the excess of its final-year deductions over its gross income passes to the beneficiaries who receive its property, and neither the exemption nor a charitable deduction counts toward the excess.\n\n**$0.** This counts the $6,000 of tax-exempt interest as gross income, so that $20,000 of income seems to cover $20,000 of fees. Tax-exempt interest is not gross income, and the fees allocable to it are already left out as nondeductible.\n\n**$6,000.** This is the answer. Of the $25,000 of fees, $5,000 is allocable to tax-exempt interest and is not deductible, leaving $20,000. Gross income is the $14,000 of taxable interest: $20,000 - $14,000 = $6,000.\n\n**$6,100.** This adds the $100 exemption to the deductions. The exemption is the trust's own and does not pass to the beneficiaries, so it is left out of the excess.\n\n**$11,000.** This counts all $25,000 of fees: $25,000 - $14,000. The part of an expense that is allocable to tax-exempt income is not deductible, so it cannot become an excess deduction either.\n\nPat receives all of the property, so all $6,000 passes to her. She can deduct it only on her 2026 return, the year the trust ends, and because the fees are of a kind incurred only because the property was held in trust, she deducts them in arriving at adjusted gross income.",
+      "followups": [
+        "What happens to an unused capital loss carryover at termination?",
+        "Can Pat carry unused excess deductions to 2027?",
+        "How are excess deductions split between two remaindermen?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01050.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens to a trust's unused deductions when it terminates.\n\nA trust that ends can no longer use its own tax benefits, so §642(h) passes them to the beneficiaries who receive its property, in proportion to their shares. An unused capital loss carryover or net operating loss carryover passes to them, keeps its character, and can be used for the year the trust ends and later years. If the trust's deductions in its final year exceed its gross income, those excess deductions pass to them too, but only for their tax year in which the trust ends. Each deduction keeps its character: trustee fees of a kind incurred only because property is held in trust are deducted in arriving at adjusted gross income. Neither the exemption nor the charitable deduction counts toward the excess.\n\nFor the Bruin Family Trust, $5,000 of the $25,000 of fees is allocable to tax-exempt interest and is not deductible at all, which leaves $20,000 of deductions. Gross income is $14,000, since tax-exempt interest is not gross income. The excess is $6,000, and all of it passes to Pat, the only remainderman, for her 2026 return.\n\nThe chapter's section on [Terminating a Trust](/tcp/entity-tax-compliance/trusts#terminating-a-trust) covers carryovers and excess deductions.",
+      "followups": [
+        "What happens to capital gains in the trust's final year?",
+        "How long can Pat use a capital loss carryover from the trust?",
+        "Does Pat get the benefit of the trust's exemption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01050.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remove the nondeductible fees.** $25,000 - $5,000 allocable to tax-exempt interest = $20,000 of deductions.\n2. **Find gross income.** Only the $14,000 of taxable interest; tax-exempt interest is not gross income.\n3. **Leave out the exemption.** The $100 does not count toward excess deductions.\n4. **Compute the excess.** $20,000 - $14,000 = $6,000.\n5. **Assign it.** Pat receives all of the property, so all $6,000 passes to her, for her 2026 return only.\n\nThe excess deductions are $6,000. On the exam, strip out the exemption and any nondeductible expense before comparing deductions with gross income.",
+      "followups": [
+        "What if the trust split its property between two beneficiaries?",
+        "How does Pat deduct the $6,000 on her return?",
+        "What if the trust also had a capital loss carryover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01050.mcq-explain-choices": 1,
+    "MCQ-TCP-01050.mcq-concept": 1,
+    "MCQ-TCP-01050.mcq-steps": 1
+  }
+}

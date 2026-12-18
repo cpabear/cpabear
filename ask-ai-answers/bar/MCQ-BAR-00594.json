@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00594",
+  "hash": "bc47f113d2eb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00594.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $810,000. Both projects were indefinite-lived intangibles while under way. Project North became finite-lived on completion and was amortized for six months; Project South was written off when Kodiak abandoned it.\n\n**$810,000.** This is the answer. Project North: $900,000 ÷ 5 = $180,000 a year, × 6/12 = $90,000 for July through December, so $900,000 - $90,000 = $810,000. Project South: $0 after the write-off. Total: $810,000.\n\n**$900,000.** This leaves Project North unamortized after completion. Once the project is completed, the asset becomes finite-lived and is amortized over its 5-year useful life, starting July 1, Year 2.\n\n**$945,000.** This adds the $150,000 spent to complete Project North and amortizes the larger amount: $900,000 + $150,000 = $1,050,000, less $1,050,000 ÷ 5 × 6/12 = $105,000, leaves $945,000. Costs incurred after the acquisition to complete a project are R&D expense as incurred, not additions to the asset.\n\n**$1,210,000.** This keeps Project South on the books: $810,000 + $400,000 = $1,210,000. When a project is abandoned, its carrying amount is written off.\n\nYear 1 has no amortization on either project, because both were still in process.",
+      "followups": [
+        "What if Project North had been completed on January 1, Year 2?",
+        "Where does Project South's write-off appear on the income statement?",
+        "What if Project South were only delayed, not abandoned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00594.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two ways in-process R&D from a business combination leaves its indefinite-lived stage: completion and abandonment.\n\nThe idea: an acquired project is recognized at fair value and carried without amortization while it is under way, because no one yet knows whether it will produce a product or for how long. Once that question is answered, the accounting follows the answer. A finished project has a useful life, so it is amortized. An abandoned project has no future benefit, so it is written off.\n\nThe rule:\n\n| Event | Treatment |\n|---|---|\n| Still under way | Indefinite-lived: not amortized, tested for impairment at least annually |\n| Completed | Finite-lived: amortized over its useful life from completion |\n| Abandoned | Carrying amount written off |\n| Buyer's later spending on the project | R&D expense as incurred |\n\nFor Kodiak in Year 2:\n\n```journal\nDr. Impairment Loss (IPR&D)[lo] 400,000\nCr. In-Process R&D[a] 400,000\n```\n\n```journal\nDec 31, Year 2\nDr. Amortization Expense[x] 90,000\nCr. Accumulated Amortization (Patent and Technology)[ca] 90,000\n```\n\nProject North carries $900,000 - $90,000 = $810,000, and Project South nothing. The $150,000 spent finishing North is R&D expense. See [Acquired In-Process R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#acquired-in-process-rd).",
+      "followups": [
+        "Is Project North tested for impairment like other finite-lived assets?",
+        "Why isn't the completion spending capitalized?",
+        "How much total expense do the two projects produce in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00594.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1.** Both projects are in process, so both are indefinite-lived and not amortized: North $900,000, South $400,000.\n2. **Project North, cost to complete.** The $150,000 is R&D expense, so the asset stays at $900,000.\n3. **Project North, amortization.** Completed July 1, Year 2, with a 5-year life: $900,000 ÷ 5 = $180,000 a year, × 6/12 = $90,000 for Year 2.\n4. **Project North, carrying amount.** $900,000 - $90,000 = $810,000.\n5. **Project South.** Abandoned, so the $400,000 is written off: $0.\n6. **Add.** $810,000 + $0 = $810,000.\n\nThe answer is $810,000.\n\nOn the exam, give each acquired project its own timeline: in process, then completed or abandoned. Amortization runs only from the completion date, and only for the months left in the year.",
+      "followups": [
+        "What is Project North's carrying amount at December 31, Year 3?",
+        "What if Project North had a 4-year useful life?",
+        "What if Project North were completed on October 1, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00594.mcq-explain-choices": 1,
+    "MCQ-BAR-00594.mcq-concept": 1,
+    "MCQ-BAR-00594.mcq-steps": 1
+  }
+}

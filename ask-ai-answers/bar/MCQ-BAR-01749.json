@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01749",
+  "hash": "594b52cf7950",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01749.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 70.0%. A pay-as-you-go plan reports a total OPEB liability, and the related ratio divides the ending liability by covered-employee payroll.\n\n**66.7%.** This divides the beginning liability: $12,000,000 ÷ $18,000,000. The ratio describes the liability at the end of the year, after service cost, interest, the experience difference, and benefit payments.\n\n**68.9%.** This subtracts the $100,000 experience difference, giving an ending liability of $12,400,000. The amount is shown without parentheses, which means actual experience was worse than expected and increased the liability, so it is added.\n\n**70.0%.** This is the answer. The ending liability is $12,000,000 + $750,000 + $550,000 + $100,000 - $800,000 = $12,600,000, and $12,600,000 ÷ $18,000,000 = 70.0%.\n\n**74.4%.** This leaves out the $800,000 of benefit payments, giving $13,400,000. Paying benefits settles part of the obligation, so the payments reduce the total OPEB liability even though the general fund, not a trust, pays them.\n\n| Item | Amount |\n|---|---|\n| Beginning total OPEB liability | $12,000,000 |\n| Service cost | 750,000 |\n| Interest | 550,000 |\n| Experience difference | 100,000 |\n| Benefit payments | (800,000) |\n| Ending total OPEB liability | $12,600,000 |\n\nThe 4.0% discount rate is an input to measuring the liability. The liability at rates 1 percentage point higher and lower is a note disclosure, not part of this schedule.",
+      "followups": [
+        "What note accompanies a non-trust OPEB schedule?",
+        "How would a qualifying trust change this schedule?",
+        "What if the experience difference had been a gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01749.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the RSI for an OPEB plan that is not administered through a qualifying trust.\n\nThe idea: many governments pay retiree health costs as the bills come due, with no trust at all. They still owe the future benefits, so they report the whole obligation, the total OPEB liability, with no plan assets to subtract. The RSI shows how that liability moved each year and how large it is compared with the payroll of the employees covered by the plan.\n\nThe rule: a non-trust plan presents a 10-year schedule of changes in the total OPEB liability and related ratios, including the total OPEB liability as a percentage of covered-employee payroll. A note states that no assets are accumulated in a trust that meets GASB 75's criteria. No contribution schedule is presented, and the sensitivity analyses go in the notes to the financial statements, not in RSI.\n\nApplied to Polar Township: the liability rises for service cost ($750,000), interest ($550,000), and the difference between expected and actual experience ($100,000), and falls for benefit payments ($800,000), ending at $12,600,000. Divided by covered-employee payroll of $18,000,000, it is 70.0%.\n\nSee [OPEB Schedules (GASB 74 and 75)](/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75).",
+      "followups": [
+        "Is a contribution schedule ever required without a trust?",
+        "How many years must this schedule eventually show?",
+        "What OPEB sensitivity analyses appear in the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01749.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning liability.** $12,000,000.\n2. **Add the increases.** Service cost, interest, and the experience difference: $750,000 + $550,000 + $100,000 = $1,400,000.\n3. **Subtract benefit payments.** $12,000,000 + $1,400,000 - $800,000 = $12,600,000 ending total OPEB liability.\n4. **Divide by covered-employee payroll.** $12,600,000 ÷ $18,000,000 = 70.0%.\n5. **Ignore what the ratio does not use.** The 4.0% discount rate was already used to measure the liability.\n\nThe answer is 70.0%. Exam habit: roll the liability forward to year-end before computing any ratio, and read the sign on each line.",
+      "followups": [
+        "What would the ratio be with a $100,000 experience gain?",
+        "What changes if Polar sets up a qualifying trust?",
+        "Why are benefit payments subtracted without a trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01749.mcq-explain-choices": 1,
+    "MCQ-BAR-01749.mcq-concept": 1,
+    "MCQ-BAR-01749.mcq-steps": 1
+  }
+}

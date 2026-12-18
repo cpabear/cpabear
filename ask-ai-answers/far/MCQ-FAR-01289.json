@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01289",
+  "hash": "9d8ee5d6b149",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01289.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $56,000; $18,000. When the lessee owns the improvements, it records them at full cost and amortizes them over the shorter of their useful life and the lease term, and the landlord's allowance is a lease incentive that lowers lease cost.\n\n**$56,000; $18,000.** This is the answer. Lease cost spreads the total net cost of the lease evenly: (5 × $60,000 - $20,000) ÷ 5 = $56,000. The improvements cost $90,000 and are amortized over the five-year term, shorter than their nine-year life: $90,000 ÷ 5 = $18,000.\n\n**$60,000; $14,000.** This nets the allowance against the improvements, ($90,000 - $20,000) ÷ 5, and leaves lease cost at the payment. The allowance does not reduce the cost of improvements Kodiak owns; it is a payment from the lessor that reduces the cost of the lease.\n\n**$60,000; $18,000.** The amortization is right, but this leaves the allowance out of lease cost, as if the $20,000 were income when received. A lease incentive received at commencement reduces the right-of-use asset and, through it, lease cost over the term.\n\n**$64,000; $18,000.** This adds the allowance to the cost of the lease, (5 × $60,000 + $20,000) ÷ 5, as if it were an initial direct cost Kodiak paid. Kodiak received the $20,000, so it is subtracted.\n\nTotal Year 1 expense is $74,000 under the netting approach too. The difference is where it lands: the rule puts the allowance's benefit in lease cost, not in amortization. The right-of-use asset starts at $252,742 - $20,000 = $232,742.",
+      "followups": [
+        "What if the landlord paid the allowance a year later?",
+        "Would the answer change for a finance lease?",
+        "How does the allowance affect the lease liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01289.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests tenant improvement allowances. A landlord that pays part of a tenant's build-out is really giving the tenant a discount on the lease. So when the tenant owns the improvements, the allowance does not make the improvements cheaper; it makes the lease cheaper.\n\nThe rule: when the improvements belong to the lessee, it records them as leasehold improvements at full cost and amortizes them over the shorter of their useful life and the remaining lease term. The allowance is a lease incentive. If it is received at or before commencement, it is subtracted from the right-of-use asset; if the lessor will pay it later, it reduces the lease payments used to measure the liability. Either way, it lowers lease cost over the lease term.\n\nApplied to Kodiak:\n\n- Leasehold improvements: $90,000, amortized over the five-year term (shorter than nine years), $18,000 a year.\n- Right-of-use asset: $252,742 - $20,000 = $232,742.\n- Operating lease cost: payments of $300,000 less the $20,000 incentive, over five years, $56,000 a year.\n\nThe chapter's example is in [Tenant Improvement Allowances](/far/special-topics-and-transactions/lease-accounting#tenant-improvement-allowances).",
+      "followups": [
+        "How would the incentive affect a finance lease's expense?",
+        "What is the improvements' carrying amount after Year 2?",
+        "Does the allowance change the lease liability here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01289.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the allowance.** Kodiak owns the improvements, so the allowance is a lease incentive, not a reduction of their cost.\n2. **Find the lease cost.** Total cost of the lease: 5 × $60,000 - $20,000 = $280,000. Spread evenly: $280,000 ÷ 5 = $56,000.\n3. **Pick the amortization period.** The shorter of the nine-year useful life and the five-year lease term: five years.\n4. **Compute the amortization.** $90,000 ÷ 5 = $18,000.\n\nThe answer is $56,000; $18,000. On the exam, ask first who owns the improvements; that decides where the allowance goes.",
+      "followups": [
+        "What is Kodiak's right-of-use asset at commencement?",
+        "What if the improvements had a four-year life?",
+        "How is an allowance paid after commencement measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01289.mcq-explain-choices": 1,
+    "MCQ-FAR-01289.mcq-concept": 1,
+    "MCQ-FAR-01289.mcq-steps": 1
+  }
+}

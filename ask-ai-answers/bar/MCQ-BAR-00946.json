@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00946",
+  "hash": "074c810e171a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00946.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,400,000. GASB 42 requires disclosure of the carrying amount of impaired capital assets that are idle at year-end, whether the impairment is permanent or temporary. The community center and the garage are both impaired and idle; the clinic is impaired but in use.\n\n**$400,000.** This counts only the garage, whose impairment is permanent. The disclosure covers idle impaired assets whatever the kind of impairment, so the temporarily impaired community center belongs in it too.\n\n**$3,000,000.** This leaves out the garage because it has already been written down to fair value. A write-down does not end the disclosure: the garage is still impaired and idle at year-end.\n\n**$3,400,000.** This is the answer: the community center's $3,000,000 plus the garage's $400,000.\n\n**$5,900,000.** This adds the health clinic: $3,400,000 + $2,500,000 = $5,900,000. The clinic is impaired, but it is still in use while it is repaired, so it is not idle. Its impairment loss is described in the notes if it is not apparent from the statements, but it does not belong in the idle total.",
+      "followups": [
+        "What does the note say about the clinic's impairment loss?",
+        "Why isn't the community center written down?",
+        "What makes a capital asset impaired in the first place?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00946.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the GASB 42 disclosure of **impaired capital assets that are idle** at year-end.\n\nThe idea: an asset sitting unused is still in the capital asset totals. If its impairment is temporary, it is not written down, so nothing on the face of the statements shows that part of the reported capital assets is idle. The note fills that gap.\n\nThe rule: a capital asset is impaired when its service utility declines significantly and unexpectedly. The notes disclose:\n\n- for an impairment loss that is not apparent from the statements, a general description of the loss, its amount, and its classification, and\n- the carrying amount of impaired capital assets that are **idle at year-end**, whether the impairment is **permanent or temporary**.\n\n| Asset | Impaired? | Idle at year-end? | In the idle disclosure |\n|---|---|---|--:|\n| Health clinic | Yes | No: still in use | $0 |\n| Community center | Yes, temporarily | Yes | 3,000,000 |\n| Vehicle garage | Yes, permanently, and written down | Yes | 400,000 |\n| Total | | | $3,400,000 |\n\nThe section's closed elementary school works the same way as the community center: a temporary impairment, no loss recorded, and its carrying amount disclosed while it stands empty. See [Impaired and Idle Capital Assets](/bar/governmental-financial-statements/notes-to-financial-statements#impaired-and-idle-capital-assets).",
+      "followups": [
+        "What insurance recovery disclosures go with an impairment?",
+        "Would the clinic count if it closed for repairs?",
+        "Is the garage also an asset held for sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00946.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the impaired assets.** All three are impaired: the clinic (flood damage), the community center (temporary), and the garage (permanent).\n2. **Test each for idleness at year-end.** The clinic is still in use while it is repaired: not idle. The community center has been closed since March: idle. The garage has been closed since April: idle.\n3. **Ignore whether the impairment is permanent or temporary.** The disclosure covers both, and a write-down does not take an asset out of it.\n4. **Add the carrying amounts of the idle assets.** $3,000,000 + $400,000 = $3,400,000.\n\nThe answer is $3,400,000.\n\nOn the exam, two filters decide this disclosure: impaired, and idle at year-end. Permanent versus temporary, and written down versus not, are distractors.",
+      "followups": [
+        "When does the community center leave the idle disclosure?",
+        "What if the garage had not been written down?",
+        "Does the idle disclosure go in the capital asset note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00946.mcq-explain-choices": 1,
+    "MCQ-BAR-00946.mcq-concept": 1,
+    "MCQ-BAR-00946.mcq-steps": 1
+  }
+}

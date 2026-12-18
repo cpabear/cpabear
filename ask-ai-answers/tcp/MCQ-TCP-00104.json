@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00104",
+  "hash": "ee334662f6c5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00104.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,535. The conversion adds $15,000 of ordinary income at 12%, and because dividends stack on top of ordinary income, it also pushes $4,900 of the qualified dividends past the $102,100 end of the 0% band into 15%.\n\n**$735.** This counts only the dividends pushed into the 15% band: 15% × $4,900. The $15,000 converted is itself ordinary income, taxed at 12%: $1,800.\n\n**$1,800.** This prices the conversion at 12% alone: 12% × $15,000. Dividends sit on top of ordinary income, so raising ordinary income from $84,000 to $99,000 lifts the dividends to $99,000 to $107,000, and the $4,900 above $102,100 is taxed at 15%.\n\n**$2,535.** This is the answer: $1,800 + 15% × $4,900 = $1,800 + $735 = $2,535, an effective rate of $2,535 ÷ $15,000 = 16.9% on the conversion.\n\n**$3,000.** This taxes all $8,000 of dividends at 15%: $1,800 + $1,200. Only the part of the dividends above $102,100 of taxable income, $107,000 - $102,100 = $4,900, leaves the 0% band; the first $3,100 stays at 0%.\n\nThe $104,050 end of the 12% bracket only confirms that the converted $15,000 stays at 12%, since ordinary income tops out at $99,000.",
+      "followups": [
+        "How much could they convert without pushing out dividends?",
+        "Is the Roth conversion net investment income?",
+        "What if the conversion were $25,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00104.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the hidden rate a Roth conversion can carry when qualified dividends sit near the top of the 0% band.\n\nThe idea: ordinary income fills the brackets first, and qualified dividends and long-term gains stack on top of it. Adding ordinary income does not just add its own tax; it lifts the whole stack. Any dividends lifted above the end of the 0% band go from 0% to 15%. So the conversion's real cost is its bracket rate plus the tax on the dividends it pushes out.\n\n| Layer of taxable income | Before | After converting $15,000 |\n|---|---|---|\n| Ordinary income | $0 to $84,000 | $0 to $99,000 |\n| Dividends at 0% (up to $102,100) | $84,000 to $92,000 | $99,000 to $102,100 |\n| Dividends at 15% | None | $102,100 to $107,000 |\n\nThe conversion adds 12% × $15,000 = $1,800 of its own tax, all inside the 12% bracket, which ends at $104,050. It also pushes $4,900 of dividends into 15%: $735. The total is $2,535, an effective rate of 16.9% rather than the 12% bracket rate. A conversion of $102,100 - $92,000 = $10,100 or less would have left every dividend at 0%. This is why the chapter says to size a conversion from a careful projection, filling a low bracket without crossing into the hidden rates above. See [Refining the Plan](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#refining-the-plan).",
+      "followups": [
+        "How did the Bruins decide when to convert?",
+        "Could a gain harvest compete for the same room?",
+        "Can a Roth conversion be undone if it overshoots?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00104.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lay out the current stack.** Ordinary income fills $0 to $84,000; dividends fill $84,000 to $92,000, all below $102,100, so they are taxed at 0%.\n2. **Add the conversion to ordinary income.** $84,000 + $15,000 = $99,000, still below the $104,050 end of the 12% bracket. Tax: 12% × $15,000 = $1,800.\n3. **Restack the dividends.** They now run from $99,000 to $107,000.\n4. **Split them at the 0% band.** $102,100 - $99,000 = $3,100 stays at 0%. $8,000 - $3,100 = $4,900 is taxed at 15%: $735.\n5. **Add.** $1,800 + $735 = $2,535.\n\nAnswer: $2,535.\n\nWhenever ordinary income rises and the client has qualified dividends or long-term gains, restack them and check the 0% band before pricing the move at the bracket rate alone.",
+      "followups": [
+        "What is the effective rate on this conversion?",
+        "What if they converted $10,000 instead?",
+        "Does the conversion raise their MAGI for other purposes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00104.mcq-explain-choices": 1,
+    "MCQ-TCP-00104.mcq-concept": 1,
+    "MCQ-TCP-00104.mcq-steps": 1
+  }
+}

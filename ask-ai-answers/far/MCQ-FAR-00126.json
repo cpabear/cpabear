@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00126",
+  "hash": "2af176816f6b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00126.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $822,000. Operating receipts are $900,000 + $50,000 + $10,000 = $960,000, and operating payments are $60,000 + $8,000 + $70,000 = $138,000. $960,000 - $138,000 = $822,000.\n\n**$772,000.** This leaves out the $50,000 from the crypto assets: $822,000 - $50,000. Crypto assets received from customers as payment and sold nearly immediately are in substance a collection from customers, so the proceeds are operating.\n\n**$790,000.** This subtracts the whole $40,000 finance lease payment: $822,000 - $32,000. Only the $8,000 of interest is operating. The other $40,000 - $8,000 = $32,000 repays the lease liability, a financing outflow.\n\n**$792,000.** This subtracts the $30,000 of dividends paid: $822,000 - $30,000. Dividends paid are distributions to owners, a financing outflow.\n\n**$822,000.** This is the answer. Cash from customers, the crypto proceeds, and dividends received are operating inflows. Operating lease payments, finance lease interest, and income taxes are operating outflows.\n\nTwo other lines are easy to misplace. Dividends received are operating, because they are a return on an investment that enters net income. And operating lease payments are operating in full, unlike finance lease payments, which are split.",
+      "followups": [
+        "Why are dividends received operating but dividends paid financing?",
+        "Where does the $32,000 of lease principal go?",
+        "How are insurance proceeds for lost inventory classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00126.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the classification of individual cash flows, presented with the direct method. The direct method lists the actual operating receipts and payments, so every line has to be classified correctly on its own:\n\n| Item | Section | Why |\n|---|---|---|\n| Cash received from customers | Operating | Principal revenue-producing activity |\n| Crypto assets from customers, sold nearly immediately | Operating | In substance a collection from customers |\n| Dividends received | Operating | A return on an investment that enters net income |\n| Operating lease payments | Operating | Single lease cost in net income |\n| Finance lease interest, $8,000 | Operating | Interest paid is operating under U.S. GAAP |\n| Finance lease principal, $32,000 | Financing | Repayment of a liability |\n| Income taxes paid | Operating | Taxes are not allocated to investing or financing |\n| Dividends paid | Financing | Distribution to owners |\n\nPolar's operating section:\n\n| Polar Co.: Operating Activities | Amount |\n|---|---:|\n| Cash received from customers | $900,000 |\n| Proceeds from crypto assets received from customers | 50,000 |\n| Dividends received | 10,000 |\n| Operating lease payments | (60,000) |\n| Interest paid on finance lease | (8,000) |\n| Income taxes paid | (70,000) |\n| Net cash provided by operating activities | $822,000 |\n\nSee [Classifications That Are Easy to Get Wrong](/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong).",
+      "followups": [
+        "Why are operating lease payments not split like finance leases?",
+        "Is interest received operating or investing?",
+        "What must a direct method entity present in addition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00126.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item.** Operating: cash from customers, crypto proceeds, dividends received, operating lease payments, finance lease interest, and income taxes. Financing: finance lease principal and dividends paid.\n2. **Split the finance lease payment.** Interest $8,000 is operating; principal $40,000 - $8,000 = $32,000 is financing.\n3. **Add the operating receipts.** $900,000 + $50,000 + $10,000 = $960,000.\n4. **Add the operating payments.** $60,000 + $8,000 + $70,000 = $138,000.\n5. **Net them.** $960,000 - $138,000 = $822,000.\n\nNet cash provided by operating activities is $822,000.\n\nOn the exam, \"dividends\" can point either way: dividends received are operating, and dividends paid are financing.",
+      "followups": [
+        "What would Polar's financing outflows be from these items?",
+        "Are sales of trading securities operating too?",
+        "Are income taxes ever classified as investing or financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00126.mcq-explain-choices": 1,
+    "MCQ-FAR-00126.mcq-concept": 1,
+    "MCQ-FAR-00126.mcq-steps": 1
+  }
+}

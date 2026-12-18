@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01346",
+  "hash": "f3e75cccf4e3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01346.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the $25,000 of tax saved each year by the line's depreciation. A cost-benefit analysis counts only incremental cash flows: amounts that differ between buying the line and not buying it.\n\n**The $30,000 consultant's fee.** This is a sunk cost. Polar paid it last year, and nothing about the decision can change that. Because it is the same whether Polar buys the line or not, it stays out of the analysis.\n\n**The $40,000 of allocated building depreciation.** The building already exists, and its depreciation is the same either way. The accounting system may assign part of it to the line, but an allocation does not create a new cost. Including it would make the line look $40,000 a year worse than it is.\n\n**The $25,000 of tax saved by the line's depreciation.** This is the answer. The line's depreciation is $400,000 ÷ 4 = $100,000 a year. Polar gets that deduction only if it buys the line, and at a 25% tax rate it saves $100,000 × 25% = $25,000 of tax each year. That is real cash Polar keeps.\n\n**The $100,000 of depreciation as a cash cost.** Depreciation is not a cash payment. The cash left when Polar paid $400,000 for the line, and the analysis records that outlay in Year 0. Subtracting depreciation every year as well would count the same $400,000 twice. Depreciation enters only through the tax it saves.\n\nPutting the relevant pieces together, each year's net cash flow is $150,000 × (1 - 25%) = $112,500 of after-tax labor savings plus the $25,000 tax saving, or $137,500, against the $400,000 spent in Year 0.",
+      "followups": [
+        "What is the payback period for Polar's line?",
+        "How do I turn these cash flows into an NPV?",
+        "Why are the labor savings multiplied by 75%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01346.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which amounts belong in a cost-benefit analysis. The idea is simple: a decision can only change future cash flows, so the analysis compares the company with the line against the company without it and keeps only the differences.\n\nThe rule has two parts. First, count only **incremental** amounts, the costs and benefits that differ between the alternatives. Sunk costs, such as a study already paid for, and existing costs that are merely allocated to the project, such as depreciation on a building the company already owns, are the same either way and stay out. Second, count **cash**, placed in the year it happens. The purchase price is a cash outflow when it is paid. Depreciation is not a cash flow, but it is deductible, so it appears through the tax it saves: depreciation × tax rate.\n\nApplied to Polar: the consultant's $30,000 fee is sunk, and the $40,000 of building depreciation would be there anyway. The line's own depreciation, $400,000 ÷ 4 = $100,000 a year, exists only if Polar buys the line, and it cuts Polar's tax bill by $100,000 × 25% = $25,000 a year. That tax saving belongs in the analysis. The annual net cash flow is $150,000 × 75% + $25,000 = $137,500, set against the $400,000 outlay in Year 0.\n\nThe chapter's section on [Identify and Time the Costs and Benefits](/bar/business-analysis-prospective/planning-techniques#identify-and-time-the-costs-and-benefits) builds the same table for Bear Co.'s automated line.",
+      "followups": [
+        "Why does the chapter leave out Bear Co.'s engineering study?",
+        "Does the depreciation tax saving rise with inflation?",
+        "How would Polar discount these cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01346.mcq-explain-choices": 1,
+    "MCQ-BAR-01346.mcq-concept": 1
+  }
+}

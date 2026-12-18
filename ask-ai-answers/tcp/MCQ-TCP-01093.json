@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01093",
+  "hash": "47cf91852f8e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01093.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $320,000. Depreciation recapture is taxed in full in the year of sale, whatever the payments, and only the gain above the recapture is spread over the payments on the installment method.\n\n**$80,000.** This applies the installment method to the whole gain: $400,000 ÷ $600,000 = 66.67% of the $120,000 payment. It misses that the $300,000 of §1245 recapture cannot be deferred.\n\n**$300,000.** This picks up the recapture but forgets that the remaining $100,000 of gain is also partly recognized in 2026. The $120,000 received at closing carries its share of that gain, $20,000.\n\n**$320,000.** This is the answer: $300,000 of recapture plus $20,000 of the §1231 gain on the installment method. The recapture is added to basis in computing the gross profit percentage, so the percentage is $100,000 ÷ $600,000 = 16.67%, and 16.67% × $120,000 = $20,000.\n\n**$400,000.** This reports the whole gain in 2026, which happens only if Kodiak elects out of the installment method on a timely filed return. Kodiak did not.\n\n| Part of the gain | Amount | When taxed |\n|---|---|---|\n| §1245 recapture | $300,000 | All in 2026 |\n| §1231 gain | $100,000 | $20,000 with each of the five payments |",
+      "followups": [
+        "When should Kodiak elect out of the installment method?",
+        "Can inventory be sold on the installment method?",
+        "What if the equipment sold for $450,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01093.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the installment method treats depreciation recapture. The idea: the installment method lets a seller report gain as the cash comes in, but it does not let the seller defer income it already deducted as depreciation.\n\nThe rule: a sale of property with at least one payment after the year of sale is reported on the installment method unless the seller elects out. Each year's gain is the payment times the gross profit percentage. The method does not apply to inventory or publicly traded stock and securities, and depreciation recapture is taxed in full in the year of sale, whatever the payments.\n\nApplied to Kodiak: the gain is $600,000 - $200,000 = $400,000. Of that, $300,000 is §1245 recapture, the lesser of the gain and the depreciation taken, and it is ordinary income in 2026. The other $100,000 is §1231 gain spread over the five payments. Because the recapture is already taxed, the gross profit percentage is $100,000 ÷ $600,000 = 16.67%, and each $120,000 payment carries $20,000 of gain. So the 2026 gain is $320,000. When most of a gain is recapture, the installment method defers little.\n\nSee [Installment Sales](/tcp/entity-tax-planning/tax-planning-for-c-corporations#installment-sales).",
+      "followups": [
+        "How does a seller elect out of the installment method?",
+        "Why elect out when rates are about to rise?",
+        "How much gain will Kodiak report in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01093.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total gain.** $600,000 - $200,000 = $400,000.\n2. **Recapture.** §1245 recapture is the lesser of the gain ($400,000) and the depreciation taken ($300,000): $300,000, all taxed in 2026.\n3. **Installment gain.** $400,000 - $300,000 = $100,000.\n4. **Gross profit percentage.** With the recapture added to basis: $100,000 ÷ $600,000 = 16.67%.\n5. **2026 installment gain.** 16.67% × $120,000 = $20,000.\n6. **Total 2026 gain.** $300,000 + $20,000 = $320,000.\n\nThe answer is $320,000. On the exam, pull the recapture out first, then apply the gross profit percentage to the gain that is left.",
+      "followups": [
+        "How much gain does each later payment bring in?",
+        "What if Kodiak had taken only $100,000 of depreciation?",
+        "Is the recapture taxed as ordinary income or capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01093.mcq-explain-choices": 1,
+    "MCQ-TCP-01093.mcq-concept": 1,
+    "MCQ-TCP-01093.mcq-steps": 1
+  }
+}

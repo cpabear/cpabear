@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00450",
+  "hash": "b38c52ee4afe",
+  "answers": [
+    {
+      "id": "MCQ-REG-00450.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. The student loan interest deduction is not available to a married taxpayer who files a separate return, whatever the amount of interest and whatever the MAGI.\n\n**$0.** This is the answer. Two taxpayers cannot claim the deduction at all: a married taxpayer filing separately and a taxpayer who can be claimed as someone else's dependent. Marcus is not a dependent, but he files separately, so his deduction is $0.\n\n**$1,250.** This halves the $2,500 limit, the way the Code treats some limits on separate returns, such as the SALT cap. The student loan rule does not split the limit; it bars a separate filer completely.\n\n**$2,500.** This is the maximum for an eligible taxpayer. It would be right if Marcus filed jointly with Jill and their joint MAGI were below the phase-out range. Filing separately takes the deduction away.\n\n**$3,000.** This deducts all of the interest paid. Even for an eligible taxpayer, the deduction is capped at $2,500 a year, and Marcus is not eligible.\n\nThe facts that the loans paid for his own graduate degree, that his MAGI is well below the phase-out range, and that no one can claim him as a dependent all point toward a deduction. They are there to make the filing status easy to miss.",
+      "followups": [
+        "What if Marcus and Jill filed a joint return?",
+        "Can a dependent deduct student loan interest?",
+        "What counts as a qualified education loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00450.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who may claim the student loan interest deduction, an adjustment to income.\n\nIn plain English, the deduction helps people who borrowed for higher education by letting them subtract the interest above the line, whether or not they itemize. It has three limits:\n\n- **A dollar cap.** Up to $2,500 a year of interest on a qualified education loan, a loan taken out solely to pay qualified higher education expenses. The $2,500 is fixed by statute.\n- **A phase-out.** The deduction phases out over an indexed range of MAGI.\n- **Two barred taxpayers.** No deduction at all for a married taxpayer filing separately or for a taxpayer who can be claimed as someone else's dependent.\n\nThe third limit is a gate, not a reduction. A taxpayer who fails it gets nothing, so the cap and the phase-out never come into play.\n\nMarcus took the loans to pay for his own graduate degree, so they are qualified education loans, and his MAGI is well below the phase-out. But he is married and files separately, so he never reaches the $2,500 cap: his deduction is $0. On a joint return with Jill, he could deduct up to $2,500, subject to the phase-out based on their joint MAGI. See [Student Loan Interest](/reg/taxation-of-individuals/adjustments-and-deductions#student-loan-interest).",
+      "followups": [
+        "Is the SALT cap also halved on a separate return?",
+        "What does MAGI mean for this deduction?",
+        "What if Marcus's parents could claim him as a dependent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00450.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that the loan qualifies.** Marcus borrowed to pay for his own graduate degree, a qualified higher education expense, so the interest is on a qualified education loan.\n2. **Check the barred taxpayers before any amount.** The deduction is denied completely to a married taxpayer filing separately and to anyone who can be claimed as a dependent.\n3. **Apply the filing status test.** Marcus and Jill file separate returns, so Marcus is barred. Not being a dependent does not help him; failing either test is enough.\n4. **Stop there.** The $2,500 cap and the MAGI phase-out matter only for an eligible taxpayer. His deduction is $0.\n5. **For comparison only.** On a joint return, the deduction would be the lesser of the $3,000 paid or the $2,500 cap, $2,500, before any phase-out.\n\nThe answer is $0. On the exam, check the filing status and dependency status first; either one can end the computation before it starts.",
+      "followups": [
+        "What if Marcus paid $1,800 of interest instead?",
+        "Does this deduction require itemizing?",
+        "Would Jill's income matter on a joint return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00450.mcq-explain-choices": 1,
+    "MCQ-REG-00450.mcq-concept": 1,
+    "MCQ-REG-00450.mcq-steps": 1
+  }
+}

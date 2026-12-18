@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00199",
+  "hash": "3ec3456a2d44",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00199.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an insert anomaly. Polar's table can hold a client's details only on an engagement row, so a fact about the client, its billing address, cannot be recorded until an unrelated fact, an engagement, exists.\n\n**An update anomaly.** This arises when a fact stored on several rows is changed on some of them but not all, leaving two answers. Nothing has been changed here; the address cannot be entered at all.\n\n**An insert anomaly.** This is the answer. The new client is real and signed, but the table has no row for a client without an engagement, so its address has to wait two months. Bear Co.'s old spreadsheet has the same problem with Sun Bear Sporting, an approved customer with no invoices and no row to hold its credit limit.\n\n**A delete anomaly.** This arises when removing one fact destroys another, such as deleting a client's only engagement and losing the client with it. Nothing has been deleted here; the address cannot be entered in the first place.\n\n**A referential integrity violation.** Referential integrity concerns foreign keys that point to parents that do not exist. Polar's table has no client table for anything to point to, and that missing table is the design flaw behind the anomaly, not a broken link.\n\nThe fix is a Clients table keyed by a client ID, holding each client's name, contact, and address once, with the engagements table carrying the client ID as a foreign key. Polar can then record the client the day it signs.",
+      "followups": [
+        "What would a delete anomaly look like in Polar's table?",
+        "Which key links the engagements table to Clients?",
+        "How does Sun Bear Sporting show the same problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00199.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes wrong when one table stores facts about two different things.\n\nThe idea: Polar's engagement table holds facts about engagements and facts about clients. The client facts have no home of their own; they ride along on engagement rows. So a client exists in the table only while it has at least one engagement. That design invites three anomalies:\n\n- **Update:** a fact repeated on several rows is changed on only some.\n- **Insert:** a fact cannot be recorded until an unrelated fact exists.\n- **Delete:** removing one fact destroys another.\n\nThe insert definition fits Polar's case. The new client has a billing address now, but its first engagement does not start for two months, so there is no engagement row to put the address on. A fact about the client is blocked by the absence of an unrelated fact. Bear Co.'s old spreadsheet has the same anomaly with Sun Bear Sporting, an approved customer with no invoices.\n\nIt is not a referential integrity violation. That would need a foreign key pointing to a missing parent, and Polar's table has no client table at all. The missing table is the cause; the anomaly is the symptom.\n\nNormalization cures it by giving clients a table of their own, keyed by a client ID, with the client ID kept in the engagements table as a foreign key. The client is recorded the day it signs, and its address is stored once. That is why the answer is an insert anomaly. See [Anomalies: Why Normalize](/isc/data-management/normalization-and-database-review#anomalies-why-normalize).",
+      "followups": [
+        "Why does repeating the address on each row risk update anomalies?",
+        "What does \"each fact in exactly one place\" mean in practice?",
+        "How does one Clients table fix all three anomalies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00199.mcq-explain-choices": 1,
+    "MCQ-ISC-00199.mcq-concept": 1,
+    "MCQ-ISC-00199.mcq-remember": 1
+  }
+}

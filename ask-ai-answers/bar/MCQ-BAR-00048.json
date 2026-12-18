@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00048",
+  "hash": "a4197494a22b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00048.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 20.0%. EBITDAR is EBITDA of $500,000 plus $300,000 of operating lease cost, or $800,000, on revenue of $4,000,000.\n\n**12.5%.** This is the EBITDA margin: $200,000 + $60,000 + $80,000 + $160,000 = $500,000, and $500,000 ÷ $4,000,000 = 12.5%. EBITDAR also adds back the operating lease cost, the \"R\" for rent.\n\n**16.0%.** This adds operating lease cost to EBIT instead of EBITDA: EBIT is $200,000 + $60,000 + $80,000 = $340,000, and ($340,000 + $300,000) ÷ $4,000,000 = 16.0%. It leaves out the $160,000 of depreciation and amortization. EBITDAR starts from EBITDA.\n\n**20.0%.** This is the answer. EBITDA is $500,000, EBITDAR is $500,000 + $300,000 = $800,000, and $800,000 ÷ $4,000,000 = 20.0%.\n\n**21.5%.** This adds the finance lease costs a second time: $800,000 + $20,000 + $40,000 = $860,000, and $860,000 ÷ $4,000,000 = 21.5%. The $20,000 of finance lease interest is already in interest expense, and the $40,000 of finance lease amortization is already in depreciation and amortization, so EBITDA has added both back once.\n\nThe breakdowns of finance lease interest and amortization are there to tempt that double count. They matter only to show that finance leases are already out of EBITDA.",
+      "followups": [
+        "Why do operating leases reduce EBITDA but finance leases don't?",
+        "How would Sun Bear compare with a chain that owns its restaurants?",
+        "Is EBITDAR a non-GAAP financial measure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00048.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why analysts add rent back to EBITDA in industries that lease heavily, and what is already excluded before they do.\n\nUnder ASC 842, a lessee reports the two kinds of lease differently:\n\n| Lease type | Where its cost appears | Effect on EBITDA |\n|---|---|---|\n| Finance lease | Interest on the lease liability and amortization of the right-of-use asset | Both added back, so no effect |\n| Operating lease | A single lease cost, generally straight-line, within operating expenses | Reduces EBITDA |\n\nSo two restaurant chains with identical locations and identical cash costs can report very different EBITDA if one rents under operating leases and the other owns its buildings or uses finance leases. EBITDAR fixes that by adding the operating lease cost back:\n\n$$\n\\text{EBITDAR} = \\text{EBITDA} + \\text{Operating Lease Cost}\n$$\n\nFor Sun Bear, EBITDA is $200,000 + $60,000 + $80,000 + $160,000 = $500,000. That figure already excludes the finance leases, because their $20,000 of interest and $40,000 of amortization sit inside the interest and depreciation and amortization lines. Only the $300,000 of operating lease cost is still inside, so EBITDAR is $800,000 and the margin is $800,000 ÷ $4,000,000 = 20.0%. That margin can be compared with a chain that owns its locations, whose EBITDA carries no rent. See [Normalizing for Lease Accounting](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting).",
+      "followups": [
+        "Which industries rely most on EBITDAR?",
+        "Could Sun Bear call EBITDAR \"EBITDA\" in a filing?",
+        "What would Sun Bear's EBITDA margin be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00048.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute EBITDA.** Net income plus interest, taxes, and depreciation and amortization: $200,000 + $60,000 + $80,000 + $160,000 = $500,000.\n2. **Check the finance lease amounts.** The $20,000 of interest and $40,000 of amortization are inside the $60,000 and $160,000 already added back. Do not add them again.\n3. **Add back operating lease cost.** $500,000 + $300,000 = $800,000 of EBITDAR.\n4. **Compute the margin.** $800,000 ÷ $4,000,000 = 20.0%.\n\nThe answer is 20.0%.\n\nOn the exam, when a table says \"including\" a sub-amount, treat the sub-amount as already counted in the line. The word is a signal against adding it twice.",
+      "followups": [
+        "What if all of Sun Bear's leases were finance leases?",
+        "How do finance leases affect EBIT?",
+        "Why add back rent but not other operating costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00048.mcq-explain-choices": 1,
+    "MCQ-BAR-00048.mcq-concept": 1,
+    "MCQ-BAR-00048.mcq-steps": 1
+  }
+}

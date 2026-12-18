@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01329",
+  "hash": "32b9830be841",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01329.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $72,000. Bear carries the goods at Polar's selling price, and a gross margin on sales is a share of that price, so the unrealized profit is 20% × $90,000 = $18,000, and the goods cost the group $72,000.\n\n**$72,000.** This is the answer: $90,000 - $18,000. It is the cost of the goods to the group, the amount at which they belong in the consolidated balance sheet.\n\n**$75,000.** This divides $90,000 by 1.20, the method for a 20% markup on cost. Polar's 20% is a gross margin on sales, already a percentage of the selling price, so no conversion is needed. A 20% margin on sales equals a 25% markup on cost: $72,000 × 1.25 = $90,000.\n\n**$77,400.** This eliminates only 70% of the profit, $12,600. Intercompany profit is eliminated in full. Because the sale is upstream, Bear bears 70% of the $18,000 and the noncontrolling interest 30%, but all $18,000 comes out of inventory.\n\n**$90,000.** This leaves the goods at the price Bear paid. Polar's $18,000 of profit on them is unrealized until Bear sells them to outside customers, so it must come out of consolidated inventory.\n\nThe $300,000 of total sales to Bear is a distractor; only the goods still on hand at year-end hold unrealized profit.",
+      "followups": [
+        "What if Polar marked up its goods 20% on cost?",
+        "How is the $18,000 elimination split with the noncontrolling interest?",
+        "What happens to this profit next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01329.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to find unrealized intercompany profit when the profit is given as a percentage, and which base that percentage uses.\n\nThe idea: the buyer carries intercompany goods at the seller's selling price. To bring them back to the group's cost, you remove the seller's profit, and you need that profit as a share of the selling price.\n\nThe rule: a gross margin on sales is already a percentage of the selling price, so it applies directly to the buyer's inventory. A markup on cost is a percentage of cost, so first restate it as a share of the selling price: markup ÷ (1 + markup). A 25% markup on cost, for example, is 25/125, or 20%, of the selling price.\n\nApplied here: Polar earns a 20% gross margin on sales, so the profit in Bear's $90,000 of goods is 20% × $90,000 = $18,000, and the goods are reported at $72,000. Had Polar marked its goods up 20% on cost, the profit would be $90,000 × 20/120 = $15,000. The sale is upstream, so the $18,000 is shared 70/30 between Bear and the noncontrolling interest, but all of it comes out of inventory.\n\nSee [Markups on Cost and Gross Margins on Sales](/far/special-topics-and-transactions/consolidated-financial-statements#markups-on-cost-and-gross-margins-on-sales).",
+      "followups": [
+        "How do I convert a gross margin to a markup?",
+        "Would a downstream sale change the inventory amount?",
+        "What entry removes the unrealized profit from inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01329.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the base.** Polar's 20% is a gross margin on sales, a percentage of the selling price.\n2. **Match it to the inventory.** Bear's $90,000 is stated at Polar's selling price, so the rate applies directly.\n3. **Compute the unrealized profit.** 20% × $90,000 = $18,000.\n4. **Remove it in full.** $90,000 - $18,000 = $72,000.\n5. **Set aside the extras.** The 70% ownership affects only who bears the elimination, and the $300,000 of total sales includes goods Bear has already sold.\n\nThe goods are reported at $72,000. On the exam, circle the words \"on sales\" or \"on cost\" before you touch the numbers.",
+      "followups": [
+        "What if the 20% were a markup on cost?",
+        "How much of the $18,000 reduces the noncontrolling interest's income?",
+        "What if Bear had sold half these goods by year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01329.mcq-explain-choices": 1,
+    "MCQ-FAR-01329.mcq-concept": 1,
+    "MCQ-FAR-01329.mcq-steps": 1
+  }
+}

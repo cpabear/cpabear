@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00835",
+  "hash": "11c2d8967f77",
+  "answers": [
+    {
+      "id": "MCQ-REG-00835.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000. Two of the accounts leave ordinary business income: the $8,000 of charitable contributions, which are separately stated, and the $3,000 political contribution, which is nondeductible. $8,000 + $3,000 = $11,000. The partners' health insurance and the business loan interest move to other page 1 lines but stay deductible.\n\n**$3,000.** This removes only the political contribution. A partnership takes no charitable deduction either; contributions are separately stated on Schedule K so each partner applies his or her own limits.\n\n**$8,000.** This removes only the charitable contributions. A political contribution is never deductible and goes on Schedule K, line 18c, as a nondeductible expense.\n\n**$11,000.** This is the answer. The supplies and utilities are ordinary deductions and stay where they are.\n\n**$23,000.** This also removes the $12,000 of health insurance premiums paid for the partners: $11,000 + $12,000. Premiums a partnership pays for a partner are guaranteed payments, deducted on line 10 and reported to that partner on Schedule K, line 4a, so they stay in ordinary business income.\n\nThe insurance and the interest are both misplaced in other deductions, and a reviewer moves them: the premiums to line 10 and the partners' K-1s, and the interest to its own line. Those moves do not change ordinary business income, though reporting the premiums as guaranteed payments does add them to the partners' income.",
+      "followups": [
+        "How do the partners report the health insurance premiums?",
+        "Does the political contribution reduce the partners' bases?",
+        "Does the Analysis of Net Income (Loss) change here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00835.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a reviewer reads the accounts hiding in other deductions and sorts each into its proper place.\n\nIn plain English, other deductions is where misclassified items hide, so a reviewer reads each account name against the rules. The question for each is not only \"is this deductible?\" but \"is it deductible here, on page 1, by the partnership?\"\n\n| Account | Classification | Effect on ordinary business income |\n|---|---|---:|\n| Supplies, $40,000 | Ordinary deduction | None |\n| Utilities, $20,000 | Ordinary deduction | None |\n| Health insurance for the partners, $12,000 | Guaranteed payments: line 10, Schedule K, line 4a | None |\n| Charitable contributions, $8,000 | Separately stated, Schedule K | +$8,000 |\n| Political contribution, $3,000 | Nondeductible, Schedule K, line 18c | +3,000 |\n| Interest on a business loan, $7,000 | Business interest, moved to the interest line | None |\n| Total increase | | $11,000 |\n\nThe health insurance is the subtle one. Premiums a partnership pays for a partner are guaranteed payments: still deducted on page 1, but reported to that partner as income. What the reviewer checks is that they are reported as the partner's compensation rather than buried in other deductions. They stay in ordinary business income either way. See [Classification reference](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference).",
+      "followups": [
+        "How would an S corporation report the owners' health insurance?",
+        "Why can't a partnership deduct charitable contributions itself?",
+        "What other items commonly hide in other deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00835.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what stays an ordinary deduction.** Supplies ($40,000) and utilities ($20,000) stay as they are.\n2. **Move the partners' health insurance.** $12,000 goes to line 10 as guaranteed payments and to Schedule K, line 4a. Still a page 1 deduction: no change to ordinary business income.\n3. **Move the interest.** The $7,000 on a business loan goes to the interest line. Still a page 1 deduction: no change.\n4. **Remove the charitable contributions.** Separately stated on Schedule K: +$8,000.\n5. **Remove the political contribution.** Nondeductible, to Schedule K, line 18c: +$3,000.\n6. **Add the increases.** $8,000 + $3,000 = $11,000.\n\nThe answer is $11,000. Line 21 falls from $90,000 to $90,000 - $12,000 - $7,000 - $8,000 - $3,000 = $60,000, but only $11,000 of that leaves page 1. On the exam, separate \"moves within page 1\" from \"moves off page 1\"; only the second changes ordinary business income.",
+      "followups": [
+        "What if the interest loan had bought investment bonds?",
+        "What if the premiums were for employees, not partners?",
+        "Where on Schedule K do the charitable contributions go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00835.mcq-explain-choices": 1,
+    "MCQ-REG-00835.mcq-concept": 1,
+    "MCQ-REG-00835.mcq-steps": 1
+  }
+}

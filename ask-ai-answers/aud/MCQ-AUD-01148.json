@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01148",
+  "hash": "dba1675a3977",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01148.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A review is substantially less in scope than an examination.\" The review report follows the examination report's structure, but it states that a review is substantially less in scope than an examination and that no opinion is expressed, and it ends with a negative-form conclusion.\n\n**Our review was designed to obtain reasonable assurance about the statement.** Reasonable assurance is the aim of an examination. A review aims for limited assurance, mainly through inquiry and analytical procedures.\n\n**We were not required to be independent of Polar for this review.** Independence is required in every review. Like the examination report, the review report has a title with the word \"independent\" and states that the practitioner is independent.\n\n**A review is substantially less in scope than an examination.** This is the answer. The statement tells readers how much less work stands behind a review, and it comes with the statement that no opinion is expressed. The report then concludes that the CPA is not aware of any material modifications that should be made to the statement for it to be in accordance with the criteria.\n\n**Our procedures and findings are listed below, with no conclusion.** Procedures and findings with no conclusion make up an agreed-upon procedures report. A review report ends with a conclusion.\n\nPolar's emissions can be reviewed because they are not prospective information, internal control, or compliance, the three subject matters the SSAEs keep out of reviews.",
+      "followups": [
+        "What exactly does the review report's conclusion say?",
+        "Which subject matters can't be reviewed under the SSAEs?",
+        "How does an examination report's opinion differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01148.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the wording that sets a review report apart from the other attestation reports. A review under AT-C 210, as revised by SSAE 22, gives limited assurance, based mainly on inquiry and analytical procedures.\n\nIts report follows the examination report's structure, so most elements are the same: a title with the word \"independent,\" identification of the subject matter, the criteria, and the responsible party, the responsibilities of each side, a statement that the practitioner is independent, and the signature, city and state, and date. Two differences mark it as a review:\n\n- It states that a review is **substantially less in scope than an examination** and that **no opinion is expressed**.\n- It ends with a **negative-form conclusion**: \"Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria].\"\n\nSo each wrong choice borrows from another engagement: reasonable assurance from an examination, a list of procedures and findings from agreed-upon procedures, and the idea that independence is optional, which no attestation engagement allows.\n\nPolar's statement of greenhouse gas emissions can be reviewed, the CPA is independent, and the lenders accept limited assurance. So the review report states that a review is substantially less in scope than an examination. See [Review Engagements](/aud/attestation-and-review-engagements/attestation-engagements#review-engagements).",
+      "followups": [
+        "What procedures does a review mainly rely on?",
+        "Does the review report name Polar's management as responsible?",
+        "When would Polar's lenders need an examination instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01148.mcq-explain-choices": 1,
+    "MCQ-AUD-01148.mcq-concept": 1,
+    "MCQ-AUD-01148.mcq-remember": 1
+  }
+}

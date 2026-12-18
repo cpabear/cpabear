@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01378",
+  "hash": "0e6395a655a9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01378.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 10.50%. WACC weights the cost of each source by its share of total capital at market value: 30% × 6% + 10% × 9% + 60% × 13%.\n\n**9.33%.** This is the simple average of the three costs, (6% + 9% + 13%) ÷ 3. It gives each source the same weight, but common equity makes up 60% of Grizzly's capital and preferred stock only 10%, so the expensive equity must count for more.\n\n**10.28%.** This takes the cost of preferred stock after tax, 9% × 0.75 = 6.75%, which gives 1.8% + 0.675% + 7.8%. Preferred dividends are not deductible, so the cost of preferred stock is simply the dividend divided by the price, 9%, with no tax adjustment.\n\n**10.50%.** This is the answer. Market values are $3,000,000 of debt, 20,000 × $50 = $1,000,000 of preferred stock, and 200,000 × $30 = $6,000,000 of common stock, for $10,000,000 in all. With costs of 6%, 9%, and 13%, WACC is 1.8% + 0.9% + 7.8% = 10.5%.\n\n**11.10%.** This uses the 8% pretax yield on the bonds: 30% × 8% = 2.4%, plus 0.9% and 7.8%. Interest is deductible, so only the after-tax cost, 8% × 0.75 = 6%, belongs in WACC.\n\n| Component | Market value | Weight | Cost | Weighted |\n|---|--:|--:|--:|--:|\n| Debt | $3,000,000 | 30% | 6% | 1.8% |\n| Preferred stock | $1,000,000 | 10% | 9% | 0.9% |\n| Common stock | $6,000,000 | 60% | 13% | 7.8% |\n| Total | $10,000,000 | 100% | | 10.5% |\n\nThe $2,500,000 book value of common equity is not used: market values show what investors require today.",
+      "followups": [
+        "Why are market value weights preferred over book values?",
+        "How should Grizzly use its WACC on new projects?",
+        "When does WACC step up as Grizzly raises more capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01378.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the weighted average cost of capital, which blends the cost of each source of capital into one rate.\n\nThe idea: Grizzly's investors are lenders, preferred shareholders, and common shareholders, and each group requires a different return. The company's overall cost of capital is the average of those costs, each weighted by how much of the money that group supplies. That rate is the minimum Grizzly must earn on new investments of similar risk.\n\nThe rule: WACC = (weight of debt × after-tax cost of debt) + (weight of preferred × cost of preferred) + (weight of common × cost of common). Use market value weights unless a question says to use book values, because market values reflect what investors currently require. Only the cost of debt is taken after tax; the cost of preferred stock is its dividend divided by its price.\n\nApplied to Grizzly:\n\n- **Weights.** Debt $3,000,000, preferred 20,000 × $50 = $1,000,000, and common 200,000 × $30 = $6,000,000, for $10,000,000: 30%, 10%, and 60%.\n- **Costs.** Debt 8% × (1 - 25%) = 6%; preferred $4.50 ÷ $50 = 9%; common 13%.\n- **WACC.** 1.8% + 0.9% + 7.8% = 10.5%.\n\nThe book value of common equity plays no part.\n\nSee [Weighted Average Cost of Capital (WACC)](/bar/business-analysis-prospective/capital-structure#weighted-average-cost-of-capital-wacc).",
+      "followups": [
+        "Why does preferred stock cost more than debt here?",
+        "How would adding more debt change Grizzly's WACC?",
+        "Should Grizzly use 10.5% for a riskier project?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01378.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value each source at market.** Debt $3,000,000; preferred 20,000 × $50 = $1,000,000; common 200,000 × $30 = $6,000,000. Total $10,000,000.\n2. **Find the weights.** Debt $3,000,000 ÷ $10,000,000 = 30%; preferred 10%; common 60%.\n3. **Cost of debt after tax.** 8% × (1 - 0.25) = 6%.\n4. **Cost of preferred.** $4.50 ÷ $50 = 9%, with no tax adjustment.\n5. **Cost of common.** Given as 13%.\n6. **Weight and add.** 30% × 6% = 1.8%; 10% × 9% = 0.9%; 60% × 13% = 7.8%. Total 1.8% + 0.9% + 7.8% = 10.5%.\n\nWACC is 10.50%. On the exam, build a small table of value, weight, and cost, and take only the cost of debt after tax.",
+      "followups": [
+        "What if the bonds' market value were $4,000,000?",
+        "How would flotation costs change the preferred cost?",
+        "Why is the book value of equity ignored here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01378.mcq-explain-choices": 1,
+    "MCQ-BAR-01378.mcq-concept": 1,
+    "MCQ-BAR-01378.mcq-steps": 1
+  }
+}

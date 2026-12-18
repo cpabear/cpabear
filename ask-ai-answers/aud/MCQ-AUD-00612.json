@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00612",
+  "hash": "af73f1f189c0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00612.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 90%. The confidence level is the complement of the effectiveness risk the auditor will accept. In a test of details that risk is the risk of incorrect acceptance, so the confidence level is 100% - 10% = 90%.\n\n**10%.** This is the risk of incorrect acceptance itself, not its complement. The confidence level and the acceptable effectiveness risk add up to 100%.\n\n**65%.** This subtracts both risks: 100% - 10% - 25% = 65%. The risk of incorrect rejection is not part of the confidence level, so it should not be subtracted.\n\n**75%.** This uses the wrong risk: 100% - 25% = 75%. The risk of incorrect rejection threatens only the audit's efficiency, by causing extra work, and does not set the confidence level.\n\n**90%.** This is the answer. 100% minus the 10% risk of incorrect acceptance gives a 90% confidence level, also called the reliability level.\n\nThe 25% risk of incorrect rejection is in the stem to distract: it is a real planning judgment, but it plays no part in the confidence level.",
+      "followups": [
+        "What confidence level goes with a 5% risk of incorrect acceptance?",
+        "Why doesn't incorrect rejection affect the confidence level?",
+        "What sets the confidence level in a test of controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00612.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a confidence level measures. The confidence level, also called the reliability level, describes how sure the auditor wants to be that the sample will not lead to the dangerous kind of wrong conclusion: the kind that makes things look better than they are.\n\nThe rule: confidence level + acceptable sampling risk = 100%, where the sampling risk is the effectiveness risk.\n\n| Procedure | Effectiveness risk that sets the confidence level | Efficiency risk, which does not |\n|---|---|---|\n| Test of details | Risk of incorrect acceptance | Risk of incorrect rejection |\n| Test of controls | Risk of assessing control risk too low | Risk of assessing control risk too high |\n\nBear's receivables test is a test of details, so the confidence level comes from the 10% risk of incorrect acceptance: 100% - 10% = 90%. The 25% risk of incorrect rejection only affects how much extra work a misleading sample might cause, so it plays no part.\n\nThe confidence level also drives the sample size. At a 90% confidence level, the auditor accepts more risk than at 95%, so it can use a smaller sample; moving to 99% would require a larger one. See [Confidence Level](/aud/audit-sampling/audit-sampling-concepts#confidence-level).",
+      "followups": [
+        "What drives the acceptable risk of incorrect acceptance?",
+        "Why does a higher confidence level need a larger sample?",
+        "Is reliability level just another name for confidence level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00612.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the procedure.** Testing Bear's accounts receivable for misstatement is a test of details.\n2. **Find the effectiveness risk.** In a test of details it is the risk of incorrect acceptance, given as 10%.\n3. **Set aside the efficiency risk.** The 25% risk of incorrect rejection affects only how much extra work a misleading sample causes. It does not enter the confidence level.\n4. **Take the complement.** 100% - 10% = 90%, the confidence level, also called the reliability level.\n\nThe auditor is working at a 90% confidence level.\n\nOn the exam, when a question gives two risks, find the one that would make things look better than they are (incorrect acceptance, or assessing control risk too low) and subtract only that one from 100%.",
+      "followups": [
+        "What if this were a test of controls instead?",
+        "Why do control tests usually accept only 5% or 10%?",
+        "How would a 99% confidence level change the sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00612.mcq-explain-choices": 1,
+    "MCQ-AUD-00612.mcq-concept": 1,
+    "MCQ-AUD-00612.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01445",
+  "hash": "c1d6fc79b041",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01445.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 18.27%. The simple annual cost of skipping a discount is d ÷ (1 - d) × days in the year ÷ (N - D), using whatever year the question gives.\n\n**13.71%.** This divides by the full 40-day net period: 0.015 ÷ 0.985 × 360 ÷ 40. Panda can pay on day 10 at no cost, so skipping the discount buys only 30 more days of credit.\n\n**18.00%.** This uses 1.5% as the cost per period: 1.5% × 12. Panda gives up $1.50 to keep $98.50 for 30 more days, so the cost per period is 1.5 ÷ 98.5 = 1.5228%.\n\n**18.27%.** This is the answer: 0.015 ÷ 0.985 = 1.5228% per period, and a 360-day year has 360 ÷ 30 = 12 periods, so 1.5228% × 12 = 18.27%.\n\n**18.53%.** This uses a 365-day year, 12.17 periods. The question specifies a 360-day year, and the formula's day count follows the question.\n\nThe decision follows: at 18.27%, skipping costs nearly three times the 6.67% bank line, so Panda should borrow to pay on day 10 and keep the $54,000 a year of discounts.",
+      "followups": [
+        "What would the compounded cost be here?",
+        "How much interest would borrowing to pay on day 10 cost?",
+        "What if Panda stretched payment to day 70?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01445.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cost of skipping a trade discount with the simple formula. Trade credit is free through the discount period; skipping the discount means paying more to keep the money longer, which works like a loan from the supplier.\n\nThe rule: simple annual cost = d ÷ (1 - d) × days in the year ÷ (N - D). The first part is the cost per period, since the buyer gives up the discount to keep the net amount. The second converts the period, the extra days of credit N - D, to a year. Some questions use a 360-day year; use whatever the question gives.\n\nUnder 1.5/10, net 40, Panda gives up $1.50 to keep $98.50 for 30 more days. The cost per period is 1.5 ÷ 98.5 = 1.5228%, and a 360-day year has 12 such periods, so the cost is 18.27% a year. The decision rule is to borrow to take the discount whenever the borrowing rate is below the cost of skipping it. Panda's line costs 6.67%, so it should borrow and pay on day 10, keeping 1.5% × $3,600,000 = $54,000 a year of discounts for much less in interest.\n\nSee [The Cost of Skipping a Trade Discount](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount).",
+      "followups": [
+        "Why does paying on day 4 waste money?",
+        "What does 2/10, net 30 cost a year?",
+        "How does the compounded formula differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01445.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cost per period.** Panda gives up $1.50 to keep $98.50: 0.015 ÷ 0.985 = 1.5228%.\n2. **Extra days of credit.** Paying on day 40 instead of day 10: 40 - 10 = 30 days.\n3. **Periods a year.** The question gives a 360-day year: 360 ÷ 30 = 12.\n4. **Annual cost.** 1.5228% × 12 = 18.27%.\n5. **Decide.** 18.27% is above the 6.67% line, so Panda should borrow and pay on day 10, keeping 1.5% × $3,600,000 = $54,000 of discounts a year.\n\nThe answer is 18.27%. On the exam, note the day count the question gives before you start, and divide by the extra days of credit, never the full net period.",
+      "followups": [
+        "What would the answer be with a 365-day year?",
+        "How much interest would Panda pay to take the discount?",
+        "What if the terms were 1.5/10, net 60?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01445.mcq-explain-choices": 1,
+    "MCQ-BAR-01445.mcq-concept": 1,
+    "MCQ-BAR-01445.mcq-steps": 1
+  }
+}

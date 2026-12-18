@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01233",
+  "hash": "4b56d073bf97",
+  "answers": [
+    {
+      "id": "MCQ-REG-01233.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. Grizzly Freight's three-year average gross receipts exceed the threshold, so §163(j) limits its interest deduction to 30% of ATI, with ATI figured before interest expense and depreciation.\n\n**$120,000.** This figures ATI by adding back depreciation but not the interest expense: 30% × ($100,000 + $300,000) = $120,000. ATI starts with taxable income computed without any business interest expense. Grizzly Freight's $100,000 is after the $400,000 of interest, so the interest goes back in.\n\n**$150,000.** This adds back the interest but leaves depreciation deducted: 30% × ($100,000 + $400,000) = $150,000. That was the rule for 2022 through 2024. For tax years beginning after 2024, ATI is again computed before depreciation, amortization, and depletion, a measure much like EBITDA, so the $300,000 of depreciation is added back.\n\n**$240,000.** This is the answer. ATI is $100,000 + $400,000 + $300,000 = $800,000, and with no business interest income the limit is 30% × $800,000 = $240,000. The remaining $160,000 carries forward indefinitely.\n\n**$400,000.** This treats Grizzly Freight as exempt because its 2025 gross receipts of $29 million are below $32 million. The exemption depends on average annual gross receipts for the three prior years, not the latest year alone: ($36 million + $34 million + $29 million) ÷ 3 = $33 million, which exceeds the threshold.\n\n| Step | Amount |\n|---|---:|\n| Taxable income after interest and depreciation | $100,000 |\n| Add back business interest expense | $400,000 |\n| Add back depreciation | $300,000 |\n| ATI | $800,000 |\n| Limit: 30% of ATI | $240,000 |",
+      "followups": [
+        "What happens to the $160,000 of disallowed interest?",
+        "What if average gross receipts were $31 million?",
+        "How would business interest income change the limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01233.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the §163(j) limit on business interest expense and the small business exemption from it. The idea: a large business cannot deduct unlimited interest; its deduction is capped at a share of its earnings, measured before interest and depreciation. Smaller businesses are left out of the limit entirely.\n\nThe rule: business interest expense is deductible up to business interest income plus 30% of adjusted taxable income (ATI). For tax years beginning after 2024, ATI is computed before depreciation, amortization, and depletion, much like EBITDA. Disallowed interest carries forward indefinitely, and for a sole proprietorship the limit applies at the owner level. A business whose average annual gross receipts for the prior three years do not exceed an indexed threshold ($32 million for 2026) is not subject to the limit.\n\nApplied to Grizzly Freight:\n\n- Average gross receipts are ($36 million + $34 million + $29 million) ÷ 3 = $33 million, above $32 million, so the limit applies even though 2025 alone was below the threshold.\n- ATI adds back the interest expense and the depreciation: $100,000 + $400,000 + $300,000 = $800,000.\n- The limit is 30% × $800,000 = $240,000, and $160,000 carries forward.\n\nThe chapter covers both the formula and the exemption in [Business interest expense limitation](/reg/taxation-of-entities/sole-proprietorship#business-interest-expense-limitation).",
+      "followups": [
+        "Why does adding back depreciation help capital-intensive businesses?",
+        "Does the limit apply at the owner level here?",
+        "How was ATI measured from 2022 through 2024?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01233.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the exemption.** Average gross receipts: ($36 million + $34 million + $29 million) ÷ 3 = $33 million. That exceeds $32 million, so §163(j) applies.\n2. **Add back the interest.** $100,000 + $400,000 = $500,000.\n3. **Add back depreciation.** $500,000 + $300,000 = $800,000 of ATI.\n4. **Apply 30%.** 30% × $800,000 = $240,000.\n5. **Add business interest income.** There is none, so the limit stays $240,000.\n6. **Compare with the expense.** $400,000 exceeds $240,000, so Derek deducts $240,000 and carries $160,000 forward.\n\nOn the exam, test the exemption with the three-year average before computing anything.",
+      "followups": [
+        "What if 2023 receipts had been $30 million?",
+        "What if Grizzly Freight had $50,000 of interest income?",
+        "What is the gross receipts threshold for 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01233.mcq-explain-choices": 1,
+    "MCQ-REG-01233.mcq-concept": 1,
+    "MCQ-REG-01233.mcq-steps": 1
+  }
+}

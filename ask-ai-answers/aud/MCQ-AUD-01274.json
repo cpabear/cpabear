@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01274",
+  "hash": "0e183c1a5fa8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01274.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the judgment is sound if it competently applied the principles to the facts then known. GAAS evaluate a professional judgment on whether it reflects a competent application of auditing and accounting principles and is consistent with the facts and circumstances known to the auditor up to the date of the auditor's report.\n\n**Sound if it competently applied the principles.** This states the yardstick. The team tested management's assumptions against Polar's sales history and the facts known by February 20, Year 2, and documented its analysis, which is what the inspector looks to.\n\n**Deficient, because the inspector would have pressed for more.** The test does not ask whether the evaluator would have decided differently. Two competent auditors can weigh the same facts and reach different, equally supportable conclusions, so disagreement alone does not make a judgment unsound.\n\n**Deficient, because doubt must be resolved by increasing the reserve.** No such rule is part of the yardstick. The question is whether the principles were competently applied to the facts, not whether the team chose the larger amount.\n\n**Sound, because judgments cannot be questioned after the report.** Judgments are second-guessed after the report all the time: by engagement quality reviewers, the firm's inspectors, regulators, and, after something goes wrong, plaintiffs. What protects a sound judgment is meeting the yardstick, not the report's issuance.\n\nThe six-times inventory turnover is a fact the evaluation does not need.",
+      "followups": [
+        "How does hindsight affect the evaluation of a judgment?",
+        "Why does documentation matter when judgments are reviewed?",
+        "Who second-guesses an auditor's judgments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01274.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a professional judgment is evaluated after the fact.\n\nThe idea: judgments get second-guessed by engagement quality reviewers, the firm's inspectors, regulators, and plaintiffs, so there must be a fair yardstick. GAAS supply it. A professional judgment is evaluated on whether it reflects a competent application of auditing and accounting principles and is appropriate in light of, and consistent with, the facts and circumstances that were known to the auditor up to the date of the auditor's report.\n\nTwo things follow. The test rules out hindsight: an estimate that later turns out wrong is not, by that alone, an unsound judgment. And the test does not ask whether the evaluator would have decided differently, because competent auditors can weigh the same facts and reach different, equally supportable conclusions. The evaluator looks to the documentation to see which facts the auditor had and how it weighed them.\n\nAt Polar, the inspector would have pressed for a larger reserve on the same facts. That is a difference of opinion, not a failure to meet the yardstick. If the team competently applied the principles to the facts known by February 20, Year 2, as its documented analysis is meant to show, the judgment stands.\n\nSee [How Judgments Are Evaluated](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-judgments-are-evaluated).",
+      "followups": [
+        "What if Polar's inventory became obsolete after the report?",
+        "What should the documentation show about a significant judgment?",
+        "Does an engagement quality reviewer use the same yardstick?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01274.mcq-explain-choices": 1,
+    "MCQ-AUD-01274.mcq-concept": 1,
+    "MCQ-AUD-01274.mcq-remember": 1
+  }
+}

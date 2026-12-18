@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00323",
+  "hash": "0538d9665f7a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00323.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. The used forklift ($80,000), the qualified improvement property ($60,000), and the parking lot ($40,000) are eligible: $80,000 + $60,000 + $40,000 = $180,000. The roof and the warehouse are 39-year property and are not.\n\n**$100,000.** This leaves out the forklift, so it counts only the QIP and the parking lot: $60,000 + $40,000. Used property qualifies for bonus depreciation if the taxpayer did not use it before and did not buy it from a related party. Grizzly bought the forklift from an unrelated dealer and had never used it.\n\n**$120,000.** This leaves out the qualified improvement property, counting the forklift and the parking lot: $80,000 + $40,000. Interior improvements to a nonresidential building are QIP, 15-year property, and QIP is eligible even though it sits inside a 39-year building.\n\n**$180,000.** This is the answer. The forklift is equipment, the QIP is 15-year property, and the parking lot is a 15-year land improvement. All have recovery periods of 20 years or less, and all were acquired after January 19, 2025, so each gets 100%.\n\n**$330,000.** This adds the $150,000 roof: $180,000 + $150,000. A roof is a structural component of the office building, so it is 39-year property, and it is not QIP, which covers only interior improvements. Grizzly could expense the roof under Section 179 instead.\n\nThe $900,000 warehouse is a 39-year building, and buildings are not eligible for bonus depreciation.",
+      "followups": [
+        "Could Grizzly expense the roof under Section 179?",
+        "What if Grizzly bought the forklift from a related party?",
+        "Does bonus depreciation have a dollar limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00323.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which property is eligible for bonus depreciation. The line is drawn mainly by recovery period: shorter-lived business property is eligible, and buildings are not.\n\nEligible property is:\n\n- MACRS property with a recovery period of **20 years or less**, such as equipment, vehicles, furniture, and land improvements\n- **Qualified improvement property**, the interior improvements to nonresidential buildings\n- Off-the-shelf computer software\n- **Used** property, if the taxpayer did not use it before and did not buy it from a related party\n\nBuildings themselves, 27.5-year and 39-year property, are not eligible, and neither are their structural components that are not QIP.\n\n| Asset | Eligible? | Why |\n|---|---|---|\n| Used forklift | Yes | Equipment; never used by Grizzly, unrelated seller |\n| New roof | No | Part of the 39-year building, not an interior improvement |\n| QIP | Yes | 15-year property |\n| Parking lot | Yes | 15-year land improvement |\n| Warehouse | No | 39-year building |\n\nAll of Grizzly's property was acquired after January 19, 2025, so the eligible assets get 100%: $80,000 + $60,000 + $40,000 = $180,000. See [Eligible Property](/reg/property-transactions/cost-recovery-depreciation-and-amortization#eligible-property).",
+      "followups": [
+        "What is qualified production property?",
+        "Can bonus depreciation create a net operating loss?",
+        "How is the warehouse depreciated instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00323.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the rate.** Everything was acquired after January 19, 2025, and Grizzly does not elect out, so eligible property gets 100%.\n2. **Used forklift: eligible.** It is equipment with a short recovery period. It is used, but Grizzly never used it before and bought it from an unrelated dealer. Count $80,000.\n3. **New roof: not eligible.** It is a structural component of the 39-year office building, and it is not QIP, which covers only interior improvements.\n4. **QIP: eligible.** It is 15-year property. Count $60,000.\n5. **Parking lot: eligible.** It is a 15-year land improvement. Count $40,000.\n6. **Warehouse: not eligible.** It is a 39-year building.\n7. **Add the eligible costs.** $80,000 + $60,000 + $40,000 = $180,000.\n\nThe answer is $180,000. On the exam, sort each asset by its recovery period first: anything at 20 years or less, plus QIP, is in; buildings and their non-QIP components are out.",
+      "followups": [
+        "What if Grizzly elected out for 15-year property?",
+        "How would MACRS treat the roof in 2026?",
+        "Why does QIP get bonus depreciation when the roof does not?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00323.mcq-explain-choices": 1,
+    "MCQ-REG-00323.mcq-concept": 1,
+    "MCQ-REG-00323.mcq-steps": 1
+  }
+}

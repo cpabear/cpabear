@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00534",
+  "hash": "6cd3e7ea06cd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00534.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,150,000: the $1,000,000 fixed fee plus the $150,000 of the success fee that the constraint allows.\n\n**$1,150,000.** This is the answer. Kodiak first estimates the success fee and then limits it: variable consideration is included only to the extent it is probable that a significant reversal of cumulative revenue will not occur. Kodiak concluded that holds for $150,000 but not for any more.\n\n**$1,245,000.** This includes the full expected value of the fee: $0 × 10% + $150,000 × 30% + $300,000 × 40% + $400,000 × 20% = $0 + $45,000 + $120,000 + $80,000 = $245,000. Expected value is the right estimating method here, with four outcomes and many similar contracts, but the estimate must still pass the constraint, which allows only $150,000.\n\n**$1,300,000.** This includes the most likely fee, $300,000, the 40% outcome. The most likely amount suits two possible outcomes, not four, and this choice also skips the constraint.\n\n**$1,400,000.** This includes the maximum fee, $400,000. Variable consideration is estimated and then constrained; it is never included at its highest possible amount.\n\nKodiak updates both the estimate and the constraint at each reporting date as Grizzly's savings become known.",
+      "followups": [
+        "What happens when the actual success fee becomes known?",
+        "Why is expected value the right method here?",
+        "What if the constraint allowed none of the fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00534.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two-stage treatment of variable consideration: estimate, then constrain.\n\nThe idea: the estimate answers \"what do we expect to receive?\" The constraint answers \"how much of that are we confident enough to recognize without risking a later reversal?\" The second can be smaller than the first, and when it is, the smaller amount goes into the transaction price.\n\nThe rules:\n\n1. **Estimate** with the expected value (many outcomes, often across many similar contracts) or the most likely amount (two outcomes). Kodiak's fee has four outcomes and many similar contracts behind it, so expected value: $0 × 10% + $150,000 × 30% + $300,000 × 40% + $400,000 × 20% = $245,000.\n2. **Constrain:** include variable consideration only to the extent it is probable that a significant reversal of cumulative revenue will not occur once the uncertainty is resolved. The constraint can exclude all of an estimate, or, as here, part of it.\n\n| Stage | Success fee |\n|---|--:|\n| Estimate (expected value) | $245,000 |\n| Amount for which a significant reversal is not probable | $150,000 |\n| Included in the transaction price | $150,000 |\n\nThe transaction price is $1,000,000 + $150,000 = $1,150,000. Kodiak updates it at each reporting date, and any increase that relates to work already done is recognized as a cumulative catch-up. That is why the answer is $1,150,000. See [The Constraint](/bar/technical-accounting-assets-and-revenue/revenue-recognition#the-constraint).",
+      "followups": [
+        "Which factors raise the risk of a revenue reversal?",
+        "How would the most likely amount method apply here?",
+        "How is a later increase in the estimate recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00534.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Choose the method.** Four possible fees and many similar contracts: expected value.\n2. **Compute the expected value.** $0 × 10% = $0. $150,000 × 30% = $45,000. $300,000 × 40% = $120,000. $400,000 × 20% = $80,000. Total: $245,000.\n3. **Apply the constraint.** Kodiak concluded a significant reversal is probably avoided only if it includes $150,000 or less, so it includes $150,000.\n4. **Add the fixed fee.** $1,000,000 + $150,000 = $1,150,000.\n\nThe answer is $1,150,000.\n\nOn the exam, when a stem states the amount the constraint allows, the estimate is a step on the way, not the answer. Work the expected value if you need it to check the other choices, but the constraint has the last word.",
+      "followups": [
+        "What if Kodiak had very little experience with such contracts?",
+        "What if the full $245,000 passed the constraint?",
+        "How does Kodiak recognize the fee over the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00534.mcq-explain-choices": 1,
+    "MCQ-BAR-00534.mcq-concept": 1,
+    "MCQ-BAR-00534.mcq-steps": 1
+  }
+}

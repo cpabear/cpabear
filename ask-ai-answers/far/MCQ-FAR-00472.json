@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00472",
+  "hash": "5ee4be6c79fe",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00472.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $618,000. Only the change to FIFO adjusts beginning retained earnings, by its cumulative effect net of tax. The longer useful life is a change in estimate, applied prospectively.\n\n**$618,000.** This is the answer. The change from weighted-average to FIFO is a change in accounting principle, applied retrospectively. Its cumulative effect on earlier years is $24,000 before tax, or $24,000 × (1 - 25%) = $18,000 after tax, so adjusted beginning retained earnings is $600,000 + $18,000 = $618,000.\n\n**$624,000.** This adds the cumulative effect before tax: $600,000 + $24,000 = $624,000. The adjustment to retained earnings is net of the $24,000 × 25% = $6,000 tax effect.\n\n**$630,000.** This also adjusts for the change in useful life, net of tax: $600,000 + $18,000 + $16,000 × 75% = $630,000. A change in estimate is applied prospectively. Kodiak depreciates the equipment's remaining book value over its new remaining life from Year 3 on, and depreciation for earlier years is never recomputed.\n\n**$640,000.** This adds both effects before tax: $600,000 + $24,000 + $16,000 = $640,000. It makes both mistakes at once: only the change in principle adjusts beginning retained earnings, and it does so net of tax.\n\nThe $150,000 of Year 3 net income is there to distract. It is added after the adjusted beginning balance, so it does not affect the amount asked for.",
+      "followups": [
+        "What if Kodiak presented comparative statements for two years?",
+        "How is the change in useful life reflected in Year 3?",
+        "Why does higher FIFO inventory increase retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00472.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a change in accounting principle and a change in accounting estimate, and which one adjusts beginning retained earnings.\n\nThe idea: a new principle is a new way of measuring, so for comparability the company shows every period as if it had always used it. A new estimate is a better guess based on new information, so it affects only the current and future periods.\n\n| Change | Example | Applied | Beginning retained earnings |\n|---|---|---|---|\n| Accounting principle | Weighted-average to FIFO | Retrospectively | Adjusted for the cumulative effect, net of tax |\n| Accounting estimate | Longer useful life | Prospectively | Never adjusted |\n\nFor a change in principle, the cumulative effect on all earlier periods, net of tax, adjusts the beginning retained earnings of the earliest period presented. It never passes through current net income. A change in depreciation method is treated like a change in estimate.\n\nKodiak presents a single year, so Year 3 is the earliest period. FIFO would have made the December 31, Year 2, inventory $24,000 higher, which means earlier cost of goods sold was $24,000 lower and earlier income $24,000 higher. Net of 25% tax, beginning retained earnings rises by $18,000, to $618,000. The $16,000 from the useful life change is ignored for earlier years; it shows up as lower depreciation from Year 3 on. See [Changes in Accounting Principle](/far/equity/stockholders-equity#changes-in-accounting-principle).",
+      "followups": [
+        "How is a change in depreciation method handled?",
+        "Does a change in principle affect current net income?",
+        "How do prior period adjustments differ from principle changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00472.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each change.** Weighted-average to FIFO is a change in accounting principle, applied retrospectively. The longer useful life is a change in estimate, applied prospectively, so set it aside.\n2. **Find the cumulative effect before tax.** Inventory at December 31, Year 2, would have been $24,000 higher under FIFO, so income for earlier years would have been $24,000 higher.\n3. **Take out the tax.** $24,000 × (1 - 25%) = $18,000.\n4. **Adjust the beginning balance.** $600,000 + $18,000 = $618,000.\n5. **Leave out current-year items.** The $150,000 of Year 3 net income comes after the adjusted beginning balance.\n\nAdjusted beginning retained earnings is $618,000.\n\nOn the exam, sort every change into principle, estimate, or error before computing anything. Only principles and errors touch beginning retained earnings, and both do it net of tax.",
+      "followups": [
+        "What would Year 3's ending retained earnings be?",
+        "What if FIFO inventory had been $24,000 lower?",
+        "How would a FIFO to weighted-average change be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00472.mcq-explain-choices": 1,
+    "MCQ-FAR-00472.mcq-concept": 1,
+    "MCQ-FAR-00472.mcq-steps": 1
+  }
+}

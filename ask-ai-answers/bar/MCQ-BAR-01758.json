@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01758",
+  "hash": "3746e6ea0d05",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01758.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $270,000. Flows between Bear City and its discretely presented Airport Authority are reported as if they were external transactions, except those that affect only the balance sheet, while flows with the blended Building Authority are internal.\n\n**$250,000.** This counts the $250,000 for fire protection but leaves out the $20,000 of interest, treating the whole loan payment as a balance sheet item. Only the $100,000 of principal affects the balance sheet alone. The interest is income on the loan, reported as revenue like interest from any outside borrower.\n\n**$270,000.** This is the answer: $250,000 of charges for fire protection plus $20,000 of interest, both received from a discretely presented component unit and reported as if from an outside party.\n\n**$370,000.** This also counts the $100,000 principal repayment. Collecting a loan reduces the receivable from component units and creates no revenue, just as making the loan created no expense.\n\n**$570,000.** This adds the Building Authority's $300,000 transfer to the $270,000. A blended component unit is part of the primary government, so its transfer to the general fund is interfund activity: a transfer in the fund statements, eliminated within governmental activities in the government-wide statements.\n\nThe $500,000 subsidy the general fund paid the Airport Authority is an expense of the primary government. It is reported as an expense, not subtracted from these revenues.\n\n| Flow | Revenue of governmental activities |\n|---|---:|\n| Fire protection charges from the Airport Authority | $250,000 |\n| Interest from the Airport Authority | 20,000 |\n| Loan principal repaid | 0 |\n| Transfer from the blended Building Authority | 0 |\n| Total | $270,000 |",
+      "followups": [
+        "How would the general fund report the $300,000 it received?",
+        "Where does the receivable from the Airport Authority appear?",
+        "How does the Airport Authority report the subsidy it received?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01758.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how **transactions between a primary government and its component units** are reported, which depends on how each component unit is presented.\n\nThe idea: a blended component unit is part of the primary government, so dealings with it are like dealings between two of the government's own funds. A discretely presented component unit sits outside the primary government's columns, so dealings with it look like dealings with an outside party.\n\nThe rule:\n\n- **Blended component unit:** interfund activity in the fund statements and internal activity in the government-wide statements.\n- **Discretely presented component unit:** reported as if external, as revenues and expenses, except flows that affect only the balance sheet, such as a loan or a loan repayment. Receivables and payables with these units go on separate lines and are not eliminated.\n\nApplied to Bear City:\n\n- The Airport Authority's $250,000 for fire protection is revenue, as it would be from any outside customer.\n- Its $20,000 of interest is revenue; its $100,000 of principal only reduces the receivable from component units.\n- The $500,000 subsidy is an expense of the primary government, reported on its own.\n- The Building Authority's $300,000 transfer is between two governmental funds, so it is eliminated within governmental activities.\n\nRevenues total $250,000 + $20,000 = $270,000.\n\nSee [Transactions Between the Primary Government and Its Component Units](/bar/governmental-financial-statements/financial-reporting-entity#transactions-between-the-primary-government-and-its-component-units).",
+      "followups": [
+        "Are receivables from component units ever eliminated?",
+        "Would a new loan to the Airport Authority be an expense?",
+        "What if the Airport Authority were blended instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01758.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each component unit.** The Airport Authority is discretely presented, so its flows are treated as external. The Building Authority is blended, so its flows are internal.\n2. **Test each Airport Authority flow.** Fire protection charges: revenue, $250,000. Interest: revenue, $20,000. Principal repayment: balance sheet only, $0.\n3. **Set aside the expense.** The $500,000 subsidy is an expense of the primary government, not a reduction of revenue.\n4. **Eliminate the blended transfer.** The Building Authority's $300,000 transfer is between two governmental funds, so it is eliminated within governmental activities: $0.\n5. **Add the revenues.** $250,000 + $20,000 = $270,000.\n\nRevenues from these transactions are $270,000. On the exam, decide first whether each component unit is blended or discretely presented, then ask of each flow: does it touch only the balance sheet?",
+      "followups": [
+        "How is the $500,000 subsidy shown in the statement of activities?",
+        "What if the whole $120,000 loan payment were principal?",
+        "Would the transfer appear in the fund statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01758.mcq-explain-choices": 1,
+    "MCQ-BAR-01758.mcq-concept": 1,
+    "MCQ-BAR-01758.mcq-steps": 1
+  }
+}

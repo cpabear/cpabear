@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00809",
+  "hash": "c82a674ea745",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00809.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $470,000: the equity securities at their December 31 fair value of $400,000, plus the inventory written down to $70,000. The two January events fall on opposite sides of the line, because only one reflects a condition that existed at year-end.\n\n**$370,000.** This uses the January fair value: $300,000 + $70,000 = $370,000. Equity securities are reported at their fair value on the balance sheet date. A broad market decline in January is a new condition, not better evidence about the December 31 price, so it is a nonrecognized event that Bear discloses if material.\n\n**$420,000.** This reports the securities at their $350,000 cost: $350,000 + $70,000 = $420,000. Cost is there to distract. Equity securities are measured at fair value, which was $400,000 at year-end, so the $50,000 gain over cost already belongs in the year-end balance.\n\n**$470,000.** This is the answer. The securities stay at $400,000. The discontinued models were already obsolete at December 31, so their sale for $70,000, net of selling costs, shows what they were worth then, and Bear writes them down from $90,000 to $70,000. $400,000 + $70,000 = $470,000.\n\n**$490,000.** This keeps the inventory at its $90,000 cost: $400,000 + $90,000 = $490,000. Inventory carried at the lower of cost and net realizable value is a year-end estimate, and a sale below cost that reflects obsolescence existing at year-end is a recognized event. The $20,000 write-down belongs in Year 1.",
+      "followups": [
+        "What if the inventory price fell because of a new competitor?",
+        "Should Bear disclose the January market decline?",
+        "How does a foreign exchange rate change after year-end work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00809.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why price changes after year-end are treated differently for securities and for inventory.\n\nSome balances are measured at a price on the balance sheet date. Equity securities are reported at their fair value on that date, so a market decline in January is a new condition, not better evidence about December 31. It is a nonrecognized event: the year-end fair value stands, and the decline is disclosed if material.\n\nInventory is different because its year-end amount is an estimate. Most inventory is carried at the lower of cost and net realizable value, and a sale after year-end can show what the goods were really worth on December 31. Whether that sale adjusts depends on why the price was low:\n\n| Why the price was low | Condition at year-end? | Treatment |\n|---|---|---|\n| Obsolescence or damage that existed at year-end | Yes | Write the inventory down |\n| Something new, such as a competitor's product launched after year-end | No | Disclose if material |\n\nBear's discontinued models were already obsolete at year-end, so their January sale for $70,000, net of selling costs, confirms that net realizable value was below the $90,000 cost. Bear writes them down by $20,000. The securities' fall from $400,000 to $300,000 came from a broad market decline in January, so they stay at $400,000.\n\nThe total is $400,000 + $70,000 = $470,000. See [Prices and Rates That Change After Year-End](/aud/completing-the-audit-and-reporting/subsequent-events#prices-and-rates-that-change-after-year-end).",
+      "followups": [
+        "Why is inventory treated as an estimate here?",
+        "What other balances use a year-end price or rate?",
+        "Does the $50,000 gain over cost affect the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00809.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the securities event.** The January fall in fair value came from a broad market decline, a condition that arose after year-end. It is a nonrecognized event, so it does not change the December 31 balance.\n2. **Measure the securities.** Equity securities are reported at fair value on the balance sheet date: $400,000. Their $350,000 cost does not enter the answer.\n3. **Sort the inventory event.** The models were already obsolete at year-end, so their January sale is evidence about their year-end value. It is a recognized event.\n4. **Measure the inventory.** Lower of cost ($90,000) and net realizable value ($70,000) is $70,000, a write-down of $90,000 - $70,000 = $20,000.\n5. **Add the two.** $400,000 + $70,000 = $470,000.\n\nOn the exam, ask of each price change after year-end whether it reveals a condition that was already there (obsolescence, damage) or is a new movement in the market. Only the first changes the balance sheet.",
+      "followups": [
+        "What would the answer be if the models were not obsolete?",
+        "What if the models had sold for more than cost?",
+        "How would a February tax rate change be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00809.mcq-explain-choices": 1,
+    "MCQ-AUD-00809.mcq-concept": 1,
+    "MCQ-AUD-00809.mcq-steps": 1
+  }
+}

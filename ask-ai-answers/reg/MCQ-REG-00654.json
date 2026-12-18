@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00654",
+  "hash": "dbfad097a3a0",
+  "answers": [
+    {
+      "id": "MCQ-REG-00654.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000; $21,000. Under the deferral method, Bear includes in 2026 what its financial statements recognize in 2026, and everything else in 2027, the next tax year.\n\n**$0; $24,000.** This defers the whole payment by a year. The deferral method defers only the part the books have not yet recognized. The books recognize $24,000 × 3/24 = $3,000 for October through December 2026, so that part is taxed in 2026.\n\n**$3,000; $12,000.** This follows the books past 2027, taxing $24,000 × 12/24 = $12,000 in 2027 and leaving $9,000 for 2028. The deferral method allows one year of deferral at most, so all of the remaining $21,000 is taxed in 2027, even though the books spread it into 2028.\n\n**$3,000; $21,000.** This is the answer. 2026: $24,000 × 3/24 = $3,000. 2027: $24,000 - $3,000 = $21,000.\n\n**$24,000; $0.** This is the full inclusion method, which taxes the whole payment when received and is also the rule for advance rent. Bear chose the deferral method, and a support contract is a payment for services, not rent, so the deferral applies.\n\nThe contract's two-year term is what makes the one-year cap matter. A one-year contract would end within 2027 anyway, but this one runs into 2028.",
+      "followups": [
+        "What if the contract were for one year instead?",
+        "Why can't advance rent use the deferral method?",
+        "Does this create a deferred tax asset or liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00654.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the tax timing rule for advance payments for goods and services (§451(c)) and the temporary difference it creates.\n\nOn the books, Bear defers the payment and recognizes revenue as it provides the service. The tax law allows less deferral. An accrual-method corporation either includes the whole payment when it is received (full inclusion) or uses the deferral method: it includes in the year of receipt the amount its financial statements recognize that year, and all the rest in the next tax year, however long the books spread it. Advance rent never qualifies for the deferral.\n\nBear's $24,000 is $24,000 ÷ 24 = $1,000 a month, starting October 1, 2026:\n\n| Year | Books | Tax, deferral method | Taxable minus book |\n|---|---:|---:|---:|\n| 2026 | $3,000 | $3,000 | $0 |\n| 2027 | 12,000 | 21,000 | 9,000 |\n| 2028 | 9,000 | 0 | (9,000) |\n| Total | $24,000 | $24,000 | $0 |\n\nBoth columns total $24,000, so the difference is temporary: taxable income exceeds book income by $9,000 in 2027 and falls short by the same amount in 2028. Because the tax comes first, Bear records a deferred tax asset at the end of 2027.\n\nThe amounts for 2026 and 2027 are $3,000 and $21,000. See [Temporary Differences](/reg/taxation-of-entities/book-tax-differences#temporary-differences).",
+      "followups": [
+        "What would full inclusion do to the book-tax difference?",
+        "Which other temporary differences make taxable income higher now?",
+        "How is the 2027 difference shown on Schedule M-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00654.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the monthly revenue the books recognize.** $24,000 ÷ 24 months = $1,000 a month.\n2. **Find what the financial statements recognize in 2026.** October through December is 3 months: 3 × $1,000 = $3,000. The deferral method includes that amount in 2026.\n3. **Put everything else in the next tax year.** $24,000 - $3,000 = $21,000 is included in 2027, the most the deferral method allows.\n4. **Ignore the books' later schedule.** The books recognize $12,000 in 2027 and $9,000 in 2028, but the return cannot follow them into 2028.\n5. **Answer in the order asked.** 2026, then 2027: $3,000; $21,000.\n\nOn the exam, the deferral method never reaches beyond the year after receipt. Once you have the year-of-receipt amount from the books, the next year takes the whole remainder.",
+      "followups": [
+        "What if the contract had begun on July 1, 2026?",
+        "What if Bear used the full inclusion method?",
+        "What if the payment were for goods instead of services?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00654.mcq-explain-choices": 1,
+    "MCQ-REG-00654.mcq-concept": 1,
+    "MCQ-REG-00654.mcq-steps": 1
+  }
+}

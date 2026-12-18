@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01048",
+  "hash": "1216b7bded07",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01048.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.40. Debt due within a year that will be paid from a noncurrent sinking fund stays a noncurrent liability, and the fund stays with investments and funds, so neither enters the current ratio.\n\n**1.03.** This moves the bonds due September 30, Year 3, to current liabilities but leaves the fund out of current assets: $720,000 ÷ ($300,000 + $400,000). The bonds will be paid from the fund, not from current assets, so paying them will not use up working capital. Reporting them as current would make Grizzly look far less liquid than it is.\n\n**1.60.** This treats both the fund and the bonds as current: ($720,000 + $400,000) ÷ ($300,000 + $400,000). The fund is set aside to retire long-term debt, so it is not a current asset, and the bonds it will retire stay noncurrent.\n\n**2.40.** This is the answer: current assets of $720,000 ($120,000 + $260,000 + $340,000) divided by current liabilities of $300,000 ($210,000 + $30,000 + $60,000).\n\n**3.73.** This counts the sinking fund as a current asset because it holds cash but leaves the bonds noncurrent: $1,120,000 ÷ $300,000. Cash set aside to retire long-term debt is a noncurrent investment, whatever form it takes.\n\nNote the contrast inside the facts: the $60,000 note installment is current because it will be paid from operating cash, a current asset. The equipment is property, plant, and equipment and plays no part.",
+      "followups": [
+        "What if the fund held only $250,000?",
+        "What is Grizzly's working capital?",
+        "Where is the bond sinking fund reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01048.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how debt paid from a sinking fund is classified, and what that does to the current ratio.\n\n**The idea.** The current portion of long-term debt is current because current assets will pay it. The same logic runs the other way: if debt due soon will be paid from assets that are not current, paying it will not use up working capital, so it stays a noncurrent liability.\n\n**The rule.** Debt due within the next year that will be paid from assets not classified as current, such as a bond sinking fund, stays noncurrent. The fund appears with investments and funds, and the debt it will retire stays with long-term liabilities. If the fund covers only part of the debt and the rest will come from general cash, that rest is current. The current ratio is current assets divided by current liabilities.\n\n**Applied here.** Grizzly's fund holds enough to retire all $400,000 of the bonds due September 30, Year 3, so the bonds stay noncurrent and the fund stays out of current assets. The $60,000 note installment will be paid from operating cash, so it is current.\n\n- Current assets: $120,000 + $260,000 + $340,000 = $720,000.\n- Current liabilities: $210,000 + $30,000 + $60,000 = $300,000.\n- Current ratio: $720,000 ÷ $300,000 = 2.40.\n\nSee [Debt to Be Paid from a Sinking Fund](/far/financial-statement-presentation/balance-sheet#debt-to-be-paid-from-a-sinking-fund) and [Working Capital and the Current Ratio](/far/financial-statement-presentation/balance-sheet#working-capital-and-the-current-ratio).",
+      "followups": [
+        "Why is a sinking fund not a current asset?",
+        "What if Grizzly planned to pay the bonds from operating cash?",
+        "How would current bonds change Grizzly's working capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01048.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the current assets.** Cash $120,000 + receivables $260,000 + inventory $340,000 = $720,000. The sinking fund is with investments and funds, and the equipment is property, plant, and equipment.\n2. **Add the current liabilities.** Accounts payable $210,000 + wages payable $30,000 + note installment $60,000 = $300,000.\n3. **Leave out the bonds due September 30, Year 3.** The fund will retire them, so they stay noncurrent.\n4. **Divide.** $720,000 ÷ $300,000 = 2.40.\n\nThe current ratio is 2.40. On the exam, ask of any debt due within a year what will pay it: current assets make it current, and a noncurrent fund keeps it noncurrent.",
+      "followups": [
+        "What if the fund covered only half the bonds?",
+        "How does paying accounts payable change the ratio?",
+        "How would working capital change if the bonds were current?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01048.mcq-explain-choices": 1,
+    "MCQ-FAR-01048.mcq-concept": 1,
+    "MCQ-FAR-01048.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00176",
+  "hash": "58a9fff41c0c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00176.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,500. The statement of cash flows explains the change in cash, cash equivalents, and restricted cash together, so its ending total includes the sinking fund, and the Second Bank overdraft is a liability, not a reduction of cash.\n\n**$45,500.** This makes two mistakes. It nets the $5,000 Second Bank overdraft against the First Bank accounts, and it leaves out the sinking fund: $38,000 + $12,000 - $5,000 + $500 = $45,500. An overdraft may be offset only against an account at the same bank, and the statement of cash flows includes restricted cash.\n\n**$50,500.** This is the cash Bear reports in current assets on its balance sheet: $38,000 + $12,000 + $500. It is the right figure for the wrong statement. The statement of cash flows adds the $40,000 of restricted cash held in the sinking fund.\n\n**$85,500.** This includes the sinking fund but still nets the overdraft: $90,500 - $5,000. Bear has no other account at Second Bank, so there is no positive balance there to offset, and the $5,000 is a current liability.\n\n**$90,500.** This is the answer: the First Bank accounts ($38,000 + $12,000 = $50,000), petty cash ($500), and the restricted cash in the sinking fund ($40,000). $50,000 + $500 + $40,000 = $90,500.\n\nOn the balance sheet, Bear shows three separate items: cash of $50,500 in current assets, the $40,000 sinking fund as restricted cash in noncurrent assets (the bonds are due in Year 7), and the $5,000 overdraft as a current liability.",
+      "followups": [
+        "Why is the sinking fund noncurrent on the balance sheet?",
+        "What if Bear had a positive account at Second Bank?",
+        "When is restricted cash reported as a current asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00176.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two presentation rules: where restricted cash goes, and when an overdraft may be offset.\n\n**Restricted cash** is cash set aside for a stated purpose, such as debt service, collateral, or plant expansion. If the restriction is material, the balance sheet reports it apart from unrestricted cash, as a current or noncurrent asset depending on when the cash will be used. The statement of cash flows treats it differently: its beginning and ending balances include restricted cash with cash and cash equivalents.\n\n**Bank overdrafts** are generally current liabilities. A negative balance may be offset against a positive balance at the same bank, but never against an account at a different bank.\n\nBear's accounts land in two statements like this:\n\n| Item | Balance sheet | Statement of cash flows total |\n|---|---|---|\n| First Bank checking and savings, $50,000 | Cash, current | Included |\n| Petty cash, $500 | Cash, current | Included |\n| Sinking fund, $40,000 | Restricted cash, noncurrent | Included |\n| Second Bank overdraft, $5,000 | Current liability | Not included |\n\nThe sinking fund is noncurrent because it will retire bonds due in Year 7, and the Second Bank overdraft stays a liability because Bear has nothing else at Second Bank to offset it against. The statement of cash flows' ending total is $50,000 + $500 + $40,000 = $90,500. See [Restricted Cash and Overdrafts](/far/assets/cash-and-receivables#restricted-cash-and-overdrafts).",
+      "followups": [
+        "Why can't an overdraft offset another bank's balance?",
+        "Why does the cash flow statement include restricted cash?",
+        "How would a compensating balance be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00176.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note which statement the question asks about.** It asks for the ending total in the statement of cash flows: cash, cash equivalents, and restricted cash.\n2. **Add the unrestricted cash.** First Bank checking and savings plus petty cash: $38,000 + $12,000 + $500 = $50,500.\n3. **Deal with the overdraft.** Bear has no other account at Second Bank, so the $5,000 cannot be offset. It is a current liability and stays out of the total.\n4. **Add the restricted cash.** The sinking fund held by the trustee is restricted cash, $40,000. The balance sheet reports it separately, but the statement of cash flows includes it.\n5. **Total.** $50,500 + $40,000 = $90,500.\n\nOn the exam, read the last line first. The same accounts give $50,500 of cash on the balance sheet and $90,500 in the statement of cash flows, and both figures appear among the choices.",
+      "followups": [
+        "What would Bear report as cash on its balance sheet?",
+        "What if the overdraft were at First Bank instead?",
+        "Where does the $5,000 overdraft appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00176.mcq-explain-choices": 1,
+    "MCQ-FAR-00176.mcq-concept": 1,
+    "MCQ-FAR-00176.mcq-steps": 1
+  }
+}

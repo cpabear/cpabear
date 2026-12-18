@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00319",
+  "hash": "9dfd49cd625b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00319.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $100,000. The land stays inside the group until Bear Co. sells it to an outsider in 2028, so both Kodiak Realty's gain and Cub Supply's gain wait until then and join Bear Co.'s own $30,000 gain.\n\n**$0; $100,000.** This is the answer. Kodiak Realty's gain is $150,000 - $100,000 = $50,000, deferred in 2026. Cub Supply's sale to Bear Co. in 2027 is also an intercompany transaction, so its $170,000 - $150,000 = $20,000 gain is deferred too, and the group reports nothing in 2027. In 2028 Bear Co. reports $200,000 - $170,000 = $30,000, and both deferred gains come in: $30,000 + $20,000 + $50,000 = $100,000.\n\n**$20,000; $80,000.** This taxes Cub Supply's gain in 2027, as if a sale to Bear Co. were different from the first intercompany sale. Bear Co. is a member, so Cub Supply's sale is itself intercompany, and its gain is deferred like Kodiak Realty's.\n\n**$50,000; $50,000.** This takes Kodiak Realty's gain into account in 2027, when Cub Supply sells the land. But Cub Supply sold to another member, so the land is still in the group and nothing has been matched yet. Kodiak Realty's gain waits for the 2028 outside sale.\n\n**$70,000; $30,000.** This treats Cub Supply's sale to Bear Co. as a sale outside the group, taking both earlier gains into account in 2027 and leaving only Bear Co.'s $30,000 for 2028. Bear Co. is a member, so both gains stay deferred.\n\nEvery choice totals $100,000 over the two years. The question is purely about timing, and the timing turns on one fact: when the land first leaves the group.",
+      "followups": [
+        "What if Bear Co. sold the land for $160,000?",
+        "What if Cub Supply had sold to an outsider in 2027?",
+        "Are all three gains long-term capital gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00319.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the matching rule when property passes through several members before it leaves the group.\n\nIn plain English, the three members are divisions of one corporation. The land moved from one division to another twice, and none of that is a sale for tax purposes. The group sells the land only once, when Bear Co. sells to an outsider, and that is when every member's gain on it is reported.\n\nThe rule from the chapter: S takes its intercompany item into account to match B's corresponding item. For land, S's entire gain waits until the land is sold outside the group. Here, each intercompany sale creates its own deferred gain, and each waits for the outside sale.\n\n| Year | Kodiak Realty | Cub Supply | Bear Co. | Group |\n|---|---:|---:|---:|---:|\n| 2026 | $0 | | | $0 |\n| 2027 | $0 | $0 | | $0 |\n| 2028 | $50,000 | $20,000 | $30,000 | $100,000 |\n\nThe 2028 total equals a single corporation's gain: $200,000 - $100,000. See [Land and Other Property Held by the Group](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#land-and-other-property-held-by-the-group).",
+      "followups": [
+        "How would depreciable property change the timing?",
+        "What if Cub Supply left the group in 2027?",
+        "What if Kodiak Realty were a dealer in land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00319.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Kodiak Realty's 2026 sale.** Gain $150,000 - $100,000 = $50,000. Buyer is a member: deferred.\n2. **Cub Supply's 2027 sale.** Gain $170,000 - $150,000 = $20,000. Buyer is a member: deferred. Group total for 2027: $0.\n3. **Bear Co.'s 2028 sale.** Gain $200,000 - $170,000 = $30,000. Buyer is an outsider: reported.\n4. **Take in the deferred gains.** The land has left the group, so Kodiak Realty's $50,000 and Cub Supply's $20,000 come in.\n5. **Add 2028.** $30,000 + $20,000 + $50,000 = $100,000.\n6. **Check against one corporation.** $200,000 - $100,000 = $100,000.\n\nAnswer: $0; $100,000.\n\nFor a chain of sales, ask of each one whether the buyer is a member. Every \"yes\" means deferral; the first \"no\" brings in everything.",
+      "followups": [
+        "What does Bear Co. itself report in 2028?",
+        "What if the outside price were $140,000?",
+        "How would the 2027 sale affect Cub Supply's stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00319.mcq-explain-choices": 1,
+    "MCQ-TCP-00319.mcq-concept": 1,
+    "MCQ-TCP-00319.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01311",
+  "hash": "9441a7303ba7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01311.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to debit interest revenue and credit retained earnings for $12,000. A counterbalancing error found before the second year's books are closed still needs a prior period adjustment, because retained earnings has not yet corrected itself.\n\n**Debit interest receivable, credit retained earnings.** This would be right if the interest were still uncollected. Bear collected it in February, Year 2, so no receivable exists. The overstatement now sits in Year 2 interest revenue, which is where the debit belongs.\n\n**Debit retained earnings, credit interest revenue.** This runs the correction backward. The missed accrual understated Year 1 revenue, so Year 1 income and retained earnings are too low and must increase. Year 2 interest revenue, which picked up Year 1's $12,000 when it was collected, is too high and must decrease.\n\n**Record no entry.** This would be right after the Year 2 books close, when the $12,000 understatement of Year 1 income and the $12,000 overstatement of Year 2 income cancel in retained earnings. In November, Year 2, the books are still open, so retained earnings is understated and Year 2 revenue overstated.\n\n**Debit interest revenue, credit retained earnings.** This fixes both sides at once: retained earnings rises to its correct balance, and Year 2 interest revenue to date drops from $41,000 to $29,000.\n\n| Item | Year 1 | Year 2, before correction |\n|---|---|---|\n| Interest revenue | Understated $12,000 | Overstated $12,000 |\n| Net income | Understated $12,000 | Overstated $12,000 |\n| Ending retained earnings | Understated $12,000 | Correct once Year 2 closes |",
+      "followups": [
+        "What if Bear found the error after closing Year 2?",
+        "Would comparative statements change the entry?",
+        "What if the interest had not yet been collected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01311.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests counterbalancing errors and how the timing of discovery decides the correcting entry.\n\nThe idea: some errors fix themselves over two periods. An amount left out of one year shows up in the next, so income is wrong in both years but in opposite directions, and retained earnings comes right once the second year closes.\n\nThe rule: if the error is found during the second year, before its books are closed, retained earnings is still wrong, so the company records a prior period adjustment and corrects the second year's accounts. If it is found after the second year is closed, no entry is needed, though any periods presented for comparison are still restated. Failures to record accrued expenses, accrued revenue, and prepaid items are typical counterbalancing errors.\n\nApplied to Bear:\n\n- Year 1 left out $12,000 of interest revenue, so Year 1 income and retained earnings were understated.\n- The February, Year 2, collection was credited to revenue, so Year 2 revenue is overstated by $12,000.\n- Bear found the error in November, before closing Year 2, so it debits interest revenue and credits retained earnings for $12,000:\n\n```journal\nDr. Interest revenue[r] 12,000\n    Cr. Retained earnings[e] 12,000\n```\n\nSee [Counterbalancing Errors](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#counterbalancing-errors).",
+      "followups": [
+        "Which errors are non-counterbalancing?",
+        "How does an inventory error counterbalance?",
+        "What happens if the error is found in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01311.mcq-explain-choices": 1,
+    "MCQ-FAR-01311.mcq-concept": 1,
+    "MCQ-FAR-01311.mcq-remember": 1
+  }
+}

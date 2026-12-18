@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01172",
+  "hash": "1f46726ad73d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01172.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The current portion of long-term debt is the principal due within 12 months of the balance sheet date. The interest inside an installment is not principal: the part accrued at year-end is interest payable, and the rest has not been incurred yet.\n\n**$30,000.** This is the answer. The installment due June 30, Year 2, is $60,000. Of that, $500,000 × 6% = $30,000 is a year's interest, and the other $30,000 reduces principal. Only that $30,000 of principal is the current portion.\n\n**$45,000.** This adds the $15,000 of interest accrued from July 1 to December 31, Year 1 ($500,000 × 6% × 6/12). That interest is a current liability, but it is reported as interest payable, not as part of the debt's principal.\n\n**$60,000.** This reports the whole installment as current debt. Half of it is interest: $15,000 has accrued by year-end and is interest payable, and the other $15,000 is interest for January through June, Year 2, which Panda does not owe yet.\n\n**$500,000.** This reports the whole mortgage as current because an installment comes due within the year. Only the principal due within 12 months is current; the other $470,000 is long-term debt, net of current portion.\n\nPanda's balance sheet at December 31, Year 1:\n\n| Line item | Amount |\n|---|---:|\n| Interest payable | $15,000 |\n| Current portion of long-term debt | 30,000 |\n| Long-term debt, net of current portion | 470,000 |\n\nThe warehouse that secures the mortgage does not affect how the debt is classified.",
+      "followups": [
+        "How would the current portion change at December 31, Year 2?",
+        "What if the installments were due monthly instead?",
+        "Could refinancing make the $30,000 noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01172.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the current portion of long-term debt. A long-term loan repaid in installments is partly current: the principal that must be paid within the next year will use current assets, so it belongs with current liabilities, while the rest stays long-term.\n\nThe rule: the part of a long-term obligation due within 12 months of the balance sheet date (or the operating cycle, if longer) is classified as a current liability. The current portion is principal only. Interest that has accrued by year-end is a separate current liability, interest payable, and interest for future months is not a liability yet.\n\nApplied to Panda: the balance is $500,000 at 6%, repaid with $60,000 each June 30. The installment due June 30, Year 2, covers a full year of interest, $500,000 × 6% = $30,000, so it reduces principal by $60,000 - $30,000 = $30,000. Panda reports a $30,000 current portion and $470,000 of long-term debt, net of current portion. It also reports $15,000 of interest payable for July through December, Year 1. The other $15,000 of interest in the June installment is Year 2 expense.\n\nThe chapter's section on [Current Portion of Long-Term Debt](/far/liabilities/current-liabilities-and-contingencies#current-portion-of-long-term-debt) shows the presentation for a term loan with level principal payments.",
+      "followups": [
+        "Is accrued interest part of long-term debt?",
+        "What if a covenant violation made the loan callable?",
+        "How do level principal payments differ from level installments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01172.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the next installment due within 12 months.** June 30, Year 2: $60,000.\n2. **Split it into interest and principal.** Interest for the year: $500,000 × 6% = $30,000. Principal: $60,000 - $30,000 = $30,000.\n3. **Take the principal as the current portion.** $30,000.\n4. **Classify the rest of the principal.** $500,000 - $30,000 = $470,000 is long-term.\n5. **Report accrued interest separately.** July 1 to December 31: $500,000 × 6% × 6/12 = $15,000 of interest payable.\n\nThe current portion is $30,000. On the exam, when installments include interest, strip out the interest before calling anything the current portion of debt.",
+      "followups": [
+        "What is the principal portion of the Year 3 installment?",
+        "Where is the $15,000 of accrued interest reported?",
+        "What if the next installment were due in 13 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01172.mcq-explain-choices": 1,
+    "MCQ-FAR-01172.mcq-concept": 1,
+    "MCQ-FAR-01172.mcq-steps": 1
+  }
+}

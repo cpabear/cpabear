@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01605",
+  "hash": "e1f2016a99ba",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01605.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is blank requests that ask customers for their balances. A blank request is a form of positive request that does not state the client's amount, so a customer cannot reply without looking the balance up.\n\n**Negative requests stating the balances.** A negative request asks for a reply only if the customer disagrees. A customer that does not check its records simply stays silent, and silence is weak evidence. That makes the problem worse, and negative requests fit many small, similar balances, not 20 large ones.\n\n**Positive requests stating the balances.** This is the form that failed in prior years. With Grizzly's amount printed on the request, a customer can sign and return it without comparing it with its own records.\n\n**Blank requests.** This is the answer. The customer has to fill in the balance itself, so a reply that agrees with Grizzly's records shows that the customer actually looked. The cost is a lower response rate, so the auditor plans second requests and alternative procedures for the customers that do not reply.\n\n**Positive requests mailed by Grizzly's credit department.** Confirmation works because the request goes directly to the customer and the reply comes directly back to the auditor. Letting the client mail the requests weakens that control, and it does nothing about customers signing without checking.\n\n| Type | Customer told the balance? | Customer replies |\n|---|---|---|\n| Positive | Yes | Always |\n| Blank | No | Always, stating the balance |\n| Negative | Yes | Only on disagreement |",
+      "followups": [
+        "When may negative requests be the only substantive procedure?",
+        "What replaces a positive request that gets no reply?",
+        "Why do blank requests get fewer responses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01605.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the choice among positive, blank, and negative confirmation requests. The idea: each form trades reliability against effort for the customer, and the auditor picks the one that fits the balances and the risk.\n\nA positive request asks the customer to reply in every case, agreeing or disagreeing with the stated balance; it fits large balances, higher assessed risk, or reason to expect disputes. A blank request is a form of positive request that leaves the balance for the customer to fill in. It is used when the auditor wants to avoid customers signing without checking, and it is more reliable, but response rates are lower. A negative request asks for a reply only on disagreement and fits many small, similar balances where little misstatement is expected. Silence is weak evidence, so negative requests come with limits.\n\nGrizzly's 20 largest customers owe large balances, so a positive form fits. The specific concern, customers agreeing to wrong balances without checking, is exactly the weakness a blank request addresses: the customer must look up the amount to answer. The auditor accepts the lower response rate and plans follow-up for the customers who do not reply.\n\nSee [Positive, Negative, and Blank Requests](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#positive-negative-and-blank-requests).",
+      "followups": [
+        "How does the PCAOB treat negative confirmation requests?",
+        "Can one audit use both positive and negative requests?",
+        "Why is silence weak evidence for a negative request?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01605.mcq-explain-choices": 1,
+    "MCQ-AUD-01605.mcq-concept": 1
+  }
+}

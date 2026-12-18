@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00450",
+  "hash": "3d0fb7aa0e18",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00450.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $264,000. Both classes have a known fair value, so the $540,000 is divided between them in proportion to their fair values (the proportional method), and the common stock's share is then split between par and APIC.\n\n**$240,000.** This uses the incremental method: the preferred stock takes its full fair value, 2,000 × $120 = $240,000, the common takes the other $540,000 - $240,000 = $300,000, and $300,000 - $60,000 par = $240,000. The incremental method applies only when one class has no known fair value. Here both classes trade.\n\n**$264,000.** This is the answer. The fair values are $240,000 for the preferred and 12,000 × $30 = $360,000 for the common, $600,000 in total. The common receives $360,000 ÷ $600,000 = 60% of the price: 60% × $540,000 = $324,000. Its par is 12,000 × $5 = $60,000, so APIC on common stock is $324,000 - $60,000 = $264,000.\n\n**$300,000.** This credits the common with its full $360,000 fair value and subtracts par: $360,000 - $60,000 = $300,000. The package sold for $540,000, $60,000 less than the combined fair values, so each class receives only its proportionate share of what was actually received.\n\n**$324,000.** This is the whole amount allocated to the common stock. The $60,000 of par goes to Common Stock, and only the excess is APIC.\n\nThe full entry:\n\n```journal\nDr. Cash[a] 540,000\nCr. Preferred Stock[e] 200,000\nCr. APIC (Preferred)[e] 16,000\nCr. Common Stock[e] 60,000\nCr. APIC (Common)[e] 264,000\n```",
+      "followups": [
+        "What if the common stock had no market price?",
+        "How much APIC goes to the preferred stock here?",
+        "Do issuance costs change the allocation between classes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00450.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to divide one price among two classes of stock sold together. Each class's capital accounts should show what was paid for that class, so the single price has to be allocated.\n\nThe method depends on what is known:\n\n| Method | When it applies | How it works |\n|---|---|---|\n| Proportional | Both classes have a known fair value | Allocate the total price in proportion to the fair values |\n| Incremental | Only one class has a known fair value | That class receives its fair value; the other class receives the remainder |\n\nWithin each class, par goes to the stock account and the rest of the allocated amount to APIC, as in any issuance.\n\nGrizzly knows both market prices, so the proportional method applies:\n\n| Class | Fair value | Share | Allocated | Par | APIC |\n|---|---:|---:|---:|---:|---:|\n| Preferred | $240,000 | 40% | $216,000 | $200,000 | $16,000 |\n| Common | 360,000 | 60% | 324,000 | 60,000 | 264,000 |\n| **Total** | **$600,000** | **100%** | **$540,000** | | |\n\nThe proportional method spreads the $60,000 discount from fair value across both classes, so neither is recorded at its full market value. The common stock's APIC is $264,000. See [Issuing Common Stock](/far/equity/stockholders-equity#issuing-common-stock).",
+      "followups": [
+        "Why is the incremental method used only sometimes?",
+        "How is no-par stock with a stated value recorded?",
+        "How are issuance costs handled in a stock issuance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00450.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find each class's fair value.** Preferred: 2,000 × $120 = $240,000. Common: 12,000 × $30 = $360,000. Total: $600,000.\n2. **Pick the method.** Both classes have market prices, so use the proportional method.\n3. **Allocate the price to the common stock.** $360,000 ÷ $600,000 × $540,000 = $324,000. (The preferred receives $540,000 - $324,000 = $216,000.)\n4. **Find the common stock's par.** 12,000 × $5 = $60,000, credited to Common Stock.\n5. **Compute APIC on common.** $324,000 - $60,000 = $264,000.\n\nThe answer is $264,000.\n\nOn the exam, check whether each class has a market price before choosing a method. Two known fair values mean the proportional method, even when one class's fair value would fit neatly into the price.",
+      "followups": [
+        "How would the entry look under the incremental method?",
+        "What is the preferred stock's APIC in this entry?",
+        "Does the par value affect the allocation percentages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00450.mcq-explain-choices": 1,
+    "MCQ-FAR-00450.mcq-concept": 1,
+    "MCQ-FAR-00450.mcq-steps": 1
+  }
+}

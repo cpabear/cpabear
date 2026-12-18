@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01092",
+  "hash": "05c6d2fc53a8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01092.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to apply optical character recognition to outbound images. DLP inspects content for patterns in text, and a screenshot carries the numbers as an image, so the tool must read the characters in the image before its rules can match.\n\n**Turn on TLS inspection at the web proxy.** TLS inspection decrypts outbound web traffic so DLP can read it. That closes the encryption gap, but there was no encryption problem here: the mail gateway already inspects every message and attachment. The trouble is that the attachment holds a picture, not text.\n\n**Apply optical character recognition to outbound images.** This is the answer. The chapter notes that content inside images, such as a photo of a document, can be read only if the tool applies optical character recognition first. Once the screenshot's characters become text, Illini's existing Social Security number rule can fire.\n\n**Add patterns for more Social Security number formats.** Every pattern, however broad, still looks for text. The image contains pixels that look like numbers to a person but not to a pattern rule, so new formats would match nothing.\n\n**Block outbound attachments that are password-protected.** This closes a different gap, files the user has locked so that DLP cannot open them. The screenshot was an ordinary image that the gateway could open; it just could not read the numbers in it.\n\n| Blind spot | Fix |\n|---|---|\n| Traffic encrypted in transit | TLS inspection at a web proxy, or endpoint DLP |\n| Files the user encrypts or locks | Block or hold files DLP cannot open |\n| Content inside images | Optical character recognition |",
+      "followups": [
+        "What exemptions do TLS inspection policies usually include?",
+        "How does endpoint DLP see data before encryption?",
+        "Why does DLP miss password-protected archives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01092.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the limits of DLP: it can act only on content it can read.\n\nIn plain English, a DLP tool is a pattern matcher. It looks through outgoing data for things shaped like card numbers or Social Security numbers. Anything that hides that shape from it, whether encryption or turning text into a picture, lets the data slip past.\n\nThe rule from the chapter: DLP inspects content, so it is blind to content it cannot read. The largest blind spot is encryption, both traffic sent over TLS and files the user encrypts or locks before sending. Organizations close these gaps with TLS inspection at a web proxy, with endpoint DLP that sees data before it is encrypted, and by blocking or holding files DLP cannot open. Content inside images, such as a photo of a document, can be read only if the tool applies optical character recognition first.\n\nApplied to Illini Security: its gateway reads every outbound email and attachment, and its rule catches Social Security numbers written as text. The employee's screenshot carries the same numbers as an image, so the rule never matches. TLS inspection and blocking locked files address the encryption blind spot, which is not the issue here. Optical character recognition on outbound images turns the picture back into text the existing rule can catch.\n\nSee [What DLP Cannot See](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#what-dlp-cannot-see).",
+      "followups": [
+        "Why does TLS inspection raise concerns about employee privacy?",
+        "What does TLS inspection do to outbound traffic?",
+        "How should DLP treat files it cannot open?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01092.mcq-explain-choices": 1,
+    "MCQ-ISC-01092.mcq-concept": 1
+  }
+}

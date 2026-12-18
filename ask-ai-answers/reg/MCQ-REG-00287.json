@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00287",
+  "hash": "3c0ca92983a0",
+  "answers": [
+    {
+      "id": "MCQ-REG-00287.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($10,000), a loss. When personal-use property is converted to rental use, the basis for a loss is the lesser of adjusted basis or fair market value at conversion, minus depreciation taken after conversion: $260,000 - $20,000 = $240,000. The basis for a gain would be $300,000 - $20,000 = $280,000. Alex's $230,000 price is below the loss basis, so he recognizes $230,000 - $240,000 = ($10,000).\n\n**($50,000).** This uses the basis for a gain, $280,000: $230,000 - $280,000. That would let Alex deduct the $40,000 decline, from $300,000 to $260,000, that happened while the home was his personal residence. The loss basis starts from the lower value at conversion.\n\n**($30,000).** This starts from the $260,000 value at conversion but forgets the $20,000 of depreciation claimed after conversion: $230,000 - $260,000. Depreciation reduces the loss basis as well as the gain basis.\n\n**($10,000).** This is the answer, as computed above.\n\n**$0.** No gain or loss results only when the price falls between the loss basis, $240,000, and the gain basis, $280,000. A price of $230,000 is below both, so Alex has a loss.",
+      "followups": [
+        "What if Alex had sold the building for $260,000?",
+        "What if he had sold it for $300,000?",
+        "What was Alex's basis for depreciation after conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00287.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis rules for a later sale of property converted from personal to rental use.\n\nWhile the home was Alex's residence, a decline in its value was personal and not deductible. Converting it to a rental does not change that. So the basis used on a sale depends on the result, much like the dual basis rule for gifts:\n\n| Purpose | Basis used | Alex's figures |\n|---|---|---:|\n| Computing a gain | Adjusted basis at conversion, minus later depreciation | $300,000 - $20,000 = $280,000 |\n| Computing a loss | Lesser of adjusted basis or FMV at conversion, minus later depreciation | $260,000 - $20,000 = $240,000 |\n\nIf the sale price falls between the two figures, there is no gain or loss.\n\nAlex sold the building for $230,000, below the $240,000 loss basis, so he recognizes a $10,000 loss. That loss is the decline after conversion, $260,000 - $230,000 = $30,000, less the $20,000 already deducted as depreciation. The earlier $40,000 drop, from $300,000 to $260,000, happened during personal use and is never deductible. See [Property Converted from Personal to Business Use](/reg/property-transactions/determination-of-basis#property-converted-from-personal-to-business-use).",
+      "followups": [
+        "What price would produce no gain or loss?",
+        "How is the basis for depreciation set at conversion?",
+        "What if the building were worth $320,000 at conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00287.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the gain basis.** Adjusted basis at conversion minus later depreciation: $300,000 - $20,000 = $280,000.\n2. **Find the loss basis.** The lesser of adjusted basis ($300,000) or value at conversion ($260,000), minus later depreciation: $260,000 - $20,000 = $240,000.\n3. **Place the sale price.** $230,000 is below $240,000, so this is a loss.\n4. **Compute the loss.** $230,000 - $240,000 = ($10,000).\n\nOn the exam, compute both bases first, then see where the price falls: above the gain basis is a gain, below the loss basis is a loss, and in between is nothing.",
+      "followups": [
+        "What if Alex had sold the building for $290,000?",
+        "What if Alex had claimed $30,000 of depreciation?",
+        "Why is the $40,000 drop never deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00287.mcq-explain-choices": 1,
+    "MCQ-REG-00287.mcq-concept": 1,
+    "MCQ-REG-00287.mcq-steps": 1
+  }
+}

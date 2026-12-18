@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00878",
+  "hash": "255e9ec7ee5d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00878.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $282,000; $15,000. Under the PTET election, Bear pays the state tax and deducts it in computing ordinary business income, so Sarah's share is 60% × ($500,000 - $30,000) = $282,000. Her itemized deduction for state and local taxes is just the $15,000 of property tax on her home.\n\n**$270,000; $15,000.** This subtracts all $30,000 of the entity-level tax from Sarah's share: 60% × $500,000 - $30,000 = $270,000. Bear deducts the tax at the entity level, so each shareholder bears only her pro rata share of it: 60% × $30,000 = $18,000.\n\n**$282,000; $15,000.** This is the answer. Bear's ordinary business income is $500,000 - $30,000 = $470,000, and Sarah's 60% is $282,000. The state credit means she owes no personal state income tax on her Bear income, so her only personal state and local tax is the $15,000 of property tax.\n\n**$282,000; $33,000.** This also deducts Sarah's $18,000 share of the entity-level tax on Schedule A: $15,000 + $18,000 = $33,000. The tax was already deducted in computing Bear's income, so it cannot be deducted again.\n\n**$300,000; $15,000.** This ignores the entity-level tax: 60% × $500,000 = $300,000. Under the election, Bear deducts the tax in computing ordinary business income, which reduces each shareholder's share.\n\nMarcus's 40% share, 40% × $470,000 = $188,000, is not asked for. The point of the election is that the $30,000 never reaches either shareholder's Schedule A, so none of it uses up their SALT cap.",
+      "followups": [
+        "What if Bear had not made the PTET election?",
+        "Does Sarah's $15,000 property tax fit within the cap?",
+        "Can a partnership make the same election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00878.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the pass-through entity tax (PTET), a state election that moves a state income tax from the owners to the entity.\n\nIn plain English, an individual's federal deduction for state and local taxes is capped. A partnership or S corporation that elects to pay the state income tax at the entity level deducts it in computing its federal ordinary business income, so the deduction is not limited by the owners' cap. The owners usually get a state credit or exclusion, so the income is not taxed twice. IRS Notice 2020-75 allows the entity-level deduction, and OBBBA did not restrict it.\n\n| | Without the election | With the election |\n|---|---|---|\n| Who pays the state income tax | Each shareholder | Bear |\n| Where it is deducted | Shareholder's Schedule A, subject to the SALT cap | Bear's ordinary business income, outside the cap |\n| Sarah's share of ordinary business income | 60% × $500,000 = $300,000 | 60% × $470,000 = $282,000 |\n\nApply it to Sarah. Bear deducts the $30,000, so its ordinary business income is $470,000, and her 60% share is $282,000. The state credit covers her personal state income tax on that income, so her own state and local taxes are just the $15,000 of property tax, well within the cap given her MAGI. See [Pass-Through Entity Taxes](/reg/taxation-of-entities/state-and-local-taxation#pass-through-entity-taxes).",
+      "followups": [
+        "How does OBBBA's phase-down make the election more valuable?",
+        "What if Sarah's MAGI were far above the phase-down level?",
+        "Do the shareholders get a credit in every state?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00878.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Deduct the entity-level tax at Bear.** $500,000 - $30,000 = $470,000 of ordinary business income.\n2. **Find Sarah's share.** 60% × $470,000 = $282,000. (Her share of the tax is 60% × $30,000 = $18,000, already inside this figure.)\n3. **List Sarah's own state and local taxes.** The state credit means she owes no personal state income tax on her Bear income. That leaves the $15,000 of property tax on her home.\n4. **Keep the PTET off Schedule A.** Bear already deducted it, so her $18,000 share cannot be deducted again.\n5. **Check the cap.** Her MAGI is well below the phase-down level, and $15,000 fits within the cap.\n6. **Answer in the order asked.** Ordinary business income, then SALT deduction: $282,000; $15,000.\n\nOn the exam, a PTET question usually turns on one idea: the entity deducts the tax, so it shrinks every owner's share of income and never shows up on an owner's Schedule A.",
+      "followups": [
+        "What if Bear paid $50,000 of PTET instead?",
+        "What if Bear's income before the tax were $800,000?",
+        "What if Sarah owned 75% of Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00878.mcq-explain-choices": 1,
+    "MCQ-REG-00878.mcq-concept": 1,
+    "MCQ-REG-00878.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00827",
+  "hash": "8047364543c5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00827.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is hybrid cloud. Grizzly combines a private cloud for its regulated data with a public cloud for standard workloads, and data moves between the two.\n\n**Public cloud.** A public cloud is shared by many unrelated customers and run by a cloud service provider. Grizzly's website and email run in one, but that is only part of the arrangement. Its payment data and general ledger sit in an environment dedicated to Grizzly.\n\n**Private cloud.** A private cloud is dedicated to one organization, on its premises or hosted by a third party. Grizzly's sensitive systems do run in a private cloud in its own data center, but its website and email run in a shared public cloud. Naming only one part misses the overall arrangement.\n\n**Community cloud.** A community cloud is shared by organizations with common requirements, such as government agencies under one security policy. Neither of Grizzly's environments is shared with a group of similar organizations.\n\n**Hybrid cloud.** This is the answer. A hybrid cloud combines public and private clouds, with data and applications moving between them. Grizzly keeps its regulated data private, runs standard workloads in the public cloud, and moves each night's orders from the website into its private environment for billing.\n\n| Deployment model | Who shares it |\n|---|---|\n| Public | Many unrelated customers |\n| Private | One organization |\n| Community | Organizations with common requirements |\n| Hybrid | A mix of public and private, with data moving between them |",
+      "followups": [
+        "How does hybrid cloud differ from multi-cloud?",
+        "Can a private cloud be hosted by a third party?",
+        "Why keep regulated data in a private cloud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00827.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the four cloud deployment models. Where a service model says how much of the stack the provider runs, a deployment model says who shares the cloud environment.\n\n- A **public cloud** is shared by many unrelated customers and run by a cloud service provider. It suits cost-effective standard workloads.\n- A **private cloud** is dedicated to one organization, on its own premises or hosted by a third party. It suits strict security or regulatory requirements.\n- A **community cloud** is shared by organizations with common requirements, such as government agencies with the same compliance needs.\n- A **hybrid cloud** combines public and private clouds, with data and applications moving between them. Sensitive data stays private while other workloads run in the public cloud.\n\nThe choice weighs cost against control and compliance. An organization does not have to pick one model for everything: it can put each workload where its requirements fit, and a mix of public and private is a hybrid.\n\nApplied to Grizzly: its payment data and general ledger, which a regulator requires it to control strictly, run in a private cloud in its own data center. Its marketing website and email, standard workloads, run in a public cloud shared with unrelated customers. Orders move nightly from the public side to the private side. A mix of public and private clouds with data moving between them is a hybrid cloud.\n\nSee [Cloud Deployment Models](/isc/information-systems/it-infrastructure#cloud-deployment-models).",
+      "followups": [
+        "What makes a cloud a community cloud?",
+        "Is a third-party hosted private cloud still private?",
+        "Can a company be both hybrid and multi-cloud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00827.mcq-explain-choices": 1,
+    "MCQ-ISC-00827.mcq-concept": 1
+  }
+}

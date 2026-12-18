@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00685",
+  "hash": "c7bda6e4b430",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00685.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Sloth's evaluation period ends on March 6, Year 2, when its statements were available to be issued, and only the lawsuit settlement falls inside that window.\n\n**$0.** This treats the settlement as a new event because it came after year-end. The accident happened in December, Year 1, so the obligation existed at the balance sheet date, and the February 25 settlement is evidence of its amount.\n\n**$30,000.** This is the answer. The settlement raises the Year 1 accrual by $130,000 - $100,000 = $30,000. The customer's bankruptcy came on March 10, after the evaluation period ended, so it does not affect these statements.\n\n**$80,000.** This also records the $50,000 bankruptcy loss: $30,000 + $50,000. That evaluates events through March 15, when the statements went to the bank. Sloth is not an SEC filer, so its window ends on March 6, the date the statements were available to be issued.\n\n**$130,000.** This records the whole settlement as a new loss. The draft already includes the $100,000 accrual, so only the $30,000 increase reduces pretax income.\n\nThe bankruptcy would have been a recognized event had it come inside the window, since the customer's difficulty existed at year-end. Its timing, not its type, keeps it out.",
+      "followups": [
+        "What if Sloth were an SEC filer issuing on March 15?",
+        "Which date must Sloth disclose as its evaluation date?",
+        "In which year does Sloth recognize the bankruptcy loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00685.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the two tests a subsequent event must pass before it adjusts the statements.\n\n**Test 1: is it inside the window?** An entity that is not an SEC filer evaluates subsequent events through the date its statements are available to be issued: complete, in a form that complies with GAAP, and approved for issuance. For Sloth that is March 6, Year 2. Sending the statements to the bank on March 15 does not extend the window.\n\n**Test 2: did the condition exist at year-end?** A recognized (Type I) event gives more evidence about a condition that existed at the balance sheet date, so the statements are adjusted.\n\n| Event | Inside the window? | Condition at year-end? | Year 1 effect |\n|---|---|---|---:|\n| Lawsuit settled, February 25 | Yes | Yes, December accident | $30,000 |\n| Customer bankruptcy, March 10 | No | Yes, existing difficulty | $0 |\n\nThe settlement passes both tests, so Sloth raises its accrual by $130,000 - $100,000 = $30,000. The bankruptcy passes the second test but fails the first: it came after March 6, so it falls outside these statements. See [The Evaluation Period](/far/special-topics-and-transactions/subsequent-events#the-evaluation-period).",
+      "followups": [
+        "What if the statements had been approved on March 12?",
+        "What does Sloth disclose about its evaluation period?",
+        "How is a bankruptcy caused by a February fire treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00685.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the end of the evaluation period.** Sloth is not an SEC filer, so the window ends when the statements are available to be issued: March 6, Year 2. March 15 is not the cutoff.\n2. **Test the settlement.** February 25 is inside the window, and the accident happened in December, Year 1, so it is a recognized event.\n3. **Compute the settlement adjustment.** $130,000 - $100,000 already accrued = $30,000.\n4. **Test the bankruptcy.** March 10 is after March 6, so it falls outside the window and does not affect these statements.\n5. **Total the reduction.** $30,000 + $0 = $30,000.\n\nOn the exam, check the window first. An event outside it never adjusts the statements, however clearly it relates to a year-end condition.",
+      "followups": [
+        "What litigation liability does Sloth report at December 31, Year 1?",
+        "What if the bankruptcy had been filed on March 4?",
+        "Would an SEC filer use the March 6 date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00685.mcq-explain-choices": 1,
+    "MCQ-FAR-00685.mcq-concept": 1,
+    "MCQ-FAR-00685.mcq-steps": 1
+  }
+}

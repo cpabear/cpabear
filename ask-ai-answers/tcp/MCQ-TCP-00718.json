@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00718",
+  "hash": "4cafe88f2dc0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00718.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. Lee's $180,000 of unrecaptured §1250 gain is reduced first by the $50,000 of lookback recapture, which is taxed as ordinary income instead.\n\n**$50,000.** This is the lookback recapture: Lee's unrecaptured 2025 loss makes $50,000 of the 2027 net §1231 gain ordinary income. Ordinary income is taxed at ordinary rates, not at the 25% maximum.\n\n**$120,000.** This is the gain above the depreciation, $300,000 - $180,000 = $120,000, the layer taxed at 0%, 15%, or 20%. The 25% layer is the unrecaptured §1250 gain less the lookback recapture.\n\n**$130,000.** This is the answer. The building used straight-line depreciation, so there is no §1250 recapture, and the whole $300,000 is §1231 gain. Unrecaptured §1250 gain is the lesser of the gain or the depreciation: $180,000. With no other §1231 items, the net §1231 gain is $300,000, and the lookback makes $50,000 of it ordinary. The lookback comes out of the 25% layer first: $180,000 - $50,000 = $130,000 is taxed at up to 25%.\n\n**$180,000.** This takes the lookback recapture out of the gain taxed at 0%, 15%, or 20%, leaving the 25% layer whole. The rule runs the other way: lookback recapture comes out of the 25% portion first.\n\nLee's $300,000 gain ends up as $50,000 of ordinary income, $130,000 taxed at up to 25%, and $120,000 at 0%, 15%, or 20%. His filing status affects the rates within each layer, not the layers themselves.",
+      "followups": [
+        "What if Lee's 2025 loss had been $200,000?",
+        "Would a capital loss reduce the 25% layer the same way?",
+        "What if Lee had a §1231 gain in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00718.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: unrecaptured §1250 gain on a building and the §1231 lookback, and the order in which the lookback comes out of the gain.\n\nIn plain English, an individual's building gain splits into layers: the part reflecting depreciation (taxed at up to 25%) and the appreciation above cost (taxed at 0%, 15%, or 20%). The lookback rule then makes some of the net §1231 gain ordinary to pay back recent ordinary §1231 losses. The question is which layer gives up that gain, and the rule takes it from the 25% layer first.\n\nThe rules:\n\n1. For a straight-line building, unrecaptured §1250 gain is the lesser of the gain or the depreciation taken.\n2. A net §1231 gain is ordinary to the extent of nonrecaptured net §1231 losses from the prior 5 years.\n3. The 25% portion is the unrecaptured §1250 gain, limited to the net §1231 gain and **reduced first by any lookback recapture**.\n\n| Layer of Lee's $300,000 gain | Amount | Taxed as |\n|---|---:|---|\n| Lookback recapture | $50,000 | Ordinary income |\n| Unrecaptured §1250 gain ($180,000 - $50,000) | 130,000 | Up to 25% |\n| Remaining gain | 120,000 | 0%, 15%, or 20% |\n| Total | $300,000 | |\n\nBecause the lookback reduces the higher-taxed layer, the taxpayer keeps more of the gain at the regular rates. That is why the answer is $130,000. See [Unrecaptured Section 1250 Gain](/tcp/property-transactions/gains-and-losses-on-asset-disposition#unrecaptured-section-1250-gain).",
+      "followups": [
+        "How does the 25% layer differ from §1250 recapture?",
+        "What happens to the 2025 loss after 2027?",
+        "How would a C corporation treat this sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00718.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check §1250 recapture.** Straight-line depreciation: $0.\n2. **Find the unrecaptured §1250 gain.** The lesser of the $300,000 gain or the $180,000 of depreciation: $180,000.\n3. **Net §1231.** No other §1231 items: $300,000 net §1231 gain.\n4. **Apply the lookback.** The 2025 loss of $50,000 has not been recaptured, so $50,000 of the net gain is ordinary income.\n5. **Take the lookback from the 25% layer first.** $180,000 - $50,000 = $130,000.\n6. **Find the regular-rate gain.** $300,000 - $50,000 - $130,000 = $120,000 at 0%, 15%, or 20%.\n\nAnswer: $130,000.\n\nWrite the three layers in a column (ordinary, 25%, regular rates) and make sure they add back to the total gain. The lookback always comes off the top of the 25% layer.",
+      "followups": [
+        "What if Lee had a $100,000 §1231 loss on land too?",
+        "Would a 2025 loss from a partnership K-1 count too?",
+        "What if the depreciation had been only $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00718.mcq-explain-choices": 2,
+    "MCQ-TCP-00718.mcq-concept": 2,
+    "MCQ-TCP-00718.mcq-steps": 2
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00109",
+  "hash": "d9e2b7ae4365",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00109.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Grizzly's bank, which required the audit, has agreed to accept reviewed statements. A change in circumstances that affects the need for the service is a reasonable justification for changing an audit to a lower level of service.\n\n**Management will not allow the firm to confirm receivables with Grizzly's largest customers.** This is a scope limitation imposed by management. Changing to a review would hide it, since a review does not involve confirmations, so it is not a reasonable justification.\n\n**The firm has proposed adjustments that would turn reported net income into a net loss.** A request that follows an unfavorable finding looks like an attempt to avoid its consequences. The adjustments do not go away because the engagement becomes a review.\n\n**The firm has found that Grizzly's inventory records are incomplete and unreliable.** A change requested because the entity's own information is incomplete or otherwise unsatisfactory would let Grizzly avoid a modified audit opinion. That is not a reasonable justification either.\n\n**Grizzly's bank, which required the audit, has agreed to accept reviewed statements.** This is the answer. The reason for the audit was the bank's requirement, and that requirement has changed. Nothing about the request suggests Grizzly is running from a problem; its need for the service is simply different.",
+      "followups": [
+        "What else counts as a reasonable justification?",
+        "What does the review report say about the original audit?",
+        "What if management won't let the audit continue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00109.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an auditor may agree to change an audit into a lower level of service, such as a review or a compilation, after the audit has started.\n\nThe idea is that a client may have good reasons to want less, and bad ones. The auditor should agree only if there is **reasonable justification**. The chapter gives two legitimate reasons:\n\n- a change in circumstances that affects the need for the service, such as a lender that no longer requires audited statements; or\n- a misunderstanding about the nature of the service originally requested.\n\nA change is not justified when it is an attempt to avoid an unfavorable result: when the request follows the auditor's discovery of a problem, or when the auditor has been unable to obtain sufficient appropriate evidence and the change would hide that scope limitation. In deciding, the auditor also considers how much additional work would be needed to complete the original engagement.\n\nApplied to Grizzly's four circumstances:\n\n| Circumstance | Justified? |\n|---|---|\n| Management blocks receivable confirmations | No: the change would hide a scope limitation |\n| Proposed adjustments turn income into a loss | No: an attempt to avoid an unfavorable finding |\n| Inventory records incomplete and unreliable | No: avoids a modified opinion |\n| The bank now accepts reviewed statements | Yes: the need for the service changed |\n\nSo the bank's acceptance of reviewed statements gives the reasonable justification. See [Changes in the Terms of the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement).",
+      "followups": [
+        "How are the new terms documented after a justified change?",
+        "Can a misunderstanding about the service justify a change?",
+        "Would a change to a compilation follow the same rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00109.mcq-explain-choices": 1,
+    "MCQ-AUD-00109.mcq-concept": 1,
+    "MCQ-AUD-00109.mcq-remember": 1
+  }
+}

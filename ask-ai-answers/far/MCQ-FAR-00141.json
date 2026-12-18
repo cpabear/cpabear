@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00141",
+  "hash": "2ef5af223fc1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00141.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $76,000. NCI starts at $60,000, adds 20% of Cub's net income and OCI, and subtracts 20% of Cub's dividends.\n\n**$52,000.** This subtracts all $30,000 of Cub's dividends: $60,000 + $20,000 + $2,000 - $30,000. Only the 20% paid to the noncontrolling shareholders, $6,000, reduces NCI. The $24,000 paid to Polar is an intercompany transfer, eliminated in consolidation.\n\n**$74,000.** This leaves out the noncontrolling shareholders' share of OCI: $60,000 + $20,000 - $6,000. NCI is allocated its 20% share of both net income and other comprehensive income.\n\n**$76,000.** This is the answer: $60,000 + (20% × $100,000) + (20% × $10,000) - (20% × $30,000) = $60,000 + $20,000 + $2,000 - $6,000.\n\n**$82,000.** This leaves out the dividends: $60,000 + $20,000 + $2,000. Dividends paid to the noncontrolling shareholders return part of their interest to them and reduce NCI.\n\nPolar's own $400,000 of net income is there to distract. It belongs entirely to the parent, so it goes to consolidated retained earnings and has no effect on NCI.",
+      "followups": [
+        "Where is NCI presented in the consolidated balance sheet?",
+        "What happens to the $24,000 Polar receives?",
+        "How is NCI's share of net income shown?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00141.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the noncontrolling interest column in consolidated statements. NCI is the outside shareholders' stake in a subsidiary the parent does not wholly own. It is presented within equity, separately from the parent's equity, in its own column, and it works like a small statement of its own:\n\n| NCI column | Amount |\n|---|---:|\n| Beginning NCI | $60,000 |\n| Share of Cub's net income (20% × $100,000) | 20,000 |\n| Share of Cub's OCI (20% × $10,000) | 2,000 |\n| Dividends to noncontrolling shareholders (20% × $30,000) | (6,000) |\n| Ending NCI | $76,000 |\n\nTwo limits keep the column clean. NCI shares only in the subsidiary's results, so Polar's own income does not touch it. And only the dividends paid to the noncontrolling shareholders reduce it; the 80% that Cub pays to Polar is an intercompany transfer, eliminated in consolidation.\n\nThat is why Polar reports NCI of $76,000. See [Noncontrolling Interest](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#noncontrolling-interest).",
+      "followups": [
+        "Why are Cub's dividends to Polar eliminated?",
+        "Does NCI share in Polar's own OCI?",
+        "How does the NCI column tie to the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00141.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the NCI percentage.** Polar owns 80%, so the NCI owns 100% - 80% = 20%.\n2. **Share of net income.** 20% × $100,000 = $20,000.\n3. **Share of OCI.** 20% × $10,000 = $2,000.\n4. **Dividends to the noncontrolling shareholders.** 20% × $30,000 = $6,000. The other $24,000 goes to Polar and is eliminated.\n5. **Roll the column forward.** $60,000 + $20,000 + $2,000 - $6,000 = $76,000.\n6. **Ignore Polar's own income.** The $400,000 belongs to the parent.\n\nNCI at December 31, Year 2, is $76,000.\n\nOn the exam, apply the NCI percentage to every subsidiary amount, dividends included, and to nothing from the parent.",
+      "followups": [
+        "What if Polar owned 90% of Cub?",
+        "What if Cub had an other comprehensive loss?",
+        "How much consolidated net income is attributable to Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00141.mcq-explain-choices": 1,
+    "MCQ-FAR-00141.mcq-concept": 1,
+    "MCQ-FAR-00141.mcq-steps": 1
+  }
+}

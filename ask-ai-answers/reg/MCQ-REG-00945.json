@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00945",
+  "hash": "f6921ecffcb0",
+  "answers": [
+    {
+      "id": "MCQ-REG-00945.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Hiring two sales clerks for the winter season.\" Implied authority covers what is reasonably necessary to carry out the agent's express authority, judged by custom and the agent's position. Staffing a busy shop fits that test; the other three acts go well beyond running the shop's sales.\n\n**Hiring two sales clerks.** This is the answer. Dana's express authority is to buy ski equipment and sell it to customers. A shop cannot sell during its busiest season without enough staff, and ski shops in the area customarily add clerks for that season. Hiring them is reasonably necessary to what Bear expressly authorized, so it is within Dana's implied actual authority.\n\n**Selling Bear's building.** Disposing of the principal's real estate is not part of buying and selling ski equipment. It would end the very business Dana was hired to manage, and a decision that large belongs to Bear.\n\n**Borrowing $200,000 for a second shop.** Expanding the business is the principal's decision. Dana was hired to run the existing shop, and a large loan to open another one is not reasonably necessary to that.\n\n**Guaranteeing a supplier's loan.** A guarantee makes Bear answer for another company's debt. It does nothing to help Dana buy and sell equipment, so it cannot be implied from her express authority.\n\nA quick test for implied authority: ask whether the agent could do the job the principal gave her without the act. Dana cannot staff a busy shop without clerks, but she can run it without selling the building, borrowing for expansion, or guaranteeing anyone's debt.",
+      "followups": [
+        "What is the difference between express and implied authority?",
+        "Could a store manager have implied authority to buy inventory?",
+        "Would Bear be bound if Dana hired ten clerks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00945.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests actual authority, and especially its implied part. In plain English, a principal cannot spell out every step of a job, so the law fills the gaps: an agent given a task may do what the task reasonably requires.\n\nThe rule: actual authority is the authority the principal actually gives the agent. Express authority is stated in words, orally or in writing. Implied authority is what is reasonably necessary to carry out the express authority, based on custom or the agent's position. Implied authority grows out of express authority; it does not add powers unrelated to the job.\n\nApplied here: Bear's written agreement expressly authorized Dana to buy ski equipment and sell it to customers. Running a shop that does most of its business from December through March requires extra staff for that season, and local shops customarily add clerks then, so hiring two seasonal clerks is within her implied authority. Selling the building, borrowing $200,000 to open a second shop, and guaranteeing a supplier's loan are not needed to buy and sell equipment at the existing shop. Each would need Bear's express authority.\n\nSee [Actual Authority](/reg/business-law/agency#actual-authority) for the chapter's table of express and implied authority.",
+      "followups": [
+        "What if Bear had told Dana not to hire anyone?",
+        "How does local custom shape an agent's implied authority?",
+        "Could Dana bind Bear to the loan by apparent authority?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00945.mcq-explain-choices": 1,
+    "MCQ-REG-00945.mcq-concept": 1
+  }
+}

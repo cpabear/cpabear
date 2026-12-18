@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00142",
+  "hash": "304d0a12181b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00142.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Overhead assumed to be driven by the extra labor hours.\" Despite its name, the variable overhead efficiency variance measures extra hours priced at the overhead rate, not how efficiently the overhead itself was used.\n\n**Higher prices paid for supplies and electricity.** Paying more for what overhead buys falls in the variable overhead spending variance, which compares actual overhead with the budget for actual hours.\n\n**Supplies and power wasted in each hour worked.** Using more supplies or power per labor hour also falls in the spending variance. The efficiency variance assumes overhead per hour is at the $8 standard.\n\n**Overhead assumed to be driven by the extra labor hours.** This is the answer. Because Polar applies variable overhead on labor hours, the standard assumes each labor hour drives $8 of overhead. The crews worked 200 extra hours, so the variance is 200 × $8 = $1,600 unfavorable. It moves with the labor efficiency variance.\n\n**Fixed overhead left unabsorbed because output fell short.** Unabsorbed fixed overhead is the production volume variance. The variable overhead efficiency variance concerns variable overhead only.",
+      "followups": [
+        "When would overhead efficiency not track labor efficiency?",
+        "What does the variable overhead spending variance capture?",
+        "What would the labor efficiency variance be at $20 an hour?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00142.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the variable overhead efficiency variance actually measures, which its name hides.\n\nThe idea: no one meters overhead hour by hour. A standard costing system assumes overhead moves with a base, here labor hours, at a standard rate. So when crews work extra hours, the system assumes those hours brought overhead with them, priced at the standard rate.\n\nThe rules:\n\n- **Efficiency variance** = (actual hours - standard hours allowed) × standard variable overhead rate. It is the labor hours variance, priced at the overhead rate.\n- **Spending variance** = actual variable overhead - (actual hours × standard rate). It catches everything else: higher prices for supplies and power, and more of them used per hour.\n\n| What happened | Variance |\n|---|---|\n| 200 extra labor hours × $8 | Variable overhead efficiency, $1,600 U |\n| Paid more for electricity | Variable overhead spending |\n| Used more supplies per hour | Variable overhead spending |\n| Fixed overhead not absorbed | Production volume (fixed overhead) |\n\nSo the $1,600 is the overhead assumed to be driven by the extra labor hours. If Polar's crews had worked exactly the standard hours, the efficiency variance would be zero however much overhead was wasted. See [Variable Overhead Variances](/bar/business-analysis-historical/variance-analysis#variable-overhead-variances).",
+      "followups": [
+        "How is the variable overhead spending variance computed?",
+        "Why does this variance move with labor efficiency?",
+        "What if overhead were applied on machine hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00142.mcq-explain-choices": 1,
+    "MCQ-BAR-00142.mcq-concept": 1,
+    "MCQ-BAR-00142.mcq-remember": 1
+  }
+}

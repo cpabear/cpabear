@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01841",
+  "hash": "1084a08895c3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01841.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the salaries earned in late December and paid in January. Under modified accrual, an expenditure is recognized when the fund liability is incurred, except for liabilities not normally paid with expendable available financial resources, which become expenditures only when they mature.\n\n**Salaries earned in late December.** This is the answer. Salaries follow the general rule: the fund liability is incurred when employees do the work, and a payroll due in early January will be paid from current resources. The general fund records the expenditure and a liability for the unpaid salaries at December 31.\n\n**Interest due June 1, Year 3.** Interest on general long-term debt is one of the exceptions. It is an expenditure when it is due, and the fund does not accrue it between payment dates. The optional accrual applies only when the government has already provided resources for debt service due no more than one month after year-end, and June 1 is five months away.\n\n**Estimated landfill closure costs.** Landfill closure and postclosure care costs will be paid years from now, not from current resources. The fund recognizes them only as amounts mature, so the estimate is a general long-term liability, reported only in the government-wide statements.\n\n**Vacation leave to be used in later years.** Under GASB 101, the fund recognizes compensated absences only for leave that has matured, such as leave used but not yet paid or owed to employees who have left. Leave employees will use in future years has not matured, so it is reported only government-wide.\n\n| Obligation | Year 2 general fund expenditure? | Why |\n|---|---|---|\n| December salaries | Yes | Fund liability incurred, paid from current resources |\n| Bond interest | No | Expenditure when due |\n| Landfill closure costs | No | Expenditure as amounts mature |\n| Future vacation leave | No | Only matured leave is a fund expenditure |",
+      "followups": [
+        "When can a fund accrue debt service at year-end?",
+        "How are landfill closure costs reported government-wide?",
+        "What compensated absences does a governmental fund report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01841.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the recognition rule for expenditures under modified accrual and its exceptions.\n\nThe idea: a governmental fund measures current financial resources, so it reports the claims its current resources will pay. Ordinary operating bills, like a payroll due in a few days, qualify. Obligations that will be paid years from now do not; they belong in the government-wide statements, which measure all economic resources.\n\nThe rule: an expenditure is recognized when the related fund liability is incurred, that is, when goods are received or services are performed. The exceptions are liabilities not normally paid with expendable available financial resources. These are expenditures only when they mature, meaning they become due and payable:\n\n- Principal and interest on general long-term debt\n- Compensated absences\n- Pensions and OPEB\n- Claims and judgments, and landfill closure and postclosure care\n\nApplied here: the December salaries were earned in Year 2 and will be paid from current resources in January, so they are a Year 2 expenditure even though unpaid. The bond interest is not due until June 1, Year 3, well beyond the one-month window for the optional accrual. The landfill estimate and the vacation leave to be used in later years have not matured. Those three are general long-term liabilities, reported only in the government-wide statements.\n\nSee [Expenditures Under Modified Accrual](/bar/governmental-transactions-and-items/expenditures-and-expenses#expenditures-under-modified-accrual).",
+      "followups": [
+        "Is an unpaid December utility bill a Year 2 expenditure?",
+        "How does the statement of activities report the bond interest?",
+        "What does it mean for a long-term liability to mature?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01841.mcq-explain-choices": 1,
+    "MCQ-BAR-01841.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00816",
+  "hash": "5270dec70609",
+  "answers": [
+    {
+      "id": "MCQ-REG-00816.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,000. AAA rises by every income item except tax-exempt income and falls by every deduction, separately stated or not, and by nondeductible expenses. Before distributions: $50,000 + $40,000 + $10,000 - $4,000 - $12,000 = $84,000. The $70,000 distribution then brings it to $84,000 - $70,000 = $14,000.\n\n**$14,000.** This is the answer. The distribution is less than the $84,000 balance before distributions, so the whole $70,000 reduces AAA.\n\n**$18,000.** This leaves out the nondeductible penalties: $14,000 + $4,000 = $18,000. Nondeductible expenses reduce AAA, just as deductions do, even though no one deducts them.\n\n**$20,000.** This adds the tax-exempt interest: $14,000 + $6,000 = $20,000. Tax-exempt income increases stock basis and goes to the other adjustments account, not AAA.\n\n**$26,000.** This leaves out the §179 deduction: $14,000 + $12,000 = $26,000. The §179 deduction is separately stated on Schedule K rather than deducted on page 1, but it is still a deduction, and separately stated deductions reduce AAA just as ordinary deductions do.\n\nA reviewer ties Schedule M-2 to Schedule K: the year's income and deductions on M-2 should match Schedule K, and the distributions should equal Schedule K, line 16d.",
+      "followups": [
+        "Where does Panda report the $6,000 of tax-exempt interest?",
+        "What if the distributions had been $90,000?",
+        "What if Panda also gave $5,000 to a charity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00816.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the accumulated adjustments account (AAA) is rolled forward on Schedule M-2.\n\nIn plain English, AAA tracks the S corporation's taxed income that has not yet been distributed. So it goes up with income that has been taxed to the shareholders and down with everything that reduces that income or leaves the company. Tax-exempt income never gets taxed, so it is kept out, in the other adjustments account.\n\nThe rule, in order:\n\n| Step | Panda's amount |\n|---|---:|\n| Beginning AAA | $50,000 |\n| Add ordinary business income and separately stated income (not tax-exempt income) | 40,000 + 10,000 |\n| Subtract losses and deductions, including separately stated ones such as §179 | (12,000) |\n| Subtract nondeductible expenses (other than those related to tax-exempt income) | (4,000) |\n| Balance before distributions | $84,000 |\n| Subtract distributions, but not below zero | (70,000) |\n| Ending AAA | $14,000 |\n\nThe three wrong choices each drop or add one item: the penalties, the tax-exempt interest, or the §179 deduction. AAA treats the penalties and the §179 deduction the same way the shareholders' stock basis does; the difference is the tax-exempt interest, which raises basis but not AAA.\n\nDistributions come last here because income exceeds the decreases. In a year when the decreases are larger, the distributions are taken into account first. See [Schedule M-2 and the accumulated adjustments account](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#schedule-m-2-and-the-accumulated-adjustments-account).",
+      "followups": [
+        "What happens to AAA in a year with a net loss?",
+        "How does a reviewer tie Schedule M-2 to Schedule K?",
+        "What does the other adjustments account track?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00816.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning AAA.** $50,000.\n2. **Add the taxable income items.** Ordinary business income, $40,000, and the net long-term capital gain, $10,000: $50,000 + $40,000 + $10,000 = $100,000.\n3. **Leave out the tax-exempt interest.** The $6,000 goes to the other adjustments account.\n4. **Subtract the deductions.** The §179 deduction, separately stated but still a deduction: $100,000 - $12,000 = $88,000.\n5. **Subtract the nondeductible expenses.** The penalties: $88,000 - $4,000 = $84,000.\n6. **Check the ordering.** Income ($50,000) exceeds the decreases ($16,000), so distributions come last.\n7. **Subtract the distributions, but not below zero.** $84,000 - $70,000 = $14,000, which is above zero.\n\nThe answer is $14,000. On the exam, sort every Schedule K item into \"increases AAA\", \"decreases AAA\", or \"skips AAA\" before you add anything. Only tax-exempt income (and expenses related to it) skips AAA.",
+      "followups": [
+        "Where do expenses related to tax-exempt income go?",
+        "Can distributions ever take AAA below zero?",
+        "How do these items affect each shareholder's stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00816.mcq-explain-choices": 1,
+    "MCQ-REG-00816.mcq-concept": 1,
+    "MCQ-REG-00816.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00770",
+  "hash": "999c657e538e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00770.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000: the full $150,000 gain on the sale, less $60,000 of straight-line lease expense on the operating leaseback.\n\n**($65,000).** This treats the transfer as a failed sale, with $500,000 × 6% = $30,000 of interest on a financial liability and $35,000 of depreciation. But the leaseback is an operating lease (40% of the remaining life, 42% of fair value), title passes, and there is no repurchase option, so the transfer is a sale.\n\n**($22,500).** This defers the $150,000 gain over the four-year leaseback, $150,000 ÷ 4 = $37,500 a year, and subtracts the $60,000 of lease expense: $37,500 - $60,000. Under ASC 842, the gain on a qualifying sale is recognized in full at the sale.\n\n**$90,000.** This is the answer. The gain is $500,000 - $350,000 = $150,000, recognized at once. The leaseback is an operating lease with level payments, so Panda reports a single lease expense equal to the $60,000 payment. $150,000 - $60,000 = $90,000.\n\n**$150,000.** This leaves out the leaseback. Panda uses the equipment during Year 1 under an operating lease, so it reports $60,000 of lease expense.\n\nThe $35,000 of depreciation is there to distract. Once the equipment is sold, Panda stops depreciating it; the right-of-use asset's reduction is part of the single lease expense.",
+      "followups": [
+        "What right-of-use asset does Panda record at the sale?",
+        "What if the leaseback covered nine of the ten years?",
+        "How would a sale price of $550,000 change the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00770.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question pulls a sale and leaseback through to the income statement.\n\nThe idea: when the transfer counts as a sale, Panda has two separate events. It sold equipment for more than its carrying amount, a gain recognized now. And it now rents the equipment, an operating lease that costs the same each year.\n\nThe rules:\n\n- The transfer is a sale unless the leaseback is a finance lease or there is a disqualifying repurchase option.\n- If it is a sale at fair value, the seller-lessee derecognizes the asset and recognizes the full gain or loss, then accounts for the leaseback like any other lease.\n- An operating lease with level payments produces straight-line lease expense equal to the payment. Behind that single expense, the liability accrues interest and the right-of-use asset is reduced by the difference.\n\n| Item | Calculation | Year 1 effect |\n|---|---|--:|\n| Gain on sale | $500,000 - $350,000 | $150,000 |\n| Lease expense | Level payment | (60,000) |\n| Net effect | | $90,000 |\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 500,000\nCr. Equipment[a] 350,000\nCr. Gain on Sale of Equipment[g] 150,000\n```\n\n```journal\nJan 1, Year 1\nDr. Right-of-Use Asset[a] 207,906\nCr. Lease Liability[l] 207,906\n```\n\n```journal\nDec 31, Year 1\nDr. Lease Expense[x] 60,000\nCr. Cash[a] 60,000\n```\n\nSee [When the Transfer Is a Sale](/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-a-sale).",
+      "followups": [
+        "How is the $60,000 split behind the single expense?",
+        "What if Panda had a fixed-price repurchase option?",
+        "How would Kodiak report the purchase and leaseback?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00770.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the leaseback.** Term: 4 ÷ 10 = 40%. Present value: $60,000 × 3.465106 = $207,906, which is $207,906 ÷ $500,000 = 42% of fair value. No other criterion applies. Operating.\n2. **Decide whether it is a sale.** Operating leaseback, title passes, no repurchase option: a sale.\n3. **Compute the gain.** $500,000 - $350,000 = $150,000, recognized in full.\n4. **Compute Year 1 lease expense.** Level payments on an operating lease: $60,000.\n5. **Drop depreciation.** Panda no longer owns the equipment, so the $35,000 stops.\n6. **Net.** $150,000 - $60,000 = $90,000.\n\nThe answer is $90,000.\n\nOn the exam, check whether the transfer is a sale before anything else. That one decision flips the answer between a gain plus lease expense and interest plus depreciation.",
+      "followups": [
+        "What lease liability does Panda report at year-end?",
+        "What would the net effect be in Year 2?",
+        "What if the price were below fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00770.mcq-explain-choices": 1,
+    "MCQ-BAR-00770.mcq-concept": 1,
+    "MCQ-BAR-00770.mcq-steps": 1
+  }
+}

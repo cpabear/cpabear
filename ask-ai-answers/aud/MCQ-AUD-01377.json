@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01377",
+  "hash": "7b81a5b31c3d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01377.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that control risk may be assessed below the maximum, but not at zero. Testing a control and finding it effective is what allows a lower assessment, and inherent limitations keep control risk from ever reaching zero.\n\n**Control risk at zero.** This overstates what a clean test shows. Even controls that are tested and found effective cannot reduce control risk to zero, because all controls have inherent limitations, such as human error. A sample of 60 with no exceptions supports a low assessment, not a perfect one.\n\n**Lower inherent risk.** This mixes up the two assessments. Inherent risk is the susceptibility of an assertion to misstatement before considering any related controls, and SAS 145 requires control risk to be assessed separately. The effect of the three-way match belongs in control risk, so inherent risk stays moderate.\n\n**Below the maximum, but not at zero.** Control risk can be assessed below the maximum only if the auditor tests the operating effectiveness of the related controls. Sloth's auditor did, over the whole year, and found the control effective. So control risk can be assessed below the maximum, as low as the evidence supports, but still above zero.\n\n**Control risk at the maximum.** This is the rule for when the auditor does not plan to test the controls, and then the risk of material misstatement equals inherent risk. Here the auditor tested the control and found it effective, so the maximum no longer applies.\n\nWith control risk below the maximum, the risk of material misstatement, inherent risk times control risk, falls below the moderate inherent risk. The $14 million of purchases does not change the answer.",
+      "followups": [
+        "What if the auditor did not test the three-way match?",
+        "Can a walkthrough alone lower assessed control risk?",
+        "What if tests found the three-way match often skipped?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01377.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests control risk and how it is assessed.\n\nIn plain English, control risk is the chance that the entity's own controls let a material misstatement through. A good control lowers it, but no control is perfect.\n\nThe rule: control risk is the risk that a material misstatement will not be prevented, or detected and corrected, on a timely basis by the entity's internal control. SAS 145 requires the auditor to assess it separately from inherent risk. It can be assessed below the maximum only if the auditor plans to test the operating effectiveness of the related controls. If the auditor does not test them, control risk is at the maximum, and the risk of material misstatement equals inherent risk. Even effective controls cannot reduce control risk to zero, because all controls have inherent limitations.\n\nApplied to Sloth Security: the auditor tested the three-way match over the whole year, found no exceptions in 60 purchases, and plans to rely on it. That is exactly the condition for assessing control risk below the maximum. Inherent risk stays moderate, because it is assessed before controls, and control risk carries the benefit of the control. The risk of material misstatement, inherent risk times control risk, is therefore lower than inherent risk alone, but control risk never reaches zero.\n\nThe chapter's section on [Control Risk](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#control-risk) states the rule and shows a similar example with segregated cash disbursement duties.",
+      "followups": [
+        "Why must control risk be assessed separately from inherent risk?",
+        "What is the RMM when controls aren't tested?",
+        "How does lower control risk affect detection risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01377.mcq-explain-choices": 1,
+    "MCQ-AUD-01377.mcq-concept": 1
+  }
+}

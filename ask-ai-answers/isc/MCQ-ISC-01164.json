@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01164",
+  "hash": "0ed88df8469f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01164.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the treatment is appropriate, since hours enter the system ready to process. One question decides each item: is it needed to provide the service or to meet the commitments?\n\n**Appropriate, since hours enter the system ready to process.** This is the answer. Panda's service begins when an employer uploads hours to the client portal. The employers' own timekeeping systems, where the hours are first recorded, are not part of Panda's service. In the chapter's payroll example, these systems mark the system's edge on the way in, just as the direct deposit file leaving for the bank marks the edge on the way out.\n\n**Inappropriate, since Panda's pay calculations depend on the hours.** The hours matter, and once they arrive at the portal they are data inside Panda's system. But depending on an input does not pull the system that produced it inside the boundaries; otherwise every customer's own systems would be part of the service.\n\n**Inappropriate, since the employers are subservice organizations.** A subservice organization is a vendor whose controls Panda needs to meet its commitments. The employers are Panda's customers, its user entities.\n\n**Appropriate only if their controls are presented as CSOCs.** CSOCs are controls assumed at a carved-out subservice organization. The employers are not subservice organizations, so there are no CSOCs to present, and the treatment is appropriate without any such condition.\n\n| Item in a payroll system | Treatment |\n|---|---|\n| Client portal, payroll application, and databases | Inside |\n| Employers' own timekeeping systems | Outside |\n| Direct deposit file sent to the bank | Inside through transmission; the bank's processing is outside |\n\nThe 900 employers do not affect the answer.",
+      "followups": [
+        "Must the description say the timekeeping systems are outside?",
+        "Where does the boundary end for direct deposits?",
+        "Is Panda's billing system inside the boundaries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01164.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where the boundaries of a system lie, using the chapter's payroll example.\n\nA payroll service has an edge on the way in, where the employer's data arrives, and an edge on the way out, where the results leave. What happens on the employer's side of the way-in edge belongs to the employer's own systems, not to the service.\n\nThe rule: the boundaries are the specific aspects of the infrastructure, software, people, procedures, and data necessary to provide the services. One question decides each item: is it needed to provide the service or to meet the service organization's commitments? In the chapter's worked example for Bear Co., the employers' own timekeeping systems are outside, because the system begins where data arrives ready to process. At the other end, the direct deposit file is inside through transmission, and the bank's processing is outside.\n\nApplied to Panda: each employer records hours in its own timekeeping system and uploads them to Panda's client portal. The portal, the payroll application, and the databases are needed to provide the service, so they are inside. The timekeeping systems belong to the employers, who are Panda's user entities, and Panda does not need them to provide its service once the hours arrive. Management's draft is right to place them outside. The employers are not subservice organizations, so no CSOCs arise.\n\nSee [Worked Example: Bear Co.'s Payroll System](/isc/soc-engagements/the-system-description#worked-example-bear-cos-payroll-system).",
+      "followups": [
+        "Why is the SIEM tool inside Bear Co.'s boundaries?",
+        "Why is the HR system split across the boundary?",
+        "When must a description say a function is outside?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01164.mcq-explain-choices": 1,
+    "MCQ-ISC-01164.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00073",
+  "hash": "4c8d56baa146",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00073.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. Comprehensive income is the change in equity from nonowner sources, so start with the $250,000 increase in total equity and remove every transaction with owners.\n\n**$30,000.** This treats the treasury stock purchase as if it were a loss: $250,000 - $300,000 + $80,000. Buying back shares is a distribution to owners, so the $120,000 is added back to the change in equity, like dividends.\n\n**$70,000.** This leaves the cash dividends in: $250,000 - $300,000 + $120,000. Dividends are distributions to owners, not part of comprehensive income, so the $80,000 is added back.\n\n**$150,000.** This is the answer: $250,000 - $300,000 + $120,000 + $80,000. The $300,000 of stock issued is an investment by owners, so it comes out; the treasury stock and dividends are distributions to owners, so they go back in.\n\n**$250,000.** This is the whole change in equity, $2,650,000 - $2,400,000. It still includes the stock issued and is net of the treasury stock and dividends, none of which are part of comprehensive income.\n\nThe 10% stock dividend is there to distract. It moved $90,000 from retained earnings to common stock and additional paid-in capital, so total equity did not change and nothing needs removing.",
+      "followups": [
+        "Why is a treasury stock purchase added back?",
+        "How would a prior period adjustment change this calculation?",
+        "If net income were $130,000, what was OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00073.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the definition of comprehensive income: the change in a business's equity during a period from transactions and other events and circumstances from nonowner sources. Put simply, it is every change in equity except investments by owners and distributions to owners.\n\nThat gives a way to find comprehensive income without the income statement. Start with the change in total equity, then undo the owner transactions:\n\n| Transaction | Effect on total equity | Adjustment |\n|---|---|---|\n| Stock issued (investment by owners) | Increased it | Subtract |\n| Treasury stock bought (distribution to owners) | Decreased it | Add back |\n| Cash dividends declared (distribution to owners) | Decreased it | Add back |\n| Stock dividend or stock split | No change | None |\n\nTwo other items would also come out if present: the correction of a prior period error and the cumulative effect of a change in accounting principle, because both adjust beginning retained earnings rather than belonging to the current period's comprehensive income.\n\nFor Kodiak: $250,000 - $300,000 + $120,000 + $80,000 = $150,000. The stock dividend moved $90,000 within equity, so it needs no adjustment, and the question rules out prior period adjustments and accounting changes.\n\nThat is why comprehensive income is $150,000. See [Comprehensive Income and the Change in Equity](/far/financial-statement-presentation/comprehensive-income#comprehensive-income-and-the-change-in-equity).",
+      "followups": [
+        "Why don't stock dividends affect comprehensive income?",
+        "How do I split comprehensive income into net income and OCI?",
+        "Would a property dividend be added back too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00073.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the change in total equity.** $2,650,000 - $2,400,000 = $250,000 increase.\n2. **Remove the investment by owners.** The $300,000 of stock issued raised equity but is not income: $250,000 - $300,000 = -$50,000.\n3. **Add back the distributions to owners.** The treasury stock bought, $120,000, and the cash dividends, $80,000, lowered equity but are not losses: -$50,000 + $120,000 + $80,000 = $150,000.\n4. **Check for items that only move within equity.** The 10% stock dividend moved $90,000 from retained earnings to paid-in capital, so total equity did not change. No adjustment.\n5. **Check for prior period items.** The question says there were none.\n\nComprehensive income is $150,000.\n\nOn the exam, sort every equity transaction into \"with owners\" or \"not with owners\" before computing; only the second group is comprehensive income.",
+      "followups": [
+        "Does reissuing treasury stock count as an owner investment?",
+        "What if some of the dividends were still unpaid?",
+        "Can comprehensive income be negative while equity rises?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00073.mcq-explain-choices": 1,
+    "MCQ-FAR-00073.mcq-concept": 1,
+    "MCQ-FAR-00073.mcq-steps": 1
+  }
+}

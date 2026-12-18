@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01069",
+  "hash": "bc10b6a7f810",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01069.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Observing workspaces and building entrances during the workday. Each procedure for evaluating a training program answers a different question, and only observation shows whether employees do what the course teaches.\n\n**Observing workspaces and building entrances.** The CPA wants to know whether employees follow three practices: locking screens, keeping customer data off desks, and badging in one at a time. Walking the offices and watching the entrances shows exactly that. Unlocked screens, papers left on desks, or people holding doors open would show that practice does not match training.\n\n**Interviewing employees.** Interviews gauge what people know. An employee can describe the clean desk rule perfectly and still leave printed customer data out at the end of the day, so knowledge is not the same as behavior.\n\n**Inspecting the course materials.** The materials show whether the course covers the three practices and matches Polar's policies. Good materials matter, but they say nothing about what happens at the desks and doors.\n\n**Inspecting completion records and quiz scores.** These show participation and learning. Polar already knows that everyone finished and averaged 92% on the quiz, which is why the remaining question is about behavior.\n\n| Procedure | What it shows |\n|---|---|\n| Inspect the materials | Content |\n| Inspect completion records | Participation |\n| Interview personnel | Knowledge |\n| Observe behavior | Practice |\n| Analyze simulation results | How people handle phishing |",
+      "followups": [
+        "How do phishing simulation trends show the program is working?",
+        "Should completion records cover contractors too?",
+        "What would the CPA recommend if screens are often unlocked?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01069.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a CPA gathers evidence about a security awareness program, and that each procedure answers a different question.\n\nThe idea is simple: a training program aims to change what people do, not just what they know. A program can have good materials, full completion, and high quiz scores while employees still hold doors open and leave customer data on their desks.\n\nThe chapter lists five procedures:\n\n1. **Inspect the training materials** to see whether they match the entity's policies and address current threats.\n2. **Inspect completion records** to see whether everyone required finished on time.\n3. **Analyze phishing simulation results** and their trend.\n4. **Interview personnel** to gauge what they actually know.\n5. **Observe behavior**, such as locked screens, badge use, and clean desks, to see whether practice matches training.\n\nPolar already has evidence of participation and learning: everyone completed the course, with a 92% average quiz score. The CPA's question is whether employees follow the practices at work, and the three practices in the facts (locked screens, clean desks, and badging in one at a time) are exactly the behaviors the chapter says to observe. So the CPA walks the offices and watches the entrances during the workday.\n\nSee [Procedures to Understand and Evaluate the Program](/isc/security/security-testing#procedures-to-understand-and-evaluate-the-program).",
+      "followups": [
+        "When would interviewing personnel be the better procedure?",
+        "What does a rising reporting rate in simulations suggest?",
+        "How should the CPA document what observation finds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01069.mcq-explain-choices": 1,
+    "MCQ-ISC-01069.mcq-concept": 1
+  }
+}

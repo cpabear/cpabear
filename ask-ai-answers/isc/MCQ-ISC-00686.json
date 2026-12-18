@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00686",
+  "hash": "8c48706cd985",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00686.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Employers, not Bear Co., obtain the individuals' consent.\" When user entities collect the personal information and obtain consent, the choice and consent criterion (P2.1) addresses an activity that is not part of Bear Co.'s system, so DC8 lets the description identify it as not relevant, with that reason.\n\n**Employers, not Bear Co., obtain the individuals' consent.** This is the answer. A criterion is not relevant when the activity it addresses is not part of the service organization's system. Bear Co. never deals with the employees directly: the employers give notice and obtain consent before the data arrives. P2.1 can be listed as not relevant, and the description explains why.\n\n**A carved-out vendor, not Bear Co., performs the activity.** Outsourcing an activity does not take it out of the system. The criterion still applies and is met through the vendor's controls, which the description presents as CSOCs. The chapter's example: if a cloud provider wipes retired storage devices, CC6.5 still applies.\n\n**Bear Co.'s written policy prohibits the activity.** A policy forbidding an activity does not remove the risk that it happens. Bear Co. must still describe the controls that prevent or detect the activity, such as an unauthorized disclosure of personal information to third parties.\n\n**Some of the criterion's points of focus do not apply to the system.** Points of focus are guidance, not requirements. A criterion is still relevant, and can still be met, when some of its points of focus do not fit the system.\n\nThe difference between the right reason and the others: in the right one, the activity is truly done by someone outside the system, the user entity. In the others, the activity or risk is still within Bear Co.'s system.",
+      "followups": [
+        "What must the DC8 disclosure say about P2.1?",
+        "Why does outsourcing not make a criterion irrelevant?",
+        "Can missing controls make a criterion not relevant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00686.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests DC8: when a criterion can be identified as not relevant to the system.\n\nThe idea: the Trust Services Criteria are written for every kind of service organization, so some of them may address activities a particular system never performs. DC8 lets the description say so, but only for the right reason, because a criterion called not relevant drops out of what the controls are measured against.\n\nThe rule: DC8 asks the description to identify any applicable criterion that is not relevant to the system, and why. A criterion is not relevant when the activity it addresses is not part of the system. Several tempting reasons do not qualify:\n\n| Reason given | Makes the criterion not relevant? | Why |\n|---|---|---|\n| User entities perform the activity, not the service organization | Yes | The activity is outside the system |\n| A carved-out vendor performs it | No | Still part of the system, met through CSOCs |\n| A policy forbids it | No | Controls must prevent or detect it |\n| Some points of focus do not fit | No | Points of focus are guidance, not requirements |\n| The service organization has no controls for it | No | That makes the criterion likely not met |\n\nApplied to Bear Co.: the employers collect the personal information, give notice, and obtain consent before sending data to Bear Co. Choice and consent (P2.1) is therefore an activity outside Bear Co.'s system, so \"Employers, not Bear Co., obtain the individuals' consent\" supports treating it as not relevant. See [DC8 and DC9: Criteria Not Relevant and Significant Changes](/isc/soc-engagements/the-system-description#dc8-and-dc9-criteria-not-relevant-and-significant-changes).",
+      "followups": [
+        "How does \"not relevant\" differ from \"not met\"?",
+        "What happens if a relevant criterion is labeled not relevant?",
+        "Does DC8 have a counterpart in SOC 1® criteria?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00686.mcq-explain-choices": 1,
+    "MCQ-ISC-00686.mcq-concept": 1,
+    "MCQ-ISC-00686.mcq-remember": 1
+  }
+}

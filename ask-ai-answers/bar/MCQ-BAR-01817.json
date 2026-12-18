@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01817",
+  "hash": "acfd73fb8ac9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01817.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. Projected benefit payments are retirees' expected claims costs, adjusted for age, less the premiums the retirees pay themselves, so they capture both the explicit and the implicit subsidy.\n\n**$4,200.** This counts only the explicit subsidy, the half of the $8,400 premium the county pays. It misses the implicit subsidy: a 60-year-old retiree costs more than the blended premium, and the premiums the county pays for active employees carry that difference.\n\n**$4,800.** This counts only the implicit subsidy, $13,200 - $8,400. It treats the retiree as if they paid the full blended premium. Here the county pays half of the premium directly, an explicit subsidy that is also an OPEB.\n\n**$9,000.** This is the answer: $13,200 of expected claims costs less the $4,200 the retiree pays. The same total comes from adding the two subsidies, $4,200 explicit + $4,800 implicit.\n\n**$13,200.** This is the retiree's full expected claims cost. It forgets that the retiree pays $4,200 toward the coverage; only the part the county bears, directly or through the blended rate, is a benefit.\n\n| Piece | Amount |\n|---|--:|\n| Expected claims cost, age-adjusted | $13,200 |\n| Less premium paid by the retiree | (4,200) |\n| **Projected benefit payment** | **$9,000** |\n| Explicit subsidy (county's half of the premium) | $4,200 |\n| Implicit subsidy (claims above the blended premium) | 4,800 |\n\nThe $7,500 claims cost of an average active employee is not needed.",
+      "followups": [
+        "Is it still an OPEB if the county pays nothing?",
+        "What happens once retirees become eligible for Medicare?",
+        "Would a qualifying trust change this projected payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01817.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the implicit rate subsidy and how it enters the total OPEB liability. Letting retirees stay in the active employees' health plan at the same blended premium looks free to the government, but retirees cost more than the blended rate, on average. The premiums for active employees, which the government pays, absorb the difference. That hidden benefit is an OPEB.\n\nThe rule: in measuring the total OPEB liability, projected benefit payments are based on retirees' expected claims costs, adjusted for age, less the premiums the retirees pay. The implicit subsidy is therefore part of the liability. When the government also pays part of retirees' premiums directly, that explicit subsidy is included too.\n\nApplied to Polar: the retiree's age-adjusted claims cost is $13,200, and the retiree pays half of the $8,400 premium, $4,200. The projected benefit payment is $13,200 - $4,200 = $9,000: an explicit subsidy of $4,200 plus an implicit subsidy of $4,800. The total OPEB liability includes the present value of these amounts attributed to employees' past service.\n\nSee [Implicit Rate Subsidies](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#implicit-rate-subsidies).",
+      "followups": [
+        "How are these payments attributed to past service?",
+        "What discount rate applies if the plan has no trust?",
+        "What if retirees paid the full blended premium?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01817.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what the retiree pays.** Half of the blended premium: $8,400 × 50% = $4,200.\n2. **Start from the retiree's age-adjusted claims cost.** The actuary's estimate for a 60-year-old retiree is $13,200 a year.\n3. **Subtract the retiree's premium.** $13,200 - $4,200 = $9,000.\n4. **Check by subsidy.** Explicit: the $4,200 of premium the county pays. Implicit: $13,200 - $8,400 = $4,800, carried by the premiums for active employees. Total: $4,200 + $4,800 = $9,000.\n5. **Ignore the active employees' claims cost.** The $7,500 does not enter the retiree's projected benefit payment.\n\nThe answer is $9,000. On the exam, compute both subsidies separately to make sure neither is missed.",
+      "followups": [
+        "What would the amount be if the county paid nothing?",
+        "Why isn't the active employees' claims cost used?",
+        "How does this amount become part of the liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01817.mcq-explain-choices": 1,
+    "MCQ-BAR-01817.mcq-concept": 1,
+    "MCQ-BAR-01817.mcq-steps": 1
+  }
+}

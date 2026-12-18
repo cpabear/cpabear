@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01005",
+  "hash": "185203359e52",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01005.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Years 1 to 4, with the change described in the notes to RSI.\" Pension schedules are built prospectively from the year the standard was first applied, and earlier years are not restated for later changes.\n\n**Ten years, using actuarial estimates for years before Year 1.** The 10-year schedules fill in going forward, not backward. Grizzly presents as many years as are available since it first applied the standard; it does not estimate the years before that after the fact.\n\n**Years 1 to 4, with the change described in the notes to RSI.** This is the answer. Grizzly has four years of data since it first applied the standard in Year 1, so the schedule shows Years 1 through 4. The new mortality assumptions show up in the Year 3 column, on the changes of assumptions line, and the notes to RSI describe them as a factor that significantly affects the trends.\n\n**Years 1 to 4, restating Years 1 and 2 for the new assumptions.** The years are right, but the schedules are not restated when assumptions or benefit terms change. The effect is reported in the year the change was made, Year 3, and explained in the notes to RSI.\n\n**Year 4 only, until ten years of data have accumulated.** A government does not wait for ten years of data before presenting the schedule. It presents every year it has, building toward ten.",
+      "followups": [
+        "What else goes in the notes to RSI for pensions?",
+        "Does a cost-sharing employer build its schedules the same way?",
+        "How does an assumption change show up in the schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01005.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the 10-year pension schedules are built over time and how changes in them are explained.\n\nThe idea: the schedule of changes in the net pension liability is a history, one column per year. A government that has just started applying the standard has no history under it yet, so it does not invent one. It adds a year each year until ten have built up. And it does not go back and redo old columns when something changes: each year shows what happened in that year, and the big changes are explained in words.\n\nThe rules:\n\n- The schedules are built **prospectively**, presenting as many years as are available from when the standard was first applied, until ten have accumulated.\n- Earlier years are **not restated** for later changes in benefit terms or assumptions.\n- The **notes to RSI** describe factors that significantly affect the trends, such as benefit changes or new assumptions.\n\nGrizzly first applied the standard in Year 1, so its Year 4 schedule shows Years 1 through 4. The new mortality assumptions raised the total pension liability in Year 3, so the increase appears on the changes of assumptions line in the Year 3 column, and the notes to RSI describe it. The chapter's example schedule works the same way: its assumption change appears only in the year it was made. See [Pension Schedules (GASB 67 and 68)](/bar/governmental-financial-statements/required-supplementary-information#pension-schedules-gasb-67-and-68).",
+      "followups": [
+        "Why aren't earlier years restated for new assumptions?",
+        "Are OPEB schedules built up the same way?",
+        "What does the schedule of employer contributions show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01005.mcq-explain-choices": 1,
+    "MCQ-BAR-01005.mcq-concept": 1,
+    "MCQ-BAR-01005.mcq-remember": 1
+  }
+}

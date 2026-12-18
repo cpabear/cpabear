@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00777",
+  "hash": "28578a0f6a2c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00777.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Its critical accounting estimates.\" MD&A under Item 303 covers liquidity and capital resources, results of operations, and critical accounting estimates.\n\n**A five-year table of selected financial data.** Selected financial data was Item 301, which the SEC eliminated in its 2020 amendments. It was a separate item and was never part of MD&A.\n\n**The compensation of its named executive officers.** Executive compensation is Item 402, a separate disclosure usually presented in the proxy statement and incorporated into Form 10-K. It is not part of MD&A.\n\n**The board's oversight of cybersecurity risk.** Cybersecurity risk management and the board's oversight of it are Item 106, reported in a separate item of Form 10-K, not in MD&A.\n\n**Its critical accounting estimates.** This is the answer. MD&A must discuss estimates that involve a significant level of uncertainty and have had, or are reasonably likely to have, a material effect, explaining why they are uncertain and how sensitive they are.\n\nThe three wrong choices are all real Regulation S-K items, or a former one. Each has its own place in the filing; only critical accounting estimates belong inside MD&A. Bear's status as a large accelerated filer does not change what MD&A must contain.",
+      "followups": [
+        "What makes an accounting estimate critical?",
+        "What does MD&A say about liquidity and capital resources?",
+        "Where do off-balance-sheet arrangements go in MD&A now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00777.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what management's discussion and analysis (MD&A) contains under Regulation S-K Item 303.\n\nThe idea: the financial statements show what happened, and MD&A is management's explanation of it, written so investors can see the company \"through the eyes of management.\" Its objective is to give the information needed to understand the company's financial condition, changes in it, and results of operations, with emphasis on known trends, events, and uncertainties that are reasonably likely to affect the future.\n\nMD&A covers three topics:\n\n| Topic | What it discusses |\n|---|---|\n| Liquidity and capital resources | Material cash requirements from known contractual and other obligations, including off-balance-sheet arrangements |\n| Results of operations | Significant components of revenue and expense, unusual events, and reasons for material changes |\n| Critical accounting estimates | Estimates with a significant level of uncertainty that have had or are reasonably likely to have a material effect, why they are uncertain, and how sensitive they are |\n\nCritical accounting estimates fit MD&A's purpose: they are where management's judgment most affects the numbers, so investors need to hear how uncertain they are. Executive compensation (Item 402) and cybersecurity oversight (Item 106) are separate S-K items, and selected financial data (Item 301) no longer exists. That is why the answer is critical accounting estimates. See [MD&A (Item 303)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#mda-item-303).",
+      "followups": [
+        "How does SEC MD&A differ from GASB's MD&A?",
+        "What are known trends, events, and uncertainties?",
+        "Is an accounting policy choice a critical accounting estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00777.mcq-explain-choices": 1,
+    "MCQ-BAR-00777.mcq-concept": 1,
+    "MCQ-BAR-00777.mcq-remember": 1
+  }
+}

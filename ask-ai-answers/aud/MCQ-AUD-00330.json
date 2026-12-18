@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00330",
+  "hash": "14db0f40ec45",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00330.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate the effect and tell those charged with governance. When the business rationale, or its absence, suggests fraudulent financial reporting, the auditor evaluates the effect on the financial statements and communicates the matter to those charged with governance.\n\n**Accept the revenue, because Honey has a signed contract and an invoice.** Documents can be created for a transaction that lacks substance. A signed contract and an invoice show the transaction's form; they do not answer the auditor's conclusion that it appears designed to inflate revenue.\n\n**Evaluate the effect and tell those charged with governance.** This is the answer. The auditor has already done the evaluation the third required procedure calls for and found no apparent business rationale: a newly formed customer with no employees, sharing an office address with Honey's chief operating officer, buying $5 million of consulting in December. The next steps are to evaluate the effect of the transaction on the financial statements and to communicate the matter to those charged with governance.\n\n**Rely on management's written representation that the contract is genuine.** A representation cannot substitute for evidence, and it would come from the management whose transaction is in question.\n\n**Withdraw from the engagement without performing further procedures.** Withdrawal may become appropriate in rare cases, but not as a first step. The auditor first evaluates the effect on the statements and communicates with those charged with governance.",
+      "followups": [
+        "What procedures support evaluating the business rationale?",
+        "Why can't a representation substitute for evidence here?",
+        "What makes a customer an entity with little substance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00330.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the third procedure required on every audit, evaluating the business rationale for significant unusual transactions, and what follows when the rationale is missing.\n\nThe idea: real transactions have a reason to exist beyond their effect on the statements. When a large transaction has no reason except the number it produces, that absence is itself a sign of possible fraudulent financial reporting.\n\nThe rule: for significant transactions outside the normal course of business, or that otherwise seem unusual, the auditor evaluates whether the business rationale, or its absence, suggests that they were entered into to engage in fraudulent financial reporting or to conceal misappropriation of assets. It considers whether the terms are consistent with arm's-length dealing and whether related parties or entities with little substance are involved.\n\n| Question | Honey's consulting contract |\n|---|---|\n| Related party or entity with little substance? | Yes: newly formed, no employees, and sharing an address with Honey's chief operating officer |\n| Arm's-length dealing? | Doubtful with a counterparty tied to an officer |\n| Business rationale? | None apparent; the transaction appears designed to inflate revenue |\n\nHaving reached that conclusion, the auditor evaluates the effect on the financial statements and communicates the matter to those charged with governance, as in the chapter's own Honey example. Paperwork such as a contract and an invoice, or management's word in a representation, cannot overcome the evidence, and withdrawal is not the first step. See [3. Evaluate the Business Rationale for Significant Unusual Transactions](/aud/internal-control/limitations-of-controls-and-management-override#3-evaluate-the-business-rationale-for-significant-unusual-transactions).",
+      "followups": [
+        "What warning signs mark a significant unusual transaction?",
+        "How would the auditor check the customer's financial capability?",
+        "Is this procedure required even when fraud risk seems low?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00330.mcq-explain-choices": 1,
+    "MCQ-AUD-00330.mcq-concept": 1,
+    "MCQ-AUD-00330.mcq-remember": 1
+  }
+}

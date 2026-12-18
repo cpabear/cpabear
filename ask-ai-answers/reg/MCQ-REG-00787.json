@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00787",
+  "hash": "ecc20b4f9eba",
+  "answers": [
+    {
+      "id": "MCQ-REG-00787.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($15,000); $8,000. AAA and stock basis both fall with the loss, but they treat tax-exempt income differently, and only stock basis stops at zero for losses.\n\n**($15,000); $5,000.** AAA is right, but stock basis leaves out the $3,000 of tax-exempt interest: $30,000 - $25,000 = $5,000. Tax-exempt income has no effect on AAA, but it does increase stock basis.\n\n**($15,000); $8,000.** This is the answer. AAA is $10,000 - $25,000 = ($15,000): the tax-exempt interest is ignored, and a loss can take AAA below zero. Stock basis is $30,000 + $3,000 - $25,000 = $8,000. Income items increase basis before losses reduce it, and the whole loss fits within Derek's basis, so none of it is suspended.\n\n**($12,000); $8,000.** Stock basis is right, but AAA includes the tax-exempt interest: $10,000 + $3,000 - $25,000 = ($12,000). AAA tracks income the shareholders have already been taxed on, so tax-exempt income does not increase it.\n\n**$0; $8,000.** This stops AAA at zero. Only distributions cannot take AAA below zero; losses and deductions can make it negative.\n\nThe accumulated E&P changes neither balance, because Kodiak made no distribution. It matters later. Until later income restores the negative AAA, no distribution can come out of AAA, so a distribution would come from accumulated E&P as a dividend. Had Kodiak made a distribution in 2026, up to $10,000 of it could have come out of AAA, because in a net loss year AAA is measured before the year's loss.",
+      "followups": [
+        "How would a $6,000 distribution in 2026 be treated?",
+        "Why does tax-exempt income increase basis but not AAA?",
+        "What if the loss had exceeded Derek's stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00787.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how the accumulated adjustments account (AAA) differs from stock basis.\n\n**AAA** is a corporate-level account that tracks income the shareholders have already been taxed on but the corporation has not yet distributed. **Stock basis** is each shareholder's own investment in the stock. Both rise with income and fall with losses, but they part ways on the items that matter here:\n\n| Item | Stock basis | AAA |\n|---|---|---|\n| Tax-exempt income | Increase | No effect |\n| Losses and deductions | Decrease, not below zero | Decrease, can go below zero |\n| Distributions | Decrease, not below zero | Decrease, not below zero |\n\nTax-exempt income stays out of AAA because AAA tracks taxed income, but it goes into basis, so it is not taxed later when the stock is sold. And AAA's zero floor applies only to distributions, so a loss can push AAA negative.\n\nFor Kodiak, AAA is $10,000 - $25,000 = ($15,000), with the $3,000 of tax-exempt interest ignored. Derek's stock basis is $30,000 + $3,000 - $25,000 = $8,000.\n\nA negative AAA matters because Kodiak still has accumulated E&P. Distributions come first from AAA and then from E&P, as dividends. Until later income brings AAA back above zero, no distribution can come from AAA, so one would be a dividend from E&P. In the loss year itself, AAA is measured before the year's net negative adjustment, so a 2026 distribution of up to $10,000 could still have come out of AAA. See [Computing AAA for the year](/reg/taxation-of-entities/s-corporation#computing-aaa-for-the-year).",
+      "followups": [
+        "Does a nondeductible penalty reduce AAA?",
+        "What is the net negative adjustment?",
+        "How are distributions taxed with no accumulated E&P?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00787.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start AAA at $10,000.** Leave out the $3,000 of tax-exempt interest, which has no effect on AAA.\n2. **Subtract the loss from AAA.** $10,000 - $25,000 = ($15,000). AAA has no zero floor for losses, so it goes negative.\n3. **Start stock basis at $30,000 and add income first.** $30,000 + $3,000 of tax-exempt interest = $33,000.\n4. **Subtract distributions and nondeductible expenses.** There are none, so basis stays at $33,000.\n5. **Subtract the loss.** $33,000 - $25,000 = $8,000. The loss is less than basis, so none of it is suspended.\n6. **Answer in the order asked.** AAA first, then stock basis: ($15,000); $8,000.\n\nOn the exam, set up two columns, one for AAA and one for stock basis, and run each item through both. Tax-exempt income goes only in the basis column, and only the basis column stops at zero for a loss.",
+      "followups": [
+        "What if the loss had been $40,000?",
+        "How would a $4,000 nondeductible penalty change each balance?",
+        "When will Kodiak's AAA turn positive again?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00787.mcq-explain-choices": 2,
+    "MCQ-REG-00787.mcq-concept": 2,
+    "MCQ-REG-00787.mcq-steps": 2
+  }
+}

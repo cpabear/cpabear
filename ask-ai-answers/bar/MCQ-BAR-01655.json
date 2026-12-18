@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01655",
+  "hash": "fa40b6fe904e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01655.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,060,000. A balance with a fiduciary fund is a receivable from an external party in the government-wide statements, while balances among the government's own funds are either eliminated or reported as internal balances.\n\n**$1,000,000.** This counts only the property taxes and eliminates the $60,000 due from the custodial fund. Elimination works only when both sides of a balance are inside the government-wide statements. The custodial fund is a fiduciary fund, left out of those statements, so nothing offsets the $60,000; GASB 34 reports it as a receivable from an external party.\n\n**$1,060,000.** This is the answer: $1,000,000 of property taxes plus the $60,000 of collection fees due from the custodial fund.\n\n**$1,110,000.** This adds the $50,000 the water utility owes. That balance is between governmental and business-type activities, so it goes on the internal balances line, an asset of governmental activities and a liability of business-type activities that offset to zero in the total column. It is not part of receivables.\n\n**$1,190,000.** This keeps every interfund balance as a receivable. The $80,000 owed by a special revenue fund is between two governmental funds, so it is eliminated entirely, and the $50,000 owed by the water utility is an internal balance.\n\n| Balance | Other side | Government-wide treatment |\n|---|---|---|\n| Property taxes | Taxpayers | Receivable |\n| Custodial fund | Fiduciary fund | Receivable from an external party |\n| Special revenue fund | Governmental fund | Eliminated |\n| Water utility | Enterprise fund | Internal balances |",
+      "followups": [
+        "How would a payable to the pension trust fund be reported?",
+        "Why are internal balances reported net?",
+        "Where does the custodial fund report its matching payable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01655.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the government-wide statements treat amounts owed between the government's funds, depending on where the other fund sits.\n\nThe idea is simple: an interfund balance disappears only when both sides are inside the same statements. Fiduciary funds are left out of the government-wide statements, so a balance with one of them has no partner to cancel against.\n\nThe rule has three parts:\n\n- A balance between two funds in the **same activity type** (two governmental funds, say) is **eliminated**.\n- A balance between **governmental and business-type activities** is reported as **internal balances**, which offset to zero in the total column.\n- A balance with a **fiduciary fund** is reported as a receivable from or payable to an **external party** and is not eliminated.\n\nApplied to Bear City: the $80,000 owed by the special revenue fund is eliminated. The $50,000 owed by the water utility moves to the internal balances line. The $60,000 of collection fees the custodial fund owes stays a receivable, because the custodial fund appears only in the fiduciary fund statements. With the $1,000,000 of property taxes, receivables of governmental activities are $1,060,000.\n\nThe chapter's section on [Balances With Fiduciary Funds](/bar/governmental-financial-statements/government-wide-financial-statements#balances-with-fiduciary-funds) works the payable side of the same rule, with a pension trust fund.",
+      "followups": [
+        "What if the custodial fund owed the water utility instead?",
+        "How do internal balances appear in the total column?",
+        "Are balances between two governmental funds ever reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01655.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the other side of each balance.** Taxpayers, a fiduciary fund, a governmental fund, and an enterprise fund.\n2. **Keep the outside receivables.** The property taxes are owed by taxpayers: $1,000,000.\n3. **Keep the fiduciary balance as external.** The custodial fund is outside the government-wide statements, so its $60,000 is a receivable: $1,000,000 + $60,000 = $1,060,000.\n4. **Eliminate balances within governmental activities.** The special revenue fund's $80,000 drops out.\n5. **Move cross-activity balances to internal balances.** The water utility's $50,000 goes on that line, not with receivables.\n\nReceivables of governmental activities are $1,060,000. On the exam, ask of every interfund balance: is the other fund in the same column, the other column, or not in the statements at all?",
+      "followups": [
+        "What would governmental activities report as internal balances?",
+        "How would the water utility report its $50,000?",
+        "What if the special revenue fund owed the water utility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01655.mcq-explain-choices": 1,
+    "MCQ-BAR-01655.mcq-concept": 1,
+    "MCQ-BAR-01655.mcq-steps": 1
+  }
+}

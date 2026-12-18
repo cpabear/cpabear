@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00228",
+  "hash": "03b0c2f2c31d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00228.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $124,000; $90,000. Dana has control, so §351 applies, each asset is treated as exchanged separately, and Grizzly's basis in each is Dana's basis in it plus the gain she recognizes on it.\n\n**$124,000; $60,000.** The land is right, but this limits the equipment's basis to its $60,000 FMV. Section 362(e)(2) looks at all the property Dana transfers together: it applies only when Grizzly's total basis would exceed the total FMV. That total basis is $190,000 of Dana's bases plus her $24,000 of gain, or $214,000, well below the $300,000 total FMV, so the equipment keeps its $90,000 basis.\n\n**$124,000; $90,000.** This is the answer. The $30,000 of cash is allocated by FMV: $240,000 / $300,000 = 80%, or $24,000, to the land, and $6,000 to the equipment. On the land, Dana realizes $240,000 - $100,000 = $140,000 and recognizes the lesser of that and the $24,000 of boot. On the equipment, she realizes a $30,000 loss, which is not recognized, and the boot allocated to it produces no gain. Grizzly's bases are $100,000 + $24,000 = $124,000 and $90,000 + $0 = $90,000.\n\n**$130,000; $90,000.** This adds all $30,000 of cash to the land, as if the gain were figured on the transfer as a whole: a net realized gain of $140,000 - $30,000 = $110,000, with $30,000 of boot recognized. Each asset is exchanged separately, so the $6,000 of cash allocated to the equipment, a loss asset, produces no gain.\n\n**$240,000; $60,000.** This gives Grizzly FMV bases, as in a taxable purchase. With 90% of the stock, Dana is in control, so Grizzly takes her bases, increased only by the gain she recognizes.\n\nThe 5-year holding period is there to distract. It plays no part in the §351 gain or in Grizzly's basis. For completeness, Dana's stock basis is $190,000 - $30,000 + $24,000 = $184,000.",
+      "followups": [
+        "How would netting the two assets change Dana's gain?",
+        "When would §362(e)(2) cut the equipment's basis?",
+        "Could Dana elect to reduce her stock basis instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00228.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how §351 works when a shareholder transfers several assets and receives boot, and how the corporation's basis follows the shareholder's gain asset by asset.\n\nIn plain English, the transfer is not tested as one lump. Each asset is treated as exchanged separately, so a loss on one asset cannot shelter gain on another, and cash allocated to a loss asset creates no gain.\n\nThe rules:\n\n1. **Allocate the stock and boot by FMV** among the assets.\n2. **Gain on each asset** is the lesser of its realized gain and the boot allocated to it. Losses are never recognized.\n3. **The corporation's basis in each asset** is the shareholder's basis in it plus the gain recognized on it (§362(a)).\n4. **The loss limit of §362(e)(2)** applies only if the corporation's total basis in all the transferred property would exceed its total FMV.\n\n| Asset | FMV | Dana's basis | Cash allocated | Realized | Recognized | Grizzly's basis |\n|---|---:|---:|---:|---:|---:|---:|\n| Land | $240,000 | $100,000 | $24,000 | $140,000 gain | $24,000 | $124,000 |\n| Equipment | 60,000 | 90,000 | 6,000 | $30,000 loss | 0 | 90,000 |\n| Total | $300,000 | $190,000 | $30,000 | | $24,000 | $214,000 |\n\nGrizzly's $214,000 total basis is below the $300,000 total FMV, so §362(e)(2) leaves the equipment alone, even though that one asset's basis exceeds its value. The result is $124,000 for the land and $90,000 for the equipment. See [Several Assets and Boot](/tcp/entity-tax-compliance/c-corporations#several-assets-and-boot).",
+      "followups": [
+        "Why can't the equipment's loss offset the land's gain?",
+        "How is Dana's stock basis computed here?",
+        "What counts toward the 80% control test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00228.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm §351 applies.** Dana owns 90% afterward, at least 80%, so she has control.\n2. **Allocate the cash by FMV.** Total FMV is $240,000 + $60,000 = $300,000. Land: $30,000 × 240/300 = $24,000. Equipment: $30,000 × 60/300 = $6,000.\n3. **Compute realized gain or loss on each asset.** Land: $240,000 - $100,000 = $140,000 gain. Equipment: $60,000 - $90,000 = $30,000 loss.\n4. **Compute recognized gain on each asset.** Land: lesser of $140,000 and $24,000 = $24,000. Equipment: a loss asset, so $0, and its $6,000 of cash produces no gain.\n5. **Compute Grizzly's basis in each asset.** Land: $100,000 + $24,000 = $124,000. Equipment: $90,000 + $0 = $90,000.\n6. **Test §362(e)(2) on the total.** Total basis $124,000 + $90,000 = $214,000, below the $300,000 total FMV, so no reduction.\n\nAnswer: $124,000; $90,000.\n\nOn the exam, run the §362(e)(2) test on the totals, not asset by asset. A single loss asset does not trigger it.",
+      "followups": [
+        "What would Grizzly's bases be with no cash at all?",
+        "How is the $270,000 of stock allocated between assets?",
+        "Why doesn't the equipment's $6,000 of cash create gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00228.mcq-explain-choices": 2,
+    "MCQ-TCP-00228.mcq-concept": 2,
+    "MCQ-TCP-00228.mcq-steps": 2
+  }
+}

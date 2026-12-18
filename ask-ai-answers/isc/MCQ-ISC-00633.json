@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00633",
+  "hash": "bd84d939ce83",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00633.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is achieving its service commitments and system requirements. In a SOC 2® engagement, whenever the Trust Services Criteria refer to \"the entity's objectives,\" they mean those commitments and requirements.\n\n**Achieving its service commitments and system requirements.** This is the answer. Service commitments are what Polar has declared to its customers about the system, such as a promise of 99.95% uptime. System requirements are the specifications the system must meet to keep those promises, such as redundant data centers and automatic failover. A1.2 asks whether Polar manages its environmental protections, backups, and recovery infrastructure well enough to give reasonable assurance of achieving them.\n\n**The control objectives management specifies in its description.** These are the criteria in a SOC 1® engagement, where management writes control objectives about controls relevant to user entities' financial reporting. A SOC 2® engagement measures controls with the Trust Services Criteria instead, and those criteria point back to the commitments and requirements.\n\n**Its objectives for reliable financial reporting.** Financial reporting objectives belong to SOC 1® engagements and to financial statement audits. Availability asks whether the system is up and can be used, which is a different question from whether anyone's financial statements are reliable.\n\n**The objectives each user entity sets for its own internal controls.** Each customer has its own goals, and they differ from one customer to the next. A single report could not be measured against all of them. The criteria are evaluated against what Polar has committed to its users and requires of its own system, one measure that applies to every user of the report.\n\nThe phrase \"to meet its objectives\" runs through every category of the criteria, not just availability, so the same answer holds for a security or confidentiality criterion.",
+      "followups": [
+        "Where do Polar's service commitments usually appear in writing?",
+        "Can a law or regulation create a system requirement?",
+        "Which criteria cover availability besides A1.2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00633.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the Trust Services Criteria measure controls against.\n\nThe idea: a criterion such as A1.2 does not stand on its own. It asks whether controls work well enough \"to meet the entity's objectives,\" so the service auditor has to know which objectives. In a SOC 2® engagement, they are the service organization's own promises and the system specifications that support them.\n\nThe rule has two parts:\n\n- **Service commitments** are declarations management makes to user entities and others about the system, in contracts, service level agreements, or published statements such as a security practices statement.\n- **System requirements** are specifications about how the system should function to meet those commitments, to meet commitments to vendors and business partners, to comply with laws and regulations, and to achieve the organization's other relevant objectives. They are set in policies, procedures, and system designs.\n\nAchieving the commitments and requirements is what \"the entity's objectives\" means, so every criterion is evaluated against them.\n\n| Engagement | What controls are measured against |\n|---|---|\n| SOC 1® | Control objectives specified by management, about controls relevant to user entities' financial reporting |\n| SOC 2® | Service commitments and system requirements, through the Trust Services Criteria |\n\nApplied to Polar: its examination covers security and availability. If Polar promises 99.95% uptime and requires redundant data centers and automatic failover to keep that promise, A1.2 asks whether its environmental protections, backup processes, and recovery infrastructure give reasonable assurance of achieving that commitment and those requirements. So Polar's objectives are achieving its service commitments and system requirements. See [Service Commitments and System Requirements](/isc/soc-engagements/planning-and-performing-soc-engagements#service-commitments-and-system-requirements).",
+      "followups": [
+        "How do service commitments decide which categories are in scope?",
+        "What is the difference between a commitment and a requirement?",
+        "Does SOC 3® use the same objectives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00633.mcq-explain-choices": 1,
+    "MCQ-ISC-00633.mcq-concept": 1,
+    "MCQ-ISC-00633.mcq-remember": 1
+  }
+}

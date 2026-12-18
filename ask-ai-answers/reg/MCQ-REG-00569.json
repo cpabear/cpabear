@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00569",
+  "hash": "0aab000c000a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00569.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,300. Each gain is taxed at the rate for its group: the short-term gain at Sid's 35% ordinary rate, the long-term stock gain at 15%, and the collectibles gain at the 28% maximum.\n\n**$7,300.** This taxes the gain on stock held 8 months at 15%: $1,500 + $3,000 + $2,800. An asset held one year or less produces short-term gain, which is taxed at ordinary rates, here 35%.\n\n**$8,000.** This taxes the gold coin gain at 15%: $3,500 + $3,000 + $1,500. Gold coins are collectibles, and long-term collectibles gain has a maximum rate of 28%, not the 15% that applies to Sid's stock.\n\n**$9,000.** This taxes the coin gain at 25%: $3,500 + $3,000 + $2,500. The 25% maximum is for unrecaptured §1250 gain, the depreciation on real estate. Collectibles gain has its own 28% maximum.\n\n**$9,300.** This is the answer.\n\n- Stock held 8 months, short-term: $10,000 × 35% = $3,500\n- Stock held 3 years, long-term: $20,000 × 15% = $3,000\n- Gold coins held 5 years, collectibles: $10,000 × 28% = $2,800\n\nThe total is $3,500 + $3,000 + $2,800 = $9,300. The full 28% applies because it is a maximum rate and Sid's ordinary rate, 35%, is higher.",
+      "followups": [
+        "Are collectible NFTs taxed like gold coins?",
+        "What makes a gain unrecaptured §1250 gain?",
+        "When does the 20% rate apply to stock gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00569.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rate groups for capital gains. Not every gain gets the same rate: the rate depends on how long the asset was held and what kind of asset it was.\n\n| Type of gain | Rate | Sid's gain |\n|---|---|---|\n| Short-term (held one year or less) | Ordinary rates | Stock held 8 months |\n| Most long-term gain and qualified dividends | 0%, 15%, or 20%, by taxable income | Stock held 3 years |\n| Unrecaptured §1250 gain | Maximum 25% | None |\n| Collectibles gain (art, coins, collectible NFTs) | Maximum 28% | Gold coins held 5 years |\n\nThe word \"maximum\" matters for the 25% and 28% groups. Those rates are caps, so a taxpayer whose ordinary rate is higher, like Sid at 35%, pays the full cap on that gain.\n\nPutting it together: $10,000 × 35% + $20,000 × 15% + $10,000 × 28% = $3,500 + $3,000 + $2,800 = $9,300. With no capital losses, nothing needs to be netted, so each gain simply keeps its group's rate. See [Net Capital Gain and Qualified Dividends](/reg/taxation-of-individuals/tax-computation-and-credits#net-capital-gain-and-qualified-dividends).",
+      "followups": [
+        "Is an asset held exactly one year short-term?",
+        "Do qualified dividends get the stock's 15% rate?",
+        "How are these gains stacked on ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00569.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each gain by holding period.** Stock held 8 months: short-term. Stock held 3 years and coins held 5 years: long-term.\n2. **Sort the long-term gains by type.** The stock is ordinary long-term gain, in the 0/15/20% group. The gold coins are collectibles, with a 28% maximum.\n3. **Tax the short-term gain at the ordinary rate.** $10,000 × 35% = $3,500.\n4. **Tax the long-term stock gain.** Sid is in the 15% range: $20,000 × 15% = $3,000.\n5. **Tax the collectibles gain.** The 28% maximum is below his 35% ordinary rate, so 28% applies: $10,000 × 28% = $2,800.\n6. **Add.** $3,500 + $3,000 + $2,800 = $9,300.\n\nWith no losses to net, the work is all in naming each gain's group correctly; once the group is right, the arithmetic is one multiplication per gain.",
+      "followups": [
+        "What if the coins had been held only 6 months?",
+        "What if Sid were in the 20% range for stock gains?",
+        "Why does the 28% rate apply in full here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00569.mcq-explain-choices": 1,
+    "MCQ-REG-00569.mcq-concept": 1,
+    "MCQ-REG-00569.mcq-steps": 1
+  }
+}

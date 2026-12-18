@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00132",
+  "hash": "f8cf4d0c51c1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00132.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 98,000 shares. Shares outstanding are shares issued less shares held in treasury: 104,000 issued less 6,000 in treasury at December 31, Year 2.\n\n**89,000 shares.** This leaves out the stock dividend: 98,000 - 9,000. The 9,000 shares distributed on June 30 are outstanding, even though the dividend did not change total equity.\n\n**96,000 shares.** This leaves out the reissuance: 98,000 - 2,000. The 2,000 treasury shares reissued on November 1 are outstanding again.\n\n**98,000 shares.** This is the answer: 75,000 outstanding at January 1 (80,000 - 5,000), plus 15,000 issued, plus 9,000 from the stock dividend, less 3,000 bought back, plus 2,000 reissued.\n\n**98,500 shares.** This computes the stock dividend on the 95,000 shares issued on June 30, including the 5,000 in treasury, for 9,500 new shares. Treasury shares receive no dividends, so the dividend is 10% of the 90,000 shares outstanding: 9,000.\n\nThe prices per share, $12, $15, $14, and $16, are there to distract. They set the dollar columns, but the share count depends only on the number of shares in each transaction.",
+      "followups": [
+        "How many shares are issued at year-end?",
+        "Why don't treasury shares get the stock dividend?",
+        "How would a stock split change the share count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00132.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the share columns of the statement of changes in stockholders' equity. GAAP requires disclosure of the changes in the number of shares outstanding, and the share columns follow their own rules, separate from the dollars:\n\n| Event | Shares issued | Shares outstanding |\n|---|---|---|\n| New issuance | Increase | Increase |\n| Stock dividend | Increase | Increase |\n| Treasury stock bought | No change | Decrease |\n| Treasury stock reissued | No change | Increase |\n| Stock split | Changes in proportion | Changes in proportion |\n\nTwo points decide this question. Shares outstanding are shares issued less shares held in treasury. And treasury shares receive no dividends, so a stock dividend is computed on the shares outstanding at the time, not on all shares issued.\n\n| Common shares | Issued | In treasury | Outstanding |\n|---|---:|---:|---:|\n| January 1, Year 2 | 80,000 | 5,000 | 75,000 |\n| Issued for cash | 15,000 | | 15,000 |\n| 10% stock dividend (10% × 90,000) | 9,000 | | 9,000 |\n| Bought for treasury | | 3,000 | (3,000) |\n| Reissued from treasury | | (2,000) | 2,000 |\n| December 31, Year 2 | 104,000 | 6,000 | 98,000 |\n\nThat is why Kodiak reports 98,000 shares outstanding. See [Reconciling Shares Outstanding](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#reconciling-shares-outstanding).",
+      "followups": [
+        "What would retiring treasury shares do to shares issued?",
+        "How was the stock dividend recorded in dollars?",
+        "Can the share and dollar columns move separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00132.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with shares outstanding.** 80,000 issued - 5,000 in treasury = 75,000.\n2. **March 1 issuance.** 75,000 + 15,000 = 90,000 outstanding.\n3. **June 30 stock dividend.** 10% of the shares outstanding: 10% × 90,000 = 9,000 new shares. 90,000 + 9,000 = 99,000.\n4. **September 1 treasury purchase.** 99,000 - 3,000 = 96,000.\n5. **November 1 reissuance.** 96,000 + 2,000 = 98,000.\n6. **Cross-check with issued less treasury.** Issued: 80,000 + 15,000 + 9,000 = 104,000. In treasury: 5,000 + 3,000 - 2,000 = 6,000. 104,000 - 6,000 = 98,000.\n\nKodiak reports 98,000 shares outstanding.\n\nOn the exam, work the transactions in date order, because a stock dividend is based on the shares outstanding on its date.",
+      "followups": [
+        "What if the stock dividend came before the March issuance?",
+        "How would a two-for-one split in December change the count?",
+        "What if Kodiak had retired the 3,000 shares instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00132.mcq-explain-choices": 1,
+    "MCQ-FAR-00132.mcq-concept": 1,
+    "MCQ-FAR-00132.mcq-steps": 1
+  }
+}

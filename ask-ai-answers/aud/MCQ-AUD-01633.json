@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01633",
+  "hash": "dcfb34a4a155",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01633.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the bank may cancel the agreement at any time during Year 2. A financing agreement shows the ability to refinance only if, among other conditions, the lender cannot cancel it during the year after the balance sheet date.\n\n**The bank may cancel the agreement.** An agreement the lender can walk away from during Year 2 does not show that Polar can refinance. Intent alone is not enough, so without a qualifying agreement or an actual refinancing before the statements are issued, the whole $2,000,000 note is a current liability.\n\n**Signed after December 31, Year 1.** This confuses the deadline. Polar must show its ability to refinance before the statements are issued (or available to be issued), not before the balance sheet date. In the chapter's example, Panda signs its agreement on January 20, Year 2, and still reports part of its note as noncurrent.\n\n**Nothing drawn when the statements were issued.** A qualifying agreement is itself the evidence of ability. Polar does not have to borrow under it before the statements are issued.\n\n**Borrowing limited to $1,500,000.** A smaller agreement limits the exception but does not remove it. The amount excluded from current liabilities cannot exceed the amount available under the agreement, so $1,500,000 would be noncurrent and $500,000 current. Part of the note, not the entire note, would be current.\n\nTo qualify, a financing agreement must clearly permit long-term refinancing, not expire within one year of the balance sheet date, not be cancelable by the lender during that year, not be in violation, and be with a lender that is financially capable of honoring it. Polar's agreement meets every condition but the one a cancellation right breaks.",
+      "followups": [
+        "What if Polar issued long-term bonds before the statements were issued?",
+        "Why does the auditor focus on ability rather than intent?",
+        "Can issuing stock count as refinancing the note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01633.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the exception that lets a short-term obligation be reported as noncurrent when it will be refinanced on a long-term basis.\n\nThe idea: a note due in April is normally a current liability, because it will be paid with current resources. If the company will replace it with long-term financing instead, it will not use current resources at all, so GAAP lets it stay out of current liabilities. Since anyone can say they intend to refinance, the rule asks for proof that the company can.\n\nThe rule: the obligation is excluded from current liabilities when the entity intends to refinance it on a long-term basis and demonstrates its ability to do so before the statements are issued. It can do that by actually refinancing (issuing long-term debt or equity securities after the balance sheet date) or by entering into a financing agreement. The agreement must clearly permit long-term refinancing, not expire within one year of the balance sheet date, not be cancelable by the lender during that year, not be in violation, and be with a lender that is financially capable of honoring it. The amount excluded cannot exceed the amount available.\n\nApplied to Polar: Polar has the intent, a five-year agreement, a capable lender, and no violation. If the bank can cancel at any time during Year 2, the agreement fails one condition and shows no ability, so the whole $2,000,000 note is current. That is why the auditor's work goes into ability: reading the agreement, confirming its terms with the lender, and checking the dates.\n\nSee [Short-Term Debt Expected to Be Refinanced](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#short-term-debt-expected-to-be-refinanced).",
+      "followups": [
+        "What if Polar repaid the note with cash before borrowing?",
+        "How much is noncurrent if the agreement covers $1,500,000?",
+        "What dates does the auditor check in a refinancing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01633.mcq-explain-choices": 1,
+    "MCQ-AUD-01633.mcq-concept": 1
+  }
+}

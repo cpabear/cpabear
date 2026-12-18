@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00686",
+  "hash": "dce12f32ca92",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00686.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Section 1245 recaptures all depreciation as ordinary income, §179 and bonus included, so only the gain above the machine's original cost is §1231 gain.\n\n**$15,000.** This is the answer. The adjusted basis is $150,000 - $125,000 = $25,000, and the gain is $165,000 - $25,000 = $140,000. All $125,000 of depreciation is recaptured, and the other $140,000 - $125,000 = $15,000, the excess of the $165,000 price over the $150,000 cost, is §1231 gain.\n\n**$65,000.** This leaves the $50,000 §179 deduction out of recapture, recapturing only $60,000 + $15,000 = $75,000 and leaving $140,000 - $75,000 = $65,000. For §1245, a §179 deduction is treated as depreciation and is recaptured in full.\n\n**$125,000.** This recaptures only the $15,000 of regular MACRS depreciation, leaving $140,000 - $15,000 = $125,000. Section 1245 recaptures all depreciation and amortization, whatever the method, including bonus depreciation and §179.\n\n**$140,000.** This treats the whole gain as §1231 gain. Gain on equipment is ordinary income to the extent of the depreciation taken; only the excess is §1231 gain.\n\nThe rise in the machine's market price only explains how it could sell for more than it cost. It is why there is any §1231 gain at all.",
+      "followups": [
+        "What if Panda had sold the machine for $100,000?",
+        "Is the $15,000 automatically taxed as long-term capital gain?",
+        "Would a sale at a loss involve any recapture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00686.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests §1245 depreciation recapture and what counts as \"depreciation\" for it.\n\nIn plain English, every dollar of depreciation reduced Panda's ordinary income while it used the machine. When the machine sells at a gain, that gain exists largely because depreciation drove the basis down, so §1245 taxes it back as ordinary income. Only appreciation above the original cost escapes recapture.\n\nThe rule: §1245 ordinary income is the **lesser of the gain or the total depreciation taken**. \"Total depreciation\" means **all** of it, whatever the method: regular MACRS, bonus depreciation, and §179 expensing. Any gain above total depreciation is §1231 gain and joins the year's §1231 netting.\n\nPanda's numbers:\n\n| Item | Amount |\n|---|---:|\n| §179 deduction | $50,000 |\n| Bonus depreciation | 60,000 |\n| Regular MACRS | 15,000 |\n| Total depreciation | $125,000 |\n| Gain ($165,000 - $25,000) | $140,000 |\n| §1245 recapture (lesser of the two) | $125,000 |\n| §1231 gain | $15,000 |\n\nWith 100% bonus depreciation now permanent for property acquired after January 19, 2025, this comes up often: a fully expensed machine has a zero basis, so its gain is ordinary up to its cost. That is why the answer is $15,000. See [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule).",
+      "followups": [
+        "Which intangibles are §1245 property?",
+        "How does §1250 recapture differ from §1245 recapture?",
+        "What if the machine had been fully expensed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00686.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Total the depreciation.** $50,000 + $60,000 + $15,000 = $125,000. All three kinds count for §1245.\n2. **Compute the adjusted basis.** $150,000 - $125,000 = $25,000.\n3. **Compute the gain.** $165,000 - $25,000 = $140,000.\n4. **Apply §1245 recapture.** The lesser of the $140,000 gain or the $125,000 of depreciation: $125,000 of ordinary income.\n5. **Find the §1231 gain.** $140,000 - $125,000 = $15,000. Check: it equals the price above original cost, $165,000 - $150,000 = $15,000.\n\nAnswer: $15,000.\n\nFor §1245 property sold above its cost, the §1231 gain is always the sale price minus the original cost. That quick check catches a recapture amount computed from only part of the depreciation.",
+      "followups": [
+        "What if the machine sold for exactly $150,000?",
+        "How much ordinary income does Panda report here?",
+        "Does the §1231 gain face the lookback rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00686.mcq-explain-choices": 2,
+    "MCQ-TCP-00686.mcq-concept": 2,
+    "MCQ-TCP-00686.mcq-steps": 2
+  }
+}

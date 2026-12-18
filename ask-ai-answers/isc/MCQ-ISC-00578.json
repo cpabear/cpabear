@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00578",
+  "hash": "56e1339fdab2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00578.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is methods. The methods component sets out the tools and techniques for detecting and analyzing incidents, such as SIEM alerts and log analysis, and that is exactly what the reviewer found missing.\n\n**Purpose and scope.** This component defines what counts as an incident, which systems the plan covers, and the plan's objectives. Grizzly's plan already defines what counts as an incident, so this part is in place.\n\n**Classification and escalation.** This component rates incidents and sets when they are escalated. Grizzly's plan rates incidents by severity, so it has this component. Rating also comes after an incident has been spotted; it does not say how the spotting happens.\n\n**Methods.** This is the answer. The gap is how the team will spot or investigate an incident: which SIEM alerts it watches and which logs it analyzes. Without that, detection depends on whoever happens to notice something, and the team has no agreed way to analyze an incident's scope.\n\n**Response steps.** These are the containment, eradication, and recovery procedures, which Grizzly's plan already sets out. They begin once an incident has been found, so they cannot fill a gap in finding it.\n\nThe reviewer's note uses the words \"spot\" and \"investigate,\" which map to detecting and analyzing, the job of the methods component.",
+      "followups": [
+        "What does the timelines component of a plan cover?",
+        "Who should approve the incident response plan?",
+        "What belongs in the plan's documentation and evidence component?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00578.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a complete incident response plan contains.\n\nAn incident response plan documents how the organization will detect, respond to, contain, and recover from incidents. The blueprint lists roles, responsibilities, methods, steps, and timelines as typical contents, and the chapter breaks a plan into nine components:\n\n| Component | Question it answers |\n|---|---|\n| Purpose and scope | What counts as an incident, and what systems are covered? |\n| Roles and responsibilities | Who is on the team, and who does what? |\n| Classification and escalation | How serious is it, and when is it escalated? |\n| Methods | How will the team detect and analyze an incident? |\n| Response steps | How will it contain, eradicate, and recover? |\n| Communication | Who must be told, inside and outside, and how? |\n| Timelines | How fast must each step happen, and what are the legal deadlines? |\n| Documentation and evidence | What is recorded, and how is evidence preserved? |\n| Post-incident review | How are lessons captured and the plan updated? |\n\nGrizzly's plan has scope, roles, classification, and response steps. The reviewer's note says it never explains how the team will spot or investigate an incident, such as which SIEM alerts it watches or which logs it analyzes. That is the methods component: the tools and techniques for detecting and analyzing incidents. Without it, the plan starts at the moment someone already knows there is an incident, and detection is left to chance. So the missing component is methods. See [The Incident Response Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan).",
+      "followups": [
+        "How often should an incident response plan be tested?",
+        "How does a SIEM use correlation rules to find incidents?",
+        "What happens to the plan after a significant incident?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00578.mcq-explain-choices": 1,
+    "MCQ-ISC-00578.mcq-concept": 1,
+    "MCQ-ISC-00578.mcq-remember": 1
+  }
+}

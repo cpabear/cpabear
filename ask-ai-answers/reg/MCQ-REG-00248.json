@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00248",
+  "hash": "80892ea1c583",
+  "answers": [
+    {
+      "id": "MCQ-REG-00248.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,400. A buyer that covers in good faith and without unreasonable delay recovers the cover price minus the contract price, plus incidental damages, plus any consequential damages the seller had reason to know about when the contract was made.\n\n**$3,400.** This uses the $16.50 market price: ($16.50 - $15.00) × 2,000 = $3,000, plus $400 = $3,400. The market price measure is for a buyer that does not cover. Bear did cover, so its damages are based on the $17.50 it actually paid.\n\n**$5,000.** This is the cover price less the contract price, ($17.50 - $15.00) × 2,000 = $5,000, but it leaves out the $400 of extra shipping. That cost came from the breach, so it is recoverable as incidental damages.\n\n**$5,400.** This is the answer: $5,000 of cover damages plus $400 of incidental damages. Bear bought promptly, in good faith, so the cover measure applies.\n\n**$6,900.** This adds the $1,500 of lost resale profit: $5,400 + $1,500 = $6,900. Consequential damages such as lost profits are recoverable only if the seller had reason to know of them when the contract was made, and Kodiak had no reason to know about Bear's resale contract.",
+      "followups": [
+        "What if Kodiak had known about the resale contract?",
+        "What if Bear had waited months before covering?",
+        "Must a buyer cover after a seller repudiates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00248.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the buyer's damages when the seller fails to deliver and the buyer buys substitute goods, which is called cover.\n\nThe goal is to put Bear where it would have been had Kodiak performed. Bear expected 2,000 parts for $30,000. Covering cost more, and Bear recovers the difference plus the costs the breach caused.\n\nA buyer has two ways to measure the loss:\n\n| Measure | When it is used | Formula |\n|---|---|---|\n| Cover | The buyer buys substitute goods in good faith and without unreasonable delay | Cover price - contract price + incidental + consequential damages |\n| Market price | The buyer does not cover | Market price when the buyer learned of the breach - contract price + incidental + consequential damages |\n\nTwo kinds of add-ons follow either measure:\n\n- **Incidental damages** are costs of dealing with the breach, such as extra shipping on the substitute goods. They are recoverable without more.\n- **Consequential damages**, such as profits lost on resales, are recoverable only if the seller had reason to know of them when the contract was made and the buyer could not reasonably have avoided them.\n\nBear covered promptly and in good faith at $17.50, so the cover measure applies: $35,000 - $30,000 = $5,000, plus $400 of incidental shipping, for $5,400. The $16.50 market price drops out, and the $1,500 of lost profit fails the reason-to-know test. See [Buyer's Remedies](/reg/business-law/sales-article-of-the-ucc#buyers-remedies).",
+      "followups": [
+        "Why does cover use the price Bear actually paid?",
+        "Can a buyer get specific performance instead of damages?",
+        "What does the duty to mitigate require of Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00248.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the measure.** Bear bought substitute units promptly and in good faith, so it covered. Use the cover price of $17.50, not the $16.50 market price.\n2. **Compute cover damages.** ($17.50 - $15.00) × 2,000 = $2.50 × 2,000 = $5,000. In totals: $35,000 - $30,000 = $5,000.\n3. **Add incidental damages.** The $400 of extra shipping came from the breach: $5,000 + $400 = $5,400.\n4. **Test the consequential damages.** The $1,500 of lost resale profit counts only if Kodiak had reason to know of it when the contract was made. It did not, so leave it out.\n5. **Answer.** Bear recovers $5,400.\n\nOn the exam, build a damages answer one item at a time and check each against its own rule. The wrong choices here each swap or add exactly one item.",
+      "followups": [
+        "What if the cover price had been $16 a unit?",
+        "What would Bear recover if it had not covered?",
+        "Is the extra shipping incidental or consequential?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00248.mcq-explain-choices": 1,
+    "MCQ-REG-00248.mcq-concept": 1,
+    "MCQ-REG-00248.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00526",
+  "hash": "6295540e97fd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00526.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. The $24,000 commission is an incremental cost of obtaining the contract, so it is capitalized. Because no commission is paid on the expected renewal, it relates to four years of service, and it is amortized evenly over them: $6,000 a year.\n\n**$0.** This expenses the commission under the practical expedient. The expedient applies only when the amortization period would be one year or less. Here the commission benefits four years of service.\n\n**$6,000.** This is Year 1's amortization, $24,000 ÷ 4, the part charged to expense. The question asks for the asset left at year-end.\n\n**$12,000.** This amortizes over the two-year initial contract: $24,000 - $24,000 ÷ 2. The amortization period extends to specific anticipated renewals when a commission is paid on the first contract but not on renewals, so here it runs four years.\n\n**$18,000.** This is the answer: $24,000 - $6,000 = $18,000.\n\nThe $4,000 of legal fees and $2,000 of travel are there to distract. Panda would have incurred them even if it had lost the bid, so they are not incremental and are expensed as incurred.",
+      "followups": [
+        "What if Panda paid the same commission on renewals?",
+        "When can a commission be expensed immediately?",
+        "Why are the legal fees expensed rather than capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00526.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "ASC 606 treats some contract costs as assets because they will produce future revenue. Two kinds qualify:\n\n| Kind | Capitalized when | Example |\n|---|---|---|\n| Incremental costs of obtaining a contract | They would not have been incurred without the contract and are expected to be recovered | Sales commissions |\n| Costs to fulfill a contract, not covered by another standard | They relate directly to a contract, generate resources used to satisfy future obligations, and are expected to be recovered | Setup work |\n\nCosts incurred whether or not the contract is won, such as legal fees for drafting a bid, are expensed. A practical expedient lets an entity expense incremental costs if the amortization period would be one year or less.\n\nCapitalized costs are **amortized** on a systematic basis consistent with the transfer of the related services. The period can extend past the current contract to **specific anticipated renewals**, for example when a commission is paid on the first contract but not on renewals, because that one commission pays for the whole expected relationship.\n\nFor Panda, the $24,000 commission is incremental. No commission is paid on the expected two-year renewal, so it relates to four years of service: $24,000 ÷ 4 = $6,000 is amortized in Year 1, and $18,000 remains at December 31, Year 1. The $6,000 of legal and travel costs is expensed. See [Costs to Obtain and Fulfill a Contract](/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract).",
+      "followups": [
+        "What journal entry records the Year 1 amortization?",
+        "Can an impairment loss on contract costs be reversed?",
+        "What setup costs qualify as costs to fulfill a contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00526.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** The $24,000 commission is incremental: Panda pays it only because it won the contract. The $4,000 of legal fees and $2,000 of travel would have been spent anyway, so they are expensed.\n2. **Check the practical expedient.** It applies only if the amortization period is one year or less. The contract alone runs two years, so the commission is capitalized.\n3. **Set the amortization period.** Panda expects a two-year renewal and pays no commission on it, so the commission relates to 2 + 2 = 4 years.\n4. **Amortize Year 1.** $24,000 ÷ 4 = $6,000.\n5. **Find the year-end asset.** $24,000 - $6,000 = $18,000.\n\nOn the exam, check whether renewals carry their own commission. If they do not, stretch amortization over the expected renewals.",
+      "followups": [
+        "What if Panda expected no renewal at all?",
+        "How much expense does Panda report for these costs in Year 1?",
+        "How is the capitalized commission tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00526.mcq-explain-choices": 1,
+    "MCQ-FAR-00526.mcq-concept": 1,
+    "MCQ-FAR-00526.mcq-steps": 1
+  }
+}

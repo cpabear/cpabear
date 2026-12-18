@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00996",
+  "hash": "a0eb7f25b00f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00996.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is hiring a new head chef at the restaurant's usual pay. Under RUPA's default rules, each partner has one vote, a majority decides ordinary matters, and matters outside the ordinary course and amendments to the agreement need everyone's consent.\n\n**Hiring a new head chef.** This is the answer. Staffing the kitchen is an everyday decision for a restaurant, so Ava, Ben, and Cal can make it 3 to 1. Dee's large capital account does not help her: votes are counted per partner, not in proportion to capital.\n\n**Admitting Eli as a fifth partner.** The mistake is treating admission as an ordinary decision. Under RUPA, a person becomes a partner only with the consent of all the partners, because each partner will be an agent of the business and share its liability. The same rule is why a buyer of a partner's transferable interest gets only distributions unless every partner agrees to admit the buyer.\n\n**Amending the agreement to change profit sharing.** The mistake is applying majority rule to a change in the agreement itself. An amendment to the partnership agreement needs unanimous consent, so Dee can block it.\n\n**Opening a used-car lot.** The mistake is missing that this is a different line of business. A matter outside the ordinary course of the partnership's business needs the consent of all the partners, and selling cars is not part of running a restaurant.\n\n| Action | Vote needed |\n|---|---|\n| Hiring a head chef | Majority |\n| Admitting a new partner | All partners |\n| Amending the agreement | All partners |\n| Starting a new line of business | All partners |",
+      "followups": [
+        "Would buying restaurant supplies need a unanimous vote?",
+        "Could the agreement give votes in proportion to capital?",
+        "Can Dee sell her interest without the others' consent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00996.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how general partners make decisions when the partnership agreement is silent. The idea is that partners are equal co-owners. Day-to-day business can move forward on a majority, but changes to the deal itself, or to the kind of business the partners signed up for, need everyone.\n\nThe rules under RUPA:\n\n- Each partner has an **equal** vote, whatever the partner contributed.\n- Matters in the **ordinary course** of the business are decided by a **majority** of the partners.\n- Matters **outside the ordinary course** and **amendments to the partnership agreement** need **unanimous** consent.\n- A new person becomes a partner only with the consent of **all** the partners, which is why a transferee of a partner's interest receives distributions but does not become a partner without it.\n\nGrizzly runs a restaurant. Hiring a head chef at the usual pay is ordinary, so three of the four partners decide it, and Dee's larger capital account gives her no extra weight. Admitting Eli, changing the profit ratio in the agreement, and starting a used-car business each need all four partners, so Dee's objection blocks them.\n\nVoting among partners is a separate question from a partner's power to bind the partnership to outsiders, which turns on whether the act is apparently in the ordinary course and whether the third party knew of any limit. The chapter covers both in [Formation and Operation](/reg/business-law/business-structures#formation-and-operation) and [Partners' Authority to Bind the Partnership](/reg/business-law/business-structures#partners-authority-to-bind-the-partnership).",
+      "followups": [
+        "If Ava hired the chef alone, would Grizzly be bound?",
+        "Does a partner's vote depend on her share of profits?",
+        "Can a partner be paid for running the restaurant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00996.mcq-explain-choices": 1,
+    "MCQ-REG-00996.mcq-concept": 1
+  }
+}

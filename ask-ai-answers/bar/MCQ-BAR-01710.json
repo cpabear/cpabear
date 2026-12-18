@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01710",
+  "hash": "8e741c7ff41b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01710.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is modified accrual; accrual. Only the governmental fund statements use the current financial resources measurement focus and the modified accrual basis. The fiduciary fund statements, like the government-wide and proprietary fund statements, use the economic resources measurement focus and the accrual basis.\n\n**Accrual; accrual.** This gets the fiduciary funds right but applies the government-wide basis to the governmental funds. The general fund and the library special revenue fund report on the modified accrual basis in the fund statements; their activity is converted to accrual only for the government-wide statements.\n\n**Accrual; modified accrual.** This reverses the two bases. It is the governmental funds that use modified accrual, recognizing revenue when it is measurable and available, and the fiduciary funds that use accrual.\n\n**Modified accrual; accrual.** This is the answer. The general fund and the special revenue fund are governmental funds, so they use modified accrual. The police pension trust fund is a fiduciary fund, so it uses accrual.\n\n**Modified accrual; modified accrual.** This treats the pension trust fund like a governmental fund, perhaps because it belongs to a government. Fiduciary funds report with the economic resources focus and the accrual basis, the same as the water utility enterprise fund.\n\n| Statements | Measurement focus | Basis of accounting |\n|---|---|---|\n| Government-wide | Economic resources | Accrual |\n| Governmental funds | Current financial resources | Modified accrual |\n| Proprietary funds | Economic resources | Accrual |\n| Fiduciary funds | Economic resources | Accrual |",
+      "followups": [
+        "What does \"available\" mean for property taxes?",
+        "What else does the accounting policies note disclose?",
+        "How are component units described in the policies note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01710.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the measurement focus and basis of accounting, which the summary of significant accounting policies discloses for each set of statements.\n\nA measurement focus decides what a statement measures, and the basis of accounting decides when it is recognized. Governmental funds are about near-term spendable resources, so they use the current financial resources measurement focus and the modified accrual basis, under which revenue is recognized when it is measurable and available. Every other set of statements tracks all economic resources and obligations on the accrual basis.\n\nThe first note gives the reader this framework. It describes the reporting entity, the basis of presentation, and the measurement focus and basis of accounting: economic resources and accrual for the government-wide, proprietary fund, and fiduciary fund statements, and current financial resources and modified accrual for the governmental funds. It also discloses the period used to define \"available\", the capital asset policies, and the fund balance and net position policies.\n\nApplied to Bear City, the general fund and the library special revenue fund are governmental funds, so they use modified accrual. The police pension trust fund is a fiduciary fund, so it uses accrual. The water utility enterprise fund also uses accrual, but the question does not ask about it. The answer is modified accrual; accrual.\n\nThe chapter's table of policy areas is in [Summary of Significant Accounting Policies](/bar/governmental-financial-statements/notes-to-financial-statements#summary-of-significant-accounting-policies).",
+      "followups": [
+        "Why must the policies note disclose the availability period?",
+        "Can property taxes use an availability period over 60 days?",
+        "What fund balance policies does the first note describe?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01710.mcq-explain-choices": 1,
+    "MCQ-BAR-01710.mcq-concept": 1
+  }
+}

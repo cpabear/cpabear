@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00753",
+  "hash": "a3c0f8aa56b3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00753.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Accrued wages are the gross pay for the first pay period after year-end times the fraction of its working days that fell on or before December 31: $150,000 × 4/10 = $60,000.\n\n**$0.** This records wages only when they are paid, which is what Polar's balance sheet does. But employees earned four days of the January payroll in Year 1, and Polar owed those wages at December 31.\n\n**$60,000.** This is the answer. Four of the period's 10 working days fell in Year 1, so $150,000 × 4/10 = $60,000 was earned and unpaid at year-end.\n\n**$90,000.** This uses the 6 working days that fell in Year 2: $150,000 × 6/10 = $90,000. Those wages were earned after year-end and are expenses of Year 2.\n\n**$150,000.** This accrues the entire January payroll. Only the part earned on or before December 31 is a Year 1 liability.\n\nThe $146,000 last payroll of Year 1 is there to distract. It was paid in December, so it is already recorded and is not part of the accrual. The accrual is built from the first payroll after year-end, because that is the one that includes the unpaid Year 1 days.\n\nBecause Polar recorded no accrual, wages expense and accrued liabilities are both understated by $60,000, and the auditor proposes an entry:\n\n```journal\nDecember 31, Year 1\nDr. Wages Expense[x] 60,000\nCr. Accrued Wages[l] 60,000\n```",
+      "followups": [
+        "Are payroll taxes on these wages a liability too?",
+        "Why use the January payroll rather than December's?",
+        "How does the missing accrual affect Year 1 net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00753.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor recalculates accrued payroll at year-end.\n\nPay periods rarely end on the balance sheet date, so most entities owe wages at year-end for days their employees have worked but have not yet been paid for. The liability is easy to overlook and recurs every year, so the auditor recalculates it from the first payroll after year-end: the gross pay for that pay period, times the fraction of the period's working days that fell on or before the balance sheet date.\n\nThe first payroll after year-end is the right base because it is the one that pays for the last days of the old year. The last payroll of the year has already been paid and recorded, so it is not part of the accrual.\n\nFor Polar:\n\n| Item | Amount |\n|---|---|\n| Gross pay, first payroll of Year 2 | $150,000 |\n| Working days in Year 1 | 4 of 10 |\n| Accrued wages, $150,000 × 4/10 | $60,000 |\n\nPolar reported no accrued wages, so wages expense and accrued liabilities are both understated by $60,000.\n\nThe auditor's other steps: agree the gross pay to the payroll register, check the working days against the calendar, and compare the accrual with the prior year's. The related payroll taxes, and any amounts withheld from employees but not yet remitted, are liabilities too, tested the same way. See [Accrued Payroll](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#accrued-payroll).",
+      "followups": [
+        "Why compare the accrual with the prior year's?",
+        "How are withheld amounts not yet remitted tested?",
+        "What if Polar had recorded a $40,000 accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00753.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the right payroll.** Use the first payroll after year-end, the one that covers the last days of Year 1: $150,000 of gross pay.\n2. **Count the Year 1 working days in that period.** 4 of the 10 working days fell on or before December 31.\n3. **Compute the accrual.** $150,000 × 4/10 = $60,000.\n4. **Set aside the December payroll.** The $146,000 was paid in Year 1 and is already recorded.\n5. **Compare with the books.** Polar reported no accrued wages, so the auditor proposes an entry for $60,000 of wages expense and accrued wages.\n\nThe auditor's recalculation should produce $60,000.\n\nOn the exam, check which fraction the question wants. The days that fell in the old year set the accrual; the days in the new year are next year's expense.",
+      "followups": [
+        "What if 6 of the 10 days fell in Year 1?",
+        "How does the auditor check the working days?",
+        "What if Polar paid employees weekly instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00753.mcq-explain-choices": 1,
+    "MCQ-AUD-00753.mcq-concept": 1,
+    "MCQ-AUD-00753.mcq-steps": 1
+  }
+}

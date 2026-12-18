@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01648",
+  "hash": "d7d9f28c8b7d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01648.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. A suit pending at year-end that settles before the statements are issued is a recognized subsequent event: the settlement is evidence about a liability that existed at the balance sheet date, so Grizzly accrues the settlement amount.\n\n**$0.** This keeps the year-end assessment. At December 31 the lawyer thought a loss only reasonably possible, so the draft statements disclosed the suit without an accrual. But the accrual decision rests on the information available before the statements are issued, and the February settlement shows that Grizzly had incurred a liability by year-end. Treating the settlement as a Year 2 event ignores that the suit arose from a contract Grizzly ended in Year 1.\n\n**$100,000.** This accrues the minimum of the lawyer's range. The minimum rule applies when a probable loss can only be estimated as a range with no better amount in it. Once Grizzly agreed to pay $250,000, there is no range left to measure.\n\n**$250,000.** This is the answer. The cause, ending the distributor's contract, occurred in Year 1, and the suit was pending at year-end. The settlement fixes the amount, so Grizzly reports a $250,000 liability. Paying in May, Year 2, does not change the amount owed at December 31.\n\n**$900,000.** This is the amount the distributor sought. A plaintiff's demand is not the measure of a loss, and here the settlement says exactly what Grizzly owes.\n\nThe auditor finds settlements like this one through its subsequent events review and by obtaining an updated response from counsel close to the report date.",
+      "followups": [
+        "What if the distributor sued only after year-end?",
+        "How would a favorable verdict for Grizzly be treated?",
+        "What if the settlement had been $500,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01648.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a settlement reached after year-end, but before the statements are issued, affects the year-end accounting for a lawsuit.\n\nThe idea: the balance sheet reports conditions that existed at year-end, measured with the best information available when the statements go out. A lawsuit pending at December 31 is such a condition. If it settles in February, the settlement is the best evidence of what the suit was worth at December 31.\n\nThe rule: when a suit that was pending at year-end settles before the statements are issued, the settlement is a recognized subsequent event. The entity adjusts its year-end accrual to the settlement amount, up or down, or records one if it had none. Gain contingencies are different: an entity that is the plaintiff does not recognize a gain before it is realized.\n\nApplied to Grizzly: the suit arose when Grizzly ended the distributor's contract in Year 1 and was pending at December 31. The lawyer's year-end view, reasonably possible with a range of $100,000 to $400,000, led to disclosure only. The February 15 settlement shows that a liability existed and fixes it at $250,000, so Grizzly accrues $250,000 at December 31, Year 1. The May payment date and the $900,000 demand do not change the amount.\n\nSee [Settlements and Rulings After Year-End](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#settlements-and-rulings-after-year-end).",
+      "followups": [
+        "Why isn't a favorable jury award recognized the same way?",
+        "How does the auditor learn about settlements after year-end?",
+        "What if Grizzly had accrued $400,000 at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01648.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the period of the cause.** Grizzly ended the distributor's contract in Year 1, and the suit was pending at December 31, Year 1.\n2. **Check the timing of the settlement.** February 15, Year 2, is before the March 10 issuance date, so the settlement is a recognized subsequent event.\n3. **Measure the liability.** The settlement fixes the amount at $250,000. The lawyer's year-end range of $100,000 to $400,000 and the $900,000 demand no longer matter.\n4. **Compare with the draft.** The draft shows no accrual, so the liability is understated by $250,000 - $0 = $250,000, and the auditor proposes an accrual of $250,000.\n5. **Set aside the payment date.** Paying in May changes when cash goes out, not the amount owed at year-end.\n\nThe answer is $250,000. Exam habit: put the three dates on a line (cause, balance sheet date, issuance date) before deciding whether a later event adjusts the year-end numbers.",
+      "followups": [
+        "What if the suit had been filed in February, Year 2?",
+        "Does the auditor need an updated lawyer's response here?",
+        "What if Grizzly had already accrued $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01648.mcq-explain-choices": 1,
+    "MCQ-AUD-01648.mcq-concept": 1,
+    "MCQ-AUD-01648.mcq-steps": 1
+  }
+}

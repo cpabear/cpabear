@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01620",
+  "hash": "663a92a5dc1d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01620.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000; $50,000. When the sale price is below fair value, the seller-lessee measures the gain or loss from fair value and treats the shortfall as rent paid in advance, added to the right-of-use asset.\n\n**$100,000; $50,000.** The loss is right, but the right-of-use asset leaves out the $30,000 shortfall. By selling below fair value, Grizzly has in effect prepaid part of its rent, so the right-of-use asset is the lease liability plus that prepayment.\n\n**$100,000; $80,000.** This makes no off-market adjustment at all: the loss is measured from the $420,000 price ($500,000 - $420,000), and the right-of-use asset equals the lease liability. Always compare the price with fair value before computing the gain or loss.\n\n**$130,000; $50,000.** This is the answer. The right-of-use asset is $100,000 + $30,000 = $130,000, and the loss is $500,000 - $450,000 = $50,000.\n\n**$130,000; $80,000.** This adds the prepaid rent to the right-of-use asset but still measures the loss from the price, so the $30,000 is counted twice, once as rent and once as loss. The entry would not balance.\n\nThe entry shows how the pieces fit:\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 420,000\nDr. Right-of-Use Asset[a] 130,000\nDr. Loss on Sale of Equipment[lo] 50,000\nCr. Equipment[a] 500,000\nCr. Lease Liability[l] 100,000\n```",
+      "followups": [
+        "What if the price had been above fair value?",
+        "How is the $130,000 right-of-use asset expensed?",
+        "Is a loss on a sale and leaseback ever deferred?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01620.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests off-market terms in a sale and leaseback.\n\n**The idea.** A seller-lessee can trade a lower sale price for lower rent, or a higher price for higher rent. Either way, the price no longer measures the asset, so the gain or loss would be distorted. The accounting puts the sale at fair value and treats the difference as part of the lease or as a loan.\n\n**The rule.** Compare the sale price with fair value first. If the price is above fair value, the excess is additional financing from the buyer-lessor, recorded as a financial liability. If it is below fair value, the shortfall is a prepayment of rent, added to the right-of-use asset. Either way, the gain or loss is fair value minus carrying amount.\n\n**Applied to Grizzly.** The transfer is a sale: title passes, there is no repurchase option, and the leaseback is operating. The $420,000 price is $30,000 below the $450,000 fair value, so the loss is $500,000 - $450,000 = $50,000, not $80,000, and the right-of-use asset is the $100,000 lease liability plus the $30,000 of prepaid rent, or $130,000.\n\nThe chapter's [Off-Market Terms](/bar/technical-accounting-combinations-and-reporting/leases#off-market-terms) table sets the two cases side by side.",
+      "followups": [
+        "How would Kodiak record the $30,000 shortfall?",
+        "What entry applies when the price exceeds fair value?",
+        "Does the off-market adjustment change the lease liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01620.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the sale.** Title passes, there is no repurchase option, and the leaseback is operating, so the transfer is a sale.\n2. **Compare the price with fair value.** $450,000 - $420,000 = $30,000 below fair value.\n3. **Measure the loss from fair value.** $500,000 - $450,000 = $50,000.\n4. **Treat the shortfall as prepaid rent.** It is added to the right-of-use asset.\n5. **Compute the right-of-use asset.** Lease liability of $100,000 + prepaid rent of $30,000 = $130,000.\n6. **Check that the entry balances.** Debits: $420,000 + $130,000 + $50,000 = $600,000. Credits: $500,000 + $100,000 = $600,000.\n\nThe answer is $130,000; $50,000. On the exam, always compare the price with fair value before computing the gain or loss.",
+      "followups": [
+        "What if the price were $480,000 instead?",
+        "How does Grizzly expense the prepaid rent?",
+        "What does the $100,000 lease liability represent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01620.mcq-explain-choices": 1,
+    "MCQ-BAR-01620.mcq-concept": 1,
+    "MCQ-BAR-01620.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01512",
+  "hash": "db261ae58405",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01512.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. Only the sale recorded before its goods shipped is a misstatement, and the ratio approach projects its rate to the population: $3,000 ÷ $300,000 = 1%, and 1% × $2,400,000 = $24,000.\n\n**$3,000.** This is the misstatement found in the sample, before projection. The sample covers only $300,000 of the $2,400,000 population, so the sample's misstatement rate must be applied to the whole population.\n\n**$20,000.** This projects the wrong difference: $2,500 ÷ $300,000 × $2,400,000 = $20,000. The goods shipped on December 30 left Grizzly before year-end on FOB shipping point terms, so the customer owned them and owed Grizzly at December 31. Grizzly's receivable was right; the customer simply recorded the purchase when the goods arrived. The January 4 shipment, recorded as a December 31 sale, is the cutoff error.\n\n**$24,000.** This is the answer. The $3,000 sale recorded before shipment overstates receivables, and its 1% rate projected to $2,400,000 gives $24,000. The projection already includes the $3,000 found in the sample.\n\n**$44,000.** This treats both differences as misstatements: ($2,500 + $3,000) ÷ $300,000 = 1.8333%, times $2,400,000 = $44,000. The $2,500 difference is a timing difference in the customer's records, not a misstatement of Grizzly's.\n\n| Difference | Cause | Misstatement? |\n|---|---|---|\n| $2,500 | Goods in transit, FOB shipping point; customer recorded on arrival | No |\n| $3,000 | Sale recorded December 31 for goods shipped January 4 | Yes |",
+      "followups": [
+        "What if the December 30 goods were shipped FOB destination?",
+        "When would the auditor measure the full misstatement instead?",
+        "How are projected misstatements accumulated and evaluated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01512.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates exceptions in a test of details before projecting them. An exception is any difference between what was recorded and what the evidence supports, but not every exception is a misstatement.\n\nThe rule: for each exception, the auditor determines its cause (a one-time error, a systematic problem, or possible fraud), whether it is truly a misstatement rather than a timing difference that reverses correctly, and its amount. Misstatements found in the sample are then projected to the population, and every misstatement is accumulated for evaluation.\n\nApplied to Grizzly, which sells FOB shipping point and records sales at shipment:\n\n- The $2,500 difference comes from goods shipped December 30 that arrived January 2. Title passed at shipment, so Grizzly's receivable was correct at year-end. The customer recorded the purchase on arrival, a timing difference in its own records.\n- The $3,000 difference comes from a sale recorded December 31 for goods shipped January 4. Grizzly recorded a receivable before it shipped the goods, a cutoff error that overstates receivables.\n\nOnly the $3,000 is projected: $3,000 ÷ $300,000 = 1%, times $2,400,000 = $24,000. The auditor also asks what caused the cutoff error, since a systematic cause may call for examining every sale recorded near year-end.\n\nThe chapter's section on [Evaluating Exceptions in Tests of Details](/aud/audit-evidence-and-procedures/substantive-procedures#evaluating-exceptions-in-tests-of-details) works a similar example.",
+      "followups": [
+        "What does the auditor do when an error is systematic?",
+        "How would the estimate change if an error were an anomaly?",
+        "What do these exceptions suggest about Grizzly's controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01512.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the exceptions.** For each difference, ask whether Grizzly's record was wrong at December 31.\n2. **Evaluate the $2,500 difference.** The goods shipped December 30, FOB shipping point, so title passed at shipment and the receivable existed at year-end. The customer recorded the purchase on arrival. Timing difference, not a misstatement.\n3. **Evaluate the $3,000 difference.** The sale was recorded December 31, but the goods shipped January 4, so no sale had occurred at year-end. Cutoff error: a $3,000 misstatement.\n4. **Compute the sample's misstatement rate.** $3,000 ÷ $300,000 = 1%.\n5. **Project to the population.** 1% × $2,400,000 = $24,000.\n6. **Do not add the sample amount again.** The $24,000 already includes the $3,000 found.\n\nThe projected misstatement is $24,000. On the exam, decide whether each exception is a misstatement before you compute anything.",
+      "followups": [
+        "How would a customer payment in transit be treated?",
+        "What should the auditor do about the cutoff error's cause?",
+        "Why isn't the $3,000 added to the $24,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01512.mcq-explain-choices": 1,
+    "MCQ-AUD-01512.mcq-concept": 1,
+    "MCQ-AUD-01512.mcq-steps": 1
+  }
+}

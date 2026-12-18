@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01045",
+  "hash": "781d3aa0b86e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01045.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $305,000. A short-term obligation is excluded from current liabilities only to the extent the company intends to refinance it on a long-term basis and shows the ability to do so before the statements are issued.\n\n**$205,000.** This excludes all $400,000 of commercial paper, leaving only accounts payable and accrued wages: $180,000 + $25,000. Polar's financing agreement demonstrates the ability to refinance only $300,000. Nothing shows how Polar will refinance the last $100,000, so it remains current.\n\n**$305,000.** This is the answer: $180,000 + $25,000 + $100,000. The $300,000 covered by the agreement is reported as noncurrent, and the $100,000 the agreement does not cover stays current.\n\n**$505,000.** This splits the commercial paper the wrong way, keeping $300,000 current and excluding $100,000: $205,000 + $300,000. The financing agreement is what demonstrates the ability to refinance, so the part it covers is the part excluded from current liabilities.\n\n**$605,000.** This keeps all of the commercial paper current because the agreement was signed after December 31, Year 2. The ability to refinance may be demonstrated any time before the statements are issued (or available to be issued), either by actually refinancing or by entering into a qualifying financing agreement. Polar signed a noncancelable agreement on January 25, Year 3, before issuing its statements.\n\nThe bonds due in Year 9 are noncurrent in every choice.",
+      "followups": [
+        "What if Polar had issued $400,000 of bonds instead?",
+        "Would intent alone keep the commercial paper out of current liabilities?",
+        "What if the agreement expired in six months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01045.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests short-term debt that a company expects to refinance.\n\n**The idea.** A debt due in a few weeks normally drains working capital. But if the company will replace it with long-term debt and has already shown that it can, the old debt will not be paid with current assets, so calling it current would overstate the strain on liquidity.\n\n**The rule.** A short-term obligation is classified as current unless the entity intends to refinance it on a long-term basis and demonstrates the ability to do so before the financial statements are issued (or available to be issued). Under ASC 470-10, it demonstrates that ability either by actually refinancing the obligation on a long-term basis after the balance sheet date or by entering into a qualifying financing agreement that clearly permits long-term refinancing. The ability reaches only as far as the refinancing does: an agreement for less than the full obligation supports excluding only the amount it covers.\n\n**Applied here.** Polar intends to refinance its $400,000 of commercial paper and, before issuing its statements, signed a noncancelable agreement that permits $300,000 of borrowing repayable in Year 8. So $300,000 of the commercial paper is reported as noncurrent, and $100,000 stays current. Current liabilities are $180,000 + $25,000 + $100,000 = $305,000.\n\nSee [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities).",
+      "followups": [
+        "How does a covenant violation affect long-term debt?",
+        "Does a grace period keep violated debt noncurrent?",
+        "Are dividends payable a current liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01045.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the clearly current items.** Accounts payable $180,000 + accrued wages $25,000 = $205,000.\n2. **Set the bonds aside.** They are due in Year 9, so they are noncurrent.\n3. **Test the commercial paper.** It is due February 15, Year 3, so it is current unless Polar intends to refinance it long-term and shows the ability before issuing its statements.\n4. **Measure the ability.** The January 25, Year 3, agreement permits $300,000 of long-term borrowing, so $300,000 is excluded and $400,000 - $300,000 = $100,000 stays current.\n5. **Add.** $205,000 + $100,000 = $305,000.\n\nTotal current liabilities are $305,000. On the exam, cap the amount excluded at the amount the refinancing or agreement actually covers.",
+      "followups": [
+        "Where is the excluded $300,000 reported?",
+        "What if the agreement were signed after the statements were issued?",
+        "What is Polar's total of noncurrent liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01045.mcq-explain-choices": 1,
+    "MCQ-FAR-01045.mcq-concept": 1,
+    "MCQ-FAR-01045.mcq-steps": 1
+  }
+}

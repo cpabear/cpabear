@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01811",
+  "hash": "ba496c8ebb55",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01811.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Those charged with governance, directly.\" Possible fraud that involves senior management goes straight to those charged with governance, whatever its size.\n\n**No one, because the amount is not material.** Materiality decides whether the interim information needs a material modification, not whether fraud is communicated. Fraud by a senior officer matters to those who oversee the company even at $9,000, because it bears on the integrity of the people who prepare the information.\n\n**Those charged with governance, directly.** This is the answer. The auditor communicates possible fraud to the appropriate level of management, and directly to those charged with governance when it involves senior management or causes a material misstatement of the interim information. The chief financial officer is senior management.\n\n**The chief financial officer.** Telling only the person who arranged the payment would leave the matter with the person who committed it. When senior management is involved, the communication goes to those charged with governance.\n\n**Grizzly's lender.** The auditor may not disclose confidential client information to the lender without Grizzly's consent. The auditor's communications run to Grizzly's management and those charged with governance.\n\nThe $2.4 million of quarterly net income only confirms that the amount is immaterial. It does not change where the communication goes.",
+      "followups": [
+        "Where does noncompliance with laws go in a review?",
+        "What if the fraud caused a material misstatement?",
+        "How are significant deficiencies found in a review communicated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01811.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the auditor's communications during a review. The idea: a review is not designed to find fraud, but when the auditor comes across it, the matter must reach people with the authority to act on it, not only the people involved.\n\nThe rule: the chapter sets out who hears what.\n\n| Matter found in the review | Communicated to |\n|---|---|\n| A material modification management has not made | Management; then those charged with governance if management does not respond appropriately within a reasonable time |\n| Significant deficiencies and material weaknesses | Management and those charged with governance |\n| Noncompliance with laws and regulations | Those charged with governance, unless clearly inconsequential |\n| Possible fraud | The appropriate level of management; directly to those charged with governance when it involves senior management or causes a material misstatement |\n\nApplied to Grizzly: the chief financial officer had the company pay for his family's vacation and recorded it as sales travel expense. That is possible fraud by senior management, so it goes directly to those charged with governance, even though $9,000 is immaterial to the quarter. The amount matters only to whether the interim information needs a material modification, and here it does not.\n\nSee [Communications](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#communications).",
+      "followups": [
+        "Must the auditor search for fraud during a review?",
+        "Would the review report mention the fraud?",
+        "When does the auditor consider withdrawing from a review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01811.mcq-explain-choices": 1,
+    "MCQ-AUD-01811.mcq-concept": 1
+  }
+}

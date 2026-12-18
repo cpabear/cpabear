@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00518",
+  "hash": "a73b3443ada8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00518.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($600,000): the entire expected loss of $200,000 plus the reversal of the $400,000 of gross profit recognized in Year 1.\n\n**($600,000).** This is the answer. In Year 1, Polar was $1,600,000 ÷ $4,000,000 = 40% complete and recognized 40% × ($5,000,000 - $4,000,000) = $400,000 of gross profit. In Year 2, total costs of $5,200,000 exceed the $5,000,000 price, so the contract will lose $200,000. Cumulative gross profit at the end of Year 2 must be that whole $200,000 loss, so Year 2 shows ($200,000) - $400,000 = ($600,000).\n\n**($550,000).** This recognizes only the loss on the work done so far. Cumulative revenue of $3,900,000 ÷ $5,200,000 = 75% × $5,000,000 = $3,750,000, less $3,900,000 of costs, is a $150,000 cumulative loss, and less Year 1's $400,000 profit gives ($550,000). It leaves out the $50,000 of loss on the remaining work. A loss is recognized in full as soon as it is expected, not as the work progresses.\n\n**($200,000).** This recognizes the total expected loss but leaves Year 1's $400,000 of gross profit in place, so the contract would still show a cumulative $200,000 profit. By the end of Year 2, cumulative results must show the whole $200,000 loss.\n\n**$575,000.** This keeps the original $4,000,000 cost estimate: $3,900,000 ÷ $4,000,000 = 97.5%, × $1,000,000 = $975,000 of cumulative gross profit, less $400,000 = $575,000. The revised estimate must be used, and it shows a loss.\n\nThe billings of $1,800,000 and $3,600,000 do not affect gross profit.",
+      "followups": [
+        "What revenue does Polar report for Year 2?",
+        "What if the revised costs were $4,900,000 instead?",
+        "Why isn't the loss spread over the remaining work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00518.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rule for loss contracts, which overrides the usual pattern of recognizing results as work progresses.\n\nThe idea: profit on a long contract is spread over the work as it is done, but a loss is not. As soon as the seller expects the contract to lose money, it recognizes the whole loss, so later years are not left to absorb a loss that is already known.\n\nThe rule, as the chapter states it under ASC 605-35: if revised estimates show that a construction-type or production-type contract will lose money overall, the entire expected loss is recognized immediately. In the year the loss first appears, the gross loss recognized is the total expected loss plus any gross profit recognized in earlier years, which must be reversed.\n\n| | Year 1 | Year 2 |\n|---|--:|--:|\n| Estimated total costs | $4,000,000 | $5,200,000 |\n| Estimated total gross profit (loss) | $1,000,000 | ($200,000) |\n| Cumulative gross profit (loss) recognized | $400,000 | ($200,000) |\n| Gross profit (loss) for the year | $400,000 | ($600,000) |\n\nIn Year 1 the cumulative figure was 40% of the expected profit. In Year 2 it is not 75% of the expected loss but all of it, because the whole loss is recognized at once. Getting from +$400,000 to ($200,000) takes a ($600,000) result in Year 2. That is the answer. See [Example: Polar Inc. Builds a Warehouse](/bar/technical-accounting-assets-and-revenue/revenue-recognition#example-polar-inc-builds-a-warehouse).",
+      "followups": [
+        "What gross profit does Polar report in Year 3?",
+        "Does the loss rule apply to a reduced but positive profit?",
+        "Do billings ever affect the loss recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00518.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 gross profit.** Percent complete: $1,600,000 ÷ $4,000,000 = 40%. Expected gross profit: $5,000,000 - $4,000,000 = $1,000,000. Recognized: 40% × $1,000,000 = $400,000.\n2. **Year 2 estimate.** $5,000,000 - $5,200,000 = ($200,000). The contract will lose money.\n3. **Recognize the entire expected loss.** Cumulative gross profit at the end of Year 2 is ($200,000), whatever the percent complete.\n4. **Back out Year 1.** ($200,000) - $400,000 = ($600,000).\n5. **Check by parts.** Reversal of Year 1's profit, $400,000, plus the total expected loss, $200,000, is a $600,000 gross loss.\n\nThe answer is ($600,000).\n\nOn the exam, once total estimated costs exceed the price, stop multiplying by the percent complete. The cumulative result is the whole loss, and the year's result is that loss minus what earlier years recognized.",
+      "followups": [
+        "What if the loss first appeared in Year 1?",
+        "What if the estimate later fell back to $4,800,000?",
+        "What happens to the result in Year 3 if estimates hold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00518.mcq-explain-choices": 1,
+    "MCQ-BAR-00518.mcq-concept": 1,
+    "MCQ-BAR-00518.mcq-steps": 1
+  }
+}

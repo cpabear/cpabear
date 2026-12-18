@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00424",
+  "hash": "4c19fc59ed0b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00424.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. A loss suspended under §1366(d) is personal to the shareholder, with one exception: a transfer to a spouse, or to a former spouse incident to divorce, carries it to the transferee. Sarah takes the $12,000 loss and can use it to the extent of her own basis.\n\n**$0.** This treats the suspended loss as lost when Jordan transferred the stock, the result on a sale or a gift. A transfer to a former spouse incident to divorce is the exception: the loss is treated as incurred by Bear Co. in the next year with respect to Sarah.\n\n**$6,000.** This splits the suspended loss between Jordan and Sarah, as if each kept half. Jordan transferred all of his shares, so all of the loss goes with them, and Jordan has nothing left to deduct.\n\n**$10,000.** This is the answer. Sarah takes the stock at Jordan's zero basis under §1041, and the $12,000 loss is treated as hers for 2027. Bear Co.'s $10,000 of income raises her basis to $10,000, so she deducts $10,000 of the loss and carries $12,000 - $10,000 = $2,000 to 2028.\n\n**$12,000.** This deducts the whole carried loss. Sarah's basis is only what she has, Jordan's zero carried over plus the year's $10,000 of income, so she can deduct the loss only to that extent.\n\nSarah's material participation is there to keep the passive activity rules out, so the basis limit is the only one that applies.",
+      "followups": [
+        "What if Jordan had sold the shares to Sarah's brother?",
+        "What if Sarah did not materially participate?",
+        "Does Sarah's basis carry over even though she paid nothing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00424.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one exception to the rule that a basis-limited S corporation loss is personal to the shareholder.\n\nNormally a loss suspended under §1366(d) can be used only by the shareholder who incurred it, and only while that shareholder holds stock whose basis can be restored. It does not pass to a buyer, a donee, or an heir, so a sale, gift, or death ends it.\n\nThe exception is a transfer to a spouse, or to a former spouse incident to divorce. Then the loss is treated as incurred by the corporation in the next year with respect to the transferee (§1366(d)(2)(B)). The transferee still needs basis to use it, and under §1041 she takes the stock at the transferor's basis.\n\n| Transfer of all the stock | Basis-limited loss |\n|---|---|\n| Sale to an unrelated buyer | Lost |\n| Gift to a child | Lost |\n| Death | Lost |\n| Transfer to a spouse or former spouse incident to divorce | Moves to the transferee |\n\nFor Sarah, the $12,000 loss is treated as a 2027 loss of hers. Her basis starts at Jordan's zero and rises by her $10,000 share of 2027 income. The loss goes through the schedule after the income, so $10,000 is deductible and $2,000 carries to 2028.\n\nSo Sarah deducts $10,000. See [Suspended Losses in Later Years](/tcp/entity-tax-compliance/how-to-review-basis-schedules#suspended-losses-in-later-years).",
+      "followups": [
+        "Why does a gift to a child lose the loss?",
+        "Why does the loss follow Sarah but not a buyer?",
+        "What if Bear Co. distributed $4,000 to Sarah in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00424.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the transfer.** All of Jordan's shares go to his former wife incident to divorce, so the exception applies.\n2. **Move the loss.** The $12,000 basis-limited loss is treated as incurred by Bear Co. in 2027 with respect to Sarah.\n3. **Set Sarah's beginning basis.** Under §1041 she takes Jordan's basis: $0.\n4. **Add the 2027 increases.** $0 + $10,000 of income = $10,000. No distributions.\n5. **Apply the carried loss.** $10,000 of the $12,000 is allowed.\n6. **Carry the rest.** $12,000 - $10,000 = $2,000 to 2028. Sarah materially participates, so no passive limit applies.\n\nAnswer: $10,000.\n\nOn the exam, a transfer between spouses or incident to divorce is the one way a basis-limited loss survives a change of owner. Watch for \"incident to their divorce\" in the stem.",
+      "followups": [
+        "What if Bear Co.'s 2027 income were $15,000?",
+        "What if the transfer were a gift to Jordan's son?",
+        "What is Sarah's stock basis at the end of 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00424.mcq-explain-choices": 1,
+    "MCQ-TCP-00424.mcq-concept": 1,
+    "MCQ-TCP-00424.mcq-steps": 1
+  }
+}

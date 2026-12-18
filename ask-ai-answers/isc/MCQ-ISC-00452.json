@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00452",
+  "hash": "ae9fa492116b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00452.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is repudiation. The manager could approve a fraudulent payment and later deny it, because the system keeps no record of who approved each payment.\n\n**Information disclosure.** Information disclosure is exposing data to people who should not see it, and it defeats confidentiality. Nothing in this threat exposes data. The problem is proving who acted.\n\n**Repudiation.** This is the answer. Repudiation is denying an action when the system cannot prove otherwise, and it defeats non-repudiation. Without a record tying each approval to the person who made it, the manager can say \"I never approved that,\" and Bear has no evidence to show he did.\n\n**Spoofing.** Spoofing is pretending to be another user or system, and it defeats authentication. The manager acts under his own identity; he does not pose as anyone. He denies his own act afterward.\n\n**Tampering.** Tampering is changing data or code without authorization, and it defeats integrity. The approval is a real action by an authorized manager, not an altered record.\n\nThe fraudulent payment makes this sound like a tampering problem, but the threat the team noted is the missing record: whatever the manager did, he can deny it. The controls are non-repudiation controls, such as audit logs that tie each approval to an authenticated user, or digital signatures.",
+      "followups": [
+        "What controls provide non-repudiation?",
+        "Which STRIDE category defeats authorization?",
+        "How does PASTA differ from STRIDE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00452.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests STRIDE, a threat modeling method that sorts threats into six types, and in particular the repudiation category.\n\nThreat modeling is a structured way to find threats to a system, ideally while it is being designed. STRIDE gives the team six categories to check, and each is the opposite of a security property, which is the easiest way to tell them apart:\n\n| Category | What the threat is | Property it defeats |\n|---|---|---|\n| Spoofing | Pretending to be another user or system | Authentication |\n| Tampering | Changing data or code without authorization | Integrity |\n| Repudiation | Denying an action when the system cannot prove otherwise | Non-repudiation |\n| Information disclosure | Exposing data to people who should not see it | Confidentiality |\n| Denial of service | Making a system unavailable | Availability |\n| Elevation of privilege | Gaining rights that were never granted | Authorization |\n\nRepudiation is about evidence. A system that cannot show who did something lets anyone deny doing it. Non-repudiation controls supply that evidence: audit logs tied to authenticated users, and digital signatures.\n\nBear's team found that a manager could approve a fraudulent payment and later deny it, because the new system keeps no record of who approved each payment. The manager is using his own identity, so it is not spoofing, and his approval is a real action, not an altered record, so it is not tampering. The weakness is the missing proof of who acted, which is repudiation. The fix is to log each approval against the authenticated user who made it. See [Threat Modeling and the Threat Landscape](/isc/security/threats-and-attacks#threat-modeling-and-the-threat-landscape).",
+      "followups": [
+        "What four questions does threat modeling answer?",
+        "How do attack trees model threats?",
+        "Which STRIDE category fits approving under a coworker's credentials?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00452.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Match each STRIDE threat to what the culprit would say:\n\n- **Spoofing:** \"I'm someone else.\"\n- **Tampering:** \"I changed it quietly.\"\n- **Repudiation:** \"It wasn't me.\"\n- **Information disclosure:** \"I saw what I shouldn't have.\"\n- **Denial of service:** \"No one can get in.\"\n- **Elevation of privilege:** \"I can do more than I'm allowed.\"\n\nThe manager's line is \"It wasn't me,\" and without a record of who approved each payment, no one can prove otherwise.\n\nThe trap is spoofing, which also involves doubt about who acted. But a spoofer claims to be someone else at the time; a repudiator acts as himself and denies it later.",
+      "followups": [
+        "What evidence defeats a repudiation threat?",
+        "How do digital signatures support non-repudiation?",
+        "What property does tampering defeat?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00452.mcq-explain-choices": 1,
+    "MCQ-ISC-00452.mcq-concept": 1,
+    "MCQ-ISC-00452.mcq-remember": 1
+  }
+}

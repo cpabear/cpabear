@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00640",
+  "hash": "a26c522a5a40",
+  "answers": [
+    {
+      "id": "MCQ-REG-00640.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,000, all long-term. Net each group, offset the two groups, deduct $3,000, and carry the rest forward with its character. The car stays out of the computation entirely.\n\n**$7,000, all long-term.** This is the answer. Short-term: a $4,000 gain. Long-term: the $5,000 loss plus the $9,000 long-term carryover, a $14,000 loss. Offsetting them leaves a $14,000 - $4,000 = $10,000 net capital loss, long-term in character because the short-term group ended with a gain. Dale deducts $3,000 and carries $10,000 - $3,000 = $7,000 to 2027.\n\n**$7,000, of which $2,000 is short-term.** This gets the total right but treats the 2025 carryover as short-term, the same error as in the chapter's Avery exercise. Short-term would be $4,000 - $9,000 = a $5,000 loss and long-term a $5,000 loss, and the $3,000 deduction would come out of the short-term loss first, leaving $2,000 short-term and $5,000 long-term. A carryover keeps its character, so the $9,000 belongs in the long-term group.\n\n**$10,000, all long-term.** This carries forward the whole net capital loss. Dale first deducts $3,000 of it against ordinary income in 2026, and only the excess carries forward.\n\n**$13,000, all long-term.** This adds the $6,000 car loss to the long-term group: $14,000 + $6,000 - $4,000 - $3,000 = $13,000. Dale drove the car to work and on vacations, so it is personal-use property, and a loss on personal-use property is never deductible. It does not enter the netting at all.",
+      "followups": [
+        "What if Dale had sold the car at a gain?",
+        "How does the long-term carryover enter 2027's netting?",
+        "Why isn't the $4,000 short-term gain taxed separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00640.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the capital loss rules and what survives to the next year.\n\nIn plain English, an individual's capital losses first absorb capital gains, then up to $3,000 of ordinary income a year, and anything left waits for a later year. What waits keeps its label, short-term or long-term, because the next year's netting needs it.\n\nThe rules, in order:\n\n1. **Leave out what is not a deductible loss.** A loss on personal-use property, such as a car used for commuting and vacations, never enters the netting.\n2. **Net within each group.** A carryover joins the group it came from.\n3. **Offset the groups** when one ends with a gain and the other with a loss.\n4. **Deduct up to $3,000** of net capital loss against ordinary income.\n5. **Carry the rest forward with its character.**\n\n| Group | Items | Net |\n|---|---|---:|\n| Short-term | Stock gain | $4,000 |\n| Long-term | Stock loss of $5,000 and 2025 carryover of $9,000 | ($14,000) |\n| Net capital loss | | ($10,000) |\n\nThe short-term gain absorbs $4,000 of the long-term loss, so the $10,000 net loss is all long-term. Dale deducts $3,000 and carries $7,000 to 2027, all long-term. The car's $6,000 loss plays no part.\n\nCharacter matters because of what happens next year: a long-term carryover mislabeled as short-term would be netted against short-term gains taxed at ordinary rates. Messages 2 to 4 of the chapter's Exercise 2 [Solution](/reg/taxation-of-individuals/reviewing-form-1040#solution-1) fix exactly these errors on Avery's return.",
+      "followups": [
+        "What if the short-term group had ended with a loss?",
+        "Where does the long-term carryover go on Schedule D?",
+        "Which loss does the $3,000 deduction use up first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00640.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Drop the car.** Dale drove it to work and on vacations, so it is personal-use property, and its $6,000 loss is not deductible. It stays out of every step below.\n2. **Net the short-term group.** One item: a $4,000 gain.\n3. **Net the long-term group, with the carryover.** The 2025 carryover is long-term and keeps that character: $5,000 + $9,000 = a $14,000 loss.\n4. **Offset the groups.** $14,000 loss - $4,000 gain = a $10,000 net capital loss. The short-term group ended with a gain, so the whole net loss is long-term.\n5. **Deduct the annual limit.** Dale files single, so he deducts $3,000 against ordinary income in 2026.\n6. **Compute the carryover.** $10,000 - $3,000 = $7,000, carried to 2027 as long-term.\n\nThe answer is $7,000, all long-term.\n\nOn the exam, label every carryover short-term or long-term before you start netting. Choices that differ only in character are testing exactly that.",
+      "followups": [
+        "What if the 2025 carryover had been short-term?",
+        "What if Dale's short-term gain were $12,000?",
+        "What document supports the carryover on next year's return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00640.mcq-explain-choices": 1,
+    "MCQ-REG-00640.mcq-concept": 1,
+    "MCQ-REG-00640.mcq-steps": 1
+  }
+}

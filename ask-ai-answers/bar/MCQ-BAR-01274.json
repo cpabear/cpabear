@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01274",
+  "hash": "0e90bc043180",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01274.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $494,000. The high-low method picks the months with the highest and lowest activity, and the fixed cost it gives is a monthly amount, so a year's budget needs twelve months of it.\n\n**$362,000.** The rate and fixed cost are right, but this adds only one month of fixed cost: $12,000 + (70,000 × $5.00) = $362,000. The data are monthly, so $12,000 is the fixed cost per month, and Year 3 has twelve of them, $144,000.\n\n**$455,000.** This treats maintenance as purely variable, at October's average cost of $52,000 ÷ 8,000 = $6.50 an hour, and multiplies by 70,000 hours. The $6.50 includes $1.50 an hour of fixed cost at October's volume ($12,000 ÷ 8,000), which does not grow with hours.\n\n**$494,000.** This is the answer. October (8,000 hours, $52,000) and September (4,000 hours, $32,000) give a rate of $20,000 ÷ 4,000 = $5.00 an hour and fixed cost of $52,000 - $40,000 = $12,000 a month. The year is $144,000 + $350,000.\n\n**$538,000.** This picks November and September because they have the highest and lowest cost. November's $53,000 is the highest cost, but October has more hours. Those months give ($53,000 - $32,000) ÷ (7,000 - 4,000) = $7.00 an hour and fixed cost of $32,000 - $28,000 = $4,000 a month, so (12 × $4,000) + (70,000 × $7.00) = $538,000.\n\nNovember's cost sits well above the pattern the other months follow, which is why the method picks its points by activity rather than cost. High-low uses only two observations, so one unusual month can distort the estimate if it is chosen.",
+      "followups": [
+        "How does regression analysis improve on the high-low method?",
+        "What would Polar budget for a month with 6,500 hours?",
+        "Why must each month stay within the relevant range?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01274.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the high-low method for splitting a mixed cost into fixed and variable parts, and then using the cost formula to budget.\n\nThe idea: a mixed cost has a base that does not move and a part that grows with activity. Compare the busiest and quietest periods, and the change in cost can only come from the variable part, so the change in cost divided by the change in activity is the variable rate. Whatever is left at either point is fixed.\n\nThe rule:\n\nVariable rate = (Cost at high activity - Cost at low activity) ÷ (High activity - Low activity)\n\nFixed cost = Total cost - (Variable rate × Activity), at either point\n\nThe high and low points are chosen by activity, not by cost.\n\nApplied to Polar: the most hours are in October (8,000) and the fewest in September (4,000). The rate is ($52,000 - $32,000) ÷ 4,000 = $5.00 an hour, and fixed cost is $52,000 - $40,000 = $12,000. Because each observation is a month, $12,000 is a monthly fixed cost. The cost formula is $12,000 a month plus $5.00 per machine hour, so Year 3's budget is (12 × $12,000) + (70,000 × $5.00) = $494,000. November has the highest cost but not the most hours, so it is not used.\n\nSee [Separating Mixed Costs: The High-Low Method](/bar/business-analysis-historical/managerial-and-cost-accounting#separating-mixed-costs-the-high-low-method) and its [Worked Example: Bear Co. Utilities](/bar/business-analysis-historical/managerial-and-cost-accounting#worked-example-bear-co-utilities).",
+      "followups": [
+        "What if the cost data are given as averages per hour?",
+        "Why not use the highest and lowest cost months?",
+        "How would this cost formula feed a flexible budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01274.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the high and low points by activity.** Most hours: October, 8,000 hours, $52,000. Fewest: September, 4,000 hours, $32,000.\n2. **Compute the variable rate.** ($52,000 - $32,000) ÷ (8,000 - 4,000) = $20,000 ÷ 4,000 = $5.00 an hour.\n3. **Compute monthly fixed cost.** $52,000 - ($5.00 × 8,000) = $12,000. Check with September: $32,000 - $20,000 = $12,000.\n4. **Annualize the fixed cost.** 12 × $12,000 = $144,000.\n5. **Compute variable cost for the year.** 70,000 × $5.00 = $350,000.\n6. **Add.** $144,000 + $350,000 = $494,000.\n\nThe budget is $494,000. On the exam, note the period each observation covers: if the data are monthly, the fixed cost is monthly too.",
+      "followups": [
+        "What would Polar budget for a 7,500-hour month?",
+        "What if the data were quarterly instead of monthly?",
+        "How would one unusual month distort the estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01274.mcq-explain-choices": 1,
+    "MCQ-BAR-01274.mcq-concept": 1,
+    "MCQ-BAR-01274.mcq-steps": 1
+  }
+}

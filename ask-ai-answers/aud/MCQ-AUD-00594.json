@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00594",
+  "hash": "f228fc303824",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00594.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to obtain evidence on the subsidiary without using the firm's work. A component auditor that is not independent under the ethical requirements that apply to the group audit cannot be used, and a lack of independence cannot be cured by direction, supervision, or review.\n\n**Use the firm's work after reviewing all of its working papers.** More involvement can address less serious concerns about competence, not a lack of independence. Reviewing every working paper does not make the firm independent.\n\n**Use the firm's work and disclose the impairment in the report.** The report does not mention component auditors, and disclosing the problem would not cure it. A component auditor that is not independent cannot be used.\n\n**Make reference to the firm's audit of the subsidiary.** Making reference also requires the other firm to be independent, so a lack of independence rules out both using the firm's work and making reference to its audit.\n\n**Obtain evidence without using the firm's work.** This is the answer. The group auditor obtains the evidence on the Mexican subsidiary another way, with its own team or with a different component auditor that is independent.\n\nThe firm's many years of industry experience go to competence, which is not the problem. They are there to make keeping the firm tempting.",
+      "followups": [
+        "Would a referred-to auditor face the same independence requirement?",
+        "How would a competence concern be handled differently?",
+        "What does the partner check before involving a component auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00594.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the group auditor responds when a component auditor falls short, and why independence is handled differently from competence.\n\nBefore involving a component auditor, the group engagement partner determines whether it understands and will comply with the ethical requirements that apply to the group audit, including independence, and whether it has the competence and capabilities the work calls for. The shortfalls lead to different responses:\n\n| Shortfall | Can more involvement cure it? | Response |\n|---|---|---|\n| Lack of independence | No | Do not use the firm's work or make reference to its audit; obtain the evidence another way |\n| Serious concerns about competence | No | Do not use the firm's work |\n| Less serious concerns about competence | Often | More detailed instructions, more frequent communication, visits, review of more working papers |\n\nThe logic: closer involvement can fill gaps in skill, because the group auditor can guide and check the work. It cannot fill a gap in independence, because the problem is the firm's relationship with the client, which no amount of review changes.\n\nApplied to Panda: the Mexican firm holds a direct financial interest in Panda, which impairs its independence under the ethical requirements that apply to the group audit. Its long industry experience speaks to competence, which is not in doubt. The group auditor cannot use the firm's work or make reference to its audit, so it obtains evidence on the subsidiary another way, with its own team or a different component auditor that is independent. See [When a Component Auditor Falls Short](/aud/audit-evidence-and-procedures/using-the-work-of-others#when-a-component-auditor-falls-short).",
+      "followups": [
+        "What counts as a less serious competence concern?",
+        "Could the group team audit the subsidiary itself?",
+        "Does the report mention that the firm was not used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00594.mcq-explain-choices": 1,
+    "MCQ-AUD-00594.mcq-concept": 1,
+    "MCQ-AUD-00594.mcq-remember": 1
+  }
+}

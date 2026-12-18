@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01224",
+  "hash": "1071d38e074a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01224.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $10,000. A sale to a family member below fair market value is part sale and part gift: the seller never has a loss, and the buyer's basis is the greater of the price or the seller's basis, but no more than the property's value at the transfer when the buyer figures a loss.\n\n**$0; $0.** Kai's side is right, but this gives Quinn a basis equal to the $50,000 she paid. On that basis, her $60,000 sale looks like a $10,000 gain, not a loss. In a part-sale, part-gift transfer, the buyer's basis is the greater of the price or the seller's basis, here $90,000, and for a loss it is limited to the land's $70,000 value at the transfer.\n\n**$0; $10,000.** This is the answer. Kai compares the $50,000 price with his entire $90,000 basis and, because the transfer is partly a gift, has no loss. Quinn's basis for figuring a loss is $70,000, the lesser of her $90,000 basis and the value at the transfer, so her $60,000 sale gives a $10,000 capital loss.\n\n**$0; $30,000.** This measures Quinn's loss from the full $90,000 basis. That basis is the one for figuring a gain. For a loss, the basis cannot exceed the land's $70,000 value at the transfer, so the $20,000 drop in value while Kai owned the land is never deductible by anyone.\n\n**$40,000; $0.** This treats the transfer as an ordinary sale to an unrelated buyer: Kai deducts $90,000 - $50,000, and Quinn takes a $50,000 cost basis, which gives her a gain. Kai sold to his daughter for less than the land was worth, so he has no loss, and even a sale to her at full value would have produced a loss disallowed under §267.\n\n| Quinn's basis | Amount | Result of her $60,000 sale |\n|---|---|---|\n| For figuring a gain | $90,000 | No gain |\n| For figuring a loss | $70,000 | $10,000 loss |",
+      "followups": [
+        "What if Quinn sold the land for $95,000?",
+        "What is the amount of Kai's gift to Quinn?",
+        "How would gift tax paid change Quinn's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01224.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests bargain sales to family members, transfers that are part sale and part gift.\n\nThe idea: when Kai sells land to his daughter for less than it is worth, he is selling part of it and giving away the rest. The rules keep a seller from turning that generosity into a deduction, and keep the buyer from deducting a decline in value that happened before she owned the property.\n\nThe rules:\n\n- **The seller** compares the price with his entire basis. He has a gain only if the price exceeds that basis, and he never has a loss, even when the price is below basis.\n- **The buyer's basis** is the greater of the price paid or the seller's adjusted basis, increased by any gift tax paid on the appreciation.\n- **For figuring a loss,** that basis cannot exceed the property's value at the time of the transfer.\n\nApplied here: the land was worth $70,000 and sold for $50,000, so $20,000 is a gift. Kai's $50,000 price is below his $90,000 basis, so he has no gain and no loss. Quinn's basis is $90,000 for gain but $70,000 for loss. Her $60,000 sale is below $90,000, so there is no gain, and $10,000 below $70,000, so she recognizes a $10,000 capital loss. The $20,000 decline from $90,000 to $70,000 before the transfer is never deducted.\n\nSee [Bargain Sales to Family Members](/tcp/property-transactions/related-party-transactions#bargain-sales-to-family-members).",
+      "followups": [
+        "How does a bargain sale to a charity differ?",
+        "What if Quinn sold the land for $80,000?",
+        "Does the annual exclusion cover Kai's $20,000 gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01224.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the bargain sale.** Value $70,000, price $50,000: part sale and part gift, with a $20,000 gift.\n2. **Kai's result.** The $50,000 price is below his entire $90,000 basis, and a part-gift seller never has a loss. Deductible loss: $0.\n3. **Quinn's basis for gain.** The greater of the $50,000 price or Kai's $90,000 basis: $90,000, with no gift tax to add.\n4. **Quinn's basis for loss.** The $90,000 basis, capped at the $70,000 value at the transfer: $70,000.\n5. **Test for a gain.** $60,000 is below $90,000, so there is no gain.\n6. **Test for a loss.** $60,000 - $70,000 = -$10,000: a $10,000 capital loss.\n\nThe answer is $0; $10,000. On the exam, write down both of the buyer's bases before you look at the sale price.",
+      "followups": [
+        "What if Kai had sold the land at its $70,000 value?",
+        "What if Kai's basis were $40,000 instead?",
+        "What if Quinn sold the land for $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01224.mcq-explain-choices": 1,
+    "MCQ-TCP-01224.mcq-concept": 1,
+    "MCQ-TCP-01224.mcq-steps": 1
+  }
+}

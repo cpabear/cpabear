@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01025",
+  "hash": "dba8fd201993",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01025.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. A component is reported in discontinued operations only in the statements for a period at whose end it has been disposed of or is classified as held for sale. Kodiak's marine division met the criteria on February 5, Year 3, after the balance sheet date, so in the Year 2 statements it is held and used.\n\n**$525,000.** This moves the division's $100,000 of income out of continuing operations: $700,000 × 75%. Classification depends on the facts at December 31, Year 2, not on the board's decision before the statements were issued. The planned sale is disclosed in the notes instead.\n\n**$540,000.** This writes the division down by $80,000 to its fair value less costs to sell of $1,120,000, then taxes the rest: ($800,000 - $80,000) × 75%. Only a component held for sale is measured at the lower of carrying amount or fair value less costs to sell. A held-and-used component keeps its carrying amount, which is recoverable here, and continues to be depreciated.\n\n**$600,000.** This is the answer. Pretax income from continuing operations includes the division: $700,000 + $100,000 = $800,000. After 25% tax of $200,000, income from continuing operations is $600,000.\n\n**$800,000.** This is pretax income from continuing operations. Income from continuing operations is an after-tax subtotal, so the $200,000 of income tax expense must be deducted.\n\nIn the Year 3 statements, the division will be reported in discontinued operations, and its Year 2 results will be reclassified there so both years are on the same basis.",
+      "followups": [
+        "What must Kodiak disclose about the planned sale?",
+        "How will Year 2 look in the Year 3 comparative statements?",
+        "Does the division keep being depreciated in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01025.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests timing: what happens when the held-for-sale criteria are first met after the balance sheet date but before the statements are issued.\n\nThe idea: the balance sheet date fixes the classification. A board decision in February describes conditions that arose after December 31, so it does not change what the Year 2 statements report. It changes what readers are told.\n\nThe rule: a component is reported in discontinued operations only in the statements for a period at whose end it has been disposed of or is classified as held for sale. If the criteria are first met after the balance sheet date but before the statements are issued, the component is still held and used in those statements:\n\n- Its results stay in income from continuing operations.\n- Its assets continue to be depreciated and are not remeasured to fair value less costs to sell.\n- The notes describe the planned disposal: the facts and circumstances that led to it and its expected manner and timing.\n\nApplied to Kodiak: the marine division met the criteria on February 5, Year 3, so at December 31, Year 2, it was held and used. Its $100,000 of pretax income stays in continuing operations: ($700,000 + $100,000) × 75% = $600,000. The $1,120,000 fair value less costs to sell is not used. In the Year 3 statements, Year 2's results will be reclassified to discontinued operations.\n\nSee [Criteria Met After Year-End](/far/financial-statement-presentation/income-statement#criteria-met-after-year-end).",
+      "followups": [
+        "What if the criteria were met on December 20, Year 2?",
+        "What goes in the note about the planned sale?",
+        "Why aren't the division's assets written down in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01025.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the date.** The held-for-sale criteria were met on February 5, Year 3, after December 31, Year 2, so the division is held and used in the Year 2 statements.\n2. **Keep the division in continuing operations.** Pretax income from continuing operations is $700,000 + $100,000 = $800,000.\n3. **Skip the fair value.** A held-and-used component is not remeasured to fair value less costs to sell, so the $1,120,000 is not used.\n4. **Deduct income tax.** $800,000 × 25% = $200,000.\n5. **Compute the subtotal.** $800,000 - $200,000 = $600,000.\n\nIncome from continuing operations is $600,000. On the exam, find the date the criteria were met before anything else: if it is after year-end, nothing moves out of continuing operations.",
+      "followups": [
+        "What would change if the criteria were met in December?",
+        "How will Kodiak present Year 2 in its Year 3 statements?",
+        "What disclosure does the planned sale require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01025.mcq-explain-choices": 1,
+    "MCQ-FAR-01025.mcq-concept": 1,
+    "MCQ-FAR-01025.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01212",
+  "hash": "654210aa51aa",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01212.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Bear may use the loss only to reduce a later gain on the land. A loss on a sale to a related party is disallowed to the seller for good, and the buyer's only benefit is that the loss can reduce its own gain if it later sells the property at a gain.\n\n**Harper deducts it when Bear sells the land.** This is the rule for a sale between two corporations in the same controlled group, where the loss is deferred and the seller deducts it when the property leaves the group. Harper is an individual who owns more than 50% of Bear, so her loss is disallowed, not deferred.\n\n**Harper carries it forward.** A disallowed loss is not a capital loss carryforward. The seller cannot deduct it now, later, or as a carryforward. The fair market price and the sound business reason do not matter: the rule applies even to an arm's-length price with a good business purpose.\n\n**Bear adds it to its basis.** This is how the wash sale rule works: there the disallowed loss is added to the basis of the replacement shares. Under §267, the buyer's basis is simply what it paid.\n\n**Bear may use it only to reduce a later gain.** This is the correct statement. Bear's basis is its cost. If Bear later sells the land at a gain larger than $30,000, Harper's loss reduces that gain by $30,000. If the gain is smaller, it falls to zero and the rest of the loss is gone. If Bear sells at a loss, Harper's loss provides no benefit.\n\n| Rule | What happens to the loss |\n|---|---|\n| §267 related party sale | Disallowed; the buyer may use it to reduce a later gain |\n| Sale within a controlled group | Deferred until the property leaves the group |\n| Wash sale | Added to the basis of the replacement shares |",
+      "followups": [
+        "What if Bear later sells the land at a loss?",
+        "What if Harper owned exactly 50% of Bear?",
+        "Does the rule apply if Harper sells to her sister?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01212.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basic loss disallowance rule of §267(a)(1). The idea: when two related parties trade property, the price can be set to produce a tax loss while the property stays in the family or the controlled company, so the Code denies the seller's loss.\n\nThe rule has three parts:\n\n- **The seller's loss is disallowed.** It cannot be deducted now, later, or as a carryforward, even when the sale is at fair market value and has a good business reason.\n- **The buyer's basis is its cost.** It does not take the seller's basis.\n- **The buyer gets a limited benefit.** If the buyer later sells the property at a gain, the seller's disallowed loss reduces that gain, but it can never create or increase a loss.\n\nOne exception applies between two corporations in the same controlled group: there the loss is deferred, and the seller deducts it when the property leaves the group.\n\nHarper owns 75% of Bear, more than 50%, so she and Bear are related. Her $30,000 loss is disallowed, and because she is an individual, the controlled group exception does not apply. Bear's basis is what it paid, and the $30,000 can only reduce Bear's gain if it later sells the land at a gain.\n\nThe chapter covers this in [The Basic Rule](/tcp/property-transactions/related-party-transactions#the-basic-rule), and the later sale in [Three Possible Outcomes on a Later Sale](/tcp/property-transactions/related-party-transactions#three-possible-outcomes-on-a-later-sale).",
+      "followups": [
+        "Can the disallowed loss reduce Bear's gain on other property?",
+        "How does the controlled group exception work?",
+        "Does the rule apply to stock as well as land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01212.mcq-explain-choices": 1,
+    "MCQ-TCP-01212.mcq-concept": 1
+  }
+}

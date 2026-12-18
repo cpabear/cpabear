@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01216",
+  "hash": "1cad953fc368",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01216.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a risk-based determination of the major programs to test. A single audit stacks three layers of requirements, and major program determination belongs to the top one, the Uniform Guidance.\n\n**A risk-based determination of major programs.** This is the answer. The Uniform Guidance adds the federal program layer: major program determination, compliance testing of each major program, the schedule of expenditures of federal awards, and the schedule of findings and questioned costs. Neither GAAS nor the Yellow Book requires the auditor to choose federal programs to test.\n\n**An opinion on whether the financial statements are fairly presented.** This comes from GAAS, the foundation of every single audit. The Uniform Guidance builds on the financial statement audit, but the opinion itself is a GAAS requirement.\n\n**A report on internal control over financial reporting and on compliance.** This is the GAGAS report. It comes with every Yellow Book financial audit, whether or not the entity needs a single audit, so it is a Government Auditing Standards requirement.\n\n**CPE of 80 hours every two years.** Continuing professional education is part of the competence requirements that Government Auditing Standards add to GAAS, along with ethics and quality management. It is not a Uniform Guidance rule.",
+      "followups": [
+        "Which standards govern the compliance audit of major programs?",
+        "Does every Yellow Book audit include major program testing?",
+        "Who prepares the schedule of findings and questioned costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01216.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where each single audit requirement comes from. A single audit is not one standard. It stacks three sets of requirements that apply at the same time, each built on the one below.\n\n| Layer | What it adds |\n|---|---|\n| GAAS (the AICPA's auditing standards), plus AU-C 935 for the compliance audit | The financial statement audit and its opinion; the requirements for the compliance audit |\n| Government Auditing Standards (the Yellow Book) | Ethics, competence (including CPE), quality management, and the GAGAS reports on internal control and compliance |\n| Uniform Guidance | Major program determination, compliance testing of each major program, the SEFA, and the schedule of findings and questioned costs |\n\nA useful test: would the requirement exist in a Yellow Book audit of an entity that spends no federal awards? The financial statement opinion, the GAGAS report on internal control and compliance, and the CPE requirement all would. Choosing which federal programs to test exists only because the entity spends federal awards, so it belongs to the federal program layer.\n\nSo the risk-based determination of major programs is the requirement that comes from the Uniform Guidance. See [Layers of Standards](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#layers-of-standards).",
+      "followups": [
+        "What does AU-C 935 add to GAAS?",
+        "Is the SEFA a GAAS or Uniform Guidance requirement?",
+        "Which single audit reports carry an opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01216.mcq-explain-choices": 1,
+    "MCQ-AUD-01216.mcq-concept": 1,
+    "MCQ-AUD-01216.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00603",
+  "hash": "780e36a86a17",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00603.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,180. Once the IRS treats $60,000 of the distributions as wages, that amount bears FICA at 7.65% from Polar and 7.65% from Jordan, 15.3% in total: 15.3% × $60,000 = $9,180.\n\n**$0.** This treats S corporation distributions as free of payroll tax however they are labeled. Distributions are free of payroll tax only when the owner-employee takes a reasonable salary first. Jordan took none, so the IRS can treat distributions as wages to the extent of reasonable compensation, and those wages bear FICA.\n\n**$4,590.** This is one share of FICA only: 7.65% × $60,000. The question asks for the employer and employee shares combined, and each pays 7.65%, so the total is twice that.\n\n**$8,478.** This applies the self-employment tax base, 92.35% of net earnings: 15.3% × 92.35% × $60,000 ≈ $8,478. That base is for a sole proprietor's or partner's self-employment income. FICA on wages is figured on the full $60,000.\n\n**$9,180.** This is the answer. The recharacterized $60,000 is below the Social Security wage base, so the full 15.3% applies to all of it: $9,180, plus penalties and interest.\n\nPolar can deduct the $60,000 of wages and its $4,590 share of the tax, which reduces the income that passes through to Jordan. The other $150,000 - $60,000 = $90,000 of distributions remains free of payroll and self-employment tax.",
+      "followups": [
+        "How does the IRS decide what salary is reasonable?",
+        "What if Polar had paid Jordan a $40,000 salary?",
+        "Why don't S corporation distributions bear self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00603.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reasonable compensation rule for S corporation owner-employees and the payroll tax it protects.\n\nIn plain English, an S corporation owner who works in the business has two ways to take money out: a salary, which bears FICA, and distributions of the pass-through income, which bear neither payroll tax nor self-employment tax. That gap is the S corporation's main payroll tax advantage over a partnership or sole proprietorship. It is also a temptation: an owner who takes no salary and only distributions would pay no payroll tax at all. So the owner must be paid a reasonable salary before taking distributions, and if the salary is too low, the IRS treats enough of the distributions as wages to make up the difference.\n\nThe rule and the tax:\n\n| Item | Jordan's 2026 |\n|---|---:|\n| Distributions | $150,000 |\n| Reasonable compensation, treated as wages | 60,000 |\n| Employer FICA, 7.65% | 4,590 |\n| Employee FICA, 7.65% | 4,590 |\n| Total FICA, 15.3% | $9,180 |\n\nThe $60,000 is below the Social Security wage base, so the full rate applies. The IRS will add penalties and interest. Polar deducts the $60,000 and its share of the tax, reducing the income that passes through. The remaining $90,000 stays a distribution, free of payroll tax.\n\nThe lesson is to pay a salary in line with what comparable businesses would pay for the work, and take the rest as distributions. See [Reasonable Compensation](/tcp/entity-tax-planning/tax-planning-for-s-corporations#reasonable-compensation).",
+      "followups": [
+        "Does a higher salary affect Jordan's QBI deduction?",
+        "What if Jordan were a partner instead?",
+        "Why is a reasonable salary required before distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00603.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount treated as wages.** The IRS treats $60,000 of the $150,000 of distributions as reasonable compensation.\n2. **Check the wage base.** $60,000 is below the Social Security wage base, so the full FICA rate applies to all of it.\n3. **Compute the employer share.** 7.65% × $60,000 = $4,590.\n4. **Compute the employee share.** 7.65% × $60,000 = $4,590.\n5. **Add the two.** $4,590 + $4,590 = $9,180, or 15.3% × $60,000.\n\nAnswer: $9,180.\n\nRead whether the question asks for one share or both. \"Combined\" means 15.3%, and wages never use the 92.35% self-employment base.",
+      "followups": [
+        "What if the IRS found $90,000 reasonable?",
+        "What if Polar had paid the $60,000 as salary?",
+        "How do the new wages change Polar's pass-through income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00603.mcq-explain-choices": 1,
+    "MCQ-TCP-00603.mcq-concept": 1,
+    "MCQ-TCP-00603.mcq-steps": 1
+  }
+}

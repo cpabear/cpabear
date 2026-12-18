@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00745",
+  "hash": "8ed672721093",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00745.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Not at all, until Bruin distributes or promises it.\" Panda explicitly gave Bruin variance power, so the gift is Bruin's contribution, and Polar has nothing to recognize until Bruin gives it the money or promises it unconditionally.\n\n**As a receivable and contribution revenue.** This is how a specified beneficiary reports a gift held for it when the recipient has no variance power and the two are not financially interrelated. A beneficiary recognizes its right to assets held by a recipient only if the donor did not grant the recipient variance power. Panda did.\n\n**As an increase in its interest in Bruin's net assets.** That method applies when the recipient and the beneficiary are financially interrelated. Bruin and Polar are not.\n\n**As a conditional promise to give, in the notes only.** Nothing has been promised to Polar. With variance power, the gift is Bruin's to direct, and Bruin has made no promise to Polar, conditional or otherwise.\n\n**Not at all, until Bruin distributes or promises it.** This is the answer. Variance power is the unilateral power, explicitly granted by the donor, to redirect a gift to a beneficiary other than the one named. When the recipient has it, the recipient reports contribution revenue, and the named beneficiary has no right to the assets. Polar records nothing for the year.",
+      "followups": [
+        "What does Bruin record for the $250,000?",
+        "What if Panda had not granted variance power?",
+        "What does variance power look like in a gift agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00745.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests variance power and its effect on the beneficiary a donor names.\n\nThe idea: when a donor gives money to a foundation and names a beneficiary, someone has to own the gift. If the donor explicitly lets the foundation send the money elsewhere on its own say-so, the foundation controls it. The named beneficiary has only a hope, not a right.\n\nThe rule: **variance power** is the unilateral power, explicitly granted by the donor to the recipient, to redirect the assets to a beneficiary other than the one specified. When the recipient has it:\n\n- The **recipient** reports contribution revenue. The gift is its own.\n- The **specified beneficiary** recognizes nothing until the recipient distributes the assets or unconditionally promises them.\n\nWithout variance power, the beneficiary does recognize its right to the assets: as an interest in the recipient's net assets if the two are financially interrelated, or as a receivable and contribution revenue if they are not.\n\n| Recipient's position | Specified beneficiary reports |\n|---|---|\n| Has variance power, not interrelated | Nothing yet |\n| No variance power, financially interrelated | Interest in the recipient's net assets |\n| No variance power, not interrelated | Receivable and contribution revenue |\n\nPanda's agreement explicitly gives Bruin the power to redirect the gift, Bruin and Polar are not interrelated, and Bruin has neither distributed nor promised anything. Polar records nothing. See [Transfers Through Intermediaries](/far/specialized-reporting/not-for-profit-accounting#transfers-through-intermediaries).",
+      "followups": [
+        "How is variance power different from a donor's right to redirect?",
+        "What happens when Bruin promises the money to Polar?",
+        "What makes a recipient and beneficiary interrelated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00745.mcq-explain-choices": 1,
+    "MCQ-FAR-00745.mcq-concept": 1,
+    "MCQ-FAR-00745.mcq-remember": 1
+  }
+}

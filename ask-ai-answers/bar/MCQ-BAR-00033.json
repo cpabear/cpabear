@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00033",
+  "hash": "2b8cf54b72a7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00033.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $630,000. Adjusted net income removes the nonrecurring items at their after-tax amounts: the gain comes out and the impairment goes back in.\n\n**$570,000.** This reverses the direction of both adjustments: $600,000 + $60,000 - $90,000 = $570,000. The gain raised net income, so removing it means subtracting it. The impairment lowered net income, so removing it means adding it back.\n\n**$630,000.** This is the answer. The gain raised net income by $80,000 × (1 - 25%) = $60,000, and the impairment lowered it by $120,000 × 75% = $90,000. Adjusted net income is $600,000 - $60,000 + $90,000 = $630,000.\n\n**$640,000.** This makes the adjustments at their pretax amounts: $600,000 - $80,000 + $120,000 = $640,000. Net income is an after-tax figure, so each item affected it only by its amount net of the 25% tax. Adjusting by the pretax amounts removes more than the items ever added or took away.\n\n**$667,500.** This also adds back stock-based compensation, net of tax: $50,000 × 75% = $37,500, and $630,000 + $37,500 = $667,500. Panda incurs that expense every year, so it is not nonrecurring under Panda's own definition. It is also a real cost of paying employees.\n\nThe stock-based compensation tests whether Panda's own definition is applied as written. It is a common adjustment in adjusted EBITDA, but Panda's measure excludes only nonrecurring gains and losses.",
+      "followups": [
+        "Would core earnings for Panda be computed differently?",
+        "Why is the tax effect 75% of each item?",
+        "When would stock-based compensation be a fair adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00033.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests adjusted net income: net income with nonrecurring items removed, so the result shows sustainable earning power but is still a bottom-line, after-tax figure.\n\nThe key point is that net income already reflects each item after tax. A pretax gain of $80,000 with a 25% tax rate added only $60,000 to net income, because it also raised income tax expense by $20,000. So to undo an item, remove its after-tax effect: pretax amount × (1 - tax rate). The direction follows what the item did:\n\n| Item | Pretax | After tax (× 75%) | Adjustment |\n|---|---:|---:|---|\n| Gain on sale of warehouse | $80,000 | $60,000 | Subtract |\n| Impairment on closed plant | $120,000 | $90,000 | Add back |\n| Stock-based compensation | $50,000 | $37,500 | None: recurs every year |\n\nApplying the adjustments: $600,000 - $60,000 + $90,000 = $630,000.\n\nStock-based compensation stays in because Panda's definition removes only nonrecurring items, and this expense recurs every year. The chapter makes the same point about adjusted EBITDA: an analyst should ask whether each excluded item is truly unusual or an ongoing cost relabeled as a one-time event. That is why the answer is $630,000. See [Core Earnings and Adjusted Net Income](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#core-earnings-and-adjusted-net-income).",
+      "followups": [
+        "How do core earnings differ from adjusted net income?",
+        "What if the tax rate were 21% instead?",
+        "Could Panda present this measure in its financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00033.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the after-tax rate.** With a 25% tax rate, each item affects net income by 1 - 25% = 75% of its pretax amount.\n2. **Remove the gain.** $80,000 × 75% = $60,000. The gain increased net income, so subtract it.\n3. **Add back the impairment.** $120,000 × 75% = $90,000. The impairment reduced net income, so add it back.\n4. **Test the stock-based compensation.** Panda incurs it every year, so it is not nonrecurring. Leave it in.\n5. **Compute adjusted net income.** $600,000 - $60,000 + $90,000 = $630,000.\n\nThe answer is $630,000.\n\nOn the exam, check the starting figure. If it is after tax, every adjustment must be after tax too. A quick way to check the direction: a gain makes the adjusted figure lower, and a loss or charge makes it higher.",
+      "followups": [
+        "Why must the gain come out along with the charge?",
+        "Is an impairment charge always treated as nonrecurring?",
+        "How would these items change adjusted EBITDA instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00033.mcq-explain-choices": 1,
+    "MCQ-BAR-00033.mcq-concept": 1,
+    "MCQ-BAR-00033.mcq-steps": 1
+  }
+}

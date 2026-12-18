@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01751",
+  "hash": "2dbcbd902c30",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01751.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"It is not a primary government, because it is not fiscally independent.\" A special-purpose government is a primary government only if it meets all three criteria: a separately elected governing body, legal separation, and fiscal independence.\n\n**Primary government, because its board is elected.** An elected board satisfies only the first criterion. The district is also legally separate, but it fails the third: it cannot levy its property tax without the Grizzly County commission's approval. Failing any one criterion is enough to rule it out.\n\n**Primary government, because the county has no financial ties.** This confuses fiscal independence with the absence of a financial benefit or burden. Fiscal independence is a question of powers: can the district adopt its budget, levy taxes or set rates, and issue debt without another government's approval? It controls its budget and its bonds, but not its levy, so it is not fiscally independent, whatever its financial ties.\n\n**Not a primary government, because not fiscally independent.** This is the answer. The district meets the election and legal separation criteria, but needing the county's approval for its tax levy means it fails the fiscal independence test.\n\n**Component unit of the county, because the county approves its levy.** The county's approval makes the district fiscally dependent on it, but fiscal dependency makes an organization a component unit only together with a financial benefit or burden relationship. The county has no right to the district's resources and is not obligated for its debt or deficits, so the second half of the test is missing.\n\nThe 12,000 students are a distractor: size plays no part in either test.",
+      "followups": [
+        "What if Grizzly County had to fund the district's deficits?",
+        "What does legally separate mean for a school district?",
+        "Would an appointed board also fail the primary government test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01751.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes a government a **primary government**, the government at the center of a financial reporting entity. The idea: a primary government stands on its own. Its citizens elect its leaders, it exists as a separate legal body, and it controls its own finances without asking another government's permission.\n\nThe rule: a special-purpose government, such as a school district, is a primary government only if it meets all three criteria:\n\n1. **Separately elected governing body**, elected by the citizens in a general, popular election.\n2. **Legally separate**, with corporate powers such as the right to sue and be sued in its own name.\n3. **Fiscally independent**, able to adopt its budget, levy taxes or set rates, and issue debt without another government's approval.\n\nApplied here: the district's voters elect its board, and it can sue and be sued in its own name, so the first two criteria are met. It adopts its budget and issues bonds on its own, but its property tax levy needs the Grizzly County commission's approval. Fiscal independence requires all three powers, so the district fails the third criterion and is not a primary government.\n\nWhether the district is a component unit of the county is a separate question. Fiscal dependency leads to component unit status only together with a financial benefit or burden relationship, and the county has neither a right to the district's resources nor an obligation for its debt or deficits.\n\nThe chapter sets out the three criteria in [The Primary Government](/bar/governmental-financial-statements/financial-reporting-entity#the-primary-government).",
+      "followups": [
+        "How does fiscal dependency lead to component unit status?",
+        "What powers make an organization legally separate?",
+        "Can a primary government have its own component units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01751.mcq-explain-choices": 1,
+    "MCQ-BAR-01751.mcq-concept": 1
+  }
+}

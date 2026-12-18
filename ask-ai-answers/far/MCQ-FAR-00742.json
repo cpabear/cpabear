@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00742",
+  "hash": "f7db23eba9da",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00742.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000: endowment pledge collections ($300,000), the building gift ($150,000), and the loan proceeds ($250,000), less the loan repayment ($100,000).\n\n**$450,000.** This leaves out the $150,000 building gift: $600,000 - $150,000. A donor's restriction to acquiring or building long-lived assets makes a cash gift a financing inflow, like a gift to an endowment.\n\n**$480,000.** This subtracts the $120,000 equipment purchase: $600,000 - $120,000. Buying equipment is an investing activity, even when a restricted gift pays for it.\n\n**$600,000.** This is the answer. $300,000 + $150,000 + $250,000 - $100,000 = $600,000. Cash contributions that donors restrict to endowment or long-lived assets are financing inflows, borrowing is a financing inflow, and repaying principal is a financing outflow.\n\n**$800,000.** This adds the $200,000 of new pledges: $600,000 + $200,000. They are recognized as contribution revenue and receivables, but no cash has come in, so nothing goes in the statement of cash flows yet. They will be financing inflows when collected.",
+      "followups": [
+        "Where does the equipment purchase appear in the statement?",
+        "How are endowment pledges treated in the indirect method?",
+        "What if the building gift were board-designated instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00742.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests financing activities for an NFP. They include the usual business items plus one NFP addition.\n\n| Financing item | Direction |\n|---|---|\n| Proceeds from borrowing | Inflow |\n| Repayment of principal | Outflow |\n| Cash contributions donors restrict to endowment | Inflow |\n| Cash contributions donors restrict to acquiring long-lived assets | Inflow |\n\nThe NFP addition reflects how an NFP builds its long-term base. A business raises long-term capital by borrowing or selling stock. An NFP raises much of it through gifts that donors lock into an endowment or into buildings and equipment, so those gifts are financing inflows too.\n\nTwo limits keep the line clean. First, only cash counts. A pledge is recorded as a receivable and revenue when made, but it reaches the statement of cash flows only when collected, which is why Polar's $300,000 of collections counts and its $200,000 of new pledges does not. Second, spending the money is a separate activity. Buying equipment is investing, even when restricted gifts pay for it.\n\nFor Polar: $300,000 + $150,000 + $250,000 - $100,000 = $600,000 of net cash provided by financing activities. The $120,000 for laboratory equipment is an investing outflow. See [Statement of Cash Flows](/far/specialized-reporting/not-for-profit-accounting#statement-of-cash-flows).",
+      "followups": [
+        "Is a gift restricted to a program operating or financing?",
+        "Where will the $200,000 appear once collected?",
+        "Why are long-term restricted gifts financing, not investing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00742.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Drop the noncash item.** The $200,000 of new pledges has not been collected, so it is not a cash flow.\n2. **Classify each cash item.**\n   - Cash collected on endowment pledges, $300,000: restricted by donors to endowment, a financing inflow.\n   - Cash gift for a building addition, $150,000: restricted by the donor to a long-lived asset, a financing inflow.\n   - Bank loan proceeds, $250,000: a financing inflow.\n   - Repayment of loan principal, $100,000: a financing outflow.\n   - Laboratory equipment, $120,000: an investing outflow.\n3. **Net the financing items.** $300,000 + $150,000 + $250,000 - $100,000 = $600,000.\n\nNet cash provided by financing activities is $600,000.\n\nOn the exam, follow the cash. A restricted gift is financing when it is collected; spending it on the asset is investing.",
+      "followups": [
+        "What is Polar's net cash used in investing activities?",
+        "What if $50,000 of the endowment pledges were uncollectible?",
+        "How would the building gift show in the indirect method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00742.mcq-explain-choices": 1,
+    "MCQ-FAR-00742.mcq-concept": 1,
+    "MCQ-FAR-00742.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00635",
+  "hash": "20ba4d42a81b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00635.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $150,000. Grizzly is a manufacturer, so capital is a material income-producing factor, and every payment for Alex's share of its property, goodwill included, is a §736(b) distribution.\n\n**$0; $150,000.** This is the answer. All $300,000 is a §736(b) payment for Alex's share of partnership property: $180,000 for the land and cash and $120,000 for goodwill. It is treated as a distribution, so Alex first recovers his $150,000 outside basis, and the excess, $300,000 - $150,000 = $150,000, is capital gain. Grizzly has no receivables, inventory, or other hot assets, so none of it is ordinary.\n\n**$0; $300,000.** This treats the whole payment as gain. A §736(b) payment is a distribution, and a distribution is tax-free until it exceeds outside basis. Alex recovers his $150,000 basis first.\n\n**$120,000; $30,000.** This treats the goodwill payment as a §736(a) payment, ordinary income, and leaves $180,000 - $150,000 = $30,000 of capital gain. That treatment applies only when capital is not a material income-producing factor and the retiring partner is a general partner. Grizzly is a manufacturer, so it does not apply.\n\n**$300,000; $0.** This treats the whole buyout as a guaranteed payment. Payments for a partner's share of partnership property are §736(b) distributions, not ordinary income.\n\nThe fact that the agreement does not provide for a goodwill payment is there to distract. It would matter only in a service partnership. In a partnership where capital is material, goodwill payments are §736(b) whether or not the agreement mentions them.",
+      "followups": [
+        "What if Grizzly were a service partnership?",
+        "Does Grizzly get a deduction for any of the payments?",
+        "Would it matter if Alex were a limited partner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00635.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a retiring partner's payment for **goodwill** is §736(a) ordinary income and when it is a §736(b) distribution.\n\nIn plain English, §736 splits a buyout into payments for the partner's share of partnership property, §736(b), and everything else, §736(a). Goodwill and receivables are the gray area. In a service business, where the value comes from the partners' work rather than its capital, payments for goodwill look more like a share of future earnings, so the Code lets them be treated that way. In a capital-intensive business, they are simply payments for property.\n\n| Partnership | Unrealized receivables | Goodwill |\n|---|---|---|\n| Capital is **not** a material income-producing factor, **and** the partner is a general partner | §736(a) | §736(a), unless the agreement provides for a payment for it |\n| Any other partnership | §736(b) | §736(b) |\n\n| Category | Treatment |\n|---|---|\n| §736(b) | A distribution: capital gain or loss to the partner, no deduction for the partnership |\n| §736(a) | A guaranteed payment or distributive share: ordinary income to the partner, reducing the remaining partners' income |\n\nGrizzly is a manufacturer, so it falls in the second row, and the goodwill payment is §736(b) whether or not the agreement mentions it. All $300,000 is a distribution: Alex recovers his $150,000 basis and reports $150,000 of capital gain. Grizzly gets no deduction for any of it. See [Payments to a Retiring or Deceased Partner (§736)](/tcp/entity-tax-planning/tax-planning-for-partnerships#payments-to-a-retiring-or-deceased-partner-736).",
+      "followups": [
+        "Why do continuing partners prefer §736(a) payments?",
+        "How would Alex's result differ if he sold to an outsider?",
+        "How are receivables payments treated in a manufacturer's buyout?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00635.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the partnership.** A manufacturer: capital is a material income-producing factor.\n2. **Sort the payments.** In such a partnership, payments for goodwill are §736(b), like the $180,000 for land and cash. All $300,000 is §736(b).\n3. **Look for ordinary income.** Grizzly has no receivables or inventory, so no part of the gain is ordinary: $0.\n4. **Compute the gain.** $300,000 - $150,000 outside basis = $150,000, capital gain.\n5. **Answer in the order asked.** Ordinary income, then capital gain: $0; $150,000.\n\nAnswer: $0; $150,000.\n\nOn a retirement question, classify the partnership before you read the goodwill facts. If capital is material, the agreement's wording about goodwill does not change anything.",
+      "followups": [
+        "What if Alex's outside basis had been $320,000?",
+        "What if the goodwill payment were $200,000?",
+        "Do the same rules apply to a deceased partner's successor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00635.mcq-explain-choices": 1,
+    "MCQ-TCP-00635.mcq-concept": 1,
+    "MCQ-TCP-00635.mcq-steps": 1
+  }
+}

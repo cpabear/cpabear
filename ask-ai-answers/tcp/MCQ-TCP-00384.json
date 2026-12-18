@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00384",
+  "hash": "631d4e4ca70a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00384.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,000. A guaranteed payment is included in the partner's income for the partner's tax year in which the partnership's tax year ends, so Dana's 2026 return picks up all 12 payments for Kodiak's year ending September 30, 2026.\n\n**$36,000.** This counts only the 9 months of Kodiak's year that fall in calendar 2026, January through September: 9 × $4,000 = $36,000. Inclusion does not follow the calendar. All of the payments for Kodiak's year are included in the partner's year in which that year ends, including the three paid in October through December 2025.\n\n**$48,000.** This is the answer. Kodiak's year ending September 30, 2026, ends within Dana's calendar 2026, so she includes the payments for that whole year: 12 × $4,000 = $48,000.\n\n**$54,000.** This counts what Dana received during calendar 2026: 9 × $4,000 + 3 × $6,000 = $36,000 + $18,000 = $54,000. A guaranteed payment is included according to the partnership's year, not when the cash arrives.\n\n**$66,000.** This includes the $48,000 for Kodiak's year ending in 2026 and adds the $18,000 paid for October through December 2026. Those three payments belong to Kodiak's year ending September 30, 2027, so Dana includes them on her 2027 return.\n\nThe fact that Kodiak pays each month's amount in that month is there to distract. When the cash is paid does not decide the year of inclusion.",
+      "followups": [
+        "Is a guaranteed payment deductible by Kodiak?",
+        "Does Dana's distributive share follow the same timing rule?",
+        "What is Dana's guaranteed payment income for 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00384.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a partner reports a guaranteed payment.\n\nA guaranteed payment is ordinary income to the partner, deductible by the partnership, and fixed without regard to the partnership's income. Its timing does not follow the partner's own method of accounting. Like the partner's distributive share, it goes into the partner's income for the **partner's tax year in which the partnership's tax year ends**. When the partnership's year differs from the partner's, payments made in one calendar year can land on the next year's return, and vice versa.\n\n| Payments | Kodiak's year | Ends in Dana's | Amount |\n|---|---|---|---:|\n| October 2025 through September 2026, 12 × $4,000 | Ending September 30, 2026 | 2026 | $48,000 |\n| October through December 2026, 3 × $6,000 | Ending September 30, 2027 | 2027 | $18,000 |\n\nDana's 2026 return includes $48,000. The three $4,000 payments she received in late 2025 are part of it, because they belong to Kodiak's year ending in 2026, and the $18,000 she received in late 2026 waits for her 2027 return.\n\nThis differs from a §707(a) payment, which a partner reports under her own method, as a nonpartner would. See [Services Performed by a Partner](/tcp/entity-tax-compliance/partnerships#services-performed-by-a-partner).",
+      "followups": [
+        "How would a §707(a) payment to Dana be timed?",
+        "Why can a fiscal year defer a partner's income?",
+        "Is the $48,000 subject to self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00384.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify Kodiak's year that ends in Dana's 2026.** Kodiak's year ending September 30, 2026, which runs from October 1, 2025.\n2. **Find the payments for that year.** $4,000 a month for 12 months, October 2025 through September 2026.\n3. **Compute the inclusion.** 12 × $4,000 = $48,000.\n4. **Set aside the later payments.** October through December 2026, 3 × $6,000 = $18,000, belong to Kodiak's year ending September 30, 2027, and go in Dana's 2027 income.\n5. **Ignore the payment dates.** Kodiak paid each month in that month, but inclusion follows Kodiak's year, not the cash.\n\nAnswer: $48,000.\n\nOn a fiscal-year partnership question, draw the partnership's year as a bar under the calendar. Everything in the bar goes on the return for the year where the bar ends.",
+      "followups": [
+        "How would the answer change with a calendar-year Kodiak?",
+        "What if the raise to $6,000 began July 1, 2026?",
+        "What if Kodiak paid September's amount in October?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00384.mcq-explain-choices": 1,
+    "MCQ-TCP-00384.mcq-concept": 1,
+    "MCQ-TCP-00384.mcq-steps": 1
+  }
+}

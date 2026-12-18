@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00190",
+  "hash": "9686c8068685",
+  "answers": [
+    {
+      "id": "MCQ-REG-00190.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Grizzly violated the anti-bribery provisions only, because it is not an issuer. The FCPA's two parts reach different companies: the anti-bribery provisions cover every U.S. business, but the accounting provisions cover only issuers.\n\n**Grizzly violated the anti-bribery provisions only, because it is not an issuer.** This is the answer. Paying $75,000 to a ministry official to win a government contract is a payment to obtain business, not a facilitating payment, so Grizzly violated the anti-bribery provisions. The books and records and internal control provisions apply only to companies with securities registered with the SEC, and Grizzly has none.\n\n**Grizzly violated both the anti-bribery provisions and the accounting provisions.** Recording a bribe as a consulting fee would violate the books and records provisions for an issuer. Grizzly is privately held, so those provisions do not reach it.\n\n**Grizzly violated neither provision, because the FCPA applies only to issuers.** This extends the issuer limit to the whole statute. Only the accounting provisions are limited to issuers. The anti-bribery provisions also cover privately held U.S. companies and their officers, employees, and agents.\n\n**Grizzly violated the accounting provisions only, by recording the payment falsely.** This has the two parts backward. The accounting provisions do not apply to a company that is not an issuer, and the payment itself is a bribe under the anti-bribery provisions.\n\nThe false \"consulting fee\" entry is not harmless for Grizzly. It does not violate the FCPA, but it may break other laws.",
+      "followups": [
+        "Does the FCPA reach Grizzly's employees personally?",
+        "Would the bribe be legal if paid through a consultant?",
+        "What penalties could Grizzly's officers face?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00190.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the FCPA's two parts and which companies each one reaches.\n\nThe FCPA has an anti-bribery part and an accounting part, and they have different scopes:\n\n| Part | What it requires | Who it covers |\n|---|---|---|\n| Anti-bribery provisions | No corrupt payment, offer, or promise of anything of value to a foreign official, party, or candidate to obtain or keep business | U.S. companies, public or private, their officers, employees, and agents, and anyone acting in the United States |\n| Accounting provisions | Books and records that accurately and fairly reflect transactions in reasonable detail, and a system of internal accounting controls | Issuers only: companies with securities registered with the SEC, whether or not they do business abroad |\n\nSo a privately held company is subject only to the anti-bribery provisions, and an issuer is subject to both.\n\nGrizzly paid $75,000 to a transport ministry official to win a contract. That is a bribe, not a facilitating payment, since it seeks business rather than speeding up a routine action, so Grizzly violated the anti-bribery provisions. But Grizzly is privately held with no securities registered with the SEC, so the accounting provisions do not apply, and recording the bribe as a consulting fee does not violate the FCPA, though it may break other laws. See [Accounting Provisions](/reg/business-law/government-regulation-of-business#accounting-provisions).",
+      "followups": [
+        "Do the accounting provisions apply to issuers without foreign operations?",
+        "What do the internal accounting controls have to provide?",
+        "Has the 2025 enforcement shift changed what the FCPA prohibits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00190.mcq-explain-choices": 1,
+    "MCQ-REG-00190.mcq-concept": 1,
+    "MCQ-REG-00190.mcq-remember": 1
+  }
+}

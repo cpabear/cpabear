@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00667",
+  "hash": "f7c83cd85de2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00667.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the correction of transactions as necessary. Item 2 of AT-C 320.15 follows each class of transactions through its whole life, including how errors are corrected, and Bear Co.'s draft describes only the clean path.\n\n**The correction of transactions as necessary.** This is the answer. Item 2 asks how transactions are initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports prepared for user entities. \"Corrected as necessary\" means the description explains what happens when an upload fails an edit check: how the application rejects or suspends it, who investigates it, and how the corrected hours are resubmitted. Those are the procedures that keep errors out of employers' payroll records, and the draft skips them.\n\n**The classes of transactions the payroll service processes.** The draft already names the payroll transactions and follows them from upload to the registers. What it lacks is not the class of transactions but what happens when one of them goes wrong.\n\n**The capture of events other than transactions.** Item 4 covers amounts the system generates with no transaction from the user entity behind them, such as interest that accrues each day. A rejected upload is part of processing a transaction the employer started, so it falls under item 2, not item 4.\n\n**The process used to prepare reports for user entities.** The draft explains how payroll registers are prepared and posted to the portal, which is the item 5 process. That element is covered.\n\nThe 3% failure rate shows why the gap matters: rejected uploads happen every pay period, not once in a while. The number of employers does not change the answer.",
+      "followups": [
+        "What should the description say about a rejected upload?",
+        "Why do user auditors care most about error handling?",
+        "Would a suspense account fall under item 2 or item 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00667.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests an element of the SOC 1® criteria that drafts often read past: how transactions are corrected when something goes wrong.\n\nThe idea: a description that traces only the clean path, where every input is valid and every step works, leaves out the procedures that matter most to user auditors. Errors are where misstatements begin. A user auditor relying on Bear Co.'s report needs to know that a bad upload is caught, investigated, and fixed before it reaches an employer's payroll records.\n\nThe rule: item 2 of AT-C 320.15 asks the description to present the procedures by which services are provided, including how transactions are initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports prepared for user entities. \"Corrected as necessary\" covers:\n\n- how the system rejects or suspends an input that fails an edit check,\n- who investigates it, and\n- how the corrected item is resubmitted.\n\nThe chapter's Kodiak Corp. example shows the same thing for a loan servicer: a payment that cannot be matched to a loan is held in a suspense account until it is identified and applied, and the description explains that.\n\nBear Co.'s draft covers uploads, calculation, and the registers, but says nothing about the 3% of uploads that fail edit checks each pay period. That is the \"corrected as necessary\" part of item 2, so the draft fails to address the correction of transactions. See [Transactions, Errors, and Other Events](/isc/soc-engagements/the-system-description#transactions-errors-and-other-events).",
+      "followups": [
+        "What does item 4 cover that item 2 does not?",
+        "Is a description with this gap fairly presented?",
+        "What other elements must the SOC 1® criteria include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00667.mcq-explain-choices": 1,
+    "MCQ-ISC-00667.mcq-concept": 1,
+    "MCQ-ISC-00667.mcq-remember": 1
+  }
+}

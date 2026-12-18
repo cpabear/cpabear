@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01037",
+  "hash": "97f4f689f56e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01037.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5; 24,000. Lockout counts failures on one account, so it stops an attack that hammers one account and misses an attack spread thinly across many.\n\n**5; 3,000.** Attacker 1's count is right, but this counts only one guess per account for Attacker 2, as if the attack ended after its first round. Attacker 2 runs eight rounds, one password each.\n\n**5; 15,000.** This applies the five-failure limit to every one of Attacker 2's accounts: 5 × 3,000 = 15,000. But lockout needs five failures within 30 minutes. Attacker 2 puts one failure on each account per round, with an hour between rounds, so no account ever has more than one failure in any 30-minute window, and none locks.\n\n**5; 24,000.** This is the answer. Attacker 1 is a dictionary attack against one account, and the account locks after the fifth failure, so the attack ends at 5 guesses. Attacker 2 is password spraying and never trips the lockout, so it makes 8 × 3,000 = 24,000 guesses.\n\n**400; 24,000.** Attacker 2's count is right, but this ignores the lockout for Attacker 1. The controller's account locks after five failures within 30 minutes and stays locked until the help desk unlocks it, long before the list of 400 runs out.\n\n| Attacker | Pattern | Guesses |\n|---|---|---|\n| Attacker 1 | 400 passwords against one account | 5, then locked |\n| Attacker 2 | 8 passwords against 3,000 accounts, an hour apart | 24,000, nothing locked |\n\nThe 10-character minimum does not change either count. It matters only for which passwords on the attackers' lists could succeed.",
+      "followups": [
+        "Why doesn't lockout help against an offline attack?",
+        "How does credential stuffing differ from password spraying?",
+        "What signs in the logs point to password spraying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01037.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why account lockout stops some password attacks and not others.\n\nThe idea: lockout is a counter on each account. After a set number of failures in a set time, the account stops accepting sign-ins. That is a strong defense against an attacker who makes many guesses at one account, and no defense at all against an attacker who makes only a few guesses at each of many accounts.\n\nThe rule: in a brute force or dictionary attack against a live sign-in page, the attacker makes many guesses at one account, so lockout after a few failures stops it. Password spraying is built to get around lockout: one common password against many accounts, then a wait before the next. Each account sees only one or two failures, below the threshold, and in a large organization a few users will have picked the password being tried. The defenses work across accounts: multi-factor authentication, screening new passwords against lists of common and breached passwords, and monitoring for failures spread across many accounts from the same source.\n\nApplied to Kodiak: Attacker 1 runs a dictionary attack at the controller's account and is stopped after 5 guesses. Attacker 2 sprays 8 passwords across 3,000 accounts an hour apart, makes 24,000 guesses, and locks nothing. The chapter's Grizzly example works the same way: 5 guesses against one account, and 20,000 spread across 2,000 accounts.\n\nSee [Password Attacks](/isc/security/threats-and-attacks#password-attacks).",
+      "followups": [
+        "Why don't complexity rules stop password spraying?",
+        "What is an offline password attack?",
+        "How does screening against breached passwords help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01037.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the lockout rule.** Five failures on one account within 30 minutes lock it, and it stays locked until the help desk unlocks it.\n2. **Work Attacker 1.** All 400 guesses go to one account, one after another, so five failures arrive well within 30 minutes. The account locks after the fifth: 5 guesses.\n3. **Check Attacker 2 against the rule.** Each round puts one failure on each account, and the rounds are an hour apart. No account ever has more than one failure in a 30-minute window, so none locks.\n4. **Count Attacker 2's guesses.** 8 passwords × 3,000 accounts = 24,000 guesses.\n5. **Set aside the extra fact.** The 10-character minimum affects which passwords could succeed, not how many guesses are made.\n\nThe answer is 5; 24,000. On the exam, ask how many failures each account sees within the lockout window, not how many guesses the attacker makes in total.",
+      "followups": [
+        "What if Attacker 2 left only 5 minutes between rounds?",
+        "How would multi-factor authentication change the outcome?",
+        "Why does a spraying attacker wait between rounds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01037.mcq-explain-choices": 1,
+    "MCQ-ISC-01037.mcq-concept": 1,
+    "MCQ-ISC-01037.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01220",
+  "hash": "032e20b2af76",
+  "answers": [
+    {
+      "id": "MCQ-REG-01220.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $470,000. Stock carried at fair value creates a temporary difference: the books recognize changes in value each year, while the return recognizes gain or loss only on sale, measured from cost. In the year of sale, the Schedule M-1 adjustment reverses whatever the books recognized earlier.\n\n**$440,000.** This takes out the $60,000 book gain but never puts in the $30,000 tax gain. The sale is a taxable event, and Panda must report the gain the return measures from cost. $500,000 - $60,000 = $440,000 understates taxable income by $30,000.\n\n**$470,000.** This is the answer. The book gain is $230,000 - $170,000 = $60,000; the tax gain is $230,000 - $200,000 = $30,000. Book income is $30,000 higher, so Panda subtracts $30,000: $500,000 - $30,000 = $470,000.\n\n**$500,000.** This makes no adjustment, treating the book gain as the tax gain. The books measure from the $170,000 carrying amount after the 2025 write-down; the return ignores that write-down and measures from the $200,000 cost.\n\n**$530,000.** This adds $30,000, the pattern in a sale that follows an unrealized gain. Here the earlier remeasurement was a loss, which Panda added back in 2025. In the year of sale, the book gain is larger than the tax gain, so the adjustment is a subtraction.\n\n| Year | Book income | Taxable income | M-1 adjustment |\n|---|---:|---:|---|\n| 2025 | ($30,000) loss | $0 | Add $30,000 |\n| 2026 | $60,000 gain | $30,000 gain | Subtract $30,000 |\n| Total | $30,000 | $30,000 | None |",
+      "followups": [
+        "What if Panda still held the shares at the end of 2026?",
+        "Is the gain capital or ordinary for Panda?",
+        "How would an unrealized gain in 2025 change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01220.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the temporary difference created by investments carried at fair value. The idea: GAAP and the tax law agree on the total gain over the life of the investment but disagree on when to count it.\n\nUnder GAAP, stock held as an investment without significant influence, with a readily determinable fair value, is remeasured to fair value at each balance sheet date, and the unrealized gain or loss goes into net income. The tax law recognizes gain or loss only when the stock is sold, measured from cost. So on Schedule M-1 an unrealized gain is subtracted and an unrealized loss is added back, and in the year of sale the adjustment reverses those earlier entries.\n\nPanda bought the shares for $200,000. In 2025 its books recorded a $30,000 unrealized loss, which Panda added back on its 2025 Schedule M-1. In 2026 it sold for $230,000. The books record a $60,000 gain from the $170,000 carrying amount; the return reports a $30,000 gain from cost. Panda subtracts the $30,000 difference, reversing the 2025 addition, and taxable income is $500,000 - $30,000 = $470,000. Across both years, the books and the return each report a $30,000 net gain.\n\nThe chapter's section on [Investments Carried at Fair Value](/reg/taxation-of-entities/book-tax-differences#investments-carried-at-fair-value) works the same pattern for a stock that rose in value before its sale.",
+      "followups": [
+        "Why was the 2025 unrealized loss not deductible?",
+        "Does an equity method investment work the same way?",
+        "What deferred tax did Panda have at the end of 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01220.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the tax gain.** Sale price minus cost: $230,000 - $200,000 = $30,000.\n2. **Compute the book gain.** Sale price minus the carrying amount after the 2025 remeasurement: $230,000 - $170,000 = $60,000.\n3. **Compare.** The book gain exceeds the tax gain by $60,000 - $30,000 = $30,000.\n4. **Set the direction.** Book income is higher than taxable income, so subtract $30,000. This reverses the $30,000 added back in 2025.\n5. **Compute taxable income.** $500,000 - $30,000 = $470,000.\n\nTaxable income is $470,000. On the exam, compute the book gain and the tax gain separately in the year of sale; the direction follows from which is larger.",
+      "followups": [
+        "What M-1 adjustment did Panda make in 2025?",
+        "What if Panda had sold the shares for $160,000?",
+        "Does the holding period matter for a corporation's capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01220.mcq-explain-choices": 1,
+    "MCQ-REG-01220.mcq-concept": 1,
+    "MCQ-REG-01220.mcq-steps": 1
+  }
+}

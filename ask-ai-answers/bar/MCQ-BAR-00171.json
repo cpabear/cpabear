@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00171",
+  "hash": "113b90ddffd1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00171.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 20.0%. An investigation is worthwhile when the probability that the process is out of control, times the net saving from correcting it, exceeds the cost of investigating. The break-even probability is the cost of investigating ÷ the net saving.\n\n**17.5%.** This adds the $2,000 correction cost to the savings: $5,600 ÷ ($30,000 + $2,000) = $5,600 ÷ $32,000. The correction is a cost, so it reduces the saving instead, to $28,000.\n\n**18.7%.** This ignores the cost of correcting the process: $5,600 ÷ $30,000 = 18.7%. The benefit of finding the problem is the saving net of what the fix costs.\n\n**20.0%.** This is the answer. The net saving from correcting the process is $30,000 - $2,000 = $28,000, so the break-even probability is $5,600 ÷ $28,000 = 20%. Above that, the expected benefit exceeds the $5,600 cost; at 30%, for example, it is 30% × $28,000 = $8,400.\n\n**25.3%.** This treats the $2,000 correction cost as certain, adding it to the investigation cost: ($5,600 + $2,000) ÷ $30,000 = $7,600 ÷ $30,000. The correction is made only if the process turns out to be out of control, so it belongs with the saving, which also arises only then.\n\nThe statement that nothing needs to change if the process is in control confirms where the $2,000 goes: it is paid only in the out-of-control case.",
+      "followups": [
+        "What is the expected benefit at a 15% probability?",
+        "Where does the probability estimate come from in practice?",
+        "Why is the investigation cost paid either way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00171.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cost-benefit test for investigating a variance, made explicit with probabilities.\n\nAn investigation costs money whether or not it finds anything. It pays off only if the process really is out of control and fixing it saves money. So the expected benefit of investigating is the probability that the process is out of control × the net saving from correcting it, where the net saving is the future savings less the cost of making the correction. Investigate when:\n\np × net saving from correction > cost of investigating\n\nSetting the two sides equal gives the break-even probability: the cost of investigating ÷ the net saving.\n\n| Item | Amount |\n|---|---:|\n| Savings if the process is corrected | $30,000 |\n| Less cost of correcting | (2,000) |\n| Net saving from correction | $28,000 |\n| Cost of investigating | $5,600 |\n| Break-even probability, $5,600 ÷ $28,000 | 20% |\n\nThe correction cost sits with the saving, not with the investigation cost, because both arise only if the process is out of control; the $5,600 is spent either way. If the controller judges the chance of a problem to be above 20%, the investigation is worthwhile, so the lowest probability is 20.0%. See [Weighing the Cost of an Investigation](/bar/business-analysis-historical/mix-yield-and-sales-variances#weighing-the-cost-of-an-investigation).",
+      "followups": [
+        "What if the correction cost rose to $5,000?",
+        "How do statistical control limits inform the probability?",
+        "Why does a recurring variance raise the probability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00171.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the net saving from correction.** $30,000 of savings - $2,000 to correct = $28,000.\n2. **Set the expected benefit equal to the cost.** p × $28,000 = $5,600.\n3. **Solve for p.** $5,600 ÷ $28,000 = 0.20, or 20%.\n4. **Read the result.** Above 20%, the expected benefit exceeds the $5,600 cost of investigating; below it, it does not.\n\nThe answer is 20.0%.\n\nTo check, try a probability on each side: at 25%, the expected benefit is 25% × $28,000 = $7,000, more than $5,600; at 15%, it is $4,200, less.\n\nOn the exam, keep the costs in their places: the investigation cost is paid for certain, while the correction cost is paid only if a problem is found, so it comes out of the saving.",
+      "followups": [
+        "What if investigating cost only $2,800?",
+        "How should the controller estimate the probability?",
+        "Does a 20% probability make Grizzly indifferent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00171.mcq-explain-choices": 1,
+    "MCQ-BAR-00171.mcq-concept": 1,
+    "MCQ-BAR-00171.mcq-steps": 1
+  }
+}

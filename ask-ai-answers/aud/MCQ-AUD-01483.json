@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01483",
+  "hash": "f97d7d565605",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01483.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to examine the purchase invoices and contracts for each machine. Finding the machines shows they exist, but the plant manager's remark raises a different question, whether Bear owns them, and evidence about one assertion cannot replace evidence about another.\n\n**Examine the purchase invoices and contracts for each machine.** This is the answer. Machines delivered for a trial period may still belong to the supplier. Invoices and contracts show whether Bear bought each machine, which is evidence about rights and obligations, the assertion nothing so far has addressed.\n\n**Inspect the 12 machines again on the last day of the year.** A second inspection repeats evidence about existence, which the first already supports. More evidence about an assertion that is already covered does not fill a gap in another.\n\n**Trace machines on the factory floor to the fixed asset register.** Tracing from the floor to the register tests completeness: whether machines on hand were recorded. The concern here runs the other way, that machines were recorded that Bear may not own.\n\n**Ask the plant manager whether each machine is in regular use.** Use bears on existence and perhaps on impairment, not on ownership. A supplier's machine on trial can be in daily use. And inquiry alone rarely provides sufficient appropriate evidence.\n\n| Procedure | Assertion addressed |\n|---|---|\n| Finding each machine on the floor | Existence |\n| Recomputing depreciation | Accuracy of the expense |\n| Nothing yet | Rights and obligations |",
+      "followups": [
+        "What does inspecting a machine not prove?",
+        "How would the auditor test completeness of equipment additions?",
+        "Why don't receivable confirmations prove collectibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01483.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule that **evidence about one assertion cannot replace evidence about another**.\n\nThe idea in plain English: a procedure answers the question it asks. Seeing a machine on the factory floor answers \"is it there?\" It does not answer \"does Bear own it?\" or \"what is it worth?\", however clean the results.\n\nThe rule: a single procedure often gives evidence about more than one assertion, but strong evidence about one assertion is never a substitute for evidence about another. The standards' own illustration is inventory: evidence that it exists does not make up for a lack of evidence about its valuation. So the auditor plans its evidence assertion by assertion and counts each piece only toward the assertion it addresses.\n\nApplied to Bear: selecting the 12 additions from the register and finding each one operating gives good evidence of existence, and recomputing depreciation supports the accuracy of the expense. The plant manager's remark, that some machines came on trial from a supplier, points to rights and obligations, which neither procedure touches. A supplier's machine on trial sits in the plant and may run every day, yet Bear does not own it. Examining the purchase invoices and contracts fills that gap; another inspection, tracing from the floor, or asking about use would add evidence about other assertions and leave it open.\n\nSee [Evidence About One Assertion Cannot Replace Another](/aud/audit-evidence-and-procedures/audit-evidence#evidence-about-one-assertion-cannot-replace-another).",
+      "followups": [
+        "Which assertion does observing an inventory count address?",
+        "How does the auditor plan evidence assertion by assertion?",
+        "What evidence shows that receivables are collectible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01483.mcq-explain-choices": 1,
+    "MCQ-AUD-01483.mcq-concept": 1
+  }
+}

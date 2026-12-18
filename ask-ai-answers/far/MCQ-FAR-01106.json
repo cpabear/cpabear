@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01106",
+  "hash": "391b492f817e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01106.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,206,000. The question needs two rollforwards: the allowance rollforward gives the write-offs, and the receivables rollforward then gives credit sales.\n\n**$1,188,000.** This leaves the $18,000 of credit memos out of the receivables rollforward. Returns and allowances reduce what customers owe without any cash coming in, so credit sales must have been $18,000 higher to reach the ending balance.\n\n**$1,206,000.** This is the answer. Write-offs are $10,000 + $11,000 - $13,000 = $8,000. Then $240,000 - $210,000 + $18,000 + $8,000 + $1,150,000 = $1,206,000.\n\n**$1,209,000.** This uses the $11,000 of credit loss expense as the write-offs. Under the allowance method, expense is the amount that brings the allowance to its required balance, and write-offs are a separate line. The allowance rose $3,000 during the year, so write-offs were $3,000 less than expense.\n\n**$1,246,000.** This uses all $1,190,000 of cash collected. The $40,000 from cash sales never passed through receivables, so only $1,150,000 was collected on account.\n\n| Accounts receivable | Amount |\n|---|---:|\n| Beginning balance | $210,000 |\n| Add: credit sales | 1,206,000 |\n| Less: credit memos | (18,000) |\n| Less: write-offs | (8,000) |\n| Less: collections on account | (1,150,000) |\n| Ending balance | $240,000 |",
+      "followups": [
+        "How would a recovery change the receivables rollforward?",
+        "How do I solve the allowance rollforward for expense instead?",
+        "Why are cash sales left out of the rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01106.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests rollforwards: using the movements in a balance to solve for one missing amount.\n\nThe idea: every balance moves from its beginning amount to its ending amount through a known set of increases and decreases. If you know all but one, the missing one is whatever makes the column foot. Receivables and the allowance share one line, write-offs, so one rollforward can feed the other.\n\nThe rules:\n\n- Accounts receivable: beginning balance + credit sales + recoveries reinstated - credit memos - write-offs - cash collected on account = ending balance.\n- Allowance for credit losses: beginning balance + credit loss expense + recoveries - write-offs = ending balance.\n\nApplied to Grizzly: the allowance rollforward gives write-offs, since $10,000 + $11,000 - write-offs = $13,000, so write-offs are $8,000. Collections on account are $1,190,000 - $40,000 of cash sales = $1,150,000. The receivables rollforward then gives credit sales: $210,000 + credit sales - $18,000 - $8,000 - $1,150,000 = $240,000, so credit sales are $1,206,000.\n\nSee [Rollforwards and Reconciliations](/far/assets/cash-and-receivables#rollforwards-and-reconciliations).",
+      "followups": [
+        "How do I reconcile the subledger to the control account?",
+        "Where do recoveries go in each rollforward?",
+        "What if cash collected were the unknown instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01106.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find write-offs from the allowance.** $10,000 beginning + $11,000 expense - write-offs = $13,000 ending, so write-offs = $8,000.\n2. **Find collections on account.** $1,190,000 - $40,000 of cash sales = $1,150,000.\n3. **Set up the receivables rollforward.** $210,000 + credit sales - $18,000 - $8,000 - $1,150,000 = $240,000.\n4. **Solve.** Credit sales = $240,000 - $210,000 + $18,000 + $8,000 + $1,150,000 = $1,206,000.\n5. **Answer.** Credit sales were $1,206,000.\n\nExam habit: when two rollforwards share a line, solve the one with a single unknown first, and take cash sales out of collections before using them.",
+      "followups": [
+        "What if Grizzly had recovered $2,000 of written-off accounts?",
+        "How would I solve for credit loss expense instead?",
+        "Do credit memos ever affect the allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01106.mcq-explain-choices": 1,
+    "MCQ-FAR-01106.mcq-concept": 1,
+    "MCQ-FAR-01106.mcq-steps": 1
+  }
+}

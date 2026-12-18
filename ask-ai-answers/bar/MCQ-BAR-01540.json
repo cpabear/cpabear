@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01540",
+  "hash": "199d69cf9103",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01540.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $630,000. In an asset acquisition, the cost (the price plus transaction costs) is allocated to the assets by relative fair value, and contingent consideration is not measured at fair value at acquisition; it is generally recognized when payment is probable and reasonably estimable.\n\n**$630,000.** This is the answer. The cost is $800,000 + $40,000 = $840,000. The patent holds $660,000 of the $880,000 combined fair value, or 75%, so it is recorded at 75% × $840,000 = $630,000.\n\n**$660,000.** This records the patent at its fair value, as a business combination would. An asset acquisition recognizes no goodwill and no gain; the total cost is spread over the assets in proportion to their fair values.\n\n**$675,000.** This adds the contingent payment's $60,000 fair value to the cost: 75% × $900,000. Measuring contingent consideration at acquisition-date fair value is the business combination rule. In an asset acquisition, it is generally recognized only when payment is probable and reasonably estimable, and approval is not probable on July 1.\n\n**$742,500.** This adds the full $150,000 contingent payment: 75% × $990,000. Payment is not probable on July 1, so none of it belongs in the cost yet, at its fair value or at its maximum.\n\n| Item | Business combination | Asset acquisition |\n|---|---|---|\n| Legal fees | Expensed | Part of the cost |\n| Contingent payment | Fair value at acquisition | Generally when probable and estimable |\n| Patent | Fair value | Share of total cost |",
+      "followups": [
+        "What amount is recorded for the equipment?",
+        "Why is the set not a business?",
+        "What if the set had included in-process R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01540.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an asset acquisition differs from a business combination. When the set acquired is not a business, the acquisition method does not apply. There is no goodwill, no bargain purchase gain, and no fair value measurement of each asset; the buyer records what it paid, spread over what it got.\n\nThe rules:\n\n- **Cost.** The consideration paid plus the transaction costs, which are capitalized rather than expensed.\n- **Allocation.** The cost is allocated to the assets in proportion to their relative fair values.\n- **Contingent consideration.** It is not measured at fair value at acquisition. It is generally recognized when payment is probable and reasonably estimable.\n\nApplied here: the set has no employees or processes, so it is not a business. The cost is $800,000 of cash plus $40,000 of legal fees, or $840,000. The contingent payment stays out, because approval is not probable on July 1. The patent's fair value is 75% of the total ($660,000 of $880,000), so the patent is recorded at $630,000 and the equipment at $210,000.\n\nIn a business combination, by contrast, the patent would go on at its $660,000 fair value, the contingent payment would be part of the consideration at its $60,000 fair value, and the legal fees would be expensed.\n\nThe chapter compares the two treatments in [Business or Asset Acquisition?](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-or-asset-acquisition).",
+      "followups": [
+        "How are transaction costs treated in each kind of deal?",
+        "Would a price below fair value produce a gain here?",
+        "How is in-process R&D handled in an asset acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01540.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide the model.** The set has no employees or processes, so it is not a business. Use asset acquisition accounting.\n2. **Compute the cost.** Cash plus transaction costs: $800,000 + $40,000 = $840,000.\n3. **Decide on the contingent payment.** Approval is not probable on July 1, so the $150,000 is left out of the cost for now.\n4. **Find the patent's share of fair value.** $660,000 + $220,000 = $880,000 in total, and $660,000 / $880,000 = 75%.\n5. **Allocate the cost.** Patent: 75% × $840,000 = $630,000. Equipment: 25% × $840,000 = $210,000. The two add up to the $840,000 cost.\n\nThe patent is recorded at $630,000. On the exam, once you know a set is not a business, stop thinking in fair values and goodwill: total the cost, then split it by relative fair value.",
+      "followups": [
+        "What if Panda had paid $950,000 in cash?",
+        "Are the legal fees ever expensed in an asset acquisition?",
+        "How would a business combination record these same assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01540.mcq-explain-choices": 1,
+    "MCQ-BAR-01540.mcq-concept": 1,
+    "MCQ-BAR-01540.mcq-steps": 1
+  }
+}

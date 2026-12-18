@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00028",
+  "hash": "ef425191569a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00028.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. Reckless disregard of the regulations falls under §6694(b), whose penalty is the greater of $5,000 or 75% of the income the preparer derived from the return. 75% × $4,000 = $3,000, so the $5,000 minimum controls, and with no §6694(a) penalty assessed, there is nothing to subtract.\n\n**$1,000.** This is the minimum §6694(a) penalty for an unreasonable position. Derek's conduct was reckless, which moves the case into §6694(b), whose minimum is $5,000.\n\n**$2,000.** This is 50% × $4,000, the §6694(a) rate. Section 6694(b) uses 75%, with a $5,000 minimum.\n\n**$3,000.** This is 75% × $4,000 = $3,000, the right rate without the minimum. The §6694(b) penalty is the greater of $5,000 or 75% of the fee, and $3,000 is less than $5,000.\n\n**$5,000.** This is the answer. The minimum is greater than 75% of Derek's fee, and no §6694(a) penalty was paid that would reduce it.",
+      "followups": [
+        "What if the IRS had already collected a §6694(a) penalty?",
+        "What if Derek's fee had been $10,000?",
+        "Is reckless disregard treated the same as a willful attempt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00028.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the §6694(b) penalty and its $5,000 minimum.\n\nIn plain English, §6694 has two tiers. The lower tier, §6694(a), applies when a preparer takes a position the preparer knew or should have known was unreasonable. The higher tier, §6694(b), applies when the understatement results from a willful attempt to understate the tax or from a reckless or intentional disregard of rules and regulations. Recklessness is enough for the higher tier; intent to cheat is not required.\n\n| | §6694(a) | §6694(b) |\n|---|---|---|\n| Minimum | $1,000 | $5,000 |\n| Percentage of the preparer's income from the return | 50% | 75% |\n| The penalty is | The greater of the two | The greater of the two, reduced by any §6694(a) penalty paid for the same position |\n\nDerek recklessly disregarded the regulations, so §6694(b) applies. 75% × $4,000 = $3,000, which is less than $5,000, so the minimum controls. The IRS has not assessed a §6694(a) penalty, so there is nothing to subtract. The penalty is $5,000. See [Willful or Reckless Conduct: §6694(b)](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#willful-or-reckless-conduct-6694b).",
+      "followups": [
+        "Can §6694(a) and §6694(b) both be assessed for one return?",
+        "Could Derek face an injunction for repeated reckless returns?",
+        "Could OPR also sanction Derek if he is a CPA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00028.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the penalty.** Derek recklessly disregarded the regulations, which is §6694(b) conduct, not merely an unreasonable position under §6694(a).\n2. **Compute 75% of the fee.** 75% × $4,000 = $3,000.\n3. **Compare with the minimum.** The penalty is the greater of $5,000 or $3,000, so it is $5,000.\n4. **Check for a reduction.** The §6694(b) penalty is reduced by any §6694(a) penalty paid for the same return. None was assessed, so nothing comes off.\n5. **Answer.** $5,000.\n\nOn the exam, the §6694(b) minimum controls whenever the fee is below about $6,667, since $5,000 / 75% ≈ $6,667. With small fees, expect the answer to be the minimum.",
+      "followups": [
+        "What if a $2,000 §6694(a) penalty had been paid?",
+        "What if the fee were $8,000?",
+        "Would the client's understatement change the amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00028.mcq-explain-choices": 2,
+    "MCQ-REG-00028.mcq-concept": 2,
+    "MCQ-REG-00028.mcq-steps": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00455",
+  "hash": "3bffb2e50b68",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00455.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $750,000. The Common Stock account carries the par value of every issued share, including the shares held in treasury.\n\n**$700,000.** This uses the 140,000 shares outstanding: 140,000 × $5 = $700,000. Buying back shares does not touch the Common Stock account under either treasury stock method. Under the cost method, the $300,000 cost (10,000 × $30) is debited to Treasury Stock and deducted separately.\n\n**$750,000.** This is the answer: 150,000 shares issued × $5 par = $750,000. The 10,000 treasury shares are still issued, so their par stays in Common Stock.\n\n**$1,800,000.** This is everything received for the shares: 150,000 × $12 = $1,800,000. Only par goes to Common Stock. The $7 a share above par, 150,000 × $7 = $1,050,000, is additional paid-in capital.\n\n**$2,000,000.** This uses the 400,000 authorized shares: 400,000 × $5 = $2,000,000. Authorized shares are only the ceiling on issuance; only issued shares are recorded.\n\nThe $30 reacquisition price matters only for the treasury stock deduction at the end of the equity section, not for the Common Stock balance.",
+      "followups": [
+        "Where does the $300,000 of treasury stock appear?",
+        "Would the par value method change the Common Stock balance?",
+        "What happens to Common Stock if the shares are retired?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00455.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the Common Stock account measures. It is a legal-capital account: it holds the par value of the shares issued, and nothing else.\n\nThe rule: **Common Stock = par value × shares issued.** Each count of shares has its own job:\n\n| Count | Grizzly | What uses it |\n|---|---:|---|\n| Authorized | 400,000 | Disclosure only; the ceiling on issuance |\n| Issued | 150,000 | The Common Stock balance |\n| Outstanding | 140,000 | Dividends, voting, book value per share |\n\nTreasury shares are issued but not outstanding. Neither treasury stock method changes the Common Stock account when shares are bought back: under the cost method, the cost goes to a separate Treasury Stock account deducted at the end of equity. Only retiring the shares removes their par from Common Stock.\n\nFor Grizzly, the equity section would show common stock of 150,000 × $5 = $750,000, with 400,000 shares authorized, 150,000 issued, and 140,000 outstanding; APIC from the issuance of 150,000 × ($12 - $5) = $1,050,000; and, as a deduction, treasury stock of 10,000 × $30 = $300,000. That is why the answer is $750,000. See [Authorized, Issued, and Outstanding Shares](/far/equity/stockholders-equity#authorized-issued-and-outstanding-shares).",
+      "followups": [
+        "Why do dividends use outstanding shares instead of issued?",
+        "How does retirement change the share counts?",
+        "What does the cost method record at reacquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00455.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the right share count.** The Common Stock account uses shares issued: 150,000, including the 10,000 in treasury.\n2. **Multiply by par.** 150,000 × $5 = $750,000.\n3. **Check the treasury shares.** Under the cost method, the buyback debited Treasury Stock for 10,000 × $30 = $300,000. Common Stock was not touched.\n4. **Set aside the rest.** The 400,000 authorized shares are only a ceiling, and the $12 issue price affects APIC, not Common Stock.\n\nGrizzly reports common stock of $750,000.\n\nOn the exam, \"common stock\" on the balance sheet means par × shares issued. Switch to shares outstanding only for dividends, voting, earnings per share, and book value per share.",
+      "followups": [
+        "What is Grizzly's APIC from the original issuance?",
+        "How would a 2-for-1 split change the balance?",
+        "What would total equity drop by after the buyback?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00455.mcq-explain-choices": 1,
+    "MCQ-FAR-00455.mcq-concept": 1,
+    "MCQ-FAR-00455.mcq-steps": 1
+  }
+}

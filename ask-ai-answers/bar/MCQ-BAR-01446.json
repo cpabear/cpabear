@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01446",
+  "hash": "70d99061f4cb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01446.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $38,400. Without a discount, the due date is the right day to pay, because paying earlier gives up free credit and keeps more drawn on the bank line.\n\n**$0.** This assumes the payment date matters only when there is a discount. Paying on day 18 instead of day 30 puts each day's purchases out 12 days sooner, which keeps $480,000 more drawn on the line, and that has an interest cost.\n\n**$38,400.** This is the answer. Polar buys $14,600,000 ÷ 365 = $40,000 a day. Paying 12 days later cuts borrowing by 12 × $40,000 = $480,000, which saves $480,000 × 8% = $38,400 a year before tax.\n\n**$57,600.** This uses the 18 days Polar now waits: 18 × $40,000 × 8%. The change moves each payment from day 18 to day 30, a delay of 12 days, not 18.\n\n**$96,000.** This uses all 30 days, as if Polar now paid on the day of purchase. It already waits 18 days, so it gains only the last 12.\n\nThe 25% tax rate does not enter, because the question asks for pretax income. After tax, the saving would be $38,400 × 75% = $28,800.",
+      "followups": [
+        "What if the supplier offered 2/10, net 30 instead?",
+        "Is paying after day 30 a good idea?",
+        "How can electronic payments help with timing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01446.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests paying on the right day. Trade credit is free until the due date (or, when taking a discount, until the last day of the discount period), so paying earlier gives up free financing and puts money out sooner for no benefit.\n\nThe rule: pay on the last day of the discount period when taking the discount, and on the due date when not, never earlier. Each day a payment goes out early keeps one more day of purchases on the company's borrowing, and that money costs interest.\n\nPolar has no discount to take, so the due date, day 30, is the right day. Paying on day 18 gives up 12 days of free credit. Polar buys $40,000 a day, so it carries 12 × $40,000 = $480,000 more on its 8% line than it needs to, at a cost of $38,400 a year before tax. Scheduling each payment to arrive on its due date saves that money, and electronic payments make the timing easy to manage.\n\nSee [Paying on the Right Day](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#paying-on-the-right-day).",
+      "followups": [
+        "What does paying on day 4 cost under 2/10, net 30?",
+        "Why is paying after the due date not the answer?",
+        "Why is accounts payable called spontaneous financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01446.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Daily purchases.** $14,600,000 ÷ 365 = $40,000.\n2. **Days gained.** Moving payment from day 18 to day 30 delays each payment by 30 - 18 = 12 days.\n3. **Borrowing avoided.** Each day's purchases stay off the line 12 days longer: 12 × $40,000 = $480,000.\n4. **Interest saved.** $480,000 × 8% = $38,400.\n5. **Set the tax rate aside.** The question asks for pretax income, so the 25% rate does not enter.\n\nThe answer is $38,400 a year before tax. On the exam, count only the days between the current payment day and the new one, and use the amount actually paid.",
+      "followups": [
+        "What would the saving be after tax?",
+        "What if the bank line cost 10%?",
+        "How would a discount change the right payment day?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01446.mcq-explain-choices": 1,
+    "MCQ-BAR-01446.mcq-concept": 1,
+    "MCQ-BAR-01446.mcq-steps": 1
+  }
+}

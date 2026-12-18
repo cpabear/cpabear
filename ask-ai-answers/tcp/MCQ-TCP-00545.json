@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00545",
+  "hash": "104d9c11911d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00545.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,400. Without a PTET election, the state income tax on Kim's share of Polar's income is her own itemized deduction, under the SALT cap together with her property tax. For 2026 the cap is $40,400, reduced by 30% × ($605,000 - $505,000) = $30,000, to $10,400, which is above the $10,000 floor. Kim paid $50,000, so she deducts $10,400.\n\n**$10,400.** This is the answer. The phase-down reduces the cap, and the reduced cap is less than the $50,000 Kim paid.\n\n**$20,000.** This subtracts the $30,000 reduction from the $50,000 of taxes paid: $50,000 - $30,000 = $20,000. The phase-down reduces the cap, not the taxes paid, and Kim deducts the smaller of her taxes and the reduced cap.\n\n**$40,400.** This applies the full 2026 cap and ignores the phase-down. Kim's modified AGI is $100,000 over the $505,000 threshold, so the cap shrinks by 30% of that excess.\n\n**$50,000.** This deducts every dollar, as a C corporation could, or as Polar could have if it had made a PTET election. Polar did not, so Kim's state tax runs into her own SALT cap.\n\nHad Polar made the election, it would have paid the $45,000 of state tax on its income and deducted it in full, outside the cap, leaving only Kim's $5,000 of property tax under her cap.",
+      "followups": [
+        "How would a PTET election change Kim's deduction?",
+        "Does the SALT cap apply to a C corporation?",
+        "What if Kim's modified AGI were $700,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00545.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the SALT cap on an individual's itemized deduction for state and local taxes, its income phase-down, and why owners of pass-through entities care about PTET elections.\n\nIn plain English, a C corporation deducts its state income taxes in full. An owner of an S corporation or partnership pays state tax on the entity's income personally, and that tax runs into the cap on her itemized deduction for state and local taxes, along with her property tax. For high-income owners, the cap itself shrinks.\n\nThe rules under OBBBA, as the chapter gives them:\n\n- The cap is $40,400 for 2026.\n- It is reduced by 30% of modified AGI above $505,000 for 2026, but not below $10,000.\n- A PTET election lets the entity pay the state tax and deduct it federally, so the owner's share never runs into the cap.\n\n| Kim's 2026 SALT deduction | Amount |\n|---|---:|\n| Cap before the phase-down | $40,400 |\n| Reduction: 30% × ($605,000 - $505,000) | (30,000) |\n| Reduced cap (above the $10,000 floor) | $10,400 |\n| Taxes paid ($45,000 + $5,000) | $50,000 |\n| Deduction: the smaller | $10,400 |\n\nPolar has not made the election, so Kim deducts only $10,400 of the $50,000 she paid. Owners whose income phases them down toward the $10,000 floor gain the most from a PTET election. See [Pass-Through Entity Taxes](/tcp/entity-tax-planning/tax-planning-for-c-corporations#pass-through-entity-taxes).",
+      "followups": [
+        "When does the SALT cap return to $10,000?",
+        "Did OBBBA restrict PTET elections?",
+        "Does the cap rise after 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00545.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the state and local taxes.** $45,000 of state income tax + $5,000 of property tax = $50,000. Polar made no PTET election, so both are Kim's itemized deductions under the cap.\n2. **Start with the 2026 cap.** $40,400.\n3. **Compute the phase-down.** Modified AGI over the threshold: $605,000 - $505,000 = $100,000. Reduction: 30% × $100,000 = $30,000.\n4. **Reduce the cap.** $40,400 - $30,000 = $10,400.\n5. **Check the floor.** $10,400 is not below $10,000, so it stands.\n6. **Take the smaller of taxes paid and the cap.** $10,400 is less than $50,000.\n\nAnswer: $10,400.\n\nThe phase-down comes off the cap, not off the taxes paid. Compute the cap first, then compare it with what was paid.",
+      "followups": [
+        "What if Kim paid only $8,000 of state and local taxes?",
+        "At what modified AGI does Kim reach the $10,000 floor?",
+        "Is Kim's property tax also under the SALT cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00545.mcq-explain-choices": 1,
+    "MCQ-TCP-00545.mcq-concept": 1,
+    "MCQ-TCP-00545.mcq-steps": 1
+  }
+}

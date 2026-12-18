@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00975",
+  "hash": "f0f6f1e7b95e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00975.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the user ID that performed the activity. The three core fields, case ID, activity, and timestamp, can rebuild the process, but only a user ID shows who performed each step, which is what a test for the same user recording and approving an invoice needs.\n\n**The amount of the invoice.** An amount could narrow the list to large invoices, which might help decide which cases to follow up first, but it says nothing about who recorded or approved each one.\n\n**The user ID that performed the activity.** With a user ID on every event, conformance checking can compare the user on each invoice's recording event with the user on its approval event and list every invoice where the two are the same. Most event logs carry this field already.\n\n**The department that requested the purchase.** The department shows where the purchase came from. The same user, or two different users, could have recorded and approved the invoice, and the department cannot tell them apart.\n\n**The vendor number on the invoice.** The vendor number groups invoices by vendor, which helps with other analyses, such as payments to one vendor, but it does not identify the user behind any step.\n\nThe result covers all of the year's invoices, not just the one or two a walkthrough would trace.",
+      "followups": [
+        "What does each of the three core event log fields do?",
+        "How does discovery differ from conformance checking?",
+        "What can process mining not see?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00975.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what process mining needs from an event log. A walkthrough traces one transaction down each path; process mining reads the event log an ERP system writes and rebuilds the process for every transaction.\n\nEach event needs three fields:\n\n- A **case ID** that ties the event to one transaction, such as an invoice number.\n- The **activity** performed, such as invoice recorded or invoice approved.\n- A **timestamp**, which puts the events in order.\n\nFrom those, the software discovers the paths the cases actually took, and conformance checking lists every case that departed from the documented process. Most logs also carry the **user ID** that performed each activity, which shows who did each step.\n\nGrizzly wants every invoice approved by the user who recorded it, a segregation of duties conflict. Its log has the three core fields, so it can show that each invoice was recorded and approved and in what order, but not by whom. Adding the user ID lets conformance checking compare the recorder with the approver on every invoice and list the matches. Invoices approved by the user who entered them are one of the departures the chapter names for conformance checking.\n\nMining still sees only what the system records: an approval given outside the system leaves no event.\n\nSee [Process Mining](/isc/data-management/reconciling-and-improving-processes#process-mining).",
+      "followups": [
+        "How do process mining and walkthroughs work together?",
+        "Could mining find payments released before approval?",
+        "Why can't mining see approvals given by email?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00975.mcq-explain-choices": 1,
+    "MCQ-ISC-00975.mcq-concept": 1
+  }
+}

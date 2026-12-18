@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01337",
+  "hash": "4c1664a37413",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01337.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. When cash before financing exceeds the minimum balance, the excess repays the loan, rounded down to the bank's increment so the minimum is kept.\n\n**$45,000.** This is the answer. Cash before financing is $24,000 + $310,000 - $268,000 = $66,000. Keeping the $20,000 minimum leaves $46,000 available, and the largest multiple of $5,000 that fits is $45,000. Bear ends November with $21,000 and still owes $15,000.\n\n**$46,000.** This repays the entire excess over the minimum. It keeps the minimum exactly, but Bear repays only in multiples of $5,000, and $46,000 is not one.\n\n**$50,000.** This rounds the excess up to the next $5,000, the way a borrowing is rounded. Repaying $50,000 would leave $66,000 - $50,000 = $16,000, below the $20,000 minimum. Borrowing rounds up to restore the minimum; repayment rounds down to keep it.\n\n**$60,000.** This repays the whole loan, leaving only $6,000 of cash. Bear's policy is to repay as much as it can while keeping its minimum, not to clear the loan at any cost.\n\nTwo facts in the question play no part. The $12,000 of depreciation is an expense, not a cash payment, so it is not in the cash budget at all. November's interest is already inside the $268,000 of disbursements, so it is not deducted again.",
+      "followups": [
+        "How much would Bear borrow if cash before financing were $9,000?",
+        "When is interest paid if it accrues until repayment?",
+        "Why is depreciation left out of the cash budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01337.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the financing section of a cash budget, and in particular how a repayment is sized.\n\nThe idea: a company sets a minimum cash balance it does not want to dip below. When a month runs short, it borrows; when a later month runs long, it uses the extra cash to pay the loan down. The financing section shows both.\n\nThe rule has three steps. First, compute cash before financing: beginning cash plus collections less every cash payment. Second, compare it with the minimum balance. If it falls short, borrow enough to restore the minimum, rounded up to the bank's increment. If it is above the minimum, the excess is available to repay the loan. Third, when repayments must also come in an increment, round the excess down, because rounding up would push cash below the minimum.\n\nApplied to Bear: cash before financing is $24,000 + $310,000 - $268,000 = $66,000. Above the $20,000 minimum, $46,000 is available. Rounded down to a multiple of $5,000, Bear repays $45,000, ends the month with $21,000, and carries $15,000 of the loan into December. Depreciation does not enter the cash budget, and the interest is already in disbursements. Had the loan agreement required interest to be paid with the principal, that interest would also have come out of the excess.\n\nSee [Financing Section of the Cash Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#financing-section-of-the-cash-budget).",
+      "followups": [
+        "What if Bear's cash before financing were only $30,000?",
+        "How is interest computed when it is paid with principal?",
+        "Does capital spending belong in cash before financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01337.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute cash before financing.** $24,000 + $310,000 - $268,000 = $66,000. Leave out the $12,000 of depreciation, a noncash expense, and do not deduct interest again, since it is in the disbursements.\n2. **Find the excess over the minimum.** $66,000 - $20,000 = $46,000.\n3. **Round down to the increment.** The largest multiple of $5,000 within $46,000 is $45,000.\n4. **Check the loan balance.** Bear owes $60,000, so a $45,000 repayment does not exceed it.\n5. **Check the ending balance.** $66,000 - $45,000 = $21,000, above the $20,000 minimum.\n\nBear should budget a repayment of $45,000. On the exam, round borrowings up and repayments down, and always check the ending balance against the minimum.",
+      "followups": [
+        "How much will Bear still owe after November?",
+        "What if Bear could repay any amount it chose?",
+        "How would a December shortfall be financed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01337.mcq-explain-choices": 1,
+    "MCQ-BAR-01337.mcq-concept": 1,
+    "MCQ-BAR-01337.mcq-steps": 1
+  }
+}

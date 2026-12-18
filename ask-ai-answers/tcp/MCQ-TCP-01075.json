@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01075",
+  "hash": "34812c68a30a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01075.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,240. Organizational costs and start-up costs are two separate categories, each with its own $5,000 immediate deduction, its own $50,000 phase-out threshold, and 180-month amortization that starts with the month the business begins.\n\n**$3,490.** This lumps the $12,200 of organizational costs and the $57,600 of start-up costs into one $69,800 pool under a single $5,000 limit. The pool is far over $55,000, so it gets no immediate deduction, only $69,800 × 9 / 180 = $3,490 of amortization. Each category is figured on its own, so the organizational costs keep their full $5,000.\n\n**$5,360.** This is the organizational cost deduction alone. It treats start-up costs above $55,000 as lost, but the phase-out removes only the immediate deduction. All $57,600 is still amortized, which adds $2,880.\n\n**$8,240.** This is the answer. Start-up costs: $57,600 is $7,600 over $50,000, which eliminates the $5,000 deduction, leaving amortization of $320 a month for 9 months, $2,880. Organizational costs: $5,000 plus $7,200 / 180 = $40 a month for 9 months, $360. Total: $2,880 + $5,000 + $360 = $8,240.\n\n**$12,990.** This ignores the phase-out for start-up costs, deducting $5,000 at once and amortizing the other $52,600 for 9 months ($2,630), then adding the $5,360 of organizational costs. The $5,000 is reduced dollar for dollar by costs over $50,000, so here it is gone.\n\nTwo facts are there to tempt. Amortization starts in April, when business began, not in January, when Sloth was incorporated. And the $7,000 of commissions to sell stock is never deducted or amortized; it reduces the capital Sloth raised.",
+      "followups": [
+        "What if the start-up costs were $52,000 instead?",
+        "How would a partnership treat commissions to sell interests?",
+        "Do organizational costs include the costs of issuing stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01075.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a new business recovers the costs of getting started. These costs come before the business earns anything, so the law lets the entity deduct a small amount at once and spread the rest over 15 years.\n\nThe rule has two categories, figured separately. Organizational costs create the entity itself: legal fees for the charter, state filing fees, and organizational meetings (§248 for a corporation). Start-up costs investigate and prepare the business before it opens: market studies, training, and advertising before opening (§195). For each category, the entity deducts up to $5,000 in the year the business begins, reduced dollar for dollar by that category's costs above $50,000, and amortizes the rest over 180 months, starting with the month the business begins. A corporation's costs of issuing stock are different: they reduce the capital it raised and are never deducted.\n\nApplied to Sloth: business began April 1, so 2026 has 9 months of amortization, whatever the incorporation date. The $12,200 of organizational costs is under $50,000, so Sloth deducts $5,000 and amortizes $7,200 at $40 a month, $360. The $57,600 of start-up costs is $7,600 over $50,000, which wipes out the $5,000, so all $57,600 is amortized at $320 a month, $2,880. The $7,000 of stock commissions is not deductible. The total is $8,240.\n\nThe chapter covers these rules in [Organizational, Start-Up, and Syndication Costs](/tcp/entity-tax-planning/formation-and-liquidation#organizational-start-up-and-syndication-costs).",
+      "followups": [
+        "What counts as a start-up cost rather than an organizational cost?",
+        "Are the rules the same for an S corporation?",
+        "What is the immediate deduction for $53,000 of start-up costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01075.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the months of amortization.** Business began April 1, 2026, so amortization runs April through December: 9 months. The January incorporation date does not matter.\n2. **Start-up costs, immediate deduction.** $57,600 - $50,000 = $7,600 of excess. $5,000 - $7,600 is below zero, so the immediate deduction is $0.\n3. **Start-up costs, amortization.** $57,600 / 180 = $320 a month; $320 × 9 = $2,880.\n4. **Organizational costs, immediate deduction.** $12,200 is under $50,000, so the full $5,000.\n5. **Organizational costs, amortization.** ($12,200 - $5,000) / 180 = $40 a month; $40 × 9 = $360.\n6. **Stock commissions.** The $7,000 is not deductible; it reduces the capital raised.\n7. **Add.** $2,880 + $5,000 + $360 = $8,240.\n\nThe deduction is $8,240. On the exam, set up a separate column for each category before you compute anything.",
+      "followups": [
+        "What if Sloth began business on October 1 instead?",
+        "How is the $5,000 reduced for $54,000 of costs?",
+        "Where do legal fees for drafting the charter belong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01075.mcq-explain-choices": 1,
+    "MCQ-TCP-01075.mcq-concept": 1,
+    "MCQ-TCP-01075.mcq-steps": 1
+  }
+}

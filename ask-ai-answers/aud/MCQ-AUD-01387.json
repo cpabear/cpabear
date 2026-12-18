@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01387",
+  "hash": "421e59895508",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01387.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is confirming account activity, including credit memos, directly with customers. A response to a misappropriation risk should aim at the assets at risk and at the records used to hide their loss.\n\n**Confirming year-end balances.** This is the procedure that seems natural for receivables, but it misses this scheme. A customer whose payment was stolen has paid, so its records show nothing owed. The false credit memo has cleared the account in Grizzly's records too. The two agree, and the confirmation comes back clean.\n\n**Vouching recorded sales to shipping documents.** Vouching tests whether recorded sales occurred. Here the sales are real; the theft happens afterward, when customers pay. This procedure answers a different risk, such as fictitious sales.\n\n**Recomputing the aging and the allowance.** These procedures address the valuation of the balances that remain. An account cleared by a false credit memo has no balance left, so it does not appear in the aging. The $4,200,000 and $210,000 balances are background.\n\n**Confirming account activity, including credit memos.** This is the answer. Customers know they paid and returned nothing. Asking them to confirm the activity in their accounts, credit memos and sales returns included, brings to light credits they never received. It is one of the responses AU-C 240 gives for misappropriation risk.\n\nThe employee's combination of duties, handling cash receipts, recording them, and issuing credits, is itself the opportunity. The response targets how that opportunity would be used.",
+      "followups": [
+        "How would analyzing recoveries of written-off accounts help here?",
+        "Which duties should be separated to prevent this scheme?",
+        "What computer searches help detect fictitious vendors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01387.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor tailors its response to a specific misappropriation scheme.\n\nThe idea: a theft of assets is usually hidden in the records. A good response looks where the cover-up would be, often by asking someone outside the entity who would know the records are wrong.\n\nThe rule: when the assessed fraud risk is misappropriation of assets, the responses aim at the assets at risk and at the records used to hide their loss. AU-C 240's examples include counting cash or securities at or near year-end; confirming account activity, including credit memos and sales returns, directly with customers; analyzing recoveries of written-off accounts; analyzing inventory shortages; reviewing senior management's expense reports; and computer searches for fake payees. The response should fit the scheme the auditor is worried about.\n\nApplied to Grizzly: one employee opens the mail, records payments, and issues credit memos. The feared scheme is keeping customer payments and recording false credit memos so that the customer accounts still look settled. The assets at risk are cash receipts; the cover is the credit memos. Confirming account activity, credit memos included, with customers reaches both: a customer that paid and returned nothing will say it never received a credit. A balance confirmation would not, because the theft and the false credit leave both sides showing the same balance.\n\nSee [Responding to the Risk of Misappropriation](/aud/audit-planning-and-risk-assessment/fraud-risk#responding-to-the-risk-of-misappropriation).",
+      "followups": [
+        "What response fits a risk of fictitious employees on payroll?",
+        "Why are cash receipts so susceptible to misappropriation?",
+        "What other conditions create opportunities for misappropriation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01387.mcq-explain-choices": 1,
+    "MCQ-AUD-01387.mcq-concept": 1
+  }
+}

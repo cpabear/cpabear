@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00111",
+  "hash": "e3ca44d46c77",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00111.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,000. Harlow bought substantially identical shares 20 days before the sale, inside the wash sale window, so the $3,000 loss is disallowed and added to the basis of the November shares: $4,000 + $3,000 = $7,000.\n\n**$1,000.** This subtracts the disallowed loss from the cost: $4,000 - $3,000. A loss disallowed under the wash sale rule is added to the replacement shares' basis, so it can be recovered when they are sold.\n\n**$4,000.** This ignores the wash sale because the purchase came before the sale. The window runs from 30 days before to 30 days after the sale, and November 20 is 20 days before December 10.\n\n**$7,000.** This is the answer. Loss: $5,000 - $8,000 = $3,000, disallowed. Basis of the November shares: $4,000 cost + $3,000 = $7,000. Their holding period also includes the time Harlow held the 2023 shares.\n\n**$8,000.** This gives the new shares the old shares' basis. The new shares keep their own $4,000 cost, increased by the $3,000 disallowed loss.\n\nThe loss is deferred, not lost: it reduces the gain or increases the loss when Harlow sells the November shares.",
+      "followups": [
+        "What is the holding period of the November shares?",
+        "What if Harlow had bought on November 5 instead?",
+        "What if Harlow's IRA had made the purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00111.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the wash sale rule's window and what happens to a disallowed loss.\n\nThe idea: the rule stops a client from claiming a loss while still holding the same investment. It looks both ways from the sale date, so a purchase of substantially identical securities within 30 days before or after the sale triggers it. Buying the new lot first and selling the old one a few weeks later is caught just as surely as selling and buying back.\n\nWhen the replacement shares are in a taxable account:\n\n- The loss is disallowed for now.\n- The disallowed loss is added to the basis of the replacement shares.\n- The replacement shares' holding period includes the old shares' holding period.\n\n| Harlow | Amount |\n|---|---:|\n| Sale proceeds, 2023 shares | $5,000 |\n| Basis, 2023 shares | (8,000) |\n| Loss, disallowed | ($3,000) |\n| Cost of the November 20 shares | $4,000 |\n| Plus the disallowed loss | 3,000 |\n| Basis of the November 20 shares | $7,000 |\n\nNovember 20 is 20 days before the December 10 sale, inside the window. The loss is deferred, not lost: when Harlow sells the November shares, the higher basis reduces the gain or increases the loss. When the replacement is bought in an IRA instead, there is no basis to add the loss to, and it is gone for good. See [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
+      "followups": [
+        "How could Harlow have harvested this loss without a wash sale?",
+        "What if Harlow sells the November shares for $6,000?",
+        "What if the December sale had produced a gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00111.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the loss on the sale.** $5,000 - $8,000 = $3,000 loss.\n2. **Look for a purchase in the window.** The window runs from 30 days before to 30 days after December 10. November 20 is 20 days before, so it is inside.\n3. **Check the purchase.** The same Panda Industries stock, so substantially identical, bought by Harlow in a taxable account. The $3,000 loss is disallowed.\n4. **Adjust the replacement basis.** $4,000 cost + $3,000 disallowed loss = $7,000.\n\nAnswer: $7,000.\n\nWash sale windows look backward as well as forward. Count the days from the sale to any purchase on either side before deciding a loss is allowed.",
+      "followups": [
+        "What gain results if Harlow later sells for $9,000?",
+        "When is the $3,000 loss finally deducted?",
+        "Would a December 31 purchase have the same effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00111.mcq-explain-choices": 1,
+    "MCQ-TCP-00111.mcq-concept": 1,
+    "MCQ-TCP-00111.mcq-steps": 1
+  }
+}

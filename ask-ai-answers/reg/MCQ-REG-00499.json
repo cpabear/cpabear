@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00499",
+  "hash": "2fff387925d1",
+  "answers": [
+    {
+      "id": "MCQ-REG-00499.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. Sam's QBI is the $60,000 of ordinary business income allocated to him. His $40,000 of reasonable compensation is not QBI, and the $25,000 distribution does not matter. The deduction is the lesser of 20% × $60,000 = $12,000 or 20% of taxable income before the deduction, 20% × ($100,000 - $16,100) = $16,780.\n\n**$0.** This treats an S corporation shareholder as ineligible. Owners of sole proprietorships, partnerships, S corporations, and certain trusts may all take the deduction.\n\n**$5,000.** This bases the deduction on the $25,000 cash distribution: 20% × $25,000 = $5,000. QBI is Sam's share of the corporation's income, whether or not any of it is distributed.\n\n**$12,000.** This is the answer. The $12,000 is under the $16,780 ceiling, so it stands.\n\n**$16,780.** This counts the wages as QBI too: 20% × $100,000 = $20,000, which the ceiling then holds to $16,780. Reasonable compensation paid to an S corporation shareholder-employee is not QBI, just as wages earned as an employee never are.\n\nHomebuilding is not a specified service trade or business, and Sam is below the threshold in any case, so neither the SSTB limit nor the W-2 wage limit applies.",
+      "followups": [
+        "Would Sam's wages count toward the W-2 wage limit?",
+        "What if Bear Builders had a loss for 2026?",
+        "Does the QBI deduction lower Sam's AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00499.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The QBI deduction is for business income that flows to an owner, not for pay for the owner's work. So the first question is always what counts as QBI.\n\nQBI is the net ordinary income from a qualified trade or business conducted in the United States. It does **not** include:\n\n- investment items (capital gains, dividends, and interest not allocable to the business),\n- wages earned as an employee,\n- **reasonable compensation paid to an S corporation shareholder-employee**,\n- guaranteed payments to a partner, or\n- qualified tips deducted under the tips deduction.\n\nSam wears two hats. As an employee of Bear Builders, he earned $40,000 of reasonable compensation: wages, not QBI. As the shareholder, he was allocated $60,000 of ordinary business income: QBI, whether or not any cash is distributed. The $25,000 distribution plays no part.\n\n| Item | Amount |\n|---|---:|\n| AGI: $40,000 of wages + $60,000 of allocated income | $100,000 |\n| Less: standard deduction | (16,100) |\n| Taxable income before the QBI deduction | $83,900 |\n| 20% of QBI: 20% × $60,000 | $12,000 |\n| Ceiling: 20% × $83,900 | $16,780 |\n\nThe deduction is the lesser, $12,000. See [Qualified Business Income (QBI) Deduction](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-business-income-qbi-deduction).",
+      "followups": [
+        "Are a partner's guaranteed payments QBI?",
+        "What if Sam's taxable income were only $50,000?",
+        "Why isn't homebuilding a specified service business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00499.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute AGI.** $40,000 of wages + $60,000 of allocated income = $100,000. The $25,000 distribution does not enter the computation; Sam is taxed on his share of the income whether or not it is distributed.\n2. **Compute taxable income before the QBI deduction.** $100,000 - $16,100 = $83,900.\n3. **Identify QBI.** Only the $60,000 of ordinary business income. The $40,000 of reasonable compensation is not QBI.\n4. **Compute 20% of QBI.** 20% × $60,000 = $12,000.\n5. **Compute the ceiling.** With no net capital gain, it is 20% × $83,900 = $16,780.\n6. **Take the lesser.** $12,000.\n\nThe answer is $12,000. On the exam, separate an S corporation owner's two roles: wages for work go into AGI but not QBI, and the allocated share of income goes into both.",
+      "followups": [
+        "What if the corporation allocated $100,000 to Sam?",
+        "What if Sam itemized $30,000 of deductions instead?",
+        "What if Sam's salary were $10,000 and his share $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00499.mcq-explain-choices": 1,
+    "MCQ-REG-00499.mcq-concept": 1,
+    "MCQ-REG-00499.mcq-steps": 1
+  }
+}

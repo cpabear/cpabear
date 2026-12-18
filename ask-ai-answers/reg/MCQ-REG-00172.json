@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00172",
+  "hash": "a108721f9abf",
+  "answers": [
+    {
+      "id": "MCQ-REG-00172.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,650. Ava's FICA wages are her $104,000 salary less the $4,000 cafeteria plan salary reduction, or $100,000, and 7.65% × $100,000 = $7,650.\n\n**$6,120.** This also takes out the $20,000 of 401(k) deferrals: 7.65% × $80,000 = $6,120. That is the income tax withholding treatment. Elective deferrals put off income tax, but they remain wages for Social Security and Medicare in the year they are earned.\n\n**$7,650.** This is the answer. Start with the $104,000 salary, keep the $20,000 deferral in, take out the $4,000 cafeteria plan reduction for health coverage, and leave out Bear's $6,000 match, which was never part of her pay. Her $100,000 of FICA wages is below the $184,500 wage base, so the full 6.2% + 1.45% = 7.65% applies: $6,200 of Social Security tax and $1,450 of Medicare tax.\n\n**$7,956.** This applies FICA to the full salary: 7.65% × $104,000 = $7,956. Salary reductions under a cafeteria plan for health coverage are not FICA wages, so the $4,000 comes out.\n\n**$8,109.** This adds Bear's $6,000 match to the correct $100,000: 7.65% × $106,000 = $8,109. An employer's contributions to a qualified retirement plan are not wages for FICA, so the match never enters.\n\nThe wage base does not limit anything here, since Ava's FICA wages are well below it.",
+      "followups": [
+        "What are Ava's wages for income tax withholding?",
+        "Does Bear pay its own FICA on the $20,000 deferral?",
+        "Why does the 401(k) deferral stay in FICA wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00172.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which parts of an employee's pay are wages for FICA, and how that differs from income tax withholding.\n\nFICA applies to wages, a broad term that covers all pay for employment. A few common items are treated differently for FICA than for income tax withholding, and the 401(k) deferral is the one that trips people up: the employee puts off income tax on it, but Social Security and Medicare tax apply in the year it is earned, so it still counts toward future Social Security benefits.\n\nHere is how each of Ava's items is treated:\n\n| Item | Amount | FICA wages | Income tax withholding wages |\n|---|---:|---|---|\n| Salary | $104,000 | In | In |\n| Her 401(k) elective deferral | $20,000 | Stays in | Comes out |\n| Cafeteria plan salary reduction for health coverage | $4,000 | Comes out | Comes out |\n| Bear's 401(k) match | $6,000 | Never in | Never in |\n\nHer FICA wages are $104,000 - $4,000 = $100,000, so Bear withholds 7.65% × $100,000 = $7,650. Her wages for income tax withholding are $104,000 - $20,000 - $4,000 = $80,000. The two bases differ by exactly the deferral, which is why $7,650 is the answer and not the $6,120 that the income tax base would give. See [Wages and Benefits Subject to FICA](/reg/business-law/government-regulation-of-business#wages-and-benefits-subject-to-fica).",
+      "followups": [
+        "Are employer-paid health premiums subject to FICA?",
+        "Do bonuses and commissions count as FICA wages?",
+        "Are tips subject to FICA withholding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00172.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the salary.** $104,000.\n2. **Keep the 401(k) deferral in.** Elective deferrals are excluded from income tax withholding, not from FICA, so the $20,000 stays.\n3. **Take out the cafeteria plan reduction.** Salary reductions for health coverage are not FICA wages: $104,000 - $4,000 = $100,000.\n4. **Leave out Bear's match.** Employer contributions to a qualified plan are not wages, so the $6,000 never enters.\n5. **Check the wage base.** $100,000 is below $184,500, so Social Security tax applies to all of it. Medicare has no cap.\n6. **Compute.** Social Security: 6.2% × $100,000 = $6,200. Medicare: 1.45% × $100,000 = $1,450. Total: $6,200 + $1,450 = $7,650.\n\nThe answer is $7,650.\n\nOn the exam, list the FICA base and the income tax base side by side. The 401(k) deferral is the one item in this question that belongs in one and not the other.",
+      "followups": [
+        "What if Ava's salary were $200,000 instead?",
+        "Does the deferral still count toward her Social Security benefits?",
+        "What does Bear pay as its own share of FICA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00172.mcq-explain-choices": 1,
+    "MCQ-REG-00172.mcq-concept": 1,
+    "MCQ-REG-00172.mcq-steps": 1
+  }
+}

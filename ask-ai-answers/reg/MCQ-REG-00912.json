@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00912",
+  "hash": "628969cc9c92",
+  "answers": [
+    {
+      "id": "MCQ-REG-00912.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 8 hours. A CPE rule like Nadia's has three parts, a total, an ethics component, and an accounting and auditing minimum for CPAs who perform attest work, and each part must be met on its own.\n\n**0 hours.** This looks only at the total. Nadia's 86 hours do exceed the 80-hour requirement, and her 4 ethics hours meet the ethics component, but she performs audits, so the 24-hour accounting and auditing minimum applies to her, and she has only 16.\n\n**2 hours.** This nets the 6 surplus hours (86 - 80) against the 8-hour shortfall: 8 - 6 = 2. Surplus hours count toward the total, but they are tax hours, and only accounting and auditing courses count toward the accounting and auditing minimum.\n\n**8 hours.** This is the answer: 24 - 16 = 8 more hours of accounting and auditing. Once she takes them, she meets all three parts, with 94 hours in all.\n\n**24 hours.** This applies the whole minimum as if she had taken no accounting and auditing courses. Her 16 hours count, so only the remaining 8 are needed.\n\n| Part of the rule | Required | Nadia | Short by |\n|---|---|---|---|\n| Total hours | 80 | 86 | 0 |\n| Ethics | 4 | 4 | 0 |\n| Accounting and auditing (attest CPAs) | 24 | 16 | 8 |\n\nHer nine years as a licensee do not affect the answer. If she misses the requirement, her board can decline to renew or suspend her license.",
+      "followups": [
+        "What if Nadia performed no attest work at all?",
+        "Do courses from unregistered sponsors count toward CPE?",
+        "Can the AICPA suspend a CPA who misses CPE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00912.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests continuing professional education, the requirement a CPA must keep meeting to keep a license active.\n\nThe idea: a license is not earned once and kept forever. Boards require CPAs to keep learning, and they shape that learning so that every CPA covers ethics and CPAs who sign attest reports stay current in accounting and auditing.\n\nThe rule: requirements vary by board, but a typical rule calls for about 40 hours a year, often measured as 80 hours over two years or 120 over three; a minimum number of hours in accounting and auditing for CPAs who perform attest work; an ethics component each reporting period; and courses from qualified sponsors, such as sponsors registered with NASBA. Each part is a separate test. A CPA who does not meet the requirement can face nonrenewal or suspension of the license.\n\nApplied to Nadia: her board's rule is 80 hours every two years, 4 hours of ethics, and 24 hours of accounting and auditing for attest CPAs. She has 86 hours, so the total is met, and 4 ethics hours, so ethics is met. She performs audits, so the 24-hour minimum applies, and her 16 hours leave her 8 short. Her 66 tax hours count toward the total but not toward the accounting and auditing minimum, so she needs 8 more accounting and auditing hours.\n\nThe chapter's list of typical CPE requirements is in [Continuing Professional Education](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#continuing-professional-education).",
+      "followups": [
+        "Who enforces CPE, the board or the AICPA?",
+        "How many CPE hours a year is typical?",
+        "Does a tax-only CPA need accounting and auditing hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00912.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each part of the rule.** Total 80 hours, ethics 4 hours, and, because Nadia performs audits, accounting and auditing 24 hours.\n2. **Test the total.** 66 + 4 + 16 = 86 hours, which is at least 80. Met.\n3. **Test ethics.** 4 hours against 4 required. Met.\n4. **Test accounting and auditing.** 16 hours against 24 required: 24 - 16 = 8 hours short.\n5. **Ask whether surplus hours help.** The 86 - 80 = 6 extra hours are tax courses, so they do not count toward the accounting and auditing minimum.\n6. **Answer.** Nadia must complete 8 more hours, all in accounting and auditing, for 94 hours in all.\n\nNadia needs 8 hours. On the exam, check each part of a CPE rule separately: meeting the total never cures a shortfall in a required subject.",
+      "followups": [
+        "What if 10 of her tax hours were auditing courses?",
+        "What if she had only 2 ethics hours?",
+        "What happens to her license if she falls short?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00912.mcq-explain-choices": 1,
+    "MCQ-REG-00912.mcq-concept": 1,
+    "MCQ-REG-00912.mcq-steps": 1
+  }
+}

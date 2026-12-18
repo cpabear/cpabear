@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00783",
+  "hash": "9742c6aa766d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00783.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. A debt service fund generally reports principal and interest when they are due, but an optional exception lets a government report a payment due early in the next year, no more than a month after year-end, in the year it provided the resources to the fund. Bear City uses the exception whenever GASB standards allow it.\n\n**$0.** This applies the when-due rule without the exception. Nothing was due by December 31, Year 1, but the January 10 payment is due only 10 days after year-end, and its resources were transferred to the debt service fund in December. Because Bear City's policy is to recognize early when allowed, it reports that payment as a Year 1 expenditure and liability.\n\n**$500,000.** This is the answer. The January 10 payment of principal and interest meets both conditions: the resources were provided during Year 1, and the payment is due within a month after year-end.\n\n**$537,500.** This adds the $37,500 of interest on the April 1 payment that built up from April 1 to December 31, Year 1: $500,000 + $37,500. The government-wide statements, on the accrual basis, do accrue interest as it builds up, but the debt service fund does not accrue interest on general long-term debt. Its one exception covers only payments due no more than a month after year-end, and the April 1 payment, interest included, is three months away.\n\n**$750,000.** This also recognizes the April 1 payment because its $250,000 was transferred in December too: $500,000 + $250,000. Having the resources in the fund is not enough. April 1 is three months after year-end, past the one-month limit, so the fund reports that payment when it is due in Year 2.",
+      "followups": [
+        "What if Bear City chose not to use the exception?",
+        "How would the government-wide statements report these bonds?",
+        "Would a payment due February 15 qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00783.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the one exception to the when-due rule for debt service.\n\n**The rule.** A governmental fund generally reports principal and interest on general long-term debt as expenditures when they are due. The fund measures current financial resources, so it reports no bonds payable and no interest accrued between payment dates. Accruing interest as it builds up is left to the government-wide statements, which use the accrual basis.\n\n**The exception.** When a government has provided resources to a **debt service fund** during the year for principal and interest due early in the next year, a short period of no more than a month, it may report the expenditure and the liability in the year it provided the resources. The exception runs the other way from the rest of this topic: it lets a fund recognize a payment before it is due, so the payment is reported in the same year as the resources set aside for it. Three things must line up:\n\n1. The resources were provided to the debt service fund during the current year.\n2. The payment is due no more than a month after year-end.\n3. The government chooses to use the exception, which is optional.\n\nBear City's two payments test it:\n\n| Payment | Resources provided in Year 1? | Due within a month? | Year 1 fund liability |\n|---|---|---|---:|\n| January 10, Year 2 | Yes | Yes, 10 days | $500,000 |\n| April 1, Year 2 | Yes | No, 3 months | $0 |\n\nSo the fund records the January payment at year-end:\n\n```journal\nDec 31, Year 1\nDr. Expenditures (principal and interest)[xp] 500,000\nCr. Bonds and interest payable[l] 500,000\n```\n\nThe April 1 payment, including its $37,500 of interest that built up in Year 1, waits in the fund until it is due. See [Liabilities That Are Not Yet Due](/far/specialized-reporting/governmental-accounting#liabilities-that-are-not-yet-due).",
+      "followups": [
+        "Does the exception apply to payments from the General Fund?",
+        "Why doesn't the fund accrue the $37,500 of interest?",
+        "When does the April 1 payment become an expenditure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00783.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the general rule.** In a debt service fund, principal and interest on general long-term debt are expenditures and liabilities when due. Nothing was due by December 31, Year 1, so the starting point is $0.\n2. **Test the January 10 payment for the exception.** Were its resources provided during Year 1? Yes, the General Fund transferred them in December. Is it due no more than a month after year-end? Yes, 10 days. Bear City uses the exception whenever it is allowed, so it reports a $500,000 liability.\n3. **Test the April 1 payment.** Its resources were transferred too, but April 1 is three months after year-end, past the one-month limit. It is not a Year 1 liability of the fund: $0.\n4. **Set aside the accrued interest.** The $37,500 of interest that built up on the second issue in Year 1 is not due until April 1, and the fund does not accrue interest on general long-term debt; only the government-wide statements do. It adds nothing.\n5. **Add it up.** $500,000 + $0 + $0 = $500,000.\n\nThe answer is $500,000.\n\nOn the exam, check two facts before applying the exception: where the resources are (in the debt service fund by year-end) and when the payment is due (no more than a month later). Resources on hand for a payment due later in the year never qualify.",
+      "followups": [
+        "Does the exception apply to claims and judgments?",
+        "What if the transfer had come in January, Year 2?",
+        "What entry records the January 10 payment in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00783.mcq-explain-choices": 2,
+    "MCQ-FAR-00783.mcq-concept": 2,
+    "MCQ-FAR-00783.mcq-steps": 2
+  }
+}

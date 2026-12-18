@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01196",
+  "hash": "1fea7dce838a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01196.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is inspecting new hires' signed acknowledgments of the code of conduct. Once internal audit passes the evaluation, the service auditor uses its work most where a test calls for the least judgment and carries the least risk.\n\n**Evaluating whether the change approval control is suitably designed.** Judging design means identifying the risks to the commitments and deciding whether the controls would meet the criteria. That calls for significant judgment, which the service auditor exercises itself.\n\n**Testing privileged access controls, which had deviations last year.** Privileged access is a higher-risk area, and last year's deviations raise the risk further. The higher the risk, the less the service auditor uses internal audit's work and the more it does itself.\n\n**Judging whether the deviations in access removal had a systematic cause.** Deciding whether deviations are isolated or systematic drives whether the sample is extended, which items are examined, and how the criterion is evaluated. That is a significant judgment the service auditor keeps.\n\n**Inspecting new hires' signed acknowledgments of the code of conduct.** This is the answer. Inspecting signed forms is routine, calls for little judgment, and concerns a lower-risk control, so it is where internal audit's work is most useful. The service auditor still tests the work, for example by reperforming some of the items, and describes it in the description of tests and results.\n\nThe audit committee's quarterly meetings do not affect the answer. The function's reporting line to the committee supports its objectivity, which the service auditor has already evaluated.",
+      "followups": [
+        "What three things are evaluated before using internal audit?",
+        "Does the opinion mention internal audit's work?",
+        "How does the service auditor test internal audit's work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01196.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how much the service auditor may rely on internal audit's work. Internal audit can save the service auditor time, but its staff are employees of the service organization, so the service auditor decides where their work fits and stays alone responsible for the opinion.\n\nThe rule has three steps:\n\n1. **Evaluate the function:** its objectivity (its place in the organization and the policies that keep it apart from the operations it tests), its competence, and whether it applies a systematic and disciplined approach, including quality control.\n2. **Match the use to the test:** the more judgment a test calls for, or the higher the risk, the less the service auditor uses internal audit's work and the more it does itself.\n3. **Test the work before using it,** for example by reperforming some of the items internal audit tested.\n\nApplied to Polar: the function reports to the audit committee and passed the evaluation, so the question turns on step 2. Inspecting signed acknowledgments is routine, low-judgment, low-risk work, and that is where internal audit's testing is most useful. Judging design, testing a control with past deviations, and deciding whether deviations are systematic stay with the service auditor.\n\nSee [Using Internal Audit's Work](/isc/soc-engagements/evaluating-soc-2-controls#using-internal-audits-work).",
+      "followups": [
+        "What if internal audit reported to the CIO?",
+        "How is internal audit's work shown in the report?",
+        "Can internal audit's work replace the service auditor's tests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01196.mcq-explain-choices": 1,
+    "MCQ-ISC-01196.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01630",
+  "hash": "5fc344b6de52",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01630.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is calculation relationships. A taxonomy does more than list elements: it records how they relate, and the calculation relationships are the part that says which elements add up to which totals.\n\n**Dimensions.** Dimensions are axes for breaking one concept down, such as revenue by segment or by geographic area. They let one element carry several values, one for each member of the axis, but they do not say that cash, receivables, inventories, and prepaid expenses sum to total current assets.\n\n**Calculation relationships.** This is the answer. Calculation relationships state how elements add up, such as current assets summing to total current assets. Software reads them to check that Polar's tagged line items agree with its tagged total.\n\n**Presentation relationships.** These set how elements are ordered and grouped for display, such as listing the four current assets under the caption Current assets. The question mentions that order, which makes this tempting, but presentation is about layout. Items can be grouped under a caption without any statement that they add up to a total.\n\n**References.** References link an element to the authoritative literature, such as the ASC paragraph behind it. They tell a user where a concept comes from, not how it combines with other concepts.\n\n| Component | What it tells software |\n|---|---|\n| Labels | What the element is called |\n| References | Where in the literature it comes from |\n| Calculation relationships | What it adds up to |\n| Presentation relationships | Where it appears and in what order |\n| Dimensions | How it is broken down |",
+      "followups": [
+        "What is the difference between XBRL and Inline XBRL?",
+        "Who maintains the U.S. GAAP Financial Reporting Taxonomy?",
+        "When may a filer create an extension element?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01630.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the parts of an XBRL taxonomy. XBRL (eXtensible Business Reporting Language) is an XML-based standard for tagging financial data so software can read it, and the tags come from a taxonomy: a dictionary of standardized elements. For financial statements, filers use the U.S. GAAP Financial Reporting Taxonomy, maintained by the FASB.\n\nA taxonomy holds several kinds of information about its elements:\n\n- **Elements:** individual concepts, such as Revenues or Assets.\n- **Labels:** human-readable names for each element.\n- **References:** links to the authoritative literature, such as the ASC paragraph.\n- **Calculation relationships:** how elements add up.\n- **Presentation relationships:** how elements are ordered and grouped for display.\n- **Dimensions:** axes for breaking data down, such as by segment.\n\nBecause the calculation relationships are part of the taxonomy, software can test a filing's arithmetic without a person reading it. Here the analyst's software checks that Polar's tagged cash, receivables, inventories, and prepaid expenses sum to its tagged total current assets, which is the job of the calculation relationships. The order in which the balance sheet lists those items under its caption comes from the presentation relationships, a separate component.\n\nSee [XBRL](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#xbrl).",
+      "followups": [
+        "Does the auditor's opinion cover the XBRL tags?",
+        "Which parts of a filing must be tagged?",
+        "Why should filers prefer standard elements over extensions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01630.mcq-explain-choices": 1,
+    "MCQ-BAR-01630.mcq-concept": 1
+  }
+}

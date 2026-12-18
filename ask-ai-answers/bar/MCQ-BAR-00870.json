@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00870",
+  "hash": "71c4b8d11468",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00870.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $446,511: a capital outlay expenditure of $346,511 at commencement plus the $100,000 payment on December 31.\n\n**$100,000.** This reports only the December 31 payment, as if the lease were an ordinary rental with no lease liability. A four-year lease is not short-term, so at commencement the general fund also reports a capital outlay expenditure equal to the initial lease liability, $346,511.\n\n**$107,419.** This is the government-wide expense: amortization of $346,511 / 4 = $86,628 plus interest of $346,511 × 6% = $20,791. A governmental fund does not amortize a lease asset. It reports capital outlay at commencement and debt service when payments come due.\n\n**$346,511.** This reports only the capital outlay at commencement: $100,000 × 3.465106 = $346,511. The $100,000 paid on December 31 is also a Year 2 expenditure, reported as debt service: $20,791 of interest and $100,000 - $20,791 = $79,209 of principal.\n\n**$446,511.** This is the answer: $346,511 + $100,000. The capital outlay is offset by a $346,511 other financing source, so fund balance falls by only the $100,000 paid.\n\nThe 10-year useful life is there to distract. It matters only government-wide, where the lease asset is amortized over the shorter of the lease term and the useful life, here four years.",
+      "followups": [
+        "What other financing source does the fund report?",
+        "What if the lease ran only 12 months?",
+        "How is the Year 3 payment split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00870.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a governmental fund reports a lease as lessee under GASB 87.\n\nThe idea: a lease gives the government the right to use an asset in exchange for a stream of payments, much like buying the asset with borrowed money. A governmental fund already has a pattern for that: buying a capital asset is a capital outlay expenditure, and long-term borrowing is an other financing source. So it reports a lease the same way.\n\nThe rule:\n\n- **At commencement**, the fund reports a capital outlay expenditure and an other financing source, each equal to the initial lease liability, the present value of the payments expected during the lease term. Neither the lease asset nor the lease liability goes on the fund balance sheet.\n- **Each payment** is a debt service expenditure, split between principal and interest, recognized when due.\n\n| Grizzly County, Year 2 | General fund | Government-wide |\n|---|---|---|\n| January 1 | Capital outlay $346,511; other financing source $346,511 | Lease asset and lease liability of $346,511 |\n| December 31 payment | Debt service: interest $20,791, principal $79,209 | Interest expense $20,791; liability reduced by $79,209 |\n| Amortization | None | $86,628 |\n| Total expenditures or expenses | $446,511 | $107,419 |\n\nThe initial liability is $100,000 × 3.465106 = $346,511, and interest is $346,511 × 6% = $20,791. The fund's expenditures are $346,511 + $100,000 = $446,511. See [Leases Paid from Governmental Funds](/bar/governmental-financial-statements/governmental-funds-financial-statements#leases-paid-from-governmental-funds).",
+      "followups": [
+        "Why does the fund report an other financing source for a lease?",
+        "When is a lease short-term under GASB 87?",
+        "What does the reconciliation do with the capital outlay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00870.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the initial lease liability.** $100,000 × 3.465106 = $346,510.60, or $346,511.\n2. **Record commencement.** On January 1, the general fund reports a capital outlay expenditure of $346,511, and an other financing source of the same amount.\n3. **Split the December 31 payment.** Interest: $346,511 × 6% = $20,791. Principal: $100,000 - $20,791 = $79,209. Both are debt service expenditures, totaling $100,000.\n4. **Add the expenditures.** $346,511 + $100,000 = $446,511.\n5. **Ignore the useful life.** The fund records no amortization; the 10-year life matters only government-wide.\n\nThe answer is $446,511.\n\nOn the exam, a lease in a governmental fund produces expenditures twice in its first year when the first payment falls in that year: capital outlay at commencement, then debt service at payment.",
+      "followups": [
+        "What is the lease's net effect on fund balance for Year 2?",
+        "What would the lease liability be at December 31, Year 2?",
+        "Does the fund ever report the lease liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00870.mcq-explain-choices": 1,
+    "MCQ-BAR-00870.mcq-concept": 1,
+    "MCQ-BAR-00870.mcq-steps": 1
+  }
+}

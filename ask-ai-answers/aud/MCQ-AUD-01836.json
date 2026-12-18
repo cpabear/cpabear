@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01836",
+  "hash": "efaf14c6d5f3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01836.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. The pro forma adjustment adds only the interest that the historical income statement leaves out, so that the pro forma column shows a full year of interest, as management assumes.\n\n**$30,000.** This is the interest for October through December: $2,400,000 × 5% × 3/12 = $30,000. Polar's historical income statement already includes it, so adding it would count it twice. It is the part of the year that needs no adjustment.\n\n**$67,500.** This takes the right nine months, $90,000, and nets a tax effect into it: $90,000 × (1 - 25%) = $67,500. Interest expense is a pretax amount. The 25% rate bears on income tax expense, not on the interest the adjustment adds.\n\n**$90,000.** This is the answer. A full year's interest is $2,400,000 × 5% = $120,000. The historical statement already has $30,000, so the adjustment adds $120,000 - $30,000 = $90,000, the interest for January through September.\n\n**$120,000.** This adds a full year's interest without subtracting the $30,000 already recorded. The pro forma column would then show $150,000 of interest on the loan, more than a full year at 5%.\n\nIn an examination, this check falls under the second matter the opinion addresses: whether the pro forma adjustments give appropriate effect to management's assumptions. The first matter, whether a full year at 5% is a reasonable assumption, and the third, whether the column adds the adjustment to the historical amounts correctly, are separate checks.",
+      "followups": [
+        "What else does a pro forma examination opinion cover?",
+        "What if the acquisition had occurred on July 1?",
+        "Does the CPA re-audit Polar's historical income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01836.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a practitioner checks in a pro forma examination, here whether an adjustment gives appropriate effect to management's assumption.\n\nThe idea: pro forma information starts from historical amounts, which were already audited or reviewed, and layers management's adjustments on top. The practitioner focuses on what management adds: are its assumptions reasonable, do the adjustments follow from them, and are the adjustments added to the historical amounts correctly?\n\nThe rule: an examination opinion on pro forma financial information addresses whether management's assumptions provide a reasonable basis for presenting the significant effects directly attributable to the transaction, whether the pro forma adjustments give appropriate effect to those assumptions, and whether the pro forma column reflects the proper application of those adjustments to the historical amounts. The opinion does not cover the historical statements themselves.\n\nApplied to Polar: management assumes the $2,400,000 loan was outstanding all of Year 2 at 5%, which means $120,000 of interest. The historical income statement already has the $30,000 for October through December. An adjustment gives appropriate effect to the assumption only if it adds the missing nine months, $90,000. Adding $120,000 would overstate interest, and adding $67,500 would mix a tax effect into a pretax line.\n\nSee [What the Pro Forma Report Covers](/aud/attestation-and-review-engagements/attestation-engagements#what-the-pro-forma-report-covers) for a similar worked example.",
+      "followups": [
+        "How would the CPA check the pro forma column?",
+        "Why doesn't the opinion cover the historical statements?",
+        "What does the report say about predicting actual results?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01836.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the full-year interest under the assumption.** $2,400,000 × 5% = $120,000.\n2. **Find what the historical statement already has.** The loan was outstanding from October 1 to December 31, 3 months: $120,000 × 3/12 = $30,000.\n3. **Subtract to get the adjustment.** $120,000 - $30,000 = $90,000, the interest for January through September.\n4. **Check the line.** The question asks for interest expense, a pretax amount, so the 25% tax rate does not enter this adjustment.\n\nThe adjustment adds $90,000. On the exam, always ask what the historical column already contains before sizing a pro forma adjustment.",
+      "followups": [
+        "What if the loan carried 6% interest instead?",
+        "What if Polar had acquired Cub Co. on April 1?",
+        "How does the CPA judge whether the 5% assumption is reasonable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01836.mcq-explain-choices": 1,
+    "MCQ-AUD-01836.mcq-concept": 1,
+    "MCQ-AUD-01836.mcq-steps": 1
+  }
+}

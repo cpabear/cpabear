@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01242",
+  "hash": "bf8dad4a394e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01242.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. A liquidating dividend returns part of the stockholders' investment, so it is charged to paid-in capital, usually APIC. A dividend is liquidating to the extent it exceeds retained earnings, or when the board declares it a return of capital.\n\n**$0.** This charges the whole $800,000 to retained earnings because the $2,400,000 balance could absorb it. Exceeding retained earnings is only one trigger. Kodiak's board declared $300,000 a return of capital, which makes that part liquidating even though retained earnings is ample.\n\n**$300,000.** This is the answer. The part equal to depletion is the return of capital the board announced, and it is charged to APIC. The rest distributes earnings.\n\n**$500,000.** This is the part of the dividend equal to Year 2 net income, which distributes earnings and is charged to retained earnings. It is the other half of the entry, not the APIC debit.\n\n**$800,000.** This charges the whole dividend to APIC, as if any dividend from a mining company returned capital. Only the part based on depletion does; the part equal to net income is an ordinary dividend.\n\n```journal\nDr. Retained Earnings[e] 500,000\nDr. Additional Paid-in Capital[e] 300,000\n    Cr. Dividends Payable[l] 800,000\n```\n\nEither way, total stockholders' equity falls by the full $800,000. The split tells stockholders how much of what they received was their own capital coming back.",
+      "followups": [
+        "What if retained earnings had been only $600,000?",
+        "Must Kodiak tell stockholders the liquidating amount?",
+        "Does the liquidating part change total stockholders' equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01242.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a dividend that distributes earnings and one that returns capital. Most dividends pay out profits, so they come out of retained earnings. A **liquidating dividend** gives back part of what stockholders invested, so it comes out of paid-in capital instead.\n\nThe rule: a dividend is liquidating, and charged to paid-in capital (usually APIC), to the extent that it exceeds retained earnings, **or** when the board declares it a return of capital. Mining and oil companies sometimes pay dividends equal to net income plus depletion; the part based on depletion is liquidating, and the company tells stockholders how much of each dividend it is.\n\nApplied to Kodiak: its retained earnings of $2,400,000 could cover the whole $800,000, so the first trigger does not apply. The second one does: the board declared that $300,000, equal to Year 2 depletion, is a return of capital. That $300,000 is debited to APIC, and the $500,000 equal to net income is debited to retained earnings. Total equity falls by $800,000, and dividends payable of $800,000 is a liability from the declaration date.\n\nThe chapter covers this in [Liquidating Dividends](/far/equity/stockholders-equity#liquidating-dividends).",
+      "followups": [
+        "How is a dividend that exceeds retained earnings split?",
+        "Does a liquidating dividend create a liability at declaration?",
+        "How would a property dividend be measured instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01242.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the dividend by source.** $500,000 equals net income; $300,000 equals depletion and was declared a return of capital.\n2. **Check the retained earnings limit.** Retained earnings of $2,400,000 covers the $500,000 earnings part, so nothing more is liquidating.\n3. **Charge the return of capital to APIC.** Debit APIC $300,000.\n4. **Charge the earnings part to retained earnings.** Debit retained earnings $500,000.\n5. **Credit the liability.** Dividends payable $800,000.\n\nKodiak debits APIC for $300,000. On the exam, test both triggers for a liquidating dividend: the amount above retained earnings, and any part the board calls a return of capital.",
+      "followups": [
+        "How much would hit APIC if retained earnings were $400,000?",
+        "What is the total effect on stockholders' equity?",
+        "Is the dividend payable a current liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01242.mcq-explain-choices": 1,
+    "MCQ-FAR-01242.mcq-concept": 1,
+    "MCQ-FAR-01242.mcq-steps": 1
+  }
+}

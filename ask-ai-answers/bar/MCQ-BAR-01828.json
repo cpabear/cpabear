@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01828",
+  "hash": "7f25e7114dd4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01828.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,290,000. Interfund services provided and used between functions are not eliminated in the government-wide statement of activities, because they reflect real costs of the buying function at real prices. Loans and transfers are what get eliminated or reclassified, along with internal service fund billings.\n\n**$4,200,000.** This eliminates both water bills to other funds, as if every interfund activity disappeared in the government-wide statements. When the utility sells water to city departments or to the transit system at standard rates, the buyers really incur a water cost, and the utility really earns charges for services.\n\n**$4,220,000.** This removes the $70,000 billed to the general fund, treating a service between governmental and business-type activities like a loan or a transfer. Crossing balances become internal balances and crossing transfers go on the transfers line, but a crossing service stays as revenue of one column and expense of the other.\n\n**$4,270,000.** This removes the $20,000 billed to the transit fund because both funds are in business-type activities. Eliminating within a column is the rule for loans and transfers. Services between functions are not eliminated, even inside one column.\n\n**$4,290,000.** This is the answer: $3,000,000 + $70,000 + $20,000 + $1,200,000.\n\nThe $400,000 operating subsidy is a transfer between governmental and business-type activities. It appears on the transfers line, not among program revenues, so it belongs in none of these totals.",
+      "followups": [
+        "How are motor pool billings to departments treated government-wide?",
+        "Is the general fund's unpaid water bill an internal balance?",
+        "Where does the transit fund's water cost appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01828.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which interfund activity survives in the government-wide statements. The idea: the government-wide statements remove internal flows that would double-count, but a sale of services at real prices is not a double count. The buying function really uses the water, and the utility really earns the money.\n\nThe rule, by kind:\n\n| Kind | Same column | Different columns |\n|---|---|---|\n| Loans | Eliminated | Internal balances |\n| Transfers | Eliminated | Transfers line |\n| Services | Not eliminated between functions | Not eliminated |\n| Reimbursements | Already removed in the funds | Already removed in the funds |\n\nInternal service fund billings are the exception for services: they are eliminated so the internal service fund's costs are not counted twice.\n\nApplied here: the water sold to the general fund's departments crosses columns and stays, so business-type activities report $70,000 of charges for services and the departments' functions report the expense. The water sold to the transit system is within business-type activities but between two functions, water and transit, so it stays too. Charges for services are $3,000,000 + $70,000 + $20,000 + $1,200,000 = $4,290,000, and the $400,000 subsidy goes on the transfers line.\n\nThe chapter's section on [Eliminations in the Government-Wide Statements](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#eliminations-in-the-government-wide-statements) explains the exception for internal service funds.",
+      "followups": [
+        "How does the $400,000 subsidy appear on the transfers line?",
+        "Why are internal service fund billings eliminated?",
+        "Do internal balances change total net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01828.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the inflows that could be charges for services.** Water to outsiders, $3,000,000; water to the general fund, $70,000; water to the transit fund, $20,000; fares, $1,200,000.\n2. **Test the interfund water bills.** Both are interfund services at standard rates between functions, and the seller is not an internal service fund. Neither is eliminated.\n3. **Set aside the subsidy.** The $400,000 is a transfer between governmental and business-type activities, reported on the transfers line, not as program revenue.\n4. **Add the charges for services.** $3,000,000 + $70,000 + $20,000 + $1,200,000 = $4,290,000.\n\nThe answer is $4,290,000. On the exam, ask first whether an interfund item is a service at external prices; if it is, and the seller is not an internal service fund, it stays.",
+      "followups": [
+        "What if an internal service fund had billed the departments?",
+        "What do business-type activities show on the transfers line?",
+        "How would an unpaid water bill be reported government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01828.mcq-explain-choices": 1,
+    "MCQ-BAR-01828.mcq-concept": 1,
+    "MCQ-BAR-01828.mcq-steps": 1
+  }
+}

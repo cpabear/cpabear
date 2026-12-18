@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01401",
+  "hash": "6522deacec0a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01401.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $108,352. The present value of the cost of buying is the purchase price less the present values of the depreciation tax savings and the after-tax salvage, all discounted at the after-tax cost of debt.\n\n**$108,352.** This is the answer. The after-tax cost of debt is 10% × (1 - 20%) = 8%. Depreciation of $50,000 a year saves $10,000 of tax a year: $10,000 × 2.577097 = $25,771. The salvage brings $25,000 × 80% = $20,000 after tax: $20,000 × 0.793832 = $15,877. Then $150,000 - $25,771 - $15,877 = $108,352.\n\n**$110,105.** This discounts at the 10% pretax rate: $150,000 - $10,000 × 2.486852 - $20,000 × 0.751315 = $150,000 - $24,869 - $15,026 = $110,105. Interest is deductible, so borrowing really costs Polar 8% after tax. Leasing substitutes for borrowing, so the after-tax cash flows are discounted at 8%.\n\n**$124,229.** This leaves out the salvage: $150,000 - $25,771. When Polar buys, it owns the residual value; under a lease, the equipment would go back to the lessor. The $20,000 Polar keeps after tax is worth $15,877 today.\n\n**$134,123.** This leaves out the depreciation tax shield: $150,000 - $15,877. Owning the equipment lets Polar deduct depreciation, worth $25,771 in present value.\n\nWhy start from $150,000? Polar borrows the full price, and at the 8% after-tax rate, the after-tax loan payments have a present value equal to the amount borrowed. So the price paid today can stand in for the loan.\n\nFor comparison, leasing would cost $58,000 × 80% × 2.577097 = $119,577, so buying is cheaper by about $11,225.",
+      "followups": [
+        "How is the after-tax cost of leasing computed?",
+        "What qualitative factors could still favor leasing?",
+        "Why aren't the interest payments listed separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01401.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the lease-or-buy decision. Leasing and buying with borrowed money are two ways to get the use of the same asset, so the comparison is between the present values of their after-tax costs. The alternative with the lower present value of cost wins.\n\nThe rules:\n\n- Discount at the after-tax cost of debt, because leasing substitutes for borrowing: here 10% × (1 - 20%) = 8%.\n- Buying: the price, less the tax saved by depreciation, less the after-tax salvage value, which belongs to the buyer. At the after-tax cost of debt, the after-tax loan payments are worth exactly the amount borrowed, so the price can stand in for the loan.\n- Leasing: the lease payments after tax, since they are deductible.\n\nApplied to Polar:\n\n| Item | Computation | Present value |\n|---|---|---:|\n| Purchase price | | $150,000 |\n| Depreciation tax savings | $10,000 × 2.577097 | (25,771) |\n| After-tax salvage | $20,000 × 0.793832 | (15,877) |\n| Cost of buying | | $108,352 |\n\nLeasing would cost $46,400 a year after tax, worth $119,577, so buying is cheaper before qualitative factors such as maintenance terms and the risk of obsolescence, which a lessor usually bears.\n\nThe chapter's section on [Lease or Buy Decisions](/bar/business-analysis-prospective/investment-alternatives#lease-or-buy-decisions) works a full example.",
+      "followups": [
+        "Why is the after-tax cost of debt the discount rate?",
+        "Who bears obsolescence risk under a lease?",
+        "What lease payment would make Polar indifferent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01401.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **After-tax cost of debt.** 10% × (1 - 20%) = 8%. Use the 8% column.\n2. **Depreciation.** $150,000 ÷ 3 = $50,000 a year.\n3. **Tax shield.** $50,000 × 20% = $10,000 a year, worth $10,000 × 2.577097 = $25,771.\n4. **After-tax salvage.** Fully depreciated, so all taxable: $25,000 × 80% = $20,000, worth $20,000 × 0.793832 = $15,877.\n5. **Cost of buying.** $150,000 - $25,771 - $15,877 = $108,352.\n6. **Compare (optional).** Leasing: $58,000 × 80% × 2.577097 = $119,577, so buying costs less.\n\nThe answer is $108,352. On the exam, convert the loan rate to after tax first, then use only that rate's factors.",
+      "followups": [
+        "What if the equipment had no salvage value?",
+        "How would a 25% tax rate change the cost?",
+        "Does the 10% loan's interest change the cost of buying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01401.mcq-explain-choices": 1,
+    "MCQ-BAR-01401.mcq-concept": 1,
+    "MCQ-BAR-01401.mcq-steps": 1
+  }
+}

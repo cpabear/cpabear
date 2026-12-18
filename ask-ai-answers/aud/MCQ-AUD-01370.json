@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01370",
+  "hash": "368a82f9063f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01370.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Inventory may be materially misstated, and more work is needed.\" A sample's projected misstatement is compared with tolerable misstatement, and a projection above it means the balance may be materially misstated.\n\n**Fairly stated, below overall materiality.** It is true that $165,000 is below $300,000, but overall materiality is the wrong yardstick for a sample. It is used at the end of the audit to evaluate the total of uncorrected misstatements across the statements. A sample's result is judged against the tolerable misstatement set for it.\n\n**Fairly stated, below performance materiality.** It is also true that $165,000 is below $210,000. But tolerable misstatement may equal performance materiality or be set lower, and the auditor set it at $150,000 for this sample. Having chosen that limit, the auditor measures the projection against it.\n\n**Statements materially misstated, opinion modified.** This jumps too far. A projection above tolerable misstatement says the balance may be materially misstated, not that the statements are. The auditor first does more work, and the opinion depends on the uncorrected misstatements left at the end, evaluated against overall materiality.\n\n**May be materially misstated, more work needed.** This is the answer. Tolerable misstatement is the most misstatement in a population the auditor can accept and still conclude that the population is fairly stated. The $165,000 projection exceeds the $150,000 limit, so the auditor cannot reach that conclusion yet.\n\n| Amount | Value | Role |\n|---|---:|---|\n| Overall materiality | $300,000 | Evaluate uncorrected misstatements at the end |\n| Performance materiality | $210,000 | Plan and perform procedures |\n| Tolerable misstatement | $150,000 | Judge this sample's result |\n| Clearly trivial | $12,000 | Decide which misstatements to accumulate |",
+      "followups": [
+        "What if the projection were $145,000, just under the limit?",
+        "How does the PCAOB use the term tolerable misstatement?",
+        "What is the clearly trivial amount used for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01370.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests tolerable misstatement: how performance materiality carries down to a single sample.\n\nIn plain English, when the auditor tests a sample, it needs a limit to judge the result against: the most misstatement it can accept in the population and still call the balance fairly stated. That limit is tolerable misstatement. If the sample suggests more than that, the auditor cannot yet conclude the balance is fine.\n\nThe rule: tolerable misstatement is the application of performance materiality to a particular sampling procedure. It may equal performance materiality or be set lower. If the projected misstatement from the sample approaches or exceeds tolerable misstatement, the auditor concludes the balance may be materially misstated and performs more work. Under PCAOB standards, tolerable misstatement is also the account-level amount that plays the role of performance materiality.\n\nApplied to Cub: performance materiality is $210,000, and the auditor set tolerable misstatement for the inventory sample lower, at $150,000. The sample projects $165,000 of misstatement to the $4,800,000 balance. That exceeds $150,000, so the auditor concludes inventory may be materially misstated and performs more work. Overall materiality of $300,000 is for evaluating the uncorrected misstatements at the end, not for judging one sample.\n\nSee [Tolerable Misstatement](/aud/audit-planning-and-risk-assessment/materiality#tolerable-misstatement) for the chapter's receivables example.",
+      "followups": [
+        "What term does AS 2105 use instead of performance materiality?",
+        "How does the clearly trivial amount differ from tolerable misstatement?",
+        "Can tolerable misstatement ever exceed performance materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01370.mcq-explain-choices": 1,
+    "MCQ-AUD-01370.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00706",
+  "hash": "1abe982acc7e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00706.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is report 3122. Under FOB destination terms, the seller owned those goods until they arrived on January 3, so neither the goods nor the payable belongs in Bear's December 31, Year 1, balance sheet. Bear correctly left the goods out of inventory but recorded the payable in December, which overstates accounts payable and purchases.\n\n**Report 3118.** The goods were shipped FOB shipping point on December 26 and received on December 30, before the count. They were counted, and the payable was recorded in December. Inventory and payable are in the same period, so the cutoff is proper.\n\n**Report 3120.** These goods were shipped FOB destination, so Bear owned them once they were delivered, and they arrived on December 31. This is the last receiving report before the count, so the goods were counted, and the December payable matches. Proper.\n\n**Report 3121.** These goods arrived on January 2, after the count, which makes them look like a year-end error. But they were shipped FOB shipping point on December 29, so Bear owned them from that date. Including them in year-end inventory as goods in transit, with a December payable, is proper.\n\n**Report 3122.** This is the answer. The goods were in transit at year-end under FOB destination, so they still belonged to the seller. Leaving them out of inventory is right; recording the payable in December is not. The goods and the payable both belong in January.",
+      "followups": [
+        "How does the auditor use the last receiving report number?",
+        "What would a sales cutoff error look like for Bear?",
+        "What if goods arrived December 31 but went unrecorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00706.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests purchases cutoff: making sure inventory and the related payable land in the right period, together.\n\nTwo rules decide each item. First, ownership of goods in transit follows the shipping terms:\n\n| Terms | Buyer owns the goods from |\n|---|---|\n| FOB shipping point | Shipment |\n| FOB destination | Delivery |\n\nSecond, the goods and the payable go together. Goods Bear owns at year-end belong in inventory with a December payable; goods it does not own yet belong in neither.\n\nThe auditor tests this with the receiving report numbers it recorded at the count. Report 3120 was the last one used before the count, so goods on reports through 3120 should be in the count with December payables, and goods on later reports should be excluded from both, unless Bear already owned them in transit at year-end.\n\nApplied to Bear's four reports:\n\n- **3118 and 3120** arrived by December 31 and are in inventory with December payables: proper.\n- **3121** arrived January 2 but was shipped FOB shipping point on December 29, so Bear owned the goods at year-end: including them with a December payable is proper.\n- **3122** was shipped FOB destination and arrived January 3, so the seller owned the goods at year-end. Bear left them out but recorded the payable in December, which overstates payables and purchases.\n\nAn inventory cutoff error always has a partner, here accounts payable. See [Cutoff and Ownership](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#cutoff-and-ownership).",
+      "followups": [
+        "How would a sales cutoff test use shipping documents?",
+        "What if report 3121 had been shipped FOB destination?",
+        "Why record the last shipping document at the count too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00706.mcq-explain-choices": 1,
+    "MCQ-AUD-00706.mcq-concept": 1,
+    "MCQ-AUD-00706.mcq-remember": 1
+  }
+}

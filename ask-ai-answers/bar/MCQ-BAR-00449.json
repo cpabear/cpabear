@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00449",
+  "hash": "2332dda49e87",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00449.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000,000. Discounting the two free cash flows and the terminal value gives an enterprise value of about $12,000,000, and equity value is enterprise value less debt plus cash: $12,000,000 - $3,500,000 + $500,000 = $9,000,000.\n\n**$9,000,000.** This is the answer. The present values are $1,100,000 × 0.909091 ≈ $1,000,000 for Year 1, $1,210,000 × 0.826446 ≈ $1,000,000 for Year 2, and $12,100,000 × 0.826446 ≈ $10,000,000 for the terminal value, about $12,000,000 in total. Subtracting the $3,500,000 of debt and adding the $500,000 of cash leaves $9,000,000 for the shareholders.\n\n**$10,000,000.** This discounts the terminal value for only one period: $12,100,000 × 0.909091 ≈ $11,000,000, which makes enterprise value about $13,000,000 and equity value $13,000,000 - $3,500,000 + $500,000 = $10,000,000. The terminal value is stated as of the end of Year 2, so it is discounted for two periods, like the Year 2 cash flow.\n\n**$11,100,000.** This adds the terminal value without discounting it: $1,000,000 + $1,000,000 + $12,100,000 = $14,100,000, less $3,500,000 plus $500,000. A terminal value is a future amount, the value at the end of the forecast of the cash flows beyond it, so it must be brought back to today like any other.\n\n**$12,000,000.** This is enterprise value, the value of the whole business to all capital providers. The lenders' $3,500,000 claim comes ahead of the shareholders', so it is subtracted, and the target's $500,000 of cash is added.\n\nThe $6,000,000 book value of equity is there to distract. It is an accounting figure, not a measure of what the target's future cash flows are worth, so it does not enter a DCF valuation.",
+      "followups": [
+        "Why is cash added back to reach equity value?",
+        "How would an EBITDA multiple value this target instead?",
+        "How do synergies affect what Panda should pay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00449.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests discounted cash flow (DCF) valuation and the step from enterprise value to equity value.\n\nThe idea: a business is worth what it will generate in cash, measured in today's dollars. A DCF valuation projects free cash flows for a few years, adds a terminal value for all the years beyond the forecast, and discounts everything back to today:\n\n$$\\text{Value} = \\sum_{t=1}^{n} \\frac{\\text{FCF}_t}{(1 + r)^t} + \\frac{\\text{Terminal Value}}{(1 + r)^n}$$\n\nTwo points carry most of the weight. First, the terminal value is stated as of the end of the forecast period, year n, so it is discounted for n periods, the same as the last year's cash flow. Second, free cash flow is available to all capital providers, so the result is **enterprise value**, the value of the whole business. To find what the shareholders own, subtract the debt, whose claim comes first, and add the cash.\n\nFor Panda's target:\n\n| Item | Amount | Factor | Present value |\n|---|--:|--:|--:|\n| Year 1 free cash flow | $1,100,000 | 0.909091 | ≈ $1,000,000 |\n| Year 2 free cash flow | 1,210,000 | 0.826446 | ≈ 1,000,000 |\n| Terminal value, end of Year 2 | 12,100,000 | 0.826446 | ≈ 10,000,000 |\n| Enterprise value | | | ≈ $12,000,000 |\n| Less: debt | | | (3,500,000) |\n| Add: cash | | | 500,000 |\n| Equity value | | | $9,000,000 |\n\nThe book value of equity plays no part: it records past transactions, not future cash. That is why the target's equity is worth about $9,000,000. See [Valuing an Acquisition Target](/bar/business-analysis-prospective/economic-and-market-influences#valuing-an-acquisition-target).",
+      "followups": [
+        "What should Panda compare the $9,000,000 with?",
+        "Why does a higher discount rate lower the value?",
+        "What does the terminal value represent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00449.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Discount the Year 1 cash flow.** $1,100,000 × 0.909091 ≈ $1,000,000.\n2. **Discount the Year 2 cash flow.** $1,210,000 × 0.826446 ≈ $1,000,000.\n3. **Discount the terminal value.** It is stated at the end of Year 2, so use the two-period factor: $12,100,000 × 0.826446 ≈ $10,000,000.\n4. **Add for enterprise value.** $1,000,000 + $1,000,000 + $10,000,000 = $12,000,000.\n5. **Convert to equity value.** Subtract debt and add cash: $12,000,000 - $3,500,000 + $500,000 = $9,000,000.\n6. **Ignore book value.** The $6,000,000 book value of equity does not measure future cash flows and is not used.\n\nThe answer is $9,000,000.\n\nOn the exam, match each amount to the date it is stated at before choosing a factor. A terminal value \"at the end of Year 2\" takes the Year 2 factor, not the Year 1 factor and not none at all.",
+      "followups": [
+        "What if the terminal value were stated at Year 3?",
+        "How would $1,000,000 more debt change the equity value?",
+        "How do I get from equity value back to enterprise value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00449.mcq-explain-choices": 2,
+    "MCQ-BAR-00449.mcq-concept": 2,
+    "MCQ-BAR-00449.mcq-steps": 2
+  }
+}

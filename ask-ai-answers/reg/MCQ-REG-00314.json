@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00314",
+  "hash": "a1bca4570fe6",
+  "answers": [
+    {
+      "id": "MCQ-REG-00314.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 39 years; 15 years. A store building leased to businesses is nonresidential real property, and parking lots, curbs, and sidewalks are land improvements, a class of their own.\n\n**27.5 years; 15 years.** This gets the paving right but treats the building as residential rental property because Panda rents it out. Renting is not the test. The 27.5-year class is for buildings rented as homes, such as apartments. Stores leased to retail tenants are nonresidential real property, 39-year property, like offices and warehouses.\n\n**39 years; 39 years.** This gets the building right but lumps the parking lot, curbs, and sidewalks in with it. Land improvements are a separate MACRS class with a 15-year recovery period, so they are recovered much faster than the building they serve.\n\n**39 years; not depreciable.** This treats the paving as part of the land. Land itself is never depreciable, which is why the $400,000 allocated to it gets no depreciation. But improvements made to land, such as parking lots, sidewalks, and fences, wear out and are 15-year property.\n\n**39 years; 15 years.** This is the answer. The store building is nonresidential real property with a 39-year recovery period, and the $200,000 of paving, curbs, and sidewalks is a land improvement with a 15-year recovery period.\n\nThe $30,000 of office furniture is there to distract. It is 7-year property, but the question does not ask about it.",
+      "followups": [
+        "What if the building held apartments instead of stores?",
+        "What depreciation method do the parking lot and curbs use?",
+        "Is the parking lot eligible for bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00314.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how MACRS sorts property into recovery periods. Every depreciable asset gets a recovery period based on its class, not on how long the owner expects to use it. Real estate purchases are where candidates slip, because one price covers three different kinds of property.\n\n| Part of the purchase | Class | Recovery period |\n|---|---|---|\n| Land | Not depreciable | None |\n| Parking lot, curbs, sidewalks | Land improvements | 15 years |\n| Store building | Nonresidential real property | 39 years |\n\nTwo distinctions do the work here. First, a building's class depends on who it houses. Residential rental property, at 27.5 years, is for buildings rented as homes. Stores, offices, and warehouses are nonresidential real property at 39 years, whether the owner uses them or leases them to others. Panda leases its building to retail tenants, so it is 39-year property.\n\nSecond, land and land improvements are different things. Land never wears out and is never depreciated. Paving, curbs, sidewalks, and fences do wear out, so they are recovered over 15 years.\n\nSo the building is 39-year property and the paving 15-year property: 39 years; 15 years. The office furniture, at 7 years, is a third class the question leaves aside. See [Recovery Periods](/reg/property-transactions/cost-recovery-depreciation-and-amortization#recovery-periods).",
+      "followups": [
+        "Which recovery period applies to qualified improvement property?",
+        "What class does property with no assigned class get?",
+        "How is a building with shops and apartments classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00314.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note what is asked, and in what order.** The building first, then the parking lot, curbs, and sidewalks. The land and the furniture are not asked about.\n2. **Classify the building.** It is a strip shopping center leased to retail tenants. Stores are nonresidential real property, so the recovery period is 39 years. Renting it out does not make it residential; that class is for buildings rented as homes.\n3. **Classify the paving.** Parking lots, curbs, and sidewalks are land improvements, which are 15-year property. They are not part of the building, and they are not land.\n4. **Set aside the rest.** The $400,000 of land is never depreciable. The $30,000 of office furniture is 7-year property.\n5. **Answer in the order asked.** Building, then paving: 39 years; 15 years.\n\nOn the exam, the dollar amounts in a recovery-period question are often there only to make it look like a computation. Classify each asset first, and you may find no arithmetic is needed.",
+      "followups": [
+        "What if Panda used the building for its own offices?",
+        "Why is the land never depreciated?",
+        "How would the furniture be depreciated in its first year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00314.mcq-explain-choices": 1,
+    "MCQ-REG-00314.mcq-concept": 1,
+    "MCQ-REG-00314.mcq-steps": 1
+  }
+}

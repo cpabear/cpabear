@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00829",
+  "hash": "93e909e858e4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00829.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to discuss it with management and decide whether revision is needed. The omitted procedure, once performed, revealed a fact that existed at the report date and would have changed the report, so the firm now follows the requirements for subsequently discovered facts, which start with management.\n\n**Discuss it with management and decide whether revision is needed.** This is the answer. The lawsuit was filed in November, Year 1, and will probably result in a material loss that Ursa neither accrued nor disclosed. That fact existed at the report date. For a subsequently discovered fact after release, the firm discusses it with management and those charged with governance, determines whether the statements need revision, and asks how management intends to address it.\n\n**Assess whether other procedures made up for the omitted inquiry.** That assessment is the first step for an omitted procedure, and the firm is already past it. No other procedure covered litigation, the bank relies on the report, and the firm has sent the inquiry. The question is no longer whether the opinion is supported, but what to do about the problem the inquiry found.\n\n**Notify the bank at once that it should stop relying on the report.** Acting to prevent reliance comes only after management fails to take the necessary steps, neither revising the statements nor informing users. The firm has not yet even talked to management, which may agree to revise.\n\n**Dual date the report for the lawsuit and send it to the bank again.** Dual dating applies to a report revised before it is released. Ursa's report went out in March. If management revises the statements, the firm audits the revision and issues a new report that refers to the note on the revision and to the earlier report.",
+      "followups": [
+        "What if Ursa's management agrees to revise the statements?",
+        "What if management refuses to do anything?",
+        "What if counsel had found no lawsuits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00829.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where the omitted procedures rule hands off to the subsequently discovered facts rule.\n\nThe two situations start differently:\n\n| | Omitted procedure (AU-C 585) | Subsequently discovered fact (AU-C 560) |\n|---|---|---|\n| What the auditor learns | A necessary procedure was never performed | A fact that existed at the report date and might have changed the report |\n| First step | Assess whether the omission impairs its present ability to support the opinion | Discuss with management and those charged with governance; determine whether revision is needed |\n| If needed | Promptly perform the omitted or alternative procedures | Audit a revision and issue a new report, or act to prevent reliance |\n\nThe bridge between them: if the omitted procedure, once performed, reveals facts that existed at the report date and would have affected the report, the auditor follows the requirements for subsequently discovered facts.\n\nUrsa's firm walked the first path already. It found the missing legal inquiry, nothing else covered litigation, and the bank relies on the report, so it sent the inquiry. Counsel's reply describes a lawsuit filed in November, Year 1, that will probably cause a material loss, with nothing accrued or disclosed. That is a fact that existed at the report date. The firm switches to the second path and begins at its first step: discuss the matter with management and decide whether the statements need revision. See [Omitted Procedures Discovered After the Report Release Date](/aud/completing-the-audit-and-reporting/subsequent-events#omitted-procedures-discovered-after-the-report-release-date).",
+      "followups": [
+        "Why does a November lawsuit count as a year-end condition?",
+        "What does the new report say if Ursa revises?",
+        "When would the firm consult legal counsel instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00829.mcq-explain-choices": 1,
+    "MCQ-AUD-00829.mcq-concept": 1,
+    "MCQ-AUD-00829.mcq-remember": 1
+  }
+}

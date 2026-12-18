@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01698",
+  "hash": "b7c0be44bbc7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01698.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is lower; more. In an audit of a single element, materiality is set for that element, which usually makes it lower than materiality for the complete set, and lower materiality calls for more evidence.\n\n**The same; the same.** This treats the schedule as just a slice of the complete-set audit. Materiality is set for the statement or element being reported on. Here the complete set's $1.2 million is twice the whole $600,000 schedule, so using it would treat even a misstatement of the entire schedule as immaterial.\n\n**Higher; less.** This assumes a single element matters less, so larger errors in it can be tolerated. The opposite is true for the people who use the report: Polar relies on the schedule alone, and an amount that is trivial to Grizzly's complete statements can be significant to a $600,000 schedule.\n\n**Lower; less.** The first half is right. The second half misreads what a narrower engagement means. AU-C 805 narrows the reporting objective to one element, but lower materiality means the auditor must detect smaller misstatements in that element, which takes more evidence, not less.\n\n**Lower; more.** This is right. Materiality for the schedule is set for the schedule and is well below $1.2 million, so the auditor needs more work on royalties than the complete-set audit did, when royalties were tested against a much higher threshold.\n\nThe 5% royalty rate does not affect the answer.",
+      "followups": [
+        "Is auditing only the royalty schedule a scope limitation?",
+        "What if Grizzly's complete statements had received a disclaimer?",
+        "Could Polar instead ask for an audited balance sheet only?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01698.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how materiality works in an audit of a single financial statement or a specific element, account, or item.\n\nThe idea: materiality depends on what the report is about. A misstatement that would not matter to readers of a complete set of statements may matter a great deal to a reader of one schedule. So when the engagement covers one element, the auditor sets materiality for that element.\n\nThe rule: AU-C 805 governs audits of a single financial statement or a specific element, account, or item. Such an engagement is a narrower reporting objective, not a scope limitation. Materiality is set for the statement or element being reported on, which is usually lower than materiality for the complete set, so an audit of one account often calls for more work on that account than the audit of the complete set did.\n\nApplied to Grizzly: the schedule of royalties totals $600,000. Materiality for the complete statements was $1.2 million, more than the whole schedule, so it cannot serve. Honeycomb sets a lower materiality for the schedule, and to detect misstatements of that smaller size it must do more work on royalties than it did in the complete-set audit, where royalties were tested against the $1.2 million threshold. The result is lower materiality and more work.\n\nThe chapter's section on [Reporting on a Single Statement or Element](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#reporting-on-a-single-statement-or-element) also covers when an element of statements with an adverse opinion or disclaimer can receive an opinion.",
+      "followups": [
+        "When can an element get an opinion after an adverse opinion?",
+        "Why is a single statement always treated as a major portion?",
+        "Which standard governs audits of a single financial statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01698.mcq-explain-choices": 1,
+    "MCQ-AUD-01698.mcq-concept": 1
+  }
+}

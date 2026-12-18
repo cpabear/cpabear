@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00655",
+  "hash": "7a2ea76e3d0c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00655.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. The insurer's $100,000 payment to the lender is part of the proceeds, so Panda's proceeds are $420,000, and it reinvested only $350,000.\n\n**$0.** This compares the $350,000 replacement with only the $320,000 Panda received in hand. The payment to the lender satisfied Panda's own debt, just as if Panda had received the cash and paid off the loan itself, so it counts in the proceeds.\n\n**$70,000.** This is the answer. Panda's realized gain is $420,000 - $180,000 = $240,000. Its proceeds not reinvested are $420,000 - $350,000 = $70,000, and it recognizes the lesser of $240,000 or $70,000.\n\n**$100,000.** This treats the mortgage payoff as boot, the way liability relief works in a like-kind exchange. Section 1033 has no boot and no netting of liabilities; the payoff is simply part of the proceeds that the replacement's cost must match.\n\n**$240,000.** This is the whole realized gain. Panda elected §1033 and reinvested most of the proceeds, so only the part not reinvested is taxed.\n\nPanda defers $240,000 - $70,000 = $170,000, so its basis in the new building is $350,000 - $170,000 = $180,000.",
+      "followups": [
+        "How could Panda have avoided recognizing any gain?",
+        "Why isn't the mortgage payoff treated as boot here?",
+        "When must Panda buy its replacement building?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00655.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a mortgage on converted property fits into §1033.\n\nWhen converted property is subject to a mortgage, the insurer or condemning authority usually pays the lender first. That payment is still part of the proceeds, because it pays off the owner's own debt. The amount realized is everything paid for the property, including the part that went to the lender.\n\nOn the other side, §1033 compares those total proceeds with the total cost of the replacement. There is no netting of liabilities, as there would be in a like-kind exchange, and the owner does not have to trace the insurance money into the new property.\n\n| Mortgage on the old property | Like-kind exchange (§1031) | Involuntary conversion (§1033) |\n|---|---|---|\n| Treated as | Liability relief, which is boot received | Part of the proceeds |\n| Gain recognized to the extent of | Net boot received | Proceeds not reinvested |\n\nFor Panda:\n\n- Proceeds: $100,000 to the lender + $320,000 to Panda = $420,000.\n- Realized gain: $420,000 - $180,000 = $240,000.\n- Proceeds not reinvested: $420,000 - $350,000 = $70,000.\n- Recognized gain: the lesser, $70,000.\n\nHad Panda borrowed another $70,000 and bought a $420,000 building, it would have recognized nothing. See [Mortgages and Borrowed Money](/tcp/property-transactions/nontaxable-disposition-of-assets#mortgages-and-borrowed-money).",
+      "followups": [
+        "Does Panda have to trace the insurance money?",
+        "What if the insurer had paid the lender $200,000?",
+        "How is Panda's basis in the new building computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00655.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Add up the proceeds.** $100,000 paid to the lender + $320,000 paid to Panda = $420,000. How the insurer split the payment does not matter: the payoff satisfied Panda's own debt, and §1033 has no netting of liabilities.\n2. **Find the realized gain.** $420,000 - $180,000 = $240,000.\n3. **Find the proceeds not reinvested.** $420,000 - $350,000 = $70,000.\n4. **Find the recognized gain.** The lesser of $240,000 or $70,000 = $70,000.\n5. **Find the deferred gain and basis.** Deferred: $240,000 - $70,000 = $170,000. Basis: $350,000 - $170,000 = $180,000.\n\nAnswer: $70,000.\n\nWhen an insurer or a government pays a lender, add that amount back before comparing the proceeds with the replacement's cost.",
+      "followups": [
+        "What if the replacement had cost $430,000?",
+        "Would a new mortgage count toward the replacement's cost?",
+        "What if Panda had not elected §1033?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00655.mcq-explain-choices": 2,
+    "MCQ-TCP-00655.mcq-concept": 2,
+    "MCQ-TCP-00655.mcq-steps": 2
+  }
+}

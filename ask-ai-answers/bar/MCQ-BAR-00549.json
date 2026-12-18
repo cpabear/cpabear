@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00549",
+  "hash": "b73e41057e5e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00549.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $147,000. Panda's RSUs are equity-classified, so their cost is fixed at the grant-date share price: 3,000 × $50 = $150,000, built up in APIC (RSUs) at $37,500 a year. When the shares are issued, that $150,000 moves out: $3,000 to common stock for par and the remaining $147,000 to APIC.\n\n**$0.** This credits the whole $150,000 to common stock. Common stock is credited only for par value, 3,000 × $1 = $3,000, and the rest goes to additional paid-in capital.\n\n**$147,000.** This is the answer: the $150,000 balance in APIC (RSUs) less the $3,000 par value.\n\n```journal\nDec 31, Year 4\nDr. Additional Paid-In Capital (RSUs)[e] 150,000\nCr. Common Stock[e] 3,000\nCr. Additional Paid-In Capital[e] 147,000\n```\n\n**$150,000.** This credits the whole balance to APIC and leaves out common stock. Issuing 3,000 shares of $1 par stock requires a $3,000 credit to common stock.\n\n**$192,000.** This measures the shares at the $65 share price on the vesting date, less par: 3,000 × $65 - $3,000 = $192,000. An award settled in shares is measured at the grant date, and the shares are issued for the $150,000 already sitting in APIC (RSUs).\n\nThe $65 share price at vesting is there to distract. Nothing about the RSU entries changes with the share price after the grant date.",
+      "followups": [
+        "Why is an RSU's fair value the grant-date share price?",
+        "What tax deduction would Panda get at vesting?",
+        "How would the entries differ for stock options?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00549.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how restricted stock units are measured, recognized, and settled.\n\nThe idea: an RSU is a promise to deliver a share when it vests, with nothing for the employee to pay. Since the employee simply receives a share, the award's grant-date fair value is generally the share price on the grant date. The award is settled in shares, so it is equity-classified, and that value is fixed for good.\n\nThe life of Panda's award:\n\n| Stage | What happens | Amount |\n|---|---|---|\n| Grant, Jan 1, Year 1 | Measure: 3,000 × $50 | $150,000 |\n| Years 1 to 4 | Dr. compensation expense, Cr. APIC (RSUs), each year | $37,500 a year |\n| Vesting, Dec 31, Year 4 | Close APIC (RSUs) to common stock and APIC | $3,000 and $147,000 |\n\nAt vesting no cash changes hands, so the settlement entry only reclassifies equity. The credits must add up to the $150,000 balance being closed: par value goes to common stock (3,000 × $1 = $3,000), and the rest, $147,000, goes to APIC. The $65 share price on the vesting date would matter for Panda's tax deduction, but not for the accounting entries. See [Example: Bear Co. Restricted Stock Units](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-restricted-stock-units).",
+      "followups": [
+        "What if the RSUs vested one-fourth each year?",
+        "How does the $65 price affect income taxes?",
+        "What happens if the executive leaves in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00549.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the total cost.** 3,000 × $50 = $150,000. Check: $37,500 × 4 years = $150,000.\n2. **Find the balance to close.** By December 31, Year 4, APIC (RSUs) holds the full $150,000.\n3. **Credit common stock for par.** 3,000 shares × $1 = $3,000.\n4. **Credit APIC for the rest.** $150,000 - $3,000 = $147,000.\n5. **Ignore the vesting-date price.** The $65 price does not enter the entry, because the award was measured at the grant date.\n\nThe answer is $147,000.\n\nOn the exam, an RSU settlement brings in no cash, so the credits to common stock and APIC must equal the RSU balance being closed.",
+      "followups": [
+        "What would the entry be for options with an exercise price?",
+        "What if the par value were $5 per share?",
+        "How much expense does Panda record in Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00549.mcq-explain-choices": 1,
+    "MCQ-BAR-00549.mcq-concept": 1,
+    "MCQ-BAR-00549.mcq-steps": 1
+  }
+}

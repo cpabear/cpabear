@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01544",
+  "hash": "fc5433a561d4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01544.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask for a written reply and use other procedures if none comes. An oral response is not an external confirmation, because a confirmation is a direct written response to the auditor.\n\n**Accept the call as a confirmation, since it came from the customer.** The source is right, but the form is not. An external confirmation must be written and come directly to the auditor. A phone call leaves no record from the customer, and the auditor cannot be sure who was on the line.\n\n**Record the call as an exception, since no written form came back.** An exception is a response that differs from the entity's records. The controller agreed with Panda's $72,000 balance, so nothing differs. The issue is the form of the reply, which makes this closer to a nonresponse than an exception.\n\n**Accept the call once a memo of it is filed in the audit documentation.** Documenting the call records what the auditor heard, but it does not change what the evidence is: an oral statement, not a written reply from the customer. A memo the auditor writes cannot stand in for the confirming party's own written response.\n\n**Ask for a written reply, and use other procedures if none comes.** This is the answer. The auditor can ask the controller to send a written reply directly to the auditor. If none arrives, the auditor obtains the evidence another way, as for a nonresponse, for example by examining cash the customer paid after year-end and the related shipping documents. Because no response was judged necessary, alternative procedures can supply the evidence.\n\nThe auditor's familiarity with the controller from prior audits does not matter. It may make the call believable, but it does not make it written.",
+      "followups": [
+        "When is an emailed confirmation reply unreliable?",
+        "How should the auditor treat restrictive language in a reply?",
+        "What if a response to this request had been necessary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01544.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as an external confirmation and how the auditor judges whether a response is reliable.\n\nThe idea: a confirmation is persuasive because it is written evidence that comes straight from an outside party to the auditor. A reply that misses either part, written or direct, does not carry the same weight, so the auditor looks closely at how each response arrived.\n\nThe rule: before relying on a response, the auditor considers whether it really came from the confirming party and reached the auditor directly. A response from an unexpected email address, a reply routed through the client, or signs of alteration call for follow-up, such as contacting the confirming party directly. An oral response is not an external confirmation. When a reply falls short, the auditor seeks a proper written reply or obtains the evidence through other procedures.\n\nApplied to Panda: the customer's controller called and said the $72,000 balance was correct but did not return the form. The call is useful information, but it is not a confirmation. The auditor asks the controller to send a written reply directly to the auditor. If none comes, the auditor handles the item like a nonresponse and performs alternative procedures, such as examining cash received from the customer after year-end. Since no response was judged necessary, those procedures can provide sufficient evidence.\n\nSee [Is the Response Reliable?](/aud/audit-evidence-and-procedures/external-confirmations#is-the-response-reliable).",
+      "followups": [
+        "Why is a reply routed through the client a concern?",
+        "Does a bank's courtesy disclaimer make its reply unreliable?",
+        "Which alternative procedure is strongest for an unconfirmed receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01544.mcq-explain-choices": 1,
+    "MCQ-AUD-01544.mcq-concept": 1
+  }
+}

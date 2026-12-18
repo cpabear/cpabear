@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00319",
+  "hash": "b1e62e517a96",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00319.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $294,000; $2,000. The net method records every purchase at its cash price, invoice less the discount, and treats any discount missed as a separate financing cost.\n\n**$294,000; $2,000.** This is the answer. Merchandise cost is $300,000 × 98% = $294,000, whenever Bear pays. Bear paid $100,000 of invoices after the discount period, so it lost $100,000 × 2% = $2,000 of discounts, recorded as purchase discounts lost.\n\n**$294,000; $4,000.** This computes discounts lost on the $200,000 of invoices paid on time: $200,000 × 2% = $4,000. Those discounts were taken, not lost. Only the $100,000 paid late lost its discount.\n\n**$296,000; $0.** This is the gross method's result: $300,000 of invoices less the $4,000 of discounts taken. Under the gross method, a missed discount ends up in the cost of the goods. The net method records the merchandise at $294,000 from the start and shows the $2,000 separately.\n\n**$300,000; $0.** This ignores the discount terms and records the merchandise at invoice price. Under the net method, purchases are recorded net of the discount, so nothing is recorded at $300,000.",
+      "followups": [
+        "How would the gross method record the late payments?",
+        "Why is the net method considered theoretically better?",
+        "What if Bear paid every invoice after ten days?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00319.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the net method of recording purchases with cash discounts.\n\nThe idea: terms of 2/10, n/30 mean the goods really cost 98% of the invoice, and paying the full price after 10 days is a charge for paying late. The net method records the purchase at that cash price. If the company misses the discount, the extra amount is **purchase discounts lost**, a financing expense, not part of inventory cost.\n\nBear's entries under the net method:\n\n```journal\nDr. Inventory[a] 294,000\nCr. Accounts payable[l] 294,000\n```\n\nPaying $200,000 of invoices within 10 days settles $196,000 of payables:\n\n```journal\nDr. Accounts payable[l] 196,000\nCr. Cash[a] 196,000\n```\n\nPaying $100,000 of invoices late settles $98,000 of payables and costs $2,000 more:\n\n```journal\nDr. Accounts payable[l] 98,000\nDr. Purchase discounts lost[x] 2,000\nCr. Cash[a] 100,000\n```\n\nInventory cost is $294,000 and purchase discounts lost is $2,000. Under the gross method, the same facts give inventory of $296,000 and no separate expense, because the missed discount is buried in the cost of the goods. That is why the net method is considered theoretically better, though the gross method is more common in practice. See [Trade Accounts Payable](/far/liabilities/current-liabilities-and-contingencies#trade-accounts-payable).",
+      "followups": [
+        "Why is a missed discount treated as a financing cost?",
+        "How does a supplier finance program affect accounts payable?",
+        "What would accounts payable be if nothing were paid yet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00319.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record all purchases at net.** $300,000 × (1 - 2%) = $294,000. Under the net method, this is the merchandise cost, however Bear later pays.\n2. **Find the invoices paid late.** $300,000 - $200,000 paid on time = $100,000 paid after the discount period.\n3. **Compute the discount lost.** $100,000 × 2% = $2,000, debited to purchase discounts lost.\n4. **Check the cash.** On-time payments: $200,000 × 98% = $196,000. Late payments: $100,000. Total cash $296,000, which equals $294,000 of payables settled plus $2,000 of discounts lost.\n5. **Answer in the order asked.** Merchandise cost, then discounts lost: $294,000; $2,000.\n\nOn the exam, first identify the method. Under the net method, discounts taken are never recorded as a separate account; only the discounts missed become an expense.",
+      "followups": [
+        "What would inventory be under the gross method?",
+        "How would a $10,000 return change the answer?",
+        "What if all invoices were paid on time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00319.mcq-explain-choices": 1,
+    "MCQ-FAR-00319.mcq-concept": 1,
+    "MCQ-FAR-00319.mcq-steps": 1
+  }
+}

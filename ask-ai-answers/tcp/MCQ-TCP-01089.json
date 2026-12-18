@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01089",
+  "hash": "61273c4fbbf2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01089.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Under an equally weighted three-factor formula, moving payroll from a high-tax state to a low-tax state shifts income between them, and the saving is the shifted income times the difference in rates.\n\n**$20,000.** This is the answer. State A's payroll factor falls 30 points, which lowers its share by 30 ÷ 3 = 10 points, from 61.67% to 51.67%, and raises State B's by the same 10 points. That moves 10% × $4,000,000 = $400,000 of income from a 9% state to a 4% state: 5% × $400,000 = $20,000.\n\n**$36,000.** This is State A's saving alone, 9% × $400,000. The income does not escape tax: State B taxes it at 4%, adding $16,000, so the net saving is $36,000 - $16,000 = $20,000.\n\n**$60,000.** This applies the full 30-point drop in the payroll factor to the income: 30% × $4,000,000 × 5%. Payroll is only one of three equally weighted factors, so a 30-point change in it moves each state's share by 10 points.\n\n**$400,000.** This is the income that moves from State A to State B, not the tax on it. The saving is the 5-point rate difference times that income.\n\n| State | Share before | Share after | Tax before | Tax after |\n|---|---|---|---|---|\n| A (9%) | 61.67% | 51.67% | $222,000 | $186,000 |\n| B (4%) | 38.33% | 48.33% | $61,333 | $77,333 |\n| Total | | | $283,333 | $263,333 |",
+      "followups": [
+        "What if both states used a single sales factor?",
+        "How would moving property instead of payroll compare?",
+        "Why doesn't the $6,000,000 total payroll matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01089.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the apportionment formula turns location decisions into tax savings. A multistate corporation's income is divided among states by formula, and each state taxes its share at its own rate. If the formula counts where people and property are, moving them changes the shares.\n\nThe rule: under an equally weighted three-factor formula, a state's share is the average of its sales, property, and payroll factors, each the state's portion of the company-wide total. Under a single sales factor, only sales count, so moving payroll or property changes nothing.\n\nApplied to Grizzly: both states use three equal factors. Moving workers cuts State A's payroll factor from 75% to 45%, a 30-point drop, which lowers State A's share by 10 points, from 61.67% to 51.67%. State B's share rises 10 points. So $400,000 of income moves from State A's 9% rate to State B's 4% rate, saving 5% × $400,000 = $20,000 a year. The $6,000,000 payroll total is not needed, because the factors already measure each state's portion.\n\nSee [Apportionment](/tcp/entity-tax-planning/tax-planning-for-c-corporations#apportionment).",
+      "followups": [
+        "How do throwback rules affect the sales factor?",
+        "When is avoiding nexus in a high-tax state worthwhile?",
+        "How do transfer prices shift income among states?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01089.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find State A's share before.** (50% + 60% + 75%) ÷ 3 = 61.67%.\n2. **Find State A's share after.** (50% + 60% + 45%) ÷ 3 = 51.67%. The share falls 10 points, and State B's rises 10 points, from 38.33% to 48.33%.\n3. **Find the income shifted.** 10% × $4,000,000 = $400,000.\n4. **Find the change in each state's tax.** State A: 9% × $400,000 = $36,000 less. State B: 4% × $400,000 = $16,000 more.\n5. **Net the two.** $36,000 - $16,000 = $20,000 saved each year.\n\nThe answer is $20,000. On the exam, a factor change moves the share by only its weight, here one-third, and the saving is the rate difference, not the high rate.",
+      "followups": [
+        "What if State B had no income tax?",
+        "What if State A used a single sales factor?",
+        "How much would moving 30 points of property save?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01089.mcq-explain-choices": 1,
+    "MCQ-TCP-01089.mcq-concept": 1,
+    "MCQ-TCP-01089.mcq-steps": 1
+  }
+}

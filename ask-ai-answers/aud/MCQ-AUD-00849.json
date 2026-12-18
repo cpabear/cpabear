@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00849",
+  "hash": "963ac7c1dd32",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00849.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is management's intent to hold a debt security until it matures. Written representations carry the most weight for matters known only to management, and intent is the clearest example.\n\n**Existence of cash at Kodiak's bank.** The auditor can confirm the balance directly with the bank and reconcile it to the books. That outside evidence is far stronger than management's word, so a representation adds little.\n\n**Quantity of inventory at the year-end count.** The auditor observes the count and makes test counts, seeing the goods firsthand. A statement from management about quantities is weak evidence by comparison.\n\n**Intent to hold a debt security until it matures.** This is the answer. Classifying a security as held to maturity depends on management's intent and ability to hold it, and intent exists only in management's mind. The auditor considers whether management's past actions are consistent with the stated intent and obtains a written representation about it. Together they are an important part of the support for the classification.\n\n**Fair value of an exchange-traded equity security.** The auditor can check the value against quoted market prices, which are independent evidence. Nothing about it depends on what management knows or plans.\n\nEven for intent, the representation is necessary but not sufficient: it supports other evidence and never replaces a procedure the auditor can perform.",
+      "followups": [
+        "What other matters of intent call for a representation?",
+        "What if a representation contradicts other evidence?",
+        "Can a representation ever replace a bank confirmation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00849.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what written representations are for and where they carry the most weight.\n\nThey do two jobs. They confirm management's responsibilities for the financial statements, and they support other audit evidence about specific matters, especially matters within management's knowledge that are hard to verify any other way. The rule that goes with them: written representations are necessary but not sufficient. They never replace a procedure the auditor could perform, and a representation that contradicts other evidence is a problem to investigate, not a tiebreaker in management's favor.\n\nSo the value of a representation depends on what other evidence exists:\n\n| Matter | Best evidence | Role of a representation |\n|---|---|---|\n| Cash at the bank | Bank confirmation and reconciliation | Adds little |\n| Inventory quantities | Observing the count and test counting | Adds little |\n| Fair value of a listed security | Quoted market prices | Not needed |\n| Intent to hold a debt security to maturity | Management's past actions, plus the representation | Important |\n\nWhen classification depends on what management plans to do, such as holding a debt security to maturity or refinancing a short-term loan on a long-term basis, the auditor looks at whether management's past actions fit the stated intent and obtains a written representation about it.\n\nKodiak's cash, inventory, and listed security can all be verified without relying on management. Its plan for the debt security cannot, which is why a written representation is most likely to be an important part of the evidence for management's intent to hold the security until it matures. See [What Written Representations Are For](/aud/completing-the-audit-and-reporting/written-representations#what-written-representations-are-for).",
+      "followups": [
+        "Who should sign a representation about management's intent?",
+        "Why are representations necessary but never sufficient?",
+        "Does a plan to refinance debt need a representation too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00849.mcq-explain-choices": 1,
+    "MCQ-AUD-00849.mcq-concept": 1,
+    "MCQ-AUD-00849.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01672",
+  "hash": "c16f602d499a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01672.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is March 5, Year 2, except for Note 9, as to which the date is March 20, Year 2. Dual dating keeps the original date for the report as a whole and gives a later date only to the revised matter, so the auditor's added responsibility covers only that matter.\n\n**March 5, Year 2.** This keeps the original date alone. But Note 9 did not exist on March 5, and the auditor's evidence on it reaches March 20. A report on revised statements needs a date that covers the auditor's work on the revision.\n\n**March 20, Year 2.** This is a single later date for the whole report. It is allowed, but it extends the auditor's responsibility for all subsequent events to March 20 and requires extending all of its subsequent events procedures to that date. The auditor wants responsibility for the sale alone, so this does not fit.\n\n**March 5, except for Note 9 as of March 20.** This is the answer. Everything in the report speaks as of March 5 except Note 9, which speaks as of March 20, the date the auditor finished its work on it. The auditor's responsibility for other events still ends on March 5.\n\n**March 20, except for Note 9 as of March 5.** This reverses the dates. It would date the whole report March 20 and give the new note the earlier date, the opposite of what dual dating does.\n\n| Approach | Report date | Responsibility after March 5 |\n|---|---|---|\n| Dual dating | March 5, except Note 9 at March 20 | The sale only |\n| Single later date | March 20 | All subsequent events |\n\nThe March 26 release date plays no part in either approach.",
+      "followups": [
+        "What evidence does a dual-dated report need for Note 9?",
+        "Why is dual dating usually preferred?",
+        "What if management refused to add Note 9?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01672.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests dual dating: how to date a report when management revises the statements after the report date but before the report is released.\n\nThe idea: the date on a report tells readers how far the auditor's work reaches. When one matter is added late, the auditor can either move the whole report to a later date or give only that matter a later date.\n\nThe rule (AU-C 560; for issuers, AS 3110):\n\n- **Dual dating.** The report keeps its original date for everything except the revised matter, which gets a later date, in the form \"March 5, Year 2, except for Note 9, as to which the date is March 20, Year 2.\" The auditor's procedures after the original date, and its responsibility, are limited to that matter.\n- **A single later date.** The whole report is redated. The auditor's responsibility for all subsequent events then runs to the new date, so it must extend its subsequent events procedures to that date.\n\nDual dating is usually preferred because it limits the added work and responsibility to one matter.\n\nApplied to Grizzly: the sale agreement of March 15 led to Note 9, and the auditor finished its work on the note on March 20. Because the auditor wants its added responsibility to cover only the sale, it dual dates: March 5 for the report, March 20 for Note 9. The March 26 release date is not a report date.\n\nSee [Dual Dating](/aud/completing-the-audit-and-reporting/subsequent-events#dual-dating).",
+      "followups": [
+        "What procedures does dual dating require after March 5?",
+        "Is the sale of a subsidiary a nonrecognized event?",
+        "What if the auditor redated the whole report instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01672.mcq-explain-choices": 1,
+    "MCQ-AUD-01672.mcq-concept": 1
+  }
+}

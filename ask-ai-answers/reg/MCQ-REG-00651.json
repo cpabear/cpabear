@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00651",
+  "hash": "6f7000511326",
+  "answers": [
+    {
+      "id": "MCQ-REG-00651.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $855,000: the $800,000 of the chief executive officer's pay over $1 million, the $15,000 of life insurance premiums, the $25,000 fine, and the $15,000 nondeductible half of the customer meals.\n\n**$355,000.** This leaves the $500,000 bonus out of the $1 million limit, so only $1,300,000 - $1,000,000 = $300,000 of the chief executive officer's pay is added back. Performance-based pay was once excepted, but since 2018 the limit covers bonuses and commissions of every kind, so all $1,800,000 counts.\n\n**$840,000.** This treats the customer meals as fully deductible: $800,000 + $15,000 + $25,000. Business meals are generally only 50% deductible, so half of the $30,000, $15,000, is added back.\n\n**$855,000.** This is the answer: $800,000 + $15,000 + $25,000 + $15,000. The premiums are not deductible because Panda is the beneficiary (§264), and a fine paid to a government is not deductible (§162(f)).\n\n**$870,000.** This adds back all $30,000 of the meals, the treatment for entertainment. Meals with customers remain 50% deductible; only entertainment is wholly nondeductible.\n\nThe chief financial officer's $900,000 tests the reach of the limit. The chief financial officer is a covered employee too, but the $1 million limit applies to each covered employee separately, and $900,000 is under it, so nothing is added back. None of these items ever reverses, so none creates deferred tax.",
+      "followups": [
+        "How does a nondeductible fine appear on Schedule M-3?",
+        "Would a private company add back the excess pay?",
+        "Is federal income tax expense a permanent difference too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00651.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests permanent differences: expenses a corporation records on its books that the tax law never allows. Each one is added back to net income per books on Schedule M-1 and never reverses, so none creates a deferred tax asset or liability.\n\nPanda's five expenses each meet a specific rule:\n\n| Expense | Tax rule | Added back |\n|---|---|---:|\n| Chief executive officer, $1,800,000 | A publicly held corporation deducts no more than $1 million a year for each covered employee (§162(m)) | $800,000 |\n| Chief financial officer, $900,000 | Covered, but under the $1 million limit | 0 |\n| Life insurance premiums, Panda the beneficiary | Not deductible (§264) | 15,000 |\n| Fine paid to a state agency | Not deductible (§162(f)) | 25,000 |\n| Meals with customers, $30,000 | Generally 50% deductible (§274) | 15,000 |\n| Total | | $855,000 |\n\nThe pay limit is where most mistakes happen. Since 2018 it covers bonuses and commissions of every kind, so the $500,000 bonus tied to the stock price counts toward the chief executive officer's $1,800,000. And the limit works employee by employee, so the chief financial officer's pay is fully deductible. See [Permanent Differences](/reg/taxation-of-entities/book-tax-differences#permanent-differences).",
+      "followups": [
+        "What if the chief financial officer earned $1,200,000?",
+        "Are life insurance proceeds also a permanent difference?",
+        "How do permanent differences affect the effective tax rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00651.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Chief executive officer.** Count all pay, including the $500,000 bonus: $1,800,000 - $1,000,000 = $800,000 over the limit.\n2. **Chief financial officer.** $900,000 is under the $1 million limit, so add back $0.\n3. **Life insurance premiums.** Panda is the beneficiary, so the premiums are not deductible: $15,000.\n4. **Fine.** A fine paid to a government is never deductible: $25,000.\n5. **Meals with customers.** Half is deductible, so half is added back: 50% × $30,000 = $15,000.\n6. **Total.** $800,000 + $0 + $15,000 + $25,000 + $15,000 = $855,000.\n\nOn the exam, apply the $1 million limit to each covered employee's pay separately, and count every kind of pay, bonuses included.",
+      "followups": [
+        "What if the customer outings were golf instead of meals?",
+        "Do any of these items create a deferred tax liability?",
+        "How is stock option expense treated on Schedule M-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00651.mcq-explain-choices": 1,
+    "MCQ-REG-00651.mcq-concept": 1,
+    "MCQ-REG-00651.mcq-steps": 1
+  }
+}

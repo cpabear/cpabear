@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01097",
+  "hash": "11fdbb87cf20",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01097.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $56,700. Under the annualized method, the income earned so far is annualized, and a cumulative share of the tax on it is due by each installment: 100% by the fourth, which uses the first 9 months.\n\n**$37,800.** This is 25% × $151,200, treating each installment as a quarter of the annualized tax. The shares in the method are cumulative: by the fourth installment, 100% of the annualized tax must have been paid, less the $94,500 already paid.\n\n**$56,700.** This is the answer. The first 9 months' income of $540,000, times 12/9, is $720,000, and the tax on it is 21% × $720,000 = $151,200. Subtracting the $94,500 already paid leaves $56,700.\n\n**$75,000.** This is the regular installment, 25% of last year's $300,000. Each installment is the lesser of the annualized amount and the regular installment, and the annualized amount is lower here.\n\n**$151,200.** This is the full annualized tax, the cumulative amount due by December 15. The first three installments already covered $94,500 of it.\n\nA closing note: because the annualized amount is still below the regular installment, Kodiak has no earlier reductions to make up. Had its annualized amount passed $75,000, it would have owed the regular installment plus every reduction it took earlier. Any 2026 tax beyond its payments is due with the return.",
+      "followups": [
+        "When must Kodiak return to the regular installment?",
+        "What other annualization periods can a corporation elect?",
+        "How were the first three installments each $31,500?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01097.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the annualized income installment method. The idea: a corporation whose income comes late in the year should not have to pay estimated tax on income it has not yet earned. The method bases each installment on the income earned so far, scaled up to a full year.\n\nThe rule: under the standard periods, the first and second installments annualize the first 3 months (× 12/3), the third annualizes the first 6 months (× 12/6), and the fourth the first 9 months (× 12/9). The cumulative share of the annualized tax due is 25%, 50%, 75%, and 100%, less what has already been paid. Each installment is the lesser of the annualized amount and the regular installment.\n\nApplied to Kodiak: for the fourth installment, $540,000 × 12/9 = $720,000, with a tax of $151,200. All of it is due by December 15, and Kodiak has paid $94,500, so the fourth installment is $56,700. That is below the $75,000 regular installment, so Kodiak pays $56,700, and any tax left for 2026 is due with the return.\n\nSee [Annualized Income Installment Method](/tcp/entity-tax-planning/tax-planning-for-c-corporations#annualized-income-installment-method).",
+      "followups": [
+        "What if Kodiak's 9-month income had been $900,000?",
+        "Why does the method suit a business with late income?",
+        "How does the underpayment penalty work if Kodiak pays late?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01097.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Annualize the first 9 months.** $540,000 × 12/9 = $720,000.\n2. **Tax on annualized income.** 21% × $720,000 = $151,200.\n3. **Cumulative amount due.** The fourth installment's share is 100%: $151,200.\n4. **Subtract payments.** $151,200 - $94,500 = $56,700.\n5. **Compare with the regular installment.** 25% × $300,000 = $75,000. The annualized amount is lower, so Kodiak pays $56,700.\n\nThe answer is $56,700. On the exam, apply the cumulative percentage to the annualized tax, then subtract everything paid so far.",
+      "followups": [
+        "How was the third installment computed?",
+        "What if Kodiak's 2025 tax had been $200,000?",
+        "When does the catch-up rule for earlier reductions apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01097.mcq-explain-choices": 1,
+    "MCQ-TCP-01097.mcq-concept": 1,
+    "MCQ-TCP-01097.mcq-steps": 1
+  }
+}

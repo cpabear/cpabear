@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00275",
+  "hash": "e144fb86d759",
+  "answers": [
+    {
+      "id": "MCQ-REG-00275.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. When spouses own property as joint tenants with right of survivorship, half of it is included in the estate of the first to die, whichever spouse paid for it, and only that half gets a new basis. Chris keeps his own half at half the original cost, $300,000 ÷ 2 = $150,000, and Pat's half takes half the value at death, $500,000 ÷ 2 = $250,000: $150,000 + $250,000 = $400,000.\n\n**$250,000.** This counts only the half Chris acquired from Pat, at its value at death. Chris also keeps his own half, with its own basis of $150,000.\n\n**$300,000.** This keeps the original cost, as if nothing were included in Pat's estate because Chris paid for all of the land. Between spouses who are joint tenants, half is included in the first spouse's estate no matter who paid, so Pat's half takes its value at death.\n\n**$400,000.** This is the answer, as computed above.\n\n**$500,000.** This steps up the whole property, the rule for community property. Chris and Pat did not live in a community property state, so only the half included in Pat's estate takes the value at death.\n\nThe fact that Chris provided all of the purchase money is there to mislead: for spouses who are joint tenants, who paid does not matter.",
+      "followups": [
+        "What if Chris had died first instead of Pat?",
+        "How would community property change Chris's basis?",
+        "What if the land had fallen to $200,000 at Pat's death?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00275.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis of property that spouses own jointly when one of them dies.\n\nOnly the part of jointly owned property that is included in the first spouse's estate gets a new basis at death, so the question is how much is included. For spouses who hold property as joint tenants with right of survivorship, or as tenants by the entirety, the answer is always half, no matter which spouse paid for it. The survivor's basis then has two parts:\n\n| Half | Basis |\n|---|---|\n| Survivor's own half | Half of the original cost |\n| Half included in the decedent's estate | Half of the value at death |\n\nFor Chris: $300,000 ÷ 2 = $150,000 for his own half, plus $500,000 ÷ 2 = $250,000 for Pat's half, a basis of $400,000.\n\nCommunity property gets a better result. In community property states, both halves take the value at the first spouse's death, as long as at least half of the property's value is included in that spouse's estate. Had Chris and Pat owned the land as community property, his basis would be the full $500,000. See [Property Owned Jointly by Spouses](/reg/property-transactions/determination-of-basis#property-owned-jointly-by-spouses).",
+      "followups": [
+        "Which states are community property states?",
+        "Does the rule change if Pat paid for the land?",
+        "Is Chris's holding period in Pat's half long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00275.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the ownership.** Spouses holding title as joint tenants with right of survivorship, not community property. Half is included in Pat's estate, whoever paid.\n2. **Chris's own half.** Half of the original cost: $300,000 ÷ 2 = $150,000.\n3. **Pat's half.** Half of the value at death: $500,000 ÷ 2 = $250,000. No alternative valuation date was elected, so the date-of-death value applies.\n4. **Add the halves.** $150,000 + $250,000 = $400,000.\n\nOn the exam, check where the couple lived and how they held title before you compute. Joint tenancy between spouses steps up half; community property steps up both halves.",
+      "followups": [
+        "What if the land was worth $700,000 at Pat's death?",
+        "What if Chris and Pat had held it as community property?",
+        "What would Chris's gain be if he sold for $500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00275.mcq-explain-choices": 1,
+    "MCQ-REG-00275.mcq-concept": 1,
+    "MCQ-REG-00275.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00489",
+  "hash": "bead6e09aa77",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00489.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $19,600. The salary and interest allowances are allocated in full even though they exceed net income, and the $16,000 shortfall is shared as a loss in the 60:40 residual ratio.\n\n**$19,600.** This is the answer. Polar's salary allowance is $20,000 and its interest is 10% × $60,000 = $6,000. Total allowances are $30,000 + $20,000 + $10,000 + $6,000 = $66,000, which is $16,000 more than the $50,000 of net income. Polar absorbs 40% of the shortfall, $6,400: $20,000 + $6,000 - $6,400 = $19,600.\n\n**$20,000.** This splits net income in the residual ratio alone: 40% × $50,000 = $20,000. The residual ratio applies only to what is left after the salary and interest allowances.\n\n**$25,000.** This splits net income equally, $50,000 ÷ 2. Equal sharing is the rule only when the agreement is silent, and Kodiak's agreement sets out how profits are divided.\n\n**$26,000.** This gives Polar its full $20,000 salary and $6,000 of interest and stops there. The allowances total $66,000, more than net income, so the $16,000 difference must be allocated as a loss in the residual ratio. Without that step, the shares would add up to more than the $50,000 there is to divide.\n\nThe drawings, $35,000 by Bear and $15,000 by Polar, are there to distract. They are distributions to the partners, not expenses, so they do not affect net income or its division. They reduce the capital accounts when the drawing accounts are closed.",
+      "followups": [
+        "What is Bear's share of the net income?",
+        "How do the drawings affect Polar's ending capital?",
+        "What if net income were $80,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00489.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules for dividing net income.\n\n**Allowances are allocated in full, even when net income is too small.** Salary and interest allowances are steps in dividing net income, not expenses, and the agreement grants them whatever the year's result. When they add up to more than net income, the remainder is negative, and that negative remainder is allocated to the partners as a loss in the residual ratio.\n\n**Drawings do not enter the division.** A withdrawal is a distribution to an owner, debited to the partner's drawing account and closed to capital at year-end. It changes neither net income nor how it is divided.\n\nFor Kodiak:\n\n| Step | Bear | Polar | Total |\n|---|---:|---:|---:|\n| Salary allowances | $30,000 | $20,000 | $50,000 |\n| Interest (10% of beginning capital) | 10,000 | 6,000 | 16,000 |\n| Remainder ($50,000 - $66,000), 60:40 | (9,600) | (6,400) | (16,000) |\n| Share of net income | $30,400 | $19,600 | $50,000 |\n\nThe shares always add up to net income, which is a quick check that the negative remainder was not skipped. Polar's share is $19,600. See [Drawings](/far/equity/partnerships#drawings).",
+      "followups": [
+        "Can a partner's share be negative when net income is positive?",
+        "What entry closes Polar's drawing account?",
+        "Why aren't salary allowances treated as expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00489.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Allocate the salary allowances.** Bear $30,000, Polar $20,000: $50,000 in total.\n2. **Allocate interest on beginning capital.** Bear 10% × $100,000 = $10,000. Polar 10% × $60,000 = $6,000. Total $16,000.\n3. **Compute the remainder.** Net income less all allowances: $50,000 - $50,000 - $16,000 = -$16,000. The allowances exceed net income by $16,000.\n4. **Allocate the remainder in the residual ratio.** Bear 60% × $16,000 = $9,600 of loss. Polar 40% × $16,000 = $6,400 of loss.\n5. **Total Polar's share.** $20,000 + $6,000 - $6,400 = $19,600.\n6. **Check.** Bear: $30,000 + $10,000 - $9,600 = $30,400, and $30,400 + $19,600 = $50,000, which is net income.\n7. **Leave out the drawings.** The $35,000 and $15,000 withdrawals do not affect the division.\n\nPolar's share of net income is $19,600.\n\nOn the exam, always finish by checking that the partners' shares add up to net income. If they add up to more, a negative remainder has been skipped.",
+      "followups": [
+        "What is Polar's ending capital after the drawings?",
+        "What if the residual ratio were equal?",
+        "What if Kodiak had a net loss of $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00489.mcq-explain-choices": 1,
+    "MCQ-FAR-00489.mcq-concept": 1,
+    "MCQ-FAR-00489.mcq-steps": 1
+  }
+}

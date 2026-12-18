@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01323",
+  "hash": "1aec0a838922",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01323.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. Acquisition-related costs are expensed as incurred; the one exception is the cost of issuing the securities used to pay, which follows the standard for those securities.\n\n**$0.** This treats every cost as part of the cost of acquiring Polar, so it would end up in the investment and goodwill. Under the acquisition method the investment is measured at the fair value of the consideration, the shares' $1,600,000, and costs paid to others for completing the deal are expensed.\n\n**$70,000.** This expenses the legal, accounting, and due diligence costs ($45,000 + $25,000) but treats the $30,000 finder's fee as part of the price. A finder's fee pays a third party for bringing the companies together; it is not paid to Polar's owners for their shares, so it is an acquisition-related cost like the others.\n\n**$100,000.** The finder's fee, the legal and accounting fees, and the due diligence costs: $30,000 + $45,000 + $25,000 = $100,000, all expensed in Year 1.\n\n**$120,000.** This also expenses the $20,000 of costs to register and issue the shares. Stock issue costs follow the rules for issuing equity: they reduce additional paid-in capital, not earnings.\n\n| Cost | Treatment | Amount |\n|---|---|---:|\n| Finder's fee | Expense | $30,000 |\n| Legal and accounting fees | Expense | 45,000 |\n| Due diligence | Expense | 25,000 |\n| Share registration and issue | Reduces additional paid-in capital | 20,000 |",
+      "followups": [
+        "How would debt issue costs be treated instead?",
+        "Does the finder's fee affect the goodwill computation?",
+        "What if Bear had paid cash instead of issuing shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01323.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an acquirer accounts for the costs of making an acquisition.\n\nThe idea: the acquisition method measures what Bear gave Polar's owners, not what Bear spent getting the deal done. Fees paid to finders, lawyers, accountants, and advisers buy services from third parties. Those services are used up when the deal closes, so they are expenses of the period, not part of the price.\n\nThe rule: acquisition-related costs, such as finder's fees, advisory, legal, and accounting fees, and due diligence costs, are expensed as incurred. They are not part of the consideration transferred and never become part of goodwill. The exception is the cost of issuing the debt or equity securities used to pay: debt issue costs reduce the carrying amount of the debt, and stock issue costs reduce additional paid-in capital.\n\nApplied here: the finder's fee ($30,000), the legal and accounting fees ($45,000), and the due diligence costs ($25,000) are expensed, $100,000 in all, in Year 1. The $20,000 to register and issue the shares reduces additional paid-in capital. The investment, and the consideration used to measure goodwill, is the shares' $1,600,000 fair value.\n\nSee [Acquisition-Related Costs](/far/special-topics-and-transactions/business-combinations#acquisition-related-costs).",
+      "followups": [
+        "Where do bond issue costs go in an acquisition?",
+        "Why are these costs left out of goodwill?",
+        "How are the $20,000 of issue costs recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01323.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each cost.** Ask whether it pays for completing the deal or for issuing the securities.\n2. **Finder's fee, $30,000.** Completing the deal: expense.\n3. **Legal and accounting fees, $45,000.** Completing the deal: expense.\n4. **Due diligence, $25,000.** Completing the deal: expense.\n5. **Registration and issue costs, $20,000.** Issuing the shares: a reduction of additional paid-in capital, not an expense.\n6. **Total the expenses.** $30,000 + $45,000 + $25,000 = $100,000.\n\nYear 1 expense is $100,000. On the exam, split the costs into two piles, doing the deal and issuing the payment, and expense only the first.",
+      "followups": [
+        "What amount goes into the investment account here?",
+        "What if Bear issued bonds instead of shares?",
+        "Would any of these costs change goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01323.mcq-explain-choices": 1,
+    "MCQ-FAR-01323.mcq-concept": 1,
+    "MCQ-FAR-01323.mcq-steps": 1
+  }
+}

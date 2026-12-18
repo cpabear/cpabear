@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00678",
+  "hash": "3291673e9e87",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00678.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the server's software version and the flaw exploited. A DC4 disclosure gives each incident's nature, timing, and extent (or effect) and disposition, but leaves out technical detail that would help an attacker exploit the same or a similar weakness.\n\n**The server's software version and the flaw exploited.** This is the answer. Naming the version and the exact flaw would hand readers, including any attacker who gets a copy of the report, a map to the weakness at Bear Co. or at other organizations running the same software. Users can understand the incident without them: \"an unauthorized party exploited a vulnerability in an internet-facing server\" tells them what happened.\n\n**The dates on which the breach began and was discovered.** Timing is one of the elements every incident disclosure gives. Users need it to judge whether their own data and periods were affected.\n\n**The number of client records that the attacker read.** The extent, or effect, of the incident is another required element. The 1,200 records tell users how large the breach was.\n\n**The steps Bear Co. took to contain the breach and fix the flaw.** The disposition, how the incident was resolved, is also required. Users need to know that Bear Co. contained it, notified the affected clients, and patched the server.\n\nEvery choice here is a true fact about the breach. The question is which one the disclosure has a reason to hold back, and only the technical detail does.",
+      "followups": [
+        "Why did this breach meet the DC4 disclosure test?",
+        "Does disclosing the breach fix the opinion on controls?",
+        "How much detail about the patch should the disclosure give?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00678.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a DC4 incident disclosure contains and what it holds back.\n\nThe idea: an incident disclosure has two audiences pulling in opposite directions. Users need enough to understand what happened and how it affects them. But a SOC 2® report is read by many people and may travel further than intended, so the disclosure must not become a guide to attacking the service organization.\n\nThe rule: for each system incident DC4 requires, the description gives its **nature**, its **timing**, and its **extent (or effect) and disposition**, without detail that would help an attacker. Software versions, configurations, and the exact weakness exploited stay out.\n\n| Element | What Bear Co.'s disclosure might say |\n|---|---|\n| Nature | An unauthorized party exploited a vulnerability in an internet-facing server |\n| Timing | The month the breach began and when it was discovered |\n| Extent (or effect) | 1,200 client records were read |\n| Disposition | Bear Co. contained the incident, notified the affected clients, and patched the server |\n| Left out | The server's software version and the specific flaw |\n\nDisclosing the breach makes the description right, but it does not cure the control failure behind it. The unpatched server points to a control that did not operate, so the service auditor still evaluates whether the related criteria were met, and the opinion on the controls may be modified. See [DC4: System Incidents](/isc/soc-engagements/the-system-description#dc4-system-incidents).",
+      "followups": [
+        "What signs point toward an incident needing disclosure?",
+        "Which control likely failed in Bear Co.'s breach?",
+        "Does a Type 1 description disclose incidents too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00678.mcq-explain-choices": 1,
+    "MCQ-ISC-00678.mcq-concept": 1,
+    "MCQ-ISC-00678.mcq-remember": 1
+  }
+}

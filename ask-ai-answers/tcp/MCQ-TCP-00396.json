@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00396",
+  "hash": "3850160a5ee8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00396.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. The loss is spread equally per share, and when the 2019 shares cannot absorb their half, the excess reduces the basis of the 2024 shares.\n\n**$2,000.** This charges each block its $10,000 half of the loss but leaves the 2019 block's excess behind: the 2024 shares end at $44,000 - $10,000 = $34,000, and $36,000 - $34,000 = $2,000. The 2019 shares can absorb only $6,000 of their $10,000. The $4,000 excess neither disappears nor waits; it reduces the basis of Kim's other shares.\n\n**$6,000.** This is the answer. Each block takes $20,000 / 2 = $10,000 of the loss. The 2019 shares go to zero, and their $4,000 excess moves to the 2024 shares, which end 2026 at $44,000 - $10,000 - $4,000 = $30,000. The sale for $36,000 produces $36,000 - $30,000 = $6,000 of long-term capital gain.\n\n**$9,600.** This spreads the loss over the blocks in proportion to their basis: $20,000 × $44,000 / $50,000 = $17,600 to the 2024 shares, leaving $26,400 and a gain of $9,600. Items are allocated equally per share. Only the excess over a share's basis moves by relative basis.\n\n**$21,000.** This averages basis over all 200 shares: ($50,000 - $20,000) / 200 × 100 = $15,000, and $36,000 - $15,000 = $21,000. Each share keeps its own basis, so the shares sold carry their own cost and adjustments.\n\nKim deducts the whole $20,000 loss in 2026, because her total basis of $50,000 covers it. Her material participation is there to keep the passive activity rules out of the picture, and the 2019 shares she keeps have a basis of zero.",
+      "followups": [
+        "What if Kim sold the 2019 shares instead?",
+        "What if the sale happened in mid-2026?",
+        "Why does Form 7203 show only one stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00396.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how S corporation stock basis is kept share by share when a shareholder bought blocks at different prices.\n\nForm 7203 shows one total, but the regulations keep basis for each share. The difference shows up only when the shareholder sells some shares, so a reviewer who sees a partial sale asks for the basis of each block.\n\nThe rules:\n\n1. Each item of income, loss, deduction, and distribution is spread over the shares equally, so every share gets the same adjustment.\n2. If a decrease is larger than a share's basis, the excess reduces the basis of the shareholder's other shares, in proportion to their remaining basis.\n3. When shares are sold during the year, that year's adjustments for those shares take effect immediately before the sale.\n\n| | 2019 block | 2024 block |\n|---|---:|---:|\n| Cost | $6,000 | $44,000 |\n| Equal share of the $20,000 loss | (6,000) | (10,000) |\n| Excess moved from the 2019 block | | (4,000) |\n| Basis at end of 2026 | $0 | $30,000 |\n\nThe 2019 block's half of the loss is $10,000, but it has only $6,000 of basis, so $4,000 moves to the 2024 block. Polar has no items for 2027, so nothing changes before the January 2 sale. The 2024 shares sell for $36,000 against $30,000 of basis, a $6,000 gain. See [Basis by Share When Part of the Stock Is Sold](/tcp/entity-tax-compliance/how-to-review-basis-schedules#basis-by-share-when-part-of-the-stock-is-sold).",
+      "followups": [
+        "How are distributions spread over Kim's shares?",
+        "What if both blocks still had basis left?",
+        "Is the gain on the 2024 shares long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00396.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the loss equally per share.** Each block of 100 shares takes $20,000 × 100 / 200 = $10,000.\n2. **Apply the 2019 block's share.** Its basis is $6,000, so it falls to zero, and $10,000 - $6,000 = $4,000 is left over.\n3. **Move the excess to the other shares.** The 2024 block is Kim's only other block, so it takes all $4,000.\n4. **Compute the 2024 block's basis.** $44,000 - $10,000 - $4,000 = $30,000.\n5. **Check the deduction.** Total basis $50,000 covers the $20,000 loss, so Kim deducts all of it in 2026. She materially participates, so the passive rules do not limit it.\n6. **Check for 2027 adjustments.** Polar has no items for 2027, so nothing changes before the January 2 sale.\n7. **Compute the gain.** $36,000 - $30,000 = $6,000, long-term because the shares were bought in 2024.\n\nAnswer: $6,000.\n\nWhen a stem gives two purchase prices for the same stock, expect the question to turn on per-share basis. Keep a column for each block.",
+      "followups": [
+        "What would Kim's gain be if she sold for $28,000?",
+        "What basis do Kim's remaining shares carry?",
+        "What if Polar had a 2027 loss before the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00396.mcq-explain-choices": 1,
+    "MCQ-TCP-00396.mcq-concept": 1,
+    "MCQ-TCP-00396.mcq-steps": 1
+  }
+}

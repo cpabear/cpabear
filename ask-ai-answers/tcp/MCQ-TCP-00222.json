@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00222",
+  "hash": "7c2584916837",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00222.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. A corporation's capital loss carries back 3 years, earliest year first, and only what the earlier gains cannot absorb carries forward.\n\n**$30,000.** This is the answer. None of the loss offsets the $500,000 of ordinary income. It carries back to 2023 first, where it absorbs the $15,000 gain; 2024 had no gain; 2025 absorbs $25,000. That leaves $70,000 - $15,000 - $25,000 = $30,000 to carry forward to 2027 as a short-term capital loss.\n\n**$45,000.** This carries the loss back only 2 years, to 2024 and 2025: $70,000 - $25,000 = $45,000. A corporation's capital loss carries back 3 years, so the 2023 gain absorbs $15,000 too.\n\n**$67,000.** This applies the individual rules: $3,000 against ordinary income and the rest carried forward, $70,000 - $3,000 = $67,000. A corporation's capital losses offset only capital gains, and they carry back 3 years before they carry forward.\n\n**$70,000.** This carries the whole loss forward, the way a post-2017 NOL works. Unlike an NOL, a corporate capital loss carries back 3 years first.\n\nThe $500,000 of ordinary income is there to distract: it cannot absorb any of a corporation's capital loss. The carrybacks produce refunds at 21%: 21% × ($15,000 + $25,000) = $8,400.",
+      "followups": [
+        "Why does the loss become short-term when carried?",
+        "What if Grizzly had an NOL in 2023?",
+        "How long can the $30,000 be carried forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00222.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a C corporation uses a net capital loss. The idea: a corporation's capital losses stay in their own lane. They can offset only capital gains, never ordinary income, so a loss the current year cannot use moves to other years that had capital gains.\n\nThe rules, set beside the individual rules the exam likes to mix in:\n\n| Rule | C corporation | Individual |\n|---|---|---|\n| Offset | Capital gains only | Capital gains plus up to $3,000 of ordinary income |\n| Carryback | 3 years | None |\n| Carryforward | 5 years | Indefinite |\n| Character in other years | Always short-term | Keeps its character |\n\nThe loss goes to the earliest year first, and a carryback cannot create or increase an NOL in the carryback year.\n\nFor Grizzly, the $70,000 loss reduces none of 2026's $500,000 of ordinary income. It runs through the three prior years in order:\n\n- 2023: absorbs the $15,000 gain, leaving $55,000.\n- 2024: no gain, still $55,000.\n- 2025: absorbs the $25,000 gain, leaving $30,000.\n\nThe carrybacks produce refunds at 21%, and the remaining $30,000 carries forward to 2027 through 2031 as a short-term capital loss. See [Capital Losses](/tcp/entity-tax-compliance/c-corporations#capital-losses).",
+      "followups": [
+        "What happens to the $30,000 if it is never used?",
+        "Could the 2026 loss reduce 2026 ordinary income at all?",
+        "How is a corporate capital loss different from an NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00222.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the current year.** A corporation's capital loss offsets only capital gains. Grizzly has none in 2026, so the $500,000 of ordinary income absorbs nothing.\n2. **Carry back to the earliest year, 2023.** The $15,000 gain absorbs $15,000: $70,000 - $15,000 = $55,000 left.\n3. **Move to 2024.** No gain, so nothing is used: $55,000 left.\n4. **Move to 2025.** The $25,000 gain absorbs $25,000: $55,000 - $25,000 = $30,000 left.\n5. **Carry the rest forward.** $30,000 goes to 2027 as a short-term capital loss, usable through 2031.\n\nAnswer: $30,000.\n\nThe carrybacks produce refunds of 21% × $40,000 = $8,400. On the exam, count back three years from the loss year and start with the oldest.",
+      "followups": [
+        "What refund does the 2023 carryback produce?",
+        "What if 2023 taxable income had been only $5,000?",
+        "Would the answer change if Grizzly were an individual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00222.mcq-explain-choices": 1,
+    "MCQ-TCP-00222.mcq-concept": 1,
+    "MCQ-TCP-00222.mcq-steps": 1
+  }
+}

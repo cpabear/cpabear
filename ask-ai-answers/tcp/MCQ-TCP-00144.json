@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00144",
+  "hash": "9beb8b4c5be8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00144.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,500. Finley's 2026 net passive loss is split between the two loss activities in proportion to their losses, and the 2027 sale releases only Activity B's share, which first offsets the gain on the sale.\n\n**$15,000.** This nets all of Activity A's income against Activity B's loss: $30,000 - $10,000 = $20,000 suspended for B, less the $5,000 gain = $15,000. The suspended loss is shared by both loss activities in proportion to their losses, so B carries $22,500, not $20,000.\n\n**$17,500.** This is the answer. The 2026 net passive loss is $10,000 - $30,000 - $10,000 = ($30,000). B's share is $30,000 × 30,000/40,000 = $22,500. The fully taxable sale of Finley's entire interest in B to an unrelated buyer releases that $22,500. It first offsets the $5,000 gain on the sale, Finley has no other passive income in 2027, and the remaining $22,500 - $5,000 = $17,500 is a nonpassive loss.\n\n**$22,500.** This is B's whole released loss, but it skips the gain. Released losses first offset the gain on the activity sold and any other passive income, and only what is left is nonpassive.\n\n**$25,000.** This gives B the entire $30,000 suspended loss and then subtracts the $5,000 gain. Activity C also had a loss, so it carries its share, $30,000 × 10,000/40,000 = $7,500, and that share stays suspended because C was not sold.\n\nThe 2027 breakeven results for Activities A and C matter only because they leave no other passive income for B's released loss to offset first.",
+      "followups": [
+        "What happens to Activity C's $7,500 suspended loss?",
+        "What if Finley sold Activity B to a sibling?",
+        "What if Activity A earned $4,000 in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00144.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how a net passive loss is allocated among activities, and what happens to an activity's suspended loss when it is sold.\n\nIn plain English, passive losses wait until there is passive income to absorb them or until the activity that produced them is sold. Because the release happens activity by activity, the taxpayer has to track how much of the suspended loss belongs to each one.\n\nThe rules:\n\n1. **Netting.** Each year, passive income and losses from all passive activities are netted. A net loss is suspended and carried forward.\n2. **Allocation.** The suspended loss is split among the activities that had losses, in proportion to their losses for the year. Activities with net income get none of it, even though their income absorbed part of the losses.\n3. **Disposition.** A fully taxable disposition of the entire interest to an unrelated party releases that activity's suspended losses. They first offset the gain on the sale and other passive income, and the rest is a nonpassive loss deductible against any type of income.\n\n| Step | Amount |\n|---|---:|\n| 2026 net passive loss: $10,000 - $30,000 - $10,000 | $30,000 |\n| Activity B's share (30/40) | 22,500 |\n| Activity C's share (10/40) | 7,500 |\n| 2027: B's loss released by the sale | 22,500 |\n| Less: offsets the gain on the sale | (5,000) |\n| Nonpassive loss | $17,500 |\n\nC's $7,500 stays suspended until Finley has passive income or disposes of C. That is why the answer is $17,500. See [Disposition of a Passive Activity](/tcp/passive-activity-and-at-risk-loss-limitations/#disposition-of-a-passive-activity).",
+      "followups": [
+        "Why does Activity A get no share of the suspended loss?",
+        "What if Activity B were sold on the installment method?",
+        "Would giving Activity B away release its losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00144.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Net the 2026 passive results.** $10,000 - $30,000 - $10,000 = ($30,000). With no other passive income, all $30,000 is suspended.\n2. **Total the losses of the loss activities.** Activity B's $30,000 + Activity C's $10,000 = $40,000. Activity A had income, so it gets no share.\n3. **Allocate the suspended loss.** B: $30,000 × 30,000/40,000 = $22,500. C: $30,000 × 10,000/40,000 = $7,500. Check: $22,500 + $7,500 = $30,000.\n4. **Test the 2027 sale.** Finley sells the entire interest in B to an unrelated buyer in a fully taxable sale, so B's $22,500 is released. C's $7,500 is not.\n5. **Offset the gain on the sale.** $22,500 - $5,000 = $17,500.\n6. **Offset other passive income.** Activities A and C break even, so there is none.\n7. **Treat the rest as nonpassive.** $17,500.\n\nAnswer: $17,500.\n\nWhen more than one activity has a loss, write down each activity's share of the suspended loss in the year it arises. A later disposition question almost always turns on that split.",
+      "followups": [
+        "What if Activity C had lost $30,000 instead?",
+        "Can the $17,500 offset Finley's wages and interest?",
+        "How would a $25,000 gain on the sale change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00144.mcq-explain-choices": 2,
+    "MCQ-TCP-00144.mcq-concept": 2,
+    "MCQ-TCP-00144.mcq-steps": 2
+  }
+}

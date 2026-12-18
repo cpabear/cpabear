@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00097",
+  "hash": "2e4f3c5ef6b7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00097.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the firm reads the statements for obvious material misstatements. In a compilation, the accountant helps management present financial information as financial statements, then reads them to consider whether they are appropriate in form and free from obvious material misstatements.\n\n**Confirms cash balances directly with Kodiak's banks.** Confirmation is an audit procedure. In a compilation the accountant does not verify the information management provides, and the compilation report says so.\n\n**Performs inquiries and analytical procedures to obtain limited assurance.** Inquiry and analytical procedures that support limited assurance describe a review, one step up. A compilation provides no assurance.\n\n**Reads the statements for obvious material misstatements.** This is the answer. The reading is the compilation's quality check: appropriate in form, and nothing obviously and materially wrong. It is not a search for misstatements, and it gives no assurance.\n\n**Places a \"no assurance is provided\" legend on each page instead of a report.** The legend in place of a report is the mark of a preparation engagement, one step down. Kodiak's engagement ends in a compilation report.\n\nThe firm's independence does not change the work. A compilation does not require independence; it would only have to be disclosed in the report if the firm lacked it.",
+      "followups": [
+        "What does the compilation report say about the work?",
+        "How does a preparation engagement differ from a compilation?",
+        "Must a compilation report disclose a lack of independence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00097.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where a compilation sits among the SSARSs services for a nonissuer's financial statements. Each step up the ladder adds work and, eventually, assurance.\n\n| Service | What the accountant does | Assurance | Result |\n|---|---|---|---|\n| Preparation (AR-C 70) | Prepares the statements | None | No report; a \"no assurance is provided\" legend on each page |\n| Compilation (AR-C 80) | Helps present the information as statements, then reads them for appropriate form and obvious material misstatements | None | A compilation report stating no audit or review was performed and no assurance is provided |\n| Review (AR-C 90) | Inquiry, analytical procedures, written representations | Limited | A conclusion: not aware of any material modifications |\n\nAn audit sits above all three, with procedures such as confirmations that test the records against outside evidence.\n\nThe compilation's defining step is the reading. The accountant does not verify the information management provides; it reads the finished statements to consider whether they are appropriate in form and free from obvious material misstatements. The word \"obvious\" matters: the accountant acts on what stands out, without procedures designed to find what does not.\n\nHoneycomb is compiling Kodiak's Year 2 statements and will issue a compilation report, so its work is to help present the statements and read them for obvious material misstatements. See [Other Engagements: Attestation and Accounting and Review Services](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services).",
+      "followups": [
+        "Does a compilation require independence?",
+        "What does SSARS 27 change about preparation engagements?",
+        "Why does a review give more assurance than a compilation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00097.mcq-explain-choices": 1,
+    "MCQ-AUD-00097.mcq-concept": 1,
+    "MCQ-AUD-00097.mcq-remember": 1
+  }
+}

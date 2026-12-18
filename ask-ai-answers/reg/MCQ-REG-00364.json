@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00364",
+  "hash": "438a6a251935",
+  "answers": [
+    {
+      "id": "MCQ-REG-00364.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,560. Two inputs on the draft are wrong: the building was placed in service in October, when the purchase closed and Grizzly moved in, not in July, and only the $1,600,000 building is depreciable. At the table's October rate: $1,600,000 × 0.535% = $8,560.\n\n**$8,560.** This is the answer: the right month and the right basis, under the mid-month convention every building uses. Computed directly, $1,600,000 ÷ 39 × 2.5/12 = $8,547; the table's rounded rate gives slightly more.\n\n**$10,700.** This uses the right month but depreciates the land too: $2,000,000 × 0.535%. Land is never depreciable, so the $400,000 allocated to it must come out.\n\n**$18,832.** This starts depreciation in July, when the contract was signed: $1,600,000 × 1.177%. A building is placed in service when it is ready and available for use, here after the October closing and move-in.\n\n**$41,024.** This takes a full year at 2.564%: $1,600,000 × 2.564%. Under the mid-month convention, a building placed in service in October gets only half of October plus November and December.\n\nThe draft's own figure, $2,000,000 × 1.177% = $23,540, makes both mistakes at once.",
+      "followups": [
+        "What would the 2027 depreciation on the building be?",
+        "Why do buildings get no bonus depreciation?",
+        "What if Grizzly had moved in during December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00364.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two checks from the review: tying an addition's placed-in-service date and cost to their sources, and depreciating a building correctly.\n\n**The date.** An asset is placed in service when it is ready and available for its specific use. For a building Grizzly is buying for its own use, that came with the October 3 closing and move-in, not with the July contract. The reviewer takes the date from the closing and occupancy records, not from the contract or the payment.\n\n**The basis.** When land and a building are bought together, the price is allocated between them, and only the building is depreciable. Grizzly's allocation puts $1,600,000 on the building.\n\n**The method.** A nonresidential building is 39-year straight-line property under the mid-month convention, so its first year gets half of the month placed in service plus the rest of the year.\n\n| Grizzly's building | Draft | Corrected |\n|---|---|---|\n| Placed in service | July | October |\n| Depreciable basis | $2,000,000 | $1,600,000 |\n| First-year table rate | 1.177% | 0.535% |\n| 2026 depreciation | $23,540 | $8,560 |\n\nThe corrected deduction is $1,600,000 × 0.535% = $8,560. See [The Review, Step by Step](/reg/property-transactions/how-to-review-a-depreciation-schedule#how-to-review-a-depreciation-schedule).",
+      "followups": [
+        "Where does the land's $400,000 go on the schedule?",
+        "Would this building count in the 40% test?",
+        "How is the October rate figured directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00364.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fix the placed-in-service date.** The purchase closed on October 3 and Grizzly moved in that week, so the building was placed in service in October, not in July, when the contract was signed.\n2. **Remove the land.** Only the building is depreciable: $2,000,000 - $400,000 = $1,600,000.\n3. **Use the mid-month convention.** Every building uses it, so take the table rate for October: 0.535%.\n4. **Compute.** $1,600,000 × 0.535% = $8,560.\n5. **Cross-check directly.** $1,600,000 ÷ 39 × 2.5/12 = $8,547. The table's rounded rate gives the slightly higher $8,560, and the question supplies the table rates.\n\nThe answer is $8,560. On the exam, a stem that gives several table rates is testing which month and which basis you choose: settle both before you multiply.",
+      "followups": [
+        "What did the draft's errors add to the deduction?",
+        "Does the July contract date matter for anything?",
+        "What if the closing had slipped to January 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00364.mcq-explain-choices": 1,
+    "MCQ-REG-00364.mcq-concept": 1,
+    "MCQ-REG-00364.mcq-steps": 1
+  }
+}

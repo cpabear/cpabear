@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00917",
+  "hash": "8848c706e7b3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00917.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $81,500. The cash Polar reports is the adjusted balance per bank, and only the checks the bank has not yet charged are outstanding: $84,600 + $5,200 - $8,300 = $81,500.\n\n**$76,300.** This leaves out the deposits in transit: $84,600 - $8,300. Polar has recorded the $5,200 of deposits, and the bank will credit them in January, so they are added to the balance per bank.\n\n**$77,500.** This lists the certified check as outstanding: $84,600 + $5,200 - $12,300. The bank deducted the $4,000 when it certified the check on December 28, so the balance per bank already reflects it, and subtracting it again counts it twice.\n\n**$81,460.** This subtracts the service charge from the balance per bank: $81,500 - $40. The bank has already deducted it. It is a book-side item that Polar records.\n\n**$81,500.** This is the answer. Of the $12,300 of unpaid checks, $4,000 is the certified check, so only $12,300 - $4,000 = $8,300 is truly outstanding.\n\nThe $40 service charge does not change the answer. Polar records it on its books, and its adjusted balance per books then reaches the same $81,500. The fact that the dealer had not deposited the certified check is a distractor. It does not matter, because the bank has already set the money aside.",
+      "followups": [
+        "How does Polar record the certified check on its books?",
+        "What if the bank had not certified the $4,000 check?",
+        "What entry does Polar make for the service charge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00917.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A certified check is one the bank has guaranteed. When Polar asks its bank to certify a check, the bank deducts the amount from Polar's account at once and holds it to pay the check. So the balance per bank already reflects the payment, even if the payee has not cashed it yet.\n\nThat decides how it is treated on the reconciliation. An outstanding check is one the books have deducted and the bank has not, which is why outstanding checks are subtracted from the balance per bank. A certified check has been deducted by both, so it is never an outstanding check, and listing it subtracts it twice. On the books, it is recorded when it is issued, like any other check.\n\n| Check | Books deducted it? | Bank deducted it? | Outstanding? |\n|---|---|---|---|\n| Ordinary check not yet paid | Yes | No | Yes |\n| Certified check not yet cashed | Yes | Yes, when certified | No |\n\nApplied to Polar, the $12,300 of unpaid checks includes the $4,000 certified check, so the outstanding checks are $8,300. The adjusted balance per bank is $84,600 + $5,200 - $8,300 = $81,500. The $40 service charge is a book-side item: Polar records it, and its adjusted book balance reaches the same $81,500, the cash reported in the balance sheet. See [Certified and Stale Checks](/far/accounting-basics/reconciliations-and-rollforwards#certified-and-stale-checks).",
+      "followups": [
+        "How is a stale check treated on the reconciliation?",
+        "What is Polar's balance per books before adjustment?",
+        "Does certifying a check change the books' entry date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00917.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the balance per bank.** $84,600.\n2. **Add deposits in transit.** Polar recorded them, and the bank will credit them in January: $84,600 + $5,200 = $89,800.\n3. **Find the true outstanding checks.** The $12,300 of unpaid checks includes the $4,000 certified check, which the bank deducted on December 28: $12,300 - $4,000 = $8,300.\n4. **Subtract outstanding checks.** $89,800 - $8,300 = $81,500.\n5. **Leave the service charge to the book side.** The bank has already deducted the $40, so the balance per bank needs nothing for it. Polar records it, and its book side reaches $81,500 as well.\n\nOn the exam, when a check on the outstanding list is described as certified, take it off the list.",
+      "followups": [
+        "Why does the bank deduct a certified check right away?",
+        "What if the certified check had been cashed December 30?",
+        "Why are deposits in transit added to the bank balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00917.mcq-explain-choices": 1,
+    "MCQ-FAR-00917.mcq-concept": 1,
+    "MCQ-FAR-00917.mcq-steps": 1
+  }
+}

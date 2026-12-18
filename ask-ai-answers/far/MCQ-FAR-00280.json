@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00280",
+  "hash": "68cfad1e3b82",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00280.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Equity method; reduction of the investment.\" Grizzly owns only 15%, but its board seats and Kodiak's dependence on its technology give it significant influence, and under the equity method dividends are a return of the investment.\n\n**Fair value through net income; dividend income.** This applies the 20% threshold as a firm rule. Owning less than 20% creates only a rebuttable presumption that there is no significant influence. Two of the chapter's indicators, board representation and technological dependency, overcome it here, and no larger shareholder blocks Grizzly's influence.\n\n**Fair value through other comprehensive income; dividend income.** U.S. GAAP has no available-for-sale category for equity securities, so this treatment is not available for stock at all. And Grizzly has significant influence in any case.\n\n**Equity method; dividend income.** This picks the right method but treats dividends as income. Grizzly already recognizes its share of Kodiak's income, 15% × $400,000 = $60,000. Counting its 15% × $100,000 = $15,000 of dividends as income too would count the same earnings twice.\n\n**Equity method; reduction of the investment.** This is the answer. Grizzly records $60,000 of equity in earnings and reduces the investment by its $15,000 of dividends, for a carrying amount of $450,000 + $60,000 - $15,000 = $495,000 at December 31, Year 2.",
+      "followups": [
+        "What could overcome the presumption of significant influence?",
+        "What if another shareholder owned 60% of Kodiak?",
+        "What is Grizzly's equity in earnings for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00280.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how significant influence is judged, and what changes once the equity method applies.\n\n**Significant influence.** An investor with significant influence over an investee's operating and financial policies, but not control, uses the equity method under ASC 323. Ownership of 20% to 50% of the voting stock creates a rebuttable presumption of significant influence, but the percentage is only a starting point, and significant influence can exist below 20%. The indicators include:\n\n- Representation on the board of directors\n- Participation in policy-making\n- Material transactions between the two companies\n- Interchange of managerial personnel\n- Technological dependency\n\nGrizzly has two of seven board seats and supplies the technology Kodiak's main product depends on, and no other shareholder owns more than 5% to counter it. So Grizzly has significant influence at 15%.\n\n**Dividends.** Under the equity method, Grizzly recognizes its share of Kodiak's income as Kodiak earns it. A dividend is part of that income coming back in cash, so it reduces the investment instead of being income again:\n\n```journal\nDec 31, Year 2\nDr. Investment in Kodiak[a] 60,000\nCr. Equity in earnings of investee[r] 60,000\n```\n\n```journal\nDr. Cash[a] 15,000\nCr. Investment in Kodiak[a] 15,000\n```\n\nThat is why the answer is the equity method, with dividends reducing the investment. See [Equity Method Investments](/far/assets/investments#equity-method-investments).",
+      "followups": [
+        "Can an investor owning 30% lack significant influence?",
+        "Could Grizzly elect the fair value option instead?",
+        "How would an excess of cost affect Grizzly's income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00280.mcq-explain-choices": 1,
+    "MCQ-FAR-00280.mcq-concept": 1,
+    "MCQ-FAR-00280.mcq-remember": 1
+  }
+}

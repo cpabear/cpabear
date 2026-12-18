@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00183",
+  "hash": "bde7d5366168",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00183.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is determining that the conclusion agreed with the national office is implemented. Under AU-C 220, as revised by SAS 146, the engagement partner determines that the conclusions agreed with the party consulted are carried out on the engagement, here in the audit of Sloth's accounting for the joint venture.\n\n**Determining that the conclusion agreed with the national office is implemented.** This is the answer. Consultation is only useful if its result reaches the work. Once the partner and the office agree on whether Sloth controls the joint venture, the partner makes sure the team audits Sloth's consolidation decision on that basis.\n\n**Obtaining Sloth management's written approval of the consultation's conclusion.** Consultation is part of the firm's quality management, an internal process for getting the audit right. Its conclusion is agreed between the partner and the party consulted, not approved by the client, whose accounting is the thing being audited.\n\n**Transferring responsibility for the consolidation conclusion to the national office.** The partner keeps overall responsibility for managing and achieving quality on the engagement. The national office's expertise informs the conclusion, but consulting others does not assign away responsibility for the conclusions reached.\n\n**Leaving the consultation out of the audit documentation, since it is internal to the firm.** The reverse is required. Consultations on difficult or contentious matters, and the conclusions they reach, are documented like the rest of the significant judgments on the engagement. Being internal to the firm does not exempt them.\n\nA difficult or contentious matter, such as whether an entity controls a joint venture, is exactly where consultation is expected. The partner's job is to see it through from start to finish.",
+      "followups": [
+        "Who else can the partner consult besides the national office?",
+        "What if the engagement quality reviewer disagrees with the conclusion?",
+        "What should the documentation of a consultation show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00183.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the engagement partner's responsibility for consultation. When the team faces a difficult or contentious matter, or one on which the firm's policies require consultation, the partner takes responsibility for the team consulting the right people, within the team or elsewhere in or outside the firm, such as the firm's national accounting office or an outside expert.\n\nThe partner's responsibility runs through the whole consultation:\n\n1. **Consult.** The team consults appropriate people on the matter.\n2. **Agree.** The partner determines that the nature and scope of the consultation, and its conclusions, are agreed with the party consulted.\n3. **Implement.** The partner determines that those conclusions are implemented on the engagement.\n4. **Document.** The consultation and its conclusions are documented.\n\nThroughout, the partner keeps overall responsibility for the engagement. Asking the national office for its view does not hand the conclusion to the office.\n\nAt Sloth, the team could not agree whether Sloth controls the joint venture, so the partner consulted the national office under the firm's policy, and the two agreed on a conclusion. That covers the first two steps. What remains for the partner is to determine that the conclusion is implemented, so the team audits Sloth's accounting for the joint venture on that basis, and that the consultation is documented. Client approval plays no part, and responsibility does not move. See [Consultation and Differences of Opinion](/aud/audit-planning-and-risk-assessment/planning-the-audit#consultation-and-differences-of-opinion).",
+      "followups": [
+        "How does the Panda lease example show the same steps?",
+        "How is consultation different from an engagement quality review?",
+        "Who resolves a disagreement inside the audit team?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00183.mcq-explain-choices": 1,
+    "MCQ-AUD-00183.mcq-concept": 1,
+    "MCQ-AUD-00183.mcq-remember": 1
+  }
+}

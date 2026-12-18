@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00525",
+  "hash": "4fbdde90d069",
+  "answers": [
+    {
+      "id": "MCQ-REG-00525.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. The loss must clear basis and then the amount at risk. Rory's basis is the $30,000 of cash plus a share of all partnership liabilities, $20,000 + $40,000, for $90,000, so $90,000 of the $100,000 loss clears basis. The amount at risk counts the cash and the recourse debt, but not ordinary nonrecourse debt: $30,000 + $20,000 = $50,000. So $50,000 is deductible.\n\n**$30,000.** This counts only the cash contributed. Rory is personally liable for the $20,000 of recourse debt, and amounts borrowed for the activity for which the taxpayer is personally liable are at risk.\n\n**$50,000.** This is the answer: the basis limit allows $90,000, and the at-risk limit then allows $50,000 of that.\n\n**$90,000.** This stops at the basis hurdle. The $40,000 of nonrecourse debt adds to basis but, because it is not qualified nonrecourse financing, not to the amount at risk.\n\n**$100,000.** This deducts the whole loss, skipping both hurdles. Basis stops $10,000 of it, and the at-risk rules stop another $40,000.\n\nRory materially participates, so the passive activity rules do not limit the loss, and the stem rules out the excess business loss limit. Of the $50,000 not deducted, $10,000 is suspended under the basis limit until Rory has new basis, and $40,000 under the at-risk rules until the amount at risk increases.",
+      "followups": [
+        "What if the nonrecourse debt were qualified nonrecourse financing?",
+        "When can Rory deduct the $40,000 at-risk layer?",
+        "Would the result change if Rory were a limited partner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00525.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second hurdle, the at-risk rules, and why they can bite harder than basis.\n\nIn plain English, basis measures what the tax law treats as Rory's investment, while the amount at risk measures what Rory could actually lose. A partner's share of nonrecourse debt raises basis, but if the partnership defaults, the lender can look only to its collateral, not to Rory. So that debt does not put Rory at risk.\n\nThe at-risk amount generally includes cash and the adjusted basis of property contributed, amounts borrowed for the activity for which the taxpayer is personally liable, amounts borrowed and secured by property not used in the activity, and qualified nonrecourse financing for real estate. Other nonrecourse debt does not count.\n\n| | Basis | At risk |\n|---|---:|---:|\n| Cash contributed | $30,000 | $30,000 |\n| Recourse debt (personally liable) | 20,000 | 20,000 |\n| Nonrecourse debt (not qualified) | 40,000 | 0 |\n| Total | $90,000 | $50,000 |\n\nThe $100,000 loss is tested against basis first, which allows $90,000, and then against the amount at risk, which allows $50,000. Rory materially participates, so the passive rules do not reduce it further, and $50,000 is deductible. See [Hurdle 2: At Risk (§465)](/reg/taxation-of-individuals/loss-limitations#hurdle-2-at-risk-465).",
+      "followups": [
+        "What counts as qualified nonrecourse financing?",
+        "Do loans secured by property outside the activity count?",
+        "What happens to the $10,000 that basis stops?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00525.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute basis.** $30,000 cash + $20,000 recourse debt + $40,000 nonrecourse debt = $90,000. A partner's basis includes a share of all partnership liabilities.\n2. **Apply the basis hurdle.** $90,000 of the $100,000 loss clears; $100,000 - $90,000 = $10,000 is suspended.\n3. **Compute the amount at risk.** $30,000 cash + $20,000 recourse debt = $50,000. The $40,000 is ordinary nonrecourse debt, not qualified nonrecourse financing, so it is left out.\n4. **Apply the at-risk hurdle.** $50,000 of the $90,000 clears; $90,000 - $50,000 = $40,000 is suspended.\n5. **Check the passive rules.** Rory materially participates, so the loss is nonpassive and nothing more is suspended.\n6. **Check the excess business loss limit.** The stem says it does not apply.\n\nThe answer is $50,000.\n\nOn the exam, compute basis and the amount at risk side by side. The difference between them is usually nonrecourse debt, and the smaller figure caps the deduction.",
+      "followups": [
+        "What if Rory's share of the loss were $45,000?",
+        "Which hurdle comes after the passive activity rules?",
+        "How would the loss be treated if Rory never participated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00525.mcq-explain-choices": 1,
+    "MCQ-REG-00525.mcq-concept": 1,
+    "MCQ-REG-00525.mcq-steps": 1
+  }
+}

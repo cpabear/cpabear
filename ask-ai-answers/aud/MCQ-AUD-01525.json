@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01525",
+  "hash": "a19495ffbb3f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01525.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Warranty expense fell by half while sales rose 10%.\" In the overall review, the auditor looks for amounts and relationships that do not fit what the audit has learned, and an unexplained change that no audit work addressed points to a previously unrecognized risk.\n\n**Warranty expense fell by half.** This is the answer. Bear's products, warranty terms, and claim rates did not change, so warranty expense should move with sales. Sales rose 10%, yet the expense fell by half. Nothing the auditor learned explains it, which suggests a risk such as an understated warranty accrual. The auditor revises the risk assessment and performs additional procedures before issuing the report, and considers whether the change points to fraud, since an understated accrual raises earnings.\n\n**Gross margin rose 2 points.** The change matches a price increase the auditor already tested in revenue. A change that the audit explains is consistent with the auditor's understanding, so it raises no new risk.\n\n**Interest expense fell after a loan repayment.** Less debt means less interest. The auditor confirmed the repayment, so the fall is expected.\n\n**Payroll rose 8%, in line with headcount.** Payroll that moves with a tested headcount is a plausible relationship, not an unusual one.\n\nThe lesson: the overall review does not ask whether amounts changed, but whether the changes make sense given everything the auditor knows.",
+      "followups": [
+        "Is the overall review required in every audit?",
+        "How does the final review differ from planning analytics?",
+        "What fraud signs should the overall review look for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01525.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the overall review near the end of the audit, the second required use of analytical procedures.\n\nThe idea: after the detailed testing, the auditor steps back and reads the financial statements as a whole. Do the amounts and relationships make sense given everything learned about the entity, its industry, and the economy? The review often uses the same comparisons as planning, but with audited figures.\n\nThe rule: if the review reveals a previously unrecognized risk of material misstatement, such as an unexplained change that no audit work addressed, the auditor revises the risk assessment and performs additional procedures before issuing the report. Under AU-C 240, the auditor also considers whether the results point to a previously unrecognized risk of material misstatement due to fraud.\n\nApplied to Bear: three of the changes match things the audit already tested: gross margin and the tested price increase, interest expense and the confirmed repayment, payroll and the tested headcount. Warranty expense is different. With the same products, terms, and claim rates, it should have risen roughly with the 10% growth in sales. Instead it fell by half, and nothing explains why. That is a new risk, perhaps an understated accrual, and the auditor must address it before the report goes out.\n\nSee [The Overall Review Near the End of the Audit](/aud/audit-evidence-and-procedures/analytical-procedures#the-overall-review-near-the-end-of-the-audit).",
+      "followups": [
+        "What should the auditor do if the report deadline is near?",
+        "Why does an understated accrual suggest a fraud risk?",
+        "Which uses of analytical procedures are optional?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01525.mcq-explain-choices": 1,
+    "MCQ-AUD-01525.mcq-concept": 1
+  }
+}

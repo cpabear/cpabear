@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01275",
+  "hash": "edb80f4cdb13",
+  "answers": [
+    {
+      "id": "MCQ-REG-01275.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $47,000. The foreign tax credit is limited to the U.S. tax on foreign-source income, and the limit is figured separately for each category of income, so excess credits in one category cannot spill into another.\n\n**$13,650.** This is 21% × $65,000, the tax Bear would save by deducting its foreign taxes instead of crediting them. A credit reduces U.S. tax dollar for dollar, up to the limit, which is why it is usually worth more than the deduction.\n\n**$47,000.** This is the answer. General category limit: $210,000 × $200,000 ÷ $1,000,000 = $42,000, below the $60,000 paid, so $42,000 is credited. Passive category limit: $210,000 × $100,000 ÷ $1,000,000 = $21,000, above the $5,000 paid, so $5,000 is credited. Total: $47,000.\n\n**$63,000.** This figures one limit for all the foreign income: $210,000 × $300,000 ÷ $1,000,000 = $63,000, which is less than the $65,000 paid. Combining the categories lets the passive income's unused $16,000 of limit absorb the general category's excess tax. Separate categories exist to stop exactly that.\n\n**$65,000.** This credits all the foreign tax paid. Each category's credit is capped at the U.S. tax on that category's foreign income, and the $60,000 of general category tax is above its $42,000 cap.\n\n| Category | Foreign income | Limit | Tax paid | Credit |\n|---|---:|---:|---:|---:|\n| General | $200,000 | $42,000 | $60,000 | $42,000 |\n| Passive | 100,000 | 21,000 | 5,000 | 5,000 |\n| Total | | | $65,000 | $47,000 |\n\nThe $18,000 of general category tax above the limit carries back 1 year and forward 10.",
+      "followups": [
+        "How is the $18,000 excess credit used later?",
+        "Why does the limit work out to 21% of foreign income?",
+        "Can Bear deduct the foreign taxes instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01275.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the foreign tax credit limit and why it is figured separately for each category of income.\n\nThe idea: the United States lets a corporation credit foreign income tax so the same income is not taxed twice, but only up to the U.S. tax on that income. The credit is meant to remove double tax, not to reduce U.S. tax on U.S. income. Separate categories add one more guardrail: high taxes on business income abroad cannot be soaked up by lightly taxed investment income.\n\nThe rule, from the chapter: the limit is the U.S. tax before credits × (foreign-source taxable income ÷ worldwide taxable income), figured separately for each category, such as passive income and general business income. Foreign tax above the limit carries back 1 year and forward 10.\n\nApplied to Bear: the U.S. tax is $210,000 on $1,000,000, a flat 21%, so each category's limit is 21% of its foreign income. General category: 21% × $200,000 = $42,000, less than the $60,000 paid, so the credit is $42,000. Passive category: 21% × $100,000 = $21,000, more than the $5,000 paid, so the credit is $5,000. Bear's credit is $47,000, and $18,000 of general category tax carries back 1 year and forward 10. A single combined limit would have allowed $63,000, because the passive income's unused room would have absorbed most of the general category's excess.\n\nSee [The foreign tax credit limit](/reg/taxation-of-entities/c-corporation#the-foreign-tax-credit-limit) for the formula and an example.",
+      "followups": [
+        "How does the 21% rate affect excess foreign credits?",
+        "Can Bear choose to deduct foreign taxes instead?",
+        "Where does the $18,000 excess go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01275.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the foreign income by category.** General: $200,000, with $60,000 of tax. Passive: $100,000, with $5,000 of tax.\n2. **General category limit.** $210,000 × $200,000 ÷ $1,000,000 = $42,000.\n3. **General category credit.** Lesser of the $60,000 paid and the $42,000 limit: $42,000. The $18,000 excess carries back 1 year and forward 10.\n4. **Passive category limit.** $210,000 × $100,000 ÷ $1,000,000 = $21,000.\n5. **Passive category credit.** Lesser of the $5,000 paid and the $21,000 limit: $5,000.\n6. **Add.** $42,000 + $5,000 = $47,000.\n\nBear's foreign tax credit is $47,000. On the exam, compute one limit per category and compare each with that category's tax only.",
+      "followups": [
+        "What is Bear's U.S. tax after the credit?",
+        "What if all the foreign income were general category?",
+        "How long can Bear carry the $18,000 forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01275.mcq-explain-choices": 1,
+    "MCQ-REG-01275.mcq-concept": 1,
+    "MCQ-REG-01275.mcq-steps": 1
+  }
+}

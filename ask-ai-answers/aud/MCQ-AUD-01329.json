@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01329",
+  "hash": "ea193e63afa0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01329.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As soon as practicable, directly to the committee.\" Fraud or suspected fraud involving management goes to those charged with governance as soon as practicable, without waiting for the end of the audit.\n\n**As soon as practicable, directly to the committee.** This is the answer. Recording fictitious sales to meet a bonus target is suspected fraud by Kodiak's CFO. The audit committee oversees financial reporting and needs to know now, in October, so it can act.\n\n**At the year-end meeting, with the other significant findings.** Many significant findings can wait for the year-end meeting, but suspected fraud involving management cannot. Holding it until then would leave the committee unaware of a serious problem for months.\n\n**In writing, no later than 60 days after the report release date.** This borrows the deadline for the written communication of significant deficiencies and material weaknesses. Even for those, 60 days is a ceiling, not a target, and a serious interim finding is communicated right away. Fraud involving management has its own, faster timing.\n\n**Through the CFO, once she has had a chance to explain.** The suspected fraud involves the CFO, so routing it through her would defeat the purpose. It goes directly to those charged with governance.\n\n| Matter | Timing |\n|---|---|\n| Planned scope and timing | Early, before significant fieldwork |\n| Significant difficulties or disagreements with management | As they arise |\n| Fraud or suspected fraud involving management | As soon as practicable, directly to those charged with governance |\n| Significant deficiencies and material weaknesses (AICPA) | By the report release date, and no later than 60 days after it |",
+      "followups": [
+        "Is the CFO's fraud also an indicator of a material weakness?",
+        "How does the PCAOB deadline for deficiency letters differ?",
+        "When are disagreements with management communicated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01329.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the timing of the auditor's communications with those charged with governance.\n\nThe idea: timing follows purpose. Some matters are communicated early to coordinate the audit, some at the end once the findings are complete, and some immediately because waiting would let harm continue. Suspected fraud by management is in the last group.\n\nThe rule: the planned scope and timing is communicated early in the engagement, before significant fieldwork. Significant difficulties or disagreements with management are communicated as they arise, when timely communication helps resolve them. Fraud or suspected fraud involving management is communicated as soon as practicable, directly to those charged with governance. Significant deficiencies and material weaknesses are communicated in writing: for a nonissuer, best by the report release date and no later than 60 days after it; for an issuer, before the auditor's report is issued.\n\nApplied here: in October of Year 1, the auditor finds evidence that Kodiak's CFO has been recording fictitious sales. That is suspected fraud involving management, so the auditor tells the audit committee directly and promptly: not at the year-end meeting, not in the deficiency letter months later, and not through the CFO. Fraud by senior management is also an indicator of a material weakness, so the related control deficiency is evaluated too.\n\nSee [Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#timing).",
+      "followups": [
+        "Why is the 60-day deadline a ceiling, not a target?",
+        "When should a serious interim deficiency be communicated?",
+        "What is the issuer deadline for deficiency letters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01329.mcq-explain-choices": 1,
+    "MCQ-AUD-01329.mcq-concept": 1
+  }
+}

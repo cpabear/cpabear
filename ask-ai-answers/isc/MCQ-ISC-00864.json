@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00864",
+  "hash": "d2521456916e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00864.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the criteria were written after the change was built. Acceptance criteria are agreed with the business owner when the change is requested, before anyone builds it, so the acceptance test measures the change against what the business needed.\n\n**Criteria written after the change was built.** This is the weakness. The billing manager wrote the criteria from a demonstration of the finished change, so they describe what the developer built. Criteria written afterward tend to describe whatever was built, and a sign-off against them shows only that the change matches its own description. If the developer had, for instance, charged the fee from the invoice date rather than after day 30, criteria taken from the demonstration could have written that error in.\n\n**Billing staff ran the acceptance tests.** This is how user acceptance testing should work. Acceptance asks whether the change does what the business needs, and only the people who asked for it can answer that. IT signing off would be the weakness.\n\n**Tests run in staging.** Staging mirrors production as closely as possible, which makes it the right place for acceptance tests. Running them in production would put live billing data at risk.\n\n**System tests finished first.** System testing by the QA team normally comes before acceptance testing, which is usually the last step before deployment. The order was right.\n\nBear's change had the right people running the right tests in the right order. What it lacked was a yardstick fixed in advance.",
+      "followups": [
+        "What evidence does an auditor inspect for acceptance testing?",
+        "What if the IT project manager had signed the acceptance?",
+        "Who runs each level of testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00864.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests acceptance criteria and why their timing matters.\n\nThe idea: a test is only as good as the standard it is measured against. User acceptance testing (UAT) asks whether a change does what the business needs, so the standard has to come from the business, and it has to exist before the change does. Otherwise the standard is shaped by the thing it is supposed to judge.\n\nThe rule: UAT is measured against acceptance criteria, the conditions a change must meet, agreed with the business owner when the change is requested, before anyone builds it. When the tests pass, the business owner signs off that the criteria were met, and the sign-off and the test results are kept with the change ticket. Criteria set in advance keep the test honest, because criteria written afterward tend to describe whatever was built.\n\nApplied to Bear: the right people ran the acceptance tests (the billing staff), the right person signed (the billing manager), in the right place (staging), after the QA team's system tests. But the billing manager wrote the criteria only after watching a demonstration of the finished change. The criteria therefore describe the change as built, and the sign-off cannot reveal a difference between what billing asked for and what it got.\n\nSee [Acceptance Criteria and User Sign-Off](/isc/information-systems/change-management#acceptance-criteria-and-user-sign-off).",
+      "followups": [
+        "Why is IT sign-off on acceptance testing a weakness?",
+        "Where should the sign-off and test results be kept?",
+        "What should good acceptance criteria for this fee include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00864.mcq-explain-choices": 1,
+    "MCQ-ISC-00864.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00403",
+  "hash": "8409787350d6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00403.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is inspecting a recent entry over $25,000 for the controller's approval before posting. A control is implemented if it exists and the entity is using it, and AU-C 315 requires the auditor to corroborate inquiry with at least one other procedure applied to a current transaction.\n\n**Asking the assistant controller whether the controller approves the entries.** This is more inquiry. Asking a second person does not corroborate the first, and inquiry alone never establishes that a control is implemented.\n\n**Obtaining management's written representation that the controller approved every entry.** A written representation is a form of inquiry, not corroborating evidence. Representations complement other evidence; they never substitute for it.\n\n**Inspecting a recent entry over $25,000 for the controller's approval before posting.** This is the answer. Inspecting evidence of performance on a current transaction corroborates what the controller said and shows that the control exists and is being used. One current transaction is usually enough for implementation. It does not show that the control operated effectively all year, which takes a test of controls across the period.\n\n**Rereading the policy manual to confirm that the $25,000 threshold is appropriate.** The manual shows how the control was designed, not that anyone performs it. Judging whether the threshold is appropriate is part of evaluating design, not implementation.",
+      "followups": [
+        "What if the control left no evidence to inspect?",
+        "Can a signature on a review be misleading?",
+        "How would the auditor test this control for the whole year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00403.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what it takes to conclude that a control has been implemented, or placed in operation.\n\nA control is implemented if it exists and the entity is using it. AU-C 315 requires the auditor to determine this with procedures in addition to inquiry, applied to a current transaction:\n\n- **Inspecting** evidence that the control was performed, such as an approval record.\n- **Observing** the control being performed.\n- **Reperforming** the control.\n\nWatch for the gap between paper and practice. A policy manual or job description shows that a control was designed, not that anyone performs it. Inquiry, of one person or several, and written representations, which are a form of inquiry, show only what people say.\n\n| Evidence | What it establishes |\n|---|---|\n| Policy manual | How the control was designed |\n| Inquiry of the controller or anyone else | What people say happens |\n| Written representation | The same, in writing |\n| Inspection of a current entry's approval | The control is in use: implementation |\n\nAt Polar, the policy manual and the controller's description are design and inquiry. The ERP records the controller's approval before an entry posts, so inspecting one recent entry over $25,000 for that approval shows the control is in place. It does not show that the control worked all year; that takes a test of operating effectiveness across the period. See [Has It Been Placed in Operation?](/aud/internal-control/controls-in-business-processes#has-it-been-placed-in-operation).",
+      "followups": [
+        "Why isn't a written representation enough evidence?",
+        "When is observation better than inspection?",
+        "What would a test of operating effectiveness add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00403.mcq-explain-choices": 1,
+    "MCQ-AUD-00403.mcq-concept": 1,
+    "MCQ-AUD-00403.mcq-remember": 1
+  }
+}

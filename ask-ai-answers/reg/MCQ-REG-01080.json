@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01080",
+  "hash": "50159a06d668",
+  "answers": [
+    {
+      "id": "MCQ-REG-01080.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $211,000. Form 4562, line 22, is the total of every depreciation deduction for the year: Section 179, bonus depreciation, MACRS on old and new assets, and listed property. Amortization is not part of it.\n\n**$161,000.** This leaves out the $50,000 Section 179 deduction, perhaps because Section 179 is an expense election rather than depreciation. On Form 4562 it is figured in Part I and carried from line 12 into the line 22 total, so it belongs.\n\n**$193,000.** This leaves out the $18,000 of MACRS on assets placed in service before 2026, as if Form 4562 covered only the year's additions. Those deductions go on line 17 and are part of line 22. Kodiak's draft carries $11,566 there for its furniture, computers, and roaster.\n\n**$197,000.** This leaves out the $14,000 on the passenger automobile. Listed property is figured in Part V, where the business-use questions are answered, and the result is carried to line 21, which is part of line 22.\n\n**$211,000.** This is the answer: $50,000 + $120,000 + $9,000 + $18,000 + $14,000 = $211,000. Because Grizzly includes no depreciation in cost of goods sold, the whole amount goes on Form 1120, line 20.\n\nTwo amounts in the facts stay out of the total. The $6,000 of amortization of the customer list is totaled on Form 4562-B and deducted with other deductions on Form 1120, line 26. The $95,000 of book depreciation has no role on the tax forms.\n\n| Form 4562 line | Item | Amount |\n|---|---|---:|\n| 12 | Section 179 | $50,000 |\n| 14a | Special depreciation allowance | $120,000 |\n| 17 | MACRS, assets placed in service before 2026 | $18,000 |\n| 19 | MACRS, 2026 additions | $9,000 |\n| 21 | Listed property | $14,000 |\n| 22 | Total | $211,000 |",
+      "followups": [
+        "What if part of the depreciation were in cost of goods sold?",
+        "Why is amortization reported apart from depreciation?",
+        "What does a validation check compare line 22 with?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01080.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the depreciation schedule ties to the forms, the last step of the review. The idea is that Form 4562 gathers every kind of depreciation into one total, which is what the return deducts, while amortization travels separately.\n\nThe rule: Form 4562, line 22, adds the Section 179 deduction (line 12), the special depreciation allowance (line 14a), MACRS on assets placed in service in earlier years (line 17), MACRS on the current year's additions (line 19), and listed property from Part V (line 21). For a C corporation, line 22 equals the depreciation on Form 1120, line 20, plus any depreciation included in cost of goods sold. Amortization of intangibles is reported on Form 4562-B (Part VI of Form 4562 before 2026) and deducted with other deductions on Form 1120, line 26.\n\nApplied to Grizzly: none of its depreciation is in cost of goods sold, so line 22 and Form 1120, line 20, are the same number: $50,000 + $120,000 + $18,000 + $9,000 + $14,000 = $211,000. The $6,000 of amortization goes on Form 4562-B and line 26, and book depreciation never enters the tax forms.\n\nKodiak's draft follows the same structure. Its line 22 of $659,677 is the sum of lines 12, 14a, 17, 19c, 19j, and 21, and its $12,000 of amortization is on Form 4562-B and in line 26. See [Draft Schedule](/reg/property-transactions/reviewing-a-depreciation-schedule#draft-schedule) and the forms table at the end of the [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "Which Form 4562 line holds depreciation on a new building?",
+        "How did Kodiak's line 22 change after the corrections?",
+        "Where does an unused Section 179 amount go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01080.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the facts.** Separate the depreciation items from the amortization and the book amount.\n2. **List the line 22 pieces.** Section 179 (line 12) $50,000; special allowance (line 14a) $120,000; MACRS on assets placed in service before 2026 (line 17) $18,000; MACRS on 2026 additions (line 19) $9,000; listed property (line 21) $14,000.\n3. **Add them.** $50,000 + $120,000 = $170,000; $170,000 + $18,000 = $188,000; $188,000 + $9,000 = $197,000; $197,000 + $14,000 = $211,000.\n4. **Set aside the rest.** The $6,000 of amortization goes on Form 4562-B and Form 1120, line 26, and the $95,000 of book depreciation is not a tax amount.\n5. **Tie to the return.** No depreciation is in cost of goods sold, so Form 1120, line 20, is also $211,000.\n\nLine 22 is $211,000. Exam habit: when the totals do not tie, look first for amortization mixed in with depreciation.",
+      "followups": [
+        "Where does last year's Section 179 carryover go?",
+        "Which line reports MACRS on a nonresidential building?",
+        "How is listed property reported before reaching line 21?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01080.mcq-explain-choices": 1,
+    "MCQ-REG-01080.mcq-concept": 1,
+    "MCQ-REG-01080.mcq-steps": 1
+  }
+}

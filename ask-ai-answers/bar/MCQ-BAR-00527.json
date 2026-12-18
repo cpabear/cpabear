@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00527",
+  "hash": "20ad4f65645c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00527.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,450,000: $2,000,000 of outdoor gear reported gross, plus a $450,000 fee on the home goods reported net.\n\n**$950,000.** This reports both lines net: $2,000,000 - $1,500,000 = $500,000 for the outdoor gear, plus $450,000. But Polar buys the outdoor gear, holds it in its warehouse, sets its prices, and accepts returns. It controls the goods before they pass to customers, so it is the principal and reports the full $2,000,000, with $1,500,000 in cost of sales.\n\n**$2,450,000.** This is the answer. Outdoor gear, as principal: $2,000,000. Home goods, as agent: 15% × $3,000,000 = $450,000.\n\n**$3,500,000.** This reverses the two lines, reporting the outdoor gear net ($500,000) and the home goods gross ($3,000,000). Polar controls the outdoor gear but only arranges the home goods sales.\n\n**$5,000,000.** This reports both lines gross: $2,000,000 + $3,000,000. For the home goods, the suppliers set the prices, ship directly to customers, and handle returns, so they are responsible for fulfillment and bear the inventory risk. Polar is an agent and reports only its fee.\n\nGross or net does not change what Polar earns on the home goods, $450,000 either way, but it changes reported revenue by $3,000,000 - $450,000 = $2,550,000.",
+      "followups": [
+        "What cost of sales does Polar report for Year 1?",
+        "What if Polar briefly stored the home goods first?",
+        "What if Polar bore the inventory risk on home goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00527.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests principal or agent, which decides whether a seller reports revenue gross or net.\n\nThe idea: ask whose goods the customer is really buying. If Polar holds the goods in its own hands before the customer gets them, it is selling its own goods and reports the full price. If Polar only connects the customer with a supplier and keeps a cut, its revenue is the cut.\n\nThe rule: a principal controls the good before it passes to the customer and reports revenue gross, at the full price the customer pays. An agent arranges for another party to provide the good and reports revenue net, at its fee or commission. Three indicators help decide control:\n\n| Indicator | Outdoor gear | Home goods |\n|---|---|---|\n| Primary responsibility for fulfilling the promise | Polar | Suppliers ship directly |\n| Inventory risk before and after transfer | Polar holds the goods and accepts returns | Suppliers handle returns |\n| Discretion in setting the price | Polar | Suppliers |\n| Conclusion | Principal: $2,000,000 | Agent: 15% × $3,000,000 = $450,000 |\n\nRevenue is $2,000,000 + $450,000 = $2,450,000, with $1,500,000 of cost of sales on the outdoor gear and none on the home goods.\n\nBrief physical possession, such as goods passing through a warehouse for a day, would not by itself make Polar the principal. What counts is who bears the responsibility, the risk, and the pricing decision. See [Principal or Agent](/bar/technical-accounting-assets-and-revenue/revenue-recognition#principal-or-agent).",
+      "followups": [
+        "Can one company be principal and agent at once?",
+        "How would gross margin look if home goods were reported gross?",
+        "Does setting the price alone make Polar a principal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00527.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Outdoor gear: test control.** Polar buys the goods, holds them, sets the prices, and accepts returns. It controls the goods: principal.\n2. **Outdoor gear revenue.** Gross: $2,000,000. The $1,500,000 cost goes to cost of sales.\n3. **Home goods: test control.** Suppliers set the prices, ship directly, and handle returns. Polar only arranges the sales: agent.\n4. **Home goods revenue.** Net: 15% × $3,000,000 = $450,000.\n5. **Add.** $2,000,000 + $450,000 = $2,450,000.\n\nThe answer is $2,450,000.\n\nOn the exam, test each product line on its own. The same company can be the principal for one line and an agent for another, and a question often mixes the two to see whether you treat them the same.",
+      "followups": [
+        "What gross profit does Polar report for Year 1?",
+        "What if Polar's fee on home goods were 25%?",
+        "How would the home goods be reported if Polar set prices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00527.mcq-explain-choices": 1,
+    "MCQ-BAR-00527.mcq-concept": 1,
+    "MCQ-BAR-00527.mcq-steps": 1
+  }
+}

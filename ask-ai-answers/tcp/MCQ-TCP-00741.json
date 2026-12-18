@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00741",
+  "hash": "f308ccd46656",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00741.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the message that the gross sales price exceeds the cash at closing because the buyer assumed Polar's mortgage. That message flags a correct entry, so the reviewer documents it rather than changing anything.\n\n**Basis for a machine differs from the tax ledger, which shows 100% bonus depreciation.** This reveals an input error. Basis must come from the tax fixed-asset records, not the books. With 100% bonus depreciation, the machine's tax basis is likely zero, so the input must change to the tax figure.\n\n**A building sold at a gain after straight-line depreciation shows no §291 amount.** Also an input error. A C corporation that sells a building at a gain has a §291 amount: 20% of the lesser of the gain or the depreciation is ordinary income. Straight-line depreciation removes §1250 recapture, not §291, so the input must change.\n\n**A truck retired as a trade-in has no matching disposition.** Another real error. Since 2018, §1031 covers only real property, so trading in a truck is a sale, and the missing disposition must be added.\n\n**Gross sales price exceeds cash at closing because the buyer assumed Polar's mortgage.** This is the answer. The amount realized includes any liability the buyer assumes, so a gross price above the cash Polar received is exactly right. The reviewer leaves the price as reported and writes a workpaper note citing the closing statement.\n\nIn every case, the fix is to the input or to the file, never an override of a computed amount to make a message go away.",
+      "followups": [
+        "Why should a reviewer never override a computed amount?",
+        "What errors does tax software usually miss entirely?",
+        "How does a validation check differ from a diagnostic?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00741.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a reviewer works the messages tax software raises on Form 4797.\n\nSoftware raises two kinds. **Validation checks** test whether the forms agree with each other and with information returns, such as Form 4797, line 1a, against the Forms 1099-S on file. **Diagnostics** flag inputs that look wrong, such as a corporation's building with no §291 amount or an asset retired in the ledger with no disposition.\n\nEvery message gets the same treatment:\n\n1. Trace it to the source document.\n2. Apply the rule.\n3. If the input is wrong, correct it (the sales price, asset type, depreciation, or buyer) and recompute.\n4. If the item is right as reported, leave it and write a workpaper note explaining why.\n\nNever override a computed amount just to clear a message.\n\n| Message | Rule | Resolution |\n|---|---|---|\n| Basis differs from the tax ledger | Basis comes from the tax records | Change the input |\n| No §291 amount on a building | A C corporation's building sold at a gain has one | Change the input |\n| Trade-in with no disposition | A vehicle trade-in is a sale | Add the disposition |\n| Gross price above cash because of an assumed mortgage | An assumed liability is part of the amount realized | Workpaper note |\n\nOnly the last reflects a correct entry, so it is the message cleared with a note. See [Validation Checks and Diagnostics](/tcp/property-transactions/how-to-review-asset-disposition-schedules#validation-checks-and-diagnostics).",
+      "followups": [
+        "What does a validation check compare Form 6252 against?",
+        "How is a related-party sale found if nothing flags it?",
+        "What should the workpaper note for the mortgage say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00741.mcq-explain-choices": 1,
+    "MCQ-TCP-00741.mcq-concept": 1,
+    "MCQ-TCP-00741.mcq-remember": 1
+  }
+}

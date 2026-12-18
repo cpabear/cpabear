@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00465",
+  "hash": "5115ce16c638",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00465.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to extract all open claims from the system and apply the auditor's own criteria. The list raises a concern about **susceptibility to management bias**: the controller chose which claims to include, by her own judgment, and her bonus depends on an earnings target. Whatever she left off would also make the list incomplete.\n\n**Extract all open claims from the system and apply the auditor's own criteria.** This is the answer. Taking the full population of open claims straight from Kodiak's claims system, and selecting from it with the auditor's own criteria, removes the controller's influence over what the auditor sees. The auditor validates that extract too, since it is still data from Kodiak's system.\n\n**Agree each claim on the controller's list to the customer's claim form.** This tests the accuracy and authenticity of the claims she included. It cannot reveal the claims she left off, and those are the ones a biased selection would hide.\n\n**Recompute the total of the list and agree it to the warranty liability.** Recomputing tests the list's arithmetic. Since the list is a subset the controller chose, its total says nothing about the claims she excluded. Agreement with the recorded liability may only show that the liability was built from the same incomplete list.\n\n**Obtain the controller's written representation that no significant claims were omitted.** A representation from the person whose judgment is in question is weak evidence. It cannot replace testing the full population.\n\nThe bonus is not a distractor here. It supplies the incentive that, together with her control over the list, makes bias the issue.",
+      "followups": [
+        "How would the auditor validate the system extract itself?",
+        "What if the controller had no bonus tied to earnings?",
+        "Which attribute asks whether records are missing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00465.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four attributes of reliable data, and especially the one that is often hardest to evaluate: **susceptibility to management bias**.\n\n| Attribute | What the auditor asks |\n|---|---|\n| Completeness | Are records missing? |\n| Accuracy | Do amounts and details match the underlying events? |\n| Authenticity | Is the data what it claims to be, unaltered? |\n| Susceptibility to management bias | Could management have shaped the data, intentionally or not? |\n\nBias can be subtle because the data may look perfectly accurate. A list can contain only real claims, each correctly stated, and still mislead because of what someone chose to leave out. The chapter's test is whether management had both the **opportunity and the incentive** to shape the data.\n\nKodiak's controller had both. She chose the \"significant\" claims by her own judgment (opportunity), and her bonus depends on Kodiak meeting an earnings target (incentive). Leaving claims off the list would lower the warranty liability and raise earnings. So the list raises bias, and the omissions it could hide raise completeness.\n\nTesting the claims that are on the list, recomputing its total, or getting her written word cannot address either problem. The auditor goes around her: it obtains all open claims directly from the claims system, validates that extract, and applies its own selection criteria. See [Attributes of Reliable Data](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#attributes-of-reliable-data).",
+      "followups": [
+        "How does authenticity differ from accuracy?",
+        "Can management bias be unintentional?",
+        "What questions reveal who filtered the data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00465.mcq-explain-choices": 1,
+    "MCQ-AUD-00465.mcq-concept": 1,
+    "MCQ-AUD-00465.mcq-remember": 1
+  }
+}

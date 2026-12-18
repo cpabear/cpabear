@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01110",
+  "hash": "2f2a1a02550d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01110.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is contact details for its data protection officer. Article 33(3) of the GDPR lists four items the notice to the supervisory authority must contain, at a minimum, and a contact point is one of them.\n\n**Contact details for its data protection officer.** This is the answer. The notice must give the name and contact details of the data protection officer or another contact point. Kingfisher has a data protection officer, so it gives that person's details.\n\n**The forensic firm's final report.** The notice must describe the nature of the breach, but it need not wait for a final report on how the attacker got in. Where the controller cannot provide everything at once, it may provide the information in phases without undue further delay. A report due in three weeks is no reason to miss the 72 hours.\n\n**A confirmed count of every customer.** The notice gives the categories and approximate number of people and records concerned, and only where possible. Kingfisher's estimate of about 15,000 meets that requirement now, and the confirmed count can follow.\n\n**A copy of the notice to the customers.** Customers must be told only when a breach is likely to result in a high risk to them, which this one is not. In any case, the minimum contents of the notice to the authority do not include a copy of any customer notice.\n\n| Article 33(3) requires | What Kingfisher can give now |\n|---|---|\n| Nature of the breach, with approximate numbers | The database reached, about 15,000 customers |\n| Data protection officer or other contact point | Its data protection officer's details |\n| Likely consequences | Its current assessment |\n| Measures taken or proposed | Steps taken so far |",
+      "followups": [
+        "What must Kingfisher do if it files after 72 hours?",
+        "What must Kingfisher record about the breach?",
+        "When would Kingfisher have to tell its customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01110.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a GDPR notice to the supervisory authority must contain, and how a controller meets the 72-hour deadline without knowing everything.\n\nThe idea: a controller rarely has the full facts within 72 hours, and the GDPR does not ask it to wait until it does. It asks for a minimum set of information, filed on time, with the rest to follow.\n\nThe rules from the chapter:\n\n- Article 33(3) lists the minimum contents: the nature of the breach, including where possible the categories and approximate number of people and records; the name and contact details of the data protection officer or another contact point; the likely consequences; and the measures taken or proposed, including measures to reduce possible harm.\n- Article 33(4) lets the controller provide the information in phases, without undue further delay.\n- Article 33(5) requires the controller to document every breach, whether or not it notifies.\n\nApplied to Kingfisher: it became aware 40 hours ago, so 32 hours remain. It should file now with what it has, including its data protection officer's contact details and its estimate of about 15,000 customers, then follow up with the confirmed count and the forensic findings. Because the breach is likely to result in a risk, but not a high one, the authority must be told but the customers need not be.\n\nSee [What the Notice to the Authority Contains](/isc/confidentiality-privacy-and-incident-response/incident-response#what-the-notice-to-the-authority-contains) in the chapter.",
+      "followups": [
+        "When is a breach exempt from notice to the authority?",
+        "What starts the GDPR's 72-hour clock?",
+        "Does encrypted data change what Kingfisher must do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01110.mcq-explain-choices": 1,
+    "MCQ-ISC-01110.mcq-concept": 1
+  }
+}

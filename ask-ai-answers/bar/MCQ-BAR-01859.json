@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01859",
+  "hash": "d6a183bc8018",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01859.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $730,000. Actual inflows and outflows are closed to unassigned fund balance, and open orders paid from ordinary resources then move from unassigned to assigned.\n\n**$680,000.** This closes only revenues and expenditures: $900,000 + $7,400,000 - $7,550,000 - $70,000. The transfer in and the transfer out are other financing sources and uses, which are closed to fund balance along with revenues and expenditures. Together they add $200,000 - $150,000 = $50,000.\n\n**$730,000.** This is the answer. Actual results reduce fund balance by $100,000, to $800,000, all in unassigned. The $70,000 of open orders then moves to assigned: $800,000 - $70,000 = $730,000.\n\n**$800,000.** This is total fund balance. Moving the open orders to assigned does not change the total, but it does take $70,000 out of unassigned.\n\n**$820,000.** This adds the $90,000 planned surplus to the right answer. The planned surplus sits in Budgetary Fund Balance, a budgetary account that is closed by reversing the budget. It never reaches the fund balance reported in the statements.\n\n| Item | Unassigned | Assigned |\n|---|---:|---:|\n| January 1, Year 2 | $900,000 | $0 |\n| Close the actual accounts | (100,000) | |\n| Move the open orders | (70,000) | 70,000 |\n| December 31, Year 2 | $730,000 | $70,000 |",
+      "followups": [
+        "What entry moves the open orders to assigned?",
+        "What happens to the assignment when Year 3 begins?",
+        "What if the orders were payable from committed resources?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01859.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests closing the actual accounts and how the year-end encumbrance entry splits fund balance.\n\n**The idea.** At year-end, two different sets of accounts are closed. The budgetary accounts are reversed, which wipes out the plan. Separately, the actual accounts, what really came in and went out, are closed to fund balance, which changes it by the real surplus or deficit. Then any open orders the government means to honor are shown as an earmarked part of fund balance.\n\n**The rule.** Revenues, expenditures, and other financing sources and uses are temporary accounts, closed to fund balance at year-end. In the chapter's entries, the net is closed to unassigned fund balance. The entry that reports open purchase orders within assigned fund balance then moves the encumbered amount out of unassigned. That entry only moves amounts between classifications, so total fund balance does not change. The budgetary accounts play no part.\n\n**Applied here.** Bear City's actual results are $7,400,000 + $200,000 - $7,550,000 - $150,000 = -$100,000, so unassigned fund balance falls from $900,000 to $800,000. The $70,000 of open orders, payable from ordinary resources, moves to assigned, leaving $730,000 unassigned. Total fund balance is $800,000, and the $90,000 planned surplus never touches these accounts.\n\nSee [Closing the Actual Accounts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#closing-the-actual-accounts).",
+      "followups": [
+        "How are the budgetary accounts closed at year-end?",
+        "What if appropriations did not lapse?",
+        "What entry re-establishes the orders in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01859.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net the actual inflows and outflows.** $7,400,000 + $200,000 - $7,550,000 - $150,000 = -$100,000.\n2. **Close them to unassigned fund balance.** $900,000 - $100,000 = $800,000, which is also total fund balance.\n3. **Move the open orders.** The $70,000 is payable from ordinary resources, so it goes from unassigned to assigned: $800,000 - $70,000 = $730,000.\n4. **Ignore the budget.** The $90,000 planned surplus is closed by reversing the budget and never reaches reported fund balance.\n\nUnassigned fund balance is $730,000. On the exam, close the actual accounts first, then reclassify for open orders, and leave every budgetary amount out.",
+      "followups": [
+        "What is assigned fund balance at December 31, Year 2?",
+        "What if there had been no transfer out?",
+        "How would an order paid from a restricted grant be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01859.mcq-explain-choices": 1,
+    "MCQ-BAR-01859.mcq-concept": 1,
+    "MCQ-BAR-01859.mcq-steps": 1
+  }
+}

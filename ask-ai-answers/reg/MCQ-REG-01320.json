@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01320",
+  "hash": "d97d02a1b063",
+  "answers": [
+    {
+      "id": "MCQ-REG-01320.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. The charitable deduction follows the list of recipients in §170(c), and each gift must go to a domestic organization rather than benefit a particular person.\n\n**$7,000.** This leaves out the $2,000 gift to the lodge. A domestic fraternal society operating under the lodge system is on the list, but only for gifts to be used for charitable, religious, educational, scientific, or literary purposes. A scholarship fund is such a use, so the gift counts.\n\n**$9,000.** This is the answer: $6,000 to the county for its public library, $1,000 to the nonprofit cemetery company for the cemetery as a whole, and $2,000 to the lodge's scholarship fund.\n\n**$10,500.** This adds the $1,500 earmarked for one named family. The relief fund is a public charity, but a gift earmarked for one needy family benefits that family rather than the charity, so it is not a charitable contribution.\n\n**$12,000.** This adds the $3,000 given directly to the hospital in Japan. A gift made directly to a foreign charity is generally not deductible, even if the charity would qualify had it been organized in the United States.\n\n| Gift | Deductible? | Why |\n|---|---|---|\n| Bear County library | Yes | Governmental unit, public purpose |\n| Cemetery upkeep | Yes | Nonprofit cemetery company, cemetery as a whole |\n| Relief fund, one family | No | Benefits a particular family |\n| Hospital in Japan | No | Not a domestic organization |\n| Lodge scholarship fund | Yes | Fraternal lodge, charitable use |",
+      "followups": [
+        "Would paying for the lodge's members' dinner be deductible?",
+        "Is a gift to a veterans' post deductible?",
+        "Is a gift to a state for a public park deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01320.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which organizations can receive deductible gifts. The idea: the charitable deduction is governed by §170(c), not §501(c), so the list of recipients of deductible gifts is not the same as the list of exempt organizations.\n\nThe rule: besides §501(c)(3) organizations, gifts are deductible when made to:\n\n- The United States, a state, or a political subdivision, such as a county, if the gift is for exclusively public purposes\n- Veterans' organizations\n- Domestic fraternal societies operating under the lodge system, for gifts used for charitable, religious, educational, scientific, or literary purposes\n- Nonprofit cemetery companies\n\nTwo limits apply to every gift. The organization must be domestic, and the gift must go to the organization rather than benefit a particular person.\n\nApplied to Derek: the library gift serves a public purpose of the county, the cemetery gift supports the cemetery as a whole, and the lodge gift funds scholarships, so all three count: $6,000 + $1,000 + $2,000 = $9,000. The gift earmarked for one family benefits that family, and the hospital in Japan is not domestic, so neither counts.\n\nSee [Other recipients of deductible gifts](/reg/taxation-of-entities/tax-exempt-organizations#other-recipients-of-deductible-gifts).",
+      "followups": [
+        "What if Derek paid for care of his parents' plot?",
+        "Are gifts to a §501(c)(4) group ever deductible?",
+        "Are dues paid to a country club deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01320.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each recipient against the §170(c) list.** A county, a nonprofit cemetery company, a public charity, and a domestic fraternal lodge are all on it. The hospital in Japan is not domestic, so it fails.\n2. **Check how each gift is used.** The library gift serves a public purpose. The cemetery gift is for the cemetery as a whole. The lodge gift funds scholarships, a charitable use. The relief fund gift is earmarked for one family, so it fails.\n3. **Add the gifts that pass both tests.** $6,000 + $1,000 + $2,000 = $9,000.\n4. **Leave out the rest.** The $1,500 earmarked gift and the $3,000 gift to the hospital in Japan are not deductible.\n\nThe deductible amount is $9,000. On the exam, ask two questions of every gift: is the recipient on the list, and does the gift go to it rather than to a particular person?",
+      "followups": [
+        "How would the 0.5% floor reduce Derek's deduction?",
+        "What if the lodge gift paid for a members' banquet?",
+        "Would a gift for one family's cemetery plot count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01320.mcq-explain-choices": 1,
+    "MCQ-REG-01320.mcq-concept": 1,
+    "MCQ-REG-01320.mcq-steps": 1
+  }
+}

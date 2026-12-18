@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01407",
+  "hash": "cc1bb6e493af",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01407.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is complexity. Complexity is the scope and nature of a risk to the entity's success, and it is the only one of COSO's prioritization criteria that separates Panda's two risks.\n\n**Complexity.** This is the answer. The system failure would cut across ordering, production, payroll, and supplier payments at once and make several other risks worse. The contractor's loss would touch only shipping. With the same likelihood and cost but a much wider reach, the system failure ranks first.\n\n**Persistence.** Persistence is how long a risk affects the entity. Both events would last about three months, so this criterion gives them the same rank. Choosing it reads a difference into the facts that is not there.\n\n**Recovery.** Recovery is the entity's capacity to return to tolerance at all. Panda could return to tolerance after either event. COSO also counts the time recovery takes as part of persistence, not recovery.\n\n**Adaptability.** Adaptability is the entity's capacity to adapt and respond to a risk. Panda has tested response plans for both events, so its ability to respond is the same.\n\nThe facts also neutralize the fifth criterion, velocity: both events would strike without warning.\n\n| Criterion | System failure | Contractor loss |\n|---|---|---|\n| Velocity | Sudden | Sudden |\n| Persistence | About three months | About three months |\n| Recovery | Can return to tolerance | Can return to tolerance |\n| Adaptability | Tested plan | Tested plan |\n| Complexity | Every major process, linked to other risks | Shipping only |",
+      "followups": [
+        "How does velocity differ from persistence?",
+        "Why does recovery time count under persistence?",
+        "How does prioritizing differ from assessing severity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01407.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how COSO's ERM framework prioritizes risks that have the same severity.\n\nThe idea: severity, made up of likelihood and impact, shows how large a risk is, but two risks can land in the same cell of a heat map and still deserve different attention. COSO's principle 12 asks the entity to rank risks using criteria agreed in advance. The framework suggests five:\n\n- **Adaptability:** the entity's capacity to adapt and respond to the risk\n- **Complexity:** the scope and nature of the risk to the entity's success\n- **Velocity:** the speed at which the risk affects the entity\n- **Persistence:** how long the risk affects the entity\n- **Recovery:** the entity's capacity to return to tolerance\n\nQuestions like this one hold every criterion equal but one. Panda's two risks are equally likely and costly (same severity), both strike without warning (velocity), both last about three months (persistence), Panda can get back to tolerance after either (recovery), and it has tested response plans for both (adaptability). What differs is scope: an ERP failure would disrupt ordering, production, payroll, and payments together and worsen other risks, while losing the delivery contractor affects one function. A risk with that wider scope and more tangled nature is more complex, so it ranks first.\n\nSee [Prioritizing Risks](/bar/business-analysis-prospective/risk-management#prioritizing-risks), where Panda's ransomware example turns on velocity instead.",
+      "followups": [
+        "What facts would make velocity the deciding criterion?",
+        "What comes after prioritizing in the Performance component?",
+        "How does a heat map rate a risk's severity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01407.mcq-explain-choices": 1,
+    "MCQ-BAR-01407.mcq-concept": 1
+  }
+}

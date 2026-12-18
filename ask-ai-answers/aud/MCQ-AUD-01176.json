@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01176",
+  "hash": "42e084ea24cb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01176.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a statement that the effects of the departure have not been determined. The separate paragraph gives the effects of a known departure when management has determined them or the accountant knows them from the compilation work. Here neither is true, so the paragraph says the effects have not been determined.\n\n**An estimate of the allowance prepared by Birch & Burrow.** The accountant is not required to determine the effects of a departure that management has not determined. Management declined to estimate the allowance, and a compilation does not oblige the accountant to do that work itself.\n\n**A description of the procedures Birch & Burrow applied to the receivables balance.** A compilation report describes no procedures. It states that the accountant did not audit or review the statements and was not required to perform any procedures to verify the information management provided. Describing procedures on receivables would suggest a level of work the engagement does not involve.\n\n**A conclusion that receivables may be materially misstated.** A compilation report expresses no conclusion of any kind. The separate paragraph describes the departure, here that GAAP requires an allowance for credit losses and Panda records losses only when it writes accounts off; it does not assess the statements.\n\n**A statement that the effects of the departure have not been determined.** This is the answer. Management will not estimate the allowance, and nothing in the compilation work reveals the amount, so the paragraph describes the departure and states that its effects have not been determined.\n\nThe $1,800,000 of receivables does not measure the effect. The missing allowance is some unknown part of that balance, and no one has estimated it.",
+      "followups": [
+        "How would the paragraph change if management estimated the allowance?",
+        "When must the accountant withdraw instead of adding the paragraph?",
+        "Why is recording losses only at write-off a GAAP departure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01176.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a compilation report says about a departure whose size no one knows. A compilation gives no assurance and requires no verification, so the accountant is not expected to measure the client's errors. But readers still need to know the error exists, and they need to know when its size is unknown.\n\nThe rule under AR-C 80: when management will not correct a known material departure and a paragraph can adequately disclose it, the report adds a separate paragraph describing the departure. What the paragraph says about the effects depends on who knows them:\n\n| Effects of the departure | The paragraph says |\n|---|---|\n| Determined by management | The amount |\n| Known to the accountant from the compilation work | The amount |\n| Determined by no one | That the effects have not been determined |\n\nThe accountant is not required to determine the effects, so the third row is a complete answer, not a shortcut.\n\nPanda records credit losses only when it writes off an account and reports no allowance, although GAAP requires one. Management declines to estimate the allowance, and the compilation work does not reveal it. So the paragraph describes the departure and states that its effects have not been determined. It adds no estimate of the accountant's own, no description of procedures, and no conclusion, because a compilation report contains none of those.",
+      "followups": [
+        "Does the rest of the compilation report change at all?",
+        "What wording does the chapter's land example use?",
+        "Would a review handle an undetermined effect differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01176.mcq-explain-choices": 1,
+    "MCQ-AUD-01176.mcq-concept": 1,
+    "MCQ-AUD-01176.mcq-remember": 1
+  }
+}

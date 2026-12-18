@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01056",
+  "hash": "9325ee643e9d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01056.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Form 990-T only. Churches are not required to file the annual information return, but Form 990-T is a separate requirement for any exempt organization, a church included, with $1,000 or more of gross unrelated business income.\n\n**Neither Form 990 nor Form 990-T.** This stretches the church's relief from the information return to cover unrelated business income too. The Form 990-T rule applies to any exempt organization with $1,000 or more of gross unrelated business income, and the church has $12,000.\n\n**Form 990 only.** This makes two mistakes. Churches need not file Form 990, however large their receipts or assets, and the church does need Form 990-T for its catering income.\n\n**Both Form 990 and Form 990-T.** Form 990-T is right, but Form 990 is not. The church's $900,000 of receipts and $2,500,000 of assets would each require Form 990 of another organization, since either crosses a Form 990 threshold, but churches are not required to file it.\n\n**Form 990-T only.** This is the answer. The church files no information return, and its $12,000 of gross unrelated business income is well over $1,000.\n\nNote that the Form 990-T test uses gross income, not net income or tax. The catering's UBTI is only $12,000 - $10,500 - $1,000 = $500, but the return is still required because gross unrelated business income is $1,000 or more.",
+      "followups": [
+        "Which return would a private foundation of this size file?",
+        "What if an organization skips its annual return for 3 years?",
+        "When can a small organization file Form 990-N?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01056.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the annual filing requirements, and in particular that the information return and the unrelated business income return are two separate requirements.\n\nThe idea: most exempt organizations report to the IRS each year on a Form 990 series information return, which shows how they raise and spend money. Churches are not required to file that return. Unrelated business income is different: it is taxable income, so the return that reports it, Form 990-T, applies to any exempt organization that has enough of it.\n\nThe rules:\n\n- **Form 990** for organizations with gross receipts of $200,000 or more, or total assets of $500,000 or more.\n- **Form 990-EZ** for those under both thresholds, and **Form 990-N** for those whose gross receipts are normally $50,000 or less.\n- **Form 990-PF** for every private foundation.\n- **Churches** are not required to file the annual information return.\n- **Form 990-T** for any exempt organization with $1,000 or more of gross unrelated business income.\n\nApplied to Grizzly Community Church: its receipts and assets would put another organization on Form 990, but as a church it files no information return. Its catering business has $12,000 of gross unrelated business income, over the $1,000 threshold, so it files Form 990-T, even though its UBTI after expenses and the $1,000 specific deduction is only $500.\n\nThe thresholds are in [Annual Filing Requirements](/tcp/entity-tax-compliance/tax-exempt-organizations#annual-filing-requirements).",
+      "followups": [
+        "How is the church's $500 of UBTI taxed?",
+        "Must a church apply to be recognized as exempt?",
+        "When can a public charity file Form 990-EZ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01056.mcq-explain-choices": 1,
+    "MCQ-TCP-01056.mcq-concept": 1
+  }
+}

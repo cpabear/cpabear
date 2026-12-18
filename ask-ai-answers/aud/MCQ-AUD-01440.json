@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01440",
+  "hash": "3cd5b82fa977",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01440.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the flowchart ends before the purchases reach the general ledger. Whatever its form, process documentation should run from initiation to the financial statements.\n\n**It uses a flowchart rather than a written narrative.** Any of the three forms (narrative, flowchart, or process diagram) can serve. A flowchart suits a process like purchase to pay, because it shows the sequence, the decisions, and who does what at a glance. A narrative would, if anything, make gaps easier to hide.\n\n**It ends before the purchases reach the general ledger.** This is the answer. Polar's flowchart stops at the accounts payable subledger. Each month, though, a staff accountant exports the subledger's total to a spreadsheet and keys a summary entry into a separate general ledger. That is a hand-off between systems and a manual journal entry, two points where totals can be lost, duplicated, or changed, and the documentation shows neither. The auditor extends the flowchart through the general ledger to the statements and disclosures and asks what control makes sure the entry agrees with the subledger.\n\n**It shows the IT applications as well as the manual steps.** This is a strength, not a weakness. The documentation should show the IT applications, the interfaces between them, and the points where controls operate. Leaving the systems out would hide where data moves.\n\n**It leaves out the vendors' own processes for billing.** The documentation covers Polar's process, from the requisition to Polar's statements. How each vendor prepares its invoices is outside Polar's system; what matters is what Polar does with the invoices it receives.",
+      "followups": [
+        "What symbol shows a file or database in a flowchart?",
+        "When is a narrative the better form?",
+        "What questions does a flowchart raise for the walkthrough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01440.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what process documentation must cover, whatever form it takes.\n\nIn plain English, documentation is the auditor's map of the process, and a map that stops short of the destination misses the last stretch of road, often the riskiest.\n\nThe rule: the auditor can document a process as a **narrative** (a written description of each step), a **flowchart** (symbols linked by arrows for documents, steps, decisions, and files), or a **process diagram** (activities and hand-offs, often in a lane for each department or system). Each has its uses: narratives suit simple processes and small entities, flowcharts show sequence and decisions at a glance, and process diagrams suit processes that cross many departments and systems. Whatever the form, the documentation should:\n\n- Run from initiation to the financial statements\n- Show the IT applications and the interfaces between them\n- Show the points where controls operate\n\nApplied to Polar: the flowchart has a suitable form and shows the ERP, the receiving system, and the control points, but it stops at the accounts payable subledger. The monthly export, the spreadsheet, and the summary entry keyed into the general ledger are left out. Those steps are a hand-off and a manual journal entry, exactly where totals can be lost or changed, so the flowchart must continue through the general ledger to the statements and disclosures.\n\nSee [Documenting a Process](/aud/internal-control/business-processes-and-walkthroughs#documenting-a-process).",
+      "followups": [
+        "Which form suits a process crossing many departments?",
+        "What gaps can a flowchart make visible?",
+        "How does the walkthrough update the flowchart?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01440.mcq-explain-choices": 1,
+    "MCQ-AUD-01440.mcq-concept": 1
+  }
+}

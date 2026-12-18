@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00948",
+  "hash": "b77b0ea5b465",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00948.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500. `SUBSTRING(InvoiceRef, 5, 2)` reads two characters starting at position 5, counted from 1, and the comparison is case sensitive, so only references that follow the format exactly, in capitals, pass.\n\n**$0.** This counts positions from 0, as many programming languages do, so it reads characters 6 and 7 (L- for INV-IL-0041) and matches nothing. SQL counts from 1: the chapter's `SUBSTRING('Panda Industries', 1, 5)` returns Panda.\n\n**$7,500.** This is the answer. INV-IL-0041 and INV-IL-0045 read IL at positions 5 and 6: $5,000 + $2,500 = $7,500.\n\n**$8,500.** This adds the $1,000 for inv-il-0044. Its positions 5 and 6 read il, in small letters, and Polar's database compares text with case sensitivity, so il does not equal IL. `UPPER(SUBSTRING(InvoiceRef, 5, 2))` would have matched it.\n\n**$11,500.** This treats `SUBSTRING` as a search for IL anywhere in the reference, so it adds the $4,000 for INVIL-0043. `SUBSTRING` reads a fixed position. INVIL-0043 was keyed without its first dash, so IL sits at positions 4 and 5, and positions 5 and 6 read L-.\n\n| Reference | Positions 5 and 6 | Equals IL? |\n|---|---|---|\n| INV-IL-0041 | IL | Yes |\n| INV-NY-0042 | NY | No |\n| INVIL-0043 | L- | No |\n| inv-il-0044 | il | No |\n| INV-IL-0045 | IL | Yes |\n\nTwo Illinois sales, $5,000 in all, are missed without any warning. A check for references that break the pattern, such as `LENGTH(InvoiceRef) <> 11`, would flag INVIL-0043.",
+      "followups": [
+        "How would UPPER fix the lowercase reference?",
+        "What does LEFT(InvoiceRef, 3) return here?",
+        "Could REPLACE help with the missing dash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00948.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests `SUBSTRING`, one of the string functions that take text apart, and the completeness risk of relying on a fixed format.\n\n`SUBSTRING(text, start, length)` takes part of a string: the start position, counted from 1, then the number of characters. The chapter's example, `SUBSTRING('Panda Industries', 1, 5)`, returns Panda. When a reference follows a fixed pattern, such as INV-IL-0041, a substring can pull out one part of it, here the state code at positions 5 and 6.\n\nThe catch is that a fixed position works only for data keyed in the fixed format, and an equality test works only if the case matches where the database is case sensitive. Text entered by people is exactly where those assumptions fail.\n\nHere, INV-IL-0041 and INV-IL-0045 pass, $7,500. INVIL-0043 lost its first dash, so every later character shifts one place left, and positions 5 and 6 read L-. inv-il-0044 reads il, which does not equal IL in Polar's case-sensitive database. Both are Illinois sales, so the result is $5,000 short and nothing warns the analyst.\n\nThe fixes follow the chapter's lessons on messy text: `UPPER` makes case irrelevant, and a test for values that break the pattern, such as `LENGTH(InvoiceRef) <> 11`, finds references a position-based filter will misread. See [String Functions](/isc/data-management/sql-joins-and-query-review#string-functions).",
+      "followups": [
+        "Why does TRIM matter when comparing addresses?",
+        "How does LENGTH treat a NULL value?",
+        "When should I use LIKE instead of SUBSTRING?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00948.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the function.** `SUBSTRING(InvoiceRef, 5, 2)` returns characters 5 and 6, counting from 1.\n2. **Apply it to each reference.** INV-IL-0041 gives IL. INV-NY-0042 gives NY. INVIL-0043 gives L-. inv-il-0044 gives il. INV-IL-0045 gives IL.\n3. **Compare with 'IL', case sensitive.** Only 0041 and 0045 match; il fails because of its case.\n4. **Add the amounts.** $5,000 + $2,500 = $7,500.\n\nThe answer is $7,500. On the exam, write out each string with position numbers under it before applying the function.",
+      "followups": [
+        "What if the comparison were not case sensitive?",
+        "What would SUBSTRING(InvoiceRef, 1, 3) return?",
+        "How do I find references in the wrong format?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00948.mcq-explain-choices": 1,
+    "MCQ-ISC-00948.mcq-concept": 1,
+    "MCQ-ISC-00948.mcq-steps": 1
+  }
+}

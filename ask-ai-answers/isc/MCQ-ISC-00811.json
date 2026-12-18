@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00811",
+  "hash": "c440a07f0a45",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00811.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that controls gave reasonable assurance of meeting its commitments. A SOC 2® Type 2 opinion on operating effectiveness says that the controls operated effectively throughout the period to provide reasonable assurance that Polar's service commitments and system requirements were achieved, based on the applicable Trust Services Criteria.\n\n**That Polar met its uptime commitment in every month of Year 1.** The opinion is about controls, not a guarantee of results. Reasonable assurance is high but not absolute, and the opinion does not state that each commitment, such as 99.95% uptime in each month, was met. Effective availability controls make missing the commitment unlikely, not impossible.\n\n**That controls gave reasonable assurance of meeting its commitments.** This is the answer. It matches the wording of both the opinion and management's assertion: the controls operated effectively throughout Year 1 to provide reasonable assurance that the service commitments and system requirements were achieved, based on the Trust Services Criteria for security and availability.\n\n**That the customer's own controls over its use of Polar Ledger were effective.** The customer's controls, including the complementary user entity controls (CUECs), were not evaluated. The opinion is conditioned on them instead, so it assumes the customer does its part rather than vouching for it.\n\n**That Polar's controls will continue to operate effectively in Year 2.** The opinion covers Year 1 only. The report's inherent limitations section warns that projecting conclusions to future periods is risky, because controls may become inadequate as conditions change or compliance may deteriorate.\n\nEach wrong choice stretches the opinion in one direction: to results, to the customer's side, or to the future.",
+      "followups": [
+        "What does reasonable assurance mean for a SOC 2® opinion?",
+        "Would exceptions in the results change what the opinion says?",
+        "What would make this opinion qualified instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00811.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests what a SOC 2® Type 2 opinion on operating effectiveness actually says, and its limits.\n\nThe idea in plain English: a SOC 2® report is measured against what the service organization promised its customers, its service commitments and system requirements, such as Polar's 99.95% monthly uptime. But the service auditor does not certify that the promises were kept. It gives an opinion on whether Polar's controls were good enough, and worked consistently enough, to give reasonable assurance that they would be.\n\nThe rule: the opinion on operating effectiveness, like management's assertion, says that the controls stated in the description operated effectively throughout the period to provide reasonable assurance that the service commitments and system requirements were achieved, based on the applicable Trust Services Criteria. Four limits come with it:\n\n- **Controls, not results.** It does not state that each commitment was met.\n- **Reasonable, not absolute.** Reasonable assurance is high, but not a guarantee.\n- **Polar's controls, not the customer's.** The opinion is conditioned on the CUECs, which were not evaluated.\n- **The period, not the future.** It covers Year 1 only, and the inherent limitations section warns against projecting it forward.\n\nPolar's report covers security and availability for Year 1 with an unmodified opinion on operating effectiveness. For a Polar customer, that means Polar's controls gave reasonable assurance of meeting its commitments, including the uptime commitment. See [SOC 2® Report](/isc/soc-engagements/reporting-on-soc-engagements#soc-2-report).",
+      "followups": [
+        "Where are Polar's service commitments described in the report?",
+        "Does management's assertion use the same wording?",
+        "What does the opinion on design add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00811.mcq-explain-choices": 1,
+    "MCQ-ISC-00811.mcq-concept": 1,
+    "MCQ-ISC-00811.mcq-remember": 1
+  }
+}

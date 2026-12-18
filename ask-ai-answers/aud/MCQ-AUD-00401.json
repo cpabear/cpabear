@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00401",
+  "hash": "68bc82c5a3f5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00401.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the match is not effectively designed, because it misses a significant class of purchases. A control must reach every transaction type the risk affects. Kodiak's match skips services, about 35% of purchases, which are paid as soon as the AP clerk enters them.\n\n**Effectively designed, because it blocked the mismatched invoice in the walkthrough.** Seeing the match block an inventory invoice shows that the control is implemented for inventory invoices. It does not show that the design reaches every purchase, and it does not.\n\n**Not effectively designed, because it misses a significant class of purchases.** This is the answer. Even operating perfectly, the match leaves about a third of purchases paid with no check that the services were received or approved. That is a gap in coverage, a deficiency in design. The auditor would look for another control over service purchases, such as approval of each service invoice by the manager who ordered the service.\n\n**Effectively designed, but not implemented for purchases of services.** The ERP does exactly what it is configured to do for services: it skips them. A control that works as configured is implemented; the problem is the configuration itself, which is design.\n\n**Not effectively designed, because automated controls need a manual review.** Automated controls can be effectively designed on their own. The weakness here is what the control leaves out, not the fact that it is automated.",
+      "followups": [
+        "What other control could cover service purchases?",
+        "Which assertions go unaddressed for the service purchases?",
+        "What are the other design questions besides coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00401.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests coverage, one of the design questions, and the difference between design and implementation.\n\nA control is effectively designed if, operated as prescribed by people with the necessary authority and competence, it can prevent, or detect and correct, a material misstatement in the assertion it addresses, alone or with other controls. The chapter judges design with seven questions: risk, coverage, precision, timing, performer, information, and follow-up. Coverage asks whether the control reaches every customer, location, transaction type, and system, including unusual transactions. A \"no\" to any of the seven is a design deficiency.\n\nDesign and implementation are separate conclusions:\n\n| Question | Kodiak's match |\n|---|---|\n| Is it in use, working as configured? | Yes: the walkthrough saw it block a mismatched inventory invoice |\n| Could it, as configured, address the risk for all purchases? | No: services, about 35% of purchases, skip the match |\n\nThe setting that skips services is part of the design. The ERP is not failing to use the control on services; it is doing exactly what it was set to do. So the gap is in design, and seeing the match work on an inventory invoice cannot cure it. The occurrence and accuracy of about a third of purchases go unaddressed unless another control, such as approval of each service invoice by the manager who ordered the service, covers them. See [Is the Control Effectively Designed?](/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed).",
+      "followups": [
+        "How do I tell a design gap from an operating failure?",
+        "What does the precision question ask?",
+        "Can implementing a deficient design ever help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00401.mcq-explain-choices": 1,
+    "MCQ-AUD-00401.mcq-concept": 1,
+    "MCQ-AUD-00401.mcq-remember": 1
+  }
+}

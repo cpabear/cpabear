@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00852",
+  "hash": "691291edf8c8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00852.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $264. The senior deduction exists only through 2028, so income taken in 2028 can cost part of it while the same income in 2029 cannot. Even at the same bracket rate, waiting saves the tax on the deduction the income would take away.\n\n**$264.** This is the answer. In December 2028, the distribution raises MAGI from $80,000 to $100,000 and cuts the senior deduction by 6% × $20,000 = $1,200, so taxable income rises by $21,200 and tax by $4,664. In January 2029, there is no senior deduction left to lose, so the distribution adds 22% × $20,000 = $4,400. The difference is $264.\n\n**$1,200.** This is the amount of senior deduction the December distribution would take away, not the tax on it. A deduction is worth the marginal rate: 22% × $1,200 = $264.\n\n**$1,320.** This assumes the distribution would wipe out the whole $6,000 senior deduction, 22% × $6,000. The deduction phases out gradually, 6 cents per dollar of MAGI over $75,000, so the extra $20,000 of MAGI costs $1,200 of it, and Logan keeps $4,500.\n\n**$4,664.** This counts the 2028 tax that waiting avoids but forgets that the distribution is still taxed in 2029. A move between years is worth the difference between the two years' tax, $4,664 - $4,400.\n\nThe broader point from the chapter: income deferred past 2028 no longer costs part of the tips, overtime, car loan interest, or senior deductions, because those deductions end after 2028.",
+      "followups": [
+        "What if Logan's MAGI were already over $175,000?",
+        "Which other deductions end after 2028?",
+        "How does the SALT cap change in 2030?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00852.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how scheduled changes in the law affect timing: a deduction that ends after a known year changes the value of income on each side of that date.\n\nOBBBA created four deductions that apply only for 2025 through 2028: tips, overtime, car loan interest, and the senior deduction. Each phases out with MAGI. In 2028, extra income can cost part of one of them, raising its effective rate. In 2029, the deduction is gone, so the same income costs only the bracket rate. That makes deferring income past 2028 worth something even when the bracket is the same, though for tips and overtime the end of the deduction cuts the other way: those earned after 2028 are fully taxable.\n\nThe senior deduction is $6,000 per person 65 or older, reduced by 6% of MAGI over $75,000 for a single filer. For Logan, taking $20,000 in December 2028 lifts MAGI from $80,000 to $100,000 and the reduction from $300 to $1,500, so the deduction falls by $1,200. Taxable income rises by $21,200, costing $4,664 at 22%. Taking it in January 2029 adds only $20,000 of taxable income, $4,400 of tax. Waiting saves $264.\n\nSee [Changing Tax Law](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#changing-tax-law).",
+      "followups": [
+        "What happens to the SALT cap after 2029?",
+        "Why did the TCJA expiration stop driving year-end timing?",
+        "Does the 0.5% charitable floor ever go away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00852.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Senior deduction without the distribution (2028).** MAGI of $80,000 is $5,000 over $75,000: $6,000 - 6% × $5,000 = $5,700.\n2. **Senior deduction with it (2028).** MAGI of $100,000 is $25,000 over: $6,000 - 6% × $25,000 = $4,500.\n3. **Taxable income added in 2028.** $20,000 + ($5,700 - $4,500) = $21,200.\n4. **Tax added in 2028.** 22% × $21,200 = $4,664.\n5. **Tax added in 2029.** No senior deduction exists, so 22% × $20,000 = $4,400.\n6. **Compare.** $4,664 - $4,400 = $264.\n\nWaiting saves $264. On the exam, when a deduction ends on a set date, price the income in each year under that year's law.",
+      "followups": [
+        "What if Logan took only $10,000 in 2028?",
+        "How would a QCD affect Logan's senior deduction?",
+        "What if Logan were in a higher bracket in 2029?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00852.mcq-explain-choices": 1,
+    "MCQ-TCP-00852.mcq-concept": 1,
+    "MCQ-TCP-00852.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01186",
+  "hash": "139b55483c18",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01186.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000; $0. Each standard uses its own likelihood word: ASC 740 asks whether an outcome is more likely than not, and ASC 450 asks whether a loss is probable, which is a higher bar.\n\n**$0; $0.** This applies the probable test to both items. A valuation allowance does not wait for probable: ASC 740 requires one when it is more likely than not, a likelihood of more than 50%, that some or all of a deferred tax asset will not be realized. Management's judgment meets that test.\n\n**$0; $80,000.** This swaps the thresholds. It holds the deferred tax asset to the higher probable bar and accrues the lawsuit on the lower more-likely-than-not bar. Each item gets the other's test.\n\n**$150,000; $0.** The allowance is required because the more-likely-than-not test is met. The lawsuit loss is more likely than not but not probable, so it falls in the reasonably possible category: Grizzly discloses the suit and its $80,000 estimate and accrues nothing.\n\n**$150,000; $80,000.** This applies more likely than not to both items. A loss contingency is accrued only when the loss is probable and reasonably estimable, so a loss that stops short of probable is disclosed, not accrued.\n\nThe same judgment about likelihood leads to different answers because the words differ. The $300,000 the plaintiff seeks plays no part: a plaintiff's demand is not an estimate of the loss.",
+      "followups": [
+        "Where else in FAR is the probable threshold used?",
+        "What does reasonably certain mean for a lessee?",
+        "What would Grizzly's note about the lawsuit say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01186.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between probable and more likely than not. They sound alike, but they are different bars, and the word in each standard decides which applies.\n\n- **Probable** means likely to occur. ASC 450 uses it to accrue a loss contingency and to recognize an insurance or other recovery, and the held-for-sale rules use it for the expected sale. It carries no percentage.\n- **More likely than not** means a likelihood of more than 50%. ASC 740 uses it for the valuation allowance on deferred tax assets and for recognizing the benefit of an uncertain tax position.\n- **Reasonably certain** is a high degree of likelihood, used for including a lessee's renewal or purchase options.\n\nMore likely than not is a lower bar than probable, so an outcome can be more likely than not without being probable. That is Grizzly's lawsuit: counsel thinks a loss is more likely than not but will not call it probable. Under ASC 450 that is a reasonably possible loss, disclosed with its $80,000 estimate and not accrued. The deferred tax asset is judged under ASC 740, and the same level of likelihood is enough there: it is more likely than not that $150,000 will not be realized, so Grizzly records a $150,000 valuation allowance.\n\nThe chapter compares the thresholds in [Probable Compared With Other Thresholds](/far/liabilities/contingencies-and-commitments#probable-compared-with-other-thresholds).",
+      "followups": [
+        "Does probable mean a set percentage, like 70%?",
+        "How is the held-for-sale probable test applied?",
+        "What if counsel later calls the loss probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01186.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the standard for each item.** The lawsuit is a loss contingency under ASC 450. The deferred tax asset falls under ASC 740.\n2. **Name each standard's threshold.** ASC 450 accrues a loss only when it is probable. ASC 740 requires an allowance when nonrealization is more likely than not.\n3. **Test the deferred tax asset.** Nonrealization of $150,000 is more likely than not, so the valuation allowance is $150,000.\n4. **Test the lawsuit.** More likely than not, but not probable, fails the accrual test. The loss is reasonably possible, so the accrued liability is $0, and Grizzly discloses the suit and its $80,000 estimate.\n5. **Ignore the demand.** The $300,000 sought is not an estimate.\n\nThe answer is $150,000; $0. On the exam, match each item to its standard before you judge the likelihood, because the same judgment can pass one test and fail the other.",
+      "followups": [
+        "What if counsel called the lawsuit loss probable?",
+        "Which threshold applies to a lessee's renewal option?",
+        "What would the note about the lawsuit disclose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01186.mcq-explain-choices": 1,
+    "MCQ-FAR-01186.mcq-concept": 1,
+    "MCQ-FAR-01186.mcq-steps": 1
+  }
+}

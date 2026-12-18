@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01627",
+  "hash": "7baba7e4afd5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01627.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the statements pass through Bear's hands before the auditor sees them. Evidence the auditor gets directly from an outside party is more reliable than outside evidence that reaches the auditor through the client.\n\n**Prepared by Bear's accounts payable staff.** Vendor statements are prepared by the vendors, not by Bear. Each one lists what the vendor believes Bear owes, which is why it counts as outside evidence at all. The mistake is confusing who prepares the statement with how it reaches the auditor.\n\n**Leave out payments Bear mailed just before year-end.** A payment Bear mailed in late December that the vendor recorded in January is a timing difference. The reconciliation sorts it out, and no entry is needed because Bear already recorded the payment. A confirmation of the year-end balance would show the same difference, since the vendor had not yet received the payment, so this does not make statements weaker than confirmations.\n\n**Pass through Bear's hands before the auditor sees them.** This is the answer. The statements were mailed to Bear, and Bear's supervisor collected them and handed them over in mid-January. Bear could have altered a statement or held back one that shows an unwelcome balance. A confirmation goes from the auditor to the vendor and back without passing through the client.\n\n**Address existence rather than completeness.** A vendor statement lists everything the vendor believes it is owed, so reconciling it to Bear's balance can bring an unrecorded invoice to light. That is evidence about completeness, the main concern for payables.\n\nThe statements are still useful evidence. They rank below confirmations only because the client had the chance to change or withhold them.",
+      "followups": [
+        "How does the auditor reconcile a vendor statement?",
+        "Which differences on a vendor statement need an adjusting entry?",
+        "When would the auditor confirm payables instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01627.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The concept is the reliability of vendor statements as evidence about payables. A vendor statement is the vendor's own monthly list of what it believes it is owed. Because it comes from outside the client, it can reveal an invoice the client never recorded. But it is mailed to the client, not to the auditor.\n\nThe rule: when the auditor does not confirm payables, vendor statements are the usual outside evidence, and the auditor reconciles each one to the client's balance for that vendor. They are weaker evidence than confirmations because the client could alter a statement or hold back one that shows an unwelcome balance, while a confirmation goes from the auditor to the vendor and back without passing through the client's hands. Most differences the reconciliation finds are timing differences, such as payments in transit; an invoice the client should have recorded is a misstatement.\n\nAt Bear, the supervisor collected the statements from Bear's mail and gave them to the auditor weeks later. Nothing suggests tampering, but the auditor cannot rule it out from the statements alone, which is why the evidence ranks below confirmations. The reconciliations still give evidence about completeness, and payments in transit would show up the same way in a confirmation.\n\nSee [Vendor Statements](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#vendor-statements).",
+      "followups": [
+        "Is a payment in transit a misstatement?",
+        "What makes a confirmation more reliable than a vendor statement?",
+        "What if a statement shows an invoice Bear never recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01627.mcq-explain-choices": 1,
+    "MCQ-AUD-01627.mcq-concept": 1
+  }
+}

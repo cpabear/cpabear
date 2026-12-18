@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01814",
+  "hash": "d037d5f6f984",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01814.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,280,000. Pension expense takes the current-period items in full and the deferred items only as they are recognized: here, an experience gain over three years and an earnings excess over five.\n\n**$1,280,000.** This is the answer: $1,800,000 + $2,600,000 - $2,200,000 - $500,000 + $80,000 = $1,780,000, less $300,000 of the experience gain and $200,000 of the Year 1 earnings excess.\n\n**$1,480,000.** This leaves out the Year 1 earnings excess. Differences between projected and actual earnings are recognized over a closed five-year period, which began in Year 1, so Year 2 takes the second $200,000 fifth, which reduces expense.\n\n**$1,580,000.** This leaves out the experience gain. A difference between expected and actual experience is recognized over the average expected remaining service life of all employees in the plan, three years, beginning in the year it arises. One-third, $300,000, reduces Year 2 expense.\n\n**$1,680,000.** This adds $200,000 for the Year 1 earnings instead of subtracting it, as if the earnings had fallen short of projections. Earnings above projections are a deferred inflow of resources, and recognizing a deferred inflow reduces pension expense.\n\nEmployer contributions of $2,100,000 play no part: they reduce the net pension liability, not pension expense. At the end of Year 2, deferred inflows of resources remain for $600,000 of the experience gain and $600,000 of the earnings excess.",
+      "followups": [
+        "How do employer contributions affect the net pension liability?",
+        "What if the experience difference had increased the liability?",
+        "How would a change of benefit terms affect expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01814.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how pension expense is built under GASB 68. The idea: some changes in the net pension liability belong to the current year and go straight to expense, while others are deferred and recognized over time through deferred outflows and inflows of resources.\n\nThe rule: pension expense = service cost + interest on the total pension liability ± changes of benefit terms - projected earnings on plan investments - employee contributions + plan administrative expense ± amortization of deferrals. Experience differences and assumption changes are recognized over the average expected remaining service lives of all employees in the plan, active and inactive. Differences between projected and actual earnings are recognized over a closed five-year period. Employer contributions are not part of expense.\n\nApplied to Polar: the current items give $1,800,000 + $2,600,000 - $2,200,000 - $500,000 + $80,000 = $1,780,000. The $900,000 experience gain is recognized over three years, reducing expense by $300,000. The Year 1 earnings excess of $1,000,000 is in its second year of five, reducing expense by $200,000. Pension expense is $1,280,000.\n\nSee [Pension Expense](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#pension-expense).",
+      "followups": [
+        "Which deferrals are netted across years?",
+        "How is an assumption change recognized?",
+        "What happens to these deferred inflows in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01814.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the items recognized at once.** Service cost $1,800,000 + interest $2,600,000 = $4,400,000.\n2. **Subtract projected earnings and employee contributions.** $4,400,000 - $2,200,000 - $500,000 = $1,700,000.\n3. **Add administrative expense.** $1,700,000 + $80,000 = $1,780,000.\n4. **Recognize the Year 2 experience gain.** $900,000 ÷ 3 = $300,000: $1,780,000 - $300,000 = $1,480,000.\n5. **Recognize the Year 1 earnings excess.** $1,000,000 ÷ 5 = $200,000: $1,480,000 - $200,000 = $1,280,000.\n6. **Ignore employer contributions.** They reduce the net pension liability, not expense.\n\nPension expense is $1,280,000. On the exam, list each deferral with its recognition period and the year it started.",
+      "followups": [
+        "What deferred inflows remain at the end of Year 2?",
+        "How much of the experience gain is recognized in Year 3?",
+        "What if Year 2 earnings had fallen $500,000 short?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01814.mcq-explain-choices": 1,
+    "MCQ-BAR-01814.mcq-concept": 1,
+    "MCQ-BAR-01814.mcq-steps": 1
+  }
+}

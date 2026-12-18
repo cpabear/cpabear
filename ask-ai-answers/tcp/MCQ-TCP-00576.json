@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00576",
+  "hash": "a0d972c09699",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00576.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,900. Collecting the 2025 receivables is $120,000 of recognized built-in gain, paying the 2025 rent is a $30,000 recognized built-in loss, and 21% × $90,000 = $18,900.\n\n**$18,900.** This is the answer. A cash-method corporation had not yet reported its receivables when it converted, so they have a zero basis, and collecting them during the recognition period produces $120,000 of recognized built-in gain. The 2025 rent, deducted only when paid in 2026, is a deduction that belongs to a C year, so it is a $30,000 recognized built-in loss. Net recognized built-in gain is $120,000 - $30,000 = $90,000, within the $150,000 of NUBIG and the $250,000 of taxable income.\n\n**$25,200.** This is 21% × $120,000. It taxes the receivables and leaves out the rent. A deduction for a C year expense that is allowed during the recognition period is a recognized built-in loss, and it offsets the year's recognized built-in gain.\n\n**$31,500.** This is 21% × $150,000, a tax on all of NUBIG in the first S year. NUBIG is only the ceiling on built-in gain over the whole recognition period. The tax applies as built-in gain is actually recognized, here $90,000 net.\n\n**$52,500.** This is 21% × $250,000, as if Grizzly were still a C corporation taxed on all of its income. The $200,000 collected for work done in 2026 was earned after conversion. It is ordinary S corporation income that passes through to the shareholders and bears no corporate-level tax.\n\nThe $200,000 of 2026 fees is there to distract; it is part of taxable income but not built-in gain. After this year, $150,000 - $90,000 = $60,000 of NUBIG remains for the rest of the recognition period.",
+      "followups": [
+        "Would an accrual-method firm have this built-in gain?",
+        "How much NUBIG remains for 2027 through 2030?",
+        "Do the shareholders still report the $120,000 collected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00576.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the built-in gains tax reaches income and deductions that belong to C years but are reported in S years.\n\nIn plain English, a cash-method corporation reports income when it collects and deducts expenses when it pays. On the conversion date, it may have earned fees it has not yet reported and owe expenses it has not yet deducted. Both belong to its C corporation years. If the S corporation simply collected and paid them, the fees would escape corporate tax, so the rule treats them like built-in gain and loss on assets held at conversion.\n\nThe rule, from §1374(d)(5) as the chapter describes it:\n\n- Receivables on the conversion date have a zero basis, so **collecting them** during the recognition period is **recognized built-in gain**.\n- **Paying expenses** already incurred before conversion is **recognized built-in loss**.\n- Both items also count in figuring NUBIG.\n\n| Grizzly's 2026 item | Treatment | Amount |\n|---|---|---:|\n| 2025 receivables collected | Recognized built-in gain | $120,000 |\n| 2025 rent paid | Recognized built-in loss | (30,000) |\n| 2026 fees collected | Not built-in; passes through | 0 |\n| Net recognized built-in gain | | $90,000 |\n\nThe net is below both the $150,000 NUBIG ceiling and $250,000 of taxable income, so the tax is 21% × $90,000 = $18,900. See [Built-In Losses and Cash-Method Items](/tcp/entity-tax-planning/tax-planning-for-s-corporations#built-in-losses-and-cash-method-items).",
+      "followups": [
+        "Why do uncollected receivables have a zero basis?",
+        "What if Grizzly collected only $60,000 of the receivables?",
+        "Does the built-in gains tax reduce what passes through?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00576.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the recognition period.** Grizzly converted January 1, 2026, so 2026 is its first year in the period.\n2. **Find the recognized built-in gain.** The 2025 receivables had a zero basis at conversion, and Grizzly collects all of them: $120,000.\n3. **Find the recognized built-in loss.** The 2025 rent is deductible only when paid in 2026, and it belongs to a C year: $30,000.\n4. **Set aside the 2026 fees.** The $200,000 is for work done after conversion, so it is not built-in gain.\n5. **Net the built-in items.** $120,000 - $30,000 = $90,000.\n6. **Check the limits.** $90,000 is within the $150,000 of NUBIG and the $250,000 of taxable income, and there are no carryforwards.\n7. **Apply the rate.** 21% × $90,000 = $18,900.\n\nAnswer: $18,900.\n\nFor a cash-method converter, ask which collections and payments relate to work or expenses before the conversion date. Those are the built-in items.",
+      "followups": [
+        "What if Grizzly collected the receivables in 2031?",
+        "What if Grizzly's taxable income had been $50,000?",
+        "How do the 2026 fees reach the shareholders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00576.mcq-explain-choices": 1,
+    "MCQ-TCP-00576.mcq-concept": 1,
+    "MCQ-TCP-00576.mcq-steps": 1
+  }
+}

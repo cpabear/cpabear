@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00946",
+  "hash": "f44c1a406c62",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00946.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000; $0. A U.S. shareholder of a CFC includes its pro rata share of the CFC's Subpart F income currently, whether or not the CFC distributes anything, and only a U.S. person owning at least 10% is a U.S. shareholder.\n\n**$0; $0.** This waits for a dividend, the rule for most foreign corporations. Subpart F exists to stop that deferral: once Bear GmbH is a CFC, its U.S. shareholders include their shares of its Subpart F income in the year it is earned.\n\n**$108,000; $0.** This applies the 40% §250 deduction to Bear Co.'s inclusion: $180,000 - 40% × $180,000. The §250 deduction is for net CFC tested income (NCTI). Subpart F income is included in full.\n\n**$180,000; $0.** This is the answer. Bear Co. includes 45% × $400,000 = $180,000. Riley owns only 6%, so she is not a U.S. shareholder and includes nothing until Bear GmbH pays her a dividend.\n\n**$180,000; $24,000.** This has Riley include 6% × $400,000. Being a U.S. person is not enough; she would need to own at least 10% to be a U.S. shareholder and include any income currently.\n\nThe order of the work matters. First confirm that Bear GmbH is a CFC by counting only the U.S. shareholders: Bear Co. (45%) and Dana (15%) together own 60%, more than 50%. Riley's 6% does not count toward the test. Then compute each U.S. shareholder's share. Dana, the other U.S. shareholder, includes 15% × $400,000 = $60,000.",
+      "followups": [
+        "Would Bear GmbH be a CFC if Dana owned 5%?",
+        "How would NCTI change Bear Co.'s inclusion?",
+        "What happens when Bear GmbH later distributes these earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00946.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who must include a controlled foreign corporation's income, and how much.\n\nThe idea: without special rules, a U.S. owner of a foreign corporation pays U.S. tax only when the foreign corporation pays a dividend, so income parked abroad could be deferred for years. The CFC rules end that deferral for significant U.S. owners of foreign corporations that U.S. owners control.\n\nThe rule rests on two definitions. A U.S. shareholder is a U.S. person owning at least 10% of the foreign corporation's vote or value. A CFC is a foreign corporation in which U.S. shareholders together own more than 50% of the vote or value. Each U.S. shareholder of a CFC includes its pro rata share of the CFC's Subpart F income (mainly passive and easily moved income) and of its net CFC tested income (NCTI) currently, whether or not anything is distributed. A domestic C corporation deducts 40% of its NCTI inclusion under §250, but Subpart F income has no such deduction.\n\nApplied here: Bear Co. (45%) and Dana (15%) are U.S. shareholders and together own 60%, so Bear GmbH is a CFC. All $400,000 of its income is Subpart F income, so Bear Co. includes 45% × $400,000 = $180,000 in full. Riley is a U.S. citizen but owns only 6%, so she is not a U.S. shareholder and includes nothing until she receives a dividend.\n\nSee [Controlled Foreign Corporations](/tcp/entity-tax-compliance/c-corporations#controlled-foreign-corporations).",
+      "followups": [
+        "What kinds of income are Subpart F income?",
+        "How is a domestic C corporation's NCTI inclusion taxed?",
+        "Are previously taxed earnings taxed again when distributed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00946.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the U.S. shareholders.** U.S. persons owning at least 10%: Bear Co. (45%) and Dana (15%). Riley (6%) is not one.\n2. **Test for CFC status.** 45% + 15% = 60%, more than 50%, so Bear GmbH is a CFC.\n3. **Compute Bear Co.'s inclusion.** 45% × $400,000 = $180,000 of Subpart F income, included in full with no §250 deduction.\n4. **Compute Riley's inclusion.** She is not a U.S. shareholder, so $0.\n\nThe answer is $180,000; $0. On the exam, sort the owners into U.S. shareholders and everyone else before doing any math: only the first group counts toward CFC status, and only the first group includes income.",
+      "followups": [
+        "What does Dana include for 2026?",
+        "Would Bear Co.'s answer change if half were tested income?",
+        "What if Riley owned 10% instead of 6%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00946.mcq-explain-choices": 1,
+    "MCQ-TCP-00946.mcq-concept": 1,
+    "MCQ-TCP-00946.mcq-steps": 1
+  }
+}

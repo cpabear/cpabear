@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00475",
+  "hash": "9f628f9d5bef",
+  "answers": [
+    {
+      "id": "MCQ-REG-00475.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $550. Felipe's 100 hours are not deductible, but his unreimbursed costs of volunteering are: 2,000 miles × $0.14 = $280 for his car, plus $40 of parking, $150 of supplies, and the $80 uniform.\n\n**$270.** This counts the parking, supplies, and uniform ($40 + $150 + $80 = $270) but leaves out the car. Driving a personal car for a charity is a deductible cost of volunteering, at the actual cost of gas and oil or at 14 cents a mile. Felipe uses the mileage rate, so his driving adds 2,000 × $0.14 = $280.\n\n**$470.** This leaves out the uniform: $280 + $40 + $150 = $470. A uniform the charity requires is deductible when it is not suitable for everyday wear, and Felipe's is not.\n\n**$510.** This leaves out the parking: $280 + $150 + $80 = $510. The 14-cents-a-mile rate covers the use of the car only. Parking and tolls are added on top of it.\n\n**$550.** This is the answer. $280 + $40 + $150 + $80 = $550, before any AGI floor or limit.\n\nThe 100 hours at Felipe's $30 regular wage, $3,000 of time, are there to distract. Time is not property, so the value of services donated to a charity is never deductible, however much the volunteer could have earned.",
+      "followups": [
+        "What if the uniform were suitable for everyday wear?",
+        "Could Felipe deduct actual gas and oil instead?",
+        "What if the charity reimbursed his parking?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00475.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a volunteer can deduct. A charitable deduction is for what the donor gives up, and a volunteer gives up two things: time and money. Only the money counts. Time is not property, so the value of services donated to a charity is never deductible, however much the volunteer could have earned. The out-of-pocket costs of volunteering are different: they are unreimbursed spending for the charity's work, so they are contributions.\n\n| Cost of volunteering | Deductible? |\n|---|---|\n| Value of the hours worked | No |\n| Supplies bought for the charity's work | Yes |\n| Uniform the charity requires, not suitable for everyday wear | Yes |\n| Driving a personal car | Yes: actual gas and oil, or 14 cents a mile |\n| Parking and tolls | Yes, on top of either car method |\n\nFelipe's costs all fall on the deductible side, and none was reimbursed:\n\n- Car: 2,000 miles × $0.14 = $280\n- Parking: $40\n- Supplies: $150\n- Uniform: $80\n\nThey total $550. His 100 hours at $30 would be worth $3,000, but they add nothing. The question stops before any AGI floor or limit. In 2026, an itemizer deducts the year's charitable total only to the extent it exceeds 0.5% of AGI. See [Benefits Received and Services Donated](/reg/taxation-of-individuals/adjustments-and-deductions#benefits-received-and-services-donated).",
+      "followups": [
+        "How much of a charity dinner ticket is deductible?",
+        "Are tolls treated the same way as parking?",
+        "How does the 0.5% floor affect Felipe's deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00475.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Leave out the time.** The 100 hours at $30 an hour are services, and the value of services is never deductible. Set the $3,000 aside.\n2. **Value the driving.** Felipe uses the standard rate for charitable driving: 2,000 miles × $0.14 = $280.\n3. **Add the parking.** Parking and tolls are deductible on top of the mileage rate: $40.\n4. **Add the supplies.** He bought them for the charity's meal program and was not reimbursed: $150.\n5. **Add the uniform.** The charity requires it, and it is not suitable for everyday wear: $80.\n6. **Total.** $280 + $40 + $150 + $80 = $550.\n\nThe answer is $550. On the exam, test each cost of volunteering with two questions: was it spent for the charity's work, and was it left unreimbursed? Then drop anything that is the value of time.",
+      "followups": [
+        "What if Felipe drove 5,000 miles instead?",
+        "What if the charity paid for the supplies?",
+        "Would the answer change if he earned $100 an hour?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00475.mcq-explain-choices": 1,
+    "MCQ-REG-00475.mcq-concept": 1,
+    "MCQ-REG-00475.mcq-steps": 1
+  }
+}

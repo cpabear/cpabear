@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01382",
+  "hash": "8b17fef78594",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01382.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to confirm the balances at an interim date rather than at year-end. Detection risk moves opposite to the assessed risk of material misstatement, so a low assessed risk lets the auditor accept a higher detection risk, and interim testing may then be acceptable.\n\n**Perform no substantive procedures.** A low assessed risk allows less extensive substantive work, not none. The auditor must perform substantive procedures for every material class of transactions, account balance, and disclosure, and receivables of $2,400,000 remain material.\n\n**Confirm a larger sample.** A larger sample lowers detection risk, which is the response to a higher assessed risk. With both inherent risk and control risk now low, the auditor can accept a higher detection risk, so the lower risk gives no reason to enlarge the sample. Testing the controls this year is what allowed the lower assessment in the first place.\n\n**Confirm at an interim date.** This moves the timing in the direction a low risk allows. Lower detection risk calls for work at or near the balance sheet date; with a higher detection risk, interim testing may be acceptable. The auditor then covers the period from the interim date to year-end with further procedures.\n\n**Set detection risk lower than last year.** This gets the relationship backward. The higher the assessed risk, the lower the detection risk the auditor can accept, and the reverse holds too. A lower assessed risk allows a higher acceptable detection risk.\n\n| Dimension | High assessed risk (last year) | Low assessed risk (this year) |\n|---|---|---|\n| Nature | Confirmations and tests of details | Analytical procedures or less rigorous tests may suffice |\n| Timing | At or near year-end | Interim testing may be acceptable |\n| Extent | Larger samples | Smaller samples |",
+      "followups": [
+        "Why does a higher assessed risk call for year-end testing?",
+        "Can detection risk ever be reduced to zero?",
+        "What if interim confirmations reveal more errors than expected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01382.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the assessed risk of material misstatement sets detection risk and, through it, the nature, timing, and extent of substantive procedures.\n\nIn plain English, the less likely the statements are to be wrong going in, the less the auditor's own procedures need to catch. A low assessed risk lets the auditor do less persuasive work, and a high one demands more.\n\nThe rule: detection risk moves opposite to the risk of material misstatement. The higher the assessed risk, the lower the detection risk the auditor can accept, and the more persuasive the substantive evidence must be. The auditor sets detection risk through three levers:\n\n- **Nature:** more reliable procedures, such as confirmations and tests of details, for lower detection risk; analytical procedures or less rigorous tests may suffice for higher detection risk.\n- **Timing:** at or near the balance sheet date for lower detection risk; interim testing may be acceptable for higher.\n- **Extent:** larger samples for lower detection risk; smaller samples for higher.\n\nEven at a low assessed risk, every material balance still needs substantive procedures.\n\nApplied to Panda: last year the assessed risk for the existence of receivables was high, so the auditor confirmed a large sample at year-end. This year inherent risk is low and tested controls support a low control risk, so the risk of material misstatement is low and a higher detection risk is acceptable. Moving the confirmations to an interim date, with procedures covering the rest of the year, is an acceptable change.\n\nSee [Detection Risk and the Auditor's Response](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#detection-risk-and-the-auditors-response) for the full table and an example.",
+      "followups": [
+        "What if tests of controls had found the controls ineffective?",
+        "How would a higher inherent risk change the confirmations?",
+        "How does the audit risk model connect to detection risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01382.mcq-explain-choices": 1,
+    "MCQ-AUD-01382.mcq-concept": 1
+  }
+}

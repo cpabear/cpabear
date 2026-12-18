@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01134",
+  "hash": "f7347893312b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01134.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,075,000. The mine is carried at its full cost, including the ARO, less accumulated depletion on all the ore extracted. Residual value reduces the depletion base, not the asset's cost.\n\n**$2,905,000.** This leaves out the $200,000 asset retirement obligation, recording the mine at $3,400,000 and depleting $3,300,000 at $3.30 a ton ($495,000). The present value of required restoration costs is part of the mine's cost and is depleted with it.\n\n**$2,975,000.** This depletes correctly ($525,000) but also subtracts the $100,000 residual value from the mine's cost: $3,500,000 - $525,000. Residual value lowers the amount to be depleted; the asset itself is recorded at its full $3,600,000 cost.\n\n**$3,060,000.** This depletes the full $3,600,000 cost at $3.60 a ton, for $540,000. Only the cost Polar will not recover is depleted, so the $100,000 residual value comes out of the base first.\n\n**$3,075,000.** This is the answer. Cost is $3,000,000 + $400,000 + $200,000 = $3,600,000. The rate is ($3,600,000 - $100,000) ÷ 1,000,000 tons = $3.50. Accumulated depletion is 150,000 tons × $3.50 = $525,000, and $3,600,000 - $525,000 = $3,075,000.\n\nA note on the 120,000 tons sold: depletion is computed on ore extracted, not ore sold. The $525,000 goes first to ore inventory; $420,000 moves to cost of goods sold for the ore sold, and $105,000 stays in inventory. The mine's accumulated depletion reflects all 150,000 tons either way.",
+      "followups": [
+        "What journal entry records Year 1 depletion?",
+        "How much depletion goes to Year 1 cost of goods sold?",
+        "Why is depletion a product cost rather than an expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01134.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests depletion and how a natural resource is reported on the balance sheet. A mine is used up as its ore is extracted, so its cost is allocated to the ore by the units-of-production approach. Like accumulated depreciation, accumulated depletion is a contra-asset, so the mine is reported at cost less accumulated depletion.\n\nThe rule: depletion per unit = (cost + development costs + restoration costs - residual value) ÷ total estimated units. Restoration costs enter at the present value recorded for the asset retirement obligation. Depletion is a product cost: it is charged to inventory as ore is extracted and moves to cost of goods sold when the ore is sold.\n\nFor Polar, the mine's cost is $3,000,000 + $400,000 + $200,000 = $3,600,000. The depletion base subtracts the $100,000 residual value, giving $3,500,000, or $3.50 a ton over 1,000,000 tons. Extracting 150,000 tons produces $525,000 of depletion:\n\n```journal\nDr. Inventory (ore)[a] 525,000\n    Cr. Accumulated depletion[ca] 525,000\n```\n\nThe mine's carrying amount is $3,600,000 - $525,000 = $3,075,000. Of the $525,000, $420,000 moves to cost of goods sold for the 120,000 tons sold.\n\nSee [Depletion of Natural Resources](/far/assets/property-plant-and-equipment#depletion-of-natural-resources).",
+      "followups": [
+        "Why is the ARO's present value used, not the undiscounted cost?",
+        "How much depletion stays in ending inventory?",
+        "What if Polar extracted 200,000 tons instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01134.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the mine's cost.** Rights, development, and the ARO at present value: $3,000,000 + $400,000 + $200,000 = $3,600,000.\n2. **Find the depletion base.** Subtract the residual value: $3,600,000 - $100,000 = $3,500,000.\n3. **Compute the rate per ton.** $3,500,000 ÷ 1,000,000 tons = $3.50.\n4. **Deplete the tons extracted.** 150,000 × $3.50 = $525,000. Tons sold do not matter here.\n5. **Compute the carrying amount.** $3,600,000 - $525,000 = $3,075,000.\n\nThe carrying amount is $3,075,000. On the exam, use tons extracted for the balance sheet and tons sold for cost of goods sold.",
+      "followups": [
+        "What if the land had no residual value?",
+        "How is accumulated depletion classified on the balance sheet?",
+        "How would development costs in Year 2 change the rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01134.mcq-explain-choices": 1,
+    "MCQ-FAR-01134.mcq-concept": 1,
+    "MCQ-FAR-01134.mcq-steps": 1
+  }
+}

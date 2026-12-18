@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00528",
+  "hash": "16a703ea9ba3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00528.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is CC6.7. It covers restricting the transmission, movement, and removal of information and protecting it while it moves, which includes encrypting data sent over the internet. Payroll reports emailed as unencrypted attachments are information in transmission without protection.\n\n**CC6.1.** CC6.1 covers logical access security software, infrastructure, and architecture: the controls that protect information inside the system, such as how users sign in. Bear's sign-in controls work as described. The weakness arises when data leaves the system.\n\n**CC6.5.** CC6.5 covers ending protections over physical assets only after the data on them can no longer be read or recovered. Nothing is being disposed of here.\n\n**CC6.6.** CC6.6 covers protection against threats from outside the system's boundaries, such as firewall rules. Bear's firewall works. The problem is not an outsider getting in; it is Bear's own staff sending data out unprotected.\n\n**CC6.7.** This is the answer. Sending customer files over the internet unencrypted is the chapter's own example of a CC6.7 finding.\n\nThe stem's statement that Bear's firewall, sign-in controls, and anti-malware software all operate as described is there to rule out the neighboring criteria for those controls: CC6.6, CC6.1, and CC6.8.",
+      "followups": [
+        "Which criterion covers a firewall rule open to the internet?",
+        "Is this a design deficiency or an operating deviation?",
+        "Which criterion would a shared login fall under?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00528.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests matching a finding to the specific CC6 criterion it affects.\n\nThe idea: the service auditor's conclusion is about each criterion, not just each series. So a finding has to land on the criterion it actually affects, and the CC6 series has eight that sit close together. The way to tell neighbors apart is to ask where the information is when the weakness bites.\n\nThe chapter singles out the neighbors that are easy to confuse:\n\n| Criterion | Where it looks | A finding it would cover |\n|---|---|---|\n| CC6.1 | The access architecture inside the system | Staff share one account, so the system cannot tell who signed in |\n| CC6.6 | The boundary with the outside world | A firewall rule that lets anyone on the internet reach a database |\n| CC6.7 | Information on its way out | Customer files sent over the internet unencrypted, or copied to unencrypted USB drives |\n| CC6.8 | Software running on the entity's devices | Laptops without anti-malware software |\n\nBear's support staff email payroll reports to clients as unencrypted attachments. The information is leaving Bear's system and crossing the internet without protection. Inside the system, sign-in controls work (CC6.1). At the boundary, the firewall works (CC6.6). Anti-malware works (CC6.8). Nothing protects the reports in transit, which is what CC6.7 addresses.\n\nSo the service auditor evaluates the finding under CC6.7.",
+      "followups": [
+        "How does CC6.2 differ from CC6.3?",
+        "What does CC6.4 cover in a data center?",
+        "Why evaluate findings by criterion rather than series?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00528.mcq-explain-choices": 1,
+    "MCQ-ISC-00528.mcq-concept": 1,
+    "MCQ-ISC-00528.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00561",
+  "hash": "d70b6114bc7a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00561.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,750. Cal is treated as earning $500 for each of his ten months as a full-time student, because the couple has two qualifying children, so his deemed earned income is $5,000. That caps eligible expenses at $5,000, and $5,000 × 35% = $1,750.\n\n**$0.** This applies the earned income limit as if Cal earned nothing. A spouse who is a full-time student is treated as having earned income for each month of study, so a couple with one student spouse can still claim the credit.\n\n**$875.** This uses $250 a month, the deemed amount for one qualifying individual: $250 × 10 = $2,500, and $2,500 × 35% = $875. Ruth and Cal have two qualifying children, so the deemed amount is $500 a month.\n\n**$1,750.** This is the answer. Eligible expenses are the smallest of the $7,500 paid, the $6,000 limit for two children, and Cal's deemed earned income of $500 × 10 = $5,000. At joint AGI of $96,000 the rate is 35%: $5,000 × 35% = $1,750.\n\n**$2,100.** This applies only the $6,000 limit for two children: $6,000 × 35%. Eligible expenses also cannot exceed the lower-earning spouse's earned income, and Cal's deemed $5,000 is lower.",
+      "followups": [
+        "What if Cal were a student for only four months?",
+        "What if only one child were in day care?",
+        "Could both spouses be treated as students?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00561.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exception to the earned income limit for a spouse who is a student or disabled.\n\nOn a joint return, eligible care expenses cannot exceed the earned income of the lower-earning spouse. The credit pays for care that lets both spouses work, so a spouse with no earnings would normally mean no credit. A spouse who is in full-time school, or who cannot care for himself or herself, is not available to watch the children either, so the law fills in deemed earned income for that spouse:\n\n| Qualifying individuals | Deemed earned income per month |\n|---|---:|\n| One | $250 |\n| Two or more | $500 |\n\nThese amounts are fixed by statute. A spouse counts as a student only if enrolled full time during at least five calendar months of the year. The deemed income only sets the earned income limit; the $3,000 or $6,000 limit and the credit rate apply as usual.\n\nFor Ruth and Cal, Cal is deemed to earn $500 × 10 = $5,000. Eligible expenses are the smallest of $7,500 paid, $6,000, and $5,000, so $5,000. At $96,000 of joint AGI the rate is 35%, and the credit is $1,750. See [A Spouse Who Is a Student or Disabled](/reg/taxation-of-individuals/tax-computation-and-credits#a-spouse-who-is-a-student-or-disabled).",
+      "followups": [
+        "How does deemed income work for a disabled spouse?",
+        "What if both spouses were students in the same month?",
+        "Does Cal's deemed income count toward their AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00561.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the limits.** Eligible expenses are the smallest of the amount paid, the dollar limit, and the lower-earning spouse's earned income.\n2. **Amount paid.** $7,500.\n3. **Dollar limit.** Two qualifying children (ages 2 and 5): $6,000.\n4. **Cal's earned income.** He had none, but he was a full-time student for 10 months. With two qualifying children, he is deemed to earn $500 a month: $500 × 10 = $5,000.\n5. **Take the smallest.** $5,000.\n6. **Find the rate.** Joint AGI of $96,000 is in the 35% range.\n7. **Compute the credit.** $5,000 × 35% = $1,750.\n\nOn the exam, a spouse with no income is a signal to check for the student or disabled exception before writing the credit off at zero.",
+      "followups": [
+        "What if Cal studied full time all twelve months?",
+        "What if they paid only $4,000 for day care?",
+        "What if Ruth earned only $4,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00561.mcq-explain-choices": 1,
+    "MCQ-REG-00561.mcq-concept": 1,
+    "MCQ-REG-00561.mcq-steps": 1
+  }
+}

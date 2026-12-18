@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01064",
+  "hash": "9b8b7aa0de2a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01064.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $29,000,000. Only the part of the bond issue that built the jail is capital-related, so net investment in capital assets is $40,000,000 - $9,000,000 - $2,000,000 = $29,000,000.\n\n**$26,000,000.** This subtracts the whole $12,000,000 bond issue: $40,000,000 - $12,000,000 - $2,000,000 = $26,000,000. The $3,000,000 that paid the legal settlement bought no capital asset, so that part of the debt reduces unrestricted net position instead.\n\n**$29,000,000.** This is the answer. The $9,000,000 of bonds that built the jail is still outstanding, since no principal has been repaid, and the $2,000,000 of lease liabilities finances the right-to-use assets included in the $40,000,000. Both are capital-related debt.\n\n**$31,000,000.** This leaves out the lease liabilities: $40,000,000 - $9,000,000 = $31,000,000. Lease liabilities finance right-to-use assets reported with capital assets, so they are capital-related debt like the jail bonds.\n\n**$38,000,000.** This subtracts none of the bonds: $40,000,000 - $2,000,000 = $38,000,000. It treats general obligation bonds, repaid from taxes, as if they could not be capital-related. Debt is capital-related because of what the borrowed money paid for, not the kind of debt or how it will be repaid.\n\nThe $1,500,000 compensated absences liability is there to distract. It has no related capital asset, so it reduces unrestricted net position and plays no part in this calculation.",
+      "followups": [
+        "What if $1,000,000 of the jail bonds had been repaid?",
+        "Why does the settlement debt reduce unrestricted net position?",
+        "Are compensated absences ever capital-related?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01064.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to treat a bond issue that paid for more than one thing.\n\nThe idea: debt is capital-related because of what the borrowed money paid for, not because of the kind of debt it is or how it will be repaid. A general obligation bond repaid from taxes can be capital-related, and a single issue can be partly capital-related and partly not. So follow the money, dollar by dollar.\n\nThe rule: only the portion of a bond issue attributable to acquiring, constructing, or improving capital assets is subtracted in net investment in capital assets. The rest, like any other debt with no related capital asset, reduces unrestricted net position.\n\n| Liability | What it paid for | Capital-related? |\n|---|---|---|\n| Bonds, $9,000,000 | The jail | Yes |\n| Bonds, $3,000,000 | A legal settlement | No |\n| Lease liabilities, $2,000,000 | Right-to-use office space | Yes |\n| Compensated absences, $1,500,000 | Employee leave earned | No |\n\nSo net investment in capital assets is $40,000,000 - $9,000,000 - $2,000,000 = $29,000,000. The settlement bonds and the compensated absences, $4,500,000 in all, are part of the calculation of unrestricted net position. See [Mixed-Purpose Debt and Refunding Bonds](/bar/governmental-transactions-and-items/net-position-and-components#mixed-purpose-debt-and-refunding-bonds).",
+      "followups": [
+        "How are refunding bonds classified under the same test?",
+        "What if some jail bond proceeds were still unspent?",
+        "Can a revenue bond be partly capital-related too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01064.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with capital assets, net.** $40,000,000, which includes the right-to-use lease assets.\n2. **Split the bond issue by purpose.** Of the $12,000,000, $9,000,000 built the jail and $3,000,000 paid a legal settlement. No principal has been repaid, so the full $9,000,000 jail portion is still outstanding and capital-related.\n3. **Add the other capital-related debt.** The $2,000,000 of lease liabilities finances the right-to-use assets: $9,000,000 + $2,000,000 = $11,000,000.\n4. **Set aside the rest.** The $3,000,000 settlement portion and the $1,500,000 of compensated absences have no related capital asset.\n5. **Compute.** $40,000,000 - $11,000,000 = $29,000,000.\n\nThe answer is $29,000,000.\n\nOn the exam, when a stem describes how bond proceeds were spent, that description is the test: subtract only the dollars that bought, built, or improved a capital asset.",
+      "followups": [
+        "How much do these items reduce unrestricted net position?",
+        "What if the settlement portion had bought land instead?",
+        "Does it matter that the bonds are general obligation bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01064.mcq-explain-choices": 1,
+    "MCQ-BAR-01064.mcq-concept": 1,
+    "MCQ-BAR-01064.mcq-steps": 1
+  }
+}

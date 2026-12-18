@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00827",
+  "hash": "ad8b662a3762",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00827.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,000. Only AMT caused by deferral items becomes a minimum tax credit. To find it, recompute the AMT counting only the exclusion items and subtract that amount from the actual AMT.\n\n**$974.** This recomputes the AMT counting only the ISO exercise: AMTI of $250,000, less $90,100, times 26% is $41,574, which is $974 more than the regular tax. That is the AMT the deferral item would cause on its own, but the method works the other way: figure the AMT from the exclusion items alone, and the credit is everything above it. On top of the exclusion items, the ISO exercise adds far more AMT than it would alone.\n\n**$3,574.** This is the AMT counting only the exclusion items: AMTI of $260,000, less $90,100, is $169,900, and 26% of that is $44,174, which exceeds the $40,600 regular tax by $3,574. That amount is the permanent cost, the part never recovered, not the credit.\n\n**$13,000.** This is the answer: $16,574 - $3,574.\n\n**$16,574.** This treats all of the AMT as a credit. The state and local tax add-back and the private activity bond interest are exclusion items that never reverse, so the AMT they cause is never recovered.\n\n| Item | Kind |\n|---|---|\n| State and local taxes ($40,000) | Exclusion |\n| Private activity bond interest ($20,000) | Exclusion |\n| ISO bargain element ($50,000) | Deferral |",
+      "followups": [
+        "How does Jules use the $13,000 credit in 2027?",
+        "Is the charitable deduction an exclusion item?",
+        "What happens to the credit when Jules sells the shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00827.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how much AMT comes back as a minimum tax credit.\n\nThe idea: some AMT is only a timing difference. The ISO bargain element, for example, is taxed by the AMT now and reverses later, when the shares are sold. Tax paid on items like that is really a prepayment, so the Code gives it back as a credit. Other items never reverse, so AMT caused by them is a permanent cost.\n\nThe rule: deferral items (the ISO bargain element, the depreciation adjustment) create a credit. Exclusion items (the add-backs for the standard deduction and for state and local taxes, and private activity bond interest) do not. To measure the credit, recompute the AMT counting only the exclusion items; the credit is the actual AMT minus that amount. It carries forward indefinitely and reduces regular tax in a later year only to the extent regular tax exceeds that year's tentative minimum tax.\n\nApplied to Jules: with only the $40,000 tax add-back and the $20,000 of bond interest, AMTI is $260,000, and the AMT would be $44,174 - $40,600 = $3,574. The actual AMT is $16,574, so $13,000 becomes a credit. That equals 26% of the $50,000 ISO bargain element, since all of it is taxed at 26%.\n\nSee [The Minimum Tax Credit](/tcp/individual-compliance-and-tax-planning#the-minimum-tax-credit).",
+      "followups": [
+        "Can the credit be carried back to earlier years?",
+        "Why is private activity bond interest an exclusion item?",
+        "Can using the credit ever create AMT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00827.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items.** Exclusion: $40,000 of state and local taxes and $20,000 of bond interest. Deferral: the $50,000 ISO bargain element.\n2. **Compute AMTI with the exclusion items only.** $200,000 + $40,000 + $20,000 = $260,000.\n3. **Subtract the exemption.** $260,000 - $90,100 = $169,900 (no phase-out below $500,000).\n4. **Compute that tentative minimum tax.** 26% × $169,900 = $44,174.\n5. **Find the exclusion-only AMT.** $44,174 - $40,600 = $3,574.\n6. **Subtract it from the actual AMT.** $16,574 - $3,574 = $13,000.\n\nThe answer is $13,000. On the exam, label each add-back as an exclusion or a deferral item before you compute anything.",
+      "followups": [
+        "What if Jules took the standard deduction instead?",
+        "How much credit can Jules use in a later year?",
+        "Does the credit expire if it is not used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00827.mcq-explain-choices": 1,
+    "MCQ-TCP-00827.mcq-concept": 1,
+    "MCQ-TCP-00827.mcq-steps": 1
+  }
+}

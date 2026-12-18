@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00452",
+  "hash": "1a1ba0b6e21b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00452.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900,000: the $4,000,000 price less the $3,100,000 fair value of Panda's identifiable net assets.\n\n**$900,000.** This is the answer. Goodwill is what is left of the price after every identifiable asset and liability is recognized at fair value: $4,000,000 - $3,100,000 = $900,000. Grizzly is a public business entity, so it does not amortize the goodwill, and the balance is still $900,000 at December 31, Year 2, before any impairment testing.\n\n**$1,150,000.** This leaves the $250,000 customer list out of the identifiable net assets: $4,000,000 - ($3,100,000 - $250,000) = $1,150,000. Panda never recorded the list because it developed it internally, but it is identifiable, so Grizzly recognizes it at fair value apart from goodwill.\n\n**$1,400,000.** This measures goodwill against the $2,600,000 carrying amount of Panda's net assets: $4,000,000 - $2,600,000 = $1,400,000. Panda's book values do not matter to Grizzly; goodwill is measured against fair value.\n\n**$2,400,000.** This adds the goodwill Grizzly built in its own business: $900,000 + $1,500,000 = $2,400,000. Internally generated goodwill is never recognized, because goodwill arises only in a business combination. The appraisal is there to distract.",
+      "followups": [
+        "How is the customer list accounted for after the acquisition?",
+        "What if the price were below $3,100,000?",
+        "Would a private company report a different balance at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00452.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goodwill is and how it is first measured.\n\nGoodwill is the part of the price paid for a business that cannot be assigned to identifiable assets: an assembled workforce, expected synergies, going-concern value, and future customers not yet under contract. It is a residual. The acquirer recognizes every identifiable asset and liability at fair value first, and whatever is left of the price is goodwill. When the acquirer buys 100% in a single transaction, the rule is:\n\nGoodwill = consideration transferred - fair value of identifiable net assets\n\nThree facts in this question test the edges of that rule:\n\n| Fact | Treatment |\n|---|---|\n| Panda's net assets: $3,100,000 fair value, $2,600,000 carrying amount | Goodwill is measured against fair value |\n| The $250,000 customer list Panda never recorded | Identifiable, so recognized apart from goodwill |\n| Grizzly's own $1,500,000 of goodwill | Internally generated, never recognized |\n\nSo goodwill is $4,000,000 - $3,100,000 = $900,000. As a public business entity, Grizzly does not amortize it; it tests it for impairment at least annually. See [Goodwill and Its Initial Measurement](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#goodwill-and-its-initial-measurement).",
+      "followups": [
+        "What if Grizzly had bought only 80% of Panda?",
+        "How is goodwill assigned for impairment testing?",
+        "Is goodwill ever amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00452.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the consideration transferred.** $4,000,000 in cash for 100% of Panda.\n2. **Find the fair value of the identifiable net assets.** $3,100,000, which already includes the $250,000 customer list. Use fair value, not Panda's $2,600,000 carrying amount.\n3. **Subtract.** $4,000,000 - $3,100,000 = $900,000.\n4. **Leave out internal goodwill.** Grizzly's own $1,500,000 is internally generated and never recognized.\n5. **Carry it to year-end.** Grizzly is a public business entity, so it does not amortize goodwill. Before impairment testing, goodwill at December 31, Year 2, is still $900,000.\n\nThe answer is $900,000.\n\nOn the exam, check whether a net asset figure is a fair value or a carrying amount before subtracting; goodwill always uses fair value.",
+      "followups": [
+        "When must Grizzly first test this goodwill for impairment?",
+        "What entry records the acquisition of Panda?",
+        "Why is internally generated goodwill never recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00452.mcq-explain-choices": 1,
+    "MCQ-BAR-00452.mcq-concept": 1,
+    "MCQ-BAR-00452.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00021",
+  "hash": "981ffb8936e8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00021.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the $1,200 watch given to the engagement senior as a holiday gift. A covered member who accepts a gift from an attest client impairs independence unless its value is clearly insignificant to the recipient, meaning trivial and inconsequential. A $1,200 watch is neither.\n\n**A dinner with Polar's CFO after the year-end planning meeting.** This is entertainment, not a gift. Entertainment with client personnel does not impair independence when it is reasonable in the circumstances, as an occasional business dinner after a meeting is.\n\n**Tickets to a baseball game the team attends with Polar's managers.** Because Polar's managers attend, this is entertainment too, judged by whether its nature, cost, frequency, and occasion are reasonable. A ballgame with client representatives ordinarily is.\n\n**A Polar-branded umbrella given to every visitor to its offices.** This is a gift, but a trivial and inconsequential one, handed to every visitor. It is clearly insignificant to the recipient, so accepting it does not impair independence.\n\n**A $1,200 watch given to the engagement senior as a holiday gift.** This is the answer. It is a gift, not entertainment, so the strict test applies, and a $1,200 watch is far from trivial. The holiday occasion does not soften the gift test.\n\nThe question mixes two kinds of things on purpose. Sort them first: the dinner and the ballgame are entertainment, the umbrella and the watch are gifts, and each kind has its own test.",
+      "followups": [
+        "Are the game tickets a gift if Polar's managers skip it?",
+        "Would weekly dinners with the CFO still be reasonable?",
+        "Does a gift's value depend on who receives it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00021.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between gifts and entertainment, which the Code judges by two different tests. In plain English, an auditor may share a business meal with a client but should not accept anything of real value from one.\n\n| | Gift | Entertainment |\n|---|---|---|\n| Examples | A watch, a branded umbrella | A business dinner, a ballgame attended with client managers |\n| Test | Clearly insignificant to the recipient: trivial and inconsequential | Reasonable in the circumstances |\n| What the member weighs | The gift's value to the recipient | Its nature, cost, frequency, the occasion, and whether client representatives attend |\n\nThe gift test is the stricter one. A gift that is more than trivial impairs independence, while entertainment passes as long as it is reasonable.\n\nApplied to Polar's engagement team:\n\n- The dinner after the planning meeting and the ballgame with Polar's managers are entertainment, and both are reasonable.\n- The branded umbrella given to every visitor is a gift, but trivial and inconsequential.\n- The $1,200 holiday watch is a gift that is far from trivial.\n\nSo the watch is the one item that impairs independence. See [Gifts and Entertainment](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#gifts-and-entertainment).",
+      "followups": [
+        "How is frequent or lavish entertainment judged?",
+        "What makes a gift clearly insignificant?",
+        "Does the gift rule apply to every covered member?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00021.mcq-explain-choices": 1,
+    "MCQ-AUD-00021.mcq-concept": 1,
+    "MCQ-AUD-00021.mcq-remember": 1
+  }
+}

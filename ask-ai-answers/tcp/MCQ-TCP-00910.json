@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00910",
+  "hash": "b2e3710ad37e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00910.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000; $0. The exception for leaving a job in or after the year one turns 55 covers distributions from that employer's plan only, so Robin keeps it by leaving the money in the 401(k) and loses it by rolling the money to an IRA.\n\n**$0; $0.** This carries the age-55 exception over to the IRA. IRAs have no such exception, so once the balance is rolled over, a withdrawal before 59½ bears the 10% additional tax unless another IRA exception applies.\n\n**$3,000; $0.** This is the answer. The IRA withdrawal bears 10% × $30,000 = $3,000. The 401(k) withdrawal bears none, because Robin left Bear Co. at 57, after the year she turned 55.\n\n**$3,000; $3,000.** This ignores the age-55 exception and charges the additional tax under both approaches. The exception was written for exactly this case: a retiree under 59½ taking money from the plan of the employer she just left.\n\n**$3,000; $6,000.** The $6,000 is the 20% the plan must withhold when it pays a distribution to Robin instead of rolling it over directly. Withholding is a prepayment of her income tax, credited on her return. It is not the additional tax.\n\nEither way, the $30,000 Robin takes is ordinary income. The only difference is the $3,000 additional tax, which is why a retiree between 55 and 59½ who needs money soon may do better to leave it in the 401(k) than to roll it to an IRA first.",
+      "followups": [
+        "Does the age-55 exception apply to a SIMPLE IRA?",
+        "What if Robin had retired at 53?",
+        "How could Robin avoid the 20% withholding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00910.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests an exception to the 10% additional tax that belongs to employer plans alone, and how a rollover can lose it.\n\nThe idea: the additional tax discourages withdrawals before 59½. But someone who retires in their mid-50s may need the money, so the law gives an exception for withdrawals from the plan of the employer they leave.\n\nThe rule: an employee who leaves a job in or after the year he or she turns 55 owes no additional tax on distributions from that employer's plan. IRAs have no such exception. A direct rollover moves the money to an IRA with nothing withheld or taxed, but from then on, IRA rules apply. A distribution the plan pays to the employee has 20% withheld, which is credited against the year's tax.\n\nApplied to Robin: she is 57 and left Bear Co. in 2026, after the year she turned 55. A $30,000 withdrawal from the Bear Co. plan bears no additional tax; the plan withholds $6,000, which counts toward her income tax. If she first rolls the balance to an IRA, the same $30,000 withdrawal is an early IRA distribution and bears $3,000 of additional tax. The $30,000 is ordinary income either way.\n\nSo leaving the money she will need before 59½ in the 401(k) is the better plan for Robin. The chapter covers this in [Rollovers and Mandatory Withholding](/tcp/personal-financial-planning#rollovers-and-mandatory-withholding).",
+      "followups": [
+        "What if the plan paid Robin her whole balance?",
+        "Does the age-55 exception cover a former employer's plan?",
+        "How is the 20% withholding treated on her return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00910.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check Robin's age.** She is 57, under 59½, so the 10% additional tax applies unless an exception covers the withdrawal.\n2. **IRA approach.** The direct rollover is tax-free, with nothing withheld. The later IRA withdrawal has no exception for leaving a job at 55: 10% × $30,000 = $3,000.\n3. **401(k) approach.** Robin left Bear Co. in or after the year she turned 55, so withdrawals from its plan are exempt: $0. The plan withholds 20% × $30,000 = $6,000, but that is a credit against her income tax, not an additional tax.\n4. **Income tax.** The $30,000 is ordinary income under both approaches.\n\nThe answer is $3,000; $0. On the exam, ask which account the money leaves: the age-55 exception follows the employer plan, never the IRA.",
+      "followups": [
+        "What if Robin had been 54 when she retired?",
+        "What if Robin withdrew the $30,000 at age 60?",
+        "Is a direct rollover included in income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00910.mcq-explain-choices": 1,
+    "MCQ-TCP-00910.mcq-concept": 1,
+    "MCQ-TCP-00910.mcq-steps": 1
+  }
+}

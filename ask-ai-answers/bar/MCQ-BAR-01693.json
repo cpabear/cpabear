@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01693",
+  "hash": "a1292e32ab43",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01693.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $640,000. Other nonoperating revenues and expenses come after the subtotal operating income (loss) and noncapital subsidies, and they include investment income, financing expenses, capital contributions, and transfers restricted for capital.\n\n**$440,000.** This also subtracts the $200,000 payment in lieu of taxes. That is a transfer out, and under GASB 103 a transfer not restricted for capital is a noncapital subsidy, reported above the subtotal operating income (loss) and noncapital subsidies, not in this section.\n\n**$640,000.** This is the answer: investment income of $120,000, system development fees of $700,000, and the $300,000 transfer restricted for water mains, less $480,000 of interest expense.\n\n**$790,000.** This also counts the $150,000 of connection fees. Fees that only recover the cost of hooking up a new customer are a charge for the utility's services, so they are operating revenue. Only fees that also help pay for system capacity, like the system development fees, are capital contributions.\n\n**$1,120,000.** This leaves out the interest expense, as if it were operating because the bonds paid for the treatment plant. Interest is a financing expense, one of GASB 103's nonoperating categories, whatever the bonds financed.\n\n| Item | Classification |\n|---|---|\n| Connection fees | Operating revenue |\n| System development fees | Other nonoperating (capital contribution) |\n| Investment income | Other nonoperating |\n| Interest expense | Other nonoperating |\n| Capital transfer in | Other nonoperating |\n| Payment in lieu of taxes | Noncapital subsidy |",
+      "followups": [
+        "Where would a gain on selling a truck go?",
+        "How do system development fees appear in the cash flow statement?",
+        "What if the transfer in were for operating costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01693.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the GASB 103 operating statement sorts items below operating income, as in the chapter's water utility example.\n\nThe idea: GASB 103 separates the fund's day-to-day business from its financing, investing, and capital funding. Operating revenues and expenses come first, then noncapital subsidies, then everything else that is nonoperating.\n\nThe rule: other nonoperating revenues and expenses include investment income and expenses, financing items such as interest expense, gains and losses on disposals of capital assets, capital contributions (capital grants, developer contributions, and fees that help pay for system capacity), and transfers restricted for capital assets. Transfers not restricted for capital are noncapital subsidies instead, reported above the subtotal operating income (loss) and noncapital subsidies. Two classifications deserve a second look: interest on revenue bonds is nonoperating even when the bonds paid for the core plant, and connection fees that only recover hookup costs are operating revenue, while system development or capital recovery fees are capital contributions.\n\nApplied to Bear City's water utility: investment income ($120,000), system development fees ($700,000), the capital transfer ($300,000), and interest expense (-$480,000) are other nonoperating items, totaling $640,000. The connection fees are operating revenue, and the payment in lieu of taxes is a noncapital subsidy.\n\nThe chapter's full statement for its water utility is in [Example](/bar/governmental-financial-statements/proprietary-funds-financial-statements#example).",
+      "followups": [
+        "What follows the other nonoperating items in the statement?",
+        "Why is interest on plant bonds not an operating expense?",
+        "How would the utility report water mains donated by a developer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01693.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item.** Connection fees only recover hookup costs, so they are operating revenue. The payment in lieu of taxes is a transfer not for capital, so it is a noncapital subsidy. Investment income, the system development fees (capital contributions), the transfer for water mains, and interest expense are other nonoperating items.\n2. **Add the nonoperating revenues.** $120,000 + $700,000 + $300,000 = $1,120,000.\n3. **Subtract the nonoperating expense.** $1,120,000 - $480,000 = $640,000.\n\nThe answer is $640,000. On the exam, classify every line before adding anything, and remember that transfers split by purpose: capital transfers here, other transfers as noncapital subsidies.",
+      "followups": [
+        "What would operating income and noncapital subsidies include here?",
+        "Where does a gain on selling equipment go?",
+        "What if the connection fees also helped pay for capacity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01693.mcq-explain-choices": 1,
+    "MCQ-BAR-01693.mcq-concept": 1,
+    "MCQ-BAR-01693.mcq-steps": 1
+  }
+}

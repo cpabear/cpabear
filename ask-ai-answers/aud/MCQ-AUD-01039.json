@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01039",
+  "hash": "5a14d4f5060b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01039.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to perform additional procedures to see whether misstatements remain. When management examines an area at the auditor's request and corrects the misstatements it finds, the auditor has not yet tested the result, so it performs additional audit procedures to determine whether misstatements remain.\n\n**Accept the corrections, since management examined the whole population.** Management's examination is the entity's own work, not audit evidence that the pricing is now right. Repricing everything finds and fixes errors, but it does not show that none are left.\n\n**Carry the $210,000 projection to the summary as an uncorrected misstatement.** The projection was the auditor's estimate of the errors in the inventory before Grizzly repriced it. Grizzly has since corrected $190,000, so the projection no longer describes what is left in the population.\n\n**Perform additional procedures to see whether misstatements remain.** This is the answer. The auditor might, for example, test a sample of the repriced items. Any misstatement still found is accumulated with the others and evaluated at the end of the audit.\n\n**Accumulate the $20,000 difference as a projected misstatement.** $210,000 - $190,000 = $20,000 is the gap between an estimate and management's corrections, not a measured misstatement. What remains in the repriced inventory is unknown until the auditor tests it.\n\nThe $500,000 materiality is not needed to answer. The question is what to do next, not whether what remains is material; that evaluation comes at the end of the audit.",
+      "followups": [
+        "Why would the auditor ask management to reprice everything?",
+        "How would the auditor test the repriced inventory?",
+        "What if management declined to record the corrections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01039.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens after management examines an area at the auditor's request.\n\nWhen the misstatements found suggest a wider problem, such as sample errors that project to a large amount, the auditor may ask management to examine the whole class of transactions, account balance, or disclosure, find the cause, determine the actual misstatement, and correct it. That is a sensible response: management knows its records and can fix them faster than the auditor can test them.\n\nBut management's examination is not audit evidence. The auditor has not tested the repriced balance, so it cannot assume the work was complete or accurate. The rule is that when management has examined an area at the auditor's request and corrected the misstatements it found, the auditor **performs additional audit procedures to determine whether misstatements remain**.\n\nGrizzly's case fits exactly:\n\n- The sample projected a $210,000 overstatement, a sign of a wider pricing problem.\n- Grizzly repriced the entire inventory and recorded $190,000 of corrections.\n- The $210,000 projection is now out of date, and the $20,000 gap is not a measured misstatement either.\n\nSo the auditor tests the repriced inventory, perhaps with a new sample, and accumulates anything it still finds. Those misstatements are then evaluated against the $500,000 materiality with the rest. The chapter's Polar example works the same way: after Polar's staff corrects $125,000 of invoice errors, the auditor tests the repriced invoices rather than stopping at management's total. See [When Management Examines an Area or Declines to Correct](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#when-management-examines-an-area-or-declines-to-correct).",
+      "followups": [
+        "What should the auditor do if management declines corrections?",
+        "Why does a projection suggest a wider problem than the sample shows?",
+        "Are management's $190,000 of corrections still recorded by the auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01039.mcq-explain-choices": 1,
+    "MCQ-AUD-01039.mcq-concept": 1,
+    "MCQ-AUD-01039.mcq-remember": 1
+  }
+}

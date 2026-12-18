@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00956",
+  "hash": "fa152b1c3ea5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00956.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $73,500. On a consolidated return, one member's loss offsets the other members' income in the same year, and dividends between members are simply excluded.\n\n**$73,500.** This is the answer. CTI is $500,000 - $50,000 + $100,000 - $200,000 = $350,000, and 21% × $350,000 = $73,500. The intercompany dividend drops out, and Kodiak Realty's whole loss offsets Bear Co.'s and Cub Supply's income.\n\n**$81,900.** This deducts only 80% of Kodiak Realty's loss: ($450,000 + $100,000 - $160,000) × 21%. The 80% limit applies to NOL carryforwards deducted in a later year. A member's loss in the current year is part of the group's own computation and offsets the other members' income in full.\n\n**$84,000.** This keeps the $50,000 dividend from Cub Supply in CTI: ($500,000 + $100,000 - $200,000) × 21%. Dividends between members are excluded in the intercompany adjustments, so they are never taxed inside the group.\n\n**$115,500.** This is the result of filing separately: Bear Co. and Cub Supply pay tax on $450,000 + $100,000 = $550,000 (Bear Co. would deduct the dividend from Cub Supply with a 100% DRD), and Kodiak Realty carries its $200,000 loss forward. On a consolidated return the loss is used now, not when Kodiak Realty becomes profitable.\n\nThe difference between $115,500 and $73,500 is $42,000, which is 21% of Kodiak Realty's loss: the value of using the loss now rather than waiting for 2029.",
+      "followups": [
+        "What disadvantages come with the consolidated return election?",
+        "What if Kodiak Realty's loss exceeded the others' income?",
+        "Would an intercompany land sale at a loss help here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00956.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the main reasons a qualifying group elects to file a consolidated return.\n\nThe idea: separate returns treat each corporation on its own. A loss in one corporation does nothing for a profitable sister until the loss corporation earns income of its own. A consolidated return treats the group as one taxpayer, so the group pays tax on its net result each year.\n\nThe rule: on a consolidated return, one member's operating loss reduces another member's income in the same year, and one member's capital loss offsets the others' capital gains. Intercompany dividends are simply excluded; filing separately, most would get a 100% DRD anyway, so the exclusion matters less than the loss offset. The costs include a binding election, deferral of intercompany losses as well as gains, a common tax year, and several liability for the whole group's tax.\n\nApplied here: separately, Bear Co. and Cub Supply would be taxed on $550,000, and Kodiak Realty's $200,000 loss would wait for its own income, expected from 2029. Consolidated, the dividend is excluded and the loss is used at once: CTI is $350,000 and the tax is $73,500, which is $42,000 less than the $115,500 that separate returns would cost for 2026.\n\nSee [Advantages and Disadvantages](/tcp/entity-tax-compliance/consolidated-returns#advantages-and-disadvantages).",
+      "followups": [
+        "Why is deferring intercompany losses a disadvantage?",
+        "Can the group return to separate returns once Kodiak profits?",
+        "How do limits measured on group income help a member?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00956.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with each member's separate income.** Bear Co. $500,000, Cub Supply $100,000, Kodiak Realty ($200,000).\n2. **Exclude the intercompany dividend.** Bear Co.'s $50,000 dividend from Cub Supply drops out: $500,000 - $50,000 = $450,000.\n3. **Combine the members.** $450,000 + $100,000 - $200,000 = $350,000 of CTI. Kodiak Realty's current loss offsets the others in full; the 80% limit does not apply to a current-year loss.\n4. **Check for consolidated items.** There are none, and no carryovers.\n5. **Apply the 21% rate.** 21% × $350,000 = $73,500.\n\nThe answer is $73,500. On the exam, clear out intercompany items first, then net the members' results before you apply the rate.",
+      "followups": [
+        "What would each corporation pay filing separately?",
+        "What if Bear Co. sold land to Kodiak at a loss?",
+        "How would the group's charitable floor change here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00956.mcq-explain-choices": 1,
+    "MCQ-TCP-00956.mcq-concept": 1,
+    "MCQ-TCP-00956.mcq-steps": 1
+  }
+}

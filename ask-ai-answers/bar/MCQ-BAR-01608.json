@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01608",
+  "hash": "9b7e3a1899e3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01608.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A lease with usage-based rent that would produce a selling loss.\" A lease that meets a sales-type criterion is classified as operating in one case: it has variable payments that do not depend on an index or rate, and treating it as sales-type or direct financing would produce a selling loss at commencement.\n\n**Collection not probable.** Collectibility is not one of the five sales-type criteria, so the lease stays sales-type. The doubt changes the accounting, not the classification: Grizzly keeps the machine on its books and records the payments it receives as a deposit liability until collection becomes probable or the contract ends.\n\n**The lessee classifies it as operating.** Each party classifies the lease on its own analysis. Their answers can differ when they use different discount rates (a lessee often uses its incremental borrowing rate) or different estimates. For Grizzly, the term equals the remaining economic life, so the lease is sales-type whatever the lessee concludes.\n\n**Usage-based rent that would produce a selling loss.** This is the answer. Payments that depend on use are not lease payments, so they are left out of the lease receivable. That can push revenue below cost of goods sold and show a selling loss at commencement. In that case the lessor classifies the lease as operating, keeps the machine, and recognizes the usage charges as income when the use occurs.\n\n**Rent tied to an index that would produce a selling loss.** Variable payments that depend on an index or rate, such as the consumer price index, are lease payments, measured at the index at commencement. The exception covers only payments that do not depend on an index or rate, so this lease stays sales-type and Grizzly recognizes the loss.",
+      "followups": [
+        "How would Grizzly account for the usage charges each year?",
+        "How is a selling loss measured in a sales-type lease?",
+        "Why can a lessee's classification differ from the lessor's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01608.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the third step of lessor classification and its one exception.\n\nThe idea: a lessor's classification normally follows from the five sales-type criteria and the direct financing test. But when part of the rent depends on how much the lessee uses the asset or sells, treating the lease as a sale leaves that rent out of the receivable and can show a loss on the first day, even though the lessor expects the variable rent to come in later. In that case the lessor treats the lease as operating instead.\n\nThe rule: a lease that is neither sales-type nor direct financing is an operating lease. In addition, if a lease has variable payments that do not depend on an index or rate, and classifying it as sales-type or direct financing would produce a selling loss at commencement, the lessor classifies it as an operating lease.\n\nApplied here: all four leases meet the lease-term criterion. Only the lease with usage-based rent and a selling loss fits the exception, so it alone is operating. Rent tied to an index is a lease payment, so that lease stays sales-type with its loss recognized. Doubtful collection leads to a deposit liability in a sales-type lease, not to a new classification. And the lessee's conclusion has no bearing on Grizzly's, since each party applies the criteria with its own rate and estimates.\n\nSee [Step 3: Otherwise, Operating](/bar/technical-accounting-combinations-and-reporting/leases#step-3-otherwise-operating).",
+      "followups": [
+        "How does a lessor recognize variable rent in an operating lease?",
+        "What happens when collection is not probable in a sales-type lease?",
+        "Does a direct financing lease recognize a selling loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01608.mcq-explain-choices": 1,
+    "MCQ-BAR-01608.mcq-concept": 1
+  }
+}

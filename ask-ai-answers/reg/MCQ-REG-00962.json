@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00962",
+  "hash": "bcbb4c3b0af8",
+  "answers": [
+    {
+      "id": "MCQ-REG-00962.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the evidence is admissible to show a condition precedent. The parol evidence rule protects the terms of a final writing, but it does not stop a party from proving that the contract was not to take effect until a condition occurred.\n\n**Barred, because it adds a term to a complete and final writing.** This states the general rule correctly but misses the exception. The writing was integrated, so an earlier oral agreement that added a term would normally be barred. Evidence of a condition precedent is different: it shows that the contract never took effect, rather than adding to or changing its terms.\n\n**Barred, because a contract for land must be in writing.** This mixes up two rules. The Statute of Frauds asks whether a contract needs a signed writing, and this contract has one. The parol evidence rule decides what evidence may be used alongside a writing. Neither rule bars proof of the condition here.\n\n**Admissible only if Kodiak also proves fraud.** Fraud, duress, and mistake are one group of exceptions, but they are not the only ones. Each exception stands on its own, so Kodiak does not need to show fraud to prove a condition precedent.\n\n**Admissible to show a condition precedent.** This is the answer. The parties agreed, just before signing, that the contract would not take effect unless Kodiak's bank approved the $600,000 loan by May 1. The court may hear that evidence. If it believes it, the condition failed when the bank refused on April 28, Kodiak's duty to close never arose, and Polar's suit fails.\n\nThe exceptions to remember are fraud, duress, or mistake; an ambiguous term; a condition precedent; a writing not meant to be complete; and any agreement made after the writing.",
+      "followups": [
+        "Can Polar prove a modification made after signing?",
+        "What is an integrated contract?",
+        "Is evidence about an ambiguous term barred?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00962.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the parol evidence rule and one of its exceptions.\n\nThe idea: when parties sign a writing they intend as their whole deal, neither should be able to rewrite it later by claiming they agreed to something else before signing. But the rule protects only a contract that actually took effect.\n\nThe rule: when the parties sign a writing intended as their **final and complete agreement**, the **parol evidence rule** bars evidence of earlier or contemporaneous agreements, oral or written, that contradict or add to it. Evidence is still admissible to show fraud, duress, or mistake in forming the contract; the meaning of an ambiguous term; a **condition precedent** that had to occur before the contract took effect; or that the writing was not intended as the complete agreement. The rule does not reach agreements made after the writing.\n\nApplied here: Polar and Kodiak's writing says it is complete and final, so most evidence of their earlier oral talks would be barred. But Kodiak's evidence is that the parties agreed the contract would not take effect unless Kodiak's bank approved the loan by May 1. That is a condition precedent, so the court may hear the evidence. Because the bank refused, Kodiak's duty to buy the warehouse never arose.\n\nSee [The Parol Evidence Rule](/reg/business-law/contracts#the-parol-evidence-rule) for the full list of exceptions, and [Conditions and the Standard of Performance](/reg/business-law/contracts#conditions-and-the-standard-of-performance) for conditions precedent.",
+      "followups": [
+        "How is a condition subsequent different from a condition precedent?",
+        "Does the parol evidence rule apply to later modifications?",
+        "Can Kodiak offer evidence of fraud despite the integration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00962.mcq-explain-choices": 1,
+    "MCQ-REG-00962.mcq-concept": 1
+  }
+}

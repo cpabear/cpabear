@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00796",
+  "hash": "07a9aff3daff",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00796.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,830,000. An enterprise fund uses the economic resources focus and the accrual basis, so it recognizes revenue when it delivers the power, not when it bills or collects.\n\n**$2,700,000.** This is the cash customers paid during Year 1. Collections reduce accounts receivable; they do not measure revenue. On the accrual basis, the utility recognizes revenue as it delivers power, whenever customers pay.\n\n**$2,800,000.** This is the bills sent in Year 1. Because the utility bills a month after it delivers, those bills include $220,000 for power delivered in December of the prior year and leave out the $250,000 delivered in December, Year 1, which is billed in January, Year 2.\n\n**$2,830,000.** This is the answer: the Year 1 bills, less the $220,000 for the prior year's deliveries, plus the $250,000 of December, Year 1, deliveries not yet billed: $2,800,000 - $220,000 + $250,000 = $2,830,000.\n\n**$3,050,000.** This adds the unbilled December, Year 1, deliveries but keeps the $220,000 billed for the prior year's deliveries: $2,800,000 + $250,000. That $220,000 was revenue of the prior year, when the power was delivered, so counting it again in Year 1 double counts it.",
+      "followups": [
+        "What entry records the unbilled December deliveries?",
+        "Where does the $220,000 appear in the prior year?",
+        "Would a governmental fund report this revenue differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00796.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests revenue recognition in a proprietary fund. An enterprise fund such as Bear City Electric operates like a business, so it uses the **economic resources** focus and the **accrual** basis. Revenue from an exchange, power sold for a price, is recognized when it is earned, which here means when the power is delivered. Billing and collection only move the amount between receivables and cash.\n\nBilling a month in arrears creates a lag at both ends of the year:\n\n| Deliveries | When billed | Revenue of |\n|---|---|---|\n| December of the prior year, $220,000 | January, Year 1 | The prior year |\n| January to November, Year 1 | Year 1 | Year 1 |\n| December, Year 1, $250,000 | January, Year 2 | Year 1 |\n\nSo Year 1 revenue is the Year 1 bills, minus the prior year's December deliveries, plus Year 1's December deliveries: $2,800,000 - $220,000 + $250,000 = $2,830,000.\n\nAt year-end, the utility accrues the power delivered but not yet billed:\n\n```journal\nDec 31, Year 1\nDr. Accounts receivable (unbilled)[a] 250,000\nCr. Charges for services[r] 250,000\n```\n\nThe prior year made the same kind of entry for its $220,000, which is why that amount is not Year 1 revenue. The $2,700,000 of collections plays no part in revenue. See [Accrual Accounting in Proprietary and Fiduciary Funds](/far/specialized-reporting/governmental-accounting#accrual-accounting-in-proprietary-and-fiduciary-funds).",
+      "followups": [
+        "Where does an enterprise fund appear government-wide?",
+        "Do internal service funds recognize revenue the same way?",
+        "Where are charges for services reported in the operating statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00796.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the basis.** An enterprise fund uses the accrual basis, so revenue is the power delivered in Year 1, whenever it is billed or paid.\n2. **Start with the bills sent in Year 1.** $2,800,000.\n3. **Remove the prior year's deliveries.** $220,000 of the Year 1 bills is for power delivered in December of the prior year, which was revenue of that year: $2,800,000 - $220,000 = $2,580,000.\n4. **Add Year 1's unbilled deliveries.** Power delivered in December, Year 1, will be billed in January, Year 2, for $250,000: $2,580,000 + $250,000 = $2,830,000.\n5. **Ignore the collections.** The $2,700,000 customers paid affects cash and receivables, not revenue.\n\nThe answer is $2,830,000.\n\nOn the exam, when a business bills in arrears, adjust both ends of the year: take out the opening month's deliveries billed this year, and add the closing month's deliveries billed next year.",
+      "followups": [
+        "What if the utility billed in advance instead?",
+        "Would the government-wide statements report the same revenue?",
+        "What if the prior December's deliveries were $250,000 too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00796.mcq-explain-choices": 1,
+    "MCQ-FAR-00796.mcq-concept": 1,
+    "MCQ-FAR-00796.mcq-steps": 1
+  }
+}

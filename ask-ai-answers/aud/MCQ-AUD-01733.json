@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01733",
+  "hash": "698072c07068",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01733.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000. Of the three items that explain the $8,600 difference, only the duplicate billing is an error in Bear's records; the other two are timing differences.\n\n**$0.** This treats all three items as timing. The check and the shipment are timing differences, but billing the same $1,000 November shipment twice means Bear recorded a receivable that never existed.\n\n**$1,000.** This is the answer. Bear's correct balance is $40,000 - $1,000 = $39,000, so the receivable is overstated by $1,000, and sales by the same amount.\n\n**$3,600.** This adds the $2,600 shipment to the duplicate billing: $2,600 + $1,000 = $3,600. Bear shipped the goods on December 31 FOB shipping point, so title passed to Polar at shipment, and Bear properly recorded the sale and the receivable in Year 1. Polar recorded its purchase only when the goods arrived on January 5, which is a timing difference on Polar's side.\n\n**$8,600.** This treats the whole difference, $40,000 - $31,400, as a misstatement. A reply that differs is an exception to investigate, not proof that Bear is wrong.\n\n| Item | Amount | Type | Bear's balance |\n|---|---:|---|---|\n| Check mailed December 30, deposited January 3 | $5,000 | Timing | Correct |\n| Goods shipped December 31, FOB shipping point | 2,600 | Timing | Correct |\n| November shipment billed twice | 1,000 | Error | Overstated |\n\nThe $5,000 check is timing because Bear records cash when it receives it, and it received the check on January 3.",
+      "followups": [
+        "What if the goods were shipped FOB destination instead?",
+        "How could an exception point to lapping?",
+        "What documents show that a check was in transit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01733.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates an exception on a confirmation reply.\n\nThe idea: when a customer's balance differs from the client's, the difference is not automatically an error. Often each side simply recorded the same event on a different day. The auditor's job is to sort the differences into timing differences, which leave the client's balance correct, and errors in the client's records, which are misstatements.\n\nThe rule: AU-C 505 requires the auditor to investigate every exception to determine whether it indicates a misstatement. The auditor uses the client's own documents to tell them apart: cash receipts and deposits after year-end, shipping records, and receiving reports for returned goods. A payment in transit at year-end is timing, because the seller records cash when it receives it. Goods shipped FOB shipping point belong to the buyer from shipment, so a sale recorded on the shipping date is correct even if the buyer records it later. A real error, such as a duplicate invoice or a missed credit, misstates the balance, and the auditor also considers whether it reveals a control deficiency.\n\nApplied to Polar: the $5,000 check was deposited January 3, so it was in transit. The $2,600 shipment was properly Bear's Year 1 sale under FOB shipping point. The $1,000 shipment billed twice is an error, so Bear's receivable is overstated by $1,000.\n\nSee [Reading Sun Bear's Reply](/aud/completing-the-audit-and-reporting/sample-audit-letters#reading-sun-bears-reply).",
+      "followups": [
+        "How would an uncredited sales return change the answer?",
+        "Is Bear's sales account misstated too?",
+        "When does an exception suggest fraud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01733.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total difference.** Bear's balance minus Polar's: $40,000 - $31,400 = $8,600.\n2. **Check that the items explain it.** $5,000 + $2,600 + $1,000 = $8,600, so nothing is left unexplained.\n3. **Classify the check.** Polar mailed it December 30, and Bear deposited it January 3. Bear had not received the cash at year-end, so its balance was right. Timing difference.\n4. **Classify the shipment.** Bear shipped on December 31, FOB shipping point, so title passed to Polar at shipment and Bear's sale and receivable were proper. Polar's January 5 recording is timing on its side.\n5. **Classify the duplicate invoice.** Bear billed one $1,000 shipment twice, so one of the invoices is not owed. Error.\n6. **Compute the misstatement.** Only the error counts: the overstatement is $1,000, and the correct balance is $40,000 - $1,000 = $39,000.\n\nBear's receivable is overstated by $1,000. On the exam, reconcile the difference item by item and ask of each one whose records are wrong.",
+      "followups": [
+        "What if Bear had deposited the check on December 31?",
+        "How would the auditor verify the check was in transit?",
+        "Would the duplicate billing also overstate sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01733.mcq-explain-choices": 1,
+    "MCQ-AUD-01733.mcq-concept": 1,
+    "MCQ-AUD-01733.mcq-steps": 1
+  }
+}

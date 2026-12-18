@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00773",
+  "hash": "824350b0ce80",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00773.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"On its own line, as contributions of nonfinancial assets.\" The truck is a contribution, recognized at its fair value, and the statement of activities presents gifts of nonfinancial assets apart from gifts of cash and other financial assets.\n\n**Combined with the cash gifts in one contributions line.** This hides the in-kind support inside the cash gifts. Contributions of nonfinancial assets are presented apart from contributions of cash and other financial assets, so readers can see how much support came in kind.\n\n**As a gain, outside contributions, because nothing was paid.** A gift of an asset is a contribution, recognized at fair value. That nothing was paid is exactly what makes it a contribution: the dealer gave the truck without receiving anything in return.\n\n**Only in the notes, because no cash changed hands.** A contributed nonfinancial asset is recognized at its fair value on the date of the gift. A noncash gift is revenue, not just a disclosure.\n\n**On its own line, as contributions of nonfinancial assets.** This is the answer. Grizzly recognizes the truck at its $35,000 fair value, as a contribution without donor restrictions because the dealer placed no restriction on it, and presents it on a separate line from the $400,000 of cash gifts.\n\n```journal\nDr. Vehicles[a] 35,000\nCr. Contributions of nonfinancial assets[r] 35,000\n```",
+      "followups": [
+        "Why is the truck without donor restrictions?",
+        "What if the dealer required the truck be used five years?",
+        "How was Grizzly's donated land presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00773.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a gift of something other than cash is recognized and presented.\n\nIn plain English, a donated truck is support just as much as a check is, so it is revenue. But readers want to know how much support came as cash they can spend and how much came as goods, so the two are shown apart.\n\nThe rules for a contributed nonfinancial asset:\n\n- **Recognition.** It is recognized at its fair value on the date of the gift.\n- **Class.** It is without donor restrictions unless the donor restricts it. For a long-lived asset, that means unless the donor says how long it must be used.\n- **Presentation.** The statement of activities reports it on its own line, contributions of nonfinancial assets, apart from contributions of cash and other financial assets.\n\nFor Grizzly in Year 1:\n\n| Line in the statement of activities | Amount |\n|---|---:|\n| Contributions (cash) | $400,000 |\n| Contributions of nonfinancial assets (truck) | 35,000 |\n\nBoth are without donor restrictions. The chapter's donated land follows the same three rules: $180,000 at appraised fair value, without donor restrictions, on its own line. See [Contributed Land](/far/specialized-reporting/nfp-statement-of-financial-position#3-contributed-land).",
+      "followups": [
+        "How is fair value found for a donated asset?",
+        "Where does the truck appear on the statement of financial position?",
+        "Would the truck count in the liquidity note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00773.mcq-explain-choices": 1,
+    "MCQ-FAR-00773.mcq-concept": 1,
+    "MCQ-FAR-00773.mcq-remember": 1
+  }
+}

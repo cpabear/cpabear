@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00511",
+  "hash": "b79f4b43a427",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00511.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is effect. The sentence states the risk that results from the condition: because access stayed open, former employees could read or export customer data.\n\n**Cause.** The cause explains why the problem happened. In this finding, that is the earlier statement that HR does not notify IT when employees leave. The quoted sentence does not say why access stayed open; it says what could follow from it.\n\n**Condition.** The condition is what the CPA found: 4 of 25 sampled former employees kept access to the customer database for more than 30 days. The quoted sentence describes something that could happen, not something the CPA observed.\n\n**Criteria.** The criteria are what should have happened: Bear's policy requires access to be removed within one business day. The quoted sentence states no requirement.\n\n**Effect.** This is the answer. The effect answers \"What is the risk?\" Open access for former employees could let them read or export customer data, increasing the risk of data theft.\n\nEach earlier sentence of the draft has already supplied one element: the condition (4 of 25), the criteria (one business day), and the cause (no notice from HR to IT). The finding would go on to a recommendation, such as an automated workflow that sends each departure from HR to IT, and a risk rating.",
+      "followups": [
+        "What risk rating might this finding carry?",
+        "How would the recommendation address HR's missing notices?",
+        "Should the CPA test departures after the fix is made?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00511.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the structure of a finding in a security assessment report.\n\nThe idea: a finding is more useful when it is built the same way every time, so a reader can see what was wrong, by what standard, why, and why it matters. The chapter uses the five-part structure familiar from internal audit.\n\nEach element answers one question. Here is Bear Co.'s finding, sorted into them:\n\n| Element | Question | Bear's finding |\n|---|---|---|\n| Condition | What did we find? | 4 of 25 sampled former employees kept access for more than 30 days |\n| Criteria | What should have happened? | Policy requires access to be removed within one business day |\n| Cause | Why did it happen? | HR does not notify IT when employees leave |\n| Effect | What is the risk? | Former employees could read or export customer data, increasing the risk of data theft |\n| Recommendation | What should be done? | Not yet written; for example, an automated workflow that sends each departure from HR to IT |\n\nThe quoted sentence looks forward to harm that could follow from the condition. That is the effect. It is the element that tells management why the finding deserves attention, and together with the likelihood of that harm it supports the finding's risk rating.\n\nSo the sentence states the effect. See [Security Assessment Reports](/isc/security/security-testing#security-assessment-reports).",
+      "followups": [
+        "What sections does a security assessment report contain?",
+        "How should the recommendation relate to the cause?",
+        "How do likelihood and impact combine into a rating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00511.mcq-explain-choices": 1,
+    "MCQ-ISC-00511.mcq-concept": 1,
+    "MCQ-ISC-00511.mcq-remember": 1
+  }
+}

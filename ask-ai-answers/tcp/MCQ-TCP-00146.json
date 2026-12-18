@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00146",
+  "hash": "032f0b5a0277",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00146.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $28,000. The at-risk limit comes before the excess business loss limit, so only the $540,000 that clears §465 reaches §461(l), and it exceeds the $512,000 joint threshold by $28,000.\n\n**$28,000.** This is the answer. At risk: $540,000 allowed, and $600,000 - $540,000 = $60,000 suspended. Excess business loss: $540,000 - $0 of business income - $512,000 = $28,000, which becomes part of the couple's NOL carried to 2027.\n\n**$60,000.** This is the part of the loss suspended under the at-risk rules. That amount stays in the activity until Kendall's amount at risk increases, and it never reaches the excess business loss limit, which applies only to losses the earlier hurdles allowed.\n\n**$88,000.** This applies §461(l) to the whole loss: $600,000 - $512,000 = $88,000. The at-risk limit comes first and suspends $60,000 before the excess business loss limit applies.\n\n**$284,000.** This uses the $256,000 threshold for other filers: $540,000 - $256,000 = $284,000. A married couple filing jointly uses $512,000.\n\nAri's $700,000 of wages does not reduce the excess, because wages are not business income. In 2026, $512,000 of the loss offsets the wages.",
+      "followups": [
+        "What happens to the $60,000 suspended under §465?",
+        "What if Kendall's amount at risk were $500,000?",
+        "How is the $28,000 used in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00146.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the loss limits, and how an earlier hurdle changes what the last one sees.\n\nIn plain English, each hurdle passes only part of a loss to the next. The excess business loss limit comes last, so it works on what is left after the basis, at-risk, and passive rules have taken their cut. A loss stopped earlier is not counted again.\n\nThe rules:\n\n- At-risk (§465): the loss allowed is limited to the amount at risk at year end. The excess is carried forward in the same activity until the amount at risk increases.\n- Excess business loss (§461(l)): allowed business losses may exceed business income by no more than the threshold, $512,000 for joint filers in 2026. Wages are not business income. The excess becomes part of the NOL.\n\n| Kendall's loss | Amount |\n|---|---:|\n| Loss for 2026 | $600,000 |\n| Suspended under §465 | (60,000) |\n| Allowed by the at-risk limit | $540,000 |\n| Joint threshold | (512,000) |\n| Excess business loss | $28,000 |\n\nKendall materially participates, so the passive rules do not stop the $540,000. The excess business loss is $28,000, carried to 2027 as part of the NOL, and $512,000 offsets Ari's wages in 2026. See [The Order of the Limits](/tcp/passive-activity-and-at-risk-loss-limitations/#the-order-of-the-limits).",
+      "followups": [
+        "Where does the basis limit fit in this order?",
+        "What if Kendall did not materially participate?",
+        "Does the 2027 NOL deduction face the 80% limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00146.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the at-risk limit.** Amount at risk: $540,000. Allowed: $540,000. Suspended in the activity: $600,000 - $540,000 = $60,000.\n2. **Check the passive rules.** Kendall materially participates, so the $540,000 is nonpassive and passes through.\n3. **Total the business income.** None: Ari's wages are not business income.\n4. **Apply the excess business loss limit.** $540,000 - $0 - $512,000 = $28,000.\n5. **Split the allowed loss.** $512,000 offsets the wages in 2026; $28,000 joins the NOL carried to 2027.\n\nAnswer: $28,000.\n\nOn the exam, a stem that gives an amount at risk next to an excess business loss threshold is testing the order. Cut the loss at the earlier hurdle first.",
+      "followups": [
+        "How much of the $600,000 is deducted in 2026?",
+        "What if Ari also had $50,000 of business income?",
+        "Can the $60,000 ever become part of an NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00146.mcq-explain-choices": 1,
+    "MCQ-TCP-00146.mcq-concept": 1,
+    "MCQ-TCP-00146.mcq-steps": 1
+  }
+}

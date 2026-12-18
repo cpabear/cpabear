@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00055",
+  "hash": "9a912e1c35dd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00055.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,577. Waiting moves the $15,000 from a year where it would be taxed at 22% and 24% into a year where it is taxed mostly at 12%, and the saving is the difference between the two years' tax on it.\n\n**$1,577.** This is the answer. In 2026 the distribution would raise taxable income from $205,000 to $220,000: $6,400 fills the rest of the 22% bracket ($1,408), and $8,600 lands above $211,400 at 24% ($2,064), a total of $3,472. In 2027 it raises taxable income from $90,000 to $105,000: $14,050 fills the 12% bracket ($1,686), and $950 lands above $104,050 at 22% ($209), a total of $1,895. Waiting saves $3,472 - $1,895 = $1,577.\n\n**$1,672.** This prices all of the 2027 distribution at 12%: $15,000 × 12% = $1,800, and $3,472 - $1,800 = $1,672. But $90,000 + $15,000 = $105,000 passes the top of the 12% bracket, so the last $950 is taxed at 22%.\n\n**$1,800.** This prices the whole distribution at 24% in 2026 and 12% in 2027: $15,000 × (24% - 12%) = $1,800. Neither year is that simple. Only the $8,600 above $211,400 reaches 24% in 2026, and $950 reaches 22% in 2027.\n\n**$3,472.** This is the 2026 tax that waiting avoids, but the distribution does not escape tax. Taken in January, it is taxed in 2027, so the saving is the 2026 cost less the 2027 cost.\n\nRobin's age matters only to rule out the 10% additional tax: at 62, Robin is past 59½, so neither year adds it. An IRA distribution is not investment income, and the couple has none, so the NIIT plays no part either.",
+      "followups": [
+        "What if Robin were only 57 at the distribution?",
+        "How do I find a year's effective marginal rate?",
+        "Would splitting the distribution across both years help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00055.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a timing move has to be priced in both years. Moving income from one year to the next does not make it tax-free; it changes the rate it is taxed at. The move is worth the tax it removes from one year minus the tax it adds to the other, so the projection has to cover both years.\n\nTo price either year, layer the extra income on top of that year's projected taxable income and tax each slice at the bracket it falls in. A distribution that straddles a bracket boundary is taxed at two rates.\n\n| | 2026 | 2027 |\n|---|---:|---:|\n| Taxable income without the distribution | $205,000 | $90,000 |\n| Room left in the lower bracket | $6,400 at 22% | $14,050 at 12% |\n| Spills into the next bracket | $8,600 at 24% | $950 at 22% |\n| Tax on the $15,000 | $3,472 | $1,895 |\n\nRobin's retirement cuts the couple's income by more than half, so 2027 is the cheaper year. Taking the distribution in January instead of December reduces the two-year total by $3,472 - $1,895 = $1,577. Robin is over 59½, so neither year adds the 10% additional tax. See [Building the Projection](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#building-the-projection).",
+      "followups": [
+        "Why project next year if the move is about this year?",
+        "When would taking the distribution in December be better?",
+        "What judgment items should a projection flag?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00055.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Price the distribution in 2026.** Taxable income would go from $205,000 to $220,000. The 22% bracket ends at $211,400, so $211,400 - $205,000 = $6,400 is taxed at 22%, $1,408, and the other $15,000 - $6,400 = $8,600 at 24%, $2,064. Total: $3,472.\n2. **Price it in 2027.** Taxable income would go from $90,000 to $105,000. The 12% bracket ends at $104,050, so $104,050 - $90,000 = $14,050 is taxed at 12%, $1,686, and the other $950 at 22%, $209. Total: $1,895.\n3. **Check for other costs.** Robin is 62, past 59½, so there is no 10% additional tax in either year, and an IRA distribution is not investment income for the NIIT.\n4. **Take the difference.** $3,472 - $1,895 = $1,577.\n\nAnswer: $1,577.\n\nOn the exam, a question that asks for the saving \"for the two years\" wants a difference. A figure that is one year's tax alone stops a step early.",
+      "followups": [
+        "What if their 2027 taxable income were $110,000?",
+        "Why does the distribution avoid the 10% additional tax?",
+        "How would a Roth conversion change this comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00055.mcq-explain-choices": 1,
+    "MCQ-TCP-00055.mcq-concept": 1,
+    "MCQ-TCP-00055.mcq-steps": 1
+  }
+}

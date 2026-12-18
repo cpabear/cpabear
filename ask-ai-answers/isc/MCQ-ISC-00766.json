@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00766",
+  "hash": "87a2e8f077f6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00766.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as a deviation in the password control and in change management. One unapproved act produced two failures: the password setting did not operate as designed for two months, and the change that lowered it skipped approval.\n\n**As neither, since the December test showed the setting working.** A single test shows only that the setting worked on the day it was tested. Because the change management controls did not operate effectively, the December test could not speak for the year, so the service auditor looked at the log, and the log shows the setting was not in place from March 1 to April 30.\n\n**As a design deficiency, since 8 characters is too weak a minimum.** The described control requires 14 characters, which is suitable for CC6.1. An 8-character minimum would be a weak design only if the control were designed that way. Here it was a departure from the design, which is a matter of operation.\n\n**As a deviation in change management only, not in the password control.** The unapproved change is a change management deviation, reported under CC8.1. But the password control itself was changed, and an automated control that is changed or turned off has not operated as designed for that time. Leaving it out would hide two months in which CC6.1's control was not working as described.\n\n**As a deviation in the password control and in change management.** This is the answer. The two months are a deviation in the password control under CC6.1, and the unapproved change that caused them is a separate deviation under the change management control and CC8.1. Both are reported in the results.",
+      "followups": [
+        "Would CC6.1 be met despite the two-month gap?",
+        "What if the log showed the setting never changed?",
+        "How would the results describe the two months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00766.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change to an automated control is classified when the general IT controls failed and direct evidence shows the change happened.\n\nThe idea: a test of one covers the whole period only when someone can vouch that the control could not have been changed without approval. Without that, the service auditor looks for direct evidence. If the evidence shows the control was in fact changed, that time is a failure of the control itself, and the unapproved change is a failure of change management. Two controls, two deviations.\n\nThe rule: an automated control can usually be tested once, but only if the general IT controls over it, change management (CC8.1) and logical access (CC6), operated effectively all period. When they did not, the service auditor obtains direct evidence about the rest of the period, such as the system's record of changes to the setting. An operating deviation includes an automated control that was turned off or changed. Deviations in the general controls are reported under those controls and their criteria.\n\nApplied to Polar:\n\n| Finding | Control affected | Criterion |\n|---|---|---|\n| Minimum lowered to 8 characters from March 1 to April 30 | Password setting | CC6.1 |\n| Lowered by an administrator without approval | Change management | CC8.1 |\nThe December test, with the setting back at 14, shows only that it was restored. The design, a 14-character minimum, is suitable, so nothing points to a design deficiency.\n\nSo the service auditor treats the two months as a deviation in the password control and the unapproved change as a deviation in change management. See [Testing Automated Controls](/isc/soc-engagements/evaluating-soc-2-controls#testing-automated-controls).",
+      "followups": [
+        "Why can't the December test cover the whole year?",
+        "Are the change management deviations reported under CC6.1?",
+        "What other evidence could show the setting stayed in place?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00766.mcq-explain-choices": 1,
+    "MCQ-ISC-00766.mcq-concept": 1,
+    "MCQ-ISC-00766.mcq-remember": 1
+  }
+}

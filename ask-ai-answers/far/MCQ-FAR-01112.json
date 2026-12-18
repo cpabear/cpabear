@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01112",
+  "hash": "3a731d9625a2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01112.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800. Under the net method, purchases are recorded at the net price, and only the discounts the company misses are reported, as purchase discounts lost, an expense of the period.\n\n**$0.** This is what the gross method would show, since under it a missed discount is simply part of the price paid and never appears in the accounts. Polar uses the net method, so the extra amount it paid on the two late invoices must be recognized as an expense.\n\n**$400.** This is the discount Polar took on the $20,000 invoice ($20,000 × 2%). Under the net method, a discount taken leaves no trace: the purchase was recorded at $19,600, and Polar paid $19,600.\n\n**$800.** This is the answer. Polar paid the $30,000 invoice late and lost $30,000 × 1% = $300, and it paid the $25,000 invoice late and lost $25,000 × 2% = $500. Together, $800.\n\n**$1,200.** This adds the $400 discount taken to the $800 missed, counting every discount offered rather than only the ones Polar paid for missing. Only the missed discounts cost Polar anything beyond the net price.\n\nThe $1,500 of freight is a cost of the goods, added to inventory, and plays no part in the discounts.",
+      "followups": [
+        "What entry records payment of the $20,000 invoice?",
+        "How would the gross method record the late payments?",
+        "Why might management prefer the net method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01112.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the net method of recording purchase discounts.\n\nThe idea: a supplier offering 2/10, n/30 is really quoting a cash price, the net amount, and charging extra for paying late. The net method takes that view. It records the goods and the payable at the invoice price less the discount, because the net price is what the goods really cost. If the company then pays after the discount period, the extra amount is not a cost of the goods. It is the cost of paying late, debited to purchase discounts lost, an expense of the period. The gross method instead records the full invoice price and credits any discount taken to purchase discounts, so a missed discount never shows up as a separate amount.\n\nPolar recorded all three purchases at net. It paid the $20,000 invoice in time, so nothing extra arises. It paid the other two late: the 1% discount on $30,000 ($300) and the 2% discount on $25,000 ($500) are purchase discounts lost, $800 in all. The late payment of the third invoice is recorded this way:\n\n```journal\nDr. Accounts payable[l] 24,500\nDr. Purchase discounts lost[x] 500\n    Cr. Cash[a] 25,000\n```\n\nSee [Purchase Discounts: Gross and Net Methods](/far/assets/inventory#purchase-discounts-gross-and-net-methods).",
+      "followups": [
+        "How would Polar record the $30,000 purchase itself?",
+        "Which method shows a lower inventory cost after a missed discount?",
+        "Is purchase discounts lost ever added to inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01112.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method.** Polar uses the net method, so each purchase was recorded at the invoice price less the discount.\n2. **Sort the invoices by timing.** The $20,000 invoice was paid within the discount period; the $30,000 and $25,000 invoices were paid after it.\n3. **Set aside the discount taken.** The $20,000 invoice was recorded at $20,000 × 98% = $19,600 and paid at $19,600, so nothing is lost.\n4. **Compute each lost discount.** $30,000 × 1% = $300. $25,000 × 2% = $500.\n5. **Add them.** $300 + $500 = $800 of purchase discounts lost.\n6. **Set aside the freight.** The $1,500 of freight is part of inventory cost and does not affect the discounts.\n\nPurchase discounts lost is $800. On the exam, read the terms of each invoice separately, since discount rates differ from supplier to supplier.",
+      "followups": [
+        "What is the total cost of these goods in inventory?",
+        "How much would the gross method credit to purchase discounts?",
+        "What if Polar had paid every invoice on time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01112.mcq-explain-choices": 1,
+    "MCQ-FAR-01112.mcq-concept": 1,
+    "MCQ-FAR-01112.mcq-steps": 1
+  }
+}

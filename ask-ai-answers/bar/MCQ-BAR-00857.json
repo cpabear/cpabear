@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00857",
+  "hash": "8f6af146b1ef",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00857.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,200,000. Under modified accrual, Year 2 property taxes are revenue to the extent collected during Year 2 or within 60 days after it: $8,500,000 + $700,000 = $9,200,000.\n\n**$8,500,000.** This is the cash collected during Year 2 and nothing more. Modified accrual also counts the year's taxes collected soon enough after year-end to pay the year's liabilities, and for property taxes \"soon enough\" means within 60 days. The $700,000 collected in the first 60 days of Year 3 is available, so it is Year 2 revenue.\n\n**$9,200,000.** This is the answer. Both amounts are taxes levied for Year 2 that are measurable and available.\n\n**$9,800,000.** This is the levy net of the allowance, $10,000,000 - $200,000, the full accrual amount the government-wide statements report. In the general fund, the $600,000 expected later in Year 3 is not available. It is a receivable offset by a deferred inflow of resources (unavailable revenue), and it becomes revenue when it becomes available.\n\n**$10,000,000.** This is the gross levy. It counts the $200,000 expected to be uncollectible, which is not revenue on any basis, as well as the $600,000 that is not yet available.",
+      "followups": [
+        "What happens to the $600,000 in Year 3?",
+        "What if only $400,000 came in within 60 days?",
+        "How would the government-wide statements report the levy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00857.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the \"available\" half of modified accrual revenue recognition.\n\nModified accrual recognizes revenue when it is both **measurable**, meaning the amount can be reasonably estimated, and **available**, meaning collectible within the period or soon enough after it to pay the period's liabilities. A governmental fund cares about resources it can spend on this year's bills, so taxes that trickle in months later do not count yet. For property taxes, \"soon enough\" means within 60 days after year-end, and the taxes belong to the year for which they are levied.\n\nGrizzly County's Year 2 levy splits four ways:\n\n| Part of the $10,000,000 levy | Amount | General fund treatment |\n|---|--:|---|\n| Collected during Year 2 | $8,500,000 | Revenue |\n| Collected within 60 days after year-end | 700,000 | Revenue |\n| Collectible later in Year 3 | 600,000 | Deferred inflow (unavailable revenue) |\n| Expected to be uncollectible | 200,000 | Allowance, never revenue |\n\nIn one summary entry:\n\n```journal\nYear 2\nDr. Property Taxes Receivable[a] 10,000,000\nCr. Allowance for Uncollectible Taxes[ca] 200,000\nCr. Property Tax Revenue[r] 9,200,000\nCr. Deferred Inflows: Unavailable Property Taxes[di] 600,000\n```\n\nRevenue is $8,500,000 + $700,000 = $9,200,000. The government-wide statements, on full accrual, skip the availability test and report $9,800,000. See [Revenue Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#revenue-recognition).",
+      "followups": [
+        "Why does availability matter in a governmental fund?",
+        "Do sales taxes follow the same 60-day rule?",
+        "How does the reconciliation treat the $600,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00857.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the Year 2 taxes the county expects to collect.** $10,000,000 levy - $200,000 uncollectible = $9,800,000. That is the most any basis could report.\n2. **Apply the availability test.** For property taxes, available means collected during the year or within 60 days after it.\n3. **Add the available amounts.** Collected in Year 2: $8,500,000. Collected in the first 60 days of Year 3: $700,000. Total: $9,200,000.\n4. **Defer the rest.** $9,800,000 - $9,200,000 = $600,000, expected later in Year 3, is a receivable offset by a deferred inflow of resources. It becomes revenue when it becomes available.\n5. **Check the split.** $8,500,000 + $700,000 + $600,000 + $200,000 = $10,000,000.\n\nThe answer is $9,200,000.\n\nOn the exam, fund-level property tax revenue is the levy, less the allowance, less whatever arrives after the 60-day window.",
+      "followups": [
+        "Is the $600,000 a liability or a deferred inflow?",
+        "What entry moves the $600,000 to revenue in Year 3?",
+        "Why is the allowance never revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00857.mcq-explain-choices": 1,
+    "MCQ-BAR-00857.mcq-concept": 1,
+    "MCQ-BAR-00857.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01491",
+  "hash": "1861790b8415",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01491.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"It leaves out sales dated January 1 and December 31.\" The criteria say \"after January 1\" and \"before December 31,\" and both words exclude the boundary date itself.\n\n**It includes sales from outside Kodiak's fiscal year.** Both limits fall inside the fiscal year, so the query cannot pick up a sale from Year 1 or Year 3. The problem runs the other way: the limits are too narrow, not too wide.\n\n**It is complete, because both dates fall within the fiscal year.** This reads \"after\" and \"before\" as if they meant \"on or after\" and \"on or before.\" A sale dated January 1 is not after January 1, and a sale dated December 31 is not before December 31, so both days drop out.\n\n**It misstates the amounts of the invoices it selects.** Query criteria decide which records are selected. They do not change the amounts on the records that are selected, and nothing suggests those amounts are wrong. The problem is completeness, not accuracy.\n\n**It leaves out sales dated January 1 and December 31.** This is the answer. The extract is missing two days of sales, and the last day of the year is the one most likely to hold sales near cutoff. The auditor has the criteria corrected to on or after January 1 and on or before December 31, reperforms the extraction, and compares the result with the original extract.\n\nThe extract's 18,400 invoices and $96.2 million total give no hint of the problem. Only reviewing the query logic and testing its boundaries reveals it.",
+      "followups": [
+        "Should the query filter on invoice date or posting date?",
+        "How would reperforming the extraction catch this problem?",
+        "What other boundary conditions should I test in a query?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01491.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests validating the search or query criteria that produced the data.\n\nIn plain English, when an extract comes from a query, the extract is only as good as the instructions that produced it. A filter can look right and still quietly leave out part of the population, and nothing in the output will warn the auditor.\n\nThe rule: the auditor makes sure the criteria used to produce the data captured the right population. That means:\n\n1. **Reviewing the query logic:** the SQL statement, report parameters, or filter settings.\n2. **Testing boundary conditions:** checking that date ranges, account codes, and other filters capture the full population.\n3. **Reperforming the extraction:** running the same query independently and comparing the result with management's extract.\n4. **Looking for exclusions:** asking whether any filter could leave out relevant transactions.\n\nApplied to Kodiak: the fiscal year runs from January 1 through December 31, Year 2. The query selects invoices dated after January 1 and before December 31. Testing the boundaries shows that neither January 1 nor December 31 meets the test, so two days of sales are missing and the extract is incomplete. The fix is to change the criteria to on or after January 1 and on or before December 31, then rerun the query and compare.\n\nSee [Validating Search or Query Criteria](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#validating-search-or-query-criteria) for the steps and a journal entry testing example.",
+      "followups": [
+        "How did the journal entry example's query miss entries?",
+        "Why reperform a query rather than just read it?",
+        "Which kinds of filters most often hide relevant transactions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01491.mcq-explain-choices": 1,
+    "MCQ-AUD-01491.mcq-concept": 1
+  }
+}

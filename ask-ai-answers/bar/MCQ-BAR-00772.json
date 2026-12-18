@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00772",
+  "hash": "8c38b09e0795",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00772.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Balance sheets at two year-ends; income statements for three years.\" That is the general Regulation S-X requirement for a registrant that is not a smaller reporting company.\n\n**Balance sheets at two year-ends; income statements for three years.** This is the answer. Bear's Year 3 Form 10-K presents balance sheets at December 31, Year 3 and Year 2, and statements of income, comprehensive income, cash flows, and changes in stockholders' equity for Years 1, 2, and 3.\n\n**Balance sheets at three year-ends; income statements for three years.** This gives the balance sheets the same three-year span as the other statements. Regulation S-X requires balance sheets only at the two most recent year-ends, so no balance sheet at December 31, Year 1, is needed.\n\n**Balance sheets at two year-ends; income statements for two years.** Two years of each statement is the relief Article 8 gives a smaller reporting company. Bear is not one, so it presents three years of income statements.\n\n**Balance sheets at three year-ends; income statements for five years.** Five years echoes the selected financial data table that Regulation S-K Item 301 once required. The SEC eliminated that item, and it never set the periods of the financial statements in the first place.\n\nBear's status as a large accelerated filer is there to distract. Filer status affects how soon Bear must file its 10-K, not which periods the financial statements cover.",
+      "followups": [
+        "Which statements besides the income statement cover three years?",
+        "Does a smaller reporting company still present two balance sheets?",
+        "What does Regulation S-K cover instead of S-X?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00772.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the periods Regulation S-X requires in an annual filing.\n\nRegulation S-X governs the numbers in an SEC filing: the form and content of the financial statements, their notes, and the periods presented. Regulation S-K governs the words around them. For the periods, the general rule is:\n\n| Statement | Periods presented |\n|---|---|\n| Balance sheet | The end of the two most recent fiscal years |\n| Income, comprehensive income, cash flows, and changes in stockholders' equity | Each of the three most recent fiscal years |\n\nThe split fits what each statement shows. A balance sheet is a picture at one date, and two of them show how financial position changed during the latest year. The other statements cover a period, and three years of them let readers see a trend in results and cash flows.\n\nA smaller reporting company, under Article 8, may present two years of those period statements instead of three. Its balance sheets stay at two year-ends.\n\nBear is not a smaller reporting company, so its Form 10-K for Year 3 presents balance sheets at December 31, Year 3 and Year 2, and income statements for Years 1, 2, and 3. Being a large accelerated filer changes its filing deadline, not these periods. That is why the answer is balance sheets at two year-ends and income statements for three years. See [Regulation S-X: The Financial Statements](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#regulation-s-x-the-financial-statements).",
+      "followups": [
+        "Which Regulation S-X article covers interim financial statements?",
+        "What would Bear present if it were a smaller reporting company?",
+        "Which article covers pro forma information after an acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00772.mcq-explain-choices": 1,
+    "MCQ-BAR-00772.mcq-concept": 1,
+    "MCQ-BAR-00772.mcq-remember": 1
+  }
+}

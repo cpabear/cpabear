@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01041",
+  "hash": "3ed10f5f02c9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01041.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000,000. Governmental activities report the primary government's debt, and a blended component unit is reported as part of the primary government: $25,000,000 + $10,000,000 = $35,000,000.\n\n**$25,000,000.** This leaves out the Building Authority's bonds. A blended component unit's funds are reported as funds of the county, so its debt is reported with the county's own in governmental activities.\n\n**$35,000,000.** This is the answer: the county's $25,000,000 of general obligation bonds plus the $10,000,000 of bonds of its blended Building Authority.\n\n**$39,000,000.** This adds half of the joint venture's bonds: $35,000,000 + 50% × $8,000,000 = $39,000,000. A participant reports its equity interest in a joint venture as an investment; the joint venture's debt stays in the joint venture's own statements.\n\n**$65,000,000.** This adds the hospital authority's bonds: $35,000,000 + $30,000,000 = $65,000,000. A discretely presented component unit's debt is reported in its own column, to the right of the primary government's. The guarantee does not move the bonds into governmental activities. The county would recognize a liability under it only if it became more likely than not that the county would have to pay, and it expects to make no payments.",
+      "followups": [
+        "Why is the Building Authority blended in the first place?",
+        "Where does the hospital authority's debt appear?",
+        "How does the joint venture show on the county's statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01041.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where debt sits in the reporting entity, which follows from how each organization is presented.\n\nThe idea: governmental activities report what belongs to the primary government, and a blended component unit is treated as part of it. Organizations shown beside the primary government, or only as an investment, keep their debt in their own reports.\n\n| Bonds | Presentation | Where the bonds are reported | In governmental activities |\n|---|---|---|--:|\n| County general obligation bonds | Primary government | Governmental activities | $25,000,000 |\n| Building Authority bonds | Blended component unit | Governmental activities, with the county's own | 10,000,000 |\n| Hospital Authority revenue bonds | Discretely presented component unit | The authority's own column | 0 |\n| Water Authority bonds | Joint venture | The joint venture's own statements | 0 |\n| Total | | | $35,000,000 |\n\nThe rules behind the table: a blended component unit's funds are reported as funds of the primary government, so its debt joins the primary government's. A discretely presented component unit appears in columns to the right of the primary government total, and its liabilities stay there. A joint venture participant reports its equity interest as an investment, an asset, not as a share of the venture's debt.\n\nThe county's guarantee of the hospital bonds does not change the column. The county would recognize a liability under the guarantee only if it became more likely than not that it would have to pay, and it expects to pay nothing. See [Blended Component Units](/bar/governmental-financial-statements/financial-reporting-entity#blended-component-units).",
+      "followups": [
+        "What if the county expected to pay on the guarantee?",
+        "How is the county's equity interest measured each year?",
+        "Does the hospital's debt show anywhere in the county's statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01041.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each issuer.** County: primary government. Building Authority: blended component unit. Hospital Authority: discretely presented component unit. Water Authority: joint venture.\n2. **Start with the primary government's own debt.** $25,000,000 of general obligation bonds.\n3. **Add the blended unit's debt.** A blended unit is reported as part of the primary government: $25,000,000 + $10,000,000 = $35,000,000.\n4. **Leave out the discretely presented unit's debt.** The hospital's $30,000,000 is reported in its own column. The guarantee does not move it, and with no payments expected, the county recognizes no liability under it.\n5. **Leave out the joint venture's debt.** The county reports its 50% equity interest as an investment, not 50% × $8,000,000 = $4,000,000 of bonds.\n\nThe answer is $35,000,000.\n\nOn the exam, sort before you add: only the primary government and its blended units belong in governmental activities.",
+      "followups": [
+        "What if the Building Authority were discretely presented?",
+        "Where are the county's lease payments to the Authority reported?",
+        "What would the notes say about the joint venture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01041.mcq-explain-choices": 1,
+    "MCQ-BAR-01041.mcq-concept": 1,
+    "MCQ-BAR-01041.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00522",
+  "hash": "26b133ec4617",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00522.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $550,000: the original $500,000 for Year 1, plus $50,000 of the bonus, allocated at the inception ratio.\n\n**$500,000.** This ignores the updated estimate of the bonus. At December 31, Year 1, $60,000 is no longer constrained, so it enters the transaction price, and the part allocated to performance already completed is Year 1 revenue.\n\n**$530,000.** This spreads the whole $60,000 evenly over the two-year contract: $500,000 + $60,000 ÷ 2. But the increase is allocated to the two obligations, and the equipment's part relates to an obligation already satisfied, so it is recognized at once.\n\n**$550,000.** This is the answer. Inception allocation: $600,000 × ($480,000 ÷ $720,000) = $400,000 to the equipment and $200,000 to the support. Year 1 before the change: $400,000 + $200,000 ÷ 2 = $500,000. The $60,000 is allocated the same way: $40,000 to the equipment, all recognized, and $20,000 to the support, half recognized ($10,000). Total: $500,000 + $40,000 + $10,000 = $550,000.\n\n**$554,000.** This allocates the $60,000 using the current standalone selling prices: $560,000 ÷ $700,000 = 80%, so $48,000 to the equipment and $12,000 to the support, half of it recognized: $500,000 + $48,000 + $6,000 = $554,000. A change in the transaction price is allocated on the same basis as at inception.\n\nThe new standalone selling prices of $560,000 and $140,000 are there to distract. Bear does not reallocate for changes in standalone selling prices after inception.",
+      "followups": [
+        "What if the bonus related only to the equipment?",
+        "How much of the bonus is recognized in Year 2?",
+        "Why aren't the updated standalone selling prices used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00522.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change in the transaction price after inception is allocated.\n\nThe idea: the allocation made at inception is the contract's map of what each promise is worth. When the price changes later, the change follows the same map, even if the promises' standalone prices have moved since. Whatever lands on a promise already delivered is revenue right away.\n\nThe rule: a change in the transaction price is allocated to the performance obligations on the same basis as at inception, using the original standalone selling prices. The part allocated to an obligation already satisfied is recognized as revenue, or as a reduction of revenue, in the period of the change. A change that relates entirely to one obligation goes entirely to it, but Bear's bonus does not relate specifically to either promise, so it is shared.\n\n| | Equipment | Support | Total |\n|---|--:|--:|--:|\n| Inception standalone selling price | $480,000 | $240,000 | $720,000 |\n| Share | 2/3 | 1/3 | |\n| Fixed price allocated | $400,000 | $200,000 | $600,000 |\n| Bonus allocated | 40,000 | 20,000 | 60,000 |\n| Satisfied by Dec 31, Year 1 | All | Half | |\n| Year 1 revenue | $440,000 | $110,000 | $550,000 |\n\nThe equipment was delivered on January 1, so its whole $40,000 share is revenue at once. One of the two years of support is done, so half of its $20,000 share is too. That is why Year 1 revenue is $550,000. See [Changes in the Transaction Price](/bar/technical-accounting-assets-and-revenue/revenue-recognition#changes-in-the-transaction-price).",
+      "followups": [
+        "What revenue does Bear recognize from the contract in Year 2?",
+        "What if the bonus were later reduced to $30,000?",
+        "Why was the bonus constrained to $0 at inception?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00522.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Allocate at inception.** SSPs: $480,000 + $240,000 = $720,000. Equipment: $600,000 × 480/720 = $400,000. Support: $600,000 × 240/720 = $200,000.\n2. **Year 1 revenue before the change.** Equipment, delivered January 1: $400,000. Support, one of two years: $200,000 ÷ 2 = $100,000. Subtotal: $500,000.\n3. **Allocate the $60,000 at the inception ratio.** Equipment: $60,000 × 2/3 = $40,000. Support: $60,000 × 1/3 = $20,000.\n4. **Recognize the part for past performance.** Equipment, already delivered: $40,000. Support, half done: $20,000 ÷ 2 = $10,000.\n5. **Add.** $500,000 + $40,000 + $10,000 = $550,000.\n\nThe answer is $550,000.\n\nOn the exam, when a stem gives new standalone selling prices alongside a price change, they are usually a distractor: the change is allocated with the inception prices.",
+      "followups": [
+        "How much of the support's bonus share is left for Year 2?",
+        "What if the equipment had not yet been delivered?",
+        "How would Bear record the $60,000 increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00522.mcq-explain-choices": 1,
+    "MCQ-BAR-00522.mcq-concept": 1,
+    "MCQ-BAR-00522.mcq-steps": 1
+  }
+}

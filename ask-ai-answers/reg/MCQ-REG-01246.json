@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01246",
+  "hash": "fe1742aac608",
+  "answers": [
+    {
+      "id": "MCQ-REG-01246.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,800. Below the threshold, the QBI deduction is the lesser of 20% of qualified business income and 20% of taxable income minus net capital gain.\n\n**$12,800.** This is the answer. Jamie's QBI is her $80,000 share of ordinary business income, and 20% of it is $16,000. The overall limit is 20% × ($70,000 - $6,000) = $12,800. The lesser of the two is $12,800.\n\n**$14,000.** This applies the overall limit to the full $70,000 of taxable income: 20% × $70,000. The limit uses taxable income after subtracting net capital gain, so her $6,000 long-term capital gain must come out first.\n\n**$16,000.** This is 20% of QBI, 20% × $80,000, and stops there. Because large itemized deductions pulled Jamie's taxable income down to $70,000, the overall limit is lower and controls.\n\n**$20,000.** This counts the $20,000 guaranteed payment as QBI: 20% × ($80,000 + $20,000). Guaranteed payments are compensation for services, not qualified business income, so only her share of ordinary business income counts. Even then, the overall limit would cap the deduction.\n\n| Measure | Computation | Amount |\n|---|---|---|\n| 20% of QBI | 20% × $80,000 | $16,000 |\n| Overall limit | 20% × ($70,000 - $6,000) | $12,800 |\n| Deduction | Lesser of the two | $12,800 |",
+      "followups": [
+        "Why isn't the capital gain part of Jamie's QBI?",
+        "What if Jamie's taxable income were $150,000?",
+        "Where does Jamie claim the QBI deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01246.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the **§199A qualified business income (QBI) deduction** for a partner, and in particular its overall limit.\n\n**The idea.** Owners of pass-through businesses can deduct up to 20% of the business income that flows to them. The deduction is computed on each partner's own return, so it depends on the partner's own taxable income as well as the partnership's numbers. Two caps apply even below the threshold: only qualified business income counts, and the deduction cannot exceed 20% of the partner's taxable income other than net capital gain.\n\n**The rule.** A partner's QBI is his or her share of the partnership's qualified business income. Guaranteed payments are not QBI, and neither are investment items such as capital gains. Below the threshold, the deduction is the lesser of 20% of QBI and 20% of taxable income minus net capital gain. Above it, the W-2 wage, property, and specified service limits can also apply.\n\n**Applied here.** Jamie's QBI is $80,000, so 20% is $16,000. Her taxable income is only $70,000 because of her itemized deductions, and after subtracting the $6,000 net capital gain, 20% × $64,000 = $12,800. The lower figure, $12,800, is her deduction.\n\nSee [Qualified business income (QBI) deduction](/reg/taxation-of-entities/general-partnership#qualified-business-income-qbi-deduction).",
+      "followups": [
+        "What is a specified service trade or business?",
+        "Does the W-2 wage limit apply to Jamie here?",
+        "Who computes the QBI deduction, Grizzly or Jamie?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01246.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify QBI.** Share of ordinary business income: $80,000. Leave out the $20,000 guaranteed payment and the $6,000 capital gain.\n2. **Take 20% of QBI.** 20% × $80,000 = $16,000.\n3. **Compute the overall limit.** Taxable income before the QBI deduction less net capital gain: $70,000 - $6,000 = $64,000. Then 20% × $64,000 = $12,800.\n4. **Check the threshold.** Taxable income is below it, so the W-2 wage and property limits do not apply.\n5. **Take the lesser.** $12,800 is less than $16,000.\n\nAnswer: $12,800. Exam habit: always compute the taxable income limit, even when 20% of QBI looks like the finish line.",
+      "followups": [
+        "What if Jamie's taxable income were $90,000?",
+        "What if the guaranteed payment were $40,000 instead?",
+        "Would being a specified service business matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01246.mcq-explain-choices": 1,
+    "MCQ-REG-01246.mcq-concept": 1,
+    "MCQ-REG-01246.mcq-steps": 1
+  }
+}

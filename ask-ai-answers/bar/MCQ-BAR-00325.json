@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00325",
+  "hash": "a01b40a4f105",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00325.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $866,667. Work the EVA formula backward. EVA = NOPAT - (WACC × invested capital), so the NOPAT needed is $150,000 + 10% × $5,000,000 = $150,000 + $500,000 = $650,000. NOPAT = EBIT × (1 - 25%), so EBIT must be $650,000 ÷ 0.75 = $866,667.\n\n**$600,000.** This charges the WACC only on the $3,000,000 of equity: ($150,000 + 10% × $3,000,000) ÷ 0.75 = $450,000 ÷ 0.75. The capital charge applies to all invested capital, debt and equity alike, because the WACC already blends the costs of both. The charge is 10% × $5,000,000 = $500,000.\n\n**$650,000.** This stops at the NOPAT the division needs. NOPAT is after tax, but the question asks for operating income before tax, so one more step remains: $650,000 ÷ (1 - 25%).\n\n**$812,500.** This grosses up the NOPAT by multiplying by 1.25: $650,000 × 1.25. Since NOPAT is EBIT × 75%, getting back to EBIT means dividing by 0.75, which is not the same as adding 25%. Check: $812,500 × 75% = $609,375, short of $650,000.\n\n**$866,667.** This is the answer. Check: $866,667 × 75% = $650,000 of NOPAT, and $650,000 - $500,000 = $150,000 of EVA.\n\nThe split of capital into $2,000,000 of debt and $3,000,000 of equity is there to distract. It is already reflected in the 10% WACC.",
+      "followups": [
+        "What EBIT would give the division zero EVA?",
+        "Why isn't interest subtracted in reaching NOPAT?",
+        "What if the WACC rose to 12%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00325.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **economic value added**, worked backward from a target.\n\nEVA measures profit left after charging for all the capital a business uses:\n\n$$EVA = NOPAT - (WACC \\times \\text{Invested Capital})$$\n\nEach piece matters here:\n\n- **The capital charge covers all invested capital.** Invested capital is the debt and equity that finance the division, $5,000,000. The WACC blends the costs of both, so it applies to the whole amount: 10% × $5,000,000 = $500,000.\n- **NOPAT is after tax but before interest.** NOPAT = EBIT × (1 - tax rate). Interest is not subtracted, because the capital charge already covers what lenders require.\n\nWorking backward from the $150,000 target:\n\n| Step | Computation | Amount |\n|---|---|---:|\n| Target EVA | Given | $150,000 |\n| Add the capital charge | 10% × $5,000,000 | 500,000 |\n| NOPAT needed | | $650,000 |\n| EBIT needed | $650,000 ÷ (1 - 25%) | $866,667 |\n\nThe division must earn operating income of $866,667. Of that, $216,667 goes to income taxes, $500,000 covers what investors require, and $150,000 is value created beyond that. See [Economic Value Added (EVA)](/bar/business-analysis-prospective/investment-alternatives#economic-value-added-eva).",
+      "followups": [
+        "Why doesn't the debt and equity split matter here?",
+        "What does a positive EVA say about the division?",
+        "Why does EVA use invested capital, not total assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00325.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the formula.** EVA = NOPAT - (WACC × invested capital).\n2. **Find the capital charge.** 10% × $5,000,000 = $500,000. All invested capital counts, debt and equity alike.\n3. **Solve for NOPAT.** $150,000 + $500,000 = $650,000.\n4. **Convert NOPAT to EBIT.** NOPAT = EBIT × (1 - 25%), so EBIT = $650,000 ÷ 0.75 = $866,667.\n5. **Check.** $866,667 × 75% = $650,000, and $650,000 - $500,000 = $150,000.\n\nThe answer is $866,667.\n\nOn the exam, gross up an after-tax amount by dividing by (1 - tax rate), never by multiplying by (1 + tax rate). The two give different answers, and the multiplication is a planted distractor.",
+      "followups": [
+        "What if the tax rate were 30%?",
+        "What EVA would EBIT of $1,000,000 produce?",
+        "How would $1,000,000 more of capital change the target EBIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00325.mcq-explain-choices": 1,
+    "MCQ-BAR-00325.mcq-concept": 1,
+    "MCQ-BAR-00325.mcq-steps": 1
+  }
+}

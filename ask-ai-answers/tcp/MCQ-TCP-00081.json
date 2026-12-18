@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00081",
+  "hash": "c5635a09a90d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00081.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,250. The QCD removes $5,000 of IRA income, which also lowers provisional income and takes $4,250 of benefits out of income, while Wynn gives up the $1,000 non-itemizer deduction.\n\n**$4,000.** This counts the $5,000 excluded, less the $1,000 non-itemizer deduction, and stops there. It misses the Social Security effect: lower AGI means lower provisional income, and with provisional income above $34,000, each dollar removed takes 85 cents of benefits out of income.\n\n**$4,250.** This counts only the drop in taxable benefits. The $5,000 QCD itself is also out of income, less the $1,000 deduction it replaces.\n\n**$6,500.** This uses 50 cents of benefits per dollar, the rate between the base amounts: $5,000 + $2,500 - $1,000 = $6,500. Wynn's provisional income is $46,000 with the cash RMD and $41,000 with the QCD, above $34,000 either way, so the 85-cent rate applies.\n\n**$8,250.** This is the answer. With the whole RMD in cash, provisional income is $14,000 + $20,000 + $12,000 = $46,000, taxable benefits are 85% × $12,000 + $4,500 = $14,700, and the $5,000 cash gift earns the $1,000 non-itemizer deduction for a single filer. With the QCD, provisional income is $41,000, taxable benefits are 85% × $7,000 + $4,500 = $10,450, and there is no gift to deduct. Taxable income falls by $5,000 + $4,250 - $1,000 = $8,250.\n\nWynn's MAGI stays below $75,000 either way, so the senior deduction does not change, and the QCD counts toward the RMD.",
+      "followups": [
+        "What if Wynn's pension were $30,000?",
+        "How does the QCD count toward Wynn's RMD?",
+        "What if Wynn itemized deductions instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00081.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: a QCD is an exclusion that lowers AGI, and lower AGI can keep Social Security benefits from becoming taxable.\n\nA cash gift taken from an RMD leaves the whole RMD in income and earns a non-itemizer at most a $1,000 deduction ($2,000 joint). A QCD keeps the gift out of income entirely. For most donors that trade is worth the gift less the lost deduction. For a retiree whose provisional income is above the second base amount, it is worth more, because each dollar of other income also makes 85 cents of benefits taxable. Removing $5,000 of IRA income therefore removes 85% × $5,000 = $4,250 of taxable benefits too.\n\n| | RMD in cash, gift in cash | $5,000 QCD |\n|---|---:|---:|\n| Pension and taxable IRA income | $34,000 | $29,000 |\n| Provisional income (adds half of $24,000) | $46,000 | $41,000 |\n| Taxable benefits | $14,700 | $10,450 |\n| Non-itemizer charitable deduction | $1,000 | $0 |\n\nTaxable income falls by $5,000 + $4,250 - $1,000 = $8,250, far more than the $5,000 given. That is why an exclusion beats a deduction: it helps a taxpayer who takes the standard deduction, and it lowers AGI, which protects benefits tied to AGI. See [Qualified Charitable Distributions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#qualified-charitable-distributions).",
+      "followups": [
+        "When does the Social Security effect stop applying?",
+        "Could a QCD also protect Wynn's senior deduction?",
+        "Could Wynn give more than $5,000 through a QCD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00081.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Provisional income with the RMD in cash.** Pension $14,000 + RMD $20,000 + half of benefits $12,000 = $46,000.\n2. **Taxable benefits with the cash RMD.** 85% × ($46,000 - $34,000) + $4,500 = $10,200 + $4,500 = $14,700, under the $20,400 cap (85% × $24,000).\n3. **Provisional income with the QCD.** The $5,000 QCD is excluded: $14,000 + $15,000 + $12,000 = $41,000.\n4. **Taxable benefits with the QCD.** 85% × ($41,000 - $34,000) + $4,500 = $5,950 + $4,500 = $10,450.\n5. **Drop in income.** IRA income falls by $5,000, and taxable benefits fall by $14,700 - $10,450 = $4,250.\n6. **Deduction given up.** The cash gift would have earned the $1,000 non-itemizer deduction for a single filer; the QCD earns none.\n7. **Net change.** $5,000 + $4,250 - $1,000 = $8,250 lower.\n\nAnswer: $8,250.\n\nOn the exam, when a retiree with Social Security lowers AGI, rerun the benefits computation. The drop in taxable benefits is often the biggest piece.",
+      "followups": [
+        "What if Wynn's provisional income were below $34,000?",
+        "How much tax does the $8,250 save at 12%?",
+        "Does the QCD change Wynn's standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00081.mcq-explain-choices": 1,
+    "MCQ-TCP-00081.mcq-concept": 1,
+    "MCQ-TCP-00081.mcq-steps": 1
+  }
+}

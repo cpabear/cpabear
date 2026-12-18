@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00990",
+  "hash": "35b9d516068b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00990.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"At the same time as the members; no.\" HIPAA counts a breach two ways: everyone affected decides when HHS hears, and the affected residents of each state decide whether the media must be told.\n\n**Within 60 days after the end of the calendar year; no.** This applies the state-by-state view to HHS. The annual log is only for breaches affecting fewer than 500 individuals in total, and this one affects 1,200. That no state reaches 500 is irrelevant to HHS.\n\n**At the same time as the members; no.** This is the answer. With 1,200 people affected, 500 or more, Bear notifies HHS at the same time as the members. Media notice requires more than 500 affected residents of one state or jurisdiction, and the largest group, Ohio's, is 460.\n\n**At the same time as the members; yes, in all three states.** This gets HHS right but applies the total to the media test. The media threshold is counted state by state, and it must be exceeded, so none of the three states qualifies.\n\n**Within 72 hours of discovery; no.** Seventy-two hours is the GDPR's deadline for a controller to notify the supervisory authority. HIPAA has no 72-hour rule; notice to HHS goes with the individual notices or in the annual log.\n\n| Notice | What is counted | Threshold | Bear |\n|---|---|---|---|\n| Individuals | Every breach | Always | All 1,200, within 60 days |\n| HHS at the same time | All affected individuals | 500 or more | 1,200: yes |\n| Media | Affected residents of each state | More than 500 | 460, 430, 310: no |",
+      "followups": [
+        "What if 520 of the affected members lived in Ohio?",
+        "What must a business associate do after discovering a breach?",
+        "Is encrypted PHI subject to breach notice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00990.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Every breach of unsecured PHI is reported to the people it affects, but how widely else it is reported depends on its size. Larger breaches get the regulator's attention at once and, when concentrated in one place, public notice through the media.\n\nThe rule, from the Breach Notification Rule:\n\n- **Individuals:** without unreasonable delay and no later than 60 days after discovery, for every breach.\n- **HHS:** at the same time as the individual notices when the breach affects 500 or more individuals; otherwise in a log reported within 60 days after the end of the calendar year.\n- **Media:** prominent media outlets when the breach affects more than 500 residents of a state or jurisdiction.\n\nTwo details decide most questions. The HHS count is the total affected, while the media count is per state. And the HHS threshold is \"500 or more,\" while the media threshold is \"more than 500.\"\n\nApplied to Bear: 1,200 members are affected, so HHS hears at the same time as the members. But the members are spread over three states, 460 in Ohio, 430 in Indiana, and 310 in Kentucky, and none exceeds 500, so no media notice is due. Bear's 85,000 total members play no part; only those affected count.\n\nThe chapter's section on [The Three HIPAA Rules](/isc/regulations-standards-and-frameworks#the-three-hipaa-rules) sets these deadlines beside the Privacy and Security Rules.",
+      "followups": [
+        "When does a breach go in the annual log to HHS?",
+        "What makes PHI unsecured under the rule?",
+        "How does the GDPR's breach deadline compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00990.mcq-explain-choices": 1,
+    "MCQ-ISC-00990.mcq-concept": 1
+  }
+}

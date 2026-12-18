@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00796",
+  "hash": "e20bdd0d1f4b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00796.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is equipment bought from a new company at twice the market price. Paying twice the going price to a newly formed company is far from market terms and has no apparent business reason, which suggests that someone with influence over Grizzly may be on the other side.\n\n**Recurring sales to a major customer on standard terms.** A major customer buying on ordinary terms is a concentration, not a sign of a related party. Nothing about the terms departs from what unrelated parties would agree to.\n\n**A bank loan at a market rate, secured by receivables.** A market rate with ordinary collateral is what an unrelated lender would offer. The terms give no hint of outside influence.\n\n**Equipment bought from a new company at twice the market price.** This is the answer. Two warning signs combine: terms far from market, which unrelated parties would not accept, and a counterparty of little apparent substance. The auditor finds out who owns the seller, for example from ownership records, and asks management about the relationship.\n\n**Purchases from a sole supplier at its published list prices.** Dependence on one supplier is a concentration. Buying at published list prices is consistent with an arm's-length relationship.",
+      "followups": [
+        "How does the auditor find out who owns the seller?",
+        "What if the seller turns out to be owned by an officer?",
+        "What other terms signal a possible related party?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00796.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor spots related parties that management has not identified.\n\nInquiry of management is the starting point, but it is not enough, because the risk is precisely that management leaves something out. So throughout the audit the auditor stays alert for transactions whose terms or counterparties suggest a related party. The chapter's warning signs:\n\n- Prices or terms far from market, such as a loan to an officer at no interest or a purchase at twice the going rate\n- Complex structures or entities with no apparent economic substance\n- Transactions with no sensible business purpose\n- Sales to or purchases from parties that share an address, owner, or officer with the entity\n\nThe logic: unrelated parties bargain for their own interests, so a deal no independent party would accept points to someone with influence on the other side. Size and importance do not. A big customer or a sole supplier on ordinary terms is a concentration.\n\nGrizzly's equipment purchase hits two signs at once: twice the market price, from a newly formed company. The other three choices are large or important relationships on ordinary terms. So the equipment purchase most likely indicates an undisclosed related party. See [Identifying Related Parties and Their Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions).",
+      "followups": [
+        "Which records help identify related parties?",
+        "What are significant unusual transactions?",
+        "What does the auditor do after finding an undisclosed party?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00796.mcq-explain-choices": 1,
+    "MCQ-AUD-00796.mcq-concept": 1,
+    "MCQ-AUD-00796.mcq-remember": 1
+  }
+}

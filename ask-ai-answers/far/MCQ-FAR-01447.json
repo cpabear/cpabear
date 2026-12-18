@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01447",
+  "hash": "660d85b7ca47",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01447.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $55,000. Equity changes only through transactions with owners and through income, so once you know how much equity changed, the withdrawals are what is left to explain.\n\nStart with the change in equity. Equity is assets less liabilities: $400,000 - $150,000 = $250,000 at January 1 and $460,000 - $170,000 = $290,000 at December 31, an increase of $40,000.\n\n**$5,000.** This treats the $25,000 of contributions as if they had reduced equity: $250,000 - $25,000 + $70,000 - $290,000 = $5,000. Contributions raise equity, just as income does.\n\n**$30,000.** This leaves out the contributions: $70,000 of income less the $40,000 increase. But the partners also put in $25,000, so $95,000 of increases had to shrink to a $40,000 net increase.\n\n**$35,000.** This treats the $60,000 rise in assets as the rise in equity: $25,000 + $70,000 - $60,000 = $35,000. Liabilities rose $20,000 too, and only the growth in assets not matched by liabilities is growth in equity.\n\n**$55,000.** Contributions of $25,000 and net income of $70,000 would have raised equity by $95,000. It rose only $40,000, so the partners withdrew $95,000 - $40,000 = $55,000.\n\n| Equity roll-forward | Amount |\n|---|---:|\n| Equity, January 1 | $250,000 |\n| Add: contributions | 25,000 |\n| Add: net income | 70,000 |\n| Less: withdrawals | (55,000) |\n| Equity, December 31 | $290,000 |\n\nThe $18,000 rise in cash is not needed. Cash is one of the assets, so it is already inside the change in total assets.",
+      "followups": [
+        "How would a bank loan change Grizzly's equity?",
+        "Why are withdrawals not an expense of the partnership?",
+        "What if Grizzly also had other comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01447.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the accounting equation and the two ways equity can change. Equity is what is left of the assets after the liabilities, so its change over a year can be read from the two balance sheets. That change has only two sources: transactions with owners and income.\n\nThe rule: Assets = Liabilities + Equity. Contributions from owners increase equity, and withdrawals (or dividends) decrease it; everything else that changes equity is income. For an entity with no other comprehensive income, the chapter ties them together:\n\nNet income = Change in equity - Owner contributions + Distributions to owners\n\nApplied to Grizzly: equity was $400,000 - $150,000 = $250,000 at the start of the year and $460,000 - $170,000 = $290,000 at the end, so it rose $40,000. Then $70,000 = $40,000 - $25,000 + withdrawals, so withdrawals were $55,000. The year's income had to fund both the part of the growth in equity that the contributions did not supply and the cash the partners took out.\n\nThe chapter's section on [The Accounting Equation](/far/accounting-basics/types-of-accounts#the-accounting-equation) works through the same formula for Kodiak Partners.",
+      "followups": [
+        "Do partner withdrawals appear on the income statement?",
+        "How does buying equipment for cash affect the equation?",
+        "What is the normal balance of a drawings account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01447.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute beginning equity.** $400,000 - $150,000 = $250,000.\n2. **Compute ending equity.** $460,000 - $170,000 = $290,000.\n3. **Find the change.** $290,000 - $250,000 = $40,000 increase.\n4. **Add up what raised equity.** Contributions of $25,000 + net income of $70,000 = $95,000.\n5. **Solve for withdrawals.** $95,000 - $40,000 = $55,000.\n6. **Check with a roll-forward.** $250,000 + $25,000 + $70,000 - $55,000 = $290,000.\n\nThe answer is $55,000. On the exam, write the equity roll-forward with the unknown as the plug, and skip facts, such as the change in cash, that are already inside the totals.",
+      "followups": [
+        "What if the partners had contributed nothing in Year 2?",
+        "How would the answer change if liabilities had fallen?",
+        "Can the same method find net income instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01447.mcq-explain-choices": 1,
+    "MCQ-FAR-01447.mcq-concept": 1,
+    "MCQ-FAR-01447.mcq-steps": 1
+  }
+}

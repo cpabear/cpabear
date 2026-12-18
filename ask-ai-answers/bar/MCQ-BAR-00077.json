@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00077",
+  "hash": "789b5857b915",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00077.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200. Two parts of the crew's pay go to overhead: the overtime premium, because the overtime came from the general backlog, and the pay for idle time, because no job caused it.\n\n**$480.** This counts only the idle time, 20 hours × $24 = $480, and charges the overtime premium to whatever jobs were on the bench after hours. The overtime came from the overall volume of work, so every job should share its premium through the overhead rate.\n\n**$720.** This counts only the overtime premium, 60 hours × $12 = $720, and leaves the 20 idle hours in direct labor. No job caused the wait for the saw repair, so that pay is overhead too.\n\n**$1,200.** This is the answer: the $720 premium plus the $480 of idle time.\n\n**$2,640.** This charges all the overtime pay, 60 hours × $36 = $2,160, to overhead, plus the $480 of idle time. Only the premium, the extra half of $24 or $12 an hour, is overhead. The regular $24 for an overtime hour spent on a job is direct labor like any other hour.\n\nThe $15 overhead rate is there to distract. It is how overhead is applied to jobs, and it has nothing to do with how the payroll is classified.",
+      "followups": [
+        "What if the overtime was for one customer's rush order?",
+        "How much of the crew's pay is direct labor?",
+        "How does the $1,200 reach the jobs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00077.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which parts of factory workers' pay are direct labor and which are overhead.\n\nThe idea is cause. A cost is charged to a job when that job caused it. Overtime caused by the general backlog was not caused by whichever job happened to be on the bench after hours, since jobs are scheduled more or less at random. So the overtime premium, the extra half of pay, goes to manufacturing overhead and reaches every job through the overhead rate. The exception is a rush order: when one customer's demand for early delivery causes the overtime, the premium is charged to that customer's job. Idle time, paid hours spent waiting for materials or a repair, is overhead because no job caused it at all.\n\n| Part of the pay | Hours × rate | Classification |\n|---|---|---|\n| Regular pay for hours on jobs | 480 × $24 = $11,520 | Direct labor |\n| Regular pay for idle hours | 20 × $24 = $480 | Overhead |\n| Overtime premium | 60 × $12 = $720 | Overhead (general backlog) |\n| **Total pay** | | **$12,720** |\n\nThe regular-rate part of the 60 overtime hours stays in direct labor. Only the premium moves.\n\nGrizzly's overhead is therefore $720 + $480 = $1,200. See [Overtime Premium and Idle Time](/bar/business-analysis-historical/costing-methods#overtime-premium-and-idle-time).",
+      "followups": [
+        "How is a rush order's overtime premium recorded?",
+        "Is a supervisor's overtime treated the same way?",
+        "Where does idle time pay go in the journal entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00077.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the pay rate.** Overtime is time and a half: $24 + $12 = $36 an hour. The regular $24 and the $12 premium are classified separately.\n2. **Overtime premium.** 60 hours × $12 = $720. The overtime came from the general backlog, not a rush order, so the premium goes to overhead.\n3. **Idle time.** 20 hours × $24 = $480. No job caused the wait for the saw repair, so this goes to overhead too.\n4. **Add them.** $720 + $480 = $1,200.\n5. **Check the rest.** Total pay is (500 × $24) + $720 = $12,720. Direct labor is the other 480 hours at $24 = $11,520, and $11,520 + $1,200 = $12,720.\n\nThe answer is $1,200.\n\nOn the exam, look for the words that decide the premium: \"rush order\" or a named customer sends it to that job; \"backlog\" or general volume sends it to overhead.",
+      "followups": [
+        "What journal entry records this week's factory payroll?",
+        "How would a rush order change the overhead amount?",
+        "Why does only the premium, not all overtime pay, move?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00077.mcq-explain-choices": 1,
+    "MCQ-BAR-00077.mcq-concept": 1,
+    "MCQ-BAR-00077.mcq-steps": 1
+  }
+}

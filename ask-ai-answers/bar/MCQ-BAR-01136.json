@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01136",
+  "hash": "43eab81d763e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01136.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $49,360,000. Total indebtedness of the primary government includes the long-term liabilities of both governmental and business-type activities, with each bond issue at its carrying amount.\n\n**$47,860,000.** This subtracts the $1,500,000 held in the debt service fund: $49,360,000 - $1,500,000. Total indebtedness reports the debt itself. Resources set aside to repay it are assets and do not reduce the liability. (Some older questions and the statistical section's ratios use \"net\" debt in that sense, so read what the question asks for.)\n\n**$48,640,000.** This turns the premium and the discount around: $30,000,000 - $600,000 + $12,000,000 + $240,000 + $7,000,000. A premium increases the carrying amount of bonds, and a discount decreases it.\n\n**$49,000,000.** This reports both bond issues at face: $30,000,000 + $12,000,000 + $7,000,000. Government-wide, bonds are carried at face plus unamortized premium, or less unamortized discount.\n\n**$49,360,000.** This is the answer. General obligation bonds at $30,000,000 + $600,000 = $30,600,000, revenue bonds at $12,000,000 - $240,000 = $11,760,000, and the $7,000,000 net pension liability: $30,600,000 + $11,760,000 + $7,000,000 = $49,360,000.\n\nThe $1,100,000 of deferred inflows of resources related to pensions is there to distract. A deferred inflow is a separate element of the statement of net position, not a liability, and none of the choices includes it.",
+      "followups": [
+        "Why are the enterprise fund's revenue bonds included?",
+        "Where are the pension deferred inflows reported instead?",
+        "How would a net OPEB liability change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01136.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to calculate total indebtedness from the government-wide statement of net position.\n\nTotal indebtedness is every long-term liability of the primary government: governmental activities and business-type activities together. Two measurement points trip people up. Bonds go in at their **carrying amount**, so a premium is added to face and a discount subtracted. And only liabilities count: deferred inflows of resources are a separate element, and money set aside to repay the debt is an asset, not a reduction of the debt.\n\n| Item | Included | Amount |\n|---|---|--:|\n| General obligation bonds, face | Yes | $30,000,000 |\n| Plus unamortized premium | Yes | 600,000 |\n| Revenue bonds of the enterprise fund, face | Yes, business-type debt counts too | 12,000,000 |\n| Less unamortized discount | Yes | (240,000) |\n| Net pension liability | Yes | 7,000,000 |\n| Deferred inflows related to pensions | No, not a liability | None |\n| Resources in the debt service fund | No, an asset | None |\n| **Total indebtedness** | | **$49,360,000** |\n\nOn the face of the statement, each of these liabilities is also split between the amount due within one year and the amount due in more than one year, but the split does not change the total. See [Calculating Total Indebtedness](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#calculating-total-indebtedness).",
+      "followups": [
+        "What other liabilities would usually appear in total indebtedness?",
+        "How is the amount due within one year determined?",
+        "Would the debt service fund report any of these bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01136.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **General obligation bonds at carrying amount.** $30,000,000 + $600,000 premium = $30,600,000.\n2. **Revenue bonds at carrying amount.** $12,000,000 - $240,000 discount = $11,760,000. The enterprise fund's debt belongs to the primary government, so it counts.\n3. **Add the other long-term liabilities.** Net pension liability: $7,000,000.\n4. **Leave out what is not a liability.** The $1,100,000 of deferred inflows of resources and the $1,500,000 held in the debt service fund.\n5. **Add.** $30,600,000 + $11,760,000 + $7,000,000 = $49,360,000.\n\nThe answer is $49,360,000.\n\nOn the exam, \"total indebtedness of the primary government\" means both columns, governmental and business-type, with every bond at carrying amount. Check each line of the table for its element: liability, asset, or deferred inflow.",
+      "followups": [
+        "How would the total change if the revenue bonds had a premium?",
+        "What does \"net\" debt mean in the statistical section?",
+        "Is the net pension liability split by activity in the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01136.mcq-explain-choices": 1,
+    "MCQ-BAR-01136.mcq-concept": 1,
+    "MCQ-BAR-01136.mcq-steps": 1
+  }
+}

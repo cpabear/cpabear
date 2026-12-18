@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01136",
+  "hash": "50821fafca9d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01136.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,650. Starting in 2026, a gambler deducts the lesser of 90% of wagering losses or the year's gambling winnings, and only as an itemized deduction.\n\n**$7,200.** This takes 90% of the $8,000 of winnings. The 90% applies to the losses: 90% × $8,500. Winnings are the cap, not the base.\n\n**$7,650.** This is the answer. Ninety percent of $8,500 of losses is $7,650, and that is less than the $8,000 of winnings, so the cap does not bind.\n\n**$8,000.** This deducts losses up to winnings, which was the whole rule through 2025. Since 2026 the losses are first cut to 90% and only then compared with winnings. Here 90% of the losses falls below the cap, so the cut matters.\n\n**$8,500.** This deducts every dollar lost. Even before 2026, gambling losses were deductible only up to the year's winnings, and now only 90% of them count.\n\n| Step | Amount |\n|---|--:|\n| Wagering losses | $8,500 |\n| 90% of losses | $7,650 |\n| Cap: gambling winnings | $8,000 |\n| Deduction (the lesser) | $7,650 |\n\nThe result: Hoyt reports $8,000 of winnings and deducts $7,650, so $350 of gambling income is taxed even though he lost $500 for the year. The $850 of losses he cannot deduct is gone; it does not carry to another year. His $60,000 of wages does not affect the computation.",
+      "followups": [
+        "What if Hoyt had taken the standard deduction?",
+        "What if his losses had been $12,000?",
+        "Does the 90% rule apply to professional gamblers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01136.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the limit on gambling losses. The idea: winnings are taxed in full, and losses are allowed only as an offset against winnings, never against other income. Starting in 2026, even that offset is trimmed.\n\nThe rules:\n\n- Gambling winnings are included in gross income in full.\n- Gambling losses are deductible only as an itemized deduction and only up to the year's winnings. An excess cannot be carried to another year.\n- Starting in 2026, only **90%** of wagering losses (including a professional gambler's business expenses) can be deducted, still capped at winnings.\n\nSo the deduction is the lesser of 90% of losses or winnings. A gambler who breaks even, or even loses a little, can now have taxable gambling income.\n\nApplied to Hoyt: he includes the $8,000 of winnings in income. Ninety percent of his $8,500 of losses is $7,650, which is less than $8,000, so he deducts $7,650. His net taxable gambling income is $8,000 - $7,650 = $350, though he lost $500 over the year. Under the rule through 2025 he would have deducted $8,000 and had no net gambling income.\n\nSee [Gambling Losses](/reg/taxation-of-individuals/adjustments-and-deductions#gambling-losses).",
+      "followups": [
+        "What if Hoyt's losses equaled his winnings exactly?",
+        "Can unused gambling losses carry to next year?",
+        "Are gambling winnings netted against losses in AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01136.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Include winnings in income.** The $8,000 goes into gross income in full.\n2. **Confirm he itemizes.** Gambling losses are deductible only as an itemized deduction, and Hoyt itemizes.\n3. **Take 90% of the losses.** 90% × $8,500 = $7,650.\n4. **Apply the winnings cap.** The lesser of $7,650 or $8,000 is $7,650.\n5. **Check the net effect.** $8,000 of winnings - $7,650 of deduction = $350 of taxable gambling income. The other $850 of losses is lost for good.\n\nHoyt deducts $7,650. On the exam, cut the losses to 90% first, then cap the result at winnings.",
+      "followups": [
+        "What if his losses were $9,500?",
+        "How much of his gambling income ends up taxed?",
+        "Does the loss deduction reduce Hoyt's AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01136.mcq-explain-choices": 1,
+    "MCQ-REG-01136.mcq-concept": 1,
+    "MCQ-REG-01136.mcq-steps": 1
+  }
+}

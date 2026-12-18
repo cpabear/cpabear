@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00617",
+  "hash": "48025e3e42cd",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00617.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to withdraw from the engagement where law or regulation permits. Management's written assertion is a precondition of the engagement, and the stem says nothing prevents Honeycomb & Hollow from withdrawing.\n\n**Issue a qualified opinion because of the scope limitation.** A qualified opinion is one possible result when management refuses some of the written representations requested at the end of an engagement. The assertion is different: it is a precondition of the engagement, not a piece of evidence that can be done without, so its absence is not handled by modifying the opinion.\n\n**Draft the assertion for management and attach it to the report.** The assertion is management's own statement about its description and controls. A service auditor who wrote it would be taking on management's responsibility, and its opinion would then address statements the firm itself had written.\n\n**Rely on management's oral assurances in place of the assertion.** The assertion must be written. Oral assurances, however sincere, do not meet the precondition.\n\n**Withdraw from the engagement where law or regulation permits.** This is the answer. When management refuses to provide a written assertion, the service auditor withdraws where law or regulation permits. Nothing prevents it here, so Honeycomb & Hollow withdraws.\n\nManagement's reasoning, that the service auditor's opinion should be enough for customers, misses how the engagement works. The opinion addresses the same matters as management's assertion, and preparing the description and the assertion is part of the responsibility management accepts before the engagement begins.",
+      "followups": [
+        "How is a refused representation letter handled differently?",
+        "What other conditions must be met before accepting an engagement?",
+        "What does a SOC 2® Type 2 assertion say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00617.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the role of management's written assertion in a SOC engagement.\n\nIn a SOC examination, the service auditor does not report on a system in isolation. Management prepares the system description and gives the service auditor a written assertion about it and about its controls, and the service auditor's opinion addresses the same matters as that assertion. Management states; the service auditor examines and reports on what management stated.\n\nThe rule: the written assertion is a precondition of the engagement. Management must accept responsibility for preparing the description and the assertion, and if it refuses to provide the assertion, the service auditor withdraws where law or regulation permits.\n\nThat sets it apart from the written representations at the end of the engagement:\n\n| Item | When | If management refuses |\n|---|---|---|\n| Written assertion | A precondition, accepted before the engagement begins | Withdraw where law or regulation permits |\n| Written representations | Obtained at the end, dated as of the report date | A scope limitation: a qualified opinion, a disclaimer, or withdrawal, depending on what is missing |\n\nBear Co.'s management prepared its description but refuses to assert. The service auditor cannot fill the gap by writing the assertion itself, by taking oral assurances, or by qualifying the opinion. Since nothing in law or regulation prevents withdrawal, Honeycomb & Hollow withdraws. See [Management's Assertions](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-assertions).",
+      "followups": [
+        "What representations does management give at the end?",
+        "Who prepares the system description in a SOC engagement?",
+        "How do SOC 1® and SOC 2® assertions differ in wording?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00617.mcq-explain-choices": 1,
+    "MCQ-ISC-00617.mcq-concept": 1,
+    "MCQ-ISC-00617.mcq-remember": 1
+  }
+}

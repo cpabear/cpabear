@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01756",
+  "hash": "7e1c27479866",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01756.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000,000. Only nonmajor discretely presented component units go in the nonmajor column: the Library Foundation's $3,000,000 plus the Parking Authority's $2,000,000.\n\n**$5,000,000.** This is the answer. Under GASB 103, nonmajor component units are aggregated in a single column, and these are the county's only two nonmajor discretely presented units: $3,000,000 + $2,000,000 = $5,000,000.\n\n**$10,000,000.** This adds the Building Authority's $5,000,000. A blended component unit is reported as though it were part of the primary government, so its net position is in the primary government's columns, not in any component unit column.\n\n**$45,000,000.** This adds the Hospital Authority's $40,000,000, treating all discretely presented component units as one column. Each major component unit gets its own column unless that would reduce readability, and the county has concluded it would not.\n\n**$65,000,000.** This adds the Employees' Retirement System's $60,000,000. A fiduciary component unit is reported only in the fiduciary fund statements and never appears in the government-wide statements.\n\n| Organization | Where its net position goes |\n|---|---|\n| Hospital Authority (major) | Its own component unit column |\n| Library Foundation and Parking Authority (nonmajor) | One nonmajor column: $5,000,000 |\n| Building Authority (blended) | Primary government |\n| Retirement System (fiduciary) | Fiduciary fund statements only |",
+      "followups": [
+        "What if separate columns would reduce readability?",
+        "How does the county decide a component unit is major?",
+        "Where does the Building Authority appear in the fund statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01756.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how **discretely presented component units** are laid out in the government-wide statement of net position, and how they differ from blended and fiduciary component units.\n\nThe idea: a discretely presented component unit belongs to the reporting entity but is not part of the primary government, so it sits in columns to the right of the primary government total, where readers can tell the two apart. Important units get their own columns; the rest are grouped.\n\nThe rule: under GASB 103, each **major** component unit is presented in its own column in the government-wide statements unless that would reduce readability, in which case combining statements follow the fund statements. **Nonmajor** component units are aggregated in a single column. A **blended** component unit is reported as part of the primary government, and a **fiduciary** component unit appears only in the fiduciary fund statements, never in the government-wide statements.\n\nApplied to Grizzly County:\n\n- The Hospital Authority is major, and separate columns would not hurt readability, so its $40,000,000 gets its own column.\n- The Library Foundation ($3,000,000) and the Parking Authority ($2,000,000) are nonmajor, so they share one column: $5,000,000.\n- The Building Authority's $5,000,000 is in the primary government's figures.\n- The Retirement System's $60,000,000 is in the fiduciary fund statements only.\n\nSee [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
+      "followups": [
+        "Do discretely presented units appear in the fund statements?",
+        "Are the 10% and 5% tests used for component units?",
+        "How does the statement of activities show component units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01756.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each organization by type.** Hospital Authority: major, discretely presented. Library Foundation and Parking Authority: nonmajor, discretely presented. Building Authority: blended. Retirement System: fiduciary component unit.\n2. **Drop the organizations that never go in a component unit column.** The blended Building Authority ($5,000,000) is part of the primary government. The fiduciary Retirement System ($60,000,000) is not in the government-wide statements at all.\n3. **Give the major unit its own column.** Separate columns do not reduce readability, so the Hospital Authority's $40,000,000 has its own column.\n4. **Add the nonmajor units.** $3,000,000 + $2,000,000 = $5,000,000.\n\nThe nonmajor column shows $5,000,000. On the exam, label every organization blended, discretely presented (major or nonmajor), or fiduciary before adding anything.",
+      "followups": [
+        "What if the Hospital Authority were nonmajor?",
+        "Where is the retirement system's net position reported?",
+        "How does the blended unit affect governmental activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01756.mcq-explain-choices": 1,
+    "MCQ-BAR-01756.mcq-concept": 1,
+    "MCQ-BAR-01756.mcq-steps": 1
+  }
+}

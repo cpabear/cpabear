@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00285",
+  "hash": "7323050188ff",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00285.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,260,000. Set the two plans' EPS equal, with the existing $60,000 of interest on both sides: (EBIT - $300,000) ÷ 400,000 = (EBIT - $60,000) ÷ 500,000, which gives EBIT = $1,260,000.\n\n**$300,000.** This is the total interest under the debt plan: $750,000 × 8% = $60,000 on the existing debt plus $3,000,000 × 8% = $240,000 on the new. It is the EBIT at which the debt plan's EPS falls to zero. The indifference point is where the two plans' EPS are equal.\n\n**$1,200,000.** This leaves out the $60,000 of interest on the existing debt: (EBIT - $240,000) ÷ 400,000 = EBIT ÷ 500,000. Cub pays that interest under both plans, so it is subtracted on both sides, and it moves the answer.\n\n**$1,260,000.** This is the answer. Cross-multiplying, 5 × (EBIT - $300,000) = 4 × (EBIT - $60,000), so 5 EBIT - $1,500,000 = 4 EBIT - $240,000, and EBIT = $1,260,000. At that level, both plans earn $1.80 a share.\n\n**$1,500,000.** This subtracts the existing $60,000 of interest under the debt plan but not under the stock plan: (EBIT - $300,000) ÷ 400,000 = EBIT ÷ 500,000. Cub pays that interest whichever way it raises the new money.\n\nThe 25% tax rate is the same under both plans, so it multiplies both sides of the equation equally and cancels. It does not move the indifference point.",
+      "followups": [
+        "Which plan gives higher EPS if EBIT is $2,000,000?",
+        "Why does the tax rate cancel out?",
+        "What EBIT would make the debt plan's EPS zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00285.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the EPS indifference point between debt and equity financing.\n\nBorrowing adds fixed interest but no new shares, while issuing stock adds shares but no interest. At low EBIT, the interest weighs heavily and stock gives the higher EPS. At high EBIT, spreading earnings over fewer shares wins and debt gives the higher EPS. The indifference point is the EBIT at which the two plans give the same EPS.\n\nThe rule: set the plans' EPS equal and solve for EBIT. Interest on debt the company already has is paid under either plan, so it goes on both sides. Only the new debt's interest belongs to the debt plan alone.\n\n| | Debt plan | Stock plan |\n|---|--:|--:|\n| Interest | $60,000 + $240,000 = $300,000 | $60,000 |\n| Shares | 400,000 | 500,000 |\n| EPS at EBIT of $1,260,000 | $960,000 × 75% ÷ 400,000 = $1.80 | $1,200,000 × 75% ÷ 500,000 = $1.80 |\n\nSolving (EBIT - $300,000) ÷ 400,000 = (EBIT - $60,000) ÷ 500,000 gives EBIT = $1,260,000. The tax rate is the same on both sides, so it cancels. Above $1,260,000, borrowing gives the higher EPS; below it, issuing stock does. Management still has to weigh the higher expected EPS against the added risk, the lower interest coverage, and any covenant limits. See [Comparing Debt and Equity: EPS Analysis](/bar/business-analysis-prospective/capital-structure#comparing-debt-and-equity-eps-analysis).",
+      "followups": [
+        "What if Cub had no existing debt?",
+        "What risks come with the higher EPS from debt?",
+        "How do covenants limit the debt plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00285.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lay out each plan.** Debt plan: interest of $60,000 + $3,000,000 × 8% = $300,000, with 400,000 shares. Stock plan: interest of $60,000, with 400,000 + 100,000 = 500,000 shares.\n2. **Set EPS equal.** The tax rate is the same on both sides, so drop it: (EBIT - $300,000) ÷ 400,000 = (EBIT - $60,000) ÷ 500,000.\n3. **Cross-multiply.** 500,000 × (EBIT - $300,000) = 400,000 × (EBIT - $60,000). Dividing both sides by 100,000: 5 EBIT - $1,500,000 = 4 EBIT - $240,000.\n4. **Solve.** EBIT = $1,500,000 - $240,000 = $1,260,000.\n5. **Check.** Debt plan: ($1,260,000 - $300,000) × 75% ÷ 400,000 = $1.80. Stock plan: ($1,260,000 - $60,000) × 75% ÷ 500,000 = $1.80.\n\nThe answer is $1,260,000.\n\nOn the exam, check both plans' EPS at the answer. If they differ, an interest figure is on the wrong side.",
+      "followups": [
+        "What is each plan's EPS at EBIT of $1,500,000?",
+        "What if the new shares sold at $40 instead?",
+        "Where does the existing $60,000 of interest come from?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00285.mcq-explain-choices": 1,
+    "MCQ-BAR-00285.mcq-concept": 1,
+    "MCQ-BAR-00285.mcq-steps": 1
+  }
+}

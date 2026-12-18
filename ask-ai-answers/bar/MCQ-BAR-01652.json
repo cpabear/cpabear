@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01652",
+  "hash": "3014d870b1a8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01652.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the plan's federal income tax status. A plan must disclose its tax status when it has not obtained or maintained a favorable IRS determination letter, and Polar's plan never obtained one.\n\n**Actuarial assumptions.** This is a defined benefit plan disclosure. Actuarial assumptions such as the discount rate, mortality, and retirement age measure accumulated plan benefits, which a defined contribution plan does not report. Each participant's benefit is the account balance, so there is nothing to measure actuarially.\n\n**Each investment that is 5% or more of net assets.** Older materials list this disclosure, but the FASB removed it, along with the breakdown of net appreciation by type of investment. Plans still disaggregate investments by general type and give the fair value hierarchy disclosures.\n\n**PBGC guarantees on termination.** The Pension Benefit Guaranty Corporation guarantees benefits under defined benefit plans, and those plans disclose the guarantees with the priority order of participants' claims on termination. A 401(k) plan has no guaranteed benefit to describe.\n\n**The plan's federal income tax status.** This is the answer. The disclosure applies to both kinds of plan and is required when the plan has not obtained or maintained a favorable determination letter, as here. In practice, most plans describe their tax status either way.\n\nA defined contribution plan's other disclosures include a description of the plan, accounting policies, investments, related-party transactions, risks and uncertainties, and how its accounts work: how employer contributions are allocated, how participants direct their investments, and the amount and treatment of forfeitures.",
+      "followups": [
+        "Which disclosures apply only to defined benefit plans?",
+        "What does a plan disclose about related parties?",
+        "Which plan disclosures did the FASB remove?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01652.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the note disclosures of an employee benefit plan, and which apply to which kind of plan.\n\nThe idea: the notes explain the plan to participants and regulators: what the plan is, how it measures its assets, and what could affect its ability to pay. Some disclosures fit every plan. Others exist only because a defined benefit plan has an obligation to measure and fund.\n\nThe rule: both kinds of plan disclose a description of the plan, accounting policies, investments with the fair value hierarchy disclosures, transactions with related parties, risks and uncertainties, and the federal income tax status when the plan has not obtained or maintained a favorable IRS determination letter. Defined benefit plans add accumulated plan benefits (if not presented as statements), the significant actuarial assumptions, the funding policy, and the priority order of claims on termination with the PBGC guarantees. Defined contribution plans add how their accounts work, including forfeitures. The lists of investments that are 5% or more of net assets and of net appreciation by type of investment are no longer required.\n\nApplied here: Polar's plan has never obtained a favorable determination letter, so it must disclose its tax status. As a defined contribution plan, it has no actuarial assumptions or PBGC guarantees to disclose, and the 5% list is gone.\n\nThe chapter lists the disclosures in [Note Disclosures](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#note-disclosures).",
+      "followups": [
+        "What does a 401(k) plan disclose about forfeitures?",
+        "Must a plan with a favorable letter disclose its tax status?",
+        "What risks and uncertainties might a plan disclose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01652.mcq-explain-choices": 1,
+    "MCQ-BAR-01652.mcq-concept": 1
+  }
+}

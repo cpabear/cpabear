@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01647",
+  "hash": "99fad0b35b77",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01647.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the product defect claim. For an unasserted claim the claimant is unaware of, the first test is whether assertion is probable. Only a claim that passes it is evaluated like any loss contingency, and a reasonably possible loss is disclosed but not accrued.\n\n**The overtime pay claim.** Assertion is only reasonably possible, so the claim fails the first test. It is neither accrued nor disclosed, even though a loss would be probable if someone asserted it. The mistake is applying the \"at least reasonably possible\" threshold, which belongs to the loss, to the assertion as well.\n\n**The product defect claim.** This is the answer. Assertion is probable, so the claim is evaluated like an asserted one. The loss is reasonably possible, so Polar discloses the nature of the claim and its $200,000 to $500,000 range, with no accrual.\n\n**The customs duty assessment.** Assertion is probable, and the loss is probable and estimated at $300,000, so Polar accrues it, and discloses it too. The mistake is thinking that unasserted claims are only ever disclosed. Once assertion is probable, a probable, estimable loss is accrued like any other.\n\n**The building permit fine.** Assertion is probable, but if the fine were asserted, a loss would be remote. A remote loss contingency generally needs no disclosure, so passing the first test is not enough.\n\n| Matter | Assertion probable? | Loss if asserted | Result |\n|---|---|---|---|\n| Overtime pay claim | No | Probable | Nothing |\n| Product defect claim | Yes | Reasonably possible | Disclose only |\n| Customs duty assessment | Yes | Probable, estimable | Accrue and disclose |\n| Building permit fine | Yes | Remote | Nothing |",
+      "followups": [
+        "Why does the overtime claim get no disclosure at all?",
+        "How does the inquiry letter handle unasserted claims?",
+        "What if a former employee had already threatened suit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01647.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the extra step ASC 450 adds for unasserted claims: claims no one has made yet, where the potential claimant has shown no awareness of the claim.\n\nThe idea: an entity should not have to announce claims that no one may ever bring. Disclosing a possible claim could even prompt someone to bring it. So before the usual loss contingency analysis begins, the entity asks whether anyone is likely to assert the claim at all.\n\nThe rule has two steps:\n\n1. Is it probable that the claim will be asserted? If not, nothing is accrued or disclosed, however large the potential loss.\n2. If it is, evaluate the claim like any loss contingency: accrue it if a loss is probable and can be reasonably estimated, and disclose it if a loss is at least reasonably possible.\n\nSo an unasserted claim is disclosed only when assertion is probable and an unfavorable outcome is at least reasonably possible.\n\nApplied to Polar: the overtime pay claim stops at step 1. The other three move to step 2, where the customs duty assessment is accrued, the product defect claim is disclosed without an accrual, and the building permit fine, with a remote loss, is left out. Only the product defect claim is disclosed without an accrual.\n\nSee [Unasserted Claims and Assessments](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#unasserted-claims-and-assessments).",
+      "followups": [
+        "What does the inquiry letter ask lawyers about unasserted claims?",
+        "Who decides whether assertion is probable?",
+        "What if the claimant already knew of the overtime problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01647.mcq-explain-choices": 1,
+    "MCQ-AUD-01647.mcq-concept": 1
+  }
+}

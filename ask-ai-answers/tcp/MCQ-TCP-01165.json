@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01165",
+  "hash": "4dee95fa7282",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01165.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. Unrecaptured §1250 gain, taxed at up to 25%, is the lesser of the building's gain or its depreciation, less any §1250 recapture, and it cannot exceed the net §1231 gain.\n\n**$0.** This confuses §1250 recapture with unrecaptured §1250 gain. Because Robin used straight-line depreciation, §1250 recapture is zero, but the part of the gain that reflects depreciation is still unrecaptured §1250 gain, taxed at up to 25%.\n\n**$150,000.** This is the answer. The building's $150,000 gain is less than its $220,000 of depreciation, so all of the gain reflects depreciation: unrecaptured §1250 gain is $150,000. The net §1231 gain, $150,000 + $40,000 = $190,000, is larger, so that cap does not reduce it.\n\n**$190,000.** This applies the 25% rate to the whole net §1231 gain, including the land's $40,000. Land is not depreciable, so its gain has no depreciation layer and is taxed at 0%, 15%, or 20%.\n\n**$220,000.** This uses all of the depreciation taken. Unrecaptured §1250 gain cannot exceed the gain on the building. Robin sold the building for less than its original cost, so only $150,000 of the depreciation came back as gain.\n\n| Layer | Amount | Maximum rate |\n|---|---:|---|\n| §1250 recapture | $0 | Ordinary rates |\n| Unrecaptured §1250 gain | 150,000 | 25% |\n| Land's gain | 40,000 | 0%, 15%, or 20% |\n| Net §1231 gain | $190,000 | |",
+      "followups": [
+        "What if Robin also had a $170,000 §1231 loss?",
+        "How would a C corporation treat the building's gain?",
+        "What if Robin had a §1231 loss in 2024?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01165.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests unrecaptured §1250 gain, the 25% layer of gain on a building.\n\nThe idea: for an individual, gain on a building can fall into three layers. Any §1250 recapture (excess depreciation) is ordinary income. The part of the remaining gain that reflects depreciation is unrecaptured §1250 gain, taxed at up to 25%. Only appreciation above original cost gets the 0%, 15%, or 20% rates.\n\nThe rules:\n\n- Unrecaptured §1250 gain = the lesser of the gain or total depreciation, minus any §1250 ordinary income.\n- For a post-1986 building depreciated straight-line, §1250 recapture is zero, so it is simply the lesser of the gain or the depreciation taken.\n- It is still §1231 gain: it enters the netting, and the 25% portion cannot exceed the net §1231 gain.\n\nApplied to Robin: the building placed in service in 2013 was depreciated straight-line, so there is no §1250 recapture. Its $150,000 gain is less than the $220,000 of depreciation, so all $150,000 is unrecaptured §1250 gain. Adding the land's $40,000 gives a $190,000 net §1231 gain, with no lookback, which covers the 25% portion. So $150,000 is taxed at up to 25%, and the land's $40,000 at 0%, 15%, or 20%.\n\nSee [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-2) under Unrecaptured Section 1250 Gain.",
+      "followups": [
+        "What if the building had sold at a $300,000 gain?",
+        "How do capital losses affect the 25% layer?",
+        "Does lookback recapture come out of the 25% layer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01165.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check for §1250 recapture.** The building was depreciated straight-line, so recapture is $0.\n2. **Compute unrecaptured §1250 gain.** Lesser of the $150,000 gain or the $220,000 of depreciation = $150,000.\n3. **Classify the land.** Land used in the business is §1231 property, but it is not depreciable, so its $40,000 gain has no 25% layer.\n4. **Net the §1231 items.** $150,000 + $40,000 = $190,000, with no lookback recapture.\n5. **Apply the cap.** The 25% portion cannot exceed the $190,000 net §1231 gain, so all $150,000 stays at up to 25%.\n\nThe answer is $150,000. On the exam, cap unrecaptured §1250 gain twice: at the building's gain, then at the net §1231 gain.",
+      "followups": [
+        "What if the land had been sold at a $100,000 loss?",
+        "How is the land's $40,000 gain taxed?",
+        "What would change for a C corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01165.mcq-explain-choices": 2,
+    "MCQ-TCP-01165.mcq-concept": 2,
+    "MCQ-TCP-01165.mcq-steps": 2
+  }
+}

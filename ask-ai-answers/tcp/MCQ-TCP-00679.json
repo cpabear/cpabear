@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00679",
+  "hash": "f28880d4c69e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00679.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $6,000. Receiving the bitcoin and selling it are two separate taxable events: ordinary income at receipt, then a capital gain or loss measured from that income as basis.\n\n**$0; $46,000.** This waits to tax the bitcoin until Kai sells it and gives it a zero basis. A digital asset received for services is ordinary income at its fair market value when Kai gains control of it, so $40,000 is income in 2026, and the 2027 sale reaches only the later increase.\n\n**$40,000; $0.** This taxes the receipt but treats the sale as tax-free, as if being taxed once covered the whole bitcoin. The $40,000 becomes basis, and the sale for $46,000 produces a separate $6,000 gain.\n\n**$40,000; $6,000.** This is the answer. Kai has $40,000 of ordinary income in 2026, also subject to self-employment tax because Kai is a freelancer. That $40,000 is the basis, so the 2027 sale produces $46,000 - $40,000 = $6,000 of gain. The holding period ran from March 2, 2026, through February 15, 2027, less than one year, so the gain is short-term capital gain.\n\n**$40,000; $46,000.** This taxes the receipt but still gives the bitcoin a zero basis, so the same $40,000 is taxed twice. The amount included in income becomes the asset's basis.",
+      "followups": [
+        "What if the bitcoin had fallen to $30,000 before the sale?",
+        "Is the $40,000 subject to self-employment tax?",
+        "When would Kai's gain have been long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00679.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two separate events when a taxpayer is paid in a digital asset.\n\nIn plain English, being paid in bitcoin is the same as being paid in cash and then using the cash to buy bitcoin. The pay is taxed as pay, and whatever the bitcoin does afterward is an investment result.\n\nThe rules:\n\n1. A digital asset received for services, or as a mining or staking reward, is **ordinary income** equal to its fair market value when the taxpayer gains control of it. For an independent contractor, it is also subject to self-employment tax.\n2. The amount included in income becomes the asset's **basis**, and the holding period starts the next day.\n3. A later sale produces a **capital gain or loss** from that basis, long-term only if the asset is held more than one year after it was received.\n\nApplied to Kai:\n\n| Year | Event | Amount | Character |\n|---|---|---:|---|\n| 2026 | Paid 0.5 bitcoin for the project | $40,000 | Ordinary (self-employment) income |\n| 2027 | Sells for $46,000, basis $40,000 | $6,000 | Short-term capital gain |\n\nKai held the bitcoin from March 2, 2026, through February 15, 2027, less than one year, so the gain is short-term. That is why the answer is $40,000; $6,000. See [Digital Assets Received as Income](/tcp/property-transactions/gains-and-losses-on-asset-disposition#digital-assets-received-as-income).",
+      "followups": [
+        "Does a later price drop reduce the income already reported?",
+        "How is a staking reward taxed when received?",
+        "Why does the holding period start March 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00679.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Tax the receipt.** Kai received 0.5 bitcoin worth $40,000 for services on March 1, 2026: $40,000 of ordinary income for 2026, also subject to self-employment tax.\n2. **Set the basis.** The amount included in income becomes the basis: $40,000.\n3. **Start the holding period.** It begins the next day, March 2, 2026.\n4. **Compute the gain on the sale.** $46,000 - $40,000 = $6,000, in 2027.\n5. **Set the character.** From March 2, 2026, through February 15, 2027, is less than one year, so the $6,000 is short-term capital gain.\n6. **Answer in the order asked.** 2026 first, then 2027: $40,000; $6,000.\n\nAnswer: $40,000; $6,000.\n\nWhen an asset is received as pay, the income you report becomes its basis. If the choices include a gain equal to the whole sale price, someone forgot that step.",
+      "followups": [
+        "What if Kai sold the bitcoin on March 2, 2027?",
+        "How would a $34,000 sale price change the answer?",
+        "Would a miner in business owe self-employment tax too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00679.mcq-explain-choices": 1,
+    "MCQ-TCP-00679.mcq-concept": 1,
+    "MCQ-TCP-00679.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01826",
+  "hash": "2f83e267eaaf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01826.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion measured against the cash basis. A scope limitation on special-purpose statements is handled under AU-C 705 as in any audit, but the opinion still refers to the special-purpose framework.\n\n**Qualified, measured against the cash basis.** This is the answer. The auditor cannot obtain sufficient appropriate evidence about two months of disbursements, and the possible effects are material but not pervasive. That calls for a qualified opinion: except for the possible effects of the matter, the statements are presented fairly in accordance with the cash basis described in Note 1.\n\n**Qualified, measured against GAAP.** The type of opinion is right, but the yardstick is wrong. Special-purpose statements are judged against their own framework, and a qualified opinion still names that framework. Measured against GAAP, cash-basis statements would fall short for reasons that have nothing to do with the missing records.\n\n**Adverse, measured against the cash basis.** An adverse opinion answers a misstatement that is both material and pervasive. Here the auditor has not found a misstatement; it lacks evidence. A lack of evidence leads to a qualified opinion or a disclaimer, not an adverse opinion.\n\n**Disclaimer of opinion.** A disclaimer responds to a lack of evidence whose possible effects are both material and pervasive. These effects are material but not pervasive, so the auditor can still express an opinion, with a qualification.\n\n| Cause | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Misstatement measured against the framework | Qualified | Adverse |\n| Unable to obtain sufficient appropriate evidence | Qualified | Disclaimer |\n\nThe absence of receivables and payables is not a problem at all: the cash basis records none, and the report keeps its Basis of Accounting paragraph.",
+      "followups": [
+        "How would the qualified opinion paragraph be worded here?",
+        "Does the Basis of Accounting paragraph modify the opinion?",
+        "What if the possible effects were also pervasive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01826.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how opinions on special-purpose statements are modified. The idea: the extra paragraphs these reports carry do not modify the opinion, but real problems do, measured against the framework the statements say they follow.\n\nThe rule: the Basis of Accounting paragraph is an emphasis-of-matter paragraph that says the opinion is not modified, and the restricted-use alert is an other-matter paragraph. Differences between the framework and GAAP are not misstatements. The opinion is modified for the same reasons as in any audit, under AU-C 705, with the special-purpose framework as the yardstick. A material misstatement against the framework calls for a qualified opinion if its effects are not pervasive and an adverse opinion if they are, and an inability to obtain sufficient appropriate evidence calls for a qualified opinion or a disclaimer. A qualified opinion still names the framework.\n\nSloth Bear's destroyed records are a scope limitation, not a misstatement. Their possible effects are material but not pervasive, so the opinion is qualified: except for the possible effects of the matter, the statements are presented fairly in accordance with the cash basis described in Note 1. The absence of receivables and payables is what the cash basis requires, so it is not a misstatement, and the report still includes the Basis of Accounting paragraph.\n\nThe chapter's section on [Modified Opinions on Special-Purpose Statements](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#modified-opinions-on-special-purpose-statements) works through a tax-basis example of the same idea.",
+      "followups": [
+        "When does a departure from the tax basis require a qualified opinion?",
+        "Does a restricted-use alert modify the opinion?",
+        "Are differences from GAAP ever misstatements in cash-basis statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01826.mcq-explain-choices": 1,
+    "MCQ-AUD-01826.mcq-concept": 1
+  }
+}

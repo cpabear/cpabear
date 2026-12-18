@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01037",
+  "hash": "8371dc8b5836",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01037.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the amount at risk that counts Riley's share of the mortgage. A bank mortgage on real property on which no one is personally liable is qualified nonrecourse financing, which counts as at risk even though it is nonrecourse.\n\n**Amount at risk that counts his share of the mortgage.** This entry is right. Nonrecourse debt is generally not at risk, but qualified nonrecourse financing is: debt borrowed from a commercial lender such as a bank, not the seller, secured by the real property, with no one personally liable. Riley's share of Panda's bank mortgage meets that test. A note to the seller of a warehouse would not, which is the at-risk error Exercise 3 corrects.\n\n**Debt basis that counts the guaranteed line of credit.** This entry is wrong. Only a loan Riley makes directly to Black Bear creates debt basis. A guarantee is not an economic outlay, so it adds nothing until he pays the bank, and he has paid nothing.\n\n**Passive income that counts interest and dividends.** This entry is wrong. Interest and dividends are portfolio income, which is never passive, so Panda's passive loss cannot offset them. Only income from a passive activity, such as a rental, can.\n\n**Business income for §461(l) that counts his wages.** This entry is wrong. Section 461(l) leaves out the trade or business of performing services as an employee, so wages cannot absorb business losses, even wages from Riley's own S corporation.\n\nThe three wrong entries are the errors in Riley's draft in Exercise 3, and the chapter's exam tips list them among the errors a simulation is likely to plant.",
+      "followups": [
+        "How does Riley's amount at risk change after a deducted loss?",
+        "Can a limited partner use the $25,000 rental allowance?",
+        "When does Riley's guarantee start adding to debt basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01037.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the rules a reviewer applies to each loss limit, in the form of the errors simulations plant most often.\n\nThe idea: each loss limit has its own definition of what counts, and the definitions differ. Debt that counts for one limit may not count for another, and income that absorbs losses under one limit may not under the next. A reviewer checks each entry against its own limit's rule.\n\nThe rules tested here:\n\n- **Basis (S corporation).** Only direct loans from the shareholder create debt basis; a guarantee counts only once the shareholder pays.\n- **At risk (§465).** Nonrecourse debt is generally not at risk, but qualified nonrecourse financing secured by real property, such as a bank mortgage, is. Seller financing never qualifies.\n- **Passive (§469).** Passive losses offset only passive income, never wages or portfolio income such as interest and dividends.\n- **Excess business loss (§461(l)).** Wages are not business income.\n\nApplied to Riley: his share of Panda's bank mortgage is at risk, so that entry is right. The guarantee, the interest and dividends, and the wages are each counted where their limit leaves them out.\n\nThe [Review Checklist](/tcp/entity-tax-compliance/reviewing-basis-schedules#review-checklist) and its exam tips list these and the other common planted errors.",
+      "followups": [
+        "What other errors does the review checklist warn about?",
+        "How is a partner's loan to the partnership allocated?",
+        "In what order do the four loss limits apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01037.mcq-explain-choices": 2,
+    "MCQ-TCP-01037.mcq-concept": 2
+  }
+}

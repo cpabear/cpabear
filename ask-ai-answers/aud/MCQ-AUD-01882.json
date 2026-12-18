@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01882",
+  "hash": "294793efcc0e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01882.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000,000. Debt that is callable at the balance sheet date because of a covenant violation is current unless the lender has waived its right to demand repayment for more than one year from the balance sheet date, and this waiver covers only nine months.\n\n**$0.** This treats the waiver as moving the whole loan out of current liabilities. It makes two mistakes: the waiver is too short to support noncurrent classification, and the $500,000 due on June 30, Year 3, is current in any case, because it is due within a year.\n\n**$500,000.** This is what Polar would report if the waiver were long enough, such as one that ran past December 31, Year 3. A waiver through September 30, Year 3, leaves the bank free to call the loan in the last quarter of Year 3, which is still within one year of the balance sheet date.\n\n**$4,500,000.** This is only the amount the violation moves out of noncurrent liabilities: $5,000,000 - $500,000. The question asks for the total current liability, which also includes the $500,000 already due within the year.\n\n**$5,000,000.** This is right. The violation makes the whole loan callable at December 31, Year 2, and the waiver does not run for more than one year past that date, so all of it is current: $500,000 + $4,500,000 = $5,000,000.\n\n| Waiver | Current portion |\n|---|---|\n| None, or one year or less from the balance sheet date | $5,000,000 |\n| More than one year from the balance sheet date | $500,000 |\n\nThe 6% interest rate plays no part. In the compliance report, the auditor describes the debt-to-equity violation rather than giving negative assurance on that covenant.",
+      "followups": [
+        "What if the bank's waiver ran through March 31, Year 4?",
+        "Is a loan officer's promise not to call a waiver?",
+        "Could the violation raise a going concern question?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01882.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a covenant violation found in the audit affects the classification of debt.\n\nThe idea: a long-term loan stays noncurrent only while the lender cannot demand repayment within the next year. A covenant violation usually gives the lender that right, so the whole loan becomes due on demand unless the lender gives up the right for long enough.\n\nThe rule under GAAP: long-term debt that is callable at the balance sheet date because of a covenant violation is classified as a current liability unless the lender has waived or lost its right to demand repayment for more than one year from the balance sheet date, or the agreement gives a grace period and a cure within it is probable. A lender's statement that it does not plan to call the loan is not a waiver.\n\nApplied to Polar: the debt-to-equity ratio of 2.4 breaks the 2.0 maximum, so the $5,000,000 loan is callable at December 31, Year 2. The bank waived its right only through September 30, Year 3, nine months after the balance sheet date. The bank could still call the loan between October 1 and December 31, Year 3, so the whole $5,000,000 is current. A waiver that ran past December 31, Year 3, would have left only the $500,000 due on June 30, Year 3, as current.\n\nThe auditor evaluates whether Polar's classification and disclosures are right, and the compliance report describes the violation. See [When the Auditor Finds Noncompliance](/aud/attestation-and-review-engagements/reporting-on-compliance#when-the-auditor-finds-noncompliance).",
+      "followups": [
+        "What happens to the opinion if Polar reports it as noncurrent?",
+        "How does a grace period change the classification?",
+        "Does the violation affect the going concern evaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01882.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the violation.** The debt-to-equity ratio of 2.4 is above the 2.0 maximum at December 31, Year 2, so the whole $5,000,000 loan is callable at the balance sheet date.\n2. **Measure the waiver against one year.** One year from the balance sheet date is December 31, Year 3. The waiver runs only through September 30, Year 3, nine months, so it is not for more than one year.\n3. **Classify the callable debt.** Without a long enough waiver, the principal that would otherwise be noncurrent becomes current: $5,000,000 - $500,000 = $4,500,000.\n4. **Add the current maturity.** The $500,000 due on June 30, Year 3, is current in any case.\n5. **Total the current liability.** $4,500,000 + $500,000 = $5,000,000.\n\nPolar reports $5,000,000 as a current liability. On the exam, write down the balance sheet date plus one year and compare the waiver's end date to it before anything else.",
+      "followups": [
+        "What if the waiver ran through January 31, Year 4?",
+        "Must Polar disclose the covenant violation?",
+        "How should the auditor's covenant report treat this violation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01882.mcq-explain-choices": 1,
+    "MCQ-AUD-01882.mcq-concept": 1,
+    "MCQ-AUD-01882.mcq-steps": 1
+  }
+}

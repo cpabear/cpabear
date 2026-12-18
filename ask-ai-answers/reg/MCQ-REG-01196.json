@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01196",
+  "hash": "a1d5668df3f2",
+  "answers": [
+    {
+      "id": "MCQ-REG-01196.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. A plan loan is not a distribution when it is made only if it stays within the §72(p) limits; whatever is borrowed above the limit is a deemed distribution at once.\n\n**$4,000.** This is the answer. Lee's limit is the lesser of $50,000 or the greater of half her vested balance ($8,000) or $10,000, so $10,000. She borrowed $14,000, and the $4,000 excess is a deemed distribution in 2026.\n\n**$6,000.** This sets the limit at half the vested balance, $8,000, and treats $14,000 - $8,000 as the excess. The limit is the greater of half the vested balance or $10,000, so a participant with a small balance can still borrow $10,000.\n\n**$10,000.** This is the limit itself, not the excess over it. The $10,000 Lee could borrow is a valid loan; only the $4,000 above it is a distribution.\n\n**$14,000.** This treats the whole loan as a distribution. A loan within the limits, repaid in level installments within five years, is not a distribution, and Lee is making every payment on time.\n\nThe draft's reasoning, that a loan is not a distribution and Lee has never missed a payment, holds only for the part within the limit. The $4,000 excess is taxable without any default and is reported on Form 1099-R with code L. Because Lee is 38 and no exception applies, it also bears a 10% additional tax of $400.",
+      "followups": [
+        "What happens if Lee stops making payments later?",
+        "How would a loan offset differ if Lee left Polar?",
+        "When does the $50,000 cap limit a loan instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01196.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the limits that keep a loan from an employer plan from being taxed as a distribution.\n\nMany 401(k) plans let participants borrow from their own accounts. Under §72(p), a loan is not a distribution when it is made if it stays within two limits: an amount no more than the lesser of $50,000 or the greater of half the vested balance or $10,000, and repayment in level installments within five years. A loan that meets them is simply a loan. The part of a loan above the amount limit is a deemed distribution when the loan is made, taxable even though the participant has missed no payments, and Form 1099-R reports it with code L.\n\nThe $10,000 floor matters for participants with small balances. Half of a $16,000 balance is only $8,000, but the greater of $8,000 or $10,000 is $10,000.\n\nApplied to Lee: her limit is $10,000, well under the $50,000 cap, and she borrowed $14,000, so $4,000 is a deemed distribution in 2026. It is included in her gross income, and because she is 38 and no exception applies, it also bears the 10% additional tax of $400. The other $10,000 stays a loan as long as she keeps paying.\n\nSee [Loans From an Employer Plan](/reg/taxation-of-individuals/how-to-review-form-1040#loans-from-an-employer-plan).",
+      "followups": [
+        "What is a qualified plan loan offset?",
+        "Can a deemed distribution be rolled over?",
+        "What if Lee's vested balance were $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01196.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute half the vested balance.** $16,000 ÷ 2 = $8,000.\n2. **Take the greater of that or $10,000.** The greater of $8,000 or $10,000 is $10,000.\n3. **Apply the $50,000 cap.** The lesser of $50,000 or $10,000 is $10,000, Lee's limit.\n4. **Check the repayment terms.** Level monthly installments over five years meet the term requirement, so only the amount matters.\n5. **Find the excess.** $14,000 - $10,000 = $4,000, a deemed distribution in 2026.\n\nThe answer is $4,000, which also bears a 10% additional tax of $400 because Lee is 38. On the exam, compute the limit in this order: half the balance, the $10,000 floor, then the $50,000 cap.",
+      "followups": [
+        "Would the answer change if Lee were 62?",
+        "What if the loan ran for seven years?",
+        "How is the deemed distribution coded on Form 1099-R?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01196.mcq-explain-choices": 1,
+    "MCQ-REG-01196.mcq-concept": 1,
+    "MCQ-REG-01196.mcq-steps": 1
+  }
+}

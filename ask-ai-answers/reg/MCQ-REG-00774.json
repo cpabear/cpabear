@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00774",
+  "hash": "d4fb477cf971",
+  "answers": [
+    {
+      "id": "MCQ-REG-00774.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 93. The 12 family members count as one shareholder, and the estate and the charity count as one each: 90 + 1 + 1 + 1 = 93.\n\n**93.** This is the answer. Members of one family, a common ancestor, her lineal descendants up to six generations, and the spouses of all of them, count as a single shareholder for the 100-shareholder limit. The grandmother, her 3 children, their 3 spouses, and her 5 grandchildren are all one family. The estate and the §501(c)(3) charity are eligible shareholders that count as one each, and the 90 unrelated individuals count one by one.\n\n**95.** This counts each generation as its own shareholder: the grandmother, the children's generation, and the grandchildren's generation, so 90 + 3 + 1 + 1 = 95. The family rule spans all of the generations, up to six, so three generations are still one shareholder.\n\n**96.** This counts the 3 spouses separately: 90 + 1 for the blood relatives + 3 spouses + 1 + 1 = 96. Spouses of the common ancestor's descendants are members of the family, so they fold into the family's single count.\n\n**104.** This counts every family member separately: 90 + 12 + 1 + 1 = 104. That ignores the family rule entirely and would put Kodiak over the limit, ending its election.\n\nWith 93 shareholders, Kodiak could add 7 more unrelated shareholders before another sale would break the limit.",
+      "followups": [
+        "How many generations can one family span for this rule?",
+        "How would a QSST count toward the 100-shareholder limit?",
+        "What happens if Kodiak reaches 101 shareholders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00774.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how shareholders are counted for the 100-shareholder limit. The limit keeps S status for closely held businesses, but a family that spreads its stock among relatives over the years should not lose the election for that reason. So the Code treats a whole family as one shareholder.\n\nThe rule: an S corporation may have no more than 100 shareholders, and members of one family count as one. A family is a common ancestor, her lineal descendants up to six generations, and the spouses of all of them. Each other eligible shareholder, such as an estate or a §501(c)(3) charity, counts as one.\n\nApply it to Kodiak:\n\n| Shareholder | Persons | Count |\n|---|---:|---:|\n| Unrelated individuals | 90 | 90 |\n| The grandmother's family, spouses included | 12 | 1 |\n| Estate of a deceased shareholder | 1 | 1 |\n| §501(c)(3) public charity | 1 | 1 |\n| Total | | 93 |\n\nThe family spans three generations and includes three in-laws, but all 12 people are the common ancestor, the grandmother, her lineal descendants, or their spouses. That is why Kodiak has 93 shareholders, within the limit. See [Eligibility requirements](/reg/taxation-of-entities/s-corporation#eligibility-requirements).",
+      "followups": [
+        "Does an ESBT count as one shareholder?",
+        "Does a grantor trust count as a separate shareholder?",
+        "Would a sale to a nonresident alien end the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00774.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the shareholders who count one by one.** The 90 unrelated U.S. citizens: 90.\n2. **Find the common ancestor of the family.** The grandmother. Her children and grandchildren are her lineal descendants, and her children's spouses are spouses of descendants.\n3. **Collapse the family into one.** All 12 members, 3 generations and 3 in-laws, count as 1 shareholder.\n4. **Count the other eligible shareholders.** The estate is 1, and the §501(c)(3) charity is 1.\n5. **Add.** 90 + 1 + 1 + 1 = 93.\n6. **Check the limit.** 93 is no more than 100, so Kodiak keeps its election, with room for 7 more unrelated shareholders.\n\nOn the exam, when a shareholder table lists relatives, find the common ancestor first, then fold every descendant and every spouse into that one count before you add anything.",
+      "followups": [
+        "What if the grandchildren's spouses also owned stock?",
+        "What if a grandchild sold shares to an unrelated friend?",
+        "What if the estate passed its shares to three heirs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00774.mcq-explain-choices": 2,
+    "MCQ-REG-00774.mcq-concept": 2,
+    "MCQ-REG-00774.mcq-steps": 2
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00585",
+  "hash": "1e9c7ddf6794",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00585.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is by 9 a.m. on May 14; without undue delay. The GDPR's 72 hours run from when the controller becomes aware of the breach, 9 a.m. on May 11, and a high risk to the customers means they must be told without undue delay.\n\n**By 9 a.m. on May 14; without undue delay.** This is the answer. Under Article 33, Illini notifies the supervisory authority without undue delay and, where feasible, within 72 hours after becoming aware of the breach: 9 a.m. May 11 plus 72 hours is 9 a.m. May 14. Under Article 34, because the breach is likely to result in a high risk, Illini also tells the customers without undue delay.\n\n**By the evening of May 11; without undue delay.** This counts the 72 hours from the evening of May 8, when the attacker copied the records. The GDPR starts the clock when the controller becomes aware of the breach, not when the breach occurred.\n\n**By 9 a.m. on May 14; within 60 days of discovery.** The authority deadline is right, but 60 days from discovery is HIPAA's outer limit for notifying individuals. The GDPR sets no fixed period for individuals; it requires telling them without undue delay.\n\n**Within 60 days of discovery; within 60 days of discovery.** This applies HIPAA's 60 days to both. The GDPR gives the supervisory authority 72 hours and gives individuals nothing beyond \"without undue delay.\"\n\nThe date of the attack, May 8, is in the stem to tempt a count from the wrong starting point.",
+      "followups": [
+        "What if Illini cannot notify within 72 hours?",
+        "What must Illini's notice to the authority contain?",
+        "Would encryption have spared Illini from telling customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00585.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the GDPR's two notification duties and when each clock starts.\n\nThe GDPR asks two separate questions after a personal data breach, each with its own trigger and deadline:\n\n| Duty | Trigger | Deadline |\n|---|---|---|\n| Notify the supervisory authority (Article 33) | The breach is likely to result in a risk to individuals (the duty applies unless it is unlikely to) | Without undue delay and, where feasible, within 72 hours after becoming aware; a later notice must give reasons for the delay |\n| Tell the affected individuals (Article 34) | The breach is likely to result in a high risk to them | Without undue delay |\n\nTwo points do most of the work. First, the 72 hours start when the controller becomes **aware** of the breach, not when the attacker got in. An intrusion can go unnoticed for days or months, and the clock waits for the controller to know. Second, the deadline for individuals is not a number of days. It is \"without undue delay,\" and it applies only when the risk to them is high.\n\nIllini's attacker copied the records on the evening of May 8, but Illini became aware at 9 a.m. on May 11. Its 72 hours run to 9 a.m. on May 14. Unencrypted passport numbers for 20,000 customers create a high risk, which the stem confirms, so the customers must also be told without undue delay. The 60-day periods in the other choices come from HIPAA. See [Notification Deadlines the Plan Must Track](/isc/confidentiality-privacy-and-incident-response/incident-response#notification-deadlines-the-plan-must-track).",
+      "followups": [
+        "Must every GDPR breach be reported to the authority?",
+        "How does HIPAA define the day a breach is discovered?",
+        "Can Illini notify the authority in phases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00585.mcq-explain-choices": 1,
+    "MCQ-ISC-00585.mcq-concept": 1,
+    "MCQ-ISC-00585.mcq-remember": 1
+  }
+}

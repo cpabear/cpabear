@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00826",
+  "hash": "ca42c52622c1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00826.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $170,000. AMTI starts with regular taxable income, adds back deductions the AMT does not allow, adds preference items, and adjusts for timing differences such as depreciation.\n\n**$160,000.** This leaves out the $10,000 add-back for state and local taxes. Those taxes are not deductible for AMT, so whatever Logan deducted for regular tax goes back into AMTI.\n\n**$162,000.** This subtracts the $4,000 depreciation difference instead of adding it. Regular depreciation is faster than AMT depreciation in an asset's early years, so the excess is added. The adjustment turns negative only in later years, when AMT depreciation is the larger.\n\n**$164,000.** This leaves out the $6,000 of private activity bond interest. It is exempt from regular tax, but it is a tax preference item, and preferences are always added.\n\n**$170,000.** This is the answer: $150,000 + $10,000 + $6,000 + $4,000.\n\nTwo facts are left out on purpose. The $8,000 of charitable contributions is deductible for AMT too, so it stays deducted. The $5,000 of interest on general obligation bonds is not a preference item, so it stays out of both taxes.\n\n| Item | AMT treatment | Amount |\n|---|---|---|\n| Regular taxable income | Start | $150,000 |\n| State and local taxes | Add back | 10,000 |\n| Private activity bond interest | Add (preference) | 6,000 |\n| Depreciation difference | Add (early years) | 4,000 |\n| Charitable contributions | No change | 0 |\n| General obligation bond interest | No change | 0 |\n| AMTI | | $170,000 |",
+      "followups": [
+        "Which of these items create a minimum tax credit?",
+        "Would the standard deduction be added back if Logan took it?",
+        "When does the depreciation adjustment become negative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00826.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which items turn regular taxable income into alternative minimum taxable income.\n\nThe idea: the AMT takes back some benefits the regular tax gives. Some deductions are simply not allowed for AMT, some exempt income is taxed anyway, and some deductions are spread over more years. Each shows up as an adjustment or a preference.\n\nThe rule: state and local taxes deducted as an itemized deduction are added back, as is the standard deduction. Interest on private activity bonds is a preference item, always added. Depreciation is adjusted for the difference between the regular and AMT methods, which is positive while regular depreciation is faster and negative in later years. Charitable contributions remain deductible, and interest on other tax-exempt bonds, such as general obligation bonds, is not a preference.\n\nApplied to Logan: start at $150,000. Add back the $10,000 of state and local taxes, add the $6,000 of private activity bond interest, and add the $4,000 by which regular depreciation exceeds AMT depreciation. The charitable deduction and the general obligation bond interest do not change anything. AMTI is $170,000.\n\nThe chapter's table in [Common Adjustments and Preferences](/tcp/individual-compliance-and-tax-planning#common-adjustments-and-preferences) lists these items.",
+      "followups": [
+        "How is AMTI turned into the tentative minimum tax?",
+        "Why are preferences always positive but adjustments not?",
+        "Is the ISO bargain element an adjustment or a preference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00826.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with regular taxable income.** $150,000.\n2. **Add back state and local taxes.** They are not deductible for AMT: $150,000 + $10,000 = $160,000.\n3. **Leave the charitable deduction alone.** It is allowed for AMT.\n4. **Add private activity bond interest.** It is a preference item: $160,000 + $6,000 = $166,000.\n5. **Skip the general obligation bond interest.** It is not a preference.\n6. **Add the depreciation adjustment.** Regular depreciation exceeds AMT depreciation by $4,000: $166,000 + $4,000 = $170,000.\n\nThe answer is $170,000. On the exam, go through each itemized deduction and each exempt income item and ask whether the AMT allows it.",
+      "followups": [
+        "What would Logan's AMT exemption be for 2026?",
+        "What if AMT depreciation exceeded regular depreciation?",
+        "How would the answer change if Logan took the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00826.mcq-explain-choices": 1,
+    "MCQ-TCP-00826.mcq-concept": 1,
+    "MCQ-TCP-00826.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00384",
+  "hash": "f05d28452ccb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00384.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is credit standards; increase. Selling on credit to customers who once had to pay cash on delivery changes who gets credit, and riskier customers default more often.\n\n**Collection policy; increase.** Collection policy is how hard Grizzly pursues customers who pay late. Nothing in the stem changes that. The decision is about who may buy on credit in the first place, which is a credit standard.\n\n**Credit terms; increase.** Credit terms set how long customers have to pay and whether there is a discount for paying early. The stem says Grizzly's terms remain net 30, so the terms have not changed. That sentence is there to rule this choice out.\n\n**Credit standards; decrease.** The part changed is right, but the direction is backward. Lowering the bar for credit brings in customers with weaker credit ratings, who are more likely to default. Tighter standards would lower bad debts; looser ones raise them.\n\n**Credit standards; increase.** This is the answer. Credit standards decide who gets credit, and Grizzly has loosened them. It should gain sales from customers who used to pay cash, but those customers default more often, so bad debts rise. The change pays only if the added contribution margin exceeds the added bad debts, collection costs, and carrying cost of the larger receivables.",
+      "followups": [
+        "How would I price this change in dollars?",
+        "What if Grizzly also lengthened its terms to net 60?",
+        "Does looser credit also raise collection costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00384.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four parts of a credit policy and which way a change moves bad debts.\n\nA credit policy answers four separate questions. Each can be loosened to win sales or tightened to protect cash, and looser policy in any part brings the same trade-off: more sales, but also more bad debts, more collection costs, and more money tied up in receivables. Tighter policy does the reverse.\n\n| Part | Question it answers | A looser version |\n|---|---|---|\n| Credit standards | Who gets credit? | Selling on credit to weaker customers |\n| Credit terms | How long, and is there a discount? | Net 60 instead of net 30 |\n| Credit limits | How much may each customer owe? | Higher limits |\n| Collection policy | How hard are late payers pursued? | Pursuing them less hard |\n\nGrizzly now sells on credit to customers with weaker credit ratings who used to pay cash on delivery. That changes who qualifies for credit, so it is a change in credit standards. The terms stay net 30, so they have not changed. Weaker customers default more often, so bad debts rise, which makes the answer credit standards; increase.\n\nWhether the change is worth making is a separate calculation: the added contribution margin must exceed the added costs, as in [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
+      "followups": [
+        "What are the five Cs of credit?",
+        "Why do riskier customers raise carrying costs too?",
+        "How would an aging schedule reveal weaker customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00384.mcq-explain-choices": 1,
+    "MCQ-BAR-00384.mcq-concept": 1,
+    "MCQ-BAR-00384.mcq-remember": 1
+  }
+}

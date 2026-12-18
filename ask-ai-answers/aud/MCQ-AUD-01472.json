@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01472",
+  "hash": "277da4e97fae",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01472.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is evidence that Ursa's controller reviewed the December payroll registers. A one-month gap, modest reliance, and a control at Ursa over the processor's output call for little more than the bridge letter and Ursa's own monitoring.\n\n**A new SOC 1 Type 2 report for December.** Service organizations rarely time their reports to a customer's year-end, and they do not issue a new report to fill one customer's one-month gap. The mistake is thinking that only a service auditor's report can cover a gap. Bridge letters and procedures at the user entity serve that purpose.\n\n**Tests at the processor.** Procedures at the service organization are a way to get evidence when no suitable report exists or reliance is heavy. For one month, with modest reliance and a review at Ursa, they are more than the auditor needs.\n\n**None beyond the bridge letter.** This treats the bridge letter as an extension of the service auditor's opinion. It is not one. A bridge letter is a representation by the processor's management, which no CPA has examined and which carries no opinion, so the auditor treats it as inquiry evidence and decides what else it needs.\n\n**Evidence of the controller's review.** This is the answer. How much more the auditor needs depends on the length of the gap, the significance of the risks, the planned reliance, and the user entity's own controls over the outsourced processing. All point to a light response here: the bridge letter, supported by evidence that Ursa's review of the registers operated in December.\n\n| Factor | Here | Effect on evidence needed |\n|---|---|---|\n| Length of gap | One month | Less |\n| Planned reliance | Modest | Less |\n| Ursa's own controls | Review of every register | Less |",
+      "followups": [
+        "What would change if the gap were six months?",
+        "What does a bridge letter usually state?",
+        "Who signs a bridge letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01472.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a user auditor handles the gap between the end of a SOC report's period and the user entity's year-end. In plain English: the report tells the auditor how the controls worked for eleven months. For the twelfth, the auditor needs something else, and how much depends on the circumstances.\n\n**The rule.** If a Type 2 report's period does not cover the whole year, the user auditor obtains evidence about the remaining period. A frequent source is a bridge letter (also called a gap letter): a letter from service organization management stating whether there have been significant changes in the system or its controls since the report period ended, and whether management is aware of any deficiencies. A bridge letter is a representation, not a report by the service auditor, so the auditor treats it as inquiry evidence and decides what else it needs, considering the length of the gap, the significance of the risks, the extent of planned reliance, and the user entity's own controls. A short gap and modest reliance may call for little more than the bridge letter and the user entity's own monitoring; a long gap or heavy reliance calls for more.\n\n**Applied here.** Ursa's gap is December only, the auditor's reliance is modest, and Ursa's controller reviews every register before payment. So the auditor uses the bridge letter and obtains evidence that the controller's review operated in December.\n\nSee [Gap Periods and Bridge Letters](/aud/internal-control/soc-reports#gap-periods-and-bridge-letters).",
+      "followups": [
+        "What if the bridge letter reported a significant change?",
+        "Would heavy reliance change what the auditor needs for December?",
+        "Is a bridge letter ever examined by a CPA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01472.mcq-explain-choices": 1,
+    "MCQ-AUD-01472.mcq-concept": 1
+  }
+}

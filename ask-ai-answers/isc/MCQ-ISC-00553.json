@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00553",
+  "hash": "2fda1cfb6c7e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00553.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. Annualized loss expectancy is the single loss expectancy times the annualized rate of occurrence: $6,000,000 × 30% = $1,800,000 per breach, and once every four years is an ARO of 1 ÷ 4 = 0.25, so the ALE is $1,800,000 × 0.25 = $450,000.\n\n**$450,000.** This is the answer, computed above. It is the loss Kingfisher should expect from a breach of the database, on average, each year.\n\n**$1,500,000.** This multiplies the database's full value by the ARO: $6,000,000 × 0.25 = $1,500,000. It skips the exposure factor. A breach is expected to destroy only 30% of the database's value, so the loss per breach is $1,800,000, not $6,000,000.\n\n**$1,800,000.** This is the single loss expectancy, the loss from one breach. It stops a step short: the annualized figure multiplies the SLE by how often the breach is expected each year.\n\n**$7,200,000.** This multiplies the SLE by 4: $1,800,000 × 4 = $7,200,000. It treats \"once every four years\" as four times a year. The ARO is the number of occurrences per year, 1 ÷ 4 = 0.25.\n\nThe $5,000,000 insurance limit is there to distract. ALE measures the loss Kingfisher can expect, not what an insurer might repay, so the limit plays no part.",
+      "followups": [
+        "How would Kingfisher use the ALE to judge a control?",
+        "Could a control lower the SLE instead of the ARO?",
+        "Why does insurance not reduce the calculated ALE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00553.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests annualized loss expectancy (ALE), the measure organizations use to put a yearly number on breach risk.\n\nThe idea: one kind of breach might be very costly but rare, another cheap but frequent. To compare risks, and to decide how much a control is worth, organizations turn each risk into an expected loss per year. Three measures from quantitative risk analysis build it:\n\n| Measure | Meaning | Calculation |\n|---|---|---|\n| Single loss expectancy (SLE) | The expected loss from one occurrence | Asset value × exposure factor |\n| Annualized rate of occurrence (ARO) | How many times a year the event is expected | Once every five years is 0.2 |\n| Annualized loss expectancy (ALE) | The expected loss per year | SLE × ARO |\n\nThe exposure factor is the share of the asset's value one occurrence would destroy. The ARO is a rate per year, so an event expected less than once a year has an ARO below 1.\n\nFor Kingfisher, the SLE is $6,000,000 × 30% = $1,800,000. A breach once every four years is an ARO of 0.25. The ALE is $1,800,000 × 0.25 = $450,000. The insurance limit is not an input: ALE measures the expected loss, not what an insurer might repay. The answer is $450,000. See [Putting a Number on Breach Risk](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#putting-a-number-on-breach-risk).",
+      "followups": [
+        "How is a control's annual value calculated?",
+        "What ARO would a breach every ten years have?",
+        "How reliable are the inputs to these estimates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00553.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the single loss expectancy.** Multiply the asset value by the exposure factor, the share of the value one breach destroys: $6,000,000 × 30% = $1,800,000.\n2. **Convert the frequency to an annual rate.** \"Once every four years\" is 1 occurrence ÷ 4 years = 0.25 a year. That is the ARO.\n3. **Multiply to get the annualized loss expectancy.** ALE = SLE × ARO = $1,800,000 × 0.25 = $450,000.\n4. **Set aside what the formula does not use.** The $5,000,000 insurance limit is not an input. ALE measures the expected loss, not the insured part of it.\n5. **Check that the result makes sense.** A breach costs $1,800,000 and comes about every fourth year, so a quarter of that cost per year, $450,000, is reasonable.\n\nThe answer is $450,000.\n\nExam tip: write the ARO as a decimal before you multiply. \"Once every N years\" is 1 ÷ N, which is less than 1; multiplying by N instead gives $7,200,000, one of the wrong choices.",
+      "followups": [
+        "What ARO applies to an event expected three times a year?",
+        "How would encryption change the SLE or the ARO?",
+        "What is the exposure factor if a breach destroys everything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00553.mcq-explain-choices": 1,
+    "MCQ-ISC-00553.mcq-concept": 1,
+    "MCQ-ISC-00553.mcq-steps": 1
+  }
+}

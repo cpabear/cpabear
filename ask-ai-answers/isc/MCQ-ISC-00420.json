@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00420",
+  "hash": "b43cf721afa8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00420.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is IG1 and IG2 safeguards. Polar's IT staff, departments with different risk profiles, and sensitive customer data fit IG2, and because each Implementation Group builds on the one before it, IG2 consists of the IG1 safeguards plus those for greater risk exposure.\n\n**IG1 safeguards only.** IG1 is essential cyber hygiene for small organizations with limited IT and security expertise. Every organization should do it, but Polar's more complex environment and sensitive customer data call for IG2's added safeguards.\n\n**IG2 safeguards only.** This identifies the right group but misreads how the groups work. The Implementation Groups are cumulative: IG2 means IG1 plus the safeguards for greater risk exposure. An organization cannot adopt IG2 while skipping the essential hygiene of IG1.\n\n**IG1 and IG2 safeguards.** This is the answer. Polar has an IT staff managing its infrastructure, several departments with different risk profiles, and sensitive data, which describes an IG2 organization: more complex IT and more sensitive data. Adopting IG2 means implementing both sets.\n\n**IG1, IG2, and IG3 safeguards.** IG3 adds advanced safeguards for organizations with security specialists and data subject to regulatory oversight. The stem says Polar has neither: it employs no security specialists, and its data is not subject to special regulatory oversight.\n\nThe two facts Polar lacks, security specialists and regulated data, are there to rule out IG3. They are as important to the answer as the facts that point to IG2.",
+      "followups": [
+        "What kind of organization fits IG1?",
+        "What would push Polar into IG3?",
+        "How many CIS Controls are there in v8.1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00420.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the CIS Controls' Implementation Groups and the fact that they build on one another.\n\nThe idea: not every organization can do everything at once. CIS groups its safeguards so an organization can start with what matters most and add more as its risks and resources grow. The groups are layers, not alternatives.\n\n| Group | Typical organization | What it includes |\n|---|---|---|\n| **IG1** | Small, with limited IT and security expertise | Essential cyber hygiene: the minimum every organization should do |\n| **IG2** | More complex IT and more sensitive data | IG1 plus safeguards for greater risk exposure |\n| **IG3** | Security specialists and data subject to regulatory oversight | IG1 and IG2 plus advanced safeguards |\n\nThe chapter's shorthand is IG1 as essential hygiene, IG2 as intermediate, and IG3 as advanced.\n\nTwo steps place Polar. First, find the group. Polar has an IT staff managing infrastructure, departments with different risk profiles, and sensitive customer data, which matches IG2. It has no security specialists and no specially regulated data, so it does not reach IG3. Second, apply the rule that groups are cumulative: IG2 is the IG1 safeguards plus the IG2 safeguards. So Polar should implement the IG1 and IG2 safeguards. See [CIS Controls v8.1](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cis-controls-v81).",
+      "followups": [
+        "How does the CSF scale compared with Implementation Groups?",
+        "Which IG fits a 20-person firm with no IT staff?",
+        "What does essential cyber hygiene include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00420.mcq-explain-choices": 1,
+    "MCQ-ISC-00420.mcq-concept": 1,
+    "MCQ-ISC-00420.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01506",
+  "hash": "3dadfe211a96",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01506.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to test the IT general controls in Year 3 and verify that the control is unchanged. Under PCAOB standards the auditor needs evidence each year, and benchmarking lets that evidence come from current-year tests of the IT general controls plus a check that the control has not changed since the baseline.\n\n**Nothing, since the Year 1 tests may be used for two more audits.** This applies the AICPA rule for nonissuers, which lets the auditor use prior-audit evidence about an unchanged control in the next two audits. Cub is an issuer, and PCAOB standards have no three-year rotation: the auditor obtains evidence each year about the controls it relies on.\n\n**Ask Cub's IT manager whether the control changed after Year 1.** Inquiry alone is never sufficient evidence of operating effectiveness. Benchmarking requires the auditor to verify that the control has not changed, and that verification is reliable only when the IT general controls behind it are effective and tested.\n\n**Test the IT general controls in Year 3 and verify the control is unchanged.** This is the answer. With effective, currently tested controls over program changes, access to programs, and computer operations, and verification that the program and its table of discount rates have not changed since Year 1, Honeycomb may conclude that the control is still effective without retesting it.\n\n**Inspect the program change log and rely on the Year 2 tests of IT general controls.** The IT general controls must be tested again each year. Effective change controls in Year 2 do not show that nobody could change the program or the rate table in Year 3, and the change log is only as reliable as those controls.\n\nOne more limit: the baseline is not permanent. After a period that depends on the circumstances, Honeycomb tests the control again to set a new one.",
+      "followups": [
+        "Why doesn't benchmarking work for manual controls?",
+        "When must Honeycomb set a new baseline?",
+        "What makes purchased software well suited to benchmarking?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01506.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests benchmarking, the PCAOB strategy for carrying forward evidence about automated controls in an integrated audit.\n\nIn plain English: an automated control does the same thing every time unless its program or the data it uses changes. So once the auditor has tested it, the main question in later years is whether anything changed, and whether the controls that would prevent or reveal a change are working.\n\nThe rule (AS 2201, Appendix B): after testing an automated control to set a baseline, the auditor may conclude in a later year that it is still effective without repeating those tests if two things hold:\n\n1. The IT general controls over program changes, access to programs, and computer operations are effective and are tested again in the current year.\n2. The auditor verifies that the control's program has not changed since the baseline.\n\nThe auditor still obtains evidence each year, as PCAOB standards require; it simply comes from the IT general controls and the check for changes. Benchmarking does not apply to manual controls, and the baseline is reset after a period that depends on the circumstances.\n\nApplied to Cub: Honeycomb benchmarked the discount control in Year 2. In Year 3 it must again test the IT general controls and verify that the program and its rate table are unchanged. The Year 2 tests of the IT general controls do not carry over, and the AICPA's every-third-audit rotation does not apply to an issuer.\n\nSee [Benchmarking Automated Controls](/aud/audit-evidence-and-procedures/tests-of-controls#benchmarking-automated-controls).",
+      "followups": [
+        "What if Cub's IT general controls were deficient in Year 3?",
+        "How does the AICPA rule for prior-audit evidence differ?",
+        "What evidence shows that a program has not changed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01506.mcq-explain-choices": 1,
+    "MCQ-AUD-01506.mcq-concept": 1
+  }
+}

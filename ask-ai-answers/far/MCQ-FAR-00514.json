@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00514",
+  "hash": "14ba76737000",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00514.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. Grizzly's practice is to accept less than the stated price in such markets, so the $60,000 it expects to give up is an implicit price concession that reduces the transaction price. Collectibility is tested against the $240,000, which the customer can and will pay, and control transferred in December.\n\n**$0.** This tests collectibility against the $300,000 stated price and concludes there is no contract. The test applies to the amount Grizzly expects to be entitled to after the concession, $240,000, and the customer has the ability and intention to pay that.\n\n**$150,000.** This recognizes revenue only as cash arrives. Revenue follows the transfer of control, not collection. The customer obtained control of the units in December, so the whole transaction price is Year 1 revenue, and the unpaid $90,000 is a receivable.\n\n**$240,000.** This is the answer: $300,000 - $60,000 = $240,000, recognized when the units were delivered.\n\n**$300,000.** This uses the stated price: 1,000 units × $300. Grizzly's practice shows it will accept less, so the expected concession comes out of the transaction price before any revenue is recognized. It is not recognized as revenue and then written off as a credit loss.\n\nThe $180,000 cost of the units is cost of goods sold and does not affect revenue.",
+      "followups": [
+        "What if the customer later cannot pay the $240,000?",
+        "How is a price concession different from a credit loss?",
+        "Is the unpaid $90,000 a receivable or a contract asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00514.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "An **implicit price concession** is a discount the seller expects to give even though the contract does not state one. It can come from the seller's own plans, such as winning a new market, or from customers knowing it usually settles for less. Either way, the amount the seller expects to receive is variable, so the expected concession **reduces the transaction price**.\n\nThis matters in two places:\n\n1. **Step 1, collectibility.** The test that collection of substantially all of the consideration be probable is applied to the reduced amount, not the stated price. A customer that will not pay $300,000 but can and will pay $240,000 still has a contract with Grizzly.\n2. **Step 3, the transaction price.** Revenue is measured at the amount after the concession.\n\nThe contrast is a **credit loss**: a shortfall from the customer's inability to pay what it owes. That is credit loss expense, never a reduction of revenue.\n\nFor Grizzly, the stated price is 1,000 × $300 = $300,000. It expects to accept $240,000, so the $60,000 is an implicit price concession and the transaction price is $240,000. The customer obtained control in December, so Grizzly recognizes $240,000 of revenue in Year 1, whatever it has collected so far. See [Implicit Price Concessions](/far/special-topics-and-transactions/revenue-recognition#implicit-price-concessions).",
+      "followups": [
+        "What evidence shows a seller intends a price concession?",
+        "How would Grizzly record the sale and the cash received?",
+        "When would a shortfall be credit loss expense instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00514.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the stated price.** 1,000 units × $300 = $300,000.\n2. **Identify the implicit price concession.** Grizzly's practice in such markets is to accept $240,000. The $300,000 - $240,000 = $60,000 it expects to give up makes the consideration variable.\n3. **Determine the transaction price.** $300,000 - $60,000 = $240,000.\n4. **Test collectibility on that amount.** The customer has the ability and intention to pay $240,000, so the Step 1 criterion is met and a contract exists.\n5. **Find when control transfers.** The units were delivered in December, Year 1.\n6. **Recognize revenue.** $240,000 in Year 1. The $150,000 collected only splits it into cash and a $240,000 - $150,000 = $90,000 receivable.\n\nThe $180,000 cost of the units is there to distract from the revenue question; it is cost of goods sold.\n\nOn the exam, when a question says the seller \"expects to accept\" less than the contract price, cut the price before testing collectibility.",
+      "followups": [
+        "What gross profit does Grizzly report on this sale?",
+        "Would collecting the rest in Year 2 change Year 1 revenue?",
+        "Why isn't the $60,000 treated as a credit loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00514.mcq-explain-choices": 1,
+    "MCQ-FAR-00514.mcq-concept": 1,
+    "MCQ-FAR-00514.mcq-steps": 1
+  }
+}

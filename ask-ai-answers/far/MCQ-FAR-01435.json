@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01435",
+  "hash": "ba28a6f48ced",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01435.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0.33. Repaying a note with cash takes the same amount out of total liabilities and total assets, and subtracting the same amount from both parts of a ratio below 1.0 lowers it.\n\n**0.30.** This reduces liabilities to $600,000 but leaves total assets at $2,000,000: $600,000 ÷ $2,000,000. The note was paid with cash, so total assets also fall by $200,000. The entry has two sides, and both of them change the ratio.\n\n**0.33.** Liabilities fall to $800,000 - $200,000 = $600,000 and total assets to $2,000,000 - $200,000 = $1,800,000. $600,000 ÷ $1,800,000 = 0.33, so creditors now finance a third of Grizzly's assets.\n\n**0.40.** This is the ratio before the repayment, $800,000 ÷ $2,000,000. Equal changes to both parts leave a difference unchanged, but not a ratio. Because liabilities are smaller than assets, the same $200,000 is a larger share of the numerator, and the ratio falls.\n\n**0.50.** This divides liabilities of $600,000 by equity of $1,200,000, which is the debt-to-equity ratio after the repayment. The debt-to-assets ratio divides total liabilities by total assets. Equity is unchanged by the repayment, at $2,000,000 - $800,000 = $1,200,000.\n\nThe $300,000 of current liabilities is not needed: the debt-to-assets ratio uses total liabilities, so it does not matter whether the note was current or long-term.",
+      "followups": [
+        "How would the repayment affect Grizzly's current ratio?",
+        "What was Grizzly's debt-to-equity ratio before the repayment?",
+        "What if Grizzly issued stock to repay the note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01435.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the debt-to-assets ratio, also called the total debt ratio. It measures the share of a company's assets that creditors finance. A lower ratio means less reliance on debt and less risk.\n\nThe rule: debt-to-assets = total liabilities ÷ total assets. Both are balances at the same date, and the numerator includes every liability, current and long-term.\n\nTo find the effect of a transaction, trace both sides of the entry. Repaying a note with cash reduces liabilities (the note) by $200,000 and reduces assets (cash) by $200,000. Equity does not change.\n\nFor Grizzly, liabilities become $600,000 and assets $1,800,000, so the ratio falls from $800,000 ÷ $2,000,000 = 0.40 to $600,000 ÷ $1,800,000 = 0.33. The same amount comes out of both parts, but because liabilities are the smaller number, the cut is a larger share of them, and the ratio falls. This is the same arithmetic the chapter uses for the current ratio when a company pays a liability with cash.\n\nThe chapter's section on the [Debt-to-Assets Ratio](/far/specialized-reporting/financial-ratio-analysis#debt-to-assets-ratio) gives the formula, and [Debt-to-Equity Ratio](/far/specialized-reporting/financial-ratio-analysis#debt-to-equity-ratio) measures the same leverage from another angle.",
+      "followups": [
+        "How does signing a lease change the debt-to-assets ratio?",
+        "What does a debt-to-assets ratio of 0.60 mean?",
+        "How is debt-to-assets related to the equity multiplier?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01435.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the repayment.** Cash falls $200,000, notes payable fall $200,000, and equity is unchanged.\n2. **New total liabilities.** $800,000 - $200,000 = $600,000.\n3. **New total assets.** $2,000,000 - $200,000 = $1,800,000.\n4. **Divide.** $600,000 ÷ $1,800,000 = 0.33.\n5. **Compare.** Before the repayment the ratio was $800,000 ÷ $2,000,000 = 0.40. It fell because $200,000 is a larger share of liabilities than of assets.\n\nThe debt-to-assets ratio is 0.33, down from 0.40. On the exam, write the two sides of the entry before touching the ratio, so you never change only one part of it.",
+      "followups": [
+        "What would the ratio be after borrowing $200,000 instead?",
+        "What is Grizzly's equity multiplier after the repayment?",
+        "Would repaying a current note change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01435.mcq-explain-choices": 1,
+    "MCQ-FAR-01435.mcq-concept": 1,
+    "MCQ-FAR-01435.mcq-steps": 1
+  }
+}

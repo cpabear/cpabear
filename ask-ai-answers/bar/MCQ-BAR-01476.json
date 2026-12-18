@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01476",
+  "hash": "fae348ccc1d0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01476.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($150,000). When an integrated business is sold from a reporting unit, the goodwill that goes with it is a share of the unit's goodwill based on relative fair values.\n\n**($1,200,000).** This includes all $1,500,000 of the unit's goodwill in the carrying amount of Cub Couriers: $1,200,000 - $900,000 - $1,500,000. The rest of the unit stays with Polar and keeps benefiting from its goodwill, so only the business's share goes.\n\n**($150,000).** This is the answer. Cub Couriers is 30% of the unit's fair value, so $1,500,000 × 30% = $450,000 of goodwill goes with it: $1,200,000 - $900,000 - $450,000 = ($150,000).\n\n**($100,000).** This includes the $400,000 of goodwill recognized when Polar bought Cub Couriers: $1,200,000 - $900,000 - $400,000. That is the rule for a business that was never integrated into its reporting unit. Cub Couriers was fully integrated, so the rest of the unit has shared in the benefits of its goodwill, and the relative fair value rule applies.\n\n**$300,000.** This leaves goodwill out of the carrying amount disposed of: $1,200,000 - $900,000. Goodwill stays behind only when what is sold is not a business, such as a single warehouse. Cub Couriers is a business, so it takes a share of the unit's goodwill.\n\n| Situation | Goodwill that goes with the sale |\n|---|---|\n| Integrated business | Share based on relative fair values |\n| Business never integrated | Its own goodwill, at current carrying amount |\n| Assets that are not a business | None |",
+      "followups": [
+        "What happens to the $1,050,000 of goodwill left behind?",
+        "What if Cub Couriers had been run on its own?",
+        "What entry records this sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01476.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how goodwill is assigned to a business sold out of a reporting unit.\n\nGoodwill sits in a reporting unit as a whole. When part of the unit is sold, some of that goodwill leaves with it, and the measure of how much is the part's share of the unit's value.\n\nThe rules:\n\n- When a **business** within a reporting unit is sold, the goodwill included in its carrying amount is based on the **relative fair values** of the business sold and the part of the reporting unit kept.\n- The gain or loss is the price less the business's net assets and its allocated goodwill.\n- The goodwill left in the unit is then tested for impairment.\n- Two limits: assets that are not a business take no goodwill, and a business that was **never integrated** takes the current carrying amount of its own goodwill instead.\n\nApplied to Polar: Cub Couriers was fully integrated, so the never-integrated exception does not apply, even though Polar can trace $400,000 of goodwill to its acquisition. The business is 30% of the unit's fair value, so $450,000 of the $1,500,000 goes with it. The carrying amount disposed of is $900,000 + $450,000 = $1,350,000, and the $1,200,000 price gives a loss of $150,000. The remaining $1,050,000 is then tested for impairment.\n\nSee [Disposal of Part of a Reporting Unit](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#disposal-of-part-of-a-reporting-unit) and [When Goodwill Does Not Follow Relative Fair Values](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#when-goodwill-does-not-follow-relative-fair-values) in the chapter.",
+      "followups": [
+        "Why does integration change which goodwill goes with the sale?",
+        "How would selling one warehouse from this unit differ?",
+        "Why are fair values, not carrying amounts, used to allocate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01476.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the type of sale.** Cub Couriers is a business and was fully integrated, so the relative fair value rule applies.\n2. **Allocate goodwill.** $1,500,000 × 30% = $450,000.\n3. **Compute the carrying amount disposed of.** $900,000 of net assets + $450,000 of goodwill = $1,350,000.\n4. **Compute the gain or loss.** $1,200,000 - $1,350,000 = ($150,000), a loss.\n5. **Note what remains.** $1,500,000 - $450,000 = $1,050,000 of goodwill stays in the unit and is tested for impairment.\n\nThe loss is $150,000. On the exam, ask two questions before allocating goodwill: is it a business, and was it integrated?",
+      "followups": [
+        "What if Cub Couriers were 20% of the unit's fair value?",
+        "How is the loss presented in the income statement?",
+        "What if the remaining unit then fails the impairment test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01476.mcq-explain-choices": 1,
+    "MCQ-BAR-01476.mcq-concept": 1,
+    "MCQ-BAR-01476.mcq-steps": 1
+  }
+}

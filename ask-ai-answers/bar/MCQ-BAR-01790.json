@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01790",
+  "hash": "e299eccb572d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01790.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is debit Fund Balance (Assigned) and credit Fund Balance (Committed). The ordinance puts a stronger constraint on money that was already assigned, so the $200,000 moves from one classification to the other.\n\n**No entry, because total fund balance does not change.** Total fund balance is indeed unchanged, as it is in every reclassification. But each classification must show the amount that meets its definition, so moving money between classifications takes an entry. The chapter's examples record one for each commitment, assignment, and rescission.\n\n**Debit Unassigned; credit Committed.** This is the entry for committing unassigned money, as when the council commits money for a park renovation. Here the March assignment had already moved the $200,000 out of unassigned. Debiting unassigned again would leave the $200,000 in assigned and add it to committed, counting the project twice and understating unassigned fund balance.\n\n**Debit Committed; credit Assigned.** This reverses the direction. Fund balance classifications carry credit balances, so the classification that grows, committed, is credited, and the one that shrinks, assigned, is debited.\n\n**Debit Assigned; credit Committed.** This is the answer:\n\n```journal\nDr. Fund Balance (Assigned)[e] 200,000\nCr. Fund Balance (Committed)[e] 200,000\n```\n\nAfter it, the project shows $200,000 committed and nothing assigned, and unassigned fund balance is where it stood after the March assignment.",
+      "followups": [
+        "What entry recorded the March assignment?",
+        "What if the council later rescinds the commitment?",
+        "Does total fund balance change at any step?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01790.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests journal entries for reclassifying fund balance. The idea: the five classifications are separate accounts within fund balance, and when a constraint changes, the amount moves from one account to another.\n\nThe rule:\n\n- A reclassification debits the classification that shrinks and credits the one that grows, because fund balance accounts carry credit balances.\n- It never involves revenues or expenditures and never changes total fund balance.\n- Each amount sits in one classification only, the one that fits its constraint.\n\nApplied to Bear City: the March assignment recorded this entry:\n\n```journal\nDr. Fund Balance (Unassigned)[e] 200,000\nCr. Fund Balance (Assigned)[e] 200,000\n```\n\nIn September the council, the highest level of decision-making authority, acted by ordinance, so the same $200,000 is now committed. It moves out of assigned, not unassigned:\n\n```journal\nDr. Fund Balance (Assigned)[e] 200,000\nCr. Fund Balance (Committed)[e] 200,000\n```\n\nThe project ends September with $200,000 committed and nothing assigned, and unassigned fund balance is where it stood after March.\n\nThe chapter shows each kind of entry in [Journal Entries for Reclassifications](/bar/governmental-transactions-and-items/fund-balances-and-components#journal-entries-for-reclassifications).",
+      "followups": [
+        "What entry records year-end supplies under the consumption method?",
+        "How are classifications adjusted when committed money is spent?",
+        "Can the finance director move committed money back to assigned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01790.mcq-explain-choices": 1,
+    "MCQ-BAR-01790.mcq-concept": 1
+  }
+}

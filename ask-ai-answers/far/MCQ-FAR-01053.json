@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01053",
+  "hash": "7f90d7071885",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01053.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $54,000. Dividends are a financing outflow when paid, so start with the cash dividends declared, found from retained earnings, and adjust for the change in dividends payable.\n\n**$54,000.** This is the answer. Retained earnings show $400,000 + $150,000 - $40,000 stock dividend - $450,000 = $60,000 of cash dividends declared. Dividends payable rose by $6,000, so $6,000 of those declarations was still unpaid at year-end: $60,000 - $6,000 = $54,000.\n\n**$60,000.** This is the amount declared. The statement of cash flows reports dividends when they are paid, and the $6,000 increase in dividends payable shows that not all of the year's declarations were paid.\n\n**$66,000.** This adds the $6,000 increase in dividends payable instead of subtracting it. A growing payable means Polar paid less cash than it declared, the same logic as a growing accounts payable under the indirect method.\n\n**$94,000.** This forgets the stock dividend in the retained earnings analysis: $400,000 + $150,000 - $450,000 = $100,000, less $6,000. The stock dividend did reduce retained earnings, but it only moved amounts within equity and used no cash, so it is not part of the cash dividends.\n\nThe $30,000 of treasury stock is a separate financing outflow. It did not change retained earnings, so it plays no part in the computation.",
+      "followups": [
+        "Is a stock dividend reported anywhere in the statement?",
+        "What if dividends payable had decreased instead?",
+        "Why are dividends paid financing but interest paid operating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01053.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how dividends appear in the statement of cash flows. Dividends return resources to owners, so they are a financing activity, and the statement shows the cash that actually left during the year, not the amount the board declared.\n\nThe rule has two parts. Cash dividends paid are reported in financing activities. And because the statement reports dividends when paid, dividends declared are adjusted for the change in dividends payable: subtract an increase, add a decrease. When the declarations themselves are not given, they come from retained earnings: the beginning balance plus net income, less other reductions such as stock dividends, less the ending balance.\n\nApplied to Polar: retained earnings rose from $400,000 to $450,000. Net income added $150,000 and the stock dividend took out $40,000, so cash dividends declared were $400,000 + $150,000 - $40,000 - $450,000 = $60,000. Dividends payable grew from $12,000 to $18,000, so $6,000 of the declarations was unpaid at year-end. Dividends paid are $60,000 - $6,000 = $54,000.\n\nThe stock dividend uses no cash and appears nowhere in the statement, and the treasury stock purchase is a separate financing outflow. The chapter covers both in [Financing Activities](/far/financial-statement-presentation/statement-of-cash-flows#financing-activities).",
+      "followups": [
+        "Does a stock dividend need a noncash disclosure?",
+        "What other cash flows belong in financing activities?",
+        "How is a finance lease payment split between sections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01053.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find cash dividends declared from retained earnings.** $400,000 + $150,000 net income - $40,000 stock dividend - $450,000 ending balance = $60,000.\n2. **Find the change in dividends payable.** $18,000 - $12,000 = $6,000 increase.\n3. **Convert declared to paid.** An increase in the payable means part of the declarations was not paid: $60,000 - $6,000 = $54,000.\n4. **Set aside the other items.** The stock dividend used no cash, and the $30,000 of treasury stock is its own financing line.\n\nDividends paid are $54,000. Exam habit: when dividends declared are not given, rebuild them from retained earnings, and check whether any other entry, like a stock dividend, also reduced it.",
+      "followups": [
+        "What if dividends payable fell from $12,000 to $8,000?",
+        "How would a net loss change the retained earnings analysis?",
+        "Where would the $30,000 of treasury stock appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01053.mcq-explain-choices": 1,
+    "MCQ-FAR-01053.mcq-concept": 1,
+    "MCQ-FAR-01053.mcq-steps": 1
+  }
+}

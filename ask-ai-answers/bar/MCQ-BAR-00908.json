@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00908",
+  "hash": "b7aba8cfccd1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00908.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($1,300,000). The student loans are program loans, so making them, collecting principal, and collecting interest are operating cash flows, along with the payments to employees and suppliers: -$3,000,000 + $1,800,000 + $400,000 - $500,000 = -$1,300,000.\n\n**($1,300,000).** This is the answer. The fund exists to make these loans, so its lending is its operations. Loan activity is a net outflow of $3,000,000 - $1,800,000 - $400,000 = $800,000, and the $500,000 paid to employees and suppliers brings net cash used by operating activities to $1,300,000.\n\n**($1,210,000).** This adds the $90,000 of interest on idle cash: -$1,300,000 + $90,000 = -$1,210,000. The program loan exception covers only the loans that carry out the fund's purpose. Interest earned by investing idle cash is ordinary investment income, an investing inflow.\n\n**($700,000).** This adds the $600,000 transfer in: -$1,300,000 + $600,000 = -$700,000. A transfer from another fund that is not for capital purposes is a noncapital financing inflow, not an operating one.\n\n**($500,000).** This counts only the payments to employees and suppliers and treats the student loans and their interest as investing activities, as GASB 9 does for ordinary loans. Loans a fund makes to carry out its program are the exception: their cash flows are operating.",
+      "followups": [
+        "What is net cash from investing activities for this fund?",
+        "Is interest on student loans operating revenue too?",
+        "What if a water utility made a loan to a developer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00908.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **program loan** exception in GASB 9's cash flow categories.\n\nThe idea: for most proprietary funds, making a loan is like buying a bond, a way to invest spare cash, so it is an investing activity. But some funds exist to lend: a housing loan fund that makes home loans to first-time buyers, or a student loan fund. For them, lending is the business, so treating it as investing would hide their operations.\n\nThe rule: loans that carry out the fund's purpose are program loans. The cash the fund lends, the principal it collects, and the interest it receives on those loans are **operating** cash flows. Interest the same fund earns on other investments, such as idle cash in Treasury securities, is still an investing inflow. This matches the operating statement, where GASB 103 makes interest on program loans operating revenue because lending is the fund's principal ongoing operation.\n\nFor the student loan fund:\n\n| Cash flow | Amount | Category |\n|---|--:|---|\n| Loans made to students | ($3,000,000) | Operating |\n| Principal collected on student loans | 1,800,000 | Operating |\n| Interest collected on student loans | 400,000 | Operating |\n| Paid to employees and suppliers | (500,000) | Operating |\n| Interest on idle cash investments | 90,000 | Investing |\n| Transfer in from the General Fund | 600,000 | Noncapital financing |\n\nNet cash used by operating activities is $1,300,000. See [Program Loans](/bar/governmental-financial-statements/proprietary-funds-financial-statements#program-loans).",
+      "followups": [
+        "Why would a fund report negative operating cash flows here?",
+        "Why does GASB 9 normally treat loans as investing?",
+        "How does the housing loan fund example compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00908.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the program.** The fund exists to make low-interest loans to residents attending college, so the student loans are program loans.\n2. **Collect the operating items.** Loans made ($3,000,000), principal collected $1,800,000, interest collected $400,000, and paid to employees and suppliers ($500,000).\n3. **Net them.** -$3,000,000 + $1,800,000 + $400,000 - $500,000 = -$1,300,000.\n4. **Place the rest.** Interest on idle cash, $90,000, is investing. The transfer in, $600,000, is noncapital financing.\n\nThe answer is ($1,300,000), net cash used by operating activities.\n\nOn the exam, ask why the fund exists. If lending is its purpose, its loan cash flows are operating; if lending is a way to invest spare cash, they are investing.",
+      "followups": [
+        "What if the fund also lent to a local business?",
+        "Where would a transfer out to the General Fund go?",
+        "What is the fund's total change in cash for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00908.mcq-explain-choices": 1,
+    "MCQ-BAR-00908.mcq-concept": 1,
+    "MCQ-BAR-00908.mcq-steps": 1
+  }
+}

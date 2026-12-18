@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01572",
+  "hash": "a6738e9072a3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01572.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $78,000 loss. The cumulative translation adjustment is the plug that balances the translated balance sheet, and the year's adjustment is the change in that plug from the start of the year to the end.\n\n**$18,000 loss.** This treats the opening $30,000 credit as if it were a debit, so the balance seems to grow only from a $30,000 debit to a $48,000 debit. A credit that turns into a debit moves through zero: $30,000 to get there plus $48,000 beyond it.\n\n**$48,000 loss.** This is the ending balance, a $48,000 debit, reported as if it were the year's adjustment. The balance started the year as a $30,000 credit, so the year's change is larger than the ending balance.\n\n**$78,000 loss.** This is the answer. Retained earnings are $760,000 + $165,000 - $56,000 = $869,000. Net assets are CHF 1,200,000 × $1.08 = $1,296,000, and common stock is CHF 500,000 × $0.95 = $475,000. The ending CTA is $1,296,000 - $475,000 - $869,000 = a $48,000 debit, and moving from a $30,000 credit to a $48,000 debit is a $78,000 loss.\n\n**$80,000 loss.** This translates the dividends at the $1.08 year-end rate, $54,000 instead of $56,000. That overstates retained earnings by $2,000 and makes the debit plug $2,000 larger. Dividends take the rate on the declaration date, $1.12.\n\nA direct check confirms the answer. Opening net assets of CHF 1,100,000 lost $0.07 a franc, or $77,000. The year's income, translated at $1.10, lost $0.02 a franc, or $3,000. The dividends left at $1.12, before the franc fell to $1.08, and escaped $2,000 of the fall: $77,000 + $3,000 - $2,000 = $78,000. The franc weakened, so a loss is what you should expect.",
+      "followups": [
+        "How would the answer change if the franc had strengthened?",
+        "Why are dividends translated at the declaration-date rate?",
+        "Where does the $48,000 debit appear in Bear's balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01572.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the year's translation adjustment comes out of the translated balance sheet, the way the chapter's Grizzly example works it.\n\nIn plain English: translation puts assets and liabilities at the current rate, but keeps common stock at its historical rate and builds retained earnings from translated income and dividends. Those pieces no longer add up, and the gap is the cumulative translation adjustment (CTA) in AOCI. Each year's translation adjustment in OCI is simply how much that gap changed.\n\nThe rule, step by step:\n\n- Net income at the average rate, dividends at the declaration-date rate.\n- Retained earnings carried forward: beginning dollars, plus net income, minus dividends.\n- Net assets at the current rate; common stock at its historical rate.\n- CTA = net assets - common stock - retained earnings.\n- Year's adjustment = ending CTA - beginning CTA.\n\nApplied to Alpine Bear: net income is $165,000 and dividends $56,000, so retained earnings are $869,000. Net assets are $1,296,000 and common stock $475,000, so the ending CTA is a $48,000 debit. It began as a $30,000 credit, so the year's adjustment is a $78,000 loss. The franc fell from $1.15 to $1.08, and a weaker functional currency shrinks the dollar value of positive net assets, which is why the result is a loss.\n\nThe chapter's [Example: Bear Co. Translates Grizzly Ltd.](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#example-bear-co-translates-grizzly-ltd) shows the same steps, along with the direct check by rate changes.",
+      "followups": [
+        "What if Alpine Bear had issued new stock during Year 3?",
+        "Can I compute the adjustment without the balance sheet?",
+        "Why does common stock stay at the historical rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01572.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Translate net income at the average rate.** CHF 150,000 × $1.10 = $165,000.\n2. **Translate dividends at the declaration-date rate.** CHF 50,000 × $1.12 = $56,000.\n3. **Roll retained earnings forward.** $760,000 + $165,000 - $56,000 = $869,000.\n4. **Translate net assets at the year-end rate.** (CHF 2,000,000 - CHF 800,000) × $1.08 = $1,296,000.\n5. **Keep common stock at its historical rate.** CHF 500,000 × $0.95 = $475,000.\n6. **Plug the ending CTA.** $1,296,000 - $475,000 - $869,000 = -$48,000, a $48,000 debit.\n7. **Take the change for the year.** From a $30,000 credit to a $48,000 debit: $30,000 + $48,000 = a $78,000 loss.\n\nThe translation adjustment is a $78,000 loss in OCI. On the exam, write \"debit\" or \"credit\" beside the beginning and ending CTA before you subtract, so the sign cannot slip.",
+      "followups": [
+        "How do I check this using the rate changes instead?",
+        "What if the dividends were declared at year-end?",
+        "Does the January 1 rate matter for this method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01572.mcq-explain-choices": 1,
+    "MCQ-BAR-01572.mcq-concept": 1,
+    "MCQ-BAR-01572.mcq-steps": 1
+  }
+}

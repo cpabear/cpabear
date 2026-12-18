@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00142",
+  "hash": "0ae21bd4a825",
+  "answers": [
+    {
+      "id": "MCQ-REG-00142.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. The $10,000-a-day clause is a penalty, so it is void, and Bear recovers its ordinary compensatory damages, the $12,000 it proved.\n\n**$0.** This treats the void clause as leaving Bear with no remedy. Striking a penalty removes only the agreed amount. Cub still breached by finishing 10 days late, and Bear may recover the actual damages it proves.\n\n**$10,000.** This uses the parties' estimate: 10 days × $1,000 = $10,000. The estimate shows that the clause is excessive, but once the clause is set aside, Bear recovers its actual proven damages, not the estimate.\n\n**$12,000.** This is the answer. A liquidated damages clause is enforceable only if actual damages were hard to estimate and the amount is reasonable. Both parties expected delay to cost Bear about $1,000 a day, and the clause charges $10,000 a day, ten times that, so it is a penalty. Bear's compensatory damages are the $12,000 of lost profits and extra rent it proved.\n\n**$100,000.** This enforces the clause: 10 days × $10,000 = $100,000. A liquidated damages amount that is unreasonably large compared with the expected harm is a penalty and is not enforced.",
+      "followups": [
+        "Could Bear recover punitive damages for the delay?",
+        "How do consequential damages differ from compensatory ones?",
+        "What remedies are available besides money damages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00142.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a contract can set its own damages.\n\nParties sometimes agree in advance on the damages for a breach, often a daily amount for late completion. That is a liquidated damages clause, and courts enforce it when it is a fair forecast of harm that would be hard to measure later. But contract damages are meant to compensate, not punish, so a clause that sets an amount far beyond the expected loss is a penalty, and a penalty is void.\n\nThe rule: a liquidated damages clause is enforceable if actual damages were hard to estimate and the amount is reasonable. If the amount is excessive, the clause is void, and the injured party falls back on compensatory damages, which put it where it would have been if the contract had been performed.\n\n| | Liquidated damages | Penalty |\n|---|---|---|\n| Amount | A reasonable forecast of hard-to-estimate harm | Unreasonably large compared with the expected harm |\n| Enforced? | Yes | No; the injured party recovers its actual damages instead |\n\nWhen Bear and Cub signed, both expected delay to cost Bear about $1,000 a day. A clause charging $10,000 a day is ten times that, so it is a penalty. Bear recovers what it proves the 10-day delay actually cost: $12,000 of lost profits and extra rent. See [Remedies for Breach](/reg/business-law/contracts#remedies-for-breach).",
+      "followups": [
+        "What if Bear's real loss had been $150,000?",
+        "Are lost profits always recoverable?",
+        "Did Bear have a duty to limit its delay losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00142.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare the clause with the expected harm.** The clause charges $10,000 a day. When the contract was signed, both parties expected delay to cost Bear about $1,000 a day: $10,000 ÷ $1,000 = 10 times the expected loss.\n2. **Classify the clause.** Liquidated damages must be a reasonable amount. Ten times the expected harm is unreasonable, so the clause is a penalty and is void.\n3. **Fall back on compensatory damages.** Bear still has a claim for Cub's late completion. Compensatory damages put Bear where it would have been if Cub had finished on time.\n4. **Use the damages Bear proved.** The 10-day delay cost Bear $12,000 in lost profits and extra rent.\n5. **Answer.** Bear recovers $12,000. The clause's 10 × $10,000 = $100,000 is not enforced, and the parties' estimate of 10 × $1,000 = $10,000 is not the measure either.\n\nOn the exam, a void penalty clause never means $0. The injured party still recovers the actual damages it proves.",
+      "followups": [
+        "What if the clause had set $1,000 a day?",
+        "What if Bear had proved $8,000 of damages?",
+        "What if both parties had expected $9,000 a day?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00142.mcq-explain-choices": 1,
+    "MCQ-REG-00142.mcq-concept": 1,
+    "MCQ-REG-00142.mcq-steps": 1
+  }
+}

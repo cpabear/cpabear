@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00931",
+  "hash": "eccb3a6515b3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00931.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As revenue and expenditures in a governmental fund.\" Liability for disallowed costs is direct financial involvement, so Bear City is more than a cash conduit, and the grant is its own.\n\n**As additions and deductions in a custodial fund.** This is the treatment for a cash conduit, a government with neither administrative nor direct financial involvement. Bear City has no administrative involvement, but its liability to the federal agency for disallowed costs is direct financial involvement.\n\n**As additions and deductions in a private-purpose trust fund.** A grant with direct financial involvement is not a fiduciary activity at all. And even a cash conduit grant, which is not held in a trust, would go in a custodial fund.\n\n**As a liability in the general fund, with no revenue.** This treats the grant as money owed to the district. Once the city has direct financial involvement, the grant is its own revenue, and passing it on to the district is an expenditure.\n\n**As revenue and expenditures in a governmental fund.** This is the answer. Bear City reports $1,500,000 of grant revenue, and $1,500,000 of expenditures when it passes the money to the transit district, usually in a special revenue fund.",
+      "followups": [
+        "What other facts count as direct financial involvement?",
+        "What would make Bear City a cash conduit here?",
+        "How does administrative involvement differ from financial involvement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00931.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests GASB Statement No. 24's test for pass-through grants.\n\nThe idea: a government that receives a grant and hands it to someone else might be a mere courier, or it might be a participant in the program. A courier reports the money as passing through its hands; a participant reports it as its own revenue and spending. The test is whether the government is involved beyond handing over the cash.\n\n| Type of involvement | Examples |\n|---|---|\n| Administrative involvement | Monitoring secondary recipients for compliance; choosing eligible recipients or projects; discretion over how the money is allocated |\n| Direct financial involvement | Paying some program costs under a matching requirement; being liable for disallowed costs |\n\nWith **either** kind, the grant is the government's own: revenue when received, and expenditures when passed on, usually in a special revenue fund. With **neither**, the government is a **cash conduit**, and the grant is a fiduciary activity reported as additions and deductions in a custodial fund.\n\nBear City does not monitor the transit district, has no matching requirement, and has no discretion over the money, so it has no administrative involvement. But the grant agreement makes it liable for disallowed costs, which is direct financial involvement, and one kind is enough:\n\n```journal\nDr. Cash[a] 1,500,000\nCr. Grant Revenue[r] 1,500,000\n```\n\n```journal\nDr. Expenditures (grant to transit district)[xp] 1,500,000\nCr. Cash[a] 1,500,000\n```\n\nSee [Pass-Through Grants](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#pass-through-grants).",
+      "followups": [
+        "How would a cash conduit record the grant?",
+        "Why does choosing the recipient count as involvement?",
+        "Would a proprietary fund report expenses instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00931.mcq-explain-choices": 1,
+    "MCQ-BAR-00931.mcq-concept": 1,
+    "MCQ-BAR-00931.mcq-remember": 1
+  }
+}

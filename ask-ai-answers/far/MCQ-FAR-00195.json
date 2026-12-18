@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00195",
+  "hash": "b379eaf5265c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00195.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,500: the $50,000 cash price plus two years of interest at 10%, which is the $66,550 face amount less the $6,050 of discount still unamortized.\n\n**$55,000.** This is the carrying amount after one year: $50,000 + $50,000 × 10% = $55,000. By December 31, Year 2, Grizzly has recognized a second year of interest, $55,000 × 10% = $5,500.\n\n**$60,500.** This is the answer. Grizzly records the note at the $50,000 cash price, with a $66,550 - $50,000 = $16,550 discount. Year 1 interest is $5,000, bringing the carrying amount to $55,000, and Year 2 interest is $5,500, bringing it to $60,500. The unamortized discount is $66,550 - $60,500 = $6,050.\n\n**$61,033.** This amortizes the $16,550 discount on a straight-line basis, $16,550 ÷ 3 = $5,517 a year, so the carrying amount is $50,000 + 2 × $5,517 = $61,033. The effective interest method applies 10% to the carrying amount, so less interest is recognized in the early years, when the carrying amount is smallest.\n\n**$66,550.** This reports the note at its face amount, with the unamortized discount shown elsewhere, such as a deferred credit. The discount is a direct deduction from the face amount of the note, so the note appears at its carrying amount.\n\nOn the balance sheet, Grizzly presents:\n\n| Item | Amount |\n|---|---:|\n| Note receivable, face | $66,550 |\n| Less: unamortized discount | (6,050) |\n| **Note receivable, net** | **$60,500** |",
+      "followups": [
+        "What interest income does Grizzly report for Year 3?",
+        "Is the note current at December 31, Year 2?",
+        "How was the 10% rate found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00195.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a note recorded at a cash price is carried forward under the effective interest method and presented on the balance sheet.\n\nThe idea in plain English: Grizzly's engagement was worth $50,000 in cash. By accepting a $66,550 note due in three years, Grizzly also made the client a loan, and the extra $16,550 is the interest on it.\n\nThe rules:\n\n- **Initial amount.** When the goods or services have an established cash price, the note is recorded at that price, and the rest of the face is a discount.\n- **Interest.** The rate that discounts the note to the cash price, its **implicit rate**, drives interest income under the effective interest method: each year, the rate times the carrying amount at the start of the year. Here, $50,000 × 1.10 × 1.10 × 1.10 = $66,550, so the rate is 10%.\n- **Presentation.** The unamortized discount is a direct deduction from the face amount of the note, not a separate liability or deferred credit.\n\nGrizzly's carrying amount grows like this:\n\n| Year | Carrying amount, start | Interest at 10% | Carrying amount, end |\n|---|---:|---:|---:|\n| 1 | $50,000 | $5,000 | $55,000 |\n| 2 | 55,000 | 5,500 | 60,500 |\n| 3 | 60,500 | 6,050 | 66,550 |\n\nAt December 31, Year 2, the note is reported at $66,550 less $6,050 of unamortized discount, or $60,500. See [Using the Cash Price to Value a Note](/far/assets/cash-and-receivables#using-the-cash-price-to-value-a-note).",
+      "followups": [
+        "What revenue did Grizzly record on January 1, Year 1?",
+        "Why can't the discount be shown as a deferred credit?",
+        "What if there were no established cash price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00195.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the note at the cash price.** Carrying amount on January 1, Year 1: $50,000.\n2. **Find the discount.** $66,550 - $50,000 = $16,550, all of it interest.\n3. **Compute Year 1 interest.** $50,000 × 10% = $5,000. Carrying amount: $50,000 + $5,000 = $55,000.\n4. **Compute Year 2 interest.** $55,000 × 10% = $5,500. Carrying amount: $55,000 + $5,500 = $60,500.\n5. **Check against the discount.** Unamortized discount: $16,550 - $5,000 - $5,500 = $6,050, and $66,550 - $6,050 = $60,500.\n6. **Answer.** Report the note at $60,500, net of the discount.\n\nAs a final check, Year 3 interest of $60,500 × 10% = $6,050 brings the carrying amount to exactly $66,550 at maturity.\n\nOn the exam, for a note with no stated interest, the carrying amount under the effective interest method is just compounding: the starting amount times one plus the rate for each year that has passed, here $50,000 × 1.10 × 1.10 = $60,500.",
+      "followups": [
+        "What would the straight-line method report instead?",
+        "What is the journal entry for Year 2 interest?",
+        "Why does interest grow each year under this method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00195.mcq-explain-choices": 1,
+    "MCQ-FAR-00195.mcq-concept": 1,
+    "MCQ-FAR-00195.mcq-steps": 1
+  }
+}

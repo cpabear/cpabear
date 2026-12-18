@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00408",
+  "hash": "6e4935ffc208",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00408.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the discounted bank loan. Its effective rate, 8% ÷ (1 - 0.08) = 8.70%, is the lowest of the four once each source's cost is divided by the money Kodiak can actually use.\n\n**The bank loan with a compensating balance.** Its 7.5% stated rate is the lowest, but Kodiak must leave 20% of what it borrows on deposit and keeps no other money at this bank, so it can use only 80%. The effective rate is 7.5% ÷ (1 - 0.20) = 9.38%.\n\n**Factoring the receivables.** The net annual cost, after savings, is $46,000 on an advance of $500,000: $46,000 ÷ $500,000 = 9.20%. That beats the compensating balance loan but not the discounted loan.\n\n**Skipping the trade discount.** Skipping 1/10, net 40 and paying on day 40 costs 0.01 ÷ 0.99 × 365 ÷ 30 = 1.010% × 12.17 = 12.29%, the most expensive of the four.\n\n**The discounted bank loan.** This is the answer. The bank deducts the 8% interest up front, so Kodiak can use only 92% of the face amount: 8% ÷ 0.92 = 8.70%.\n\nThe ranking is 8.70%, 9.20%, 9.38%, and 12.29%. The lowest stated rate is not the lowest cost: the compensating balance pushes the 7.5% loan above the 8% discounted loan.",
+      "followups": [
+        "What if Kodiak already kept 20% at the bank?",
+        "How would a discounted loan with a compensating balance work?",
+        "Why does factoring's cost subtract savings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00408.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one measure that puts every short-term source on the same footing: the effective annual rate.\n\nStated rates are not comparable, because terms change how much money the borrower can actually use and what it really pays. A compensating balance leaves part of the loan on deposit. A discounted loan deducts the interest up front. Factoring comes with fees and savings. A trade discount is a cost per period, not per year. The fix is the same for all of them: annual cost, net of any savings, divided by the money the company can actually use.\n\n| Source | Computation | Effective rate |\n|---|---|---:|\n| Discounted bank loan | 8% ÷ (1 - 0.08) | 8.70% |\n| Factoring | $46,000 ÷ $500,000 | 9.20% |\n| Bank loan, 20% compensating balance | 7.5% ÷ (1 - 0.20) | 9.38% |\n| Skipping 1/10, net 40 | 0.01 ÷ 0.99 × 365 ÷ 30 | 12.29% |\n\nThe discounted bank loan is cheapest. The compensating balance formula applies because Kodiak keeps no other money at that bank; if it already kept a balance there for its own needs, that loan would cost less. Rates also differ in quality: factoring buys credit protection and collection services along with the money. See [Comparing Short-Term Financing Sources](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#comparing-short-term-financing-sources).",
+      "followups": [
+        "Is commercial paper cheaper than these sources?",
+        "Why might factoring be worth a higher rate?",
+        "What does stretching payables really cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00408.mcq-explain-choices": 1,
+    "MCQ-BAR-00408.mcq-concept": 1,
+    "MCQ-BAR-00408.mcq-remember": 1
+  }
+}

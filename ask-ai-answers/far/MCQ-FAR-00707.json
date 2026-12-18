@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00707",
+  "hash": "d35ea9cf23c6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00707.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A trademark it acquired but does not plan to use.\" Highest and best use applies only to nonfinancial assets, and the trademark is the only nonfinancial asset among the choices.\n\n**Corporate bonds it holds as an available-for-sale investment.** Bonds are financial assets, and highest and best use does not apply to them. They are measured at the price market participants would pay for them as they are.\n\n**Listed shares it holds as an investment.** Shares are financial assets too, so highest and best use does not apply. They are measured at their quoted price times the number held.\n\n**A trademark it acquired but does not plan to use.** This is the answer. A trademark is a nonfinancial asset, an intangible, so its fair value assumes its highest and best use by market participants: the use that is physically possible, legally permissible, and financially feasible and that produces the highest value. Bear's plan not to use it does not lower its fair value.\n\n**Its own bonds payable, measured at fair value.** Highest and best use does not apply to liabilities. A liability is measured at the price that would be paid to transfer it to a market participant.\n\nThe phrase \"does not plan to use\" is the lure: it suggests the trademark is worth little to Bear. Fair value ignores the entity's own plans, so market participants' best use sets the value.",
+      "followups": [
+        "How is an unused asset from a business combination valued?",
+        "Can highest and best use combine an asset with others?",
+        "How are Bear's bonds payable measured at fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00707.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the scope of the highest and best use concept.\n\nFor a **nonfinancial asset**, such as land, a building, equipment, or an intangible asset, fair value assumes market participants put the asset to its highest and best use: the use that is physically possible, legally permissible, and financially feasible, and that produces the highest value. The use may be on its own or in combination with other assets. The entity's current use is presumed to be the highest and best use unless market or other factors suggest a different use would be worth more, and the entity's own plans do not matter.\n\nThe concept does **not** apply to:\n\n- **Financial assets**, such as bonds and shares, which are measured at the price market participants would pay for them\n- **Liabilities**, which are measured at the price that would be paid to transfer them to a market participant\n\nOf Bear's four items, only the trademark is a nonfinancial asset. Its fair value assumes the best use a market participant could make of it, even though Bear does not plan to use it. The chapter makes the same point about an asset acquired in a business combination that the acquirer does not plan to use: it is still measured at the value market participants would get from it. See [Highest and Best Use](/far/special-topics-and-transactions/fair-value-measurement#highest-and-best-use).",
+      "followups": [
+        "Is the current use always presumed to be best?",
+        "What makes a use legally permissible?",
+        "Why are liabilities measured at a transfer price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00707.mcq-explain-choices": 1,
+    "MCQ-FAR-00707.mcq-concept": 1,
+    "MCQ-FAR-00707.mcq-remember": 1
+  }
+}

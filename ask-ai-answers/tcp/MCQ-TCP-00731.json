@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00731",
+  "hash": "78dfef595389",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00731.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $66,000. Gain is measured from the tax basis, and §1245 recaptures the tax depreciation, §179 included, up to that gain.\n\n**$6,000.** This is the draft's gain, computed from book basis: $120,000 - $36,000 of straight-line book depreciation = $84,000, and $90,000 - $84,000 = $6,000. The return needs the tax basis, which reflects the $96,000 of tax depreciation.\n\n**$36,000.** This limits recapture to the book depreciation. Recapture is measured by the depreciation taken for tax purposes, and the book figure has no role on the return.\n\n**$66,000.** This is the answer. The tax basis is $120,000 - $96,000 = $24,000, so the gain is $90,000 - $24,000 = $66,000. Section 1245 recaptures all depreciation, §179 and bonus included, up to the gain, and $66,000 is less than $96,000, so all of it is ordinary income, computed in Part III of Form 4797.\n\n**$96,000.** This recaptures all of the tax depreciation. Recapture is the lesser of the depreciation or the gain, and the gain is only $66,000.\n\nThe straight-line book depreciation is there to pull the reviewer into the books. It does not enter any tax computation.",
+      "followups": [
+        "What if Grizzly had sold the machine for $130,000?",
+        "Does bonus depreciation count as §1245 recapture too?",
+        "Why do book and tax basis differ so much?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00731.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests where adjusted basis comes from, and what §1245 recaptures.\n\nBook and tax depreciation follow different rules. Book depreciation is usually straight-line over a useful life. Tax depreciation includes bonus depreciation, §179 expensing, and MACRS, so tax basis is often far below book value. The return reports a tax gain, so the adjusted basis must come from the tax fixed-asset records, never the books.\n\n| Grizzly's machine | Book | Tax |\n|---|---:|---:|\n| Cost | $120,000 | $120,000 |\n| Depreciation through the sale | (36,000) | (96,000) |\n| Adjusted basis | $84,000 | $24,000 |\n| Gain on a $90,000 sale | $6,000 | $66,000 |\n\nThen character. A machine is §1245 property, and §1245 recaptures all depreciation, bonus and §179 included, as ordinary income up to the gain. The lesser of the $66,000 gain or the $96,000 of tax depreciation is $66,000, so the whole gain is ordinary income, computed in Form 4797, Part III.\n\nThe draft's $6,000 understates the gain by $60,000, exactly the difference between tax and book depreciation. The answer is $66,000. See [Accuracy: Amount Realized and Adjusted Basis](/tcp/property-transactions/how-to-review-asset-disposition-schedules#accuracy-amount-realized-and-adjusted-basis).",
+      "followups": [
+        "When would part of this gain be §1231 gain?",
+        "Which software check catches book basis on Form 4797?",
+        "Why is tax basis often zero for recent equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00731.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Take basis from the tax ledger.** $120,000 cost - $96,000 of tax depreciation = $24,000. Set aside the $36,000 of book depreciation.\n2. **Compute the gain.** $90,000 - $24,000 = $66,000.\n3. **Find the recapture limit.** Section 1245 recaptures the lesser of the gain or the depreciation, §179 included: lesser of $66,000 or $96,000 = $66,000.\n4. **Split the gain.** $66,000 of §1245 ordinary income, and $66,000 - $66,000 = $0 of §1231 gain.\n\nAnswer: $66,000.\n\nA quick check for equipment: when the price is below the original cost, the whole gain is recapture. Here $90,000 is below the $120,000 cost.",
+      "followups": [
+        "How does depreciation the client missed affect the gain?",
+        "What if the machine had been held one year or less?",
+        "Where does Part III recapture end up on Form 4797?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00731.mcq-explain-choices": 2,
+    "MCQ-TCP-00731.mcq-concept": 2,
+    "MCQ-TCP-00731.mcq-steps": 2
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01725",
+  "hash": "35d8233472b1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01725.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is at least by function, such as public safety. GASB 103 lists program expenses, at a minimum by function, among the elements the financial summary takes from the statement of activities.\n\n**As a single total for all governmental activities.** The financial summary is condensed, which makes one total tempting. But GASB 103 sets a floor: program expenses at least by function. Total expenses then appear as a separate line after them.\n\n**By object, such as salaries and supplies.** The financial summary is drawn from the government-wide statement of activities, which reports expenses by function. A breakdown by object, such as salaries, supplies, and utilities, is not what GASB requires, and it would not tell readers which services the money paid for.\n\n**Separately for each major governmental fund.** The financial summary is government-wide, with columns for governmental and business-type activities and for the current and prior years. Major funds come later, in the detailed analyses, which explain why each major fund's balance and results changed.\n\n**At least by function, such as public safety.** This is the answer. Panda City shows the expenses of its five functions, general government, public safety, public works, culture and recreation, and interest on long-term debt, for the current year beside the prior year.\n\nThe statement of activities elements in the financial summary:\n\n| Revenues | Expenses and other items |\n|---|---|\n| Program revenues by major source | Program expenses at least by function |\n| General revenues by major source | Total expenses |\n| Total revenues | Contributions to endowments, transfers, unusual or infrequent items |\n| | Beginning net position, change in net position, ending net position |",
+      "followups": [
+        "How should the summary present program revenues?",
+        "Are transfers shown in the financial summary?",
+        "Where are major funds analyzed in MD&A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01725.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the financial summary condenses the statement of activities. The idea: the summary is a shortened version of the government-wide statements, with this year beside last year, but it keeps enough detail for readers to see which kinds of services cost more or less.\n\nThe rule: under GASB 103, the financial summary presents these elements from the statement of activities, for governmental and business-type activities:\n\n- Program revenues by major source, and general revenues by major source.\n- Total revenues.\n- Program expenses, at least by function.\n- Total expenses.\n- Contributions to endowments, transfers, and unusual or infrequent items.\n- Beginning net position, change in net position, and ending net position.\n\n\"At least by function\" is a minimum. A government may show more detail, but it may not shrink program expenses into a single total, and the summary comes from the government-wide statements, not from the funds.\n\nApplied to Panda City: its statement of activities reports expenses for five functions, so the financial summary shows each one, such as public safety and public works, for the current and prior years. The four major funds do not get columns here; they are covered in the detailed analyses.\n\nThe chapter's section [Section 2: Financial Summary](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-2-financial-summary) shows Panda City's condensed statement of activities with its functions listed.",
+      "followups": [
+        "How do general revenues differ from program revenues?",
+        "What elements come from the statement of net position?",
+        "Why does the summary compare only two years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01725.mcq-explain-choices": 1,
+    "MCQ-BAR-01725.mcq-concept": 1
+  }
+}

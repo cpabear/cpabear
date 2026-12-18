@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00380",
+  "hash": "5bb99bbd3238",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00380.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. Pat's §743(b) adjustment is $20,000, and §755 spreads it among Grizzly's assets by Pat's share of the built-in gain in each: 20% × $40,000 to the inventory.\n\n**$8,000.** This is the answer. Pat's outside basis is the $80,000 he paid, and his share of inside basis is 20% × ($40,000 + $100,000 + $160,000) = 20% × $300,000 = $60,000, so the adjustment is $20,000. The inventory's built-in gain is $140,000 - $100,000 = $40,000, and Pat's share of it is 20% × $40,000 = $8,000.\n\n**$20,000.** This puts the whole adjustment on the inventory. Section 755 allocates it by Pat's share of the gain each asset would produce on a sale at FMV, so the land, with $220,000 - $160,000 = $60,000 of built-in gain, takes 20% × $60,000 = $12,000 of it.\n\n**$28,000.** This is 20% × $140,000, Pat's share of the inventory's FMV. That is what Pat's share of the inventory's basis becomes after the adjustment: his $20,000 share of Grizzly's basis plus the $8,000 adjustment. The adjustment itself is only the $8,000 added.\n\n**$40,000.** This is the inventory's entire built-in gain. Pat bought 20% of Grizzly, so he paid for only 20% of the appreciation, and the adjustment reflects only that part.\n\nThe cash has no built-in gain, so it takes none of the adjustment, and $8,000 + $12,000 = $20,000 accounts for all of it.",
+      "followups": [
+        "How does the $8,000 help Pat when Grizzly sells the inventory?",
+        "Do the other partners' bases in the assets change?",
+        "What would a §743(b) decrease look like here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00380.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a §743(b) adjustment is allocated among the partnership's assets under §755.\n\nA buyer's outside basis reflects the price paid, while the partnership's inside basis does not change. The §743(b) adjustment, available with a §754 election, closes that gap for the buyer alone: buyer's outside basis minus buyer's share of inside basis. Section 755 then decides which assets carry it. It follows the buyer's share of the built-in gain or loss in each asset, first between ordinary income property and capital gain property, so the adjustment sits where the appreciation the buyer paid for sits.\n\n| Asset | Inside basis | FMV | Built-in gain | Pat's 20% |\n|---|---:|---:|---:|---:|\n| Cash | $40,000 | $40,000 | $0 | $0 |\n| Inventory | 100,000 | 140,000 | 40,000 | 8,000 |\n| Land | 160,000 | 220,000 | 60,000 | 12,000 |\n| Total | $300,000 | $400,000 | $100,000 | $20,000 |\n\nPat paid $80,000, which is 20% × $400,000, and his share of inside basis is 20% × $300,000 = $60,000, so his adjustment is $20,000. Of it, $8,000 goes to the inventory, ordinary income property, and $12,000 to the land. When Grizzly sells the inventory for $140,000, Pat's $8,000 share of the gain is offset by his $8,000 adjustment. See [Basis Adjustment for the Buyer (§743(b))](/tcp/entity-tax-compliance/partnerships#basis-adjustment-for-the-buyer-743b).",
+      "followups": [
+        "Why does the adjustment benefit only Pat?",
+        "When is a §743(b) adjustment mandatory without an election?",
+        "What gain does the selling partner report here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00380.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find Pat's outside basis.** Grizzly has no liabilities, so it is the $80,000 he paid.\n2. **Find Pat's share of inside basis.** $40,000 + $100,000 + $160,000 = $300,000; 20% × $300,000 = $60,000.\n3. **Compute the adjustment.** $80,000 - $60,000 = $20,000.\n4. **Find each asset's built-in gain.** Cash: $0. Inventory: $140,000 - $100,000 = $40,000. Land: $220,000 - $160,000 = $60,000.\n5. **Take Pat's share of each.** Inventory: 20% × $40,000 = $8,000. Land: 20% × $60,000 = $12,000.\n6. **Check the total.** $8,000 + $12,000 = $20,000, the whole adjustment.\n\nAnswer: $8,000.\n\nCompute the whole adjustment even when the question asks for one asset's part. If the parts do not add back to it, an asset was missed.",
+      "followups": [
+        "What if Pat bought a 25% interest for $100,000?",
+        "What if the land's FMV were $160,000?",
+        "What gain does Pat report if Grizzly sells the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00380.mcq-explain-choices": 2,
+    "MCQ-TCP-00380.mcq-concept": 2,
+    "MCQ-TCP-00380.mcq-steps": 2
+  }
+}

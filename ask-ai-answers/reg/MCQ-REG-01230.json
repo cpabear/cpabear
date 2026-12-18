@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01230",
+  "hash": "b30bb64168f0",
+  "answers": [
+    {
+      "id": "MCQ-REG-01230.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,320. The regular method deducts the business percentage of the home's actual expenses, including interest, taxes, operating costs, and depreciation, subject to an income limit that does not bind here.\n\n**$1,250.** This is the simplified method: 250 square feet × $5 = $1,250. Sarah chose the regular method, which replaces the flat $5 rate with the business share of what she actually spent.\n\n**$1,320.** This deducts only the business share of utilities and insurance (10% × $4,200 = $420) and the $900 of depreciation, and leaves all of the mortgage interest and real estate taxes for Schedule A. That is the treatment under the simplified method. Under the regular method, the business share of interest and taxes is the first item in the home office deduction.\n\n**$2,420.** This deducts the interest, taxes, utilities, and insurance but leaves out the $900 of depreciation. Depreciation comes last in the regular method's order, and it is limited only when the business's income runs out. Polar Co.'s gross income is far above its expenses, so all of it is allowed.\n\n**$3,320.** This is the answer: $2,000 of interest and taxes, $420 of utilities and insurance, and $900 of depreciation.\n\n| Expense | Total | Business share (10%) |\n|---|---:|---:|\n| Mortgage interest and real estate taxes | $20,000 | $2,000 |\n| Utilities and insurance | $4,200 | $420 |\n| Depreciation on the office portion | | $900 |\n| Home office deduction | | $3,320 |",
+      "followups": [
+        "What if Polar Co.'s income were too low for depreciation?",
+        "Where does the rest of the mortgage interest go?",
+        "Can Sarah switch to the simplified method next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01230.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the regular method for the home office deduction. The idea: when part of a home is used only for the business, the business bears that part of the cost of the home, so the owner deducts that share of what the home actually cost to own and run.\n\nThe rule: the office must be used regularly and exclusively for the business and be the owner's principal place of business. Under the regular method, the owner deducts the business percentage (the office's square feet over the home's) of the actual expenses on Form 8829, in a set order: first the business share of mortgage interest and real estate taxes, then operating expenses such as utilities and insurance, and last depreciation. Operating expenses and depreciation are limited to the business's income left after the other deductions, and any excess carries forward. The simplified method, by contrast, allows a flat $5 a square foot, up to 300 square feet, and leaves all of the interest and taxes for Schedule A.\n\nApplied to Sarah: her office is 250 ÷ 2,500 = 10% of the home. She deducts 10% of the $20,000 of interest and taxes ($2,000), 10% of the $4,200 of utilities and insurance ($420), and the $900 of depreciation on the office. Her business's income is ample, so the limit does not apply, and the deduction is $3,320.\n\nThe chapter compares both methods in [Home office deduction](/reg/taxation-of-entities/sole-proprietorship#home-office-deduction).",
+      "followups": [
+        "What counts as a principal place of business?",
+        "What happens to disallowed depreciation under the regular method?",
+        "How does the simplified method's income limit differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01230.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the business percentage.** 250 ÷ 2,500 = 10%.\n2. **Interest and taxes first.** 10% × ($15,000 + $5,000) = $2,000.\n3. **Operating expenses next.** 10% × ($3,000 + $1,200) = $420.\n4. **Depreciation last.** The office portion's depreciation is $900.\n5. **Check the income limit.** Gross income is far above expenses, so nothing is cut.\n6. **Add them up.** $2,000 + $420 + $900 = $3,320.\n\nSarah deducts $3,320. On the exam, work the regular method in its order (interest and taxes, operating expenses, depreciation) so that you can apply the income limit if it binds.",
+      "followups": [
+        "What if Polar Co. had little income this year?",
+        "What would the simplified method allow here?",
+        "Does the home office deduction reduce self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01230.mcq-explain-choices": 1,
+    "MCQ-REG-01230.mcq-concept": 1,
+    "MCQ-REG-01230.mcq-steps": 1
+  }
+}

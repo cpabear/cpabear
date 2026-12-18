@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00231",
+  "hash": "62785c143ed1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00231.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Panda Industries and Kodiak Partners. A comparison with NULL is unknown, and `NOT` leaves unknown as unknown, so Sun Bear Sporting is silently left out.\n\n**Panda Industries and Kodiak Partners.** This is the answer. Their limits, $30,000 and $20,000, make `CreditLimit > 40000` false, and `NOT` turns false into true, so both are kept.\n\n**Panda Industries, Kodiak Partners, and Sun Bear Sporting.** This assumes `NOT` turns an unknown result into true. For Sun Bear Sporting, `CreditLimit > 40000` compares NULL with 40000, which is unknown, and the opposite of unknown is still unknown. `WHERE` keeps only rows whose condition is true, so the row is dropped.\n\n**Polar Inc. and Grizzly Inc.** These are the customers with limits over $40,000, $50,000 and $60,000. That is the result of the query without `NOT`.\n\n**No customers, because one credit limit is NULL.** This assumes one unknown value spoils the whole query. `WHERE` tests each row on its own, so the NULL affects only Sun Bear Sporting's row, and the other four customers are tested normally.\n\nThe result looks complete but is not: the customer with no limit on file is the one a credit review most needs to see. Adding `OR CreditLimit IS NULL` to the condition brings it in.",
+      "followups": [
+        "Why does = NULL never find a missing value?",
+        "Would WHERE CreditLimit <= 40000 return the same customers?",
+        "How would COALESCE change which customers are returned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00231.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how SQL handles NULL in a condition, and in particular what `NOT` does to it.\n\nNULL means missing or unknown. It is not zero and not blank, and SQL does not guess at it. A comparison with NULL, such as \"is an unknown limit greater than $40,000?\", has no answer, so its result is neither true nor false but **unknown**. `WHERE` keeps only rows whose condition is true; false and unknown rows are both dropped.\n\n`NOT` reverses true and false, but it cannot reverse unknown. Not unknown is still unknown:\n\n| Inner condition | After `NOT` | Kept by `WHERE`? |\n|---|---|---|\n| True | False | No |\n| False | True | Yes |\n| Unknown | Unknown | No |\n\nFor Bear Co.'s customers, `CreditLimit > 40000` is true for Polar Inc. and Grizzly Inc., false for Panda Industries and Kodiak Partners, and unknown for Sun Bear Sporting. After `NOT`, only Panda and Kodiak are true, which is why they are the answer.\n\nThe query's author probably expected \"not more than $40,000\" to catch everyone the first test rejected. It does not: Sun Bear Sporting, with no limit at all, falls out of both the query and its opposite. The fix is to test for the empty case by name, `OR CreditLimit IS NULL`, whenever a filtered field can be empty. See [Missing Values: NULL](/isc/data-management/sql-queries#missing-values-null).",
+      "followups": [
+        "What does WHERE CreditLimit = NULL return?",
+        "How does NULL affect a <> test on Status?",
+        "What would IS NOT NULL return from Customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00231.mcq-explain-choices": 1,
+    "MCQ-ISC-00231.mcq-concept": 1,
+    "MCQ-ISC-00231.mcq-remember": 1
+  }
+}

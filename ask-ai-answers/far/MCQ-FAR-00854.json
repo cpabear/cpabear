@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00854",
+  "hash": "ecd4aaafc898",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00854.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.76 times. To compare Kodiak with FIFO companies, restate both parts of inventory turnover to FIFO using the LIFO reserve:\n\n- FIFO inventory = LIFO inventory + LIFO reserve: $280,000 + $100,000 = $380,000 at January 1 and $320,000 + $140,000 = $460,000 at December 31, an average of $420,000.\n- FIFO cost of goods sold = LIFO cost of goods sold - the increase in the reserve: $1,200,000 - ($140,000 - $100,000) = $1,160,000.\n- Turnover = $1,160,000 ÷ $420,000 = 2.76 times.\n\n**2.76 times.** This is the answer.\n\n**2.86 times.** This restates inventory but leaves cost of goods sold at LIFO: $1,200,000 ÷ $420,000. The $40,000 increase in the reserve is cost that FIFO keeps in inventory, so FIFO cost of goods sold is $40,000 lower.\n\n**2.95 times.** This adds the $40,000 increase to cost of goods sold: $1,240,000 ÷ $420,000. A growing reserve means FIFO left more cost on the balance sheet than LIFO did, so it charged less to cost of goods sold. The adjustment is a subtraction.\n\n**4.00 times.** This is the turnover Kodiak reports under LIFO: $1,200,000 ÷ (($280,000 + $320,000) ÷ 2) = $1,200,000 ÷ $300,000. It cannot be compared with FIFO companies until both cost of goods sold and inventory are restated.\n\nThe $1,800,000 of net sales is there to distract: inventory turnover uses cost of goods sold, not sales.",
+      "followups": [
+        "Why is the increase in the reserve subtracted from COGS?",
+        "What would Kodiak's gross profit be on a FIFO basis?",
+        "What if the LIFO reserve had decreased during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00854.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to put a LIFO company on the same footing as FIFO companies. In rising prices, LIFO raises inventory turnover: it charges the newest, highest costs to cost of goods sold and leaves old, low costs in inventory. A LIFO company therefore looks faster than a FIFO competitor even when the two operate identically.\n\nThe **LIFO reserve** is the difference between inventory at FIFO and inventory at LIFO. It lets an analyst restate both parts of the ratio:\n\n- **FIFO inventory** = LIFO inventory + LIFO reserve.\n- **FIFO cost of goods sold** = LIFO cost of goods sold - the increase in the reserve during the year.\n\nThe second rule works because the reserve is cumulative. Purchases are the same under both methods, so when the reserve grows by $40,000, FIFO has kept $40,000 more cost in inventory, and that is $40,000 it did not charge to cost of goods sold.\n\nFor Kodiak:\n\n| | January 1 | December 31 | Average |\n|---|---:|---:|---:|\n| Inventory at LIFO | $280,000 | $320,000 | $300,000 |\n| LIFO reserve | 100,000 | 140,000 | |\n| Inventory at FIFO | $380,000 | $460,000 | $420,000 |\n\nFIFO cost of goods sold is $1,200,000 - $40,000 = $1,160,000, and FIFO turnover is $1,160,000 ÷ $420,000 = 2.76 times, well below the 4.00 times Kodiak reports under LIFO. As in the chapter's Grizzly example, the faster LIFO turnover comes from the cost flow assumption, not from better inventory management. See [Inventory Methods and the Ratios](/far/specialized-reporting/financial-ratio-analysis#inventory-methods-and-the-ratios).",
+      "followups": [
+        "How would restating to FIFO change Kodiak's current ratio?",
+        "What does a growing LIFO reserve say about prices?",
+        "Why does LIFO make inventory turnover look faster?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00854.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Restate beginning inventory to FIFO.** $280,000 + $100,000 = $380,000.\n2. **Restate ending inventory to FIFO.** $320,000 + $140,000 = $460,000.\n3. **Average the FIFO inventory.** ($380,000 + $460,000) ÷ 2 = $420,000.\n4. **Find the change in the reserve.** $140,000 - $100,000 = $40,000 increase.\n5. **Restate cost of goods sold to FIFO.** $1,200,000 - $40,000 = $1,160,000.\n6. **Divide.** $1,160,000 ÷ $420,000 = 2.76 times.\n\nNet sales of $1,800,000 are not used.\n\nOn the exam, restate both the numerator and the denominator; restating only one side gives a ratio that matches neither method, and the choices will include it. As a sense check, in rising prices the FIFO turnover should come out lower than the LIFO turnover, 4.00 here.",
+      "followups": [
+        "What would Kodiak's days in inventory be at FIFO?",
+        "What if the reserve had fallen from $140,000 to $100,000?",
+        "Why is the LIFO reserve added to LIFO inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00854.mcq-explain-choices": 1,
+    "MCQ-FAR-00854.mcq-concept": 1,
+    "MCQ-FAR-00854.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00459",
+  "hash": "15995157ef52",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00459.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the complex trust that accumulates all $500 of its interest. A trust must file Form 1041 if it has any taxable income, gross income of $600 or more, or a beneficiary who is a nonresident alien. Every trust here has $500 of gross income and no nonresident alien beneficiary, so taxable income decides.\n\n**A simple trust that distributes all $500 of its interest.** Its $500 distribution deduction leaves no taxable income, and its gross income is under $600, so it does not have to file.\n\n**A complex trust that distributes all $500 of its interest.** The same result: the deduction absorbs all of the income, and gross income is under $600. Being complex changes the exemption, not the filing test.\n\n**A complex trust that distributes $450 and keeps $50.** It deducts $450, and its $100 exemption more than covers the $50 it keeps, so it has no taxable income. With gross income under $600, it does not have to file.\n\n**A complex trust that accumulates all $500 of its interest.** This is the answer. With no distribution deduction, its taxable income is $500 - $100 = $400. Any taxable income requires a return, even when gross income is under $600.",
+      "followups": [
+        "When is a trust's Form 1041 due?",
+        "What does a trust give each beneficiary with its return?",
+        "How does a grantor trust report its income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00459.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who must file Form 1041. A non-grantor trust files if it meets any one of three tests:\n\n1. It has **any taxable income**.\n2. Its **gross income is $600 or more**.\n3. It has a **beneficiary who is a nonresident alien**.\n\nThe tests are separate, so a trust with small gross income must still file if anything is left taxable after its deductions and exemption.\n\n| Trust | Gross income | Distribution deduction | Exemption | Taxable income | Must file? |\n|---|---:|---:|---:|---:|---|\n| Simple, distributes $500 | $500 | $500 | $300 | $0 | No |\n| Complex, distributes $500 | 500 | 500 | 100 | 0 | No |\n| Complex, distributes $450 | 500 | 450 | 100 | 0 | No |\n| Complex, accumulates $500 | 500 | 0 | 100 | 400 | Yes |\n\nAll four fall short of $600 of gross income, and none has a nonresident alien beneficiary, so the taxable income test decides. Only the trust that keeps everything has income left after its $100 exemption: $500 - $100 = $400.\n\nFor a calendar-year trust, the return is due April 15, with an automatic 5½-month extension available. See [Filing Form 1041](/tcp/entity-tax-compliance/trusts#filing-form-1041).",
+      "followups": [
+        "Does a trust pay estimated tax like an individual?",
+        "Can a trust choose a fiscal year?",
+        "What if one beneficiary were a nonresident alien?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00459.mcq-explain-choices": 1,
+    "MCQ-TCP-00459.mcq-concept": 1,
+    "MCQ-TCP-00459.mcq-remember": 1
+  }
+}

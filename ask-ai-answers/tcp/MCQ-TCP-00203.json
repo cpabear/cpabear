@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00203",
+  "hash": "2a64c1f4a33f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00203.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000. For joint tenants who are not spouses, the gross estate includes the property's value at death in proportion to the decedent's contribution to the purchase price.\n\n**$0.** This treats avoiding probate as avoiding the estate. Survivorship property passes to the brother automatically, without probate, but it is still included in Kai's gross estate. Probate and estate inclusion are separate questions.\n\n**$200,000.** This includes the price Kai paid. The gross estate includes property at its fair market value at death, $800,000, not at its cost.\n\n**$400,000.** This applies the rule for spouses, who include half whoever paid: $800,000 × 50% = $400,000. Kai and his brother are not spouses, so inclusion follows each owner's contribution.\n\n**$800,000.** This is the answer. Kai furnished the whole $200,000 price, 100% of it, so 100% of the $800,000 value at death is included.\n\nBecause all of it is included, the brother takes an $800,000 basis in the land.",
+      "followups": [
+        "What if the brother had paid half the price?",
+        "How would tenancy in common change the result?",
+        "Why does the land avoid probate but not the estate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00203.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how jointly owned property is included in a decedent's gross estate, and why probate is a separate question.\n\nIn plain English, joint tenancy with right of survivorship is a way to pass property without a will: when one owner dies, the others own it all automatically. But skipping probate does not skip the estate. The law still asks how much of the property really belonged to the person who died, and for owners who are not married, it answers by looking at who paid for it.\n\nThe rules from the chapter:\n\n| Ownership | Passes | Included in the decedent's gross estate |\n|---|---|---|\n| JTWROS, spouses | To the survivor, without probate | 50% |\n| JTWROS, others | To the survivors, without probate | In proportion to the decedent's contribution to the price |\n| Tenancy in common | By will or intestacy, through probate | The decedent's share |\n\nKai and his brother are not spouses, and Kai paid the whole $200,000, so his contribution share is 100%. The amount included is 100% × $800,000 = $800,000, the land's value at death. Inherited property takes a basis equal to its value at death, so the brother's basis is $800,000. See [Forms of Ownership](/tcp/personal-financial-planning/#forms-of-ownership).",
+      "followups": [
+        "How does tenancy by the entirety differ from JTWROS?",
+        "Which form of ownership steps up both halves?",
+        "Which assets avoid probate besides joint tenancy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00203.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the form of ownership.** Joint tenancy with right of survivorship between brothers, not spouses.\n2. **Pick the inclusion rule.** For joint tenants who are not spouses, inclusion follows each owner's contribution to the price.\n3. **Find Kai's contribution share.** Kai paid $200,000 of the $200,000 price: 100%.\n4. **Value the property at death.** $800,000.\n5. **Compute the amount included.** $800,000 × 100% = $800,000.\n6. **Set aside probate.** The land passes to the brother without probate, but that does not change estate inclusion.\n\nAnswer: $800,000.\n\nExam tip: ownership questions ask two things, how the property passes and how much is included. Answer them separately; avoiding probate says nothing about the estate.",
+      "followups": [
+        "What if Kai had paid $50,000 of the price?",
+        "What if the brother had died first?",
+        "What basis does the brother take after Kai's death?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00203.mcq-explain-choices": 1,
+    "MCQ-TCP-00203.mcq-concept": 1,
+    "MCQ-TCP-00203.mcq-steps": 1
+  }
+}

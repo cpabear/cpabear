@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00302",
+  "hash": "94c84fa80d25",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00302.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that weak logical access can undo the protection the locked server room provides. Most financial data now lives in systems, so a password the accounting staff share, usable from any computer, leaves the data exposed however well the room is locked.\n\n**Strong physical security makes up for the shared password.** The locked room protects the hardware, not the data. Anyone with the shared password can reach the accounting system without going near the room.\n\n**Weak logical access can undo the protection of the locked server room.** This is the answer. Physical controls protect tangible assets and locations; logical access controls protect systems and data. Polar has the first and lacks the second. A shared password also makes it impossible to tell who did what, so Polar should give each user a unique login and access matched to the job.\n\n**The shared password is a weakness in physical controls.** Passwords, user authentication, and role-based permissions are logical access controls. Physical controls are locks, badge readers, cameras, and safes.\n\n**The badge readers are logical access controls because they are electronic.** Badge readers control entry to a place, so they are physical controls even though they are electronic. What a control protects decides its type, not the technology it uses.",
+      "followups": [
+        "What makes a logical access control strong?",
+        "Why is a shared password a problem even inside Polar?",
+        "Are logical access controls part of control activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00302.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between physical and logical access controls, two of the common types of control activities.\n\n**Physical controls** protect tangible assets and locations: locks, badge readers, cameras, safes, and periodic counts compared with the records. **Logical access controls** protect systems and data: user authentication (passwords and multi-factor authentication), role-based permissions that match access to the job, and encryption.\n\nBoth matter, but they guard different things, and one cannot stand in for the other. Because most financial data now lives in systems, weak logical access can undo strong physical security. As the chapter puts it, a locked office does not help if anyone can log into the accounting system from home.\n\n| Polar's control | Type | What it protects | Strength |\n|---|---|---|---|\n| Locked server room, badge entry, cameras | Physical | The servers and the room | Strong |\n| One user name and password shared by the accounting staff, usable from any computer | Logical | The accounting system and its data | Weak |\n\nPolar's servers are well protected, but its data is not. Anyone who knows the shared password can reach the accounting system from anywhere, and because everyone uses the same login, no one can tell who made a given change. So weak logical access can undo the protection the locked server room provides. See [Control Activities](/aud/internal-control/coso-framework#control-activities).",
+      "followups": [
+        "What would role-based permissions look like at Polar?",
+        "Is multi-factor authentication a logical access control?",
+        "Which other control activity types does the chapter list?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00302.mcq-explain-choices": 1,
+    "MCQ-AUD-00302.mcq-concept": 1,
+    "MCQ-AUD-00302.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01012",
+  "hash": "646b5b7b79ac",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01012.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to communicate them in writing to management and inform the audit committee. In an integrated audit, AS 2201 requires the auditor to communicate all deficiencies, of any severity, to management in writing, and to tell the audit committee that it has done so.\n\n**In writing to the audit committee before the report.** That is the rule for more serious deficiencies. Material weaknesses go in writing to management and the audit committee before the report on internal control over financial reporting is issued, and significant deficiencies go in writing to the audit committee. Panda's five deficiencies are neither, alone or in combination, so they go to management.\n\n**Do nothing.** Lesser deficiencies are not reported publicly and do not affect the opinion on internal control, which may make this look right. But AS 2201 still requires that management hear about every deficiency, whatever its severity.\n\n**In writing to management, informing the audit committee.** This is the answer. The five deficiencies fall below a significant deficiency, so the audit committee does not receive them in writing, but management does, and the audit committee is told that the communication was made.\n\n**Orally to management, documenting the discussion.** This borrows the rule for a nonissuer. In a financial statement audit under AU-C 265, only significant deficiencies and material weaknesses must be communicated in writing, and other deficiencies that merit management's attention may be communicated orally. Panda is an issuer in an integrated audit, and AS 2201 requires every deficiency to go to management in writing.",
+      "followups": [
+        "When must material weaknesses be communicated?",
+        "What if the audit committee's oversight is ineffective?",
+        "May the auditor report that no lesser deficiencies were found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01012.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the communication rules for control deficiencies in an integrated audit, and how they differ from a nonissuer's financial statement audit.\n\nThe idea is that severity decides who hears about a deficiency, but in an issuer's integrated audit nothing goes unreported to management. AS 2201 requires three written communications:\n\n| Severity | Who receives it in writing |\n|---|---|\n| Material weakness | Management and the audit committee, before the report on ICFR is issued |\n| Significant deficiency | The audit committee |\n| Any deficiency, of any severity | Management, with notice to the audit committee that the communication was made |\n\nThat goes further than AU-C 265 in a nonissuer's financial statement audit, where only significant deficiencies and material weaknesses must be communicated in writing, and other deficiencies that merit management's attention may be communicated orally.\n\nLesser deficiencies are not reported publicly and do not affect the ICFR opinion. And because an audit of ICFR does not give assurance that every lesser deficiency was found, the auditor may not issue a report stating that no deficiencies less severe than a material weakness were noted.\n\nApplied to Panda, the five expenditure-cycle deficiencies are not significant deficiencies or material weaknesses, alone or in combination, so they do not go to the audit committee in writing. They go to management in writing, and the auditor tells the audit committee it has communicated them. See [Communicating Deficiencies](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#communicating-deficiencies).",
+      "followups": [
+        "How does a significant deficiency differ from a deficiency?",
+        "Does a significant deficiency change the opinion on ICFR?",
+        "What situations indicate a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01012.mcq-explain-choices": 2,
+    "MCQ-AUD-01012.mcq-concept": 2,
+    "MCQ-AUD-01012.mcq-remember": 2
+  }
+}

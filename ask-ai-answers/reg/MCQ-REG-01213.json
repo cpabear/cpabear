@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01213",
+  "hash": "0e98c120b502",
+  "answers": [
+    {
+      "id": "MCQ-REG-01213.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000. An activity not engaged in for profit is a hobby: its income is taxed in full and its expenses are not deductible at all, so moving it off Schedule C raises AGI by exactly the expenses the draft deducted.\n\n**$3,000.** This removes the $3,000 Schedule C loss but leaves the $8,000 of fees off the return, as if hobby income and expenses cancel out. They do not: hobby expenses are not deductible, while the income is reported in full on Schedule 1, line 8j.\n\n**$8,000.** This reports the fees on Schedule 1, line 8j, but leaves the $3,000 Schedule C loss in place. The loss came from the $11,000 of expenses, which are not deductible, so Schedule C comes off entirely.\n\n**$11,000.** This is the answer. The draft's AGI included a $3,000 loss, and the corrected return has $8,000 of hobby income instead. The change is $3,000 + $8,000 = $11,000, which equals the expenses no longer deducted.\n\n**$19,000.** This adds back the $11,000 of expenses and then adds the $8,000 of fees as new income. The fees were already in the Schedule C computation ($8,000 - $11,000 = a $3,000 loss); moving them to Schedule 1 does not count them a second time.\n\nThe conclusion that Leo's photography is a hobby fits the facts: a loss every year, no separate account or business plan, a salary to absorb the losses, and an activity he pursues for enjoyment. Because hobby income is not self-employment income, the corrected return needs no Schedule SE.",
+      "followups": [
+        "What facts would have made the activity a business?",
+        "Does hobby income count for self-employment tax?",
+        "What is the profit presumption under §183?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01213.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the hobby loss rules of §183 and how correcting a misclassified hobby changes AGI. The tax law does not let a taxpayer shelter a salary with losses from an activity done for fun. If the activity is not engaged in for profit, its income still counts, but its expenses give no deduction.\n\nThe rule: a profit motive is presumed when the activity shows a profit in 3 of the last 5 years. Otherwise the facts decide. A separate account, a business plan, careful records, and a record of profits point to a business; steady losses, informal records, other income to absorb the losses, and personal enjoyment point to a hobby. Hobby income goes in full on Schedule 1, line 8j, and the expenses are not deductible at all.\n\nApplied to Leo: he has had no profit since 2021, keeps no separate account or plan, earns a salary, and takes photographs because he enjoys it, so the activity is a hobby. The draft subtracted a $3,000 loss; the correct return adds $8,000 of income. AGI rises by $11,000, the amount of the expenses that are no longer deducted.\n\nAvery's honey and candle sales follow the same path, in Message 5 of [Exercise 2: Avery (Losses)](/reg/taxation-of-individuals/reviewing-form-1040#exercise-2-avery-losses).",
+      "followups": [
+        "Would the answer change if the activity showed a profit?",
+        "Where does hobby income go on Form 1040?",
+        "Can hobby expenses be taken as itemized deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01213.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the activity.** Losses every year, no separate account or plan, a salary, and enjoyment: a hobby.\n2. **Remove Schedule C.** The draft subtracted a $3,000 loss, so removing it raises AGI by $3,000.\n3. **Report the hobby income.** The $8,000 of fees goes on Schedule 1, line 8j, raising AGI by $8,000.\n4. **Drop the expenses.** The $11,000 of expenses is not deductible anywhere.\n5. **Total the change.** $3,000 + $8,000 = $11,000.\n6. **Check it.** The change equals the expenses the draft deducted, $11,000.\n\nAGI rises $11,000. On the exam, compute the draft's figure and the corrected figure separately and then compare them, so you do not count the income twice.",
+      "followups": [
+        "What if the draft had shown a profit on Schedule C?",
+        "Would the correction change Leo's standard deduction?",
+        "How should the reviewer document the hobby conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01213.mcq-explain-choices": 1,
+    "MCQ-REG-01213.mcq-concept": 1,
+    "MCQ-REG-01213.mcq-steps": 1
+  }
+}

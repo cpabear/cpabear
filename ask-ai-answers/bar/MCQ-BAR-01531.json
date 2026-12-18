@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01531",
+  "hash": "3a15ecfae0a1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01531.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $780,000; $180,000. Single-use equipment is R&D expense in full, multi-use equipment is capitalized with only its depreciation in R&D, and the patent's legal fees are not R&D.\n\n**$660,000; $300,000.** This depreciates the single-use equipment over its 4-year physical life: $160,000 ÷ 4 = $40,000 of expense and $120,000 left as an asset. With no alternative future use, the full $160,000 is R&D expense when acquired, however long the equipment lasts.\n\n**$720,000; $240,000.** This capitalizes the multi-use equipment but records no depreciation. The equipment was used in R&D all year, so its $240,000 ÷ 4 = $60,000 of depreciation is R&D expense and reduces its carrying amount to $180,000.\n\n**$730,000; $180,000.** This gets the equipment right but leaves out the $50,000 of overhead. A reasonable allocation of indirect costs clearly related to R&D is part of R&D expense.\n\n**$780,000; $180,000.** This is the answer: $350,000 + $90,000 + $160,000 + $60,000 + $70,000 + $50,000 = $780,000 of R&D expense, and $240,000 - $60,000 = $180,000 of equipment.\n\nNone of the choices includes the $20,000 of legal fees for the patent application, and rightly so: legal work on patents is not R&D, and the fees may be capitalized as part of the patent. The R&D entry for the year credits Cash for the costs paid and Accumulated Depreciation for the multi-use equipment:\n\n```journal\nDr. Research and Development Expense[x] 780,000\nCr. Cash[a] 720,000\nCr. Accumulated Depreciation (Equipment)[ca] 60,000\n```",
+      "followups": [
+        "What if the multi-use equipment was bought on July 1?",
+        "How would quality control testing costs be treated?",
+        "Where is the multi-use equipment reported on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01531.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to build a period's R&D expense from a mixed list of costs, the calculation the BAR blueprint asks for.\n\n**The idea.** R&D expense is mostly what the research consumes in the period: people, materials, outside services, and overhead. Equipment is the one place where you have to stop and ask whether its benefit reaches beyond the project.\n\n**The rule.** R&D expense includes salaries of R&D staff, materials consumed, contract services, a reasonable allocation of indirect costs clearly related to R&D, the full cost of equipment with no alternative future use, and the depreciation of equipment with an alternative future use. Legal work on patents, quality control during production, and other activities outside ASC 730 are excluded.\n\n**Applied here.** Grizzly's salaries ($350,000), materials ($90,000), outside laboratory ($70,000), and overhead ($50,000) are R&D. The single-use equipment is expensed in full ($160,000). The equipment for this and future projects is capitalized and depreciated: $240,000 ÷ 4 = $60,000 of R&D expense, leaving a carrying amount of $180,000. Total R&D expense is $780,000. The patent application fees are not R&D.\n\nThe chapter works through the same kind of list in [Example: Bear Co. Computes R&D Expense](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-bear-co-computes-rd-expense).",
+      "followups": [
+        "Why is single-use equipment expensed if it lasts years?",
+        "Can patent application fees be capitalized?",
+        "What if the overhead were general corporate overhead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01531.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the period costs.** Salaries $350,000 + materials consumed $90,000 + outside laboratory $70,000 + overhead clearly related to R&D $50,000 = $560,000.\n2. **Expense the single-use equipment in full.** No alternative future use: $160,000.\n3. **Depreciate the multi-use equipment.** $240,000 ÷ 4 = $60,000 of R&D expense.\n4. **Leave out non-R&D costs.** The $20,000 of patent application fees is not R&D.\n5. **Total R&D expense.** $560,000 + $160,000 + $60,000 = $780,000.\n6. **Find the equipment's carrying amount.** Only the multi-use equipment is an asset: $240,000 - $60,000 = $180,000.\n\nThe answer is $780,000; $180,000. On the exam, sort the equipment by the alternative future use test before you add anything.",
+      "followups": [
+        "What would the Year 2 depreciation entry be?",
+        "How would a 5-year life change the answer?",
+        "What if the single-use equipment could later serve production?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01531.mcq-explain-choices": 1,
+    "MCQ-BAR-01531.mcq-concept": 1,
+    "MCQ-BAR-01531.mcq-steps": 1
+  }
+}

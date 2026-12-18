@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00309",
+  "hash": "b14ee93455e0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00309.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,000. The software's carrying amount of $72,000 is not recoverable from $65,000 of undiscounted cash flows, so Polar writes it down to its $50,000 fair value.\n\n**$7,000.** This writes the software down to its undiscounted cash flows: $72,000 - $65,000. The undiscounted cash flows only decide whether the asset is impaired. The loss is measured against fair value.\n\n**$15,000.** This is the difference between the undiscounted cash flows and fair value: $65,000 - $50,000. The loss is the excess of the carrying amount over fair value, and neither of these numbers is the carrying amount.\n\n**$22,000.** This is the answer. Cost is $100,000 + $20,000 = $120,000, with the $5,000 of training expensed. Amortization is $120,000 ÷ 5 = $24,000 a year, so after two years the carrying amount is $120,000 - $48,000 = $72,000. Cash flows of $65,000 fall short, so the loss is $72,000 - $50,000 = $22,000.\n\n**$25,000.** This capitalizes the $5,000 of training: a cost of $125,000, amortization of $25,000 a year, a carrying amount of $75,000, and a loss of $75,000 - $50,000 = $25,000. Training is expensed as incurred, because it prepares Polar's people, not the software.\n\nAfter the write-down, the $50,000 is the software's new cost basis, amortized over the remaining three years.",
+      "followups": [
+        "What is Year 3 amortization after the write-down?",
+        "Could Polar reverse the loss if the software recovers?",
+        "What if undiscounted cash flows were $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00309.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: what goes into the cost of purchased internal-use software, and the two-step impairment test that applies to it like any other long-lived asset.\n\n**Cost.** Purchased software is capitalized at the license price plus the external costs of getting it ready for use, such as installation and testing. Training is expensed, because it prepares the company's people, not the software. Polar's cost is $100,000 + $20,000 = $120,000, amortized at $120,000 ÷ 5 = $24,000 a year from January 1, Year 1.\n\n**Impairment.** When an event, such as a decline in the software's usefulness, suggests the carrying amount may not be recoverable, two steps follow:\n\n1. **Recoverability.** Compare the carrying amount with the undiscounted future cash flows. If the cash flows are lower, the asset is impaired.\n2. **Measurement.** The loss is the carrying amount minus fair value.\n\n| Item | Amount |\n|---|---:|\n| Carrying amount, December 31, Year 2 ($120,000 - $48,000) | $72,000 |\n| Undiscounted future cash flows | $65,000 |\n| Fair value | $50,000 |\n\nThe cash flows of $65,000 fall short of $72,000, so the software is impaired, and the loss is $72,000 - $50,000 = $22,000. The $50,000 becomes the new cost basis, and the loss is never reversed. See [Impairment of Finite-Lived Intangibles](/far/assets/intangible-assets#impairment-of-finite-lived-intangibles).",
+      "followups": [
+        "How would Polar record the $22,000 loss?",
+        "Does the same test apply to cloud implementation costs?",
+        "Why is training not part of the software's cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00309.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the software's cost.** License $100,000 + installation and testing $20,000 = $120,000. The $5,000 of training is expensed.\n2. **Compute annual amortization.** $120,000 ÷ 5 = $24,000.\n3. **Find the carrying amount at December 31, Year 2.** Two years: $24,000 × 2 = $48,000. $120,000 - $48,000 = $72,000.\n4. **Test for recoverability.** Undiscounted cash flows of $65,000 are less than $72,000, so the software is impaired.\n5. **Measure the loss.** $72,000 - $50,000 fair value = $22,000.\n\nOn the exam, use the undiscounted cash flows only as the pass-or-fail screen, and use fair value for the loss. Distractors often swap the two.",
+      "followups": [
+        "What if the software were ready on July 1, Year 1?",
+        "What if fair value had been $70,000?",
+        "What is Polar's total Year 2 expense on the software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00309.mcq-explain-choices": 1,
+    "MCQ-FAR-00309.mcq-concept": 1,
+    "MCQ-FAR-00309.mcq-steps": 1
+  }
+}

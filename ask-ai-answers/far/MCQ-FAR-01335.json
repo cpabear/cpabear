@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01335",
+  "hash": "d55676b2b837",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01335.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as a change in accounting principle. Pushdown accounting is optional, may be elected in the period of the change in control or later, and a later election is a change in accounting principle.\n\n**It may not make it after Year 2.** This assumes the election closes once the period of the change in control ends. It does not: an acquiree may elect pushdown accounting for its most recent change in control in a later period.\n\n**A change in accounting estimate, applied prospectively.** A change in estimate revises a judgment, such as a useful life, as new information arrives. Pushdown accounting is a different basis of accounting for Kodiak's assets and liabilities, so electing it changes the principle Kodiak applies, not an estimate.\n\n**A change in accounting principle.** This is the answer. Electing pushdown accounting after the period of the change in control is treated as a change in accounting principle. Once made, the election is irrevocable.\n\n**The correction of an error.** Kodiak's Year 2 statements without pushdown accounting were not wrong, because pushdown accounting is optional. Choosing it later is a voluntary change, not a fix.\n\nWhatever Kodiak decides, Grizzly's consolidated statements do not change. Pushdown accounting affects only Kodiak's own separate statements, where its assets and liabilities would be restated to the amounts Grizzly recognized, with goodwill recorded and the offset in additional paid-in capital.",
+      "followups": [
+        "Can Kodiak later stop applying pushdown accounting?",
+        "How does Kodiak record goodwill under pushdown accounting?",
+        "Where does a bargain purchase gain go under pushdown accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01335.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the timing rules for the pushdown accounting election.\n\nThe idea: normally, the new basis Grizzly paid for in Kodiak's assets lives only in Grizzly's consolidation worksheet, and Kodiak's own books keep their old amounts. Pushdown accounting lets Kodiak bring that new basis into its own standalone statements. Because it is a choice about how Kodiak measures its assets and liabilities, making it later changes how Kodiak accounts: a change in principle.\n\nThe rule: an acquiree may elect pushdown accounting each time an acquirer obtains control of it, in the period of the change in control or in a later period, and a later election is a change in accounting principle. Once made, the election is irrevocable. Under pushdown accounting, the acquiree restates its assets and liabilities to the acquirer's amounts and records goodwill, with the offset in additional paid-in capital; a bargain purchase gain also goes to additional paid-in capital.\n\nApplied here: Kodiak skipped the election for Year 2 and elects it in Year 3, after the period of the change in control, so it accounts for the election as a change in accounting principle. Grizzly's consolidated statements are unaffected.\n\nSee [Pushdown Accounting](/far/special-topics-and-transactions/consolidated-financial-statements#pushdown-accounting).",
+      "followups": [
+        "Does pushdown accounting change Grizzly's consolidated statements?",
+        "Why does the offset go to additional paid-in capital?",
+        "What happens to Kodiak's assets under pushdown accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01335.mcq-explain-choices": 1,
+    "MCQ-FAR-01335.mcq-concept": 1,
+    "MCQ-FAR-01335.mcq-remember": 1
+  }
+}

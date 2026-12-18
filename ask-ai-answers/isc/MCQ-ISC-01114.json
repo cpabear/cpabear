@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01114",
+  "hash": "89f5a487bb54",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01114.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that response priorities may be inconsistent. The severity rating sets the speed of the response, so incidents left unrated, or similar incidents rated far apart, are not being handled with consistent urgency.\n\n**Response priorities may be inconsistent.** This is the answer. The chapter pairs the finding \"incidents not classified using the severity criteria\" with the implication that response priorities are inconsistent. Seven unrated tickets and two nearly identical phishing incidents rated critical and low show exactly that. Under a typical scheme, a critical rating activates the full team immediately, while a low one is only logged and monitored.\n\n**The same weakness may be exploited again.** This is the implication of a missing post-incident review, which leaves the cause of an incident unfixed. The CPA's finding is about how incidents were rated, not about what happened after they closed.\n\n**Late notices may bring fines and lost coverage.** This follows from required notifications that were late or missing. Every required notice went out on time, so this implication does not fit.\n\n**Team members may not know their own roles.** That is what interviews would reveal if people could not describe their roles, a finding that means the plan exists on paper only. Nothing in the log shows that.\n\n| Finding | Implication |\n|---|---|\n| Incidents not classified using the severity criteria | Response priorities are inconsistent |\n| No post-incident review | The same weakness can be exploited again |\n| Required notifications late or missing | Fines, legal exposure, possible loss of coverage |\n| Team members unaware of their roles | The plan exists on paper only |",
+      "followups": [
+        "What evidence does inspecting the incident log produce?",
+        "How would the CPA test that every alert reached the log?",
+        "What should the CPA do about the seven unrated tickets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01114.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first procedure in testing whether an entity followed its incident response plan, and what its typical finding means.\n\nThe idea: a plan's severity scheme decides how fast each incident is handled and who hears about it. If incidents are not rated, or are rated inconsistently, the scheme stops doing its job, even when other parts of the response go well.\n\nThe rules from the chapter: the CPA selects actual incidents from the period and compares the response with what the plan required. The first procedure is to inspect the incident log and tickets to confirm that incidents were recorded and classified as the plan requires, using tickets, SIEM alerts, severity ratings, and timestamps as evidence. The chapter lists common findings with their implications, and the first is incidents not classified using the severity criteria, which means response priorities are inconsistent.\n\nApplied to Kingfisher: 7 of 30 tickets have no rating, and two nearly identical phishing incidents were rated critical and low. Under a typical scheme, a critical rating activates the full team immediately, while a low one is only logged and monitored, so the same kind of incident drew very different urgency. The on-time notices are good news, but they speak to a different requirement and do not cure the classification problem. The CPA reports the exceptions and looks at whether the unrated incidents still got the response their severity called for.\n\nSee [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
+      "followups": [
+        "How does an operating deviation differ from a design deficiency?",
+        "Why is inquiry alone weak evidence in these tests?",
+        "Which criteria decide an incident's severity level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01114.mcq-explain-choices": 1,
+    "MCQ-ISC-01114.mcq-concept": 1
+  }
+}

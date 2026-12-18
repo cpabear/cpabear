@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01714",
+  "hash": "0e11b0b1d1a3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01714.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the courthouse whose construction stopped with no plan to resume. A capital asset is impaired when its service utility declines significantly and unexpectedly, and a stoppage of construction is one of the events that signal such a decline.\n\n**Patrol car with expected wear.** Wear that was expected when the car was bought is the normal using up of the asset, which depreciation records. Impairment requires a decline that is both significant and unexpected.\n\n**Courthouse construction stopped.** This is the answer. A project halted with no plan to resume will not provide the service it was built for, which is a significant, unexpected decline in service utility. The county then measures any loss, and its notes describe the loss, its amount, and its classification if they are not apparent from the face of the statements.\n\n**Office building's market value fell 15%.** Impairment is judged by service utility, not market value. The building is still fully used and provides the service it was expected to provide, so a drop in its price does not signal impairment.\n\n**Park visitors fell 3%.** A small decline that the county had already projected is neither significant nor unexpected. A change in how an asset is used can signal impairment, but only when it is a significant, unexpected decline.\n\n| Event | Significant and unexpected decline in service utility? |\n|---|---|\n| Expected wear on patrol car | No |\n| Courthouse construction stopped | Yes |\n| Market value of building fell | No, service unchanged |\n| Projected 3% drop in park visitors | No |",
+      "followups": [
+        "How is an impairment loss disclosed in the notes?",
+        "What must be disclosed about idle impaired assets?",
+        "Is a temporary impairment written down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01714.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes a governmental capital asset impaired.\n\nThe idea is that a government's assets exist to provide services, not to be sold, so impairment is measured by service, not price. An asset is impaired when its service utility, the capacity it was expected to provide, declines significantly and unexpectedly.\n\nGASB 42 points to events that may signal such a decline: physical damage, a change in law or environmental factors, technological obsolescence, a change in how or how long the asset will be used, and a stoppage of construction. Once a loss is measured, the notes describe it, with its amount and where it is classified, if that is not apparent from the face of the statements. The notes also give the amount and classification of any related insurance recovery that is not apparent, and the carrying amount of impaired capital assets that are idle at year-end, whether the impairment is permanent or temporary.\n\nApplied to Grizzly County, the courthouse whose construction stopped with no plan to resume is the one asset with a construction stoppage, so it signals impairment. The patrol car's wear was expected, the park's small drop in visitors was projected, and the office building still provides full service despite its lower market value.\n\nSee [Impaired and Idle Capital Assets](/bar/governmental-financial-statements/notes-to-financial-statements#impaired-and-idle-capital-assets).",
+      "followups": [
+        "What if the courthouse sits idle at year-end?",
+        "How is a related insurance recovery disclosed?",
+        "Which other events can signal impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01714.mcq-explain-choices": 1,
+    "MCQ-BAR-01714.mcq-concept": 1
+  }
+}

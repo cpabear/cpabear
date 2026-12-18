@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00319",
+  "hash": "68e36902fcd4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00319.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8.00; $2.50. A put's intrinsic value is the exercise price less the stock price, but not less than zero: $70 - $62 = $8.00. Time value is the rest of the price: $10.50 - $8.00 = $2.50.\n\n**$0.00; $10.50.** This computes intrinsic value as for a call: $62 - $70 is negative, so zero, and the whole price becomes time value. A put is the right to sell, so it is worth something now when the stock trades below the exercise price. Polar's put lets the holder sell for $70 a share worth $62.\n\n**$8.00; $2.50.** This is the answer. The put is in the money by $8.00, and buyers pay $2.50 more for the chance that the stock falls further before expiration.\n\n**$8.00; $10.50.** This gets intrinsic value right but treats the whole price as time value. The two parts must add up to the option's price, so time value is only what is left after intrinsic value: $10.50 - $8.00 = $2.50.\n\n**$10.50; $0.00.** This treats the whole price as intrinsic value. That is true only at expiration, when time value has shrunk to zero. With three months left, part of the price pays for the chance of further moves.\n\nThe 30% volatility and the three months are there to distract. They help explain why buyers pay for time value, but splitting the price needs only the stock price, the exercise price, and the option's price.",
+      "followups": [
+        "What would a call with the same terms be worth intrinsically?",
+        "What happens to the $2.50 as expiration nears?",
+        "Would higher volatility change the intrinsic value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00319.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an option's price splits into **intrinsic value** and **time value**.\n\n**Intrinsic value** is what the option would be worth if it had to be exercised right now. It is never below zero, because a holder would simply not exercise a losing option:\n\n| Option | Intrinsic value |\n|---|---|\n| Call (right to buy) | Stock price - exercise price, or zero |\n| Put (right to sell) | Exercise price - stock price, or zero |\n\nAn option with intrinsic value is in the money; one that would pay nothing now is out of the money.\n\n**Time value** is the rest of the price: what a buyer pays for the chance that the stock moves further in the holder's favor before expiration.\n\n$$\\text{Option Value} = \\text{Intrinsic Value} + \\text{Time Value}$$\n\nOnly the stock price and the exercise price set intrinsic value. Volatility, time to expiration, the risk-free rate, and dividends work through time value, which shrinks as expiration nears and is zero at expiration.\n\nPolar's put lets the holder sell at $70 a share that trades at $62, so it is in the money: intrinsic value $70 - $62 = $8.00. The price is $10.50, so time value is $10.50 - $8.00 = $2.50. See [Intrinsic Value and Time Value](/bar/business-analysis-prospective/investment-alternatives#intrinsic-value-and-time-value).",
+      "followups": [
+        "Which Black-Scholes inputs work only through time value?",
+        "What does it mean for a put to be at the money?",
+        "Why is time value zero at expiration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00319.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the option.** A put, the right to sell, at $70, on a stock trading at $62.\n2. **Compute intrinsic value with the put formula.** Exercise price - stock price = $70 - $62 = $8.00. It is positive, so the put is in the money.\n3. **Compute time value.** Price - intrinsic value = $10.50 - $8.00 = $2.50.\n4. **Check the order.** The question asks for intrinsic value, then time value: $8.00; $2.50.\n\nThe answer is $8.00; $2.50.\n\nOn the exam, write the formula for the option type before plugging in numbers. For a put, the exercise price comes first; for a call, the stock price does.",
+      "followups": [
+        "What if the stock rose to $72 a share?",
+        "How would the split look one day before expiration?",
+        "What if the put sold for $9.00 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00319.mcq-explain-choices": 1,
+    "MCQ-BAR-00319.mcq-concept": 1,
+    "MCQ-BAR-00319.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00254",
+  "hash": "117eaf669a08",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00254.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. None of the $50,000 loss offsets 2026 ordinary income. It carries back 3 years, to 2023 first, but a carryback cannot create or increase an NOL in the carryback year. Grizzly's 2023 taxable income was only $15,000, so the carryback can absorb only $15,000 of the $40,000 gain. Nothing is used in 2024 or 2025, so $50,000 - $15,000 = $35,000 carries forward.\n\n**$10,000.** This uses $40,000 of the loss against the full 2023 net capital gain. Offsetting all $40,000 would turn 2023's $15,000 of taxable income into a $25,000 loss, creating an NOL, which a capital loss carryback cannot do.\n\n**$32,000.** This also deducts $3,000 against Grizzly's 2026 ordinary income, as an individual could. A corporation's capital losses offset only capital gains, so none of the loss is deductible against the $300,000.\n\n**$35,000.** This is the answer. The carryback absorbs $15,000 in 2023 and produces a refund of 21% × $15,000 = $3,150. The other $35,000 carries forward to 2027 through 2031 as a short-term capital loss.\n\n**$50,000.** This skips the carryback. A corporation's net capital loss goes back 3 years, earliest year first, before any of it carries forward.\n\nThe trap is that 2023 shows a $40,000 capital gain. The amount the carryback can use is the smaller of that gain and the year's taxable income.",
+      "followups": [
+        "Why can't the carryback create a 2023 NOL?",
+        "What if 2023 taxable income had been $60,000?",
+        "What character does the $35,000 have in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00254.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the corporate capital loss rules with a limit drawn from the NOL rules.\n\nA C corporation's capital losses offset only capital gains. A net capital loss is not deductible against ordinary income at all, but it can move to other years:\n\n| Rule | C corporation |\n|---|---|\n| Carryback | 3 years, to the earliest year first |\n| Carryforward | 5 years |\n| Character in other years | Always short-term |\n| Limit on a carryback | Cannot create or increase an NOL in the carryback year |\n\nThe last row is the one this question tests. In a carryback year, the capital loss offsets net capital gain, but only up to the year's taxable income. If the year's other activity produced a loss, the gain was already sheltering that loss, and using the carryback against all of it would turn the year into an NOL year.\n\nFor Grizzly in 2023, the $40,000 gain and the $25,000 operating loss left $15,000 of taxable income. The carryback uses $15,000, refunds $3,150, and leaves $35,000 to carry forward to 2027 through 2031. See [Capital Losses](/tcp/entity-tax-compliance/c-corporations#capital-losses).",
+      "followups": [
+        "How does an individual's capital loss differ?",
+        "Can the loss carry back to 2022?",
+        "When does the $35,000 carryforward expire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00254.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **2026 offset.** Grizzly has no capital gains in 2026, and capital losses cannot offset ordinary income: $0 used.\n2. **Carry back to 2023 first.** Net capital gain was $40,000, but taxable income was only $15,000 ($40,000 - $25,000).\n3. **Apply the NOL limit.** The carryback cannot create or increase an NOL, so it is limited to $15,000.\n4. **Refund.** 21% × $15,000 = $3,150.\n5. **2024 and 2025.** No capital gains: $0 used.\n6. **Carryforward.** $50,000 - $15,000 = $35,000, as a short-term capital loss to 2027 through 2031.\n\nAnswer: $35,000.\n\nWhen a carryback year shows both a capital gain and an operating loss, compare the gain with that year's taxable income and use the smaller. The rest goes forward.",
+      "followups": [
+        "What if Grizzly had a 2024 net capital gain of $20,000?",
+        "What if Grizzly had a 2027 capital gain of $10,000?",
+        "Could the carryforward offset 2027 ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00254.mcq-explain-choices": 1,
+    "MCQ-TCP-00254.mcq-concept": 1,
+    "MCQ-TCP-00254.mcq-steps": 1
+  }
+}

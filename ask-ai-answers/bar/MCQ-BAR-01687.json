@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01687",
+  "hash": "d5e2db5ca890",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01687.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,400,000. Closure and postclosure care cost is recognized as the landfill is used: each year the fund recomputes the cumulative liability on the latest estimate and expenses the change.\n\n**$2,400,000.** This is the answer. Cumulative use is 1,500,000 of 2,500,000 tons, or 60%. The liability should be 60% × $14,000,000 = $8,400,000. The fund has recognized $6,000,000, so Year 3 expense is $8,400,000 - $6,000,000 = $2,400,000.\n\n**$2,800,000.** This applies only Year 3's share of capacity (500,000 ÷ 2,500,000 = 20%) to the revised $14,000,000 estimate. It misses the effect of the lower estimate on the 40% used through Year 2: that part's liability falls from $6,000,000 to $5,600,000, a $400,000 reduction the formula absorbs in Year 3.\n\n**$3,000,000.** This applies Year 3's 20% to the old $15,000,000 estimate. The estimate is updated every year for inflation and for changes in plans, technology, or regulations, and the new capping method lowered it to $14,000,000.\n\n**$8,400,000.** This is the total liability at the end of Year 3, not the expense for the year. Subtract what was recognized through Year 2.\n\nThe $3,200,000 of tipping fees is operating revenue. The fees pay for the landfill's costs, but they do not enter the computation of the expense.",
+      "followups": [
+        "What if the estimate had risen instead of fallen?",
+        "Why isn't the estimate discounted to present value?",
+        "How would a landfill in the General Fund report this cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01687.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an enterprise fund landfill recognizes closure and postclosure care costs under GASB 18.\n\nThe idea is matching. The costs of capping a full landfill and caring for the site for decades are paid long after the tipping fees that should cover them, so the fund recognizes the costs while the landfill is used, in proportion to the capacity used.\n\nThe rule: each year the fund estimates the total current cost of closure and postclosure care, what it would cost at today's prices. The estimate is not discounted, and it is updated for inflation and for changes in plans, technology, or regulations. The expense for the year is the estimated total current cost times the share of total capacity used so far, less the amount recognized in earlier years. Because the formula recomputes the cumulative amount, a change in the estimate, up or down, is absorbed in the year it is made.\n\nApplied to Bear City: cumulative use is 1,500,000 ÷ 2,500,000 = 60%, so the liability is 60% × $14,000,000 = $8,400,000. Subtracting the $6,000,000 recognized through Year 2 gives Year 3 expense of $2,400,000. The lower estimate makes this year's expense smaller than 20% of the new estimate alone would be.\n\nThe chapter works a two-year example in [Landfill Closure and Postclosure Care Costs](/bar/governmental-financial-statements/proprietary-funds-financial-statements#landfill-closure-and-postclosure-care-costs).",
+      "followups": [
+        "What journal entry records the Year 3 expense?",
+        "What is the liability if the landfill fills in Year 4?",
+        "How does a governmental fund report the same landfill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01687.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find cumulative capacity used.** 1,000,000 + 500,000 = 1,500,000 tons.\n2. **Convert it to a percentage.** 1,500,000 ÷ 2,500,000 = 60%.\n3. **Compute the required liability on the latest estimate.** 60% × $14,000,000 = $8,400,000.\n4. **Subtract what is already recognized.** $8,400,000 - $6,000,000 = $2,400,000.\n5. **Ignore the extra fact.** Tipping fees are revenue and do not enter the formula.\n\nThe answer is $2,400,000. On the exam, always recompute the cumulative liability first, so a changed estimate is caught up in one step.",
+      "followups": [
+        "What liability does the fund report at year-end?",
+        "What if 800,000 tons were used in Year 3 instead?",
+        "Does a change in estimate ever restate prior years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01687.mcq-explain-choices": 1,
+    "MCQ-BAR-01687.mcq-concept": 1,
+    "MCQ-BAR-01687.mcq-steps": 1
+  }
+}

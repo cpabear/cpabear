@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00243",
+  "hash": "19b298c0e3a3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00243.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3; $50,000. `NOT LIKE '%Inc.'` keeps the three customers whose names do not end in \"Inc.\", `COUNT(*)` counts all three rows, and `SUM` adds the two limits present, skipping the NULL.\n\n**2; $50,000.** The total is right, but the count is not. `COUNT(*)` counts rows, whatever their values, so it includes Sun Bear Sporting even though its credit limit is NULL. Only `COUNT(CreditLimit)` would skip it and return 2.\n\n**2; $110,000.** These are Polar Inc. and Grizzly Inc., the names that end in \"Inc.\", with $50,000 + $60,000 = $110,000. That is the result of `LIKE` without `NOT`.\n\n**3; NULL.** The count is right, but `SUM` ignores NULLs. Sun Bear Sporting's missing limit is skipped; it does not turn the total into NULL. Arithmetic within a row would spread the NULL, but an aggregate over a column does not.\n\n**3; $50,000.** This is the answer. `%` stands for any number of characters, so `'%Inc.'` matches any name ending in \"Inc.\". `NOT LIKE` keeps Panda Industries ($30,000), Kodiak Partners ($20,000), and Sun Bear Sporting (NULL). `COUNT(*)` returns 3, and `SUM(CreditLimit)` returns $30,000 + $20,000 = $50,000.\n\nThe pairing hides something a reviewer should notice: one of the three customers counted has no limit at all. `COUNT(CreditLimit)`, returning 2, would reveal the gap.",
+      "followups": [
+        "What would COUNT(CreditLimit) return for these rows?",
+        "Why doesn't '%Inc.' match Panda Industries?",
+        "What would the query return without the NOT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00243.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas: how `LIKE` patterns match text, and how `COUNT(*)` and `SUM` treat a NULL differently.\n\n**The pattern.** `LIKE` matches text against a pattern in which `%` stands for any number of characters (including none) and `_` for exactly one. `'%Inc.'` means anything followed by \"Inc.\" at the end, so it matches Polar Inc. and Grizzly Inc. `NOT LIKE` keeps every other name: Panda Industries, Kodiak Partners, and Sun Bear Sporting.\n\n**The aggregates.** Every aggregate function except `COUNT(*)` ignores NULLs:\n\n| Function | Sun Bear Sporting's NULL limit | Result |\n|---|---|---:|\n| `COUNT(*)` | Counts the row | 3 |\n| `COUNT(CreditLimit)` | Skips it | 2 |\n| `SUM(CreditLimit)` | Skips it | $50,000 |\n\nSo the query returns 3 customers and $30,000 + $20,000 = $50,000 of limits, which is why the answer is 3; $50,000.\n\nThe numbers are right, but they do not tell the whole story. A reader might assume the $50,000 covers three customers, when it covers two. The gap between `COUNT(*)` and `COUNT(CreditLimit)` is the chapter's quick test for missing data, and here it would show that one of the three customers has no limit on file at all. When a summary pairs a row count with a column total, check whether the column can be NULL. See [COUNT, SUM, AVG, MIN, and MAX](/isc/data-management/sql-queries#count-sum-avg-min-and-max).",
+      "followups": [
+        "Does LIKE treat capital and small letters the same?",
+        "What does the underscore wildcard match?",
+        "How would I list the customers with no limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00243.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the pattern.** `%` stands for any number of characters, so `'%Inc.'` matches names that end in \"Inc.\": Polar Inc. and Grizzly Inc.\n2. **Apply NOT LIKE.** It keeps the other three: Panda Industries ($30,000), Kodiak Partners ($20,000), and Sun Bear Sporting (NULL).\n3. **Count the rows.** `COUNT(*)` counts every row kept, whatever its values: 3.\n4. **Sum the limits.** `SUM` skips the NULL and adds the values present: $30,000 + $20,000 = $50,000.\n5. **Answer in the order asked.** Customers first, then Limits: 3; $50,000.\n\nThe answer is 3; $50,000.\n\nOn the exam, when a NULL sits in a summed column, expect one choice that drops its row from the count and one that makes the total NULL. `COUNT(*)` still counts the row, and `SUM` simply skips its value.",
+      "followups": [
+        "What would AVG(CreditLimit) return for these three customers?",
+        "What if the pattern were 'P%' instead?",
+        "Would COALESCE change the Limits total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00243.mcq-explain-choices": 1,
+    "MCQ-ISC-00243.mcq-concept": 1,
+    "MCQ-ISC-00243.mcq-steps": 1
+  }
+}

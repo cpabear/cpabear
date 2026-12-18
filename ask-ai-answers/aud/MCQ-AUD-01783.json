@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01783",
+  "hash": "1002093dc4eb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01783.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Material, because it turns a pretax loss into reported income. A misstatement below materiality can still be material because of its nature or circumstances, and changing a loss into a profit is one of the factors most often tested.\n\n**Immaterial, because $45,000 is less than a fifth of materiality.** The arithmetic is right: $45,000 is 18% of $250,000. But this judges the misstatement by size alone. Kodiak reported $30,000 of pretax income, and without the $45,000 overstatement it would have a $15,000 loss.\n\n**Immaterial, because no covenant or bonus depends on Kodiak's earnings.** This treats covenants and compensation as the only qualitative factors. The chapter's list also includes trends, segments, and fraud. A misstatement that turns a loss into a profit changes the trend users see, with no covenant or bonus needed.\n\n**Material, because it turns a pretax loss into reported income.** This is the answer. Reported income of $30,000 less the $45,000 overstatement is a loss of $15,000. Users would see a profit where there was a loss, which makes the misstatement material by its nature.\n\n**Material, because it exceeds the clearly trivial threshold.** This mixes up two thresholds. The clearly trivial threshold decides which misstatements are accumulated. A misstatement above $12,000 is accumulated and evaluated, but it may still prove immaterial.\n\nThe fall from Year 1's $410,000 shows a decline whether or not the misstatement is corrected. What makes this one material is the change from a loss to income.",
+      "followups": [
+        "What other qualitative factors can make a small misstatement material?",
+        "What opinion follows if Kodiak will not correct it?",
+        "Would a misstatement that hides an earnings decline also matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01783.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests qualitative factors in evaluating misstatements.\n\nThe idea: materiality is about what would change users' decisions, and size is only part of that. A small misstatement can matter a great deal if it changes a fact users focus on, such as whether the company made money at all.\n\nThe rule: a misstatement below materiality can still be material because of its nature or circumstances. The factors most often tested are compliance with requirements such as debt covenants, management compensation tied to a target, trends (turning a loss into a profit, or hiding a decline in earnings), the effect on a reportable segment, and fraud.\n\nApplied to Kodiak: the $45,000 revenue overstatement is 18% of the $250,000 materiality, so on size alone it would be immaterial. But Kodiak's reported pretax income is only $30,000. Without the misstatement, Kodiak would report a pretax loss of $15,000. Turning a loss into reported income is a trend factor, so the misstatement is material even though no covenant or bonus depends on earnings. Because management declines to correct it, the auditor modifies the opinion.\n\nSee [Qualitative Factors](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#qualitative-factors) for the full list with an example of each.",
+      "followups": [
+        "Does a misstatement material to one segment matter overall?",
+        "Why does fraud make a small misstatement material?",
+        "How does a loan covenant make a small misstatement material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01783.mcq-explain-choices": 1,
+    "MCQ-AUD-01783.mcq-concept": 1
+  }
+}

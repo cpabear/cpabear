@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00277",
+  "hash": "89f0ddf2a4cd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00277.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $152,000. Under the equity method, Grizzly eliminates its 40% share of the profit still held in its own inventory from goods Kodiak sold it.\n\n**$136,000.** This eliminates Grizzly's share of the $150,000 - $90,000 = $60,000 gross profit on all the goods: 40% × $60,000 = $24,000, and $160,000 - $24,000 = $136,000. Only the profit on goods Grizzly still holds is unrealized. The profit on goods it has resold to outsiders is realized.\n\n**$140,000.** This eliminates all $20,000 of the unrealized profit, $160,000 - $20,000, as a consolidation would. Under the equity method, Grizzly eliminates only its 40% share.\n\n**$152,000.** This is the answer. Kodiak's gross profit rate is $60,000 ÷ $150,000 = 40%, so the $50,000 of goods Grizzly still holds carries 40% × $50,000 = $20,000 of unrealized profit. Grizzly's share is 40% × $20,000 = $8,000. Equity in earnings is 40% × $400,000 - $8,000 = $160,000 - $8,000 = $152,000.\n\n**$160,000.** This makes no elimination, as if only sales from the investor to the investee mattered. Intra-entity profit is eliminated for upstream sales, like this one, and downstream sales alike.\n\nThe $100,000 of dividends does not affect equity in earnings. Grizzly's $40,000 share reduces the investment.",
+      "followups": [
+        "What if Grizzly had sold the goods to Kodiak instead?",
+        "When is the $8,000 of deferred profit recognized?",
+        "How would consolidation treat this profit differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00277.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the elimination of intra-entity profits under the equity method.\n\nWhen Kodiak sells goods to Grizzly at a profit, part of that profit is, in effect, profit Grizzly made dealing with itself, because it owns 40% of the seller. Until Grizzly resells the goods to an outside party, that part has not been earned. The rule:\n\n- Eliminate the investor's **percentage** of the profit still in the buyer's inventory at year-end.\n- The rule is the same for a downstream sale (investor to investee) and an upstream sale (investee to investor, as here).\n- The elimination reduces both equity in earnings and the investment account.\n- When the goods are resold in a later year, the deferred profit is recognized then.\n\nFor Grizzly:\n\n| Step | Amount |\n|---|---:|\n| Kodiak's gross profit rate ($60,000 ÷ $150,000) | 40% |\n| Unrealized profit in Grizzly's ending inventory (40% × $50,000) | $20,000 |\n| Grizzly's share (40% ownership × $20,000) | $8,000 |\n| Share of Kodiak's net income (40% × $400,000) | $160,000 |\n| Equity in earnings ($160,000 - $8,000) | $152,000 |\n\n```journal\nDec 31, Year 2\nDr. Equity in earnings of investee[r] 8,000\nCr. Investment in Kodiak[a] 8,000\n```\n\nThe two 40% figures are unrelated: one is Kodiak's gross profit rate, the other Grizzly's ownership. See [Intra-Entity Profits](/far/assets/investments#intra-entity-profits).",
+      "followups": [
+        "What if Grizzly held none of the goods at year-end?",
+        "Does the elimination also reduce the investment account?",
+        "How are Kodiak's dividends recorded by Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00277.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the gross profit rate on the intra-entity sales.** ($150,000 - $90,000) ÷ $150,000 = $60,000 ÷ $150,000 = 40%.\n2. **Find the unrealized profit in ending inventory.** Grizzly still holds $50,000 of the goods at the price it paid: 40% × $50,000 = $20,000.\n3. **Take Grizzly's share.** 40% ownership × $20,000 = $8,000.\n4. **Take Grizzly's share of Kodiak's net income.** 40% × $400,000 = $160,000.\n5. **Subtract the elimination.** $160,000 - $8,000 = $152,000.\n\nEquity in earnings is $152,000. The 40% × $100,000 = $40,000 of dividends Grizzly receives reduces the investment, not income, and the $8,000 is recognized when Grizzly sells the goods.\n\nOn the exam, the unrealized profit is in the goods still on hand, measured at the price the buyer paid. Multiply that inventory by the seller's gross profit rate, then by the ownership percentage.",
+      "followups": [
+        "What entry recognizes the $8,000 in Year 3?",
+        "What if Grizzly held $75,000 of the goods at year-end?",
+        "How much does Grizzly's investment change in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00277.mcq-explain-choices": 1,
+    "MCQ-FAR-00277.mcq-concept": 1,
+    "MCQ-FAR-00277.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01254",
+  "hash": "82c82964961c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01254.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. When the new partner pays more than its share of recorded capital, the goodwill method values the business from the new partner's price and credits the goodwill to the existing partners in their profit-and-loss ratio.\n\n**$82,000.** This is the bonus method. Total capital would be $300,000, Sloth's 20% would be $60,000, and the $40,000 Sloth paid above that would be a bonus, of which Polar gets 30%, $12,000. The partners chose the goodwill method, so goodwill is recorded instead.\n\n**$130,000.** This is the answer. $100,000 ÷ 20% = $500,000 of implied value. Recorded capital after Sloth's cash is $300,000, so goodwill is $200,000, and Polar's 30% share is $60,000: $70,000 + $60,000 = $130,000.\n\n**$140,000.** This divides the goodwill in the ratio of the capital balances, and Polar's $70,000 is 35% of $200,000. Goodwill recorded for the existing partners is like a gain, so it follows the profit-and-loss ratio, 30% for Polar.\n\n**$160,000.** This measures goodwill as $500,000 - $200,000 = $300,000, comparing the implied value with capital before Sloth's contribution, and credits Polar with $90,000. Sloth's $100,000 of cash is recorded too, so recorded capital is $300,000 and goodwill is only $200,000.\n\n| Partner | Before | Goodwill (50:30:20) | Cash | After |\n|---|---:|---:|---:|---:|\n| Bear | $90,000 | $100,000 | | $190,000 |\n| Polar | 70,000 | 60,000 | | 130,000 |\n| Panda | 40,000 | 40,000 | | 80,000 |\n| Sloth | | | $100,000 | 100,000 |\n| Total | $200,000 | $200,000 | $100,000 | $500,000 |\n\nSloth's $100,000 is exactly 20% of the $500,000 total, as agreed.",
+      "followups": [
+        "When does goodwill go to the new partner instead?",
+        "What would Sloth's capital be under the bonus method?",
+        "Why is the goodwill method criticized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01254.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the goodwill method for admitting a new partner. If a newcomer pays more than the book value of the share it gets, the price suggests the business is worth more than its books show. The goodwill method records that extra value as goodwill, so every partner's capital reflects the implied value.\n\nThe rule has two parts. First, decide who the goodwill belongs to: compare the contribution with the new partner's share of recorded capital after the contribution. If the new partner pays more, the goodwill goes to the existing partners. Second, measure it: the implied total value is the contribution divided by the new partner's percentage, and goodwill is the implied value less recorded capital (old capital plus the contribution). The existing partners share it in their profit-and-loss ratio.\n\nHere Sloth's 20% of the $300,000 recorded after its contribution would be $60,000, and Sloth pays $100,000, so the goodwill goes to Bear, Polar, and Panda. The implied value is $100,000 ÷ 20% = $500,000, and goodwill is $500,000 - $300,000 = $200,000. Polar's 30% share is $60,000, so Polar's capital rises from $70,000 to $130,000. The capital balances do not decide the split; the profit-and-loss ratio does.\n\nThe chapter covers both directions of the method in [Goodwill Method](/far/equity/partnerships#goodwill-method).",
+      "followups": [
+        "How is goodwill measured when it goes to the new partner?",
+        "What entries record Sloth's admission?",
+        "Should the partners revalue assets before admitting Sloth?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01254.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide who gets the goodwill.** Sloth's 20% of ($200,000 + $100,000) = $60,000, less than the $100,000 paid, so the existing partners get it.\n2. **Find the implied value.** $100,000 ÷ 20% = $500,000.\n3. **Find recorded capital after the contribution.** $200,000 + $100,000 = $300,000.\n4. **Measure goodwill.** $500,000 - $300,000 = $200,000.\n5. **Allocate it 50:30:20.** Polar's share: 30% × $200,000 = $60,000.\n6. **Update Polar's capital.** $70,000 + $60,000 = $130,000.\n\nPolar's capital is $130,000. Exam habit: always include the new partner's contribution in recorded capital before subtracting it from the implied value.",
+      "followups": [
+        "What are Bear's and Panda's balances after admission?",
+        "How would the bonus method treat the same facts?",
+        "What if Sloth had paid only $40,000 for 20%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01254.mcq-explain-choices": 1,
+    "MCQ-FAR-01254.mcq-concept": 1,
+    "MCQ-FAR-01254.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01209",
+  "hash": "75539ffe8927",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01209.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 75%. Under §267(c), an individual is treated as owning all of the stock owned by his siblings, spouse, ancestors, and lineal descendants, whether or not he owns any stock himself.\n\n**0%.** This assumes nothing can be attributed to Logan because he owns no Panda stock. That condition belongs to the partner rule, which reaches only an individual who owns stock himself. Family attribution has no such condition, so Logan picks up his relatives' shares.\n\n**45%.** This counts the son's 25% and the brother's 20% but leaves out the grandmother's 30%, as if only parents counted as ancestors. Section 267 counts all ancestors, grandparents included.\n\n**55%.** This counts the grandmother's 30% and the son's 25% but leaves out the brother's 20%, as the §318 redemption rules would. Section 267 counts brothers and sisters as family.\n\n**75%.** This is the answer: 300 + 250 + 200 = 750 of 1,000 shares. Logan owns more than 50% of Panda, so a loss on his sale of the warehouse would be disallowed.\n\nThe 100 shares of Logan's wife's brother do not count. They are attributed to Logan's wife, the brother's sister, but stock attributed under the family rule cannot be attributed again, and a brother-in-law is not Logan's family.\n\n| Owner | Attributed to Logan? | Shares |\n|---|---|---:|\n| Grandmother | Yes, ancestor | 300 |\n| Son | Yes, lineal descendant | 250 |\n| Brother | Yes, sibling | 200 |\n| Wife's brother | No, in-law | 0 |\n| **Total** | | **750** |",
+      "followups": [
+        "Would the answer change under the §318 attribution rules?",
+        "What if Logan's wife owned 100 shares herself?",
+        "Is Logan's son treated as owning the grandmother's shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01209.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests family attribution under §267(c). The idea: for the related party tests, a taxpayer is treated as owning what close family members own, so a family cannot slip under the more-than-50% line by spreading shares among relatives.\n\nThe rule: an individual is treated as owning the stock owned, directly or indirectly, by his family, which §267 defines as brothers and sisters (whole or half blood), a spouse, ancestors, and lineal descendants. All of a family member's shares are attributed, not a proportion. The individual need not own any stock himself; that requirement belongs only to the partner rule. Stock attributed under the family rule cannot be attributed again, so the chain stops after one step.\n\nLogan owns nothing directly, but he is treated as owning his grandmother's 300 shares (an ancestor), his son's 250 (a lineal descendant), and his brother's 200 (a sibling): 750 shares, or 75%. His wife's brother is an in-law. The brother-in-law's 100 shares reach Logan's wife, his sister, but cannot pass on to Logan. Because 75% is more than 50%, Logan and Panda are related, and a loss on his sale of the warehouse would be disallowed.\n\nThe chapter works through this in [Family Attribution](/tcp/property-transactions/related-party-transactions#family-attribution).",
+      "followups": [
+        "Are a niece's shares attributed to her aunt?",
+        "How does family attribution combine with entity attribution?",
+        "What if Logan's brother were only a half-brother?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01209.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with direct ownership.** Logan owns 0 shares.\n2. **Add each family member's shares in full.** Grandmother (ancestor) 300, son (lineal descendant) 250, brother (sibling) 200.\n3. **Drop anyone outside the family.** The wife's brother is an in-law. His shares reach Logan's wife but cannot be attributed again to Logan.\n4. **Total the shares.** 0 + 300 + 250 + 200 = 750.\n5. **Convert to a percentage.** 750 ÷ 1,000 = 75%.\n\nThe answer is 75%, which is more than 50%, so Logan and Panda are related. On the exam, mark each shareholder family or not before adding.",
+      "followups": [
+        "Would Logan's loss on the warehouse be deductible?",
+        "What if the grandmother's shares were held by her trust?",
+        "Does the 50% test count shares or value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01209.mcq-explain-choices": 2,
+    "MCQ-TCP-01209.mcq-concept": 2,
+    "MCQ-TCP-01209.mcq-steps": 2
+  }
+}

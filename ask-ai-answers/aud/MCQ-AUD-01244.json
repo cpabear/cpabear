@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01244",
+  "hash": "20111a46fa23",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01244.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to include it in the GAGAS examination report. Under Government Auditing Standards, the examination report includes all significant deficiencies and material weaknesses in internal control that the auditor identified, even those communicated earlier in the engagement.\n\n**Report nothing more, since it was communicated during the engagement.** Early communication does not take a significant deficiency out of the report. Discussing it with the controller, who began fixing it, was useful, but GAGAS still requires the report to include it.\n\n**Communicate it in writing to officials, separate from the report.** A separate written communication to officials is the treatment for noncompliance or fraud that is less than material but warrants the attention of those charged with governance. Significant deficiencies go in the report.\n\n**Include it in the GAGAS examination report.** This is the answer. The report states that the examination was conducted in accordance with GAGAS and includes every significant deficiency and material weakness identified. The deficiency could also go in a separate report, as long as the examination report refers to it and states that it is an integral part of the GAGAS examination.\n\n**Express a qualified opinion on compliance because of it.** The opinion is on compliance, and Kodiak complied in all material respects. A control deficiency is reported, but it does not modify the opinion on compliance.",
+      "followups": [
+        "What noncompliance must the GAGAS examination report include?",
+        "Would a material weakness be handled the same way?",
+        "What does GAGAS add to an AUP engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01244.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what Government Auditing Standards add to a compliance examination. A grantor or contracting agency often requires a compliance examination under GAGAS as well as AT-C 315. GAGAS incorporates the attestation standards by reference and adds reporting requirements, much as it does in a financial audit.\n\nThe GAGAS examination report states that the examination was conducted in accordance with GAGAS and includes:\n\n- All **significant deficiencies and material weaknesses** in internal control that the auditor identified, **even those already communicated** earlier in the engagement\n- Identified or suspected **noncompliance** that has a **material effect** on the subject matter, and **fraud** that is material to it\n\nLess serious matters stay out of the report. Noncompliance or fraud that is less than material but warrants the attention of those charged with governance goes **in writing to officials** of the audited entity, and smaller matters are communicated as the auditor judges best. If the auditor reports deficiencies, noncompliance, or fraud in a separate report, the examination report refers to it and states that it is an integral part of the GAGAS examination.\n\nKodiak's significant deficiency in its controls over grant reporting falls under the first bullet. That the auditor discussed it with the controller midway through, and that the controller began fixing it, does not change that. And because Kodiak complied in all material respects, the opinion on compliance stays unmodified. So the auditor includes the deficiency in the GAGAS examination report. See [Compliance Examinations Under Government Auditing Standards](/aud/attestation-and-review-engagements/reporting-on-compliance#compliance-examinations-under-government-auditing-standards).",
+      "followups": [
+        "Where does less-than-material noncompliance get reported?",
+        "Does the report include fraud that is not material?",
+        "Does a control deficiency ever modify the compliance opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01244.mcq-explain-choices": 1,
+    "MCQ-AUD-01244.mcq-concept": 1,
+    "MCQ-AUD-01244.mcq-remember": 1
+  }
+}

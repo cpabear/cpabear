@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00149",
+  "hash": "303d043161a0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00149.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $61,000. Only the land sale produces a taxable gift: the revocable trust is not yet a completed gift, and the nephew's withdrawal is sheltered by his own annual exclusion.\n\n**$61,000.** This is the answer. A sale for less than full value is a gift of the difference, so Morgan gives her son $200,000 - $120,000 = $80,000. Land given this way is a present interest, so the $19,000 annual exclusion applies: $80,000 - $19,000 = $61,000. The revocable trust adds nothing, and the nephew's $15,000 withdrawal is within his own $19,000 exclusion.\n\n**$92,000.** This treats the whole $50,000 deposit as a gift to the nephew: $50,000 - $19,000 = $31,000, added to the $61,000. Opening a joint account is not a gift by itself, because Morgan can still take her money out. The gift happens only as the nephew withdraws funds for his own use, here $15,000, which his exclusion covers.\n\n**$142,000.** This counts the $100,000 transfer to the revocable trust: $100,000 - $19,000 = $81,000, plus $61,000. A gift is complete only when the donor gives up dominion and control. Morgan can still revoke the trust and take the money back, so nothing has been given yet.\n\n**$181,000.** This treats the land's full $200,000 value as a gift: $200,000 - $19,000. Morgan received $120,000 for the land, so only the $80,000 by which its value exceeds the price is a gift.\n\nThe trust becomes a gift later, when Morgan gives up the power to revoke it or the trust distributes to her daughter.",
+      "followups": [
+        "When would the revocable trust become a completed gift?",
+        "Does Morgan need to file Form 709 for 2026?",
+        "What if the nephew had withdrawn $25,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00149.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as a gift and when a gift is complete. A gift is any transfer of property for less than adequate and full consideration. Intent does not matter, and the gift is measured at FMV when it becomes complete, which is when the donor gives up dominion and control.\n\nMorgan's three transfers show three different results:\n\n| Transfer | Gift in 2026 | Why |\n|---|---:|---|\n| Land sold to her son for $120,000 | $80,000 | A bargain sale is part sale, part gift: $200,000 - $120,000 |\n| $100,000 to a revocable trust | $0 | Morgan can still revoke it, so she has not given up control |\n| $50,000 into a joint account | $15,000 | Only what the nephew withdraws for his own use leaves Morgan's control |\n\nEach completed gift then gets its own donee's annual exclusion, since both are present interests. The son's $80,000 less $19,000 leaves $61,000. The nephew's $15,000 is under his $19,000 exclusion, so none of it is taxable.\n\nThe revocable trust shows that money can leave a donor's hands without a gift being made. It becomes a gift when Morgan releases the power to revoke or the trust pays her daughter. Taxable gifts total $61,000. See [What Is a Gift](/tcp/gift-taxation/#what-is-a-gift).",
+      "followups": [
+        "Does Morgan have to intend a gift for the land sale?",
+        "Who pays the gift tax, Morgan or her son?",
+        "When is Morgan's Form 709 due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00149.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the bargain sale.** Land worth $200,000 sold for $120,000: a gift to the son of $200,000 - $120,000 = $80,000.\n2. **Test the revocable trust.** Morgan can still revoke it, so she has not given up dominion and control. No completed gift in 2026.\n3. **Test the joint account.** The deposit alone is not a gift. The nephew's $15,000 withdrawal for his own use is a gift of $15,000.\n4. **Apply each donee's annual exclusion.** Son: $80,000 - $19,000 = $61,000. Nephew: $15,000 is within his $19,000 exclusion, so $0.\n5. **Add the taxable gifts.** $61,000 + $0 = $61,000.\n\nAnswer: $61,000.\n\nOn the exam, test each transfer for completeness before doing any arithmetic. Revocable trusts and joint accounts are the usual traps: money has moved, but control has not.",
+      "followups": [
+        "What if Morgan later gives up her power to revoke?",
+        "Why is the gift to the son a present interest?",
+        "What if Morgan had sold the land for $190,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00149.mcq-explain-choices": 1,
+    "MCQ-TCP-00149.mcq-concept": 1,
+    "MCQ-TCP-00149.mcq-steps": 1
+  }
+}

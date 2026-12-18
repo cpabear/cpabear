@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00812",
+  "hash": "cc8388c5887a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00812.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $75,000. Tax law deducts a lawsuit loss only when the liability is fixed and paid, so the income tax basis reports nothing in Year 2 and the $75,000 actually paid in Year 3.\n\n**$0; $75,000.** This is the answer. At the end of Year 2 Grizzly had only an estimate, so no loss is reported. In March, Year 3, it settled and paid $75,000, which is the loss for Year 3.\n\n**$0; $80,000.** This gets the timing right but uses the estimate. When a loss is reported on payment, the amount is what Grizzly actually paid, $75,000, not the $80,000 it estimated.\n\n**$75,000; $0.** This is what GAAP would report. Grizzly settled in March, before it issued its Year 2 statements on April 15, so GAAP treats the settlement as a recognized subsequent event and accrues the $75,000 in Year 2. The income tax basis reports no loss before payment, so the whole $75,000 belongs to Year 3.\n\n**$80,000; $0.** This accrues the estimate in Year 2, as GAAP does for a loss that is probable and can be reasonably estimated. It is wrong on two counts: GAAP itself would adjust the accrual to the $75,000 settlement, which came before the statements were issued, and the income tax basis reports the loss only when it is paid.\n\nThe issue date and the $80,000 estimate matter only under GAAP; on the income tax basis, only the payment counts. Watch the order the question asks for: Year 2 first, then Year 3.",
+      "followups": [
+        "What if Grizzly had issued its statements in February, Year 3?",
+        "How does the advance rent rule compare with this one?",
+        "What if Grizzly had paid the settlement in December, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00812.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how estimated losses are treated on the income tax basis, where the timing runs opposite to GAAP's.\n\nUnder GAAP, a loss contingency is accrued when it is probable and can be reasonably estimated. Grizzly's lawsuit loss met both tests at December 31, Year 2, so GAAP would accrue it in Year 2. Because Grizzly settled for $75,000 in March, before it issued its Year 2 statements on April 15, GAAP would treat the settlement as a recognized subsequent event and accrue $75,000 rather than the $80,000 estimate.\n\nTax law allows the deduction only when the liability is fixed and, for a lawsuit, when it is paid. Income tax basis statements follow the return, so they report the loss in the year the settlement or judgment is paid, at the amount paid. An estimate, however probable, is not enough, and a settlement after year-end is not pulled back into the earlier year.\n\nFor Grizzly, that gives:\n\n| Lawsuit loss | Year 2 | Year 3 |\n|---|---:|---:|\n| Under GAAP | $75,000 | $0 |\n| On the income tax basis | $0 | $75,000 |\n\nThe $80,000 estimate appears in neither: GAAP uses the settlement that came before issuance, and the income tax basis uses the amount paid.\n\nCompare advance rent, the other rule in the same section. There the income tax basis reports revenue earlier than GAAP; here it reports a loss later. Both follow from one idea: income tax basis statements use the timing of the tax return. See [Advance Rent and Lawsuit Losses](/far/specialized-reporting/modified-cash-basis#advance-rent-and-lawsuit-losses).",
+      "followups": [
+        "Do warranty costs follow the same timing rule?",
+        "How do these differences reverse between the two years?",
+        "Are credit losses also deducted later than under GAAP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00812.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule.** Income tax basis statements follow the return, and tax law deducts a lawsuit loss only when the liability is fixed and paid.\n2. **Year 2.** At December 31, Year 2, Grizzly had only an $80,000 estimate; nothing was fixed or paid. The March settlement, though it came before the April 15 issue date, was paid in Year 3. Loss reported for Year 2: $0.\n3. **Year 3.** Grizzly settled and paid $75,000 in March, Year 3. Loss reported: $75,000, the amount paid, not the estimate.\n4. **Answer in the order asked.** Year 2, then Year 3: $0; $75,000.\n\nOn the exam, a lawsuit question on the income tax basis turns on two facts: when the cash was paid and how much. The estimate, the GAAP tests of probable and reasonably estimable, and the issue date matter only under GAAP, which here would report the $75,000 in Year 2.",
+      "followups": [
+        "What if the lawsuit stayed unsettled through Year 3?",
+        "What if Grizzly had settled for $90,000?",
+        "How would Year 2 GAAP income compare with tax basis income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00812.mcq-explain-choices": 2,
+    "MCQ-FAR-00812.mcq-concept": 2,
+    "MCQ-FAR-00812.mcq-steps": 2
+  }
+}

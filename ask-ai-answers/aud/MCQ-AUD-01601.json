@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01601",
+  "hash": "3bf409ee3650",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01601.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is inspecting the machinery in Bear's warehouse at year-end. The procedure has to fit the criterion being tested, and two of the bill-and-hold criteria, goods identified separately as Polar's and goods ready for physical transfer, are about the physical goods.\n\n**Reading Polar's written request.** The letter supports a different criterion: that the reason for the arrangement is substantive, here because the customer asked for it. A letter cannot show whether the machinery was finished or stored apart.\n\n**Confirming the amount and hold terms with Polar.** A confirmation is good evidence that Polar agrees to the price and the hold terms and that there is no side agreement. But Polar cannot see inside Bear's warehouse, so its reply cannot show what condition the goods were in.\n\n**Examining Polar's acceptance in March, Year 2.** Later delivery and payment help show that the sale was real. They do not show the machinery's condition on December 31: it could have been finished in January and still shipped in March.\n\n**Inspecting the machinery at year-end.** This is the answer. Seeing the machinery finished, crated, tagged with Polar's name, and stored apart from other stock is direct evidence that it was identified as Polar's and ready to ship.\n\n| Criterion | Evidence |\n|---|---|\n| Substantive reason | Polar's written request |\n| Identified as Polar's | Inspection of the goods |\n| Ready for physical transfer | Inspection of the goods |\n| Bear cannot use or redirect the goods | The contract, and confirmation of its terms |\n\nThe 35% gross margin plays no part in the answer.",
+      "followups": [
+        "What if the machinery was still mixed with general stock?",
+        "Who usually proposes a bill-and-hold arrangement in a fraud?",
+        "How does a bill-and-hold sale differ from a consignment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01601.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor gathers evidence for a bill-and-hold arrangement. The idea: in a bill-and-hold sale the goods never leave the seller's building, so the usual proof of a sale, a shipment, is missing. The auditor has to find other evidence that the customer already controls the goods.\n\nUnder ASC 606, the seller recognizes revenue only when the customer has obtained control, which requires all four of these: a substantive reason for the arrangement, such as the customer's request; goods identified separately as the customer's; goods ready for physical transfer; and no ability for the seller to use the goods or direct them to another customer. The auditor tests each criterion with evidence from outside the sales records: the customer's written request and the contract, inspection of the goods, confirmation of the terms with the customer, and later delivery and payment.\n\nBear's facts cover the first and fourth criteria on paper: Polar asked in writing, and the contract bars Bear from selling the machinery to anyone else. What remains is whether the machinery itself was finished and set apart on December 31, and only looking at it answers that. If it was unfinished or mixed into general stock, the $250,000 of revenue belongs in Year 2.\n\nSee [Bill-and-Hold Arrangements](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#bill-and-hold-arrangements).",
+      "followups": [
+        "Why are bill-and-hold sales a common fraud scheme?",
+        "What evidence shows the seller cannot redirect the goods?",
+        "What if the hold was the sales manager's idea?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01601.mcq-explain-choices": 1,
+    "MCQ-AUD-01601.mcq-concept": 1
+  }
+}

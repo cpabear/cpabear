@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00860",
+  "hash": "5c19d6a9eb2e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00860.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 20.0%. Return on common equity is (net income - preferred dividends) ÷ average common stockholders' equity. The numerator is $340,000 - $40,000 = $300,000. Common equity is total equity less the preferred stock: $1,800,000 - $400,000 = $1,400,000 at January 1 and $2,000,000 - $400,000 = $1,600,000 at December 31, an average of $1,500,000. The return is $300,000 ÷ $1,500,000 = 20.0%.\n\n**13.3%.** This also subtracts the common dividends: ($340,000 - $40,000 - $100,000) ÷ $1,500,000 = $200,000 ÷ $1,500,000. Common dividends distribute the common stockholders' return; they do not reduce it.\n\n**15.8%.** This divides the income available to common stockholders by average total equity: $300,000 ÷ (($1,800,000 + $2,000,000) ÷ 2) = $300,000 ÷ $1,900,000. That denominator still includes the $400,000 of preferred stock, so it no longer matches a numerator that belongs only to the common stockholders.\n\n**17.9%.** This is ROE: net income over average total equity, $340,000 ÷ $1,900,000. Return on common equity removes the preferred stockholders' share from both the income and the equity.\n\n**20.0%.** This is the answer.\n\nThe common return is higher than ROE because the preferred stockholders receive a fixed 10% ($40,000 on $400,000), and the common stockholders keep everything Polar earns above that.",
+      "followups": [
+        "Why aren't common dividends subtracted in the numerator?",
+        "How does this ratio relate to basic EPS?",
+        "Do retained earnings count as common equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00860.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "ROE compares net income with all of the equity. When a company has preferred stock, though, part of that income belongs to the preferred stockholders, and part of the equity is theirs too. **Return on common equity** isolates the return earned for the common stockholders, the residual owners.\n\nReturn on common equity = (net income - preferred dividends) ÷ average common stockholders' equity\n\nIt matches the numerator to the denominator the same way basic EPS does: preferred dividends come out of income, and the preferred stock comes out of equity. Only preferred dividends are subtracted. Common dividends are a distribution of the common stockholders' own return, so they do not reduce it. The denominator is an average, because income is earned over the whole year.\n\nFor Polar:\n\n| | January 1 | December 31 |\n|---|---:|---:|\n| Total stockholders' equity | $1,800,000 | $2,000,000 |\n| Less: preferred stock | (400,000) | (400,000) |\n| Common stockholders' equity | $1,400,000 | $1,600,000 |\n\nAverage common equity is $1,500,000, and income available to common stockholders is $340,000 - $40,000 = $300,000, so the return is $300,000 ÷ $1,500,000 = 20.0%. That is above Polar's ROE of $340,000 ÷ $1,900,000 = 17.9%, because the preferred stockholders get a fixed 10% and the common stockholders keep the rest. See [Return on Common Equity](/far/specialized-reporting/financial-ratio-analysis#return-on-common-equity).",
+      "followups": [
+        "Could return on common equity ever be below ROE?",
+        "Where do the common dividends show up instead?",
+        "Why is preferred stock removed from the denominator?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00860.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find income available to common stockholders.** $340,000 - $40,000 of preferred dividends = $300,000. Common dividends are not subtracted.\n2. **Find common equity at each date.** Total equity less preferred stock: $1,800,000 - $400,000 = $1,400,000 at January 1, and $2,000,000 - $400,000 = $1,600,000 at December 31.\n3. **Average it.** ($1,400,000 + $1,600,000) ÷ 2 = $1,500,000.\n4. **Divide.** $300,000 ÷ $1,500,000 = 20.0%.\n\nAs a check, retained earnings should rise by $340,000 - $40,000 - $100,000 = $200,000, and the table shows them going from $600,000 to $800,000.\n\nOn the exam, remove the preferred stockholders from both halves of the ratio: their dividends from the numerator and their stock from the denominator.",
+      "followups": [
+        "What would Polar's ROE be?",
+        "What if the preferred dividends were $60,000?",
+        "How does ROE differ from return on common equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00860.mcq-explain-choices": 1,
+    "MCQ-FAR-00860.mcq-concept": 1,
+    "MCQ-FAR-00860.mcq-steps": 1
+  }
+}

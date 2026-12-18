@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01165",
+  "hash": "8298f70ad484",
+  "answers": [
+    {
+      "id": "MCQ-REG-01165.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. An excess business loss disallowed under §461(l) becomes part of the taxpayer's net operating loss, and an NOL from a tax year beginning after 2017 can offset only 80% of taxable income before the NOL deduction.\n\n**$0.** This treats the disallowed excess business loss as gone for good. It is disallowed only for the year it arises and carries forward as part of Lu's NOL, which Lu can use in 2026.\n\n**$32,000.** This applies the 80% to the NOL instead of to taxable income: 80% × $40,000. The limit is 80% of taxable income computed before the NOL deduction, here $45,000.\n\n**$36,000.** This is the answer: the lesser of the $40,000 NOL and 80% × $45,000 = $36,000.\n\n**$40,000.** This deducts the whole carryforward, which would be right only for an NOL from a tax year beginning before 2018. Lu's loss arose in 2025, so the 80% limit applies.\n\n| Item | Amount |\n|---|---:|\n| NOL carryforward from 2025 | $40,000 |\n| 80% × $45,000 of taxable income | 36,000 |\n| NOL deduction (the lesser) | 36,000 |\n| 2026 taxable income ($45,000 - $36,000) | 9,000 |\n| NOL carried to 2027 | 4,000 |\n\nThe NOL cannot be carried back to earlier years (farming losses aside), but it carries forward indefinitely.",
+      "followups": [
+        "What if Lu also had a 2016 NOL?",
+        "Could Lu carry the 2025 NOL back to 2023?",
+        "How long can the $4,000 carryforward last?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01165.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an individual uses a net operating loss carryforward, and where one can come from. The idea is that a business loss too large to use in one year is not wasted; it moves to later years. For losses arising after 2017, though, the law spreads its use out, so it can never wipe out a later year's income entirely.\n\nThe rule: an individual has an NOL when business deductions exceed income, and a loss disallowed by the excess business loss limit also becomes part of the NOL carryforward. For losses arising in tax years beginning after 2017, there is generally no carryback (farming losses are a limited exception), the carryforward is indefinite, and the NOL deduction cannot exceed 80% of taxable income computed before the NOL deduction. NOLs from tax years beginning before 2018 are not subject to the 80% limit and are used first.\n\nApplied to Lu: the $40,000 disallowed in 2025 is an NOL carryforward to 2026. Lu's taxable income before the NOL deduction is $45,000, so the deduction is limited to 80% × $45,000 = $36,000. Lu's 2026 taxable income is $9,000, and the other $4,000 carries forward to 2027.\n\nThe chapter's table of NOL rules is in [Net Operating Losses for Individuals](/reg/taxation-of-individuals/loss-limitations#net-operating-losses-for-individuals).",
+      "followups": [
+        "Why can't Lu deduct the whole $40,000 in 2026?",
+        "Does the standard deduction create an NOL?",
+        "How are older NOLs combined with newer ones?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01165.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the carryforward.** The $40,000 excess business loss from 2025 is an NOL carryforward to 2026.\n2. **Check which limit applies.** It arose in a tax year beginning after 2017, so the 80% limit applies.\n3. **Compute the limit.** 80% × $45,000 = $36,000.\n4. **Take the lesser.** The lesser of $40,000 and $36,000 is $36,000.\n5. **Carry forward the rest.** $40,000 - $36,000 = $4,000 to 2027; 2026 taxable income is $45,000 - $36,000 = $9,000.\n\nThe answer is $36,000. On the exam, apply the 80% to taxable income before the NOL deduction, never to the NOL itself.",
+      "followups": [
+        "What if Lu's taxable income were $60,000?",
+        "What if the loss had arisen in 2016?",
+        "Is the excess business loss limit still temporary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01165.mcq-explain-choices": 1,
+    "MCQ-REG-01165.mcq-concept": 1,
+    "MCQ-REG-01165.mcq-steps": 1
+  }
+}

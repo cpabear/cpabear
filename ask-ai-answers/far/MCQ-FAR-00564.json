@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00564",
+  "hash": "dd037deb5e84",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00564.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Finance lease; $85,742.\" The residual value guarantee is used two different ways: the full guaranteed amount in the 90% classification test, and only the expected shortfall in the lease liability.\n\nStart with the pieces. The payments are worth $20,000 × 4.212364 = $84,247. The full $30,000 guarantee is worth $30,000 × 0.747258 = $22,418. The expected shortfall, $30,000 - $28,000 = $2,000, is worth $2,000 × 0.747258 = $1,495.\n\n**Operating lease; $84,247.** This leaves the guarantee out of both steps. Without it, the payments are only about 77% of the $110,000 fair value. But the 90% test includes the full $30,000 guarantee, and the liability includes the $2,000 Bear expects to owe.\n\n**Finance lease; $84,247.** The classification is right, but the liability leaves out the guarantee. The $2,000 Bear expects to pay under it is a lease payment, so its $1,495 present value belongs in the liability.\n\n**Operating lease; $85,742.** The liability is right, but this runs the 90% test with only the expected shortfall: $85,742 ÷ $110,000 = 78%. The test uses the full residual value guaranteed by the lessee.\n\n**Finance lease; $85,742.** This is the answer. For classification, $84,247 + $22,418 = $106,665, which is 97% of the $110,000 fair value, so the 90% test is met. For measurement, $84,247 + $1,495 = $85,742.\n\nThe other criteria do not apply: title stays with the lessor, there is no purchase option, the machine is not specialized, and five years is only 62.5% of the eight-year economic life. The 90% test alone decides the classification.",
+      "followups": [
+        "What if Bear expected the machine to be worth $32,000?",
+        "Over what period does Bear amortize the ROU asset?",
+        "What is Bear's Year 1 interest on the liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00564.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter that use the same residual value guarantee differently.\n\n**Classification (the N in OWNES).** A lease is a finance lease if the present value of the lease payments plus any residual value guaranteed by the lessee is at least 90% of the asset's fair value, the commonly used reading of \"substantially all.\" Here the full guaranteed amount counts.\n\n**Measurement.** The lease liability includes only the amount probable of being owed under the guarantee: the guaranteed amount less the expected residual value.\n\n| Use | Guarantee counted | Computation | Result |\n|---|---|---|---|\n| 90% test | Full $30,000 | $84,247 + $30,000 × 0.747258 = $106,665 | 97% of $110,000: finance lease |\n| Lease liability | Expected $2,000 shortfall | $84,247 + $2,000 × 0.747258 | $85,742 |\n\nThe payments alone, $20,000 × 4.212364 = $84,247, are only about 77% of fair value, so the guarantee is what tips the classification. The economic life test does not: 5 ÷ 8 = 62.5%, short of 75%.\n\nThat is why the answer is \"Finance lease; $85,742.\" See [Lease Payments](/far/special-topics-and-transactions/lease-accounting#lease-payments).",
+      "followups": [
+        "Does the expected residual value affect classification at all?",
+        "What is Bear's total Year 1 expense on this lease?",
+        "How would a longer lease term change the classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00564.mcq-explain-choices": 1,
+    "MCQ-FAR-00564.mcq-concept": 1,
+    "MCQ-FAR-00564.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00722",
+  "hash": "7f28f310e829",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00722.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,500. A change in useful life or salvage value is a change in accounting estimate, applied prospectively: the carrying amount at the date of the change, less the new salvage value, is spread over the remaining life. After two years at $60,000 ÷ 4 = $15,000, the carrying amount is $60,000 - $30,000 = $30,000. With a six-year total life, four years remain: ($30,000 - $12,000) ÷ 4 = $4,500.\n\n**$3,000.** This spreads the remaining depreciable amount of $18,000 over the full six-year life: $18,000 ÷ 6. Two of those six years have already passed, so only four remain.\n\n**$4,500.** This is the answer, computed above.\n\n**$7,500.** This ignores the new salvage value and depreciates the whole $30,000 carrying amount over the four remaining years: $30,000 ÷ 4.\n\n**$8,000.** This applies the new estimates from the date of purchase: ($60,000 - $12,000) ÷ 6. A change in estimate does not reach back to the purchase; it starts from the carrying amount at the date of the change, and Years 1 and 2 are not restated.\n\nThe $66,000 price of a comparable new truck is there to distract. Depreciation allocates the truck's own cost, and replacement cost does not enter.",
+      "followups": [
+        "Why aren't Years 1 and 2 restated?",
+        "What evidence led Kodiak to revise its estimates?",
+        "How does the auditor check the revised depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00722.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change in a depreciation estimate is applied. Useful lives and salvage values are estimates, and when the evidence shows they no longer fit how the assets are used, as with trucks that last longer and sell for more than the books assume, management revises them.\n\nA change in useful life or salvage value is a **change in accounting estimate**, applied **prospectively** under ASC 250:\n\n**New annual depreciation = (carrying amount at the date of the change - new salvage value) ÷ remaining life**\n\nPrior years are not restated. The depreciation already recorded stands, and the new estimates shape only the years ahead.\n\nFor Kodiak's truck:\n\n- Old depreciation: $60,000 ÷ 4 = $15,000 a year, for Years 1 and 2\n- Carrying amount at January 1, Year 3: $60,000 - $30,000 = $30,000\n- Remaining life: 6 - 2 = 4 years\n- New depreciation: ($30,000 - $12,000) ÷ 4 = $4,500 a year, for Years 3 through 6\n\nThe auditor checks that the revision starts from the carrying amount at the date of the change, uses the remaining life rather than the new total life, deducts the new salvage value, and leaves prior years alone. The price of a new truck plays no part. See [What Disposal Gains Say About Useful Lives](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#what-disposal-gains-say-about-useful-lives).",
+      "followups": [
+        "What will the truck's carrying amount be after Year 6?",
+        "Should gains on Kodiak's truck sales continue after this?",
+        "What signals that a useful life needs revising?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00722.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the original annual depreciation.** $60,000 ÷ 4 = $15,000 a year.\n2. **Find the carrying amount at the date of the change.** Two years have passed: $15,000 × 2 = $30,000 of accumulated depreciation, so $60,000 - $30,000 = $30,000.\n3. **Find the remaining life.** New total life of 6 years - 2 years used = 4 years.\n4. **Subtract the new salvage value.** $30,000 - $12,000 = $18,000 left to depreciate.\n5. **Spread it over the remaining life.** $18,000 ÷ 4 = $4,500 for Year 3.\n\nThe auditor should expect Year 3 depreciation of $4,500. The $66,000 price of a new truck does not enter.\n\nOn the exam, a revised estimate always starts from the carrying amount at the date of the change and uses the remaining life, not the new total life.",
+      "followups": [
+        "What if the change took effect January 1, Year 2?",
+        "Why is the new truck's price ignored?",
+        "Does the revision need a journal entry for past years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00722.mcq-explain-choices": 1,
+    "MCQ-AUD-00722.mcq-concept": 1,
+    "MCQ-AUD-00722.mcq-steps": 1
+  }
+}

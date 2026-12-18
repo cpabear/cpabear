@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00769",
+  "hash": "2ded768fb6b3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00769.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $570,000. The note counts financial assets that exist at the balance sheet date and will be available for general expenditures within a year. A donor's restricted cash and a board designation come out, and an unused line of credit never goes in.\n\n**$570,000.** This is the answer. Financial assets are $250,000 + $30,000 + $40,000 + $100,000 + $400,000 = $820,000. Subtract the cash restricted to the reading center ($100,000) and the board's quasi-endowment ($150,000): $820,000 - $100,000 - $150,000 = $570,000.\n\n**$670,000.** This keeps the $100,000 of cash restricted to the reading center: $570,000 + $100,000. The donor limited it to a building, so it is not available for general expenditures.\n\n**$720,000.** This keeps the $150,000 quasi-endowment: $570,000 + $150,000. The designation leaves it in net assets without donor restrictions, but it is an internal limit, so the note subtracts it.\n\n**$770,000.** This adds the $200,000 unused line of credit: $570,000 + $200,000. An undrawn line is not a financial asset, only the bank's commitment to lend, and drawing on it would bring an equal liability. It belongs in the qualitative part of the note.\n\nThe $40,000 pledge stays in. It will be collected on April 1, Year 2, within the year, and its only restriction is time, which ends when the cash arrives.",
+      "followups": [
+        "Why does the time-restricted pledge stay in the total?",
+        "How should Bruin describe the line of credit?",
+        "What if the pledge were restricted to the reading center?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00769.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between the quantitative and qualitative parts of the liquidity note.\n\nIn plain English, the number in the note is a count of what the NFP has, not of what it could get. A line of credit is a resource for a lean month, but it is not an asset; it is the bank's promise to lend, and using it creates a debt.\n\nThe rules:\n\n- **Quantitative part.** Start with financial assets that exist at the balance sheet date. Subtract those not available for general expenditures within one year: donor-restricted amounts for other purposes, board designations, and amounts that will not become cash within the year.\n- **Qualitative part.** Explain how the NFP manages its liquidity, including resources outside the total, such as an unused line of credit or the board's power to release a designation by a vote.\n\nFor Bruin:\n\n| | Amount |\n|---|---:|\n| Cash and cash equivalents | $250,000 |\n| Accounts receivable | 30,000 |\n| Pledge due April 1, Year 2 | 40,000 |\n| Cash restricted to the reading center | 100,000 |\n| Investments | 400,000 |\n| Financial assets | $820,000 |\n| Less: cash restricted to the reading center | (100,000) |\n| Less: quasi-endowment | (150,000) |\n| Available within one year | $570,000 |\n\nThe $200,000 line of credit goes in the qualitative part, just as Grizzly's hypothetical $250,000 line leaves its $1,194,000 unchanged. See [Lines of Credit](/far/specialized-reporting/nfp-statement-of-financial-position#lines-of-credit).",
+      "followups": [
+        "How did Grizzly's note treat its restricted program cash?",
+        "Why does a board designation come out but stay unrestricted?",
+        "What else belongs in the qualitative part of the note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00769.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the financial assets.** Cash $250,000, accounts receivable $30,000, the pledge $40,000, restricted cash $100,000, and investments $400,000. The line of credit is not an asset, so leave it out.\n2. **Total them.** $250,000 + $30,000 + $40,000 + $100,000 + $400,000 = $820,000.\n3. **Keep the pledge.** It is due April 1, Year 2, within the year, and its only restriction is time.\n4. **Subtract the donor-restricted cash.** It is limited to building the reading center: -$100,000.\n5. **Subtract the board's designation.** The quasi-endowment is an internal limit: -$150,000.\n6. **Finish.** $820,000 - $100,000 - $150,000 = $570,000.\n\nFinancial assets available for general expenditures within one year are $570,000.\n\nOn the exam, an unused line of credit in a list of assets is a distractor. Ask whether the item exists at the balance sheet date and would become the NFP's cash without a new obligation.",
+      "followups": [
+        "What if the pledge were due in Year 3?",
+        "Does the qualitative part mention the quasi-endowment too?",
+        "Why are prepaid expenses never in the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00769.mcq-explain-choices": 1,
+    "MCQ-FAR-00769.mcq-concept": 1,
+    "MCQ-FAR-00769.mcq-steps": 1
+  }
+}

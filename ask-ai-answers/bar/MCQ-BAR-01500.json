@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01500",
+  "hash": "35fb3e73465a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01500.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. For an obligation satisfied over time, revenue follows the measure of progress that best depicts the transfer of control, and Panda has chosen an output method, cameras installed.\n\n**$420,000.** This recognizes revenue equal to costs incurred. That approach is used only when the seller cannot reasonably measure the outcome of the obligation. Panda can measure its progress, by cameras installed.\n\n**$450,000.** This is the answer. Progress is 150 ÷ 400 = 37.5%, and 37.5% × $1,200,000 = $450,000.\n\n**$500,000.** This recognizes the amount billed. Billings follow the contract's payment schedule, not the transfer of control, so they never measure progress. Because Panda has billed $50,000 more than it has earned, it reports a $50,000 contract liability.\n\n**$525,000.** This uses cost-to-cost: $420,000 ÷ $960,000 = 43.75%, and 43.75% × $1,200,000 = $525,000. Cost-to-cost is an input method, and Panda concluded that cameras installed, an output method, best depicts its progress. Costs and installations can move at different speeds, which is why the choice of measure matters.\n\n| Measure | Progress | Revenue |\n|---|---:|---:|\n| Cameras installed (output) | 37.5% | $450,000 |\n| Cost-to-cost (input) | 43.75% | $525,000 |\n| Costs incurred | Not a measure here | $420,000 |\n| Billings | Not a measure | $500,000 |",
+      "followups": [
+        "When is cost-to-cost a better measure than units installed?",
+        "What are other examples of output methods?",
+        "How is the $50,000 contract liability recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01500.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure progress on an obligation satisfied over time. The idea: once revenue is recognized over time, you need a yardstick for how much of the promise has been delivered. The yardstick can count what the customer has received or what the seller has put in.\n\nThe rule: revenue follows a measure of progress toward complete satisfaction, and the seller chooses the method that best depicts the transfer of control.\n\n- **Output methods** measure value transferred to the customer: units delivered or installed, milestones reached, or surveys of work performed.\n- **Input methods** measure the seller's efforts, most often costs incurred to date over total estimated costs (cost-to-cost). Cost-to-cost works when costs track progress.\n\nPanda installs cameras in Polar's stores, and Polar controls each camera as it is installed, so the obligation is satisfied over time. Panda concludes that cameras installed best depicts its progress. With 150 of 400 installed, progress is 37.5%, and revenue is 37.5% × $1,200,000 = $450,000. The cost data would give 43.75%, but Panda has chosen the output measure, and billings never measure progress.\n\nSee [Measuring Progress](/bar/technical-accounting-assets-and-revenue/revenue-recognition#measuring-progress) and [Costs That Do Not Depict Progress](/bar/technical-accounting-assets-and-revenue/revenue-recognition#costs-that-do-not-depict-progress).",
+      "followups": [
+        "Why are wasted costs left out of cost-to-cost?",
+        "How are uninstalled materials handled under cost-to-cost?",
+        "What if Panda's total cost estimate rose next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01500.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm over-time recognition.** Polar controls each camera as it is installed, so revenue is recognized over time.\n2. **Use the chosen measure.** Panda measures progress by cameras installed, an output method.\n3. **Compute progress.** 150 ÷ 400 = 37.5%.\n4. **Compute revenue.** 37.5% × $1,200,000 = $450,000.\n5. **Set aside the other data.** Costs of $420,000 ÷ $960,000 would give 43.75%, but that is not Panda's measure. Billings of $500,000 do not measure progress; the $50,000 billed above revenue ($500,000 - $450,000) is a contract liability.\n\nRevenue for Year 1 is $450,000. On the exam, find the measure of progress the facts name before touching the cost data.",
+      "followups": [
+        "What if Panda measured progress with cost-to-cost?",
+        "How much revenue remains for Year 2 and later?",
+        "When would revenue equal costs incurred instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01500.mcq-explain-choices": 1,
+    "MCQ-BAR-01500.mcq-concept": 1,
+    "MCQ-BAR-01500.mcq-steps": 1
+  }
+}

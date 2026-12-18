@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00239",
+  "hash": "c5ef93686395",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00239.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 25.0%. Detection risk is audit risk divided by the risk of material misstatement, and the risk of material misstatement is inherent risk times control risk: 5% ÷ (50% × 40%) = 5% ÷ 20% = 25%.\n\n**1.0%.** This multiplies all three risks: 5% × 50% × 40% = 1%. The model multiplies the risk of material misstatement by detection risk to get audit risk, so solving for detection risk means dividing audit risk by the risk of material misstatement, not multiplying.\n\n**10.0%.** This divides audit risk by inherent risk alone: 5% ÷ 50% = 10%. Leaving out control risk treats it as if it were at the maximum. The auditor assessed it at 40%, so the risk of material misstatement is 20%, not 50%.\n\n**12.5%.** This divides audit risk by control risk alone: 5% ÷ 40% = 12.5%. It leaves out inherent risk, the other half of the risk of material misstatement.\n\n**25.0%.** This is the answer. The risk of material misstatement is 50% × 40% = 20%, and detection risk is 5% ÷ 20% = 25%. The auditor then chooses the nature, timing, and extent of its substantive procedures to hold detection risk at that level.\n\nThe $2,000,000 inventory balance and the $60,000 performance materiality are there to distract. The audit risk model works only with the three risks.",
+      "followups": [
+        "What if the auditor did not plan to test controls?",
+        "Why can't detection risk be set at zero?",
+        "How does a 25% detection risk shape the procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00239.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the audit risk model, which ties the auditor's work to the risks it assesses.\n\nAudit risk is the risk that the auditor expresses an inappropriate opinion when the financial statements are materially misstated; in practice, the risk of a clean opinion on misstated statements. The auditor reduces it to an acceptably low level. The model breaks it into two parts:\n\nAudit risk = RMM × Detection risk\n\n- The **risk of material misstatement (RMM)** is the entity's risk that the statements are materially misstated before the audit. It equals inherent risk × control risk. The auditor assesses these two but does not control them.\n- **Detection risk** is the risk that the auditor's procedures fail to detect a misstatement that exists and could be material. It is the one component the auditor sets, by choosing the nature, timing, and extent of its procedures.\n\nSo the auditor decides the audit risk it will accept, assesses the RMM, and solves for detection risk:\n\nDetection risk = Audit risk ÷ (Inherent risk × Control risk)\n\nFor Bear Co.'s inventory, RMM = 50% × 40% = 20%, and detection risk = 5% ÷ 20% = 25%. The higher the RMM, the lower the detection risk the auditor can accept, and the more persuasive the substantive evidence must be. The inventory balance and performance materiality play no part in the formula. See [The Audit Risk Model](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-audit-risk-model).",
+      "followups": [
+        "What happens to detection risk if control risk rises?",
+        "Why does the auditor assess, not set, inherent risk?",
+        "How does the auditor achieve a lower detection risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00239.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the model.** Audit risk = RMM × Detection risk, and RMM = Inherent risk × Control risk.\n2. **Compute the risk of material misstatement.** 50% × 40% = 20%.\n3. **Solve for detection risk.** Detection risk = Audit risk ÷ RMM = 5% ÷ 20% = 25%.\n4. **Check it.** 50% × 40% × 25% = 5%, the audit risk the auditor wants.\n5. **Set aside what the model does not use.** The $2,000,000 inventory balance and the $60,000 performance materiality are not risks, so they do not enter the formula.\n\nThe planned level of detection risk is 25.0%.\n\nOn the exam, combine inherent risk and control risk into one RMM figure before you divide. Dividing by only one of them gives 10.0% or 12.5%, and multiplying all three gives 1.0%, and each of those is waiting among the choices.",
+      "followups": [
+        "What if control risk were assessed at the maximum?",
+        "Is a 25% detection risk high or low?",
+        "Which procedures change when detection risk must be lower?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00239.mcq-explain-choices": 1,
+    "MCQ-AUD-00239.mcq-concept": 1,
+    "MCQ-AUD-00239.mcq-steps": 1
+  }
+}

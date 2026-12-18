@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00388",
+  "hash": "06ec3da64218",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00388.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Two adjustments come before the subtraction: proration gives Sam a by-day share of the year's income, which raises his basis, and relief from his share of the liabilities adds to his amount realized.\n\n**$10,000.** This gets Sam's basis right, $100,000, but leaves the liabilities out of the amount realized: $110,000 - $100,000 = $10,000. His basis includes his $20,000 share of Kodiak's liabilities, so relief from that share is part of what he receives: $110,000 + $20,000 = $130,000.\n\n**$22,500.** This allocates Sam 25% of the income actually earned through April 30, 25% × $150,000 = $37,500, the interim closing method. That gives a basis of $107,500 and a gain of $130,000 - $107,500 = $22,500. The partners agreed to prorate, so Sam's share follows the days, not the actual results.\n\n**$30,000.** This is the answer. Kodiak's $365,000 spread evenly is $1,000 a day, and Sam held his interest for the 120 days from January 1 through April 30: 25% × 120 × $1,000 = $30,000. His basis rises to $70,000 + $30,000 = $100,000. His amount realized is $110,000 + $20,000 = $130,000, so his gain is $30,000, all capital because Kodiak has no hot assets.\n\n**$60,000.** This uses Sam's January 1 basis: $130,000 - $70,000 = $60,000. His share of the income for the part of the year before the sale increases his basis first.\n\nThe $150,000 earned through April 30 is there to distract. Under proration it plays no part; only the full year's income and the days matter.",
+      "followups": [
+        "What income does Pat report from Kodiak for 2026?",
+        "What would Sam's gain be under an interim closing?",
+        "What if Kodiak held inventory with built-in gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00388.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules on the sale of an interest: how the year's income is split between seller and buyer, and what goes into the seller's amount realized.\n\n**Splitting the year.** The default is an interim closing of the books, which allocates actual results before and after the sale. The partners may agree to use proration instead, which spreads the full year's results evenly by day. Either way, the partnership's year closes for the seller on the sale date, and his share of income for that part of the year increases his outside basis before his gain is figured.\n\n**Amount realized.** It includes cash, the FMV of property received, and the seller's share of partnership liabilities, because he is relieved of them. Since his outside basis includes that share too, it belongs on both sides.\n\n| Sam's sale | Amount |\n|---|---:|\n| Basis January 1 (including $20,000 of liabilities) | $70,000 |\n| Prorated income: 25% × $365,000 × 120 / 365 | 30,000 |\n| Basis at the sale | $100,000 |\n| Cash | $110,000 |\n| Liabilities he is relieved of | 20,000 |\n| Amount realized | $130,000 |\n| Gain: $130,000 - $100,000 | $30,000 |\n\nWith no unrealized receivables or inventory, none of the gain is ordinary under §751, so all $30,000 is capital gain. See [Allocating the Year's Income When an Interest Is Sold](/tcp/entity-tax-compliance/partnerships#allocating-the-years-income-when-an-interest-is-sold).",
+      "followups": [
+        "Who must agree to use the proration method?",
+        "Does Kodiak's year close for Pat on April 30?",
+        "What is Pat's outside basis right after the purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00388.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the method.** The partners agreed to prorate, so spread the year's income by day.\n2. **Find the daily income.** $365,000 / 365 = $1,000 a day.\n3. **Count Sam's days.** January 1 through April 30: 31 + 28 + 31 + 30 = 120 days.\n4. **Compute Sam's share.** 25% × 120 × $1,000 = $30,000.\n5. **Update his basis.** $70,000 + $30,000 = $100,000. He received no distributions.\n6. **Find the amount realized.** $110,000 cash + $20,000 of liabilities he is relieved of = $130,000.\n7. **Compute the gain.** $130,000 - $100,000 = $30,000, all capital: no hot assets.\n\nAnswer: $30,000.\n\nUnder proration, set the income earned before the sale aside; only the full year and the days count. That figure is planted to pull you toward the interim closing answer.",
+      "followups": [
+        "What if Sam had sold on June 30 instead?",
+        "What if Sam received a $10,000 distribution in March?",
+        "What if Sam's share of liabilities were $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00388.mcq-explain-choices": 1,
+    "MCQ-TCP-00388.mcq-concept": 1,
+    "MCQ-TCP-00388.mcq-steps": 1
+  }
+}

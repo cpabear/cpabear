@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00350",
+  "hash": "2669b516e39c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00350.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no breach, if a risk assessment shows a low probability of compromise. The fax was an impermissible disclosure, so it is presumed to be a breach, but Bear can overcome the presumption with a documented risk assessment, and the facts point strongly that way.\n\n**A breach requiring notice, because the disclosure was impermissible.** This skips a step. An impermissible disclosure is presumed to be a breach, but the presumption is rebuttable: a risk assessment showing a low probability that the PHI was compromised overcomes it.\n\n**No breach, if a risk assessment shows a low probability of compromise.** This is the answer. The assessment weighs at least four factors, and all four favor Bear: the PHI was limited (three names and claim numbers on one page); the recipient is itself a covered entity bound to protect PHI; the page was not read; and the risk was mitigated within minutes, with the page shredded and the destruction confirmed in writing. If Bear documents that assessment, it may conclude that no breach occurred.\n\n**No breach, because inadvertent disclosures to providers are excluded.** The inadvertent disclosure exception covers disclosures between authorized people at the same covered entity, business associate, or organized health care arrangement. The dental office is a separate covered entity outside Bear, so the exception does not apply, even though the recipient is a provider.\n\n**No breach, because the Breach Notification Rule covers only electronic PHI.** The rule applies to unsecured PHI in any form, including a faxed page. Only the Security Rule is limited to ePHI.\n\nBear's 40,000 members are there to distract. The size of the insurer has nothing to do with whether this fax was a breach.",
+      "followups": [
+        "What if the office manager had read the page first?",
+        "Must Bear keep a record of its risk assessment?",
+        "Would a misdirected letter returned unopened be a breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00350.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the presumption at the heart of the Breach Notification Rule and the risk assessment that can overcome it.\n\nThe idea: HIPAA does not let a covered entity decide casually that a mistake was harmless. An impermissible use or disclosure of PHI is **presumed** to be a breach. The covered entity can rebut the presumption only by showing, through a risk assessment, a low probability that the PHI has been compromised.\n\nThe assessment weighs at least four factors. Applied to Bear's fax:\n\n| Factor | Bear's facts | Points toward |\n|---|---|---|\n| Nature and extent of the PHI, including how easily people could be identified | Three members' names and claim numbers | Limited exposure |\n| The unauthorized person who received it | A dental office that is itself a covered entity, bound to protect PHI | Low risk |\n| Whether the PHI was actually acquired or viewed | The office manager did not read it | Low risk |\n| The extent to which the risk has been mitigated | Shredded within minutes, confirmed in writing | Low risk |\n\nNone of the three exceptions fits, because the dental office is outside Bear, so the analysis runs through the presumption. With every factor pointing to a low probability of compromise, Bear may document its assessment and conclude that no breach occurred and no notice is due. See [What Counts as a Breach](/isc/regulations-standards-and-frameworks/#what-counts-as-a-breach).",
+      "followups": [
+        "Which exceptions keep an event from being a breach at all?",
+        "Who bears the burden of showing low probability?",
+        "Would the answer change if the recipient were not a covered entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00350.mcq-explain-choices": 1,
+    "MCQ-ISC-00350.mcq-concept": 1,
+    "MCQ-ISC-00350.mcq-remember": 1
+  }
+}

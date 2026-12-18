@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00567",
+  "hash": "a8326905b4a9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00567.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $143,084. Payments at the start of each year make an annuity due, the first payment comes off the liability at once, and Year 1 interest then accrues on what is left.\n\nFirst, the present value of all five payments: $40,000 × 4.312127 = $172,485.\n\n**$103,084.** This also deducts the $40,000 payment due January 1, Year 2: $143,084 - $40,000. At December 31, Year 1, that payment has not been made, so the liability still includes it.\n\n**$132,485.** This is the liability right after the first payment, $172,485 - $40,000, before Year 1's interest. Interest of $132,485 × 8% = $10,599 accrues during the year and increases the liability.\n\n**$143,084.** This is the answer: $132,485 + $10,599 = $143,084, which the January 1, Year 2, payment will then reduce.\n\n**$186,284.** This accrues interest on $172,485, the present value of all five payments: $172,485 + $172,485 × 8%. The $40,000 paid at commencement reduces the liability at once, so interest accrues only on $132,485.\n\nThe six-year useful life is there to distract: it affects amortization of the ROU asset, not the liability. The ordinary annuity factor is a distractor too, since Grizzly pays at the start of each year.",
+      "followups": [
+        "What is the ROU asset at December 31, Year 1?",
+        "What would the liability be with year-end payments?",
+        "What is Grizzly's Year 2 interest on the lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00567.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a lease liability with payments at the start of each period moves through its first year. Two ideas drive it: a payment made at commencement never sits in the liability, and interest accrues on the liability between payments.\n\nThe rules:\n\n- **Initial measurement.** The lease liability is the present value of the lease payments not yet paid. With the first payment made at commencement, that is the present value of all payments as an annuity due, less the first payment. The ROU asset includes the payment made at commencement.\n- **Afterward.** Like a loan, the liability grows by interest and falls by payments.\n\n| Date | Event | Lease liability |\n|---|---|--:|\n| January 1, Year 1 | PV of five payments ($40,000 × 4.312127) | $172,485 |\n| January 1, Year 1 | First payment | (40,000) |\n| | Balance after the first payment | $132,485 |\n| December 31, Year 1 | Interest ($132,485 × 8%) | 10,599 |\n| | Carrying amount, including accrued interest | $143,084 |\n\nThe next payment comes on January 1, Year 2, the day after the balance sheet date, so it has not reduced the liability yet. The ROU asset, by contrast, starts at the full $172,485. That is why the liability at December 31, Year 1, is $143,084. See [The ROU Asset](/far/special-topics-and-transactions/lease-accounting#the-rou-asset).",
+      "followups": [
+        "Why does the ROU asset start higher than the liability?",
+        "What is Grizzly's Year 1 amortization of the ROU asset?",
+        "How is the January 1, Year 2, payment split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00567.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the timing.** Payments each January 1, starting at commencement: use the annuity due factor.\n2. **PV of all payments.** $40,000 × 4.312127 = $172,485.\n3. **Subtract the payment made at commencement.** $172,485 - $40,000 = $132,485. This is the liability after the first payment.\n4. **Accrue Year 1 interest.** $132,485 × 8% = $10,599.\n5. **Carrying amount at December 31, Year 1.** $132,485 + $10,599 = $143,084.\n\nThe lease liability, including accrued interest, is $143,084.\n\nOn the exam, with payments at the start of each year, the year-end balance still includes the payment due the next morning. Interest accrues on the balance after the last payment made, not on the full present value.",
+      "followups": [
+        "What is Grizzly's total Year 1 expense on this lease?",
+        "Why is the annuity due factor used here?",
+        "Over what period is the ROU asset amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00567.mcq-explain-choices": 1,
+    "MCQ-FAR-00567.mcq-concept": 1,
+    "MCQ-FAR-00567.mcq-steps": 1
+  }
+}

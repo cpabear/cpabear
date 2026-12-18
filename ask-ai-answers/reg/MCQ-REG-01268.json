@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01268",
+  "hash": "08b064cddbdc",
+  "answers": [
+    {
+      "id": "MCQ-REG-01268.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000; $25,000. Starting in 2026, a corporation deducts only the contributions between 1% and 10% of its modified taxable income, and when the 10% cap is exceeded, both the excess over the cap and the amount below the floor carry forward.\n\n**$45,000; $20,000.** The deduction is right, but the carryforward leaves out the $5,000 disallowed by the floor. Amounts below the floor carry forward when the cap is also exceeded that year, and Salmon's $70,000 is well above the $50,000 cap.\n\n**$45,000; $25,000.** This is the answer. The floor is 1% × $500,000 = $5,000 and the cap is 10% × $500,000 = $50,000. Salmon deducts $50,000 - $5,000 = $45,000 and carries forward $20,000 + $5,000 = $25,000.\n\n**$50,000; $20,000.** This applies the 10% cap but ignores the 1% floor, the rule before 2026. From 2026, the first 1% of modified taxable income in contributions is not deductible that year, so the most a corporation can deduct is 9%.\n\n**$65,000; $0.** This subtracts the floor but ignores the cap: $70,000 - $5,000 = $65,000. Contributions above 10% of modified taxable income are not deductible this year; the $20,000 over the cap carries forward instead.\n\n| Piece of the $70,000 | Amount | Treatment |\n|---|---:|---|\n| Below the 1% floor | $5,000 | Carried forward (cap exceeded) |\n| Between the floor and the cap | 45,000 | Deducted in 2026 |\n| Above the 10% cap | 20,000 | Carried forward 5 years |\n\nThe $40,000 of dividends Salmon paid is not deductible and plays no part in the computation.",
+      "followups": [
+        "What if Salmon had given only $40,000?",
+        "How long can Salmon use the $25,000 carryforward?",
+        "Could a gift authorized in December count for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01268.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the limits on a corporation's charitable deduction and what carries forward when contributions exceed them.\n\nThe idea: a corporation's giving is deductible only within a band. Beginning in 2026, the first slice, up to 1% of modified taxable income, is not deductible, and nothing above 10% is deductible this year. What falls outside the band may carry forward, but the floor amount carries forward only when the cap was also exceeded.\n\nThe rule: modified taxable income is taxable income before the charitable deduction, the DRD, and any NOL or capital loss carryback. Contributions are deductible only to the extent they exceed 1% of it and do not exceed 10% of it, so the deduction is at most 9%. Contributions over the cap carry forward 5 years. Amounts disallowed by the floor carry forward only from a year in which the cap was also exceeded; otherwise they are lost for good.\n\nApplied to Salmon: modified taxable income is $500,000, so the floor is $5,000 and the cap is $50,000. The $70,000 given is above the cap, so Salmon deducts the full band, $45,000. The $20,000 above the cap carries forward, and because the cap was exceeded, the $5,000 below the floor carries forward too, for $25,000. Had Salmon given $40,000, it would deduct $35,000, and the $5,000 below the floor would be lost.\n\nSee [Charitable contributions](/reg/taxation-of-entities/c-corporation#charitable-contributions) for the floor, the cap, and the timing rule for accrual-method corporations.",
+      "followups": [
+        "Why is the deduction at most 9% of income?",
+        "How do some practitioners read the 10% cap differently?",
+        "Does the DRD reduce the income used for the cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01268.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find modified taxable income.** Taxable income before the charitable deduction is $500,000, with no DRD or carryback to adjust.\n2. **Compute the floor and the cap.** Floor: 1% × $500,000 = $5,000. Cap: 10% × $500,000 = $50,000.\n3. **Compute the deduction.** Contributions of $70,000 exceed the cap, so Salmon deducts the band between the two: $50,000 - $5,000 = $45,000.\n4. **Compute the excess over the cap.** $70,000 - $50,000 = $20,000.\n5. **Decide whether the floor amount carries.** The cap was exceeded, so the $5,000 below the floor carries forward too.\n6. **Total the carryforward.** $20,000 + $5,000 = $25,000.\n\nThe answer is $45,000; $25,000. On the exam, split the contributions into three pieces: below the floor, the band, and above the cap.",
+      "followups": [
+        "When does the $25,000 carryforward expire?",
+        "What if Salmon's contributions were only $45,000?",
+        "How would a gift paid in May 2027 be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01268.mcq-explain-choices": 1,
+    "MCQ-REG-01268.mcq-concept": 1,
+    "MCQ-REG-01268.mcq-steps": 1
+  }
+}

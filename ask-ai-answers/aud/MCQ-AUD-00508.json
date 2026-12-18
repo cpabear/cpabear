@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00508",
+  "hash": "226b6a120c8c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00508.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tests of details that respond specifically to the risk. Grizzly is an issuer, and PCAOB AS 2301 requires the response to every significant risk to include tests of details, even when the auditor also tests controls and finds them effective.\n\n**None, because the controls operated effectively.** Substantive procedures are required for each relevant assertion of each significant account, however effective the controls. Risk assessment is a judgment that could be wrong, and controls have inherent limitations, including management override. Effective controls reduce substantive work; they never eliminate it.\n\n**Substantive analytical procedures alone, since the controls were tested.** This borrows the AICPA rule. Under AU-C 330, tests of details are required for a significant risk only when the response consists solely of substantive procedures, so a nonissuer's auditor who also tests controls has more latitude in choosing its substantive procedures. AS 2301 has no such exception, and Grizzly is an issuer.\n\n**Tests of details that respond specifically to the risk.** This is the answer. Both sets of standards require substantive procedures that respond specifically to each significant risk, and AS 2301 requires those procedures to include tests of details whether or not the auditor relies on controls. For inventory at third-party warehouses, that could mean confirming quantities with the warehouses or observing counts there.\n\n**Tests of details only if the control tests had found deviations.** This treats tests of details as a fallback for failed controls. For a significant risk under PCAOB standards, they are required even when the controls work.",
+      "followups": [
+        "What tests of details suit inventory held at third-party warehouses?",
+        "Would a nonissuer's auditor face the same requirement?",
+        "Why can't effective controls eliminate substantive procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00508.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor must do about a significant risk, and where the PCAOB goes further than the AICPA.\n\nThe starting point is the same under both sets of standards: whatever the assessed risk, the auditor designs and performs substantive procedures for each material (AICPA) or significant (PCAOB) account and disclosure, because risk assessment could be wrong and controls have inherent limitations. For a significant risk, the auditor also performs substantive procedures that respond specifically to that risk. The difference is whether those procedures must include tests of details:\n\n| Response to a significant risk | AICPA (AU-C 330) | PCAOB (AS 2301) |\n|---|---|---|\n| Substantive procedures only | Must include tests of details | Must include tests of details |\n| Tests of controls plus substantive procedures | Tests of details not specifically required | Must include tests of details |\n\nGrizzly is an issuer, so AS 2301 applies. The auditor tested the controls over inventory at third-party warehouses and found them effective, which may reduce how much substantive work it does, but it still must perform tests of details that respond specifically to the risk that the inventory does not exist. Confirming quantities with the warehouses or observing counts there would do it. Analytical procedures alone would not meet the requirement, and the control results do not switch it off. See [Why Substantive Procedures Are Always Required](/aud/audit-evidence-and-procedures/substantive-procedures#why-substantive-procedures-are-always-required).",
+      "followups": [
+        "What else must every audit do besides respond to significant risks?",
+        "Why are analytical procedures alone weak for a significant risk?",
+        "Is observing counts at a warehouse a test of details?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00508.mcq-explain-choices": 1,
+    "MCQ-AUD-00508.mcq-concept": 1,
+    "MCQ-AUD-00508.mcq-remember": 1
+  }
+}

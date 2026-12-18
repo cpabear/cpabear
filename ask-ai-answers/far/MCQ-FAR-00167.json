@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00167",
+  "hash": "7a8be567d260",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00167.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. Kodiak accrues the probable lawsuit loss at counsel's $300,000 best estimate and recognizes a $60,000 credit loss for the customer whose difficulties began before year-end: $300,000 + $60,000 = $360,000.\n\n**$160,000.** This accrues the minimum of the range: $100,000 + $60,000. The minimum is used only when no amount in the range is a better estimate than any other. Here counsel names $300,000 as the best estimate, so that amount is accrued.\n\n**$300,000.** This leaves out the bankruptcy. The customer's financial difficulties began before year-end, so its January 20, Year 3, bankruptcy is evidence that the $60,000 receivable was already uncollectible at December 31, Year 2, a recognized subsequent event.\n\n**$310,000.** This accrues the midpoint of the range: ($100,000 + $400,000) ÷ 2 = $250,000, plus $60,000. When an amount within the range is the best estimate, that amount is accrued, whatever the midpoint.\n\n**$360,000.** This is the answer. The lawsuit is probable and estimable, with a best estimate of $300,000, and the bankruptcy reflects a condition that existed at year-end, adding $60,000.\n\nThe other two situations are distractors. The $4,000,000 acquisition on February 1, Year 3, arose after year-end, so it is a nonrecognized subsequent event, disclosed with an estimate of its effect. The customer that provides 40% of revenue is a concentration disclosed under ASC 275, with nothing to accrue.",
+      "followups": [
+        "What if no amount in the range were a better estimate?",
+        "What does Kodiak disclose about the acquisition?",
+        "Is the 40% customer concentration always disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00167.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: accruing a loss contingency estimated as a range, and recognizing subsequent events.\n\n**Loss contingencies.** A loss is accrued when it is probable and reasonably estimable. When the estimate is a range, the accrual is the best estimate within it. Only when no amount in the range is a better estimate than any other does U.S. GAAP accrue the minimum and disclose the range.\n\n**Subsequent events.** An event after the balance sheet date but before issuance is recognized only if it gives evidence about a condition that existed at the balance sheet date. If the condition arose afterward, the event is disclosed, not recognized.\n\nApplied to Kodiak's four situations:\n\n| Situation | Treatment | Loss recognized |\n|---|---|---:|\n| Probable lawsuit, best estimate $300,000 | Accrue and disclose | $300,000 |\n| Bankruptcy from difficulties before year-end | Recognized subsequent event | 60,000 |\n| Acquisition on February 1, Year 3 | Disclose only | 0 |\n| Customer providing 40% of revenue | Concentration disclosure | 0 |\n| Total | | $360,000 |\n\nThe entries:\n\n```journal\nDec 31, Year 2\nDr. Loss from litigation[lo] 300,000\nCr. Estimated liability from litigation[l] 300,000\n```\n\n```journal\nDec 31, Year 2\nDr. Credit loss expense[x] 60,000\nCr. Allowance for credit losses[ca] 60,000\n```\n\nThe chapter's Practice Problem works through the same four kinds of situations. See [Practice Problem](/far/financial-statement-presentation/notes-to-financial-statements#practice-problem).",
+      "followups": [
+        "What must the lawsuit note disclose besides the accrual?",
+        "Why is the acquisition not recognized in Year 2?",
+        "What makes a subsequent event a recognized one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00167.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lawsuit: check likelihood and estimability.** Probable, with a range of $100,000 to $400,000 and a best estimate of $300,000. Accrue the best estimate: $300,000.\n2. **Bankruptcy: did the condition exist at year-end?** Yes, the customer's difficulties began before December 31, Year 2, and no allowance was provided. Recognize $60,000.\n3. **Acquisition: did the condition exist at year-end?** No, it happened on February 1, Year 3. Disclose it; recognize $0.\n4. **Customer concentration: is there anything to accrue?** No, it is a risk disclosure under ASC 275. Recognize $0.\n5. **Add the recognized losses.** $300,000 + $60,000 = $360,000.\n\nThe answer is $360,000.\n\nOn the exam, read a range carefully. A best estimate named within the range is accrued; the minimum applies only when no amount is better than any other.",
+      "followups": [
+        "What if the lawsuit loss were only reasonably possible?",
+        "What if the customer's troubles began in January, Year 3?",
+        "What if Kodiak had a $20,000 allowance for that customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00167.mcq-explain-choices": 1,
+    "MCQ-FAR-00167.mcq-concept": 1,
+    "MCQ-FAR-00167.mcq-steps": 1
+  }
+}

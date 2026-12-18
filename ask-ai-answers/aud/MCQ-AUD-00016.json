@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00016",
+  "hash": "bf7101bcab64",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00016.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is his mother being Bear Co.'s chief financial officer. A parent is a close relative, the CFO holds a key position, and a close relative of an engagement team member in a key position at the client impairs independence.\n\n**His wife owns an immaterial interest in a diversified mutual fund that holds Bear Co. stock.** The wife is immediate family, so her interests are treated as the senior's own. But a holding through a diversified mutual fund is an indirect interest, and an indirect interest impairs independence only if it is material. This one is not.\n\n**His brother owns Bear Co. stock that is immaterial to the brother.** A brother is a close relative, not immediate family. A close relative's financial interest impairs independence only if it is material to the relative and known to the team member, or gives the relative significant influence over the client. The mistake here is applying the immediate-family rule, under which any direct interest impairs.\n\n**His sister works for Bear Co. as a sales representative.** A close relative's job at the client impairs independence only if it is a key position: one with primary responsibility for significant accounting functions or the financial statements, or the ability to influence their contents. A sales representative has none of that.\n\n**His mother is Bear Co.'s chief financial officer.** This is the answer. A parent is a close relative, the senior is on the engagement team, and the CFO is a key position, so the relationship impairs independence.\n\nEach wrong choice fails one condition: the wife's interest is indirect and immaterial, the brother's is immaterial, and the sister's job is not a key position.",
+      "followups": [
+        "What if his sister were Bear's controller?",
+        "Would a material holding by his brother impair independence?",
+        "What if the senior did not know of his brother's stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00016.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the Code treats a covered member's relatives. It sorts them into two groups and treats the closer group more strictly:\n\n| | Immediate family | Close relatives |\n|---|---|---|\n| Who | Spouse, spousal equivalent, dependents | Parents, siblings, nondependent children |\n| Financial interest | Treated like the covered member's own: a direct interest impairs at any size, an indirect one only if material | Impairs only if material to the relative and known to the team member, or if it gives the relative significant influence over the client |\n| Key position at the client | Impairs | Impairs, for a member of the engagement team |\n\nA **key position** is one with primary responsibility for significant accounting functions or the preparation of the financial statements, or the ability to influence their contents, such as CEO, CFO, controller, or chief accounting officer.\n\nApplied to the senior on the Bear engagement team:\n\n- His wife's mutual fund holding is indirect and immaterial, so even the strict immediate-family rule is not triggered.\n- His brother's stock is immaterial to the brother, so it fails the close-relative test.\n- His sister's sales job is not a key position.\n- His mother, a close relative, is the CFO, a key position. That impairs independence.\n\nSee [Employment and Family Relationships](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships).",
+      "followups": [
+        "Is a nondependent adult child a close relative?",
+        "Does a cousin in a key position impair independence?",
+        "Which positions besides CFO count as key positions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00016.mcq-explain-choices": 1,
+    "MCQ-AUD-00016.mcq-concept": 1,
+    "MCQ-AUD-00016.mcq-remember": 1
+  }
+}

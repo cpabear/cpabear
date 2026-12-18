@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00810",
+  "hash": "dad9c479267c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00810.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $12,000. Drew is related to Polar, so under the matching rule Polar deducts the interest only as Drew includes it in income: $12,000 in 2027 and $8,000 in 2028.\n\n**$0; $0.** This treats the interest as permanently disallowed, like a loss on a sale to a related party. The matching rule only defers the deduction until Drew includes the interest in income, so Polar deducts the $12,000 paid in 2027.\n\n**$0; $12,000.** This is the answer. Drew owns 30% of Polar directly and 60% × 40% = 24% through Kodiak Partners, 54% in all, so he and Polar are related. Polar, an accrual-method payer, cannot deduct interest owed to a related cash-method payee until he reports it: nothing for 2026, $12,000 for 2027, and $8,000 for 2028.\n\n**$0; $20,000.** This deducts all of the interest once payments begin. Polar deducts each payment in the year Drew includes it in income, so the $8,000 paid in 2028 waits until then.\n\n**$20,000; $0.** This counts only Drew's direct 30%, so Polar deducts the whole accrual for 2026. Drew is also treated as owning 60% of Kodiak's 40%, which alone brings him to 54%, so the matching rule applies.\n\nBecause Drew owns Polar stock himself, the partner rule also gives him the other 16% his partners own through Kodiak, for 70%, but 54% already crosses the line.",
+      "followups": [
+        "Would Polar's deduction change if it were an S corporation?",
+        "What if Kodiak owned only 20% of Polar?",
+        "Does paying within 2½ months after year-end help Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00810.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: entity attribution, which decides whether Drew is related to Polar, and the §267 matching rule, which decides when Polar deducts the interest.\n\nIn plain English, an accrual-method corporation and a cash-method owner could otherwise put a deduction and the matching income in different years. When the two are related, the payer's deduction waits for the payee's income, payment by payment.\n\n**Who is related.** An individual is related to a corporation if he owns more than 50% of its stock, directly or constructively. Stock owned by a partnership is attributed to its partners in proportion.\n\n| Source | Ownership of Polar |\n|---|---:|\n| Drew, directly | 30% |\n| Through Kodiak Partners, 60% × 40% | 24% |\n| Total, before the partner rule | 54% |\n\n**When Polar deducts.** Under the matching rule, Polar deducts the interest in the year Drew includes it in income. As a cash-method taxpayer, Drew includes each payment when he receives it.\n\n| Year | Paid to Drew | Polar's deduction |\n|---|---:|---:|\n| 2026 | $0 | $0 |\n| 2027 | 12,000 | 12,000 |\n| 2028 | 8,000 | 8,000 |\n\nThe deduction is deferred, not lost. So the answer is $0; $12,000. See [IRC §267(b)](/tcp/property-transactions/related-party-transactions#irc-267b).",
+      "followups": [
+        "How does the partner rule change Drew's percentage here?",
+        "What if Drew used the accrual method too?",
+        "Does the matching rule apply to salary as well?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00810.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure Drew's ownership of Polar.** 30% directly. Kodiak's 40% is attributed to its partners in proportion: 60% × 40% = 24%. Total: 54%.\n2. **Test it.** 54% is more than 50%, so Drew and Polar are related under §267(b). The partner rule would add another 16%, but it is not needed.\n3. **Check the methods.** Polar uses the accrual method and Drew the cash method, so the matching rule applies: Polar deducts the interest when Drew includes it in income.\n4. **Find when Drew includes it.** He reports each payment when he receives it: $12,000 in 2027 and $8,000 in 2028.\n5. **Match Polar's deductions.** 2026: $0. 2027: $12,000. 2028: $8,000.\n6. **Answer in the order asked.** $0; $12,000.\n\nUnder the matching rule, follow the cash. Each payment unlocks the payer's deduction in the year the related payee receives it.",
+      "followups": [
+        "When does Polar deduct the remaining $8,000?",
+        "What if Polar paid all $20,000 on January 10, 2027?",
+        "What would Polar deduct for 2026 if Drew were unrelated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00810.mcq-explain-choices": 1,
+    "MCQ-TCP-00810.mcq-concept": 1,
+    "MCQ-TCP-00810.mcq-steps": 1
+  }
+}

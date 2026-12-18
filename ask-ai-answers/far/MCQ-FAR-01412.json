@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01412",
+  "hash": "53ad86b4c723",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01412.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $154,000. To convert cash-basis net income to the accrual basis, apply each balance change once, and when starting from pure cash-basis income, add back equipment purchases and subtract depreciation.\n\n**$114,000.** This subtracts the $5,000 of depreciation but never adds back the $40,000 equipment purchase that the pure cash basis deducted. The equipment's cost is then charged twice in Year 2: once in full and once as depreciation.\n\n**$139,000.** This subtracts the $15,000 of dividends. Dividends are distributions to owners, not expenses, so they reduce equity but never net income, on either basis.\n\n**$154,000.** This is the answer: $120,000 + $9,000 increase in receivables - $6,000 decrease in inventory - $4,000 increase in payables + $40,000 equipment purchase - $5,000 depreciation.\n\n**$159,000.** This adds back the equipment purchase but forgets depreciation. On the accrual basis the equipment's cost is spread over its eight-year life, $40,000 ÷ 8 = $5,000 a year.\n\n| Item | Why | Effect |\n|---|---|---|\n| Receivables up $9,000 | Revenue earned, not collected | +$9,000 |\n| Inventory down $6,000 | Goods sold were paid for in Year 1 | -$6,000 |\n| Payables up $4,000 | Goods bought, not yet paid for | -$4,000 |\n| Equipment purchase | Deducted by the cash basis | +$40,000 |\n| Depreciation | Not deducted by the cash basis | -$5,000 |\n\nInventory and payables belong in the conversion because the pure cash basis deducted purchases as they were paid.",
+      "followups": [
+        "How would Polar convert its year-end equity?",
+        "What if the equipment had been bought on July 1?",
+        "Would the answer change starting from modified cash basis income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01412.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the shortcut for converting cash-basis net income to accrual net income without rebuilding each revenue and expense.\n\nThe idea: every difference between the two incomes shows up as a change in a balance the cash basis does not record. A rise in an asset the cash basis ignores means accrual income is higher; a rise in a liability it ignores means accrual income is lower.\n\nThe rule: add increases (and subtract decreases) in receivables, prepaid expenses, and inventory; subtract increases (and add decreases) in payables, accrued liabilities, and unearned revenue. Inventory and payables to suppliers belong only when the starting figure deducted purchases as they were paid. Starting from pure cash-basis income, also add back equipment purchases deducted when paid and subtract depreciation.\n\nApplied to Polar: the pure cash basis deducted purchases and the equipment when paid, so every item applies. $120,000 + $9,000 (receivables up) - $6,000 (inventory down) - $4,000 (payables up) + $40,000 (equipment purchase) - $5,000 (depreciation, $40,000 ÷ 8) = $154,000. Dividends are not an expense and stay out.\n\nSee [Converting Net Income and Equity](/far/specialized-reporting/modified-cash-basis#converting-net-income-and-equity) for the table and a worked example.",
+      "followups": [
+        "How is accrual equity converted from cash-basis equity?",
+        "Why is a decrease in prepaid expenses subtracted?",
+        "When do inventory and payables stay out of the conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01412.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash-basis net income.** $120,000.\n2. **Receivables rose $9,000.** Add: $120,000 + $9,000 = $129,000.\n3. **Inventory fell $6,000.** Subtract: $129,000 - $6,000 = $123,000.\n4. **Payables to suppliers rose $4,000.** Subtract: $123,000 - $4,000 = $119,000.\n5. **Add back the equipment purchase.** $119,000 + $40,000 = $159,000.\n6. **Subtract depreciation.** $40,000 ÷ 8 = $5,000; $159,000 - $5,000 = $154,000.\n7. **Leave out dividends.** They are not an expense.\n\nThe answer is $154,000. On the exam, label each balance \"asset up, add; liability up, subtract\" before touching the numbers.",
+      "followups": [
+        "What if inventory had risen by $6,000?",
+        "How would a change in prepaid insurance enter the computation?",
+        "What if the equipment were bought on July 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01412.mcq-explain-choices": 1,
+    "MCQ-FAR-01412.mcq-concept": 1,
+    "MCQ-FAR-01412.mcq-steps": 1
+  }
+}

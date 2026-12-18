@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00438",
+  "hash": "9a818f307e76",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00438.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Sarah picks up half of the refinanced loan, half of the lot mortgage, and all of her own loan: $40,000 + $10,000 + $30,000.\n\n**$40,000.** This makes no entry for the refinancing because Grizzly's total debt did not change, the same mistake Grizzly's preparer made, and counts only $10,000 + $30,000. Total debt stayed the same, but its kind did not: the recourse line was all Jamie's, and Sarah bears half of the $80,000 nonrecourse loan that replaced it.\n\n**$65,000.** This shares Sarah's $30,000 loan 50/50, giving her $15,000 of it instead of $30,000: $40,000 + $10,000 + $15,000. A loan from a partner on which no other partner is liable is allocated entirely to the lender.\n\n**$70,000.** This leaves out Sarah's half of the $20,000 mortgage on the lot Jamie contributed: $40,000 + $30,000. Once Grizzly holds the lot, the mortgage is a partnership nonrecourse liability shared 50/50, so $10,000 of it is Sarah's.\n\n**$80,000.** This is the answer. Her share starts at $50,000, half of the $100,000 nonrecourse mortgage. During 2026 it gains 50% × $80,000 = $40,000 from the refinancing, 50% × $20,000 = $10,000 from the lot mortgage, and the full $30,000 of her own loan. It ends at $50,000 + $80,000 = $130,000.\n\nThe increase is treated as a contribution of money, so it raises Sarah's outside basis by $80,000. Jamie's share moves the other way, from $130,000 to $100,000.",
+      "followups": [
+        "What deemed distribution does Jamie report for 2026?",
+        "What if Jamie had guaranteed the new bank loan?",
+        "Why does a partner's loan go only to the lender?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00438.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partnership's liabilities are shared among the partners, and why the shares can move when total debt does not.\n\nIn plain English, each partner's outside basis includes a share of the partnership's debt, and the share depends on who would bear the loss if the debt went unpaid. A partner who would have to pay gets the debt; debt that no partner bears is shared by profit shares.\n\n| Kind of liability | Allocated to |\n|---|---|\n| Recourse | The partner who bears the economic risk of loss |\n| Nonrecourse | The partners by their profit shares, here 50/50 |\n| A loan from a partner on which no other partner is liable | The lending partner |\n\nApplying it to Sarah:\n\n| Sarah's share | Start of 2026 | End of 2026 |\n|---|---:|---:|\n| $100,000 building mortgage (50%) | $50,000 | $50,000 |\n| $80,000 recourse line (all Jamie's, then repaid) | 0 | 0 |\n| $80,000 nonrecourse loan that replaced it (50%) | 0 | 40,000 |\n| $20,000 lot mortgage (50%) | 0 | 10,000 |\n| Her own $30,000 loan | 0 | 30,000 |\n| Total | $50,000 | $130,000 |\n\nHer share rises by $80,000. The refinancing is the easy step to miss: total debt did not change, but recourse debt that was all Jamie's became nonrecourse debt shared by profits. An increase in a partner's share of liabilities is treated as a contribution of money, so Sarah's outside basis rises by $80,000. [Exercise 2's solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution-1) shows the matching decrease on Jamie's side.",
+      "followups": [
+        "How does a decrease in share become a deemed distribution?",
+        "Why did the lot mortgage reduce Jamie's share on net?",
+        "Where does Sarah's K-1 show her share of liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00438.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Sarah's starting share.** Half of the $100,000 nonrecourse mortgage: $50,000. The $80,000 recourse line is all Jamie's.\n2. **Refinancing.** The recourse line becomes $80,000 of nonrecourse debt, shared 50/50: Sarah gains 50% × $80,000 = $40,000.\n3. **Lot mortgage.** Once Grizzly holds the lot, the $20,000 nonrecourse mortgage is shared 50/50: Sarah gains 50% × $20,000 = $10,000.\n4. **Sarah's own loan.** No other partner is liable on it, so all $30,000 is hers.\n5. **Add the increases.** $40,000 + $10,000 + $30,000 = $80,000.\n6. **Check the ending share.** $50,000 + $80,000 = $130,000.\n\nAnswer: $80,000.\n\nTake each liability event one at a time and ask who bears the debt before and after. A refinancing that leaves total debt unchanged can still move tens of thousands of dollars between partners.",
+      "followups": [
+        "How does Sarah's outside basis change for 2026?",
+        "What if Grizzly had kept the recourse line?",
+        "What if a bank, not Sarah, had made the $30,000 loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00438.mcq-explain-choices": 1,
+    "MCQ-TCP-00438.mcq-concept": 1,
+    "MCQ-TCP-00438.mcq-steps": 1
+  }
+}

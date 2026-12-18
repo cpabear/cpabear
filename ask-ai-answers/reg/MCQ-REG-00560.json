@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00560",
+  "hash": "b0062c0f21e3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00560.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,330. Only the after-school program ($2,600) and the payments to Tess's mother ($1,200) qualify, $3,800 in all, and the rate at $62,000 of AGI is 35%: $3,800 × 35% = $1,330.\n\n**$910.** This counts only the after-school program: $2,600 × 35%. It leaves out the $1,200 paid to Tess's mother. Care by a relative qualifies, even in the taxpayer's home, unless the relative is the taxpayer's spouse, the taxpayer's dependent, or the taxpayer's child under 19. Her mother is none of these.\n\n**$1,330.** This is the answer. Qualifying expenses are $2,600 + $1,200 = $3,800. Tess has two children under 13, so her limit is $6,000, and her $62,000 of earned income is far above $3,800. As a head of household, she keeps the 35% rate until AGI passes $75,000.\n\n**$1,540.** This adds the $600 paid to her 17-year-old son: $4,400 × 35%. Payments to the taxpayer's own child under 19 at year-end do not qualify, even for real care.\n\n**$1,680.** This adds the $1,000 overnight camp: $4,800 × 35%. A day camp qualifies, but a camp where the child stays overnight does not.\n\nThe 17-year-old is too old to be a qualifying individual, but that does not change the $6,000 limit, because the 6- and 11-year-olds already make two.",
+      "followups": [
+        "Would paying the son count if he were 19?",
+        "What if Tess's mother were her dependent?",
+        "Does kindergarten tuition ever count as care?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00560.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which payments count as care for the child and dependent care credit. The credit pays for care that lets a parent work, not for everything a child costs.\n\n| Payment | Counts? | Why |\n|---|---|---|\n| After-school program, $2,600 | Yes | Care outside the home while Tess works |\n| Tess's mother, summer care, $1,200 | Yes | A relative who is not Tess's spouse, dependent, or child under 19 |\n| Overnight camp, $1,000 | No | Day camps count; overnight camps do not |\n| Tess's 17-year-old son, $600 | No | Payments to the taxpayer's own child under 19 never count |\n\nThe same section also rules out tuition for kindergarten and higher grades, while nursery school and preschool count.\n\nOnce the qualifying expenses are known, the usual limits apply: $3,000 for one qualifying individual or $6,000 for two or more, and no more than earned income. Tess's children ages 6 and 11 are under 13, so $6,000 is her cap, and $3,800 is under it. At AGI of $62,000, a head of household is in the 35% range, so the credit is $3,800 × 35% = $1,330. See [Which Care Expenses Qualify](/reg/taxation-of-individuals/tax-computation-and-credits#which-care-expenses-qualify).",
+      "followups": [
+        "Why doesn't the 17-year-old count as a qualifying individual?",
+        "Does a nanny's pay count the same as day care?",
+        "What if the camp had been a day camp?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00560.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Screen each payment.** After-school program, $2,600: qualifies. Her mother's summer care, $1,200: qualifies, since her mother is not her dependent. Overnight camp, $1,000: does not qualify. Her son, $600: does not qualify, since he is her child under 19.\n2. **Add the qualifying expenses.** $2,600 + $1,200 = $3,800.\n3. **Apply the dollar limit.** Two qualifying children under 13 (ages 6 and 11) set a $6,000 limit, and $3,800 is below it.\n4. **Apply the earned income limit.** Tess earned $62,000, far above $3,800.\n5. **Find the rate.** Head of household AGI of $62,000 is in the 35% range, which lasts until $75,000.\n6. **Compute the credit.** $3,800 × 35% = $1,330.\n\nOn the exam, screen payments one at a time before adding anything. Each wrong choice here adds one payment that fails a test.",
+      "followups": [
+        "What if Tess had only one child under 13?",
+        "How would excluded employer assistance change this credit?",
+        "Is this credit refundable if Tess owes little tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00560.mcq-explain-choices": 1,
+    "MCQ-REG-00560.mcq-concept": 1,
+    "MCQ-REG-00560.mcq-steps": 1
+  }
+}

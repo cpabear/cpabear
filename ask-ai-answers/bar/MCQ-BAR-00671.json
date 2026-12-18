@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00671",
+  "hash": "acbef3d89eb4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00671.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $460,000. Cash flows are translated at the rates when they occurred, and a weighted-average rate stands in for cash received evenly: €400,000 × $1.15 = $460,000.\n\n**$430,000.** This is the change in translated cash: €500,000 × $1.10 - €100,000 × $1.20 = $550,000 - $120,000 = $430,000. That change includes the effect of exchange rate changes, a $30,000 decrease, which is reported on its own line in the reconciliation of the change in cash, not within operating activities.\n\n**$440,000.** This translates the operating cash flows at the year-end rate: €400,000 × $1.10 = $440,000. The year-end rate applies to the cash balance at December 31, not to cash that came in during the year.\n\n**$460,000.** This is the answer: €400,000 × $1.15 = $460,000. The cash came in evenly, so the average rate gives substantially the same result as translating each receipt at its own day's rate.\n\n**$480,000.** This translates the operating cash flows at the January 1 rate: €400,000 × $1.20 = $480,000. The cash arrived through the year, not on January 1.\n\nThe $30,000 gap between $460,000 and $430,000 is the effect of exchange rate changes: €100,000 × $0.10 on the opening cash plus €400,000 × $0.05 on the year's inflow, both losses as the euro fell.",
+      "followups": [
+        "Why is the exchange rate effect shown separately?",
+        "What if the cash came in mostly in December?",
+        "How would investing cash flows be translated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00671.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rate for cash flows in a translated statement of cash flows.\n\nThe idea: a cash flow happened at a moment, so it is worth what the euros were worth then. A balance sheet change in dollars mixes those cash flows with the effect of the rate change on cash already held, so the translated statement keeps the two apart.\n\nThe rule: each cash flow is translated at the exchange rate in effect when it occurred, and an appropriately weighted average rate may be used if the result is substantially the same. The effect of exchange rate changes on cash held is a separate line in the reconciliation of the change in cash, not an operating, investing, or financing activity.\n\nFor Kodiak:\n\n| Line | Dollars |\n|---|--:|\n| Net cash provided by operating activities, €400,000 × $1.15 | $460,000 |\n| Effect of exchange rate changes on cash | (30,000) |\n| Net increase in cash | $430,000 |\n| Cash, January 1, €100,000 × $1.20 | 120,000 |\n| Cash, December 31, €500,000 × $1.10 | $550,000 |\n\nThe effect is a loss because the euro fell while Kodiak held euros: €100,000 × $0.10 = $10,000 on the opening cash, plus €400,000 × $0.05 = $20,000 on the inflow, which came in at $1.15 on average and was worth $1.10 by year-end. Operating activities report only the cash that actually came in, at the rates when it came in: $460,000. See [Translating the Statement of Cash Flows](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#translating-the-statement-of-cash-flows).",
+      "followups": [
+        "What if the euro had strengthened instead?",
+        "Is the exchange rate effect ever part of operating cash?",
+        "How does this differ from the translation adjustment in OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00671.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the cash flow and its timing.** €400,000 of operating cash, received evenly during the year.\n2. **Pick the rate.** Cash flows take the rates when they occurred; for even receipts, the $1.15 weighted average gives substantially the same result.\n3. **Translate.** €400,000 × $1.15 = $460,000.\n4. **Check the reconciliation.** Translated cash rose €500,000 × $1.10 - €100,000 × $1.20 = $550,000 - $120,000 = $430,000. The difference, $430,000 - $460,000 = -$30,000, is the effect of exchange rate changes, on its own line.\n\nThe answer is $460,000.\n\nOn the exam, never back into operating cash flows from the change in translated cash. That change includes the exchange rate effect, which the statement reports separately.",
+      "followups": [
+        "How do I compute the $30,000 effect directly?",
+        "What rate applies to a single large receipt?",
+        "Where does the $550,000 ending cash come from?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00671.mcq-explain-choices": 1,
+    "MCQ-BAR-00671.mcq-concept": 1,
+    "MCQ-BAR-00671.mcq-steps": 1
+  }
+}

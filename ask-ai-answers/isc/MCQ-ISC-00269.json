@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00269",
+  "hash": "6eaba1918b51",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00269.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 6. Payments 501, 503, and 504 form three pairs, and `<>` lets each pair appear in both orders.\n\n**2.** This counts the extra payments to vendor 40, two beyond the first. The query returns pairs of payments, not extra payments, and three payments form three pairs.\n\n**3.** This is the result with `<`, which lists each pair once: 501 with 503, 501 with 504, and 503 with 504. With `<>`, each pair appears twice, once in each order.\n\n**6.** This is the answer. Only vendor 40 has more than one payment of the same amount: 501, 503, and 504, each $1,200. `p1.PaymentID <> p2.PaymentID` is true in both directions, so the result holds (501, 503), (503, 501), (501, 504), (504, 501), (503, 504), and (504, 503).\n\n**9.** This also counts each payment matched with itself: 3 × 3 = 9. The `<>` condition rules that out.\n\nPayments 502 and 506 share an amount, $900, but not a vendor, and vendor 41's two payments differ in amount, so none of them pair. Changing `<>` to `<` returns the 3 rows the analyst should review.",
+      "followups": [
+        "Why does the chapter use < instead of <>?",
+        "Would payments 502 and 506 pair without the vendor test?",
+        "How would a date condition reduce the noise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00269.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the self-join, and what the condition comparing the two copies' IDs does.\n\nTo compare payments with each other, a query joins Payments to itself, with aliases p1 and p2 for the two copies. The join keeps every pair that shares a vendor and amount. Without a third condition, every payment would also match itself, since it has the same vendor and amount as itself. The chapter's condition, `p1.PaymentID < p2.PaymentID`, does two jobs: it stops self-matches, and it lists each pair once. `<>` does only the first job.\n\n| Condition on the IDs | Self-matches | Each pair listed | Rows for 501, 503, and 504 |\n|---|---|---|---:|\n| None | Kept | Twice | 9 |\n| `<>` | Removed | Twice | 6 |\n| `<` | Removed | Once | 3 |\n\nOnly vendor 40 has matching payments here: 501, 503, and 504, each $1,200. Three payments form three pairs, and `<>` lists each in both orders, so the query returns 6 rows. Payments 502 and 506 share an amount but not a vendor, so they never pair. See [Near Duplicates with a Self-Join](/isc/data-management/sql-joins-and-query-review#near-duplicates-with-a-self-join).",
+      "followups": [
+        "Why does a self-join need two aliases?",
+        "What does a self-join find that GROUP BY misses?",
+        "How many pairs would four matching payments form?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00269.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find payments that share a vendor and an amount.** Vendor 40: 501, 503, and 504, each $1,200. Vendor 41: 502 ($900) and 505 ($650), different amounts. Vendor 42: 506 alone. Only vendor 40's three payments can pair.\n2. **Count the matches before the ID test.** Each of the 3 payments matches all 3, itself included: 3 × 3 = 9 combinations.\n3. **Apply `<>`.** It removes the 3 self-matches: 9 - 3 = 6.\n4. **Check the order.** `<>` keeps both (501, 503) and (503, 501), so the 3 pairs each appear twice: 3 × 2 = 6.\n5. **Answer.** 6 rows.\n\nOn the exam, n matching payments form n × (n - 1) ÷ 2 pairs. A self-join with `<` returns that many rows, and one with `<>` returns twice as many.",
+      "followups": [
+        "What if payment 505 were also $900?",
+        "How many rows would the query return using <?",
+        "What if vendor 40 had four $1,200 payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00269.mcq-explain-choices": 1,
+    "MCQ-ISC-00269.mcq-concept": 1,
+    "MCQ-ISC-00269.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00807",
+  "hash": "5fef9a77e2e9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00807.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. A sale to a family member for less than fair market value is part sale and part gift, and the seller compares the price with her entire basis: $180,000 - $140,000 = $40,000.\n\n**$40,000.** This is the answer. Harper does not split her $140,000 basis between the sale and the gift. Her gain is the $180,000 price minus the whole basis, and the other $400,000 - $180,000 = $220,000 of value is a gift to Reese.\n\n**$117,000.** This divides the basis between the sale and the gift in proportion to the price: $140,000 × $180,000 ÷ $400,000 = $63,000, so the gain would be $180,000 - $63,000 = $117,000. That is the rule for a bargain sale to a charity. A seller to a family member uses her entire basis.\n\n**$220,000.** This is the amount of the gift, the excess of the house's $400,000 value over the $180,000 price. Harper's gain is measured by the price she actually received.\n\n**$260,000.** This treats the sale as if Harper received full value: $400,000 - $140,000. She received only $180,000, and the rest is a gift.\n\nBecause no gift tax is paid, Reese's basis is simply the greater of the $180,000 price or Harper's $140,000 basis: $180,000.",
+      "followups": [
+        "What if Reese had paid only $120,000?",
+        "Does the annual exclusion cover part of the $220,000 gift?",
+        "How would gift tax paid change Reese's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00807.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a bargain sale to a family member: a transaction that is part sale and part gift.\n\nIn plain English, when Harper sells her daughter a $400,000 house for $180,000, she is doing two things: selling for $180,000 and giving away the other $220,000. The rules treat the sale part generously. Harper recovers her whole basis against the price before she has any gain.\n\nThe rules:\n\n- The gift is the excess of the property's value over the price.\n- The seller compares the price with her **entire** basis. She has a gain only if the price exceeds that basis, and never a loss.\n- The buyer's basis is the greater of the price paid or the seller's adjusted basis, increased by any gift tax paid on the appreciation.\n\n| Item | Amount |\n|---|---:|\n| Price | $180,000 |\n| Harper's entire basis | (140,000) |\n| Gain recognized | $40,000 |\n| Gift: $400,000 - $180,000 | $220,000 |\n\nA bargain sale to a charity works differently. There the basis is divided between the sale and the gift in proportion to the price and the value, which here would allocate only $63,000 of basis to the sale and produce a $117,000 gain. That rule does not apply between family members.\n\nSo Harper recognizes $40,000. See [Bargain Sales to Family Members](/tcp/property-transactions/related-party-transactions#bargain-sales-to-family-members).",
+      "followups": [
+        "What if the price had been $130,000?",
+        "What is Reese's basis for figuring a later loss?",
+        "Why doesn't §267 apply to this sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00807.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recognize the transaction.** A sale to a daughter for less than fair market value: part sale, part gift.\n2. **Measure the gift.** $400,000 value - $180,000 price = $220,000.\n3. **Use Harper's entire basis.** For a bargain sale to family, basis is not split: $140,000.\n4. **Compute the gain.** $180,000 - $140,000 = $40,000. The price exceeds the basis, so there is a gain.\n5. **Set Reese's basis, for completeness.** The greater of the $180,000 price or Harper's $140,000 basis: $180,000. No gift tax was paid, so nothing is added.\n\nAnswer: $40,000.\n\nAllocate basis only when the bargain sale is to a charity. For a family member, subtract the whole basis from the price.",
+      "followups": [
+        "What if Reese had paid exactly $140,000?",
+        "What if Harper sold the house to a charity instead?",
+        "How is the $220,000 treated for gift tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00807.mcq-explain-choices": 1,
+    "MCQ-TCP-00807.mcq-concept": 1,
+    "MCQ-TCP-00807.mcq-steps": 1
+  }
+}

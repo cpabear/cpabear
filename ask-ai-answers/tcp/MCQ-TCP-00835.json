@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00835",
+  "hash": "152275933b4f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00835.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the bronze plan bought on an exchange with no other coverage. An HSA needs HDHP coverage, no disqualifying coverage, and an account holder who is not someone else's dependent, and starting in 2026, bronze and catastrophic plans bought on an exchange count as HDHPs.\n\n**HDHP and a $200-a-month direct primary care arrangement.** The HDHP is fine, but a direct primary care arrangement keeps the account eligible only if its fees are no more than $150 a month, or $300 if it covers more than one person. At $200 a month for Avery alone, the arrangement costs too much and counts as disqualifying coverage.\n\n**HDHP while Avery's parents claim Avery as a dependent.** The coverage is right, but the account holder cannot be claimed as someone else's dependent. While the parents claim Avery, Avery cannot contribute.\n\n**A low-deductible plan and a limited-purpose dental and vision FSA.** The limited-purpose FSA is one of the allowed exceptions, so it would not hurt on its own. The problem is the main plan: an HSA requires HDHP coverage, and a low-deductible plan is not an HDHP.\n\n**A bronze plan bought on an exchange and no other coverage.** This is the answer. Under the rule that took effect in 2026, the exchange bronze plan is treated as an HDHP, Avery has no other coverage, and nothing in the facts makes Avery a dependent.\n\n| Arrangement | Problem |\n|---|---|\n| HDHP plus $200 direct primary care for one person | Fees over $150 a month |\n| HDHP while claimed as a dependent | Dependents cannot contribute |\n| Low-deductible plan plus limited-purpose FSA | No HDHP |\n| Exchange bronze plan alone | None |",
+      "followups": [
+        "Would a catastrophic plan bought on an exchange also qualify?",
+        "What if the primary care fees covered Avery and a spouse?",
+        "Does enrolling in Medicare end HSA eligibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00835.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who can contribute to an HSA. An HSA is a savings account the individual owns, paired with a high-deductible health plan, and it gets a triple tax advantage: deductible contributions, tax-free growth, and tax-free distributions for medical costs. Because the break is generous, the law limits it to people whose medical costs are really exposed to a high deductible.\n\nThe rules:\n\n- **HDHP coverage** is required. Starting in 2026, bronze and catastrophic plans bought on an exchange count as HDHPs.\n- **No other coverage**: no Medicare and no general-purpose health FSA. A limited-purpose dental and vision FSA and telehealth coverage are allowed, and starting in 2026 so is a direct primary care arrangement with fees of no more than $150 a month, or $300 if it covers more than one person.\n- **Not a dependent.** The account holder cannot be claimed as someone else's dependent.\n\nApplied to Avery: the exchange bronze plan, with nothing else, meets every test. The direct primary care arrangement at $200 a month for one person exceeds the $150 limit. Being claimed by the parents blocks contributions even with an HDHP. And a limited-purpose FSA cannot cure a main plan that is not an HDHP.\n\nSee [Health Savings Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#health-savings-accounts) for the eligibility table and contribution limits.",
+      "followups": [
+        "What are the 2026 HSA contribution limits?",
+        "How are nonqualified HSA distributions taxed?",
+        "Do employer contributions count toward Avery's limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00835.mcq-explain-choices": 1,
+    "MCQ-TCP-00835.mcq-concept": 1
+  }
+}

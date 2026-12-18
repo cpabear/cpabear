@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01127",
+  "hash": "1cef6e90bd23",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01127.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,030,000. Grizzly recognizes the claims whose losses are probable and reasonably estimable: the contractor's best estimate, the minimum of the motorist's range, and the workers' compensation claims incurred but not reported. The former employee's lawsuit is only reasonably possible, so it goes in the notes.\n\n**$780,000.** This drops the motorist's lawsuit because no single amount in its range is the best estimate: $600,000 + $180,000. A range with no better amount does not stop recognition. When no amount in the range is better than any other, the government recognizes the minimum, $250,000.\n\n**$830,000.** This uses the $400,000 bottom of the contractor's range: $400,000 + $250,000 + $180,000. The minimum is the fallback only when no amount in the range is better than another. The contractor's claim has a best estimate, $600,000, so that is the amount recognized.\n\n**$850,000.** This leaves out the $180,000 of workers' compensation claims that employees have not yet reported: $600,000 + $250,000. The injuries happened before year-end, so the liability exists at the statement date even though no claim has been filed. Claims incurred but not reported are estimated from experience and included.\n\n**$1,030,000.** This is the answer: $600,000 + $250,000 + $180,000 = $1,030,000.\n\nThe $350,000 estimate for the former employee's lawsuit is there to distract. A loss that is only reasonably possible is disclosed in the notes, not recognized, and none of the choices includes it.",
+      "followups": [
+        "How would a governmental fund report these claims?",
+        "What if the former employee's lawsuit became probable?",
+        "Are attorneys' fees for these lawsuits part of the liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01127.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the contingency rule GASB applies to claims and judgments.\n\nThe idea is the familiar one from business accounting: a government records a loss from a claim when the loss is likely and it can put a number on it. Precisely, a liability is recognized when it is **probable** that a liability has been incurred at the statement date and the amount can be **reasonably estimated**. If the estimate is a range, the government recognizes the best estimate within it or, when no amount in the range is better than any other, the **minimum**. A loss that is only **reasonably possible** is disclosed, not recognized. Claims **incurred but not reported** are included, because the injury or damage has already happened.\n\n| Claim | Likelihood | Measured at | Recognized |\n|---|---|---|--:|\n| Contractor | Probable | Best estimate in the range | $600,000 |\n| Motorist | Probable | Minimum of the range | 250,000 |\n| Former employee | Reasonably possible | Disclosed in the notes | None |\n| Unreported workers' compensation | Probable | Estimate from experience | 180,000 |\n| **Total** | | | **$1,030,000** |\n\nSo Grizzly's government-wide liability is $1,030,000. None of the claims has been settled, so a governmental fund would report none of it; the whole amount is a general long-term liability. See [Claims and Judgments](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#claims-and-judgments).",
+      "followups": [
+        "Why is a claim not yet filed still a liability?",
+        "When does a claim become a governmental fund liability?",
+        "Can risk management salaries be included in the liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01127.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the claims by likelihood.** Probable: the contractor, the motorist, and the unreported workers' compensation claims. Reasonably possible: the former employee, which is disclosed only.\n2. **Measure the contractor's claim.** A best estimate is given, so use it: $600,000, not either end of the range.\n3. **Measure the motorist's claim.** No amount in the range is better than another, so use the minimum: $250,000.\n4. **Include the claims incurred but not reported.** The injuries occurred before year-end: $180,000.\n5. **Add.** $600,000 + $250,000 + $180,000 = $1,030,000.\n\nThe answer is $1,030,000.\n\nOn the exam, read each range for the words that decide it: \"best estimate\" means use that amount, and \"no amount better than any other\" means use the low end.",
+      "followups": [
+        "What would the notes disclose about the former employee's lawsuit?",
+        "How is the unreported claims estimate usually made?",
+        "What if the contractor's case were settled but unpaid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01127.mcq-explain-choices": 1,
+    "MCQ-BAR-01127.mcq-concept": 1,
+    "MCQ-BAR-01127.mcq-steps": 1
+  }
+}

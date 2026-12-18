@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01013",
+  "hash": "25413e908fca",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01013.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"They are notional illustrations of steps an organization might take.\" The CSF states outcomes, and its Implementation Examples illustrate ways to achieve them without requiring any.\n\n**Required steps that every organization must take.** This is the consultant's mistake. Implementation Examples are not a baseline of actions every organization must take. The CSF's Subcategories say what outcome to achieve, not how to achieve it.\n\n**A complete list of the actions that can achieve each outcome.** If the examples listed every possible way to keep a hardware inventory, Panda's method would fall short. But they are not a complete list. Panda's quarterly count, kept under the SP 800-53 control for system component inventory, is another way to reach the same outcome.\n\n**Notional illustrations of steps an organization might take.** This is the answer. Implementation Examples are notional, action-oriented examples for each Subcategory. Continuous network monitoring to detect new hardware is one illustration for the inventory outcome; Panda has chosen a different path to the same result.\n\n**Binding only on organizations at Tier 4.** Tiers describe how rigorous an organization's cybersecurity risk practices are. They do not turn an online resource into a requirement, and Implementation Examples are illustrations at every Tier.\n\nThe deciding fact is that Panda achieves the outcome: its hardware inventories are maintained. Whether the example would be a better method is a judgment Panda can make, but not following it is not a failure to meet the CSF.",
+      "followups": [
+        "What do Informative References provide?",
+        "Who are Quick-Start Guides written for?",
+        "Why does NIST keep these resources online?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01013.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the CSF's online resources are, and in particular that Implementation Examples are illustrations, not requirements.\n\n**The idea.** The CSF is short and deliberately general. Its Subcategories say what outcome to reach, such as keeping a hardware inventory, but not how to reach it. To help organizations get from outcome to action, NIST publishes supporting resources online, where it can update them without revising the framework.\n\n**The rule.** There are three main resources:\n\n| Resource | What it provides |\n|---|---|\n| Informative References | Mappings from Core outcomes to other standards, guidelines, and regulations, such as SP 800-53 controls |\n| Implementation Examples | Notional, action-oriented steps an organization might take to achieve each Subcategory's outcome |\n| Quick-Start Guides | Brief documents on specific topics, often for a particular audience, such as small businesses |\n\nImplementation Examples are not a complete list of the actions that could achieve an outcome, and they are not a baseline every organization must follow.\n\n**Applied here.** Panda keeps its hardware inventory under the SP 800-53 control for system component inventory, the control an Informative Reference links to this outcome, and updates it after a quarterly count. The outcome is achieved. The example of continuous network monitoring is one way to get there, and Panda is free to take another.\n\nSee [Online Resources That Support the CSF](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#online-resources-that-support-the-csf) for the hardware inventory example.",
+      "followups": [
+        "Which resource would help a small business get started?",
+        "How do Informative References connect the CSF to SP 800-53?",
+        "Which Function includes the hardware inventory outcome?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01013.mcq-explain-choices": 1,
+    "MCQ-ISC-01013.mcq-concept": 1
+  }
+}

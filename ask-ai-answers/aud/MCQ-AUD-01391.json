@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01391",
+  "hash": "4c57dd41f94b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01391.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 60.8 days. Days sales outstanding is year-end receivables divided by the same year's revenue, times 365: $9,000,000 ÷ $54,000,000 × 365 = 60.8 days.\n\n**43.8 days.** This is the right formula applied to the wrong year: $6,000,000 ÷ $50,000,000 × 365 = 43.8 days is Kodiak's days sales outstanding at the end of Year 1. It is the comparison figure, not the answer.\n\n**50.7 days.** This uses average receivables, ($6,000,000 + $9,000,000) ÷ 2 = $7,500,000, and $7,500,000 ÷ $54,000,000 × 365 = 50.7 days. Averages belong in a turnover ratio. The question asks for year-end receivables, which is what shows a buildup at year-end, where fictitious or premature sales would sit.\n\n**60.8 days.** This is the answer. Year 2 receivables over Year 2 revenue: $9,000,000 ÷ $54,000,000 = 0.16667, and 0.16667 × 365 = 60.8 days.\n\n**65.7 days.** This divides Year 2 receivables by Year 1 revenue: $9,000,000 ÷ $50,000,000 × 365 = 65.7 days. Each year's receivables go with the same year's revenue.\n\nThe rise from 43.8 to 60.8 days matters because revenue rose only 8% ($50,000,000 to $54,000,000) while receivables rose 50% ($6,000,000 to $9,000,000), with no change in credit terms or customers. The 40% gross margin is not needed.",
+      "followups": [
+        "What would the auditor do after finding this increase?",
+        "How does comparing sales with production capacity reveal fictitious sales?",
+        "Why do fictitious sales usually stay in receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01391.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests days sales outstanding as an analytical procedure that can point to revenue fraud.\n\nThe idea: real sales on account turn into cash. Fictitious or premature sales are usually recorded on account and never collected, so they pile up in receivables. When receivables grow much faster than revenue, the gap may be sales that should not be there.\n\nThe rule: the auditor evaluates unusual or unexpected relationships found in analytical procedures, especially those involving revenue. Days sales outstanding measures how many days of sales sit in year-end receivables: receivables ÷ revenue × 365. A rising figure with no change in credit terms or customers is a possible sign of fictitious or premature sales.\n\nApplied to Kodiak:\n\n- Year 1: $6,000,000 ÷ $50,000,000 × 365 = 43.8 days\n- Year 2: $9,000,000 ÷ $54,000,000 × 365 = 60.8 days\n\nRevenue rose 8%, but receivables rose 50%. Either customers suddenly began paying 17 days more slowly, which unchanged terms and customers do not explain, or some of the receivables may not be real. The auditor treats the change as a possible sign of fictitious or premature sales and responds, for example by confirming balances and terms with customers and testing sales recorded near year-end.\n\nSee [Analytical Procedures That Point to Revenue Fraud](/aud/audit-planning-and-risk-assessment/fraud-risk#analytical-procedures-that-point-to-revenue-fraud).",
+      "followups": [
+        "What if Kodiak had extended its credit terms in Year 2?",
+        "How can a sales and returns trend reveal side agreements?",
+        "Which procedures respond to a risk of premature revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01391.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the formula.** Days sales outstanding = year-end receivables ÷ revenue × 365, with both from the same year.\n2. **Take the Year 2 figures.** Receivables at December 31, Year 2, are $9,000,000; Year 2 revenue is $54,000,000.\n3. **Divide.** $9,000,000 ÷ $54,000,000 = 0.16667.\n4. **Convert to days.** 0.16667 × 365 = 60.8 days.\n5. **Compare with Year 1.** $6,000,000 ÷ $50,000,000 × 365 = 0.12 × 365 = 43.8 days, so days sales outstanding rose by 17 days.\n6. **Set aside what is not needed.** The 40% gross margin plays no part.\n\nKodiak's days sales outstanding at December 31, Year 2, were 60.8 days. On the exam, match each balance with the same year's revenue, and use year-end receivables when the question says so.",
+      "followups": [
+        "How much faster did receivables grow than revenue?",
+        "Does a rising figure always mean fictitious sales?",
+        "How would the auditor respond to this increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01391.mcq-explain-choices": 1,
+    "MCQ-AUD-01391.mcq-concept": 1,
+    "MCQ-AUD-01391.mcq-steps": 1
+  }
+}

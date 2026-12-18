@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00276",
+  "hash": "4f9fc8de4269",
+  "answers": [
+    {
+      "id": "MCQ-REG-00276.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. Dana and her husband held the shares as community property, so both halves, her own and the half she inherited, take a basis equal to their fair market value at his death, as long as at least half of the property's value is included in his estate. His half was included, so Dana's basis is the full $200,000 value at death.\n\n**$80,000.** This keeps the original cost, the carryover rule for gifts. Property acquired from a decedent takes a basis equal to its value at death.\n\n**$140,000.** This steps up only the husband's half and keeps Dana's half at half the original cost: $80,000 ÷ 2 + $200,000 ÷ 2 = $40,000 + $100,000. That is the rule for spouses who hold property as joint tenants. Community property steps up both halves.\n\n**$190,000.** This uses the value six months after death. That value matters only if the executor elects the alternative valuation date, and this executor did not.\n\n**$200,000.** This is the answer, as explained above.",
+      "followups": [
+        "What if they had owned the shares as joint tenants?",
+        "Which states are community property states?",
+        "What if Dana sold the shares for $210,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00276.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis of community property when the first spouse dies.\n\nUsually the new basis at death reaches only the property included in the decedent's estate. Community property gets a better rule. In the community property states, such as California, Texas, and Arizona, both halves of a couple's community property take a basis equal to the fair market value at the first spouse's death, as long as at least half of the property's value is included in that spouse's estate. The surviving spouse's own half is stepped up along with the inherited half.\n\nCompare the two ways a couple may hold property:\n\n| How the couple holds it | Surviving spouse's basis |\n|---|---|\n| Joint tenants with right of survivorship | Half of the original cost + half the value at death |\n| Community property | Full value at death |\n\nFor Dana, the community property row applies. Her husband's half was included in his estate, so both halves are stepped up, and her basis is the full $200,000. Held as joint tenants, the same shares would have given her $40,000 + $100,000 = $140,000. The $190,000 value six months later does not matter, because the executor did not elect the alternative valuation date. See [Property Owned Jointly by Spouses](/reg/property-transactions/determination-of-basis#property-owned-jointly-by-spouses).",
+      "followups": [
+        "What condition must be met for both halves to step up?",
+        "What if the shares had been worth $60,000 at his death?",
+        "What if the executor had elected the alternative valuation date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00276.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the ownership.** Community property in Texas, a community property state.\n2. **Check the condition.** At least half of the property's value must be included in the husband's estate. His half was, so the condition is met.\n3. **Step up both halves.** Dana's own half and the inherited half each take their value at death: $200,000 ÷ 2 + $200,000 ÷ 2 = $200,000.\n4. **Pick the valuation date.** The executor did not elect the alternative valuation date, so the $190,000 value six months later does not apply.\n5. **Answer.** Dana's basis is $200,000.\n\nOn the exam, read how the couple held title. The same facts with a joint tenancy give $40,000 + $100,000 = $140,000.",
+      "followups": [
+        "Would a home held as community property work the same way?",
+        "Is Dana's holding period in the shares long-term?",
+        "What if the shares had cost $250,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00276.mcq-explain-choices": 1,
+    "MCQ-REG-00276.mcq-concept": 1,
+    "MCQ-REG-00276.mcq-steps": 1
+  }
+}

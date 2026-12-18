@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00901",
+  "hash": "f8b63c635549",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00901.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,400. The correcting entry moves the $20,000 out of repairs expense, raising pretax income by $20,000, and the depreciation adjustment for July through December takes back ($20,000 - $4,000) ÷ 5 × 6/12 = $1,600.\n\n**$16,800.** This takes a full year of depreciation: $16,000 ÷ 5 = $3,200, and $20,000 - $3,200 = $16,800. The machine was placed in service on July 1, and Bear starts depreciation in the month of service, so Year 1 bears six months.\n\n**$18,000.** This ignores the $4,000 salvage value: $20,000 ÷ 5 × 6/12 = $2,000 of depreciation, and $20,000 - $2,000 = $18,000. Straight-line depreciation spreads cost less salvage value, $16,000, over the five years.\n\n**$18,400.** This is the answer. Removing the machine from repairs expense adds $20,000. Six months of depreciation is $16,000 ÷ 5 × 6/12 = $1,600. Net increase: $20,000 - $1,600 = $18,400.\n\n**$20,000.** This makes the correcting entry but not the adjustment. Once the machine is recorded as an asset, the part of its cost used up in Year 1 must be depreciated.\n\n```journal\nDec 31, Year 1\nDr. Machinery[a] 20,000\nCr. Repairs expense[x] 20,000\n```\n\n```journal\nDec 31, Year 1\nDr. Depreciation expense[x] 1,600\nCr. Accumulated depreciation[ca] 1,600\n```",
+      "followups": [
+        "What is the machine's carrying amount at December 31, Year 1?",
+        "Why is the first entry a correcting entry, not an adjustment?",
+        "What if the machine had no salvage value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00901.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a correcting entry and an adjusting entry, and how the two work together when an asset was expensed.\n\nA **correcting entry** fixes an error. Bear posted the cost of a machine to repairs expense, so the correcting entry moves it to machinery. It touches one balance sheet and one income statement account, but its purpose, fixing a misposting, makes it a correction.\n\nAn **adjusting entry** updates timing at period-end. Once the machine is on the balance sheet, it has to be depreciated like any other: an adjustment moves the part of its cost used up to expense, with the credit to accumulated depreciation, a contra-asset.\n\n| Entry | Purpose | Effect on Year 1 pretax income |\n|---|---|---|\n| Debit machinery, credit repairs expense, $20,000 | Fix the error | +$20,000 |\n| Debit depreciation expense, credit accumulated depreciation, $1,600 | Record the cost used up | -$1,600 |\n| Together | | +$18,400 |\n\nDepreciation is straight-line on cost less salvage value, for the six months the machine was in service: ($20,000 - $4,000) ÷ 5 × 6/12 = $1,600. See [Correcting Entries Are Different](/far/accounting-basics/adjusting-journal-entries#correcting-entries-are-different).",
+      "followups": [
+        "How would this error affect Year 2 if never fixed?",
+        "Why is depreciation an adjustment rather than a correction?",
+        "What is the carrying amount at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00901.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Correcting entry.** Move the $20,000 from repairs expense to machinery. Expense falls, so pretax income rises by $20,000.\n2. **Depreciable amount.** $20,000 - $4,000 salvage value = $16,000.\n3. **Annual depreciation.** $16,000 ÷ 5 = $3,200.\n4. **Months in Year 1.** In service July 1, and Bear starts depreciation in the month of service: July through December, 6 months.\n5. **Year 1 depreciation.** $3,200 × 6/12 = $1,600, which lowers pretax income.\n6. **Net effect.** $20,000 - $1,600 = $18,400.\n\nPretax income increases by $18,400.\n\nOn the exam, when an asset was expensed, the fix has two parts: capitalize the cost, then depreciate it for the time it has been in service.",
+      "followups": [
+        "What will Year 2 depreciation be on the machine?",
+        "What if the machine went into service on October 1?",
+        "How would Bear record the two entries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00901.mcq-explain-choices": 1,
+    "MCQ-FAR-00901.mcq-concept": 1,
+    "MCQ-FAR-00901.mcq-steps": 1
+  }
+}

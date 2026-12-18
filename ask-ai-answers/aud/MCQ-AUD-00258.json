@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00258",
+  "hash": "ec3d7d69479d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00258.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that one executive dominates management without effective board oversight. Opportunity is the set of circumstances that allows a fraud to be committed, and an executive with no effective check can override controls and direct others.\n\n**Senior management's bonuses depend on meeting an aggressive earnings target.** A bonus tied to earnings gives management a reason to misstate results. That is an incentive or pressure, not an opportunity.\n\n**One executive dominates management without effective board oversight.** This is the answer. Domination of management by one person without effective oversight lets that person override controls and direct others, which is an opportunity to commit fraudulent financial reporting. Internal control acts mainly on opportunity, and board oversight is one of its most important checks on management.\n\n**Management frequently disputes the auditor's accounting positions.** Frequent disputes with the auditor reveal management's attitude toward financial reporting. That is an attitude or rationalization factor.\n\n**Many companies in Grizzly's industry are failing as demand declines.** A declining industry threatens Grizzly's financial stability and creates pressure to misstate results. It does not make a fraud easier to commit or conceal.\n\nTwo of the four choices are pressures. Telling them apart from opportunity turns on one question: does the factor give a reason to commit fraud, or a way to do it?",
+      "followups": [
+        "Can internal controls reduce pressure or rationalization?",
+        "What else creates an opportunity for financial reporting fraud?",
+        "Why is management override a risk in every audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00258.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the fraud triangle, the three conditions generally present when fraud occurs. AU-C 240 organizes fraud risk factors around them.\n\n| Condition | What it means | Examples |\n|---|---|---|\n| Incentive or pressure | A reason to commit fraud | Earnings targets, bonuses tied to results, debt covenants, a declining industry |\n| Opportunity | Circumstances that allow fraud to be committed | Weak or absent controls, poor segregation of duties, ineffective oversight, management able to override controls |\n| Attitude or rationalization | A mindset that lets the person justify the act | Disregard for controls, frequent disputes with the auditor, \"Everyone does it\" |\n\nThe three work together. Pressure supplies the motive, rationalization quiets the conscience, and opportunity supplies the means. Internal controls act mainly on opportunity. They cannot remove pressure or rationalization, and management can override them.\n\nGrizzly's four factors sort onto the triangle. The earnings-based bonus and the declining industry are pressures. Frequent disputes with the auditor show an attitude. Only one executive dominating management without effective board oversight is an opportunity: with no one checking that executive, he or she can override controls and direct others to record or hide transactions. See [The Fraud Triangle](/aud/audit-planning-and-risk-assessment/fraud-risk#the-fraud-triangle).",
+      "followups": [
+        "Must all three conditions be present for fraud to occur?",
+        "How did the Sloth Security clerk's fraud fit the triangle?",
+        "Which side of the triangle do controls affect most?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00258.mcq-explain-choices": 1,
+    "MCQ-AUD-00258.mcq-concept": 1,
+    "MCQ-AUD-00258.mcq-remember": 1
+  }
+}

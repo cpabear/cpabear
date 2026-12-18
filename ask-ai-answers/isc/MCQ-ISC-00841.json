@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00841",
+  "hash": "f5899f2ee16e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00841.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 17,551. A hash total adds a field that has no meaning as a total, here the vendor numbers, using the value on every record in the batch.\n\n**4.** This is the record count, the number of invoices in the batch. It is a batch total, but a different one. A hash total adds the values in a field instead of counting records.\n\n**13,449.** This adds each vendor number only once: 4102 + 3817 + 5530 = 13,449. A hash total is computed record by record, so vendor 4102, which has two invoices, goes in twice. A total that skipped repeats could miss an invoice keyed under the number of another vendor already in the batch.\n\n**17,551.** This is the answer: 4102 + 3817 + 4102 + 5530 = 17,551. The figure means nothing as a number, which is the point. It exists only so that a record added, dropped, or keyed under a different vendor number changes the total.\n\n**24,000.** This adds the invoice amounts: $3,250 + $12,400 + $860 + $7,490 = $24,000. That is the batch's dollar total, the batch total that catches a mistyped amount, not a hash total.\n\n| Batch total | What it adds | This batch |\n|---|---|---|\n| Record count | The number of records | 4 |\n| Dollar total | A money field | $24,000 |\n| Hash total | A field with no meaning as a total | 17,551 |",
+      "followups": [
+        "What can a hash total catch that a dollar total cannot?",
+        "How is a check digit different from a hash total?",
+        "When are batch totals compared?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00841.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests batch totals, one of the input controls over processing integrity. A batch total is a control figure prepared before a batch is keyed and compared with the same figure computed after keying. If the two differ, something was added, dropped, or changed during entry.\n\nThere are three kinds:\n\n- **Record count:** the number of records in the batch.\n- **Dollar (financial) total:** the sum of a money field, such as invoice amounts.\n- **Hash total:** the sum of a field that has no meaning as a total, such as vendor or employee numbers. Nobody uses the figure itself; it exists only so that a record added, dropped, or altered between two points changes the total.\n\nFor Bear's batch, the record count is 4 and the dollar total is $24,000. The hash total of vendor numbers adds the vendor number on every invoice, including both invoices from vendor 4102: 4102 + 3817 + 4102 + 5530 = 17,551.\n\nEach total catches different errors. If a clerk keyed invoice 7733 under vendor 3817 instead of 4102, the count would still be 4 and the dollar total still $24,000, but the hash total would fall by 285 to 17,266, and the error would show.\n\nSee [Controls Over Processing Integrity](/isc/information-systems/enterprise-and-accounting-information-systems#controls-over-processing-integrity).",
+      "followups": [
+        "Which input control catches a mistyped account number?",
+        "What does a duplicate check prevent?",
+        "How do processing controls differ from input controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00841.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the field.** The question asks for a hash total of vendor numbers, so set aside the invoice numbers and the amounts.\n2. **List the vendor number on every record.** Four invoices: 4102, 3817, 4102, 5530. Vendor 4102 appears twice, and both go in.\n3. **Add them.** 4102 + 3817 = 7,919. Then 7,919 + 4102 = 12,021. Then 12,021 + 5530 = 17,551.\n4. **Check it against the other batch totals.** The record count is 4, and the dollar total is $3,250 + $12,400 + $860 + $7,490 = $24,000. Neither is the hash total.\n\nThe hash total is 17,551. On the exam, add the named field on every record, repeats included, and keep it apart from the record count and the dollar total.",
+      "followups": [
+        "What would the hash total be if invoice 7734 were dropped?",
+        "Why does a hash total include repeated vendor numbers?",
+        "Would a hash total catch a mistyped invoice amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00841.mcq-explain-choices": 1,
+    "MCQ-ISC-00841.mcq-concept": 1,
+    "MCQ-ISC-00841.mcq-steps": 1
+  }
+}

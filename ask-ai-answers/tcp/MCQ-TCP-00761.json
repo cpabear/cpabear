@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00761",
+  "hash": "7a14d7bb496b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00761.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. A transfer at death erases the decedent's depreciation along with his basis, so Blair recaptures only her own.\n\n**$0.** This treats inherited property as free of recapture altogether. The transfer at death does wipe out her father's $70,000 of depreciation, but Blair's own $8,000 is reflected in her basis and is recaptured.\n\n**$8,000.** This is the answer. Blair's basis is the $40,000 value at her father's death, less her $8,000 of depreciation: $32,000. The $45,000 sale produces a $13,000 gain. Section 1245 recaptures the lesser of the gain or the depreciation reflected in her basis, which is only her own $8,000. The other $13,000 - $8,000 = $5,000 is §1231 gain.\n\n**$13,000.** This treats her father's depreciation as still subject to recapture, so the whole $13,000 gain is recaptured. A transfer at death triggers no recapture, and an heir recaptures only the depreciation claimed after the death.\n\n**$45,000.** This carries over her father's zero basis and his depreciation, as for a gift, so the whole $45,000 price is gain and all of it recapture. Inherited property takes its value at death as its basis.\n\nThe father's $70,000 cost and $70,000 of bonus depreciation are there to distract; neither enters Blair's computation.",
+      "followups": [
+        "What if Blair had received the forklift as a gift?",
+        "Is Blair's holding period automatically long-term?",
+        "What if Blair had sold the forklift for $30,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00761.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how recapture works on inherited depreciable property.\n\nInherited property starts fresh. Its basis is the FMV at the date of death, whatever the decedent paid and however much depreciation he claimed. The decedent's depreciation goes away with his old basis: the transfer at death triggers no recapture, and when the heir sells, §1245 recaptures only the depreciation claimed after the death.\n\nA gift is the contrast. The donee takes the donor's basis, and recapture counts the depreciation both of them claimed.\n\n| Blair's forklift | Amount |\n|---|---:|\n| Basis: FMV at her father's death | $40,000 |\n| Blair's depreciation | (8,000) |\n| Adjusted basis at sale | $32,000 |\n| Gain on a $45,000 sale | $13,000 |\n| §1245 recapture: lesser of gain or Blair's $8,000 | $8,000 |\n| §1231 gain | $5,000 |\n\nHer father's $70,000 of bonus depreciation reduced his basis to zero, but that basis disappeared at his death, and so did the recapture built into it. Blair's own depreciation is the only depreciation inside her basis.\n\nThe answer is $8,000. See [Inherited and Gifted Property](/tcp/property-transactions/how-to-review-asset-disposition-schedules#inherited-and-gifted-property).",
+      "followups": [
+        "Where does the reviewer get the value at death?",
+        "Why is the $5,000 §1231 gain rather than capital gain?",
+        "Does the father's final return report any recapture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00761.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Set Blair's starting basis.** Inherited: FMV at death, $40,000. Her father's cost and depreciation drop out.\n2. **Subtract her depreciation.** $40,000 - $8,000 = $32,000.\n3. **Compute the gain.** $45,000 - $32,000 = $13,000.\n4. **Find the depreciation subject to recapture.** Only what Blair claimed after the death: $8,000.\n5. **Apply the §1245 limit.** Lesser of the $13,000 gain or $8,000: $8,000 of ordinary income.\n6. **The rest.** $13,000 - $8,000 = $5,000 of §1231 gain.\n\nAnswer: $8,000.\n\nFor inherited property, start the depreciation history at the date of death. For gifted property, start it when the donor placed the asset in service.",
+      "followups": [
+        "What if Blair's own depreciation had been $20,000?",
+        "Where is the recapture computed on Form 4797?",
+        "What if the value at death had been $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00761.mcq-explain-choices": 2,
+    "MCQ-TCP-00761.mcq-concept": 2,
+    "MCQ-TCP-00761.mcq-steps": 2
+  }
+}

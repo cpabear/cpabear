@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00783",
+  "hash": "5ebc77953300",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00783.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is one test of a gap and one test of a duplicate. An automated control does the same thing every time, so with effective general IT controls, the service auditor tests it once for each condition it handles, and a sequence check handles two.\n\n**One test of a file that follows a gap in the numbering.** This is the right kind of test, but only half of it. The job also rejects any number already received, and a test of a gap says nothing about whether that second condition works.\n\n**A random sample of 25 files received during the period.** A sample of 25 is the size for a manual control performed daily or many times a day, where each performance can go differently. An automated control applies the same logic to every file until someone changes it, so drawing 25 files adds little. Most of them would show ordinary files in sequence, testing neither condition.\n\n**Every file received from every client during the period.** Testing all 9,000 files would support the conclusion, but it is far more than an automated control with effective general IT controls needs. The 9,000 is there to distract: the population size does not drive the testing of an automated control.\n\n**One test of a gap and one test of a duplicate.** This is the answer. A file that follows a gap should be held, and a repeated number should be rejected. One test of each speaks for the whole period, because change management (CC8.1) and logical access over the configuration (CC6) operated effectively all period, so the logic tested is the logic that ran.",
+      "followups": [
+        "What if change management had failed during the period?",
+        "Why does a sequence check need an expected-file alert too?",
+        "How is a manual control's sample size set?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00783.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an automated control is tested for operating effectiveness.\n\nThe idea: a person performing a manual control can skip it, rush it, or get it wrong on any given day, so the service auditor samples many performances to estimate how often it fails. A program does the same thing every time it runs. If its logic handles a condition correctly once, it handles that condition correctly every time, as long as no one changed the logic.\n\nThe rule: instead of drawing a sample, the service auditor tests an automated control once for each condition it is meant to handle, often called a test of one. That test speaks for the whole period only if the general IT controls around the automated control operated effectively all period: changes to it were authorized, tested, and approved (CC8.1), and only authorized people could make them (the logical access criteria in CC6).\n\nApplied to Bear's sequence check:\n\n| Condition | Expected behavior | Test |\n|---|---|---|\n| A file arrives after a gap in the numbering | The job holds the later file | One test |\n| A file arrives with a number already received | The job rejects it | One test |\n\nBear's change management and logical access controls operated effectively all period, so one test of each condition is ordinarily enough, whether Bear received 9,000 files or 90,000. See [Sequence Checks for Missing and Duplicate Files](/isc/soc-engagements/soc-2-control-cases#sequence-checks-for-missing-and-duplicate-files).",
+      "followups": [
+        "What evidence is needed if the general IT controls failed?",
+        "Would a trailer comparison be tested the same way?",
+        "Why does CC6 matter to an automated control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00783.mcq-explain-choices": 1,
+    "MCQ-ISC-00783.mcq-concept": 1,
+    "MCQ-ISC-00783.mcq-remember": 1
+  }
+}

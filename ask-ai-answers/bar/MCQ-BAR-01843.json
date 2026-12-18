@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01843",
+  "hash": "7770dc50451f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01843.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. In a governmental fund, principal and interest on general long-term debt are expenditures when they are due, and interest is not accrued between payment dates.\n\n**$150,000.** This counts only the two interest payments of $75,000 and leaves out the $300,000 principal installment. Principal is not an expense government-wide, because there it only reduces the liability, but in the debt service fund it is an expenditure when it comes due, just like interest.\n\n**$450,000.** This is the answer. Interest on $3,000,000 at 5% for six months is $75,000, due February 15 and again August 15. The full $3,000,000 was outstanding for both periods, because the principal was paid on August 15. Add the $300,000 principal due August 15: $75,000 + $75,000 + $300,000 = $450,000.\n\n**$500,625.** This adds interest accrued from August 15 to December 31 on the remaining $2,700,000: $2,700,000 × 5% × 4.5/12 = $50,625. The government-wide statements accrue that interest as expense, but a governmental fund records interest only when it is due.\n\n**$517,500.** This accrues the $67,500 of interest due February 15, Year 3, because resources were transferred in December. The optional exception allows accrual only for debt service due early in the next year, no more than one month after year-end. February 15 is a month and a half after December 31, so that payment is a Year 3 expenditure, whatever Polar's policy.\n\nThe $67,500 the general fund sent is a transfer, reported as a transfer out of the general fund and a transfer in to the debt service fund. It is not an expenditure of either fund.",
+      "followups": [
+        "What if the interest were due January 15 instead?",
+        "How much interest expense do the government-wide statements report?",
+        "Is principal ever an expense in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01843.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when debt service on general long-term debt becomes an expenditure of a governmental fund.\n\nThe idea: a debt service fund reports the resources it holds and the claims on them that are due now. Bonds payable over many years are not a claim on current resources until each installment comes due, so the fund waits for the due date before recording principal or interest.\n\nThe rule: principal and interest on general long-term debt are expenditures, usually of the debt service fund, when they are due. Interest is not accrued between payment dates. There is one optional exception: if the government has already provided resources to the debt service fund for principal and interest due early in the next year, no more than one month after year-end, it may accrue the expenditure and the liability at year-end.\n\nApplied here: three payments came due in Year 2, the February 15 and August 15 interest of $75,000 each and the $300,000 principal installment on August 15. The August 15 entry is:\n\n```journal\nDr. Expenditures (Debt Service, Principal)[xp] 300,000\nDr. Expenditures (Debt Service, Interest)[xp] 75,000\nCr. Cash[a] 375,000\n```\n\nInterest accrued from August 15 to December 31 is not due, so the fund does not record it. The February 15, Year 3, interest had resources provided in December, but it is due a month and a half after year-end, outside the window, so even Polar's policy cannot reach it. Expenditures are $450,000.\n\nSee [Debt Service](/bar/governmental-transactions-and-items/expenditures-and-expenses#debt-service).",
+      "followups": [
+        "Why doesn't the fund accrue interest between payment dates?",
+        "Would the answer change if no resources had been transferred?",
+        "How do the government-wide statements treat the principal payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01843.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what came due in Year 2.** Interest on February 15 and August 15, and the principal installment on August 15.\n2. **Compute each interest payment.** The full $3,000,000 was outstanding until August 15: $3,000,000 × 5% × 6/12 = $75,000 each.\n3. **Add the principal.** $75,000 + $75,000 + $300,000 = $450,000.\n4. **Skip interest accrued after August 15.** A governmental fund does not accrue interest between payment dates, so the $50,625 accrued to December 31 ($2,700,000 × 5% × 4.5/12) is not an expenditure.\n5. **Test the optional exception.** The February 15, Year 3, payment is due 46 days after year-end, more than one month, so it cannot be accrued even though resources were provided.\n\nDebt service expenditures are $450,000. On the exam, check both conditions for the exception: resources already provided, and due within one month after year-end.",
+      "followups": [
+        "What if the next payment were due January 20?",
+        "How is the general fund's transfer reported?",
+        "What is the government-wide interest expense for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01843.mcq-explain-choices": 1,
+    "MCQ-BAR-01843.mcq-concept": 1,
+    "MCQ-BAR-01843.mcq-steps": 1
+  }
+}

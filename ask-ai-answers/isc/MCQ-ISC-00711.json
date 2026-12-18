@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00711",
+  "hash": "d7d903b088c8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00711.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate them together to decide whether they are material in total. Uncorrected description misstatements, other than clearly trivial ones, are accumulated and judged as a group.\n\n**Disregard them, since none of them is material by itself.** This stops one step short. Misstatements that are immaterial one by one can be material together, and materiality asks whether a misstatement, alone or with others, would influence users' judgments. None of the three is clearly trivial, so none can be set aside before the aggregate evaluation.\n\n**Qualify the opinion on the description, since management refused to correct them.** This skips the materiality judgment. A refusal to correct leads to a modified opinion only if the uncorrected misstatements are material. If the three together are not, the opinion on the description can be unmodified despite them.\n\n**List them in the results of tests, alongside any control deviations.** The results describe the service auditor's tests of controls and the deviations those tests found. Description misstatements are a different matter: they are evaluated for their effect on the opinion on the description, not listed with deviations.\n\n**Evaluate them together to decide whether they are material in total.** This is the answer. The comparison ends with the service auditor concluding on each row, asking management to correct each misstatement, and accumulating those not corrected, other than clearly trivial ones, to evaluate together. If the three together would influence users' judgments, the opinion on the description is modified: qualified if the effect is confined to a specific part of the description, adverse if pervasive. If not, the opinion is unmodified.",
+      "followups": [
+        "What makes a description misstatement clearly trivial?",
+        "Which qualitative factors decide description materiality?",
+        "Would intentional misstatements change the aggregate evaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00711.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the service auditor handles description misstatements that management will not correct.\n\nThe idea: one small inaccuracy in a long description may not matter, but several together can change the picture a reader takes away. So the service auditor does not judge each leftover misstatement in isolation and throw it away. It keeps a running list and judges the list.\n\nThe rule, from the last step of the comparison:\n\n1. Conclude on each criterion's row of the worksheet.\n2. Ask management to correct each misstatement found.\n3. Accumulate those not corrected, other than clearly trivial ones.\n4. Evaluate them together.\n\nMateriality for the description is mostly qualitative: is there a substantial likelihood that a misstatement, alone or with others, would influence the judgments of the report's users? Factors include the importance of the disclosure, whether the wording omits or distorts, whether deficiencies found in the controls contradict the description, whether laws are involved, and whether the misstatement was intentional.\n\n| Result of the aggregate evaluation | Opinion on the description |\n|---|---|\n| Not material in total | Unmodified, despite the uncorrected misstatements |\n| Material, confined to a specific part | Qualified |\n| Material and pervasive | Adverse |\n\nBear Co.'s three remaining misstatements are each immaterial alone and none is clearly trivial, so the service auditor's next step is to evaluate them together before deciding anything about the opinion. See [Comparing the Description to the Criteria](/isc/soc-engagements/evaluating-the-system-description#comparing-the-description-to-the-criteria).",
+      "followups": [
+        "How is description materiality different from financial statement materiality?",
+        "What paragraph accompanies a qualified opinion on the description?",
+        "Why are description misstatements kept out of the test results?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00711.mcq-explain-choices": 1,
+    "MCQ-ISC-00711.mcq-concept": 1,
+    "MCQ-ISC-00711.mcq-remember": 1
+  }
+}

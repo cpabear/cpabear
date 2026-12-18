@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00548",
+  "hash": "62f40a50163b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00548.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the dispute application, which can retrieve card numbers. Under tokenization, PCI DSS scope follows the ability to reach card data, and the dispute application is the only one of the four that can turn a token back into a card number.\n\n**The order system, which stores a token with every order.** A token is generated at random, so it has no mathematical relationship to the card number it replaces. A segmented system that stores only tokens, and cannot exchange them, holds no cardholder data and can fall outside scope.\n\n**The customer service screens, which show tokens to agents.** The same reasoning applies. A token reveals nothing about the card number behind it, so agents who see only tokens see no card data.\n\n**The analytics warehouse, which holds millions of tokens.** \"Millions\" is there to make the warehouse sound risky, but volume does not matter. Millions of random values with no link to card numbers are still not cardholder data.\n\n**The dispute application, which can retrieve card numbers.** This is the answer. It can submit a token to the vault and receive the full card number, so it can reach card data. It stays in PCI DSS scope, along with the vault and the system that issues tokens.\n\nThe rule that ties it together: a system that can detokenize stays in scope; a segmented system that can only hold tokens can leave it.",
+      "followups": [
+        "Why do encrypted card numbers stay in PCI DSS scope?",
+        "What is the cardholder data environment?",
+        "Why does segmentation matter for the token-only systems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00548.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why tokenization reduces PCI DSS scope, and where that reduction stops.\n\n**PCI DSS** applies to the cardholder data environment, the systems that store, process, or transmit card data, and to the systems that could affect its security. The smaller that environment, the less there is to secure and assess.\n\n**Tokenization** shrinks it because of what a token is. A token is generated at random, so it has no mathematical relationship to the card number it replaces: no key or calculation turns a stolen token back into a card number. The only way back is through the token vault. A system that holds only tokens, and cannot exchange them for card numbers, holds no card data, so once it is segmented from the systems that do, it can fall outside scope. Three kinds of system stay in scope: the vault, the system that issues tokens, and any application that can submit a token and get the card number back.\n\n| Bear's system | Can it get a card number? | In scope? |\n|---|---|---|\n| Order system | No, tokens only | No |\n| Customer service screens | No, tokens only | No |\n| Analytics warehouse | No, tokens only | No |\n| Dispute application | Yes, through the vault | Yes |\n\nEncryption would not give the same result: an encrypted card number is still cardholder data, because anyone with the key can recover it. The dispute application remains in scope. See [Tokenization and PCI DSS Scope](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#tokenization-and-pci-dss-scope).",
+      "followups": [
+        "Is Bear's checkout page in scope too?",
+        "What makes a token different from an encrypted value?",
+        "Which systems can affect the cardholder data environment's security?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00548.mcq-explain-choices": 1,
+    "MCQ-ISC-00548.mcq-concept": 1,
+    "MCQ-ISC-00548.mcq-remember": 1
+  }
+}

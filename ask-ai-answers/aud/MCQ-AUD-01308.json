@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01308",
+  "hash": "18b075ee7b51",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01308.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the letter describes the report's expected form and content and states that the report may differ. AU-C 210 makes both parts a required element of the engagement letter.\n\n**An unmodified opinion, as Ursa asks.** The auditor cannot promise an opinion before doing the audit. The opinion depends on the evidence the audit obtains and on what it finds, and a promise made to satisfy a loan covenant would commit the firm to a conclusion it has not reached. That is exactly why the required element includes a warning that the report may differ.\n\n**Its expected form and content, and that it may differ.** This is the answer. The letter refers to the report the auditor expects to issue, here an opinion on Ursa's U.S. GAAP statements, with a statement that circumstances may arise in which the report differs from what is expected. Ursa learns what to expect without receiving a guarantee.\n\n**Nothing, since the form is unknown.** Leaving the report out drops a required element. The uncertainty about the outcome is real, but the standard handles it with the statement that the report may differ, not by omitting the report.\n\n**An opinion on internal control.** A financial statement audit of a nonissuer expresses an opinion on the financial statements. The letter does describe management's responsibility for internal control, which can make this choice look plausible, but that is a responsibility management acknowledges, not something the auditor reports on in this engagement.\n\nThe required elements, for reference: the objective and scope of the audit, the auditor's responsibilities, management's responsibilities, the inherent limitations, the applicable framework, and the expected form and content of the report.",
+      "followups": [
+        "What else must Ursa's engagement letter include?",
+        "Can the engagement letter include the audit fee?",
+        "Who agrees to the terms on Ursa's side?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01308.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the engagement letter, and in particular how it treats the auditor's report. The letter exists to prevent misunderstandings about what the auditor will and will not do. A client that believes it has been promised a clean opinion has misunderstood the engagement before it starts.\n\nThe rule: the auditor and management (or those charged with governance, as appropriate) agree on the terms of the engagement and document them in an engagement letter or other suitable written agreement. AU-C 210 requires the letter to include:\n\n- the objective and scope of the audit;\n- the auditor's responsibilities;\n- management's responsibilities;\n- the inherent limitations of an audit and of internal control;\n- the applicable financial reporting framework; and\n- the expected form and content of the report, with a statement that circumstances may arise in which the report differs from what is expected.\n\nApplied to Ursa: the CFO wants a promise of an unmodified opinion because of a loan covenant. The firm cannot make that promise, since the opinion depends on the audit's results. Instead the letter describes the report the firm expects to issue and states that the report may differ. Fees, fieldwork dates, and other commercial terms may appear in the letter too, but they are optional.\n\nSee [The Engagement Letter](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#the-engagement-letter).",
+      "followups": [
+        "Why must the letter mention inherent limitations?",
+        "Is an oral agreement on the terms ever enough?",
+        "What optional terms do engagement letters commonly include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01308.mcq-explain-choices": 1,
+    "MCQ-AUD-01308.mcq-concept": 1
+  }
+}

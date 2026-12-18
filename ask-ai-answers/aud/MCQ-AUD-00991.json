@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00991",
+  "hash": "815619f285a8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00991.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a statement that the firm does not express an opinion on the schedule. Under AU-C 725, an adverse opinion on the financial statements precludes an opinion on the supplementary information. Because the firm does not withdraw, the report states that, because of the significance of the matter, it is inappropriate to express, and the auditor does not express, an opinion on the schedule.\n\n**An unmodified opinion on the schedule in relation to the statements as a whole.** An \"in relation to\" opinion depends on the opinion on the financial statements. Once that opinion is adverse, there is no sound base for any opinion on the schedule.\n\n**A qualified opinion on the schedule that refers to the adverse opinion.** A qualified \"in relation to\" opinion fits when the opinion on the statements is qualified and the qualified matter affects the schedule. An adverse opinion precludes any opinion on the schedule.\n\n**An adverse opinion on the schedule, matching the opinion on the statements.** That is the PCAOB approach under AS 2701 for issuers and brokers and dealers, which calls for an adverse opinion or a disclaimer on the supplemental information. Panda is a nonissuer, and AU-C 725 precludes an opinion on the schedule.\n\n**A statement that the firm does not express an opinion on the schedule.** This is the answer. The failure to consolidate a controlled subsidiary is material and pervasive, the statements receive an adverse opinion, and the \"in relation to\" opinion can be no better than the opinion it rests on. Where law or regulation permits, the firm could have withdrawn from the engagement to report on the schedule; since it does not, the report states that it does not express an opinion on it.",
+      "followups": [
+        "When could the firm withdraw from reporting on the schedule?",
+        "What if the opinion on the statements were only qualified?",
+        "How would an issuer's auditor report on this schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00991.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a modified opinion on the financial statements carries into an \"in relation to\" opinion. The idea: the opinion on supplementary information uses the audit of the statements as its base, so it can be no better than the opinion on them.\n\nUnder AU-C 725:\n\n| Opinion on the financial statements | Effect on the opinion on the supplementary information |\n|---|---|\n| Qualified, and the qualified matter affects the information | The \"in relation to\" opinion says so |\n| Adverse or a disclaimer | No opinion may be given. The auditor may withdraw from the engagement to report on the information, where law or regulation permits; otherwise the report states that, because of the significance of the matter, it is inappropriate to express, and the auditor does not express, an opinion on it |\n\nPCAOB standards differ here: AS 2701 calls for an adverse opinion or a disclaimer on the supplemental information when the opinion on the statements is adverse or a disclaimer.\n\nPanda Industries is a nonissuer. Its consolidated statements receive an adverse opinion because a controlled subsidiary was not consolidated, with material and pervasive effects, and the firm does not withdraw. So the report states that it is inappropriate to express, and the firm does not express, an opinion on the consolidating schedule. See [Reporting](/aud/completing-the-audit-and-reporting/supplementary-information#reporting).",
+      "followups": [
+        "What exactly does the report say instead of an opinion?",
+        "Does a disclaimer on the statements work the same way?",
+        "What if the schedule itself were materially misstated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00991.mcq-explain-choices": 1,
+    "MCQ-AUD-00991.mcq-concept": 1,
+    "MCQ-AUD-00991.mcq-remember": 1
+  }
+}

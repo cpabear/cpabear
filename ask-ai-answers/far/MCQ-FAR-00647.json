@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00647",
+  "hash": "40b1accedc0e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00647.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $318,000. The noncontrolling interest's balance starts at $300,000, grows by its 20% share of Polar's adjusted net income, and shrinks by the dividends paid to the noncontrolling shareholders: $300,000 + $26,000 - $8,000 = $318,000.\n\n**$286,000.** This subtracts all $40,000 of Polar's dividends: $300,000 + $26,000 - $40,000. Only the 20% paid to the noncontrolling shareholders, 20% × $40,000 = $8,000, reduces their balance. The other $32,000 went to Bear and is eliminated within the group.\n\n**$318,000.** This is the answer. Polar's adjusted net income is $150,000 - $20,000 = $130,000, so the noncontrolling interest's share is 20% × $130,000 = $26,000. Its dividends are $8,000.\n\n**$322,000.** This gives the noncontrolling interest 20% of Polar's reported net income: $300,000 + 20% × $150,000 - $8,000 = $300,000 + $30,000 - $8,000. Its share is based on income after the $20,000 of depreciation on the acquisition-date fair value adjustments, which is an expense of the group.\n\n**$326,000.** This adds the noncontrolling interest's $26,000 share of income but does not subtract the $8,000 of dividends paid to the noncontrolling shareholders: $300,000 + $26,000.\n\nBear's $500,000 of net income is there to distract. It belongs entirely to Bear and does not affect the noncontrolling interest.",
+      "followups": [
+        "What if Bear had sold goods to Polar at a profit?",
+        "Where is the noncontrolling interest reported on the balance sheet?",
+        "What if Polar had reported a net loss instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00647.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The noncontrolling interest is the part of Polar's equity that Bear does not own, so its balance moves the way any owner's equity moves: up with its share of income, down with what it takes out as dividends.\n\nThe rule: the noncontrolling interest's balance at year-end is\n\n- its opening balance,\n- plus its share of the subsidiary's net income, adjusted for depreciation or amortization of the acquisition-date fair value adjustments and for unrealized upstream profit,\n- less the dividends paid to the noncontrolling shareholders.\n\n| Item | Amount |\n|---|---:|\n| Noncontrolling interest, January 1, Year 2 | $300,000 |\n| Add: 20% × ($150,000 - $20,000) | 26,000 |\n| Less: dividends to noncontrolling shareholders, 20% × $40,000 | (8,000) |\n| Noncontrolling interest, December 31, Year 2 | $318,000 |\n\nThe dividends Polar paid to Bear stay inside the group and are eliminated, so they do not touch this balance. Losses are attributed the same way as income, even if they drive the balance below zero. The noncontrolling interest is reported within equity, separately from Bear's equity, not as a liability. See [Noncontrolling Interest in Net Income](/far/special-topics-and-transactions/consolidated-financial-statements#noncontrolling-interest-in-net-income).",
+      "followups": [
+        "Why don't dividends reduce the noncontrolling interest's share of income?",
+        "How is the $32,000 paid to Bear eliminated?",
+        "What would unrealized upstream profit do to this balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00647.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Adjust Polar's net income.** $150,000 - $20,000 of depreciation on the fair value adjustments = $130,000. There are no intercompany sales to adjust for.\n2. **Take the noncontrolling interest's share.** 20% × $130,000 = $26,000.\n3. **Find the dividends paid to the noncontrolling shareholders.** 20% × $40,000 = $8,000.\n4. **Roll the balance forward.** $300,000 + $26,000 - $8,000 = $318,000.\n\nThe noncontrolling interest at December 31, Year 2, is $318,000.\n\nOn the exam, treat this like a retained earnings rollforward for the outside owners: opening balance, plus their share of adjusted income, less their share of dividends. Leave out the parent's own income and the dividends the parent received.",
+      "followups": [
+        "What if Polar had paid no dividends in Year 2?",
+        "How does Bear buying more Polar shares change the balance?",
+        "Does the noncontrolling interest share Bear's other comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00647.mcq-explain-choices": 1,
+    "MCQ-FAR-00647.mcq-concept": 1,
+    "MCQ-FAR-00647.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00437",
+  "hash": "071a7840e7dc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00437.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $26,400. Before measuring the loss, Bear brings the bonds up to date: it records interest and amortizes the discount for January through March, so the carrying amount is current on April 1.\n\nThree months of interest expense: $380,000 × 4% × 3/6 = $7,600. Of that, $400,000 × 6% × 3/12 = $6,000 is accrued interest, and $7,600 - $6,000 = $1,600 amortizes the discount, raising the carrying amount to $381,600. The reacquisition price is $400,000 × 102% = $408,000.\n\n**$8,000.** This compares the call price with face value: $408,000 - $400,000. The loss is measured against the carrying amount, which is still below face by the unamortized discount.\n\n**$26,400.** This is the answer: $408,000 - $381,600 = $26,400.\n\n**$28,000.** This uses the carrying amount at December 31, Year 2: $408,000 - $380,000. It skips the three months of amortization that raise the carrying amount by $1,600 before the call.\n\n**$32,400.** This adds the $6,000 of accrued interest to the call price: $414,000 - $381,600. The payment for accrued interest settles interest payable. It is not part of the reacquisition price, so it does not enter the loss.\n\nBear pays $414,000 in all on April 1: $408,000 for the bonds and $6,000 for the interest.",
+      "followups": [
+        "What entry brings the bonds up to date on April 1?",
+        "What if Bear had called only half the bonds?",
+        "Why isn't the accrued interest part of the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00437.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a retirement between interest dates. The carrying amount of a discount bond rises every day as the discount is amortized, but the books are updated only on interest dates. When bonds are called between those dates, the issuer first brings them up to date, so the gain or loss is measured against the carrying amount on the day they are retired.\n\nThe rule, in order:\n\n1. **Update the carrying amount.** Record interest expense from the last interest date to the retirement date at the effective rate, and amortize the discount, premium, and issue costs for that time.\n2. **Settle accrued interest separately.** Holders are paid the interest accrued since the last interest date. That settles interest payable and is not part of the reacquisition price.\n3. **Measure the gain or loss.** Net carrying amount less reacquisition price.\n\nFor Bear, three months of interest expense is $380,000 × 4% × 3/6 = $7,600: $6,000 of accrued interest at the stated rate and $1,600 of discount amortization.\n\n```journal\nApr 1, Year 3\nDr. Interest expense[x] 7,600\nCr. Discount on bonds payable[cl] 1,600\nCr. Interest payable[l] 6,000\n```\n\nThe carrying amount on April 1 is $380,000 + $1,600 = $381,600. The call price is $408,000, so the loss is $408,000 - $381,600 = $26,400. That is why the answer is $26,400. See [Retirements Between Interest Dates and Partial Retirements](/far/liabilities/long-term-liabilities-and-bonds#retirements-between-interest-dates-and-partial-retirements).",
+      "followups": [
+        "What entry retires the bonds on April 1?",
+        "How would a premium bond change the update step?",
+        "Where is the loss reported in the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00437.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute interest expense for January through March.** $380,000 × 4% × 3/6 = $7,600, the effective rate on the carrying amount for half a period.\n2. **Compute the accrued interest.** $400,000 × 6% × 3/12 = $6,000, the stated rate on face.\n3. **Find the amortization.** $7,600 - $6,000 = $1,600.\n4. **Update the carrying amount.** $380,000 + $1,600 = $381,600.\n5. **Find the reacquisition price.** $400,000 × 102% = $408,000. Leave out the $6,000 of accrued interest.\n6. **Compute the loss.** $408,000 - $381,600 = $26,400.\n\nBear reports a $26,400 loss on extinguishment of debt.\n\nOn the exam, when bonds are retired between interest dates, update the carrying amount first, and keep the accrued interest out of the price.",
+      "followups": [
+        "What if Bear called the bonds right after June 30?",
+        "Why does amortizing the discount reduce the loss?",
+        "How much cash does Bear pay in total on April 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00437.mcq-explain-choices": 1,
+    "MCQ-FAR-00437.mcq-concept": 1,
+    "MCQ-FAR-00437.mcq-steps": 1
+  }
+}

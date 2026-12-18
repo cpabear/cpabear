@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00878",
+  "hash": "d614618607b6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00878.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a data warehouse. Grizzly wants one repository of integrated data from several systems, cleaned before loading, for consistent enterprise-wide reporting on ten years of history, which is what a warehouse is built for.\n\n**A data lake.** A lake holds raw data in its native format and applies structure only when someone reads it. That suits exploration and machine learning, but Grizzly wants its data cleaned and made consistent before loading, so that every department reports the same figures.\n\n**A data mart for each department.** A data mart is a subset of a warehouse focused on one function, such as finance, sales, or HR. Separate marts would not give Grizzly one integrated repository, and marts loaded on their own from the source systems could each report different figures. Marts are usually loaded from the warehouse.\n\n**An operational database.** An operational database runs the business, recording many small transactions on mostly current data from one system. It is not built to integrate ten years of data from three systems or to serve large reporting queries.\n\n**A data warehouse.** This is the answer. A warehouse is a central repository of structured, integrated data from many sources, with structure applied before loading, organized for querying and reporting on historical data across the enterprise.\n\nThe web chat transcripts do not change the answer. If Grizzly later wanted to explore them, they could go into a data lake beside the warehouse.",
+      "followups": [
+        "When would Grizzly add data marts to the warehouse?",
+        "Why is a data lake less controlled than a warehouse?",
+        "How does a warehouse differ from an operational database?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00878.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three storage types and what each is for. The key contrast is when structure is imposed on the data.\n\n- A **data warehouse** is a central repository of structured, integrated data from many sources, organized for querying and reporting. Structure is applied before the data is loaded, so the data is cleaned, consistent, and ready for reliable reporting on historical data.\n- A **data lake** holds raw data in its native format, whether structured, semi-structured, or unstructured, until it is needed. Structure is applied only when someone reads the data, which is flexible but less controlled.\n- A **data mart** is a subset of a warehouse focused on one function or department, which makes that department's reporting faster and simpler.\n\nApplied to Grizzly: the company wants ten years of data from its ERP, CRM, and payroll systems combined in one place, cleaned and made consistent before loading, so that finance, sales, and HR all report the same revenue, headcount, and margin. That is enterprise-wide, integrated, historical reporting on structured data, the warehouse's job. A lake would leave the cleaning to each reader, which defeats the goal of one set of figures. Marts could later be drawn from the warehouse to speed up each department's reports, and because they would all come from the same warehouse, their figures would agree.\n\nSee [Data Storage Types](/isc/data-management#data-storage-types).",
+      "followups": [
+        "What is the risk of reporting directly from a data lake?",
+        "How is data usually loaded into a data warehouse?",
+        "Why does a data mart make reporting faster?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00878.mcq-explain-choices": 1,
+    "MCQ-ISC-00878.mcq-concept": 1
+  }
+}

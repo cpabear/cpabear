@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00502",
+  "hash": "c42daa7d7c84",
+  "answers": [
+    {
+      "id": "MCQ-REG-00502.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $58,400. Without an election to close the books, an S corporation's items are allocated per share, per day: $365,000 × 40% × 146/365 = $58,400.\n\n**$30,000.** This reports the cash distribution as income. Distributions are not income to a shareholder. Lee is taxed on his share of Kodiak's income whether or not any of it is distributed, and the $30,000 reduces his stock basis instead.\n\n**$40,000.** This is 40% × $100,000, Lee's share of the income actually earned from January 1 through May 26. That is the result of closing the books, which requires the agreement of the corporation and every affected shareholder, here both Lee and Mia. They did not elect it, so the year's income is spread evenly over every day, however it was actually earned.\n\n**$58,400.** This is the answer. Kodiak's income works out to $365,000 / 365 = $1,000 a day. Lee held 40% of the stock for 146 days, counting the day of the sale: $1,000 × 40% × 146 = $58,400.\n\n**$146,000.** This is 40% of the full year's income, $365,000 × 40%. Lee reports only the part allocated to the days he owned the shares. Mia reports the rest, $146,000 - $58,400 = $87,600, for the 219 days after the sale.\n\nThe $100,000 earned before the sale would matter only if the books had been closed, so without the election it is a distractor.",
+      "followups": [
+        "Who must agree to close the books?",
+        "How does the $30,000 distribution affect Lee's basis?",
+        "Does the per-day rule apply to separately stated items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00502.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an S corporation divides a year's income when a shareholder sells mid-year. A shareholder is taxed on his share of the corporation's income whether or not any cash comes out, so the question is what that share is.\n\nFor an S corporation, the share is strictly pro rata: by shares owned and days held. When a shareholder sells his entire interest, the corporation spreads the year's items evenly over every day of the year, and the seller counts the day of the sale. The only alternative is to close the books on the sale date and allocate the items actually earned before and after it, which takes the agreement of the corporation and every affected shareholder, the seller and the buyers.\n\n| Method | Lee's share | Amount |\n|---|---|---:|\n| Per share, per day (the default) | $365,000 × 40% × 146/365 | $58,400 |\n| Closing the books (by agreement) | $100,000 earned through May 26 × 40% | $40,000 |\n\nKodiak and its shareholders did not elect to close the books, so the default applies, and Lee reports $58,400 even though less was actually earned while he owned the stock. The $30,000 distribution is not income; it reduces his stock basis.\n\nA partner's share works differently: it follows the partnership agreement rather than a fixed per-share, per-day rule. See [Why Items Are Separately Stated](/reg/taxation-of-individuals/pass-through-entity-reporting#why-items-are-separately-stated).",
+      "followups": [
+        "How much of Kodiak's income does Mia report?",
+        "Why would Lee prefer closing the books here?",
+        "How is a partner's share of income set?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00502.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for an election.** The corporation and its shareholders did not elect to close the books, so items are allocated per share, per day.\n2. **Find the income per day.** $365,000 / 365 days = $1,000 a day.\n3. **Find Lee's share per day.** He owned 40%: $1,000 × 40% = $400 a day.\n4. **Count Lee's days.** January 1 through May 26, counting the day of the sale: 31 + 28 + 31 + 30 + 26 = 146 days, as the question says.\n5. **Multiply.** $400 × 146 = $58,400.\n6. **Set aside the distractors.** The $100,000 earned before the sale is used only when the books are closed, and the $30,000 distribution reduces Lee's basis rather than adding income.\n\nThe answer is $58,400.\n\nOn the exam, when an S corporation shareholder sells mid-year, use the per-day allocation unless the question says the books were closed. A figure for income \"actually earned\" before the sale is usually there to tempt you.",
+      "followups": [
+        "What if Lee had sold on March 31 instead?",
+        "What would Lee report if the books were closed?",
+        "What if Kodiak had a loss for the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00502.mcq-explain-choices": 1,
+    "MCQ-REG-00502.mcq-concept": 1,
+    "MCQ-REG-00502.mcq-steps": 1
+  }
+}

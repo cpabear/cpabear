@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00968",
+  "hash": "3ead43a2bc07",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00968.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $732,000. Only Grizzly's profit on goods still in Sun Bear Sporting's ending inventory is deferred, and with a markup on cost, that profit is the markup divided by cost plus markup: 25/125 of the price.\n\n**$660,000.** This subtracts the whole $90,000 that Sun Bear Sporting paid for the goods still on hand. Most of that price is Grizzly's own cost, which it recovered and never reported as income. Only the profit inside the price is deferred.\n\n**$727,500.** This takes 25% of the $90,000 price, $22,500. The 25% markup is on Grizzly's cost, not on the selling price. Applied to a price, the profit share is 25% ÷ 125% = 20%, so the deferred profit is $18,000.\n\n**$732,000.** This is the answer. The goods still held cost Grizzly $90,000 ÷ 1.25 = $72,000, so they carry $18,000 of profit. CTI is $750,000 - $18,000 = $732,000.\n\n**$750,000.** This makes no adjustment. The members' separate figures include all of Grizzly's profit, but the profit on goods still inside the group is deferred until Sun Bear Sporting sells them to customers.\n\nSun Bear Sporting's $600,000 of sales to customers does not enter the computation. Its own gross profit is already in the $750,000, and Grizzly's profit on the goods it resold stays in 2026 income because those goods have left the group.",
+      "followups": [
+        "What happens to the $18,000 in 2027?",
+        "What if the markup were 25% of the selling price?",
+        "How would an intercompany loss on inventory be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00968.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the deferral of intercompany profit on inventory.\n\n**The idea.** When one member sells goods to another, the group has not earned anything until the goods reach an outside customer. Profit on goods the buying member has resold is earned; profit on goods still in its warehouse is not yet.\n\n**The rule.** The selling member's profit is deferred until the buying member sells the goods outside the group. Each year, the group defers the profit on goods still in the buyer's ending inventory and takes into account the profit deferred earlier on goods sold to customers during the year.\n\n**Applied here.** Sun Bear Sporting started 2026 with none of Grizzly's goods, so nothing deferred earlier comes back. At year end it holds $90,000 of them, at the price it paid. That price is Grizzly's cost plus 25%, so the cost was $90,000 ÷ 1.25 = $72,000 and the profit $18,000. The members' separate incomes include that profit, so CTI is $750,000 - $18,000 = $732,000. When Sun Bear Sporting sells the goods, Grizzly takes the $18,000 into account.\n\nThe trap is the base of the markup. A markup on cost of 25% is 20% of the selling price; apply the percentage to the right base before you subtract.\n\nSee [Inventory](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#inventory).",
+      "followups": [
+        "Why isn't the profit on resold goods deferred?",
+        "How does this deferral affect Grizzly's basis in its subsidiary?",
+        "What if Sun Bear Sporting left the group with the goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00968.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the goods still in the group.** Sun Bear Sporting's ending inventory holds $90,000 of Grizzly's goods, at transfer price.\n2. **Convert the markup to the price base.** Price = cost × 1.25, so cost = $90,000 ÷ 1.25 = $72,000.\n3. **Compute the deferred profit.** $90,000 - $72,000 = $18,000.\n4. **Check for profit coming back.** Sun Bear Sporting held none of Grizzly's goods at the start of 2026, so nothing deferred earlier is taken into account.\n5. **Adjust the members' total.** $750,000 - $18,000 = $732,000.\n\nCTI is $732,000. On the exam, ask whether a markup is on cost or on price before you multiply.",
+      "followups": [
+        "What would CTI be if the markup were on price?",
+        "When does Grizzly report the $18,000?",
+        "What if Sun Bear Sporting had beginning inventory from Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00968.mcq-explain-choices": 1,
+    "MCQ-TCP-00968.mcq-concept": 1,
+    "MCQ-TCP-00968.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00479",
+  "hash": "ce92b146ffb8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00479.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,100,000. The stock dividend adds the par value of its new shares to Common Stock, and the split changes the number of shares and the par per share without changing the total.\n\n**$1,000,000.** This treats the stock dividend like the split, with no transfer to Common Stock. A stock dividend issues new shares, and their par value is credited to Common Stock: 10,000 × $10 = $100,000.\n\n**$1,100,000.** This is the answer. The 10% dividend adds 100,000 × 10% = 10,000 shares, and their par, 10,000 × $10 = $100,000, raises Common Stock to $1,100,000. The split then turns 110,000 shares of $10 par into 220,000 shares of $5 par: 220,000 × $5 = $1,100,000, the same total.\n\n**$1,500,000.** This credits Common Stock with the full fair value of the dividend shares, 10,000 × $50 = $500,000. The 10% dividend is small, so retained earnings is debited for that $500,000, but only the $100,000 of par goes to Common Stock. The other $400,000 goes to APIC.\n\n**$2,200,000.** This doubles the balance for the split: $1,100,000 × 2. A split doubles the shares but halves the par value, so total par is unchanged and only a memo entry is made.\n\nThe stock dividend's entry, once the shares are distributed:\n\n```journal\nMar 1, Year 2\nDr. Retained Earnings[e] 500,000\nCr. Common Stock[e] 100,000\nCr. APIC (Common)[e] 400,000\n```",
+      "followups": [
+        "What if the split had come before the stock dividend?",
+        "How would a 30% stock dividend change the balance?",
+        "What does the split do to the market price per share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00479.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how stock dividends and stock splits affect the Common Stock account, which always carries the par value of the shares issued.\n\n**Stock dividend.** New shares are issued, so their par goes into Common Stock. Retained earnings is debited for the fair value of the new shares if the dividend is small (less than 20% to 25% of the shares outstanding) or for their par if it is large, and for a small dividend the excess over par goes to APIC.\n\n**Stock split.** The number of shares goes up and the par per share goes down in proportion, so total par does not change. Only a memo entry is made.\n\nThe book's comparison:\n\n| Transaction | Retained earnings | Shares | Par per share | Common Stock balance |\n|---|---|---|---|---|\n| Small stock dividend | Decrease, at fair value | Increase | No change | Up by par of new shares |\n| Large stock dividend | Decrease, at par | Increase | No change | Up by par of new shares |\n| Stock split | No change | Increase | Decrease | No change |\n\nFor Grizzly, the 10% dividend adds 10,000 shares × $10 par = $100,000 to Common Stock, bringing it to $1,100,000; the $500,000 fair value comes out of retained earnings, with $400,000 to APIC. The 2-for-1 split then gives 220,000 shares of $5 par, still $1,100,000. See [Stock Splits](/far/equity/stockholders-equity#stock-splits).",
+      "followups": [
+        "What if the split had kept the $10 par?",
+        "Does either transaction change total stockholders' equity?",
+        "How do these new shares affect EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00479.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Size the stock dividend.** 10% is less than 20% to 25%, so it is small, but the size only affects the debit to retained earnings. Common Stock always receives par.\n2. **Count the new shares.** 100,000 × 10% = 10,000.\n3. **Add their par to Common Stock.** 10,000 × $10 = $100,000. $1,000,000 + $100,000 = $1,100,000.\n4. **Apply the split.** 110,000 shares × 2 = 220,000 shares, and par falls from $10 to $5.\n5. **Check the total.** 220,000 × $5 = $1,100,000. The split needs only a memo entry.\n\nGrizzly reports common stock of $1,100,000.\n\nOn the exam, a split that changes par never changes the Common Stock balance. Multiply the new share count by the new par as a check.",
+      "followups": [
+        "How much is debited to retained earnings in Year 2?",
+        "What is APIC's increase from these transactions?",
+        "How many shares would a later 10% dividend add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00479.mcq-explain-choices": 1,
+    "MCQ-FAR-00479.mcq-concept": 1,
+    "MCQ-FAR-00479.mcq-steps": 1
+  }
+}

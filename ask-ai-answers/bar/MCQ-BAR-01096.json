@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01096",
+  "hash": "62deeea0ef01",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01096.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000; $150,000. The board's ordinance still governs the road money, including the part encumbered by open purchase orders, and the finance director's earmark for police vehicles is assigned.\n\n**$0; $550,000.** This treats the finance director's memo as moving the $400,000 from committed to assigned: $400,000 + $150,000 = $550,000 assigned. Only the highest level of decision-making authority, through the same type of formal action that created a commitment, can modify or remove it. The board took no action, and the finance director's authority to assign fund balance does not include changing a commitment.\n\n**$360,000; $150,000.** This treats the $40,000 of open purchase orders as reducing fund balance: $400,000 - $40,000 = $360,000. An encumbrance is neither an expenditure nor a liability, so the $40,000 is still part of fund balance until the materials arrive.\n\n**$360,000; $190,000.** This moves the open purchase orders to assigned: $400,000 - $40,000 = $360,000 committed and $150,000 + $40,000 = $190,000 assigned. GASB 54 has no separate encumbrance classification, and encumbered amounts stay within the classification that already applies to the resources that will pay them. Here that is committed.\n\n**$400,000; $150,000.** This is the answer. The full $400,000 remains committed, encumbered part and all, and the $150,000 earmark is assigned.",
+      "followups": [
+        "What would the board need to do to redirect the money?",
+        "When are encumbrances reported as assigned instead?",
+        "Can the board delegate the power to change commitments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01096.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two rules: who can change a commitment, and where encumbered amounts are reported.\n\n**Changing a commitment.** Committed fund balance is constrained by formal action of the highest level of decision-making authority, and only the same body, through the same type of action, can remove or change it. Authority to assign fund balance is a lesser power. An official can express intent for unconstrained money, but cannot undo the board's ordinance. So the finance director's memo has no effect, and the $400,000 is still committed to road resurfacing.\n\n**Encumbrances.** An open purchase order is a commitment to spend later, not an expenditure or a liability, so it does not reduce fund balance. GASB 54 does not allow a separate \"encumbrances\" classification. Encumbered amounts are reported within whichever classification already applies to the resources that will pay them. For ordinary general fund money that is usually assigned, but these orders will be paid from committed resources, so they stay committed.\n\n| Item | Classification | Amount |\n|---|---|--:|\n| Road money, including $40,000 encumbered | Committed | $400,000 |\n| Police vehicle earmark | Assigned | 150,000 |\n\nThe answer is $400,000; $150,000, committed first and assigned second, as the question asks. See [Committed](/bar/governmental-transactions-and-items/fund-balances-and-components#committed).",
+      "followups": [
+        "How are encumbrances of restricted grant money classified?",
+        "What entry would the board's rescission require?",
+        "Why isn't an encumbrance a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01096.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the memo.** The road money was committed by board ordinance in Year 1. A memo from the finance director is not formal action of the board, so the commitment stands: committed $400,000.\n2. **Test the open purchase orders.** The $40,000 is an encumbrance, not an expenditure or a liability, so it stays in fund balance. It is reported in the classification of the resources that will pay it, committed. Committed stays $400,000.\n3. **Classify the earmark.** The finance director has authority from the board to assign fund balance: assigned $150,000.\n4. **Answer in the order asked.** Committed, then assigned: $400,000; $150,000.\n\nOn the exam, when an official tries to redirect committed money, ask whether the body that made the commitment acted again. If it did not, nothing changed.",
+      "followups": [
+        "What if the board had adopted an ordinance redirecting the money?",
+        "What if the earmark came from an unauthorized official?",
+        "How do the open orders affect unassigned fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01096.mcq-explain-choices": 1,
+    "MCQ-BAR-01096.mcq-concept": 1,
+    "MCQ-BAR-01096.mcq-steps": 1
+  }
+}

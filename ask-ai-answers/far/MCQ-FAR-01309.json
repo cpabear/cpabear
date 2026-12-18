@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01309",
+  "hash": "582d146f88b3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01309.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is restated as if Kodiak had always been included in the statements. A change in reporting entity produces statements of what is, in effect, a different entity, so it is applied retrospectively to every period presented.\n\n**As previously issued, with Kodiak consolidated from Year 3 on.** This treats the change like a business combination, where an acquiree's results enter the consolidated statements only from the acquisition date. Grizzly owned Kodiak throughout. What changed is the entity being reported on, not Grizzly's ownership, so the prior periods are restated.\n\n**As previously issued, with the cumulative effect in Year 3 income.** A change in reporting entity does not put a cumulative effect in current income. The prior periods presented are restated instead.\n\n**Restated as if Kodiak had always been included.** Year 2 is presented on the same consolidated basis as Year 3, so the two years are comparable. Grizzly also discloses the nature of and reason for the change and its effect on income from continuing operations, net income, other comprehensive income, and per-share amounts for each period presented.\n\n**As previously issued, with Kodiak's Year 2 results in a note.** A note does not replace restatement. The Year 2 statements themselves must reflect the new reporting entity.\n\nKodiak's $90,000 of Year 2 net income will be part of the restated consolidated statements, but it does not change how Grizzly reports the change.",
+      "followups": [
+        "Is changing the subsidiaries consolidated also a change in reporting entity?",
+        "Why isn't adopting the equity method a change in reporting entity?",
+        "How would acquiring Kodiak in Year 3 differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01309.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the change in reporting entity, one of the four types of accounting change.\n\nThe idea: if the statements now cover a different set of companies than before, comparing this year with last year means little unless last year is redrawn to cover the same set. So the earlier years are restated.\n\nThe rule: a change in reporting entity occurs when the entity being reported on differs from the one reported in prior periods, such as presenting consolidated statements in place of individual company statements, or changing which subsidiaries are in the consolidated group. All prior-period statements presented are restated as if the new structure had always existed. Two look-alikes are not changes in reporting entity: a business combination, whose acquiree enters only from the acquisition date, and a move to the equity method because ownership increased, which is applied prospectively.\n\nApplied to Grizzly: it owned Kodiak all along and simply began presenting consolidated statements. That is a change in reporting entity, so Year 2 is restated to consolidate Kodiak. Grizzly discloses the nature of and reason for the change and its effects on income from continuing operations, net income, other comprehensive income, and per-share amounts for each period presented.\n\nSee [Changes in Reporting Entity](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-reporting-entity).",
+      "followups": [
+        "What if Grizzly had acquired Kodiak during Year 3?",
+        "How do these disclosures differ from a change in principle?",
+        "Is adopting the equity method ever applied retrospectively?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01309.mcq-explain-choices": 1,
+    "MCQ-FAR-01309.mcq-concept": 1,
+    "MCQ-FAR-01309.mcq-remember": 1
+  }
+}

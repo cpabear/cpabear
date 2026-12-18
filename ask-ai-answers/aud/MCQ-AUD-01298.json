@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01298",
+  "hash": "54e7764af6ba",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01298.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion, since the possible effects are not pervasive. When the auditor cannot obtain sufficient appropriate evidence, the response depends on how much the shortfall matters: material but confined calls for a qualification, and material and pervasive calls for a disclaimer or withdrawal.\n\n**A qualified opinion.** This is the answer. Inventory is 12% of total assets, and the auditor has judged the possible effects material but confined to inventory, with sufficient evidence on every other account. A qualified opinion is enough to inform users of a gap of that size.\n\n**An adverse opinion.** An adverse opinion responds to misstatements the auditor has found that are material and pervasive. Panda's problem is not a known misstatement; it is missing evidence. Confusing \"I could not find out\" with \"I found it is wrong\" leads to this choice.\n\n**A disclaimer of opinion.** Failing to achieve an objective does not automatically mean a disclaimer. GAAS require the auditor to disclaim, or withdraw where possible, only when a qualified opinion would not be enough to inform users, as when the missing evidence reaches most of the accounts. Panda's gap is confined to one account.\n\n**An unmodified opinion with the failure documented.** The failure to achieve an objective is documented as a significant finding or issue, so half of this choice is true. But documentation does not replace a modified opinion when the auditor lacks evidence about a material amount.\n\n| Lack of evidence | Response |\n|---|---|\n| Material, confined to one area | Qualified opinion |\n| Material, and a qualification would not be enough | Disclaim, or withdraw where possible |\n\nPanda's 6% rise in net income does not affect the answer.",
+      "followups": [
+        "What if the fire destroyed the records for most accounts?",
+        "How does the auditor document an unmet objective?",
+        "When may an auditor withdraw instead of disclaiming?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01298.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when the auditor cannot achieve an objective of a relevant AU-C section.\n\nThe idea: each AU-C section states an objective, and the auditor uses those objectives as a check. Sometimes an objective cannot be met, for example because the records the auditor needs no longer exist. The auditor then has to decide how much that shortfall matters to the audit as a whole.\n\nThe rule: the auditor evaluates whether the shortfall prevents it from achieving its overall objectives: obtaining reasonable assurance about the financial statements as a whole and reporting on them as GAAS require. If it does, the auditor modifies the opinion or withdraws, where withdrawal is possible under applicable law or regulation. How far the modification goes depends on how much the shortfall matters. When reasonable assurance cannot be obtained and a qualified opinion would not be enough to inform users, GAAS require a disclaimer of opinion or withdrawal. Either way, the failure is a significant finding or issue that the auditor documents.\n\nApplied here: the fire leaves the auditor unable to obtain evidence about Panda's inventory, 12% of total assets, by any other means. The possible effects are material, so an unmodified opinion will not do, but they are confined to inventory, so a qualified opinion informs users adequately. This mirrors the chapter's flood example, where missing receivable records led to a qualified opinion and records lost for most of the accounts would have led to a disclaimer or withdrawal.\n\nSee [When an Objective Cannot Be Achieved](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#when-an-objective-cannot-be-achieved).",
+      "followups": [
+        "Why is an adverse opinion wrong for missing evidence?",
+        "Is an unmet objective documented even with an unmodified opinion?",
+        "What are the auditor's overall objectives in an audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01298.mcq-explain-choices": 1,
+    "MCQ-AUD-01298.mcq-concept": 1
+  }
+}

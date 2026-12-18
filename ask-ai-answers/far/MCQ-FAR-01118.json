@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01118",
+  "hash": "5b68a4bd6625",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01118.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,600. Average cost inventory is carried at the lower of cost and NRV, and NRV deducts every reasonably predictable cost of completion, disposal, and transportation from the selling price.\n\n**$0.** This leaves out the $15,000 of costs to finish the furniture, so NRV looks like $90,000 - $2,000 - $3,600 = $84,400, above the $72,000 cost. For work in process, the costs to complete come out of the selling price too.\n\n**$600.** This leaves out the $2,000 of freight to buyers, so NRV is $90,000 - $15,000 - $3,600 = $71,400, and the loss is $72,000 - $71,400 = $600. NRV deducts the costs of transportation along with those of completion and disposal.\n\n**$2,600.** This is the answer. NRV is $90,000 - $15,000 - $2,000 - $3,600 (4% of $90,000) = $69,400, and $72,000 - $69,400 = $2,600.\n\n**$8,600.** This also subtracts the $6,000 normal profit margin, writing the furniture down to $63,400. NRV less a normal profit is the floor in the lower of cost or market rule, which applies only to LIFO and the retail inventory method. Lower of cost and NRV has no floor.\n\n| Item | Amount |\n|---|---:|\n| Estimated selling price | $90,000 |\n| Costs to finish | (15,000) |\n| Freight to buyers | (2,000) |\n| Commissions, 4% | (3,600) |\n| NRV | $69,400 |\n| Cost | 72,000 |\n| Write-down | $2,600 |",
+      "followups": [
+        "Can Grizzly reverse the write-down if prices recover?",
+        "What if Grizzly used LIFO for this furniture?",
+        "What is the furniture's cost basis after the write-down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01118.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the lower of cost and net realizable value, the measurement rule for inventory under FIFO, average cost, and every other method except LIFO and the retail inventory method.\n\nThe idea: inventory should not be carried above what the company can recover by selling it. Net realizable value measures that amount: the estimated selling price in the ordinary course of business, less the reasonably predictable costs of completion, disposal, and transportation. When NRV falls below cost, the inventory is written down to NRV, and the loss is recognized in the period. The written-down amount becomes the new cost basis.\n\nThe rule reaches work in process too, so the costs to finish the goods come out along with the costs to sell them. For Grizzly's furniture, the $90,000 selling price, less $15,000 to finish, $2,000 of freight, and $3,600 of commissions (4% of $90,000), gives NRV of $69,400. That is below the $72,000 cost, so the furniture is written down by $2,600:\n\n```journal\nDr. Loss on inventory write-down[lo] 2,600\n    Cr. Inventory[a] 2,600\n```\n\nThe normal profit margin does not enter this test. It matters only for the floor under lower of cost or market.\n\nSee [Lower of Cost and Net Realizable Value](/far/assets/inventory#lower-of-cost-and-net-realizable-value).",
+      "followups": [
+        "How does the lower of cost or market test differ?",
+        "Can a write-down be reversed in interim reports?",
+        "What if NRV had been above $72,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01118.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule.** Grizzly uses average cost, so the test is lower of cost and NRV.\n2. **Compute the commissions.** $90,000 × 4% = $3,600.\n3. **Compute NRV.** $90,000 - $15,000 - $2,000 - $3,600 = $69,400.\n4. **Compare with cost.** The $72,000 cost exceeds the $69,400 NRV.\n5. **Compute the loss.** $72,000 - $69,400 = $2,600.\n6. **Ignore the normal profit margin.** It belongs to the floor under lower of cost or market, not to this test.\n\nThe loss is $2,600. On the exam, list every cost still to be spent on the goods, completion and selling alike, before comparing NRV with cost.",
+      "followups": [
+        "What journal entry records the write-down?",
+        "What if the commission were a flat $5,000?",
+        "Does the new cost basis carry into Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01118.mcq-explain-choices": 1,
+    "MCQ-FAR-01118.mcq-concept": 1,
+    "MCQ-FAR-01118.mcq-steps": 1
+  }
+}

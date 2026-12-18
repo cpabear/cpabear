@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00165",
+  "hash": "20b1a4efeb16",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00165.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a foreign key to the nightly copy, reconciled to the CRM. The foreign key keeps every order pointing to a customer in the copy, and reconciling the copy to the CRM shows that it holds the approved customers and only those.\n\n**A foreign key from Orders to the CRM's own customer table.** This cannot be built. A foreign key works only inside one database and can refer only to a table the same database holds. The CRM's table is in another system.\n\n**An annual review of the copied customer list by the CRM's owner.** A yearly review is detective and late: errors could sit in the copy for months before anyone looks. And it looks at the copy alone, not at whether each order points to a customer in it, so it would not catch an order for a customer missing from the copy.\n\n**A foreign key to the nightly copy, reconciled to the CRM.** This is the answer. The copy in the order system can carry a real foreign key, so the database refuses an order for any customer not in the copy, whatever program or person enters it. The copy then becomes the weak point, because an interface can fail or pick up the wrong records. A regular reconciliation of the copy to the CRM, comparing record counts and the customer numbers themselves, shows that the copy is complete and current. Together the two parts make every order trace to an approved customer.\n\n**A step requiring sales staff to confirm each customer by phone.** A call confirms that a customer exists, not that the credit department approved it. It also covers only the orders sales staff enter, not those that arrive by other paths.\n\nWhen an examiner finds a relationship that crosses systems, the question is still how it is enforced, but the answer cannot be a foreign key between the two databases.",
+      "followups": [
+        "What if no copy of the customer list were kept?",
+        "What does the reconciliation compare, exactly?",
+        "Why is the copy called the weak point?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00165.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how referential integrity is applied when the parent and child records live in different systems.\n\nA foreign key works only inside one database: it can refer to a table the same database holds, not to a table in another system. Many companies keep master data in one system and transactions in another, as Kodiak does with customers in its CRM and orders in its order system. No foreign key can be declared across that gap, so on its own neither database refuses an order for a customer the credit department never approved.\n\nReferential integrity still matters across the gap; it has to be applied another way. The usual design has two parts:\n\n1. **A copy with a real foreign key.** An interface copies the master data into the transaction system, often nightly, and Orders.CustomerID is declared a foreign key to the copy. The database then refuses an order for any customer not in the copy, whatever program or person enters it.\n2. **A reconciliation of the copy to the source.** The copy becomes the weak point, since an interface can fail or pick up the wrong records. A regular reconciliation of the copy to the CRM, comparing record counts and the customer numbers themselves, shows that the copy is complete and current.\n\nWhere no copy is kept, the orphan check is run across the two systems instead, on extracts of both tables.\n\nEach part covers the other's gap: the foreign key without the reconciliation trusts the interface, and the reconciliation without the foreign key checks the list but not the orders. So the best control is a foreign key to the nightly copy, reconciled to the CRM. See [Links Between Databases](/isc/data-management/relational-databases#links-between-databases).",
+      "followups": [
+        "How does the orphan check work on two extracts?",
+        "Is a foreign key to the copy preventive or detective?",
+        "Could a stale copy let an unapproved customer through?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00165.mcq-explain-choices": 1,
+    "MCQ-ISC-00165.mcq-concept": 1,
+    "MCQ-ISC-00165.mcq-remember": 1
+  }
+}

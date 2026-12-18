@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00952",
+  "hash": "8ac8b2e88019",
+  "answers": [
+    {
+      "id": "MCQ-REG-00952.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Panda is liable for the damages but is not guilty of assault.\" Respondeat superior reaches intentional torts within the scope of employment, but it is civil liability for damages only, not criminal guilt.\n\n**Not liable, intentional tort.** Respondeat superior is not limited to negligence. An employer is liable for an employee's intentional torts, such as assault, when they fall within the scope of employment, which is most likely when using force is part of the job. Removing unruly patrons was Sam's job.\n\n**Not liable, more force than allowed.** An employer's instructions do not take conduct outside the scope of employment. Sam used too much force while doing the very task Panda hired him to do, for Panda's benefit, so Panda is liable even though it told him to use no more force than needed.\n\n**Liable and guilty of assault.** This goes too far. Respondeat superior makes the employer pay for the employee's tort; it does not make the employer guilty of the employee's crime. An employer is generally not criminally responsible for an employee's crime unless it authorized or took part in it, and Panda did neither.\n\n**Liable but not guilty.** This is the answer. Sam broke the patron's arm while removing him from the club to serve Panda, so the tort is within the scope of employment and Panda is liable for the patron's damages, along with Sam. Sam's conviction is his alone.\n\nContrast a personal attack: if Sam had punched someone during his shift over a private quarrel unrelated to his work, the tort would be outside the scope of employment, and only Sam would be liable.",
+      "followups": [
+        "What if Sam hit a patron over a personal debt?",
+        "Would a store guard's wrongful detention work the same way?",
+        "Can Panda recover the damages it pays from Sam?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00952.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests whether respondeat superior reaches intentional torts, and what kind of liability it creates. In plain English, when an employer puts someone in a job that involves using force or confronting people, the risk that the employee will go too far is part of the employer's business, so the employer pays for the harm. Paying for harm is not the same as being guilty of a crime, though.\n\nThe rule: an employer is liable for an employee's intentional torts, such as assault or false imprisonment, when they fall within the scope of employment. That is most likely when using force or confronting people is part of the job, or when the employee acted at least partly to serve the employer. The employer is not liable when the employee acts for purely personal reasons unrelated to the work. And the liability is for damages only: it does not make the employer guilty of the employee's crime.\n\nApplied here: Sam is a bouncer, and using force to remove unruly patrons is part of his job. He broke the patron's arm while removing him for Panda, so the tort was within the scope of employment, and Panda is liable for the patron's damages even though it told Sam to use only the force needed. Sam's criminal conviction stays with Sam. Panda did not authorize or take part in the assault, so it is not guilty of it.\n\nSee [Intentional Torts and Misrepresentations](/reg/business-law/agency#intentional-torts-and-misrepresentations) for the chapter's examples.",
+      "followups": [
+        "Is a principal liable for an agent's misrepresentations?",
+        "What if Sam's attack were over a private quarrel?",
+        "Does an instruction against using force ever protect the employer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00952.mcq-explain-choices": 1,
+    "MCQ-REG-00952.mcq-concept": 1
+  }
+}

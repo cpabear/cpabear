@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01135",
+  "hash": "cfd0ccb67076",
+  "answers": [
+    {
+      "id": "MCQ-REG-01135.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,800. Each personal casualty loss is the lesser of the decline in value or the adjusted basis, less reimbursements and $100 for each event, and the year's total is then reduced by 10% of AGI.\n\n**$3,800.** This is the answer. The car: the lesser of the $10,000 decline or the $18,000 basis is $10,000, less $3,000 of insurance and $100, or $6,900. The painting: the lesser of the $7,000 decline or the $4,000 cost is $4,000, less $100, or $3,900. The $10,800 total, less 10% of $70,000 ($7,000), leaves $3,800.\n\n**$3,900.** This subtracts the $100 floor once for both losses: $7,000 + $4,000 - $100 - $7,000. The $100 applies to each casualty event. A March flood and a September wildfire are two events, so each loss bears its own $100.\n\n**$6,800.** This measures the painting's loss by its $7,000 drop in value: $6,900 + $6,900 - $7,000. The loss is the lesser of the decline in value or the adjusted basis. Jules paid $4,000 for the painting, and the $3,000 of appreciation was never taxed, so it cannot be deducted.\n\n**$10,800.** This stops after the $100 floors and skips the 10%-of-AGI floor. The year's total personal casualty losses are deductible only to the extent they exceed 10% of AGI.\n\n| Step | Car | Painting |\n|---|--:|--:|\n| Lesser of decline or basis | $10,000 | $4,000 |\n| Less: insurance | ($3,000) | $0 |\n| Less: $100 per event | ($100) | ($100) |\n| Loss after the $100 floor | $6,900 | $3,900 |\n\nTotal: $6,900 + $3,900 - $7,000 = $3,800.",
+      "followups": [
+        "What if Jules elected to deduct the losses for 2026?",
+        "Would a burglary outside a disaster area be deductible?",
+        "How would damage to a business car be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01135.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how personal casualty losses are measured and limited. The idea: an individual may deduct only a serious, disaster-related loss of their own investment in property, after a small floor for each event and a larger floor tied to income.\n\nA personal casualty loss is deductible only if it results from a federally declared disaster (or, starting in 2026, certain state-declared disasters), except to the extent of personal casualty gains. The deductible amount takes four steps:\n\n1. The loss is the **lesser** of the decline in the property's value or its adjusted basis.\n2. Subtract insurance and other reimbursements.\n3. Subtract **$100** for each casualty event.\n4. Subtract **10% of AGI** from the total of all personal casualty losses for the year.\n\nApplied to Jules: both losses come from federally declared disasters, so both qualify. The car's decline ($10,000) is below its basis, so its loss is $10,000 - $3,000 - $100 = $6,900. The painting's cost ($4,000) is below its decline ($7,000), so its loss is $4,000 - $100 = $3,900. The flood and the wildfire are separate events, so each gets its own $100. The total of $10,800, less 10% × $70,000 = $7,000, leaves $3,800.\n\nSee [Casualty and Theft Losses](/reg/taxation-of-individuals/adjustments-and-deductions#casualty-and-theft-losses).",
+      "followups": [
+        "Why is the painting's loss limited to its cost?",
+        "When is deducting a disaster loss in the prior year better?",
+        "Do business casualty losses face the same floors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01135.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the losses qualify.** Both occurred in federally declared disaster areas.\n2. **Car: lesser of decline or basis.** Decline $14,000 - $4,000 = $10,000; basis $18,000. Use $10,000.\n3. **Car: subtract insurance and $100.** $10,000 - $3,000 - $100 = $6,900.\n4. **Painting: lesser of decline or basis.** Decline $7,000; basis $4,000. Use $4,000.\n5. **Painting: subtract $100.** No insurance: $4,000 - $100 = $3,900.\n6. **Total and apply 10% of AGI.** $6,900 + $3,900 = $10,800, and $10,800 - (10% × $70,000) = $10,800 - $7,000 = $3,800.\n\nJules deducts $3,800. On the exam, apply the $100 floor once per event and the 10% floor once per year.",
+      "followups": [
+        "What if both items were damaged in the same flood?",
+        "How would $2,000 of insurance on the painting change this?",
+        "What AGI would make the deduction zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01135.mcq-explain-choices": 1,
+    "MCQ-REG-01135.mcq-concept": 1,
+    "MCQ-REG-01135.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01416",
+  "hash": "61f389502584",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01416.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 12.75%. Replacing debt with equity raises net income by the after-tax interest saved and raises equity by the new stock, and both changes enter ROE.\n\n**11.25%.** This is $900,000 ÷ $8,000,000. It updates equity but forgets that repaying the notes removes their interest. Net income rises when the interest goes away.\n\n**12.75%.** This is the answer. Interest saved: $2,000,000 × 8% = $160,000, or $120,000 after tax at 25%. Net income becomes $1,020,000, equity becomes $8,000,000, and $1,020,000 ÷ $8,000,000 = 12.75%.\n\n**13.25%.** This is $1,060,000 ÷ $8,000,000, adding the full $160,000 of interest saved. Interest is deductible, so removing it raises income tax by $40,000, and net income rises only $120,000.\n\n**17.00%.** This is $1,020,000 ÷ $6,000,000. It raises net income but keeps the old equity, forgetting the $2,000,000 of new stock.\n\n| Measure | Before | After |\n|---|---:|---:|\n| Net income | $900,000 | $1,020,000 |\n| Equity | $6,000,000 | $8,000,000 |\n| ROE | 15.00% | 12.75% |\n| Debt-to-equity | 0.67 | 0.25 |\n| ROA | 9.0% | 10.2% |\n\nROE falls because the new $2,000,000 of equity adds only $120,000 of net income, a 6% return, below the 15% the existing equity earned. What Panda gets in return is less leverage and less financial risk. The 1.8 current ratio does not change, since the notes are long-term.",
+      "followups": [
+        "Why does ROA rise while ROE falls?",
+        "How would borrowing to buy back stock change ROE?",
+        "When would replacing debt with equity raise ROE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01416.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to measure the effect of a proposed transaction on key performance measures, here return on equity.\n\nThe idea: a transaction can move both the top and the bottom of a ratio. Issuing stock to repay debt raises equity, and it also removes interest expense, which raises net income. ROE depends on which effect is larger.\n\nThe rule is the chapter's five-step approach: identify the measure, compute the baseline, apply the transaction to every affected account (including income effects such as interest, net of tax), recompute, and interpret.\n\nApplied to Panda:\n\n- Baseline ROE: $900,000 ÷ $6,000,000 = 15%.\n- Equity rises by $2,000,000 to $8,000,000; total assets do not change, because the cash raised is paid out.\n- Interest saved: $2,000,000 × 8% = $160,000, or $120,000 after 25% tax, so net income becomes $1,020,000.\n- New ROE: $1,020,000 ÷ $8,000,000 = 12.75%.\n\nInterpretation: this is the chapter's Bear Co. example in reverse. There, adding debt that cost less after tax than the assets earned raised ROE; here, removing debt that costs 6% after tax, well below the 15% ROE, lowers it. In exchange, debt-to-equity falls from 0.67 to 0.25, so Panda carries less financial risk.\n\nSee [Worked Example: Bear Co. Borrows to Buy Back Stock](/bar/business-analysis-prospective/risk-management#worked-example-bear-co-borrows-to-buy-back-stock).",
+      "followups": [
+        "Why does Panda's ROA rise to 10.2%?",
+        "Why doesn't the current ratio change?",
+        "How do loan covenants factor into leverage decisions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01416.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the baseline.** ROE = $900,000 ÷ $6,000,000 = 15%.\n2. **Apply the balance sheet effects.** The stock issue adds $2,000,000 of cash and equity; repaying the notes removes $2,000,000 of cash and notes. Equity is now $8,000,000, and total assets stay at $10,000,000.\n3. **Apply the income effect.** Interest saved: $2,000,000 × 8% = $160,000. After tax: $160,000 × (1 - 25%) = $120,000.\n4. **Find the new net income.** $900,000 + $120,000 = $1,020,000.\n5. **Recompute ROE.** $1,020,000 ÷ $8,000,000 = 12.75%.\n\nROE after the transaction is 12.75%. On the exam, always ask whether the transaction changes interest, and take that change net of tax.",
+      "followups": [
+        "What is debt-to-equity after the transaction?",
+        "What would ROE be at a 30% tax rate?",
+        "Why is the current ratio irrelevant here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01416.mcq-explain-choices": 1,
+    "MCQ-BAR-01416.mcq-concept": 1,
+    "MCQ-BAR-01416.mcq-steps": 1
+  }
+}

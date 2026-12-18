@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00317",
+  "hash": "3e04a67b5f9f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00317.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. When the amount available under a financing agreement moves with inventory, the exclusion is limited to a reasonable estimate of the minimum available from the note's maturity to the end of the fiscal year: 75% × $600,000 = $450,000.\n\n**$0.** This excludes nothing because Grizzly has not borrowed yet. Actual refinancing is one way to show the ability to refinance, but a qualifying financing agreement signed before the statements are issued is the other. Grizzly's agreement meets all the conditions, so part of the note is noncurrent.\n\n**$450,000.** This is the answer. The least inventory Grizzly expects between April 1 and December 31, Year 3, is $600,000, so the least it can count on borrowing is 75% × $600,000 = $450,000. That much of the note is noncurrent, and the other $600,000 - $450,000 = $150,000 stays current.\n\n**$540,000.** This uses the December 31, Year 2, inventory: 75% × $720,000. The note will be refinanced when it matures on April 1, Year 3, so what matters is the borrowing base from then to year-end, not on the balance sheet date. The $720,000 is there to distract.\n\n**$600,000.** This uses the highest expected inventory: 75% × $900,000 = $675,000, which would cover the whole note. Grizzly cannot count on the high point. When the amount available fluctuates, the exclusion is limited to the minimum expected.",
+      "followups": [
+        "What if Grizzly couldn't estimate its future inventory?",
+        "What conditions must the financing agreement meet?",
+        "What if the agreement could be canceled at the lender's discretion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00317.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how much of a short-term obligation a financing agreement lets a company report as noncurrent.\n\nIn plain English: a company that has not yet refinanced can still show it will, by signing a financing agreement the lender cannot easily walk away from. But it can only exclude what it can count on borrowing. If the borrowing limit rises and falls with inventory or receivables, the company can count on only the low point.\n\nThe rule: when the amount available under a qualifying agreement fluctuates, the amount excluded from current liabilities is limited to a reasonable estimate of the **minimum amount expected to be available at any date from the obligation's maturity to the end of the fiscal year**. If no reasonable estimate can be made, the whole obligation stays current.\n\nApplied to Grizzly:\n\n| Point in time | Inventory | 75% available |\n|---|---:|---:|\n| December 31, Year 2 (balance sheet date) | $720,000 | $540,000 |\n| Lowest expected, April 1 to December 31, Year 3 | 600,000 | 450,000 |\n| Highest expected, April 1 to December 31, Year 3 | 900,000 | 675,000 |\n\nThe period that counts starts at the note's maturity, April 1, Year 3, and the figure that counts is the minimum, $450,000. Grizzly reports $450,000 of the note as noncurrent and $150,000 as current. See [Refinancing Under a Financing Agreement](/far/liabilities/current-liabilities-and-contingencies#refinancing-under-a-financing-agreement).",
+      "followups": [
+        "Why does the window start at the note's maturity?",
+        "Could Grizzly exclude more if it issued stock instead?",
+        "What happens if the agreement expires within a year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00317.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that the agreement qualifies.** The stem says it meets all the conditions and was signed before the statements were issued, so Grizzly can exclude part of the note.\n2. **Find the window.** From the note's maturity, April 1, Year 3, to the end of the fiscal year, December 31, Year 3.\n3. **Find the lowest borrowing base in that window.** Expected inventory ranges from $600,000 to $900,000, so the minimum is $600,000.\n4. **Compute the minimum available.** 75% × $600,000 = $450,000.\n5. **Cap it at the note.** $450,000 is less than the $600,000 note, so the exclusion is $450,000.\n6. **Split the note.** Noncurrent: $450,000. Current: $600,000 - $450,000 = $150,000.\n\nThe answer is $450,000. On the exam, ignore the year-end balance of the borrowing base. Use the lowest amount expected from maturity to year-end, and never more than the obligation itself.",
+      "followups": [
+        "What if the minimum expected inventory were $900,000?",
+        "What if the agreement allowed borrowing 60% of receivables?",
+        "How would actual refinancing change the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00317.mcq-explain-choices": 1,
+    "MCQ-FAR-00317.mcq-concept": 1,
+    "MCQ-FAR-00317.mcq-steps": 1
+  }
+}

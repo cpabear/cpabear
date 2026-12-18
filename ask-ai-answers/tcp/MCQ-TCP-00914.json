@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00914",
+  "hash": "008589c2ee71",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00914.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is inflation risk: the chance that returns do not keep pace with rising prices. Morgan earns 3% while prices rise about 4%, so her money buys less each year.\n\n**Credit risk.** Credit risk is the chance that the issuer fails to pay interest or principal. Morgan's CDs are fully insured by the FDIC, so she bears little of it, and her worry is not about being paid.\n\n**Liquidity risk.** Liquidity risk is the chance that an investment cannot be sold quickly at a fair price. Morgan holds each CD to maturity, so she never needs to sell one early.\n\n**Reinvestment risk.** Reinvestment risk is the chance that cash flows, such as a maturing CD, must be invested again at lower rates. It is a real concern for someone who renews CDs, but Morgan's stated worry is rising prices, not falling rates.\n\n**Inflation risk.** This is the answer. Inflation, or purchasing power, risk is the chance that returns do not keep pace with inflation. A 3% return against 4% inflation leaves Morgan's real return at roughly -1% a year, before any tax on the interest.\n\nThe clue is the phrase \"buy less.\" Rising prices point to inflation risk. Falling rates on money that must be invested again point to reinvestment risk. Rising rates that lower a bond's value point to interest rate risk.",
+      "followups": [
+        "Which investments help protect against inflation risk?",
+        "How does interest rate risk differ from reinvestment risk?",
+        "Do Treasury notes carry credit risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00914.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the types of investment risk, and in particular inflation (purchasing power) risk.\n\nThe idea: no investment is free of risk. A safe one trades one risk for another. An insured CD removes most of the worry about losing dollars, but it does nothing to keep those dollars worth as much.\n\nThe rule, from the chapter's table of risks:\n\n| Risk | What goes wrong |\n|---|---|\n| Market risk | Value falls with the overall market |\n| Interest rate risk | Rising rates lower the value of fixed-income investments |\n| Credit (default) risk | The issuer fails to pay interest or principal |\n| Inflation (purchasing power) risk | Returns do not keep pace with inflation |\n| Liquidity risk | The investment cannot be sold quickly at a fair price |\n| Reinvestment risk | Cash flows must be reinvested at lower rates |\n\nApplied to Morgan: her CDs are insured, so credit risk is minimal, and she holds them to maturity, so she faces little liquidity or interest rate risk. Her concern is that 3% interest trails 4% inflation, so her savings lose purchasing power. That is inflation risk.\n\nFor a retiree with a long horizon, this is the main risk of keeping everything in very safe investments, which is why plans often include equities, with their higher expected long-term returns. See [Types of Investment Risk](/tcp/personal-financial-planning#types-of-investment-risk).",
+      "followups": [
+        "What risk does a long-term bond holder face if rates rise?",
+        "Which risk matters most for a rarely traded investment?",
+        "How do equities compare with bonds on market risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00914.mcq-explain-choices": 1,
+    "MCQ-TCP-00914.mcq-concept": 1
+  }
+}

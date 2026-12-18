@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00166",
+  "hash": "19b15212cf7f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00166.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is InvoiceLines.InvoiceID, which refers to Invoices. Cascading deletes belong between a document and its own parts: invoice lines mean nothing without their invoice, so deleting a draft invoice should delete its lines. Every other key in the list runs from a transaction to a master file, where `RESTRICT` is the safe rule.\n\n**Invoices.CustomerID, which refers to Customers.** Cascading here would let one delete erase a customer's invoices, including unpaid receivables, and the audit trail with them. In Bear Co.'s data, deleting Polar Inc. would erase $30,000 of sales, including the $18,000 still owed on invoice 5003. Customers with history should be deactivated, with `RESTRICT` on the key.\n\n**Payments.VendorID, which refers to Vendors.** Deleting a vendor would erase its payment history, the evidence behind the company's disbursements. A key from a transaction to a master file calls for `RESTRICT`.\n\n**InvoiceLines.ProductID, which refers to Products.** This one sits in the same table as the answer, which makes it the trap. But Products is a master file, not the document the lines belong to. Deleting a product would erase every invoice line on which it was sold, changing past invoices. Products that have sold should be deactivated, not deleted.\n\n**InvoiceLines.InvoiceID, which refers to Invoices.** This is the answer. Lines are parts of their invoice, so when an invoice is properly deleted, such as a draft, its lines should go with it. Bear Co.'s schema declares exactly this pair of rules: `ON DELETE CASCADE` from InvoiceLines to Invoices, and `ON DELETE RESTRICT` from InvoiceLines to Products.",
+      "followups": [
+        "What does SET NULL do when a parent is deleted?",
+        "How is a retired customer handled under RESTRICT?",
+        "Can a deactivated vendor still receive new payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00166.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests referential actions: what a foreign key does to child records when their parent is deleted.\n\nReferential integrity can be broken from the parent's side. If someone deletes a parent record that children still point to, the foreign key's referential action decides what happens:\n\n| Action | What happens to the children |\n|---|---|\n| `RESTRICT` or `NO ACTION` | The delete is refused while children point to the parent |\n| `CASCADE` | The children are deleted too |\n| `SET NULL` | The children stay, with no foreign key value |\n| `SET DEFAULT` | The children are moved to a default parent |\n\nThe rule for financial records turns on what the parent is:\n\n- **Master file to transactions** (customers and invoices, vendors and payments, products and invoice lines): `RESTRICT`. Customers, vendors, and products that have transactions should be deactivated, never deleted, so the audit trail survives.\n- **Document to its own parts** (an invoice and its lines): `CASCADE`. The lines mean nothing without their invoice, and deleting a draft invoice should delete its lines.\n\nApplied to Bear's four keys, three run from a transaction to a master file, and only InvoiceLines.InvoiceID runs from a part to its document. That is why cascading deletes are appropriate for InvoiceLines.InvoiceID, which refers to Invoices. The same table's ProductID key points to a master file, so it takes `RESTRICT`. See [What Happens When a Parent Record Changes](/isc/data-management/relational-databases#what-happens-when-a-parent-record-changes).",
+      "followups": [
+        "Why does SET NULL fail when CustomerID is NOT NULL?",
+        "How does Bear Co.'s schema declare these actions?",
+        "What does ON UPDATE CASCADE do for a renumbered customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00166.mcq-explain-choices": 1,
+    "MCQ-ISC-00166.mcq-concept": 1,
+    "MCQ-ISC-00166.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00869",
+  "hash": "bebed6e7bc41",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00869.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,500,000: the $5,000,000 face amount, the $100,000 premium, and the $400,000 transfer in.\n\n**$5,400,000.** This counts the face amount and the transfer but leaves out the premium: $5,000,000 + $400,000. The bonds sold at 102, so the premium is $5,000,000 × 2% = $100,000. In a governmental fund the premium is an other financing source along with the face amount. It is not deferred and amortized, because the fund reports no debt to attach it to.\n\n**$5,440,000.** This nets the $60,000 of issuance costs against the proceeds: $5,500,000 - $60,000. Issuance costs are debt service expenditures, even when the underwriter withholds them, so the face amount and premium are reported in full.\n\n**$5,500,000.** This is the answer: $5,000,000 + $100,000 + $400,000.\n\n**$6,500,000.** This adds the $1,000,000 state construction grant: $5,500,000 + $1,000,000. A grant is intergovernmental revenue, reported above the excess (deficiency) of revenues over expenditures, not an other financing source.\n\nThe $4,200,000 paid to the contractor is a capital outlay expenditure and has no effect on other financing sources.",
+      "followups": [
+        "What are the fund's total expenditures?",
+        "What if the bonds had sold at 98?",
+        "What liability do governmental activities report for these bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00869.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as an other financing source in a governmental fund.\n\nA governmental fund separates two kinds of inflows. **Revenues**, such as taxes and grants, are resources the government receives without taking on an obligation to repay. **Other financing sources** change fund balance but are not revenues: mainly long-term borrowing, which the fund reports as a flow because it does not report the debt, and transfers in from other funds.\n\n| Grizzly County jail fund | Classification | Amount |\n|---|---|--:|\n| Face amount of bonds | Other financing source | $5,000,000 |\n| Premium (2% of face) | Other financing source | 100,000 |\n| Transfer in from the general fund | Other financing source | 400,000 |\n| State construction grant | Intergovernmental revenue | 1,000,000 |\n| Issuance costs withheld | Debt service expenditure | 60,000 |\n| Contractor payments | Capital outlay expenditure | 4,200,000 |\n\nBond issues are reported gross. The underwriter kept $60,000, so the fund received $5,100,000 - $60,000 = $5,040,000 of cash from the bonds, but it reports the full $5,100,000 as other financing sources and the $60,000 as an expenditure:\n\n```journal\nYear 2\nDr. Cash[a] 5,040,000\nDr. Expenditures: Bond Issuance Costs[xp] 60,000\nCr. Other Financing Sources: Bonds Issued[ofs] 5,000,000\nCr. Other Financing Sources: Premium on Bonds[ofs] 100,000\n```\n\nOther financing sources total $5,000,000 + $100,000 + $400,000 = $5,500,000. See [Statement of Revenues, Expenditures, and Changes in Fund Balances](/bar/governmental-financial-statements/governmental-funds-financial-statements#statement-of-revenues-expenditures-and-changes-in-fund-balances).",
+      "followups": [
+        "Why isn't the premium amortized in the fund?",
+        "Where does the grant appear in the operating statement?",
+        "What is the fund's net change in fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00869.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Price the bonds.** \"At 102\" means 102% of face: $5,000,000 × 102% = $5,100,000.\n2. **Split the proceeds.** Face of $5,000,000 and a premium of $5,100,000 - $5,000,000 = $100,000, both other financing sources.\n3. **Keep the issuance costs out.** The $60,000 withheld is a debt service expenditure; it does not reduce the financing sources.\n4. **Add the transfer.** The $400,000 transfer in from the general fund is an other financing source.\n5. **Leave out the rest.** The $1,000,000 grant is intergovernmental revenue, and the $4,200,000 of contractor payments is capital outlay.\n6. **Add.** $5,000,000 + $100,000 + $400,000 = $5,500,000.\n\nThe answer is $5,500,000.\n\nOn the exam, sort every item into revenue, expenditure, or other financing source before adding. In a capital projects fund, the construction grant is the usual trap.",
+      "followups": [
+        "How much cash did the bond issue bring in?",
+        "What if the issuance costs were paid separately?",
+        "Does the general fund report the $400,000 as an expenditure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00869.mcq-explain-choices": 1,
+    "MCQ-BAR-00869.mcq-concept": 1,
+    "MCQ-BAR-00869.mcq-steps": 1
+  }
+}

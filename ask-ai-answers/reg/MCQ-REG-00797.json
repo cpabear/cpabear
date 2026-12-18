@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00797",
+  "hash": "1361243bc273",
+  "answers": [
+    {
+      "id": "MCQ-REG-00797.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Ana's suspended losses are treated as incurred on December 31, 2027, the last day of the post-termination transition period, and are deductible up to her stock basis that day: the $20,000 she contributed.\n\n**$0.** This treats the suspended losses as lost when the election ends. Termination gives the shareholder one last chance: losses still suspended at the end of the last S year are treated as incurred on the last day of the post-termination transition period, and they can be deducted then to the extent of stock basis.\n\n**$20,000.** This is the answer. Polar's last S year ended December 31, 2026. The period runs to the later of one year after that day, December 31, 2027, or the due date of the last Form 1120-S, March 15, 2027, so it ends December 31, 2027. Ana's stock basis then is the $20,000 she contributed, so $20,000 of the $30,000 is deductible.\n\n**$28,000.** This counts the $8,000 loan as well: $20,000 + $8,000. While the election was in effect, debt basis could absorb losses. After it ends, suspended losses are deductible only up to stock basis, so lending money during the period does not help.\n\n**$30,000.** This deducts all of the suspended losses. The deduction is capped at Ana's $20,000 of stock basis at the end of the period. The other $30,000 - $20,000 = $10,000 is lost for good.\n\nThe fact that Polar filed its 2026 return by the original due date only confirms the period's end: with no extension, the due date is March 15, 2027, well before December 31, 2027.",
+      "followups": [
+        "How is the end of the transition period figured?",
+        "What if Ana had contributed $35,000 instead?",
+        "What if Polar's return had been extended to September 15?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00797.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to suspended losses when an S election ends. Ordinarily, losses suspended under the basis limit wait until the shareholder has basis again. Once the corporation becomes a C corporation, nothing passes through anymore, so without a special rule the suspended losses would be stranded. The Code gives the shareholder one last window.\n\nThe rule:\n\n- Losses still suspended at the end of the last S year are treated as incurred on the last day of the **post-termination transition period**.\n- That period generally ends on the later of one year after the last day of the S year or the due date, with extensions, of the last Form 1120-S.\n- The losses are deductible then, but only up to the shareholder's **stock** basis on that day. Debt basis does not count.\n\n| Step | Ana |\n|---|---|\n| Last S year ends | December 31, 2026 |\n| One year later | December 31, 2027 |\n| Due date of the 2026 Form 1120-S | March 15, 2027 |\n| Period ends (the later date) | December 31, 2027 |\n| Stock basis that day | $20,000 contributed |\n| Suspended losses deductible | $20,000 of $30,000 |\n\nThe $8,000 loan adds debt basis, which no longer counts, so a shareholder who wants the deduction contributes capital during the period rather than lending money. The remaining $10,000 is lost. See [Suspended losses after a sale or termination](/reg/taxation-of-entities/s-corporation#suspended-losses-after-a-sale-or-termination).",
+      "followups": [
+        "What happens to the remaining $10,000 of losses?",
+        "Do suspended losses ever pass to a new owner?",
+        "When is a revocation effective on January 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00797.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the last day of the S year.** The revocation took effect January 1, 2027, so the last S year ended December 31, 2026.\n2. **Find the end of the post-termination transition period.** One year after December 31, 2026, is December 31, 2027. The 2026 Form 1120-S was due March 15, 2027, and was filed on time. The later date is December 31, 2027.\n3. **Measure stock basis on that day.** Ana's stock basis was zero, and she contributed $20,000 of capital during 2027: $20,000.\n4. **Leave out debt basis.** The $8,000 loan creates debt basis, which does not count after the election ends.\n5. **Apply the limit.** Suspended losses of $30,000, limited to $20,000 of stock basis: $20,000 deductible.\n6. **Find what is lost.** $30,000 - $20,000 = $10,000.\n7. **Answer.** Ana may deduct $20,000.\n\nOn the exam, a stem that mixes a contribution and a loan after a termination is testing the stock-basis-only rule. Count the contribution and drop the loan.",
+      "followups": [
+        "What if Ana made the contribution in January 2028?",
+        "What if Ana had lent all $28,000 instead?",
+        "Does the same window apply after a disqualifying event?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00797.mcq-explain-choices": 1,
+    "MCQ-REG-00797.mcq-concept": 1,
+    "MCQ-REG-00797.mcq-steps": 1
+  }
+}

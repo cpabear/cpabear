@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00625",
+  "hash": "04e6c08edcbe",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00625.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $540,000. Under the private company alternative, the customer relationships and the noncompete agreement stay in goodwill, the patent is still recognized, and goodwill is amortized over 10 years: ($3,000,000 - $2,200,000 - $200,000) - $60,000 = $540,000.\n\n**$180,000.** This recognizes all three unrecorded intangibles apart from goodwill, as a company without the election would, since the customer relationships and the noncompete agreement both arise from contracts. Identifiable net assets would be $2,200,000 + $300,000 + $100,000 + $200,000 = $2,800,000, leaving goodwill of $200,000, less $20,000 of amortization. But Kodiak elected to subsume those two intangibles into goodwill, so their $400,000 belongs in goodwill.\n\n**$540,000.** This is the answer. Identifiable net assets are $2,200,000 + $200,000 patent = $2,400,000, so goodwill is $3,000,000 - $2,400,000 = $600,000. Amortized over 10 years, Year 1 amortization is $600,000 / 10 = $60,000, and the carrying amount at December 31, Year 1, is $600,000 - $60,000 = $540,000.\n\n**$600,000.** This measures goodwill correctly but leaves it unamortized, as a public business entity would. A private company that elects to subsume intangibles into goodwill must also adopt the alternative to amortize goodwill, and Kodiak uses 10 years.\n\n**$720,000.** This subsumes the patent as well: goodwill of $3,000,000 - $2,200,000 = $800,000, less $80,000 of amortization. The alternative covers only customer-related intangibles that cannot be sold or licensed separately and noncompete agreements. A patent arises from legal rights and is recognized apart from goodwill even under the election.",
+      "followups": [
+        "What if the customer relationships could be sold separately?",
+        "Could a public business entity subsume the noncompete agreement?",
+        "May a not-for-profit also amortize goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00625.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests which acquired intangibles a private company may leave inside goodwill, and what the election costs it.\n\nThe idea: an acquirer normally recognizes every identifiable intangible at fair value, even ones the acquiree never recorded. An intangible is identifiable if it meets either criterion:\n\n- **Contractual-legal:** it arises from contractual or other legal rights, such as patents, customer contracts, and noncompete agreements.\n- **Separability:** it can be sold, transferred, or licensed apart from the business, such as a customer list.\n\nValuing some of these, especially customer relationships and noncompetes, is costly, so private companies have a simpler option. Under the private company alternative, they do not recognize customer-related intangibles (unless they can be sold or licensed separately) or noncompete agreements apart from goodwill. The election comes with a condition: a private company that makes it must also adopt the alternative to amortize goodwill, over 10 years or less.\n\n| Unrecorded intangible | Without the election | With Kodiak's election |\n|---|---|---|\n| Customer relationships, not separable, $300,000 | Recognized (contractual) | In goodwill |\n| Noncompete agreement, $100,000 | Recognized (contractual) | In goodwill |\n| Patent, $200,000 | Recognized (legal right) | Recognized |\n\nSo identifiable net assets are $2,200,000 + $200,000 = $2,400,000, and goodwill is $3,000,000 - $2,400,000 = $600,000. Because of the required amortization, Year 1 expense is $600,000 / 10 = $60,000:\n\n```journal\nDec 31, Year 1\nDr. Goodwill amortization expense[x] 60,000\nCr. Goodwill[a] 60,000\n```\n\nThat leaves goodwill of $540,000, the answer. See [Recognizing Identifiable Assets and Liabilities](/bar/technical-accounting-combinations-and-reporting/business-combinations#recognizing-identifiable-assets-and-liabilities).",
+      "followups": [
+        "Why is an assembled workforce always part of goodwill?",
+        "Could Kodiak elect goodwill amortization without subsuming intangibles?",
+        "How would a public business entity test this goodwill instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00625.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the unrecorded intangibles.** Kodiak elected the private company alternative, so the customer relationships ($300,000, not separable) and the noncompete agreement ($100,000) are subsumed into goodwill. The patent ($200,000) is outside the alternative and is recognized.\n2. **Compute identifiable net assets.** $2,200,000 recorded + $200,000 patent = $2,400,000.\n3. **Compute goodwill at acquisition.** $3,000,000 - $2,400,000 = $600,000. This includes the $300,000 + $100,000 = $400,000 of subsumed intangibles.\n4. **Amortize goodwill for Year 1.** The election requires goodwill amortization, and Kodiak uses 10 years: $600,000 / 10 = $60,000.\n5. **Find the carrying amount.** Goodwill is not impaired, so $600,000 - $60,000 = $540,000.\n\nThe answer is $540,000.\n\nOn the exam, a private company that subsumes intangibles into goodwill always amortizes goodwill too. When you see the first election, make sure the goodwill you report has been amortized.",
+      "followups": [
+        "What journal entry records the acquisition on January 1?",
+        "What would Year 2's carrying amount be?",
+        "What if Kodiak had chosen a 5-year goodwill life?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00625.mcq-explain-choices": 2,
+    "MCQ-BAR-00625.mcq-concept": 2,
+    "MCQ-BAR-00625.mcq-steps": 2
+  }
+}

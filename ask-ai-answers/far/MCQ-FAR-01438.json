@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01438",
+  "hash": "39c47d22e98c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01438.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 20.0%. Return on equity divides net income by average total equity, so the first job is to roll equity forward to its December 31 balance.\n\n**12.0%.** This divides net income by average total assets, $180,000 ÷ $1,500,000, which is return on assets. ROE measures the return on the owners' investment only, so it uses equity in the denominator.\n\n**18.0%.** This uses ending equity: $180,000 ÷ $1,000,000. Net income is earned over the whole year, while equity changed during it, so ROE compares the income with average equity.\n\n**20.0%.** Ending equity is $800,000 + $180,000 - $60,000 + $80,000 = $1,000,000. Average equity is ($800,000 + $1,000,000) ÷ 2 = $900,000, and $180,000 ÷ $900,000 = 20.0%.\n\n**22.5%.** This uses beginning equity: $180,000 ÷ $800,000. The income, dividends, and stock issued during the year all changed equity, so the beginning balance alone does not represent the equity Polar used.\n\nTwo more points. The dividends reduce equity, so they enter the roll-forward, but they are distributions, not expenses, so they do not reduce the $180,000 in the numerator. And with average assets of $1,500,000 against average equity of $900,000, Polar's equity multiplier is 1.67, which is why its ROE of 20.0% is higher than its ROA of 12.0%.",
+      "followups": [
+        "How would Polar's ROE change if it had preferred stock?",
+        "What is Polar's equity multiplier?",
+        "How does DuPont analysis break down this ROE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01438.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests return on equity (ROE), the return a company earns for its shareholders on their investment. It is the ratio owners watch most closely, and DuPont analysis breaks it into its drivers.\n\nThe rule: ROE = net income ÷ average total equity. The average is used because net income is a flow earned over the year, while equity is a balance that changes during it.\n\nThis question requires the ending balance first. Equity changes with income, dividends, and stock transactions:\n\n- Beginning equity: $800,000\n- Plus net income: $180,000\n- Less dividends: $60,000\n- Plus stock issued: $80,000\n- Ending equity: $1,000,000\n\nAverage equity is ($800,000 + $1,000,000) ÷ 2 = $900,000, and ROE is $180,000 ÷ $900,000 = 20.0%.\n\nNote what each item does. Dividends lower equity but are not an expense, so the numerator stays at $180,000. The stock issued adds to equity without adding to income, so it lowers ROE compared with a year without the issuance. And average total assets belong in return on assets, $180,000 ÷ $1,500,000 = 12.0%, not here.\n\nSee the chapter's section on [Return on Equity (ROE)](/far/specialized-reporting/financial-ratio-analysis#return-on-equity-roe), and [Return on Common Equity](/far/specialized-reporting/financial-ratio-analysis#return-on-common-equity) for companies with preferred stock.",
+      "followups": [
+        "How is return on common equity different from ROE?",
+        "How would a share buyback change Polar's ROE?",
+        "What would ROE be without the stock issuance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01438.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning equity.** $800,000 at January 1.\n2. **Roll it forward.** Add net income, subtract dividends, and add the stock issued: $800,000 + $180,000 - $60,000 + $80,000 = $1,000,000 at December 31.\n3. **Average equity.** ($800,000 + $1,000,000) ÷ 2 = $900,000.\n4. **Divide net income by average equity.** $180,000 ÷ $900,000 = 20.0%. Dividends are not an expense, so the numerator stays at $180,000.\n\nROE is 20.0%. On the exam, when a question gives only beginning equity, build the ending balance from income, dividends, and stock transactions before averaging.",
+      "followups": [
+        "What is Polar's return on assets?",
+        "What if Polar had paid no dividends?",
+        "How would preferred stock change the calculation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01438.mcq-explain-choices": 1,
+    "MCQ-FAR-01438.mcq-concept": 1,
+    "MCQ-FAR-01438.mcq-steps": 1
+  }
+}

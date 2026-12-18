@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00516",
+  "hash": "88f0a482a06c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00516.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. The residual approach is allowed only when a standalone selling price is highly variable or uncertain, as the license's is. The license gets what is left of the total price after subtracting the observable standalone selling prices of the other items.\n\n**$40,000.** This is the answer: $150,000 - $90,000 for the hardware - $20,000 for the support = $40,000.\n\n**$58,333.** This allocates by relative prices, using the license's list price as if it were its standalone selling price: $150,000 × $70,000 ÷ ($90,000 + $20,000 + $70,000) = $150,000 × $70,000 ÷ $180,000. A list price is not an observable standalone selling price, and Bear uses the residual approach because the license's real price is highly uncertain.\n\n**$60,000.** This subtracts only the hardware: $150,000 - $90,000. The support also has an observable standalone selling price, $20,000, because Bear sells it separately, so it comes out too.\n\n**$70,000.** This uses the list price as the allocation. A list price is not evidence of what customers actually pay, and Bear sells the license for widely varying amounts.\n\nThe hardware is allocated $90,000 and the support $20,000, so the three allocations add up to the $150,000 transaction price.",
+      "followups": [
+        "When is the residual approach not allowed?",
+        "How would expected cost plus margin estimate the license's price?",
+        "What if the support had no observable price either?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00516.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Step 4 allocates the transaction price to each performance obligation in proportion to its **standalone selling price (SSP)**, the price at which the entity would sell it separately. The best evidence is an **observable price** from actual separate sales. When there is none, the entity estimates SSP:\n\n| Method | How it works |\n|---|---|\n| Adjusted market assessment | Estimate the price customers in the market would pay |\n| Expected cost plus margin | Forecast costs and add an appropriate margin |\n| Residual approach | Total transaction price minus the observable SSPs of the other items |\n\nThe residual approach is allowed **only when SSP is highly variable or uncertain**, such as a license sold to different customers at widely varying prices. A list price does not count as an observable SSP, because it is not what customers actually pay.\n\nFor Bear:\n\n- Hardware: observable SSP of $90,000, since Bear regularly sells it separately.\n- Support: observable SSP of $20,000, for the same reason.\n- License: SSP highly uncertain, so residual: $150,000 - $90,000 - $20,000 = $40,000.\n\nThe $70,000 list price plays no part. See [Determining Standalone Selling Price](/far/special-topics-and-transactions/revenue-recognition#determining-standalone-selling-price).",
+      "followups": [
+        "Why can't Bear just use the license's list price?",
+        "What makes a standalone selling price observable?",
+        "How would the price be allocated if all three were observable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00516.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that the residual approach is allowed.** The license sells for widely varying amounts, so its standalone selling price is highly uncertain. It is allowed.\n2. **Find the observable standalone selling prices.** Bear regularly sells the hardware separately for $90,000 and the support for $20,000.\n3. **Ignore the list price.** $70,000 is a list price, not evidence of what customers pay.\n4. **Subtract.** $150,000 - $90,000 - $20,000 = $40,000 for the license.\n5. **Check the total.** $90,000 + $20,000 + $40,000 = $150,000.\n\nOn the exam, the residual approach subtracts every item with an observable price, not just the largest one, and a list price never counts as observable.",
+      "followups": [
+        "Which other methods could Bear use for the license?",
+        "Does the residual approach give the whole discount to the license?",
+        "When is the license's $40,000 recognized as revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00516.mcq-explain-choices": 1,
+    "MCQ-FAR-00516.mcq-concept": 1,
+    "MCQ-FAR-00516.mcq-steps": 1
+  }
+}

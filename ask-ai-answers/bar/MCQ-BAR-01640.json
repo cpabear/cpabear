@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01640",
+  "hash": "69d69668f1a6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01640.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,150,000. Segment profit is whatever the CODM's measure includes, measured the way the CODM sees it, even when that differs from the consolidated statements.\n\nMarine's measure uses FIFO and includes the information technology allocation, but leaves out headquarters overhead and interest: $6,000,000 - $3,500,000 - $1,200,000 - $150,000 = $1,150,000.\n\n**$900,000.** This deducts the $250,000 of headquarters overhead as well: $1,150,000 - $250,000. Allocations of corporate expenses belong in segment profit only if the CODM's measure includes them, and Kodiak's measure excludes this one.\n\n**$1,030,000.** This uses LIFO cost of sales of $3,620,000, the basis of the consolidated statements: $6,000,000 - $3,620,000 - $1,200,000 - $150,000. Segment amounts follow the CODM's measure, which uses FIFO.\n\n**$1,050,000.** This deducts the $100,000 of interest expense: $1,150,000 - $100,000. The CODM's measure leaves interest out, so it is not part of segment profit.\n\n**$1,150,000.** This is the answer. It includes everything in the CODM's measure, including the $150,000 information technology allocation, and nothing outside it.\n\n| Item | In the CODM's measure? | Amount deducted |\n|---|---|---:|\n| Cost of sales at FIFO | Yes | $3,500,000 |\n| Other operating expenses | Yes | $1,200,000 |\n| Information technology allocation | Yes | $150,000 |\n| Headquarters overhead | No | $0 |\n| Interest expense | No | $0 |\n| LIFO adjustment ($3,620,000 - $3,500,000) | No | $0 |\n\nThe items left out are reconciling items between total segment profit and consolidated income before income taxes.",
+      "followups": [
+        "How would the LIFO difference appear in the reconciliation?",
+        "Must allocated amounts be allocated on a reasonable basis?",
+        "What does the reconciliation of segment profit end with?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01640.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how segment amounts are measured. Under the management approach, the segment note shows each segment the way the CODM sees it, so investors get the same view management uses to run the business, even if it departs from GAAP as applied in the consolidated statements.\n\nThe rules:\n\n- Each amount reported for a segment is the measure reported to the CODM.\n- Adjustments and eliminations made in preparing the consolidated statements, and allocations of corporate revenues, expenses, gains, and losses, are included in segment profit or loss only if they are included in the measure the CODM uses.\n- Any amounts that are allocated must be allocated on a reasonable basis.\n- The company reconciles the segment totals to consolidated revenue, income before income taxes and discontinued operations, assets, and other significant items, identifying each significant reconciling item.\n\nKodiak's CODM measures Marine with FIFO cost of sales and includes an information technology allocation, but excludes headquarters overhead and interest. So Marine's segment profit is $6,000,000 - $3,500,000 - $1,200,000 - $150,000 = $1,150,000. The $120,000 LIFO difference, the headquarters overhead, and the interest are not lost: they appear in the reconciliation from total segment profit to consolidated income before income taxes.\n\nSee [Measuring and Reconciling Segment Amounts](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#measuring-and-reconciling-segment-amounts).",
+      "followups": [
+        "Where does the all other category go in the reconciliation?",
+        "Are segment assets also measured the CODM's way?",
+        "Is depreciation in segment profit a reconciling item?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01640.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the CODM's measure.** Segment operating profit, at FIFO, including the information technology allocation and excluding headquarters overhead and interest.\n2. **Start with revenue.** $6,000,000.\n3. **Subtract FIFO cost of sales.** $6,000,000 - $3,500,000 = $2,500,000.\n4. **Subtract other operating expenses.** $2,500,000 - $1,200,000 = $1,300,000.\n5. **Subtract the allocation in the measure.** $1,300,000 - $150,000 = $1,150,000.\n6. **Leave out what the measure excludes.** The $120,000 LIFO difference, the $250,000 of headquarters overhead, and the $100,000 of interest are reconciling items, not segment expenses.\n\nMarine's segment profit is $1,150,000. On the exam, read the description of the CODM's measure first and cross out every line it excludes before you compute.",
+      "followups": [
+        "What would segment profit be if interest were included?",
+        "How does Kodiak reconcile to consolidated income?",
+        "Why not use LIFO for segment amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01640.mcq-explain-choices": 1,
+    "MCQ-BAR-01640.mcq-concept": 1,
+    "MCQ-BAR-01640.mcq-steps": 1
+  }
+}

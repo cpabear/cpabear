@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00768",
+  "hash": "262831c501ef",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00768.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to test more days selected from September through December. A Type 2 opinion covers the whole calendar year, and nothing yet shows how the review operated in its last four months.\n\n**Conclude now, since a clean sample supports the whole period.** A clean sample supports only the population it was drawn from. The 17 days came from January through August, so September through December never had a chance of selection. And 17 days is short of the 25 the methodology calls for anyway.\n\n**Retest the same 17 days at year-end to confirm the results.** Retesting the same days adds nothing about September through December, which no item in the sample covers. It also tests days already shown to be clean.\n\n**Test more days selected from September through December.** This is the answer. After interim testing, the service auditor covers the rest of the period, usually by selecting more items from the months after the interim test, so that the sample spans the whole year. Here that is 25 - 17 = 8 more days drawn from September through December. January through August is two thirds of the year, and 25 × 2/3 ≈ 17, so the split keeps the sample spread evenly.\n\n**Rely on management's statement that nothing changed after August.** Inquiry alone is never enough to support operating effectiveness, and a statement that nothing changed is not evidence that the review was performed on any particular day.\n\nIf the 8 added days are also clean, the 25 days across the year support the review. If one deviates, the service auditor investigates it like any other deviation.",
+      "followups": [
+        "What if the September through December days show a deviation?",
+        "Why did the interim sample stop at 17 days?",
+        "Who selects the days for the remaining months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00768.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how interim testing fits into a Type 2 examination.\n\nThe idea: service auditors often do much of their testing before the period ends, to spread the work out. That is fine, but a Type 2 opinion speaks for the whole period, so the testing has to as well. Whatever happened after the interim visit still has to be covered.\n\nThe rule: testing need not wait until the period ends. The service auditor often tests at an interim date and then covers the rest of the period, usually by selecting more items from the months after the interim test, so that the sample spans the whole period. Without that, nothing would show how the control operated in the last months. The service auditor selects the items itself, by a method that gives every item a chance of selection.\n\nApplied to Polar's daily backup review:\n\n| Part of the year | Share of the year | Days tested |\n|---|---|---:|\n| January through August (interim) | 8 of 12 months | 17 |\n| September through December (after year-end) | 4 of 12 months | 8 |\n| Whole year | | 25 |\n\nThe 17 interim days are roughly two thirds of the 25-day sample, matching the two thirds of the year they cover. The remaining 8 come from the last four months.\n\nSo before concluding, the service auditor tests more days selected from September through December, bringing the sample to 25 spread across the year. See [Selecting the Items](/isc/soc-engagements/evaluating-soc-2-controls#selecting-the-items).",
+      "followups": [
+        "How does the chapter's October interim example split its days?",
+        "Must the remaining days be selected at random?",
+        "Does a clean interim sample reduce the year-end testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00768.mcq-explain-choices": 1,
+    "MCQ-ISC-00768.mcq-concept": 1,
+    "MCQ-ISC-00768.mcq-remember": 1
+  }
+}

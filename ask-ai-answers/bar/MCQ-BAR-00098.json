@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00098",
+  "hash": "e3684fb92cc2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00098.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $189,000. The cost transferred to Finished Goods is the good units' own cost plus the cost of normal spoilage, which is part of what it takes to make them.\n\n**$180,000.** This transfers only the good units' own cost, 12,000 × $15.00. Normal spoilage of 5% × 12,000 = 600 units, or 600 × $15.00 = $9,000, is a cost of making the good units and goes with them to Finished Goods.\n\n**$183,000.** This adds the 200 units of abnormal spoilage instead of the 600 units of normal spoilage: (12,000 + 200) × $15.00. Abnormal spoilage is a loss of the period, not a cost of the good units.\n\n**$189,000.** This is the answer. Normal spoilage is 5% × 12,000 = 600 units, and (12,000 + 600) × $15.00 = $189,000, or $15.75 per good unit.\n\n**$192,000.** This adds all 800 spoiled units to the good units: 12,800 × $15.00. Only the 600 units of normal spoilage are a product cost; the other 200 are abnormal, and their $3,000 goes to a loss.\n\nThe $21,000 in October 31 work in process is there to distract. Those units have not reached inspection, so their cost is unaffected and none of it is transferred.",
+      "followups": [
+        "What entry transfers the good units to Finished Goods?",
+        "How much is the loss from abnormal spoilage?",
+        "Why is normal spoilage spread over the good units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00098.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where the cost of spoiled units goes when inspection is at the end of the process.\n\nWhen units fail inspection, the cost of the work done on them does not disappear. It has to land somewhere, and process costing sends it to one of two places:\n\n- **Normal spoilage**, the level an efficient process produces anyway, is part of the cost of making good units. Its cost rides along with the good units when they are transferred out.\n- **Abnormal spoilage**, beyond that level, is not part of what a good unit should cost, so it is charged to a loss in the period.\n\nWith inspection at the end, spoiled units are complete, and units still in process have not been inspected. So all the normal spoilage cost goes to the units completed, here to Finished Goods, since Assembly is the last step.\n\n| Panda, October | Units | Cost at $15.00 |\n|---|---:|---:|\n| Good units | 12,000 | $180,000 |\n| Normal spoilage: 5% × 12,000 | 600 | 9,000 |\n| **Transferred to Finished Goods ($15.75 per good unit)** | | **$189,000** |\n| Abnormal spoilage, a loss: 800 - 600 | 200 | $3,000 |\n\n```journal\nOctober 31, Year 2\nDr. Finished Goods[a] 189,000\nDr. Loss from Abnormal Spoilage[lo] 3,000\nCr. Work in Process (Assembly)[a] 192,000\n```\n\nThe transfer to Finished Goods is $189,000. See [Spoiled Units in Process Costing](/bar/business-analysis-historical/costing-methods#spoiled-units-in-process-costing).",
+      "followups": [
+        "Why are units still in process given no spoilage cost?",
+        "How is normal spoilage stated as a percentage?",
+        "What if all 800 spoiled units were normal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00098.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute normal spoilage.** 5% × 12,000 good units = 600 units.\n2. **Find abnormal spoilage.** 800 - 600 = 200 units.\n3. **Cost the good units.** 12,000 × $15.00 = $180,000.\n4. **Add the normal spoilage.** 600 × $15.00 = $9,000, so the transfer is $180,000 + $9,000 = $189,000.\n5. **Send the abnormal spoilage to a loss.** 200 × $15.00 = $3,000, not part of the transfer.\n6. **Leave ending work in process alone.** Its $21,000 has not reached inspection.\n\nThe answer is $189,000.\n\nA quick check: the transfer plus the loss should equal all the units inspected at full cost, 12,800 × $15.00 = $192,000 = $189,000 + $3,000.",
+      "followups": [
+        "What if normal spoilage were 2% of good units?",
+        "Where does the $3,000 loss appear?",
+        "Does the costing method change the spoilage treatment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00098.mcq-explain-choices": 1,
+    "MCQ-BAR-00098.mcq-concept": 1,
+    "MCQ-BAR-00098.mcq-steps": 1
+  }
+}

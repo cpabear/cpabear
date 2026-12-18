@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00123",
+  "hash": "e606334c4eb4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00123.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $780,000. Significant noncash investing and financing activities are left out of the statement and disclosed: the bond conversion, $300,000; the equipment acquired under the finance lease, $80,000; and the part of the building financed by the mortgage note, $400,000. $300,000 + $80,000 + $400,000 = $780,000.\n\n**$380,000.** This leaves out the building's $400,000 mortgage note: $300,000 + $80,000. The part of a purchase that the seller finances moves no cash, so it is disclosed. Only the $100,000 paid in cash is an investing outflow in the statement.\n\n**$480,000.** This leaves out the bond conversion: $80,000 + $400,000. Converting debt into common stock is a significant noncash financing activity, disclosed even though no cash changed hands.\n\n**$700,000.** This leaves out the finance lease: $300,000 + $400,000. Acquiring equipment by taking on a lease liability is a noncash investing and financing activity.\n\n**$780,000.** This is the answer.\n\nTwo items are there to distract. The $50,000 stock dividend only moves amounts within equity, so it is not reported at all. The $70,000 land purchase used cash, so it is an investing outflow in the statement itself, not a noncash disclosure.",
+      "followups": [
+        "Where does the $100,000 cash paid for the building go?",
+        "Are later principal payments on the mortgage note financing?",
+        "How would issuing stock for land be disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00123.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the disclosure of significant noncash investing and financing activities. Some transactions acquire assets or change debt and equity without any cash moving. They are excluded from the statement itself, because no cash changed hands, but they must be disclosed in a supplemental schedule or in the notes, so readers still see them. Common examples are converting bonds or preferred stock into common stock, acquiring an asset with a finance lease, and issuing stock for land or other assets.\n\nA purchase can be part cash and part noncash. Grizzly's building shows the split:\n\n```journal\nDr. Building[a] 500,000\nCr. Cash[a] 100,000\nCr. Mortgage note payable[l] 400,000\n```\n\nThe $100,000 credit to cash is an investing outflow in the statement. The $400,000 financed by the seller is noncash and is disclosed.\n\n| Transaction | Treatment |\n|---|---|\n| Bonds converted into common stock, $300,000 | Disclosed |\n| Equipment under a finance lease, $80,000 | Disclosed |\n| Building's mortgage note, $400,000 | Disclosed |\n| Building's cash payment, $100,000 | Investing outflow |\n| Land bought for cash, $70,000 | Investing outflow |\n| Stock dividend, $50,000 | Not reported |\n\nThe disclosure totals $780,000. A stock dividend is not on the list: it only moves amounts within equity, so it is not reported at all. See [Supplemental Disclosures](/far/financial-statement-presentation/statement-of-cash-flows#supplemental-disclosures).",
+      "followups": [
+        "Why not report noncash transactions in the statement itself?",
+        "How are later finance lease payments reported?",
+        "Is converting preferred stock into common stock disclosed too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00123.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask of each transaction whether cash moved.** Only noncash investing and financing activities go in the disclosure.\n2. **Bond conversion, $300,000.** Debt became equity with no cash: disclose.\n3. **Finance lease, $80,000.** Equipment acquired by taking on a lease liability, no cash: disclose.\n4. **Building, $500,000.** Split it. The $100,000 paid in cash is an investing outflow in the statement. The $400,000 mortgage note to the seller moved no cash: disclose $400,000.\n5. **Stock dividend, $50,000.** It only moves amounts within equity, so it is not reported at all: leave it out.\n6. **Land, $70,000.** Paid in cash, so it is an investing outflow in the statement: not part of the disclosure.\n7. **Add the disclosed amounts.** $300,000 + $80,000 + $400,000 = $780,000.\n\nOn the exam, split any purchase that is partly financed by the seller: the cash part goes in the statement and the financed part in the disclosure.",
+      "followups": [
+        "What if the building had been bought entirely with cash?",
+        "Must the noncash schedule appear on the statement's face?",
+        "Is exchanging one noncash asset for another disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00123.mcq-explain-choices": 1,
+    "MCQ-FAR-00123.mcq-concept": 1,
+    "MCQ-FAR-00123.mcq-steps": 1
+  }
+}

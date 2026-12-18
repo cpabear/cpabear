@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01204",
+  "hash": "1bbbad629958",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01204.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Checking each account's removal date in the order system.\" The removal step is tested where it takes effect, in the system itself.\n\n**Inspecting the closed ticket for each of the 9 accounts.** A closed ticket is the identity team's own record that it acted. It is not proof that the access is gone: a ticket can be closed by mistake, closed early, or closed for the wrong account. The service auditor checks in the system itself, not just in a ticket.\n\n**Inquiring of the identity team about how it removes access.** Inquiry alone never supports a conclusion on operating effectiveness. It describes the process but says nothing about whether these 9 marked accounts were actually removed on time.\n\n**Obtaining each owner's confirmation that access was removed.** The owners mark accounts; they do not remove them, so they are not in a position to know. A confirmation is still someone's word, and it does not show what the order system holds.\n\n**Checking each account's removal date in the order system.** This is the answer. The service auditor takes the 9 accounts the owners marked and checks the order system's own record that each was disabled or changed within 5 business days of the review. An account still active past the deadline would be an operating deviation in the review control, reported with the number of marked accounts tested.\n\nThe review half of the control (the right reviewer, a complete list, on time) was already tested, so this procedure completes the test of both halves.",
+      "followups": [
+        "How is a marked account still active after the deadline classified?",
+        "How does the service auditor know the review list was complete?",
+        "What if the control stopped at marking accounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01204.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a periodic access review is tested, and why the follow-through matters as much as the review.\n\nThe idea: an access review is detective. A manager reads a list of who has access and marks accounts that should not have it. Marking removes nothing, so until the access is actually taken away, the risk the review found is still open.\n\nThe rule: the service auditor tests both halves. For the review, it checks that the right person performed it on time and that the list was complete, generated from the system and covering every account. For the follow-through, it takes the accounts the reviewer marked and checks in the system itself, not just in a ticket, that each was removed by the deadline. A marked account still active after the deadline is an operating deviation in the review control. If the control as described stopped at marking, with no removal step, the gap would be in its design.\n\nApplied to Panda: the review half is done, since the right owners reviewed complete lists on time. For the 9 marked accounts, closed tickets, inquiry, and the owners' confirmations are all someone's word about the removal. The order system's own record of each account's removal date shows whether access was actually gone within 5 business days.\n\nSee [Following Up an Access Review](/isc/soc-engagements/soc-2-control-cases#following-up-an-access-review).",
+      "followups": [
+        "Why couldn't the quarterly review replace automatic removal in Case 3?",
+        "How would 2 accounts still active be reported?",
+        "What makes a review list complete?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01204.mcq-explain-choices": 1,
+    "MCQ-ISC-01204.mcq-concept": 1
+  }
+}

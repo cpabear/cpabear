@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01309",
+  "hash": "27429a42ef06",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01309.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Unfavorable; favorable. Each input cost splits into a price effect and a quantity effect, and each is unfavorable when it makes cost higher than standard.\n\n**Favorable; favorable.** The quantity half is right: Polar used fewer pounds than the standard allows, which lowers cost. But Polar paid more than the standard price per pound, so the price variance is unfavorable, not favorable.\n\n**Favorable; unfavorable.** This reverses both variances. It is the pattern of the opposite decision, buying a cheaper grade that wastes more. Here, the higher price makes the price variance unfavorable, and the lower waste makes the quantity variance favorable.\n\n**Unfavorable; favorable.** This is the answer. The price variance, AQ × (AP - SP), is positive because the actual price exceeds the standard, so it is unfavorable. The quantity variance, (AQ used - SQ allowed) × SP, is negative because Polar used less than its output allows, so it is favorable.\n\n**Unfavorable; unfavorable.** The price half is right, but the quantity variance cannot be unfavorable when production used fewer pounds than the standard quantity allowed for its output.\n\nThe two variances are linked: the purchasing manager's choice raised the price and lowered the usage. Judge the decision by both together. If the quantity savings exceed the price variance, the switch paid off, even though the purchasing report shows an unfavorable variance. Measuring the price variance at purchase does not change either sign; it only decides which pounds the price variance covers.",
+      "followups": [
+        "How would I tell if the switch saved money overall?",
+        "Who usually answers for the materials quantity variance?",
+        "Would measuring the price variance at use change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01309.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basic structure of a standard cost variance. A standard cost says how much of each input one unit of output should use and what each unit of input should cost. Comparing actual costs with the standard cost allowed for the actual output produces variances, and each input's variance splits in two:\n\n- **Price effect:** paying more or less per unit of input than standard. For materials, the price variance is AQ × (AP - SP).\n- **Quantity effect:** using more or less input than standard for the output achieved. The quantity variance is (AQ used - SQ allowed) × SP.\n\nA positive result is unfavorable (actual cost exceeded standard), and a negative result is favorable.\n\nApplied to Polar: the higher grade of resin cost more than the standard price per pound, so AP - SP is positive and the price variance is unfavorable. Because it tears less, production used fewer pounds than the standard allows for the units made, so AQ used - SQ allowed is negative and the quantity variance is favorable. Pricing the quantity variance at standard keeps the higher price out of it, so each variance tells its own story: purchasing paid more, and production wasted less.\n\nThe chapter introduces this split in [Standard Costs](/bar/business-analysis-historical/variance-analysis#standard-costs) and builds the formulas in [Direct Materials Variances](/bar/business-analysis-historical/variance-analysis#direct-materials-variances).",
+      "followups": [
+        "Why is the quantity variance priced at the standard price?",
+        "What is the difference between ideal and attainable standards?",
+        "Can the labor rate and efficiency variances be linked similarly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01309.mcq-explain-choices": 1,
+    "MCQ-BAR-01309.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00461",
+  "hash": "85085a600df7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00461.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,870. For a self-employed owner, the SEP limit works out to 20% of net self-employment earnings after the deduction for half of SE tax: 20% × ($80,000 - $5,652) = 20% × $74,348 = $14,870.\n\n**$14,870.** This is the answer. A SEP allows contributions of up to 25% of compensation, but a self-employed owner's compensation is reduced by the contribution itself. A contribution equal to 25% of what is left after it works out to 20% of the amount before it, since 25% ÷ 125% = 20%.\n\n**$16,000.** This takes 20% of net profit: 20% × $80,000 = $16,000. It skips the first reduction: the base is net profit less the $5,652 deduction for half of SE tax.\n\n**$18,587.** This uses the right base with the wrong rate: 25% × $74,348 = $18,587. The 25% rate applies to an employee's compensation. For a self-employed owner, the contribution reduces its own base, so the effective rate is 20%.\n\n**$20,000.** This makes both mistakes: 25% of net profit, $80,000 × 25% = $20,000.\n\nThe $3,000 of savings account interest is there to distract. It is not earned income from the business, so it does not raise the limit.",
+      "followups": [
+        "How was Felix's $11,304 of SE tax computed?",
+        "What other retirement plans could Felix use?",
+        "Is the SEP contribution deducted above the line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00461.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the SEP contribution limit for a self-employed owner, and why it is 20% rather than 25%.\n\nA SEP allows contributions of up to 25% of compensation. For a sole proprietor, the owner's compensation is net self-employment earnings after two reductions: the deduction for half of SE tax, and the SEP contribution itself. Because the contribution comes out of its own base, the rate circles back on itself. If the contribution is 25% of what remains after it, then 1.25 × the contribution = 25% of the earnings before it, so the contribution is 20% of those earnings.\n\nThat gives the rule to know: the limit is 20% of net self-employment earnings after subtracting the deduction for half of SE tax.\n\n| Step | Amount |\n|---|---:|\n| Net profit | $80,000 |\n| Less: deduction for half of SE tax | (5,652) |\n| Base | $74,348 |\n| SEP limit: 20% × $74,348 | $14,870 |\n\nThe check works: 25% × ($74,348 - $14,870) = 25% × $59,478 = $14,869.50, the same contribution after rounding. Felix deducts it as an adjustment. The $3,000 of interest is not earnings from the business, so it plays no part. See [Self-Employed Adjustments](/reg/taxation-of-individuals/adjustments-and-deductions#self-employed-adjustments).",
+      "followups": [
+        "Do the SEP dollar limits change each year?",
+        "What if Felix's net profit were $150,000?",
+        "Can Felix also deduct his health insurance premiums?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00461.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net profit from the business.** $80,000. The $3,000 of interest is not self-employment income, so leave it out.\n2. **Subtract the deduction for half of SE tax.** The stem gives it: $5,652, half of $11,304. $80,000 - $5,652 = $74,348.\n3. **Apply the self-employed rate.** Use 20%, not 25%, because the contribution reduces its own base: 20% × $74,348 = $14,869.60.\n4. **Round.** $14,870.\n5. **Check it.** 25% × ($74,348 - $14,870) = 25% × $59,478 = $14,869.50, the same contribution after rounding.\n\nThe answer is $14,870. On the exam, when a question gives a sole proprietor's net profit and SE tax, subtract half the SE tax first, then take 20%.",
+      "followups": [
+        "What rate applies to an employee's compensation instead?",
+        "What if Felix's SE tax deduction were $6,000?",
+        "What if Felix's net profit were $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00461.mcq-explain-choices": 1,
+    "MCQ-REG-00461.mcq-concept": 1,
+    "MCQ-REG-00461.mcq-steps": 1
+  }
+}

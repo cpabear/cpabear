@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00714",
+  "hash": "45a1e693134c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00714.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,550: $4,000 of organizational costs, a $2,000 start-up deduction, and $2,550 of start-up amortization.\n\n**$8,550.** This is the answer. The $4,000 of organizational costs is within the $5,000 limit, so all of it is deducted, with nothing left to amortize. Start-up costs of $53,000 exceed $50,000 by $3,000, which reduces their first-year deduction to $5,000 - $3,000 = $2,000. The remaining $53,000 - $2,000 = $51,000 is amortized over 180 months from April: $51,000 ÷ 180 × 9 = $2,550. Total: $4,000 + $2,000 + $2,550 = $8,550.\n\n**$8,650.** This amortizes all $53,000 of start-up costs: $53,000 ÷ 180 × 9 = $2,650, for $4,000 + $2,000 + $2,650. The $2,000 deducted in the first year comes out first, so only $51,000 is amortized.\n\n**$9,400.** This takes 12 months of amortization: $51,000 ÷ 180 × 12 = $3,400, for $4,000 + $2,000 + $3,400. Amortization starts in April, the month Kodiak began business, so 2026 gets April through December, 9 months.\n\n**$11,400.** This takes the full $5,000 start-up deduction and amortizes the other $48,000: $48,000 ÷ 180 × 9 = $2,400, for $4,000 + $5,000 + $2,400. Start-up costs over $50,000 reduce the deduction dollar for dollar, here by $3,000.\n\nThe $12,000 of broker commissions is a syndication cost, never deductible or amortizable, so it is in none of the totals.",
+      "followups": [
+        "What if Kodiak had begun business on January 1?",
+        "Are the organizational and start-up limits figured separately?",
+        "What kinds of costs count as start-up costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00714.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three rules for the costs of getting a partnership started.\n\nOrganizational costs (forming the partnership) and start-up costs (getting ready to operate) are two separate categories with the same treatment: up to $5,000 of each is deducted in the year business begins, and the rest is amortized over 180 months, starting with the month business begins. Each $5,000 deduction is reduced dollar for dollar by the amount by which that category's costs exceed $50,000. Syndication costs, the costs of selling interests, are never deductible or amortizable.\n\n| Category | Kodiak's costs | First-year deduction | 2026 amortization | 2026 total |\n|---|---:|---:|---:|---:|\n| Organizational | $4,000 | $4,000 | $0 | $4,000 |\n| Start-up | 53,000 | 2,000 | 2,550 | 4,550 |\n| Syndication | 12,000 | 0 | 0 | 0 |\n| Total | | | | $8,550 |\n\nThe start-up deduction is $5,000 - ($53,000 - $50,000) = $2,000. The $51,000 left is amortized for April through December: $51,000 ÷ 180 × 9 = $2,550. That is why the answer is $8,550. See [Organizational and start-up costs](/reg/taxation-of-entities/general-partnership#organizational-and-start-up-costs).",
+      "followups": [
+        "What if organizational costs had been $7,000?",
+        "Which costs count as organizational rather than start-up?",
+        "What if start-up costs had reached $55,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00714.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** Organizational: $4,000. Start-up: $53,000. The $12,000 of broker commissions for selling interests is a syndication cost.\n2. **Drop the syndication costs.** They are never deductible or amortizable.\n3. **Organizational costs.** $4,000 is within the $5,000 limit, so deduct all $4,000.\n4. **Start-up deduction.** $53,000 - $50,000 = $3,000 over the threshold, so the deduction is $5,000 - $3,000 = $2,000.\n5. **Start-up amortization.** $53,000 - $2,000 = $51,000, over 180 months from April. April through December is 9 months: $51,000 ÷ 180 × 9 = $2,550.\n6. **Add them.** $4,000 + $2,000 + $2,550 = $8,550.\n\nOn the exam, amortize what is left after the first-year deduction, never the full cost.",
+      "followups": [
+        "What is the monthly start-up amortization after 2026?",
+        "What if Kodiak had begun business on October 1?",
+        "What if start-up costs had been $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00714.mcq-explain-choices": 1,
+    "MCQ-REG-00714.mcq-concept": 1,
+    "MCQ-REG-00714.mcq-steps": 1
+  }
+}

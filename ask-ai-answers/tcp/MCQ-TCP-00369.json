@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00369",
+  "hash": "e8b0172065c0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00369.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $30,000. In a nonliquidating distribution, property takes the partnership's basis, limited to the partner's outside basis, and outside basis falls by the basis the property takes.\n\n**$30,000; $10,000.** This gives the land the right basis but reduces Sarah's outside basis by the land's $50,000 FMV: $60,000 - $50,000 = $10,000. Outside basis falls by the basis she takes in the land, $30,000, not by its value.\n\n**$30,000; $30,000.** This is the answer. The land takes the lesser of Grizzly's $30,000 inside basis or Sarah's $60,000 outside basis: $30,000. Her outside basis then falls by that amount: $60,000 - $30,000 = $30,000. No cash is distributed, so she recognizes no gain.\n\n**$50,000; $10,000.** This gives the land its FMV, the basis a shareholder takes in property a corporation distributes. A partner instead takes the partnership's basis, so the land's $20,000 of appreciation stays in its basis and is taxed when Sarah sells it.\n\n**$60,000; $0.** This assigns all of Sarah's outside basis to the land. That happens only in a liquidating distribution, where the partner's whole basis must go somewhere. Sarah's interest continues, so she keeps the $30,000 the land does not take.\n\nSarah's 25% share of profits is there to distract. A distribution's tax result depends on the bases involved, not on the partner's percentage.",
+      "followups": [
+        "What if Sarah's outside basis were only $20,000?",
+        "When does Sarah pay tax on the land's appreciation?",
+        "Does Grizzly recognize gain on distributing appreciated land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00369.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis a partner takes in property received in a nonliquidating distribution.\n\nA partnership distribution is treated as the partner taking back part of her investment, not as a sale. So neither side recognizes gain or loss, and the partnership's basis in the property carries over to the partner. The partner's outside basis then falls by that carried-over basis, so the total basis between the property and the interest stays the same. Any appreciation simply waits in the property.\n\nThe rule for property in a nonliquidating distribution:\n\n| Item | Rule |\n|---|---|\n| Gain or loss | None, unless cash exceeds outside basis |\n| Partner's basis in the property | **Lesser of** the partnership's inside basis or the partner's outside basis after any cash |\n| Partner's outside basis after | Reduced by the basis the property takes |\n\nApplied to Sarah:\n\n| | Amount |\n|---|---:|\n| Outside basis before | $60,000 |\n| Land's basis: lesser of $30,000 inside or $60,000 outside | (30,000) |\n| Outside basis after | $30,000 |\n\nThe land keeps its $20,000 of built-in gain ($50,000 FMV - $30,000 basis), taxed if Sarah sells it later. So the answer is $30,000; $30,000. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/partnerships#nonliquidating-distributions).",
+      "followups": [
+        "What if the land's FMV were below its basis?",
+        "What if Grizzly had also distributed $40,000 of cash?",
+        "Does Sarah's holding period in the land include Grizzly's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00369.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for cash.** None is distributed and Grizzly has no liabilities, so there is nothing to compare with basis for gain.\n2. **Find the land's basis to Sarah.** The lesser of Grizzly's $30,000 inside basis or Sarah's $60,000 outside basis: $30,000.\n3. **Reduce outside basis.** $60,000 - $30,000 = $30,000.\n4. **Confirm no gain or loss.** Sarah recognizes none, and neither does Grizzly. The land's $50,000 FMV does not enter.\n5. **Answer in the order asked.** Land, then outside basis: $30,000; $30,000.\n\nAnswer: $30,000; $30,000.\n\nOutside basis falls by what the property takes, never by its FMV. Check that the two bases after the distribution add back to the $60,000 Sarah started with.",
+      "followups": [
+        "What if the land's inside basis were $80,000?",
+        "What if the distribution liquidated Sarah's interest?",
+        "What if Sarah sold the land for $55,000 next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00369.mcq-explain-choices": 1,
+    "MCQ-TCP-00369.mcq-concept": 1,
+    "MCQ-TCP-00369.mcq-steps": 1
+  }
+}

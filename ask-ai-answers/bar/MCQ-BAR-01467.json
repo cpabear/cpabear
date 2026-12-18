@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01467",
+  "hash": "f6bfe9458d9c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01467.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the value of Cub's assembled workforce. Goodwill holds only what cannot be assigned to identifiable assets, and an assembled workforce is not identifiable.\n\nAn intangible is identifiable when it arises from contractual or legal rights or can be separated from the business and sold. Anything identifiable is recognized at fair value apart from goodwill, whether or not the acquiree ever recorded it.\n\n**Assembled workforce.** This is the answer. A trained team of employees is valuable, but Bear does not own the employees, no contract or legal right gives Bear the workforce as an asset, and it cannot be sold apart from the business. Its value is one of the things goodwill stands for, along with expected synergies, going-concern value, and future customers not yet under contract.\n\n**Customer relationships under existing contracts.** These arise from contracts, so they are identifiable and recognized as a separate intangible, usually finite-lived and amortized. The mistake is lumping all customer value into goodwill. Only future customers not yet under contract are part of goodwill.\n\n**Trade name that Cub never recorded.** Cub developed the name internally, so it was never on Cub's books. That does not matter to Bear: the name is protected by legal rights and can be sold, so Bear recognizes it at fair value.\n\n**Broadcast license routinely renewed.** A license arises from legal rights, so it is identifiable. Routine renewal at little cost makes it indefinite-lived, so it is not amortized, but it is still a separate asset, not goodwill.",
+      "followups": [
+        "Would a noncompetition agreement be separate from goodwill?",
+        "Can a private company subsume customer relationships into goodwill?",
+        "How is goodwill computed once the assets are identified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01467.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what goodwill is, and what it is not.\n\nWhen Bear buys a business, it pays for everything the business brings. Some of that can be named and valued on its own: buildings, customer contracts, trade names, licenses. The rest, the value of a working business with trained people, synergies, and customers still to come, cannot be pinned to any one asset. That leftover is goodwill.\n\nThe rule (ASC 805): goodwill arises only in a business combination and is the part of the price that cannot be assigned to identifiable assets. An intangible is identifiable if it arises from contractual or legal rights or can be separated from the business. Identifiable intangibles are recognized at fair value even if the acquiree never recorded them. Goodwill represents an assembled workforce, expected synergies, going-concern value, and future customers not yet under contract.\n\nApplied to Cub Entertainment:\n\n| Item | Identifiable? | Treatment |\n|---|---|---|\n| Assembled workforce | No | Part of goodwill |\n| Customer relationships under contract | Yes, contractual | Separate asset |\n| Unrecorded trade name | Yes, legal rights | Separate asset |\n| Broadcast license | Yes, legal rights | Separate asset, indefinite-lived |\n\nSo only the workforce stays in goodwill. Bear is a public business entity, so it cannot use the private company election to subsume customer relationships into goodwill.\n\nSee [Goodwill and Its Initial Measurement](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#goodwill-and-its-initial-measurement) in the chapter.",
+      "followups": [
+        "What if the price is below the net assets' fair value?",
+        "Is internally generated goodwill ever recognized?",
+        "Why is goodwill not amortized by a public company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01467.mcq-explain-choices": 1,
+    "MCQ-BAR-01467.mcq-concept": 1
+  }
+}

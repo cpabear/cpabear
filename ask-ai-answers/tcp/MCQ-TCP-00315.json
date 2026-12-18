@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00315",
+  "hash": "86cc7c66e138",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00315.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $200,000 gain. The group used Kodiak Realty's $250,000 of losses, so the investment adjustments take Bear Co.'s $100,000 basis down to ($150,000), an excess loss account. On the sale, Bear Co.'s gain is the $50,000 price plus the $150,000 account.\n\n**$50,000 loss.** This uses Bear Co.'s original $100,000 basis: $50,000 - $100,000. But the group deducted Kodiak Realty's losses against the other members' income in 2026 and 2027, and each year's investment adjustment reduced the basis by the losses used. Ignoring those adjustments would let the group deduct the same losses twice, once on the return and again as a loss on the stock.\n\n**$50,000 gain.** This stops the basis at zero, then subtracts nothing: $50,000 - $0. In a consolidated group, basis in a member's stock can go below zero. The negative amount, the excess loss account, does not disappear; it is taken into income when the stock is sold.\n\n**$150,000 gain.** This is the excess loss account alone. Bear Co. also receives $50,000 from the buyer, and that amount realized is gain too, since basis is below zero.\n\n**$200,000 gain.** This is the answer. Basis: $100,000 - $250,000 = ($150,000). Gain: $50,000 - (-$150,000) = $50,000 + $150,000 = $200,000.\n\nThe total makes sense from the group's side. It deducted $250,000 of Kodiak Realty's losses but invested only $100,000 and got $50,000 back, a net economic loss of $50,000. Recapturing $200,000 on the sale leaves the group with exactly that $50,000 net deduction ($250,000 - $200,000).",
+      "followups": [
+        "What if the group had not used all the losses?",
+        "What if the sale price were $200,000?",
+        "What triggers an excess loss account besides a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00315.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests negative basis in a subsidiary's stock, the **excess loss account**.\n\nIn plain English, when a subsidiary's losses are used on the group's return, the parent has already had the tax benefit of them. Its basis in the subsidiary's stock must fall by the same amount, or the parent could claim the losses a second time as a loss on the stock. If the losses are larger than the parent's investment, basis keeps falling past zero, and that negative amount waits to be recaptured.\n\nThe rules from the chapter:\n\n1. The parent's basis falls by the subsidiary's taxable loss, to the extent the group uses it.\n2. If the negative adjustments exceed the basis, the result is negative basis, an **excess loss account**.\n3. The excess loss account is taken into income if the parent sells the stock or the subsidiary leaves the group.\n\n| Bear Co.'s basis in Kodiak Realty | Amount |\n|---|---:|\n| Start of 2026 | $100,000 |\n| Losses the group used, 2026 and 2027 | (250,000) |\n| End of 2027: excess loss account | ($150,000) |\n\nOn the sale for $50,000, the gain is the amount realized less a negative basis: $50,000 + $150,000 = $200,000. Without the rule, the group would have deducted the losses once against the other members' income and again as a loss on the stock. See [Basis in Subsidiary Stock](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
+      "followups": [
+        "What if part of the loss were still a CNOL?",
+        "How do dividends create an excess loss account?",
+        "What if Bear Co. sold only part of the stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00315.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with Bear Co.'s basis.** $100,000 at the start of 2026.\n2. **Reduce it for losses the group used.** $250,000 over 2026 and 2027.\n3. **Compute the ending basis.** $100,000 - $250,000 = ($150,000), an excess loss account. Do not stop at zero.\n4. **Compute the gain on the sale.** Amount realized less basis: $50,000 - (-$150,000) = $200,000.\n\nAnswer: $200,000 gain.\n\nTreat an excess loss account as a negative number in the gain formula. Subtracting a negative basis adds it to the price, which is the step the $150,000 choice leaves out.",
+      "followups": [
+        "What if Bear Co. sold the stock for $0?",
+        "What if Kodiak Realty had $60,000 of income in 2027?",
+        "How would a dividend from Kodiak Realty change the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00315.mcq-explain-choices": 1,
+    "MCQ-TCP-00315.mcq-concept": 1,
+    "MCQ-TCP-00315.mcq-steps": 1
+  }
+}

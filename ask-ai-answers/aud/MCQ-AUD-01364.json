@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01364",
+  "hash": "8fe816e7ef4c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01364.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Material, because in total they exceed overall materiality.\" Materiality judges misstatements individually or in the aggregate, so the auditor adds up the uncorrected misstatements and compares the total with overall materiality.\n\n**Not material, below overall materiality.** Each misstatement is indeed below $100,000, and none would be material by itself. The mistake is stopping there. The definition covers misstatements that would influence users \"individually or in the aggregate,\" and these three all push pretax income the same way, adding up to $110,000.\n\n**Not material, below performance materiality.** This uses the wrong amount for the wrong job. Performance materiality ($70,000) is used to plan and perform procedures, with a cushion for misstatements the audit does not detect. At the end, the uncorrected misstatements are evaluated, in total, against overall materiality.\n\n**Material, in total above overall materiality.** This is the answer: $45,000 + $35,000 + $30,000 = $110,000, which is more than overall materiality of $100,000. All three overstate pretax income, so nothing offsets.\n\n**Material, above the clearly trivial amount.** Clearing the $5,000 threshold only means a misstatement is accumulated and evaluated with the others. Clearly trivial is not another way of saying immaterial, and exceeding it does not make a misstatement material.\n\n| Amount | What it is for | Role here |\n|---|---|---|\n| Overall materiality, $100,000 | Evaluating the total of uncorrected misstatements | Decides the question |\n| Performance materiality, $70,000 | Planning and performing procedures | None at this stage |\n| Clearly trivial, $5,000 | Deciding which misstatements to accumulate | All three are accumulated |",
+      "followups": [
+        "What if one misstatement understated pretax income instead?",
+        "Could a single small misstatement be material by its nature?",
+        "Why is performance materiality not used to evaluate misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01364.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the aggregation side of materiality. A misstatement does not have to be large on its own to matter: several small ones can add up to an amount that would change a user's decisions.\n\nThe rule: misstatements, including omissions, are material if there is a substantial likelihood that, individually or in the aggregate, they would influence the judgment made by a reasonable user based on the financial statements. Materiality is judged in the context of the financial statements as a whole, from the viewpoint of users as a group. That is why the auditor accumulates misstatements above the clearly trivial amount and, at the end, evaluates the uncorrected ones together against overall materiality.\n\nApplied to Panda: each misstatement ($45,000, $35,000, and $30,000) is below overall materiality of $100,000, and none has any qualitative significance. But all three overstate pretax income, so their effects add: $45,000 + $35,000 + $30,000 = $110,000. That total is more than $100,000, so the uncorrected misstatements are material in the aggregate. Performance materiality of $70,000 plays no part in this evaluation; it was used to design the procedures that found the misstatements.\n\nThe chapter's section on [What Materiality Means](/aud/audit-planning-and-risk-assessment/materiality#what-materiality-means) sets out the definition and its key features.",
+      "followups": [
+        "How does the PCAOB word its definition of materiality?",
+        "Whose viewpoint does the auditor use to judge materiality?",
+        "What if Panda corrects the $45,000 misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01364.mcq-explain-choices": 1,
+    "MCQ-AUD-01364.mcq-concept": 1
+  }
+}

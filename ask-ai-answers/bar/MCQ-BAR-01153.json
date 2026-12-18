@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01153",
+  "hash": "cf47656ed637",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01153.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $1,500,000 net pension asset. The plan's fiduciary net position exceeds its total pension liability, so the collective result is a net pension asset, and Bear, as a cost-sharing employer, reports its 3% share of it.\n\n**$0.** This reports nothing because the plan holds more than it owes. An employer reports its share of the difference either way: a net pension liability when the total pension liability is larger, a net pension asset when the fiduciary net position is larger.\n\n**$1,500,000 net pension asset.** This is the answer. The collective difference is $800,000,000 - $850,000,000 = -$50,000,000, a net pension asset of $50,000,000. Bear's share is $50,000,000 × 3% = $1,500,000.\n\n**$1,500,000 net pension liability.** This has the right amount but reverses the sign. The fiduciary net position is the larger balance, so the plan holds more than enough to cover the benefits attributed to past service, and Bear's share is an asset, not a liability.\n\n**$24,000,000 net pension liability.** This is Bear's share of the total pension liability alone: $800,000,000 × 3%. The net amount subtracts the plan's fiduciary net position; Bear's share of that is $850,000,000 × 3% = $25,500,000, which more than offsets the $24,000,000.",
+      "followups": [
+        "Which statement reports the net pension asset?",
+        "How is Bear's 3% proportion determined?",
+        "What if the plan later became underfunded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01153.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to the GASB 68 formula when a plan is overfunded.\n\nThe idea: the net pension liability is a shortfall, what the plan owes minus what it holds. If the plan holds more than it owes, the shortfall turns into a surplus, and the employer reports an asset.\n\nThe rule:\n\n$$\n\\text{Net Pension Liability} = \\text{Total Pension Liability} - \\text{Plan Fiduciary Net Position}\n$$\n\nA positive result is a net pension liability; a negative result is a **net pension asset**. An employer in a **cost-sharing** plan reports its **proportionate share** of the collective amount, usually based on its share of contributions.\n\n| Step | Amount |\n|---|--:|\n| Collective total pension liability | $800,000,000 |\n| Less plan fiduciary net position | (850,000,000) |\n| Collective net pension asset | $50,000,000 |\n| Bear's proportion | 3% |\n| **Bear's net pension asset** | **$1,500,000** |\n\nSo Bear reports a $1,500,000 net pension asset in its government-wide statement of net position. See [Recognition](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition).",
+      "followups": [
+        "What if the total pension liability rose to $900,000,000?",
+        "How does a single-employer plan's calculation differ?",
+        "What measures the plan's fiduciary net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01153.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Subtract the fiduciary net position from the total pension liability.** $800,000,000 - $850,000,000 = -$50,000,000.\n2. **Read the sign.** A negative result means the plan holds more than the benefits attributed to past service: a collective net pension asset of $50,000,000.\n3. **Apply Bear's proportion.** As a cost-sharing employer, Bear reports its share: $50,000,000 × 3% = $1,500,000.\n4. **Label it.** Bear reports a $1,500,000 net pension asset in its government-wide statement of net position.\n\nThe answer is $1,500,000 net pension asset.\n\nAs a check, Bear's share of each balance is $800,000,000 × 3% = $24,000,000 and $850,000,000 × 3% = $25,500,000, and the larger fiduciary share leaves a $1,500,000 asset. On the exam, when an asset and a liability are offered at the same amount, decide the label before the number.",
+      "followups": [
+        "Would a deferred outflow still arise for later contributions?",
+        "What would Bear report if its share were 5%?",
+        "Is a net pension asset part of total indebtedness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01153.mcq-explain-choices": 1,
+    "MCQ-BAR-01153.mcq-concept": 1,
+    "MCQ-BAR-01153.mcq-steps": 1
+  }
+}

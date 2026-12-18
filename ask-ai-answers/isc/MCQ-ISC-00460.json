@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00460",
+  "hash": "b0f06f91cf50",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00460.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is cross-site request forgery. Hidden code on an unrelated page made the customer's own browser send a request to Kodiak's portal, and the portal accepted it because it came with the customer's valid session cookie.\n\n**Session hijacking.** Session hijacking steals or predicts a session token so the attacker can act as the user. The stem says the attacker never learned the customer's password or session token. The customer's own browser sent the request.\n\n**Cross-site request forgery.** This is the answer. CSRF tricks a logged-in user's browser into performing an action the user did not intend. The customer was signed in to the portal in one tab; the hidden code in another tab made the browser send a request to change the shipping address, and the request arrived with the customer's valid session cookie. The portal saw a valid session and carried it out.\n\n**Cross-site scripting (XSS).** XSS injects a script into the target site's own pages so that other users' browsers run it there. Here the hidden code sat on an unrelated website and sent a forged request to Kodiak's portal; nothing was injected into the portal's pages.\n\n**Replay attack.** A replay attack captures a valid message and sends it again later. This request was new, created by the hidden code and sent by the customer's browser; nothing was captured or resent.\n\nThe detail that the attacker never learned the password or token is what separates CSRF from session hijacking: CSRF does not need to steal the session, only to borrow it.",
+      "followups": [
+        "How is session hijacking carried out?",
+        "Which attacks target the database instead of the browser?",
+        "How does XSS lead to stolen session tokens?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00460.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests cross-site request forgery and how it differs from the other web application attacks.\n\nWeb applications usually keep a user signed in with a session token, often held in a cookie that goes along with each request to that site. CSRF takes advantage of that. The attacker does not need to steal the token. Instead, hidden code on another page makes the user's browser send a request to the site where the user is signed in. The request arrives with the session cookie, the site sees a valid session, and it carries out an action the user never intended.\n\nThe chapter's web attacks are easiest to tell apart by what the attacker needs and where the code runs:\n\n| Attack | What happens |\n|---|---|\n| Cross-site request forgery | The user's own browser is tricked into sending a request the user did not intend |\n| Session hijacking | The attacker steals or predicts the session token and acts as the user |\n| Cross-site scripting | The attacker injects a script into the site's own pages, which other users' browsers run |\n| Replay attack | The attacker captures a valid message and resends it later |\n\nThe Kodiak customer was signed in to the portal in one tab and opened an unrelated site in another. Hidden code on that site made the browser send a request to change the shipping address, and the portal accepted it because the valid session cookie came with it. The attacker never learned the password or the token, so it is not session hijacking; nothing was injected into the portal's pages, so it is not XSS; and nothing was captured and resent, so it is not a replay. It is cross-site request forgery. See [Web Application and Mobile Device Attacks](/isc/security/threats-and-attacks#web-application-and-mobile-device-attacks).",
+      "followups": [
+        "How does SQL injection differ from these web attacks?",
+        "Why is input validation the defense against XSS?",
+        "Can session hijacking follow an XSS attack?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00460.mcq-explain-choices": 1,
+    "MCQ-ISC-00460.mcq-concept": 1,
+    "MCQ-ISC-00460.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00820",
+  "hash": "aee0d8d17c88",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00820.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a database server. A database server stores and manages the data that applications use, and Polar's second computer holds the general ledger balances that the accounting module reads and updates.\n\n**A database server.** This is the answer. The ERP's accounting module does its processing on the first computer, but the balances themselves live on the second. Storing and managing an application's data is a database server's job, which is why the auditor's question about who can change the balances directly points here.\n\n**An application server.** An application server runs business applications such as ERP or CRM software. That describes the first computer, which runs the accounting module and processes journal entries as users post them. The mistake is mixing up the machine that runs the program with the machine that holds its data.\n\n**A file server.** A file server provides central storage for documents, such as workpapers and financial reports. Ledger balances are data that an application reads and updates, not documents saved in shared folders.\n\n**A web server.** A web server delivers web pages and web applications to users. That is the third computer, which delivers Polar's customer ordering portal.\n\n| Polar's computer | What it does | Server type |\n|---|---|---|\n| First | Runs the accounting module | Application server |\n| Second | Stores and manages ledger balances | Database server |\n| Third | Delivers the customer portal | Web server |",
+      "followups": [
+        "What is a virtual machine?",
+        "Why does virtualization concentrate risk on one host?",
+        "Who could change ledger balances without using the application?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00820.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the types of servers and what each one does. A server is a computer, or a program, that provides data or services to other computers, called clients, over a network. Organizations split the work among servers with different jobs, and knowing each one's job tells an auditor where the data lives and where the controls must be.\n\nThe chapter lists five common types:\n\n- **Application servers** run business applications such as ERP or CRM software.\n- **Database servers** store and manage the data those applications use.\n- **Web servers** deliver web pages and web applications to users.\n- **File servers** provide central storage for documents.\n- **Mail servers** send, receive, and store email.\n\nApplied to Polar: the first computer runs the accounting module and processes entries, so it is an application server. The second stores and manages the general ledger balances the module reads and updates, so it is a database server. The third delivers the customer portal, so it is a web server. The auditor's interest in who can change balances directly points to the database server, because someone with rights there could alter the data without going through the application.\n\nAny of these can be a physical machine or a virtual machine running under a hypervisor. The type depends on the job, not the hardware.\n\nSee [Servers](/isc/information-systems/it-infrastructure#servers).",
+      "followups": [
+        "How is a virtual server different from a physical one?",
+        "What controls protect a database server?",
+        "Can one physical host run several types of server?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00820.mcq-explain-choices": 1,
+    "MCQ-ISC-00820.mcq-concept": 1
+  }
+}

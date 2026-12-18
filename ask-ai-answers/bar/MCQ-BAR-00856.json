@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00856",
+  "hash": "29b6317f4733",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00856.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $300,000. The general fund reports neither the police cars nor the note, so buying the cars is a capital outlay expenditure and the borrowing is an other financing source.\n\n**$0; $0.** This records the transactions the way the government-wide statements do: the cars as a capital asset and the note as a liability, with nothing flowing through the operating statement. A governmental fund uses the current financial resources focus and reports neither capital assets nor long-term debt.\n\n**$30,000; $300,000.** This gets the note right but expenses the cars through depreciation: $300,000 / 5 years × 6/12 = $30,000. A governmental fund does not depreciate anything. It reports the full $300,000 purchase price as an expenditure when the cars are bought.\n\n**$300,000; $0.** This gets the purchase right but treats the note as a liability of the general fund. A three-year note is long-term debt, which a governmental fund leaves to the government-wide statements, so the $300,000 borrowed is an other financing source.\n\n**$300,000; $300,000.** This is the answer. The two entries offset, so fund balance does not change:\n\n```journal\nJul 1, Year 2\nDr. Cash[a] 300,000\nCr. Other Financing Sources: Note Proceeds[ofs] 300,000\n```\n\n```journal\nJul 1, Year 2\nDr. Expenditures: Capital Outlay[xp] 300,000\nCr. Cash[a] 300,000\n```\n\nThe $100,000 principal payment due July 1, Year 3, is there to distract: it is a Year 3 debt service expenditure, recognized when due. The five-year useful life matters only government-wide, for depreciation.",
+      "followups": [
+        "How is the July 1, Year 3, payment reported?",
+        "What would governmental activities report for the cars?",
+        "What if the note were due in six months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00856.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the current financial resources measurement focus, the idea that sets governmental funds apart.\n\nA governmental fund asks a short-term question: what financial resources came in and went out this year, and what is left to spend? Police cars are not a resource the city can spend, and a note repaid over three years is not paid from this year's resources. So the fund leaves both off its balance sheet and reports only the flows:\n\n| Transaction | General fund (modified accrual) | Government-wide (full accrual) |\n|---|---|---|\n| Borrow $300,000 on a 3-year note | Other financing source, $300,000 | Note payable, $300,000 |\n| Buy police cars for $300,000 | Capital outlay expenditure, $300,000 | Capital asset, depreciated over 5 years |\n| Pay $100,000 of principal | Debt service expenditure in Year 3, when due | Reduces the note payable |\n\nThe rule: under the current financial resources focus, capital assets are not reported, so purchases are expenditures, and long-term debt is not reported, so borrowing is an other financing source. What is left over is fund balance, not net position.\n\nBear City's two Year 2 transactions therefore produce $300,000 of expenditures and $300,000 of other financing sources. They cancel out, leaving fund balance unchanged, which is why the answer is $300,000; $300,000. See [Measurement Focus and Basis of Accounting](/bar/governmental-financial-statements/governmental-funds-financial-statements#measurement-focus-and-basis-of-accounting).",
+      "followups": [
+        "Why isn't the note a liability of the general fund?",
+        "How does the reconciliation adjust for the police cars?",
+        "Does a governmental fund ever report depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00856.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the measurement focus.** The general fund is a governmental fund: current financial resources, modified accrual. It reports no capital assets and no long-term debt.\n2. **Classify the borrowing.** The note runs three years, so it is long-term debt, reported only government-wide. In the fund, the $300,000 received is an other financing source.\n3. **Classify the purchase.** The cars are capital assets, which the fund does not report. The $300,000 paid is a capital outlay expenditure in Year 2, all at once, with no depreciation.\n4. **Set aside what belongs elsewhere.** The $100,000 of principal is due July 1, Year 3, so it is a Year 3 debt service expenditure. The five-year life matters only for government-wide depreciation.\n5. **Answer in the order asked.** Expenditures, then other financing sources: $300,000; $300,000.\n\nOn the exam, check the term of any borrowing first. Long-term debt is an other financing source in the fund; short-term debt is a fund liability.",
+      "followups": [
+        "What if the city had paid with cash it already had?",
+        "How much depreciation would governmental activities report for Year 2?",
+        "What entry records the Year 3 principal payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00856.mcq-explain-choices": 1,
+    "MCQ-BAR-00856.mcq-concept": 1,
+    "MCQ-BAR-00856.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00641",
+  "hash": "4e537e5f0d18",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00641.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Polar took on more debt than it was relieved of, so it has no net liability relief, but the $30,000 of cash it received is boot that liabilities assumed cannot offset.\n\n**$0.** This nets the $30,000 of cash received against the $180,000 - $100,000 = $80,000 of extra debt Polar took on. Liabilities assumed offset liabilities relieved, but they never offset cash received.\n\n**$30,000.** This is the answer. Polar's amount realized is $650,000 + $30,000 + $100,000 - $180,000 = $600,000, so its realized gain is $600,000 - $250,000 = $350,000. The liabilities net to $80,000 assumed, so no liability relief counts as boot. The cash is boot received, and Polar recognizes the lesser of $30,000 or $350,000.\n\n**$110,000.** This treats the $80,000 of net liabilities Polar assumed as boot received and adds the cash. Assuming the other party's mortgage is boot given, which never triggers gain.\n\n**$130,000.** This counts Polar's full $100,000 of mortgage relief as boot, plus the cash, without netting the $180,000 mortgage Polar assumed.\n\nPolar's basis in the warehouse is $250,000 - $130,000 (relief and cash received) + $180,000 (mortgage assumed) + $30,000 (gain) = $330,000, which is the warehouse's $650,000 FMV less the $320,000 deferred gain.",
+      "followups": [
+        "How much of Polar's $350,000 gain is deferred?",
+        "What if Grizzly had paid Polar no cash?",
+        "Which party in this exchange has net liability relief?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00641.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one-way netting rule when liabilities run in both directions and cash changes hands too.\n\nLiabilities are netted against each other because swapping one mortgage for another leaves the taxpayer with debt either way: only the side that comes out owing less has really been paid. Cash received is different. It is money in hand, and taking on more debt in the same deal does not undo it.\n\nThe rules:\n\n1. Net the liabilities. Liability relief is boot received only to the extent it exceeds the liabilities assumed (and any cash paid).\n2. Cash received is boot received on its own, never offset by liabilities assumed.\n3. Gain is recognized to the extent of net boot received, up to the realized gain.\n\n| Polar | Amount |\n|---|---:|\n| Mortgage relieved | $100,000 |\n| Mortgage assumed | (180,000) |\n| Net liability relief | None; $80,000 net assumed |\n| Cash received | $30,000 |\n| Net boot received | $30,000 |\n| Realized gain | $350,000 |\n| Recognized gain | $30,000 |\n\nSo Polar recognizes $30,000. Had the cash gone the other way, Polar would have recognized nothing, because cash paid does offset liability relief. See [Example 4: Liabilities on Both Sides](/tcp/property-transactions/nontaxable-disposition-of-assets#example-4-liabilities-on-both-sides).",
+      "followups": [
+        "What if Polar's mortgage had been $250,000 instead?",
+        "Why can cash paid offset relief but not cash received?",
+        "How is Polar's basis in the warehouse computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00641.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount realized.** $650,000 warehouse + $30,000 cash + $100,000 relief - $180,000 assumed = $600,000.\n2. **Find the realized gain.** $600,000 - $250,000 = $350,000.\n3. **Net the liabilities.** Relieved $100,000, assumed $180,000: Polar is a net assumer of $80,000, so liability relief adds no boot.\n4. **Add the cash received.** $30,000, not offset by the liabilities assumed. Net boot received: $30,000.\n5. **Find the recognized gain.** The lesser of $30,000 or $350,000 = $30,000.\n6. **Check with basis.** $250,000 - $130,000 + $180,000 + $30,000 = $330,000, and $650,000 - $320,000 deferred gain = $330,000.\n\nAnswer: $30,000.\n\nNet the liabilities first, then put cash received on its own line. Only cash paid joins the liabilities in the netting.",
+      "followups": [
+        "What if Polar had paid the $30,000 instead?",
+        "Does Grizzly recognize gain on its side of the exchange?",
+        "Does Polar's holding period carry over to the warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00641.mcq-explain-choices": 1,
+    "MCQ-TCP-00641.mcq-concept": 1,
+    "MCQ-TCP-00641.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01032",
+  "hash": "a83a73604a13",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01032.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000; $40,000. An S corporation recognizes gain when it distributes appreciated property, the gain passes through and raises stock basis, and the shareholder takes the property at its FMV, which is also the amount that comes off stock basis.\n\n**$10,000; $40,000.** This applies the partnership rules: the entity recognizes no gain, and the owner takes the property at the entity's $10,000 basis, which also comes off the owner's basis. The stock basis figure happens to match, but the land's basis is wrong. Polar recognizes a $25,000 gain under §311(b), Alex is taxed on it through his K-1, and the land comes out at its $35,000 FMV.\n\n**$10,000; $65,000.** This passes the $25,000 gain through ($50,000 + $25,000 = $75,000) but then reduces stock basis by Polar's $10,000 basis and gives Alex that carryover basis. Once the gain has been taxed, the distribution is measured at FMV: stock basis falls by $35,000, and the land takes a $35,000 basis.\n\n**$35,000; $15,000.** This uses FMV correctly but forgets the gain: $50,000 - $35,000 = $15,000. Polar's §311(b) gain is an income item, and income items increase stock basis before distributions reduce it. Without the increase, Alex would be taxed on the $25,000 twice.\n\n**$35,000; $40,000.** This is the answer. Stock basis: $50,000 + $25,000 - $35,000 = $40,000. Land basis: $35,000 under §301(d), with a holding period that starts on December 2, 2026.\n\n| Result | S corporation (Polar) | Partnership rules |\n|---|---:|---:|\n| Gain to the entity | $25,000 | $0 |\n| Owner's basis in the land | $35,000 | $10,000 |\n| Owner's basis after the distribution | $40,000 | $40,000 |",
+      "followups": [
+        "Is Alex's gain short-term if he sells in March 2027?",
+        "Why does a partner's holding period include the partnership's?",
+        "What if Alex's stock basis before the distribution were $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01032.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an S corporation shareholder accounts for a property distribution: its effect on stock basis and the basis of the property received.\n\nThe idea: when an S corporation distributes appreciated property, it is treated as if it sold the property for its FMV. The gain is taxed once, to the shareholder through the K-1. Because that gain has been taxed, the property can come out with a fresh basis equal to its value.\n\nThe rules:\n\n- The corporation recognizes gain on the distribution as if it had sold the property at FMV (§311(b)). The gain passes through and increases stock basis.\n- Income items increase stock basis before distributions reduce it.\n- The distribution reduces stock basis by the property's FMV, and any excess over basis is capital gain.\n- The shareholder's basis in the property is its FMV (§301(d)), and the holding period starts the day after the distribution.\n\nApplied to Alex: Polar's gain is $35,000 - $10,000 = $25,000, raising his stock basis to $75,000. The distribution takes off $35,000, leaving $40,000, and Alex holds the land with a $35,000 basis. A partner would take the land at the partnership's $10,000 basis instead, with the gain still in it, because a partnership recognizes nothing on the distribution.\n\nThe chapter compares the two in [Dana's Basis and Holding Period in the Distributed Stock](/tcp/entity-tax-compliance/reviewing-basis-schedules#danas-basis-and-holding-period-in-the-distributed-stock).",
+      "followups": [
+        "Where does Polar's §311(b) gain appear on Alex's K-1?",
+        "What if the distribution exceeded Alex's stock basis?",
+        "Does a C corporation shareholder also take FMV basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01032.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Polar's gain.** FMV $35,000 - basis $10,000 = $25,000 under §311(b), passed through to Alex.\n2. **Add the gain to stock basis.** $50,000 + $25,000 = $75,000. Income items come before distributions.\n3. **Subtract the distribution at FMV.** $75,000 - $35,000 = $40,000. It does not exceed basis, so it is tax-free.\n4. **Set Alex's basis in the land.** Its FMV, $35,000 (§301(d)).\n5. **Answer in the order asked.** Land basis first, then stock basis: $35,000; $40,000.\n\nOn the exam, run the entity's gain through stock basis before you subtract any property distribution.",
+      "followups": [
+        "What if Polar also distributed $45,000 of cash?",
+        "Is Polar's $25,000 gain long-term or short-term?",
+        "When does Alex's holding period for the land begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01032.mcq-explain-choices": 1,
+    "MCQ-TCP-01032.mcq-concept": 1,
+    "MCQ-TCP-01032.mcq-steps": 1
+  }
+}

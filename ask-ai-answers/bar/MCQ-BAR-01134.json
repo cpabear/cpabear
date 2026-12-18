@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01134",
+  "hash": "38c21b1f575f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01134.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $273,000. Government-wide, interest expense is accrued for the two interest periods that fall in Year 2, each on the principal outstanding during that period, less $120,000 ÷ 20 = $6,000 of premium amortization per period.\n\n**$273,000.** This is the answer. January through June, all $6,000,000 is outstanding: $6,000,000 × 5% × ½ = $150,000, less $6,000, is $144,000. After the $600,000 installment on July 1, $5,400,000 is outstanding for July through December: $5,400,000 × 5% × ½ = $135,000, less $6,000, is $129,000. Together, $144,000 + $129,000 = $273,000.\n\n**$285,000.** This is the interest for the two periods, $150,000 + $135,000, with no premium amortization. The city received $120,000 more than face and repays only face, so the premium reduces the cost of borrowing: each period's $6,000 of amortization comes off interest expense.\n\n**$288,000.** This figures interest on the full $6,000,000 for the whole year: $6,000,000 × 5% = $300,000, less $12,000 of amortization. It misses the serial feature: the first $600,000 installment was repaid on July 1, Year 2, so the second half's interest is on $5,400,000.\n\n**$300,000.** This is the interest that came due in Year 2: $150,000 on January 1 and $150,000 on July 1, both on $6,000,000. That is what the debt service fund records as expenditures. But the January 1 payment covers July through December of Year 1, which was already expensed and accrued as interest payable at the end of Year 1. Government-wide, Year 2's expense is the interest for Year 2's periods, including the July through December interest accrued at year-end, net of amortization.\n\nThe 10-year term matters only through the 20 periods that set the $6,000 of amortization.",
+      "followups": [
+        "What does the debt service fund report for Year 2 in total?",
+        "What is the premium balance at December 31, Year 2?",
+        "Why isn't the January 1 payment a Year 2 expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01134.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests accrual-basis interest expense on serial bonds in the government-wide statements.\n\nThe idea: the statement of activities measures the cost of borrowing for the fiscal year, whenever the cash moves. So interest expense covers exactly the periods inside the year, on the principal actually outstanding in each period, and a premium shrinks that cost because the city repays less than it received.\n\nThe rule: government-wide, bonds are liabilities, interest is accrued as incurred, and a premium is amortized as a reduction of interest expense. GASB requires the effective interest method, but straight-line is allowed when the results are not materially different, as the stem says here. The debt service fund, by contrast, records interest as an expenditure when it is due.\n\nFor Bear City's Year 2:\n\n| Period | Principal outstanding | Interest | Less amortization | Expense |\n|---|--:|--:|--:|--:|\n| January to June | $6,000,000 | $150,000 | $6,000 | $144,000 |\n| July to December | $5,400,000 | $135,000 | $6,000 | $129,000 |\n| Year 2 | | | | $273,000 |\n\nThe second half's interest is accrued at year-end and paid January 1, Year 3:\n\n```journal\nDec 31, Year 2\nDr. Interest Expense[x] 129,000\nDr. Premium on Bonds Payable[l] 6,000\nCr. Interest Payable[l] 135,000\n```\n\nThe debt service fund's interest for Year 2 is different: $150,000 on January 1 plus $150,000 on July 1, $300,000 in all, because it follows the due dates. That gap is why the answer is $273,000 and not $300,000. See [Government-Wide Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#government-wide-entries).",
+      "followups": [
+        "What is the bonds' carrying amount at December 31, Year 2?",
+        "How would the effective interest method change this amount?",
+        "How is the July 1 principal payment recorded government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01134.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amortization per period.** $120,000 ÷ 20 periods = $6,000.\n2. **Split Year 2 into its interest periods.** January 1 to June 30, and July 1 to December 31.\n3. **First half.** $6,000,000 is outstanding: $6,000,000 × 5% × ½ = $150,000. Less $6,000 of amortization: $144,000.\n4. **Update the principal.** The first installment is repaid July 1, Year 2: $6,000,000 - $600,000 = $5,400,000.\n5. **Second half.** $5,400,000 × 5% × ½ = $135,000. Less $6,000: $129,000. This interest is accrued at December 31 even though it is paid January 1, Year 3.\n6. **Add the halves.** $144,000 + $129,000 = $273,000.\n\nThe answer is $273,000.\n\nOn the exam, a stem that says \"serial bonds\" with installments inside the year is telling you the principal changes mid-year. Recompute the interest on the new balance for each period, and ignore the January 1 payment, which settles interest accrued in the prior year.",
+      "followups": [
+        "What interest payable is reported at December 31, Year 2?",
+        "What would Year 3 interest expense be?",
+        "What does the debt service fund record on July 1, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01134.mcq-explain-choices": 2,
+    "MCQ-BAR-01134.mcq-concept": 2,
+    "MCQ-BAR-01134.mcq-steps": 2
+  }
+}

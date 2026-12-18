@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01340",
+  "hash": "6f0df4469d79",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01340.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $325,000 of cash and a $15,000 loss. At settlement, the cash is recorded at the spot rate that day, and the transaction gain or loss runs from the receivable's carrying amount, which reflects the last balance sheet date.\n\n**$325,000; $5,000.** The cash is right, but the loss is measured from the $330,000 recorded at the sale. At December 31, Year 1, Panda remeasured the receivable to $340,000 and reported a $10,000 gain. Measuring from $330,000 ignores that adjustment and would leave $10,000 of the receivable on the books.\n\n**$325,000; $15,000.** This is the answer. Panda receives £250,000 × $1.30 = $325,000 and removes a receivable carried at £250,000 × $1.36 = $340,000. The $15,000 difference is a transaction loss in Year 2.\n\n**$330,000; $0.** This records the cash at the rate on the date of the sale, as if the rate had been locked in then. The customer pays pounds, and those pounds are worth only $1.30 each on March 15. Locking in a rate takes a forward contract, which Panda does not have.\n\n**$340,000; $0.** This records the cash at the receivable's carrying amount. The cash is what the pounds are actually worth on the settlement date, $325,000, and the gap from the carrying amount is a loss.\n\nOver the two years, the $10,000 gain and the $15,000 loss net to a $5,000 loss, which equals the $330,000 recorded at the sale less the $325,000 collected. The goods' $210,000 cost does not enter the computation.",
+      "followups": [
+        "What entry did Panda make on December 31, Year 1?",
+        "How would a forward contract have changed the result?",
+        "Does the sales revenue change when Panda collects?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01340.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the settlement date, the last of the three dates in a foreign currency transaction.\n\nThe idea: when the customer pays, the receivable comes off the books at its carrying amount, and the cash goes on at what the foreign currency is actually worth that day. The difference is the rate change since the receivable was last measured.\n\nThe rule: at settlement, record the cash at the spot rate on the settlement date. Any change since the last balance sheet date is another transaction gain or loss. Gains and losses recognized in an earlier year are not recognized again, so over the life of the transaction they add up to the difference between the dollar amount recorded on the transaction date and the dollars actually received.\n\nApplied to Panda: the receivable was recorded at £250,000 × $1.32 = $330,000 and remeasured to £250,000 × $1.36 = $340,000 at December 31, Year 1, a $10,000 gain. On March 15, Year 2, the pounds are worth £250,000 × $1.30 = $325,000. Panda debits Cash for $325,000, debits Foreign currency loss for $15,000, and credits Accounts receivable for $340,000. Over both years, the net is a $5,000 loss: $330,000 - $325,000.\n\nThe chapter's [Settlement Date](/far/special-topics-and-transactions/foreign-currency-issues#settlement-date) section works the same pattern for Bear Co.",
+      "followups": [
+        "What if Panda had collected before December 31, Year 1?",
+        "Where does the $15,000 loss appear in the income statement?",
+        "How would a pound payable settle in the same situation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01340.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the sale.** £250,000 × $1.32 = $330,000 of revenue and receivable.\n2. **Remeasure at December 31, Year 1.** £250,000 × $1.36 = $340,000, a $10,000 gain in Year 1. The receivable is now carried at $340,000.\n3. **Value the cash on March 15, Year 2.** £250,000 × $1.30 = $325,000.\n4. **Compute the settlement loss.** $340,000 - $325,000 = $15,000.\n\n```journal\nMar 15, Year 2\nDr. Cash[a] 325,000\nDr. Foreign currency loss[lo] 15,000\n    Cr. Accounts receivable[a] 340,000\n```\n\nPanda records $325,000 of cash and a $15,000 loss. On the exam, bring the carrying amount up to the last balance sheet date before you compute the settlement gain or loss.",
+      "followups": [
+        "What is the total effect on net income over both years?",
+        "What if the pound had risen to $1.40 by March 15?",
+        "Does the goods' cost matter anywhere in this transaction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01340.mcq-explain-choices": 1,
+    "MCQ-FAR-01340.mcq-concept": 1,
+    "MCQ-FAR-01340.mcq-steps": 1
+  }
+}

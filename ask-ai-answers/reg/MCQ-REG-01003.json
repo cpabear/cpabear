@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01003",
+  "hash": "7c86f40af8f6",
+  "answers": [
+    {
+      "id": "MCQ-REG-01003.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Lee has no right to buy any of the new shares, because the articles give him none. Under the RMBCA, a shareholder has a preemptive right to buy part of a new issue only if the articles of incorporation provide one.\n\n**Lee may buy 10,000 shares because of preemptive rights.** This assumes preemptive rights exist by default. They do not under the RMBCA: the articles must grant them, and Panda's are silent. Had the articles granted them, 10,000 shares would have been the right number, since 60,000 ÷ 600,000 = 10%.\n\n**Lee has no right to buy.** This is the answer. With no preemptive right, the board may sell all 100,000 shares to Grizzly, and Lee's ownership falls to 50,000 ÷ 600,000, about 8.3%.\n\n**Lee may demand fair value in cash.** This describes appraisal rights, which belong to a shareholder who dissents from a merger or similar fundamental change. Issuing new shares for cash at a fair price is not such a change, so Lee cannot cash out on that ground.\n\n**Lee may block the issue.** Shareholders vote on fundamental changes, such as mergers, amendments to the articles, a sale of substantially all the assets, and dissolution. Issuing shares the articles already authorize is a decision for the board, which sets policy and approves major transactions. Shareholders do not manage the business.",
+      "followups": [
+        "What if Panda's articles had granted preemptive rights?",
+        "When does a shareholder have appraisal rights?",
+        "Which decisions need a shareholder vote?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01003.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rights shareholders have, and the ones they do not. The idea is that shareholders own the corporation but do not run it. They elect the board and vote on fundamental changes, and the board makes the business decisions, including selling more stock.\n\nThe rules in the chapter:\n\n- Shareholders elect and remove directors, vote on fundamental changes (mergers, amendments to the articles, a sale of substantially all assets, dissolution), receive dividends once declared, inspect records for a proper purpose, and may bring derivative suits. They do **not** manage the business.\n- A shareholder has a **preemptive right**, the right to buy a share of a new stock issue to keep the same percentage of ownership, **only if the articles provide one**.\n- A shareholder who dissents from a merger or similar fundamental change may have **appraisal rights**, the right to be paid the fair value of the shares in cash.\n\nApplied to Lee: Panda's articles are silent on preemptive rights, so Lee has none. The board can sell all 100,000 new shares to Grizzly, and his stake drops from 50,000 ÷ 500,000 = 10% to 50,000 ÷ 600,000, about 8.3%. A stock issue is not a merger or similar fundamental change, so appraisal rights do not apply, and it does not need a shareholder vote.\n\nA shareholder who wants protection from dilution needs a preemptive right written into the articles. See [Owners and Managers](/reg/business-law/business-structures#owners-and-managers).",
+      "followups": [
+        "Can shareholders force the board to declare a dividend?",
+        "What does a shareholder need to inspect corporate records?",
+        "How are directors removed from Panda's board?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01003.mcq-explain-choices": 1,
+    "MCQ-REG-01003.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01486",
+  "hash": "da274d11bbd5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01486.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,400,000. A sample's results are projected to the population the sample was drawn from, and here that is the receivables left after the 15 large balances were set aside for testing in full.\n\n**$180,000.** This is the sample itself, the 90 balances confirmed. Stopping there treats the sample as if it described only itself. The point of audit sampling is to reach a conclusion about the whole population sampled by projecting the sample's results.\n\n**$3,600,000.** These are the 15 balances over $200,000. Confirming every balance over an amount is selecting specific items, not sampling. Their results describe those 15 balances and nothing else, and they were never part of the population the sample came from.\n\n**$4,400,000.** This is the answer: $8,000,000 - $3,600,000 = $4,400,000, the 3,985 balances of $200,000 or less. The 90 sampled balances were drawn from this group, so their results describe it, with sampling risk.\n\n**$8,000,000.** This projects the sample over all receivables, including the 15 large balances. Those were confirmed in full, so there is nothing to project for them; any misstatement found in them is counted as it is.\n\n| Group | Amount | Means of selection | What the results describe |\n|---|---|---|---|\n| Balances over $200,000 | $3,600,000 | Specific items, all 15 | Those 15 only |\n| Other balances | $4,400,000 | Audit sampling, 90 items | All $4,400,000, by projection |\n\nPerformance materiality of $240,000 does not change the population; it bears on how much testing is needed and how the results are judged.",
+      "followups": [
+        "Why aren't the 15 large balances part of the sample?",
+        "When should the auditor examine every item in a population?",
+        "What if the auditor confirmed only the 15 large balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01486.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three means of selecting items for testing and what each one's results describe.\n\nThe idea: how the auditor picks items decides what it can say afterward. If it tests particular items because they are large or risky, it learns about those items. If it draws a sample, it learns about the whole group the sample came from, with some risk that the sample is not representative.\n\nThe rule, from the chapter's table:\n\n- **Selecting all items:** the results describe the whole population, with no sampling risk.\n- **Selecting specific items,** such as all items over an amount: the results describe the selected items only.\n- **Audit sampling:** the results describe the population, by projecting the sample's results, with sampling risk.\n\nThe auditor may use more than one means in the same test, and the distinction between specific items and sampling matters most.\n\nApplied to Kodiak: the 15 balances over $200,000, totaling $3,600,000, are specific items, all confirmed, so their results describe only them. The sample of 90 was drawn from the remaining balances, $8,000,000 - $3,600,000 = $4,400,000, so the sample's results are projected to that $4,400,000. Neither the sample's own $180,000 nor the full $8,000,000 is the right base.\n\nSee [Selecting Items for Testing](/aud/audit-evidence-and-procedures/audit-evidence#selecting-items-for-testing).",
+      "followups": [
+        "What is sampling risk, and why do specific items avoid it?",
+        "Can results from specific items ever be projected?",
+        "How does the auditor cover balances not selected specifically?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01486.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify each means of selection.** The 15 balances over $200,000 were all confirmed: specific items. The 90 balances were a sample from the rest: audit sampling.\n2. **Set the specific items aside.** Their results describe only themselves: $3,600,000.\n3. **Find the population the sample was drawn from.** Total receivables less the specific items: $8,000,000 - $3,600,000 = $4,400,000.\n4. **Check the count.** 4,000 balances - 15 = 3,985 balances in that population, of which 90 were sampled.\n5. **Set aside the facts the question does not need.** The sample's own $180,000 is not the base, and performance materiality of $240,000 does not change the population.\n\nThe sample's results are projected to $4,400,000. On the exam, before projecting anything, subtract the items tested 100% from the population.",
+      "followups": [
+        "Are misstatements in the 15 large balances projected too?",
+        "Why does the sample carry sampling risk but the large balances don't?",
+        "What if the auditor had confirmed every balance over $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01486.mcq-explain-choices": 1,
+    "MCQ-AUD-01486.mcq-concept": 1,
+    "MCQ-AUD-01486.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00066",
+  "hash": "f455edc6b334",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00066.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $72,000. The installment method applies automatically because a payment arrives after 2026, so Charlie reports gain only as the cash comes in, at the gross profit percentage.\n\n**$48,000.** This applies the ratio of basis to price, $240,000 ÷ $600,000 = 40%, to the $120,000 payment. That 40% is the part of each payment that recovers basis. The gain is the other 60%.\n\n**$72,000.** This is the answer. Gross profit is $600,000 - $240,000 = $360,000. With no liabilities assumed, the contract price is the $600,000 selling price, so the gross profit percentage is $360,000 ÷ $600,000 = 60%. Charlie reports 60% × $120,000 = $72,000 for 2026.\n\n**$120,000.** This treats the whole 2026 payment as gain. Each payment is partly a return of basis, so only 60% of it is gain.\n\n**$360,000.** This reports the whole gain in the year of sale, as if Charlie had elected out of the installment method or the method did not apply. Investment land sold by someone who is not a dealer qualifies, and Charlie did not elect out.\n\nThe remaining $288,000 of gain (60% × $480,000) is reported in 2027, when Charlie expects a lower rate. The six-year holding period makes the gain long-term but does not change its timing.",
+      "followups": [
+        "When would Charlie want to elect out?",
+        "What risk does Charlie take by waiting for payment?",
+        "Is depreciation recapture deferred the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00066.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the installment method as a year-end deferral tool. When a seller receives at least one payment after the year of sale, the installment method applies automatically, unless the seller elects out. Instead of reporting the whole gain at closing, the seller reports it as the cash arrives.\n\nEach payment of principal is split between basis and gain using the **gross profit percentage**: gross profit (selling price less adjusted basis) divided by the contract price.\n\n| Charlie's sale | Amount |\n|---|---:|\n| Selling price | $600,000 |\n| Adjusted basis | (240,000) |\n| Gross profit | $360,000 |\n| Gross profit percentage ($360,000 ÷ $600,000) | 60% |\n| 2026 gain (60% × $120,000) | $72,000 |\n| 2027 gain (60% × $480,000) | $288,000 |\n\nThe planning point is timing. A December closing with most of the price due in January moves most of the gain into the next year, which helps Charlie because 2027's rate is expected to be lower. The method has limits: it does not apply to a sale at a loss, to inventory, or to publicly traded stock, and depreciation recapture is taxed in the year of sale. The seller also carries the buyer's credit risk until paid. See [Deferring a Gain with an Installment Sale](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deferring-a-gain-with-an-installment-sale).",
+      "followups": [
+        "Can publicly traded stock be sold on the installment method?",
+        "How does the method help near the NIIT threshold?",
+        "Does the method apply to a sale at a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00066.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the method applies.** A payment arrives in 2027, after the year of sale; Charlie is not a dealer, investment land is not inventory, and Charlie did not elect out.\n2. **Gross profit.** $600,000 - $240,000 = $360,000.\n3. **Contract price.** No liabilities are assumed, so it equals the $600,000 selling price.\n4. **Gross profit percentage.** $360,000 ÷ $600,000 = 60%.\n5. **Gain for 2026.** 60% × $120,000 received at closing = $72,000.\n6. **Check the total.** 2027: 60% × $480,000 = $288,000, and $72,000 + $288,000 = $360,000, the whole gain.\n\nAnswer: $72,000.\n\nOn the exam, the gross profit percentage is gain over price, not basis over price. The two percentages always add to 100%, so a distractor often uses the wrong one.",
+      "followups": [
+        "What if the buyer paid $300,000 at closing?",
+        "What if Charlie elected out of the installment method?",
+        "Is Charlie's gain long-term or short-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00066.mcq-explain-choices": 1,
+    "MCQ-TCP-00066.mcq-concept": 1,
+    "MCQ-TCP-00066.mcq-steps": 1
+  }
+}

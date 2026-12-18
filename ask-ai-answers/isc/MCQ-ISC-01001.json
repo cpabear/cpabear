@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01001",
+  "hash": "808e643b722a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01001.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is yes, because the directory server could affect the security of the card data. PCI DSS reaches beyond the systems that touch card data to any system connected to the cardholder data environment or able to affect its security.\n\n**No, because it never stores, processes, or transmits card data.** Storing, processing, or transmitting account data defines the cardholder data environment itself. Scope is wider: it includes systems connected to that environment and systems that could affect the security of the data. A server that controls logins to the point-of-sale server is one of these.\n\n**No, because a firewall separates it.** Segmentation shrinks scope only for systems it truly isolates from the cardholder data environment. The directory server is on the other side of the firewall, but it still talks to the point-of-sale server to control who can log in. The firewall does not cut that path.\n\n**Yes, because it could affect the security of the card data.** This is the answer. Whoever controls the directory server controls who can log in to the point-of-sale server. An attacker who took it over could grant an account access to the payment systems, so the server is in scope.\n\n**Yes, because every system must be in scope.** Every system is in scope only on a flat, unsegmented network. PCI DSS does not require segmentation, but when an entity uses it well, isolated systems fall out of scope. Kodiak's segmentation can do that for systems with no path to the payment segment.\n\nThe payroll logins the server also manages do not matter. A system's role for card data, not its other duties, decides whether it is in scope.",
+      "followups": [
+        "What exactly is the cardholder data environment?",
+        "Which Kodiak systems could segmentation take out of scope?",
+        "Does PCI DSS require network segmentation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01001.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how far the scope of PCI DSS reaches.\n\nThe idea: card data is only as safe as the weakest system that can get to it. A server that never sees a card number can still be the way in, if it can open the door to the systems that do. So PCI DSS does not stop at the systems that handle card data.\n\nThe rule:\n\n- The **cardholder data environment** is the set of systems that store, process, or transmit account data.\n- PCI DSS applies to the cardholder data environment and to any system connected to it or that could affect the security of the account data.\n- **Network segmentation**, isolating the cardholder data environment with firewalls or similar controls, is not required, but it is how an entity shrinks its scope. On a flat network, every system is in scope.\n\nApplied to Kodiak: the payment terminals and point-of-sale server are the cardholder data environment, on their own segment behind a firewall. The directory server sits outside that segment and never handles card data. But it decides which employees can log in to the point-of-sale server. If it were compromised, the attacker could give an account access to the payment systems. That makes it a system that could affect the security of the card data, so it is in scope despite the segmentation.\n\nThe chapter explains this in the PCI DSS [Scope](/isc/regulations-standards-and-frameworks#scope-1) section.",
+      "followups": [
+        "What is the difference between cardholder data and sensitive authentication data?",
+        "Would the office computers be in scope here?",
+        "What changes on a flat, unsegmented network?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01001.mcq-explain-choices": 1,
+    "MCQ-ISC-01001.mcq-concept": 1
+  }
+}

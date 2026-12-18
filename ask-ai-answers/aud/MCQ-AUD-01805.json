@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01805",
+  "hash": "8e8ab69bbe37",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01805.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that only Bear's report must have an Other Information section. AU-C 720 and PCAOB AS 2710 impose the same duty to read and consider the other information, but only AU-C 720 requires a separate section in the report.\n\n**Both reports must have an Other Information section.** This applies the nonissuer rule to Grizzly. AU-C 720 requires the section in Bear's report because Honeycomb obtained the annual report before the report date. AS 2710, which governs the audit of Grizzly, does not require a separate section in the auditor's report.\n\n**Both reports must give limited assurance.** The auditor gives no assurance on other information under either standard. It is not an opinion and not limited assurance; the auditor only reads and considers. A nonissuer's report says so in its Other Information section.\n\n**Only the audit of Bear requires reading the MD&A.** AS 2710 imposes the same read-and-consider duty as AU-C 720. Honeycomb reads Grizzly's MD&A in the Form 10-K, considers whether it is materially inconsistent with the financial statements, and responds to any material misstatement of fact it becomes aware of. The difference lies in the reporting, not the work.\n\n**Only Bear's report must have an Other Information section.** This is the answer. AU-C 720 calls for the section whenever the auditor obtains some or all of the other information by the report date. AS 2710 does not; if a material inconsistency is not resolved, the auditor considers adding an explanatory paragraph that describes it.\n\n| | Bear (nonissuer, AU-C 720) | Grizzly (issuer, AS 2710) |\n|---|---|---|\n| Read and consider the MD&A | Yes | Yes |\n| Assurance on the MD&A | None | None |\n| Separate Other Information section | Required | Not required |\n\nThe revenue figures play no part in the answer.",
+      "followups": [
+        "What does an issuer's auditor do about an unresolved inconsistency?",
+        "What is a material misstatement of fact under AS 2710?",
+        "Would Bear's section change if the MD&A were misstated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01805.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the PCAOB's standard on other information compares with the AICPA's.\n\nThe idea: both standards protect the audited statements from being undercut by the material around them, so both make the auditor read that material. They differ in what the report says about it.\n\nThe rule:\n\n- **Same duty.** Under AU-C 720 (nonissuers) and AS 2710 (issuers), the auditor reads the other information and considers whether it is materially inconsistent with the financial statements or otherwise misstated. AS 2710 calls the two kinds of problems a material inconsistency and a material misstatement of fact.\n- **No assurance.** Under neither standard does the auditor give an opinion or limited assurance on the other information.\n- **Different reporting.** AU-C 720 requires an Other Information section in a nonissuer's report when the auditor has obtained some or all of the other information by the report date. AS 2710 does not require a separate section. If a material inconsistency is not resolved, the auditor considers adding an explanatory paragraph describing it, withholding the report, or withdrawing.\n\nApplied here: Honeycomb reads the MD&A in both annual reports and finds nothing wrong. Bear's report, under AU-C 720, includes the Other Information section, since Honeycomb had the annual report before the report date. Grizzly's report, under AS 2710, need not have one. Neither report gives assurance on the MD&A.\n\nSee [Issuers](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#issuers).",
+      "followups": [
+        "What should an issuer's auditor do about a misstatement of fact?",
+        "Does AS 2710 apply to registration statements?",
+        "What does a nonissuer's Other Information section say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01805.mcq-explain-choices": 1,
+    "MCQ-AUD-01805.mcq-concept": 1
+  }
+}

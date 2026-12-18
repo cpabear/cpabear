@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00274",
+  "hash": "881c701e6b02",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00274.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5. `IN` is true when the vendor equals at least one value in the list, so the five payments to vendors 301 and 302 pass, and the NULL in the list cannot change that.\n\n**0.** A NULL in the list empties the result of `NOT IN`, not of `IN`. For `IN`, one true comparison is enough, and a NULL cannot turn a match into a non-match.\n\n**1.** This counts the payment to vendor 303, which is what `NOT IN` would return if the list had no NULL. `IN` keeps the payments whose vendor is on the list.\n\n**5.** This is the answer. The three payments to 301 and the two to 302 each equal a listed value: 3 + 2 = 5. For the payment to 303, the comparisons with 301 and 302 are false and the comparison with NULL is unknown, so `IN` is unknown and the row is not counted.\n\n**6.** This counts every payment, as if the NULL in the list matched any vendor. A comparison with NULL is unknown, never true, so the payment to vendor 303 is not counted.\n\nThe trap is one-sided. Here `IN` still works, but the same list would make `NOT IN` return nothing, hiding the payment to unapproved vendor 303, the one the auditor most needs to see.",
+      "followups": [
+        "What would NOT IN return with this same list?",
+        "How would NOT EXISTS find the payment to vendor 303?",
+        "Why does the NULL row in ApprovedVendors matter at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00274.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a NULL in a subquery's list breaks `NOT IN` but not `IN`.\n\n`IN` is a chain of equality tests joined by OR: `VendorID IN (301, 302, NULL)` means VendorID = 301 OR VendorID = 302 OR VendorID = NULL. One true comparison makes the whole test true, so a NULL in the list cannot hurt a value that matches. For a value that matches nothing, the result is false OR false OR unknown, which is unknown, and the row is dropped, exactly as it would be if the test were false.\n\n`NOT IN` is the opposite chain, joined by AND: every comparison must be true, and the one with NULL never is.\n\n| Vendor | `IN (301, 302, NULL)` | `NOT IN (301, 302, NULL)` |\n|---:|---|---|\n| 301 | True | False |\n| 302 | True | False |\n| 303 | Unknown | Unknown |\n\nGrizzly's six payments go to vendor 301 three times, 302 twice, and 303 once, so `IN` keeps 3 + 2 = 5 payments. `NOT IN` would keep none, and the payment to vendor 303 would vanish from an exception test. See [Subqueries](/isc/data-management/sql-joins-and-query-review#subqueries).",
+      "followups": [
+        "Why is true OR unknown treated as true?",
+        "How do I make the NOT IN version safe?",
+        "Does EXISTS behave like IN with a NULL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00274.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the list.** The subquery returns 301, 302, and NULL.\n2. **Write `IN` as ORs.** VendorID = 301 OR VendorID = 302 OR VendorID = NULL.\n3. **Test vendor 301.** The first comparison is true, so `IN` is true: 3 payments.\n4. **Test vendor 302.** The second comparison is true: 2 payments.\n5. **Test vendor 303.** False, false, and unknown, so `IN` is unknown and the row is dropped: 1 payment excluded.\n6. **Count.** 3 + 2 = 5.\n\nOn the exam, check whether a query uses `IN` or `NOT IN` before you count. One NULL in the list empties `NOT IN` but leaves `IN` alone.",
+      "followups": [
+        "What if the NULL row were removed from the list?",
+        "What would the count be for payments not approved?",
+        "What if a payment's own VendorID were NULL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00274.mcq-explain-choices": 1,
+    "MCQ-ISC-00274.mcq-concept": 1,
+    "MCQ-ISC-00274.mcq-steps": 1
+  }
+}

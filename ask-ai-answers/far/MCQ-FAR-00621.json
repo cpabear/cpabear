@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00621",
+  "hash": "240ba885be06",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00621.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $220,000. Goodwill adds Bear's price to the fair value of the noncontrolling interest, measured at the quoted price of the shares Bear did not buy, and subtracts the fair value of Polar's identifiable net assets.\n\n**$220,000.** This is the answer. Bear paid 60,000 × $25 = $1,500,000. The other 20,000 shares trade at $21, so the noncontrolling interest is 20,000 × $21 = $420,000. Goodwill is ($1,500,000 + $420,000) - $1,700,000 = $220,000.\n\n**$225,000.** This values the noncontrolling interest at its 25% share of the identifiable net assets: 25% × $1,700,000 = $425,000, so ($1,500,000 + $425,000) - $1,700,000 = $225,000. That proportionate share method is an IFRS option. U.S. GAAP measures the noncontrolling interest at fair value, here the quoted price.\n\n**$300,000.** This grosses up Bear's $25 price to all 80,000 shares: 80,000 × $25 = $2,000,000, less $1,700,000. Bear's $25 includes a $4 control premium that the noncontrolling shares, quoted at $21, do not carry, so grossing up overstates the noncontrolling interest by 20,000 × $4 = $80,000.\n\n**$520,000.** This measures goodwill against the $1,400,000 carrying amount of Polar's net assets: $1,920,000 - $1,400,000. Goodwill is the excess over the fair value of the identifiable net assets, $1,700,000.",
+      "followups": [
+        "What if Polar's shares did not trade in an active market?",
+        "Why does a noncontrolling share carry no control premium?",
+        "Where does the noncontrolling interest appear in the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00621.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the noncontrolling interest is measured, and why it is not a simple gross-up of the acquirer's price.\n\nUnder U.S. GAAP the noncontrolling interest enters the goodwill formula at its acquisition-date fair value. When the acquiree's shares trade in an active market, that is usually the quoted price of the shares the acquirer did not buy, times the number of those shares.\n\nThe acquirer often pays more per share than the market price. Its price includes a control premium, an amount paid for the power to direct the business. A noncontrolling share carries no such power, so its fair value is the market price. That is why the noncontrolling interest is not found by grossing up the acquirer's price to 100% of the shares.\n\n| Measure of the noncontrolling interest | Amount | Goodwill |\n|---|---:|---:|\n| Quoted price, 20,000 × $21 (U.S. GAAP) | $420,000 | $220,000 |\n| Gross-up of Bear's price, 20,000 × $25 | 500,000 | 300,000 |\n| 25% of identifiable net assets (IFRS option) | 425,000 | 225,000 |\n\nBear paid 60,000 × $25 = $1,500,000, so goodwill is ($1,500,000 + $420,000) - $1,700,000 = $220,000. The $4 per share premium is part of Bear's $1,500,000, not of the noncontrolling interest. See [Measuring the Noncontrolling Interest](/far/special-topics-and-transactions/business-combinations#measuring-the-noncontrolling-interest).",
+      "followups": [
+        "How is the noncontrolling interest valued without a quoted price?",
+        "Does the control premium end up in goodwill?",
+        "How does the elimination entry record the noncontrolling interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00621.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the consideration.** 60,000 × $25 = $1,500,000.\n2. **Count the noncontrolling shares.** 80,000 - 60,000 = 20,000 shares, or 25% of Polar.\n3. **Value the noncontrolling interest.** At the quoted price of those shares: 20,000 × $21 = $420,000.\n4. **Add the two.** $1,500,000 + $420,000 = $1,920,000, the fair value of 100% of Polar.\n5. **Subtract the fair value of the identifiable net assets.** $1,920,000 - $1,700,000 = $220,000. The $1,400,000 carrying amount is not used.\n\nOn the exam, when the acquirer's price per share and the market price differ, use the market price for the noncontrolling shares. The difference is a control premium.",
+      "followups": [
+        "What if Bear had paid only $21 per share?",
+        "What happens to the $300,000 excess of fair value over book value?",
+        "Would IFRS give a different noncontrolling interest here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00621.mcq-explain-choices": 1,
+    "MCQ-FAR-00621.mcq-concept": 1,
+    "MCQ-FAR-00621.mcq-steps": 1
+  }
+}

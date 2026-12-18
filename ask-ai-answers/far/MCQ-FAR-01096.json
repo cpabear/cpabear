@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01096",
+  "hash": "28123992188d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01096.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,800. Cash is currency, coins, and demand deposits; a cash equivalent is an investment with an original maturity of three months or less, measured from the day Grizzly bought it.\n\n**$80,800.** This is the answer: $1,800 of currency and coins, the $64,000 adjusted checking balance, and the $15,000 Treasury bill. Grizzly bought the bill on November 15 with about two and a half months to run, so it qualifies as a cash equivalent.\n\n**$80,950.** This adds the $150 of postage stamps. Stamps are paid for now and used later, so they are a prepaid expense, not cash.\n\n**$83,800.** This adds the customer's $3,000 check dated January 15, Year 3. A post-dated check cannot be cashed until its date, so at December 31 it is a receivable.\n\n**$90,800.** This adds the $10,000 Treasury note because it matures two months after year-end. The test looks at the maturity when Grizzly bought the note, two years, not the time left at the balance sheet date. The note is a short-term investment.\n\n| Item | Amount | Where it goes |\n|---|---:|---|\n| Currency and coins | $1,800 | Cash |\n| Checking account | $64,000 | Cash |\n| Treasury bill, bought with 2.5 months left | $15,000 | Cash equivalent |\n| Treasury note, bought with 2 years left | $10,000 | Short-term investment |\n| Post-dated customer check | $3,000 | Receivable |\n| Postage stamps | $150 | Prepaid expense |",
+      "followups": [
+        "Would a six-month certificate of deposit ever qualify?",
+        "Where does an NSF check from a customer go?",
+        "How is a compensating balance reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01096.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as cash and cash equivalents on the balance sheet.\n\nThe idea: the line is meant to show money Grizzly can spend now, plus investments so close to cash that changes in interest rates cannot move their value much. Anything that is not spendable yet goes somewhere else.\n\nThe rule: cash is currency, coins, and demand deposits available for immediate use. Cash equivalents are short-term, highly liquid investments readily convertible to known amounts of cash, which in practice means an original maturity of three months or less, measured from the date the entity buys the investment. Post-dated and NSF checks are receivables, and postage stamps are a prepaid expense.\n\nApplied to Grizzly:\n\n- The currency ($1,800) and the adjusted checking balance ($64,000) are cash.\n- The Treasury bill was bought November 15 and matures January 31, so it had about two and a half months to run when bought. It is a cash equivalent.\n- The Treasury note had two years to run when Grizzly bought it. Only two months are left at December 31, but the test uses the original maturity, so the note is a short-term investment.\n- The check dated January 15 is a receivable, and the stamps are a prepaid expense.\n\nTotal: $1,800 + $64,000 + $15,000 = $80,800.\n\nThe chapter's section on [Cash and Cash Equivalents](/far/assets/cash-and-receivables#cash-and-cash-equivalents) has a table of these items.",
+      "followups": [
+        "Why is original maturity measured from the purchase date?",
+        "Are money market funds cash equivalents?",
+        "How is petty cash reported on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01096.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what is clearly cash.** Currency and coins of $1,800 and the adjusted checking balance of $64,000: $1,800 + $64,000 = $65,800.\n2. **Test each investment by its maturity when bought.** The Treasury bill ran from November 15 to January 31, under three months, so add it: $65,800 + $15,000 = $80,800. The Treasury note had two years to run when bought, so leave it out, even though two months remain at year-end.\n3. **Move everything else to its own line.** The post-dated check ($3,000) is a receivable, and the stamps ($150) are a prepaid expense.\n4. **Answer.** Cash and cash equivalents are $80,800.\n\nExam habit: for every investment, write down the purchase date and the maturity date, and count the months between them, not from the balance sheet date.",
+      "followups": [
+        "What if the Treasury bill had been bought October 1?",
+        "Where would Grizzly report the Treasury note?",
+        "Could a certificate of deposit ever be a cash equivalent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01096.mcq-explain-choices": 1,
+    "MCQ-FAR-01096.mcq-concept": 1,
+    "MCQ-FAR-01096.mcq-steps": 1
+  }
+}

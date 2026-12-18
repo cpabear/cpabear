@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00409",
+  "hash": "1f308668202c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00409.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $106,000. The excess business loss is the net business loss, business deductions less business income from all of Marcus's businesses, above the threshold for the year the loss arises.\n\n**$6,000.** This counts the $100,000 of wages as business income: $400,000 - $30,000 - $100,000 = $270,000, and $270,000 - $264,000 = $6,000. Wages are not business income for this limit, because the trade or business of being an employee is left out, even when the wages come from the same corporation.\n\n**$106,000.** This is the answer. The net business loss is $400,000 - $30,000 = $370,000, and it exceeds the 2027 threshold by $370,000 - $264,000 = $106,000. Marcus deducts $400,000 - $106,000 = $294,000 of the Cub loss in 2027.\n\n**$114,000.** This uses the 2026 threshold: $370,000 - $256,000 = $114,000. The loss arises in 2027, so the 2027 threshold of $264,000 applies.\n\n**$136,000.** This ignores the consulting income: $400,000 - $264,000 = $136,000. The limit compares all business deductions with all business income, including income from Marcus's other businesses.\n\nThe disallowed $106,000 is not lost. It becomes part of Marcus's net operating loss carryforward to 2028. The limit comes last, after basis, at-risk, and passive activity, which the stem says the whole loss already cleared.",
+      "followups": [
+        "What if Marcus were married filing jointly?",
+        "What if Marcus's consulting income were $120,000?",
+        "What if part of the loss were passive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00409.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the excess business loss limit of §461(l), the fourth and last of the loss limits.\n\nIn plain English, a noncorporate taxpayer can use business losses to offset other income, such as wages and investment income, only up to a fixed amount each year. Anything above that waits a year as part of a net operating loss.\n\nThe rule:\n\n- It applies after the basis, at-risk, and passive activity limits, to the loss that cleared them.\n- The excess business loss is business deductions minus business income, to the extent the difference exceeds the threshold for the year: $264,000 for a single taxpayer in 2027, as the stem gives it.\n- Business items from all of the taxpayer's businesses are combined. Wages are not business income.\n- The excess joins the next year's net operating loss carryforward.\n\n| Marcus's 2027 | Amount |\n|---|---:|\n| Loss from Cub Entertainment | $400,000 |\n| Less consulting income | (30,000) |\n| Net business loss | $370,000 |\n| Less 2027 threshold | (264,000) |\n| Excess business loss | $106,000 |\n\nThe two traps are the wages and the year. The $100,000 of wages from Cub feels like business income because it comes from the same company, but it is income from being an employee. And the threshold is indexed, so the year the loss arises decides which figure applies.\n\nSo the excess business loss is $106,000. See [The Four Loss Limits](/tcp/entity-tax-compliance/how-to-review-basis-schedules#the-four-loss-limits).",
+      "followups": [
+        "Why does §461(l) come after the passive limit?",
+        "Is the excess business loss limit permanent?",
+        "Which form reports the excess business loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00409.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the loss reaches §461(l).** The stem says all $400,000 cleared basis, at-risk, and passive activity.\n2. **Total the business deductions.** $400,000 from Cub Entertainment.\n3. **Total the business income.** The $30,000 from consulting counts. The $100,000 of wages does not.\n4. **Compute the net business loss.** $400,000 - $30,000 = $370,000.\n5. **Pick the threshold for the year of the loss.** 2027, single: $264,000.\n6. **Compute the excess.** $370,000 - $264,000 = $106,000, carried to 2028 as part of the net operating loss.\n\nAnswer: $106,000.\n\nWhen a stem gives two years' thresholds, one of them is a distractor. Match the threshold to the year the loss arises.",
+      "followups": [
+        "What if the consulting business had a $30,000 loss?",
+        "How much of the Cub loss does Marcus deduct in 2027?",
+        "What if only $300,000 cleared the basis limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00409.mcq-explain-choices": 1,
+    "MCQ-TCP-00409.mcq-concept": 1,
+    "MCQ-TCP-00409.mcq-steps": 1
+  }
+}

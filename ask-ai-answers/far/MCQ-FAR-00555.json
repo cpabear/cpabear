@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00555",
+  "hash": "5d0d3845a6ff",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00555.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,185. After an impairment, an operating lease's straight-line pattern ends, and lease cost becomes amortization of the remaining ROU asset plus interest on the lease liability.\n\n**$25,000.** This is amortization alone: $75,000 ÷ 3 remaining years. The lease liability still accrues interest after the impairment, and that interest is part of lease cost.\n\n**$30,250.** This adds interest computed on the $75,000 asset: $25,000 + $75,000 × 7% = $25,000 + $5,250. Interest accrues on the lease liability, not on the asset. The impairment did not reduce the liability, so interest is $131,216 × 7% = $9,185.\n\n**$34,185.** This is the answer: $25,000 of amortization plus $9,185 of interest on the $131,216 liability.\n\n**$50,000.** This keeps the straight-line cost equal to the annual payment, as before the impairment. Once the ROU asset is impaired, the cost is no longer straight-line; it is front-loaded, like a finance lease's.\n\nThe $50,000 payment still reduces the liability as usual: at the end of Year 4 it will be $131,216 + $9,185 - $50,000 = $90,401.",
+      "followups": [
+        "What impairment loss does Bear recognize in Year 3?",
+        "What will lease cost be in Year 5?",
+        "How does Bear test the ROU asset for recoverability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00555.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to an operating lease after its ROU asset is impaired. An ROU asset is a long-lived asset, tested for impairment under the same rules as property and equipment. When its carrying amount is not recoverable, it is written down to fair value.\n\nTwo consequences follow:\n\n- **Only the asset is written down.** The lease liability is still the present value of the remaining payments, and the impairment does not change it. Bear's ROU asset drops from $131,216 to $75,000, a $56,216 impairment loss, while the liability stays at $131,216.\n- **The straight-line pattern ends.** From then on, the single lease cost each period is amortization of the remaining ROU asset, usually straight-line over the remaining term, plus interest on the lease liability. Because interest falls as the liability is paid down, the cost is front-loaded.\n\nFor Year 4:\n\n| Part | Computation | Amount |\n|---|---|--:|\n| Amortization | $75,000 ÷ 3 | $25,000 |\n| Interest | $131,216 × 7% | 9,185 |\n| Lease cost | | $34,185 |\n\nBefore the impairment, Bear's lease cost was $50,000 a year. The write-down leaves less asset to amortize, so cost drops below the payment. That is why Year 4 lease cost is $34,185. See [Impairment of the ROU Asset](/far/special-topics-and-transactions/lease-accounting#impairment-of-the-rou-asset).",
+      "followups": [
+        "What does the recoverability test compare?",
+        "What is the lease liability at the end of Year 4?",
+        "Why is lease cost front-loaded after an impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00555.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the remaining term.** A six-year lease with three years done: 3 years remain.\n2. **Amortize the impaired asset.** $75,000 ÷ 3 = $25,000 a year.\n3. **Compute interest on the liability.** The impairment does not change the liability: $131,216 × 7% = $9,185.\n4. **Add the two pieces.** $25,000 + $9,185 = $34,185.\n\nYear 4 lease cost is $34,185.\n\nFor context, the write-down itself was a Year 3 impairment loss of $131,216 - $75,000 = $56,216, and it is not part of Year 4's lease cost.\n\nOn the exam, remember that an impairment hits the ROU asset only. Any interest computed after it still starts from the lease liability.",
+      "followups": [
+        "What journal entry records the $56,216 impairment?",
+        "Does the impairment change Bear's Year 4 cash payment?",
+        "How would Year 4 cost differ without the impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00555.mcq-explain-choices": 1,
+    "MCQ-FAR-00555.mcq-concept": 1,
+    "MCQ-FAR-00555.mcq-steps": 1
+  }
+}

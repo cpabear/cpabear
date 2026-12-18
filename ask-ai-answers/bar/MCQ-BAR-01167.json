@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01167",
+  "hash": "a0a070a3a808",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01167.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a transfer in among other financing sources.\" Since GASB 34, every interfund transfer, routine or one-time, is reported the same way.\n\n**As a transfer in among other financing sources.** This is the answer. The capital projects fund sent its leftover cash with nothing received in return and no repayment required, which is the definition of a transfer. The debt service fund reports a $90,000 transfer in and the capital projects fund a $90,000 transfer out, both in the other financing sources and uses section.\n\n**As a direct addition to its beginning fund balance.** This is the residual equity transfer of older materials: a one-time transfer of a fund's remaining balance, reported as a direct adjustment to fund balance. GASB 34 eliminated that category. A closing fund's transfer of its remaining resources is reported like any other transfer.\n\n**As a reduction of its debt service expenditures.** Reducing expenditures is the treatment for a reimbursement, which repays a fund for a cost it paid on another fund's behalf. The debt service fund paid nothing for the capital projects fund; it simply received resources.\n\n**As miscellaneous revenue of the debt service fund.** Resources moved from one of the city's funds to another with nothing given in return are a transfer, not revenue. For a governmental fund like this one, only an interfund service, a sale at prices equivalent to external exchange values, produces revenue.\n\nBecause the transfer will not recur, Bear City also describes it in the notes if it is significant. That changes the disclosure, not where the $90,000 sits on the statement.",
+      "followups": [
+        "What did a residual equity transfer look like before GASB 34?",
+        "How does the capital projects fund record the $90,000?",
+        "Would a proprietary fund report this transfer differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01167.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 34 changed the reporting of a one-time transfer.\n\nWhen a capital project is finished, the capital projects fund often sends its leftover cash to the debt service fund that pays the project's bonds, and then closes. Older materials call such a one-time transfer of a fund's remaining balance a **residual equity transfer** and report it as a direct adjustment to fund balance, apart from the routine transfers.\n\nGASB 34 eliminated that category. There is now a single category, interfund transfers, and every transfer, routine or not, is a transfer in or out among the other financing sources and uses of a governmental fund (or a subsidy or other nonoperating item in a proprietary fund).\n\nFor the library, the two funds record:\n\nCapital projects fund:\n\n```journal\nDr. Transfer Out to Debt Service Fund[ofu] 90,000\nCr. Cash[a] 90,000\n```\n\nDebt service fund:\n\n```journal\nDr. Cash[a] 90,000\nCr. Transfer In from Capital Projects Fund[ofs] 90,000\n```\n\nWhat a one-time transfer does change is the notes. GASB 38 requires the description and amount of each significant transfer that is not expected to occur routinely, so Bear City explains this one if it is significant. See [Nonroutine Transfers and Note Disclosures](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#nonroutine-transfers-and-note-disclosures).",
+      "followups": [
+        "How is this transfer treated in the government-wide statements?",
+        "What else must the notes say about interfund transfers?",
+        "What if the leftover cash went to the general fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01167.mcq-explain-choices": 1,
+    "MCQ-BAR-01167.mcq-concept": 1,
+    "MCQ-BAR-01167.mcq-remember": 1
+  }
+}

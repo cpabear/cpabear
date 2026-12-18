@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00495",
+  "hash": "712f292e1106",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00495.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is attribute-based, because one policy weighs facts about each request. Kodiak's rule combines the user's department and approval limit, the report's department and amount, and the device and time of the request, and evaluates them together on every request.\n\n**Attribute-based, because one policy weighs facts about each request.** This is the answer. Each decision weighs attributes of the user (department, approval limit), the resource (the submitter's department and the amount), and the environment (a company-managed device, business hours) against one policy. That is attribute-based access control (ABAC).\n\n**Discretionary, because each department head decides who may approve.** Under DAC, the owner of each resource decides who may use it. No department head grants access here. A central policy evaluates every request, and the stem says nothing about anyone's discretion.\n\n**Mandatory, because the system enforces the policy centrally.** Central enforcement is not enough to make a model mandatory. MAC compares a user's clearance with a classification label on the data. Kodiak's policy weighs departments, amounts, devices, and time instead.\n\n**Role-based, because approval rights depend on each user's job.** RBAC grants the permissions attached to a job role. To match every department and approval limit with roles, Kodiak would need 12 × 5 = 60 roles, and roles alone do not consider the device or the time of a request. ABAC states the same thing in one policy.\n\nThe numbers in the stem, 12 departments and five approval limits, are there to make the role count concrete: 60 combinations is the problem ABAC solves.",
+      "followups": [
+        "Why does ABAC suit zero trust designs?",
+        "What is the downside of attribute-based access control?",
+        "How does rule-based access control differ from ABAC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00495.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests attribute-based access control (ABAC), one of two models the chapter adds to the blueprint's three.\n\n**ABAC** decides each request by evaluating a policy against attributes of four things:\n\n| Attribute of | Examples | Kodiak's policy |\n|---|---|---|\n| The user | Department, job level, approval limit | The approver's department and approval limit |\n| The resource | Owner, classification, region | The submitter's department and the report's amount |\n| The action | Read, approve, delete | Approve |\n| The environment | Time, location, device health | A company-managed device, business hours |\n\nThe appeal is expressiveness. Role-based access control would need a separate role for every combination of department and limit; ABAC states the same thing in one policy. When an attribute changes, such as an employee moving regions, access changes with it, with no new role to create. Because it can weigh device health and location on every request, ABAC suits zero trust designs. The price is complexity: policies are harder to write, test, and review than a list of roles.\n\nThe chapter also notes **rule-based access control**, which applies an administrator's rules to every request, whoever makes it, such as a firewall's rule list. It and role-based access control are both sometimes abbreviated RBAC, so read the scenario, not the acronym.\n\nKodiak's rule ties approval to the user's department and limit, the report's department and amount, and the device and time. With roles, that would take 12 × 5 = 60 roles and still miss the device and time. One policy weighing facts about each request is ABAC. See [Rule-Based and Attribute-Based Access Control](/isc/security/mitigation#rule-based-and-attribute-based-access-control).",
+      "followups": [
+        "How did Panda Industries use ABAC for regional sales managers?",
+        "When is role-based access control the better choice?",
+        "Why are ABAC policies harder to review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00495.mcq-explain-choices": 1,
+    "MCQ-ISC-00495.mcq-concept": 1,
+    "MCQ-ISC-00495.mcq-remember": 1
+  }
+}

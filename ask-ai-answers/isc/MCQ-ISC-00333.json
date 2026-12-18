@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00333",
+  "hash": "460a98fe3a20",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00333.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to stop producing the report. No one uses it and it serves no control, so the best change is to eliminate it, and the chapter's order of improvements puts eliminating first.\n\n**Stop producing the report.** This is the answer. None of the five managers uses the 40-page aging report, and none relies on it for any approval or review, so it is not a control. A step that adds cost but no control is an inefficiency, and the first response is to remove it. Eliminating it loses nothing and ends the weekly printing and delivery.\n\n**Have the bot email the report each week.** This automates a step that adds nothing. It would make the report cheaper to distribute, but it would still be a report no one reads, and it adds a bot that needs controls of its own: its own least-privilege account, change management over its rules, and monitoring of its output. The chapter's rule is to eliminate before you automate, since automating a useless step only makes it faster.\n\n**Outsource preparing the report to a provider.** Outsourcing moves the work to someone else and adds a provider to oversee, along with fees, all for a report no one uses.\n\n**Print the report monthly instead of weekly.** Printing less often cuts the cost, but it still pays for a report no one uses. Reducing a useless step is better than nothing, but removing it is better still.\n\nThe IT team's proposal is the trap: it offers a real efficiency gain, but on the wrong step.",
+      "followups": [
+        "How do I confirm a step isn't a control?",
+        "What if one manager used the report to approve write-offs?",
+        "Why does automating a flawed process make things worse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00333.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order in which the chapter considers process improvements.\n\nIn plain English: before making a step faster, cheaper, or someone else's job, ask whether the step should exist at all. Many processes carry steps that once had a reason and no longer do, like reports nobody reads or spreadsheets that copy the system. Automating or outsourcing them spends money to keep doing something useless.\n\nThe rule: consider the options roughly in this order:\n\n1. **Eliminate steps** that add nothing, after confirming the step is not a control.\n2. **Configure the existing system**, so the control lives in the system of record.\n3. **Robotic process automation** for stable, high-volume work between systems that cannot be connected directly.\n4. **Outsourcing and shared services**, where the company keeps responsibility.\n5. **System changes**, at the price of project and conversion risk.\n\nEliminate before you automate, since automating a useless step only makes it faster. The controls the chapter attaches to eliminating a step are the lightest of any option: confirm the step was not a control, and update the documentation.\n\nApplied to Kodiak Corp., the aging report passes the first test. Asked directly, none of the five managers uses it or relies on it for an approval or review, so it is not a control. That makes eliminating it the right change. The bot, outsourcing, and monthly printing all keep paying for the report, and the bot and the provider add new things to control. See [Choosing Improvements](/isc/data-management/reconciling-and-improving-processes#choosing-improvements).",
+      "followups": [
+        "Why does configuring the ERP come before RPA?",
+        "What controls does eliminating a step need?",
+        "What controls would the reporting bot itself need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00333.mcq-explain-choices": 1,
+    "MCQ-ISC-00333.mcq-concept": 1,
+    "MCQ-ISC-00333.mcq-remember": 1
+  }
+}

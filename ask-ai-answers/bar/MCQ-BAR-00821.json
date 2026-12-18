@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00821",
+  "hash": "32a12bc915b5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00821.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The priority order of participants' claims if the plan terminates.\" A defined benefit plan discloses the priority order of participants' claims to plan assets on termination, along with the benefits guaranteed by the Pension Benefit Guaranty Corporation (PBGC).\n\n**Each investment that is 5% or more of net assets available for benefits.** ASU 2015-12 removed this disclosure. Older materials still list it, but plans no longer identify investments that represent 5% or more of net assets.\n\n**How forfeited nonvested account balances are used or allocated.** Forfeitures arise in defined contribution plans, which disclose the amount and treatment of forfeited nonvested balances. A defined benefit plan has no individual accounts to forfeit.\n\n**The pension cost and funded status the sponsor reports in its own statements.** These belong in Grizzly's own financial statements under ASC 715. The plan's statements, notes included, report on the plan as a separate entity.\n\n**The priority order of participants' claims if the plan terminates.** This is the answer. A defined benefit plan promises benefits that its assets may or may not cover, so participants need to know whose claims come first if the plan ends, and what the PBGC guarantees. It is one of the disclosures a defined benefit plan adds about its obligation and its funding.",
+      "followups": [
+        "What other disclosures does a defined benefit plan add?",
+        "What disclosures do both kinds of plan make?",
+        "Which other disclosure did ASU 2015-12 remove?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00821.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which note disclosures belong to a defined benefit plan.\n\nThe idea: the notes explain the plan to participants and regulators. Most disclosures apply to both kinds of plan, and each kind adds disclosures that fit what it promises. A defined benefit plan promises a benefit, so it adds disclosures about the obligation and how it is funded. A defined contribution plan promises an account, so it adds disclosures about how the accounts work.\n\n| Disclosure | Defined benefit | Defined contribution |\n|---|---|---|\n| Plan description, accounting policies, investments, tax status, related parties, risks and uncertainties | Yes | Yes |\n| Accumulated plan benefits and the factors that changed them, if not presented as statements | Yes | No |\n| Significant actuarial assumptions and changes in them | Yes | No |\n| Funding policy and changes in it | Yes | No |\n| Priority order of claims on termination, and PBGC-guaranteed benefits | Yes | No |\n| Allocation of employer contributions, investment direction, forfeitures | No | Yes |\n\nTwo disclosures that older materials list are no longer required of either kind: individual investments of 5% or more of net assets, and net appreciation by type of investment. ASU 2015-12 removed both. The sponsor's pension cost and funded status belong in the sponsor's own statements.\n\nSo for the Grizzly Inc. Pension Plan, the required disclosure among the choices is the priority order of participants' claims if the plan terminates. See [Note Disclosures](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#note-disclosures).",
+      "followups": [
+        "Why does only a defined benefit plan disclose actuarial assumptions?",
+        "When must a plan disclose its federal income tax status?",
+        "What risks and uncertainties must a plan disclose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00821.mcq-explain-choices": 1,
+    "MCQ-BAR-00821.mcq-concept": 1,
+    "MCQ-BAR-00821.mcq-remember": 1
+  }
+}

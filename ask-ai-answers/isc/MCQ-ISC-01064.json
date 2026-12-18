@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01064",
+  "hash": "a16592169b99",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01064.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a password vault that logs each checkout under a personal ID. The concern is accountability: the database's log shows that the built-in account made a change, not which of five administrators was using it. Only a control that ties each use of the shared account to one person fixes that.\n\n**A password vault that logs each checkout.** This is the answer. Each administrator checks the password out under his or her own ID, the vault records who had it and when, and the password is changed after each use. Bear can then match each change made with the built-in account to the administrator who held the password at that time.\n\n**Changing the password every 90 days.** A schedule limits how long a leaked password keeps working, and a password unchanged for two years is a problem of its own. But all five administrators would learn each new password, so the log would still show only the built-in account.\n\n**Reviewing the account's activity every week.** A review can find only what the log records. The log records the built-in account, not the person behind it, so reviewing it more often cannot supply the missing name.\n\n**Allowing sign-ins only during business hours.** This is an account restriction. It limits when the account can be used, not who uses it, so any of the five could still use it during the day without being identified.\n\nThe vault is the controlled exception to the rule of one ID per person. Bear cannot remove the built-in account, so it controls who uses it instead.",
+      "followups": [
+        "Why are shared accounts hard to take away from one person?",
+        "What are the four links in the access control chain?",
+        "When are shared accounts allowed at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01064.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests accountability, the last link in the access control chain, and how to keep it when a shared account cannot be avoided.\n\nIn plain English: logs are useful only if they name a person. When several people use the same login, the log names the login, and nobody can say who did what.\n\nThe rule: access control runs from identification (who are you?) through authentication (prove it) and authorization (what may you do?) to accountability, which ties each logged action to the person who took it. So each user ID should belong to one person. A shared account is allowed only where a system requires one, such as a built-in administrator account, and then it is controlled: the password is kept in a vault, each person checks it out under his or her own ID, the vault records who had it and when, and the password is changed after each use.\n\nApplied to Bear: the built-in administrator account cannot be removed, and all five administrators know its password, so the database's log cannot say which of them made a given change. The vault restores the link. The log shows the time of each change, the vault shows who held the password at that time, and because the password changes after each use, no one can sign in to the account without checking it out again.\n\nThe chapter's section on [Unique User IDs and Accountability](/isc/security/mitigation#unique-user-ids-and-accountability) shows how a shared register login left a store unable to trace fake refunds.",
+      "followups": [
+        "Why are shared passwords rarely changed?",
+        "What extra controls should privileged accounts have?",
+        "How does accountability help an auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01064.mcq-explain-choices": 1,
+    "MCQ-ISC-01064.mcq-concept": 1
+  }
+}

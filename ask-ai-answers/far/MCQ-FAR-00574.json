@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00574",
+  "hash": "d004d5f9f881",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00574.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $105,000; $47,400. Tax follows the item it relates to: the tax on continuing operations goes to income tax expense, and the deferred tax on an OCI gain goes to OCI.\n\n**$105,000; $47,400.** This is the answer. Income tax expense is $500,000 × 21% = $105,000, all of it current. The $60,000 unrealized gain will be taxed when the securities are sold, so it creates a deferred tax liability of $60,000 × 21% = $12,600, charged to OCI. OCI reports the gain net of that tax: $60,000 - $12,600 = $47,400.\n\n**$105,000; $60,000.** The expense is right, but this reports the gain in OCI before its tax. The $12,600 deferred tax on the gain belongs in OCI too, so other comprehensive income is $47,400.\n\n**$105,000; $72,600.** This adds the tax effect to the gain: $60,000 + $12,600. A gain that will be taxed later carries a deferred tax liability, which reduces the amount reported in OCI.\n\n**$117,600; $60,000.** This charges the $12,600 deferred tax to income tax expense, $105,000 + $12,600, and leaves the gain gross in OCI. The gain is in OCI, not net income, so its tax goes there too.\n\n```journal\nDr. Fair value adjustment, AFS securities[a] 60,000\nCr. Deferred tax liability[l] 12,600\nCr. Unrealized holding gain, net of tax (OCI)[oci] 47,400\n```",
+      "followups": [
+        "What happens to the deferred tax when the securities are sold?",
+        "What if the securities had fallen $60,000 in value?",
+        "What if the gain were on equity securities instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00574.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests intraperiod tax allocation for other comprehensive income: the tax on an item is reported with the item.\n\nIncome tax expense on the income statement is the tax on continuing operations. Items reported elsewhere carry their own tax. An unrealized gain on available-for-sale debt securities goes to OCI, not net income. It is recognized in the books now but taxed only when the securities are sold, so it is a taxable temporary difference that creates a deferred tax liability. Because the gain lives in OCI, the deferred tax on it is charged to OCI as well, and OCI shows the gain net of tax (or with its tax shown separately within OCI).\n\nBear's two pieces:\n\n| Item | Pretax | Tax at 21% | Where it goes |\n|---|--:|--:|---|\n| Income from continuing operations | $500,000 | $105,000 | Income tax expense |\n| Unrealized gain on AFS debt securities | 60,000 | 12,600 | OCI, as a deferred tax liability |\n\nSo income tax expense is $105,000, and OCI is $60,000 - $12,600 = $47,400:\n\n```journal\nDr. Fair value adjustment, AFS securities[a] 60,000\nCr. Deferred tax liability[l] 12,600\nCr. Unrealized holding gain, net of tax (OCI)[oci] 47,400\n```\n\nCharging the $12,600 to income tax expense would put the tax on net income while the gain sits outside it, which distorts the effective rate. See [Intraperiod Tax Allocation](/far/special-topics-and-transactions/accounting-for-income-taxes#intraperiod-tax-allocation).",
+      "followups": [
+        "Is the deferred tax liability here current or noncurrent?",
+        "How is the tax on discontinued operations allocated?",
+        "Which other items go straight to equity with their tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00574.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Tax continuing operations.** All $500,000 is taxable and there are no other differences: $500,000 × 21% = $105,000, all current, reported as income tax expense.\n2. **Classify the OCI item.** The $60,000 unrealized gain on AFS debt securities is reported in OCI now and taxed only when the securities are sold, a future taxable amount. That creates a deferred tax liability.\n3. **Measure the deferred tax.** $60,000 × 21% = $12,600.\n4. **Allocate it to OCI.** The tax follows the gain: $60,000 - $12,600 = $47,400 of OCI.\n5. **Answer in the order asked.** Income tax expense, then OCI: $105,000; $47,400.\n\nOn the exam, ask where the item that caused the tax is reported. Its tax goes to the same place.",
+      "followups": [
+        "What journal entry records the deferred tax on the gain?",
+        "What if the tax rate were 25% instead?",
+        "How would comprehensive income for Year 1 be computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00574.mcq-explain-choices": 1,
+    "MCQ-FAR-00574.mcq-concept": 1,
+    "MCQ-FAR-00574.mcq-steps": 1
+  }
+}

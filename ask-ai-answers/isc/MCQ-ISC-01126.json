@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01126",
+  "hash": "cabce3a55259",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01126.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the criteria will be suitable and available to users. That is one of the conditions the service auditor confirms before it accepts a SOC engagement.\n\n**That Panda's controls operated effectively during the period.** Operating effectiveness is what a Type 2 examination tests and reports on. The service auditor cannot know it before the work is done, so it cannot be a condition of accepting. The mistake is confusing the engagement's conclusion with a precondition.\n\n**That the service auditor is independent of each of Panda's clients.** The service auditor must be independent of the service organization, Panda, under the AICPA Code of Professional Conduct. It does not need to be independent of each of Panda's 310 user entities. The mistake is extending the independence rule too far.\n\n**That the criteria will be suitable and available to users.** This is the answer. The service auditor accepts only if the criteria will be suitable and available to the report's users, along with the other conditions below.\n\n**That Panda's clients have agreed to the control objectives.** Panda's management specifies the control objectives in a SOC 1® engagement. User entities do not approve them, though the objectives must be reasonable in the circumstances. The mistake is giving the readers of the report a role in setting its scope.\n\nThe conditions for acceptance are:\n\n1. Competence and capabilities, including the IT knowledge the system calls for.\n2. Criteria that are suitable and available to users.\n3. Expected access to sufficient appropriate evidence.\n4. A scope and description not so limited that the report is unlikely to be useful.\n5. Management's acknowledgment and acceptance of its responsibilities.",
+      "followups": [
+        "What responsibilities must Panda's management accept?",
+        "What happens if a condition for acceptance is not met?",
+        "Why must the scope not be too narrow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01126.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the conditions a service auditor confirms before it accepts a SOC engagement.\n\nAccepting an engagement that cannot produce a useful, supportable report wastes everyone's effort and can mislead users. So before it starts, the service auditor checks that the engagement can be done properly: that it has the skills, a fair measuring stick, the evidence it needs, a meaningful scope, and a management that accepts its part.\n\nThe rule: AT-C section 320 sets out the conditions for SOC 1® engagements, and AT-C sections 105 and 205 set the same kind for SOC 2® examinations. The service auditor accepts only if it has the competence and capabilities to perform the engagement; the criteria will be suitable and available to the report's users; it expects to have access to sufficient appropriate evidence; the scope and the description will not be so limited that the report is unlikely to be useful; and management acknowledges and accepts its responsibilities, including the description, the assertion, the criteria, the control objectives in SOC 1®, the controls, access, and written representations. If a condition is not met, the service auditor explains what is missing and declines unless management fixes it.\n\nApplied to Panda: before accepting its first SOC 1® engagement, Honeycomb & Hollow must determine that the criteria will be suitable and available to the 310 practices that will receive the report. Operating effectiveness is tested later, independence is required from Panda only, and Panda's management specifies the control objectives.\n\nSee [Accepting the Engagement](/isc/soc-engagements/planning-and-performing-soc-engagements#accepting-the-engagement).",
+      "followups": [
+        "What if Panda refuses to provide a written assertion?",
+        "Who specifies the control objectives in a SOC 1® engagement?",
+        "Must the service auditor be independent of user entities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01126.mcq-explain-choices": 1,
+    "MCQ-ISC-01126.mcq-concept": 1
+  }
+}

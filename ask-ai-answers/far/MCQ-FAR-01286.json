@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01286",
+  "hash": "27ac99249592",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01286.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $133,650. A finance lease liability follows the interest method: each year, interest at 6% increases it and the $50,000 payment reduces it.\n\n**$110,618.** This subtracts two full payments from the starting liability and ignores interest: $210,618 - $100,000. Each payment first covers the year's interest, so only the rest reduces the liability.\n\n**$123,255.** This gets Year 1 right but treats all of Year 2's payment as principal: $173,255 - $50,000. Year 2 interest is $173,255 × 6% = $10,395, so the payment reduces the liability by only $39,605.\n\n**$126,371.** This is the right-of-use asset, not the liability. The asset is amortized straight-line over five years, so after two years it is $210,618 × 3/5 = $126,371. The liability follows the interest method instead, so the two balances drift apart in a finance lease.\n\n**$133,650.** This is the answer:\n\n| Year | Beginning | Interest (6%) | Payment | Ending |\n|---|--:|--:|--:|--:|\n| 1 | $210,618 | $12,637 | $50,000 | $173,255 |\n| 2 | 173,255 | 10,395 | 50,000 | 133,650 |\n\nThe machine's seven-year useful life does not affect the liability at all, and it does not set the asset's amortization period either, because Bear amortizes over the lease term.",
+      "followups": [
+        "What is Bear's total expense on the lease for Year 2?",
+        "How much of the liability is current at December 31, Year 2?",
+        "How would the schedule change with payments at the start?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01286.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the finance lease amortization schedule. A finance lease liability works like a loan: it grows by interest and shrinks by payments, so each payment is split into interest and principal, and the interest shrinks as the balance falls.\n\nThe rule: interest each period is the beginning liability times the discount rate. The payment first covers that interest, and the rest reduces the liability. The right-of-use asset is amortized separately, usually straight-line over the lease term, so it does not track the liability.\n\nApplied to Bear:\n\n- Year 1 interest: $210,618 × 6% = $12,637. Principal: $50,000 - $12,637 = $37,363. Ending liability: $173,255.\n- Year 2 interest: $173,255 × 6% = $10,395. Principal: $50,000 - $10,395 = $39,605. Ending liability: $133,650.\n\nEach year more of the payment goes to principal, because the interest falls with the balance. The right-of-use asset, meanwhile, falls by one-fifth of $210,618 each year, to $126,371 at the end of Year 2.\n\nThe chapter's version of the schedule is under [Amortization Schedule](/far/special-topics-and-transactions/lease-accounting#amortization-schedule).",
+      "followups": [
+        "Why is total expense highest in the first year?",
+        "How does the schedule give the current portion?",
+        "What if Bear were reasonably certain to buy the machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01286.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 interest.** $210,618 × 6% = $12,637.08, or $12,637.\n2. **Year 1 ending liability.** $210,618 + $12,637 - $50,000 = $173,255.\n3. **Year 2 interest.** $173,255 × 6% = $10,395.30, or $10,395.\n4. **Year 2 ending liability.** $173,255 + $10,395 - $50,000 = $133,650.\n5. **Leave the asset aside.** The right-of-use asset's straight-line amortization does not touch the liability.\n\nThe lease liability is $133,650. On the exam, roll the liability forward one year at a time: beginning balance, plus interest, less the payment.",
+      "followups": [
+        "What is the current portion at December 31, Year 2?",
+        "What journal entry records the Year 2 payment?",
+        "How would payments at the start of each year change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01286.mcq-explain-choices": 1,
+    "MCQ-FAR-01286.mcq-concept": 1,
+    "MCQ-FAR-01286.mcq-steps": 1
+  }
+}

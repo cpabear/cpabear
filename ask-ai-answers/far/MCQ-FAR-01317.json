@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01317",
+  "hash": "4224a8e97a42",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01317.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $312,000. Under U.S. GAAP, the noncontrolling interest is measured at its acquisition-date fair value, which for shares trading in an active market is their quoted price times the number of shares the acquirer did not buy.\n\n**$240,000.** This takes 20% of the $1,200,000 carrying amount of Kodiak's net assets. Book value is not fair value, and the noncontrolling interest is not measured as a share of the acquiree's book equity.\n\n**$300,000.** This takes 20% of the $1,500,000 fair value of the identifiable net assets. That proportionate-share measure is an option under IFRS, and it leaves the noncontrolling interest's share of goodwill unrecorded. U.S. GAAP uses the noncontrolling interest's own fair value.\n\n**$312,000.** Panda bought 48,000 of 60,000 shares, leaving 12,000 in other hands. Those shares trade at $26, so the noncontrolling interest is 12,000 × $26 = $312,000.\n\n**$360,000.** This grosses up Panda's $30 price to the 12,000 noncontrolling shares. Panda paid $4 a share above the market price for the power to control Kodiak, a control premium the remaining shares do not carry.\n\n| Measure | Computation | Amount |\n|---|---|---:|\n| Share of book value | 20% × $1,200,000 | $240,000 |\n| Share of identifiable net assets (IFRS option) | 20% × $1,500,000 | $300,000 |\n| Fair value at quoted price (U.S. GAAP) | 12,000 × $26 | $312,000 |\n| Grossed-up acquirer price | 12,000 × $30 | $360,000 |",
+      "followups": [
+        "How is goodwill computed with this noncontrolling interest?",
+        "What if Kodiak's shares did not trade publicly?",
+        "Where is the noncontrolling interest shown on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01317.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the noncontrolling interest is measured on the acquisition date.\n\nThe idea: when Panda buys 80% of Kodiak, the other 20% still belongs to outside shareholders. Consolidation brings in all of Kodiak's assets and liabilities, so the outside owners' claim has to be measured too, and U.S. GAAP measures it like everything else in the combination: at fair value. That fair value is often lower per share than the acquirer's price, because the acquirer pays extra for control and a minority share carries none.\n\nThe rule: the noncontrolling interest enters the goodwill formula at its acquisition-date fair value. When the acquiree's shares trade in an active market, that is usually the quoted price times the shares the acquirer did not buy. When they do not trade, another valuation technique is used. Grossing up the acquirer's price is not a shortcut, because it would carry the control premium into the noncontrolling interest.\n\nApplied here, Panda bought 48,000 of 60,000 shares, so 12,000 shares remain outside. They trade at $26, so the noncontrolling interest is 12,000 × $26 = $312,000, reported within consolidated equity. Goodwill is then ($1,440,000 + $312,000) - $1,500,000 = $252,000.\n\nThe chapter works a similar example in [Measuring the Noncontrolling Interest](/far/special-topics-and-transactions/business-combinations#measuring-the-noncontrolling-interest).",
+      "followups": [
+        "How much would grossing up have overstated goodwill?",
+        "Does the noncontrolling interest share in goodwill?",
+        "How does IFRS measure the noncontrolling interest differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01317.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the ownership split.** Panda bought 48,000 of 60,000 shares, 80%. The noncontrolling interest holds 60,000 - 48,000 = 12,000 shares.\n2. **Pick the fair value measure.** The remaining shares trade in an active market at $26, so use that quoted price, not Panda's $30.\n3. **Compute the noncontrolling interest.** 12,000 × $26 = $312,000.\n4. **Set aside the other facts.** The $1,200,000 carrying amount and the $1,500,000 fair value of the net assets are for goodwill, not for measuring the noncontrolling interest under U.S. GAAP.\n5. **Check with goodwill (optional).** Panda paid 48,000 × $30 = $1,440,000. Goodwill is ($1,440,000 + $312,000) - $1,500,000 = $252,000.\n\nThe noncontrolling interest is $312,000. On the exam, when the acquirer's price and the market price differ, value the shares the acquirer did not buy at the market price.",
+      "followups": [
+        "What would goodwill be under the IFRS option?",
+        "Why is Panda's $30 price higher than the market price?",
+        "How is the noncontrolling interest recorded in the elimination entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01317.mcq-explain-choices": 1,
+    "MCQ-FAR-01317.mcq-concept": 1,
+    "MCQ-FAR-01317.mcq-steps": 1
+  }
+}

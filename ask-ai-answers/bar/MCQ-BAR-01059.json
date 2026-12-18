@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01059",
+  "hash": "15d2e98e2d13",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01059.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,930,000. Add back capital outlay and premium amortization; subtract depreciation, the book value of the demolished building, and the increase in accrued interest.\n\n**$2,830,000.** This subtracts the $50,000 of premium amortization instead of adding it: $2,930,000 - $100,000. Amortizing a premium reduces interest expense below the interest the funds paid, so it increases the change in net position.\n\n**$2,930,000.** This is the answer: $2,500,000 + $1,800,000 capital outlay - $1,100,000 depreciation - $300,000 book value of the building + $50,000 premium amortization - $20,000 accrued interest = $2,930,000. The building's book value is $900,000 - $600,000 = $300,000.\n\n**$2,970,000.** This adds the $20,000 increase in accrued interest instead of subtracting it: $2,930,000 + $40,000. Interest that has accrued but is not yet due is an expense the funds did not record, so it lowers the change in net position.\n\n**$3,230,000.** This leaves out the demolition: $2,930,000 + $300,000. The funds recorded nothing, because no resources came in or went out, but government-wide the building's $300,000 book value is written off as a loss.",
+      "followups": [
+        "What if the demolished building had been sold for $100,000?",
+        "Why isn't the building's full $900,000 cost subtracted?",
+        "How would discount amortization change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01059.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the change-in-net-position reconciliation with two items that are easy to get backward: a capital asset retired with no proceeds, and premium amortization.\n\n**Retired assets.** When the building is demolished, no cash moves, so the funds record nothing. Government-wide, the building leaves the books at its book value, $900,000 - $600,000 = $300,000, and that is a loss. A loss the funds never record is subtracted. The worksheet entry:\n\n```journal\nDr. Accumulated Depreciation[ca] 600,000\nDr. Loss on Disposal of Capital Assets[lo] 300,000\nCr. Capital Assets[a] 900,000\n```\n\n**Premium amortization.** The funds report interest expenditures equal to the interest due. Government-wide, the premium is part of the debt and is amortized as a reduction of interest expense, so interest expense is $50,000 less than the funds' expenditures. Net position rises more than fund balance, so the amortization is added.\n\nThe other lines follow the usual pattern: capital outlay is added back, depreciation is subtracted, and the increase in accrued interest, an expense the funds have not recorded, is subtracted.\n\n| Item | Amount |\n|---|--:|\n| Net change in fund balances | $2,500,000 |\n| Capital outlay | 1,800,000 |\n| Depreciation | (1,100,000) |\n| Book value of building demolished | (300,000) |\n| Premium amortization | 50,000 |\n| Increase in accrued interest | (20,000) |\n| Change in net position | $2,930,000 |\n\nSee [Example: Operating Statement Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation).",
+      "followups": [
+        "Why doesn't the demolition affect fund balance at all?",
+        "What worksheet entry amortizes the bond premium?",
+        "Does the demolition change the balance sheet reconciliation too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01059.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the funds.** Net change in fund balances: $2,500,000.\n2. **Add back capital outlay.** $2,500,000 + $1,800,000 = $4,300,000.\n3. **Subtract depreciation.** $4,300,000 - $1,100,000 = $3,200,000.\n4. **Subtract the demolished building's book value.** $900,000 - $600,000 = $300,000, a loss the funds never record: $3,200,000 - $300,000 = $2,900,000.\n5. **Add the premium amortization.** It reduces interest expense: $2,900,000 + $50,000 = $2,950,000.\n6. **Subtract the increase in accrued interest.** It is an expense the funds have not recorded: $2,950,000 - $20,000 = $2,930,000.\n\nThe answer is $2,930,000.\n\nOn the exam, retirements and demolitions are easy to miss because nothing happened in the funds. If an asset left the books without cash, subtract its book value.",
+      "followups": [
+        "What if the building had been fully depreciated?",
+        "How would a sale of the building change step 4?",
+        "What is government-wide interest expense if $700,000 came due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01059.mcq-explain-choices": 1,
+    "MCQ-BAR-01059.mcq-concept": 1,
+    "MCQ-BAR-01059.mcq-steps": 1
+  }
+}

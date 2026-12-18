@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00951",
+  "hash": "454155f23298",
+  "answers": [
+    {
+      "id": "MCQ-REG-00951.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Lee only, because the trip was a frolic.\" An employer is vicariously liable only for torts within the scope of employment, and a substantial departure for purely personal reasons on a day off is outside it.\n\n**Bear only, Bear's truck.** Owning the vehicle does not make an employer liable for an employee's personal use of it; respondeat superior turns on the scope of employment, not on who owns the truck. The choice is wrong twice over, because even when the employer is liable, the employee who committed the tort stays liable.\n\n**Lee only, frolic.** This is the answer. Lee took the truck on his day off, without Bear's knowledge and against its policy, to help a friend move. The trip was not the kind of work he was hired to do, was outside working hours, and served no purpose of Bear's. That makes it a frolic, so only Lee, who drove negligently, is liable.\n\n**Bear and Lee, detour.** A detour is a minor side trip while doing the job, such as a coffee stop on the delivery route, and it stays within the scope of employment. Lee was not on the job at all; his trip was a separate, purely personal outing.\n\n**Bear and Lee, truck kept at home.** Bear let Lee park the truck at home so he could start his route early, which served Bear's deliveries. Allowing that convenience does not bring a forbidden personal trip within the scope of employment.\n\n| Test | Lee's trip |\n|---|---|\n| The kind of work he was hired to do? | No, helping a friend move |\n| Within working hours and places? | No, on his day off |\n| Meant at least partly to serve Bear? | No, purely personal |",
+      "followups": [
+        "What if Lee had stopped for lunch during his route?",
+        "Is Bear liable if it told drivers never to speed?",
+        "When does a detour become a frolic?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00951.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests respondeat superior and the line between a detour and a frolic. In plain English, an employer answers for the harm its employees do while working for it, because the work is the employer's business. It does not answer for what employees do on their own time, for their own reasons, even with the employer's equipment.\n\nThe rule: under respondeat superior, a principal is vicariously liable for the torts of an employee committed within the scope of employment. Courts ask whether the act was the kind the employee was hired to do, whether it happened substantially within working hours and places, and whether it was meant, at least in part, to serve the employer. A minor side trip on the job (a detour) stays within the scope; a substantial departure for purely personal reasons (a frolic) does not. The employee is always liable for his own tort.\n\nApplied here: Lee drives deliveries for Bear, but the accident happened on his day off, while he used the truck without Bear's knowledge to help a friend move. None of the three tests is met, so the trip was a frolic. Bear is not vicariously liable, and Lee is liable for his own negligence. That Bear owns the truck and let Lee keep it at home does not change the scope of employment.\n\nThe chapter's section on [Torts](/reg/business-law/agency#torts) gives an example of each.",
+      "followups": [
+        "Is an employer liable for an employee's crimes?",
+        "Does respondeat superior apply to independent contractors?",
+        "Can an employer recover from the negligent employee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00951.mcq-explain-choices": 1,
+    "MCQ-REG-00951.mcq-concept": 1
+  }
+}

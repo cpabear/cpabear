@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00283",
+  "hash": "3ea232145a33",
+  "answers": [
+    {
+      "id": "MCQ-REG-00283.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,500. A digital asset received as payment for services takes a basis equal to the fair market value included in income: $9,000 for each unit Derek received in February. Without specific identification, the unit held longest in the account is treated as sold first, which is one of the February units: $12,500 - $9,000 = $3,500.\n\n**$3,500.** This is the answer, as computed above. The gain is short-term, because Derek held the unit from February to October 2026, less than a year.\n\n**$3,800.** This averages the basis of all 3 units: ($18,000 + $8,100) ÷ 3 = $8,700, and $12,500 - $8,700 = $3,800. Basis is figured unit by unit: by specific identification, or else first in, first out. Averaging is not one of the methods.\n\n**$4,400.** This treats the March unit, the most recent, as sold: $12,500 - ($8,000 + $100). Derek could have chosen that unit only by specific identification, which he did not make. Without it, the first unit acquired in the account is sold first.\n\n**$12,500.** This gives the units received for services no basis, as if something earned rather than bought had nothing invested in it. Derek already included the $9,000 value of each unit in income, so that amount is his basis; otherwise he would be taxed on it twice.",
+      "followups": [
+        "What if Derek had specifically identified the March unit?",
+        "What is Derek's basis in the two units he still holds?",
+        "Does a staking reward get the same basis rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00283.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two digital asset rules: the basis of a unit received as income, and which unit is treated as sold.\n\n**Basis of a unit received as income.** A digital asset received as payment for services, or as a staking reward, is income at its fair market value, and that value becomes its basis. The taxpayer has already been taxed on that amount, so it counts as his investment. A unit bought for cash takes its cost plus fees and commissions.\n\n**Which unit is sold.** Basis is tracked wallet by wallet or account by account. Unless the taxpayer specifically identifies the unit sold, the units held longest in that wallet or account are sold first (FIFO).\n\nDerek's account:\n\n| Unit | Acquired | Basis |\n|---|---|---:|\n| 1 and 2 | February 2026, as pay for a project | $9,000 each |\n| 3 | March 2026, bought | $8,000 + $100 = $8,100 |\n\nWithout specific identification, a February unit is sold first: $12,500 - $9,000 = $3,500. Derek held it less than a year, so the gain is short-term. See [Digital Assets](/reg/property-transactions/determination-of-basis#digital-assets).",
+      "followups": [
+        "Why does income received in crypto create basis?",
+        "What happens to the basis of the March unit?",
+        "When would a February unit's sale become long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00283.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find each unit's basis.** The 2 units received as pay in February: $9,000 each, the value Derek included in income. The unit bought in March: $8,000 + $100 fee = $8,100.\n2. **Pick the unit sold.** Derek did not specifically identify one, so the unit held longest in the account goes first: a February unit.\n3. **Compute the gain.** $12,500 - $9,000 = $3,500.\n4. **Classify it.** February to October 2026 is less than a year, so the gain is short-term.\n\nOn the exam, give every digital asset received as income a basis equal to the value included in income. A choice equal to the whole sale price assumes it has none.",
+      "followups": [
+        "What if Derek had sold 2 units in October?",
+        "Does the $100 fee add to the March unit's basis?",
+        "What if the March unit sat in a separate wallet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00283.mcq-explain-choices": 1,
+    "MCQ-REG-00283.mcq-concept": 1,
+    "MCQ-REG-00283.mcq-steps": 1
+  }
+}

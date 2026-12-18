@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00068",
+  "hash": "bc8a758173a4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00068.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A noncredit decline in fair value of available-for-sale debt securities.\" OCI holds only a short, specific list of items, and of these four, only the AFS item is on it.\n\n**An unrealized gain on equity securities with a readily determinable fair value.** This is a net income item. Under ASC 321, equity securities with readily determinable fair values are measured at fair value through net income, so their gains and losses never pass through OCI. The mistake is treating equity securities like AFS debt securities: the available-for-sale category applies only to debt securities.\n\n**A foreign currency transaction loss on a payable denominated in euros.** This confuses a transaction loss with a translation adjustment. A loss on a payable that Polar must settle in euros comes from Polar's own transaction, and it goes to net income. Only translation adjustments, from translating a foreign operation's statements into the reporting currency, go to OCI.\n\n**A noncredit decline in fair value of available-for-sale debt securities.** This is the answer. AFS debt securities are reported at fair value, and their unrealized gains and losses go to OCI. The word \"noncredit\" matters: the credit loss part of a decline goes to net income through an allowance, and only the rest goes to OCI.\n\n**An unrealized gain on debt securities classified as trading.** This mixes up the two debt categories. Trading securities are held for short-term profit, so every change in their fair value goes to net income. Only the AFS category sends unrealized gains and losses to OCI.",
+      "followups": [
+        "Why does the credit loss part go to net income?",
+        "What is the difference between translation and remeasurement?",
+        "What other items besides AFS securities go to OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00068.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which gains and losses belong in other comprehensive income. OCI is not a general home for unrealized items. It is a short, closed list of gains and losses that GAAP keeps out of net income, mostly remeasurements that may reverse before they are realized. If an item is not on the list, it goes through net income.\n\nThe chapter's memory aid is PUFI:\n\n| Letter | OCI item |\n|---|---|\n| P | Pension adjustments: prior service cost and net actuarial gains and losses not yet in pension expense |\n| U | Unrealized gains and losses on AFS debt securities, and gains and losses on cash flow hedges |\n| F | Foreign currency translation adjustments |\n| I | Instrument-specific credit risk on a liability measured under the fair value option |\n\nNow test each item against the list. A noncredit decline in the fair value of AFS debt securities is a \"U\" item, so it goes to OCI; any credit loss part would go to net income through an allowance. The other three look similar but are not on the list: equity securities with readily determinable fair values are measured at fair value through net income, a transaction loss on a euro payable is not a translation adjustment, and trading debt securities send every fair value change to net income.\n\nThat is why the noncredit decline on AFS debt securities is the answer. See [What Goes in OCI](/far/financial-statement-presentation/comprehensive-income#what-goes-in-oci).",
+      "followups": [
+        "Why are equity securities never reported in OCI?",
+        "How do cash flow hedge gains get into OCI?",
+        "What does instrument-specific credit risk mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00068.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Use the chapter's acronym, PUFI, and treat it as a closed list: Pension adjustments, Unrealized gains and losses on AFS debt securities (and cash flow hedges), Foreign currency translation, and Instrument-specific credit risk. Anything not on it goes to net income.\n\nEach wrong choice here is a near miss on one letter:\n\n| Looks like | But is | Goes to |\n|---|---|---|\n| U: AFS debt securities | Equity securities, or trading debt securities | Net income |\n| F: foreign currency translation | A foreign currency transaction on a payable | Net income |\n\nThe trap is the word \"unrealized.\" Unrealized does not mean OCI. Only the AFS category of debt securities sends its unrealized gains and losses there.",
+      "followups": [
+        "Does the credit loss on AFS securities go to OCI?",
+        "Where do remeasurement gains and losses go?",
+        "Do pension amounts stay in OCI forever?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00068.mcq-explain-choices": 1,
+    "MCQ-FAR-00068.mcq-concept": 1,
+    "MCQ-FAR-00068.mcq-remember": 1
+  }
+}

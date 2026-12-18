@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00703",
+  "hash": "c4daf27ab1b4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00703.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $520,000. Ownership, not location, decides what belongs in inventory: $500,000 - $40,000 + $60,000 = $520,000.\n\n**$460,000.** This removes the $40,000 of goods Bear holds for the supplier but forgets Bear's own goods at the retailers: $500,000 - $40,000. Goods shipped out on consignment still belong to Bear.\n\n**$500,000.** This is the count as taken, and it makes both mistakes. It keeps the supplier's $40,000 of goods, which Bear does not own, and leaves out Bear's $60,000 of goods at the retailers, which it does own.\n\n**$520,000.** This is the answer. Take out the consignor's goods sitting in Bear's warehouse, and add Bear's goods sitting with the retailers, at cost.\n\n**$550,000.** This adds Bear's goods at the retailers at their $90,000 selling price: $500,000 - $40,000 + $90,000. Inventory is carried at cost, or a lower net realizable value, so those goods go in at $60,000. The $30,000 difference is profit Bear has not earned yet.\n\nBecause the goods at the retailers are inventory held by others, the auditor would also obtain evidence of their existence and condition, for example by confirming them with the retailers.",
+      "followups": [
+        "How does the auditor spot consigned goods during the count?",
+        "What evidence supports Bear's goods at the retailers?",
+        "How is ownership of goods in transit decided?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00703.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the ownership side of inventory: the balance sheet reports what the entity owns, wherever the goods happen to sit. A count only shows what is in the building, so the auditor adjusts it for goods in the wrong place.\n\nThe rule for consignments runs both ways:\n\n| Goods | Where they sit | Owner | In Bear's inventory? |\n|---|---|---|---|\n| Held by Bear for a consignor (the supplier) | Bear's warehouse | The supplier | No |\n| Shipped out by Bear on consignment | The retailers' stores | Bear | Yes, at cost |\n\nA consignee holds goods to sell them on the consignor's behalf; the consignor still owns them. That is why the auditor checks at the count that goods held for others are segregated and excluded, and why goods the entity has shipped out stay in its inventory, measured at cost (or a lower net realizable value), not at selling price.\n\nApplied to Bear: the $500,000 count, less the supplier's $40,000, plus Bear's $60,000 at the retailers, is $520,000. The $90,000 retail price is a distractor. And because $60,000 of Bear's inventory is held by others, the auditor obtains evidence of its existence and condition, for example by confirming it with the retailers. See [Inventory Held by Others](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#inventory-held-by-others).",
+      "followups": [
+        "Would a confirmation from the retailers be enough evidence?",
+        "How are goods held for a consignor handled at the count?",
+        "What if Bear's goods at the retailers were damaged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00703.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the count.** Goods in Bear's warehouse at cost: $500,000.\n2. **Remove goods Bear does not own.** The supplier's consigned goods are in the count but belong to the supplier: $500,000 - $40,000 = $460,000.\n3. **Add goods Bear owns elsewhere.** Bear's goods at the retailers are still its inventory: $460,000 + $60,000 = $520,000.\n4. **Use cost, not selling price.** The retailers' goods go in at their $60,000 cost. Using the $90,000 retail price would add $30,000 of profit Bear has not earned.\n\nBear should report inventory of $520,000.\n\nOn the exam, sort each consignment item by owner before doing any arithmetic: goods held for a consignor come out, and goods shipped out on consignment go in.",
+      "followups": [
+        "Where does the supplier report the $40,000 of goods?",
+        "Why is the $90,000 retail price left out?",
+        "Which procedure confirms the goods held by the retailers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00703.mcq-explain-choices": 1,
+    "MCQ-AUD-00703.mcq-concept": 1,
+    "MCQ-AUD-00703.mcq-steps": 1
+  }
+}

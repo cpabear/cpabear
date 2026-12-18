@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00297",
+  "hash": "568ed14feab2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00297.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no, because a major deficiency rules out that conclusion. A deficiency that severely reduces the likelihood that the entity can achieve its objectives is a major deficiency, and management cannot conclude that internal control is effective while one exists.\n\n**Yes, because strong control activities can make up for weak monitoring.** Other components can sometimes mitigate a deficiency, and that is what management weighed when it considered the system as a whole. It still judged the gap major. Once a deficiency is major, strength elsewhere does not offset it.\n\n**Yes, because four of the five components are present and functioning.** Effectiveness requires all five components and every relevant principle to be present and functioning, and the components to operate together. Four out of five is not enough.\n\n**No, because a major deficiency rules out that conclusion.** This is the answer. Without monitoring, Bear has no way to know whether its well-designed control activities keep working, and management has judged that gap major.\n\n**No, because every point of focus under monitoring must be present.** The verdict is right, but the reason is not. Points of focus are guidance for judging whether a principle is present and functioning, not requirements. The conclusion rests on the major deficiency.",
+      "followups": [
+        "What does monitoring add if control activities already work?",
+        "How can other components mitigate a deficiency?",
+        "What are the two monitoring principles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00297.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests COSO's standard for effective internal control and what a major deficiency does to it.\n\nThe idea: the five components are not a menu on which an entity can score well on most and pass. They work as one system. Control activities, however well designed, can drift out of operation, and monitoring is what tells management when that happens.\n\nCOSO's test has three parts. Internal control is effective only when:\n\n1. Each of the five components is present and functioning.\n2. Each relevant principle is present and functioning.\n3. The five components operate together as an integrated system.\n\nA deficiency that severely reduces the likelihood that the entity can achieve its objectives is a major deficiency, and management cannot conclude that internal control is effective while one exists. Before calling a deficiency major, management considers whether other components mitigate it; once it is judged major, nothing elsewhere offsets it.\n\nBear Co.'s control activities are well designed and operating, but no one evaluates whether they continue to function. Management weighed the system as a whole and still judged the monitoring gap to be a major deficiency. So however strong the other four components are, management cannot conclude that internal control is effective. See [How the Framework Is Built](/aud/internal-control/coso-framework#how-the-framework-is-built).",
+      "followups": [
+        "What kinds of evaluations would close Bear's monitoring gap?",
+        "Who should hear about Bear's monitoring deficiency?",
+        "Are points of focus part of the effectiveness test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00297.mcq-explain-choices": 1,
+    "MCQ-AUD-00297.mcq-concept": 1,
+    "MCQ-AUD-00297.mcq-remember": 1
+  }
+}

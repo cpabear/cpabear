@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00529",
+  "hash": "008b1bb46263",
+  "answers": [
+    {
+      "id": "MCQ-REG-00529.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. At death, suspended passive losses are deductible on the decedent's final return only to the extent they exceed the step-up in the interest's basis. The step-up is $62,000 - $50,000 = $12,000, so $30,000 - $12,000 = $18,000 is deductible.\n\n**$0.** This treats death like a gift, where the suspended losses are added to the basis of the interest and never deducted. At death, the part of the losses above the step-up is deductible.\n\n**$12,000.** This is the step-up itself, which is the part of the losses that is lost, not the part allowed. The heir's higher basis already gives that $12,000 of benefit, so the law does not allow it twice.\n\n**$18,000.** This is the answer: the $30,000 of suspended losses less the $12,000 step-up.\n\n**$30,000.** This treats death like a fully taxable sale of the entire interest to an unrelated party, which would release every dollar. At death, the losses are deductible only to the extent they exceed the step-up.\n\nThe deductible $18,000 offsets any income on Pia's final return, not only passive income. The other $12,000 is never deducted by anyone.",
+      "followups": [
+        "What if the step-up had been $35,000?",
+        "Can the $18,000 offset Pia's wages on the final return?",
+        "Why is a gift treated differently from death?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00529.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to suspended passive losses when the owner dies.\n\nThe idea is to avoid a double benefit. At death, the heir's basis in the interest becomes its fair market value. When that is higher than the decedent's basis, the heir gets a higher basis that will reduce gain or increase loss later, which gives part of the same benefit as a deduction. So the law lets the decedent deduct only the part of the suspended losses that the step-up does not already cover.\n\nThe rule: suspended losses are deductible on the decedent's final return only to the extent they exceed the step-up in the interest's basis.\n\n| Item | Amount |\n|---|---:|\n| Fair market value at death (the heir's basis) | $62,000 |\n| Pia's basis | (50,000) |\n| Step-up | $12,000 |\n| Suspended losses | $30,000 |\n| Less the step-up | (12,000) |\n| Deductible on the final return | $18,000 |\n\nThe $18,000 offsets any income on the final return, and the $12,000 equal to the step-up is never deducted. Compare the other dispositions: a fully taxable sale of the entire interest to an unrelated party releases all of the losses, and a gift releases none, adding them to the donee's basis. Death falls between the two. See [Disposing of a Passive Activity](/reg/taxation-of-individuals/loss-limitations#disposing-of-a-passive-activity).",
+      "followups": [
+        "What if Pia had sold the interest before dying?",
+        "What if Pia had given the interest away instead?",
+        "Does the heir ever deduct the lost $12,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00529.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the event.** Pia died holding the interest, so the death rule applies, not the sale or gift rule.\n2. **Compute the step-up.** Fair market value $62,000 - Pia's basis $50,000 = $12,000.\n3. **Compare the losses with the step-up.** Suspended losses $30,000 - step-up $12,000 = $18,000.\n4. **Deduct the excess.** $18,000 is deductible on Pia's final return, against any income.\n5. **Drop the rest.** The other $12,000 is never deducted; the heir's higher basis stands in for it.\n\nThe answer is $18,000.\n\nOn the exam, compute the step-up first, then subtract it. If the step-up equals or exceeds the suspended losses, nothing is deductible on the final return.",
+      "followups": [
+        "What if Pia's basis had been $62,000 at death?",
+        "What if Pia had also had passive income in 2026?",
+        "Whose return reports the $18,000 deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00529.mcq-explain-choices": 1,
+    "MCQ-REG-00529.mcq-concept": 1,
+    "MCQ-REG-00529.mcq-steps": 1
+  }
+}

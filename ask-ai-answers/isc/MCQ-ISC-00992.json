@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00992",
+  "hash": "31976bf35464",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00992.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Not a breach, since no one could reasonably have retained it.\" A misdirected letter is usually presumed to be a breach, but the rule excludes a disclosure where the organization believes in good faith that the unauthorized recipient could not reasonably have retained the information, and a letter returned unopened is the standard example.\n\n**A breach, because the PHI left Bear's control.** This applies the presumption and stops. An impermissible disclosure is presumed to be a breach, but three situations are not breaches at all, and this is one of them.\n\n**A breach, unless a risk assessment shows a low probability of compromise.** This is the right test for a disclosure outside the exceptions, such as a letter the wrong member opens and reads. Here an exception applies first, so Bear never reaches the risk assessment: the event is not a breach.\n\n**Not a breach, since no one could reasonably have retained it.** This is the answer. The envelope came back unopened and marked undeliverable, so Bear can believe in good faith that no one could have kept the information.\n\n**Not a breach, because the mailing was an honest mistake.** Good faith matters to the first exception, but that one covers a workforce member who unintentionally acquires, accesses, or uses PHI within the scope of his or her authority, with nothing going further. Mailing PHI to an outside address is a disclosure, and an honest mistake alone does not take it out of the definition. Had the letter been delivered and opened, Bear would have had to treat it as a breach unless its risk assessment showed a low probability of compromise.",
+      "followups": [
+        "What four factors does the risk assessment weigh?",
+        "Is a nurse's email to the wrong coworker a breach?",
+        "What if the wrong recipient had opened the letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00992.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Not every slip with PHI is a reportable breach. The Breach Notification Rule starts from a presumption that an improper use or disclosure is a breach, then carves out situations where the information plainly did not end up in the wrong hands.\n\nThe rule: a breach is the acquisition, access, use, or disclosure of PHI in a manner the Privacy Rule does not permit, which compromises its security or privacy. Two parts of the definition do the work.\n\n- **The presumption.** An impermissible use or disclosure is presumed to be a breach unless a risk assessment shows a low probability that the PHI has been compromised. The assessment weighs the nature and extent of the PHI, who used or received it, whether it was actually acquired or viewed, and how far the risk has been mitigated.\n- **The exceptions.** Three situations are not breaches at all: a workforce member's unintentional, good-faith access within the scope of authority that goes no further; an inadvertent disclosure between people authorized at the same covered entity, business associate, or organized health care arrangement; and a disclosure where the organization believes in good faith that the recipient could not reasonably have retained the information.\n\nApplied to Bear: the explanation of benefits went to the wrong address, an impermissible disclosure, but it came back from the post office unopened. That fits the third exception, so there is no breach and no notice, whatever the letter contained.\n\nSee [What Counts as a Breach](/isc/regulations-standards-and-frameworks#what-counts-as-a-breach) for worked examples of each exception.",
+      "followups": [
+        "Whom must Bear notify if an event is a breach?",
+        "Does the presumption apply to paper records too?",
+        "Is a claims processor opening the wrong file a breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00992.mcq-explain-choices": 1,
+    "MCQ-ISC-00992.mcq-concept": 1
+  }
+}

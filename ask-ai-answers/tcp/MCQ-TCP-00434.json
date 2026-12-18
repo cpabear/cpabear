@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00434",
+  "hash": "ed1c0c1acc62",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00434.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is gain on Polar's repayment of his reduced-basis loan. A loan repayment is a transaction between Polar and Alex, not a corporate item, and the gain depends on Alex's debt basis, which Polar's K-1 does not track. Alex computes it himself.\n\n**Polar's gain on distributing appreciated land to him.** Polar recognizes this gain under §311(b), as if it had sold the land, and the gain passes through on the K-1 like any other gain on Polar's own property. The distribution involves Alex, but the gain is Polar's, measured from Polar's basis in the land.\n\n**Gain on Polar's repayment of his reduced-basis loan.** This is the answer. When earlier losses have reduced Alex's debt basis and no net increase has restored it, each dollar repaid returns more than his basis in the loan, and the difference is his gain. The K-1 reports the repayment itself (box 16, code E), but the gain comes from Alex's Form 7203, and it is capital gain when the loan is evidenced by a note.\n\n**Polar's gain on selling equipment used in its business.** This is Polar's §1231 gain, along with any depreciation recapture, and Polar reports it on the K-1.\n\n**Polar's gain on selling stock it held as an investment.** This is Polar's capital gain, which passes through on the K-1 as a separately stated item.\n\nThe pattern behind the question: gains Polar realizes on its own property pass through on the K-1, whatever their character. Gains that come from Alex's own dealings with Polar do not. Besides a reduced-basis loan repayment, those include a §357(c) gain when he contributes property with liabilities in excess of its basis, and capital gain on a distribution in excess of his stock basis.",
+      "followups": [
+        "How is gain on a partial loan repayment computed?",
+        "What restores debt basis before a repayment?",
+        "Why does the K-1 show the repayment but not the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00434.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where a shareholder's gains come from, and which of them the K-1 can report.\n\nIn plain English, an S corporation's K-1 reports the corporation's own items: what it earned, spent, and gained or lost on its own property. The corporation does not keep the shareholder's basis, so any gain that depends on that basis has to be computed by the shareholder, on his own return.\n\n| Gain | Whose gain | On the K-1? |\n|---|---|---|\n| §311(b) gain on distributing appreciated land | Polar's, on its own property | Yes |\n| §1231 gain on selling business equipment | Polar's | Yes |\n| Capital gain on selling investment stock | Polar's | Yes |\n| Gain on repayment of a reduced-basis loan | Alex's, from his debt basis | No |\n| §357(c) gain on contributing property with excess liabilities | Alex's | No |\n| Gain on a distribution in excess of stock basis | Alex's, from his stock basis | No |\n\nThe loan repayment is the only one of the four choices that falls in the bottom half. When losses have reduced Alex's debt basis and no net increase has restored it, a repayment returns more than his basis in the loan. The K-1 reports the repayment (box 16, code E), and Alex's Form 7203 measures the gain. That is why the chapter's [Review Checklist](/tcp/entity-tax-compliance/reviewing-basis-schedules#review-checklist) tells a reviewer to look for gains off the K-1.",
+      "followups": [
+        "Is gain on a loan repayment capital or ordinary?",
+        "Where does Alex report a §357(c) gain?",
+        "How does Polar's §311(b) gain change Alex's stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00434.mcq-explain-choices": 1,
+    "MCQ-TCP-00434.mcq-concept": 1,
+    "MCQ-TCP-00434.mcq-remember": 1
+  }
+}

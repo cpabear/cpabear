@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01017",
+  "hash": "4d7e4ed8172a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01017.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a control enhancement. In SP 800-53, an optional addition listed under a base control that strengthens it is a control enhancement.\n\n**A control enhancement.** This is the answer. Each control has a base statement, optional control enhancements, a discussion, and a list of related controls. Requiring the system to disable inactive accounts automatically adds strength to the base account management control, and it is listed under that control, so it is an enhancement.\n\n**A common control.** A common control is provided once and inherited by many systems, like the shared data center's physical security that Bear's system relies on. The term describes how a control is implemented across systems, not an addition to a control. The physical security fact is there to tempt this choice.\n\n**A control baseline.** A baseline is a starting set of controls for a system. Revision 5 moved the baselines out of the catalog into a separate publication, SP 800-53B. A baseline is a set of many controls, not a strengthening of one.\n\n**A separate related control.** Each control lists related controls, but those are other controls in the catalog, each with its own base statement. The disabling requirement is part of the account management control itself.\n\n| Term | What it is |\n|---|---|\n| Control enhancement | Optional addition that strengthens a base control |\n| Common control | Provided once, inherited by many systems |\n| Control baseline | Starting set of controls, in SP 800-53B |\n| Related control | Another control linked to this one |",
+      "followups": [
+        "What is a hybrid control?",
+        "How many control families does SP 800-53 have?",
+        "Where are the control baselines published now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01017.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how each control in the SP 800-53 catalog is built, and how that structure differs from the ways a control is implemented.\n\n**The idea.** A catalog meant for agencies, governments, and companies of every size cannot give one version of each control that fits all. So each control has a basic form that anyone can adopt, plus optional additions for systems that need more protection.\n\n**The rule.** Each SP 800-53 control has:\n\n- a **base statement**, the core requirement;\n- optional **control enhancements** that strengthen it;\n- a **discussion** that explains it; and\n- a list of **related controls**.\n\nSeparately, a control can be implemented as a **common control** (provided once and inherited by many systems), a **system-specific control**, or a **hybrid control** that is partly each. The controls fall into 20 families, and Revision 5 moved the control baselines to SP 800-53B.\n\n**Applied here.** Bear has the base account management control in place. Because the general ledger system holds sensitive financial data, Bear adds a requirement listed under that control: disable accounts automatically after 30 days of inactivity. That strengthens the base control, so it is a control enhancement. The data center's physical security, inherited by the system, is a common control, which is a different idea, about implementation.\n\nSee [How the Catalog Is Organized](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-catalog-is-organized) for the 20 control families.",
+      "followups": [
+        "How does tailoring adapt a control to an organization?",
+        "Which family covers backups and alternate processing sites?",
+        "What did Revision 5 do with privacy controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01017.mcq-explain-choices": 1,
+    "MCQ-ISC-01017.mcq-concept": 1
+  }
+}

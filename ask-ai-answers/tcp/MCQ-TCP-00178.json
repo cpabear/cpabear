@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00178",
+  "hash": "e02f2ececbb6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00178.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $2,000. Blake's withdrawal comes out in layers: regular contributions, then the 2024 conversion. Neither is taxed again, but the converted money is still inside its own five-year period.\n\n**$0; $0.** This treats converted money as free of the additional tax because the Roth IRA itself has been open since 2015. Each conversion starts its own five-year period, beginning January 1 of the year of the conversion. The 2024 conversion's period runs through December 31, 2028, and Blake is 45.\n\n**$0; $2,000.** This is the answer. The first $10,000 is regular contributions, tax-free and free of the additional tax. The next $30,000 - $10,000 = $20,000 comes from the 2024 conversion. It was taxed in 2024, so it is not income now, but it is withdrawn within its five-year period by an owner under 59½, so it bears 10% × $20,000 = $2,000.\n\n**$0; $3,000.** This charges the additional tax on the whole $30,000. Regular contributions come out first and never bear the additional tax; only the $20,000 of converted money does.\n\n**$20,000; $2,000.** This taxes the converted money a second time. Blake included the $40,000 in his 2024 income when he converted it, so withdrawing it now is not income. The five-year rule brings back only the additional tax.\n\nThe account's $62,000 - $10,000 - $40,000 = $12,000 of earnings is never reached, so it stays in the Roth IRA.",
+      "followups": [
+        "When can Blake take out the converted money penalty-free?",
+        "What if Blake had withdrawn $55,000 instead?",
+        "Why does each conversion get its own five-year clock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00178.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two Roth IRA rules working together: the ordering rules for withdrawals, and the separate five-year period for each conversion.\n\nIn plain English, a Roth IRA is a stack of layers, and withdrawals come off in a set order: regular contributions first, then conversions (oldest first), then earnings. Contributions and conversions have both been taxed already, so neither is income when it comes out. But converted money carries one string. If it comes out too soon, it bears the 10% additional tax. Without that rule, an owner under 59½ could convert a traditional IRA and withdraw at once, avoiding the additional tax on a traditional IRA withdrawal.\n\nThe rule for converted money: each conversion starts its own five-year period, beginning January 1 of the year of the conversion. An owner under 59½ who withdraws converted money within that period owes the 10% additional tax on the part that was taxable at conversion.\n\n| Layer | Withdrawn | Income | Additional tax |\n|---|---:|---:|---:|\n| Regular contributions | $10,000 | $0 | $0 |\n| 2024 conversion (period runs through 2028) | 20,000 | 0 | 2,000 |\n| Earnings | 0 | 0 | 0 |\n| Total | $30,000 | $0 | $2,000 |\n\nAll of the $40,000 conversion was taxable in 2024, because the traditional IRA held no basis, so the whole $20,000 is subject to the additional tax. That is why the answer is $0; $2,000. See [Roth Conversions](/tcp/personal-financial-planning/#roth-conversions).",
+      "followups": [
+        "What if the traditional IRA had held basis when converted?",
+        "Does the 2015 contribution date matter for anything here?",
+        "How are earnings taxed once the other layers are out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00178.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for a qualified distribution.** Blake is 45 and paying off a car loan, so the withdrawal is not qualified, and the ordering rules apply.\n2. **List the layers in order.** Regular contributions $10,000; the 2024 conversion $40,000; earnings $62,000 - $10,000 - $40,000 = $12,000.\n3. **Take the first $10,000 from contributions.** Tax-free and free of the additional tax.\n4. **Take the next $20,000 from the conversion.** $30,000 - $10,000 = $20,000. It was included in income in 2024, so it is not income again.\n5. **Test the conversion's five-year period.** It began January 1, 2024, and runs through December 31, 2028. A 2026 withdrawal falls inside it.\n6. **Compute the additional tax.** Blake is under 59½, and all of the conversion was taxable when made: $20,000 × 10% = $2,000.\n7. **Total the income.** No earnings were reached, so income is $0.\n\nAnswer: $0; $2,000.\n\nA Roth conversion question can involve two five-year clocks. The first Roth IRA's clock decides whether a distribution is qualified; each conversion's own clock decides the additional tax on converted money.",
+      "followups": [
+        "What if Blake waited until 2029 to withdraw?",
+        "What if Blake were 60 at the withdrawal?",
+        "How much could Blake withdraw with no additional tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00178.mcq-explain-choices": 1,
+    "MCQ-TCP-00178.mcq-concept": 1,
+    "MCQ-TCP-00178.mcq-steps": 1
+  }
+}

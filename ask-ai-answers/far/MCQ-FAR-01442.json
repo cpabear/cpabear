@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01442",
+  "hash": "d73d3f23412a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01442.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.58. Under ASC 842, the operating lease goes on the balance sheet, and the split between current and noncurrent is what moves the current ratio: the right-of-use asset is noncurrent, while the part of the lease liability due within a year is current.\n\n**1.00.** This classifies the whole $400,000 lease liability as current: $900,000 ÷ $900,000. A lease liability is split like other debt. Only the $70,000 due within the next year is current; the other $330,000 is noncurrent.\n\n**1.58.** The right-of-use asset is noncurrent, so current assets stay at $900,000. Current liabilities rise by the $70,000 current portion to $570,000. $900,000 ÷ $570,000 = 1.58.\n\n**1.80.** This is the ratio before the lease, $900,000 ÷ $500,000, as if the operating lease stayed off the balance sheet. Under ASC 842, a lessee records a right-of-use asset and a lease liability for every lease longer than 12 months, finance or operating.\n\n**2.28.** This counts the $400,000 right-of-use asset as a current asset: $1,300,000 ÷ $570,000. The asset is the right to use equipment over five years, so it is noncurrent, as the equipment itself would be.\n\nThe lease also adds $400,000 to both total assets and total liabilities, which raises the debt-to-assets and debt-to-equity ratios. The $3,000,000 of total assets matters for those ratios but not for the current ratio.",
+      "followups": [
+        "Does the lease change Kodiak's working capital?",
+        "Would a finance lease change the current ratio differently?",
+        "How does an operating lease affect EBITDA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01442.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how leases affect the ratios under ASC 842. A lessee records a right-of-use asset and a lease liability for every lease longer than 12 months, whether it is a finance lease or an operating lease, so even an operating lease changes the balance sheet ratios.\n\nThe rule for the balance sheet ratios: the right-of-use asset is noncurrent, while the lease liability is split, with the part due within a year current and the rest noncurrent. So a new lease:\n\n- raises total assets and total liabilities by the same amount, which raises the debt-to-assets and debt-to-equity ratios, and\n- adds a current liability without adding a current asset, which lowers the current ratio.\n\nApplied to Kodiak: current assets stay at $900,000 because the $400,000 right-of-use asset is noncurrent. Current liabilities rise by the $70,000 current portion to $570,000. The current ratio falls from $900,000 ÷ $500,000 = 1.80 to $900,000 ÷ $570,000 = 1.58, and working capital falls by $70,000.\n\nThe lease's classification matters more for the income statement. An operating lease's single lease cost reduces EBITDA; a finance lease's amortization and interest do not.\n\nSee [Leases and the Ratios](/far/specialized-reporting/financial-ratio-analysis#leases-and-the-ratios) in the chapter.",
+      "followups": [
+        "Why does a finance lease give a higher EBITDA?",
+        "How does the lease affect Kodiak's debt-to-equity ratio?",
+        "What if the lease term were 12 months or less?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01442.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the right-of-use asset.** It covers five years of use, so it is noncurrent. Current assets stay at $900,000.\n2. **Classify the lease liability.** $70,000 is due within a year and is current; the other $330,000 is noncurrent.\n3. **Update current liabilities.** $500,000 + $70,000 = $570,000.\n4. **Divide.** $900,000 ÷ $570,000 = 1.58.\n\nThe current ratio is 1.58, down from 1.80. On the exam, split each side of a lease entry into current and noncurrent before computing any liquidity ratio.",
+      "followups": [
+        "What would the ratio be if $100,000 were current?",
+        "How does the lease affect the quick ratio?",
+        "Would a 10-month lease change the ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01442.mcq-explain-choices": 1,
+    "MCQ-FAR-01442.mcq-concept": 1,
+    "MCQ-FAR-01442.mcq-steps": 1
+  }
+}

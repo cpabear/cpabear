@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01584",
+  "hash": "17010864edae",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01584.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,575,000. Difference estimation projects the average difference per item to the whole population and applies it to the recorded total.\n\n**$5,503,000.** This adds only the $3,000 found in the sample. The sample is 100 of 2,500 items, so its misstatement has to be projected: the average of $30 per item stands for every item in the population.\n\n**$5,568,750.** This is ratio estimation: $243,000 ÷ $240,000 = 1.0125, times $5,500,000. Ratio estimation projects misstatement in proportion to recorded dollars, which fits misstatements that grow with item size. Here the misstatements are similar in dollar amount, which is why the auditor chose difference estimation. The two methods give different answers because the sample's average recorded value ($2,400) is higher than the population's ($2,200).\n\n**$5,575,000.** This is the answer: the average difference is $3,000 ÷ 100 = $30 per item, an understatement, and $30 × 2,500 = $75,000, so $5,500,000 + $75,000 = $5,575,000.\n\n**$6,075,000.** This is mean-per-unit estimation: the mean audited value of $243,000 ÷ 100 = $2,430, times 2,500 items. Mean-per-unit ignores recorded values, which suits a population whose records are unreliable, but it throws away the information in the $5,500,000 recorded total that difference estimation uses.\n\n| Method | Computation | Estimate |\n|---|---|---:|\n| Mean-per-unit | $2,430 × 2,500 | $6,075,000 |\n| Ratio | 1.0125 × $5,500,000 | $5,568,750 |\n| Difference | $5,500,000 + ($30 × 2,500) | $5,575,000 |",
+      "followups": [
+        "When would ratio estimation be the better method here?",
+        "How would the auditor decide whether to accept the recorded total?",
+        "Why does mean-per-unit usually need the largest sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01584.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests difference estimation, one of the three classical variables sampling methods.\n\nThe idea: the auditor measures how far each sampled item's audited value is from its recorded value, averages those differences, and assumes every item in the population is off by about the same amount.\n\nThe rule: estimated population misstatement = mean difference per item × number of items in the population, and the estimated audited value is the recorded total adjusted by that amount. Difference estimation works best when misstatements are roughly constant in dollar amount, regardless of item size. Like ratio estimation, it needs each item's recorded value and a reasonable number of misstatements in the sample.\n\nApplied to Kodiak Partners: the sample's audited total exceeds its recorded total by $3,000, an average understatement of $30 per item. Across 2,500 items, that is $75,000, so the estimated audited value is $5,500,000 + $75,000 = $5,575,000. Prior years showed misstatements similar in dollar amount whatever the item's size, which is exactly the pattern difference estimation assumes. Had the misstatements grown with item size, ratio estimation would fit better.\n\nSee [Difference Estimation](/aud/audit-sampling/sampling-for-substantive-tests#difference-estimation), which compares all three methods in a table.",
+      "followups": [
+        "What if the sample contained almost no misstatements?",
+        "How does ratio estimation differ from difference estimation?",
+        "Could difference estimation work if Kodiak's records were unreliable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01584.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the sample's total difference.** $243,000 - $240,000 = $3,000. Audited exceeds recorded, so the items are understated.\n2. **Compute the mean difference per item.** $3,000 ÷ 100 = $30.\n3. **Project it to the population.** $30 × 2,500 = $75,000 of estimated understatement.\n4. **Adjust the recorded total.** $5,500,000 + $75,000 = $5,575,000.\n\nThe estimated audited value is $5,575,000. On the exam, check which way the sample differs before you add or subtract, and divide by the number of items sampled, not their dollars.",
+      "followups": [
+        "How would the answer change under ratio estimation?",
+        "What if the audited total were $237,000 instead?",
+        "How would the auditor use a precision range here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01584.mcq-explain-choices": 1,
+    "MCQ-AUD-01584.mcq-concept": 1,
+    "MCQ-AUD-01584.mcq-steps": 1
+  }
+}

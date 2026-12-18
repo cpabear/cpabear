@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00868",
+  "hash": "feea6aaaa640",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00868.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an expiration date and a plan to upgrade or replace the analyzer. When a patch cannot be applied, the accepted response is a documented exception, approved for a limited time, with a plan to end it.\n\n**Approval by the IT staff.** The exception is approved by the system's business owner, or another manager with authority to accept the risk. The laboratory director, who owns the analyzer, has already approved it. IT documents the exception, and adding IT's approval does not make the risk acceptance any stronger.\n\n**An expiration date and a replacement plan.** This is the missing piece. An exception carries an expiration date and a plan to patch, upgrade, or replace the system, and it is reviewed again when it expires. Without them, Kodiak's temporary measure has quietly become a permanent acceptance of a critical vulnerability.\n\n**Testing the vendor's next patch.** There will be no next patch. The vendor stopped supporting the operating system two years ago, which is why the exception exists. Waiting for a patch would leave the exception open with no end.\n\n**Validating the vendor's last patch.** Validation is the patch management step that confirms an applied patch installed correctly. The last patch came out before this vulnerability was published, so even a perfect installation leaves the flaw open.\n\nKodiak has done the rest well: it documented the vulnerability, the reason, and the remaining risk, isolated the analyzer on its own network segment, blocked the vulnerable service, and increased monitoring. Those compensating controls reduce the exposure, and the expiration date and plan make sure it ends.",
+      "followups": [
+        "What compensating controls can protect an unpatchable system?",
+        "What is a virtual patch?",
+        "What if a patch breaks a critical application?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00868.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what to do when the normal patch process cannot finish.\n\nThe idea: sometimes a patch cannot be applied. The vendor may have stopped supporting the software, a patch may break an application the business depends on, or a device may be certified by its maker only in its current configuration. The risk does not go away because the patch process stalled, so leaving the system exposed and saying nothing is not acceptable.\n\nThe rule: the accepted response is a documented exception.\n\n- IT records the vulnerability, why the patch cannot be applied, and the risk that remains.\n- The business owner, or another manager with authority to accept the risk, approves the exception for a limited time.\n- Compensating controls reduce the exposure: isolating the system on its own network segment, blocking the ports or services the vulnerability uses, limiting who can reach it, adding an intrusion prevention rule, and monitoring it more closely.\n- The exception carries an expiration date and a plan to patch, upgrade, or replace the system, and it is reviewed again when it expires.\n\nApplied to Kodiak: the first three elements are in place. The laboratory director owns the analyzer and approved the exception, and IT isolated it, blocked the service, and increased monitoring. The fourth is missing. With no end date and no plan, nothing forces anyone to revisit the decision, and the analyzer could stay exposed for years.\n\nSee [When a Patch Cannot Be Applied](/isc/information-systems/change-management#when-a-patch-cannot-be-applied).",
+      "followups": [
+        "Who may approve a patch exception?",
+        "How is a virtual patch different from a real patch?",
+        "What should happen when the exception expires?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00868.mcq-explain-choices": 1,
+    "MCQ-ISC-00868.mcq-concept": 1
+  }
+}

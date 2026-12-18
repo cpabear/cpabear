@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01121",
+  "hash": "b9ec0c2a372e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01121.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000; $92,000. The General Fund records an other financing source equal to the initial lease liability, $90,000, while the government-wide lease asset adds the $2,000 of initial direct costs to the liability.\n\n**$0; $92,000.** The lease asset is right, but this treats the lease as having no effect on the General Fund. A governmental fund records a lease at commencement as a capital outlay expenditure and an other financing source, each equal to the initial lease liability, just as it would for a bond-financed purchase.\n\n**$90,000; $90,000.** The other financing source is right, but this leaves the initial direct costs out of the lease asset. Costs needed to place the asset into service are added to the lease liability to measure the lease asset: $90,000 + $2,000 = $92,000.\n\n**$90,000; $92,000.** This is the answer. In the General Fund:\n\n```journal\nJan 1, Year 2\nDr. Expenditures (Capital Outlay)[xp] 92,000\nCr. Other Financing Sources (Lease)[ofs] 90,000\nCr. Cash[a] 2,000\n```\n\nThe $90,000 is the financing the lease provides; the $2,000 was paid in cash and is an additional expenditure.\n\n**$92,000; $92,000.** This includes the initial direct costs in the other financing source. The General Fund paid those costs in cash, so they are an expenditure, not a source of financing. Only the lease liability, $90,000, is financed.",
+      "followups": [
+        "How is the lease asset amortized in the government-wide statements?",
+        "How are later lease payments reported in the General Fund?",
+        "Why does the fund report an other financing source at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01121.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one lease is reported two ways: in a governmental fund and in the government-wide statements.\n\n**In the General Fund.** A governmental fund reports no capital assets or long-term liabilities. So at commencement it records the lease the way it would record a purchase financed by borrowing: a capital outlay expenditure and an other financing source, each equal to the initial lease liability. Any other cost it pays in cash, such as initial direct costs, is an additional expenditure.\n\n**Government-wide.** Under GASB 87, the government records a lease liability (the present value of the lease payments) and a lease asset. The lease asset is the liability, plus payments made at or before commencement and initial direct costs needed to place the asset into service, less lease incentives received.\n\n| | General Fund | Government-wide |\n|---|--:|--:|\n| Other financing source | $90,000 | |\n| Capital outlay expenditure | 92,000 | |\n| Lease liability | | $90,000 |\n| Lease asset | | 92,000 |\n\nGovernment-wide, the entry is:\n\n```journal\nJan 1, Year 2\nDr. Lease Asset (Equipment)[a] 92,000\nCr. Lease Liability[l] 90,000\nCr. Cash[a] 2,000\n```\n\nThe lease asset is amortized over the shorter of the five-year lease term and the seven-year useful life: $92,000 ÷ 5 = $18,400 a year. See [Leases (GASB 87)](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#leases-gasb-87).",
+      "followups": [
+        "What if the lessor had given a $5,000 incentive?",
+        "How does a SBITA compare with this lease?",
+        "What makes a lease short-term and exempt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01121.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the lease liability.** Present value of the lease payments: $90,000. No payment was due at commencement.\n2. **Find the General Fund's other financing source.** It equals the initial lease liability: $90,000.\n3. **Account for the initial direct costs in the fund.** The $2,000 was paid in cash, so it is an additional capital outlay expenditure, not financing. Total capital outlay: $90,000 + $2,000 = $92,000.\n4. **Measure the government-wide lease asset.** Lease liability + initial direct costs = $90,000 + $2,000 = $92,000.\n5. **Set aside the useful life for now.** The seven-year life matters only for amortization, which uses the shorter five-year lease term.\n\nThe answer is $90,000; $92,000.\n\nOn the exam, the other financing source is always the lease liability, because that is the borrowing. Cash the fund pays itself never becomes financing.",
+      "followups": [
+        "What is Year 2 amortization of the lease asset?",
+        "What if a $10,000 payment were made at commencement?",
+        "Does the General Fund report the lease liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01121.mcq-explain-choices": 1,
+    "MCQ-BAR-01121.mcq-concept": 1,
+    "MCQ-BAR-01121.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00964",
+  "hash": "2798ecbe3743",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00964.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.40. A check is a payment only when it leaves the company's control. Grizzly recorded $60,000 of checks on December 31 but kept them in the office until January 8, so at year-end it still had the cash and still owed its suppliers. Correcting the error adds $60,000 back to both cash and accounts payable.\n\n**1.40.** This is the answer. Current assets are $360,000 + $60,000 = $420,000, current liabilities are $240,000 + $60,000 = $300,000, and $420,000 ÷ $300,000 = 1.40.\n\n**1.50.** This is the ratio as drafted: $360,000 ÷ $240,000. The checks had not been mailed, so Grizzly had not paid its suppliers at year-end, and the draft understates both sides.\n\n**1.67.** This subtracts the $60,000 from both totals again, as if the payment were recorded a second time: $300,000 ÷ $180,000. The correction reverses the payment, adding the amount back to both.\n\n**1.75.** This adds the $60,000 back to cash but not to accounts payable: $420,000 ÷ $240,000. Until the checks are mailed, Grizzly still owes its suppliers.\n\nRecording the checks early raised the ratio from 1.40 to 1.50, because equal reductions to both sides raise a ratio that is above 1. That is why holding checks flatters the current ratio. The correction:\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 60,000\nCr. Accounts payable[l] 60,000\n```",
+      "followups": [
+        "What is the effect on working capital?",
+        "What if the checks had been mailed December 31?",
+        "Why does an equal reduction raise a ratio above 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00964.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests cutoff for payments and how it affects the current ratio.\n\n**Cutoff for payments.** A check pays a supplier when it leaves the company's control, usually when it is mailed. A check written and recorded on December 31 but held in the office until January has paid nothing: the company still has the cash and still owes the vendor. At year-end, held checks are added back to both cash and accounts payable.\n\n**The ratio effect.** The error reduces current assets and current liabilities by the same amount. Working capital, the difference, does not change. The current ratio, a quotient, does: for a company whose ratio is above 1, equal reductions raise it. So holding checks makes the current ratio look better than it is.\n\n| | Draft | Corrected |\n|---|---:|---:|\n| Current assets | $360,000 | $420,000 |\n| Current liabilities | 240,000 | 300,000 |\n| Working capital | $120,000 | $120,000 |\n| Current ratio | 1.50 | 1.40 |\n\nWorking capital is $120,000 either way, but the current ratio falls from 1.50 to 1.40 once the checks are added back. See [Common Traps](/far/accounting-basics/reconciling-inventory-ppe-and-payables#common-traps).",
+      "followups": [
+        "What entry adds the held checks back?",
+        "What if the current ratio were below 1?",
+        "How does a check mailed but recorded late differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00964.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the error.** The $60,000 of checks were recorded December 31 but not mailed until January 8, so they were not payments in Year 2.\n2. **Reverse the payment.** Add $60,000 back to cash and to accounts payable.\n3. **Correct current assets.** $360,000 + $60,000 = $420,000.\n4. **Correct current liabilities.** $240,000 + $60,000 = $300,000.\n5. **Compute the ratio.** $420,000 ÷ $300,000 = 1.40.\n6. **Check working capital.** $420,000 - $300,000 = $120,000, the same as the draft's $360,000 - $240,000. Only the ratio moved, which is the sign of an error that hit both sides equally.\n\nThe answer is 1.40.\n\nOn the exam, when an error hits current assets and current liabilities by the same amount, working capital does not change, but the current ratio does. Recompute both totals before dividing.",
+      "followups": [
+        "What if only $30,000 of the checks were held?",
+        "Why is a held check not a payment yet?",
+        "How would the bank reconciliation show these checks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00964.mcq-explain-choices": 1,
+    "MCQ-FAR-00964.mcq-concept": 1,
+    "MCQ-FAR-00964.mcq-steps": 1
+  }
+}

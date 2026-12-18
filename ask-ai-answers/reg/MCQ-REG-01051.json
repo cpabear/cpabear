@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01051",
+  "hash": "818ff4371c41",
+  "answers": [
+    {
+      "id": "MCQ-REG-01051.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. Qualified improvement property is 15-year property, but unlike other 15-year property it is depreciated straight-line, and it takes the half-year convention like all property other than 27.5- and 39-year real property.\n\n**$3,333.** This treats the improvements as part of the office building: $240,000 ÷ 39 × 6.5/12 under the mid-month convention. Interior improvements made after a nonresidential building is first placed in service are QIP, a separate 15-year class with its own method and convention.\n\n**$8,000.** This is the answer. Straight-line over 15 years gives $240,000 ÷ 15 = $16,000 for a full year, and the half-year convention allows half of that in 2026.\n\n**$12,000.** This uses 150% declining balance, the method for most 15- and 20-year property: $240,000 × (1.5 ÷ 15) × 1/2. QIP is the exception and uses straight-line.\n\n**$16,000.** This uses 200% declining balance, $240,000 × 2/15 × 1/2, the method for 3-, 5-, 7-, and 10-year property. QIP uses straight-line, which gives $16,000 only for a full year, not for the first half year.\n\n| Treatment | Computation | 2026 |\n|---|---|---:|\n| Straight-line, 15 years (QIP) | $240,000 ÷ 15 × 1/2 | $8,000 |\n| 150% declining balance | $240,000 × 10% × 1/2 | $12,000 |\n| 200% declining balance | $240,000 × 2/15 × 1/2 | $16,000 |\n| 39-year building, mid-month | $240,000 ÷ 39 × 6.5/12 | $3,333 |\n\nPanda's election out of bonus depreciation for 15-year property is what leaves regular MACRS to do the work here. Without it, bonus depreciation would apply to the QIP automatically.",
+      "followups": [
+        "What ADS recovery period applies to QIP?",
+        "Does a new roof count as QIP?",
+        "Can QIP be expensed under Section 179?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01051.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the MACRS method for qualified improvement property. MACRS ties each class to a method, and the faster methods go to shorter-lived property. QIP is the one 15-year class that does not follow the usual 15-year method.\n\nThe rule, from the chapter's methods table:\n\n- 3-, 5-, 7-, and 10-year property: 200% declining balance, switching to straight-line.\n- 15- and 20-year property, other than QIP: 150% declining balance, switching to straight-line.\n- QIP (15-year), and 27.5- and 39-year real property: straight-line.\n\nQIP means interior improvements to a nonresidential building. It is 15-year property, not part of the 39-year building, so it uses the half-year convention rather than the mid-month convention that buildings use.\n\nApplied to Panda: the $240,000 of interior partitions, lighting, and flooring is QIP. Panda elected out of bonus depreciation for 15-year property and made no Section 179 election, so regular MACRS applies. Straight-line over 15 years gives $16,000 a year, and the half-year convention allows half of it in 2026: $8,000. The building's own 39-year depreciation is separate and does not change this.\n\nSee [Methods](/reg/property-transactions/cost-recovery-depreciation-and-amortization#methods) in the chapter.",
+      "followups": [
+        "Which 15-year property uses 150% declining balance?",
+        "Can Panda claim bonus depreciation on QIP instead?",
+        "Why does QIP not use the mid-month convention?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01051.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the property.** Interior partitions, lighting, and flooring added to an existing nonresidential building are qualified improvement property, 15-year property.\n2. **Pick the method.** QIP uses straight-line, not the 150% declining balance of other 15-year property.\n3. **Pick the convention.** QIP is not 27.5- or 39-year real property, and it went into service in June as the year's only property, so the half-year convention applies.\n4. **Compute a full year.** $240,000 ÷ 15 = $16,000.\n5. **Apply the convention.** $16,000 × 1/2 = $8,000.\n\nThe answer is $8,000. On the exam, check the class first: QIP is the 15-year property that breaks the 150% rule.",
+      "followups": [
+        "What would the 2027 deduction for the improvements be?",
+        "How would 100% bonus depreciation change the answer?",
+        "What if the improvements went in during November?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01051.mcq-explain-choices": 1,
+    "MCQ-REG-01051.mcq-concept": 1,
+    "MCQ-REG-01051.mcq-steps": 1
+  }
+}

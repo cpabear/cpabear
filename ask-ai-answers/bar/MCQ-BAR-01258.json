@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01258",
+  "hash": "eaa8ed712581",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01258.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $750,000. Adjusted EBITDA starts from EBITDA and then adds back the expenses that management's definition excludes.\n\n**$530,000.** This computes EBITDA of $640,000 correctly but then subtracts the $110,000 of excluded items: $640,000 - $110,000 = $530,000. The restructuring charges, stock-based compensation, and acquisition costs were expenses that already reduced net income. Excluding an expense from a measure means adding it back, not deducting it a second time.\n\n**$600,000.** This adds the $110,000 of excluded items to EBIT of $490,000 ($320,000 + $60,000 + $110,000) and skips the $150,000 of depreciation and amortization. Adjusted EBITDA is EBITDA plus the adjustments, so depreciation and amortization must come back first.\n\n**$640,000.** This is EBITDA: $320,000 + $60,000 + $110,000 + $150,000. It is a step short, because Grizzly's adjusted measure also excludes the three items its definition names.\n\n**$750,000.** This is the answer: $640,000 + $50,000 + $35,000 + $25,000 = $750,000.\n\nThe $200,000 of capital expenditures enters neither measure. Capital spending is an investing cash outflow, not an expense. Note also that the result depends entirely on Grizzly's own definition. Another company might not exclude stock-based compensation, and an analyst may well put it back, since that cost recurs every year.",
+      "followups": [
+        "Why is excluding stock-based compensation controversial?",
+        "Could Grizzly call this measure EBITDA instead?",
+        "Which definition would a loan covenant use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01258.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between EBITDA and adjusted EBITDA. EBITDA has a fixed recipe: net income plus interest, income taxes, depreciation, and amortization. Adjusted EBITDA goes a step further and also removes items management considers unrepresentative of ongoing operations, such as restructuring charges, stock-based compensation, or acquisition costs.\n\nThe rule is to build it in two stages. First compute EBITDA. Then add back each item the company's definition excludes. Those items were expenses, so excluding them raises the measure.\n\nFor Grizzly:\n\n| Step | Amount |\n|---|--:|\n| Net income | $320,000 |\n| Add: interest, income taxes, depreciation and amortization | 320,000 |\n| EBITDA | 640,000 |\n| Add: restructuring, stock-based compensation, acquisition costs | 110,000 |\n| Adjusted EBITDA | $750,000 |\n\nThe catch is that management chooses what to exclude. An analyst should read the reconciliation and ask whether each item is truly unusual or an ongoing cost relabeled as a one-time event. Stock-based compensation recurs every year and is a real cost of paying employees. And for a loan covenant, the agreement's definition governs, not the company's. The chapter covers this in [Adjusted EBITDA](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#adjusted-ebitda).",
+      "followups": [
+        "How does adjusted EBITDA change a leverage ratio?",
+        "What makes an excluded item truly unrepresentative?",
+        "Why do lenders write covenants on EBITDA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01258.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute EBITDA.** $320,000 + $60,000 + $110,000 + $150,000 = $640,000.\n2. **List the items the definition excludes.** Restructuring charges of $50,000, stock-based compensation of $35,000, and acquisition costs of $25,000, a total of $110,000.\n3. **Add them back.** Each was an expense, so excluding it raises the measure: $640,000 + $110,000 = $750,000.\n4. **Drop what does not belong.** Capital expenditures of $200,000 are not an expense and enter neither EBITDA nor adjusted EBITDA.\n\nAdjusted EBITDA is $750,000. On the exam, compute plain EBITDA first, then apply only the adjustments the stated definition names.",
+      "followups": [
+        "How would debt-to-EBITDA differ on each measure?",
+        "Should stock-based compensation be added back at all?",
+        "What if Grizzly's definition also excluded a recurring cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01258.mcq-explain-choices": 1,
+    "MCQ-BAR-01258.mcq-concept": 1,
+    "MCQ-BAR-01258.mcq-steps": 1
+  }
+}

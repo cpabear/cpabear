@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01081",
+  "hash": "33aaf7efa4a3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01081.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is The access procedure lets each requester approve his or her own request. The test is whether the control would meet the criterion if it were performed perfectly every time. If not, the problem is design; if it would, but was not performed as designed, the problem is operation.\n\n**The access procedure lets each requester approve his or her own request.** Followed exactly as written, this procedure still lets anyone grant themselves whatever access they ask for. Approval by the requester is no real approval, so the procedure cannot meet the criterion however faithfully it is performed. That is a design deficiency, like a password policy that allows 4-character passwords.\n\n**The semiannual firewall rule review was skipped in July.** A semiannual review of firewall rules is a suitably designed control. It was not performed once, while its owner was on leave, which is an operating deviation, like a quarterly access review skipped during staff turnover.\n\n**Two monthly vulnerability scans were skipped during a tool move.** Monthly scanning is suitably designed. Skipping two months is a failure to operate as designed, which is how the chapter classifies the same facts in its Polar example.\n\n**Encryption was off on 3 of 40 sampled laptops.** The encryption control is suitably designed; a failed update stopped it from operating on three laptops. That is an operating deviation.\n\n| Finding | Would it work if performed perfectly? | Classification |\n|---|---|---|\n| Self-approval of access | No | Design deficiency |\n| Skipped firewall review | Yes | Operating deviation |\n| Skipped scans | Yes | Operating deviation |\n| Encryption off on 3 laptops | Yes | Operating deviation |",
+      "followups": [
+        "Which CC6 criterion would the self-approval finding fall under?",
+        "Is a control that is missing entirely a design deficiency?",
+        "What should Polar's access procedure require instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01081.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a design deficiency and an operating deviation in a SOC 2 examination.\n\nThe idea: a control can fail in two ways. It can be built wrong, so it would not work even if everyone did exactly what it says, or it can be built right and not be carried out as designed during the period.\n\nThe rule:\n\n- A **design deficiency** is a needed control that is missing, or one that would not meet the criterion even if performed perfectly. Examples are a password policy that allows 4-character passwords, or no test environment, so changes reach production untested.\n- An **operating deviation** is a suitably designed control that was not performed as designed during the period. Examples are a quarterly access review skipped during staff turnover, or a monitoring tool left offline for three weeks.\n\nApplied to Polar: an access procedure in which the requester approves his or her own request fails even when performed perfectly, because nothing independent stands between a request and the access it grants. That is a design deficiency. The skipped firewall review, the two skipped scans, and the encryption that failed on three laptops are all sound controls that did not operate for a time, so they are operating deviations.\n\nSee [Design Deficiencies and Operating Deviations](/isc/security/security-testing#design-deficiencies-and-operating-deviations).",
+      "followups": [
+        "How is a review that covers only some accounts classified?",
+        "How does the auditor follow up an operating deviation?",
+        "Why does a missing control count as a design deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01081.mcq-explain-choices": 1,
+    "MCQ-ISC-01081.mcq-concept": 1
+  }
+}

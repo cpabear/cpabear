@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00502",
+  "hash": "1487f3cb9ff1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00502.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,000. Polar's beginning capital is the equipment at fair value less the note the partnership assumes, $90,000 - $30,000 = $60,000, and interest on capital is computed on that amount before the equal split.\n\n**$19,750.** This bases Polar's capital on the equipment's $45,000 carrying amount on Polar's books: $45,000 - $30,000 = $15,000 of capital, $1,500 of interest, and half of the $50,000 - $12,000 - $1,500 = $36,500 remainder, $18,250, for $19,750. Contributed assets are recorded at fair value, so Polar's capital is $60,000.\n\n**$22,000.** This is the answer. Interest is 10% × $120,000 = $12,000 to Bear and 10% × $60,000 = $6,000 to Polar. The remainder, $50,000 - $18,000 = $32,000, is split equally, $16,000 each. Polar's share is $6,000 + $16,000 = $22,000.\n\n**$23,500.** This credits Polar's capital with the equipment's full $90,000 fair value and ignores the note: $9,000 of interest, plus half of the $50,000 - $12,000 - $9,000 = $29,000 remainder, $14,500, for $23,500. The note the partnership assumes reduces Polar's net contribution to $60,000.\n\n**$25,000.** This splits net income equally, $50,000 ÷ 2, and ignores the interest on capital. The agreement allocates interest on beginning capital before the equal split.\n\nBear's share is $12,000 + $16,000 = $28,000, and $28,000 + $22,000 = $50,000.",
+      "followups": [
+        "What entry records Polar's contribution at formation?",
+        "What if Polar also had a $10,000 salary allowance?",
+        "Why is the equipment's carrying amount ignored?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00502.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This review question combines two rules from different sections: how contributions are measured at formation, and how net income is divided.\n\n**Formation.** Each partner's contribution is recorded at fair value on the date of contribution. When the partnership assumes a liability attached to a contributed asset, the partner's capital is credited for the net amount. Polar's equipment goes on the books at $90,000, the $30,000 note becomes Kodiak's liability, and Polar's capital is $60,000. The $45,000 carrying amount on Polar's own books is not used.\n\n```journal\nJan 1, Year 2\nDr. Equipment[a] 90,000\nCr. Notes Payable[l] 30,000\nCr. Polar, Capital[e] 60,000\n```\n\n**Dividing net income.** Interest on capital is a step in dividing net income, not an expense, and it comes before the residual split. Because it is computed on capital, a mistake in measuring capital at formation carries straight into each partner's share.\n\n| Step | Bear | Polar | Total |\n|---|---:|---:|---:|\n| Interest (10% of beginning capital) | $12,000 | $6,000 | $18,000 |\n| Remainder, equally | 16,000 | 16,000 | 32,000 |\n| Share of net income | $28,000 | $22,000 | $50,000 |\n\nPolar's share is $22,000. See [Formation](/far/equity/partnerships#formation).",
+      "followups": [
+        "What is Kodiak's total capital after formation?",
+        "What if net income were only $10,000?",
+        "How would a salary allowance fit into this division?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00502.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Bear's beginning capital.** Cash of $120,000.\n2. **Compute Polar's beginning capital.** Equipment at fair value, $90,000, less the $30,000 note Kodiak assumes: $60,000. The equipment's $45,000 carrying amount on Polar's books plays no part.\n3. **Compute interest on beginning capital.** Bear 10% × $120,000 = $12,000. Polar 10% × $60,000 = $6,000. Total $18,000.\n4. **Compute the remainder.** $50,000 - $18,000 = $32,000.\n5. **Split the remainder equally.** $16,000 each.\n6. **Total Polar's share.** $6,000 + $16,000 = $22,000.\n\nCheck: Bear $12,000 + $16,000 = $28,000, and $28,000 + $22,000 = $50,000.\n\nOn the exam, when interest on capital is part of the division, settle each partner's capital first. A wrong capital balance makes every later step wrong.",
+      "followups": [
+        "What if the remainder were divided 60:40?",
+        "What is Polar's capital at December 31, Year 2?",
+        "What if the note payable were $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00502.mcq-explain-choices": 2,
+    "MCQ-FAR-00502.mcq-concept": 2,
+    "MCQ-FAR-00502.mcq-steps": 2
+  }
+}

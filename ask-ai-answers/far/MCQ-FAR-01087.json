@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01087",
+  "hash": "7c616b8805ee",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01087.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4.00. Basic earnings per share divides net income by the weighted average of the common shares outstanding during the year, with each change in shares weighted by the part of the year it was in effect.\n\n**$4.00.** This is the answer. The weighted average is 300,000 + 40,000 × 9/12 - 20,000 × 3/12 = 300,000 + 30,000 - 5,000 = 325,000 shares, and $1,300,000 ÷ 325,000 = $4.00.\n\n**$4.06.** This divides by the 320,000 shares outstanding at year-end (300,000 + 40,000 - 20,000). The new shares were outstanding for only 9 months, and the treasury shares were outstanding for 9 months before Polar bought them, so the year-end count misstates the year's average.\n\n**$4.13.** This weights the treasury shares by the 9 months before the purchase, subtracting 20,000 × 9/12 = 15,000 and getting 315,000 shares. Treasury shares come out of the count only for the time they are held, October 1 to December 31, which is 3 months.\n\n**$4.33.** This divides by the 300,000 shares at the beginning of the year, ignoring both the April issue and the October purchase.\n\nThe $0.50 dividend does not enter the computation. Dividends on common stock are not subtracted from net income in computing EPS; only preferred dividends are. Polar has no potentially dilutive securities, so diluted EPS is also $4.00.",
+      "followups": [
+        "Why are treasury shares left out of the denominator?",
+        "Why does Bear report EPS on its income statement?",
+        "When would diluted EPS differ from basic EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01087.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the earnings per share figure at the bottom of a public company's income statement. EPS tells a stockholder how much of the year's net income belongs to each share. Because the number of shares can change during the year, the denominator is an average, so each share counts only for the part of the year it was outstanding.\n\nThe rule: basic EPS = net income available to common stockholders ÷ weighted-average common shares outstanding. New shares are weighted from the date they are issued, and treasury shares are removed from the date they are bought. Only preferred dividends reduce the numerator. A company with no potentially dilutive securities reports the same basic and diluted EPS.\n\nApplied to Polar:\n\n- Beginning shares: 300,000 for the full year.\n- Issued April 1: 40,000 × 9/12 = 30,000 added.\n- Bought October 1: 20,000 × 3/12 = 5,000 subtracted.\n- Weighted average: 325,000 shares.\n\nEPS is $1,300,000 ÷ 325,000 = $4.00. The common dividend does not change it.\n\nBear's income statement works the same computation: 200,000 + 10,000 × 6/12 - 5,000 × 3/12 = 203,750 shares, and $591,000 ÷ 203,750 = $2.90. See [Income Statements](/far/financial-statement-presentation/sample-financial-statements#income-statements).",
+      "followups": [
+        "How would preferred dividends change the numerator?",
+        "Where on the income statement does EPS appear?",
+        "Why do Bear's basic and diluted EPS match?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01087.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the shares at January 1.** 300,000 shares, outstanding all year: 300,000.\n2. **Weight the issue.** 40,000 shares outstanding from April 1, for 9 months: 40,000 × 9/12 = 30,000.\n3. **Weight the treasury purchase.** 20,000 shares held from October 1, for 3 months: 20,000 × 3/12 = 5,000, subtracted.\n4. **Find the weighted average.** 300,000 + 30,000 - 5,000 = 325,000 shares.\n5. **Check the numerator.** Polar has no preferred stock, so the numerator is net income, $1,300,000. The common dividend is not subtracted.\n6. **Divide.** $1,300,000 ÷ 325,000 = $4.00.\n\nBasic EPS is $4.00. On the exam, sketch a timeline of the share changes and weight each by the months left in the year after it happened.",
+      "followups": [
+        "What if the new shares were issued on July 1?",
+        "How would preferred dividends of $100,000 change EPS?",
+        "What if Polar reissued the treasury shares in December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01087.mcq-explain-choices": 1,
+    "MCQ-FAR-01087.mcq-concept": 1,
+    "MCQ-FAR-01087.mcq-steps": 1
+  }
+}

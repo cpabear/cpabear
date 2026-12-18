@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01301",
+  "hash": "a226bbaf096b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01301.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a legend on each page stating that no assurance is provided. A preparation engagement under AR-C 70 is the most basic accounting service: the accountant prepares the financial statements, issues no report, and marks each page with a legend such as \"No assurance is provided.\"\n\n**A compilation report that discloses the lack of independence.** This describes a compilation, one step up. A compilation does end in a report, and when the accountant is not independent, the report must say so. But Kodiak asked for no report, and the firm agreed to a preparation engagement, which issues none.\n\n**A legend on each page stating that no assurance is provided.** This is the answer. The legend takes the place of a report and tells readers that the accountant gives no assurance on the statements.\n\n**A legend that discloses the lack of independence.** This carries the compilation rule over to a preparation. A preparation engagement does not require independence, and no disclosure of a lack of independence is needed. The firm partner's interest in Kodiak is allowed and need not appear anywhere.\n\n**Inquiry and analytical procedures for limited assurance.** These are the main procedures of a review, which gives limited assurance and requires independence. A preparation engagement gives no assurance, and the firm could not perform a review for Kodiak anyway, since it is not independent.\n\n| Engagement | Report? | Independence required? | If not independent |\n|---|---|---|---|\n| Review | Yes | Yes | Cannot perform |\n| Compilation | Yes | No | Disclose in the report |\n| Preparation | No; legend on each page | No | No disclosure needed |\n\nThat the statements are for the partners' own use does not change the requirements.",
+      "followups": [
+        "Could the firm compile Kodiak's statements instead?",
+        "What does a compilation accountant read the statements for?",
+        "When does the preparation standard not apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01301.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the most basic service under the SSARSs, the preparation engagement, and how it differs from a compilation.\n\nThe idea: an accountant can help a client with its financial statements at different levels. At the bottom, the accountant simply prepares them. No one relies on the accountant's assurance, because none is given, so there is no report to sign and nothing for independence to protect.\n\nThe rule: in a preparation engagement under AR-C 70, the accountant prepares the financial statements, issues no report, and places a legend such as \"No assurance is provided\" on each page. Independence is not required, and no disclosure is needed when the accountant lacks it. By contrast, a compilation (AR-C 80) ends in a report stating that the accountant did not audit or review the statements and provides no assurance; independence is not required there either, but a lack of it must be disclosed. A review (AR-C 90) gives limited assurance and requires independence.\n\nApplied here: Kodiak wants its Year 2 statements prepared with no accountant's report, and the firm is not independent because one of its partners holds an interest in Kodiak. A preparation engagement fits: the firm puts the no-assurance legend on each page, and nothing about independence needs to be said. A compilation report, an independence disclosure, or review procedures would all belong to other engagements.\n\nSee [Other Engagements: Attestation and Accounting and Review Services](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#other-engagements-attestation-and-accounting-and-review-services).",
+      "followups": [
+        "Why must a compilation report disclose a lack of independence?",
+        "Does SSARS 27 change when the preparation standard applies?",
+        "What level of assurance does a review provide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01301.mcq-explain-choices": 1,
+    "MCQ-AUD-01301.mcq-concept": 1
+  }
+}

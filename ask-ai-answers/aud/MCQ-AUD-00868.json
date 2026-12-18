@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00868",
+  "hash": "4f16602dbdea",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00868.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that missing the fraud does not by itself show that GAAS was breached. An audit provides reasonable assurance, not absolute assurance, and an audit performed properly can still miss a material misstatement.\n\n**The auditor breached GAAS, because the opinion guaranteed accuracy.** The opinion says the statements are presented fairly, in all material respects, based on reasonable assurance, a high but not absolute level. It addresses fair presentation, not perfect accuracy, and it is not a guarantee.\n\n**Missing the fraud does not by itself show that GAAS was breached.** This is the answer. Every audit has inherent limitations, and one of them is that fraud may be concealed through collusion, forgery, or management override. A controller and a supplier working together with forged receiving documents is exactly that kind of concealment. The question is whether the audit was planned and performed in accordance with GAAS, and the facts say it was.\n\n**The auditor should have examined every inventory purchase.** Audits test on a sample basis and focus effort where the risk is highest, because an audit must be timely and cost-effective. Examining every purchase is not required for reasonable assurance, and it would not reliably reveal forged documents.\n\n**An audit addresses errors, so detecting fraud is outside its scope.** The auditor's objective is reasonable assurance that the statements are free of material misstatement, whether due to fraud or error. Fraud is within the scope of the audit; it is harder to detect because it is concealed.\n\nAn audit is judged by how it was planned and performed, not by whether a well-concealed fraud surfaced later.",
+      "followups": [
+        "What would show that the audit actually failed GAAS?",
+        "Why is fraud harder to detect than error?",
+        "How does management override defeat audit procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00868.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what reasonable assurance means and why a properly performed audit can miss a material fraud.\n\nThe purpose of an audit is to increase the confidence that users can place in the financial statements, by expressing an opinion on whether they are fairly presented. The auditor provides reasonable assurance, a high but not absolute level, because every audit has inherent limitations:\n\n- **Financial reporting involves judgment.** Estimates such as useful lives and fair values cannot be measured precisely.\n- **Audit procedures have limits.** The auditor tests on a sample basis, evidence is persuasive rather than conclusive, and fraud may be concealed through collusion, forgery, or management override.\n- **An audit must be timely and cost-effective.** The auditor focuses effort on the areas of highest risk rather than examining everything.\n\nBecause of these limitations, an audit performed properly can still miss a material misstatement. What the standards demand is that the auditor plan and perform the audit to obtain reasonable assurance that the statements as a whole are free of material misstatement, whether due to fraud or error.\n\nBear's inventory scheme combined collusion between the controller and a supplier with forged receiving documents, two of the concealment methods the limitations name. The audit was planned and performed in accordance with GAAS. So the later discovery does not by itself show that GAAS was breached; the test is the quality of the audit, not the outcome. See [Purpose and Limits of an Audit](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#purpose-and-limits-of-an-audit).",
+      "followups": [
+        "How high is reasonable assurance compared with absolute?",
+        "Does the opinion promise Bear will stay in business?",
+        "Why can't an audit just test every transaction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00868.mcq-explain-choices": 1,
+    "MCQ-AUD-00868.mcq-concept": 1,
+    "MCQ-AUD-00868.mcq-remember": 1
+  }
+}

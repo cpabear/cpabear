@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01391",
+  "hash": "9825e4a35aa3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01391.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,190,000. A board designation never creates a restriction, so the repair reserve goes back to net assets without donor restrictions, and on the face Bruin then shows both designations apart from the undesignated amount.\n\n**$1,090,000.** This starts from the uncorrected $1,250,000 and subtracts both designations: $1,250,000 - $100,000 - $60,000. But the bookkeeper's entry had already taken the $100,000 out of net assets without donor restrictions. Subtracting it again counts it out twice.\n\n**$1,190,000.** This is the answer. Reversing the entry gives $1,250,000 + $100,000 = $1,350,000 without donor restrictions. Of that, $100,000 is designated for building repairs and $60,000 for the quasi-endowment, leaving $1,350,000 - $160,000 = $1,190,000 undesignated.\n\n**$1,290,000.** This puts the reserve back, then subtracts only the quasi-endowment: $1,350,000 - $60,000. The repair reserve is a board designation too, so it is shown with the quasi-endowment as board-designated.\n\n**$1,350,000.** This is total net assets without donor restrictions after the correction. Because Bruin shows its designations on the face, the total is split into undesignated and board-designated lines.\n\nThe face of the statement would show:\n\n| Net assets | Amount |\n|---|---:|\n| Without donor restrictions: undesignated | $1,190,000 |\n| Without donor restrictions: board-designated | 160,000 |\n| Total without donor restrictions | 1,350,000 |\n| With donor restrictions | 300,000 |\n| Total net assets | $1,650,000 |\n\nTotal net assets are $1,650,000 before and after the correction, because it only moves amounts between the classes.",
+      "followups": [
+        "What entry corrects the bookkeeper's designation?",
+        "Could Bruin show the designations only in the notes?",
+        "How do designations affect the liquidity note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01391.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a board designation is classified and shown.\n\nThe idea: a board can set money aside for a purpose, but it can also change its mind by another vote. That makes a designation an internal plan, not a limit imposed from outside, so it never belongs with what donors have restricted.\n\nThe rule: only a donor, or a law, can impose a restriction. Board-designated amounts stay in net assets without donor restrictions (ASC 958-210-45). The NFP may show them on the face, as a separate line within net assets without donor restrictions, or disclose them in the notes.\n\nApplied to Bruin: the bookkeeper moved the $100,000 repair reserve into net assets with donor restrictions. The correction reverses that:\n\n```journal\nDr. Net assets with donor restrictions[e] 100,000\n    Cr. Net assets without donor restrictions[e] 100,000\n```\n\nNet assets without donor restrictions become $1,350,000, and net assets with donor restrictions $300,000. Because Bruin shows designations on the face, it splits the $1,350,000 into $160,000 board-designated ($100,000 for repairs and $60,000 for the quasi-endowment) and $1,190,000 undesignated, as Grizzly splits its total into an undesignated line and a line for its land reserve.\n\nSee [8. Board Designation](/far/specialized-reporting/nfp-statement-of-financial-position#8-board-designation).",
+      "followups": [
+        "Does the correction change Bruin's total net assets?",
+        "Can a quasi-endowment ever be donor-restricted?",
+        "Why is a designation subtracted in the liquidity note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01391.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Reverse the bookkeeper's entry.** $1,250,000 + $100,000 = $1,350,000 without donor restrictions.\n2. **List the board designations.** The repair reserve of $100,000 and the quasi-endowment of $60,000, $160,000 in all.\n3. **Subtract the designations.** $1,350,000 - $160,000 = $1,190,000 undesignated.\n4. **Check the other class.** $400,000 - $100,000 = $300,000 with donor restrictions, and total net assets stay at $1,250,000 + $400,000 = $1,650,000.\n\nUndesignated net assets without donor restrictions are $1,190,000. On the exam, correct the classes first, then split the corrected total into its designated and undesignated amounts.",
+      "followups": [
+        "What if the board later releases the repair reserve?",
+        "Where would the $1,350,000 appear on the statement?",
+        "Can a designation be shown only in the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01391.mcq-explain-choices": 1,
+    "MCQ-FAR-01391.mcq-concept": 1,
+    "MCQ-FAR-01391.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01133",
+  "hash": "c5e19e3a5542",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01133.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000,000; $50,000. A governmental fund records no bond liability and reports each piece of the issue gross: the face amount as an other financing source, the discount as an other financing use, and the issuance costs as an expenditure.\n\n**$5,830,000; $0.** This records the net cash received as the other financing source. The $5,830,000 hides two separate items, the $120,000 discount and the $50,000 of issuance costs, and the fund reports neither by netting.\n\n**$5,880,000; $50,000.** This gets the expenditures right but nets the discount against the face amount: $6,000,000 - $120,000 = $5,880,000, the price of the bonds at 98. In a governmental fund, the discount is reported separately, as an other financing use, so the other financing sources stay at face.\n\n**$6,000,000; $0.** This gets the other financing sources right but leaves out the issuance costs. The underwriter withholding them changes who handles the cash, not how the costs are reported. They are still an expenditure of the fund.\n\n**$6,000,000; $50,000.** This is the answer. The discount is $6,000,000 × 2% = $120,000, an other financing use, and the $50,000 of issuance costs is an expenditure. The three pieces account for the cash received: $6,000,000 - $120,000 - $50,000 = $5,830,000.",
+      "followups": [
+        "How would the government-wide statements record this issue?",
+        "What if the bonds had sold at 102 instead?",
+        "Where does the discount appear in the fund's operating statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01133.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a governmental fund reports a bond issue that sells at a discount with issuance costs withheld.\n\nA governmental fund uses the current financial resources focus, so it records no long-term liability. Instead, it reports the inflow from the bonds as a flow in its operating statement, and it keeps each piece on its own line: the face amount is an **other financing source**, a discount is an **other financing use** (a premium would be another source), and issuance costs are an **expenditure**. Nothing is netted, even when the underwriter keeps part of the cash.\n\nBear City's capital projects fund records:\n\n```journal\nMar 1, Year 2\nDr. Cash[a] 5,830,000\nDr. Other Financing Uses (Discount on Bonds)[ofu] 120,000\nDr. Expenditures (Bond Issuance Costs)[xp] 50,000\nCr. Other Financing Sources (Bond Proceeds)[ofs] 6,000,000\n```\n\nThe government-wide statements treat the same issue differently:\n\n| Piece | Capital projects fund | Government-wide |\n|---|---|---|\n| Face amount, $6,000,000 | Other financing source | Bonds payable |\n| Discount, $120,000 | Other financing use | Discount on bonds payable, amortized into interest expense |\n| Issuance costs, $50,000 | Expenditure | Expense when incurred |\n\nSo the fund reports $6,000,000 of other financing sources and $50,000 of expenditures. See [Bonds: Governmental Fund Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#bonds-governmental-fund-entries).",
+      "followups": [
+        "Why does a governmental fund report no bond liability?",
+        "How does the fund report later principal payments?",
+        "What is the fund's net change in fund balance from the issue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01133.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Translate the price.** At 98, the bonds sold for $6,000,000 × 98% = $5,880,000, so the discount is $6,000,000 - $5,880,000 = $120,000.\n2. **Report the face amount.** A governmental fund records no bond liability, so the face amount is an other financing source: $6,000,000.\n3. **Report the discount separately.** It is an other financing use, not a reduction of the source: $120,000.\n4. **Report the issuance costs.** They are an expenditure, $50,000, even though the underwriter withheld them from the proceeds.\n5. **Prove the cash.** $6,000,000 - $120,000 - $50,000 = $5,830,000, the amount the fund received.\n\nThe answer is $6,000,000; $50,000.\n\nOn the exam, rebuild the cash from the gross pieces. If face, less the discount, less the costs, equals the cash received, nothing has been netted.",
+      "followups": [
+        "How would the debt service fund report interest on these bonds?",
+        "Is the discount amortized anywhere in the fund statements?",
+        "How would issuance costs paid from other cash be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01133.mcq-explain-choices": 1,
+    "MCQ-BAR-01133.mcq-concept": 1,
+    "MCQ-BAR-01133.mcq-steps": 1
+  }
+}

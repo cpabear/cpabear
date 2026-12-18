@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00421",
+  "hash": "7a8c6611abc8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00421.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Premium; $45,000. The two rates do different jobs: the stated rate fixes the cash interest, and the market rate sets the price.\n\n**Discount; $40,000.** This swaps the roles of the two rates, as if the coupon were 8% and investors demanded 9%. A bond paying 8% when the market wants 9% would sell at a discount, and its cash interest would be $500,000 × 8% = $40,000. Polar's bonds are the reverse.\n\n**Discount; $45,000.** The cash interest is right, $500,000 × 9% = $45,000, but the direction is backward. A bond that pays more than investors can earn elsewhere is worth more than its face value, so it sells at a premium.\n\n**Premium; $40,000.** The direction is right, but this takes the cash interest from the market rate. The market rate drives interest expense, applied to the carrying amount under the effective interest method. The cash Polar pays each December 31 is always the face amount times the stated rate.\n\n**Premium; $45,000.** This is the answer. Investors who can earn only 8% on similar bonds will pay more than $500,000 for bonds that pay 9%, so the bonds sell at a premium. Whatever the price, Polar pays $500,000 × 9% = $45,000 each December 31.",
+      "followups": [
+        "How would I compute the premium on these bonds?",
+        "Does interest expense rise or fall each year here?",
+        "What happens to the premium by maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00421.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the link between a bond's stated rate, the market rate, and its price. A bond's cash payments are fixed when it is issued, but the return investors require depends on the market. The price adjusts so that the bond yields exactly what the market demands.\n\n- The **stated (coupon) rate** times the face value fixes the cash interest. It never changes.\n- The **effective (market or yield) rate** is the return investors demand. It sets the price, because the price is the present value of the bond's cash flows discounted at that rate.\n\n| Coupon vs. market | Issued at | Carrying value |\n|---|---|---|\n| Coupon = market | Par | Face value |\n| Coupon > market | Premium | Above face value |\n| Coupon < market | Discount | Below face value |\n\nPolar's 9% coupon is above the 8% market rate. Investors who can earn only 8% elsewhere will bid the price above $500,000 until the bonds' yield falls to 8%, so the bonds sell at a premium. The cash interest still comes from the stated rate: $500,000 × 9% = $45,000 each December 31. Interest expense will be less than that cash, because the premium is amortized as a reduction of interest expense over the 10 years.\n\nThat is why the answer is Premium; $45,000. See [Bonds Payable](/far/liabilities/long-term-liabilities-and-bonds#bonds-payable).",
+      "followups": [
+        "Why does interest expense differ from the cash interest paid?",
+        "How is the issue price of these bonds computed?",
+        "When would a bond be issued at par?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00421.mcq-explain-choices": 1,
+    "MCQ-FAR-00421.mcq-concept": 1,
+    "MCQ-FAR-00421.mcq-remember": 1
+  }
+}

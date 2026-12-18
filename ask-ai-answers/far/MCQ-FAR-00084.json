@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00084",
+  "hash": "d6c722ed23b0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00084.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Disclose each component's tax effect in the notes.\" GAAP requires the tax effect of each OCI component to be shown on the face of the statement or disclosed in the notes. Grizzly shows only an aggregate line on the face, so the notes must give the breakdown.\n\n**Disclose each component's tax effect in the notes.** This is the answer. The before-tax format with one aggregate tax line is permitted, but that line does not show how much tax relates to each component, so the notes must.\n\n**Present each component net of tax on the face as well.** Grizzly need not do both. Components may be presented before tax or net of tax; either format is allowed, as long as each component's tax effect appears on the face or in the notes.\n\n**Report the tax effect of OCI in income tax expense.** This moves the tax out of OCI. The tax effect follows the item it relates to, so taxes on OCI items are part of OCI, not of income tax expense in net income.\n\n**Nothing more, because the single tax line is enough.** The aggregate line satisfies the presentation format but not the disclosure requirement. GAAP requires each component's tax effect on the face of the statement or in the notes.",
+      "followups": [
+        "What does the net-of-tax format look like?",
+        "Why does the tax on OCI stay out of income tax expense?",
+        "Must reclassifications be disclosed too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00084.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two ways to show taxes on OCI, and the disclosure that goes with both. GAAP lets a company present each OCI component in one of two ways:\n\n| Format | On the face of the statement |\n|---|---|\n| Net of tax | Each component after its own tax effect |\n| Before tax | Each component before tax, then one line for the aggregate tax effect |\n\nWhichever format it uses, the tax effect of **each component** must be shown on the face or disclosed in the notes. In the net-of-tax format, a company often meets this on the face by putting the tax in each line's description, such as \"Unrealized gain on AFS debt securities (net of $6,000 tax).\" The before-tax format shows only the total tax, so unless the company adds the detail to the face, the per-component tax effects go in the notes.\n\nGrizzly uses the before-tax format and shows no other tax amounts on the face. Its aggregate line tells readers the total tax on OCI, but not how much belongs to each component. That is why Grizzly must disclose each component's tax effect in the notes. See [Presenting Comprehensive Income](/far/financial-statement-presentation/comprehensive-income#presenting-comprehensive-income).",
+      "followups": [
+        "How is the aggregate tax line computed?",
+        "Is a tax benefit on an OCI loss shown the same way?",
+        "Where does OCI go if not in net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00084.mcq-explain-choices": 1,
+    "MCQ-FAR-00084.mcq-concept": 1,
+    "MCQ-FAR-00084.mcq-remember": 1
+  }
+}

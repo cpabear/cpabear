@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00440",
+  "hash": "2225920c687d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00440.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $950. A head of household uses the $200,000 threshold, Dana's MAGI exceeds it by $260,000 - $200,000 = $60,000, and the tax is 3.8% of the lesser of that excess or her $25,000 of net investment income: 3.8% × $25,000 = $950.\n\n**$0.** This compares the $25,000 of net investment income, rather than MAGI, with the threshold. The threshold test uses MAGI, and Dana's $260,000 is over $200,000, so the tax applies.\n\n**$380.** This uses the $250,000 threshold for joint filers and qualifying surviving spouses: $260,000 - $250,000 = $10,000, and 3.8% × $10,000 = $380. A head of household uses the $200,000 threshold, like a single filer.\n\n**$950.** This is the answer. The excess is $60,000, the net investment income is $25,000, and the lesser is $25,000: 3.8% × $25,000 = $950.\n\n**$2,280.** This applies 3.8% to the whole excess: 3.8% × $60,000 = $2,280. The base is the lesser of the excess or net investment income, so the tax never reaches more than Dana's $25,000 of investment income.",
+      "followups": [
+        "What if Dana filed as married filing separately?",
+        "What if Dana's MAGI were $210,000?",
+        "What counts as MAGI for this tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00440.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the net investment income tax and how its threshold depends on filing status.\n\nThe tax is 3.8% of the lesser of two amounts:\n\n1. Net investment income, or\n2. MAGI above a threshold set by filing status. For this tax, MAGI is AGI plus any excluded foreign earned income.\n\nTaking the lesser means the tax never reaches more than the taxpayer's investment income, and never more than the income above the threshold.\n\n| Filing status | Threshold |\n|---|---:|\n| Married filing jointly, qualifying surviving spouse | $250,000 |\n| Single, head of household | 200,000 |\n| Married filing separately | 125,000 |\n\nHead of household gets no threshold of its own here. It sits between single and joint for the standard deduction and the brackets, but for this tax it shares the single filer's $200,000.\n\n| Step | Dana |\n|---|---:|\n| MAGI over the threshold: $260,000 - $200,000 | $60,000 |\n| Net investment income | $25,000 |\n| Lesser of the two | $25,000 |\n| Tax at 3.8% | $950 |\n\nSo Dana's net investment income tax is $950. See [How Filing Status Affects the Rest of the Return](/reg/taxation-of-individuals/filing-status#how-filing-status-affects-the-rest-of-the-return).",
+      "followups": [
+        "Does a qualifying surviving spouse use the $250,000 threshold?",
+        "What if Dana's net investment income were $70,000?",
+        "What other amounts change with head of household status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00440.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the threshold for Dana's status.** Head of household uses $200,000, the same as single. Only joint filers and qualifying surviving spouses use $250,000, and married filing separately uses $125,000.\n2. **Test whether the tax applies.** Compare MAGI, not net investment income, with the threshold: $260,000 is more than $200,000, so it applies.\n3. **Compute MAGI over the threshold.** $260,000 - $200,000 = $60,000.\n4. **Identify net investment income.** $25,000, which is already part of the $260,000 of MAGI.\n5. **Take the lesser.** The lesser of $60,000 and $25,000 is $25,000.\n6. **Apply the rate.** 3.8% × $25,000 = $950.\n\nThe answer is $950.\n\nOn the exam, write down both amounts before taking the lesser. The wrong choices here come from using the joint threshold and from applying 3.8% to the whole $60,000 excess.",
+      "followups": [
+        "What if Dana's MAGI were $190,000?",
+        "What if her net investment income were $80,000?",
+        "Would the tax change if Dana filed as single?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00440.mcq-explain-choices": 1,
+    "MCQ-REG-00440.mcq-concept": 1,
+    "MCQ-REG-00440.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00020",
+  "hash": "0cb1706f3f3e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00020.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Independence is impaired if fees for professional services provided more than one year before the date of the current-year report remain unpaid when that report is issued. One year before March 10, Year 3, is March 10, Year 2, so the tax planning and the Year 1 audit must be paid: $15,000 + $45,000 = $60,000.\n\n**$15,000.** This measures one year back from the balance sheet date, December 31, Year 2, which catches only the tax planning from September, Year 1. The test runs from the date of the current-year report, March 10, Year 3, so the Year 1 audit work done in January and February, Year 2, is also more than a year old.\n\n**$60,000.** This is the answer. The tax planning in September, Year 1 ($15,000) and the Year 1 audit in January and February, Year 2 ($45,000) both come before March 10, Year 2.\n\n**$68,000.** This treats every fee except the current audit work as overdue, adding the $8,000 Year 1 tax return: $60,000 + $8,000 = $68,000. The return was prepared in April, Year 2, less than one year before the report date, so its fee may stay unpaid.\n\n**$88,000.** This is every unpaid fee: $15,000 + $45,000 + $8,000 + $20,000 = $88,000. Fees for services performed within one year of the report date, the April tax return and the November interim work, do not impair independence.\n\nThe rule covers fees for all professional services, attest and nonattest alike, so the tax planning counts just as the audit does.",
+      "followups": [
+        "Are unbilled fees treated the same as billed ones?",
+        "What if the report date slipped to May 1, Year 3?",
+        "Why do long-overdue fees threaten independence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00020.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the unpaid fees rule. In plain English, when a client owes its auditor fees for work done long ago, the auditor starts to look like a lender to the client, with a self-interest in getting paid. The chapter puts it this way: long-overdue fees start to look like a loan to the client.\n\nThe rule: independence is impaired if fees for professional services rendered more than one year before the date of the current-year report are still unpaid when that report is issued. Three details matter:\n\n- **The measuring date is the report date,** not the balance sheet date.\n- **All professional services count,** attest and nonattest, billed or not.\n- **Fees for services less than one year old may stay unpaid** without impairing independence.\n\nFor Ursa Security, the report date is March 10, Year 3, so the cutoff is March 10, Year 2:\n\n| Service | Performed | Before the cutoff? | Must be paid |\n|---|---|---|---:|\n| Tax planning | September, Year 1 | Yes | $15,000 |\n| Year 1 audit | January and February, Year 2 | Yes | 45,000 |\n| Year 1 tax return | April, Year 2 | No | None |\n| Year 2 interim audit work | November, Year 2 | No | None |\n| Total | | | $60,000 |\n\nUrsa Security must pay $60,000 before the report is issued. See [Fees](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#fees).",
+      "followups": [
+        "How does fee dependency differ from the unpaid fees rule?",
+        "What if Ursa pays the $60,000 after the report is issued?",
+        "Should other services affect the size of the audit fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00020.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the measuring date.** The rule looks back one year from the date of the current-year report, not from the balance sheet date. The report is dated March 10, Year 3.\n2. **Set the cutoff.** One year before March 10, Year 3, is March 10, Year 2. Fees for services performed before that date must be paid before the report is issued.\n3. **Sort each fee.**\n   - Tax planning, September, Year 1: before the cutoff, $15,000.\n   - Year 1 audit, January and February, Year 2: before the cutoff, $45,000.\n   - Year 1 tax return, April, Year 2: after the cutoff, may stay unpaid.\n   - Year 2 interim audit work, November, Year 2: after the cutoff, may stay unpaid.\n4. **Add the fees that must be paid.** $15,000 + $45,000 = $60,000.\n5. **Check the kind of service.** The rule covers every professional service, so the nonattest tax planning counts just as the audit does.\n\nUrsa Security must pay at least $60,000 before the report is issued.\n\nOn the exam, circle the report date first. These questions usually give a balance sheet date too, and measuring from it is the most common mistake.",
+      "followups": [
+        "Which fees would be overdue with a May 1, Year 3, report?",
+        "Does the rule apply to the current year's interim fees?",
+        "When does fee dependency call for safeguards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00020.mcq-explain-choices": 1,
+    "MCQ-AUD-00020.mcq-concept": 1,
+    "MCQ-AUD-00020.mcq-steps": 1
+  }
+}

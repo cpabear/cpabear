@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01020",
+  "hash": "5c22b97760fe",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01020.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $215,000. Expenses are expired costs: a cost becomes an expense when its benefit is used up, not when cash is paid, so each item is measured by what expired in Year 1.\n\n**$215,000.** This is the answer. Cost of goods sold is $140,000 ($200,000 purchased less $60,000 still on hand), insurance is $6,000 (6 of 24 months), depreciation is $5,000 ($50,000 over 10 years), and salaries are $64,000 ($60,000 paid plus $4,000 earned but unpaid).\n\n**$225,000.** This adds the $10,000 of dividends. Dividends are a distribution to owners. They reduce retained earnings directly and never appear on the income statement, so they are not an expense.\n\n**$233,000.** This expenses the whole $24,000 insurance premium instead of $6,000. The policy runs from July 1, Year 1, to June 30, Year 3, so only 6 of its 24 months expired in Year 1. The other $18,000 is prepaid insurance, an asset.\n\n**$275,000.** This expenses all $200,000 of inventory purchased instead of the $140,000 sold. The $60,000 of goods on hand at year-end still has future benefit, so it stays on the balance sheet as inventory until it is sold.\n\n| Cost | Expense in Year 1 | Still an asset at year-end |\n|---|---:|---:|\n| Inventory | $140,000 | $60,000 |\n| Insurance | 6,000 | 18,000 |\n| Equipment | 5,000 | 45,000 |",
+      "followups": [
+        "Why are gains reported net but revenues reported gross?",
+        "Is a loss on selling equipment an expense?",
+        "When does prepaid insurance become an expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01020.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the accrual basis and the idea of expenses as expired costs.\n\nIn plain English, an expense is a cost whose benefit has been used up in the period. A cost that will still help future periods, such as prepaid insurance, inventory on hand, or equipment, is an asset. As its benefit is consumed, the cost expires and moves to the income statement: insurance expense, cost of goods sold, or depreciation. Cash timing does not matter. A salary earned in Year 1 is a Year 1 expense even if it is paid later, and a premium paid in Year 1 for later coverage is not all a Year 1 expense.\n\nThe rule: the income statement is an accrual-basis statement, so revenues are recognized when earned and expenses when incurred, regardless of when cash changes hands. Distributions to owners, such as dividends, are not expenses at all.\n\nApplied to Polar:\n\n- Inventory: $200,000 bought and $60,000 on hand, so $140,000 expired as cost of goods sold.\n- Insurance: 6 of 24 months expired, so $6,000.\n- Equipment: one year of a 10-year life, so $5,000 of depreciation.\n- Salaries: $60,000 paid plus $4,000 earned but unpaid, so $64,000.\n\nTotal expenses are $215,000. The dividends reduce retained earnings but bypass the income statement.\n\nSee [Elements of the Income Statement](/far/financial-statement-presentation/income-statement#elements-of-the-income-statement).",
+      "followups": [
+        "How do gains and losses differ from revenues and expenses?",
+        "Would a cash-basis company report different expenses here?",
+        "How much of the equipment cost is still an asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01020.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cost of goods sold.** Inventory purchased less inventory on hand: $200,000 - $60,000 = $140,000.\n2. **Insurance.** The policy covers 24 months from July 1, Year 1, and 6 expired by December 31: $24,000 × 6/24 = $6,000.\n3. **Depreciation.** Straight-line over 10 years with no residual value: $50,000 ÷ 10 = $5,000.\n4. **Salaries.** The expense is what employees earned, paid or not: $60,000 + $4,000 = $64,000.\n5. **Leave out the dividends.** They are a distribution to owners, not an expense.\n6. **Add.** $140,000 + $6,000 + $5,000 + $64,000 = $215,000.\n\nTotal expenses are $215,000. On the exam, ask of each cost: has its benefit been used up this period? Only expired costs are expenses.",
+      "followups": [
+        "What if the policy began on January 1, Year 1?",
+        "How much prepaid insurance is on the December 31 balance sheet?",
+        "Where do the dividends appear instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01020.mcq-explain-choices": 1,
+    "MCQ-FAR-01020.mcq-concept": 1,
+    "MCQ-FAR-01020.mcq-steps": 1
+  }
+}

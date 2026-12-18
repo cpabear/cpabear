@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00892",
+  "hash": "7d20dc120c99",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00892.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000; $0. Basis and the amount at risk each fall by the loss that cleared that limit, even when a later limit suspends part or all of it.\n\n**$10,000; $0.** This is the answer. The $60,000 basis covers the whole $50,000 loss, so basis falls to $60,000 - $50,000 = $10,000. The amount at risk leaves out the $25,000 of nonrecourse debt, so only $35,000 clears §465, and the amount at risk falls to $35,000 - $35,000 = $0. The passive rules then suspend all $35,000, but that does not undo either reduction.\n\n**$10,000; $35,000.** This reduces basis but leaves the amount at risk alone, because the passive rules suspended the loss that cleared it. The amount at risk falls by the loss allowed under §465, whether or not §469 later suspends it.\n\n**$25,000; $0.** This reduces basis only by the $35,000 that cleared the at-risk limit: $60,000 - $35,000. Basis falls by the $50,000 that cleared the basis limit, including the $15,000 later suspended under §465.\n\n**$60,000; $35,000.** This reduces neither, because Sage deducts nothing for 2026. Neither balance waits for a deduction: each falls by the loss that cleared it.\n\n| Hurdle | Cleared | Suspended | Balance after |\n|---|---|---|---|\n| Basis | $50,000 | $0 | $10,000 |\n| At risk | $35,000 | $15,000 | $0 |\n| Passive | $0 | $35,000 | |",
+      "followups": [
+        "What happens when Sage's amount at risk increases next year?",
+        "How would $8,000 of passive income change the schedule?",
+        "Why does basis include nonrecourse debt but at risk not?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00892.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to carry a loss through the hurdles on a basis schedule and what each balance looks like afterward.\n\nThe idea: each limit has its own running balance. A loss that clears a limit uses up that limit's balance, even if a later limit stops the loss from being deducted. The suspended amount is then tracked under the limit that stopped it.\n\nThe rule: work the hurdles in order, basis, then at-risk, then passive activity. Basis includes the partner's share of all partnership liabilities; the amount at risk includes only recourse debt and qualified nonrecourse financing. Each limit allows the lesser of the loss reaching it and its balance, and the balance falls by the amount allowed. Each suspended amount is carried under the limit that suspended it.\n\nApplied to Sage: basis of $60,000 allows the whole $50,000, so basis ends at $10,000. The amount at risk is $35,000, because the $25,000 of nonrecourse debt is not qualified nonrecourse financing, so $35,000 clears and $15,000 is suspended under §465; the amount at risk ends at $0. With no passive income, all $35,000 is suspended under §469, and Sage deducts nothing. A correct schedule shows basis of $10,000, an amount at risk of $0, and two separate carryforwards.\n\nSee [Reviewing Basis Schedules and Supporting Documentation](/tcp/passive-activity-and-at-risk-loss-limitations#reviewing-basis-schedules-and-supporting-documentation).",
+      "followups": [
+        "Which carryforward is used first when Sage has passive income?",
+        "Would qualified nonrecourse financing change the at-risk balance?",
+        "How does a distribution affect each balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00892.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the basis limit.** The lesser of the $50,000 loss and the $60,000 basis = $50,000 clears. Ending basis: $60,000 - $50,000 = $10,000.\n2. **Apply the at-risk limit.** The amount at risk is $35,000, because the $25,000 of nonrecourse debt is not at risk. The lesser of $50,000 and $35,000 = $35,000 clears, and $15,000 is suspended under §465. Ending amount at risk: $35,000 - $35,000 = $0.\n3. **Apply the passive limit.** Sage has no passive income, so all $35,000 is suspended under §469.\n4. **Record the balances.** Basis $10,000; amount at risk $0; carryforwards of $15,000 under §465 and $35,000 under §469.\n\nThe answer is $10,000; $0. On the exam, reduce each balance by what cleared it, not by what was deducted.",
+      "followups": [
+        "What if Sage had $35,000 of passive income?",
+        "How much would Sage deduct with $10,000 of passive income?",
+        "What frees the $15,000 at-risk carryforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00892.mcq-explain-choices": 1,
+    "MCQ-TCP-00892.mcq-concept": 1,
+    "MCQ-TCP-00892.mcq-steps": 1
+  }
+}

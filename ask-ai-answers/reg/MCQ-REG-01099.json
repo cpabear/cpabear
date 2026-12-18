@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01099",
+  "hash": "529919ebdd8a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01099.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000; long-term. A gift recipient takes the donor's basis and holding period, and the lower fair market value at the gift replaces the donor's basis only for a sale at a loss.\n\n**$3,000; long-term.** This is the answer. Pam sold for $13,000, above her father's $10,000 basis, so she uses his basis: $13,000 - $10,000 = $3,000. Because she uses his basis, his holding period from 2015 tacks on, and the gain is long-term.\n\n**$3,000; short-term.** This measures the gain correctly but starts the holding period on March 1, 2026, the date of the gift. The holding period starts at the gift only when the lower fair market value is used for a loss.\n\n**$6,000; long-term.** This uses the $7,000 value at the date of the gift as basis: $13,000 - $7,000. That lower value is used only when the property is sold at a loss.\n\n**$6,000; short-term.** This applies the loss rule to a gain, using both the $7,000 value and a holding period that starts at the gift. A sale at a gain uses the donor's basis and holding period.\n\n| Sale price | Basis used | Holding period |\n|---|---|---|\n| Above the donor's basis | Donor's basis | Donor's tacks on |\n| Below the value at the gift | Value at the gift | Starts at the gift |",
+      "followups": [
+        "What if Pam sold the stock for $6,000?",
+        "How does inherited stock's basis differ?",
+        "What if the stock had been worth $12,000 at the gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01099.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basis and holding period of property received by gift. The idea is that a gift does not wipe out the donor's built-in gain: the recipient steps into the donor's shoes, so the gain is taxed when the recipient sells.\n\nThe rule has a general case and an exception:\n\n- **General rule.** The recipient takes the donor's basis, and the donor's holding period tacks on.\n- **Loss exception.** If the property was worth less than the donor's basis at the time of the gift, a sale at a loss uses that lower fair market value instead, and the holding period then starts on the date of the gift. This keeps the donor from passing a built-in loss to someone else.\n\nPam's stock was worth $7,000 at the gift, less than her father's $10,000 basis, but she sold at a gain, for $13,000. The loss exception does not apply, so she uses the general rule: basis $10,000 and a gain of $3,000. Her father's holding period since 2015 makes the gain long-term even though she held the stock for only six and a half months.\n\nSee [Capital Gains, Gifts, and Inherited Property](/reg/taxation-of-individuals/gross-income#capital-gains-gifts-and-inherited-property).",
+      "followups": [
+        "Is the gift itself income to Pam?",
+        "What if Pam had inherited the stock instead?",
+        "Why must a long-term gain be held over a year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01099.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare the value at the gift with the donor's basis.** $7,000 is less than $10,000, so the loss exception might apply.\n2. **Check the sale.** $13,000 is above the donor's $10,000 basis: a gain, so the loss exception does not apply.\n3. **Use the donor's basis.** $10,000.\n4. **Compute the gain.** $13,000 - $10,000 = $3,000.\n5. **Set the holding period.** Using the donor's basis means the donor's holding period tacks on: 2015 to September 2026, long-term.\n\nThe answer is $3,000; long-term. On the exam, whenever the value at the gift was below the donor's basis, look at the sale price before choosing a basis.",
+      "followups": [
+        "What if Pam sold the stock for $5,000?",
+        "When does her holding period start for a loss?",
+        "What if her father's basis were $6,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01099.mcq-explain-choices": 1,
+    "MCQ-REG-01099.mcq-concept": 1,
+    "MCQ-REG-01099.mcq-steps": 1
+  }
+}

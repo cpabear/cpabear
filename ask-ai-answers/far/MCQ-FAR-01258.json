@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01258",
+  "hash": "ffebd94e07c7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01258.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $32,800. When a partner's capital turns negative in a liquidation, whatever that partner pays reduces the deficiency, and the rest is absorbed by the other partners in their relative profit-and-loss ratio.\n\n**$17,100.** This distributes the $38,000 of cash in Bear's 45% profit-and-loss share. After the loss and the deficiency are allocated, cash goes out according to the final capital balances, so the ratio no longer applies.\n\n**$31,600.** This has Bear and Polar absorb Panda's entire $6,000 deficiency, Bear's three-fifths being $3,600. That is right only when the deficient partner pays nothing. Panda pays $2,000, so only the remaining $4,000 is absorbed.\n\n**$32,800.** This is the answer. The $144,000 loss leaves Bear with $35,200. Panda's $6,000 deficiency is cut to $4,000 by its payment, and Bear absorbs 45 ÷ 75 = 3/5 of that, $2,400. Bear receives $35,200 - $2,400 = $32,800.\n\n**$35,200.** This ignores the deficiency, as if Panda paid all $6,000. Then Bear and Polar would receive their full balances. Panda can pay only $2,000, so the $4,000 shortfall reduces what Bear and Polar receive.\n\n| Partner | Balance after loss | Panda's payment | $4,000 absorbed (3:2) | Cash |\n|---|---:|---:|---:|---:|\n| Bear | $35,200 | | ($2,400) | $32,800 |\n| Polar | 6,800 | | (1,600) | 5,200 |\n| Panda | (6,000) | 2,000 | 4,000 | 0 |\n| Total | $36,000 | $2,000 | $0 | $38,000 |\n\nCash available is $20,000 + $56,000 - $40,000 + $2,000 = $38,000, the same as the final balances.",
+      "followups": [
+        "What if Panda could pay nothing at all?",
+        "How much cash does Polar receive here?",
+        "Could Polar's balance turn negative after absorbing the deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01258.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests capital deficiencies in a liquidation. A deficiency is a debit balance in a partner's capital account after realization losses are allocated. It means the partner owes the partnership money, because its share of the losses was larger than its capital.\n\nThe chapter gives two outcomes, and this question combines them. Whatever the deficient partner contributes brings its capital back toward zero and adds to the cash available. Whatever it cannot pay is absorbed by the other partners in their relative profit-and-loss ratio. Cash is then distributed according to the final capital balances.\n\nHere the $144,000 loss on the sale is shared 45:30:25: Bear $64,800, Polar $43,200, and Panda $36,000. Panda's $30,000 of capital becomes a $6,000 deficiency. Panda pays $2,000, leaving $4,000 it cannot pay. Bear and Polar absorb that 45:30, or 3:2: Bear $2,400 and Polar $1,600. Bear's balance goes from $35,200 to $32,800, and Polar's from $6,800 to $5,200. The $38,000 of cash, including Panda's $2,000, pays exactly those balances.\n\nThe chapter covers both outcomes in [Capital Deficiencies](/far/equity/partnerships#capital-deficiencies).",
+      "followups": [
+        "What entry records the deficiency Bear and Polar absorb?",
+        "What if Panda could pay its whole deficiency?",
+        "How are safe payments computed in an installment liquidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01258.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the loss on the sale.** $200,000 - $56,000 = $144,000.\n2. **Allocate it 45:30:25.** Bear $64,800, Polar $43,200, Panda $36,000.\n3. **Find the balances.** Bear $100,000 - $64,800 = $35,200; Polar $50,000 - $43,200 = $6,800; Panda $30,000 - $36,000 = -$6,000.\n4. **Apply Panda's payment.** $6,000 - $2,000 = $4,000 still unpaid.\n5. **Absorb the rest 3:2.** Bear: $4,000 × 3/5 = $2,400. Polar: $4,000 × 2/5 = $1,600.\n6. **Find Bear's cash.** $35,200 - $2,400 = $32,800.\n\nBear receives $32,800. Exam habit: subtract what the deficient partner actually pays before splitting the shortfall among the others.",
+      "followups": [
+        "How much cash does Polar receive in the end?",
+        "What if the assets sold for $80,000 instead?",
+        "Why use the relative ratio of 45:30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01258.mcq-explain-choices": 1,
+    "MCQ-FAR-01258.mcq-concept": 1,
+    "MCQ-FAR-01258.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01212",
+  "hash": "939bd15e2f2a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01212.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,600. Adding income raises AGI, and a higher AGI raises every floor measured against it, so itemized deductions shrink and taxable income rises by more than the income added.\n\n**$18,400.** This finds the $1,600 drop in itemized deductions but subtracts it from the $20,000. A smaller deduction raises taxable income, so the $1,600 adds: $20,000 + $1,600.\n\n**$20,000.** This stops at AGI. With AGI at $200,000, the medical floor is 7.5% × $200,000 = $15,000 instead of $13,500, and the charitable floor is 0.5% × $200,000 = $1,000 instead of $900, so itemized deductions fall too.\n\n**$21,500.** This recomputes the medical floor, a $1,500 drop, but forgets the 0.5% charitable floor that applies starting in 2026. It also moves with AGI, by $100.\n\n**$21,600.** This is the answer. Itemized deductions fall from $38,600 to $37,000, still above the $32,200 standard deduction, so taxable income rises by $20,000 + $1,600.\n\n| Schedule A | Draft | Corrected |\n|---|---:|---:|\n| Medical (above 7.5% of AGI) | $6,500 | $5,000 |\n| State and local taxes | $18,000 | $18,000 |\n| Mortgage interest | $9,000 | $9,000 |\n| Charity (above 0.5% of AGI) | $5,100 | $5,000 |\n| Total | $38,600 | $37,000 |\n\nThe taxes do not change: $18,000 is under the $40,400 cap, and AGI is far below the $505,000 where the cap starts to shrink.",
+      "followups": [
+        "What if itemized deductions fell below the standard deduction?",
+        "How would a $600,000 AGI change the SALT deduction?",
+        "Why recheck Schedule A after every change to AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01212.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order of a review: finish AGI first, then recheck every deduction that depends on it. Several deductions are measured against AGI, so a correction to income changes them too, and the effect on taxable income is more than the income itself.\n\nThe Schedule A rules that move with AGI for 2026:\n\n- **Medical expenses** are deductible only above 7.5% of AGI.\n- **Gifts to charity** are deductible only above 0.5% of AGI.\n- **State and local taxes** are capped at $40,400, and the cap shrinks by 30% of MAGI over $505,000, but not below $10,000.\n\nAfter any change, compare the new total with the standard deduction.\n\nApplied to Lars and Mina: the omitted $20,000 of interest raises AGI to $200,000. The medical floor rises from $13,500 to $15,000 and the charitable floor from $900 to $1,000, so itemized deductions fall $1,600, to $37,000. The SALT cap does not move at this AGI. The couple still itemizes, because $37,000 exceeds $32,200, so taxable income rises $21,600.\n\nIn Exercise 1 the same order mattered more: the corrected AGI cut the SALT deduction to $10,000 and moved the charitable floor, as the [Solution](/reg/taxation-of-individuals/reviewing-form-1040#solution) shows. The [Review Checklist](/reg/taxation-of-individuals/reviewing-form-1040#review-checklist) lists these floors among the checks to make once AGI is final.",
+      "followups": [
+        "Which other deductions change as AGI rises?",
+        "What if the couple's AGI rose above $505,000?",
+        "Why compare with the standard deduction after every change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01212.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Correct AGI.** $180,000 + $20,000 = $200,000.\n2. **Medical floor.** 7.5% × $200,000 = $15,000, so $20,000 - $15,000 = $5,000 is deductible (was $6,500).\n3. **Charitable floor.** 0.5% × $200,000 = $1,000, so $6,000 - $1,000 = $5,000 is deductible (was $5,100).\n4. **Check the rest.** Taxes of $18,000 are under the $40,400 cap, and AGI is below $505,000. Mortgage interest is unchanged.\n5. **New itemized total.** $5,000 + $18,000 + $9,000 + $5,000 = $37,000, down $1,600.\n6. **Compare with the standard deduction.** $37,000 is more than $32,200, so they still itemize.\n7. **Change in taxable income.** $20,000 + $1,600 = $21,600.\n\nTaxable income rises $21,600. On the exam, after any change to AGI, list every floor and cap that depends on it before you compute the effect.",
+      "followups": [
+        "What if the medical expenses were only $14,000?",
+        "Does the mortgage interest ever depend on AGI?",
+        "How would the answer change if they took the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01212.mcq-explain-choices": 1,
+    "MCQ-REG-01212.mcq-concept": 1,
+    "MCQ-REG-01212.mcq-steps": 1
+  }
+}

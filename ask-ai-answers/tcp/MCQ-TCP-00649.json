@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00649",
+  "hash": "dcc8c33ed241",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00649.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. The like-kind property Grizzly receives, the warehouse building and the land under it, has a total basis of $250,000, divided by FMV, and the building is 80% of the value.\n\n**$160,000.** This gives the land under the warehouse a basis equal to its $90,000 FMV, as if it were boot, and leaves $250,000 - $90,000 = $160,000 for the building. That land is real property, like kind to the investment land Grizzly gave up, so it shares the basis with the building in proportion to value.\n\n**$200,000.** This is the answer. Grizzly's realized gain is $360,000 + $90,000 + $40,000 - $250,000 = $240,000, and it recognizes the $40,000 of cash boot. The total basis of the like-kind property is $250,000 - $40,000 + $0 + $40,000 = $250,000. The building is $360,000 ÷ $450,000 = 80% of the like-kind value, so its basis is 80% × $250,000 = $200,000.\n\n**$250,000.** This gives the building all of the basis. The land under it is like-kind property too, and it takes its 20% share, $50,000.\n\n**$360,000.** This is the building's FMV, its basis only if the exchange were fully taxable. Grizzly defers $240,000 - $40,000 = $200,000 of gain, which keeps the total basis of the like-kind property $200,000 below its $450,000 value.",
+      "followups": [
+        "Why does the land's share of the basis matter?",
+        "What if Grizzly had received a truck instead of cash?",
+        "How much gain does Grizzly defer in this exchange?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00649.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how basis is divided when an exchange brings in more than one like-kind property.\n\nThe basis formula gives one number: the total basis of all the like-kind property received. When there is more than one such property, that total is split among them in proportion to their fair market values. Non-like-kind property, such as cash or a truck, stays out of the split, because it takes a basis equal to its FMV.\n\nThe split matters because land is not depreciable. Basis assigned to the building is recovered through depreciation; basis assigned to the land waits until the land is sold.\n\n| Grizzly receives | FMV | Share of like-kind value | Basis |\n|---|---:|---:|---:|\n| Warehouse building | $360,000 | 80% | $200,000 |\n| Land under it | 90,000 | 20% | 50,000 |\n| Total like-kind property | $450,000 | 100% | $250,000 |\n| Cash (boot) | 40,000 | | 40,000 |\n\nThe total like-kind basis is $250,000 - $40,000 + $0 + $40,000 = $250,000, which matches the $450,000 FMV less the $200,000 deferred gain. The building's 80% share is $200,000. See [Allocating Basis Among Properties Received](/tcp/property-transactions/nontaxable-disposition-of-assets#allocating-basis-among-properties-received).",
+      "followups": [
+        "Is the land's $50,000 basis ever recovered?",
+        "What if Grizzly had received two buildings instead?",
+        "When does Grizzly's holding period for the warehouse begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00649.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount realized.** $360,000 + $90,000 + $40,000 = $490,000.\n2. **Find the realized gain.** $490,000 - $250,000 = $240,000.\n3. **Find the recognized gain.** The boot is the $40,000 of cash: the lesser of $40,000 or $240,000 = $40,000.\n4. **Find the total like-kind basis.** $250,000 - $40,000 + $0 + $40,000 = $250,000. Check: $450,000 - $200,000 deferred gain = $250,000.\n5. **Find each property's share of value.** Building $360,000 ÷ $450,000 = 80%; land $90,000 ÷ $450,000 = 20%.\n6. **Allocate.** Building $250,000 × 80% = $200,000; land $250,000 × 20% = $50,000.\n\nAnswer: $200,000.\n\nDivide by the like-kind value only, $450,000, not the $490,000 total that includes the cash. Boot never enters the allocation.",
+      "followups": [
+        "What if Grizzly had received no cash at all?",
+        "What if the building were $270,000 and the land $180,000?",
+        "Why isn't the land under the building treated as boot?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00649.mcq-explain-choices": 1,
+    "MCQ-TCP-00649.mcq-concept": 1,
+    "MCQ-TCP-00649.mcq-steps": 1
+  }
+}

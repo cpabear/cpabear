@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00979",
+  "hash": "ed744352e78e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00979.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. Count each benefit that follows from the change and can be estimated reasonably, then subtract the module's annual fee.\n\n**$70,000.** The module raises discounted payments from 15% to 90% of $4,800,000 a year of purchases, so the additional discounts are $4,800,000 × 75% × 2% = $72,000. Add $6,000 of unrecoverable duplicate payments avoided and subtract the $8,000 fee: $72,000 + $6,000 - $8,000 = $70,000.\n\n**$78,000.** This counts the discounts and the duplicates but leaves out the module's $8,000 annual fee. The fee is a cost of the change every year.\n\n**$82,000.** This adds the 300 freed hours at $40, or $12,000. Saved hours become a cash saving only if the work, or the cost of the staff, actually goes away. Panda keeps both clerks at the same pay and no other cost falls, so the hours save nothing in cash.\n\n**$84,400.** This counts discounts on the full 90%, $4,800,000 × 90% × 2% = $86,400, then adds $6,000 and subtracts $8,000. Panda already takes the discount on 15% of its purchases, so $14,400 of those discounts would be earned without the module and do not follow from the change.\n\nThe $20,000 setup cost is one-time, so it stays out of the annual figure.",
+      "followups": [
+        "What is the module's 3-year net benefit?",
+        "How do 2/10, net 30 terms work?",
+        "When does freed staff time count as a saving?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00979.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which benefits belong in a cost-benefit comparison beyond clerk time. A faster, better-controlled process often saves money in ways that never show up in clerk hours, and the largest is often early-payment discounts. Terms of 2/10, net 30 offer a 2% discount for paying within 10 days of the invoice date instead of 30, so a slow approval process forfeits them. Other benefits include duplicate and erroneous payments avoided and late-payment fees no longer charged.\n\nThe rules for counting are strict:\n\n- Count a benefit only if it follows from the change and can be estimated reasonably.\n- Count it for every option that produces it.\n- Count saved hours as cash only if the work, or the cost of the staff, actually goes away.\n\nApplied to Panda: the module lifts discounted payments from 15% to 90%, but only the extra 75% follows from the change, so the discounts are $4,800,000 × 75% × 2% = $72,000. The $6,000 of unrecoverable duplicates rests on two years of actual losses, a reasonable estimate. The 300 freed hours count for nothing, because Panda keeps both clerks at the same pay. Less the $8,000 fee, the net annual benefit is $70,000.\n\nSee [Benefits Beyond Clerk Time](/isc/data-management/reconciling-and-improving-processes#benefits-beyond-clerk-time).",
+      "followups": [
+        "What if Panda could cut one clerk's position?",
+        "Should late-payment fees avoided be counted too?",
+        "Why count a benefit for every option that produces it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00979.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find annual purchases.** $400,000 × 12 = $4,800,000.\n2. **Find the increase in discounted payments.** 90% - 15% = 75% of purchases, or $4,800,000 × 75% = $3,600,000.\n3. **Compute the additional discounts.** $3,600,000 × 2% = $72,000.\n4. **Add the other benefit that follows from the change.** Unrecoverable duplicate payments avoided: $72,000 + $6,000 = $78,000.\n5. **Test the freed hours.** The clerks stay at the same pay and no other cost falls, so the 300 hours add no cash saving.\n6. **Subtract the annual fee.** $78,000 - $8,000 = $70,000. Leave out the $20,000 setup cost, which is one-time.\n\nThe net annual benefit is $70,000. On the exam, ask of each benefit whether it truly follows from the change before adding it.",
+      "followups": [
+        "How long would the module take to pay back?",
+        "What if Panda took no discounts before the change?",
+        "Why is the setup cost left out of the annual figure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00979.mcq-explain-choices": 1,
+    "MCQ-ISC-00979.mcq-concept": 1,
+    "MCQ-ISC-00979.mcq-steps": 1
+  }
+}

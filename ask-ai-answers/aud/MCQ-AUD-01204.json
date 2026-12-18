@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01204",
+  "hash": "553d4808bc06",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01204.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Six of the 40 disbursements tested were paid without approval.\" The condition is what is: the situation the auditor actually found.\n\n**The grant's requirement that a department head approve each disbursement.** This is the criteria element, what should be. It is the standard the auditor measures the facts against, not the facts themselves.\n\n**Six of the 40 disbursements tested were paid without approval.** This is the answer. It describes what the auditor found when testing the disbursements. The finding exists because this condition differs from the criteria.\n\n**No backup approver was named while the department head was on leave.** This is the cause, why the condition happened. It explains the gap between criteria and condition, and it usually points to the recommendation, such as naming a backup approver, but it is not the gap itself.\n\n**Up to $45,000 of improper costs could be charged to the grant.** This is the effect or potential effect, the consequence of the gap between the condition and the criteria. It tells readers why the finding matters.\n\nThe stem gives all four elements of the finding, one in each choice, so the question is purely about labels.",
+      "followups": [
+        "What recommendation would follow this finding?",
+        "Where would this finding be reported in a GAGAS audit?",
+        "Would the responsible officials' views appear with it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01204.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the elements of a finding under GAGAS. A finding is more useful when it tells readers not only what went wrong but against what standard, why, and with what result. GAGAS has auditors build each finding from four elements, usually followed by a recommendation:\n\n| Element | Meaning | In Bear City's finding |\n|---|---|---|\n| Criteria | What should be | A department head approves every disbursement charged to the grant |\n| Condition | What is | 6 of the 40 disbursements tested were paid without that approval |\n| Cause | Why it happened | No backup approver was named while the department head was on leave |\n| Effect or potential effect | The consequence of the gap | Up to $45,000 of costs that do not meet the grant's terms could be charged to it |\n\nThe finding is the gap between the condition and the criteria. The cause explains the gap, the effect shows why it matters, and the recommendation, here naming a backup approver, usually addresses the cause.\n\nA finding presented in a GAGAS report is laid out this way, together with the views of responsible officials on it.\n\nSo the condition is that 6 of the 40 disbursements tested were paid without approval. See [Additional Reporting in a GAGAS Financial Audit](/aud/attestation-and-review-engagements/governmental-auditing#additional-reporting-in-a-gagas-financial-audit).",
+      "followups": [
+        "How does the cause connect to the recommendation?",
+        "Is a recommendation required for every finding?",
+        "What goes in the GAGAS report besides findings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01204.mcq-explain-choices": 1,
+    "MCQ-AUD-01204.mcq-concept": 1,
+    "MCQ-AUD-01204.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01132",
+  "hash": "fb427db94bfa",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01132.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,500. Double-declining-balance ignores salvage value in computing each year's charge, but the asset is never depreciated below salvage value.\n\n**$4,500.** This is the answer. The rate is 50% (2 × 1/4). Year 1 is $50,000 × 50% = $25,000 and Year 2 is $25,000 × 50% = $12,500, leaving a book value of $12,500. The full rate would take $6,250 in Year 3, but only $12,500 - $8,000 = $4,500 can be taken before book value reaches salvage value.\n\n**$5,250.** This applies the 50% rate to the $42,000 depreciable base: $21,000 in Year 1, $10,500 in Year 2, and $5,250 in Year 3. Declining balance applies the rate to the full book value; salvage value matters only as the floor.\n\n**$6,250.** This applies the rate correctly to the $12,500 book value but ignores the floor. That charge would leave a book value of $6,250, below the $8,000 salvage value.\n\n**$10,500.** This is straight-line depreciation, ($50,000 - $8,000) ÷ 4. Panda uses double-declining-balance, which puts more of the cost in the early years.\n\n| Year | Beginning book value | 50% of book value | Depreciation | Ending book value |\n|---|---:|---:|---:|---:|\n| 1 | $50,000 | $25,000 | $25,000 | $25,000 |\n| 2 | 25,000 | 12,500 | 12,500 | 12,500 |\n| 3 | 12,500 | 6,250 | 4,500 | 8,000 |\n| 4 | 8,000 | 4,000 | 0 | 8,000 |\n\nThe $15,000 fair value plays no part, because depreciation allocates cost rather than tracking market value.",
+      "followups": [
+        "What would Year 3 depreciation be under sum-of-the-years'-digits?",
+        "How would a mid-year purchase change these amounts?",
+        "Why does DDB ignore salvage value in each year's charge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01132.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the salvage value floor under the declining balance method. Declining balance applies a constant rate to a shrinking book value, so on its own it would keep producing smaller charges and never stop exactly at salvage value. The floor fixes that: depreciation stops when book value reaches salvage value.\n\nThe rule: the DDB rate is 2 × (1 ÷ useful life). Each year's depreciation is the rate times the beginning book value, with **salvage value ignored** in the computation. But the asset is **never depreciated below salvage value**, so in the year the computed charge would push book value below salvage value, depreciation is limited to book value minus salvage value, and later years get none.\n\nFor Panda's van, the rate is 50%. Year 1 depreciation is $25,000 and Year 2 is $12,500, leaving $12,500 of book value. The Year 3 computation gives $6,250, which would take book value to $6,250, below the $8,000 salvage value. So Year 3 depreciation is limited to $4,500, and Year 4 is $0. Over the van's life, total depreciation is $42,000, the same cost less salvage value that any method would depreciate.\n\nSee [Depreciation](/far/assets/property-plant-and-equipment#depreciation), and the five-year example in [Comparing the Methods](/far/assets/property-plant-and-equipment#comparing-the-methods).",
+      "followups": [
+        "How does total DDB depreciation compare with straight-line?",
+        "What is the van's book value after Year 4?",
+        "How does units-of-production depreciation differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01132.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the DDB rate.** 2 × 1/4 = 50%.\n2. **Compute Year 1.** $50,000 × 50% = $25,000, leaving a book value of $25,000.\n3. **Compute Year 2.** $25,000 × 50% = $12,500, leaving a book value of $12,500.\n4. **Compute Year 3 before the floor.** $12,500 × 50% = $6,250, which would leave $6,250.\n5. **Apply the floor.** Book value cannot fall below $8,000, so Year 3 depreciation is $12,500 - $8,000 = $4,500.\n\nYear 3 depreciation is $4,500. On the exam, compare each DDB year's ending book value with salvage value before you write down the charge.",
+      "followups": [
+        "What if salvage value were $5,000 instead?",
+        "What would Year 4 depreciation be?",
+        "How would straight-line compare in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01132.mcq-explain-choices": 1,
+    "MCQ-FAR-01132.mcq-concept": 1,
+    "MCQ-FAR-01132.mcq-steps": 1
+  }
+}

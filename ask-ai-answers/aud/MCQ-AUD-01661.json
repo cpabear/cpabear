@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01661",
+  "hash": "65d2a33d9777",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01661.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is unmodified; optional. When related party relationships and transactions are properly accounted for and disclosed, the opinion is unmodified however large they are, and the auditor may, but need not, add an emphasis-of-matter paragraph pointing to the note.\n\n**Unmodified; optional.** This is the answer. Grizzly disclosed the relationship, the sales, and the $800,000 balance, made no unsupported arm's-length claim, and the auditor obtained sufficient appropriate evidence with no misstatements found. Nothing calls for a modification. Because sales of 45% of revenue to the CEO's company are significant to understanding the statements, the auditor may add an emphasis-of-matter paragraph, but it is the auditor's judgment.\n\n**Unmodified; required.** The opinion part is right, but no standard requires an emphasis-of-matter paragraph for related party transactions. The mistake is treating a discretionary paragraph as mandatory because the transactions are large.\n\n**Qualified; optional.** A qualified opinion needs either a material misstatement or a scope limitation. Here there is neither: the disclosure is complete and supported by evidence. The mistake is treating the size of the related party sales as a problem in itself.\n\n**Qualified; required.** This makes both mistakes: it treats the size of the sales as a reason to qualify and the paragraph as mandatory.\n\n| Finding | Opinion |\n|---|---|\n| Properly accounted for and disclosed | Unmodified, emphasis paragraph optional |\n| Misstatement, such as missing disclosure | Qualified or adverse |\n| Evidence cannot be obtained | Qualified or disclaimer |",
+      "followups": [
+        "What if Grizzly's note claimed arm's-length terms without support?",
+        "What if management refused to provide the sales contracts?",
+        "What is the issuer version of an emphasis-of-matter paragraph?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01661.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how related party findings affect the auditor's report. The idea in plain English: the size of related party transactions is not a problem for the report. What matters is whether the statements get them right and whether the auditor could gather the evidence.\n\nThe rule sorts the outcomes by the kind of problem:\n\n- **Properly accounted for and disclosed:** the opinion is unmodified, however large the transactions are. The auditor may add an emphasis-of-matter paragraph (an emphasis paragraph for issuers) pointing readers to the disclosure when the transactions are significant to understanding the statements.\n- **Misstatement,** such as an undisclosed material transaction or an unsupported claim of arm's-length terms: a departure from the framework, so the opinion is qualified or adverse, depending on pervasiveness.\n- **Scope limitation,** such as management refusing to provide records of the transactions: the opinion is qualified or disclaimed, depending on whether the possible effects are pervasive.\n\nApplied to Grizzly, the notes disclose the relationship with Kodiak, the sales, and the $800,000 owed at year-end, and make no arm's-length claim. The auditor has sufficient appropriate evidence and found no misstatements. That is the first case: the opinion is unmodified. Sales of 45% of revenue to the CEO's company are significant enough that the auditor may choose to emphasize the note, but the standards do not require it.\n\nThe chapter walks through all three cases in [Effect on the Auditor's Report](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#effect-on-the-auditors-report).",
+      "followups": [
+        "When would a related party problem lead to a disclaimer?",
+        "Must a scope limitation be told to those charged with governance?",
+        "Can an emphasis paragraph fix an incomplete disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01661.mcq-explain-choices": 1,
+    "MCQ-AUD-01661.mcq-concept": 1
+  }
+}

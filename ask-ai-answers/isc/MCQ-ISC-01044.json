@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01044",
+  "hash": "9c9d0c95da1a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01044.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is data leakage. Kingfisher's tablet controls all worked; the data left because the representative moved it herself into an account Kingfisher does not control.\n\n**Bring your own device (BYOD).** BYOD is the risk that personal devices used for work lack enterprise security controls. This tablet is company-owned, encrypted, managed, and updated. Her cloud account is personal, but it is a storage service, not a device used for work.\n\n**Malicious or flawed apps.** Apps can steal or leak data stored on a device. The tablet can install only approved apps, and nothing here was taken by an app. The representative copied the pricing herself.\n\n**Loss or theft.** A lost or stolen device may expose stored data and logged-in apps. Nothing was lost or stolen; the tablet is still in her hands.\n\n**Data leakage.** This is the answer. The chapter describes data leakage as corporate data drifting into personal cloud storage, messaging apps, or screenshots, and this case has two of the three. Once the screenshots sit in her personal account, the encryption, management, and app controls on the tablet no longer protect them.\n\nThe other mobile risks in the chapter do not fit either. Nothing suggests the tablet was jailbroken or rooted, and the data left through her own account, not through interception on unsecured Wi-Fi or a missing update.",
+      "followups": [
+        "How does mobile device management protect company phones?",
+        "What risks come with jailbreaking a phone?",
+        "Why is unsecured Wi-Fi a mobile risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01044.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the risks of mobile technologies and the one that comes from the user's own actions.\n\nThe idea: mobile devices carry corporate data outside the organization's physical perimeter. A company can secure the device itself: own it, encrypt it, manage it, update it, and limit its apps. What it cannot easily control is what the user does with the data once she can see it. Screenshots, personal cloud storage, and messaging apps are all easy ways for corporate data to slip into places the company never sees.\n\nThe rule: the chapter lists the mobile risks as BYOD, jailbreaking or rooting, unsecured Wi-Fi, malicious or flawed apps, loss or theft, outdated software, and data leakage, in which corporate data drifts into personal cloud storage, messaging apps, or screenshots.\n\nApplied to Kingfisher: the tablets answer most of the list. Company ownership rules out BYOD, the approved app list addresses malicious apps, encryption and management address loss or theft, and automatic updates address outdated software. Then the representative took screenshots of customer pricing spreadsheets and saved them to her personal cloud storage. No attacker or app was involved, and no device was lost. The data simply drifted out of Kingfisher's control, which is data leakage.\n\nSee [Mobile Technologies](/isc/security/threats-and-attacks#mobile-technologies).",
+      "followups": [
+        "What is the BYOD risk?",
+        "How does an evil twin threaten mobile users?",
+        "What does remote wipe protect against?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01044.mcq-explain-choices": 1,
+    "MCQ-ISC-01044.mcq-concept": 1
+  }
+}

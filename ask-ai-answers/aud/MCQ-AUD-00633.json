@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00633",
+  "hash": "5bb616991c60",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00633.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is separating the handling of cash from its recording. Attribute sampling needs documentary evidence of performance on each item to examine. Segregation of duties leaves no documentary trail: no document shows that the person who records receipts never handled the cash. So the auditor tests it by observation and inquiry.\n\n**Separating the handling of cash from its recording.** This is the answer. The auditor observes who handles cash and who records it, asks about the duties, and considers whether the same person can both receive and record cash. There is no set of documents that would show the separation held, so there is nothing to sample.\n\n**A supervisor's initials on each day's deposit summary.** The initials are documentary evidence of performance on each summary, so an attribute sample can estimate how often the review was skipped.\n\n**A clerk's match of each remittance advice to the deposit.** A documented match performed on each remittance either was or was not performed, a yes/no attribute the auditor can sample.\n\n**The controller's signature on each monthly bank reconciliation.** A signed reconciliation leaves evidence of performance that the auditor can examine for a sample of months.",
+      "followups": [
+        "How is an automated control tested instead?",
+        "What counts as a deviation for the deposit initials?",
+        "How are monthly reconciliations sampled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00633.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests which controls suit attribute sampling. Attribute sampling evaluates each item on a yes/no basis: was the control performed as prescribed, or not? That only works when each item carries evidence the auditor can examine, such as a signature, initials, or a documented match.\n\n| Kind of control | Evidence of performance on each item? | How it is tested |\n|---|---|---|\n| Manual control that leaves documentary evidence | Yes | Attribute sample |\n| Automated control | Not needed; it runs the same way every time | One or a few instances, with effective IT general controls |\n| Control with no documentary trail, such as segregation of duties | No | Observation and inquiry |\n\nCub Entertainment's supervisor's initials on deposit summaries, the clerk's documented match of remittances to deposits, and the controller's signature on monthly reconciliations all leave a mark on each item, so each can be sampled. Separating the handling of cash from its recording leaves none: no document shows that the person who records receipts never touched the cash. The auditor tests it by observing who handles and who records cash, by inquiry, and by considering whether one person could do both. So that is the control the auditor would test by observation and inquiry rather than an attribute sample. See [How Attribute Sampling Works](/aud/audit-sampling/sampling-for-tests-of-controls#how-attribute-sampling-works).",
+      "followups": [
+        "Why does each item need evidence of performance?",
+        "What is the sampling unit for a monthly reconciliation?",
+        "Can one sample test the initials and the match together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00633.mcq-explain-choices": 1,
+    "MCQ-AUD-00633.mcq-concept": 1,
+    "MCQ-AUD-00633.mcq-remember": 1
+  }
+}

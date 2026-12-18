@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00063",
+  "hash": "19ea089f53f8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00063.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $555,000. The toy division's operating loss and the gain on its sale both belong in discontinued operations, so they come out of pretax income before tax is applied.\n\n**$555,000.** This is the answer. Taking out the division's results: $800,000 + $90,000 - $150,000 = $740,000 of pretax income from continuing operations. After 25% tax, $740,000 × 75% = $555,000.\n\n**$600,000.** This is net income, $800,000 × 75%, which leaves the division in continuing operations. The division's results and the gain on its sale are reported in discontinued operations.\n\n**$667,500.** This removes the operating loss but leaves the gain on the sale in continuing operations: ($800,000 + $90,000) × 75%. The gain on disposing of a discontinued component is part of discontinued operations too.\n\n**$740,000.** This is pretax income from continuing operations. Income from continuing operations is reported after its income tax expense of $740,000 × 25% = $185,000.\n\nThe $100,000 of dividends is there to distract. Dividends are distributions to owners, which reduce retained earnings, not income.",
+      "followups": [
+        "What amount is reported for discontinued operations, net of tax?",
+        "What if the division were only held for sale at year-end?",
+        "Why don't dividends reduce income from continuing operations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00063.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to separate discontinued operations from income from continuing operations when the two start out mixed in one figure.\n\nDiscontinued operations are reported separately, net of tax, below income from continuing operations, so readers can see what the remaining business earned. Both of their parts leave continuing operations: the component's income or loss from operations, and the gain or loss on its disposal.\n\nPanda's $800,000 of pretax income includes both parts for the toy division. Take them out, then apply tax to each section:\n\n| Panda Industries, Year 2 | Pretax | Tax at 25% | Net of tax |\n|---|---:|---:|---:|\n| Continuing operations ($800,000 + $90,000 - $150,000) | $740,000 | $185,000 | $555,000 |\n| Discontinued operations ($150,000 - $90,000) | 60,000 | 15,000 | 45,000 |\n| **Total** | **$800,000** | **$200,000** | **$600,000** |\n\nIncome from continuing operations is $555,000, and net income is $600,000. Moving the division changes where its results appear, not the total. The dividends reduce retained earnings and play no part in income. See [Discontinued Operations](/far/financial-statement-presentation/income-statement#discontinued-operations).",
+      "followups": [
+        "Can the gain on disposal be disclosed in the notes?",
+        "What makes the toy division a component?",
+        "How would earlier years' results be presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00063.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add back the division's operating loss.** It reduced the $800,000, so $800,000 + $90,000 = $890,000.\n2. **Remove the gain on the sale.** It increased the $800,000, so $890,000 - $150,000 = $740,000. This is pretax income from continuing operations.\n3. **Apply the tax.** $740,000 × 25% = $185,000, and $740,000 - $185,000 = $555,000.\n4. **Check against net income.** Discontinued operations are a $60,000 pretax gain ($150,000 - $90,000), or $45,000 net of tax. $555,000 + $45,000 = $600,000, which equals $800,000 × 75%.\n5. **Ignore the dividends.** They reduce retained earnings, not income.\n\nIncome from continuing operations: $555,000.\n\nOn the exam, when a stem gives a total that includes discontinued items, reverse each one's sign as you take it out: add back losses and subtract gains.",
+      "followups": [
+        "What if the sale had produced a $150,000 loss?",
+        "How much tax is allocated to discontinued operations?",
+        "What if the division had operating income instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00063.mcq-explain-choices": 1,
+    "MCQ-FAR-00063.mcq-concept": 1,
+    "MCQ-FAR-00063.mcq-steps": 1
+  }
+}

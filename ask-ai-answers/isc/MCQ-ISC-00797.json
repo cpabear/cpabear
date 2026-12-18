@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00797",
+  "hash": "8ddd7826b7ce",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00797.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear Co.'s management, its user entities during the period, and their auditors. A SOC 1® Type 2 report is restricted to those parties, so the employers Bear Co. is courting are not among them.\n\n**Bear Co.'s management and its board of directors only.** This cuts out the people the report exists for. A SOC 1® report is prepared so that user entities and their auditors can consider Bear Co.'s controls in assessing the risks of material misstatement in the user entities' financial statements. Limiting it to Bear Co.'s own management and board would exclude its main users.\n\n**Bear Co.'s management, user entities, their auditors, and prospective user entities.** This borrows from the SOC 2® list. A SOC 2® report's specified parties may include prospective user entities, but a SOC 1® report is for user entities of the system during the period and their auditors. Prospects are not among them.\n\n**Any party Bear Co. chooses, since the opinion is unmodified.** The type of opinion does not change who may use the report. A SOC 1® report is restricted whether the opinion is unmodified or modified. General-use reports, such as a SOC 3® report, address other subject matter.\n\n**Bear Co.'s management, its user entities during the period, and their auditors.** This is the answer. The restricted use paragraph at the end of the service auditor's report names management of the service organization, user entities of the system during some or all of the period, and the auditors who audit those user entities' financial statements. They are expected to understand the system well enough to consider the report together with information about the user entities' own controls.\n\nThe employers Bear Co. hopes to sign are not user entities yet. The year ended September 30, Year 2, is just the period covered; it does not affect who the specified parties are.",
+      "followups": [
+        "How would a Type 1 report's restriction read?",
+        "Why are prospective customers allowed for SOC 2® reports?",
+        "What could Bear Co. give prospective clients instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00797.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who may use a SOC 1® report.\n\nThe idea: a SOC 1® report is a specialist's document. It is built to be read alongside information about a user entity's own controls, by people assessing the risks of material misstatement in that user entity's financial statements. Someone without that context, or without an audit to plan, could easily misread it. So the service auditor restricts its use.\n\nThe rule: the service auditor's report in Section I ends with a paragraph restricting use to the specified parties:\n\n- Management of the service organization.\n- User entities of the system during some or all of the period (or as of the date, in a Type 1 report).\n- The auditors who audit those user entities' financial statements.\n\nA SOC 2® report casts a wider net because more kinds of readers have a stake in security and availability:\n\n| Party | SOC 1® | SOC 2® |\n|---|---|---|\n| Service organization management | Yes | Yes |\n| Current user entities | Yes | Yes |\n| Auditors of, or practitioners serving, user entities | Yes | Yes |\n| Prospective user entities | No | Yes |\n| Business partners and regulators | No | Yes |\n\nBear Co. is issuing a SOC 1® Type 2 report for the year ended September 30, Year 2, and wants to show it to employers it hopes to sign. Those employers are prospective user entities, which the SOC 1® list leaves out. So the report restricts use to Bear Co.'s management, its user entities during the period, and their auditors. See [SOC 1® Report](/isc/soc-engagements/reporting-on-soc-engagements#soc-1-report).",
+      "followups": [
+        "What knowledge must SOC 2® specified parties have?",
+        "Can a user entity from part of the period use it?",
+        "Is a SOC 1® Type 1 report also restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00797.mcq-explain-choices": 1,
+    "MCQ-ISC-00797.mcq-concept": 1,
+    "MCQ-ISC-00797.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01344",
+  "hash": "5016030d033a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01344.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is supervision of the team members. Supervision means following team members' progress and dealing with problems as they arise, which is what the manager's twice-weekly meetings do while testing is under way.\n\n**Supervision of the team members.** This is the answer. The meetings check progress and resolve exceptions as they come up. Because inventory valuation is a significant risk, the supervision is more extensive and timelier than in a low-risk area, which is what a higher assessed risk calls for.\n\n**Direction of the team members.** Direction is telling people what to do and what risks to watch for, ordinarily before the work starts, such as a briefing on the risks in inventory valuation. The meetings happen after testing has begun, so they are not direction.\n\n**Review of the team members' work.** Review checks that finished work supports the conclusions reached. The stem does include a review: the manager will read the finished inventory working papers before the report is issued. The meetings, though, deal with work still in progress. Mixing the two up leads to this choice.\n\n**Consultation on a difficult matter.** Consultation is seeking advice on a difficult or contentious matter, often from people with special expertise inside or outside the firm. Routine follow-up of exceptions with the senior is part of supervising the work, not consultation.",
+      "followups": [
+        "What would direction look like for this inventory work?",
+        "Why does a significant risk need more supervision?",
+        "Who is responsible for reviewing the team's work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01344.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three parts of managing the team that AU-C 300 requires the auditor to plan: direction, supervision, and review.\n\nIn plain terms:\n\n- **Direction** is telling team members what to do and what risks to watch for.\n- **Supervision** is following their progress and dealing with problems as they arise.\n- **Review** is checking that the finished work supports the conclusions reached.\n\nThe rule: the auditor plans the nature, timing, and extent of all three, as part of the resources side of the overall audit strategy. The extent depends on the size and complexity of the entity, the area of the audit, the assessed risks of material misstatement, and the capabilities and competence of the people doing the work. Risk is the main driver: a higher assessed risk calls for more extensive and timelier direction and supervision and a more detailed review.\n\nApplied to Panda: the manager meets with the senior twice a week during testing to check progress and help resolve exceptions. That is supervision, and its twice-weekly frequency reflects the significant risk in inventory valuation. The manager's later reading of the finished working papers is a separate step, review.\n\nSee [Planning Direction, Supervision, and Review](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-direction-supervision-and-review).",
+      "followups": [
+        "How would supervision differ for a low-risk area like cash?",
+        "Does an inexperienced senior change the planned supervision?",
+        "What does PCAOB AS 1201 say about supervision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01344.mcq-explain-choices": 1,
+    "MCQ-AUD-01344.mcq-concept": 1
+  }
+}

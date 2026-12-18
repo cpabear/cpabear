@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00465",
+  "hash": "27673d09e22c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00465.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $46,400. The trust is complex, with a $100 exemption. Because the $50,000 distributed is less than DNI of $72,000, the distribution deduction is $50,000 minus the tax-exempt interest the distribution carries out.\n\n**$29,900.** This deducts all $54,000 of the taxable income in DNI ($72,000 - $18,000 of net tax-exempt interest), as if the trust had distributed all of its DNI: $83,900 - $54,000 = $29,900. The deduction starts from the $50,000 actually distributed.\n\n**$33,900.** This deducts the whole $50,000: $83,900 - $50,000. The distribution carries out $50,000 / $72,000 of each class in DNI, including $18,000 × 50,000 / 72,000 = $12,500 of tax-exempt interest, and that part is not deductible.\n\n**$46,200.** This uses the $300 exemption of a simple trust: $83,700 - $37,500. A trust whose trustee may accumulate income is complex, with a $100 exemption.\n\n**$46,400.** This is the answer. Taxable income before the distribution deduction is $40,000 + $20,000 + $30,000 - $6,000 of deductible fees - $100 = $83,900. DNI is $83,900 + $100 + $18,000 - $30,000 = $72,000. The deduction is $50,000 - $12,500 = $37,500, and $83,900 - $37,500 = $46,400.\n\nAs a check, the trust is taxed on what it keeps: the $30,000 capital gain plus the $54,000 - $37,500 = $16,500 of dividends and interest it did not carry out, less the $100 exemption, which is $46,400.",
+      "followups": [
+        "What does Sam report from his $50,000?",
+        "What if the trustee had distributed $80,000 instead?",
+        "How could the 65-day election change this result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00465.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question runs the whole computation for a complex trust: taxable income before the distribution deduction, DNI, the deduction, and taxable income. The idea behind it is that the trust is taxed on what it keeps, which is everything except the taxable income it carries out to Sam.\n\nFirst, DNI:\n\n| Step | Amount |\n|---|---:|\n| Taxable income before the distribution deduction: $40,000 + $20,000 + $30,000 - $6,000 deductible fees - $100 | $83,900 |\n| Add: exemption | 100 |\n| Add: tax-exempt interest net of its fees ($20,000 - $2,000) | 18,000 |\n| Subtract: capital gain allocated to corpus | (30,000) |\n| DNI | $72,000 |\n\nThen the deduction. DNI caps it, but the $50,000 distributed is below DNI, so the distribution is the starting point. Under the character rule, the distribution carries out a proportionate slice of every class in DNI, tax-exempt interest included: $18,000 × 50,000 / 72,000 = $12,500. That part stays tax-exempt in Sam's hands, so the trust cannot deduct it. The deduction is $50,000 - $12,500 = $37,500.\n\nTaxable income is $83,900 - $37,500 = $46,400. What stays taxed to the trust is the $30,000 corpus gain and the $16,500 of dividends and interest not carried out, less the $100 exemption. See [Income Distribution Deduction](/tcp/entity-tax-compliance/trusts#income-distribution-deduction).",
+      "followups": [
+        "Would the answer change if the fees were charged to corpus?",
+        "What if the gain were allocated to income?",
+        "How is the $2,000 of fees tied to tax-exempt interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00465.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the trust.** The trustee may accumulate income, so it is complex: $100 exemption.\n2. **Find the deductible fees.** $8,000 - $2,000 allocable to tax-exempt interest = $6,000.\n3. **Compute taxable income before the distribution deduction.** $40,000 + $20,000 + $30,000 - $6,000 - $100 = $83,900.\n4. **Compute DNI.** $83,900 + $100 + ($20,000 - $2,000) - $30,000 = $72,000.\n5. **Find the tax-exempt part of the distribution.** $50,000 is less than DNI, so it carries out $50,000 / $72,000 of each class: $18,000 × 50,000 / 72,000 = $12,500 of tax-exempt interest.\n6. **Compute the distribution deduction.** $50,000 - $12,500 = $37,500.\n7. **Compute taxable income.** $83,900 - $37,500 = $46,400.\n\nThe answer is $46,400.\n\nCheck it from the other side: the trust keeps the $30,000 gain and $54,000 - $37,500 = $16,500 of taxable dividends and interest, and $30,000 + $16,500 - $100 = $46,400. When both routes agree, the computation is sound.",
+      "followups": [
+        "What if the trust had distributed nothing?",
+        "How much of Sam's distribution is tax-free?",
+        "What if the instrument required all income to be paid out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00465.mcq-explain-choices": 1,
+    "MCQ-TCP-00465.mcq-concept": 1,
+    "MCQ-TCP-00465.mcq-steps": 1
+  }
+}

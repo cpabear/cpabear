@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00545",
+  "hash": "3ec9a5a84bf3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00545.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. A gift card is a prepayment, so Cub recognizes revenue as cards are redeemed. Because the state's unclaimed property law requires Cub to remit unredeemed balances, Cub does not expect to be entitled to breakage, and it never recognizes breakage as revenue.\n\n**$45,000.** This is the answer: revenue equals the $45,000 of cards redeemed.\n\n**$50,000.** This recognizes breakage in proportion to redemptions. Redemptions are $45,000 ÷ $90,000 = 50% of the cards expected to be redeemed, so this adds 50% × $10,000 = $5,000. That method applies only when the entity expects to be entitled to the breakage, and Cub must remit it to the state.\n\n**$55,000.** This recognizes all $10,000 of expected breakage in Year 1. Cub is not entitled to breakage at all, and even an entity that is would recognize it in proportion to redemptions, not all at once.\n\n**$100,000.** This recognizes the cards as revenue when sold. The cash received for a gift card is a contract liability until the card is redeemed.\n\nAt December 31, Year 1, Cub reports $100,000 - $45,000 = $55,000 of liabilities for the unredeemed cards.\n\n```journal\nDr. Contract liability[l] 45,000\nCr. Revenue[r] 45,000\n```",
+      "followups": [
+        "What happens to the $10,000 Cub expects to go unredeemed?",
+        "What if no unclaimed property law applied?",
+        "How would loyalty points differ from these gift cards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00545.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A **gift card** is a prepayment for future goods or services, so the cash Cub receives is a **contract liability**, and revenue is recognized when Cub transfers goods or services in exchange for the cards. Some cards are never redeemed; that amount is **breakage**. What happens to breakage depends on who ends up with it:\n\n| Situation | Breakage |\n|---|---|\n| Entity expects to be entitled to breakage | Revenue in proportion to the pattern of redemptions |\n| Entity does not expect to be entitled to it | Revenue only when the chance of redemption becomes remote |\n| Entity must remit unredeemed amounts to a state under unclaimed property laws | Never revenue: a liability |\n\nThe idea: breakage is revenue only if the entity keeps the money. If a law sends unredeemed balances to the state, the money was never Cub's to keep.\n\nCub sold $100,000 of cards, and customers redeemed $45,000 in Year 1. That $45,000 is revenue. The $10,000 Cub expects to go unredeemed must be remitted to the state, so none of it is revenue, now or later. At December 31, Year 1, Cub reports $55,000 of liabilities for the unredeemed cards. See [Customer Options and Gift Cards](/far/special-topics-and-transactions/revenue-recognition#customer-options-and-gift-cards).",
+      "followups": [
+        "How would breakage work without the unclaimed property law?",
+        "Why is gift card cash a contract liability?",
+        "What journal entry records the gift card sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00545.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the sales as a liability.** The $100,000 of cards is a prepayment: a contract liability, not revenue.\n2. **Recognize redemptions.** Customers redeemed $45,000 of cards, so Cub recognizes $45,000 of revenue.\n3. **Check entitlement to breakage.** The unclaimed property law requires Cub to remit unredeemed balances to the state, so Cub is not entitled to breakage.\n4. **Recognize no breakage.** The $10,000 expected to go unredeemed is never Cub's revenue.\n5. **Answer.** Revenue for Year 1 is $45,000. Liabilities at year-end are $100,000 - $45,000 = $55,000.\n\nOn the exam, check the gift card facts for an unclaimed property law before computing any breakage. If one applies, revenue is simply the cards redeemed.",
+      "followups": [
+        "What revenue would Cub report if it kept breakage?",
+        "What entry records the $45,000 of redemptions?",
+        "How does breakage work for loyalty points?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00545.mcq-explain-choices": 1,
+    "MCQ-FAR-00545.mcq-concept": 1,
+    "MCQ-FAR-00545.mcq-steps": 1
+  }
+}

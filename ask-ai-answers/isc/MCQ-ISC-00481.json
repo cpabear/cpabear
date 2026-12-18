@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00481",
+  "hash": "ab60b7a93a04",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00481.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is monitoring. The monitoring section of an acceptable use policy gives notice that the organization may monitor use of its systems, including email, so users know not to expect privacy there.\n\n**Scope.** The scope section says who the policy applies to and which systems it covers. Kodiak's policy applies to all employees and contractors, so it covers this employee, but scope does not tell anyone that their use may be watched.\n\n**Monitoring.** This is the answer. Notice of monitoring is what supports a review like Kodiak's. An employee who has been told the organization may monitor its systems cannot fairly claim she expected her company email to be private.\n\n**Permitted use.** Permitted use says what business and personal use is allowed. Allowing limited personal use does not make that use private. Whether Kodiak may review it is a monitoring question, and the employee's point about personal use is there to tempt this choice.\n\n**Consequences.** The consequences section sets out discipline for violations. It applies after a review finds a violation, such as sending price lists to a competitor, and does not give notice of the review itself.\n\nEach section of the policy answers a different question. The employee's objection is \"I never agreed to have my email read,\" and the section that answers that objection is monitoring.",
+      "followups": [
+        "What else belongs in the security responsibilities section?",
+        "Does an AUP need to cover contractors' devices?",
+        "How would Kodiak discipline the employee under the policy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00481.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a technology acceptable use policy (AUP) contains and what each section does.\n\nAn AUP sets the rules for how employees and other users may use the organization's technology: computers, networks, email, internet access, and mobile devices. It sets clear expectations, reduces security and legal risk, supports compliance, and gives the organization a basis for discipline when the rules are broken. The chapter lists its sections:\n\n| Section | What it covers |\n|---|---|\n| Scope | Who the policy applies to and which systems |\n| Permitted use | Business use and any allowed personal use |\n| Prohibited activities | Such as installing unauthorized software, illegal downloads, harassment |\n| Security responsibilities | Password rules, locking screens, reporting suspected incidents |\n| Monitoring | Notice that the organization may monitor use of its systems |\n| Consequences | Discipline for violations |\n\nKodiak's security team reviewed an employee's company email on suspicion that she was sending confidential price lists to a competitor. Her objection is that she never agreed to have her email read. The section whose job is to give that notice in advance is monitoring. Scope only confirms the policy covers her, permitted use only says what she may do, and consequences come into play after a violation is found. So the monitoring section should have told her that Kodiak may review her use of its systems. See [Technology Acceptable Use Policies](/isc/security/mitigation#technology-acceptable-use-policies).",
+      "followups": [
+        "Which section would ban installing unauthorized software?",
+        "How does a BYOD policy extend the AUP?",
+        "Why does an AUP give a basis for discipline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00481.mcq-explain-choices": 1,
+    "MCQ-ISC-00481.mcq-concept": 1,
+    "MCQ-ISC-00481.mcq-remember": 1
+  }
+}

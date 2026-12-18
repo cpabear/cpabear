@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00115",
+  "hash": "0c4bdcfab4d0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00115.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $77,000. The required annual payment is the lesser of 90% of the 2026 tax or 110% of the 2025 tax. The 110% figure is known now, $77,000, and it caps the requirement however large the 2026 tax turns out to be.\n\n**$63,000.** This takes 90% of the 2025 tax: 90% × $70,000. It mixes the two tests. The 90% test applies to the current year's tax; the prior-year test is 100% of last year's tax, or 110% when last year's AGI exceeded $150,000.\n\n**$70,000.** This uses 100% of the 2025 tax. Marlo's 2025 AGI of $180,000 exceeded $150,000, so the prior-year safe harbor is 110%.\n\n**$72,000.** This is 90% of the projected tax: 90% × $80,000. It is enough only if the K-1 estimate holds. If the tax reaches $100,000, 90% of it is $90,000, the prior-year test of $77,000 becomes the requirement, and $72,000 falls short.\n\n**$77,000.** This is the answer: 110% × $70,000 = $77,000. Because the required payment is the lesser of the two tests, it can never exceed $77,000. Paid in four equal, timely installments of $19,250, it avoids the penalty whatever the K-1 shows.",
+      "followups": [
+        "What if the K-1 brought the tax down to $70,000?",
+        "Does the safe harbor limit the tax Marlo owes?",
+        "How much would Marlo owe with the return at $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00115.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to use the estimated tax safe harbors when the current-year projection is uncertain.\n\nThe idea: the required annual payment is the lesser of two figures. One depends on this year's tax, which is only as good as the projection. The other depends on last year's tax, which is already known. When a projection rests on a large judgment item, the prior-year figure is the one a client can rely on, because the \"lesser of\" rule means the requirement can never exceed it.\n\n| Test | If the K-1 matches the estimate | If the tax reaches $100,000 |\n|---|---:|---:|\n| 90% of the 2026 tax | $72,000 | $90,000 |\n| 110% of the 2025 tax (2025 AGI over $150,000) | 77,000 | 77,000 |\n| Required annual payment (the lesser) | 72,000 | 77,000 |\n\nPaying $72,000 works in the first column but not the second. Paying $77,000 works in both: in the first it is more than enough, and in the second it is exactly enough. So the least amount that is safe in every case is $77,000, paid in four equal installments of $19,250.\n\nThe safe harbor avoids the penalty, not the tax: if the tax reaches $100,000, Marlo still owes the balance with the return. See [Paying Enough During the Year](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year).",
+      "followups": [
+        "Why does extra withholding help more than a late estimate?",
+        "What if Marlo's 2025 AGI were $140,000?",
+        "When is it safe to rely on the 90% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00115.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the prior-year test.** 2025 AGI of $180,000 exceeded $150,000, so use 110%: 110% × $70,000 = $77,000.\n2. **Compute the current-year test at the projection.** 90% × $80,000 = $72,000.\n3. **Compute it at the worst case.** 90% × $100,000 = $90,000.\n4. **Find the requirement in each case.** Projection holds: the lesser of $72,000 or $77,000 is $72,000. Worst case: the lesser of $90,000 or $77,000 is $77,000.\n5. **Pick the amount that covers both.** $77,000 meets the requirement in every case; $72,000 does not.\n\nAnswer: $77,000.\n\nWhen a question asks for a payment that is safe whatever an uncertain item shows, start from the prior-year safe harbor: it is fixed, and the requirement can never exceed it.",
+      "followups": [
+        "How much is each of Marlo's installments?",
+        "What if the worst case were only $84,000?",
+        "Could extra December withholding fix a short installment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00115.mcq-explain-choices": 1,
+    "MCQ-TCP-00115.mcq-concept": 1,
+    "MCQ-TCP-00115.mcq-steps": 1
+  }
+}

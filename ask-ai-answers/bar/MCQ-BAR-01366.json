@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01366",
+  "hash": "7e0da6ab5f3d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01366.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that there is about a 14% chance of a negative NPV, if the inputs are sound. A Monte Carlo simulation estimates probabilities from the share of trials with each result, and its answer is only as good as the distributions behind it.\n\n**Negative cash flows in 14% of its five years.** Each trial computes the NPV of the whole five-year project with one set of drawn inputs. The 1,400 negative trials are 14% of the possible outcomes for the project as a whole, not 14% of its years. A trial with a negative NPV may have positive cash flows every year that are simply too small to earn the required return.\n\n**About a 14% chance of a negative NPV, if the inputs are sound.** Each trial is one possible outcome, so 1,400 ÷ 10,000 = 14% estimates the probability that the project fails to earn its required return. The condition matters: the distributions and the links between inputs are the analyst's estimates.\n\n**More trials would make the 14% reliable, whatever the inputs.** More trials only make the estimate settle more closely on what the inputs imply. If a distribution is too narrow, or the inputs that move together in a recession are linked wrongly, a million trials give a precise-looking but unreliable answer.\n\n**Reject, because 1,400 trials lost money.** A simulation informs the decision rather than making it. The average NPV is $65,000, and management must judge whether a 14% chance of losing value is acceptable, just as it would weigh the worst case in a scenario analysis.",
+      "followups": [
+        "How does simulation differ from base, best, and worst cases?",
+        "Why must the analyst link volume and the mix?",
+        "What else can I read from the distribution of NPVs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01366.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to read the output of a Monte Carlo simulation.\n\nThe idea: three scenarios are a coarse picture of risk, and a simulation fills it in. The analyst gives each uncertain input a probability distribution, specifies which inputs move together, and lets a computer draw a value for every input, compute the NPV, and repeat thousands of times. The result is a distribution of NPVs, from which the analyst reads the average, the spread, and the probability of any result.\n\nThe rules for reading it:\n\n- The share of trials with a result estimates its probability. Each trial is one possible outcome of the whole project.\n- The estimate is only as good as the inputs. The distributions and the links between inputs are estimates, so poor inputs produce a precise-looking but unreliable answer, however many trials are run.\n- The result informs the decision; management still decides whether the risk is acceptable.\n\nFor Kodiak, 1,400 of 10,000 trials produced a negative NPV, so the estimated probability that the project fails to earn its required return is about 14%, with an expected NPV of about $65,000. Linking volume and the mix was the right step, since they move together in a recession. What Kodiak cannot do is treat 14% as a certainty, or let it make the decision.\n\nSee [Monte Carlo Simulation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#monte-carlo-simulation).",
+      "followups": [
+        "What happens if linked inputs are drawn independently?",
+        "How many trials does a simulation need?",
+        "Is a 14% chance of loss usually acceptable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01366.mcq-explain-choices": 1,
+    "MCQ-BAR-01366.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01776",
+  "hash": "c180f8f8ae30",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01776.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is restricted net position, because the hotel tax ordinance's own restriction is still legally enforceable. Each restriction from enabling legislation is judged on its own.\n\n**Unrestricted, since the 911 conclusion extends to all enabling legislation.** The 911 fee restriction failed because the city spent the fee on streets and concluded that no one could compel it to do otherwise. That conclusion may prompt the city to review its other enabling legislation, but it does not decide those reviews. The hotel tax has been spent as required, and nothing suggests its restriction cannot be enforced.\n\n**Unrestricted, since self-imposed restrictions never qualify.** Enabling legislation is the one way a government can restrict resources by its own action. A restriction it imposes qualifies when the legislation authorizes the government to levy or charge for resources and includes a legally enforceable requirement that they be used only for the purposes it names.\n\n**Committed net position.** Committed is a fund balance classification, not a component of net position. Net position has three components: net investment in capital assets, restricted, and unrestricted. A legally enforceable restriction from enabling legislation belongs in restricted.\n\n**Restricted, since its own restriction is still legally enforceable.** This is the answer. The $400,000 of unspent hotel tax is restricted net position, and it is part of the amount the notes disclose as restricted by enabling legislation. The 911 fee resources, by contrast, are now unrestricted net position, even though that ordinance has not been repealed.",
+      "followups": [
+        "Who must be able to enforce an enabling legislation restriction?",
+        "Which restrictions are left out of the enabling legislation disclosure?",
+        "Does a council resolution ever create restricted net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01776.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how far a failed enabling legislation restriction reaches.\n\nThe idea: most restrictions come from outside the government, from grantors, creditors, or other governments. Enabling legislation is the exception, the one way a government restricts resources by its own action. Because a government could simply undo a restriction it made, GASB 46 sets a firm test, and the test is applied to each piece of legislation.\n\nThe rule: enabling legislation restricts net position if it authorizes the government to levy or charge for resources and requires that they be used only for the purposes it names, and that requirement is legally enforceable, meaning an external party such as citizens, a public interest group, or the courts could compel the government to honor it. If the government spends the resources on something else, it must reevaluate whether the restriction is still enforceable. If it concludes it is not, the resources raised under that legislation become unrestricted. That conclusion may prompt a review of other restrictions, but it does not decide them.\n\nApplied to Bear City: the 911 fee failed the test after the city spent it on streets, so those resources are unrestricted. The hotel tax is a separate ordinance, spent only on tourism, and nothing in the 911 review bears on it. Its restriction remains enforceable, so the $400,000 stays restricted net position and is included in the note disclosure of net position restricted by enabling legislation.\n\nSee [Restrictions From Enabling Legislation](/bar/governmental-transactions-and-items/net-position-and-components#restrictions-from-enabling-legislation).",
+      "followups": [
+        "Is a state motor fuel tax restriction in this disclosure?",
+        "Must the 911 ordinance be repealed before reporting it unrestricted?",
+        "What makes a restriction legally enforceable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01776.mcq-explain-choices": 1,
+    "MCQ-BAR-01776.mcq-concept": 1
+  }
+}

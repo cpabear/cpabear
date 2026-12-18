@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00537",
+  "hash": "1521c8ff61a2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00537.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. The wash sale rule disallows a loss only to the extent the shares are replaced. Abe's loss is $15,000 - $9,000 = $6,000 on 300 shares, or $20 a share. He bought back 100 shares 15 days later, so the loss on those 100 shares, 100 × $20 = $2,000, is disallowed. The loss on the other 200 shares, 200 × $20 = $4,000, is allowed.\n\n**$0.** This disallows the whole loss. Abe replaced only 100 of the 300 shares, so only a third of the loss is disallowed.\n\n**$2,000.** This is the loss on the 100 shares Abe bought back. That part is disallowed and added to their basis, $3,200 + $2,000 = $5,200; it is the opposite of the amount asked for.\n\n**$4,000.** This is the answer: the loss on the 200 shares not replaced.\n\n**$6,000.** This allows the whole loss, as if buying back fewer shares than were sold escaped the rule. A purchase of 100 shares within 30 days makes a wash sale of 100 of the shares sold.\n\nThe $12,000 long-term capital gain does not change the allowed amount. It only shows that the $3,000 annual limit on a net capital loss will not cut into the $4,000, since the gain absorbs it. The $3,200 price of the new shares sets their basis but does not affect the loss on the sale.",
+      "followups": [
+        "What is the holding period of the 100 new shares?",
+        "What if Abe had bought 300 shares back?",
+        "Would his wife's purchase of 100 shares change anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00537.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a partial replacement under the wash sale rule.\n\nThe rule's purpose is to deny a loss to a taxpayer who keeps the same investment. When the taxpayer buys back only some of the shares, he has kept only part of the investment, so only part of the loss is disallowed. The loss is split per share: the loss on the number of shares bought back is disallowed and added to their basis, and the loss on the rest is deductible.\n\n| | Shares | Loss at $20 a share | Treatment |\n|---|---:|---:|---|\n| Replaced within 30 days | 100 | $2,000 | Disallowed, added to new basis |\n| Not replaced | 200 | 4,000 | Allowed |\n| Total | 300 | $6,000 | |\n\nAbe's loss is $15,000 - $9,000 = $6,000, or $20 a share. He bought 100 identical shares on October 25, 15 days after the sale, so the loss on those 100 shares is disallowed and the new shares' basis becomes $3,200 + $2,000 = $5,200. The loss on the other 200 shares, $4,000, is allowed. With his $12,000 gain to absorb it, the $3,000 limit on a net capital loss does not come into play. See [Partial Replacements and Purchases by a Spouse](/reg/taxation-of-individuals/loss-limitations#partial-replacements-and-purchases-by-a-spouse).",
+      "followups": [
+        "What if Abe bought the 100 shares in his IRA?",
+        "Is a competitor's stock substantially identical?",
+        "What if Abe had no capital gains in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00537.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the total loss.** $9,000 proceeds - $15,000 basis = a $6,000 loss.\n2. **Put it per share.** $6,000 ÷ 300 shares = $20 a share.\n3. **Check the window.** October 10 to October 25 is 15 days, within 30 days after the sale, and the stock is identical. It is a wash sale for the shares bought back.\n4. **Disallow the loss on the replaced shares.** 100 × $20 = $2,000, added to the new shares' basis: $3,200 + $2,000 = $5,200.\n5. **Allow the rest.** 200 × $20 = $4,000.\n6. **Check the annual limit.** The $12,000 long-term gain absorbs the $4,000 loss, so the $3,000 limit on a net capital loss does not apply.\n\nThe answer is $4,000.\n\nOn the exam, when the shares bought back are fewer than the shares sold, compute the loss per share first. It turns the split into two multiplications.",
+      "followups": [
+        "What if Abe had bought 150 shares back?",
+        "What would the new basis be if Abe paid $2,800?",
+        "How does the $4,000 net against his long-term gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00537.mcq-explain-choices": 1,
+    "MCQ-REG-00537.mcq-concept": 1,
+    "MCQ-REG-00537.mcq-steps": 1
+  }
+}

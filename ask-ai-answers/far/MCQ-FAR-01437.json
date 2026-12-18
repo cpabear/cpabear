@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01437",
+  "hash": "41a2d0849e67",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01437.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 10.0%. Net profit margin, or return on sales, divides net income, the profit after every expense including taxes, by net sales.\n\n**9.6%.** This divides net income of $200,000 by gross sales of $2,080,000. Returns and allowances reduce the revenue Panda keeps, so the margin is measured on net sales of $2,000,000.\n\n**10.0%.** Net sales are $2,080,000 - $80,000 = $2,000,000. Operating income is $2,000,000 - $1,200,000 - $500,000 = $300,000. Income before taxes is $300,000 - $50,000 = $250,000, income tax is 20% × $250,000 = $50,000, and net income is $200,000. $200,000 ÷ $2,000,000 = 10.0%.\n\n**12.5%.** This divides income before taxes of $250,000 by net sales. Income tax is an expense like any other, so net income comes after it.\n\n**15.0%.** This divides operating income of $300,000 by net sales, which stops before interest and taxes. Net profit margin follows the income statement all the way to the bottom line.\n\nEach figure divides a different line of the income statement by net sales:\n\n| Line | Amount | Share of net sales |\n|---|---:|---:|\n| Gross profit | $800,000 | 40.0% |\n| Operating income | $300,000 | 15.0% |\n| Income before taxes | $250,000 | 12.5% |\n| Net income | $200,000 | 10.0% |",
+      "followups": [
+        "How does net profit margin differ from return on assets?",
+        "How does net profit margin fit into DuPont analysis?",
+        "What if Panda's tax rate were 25%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01437.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the net profit margin, also called return on sales. It answers: of each dollar of sales, how much is left as profit after every expense, including cost of goods sold, operating expenses, interest, and income taxes?\n\nThe rule: net profit margin = net income ÷ net sales. Two details matter. The numerator is net income, the bottom line, not a subtotal like operating income. The denominator is net sales, after returns and allowances.\n\nApplied to Panda, build the income statement first:\n\n- Net sales: $2,080,000 - $80,000 = $2,000,000.\n- Gross profit: $2,000,000 - $1,200,000 = $800,000.\n- Operating income: $800,000 - $500,000 = $300,000.\n- Income before taxes: $300,000 - $50,000 = $250,000.\n- Net income: $250,000 × (1 - 0.20) = $200,000.\n\nThe margin is $200,000 ÷ $2,000,000 = 10.0%: Panda keeps 10 cents of profit from each sales dollar. In DuPont analysis, this margin is the profitability lever, multiplied by total asset turnover and the equity multiplier to give ROE.\n\nSee [Net Profit Margin](/far/specialized-reporting/financial-ratio-analysis#net-profit-margin) in the chapter, and [Gross Profit Margin](/far/specialized-reporting/financial-ratio-analysis#gross-profit-margin) for the margin before operating expenses.",
+      "followups": [
+        "How is gross profit margin different from net profit margin?",
+        "What if Panda had no interest expense?",
+        "How would higher operating expenses change the margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01437.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net sales.** $2,080,000 - $80,000 = $2,000,000.\n2. **Operating income.** $2,000,000 - $1,200,000 - $500,000 = $300,000.\n3. **Income before taxes.** $300,000 - $50,000 = $250,000.\n4. **Net income.** $250,000 - (20% × $250,000) = $250,000 - $50,000 = $200,000.\n5. **Margin.** Divide by net sales, not the $2,080,000 of gross sales: $200,000 ÷ $2,000,000 = 10.0%.\n\nThe net profit margin is 10.0%. On the exam, build the income statement line by line down to net income before you divide, and always divide by net sales.",
+      "followups": [
+        "What would the margin be with a 30% tax rate?",
+        "What is Panda's times interest earned ratio?",
+        "Why are returns subtracted from sales first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01437.mcq-explain-choices": 1,
+    "MCQ-FAR-01437.mcq-concept": 1,
+    "MCQ-FAR-01437.mcq-steps": 1
+  }
+}

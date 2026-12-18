@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01442",
+  "hash": "eacbcef59ff6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01442.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the control exists and the entity is using it. \"Placed in operation\" is the older standards' phrase for what today's standards call implemented.\n\n**It operated effectively throughout the period under audit.** This describes operating effectiveness, a different and broader conclusion. It requires tests of controls across the period, such as inspecting evidence of the control for a sample of months. A control can be in use today and still have failed in March.\n\n**It is capable of preventing or detecting a material misstatement.** This describes effective design: whether the control, if performed as described, would prevent or detect a material misstatement. A control can be well designed on paper and still not be in use, which is why design and implementation are separate questions.\n\n**It is described in the entity's written policies and procedures.** A written policy shows how the control is supposed to work, not that anyone performs it. Policies are often the starting point for the auditor's understanding, but they do not establish implementation.\n\n**It exists and the entity is using it.** This is the answer. Placed in operation and implemented mean the same thing. Under both AICPA and PCAOB standards, inquiry alone never establishes it, so the old program's step calls for observation, inspection of evidence that the control was performed, or reperformance, which a walkthrough usually provides.\n\n| Question | Term |\n|---|---|\n| Could the control prevent or detect a material misstatement? | Design |\n| Does the control exist, and is the entity using it? | Implementation (placed in operation) |\n| Did the control work throughout the period? | Operating effectiveness |\n\nThe 200 sales returns a month do not affect the answer.",
+      "followups": [
+        "What procedures establish that a control is implemented?",
+        "Can a walkthrough show operating effectiveness?",
+        "Must implementation be evaluated if no reliance is planned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01442.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the vocabulary of control evaluation: design, implementation, and operating effectiveness, and the older phrase \"placed in operation.\"\n\nIn plain English, the auditor asks three different questions about a control. Would it work if performed? Is it actually being performed? Did it work all year? Each question has its own name, and the exam expects you to keep them apart.\n\nThe rule:\n\n- **Design:** whether the control, alone or with others, is capable of preventing, or detecting and correcting, a material misstatement.\n- **Implementation:** whether the control exists and the entity is using it. Older standards called this \"placed in operation.\" Under both AICPA and PCAOB standards, inquiry alone never establishes it; the auditor adds observation, inspection, or reperformance.\n- **Operating effectiveness:** whether the control operated as designed throughout the period, which takes tests of controls.\n\nAU-C 315 requires the auditor to evaluate design and determine implementation for each identified control, in every audit. Operating effectiveness is tested only when the auditor plans to rely on a control or substantive procedures alone are not enough.\n\nApplied to Kodiak: the old template's step about controls over sales returns being \"placed in operation\" asks the implementation question. The staff should confirm that the controls exist and are being used, for example by inspecting evidence that a recent return was approved, not just by asking or by reading the returns policy.\n\nSee [What the Standards Require](/aud/internal-control/business-processes-and-walkthroughs#what-the-standards-require).",
+      "followups": [
+        "Why isn't a written policy evidence of implementation?",
+        "Which controls must be evaluated for implementation?",
+        "When does the auditor test operating effectiveness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01442.mcq-explain-choices": 1,
+    "MCQ-AUD-01442.mcq-concept": 1
+  }
+}

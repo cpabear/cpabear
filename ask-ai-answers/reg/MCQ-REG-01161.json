@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01161",
+  "hash": "be698065bc7b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01161.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Not deductible, though the activity's gross income is taxable.\" Once an activity is not engaged in for profit, its gross income is fully taxable as other income, and its expenses are not deductible at all.\n\n**Deductible in full, creating a loss.** This treats the clock restoration as a business. Only an activity engaged in for profit can produce a loss that offsets other income, so a hobby's expenses can never shelter Ike's income from practicing law.\n\n**Deductible up to the activity's gross income.** This is the old limit. Before 2018, hobby expenses were deductible up to the hobby's income, as miscellaneous itemized deductions. That category was suspended for 2018 through 2025, and OBBBA eliminated it permanently, so the limit no longer yields any deduction.\n\n**Deductible above 2% of AGI.** This is the 2% floor that applied to miscellaneous itemized deductions before 2018. With that category gone for good, itemizing does not help Ike.\n\n**Not deductible, though gross income is taxable.** This is the answer. Ike's gross income from the activity is $5,000 of sales less the $2,000 cost of the clocks sold, or $3,000, and he reports it as other income on Schedule 1. The cost of goods sold is not an expense deduction but a reduction of gross receipts, so it still counts. The $6,000 of tools, workshop rent, and travel produces no deduction.\n\nThe result is lopsided: the activity lost $3,000 overall ($5,000 - $2,000 - $6,000), yet it adds $3,000 to Ike's income.",
+      "followups": [
+        "How does an activity become presumed to be for profit?",
+        "Which factors show a profit motive?",
+        "Does the presumption differ for horse breeding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01161.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the hobby loss rule of §183. The idea is that the tax law lets businesses deduct their losses against other income, but it does not want taxpayers to turn pastimes into tax shelters. So when an activity is not engaged in for profit, its losses cannot reduce other income.\n\nThe rule: whether there is a profit motive depends on all the facts, weighed through nine factors, with a presumption of profit motive for an activity that shows a profit in 3 of the last 5 years (2 of 7 for horses). Once an activity is a hobby, its gross income is fully taxable as other income on Schedule 1, and its expenses are not deductible at all. For a hobby that sells goods, gross income is sales minus the cost of the goods sold, because that cost reduces gross receipts rather than being deducted. Before 2018, hobby expenses were miscellaneous itemized deductions subject to the 2% floor; that category was suspended for 2018 through 2025, and OBBBA eliminated it permanently.\n\nApplied to Ike: his clock restoration is not engaged in for profit. His gross income from it is $5,000 - $2,000 = $3,000, which is taxable. The $6,000 of tools, workshop rent, and travel is not deductible, whether he itemizes or not, so the activity adds $3,000 to his income even though it lost money.\n\nThe chapter covers the factors and the treatment in [Hobby Losses (§183)](/reg/taxation-of-individuals/loss-limitations#hobby-losses-183).",
+      "followups": [
+        "What if Ike's activity were engaged in for profit?",
+        "Can Ike prove a profit motive without the presumption?",
+        "Why does cost of goods sold still reduce hobby income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01161.mcq-explain-choices": 1,
+    "MCQ-REG-01161.mcq-concept": 1
+  }
+}

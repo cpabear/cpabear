@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00819",
+  "hash": "dc8b9abbb475",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00819.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is permissions that limit which users can open the server's files. The operating system authenticates users and enforces file permissions and security settings on the computer it manages, so file permissions are an operating system control.\n\n**Edit checks on journal entries.** These run in the general ledger application's entry screens. The application checks the data users key in; the operating system never looks at the fields of a journal entry. The mistake is treating every control on the server as an operating system control.\n\n**Permissions on the server's files.** This is the answer. The operating system decides who can sign in to the server and which files each account may open, change, or delete. That is why an auditor asks whether the server follows least privilege and whether operating system logging is turned on.\n\n**Rules that block outside traffic.** Allowing or blocking traffic according to predefined rules is what a firewall does. The firewall is network infrastructure, which screens traffic before it reaches the server.\n\n**Rules in the database.** The database management system stores the application's data, enforces rules on it, and controls access to it. It is middleware, the layer between the operating system and the application, so a rule that rejects entries for accounts not on file is a DBMS control.\n\n| Control | Layer that enforces it |\n|---|---|\n| Edit checks on entry screens | Application |\n| Rules on stored data | Middleware (DBMS) |\n| File permissions | Operating system |\n| Traffic rules at the network edge | Network infrastructure (firewall) |",
+      "followups": [
+        "Why do auditors care about operating system logs?",
+        "How can a server administrator bypass application controls?",
+        "What does least privilege mean at the operating system level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00819.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an operating system does and why controls live there. An operating system is the software that manages a computer's hardware and provides services to the applications running on it. Windows and Linux run most servers.\n\nFor an auditor, the operating system is a control layer of its own. It authenticates users, enforces file permissions and security settings, and produces the logs that show who did what. It is also a common point of attack: an unpatched operating system, or one left with default settings, can expose every application running on it. Other controls sit at other layers. The application checks the data entered on its screens, the database management system enforces rules on stored data, and the firewall filters network traffic.\n\nApplied to Kodiak: the general ledger application runs on a Linux server. Of the four controls, only the permissions on the server's files are enforced by Linux itself. The edit checks belong to the application, the database rules to the DBMS, and the traffic rules to the firewall. Sorting controls this way tells the auditor where each one must be tested, and it shows why weak operating system settings matter: someone with broad rights on the server could reach the ledger's files without going through the application.\n\nSee [Operating Systems](/isc/information-systems/it-infrastructure#operating-systems), and the layers in [Middleware and the Technology Stack](/isc/information-systems/it-infrastructure#middleware-and-the-technology-stack).",
+      "followups": [
+        "What risks come from leaving default operating system settings?",
+        "Which layer sits between the operating system and the application?",
+        "Does patching the operating system protect the application too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00819.mcq-explain-choices": 1,
+    "MCQ-ISC-00819.mcq-concept": 1
+  }
+}

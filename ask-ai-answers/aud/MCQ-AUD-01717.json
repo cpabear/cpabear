@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01717",
+  "hash": "e0dc033b73c2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01717.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0.15. An issuer report qualified for a departure from GAAP states the effects for each period, and the Year 2 effect comes only from the increase in the write-down during Year 2, after income taxes.\n\n**$0.15.** This is the answer. Year 2 cost of sales rises by $1,200,000 - $800,000 = $400,000. Net income falls by 75% of that, $300,000, and $300,000 ÷ 2,000,000 shares = $0.15.\n\n**$0.20.** This divides the $400,000 pretax increase in cost of sales by the shares and forgets the tax effect. Income taxes would fall by $100,000, so net income falls by only $300,000.\n\n**$0.30.** This is the Year 1 decrease: the $800,000 write-down needed at the end of Year 1 is $600,000 after tax, or $0.30 per share. It belongs to the earlier period.\n\n**$0.45.** This uses the cumulative write-down at December 31, Year 2: $1,200,000 × 75% = $900,000, or $0.45 per share. That is the decrease in retained earnings at the end of Year 2, and $600,000 of it arose in Year 1.\n\n| Decrease in | Year 2 | Year 1 |\n|---|---|---|\n| Inventories (year-end) | $1,200,000 | $800,000 |\n| Retained earnings, net of tax (year-end) | $900,000 | $600,000 |\n| Net income (for the year) | $300,000 | $600,000 |\n| Earnings per share (for the year) | $0.15 | $0.30 |\n\nThe reported net income of $3,600,000 does not enter the computation.",
+      "followups": [
+        "How would the nonissuer version describe these effects?",
+        "What if Polar's tax rate were 21%?",
+        "Why is the qualification not an adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01717.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a qualified report quantifies the effects of a departure from GAAP, period by period. The idea is that users should learn not just that the statements are wrong but by how much, for each balance sheet date and each year presented.\n\nThe rule: when the auditor qualifies the opinion for a departure, the report explains it and states its effects when they can be determined. In the issuer version, AS 3105 places that explanation in a separate paragraph right after the opinion paragraph, and the sample states the decreases in inventories and in retained earnings, net of income taxes, at each year-end, and in net income and earnings per share for each year.\n\nThe key to the numbers is that balance sheet effects are cumulative and income statement effects are not. The write-down needed at December 31, Year 2, includes the $800,000 that was already needed at the end of Year 1. Only the $400,000 increase belongs to Year 2 cost of sales. After the 25% tax effect, Year 2 net income falls by $300,000, and with 2,000,000 shares, earnings per share falls by $0.15. Year 1's own effect is $600,000, or $0.30 per share, because no write-down was needed a year earlier.\n\nSee [Qualified Opinion: Material Misstatement](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-material-misstatement) for the sample reports.",
+      "followups": [
+        "Where does the nonissuer report put the quantified effects?",
+        "By how much would Year 2 income taxes decrease?",
+        "Does the qualified issuer report keep its critical audit matters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01717.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the Year 2 increase in the write-down.** The write-down grows from $800,000 at the end of Year 1 to $1,200,000 at the end of Year 2: $1,200,000 - $800,000 = $400,000. This is the increase in Year 2 cost of sales.\n2. **Take out the tax effect.** Income taxes fall by $400,000 × 25% = $100,000, so net income falls by $400,000 - $100,000 = $300,000.\n3. **Divide by the shares.** $300,000 ÷ 2,000,000 shares = $0.15 per share.\n4. **Set aside what the rule does not use.** The reported net income of $3,600,000 does not change the decrease.\n\nYear 2 earnings per share would be decreased by $0.15. On the exam, write the write-down at each year-end on its own line, subtract to get each year's income effect, and only then apply the tax rate and the share count.",
+      "followups": [
+        "What would the Year 1 earnings per share decrease be?",
+        "How much would retained earnings decrease at December 31, Year 2?",
+        "What if $300,000 had been needed a year earlier?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01717.mcq-explain-choices": 1,
+    "MCQ-AUD-01717.mcq-concept": 1,
+    "MCQ-AUD-01717.mcq-steps": 1
+  }
+}

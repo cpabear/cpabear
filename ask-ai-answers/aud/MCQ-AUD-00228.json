@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00228",
+  "hash": "d24edde43be2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00228.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Revised overall materiality is 5% × $4,000,000 = $200,000, and performance materiality is 60% × $200,000 = $120,000.\n\n**$120,000.** This is the answer. The write-down leaves actual pretax income far below the $6,000,000 estimate, which would have led to a different amount had it been known at the start. So the auditor recomputes overall materiality from actual results, then applies the same 60% to get performance materiality.\n\n**$180,000.** This is the original performance materiality: 5% × $6,000,000 = $300,000, and 60% × $300,000 = $180,000. When overall materiality is lowered, performance materiality is reconsidered with it, and here the auditor keeps the same 60% of a smaller amount.\n\n**$200,000.** This is the revised overall materiality, one step short. Performance materiality is set below overall materiality, at 60% of it.\n\n**$300,000.** This is the original overall materiality, 5% of the $6,000,000 estimate. It is neither revised for actual results nor reduced to performance materiality.\n\nGrizzly's revenue of $75,000,000 is there to distract. The benchmark is pretax income, so revenue plays no part. The lower amounts call for more extensive procedures for the rest of the audit.",
+      "followups": [
+        "Do procedures already performed need to be redone?",
+        "Would income well above the estimate also call for revision?",
+        "How is the revision recorded in the working papers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00228.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests revising materiality during the audit. Materiality is set early, often from estimated or interim figures, so it may need to change. The rule: the auditor revises materiality whenever information comes to light that would have led to a different amount had it been known at the start. The common reasons are actual results that differ significantly from the estimates, new information, and changed circumstances, such as a major acquisition, disposal, or restructuring.\n\nRevising overall materiality is not the end of it. When materiality is lowered, the auditor also reconsiders performance materiality and whether the nature, timing, and extent of further procedures are still adequate. A lower materiality means more audit work, not less.\n\nFor Grizzly, the inventory write-down drops pretax income from the $6,000,000 estimate to $4,000,000, a third lower. Had Honeycomb known that at planning, it would have set different amounts, so it revises both:\n\n| Amount | Planning | Revised |\n|---|---:|---:|\n| Pretax income | $6,000,000 | $4,000,000 |\n| Overall materiality (5%) | $300,000 | $200,000 |\n| Performance materiality (60%) | $180,000 | $120,000 |\n\nProcedures designed around $180,000 may not be enough at $120,000, so Honeycomb expands its testing to match. Performance materiality is now $120,000, the answer. See [Revising Materiality During the Audit](/aud/audit-planning-and-risk-assessment/materiality#revising-materiality-during-the-audit).",
+      "followups": [
+        "What other events lead the auditor to revise materiality?",
+        "Why does lower materiality mean more audit work?",
+        "Is the planning materiality kept after the revision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00228.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether to revise.** Actual pretax income of $4,000,000 is well below the $6,000,000 estimate. Had Honeycomb known it at the start, it would have set a different amount, so it revises.\n2. **Recompute overall materiality.** 5% × $4,000,000 = $200,000.\n3. **Recompute performance materiality.** 60% × $200,000 = $120,000.\n4. **Ignore revenue.** The benchmark is pretax income, so the $75,000,000 of revenue is not used.\n\nPerformance materiality is now $120,000.\n\nThree of the choices come from stopping early or not revising: the planning amounts were 5% × $6,000,000 = $300,000 and 60% × $300,000 = $180,000, and $200,000 is the revised overall materiality before the 60% step.\n\nOn the exam, when a question asks for performance materiality, finish both steps: the first percentage gives overall materiality, and only the second gives performance materiality.",
+      "followups": [
+        "Could the auditor change the 60% when revising?",
+        "Which amount evaluates the uncorrected misstatements now?",
+        "What happens to procedures planned around $180,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00228.mcq-explain-choices": 1,
+    "MCQ-AUD-00228.mcq-concept": 1,
+    "MCQ-AUD-00228.mcq-steps": 1
+  }
+}

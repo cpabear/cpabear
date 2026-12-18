@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01016",
+  "hash": "90a710444b5b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01016.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"People with duties across the system life cycle, auditors included.\" NIST SP 800-53 is written for everyone who builds, manages, operates, or assesses systems and their controls.\n\n**Federal chief information officers and their staffs alone.** Chief information officers are in the audience, among those who manage and oversee security and privacy, along with authorizing officials and senior privacy officials. But they are one group among several. And Revision 5 wrote the controls as outcomes so that any organization, not just federal agencies, can use them.\n\n**People with duties across the system life cycle, auditors included.** This is the answer. The audience runs from system owners, developers, and engineers, through those who manage and oversee security and privacy and those who implement and operate controls, to those who assess and monitor them, such as auditors and assessors.\n\n**System owners, developers, and security engineers, but not assessors.** This is the colleague's view. The first part is right, since these people are in the audience, but the exclusion is wrong: those who assess and monitor controls are part of it.\n\n**Boards of directors that govern information and technology.** Governing I&T across the whole enterprise is the level at which COBIT 2019 works. SP 800-53 works at the level of controls, and its audience is the people responsible for systems and their controls.\n\nKodiak's status as a private company with no government contracts does not change the answer. It uses the catalog voluntarily, and its internal auditors are among the readers the publication has in mind.",
+      "followups": [
+        "Which organizations must use SP 800-53?",
+        "What is SP 800-53's stated purpose?",
+        "What does an organization do after selecting its controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01016.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the target audience of NIST SP 800-53, one of the four things the blueprint asks you to recall about it, along with its purpose, applicability, and organizational responsibilities.\n\n**The idea.** A control catalog is used by many people at different stages of a system's life: those who design and build it, those who run it, those who oversee it, and those who check that its controls work. SP 800-53 is written for all of them.\n\n**The rule.** The publication's audience is people with responsibilities across the system life cycle:\n\n- System owners, developers, and security and privacy engineers.\n- Those who manage and oversee security and privacy, such as authorizing officials, chief information officers, and senior privacy officials.\n- Those who implement and operate controls.\n- Those who assess and monitor controls, such as auditors and assessors.\n\n**Applied here.** Kodiak's internal audit director will assess security controls drawn from SP 800-53. Assessing and monitoring controls is one of the roles the publication names, so she and her team are squarely in its audience. The colleague's view that it is only for engineers leaves out three of the four groups. As a private company, Kodiak uses the catalog voluntarily, but that does not narrow who it is written for.\n\nSee [NIST SP 800-53](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-sp-800-53) for its purpose, applicability, and organizational responsibilities.",
+      "followups": [
+        "How does an organization decide which controls it needs?",
+        "Why did Revision 5 write controls as outcomes?",
+        "What is NIST's Risk Management Framework?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01016.mcq-explain-choices": 1,
+    "MCQ-ISC-01016.mcq-concept": 1
+  }
+}

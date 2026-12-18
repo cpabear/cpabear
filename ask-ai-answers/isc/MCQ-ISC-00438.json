@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00438",
+  "hash": "16ecc63a81d6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00438.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is prompt installation of browser security updates. The attackers exploited a browser flaw that the browser's maker had fixed three months earlier, so patched browsers would not have been infected.\n\n**Scanning of all email attachments for known malware.** The infections came from a website the engineers visited, not from an email, and the stem says none of them clicked a link in an email. Scanning attachments guards a door this attack never used.\n\n**DNS Security Extensions on Panda's DNS servers.** DNSSEC lets a DNS server check that the answers it receives are genuine, so it defends against pharming, where a correct address leads to a fake site. Here the engineers reached the real trade association site. The site itself had been compromised.\n\n**Prompt installation of browser security updates.** This is the answer. A watering hole attack works by exploiting flaws in visitors' browsers. The fix for this flaw had been available for three months, so browsers updated promptly would have been closed to the attack code.\n\n**Encryption of the hard drives on all laptops.** Drive encryption protects data on a lost or stolen laptop. It does nothing to stop malware from running on a laptop that is on and in use. The stem mentions that Panda's laptops are encrypted to make this choice look relevant, but it is beside the point.\n\nThis is a watering hole attack: the attackers compromised a site their targets trust and visit often, and waited for them to come to it. The other defenses against malware delivered through the browser are web filtering that blocks known malicious content and endpoint protection.",
+      "followups": [
+        "Why is it called a watering hole attack?",
+        "How does web filtering help against watering hole attacks?",
+        "What makes pharming different from a watering hole attack?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00438.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the watering hole attack and the defenses that fit it.\n\nThe name comes from a predator that waits where its prey comes to drink. Instead of going after the targets directly, the attacker compromises a legitimate website the target group visits often, such as an industry association's site or a supplier's portal, and plants code that exploits flaws in visitors' browsers. The victims are infected simply by visiting a site they trust. They click nothing suspicious and receive no message.\n\nBecause the attack arrives through the browser, the defenses are the ones against any malware delivered that way:\n\n- Prompt installation of browser security updates, so known flaws are closed.\n- Web filtering that blocks known malicious content.\n- Endpoint protection.\n\nIt helps to contrast it with pharming, its neighbor in the chapter. In pharming, the victim is sent to a fake site by a corrupted DNS lookup, so the defense is DNSSEC. In a watering hole attack, the victim reaches the real site, which has been tampered with, so DNSSEC does nothing.\n\nAt Panda, engineers caught malware from the packaging engineers' trade association site, which they visit weekly, through a browser flaw fixed three months earlier. No email was involved, so attachment scanning would not have helped, and drive encryption protects lost laptops, not running ones. Prompt browser updates would have closed the flaw before the attackers used it, so they are the control most likely to have prevented the infections. See [Pharming and Watering Hole Attacks](/isc/security/threats-and-attacks#pharming-and-watering-hole-attacks).",
+      "followups": [
+        "What does endpoint protection add against watering hole attacks?",
+        "Why didn't phishing defenses help Panda's engineers?",
+        "What happened in the chapter's Bear Co. forum example?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00438.mcq-explain-choices": 1,
+    "MCQ-ISC-00438.mcq-concept": 1,
+    "MCQ-ISC-00438.mcq-remember": 1
+  }
+}

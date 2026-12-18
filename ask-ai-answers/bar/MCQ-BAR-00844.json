@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00844",
+  "hash": "73ed2d0ba148",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00844.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as an unusual or infrequent item, with the costs and the grant shown gross, after transfers. GASB 103 replaced extraordinary items and special items with one category: transactions and events that are unusual in nature or infrequent in occurrence. A tornado that has never struck the county before is infrequent in occurrence.\n\n**As an extraordinary item of $2,500,000, net of the grant, after transfers.** This has two problems. Extraordinary items no longer exist under GASB 103, and the $2,500,000 nets the $1,500,000 grant against the $4,000,000 of costs. The inflows and outflows of these items are not netted.\n\n**As function expenses and an operating grant, within net (expense) revenue.** This mixes the tornado into the functions' ordinary results. An event that is unusual in nature or infrequent in occurrence is reported separately, below the functions, so readers can see the ordinary cost of services apart from it.\n\n**As an unusual or infrequent item of $2,500,000, net of the grant, before transfers.** This uses the right category but makes two mistakes: it nets the grant against the costs, and it places the item too early. These items are the last flows before the change in net position, after transfers.\n\n**As an unusual or infrequent item, costs and grant shown gross, after transfers.** This is the answer. Grizzly County shows the $4,000,000 of cleanup costs and the $1,500,000 state grant on separate lines at the bottom of the statement of activities, after general revenues, contributions to endowments, and transfers.",
+      "followups": [
+        "Must an item be both unusual and infrequent?",
+        "What comes between general revenues and these items?",
+        "When would cleanup costs go in a function's expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00844.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the statement of activities reports a rare event under GASB 103's single category for unusual or infrequent items.\n\nThe idea: readers use the statement of activities to see what the government's services normally cost and how general revenues cover them. A one-time disaster would distort that picture if it were buried in the functions, so it is pulled out and shown at the very bottom, in full.\n\nThe rule: GASB 103 replaced special items and extraordinary items with one category, transactions and events that are unusual in nature or infrequent in occurrence. Each one is shown separately, as the last flow before the change in net position, and its inflows and outflows are not netted. The bottom of the statement runs in this order:\n\n1. Net (expense) revenue of the functions\n2. General revenues\n3. Contributions to term and permanent endowments and to permanent fund principal\n4. Transfers between governmental and business-type activities\n5. Unusual or infrequent items\n6. Change in net position\n\nThe first tornado in Grizzly County's history is infrequent in occurrence. So the county reports the $4,000,000 of cleanup costs and the $1,500,000 state grant on separate lines as unusual or infrequent items, after transfers. The net amount, $2,500,000, does not appear as a line at all. See [Net (Expense) Revenue Format](/bar/governmental-financial-statements/government-wide-financial-statements#net-expense-revenue-format).",
+      "followups": [
+        "How is a contribution to a permanent endowment shown?",
+        "How do transfers appear on the statement of activities?",
+        "Why can't the grant be netted against the costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00844.mcq-explain-choices": 1,
+    "MCQ-BAR-00844.mcq-concept": 1,
+    "MCQ-BAR-00844.mcq-remember": 1
+  }
+}

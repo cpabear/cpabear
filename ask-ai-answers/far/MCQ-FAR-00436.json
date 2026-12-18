@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00436",
+  "hash": "8b358c233663",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00436.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. A loss on extinguishment is the excess of the reacquisition price over the net carrying amount, and the net carrying amount is face value less both the unamortized discount and the unamortized debt issue costs.\n\nReacquisition price: $500,000 × 101% = $505,000. Net carrying amount: $500,000 - $12,000 - $3,000 = $485,000.\n\n**$5,000.** This compares the call price with face value: $505,000 - $500,000. The loss is measured against the net carrying amount, which is below face by the unamortized discount and issue costs.\n\n**$8,000.** This deducts the issue costs but not the discount: $505,000 - ($500,000 - $3,000) = $8,000. The $12,000 of unamortized discount also reduces the carrying amount.\n\n**$17,000.** This deducts the discount but not the issue costs: $505,000 - ($500,000 - $12,000) = $17,000. Unamortized debt issue costs are a direct deduction from the carrying amount of the debt, just like a discount.\n\n**$20,000.** This is the answer: $505,000 - $485,000 = $20,000, reported in income from continuing operations.\n\nThe market price of 99 is there to distract. Polar paid the call price of 101, so that is the reacquisition price.\n\n```journal\nJul 1, Year 3\nDr. Bonds payable[l] 500,000\nDr. Loss on extinguishment[lo] 20,000\nCr. Discount on bonds payable[cl] 12,000\nCr. Debt issue costs[cl] 3,000\nCr. Cash[a] 505,000\n```",
+      "followups": [
+        "What if Polar bought the bonds on the market at 99?",
+        "Why does \"immediately after paying interest\" matter here?",
+        "Where is the loss reported on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00436.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the gain or loss when bonds are retired before maturity. Retiring bonds early means buying back a liability. If Polar pays more than the amount the bonds are carried at, it has a loss; if it pays less, a gain.\n\nThe rule: gain (loss) = net carrying amount - reacquisition price.\n\n- The **reacquisition price** is what Polar pays to retire the bonds, here the call price: $500,000 × 101% = $505,000.\n- The **net carrying amount** is face value plus any unamortized premium, or minus any unamortized discount and issue costs: $500,000 - $12,000 - $3,000 = $485,000.\n\nDebt issue costs are a direct deduction from the carrying amount, so they come off the books along with the discount. Polar pays $505,000 for debt carried at $485,000, a $20,000 loss. The gain or loss is reported in income from continuing operations; the extraordinary item classification no longer exists.\n\nBecause the call came immediately after an interest payment, the carrying amount is already current: there is no interest or amortization to bring up to date first. The 99 market price does not matter, because Polar paid the call price.\n\nThat is why the answer is $20,000. See [Extinguishment of Debt](/far/liabilities/long-term-liabilities-and-bonds#extinguishment-of-debt).",
+      "followups": [
+        "How would a premium change the gain or loss?",
+        "What if the call came between interest dates?",
+        "Why are issue costs not written off when paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00436.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the reacquisition price.** The bonds were called at 101: $500,000 × 101% = $505,000.\n2. **Find the net carrying amount.** Face less the unamortized discount and issue costs: $500,000 - $12,000 - $3,000 = $485,000. The call came immediately after an interest payment, so no further amortization is needed.\n3. **Compare.** $505,000 - $485,000 = $20,000. Polar paid more than the carrying amount, so this is a loss.\n\nPolar reports a $20,000 loss on extinguishment of debt.\n\nOn the exam, list everything that adjusts the face amount (discount, premium, issue costs) before you compare, and use the price actually paid, the call price here, not the market price. When the price is above the net carrying amount, the result is a loss; when it is below, a gain.",
+      "followups": [
+        "What entry removes the bonds from Polar's books?",
+        "What if Polar retired only half the bonds?",
+        "Why don't the issue costs stay on the books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00436.mcq-explain-choices": 1,
+    "MCQ-FAR-00436.mcq-concept": 1,
+    "MCQ-FAR-00436.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01488",
+  "hash": "8eabe4261a20",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01488.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Completeness; accuracy.\" Each attribute of reliable data asks its own question: completeness asks whether anything is missing, and accuracy asks whether the recorded details match what happened.\n\n**Accuracy; completeness.** This names the right two attributes in the wrong order. Checking the earliest and latest dates against the fiscal year asks whether part of the period is missing, a completeness question. Comparing classifications with invoices asks whether the data match the underlying events, an accuracy question.\n\n**Completeness; accuracy.** This is the answer. If the extract starts after the first day of the fiscal year or ends before the last, transactions are missing, so the date range check tests completeness. A classification that matches the vendor invoice shows that the record reflects the underlying event, which is accuracy.\n\n**Completeness; authenticity.** The first half is right, but the second confuses accuracy with authenticity. Comparing a field, such as the expense account classification, with the invoice tests whether the data are correct. Authenticity asks whether the data are what they claim to be and have not been fabricated or altered, which the auditor addresses by tracing data to its origin and looking at audit trails and access controls.\n\n**Susceptibility to management bias; accuracy.** The second half is right, but a date range check is not a bias test. Bias concerns who selected or filtered the data and whether records could have been adjusted or excluded, and it turns on whether management had both the opportunity and the incentive to shape the data.\n\n| Procedure | Question it answers | Attribute |\n|---|---|---|\n| Earliest and latest dates against the fiscal year | Is part of the period missing? | Completeness |\n| Classification compared with the invoice | Do the details match the event? | Accuracy |\n\nThe 52,000 transactions and the $18.6 million total do not affect the answer.",
+      "followups": [
+        "What procedure would test this extract's authenticity?",
+        "How would I test this extract for management bias?",
+        "Does agreeing items to invoices also test completeness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01488.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the four attributes of reliable data and which procedure goes with which. Data can fail in four different ways: something can be missing, something can be wrong, something can be fake or altered, or someone can have shaped it. So before relying on data, the auditor asks four separate questions.\n\nThe rule, from the chapter's table:\n\n- **Completeness:** the data include all transactions or items for the relevant period or population. The auditor asks whether records are missing, whether the date range covers the whole period, and whether there are sequence gaps.\n- **Accuracy:** amounts, dates, descriptions, and classifications match the underlying events. The auditor agrees totals to the source system and sample items to original documents.\n- **Authenticity:** the data are what they claim to be and have not been fabricated or altered.\n- **Susceptibility to management bias:** the degree to which management could influence the data, intentionally or not.\n\nApplied to Panda: comparing the earliest and latest transaction dates with the fiscal year answers \"does the date range cover the whole period?\", so it tests completeness. Comparing each selected transaction's expense classification with its vendor invoice answers \"do the classifications match the underlying events?\", so it tests accuracy. The answer is \"Completeness; accuracy.\"\n\nThe chapter's section on [Attributes of Reliable Data](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#attributes-of-reliable-data) sets out each attribute and the questions the auditor asks.",
+      "followups": [
+        "Why is management bias often the hardest attribute to evaluate?",
+        "What could a sequence gap in the data mean?",
+        "Which attribute does tracing data to its origin test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01488.mcq-explain-choices": 1,
+    "MCQ-AUD-01488.mcq-concept": 1
+  }
+}

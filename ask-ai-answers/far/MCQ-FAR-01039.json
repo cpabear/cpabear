@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01039",
+  "hash": "939bd328b82e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01039.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Decrease; increase. When an AFS security is sold, the realized gain or loss goes to net income, and a reclassification adjustment removes the same amount from OCI so it is not counted twice. For a loss, that adjustment increases OCI.\n\n**No effect; no effect.** This treats the sale as a non-event because the $138,000 price equaled the carrying amount. The carrying amount is fair value, but the realized loss is measured from amortized cost: $138,000 - $150,000 is a $12,000 loss in net income. And the $12,000 held in AOCI has to come out.\n\n**Decrease; no effect.** This records the realized loss in net income but leaves out the reclassification adjustment. The loss was already in OCI in Year 1, when the fair value fell, so leaving it in AOCI would count it in comprehensive income twice.\n\n**Decrease; decrease.** This counts the loss in OCI again in Year 2. OCI took the loss in Year 1; in Year 2 the reclassification moves it out of AOCI and into net income, which raises OCI.\n\n**Decrease; increase.** This is the answer. Net income falls by the $12,000 realized loss, and OCI rises by the $12,000 reclassification adjustment.\n\n| Year 2 effect | Amount |\n|---|---:|\n| Net income | ($12,000) |\n| OCI | 12,000 |\n| Comprehensive income | 0 |",
+      "followups": [
+        "What if Kodiak had sold the securities for $145,000?",
+        "Why is comprehensive income unchanged by the sale?",
+        "How would a sale at a gain differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01039.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reclassification adjustment. An AFS security's unrealized gain or loss goes into OCI as it arises. When the security is sold, the gain or loss is realized and recognized in net income. Since the same amount was already in comprehensive income through OCI, a reclassification adjustment removes it from OCI in the same period, so it is not counted twice.\n\nThe rule: in the period of sale, net income takes the realized gain or loss (proceeds less amortized cost), and OCI takes an equal and opposite reclassification adjustment. For a realized gain, the adjustment reduces OCI; for a realized loss, it increases OCI.\n\nKodiak's $12,000 unrealized loss went into OCI in Year 1. In Year 2 it is realized:\n\n```journal\nDr. Cash[a]                                 138,000\nDr. Loss on sale of investments[lo]          12,000\n    Cr. Investment in AFS securities[a]         138,000\n    Cr. Unrealized loss on AFS (OCI)[oci]        12,000\n```\n\nNet income decreases $12,000, OCI increases $12,000, and comprehensive income does not change. AOCI for the securities returns to zero.\n\nSee [Reclassification Adjustments](/far/financial-statement-presentation/comprehensive-income#reclassification-adjustments).",
+      "followups": [
+        "Where are reclassifications out of AOCI disclosed?",
+        "What if part of the decline had been a credit loss?",
+        "How does a pension reclassification compare with this one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01039.mcq-explain-choices": 1,
+    "MCQ-FAR-01039.mcq-concept": 1,
+    "MCQ-FAR-01039.mcq-remember": 1
+  }
+}

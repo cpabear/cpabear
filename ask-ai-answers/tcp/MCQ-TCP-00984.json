@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00984",
+  "hash": "8bd9abdc4fd3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00984.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $20,000. Kim and Taylor transferred property as part of one plan and together control about 86% of Cub, so §351 applies. The liability Cub assumes is not taxed here, but it reduces Kim's stock basis.\n\n**$0; $20,000.** This is the answer. Kim recognizes no gain because she receives no boot and the $10,000 liability does not exceed her $30,000 basis in the equipment. Her stock basis is $30,000 - $10,000 = $20,000.\n\n**$0; $30,000.** This gets the gain right but carries over the equipment's full basis. The corporation's assumption of a liability is treated as money received for basis purposes, so it reduces the basis of the stock Kim receives.\n\n**$10,000; $30,000.** This treats the assumed loan as boot, taxing $10,000 and adding that gain back to basis. An assumed liability produces gain only to the extent it exceeds the basis of the property transferred (§357(c)), and $10,000 is well under $30,000.\n\n**$20,000; $40,000.** This tests control by Kim alone. She owns 300 of the 700 shares, about 43%, so on her own she lacks control, and the exchange would be taxable: a $20,000 gain and a basis equal to the shares' $40,000 FMV. But the 80% test counts every transferor in the same plan, and Taylor's cash counts as property.\n\n| | Kim alone | Kim and Taylor |\n|---|---:|---:|\n| Shares after the exchange | 300 of 700 | 600 of 700 |\n| Percentage | 43% | 86% |\n| Meets 80% control? | No | Yes |",
+      "followups": [
+        "What is Cub's basis in the equipment?",
+        "What if the loan Cub assumed were $35,000?",
+        "Does Dana count toward the 80% control test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00984.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests §351, which lets property move into a corporation without tax when the people transferring it end up in control. The idea is that they have only changed the form of their investment, so the tax on any gain waits until they sell the stock. The rules are the same for an S corporation as for a C corporation.\n\nThe rule: no gain or loss is recognized if the transferors of property, counted together, control at least 80% of the corporation immediately after the exchange, except gain to the extent of boot or of liabilities assumed in excess of the property's basis (§357(c)). The shareholder's stock basis is the basis of the property, less boot and liabilities assumed by the corporation, plus gain recognized. The corporation's basis in the property is the shareholder's basis plus gain recognized.\n\nApplied to Kim: she and Taylor transfer property as part of one plan, Taylor's cash counting as property, and they end up with 600 of Cub's 700 shares, about 86%. So §351 applies to both. Kim gets no boot, and the $10,000 loan Cub assumes is less than her $30,000 basis, so she recognizes none of her $20,000 realized gain. Her stock basis is $30,000 - $10,000 = $20,000, and Cub takes the equipment at $30,000.\n\nSee [Contributions of Noncash Property](/tcp/entity-tax-compliance/s-corporations#contributions-of-noncash-property).",
+      "followups": [
+        "What if Kim transferred her equipment months later, separately?",
+        "How would boot change Kim's gain and basis?",
+        "What is Taylor's basis in his 300 shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00984.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test control.** Transferors in one plan count together: Kim 300 + Taylor 300 = 600 of 700 shares, or about 86%. That is at least 80%, so §351 applies.\n2. **Compute Kim's realized gain.** Amount realized: $40,000 of stock + $10,000 liability assumed = $50,000. Realized gain: $50,000 - $30,000 = $20,000.\n3. **Find the recognized gain.** She receives no boot, and the $10,000 liability does not exceed her $30,000 basis, so recognized gain is $0.\n4. **Compute stock basis.** $30,000 basis - $0 boot - $10,000 liability + $0 gain = $20,000.\n5. **Check Cub's side.** Cub's basis in the equipment: $30,000 + $0 gain = $30,000.\n\nThe answer is $0; $20,000. On the exam, test control by adding up every transferor in the plan before you compute anything else.",
+      "followups": [
+        "What would Kim's gain be if she lacked control?",
+        "Does Kim's $20,000 realized gain ever get taxed?",
+        "What if Cub had also paid Kim $5,000 of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00984.mcq-explain-choices": 1,
+    "MCQ-TCP-00984.mcq-concept": 1,
+    "MCQ-TCP-00984.mcq-steps": 1
+  }
+}

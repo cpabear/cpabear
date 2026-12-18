@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00665",
+  "hash": "8855bb6fb17e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00665.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $375,000; $387,000. The inventory stays at its historical cost, and the payable is remeasured to the year-end spot rate.\n\n**$375,000; $375,000.** The inventory is right, but the payable is a monetary item denominated in pounds, so it is remeasured: £300,000 × $1.29 = $387,000.\n\n**$375,000; $387,000.** This is the answer. The inventory stays at £300,000 × $1.25 = $375,000, and the payable is remeasured to £300,000 × $1.29 = $387,000.\n\n**$387,000; $375,000.** This remeasures the wrong item. The inventory is nonmonetary and stays at its historical dollar cost; the payable is the item exposed to the exchange rate.\n\n**$387,000; $387,000.** The payable is right, but the inventory is a nonmonetary item. It stays at the dollar cost recorded on the date of purchase.\n\nThe pound strengthened, so Panda needs more dollars to settle, and the $12,000 increase in the payable is a transaction loss in Year 1. The net realizable value, well above cost, confirms that no write-down applies, so the inventory stays at $375,000.",
+      "followups": [
+        "How is the gain or loss measured when Panda pays?",
+        "Would equipment bought in pounds be treated the same way?",
+        "Where does the $12,000 loss appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00665.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the split between monetary and nonmonetary items in a foreign currency purchase.\n\n**Monetary items** are cash, receivables, and payables denominated in a foreign currency: their dollar value depends on the rate. They are remeasured at each balance sheet date, with the change in net income. **Nonmonetary items**, such as inventory or equipment bought with foreign currency, are recorded at the spot rate on the transaction date and stay at that historical dollar cost.\n\nFor Panda, both sides start at £300,000 × $1.25 = $375,000:\n\n```journal\nDec 10, Year 1\nDr. Inventory[a] 375,000\nCr. Accounts payable[l] 375,000\n```\n\nAt December 31 the pound has strengthened to $1.29, so Panda needs £300,000 × $1.29 = $387,000 to settle. Only the payable moves:\n\n```journal\nDec 31, Year 1\nDr. Foreign currency loss[lo] 12,000\nCr. Accounts payable[l] 12,000\n```\n\nThe inventory stays at $375,000. Its net realizable value is well above cost, so there is no write-down.\n\nFor a payable, a stronger foreign currency means a loss; for a receivable, it would mean a gain. See [A Foreign Currency Payable](/far/special-topics-and-transactions/foreign-currency-issues#a-foreign-currency-payable).",
+      "followups": [
+        "What if the pound had weakened to $1.20?",
+        "Is cash held in pounds monetary or nonmonetary?",
+        "What cost of goods sold results when Panda sells this inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00665.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the purchase.** Inventory and payable at £300,000 × $1.25 = $375,000 on December 10.\n2. **Classify each item.** The payable, in pounds, is monetary. The inventory is nonmonetary.\n3. **Remeasure the payable.** £300,000 × $1.29 = $387,000. The pound rose from $1.25 to $1.29, so Panda needs $387,000 - $375,000 = $12,000 more to settle: a transaction loss in Year 1 net income.\n4. **Leave the inventory alone.** It stays at $375,000. Net realizable value is above cost, so there is no write-down.\n5. **Answer in the order asked.** Inventory, then payable: $375,000; $387,000.\n\nOn the exam, when a question asks for two balances \"respectively,\" classify each as monetary or nonmonetary before computing anything.",
+      "followups": [
+        "What if Panda had sold half the inventory by year-end?",
+        "What if the payable were denominated in dollars?",
+        "How would a receivable in pounds behave instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00665.mcq-explain-choices": 1,
+    "MCQ-FAR-00665.mcq-concept": 1,
+    "MCQ-FAR-00665.mcq-steps": 1
+  }
+}

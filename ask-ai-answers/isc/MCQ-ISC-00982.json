@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00982",
+  "hash": "7681d6ac7dfc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00982.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the invoice goes back to the buyer, because the difference exceeds the narrative's 2% tolerance. Step 4 requires a three-way match of every invoice against the PO and the receipt, and differences over 2% go back to the buyer.\n\n**Released for payment because it is under $10,000.** The $10,000 threshold decides only whether the AP manager must approve. Every invoice must pass the match first, and this one does not: $9,750 - $9,500 = $250.\n\n**Routed to the AP manager for approval.** Only invoices over $10,000 route to the manager under step 5. Even for a larger invoice, the manager's approval would not resolve a price that disagrees with the PO; the match comes first.\n\n**Posted, with the reconciliation to catch it.** Step 7's monthly reconciliation compares the AP subledger with the general ledger. An overpriced invoice is recorded in both, so the two would agree and the overcharge would go unnoticed.\n\n**Back to the buyer.** The price difference is $250 ÷ $9,500, about 2.6%, which is above 2%. The buyer, who agreed the price, resolves it with the vendor before the invoice can be paid. The quantities agree, so the only issue is price.\n\nThe walkthrough later shows that clerks match only invoices over $5,000, but the question asks what the documented process requires.",
+      "followups": [
+        "What if the invoice were $9,650 instead?",
+        "Which narrative step prevents redirected vendor payments?",
+        "What did the walkthrough find about the match in practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00982.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to read a documented process, here Polar Inc.'s narrative, step by step. A narrative describes the steps, controls, and people in words. Before a walkthrough, the reviewer lists each step and control it describes, so knowing exactly what each step requires is the starting point of the reconciliation.\n\nThe relevant steps:\n\n- **Step 4:** the clerk performs a three-way match of every invoice against the PO and the receipt, and differences over 2% go back to the buyer.\n- **Step 5:** invoices over $10,000 route through ERP workflow to the AP manager, and an invoice cannot be released without the required approval.\n\nThe three-way match compares the invoice with what Polar ordered and what it received, so that Polar pays only for goods it ordered and received, at the agreed price. The tolerance lets trivial differences through and sends real ones back to the buyer, who agreed the price with the vendor.\n\nApplied to the question: the quantities agree, but the $9,750 invoice is $250 above the $9,500 PO, about 2.6%. That exceeds 2%, so under step 4 the invoice goes back to the buyer. Step 5 does not apply, since the invoice is under $10,000.\n\nSee [The Documented Process](/isc/data-management/reconciling-and-improving-processes#the-documented-process).",
+      "followups": [
+        "Which control in the narrative is missing from the flowchart?",
+        "What does the three-way match protect against?",
+        "How did clerks actually perform step 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00982.mcq-explain-choices": 1,
+    "MCQ-ISC-00982.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00077",
+  "hash": "4441561e5516",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00077.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The new security adds a $20,000 unrealized gain to OCI. The sold security adds a $3,000 holding gain before the sale, then a $13,000 reclassification out of OCI when the gain is realized.\n\n**$7,000.** This reclassifies the $13,000 realized gain but leaves out the $3,000 rise in the sold security's value during Year 2: $20,000 - $13,000. That rise, from $90,000 to $93,000, is Year 2 OCI before the whole gain is reclassified.\n\n**$10,000.** This is the answer: $20,000 + $3,000 - $13,000. The reclassification removes the whole realized gain, $93,000 - $80,000 = $13,000, because all of it ($10,000 in Year 1 and $3,000 in Year 2) passed through OCI first.\n\n**$20,000.** This counts only the new security's gain, $70,000 - $50,000, and ignores the sale. The gain held in AOCI on the sold security leaves OCI when it is realized.\n\n**$23,000.** This omits the reclassification: $20,000 + $3,000. The $13,000 realized gain is in net income, so the parts of it already in OCI must be removed, or comprehensive income counts them twice.\n\nAs a check, comprehensive income from the two securities is $13,000 of net income plus $10,000 of OCI, $23,000: exactly the value that arose during Year 2 ($3,000 + $20,000). The $10,000 that arose in Year 1 was in Year 1's comprehensive income.",
+      "followups": [
+        "What journal entry records the reclassification?",
+        "What is AOCI for these securities at year-end?",
+        "What if the sold security had been sold at a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00077.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests reclassification adjustments. A gain on AFS debt securities enters OCI while it is unrealized. When the securities are sold, the gain is realized and recognized in net income. Because the same gain was already in OCI, a reclassification adjustment removes it from OCI in the same period, so comprehensive income counts it only once.\n\nFor a security sold during the year, that means two OCI entries: the holding gain from the start of the year to the sale date goes into OCI, and then the entire realized gain, measured from amortized cost to the sale price, comes out.\n\n| Year 2 OCI | Amount |\n|---|---:|\n| Unrealized gain on the new security ($70,000 - $50,000) | $20,000 |\n| Holding gain on the sold security before the sale ($93,000 - $90,000) | 3,000 |\n| Reclassification of the realized gain ($93,000 - $80,000) | (13,000) |\n| Other comprehensive income | $10,000 |\n\nNet income includes the $13,000 realized gain, so comprehensive income from the securities is $13,000 + $10,000 = $23,000, which is the $20,000 and $3,000 of value that arose in Year 2. The $10,000 that arose in Year 1 was in Year 1's comprehensive income and is not counted again.\n\nThat is why OCI is $10,000. See [Reclassification Adjustments](/far/financial-statement-presentation/comprehensive-income#reclassification-adjustments).",
+      "followups": [
+        "Why doesn't the sale itself change comprehensive income?",
+        "How are reclassifications out of AOCI disclosed?",
+        "Does AOCI for the sold security return to zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00077.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **New security: record its unrealized gain.** Bought at $50,000, worth $70,000 at year-end: $70,000 - $50,000 = $20,000 to OCI.\n2. **Sold security: record the Year 2 holding gain up to the sale.** Carried at $90,000 at the start of Year 2 and sold for $93,000: $93,000 - $90,000 = $3,000 to OCI.\n3. **Sold security: compute the realized gain.** Sale price less amortized cost: $93,000 - $80,000 = $13,000, in net income.\n4. **Reclassify it out of OCI.** All $13,000 passed through OCI ($10,000 in Year 1 and $3,000 in Year 2), so the adjustment is -$13,000.\n5. **Total.** $20,000 + $3,000 - $13,000 = $10,000.\n\nOCI for Year 2 is $10,000.\n\nAs a check, net income gets $13,000 and OCI $10,000, so comprehensive income is $23,000, the $3,000 and $20,000 of value that arose in Year 2.\n\nOn the exam, reclassify the full realized gain measured from cost, not just the part that was in AOCI at the start of the year.",
+      "followups": [
+        "What if Grizzly had sold the security for $88,000?",
+        "How would a 25% tax rate change OCI?",
+        "Where is the new security's gain at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00077.mcq-explain-choices": 1,
+    "MCQ-FAR-00077.mcq-concept": 1,
+    "MCQ-FAR-00077.mcq-steps": 1
+  }
+}

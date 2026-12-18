@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00315",
+  "hash": "4999b53852d4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00315.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,500. The terminal cash flow in a replacement is the new asset's after-tax salvage less the after-tax salvage the old asset would have brought if kept. Both sets would be fully depreciated, so each sale price is fully taxable: $30,000 × 75% - $8,000 × 75% = $22,500 - $6,000 = $16,500.\n\n**$16,500.** This is the answer: ($30,000 - $8,000) × (1 - 25%) = $16,500.\n\n**$22,000.** This is the difference in sale prices before tax: $30,000 - $8,000. With a carrying amount of zero, each sale is entirely a taxable gain, so Sloth keeps only 75% of each price, and only 75% of the difference.\n\n**$22,500.** This is the new servers' after-tax salvage alone: $30,000 × 75%. It leaves out what replacing gives up. If Sloth kept the old servers, it could sell them for $8,000, or $6,000 after tax, at the end of Year 4. Replacing them means losing that inflow, so it is subtracted.\n\n**$28,500.** This adds the old servers' after-tax salvage instead of subtracting it: $22,500 + $6,000. Sloth would receive that $6,000 only by keeping the old servers. In the incremental cash flows of replacing, it is a benefit forgone, not a benefit received.\n\nThe $20,000 of annual savings is there to distract. It belongs in the annual cash flows of Years 1 through 4, not in the terminal flow.",
+      "followups": [
+        "What if the new servers had a $5,000 carrying amount?",
+        "Why subtract a sale that would never happen?",
+        "How would the annual savings enter the analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00315.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **terminal cash flow** in a replacement decision.\n\nThe idea: every cash flow in a replacement analysis is incremental, the difference between replacing and keeping. That holds at the end as much as at the start. If Sloth replaces, it will sell the new servers in Year 4. If it keeps the old ones, it would sell those in Year 4 instead. Replacing gains the first sale and gives up the second.\n\nThe rule from the chapter:\n\n$$\\text{Terminal flow} = \\text{New asset's after-tax salvage} - \\text{Old asset's after-tax salvage}$$\n\nEach salvage value is after tax. An asset sold for more than its carrying amount produces a taxable gain, and a fully depreciated asset has no carrying amount left, so its whole price is taxed.\n\n| | Replace | Keep |\n|---|---:|---:|\n| Sale price at the end of Year 4 | $30,000 | $8,000 |\n| Tax at 25% (carrying amount zero) | (7,500) | (2,000) |\n| After-tax salvage | $22,500 | $6,000 |\n\nThe incremental terminal flow is $22,500 - $6,000 = $16,500, the same as ($30,000 - $8,000) × 75%. See [Annual and Terminal Cash Flows in a Replacement Decision](/bar/business-analysis-prospective/investment-alternatives#annual-and-terminal-cash-flows-in-a-replacement-decision).",
+      "followups": [
+        "How are the annual flows of a replacement computed?",
+        "Why are both sale prices fully taxable here?",
+        "What if the old servers were worth nothing in Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00315.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the new servers' after-tax salvage.** Fully depreciated, so the whole price is taxed: $30,000 × (1 - 25%) = $22,500.\n2. **Find the old servers' after-tax salvage.** Also fully depreciated: $8,000 × (1 - 25%) = $6,000.\n3. **Subtract what replacing gives up.** $22,500 - $6,000 = $16,500.\n4. **Check in one line.** ($30,000 - $8,000) × 75% = $16,500.\n\nThe answer is $16,500.\n\nOn the exam, set up a replacement's terminal flow as \"replace minus keep.\" Anything the company would receive only by keeping the old asset enters with a minus sign.",
+      "followups": [
+        "How would this flow be discounted to today?",
+        "What if the tax rate were 30%?",
+        "Does the $20,000 of savings belong anywhere at Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00315.mcq-explain-choices": 1,
+    "MCQ-BAR-00315.mcq-concept": 1,
+    "MCQ-BAR-00315.mcq-steps": 1
+  }
+}

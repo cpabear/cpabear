@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00867",
+  "hash": "3dd87b9ce7ed",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00867.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,374. A payroll HSA contribution through a cafeteria plan escapes income tax and FICA, but each payroll tax is saved only if the wages it applies to actually fall.\n\nBailey's wages fall from $250,000 to $246,000. That is still above the $184,500 Social Security wage base and above the $200,000 Additional Medicare Tax threshold.\n\n**$1,280.** This is the income tax alone: 32% × $4,000. It misses the payroll tax saving that a cafeteria plan contribution adds.\n\n**$1,338.** This adds the 1.45% Medicare tax ($58) but leaves out the 0.9% Additional Medicare Tax. Bailey's wages stay over $200,000 after the reduction, so every dollar of the reduction also saves 0.9%, another $36.\n\n**$1,374.** This is the answer: $1,280 of income tax, $58 of Medicare tax, and $36 of Additional Medicare Tax, a 34.35% saving.\n\n**$1,622.** This adds the 6.2% Social Security tax ($248). Social Security tax stops at the wage base, which Bailey exceeds with or without the contribution, so the reduction saves none of it.\n\n| Tax | Rate | Saved on $4,000 |\n|---|---:|---:|\n| Income tax | 32% | $1,280 |\n| Social Security | 6.2% | $0 |\n| Medicare | 1.45% | $58 |\n| Additional Medicare | 0.9% | $36 |\n| Total | | $1,374 |",
+      "followups": [
+        "What would a direct HSA contribution save instead?",
+        "How much more could Bailey contribute for 2026?",
+        "Would a health FSA election save at the same rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00867.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the projected tax savings from a payroll contribution to an HSA, one of the blueprint's application tasks.\n\n**The idea.** Money that goes into an HSA or health FSA through the employer's cafeteria plan never shows up as taxable wages. It escapes income tax and the payroll taxes on wages. But payroll taxes have their own limits, so the saving depends on where the employee's wages sit.\n\n**The rule.** A cafeteria plan contribution is excluded from wages for income tax and FICA. Below the Social Security wage base ($184,500 for 2026), the payroll saving is the full 7.65%. Once wages exceed the wage base even after the reduction, the Social Security saving disappears, and a payroll reduction saves only the 1.45% Medicare tax, plus the 0.9% Additional Medicare Tax if wages are over its threshold ($200,000 for a single filer). A direct HSA contribution is deductible for AGI but saves no FICA.\n\n**Applied here.** Bailey's $4,000 saves 32% income tax, or $1,280. Wages of $246,000 after the reduction stay above both the wage base and the $200,000 threshold, so the payroll saving is 1.45% + 0.9% = 2.35%, or $94. The total is $1,374.\n\nSee [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
+      "followups": [
+        "What if Bailey's salary were $150,000 instead?",
+        "Does a direct HSA contribution avoid FICA?",
+        "Do employer HSA contributions count toward Bailey's limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00867.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Income tax.** 32% × $4,000 = $1,280.\n2. **Check the Social Security wage base.** Wages after the reduction are $246,000, above $184,500, so Social Security tax does not change: $0.\n3. **Medicare tax.** 1.45% × $4,000 = $58.\n4. **Check the Additional Medicare threshold.** $246,000 is above $200,000, so the whole reduction saves 0.9%: 0.9% × $4,000 = $36.\n5. **Add.** $1,280 + $0 + $58 + $36 = $1,374.\n\nThe contribution saves $1,374. On the exam, test the wages after the reduction against each payroll tax's limit before you add its rate.",
+      "followups": [
+        "What if wages after the reduction fell below $200,000?",
+        "How much would a direct contribution save by comparison?",
+        "What is the HSA limit for self-only coverage in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00867.mcq-explain-choices": 1,
+    "MCQ-TCP-00867.mcq-concept": 1,
+    "MCQ-TCP-00867.mcq-steps": 1
+  }
+}

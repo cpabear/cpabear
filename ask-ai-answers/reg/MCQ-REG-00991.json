@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00991",
+  "hash": "747462747fff",
+  "answers": [
+    {
+      "id": "MCQ-REG-00991.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. The credit starts at 50% of the premiums Bear pays, and the size and wage reductions are each figured on that starting credit and then added together.\n\n**$9,000.** This is the answer. The credit before the phase-out is 50% × $45,000 = $22,500. Bear has 14 FTEs, 4 above 10, so the size reduction is 4/15 × $22,500 = $6,000. Its average wages exceed the indexed amount by one-third, so the wage reduction is 1/3 × $22,500 = $7,500. The total reduction is $13,500, and $22,500 - $13,500 = $9,000.\n\n**$11,000.** This applies the reductions one after the other: $22,500 × 11/15 = $16,500, then $16,500 × 2/3 = $11,000. That figures the wage reduction on a credit already reduced for size. The rule figures both on the credit before any reduction and adds them.\n\n**$15,000.** This applies only the wage reduction: $22,500 - $7,500. With 14 FTEs, Bear is above 10, so the size reduction applies as well.\n\n**$16,500.** This applies only the size reduction: $22,500 - $6,000. Bear's average wages are above the indexed amount, so the wage reduction applies as well.\n\n| Step | Amount |\n|---|---:|\n| Credit before phase-out, 50% × $45,000 | $22,500 |\n| Size reduction, 4/15 | (6,000) |\n| Wage reduction, 1/3 | (7,500) |\n| Credit | $9,000 |\n\nThe base is only the $45,000 Bear pays; the $15,000 its employees pay is not part of it.",
+      "followups": [
+        "How many FTEs would eliminate the credit entirely?",
+        "What rate applies if Bear were tax-exempt?",
+        "How many years can Bear claim this credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00991.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the small business health care credit phases out for employers that are larger or pay higher wages.\n\nThe idea: the credit is aimed at the smallest, lowest-paying employers. The full rate goes only to them, and the credit shrinks as an employer grows past 10 full-time equivalents or pays average wages above an indexed amount, disappearing at 25 FTEs or at twice that wage amount.\n\nThe rule: a qualifying employer, one with fewer than 25 FTEs and low average wages that pays at least half of its employees' SHOP premiums, starts with a credit of 50% of its premium contributions (35% if tax-exempt). Then two reductions apply:\n\n1. **Size:** FTEs above 10, divided by 15.\n2. **Wages:** the excess of average annual wages over the indexed amount, divided by that amount.\n\nBoth reductions are figured on the credit before any reduction, and the two are added together.\n\nApplied to Bear: the starting credit is 50% × $45,000 = $22,500. The size reduction is (14 - 10) ÷ 15 = 4/15. The wage reduction is 1/3, or 5/15. Together they take away 9/15, or 60%, which is $13,500. The credit is $22,500 - $13,500 = $9,000.\n\nSee [Phase-Out of the Credit](/reg/business-law/government-regulation-of-business#phase-out-of-the-credit).",
+      "followups": [
+        "What if Bear paid less than half of the premiums?",
+        "Does the credit apply to coverage bought outside SHOP?",
+        "At what average wage does the credit disappear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00991.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the base.** Only the premiums Bear pays: $45,000.\n2. **Apply the rate.** Bear is taxable, so 50% × $45,000 = $22,500.\n3. **Size reduction.** FTEs above 10: 14 - 10 = 4. Reduction: 4/15 × $22,500 = $6,000.\n4. **Wage reduction.** Average wages exceed the indexed amount by one-third, so the reduction is 1/3 × $22,500 = $7,500.\n5. **Add the reductions.** Both are figured on $22,500: $6,000 + $7,500 = $13,500.\n6. **Subtract.** $22,500 - $13,500 = $9,000.\n\nThe credit is $9,000. On the exam, compute both reductions from the starting credit and add them; never reduce in sequence.",
+      "followups": [
+        "What would the credit be with 10 FTEs?",
+        "What if average wages were twice the indexed amount?",
+        "Would a tax-exempt Bear start at $15,750?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00991.mcq-explain-choices": 1,
+    "MCQ-REG-00991.mcq-concept": 1,
+    "MCQ-REG-00991.mcq-steps": 1
+  }
+}

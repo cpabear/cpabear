@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00658",
+  "hash": "1e128992613f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00658.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $663,800. Retained earnings are not translated at any one rate. They roll forward in dollars from the prior year's translated balance.\n\n**$637,500.** This translates the ending balance in pounds at the year-end rate: (£400,000 + £150,000 - £40,000) × $1.25 = £510,000 × $1.25 = $637,500. Retained earnings are a running dollar total built from past translated income and dividends, so they are never retranslated.\n\n**$656,300.** This translates net income at the year-end rate: $520,000 + £150,000 × $1.25 - $51,200 = $520,000 + $187,500 - $51,200 = $656,300. Polar earned its income evenly through the year, so it takes the $1.30 weighted-average rate.\n\n**$663,800.** This is the answer: the $520,000 opening balance, plus net income of £150,000 × $1.30 = $195,000, less dividends of £40,000 × $1.28 = $51,200. $520,000 + $195,000 - $51,200 = $663,800.\n\n**$665,000.** This translates the dividends at the year-end rate: $520,000 + $195,000 - £40,000 × $1.25 = $520,000 + $195,000 - $50,000 = $665,000. Dividends take the rate on the declaration date, $1.28.\n\nThe January 1 rate of $1.34 is there to distract. The opening balance is already in dollars at $520,000, so it is not translated again. That rate affects the year's translation adjustment, not retained earnings.",
+      "followups": [
+        "How would the translation adjustment be computed here?",
+        "What rate applies to Polar's common stock?",
+        "What if dividends were declared and paid on different dates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00658.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how equity is translated under the current rate method.\n\nThe current rate method keeps the subsidiary's financial relationships intact, so most items take current or average rates:\n\n| Item | Rate |\n|---|---|\n| All assets and liabilities | Current rate at the balance sheet date |\n| Common stock and APIC | Historical rate when issued |\n| Retained earnings | Carried forward: beginning balance in dollars, plus translated net income, minus translated dividends |\n| Revenues and expenses | Rates when recognized; a weighted-average rate in practice |\n| Dividends | Rate on the declaration date |\n\nRetained earnings are the line candidates most often get wrong. They are not a pound balance waiting for a rate. They are the sum, in dollars, of every year's translated income less every year's translated dividends. Each year adds to the dollar balance carried from the year before.\n\nFor Polar, that gives $520,000 + £150,000 × $1.30 - £40,000 × $1.28 = $520,000 + $195,000 - $51,200 = $663,800.\n\nBecause assets and liabilities move to the $1.25 year-end rate while equity is carried at these historical amounts, the translated balance sheet does not balance on its own. The difference is the translation adjustment, reported in OCI and accumulated in AOCI. It never passes through retained earnings. See [Translation: The Current Rate Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#translation-the-current-rate-method).",
+      "followups": [
+        "Why does the translated balance sheet need a plug?",
+        "What happens if all of equity uses the current rate?",
+        "Does a weaker pound reduce translated retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00658.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the dollar balance.** Opening retained earnings are $520,000 from last year's translated statements. Do not translate the £400,000 again.\n2. **Translate net income at the average rate.** Polar earned it evenly, so: £150,000 × $1.30 = $195,000.\n3. **Translate dividends at the declaration-date rate.** £40,000 × $1.28 = $51,200.\n4. **Roll forward.** $520,000 + $195,000 - $51,200 = $663,800.\n5. **Set aside the other rates.** The $1.34 January 1 rate and the $1.25 year-end rate do not enter retained earnings. The year-end rate is for assets and liabilities, and the gap it creates goes to the translation adjustment.\n\nThe answer is $663,800.\n\nOn the exam, if you find yourself multiplying a retained earnings balance in pounds by a single rate, stop: retained earnings are always a dollar roll-forward.",
+      "followups": [
+        "Where does the $1.25 year-end rate show up?",
+        "How would $663,800 change if income were seasonal?",
+        "Would retained earnings change if the pound strengthened instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00658.mcq-explain-choices": 1,
+    "MCQ-BAR-00658.mcq-concept": 1,
+    "MCQ-BAR-00658.mcq-steps": 1
+  }
+}

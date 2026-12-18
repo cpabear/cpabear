@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00355",
+  "hash": "e62c60a91bd7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00355.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Disclose only; disclose only.\" Neither suit is recorded: the probable gain because gain contingencies are never accrued, and the loss because it is only reasonably possible.\n\n**Recognize a receivable; disclose only.** The loss half is right, but this treats the probable gain like a probable loss. A gain contingency is not recognized, however likely, until it is realized, because recording it early could recognize income that never arrives. The $400,000 judgment stays off the balance sheet.\n\n**Neither recognize nor disclose; disclose only.** The loss half is right again, but a probable gain may be disclosed. Only remote matters go undisclosed. Polar's note must take care not to mislead readers about the likelihood of collecting.\n\n**Disclose only; accrue a liability.** The gain half is right, but a loss is accrued only when it is both probable and reasonably estimable. Counsel calls the $150,000 loss reasonably possible but not probable, so it fails the first test. Having an estimate does not make up for that.\n\n**Disclose only; disclose only.** This is the answer. Polar describes the patent suit in the notes without recording a receivable, and describes the contract suit with its $150,000 estimate without recording a liability.\n\nNote the order the question asks for: the gain contingency first, then the loss contingency. Each wrong choice gets one half right and the other half wrong.",
+      "followups": [
+        "What if the contract suit loss were probable instead?",
+        "How carefully must Polar word the gain disclosure?",
+        "When would Polar finally record the patent judgment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00355.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the deliberate asymmetry in ASC 450. Bad news is recorded when it is likely and measurable; good news waits until it actually arrives.\n\n| Likelihood | Loss | Gain |\n|---|---|---|\n| Probable | Accrue if reasonably estimable; otherwise disclose | Disclose only; never accrue |\n| Reasonably possible | Disclose only | Disclose only |\n| Remote | Generally no disclosure | No disclosure |\n\nThe reasoning is the same in both columns: avoid overstating income. An unrecorded probable loss overstates income, and so does a recorded gain that never comes.\n\nApply the table to Polar's two suits:\n\n- **The patent suit** is a gain contingency, and counsel considers the $400,000 judgment probable. That puts it in the top row of the gain column: Polar may disclose it but recognizes nothing until the gain is realized.\n- **The contract suit** is a loss contingency that is reasonably possible but not probable. That puts it in the middle row of the loss column: Polar discloses its nature and the $150,000 estimate and accrues nothing.\n\nBoth suits end up only in the notes, so the answer is disclose only; disclose only. See [Three Likelihood Categories](/far/liabilities/contingencies-and-commitments#three-likelihood-categories).",
+      "followups": [
+        "Why is a probable gain treated differently from a probable loss?",
+        "What does a reasonably possible loss disclosure include?",
+        "Is a remote gain ever disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00355.mcq-explain-choices": 1,
+    "MCQ-FAR-00355.mcq-concept": 1,
+    "MCQ-FAR-00355.mcq-remember": 1
+  }
+}

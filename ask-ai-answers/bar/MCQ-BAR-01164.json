@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01164",
+  "hash": "21a06d259e99",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01164.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $500,000. Under GASB 103, a proprietary fund reports a transfer in as a noncapital subsidy, unless the transfer is restricted for capital assets, in which case it goes with the other nonoperating revenues.\n\n**$0; $0.** This puts both transfers on a separate transfers line after the nonoperating items, the superseded GASB 34 format. GASB 103 dropped that line from the proprietary fund statement: transfers are now noncapital subsidies or other nonoperating items.\n\n**$0; $800,000.** This reports both transfers with the other nonoperating revenues: $300,000 + $500,000 = $800,000. Only the $500,000 restricted to buying buses belongs there. The $300,000 operating subsidy supports operations, so it is a noncapital subsidy.\n\n**$300,000; $500,000.** This is the answer. The operating subsidy is a noncapital subsidy, reported right after operating income, and the $500,000 restricted for buses is reported with the other nonoperating revenues.\n\n**$800,000; $0.** This reports both transfers as noncapital subsidies. A transfer restricted for capital assets, here new buses, goes with the other nonoperating revenues instead.\n\nThe $2,000,000 of fares and the $40,000 for employee bus passes affect neither amount. Both are operating revenue: the bus passes are an interfund service at standard fares, revenue to the transit fund just like a rider's fare.",
+      "followups": [
+        "How does the General Fund report these two transfers?",
+        "What subtotal follows the noncapital subsidies?",
+        "How does the General Fund report the $40,000 for bus passes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01164.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where a proprietary fund reports a transfer in under GASB 103.\n\nIn a governmental fund, transfers are other financing sources and uses. A proprietary fund's statement of revenues, expenses, and changes in fund net position has no such section: it is built around operating income. GASB 103 treats a transfer into a proprietary fund as a subsidy, money received with nothing given in return, and sorts it by purpose. A transfer for operations is a **noncapital subsidy**, reported right after operating income. A transfer restricted for capital assets is reported with the **other nonoperating revenues**.\n\nA sale to another fund at standard prices is not a transfer at all. It is an interfund service, reported as operating revenue like a sale to an outsider.\n\nBear City's transit fund:\n\n| Inflow | Kind | Reported as |\n|---|---|---|\n| Fares from riders, $2,000,000 | Sale to outsiders | Operating revenue |\n| Employee bus passes, $40,000 | Interfund service at standard fares | Operating revenue |\n| Operating subsidy, $300,000 | Transfer for operations | Noncapital subsidy |\n| Transfer for new buses, $500,000 | Transfer restricted for capital assets | Other nonoperating revenue |\n\nSo the fund reports $300,000 of noncapital subsidies and $500,000 of other nonoperating revenues. Older materials show transfers on a separate line after nonoperating items; that is the superseded GASB 34 format. See [Interfund Transfers](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#interfund-transfers).",
+      "followups": [
+        "How do these transfers appear in the government-wide statements?",
+        "Why are the bus passes operating revenue, not a transfer?",
+        "What if the $500,000 were unrestricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01164.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate sales from transfers.** The $2,000,000 of fares and the $40,000 for bus passes at standard fares are charges for services, operating revenue. The $300,000 and $500,000 from the General Fund are transfers: nothing given in return and no repayment.\n2. **Sort the transfers by purpose.** The $300,000 operating subsidy is not restricted for capital, so it is a noncapital subsidy. The $500,000 is restricted to buying buses, a capital asset, so it goes with the other nonoperating revenues.\n3. **Total each line.** Noncapital subsidies: $300,000. Other nonoperating revenues: $500,000.\n4. **Answer in the order asked.** \"Respectively\" puts noncapital subsidies first: $300,000; $500,000.\n\nOn the exam, watch for choices built on the old GASB 34 transfers line. For 2027, a proprietary fund's transfer in is a noncapital subsidy or, if restricted for capital assets, an other nonoperating revenue.",
+      "followups": [
+        "What are the transit fund's total operating revenues?",
+        "How does the General Fund record the transfer for buses?",
+        "What if the transit fund were a governmental fund instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01164.mcq-explain-choices": 1,
+    "MCQ-BAR-01164.mcq-concept": 1,
+    "MCQ-BAR-01164.mcq-steps": 1
+  }
+}

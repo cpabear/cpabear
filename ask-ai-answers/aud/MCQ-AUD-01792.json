@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01792",
+  "hash": "e1dc9cddc397",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01792.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an emphasis-of-matter paragraph about the loan only. A reclassification applied to both years generally is not a consistency matter, but one that corrects a misstatement in previously issued statements is treated as a correction.\n\n**No paragraph, since both years now use the same classification.** This stops at the surface. Both changes are applied to both years, so the years are comparable after the change, and for a true reclassification that would be the end of it. But the auditor must ask whether a reclassification is really a correction or a change in principle. The loan was callable at December 31, Year 1, so showing it as noncurrent was wrong when the statements were issued.\n\n**An emphasis-of-matter paragraph about the loan only.** This is the answer. Grizzly had violated a covenant that the lender had not waived, so the loan was callable and belonged in current liabilities at December 31, Year 1. Presenting it as current corrects a material misstatement in previously issued statements, which calls for the paragraph.\n\n**An emphasis-of-matter paragraph about both reclassifications.** This treats the freight-out change as a consistency matter. Moving costs from selling expenses to cost of sales, when both presentations are acceptable and both years are changed, is a true reclassification. The auditor evaluates it and its disclosure but adds no paragraph.\n\n**An other-matter paragraph about the loan only.** This picks the right matter but the wrong paragraph. The correction is disclosed in Grizzly's notes, and a paragraph that draws attention to something in the statements is an emphasis-of-matter paragraph. Other-matter paragraphs cover matters that are not presented or disclosed in the statements.\n\nThe 31% gross margin is not relevant.",
+      "followups": [
+        "When is a reclassification treated as a change in principle?",
+        "Does a true reclassification need any disclosure?",
+        "How would an issuer's auditor report the loan correction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01792.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a reclassification affects consistency.\n\nIn plain English: moving an item from one line to another in both years leaves the years comparable, so readers lose nothing and the auditor's report says nothing about it. But a change labeled a reclassification can hide something bigger. If the old presentation was wrong, the change corrects an error, and a correction of previously issued statements must be pointed out.\n\nThe rule: a material change in classification generally is not a consistency matter, because both periods are presented on the same basis after the change. The auditor evaluates whether the reclassification and its disclosure are appropriate. If the \"reclassification\" is really the correction of a misstatement or a change in principle, it is treated as such. The correction of a material misstatement in previously issued statements calls for an emphasis-of-matter paragraph in a nonissuer's report.\n\nApplied to Grizzly: moving freight-out costs to cost of sales is a choice between two acceptable presentations, so it is a true reclassification with no paragraph. The loan is different. With an unwaived covenant violation, it was callable at December 31, Year 1, and should have been shown as current then. Reclassifying it corrects a material misstatement in the Year 1 balance sheet as issued, so the report includes an emphasis-of-matter paragraph about it.\n\nSee [Material Change in Classification](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#material-change-in-classification) and [Reporting a Consistency Matter](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-a-consistency-matter).",
+      "followups": [
+        "Which three factors affect comparability or consistency?",
+        "What does the emphasis-of-matter paragraph about the loan say?",
+        "How does the auditor evaluate a true reclassification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01792.mcq-explain-choices": 1,
+    "MCQ-AUD-01792.mcq-concept": 1
+  }
+}

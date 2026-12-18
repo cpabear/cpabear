@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00153",
+  "hash": "01deb7ddcc7c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00153.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $480,000; $465,000. Held-to-maturity bonds stay at amortized cost on the balance sheet, and as a public business entity Kodiak discloses their fair value in the notes.\n\n**$465,000; $465,000.** This measures the bonds at fair value, as for trading or available-for-sale securities. Held-to-maturity securities are carried at amortized cost, less any allowance for credit losses. Kodiak expects no credit losses, and the decline from a rise in market interest rates is not recognized.\n\n**$480,000; $0.** This gets the balance sheet right but leaves out the disclosure. ASC 825 requires a public business entity to disclose the fair value of financial instruments it carries at amortized cost. Only an entity that is not a public business entity may omit it.\n\n**$480,000; $465,000.** This is the answer. The bonds are reported at their $480,000 amortized cost, and the notes disclose the $465,000 fair value. Because it is based on quoted prices for similar bonds, it is a Level 2 measurement, and Kodiak discloses that level too.\n\n**$500,000; $465,000.** This reports the bonds at their face amount. Amortized cost is below face because $500,000 - $480,000 = $20,000 of discount is not yet amortized, so the bonds are carried at $480,000.\n\nThe $15,000 gap between amortized cost and fair value ($480,000 - $465,000) is not recognized as a loss. The disclosure changes nothing on the face of the statements; it only tells readers what the bonds are worth today.",
+      "followups": [
+        "What if Kodiak were a private company?",
+        "Would expected credit losses change the carrying amount?",
+        "Does this fair value go in the recurring table?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00153.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between measuring an instrument at fair value and disclosing its fair value.\n\nMany financial instruments are not carried at fair value. Held-to-maturity debt securities, loans receivable, and most bonds and notes payable stay at amortized cost. Readers of a public company still want to know what those instruments are worth, so the notes tell them, without changing the balance sheet.\n\nThe rule, under ASC 825:\n\n- A **public business entity** discloses the fair value of financial instruments carried at amortized cost, measured as an exit price under ASC 820, together with the level of the hierarchy in which each measurement falls.\n- The instrument stays at amortized cost, and the gap between amortized cost and fair value is **not** recognized as a gain or loss.\n- These fair values are disclosed separately from the table of items measured at fair value on a recurring basis.\n- An entity that is not a public business entity is not required to make the disclosure.\n\n| | Balance sheet | Notes |\n|---|---:|---:|\n| Kodiak's held-to-maturity bonds | $480,000 amortized cost | $465,000 fair value, Level 2 |\n\nKodiak is a public business entity, its bonds are held to maturity, and it expects no credit losses, so the bonds stay at $480,000. The fair value of $465,000 comes from quoted prices for similar bonds, a Level 2 input, and both the amount and its level go in the notes. The $15,000 decline caused by higher interest rates is not recognized anywhere in the statements. See [Fair Value Disclosed for Instruments at Amortized Cost](/far/financial-statement-presentation/notes-to-financial-statements#fair-value-disclosed-for-instruments-at-amortized-cost).",
+      "followups": [
+        "Does this disclosure apply to bonds payable too?",
+        "Why isn't the $15,000 decline recognized as a loss?",
+        "What level would quoted prices for identical bonds give?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00153.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the measurement basis.** The bonds are held to maturity, so they are carried at amortized cost, less any allowance for credit losses.\n2. **Find the carrying amount.** Amortized cost is $480,000. Kodiak expects no credit losses, so no allowance reduces it. The balance sheet shows $480,000.\n3. **Decide whether fair value must be disclosed.** Kodiak is a public business entity, so it discloses the fair value of instruments carried at amortized cost: $465,000.\n4. **Classify the fair value.** It is based on quoted prices for similar bonds, an observable input other than a Level 1 price, so it is Level 2.\n5. **Leave the difference alone.** $480,000 - $465,000 = $15,000 is not recognized.\n6. **Answer in the order asked.** Balance sheet first, then the note: $480,000; $465,000.\n\nThe $500,000 face amount is there to distract: amortized cost, not face, is the carrying amount.\n\nOn the exam, check the entity type in any fair value disclosure question. \"Public business entity\" in the stem is often the fact that decides whether a disclosure is required.",
+      "followups": [
+        "What if the bonds were classified as available for sale?",
+        "How much discount has Kodiak not yet amortized?",
+        "What if Kodiak expected $5,000 of credit losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00153.mcq-explain-choices": 1,
+    "MCQ-FAR-00153.mcq-concept": 1,
+    "MCQ-FAR-00153.mcq-steps": 1
+  }
+}

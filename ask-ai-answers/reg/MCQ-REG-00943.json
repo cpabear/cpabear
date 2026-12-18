@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00943",
+  "hash": "cfe41007842c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00943.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the letter advising Grizzly on a disputed deduction. An IRS summons reaches anything relevant that a CPA holds, but it does not override a privilege that exists, and §7525 protects tax advice in a noncriminal matter before the IRS.\n\n**Tax accrual workpapers.** In *United States v. Arthur Young & Co.* (1984), the Supreme Court held that an independent auditor's tax accrual workpapers, the analysis supporting the reserve for income taxes in the financial statements, are not protected by any accountant work-product privilege. The firm must produce them, even though they point the IRS to Grizzly's weakest positions.\n\n**Letter advising on a disputed deduction.** This is the answer. It is tax advice from a federally authorized tax practitioner, sought in a civil examination, so §7525 protects it to the same extent as if it came from an attorney.\n\n**Return preparation worksheets.** Section 7525 covers tax advice, not return preparation. Information gathered to prepare a return is meant to be reported to the IRS, and no other privilege covers it.\n\n**Grizzly's bank statements.** These are Grizzly's own records in the firm's hands, and no privilege covers them. The IRS may summon records from anyone who holds information relevant to a taxpayer's liability, including the taxpayer's CPA.\n\nOwnership and confidentiality do not change the answer for any item. The firm owns its working papers, but that does not let it keep them from the IRS, and the AICPA Code's exception for a valid summons lets it comply without breaching confidentiality.",
+      "followups": [
+        "Can Grizzly use the Fifth Amendment to block the summons?",
+        "Does the firm need Grizzly's consent to comply?",
+        "Why are tax accrual workpapers not privileged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00943.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the IRS's power to summon a CPA's files, and its one real limit. In plain English: owning the working papers or owing the client confidentiality does not let a CPA keep them from the IRS, but a privilege that exists still holds.\n\nThe rules:\n\n- **The summons power is broad.** The IRS may summon books, records, papers, and testimony from anyone who holds information relevant to a taxpayer's liability, including the taxpayer's CPA. The AICPA Code's exception for a valid subpoena or summons lets the CPA comply without breaching confidentiality.\n- **No accountant work-product privilege.** *United States v. Arthur Young & Co.* (1984) held that tax accrual workpapers may be summoned.\n- **The Fifth Amendment is personal.** *Couch v. United States* (1973) held that a taxpayer cannot use it to block a summons for records given to an accountant.\n- **Existing privileges still apply.** Tax advice protected by §7525 in a noncriminal matter, and communications covered by a Kovel arrangement, can be withheld even under a summons.\n\nApplied to Grizzly: the examination is civil, so the letter of tax advice is protected by §7525. The tax accrual workpapers fall under *Arthur Young*, the return worksheets are return preparation, which §7525 does not cover, and the bank statements are Grizzly's own records. The firm must produce those three and may withhold the letter.\n\nSee [IRS Summonses for Working Papers](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#irs-summonses-for-working-papers) in the chapter.",
+      "followups": [
+        "Who owns the working papers a CPA prepares?",
+        "What if the IRS opened a criminal investigation instead?",
+        "Would a Kovel accountant's notes survive a summons?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00943.mcq-explain-choices": 1,
+    "MCQ-REG-00943.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01016",
+  "hash": "bbca64071360",
+  "answers": [
+    {
+      "id": "MCQ-REG-01016.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Bear repudiated after conforming copiers were identified, so Bear bears the risk for a commercially reasonable time, but only to the extent Kodiak's insurance does not cover the loss.\n\n**$0.** This applies the no-carrier rule for a merchant seller, under which the risk stays with Kodiak until Bear receives the copiers. That would be right if no one had breached. Bear's repudiation shifts the uninsured part of the loss to Bear.\n\n**$15,000.** This is the answer. The copiers were worth $40,000, and Kodiak's insurance paid $25,000. The shortfall, $40,000 - $25,000 = $15,000, falls on Bear, because the fire came two days after the repudiation, within a commercially reasonable time.\n\n**$25,000.** This puts the insured part of the loss on Bear and leaves the uninsured part with Kodiak, which reverses the rule. The breaching buyer picks up only what the seller's insurance does not.\n\n**$40,000.** This puts the whole loss on Bear, as if the repudiation moved the risk entirely. The rule limits Bear's share to the shortfall in Kodiak's insurance, so the first $25,000 is covered by Kodiak's insurer.\n\n| Part of the $40,000 loss | Borne by |\n|---|---|\n| Covered by Kodiak's insurance, $25,000 | Kodiak's insurer |\n| Not covered, $15,000 | Bear |",
+      "followups": [
+        "What if the fire had come months after the repudiation?",
+        "Who bears the risk if a seller ships nonconforming goods?",
+        "When would risk pass to Bear without any breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01016.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a party's breach changes the normal risk of loss rules.\n\n**The idea.** Risk of loss decides who absorbs a loss when goods are destroyed through no one's fault. The normal rules put it on the party better placed to protect the goods, but a buyer who breaches should not leave the seller holding a loss that would not have been the seller's had the buyer performed.\n\n**The rule.** With no carrier involved, a merchant seller keeps the risk until the buyer receives the goods. But if the buyer breaches (for example, by repudiating) after conforming goods have been identified to the contract, the buyer bears the risk for a commercially reasonable time, to the extent the seller's insurance does not cover the loss.\n\n**Applied here.**\n\n- Kodiak is a merchant and no carrier is involved, so without a breach the risk would stay with Kodiak until Bear picked up the copiers.\n- Kodiak identified conforming copiers by tagging them with Bear's name on May 10.\n- Bear repudiated on May 12, and the fire came on May 14, within a commercially reasonable time.\n- Kodiak's insurance paid $25,000 of the $40,000 loss.\n\nBear bears the uninsured $15,000.\n\nSee [Risk of Loss](/reg/business-law/sales-article-of-the-ucc#risk-of-loss) and [Identification](/reg/business-law/sales-article-of-the-ucc#identification).",
+      "followups": [
+        "What does it mean for goods to be identified?",
+        "Who bears the risk when a non-merchant sells without a carrier?",
+        "Can the parties allocate risk of loss by agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01016.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the normal rule.** Kodiak is a merchant and Bear is picking up the copiers, so no carrier is involved. Without a breach, Kodiak would keep the risk until Bear received them.\n2. **Check for a breach that shifts the risk.** Bear repudiated on May 12, after Kodiak identified conforming copiers on May 10. A breaching buyer bears the risk for a commercially reasonable time.\n3. **Confirm the timing.** The fire came on May 14, two days after the repudiation, before a commercially reasonable time to resell had passed.\n4. **Measure the shortfall in insurance.** Loss of $40,000 - insurance of $25,000 = $15,000.\n5. **Assign the loss.** Bear bears the $15,000 the insurance does not cover.\n\nThe answer is $15,000. On the exam, when a buyer breaches before risk passes, start from the seller's insurance and put only the uninsured part on the buyer.",
+      "followups": [
+        "What if Kodiak had no insurance on the copiers?",
+        "What if Kodiak had not yet tagged any copiers?",
+        "How does a seller's breach affect risk of loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01016.mcq-explain-choices": 1,
+    "MCQ-REG-01016.mcq-concept": 1,
+    "MCQ-REG-01016.mcq-steps": 1
+  }
+}

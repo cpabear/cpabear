@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00439",
+  "hash": "ac4e543015e9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00439.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to make no reference to it in the auditor's report. In a report containing an unmodified opinion, the user auditor does not refer to the work of a service auditor unless law or regulation requires it, and here none does.\n\n**Refer to it, to show that part of the evidence came from another CPA.** The SOC report is evidence like any other, and the user auditor remains fully responsible for the opinion. A reference could be misread as dividing responsibility for the opinion or as a qualification, so it is not made in an unmodified opinion.\n\n**Refer to it and state that responsibility is divided with the service auditor.** A user auditor never divides responsibility with a service auditor. Making reference to another auditor belongs to group audits, where the group auditor may decide to make reference to a referred-to auditor that audited a component.\n\n**Make no reference to it in the auditor's report.** This is the answer. Kodiak's auditor used the custodian's SOC 1 Type 2 report as evidence, found no problems, and is issuing an unmodified opinion, with no law or regulation requiring a reference. The report says nothing about the service auditor.\n\n**Refer to it in an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph draws attention to a matter presented in the financial statements. Where the auditor got its evidence is not such a matter.\n\nA reference has a place only where it is relevant to explaining a modified opinion, and then the report states that the reference does not diminish the user auditor's responsibility for the opinion.",
+      "followups": [
+        "How is a referred-to auditor different from a service auditor?",
+        "What if a regulator required a reference?",
+        "When could a reference help explain a modified opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00439.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether the user auditor's report mentions the service auditor.\n\nThe idea: the user auditor takes full responsibility for its opinion. A SOC report is evidence like any other, which the user auditor evaluated and chose to use. Naming the service auditor in the report could suggest that someone else shares the responsibility, or that something is wrong.\n\nThe rule: the user auditor does not refer to the work of a service auditor in a report containing an unmodified opinion, unless law or regulation requires it. A reference could be misread as dividing responsibility or as a qualification. If a reference is relevant to explaining a modification of the opinion, the report states that the reference does not diminish the user auditor's responsibility for the opinion.\n\nThe rule is easy to confuse with a group audit:\n\n| | Service auditor | Referred-to auditor |\n|---|---|---|\n| Who it is | A CPA reporting on a service organization's controls | Another firm that audited a component of a group |\n| Can the opinion divide responsibility with it? | Never | The group auditor may decide to make reference |\n\nKodiak's auditor relied on the custodian's SOC 1 Type 2 report, found no problems, and is issuing an unmodified opinion, and no law or regulation requires a reference. So the report makes no reference to the service auditor's work. See [Effect on the Auditor's Report](/aud/internal-control/soc-reports#effect-on-the-auditors-report).",
+      "followups": [
+        "What does making reference mean in a group audit?",
+        "Would a qualified opinion change whether the report mentions it?",
+        "Who is responsible if the SOC report turns out wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00439.mcq-explain-choices": 1,
+    "MCQ-AUD-00439.mcq-concept": 1,
+    "MCQ-AUD-00439.mcq-remember": 1
+  }
+}

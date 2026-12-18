@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01712",
+  "hash": "828d0059fd89",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01712.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. The basis section quantifies the misstatement's effects, and net income is overstated by the missing write-down net of its tax effect.\n\n**$150,000.** This is the tax effect alone: $600,000 × 25% = $150,000. Recording the write-down would decrease income tax expense by this amount, which the basis section also shows, but it is not the overstatement of net income.\n\n**$450,000.** This is the answer. Under FIFO, inventory is carried at the lower of cost and net realizable value, so the write-down is $900,000 - $300,000 = $600,000. Net of the $150,000 decrease in income tax expense, net income is overstated by $600,000 - $150,000 = $450,000.\n\n**$600,000.** This is the pretax write-down. It is the overstatement of inventory and the understatement of cost of sales, but it ignores the tax effect that recording the write-down would bring.\n\n**$675,000.** This takes 75% of the full $900,000 cost, as if the inventory were worth nothing. The inventory still has a net realizable value of $300,000, so only the $600,000 excess of cost over net realizable value is misstated.\n\nThe replacement cost of $280,000 plays no part. It would matter under lower of cost or market, which applies to LIFO and the retail inventory method, not to FIFO.\n\n| Effect shown in the basis section | Amount |\n|---|---|\n| Inventory overstated | $600,000 |\n| Cost of sales understated | $600,000 |\n| Income tax expense overstated | $150,000 |\n| Net income and equity overstated | $450,000 |",
+      "followups": [
+        "What if the effects could not be readily measured?",
+        "How would the basis section describe an omitted disclosure?",
+        "What if the misstatement were pervasive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01712.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the basis for modification section must say about a misstatement of specific amounts. In plain English, the auditor does not just announce that something is wrong. It tells readers how wrong, so they can adjust the figures themselves.\n\nThe rule, from AU-C 705: when a material misstatement relates to specific amounts, the basis section describes the misstatement and quantifies its financial effects, unless that is impracticable, in which case it says so. For misstated narrative disclosures, it explains how they are misstated; for omitted information, it describes the nature of what is missing; and for an inability to obtain evidence, it gives the reasons. Even with an adverse opinion or a disclaimer, it also describes any other matters that would have required a modification.\n\nApplied to Panda: the obsolete inventory is carried at cost of $900,000 though its net realizable value is $300,000, so inventory is overstated by $600,000. Recording the write-down would increase cost of sales by $600,000 and decrease income tax expense by $600,000 × 25% = $150,000. Net income and equity are therefore overstated by $450,000. The Basis for Qualified Opinion section states each of these effects.\n\nThe chapter's section [Describing the Matter in the Basis Section](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#describing-the-matter-in-the-basis-section) works a similar inventory example.",
+      "followups": [
+        "What does the basis section say for a scope limitation?",
+        "Must an adverse opinion's basis section mention other matters?",
+        "What if quantifying the effects were impracticable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01712.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the misstatement.** Panda uses FIFO, so inventory belongs at the lower of cost and net realizable value. Replacement cost does not apply.\n2. **Measure the write-down.** Cost less net realizable value: $900,000 - $300,000 = $600,000. Inventory is overstated and cost of sales understated by $600,000.\n3. **Compute the tax effect.** $600,000 × 25% = $150,000. Recording the write-down would decrease income tax expense by this amount.\n4. **Net the two.** Net income is overstated by $600,000 - $150,000 = $450,000. Equity is overstated by the same amount.\n5. **Check the choices.** $150,000 is the tax effect alone, $600,000 is the pretax amount, and $675,000 writes off the full cost.\n\nNet income is overstated by $450,000. On the exam, when a question asks for the effect on net income, find the pretax amount first, then take off the tax.",
+      "followups": [
+        "What would the basis section say about equity?",
+        "How would LIFO change the measurement?",
+        "What if the tax rate were 21%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01712.mcq-explain-choices": 1,
+    "MCQ-AUD-01712.mcq-concept": 1,
+    "MCQ-AUD-01712.mcq-steps": 1
+  }
+}

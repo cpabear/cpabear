@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01406",
+  "hash": "31363d8206c4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01406.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Statement of assets, liabilities, and equity (income tax basis).\" Special purpose framework statements must carry titles that set them apart from GAAP statements and fit the basis actually used.\n\n**Statement of financial position.** This is a GAAP title. Unmodified titles such as \"statement of financial position,\" \"balance sheet,\" and \"income statement\" suggest the statements follow GAAP, which is exactly what special purpose framework statements must avoid.\n\n**Assets and liabilities arising from cash transactions.** This is the usual balance sheet title under the cash basis. Grizzly prepares its statements on the income tax basis, so a cash basis title would misdescribe them.\n\n**Admitted assets, liabilities, and surplus (statutory basis).** This title belongs to a regulatory basis, such as the statutory basis an insurance company reports on. \"Admitted assets\" and \"surplus\" are regulatory terms that do not describe Grizzly's statements.\n\n**Assets, liabilities, and equity (income tax basis).** This is the answer. It describes what the statement reports and names the basis in parentheses, so no reader can mistake it for a GAAP balance sheet.\n\n| Framework | Balance sheet equivalent |\n|---|---|\n| Cash basis | Statement of assets and liabilities arising from cash transactions |\n| Modified cash basis | Statement of assets, liabilities, and equity (modified cash basis) |\n| Income tax basis | Statement of assets, liabilities, and equity (income tax basis) |\n| Regulatory basis | Statement of admitted assets, liabilities, and surplus (statutory basis) |\n\nExplaining the changes in equity in the notes, rather than in a separate statement, is allowed and does not change the title.",
+      "followups": [
+        "What title goes on the income statement equivalent here?",
+        "Must Grizzly include a statement of cash flows?",
+        "What must the notes say about the income tax basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01406.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how special purpose framework statements are titled. The idea is simple: a reader who sees \"balance sheet\" assumes GAAP. Statements on another basis must not look like GAAP statements, so their titles say what they report and which basis they use, and the notes explain the basis.\n\nThe rule: use titles that distinguish the statements from GAAP statements. Unmodified titles such as \"balance sheet,\" \"income statement,\" and \"statement of cash flows\" are avoided. The statements must still include the equivalent of a balance sheet and an income statement, explain changes in owners' equity in a separate statement or in the notes, and describe the basis and how it differs from GAAP, without quantifying the differences. A statement of cash flows is not required.\n\nApplied to Grizzly: it reports on the income tax basis, so its balance sheet equivalent is the statement of assets, liabilities, and equity (income tax basis), alongside its statement of revenues and expenses (income tax basis). \"Statement of financial position\" suggests GAAP, the cash basis title describes a different basis, and the statutory title belongs to a regulated insurer. Explaining equity changes in the notes is allowed.\n\nSee [Presentation Rules and Statement Titles](/far/specialized-reporting/modified-cash-basis#presentation-rules-and-statement-titles) for the full table of titles by framework.",
+      "followups": [
+        "What is the cash basis title for the income statement?",
+        "Do the notes have to quantify differences from GAAP?",
+        "What title would a modified cash basis balance sheet use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01406.mcq-explain-choices": 1,
+    "MCQ-FAR-01406.mcq-concept": 1,
+    "MCQ-FAR-01406.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01282",
+  "hash": "c553dafdd5c0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01282.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $182,171. The lease term includes the two extension years, because Grizzly is reasonably certain to extend, so the liability is the present value of six payments: four of $40,000 and two of $30,000.\n\n**$138,604.** This discounts only the four noncancelable payments: $40,000 × 3.465106. The lease term also includes periods covered by an option to extend that the lessee is reasonably certain to exercise, and rent well below market gives Grizzly a strong reason to extend.\n\n**$182,171.** This is the answer. The first four payments are worth $138,604. The extension payments come at the end of Years 5 and 6, so their factor is the six-period factor less the four-period factor: 4.917324 - 3.465106 = 1.452218, and $30,000 × 1.452218 = $43,567. The total is $138,604 + $43,567 = $182,171.\n\n**$193,606.** This discounts the extension payments with the two-period factor: $30,000 × 1.833393 = $55,002. That factor treats them as if they were paid at the end of Years 1 and 2. They are paid at the end of Years 5 and 6, so they must be discounted further.\n\n**$196,693.** This discounts six payments of $40,000: $40,000 × 4.917324. The lease term is six years, but the rent drops to $30,000 in the extension years, and the liability uses the payments Grizzly will actually make.\n\nThe warehouse's 30-year economic life matters for classification, not for measuring the liability.",
+      "followups": [
+        "What if Grizzly were not reasonably certain to extend?",
+        "How does a termination option affect the lease term?",
+        "Would the extension change the lease's classification here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01282.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the lease term, the period over which the lessee measures its lease payments. The idea is that the term should reflect how long the lessee will really use the asset, not just the minimum the contract requires.\n\nThe rule: the lease term is the noncancelable period, plus periods covered by an option to extend that the lessee is reasonably certain to exercise, plus periods covered by an option to terminate that the lessee is reasonably certain not to exercise. The lease liability is the present value of the lease payments over that term.\n\nApplied to Grizzly: the noncancelable period is four years. The two-year extension at rent well below market is reasonably certain to be exercised, so the lease term is six years. The payments are $40,000 at the end of Years 1 to 4 and $30,000 at the end of Years 5 and 6:\n\n- Years 1 to 4: $40,000 × 3.465106 = $138,604\n- Years 5 and 6: $30,000 × (4.917324 - 3.465106) = $30,000 × 1.452218 = $43,567\n- Lease liability: $138,604 + $43,567 = $182,171\n\nThe chapter states the rule in [Lease Term](/far/special-topics-and-transactions/lease-accounting#lease-term).",
+      "followups": [
+        "Does the right-of-use asset start at the same amount?",
+        "Is a termination penalty ever a lease payment?",
+        "What if the lessee may cancel after Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01282.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the lease term.** Grizzly is reasonably certain to extend, so the term is 4 + 2 = 6 years.\n2. **List the payments.** $40,000 at the end of Years 1 to 4, and $30,000 at the end of Years 5 and 6.\n3. **Discount the first four.** $40,000 × 3.465106 = $138,604.24.\n4. **Build a factor for Years 5 and 6.** The six-period factor less the four-period factor: 4.917324 - 3.465106 = 1.452218.\n5. **Discount the extension payments.** $30,000 × 1.452218 = $43,566.54.\n6. **Add.** $138,604.24 + $43,566.54 = $182,170.78, or $182,171.\n\nThe lease liability is $182,171. On the exam, when payments change partway through a lease, discount each block with a factor that covers exactly its periods.",
+      "followups": [
+        "Is there another way to discount the Year 5 and 6 payments?",
+        "What is Grizzly's Year 1 interest on this liability?",
+        "What would Year 1 lease cost be as an operating lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01282.mcq-explain-choices": 1,
+    "MCQ-FAR-01282.mcq-concept": 1,
+    "MCQ-FAR-01282.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00948",
+  "hash": "5bb499838e60",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00948.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the county may show a $300,000 increase, labeled as a net change. GASB 101 lets a government present only the net change in its compensated absences liability, as long as it identifies it as a net change.\n\n**The county must show the gross $1,100,000 increase and $800,000 decrease.** This was the rule before GASB 101. The county may still show the gross amounts, but it no longer must.\n\n**The county must name the governmental funds that typically liquidate the liability.** GASB 101 dropped the requirement to disclose which governmental funds have typically liquidated the compensated absences liability.\n\n**The county may leave compensated absences out of the rollforward.** Compensated absences are a long-term liability of governmental activities, so they appear in the rollforward with the bonds and the other long-term liabilities, along with the $900,000 due within one year.\n\n**The county may show a $300,000 increase, labeled as a net change.** This is the answer. The net change is the $2,800,000 ending balance less the $2,500,000 beginning balance, which equals the $1,100,000 earned less the $800,000 used.",
+      "followups": [
+        "Does the $900,000 due within one year still appear?",
+        "Can the county choose to show gross amounts anyway?",
+        "Which liabilities still show gross increases and decreases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00948.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two changes **GASB 101** made to the long-term liabilities note for compensated absences.\n\nThe idea: a compensated absences liability churns constantly. Employees earn leave every pay period and use it all year, so the gross increases and decreases are large, hard to track, and tell a reader little. What matters most is where the balance ended and how much of it will be paid soon.\n\nThe rule: the long-term liabilities note rolls each liability forward and shows the amount due within one year. For compensated absences, GASB 101:\n\n- lets a government present only the **net change** in the liability, as long as it is labeled as a net change, instead of gross increases and decreases, and\n- dropped the requirement to disclose which governmental funds have typically liquidated the liability.\n\n| Compensated absences | Grizzly County |\n|---|--:|\n| Beginning balance | $2,500,000 |\n| Net change, in place of $1,100,000 earned and $800,000 used | 300,000 |\n| Ending balance | $2,800,000 |\n| Due within one year | $900,000 |\n\nApplied here: Grizzly may show a single $300,000 increase labeled as a net change, or the gross amounts if it prefers. The liability stays in the rollforward, and the $900,000 due within one year is still disclosed. The section's sample rollforward shows this layout, with the row labeled \"Compensated absences (net change)\" and its decreases column left blank. See [Long-Term Liabilities](/bar/governmental-financial-statements/notes-to-financial-statements#long-term-liabilities).",
+      "followups": [
+        "What is the due-within-one-year column used for?",
+        "How would the gross presentation look in the rollforward?",
+        "What else goes in the long-term liabilities note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00948.mcq-explain-choices": 1,
+    "MCQ-BAR-00948.mcq-concept": 1,
+    "MCQ-BAR-00948.mcq-remember": 1
+  }
+}

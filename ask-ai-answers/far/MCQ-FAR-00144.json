@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00144",
+  "hash": "690b7b3ae24d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00144.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A gain on translating the German subsidiary.\" The AOCI column collects only items of other comprehensive income, and a translation adjustment is one. The other three are recognized in net income and reach equity through retained earnings.\n\n**A gain on a supplier payable denominated in euros.** This is a foreign currency transaction gain. Bear owes euros on its own payable, and gains and losses on such receivables and payables go to net income, so this one reaches equity through the retained earnings column.\n\n**An unrealized gain on equity securities.** Equity securities are measured through net income, so their unrealized gains do not pass through OCI. There is no available-for-sale category for equity securities.\n\n**An unrealized gain on trading debt securities.** Trading securities are measured at fair value through net income, so their unrealized gains never pass through OCI. Only the AFS category sends unrealized gains on debt securities to OCI.\n\n**A gain on translating the German subsidiary.** This is the answer. The subsidiary's functional currency is the euro, so its statements are translated into dollars when Bear consolidates, and the translation adjustment is OCI, which accumulates in AOCI.\n\nAll four items are gains, and two involve euros, so the wording alone does not decide it. What decides it is whether the item is on the short list of OCI items.",
+      "followups": [
+        "What else besides translation goes in the AOCI column?",
+        "How would remeasuring a subsidiary be treated?",
+        "Does the AOCI column tie to the comprehensive income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00144.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the AOCI column holds. The statement of changes in stockholders' equity has a column for each component, and two of them receive the period's results:\n\n| Column | Receives |\n|---|---|\n| Retained earnings | Net income, which includes every gain and loss not on the OCI list |\n| AOCI | Other comprehensive income only, by type, less reclassifications into net income |\n\nOCI is a short list: unrealized gains and losses on available-for-sale debt securities, foreign currency translation adjustments, pension adjustments, and a few others. A gain that is not on it goes through net income, even if it is unrealized.\n\nApplied to Bear:\n\n- Translating the German subsidiary, whose functional currency is the euro, produces a translation adjustment: OCI, so the AOCI column.\n- The gain on the euro payable is a foreign currency transaction gain: net income.\n- Unrealized gains on equity securities and on trading debt securities: net income.\n\nThat is why the translation gain is the item for the AOCI column. See [The AOCI Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#the-aoci-column).",
+      "followups": [
+        "What does an AOCI rollforward look like?",
+        "How do the trading gains reach the equity statement?",
+        "Would gains on AFS debt securities go in AOCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00144.mcq-explain-choices": 1,
+    "MCQ-FAR-00144.mcq-concept": 1,
+    "MCQ-FAR-00144.mcq-remember": 1
+  }
+}

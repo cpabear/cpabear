@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00246",
+  "hash": "892c3c972fec",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00246.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. The most Grizzly should pay for a perfectly reliable study is the expected value of perfect information (EVPI): the expected NPV of deciding after learning the outcome, less the expected NPV of deciding now.\n\n**$120,000.** This weights the $300,000 loss avoided by 40%, the probability of strong demand: 0.40 × $300,000. The study avoids the loss only when demand is weak, which has a 60% probability.\n\n**$140,000.** This is the expected NPV of building without the study: 0.40 × $800,000 + 0.60 × (-$300,000) = $320,000 - $180,000 = $140,000. The study is worth the improvement it makes to that expected value, not the value itself.\n\n**$180,000.** This is the answer. With the study, Grizzly builds only when demand will be strong: 0.40 × $800,000 = $320,000. EVPI = $320,000 - $140,000 = $180,000, which equals the expected loss avoided, 0.60 × $300,000.\n\n**$300,000.** This is the loss the study avoids if demand turns out weak. But weak demand is only 60% likely, so the study's value is the expected loss avoided, 0.60 × $300,000 = $180,000.\n\nBecause no real study is perfectly reliable, $180,000 is a ceiling on what any study of demand is worth to Grizzly.",
+      "followups": [
+        "Why does EVPI equal the expected loss avoided?",
+        "What if the study were only partly reliable?",
+        "What is Grizzly's expected NPV if the study costs $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00246.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the expected value of perfect information, which puts a price on a forecast.\n\nThe idea: information is worth paying for only because it could change the decision. Without the study, Grizzly builds, since the expected NPV is positive, and it accepts a 60% chance of losing $300,000. A study that reveals demand in advance lets Grizzly build only when demand will be strong and walk away when it will be weak.\n\nThe rule: EVPI = expected value of deciding after learning the outcome - expected value of deciding now.\n\n| Decision | Strong (40%) | Weak (60%) | Expected NPV |\n|---|---:|---:|---:|\n| Decide now: build | $800,000 | ($300,000) | $140,000 |\n| Decide after the study | $800,000 (build) | $0 (do not build) | $320,000 |\n| EVPI | | | $180,000 |\n\nThe whole gain comes from the weak-demand branch, where the study turns a $300,000 loss into $0. So EVPI also equals the expected loss avoided: 0.60 × $300,000 = $180,000. It is the most Grizzly should pay for a perfectly reliable study, and since real studies are never perfect, a ceiling on what any study is worth. The answer is $180,000. See [Decision Trees and the Value of Information](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#decision-trees-and-the-value-of-information).",
+      "followups": [
+        "How would a decision tree lay out Grizzly's choice?",
+        "What if Grizzly would not build without the study?",
+        "Should Grizzly buy the study for $200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00246.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value deciding now.** 0.40 × $800,000 + 0.60 × (-$300,000) = $320,000 - $180,000 = $140,000. That beats the $0 of not building, so without the study Grizzly builds.\n2. **Value deciding with perfect information.** If the study shows strong demand, build: 0.40 × $800,000 = $320,000. If it shows weak demand, do not build: 0.60 × $0 = $0. Total: $320,000.\n3. **Subtract.** EVPI = $320,000 - $140,000 = $180,000.\n4. **Check with the loss avoided.** The study helps only on the weak branch, where it avoids the $300,000 loss: 0.60 × $300,000 = $180,000.\n\nThe answer is $180,000.\n\nOn the exam, the check in step 4 is also a shortcut. When the best choice without information is to go ahead, and walking away is worth $0, EVPI is the probability of the bad outcome times the loss it avoids.",
+      "followups": [
+        "What if strong demand had only a 20% probability?",
+        "Why is EVPI an upper limit for a real study?",
+        "What is the expected NPV if the study costs $60,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00246.mcq-explain-choices": 1,
+    "MCQ-BAR-00246.mcq-concept": 1,
+    "MCQ-BAR-00246.mcq-steps": 1
+  }
+}

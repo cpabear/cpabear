@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00407",
+  "hash": "c3f0e56a45db",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00407.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. A refund liability is the rebates still expected to be paid, updated to the latest estimate at the reporting date.\n\n**$0.** This records rebates only as they are paid. Expected rebates reduce revenue at the sale, and those still to be paid are a refund liability.\n\n**$30,000.** This is the answer. Grizzly now expects 20,000 × 30% = 6,000 rebates and has paid 4,000, so 2,000 remain: 2,000 × $15 = $30,000.\n\n**$60,000.** This keeps the original 40% estimate: 20,000 × 40% = 8,000 rebates, less 4,000 paid, leaves 4,000 × $15 = $60,000. A refund liability is updated at each reporting date, and the drop in expected rebates increases revenue.\n\n**$90,000.** This is all the rebates now expected, 6,000 × $15, including the 4,000 already paid. Rebates paid, 4,000 × $15 = $60,000, reduce the refund liability.\n\nFollowing the liability through: at the sales, Grizzly recorded 20,000 × 40% × $15 = $120,000. At year-end it revises expected rebates to $90,000, and the $30,000 decrease is added back to revenue. After $60,000 of payments, the liability is $90,000 - $60,000 = $30,000. Net sales revenue for Year 1 is (20,000 × $50) - $90,000 = $1,000,000 - $90,000 = $910,000.",
+      "followups": [
+        "Why does the revised estimate adjust revenue, not expense?",
+        "What if the estimate had risen to 50%?",
+        "What entry records the change in estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00407.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a refund liability for cash rebates is measured and updated.\n\nA cash rebate refunds part of the price, so it is variable consideration under ASC 606. At the sale, the company estimates the rebates it expects to pay, recognizes revenue net of them, and records a refund liability. Two things then change the liability: rebates paid reduce it, and a new estimate at each reporting date resets it, with the change adjusting revenue, not expense.\n\nGrizzly's year in entries. At the sales, with the original 40% estimate (20,000 × 40% × $15 = $120,000):\n\n```journal\nYear 1\nDr. Cash[a] 1,000,000\nCr. Sales revenue[r] 880,000\nCr. Refund liability[l] 120,000\n```\n\nThe 4,000 rebates paid:\n\n```journal\nYear 1\nDr. Refund liability[l] 60,000\nCr. Cash[a] 60,000\n```\n\nThe new estimate, 20,000 × 30% × $15 = $90,000, is $30,000 lower:\n\n```journal\nDec 31, Year 1\nDr. Refund liability[l] 30,000\nCr. Sales revenue[r] 30,000\n```\n\nThe liability ends at $120,000 - $60,000 - $30,000 = $30,000, the 2,000 rebates still expected at $15, which is the answer. Net sales revenue is $880,000 + $30,000 = $910,000. See [Cash Rebates](/far/liabilities/commitments-and-warranties#cash-rebates).",
+      "followups": [
+        "What if 35% were now expected to claim?",
+        "How is a rebate different from a premium offer?",
+        "Why does the change adjust revenue rather than expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00407.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Use the latest estimate.** Claims data at December 31, Year 1, shows 30% will claim: 20,000 × 30% = 6,000 rebates.\n2. **Subtract rebates paid.** 6,000 - 4,000 = 2,000 still to be paid.\n3. **Price them.** 2,000 × $15 = $30,000 refund liability.\n4. **Check through the accounts.** Original liability: 20,000 × 40% × $15 = $120,000. Less payments: 4,000 × $15 = $60,000. Less the decrease in estimate: $120,000 - $90,000 = $30,000. Ending: $120,000 - $60,000 - $30,000 = $30,000.\n\nThe answer is $30,000. The $30,000 decrease in the estimate increases Year 1 revenue, which ends at $1,000,000 - $90,000 = $910,000.\n\nOn the exam, when an estimate changes during the year, measure the liability with the newest estimate and use the old one only to find the adjustment.",
+      "followups": [
+        "What is Grizzly's net sales revenue for Year 1?",
+        "What if claims data showed 45% will claim?",
+        "How would the estimate change be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00407.mcq-explain-choices": 1,
+    "MCQ-FAR-00407.mcq-concept": 1,
+    "MCQ-FAR-00407.mcq-steps": 1
+  }
+}

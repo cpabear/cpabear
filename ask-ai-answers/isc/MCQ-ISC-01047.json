@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01047",
+  "hash": "aabb12ae482f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01047.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is restricting the contractor's access to the temperature systems. The contractor is a vendor with access, and the threat is that a compromised vendor becomes the attacker's way in, made worse because this vendor can reach far more than it needs.\n\n**A web application firewall in front of Bear's online store.** Web application firewalls protect customer portals from web application attacks. Bear already has one, and it guards the store, not the VPN. The contractor's account comes in through a different door.\n\n**Restricting the contractor's access to the temperature systems.** This is the answer. The chapter's controls for vendors with access are vendor risk assessments, SOC reports, least-privilege access, and network segmentation. The contractor needs to reach the temperature systems and nothing else. Limiting its account to those systems, on their own segment, means an attacker who compromises the contractor cannot get from its account to the payment servers.\n\n**Verifying the integrity of each software update before installing it.** This is a control for software and hardware supply chain threats, malicious code inserted into a trusted product or update. The contractor's path into Bear is a network account, not software Bear installs.\n\n**Rate limiting and multi-factor authentication on customer sign-ins.** These are controls for customer portals, against credential stuffing and DDoS. The threat here does not come through customers' accounts.\n\n| Connection | Main controls |\n|---|---|\n| Vendors with access | Risk assessments, SOC reports, least privilege, segmentation |\n| Customer portals | Web application firewalls, rate limiting, MFA |\n| Partner integrations | API testing, strong authentication between systems, sharing only needed data |\n| Supply chain | Due diligence, verifying software integrity, tracking components |\n\nBear has also never reviewed the contractor's security, so a vendor risk assessment belongs on the list too.",
+      "followups": [
+        "What is a software supply chain compromise?",
+        "How does a SOC report help assess a vendor?",
+        "What threats come through partner integrations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01047.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to determine the threats an organization faces by looking at its connections with outside parties.\n\nThe idea: every connection to a customer, vendor, or partner is a path in or out. A vendor that can reach the organization's network is only as safe as the vendor's own security, so an attacker who breaks into the vendor may simply walk through the connection. The more the vendor can reach, the more the attacker can reach.\n\nThe rule: for vendors with access, the chapter names two threats, that a compromised vendor becomes the attacker's way in and that vendors may hold more access than they need, and four controls: vendor risk assessments, SOC reports, least-privilege access, and network segmentation. Customer portals, partner integrations, and the supply chain each have their own threats and controls.\n\nApplied to Bear: the contractor needs to monitor temperature systems, but for convenience its VPN account reaches the whole network, including the servers that process customer card payments, and Bear has not reviewed the contractor's security. Both of the chapter's vendor threats are present. Least privilege and segmentation, limiting the account to the temperature systems on their own segment, cut the path from the contractor to the payment servers. A vendor risk assessment would address the unknown security on the contractor's side. The web application firewall Bear already runs protects its online store and does nothing about this connection.\n\nSee [Determining the Threats to an Organization](/isc/security/threats-and-attacks#determining-the-threats-to-an-organization).",
+      "followups": [
+        "How do a hospital's top threats differ from a bank's?",
+        "What threats do cloud applications face?",
+        "Why does credential stuffing work against customer portals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01047.mcq-explain-choices": 1,
+    "MCQ-ISC-01047.mcq-concept": 1
+  }
+}

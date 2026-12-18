@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00957",
+  "hash": "79b751a05a51",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00957.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,900,000. Accumulated depreciation rolls forward like the asset classes: the beginning balance, plus the year's depreciation, less the accumulated depreciation on assets disposed of: $20,000,000 + $2,500,000 - $600,000 = $21,900,000.\n\n**$21,500,000.** This removes the equipment's $1,000,000 cost from accumulated depreciation: $20,000,000 + $2,500,000 - $1,000,000 = $21,500,000. The cost comes out of the equipment class; only its $600,000 of accumulated depreciation comes out of accumulated depreciation.\n\n**$21,900,000.** This is the answer: the beginning $20,000,000, plus $2,500,000 of depreciation, less the $600,000 of accumulated depreciation on the equipment sold.\n\n**$22,300,000.** This adds the $400,000 of lease amortization: $21,900,000 + $400,000 = $22,300,000. Under GASB 104, lease assets and their accumulated amortization are shown separately from owned capital assets.\n\n**$22,500,000.** This leaves out the sale: $20,000,000 + $2,500,000 = $22,500,000. When an asset is disposed of, its accumulated depreciation is removed along with its cost.\n\nThe $300,000 of proceeds is there to distract. It matters only for the loss on the sale: the equipment's carrying amount was $1,000,000 - $600,000 = $400,000, so the loss is $400,000 - $300,000 = $100,000.",
+      "followups": [
+        "Where is the $100,000 loss reported?",
+        "How is the equipment class rolled forward for the sale?",
+        "What else does the capital asset note report by function?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00957.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the **capital asset note** rolls accumulated depreciation forward, and what stays out of it.\n\nThe idea: accumulated depreciation is a running total of the cost already used up on the assets still on hand. It grows with each year's depreciation and shrinks when an asset leaves, because that asset's share leaves with it. Lease assets keep their own running total, accumulated amortization, so they never mix in.\n\nThe rule: the capital asset note presents a rollforward for each major class (beginning, increases, decreases, ending), with accumulated depreciation shown the same way. Under GASB 104, lease assets are disclosed separately, by major class of underlying asset, with their own accumulated amortization.\n\n| Accumulated depreciation, owned capital assets | Amount |\n|---|--:|\n| Balance, July 1, Year 1 | $20,000,000 |\n| Increase: depreciation expense | 2,500,000 |\n| Decrease: equipment sold | (600,000) |\n| Balance, June 30, Year 2 | $21,900,000 |\n\nThe equipment's $1,000,000 cost is a decrease in the equipment class, not in accumulated depreciation. The $400,000 of lease amortization goes on the separate accumulated amortization line for lease assets. The $300,000 of proceeds affects only the $100,000 loss on the sale. See [Capital Assets and Infrastructure](/bar/governmental-financial-statements/notes-to-financial-statements#capital-assets-and-infrastructure).",
+      "followups": [
+        "Where does the lease amortization line appear in the note?",
+        "Why are land and construction in progress not depreciated?",
+        "What would the equipment class show for the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00957.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** Accumulated depreciation on owned capital assets at July 1, Year 1: $20,000,000.\n2. **Add the year's depreciation.** $20,000,000 + $2,500,000 = $22,500,000.\n3. **Remove the accumulated depreciation on the equipment sold.** $22,500,000 - $600,000 = $21,900,000. The equipment's $1,000,000 cost comes out of the equipment class, not this line.\n4. **Keep lease amortization out.** The $400,000 goes in the separate accumulated amortization line for lease assets.\n5. **Set aside the proceeds.** The $300,000 affects only the loss on the sale: ($1,000,000 - $600,000) - $300,000 = $100,000.\n\nThe answer is $21,900,000.\n\nOn the exam, a disposal touches two lines of the note: the asset's cost leaves its class, and its accumulated depreciation leaves accumulated depreciation.",
+      "followups": [
+        "What if the equipment had sold for $500,000?",
+        "How does the sale change capital assets, net?",
+        "How are lease assets amortized in the note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00957.mcq-explain-choices": 1,
+    "MCQ-BAR-00957.mcq-concept": 1,
+    "MCQ-BAR-00957.mcq-steps": 1
+  }
+}

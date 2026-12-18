@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01341",
+  "hash": "e24d3280a68b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01341.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $147,000. Inventory bought on account in a foreign currency is recorded at the spot rate on the transaction date and stays at that dollar cost; only the payable moves with the rate.\n\n**$147,000.** This is the answer. The goods cost ¥30,000,000 × $0.0070 = $210,000, and Bear sold 70% of them: $210,000 × 70% = $147,000.\n\n**$149,100.** This prices the goods at the January 15 payment rate: ¥30,000,000 × $0.0071 = $213,000, and 70% of that is $149,100. Payment settles the payable; it does not reach back and change the cost of goods already recorded. The payment also falls in Year 2, after the balance sheet date.\n\n**$155,400.** This remeasures the goods at the year-end rate: ¥30,000,000 × $0.0074 = $222,000, and 70% of that is $155,400. That rate does apply at December 31, but only to the payable, which is monetary. Inventory is nonmonetary.\n\n**$159,000.** This adds the $12,000 loss on the payable ($222,000 - $210,000) to the cost of the goods sold: $147,000 + $12,000. The transaction loss is real, but it is reported on its own as a foreign currency transaction loss, not as part of the cost of inventory.\n\n| Item | Year 1 amount |\n|---|---:|\n| Cost of goods sold | $147,000 |\n| Inventory on hand (30%) | $63,000 |\n| Accounts payable at December 31 | $222,000 |\n| Foreign currency transaction loss | $12,000 |",
+      "followups": [
+        "What gain or loss does Bear report when it pays on January 15?",
+        "Would a periodic inventory system change the answer?",
+        "How would a lower net realizable value affect the inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01341.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a foreign currency payable and the inventory bought with it are measured.\n\nThe idea: when Bear buys inventory on account in yen, two items appear. The inventory is something Bear owns, with a cost fixed when it was bought. The payable is a promise to pay yen, and its dollar amount moves with the rate. Only the promise is exposed.\n\nThe rule: on the transaction date, record both the asset and the payable at the spot rate. After that, the payable is a monetary item, remeasured at each balance sheet date, with the change reported as a transaction gain or loss in net income. The inventory is nonmonetary and stays at its historical dollar cost, so the cost of goods sold drawn from it uses that cost too.\n\nApplied to Bear: the goods and the payable are recorded at ¥30,000,000 × $0.0070 = $210,000. Bear sold 70%, so cost of goods sold is $147,000, and $63,000 stays in inventory. At December 31, the payable rises to ¥30,000,000 × $0.0074 = $222,000, a separate $12,000 transaction loss. That loss does not flow into cost of goods sold or inventory.\n\nThe chapter walks through the same pattern in [A Foreign Currency Payable](/far/special-topics-and-transactions/foreign-currency-issues#a-foreign-currency-payable).",
+      "followups": [
+        "Why does a stronger yen cause a loss on the payable?",
+        "What is Bear's gross profit on the goods sold?",
+        "Where does the $12,000 loss go in the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01341.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the purchase at the transaction date rate.** ¥30,000,000 × $0.0070 = $210,000 of inventory and payable.\n2. **Apply the share sold.** $210,000 × 70% = $147,000 of cost of goods sold.\n3. **Leave the cost alone at year-end.** The December 31 rate remeasures only the payable: ¥30,000,000 × $0.0074 = $222,000, a $12,000 transaction loss reported separately.\n4. **Set aside what does not affect cost.** The January 15 rate settles the payable in Year 2, and the $290,000 selling price is revenue.\n\nCost of goods sold is $147,000. On the exam, decide which items are monetary before you apply any rate after the purchase date.",
+      "followups": [
+        "What amount of inventory remains at December 31, Year 1?",
+        "What is the Year 2 gain or loss on the payable?",
+        "What if Bear had paid for the goods on October 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01341.mcq-explain-choices": 1,
+    "MCQ-FAR-01341.mcq-concept": 1,
+    "MCQ-FAR-01341.mcq-steps": 1
+  }
+}

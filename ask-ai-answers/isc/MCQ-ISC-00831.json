@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00831",
+  "hash": "c9b81d7d3cab",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00831.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is unauthorized use of cloud services by business units. A department that signs up for a cloud service without IT, legal, or finance knowing, often called shadow IT, is the governance problem in these facts.\n\n**Data location and compliance with privacy laws.** Data location matters when a law, such as HIPAA or the GDPR, restricts where data may be stored or processed. The service stores Bear's data in the United States, where Bear operates, and nothing in the facts suggests a location rule is broken. The mistake is reacting to the uploaded customer list rather than to how the service came in.\n\n**Contract terms such as the right to receive SOC reports.** Contract terms matter for every cloud service, but no one in IT, legal, or finance could review this contract, because no one knew the service existed. The unapproved sign-up comes first.\n\n**Ongoing monitoring of SOC reports and service levels.** Monitoring asks whether management reviews the reports and performance of the providers it uses and reassesses cloud risks as things change. It assumes management knows about the provider. Here the service turned up by chance in an expense review.\n\n**Unauthorized use of cloud services by business units.** This is the answer. Marketing used a company credit card to sign up and loaded customer data into the service, bypassing IT, legal, and finance. Until a service like this is known, none of the other governance questions can be asked about it.",
+      "followups": [
+        "Who stays accountable when a provider runs the technology?",
+        "Which COSO framework does the cloud guidance apply?",
+        "What makes data location a compliance concern?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00831.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the questions cloud governance asks, as COSO's *Enterprise Risk Management for Cloud Computing* frames them. The guidance applies COSO's enterprise risk management framework to the decision to use cloud services and to their ongoing oversight. Its central message: outsourcing the technology does not outsource accountability. The board and management remain responsible for governing the entity's use of the cloud.\n\nIn practice, cloud governance asks a handful of questions:\n\n- **Strategy and risk appetite:** does the cloud strategy support the objectives, within the board's risk appetite?\n- **Provider and concentration risk:** what if the provider fails, and how hard would it be to leave?\n- **Data location and compliance:** where is the data, and does that location satisfy the law?\n- **Contract terms:** service levels, incident notice, SOC reports, and an exit plan.\n- **Unauthorized use:** can business units sign up for cloud services without IT, legal, or finance knowing (\"shadow IT\")?\n- **Ongoing monitoring:** does management review SOC reports and service levels and reassess risks?\n\nApplied to Bear: marketing signed up with a company credit card and uploaded the customer list, and IT, legal, and finance learned of it only months later. That is unauthorized use. It also blocks every other question, because no one can review the contract, data location, or SOC reports of a service no one knows about.\n\nSee [COSO Guidance on Cloud Computing Governance](/isc/information-systems/it-infrastructure#coso-guidance-on-cloud-computing-governance).",
+      "followups": [
+        "Which ERM component covers board oversight of cloud use?",
+        "How does vendor lock-in show up in cloud governance?",
+        "What should a cloud contract's exit plan cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00831.mcq-explain-choices": 1,
+    "MCQ-ISC-00831.mcq-concept": 1
+  }
+}

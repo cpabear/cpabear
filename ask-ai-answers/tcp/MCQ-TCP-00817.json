@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00817",
+  "hash": "f82fd85226df",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00817.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $373,378. Section 1274 reduces the selling price to the note's present value, $373,378, which is below Drew's $400,000 basis, and his $26,622 loss on a sale to his own corporation is disallowed. Grizzly's basis is its cost, the present value.\n\n**$0; $373,378.** This is the answer. The note's present value is $420,000 × 0.888996 = $373,378, which becomes the selling price; the other $420,000 - $373,378 = $46,622 is original issue discount. Drew's amount realized is below his basis: $373,378 - $400,000 = ($26,622). He owns all of Grizzly, so §267 disallows the loss. Grizzly's basis is its $373,378 cost.\n\n**$0; $400,000.** This gives Grizzly Drew's basis, as if the land were a gift. After a disallowed loss, the buyer's basis is its own cost, here the note's present value.\n\n**$0; $420,000.** This uses the stated price, which would give Drew a $20,000 gain rather than a loss. Because the note bears no interest and the price exceeds $250,000, §1274 reduces the price to present value.\n\n**$26,622; $373,378.** This measures the loss correctly but lets Drew deduct it. A loss on a sale to a corporation the seller owns more than 50% of is disallowed under §267.\n\nThe stated price would have shown a gain. It is the §1274 recast that turns the sale into a loss, and §267 then disallows it.",
+      "followups": [
+        "How does Drew report the $46,622 of OID?",
+        "What if Grizzly later sells the land for $390,000?",
+        "What if Drew owned only 40% of Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00817.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two of the chapter's rules in sequence: §1274, which sets the selling price on a low-interest note, and §267, which disallows a loss on a sale to a related party.\n\nIn plain English, the price on a seller-financed sale is not what the contract says if the note carries no interest. Part of the $420,000 is really interest for waiting three years. Once that part is stripped out, the true price may fall below the seller's basis, and if the buyer is the seller's own corporation, the resulting loss is disallowed.\n\n| Step | Rule | Amount |\n|---|---|---:|\n| Stated price | | $420,000 |\n| Present value at the 4% short-term AFR, $420,000 × 0.888996 | §1274 | 373,378 |\n| OID: Drew's interest income and Grizzly's interest expense over 3 years | §1274 | 46,622 |\n| Drew's loss, $373,378 - $400,000 | | (26,622) |\n| Deductible loss | §267: Drew owns all of Grizzly | 0 |\n| Grizzly's basis: its cost | | 373,378 |\n\nSection 1274 applies because the price is more than $250,000 and the note bears no interest, and the 3-year note takes the short-term AFR. Grizzly's basis is its cost, the present value, and if it later sells the land at a gain, Drew's disallowed loss can reduce that gain.\n\nSo the answer is $0; $373,378. See [Seller-Financed Sales and Original Issue Discount (IRC §1274)](/tcp/property-transactions/related-party-transactions#seller-financed-sales-and-original-issue-discount-irc-1274).",
+      "followups": [
+        "What if the note had paid interest at the AFR?",
+        "Would §1239 matter if the property were a building?",
+        "How does Grizzly deduct the $46,622?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00817.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether §1274 applies.** The note bears no interest, and the $420,000 price is more than $250,000. Yes.\n2. **Pick the rate.** The note runs 3 years, so the 4% short-term AFR applies, factor 0.888996.\n3. **Discount the payment.** $420,000 × 0.888996 = $373,378. This is the selling price.\n4. **Compute Drew's result.** $373,378 - $400,000 = ($26,622), a loss.\n5. **Apply §267.** Drew owns 100% of Grizzly, more than 50%, so the loss is disallowed. Deductible loss: $0.\n6. **Set Grizzly's basis.** Its cost, the present value: $373,378.\n7. **Answer in the order asked.** $0; $373,378.\n\nThe other $420,000 - $373,378 = $46,622 is OID: interest income to Drew and interest expense to Grizzly as it accrues.\n\nIn a seller-financed sale, compute the present value first. Only then compare the price with basis to see whether there is a gain or a loss.",
+      "followups": [
+        "What if Grizzly later sold the land for $410,000?",
+        "Is Drew's OID taxed as interest or as gain?",
+        "What if the price had been $240,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00817.mcq-explain-choices": 1,
+    "MCQ-TCP-00817.mcq-concept": 1,
+    "MCQ-TCP-00817.mcq-steps": 1
+  }
+}

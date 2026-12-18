@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00615",
+  "hash": "728bc17317de",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00615.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Sam contributed appreciated land within the last 7 years, Bruin still holds it, and now he receives other property, so §737 taxes him on the lesser of two amounts.\n\n**$0.** This applies the general rule that a property distribution produces no gain. Section 737 is the exception. Without it, Sam would have swapped his appreciated land for Bruin's equipment tax-free, leaving his built-in gain behind with the other partners.\n\n**$40,000.** This measures the equipment's value against Sam's full outside basis: $140,000 - $100,000 = $40,000. The $20,000 of cash in the same distribution reduces outside basis first, so the comparison uses $100,000 - $20,000 = $80,000.\n\n**$60,000.** This is the answer. The cash is less than Sam's basis, so it is tax-free and leaves $80,000. The equipment's $140,000 FMV exceeds that by $140,000 - $80,000 = $60,000. Sam's net precontribution gain is $180,000 - $60,000 = $120,000. He recognizes the lesser, $60,000.\n\n**$120,000.** This is Sam's whole net precontribution gain. That is only the ceiling. Section 737 taxes the lesser of that amount and the excess of the other property's value over his reduced outside basis.\n\nThe equipment's $130,000 inside basis does not enter the gain computation. It matters afterward: Sam's outside basis rises by the gain to $80,000 + $60,000 = $140,000, the equipment takes Bruin's $130,000 basis, and Sam's outside basis falls to $10,000.",
+      "followups": [
+        "What happens to Bruin's basis in the land?",
+        "What if the equipment had been worth $220,000?",
+        "Would distributing the land back to Sam trigger §737?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00615.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **§737**, the second of the two 7-year rules for contributed property.\n\nIn plain English, a partner who contributes appreciated property should not be able to trade it for other partnership property tax-free. Section 704(c)(1)(B) catches the case where the contributed property goes out to someone else. Section 737 catches the mirror image: the contributed property stays, and something else comes out to the contributor.\n\nThe rule: when a partner who contributed appreciated property receives **other** property within 7 years, while the partnership still holds the contributed property, the partner recognizes gain equal to the **lesser** of:\n\n| Test | Sam's figures |\n|---|---:|\n| FMV of the other property, minus outside basis reduced by money received ($140,000 - ($100,000 - $20,000)) | $60,000 |\n| Net precontribution gain ($180,000 - $60,000) | $120,000 |\n| Gain recognized, the lesser | $60,000 |\n\nThe gain then raises two bases. Sam's outside basis goes up before the equipment's basis is set: $80,000 + $60,000 = $140,000, so the equipment can take Bruin's full $130,000 basis. Bruin's basis in the land rises from $60,000 to $120,000, which leaves $60,000 of Sam's built-in gain still in the land. See [Receiving Other Property Within 7 Years (§737)](/tcp/entity-tax-planning/tax-planning-for-partnerships#receiving-other-property-within-7-years-737).",
+      "followups": [
+        "Could the $20,000 of cash ever produce gain itself?",
+        "When does the §737 exposure end for Sam?",
+        "How does §737 differ from a disguised sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00615.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm §737 applies.** Contributed in 2022, distribution in 2026: within 7 years. Bruin still holds the land, and Sam receives equipment Bruin bought, which is other property.\n2. **Apply the cash first.** $20,000 is less than $100,000, so no gain: $100,000 - $20,000 = $80,000.\n3. **Compute the first test.** Equipment FMV $140,000 - $80,000 = $60,000.\n4. **Compute the second test.** Net precontribution gain: $180,000 - $60,000 = $120,000.\n5. **Take the lesser.** $60,000 is less than $120,000, so Sam recognizes $60,000.\n6. **Update the bases.** Outside basis: $80,000 + $60,000 = $140,000. Equipment takes Bruin's $130,000 basis, leaving $140,000 - $130,000 = $10,000 of outside basis. Bruin's basis in the land: $60,000 + $60,000 = $120,000.\n\nAnswer: $60,000.\n\nIn a §737 problem, subtract any cash in the same distribution from outside basis before you compare it with the property's value. The second test is only a cap.",
+      "followups": [
+        "What if Sam's outside basis had been $200,000?",
+        "What if Bruin had distributed no cash with the equipment?",
+        "What if Bruin had sold the land before 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00615.mcq-explain-choices": 1,
+    "MCQ-TCP-00615.mcq-concept": 1,
+    "MCQ-TCP-00615.mcq-steps": 1
+  }
+}

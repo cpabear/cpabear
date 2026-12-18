@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00690",
+  "hash": "58bf8e864e3c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00690.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. Ana's QBI is $100,000 - $7,065 = $92,935, so 20% of QBI is $18,587. But the deduction cannot exceed 20% of taxable income before the deduction, minus net capital gain: 20% × ($80,000 - $30,000) = $10,000. The lesser amount, $10,000, controls.\n\n**$10,000.** This is the answer. The taxable income limit binds because $30,000 of Ana's $80,000 of taxable income is net capital gain, which the limit removes.\n\n**$12,587.** This subtracts the net capital gain from QBI: 20% × ($92,935 - $30,000). The capital gain came from selling stock and was never part of QBI. It is subtracted from taxable income in computing the limit, not from QBI.\n\n**$16,000.** This applies 20% to taxable income without first removing the net capital gain: 20% × $80,000. The limit is 20% of taxable income minus net capital gain.\n\n**$18,587.** This is 20% of QBI with no limit: 20% × $92,935. The deduction is the lesser of that figure and the taxable income limit, and here the limit is lower.\n\nThe capital gain is not business income, so it never enters QBI. It is part of taxable income, though, which is why the limit subtracts it.",
+      "followups": [
+        "What if Ana had no capital gain?",
+        "Does the QBI deduction reduce Ana's self-employment tax?",
+        "What if Ana also deducted self-employed health insurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00690.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two-part computation of the QBI deduction below the threshold where the SSTB and W-2 wage limits begin.\n\n**QBI.** For a sole proprietor, QBI is Schedule C net profit reduced by the deductions attributable to the business that are taken elsewhere on the return, such as the deductible half of SE tax. Investment items, such as capital gains, are not QBI. Ana's QBI: $100,000 - $7,065 = $92,935.\n\n**The deduction.** It is the lesser of two figures:\n\n| Measure | Computation | Amount |\n|---|---|---:|\n| 20% of QBI | 20% × $92,935 | $18,587 |\n| 20% of taxable income before the QBI deduction, minus net capital gain | 20% × ($80,000 - $30,000) | 10,000 |\n| Deduction: the lesser | | $10,000 |\n\nThe two pieces of the computation treat the capital gain differently. It never enters QBI, because it is not business income. And it comes out of taxable income for the limit, which is defined as taxable income minus net capital gain. Mixing those up produces the $12,587 and $16,000 choices.\n\nThe deduction reduces taxable income but not AGI, and it does not reduce self-employment tax. See [Figuring QBI from Schedule C](/reg/taxation-of-entities/sole-proprietorship#figuring-qbi-from-schedule-c).",
+      "followups": [
+        "What if Ana's taxable income were $150,000 with the same gain?",
+        "Does the QBI deduction reduce Ana's AGI?",
+        "What if Ana's QBI were only $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00690.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute QBI.** Net profit less the deductible half of SE tax: $100,000 - $7,065 = $92,935.\n2. **Take 20% of QBI.** 20% × $92,935 = $18,587.\n3. **Compute the taxable income limit.** Remove the net capital gain first: $80,000 - $30,000 = $50,000. Then 20% × $50,000 = $10,000.\n4. **Take the lesser.** $10,000 is less than $18,587.\n5. **Answer.** $10,000.\n\nOn the exam, net capital gain belongs in exactly one place: it is subtracted from taxable income for the limit. It never touches QBI.",
+      "followups": [
+        "What if Ana's net capital gain were $10,000?",
+        "What if Ana had made a $5,000 SEP contribution?",
+        "Why doesn't the capital gain reduce QBI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00690.mcq-explain-choices": 1,
+    "MCQ-REG-00690.mcq-concept": 1,
+    "MCQ-REG-00690.mcq-steps": 1
+  }
+}

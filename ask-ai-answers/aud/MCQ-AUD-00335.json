@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00335",
+  "hash": "f1806d6b8781",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00335.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is assigning more experienced staff and supervising them more closely. A risk at the financial statement level calls for overall responses that affect the whole audit, and staffing and supervision raise the quality of every procedure the team performs.\n\n**Assigning more experienced staff and supervising them more closely.** This is the answer. A CEO who tells managers to skip controls and overrules the controller weakens the control environment, a pervasive weakness that can affect many accounts at once. Overall responses, such as more experienced staff, closer supervision, and more unpredictability, address the risk wherever it shows up.\n\n**Increasing the sample of sales invoices vouched to shipping documents.** This responds to the risk that recorded sales did not occur, a risk for a particular assertion. It may well be needed, but it does not reach the rest of the statements.\n\n**Performing cutoff tests on sales recorded in the last week of the year.** Cutoff testing addresses an assertion-level risk for revenue. It does not respond to a weakness that can affect every account.\n\n**Recalculating depreciation on the year's equipment additions.** Recalculation addresses the accuracy of one expense. A weak control environment calls for responses that cover the whole audit.\n\nThe CEO's comment about controls that \"slow down sales\" makes the revenue procedures tempting, and the auditor will likely perform some of them alongside the overall responses. But the question asks for the response directed at the financial statement level.",
+      "followups": [
+        "What other overall responses fit a weak control environment?",
+        "How does unpredictability help when override risk is high?",
+        "Are assertion-level procedures still needed here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00335.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor matches its response to the level of the risk.\n\nThe idea: match the reach of the response to the reach of the problem. A problem confined to one assertion gets a procedure aimed at that assertion. A problem that can touch every account gets a response that changes how the whole audit is run.\n\nThe rule from the chapter: limitations in internal control raise the risk of material misstatement at two levels. A weak control environment, such as a CEO who disregards controls, is pervasive, because a poor tone at the top undermines every other component. The auditor responds at the financial statement level with overall responses, such as assigning more experienced staff, increasing supervision, and adding unpredictability, alongside assertion-level procedures for specific risks.\n\n| Response | Directed at |\n|---|---|\n| More experienced staff and closer supervision | The financial statement level |\n| A larger sample of invoices vouched to shipping documents | Occurrence of sales |\n| Cutoff tests on last-week sales | Cutoff of revenue |\n| Recalculating depreciation on additions | Accuracy of depreciation expense |\n\nGrizzly's new CEO told managers to skip controls that \"slow down sales\" and twice overruled the controller, and the auditor has concluded that the risk is higher at the financial statement level. Only staffing and supervision change the quality of every procedure in the audit, so that is the response directed at that level. See [Effect on the Risk of Material Misstatement](/aud/internal-control/limitations-of-controls-and-management-override#effect-on-the-risk-of-material-misstatement).",
+      "followups": [
+        "Is management override itself a financial statement level risk?",
+        "What does pervasive mean in risk assessment?",
+        "How does a weak tone at the top affect other components?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00335.mcq-explain-choices": 1,
+    "MCQ-AUD-00335.mcq-concept": 1,
+    "MCQ-AUD-00335.mcq-remember": 1
+  }
+}

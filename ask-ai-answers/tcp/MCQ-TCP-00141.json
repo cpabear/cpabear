@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00141",
+  "hash": "ec1d6b52f8c0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00141.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000; $7,000. The seller's note is not qualified nonrecourse financing, so only the $15,000 of cash is at risk. The at-risk limit suspends $7,000, and the $15,000 that clears fits within Lennon's allowance.\n\n**$0; $7,000.** This applies the at-risk limit correctly but gives no allowance. Lennon actively participates, so up to $25,000 - 50% × ($110,000 - $100,000) = $20,000 of rental loss can offset nonpassive income.\n\n**$15,000; $0.** This gets the deduction right but treats the other $7,000 as suspended under the passive rules. It never reaches them: the at-risk limit suspends it first, because Lennon has only $15,000 at risk.\n\n**$15,000; $7,000.** This is the answer. At risk: $15,000 of cash. At-risk suspension: $22,000 - $15,000 = $7,000. The $15,000 that clears is a passive rental loss, and Lennon's $20,000 allowance covers all of it.\n\n**$20,000; $0.** This treats the seller's note as qualified nonrecourse financing, so all $22,000 clears the at-risk limit and the $20,000 allowance caps the deduction. A loan from the person who sold the property never qualifies, so it adds nothing to the amount at risk.",
+      "followups": [
+        "What if a bank had lent the $285,000 nonrecourse?",
+        "When will Lennon's $7,000 become deductible?",
+        "Does the $7,000 face the passive rules later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00141.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two hurdles: the at-risk rules, where the source of a mortgage decides what is at risk, and the passive rules, where the $25,000 allowance applies.\n\n**At risk.** Nonrecourse debt is generally not at risk. The exception is qualified nonrecourse financing: nonrecourse debt secured by real property used in the activity and borrowed from an unrelated commercial lender (or a government, or guaranteed by one). A loan from the seller never qualifies. So Lennon's $285,000 seller note adds nothing, and Lennon has only the $15,000 of cash at risk.\n\n**Passive.** A rental is passive, but an owner who actively participates may deduct up to $25,000 of rental losses against nonpassive income, reduced by 50% of MAGI above $100,000. At $110,000 of MAGI, Lennon's allowance is $25,000 - 50% × $10,000 = $20,000.\n\n| Hurdle | Loss reaching it | Limit | Allowed | Suspended |\n|---|---:|---:|---:|---:|\n| At risk | $22,000 | $15,000 | $15,000 | $7,000 |\n| Passive, with the allowance | 15,000 | 20,000 | 15,000 | 0 |\n\nAll $15,000 that clears the at-risk limit offsets nonpassive income. The $7,000 is suspended under §465 and waits until Lennon's amount at risk increases. Had a bank made the same nonrecourse loan, all $22,000 would clear the at-risk limit and the $20,000 allowance would bind instead. See [At-Risk Rules (IRC §465)](/tcp/passive-activity-and-at-risk-loss-limitations/#at-risk-rules-irc-465).",
+      "followups": [
+        "How could Lennon increase the amount at risk?",
+        "What if Lennon's MAGI were $140,000?",
+        "What if the rental loss had been only $12,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00141.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the amount at risk.** Cash: $15,000. The $285,000 seller note is nonrecourse and, coming from the seller, not qualified nonrecourse financing: $0. At risk: $15,000.\n2. **Apply the at-risk limit.** Allowed: $15,000. Suspended under §465: $22,000 - $15,000 = $7,000.\n3. **Compute the allowance.** MAGI over $100,000: $10,000. Reduction: 50% × $10,000 = $5,000. Allowance: $25,000 - $5,000 = $20,000.\n4. **Apply the passive rules to what cleared.** No passive income, so the $15,000 is a net passive loss from a rental Lennon actively participates in. The $20,000 allowance covers all of it.\n5. **Answer in the order asked.** Deductible against nonpassive income, then the at-risk suspension: $15,000; $7,000.\n\nOn the exam, when a stem says who made a nonrecourse real estate loan, test it for qualified nonrecourse financing before anything else.",
+      "followups": [
+        "How much is deductible at $150,000 of MAGI?",
+        "What if Lennon had $5,000 of passive income?",
+        "Would the at-risk limit bind if Lennon paid all cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00141.mcq-explain-choices": 1,
+    "MCQ-TCP-00141.mcq-concept": 1,
+    "MCQ-TCP-00141.mcq-steps": 1
+  }
+}

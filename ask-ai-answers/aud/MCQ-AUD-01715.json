@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01715",
+  "hash": "679105d13001",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01715.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that misstatements are material when they would likely influence a reasonable user's judgment. The nonissuer report defines materiality from the user's side: there must be a substantial likelihood that the misstatements, individually or in the aggregate, would influence the judgment made by a reasonable user based on the financial statements.\n\n**A percentage of pretax income set by GAAS.** GAAS sets no percentage. The firm used about 5% of Polar's pretax income as a benchmark to set materiality for the audit, which is a common starting point for the auditor's judgment. The mistake is confusing a planning benchmark with the definition the report states.\n\n**A reasonable user's judgment.** This is the answer. It matches the report's wording, and it covers misstatements both one at a time and added together, which is why the auditor also considers uncorrected misstatements in the aggregate.\n\n**Management's judgment about correction.** Materiality is judged from the perspective of users, not management. Management may think a misstatement too small to bother with, but if it would likely influence a reasonable user's judgment, it is material.\n\n**Fraud, whatever its amount.** The report mentions fraud for a different reason: to explain that the risk of not detecting a material misstatement resulting from fraud is higher than for one resulting from error, because fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override of internal control. The definition of materiality does not depend on whether a misstatement is intentional.",
+      "followups": [
+        "Why is fraud harder to detect than error?",
+        "What does reasonable assurance mean in the report?",
+        "Does the issuer report define materiality too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01715.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor's report defines materiality. The idea is that a misstatement matters when it would change what a sensible reader of the statements thinks or does. Size alone does not decide it, and neither does who made the error or why.\n\nThe nonissuer report states the rule in its section on the auditor's responsibilities: misstatements are considered material if there is a substantial likelihood that, individually or in the aggregate, they would influence the judgment made by a reasonable user based on the financial statements. Three parts carry the meaning:\n\n- **Substantial likelihood**, not a mere possibility.\n- **Individually or in the aggregate**, so small misstatements can add up to a material one.\n- **A reasonable user**, so the test looks to the people who rely on the statements, not to management.\n\nThe same section explains that reasonable assurance is high but not absolute, and that fraud is harder to detect than error. Neither statement changes the definition.\n\nFor Polar, the firm's $400,000 figure, about 5% of pretax income, is how the firm applied the definition in planning. It is a judgment, not a GAAS threshold, and the report does not mention it.\n\nThe [Unmodified Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion) section shows the full text of the auditor's responsibilities.",
+      "followups": [
+        "What procedures does the nonissuer report list?",
+        "Why is reasonable assurance not a guarantee?",
+        "Who is responsible for internal control under the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01715.mcq-explain-choices": 1,
+    "MCQ-AUD-01715.mcq-concept": 1
+  }
+}

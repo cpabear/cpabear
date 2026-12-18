@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01791",
+  "hash": "f536fee1a3e5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01791.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the change from expensing vacation pay as paid to accruing it as earned. ASC 250 treats a move from a principle that is not generally accepted to one that is as the correction of an error, not as a change in principle.\n\n**From expensing vacation pay as paid to accruing it as earned.** This is the answer. Kodiak's vacation pay was earned, vested, material, and reasonably estimable, so GAAP required it to be accrued. Expensing it only when paid was never acceptable, so the earlier statements were misstated. The change fixes them: the prior periods presented are restated, no preferability justification is involved, and the report includes an emphasis-of-matter paragraph about the correction of a material misstatement.\n\n**From first-in, first-out to weighted-average inventory costing.** Both methods are generally accepted, so this is a choice between acceptable principles: a voluntary change in accounting principle that management must justify as preferable. Calling it a correction would wrongly imply that first-in, first-out was an error.\n\n**From straight-line to sum-of-the-years'-digits depreciation.** This is a change in estimate effected by a change in principle. ASC 250 accounts for it prospectively, like an estimate, and the auditor's consistency evaluation treats it as a change in accounting principle. Straight-line depreciation was acceptable, so nothing is being corrected.\n\n**From a 2% to a 3% warranty rate.** Revising a rate for new claims experience is a change in accounting estimate, accounted for prospectively. It is not a consistency matter at all, and it is not a correction, because the old rate was a reasonable estimate when it was made.\n\nThe test to apply to each change: was the old method generally accepted? If not, the change is a correction. If it was, the change is a change in principle or in estimate.",
+      "followups": [
+        "Why is no preferability justification needed for a correction?",
+        "What if the vacation pay effect had been immaterial?",
+        "How does the auditor's report describe the restatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01791.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to classify a switch in accounting method when the old method was never acceptable.\n\nIn plain English: a change in accounting principle is a choice between two acceptable ways of accounting. If the old way was not acceptable in the first place, the switch is not a choice at all. It fixes an error, and the earlier statements were wrong.\n\nThe rule: ASC 250 treats a change from an accounting principle that is not generally accepted to one that is generally accepted as the correction of an error. That classification drives the audit consequences. No preferability justification is involved, because preferability is a question only when the entity chooses between acceptable principles. If the effect on previously issued statements is material, management restates the prior periods presented, and the auditor's report includes an emphasis-of-matter paragraph (an explanatory paragraph for an issuer) about the correction of a material misstatement.\n\nApplied to Kodiak: its vacation pay was earned, vested, material, and reasonably estimable, so it had to be accrued. Expensing it only when paid was a departure from GAAP, and switching to accrual corrects it. The other three changes start from acceptable methods: the inventory change is a voluntary change in principle, the depreciation change is a change in estimate effected by a change in principle, and the new warranty rate is a change in estimate.\n\nSee [From an Unacceptable Principle to an Acceptable One](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#from-an-unacceptable-principle-to-an-acceptable-one).",
+      "followups": [
+        "How is a change in depreciation method reported?",
+        "Does a change in estimate ever need a report paragraph?",
+        "What if Kodiak's old vacation pay method had been acceptable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01791.mcq-explain-choices": 1,
+    "MCQ-AUD-01791.mcq-concept": 1
+  }
+}

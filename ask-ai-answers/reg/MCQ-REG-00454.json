@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00454",
+  "hash": "8e8c0d5e299e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00454.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,300; $330. Without the last-month rule, Kendra's 2026 limit was 3/12 × $4,400 = $1,100. The other $4,400 - $1,100 = $3,300 was allowed only by the last-month rule, and because she failed the testing period, it is included in her 2027 gross income with a 10% additional tax: $3,300 × 10% = $330.\n\n**$0; $0.** This treats the 2026 contribution as safe once it is made and deducted. The last-month rule has a price: Kendra had to stay eligible through December 31, 2027. She left the HDHP on July 1, 2027, so the extra contribution is recaptured.\n\n**$1,100; $110.** This recaptures the wrong part. The $1,100 for October, November, and December 2026 was allowed without the last-month rule, because Kendra was eligible on the first day of those 3 months. Only the $3,300 that the rule alone allowed is recaptured.\n\n**$3,300; $0.** This includes the right amount but leaves out the additional tax. Failing the testing period for any reason other than death or disability brings a 10% additional tax on the amount included.\n\n**$3,300; $330.** This is the answer. The amount is included in 2027, the year of the failure, rather than in 2026, and the additional tax is 10%, not the 20% that applies to a nonmedical HSA distribution.",
+      "followups": [
+        "What if Kendra had become disabled in 2027?",
+        "What if she had started HDHP coverage on December 1?",
+        "What if Kendra had contributed only $1,100 for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00454.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the HSA's last-month rule and the testing period that comes with it.\n\nNormally, a taxpayer eligible for only part of the year earns the HSA limit month by month: 1/12 of the annual limit for each month she is eligible on the first day of the month. The last-month rule is the exception. A taxpayer eligible on December 1 is treated as eligible for the whole year and may contribute the full annual limit.\n\nThe price is a testing period: the taxpayer must stay eligible through December 31 of the following year. If she fails, for any reason other than death or disability:\n\n- the contributions that only the last-month rule allowed are included in gross income in the year of the failure, and\n- that amount also carries a 10% additional tax.\n\nFor Kendra:\n\n| Item | Amount |\n|---|---:|\n| Contributed and deducted for 2026 (the full limit) | $4,400 |\n| Allowed without the rule: 3/12 × $4,400 (October through December) | 1,100 |\n| Allowed only by the last-month rule | $3,300 |\n| Additional tax: 10% × $3,300 | $330 |\n\nKendra was eligible on December 1, 2026, so she could contribute $4,400, but she had to stay eligible through December 31, 2027. She left the HDHP on July 1, 2027, and has not become disabled, so she includes $3,300 in her 2027 gross income and pays $330 of additional tax. The $1,100 she earned month by month stays deductible. See [Partial-Year Eligibility](/reg/taxation-of-individuals/adjustments-and-deductions#partial-year-eligibility).",
+      "followups": [
+        "Does Kendra amend her 2026 return for the recapture?",
+        "How is a nonmedical HSA withdrawal taxed instead?",
+        "What if Kendra left the HDHP in January 2028?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00454.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the months Kendra earned without the rule.** She was eligible on the first day of October, November, and December 2026: 3 months.\n2. **Compute that limit.** 3/12 × $4,400 = $1,100.\n3. **Find the amount only the last-month rule allowed.** $4,400 - $1,100 = $3,300.\n4. **Check the testing period.** Eligible on December 1, 2026, she had to stay eligible through December 31, 2027. She left the HDHP on July 1, 2027, and was not disabled, so she fails.\n5. **Include the $3,300 in the year of the failure.** It goes into her 2027 gross income.\n6. **Compute the additional tax.** 10% × $3,300 = $330.\n7. **Answer in the order asked.** $3,300; $330.\n\nOn the exam, keep the two HSA rates apart: 10% for failing the testing period, 20% for a nonmedical distribution before 65.",
+      "followups": [
+        "What if Kendra had started coverage on July 1, 2026?",
+        "Is the $1,100 she earned ever recaptured?",
+        "Can Kendra keep contributing to her HSA in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00454.mcq-explain-choices": 1,
+    "MCQ-REG-00454.mcq-concept": 1,
+    "MCQ-REG-00454.mcq-steps": 1
+  }
+}

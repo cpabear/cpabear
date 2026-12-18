@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01736",
+  "hash": "e0b4b3642e92",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01736.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is No; no. Bear City controls appropriations at the department level, so moving money between lines inside the police department is management's call, and overspending is measured at the department total, which was $25,000 under its final appropriation.\n\n**Yes; yes.** This treats every line in the budget document as legally binding. A budget is detailed, but only the legal level of budgetary control binds, and here that is the department. Lines below that level can be rearranged without council action, and overspending one of them is not a violation while the department stays within its appropriation.\n\n**Yes; no.** The second part is right: the police department as a whole spent less than its final appropriation. But the move needed no amendment. Below the legal level, management can move money between lines; only a change at the legal level or above, such as moving money from the police department to another department, needs the council.\n\n**No; yes.** The first part is right, but this measures overspending at the line level. Overtime ran $40,000 above its original line amount (and, after the move, $35,000 under its revised line). Neither matters, because the legal level is the department, and the department spent $25,000 less than its final appropriation.\n\n**No; no.** This is the answer. The move stayed within the department, and the department stayed within its appropriation, so there is no excess of expenditures over appropriations to disclose in the notes to RSI.\n\n| Level | Who can change the budget | Is overspending a violation? |\n|---|---|---|\n| Lines within the police department (below the legal level) | Management | No |\n| The police department (the legal level) | Only the council | Yes |",
+      "followups": [
+        "What if control were by object class instead?",
+        "Where is an excess of expenditures over appropriations disclosed?",
+        "Can savings in one department cover another's overspending?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01736.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the legal level of budgetary control: which parts of a budget are law and which are management's working detail.\n\nIn plain English, a budget document lists many lines, but the governing body decides at what level its appropriations bind. At that level and above, only the council can change the budget. Below it, managers can shift money as needs change.\n\nThe rule: the **legal level of budgetary control** is the level at which spending may not legally exceed appropriations, and so the level at which only the governing body can change the budget. It may be the fund total, the department or function, or the object class within each department. Below it, management can move money between lines without council action. To decide whether a government overspent, find the legal level first, then compare actual spending on the budgetary basis with the final appropriation at that level.\n\nApplied to Bear City: control is at the department level. The $75,000 move from police supplies to police overtime stays inside the police department, so it leaves the department's appropriation unchanged and needs no amendment. At the department level, actual spending was $25,000 under the final appropriation, so there was no violation, even though overtime ran $40,000 above its original line amount.\n\nThe chapter's [Legal Level of Budgetary Control](/bar/governmental-financial-statements/budgetary-comparison-reporting#legal-level-of-budgetary-control) section works a department-level example with a line that ran over.",
+      "followups": [
+        "What if control were at the fund total?",
+        "When do the notes to the basic statements mention a violation?",
+        "Would moving money to the fire department need an amendment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01736.mcq-explain-choices": 1,
+    "MCQ-BAR-01736.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00570",
+  "hash": "8466d4251408",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00570.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to verify the customer's address from a source independent of Grizzly. The value of a confirmation depends on the auditor controlling the process from start to finish, and that includes checking contact details independently rather than relying only on management's list.\n\n**Verify the address independently.** This is the answer. A post office box in the client's own city, given for a large new customer owing $260,000, could route the request back to someone at Grizzly, as it would for a fictitious sale. Checking the address against a source outside Grizzly, such as the customer's website, keeps the request from being intercepted and the reply from being fabricated.\n\n**Send it to the address on Grizzly's list, since Grizzly authorized the request.** The client may authorize a request, and banks often require that consent, but authorization does not make the client's address list independent. The auditor does not rely only on management for contact details, least of all when an address looks unusual.\n\n**Accept the controller's offer if the auditor prepares and signs each request.** Preparing the requests is only half the control. The auditor also sends them directly, because a client that mails the requests has the chance to hold back, alter, or redirect them.\n\n**Ask Grizzly's sales manager to confirm the address.** The sales manager works for Grizzly, so the answer is not independent of management and cannot rule out an address that Grizzly controls.\n\nWhatever it finds about the address, the auditor also turns down the controller's offer and mails every request itself.",
+      "followups": [
+        "What sources can the auditor use to verify an address?",
+        "What if the auditor finds no trace of the customer?",
+        "Can the client be involved in the confirmation process at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00570.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the auditor's control over the confirmation process.\n\nA confirmation is persuasive because the information comes from outside the entity and travels directly to the auditor, so management has no chance to change it. That holds only if management never handles the request or the reply. So the auditor controls the process from start to finish:\n\n1. The auditor selects the items and prepares the requests.\n2. The auditor verifies addresses and contact details independently, for example against the respondent's website, rather than relying only on a list from management.\n3. The auditor sends the requests directly to the confirming parties. The client may authorize a request, but it does not send it.\n4. Responses go directly to the auditor, never to the client.\n\nEach step closes a different gap. If management supplies an address it controls, it can answer the request itself. If management mails the requests, it can hold back or change them. Either way, the reply looks external but is not.\n\nApplied to Grizzly: a post office box in Grizzly's own city, for a large new customer with a $260,000 balance, is the kind of address that could lead back to Grizzly, as it would for a fictitious sale. The auditor verifies the customer's address from a source independent of Grizzly, and mails the requests itself rather than taking up the controller's offer. See [Maintaining Control Over the Process](/aud/audit-evidence-and-procedures/external-confirmations#maintaining-control-over-the-process).",
+      "followups": [
+        "How do electronic platforms affect control of the process?",
+        "What if a reply arrives at Grizzly's office instead?",
+        "Why does a large new customer raise fraud concerns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00570.mcq-explain-choices": 1,
+    "MCQ-AUD-00570.mcq-concept": 1,
+    "MCQ-AUD-00570.mcq-remember": 1
+  }
+}

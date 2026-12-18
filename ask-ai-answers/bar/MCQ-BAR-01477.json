@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01477",
+  "hash": "7947d4702e94",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01477.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. The goodwill impairment line within continuing operations holds only goodwill losses that are not associated with a discontinued operation.\n\n**$400,000.** This is the answer. The retail unit's $400,000 goodwill loss relates to a unit Bear continues to operate, so it is reported as a separate line item within income from continuing operations.\n\n**$550,000.** This adds the $150,000 trade name loss. That loss is also reported within continuing operations, but it is an impairment of an indefinite-lived intangible other than goodwill, so it does not belong on the goodwill impairment line.\n\n**$650,000.** This adds the furniture unit's $250,000 goodwill loss. A goodwill impairment loss associated with a discontinued operation is reported within the results of discontinued operations, not in continuing operations.\n\n**$800,000.** This puts every impairment loss on the goodwill line in continuing operations: $400,000 + $250,000 + $150,000. It lumps together losses that belong in three different places.\n\n| Loss | Where it goes |\n|---|---|\n| Retail unit goodwill, $400,000 | Goodwill impairment line, continuing operations |\n| Furniture unit goodwill, $250,000 | Results of discontinued operations |\n| Trade name, $150,000 | Continuing operations, not the goodwill line |",
+      "followups": [
+        "How is goodwill shown on the balance sheet?",
+        "What must the notes say about the goodwill impairment?",
+        "Is the trade name loss ever shown in other comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01477.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where goodwill and other intangible impairment losses appear in the income statement.\n\nReaders should be able to see a goodwill write-off on its own line, and they should see it beside the business it came from. When that business is reported as a discontinued operation, its goodwill loss goes with the rest of its results, so continuing operations show only what the company keeps.\n\nThe rules:\n\n| Item | Presentation |\n|---|---|\n| Goodwill | A separate line item on the balance sheet |\n| Goodwill impairment losses | A separate line item within continuing operations, unless associated with a discontinued operation |\n| Other intangible assets | Impairment losses within continuing operations |\n| Notes | Changes in goodwill by reportable segment, the facts and amounts of any impairment, indefinite-lived intangibles by major class |\n\nApplied to Bear: the retail unit continues, so its $400,000 goodwill loss is the goodwill impairment line in continuing operations. The furniture unit is a discontinued operation, so its $250,000 goodwill loss is reported within the results of discontinued operations. The $150,000 trade name loss is in continuing operations too, but as an impairment of another intangible, not on the goodwill line. The answer is $400,000.\n\nSee [Presentation and Disclosure](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#presentation-and-disclosure) in the chapter.",
+      "followups": [
+        "Can goodwill be combined with other intangibles on the balance sheet?",
+        "What do the notes disclose about changes in goodwill?",
+        "Is a goodwill impairment ever reported as an extraordinary item?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01477.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the goodwill losses by operation.** Retail continues: $400,000. Furniture is a discontinued operation: $250,000.\n2. **Move the discontinued one out.** The $250,000 is reported within the results of discontinued operations.\n3. **Separate the trade name loss.** The $150,000 is an impairment of another intangible: continuing operations, but not the goodwill line.\n4. **Read off the goodwill line.** $400,000.\n\nGoodwill impairment loss within continuing operations is $400,000. On the exam, ask two things of each loss: what asset is it on, and which operation does it belong to?",
+      "followups": [
+        "What total impairment appears within continuing operations?",
+        "How would the notes describe these losses?",
+        "Where does the goodwill itself appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01477.mcq-explain-choices": 1,
+    "MCQ-BAR-01477.mcq-concept": 1,
+    "MCQ-BAR-01477.mcq-steps": 1
+  }
+}

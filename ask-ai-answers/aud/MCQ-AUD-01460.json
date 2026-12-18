@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01460",
+  "hash": "529f1b8bae12",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01460.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is having a clerk enter a duplicate invoice and seeing the ERP reject it. Implementation needs inquiry corroborated by at least one other procedure applied to a current transaction, and for an automated check, reperformance is the most direct.\n\n**Having a clerk enter a duplicate invoice.** This is the answer. Trying a transaction the check should stop, and watching the ERP reject it, shows that the check exists and is working now. It corroborates the supervisor's statement with evidence from this year's system.\n\n**Asking the AP clerks.** Asking more people is still inquiry. Inquiry, however many people answer, never establishes on its own that a control is implemented. The mistake is treating agreement among employees as corroboration.\n\n**Relying on last year's conclusion.** Implementation is determined with procedures applied to a current transaction. Last year's workpapers describe last year, and the supervisor's word that nothing changed is inquiry. The auditor needs current evidence.\n\n**Reading the ERP vendor's user manual.** A manual describes what the software can do. It does not show that Ursa has the duplicate check switched on, or that its settings reject the duplicates they should. Like a policy manual, it shows design on paper, not use.\n\nThe four choices line up with the kinds of evidence available: inquiry (asking the clerks), documents that show design only (last year's workpapers and the manual), and reperformance on a current transaction, the only one that shows the check is in operation now.",
+      "followups": [
+        "When would observation be the better procedure?",
+        "Does this test also show operating effectiveness?",
+        "Why can signatures mislead about implementation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01460.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what it takes to conclude that a control has been placed in operation.\n\nThe idea: a control can exist on paper without anyone using it. Implementation is about use: does the control exist, and is the entity using it now? The auditor cannot learn that from what people say or what documents describe. It has to see the control at work on a current transaction.\n\nThe rule: a control is implemented, or placed in operation, if it exists and the entity is using it. The auditor corroborates inquiry with at least one other procedure applied to a current transaction: inspecting evidence of performance, observing the control, or reperforming it. A policy manual or job description shows that a control was designed, not that anyone performs it.\n\nApplied to Ursa: the supervisor's statement is inquiry, last year's workpapers describe a prior period, and a vendor's manual shows only what the software can do. None of them shows that Ursa's ERP rejects duplicates today. Having a clerk enter an invoice with a duplicate number, and watching the ERP refuse it, reperforms the check on a current transaction. It is the same kind of test as asking a clerk to change a locked price field in a walkthrough. That one current test supports the conclusion that the check is implemented.\n\nSee [Has It Been Placed in Operation?](/aud/internal-control/controls-in-business-processes#has-it-been-placed-in-operation).",
+      "followups": [
+        "Is one current transaction always enough for implementation?",
+        "How do I test a control that leaves no record?",
+        "What does implementation not tell the auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01460.mcq-explain-choices": 1,
+    "MCQ-AUD-01460.mcq-concept": 1
+  }
+}

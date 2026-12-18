@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00410",
+  "hash": "5964d6a055c3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00410.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is authorization and recordkeeping. A credit limit is authorization data: it decides which orders the system will accept on credit. Clerks who can set limits and also enter orders can, in effect, authorize their own transactions.\n\n**Custody of assets and recordkeeping.** This is the classic theft combination, but the clerks handle neither cash nor goods. Custody is not part of their role.\n\n**Authorization and recordkeeping.** This is the answer. Entering sales orders is recordkeeping. Changing credit limits sets what is authorized, and because no one compares the changes with the credit manager's instructions, the clerks effectively hold that authority. A clerk could raise a limit to push through an order the credit manager would refuse.\n\n**Authorization and custody of assets.** The clerks do not handle the goods or the cash collected, so custody is not part of this combination either.\n\n**None, since both duties are recordkeeping.** This is the tempting reading, because updating a credit limit looks like data entry. But master data such as credit limits, prices, and vendor bank accounts carries authorization: whoever can change it decides which transactions the system accepts. The credit manager's emails do not change that when no one checks that the clerks followed them.\n\nThe fix is to restrict limit changes to the credit department, or to have someone independent compare the change log with approved instructions.",
+      "followups": [
+        "Why does changing master data count as authorization?",
+        "How does this weakness affect receivables?",
+        "What else did Bear Co.'s clerks control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00410.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests segregation of duties when one of the duties is hidden in master data.\n\nSegregation of duties separates three functions so that no one person can both commit an error or fraud and conceal it:\n\n| Function | Examples |\n|---|---|\n| Authorization | Approving credit, setting prices, setting credit limits |\n| Recordkeeping | Entering orders, posting payments, recording shipments |\n| Custody of assets | Handling cash or goods |\n\nAuthorization is not always a signature on a document. Master data such as credit limits, prices, and vendor bank accounts carries authorization: whoever can change it decides which transactions the system accepts. So the right to edit master data is a form of authority, even when the person making the change is only following someone else's email.\n\nAt Grizzly, the clerks enter sales orders, which is recordkeeping, and they update credit limits, which is authorization. The credit manager decides the limits, but no one compares the changes with her instructions, so in practice the clerks hold her authority. A clerk could raise a customer's limit to push through an order the credit manager would refuse. The clerks have no custody of cash or goods, so the breach is between authorization and recordkeeping. Restricting limit changes to the credit department, or an independent comparison of the change log with approved instructions, would fix the design. See [The Client's Process Narrative](/aud/internal-control/controls-in-business-processes#the-clients-process-narrative).",
+      "followups": [
+        "Which assertion does a weak credit control affect?",
+        "What makes a change log review an effective fix?",
+        "How does this undermine the credit check itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00410.mcq-explain-choices": 1,
+    "MCQ-AUD-00410.mcq-concept": 1,
+    "MCQ-AUD-00410.mcq-remember": 1
+  }
+}

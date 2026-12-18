@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00927",
+  "hash": "c535ce45cde4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00927.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. A loss year is computed on its own: the DRD is allowed in full, capital losses count only up to capital gains, and NOL carryovers from other years stay out.\n\n**$80,000.** This stops at the loss before the DRD: $550,000 of gross income minus $620,000 of operating expenses and $10,000 of capital loss. It treats the DRD as if its taxable income limit wiped it out. That limit does not apply when the full DRD creates or increases an NOL, so the $20,000 DRD (50% of $40,000) is added to the loss.\n\n**$100,000.** This is the answer: the $80,000 loss before the DRD plus the full $20,000 DRD.\n\n**$115,000.** This deducts the whole $25,000 short-term capital loss. A corporation's capital losses offset only capital gains, so only $10,000 is deducted. The $15,000 net capital loss never adds to an NOL; it carries back 3 years and forward 5 as a capital loss.\n\n**$130,000.** This adds the $30,000 NOL carried in from 2024. NOL carryovers from other years are left out when you compute the loss year's NOL. The 2024 NOL stays a separate carryover.\n\n| Item | Amount |\n|---|---:|\n| Gross profit from sales | $500,000 |\n| Dividends | 40,000 |\n| Capital gain | 10,000 |\n| Operating expenses | (620,000) |\n| Capital loss, up to capital gains | (10,000) |\n| Loss before the DRD | (80,000) |\n| DRD, 50% × $40,000 | (20,000) |\n| NOL | (100,000) |",
+      "followups": [
+        "What if Grizzly owned 25% of the dividend payer?",
+        "How long can the $15,000 net capital loss be carried?",
+        "Would charitable contributions increase the 2026 NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00927.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a corporation measures a net operating loss. An NOL is the amount by which a year's deductions exceed its gross income, and you measure the loss year by itself, the way it actually turned out.\n\nThree rules shape that measurement:\n\n- **The DRD is allowed in full.** Normally the DRD is limited to a percentage of taxable income. That limit does not apply when the full DRD creates or increases an NOL.\n- **Capital losses offset only capital gains.** A net capital loss never adds to an NOL. It follows the separate capital loss rules: 3 years back, 5 years forward, as a short-term loss.\n- **Other years' NOLs stay out.** A carryover from an earlier year is not deducted in computing this year's loss.\n\nApplied to Grizzly: gross income is $500,000 + $40,000 + $10,000 = $550,000. Operating expenses of $620,000 and $10,000 of the capital loss (the part the capital gain absorbs) leave an $80,000 loss. Grizzly owns 10% of the payer, so its DRD is 50% of $40,000, or $20,000, and it is allowed in full, making the NOL $100,000. The other $15,000 of capital loss and the $30,000 NOL from 2024 are separate carryovers.\n\nThe chapter covers these rules in [Computing the NOL](/tcp/entity-tax-compliance/c-corporations#computing-the-nol).",
+      "followups": [
+        "Why does the DRD limit disappear in a loss year?",
+        "How are charitable contributions treated in a loss year?",
+        "Can the 2026 NOL be carried back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00927.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the gross income.** $500,000 + $40,000 + $10,000 = $550,000.\n2. **Deduct the operating expenses.** $550,000 - $620,000 leaves a loss of $70,000.\n3. **Deduct capital losses only up to capital gains.** The $25,000 loss is allowed to the extent of the $10,000 gain, so the loss grows to $70,000 + $10,000 = $80,000. The other $15,000 is a net capital loss with its own carryover rules.\n4. **Find the DRD rate.** Grizzly owns 10% of the payer, less than 20%, so the DRD is 50% × $40,000 = $20,000.\n5. **Allow the full DRD.** It increases an NOL, so the taxable income limit does not apply: $80,000 + $20,000 = $100,000.\n6. **Leave out the 2024 NOL.** Carryovers from other years are not part of the loss year's computation.\n\nThe 2026 NOL is $100,000. On the exam, set aside capital items and NOL carryovers first, then apply the DRD last.",
+      "followups": [
+        "What would the DRD be at 20% ownership?",
+        "How does the 80% limit apply to this NOL later?",
+        "What happens to the $15,000 net capital loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00927.mcq-explain-choices": 1,
+    "MCQ-TCP-00927.mcq-concept": 1,
+    "MCQ-TCP-00927.mcq-steps": 1
+  }
+}

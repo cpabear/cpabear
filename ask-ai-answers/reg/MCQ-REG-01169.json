@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01169",
+  "hash": "2f84114d732d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01169.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $204,100. AMTI is regular taxable income plus the AMT adjustments and preferences, and only some of the items in the question are adjustments.\n\n**$188,000.** This adds the $8,000 of private activity bond interest but forgets the standard deduction. The standard deduction is not allowed for the AMT, so the $16,100 Zoe deducted for the regular tax is added back.\n\n**$204,100.** This is the answer: $180,000 + $16,100 standard deduction + $8,000 private activity bond interest. Nothing else in the question is an adjustment.\n\n**$208,100.** This also adds the $4,000 of interest on Zoe's state's general obligation bonds. Interest on a state's or city's general obligation bonds stays tax-exempt for the AMT. Only interest on private activity bonds is a preference.\n\n**$254,100.** This adds the $50,000 incentive stock option bargain element. The adjustment applies only if the taxpayer still holds the shares at the end of the year of exercise. Zoe exercised in March and sold in November of the same year, so there is no adjustment.\n\n| Item | AMT treatment | Amount added |\n|---|---|---:|\n| Standard deduction | Not allowed | $16,100 |\n| Private activity bond interest | Preference | $8,000 |\n| General obligation bond interest | Exempt for both taxes | $0 |\n| ISO bargain element, shares sold the same year | No adjustment | $0 |\n\nStarting from $180,000, the two add-backs give AMTI of $204,100. The exemption, the rates, and the phase-out come after this step and are not asked here.",
+      "followups": [
+        "What would Zoe's AMT exemption be for 2026?",
+        "What if she had held the shares until January?",
+        "Is home mortgage interest added back for the AMT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01169.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first two steps of the AMT computation: start with regular taxable income, then add the adjustments and preferences to reach alternative minimum taxable income.\n\nThe idea is that the AMT is a parallel tax system. It takes away certain deductions and exclusions that the regular tax allows, so that taxpayers who rely heavily on them still pay a minimum amount. AMTI is the base for that parallel tax, before the exemption.\n\nThe rules, from the chapter's table of common items:\n\n- The standard deduction is not allowed (added back), and neither is the itemized deduction for state and local taxes.\n- Interest on private activity bonds is a preference (added back). Interest on a state's or city's general obligation bonds stays tax-exempt.\n- The incentive stock option bargain element is added at exercise, but only if the taxpayer still holds the shares at the end of the year of exercise.\n- 200% declining balance MACRS on personal property is recomputed using 150% declining balance.\n\nApplied to Zoe: she took the $16,100 standard deduction, so it is added back. Her $8,000 of private activity bond interest is a preference. Her $4,000 of general obligation bond interest needs no adjustment. She sold the ISO shares in the same year she exercised the options, so the bargain element is not an adjustment. AMTI is $180,000 + $16,100 + $8,000 = $204,100.\n\nThe chapter lists these items in [Alternative Minimum Tax (AMT)](/reg/taxation-of-individuals/tax-computation-and-credits#alternative-minimum-tax-amt).",
+      "followups": [
+        "Why is the ISO adjustment skipped when shares are sold?",
+        "Which itemized deductions are still allowed for the AMT?",
+        "How does the AMT exemption phase out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01169.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with regular taxable income.** $180,000.\n2. **Add back the standard deduction.** It is not allowed for the AMT: $180,000 + $16,100 = $196,100.\n3. **Add private activity bond interest.** It is a preference: $196,100 + $8,000 = $204,100.\n4. **Skip the general obligation bond interest.** The $4,000 is exempt for both the regular tax and the AMT.\n5. **Check the ISO.** The bargain element is an adjustment only if the shares are held at the end of the year of exercise. Zoe sold them in November, so add nothing.\n6. **Stop at AMTI.** $204,100.\n\nZoe's AMTI is $204,100. On the exam, list each item and ask whether the AMT treats it differently from the regular tax; add only the ones it does.",
+      "followups": [
+        "What if Zoe had itemized state and local taxes instead?",
+        "How would her TMT be computed from here?",
+        "What if she had sold only half the shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01169.mcq-explain-choices": 1,
+    "MCQ-REG-01169.mcq-concept": 1,
+    "MCQ-REG-01169.mcq-steps": 1
+  }
+}

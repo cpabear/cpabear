@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00716",
+  "hash": "8a7a7b405f18",
+  "answers": [
+    {
+      "id": "MCQ-REG-00716.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000. Jamie's basis before the loss is $9,000 + $1,000 + $8,000 - $2,000 = $16,000, enough to deduct the whole $15,000 suspended loss, which leaves $1,000.\n\n**$0.** This leaves out the $8,000 increase in Jamie's share of liabilities. Without it, her basis before the loss is $9,000 + $1,000 - $2,000 = $8,000, so only $8,000 of the suspended loss could be deducted, bringing her basis back to zero. An increase in her liability share is treated as a cash contribution and adds to basis.\n\n**$1,000.** This is the answer. A loss suspended for lack of basis carries forward and is treated as a loss of the next year. Basis is first increased by the $9,000 of ordinary business income, the $1,000 of tax-exempt interest, and the $8,000 increase in liabilities, then reduced by the $2,000 distribution: $0 + $18,000 - $2,000 = $16,000. The $15,000 suspended loss is then deductible in full: $16,000 - $15,000 = $1,000.\n\n**$3,000.** This ignores the $2,000 distribution: $18,000 - $15,000. Distributions reduce basis before the suspended loss is applied.\n\n**$16,000.** This does not deduct the suspended loss at all. A loss suspended for lack of basis is not lost while Jamie keeps her interest; it is allowed as soon as she has enough basis.",
+      "followups": [
+        "What if Jamie had sold her interest before 2027?",
+        "Do the at-risk and passive limits still apply?",
+        "Why does tax-exempt interest increase basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00716.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to a partnership loss suspended for lack of basis.\n\nIn plain English, a partner cannot deduct losses beyond her outside basis, but the excess is not forfeited. It waits, indefinitely, and is treated as a loss of the next year, deductible as soon as she has basis to absorb it. Basis can come back from contributions, income allocations, or a larger share of partnership liabilities. The suspended loss is lost only if she disposes of the interest before restoring basis.\n\nThe order within the year still applies: income items and liability increases first, then distributions, then losses.\n\n| 2027 | Amount |\n|---|---:|\n| Beginning basis | $0 |\n| Share of ordinary business income | 9,000 |\n| Share of tax-exempt interest | 1,000 |\n| Increase in share of liabilities | 8,000 |\n| Cash distribution | (2,000) |\n| Basis available for losses | $16,000 |\n| Suspended 2026 loss, now deductible | (15,000) |\n| Ending basis | $1,000 |\n\nThat is why the answer is $1,000. The loss deducted in 2027 must still clear the at-risk, passive activity, and excess business loss limits, which the question does not raise. See [Limits on deducting partnership losses](/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses).",
+      "followups": [
+        "How else could Jamie have restored her basis?",
+        "Is the $2,000 distribution taxable to Jamie?",
+        "What if her liability share had risen only $4,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00716.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $0 at December 31, 2026, with $15,000 of loss suspended.\n2. **Add the 2027 income items.** $9,000 of ordinary business income and $1,000 of tax-exempt interest: $0 + $10,000 = $10,000.\n3. **Add the increase in her liability share.** $10,000 + $8,000 = $18,000.\n4. **Subtract the distribution.** $18,000 - $2,000 = $16,000. It does not exceed $18,000, so it is tax free.\n5. **Apply the suspended loss.** It is treated as a 2027 loss, and $16,000 of basis covers all $15,000: $16,000 - $15,000 = $1,000.\n\nJamie's outside basis at December 31, 2027, is $1,000.\n\nOn the exam, apply a suspended loss in the year basis returns, after that year's income and distributions, just like a new loss.",
+      "followups": [
+        "What if her 2027 K-1 also showed a $3,000 loss?",
+        "What if the liability increase were only $5,000?",
+        "Does the tax-exempt interest really add to basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00716.mcq-explain-choices": 1,
+    "MCQ-REG-00716.mcq-concept": 1,
+    "MCQ-REG-00716.mcq-steps": 1
+  }
+}

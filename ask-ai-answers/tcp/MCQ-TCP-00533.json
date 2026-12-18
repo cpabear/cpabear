@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00533",
+  "hash": "fe5ce2d5aa6c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00533.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. In a liquidating distribution, outside basis goes first to cash, then to inventory at no more than the partnership's basis, and the land takes whatever is left.\n\n**$50,000.** This is the answer. The $30,000 of cash reduces Alex's $100,000 outside basis to $70,000. The inventory takes Kodiak's $20,000 basis and no more, leaving $70,000 - $20,000 = $50,000 for the land. That is $10,000 more than Kodiak's $40,000 inside basis, which is allowed: in a liquidation, the land absorbs all of the remaining basis.\n\n**$60,000.** This gives the land its FMV as basis, the rule for a corporate liquidation. In a partnership liquidation, the land takes the partner's remaining outside basis instead.\n\n**$70,000.** This gives the land all of the basis left after the cash, $100,000 - $30,000, ignoring the inventory. The inventory takes Kodiak's $20,000 basis first.\n\n**$80,000.** This subtracts the inventory's basis but not the cash: $100,000 - $20,000 = $80,000. Cash is applied against outside basis first.\n\nNeither Kodiak nor Alex recognizes gain or loss. The $30,000 of cash is less than his basis, so no gain, and he receives land, not only cash and inventory, so no loss. The inventory's $25,000 value and the land's $60,000 value play no part in the computation.",
+      "followups": [
+        "What if the distribution had included no land?",
+        "What if the cash had been $110,000?",
+        "Why can't the inventory take more than $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00533.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order in which a partner's outside basis is assigned in a liquidating distribution that includes cash, inventory, and other property.\n\nThe idea: the partner's outside basis follows the assets out, in a set order. Cash uses it up first, dollar for dollar. Unrealized receivables and inventory come next, and they never take more than the partnership's basis in them, so their ordinary income stays intact. Any other property, such as land, takes everything that is left, which can be more or less than the partnership's basis.\n\n| Alex's outside basis | Amount |\n|---|---:|\n| Outside basis | $100,000 |\n| Less: cash | (30,000) |\n| Left for property | 70,000 |\n| Less: inventory, at Kodiak's basis | (20,000) |\n| Basis for the land | $50,000 |\n\nThe land's $50,000 basis is $10,000 above Kodiak's inside basis; the extra basis has to go somewhere, and only the land can take it. That is the contrast with the loss rule: had Alex received only the cash and the inventory, the $50,000 would have had nowhere to go, and he would have recognized a $50,000 capital loss. With the land in the distribution, no loss arises. See [Partnership](/tcp/entity-tax-planning/formation-and-liquidation#partnership).",
+      "followups": [
+        "What if Alex's outside basis were $150,000?",
+        "How would Kodiak's liabilities change this?",
+        "What happens when Alex sells the inventory for $25,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00533.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for gain or loss.** Cash of $30,000 is below the $100,000 outside basis, so no gain. Alex receives land as well as cash and inventory, so no loss.\n2. **Apply the cash.** $100,000 - $30,000 = $70,000.\n3. **Give the inventory the partnership's basis.** $20,000, and no more.\n4. **Find what is left.** $70,000 - $20,000 = $50,000.\n5. **Give it to the land.** In a liquidation, the land takes all of the remaining basis: $50,000.\n\nAnswer: $50,000.\n\nOn the exam, assign basis in this order: cash, then receivables and inventory at the partnership's basis, then everything else. Values never enter the computation.",
+      "followups": [
+        "What if Kodiak's inventory basis were $30,000?",
+        "What if this were a nonliquidating distribution?",
+        "What if Alex had contributed the land himself years ago?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00533.mcq-explain-choices": 1,
+    "MCQ-TCP-00533.mcq-concept": 1,
+    "MCQ-TCP-00533.mcq-steps": 1
+  }
+}

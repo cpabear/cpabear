@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00425",
+  "hash": "c1931e05ac4b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00425.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.25. Under the midpoint method, quantity falls 2,500 ÷ 10,000 = 25% and price rises $10 ÷ $50 = 20%, so PED is -25% ÷ 20% = -1.25, or 1.25 in absolute value.\n\n**0.80.** This flips the ratio: 20% ÷ 25% = 0.80. Elasticity measures how quantity responds to price, so the percentage change in quantity goes on top.\n\n**1.00.** This measures each change from the starting values: -2,500 ÷ 11,250 = -22.2% and $10 ÷ $45 = 22.2%, which divide to 1.00. That is the simple percentage method, not the one the question names. The midpoint method divides each change by the average of the starting and ending values.\n\n**1.25.** This is the answer. The average quantity is (11,250 + 8,750) ÷ 2 = 10,000 jackets, and the average price is ($45 + $55) ÷ 2 = $50. Because 1.25 is greater than 1, demand is elastic, and the price increase lowers total revenue from 11,250 × $45 = $506,250 to 8,750 × $55 = $481,250.\n\n**1.57.** This measures each change from the ending values: -2,500 ÷ 8,750 = -28.6% and $10 ÷ $55 = 18.2%, which divide to about 1.57 in absolute value. The midpoint method uses the averages instead.\n\nThe $20 variable cost is there to distract: it plays no part in elasticity. It does show something useful, though. Contribution margin rises from 11,250 × $25 = $281,250 to 8,750 × $35 = $306,250, so the price increase may still be worth making even though revenue falls.",
+      "followups": [
+        "Why does the midpoint method give the same answer both ways?",
+        "Is demand elastic under every method here?",
+        "How can revenue fall while contribution margin rises?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00425.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests price elasticity of demand and the midpoint way of measuring it.\n\nThe idea: knowing that buyers want less when the price rises is not enough to set a price. A company needs to know how much less. If a 20% price increase drives away 25% of unit sales, buyers are sensitive, and the price increase shrinks revenue.\n\nThe rule: PED = % change in quantity demanded ÷ % change in price. PED is normally negative, so it is compared in absolute value:\n\n- **Elastic,** greater than 1: a price increase lowers total revenue.\n- **Inelastic,** less than 1: a price increase raises total revenue.\n- **Unit elastic,** exactly 1: total revenue is unchanged.\n\nThe **midpoint (arc) method** divides each change by the average of the starting and ending values, so the answer is the same whether the price rises or falls. For Polar:\n\n| | Start | End | Change | Average | % change |\n|---|---:|---:|---:|---:|---:|\n| Quantity | 11,250 | 8,750 | -2,500 | 10,000 | -25% |\n| Price | $45 | $55 | $10 | $50 | 20% |\n\nPED = -25% ÷ 20% = -1.25, so the answer is 1.25, and demand is elastic. Revenue confirms it, falling from $506,250 to $481,250. The chapter adds a caution: revenue is not profit. With a $20 variable cost, each jacket now earns $55 - $20 = $35 of contribution margin instead of $45 - $20 = $25, so contribution margin rises from $281,250 to $306,250. See [Price Elasticity of Demand](/bar/business-analysis-prospective/economic-and-market-influences#price-elasticity-of-demand).",
+      "followups": [
+        "What kinds of companies face inelastic demand?",
+        "When should I use the simple percentage method instead?",
+        "What elasticity would leave Polar's revenue unchanged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00425.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the changes.** Quantity: 8,750 - 11,250 = -2,500 jackets. Price: $55 - $45 = $10.\n2. **Find the midpoints.** Quantity: (11,250 + 8,750) ÷ 2 = 10,000. Price: ($45 + $55) ÷ 2 = $50.\n3. **Compute the percentage changes.** Quantity: -2,500 ÷ 10,000 = -25%. Price: $10 ÷ $50 = 20%.\n4. **Divide quantity by price.** -25% ÷ 20% = -1.25.\n5. **Take the absolute value.** 1.25.\n6. **Check against revenue.** An absolute value above 1 means elastic demand, so revenue should fall. It does: 11,250 × $45 = $506,250 before and 8,750 × $55 = $481,250 after.\n7. **Set aside the variable cost.** The $20 a jacket does not enter elasticity.\n\nThe answer is 1.25.\n\nOn the exam, the wrong choices are usually the same changes divided by other bases, the starting or the ending values. Read which method the question names before you divide.",
+      "followups": [
+        "What would the simple method give if the price fell instead?",
+        "How do I compute the contribution margin effect here?",
+        "What if sales had fallen only to 10,000 jackets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00425.mcq-explain-choices": 1,
+    "MCQ-BAR-00425.mcq-concept": 1,
+    "MCQ-BAR-00425.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00034",
+  "hash": "8b8f7372b0f5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00034.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that she must report the offer and step off the engagement for now. A member of the attest engagement team who is considering employment with an attest client reports it to the firm and is removed from the engagement until the offer is rejected or employment is no longer being sought.\n\n**She may stay on the engagement until she accepts the offer.** Considering an offer while working on the audit creates a threat right away, because a senior weighing a job at Panda has a stake in how Panda's management sees her. She must step off while she considers it, not only after she accepts.\n\n**She must resign from the firm before she may discuss the offer.** The Code does not require her to leave the firm to consider an offer. It requires her to report the offer and step off the engagement.\n\n**She must report the offer and step off the engagement for now.** This is the answer. Reporting the offer lets the firm act, and stepping off keeps her judgment out of the audit while she weighs the job. She may return if she rejects the offer or stops seeking the job.\n\n**The firm's independence is impaired as soon as the offer is made.** The offer by itself does not impair independence. Independence is preserved if she promptly reports it and steps off the engagement.\n\nIf she accepts and joins Panda as controller, the rules for former employees take over: amounts owed to her must be immaterial and paid under a fixed formula, and she may take no part in the firm's business.",
+      "followups": [
+        "What happens to independence if she accepts the job?",
+        "Can she return to the audit if she declines?",
+        "Must she wait a year before joining Panda?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00034.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rule for engagement team members who are considering a job with an attest client. In plain English, an auditor who might soon work for the client has a stake in how the client's management sees her, so she should not keep judging the client's statements while she decides.\n\nThe rule: a team member who is considering an offer of employment from an attest client must report it to the firm and step off the engagement until the offer is rejected or employment is no longer being sought. The obligation starts when she is considering the offer, not when she accepts it. It does not require her to resign from the firm, and the offer alone does not impair the firm's independence when she follows the rule.\n\nTwo related rules frame the timeline:\n\n| Stage | Rule |\n|---|---|\n| Considering an offer | Report it and step off the engagement |\n| Joined the client in a key position | Independence is impaired unless she has truly separated from the firm: amounts owed immaterial, a fixed payment formula, and no participation in the firm's business |\n\nThe senior on the Panda audit has an offer to become Panda's controller and wants a few weeks to think it over while the audit continues. She cannot stay on the engagement while she considers it, and she need not resign. She must report the offer and step off for now. See [Employment and Family Relationships](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships).",
+      "followups": [
+        "What does truly separating from the firm require?",
+        "Is a controller a key position at Panda?",
+        "What safeguards might follow if she joins Panda?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00034.mcq-explain-choices": 1,
+    "MCQ-AUD-00034.mcq-concept": 1,
+    "MCQ-AUD-00034.mcq-remember": 1
+  }
+}

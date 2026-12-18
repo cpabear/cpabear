@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01340",
+  "hash": "79ce4f062d2a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01340.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate whether its remedial actions are working as intended. SQMS 1's remediation process does not end when the fix is put in place; the firm checks whether it worked and takes further action if it did not.\n\n**Leave it to the next peer review.** Peer review adds information from outside the firm, but it does not replace the firm's own monitoring and remediation. Waiting two years for an outside reviewer would leave the firm not knowing whether its fix worked in the meantime.\n\n**Notify the affected clients.** The deficiency is in the firm's system of quality management: a methodology update never reached staff. SQMS 1 has the firm remediate the deficiency; it does not require telling the clients whose files were inspected.\n\n**Inspect every engagement next year.** Inspections of completed engagements are selected so that each engagement partner is inspected on a cycle. Nothing in SQMS 1 calls for inspecting every engagement after a deficiency. The firm can check the effect of its fix within its usual monitoring, for example in the next round of inspected files.\n\n**Evaluate whether the remedial actions are working.** This is the last part of the fourth step. The firm issued the update and held training; now it checks, for example, whether files inspected later document the evaluation of management's specialists.\n\n| Step | Done? |\n|---|---|\n| 1. Evaluate whether the findings indicate a deficiency | Yes |\n| 2. Assess severity and pervasiveness | Yes |\n| 3. Investigate the root cause | Yes |\n| 4. Design and implement remedial actions, then check that they worked | Partly |",
+      "followups": [
+        "What does a root cause investigation look for?",
+        "When does a finding count as a deficiency?",
+        "What kind of peer review does an audit firm have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01340.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the steps SQMS 1 sets for responding to monitoring findings.\n\n**The idea.** A quality system is only as good as the firm's ability to tell whether it works and to fix what does not. Fixing includes confirming that the fix took hold: a remedial action that nobody checks may not have solved anything.\n\n**The rule.** Under SQMS 1, the firm designs monitoring activities, combining ongoing monitoring with periodic activities such as inspections of completed engagements, selected so that each engagement partner is inspected on a cycle. When monitoring identifies findings, the firm:\n\n1. evaluates whether the findings indicate a deficiency in the system;\n2. assesses the severity and pervasiveness of each deficiency;\n3. investigates its root cause; and\n4. designs and implements remedial actions, then checks whether they worked.\n\nPeer review and, for firms that audit issuers, PCAOB inspections add information from outside the firm, but they feed this process rather than replace it.\n\n**Applied here.** Honeycomb & Hollow found four files without documentation of the evaluation of management's specialist, judged it a deficiency, assessed it, traced it to a methodology update that never reached staff, and issued the update with training. What remains is the last part of step 4: checking whether the fix worked, for example by looking at files inspected later.\n\nSee [Monitoring and Remediation](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#monitoring-and-remediation).",
+      "followups": [
+        "How does monitoring feed the annual evaluation?",
+        "How often does the PCAOB inspect a firm?",
+        "What makes a deficiency pervasive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01340.mcq-explain-choices": 1,
+    "MCQ-AUD-01340.mcq-concept": 1
+  }
+}

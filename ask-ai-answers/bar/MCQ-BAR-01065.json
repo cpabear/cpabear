@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01065",
+  "hash": "271049af8d45",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01065.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $32,700,000. Refunding bonds take the character of the debt they refund, so only the courthouse refunding bonds and the deferred loss on that refunding enter the calculation: $50,000,000 - $18,000,000 + $700,000 = $32,700,000.\n\n**$28,700,000.** This also subtracts the $4,000,000 of bonds that refunded the pension obligation bonds: $50,000,000 - $18,000,000 - $4,000,000 + $700,000 = $28,700,000. Those refunding bonds take the character of the pension debt they retired, which financed no capital asset, so they reduce unrestricted net position.\n\n**$31,300,000.** This subtracts the deferred loss on refunding: $50,000,000 - $18,000,000 - $700,000 = $31,300,000. A deferred loss on refunding is a deferred outflow of resources, and a deferred outflow attributable to capital-related debt increases net investment in capital assets.\n\n**$32,700,000.** This is the answer. The courthouse is still financed by debt, now in the form of the $18,000,000 of refunding bonds, so they are capital-related. The $700,000 deferred loss on that refunding is a deferral attributable to capital-related debt, and it adds.\n\n**$50,000,000.** This treats all the refunding bonds as unrelated to capital assets, because their proceeds paid off old bondholders rather than building anything, and leaves out the deferred loss as well. The test is what the money ultimately paid for: the courthouse refunding bonds stand in for the debt that built the courthouse.",
+      "followups": [
+        "What if the courthouse refunding produced a deferred gain?",
+        "Which component do the pension refunding bonds reduce?",
+        "How is a bond issue for two purposes handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01065.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how refunding bonds are classified in net investment in capital assets.\n\nThe idea: when a government issues new bonds to pay off old ones, the new bonds take the character of the debt they refund. The proceeds went to the old bondholders, not into a building, but the building is still financed by debt, now in a different form. So bonds that refund capital-related debt are capital-related, and bonds that refund anything else are not.\n\nThe rule: net investment in capital assets is capital assets, net, less capital-related debt, plus or minus deferred outflows and inflows attributable to that debt. A deferred loss or gain on refunding capital-related debt goes into the component along with the new debt.\n\n| Item | Traces back to | In net investment in capital assets? |\n|---|---|---|\n| Refunding bonds, $18,000,000 | Bonds that built the courthouse | Yes, subtract |\n| Deferred loss on that refunding, $700,000 | The courthouse refunding | Yes, add |\n| Refunding bonds, $4,000,000 | Pension obligation bonds | No |\n\nSo net investment in capital assets is $50,000,000 - $18,000,000 + $700,000 = $32,700,000. The $4,000,000 of pension refunding bonds reduces unrestricted net position, just as the pension obligation bonds they retired did. Both cases come down to one question: what did the money ultimately pay for? See [Mixed-Purpose Debt and Refunding Bonds](/bar/governmental-transactions-and-items/net-position-and-components#mixed-purpose-debt-and-refunding-bonds).",
+      "followups": [
+        "What if the refunding bonds also paid for a new library?",
+        "Is the deferred loss on refunding an asset?",
+        "Why are pension obligation bonds not capital-related?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01065.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with capital assets, net.** $50,000,000.\n2. **Trace each refunding issue to the debt it retired.** The $18,000,000 retired the courthouse bonds, which were capital-related, so it is capital-related. The $4,000,000 retired pension obligation bonds, so it is not.\n3. **Subtract the capital-related debt.** $50,000,000 - $18,000,000 = $32,000,000. The stem says the city has no other capital-related debt.\n4. **Add the related deferral.** The $700,000 deferred loss on the courthouse refunding is a deferred outflow attributable to capital-related debt: $32,000,000 + $700,000 = $32,700,000.\n\nThe answer is $32,700,000.\n\nOn the exam, a refunding stem hides the purpose one step back. Ask what the old bonds paid for, and the new bonds take that answer.",
+      "followups": [
+        "What if the city also had lease liabilities?",
+        "How would unspent bond proceeds change this calculation?",
+        "Are deferred outflows related to pensions treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01065.mcq-explain-choices": 1,
+    "MCQ-BAR-01065.mcq-concept": 1,
+    "MCQ-BAR-01065.mcq-steps": 1
+  }
+}

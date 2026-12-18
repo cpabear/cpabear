@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00772",
+  "hash": "972c851fbe18",
+  "answers": [
+    {
+      "id": "MCQ-REG-00772.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Each installment must be 25% of the lesser of 100% of the current year's tax and 100% of the prior year's tax, but the prior-year amount is available only if the prior year was a full 12-month year with a positive tax. Panda's 2025 return covered six months, so it must use the current year: 25% × $80,000 = $20,000.\n\n**$7,500.** This bases the installments on the 2025 tax: 25% × $30,000 = $7,500. The prior-year safe harbor needs a full 12-month prior year, and Panda's 2025 was a six-month short year.\n\n**$15,000.** This annualizes the short year's tax, $30,000 × 12/6 = $60,000, and takes 25% of it. Annualizing a short year does not make it a full 12-month year, so the prior-year safe harbor is still unavailable.\n\n**$18,000.** This uses 90% of the current year's tax: 25% × 90% × $80,000 = $18,000. That is the safe harbor for individuals. A corporation must pay 100% of the current year's tax.\n\n**$20,000.** This is the answer. Panda pays four installments of $20,000, due April 15, June 15, September 15, and December 15, 2026, for a total of $80,000.\n\nThe fact that Panda has never had taxable income of $1 million or more rules out the large corporation rules. That would matter only if the prior-year safe harbor were available in the first place, and here it is not.",
+      "followups": [
+        "What if Panda's 2025 year had been a full 12 months?",
+        "When can Panda first use the prior-year safe harbor?",
+        "What does a positive prior-year tax mean here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00772.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a condition on the prior-year safe harbor for corporate estimated tax.\n\nA corporation avoids an underpayment penalty if each of its four installments is at least 25% of the lesser of:\n\n- 100% of the current year's tax, or\n- 100% of the prior year's tax, but only if the prior year was a full 12-month year with a positive tax.\n\nThe full-year condition keeps a corporation from using a small tax from a partial first year as the base for a full year of estimates. Annualizing the short year's tax does not cure it: the prior year must actually be 12 months long.\n\n| Year | Length | Tax | Usable as a safe harbor base? |\n|---|---|---:|---|\n| 2025 | 6 months (incorporated July 1) | $30,000 | No: not a full 12-month year |\n| 2026 | 12 months | 80,000 | Yes: current-year tax |\n\nWith only the current-year base available, each installment must be 25% × $80,000 = $20,000, due April 15, June 15, September 15, and December 15, 2026. Panda's status as a corporation that has never had taxable income of $1 million or more does not help, because the problem is the short year, not the large corporation rule. See [Estimated tax payments](/reg/taxation-of-entities/c-corporation#estimated-tax-payments).",
+      "followups": [
+        "How do a large corporation's installments differ?",
+        "What if Panda's 2025 tax had been zero?",
+        "Must Panda pay estimated tax if it owes under $500?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00772.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the prior year.** Panda was incorporated July 1, 2025, so its 2025 return covered six months. The prior-year safe harbor needs a full 12-month year, so it is unavailable.\n2. **Ignore annualizing.** Converting the $30,000 to a 12-month figure does not make 2025 a full year.\n3. **Use the current year's tax.** 100% × $80,000 = $80,000.\n4. **Divide by four installments.** 25% × $80,000 = $20,000.\n5. **Set the due dates.** April 15, June 15, September 15, and December 15, 2026.\n\nOn the exam, check the length of the prior year before comparing the two taxes. A short prior year leaves only the current-year base.",
+      "followups": [
+        "What would 2027's installments be based on?",
+        "What if Panda's 2026 tax were $40,000?",
+        "When is Panda's 2026 Form 1120 due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00772.mcq-explain-choices": 1,
+    "MCQ-REG-00772.mcq-concept": 1,
+    "MCQ-REG-00772.mcq-steps": 1
+  }
+}

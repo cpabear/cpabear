@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00922",
+  "hash": "eaa1c2a14681",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00922.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that OpenBalance is acceptable, because it is deliberate, documented, and reconciled. Redundancy is not a deficiency in itself; the question is whether it is controlled.\n\n**A total that can be calculated must not be stored.** This turns the cure for an uncontrolled calculated field into an absolute rule. The chapter treats a stored total as deliberate redundancy, acceptable when it is documented and reconciled, like Bear Co.'s stored invoice totals.\n\n**It depends on rows in other tables.** True, and that is why OpenBalance needs controls: it repeats what Invoices and Payments already say. But redundancy that is kept on purpose, documented, and reconciled is a design choice, not a finding. Asking only \"is this normalized?\" is the trap.\n\n**A finding under first normal form.** First normal form forbids a field that holds a list of values or a repeating group. OpenBalance holds one number, a total, so it is atomic. Summing many rows into one value is not the same as storing many values in one field.\n\n**Acceptable: deliberate, documented, and reconciled.** This is the answer. Polar stores the balance on purpose, to speed credit checks; the dictionary describes its source and upkeep; and a monthly query compares it with the unpaid invoices, with every exception followed up. Because no user can edit the field, the most common way such a copy drifts is closed as well.\n\nThe same field, open to edits by clerks and never reconciled, would be a finding: an anomaly waiting to happen.",
+      "followups": [
+        "What should Polar's monthly reconciliation query look like?",
+        "Is a denormalized warehouse dimension judged the same way?",
+        "What if the reconciliation's exceptions were never followed up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00922.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests deliberate denormalization, storing data redundantly on purpose, and how an examiner judges it.\n\nIn plain English, normalization is not an end in itself. Sometimes a design repeats a fact so that reading it is quick, such as a customer's running balance that saves adding up all its invoices for every credit check. The repetition is safe as long as something keeps the copy equal to its source, and someone checks that it does.\n\nThe rule: when you find redundancy, the question is not \"is this normalized?\" but \"is it deliberate, documented in the dictionary, and reconciled?\" A stored total is safe only if it stays equal to its parts, and a regular reconciliation, with its exceptions followed up, is how that is tested. The same repetition that is sound under those controls is an anomaly waiting to happen in a table that clerks can edit freely.\n\nApplied to Polar: OpenBalance exists to speed credit checks (deliberate), the dictionary describes its source and how it is kept current (documented), and the controller compares it monthly with the unpaid invoices and follows up every exception (reconciled). No user can edit it. All three tests are met, so it is acceptable, not a finding.\n\nSee [When Denormalization Is Deliberate](/isc/data-management/normalization-and-database-review#when-denormalization-is-deliberate).",
+      "followups": [
+        "Why are star schemas denormalized on purpose?",
+        "Why should the reconciliation also look for invoices with no lines?",
+        "Would a trigger that updates OpenBalance be enough on its own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00922.mcq-explain-choices": 1,
+    "MCQ-ISC-00922.mcq-concept": 1
+  }
+}

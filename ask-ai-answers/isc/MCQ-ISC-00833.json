@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00833",
+  "hash": "ae541ad2d7f5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00833.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the independent review that traces each change on the system report to its approval. A detective control over master data has to start from every change actually made, and it has to be done by someone independent of the people who make the changes.\n\n**Team leader confirms every change was approved.** The master data team makes the changes, so its own leader is not independent. If someone on the team, or the leader, made an unapproved change, a self-confirmation would not reveal it.\n\n**Independent trace of a sample of approved requests to the vendor file.** This tests the wrong direction. Starting from approved requests shows that approved changes were made correctly, but an unapproved change has no request on file, so it can never be selected.\n\n**Independent trace of each change on the system report to its approval.** This is the answer. The ERP system's report lists every change made to the vendor master file, so it is the complete population. Tracing each change to an approved request finds any change with no approval, and an independent reviewer has no stake in the result.\n\n**Controller compares vendor counts at the start and end of each month.** A count changes only when vendors are added or deleted. Changing an existing vendor's bank account, a favorite fraud, leaves the count the same, and an added vendor can offset a deleted one.\n\nThe direction of the test is the point to remember: to find changes that should not exist, start from the record of what was changed, not from the approvals.",
+      "followups": [
+        "Why is a vendor bank account change so risky?",
+        "Who should be allowed to change vendor master records?",
+        "How should a bank account change request be verified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00833.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to control changes to master data. Master data is the relatively permanent information every transaction draws on: vendors, customers, employees, products, prices, and the chart of accounts. One change to it acts on every later transaction that uses the record, so a single unauthorized change can do the damage of thousands of bad transactions.\n\nThe chapter describes layered controls. Only a small group can change master records, and that group does not also process the transactions that use them. Each change needs approval and support, and changes that invite fraud, such as a new vendor bank account, are verified independently. Finally, someone independent reviews a system-generated report of master data changes and traces each change to its approval.\n\nThat last control is the one Kodiak needs. The approval step already exists, but approval alone cannot reveal a change made without it. The system report is the complete list of what was actually changed, so it is the right starting point. Tracing from the approved requests would only confirm the approved changes, a confirmation from the team that makes the changes is not independent, and a vendor count misses changes to existing records.\n\nSee [Master Data Controls](/isc/information-systems/enterprise-and-accounting-information-systems#master-data-controls).",
+      "followups": [
+        "Why should the master data team not enter invoices?",
+        "What does a master data change report show?",
+        "What should happen when a change has no approval?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00833.mcq-explain-choices": 1,
+    "MCQ-ISC-00833.mcq-concept": 1
+  }
+}

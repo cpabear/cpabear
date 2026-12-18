@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00691",
+  "hash": "8eaefa551ebc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00691.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the key management service that encrypts stored documents. It operates a security control that protects customers' documents, so it is needed to meet Grizzly's security commitments, and tools that help operate controls are inside the boundaries.\n\n**The website Grizzly uses to market the service to prospects.** Marketing helps Grizzly sell the service, but it is not needed to provide the service or to meet its security commitments. The website can stay outside.\n\n**The billing system that invoices customers each month.** Invoicing user entities is the description criteria's own example of a function that may lie outside the system. If customers might assume the examination covered billing, the description should say clearly that it is outside.\n\n**The general ledger system Grizzly uses for its own books.** Grizzly's own accounting is not part of the document storage service it provides, so its general ledger is outside the system.\n\n**The key management service that encrypts stored documents.** This is the answer. Encryption protects the stored documents, and the key management service creates and controls the keys that make it work. Without it, Grizzly could not meet its commitment to keep customers' documents secure, so it is part of the system's software and infrastructure, just as firewalls and SIEM tools are.\n\nOne question sorts all four: is the item needed to provide the service or to meet the commitments? Only the key management service is.",
+      "followups": [
+        "Does billing need to be named as outside the boundaries?",
+        "Would a firewall in front of the storage be inside?",
+        "What if a vendor ran the key management service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00691.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to decide whether an item lies inside a system's boundaries.\n\nThe idea: a SOC 2® system is not everything a company owns. It is the slice of the company's infrastructure, software, people, procedures, and data that delivers the service and keeps the service's promises. The service organization defines it, and the service auditor tests that definition against its own understanding.\n\nThe rule: the boundaries are, in DC section 200's words, the specific aspects of the infrastructure, software, people, procedures, and data necessary to provide the services. The chapter's worked example reduces it to one question for each item: is it needed to provide the service or to meet the commitments? Tools that help operate controls, such as firewalls, SIEM tools, and encryption key management, are likely inside. Functions such as invoicing customers may lie outside, and when users might be confused, the description says so.\n\n| Grizzly item | Needed to provide the service or meet the commitments? | Inside? |\n|---|---|---|\n| Marketing website | No | No |\n| Billing system | No | No, named as outside if users might be confused |\n| Its own general ledger | No | No |\n| Key management service for stored documents | Yes, it operates encryption controls | Yes |\n\nGrizzly's security commitments depend on the encryption of stored documents, and the key management service makes that encryption work. So it is the item most likely inside the boundaries. See [Worked Example: Bear Co.'s Payroll System](/isc/soc-engagements/the-system-description#worked-example-bear-cos-payroll-system).",
+      "followups": [
+        "Why is Bear Co.'s SIEM tool inside its boundaries?",
+        "What are the five components of a system?",
+        "Do the boundaries change if confidentiality is added to scope?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00691.mcq-explain-choices": 1,
+    "MCQ-ISC-00691.mcq-concept": 1,
+    "MCQ-ISC-00691.mcq-remember": 1
+  }
+}

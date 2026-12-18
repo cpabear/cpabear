@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01149",
+  "hash": "25b548403451",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01149.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. The General Fund, a governmental fund, reports only the compensated absences that have matured, $40,000. The water utility, an enterprise fund, reports its full liability, $200,000.\n\n**$55,000.** This reports only the matured amounts in both funds: $40,000 + $15,000. The matured-only limit applies to governmental funds, which measure current financial resources. An enterprise fund reports on the accrual basis, like the government-wide statements, so it reports the full $200,000, which already includes the $15,000 owed to employees who left.\n\n**$200,000.** This gets the water utility right but reports nothing in the General Fund. A governmental fund does report the part that has matured: the $40,000 owed to employees who left before year-end, which will be paid with expendable available financial resources.\n\n**$240,000.** This is the answer: $40,000 + $200,000 = $240,000.\n\n**$1,100,000.** This reports the full liability in both funds: $900,000 + $200,000. The General Fund reports only the amount normally paid with expendable available financial resources, the matured $40,000. The other $860,000 is a general long-term liability, reported only in the government-wide statements.\n\nGovernment-wide, all $1,100,000 appears: $900,000 in governmental activities and $200,000 in business-type activities.",
+      "followups": [
+        "How would the General Fund record the $40,000?",
+        "Where does the other $860,000 appear?",
+        "Would an internal service fund report its full liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01149.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the same kind of liability is reported differently in governmental funds, proprietary funds, and the government-wide statements.\n\nThe idea: each set of statements has its own measurement focus. A governmental fund shows the resources available to spend in the near term, so it reports only the obligations those resources will soon pay. A proprietary fund and the government-wide statements measure all economic resources and obligations on the accrual basis, so they report the whole liability.\n\nThe rule for compensated absences:\n\n| Level | What is recognized | Bear City |\n|---|---|--:|\n| General Fund (governmental) | Only leave that has matured, such as payouts owed to employees who left before year-end | $40,000 |\n| Water utility (enterprise fund) | The full liability | $200,000 |\n| Government-wide | The full liability for both activities | $1,100,000 |\n\nThe two funds together report $40,000 + $200,000 = $240,000. The General Fund's other $860,000 is a general long-term liability, appearing only in the governmental activities column. The water utility's $200,000 is a proprietary long-term liability, appearing both in the fund and in business-type activities. See [Reporting](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#reporting).",
+      "followups": [
+        "What does GASB 101 allow in the notes about changes?",
+        "Is the $40,000 an expenditure of the General Fund?",
+        "How is the full liability measured at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01149.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify each fund's type.** The General Fund is a governmental fund, which measures current financial resources. The water utility is an enterprise fund, a proprietary fund, which reports on the accrual basis.\n2. **General Fund.** Report only what has matured: the $40,000 owed to employees who left before year-end. The other $860,000 is a general long-term liability.\n3. **Water utility.** Report the full liability: $200,000. The $15,000 owed to former employees is part of it, not an addition.\n4. **Add.** $40,000 + $200,000 = $240,000.\n5. **Compare with the government-wide total.** Both activity columns together report $900,000 + $200,000 = $1,100,000; the funds report less only because of the General Fund's matured-only rule.\n\nThe answer is $240,000.\n\nOn the exam, apply the matured-only rule fund by fund. It belongs to governmental funds alone; enterprise funds and internal service funds report the whole liability.",
+      "followups": [
+        "What would the General Fund report if no one had left?",
+        "How much is reported in governmental activities?",
+        "When does unpaid leave become matured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01149.mcq-explain-choices": 1,
+    "MCQ-BAR-01149.mcq-concept": 1,
+    "MCQ-BAR-01149.mcq-steps": 1
+  }
+}

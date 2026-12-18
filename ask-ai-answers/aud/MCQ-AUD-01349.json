@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01349",
+  "hash": "ecfa868e88f5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01349.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to weigh whether the shared rebate risk could add up to a material amount. AS 2101 correlates audit attention with risk, and one of its factors is whether risks at one location also apply at others, so that together they could cause a material misstatement.\n\n**Eliminate every office because each is small.** Locations can be eliminated only if, alone or combined with others, they present no reasonable possibility of material misstatement. Each office is under 3% of revenue, but 25 offices computing the same rebates by hand could together misstate revenue by a material amount. Judging each office alone is the mistake.\n\n**Test only the largest office.** Audit attention follows risk, not size. Every office has the same manual rebate risk, so the largest is not the riskiest. This choice applies a size rule the standard rejects.\n\n**Perform the same full procedures at all 25 offices.** AS 2101 asks the auditor to decide which locations get procedures, and which procedures, based on risk. Identical full procedures everywhere skip that judgment and are not what the standard calls for.\n\n**Weigh whether the shared rebate risk adds up.** This is the answer. The rebate risk is common to all offices, the records are not centralized, and internal audit has not visited the offices in three years. Each of those is a factor AS 2101 names, and together they point toward procedures that address the rebates across the offices.",
+      "followups": [
+        "What if all offices used one centralized billing system?",
+        "When does one small location need procedures on its own?",
+        "How does internal audit monitoring affect location selection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01349.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an issuer's auditor decides which locations or business units get audit procedures.\n\nThe idea: a company with many small locations can be materially misstated even if no single location is material, because the same problem can repeat at all of them. Size alone is a poor guide.\n\nThe rule: AS 2101 requires the auditor to correlate audit attention with the risk of material misstatement at each location or business unit. The factors include:\n\n- The nature and amount of the assets, liabilities, and transactions there, including significant transactions that are unusual in timing, size, or nature\n- The location's materiality and specific risks\n- Whether risks at one location also apply at others, so that together they could cause a material misstatement\n- How centralized the records and information processing are\n- How effective the control environment is at the location, and how often the company monitors it\n\nLocations that, alone or combined with others, present no reasonable possibility of material misstatement may be eliminated from further consideration.\n\nApplied to Panda: each office records under 3% of revenue, but all 25 compute the same rebates by hand, keep their own records, and have gone three years without an internal audit visit. A shared risk, decentralized records, and little monitoring mean the offices together could be materially misstated, so the auditor cannot eliminate them on size alone.\n\nSee [Locations and Business Units in an Issuer Audit](/aud/audit-planning-and-risk-assessment/planning-the-audit#locations-and-business-units-in-an-issuer-audit).",
+      "followups": [
+        "How does centralized processing reduce location visits?",
+        "Why can one unusual year-end sale change the plan?",
+        "What makes a location eligible to be eliminated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01349.mcq-explain-choices": 1,
+    "MCQ-AUD-01349.mcq-concept": 1
+  }
+}

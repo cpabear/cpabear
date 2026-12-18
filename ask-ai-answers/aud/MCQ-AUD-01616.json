@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01616",
+  "hash": "d827f1056484",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01616.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a material write-down of discontinued circuit boards. The auditor checks that the inventory note discloses the costing method, the major categories of inventory, significant write-downs, and any inventory pledged as collateral.\n\n**The 40 test counts the auditor made.** Test counts are the auditor's evidence and belong in the audit documentation. The financial statements are management's, and their notes describe the entity's inventory, not how it was audited.\n\n**The two warehouses where finished goods are stored.** Where an entity keeps its own goods is not a required disclosure. Locations matter to the auditor in planning the count and identifying inventory held by others, not to users of the statements.\n\n**A material write-down of discontinued circuit boards.** This is the answer. Significant write-downs are among the items the auditor expects the inventory note to disclose. Grizzly's draft already covers the costing method and the categories, so the write-down is the item missing.\n\n**Replacement cost in excess of FIFO cost.** Replacement cost plays no part in measuring FIFO inventory, which is carried at the lower of cost and net realizable value, and it is not a required disclosure. Replacement cost matters only under the lower of cost or market rule, for LIFO and the retail method.\n\nIf Grizzly refused to add a material omitted disclosure, the auditor would consider the effect on the opinion.",
+      "followups": [
+        "What if the bank confirmation showed pledged inventory?",
+        "Does a pledge remove goods from inventory?",
+        "What if Grizzly refuses to add the disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01616.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor checks in the inventory note, the last stage of the inventory audit.\n\nThe idea: the balance sheet tells users how much inventory there is. The notes tell them how it was measured, what it is made of, and what has happened to it that they would want to know, such as a large loss in value or a lender's claim on it.\n\nThe rule: the auditor checks that the notes disclose:\n\n- The costing method, such as FIFO.\n- The major categories of inventory: raw materials, work in process, and finished goods.\n- Significant write-downs.\n- Any inventory pledged as collateral.\n\nThe auditor agrees the amounts to the final inventory listing and compares the disclosures with what the audit found, such as a pledge reported on a bank confirmation.\n\nApplied to Grizzly: the draft note has the costing method and the categories, agreed to the listing. The material write-down of the discontinued circuit boards is the missing item. The auditor's own test counts stay in the audit documentation, and neither storage locations nor the replacement cost of FIFO inventory is required.\n\nSee [Presentation and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#presentation-and-disclosure).",
+      "followups": [
+        "How did the auditor find the discontinued circuit boards?",
+        "Who is responsible for the inventory count?",
+        "What does the auditor agree the categories to?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01616.mcq-explain-choices": 1,
+    "MCQ-AUD-01616.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01388",
+  "hash": "39d21556ad06",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01388.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Its own earnings have paid for its investments, so it has not needed to borrow.\" Under the pecking order theory, a company's debt ratio is simply the result of how much outside money it has needed.\n\n**Own earnings have paid for its investments.** This is the answer. The pecking order theory holds that companies finance new investment in an order of preference: retained earnings first, then debt, and new common stock only as a last resort. There is no target debt ratio. A highly profitable company like Grizzly can pay for its expansion out of its own earnings, so it rarely reaches the second rung, and its debt ratio stays low.\n\n**A low target debt ratio to limit distress costs.** Choosing a target mix by weighing the interest tax shield against the costs of financial distress is the trade-off theory. That theory actually struggles with Grizzly's pattern: a very profitable company could easily carry debt and use its tax shield, so the trade-off theory would predict more borrowing, not less.\n\n**Issues new stock first, because a stock issue is good news.** This reverses both the order and the signal. Investors know managers have better information, so they read a new stock issue as a sign that managers think the shares are overpriced, and the price tends to fall when an issue is announced. New stock comes last.\n\n**Debt ratio has no effect on its value.** Capital structure irrelevance is the conclusion of Modigliani and Miller without taxes, in perfect capital markets. Even where it holds, it says only that any debt ratio is as good as another; it does not explain why profitable companies in particular borrow less.",
+      "followups": [
+        "Why does borrowing send a weaker signal than a stock issue?",
+        "How does the trade-off theory find the optimal structure?",
+        "When would a pecking order company issue new stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01388.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the pecking order theory of financing.\n\nThe idea: managers know more about the company's prospects than outside investors do, and investors know it. So when a company sells new stock, investors suspect that managers think the shares are overpriced, and the price tends to fall when the issue is announced. Borrowing sends a much weaker signal, and spending retained earnings sends none. To avoid the cost of that signal, companies prefer the sources that reveal the least.\n\nThe rule: companies finance new investment in an order of preference: retained earnings first, then debt, and new common stock only as a last resort. There is no target capital structure. A company's debt ratio is the result of how much outside money it has needed in the past.\n\nApplied to Grizzly: it is highly profitable, so its own earnings have paid for nearly all of its expansion. It has rarely needed outside money, so it has rarely borrowed, and its debt ratio is near zero. That is the pattern the pecking order explains and the trade-off theory struggles with: the trade-off theory suggests that a profitable company, which could most easily carry debt and use its tax shield, would borrow more, yet the most profitable companies often borrow the least.\n\nSee [The Pecking Order Theory](/bar/business-analysis-prospective/capital-structure#the-pecking-order-theory) and [Modigliani-Miller and the Trade-Off Theory](/bar/business-analysis-prospective/capital-structure#modigliani-miller-and-the-trade-off-theory).",
+      "followups": [
+        "What does M&M conclude about capital structure with taxes?",
+        "Why does a stock issue announcement lower the price?",
+        "How would Grizzly fund a project larger than its earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01388.mcq-explain-choices": 1,
+    "MCQ-BAR-01388.mcq-concept": 1
+  }
+}

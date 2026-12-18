@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00588",
+  "hash": "d33292def5cb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00588.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000,000. An asset acquisition is measured at cost, including transaction costs, and the cost is allocated by relative fair value with no goodwill. The in-process project's share is R&D expense because it has no alternative future use.\n\n**$0.** This capitalizes the project as if it had been acquired in a business combination. The group is not a business, so this is an asset acquisition, and in-process R&D bought in an asset acquisition with no alternative future use is expensed at once.\n\n**$1,600,000.** This expenses the project's fair value and leaves the $3,000,000 - $2,400,000 = $600,000 excess of cost over total fair value unallocated, as if it were goodwill. An asset acquisition gives rise to no goodwill. The whole cost is spread over the assets acquired, so each receives more than its fair value.\n\n**$1,920,000.** This allocates only the cash paid: $2,880,000 ÷ $2,400,000 = 120%, and $1,600,000 × 120% = $1,920,000. The $120,000 of legal and appraisal fees are transaction costs, which are part of the cost of an asset acquisition.\n\n**$2,000,000.** This is the answer. Total cost is $2,880,000 + $120,000 = $3,000,000, which is $3,000,000 ÷ $2,400,000 = 125% of total fair value. The project receives $1,600,000 × 125% = $2,000,000, all of it R&D expense.\n\nThe equipment and the patent are capitalized at $400,000 × 125% = $500,000 each.",
+      "followups": [
+        "What if the group of assets had been a business?",
+        "Why are the legal fees included in the cost?",
+        "What if the project could be used in other research?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00588.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests in-process R&D bought together with other assets in an asset acquisition.\n\nThe idea: when a buyer pays one price for several assets that are not a business, the price has to be spread over what was bought. There is no goodwill in an asset acquisition, so if the price exceeds the assets' total fair value, every asset absorbs part of the excess. The in-process project then follows its own rule.\n\nThe rule:\n\n1. Measure the cost: consideration paid plus transaction costs, such as legal and appraisal fees.\n2. Allocate the cost to the assets in proportion to their relative fair values. No goodwill is recognized, even when the price exceeds the total fair value.\n3. Expense the cost allocated to in-process R&D at once if the project has no alternative future use.\n\nFor Kodiak, cost is $2,880,000 + $120,000 = $3,000,000, and total fair value is $400,000 + $400,000 + $1,600,000 = $2,400,000, so each asset receives 125% of its fair value:\n\n| Asset | Fair value | Allocated cost (125%) | Treatment |\n|---|--:|--:|---|\n| Laboratory equipment | $400,000 | $500,000 | Capitalized |\n| Patent on a finished process | 400,000 | 500,000 | Capitalized |\n| In-process project | 1,600,000 | 2,000,000 | R&D expense |\n| Total | $2,400,000 | $3,000,000 | |\n\n```journal\nDr. Laboratory Equipment[a] 500,000\nDr. Patent[a] 500,000\nDr. Research and Development Expense[x] 2,000,000\nCr. Cash[a] 3,000,000\n```\n\nSee [In-Process R&D Bought with Other Assets](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#in-process-rd-bought-with-other-assets).",
+      "followups": [
+        "How would a business combination change these entries?",
+        "What if Kodiak paid less than the total fair value?",
+        "What if the patent's fair value had been $800,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00588.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the deal.** The group is not a business, so this is an asset acquisition: measured at cost, no goodwill.\n2. **Measure the cost.** Cash $2,880,000 + legal and appraisal fees $120,000 = $3,000,000.\n3. **Total the fair values.** $400,000 + $400,000 + $1,600,000 = $2,400,000.\n4. **Find the allocation ratio.** $3,000,000 ÷ $2,400,000 = 125%.\n5. **Allocate to the project.** $1,600,000 × 125% = $2,000,000.\n6. **Apply the in-process R&D rule.** The project has no alternative future use, so the whole $2,000,000 is R&D expense.\n\nThe answer is $2,000,000.\n\nOn the exam, add the transaction costs before computing the ratio. Leaving them out gives 120% and $1,920,000, one of the wrong choices.",
+      "followups": [
+        "What amounts are the equipment and patent recorded at?",
+        "What if the legal fees had been $360,000?",
+        "Would the equipment's allocated cost become R&D expense later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00588.mcq-explain-choices": 1,
+    "MCQ-BAR-00588.mcq-concept": 1,
+    "MCQ-BAR-00588.mcq-steps": 1
+  }
+}

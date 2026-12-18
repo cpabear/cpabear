@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00830",
+  "hash": "4772b455018a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00830.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $359,000. Each correction moves an item off page 1. Removing a deduction raises ordinary business income, and removing income lowers it: $300,000 + $20,000 contributions + $4,000 nondeductible meals + $50,000 distributions - $15,000 capital gain = $359,000.\n\n**$309,000.** This leaves the $50,000 of distributions deducted: $359,000 - $50,000. A distribution is not compensation and is never deductible. It comes off page 1 and goes on Schedule K, line 16d.\n\n**$339,000.** This leaves the $20,000 of contributions on page 1: $359,000 - $20,000. An S corporation takes no charitable deduction. Contributions are separately stated on Schedule K so each shareholder applies his or her own limits.\n\n**$355,000.** This leaves the customer meals deducted in full: $359,000 - $4,000. Only half of the $8,000, or $4,000, is deductible. The other $4,000 is a nondeductible expense on Schedule K, line 16c.\n\n**$359,000.** This is the answer. Three items were wrongly deducted on page 1 (all of the contributions, half of the meals, and all of the distributions), and one income item was wrongly included (the capital gain, which belongs on Schedule K, line 8a).\n\nNotice that every wrong choice is the right answer minus exactly one correction. Questions built this way reward working the corrections one at a time.",
+      "followups": [
+        "Which of these corrections change Schedule K, line 18?",
+        "Why are distributions never deductible for an S corporation?",
+        "Where does the capital gain go on Schedule K?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00830.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a reviewer corrects misclassified items on an S corporation's page 1, and which way each correction moves ordinary business income.\n\nIn plain English, page 1 should hold only items that every shareholder treats the same way. Anything else comes off: separately stated items go to Schedule K, nondeductible expenses go to Schedule K, line 16c, and distributions, which are not income items at all, go to line 16d.\n\n| Item in the draft | Where it belongs | Effect on ordinary business income |\n|---|---|---:|\n| Charitable contributions deducted, $20,000 | Schedule K, line 12a | +$20,000 |\n| Capital gain in other income, $15,000 | Schedule K, line 8a | -15,000 |\n| Customer meals deducted in full, $8,000 | Half deductible; $4,000 to line 16c | +4,000 |\n| Distributions deducted as wages, $50,000 | Schedule K, line 16d | +50,000 |\n| Net change | | +$59,000 |\n\nSo the corrected figure is $300,000 + $59,000 = $359,000.\n\nThe corrections do not all affect Schedule K, line 18, the same way. Moving the contributions and the capital gain changes ordinary business income but not line 18, because line 18 includes both. Disallowing the meals and removing the distributions change line 18 too. That is why a clean Schedule M-1 reconciliation does not prove the classification is right. See [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution).",
+      "followups": [
+        "What would Schedule K, line 18, be after these corrections?",
+        "Should the distributions have been paid as officer wages?",
+        "How would Schedule M-1 reveal the deducted distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00830.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the draft.** $300,000.\n2. **Remove the charitable contributions from the deductions.** They are separately stated: $300,000 + $20,000 = $320,000.\n3. **Remove the capital gain from income.** It is separately stated: $320,000 - $15,000 = $305,000.\n4. **Disallow half of the customer meals.** $8,000 × 50% = $4,000 is nondeductible, so add it back: $305,000 + $4,000 = $309,000.\n5. **Remove the distributions from salaries and wages.** They are not deductible: $309,000 + $50,000 = $359,000.\n\nThe answer is $359,000. On the exam, write a plus or minus beside each item before adding anything: a deduction that comes off page 1 increases ordinary business income, and an income item that comes off decreases it.",
+      "followups": [
+        "What if the meals had been entertainment instead?",
+        "What if the gain were §1245 recapture on equipment?",
+        "How would these corrections affect AAA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00830.mcq-explain-choices": 1,
+    "MCQ-REG-00830.mcq-concept": 1,
+    "MCQ-REG-00830.mcq-steps": 1
+  }
+}

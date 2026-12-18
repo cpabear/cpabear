@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00413",
+  "hash": "514593ebb9d9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00413.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.50; 1.80. The bank line adds $1,000,000 to both current assets and current liabilities, while the term loan adds it only to current assets.\n\nToday Polar's current ratio is $8,000,000 ÷ $5,000,000 = 1.60.\n\n**1.50; 1.80.** This is the answer. With the line: ($8,000,000 + $1,000,000) ÷ ($5,000,000 + $1,000,000) = $9,000,000 ÷ $6,000,000 = 1.50. With the term loan, which has no principal due within the next year: $9,000,000 ÷ $5,000,000 = 1.80.\n\n**1.50; 1.60.** The line is right, but this leaves the ratio unchanged under the term loan. The loan finances $1,000,000 more of current assets and adds nothing to current liabilities, so the ratio rises to 1.80.\n\n**1.60; 1.80.** This leaves the ratio at 1.60 under the line, on the idea that equal additions to both sides cancel. They leave working capital unchanged at $3,000,000, but a ratio above 1.0 falls when the same amount is added to its numerator and its denominator: 9 ÷ 6 is less than 8 ÷ 5.\n\n**1.80; 1.50.** This reverses the two results. The bank line is a current liability, and the term loan is long-term debt.",
+      "followups": [
+        "What happens to working capital under each option?",
+        "What if part of the term loan were due this year?",
+        "Would a compensating balance change the line's ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00413.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the choice of financing for new current assets changes the current ratio, and why the matching principle points the same way.\n\nThe current ratio is current assets ÷ current liabilities. Financing new current assets adds to the numerator either way. What differs is the denominator: short-term borrowing, such as a bank line, is a current liability, while a term loan with nothing due within a year is not. And when equal amounts are added to both parts of a ratio above 1.0, the ratio falls toward 1.0, even though working capital (current assets - current liabilities) does not change.\n\n| | Current assets | Current liabilities | Current ratio | Working capital |\n|---|---:|---:|---:|---:|\n| Today | $8,000,000 | $5,000,000 | 1.60 | $3,000,000 |\n| Bank line | 9,000,000 | 6,000,000 | 1.50 | 3,000,000 |\n| Term loan | 9,000,000 | 5,000,000 | 1.80 | 4,000,000 |\n\nSo the ratio is 1.50 with the line and 1.80 with the term loan. The matching principle gives the same advice: the need is permanent, so it calls for a permanent source, and the line would finance it with short-term money that would not be paid down after the season. The chapter's integrated case shows the same effect for Panda, whose current ratio would fall from 2.00 to 1.73 with the line and rise to 2.33 with the term loan. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
+      "followups": [
+        "What if Polar's current ratio started below 1.0?",
+        "Which option is the aggressive strategy?",
+        "Does the term loan cost more than the line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00413.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Today's ratio.** $8,000,000 ÷ $5,000,000 = 1.60.\n2. **Bank line.** Current assets rise to $9,000,000 and current liabilities to $6,000,000: $9,000,000 ÷ $6,000,000 = 1.50.\n3. **Term loan.** Current assets rise to $9,000,000. With no principal due within a year, current liabilities stay at $5,000,000: $9,000,000 ÷ $5,000,000 = 1.80.\n4. **Order the answer.** The question says \"respectively,\" line first, then the loan: 1.50; 1.80.\n\nThe answer is 1.50; 1.80.\n\nOn the exam, remember that adding the same amount to both parts of a ratio moves it toward 1.0: down if it starts above 1.0, up if it starts below.",
+      "followups": [
+        "What if Polar needed $2,000,000 instead?",
+        "Is a ratio below 1.0 affected the opposite way?",
+        "How does the matching principle apply here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00413.mcq-explain-choices": 1,
+    "MCQ-BAR-00413.mcq-concept": 1,
+    "MCQ-BAR-00413.mcq-steps": 1
+  }
+}

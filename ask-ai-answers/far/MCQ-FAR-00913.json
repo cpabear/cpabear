@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00913",
+  "hash": "55528b2da94a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00913.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,600. Outstanding checks roll forward like an account: outstanding checks at the start of the month, plus checks written per books, less Bear's own checks paid by the bank. Two corrections come first: November's list drops the $1,200 check that had already cleared, and the bank's $700 error comes out of the checks paid.\n\n**$9,705.** This subtracts every charge on the statement except the bank's error, $63,395 - $700 = $62,695, so $8,400 + $64,000 - $62,695 = $9,705. The $45 service charge and the $1,850 NSF check are not checks Bear wrote. They are book-side items that Bear records.\n\n**$10,900.** This treats the $700 check charged in error as one of Bear's: $8,400 + $64,000 - $61,500. It belongs to another customer of the bank. It is a bank error, added back to the balance per bank, not one of Bear's checks paid.\n\n**$11,600.** This is the answer. November's corrected list is $9,600 - $1,200 = $8,400. Bear's own checks paid in December are $61,500 - $700 = $60,800. Outstanding checks at December 31 are $8,400 + $64,000 - $60,800 = $11,600.\n\n**$12,800.** This carries the $1,200 check that cleared in November: $9,600 + $64,000 - $60,800. A check stays on the list only until it clears, so November's list should have been $8,400.\n\nThe error in November's list is the one the chapter warns about: compare every check on the list with the checks paid on the statements, or a check that cleared long ago stays on the list and hides a difference.",
+      "followups": [
+        "What did November's $1,200 error do to that reconciliation?",
+        "How does the $700 bank error appear on the reconciliation?",
+        "What entry does Bear record for the NSF check?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00913.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "In a proof of cash, reconciling items move between months in a predictable way. A check written this month that the bank has not paid is outstanding at month-end; next month the bank pays it, and it drops off. So the list of outstanding checks rolls forward like an account:\n\n| Outstanding checks | Bear |\n|---|---:|\n| Beginning outstanding checks, corrected | $8,400 |\n| Add: checks written per books | 64,000 |\n| Less: Bear's own checks paid by the bank | (60,800) |\n| Ending outstanding checks | $11,600 |\n\nTwo words in that schedule carry the question.\n\n**Corrected.** The rollforward starts from the checks that were truly outstanding at November 30. A $1,200 check that cleared in November was still on the list, so the list was overstated: $9,600 - $1,200 = $8,400. Each check on the list must be compared with the checks paid on the statement, or a cleared check lingers and hides a difference.\n\n**Own.** Only Bear's own checks reduce the list. The statement's charges include a $45 service charge and a $1,850 NSF check, which start at the bank and are recorded on Bear's books, and $700 of another customer's check, a bank error the bank will reverse. Bear's own checks paid are $61,500 - $700 = $60,800.\n\nWith both corrections, $8,400 + $64,000 - $60,800 = $11,600. See [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings).",
+      "followups": [
+        "How do deposits in transit roll forward the same way?",
+        "Why are the service charge and NSF check book-side items?",
+        "What if a check stays outstanding for over six months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00913.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Correct the beginning list.** The $1,200 check had cleared in November, so it was not outstanding: $9,600 - $1,200 = $8,400.\n2. **Add checks written per books.** $8,400 + $64,000 = $72,400.\n3. **Find Bear's own checks paid.** The statement's $61,500 of checks paid includes $700 of another customer's check charged in error: $61,500 - $700 = $60,800. Leave out the $45 service charge and the $1,850 NSF check too; they are not checks Bear wrote.\n4. **Subtract.** $72,400 - $60,800 = $11,600.\n5. **Sense check.** The statement says every check truly outstanding at November 30 cleared in December, so the $11,600 is made up entirely of checks written in December.\n\nOn the exam, start from the statement's checks paid, not its total charges, and strip out anything that is not one of the company's own checks.",
+      "followups": [
+        "What if the $1,200 check had not cleared at all?",
+        "How would a certified check change the outstanding list?",
+        "What does the bank side of the reconciliation look like?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00913.mcq-explain-choices": 1,
+    "MCQ-FAR-00913.mcq-concept": 1,
+    "MCQ-FAR-00913.mcq-steps": 1
+  }
+}

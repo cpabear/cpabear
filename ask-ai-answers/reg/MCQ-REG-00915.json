@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00915",
+  "hash": "b32ff5f2d435",
+  "answers": [
+    {
+      "id": "MCQ-REG-00915.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A State Y licensee in good standing using the practice privilege.\" Accountancy laws reserve the CPA title for individuals who hold a license and for CPAs practicing under the mobility privilege.\n\n**A former CPA whose only license has lapsed.** A lapsed license is no license. A person whose license has lapsed may not use the title, any more than a person whose license was revoked, even though both once held one.\n\n**A State Y licensee in good standing using the practice privilege.** This is the answer. Mobility lets a CPA who holds a license in good standing in one state serve clients in another without a second license, and the title goes with the privilege. In return, the CPA consents to the State X board's jurisdiction.\n\n**A State Y licensee whose license is suspended.** The privilege rests on a license in good standing. A suspension makes the license inactive for a set period, so it supports neither practice in State X nor use of the title there. The mistake here is assuming that any license, in any condition, carries the privilege.\n\n**A bookkeeper who prepares financial statements without reporting on them.** The work itself is open to anyone: preparing financial statements without issuing a report on them is not reserved for licensees. But a person without a license must avoid the CPA title and any wording that suggests an audit, review, or compilation.\n\n| Person | May use \"CPA\" in State X? | Why |\n|---|---|---|\n| Former CPA, license lapsed | No | No license |\n| State Y CPA in good standing | Yes | Practice privilege |\n| State Y CPA, license suspended | No | Not in good standing |\n| Bookkeeper | No | Never licensed |",
+      "followups": [
+        "What can a board do about someone misusing the CPA title?",
+        "Can a candidate who passed all four sections use \"CPA\"?",
+        "Which services are reserved for licensees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00915.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who may use the title \"certified public accountant\" or \"CPA\".\n\nThe idea: the public relies on the CPA title as a signal that the person has met the licensing requirements and answers to a board. So accountancy laws protect the title, reserving it for people who actually hold that status, and they reserve attest and compilation reports for licensees too.\n\nThe rule: only an individual who holds a license, or who practices under the mobility privilege, may use the title. Passing the exam is not enough, and a person whose license has lapsed or been revoked may not use it. Mobility lets a CPA with a license in good standing in one state serve clients in another state without a second license, subject to that state board's jurisdiction. Much accounting work, such as bookkeeping, tax preparation, consulting, and preparing financial statements without a report, is open to anyone who avoids the title. A board can enforce these limits even against people it never licensed, for example through a court injunction.\n\nApplied here: none of the four holds a State X license, so the title is available only through the practice privilege. The State Y CPA in good standing has it. The suspended State Y licensee does not, because the privilege rests on good standing. The former CPA has no license at all, and the bookkeeper never had one.\n\nThe title rules are in [Who May Use the CPA Title](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#who-may-use-the-cpa-title), and mobility in [Practicing in Other States](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#practicing-in-other-states).",
+      "followups": [
+        "Is unlicensed use of the CPA title a crime?",
+        "May the bookkeeper call the statements \"compiled\"?",
+        "What happens to the privilege if the CPA moves to State X?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00915.mcq-explain-choices": 1,
+    "MCQ-REG-00915.mcq-concept": 1
+  }
+}

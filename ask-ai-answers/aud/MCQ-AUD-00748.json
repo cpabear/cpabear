@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00748",
+  "hash": "2384d62c0386",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00748.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The expectation weights each borrowing for the months it was outstanding: $4,000,000 × 8% + $2,000,000 × 8% × 9/12 = $320,000 + $120,000 = $440,000. Recorded interest of $470,000 exceeds it by $30,000.\n\n**$30,000.** This is the answer. The original $4,000,000 was outstanding all year, and the April 1 note for nine months, April through December. $470,000 - $440,000 = $30,000, which the auditor investigates.\n\n**$70,000.** This bases the expectation on the simple average of the beginning and ending balances: ($4,000,000 + $6,000,000) ÷ 2 = $5,000,000, and $5,000,000 × 8% = $400,000, so $470,000 - $400,000 = $70,000. A simple average assumes the new note was outstanding half the year, but it was outstanding for nine months.\n\n**$110,000.** This counts the new note for three months instead of nine: $2,000,000 × 8% × 3/12 = $40,000, for an expectation of $360,000. The note ran from April 1 through December 31, nine months; three months is the part of the year before it was borrowed.\n\n**$150,000.** This leaves the April borrowing out: $4,000,000 × 8% = $320,000, and $470,000 - $320,000 = $150,000. Interest on the new note is expected for the nine months it was outstanding.\n\nThe collateral, Grizzly's plant, is there to distract. It does not affect the calculation.",
+      "followups": [
+        "What could explain the extra $30,000 of interest?",
+        "What if recorded interest were well below the expectation?",
+        "How does the auditor follow up on the difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00748.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests an analytical procedure on interest expense, and why the auditor uses one alongside recalculation.\n\nRecalculation tests interest on debt the auditor already knows about. An analytical procedure can also point to debt the auditor does not know about. The auditor builds an expectation from the debt outstanding during the year, weighted for the months each borrowing was outstanding, and the interest rates, then compares it with the recorded expense:\n\n| Borrowing | Months outstanding | Expected interest |\n|---|---|---|\n| $4,000,000 at 8% | 12 | $320,000 |\n| $2,000,000 at 8%, from April 1 | 9 | $120,000 |\n| Total expectation | | $440,000 |\n\nGrizzly recorded $470,000, $30,000 more than expected.\n\nThe direction of the difference tells the auditor where to look. Recorded interest well above the expectation may mean the entity is paying interest on a borrowing that is missing from its records, or that the debt schedule is wrong. Recorded interest well below it may mean accrued interest was left out. Either way, the auditor investigates a difference it cannot explain, by asking management, reviewing cash disbursements for interest payments, and reading the bank confirmations and board minutes.\n\nFor a sense of scale, $30,000 is what $375,000 of additional 8% debt would cost for a full year ($30,000 ÷ 8%), which is the kind of rough sizing the chapter's example uses. See [Analytical Procedures on Interest Expense](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#analytical-procedures-on-interest-expense).",
+      "followups": [
+        "Why weight each borrowing by months outstanding?",
+        "How is this different from recalculating interest?",
+        "Which assertion does this analytical procedure mainly address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00748.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the debt and when it was outstanding.** $4,000,000 all year; $2,000,000 from April 1, which is 9 months (April through December).\n2. **Interest on the original notes.** $4,000,000 × 8% = $320,000.\n3. **Interest on the new note.** $2,000,000 × 8% × 9/12 = $120,000.\n4. **Total the expectation.** $320,000 + $120,000 = $440,000.\n5. **Compare with the recorded amount.** $470,000 - $440,000 = $30,000, recorded above expected.\n6. **Decide what to do.** A difference above the expectation can point to a borrowing missing from the records or an error in the debt schedule, so the auditor investigates it.\n\nThe difference is $30,000.\n\nOn the exam, count months from the borrowing date to year-end, and do not use a simple average of beginning and ending balances unless the debt changed evenly through the year.",
+      "followups": [
+        "What if Grizzly had repaid $1,000,000 on October 1?",
+        "Should the auditor also recalculate accrued interest here?",
+        "Would a smaller difference still need investigation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00748.mcq-explain-choices": 1,
+    "MCQ-AUD-00748.mcq-concept": 1,
+    "MCQ-AUD-00748.mcq-steps": 1
+  }
+}

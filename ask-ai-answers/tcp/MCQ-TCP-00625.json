@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00625",
+  "hash": "3dfcb60649e1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00625.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. A distribution more than 2 years after a contribution is presumed not to be part of a sale, so the ordinary cash distribution rule applies, and the cash is less than Dana's basis.\n\n**$0.** This is the answer. Three years separate the contribution and the distribution, and nothing rebuts the presumption that they are unrelated. The $120,000 is a nonliquidating cash distribution: it is less than Dana's $160,000 outside basis, so it is tax-free and reduces her basis to $160,000 - $120,000 = $40,000.\n\n**$72,000.** This applies the disguised sale computation: $120,000 ÷ $400,000 = 30% of the land sold, for an amount realized of $120,000 less 30% × $160,000 = $48,000 of basis, a $72,000 gain. That would be Dana's result if the cash had come within 2 years. After 2 years the presumption runs the other way.\n\n**$120,000.** This treats all of the cash as gain, as if Dana had no basis to recover. A cash distribution is tax-free up to the partner's outside basis, and Dana has $160,000.\n\n**$240,000.** This is the land's whole built-in gain at contribution, $400,000 - $160,000, as if Dana had sold all of it. Even a disguised sale would reach only the part paid for by the cash, and in any event a distribution of cash does not trigger the built-in gain on land the partnership keeps.\n\nThe land's current $450,000 value is there to distract. It plays no part in either the timing presumption or the cash distribution rule.",
+      "followups": [
+        "What if the cash had come 18 months after the contribution?",
+        "What if the cash had been $200,000?",
+        "What facts could rebut the 2-year presumption here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00625.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **timing presumptions** of the disguised sale rule, and what happens when a distribution falls outside the 2-year window.\n\nIn plain English, the law has to tell a disguised sale apart from an ordinary return of capital. Rather than examine every case from scratch, it starts with a presumption based on time: the closer the distribution is to the contribution, the more it looks like payment for the property.\n\n| Time between contribution and distribution | Presumption | Usual treatment of the cash |\n|---|---|---|\n| Within 2 years | A sale | Part sale of the property: amount realized less a proportional share of basis |\n| More than 2 years | Not a sale | Ordinary distribution: tax-free up to outside basis |\n\nEither presumption can be rebutted by the facts. Signs of a sale include a short gap, a distribution close to the property's value, and a partner who bore little risk in the meantime.\n\nDana's distribution came three years after the contribution, and nothing rebuts the presumption, so the $120,000 is an ordinary nonliquidating distribution. It is less than her $160,000 outside basis, so she recognizes no gain and her basis falls to $40,000. Had the cash come within 2 years, she would have sold 30% of the land and recognized $120,000 - $48,000 = $72,000. See [Disguised Sales (§707(a)(2)(B))](/tcp/entity-tax-planning/tax-planning-for-partnerships#disguised-sales-707a2b).",
+      "followups": [
+        "Does the cash change Dana's built-in gain in the land?",
+        "Could §737 apply to this distribution?",
+        "Why does the land's current value not matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00625.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the timing.** Three years passed between the contribution and the distribution, more than 2 years.\n2. **Apply the presumption.** After 2 years, a distribution is presumed not to be part of a sale, and the stem says nothing rebuts it.\n3. **Treat the cash as an ordinary distribution.** Compare it with outside basis: $120,000 is less than $160,000.\n4. **Recognize no gain.** Cash up to outside basis is tax-free.\n5. **Reduce basis.** $160,000 - $120,000 = $40,000.\n\nAnswer: $0.\n\nOn a disguised sale question, settle the timing before you compute anything. The 2-year line decides whether you run the part-sale computation at all.",
+      "followups": [
+        "What happens if Bruin later sells the land?",
+        "What if Dana's outside basis were $100,000?",
+        "What if Bruin distributed another $120,000 next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00625.mcq-explain-choices": 1,
+    "MCQ-TCP-00625.mcq-concept": 1,
+    "MCQ-TCP-00625.mcq-steps": 1
+  }
+}

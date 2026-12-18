@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00498",
+  "hash": "960c821aee40",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00498.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $185,000. An S corporation's income passes through to Kim, and a specified service business whose owner is above the phase-out range gets no QBI deduction, so all $500,000 is taxed at 37%.\n\n**$105,000.** This is the 21% corporate tax, 21% × $500,000 = $105,000, the current cost of a C corporation that keeps its profit. An S corporation pays no entity-level income tax; Kim is taxed on all of its income instead.\n\n**$148,000.** This takes the 20% QBI deduction: 37% × ($500,000 - $100,000) = $148,000. The deduction would apply to most pass-through businesses, but a specified service business loses it entirely once the owner's taxable income is above the phase-out range, and the stem puts Kim well above it.\n\n**$185,000.** This is the answer. With no QBI deduction, Kim is taxed on the full $500,000: 37% × $500,000 = $185,000.\n\n**$199,010.** This is the cost of a C corporation that pays out all of its profit. The corporation pays $105,000, and Kim pays 23.8% × ($500,000 - $105,000) = 23.8% × $395,000 = $94,010 on the dividends, for $105,000 + $94,010 = $199,010.\n\nThe 23.8% dividend rate is there to distract. An S corporation's income is taxed to Kim as it is earned, and distributing income already taxed to her does not tax it again, so the dividend rate plays no part.\n\nComparing the three results shows the book's point: for a service business without the QBI deduction, the S corporation's $185,000 beats a C corporation that pays out its profit, but a C corporation that keeps its profit costs only $105,000 for now, so deferral inside a C corporation looks stronger.",
+      "followups": [
+        "What if the practice qualified for the full QBI deduction?",
+        "What if Kim's income were below the threshold?",
+        "Do payroll taxes make an S corporation better here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00498.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the QBI deduction feeds the annual tax comparison, and what happens to the comparison when the deduction disappears.\n\nA pass-through owner normally pays tax on only 80% of the business's income, because the 20% QBI deduction takes off the rest. That deduction is much of why a pass-through beats a C corporation that pays out its profit. Above an indexed income threshold, though, the deduction can be limited by the business's W-2 wages and property, and for a specified service business, such as a consulting practice, it phases out completely.\n\nKim is well above the phase-out range, so her S corporation's income is taxed with no deduction at all:\n\n| Structure | Tax on $500,000 |\n|---|---:|\n| S corporation, no QBI deduction | 37% × $500,000 = $185,000 |\n| C corporation, profit paid out | $105,000 + 23.8% × $395,000 = $199,010 |\n| C corporation, profit retained | $105,000 for now |\n\nThe S corporation is taxed once, at Kim's 37% rate, so the answer is $185,000. It still beats a C corporation that distributes everything, but by only $14,010, and a C corporation that keeps its profit costs $80,000 less for now. Losing the QBI deduction makes the case for deferral inside a C corporation stronger for a service business. See [The Annual Tax Comparison](/tcp/entity-tax-planning/formation-and-liquidation#the-annual-tax-comparison).",
+      "followups": [
+        "Why would Kim's retained profits risk the accumulated earnings tax?",
+        "How much does the QBI deduction usually save an owner?",
+        "Is a C corporation's deferral worth it for Kim?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00498.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether the entity pays tax.** An S corporation pays no entity-level income tax, so the only tax is Kim's.\n2. **Decide whether the QBI deduction applies.** The practice is a specified service business, and Kim's taxable income is above the phase-out range, so the deduction is $0.\n3. **Find the income taxed to Kim.** $500,000 - $0 = $500,000.\n4. **Apply her rate.** 37% × $500,000 = $185,000.\n5. **Set aside the dividend rate.** The 23.8% applies only to a C corporation's dividends, which an S corporation does not pay out of taxed income.\n\nAnswer: $185,000.\n\nOn the exam, check two facts before you take 20% off pass-through income: whether the business is a specified service business, and where the owner's income falls against the phase-out range.",
+      "followups": [
+        "What would a C corporation paying out profit cost Kim?",
+        "When would Kim's retained profits finally be taxed?",
+        "Would a C corporation retaining profits cost less now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00498.mcq-explain-choices": 1,
+    "MCQ-TCP-00498.mcq-concept": 1,
+    "MCQ-TCP-00498.mcq-steps": 1
+  }
+}

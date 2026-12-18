@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01344",
+  "hash": "abd0fcf78fe3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01344.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the 9% rise in the cost of purchased services. A projection is tested against outside indices, and a cost increase with no change in volume should track expected inflation.\n\n**Purchased services rise 9%.** This is the answer. With volume unchanged, the increase reflects price alone, and the CPI forecast says prices will rise about 3%. A 9% increase is three times that. It may be right, for example if a contract has been renegotiated, but the analyst should ask for that support or revise the estimate.\n\n**Revenue grows 5%, as the industry does.** Industry revenue growth answers whether the company is gaining or losing market share. Growing at the industry's rate means Polar holds its share, which is consistent with the benchmark and needs no special explanation.\n\n**Interest at SOFR plus 2% projected at 6%.** Interest is tested against the expected borrowing rate. Expected SOFR of 4% plus the 2% spread is 6%, so the assumption matches.\n\n**Wage rates rise 3%, in line with inflation.** A rise in wage rates is a cost increase, tested against the CPI. A 3% rise matches the 3% inflation forecast.\n\n| Assumption | Benchmark | Consistent? |\n|---|---|---|\n| Revenue up 5% | Industry growth of 5% | Yes |\n| Purchased services up 9%, same volume | CPI of 3% | No |\n| Interest at 6% | SOFR of 4% + 2% | Yes |\n| Wage rates up 3% | CPI of 3% | Yes |\n\nReal GDP growth of 2% would bear on whether revenue growth fits the economy as a whole; here the industry benchmark is the more direct test.",
+      "followups": [
+        "How do debt covenants enter a review of projections?",
+        "What if Polar projected 15% revenue growth instead?",
+        "Which ratios should be computed on projected statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01344.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an analyst judges whether a forecast is reasonable by comparing its assumptions with outside economic and industry indices.\n\nThe idea: a projection is a set of assumptions, and each assumption makes a claim about the world. Outside indices tell you what the world is expected to do. Where an assumption departs sharply from the matching index, it needs an explanation.\n\nThe rule is to match each assumption with the index that answers its question. GDP growth tests whether revenue growth fits the economy. The CPI tests whether cost increases fit expected inflation. Industry revenue growth tests whether the company is gaining or losing market share. The prime rate or SOFR tests whether interest costs fit expected borrowing rates. An assumption out of line is not automatically wrong, but it needs a supportable reason, such as a new contract or product, or it should be revised.\n\nApplied to Polar: revenue growth of 5% matches industry growth of 5%, so Polar holds its share. Interest at 6% equals expected SOFR of 4% plus the 2% spread. Wage rates rising 3% match the 3% CPI forecast. Purchased services rising 9% with no change in volume is a price increase three times expected inflation, so it is the assumption that needs support.\n\nSee [Analyzing Forecasts and Projections](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#analyzing-forecasts-and-projections).",
+      "followups": [
+        "How could housing starts test a building supplier's forecast?",
+        "What if the volume of purchased services also rose 6%?",
+        "How should Polar check projected ratios against its covenants?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01344.mcq-explain-choices": 1,
+    "MCQ-BAR-01344.mcq-concept": 1
+  }
+}

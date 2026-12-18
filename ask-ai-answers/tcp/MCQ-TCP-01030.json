@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01030",
+  "hash": "a6392457d694",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01030.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000. Stock basis is adjusted in a fixed order: increases, then distributions, then nondeductible expenses, and only then losses, so the loss gets whatever basis is left.\n\n**$6,000.** This leaves out the $5,000 of tax-exempt interest: $30,000 - $20,000 - $4,000 = $6,000. Tax-exempt income increases stock basis just as taxable income does. Without the increase, Jordan would pay tax on the interest later, through a smaller loss or a larger gain, and the exemption would be lost.\n\n**$11,000.** This is the answer. Basis rises to $35,000 with the interest, falls to $15,000 after the $20,000 distribution, and falls to $11,000 after the $4,000 of nondeductible expenses. The loss can use only that $11,000, and the other $29,000 is suspended under §1366(d).\n\n**$15,000.** This skips the nondeductible expenses: $35,000 - $20,000 = $15,000. Fines and penalties cannot be deducted, but they still reduce stock basis, after distributions and before losses. This is the same error as the blank line 8a in Dana's draft in Exercise 1.\n\n**$31,000.** This takes the loss before the distribution: $35,000 - $4,000 = $31,000 of basis for the loss. Losses before distributions is the order that applied to S corporations before 1997, and the one Dana's draft used. Under it, the distribution would then exceed zero basis and produce a $20,000 capital gain. Today distributions come first, so they are tax-free while basis lasts, and the loss takes what remains.\n\n| Step | Basis |\n|---|---:|\n| Beginning | $30,000 |\n| Tax-exempt interest | 5,000 |\n| Distribution | (20,000) |\n| Nondeductible expenses | (4,000) |\n| Available for the loss | $11,000 |\n\nThe $60,000 of wages is compensation and has no effect on stock basis.",
+      "followups": [
+        "What if Jordan elected to take losses before nondeductible expenses?",
+        "How would a loan from Jordan change the allowed loss?",
+        "When can Jordan deduct the $29,000 suspended loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01030.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order in which an S corporation shareholder's stock basis is adjusted, and why the order matters for losses.\n\nBasis measures what the shareholder has invested and not yet recovered or used. Distributions are a recovery of that investment, so they are tested against basis first and are tax-free as long as basis covers them. Losses are deductible only to the extent the shareholder still has basis, so they come last and take what is left.\n\nThe rule (Reg. §1.1367-1(f)) sets the order each year:\n\n1. Increases: income items, including tax-exempt income.\n2. Decreases for distributions.\n3. Nondeductible expenses, such as fines, penalties, and the disallowed half of meals.\n4. Losses and deductions, limited to the basis that remains. The excess is suspended under §1366(d) and carried forward.\n\nA shareholder can elect to swap steps 3 and 4, but Jordan has not.\n\nFor Jordan: $30,000 + $5,000 = $35,000; less the $20,000 distribution, $15,000; less $4,000 of nondeductible expenses, $11,000. He has no debt basis, so $11,000 of the $40,000 loss is allowed and $29,000 is suspended. His wages are compensation, not a basis item.\n\nExercise 1 uses the same order to correct Dana's draft in the [Solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution).",
+      "followups": [
+        "Why do distributions come before losses in the order?",
+        "What happens to the suspended loss in 2027?",
+        "How do separately stated deductions share limited basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01030.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items by type.** Increase: $5,000 of tax-exempt interest. Distribution: $20,000. Nondeductible expenses: $4,000. Loss: $40,000. Wages: not a basis item.\n2. **Add the increases.** $30,000 + $5,000 = $35,000.\n3. **Subtract the distribution.** $35,000 - $20,000 = $15,000. The distribution does not exceed basis, so it is tax-free.\n4. **Subtract the nondeductible expenses.** $15,000 - $4,000 = $11,000.\n5. **Apply the loss.** The $40,000 loss meets $11,000 of stock basis. Jordan has made no loans to Bear Co., so there is no debt basis to go to next.\n6. **Split the loss.** Allowed: $11,000. Suspended under §1366(d): $40,000 - $11,000 = $29,000.\n\nThe answer is $11,000. On the exam, write the four steps of the order down the margin before you touch the numbers.",
+      "followups": [
+        "What if the distribution were $40,000 instead?",
+        "How does Form 7203 show these steps?",
+        "Does the suspended loss keep its ordinary character?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01030.mcq-explain-choices": 1,
+    "MCQ-TCP-01030.mcq-concept": 1,
+    "MCQ-TCP-01030.mcq-steps": 1
+  }
+}

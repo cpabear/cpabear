@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00249",
+  "hash": "94b3ff073347",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00249.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $220,000. With no condition linking an invoice to its customer, the query pairs every open invoice with both Illinois customers, so each open invoice is counted twice.\n\n**$25,000.** This is the total the analyst wanted: invoices 5003 ($18,000) and 5006 ($7,000), billed to Polar Inc. and Kodiak Partners. It assumes the tables are matched on CustomerID, but the query never says `i.CustomerID = c.CustomerID`.\n\n**$110,000.** This is the total of the six open invoices counted once each, as if listing Customers in `FROM` had no effect. With no join condition, each invoice is paired with every customer row that passes the state test.\n\n**$220,000.** This is the answer. Listing both tables in `FROM` forms every combination of an invoice and a customer, a Cartesian product. `WHERE` then keeps the combinations of an open invoice (6 of them) with an Illinois customer (Polar Inc. and Kodiak Partners, 2 of them): 6 × 2 = 12 rows, with each open invoice appearing twice. 2 × $110,000 = $220,000.\n\n**$550,000.** This pairs the open invoices with all five customers, 5 × $110,000, ignoring the state test. `WHERE` still filters the combinations, and only the two Illinois customers survive it.\n\nThe result is twice all the open invoices combined, which a reconciliation to Invoices would catch at once. Adding `AND i.CustomerID = c.CustomerID` to the `WHERE` clause gives the $25,000 the analyst wanted.",
+      "followups": [
+        "What would the query return with no WHERE clause at all?",
+        "Is the comma style of join still acceptable to use?",
+        "How does CROSS JOIN differ from this mistake?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00249.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when two tables are listed in `FROM` with nothing relating them.\n\nIn the older comma style of join, the tables are listed in `FROM`, separated by a comma, and the matching condition goes in `WHERE`. That condition is what turns a pile of combinations into matched pairs. Leave it out, and the database pairs every row of the first table with every row of the second, a **Cartesian product** (the result `CROSS JOIN` asks for on purpose). Bear Co.'s 8 invoices and 5 customers would give 40 rows.\n\nOther conditions in `WHERE` still apply, but they filter the combinations; they do not undo the multiplication:\n\n| Condition | Keeps |\n|---|---|\n| `i.Status = 'Open'` | 6 of the 8 invoices, totaling $110,000 |\n| `c.State = 'IL'` | 2 of the 5 customers: Polar Inc. and Kodiak Partners |\n| Combinations left | 6 × 2 = 12 rows |\n\nEvery open invoice appears once for each Illinois customer, so the sum is 2 × $110,000 = $220,000, not the $25,000 that Illinois customers actually owe on invoices 5003 and 5006. The signs of a Cartesian product are a row count that is the product of two tables' counts and a total that is a multiple of the true one, so reconciling to the source catches it. See [Missing Join Conditions](/isc/data-management/sql-joins-and-query-review#missing-join-conditions).",
+      "followups": [
+        "What happens when a three-table query connects only two?",
+        "Why doesn't the state test undo the multiplication?",
+        "Does the comma style drop invoice 5007 too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00249.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Look for the join condition.** `FROM Invoices AS i, Customers AS c` lists two tables, and `WHERE` never relates i.CustomerID to c.CustomerID. So the query forms every combination of an invoice and a customer.\n2. **Apply the condition on Invoices.** `i.Status = 'Open'` keeps 6 invoices: $45,000 + $18,000 + $30,000 + $7,000 + $4,000 + $6,000 = $110,000.\n3. **Apply the condition on Customers.** `c.State = 'IL'` keeps 2 customers: Polar Inc. (101) and Kodiak Partners (104).\n4. **Count the combinations.** 6 × 2 = 12 rows, each open invoice paired with each Illinois customer.\n5. **Sum the amounts.** Each open invoice appears twice: 2 × $110,000 = $220,000.\n6. **Compare with the intended answer.** Matched on CustomerID, only 5003 ($18,000) and 5006 ($7,000) qualify: $25,000.\n\nOn the exam, when a `FROM` clause lists tables separated by commas, find the condition that links them before doing any arithmetic.",
+      "followups": [
+        "How many rows would 8 invoices and 5 customers give?",
+        "Where should the missing join condition go?",
+        "What if only one customer were in Illinois?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00249.mcq-explain-choices": 1,
+    "MCQ-ISC-00249.mcq-concept": 1,
+    "MCQ-ISC-00249.mcq-steps": 1
+  }
+}

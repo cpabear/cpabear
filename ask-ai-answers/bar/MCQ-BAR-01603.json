@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01603",
+  "hash": "e55691555d85",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01603.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $252,000. In a cash flow hedge of a forecasted purchase, the aluminum is recorded at the price paid, and the loss in AOCI is reclassified into cost of goods sold as the products made with it are sold.\n\n**$210,000.** This subtracts the reclassified $21,000 instead of adding it: $231,000 - $21,000. The forward lost value because aluminum fell below $1.20, so AOCI holds a loss, and reclassifying a loss increases cost of goods sold.\n\n**$231,000.** This is 70% of the $330,000 paid, with nothing reclassified. It leaves the whole loss in AOCI, but the hedged purchase affects earnings as the aluminum is sold, so the matching part of the loss comes out then.\n\n**$252,000.** This is right. 70% × $330,000 = $231,000 of aluminum cost, plus 70% × $30,000 = $21,000 reclassified from AOCI. That is $1.20 a pound for the 210,000 pounds sold, the price Kodiak locked in.\n\n**$261,000.** This reclassifies the whole $30,000 loss in Year 2: $231,000 + $30,000. Only the part matching the aluminum in products sold is reclassified. The other $9,000 waits in AOCI until the rest of the products are sold.\n\n```journal\nDec 31, Year 2\nDr. Cost of Goods Sold[x] 21,000\nCr. Other Comprehensive Income[oci] 21,000\n```\n\nUnder U.S. GAAP, the $30,000 loss does not adjust the aluminum's cost, so the aluminum starts at $330,000, and the 30% still in inventory is carried at $99,000.",
+      "followups": [
+        "How much loss is left in AOCI at year-end?",
+        "What if Kodiak had hedged a machine purchase instead?",
+        "Why isn't the loss added to the aluminum's cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01603.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a cash flow hedge of a forecasted purchase. The derivative locks in a price for something not yet bought. Its gain or loss waits in AOCI, as in any cash flow hedge, but buying the asset does not itself affect earnings. The asset affects earnings later, so that is when the amount in AOCI is reclassified.\n\nThe rules:\n\n- The asset is recorded at the price actually paid. Under U.S. GAAP, the amount in AOCI does not adjust its cost.\n- The amount in AOCI is reclassified as the asset affects earnings: into cost of goods sold as inventory made with the materials is sold, or into depreciation expense as a machine is depreciated.\n\nKodiak locked in $1.20 a pound with its forward. Aluminum fell to $1.10, so the forward lost $30,000, which Kodiak paid on settlement and which sits in AOCI. Kodiak recorded the aluminum at the $330,000 paid. By year-end, products holding 70% of it have been sold, so 70% of the cost, $231,000, is in cost of goods sold, and 70% of the loss, $21,000, is reclassified into cost of goods sold with it. The total is $252,000, or $1.20 a pound on the 210,000 pounds sold. The other $9,000 of loss stays in AOCI until the rest is sold.\n\nSee [Hedging a Forecasted Purchase](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#hedging-a-forecasted-purchase) for the copper example.",
+      "followups": [
+        "How would a hedge gain change cost of goods sold?",
+        "What happens if the purchase becomes probable not to occur?",
+        "When is a gain on a hedged machine purchase reclassified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01603.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the forward's result.** ($1.20 - $1.10) × 300,000 pounds = $30,000 loss, held in AOCI.\n2. **Record the aluminum at the price paid.** $330,000, with no adjustment for the loss.\n3. **Cost of the aluminum sold.** 70% × $330,000 = $231,000.\n4. **Reclassify the matching loss.** 70% × $30,000 = $21,000, which increases cost of goods sold.\n5. **Add.** $231,000 + $21,000 = $252,000.\n6. **Check.** 210,000 pounds sold × $1.20 = $252,000, the locked-in price.\n\nCost of goods sold for the aluminum is $252,000. On the exam, check your answer against the locked-in price times the units that reached earnings.",
+      "followups": [
+        "What is the aluminum's carrying amount in inventory at year-end?",
+        "What if all the products had been sold by year-end?",
+        "What if aluminum had risen to $1.30 a pound?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01603.mcq-explain-choices": 1,
+    "MCQ-BAR-01603.mcq-concept": 1,
+    "MCQ-BAR-01603.mcq-steps": 1
+  }
+}

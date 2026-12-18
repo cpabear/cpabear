@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00041",
+  "hash": "2777fb805c7a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00041.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 85.0%. Of the 4,000 subscribers Sloth had at the start of Year 2, 3,400 were still there at the end.\n\n**15.0%.** This is the churn rate, the share of starting subscribers lost. Sloth lost 4,000 + 900 - 4,300 = 600 subscribers, and 600 ÷ 4,000 = 15.0%. Retention is the complement: 100% - 15% = 85%.\n\n**79.1%.** This divides the 3,400 retained subscribers by the 4,300 at year-end: 3,400 ÷ 4,300 = 79.1%. Retention asks how many of the customers at the start stayed, so the base is the 4,000 starting subscribers.\n\n**85.0%.** This is the answer. Of the 4,300 subscribers at year-end, 900 were new, so 4,300 - 900 = 3,400 of the original 4,000 stayed: 3,400 ÷ 4,000 = 85.0%.\n\n**107.5%.** This divides ending subscribers by starting subscribers: 4,300 ÷ 4,000 = 107.5%. That measures growth in the subscriber base, and it counts the 900 new subscribers as if they had been retained. A retention rate can never exceed 100%.\n\nThe net promoter score rising from 32 to 41 is there to distract. It is a separate customer measure, based on a survey, and does not enter the calculation.",
+      "followups": [
+        "Why are new subscribers left out of retention?",
+        "How does churn relate to the retention rate?",
+        "Is an 85% retention rate a leading indicator?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00041.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The customer retention rate measures how well a company keeps the customers it already had. New customers are left out because they were not there at the start to be retained.\n\nThe rule:\n\n$$\n\\text{Retention Rate} = \\frac{\\text{End Customers} - \\text{New Customers}}{\\text{Start Customers}} \\times 100\n$$\n\nSubtracting new customers from the ending count leaves only the original customers who stayed. Dividing by the starting count turns that into a share of the customers Sloth could have lost.\n\n| Item | Subscribers |\n|---|---:|\n| Start of Year 2 | 4,000 |\n| Add: new subscribers | 900 |\n| Less: subscribers lost | (600) |\n| End of Year 2 | 4,300 |\n\nOriginal subscribers who stayed: 4,300 - 900 = 3,400, so retention is 3,400 ÷ 4,000 = 85.0%. Churn, its complement, is 600 ÷ 4,000 = 15.0%.\n\nThe subscriber base grew to 4,300 ÷ 4,000 = 107.5% of its starting size, which can look healthy even when retention is weak, because new sign-ups cover the losses. That is why the formula strips them out, and why the answer is 85.0%. See [Worked Example: Grizzly Industries](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#worked-example-grizzly-industries).",
+      "followups": [
+        "How do retention and net promoter score differ?",
+        "Where does retention sit in a balanced scorecard?",
+        "What does falling retention signal about future revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00041.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the original subscribers who stayed.** Ending subscribers less new ones: 4,300 - 900 = 3,400.\n2. **Divide by starting subscribers.** 3,400 ÷ 4,000 = 0.85.\n3. **Express as a percentage.** 0.85 × 100 = 85.0%.\n4. **Cross-check with churn.** Lost subscribers: 4,000 + 900 - 4,300 = 600. Churn: 600 ÷ 4,000 = 15.0%, and 100% - 15.0% = 85.0%.\n\nThe answer is 85.0%.\n\nOn the exam, the denominator is always the starting count, and new customers never appear in the numerator. Any result above 100% is growth, not retention.",
+      "followups": [
+        "What would churn be if Sloth lost 800 subscribers?",
+        "Can retention be computed for a quarter?",
+        "Why doesn't the rising NPS affect the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00041.mcq-explain-choices": 1,
+    "MCQ-BAR-00041.mcq-concept": 1,
+    "MCQ-BAR-00041.mcq-steps": 1
+  }
+}

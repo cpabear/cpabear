@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01679",
+  "hash": "d8f2b2cad67e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01679.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,900,000; $500,000. In a refunding, the payment to the escrow agent is an other financing use only to the extent it comes from refunding bond proceeds; anything paid from existing resources, and the issuance costs, are debt service expenditures.\n\n**$5,900,000; $400,000.** This gets the escrow payment right but leaves out the $100,000 of issuance costs, as if they just reduced the proceeds. Bond issuance costs are debt service expenditures, even when the underwriter withholds them, and the face amount is still reported in full as an other financing source.\n\n**$5,900,000; $500,000.** This is the answer. Other financing use: the $5,900,000 of proceeds paid to the escrow agent. Debt service expenditures: the $400,000 paid from existing resources plus the $100,000 of issuance costs.\n\n**$6,000,000; $400,000.** This folds the $100,000 of issuance costs into the payment to the escrow agent, so the other financing use equals the bonds' face amount. The escrow agent received only $5,900,000 of proceeds; the $100,000 went to the underwriter for costs, which are debt service expenditures.\n\n**$6,300,000; $100,000.** This treats the whole $6,300,000 deposit as an other financing use. The $400,000 came from resources the fund already had, so no new debt offsets it, and it is a debt service expenditure.\n\n| Item | Amount | Classification |\n|---|--:|---|\n| Refunding bonds, face | $6,000,000 | Other financing source |\n| Issuance costs withheld | 100,000 | Debt service expenditure |\n| Escrow payment from proceeds | 5,900,000 | Other financing use |\n| Escrow payment from existing cash | 400,000 | Debt service expenditure |\n\nFund balance falls by $400,000, the cash the fund contributed.",
+      "followups": [
+        "How would a defeasance paid entirely from existing cash be reported?",
+        "Is a refunding ever an unusual or infrequent item?",
+        "How do the government-wide statements report the refunding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01679.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a debt service fund reports a refunding paid partly from refunding bond proceeds and partly from existing resources.\n\nThe idea: when new bonds pay off old ones, the cash passes through the fund, so it comes in as a financing source and goes out as a financing use. When the fund uses money it already had, no new debt brings that money in, so paying it out is real spending.\n\nThe rule:\n\n- The face amount of refunding bonds is an other financing source.\n- A payment to a refunding bond escrow agent from refunding bond proceeds is an other financing use.\n- A payment to the escrow agent from existing resources, such as cash accumulated in the debt service fund, is a debt service expenditure. So is any part of a deposit that comes from existing resources.\n- Bond issuance costs are debt service expenditures, even when the underwriter withholds them.\n\nApplied to Grizzly County: the $6,000,000 face amount is an other financing source. The underwriter kept $100,000 for issuance costs, a debt service expenditure. The $5,900,000 of remaining proceeds paid to the escrow agent is an other financing use. The $400,000 of the fund's own cash paid to the escrow agent is a debt service expenditure. Other financing uses are $5,900,000, and debt service expenditures are $100,000 + $400,000 = $500,000.\n\nSee [Refundings Paid from Existing Resources](/bar/governmental-financial-statements/governmental-funds-financial-statements#refundings-paid-from-existing-resources).",
+      "followups": [
+        "Why is principal paid at maturity an expenditure in the funds?",
+        "How would a premium on the refunding bonds be reported?",
+        "What happens to the old bonds in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01679.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the new debt.** Refunding bonds at par: an other financing source of $6,000,000.\n2. **Classify the issuance costs.** The $100,000 the underwriter withheld: a debt service expenditure.\n3. **Split the escrow deposit by source.** From proceeds: $6,000,000 - $100,000 = $5,900,000, an other financing use. From existing cash: $400,000, a debt service expenditure.\n4. **Total each category.** Other financing uses $5,900,000; debt service expenditures $100,000 + $400,000 = $500,000.\n5. **Check fund balance.** $6,000,000 - $5,900,000 - $500,000 = a $400,000 decrease, the cash the fund contributed.\n\nThe answer is $5,900,000; $500,000. On the exam, trace where each dollar of the escrow deposit came from.",
+      "followups": [
+        "What if the whole escrow deposit came from proceeds?",
+        "How are the defeased bonds removed government-wide?",
+        "What if the refunding bonds were issued at a premium?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01679.mcq-explain-choices": 1,
+    "MCQ-BAR-01679.mcq-concept": 1,
+    "MCQ-BAR-01679.mcq-steps": 1
+  }
+}

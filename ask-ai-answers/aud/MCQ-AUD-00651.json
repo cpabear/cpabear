@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00651",
+  "hash": "d7e164064b4c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00651.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,500. The $8,000 found in the balances tested in full is used as found, and the sample's misstatement rate is applied only to the $1,800,000 it was drawn from: $4,500 ÷ $360,000 = 1.25%, 1.25% × $1,800,000 = $22,500, and $8,000 + $22,500 = $30,500.\n\n**$12,500.** This is only the misstatement actually found, $8,000 + $4,500. The $4,500 came from $360,000 of a $1,800,000 population, so it must be projected to the dollars not examined.\n\n**$30,500.** This is the answer, as computed above. The large balances were examined 100%, so there is nothing to project for them, and the sample stands only for the $1,800,000 of smaller balances.\n\n**$37,500.** This applies the 1.25% rate to the whole $3,000,000, including the balances tested in full. Those items were not part of the sample, and their actual misstatement is known, so the $8,000 is used instead of a projection.\n\n**$45,500.** This applies the 1.25% rate to the whole $3,000,000 and then adds the $8,000 as well, counting the large balances twice: once in the projection and once as found.\n\nThe number of large balances, 10, is in the stem to distract; only their dollar total and the misstatement found in them matter.",
+      "followups": [
+        "What does the auditor compare the $30,500 with?",
+        "What if the sample's misstatement rate had been 5%?",
+        "What if tolerable misstatement were $35,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00651.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to project misstatements from a nonstatistical sample when part of the population has been tested in full. A sample's known misstatements are never the whole answer: the auditor must project them to the population the sample was drawn from. A common approach is the ratio of misstatement to the dollars sampled.\n\nThe rule has two parts:\n\n- **Items tested in full are not part of the sample.** Their misstatements are added as found, not projected.\n- **The sample's rate applies only to the part of the population it was drawn from.** Projected misstatement = (misstatement in sample ÷ dollars sampled) × dollars in the sampled population.\n\n| Part of payables | Recorded | Treatment | Misstatement |\n|---|---:|---|---:|\n| 10 balances over $100,000 | $1,200,000 | Tested in full; as found | $8,000 |\n| Remaining balances | $1,800,000 | $360,000 sampled; 1.25% rate projected | $22,500 |\n| Total | $3,000,000 | | $30,500 |\n\nThe auditor then compares the total with tolerable misstatement and carries it, not just the $12,500 actually found, to the summary of misstatements.\n\nSo Panda's total projected misstatement is $30,500: the large balances contribute what was found in them, and only the smaller balances are projected. See [Projecting Misstatements from a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#projecting-misstatements-from-a-nonstatistical-sample).",
+      "followups": [
+        "What if the projection were close to tolerable misstatement?",
+        "How does difference projection differ from the ratio approach?",
+        "Why can't a nonstatistical sample measure sampling risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00651.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the population.** Tested in full: $1,200,000. Sampled population: $3,000,000 - $1,200,000 = $1,800,000.\n2. **Take the large balances as found.** Their misstatement is $8,000, with no projection.\n3. **Compute the sample's misstatement rate.** $4,500 ÷ $360,000 = 1.25%.\n4. **Project to the sampled population only.** 1.25% × $1,800,000 = $22,500.\n5. **Add the two parts.** $8,000 + $22,500 = $30,500.\n6. **Carry the projection forward.** The $30,500, not the $12,500 actually found, is compared with tolerable misstatement and goes on the summary of misstatements.\n\nThe total projected misstatement for accounts payable is $30,500.\n\nOn the exam, before you multiply by a rate, ask what population the sample was drawn from. When some items were tested in full, it is never the account total.",
+      "followups": [
+        "What if no balances had been tested in full?",
+        "What if the large balances had no misstatements at all?",
+        "Why aren't the 10 large balances part of the sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00651.mcq-explain-choices": 1,
+    "MCQ-AUD-00651.mcq-concept": 1,
+    "MCQ-AUD-00651.mcq-steps": 1
+  }
+}

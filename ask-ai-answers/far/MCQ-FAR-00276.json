@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00276",
+  "hash": "641872f8381e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00276.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Bear's equity in earnings is its 40% share of Polar's net income, less its share of the inventory excess, which is expensed because Polar sold the inventory in Year 2.\n\n**$20,000.** This expenses the whole $100,000 inventory excess: $120,000 - $100,000. Bear paid for only its 40% share, 40% × $100,000 = $40,000, so that is the amount expensed.\n\n**$48,000.** This also subtracts Bear's 40% × $80,000 = $32,000 share of the dividends: $80,000 - $32,000. Dividends reduce the carrying amount of the investment, not equity method income.\n\n**$80,000.** This is the answer. Bear's share of Polar's net income is 40% × $300,000 = $120,000. Less the $40,000 inventory excess, equity in earnings is $120,000 - $40,000 = $80,000. The land excess, 40% × $250,000 = $100,000, and the goodwill, $1,000,000 - $800,000 - $40,000 - $100,000 = $60,000, are not amortized.\n\n**$120,000.** This leaves out the inventory excess. Polar's cost of goods sold is based on the inventory's carrying amount, so it misses the extra $40,000 Bear paid for its share of that inventory. Bear expenses that amount itself when Polar sells the goods.\n\nThe year-end carrying amount is $1,000,000 + $80,000 - $32,000 = $1,048,000.",
+      "followups": [
+        "Why isn't the land excess amortized?",
+        "What if Polar sold only half the inventory in Year 2?",
+        "How much goodwill is inside Bear's investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00276.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an investor treats the excess it paid over book value when the excess relates to different kinds of assets.\n\nThe excess sits inside the investment account, but it affects income as the underlying assets are used up. Polar's own income statement is based on carrying amounts, so it does not reflect the extra value Bear paid for. Bear adjusts its equity in earnings as Polar uses up each asset:\n\n| Asset | Treatment of the excess |\n|---|---|\n| Inventory | Expensed as the investee sells it, usually in the first year |\n| Depreciable assets | Amortized over the remaining useful life |\n| Land | Not amortized |\n| Goodwill | Not amortized |\n\nFor Bear:\n\n| Component | Amount | Expensed in Year 2 |\n|---|---:|---:|\n| Cost | $1,000,000 | |\n| Share of book value (40% × $2,000,000) | (800,000) | |\n| Total excess | $200,000 | |\n| Inventory (40% × $100,000) | 40,000 | $40,000 |\n| Land (40% × $250,000) | 100,000 | 0 |\n| Goodwill (the remainder) | 60,000 | 0 |\n\nPolar sold all the inventory in Year 2, so the whole $40,000 is expensed this year:\n\n```journal\nDec 31, Year 2\nDr. Equity in earnings of investee[r] 40,000\nCr. Investment in Polar[a] 40,000\n```\n\nEquity in earnings is 40% × $300,000 - $40,000 = $80,000. See [Excess of Cost Over Book Value](/far/assets/investments#excess-of-cost-over-book-value).",
+      "followups": [
+        "How would a building excess be handled?",
+        "Is the goodwill inside the investment tested for impairment?",
+        "Why is the whole inventory excess expensed in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00276.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Bear's share of book value.** 40% × $2,000,000 = $800,000.\n2. **Find the excess.** $1,000,000 - $800,000 = $200,000.\n3. **Allocate it.** Inventory: 40% × $100,000 = $40,000. Land: 40% × $250,000 = $100,000. Goodwill: $200,000 - $40,000 - $100,000 = $60,000.\n4. **Decide what is expensed in Year 2.** Polar sold all the inventory, so the $40,000 is expensed. Land and goodwill are not amortized.\n5. **Take Bear's share of net income.** 40% × $300,000 = $120,000.\n6. **Subtract the expensed excess.** $120,000 - $40,000 = $80,000.\n\nEquity in earnings is $80,000. Bear's 40% × $80,000 = $32,000 share of the dividends reduces the investment, not income.\n\nOn the exam, excess allocated to land and goodwill is not amortized, so it never reduces equity in earnings. Only the excess on assets the investee uses up, such as inventory and equipment, does.",
+      "followups": [
+        "What is Bear's investment balance at December 31, Year 2?",
+        "How would an equipment excess change Year 2's amount?",
+        "Where does the goodwill appear on Bear's balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00276.mcq-explain-choices": 1,
+    "MCQ-FAR-00276.mcq-concept": 1,
+    "MCQ-FAR-00276.mcq-steps": 1
+  }
+}

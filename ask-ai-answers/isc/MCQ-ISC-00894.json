@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00894",
+  "hash": "5f5d7ed9b764",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00894.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is EmployeeID, ProjectID, and WorkDate. A composite key identifies a record only by all of its fields together, and it should match the business rule exactly: one row for each employee on each project on each day.\n\n**EmployeeID and WorkDate.** This key allows one row per employee per day. An employee who charges two projects on the same day would have the second row refused, though Kodiak's rule allows it.\n\n**EmployeeID and ProjectID.** This key allows one row per employee per project, ever. The first day's charge to a project would be accepted, and every later day's charge to the same project refused.\n\n**EmployeeID, ProjectID, and WorkDate.** This is the answer. No pair of the fields is unique, but the three together are: an employee may have many projects on a day and many days on a project, and only one row for each combination.\n\n**EmployeeID, ProjectID, WorkDate, and Hours.** Adding Hours makes the key too loose. Two rows for the same employee, project, and day with different hours, say 8 and 3, would have different keys, so the database would accept a duplicate charge that the rule forbids.\n\nThe pattern: a key with too few fields refuses rows the business needs, and a key with a field it does not need accepts rows the rule should refuse.",
+      "followups": [
+        "How does InvoiceLines' key limit how Bear records sales?",
+        "Can each field of a composite key be a foreign key?",
+        "What key would allow two entries per project per day?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00894.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests composite keys: primary keys made of two or more fields that identify a record only together.\n\nSome tables have no single field that is unique. In Bear Co.'s InvoiceLines, an invoice has several lines and a product appears on several invoices, so neither InvoiceID nor ProductID identifies a line alone. The pair does, so (InvoiceID, ProductID) is the key. The key is also a business rule: it allows each product only once on each invoice.\n\nThe rule for choosing one: include exactly the fields that together identify one record under the business rule, and no others. With too few fields, the key refuses rows the business needs. With an extra field, especially a measurement such as an amount or hours, the key lets through duplicates the rule should stop.\n\nApplied to Kodiak's TimeCharges: the rule is one row per employee, per project, per day. Each pair falls short: (EmployeeID, WorkDate) blocks a second project on the same day, and (EmployeeID, ProjectID) blocks the same project on a later day. All three fields together match the rule. Adding Hours would let an employee charge the same project on the same day twice with different hours, so the time could be billed twice.\n\nSee [Composite Keys](/isc/data-management/relational-databases#composite-keys).",
+      "followups": [
+        "Why does InvoiceLines refuse a product twice on one invoice?",
+        "Are the fields of TimeCharges' key also foreign keys?",
+        "How would a line number change a composite key?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00894.mcq-explain-choices": 1,
+    "MCQ-ISC-00894.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00198",
+  "hash": "40e09a2d077c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00198.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $657,000. Inventory is carried at cost, so it is projected from cost of goods sold, not sales. With a 40% gross margin, cost of goods sold is 60% of sales: $5,475,000 × 60% = $3,285,000. A turnover of 5 gives $3,285,000 ÷ 5 = $657,000.\n\n**$438,000.** This uses the 40% gross margin as if it were the cost of goods sold percentage: $5,475,000 × 40% ÷ 5. The gross margin is the share of sales left after cost of goods sold, so cost of goods sold is the other 60%.\n\n**$600,000.** This is projected accounts receivable: $5,475,000 ÷ 365 = $15,000 of sales a day, × 40 days. Days sales outstanding projects receivables; inventory is projected from cost of goods sold and the inventory turnover.\n\n**$657,000.** This is the answer. It also equals 73 days of cost of goods sold (365 ÷ 5) at $9,000 a day ($3,285,000 ÷ 365).\n\n**$1,095,000.** This divides sales by the inventory turnover: $5,475,000 ÷ 5. Inventory turnover is measured against cost of goods sold, because the balance it turns over is carried at cost.\n\nThe 40-day collection period is there to distract. It is the right input for receivables, but this question asks only for inventory.",
+      "followups": [
+        "What if inventory turned 6 times a year?",
+        "How would I project accounts payable?",
+        "What would receivables be at 30 days sales outstanding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00198.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests projecting working capital with turnover ratios. The percentage-of-sales method treats every balance as a fixed share of sales. Turnover ratios are more precise, because they tie each balance to the flow that actually drives it. A projected balance is the year's flow divided by the turnover, or the flow per day times the number of days the balance represents.\n\n| Account | Driven by | Projected balance |\n|---|---|---|\n| Accounts receivable | Credit sales | Credit sales ÷ receivables turnover, or days sales outstanding × credit sales per day |\n| Inventory | Cost of goods sold | COGS ÷ inventory turnover, or days in inventory × COGS per day |\n| Accounts payable | Purchases | Purchases ÷ payables turnover, or days payable outstanding × purchases per day |\n\nThe point that catches candidates is the driver for inventory. Inventory is carried at cost, so it turns over against cost of goods sold, not sales.\n\nFor Kodiak, cost of goods sold is $5,475,000 × (1 - 40%) = $3,285,000, and inventory is $3,285,000 ÷ 5 = $657,000. Receivables, by contrast, come from sales: $5,475,000 ÷ 365 × 40 = $600,000. See [Projecting Working Capital with Turnover Ratios](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projecting-working-capital-with-turnover-ratios).",
+      "followups": [
+        "Why is turnover more precise than percentage of sales?",
+        "What if only half of sales were on credit?",
+        "How do slower collections raise external financing needs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00198.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find cost of goods sold.** A 40% gross margin leaves cost of goods sold at 60% of sales: $5,475,000 × 60% = $3,285,000.\n2. **Divide by the inventory turnover.** $3,285,000 ÷ 5 = $657,000.\n3. **Check with days.** 365 ÷ 5 = 73 days in inventory. Cost of goods sold per day: $3,285,000 ÷ 365 = $9,000. 73 × $9,000 = $657,000.\n4. **Set aside the receivables input.** The 40-day collection period projects receivables ($600,000), not inventory.\n\nThe answer is $657,000.\n\nOn the exam, before using any turnover, ask what the balance is carried at. Receivables are at selling price, so use sales; inventory is at cost, so use cost of goods sold.",
+      "followups": [
+        "What does 73 days in inventory tell me?",
+        "What if the gross margin were 35%?",
+        "How do these balances feed the pro forma balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00198.mcq-explain-choices": 1,
+    "MCQ-BAR-00198.mcq-concept": 1,
+    "MCQ-BAR-00198.mcq-steps": 1
+  }
+}

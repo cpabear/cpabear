@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00484",
+  "hash": "c3d11b0c73a4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00484.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Paige is above the phase-in range, so the W-2 wage and property limit applies in full. The limit is the greater of 50% × $80,000 = $40,000 or 25% × $80,000 + 2.5% × $400,000 = $30,000, and it caps her $60,000 tentative deduction at $40,000.\n\n**$0.** This treats Kodiak Engineering as a specified service trade or business, whose income produces no deduction above the phase-in range. Engineering and architecture are not SSTBs, so the business still qualifies, subject to the wage and property limit.\n\n**$30,000.** This uses the wages-plus-property amount: 25% × $80,000 + 2.5% × $400,000 = $20,000 + $10,000 = $30,000. The limit is the greater of the two amounts, not the lesser, and 50% of wages, $40,000, is greater.\n\n**$40,000.** This is the answer. Twenty percent of QBI is $60,000, the limit is $40,000, and $40,000 is also well under 20% of taxable income, $80,000.\n\n**$60,000.** This is 20% of QBI with no wage and property limit. Below the threshold that would be the deduction, but Paige's $400,000 of taxable income is above the $276,750 top of the single phase-in range, where the limit applies in full.",
+      "followups": [
+        "What if Kodiak provided consulting services instead?",
+        "What does UBIA of qualified property mean?",
+        "What if Paige's taxable income were $150,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00484.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Above an indexed threshold, the QBI deduction stops being a simple 20% of QBI. Two limits phase in over the next $75,000 of taxable income for a single filer ($150,000 MFJ), and above that range they apply in full:\n\n1. **SSTB limit.** A specified service trade or business, such as one in health, law, accounting, or consulting, produces no deduction above the range. Engineering and architecture are not SSTBs.\n2. **W-2 wage and property limit.** For any other business, the deduction cannot exceed the **greater** of 50% of the W-2 wages it paid, or 25% of those wages plus 2.5% of the UBIA of its qualified property. UBIA, the unadjusted basis immediately after acquisition, is generally the original cost of the business's depreciable property.\n\nFor Paige:\n\n| Step | Amount |\n|---|---:|\n| 20% × $300,000 of QBI | $60,000 |\n| 50% × $80,000 of W-2 wages | $40,000 |\n| 25% × $80,000 + 2.5% × $400,000 of UBIA | $30,000 |\n| Limit: the greater of the two | $40,000 |\n| Deduction: the lesser of $60,000 or the limit | $40,000 |\n\nHer $400,000 of taxable income is above the $276,750 top of the range, so the limit applies in full, and engineering is not an SSTB, so the deduction survives. The overall ceiling, 20% × $400,000 = $80,000, does not bind. See [Qualified Business Income (QBI) Deduction](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-business-income-qbi-deduction).",
+      "followups": [
+        "How do the limits work inside the phase-in range?",
+        "Which businesses count as SSTBs?",
+        "What would a law firm's deduction be at this income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00484.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Locate taxable income.** $400,000 is above the $276,750 top of the single phase-in range, so the limits apply in full.\n2. **Check SSTB status.** Engineering is not an SSTB, so the business qualifies.\n3. **Compute the tentative deduction.** 20% × $300,000 = $60,000.\n4. **Compute the wage amount.** 50% × $80,000 = $40,000.\n5. **Compute the wage-and-property amount.** 25% × $80,000 = $20,000, plus 2.5% × $400,000 = $10,000, for $30,000.\n6. **Take the greater as the limit.** $40,000.\n7. **Apply the limit.** The lesser of $60,000 or $40,000 is $40,000.\n8. **Check the overall ceiling.** 20% × $400,000 = $80,000, which does not bind.\n\nThe answer is $40,000. On the exam, watch the two opposite words: the wage and property limit is the greater of its two amounts, but the deduction is the lesser of 20% of QBI and that limit.",
+      "followups": [
+        "What if the business paid $50,000 of W-2 wages?",
+        "What if UBIA were $2,000,000?",
+        "What if Paige's taxable income were $231,750?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00484.mcq-explain-choices": 1,
+    "MCQ-REG-00484.mcq-concept": 1,
+    "MCQ-REG-00484.mcq-steps": 1
+  }
+}

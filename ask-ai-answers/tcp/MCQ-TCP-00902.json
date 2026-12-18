@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00902",
+  "hash": "848071028016",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00902.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $281,000; $81,000. In the computation of taxable gifts, annual exclusions come off first, one per donee, and the marital and charitable deductions cover only what the exclusions leave.\n\n**$281,000; $81,000.** This is the answer. Kim's $300,000 gift less her $19,000 exclusion leaves a $281,000 marital deduction, and the charity's $100,000 gift less its $19,000 exclusion leaves an $81,000 charitable deduction.\n\n**$281,000; $100,000.** This handles the gift to Kim correctly but gives the charity no annual exclusion. The exclusion is allowed for every donee, a charity included, so the charitable deduction is $100,000 - $19,000.\n\n**$300,000; $81,000.** This handles the charity correctly but deducts the whole gift to Kim, as if the marital deduction replaced her annual exclusion. The exclusion applies to the spouse first, and the marital deduction covers the remaining $281,000.\n\n**$300,000; $100,000.** This takes both deductions on the full gifts, as though the deductions came before the exclusions. The order is total gifts, then exclusions, then the marital deduction, then the charitable deduction.\n\n| Donee | Gift | Exclusion | Deduction | Taxable |\n|---|---:|---:|---:|---:|\n| Kim | $300,000 | ($19,000) | ($281,000) marital | $0 |\n| Charity | 100,000 | (19,000) | (81,000) charitable | 0 |\n| Son | 40,000 | (19,000) | None | 21,000 |\n| Total | $440,000 | ($57,000) | ($362,000) | $21,000 |\n\nThe gifts to Kim and the charity end up untaxed either way; the order decides how the return splits them between exclusions and deductions.",
+      "followups": [
+        "Does the stock's $30,000 basis affect the charitable deduction?",
+        "Is the gift tax charitable deduction limited by AGI?",
+        "Must Lee file Form 709 for these gifts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00902.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order of the taxable gift computation and where the annual exclusion fits relative to the marital and charitable deductions.\n\nThe idea: every gift first gets its donee's annual exclusion, whoever the donee is. The deductions then remove whatever is left of gifts that qualify for them, so a gift to a U.S. citizen spouse or a qualified charity ends up entirely untaxed. The deductions are measured after the exclusion, not on the full gift.\n\nThe rule, step by step:\n\n1. Total gifts for the year, at FMV.\n2. Less annual exclusions (per donee, present interests only).\n3. Less the marital deduction.\n4. Less the charitable deduction.\n5. Equals taxable gifts.\n\nApplied to Lee: total gifts are $300,000 + $100,000 + $40,000 = $440,000. Each of the three donees gets a $19,000 exclusion, $57,000 in all. The marital deduction is what remains of Kim's gift, $281,000, and the charitable deduction is what remains of the charity's gift, $81,000. Taxable gifts are $440,000 - $57,000 - $281,000 - $81,000 = $21,000, all from the gift to his son. The stock is valued at its $100,000 FMV, so Lee's $30,000 basis plays no part.\n\nSee [Taxable Gifts](/tcp/gift-taxation#taxable-gifts), whose example works the same steps.",
+      "followups": [
+        "Would a gift to a noncitizen wife get a marital deduction?",
+        "Does the charitable deduction face the income tax AGI limits?",
+        "Where do direct tuition payments fit in these steps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00902.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the gifts at FMV.** $300,000 + $100,000 + $40,000 = $440,000.\n2. **Apply one exclusion per donee.** Kim, the charity, and the son each get $19,000, $57,000 in all.\n3. **Figure the marital deduction.** $300,000 - $19,000 = $281,000.\n4. **Figure the charitable deduction.** $100,000 - $19,000 = $81,000.\n5. **Check taxable gifts.** $440,000 - $57,000 - $281,000 - $81,000 = $21,000, the son's gift after his exclusion.\n\nThe deductions are $281,000 and $81,000, respectively. On the exam, take the exclusion off every donee's gift first, then deduct what remains of gifts to a citizen spouse or a charity.",
+      "followups": [
+        "What if the son's gift went into an accumulation trust?",
+        "Does Lee owe gift tax on the $21,000?",
+        "Would a gift to Kim alone require a gift tax return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00902.mcq-explain-choices": 1,
+    "MCQ-TCP-00902.mcq-concept": 1,
+    "MCQ-TCP-00902.mcq-steps": 1
+  }
+}

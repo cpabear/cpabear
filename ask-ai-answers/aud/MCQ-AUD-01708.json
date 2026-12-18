@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01708",
+  "hash": "9d021d4799ff",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01708.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an adverse opinion. An omitted disclosure is a misstatement, and when the omitted information is fundamental to users' understanding of the statements, its effect is pervasive, so the opinion is adverse.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** This tries to fix a missing disclosure in the auditor's report. An emphasis-of-matter paragraph can only direct readers to a matter that is appropriately presented or disclosed in the statements. It cannot stand in for a disclosure the statements leave out.\n\n**A qualified opinion.** This reads \"no amounts change\" as \"confined to specific items.\" Pervasiveness has a separate test for disclosures: an effect is pervasive when the disclosure is fundamental to users' understanding of the statements. The auditor has concluded that it is, so the effect is not merely material.\n\n**An adverse opinion.** This is the answer. Leaving out a required disclosure is a departure from U.S. GAAP, so the problem is a misstatement. The information is fundamental to users' understanding, so the effect is material and pervasive. That cell of the grid is an adverse opinion.\n\n**A disclaimer of opinion.** This treats the problem as an evidence problem. The auditor has sufficient appropriate evidence about the sale. The problem is what the statements leave out, not what the auditor could not verify.\n\n| | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Misstatement | Qualified | Adverse |\n| Unable to obtain evidence | Qualified | Disclaimer |",
+      "followups": [
+        "What if the omitted disclosure were material but not fundamental?",
+        "When is an effect confined to specific accounts still pervasive?",
+        "What must the basis section say about omitted information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01708.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the meaning of pervasive, the second of the two questions that decide a modified opinion. In plain English, an effect is pervasive when it spoils the statements as a whole rather than one corner of them.\n\nThe rule has three parts. An effect is pervasive if it:\n\n1. Is not confined to specific elements, accounts, or items\n2. Is confined, but represents a substantial portion of the financial statements\n3. For a disclosure, is fundamental to users' understanding of the statements\n\nThe opinion then follows from the grid. A misstatement that is material but not pervasive leads to a qualified opinion; one that is material and pervasive leads to an adverse opinion. An inability to obtain evidence leads to a qualified opinion or a disclaimer on the same scale.\n\nApplied to Grizzly: U.S. GAAP requires disclosure of the agreement to sell the division, and management refuses to include it, so the statements are misstated. No amounts change, which might suggest the effect is confined. But the third test is written for disclosures, and the auditor has concluded that the sale of a division producing 80% of revenue is fundamental to users' understanding. The effect is material and pervasive, so the opinion is adverse.\n\nThe chapter's section [Modified Opinions](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#modified-opinions) sets out the grid and the definition of pervasive.",
+      "followups": [
+        "When does a scope limitation lead to a disclaimer?",
+        "How does an adverse opinion change the report's wording?",
+        "Can a misstatement confined to one account be pervasive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01708.mcq-explain-choices": 1,
+    "MCQ-AUD-01708.mcq-concept": 1
+  }
+}

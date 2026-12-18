@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01379",
+  "hash": "6ba173f5cd9c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01379.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to disclaim an opinion, or withdraw where withdrawal is possible. When the condition of the records means sufficient appropriate evidence is unlikely to be available, and the gap reaches nearly every account, more testing cannot fix it, and AU-C 705 points to a disclaimer or withdrawal.\n\n**Adverse opinion.** This confuses a lack of evidence with a misstatement. An adverse opinion says the statements are materially and pervasively misstated, a conclusion the auditor can reach only from evidence. Here the auditor cannot get the evidence needed to reach any conclusion.\n\n**Expand the tests of details.** More testing does not cure the problem, because any evidence would come from the same missing or unreliable records. The bookkeeper's departure left nothing to test for most of the year.\n\n**Unmodified opinion with an emphasis-of-matter paragraph.** An unmodified opinion requires sufficient appropriate evidence. A paragraph that draws attention to a matter cannot make up for evidence the auditor cannot obtain.\n\n**Disclaim, or withdraw where possible.** Concerns about the condition and reliability of the records may lead the auditor to conclude that sufficient appropriate evidence is unlikely to be available to support an unmodified opinion. The auditor then looks to AU-C 705. When the possible effects are material but not pervasive, a qualified opinion fits; when they could be material and pervasive, as with a gap in nearly every account, the auditor disclaims an opinion, or withdraws where withdrawal is possible.\n\n| Problem | Opinion |\n|---|---|\n| Material and pervasive misstatement | Adverse |\n| No evidence, material but not pervasive | Qualified |\n| No evidence, material and pervasive | Disclaimer, or withdraw where possible |\n\nGrizzly's $6,000,000 of sales does not bear on the answer.",
+      "followups": [
+        "What if only the payroll records were missing?",
+        "Why doesn't more testing fix poor records?",
+        "How would doubts about management's integrity be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01379.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when risks are so severe that they call the whole audit into question.\n\nIn plain English, most risks can be handled by doing more or better work. A few cannot, because the problem is the source of the evidence itself. If the records are missing or unreliable, every test draws on those same records.\n\nThe rule: the auditor's understanding of the entity and its internal control may raise doubts about whether the statements can be audited at all. The chapter gives two examples: concerns about management's integrity so serious that an audit cannot be conducted, and concerns about the condition and reliability of the records that lead the auditor to conclude that sufficient appropriate audit evidence is unlikely to be available to support an unmodified opinion. More testing does not cure either. The auditor looks to AU-C 705 to decide whether to express a qualified opinion or disclaim an opinion or, in some cases, to withdraw from the engagement where withdrawal is possible.\n\nApplied to Grizzly: for most of Year 2 no one recorded transactions or kept invoices, receiving reports, or payroll records, and the owner rebuilt the balances from bank statements and memory. The gap reaches nearly every account, so the possible effects are not only material but pervasive. A qualified opinion fits a problem confined to some accounts; a problem this broad points to a disclaimer of opinion, or withdrawal where possible.\n\nSee [When the Risks Raise Doubts About Auditability](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#when-the-risks-raise-doubts-about-auditability) for both examples.",
+      "followups": [
+        "Why isn't an adverse opinion right for missing records?",
+        "Is this a financial statement level or assertion level risk?",
+        "When would a qualified opinion fit instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01379.mcq-explain-choices": 1,
+    "MCQ-AUD-01379.mcq-concept": 1
+  }
+}

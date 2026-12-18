@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01775",
+  "hash": "01c8bc62baae",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01775.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000,000. Restricted net position is restricted assets less the liabilities and deferred inflows of resources related to them, and only constraints from outside parties or enabling legislation count.\n\n**$1,200,000.** This counts only the debt service reserve. The revenue bond covenant also requires the renewal and replacement account, and a covenant is a constraint imposed by creditors. That $800,000 is restricted as well.\n\n**$2,000,000.** This is the answer: $1,200,000 + $800,000 + ($500,000 - $500,000). Both covenant accounts are restricted, with no related liabilities. The customer deposit cash is restricted by state regulations, but it will be used to pay the $500,000 of customer deposits payable, so the asset and the liability offset.\n\n**$2,500,000.** This counts the customer deposit cash without the liability: $1,200,000 + $800,000 + $500,000. The deposits payable will be paid from that restricted cash, so they reduce restricted net position. The cash is owed back to the customers.\n\n**$2,600,000.** This adds the board's $600,000 rate stabilization account to the $2,000,000. The board set it aside and can reverse the designation, so no outside party constrains it. Board designations are never shown as restricted; the $600,000 is unrestricted net position.\n\n| Item | Restricted asset | Related liability | Restricted net position |\n|---|--:|--:|--:|\n| Debt service reserve | $1,200,000 | $0 | $1,200,000 |\n| Renewal and replacement | $800,000 | $0 | $800,000 |\n| Customer deposits | $500,000 | $500,000 | $0 |\n| Total | | | $2,000,000 |",
+      "followups": [
+        "What if interest were payable from the debt service reserve?",
+        "Where does the rate stabilization cash go in net position?",
+        "How is a grant received before its time requirement treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01775.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the second half of the restricted net position calculation: what gets subtracted from the restricted assets.\n\nThe idea: restricted net position should show resources the government can use only for a specific purpose, net of what it already owes against them. If restricted cash will go straight out the door to pay a liability, it adds nothing to what the government has available.\n\nThe rule, from GASB 63: restricted net position is restricted assets reduced by the liabilities and deferred inflows of resources related to those assets. A liability relates to restricted assets if the assets came from incurring it or if it will be paid with them. Only constraints imposed by external parties (creditors, grantors, contributors, or other governments' laws) or by constitutional provisions or enabling legislation make assets restricted. A board's own designation does not.\n\nApplied to Bear City's electric utility:\n\n- The revenue bond covenant restricts the debt service reserve ($1,200,000) and the renewal and replacement account ($800,000). Nothing is payable from them, so both count in full.\n- The customer deposit cash is restricted, but the customer deposits payable will be paid with it: $500,000 - $500,000 = $0.\n- The board's rate stabilization account is a designation the board can reverse, so it is unrestricted.\n\nRestricted net position is $2,000,000. See [Liabilities and Deferred Inflows Related to Restricted Assets](/bar/governmental-transactions-and-items/net-position-and-components#liabilities-and-deferred-inflows-related-to-restricted-assets).",
+      "followups": [
+        "How do unspent bond proceeds affect restricted net position?",
+        "When does a deferred inflow offset restricted cash?",
+        "Why are board designations never shown as restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01775.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each restricted asset and who restricts it.** Debt service reserve, bond covenant (creditors): $1,200,000. Renewal and replacement, bond covenant: $800,000. Customer deposits, state regulations: $500,000.\n2. **Set aside self-imposed constraints.** The board's $600,000 rate stabilization designation is unrestricted.\n3. **Subtract related liabilities.** The customer deposits payable will be paid from the deposit cash: $500,000 - $500,000 = $0. Nothing is payable from the covenant accounts.\n4. **Add up.** $1,200,000 + $800,000 + $0 = $2,000,000.\n\nRestricted net position is $2,000,000. On the exam, pair every restricted asset with any liability it will pay before you total anything.",
+      "followups": [
+        "What if $100,000 of interest were payable from the reserve?",
+        "Where does the rate stabilization cash appear in net position?",
+        "Would a grant usable only next year change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01775.mcq-explain-choices": 1,
+    "MCQ-BAR-01775.mcq-concept": 1,
+    "MCQ-BAR-01775.mcq-steps": 1
+  }
+}

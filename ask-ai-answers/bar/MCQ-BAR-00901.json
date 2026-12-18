@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00901",
+  "hash": "2829207266a9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00901.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,250,000. The charges for sewer service and the connection fees that only recover hookup costs are operating revenues: $7,000,000 + $250,000 = $7,250,000.\n\n**$7,000,000.** This treats the $250,000 of connection fees as capital contributions. Fees that only recover the cost of connecting a new customer are charges for the utility's own services, so they are operating revenue, like the connection fees in the chapter's water utility example.\n\n**$7,250,000.** This is the answer: $7,000,000 of service charges plus $250,000 of connection fees. Neither falls in any of GASB 103's nonoperating categories, so both are operating.\n\n**$7,370,000.** This adds the $120,000 of investment income: $7,250,000 + $120,000 = $7,370,000. Investment income and expenses are one of GASB 103's five nonoperating categories, and investing is not this utility's principal ongoing operation, so the income stays nonoperating.\n\n**$8,150,000.** This adds the $900,000 of system development fees: $7,250,000 + $900,000 = $8,150,000. Fees that help pay for system capacity, such as treatment plant capacity, are capital contributions. Under GASB 103 they are reported with the other nonoperating revenues, below operating income and noncapital subsidies.",
+      "followups": [
+        "Where do system development fees go in the cash flow statement?",
+        "What if the connection fees also funded new capacity?",
+        "Why are capital contributions no longer a separate section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00901.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where fees charged to new customers belong under GASB 103, and why investment income is not operating.\n\nThe idea: GASB 103 does not define operating revenue directly. It lists five nonoperating categories (subsidies, contributions to endowments, financing items, disposals of capital assets and inventory, and investment income and expenses), and everything else is operating. A fee that pays for a service the utility performs, such as hooking up a house, is part of the day-to-day business. A fee that helps pay for the system itself, its capacity, is a contribution toward capital assets.\n\nThe rule from the chapter: connection fees that only recover the cost of hooking up a new customer are operating revenue. Fees that also help pay for system capacity, often called system development or capital recovery fees, are capital contributions, reported with the other nonoperating revenues.\n\n| Item | Amount | Classification |\n|---|--:|---|\n| Charges for sewer service | $7,000,000 | Operating revenue |\n| Connection fees, hookup cost only | 250,000 | Operating revenue |\n| System development fees for plant capacity | 900,000 | Capital contribution: other nonoperating |\n| Investment income | 120,000 | Other nonoperating |\n\nTotal operating revenues are $7,000,000 + $250,000 = $7,250,000. The name of a fee matters less than what it pays for. See [Example](/bar/governmental-financial-statements/proprietary-funds-financial-statements#example).",
+      "followups": [
+        "How would a developer's donated sewer lines be reported?",
+        "Could investment income ever be operating revenue?",
+        "What subtotal follows the capital contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00901.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the service charges.** Charges for sewer service, $7,000,000, are operating revenue.\n2. **Test the connection fees.** They recover only the cost of connecting new customers, a service the utility performs, so the $250,000 is operating revenue.\n3. **Test the system development fees.** They help pay for treatment plant capacity, so the $900,000 is a capital contribution, an other nonoperating revenue.\n4. **Set aside investment income.** Investment income is one of GASB 103's nonoperating categories, so the $120,000 is not operating.\n5. **Add the operating items.** $7,000,000 + $250,000 = $7,250,000.\n\nThe answer is $7,250,000.\n\nOn the exam, ask what each fee pays for. Recovering the cost of a hookup is a service; helping pay for capacity is capital.",
+      "followups": [
+        "What would total other nonoperating revenues be here?",
+        "Are connection fees operating cash flows too?",
+        "How does GASB 103 define operating revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00901.mcq-explain-choices": 1,
+    "MCQ-BAR-00901.mcq-concept": 1,
+    "MCQ-BAR-00901.mcq-steps": 1
+  }
+}

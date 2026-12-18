@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00790",
+  "hash": "350dfc1cfbe3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00790.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an adverse opinion, since the effects are material and pervasive. The service auditor has the evidence, the evidence shows the controls failed, and the failures reach most of the criteria in scope.\n\n**An unmodified opinion, with every exception listed in the results.** It is true that exceptions alone do not modify an opinion: a deviation matters only if, considering all the evidence, the criterion was not met. But here the deviations do leave most of the criteria unmet. Listing them under an unmodified opinion would tell users the controls worked when they did not.\n\n**A qualified opinion, since each failure is in a specific control.** A qualified opinion fits a material problem confined to a specific part of the report, such as one or a few criteria. What matters is how far the effects reach, not whether each failure can be traced to one control. Failures across logical access, change management, and security monitoring that leave most criteria unmet are not confined.\n\n**A disclaimer of opinion, since the problems are pervasive.** Pervasiveness is only half the test. A disclaimer is for a pervasive inability to obtain sufficient appropriate evidence. The stem says the service auditor obtained all the evidence it needed, and that evidence shows the controls failed. Documented pervasive failures call for an adverse opinion, not a disclaimer.\n\n**An adverse opinion, since the effects are material and pervasive.** This is the answer. When controls fail to meet the criteria, through design deficiencies or operating deviations, and the effects are both material and pervasive, the opinion on operating effectiveness is adverse. A paragraph before the opinion describes the reasons for the modification.",
+      "followups": [
+        "What would make these failures only qualify the opinion?",
+        "What goes in the paragraph before a modified opinion?",
+        "Is an adverse opinion expressed on the assertion or the controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00790.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the service auditor picks the type of modified opinion. Two questions decide it: what caused the problem, and how far its effects reach.\n\nThe chapter lists the causes of modification and their usual results:\n\n| Cause | Likely result |\n|---|---|\n| The description is materially misstated or omits required information | Qualified or adverse |\n| Controls are not suitably designed | Qualified or adverse |\n| Deviations show controls did not operate effectively (Type 2 only) | Qualified or adverse |\n| A scope limitation prevents obtaining sufficient evidence | Qualified or disclaimer |\n\nWithin each row, pervasiveness picks the result. A material problem confined to one or a few criteria gives a qualified opinion. A problem that is both material and pervasive gives an adverse opinion when the evidence shows the failure, or a disclaimer when the service auditor could not get the evidence at all.\n\nKeep the two pervasive outcomes apart. An adverse opinion means the service auditor looked and found the controls failing to meet the criteria. A disclaimer means it could not look.\n\nPolar's case sits in the deviations row: the service auditor tested the controls, obtained all the evidence it needed, and found logical access, change management, and security monitoring failing for most of the period. Most criteria in scope went unmet, so the effects are material and pervasive. That is why the opinion on operating effectiveness is adverse. See [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
+      "followups": [
+        "When does a deviation not modify the opinion at all?",
+        "How is a qualified SOC 2® opinion worded?",
+        "What does a disclaimer report leave out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00790.mcq-explain-choices": 1,
+    "MCQ-ISC-00790.mcq-concept": 1,
+    "MCQ-ISC-00790.mcq-remember": 1
+  }
+}

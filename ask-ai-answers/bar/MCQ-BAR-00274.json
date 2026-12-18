@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00274",
+  "hash": "12507deb5461",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00274.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 11.6%. Weight each source by its market value: debt is $6,000,000 ÷ $20,000,000 = 30% and equity 70%. Debt costs 8% × (1 - 25%) = 6% after tax, equity costs 4% + 1.25 × (12% - 4%) = 14%, and WACC = 30% × 6% + 70% × 14% = 1.8% + 9.8% = 11.6%.\n\n**10.9%.** This weights the costs by book values: debt $5,000,000 ÷ $13,000,000 = 38.5% and equity 61.5%, so 38.5% × 6% + 61.5% × 14% = 2.31% + 8.62% = 10.9%. Book values show what was raised in the past. Market values show what investors require today, so WACC uses market value weights unless a question says otherwise.\n\n**11.6%.** This is the answer, with market value weights, the after-tax cost of debt, and the CAPM cost of equity.\n\n**12.2%.** This uses the 8% pre-tax yield on the bonds: 30% × 8% + 70% × 14% = 2.4% + 9.8% = 12.2%. Interest is deductible, so the cost of debt is 8% × (1 - 25%) = 6%.\n\n**15.1%.** This multiplies beta by the full 12% market return, which gives a cost of equity of 4% + 1.25 × 12% = 19%, and 30% × 6% + 70% × 19% = 1.8% + 13.3% = 15.1%. CAPM multiplies beta by the market risk premium, 12% - 4% = 8%.\n\nThe book values are there to distract. Once market values are given, the book values play no part.",
+      "followups": [
+        "When would a question tell me to use book values?",
+        "What if Panda also had preferred stock?",
+        "How is WACC used in net present value analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00274.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to build a weighted average cost of capital: the right cost for each source and the right weights.\n\nWACC blends what each provider of capital requires, weighted by its share of total capital: WACC = (weight of debt × after-tax cost of debt) + (weight of preferred × cost of preferred) + (weight of common equity × cost of common equity). Panda has no preferred stock, so two terms remain. Three choices go into them, and the wrong answers each get one wrong:\n\n1. **Weights at market value.** Market values reflect what investors currently require; book values reflect history. Use market weights unless the question says to use book values.\n2. **Debt after tax.** Interest is deductible, so the cost of debt is the yield × (1 - T).\n3. **Equity from CAPM.** The risk-free rate plus beta times the market risk premium, the market return less the risk-free rate.\n\n| Component | Market value | Weight | Cost | Weighted |\n|---|--:|--:|--:|--:|\n| Debt | $6,000,000 | 30% | 8% × 0.75 = 6% | 1.8% |\n| Common equity | $14,000,000 | 70% | 4% + 1.25 × 8% = 14% | 9.8% |\n| Total | $20,000,000 | 100% | | 11.6% |\n\nPanda must earn at least 11.6% on new investments of similar risk to create value for its shareholders. See [Weighted Average Cost of Capital (WACC)](/bar/business-analysis-prospective/capital-structure#weighted-average-cost-of-capital-wacc).",
+      "followups": [
+        "Why do market values reflect what investors require?",
+        "Would a riskier project use 11.6% too?",
+        "What happens to WACC if Panda issues new shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00274.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute market value weights.** Total capital is $6,000,000 + $14,000,000 = $20,000,000. Debt: $6,000,000 ÷ $20,000,000 = 30%. Equity: $14,000,000 ÷ $20,000,000 = 70%.\n2. **Compute the after-tax cost of debt.** 8% × (1 - 25%) = 6%.\n3. **Compute the cost of equity with CAPM.** Market risk premium: 12% - 4% = 8%. Cost of equity: 4% + 1.25 × 8% = 4% + 10% = 14%.\n4. **Weight each cost.** Debt: 30% × 6% = 1.8%. Equity: 70% × 14% = 9.8%.\n5. **Add.** 1.8% + 9.8% = 11.6%.\n\nThe answer is 11.6%.\n\nOn the exam, when a WACC question gives both book and market values, cross out the book values first. Then check the three usual traps: pre-tax debt, beta times the full market return, and book weights.",
+      "followups": [
+        "What would WACC be with a 21% tax rate?",
+        "Why use the yield to maturity, not the coupon?",
+        "How would a 40% debt weight change the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00274.mcq-explain-choices": 1,
+    "MCQ-BAR-00274.mcq-concept": 1,
+    "MCQ-BAR-00274.mcq-steps": 1
+  }
+}

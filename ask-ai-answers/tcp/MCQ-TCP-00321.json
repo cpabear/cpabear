@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00321",
+  "hash": "39f08f1ef17d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00321.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $50,000. Cub Supply's $50,000 gain on distributing the land is deferred in 2026 because the land stays in the group, and it is accelerated immediately before Cub Supply leaves the group at the end of 2027.\n\n**$0; $0.** This keeps the gain deferred until Bear Co. sells the land, which is what the matching rule would do if Cub Supply stayed. Once Cub Supply leaves, its gain can no longer be matched with Bear Co.'s later sale, so the acceleration rule takes it into account immediately before Cub Supply leaves.\n\n**$0; $50,000.** This is the answer. Cub Supply's gain is $90,000 - $40,000 = $50,000, an intercompany item deferred in 2026. At the end of 2027, Bear Co. sells the Cub Supply stock while still holding the land. The matching rule can no longer work, so the $50,000 is taken into account on the group's 2027 return.\n\n**$0; $90,000.** This takes the land's whole value into account. Cub Supply's gain is only the excess of the $90,000 value over its $40,000 basis. The $90,000 is the amount of the dividend, and the dividend itself stays excluded from Bear Co.'s income.\n\n**$50,000; $0.** This recognizes the gain at the distribution, as §311(b) would for a distribution of appreciated property to an outside shareholder. Between members, the distribution is an intercompany transaction, and the gain is deferred like a gain on an intercompany sale.\n\nBecause the accelerated $50,000 is Cub Supply's income in the group, it also increases Bear Co.'s basis in the Cub Supply stock before the sale, so the same gain is not taxed again in the stock sale.",
+      "followups": [
+        "What is Bear Co.'s basis in the land after the sale?",
+        "How does the $50,000 affect Bear Co.'s gain on the stock?",
+        "What if Bear Co. sold the land before the stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00321.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: a distribution of appreciated property between members is deferred like a sale, and a deferred item is accelerated when a member leaves.\n\nIn plain English, when Cub Supply hands land to its parent as a dividend, the group has not dealt with an outsider, so Cub Supply's built-in gain waits. It would normally wait until Bear Co. sells the land. But if Cub Supply is sold first, it will no longer be in the group when Bear Co. sells, and its gain could never be matched. So the gain is taken into account right before Cub Supply leaves.\n\nThe rules from the chapter:\n\n1. A gain on a distribution of property to another member is an intercompany item, deferred and taken into account under the matching and acceleration rules (not recognized under §311(b)).\n2. When the matching rule can no longer work, because S or B is leaving the group, the acceleration rule takes S's remaining deferred item into account immediately before the event.\n\n| Year | Event | Cub Supply's gain taken into account |\n|---|---|---:|\n| 2026 | Land distributed to Bear Co. | $0 |\n| 2027 | Cub Supply leaves the group | $50,000 |\n\nThe gain is reported on the group's 2027 return and raises Bear Co.'s basis in the Cub Supply stock before the stock sale. See [The Acceleration Rule](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-acceleration-rule).",
+      "followups": [
+        "How would a loss on the distribution be handled?",
+        "What if Bear Co. sold only 10% of the Cub Supply stock?",
+        "Does Bear Co. still exclude the $90,000 dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00321.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Cub Supply's gain on the distribution.** $90,000 - $40,000 = $50,000.\n2. **Decide 2026.** The land went to another member and stayed in the group: deferred, $0.\n3. **Look for a matching event in 2027.** Bear Co. still holds the land, so there is no sale to match.\n4. **Look for an accelerating event.** Bear Co. sells all of the Cub Supply stock at the end of 2027, so the seller leaves the group.\n5. **Accelerate.** The whole $50,000 is taken into account immediately before Cub Supply leaves, on the group's 2027 return.\n\nAnswer: $0; $50,000.\n\nIn a deferred gain question, check every year for two events: the property leaving the group (matching) and either member leaving (acceleration). Whichever comes first brings the gain in.",
+      "followups": [
+        "What if the land were worth $30,000 at distribution?",
+        "What if Bear Co. kept Cub Supply and sold the land?",
+        "What if the stock were sold on January 1, 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00321.mcq-explain-choices": 1,
+    "MCQ-TCP-00321.mcq-concept": 1,
+    "MCQ-TCP-00321.mcq-steps": 1
+  }
+}

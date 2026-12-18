@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01238",
+  "hash": "81d227494f92",
+  "answers": [
+    {
+      "id": "MCQ-REG-01238.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $0. Section 721 makes contributions of money or property tax free, but services are not property: a fully vested capital interest received for services is ordinary income at its fair market value, while a profits interest is generally not taxed when received.\n\n**$0; $0.** This treats both interests as if §721 covered them. Neither Casey nor Dana contributed cash or property. Casey received a share of Panda's existing capital for his work, which is compensation, just as if Panda had paid him cash.\n\n**$25,000; $0.** This measures Casey's income as 10% of Panda's $250,000 basis in its assets. The income is the fair market value of the interest he receives, $40,000 (10% of the $400,000 fair market value of Panda's assets), not his share of the partnership's basis.\n\n**$40,000; $0.** This is the answer. Casey's fully vested 10% capital interest is worth $40,000, so he has $40,000 of ordinary income. Dana's 5% interest is in future profits only, with no claim on existing capital, so she recognizes nothing now and is taxed on her share of profits as Panda earns them.\n\n**$40,000; $15,000.** Casey's amount is right, but this taxes Dana's profits interest at its appraised value. The appraisal is a fact the rule does not use: a profits interest is generally not taxed when received, whatever its projected profits are worth.\n\n| Partner | What was received | Tax on receipt |\n|---|---|---|\n| Casey | Fully vested capital interest | Ordinary income of $40,000 |\n| Dana | Profits interest only | Generally none |",
+      "followups": [
+        "What is Casey's outside basis in his new interest?",
+        "How does a profits interest differ from a capital interest?",
+        "What if Casey contributed appreciated equipment instead of services?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01238.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what §721 covers, and what happens when a partner contributes services instead of property.\n\n**The idea.** Joining a partnership with property is treated as a change in the form of an investment, so no gain or loss is recognized. Work is different. A partner who gets a share of the partnership's existing capital for services is being paid, and pay is income.\n\n**The rule.** Under §721, neither the partner nor the partnership recognizes gain or loss on a contribution of money or property in exchange for a partnership interest. A partner who receives a capital interest for services recognizes ordinary income equal to its fair market value when it is fully vested, as if the partnership had paid cash. A profits interest, a share only of future profits, is generally not taxed when received.\n\n**Applied here.** Casey contributes only services and receives a fully vested 10% capital interest worth $40,000, so he has $40,000 of ordinary income, measured by the value of the interest, not by Panda's $250,000 basis in its assets. Dana's interest gives her no share of existing capital, only of future profits, so she has no income on receipt despite the $15,000 appraisal. She will be taxed on her share of Panda's profits as they are earned.\n\nSee [Contributions to the partnership](/reg/taxation-of-entities/general-partnership#contributions-to-the-partnership).",
+      "followups": [
+        "Why is a contribution of appreciated property tax free?",
+        "Does Dana ever pay tax on her profits interest?",
+        "How would partnership liabilities affect Casey's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01238.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each partner by what was contributed.** Casey and Dana contribute no cash or property, so §721 does not apply to either; both are paid for services.\n2. **Classify each interest.** Casey's is a fully vested capital interest (10% of capital and profits). Dana's is a profits interest (future profits only, no share of existing capital).\n3. **Value Casey's capital interest.** Use fair market value: 10% × $400,000 = $40,000, which matches the stated $40,000. Panda's $250,000 basis in its assets is not used.\n4. **Apply the profits interest rule to Dana.** A profits interest is generally not taxed when received, so her income is $0. Ignore the $15,000 appraisal.\n5. **Answer.** Casey $40,000; Dana $0.\n\nExam habit: before computing anything on a formation question, ask whether each partner gave property or services.",
+      "followups": [
+        "What if Dana also received a share of existing capital?",
+        "How is Dana taxed on Panda's future profits?",
+        "Would contributing land instead change Casey's result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01238.mcq-explain-choices": 1,
+    "MCQ-REG-01238.mcq-concept": 1,
+    "MCQ-REG-01238.mcq-steps": 1
+  }
+}

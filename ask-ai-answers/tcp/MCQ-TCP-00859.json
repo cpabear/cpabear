@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00859",
+  "hash": "df3f7024275c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00859.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to have the trustee pay $6,000 to the church in March and withdraw $18,000 in December. A QCD is excluded from income and counts toward the RMD, but it can replace part of the RMD only if it comes before the RMD has been taken in cash, because the first dollars distributed in a year satisfy the RMD.\n\n**Withdraw $24,000, then a December QCD to the church.** The March withdrawal satisfies the whole RMD, so all $24,000 is taxable. The December QCD is still excluded, but it comes on top of the RMD rather than replacing part of it, so AGI includes $24,000.\n\n**Withdraw $18,000, then a December payment to a donor-advised fund.** A donor-advised fund cannot receive a QCD, even though its sponsor is a public charity. The $6,000 is a taxable distribution, and AGI again includes $24,000.\n\n**A March QCD to the church, then withdraw $18,000.** This is the answer. Marion is over 70½, the trustee pays a public charity directly, and the QCD counts toward the $24,000 RMD. Only the $18,000 taken in cash is in AGI.\n\n**Withdraw $24,000 and give $6,000 by check.** Cash withdrawn and then given is a taxable distribution followed by an ordinary gift. Marion takes the standard deduction, so the gift earns only the $1,000 non-itemizer deduction, which lowers taxable income but not AGI. AGI includes $24,000.\n\nLowering AGI is what makes the QCD better than a deduction: it can protect the senior deduction, keep Social Security benefits from becoming taxable, and keep MAGI under the NIIT threshold.",
+      "followups": [
+        "Does a QCD still help a client who itemizes?",
+        "Can a QCD go to a private foundation?",
+        "What is the annual QCD limit per owner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00859.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the qualified charitable distribution: what it is, why it beats a deduction, and how its timing works with the RMD.\n\nA QCD is a distribution from a traditional IRA that the trustee pays directly to a public charity, made on or after the date the owner reaches 70½. It is excluded from gross income rather than deducted, up to an annual limit per owner, and it counts toward the required minimum distribution. Because it lowers AGI, it helps even a client who takes the standard deduction, and it escapes the 0.5% floor and the percentage-of-AGI limits.\n\nThe rules are strict. The money must go from the trustee to the charity; cash withdrawn and then given is a taxable distribution followed by an ordinary gift. Donor-advised funds, supporting organizations, and most private foundations cannot receive a QCD. And because the first dollars distributed in a year satisfy the RMD, a QCD meant to cover part of the RMD must be made before the RMD is taken in cash.\n\nMarion's best plan follows those rules: the trustee pays the church $6,000 in March, which counts toward the $24,000 RMD, and Marion takes the other $18,000 later. AGI includes only $18,000. Every other plan leaves $24,000 in AGI.\n\nSee [Qualified Charitable Distributions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#qualified-charitable-distributions).",
+      "followups": [
+        "How does a QCD protect the senior deduction?",
+        "What if Marion were only 69?",
+        "Can a QCD reduce taxable Social Security benefits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00859.mcq-explain-choices": 1,
+    "MCQ-TCP-00859.mcq-concept": 1
+  }
+}

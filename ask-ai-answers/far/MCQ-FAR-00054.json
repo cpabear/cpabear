@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00054",
+  "hash": "315d8d45ab44",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00054.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. When fair value less costs to sell of a component held for sale rises, the increase is a gain, but only up to the losses previously recognized.\n\n**$0.** This applies the rule for assets held and used, whose impairment losses may not be reversed. A component held for sale is remeasured at each reporting date, and recoveries in fair value less costs to sell are recognized as gains, up to the earlier losses.\n\n**$40,000.** This recognizes only the part of the increase above the $900,000 carrying amount before the impairment: $940,000 - $900,000. That is exactly the part the limit excludes. The gain is the recovery of the earlier $120,000 loss.\n\n**$120,000.** This is the answer. Fair value less costs to sell rose from $780,000 to $940,000, an increase of $160,000. The gain is limited to the $120,000 impairment loss recognized in the third quarter, so the net assets return to $900,000.\n\n**$160,000.** This recognizes the whole increase, which would carry the division at $940,000, above its $900,000 carrying amount before the impairment. The limit prevents that.\n\n```journal\nDec 31, Year 2\nDr. Net assets of discontinued component[a] 120,000\nCr. Gain on recovery (discontinued operations)[g] 120,000\n```",
+      "followups": [
+        "What if fair value less costs to sell were only $850,000?",
+        "Why can't held-and-used impairments be reversed?",
+        "Where is the $120,000 gain reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00054.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a component held for sale is remeasured after an impairment.\n\nA component held for sale is measured at the lower of its carrying amount or fair value less costs to sell, and that measurement is updated at each reporting date. If the value falls, the company recognizes an impairment loss. If it later rises, the company recognizes a gain, but **only up to the cumulative losses previously recognized**. Because of the limit, the component can never be written up above its carrying amount before the impairment. Held for sale is \"lower of,\" never \"higher of.\"\n\nGrizzly's quarters:\n\n| Date | Fair value less costs to sell | Carrying amount | Gain (loss) |\n|---|---:|---:|---:|\n| Before impairment | | $900,000 | |\n| September 30, Year 2 | $780,000 | 780,000 | (120,000) |\n| December 31, Year 2 | 940,000 | 900,000 | 120,000 |\n\nFair value less costs to sell rose $160,000, but only $120,000 of losses have been recognized, so the fourth-quarter gain is $120,000. Both the loss and the gain are reported in discontinued operations. After the gain, the net assets are back at $900,000, the lower of their carrying amount before the impairment and their fair value less costs to sell. See [Measuring and Presenting the Results](/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results).",
+      "followups": [
+        "Is the gain reported net of tax?",
+        "What carrying amount does the division have after the gain?",
+        "Why is the gain limited to the earlier losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00054.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the increase in fair value less costs to sell.** $940,000 - $780,000 = $160,000.\n2. **Find the limit.** Gains are limited to the losses previously recognized: the $120,000 third-quarter impairment.\n3. **Take the smaller amount.** The lesser of $160,000 and $120,000 is $120,000.\n4. **Check the new carrying amount.** $780,000 + $120,000 = $900,000, the carrying amount before the impairment. It can go no higher.\n\nFourth-quarter gain in discontinued operations: $120,000.\n\nOn the exam, check whether the asset is held for sale or held and used before choosing $0. Held for sale allows recoveries up to the earlier write-downs; held and used allows none.",
+      "followups": [
+        "What if fair value less costs to sell fell to $700,000?",
+        "What if the third-quarter loss had been $200,000?",
+        "Does depreciation resume after the recovery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00054.mcq-explain-choices": 1,
+    "MCQ-FAR-00054.mcq-concept": 1,
+    "MCQ-FAR-00054.mcq-steps": 1
+  }
+}

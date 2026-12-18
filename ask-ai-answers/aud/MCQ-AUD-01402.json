@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01402",
+  "hash": "16259b8719b6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01402.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Internal control is a process carried out by people at every level.\" COSO defines internal control as a process, effected by the board of directors, management, and other personnel, that provides reasonable assurance about operations, reporting, and compliance objectives.\n\n**Policies in the control manual.** This treats internal control as a document. A manual can state policies, but COSO defines internal control as a process: what people actually do. A 300-page manual that no one follows is not internal control, however thorough it is.\n\n**Absolute assurance once well designed.** The definition promises reasonable assurance, never absolute. Even a well-designed system has inherent limitations: people make mistakes, two or more people can collude, management can override controls, and an entity will not spend more on a control than the risk it addresses is worth.\n\n**Only financial reporting objectives.** COSO groups objectives into three categories: operations, reporting, and compliance. A financial statement auditor cares mainly about internal control over financial reporting, but the framework itself is broader, and even its reporting category covers internal and external reporting, financial and nonfinancial.\n\n**A process carried out by people at every level.** This matches the definition. Internal control is effected by the board, management, and other personnel, each in a role: management designs and maintains it, the board oversees it, and employees perform controls in their daily work.\n\nTwo facts in the question do not change the answer. The board's approval of the manual does not make the manual the system, and the outside CPA firm that audits Polar is not part of Polar's internal control at all.",
+      "followups": [
+        "What are the three categories of COSO objectives?",
+        "Why can internal control give only reasonable assurance?",
+        "Who designs and maintains internal control at Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01402.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests COSO's definition of internal control, which packs several ideas into one sentence.\n\nThe idea in plain English: internal control is something people do, all the time, to give an entity a good chance of meeting its goals. It is not a binder on a shelf, and it is not a guarantee.\n\nThe rule: COSO defines internal control as a process, effected by an entity's board of directors, management, and other personnel, designed to provide reasonable assurance regarding the achievement of objectives relating to operations, reporting, and compliance. Each part does work:\n\n- **A process.** Internal control is ongoing activity, not a policy manual.\n- **Effected by people.** The board, management, and other personnel carry it out, at every level.\n- **Reasonable assurance.** Mistakes, collusion, management override, and cost limits mean no system gives absolute assurance.\n- **Three categories of objectives.** Operations, reporting, and compliance.\n\nApplied to Polar: the 300-page manual is a tool the process uses, not the process itself. A well-designed system still gives only reasonable assurance. And the framework reaches beyond financial reporting to operations and compliance. The only statement that fits every part of the definition is that internal control is a process carried out by people at every level.\n\nThe chapter sets out the definition and the three objective categories in [What Internal Control Is](/aud/internal-control/coso-framework#what-internal-control-is).",
+      "followups": [
+        "Does safeguarding assets fall under operations or reporting?",
+        "Why does the auditor care about some operations controls?",
+        "Is the external auditor part of Polar's internal control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01402.mcq-explain-choices": 1,
+    "MCQ-AUD-01402.mcq-concept": 1
+  }
+}

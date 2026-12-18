@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00157",
+  "hash": "6e18414c8afa",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00157.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a system-assigned key, with SSN stored once as a `UNIQUE` field. With a surrogate EmployeeID as the primary key, Payroll, Benefits, and TimeCards would refer to EmployeeID, and the SSN would appear only in the employee's own row. Correcting it would change one value.\n\n**A composite primary key of SSN and the employee's name.** SSN would still be part of the key, and the whole key would still be copied into every table that refers to an employee. The correction would touch every row it touches now, and the name adds a second field that can change.\n\n**SSN declared `NOT NULL` and `UNIQUE` in every table that holds it.** In Payroll and TimeCards this would be wrong: those tables hold many rows for each employee, so `UNIQUE` would refuse every paycheck and time card after the first. And SSN would still be copied into every table.\n\n**A `CHECK` constraint requiring SSN to have nine digits.** Two reversed digits still make nine digits, so the check passes. A format check also does nothing about where the key is copied.\n\n**A system-assigned key, with SSN stored once as a `UNIQUE` field.** This is the answer. A surrogate key means nothing outside the system, so it never needs correcting. The other tables carry EmployeeID, and the SSN sits once in Employees, declared `UNIQUE` so the same person cannot be set up twice. The design also keeps a confidential number out of every payroll, benefits, and time record.\n\nNatural keys make poor primary keys for exactly this reason: they can change, and changing a primary key means changing every foreign key that points to it.",
+      "followups": [
+        "Why is copying the SSN into payroll tables a risk?",
+        "What does ON UPDATE CASCADE do for a changed key?",
+        "Would a surrogate key alone stop hiring someone twice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00157.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why natural keys make poor primary keys.\n\nA natural key means something outside the system, like an SSN. A surrogate key is a number the system assigns that means nothing except \"this record.\" The chapter gives three reasons natural keys make poor primary keys:\n\n1. **They can change**, and changing a primary key means changing every foreign key that points to it.\n2. **They can be missing** when the record is created, such as a new vendor whose Form W-9 has not arrived.\n3. **Some are confidential.** An SSN used as the employee key is copied into every payroll and benefits table that refers to an employee.\n\nGrizzly's design shows the first and third at once. The SSN is the key of Employees, so Payroll, Benefits, and TimeCards each carry it as a foreign key. One keying error now has to be fixed in Employees and in thousands of rows in three other tables.\n\nThe fix is to separate identity from meaning:\n\n| Field | Role | Where it appears |\n|---|---|---|\n| EmployeeID | Surrogate primary key | Employees, and as the foreign key in every related table |\n| SSN | `UNIQUE` field | Employees only |\n\nThe surrogate key never needs correcting, the SSN is fixed in one row, and `UNIQUE` still keeps the same person from being set up twice. That is why the design that confines the correction is a system-assigned key, with SSN stored once as a `UNIQUE` field.",
+      "followups": [
+        "Why do most accounting systems use surrogate keys?",
+        "Should the SSN field also be NOT NULL?",
+        "Does a surrogate key by itself stop duplicate employees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00157.mcq-explain-choices": 1,
+    "MCQ-ISC-00157.mcq-concept": 1,
+    "MCQ-ISC-00157.mcq-remember": 1
+  }
+}

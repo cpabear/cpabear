@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00504",
+  "hash": "9f6c402fe717",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00504.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $70,000. Alex alone owns exactly 80% of Bear Co. after the exchange, so §351 applies, and he recognizes gain only to the extent of the $20,000 of cash boot.\n\n**$0; $50,000.** This treats the cash as tax-free and only subtracts it from basis: $70,000 - $20,000 = $50,000. In a §351 exchange, boot is taxed to the extent of the realized gain, and the gain recognized is then added back to basis.\n\n**$20,000; $50,000.** This recognizes the gain on the cash but leaves it out of basis. Stock basis is the basis of the property transferred, less boot, plus gain recognized, so the $20,000 subtracted for the cash comes back in: $70,000 - $20,000 + $20,000 = $70,000.\n\n**$20,000; $70,000.** This is the answer. Alex realizes $100,000 of stock + $20,000 of cash - $70,000 basis = $50,000 of gain, but recognizes only the lesser of that gain and the boot, $20,000. His stock basis is $70,000 - $20,000 + $20,000 = $70,000.\n\n**$50,000; $100,000.** This treats the exchange as fully taxable, with the stock taking its $100,000 value as basis, as if Dana's shares defeated control. Dana's 20 shares count in the 100 shares outstanding but not toward the transferors' 80%, and Alex alone owns 80 of 100. Exactly 80% is enough.\n\nDana is not a transferor because she contributed only services, not property. She reports $25,000 of ordinary income for her shares, and Bear Co.'s basis in the equipment is $70,000 + $20,000 = $90,000.",
+      "followups": [
+        "What if Dana had received 21 shares?",
+        "What if Dana had contributed property for her shares?",
+        "What if Alex had also received Bear Co. bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00504.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two main rules of a §351 formation: the 80% control test and the treatment of boot.\n\n**Control.** A transfer of property for stock is tax-free only if the transferors own at least 80% of the voting power, and 80% of the shares of each other class, immediately afterward. Exactly 80% is enough. A person who receives stock only for services is not a transferor of property: those shares count in the total outstanding but not toward the 80%.\n\n**Boot.** Cash or other property received along with the stock is boot. The transferor recognizes gain equal to the lesser of the boot and the realized gain, and never recognizes a loss.\n\n**Basis.** Stock basis = basis of property transferred - boot received + gain recognized. The corporation's basis in the property = the transferor's basis + gain recognized.\n\n| Alex's exchange | Amount |\n|---|---:|\n| Amount realized: $100,000 stock + $20,000 cash | $120,000 |\n| Realized gain: $120,000 - $70,000 | $50,000 |\n| Gain recognized: lesser of $50,000 and $20,000 boot | $20,000 |\n| Stock basis: $70,000 - $20,000 + $20,000 | $70,000 |\n| Bear Co.'s basis in the equipment: $70,000 + $20,000 | $90,000 |\n\nAlex owns 80 of the 100 shares, exactly 80%, so control is met even though Dana is not a transferor. That gives $20,000 of gain and a $70,000 stock basis. The other $30,000 of realized gain is deferred through the stock's basis. See [C Corporation (§351)](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation-351).",
+      "followups": [
+        "Does §351 apply to investors joining an existing corporation?",
+        "How is Dana taxed on her 20 shares?",
+        "What if the equipment were subject to a mortgage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00504.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test control.** Dana received her shares only for services, so she is not a transferor. Alex owns 80 of the 100 shares outstanding, exactly 80%, which meets the test. §351 applies.\n2. **Find the amount realized.** $100,000 of stock + $20,000 of cash = $120,000.\n3. **Find the realized gain.** $120,000 - $70,000 = $50,000.\n4. **Find the recognized gain.** The lesser of the realized gain and the boot: $20,000.\n5. **Find Alex's stock basis.** $70,000 basis - $20,000 boot + $20,000 gain = $70,000.\n\nAnswer: $20,000; $70,000.\n\nOn the exam, count service-only shares in the denominator and leave them out of the numerator. Here 80 of 100 is exactly 80%; one more share to Dana would have made the whole exchange taxable to Alex.",
+      "followups": [
+        "What if Alex received $60,000 of cash instead?",
+        "What if the equipment's basis were $130,000?",
+        "How would the answer change for a partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00504.mcq-explain-choices": 1,
+    "MCQ-TCP-00504.mcq-concept": 1,
+    "MCQ-TCP-00504.mcq-steps": 1
+  }
+}

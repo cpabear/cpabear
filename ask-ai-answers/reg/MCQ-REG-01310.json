@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01310",
+  "hash": "a5a5317d44ad",
+  "answers": [
+    {
+      "id": "MCQ-REG-01310.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to move the wages to line 7 and attach Form 1125-E. The shareholders were paid wages through payroll, so nothing is missing; the draft simply reports those wages on the wrong line.\n\n**Move the wages to line 7 and attach Form 1125-E.** Wages paid to shareholder-officers are compensation of officers, line 7, not salaries and wages, line 8. Bear's total receipts of $1,400,000 are above $500,000, so Form 1125-E, Compensation of Officers, must be attached. Ordinary business income does not change, because both lines are deductions.\n\n**Reclassify part of the distributions.** This is the right worry for an S corporation whose working shareholders take no wages, but it is not this case. Bear's shareholders already received $150,000 of W-2 wages. And even when no wages were paid, the reviewer cannot create wages on the return; the issue is raised with the client.\n\n**Report guaranteed payments.** Guaranteed payments belong to partnerships. A shareholder who works for an S corporation is its employee, paid wages through payroll that are deducted on page 1.\n\n**Leave the wages on line 8.** Ordinary business income does come out the same either way. But line 7 is where the IRS looks for reasonable compensation, and the message appeared because officer compensation showed zero next to distributions. Leaving the wages on line 8 keeps a return that looks as though the owners took only distributions.\n\nThe message deserves a careful reading: it signals either a mapping error, as here, or a real reasonable compensation problem when no wages were paid at all.",
+      "followups": [
+        "What if the shareholders had received no wages at all?",
+        "Where does an S corporation report distributions?",
+        "Are shareholder wages W-2 wages for the QBI deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01310.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a reviewer responds when software flags distributions alongside zero officer compensation on Form 1120-S.\n\nThe idea: an S corporation must pay shareholders who work in the business reasonable compensation through payroll before it makes distributions to them. The IRS looks for that compensation on line 7, compensation of officers. When line 7 is zero and distributions appear, the software asks the reviewer to check. Sometimes the wages were paid and sit on the wrong line; sometimes they were never paid.\n\nThe rule: shareholder-officers' wages go on line 7, with Form 1125-E attached when total receipts are $500,000 or more, and distributions go on Schedule K, line 16d. Moving wages between lines 7 and 8 does not change ordinary business income. If no wages were paid at all, the return cannot invent them, and the reviewer raises the reasonable compensation issue with the client.\n\nApplied to Bear: the payroll records show $150,000 of W-2 wages to the two shareholder-officers, mapped to line 8. That is a mapping error. Move the $150,000 to line 7 and attach Form 1125-E, since Bear's $1,400,000 of total receipts is above $500,000. Ordinary business income stays the same.\n\nThe chapter works the same message in the Cub Supply [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution).",
+      "followups": [
+        "Can the IRS recharacterize distributions as wages?",
+        "How are a more-than-2% shareholder's health premiums reported?",
+        "Does moving the wages change Schedule K, line 18?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01310.mcq-explain-choices": 1,
+    "MCQ-REG-01310.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00494",
+  "hash": "e29cd10cc3fc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00494.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is selling and administrative expense; cost of sales. Amortization of internal-use software follows the function the software supports, and the expense-reporting system supports administration. Amortization of software sold to customers is charged to cost of sales or a similar expense.\n\n**Cost of sales; selling and administrative expense.** This reverses the two. The expense-reporting system produces nothing Bear sells, so its amortization is not a cost of sales; the tax product is what Bear sells, so its amortization is.\n\n**Research and development expense; cost of sales.** The tax product half is right, but amortization of internal-use software is not research and development. Bear is using a finished system to run its administration, so the amortization follows that function.\n\n**Selling and administrative expense; research and development expense.** The expense-reporting half is right, but research and development expense holds only the costs a seller incurs before technological feasibility. Once costs are capitalized, their amortization is charged to cost of sales or a similar expense.\n\n**Selling and administrative expense; cost of sales.** This is the answer: each amortization follows what the software does for Bear, running the office or being sold.",
+      "followups": [
+        "Where does internal-use software appear on the balance sheet?",
+        "What if the internal system ran Bear's factory?",
+        "Is the tax product's asset current or noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00494.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where software amortization appears on the income statement. The idea is that amortization goes wherever the software's benefit goes: a system that runs the office is an office cost, and a product that is sold is a cost of the product.\n\nThe rule, by kind of software:\n\n| | Internal use (ASC 350-40) | Software to be sold (ASC 985-20) |\n|---|---|---|\n| Balance sheet | With intangible assets or with property and equipment | Usually a separate noncurrent asset |\n| Amortization | Follows the function the software supports, such as selling and administrative expense | Cost of sales or a similar expense |\n\nResearch and development expense is not an amortization line for either kind. It holds the costs a seller incurs before technological feasibility, which were never capitalized. Impairment losses on either kind are reported in operating income.\n\nBear's expense-reporting system supports its administrative staff, so its amortization is selling and administrative expense. The tax preparation product is sold to customers, so its amortization is cost of sales. See [Presentation](/bar/technical-accounting-assets-and-revenue/internally-developed-software#presentation).",
+      "followups": [
+        "Are duplication costs also part of cost of sales?",
+        "Where are impairment losses on software reported?",
+        "Which costs end up in R&D expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00494.mcq-explain-choices": 1,
+    "MCQ-BAR-00494.mcq-concept": 1,
+    "MCQ-BAR-00494.mcq-remember": 1
+  }
+}

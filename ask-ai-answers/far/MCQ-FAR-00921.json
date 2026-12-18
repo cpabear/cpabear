@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00921",
+  "hash": "2678c0af005b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00921.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Reverse it against revenue and report it to the controller.\" The entry has no invoice behind it, no match in the subledger, and the customer was billed at the contract price, so the $600 of receivables and revenue is unsupported. How it got there is a second problem, and a control finding.\n\n**Enter a matching charge in the customer's subledger account.** This makes the two records agree by making both wrong. The customer owes nothing more, so the subledger is right and the ledger is wrong.\n\n**Leave the entry, since it is far below materiality.** Size is not the only test. The entry is unsupported revenue, and it shows that someone outside accounting can post directly to a control account and to revenue. The $40,000 materiality figure is there to tempt this choice.\n\n**Reverse it against revenue and report it to the controller.** This is the answer. The entry has no support, so the receivable and the revenue are reversed. Because the sales manager could post it, it is also a control finding to report.\n\n**Reverse it to credit loss expense, as an uncollectible balance.** The $600 was never owed, so it is not a credit loss. Charging it to expense would leave $600 of unsupported revenue in place and overstate credit losses.\n\n```journal\nDec 31, Year 2\nDr. Sales revenue[r] 600\nCr. Accounts receivable[a] 600\n```",
+      "followups": [
+        "Why are manual control account entries the first place to look?",
+        "What if the customer had agreed to the price change?",
+        "Who should be allowed to post to a control account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00921.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A subledger and its control account should receive the same transactions, so a difference often comes from a manual journal entry posted directly to the control account. Such entries bypass the subledger, and the chapter makes them the first place to look when a difference appears.\n\nOnce found, the entry is classified like any other difference. The record that matches the source documents is right. Here the customer was billed at the contract price, no invoice supports the $600, and the customer's subledger account shows no charge, so the subledger is right and the ledger is wrong. A ledger error is corrected in the ledger, against the accounts the entry hit:\n\n```journal\nDec 31, Year 2\nDr. Sales revenue[r] 600\nCr. Accounts receivable[a] 600\n```\n\nThe second half of the answer comes from the chapter's point that a difference is judged on more than size. The $600 is far below the $40,000 materiality, but the entry shows that someone outside accounting, the sales manager, could post directly to a control account and to revenue. That is a control deficiency, and it is reported to the controller, not only corrected. In the chapter's Polar Co. exercise, an identical \"pricing correction\" by the sales manager is handled the same way.\n\nThe other responses fail for clear reasons: a matching subledger charge makes both records wrong, and leaving the entry or charging credit loss expense keeps $600 of unsupported revenue in place. See [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings-1).",
+      "followups": [
+        "How would the reversal affect gross profit?",
+        "Why does materiality not settle this question?",
+        "What other clues point to a control deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00921.mcq-explain-choices": 1,
+    "MCQ-FAR-00921.mcq-concept": 1,
+    "MCQ-FAR-00921.mcq-remember": 1
+  }
+}

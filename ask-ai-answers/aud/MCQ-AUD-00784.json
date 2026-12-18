@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00784",
+  "hash": "076ac20e1ca0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00784.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as a supplement to the lawyer's reply that does not replace it. Management's representation and the lawyer's independent corroboration serve different purposes, and the auditor needs both.\n\n**As a replacement if the lawyer does not respond.** Management's word cannot substitute for independent corroboration. If the lawyer does not reply, the auditor follows up, and a refusal to furnish the information is a scope limitation.\n\n**As a supplement that does not replace the lawyer's reply.** This is the answer. The representation states that management has disclosed all known actual or possible litigation and claims and that they are properly accounted for and disclosed. The lawyer's reply corroborates that information from a source outside management.\n\n**As needed only if the lawyer reports a probable loss.** The representation is obtained in every audit and covers all known actual or possible litigation and claims, whatever their likely outcome.\n\n**As unnecessary once the lawyer replies.** The lawyer's reply covers only the matters that lawyer handles. Management's representation covers every known matter and is obtained whether or not the lawyer replies.\n\nGrizzly's representation is useful evidence, but the auditor still needs the lawyer's reply before dating the report.",
+      "followups": [
+        "What if the lawyer never responds to the letter?",
+        "What else does the representation letter say about litigation?",
+        "How current must the lawyer's reply be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00784.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how management's written representations about litigation relate to the lawyer's response.\n\nIn plain English, the auditor wants two kinds of evidence about legal matters: management's statement that it has told the auditor everything, and an independent source that corroborates what management said. One cannot stand in for the other.\n\n| Evidence | What it covers | What it provides |\n|---|---|---|\n| Management's representation letter | All known actual or possible litigation and claims, and that they are properly accounted for and disclosed | Management's own statement, obtained in every audit |\n| Lawyer's response to the letter of audit inquiry | The matters that lawyer handles | Independent corroboration, sent directly to the auditor |\n\nThe representation is broader, since it covers every matter management knows of, but it comes from the party whose information the auditor is testing. The lawyer's response is narrower but independent. So the representations supplement the lawyer's response; they do not replace it.\n\nFor Grizzly, the signed representation does not let the auditor stop waiting for outside counsel. The auditor follows up with the lawyer and needs both before dating the report. If the lawyer refused to furnish the information, that would be a scope limitation. See [Management's Written Representations](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#managements-written-representations).",
+      "followups": [
+        "What if a lawsuit turns up that management never listed?",
+        "Do the representations cover unasserted claims too?",
+        "Why isn't management's word enough on its own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00784.mcq-explain-choices": 1,
+    "MCQ-AUD-00784.mcq-concept": 1,
+    "MCQ-AUD-00784.mcq-remember": 1
+  }
+}

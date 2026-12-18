@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00597",
+  "hash": "045c8589bf5a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00597.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the rejected password guesses for an administrator account. Under the Trust Services Criteria, a security event must arise from actual or attempted unauthorized access or use, and guessing passwords is attempted unauthorized access, even though every attempt failed.\n\n**An employee signs in with her own password.** Under the general definition, a user logging in is an event, because any observable occurrence that may be relevant to security counts. But the question asks about the TSC's narrower definition, and authorized use by an employee does not arise from unauthorized access or use.\n\n**Guessed passwords for an administrator account are rejected.** This is the answer. Someone tried to get in without authorization, and success would have impaired the confidentiality or integrity of systems. The TSC's definition covers occurrences that impair or could impair those properties, so a failed attempt qualifies. Whether it also becomes an incident depends on whether it requires action to protect information assets, which Polar evaluates under CC7.3.\n\n**A worn-out disk fails and is rebuilt from parity.** A hardware failure affects availability, so it would be relevant to security in the general sense. But it does not arise from actual or attempted unauthorized access or use, so it falls outside the TSC's definition.\n\n**A power outage shuts down a branch's servers for an hour.** The outage affects availability too, but nothing about it involves unauthorized access or use. However disruptive, it is not a TSC security event.\n\nThe question turns on the source of the occurrence, not its effect. Two of the wrong choices have real availability effects; the right one has none, because the guesses were rejected.",
+      "followups": [
+        "When would the password guesses become a security incident?",
+        "Which criterion covers evaluating events like this one?",
+        "How does the general definition of an event differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00597.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between the general definition of a security event and the narrower one in the AICPA's Trust Services Criteria, which a SOC 2 examination uses.\n\nThe two definitions draw the circle in different places:\n\n| Source | Security event means | Includes a disk failure? | Includes rejected password guesses? |\n|---|---|---|---|\n| General definition | Any observable occurrence in a system or network that may be relevant to security | Yes | Yes |\n| Trust Services Criteria | An occurrence, arising from actual or attempted unauthorized access or use, that impairs or could impair the availability, integrity, or confidentiality of information or systems | No | Yes |\n\nThe TSC add a condition about the cause: the occurrence must come from actual or attempted unauthorized access or use. Effects alone are not enough. An attempt counts even if it fails, because the definition reaches occurrences that could impair security, not only ones that did.\n\nUnder the TSC, a security incident is the next step up: \"a security event that requires action on the part of an entity in order to protect information assets and resources.\"\n\nAt Polar, the employee's own sign-in is authorized, so there is no unauthorized access. The disk failure and the power outage impair availability, but neither arises from unauthorized access or use. The rejected guesses for an administrator account are attempted unauthorized access that could have compromised the system, so they are a security event under the TSC. Whether they are also an incident is a separate question for Polar's CC7.3 evaluation. See [Security Events and Security Incidents](/isc/confidentiality-privacy-and-incident-response/incident-response#security-events-and-security-incidents).",
+      "followups": [
+        "What turns a TSC security event into an incident?",
+        "Would a successful guess change how Polar treats it?",
+        "What does CC7.2 require of the entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00597.mcq-explain-choices": 1,
+    "MCQ-ISC-00597.mcq-concept": 1,
+    "MCQ-ISC-00597.mcq-remember": 1
+  }
+}

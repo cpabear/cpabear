@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01174",
+  "hash": "8ee2880be3e6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01174.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Sun Bear's controls are needed, with Polar's, to meet the criteria. That is the test DC7 applies: a vendor is a subservice organization when its controls are necessary, with the service organization's, to meet the commitments and requirements.\n\n**Sun Bear covers more than half of the hours in every week.** The 118 of 168 hours (70.2%) show how heavily Polar relies on Sun Bear, but DC7 does not turn on a share of time. A vendor whose controls were necessary for only a few hours a week would still be a subservice organization, and one that worked many hours on something unrelated to the criteria would not.\n\n**Polar reviews Sun Bear's SOC 2® report each year.** That review is Polar's monitoring of Sun Bear. Once Sun Bear is a subservice organization, DC7 asks the description to cover that monitoring. The review does not make Sun Bear one.\n\n**Its controls are needed, with Polar's, to meet the criteria.** This is the answer. Sun Bear triages alerts and escalates incidents within 30 minutes for most of the week. Without that, Polar could not meet the monitoring and incident criteria (CC7.2 and CC7.3) or its availability commitment, whatever management calls Sun Bear.\n\n**Every vendor with access to Polar's systems must be disclosed.** DC7 does not reach every vendor. It covers only those whose controls are necessary, with the service organization's, to meet the commitments and requirements.\n\nUnder the carve-out method, the description then gives Sun Bear's services, the criteria its controls are intended to meet, the CSOCs (such as escalating incidents within 30 minutes), and Polar's monitoring of Sun Bear.",
+      "followups": [
+        "What CSOCs should Polar list for Sun Bear?",
+        "How should Polar describe its monitoring of Sun Bear?",
+        "What if Polar refused to disclose Sun Bear at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01174.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a vendor is a subservice organization that the description must present under DC7.\n\nThe idea: users of a SOC 2® report need to know which outside parties their security and availability depend on. A vendor matters to the description not because of its size, its hours, or its contract, but because the service organization's controls do not work without its controls.\n\nThe rule: DC7 applies when a subservice organization's controls are necessary, with the service organization's, to meet the service commitments and system requirements. Under the carve-out method, the description gives the nature of the subservice organization's services, each applicable criterion intended to be met by its controls, the complementary subservice organization controls (CSOCs), and the service organization's own monitoring of it.\n\nApplied here: Polar's draft says its own team monitors alerts around the clock, but Sun Bear covers 118 of the 168 hours in each week, triaging alerts and escalating incidents within 30 minutes. Polar's monitoring and incident criteria, CC7.2 and CC7.3, and its availability commitment depend on Sun Bear doing that, so Sun Bear is a subservice organization. The fix reaches more than one row of the worksheet: DC7 gains Sun Bear with its CSOCs and Polar's monitoring, such as the annual review of Sun Bear's report; DC3 must show Sun Bear's role among the people who run the system; and DC5 must say who performs the monitoring controls.\n\nSee the case's [Solution](/isc/soc-engagements/evaluating-the-system-description#solution).",
+      "followups": [
+        "Why does omitting Sun Bear risk an adverse opinion?",
+        "What is the difference between a CSOC and a CUEC?",
+        "Does the carve-out method mean Sun Bear's controls go untested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01174.mcq-explain-choices": 1,
+    "MCQ-ISC-01174.mcq-concept": 1
+  }
+}

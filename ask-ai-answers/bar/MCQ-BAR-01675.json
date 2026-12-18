@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01675",
+  "hash": "e1e72c1d7621",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01675.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000; $9,200,000. GASB 54 has no separate class for stabilization arrangements: they are restricted, committed, or else unassigned, depending on the source of the constraint.\n\n**$0; $10,200,000.** This leaves the state-required reserve in unassigned, as if a stabilization amount could at most be committed. A stabilization amount is restricted when an outside party or enabling legislation imposes the constraint. State law is the law of another government, an external constraint, so the $1,000,000 is restricted.\n\n**$1,000,000; $8,500,000.** This gets restricted right but treats the finance director's $700,000 as assigned. A finance director with delegated authority can normally assign fund balance, but a stabilization amount that fails the restricted and committed tests cannot be assigned. In the general fund, it is unassigned.\n\n**$1,000,000; $9,200,000.** This is the answer. Restricted is the state-required reserve, $1,000,000. Unassigned is $12,000,000 - $300,000 nonspendable - $1,000,000 restricted - $1,500,000 committed = $9,200,000, which includes the finance director's $700,000.\n\n**$1,000,000; $9,500,000.** This forgets the $300,000 of supplies inventories. Inventories are not in spendable form, so that part of fund balance is nonspendable, not unassigned.\n\n| Item | Classification |\n|---|---|\n| Inventories, $300,000 | Nonspendable |\n| State-required reserve, $1,000,000 | Restricted |\n| Fire station ordinance, $1,500,000 | Committed |\n| Finance director's shortfall reserve, $700,000 | Unassigned |\n| Everything else | Unassigned |",
+      "followups": [
+        "When is a stabilization amount committed?",
+        "What must the notes say about stabilization arrangements?",
+        "Could the finance director assign fund balance for other purposes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01675.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how GASB 54 classifies stabilization arrangements, the rainy-day reserves many governments keep.\n\nThe idea: a reserve for emergencies or revenue shortfalls feels special, but GASB 54 does not give it a class of its own. It is sorted by who imposed the constraint, like any other fund balance, with one twist: it is never assigned.\n\nThe rule:\n\n- **Restricted** if an outside party or enabling legislation imposes the constraint, such as another government's laws.\n- **Committed** only if the highest decision-making authority set it aside by formal action, such as an ordinance, and that action spells out specific circumstances for spending it that are not expected to occur routinely.\n- **Otherwise unassigned** in the general fund. A stabilization amount that meets neither test is not assigned, even if an official with delegated authority set it aside.\n\nThe notes describe each arrangement: its authority, the requirements for adding to it, and the conditions for spending it.\n\nApplied to Bear City: the reserve that state law requires is restricted, $1,000,000. The finance director's shortfall reserve was not set aside by the council's formal action, so it is not committed, and it cannot be assigned, so its $700,000 stays in unassigned. The fire station amount is an ordinary commitment, and the inventories are nonspendable. Unassigned is $12,000,000 - $300,000 - $1,000,000 - $1,500,000 = $9,200,000.\n\nSee [Stabilization Arrangements](/bar/governmental-financial-statements/governmental-funds-financial-statements#stabilization-arrangements) in the chapter.",
+      "followups": [
+        "Why is a budget-gap reserve not committed?",
+        "Who can remove a commitment of fund balance?",
+        "How would a natural disaster reserve be classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01675.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each listed item.** Inventories, $300,000: nonspendable. State-required reserve, $1,000,000: restricted, because another government's law imposes it. Fire station, $1,500,000: committed by ordinance. Finance director's shortfall reserve, $700,000: unassigned, because a stabilization amount cannot be assigned.\n2. **Total the constrained amounts.** $300,000 + $1,000,000 + $1,500,000 = $2,800,000.\n3. **Compute unassigned.** $12,000,000 - $2,800,000 = $9,200,000.\n4. **Pair the answers.** Restricted $1,000,000; unassigned $9,200,000.\n\nOn the exam, run any rainy-day reserve through a three-way test: restricted, committed, or unassigned, never assigned.",
+      "followups": [
+        "What if the council had set aside the shortfall reserve by ordinance?",
+        "What does committed fund balance total here?",
+        "How much fund balance is assigned here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01675.mcq-explain-choices": 1,
+    "MCQ-BAR-01675.mcq-concept": 1,
+    "MCQ-BAR-01675.mcq-steps": 1
+  }
+}

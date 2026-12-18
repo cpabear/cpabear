@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00866",
+  "hash": "94f9ff013010",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00866.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.0%. Dividend yield is dividends per common share divided by the market price per share, and the question asks for the yield at the year-end price: $0.80 ÷ $40 = 2.0%.\n\n**2.0%.** This is the answer. An investor buying the stock at $40 would receive $0.80 a year in dividends, a 2.0% cash return on the price.\n\n**2.5%.** This divides by the $32 low price for the year: $0.80 ÷ $32. The question asks for the yield at the year-end price, the price an investor would pay now.\n\n**7.5%.** This divides EPS by the price: ($900,000 ÷ 300,000) ÷ $40 = $3.00 ÷ $40. That is the earnings yield, the inverse of the P/E ratio. The dividend yield uses dividends per share.\n\n**26.7%.** This divides dividends per share by EPS: $0.80 ÷ $3.00. That is the dividend payout ratio. The dividend yield compares dividends with the market price, not with earnings.\n\nThe three ratios tie together: the payout ratio of 26.7% divided by the P/E ratio of $40 ÷ $3.00 = 13.3 gives the 2.0% dividend yield.",
+      "followups": [
+        "Why use the year-end price rather than the low?",
+        "Why do growth companies usually have low dividend yields?",
+        "How does the P/E ratio relate to dividend yield?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00866.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The dividend yield answers an investor's question: how much cash income does each dollar invested in the shares return? It compares the dividend with what the shares cost, the market price, rather than with what the company earned.\n\nDividend yield = dividends per common share ÷ market price per common share\n\nThe price is the current market price, usually the price at the end of the period when a question gives several. Panda's stock traded as low as $32, but an investor buying at year-end pays $40, so the yield is $0.80 ÷ $40 = 2.0%.\n\nThree per-share ratios share their parts, so it helps to keep them apart:\n\n| Ratio | Formula | Panda |\n|---|---|---:|\n| Dividend payout ratio | Dividends per share ÷ EPS | $0.80 ÷ $3.00 = 26.7% |\n| P/E ratio | Market price ÷ EPS | $40 ÷ $3.00 = 13.3 |\n| Dividend yield | Dividends per share ÷ market price | $0.80 ÷ $40 = 2.0% |\n\nEPS is $900,000 ÷ 300,000 = $3.00, since Panda has no preferred stock. Because the yield is dividends over price, it equals the payout ratio divided by the P/E ratio: 26.7% ÷ 13.3 = 2.0%. A company with a high P/E, which investors expect to grow, usually has a low yield; a mature company that pays out most of its earnings usually has a higher one. See [Dividend Yield](/far/specialized-reporting/financial-ratio-analysis#dividend-yield).",
+      "followups": [
+        "What happens to the yield if the stock price falls?",
+        "How would a higher payout ratio change the yield?",
+        "Why doesn't net income enter the dividend yield directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00866.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the dividend per share.** $0.80.\n2. **Pick the right price.** The question asks for the year-end price, $40. The $32 low is a distractor.\n3. **Divide.** $0.80 ÷ $40 = 2.0%.\n4. **Check with the other ratios, if time allows.** EPS is $900,000 ÷ 300,000 = $3.00, the payout ratio is $0.80 ÷ $3.00 = 26.7%, and the P/E ratio is $40 ÷ $3.00 = 13.3. Then 26.7% ÷ 13.3 = 2.0%.\n\nOn the exam, the two ratios with dividends on top differ only in the bottom: the payout ratio uses EPS, and the yield uses the price. Ask which question the ratio answers, a share of earnings or a return on an investment, and the denominator follows.",
+      "followups": [
+        "What if the stock closed the year at $50?",
+        "What if Panda raised its dividend to $1.00 a share?",
+        "How would preferred stock change Panda's EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00866.mcq-explain-choices": 1,
+    "MCQ-FAR-00866.mcq-concept": 1,
+    "MCQ-FAR-00866.mcq-steps": 1
+  }
+}

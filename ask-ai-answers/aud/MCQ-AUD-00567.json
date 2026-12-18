@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00567",
+  "hash": "f9c58cdbd7aa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00567.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is major suppliers during the year, even those with zero recorded balances. The auditor's concern is that Panda understated its payables, so the assertion at risk is completeness, and the selection has to start from a source that would include liabilities missing from Panda's records.\n\n**Major suppliers, even those with zero balances.** This is the answer. A vendor that sold a lot to Panda during the year but shows a small or zero balance at year-end is exactly where an unrecorded liability would hide. Selecting by volume of business, rather than by recorded balance, reaches those vendors. The requests usually ask the vendor to state what Panda owes (a blank form) rather than agree to Panda's figure.\n\n**Vendors with the largest recorded balances.** Starting from the largest recorded balances tests existence: whether the amounts Panda recorded are real. A liability that was never recorded is not on the listing, so it cannot be selected from it.\n\n**A random sample from the year-end listing.** Randomness does not fix the direction of the test. Any sample drawn from the listing starts with recorded amounts, so it cannot reveal liabilities missing from it.\n\n**Vendors whose balances agree with their monthly statements.** These balances already have outside support, so confirming them adds little, and the selection still starts from recorded amounts rather than from the suppliers Panda deals with.\n\nThe loan renewal explains why management might want a better current ratio. It points the auditor toward understatement, which is why completeness is the assertion to test.",
+      "followups": [
+        "Why is a blank form preferred for payables confirmations?",
+        "What is the search for unrecorded liabilities?",
+        "How does testing existence differ from testing completeness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00567.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the direction of testing: to find what is missing from a list, the auditor cannot start from the list.\n\nWhen the risk is that a balance is overstated, the auditor tests existence by starting from the recorded items and seeking evidence that each is real. When the risk is understatement, the assertion is completeness, and the auditor has to start from a source outside the recorded balances that would include the items left out.\n\nFor accounts payable, understatement is the usual concern, because a company that wants to look stronger has a reason to leave liabilities off the books. So payables confirmations mainly test completeness. The sample comes from the vendors the company does business with, and the auditor confirms major suppliers even if their recorded balance is small or zero. The requests usually leave the balance blank for the vendor to fill in, and the auditor also examines payments made after year-end in a search for unrecorded liabilities.\n\n| Risk | Assertion | Select from |\n|---|---|---|\n| Overstatement | Existence | The recorded balances |\n| Understatement | Completeness | The vendors the company deals with, including zero balances |\n\nApplied to Panda: management may have understated payables to improve its current ratio before a loan renewal, so the auditor tests completeness and selects the major suppliers during the year, including those with zero recorded balances. See [What Auditors Commonly Confirm](/aud/audit-evidence-and-procedures/external-confirmations#what-auditors-commonly-confirm).",
+      "followups": [
+        "How do payments after year-end reveal unrecorded liabilities?",
+        "Is confirming payables required, like confirming receivables?",
+        "What other accounts are commonly confirmed, and with whom?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00567.mcq-explain-choices": 1,
+    "MCQ-AUD-00567.mcq-concept": 1,
+    "MCQ-AUD-00567.mcq-remember": 1
+  }
+}

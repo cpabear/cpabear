@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01611",
+  "hash": "c6f7c55179b4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01611.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. Over a sales-type lease, the lessor's total income is the cash it collects less the cost of the asset it gave up, split between a selling profit at commencement and interest over the term.\n\n**$16,616.** This is only the selling profit, $101,616 - $85,000, recognized on January 1, Year 1. It leaves out the interest Panda earns on the net investment as Polar pays.\n\n**$18,384.** This is only the interest: the $120,000 of payments less the $101,616 initial net investment. It leaves out the $16,616 selling profit recognized at commencement.\n\n**$35,000.** This is the answer: $16,616 of selling profit plus $18,384 of interest. As a check, it equals the $120,000 Panda collects less the $85,000 machine it gave up.\n\n**$45,068.** This computes interest as 7% of the original $101,616 every year, $7,113 × 4 = $28,452, and adds the $16,616 selling profit. Under the effective interest method, each payment reduces the net investment, so interest falls each year and totals only $18,384.\n\n| Source | When | Amount |\n|---|---|---:|\n| Selling profit | January 1, Year 1 | $16,616 |\n| Interest income | Years 1 to 4 | $18,384 |\n| Total | | $35,000 |",
+      "followups": [
+        "How much interest does Panda earn in Year 1?",
+        "What would change if this were a direct financing lease?",
+        "How does a manufacturer present the selling profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01611.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a sales-type lease's income is spread over time.\n\nThe idea: a sales-type lease is a sale on credit. The lessor earns two things: a profit on the sale itself, recognized when the asset is handed over, and interest for letting the customer pay over time, earned as the payments come in. Add them up and you get everything the lessor collects less what the asset cost it.\n\nThe rule: at commencement, the lessor recognizes a selling profit equal to revenue (the fair value, or the lease receivable if lower) less cost of goods sold. Afterward, it earns interest on the net investment with the effective interest method: each payment covers that year's interest, and the rest reduces the net investment. Over the lease, total interest equals the total cash collected less the initial net investment.\n\nApplied to Panda: the term equals the economic life, so the lease is sales-type. The selling profit is $101,616 - $85,000 = $16,616. Total interest is 4 × $30,000 - $101,616 = $18,384. Together they are $35,000, the same as the $120,000 collected less the $85,000 cost. The chapter's Bear Co. example shows the same split: $14,590 of selling profit plus $13,410 of interest.\n\nSee [Example: Bear Co. Sales-Type Lease](/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sales-type-lease).",
+      "followups": [
+        "Why does interest income fall each year?",
+        "What entry records Polar's first payment?",
+        "How would an unguaranteed residual change total income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01611.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the classification.** The term equals the economic life: sales-type.\n2. **Selling profit at commencement.** Revenue $101,616 - cost of goods sold $85,000 = $16,616.\n3. **Total cash collected.** 4 × $30,000 = $120,000.\n4. **Total interest.** $120,000 - $101,616 net investment = $18,384.\n5. **Add them.** $16,616 + $18,384 = $35,000.\n6. **Check.** $120,000 collected - $85,000 cost = $35,000.\n\nTotal income is $35,000. On the exam, when a question asks for income over the whole lease, skip the amortization table: total interest is cash collected less the initial net investment.",
+      "followups": [
+        "How much of the interest is earned in Year 2?",
+        "What if Polar paid at the start of each year?",
+        "What is the net investment at the end of Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01611.mcq-explain-choices": 1,
+    "MCQ-BAR-01611.mcq-concept": 1,
+    "MCQ-BAR-01611.mcq-steps": 1
+  }
+}

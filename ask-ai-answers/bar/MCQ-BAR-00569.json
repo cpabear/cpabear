@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00569",
+  "hash": "ce4a4679d90e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00569.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,000. Cash-settled SARs are liabilities, remeasured at each reporting date: current fair value × awards outstanding × portion of service completed. Under the as-they-occur election, the 1,000 SARs forfeited in Year 2 drop out in Year 2, so at December 31, Year 2, the liability is 7,000 × $6 × 2/4 = $21,000.\n\n**$21,000.** This is the answer: the 7,000 SARs still outstanding, at the $6 fair value at December 31, Year 2, times half of the 4-year service period.\n\n**$24,000.** This ignores the forfeiture: 8,000 × $6 × 2/4 = $24,000. Under the as-they-occur election, forfeited SARs come out of the liability in the period they are forfeited, so only 7,000 remain.\n\n**$24,500.** This uses the $7 grant-date fair value: 7,000 × $7 × 2/4 = $24,500. That is the measurement for an equity-classified award. Cash-settled SARs are remeasured at fair value at each reporting date, here $6.\n\n**$42,000.** This is the full fair value of the 7,000 SARs outstanding: 7,000 × $6 = $42,000. Only two of the four years of service are complete, so only half of it has been recognized.\n\nFor reference, the liability at the end of Year 1 was 8,000 × $5 × 1/4 = $10,000, so Year 2 expense is $21,000 - $10,000 = $11,000.",
+      "followups": [
+        "What entry records the Year 2 expense?",
+        "What if Bear estimated forfeitures at 10% instead?",
+        "What if the fair value fell to $3 in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00569.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: liability awards are remeasured each period, and forfeitures under the as-they-occur election come out when they happen.\n\nThe idea: Bear's liability at any date is its best estimate of the cash it will owe for service already received. Three things move that estimate, and the formula picks up all three:\n\n$$\\text{Liability} = \\text{Current fair value} \\times \\text{SARs outstanding} \\times \\frac{\\text{Service completed}}{\\text{Total service period}}$$\n\n- **Fair value** is updated at each reporting date, because the payout depends on the share price at exercise. The $7 grant-date value is never used.\n- **SARs outstanding** fall when employees leave. Under the as-they-occur election, Bear assumes all SARs will vest until one is actually forfeited, then removes it in that period.\n- **Service completed** grows each year until the SARs vest.\n\n| | Dec 31, Year 1 | Dec 31, Year 2 |\n|---|--:|--:|\n| Fair value per SAR | $5 | $6 |\n| SARs outstanding | 8,000 | 7,000 |\n| Service completed | 1/4 | 2/4 |\n| Liability | $10,000 | $21,000 |\n\nThe liability at December 31, Year 2, is $21,000, and Year 2 expense is the $11,000 increase. See [Liability-Classified Awards](/bar/technical-accounting-assets-and-revenue/stock-compensation#liability-classified-awards).",
+      "followups": [
+        "Why does the liability use the current fair value?",
+        "How would equity-classified options handle this forfeiture?",
+        "What happens to the liability once the SARs vest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00569.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the SARs.** Cash-settled, so they are a liability, remeasured at fair value each reporting date. Ignore the $7 grant-date value.\n2. **Count the SARs outstanding.** Under the as-they-occur election, remove the 1,000 forfeited in Year 2: 8,000 - 1,000 = 7,000.\n3. **Use the current fair value.** $6 at December 31, Year 2.\n4. **Find the service completed.** 2 of 4 years, or 2/4.\n5. **Compute the liability.** 7,000 × $6 × 2/4 = $21,000.\n6. **Optional check on expense.** Year 1 liability: 8,000 × $5 × 1/4 = $10,000. Year 2 expense: $21,000 - $10,000 = $11,000.\n\nThe answer is $21,000.\n\nOn the exam, update all three parts of the formula at each year-end: the fair value, the number of awards, and the service fraction.",
+      "followups": [
+        "Why is the $7 grant-date value ignored?",
+        "What if no one had left in Year 2?",
+        "When does Bear stop remeasuring the SARs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00569.mcq-explain-choices": 1,
+    "MCQ-BAR-00569.mcq-concept": 1,
+    "MCQ-BAR-00569.mcq-steps": 1
+  }
+}

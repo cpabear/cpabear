@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01206",
+  "hash": "f75fdc99ae8a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01206.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the noncancelable contract priced above the current market price. A loss on a purchase commitment is recognized only when the commitment is firm and noncancelable, the market price has already fallen below the contract price, and no firm sales contract protects it.\n\n**Cancelable purchase order.** A purchase order Kodiak may cancel without penalty is not a firm commitment. Kodiak can avoid the loss by canceling, so there is nothing to recognize, even though the price is above market.\n\n**Noncancelable contract priced below market.** Kodiak will pay less than the materials are worth, so it has lost nothing. A commitment priced below market produces no gain either, so nothing is recorded.\n\n**Noncancelable contract at market, expected to fall.** At December 31, Year 1, the contract price equals the market price, so no value has been lost. A decline Kodiak expects in Year 2 is a future event; if it happens, the loss is recognized then.\n\n**Noncancelable contract priced above market.** This is the answer. Kodiak is locked into paying more than the materials are worth, the decline has already happened, and no sales contract recovers the cost, so Kodiak recognizes the loss and a liability now, measured the way an inventory loss is.\n\n| Commitment | Firm? | Contract above market at year-end? | Loss in Year 1? |\n|---|---|---|---|\n| Cancelable order | No | Yes | No |\n| Priced below market | Yes | No | No |\n| At market, decline expected | Yes | No | No |\n| Priced above market | Yes | Yes | Yes |",
+      "followups": [
+        "How is the loss measured for the noncancelable contract?",
+        "What if a sales contract covered part of the materials?",
+        "What happens to the liability when the materials arrive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01206.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a commitment, normally left off the books, produces a loss that must be recorded. A purchase commitment is a promise to buy in the future. While neither party has performed, nothing is recorded. The exception arises when the buyer is stuck with a bad deal: it must pay more than the goods are now worth, and it cannot get out of the contract.\n\nThe rule: when the market price of goods covered by a firm, noncancelable purchase commitment falls below the contract price, and the loss will not be recovered through firm sales contracts, the buyer recognizes the expected loss and a liability in the current period, measured the way inventory losses are. A commitment priced below market produces no gain.\n\nEach condition does work in this question:\n\n- **Firm and noncancelable.** The purchase order Kodiak may cancel without penalty fails; Kodiak can simply walk away.\n- **Price already below the contract price.** The contract at market fails; an expected future decline is not a loss at the balance sheet date.\n- **A loss, not a gain.** The contract priced below market gives Kodiak a bargain, which is not recorded.\n- **Not protected by sales contracts.** None of the four is protected, so only the noncancelable contract priced above market produces a Year 1 loss.\n\nSee [Losses on Firm Purchase Commitments](/far/liabilities/commitments-and-warranties#losses-on-firm-purchase-commitments).",
+      "followups": [
+        "How would Kodiak record the loss and liability?",
+        "What if a firm sales contract protected those materials?",
+        "At what amount are the materials recorded at delivery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01206.mcq-explain-choices": 1,
+    "MCQ-FAR-01206.mcq-concept": 1,
+    "MCQ-FAR-01206.mcq-remember": 1
+  }
+}

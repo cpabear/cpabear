@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00903",
+  "hash": "559956a3b409",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00903.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the whole delete is refused and no row is deleted. Referential actions run along a chain from parent to child, and a `RESTRICT` anywhere along the chain stops the whole statement.\n\n**The customer, its two orders, and their six lines are all deleted.** This would happen only if OrderLines also declared `ON DELETE CASCADE`. Its key declares `RESTRICT`, so deleting an order that still has lines is refused. The mistake is assuming one cascade carries all the way down.\n\n**The customer and its two orders are deleted, leaving six orphan lines.** With enforcement on, the database never leaves a child pointing to a parent that does not exist. Orphans appear when enforcement is off or a rule is applied only outside the database. Here the database refuses the delete rather than orphan the lines.\n\n**The whole delete is refused, and no row is deleted.** This is the answer. Deleting the customer cascades to its two orders. Deleting those orders would break `RESTRICT` on OrderLines, because six lines still point to them. A statement completes or fails as a whole, so the customer, the orders, and the lines all stay.\n\n**The customer is deleted, and its two orders and their lines are kept.** The orders would then point to a customer that no longer exists. `CASCADE` never keeps the children: it deletes them or, as here, the delete fails.\n\nPanda's design has the two rules backward. `RESTRICT` belongs between a master file and its transactions (Customers to Orders), and `CASCADE` between a document and its own parts (Orders to OrderLines). With that design, a customer with orders cannot be deleted, while a draft order can be deleted with its lines.",
+      "followups": [
+        "What if Orders used RESTRICT and OrderLines used CASCADE?",
+        "Why should a customer with orders be deactivated instead?",
+        "Can a referential action ever leave orphan rows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00903.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how referential actions combine when tables form a chain. Each foreign key declares what happens to its children when a parent is deleted, and a delete that cascades into one table then has to satisfy the rules of the next.\n\nThe rules are:\n\n- `CASCADE` deletes the children along with the parent.\n- `RESTRICT` (or `NO ACTION`) refuses to delete a parent while children still point to it.\n- A statement either completes or fails as a whole; the database does not carry out half of it.\n\nApply them in order. Deleting the customer cascades to its two orders, so the database must delete them. Each order has three lines whose key declares `RESTRICT`, so deleting the orders is refused. Because that part fails, the whole delete fails, and nothing changes.\n\nThe outcome is safe, but only by accident: Panda has put each rule on the wrong key. A customer's orders are transactions that refer to a master record, and deleting them would erase sales history and the audit trail, so that key should be `RESTRICT`, with customers deactivated rather than deleted. An order's lines are parts of the order and mean nothing without it, so that key is where `CASCADE` belongs: deleting a draft order should take its lines with it. See [What Happens When a Parent Record Changes](/isc/data-management/relational-databases#what-happens-when-a-parent-record-changes).",
+      "followups": [
+        "What does SET DEFAULT do when a parent is deleted?",
+        "Do referential actions also apply when a key is updated?",
+        "How should Panda retire a customer it no longer serves?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00903.mcq-explain-choices": 1,
+    "MCQ-ISC-00903.mcq-concept": 1
+  }
+}

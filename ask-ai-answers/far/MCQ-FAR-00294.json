@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00294",
+  "hash": "5b50f18b8c86",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00294.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. The patent's carrying amount at December 31, Year 3, is $126,000, and its undiscounted future cash flows of $130,000 exceed that, so the patent passes the recoverability test and no loss is recognized.\n\n**$0.** This is the answer. Amortization over the 10-year useful life (shorter than the 15-year legal life) is $180,000 ÷ 10 = $18,000 a year. After three years, the carrying amount is $180,000 - $54,000 = $126,000. Since $130,000 is more than $126,000, the carrying amount is recoverable, and fair value never comes into it.\n\n**$16,000.** This writes the patent down to fair value, $126,000 - $110,000, without first applying the recoverability test. A loss is measured against fair value only after the undiscounted cash flows fail to recover the carrying amount.\n\n**$34,000.** This tests the carrying amount before Year 3 amortization: $180,000 - $36,000 = $144,000. Cash flows of $130,000 would not recover that, giving a loss of $144,000 - $110,000 = $34,000. The test uses the carrying amount at December 31, Year 3, after the year's amortization.\n\n**$70,000.** This compares fair value with the original cost: $180,000 - $110,000. The test and any loss use the carrying amount, cost less accumulated amortization.\n\nThe $110,000 fair value is below the carrying amount, but that does not matter once the patent passes the first step. Grizzly keeps amortizing the $126,000 over the remaining 7 years.",
+      "followups": [
+        "What if undiscounted cash flows were only $120,000?",
+        "What is Year 4 amortization after the test?",
+        "When must Grizzly run the recoverability test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00294.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two-step impairment test for finite-lived intangibles, the same test used for property, plant, and equipment under ASC 360.\n\nThe idea: the first step asks only whether the patent will bring in enough cash, in total and without discounting, to cover its carrying amount. If it will, there is no impairment, even if a buyer would pay less today. Only an asset that fails that screen is written down, and then all the way to fair value.\n\nThe rule, applied when a triggering event suggests the carrying amount may not be recoverable:\n\n1. **Recoverability.** Compare the carrying amount with the undiscounted future cash flows. If the cash flows are not lower, stop: there is no loss.\n2. **Measurement.** If the cash flows are lower, the loss is the carrying amount minus fair value.\n\nFor Grizzly:\n\n| Item | Amount |\n|---|---:|\n| Cost | $180,000 |\n| Amortization, Years 1 to 3 ($18,000 × 3) | (54,000) |\n| Carrying amount, December 31, Year 3 | $126,000 |\n| Undiscounted future cash flows | $130,000 |\n\nThe cash flows exceed the carrying amount, so the test stops at the first step, and the $110,000 fair value never enters. The impairment loss is $0, even though fair value is below the carrying amount. See [Impairment of Finite-Lived Intangibles](/far/assets/intangible-assets#impairment-of-finite-lived-intangibles).",
+      "followups": [
+        "What happens after a patent fails the first step?",
+        "Can an impairment loss on a patent be reversed?",
+        "How is an indefinite-lived intangible tested instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00294.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amortization period.** Shorter of the 15-year legal life and the 10-year useful life: 10 years.\n2. **Compute annual amortization.** $180,000 ÷ 10 = $18,000.\n3. **Find the carrying amount at December 31, Year 3.** Three years of amortization: $18,000 × 3 = $54,000. $180,000 - $54,000 = $126,000.\n4. **Apply the recoverability test.** Undiscounted cash flows of $130,000 against a carrying amount of $126,000. The cash flows are higher, so the carrying amount is recoverable.\n5. **Stop.** There is no impairment loss: $0. The $110,000 fair value is not used.\n\nOn the exam, always run the recoverability test before looking at fair value. A fair value below the carrying amount is the most common distractor in these questions.",
+      "followups": [
+        "Why does Year 3 amortization come before the test?",
+        "How long does Grizzly keep amortizing the patent?",
+        "What if the useful life were 15 years instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00294.mcq-explain-choices": 1,
+    "MCQ-FAR-00294.mcq-concept": 1,
+    "MCQ-FAR-00294.mcq-steps": 1
+  }
+}

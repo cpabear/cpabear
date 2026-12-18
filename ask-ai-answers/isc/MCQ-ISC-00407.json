@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00407",
+  "hash": "5a934b9020ed",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00407.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is dynamic governance system. The CIO's point is that each time a design factor, such as strategy or technology, changes, Polar must consider the effect on each component of its governance system and adjust it. That is the dynamic principle.\n\n**Provide stakeholder value.** This principle says the governance system exists to satisfy stakeholder needs and create value from I&T. It explains why the system exists, not how it should respond when circumstances change.\n\n**Tailored to enterprise needs.** This is the close call. Tailoring uses design factors, such as strategy, risk profile, and the role of technology, to customize the governance system when it is designed. The CIO is talking about something else: adjusting the system every time a design factor changes after that. Revisiting the design in response to change is the dynamic principle.\n\n**Dynamic governance system.** This is the answer. A dynamic governance system is reconsidered and adapted whenever one or more design factors change. Polar's shift from cutting costs to growth through acquisitions changes its enterprise strategy, and its move to the cloud changes its sourcing of IT. Both call for revisiting the governance system.\n\n**Holistic approach.** The holistic principle says the governance system is built from components of different types that work together. The CIO does mention each component, which makes this tempting, but the point being made is about adapting the system over time, not about combining components.",
+      "followups": [
+        "What are COBIT's 11 design factors?",
+        "Which design factor does the cloud move change?",
+        "What are the other governance system principles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00407.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two of COBIT 2019's six governance system principles that both rely on design factors: tailored to enterprise needs, and dynamic governance system.\n\nThe idea: no two enterprises need the same governance system for I&T, and no enterprise needs the same one forever. COBIT handles both points with design factors, the factors that can influence the design of a governance system, such as enterprise strategy, risk profile, the role of IT, the sourcing model for IT, and technology adoption strategy.\n\n| Principle | When design factors come in | What happens |\n|---|---|---|\n| **Tailored to enterprise needs** | At design | The system is customized to the enterprise using design factors |\n| **Dynamic governance system** | When a factor changes | The enterprise considers the effect on its governance system and adapts it |\n\nThe chapter puts it in one line: the enterprise uses design factors to tailor its governance system, and it revisits the design when one of them changes, which keeps the system dynamic.\n\nPolar is not designing a system from scratch. Its strategy has shifted from cutting costs to growing through acquisitions, and it is moving its systems to the cloud. The CIO tells the board that each such change requires reconsidering each component of the governance system and adjusting it. Responding to changing design factors is the dynamic governance system principle. See [Governance System Principles (Six)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#governance-system-principles-six).",
+      "followups": [
+        "What does the holistic approach principle require?",
+        "How do design factors differ from focus areas?",
+        "What are the seven components of a governance system?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00407.mcq-explain-choices": 1,
+    "MCQ-ISC-00407.mcq-concept": 1,
+    "MCQ-ISC-00407.mcq-remember": 1
+  }
+}

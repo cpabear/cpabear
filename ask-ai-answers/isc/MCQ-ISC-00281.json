@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00281",
+  "hash": "57b5fa629131",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00281.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is writing `'P_'` for `'P%'` in `LIKE`. The wildcards are standard SQL and mean different things, so swapping them changes which rows match; the other three changes are only different spellings of the same logic.\n\n**Writing `'P_'` for `'P%'` in `LIKE`.** This is the answer. `%` matches any number of characters and `_` exactly one. `CustomerName LIKE 'P%'` returns Polar Inc. and Panda Industries; `LIKE 'P_'` returns only two-character names beginning with P, which is no customer in the sample.\n\n**Writing `!=` for `<>`.** `!=` is another way to write not equal in many databases. The comparison, and the rows it keeps, are the same.\n\n**Writing `TOP 10` for `LIMIT 10`.** `TOP` is SQL Server's way of keeping the first rows. With the same `ORDER BY`, both keep the same ten rows; only where the words go differs, `SELECT TOP 10 ...` at the start against `LIMIT 10` at the end.\n\n**Writing `SUBSTR()` for `SUBSTRING()`.** `SUBSTR()` is the name Oracle and SQLite use for the same function, taking the same start position and number of characters.",
+      "followups": [
+        "What other dialect differences does the chapter list?",
+        "Does TOP need an ORDER BY like LIMIT does?",
+        "What would LIKE '_o%' return from Customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00281.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a dialect difference and a change in logic.\n\nEvery database product speaks a slightly different version of SQL. The chapter's table of variations shows the same task spelled different ways, and none of them changes what a query returns:\n\n| Task | Common standard form | Variation |\n|---|---|---|\n| Keep the first rows | `LIMIT 10`, or `FETCH FIRST 10 ROWS ONLY` | `SELECT TOP 10` (SQL Server) |\n| Take part of a string | `SUBSTRING()` | `SUBSTR()` (Oracle, SQLite) |\n| Not equal | `<>` | `!=` |\n\nThe `LIKE` wildcards are not on that list, because they are standard and are not interchangeable: `%` stands for any number of characters, including none, and `_` for exactly one. `'P%'` means \"begins with P\"; `'P_'` means \"P followed by exactly one character.\"\n\nSo when converting a query, swapping `%` for `_` is the one change that alters the rows. `LIKE 'P%'` returns Polar Inc. and Panda Industries, while `LIKE 'P_'` returns nothing in the sample, because every customer name is longer than two characters. See [Dialect Differences](/isc/data-management/sql-joins-and-query-review#dialect-differences).",
+      "followups": [
+        "How do SQL Server and Oracle join strings?",
+        "Is LEN() the same as LENGTH()?",
+        "How are date values written across databases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00281.mcq-explain-choices": 1,
+    "MCQ-ISC-00281.mcq-concept": 1,
+    "MCQ-ISC-00281.mcq-remember": 1
+  }
+}

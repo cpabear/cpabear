@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00067",
+  "hash": "b3e2e538eb8e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00067.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 15,000. Each lantern contributes $45 - $27 = $18, and that contribution margin must cover both the fixed costs and the target: ($216,000 + $54,000) ÷ $18 = 15,000.\n\n**6,000.** This divides the $270,000 by the $45 selling price. Each lantern's price also has to pay its $27 of variable cost, so only the $18 contribution margin is left for fixed costs and profit.\n\n**10,000.** This divides the $270,000 by the $27 variable cost per lantern. Variable cost is what each lantern uses up, not what it contributes.\n\n**12,000.** This is the breakeven point, $216,000 ÷ $18. It leaves out the $54,000 target operating income, which the contribution margin must also cover.\n\n**15,000.** This is the answer. Check: 15,000 × $18 = $270,000 of contribution margin, less $216,000 of fixed costs, leaves $54,000.\n\nThe budgeted 16,000 lanterns are there to distract: the question asks what volume earns the target, not what the budget assumes.",
+      "followups": [
+        "What operating income does the 16,000-lantern budget give?",
+        "What is Bear's margin of safety at 16,000 lanterns?",
+        "How many lanterns does Bear need to break even?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00067.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests target-profit analysis, which is the breakeven formula with one more amount to cover.\n\nThe idea: at breakeven, the contribution margin from all the units sold exactly covers fixed costs. To earn a profit, the contribution margin must cover fixed costs and then the profit as well, so the target is treated as if it were one more fixed cost.\n\nThe rule:\n\nUnits for target profit = (Fixed costs + Target profit) ÷ CM per unit\n\nFor Bear, the contribution margin is $45 - $27 = $18 a lantern, and breakeven is $216,000 ÷ $18 = 12,000 lanterns. Every lantern past breakeven adds $18 to operating income, so the $54,000 target needs $54,000 ÷ $18 = 3,000 more. That gives 12,000 + 3,000 = 15,000 lanterns, the same as ($216,000 + $54,000) ÷ $18.\n\nThe chapter's Polar Inc. example has the same shape: $160,000 of fixed costs and a $60,000 target at $20 a unit need 11,000 units. See [Worked Example: Polar Inc.](/bar/business-analysis-historical/managerial-and-cost-accounting#worked-example-polar-inc)",
+      "followups": [
+        "How would I find the sales dollars for this target?",
+        "Why does each lantern past breakeven add exactly $18?",
+        "Does the formula change if fixed costs step up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00067.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Contribution margin per lantern.** $45 - $27 = $18.\n2. **Add the target to fixed costs.** $216,000 + $54,000 = $270,000.\n3. **Divide by the CM per lantern.** $270,000 ÷ $18 = 15,000 lanterns.\n4. **Check.** 15,000 × $18 = $270,000, and $270,000 - $216,000 = $54,000.\n\nThe answer is 15,000 lanterns.\n\nIgnore the 16,000-lantern budget; it does not enter the formula. On the exam, make sure the denominator is the contribution margin, not the price or the variable cost: those two slips give 6,000 and 10,000.",
+      "followups": [
+        "What sales dollars would earn the target?",
+        "How many lanterns would earn $90,000?",
+        "What is the margin of safety at the target volume?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00067.mcq-explain-choices": 1,
+    "MCQ-BAR-00067.mcq-concept": 1,
+    "MCQ-BAR-00067.mcq-steps": 1
+  }
+}

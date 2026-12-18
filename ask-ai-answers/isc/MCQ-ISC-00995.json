@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00995",
+  "hash": "608f37004f0e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00995.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Purpose limitation.\" Data collected for one specified, explicit purpose may not be used in ways incompatible with it, and showing ads is not compatible with sending login codes.\n\n**Data minimization.** This principle limits the data collected to what is adequate, relevant, and limited to the purpose. A phone number is exactly what a texted login code needs, so Sun Bear collected nothing extra. The trouble is what it later did with the number, not how much it took.\n\n**Integrity and confidentiality.** This principle calls for security against unauthorized processing, loss, destruction, or damage. The numbers are stored encrypted, and no one outside Sun Bear got them. Using data for the wrong purpose is a different failure from failing to protect it.\n\n**Purpose limitation.** This is the answer. Sun Bear told customers it wanted their numbers for login codes, which made that the specified, explicit purpose. Turning the same numbers into an advertising tool, without telling them, uses the data in a way incompatible with that purpose.\n\n**Storage limitation.** This principle limits how long data is kept in identifiable form. Sun Bear deletes the numbers when an account closes, so it keeps them no longer than its purpose needs.\n\nThe facts that the numbers are encrypted, kept up to date, and deleted when an account closes are there to rule out the other principles: integrity and confidentiality, accuracy, and storage limitation.",
+      "followups": [
+        "What does accountability add to the six principles?",
+        "Which principle requires correcting an outdated address?",
+        "Is texting a login code processing of personal data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00995.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "People hand over personal data for a reason. Purpose limitation holds the organization to that reason, so data given for one job does not quietly become fuel for another.\n\nThe rule: Article 5(1) of the GDPR sets six principles, and purpose limitation is the second. Personal data must be collected for specified, explicit, and legitimate purposes and not used in ways incompatible with them. It works alongside the others:\n\n| Principle | The question it asks |\n|---|---|\n| Lawfulness, fairness, and transparency | Is the processing lawful, fair, and open with the data subject? |\n| Purpose limitation | Is the data used only in ways compatible with the purposes it was collected for? |\n| Data minimization | Is only what the purpose needs collected? |\n| Accuracy | Is the data correct and up to date? |\n| Storage limitation | Is it kept in identifiable form no longer than the purpose needs? |\n| Integrity and confidentiality | Is it protected against unauthorized processing, loss, destruction, or damage? |\n\nApplied to Sun Bear: it collected phone numbers for one stated purpose, texting login codes. A year later it used them to target ads, a purpose that has nothing to do with security and that customers were never told about. That use is incompatible with the original purpose, so it violates purpose limitation. The numbers are minimal, accurate, secure, and deleted when an account closes, so the other principles are not the problem.\n\nSee [Principles of Processing](/isc/regulations-standards-and-frameworks#principles-of-processing) for all six principles and the lawful bases in Article 6.",
+      "followups": [
+        "How does data minimization differ from purpose limitation?",
+        "What are the six lawful bases for processing?",
+        "Which principle covers keeping old records too long?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00995.mcq-explain-choices": 1,
+    "MCQ-ISC-00995.mcq-concept": 1
+  }
+}

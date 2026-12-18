@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00371",
+  "hash": "f5783c5e3044",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00371.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $210,000. Cash freed is the float the lockbox removes, valued at daily receipts. The lockbox saves 4 - 1.5 = 2.5 days of mail time and the 1 day in Sun Bear's office, 3.5 days in all, and 3.5 × $60,000 = $210,000.\n\n**$150,000.** This counts only the mail time saved: 2.5 × $60,000 = $150,000. Because the bank deposits lockbox checks at once, the day the checks now spend in Sun Bear's office goes away too.\n\n**$180,000.** This is the float that remains with the lockbox: 1.5 days of mail plus 1.5 days of clearing, 3 × $60,000 = $180,000. The cash freed is the float removed, not the float left.\n\n**$210,000.** This is the answer. Float falls from 4 + 1 + 1.5 = 6.5 days to 1.5 + 0 + 1.5 = 3 days, a saving of 3.5 days × $60,000.\n\n**$390,000.** This is all of today's float: 6.5 × $60,000 = $390,000. A lockbox does not remove bank clearing time, and some mail time remains, so 3 days of float stay.\n\nWhether the lockbox is worth having depends on what the $210,000 earns, or saves in interest, each year compared with the bank's fees.",
+      "followups": [
+        "What would the $210,000 earn at 5% a year?",
+        "Which part of float does a lockbox not change?",
+        "What annual fee would break even at a 6% rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00371.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the parts of collection float and which of them a lockbox removes.\n\nCollection float is the time between when a customer sends a payment and when the money is available to use. It has three parts:\n\n| Part | Today | With lockbox | Saved |\n|---|---:|---:|---:|\n| Mail time | 4 days | 1.5 days | 2.5 days |\n| Processing at Sun Bear | 1 day | 0 days | 1 day |\n| Bank clearing | 1.5 days | 1.5 days | 0 days |\n| Total float | 6.5 days | 3 days | 3.5 days |\n\nA lockbox is a post office box near the customers, emptied by the bank several times a day. Being near the customers cuts mail time, and because the bank deposits the checks at once, they no longer wait in Sun Bear's office. Clearing still takes as long as before.\n\nAt any moment, float × daily receipts is the money in transit. Today that is 6.5 × $60,000 = $390,000; with the lockbox, 3 × $60,000 = $180,000. The difference, $210,000, is cash Sun Bear gets to use once the lockbox is running.\n\nThat freed cash is a one-time amount. To decide whether the lockbox pays, value it at what it would earn or save in interest each year and compare that with the bank's annual fees. That is why the answer is $210,000. See [Float and Lockbox Systems](/bar/business-analysis-prospective/working-capital-management#float-and-lockbox-systems).",
+      "followups": [
+        "How do I find the break-even float reduction?",
+        "Is freed cash worth the investment or the borrowing rate?",
+        "How have electronic payments changed float?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00371.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add up today's float.** Mail 4 + processing 1 + clearing 1.5 = 6.5 days.\n2. **Add up the float with the lockbox.** Mail 1.5 + processing 0 + clearing 1.5 = 3 days.\n3. **Find the days saved.** 6.5 - 3 = 3.5 days: 2.5 days of mail and 1 day of processing.\n4. **Convert to dollars.** 3.5 days × $60,000 = $210,000.\n\nThe answer is $210,000.\n\nAs a check, today's float ties up 6.5 × $60,000 = $390,000 and the lockbox's 3 × $60,000 = $180,000, and $390,000 - $180,000 = $210,000. On the exam, list each part of float before and after. A choice that counts one part, the float left, or the whole float is a trap.",
+      "followups": [
+        "What if the lockbox also cut clearing to 1 day?",
+        "What if the fees were $8,000 and cash earned 5%?",
+        "Why does the day in Sun Bear's office disappear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00371.mcq-explain-choices": 1,
+    "MCQ-BAR-00371.mcq-concept": 1,
+    "MCQ-BAR-00371.mcq-steps": 1
+  }
+}

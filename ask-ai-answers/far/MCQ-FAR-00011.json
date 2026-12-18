@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00011",
+  "hash": "9607b9ef2ef2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00011.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to describe the dependence in the notes to the financial statements. Nothing on the face of the statements is wrong, but readers need to know about the risk.\n\n**Accrue a liability for the sales it would lose if the contract ended.** Losing the customer is a future possibility, not a present obligation. No liability exists, and possible lost sales are not accrued.\n\n**Describe the dependence in the notes to the financial statements.** This is the answer. The notes are an integral part of the financial statements, and information about a concentration like this one appears there rather than on the face of the statements.\n\n**Reduce reported revenue to the amount earned from other customers.** The sales to the retailer were earned, so they are revenue. The dependence changes what readers need to know, not the amounts recognized.\n\n**Make no disclosure, because the retailer has always paid on time.** The risk is that Polar could lose most of its business on short notice, whatever the retailer's payment record. Readers judging Polar's future cash flows need to know that.\n\nThe question rests on the chapter's point that disclosure is part of reporting: some information, such as heavy dependence on one customer, reaches readers only through the notes.",
+      "followups": [
+        "What makes a concentration worth disclosing?",
+        "Is LIFO inventory also disclosed in the notes?",
+        "Why isn't a possible cancellation a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00011.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the idea that disclosure is part of financial reporting. The notes are an integral part of the financial statements, and some information appears only there.\n\nAsk two questions about an item like this:\n\n1. **Is anything on the face of the statements wrong?** No. Polar's sales and receivables are recorded correctly, and a possible future cancellation is not a present obligation. So no amount changes and no liability is accrued.\n2. **Would a reader judging the future need to know it?** Yes. General-purpose reporting helps users assess the timing and uncertainty of future cash flows. Polar sells 70% of its products to one retailer that can leave on 90 days' notice, and management says losing it would be severe. That is the kind of risk the notes exist to describe.\n\nSo Polar describes the concentration in the notes. The chapter gives the same example: if Polar depends heavily on one customer, or uses LIFO for inventory, a reader learns that from the notes rather than from the face of the statements. See [Core Presentation Ideas Tested in FAR](/far/introduction-and-conceptual-framework/introduction#core-presentation-ideas-tested-in-far).",
+      "followups": [
+        "Why isn't a possible cancellation a liability?",
+        "What are the main purposes of the notes?",
+        "How does this connect to assessing future cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00011.mcq-explain-choices": 1,
+    "MCQ-FAR-00011.mcq-concept": 1,
+    "MCQ-FAR-00011.mcq-remember": 1
+  }
+}

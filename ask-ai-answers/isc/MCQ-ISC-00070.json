@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00070",
+  "hash": "03e2b37f311c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00070.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is cut the MTTR from 10 to 4 hours. Availability is MTBF ÷ (MTBF + MTTR), so work out each project and compare: this one gives about 99.19%, the highest.\n\n**Raise the MTBF from 490 to 990 hours.** 990 ÷ (990 + 10) = 990 ÷ 1,000 = 99.00%. Doubling the time between failures sounds like the biggest change, but it only halves the share of time spent on repairs, from 2% to 1%.\n\n**Cut the MTTR from 10 to 4 hours.** This is the answer. 490 ÷ (490 + 4) = 490 ÷ 494, about 99.19%. The share of time spent down falls to about 0.81%, below the 1% that doubling the MTBF reaches.\n\n**Raise the MTBF from 490 to 740 hours.** 740 ÷ (740 + 10) = 740 ÷ 750, about 98.67%. A 50% gain in MTBF removes less downtime than cutting each repair by 6 hours.\n\n**Cut the MTTR from 10 to 7 hours.** 490 ÷ (490 + 7) = 490 ÷ 497, about 98.59%, the smallest of the four improvements.\n\nRanked, the projects give 99.19%, 99.00%, 98.67%, and 98.59%, all above today's 490 ÷ 500 = 98.00%. Each one has to be worked out, because the size of a change in hours does not tell which project wins.",
+      "followups": [
+        "Why does a small MTTR cut beat doubling the MTBF?",
+        "What kinds of projects lower the MTTR?",
+        "Does this figure show whether an SLA was met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00070.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the MTBF and the MTTR each move availability, and why the answer has to be worked out rather than guessed.\n\nAvailability from reliability measures is MTBF ÷ (MTBF + MTTR): the share of each run-and-repair cycle in which the system is up. The chapter names two ways to raise it. Fewer failures raise the MTBF: more reliable hardware, redundant components, and disciplined change management. Faster repairs lower the MTTR: monitoring that detects a failure at once, spare parts on hand, documented recovery procedures, and automatic failover.\n\nThe clearest way to compare projects is the share of time spent down, MTTR ÷ (MTBF + MTTR):\n\n| Project | Availability | Share of time down |\n|---|---:|---:|\n| Today: MTBF 490, MTTR 10 | 490 ÷ 500 = 98.00% | 2.00% |\n| MTBF to 990 | 990 ÷ 1,000 = 99.00% | 1.00% |\n| MTTR to 4 | 490 ÷ 494 ≈ 99.19% | ≈ 0.81% |\n| MTBF to 740 | 740 ÷ 750 ≈ 98.67% | ≈ 1.33% |\n| MTTR to 7 | 490 ÷ 497 ≈ 98.59% | ≈ 1.41% |\n\nDoubling the MTBF halves the share of time down, from 2% to 1%. Cutting each repair from 10 hours to 4 removes 60% of the repair time, so the share of time down falls by about 60%, to about 0.81%. That makes cutting the MTTR to 4 hours the project that raises availability the most, and the chapter notes that cutting repair time is often the cheaper route as well. See [Availability from MTBF and MTTR](/isc/information-systems/availability#availability-from-mtbf-and-mttr).",
+      "followups": [
+        "How does change management raise the MTBF?",
+        "How would automatic failover affect the MTTR?",
+        "Is there a formula for availability under an SLA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00070.mcq-explain-choices": 1,
+    "MCQ-ISC-00070.mcq-concept": 1,
+    "MCQ-ISC-00070.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01188",
+  "hash": "afd2510bdc7e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01188.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the review did not operate effectively, and the missed August review is reported as an exception. A sample of 1 or 2 cannot absorb a deviation, so one missed instance of a monthly control is enough to fail it.\n\n**Operated effectively, since 1 missed month in 12 is under 10%.** This makes two mistakes. It assumes the 10 untested months were all reviewed, which nothing shows, and it treats the tolerable rate as a ratio to compute from a tiny sample. The methodology tolerates about 1 failure in 10 only through samples large enough to measure it, such as 40 items with one isolated deviation.\n\n**Operated effectively if the other 10 months show no further misses.** Extending the sample is the remedy for a sample of 25 that finds one deviation with an isolated cause. For a monthly control tested with 2 items, one missed instance means the control did not operate effectively, so more testing cannot rescue it.\n\n**Did not operate effectively, and the missed month is an exception.** This is the answer. Samples are planned on the expectation of no deviations, and a sample of 2 has no room for one. The service auditor reports the miss in the results, with the 2 months tested, and then considers whether other tested controls meet CC6.3 in time. If none do, the opinion on operating effectiveness is modified for that criterion.\n\n**Not a deviation, since the database manager's leave explains the miss.** The leave, with no one assigned in her place, is the cause of the deviation. A cause explains why a control failed; it does not turn a review that never happened into one that did.",
+      "followups": [
+        "What if a quarterly control missed one of its two quarters?",
+        "How could another control keep CC6.3 met here?",
+        "Why can a sample of 25 absorb one deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01188.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how sample size limits what a test of controls can tolerate. Every sample is planned on the expectation that it will find no deviations. Its size, set by the tolerable rate, the expected rate, and how often the control operates, decides how much room there is for a surprise.\n\nThe rule has two parts:\n\n- **A sample of 25,** for a daily control, can absorb one deviation with an isolated cause. The service auditor tests 15 more items and evaluates all 40 together; the control is supported only if nothing else turns up.\n- **A sample of 1 or 2,** for an annual, quarterly, or monthly control, cannot absorb any. One missed instance means the control did not operate effectively.\n\nApplied to Polar: Honeycomb & Hollow tested 2 of the 12 monthly reviews, and the August review was never performed. That single miss means the review did not operate effectively for the period. The database manager's leave is the cause, which the results can state, but it does not excuse the deviation. The service auditor reports the exception and then asks whether other tested controls address CC6.3 in time; if none do, the opinion on operating effectiveness is modified for that criterion.\n\nSee [Tolerable Deviations and Sample Sizes](/isc/soc-engagements/evaluating-soc-2-controls#tolerable-deviations-and-sample-sizes).",
+      "followups": [
+        "Why is the expected deviation rate usually zero?",
+        "How does a lower tolerable rate change the sample size?",
+        "Can last year's clean results reduce this year's sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01188.mcq-explain-choices": 1,
+    "MCQ-ISC-01188.mcq-concept": 1
+  }
+}

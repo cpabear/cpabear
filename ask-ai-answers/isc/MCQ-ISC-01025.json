@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01025",
+  "hash": "dce139346944",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01025.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is principles, policies, and procedures. Kodiak has the people, the committee, and the technology, but no rules that turn the behavior it wants into practice, so each department does as it sees fit.\n\n**Principles, policies, and procedures.** This is the answer. This component is the guidance that turns desired behavior into practical day-to-day rules. Kodiak has never set rules for buying cloud software or storing client data in it, so some department heads buy applications on credit cards and put client files in them while others ask IT first. A firm-wide policy, with a procedure for requesting and approving cloud applications, would close the gap.\n\n**Organizational structures.** This component is the key decision-making bodies, such as the board and its committees. Kodiak's IT steering committee exists and meets monthly. A committee can approve a policy, but it cannot replace one.\n\n**Services, infrastructure, and applications.** This component is the technology and services that support governance and management. The cloud applications are the trap: they are part of the story, but they are reputable and work well. The weakness is not the technology but the lack of rules about which applications may be bought and what data may go in them.\n\n**Culture, ethics, and behavior.** This component concerns how individuals and the enterprise behave. Behavior does vary at Kodiak, but the cause is the missing rule, not unwillingness: the managers say they would follow a firm-wide rule if one existed. A clear rule that people ignore would point to culture instead.",
+      "followups": [
+        "What are all seven components of a COBIT governance system?",
+        "When would the weakness be culture rather than policy?",
+        "Which component covers reports given to a committee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01025.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests COBIT 2019's components of a governance system, and in particular the role of principles, policies, and procedures.\n\nThe idea: a governance system is built from several kinds of parts, and each does something the others cannot. A committee can decide, skilled people can act, and technology can run, but unless someone sets down what the enterprise expects, people fill the gap with their own habits.\n\nThe rule: COBIT names seven components:\n\n- Processes\n- Organizational structures\n- Principles, policies, and procedures\n- Information\n- Culture, ethics, and behavior\n- People, skills, and competencies\n- Services, infrastructure, and applications\n\nPrinciples, policies, and procedures are the guidance that turns desired behavior into practical day-to-day rules. The components must work together, and a weakness in one can undo the others.\n\nApplied to Kodiak: the steering committee (organizational structures), experienced staff (people, skills, and competencies), and reliable applications (services, infrastructure, and applications) are all in place. Managers are willing to follow a rule, so culture is not the obstacle. What is missing is the rule itself: nothing says who may buy cloud software or what client data may be stored in it. Each department therefore follows its own practice.\n\nSee [Components of a Governance System (Seven)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#components-of-a-governance-system-seven).",
+      "followups": [
+        "Which component does COBIT say is often underestimated?",
+        "How do processes differ from policies and procedures?",
+        "Which component would weekly project reports belong to?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01025.mcq-explain-choices": 1,
+    "MCQ-ISC-01025.mcq-concept": 1
+  }
+}

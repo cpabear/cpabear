@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01631",
+  "hash": "577710b39d80",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01631.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is duration; shares. An XBRL fact's period type follows what the amount measures, and its unit follows what kind of number it is. Shares issued during Year 2 build up over the year and are counted in shares.\n\n**Duration; shares.** This is the answer. The 200,000 shares were issued over the course of Year 2, so the fact covers a span of time, from January 1 to December 31, Year 2: a duration. The amount is a number of shares, so its unit is shares.\n\n**Duration; U.S. dollars.** The period type is right, but the unit belongs to a different fact. The $3,000,000 Polar received for the shares is a dollar amount, and it would be tagged in U.S. dollars. The 200,000 is a count of shares.\n\n**Instant; shares.** This treats every share count as a balance. The 5,000,000 shares outstanding at December 31, Year 2, are a balance and would be an instant. Shares issued during the year are a flow that accumulates over Year 2, so they are a duration.\n\n**Instant; U.S. dollars.** This makes both mistakes: it tags the count as a year-end balance and as a dollar amount. Shares issued during Year 2 are a duration measured in shares.\n\n| Amount on Polar's statement | Period type | Unit |\n|---|---|---|\n| 200,000 shares issued during Year 2 | Duration | Shares |\n| $3,000,000 received for the shares | Duration | U.S. dollars |\n| 5,000,000 shares outstanding at December 31, Year 2 | Instant | Shares |",
+      "followups": [
+        "What does an XBRL context identify?",
+        "Is ending cash on the cash flow statement an instant?",
+        "What is an element's balance type?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01631.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an XBRL fact carries beyond its number. Each tagged amount becomes a fact with an element, a context, and, for a number, a unit. The context identifies the reporting entity, the period, and any dimension members. The unit says what the number counts: U.S. dollars, shares, or dollars per share.\n\nThe taxonomy also fixes each element's period type:\n\n- **Instant** for an amount measured at a point in time, such as cash, inventory, or shares outstanding, tagged with a single date.\n- **Duration** for an amount that builds up over a span of time, such as revenues or net income, tagged with a start date and an end date.\n\nThe period type follows what the amount measures, not which statement shows it. A statement of changes in stockholders' equity shows both kinds: balances at the beginning and end of the year, which are instants, and the changes during the year, which are durations.\n\nPolar issued 200,000 shares during Year 2. That number is a change over the year, so it is a duration, and it counts shares, so its unit is shares. The 5,000,000 shares outstanding at December 31, Year 2, would be an instant in shares, and the $3,000,000 of proceeds a duration in U.S. dollars.\n\nSee [Facts, Contexts, and Period Types](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#facts-contexts-and-period-types).",
+      "followups": [
+        "How does XBRL tell segment revenue from consolidated revenue?",
+        "Are comparative prior-year amounts tagged too?",
+        "What data type does a whole note carry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01631.mcq-explain-choices": 1,
+    "MCQ-BAR-01631.mcq-concept": 1
+  }
+}

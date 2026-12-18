@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00945",
+  "hash": "3cfbb9a24a11",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00945.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. Section 245A gives a domestic C corporation a 100% DRD for the foreign-source portion of a dividend from a foreign corporation it owns at least 10% of, if it holds the stock more than 365 days during the 731-day period that begins 365 days before the ex-dividend date.\n\n**$40,000.** This allows only the Panda Ltd. dividend, treating the Polar SA stock as held too briefly because Bear Co. owned it only 8 months before the ex-dividend date. The 731-day period runs 365 days on each side of that date, so the 9 months after it count too. Bear Co. has held the stock 17 months, more than 365 days.\n\n**$240,000.** This is the answer: $200,000 from Polar SA plus $40,000 from Panda Ltd. Both stakes are at least 10%, and both holding periods exceed 365 days. The Grizzly AG stake of 15% is large enough, but Bear Co. held it only 9 months in all.\n\n**$270,000.** This adds 50% × $60,000 = $30,000 for the Grizzly AG dividend, the DRD for a payer owned less than 20%. The 50% and 65% DRDs apply to dividends from domestic corporations. A foreign corporation's dividend from foreign earnings that fails the §245A tests gets no DRD at all.\n\n**$300,000.** This allows §245A on all three dividends. Owning at least 10% is not enough by itself; the holding period must be met too, and Bear Co. held the Grizzly AG stock about 9 months.\n\n| Payer | Stake at least 10%? | Held more than 365 days? | DRD |\n|---|---|---|---|\n| Polar SA | Yes, 30% | Yes, 17 months | $200,000 |\n| Grizzly AG | Yes, 15% | No, 9 months | $0 |\n| Panda Ltd. | Yes, 12% | Yes, many years | $40,000 |",
+      "followups": [
+        "Does it matter whether the payer is a CFC?",
+        "Can Bear Co. credit foreign tax withheld on these dividends?",
+        "What if Bear Co. were an S corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00945.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the §245A dividends-received deduction for dividends from foreign corporations.\n\nThe idea: a U.S. corporation that operates abroad through a foreign subsidiary is generally not taxed on the subsidiary's earnings as they are earned, apart from Subpart F income and net CFC tested income. When those earnings come home as a dividend, §245A lets the parent deduct the foreign-source portion in full, so the dividend bears no U.S. tax.\n\nThe rule has three conditions. The recipient must be a domestic C corporation. It must own at least 10% of the foreign corporation's vote or value, whether or not the foreign corporation is a CFC. And it must hold the stock for more than 365 days during the 731-day period that begins 365 days before the ex-dividend date, so days held after the ex-dividend date count. A foreign-source dividend from a foreign corporation that fails these tests gets no DRD; the 50% and 65% DRDs apply only to dividends from domestic corporations.\n\nApplied to Bear Co.: Polar SA (30%, held 8 months before and 9 months after the ex-dividend date, 17 months in all) qualifies, so $200,000 is deducted. Panda Ltd. (12%, held for years) qualifies, so $40,000 is deducted. Grizzly AG (15%, held 9 months in all) fails the holding period, so its $60,000 is fully taxable. The DRD is $240,000.\n\nSee [A U.S. Corporation With Foreign Operations: Branch or Subsidiary](/tcp/entity-tax-compliance/c-corporations#a-us-corporation-with-foreign-operations-branch-or-subsidiary).",
+      "followups": [
+        "How does a foreign branch's income reach Bear Co.'s return?",
+        "Why is foreign tax on a §245A dividend not creditable?",
+        "Does §245A cover a U.S.-source part of a dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00945.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the recipient.** Bear Co. is a domestic C corporation, so §245A can apply.\n2. **Check ownership.** Polar SA 30%, Grizzly AG 15%, Panda Ltd. 12%: all at least 10%.\n3. **Check the holding period.** It must exceed 365 days within the 731-day window around the ex-dividend date, counting days after the date. Polar SA: 8 + 9 = 17 months, passes. Grizzly AG: 4 + 5 = 9 months, fails. Panda Ltd.: many years, passes.\n4. **Deduct the qualifying dividends.** $200,000 + $40,000 = $240,000.\n5. **Give the failing dividend nothing.** Grizzly AG's $60,000 gets no DRD; the 50% DRD is only for domestic payers.\n\nThe DRD is $240,000. On the exam, run every foreign dividend through the same three checks: who receives it, how large the stake is, and how long the stock was held.",
+      "followups": [
+        "How much of these dividends does Bear Co. pay tax on?",
+        "What if Bear Co. sold Polar SA soon after the dividend?",
+        "Would a 9% stake in Panda Ltd. qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00945.mcq-explain-choices": 1,
+    "MCQ-TCP-00945.mcq-concept": 1,
+    "MCQ-TCP-00945.mcq-steps": 1
+  }
+}

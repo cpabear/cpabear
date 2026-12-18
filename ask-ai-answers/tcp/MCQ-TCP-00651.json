@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00651",
+  "hash": "589c7a69ba84",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00651.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $300,000. Polar received a replacement garage instead of cash, which is a direct conversion, and in a direct conversion nonrecognition is mandatory.\n\n**$0; $80,000.** This subtracts the $220,000 deferred gain from the old garage's $300,000 basis. Deferred gain comes off the new property's $520,000 value, not off the old basis, and $520,000 - $220,000 leaves the old $300,000 basis.\n\n**$0; $300,000.** This is the answer. Polar realizes $520,000 - $300,000 = $220,000. Because it received property rather than cash, no gain is recognized, whether or not Polar elects, and the new garage takes the old garage's $300,000 basis. That basis is also the $520,000 value less the $220,000 deferred gain.\n\n**$0; $520,000.** This gives the new garage a basis equal to its value, which would make the $220,000 gain disappear for good. A carryover basis keeps the deferred gain with the property.\n\n**$220,000; $520,000.** This taxes the gain because Polar made no election. The election matters only when the owner receives insurance proceeds or a condemnation award and decides whether to reinvest them; a direct conversion defers the gain automatically.",
+      "followups": [
+        "What if the city had paid $520,000 in cash instead?",
+        "Does the old garage's holding period carry over?",
+        "Why does the election not matter in a direct conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00651.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a direct conversion and a conversion into cash.\n\nIn a direct conversion, the owner's property is replaced with other property, with no cash in between. The owner's investment has simply changed form, and there was never any money to take out. So the Code defers the gain automatically and carries the old basis over. When the owner instead receives insurance or a condemnation award, it could keep the cash, so deferral depends on the owner choosing to reinvest and electing §1033.\n\n| Conversion | Gain recognized | Basis of the replacement |\n|---|---|---|\n| Direct (property received instead of cash) | None; mandatory | The old property's basis |\n| Proceeds received, §1033 elected | The lesser of realized gain or proceeds not reinvested | Cost - deferred gain |\n| Proceeds received, no election | All of the realized gain | Cost |\n\nThe city gave Polar a garage worth $520,000 in place of its garage with a $300,000 basis. That is a direct conversion: Polar realizes a $220,000 gain, recognizes none of it, and takes the old garage's $300,000 basis, which is the $520,000 value less the $220,000 deferred gain. The words \"makes no election\" do not matter here. See [Direct Conversion versus Proceeds Received](/tcp/property-transactions/nontaxable-disposition-of-assets#direct-conversion-versus-proceeds-received).",
+      "followups": [
+        "When must an owner make the §1033 election?",
+        "Is a sale under threat of condemnation covered too?",
+        "What replacement standard applies to a condemned garage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00651.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the realized gain.** $520,000 value received - $300,000 basis = $220,000.\n2. **Classify the conversion.** Polar received a garage instead of cash: a direct conversion.\n3. **Find the recognized gain.** In a direct conversion, nonrecognition is mandatory: $0. The missing election does not matter.\n4. **Find the basis.** The old garage's basis carries over: $300,000.\n5. **Check.** $520,000 value - $220,000 deferred gain = $300,000.\n6. **See where the gain went.** The $220,000 is deferred, not forgiven. If Polar later sells the new garage for $520,000, it will recognize $520,000 - $300,000 = $220,000 then.\n\nAnswer: $0; $300,000.\n\nWhen no cash changes hands in a conversion, treat \"no election\" as a distractor.",
+      "followups": [
+        "Does Polar need to replace anything within 3 years?",
+        "What if Polar later sells the new garage for $520,000?",
+        "Why isn't this garage swap a §1031 exchange?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00651.mcq-explain-choices": 2,
+    "MCQ-TCP-00651.mcq-concept": 2,
+    "MCQ-TCP-00651.mcq-steps": 2
+  }
+}

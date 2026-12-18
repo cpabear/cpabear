@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00618",
+  "hash": "51091b73e488",
+  "answers": [
+    {
+      "id": "MCQ-REG-00618.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000; short-term. The $15,000 bargain element was taxed as wages when Mia exercised the option, so it is part of her basis: $10,000 paid + $15,000 = $25,000, the shares' value at exercise. Her gain is $28,000 - $25,000 = $3,000, short-term because she held the shares only from January to September 2026.\n\n**$3,000; long-term.** This measures the holding period from the 2023 grant. The holding period of shares bought with an option starts the day after the exercise, not at the grant.\n\n**$3,000; short-term.** This is the answer: the right basis and a holding period that starts at exercise.\n\n**$13,000; short-term.** This uses only the $15,000 of compensation as basis: $28,000 - $15,000. Basis is the $10,000 Mia paid plus the $15,000 taxed as wages.\n\n**$18,000; short-term.** This is the draft's figure, which uses the broker's $10,000 basis: $28,000 - $10,000. For shares from options granted since 2014, brokers report only the price the employee paid. Using that basis taxes the $15,000 bargain element twice, once as wages and again as gain.\n\nMia reports the sale on Form 8949 with the $10,000 basis the broker reported, code B, and a $15,000 adjustment that reduces the gain to $3,000.",
+      "followups": [
+        "How does code V on Form W-2 help the reviewer?",
+        "What if Mia had held the shares until February 2027?",
+        "What if the stock had fallen to $22,000 at sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00618.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis of shares acquired by exercising a nonqualified stock option, and the broker reporting gap that causes double taxation.\n\nWhen an employee exercises a nonqualified stock option, the bargain element (the stock's value at exercise minus the price paid) is compensation. The employer includes it in box 1 of Form W-2 and also reports it in box 12 with code V. Because that amount has been taxed, it becomes part of the employee's basis, so basis equals the price paid plus that income, which is the shares' value at exercise. The holding period starts the day after the exercise, not at the grant.\n\n| Mia's shares | Amount |\n|---|---:|\n| Price paid, 1,000 × $10 | $10,000 |\n| Bargain element taxed as wages, 1,000 × ($25 - $10) | 15,000 |\n| Basis, 1,000 × $25 | $25,000 |\n| Proceeds | 28,000 |\n| Gain | $3,000 |\n\nShe held the shares from January to September 2026, so the gain is short-term.\n\nThe broker's Form 1099-B does not reflect any of this. For shares from options granted since 2014, brokers report only the price the employee paid as basis, even though the shares are covered securities. A draft that copies the broker's $10,000 basis taxes the bargain element twice. Mia reports the sale on Form 8949 with the reported basis, code B, and a $15,000 adjustment. See [Shares From Employee Stock Options](/reg/taxation-of-individuals/how-to-review-form-1040#shares-from-employee-stock-options).",
+      "followups": [
+        "What does code B on Form 8949 signal?",
+        "What if Mia had sold the shares the day she exercised?",
+        "Should the code V amount be added to box 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00618.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what Mia paid.** 1,000 shares × $10 = $10,000.\n2. **Find the bargain element.** Value at exercise, 1,000 × $25 = $25,000, less $10,000 paid = $15,000. It matches the $15,000 in box 1 and in box 12 with code V, so it has already been taxed as wages.\n3. **Compute basis.** $10,000 + $15,000 = $25,000.\n4. **Compute the gain.** $28,000 - $25,000 = $3,000.\n5. **Find the holding period.** It starts the day after the January 2026 exercise. A September 2026 sale is within a year, so the gain is short-term. The 2023 grant date does not count.\n6. **Answer in the order asked.** $3,000; short-term.\n\nOn Form 8949, Mia shows the broker's $10,000 basis, code B, and a $15,000 adjustment, which brings the $18,000 the broker's figures imply down to $3,000.\n\nOn the exam, when Form W-2 shows code V, check the Form 1099-B basis. For options granted since 2014, it is too low by the bargain element.",
+      "followups": [
+        "What if Mia had sold for $24,000?",
+        "What if Mia had exercised the option in 2025?",
+        "How much did the draft overstate Mia's gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00618.mcq-explain-choices": 1,
+    "MCQ-REG-00618.mcq-concept": 1,
+    "MCQ-REG-00618.mcq-steps": 1
+  }
+}

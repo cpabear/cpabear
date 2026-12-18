@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01013",
+  "hash": "f35f0d525ac3",
+  "answers": [
+    {
+      "id": "MCQ-REG-01013.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear, because the course of performance under this contract controls. When the writing is silent, outside sources can fill it in, and they are ranked: express terms, then course of performance, then course of dealing, then usage of trade.\n\n**Bear, course of performance controls.** This is the answer. Bear's crew unloaded the first ten loads under this very contract, and Polar never objected. That course of performance is the best evidence of what these parties meant, and it outranks both their earlier contracts and the practice of the trade.\n\n**Polar, course of dealing controls over course of performance.** This reverses the order. Course of dealing, how the parties behaved under earlier contracts, ranks below how they have performed the contract in dispute.\n\n**Polar, usage of trade and course of dealing both favor Polar.** This counts the sources instead of ranking them. Two lower-ranked sources pointing the same way do not outweigh a higher-ranked one.\n\n**Neither, the parol evidence rule bars outside evidence.** The parol evidence rule bars earlier agreements, and oral agreements made at the same time, that contradict a final writing. Course of performance, course of dealing, and usage of trade are different: they may explain or supplement even a writing meant to be complete, because the parties are assumed to have written against that background.\n\n| Source | Who unloads | Priority |\n|---|---|---|\n| Course of performance | Bear | Controls here |\n| Course of dealing | Polar | Second |\n| Usage of trade | Polar | Third |",
+      "followups": [
+        "What if the writing expressly required Polar to unload?",
+        "Can Bear prove an oral side deal on the price?",
+        "Can a consistent additional term supplement a complete writing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01013.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests Article 2's parol evidence rule and the order of priority among the sources that can explain a written contract.\n\n**The idea.** A written contract rarely covers everything. Article 2 lets the parties' own conduct and the customs of their trade fill the gaps, because people write contracts against that background, but it ranks those sources so the most specific evidence wins.\n\n**The rule.** A writing intended as the final expression of the parties' terms cannot be contradicted by an earlier agreement or an oral agreement made at the same time. It can be explained or supplemented by course of performance, course of dealing, and usage of trade, even if it is meant to be complete. When they conflict:\n\n1. Express terms control over course of performance.\n2. Course of performance controls over course of dealing.\n3. Course of dealing controls over usage of trade.\n\n**Applied here.** The writing says nothing about unloading, so there is no express term. Usage of trade and the three earlier contracts point to Polar, but the parties' conduct under this contract points to Bear: Bear's crew unloaded ten loads without objection. Course of performance ranks highest of the three, so Bear must unload the rest.\n\nSee [The Parol Evidence Rule Under the UCC](/reg/business-law/sales-article-of-the-ucc#the-parol-evidence-rule-under-the-ucc).",
+      "followups": [
+        "How does course of dealing differ from course of performance?",
+        "Can course of performance override an express term?",
+        "What earlier agreements does the parol evidence rule exclude?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01013.mcq-explain-choices": 1,
+    "MCQ-REG-01013.mcq-concept": 1
+  }
+}

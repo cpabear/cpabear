@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01396",
+  "hash": "63b264cadafb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01396.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.27 years. Payback measures how long the project's cash flows take to recover the investment, so net income must first be turned into cash flow by adding back depreciation.\n\n**2.00 years.** This divides $100,000 by the average annual cash flow, $200,000 ÷ 4 = $50,000. Dividing the investment by the annual cash flow works only when the cash flows are even. These rise from $40,000 to $60,000, so the early years recover less than the average.\n\n**2.27 years.** This is the answer. Depreciation is $100,000 ÷ 4 = $25,000 a year, so the cash flows are $40,000, $45,000, $55,000, and $60,000. After two years, $85,000 is recovered. The remaining $15,000 takes $15,000 ÷ $55,000 = 0.27 of Year 3.\n\n**2.73 years.** This finds the right year but uses the wrong numerator. By the end of Year 3, cumulative cash flow is $140,000, $40,000 more than the cost, and $40,000 ÷ $55,000 = 0.73. The fraction should be the cost still unrecovered at the start of Year 3, $15,000, over that year's cash flow.\n\n**4.00 years.** This measures recovery with net income: $15,000 + $20,000 + $30,000 + $35,000 reaches $100,000 only at the end of Year 4. Net income is after $25,000 a year of depreciation, which is not a cash outflow, so it understates the cash coming back.\n\n| Year | Net income | Depreciation | Cash flow | Cumulative |\n|---|---:|---:|---:|---:|\n| 1 | $15,000 | $25,000 | $40,000 | $40,000 |\n| 2 | 20,000 | 25,000 | 45,000 | 85,000 |\n| 3 | 30,000 | 25,000 | 55,000 | 140,000 |",
+      "followups": [
+        "What would the discounted payback period be at 12%?",
+        "Why does payback ignore cash flows after recovery?",
+        "When is payback a useful measure for a company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01396.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the payback period: how long a project takes to return its initial investment in cash. It is a simple screen for liquidity and risk, which is why cash-constrained companies like it.\n\nThe rule: payback uses cash flows, not accounting income. When cash flows are uneven, count the full years before the investment is recovered, then add the fraction of the next year needed. Payback = years before full recovery + unrecovered cost at the start of the year ÷ cash flow during that year.\n\nApplied to Bear: the question gives net income, which is after depreciation. Depreciation of $100,000 ÷ 4 = $25,000 a year is not a cash outflow, so each year's cash flow is net income plus $25,000: $40,000, $45,000, $55,000, and $60,000. Cumulative cash reaches $85,000 after Year 2, leaving $15,000 to recover. Year 3 brings $55,000, so it takes $15,000 ÷ $55,000 = 0.27 of that year. Payback is 2.27 years.\n\nSimple payback ignores the time value of money, so Bear's 12% required return plays no part. It also ignores everything after the payback date, here the rest of Year 3 and all of Year 4.\n\nThe chapter's section on [Payback Period](/bar/business-analysis-prospective/investment-alternatives#payback-period) covers simple and discounted payback.",
+      "followups": [
+        "How is discounted payback different from simple payback?",
+        "What if the cash flows were $50,000 every year?",
+        "Which methods ignore cash flows after the payback date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01396.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find depreciation.** $100,000 ÷ 4 = $25,000 a year.\n2. **Convert net income to cash flow.** Add back depreciation: $40,000, $45,000, $55,000, and $60,000.\n3. **Accumulate.** $40,000 after Year 1, $85,000 after Year 2, $140,000 after Year 3.\n4. **Find the payback year.** Recovery passes $100,000 during Year 3, so two full years come first.\n5. **Compute the fraction.** Unrecovered at the start of Year 3: $100,000 - $85,000 = $15,000. Then $15,000 ÷ $55,000 = 0.27.\n6. **Add.** 2 + 0.27 = 2.27 years.\n\nThe answer is 2.27 years. On the exam, check whether a question gives cash flows or net income; if it gives net income, add back depreciation before you count.",
+      "followups": [
+        "What is this machine's accounting rate of return?",
+        "How would a two-year payback cutoff affect the decision?",
+        "What if Year 3's net income were only $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01396.mcq-explain-choices": 1,
+    "MCQ-BAR-01396.mcq-concept": 1,
+    "MCQ-BAR-01396.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00543",
+  "hash": "7ddaff9cd863",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00543.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $66,000. The $60 share price target is a market condition, already priced into the $6 grant-date fair value, so missing it reverses nothing. Staying employed is a service condition, so cost is recognized only for the options of managers who stayed: (12,000 - 1,000) × $6 = $66,000.\n\n**$0.** This treats the share price target like a performance condition and reverses all the cost when the target is missed. A market condition is built into the grant-date fair value (that is why Polar used a Monte Carlo simulation), so cost is recognized for every manager who provides the service, whether or not the target is reached.\n\n**$22,000.** This remeasures the 11,000 options at their $2 fair value on December 31, Year 3: 11,000 × $2 = $22,000. Options settled in shares are equity-classified and measured once, at the grant date.\n\n**$66,000.** This is the answer: 11,000 options held by the managers who stayed through Year 3, at the $6 grant-date fair value.\n\n**$72,000.** This keeps the 1,000 options of the manager who left: 12,000 × $6 = $72,000. Leaving in Year 2 fails the service condition, so those options are forfeited. Under Polar's election to account for forfeitures as they occur, the cost already recognized for them is reversed in Year 2.\n\nThe $48 share price and the $2 year-end fair value are there to distract. The options never become exercisable, but the $66,000 stays in paid-in capital.",
+      "followups": [
+        "Why doesn't a missed market condition reverse the cost?",
+        "What if the manager had left after the target was missed?",
+        "How would a revenue target change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00543.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the type of vesting condition decides what happens when an award does not vest.\n\nThe idea: a condition the option pricing model already accounts for cannot also change the cost later, or it would be counted twice. A share price target is exactly the kind of condition a model can price, because the payoff depends on where the share price goes. So the chance of missing it is baked into the grant-date fair value, and from then on only the service matters.\n\n| Condition | Example | If it is not met |\n|---|---|---|\n| Service | Stay employed through Year 3 | Award forfeited; cost reversed |\n| Performance | Revenue above a target | Cost reversed, since it is recognized only while the target is probable |\n| Market | Share price reaches $60 | Nothing reversed, if the service is provided |\n\nPolar's award has two conditions. The service condition sorts the managers: the one holding 1,000 options left in Year 2, so that cost is reversed when the options are forfeited. The market condition is missed, but it is already reflected in the $6 grant-date fair value. That leaves cost for 11,000 options at $6: $66,000, recognized over the three years even though the options will never be exercised. See [Vesting Conditions](/bar/technical-accounting-assets-and-revenue/stock-compensation#vesting-conditions).",
+      "followups": [
+        "Why is a Monte Carlo simulation used for market conditions?",
+        "Is a total shareholder return target a market condition?",
+        "What happens to the $66,000 in paid-in capital afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00543.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name each condition.** Staying employed through Year 3 is a service condition. Reaching a $60 share price is a market condition.\n2. **Deal with the market condition.** It is built into the $6 grant-date fair value, so missing it changes nothing.\n3. **Deal with the service condition.** The manager who left in Year 2 forfeited 1,000 options. Under the as-they-occur election, their cost is reversed in Year 2.\n4. **Count the options that earn cost.** 12,000 - 1,000 = 11,000.\n5. **Compute total cost.** 11,000 × $6 = $66,000.\n6. **Check by year.** Year 1: 12,000 × $6 × 1/3 = $24,000. Year 2: cumulative 11,000 × $6 × 2/3 = $44,000, so $20,000. Year 3: $66,000 - $44,000 = $22,000. Total: $24,000 + $20,000 + $22,000 = $66,000.\n\nThe answer is $66,000.\n\nOn the exam, a share price target is a market condition. Once you spot one, only the service condition can reduce the cost.",
+      "followups": [
+        "What if Polar estimated forfeitures instead?",
+        "Why isn't the $2 year-end fair value used?",
+        "What entry reverses the departing manager's cost in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00543.mcq-explain-choices": 1,
+    "MCQ-BAR-00543.mcq-concept": 1,
+    "MCQ-BAR-00543.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00500",
+  "hash": "a2f6676ac0b8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00500.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,500. Safe payments assume the worst: the remaining noncash assets bring nothing, the cash held back is spent, and any partner pushed into a deficiency cannot pay it.\n\n**$12,500.** This is the answer. The potential loss is the $100,000 of noncash assets plus the $10,000 held back, $110,000, allocated 40:40:20. Polar's 40% is $44,000, leaving $60,000 - $44,000 = $16,000. Panda's 20%, $22,000, would leave Panda at $15,000 - $22,000 = -$7,000, and Bear and Polar would absorb that equally under their 40:40 ratio, $3,500 each. Polar's safe payment is $16,000 - $3,500 = $12,500.\n\n**$16,000.** This ignores Panda's potential deficiency. If the remaining assets brought nothing, Panda could not cover a $7,000 debit balance, so Bear and Polar must each leave enough capital in the partnership to absorb half of it.\n\n**$17,500.** This ignores the $10,000 held back for liquidation costs, so the potential loss is only $100,000: Polar would fall to $60,000 - $40,000 = $20,000 and absorb half of Panda's $5,000 deficiency, leaving $17,500. Cash held back may be spent, so it is treated as a potential loss along with the noncash assets.\n\n**$24,000.** This distributes the $60,000 in Polar's 40% profit-and-loss ratio. Safe payments are based on what each partner's capital could absorb if the remaining assets were lost, not on the profit-and-loss ratio.\n\n| Partner | Capital | Potential loss | Balance | Panda's deficiency | Safe payment |\n|---|---:|---:|---:|---:|---:|\n| Bear | $95,000 | ($44,000) | $51,000 | ($3,500) | $47,500 |\n| Polar | 60,000 | (44,000) | 16,000 | (3,500) | 12,500 |\n| Panda | 15,000 | (22,000) | (7,000) | 7,000 | 0 |\n| Total | $170,000 | ($110,000) | $60,000 | $0 | $60,000 |",
+      "followups": [
+        "Why does Panda receive nothing in this installment?",
+        "How are later installments computed?",
+        "What if the noncash assets later sell at carrying amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00500.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests safe payments in an installment liquidation.\n\nWhen a partnership is liquidated over months, the partners often want cash as it becomes available. The risk is paying a partner too much early and finding, after later losses, that the partner owes some of it back. So each distribution is a **safe payment**, computed on the most pessimistic assumptions:\n\n1. The remaining noncash assets will bring **nothing**, so their entire carrying amount is a potential loss, allocated in the profit-and-loss ratio. Cash held back for future liquidation costs is a potential loss too.\n2. Any partner whose capital would then be negative **cannot pay** the deficiency, so the other partners absorb it in their relative profit-and-loss ratio.\n\nWhatever capital each partner has left after those hypothetical losses can be paid now.\n\nFor Kodiak, the potential loss is $100,000 + $10,000 = $110,000, allocated 40:40:20: $44,000, $44,000, and $22,000. That would leave Bear $51,000, Polar $16,000, and Panda -$7,000. Bear and Polar, who share 40:40, would absorb Panda's $7,000 equally, $3,500 each. The safe payments are Bear $47,500 and Polar $12,500, which total exactly the $60,000 being distributed, and Panda receives nothing yet.\n\nThe losses are hypothetical, used only to size the payments. Polar's safe payment is $12,500. See [Installment Liquidations](/far/equity/partnerships#installment-liquidations).",
+      "followups": [
+        "Why is cash held back treated as a potential loss?",
+        "How does Panda eventually receive any cash?",
+        "What would Bear receive if no cash were held back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00500.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the potential loss.** Noncash assets $100,000 + cash held back $10,000 = $110,000.\n2. **Allocate it 40:40:20.** Bear $44,000, Polar $44,000, Panda $22,000.\n3. **Compute the balances after that loss.** Bear $95,000 - $44,000 = $51,000. Polar $60,000 - $44,000 = $16,000. Panda $15,000 - $22,000 = -$7,000.\n4. **Assume Panda cannot pay.** Bear and Polar absorb Panda's $7,000 in their relative ratio, 40:40, or equally: $3,500 each.\n5. **Compute the safe payments.** Bear $51,000 - $3,500 = $47,500. Polar $16,000 - $3,500 = $12,500. Panda $0.\n6. **Check.** $47,500 + $12,500 = $60,000, the $70,000 of cash less the $10,000 held back.\n\nPolar receives $12,500 now.\n\nOn the exam, the safe payments must add up to the cash being distributed. If they do not, look for a missed deficiency or cash held back.",
+      "followups": [
+        "What if the partners held back $30,000 instead?",
+        "Are the potential losses recorded in the accounts?",
+        "How does a safe payment change the capital balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00500.mcq-explain-choices": 1,
+    "MCQ-FAR-00500.mcq-concept": 1,
+    "MCQ-FAR-00500.mcq-steps": 1
+  }
+}

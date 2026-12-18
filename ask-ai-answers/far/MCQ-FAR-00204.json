@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00204",
+  "hash": "5edf9edd7b76",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00204.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $291,000: all $300,000 of receivables, including the transferred ones, less the $9,000 allowance. The repurchase agreement keeps effective control with Grizzly, so the transfer is a secured borrowing and nothing leaves the balance sheet.\n\n**$211,000.** This removes the transferred receivables as if Grizzly had sold them: $300,000 - $80,000 - $9,000 = $211,000. A transfer is a sale only if the transferor gives up control. Because Grizzly is both entitled and obligated to repurchase the receivables before they mature, it keeps effective control, and the receivables stay on its books.\n\n**$219,000.** This nets the $72,000 owed to the finance company against the receivables: $291,000 - $72,000 = $219,000. In a secured borrowing, the cash received is a liability, reported separately. The receivables are collateral for it, not reduced by it.\n\n**$283,000.** This also writes the transferred receivables down by the $8,000 difference between their face amount and the cash received, as if Grizzly had sold them at a loss: $291,000 - $8,000 = $283,000. In a secured borrowing, that $8,000 is the finance company's charge for the loan, recognized as interest, not a loss on the receivables.\n\n**$291,000.** This is the answer. The receivables are still measured at amortized cost less the allowance for credit losses: $300,000 - $9,000 = $291,000. The $72,000 received is a liability, and Grizzly discloses that $80,000 of its receivables serve as collateral.\n\nOn December 1, Grizzly records only the borrowing:\n\n```journal\nDec 1, Year 2\nDr. Cash[a] 72,000\nCr. Payable to finance company[l] 72,000\n```",
+      "followups": [
+        "What if Grizzly had no obligation to repurchase?",
+        "What if the finance company could freely resell them?",
+        "Does the allowance cover the transferred receivables too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00204.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: the sale-or-borrowing test for transfers of receivables, and how receivables are measured once that test is applied.\n\n**Sale or borrowing.** Under ASC 860, a transfer is a sale only if the transferor gives up control. All three conditions must be met: the receivables are legally isolated from the transferor, the transferee can pledge or exchange them, and the transferor does not keep effective control, for example through an agreement to repurchase them. If any condition fails, the transfer is a **secured borrowing**: the receivables stay on the balance sheet, and the cash received is a liability.\n\nGrizzly is both entitled and obligated to repurchase the receivables before they mature, so it keeps effective control. The transfer is a borrowing.\n\n**Measurement.** Receivables that stay on the books are measured as before, at amortized cost less the allowance for credit losses. Grizzly's aging covers all $300,000, including the $80,000 transferred.\n\n| Item | Amount | Reported as |\n|---|---:|---|\n| Trade receivables, including the $80,000 transferred | $300,000 | Current assets |\n| Less: allowance for credit losses | (9,000) | Deducted from receivables |\n| **Trade receivables, net** | **$291,000** | |\n| Owed to the finance company | $72,000 | Liability |\n\nThe $8,000 difference between the receivables' face and the cash received is the finance company's charge, recognized as interest, not a loss. See [Transfers of Receivables](/far/assets/cash-and-receivables#transfers-of-receivables).",
+      "followups": [
+        "How would the entries differ if the transfer were a sale?",
+        "Is a pledge of receivables also a secured borrowing?",
+        "Why can't the liability be netted against the receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00204.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the transfer for a sale.** Grizzly is both entitled and obligated to repurchase the receivables, so it keeps effective control. The transfer is a secured borrowing.\n2. **Keep the transferred receivables.** All $300,000 that customers owe stays in trade receivables, including the $80,000 transferred.\n3. **Subtract the allowance.** The aging covers all $300,000: $300,000 - $9,000 = $291,000.\n4. **Report the cash received as a liability.** The $72,000 is owed to the finance company, reported separately, not netted against the receivables.\n5. **Treat the $8,000 difference as interest.** $80,000 - $72,000 = $8,000 is the finance company's charge, not a write-down.\n6. **Answer.** Net trade receivables are $291,000.\n\nOn the exam, settle sale or borrowing first. In a borrowing, the balance sheet for receivables looks exactly as it would with no transfer at all, plus a new liability.",
+      "followups": [
+        "What if the transfer met all three sale conditions?",
+        "What does Grizzly disclose about the transferred receivables?",
+        "How would recourse change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00204.mcq-explain-choices": 1,
+    "MCQ-FAR-00204.mcq-concept": 1,
+    "MCQ-FAR-00204.mcq-steps": 1
+  }
+}

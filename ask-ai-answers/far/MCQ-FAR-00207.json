@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00207",
+  "hash": "86032f76ee4b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00207.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $59,700. Under the net method, the goods go on the books at the net price, $60,000 × 98% = $58,800, and the freight-in adds $900. The discount Grizzly lost by paying late is an expense, not part of the goods' cost.\n\n**$58,800.** This is the net price with no freight. Under FOB shipping point, Grizzly owned the goods in transit, so the $900 it paid to bring them to its store is part of their cost.\n\n**$59,700.** This is the answer: $58,800 + $900. Grizzly paid on December 5, 25 days after the November 10 invoice and past the 10-day discount period, so it paid the full $60,000. The extra $1,200 is purchase discounts lost, an expense of Year 2, and the goods stay at the net price plus freight.\n\n**$60,400.** This adds the $700 of advertising to the correct cost: $59,700 + $700. Advertising is a selling cost, expensed as incurred, even though none of the goods has been sold yet.\n\n**$60,900.** This records the goods at the full invoice price, as the gross method would after a missed discount, plus the freight: $60,000 + $900. Grizzly uses the net method, which keeps the goods at the net price and sends the $1,200 cost of paying late to expense.\n\nThe payment entry shows where the $1,200 goes:\n\n```journal\nDec 5, Year 2\nDr. Accounts payable[l] 58,800\nDr. Purchase discounts lost[x] 1,200\nCr. Cash[a] 60,000\n```",
+      "followups": [
+        "What if Grizzly had paid on November 18?",
+        "How would the gross method record this purchase?",
+        "Where is purchase discounts lost reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00207.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the net method of recording purchase discounts. Terms of 2/10, n/30 mean 2% off if the buyer pays within 10 days, otherwise the full price within 30. The net method takes the view that the discounted price is what the goods really cost, and anything paid above it is the cost of paying late.\n\nThe rule: under the net method, record the purchase and the payable at the invoice price less the discount. If the company misses the discount, debit the extra amount to purchase discounts lost, an expense of the period. Inventory is not adjusted.\n\n| | Net method | Gross method |\n|---|---|---|\n| Purchase recorded at | $58,800 | $60,000 |\n| Discount missed | $1,200 expensed as purchase discounts lost | No entry; goods stay at $60,000 |\n\nFor Grizzly, the goods go in at $58,800, and the $900 of freight-in adds to cost because, under FOB shipping point, Grizzly owned the goods in transit. Paying on December 5 missed the discount, so $1,200 goes to expense. The $700 of advertising is a selling cost.\n\nInventory is $58,800 + $900 = $59,700. Both methods are acceptable, but the net method has the advantage the chapter points out: it shows management what its late payments cost. See [Purchase Discounts: Gross and Net Methods](/far/assets/inventory#purchase-discounts-gross-and-net-methods).",
+      "followups": [
+        "Why isn't the lost discount added to inventory?",
+        "What entry records the purchase on November 10?",
+        "Which method shows the cost of paying late?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00207.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the purchase at the net price.** Grizzly uses the net method: $60,000 × 98% = $58,800.\n2. **Add freight-in.** The goods were shipped FOB shipping point, so Grizzly owned them in transit, and the $900 to bring them to its store is part of cost: $58,800 + $900 = $59,700.\n3. **Check whether the discount was taken.** November 10 to December 5 is 25 days, past the 10-day discount period, so Grizzly paid $60,000. The $1,200 difference is purchase discounts lost, a Year 2 expense. Inventory does not change.\n4. **Leave out selling costs.** The $700 of advertising is expensed as incurred.\n5. **Answer.** Inventory cost is $59,700.\n\nOn the exam, remember that under the net method a missed discount never touches inventory, while under the gross method a discount taken reduces the cost of the goods.",
+      "followups": [
+        "What would inventory be under the gross method?",
+        "How many days does a 2/10, n/30 discount allow?",
+        "What if the supplier had paid the freight?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00207.mcq-explain-choices": 1,
+    "MCQ-FAR-00207.mcq-concept": 1,
+    "MCQ-FAR-00207.mcq-steps": 1
+  }
+}

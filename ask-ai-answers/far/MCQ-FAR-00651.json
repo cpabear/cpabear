@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00651",
+  "hash": "25adf6ae2283",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00651.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $885,000. The indirect method starts from consolidated net income, including the noncontrolling interest's share, adds back depreciation, and subtracts the increase in receivables: $800,000 + $120,000 - $35,000 = $885,000.\n\n**$840,000.** This starts from the net income attributable to Bear: $800,000 - $45,000 = $755,000, then $755,000 + $120,000 - $35,000 = $840,000. All of Polar's operating cash flows are the group's, so the reconciliation starts from consolidated net income.\n\n**$885,000.** This is the answer. Consolidated net income of $800,000, plus $120,000 of depreciation, a noncash expense, less the $35,000 increase in receivables, which is income not yet collected in cash.\n\n**$930,000.** This adds back the noncontrolling interest's $45,000 share of income as if it were a noncash expense: $885,000 + $45,000. It is not an expense at all. It is an allocation of consolidated net income, which already includes it, so it is neither deducted nor added back.\n\n**$955,000.** This adds the $35,000 increase in receivables instead of subtracting it: $800,000 + $120,000 + $35,000. Sales made on credit and not yet collected raised income without raising cash, so an increase in receivables is subtracted.\n\nTwo facts are there to distract. The $30,000 of dividends Polar paid to its noncontrolling shareholders is a financing outflow, not an operating one. The 70% ownership does not enter operating cash flows at all.",
+      "followups": [
+        "Where are dividends to noncontrolling shareholders reported?",
+        "Why isn't the noncontrolling interest's share an expense?",
+        "What if receivables had decreased by $35,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00651.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The consolidated statement of cash flows reports the cash flows of the whole group. Every dollar Polar collects from customers or pays to suppliers is the group's cash, whoever owns Polar's shares. So operating cash flows have to start from the income of the whole group.\n\nThe rule: under the indirect method, the reconciliation starts from **consolidated net income**, including the noncontrolling interest's share. The split of that income between Bear and the noncontrolling interest is an allocation, not a cash flow, so the noncontrolling interest's share is neither deducted nor added back. The usual adjustments for noncash items and changes in operating assets and liabilities follow.\n\n| Item | Amount |\n|---|---:|\n| Consolidated net income | $800,000 |\n| Add: depreciation | 120,000 |\n| Less: increase in accounts receivable | (35,000) |\n| Net cash provided by operating activities | $885,000 |\n\nCash flows with the noncontrolling shareholders are financing activities, like those with Bear's own stockholders, because the noncontrolling interest is part of consolidated equity. That is why the $30,000 of dividends Polar paid them is a financing outflow and stays out of this calculation. See [Cash Flows and the Noncontrolling Interest](/far/special-topics-and-transactions/consolidated-financial-statements#cash-flows-and-the-noncontrolling-interest).",
+      "followups": [
+        "How are dividends Polar pays to Bear handled?",
+        "Is buying shares from noncontrolling shareholders a financing activity?",
+        "How is cash paid to acquire a subsidiary classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00651.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from consolidated net income.** $800,000, which includes the noncontrolling interest's $45,000. Do not adjust for that share.\n2. **Add back noncash expenses.** Depreciation: $800,000 + $120,000 = $920,000.\n3. **Adjust for changes in operating assets.** Receivables increased, so income includes sales not yet collected: $920,000 - $35,000 = $885,000.\n4. **Leave out financing items.** The $30,000 of dividends to Polar's noncontrolling shareholders is a financing outflow.\n\nNet cash provided by operating activities is $885,000.\n\nOn the exam, when an operating cash flow question gives the noncontrolling interest's share of income, it is testing the starting point. Start from the top line, consolidated net income, and let the noncontrolling interest show up only in financing activities.",
+      "followups": [
+        "What if consolidated payables had increased by $10,000?",
+        "Are cash flows between Bear and Polar in operating activities?",
+        "What else counts as a financing flow with noncontrolling shareholders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00651.mcq-explain-choices": 1,
+    "MCQ-FAR-00651.mcq-concept": 1,
+    "MCQ-FAR-00651.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00387",
+  "hash": "b875d9e3740e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00387.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Relief from Alex's $30,000 share of Kodiak's liabilities counts as cash, so $50,000 of cash comes out of his $100,000 basis first, and in a liquidation the land takes all that remains.\n\n**$50,000.** This is the answer. Deemed cash of $30,000 plus actual cash of $20,000 is $50,000, which reduces Alex's basis from $100,000 to $50,000. There are no receivables or inventory, so all $50,000 goes to the land, more than Kodiak's $40,000 basis in it. He recognizes no gain, since the cash is less than his basis, and no loss, since he received land.\n\n**$70,000.** This subtracts the $30,000 of liability relief but forgets the $20,000 of actual cash: $100,000 - $30,000 = $70,000. Cash, real or deemed, reduces outside basis first, before any basis is assigned to the land.\n\n**$75,000.** This is the land's FMV. A partner never takes distributed property at FMV; in a liquidation, the land takes the outside basis left after cash, whatever the land is worth.\n\n**$80,000.** This subtracts the $20,000 of cash but leaves out the $30,000 of liabilities Alex is relieved of: $100,000 - $20,000 = $80,000. His outside basis includes his share of the liabilities, and leaving the partnership relieves him of that share, a deemed cash distribution.\n\nKodiak's $40,000 basis in the land does not cap Alex's basis. In a liquidation that includes other property, the partner's whole remaining basis must go somewhere, so the land can take more than the partnership's basis.",
+      "followups": [
+        "What if Alex had received inventory instead of land?",
+        "Does Alex recognize any gain on the liability relief?",
+        "Can a §754 election adjust Kodiak's remaining assets here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00387.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: a decrease in a partner's share of liabilities is a deemed cash distribution, and in a liquidating distribution the partner's whole outside basis must be assigned.\n\nA partner's outside basis includes his share of partnership liabilities, because that share is treated as cash he contributed. When he leaves and the liabilities stay behind, he is relieved of them, which is treated as cash he received. So the liability relief joins the actual cash at the front of the line.\n\nIn a liquidation, the order is:\n\n1. Cash, including liability relief, reduces outside basis; any excess over basis is gain.\n2. Unrealized receivables and inventory take the partnership's basis.\n3. Other property takes all of the rest, even above the partnership's basis.\n\n| Alex's outside basis | Amount |\n|---|---:|\n| Before the distribution (including $30,000 of liabilities) | $100,000 |\n| Relief from his share of liabilities | (30,000) |\n| Cash | (20,000) |\n| Left for property | $50,000 |\n| Receivables and inventory | 0 |\n| To the land | $50,000 |\n\nAlex's basis in the land is $50,000, $10,000 more than Kodiak's $40,000. See [Liquidating Distributions](/tcp/entity-tax-compliance/partnerships#liquidating-distributions).",
+      "followups": [
+        "Why is liability relief treated as cash?",
+        "When can a liquidating partner recognize a loss?",
+        "What is Alex's holding period in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00387.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the deemed cash.** Alex is relieved of his $30,000 share of Kodiak's liabilities: a $30,000 deemed cash distribution.\n2. **Total the cash.** $30,000 + $20,000 = $50,000.\n3. **Compare with basis.** $50,000 is less than $100,000, so there is no gain.\n4. **Reduce basis by the cash.** $100,000 - $50,000 = $50,000.\n5. **Assign to receivables and inventory.** Kodiak has none.\n6. **Assign the rest to the land.** $50,000, all of the remaining basis, since this is a liquidation.\n\nAnswer: $50,000.\n\nWhen a stem says a partner's basis \"includes\" a share of liabilities, expect that share to come back out as deemed cash when the partner leaves.",
+      "followups": [
+        "What if Alex's share of liabilities had been $90,000?",
+        "What if Alex also got inventory with a $10,000 basis?",
+        "What if this were a nonliquidating distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00387.mcq-explain-choices": 1,
+    "MCQ-TCP-00387.mcq-concept": 1,
+    "MCQ-TCP-00387.mcq-steps": 1
+  }
+}

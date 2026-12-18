@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01073",
+  "hash": "d6de9c2ec26a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01073.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Route backup failure alerts to a team queue that a role owns. A recommendation should fix the cause of a finding, not just its condition, and here the cause is that the alerts depended on one person who has left.\n\n**Improve the monitoring of all backup jobs.** This points in the right direction but names no specific action and no owner. Management could agree with it and still not know what to change or who should change it.\n\n**Route backup failure alerts to a team queue that a role owns.** This fixes the cause. The software already detects each failure; the alerts simply go to a mailbox no one reads. Sending them to a team queue owned by a role, rather than a person, means someone sees every failure, and the arrangement survives the next departure. It names a specific action and an owner.\n\n**Confirm that every nightly backup since the testing has succeeded.** This addresses the condition, failures no one noticed, and is a sensible first step. But the alerts would still go to the former administrator's mailbox, so the next failure would go unnoticed too.\n\n**Remind the IT staff to check the backup logs every morning.** A reminder replaces an automatic alert with a manual step that depends on memory. The chapter's advice runs the other way: replace steps that depend on someone remembering with ones the system enforces or monitors.\n\nThe pattern matches the chapter's Polar example, where the fix for out-of-date intrusion detection signatures was to assign the task to a role rather than a person and automate the updates with alerts on failure.",
+      "followups": [
+        "How is management's response recorded beside a finding?",
+        "What if management decides to accept the risk instead?",
+        "How would a follow-up retest confirm the fix works?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01073.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to write a recommendation in a security assessment report.\n\nThe idea: a finding describes a condition (what was found) and its cause (why it happened). Fixing the instances found clears the condition for now, but if the cause stays in place, the same finding turns up at the next test.\n\nThe rule: a useful recommendation\n\n- fixes the **cause**, not just the condition,\n- names a **specific action**,\n- suggests who should **own** it,\n- **fits** the risk rating, and\n- where possible replaces a step that depends on someone remembering with one the **system enforces or monitors**.\n\nApplied to Polar: the condition is 9 failed backups that no one noticed. The cause is that the failure alerts went to the personal mailbox of an administrator who left in June, so they reached no one. Routing the alerts to a team queue owned by a role removes the dependence on one person, names a concrete change, and gives the task an owner. Checking recent backups fixes the condition only, a general call to improve monitoring is not specific, and a reminder to check logs swaps an automatic alert for a step that depends on memory.\n\nManagement then decides what to do, and its response, with an owner and a target date, is recorded beside the finding.\n\nSee [Writing Recommendations](/isc/security/security-testing#writing-recommendations).",
+      "followups": [
+        "How do I tell a finding's condition from its cause?",
+        "What happens to a finding after management responds?",
+        "Does a low-rated finding need as detailed a recommendation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01073.mcq-explain-choices": 1,
+    "MCQ-ISC-01073.mcq-concept": 1
+  }
+}

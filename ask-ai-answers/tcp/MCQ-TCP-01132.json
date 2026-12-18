@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01132",
+  "hash": "aef50e4bce3a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01132.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $54,000 of gain and an $84,000 outside basis. A contribution followed within 2 years by a related cash distribution is presumed to be a sale, and when the cash is less than the property's value, only part of the property is sold.\n\n**$0; $30,000.** This treats the $90,000 as an ordinary distribution, tax-free because it is less than Sam's $120,000 basis, leaving $30,000. A distribution 10 months after a contribution falls inside the 2-year presumption, and no facts rebut it, so it is part of a disguised sale.\n\n**$54,000; $84,000.** This is the answer. The $90,000 pays for $90,000 ÷ $300,000 = 30% of the land. Sam's basis in that part is 30% × $120,000 = $36,000, so his gain is $90,000 - $36,000 = $54,000. The other 70% is contributed, and its basis, $84,000, becomes his outside basis.\n\n**$54,000; $120,000.** This computes the gain correctly but leaves the full $120,000 of basis in Sam's interest. The $36,000 of basis in the part sold was used up in computing the gain; only the contributed part's basis carries over.\n\n**$90,000; $120,000.** This treats all the cash as gain and all of the land as contributed. A part sale allocates a matching part of the basis to what is sold, which both lowers the gain and reduces the basis contributed.\n\nKodiak, for its part, takes a $90,000 cost basis in the 30% it bought and an $84,000 carryover basis in the 70% contributed, $174,000 in all.",
+      "followups": [
+        "What if Kodiak paid the $90,000 three years later?",
+        "What if the distribution were $300,000?",
+        "What facts could rebut the presumption of a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01132.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the disguised sale rule for a contribution followed by a distribution.\n\nThe idea: a partner could try to sell property to a partnership tax-free by calling the transfer a contribution and taking cash out shortly afterward as a distribution. The disguised sale rules look through the labels to the substance.\n\nThe rule: if a partner contributes property and receives a related distribution of money or other property, the transaction may be treated as a sale of the property to the partnership. A contribution and distribution within 2 years of each other are presumed to be a sale; after 2 years, they are presumed not to be. Either presumption can be rebutted by the facts. When the distribution is less than the property's value, the partner sells only part of it and contributes the rest.\n\nApplied here: the cash came 10 months after the contribution, and nothing rebuts the presumption, so Sam sold $90,000 ÷ $300,000 = 30% of the land. His gain is $90,000 - (30% × $120,000) = $54,000. The other 70% is a tax-free contribution, so his outside basis is 70% × $120,000 = $84,000. The cash is sale proceeds, so it does not reduce that basis.\n\nSee [Disguised Sales](/tcp/entity-tax-planning/tax-planning-for-partnerships#disguised-sales-707a2b).",
+      "followups": [
+        "What are the signs of a disguised sale?",
+        "What is Kodiak's basis in the land afterward?",
+        "How would the answer change after 2 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01132.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the presumption.** Cash 10 months after the contribution, within 2 years, with nothing rebutting it: a disguised sale.\n2. **Fraction sold.** $90,000 ÷ $300,000 = 30%.\n3. **Basis of the part sold.** 30% × $120,000 = $36,000.\n4. **Gain.** $90,000 - $36,000 = $54,000.\n5. **Outside basis.** The 70% contributed carries its basis: 70% × $120,000 = $84,000. The cash does not reduce it.\n\nThe answer is $54,000; $84,000. On the exam, check the 2-year window first, then use the cash-to-value fraction to split both the property and its basis.",
+      "followups": [
+        "What if the cash were $150,000?",
+        "What if the land's basis were $300,000?",
+        "Why doesn't the cash reduce Sam's outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01132.mcq-explain-choices": 1,
+    "MCQ-TCP-01132.mcq-concept": 1,
+    "MCQ-TCP-01132.mcq-steps": 1
+  }
+}

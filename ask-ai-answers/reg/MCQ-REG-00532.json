@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00532",
+  "hash": "7f76750eec05",
+  "answers": [
+    {
+      "id": "MCQ-REG-00532.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $84,000. The excess business loss limit combines the income and deductions of all of a noncorporate taxpayer's businesses. Gwen's net business loss is $400,000 - $60,000 = $340,000, and the part above the $256,000 single threshold, $340,000 - $256,000 = $84,000, is disallowed for 2026 and carries forward as part of her NOL.\n\n**$0.** This counts the $300,000 of wages as business income, which shrinks the net business loss to $40,000, under the threshold. Wages do not count as business income for this limit, so they cannot absorb the business loss.\n\n**$84,000.** This is the answer: the combined net business loss less the threshold.\n\n**$144,000.** This ignores the partnership income: $400,000 - $256,000. The limit applies to the net loss from all of Gwen's businesses combined, and the $60,000 from the partnership, where she materially participates, is business income.\n\n**$340,000.** This disallows the whole net business loss. Only the part above the threshold is disallowed; the other $256,000 is deductible against her other income.\n\nThe $10,000 of interest is a distractor too: investment income is not business income. The $256,000 that is allowed offsets her wages and interest.",
+      "followups": [
+        "How is the $84,000 used in later years?",
+        "What if Gwen filed a joint return with no other businesses?",
+        "Does this limit apply to a C corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00532.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the fourth hurdle, the excess business loss limit.\n\nIn plain English, even after a loss clears basis, at risk, and the passive rules, a noncorporate taxpayer cannot use an unlimited business loss to wipe out wages and investment income in one year. Net business losses above a threshold are pushed into later years as an NOL.\n\nThe rule: combine the deductions and the income and gains of all the taxpayer's trades or businesses. If deductions exceed business income by more than the threshold, the excess is disallowed for the year and carries forward as part of the net operating loss. Wages do not count as business income. For 2026 the threshold is $256,000 ($512,000 married filing jointly).\n\n| | Amount |\n|---|---:|\n| Sole proprietorship loss | $400,000 |\n| Less partnership income | (60,000) |\n| Net business loss | $340,000 |\n| Less the single threshold | (256,000) |\n| Excess business loss | $84,000 |\n\nGwen's $300,000 of wages and $10,000 of interest stay out of the computation; they are what the allowed $256,000 offsets. The $84,000 excess becomes part of her NOL carryforward. See [Hurdle 4: Excess Business Loss (§461(l))](/reg/taxation-of-individuals/loss-limitations#hurdle-4-excess-business-loss-461l).",
+      "followups": [
+        "What is the single threshold for 2027?",
+        "Why do wages count differently when computing an NOL?",
+        "Where does a suspended passive loss fit before this limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00532.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Gather the business items.** Sole proprietorship: a $400,000 loss. Partnership in which Gwen materially participates: $60,000 of income.\n2. **Leave out what is not business income.** The $300,000 of wages and $10,000 of interest do not count.\n3. **Net the businesses.** $400,000 - $60,000 = a $340,000 net business loss.\n4. **Find the threshold.** Gwen files single, so the 2026 threshold is $256,000.\n5. **Compute the excess.** $340,000 - $256,000 = $84,000.\n\nThe answer is $84,000. It becomes part of Gwen's NOL carryforward, and the $256,000 allowed offsets her wages and interest.\n\nOn the exam, wages are the item to watch. They do not count as business income for the excess business loss limit, but they do count as business income in computing an NOL.",
+      "followups": [
+        "What if the partnership had allocated a $60,000 loss instead?",
+        "How does the 80% limit apply when the NOL is used?",
+        "Would the losses face this limit if they were passive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00532.mcq-explain-choices": 1,
+    "MCQ-REG-00532.mcq-concept": 1,
+    "MCQ-REG-00532.mcq-steps": 1
+  }
+}

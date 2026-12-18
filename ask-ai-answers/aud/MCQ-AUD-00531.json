@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00531",
+  "hash": "5aba5f019e6b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00531.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the assessed risk of misstatement in payroll increases. AU-C 330 requires more persuasive evidence the higher the assessed risk of material misstatement, so AU-C 520 explains that as the assessed risk increases, the amount of difference the auditor accepts without further investigation decreases.\n\n**Performance materiality rises from $150,000 to $200,000.** The threshold is based on materiality, usually performance materiality. A higher performance materiality would allow a larger threshold, not a smaller one, so this moves the threshold the wrong way.\n\n**The prior year's audit found no misstatements in payroll.** A clean history tends to lower the assessed risk, which supports keeping the $50,000 threshold or raising it.\n\n**The auditor will also perform tests of details on payroll.** Tests of details provide part of the assurance for payroll, so the analytical procedure has less to prove on its own. Its threshold need not fall.\n\n**The assessed risk of misstatement in payroll increases.** This is the answer. Higher risk calls for more persuasive evidence from the procedure, so the auditor accepts only smaller differences without investigating them and lowers the threshold below $50,000.\n\nPayroll's size, about $12,000,000, is background. It does not by itself tell the auditor which way the threshold should move.",
+      "followups": [
+        "How small does the threshold need to be, given materiality?",
+        "What could raise the assessed risk of misstatement in payroll?",
+        "Does a lower threshold mean more differences get investigated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00531.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor sets the threshold for a substantive analytical procedure: how large a difference between the expectation and the recorded amount can be accepted without further investigation.\n\nIn plain English, the threshold reflects how much the procedure has to prove. The more worried the auditor is about an account, the less slack it gives the comparison.\n\nThe rule has three parts:\n\n- The threshold is based on materiality, usually performance materiality, and on the assurance the auditor wants from the procedure.\n- AU-C 330 requires more persuasive evidence as the assessed risk of material misstatement rises, so as the assessed risk increases, the difference the auditor accepts without further investigation decreases.\n- The threshold must be small enough that an unexamined difference of that size, alone or added to other misstatements, could not make the statements materially misstated.\n\nThe chapter's Polar example shows the effect. With performance materiality of $100,000, low-risk rent expense gets a $60,000 threshold, and higher-risk commissions get $20,000. A $35,000 difference passes for rent but is investigated for commissions.\n\nFor Kodiak's payroll, the same logic applies. Higher performance materiality would point to a larger threshold, a clean prior year tends to lower risk, and tests of details take some of the load off the analytical procedure. Only a rise in assessed risk calls for a lower threshold than $50,000. See [Higher Risk, Lower Threshold](/aud/audit-evidence-and-procedures/analytical-procedures#higher-risk-lower-threshold).",
+      "followups": [
+        "Why is the threshold usually based on performance materiality?",
+        "What happens when a difference exceeds the threshold?",
+        "Can two accounts in one audit have different thresholds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00531.mcq-explain-choices": 1,
+    "MCQ-AUD-00531.mcq-concept": 1,
+    "MCQ-AUD-00531.mcq-remember": 1
+  }
+}

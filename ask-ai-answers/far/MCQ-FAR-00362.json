@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00362",
+  "hash": "9bf9c440c9d0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00362.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Appropriate $1,000,000 of retained earnings within equity.\" A possible recession is a general business risk, not a contingency, so nothing can be charged to income or set up as a liability for it. An appropriation of retained earnings is the one acceptable way to make the board's concern visible.\n\n**Accrue a $1,000,000 loss and a liability for future losses.** No loss event has occurred, and no present obligation exists at year-end. A possible recession is not a contingency, so ASC 450 allows no accrual.\n\n**Record an expense and an allowance that reduces Bear's assets.** No asset has been impaired at December 31, Year 1, so there is nothing to write down. An allowance for future losses is a reserve by another name and is not permitted.\n\n**Appropriate retained earnings and charge later losses against it.** The appropriation itself is allowed, but no cost or loss may ever be charged against it. When losses come, they go through the income statement like any others.\n\n**Appropriate $1,000,000 of retained earnings within equity.** This is the answer. The appropriation moves part of retained earnings into a separate equity account to signal the board's concern. It changes neither income nor liabilities:\n\n```journal\nDec 31, Year 1\nDr. Retained earnings[e] 1,000,000\nCr. Retained earnings appropriated[e] 1,000,000\n```\n\nWhen the risk passes, the appropriation is returned to unappropriated retained earnings.",
+      "followups": [
+        "Why can't losses be charged against the appropriation?",
+        "Does Bear need to disclose the recession risk under ASC 450?",
+        "How is the appropriation reversed later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00362.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A contingency needs a condition that already exists at the balance sheet date. A possible recession, a tariff increase, or the chance of a future fire creates no present obligation and impairs no asset, so it is a **general or unspecified business risk**, not a contingency. ASC 450 permits no accrual for such risks and requires no disclosure of them.\n\nA \"reserve\" for such risks would let a company smooth its income: charge a large expense in a good year, then absorb later losses against the reserve instead of through income. The rules shut that door. Expenses and liabilities follow events that have happened, not fears about what might.\n\nA board that still wants the risk to show can **appropriate retained earnings**. The appropriation:\n\n- Debits retained earnings and credits retained earnings appropriated, both within equity.\n- Has no effect on income, assets, or liabilities.\n- May never absorb a cost or loss; later losses are charged to income.\n- Is returned to unappropriated retained earnings when no longer needed.\n\nBear's board has no loss event, only a worry about next year. So the only acceptable choice is to appropriate $1,000,000 of retained earnings within equity. See [What the Notes Disclose](/far/liabilities/contingencies-and-commitments#what-the-notes-disclose).",
+      "followups": [
+        "Is self-insurance against future losses a contingency?",
+        "What if a recession had already caused an impairment?",
+        "Why does GAAP avoid the word \"reserve\" for liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00362.mcq-explain-choices": 1,
+    "MCQ-FAR-00362.mcq-concept": 1,
+    "MCQ-FAR-00362.mcq-remember": 1
+  }
+}

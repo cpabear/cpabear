@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01118",
+  "hash": "11c980ff6ebf",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01118.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the bank is not an intended user, because it is neither a user entity nor a user auditor. A SOC 1® report is restricted to the service organization's management, its user entities, and the auditors of those user entities.\n\n**Yes, since a SOC 1® report is a general-use report.** This confuses SOC 1® with the general-use reports. SOC 3® and SOC for Cybersecurity reports can go to anyone; SOC 1® and SOC 2® reports are restricted.\n\n**Yes, since the bank understands the nature of the system.** This borrows the test for a SOC 2® report, whose intended users include other specified parties with enough knowledge to understand it, such as business partners, prospective customers, and regulators. A SOC 1® report has a fixed list of intended users, and knowledge does not add anyone to it.\n\n**No, since only Kodiak's management may use the report.** The conclusion is right but the reason is wrong. The restriction is not to management alone: user entities and their auditors are the very readers a SOC 1® report is written for.\n\n**No, since the bank is not a user entity or user auditor.** This is the answer. The bank lends Kodiak $4 million but uses none of its services, so it is not a user entity, and it audits no insurer's financial statements, so it is not a user auditor. Its credit officers' knowledge of claims processing does not change that.\n\n| Report | Intended users |\n|---|---|\n| SOC 1® | Management, user entities, user auditors |\n| SOC 2® | Management, user entities, other specified parties with enough knowledge |\n| SOC 3® | Anyone |\n| SOC for Cybersecurity | Anyone |",
+      "followups": [
+        "Could the bank be a specified party of a SOC 2® report?",
+        "Why is a SOC 3® report allowed to be general use?",
+        "Who are the intended users of a SOC for Cybersecurity report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01118.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the purpose and intended users of a SOC 1® report.\n\nA SOC 1® report exists for one job: helping user entities and their auditors with financial reporting. A service organization's controls over the transactions it processes become part of each customer's internal control over financial reporting, and the customer's auditor needs evidence about them. Because the report is built for that audience, its use is restricted to the people who need it for that purpose.\n\nThe rule: a SOC 1® report addresses controls at a service organization relevant to user entities' internal control over financial reporting, is performed under AT-C section 320, and is restricted to the service organization's management, its user entities, and user auditors. A SOC 2® report is also restricted, but to management, user entities, and other specified parties with enough knowledge to understand it. SOC 3® and SOC for Cybersecurity reports are general use.\n\nApplied to Kodiak: the bank is a lender, not a customer of Kodiak's claims services, and it does not audit any insurer. It falls outside the three groups, so it is not an intended user, even though its credit officers understand claims processing. The $4 million credit line is a reason the bank cares about Kodiak, not a reason it can use the report.\n\nSee [Types of SOC Reports](/isc/soc-engagements/planning-and-performing-soc-engagements#types-of-soc-reports).",
+      "followups": [
+        "Under which AT-C sections is a SOC 1® engagement performed?",
+        "What subject matter does a SOC 2® report cover?",
+        "Why does a user auditor need a Type 2 report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01118.mcq-explain-choices": 1,
+    "MCQ-ISC-01118.mcq-concept": 1
+  }
+}

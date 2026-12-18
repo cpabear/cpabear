@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00765",
+  "hash": "25dad17bd859",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00765.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to keep the 10% rate set before testing and evaluate against it. The tolerable and expected rates are set before testing and drive the sample size, and the results are evaluated against the rate that was planned.\n\n**Raise the rate, since the service auditor is the one who sets it.** The service auditor does set the tolerable rate, but it sets it before testing. Changing it after seeing the results would let the results decide the standard they are judged by. The choice of 20% is no accident: 2 deviations in 25 leave open a population rate of almost 20% at 90% confidence, so 20% is about the lowest rate that would let this sample pass.\n\n**Keep the 10% rate set before testing and evaluate against it.** This is the answer. The tolerable rate of 10%, the expected rate of none, and the daily frequency of the review together set the sample of 25. Judged against that 10%, 2 deviations in 25 are far more than the sample can support.\n\n**Raise the rate only if both deviations had an isolated cause.** The cause matters in deciding the next step: whether to extend the sample or examine all the affected items. It does not justify changing the tolerable rate after testing.\n\n**Raise the rate if management agrees to the change in writing.** The tolerable rate is the service auditor's judgment. Management's agreement cannot make a rate chosen to fit the results appropriate, and management has an interest in the review being judged effective.\n\nFrom here, the service auditor investigates the causes of the 2 deviations and evaluates whether CC7.2 was met through other controls.",
+      "followups": [
+        "What happens to CC7.2 if no other control addresses it?",
+        "Can one deviation in 25 be extended to 40?",
+        "How are the 2 deviations written in the results?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00765.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the tolerable rate of deviation is set and why it cannot move after testing.\n\nThe idea: a test is only meaningful if the standard is fixed before the evidence comes in. A tolerable rate chosen after the results are known is not a standard at all; it simply restates the results as a pass.\n\nThe rule: the **tolerable rate of deviation** is the highest rate at which a control can fail and still be considered effective. The service auditor sets it, and the rate it expects (usually none), before testing. With how often the control operates, those choices set the sample size. The results are then evaluated against the planned rate. When deviations exceed what the sample can support, the service auditor investigates their causes and considers other controls that address the criterion; it does not loosen the rate.\n\nApplied to Polar's daily review of security alerts:\n\n| Item | Polar's test |\n|---|---|\n| Tolerable rate | 10% |\n| Expected rate | None |\n| Frequency | Daily, so 25 days |\n| Result | 2 days with no evidence of review |\n\nTwo deviations in 25 is an 8% sample rate, but the upper limit on the population rate at 90% confidence is close to 20%, far above 10%. Raising the tolerable rate to 20% would turn that result into a pass only by moving the target to where the arrow landed.\n\nSo the service auditor keeps the 10% rate set before testing and evaluates against it, then looks at the causes of the deviations and at other controls for CC7.2. See [Tolerable Deviations and Sample Sizes](/isc/soc-engagements/evaluating-soc-2-controls#tolerable-deviations-and-sample-sizes).",
+      "followups": [
+        "Why are samples planned on expecting no deviations?",
+        "What would a 20% tolerable rate have meant for the sample size?",
+        "How does a clean sample of 25 support a 10% rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00765.mcq-explain-choices": 1,
+    "MCQ-ISC-00765.mcq-concept": 1,
+    "MCQ-ISC-00765.mcq-remember": 1
+  }
+}

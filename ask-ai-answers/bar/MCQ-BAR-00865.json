@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00865",
+  "hash": "10458a2e38e0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00865.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000; $200,000. The unspent bond proceeds are restricted by the creditors' covenants, and the rest of a capital projects fund's positive balance is assigned, not unassigned.\n\n**$0; $700,000.** This treats the bond proceeds as assigned to the library because the fund exists to build it. But bond covenants are a constraint imposed by creditors, an outside party, and an external constraint makes an amount restricted.\n\n**$500,000; $0.** This gets the restricted amount right but leaves the $200,000 as unassigned, as it would be in the general fund. Only the general fund reports a positive unassigned balance. In any other governmental fund, a positive balance that is not restricted or committed is assigned to the fund's purpose.\n\n**$500,000; $200,000.** This is the answer. The $500,000 constrained by the covenants is restricted, and the $200,000 left from the general fund's transfer, constrained by neither an outside party nor an ordinance, is assigned: $700,000 - $500,000 = $200,000.\n\n**$700,000; $0.** This treats the whole balance as restricted because the fund was set up to build the library. Restriction comes from the source of the constraint, not from the fund's purpose. Only the bond proceeds carry an external constraint; the transferred money does not.",
+      "followups": [
+        "What if a council ordinance had dedicated the $200,000?",
+        "When would a capital projects fund report unassigned fund balance?",
+        "Why aren't the bonds on this fund's balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00865.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 54 classifies fund balance in a governmental fund other than the general fund.\n\nTwo rules combine. First, classification follows the **source** of the constraint, not the fund's name or purpose: a constraint imposed by creditors, grantors, contributors, or other governments' laws makes an amount restricted, and formal action by the highest decision-making authority makes it committed. Second, unassigned fund balance is the general fund's residual. Money in any other governmental fund is there because someone intends it for that fund's purpose, so a remaining positive balance that is not restricted or committed is **assigned**. Another governmental fund reports unassigned fund balance only when it has a deficit, and then the amount is negative.\n\n| Library construction fund | Constraint | Classification | Amount |\n|---|---|---|--:|\n| Unspent bond proceeds | Bond covenants (creditors) | Restricted | $500,000 |\n| Left from the general fund transfer | No external constraint, no ordinance | Assigned | 200,000 |\n| Total fund balance | | | $700,000 |\n\nSo the fund reports $500,000 restricted and $200,000 assigned. See [Fund Balance Classifications](/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-classifications).",
+      "followups": [
+        "How would a deficit in this fund be reported?",
+        "Is a grantor's restriction treated like a bond covenant?",
+        "What makes an amount committed instead of assigned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00865.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the bond proceeds.** The covenants are imposed by creditors, an outside party, so the $500,000 is restricted.\n2. **Find what is left.** $700,000 - $500,000 = $200,000, from a general fund transfer, constrained by neither an outside party nor an ordinance. It is not restricted or committed.\n3. **Apply the rule for funds other than the general fund.** A positive balance that is not restricted or committed is assigned, not unassigned. Assigned: $200,000.\n4. **Answer in the order asked.** Restricted, then assigned: $500,000; $200,000.\n\nOn the exam, positive unassigned fund balance outside the general fund is never correct. A choice that leaves a capital projects, special revenue, or debt service fund's leftover balance in unassigned is wrong.",
+      "followups": [
+        "How does the general fund report its transfer out?",
+        "What if the fund had spent more than it had?",
+        "Does a debt service fund follow the same rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00865.mcq-explain-choices": 1,
+    "MCQ-BAR-00865.mcq-concept": 1,
+    "MCQ-BAR-00865.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00637",
+  "hash": "c81cb4d63917",
+  "answers": [
+    {
+      "id": "MCQ-REG-00637.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000: the full $9,000 of unemployment compensation, the full $6,000 of gambling winnings, and the $5,000 of punitive damages. Only the $10,000 of compensatory damages for her injuries is excluded.\n\n**$15,000.** This excludes the punitive damages along with the compensatory damages: $9,000 + $6,000. Only damages received on account of a physical injury are excluded, under §104(a)(2); punitive damages are taxable even in a physical injury case.\n\n**$16,000.** This nets the gambling losses against the winnings: $9,000 + ($6,000 - $4,000) + $5,000. Winnings are included in full, and losses are deductible only as an itemized deduction, at 90% and limited to winnings.\n\n**$19,100.** This reports the unemployment compensation net of the tax withheld: ($9,000 - $900) + $6,000 + $5,000. Box 1 of Form 1099-G is the full amount paid, and the $900 in box 4 is a payment against her tax.\n\n**$20,000.** This is the answer: $9,000 + $6,000 + $5,000.\n\nThe punitive damages go on Schedule 1, line 8z, with other income that has no line of its own; the compensatory damages are not reported at all.",
+      "followups": [
+        "How much of the $4,000 of losses could Pam deduct?",
+        "Are the compensatory damages reported anywhere?",
+        "Where does the $900 withheld go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00637.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question pulls three sections of the chapter together. Each item has its own rule, and each wrong choice misapplies one of them.\n\n| Item | Rule | Gross income |\n|---|---|---:|\n| Unemployment compensation, Form 1099-G, box 1 | Fully taxable; the $900 in box 4 is a payment, already inside box 1 | $9,000 |\n| Slot machine winnings, Form W-2G | Included in full; losses only as an itemized deduction | 6,000 |\n| Punitive damages, Form 1099-MISC | Taxable even in a physical injury case; Schedule 1, line 8z | 5,000 |\n| Compensatory damages for the dog bite injuries | Excluded under §104(a)(2); not reported | 0 |\n| Total | | $20,000 |\n\nThe common thread is that gross income is figured item by item, and gross. Withholding does not reduce the income it was withheld from, losses are not netted against winnings, and the exclusion for physical injury damages covers compensatory damages but not punitive ones.\n\nThe $4,000 of gambling losses still matters, but below AGI: if Pam itemizes, she can deduct 90% × $4,000 = $3,600, within her $6,000 of winnings. See [Gambling Winnings on Form W-2G](/reg/taxation-of-individuals/how-to-review-form-1040#gambling-winnings-on-form-w-2g).",
+      "followups": [
+        "Would a Form 1099-MISC for the compensatory damages change anything?",
+        "Is unemployment compensation ever excluded?",
+        "What if Pam's gambling losses were $8,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00637.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Unemployment compensation.** Box 1 is the full amount paid, $9,000. The $900 withheld is a payment, not a reduction: $9,000.\n2. **Gambling winnings.** Included in full: $6,000. The $4,000 of losses is not netted here.\n3. **Punitive damages.** Taxable even though the case was about a physical injury: $5,000.\n4. **Compensatory damages.** Received on account of a physical injury, so excluded: $0.\n5. **Total.** $9,000 + $6,000 + $5,000 = $20,000.\n\nThe gambling losses can be an itemized deduction of 90% × $4,000 = $3,600, within the $6,000 of winnings, if Pam itemizes. They do not reduce gross income.\n\nOn the exam, work each item in a mixed list gross: full winnings, full unemployment, and every taxable piece of a settlement. Deductions and payments come later on the return.",
+      "followups": [
+        "Which damages does §104(a)(2) exclude?",
+        "How is the $900 withheld credited?",
+        "What if Pam takes the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00637.mcq-explain-choices": 1,
+    "MCQ-REG-00637.mcq-concept": 1,
+    "MCQ-REG-00637.mcq-steps": 1
+  }
+}

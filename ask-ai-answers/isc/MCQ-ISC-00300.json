@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00300",
+  "hash": "6be58df2d3c0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00300.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.00%. Cycle time efficiency is touch time divided by cycle time: (18 + 6) minutes ÷ 2,400 minutes = 24 ÷ 2,400 = 1%.\n\n**0.75%.** This counts only the clerk's 18 minutes: 18 ÷ 2,400 = 0.75%. The approver's 6 minutes of review are work on the invoice too, so they are part of touch time.\n\n**1.00%.** This is the answer. Touch time is 18 + 6 = 24 minutes. Cycle time is 5 working days × 8 hours = 40 hours, or 40 × 60 = 2,400 minutes. 24 ÷ 2,400 = 1%.\n\n**60.00%.** This divides 24 minutes by 40 hours without converting the hours: 24 ÷ 40 = 60%. Both times must be in the same unit before dividing.\n\n**99.00%.** This is the share of the cycle spent waiting, (2,400 - 24) ÷ 2,400 = 2,376 ÷ 2,400 = 99%, not the share spent working.\n\nThe $40 hourly pay rate is there to distract. Efficiency compares two times, so cost does not enter it.\n\nThe result says the invoice spends 99% of its cycle waiting. The improvement to look for is removing the waits, for example by routing approvals through workflow, rather than speeding up the 24 minutes of work.",
+      "followups": [
+        "How much would halving the touch time shorten the cycle?",
+        "Where does waiting show on a BPMN diagram?",
+        "What efficiency does the chapter's 12-minute example give?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00300.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests cycle time efficiency, a measure of how much of a process's elapsed time is spent working rather than waiting.\n\nThe idea: an invoice can take days to approve and still get only minutes of attention. Two times capture that:\n\n- **Cycle time** is the elapsed time from start to end for one item, here from receipt to approval for payment.\n- **Touch time** is the time someone, or some system, actually works on the item.\n\nThe rule, with both times in the same unit:\n\n$$\\text{Cycle time efficiency} = \\frac{\\text{Touch time}}{\\text{Cycle time}}$$\n\nApplied to Grizzly:\n\n| Item | Minutes |\n|---|---:|\n| Clerk keying and matching | 18 |\n| Approver reviewing | 6 |\n| Touch time | 24 |\n| Cycle time: 40 hours × 60 | 2,400 |\n\n24 ÷ 2,400 = 1%. The pay rate does not enter, because the measure compares time with time.\n\nIn administrative processes the result is usually tiny, and the message is clear: the invoice spends 99% of its cycle waiting. Working faster would hardly change the cycle time; removing the waits would, for example by routing approvals through workflow. See [Cycle Time and Capacity](/isc/data-management/business-process-models#cycle-time-and-capacity).",
+      "followups": [
+        "How is capacity different from cycle time?",
+        "Would a faster approver raise the efficiency much?",
+        "What shows waiting on a flowchart?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00300.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find touch time.** Add every minute someone actually works on the invoice: the clerk's 18 minutes + the approver's 6 minutes = 24 minutes.\n2. **Find cycle time.** The invoice took 5 working days of 8 hours: 5 × 8 = 40 hours.\n3. **Put both in the same unit.** 40 hours × 60 = 2,400 minutes.\n4. **Divide.** 24 ÷ 2,400 = 0.01, or 1.00%.\n5. **Set aside what the formula does not use.** The $40 hourly pay rate is a cost, not a time.\n\nThe answer is 1.00%.\n\nOn the exam, convert units before dividing and count every person's work as touch time. Each trap choice comes from skipping one step: 0.75% leaves out the approver, 60% skips the conversion, and 99% is the waiting share, 100% - 1%.",
+      "followups": [
+        "What would the efficiency be with 12 minutes of work?",
+        "How should Grizzly shorten the cycle?",
+        "Does a system's processing time count as touch time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00300.mcq-explain-choices": 1,
+    "MCQ-ISC-00300.mcq-concept": 1,
+    "MCQ-ISC-00300.mcq-steps": 1
+  }
+}

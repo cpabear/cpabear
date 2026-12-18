@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01778",
+  "hash": "1643e7188145",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01778.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to determine whether the matter should also go to the full board. When the auditor communicates with a subgroup of those charged with governance, such as an audit committee, it also determines whether it needs to communicate with the governing body as a whole.\n\n**Determine whether the matter should also go to the full board.** This is the answer. Grizzly's audit committee is three of the board's nine directors. Most findings can stop there, but kickbacks arranged by a senior executive that materially misstated cost of sales are the kind of matter the full board should hear.\n\n**Give the chief operating officer a chance to respond first.** The auditor often discusses a matter with management first, to clarify the facts. That practice does not apply when the matter concerns management's own competence or integrity. Evidence that an officer arranged kickbacks goes to those charged with governance without a preview for that officer.\n\n**Notify Grizzly's bank, since it relies on the statements.** This confuses users of the statements with the recipients of the auditor's communications. The bank relies on the audited statements but has no governance role, and the auditor's findings are confidential.\n\n**Nothing more, since the audit committee acts for the full board.** This treats the committee as the end of the line. The standard asks the auditor to decide whether the whole governing body needs to hear a matter, and a serious fraud involving a senior executive is a leading example of one that should not stop at the committee.\n\nThe $5,000,000 loan and the committee's makeup of outside directors do not change the answer.",
+      "followups": [
+        "When is it appropriate to discuss a matter with management first?",
+        "How does the rule work when the owner runs the company?",
+        "Which frauds must the auditor communicate to the committee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01778.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who should receive the auditor's communication when governance is shared between a board and a committee of it.\n\nThe idea: the audit committee is a subgroup of the board, set up to oversee financial reporting, and most of the auditor's findings go there. But the board as a whole remains responsible for overseeing the entity. A matter serious enough that every director should know about it should not stop at the committee.\n\nThe rule: AU-C 260 addresses three situations.\n\n- When the auditor communicates with a subgroup, such as the audit committee, it determines whether it also needs to communicate with the governing body as a whole.\n- When everyone charged with governance also manages the entity, a matter communicated to them as managers need not be repeated in their governance role, if that adequately informs them.\n- The auditor often discusses a matter with management first, but not when the matter concerns management's competence or integrity.\n\nApplied here: Grizzly's board has nine members, and the committee is three of them. Evidence that the chief operating officer arranged kickbacks that materially misstated cost of sales is a serious fraud involving a senior executive, the kind of matter the full board should hear. So the firm determines whether to take it to the full board. It does not preview the evidence with the officer, and the bank is not a recipient.\n\nSee [Who Receives the Communication](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#who-receives-the-communication).",
+      "followups": [
+        "What if the chief operating officer also sat on the board?",
+        "Must fraud involving management always go to the committee?",
+        "What if the committee refuses to meet with the auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01778.mcq-explain-choices": 1,
+    "MCQ-AUD-01778.mcq-concept": 1
+  }
+}

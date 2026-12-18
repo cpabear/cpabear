@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01197",
+  "hash": "29ab911abe5a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01197.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is GAAS plus the additional GAGAS requirements. The grant agreement requires a Government Auditing Standards audit, and for financial audits GAGAS incorporates the AICPA's Statements on Auditing Standards by reference and adds its own requirements on top.\n\n**GAAS plus the additional GAGAS requirements.** This is the answer. The Yellow Book applies whenever a law, regulation, contract, grant agreement, or policy requires it, and Polar Foundation's state grant agreement does. Because this is an audit of financial statements, the auditor follows GAAS and the Yellow Book's added requirements for ethics, competence, quality management, and reporting.\n\n**GAAS only, since the foundation is not a government.** GAGAS is not limited to governments. It reaches nonprofits and other entities that receive government awards whenever a requirement such as a grant agreement calls for it, as this one does.\n\n**GAGAS only, which replaces GAAS for grant recipients.** GAGAS does not replace GAAS in a financial audit; it builds on it. The only GAGAS engagements that follow the Yellow Book alone are performance audits, which have no counterpart in the AICPA standards.\n\n**The SSAEs plus the additional GAGAS requirements.** The attestation standards plus GAGAS govern attestation engagements, such as an examination of compliance or of performance measures. This engagement is an audit of the foundation's financial statements, so GAAS is the base.\n\nThe fact that Polar Foundation expends no federal awards is there to distract. It means no single audit is involved, but the grant agreement alone is enough to require GAGAS.",
+      "followups": [
+        "What would change if Polar expended $1,000,000 of federal awards?",
+        "Who issues the Yellow Book?",
+        "Which engagements follow GAGAS alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01197.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when Government Auditing Standards apply and how they relate to GAAS. The Yellow Book exists because entities that spend public money answer to taxpayers, legislators, and grantors, who need more from an audit than creditors and owners do. It is issued by the Comptroller General of the United States, who heads the GAO, and it is not an AICPA or PCAOB standard.\n\nTwo rules settle the question:\n\n- **When GAGAS applies.** Auditors follow it when a law, regulation, contract, grant agreement, or policy requires it. That is common for state and local governments and federal agencies, but it also reaches nonprofits and other entities that receive government awards.\n- **What a GAGAS financial audit follows.** GAGAS incorporates the AICPA's Statements on Auditing Standards by reference and adds requirements for ethics, competence, quality management, and reporting. The auditor follows GAAS plus the Yellow Book.\n\n| Engagement | Standards followed |\n|---|---|\n| Financial audit | GAAS plus GAGAS |\n| Attestation engagement or review of financial statements | SSAEs or SSARSs plus GAGAS |\n| Performance audit | GAGAS only |\n\nPolar Foundation is a nongovernmental nonprofit, but its state grant agreement requires a GAGAS audit of its financial statements. That makes it a GAGAS financial audit, so the auditor follows GAAS plus the additional GAGAS requirements. Whether the foundation spends federal money matters only for a single audit, which is not in play. See [What GAGAS Is and When It Applies](/aud/attestation-and-review-engagements/governmental-auditing#what-gagas-is-and-when-it-applies).",
+      "followups": [
+        "What extra requirements does GAGAS add to GAAS?",
+        "Can GAGAS be used with PCAOB standards?",
+        "Which edition of the Yellow Book is current?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01197.mcq-explain-choices": 1,
+    "MCQ-AUD-01197.mcq-concept": 1,
+    "MCQ-AUD-01197.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00615",
+  "hash": "8c481bad6094",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00615.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to foot the listing and agree its total to the general ledger. A sample can describe only the population it is drawn from, and when the auditor samples from information the entity produced, such as Sloth's aged receivables listing, auditing standards require evidence that the listing is complete before the sample is selected.\n\n**Ask management for a written representation.** A written representation does not replace evidence. The standards call for the auditor to obtain evidence that the listing is complete, and management's statement that it is complete does not provide it.\n\n**Remove the balances under $500.** This makes the population less complete, not more. The sample would then say nothing about the balances removed. The concern before sampling runs the other way: making sure nothing is missing.\n\n**Stratify the listing.** Stratifying can make a sample more efficient, but it is a choice, not a requirement, and splitting the listing into groups does nothing to show that the listing itself is complete.\n\n**Foot the listing and agree its total to the general ledger.** This is the answer. Adding up the 2,400 balances and agreeing the $6,200,000 total to the general ledger gives evidence that the listing holds the whole account. A listing that left out one branch office's customers would not agree, and a sample drawn from it would say nothing about that branch.",
+      "followups": [
+        "What if the listing does not agree to the ledger?",
+        "Is the aged listing the right population for existence?",
+        "Does this rule apply to reports from Sloth's software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00615.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second of the two questions the chapter asks about any population: is it complete? A sample can only tell the auditor about the population it was drawn from. If the listing leaves something out, the sample, however well drawn, says nothing about the missing part.\n\nThe rule: before selecting the sample, the auditor obtains evidence that the listing to be sampled is complete. Auditing standards require this whenever the auditor samples from information the entity produced, and footing the listing and agreeing its total to the general ledger is the usual way.\n\nSloth's aged receivables listing was prepared by Sloth's own accounting staff, so it is information the entity produced. Before confirming any balances, the auditor adds up the 2,400 balances and agrees the $6,200,000 total to the general ledger, which gives evidence that the population is the whole account. The listing also answers the chapter's first question, direction: to test existence, the auditor samples from the recorded balances and looks for support, so the recorded listing is the right place to start.\n\nThe other choices do not provide the evidence the standards require. A written representation is management's word, not evidence the auditor obtained. Removing small balances makes the population less complete. Stratifying is an optional way to sample more efficiently. See [Choosing the Population](/aud/audit-sampling/audit-sampling-concepts#choosing-the-population).",
+      "followups": [
+        "How would the population differ for a completeness test?",
+        "What is the sampling unit for this confirmation test?",
+        "What would a listing missing a branch office do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00615.mcq-explain-choices": 1,
+    "MCQ-AUD-00615.mcq-concept": 1,
+    "MCQ-AUD-00615.mcq-remember": 1
+  }
+}

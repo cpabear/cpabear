@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00763",
+  "hash": "83cff1d4c786",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00763.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Unrecaptured §1250 gain cannot exceed the net §1231 gain, and the machine's loss cuts the net §1231 gain to $40,000.\n\n**$40,000.** This is the answer. The building, depreciated straight-line, has no §1250 recapture, so its $90,000 gain is §1231 gain, and the lesser of that gain or the $120,000 of depreciation, $90,000, is potential unrecaptured §1250 gain. The machine's $50,000 loss is a §1231 loss, so the net §1231 gain is $90,000 - $50,000 = $40,000, all long-term capital gain with no lookback. Unrecaptured §1250 gain is limited to that $40,000.\n\n**$70,000.** This subtracts the machine's loss from the depreciation: $120,000 - $50,000. The starting point is the lesser of the gain or the depreciation, $90,000, and the limit is the net §1231 gain, $40,000.\n\n**$90,000.** This is the lesser of the building's gain or its depreciation, before the limit. Unrecaptured §1250 gain cannot exceed the net §1231 gain.\n\n**$120,000.** This uses all of the depreciation. Unrecaptured §1250 gain is never more than the building's gain, and here the net §1231 gain limits it further.\n\nSo all $40,000 of Reese's long-term capital gain is taxed at up to 25%, and none at the lower rates.",
+      "followups": [
+        "What if the machine's loss had been $20,000?",
+        "Why is the machine's loss a §1231 loss?",
+        "What if Reese had a 2023 net §1231 loss of $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00763.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the limit on unrecaptured §1250 gain when a §1231 loss falls in the same year.\n\nFor an individual, the part of a building's gain that reflects straight-line depreciation is unrecaptured §1250 gain, taxed at up to 25%. It is built in steps:\n\n1. Start with the lesser of the building's gain or its depreciation.\n2. Limit it to the net §1231 gain for the year.\n3. Reduce it first by any lookback recapture.\n\nThis question tests the second step. The 25% layer is part of the net §1231 gain, so it cannot be bigger than that gain. A §1231 loss in the same year shrinks the net gain, and once the net gain falls below the potential 25% gain, the 25% layer shrinks with it.\n\n| Reese | Amount |\n|---|---:|\n| Building gain (no §1250 recapture) | $90,000 |\n| Potential unrecaptured §1250 gain: lesser of $90,000 or $120,000 | 90,000 |\n| Machine loss, a §1231 loss | (50,000) |\n| Net §1231 gain, all long-term capital gain | 40,000 |\n| Unrecaptured §1250 gain, limited to $40,000 | 40,000 |\n\nThe Schedule D worksheet follows the same order: the lesser of the depreciation or the gain for each building, limited to the net §1231 gain, then less the lookback. The answer is $40,000. See [Character: Apply the Rules in Order](/tcp/property-transactions/how-to-review-asset-disposition-schedules#character-apply-the-rules-in-order).",
+      "followups": [
+        "Where is unrecaptured §1250 gain entered on Schedule D?",
+        "How would a C corporation treat this building gain?",
+        "What if the machine had been held only six months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00763.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check for §1250 recapture.** Straight-line depreciation: none. The building's $90,000 gain is §1231 gain.\n2. **Find the potential 25% gain.** Lesser of the $90,000 gain or the $120,000 of depreciation: $90,000.\n3. **Net the §1231 items.** $90,000 - $50,000 machine loss = $40,000 net §1231 gain.\n4. **Apply the lookback.** No net §1231 losses in 2021 through 2025, so all $40,000 is long-term capital gain.\n5. **Apply the limit.** Unrecaptured §1250 gain cannot exceed the net §1231 gain: lesser of $90,000 or $40,000 = $40,000.\n\nAnswer: $40,000.\n\nWork it as a funnel: depreciation, then the building's gain, then the net §1231 gain, then the lookback. Each step can only shrink the 25% layer.",
+      "followups": [
+        "What if the building had been sold at a $130,000 gain?",
+        "Is any of Reese's gain taxed at 15%?",
+        "What if the machine had been sold at a gain instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00763.mcq-explain-choices": 2,
+    "MCQ-TCP-00763.mcq-concept": 2,
+    "MCQ-TCP-00763.mcq-steps": 2
+  }
+}

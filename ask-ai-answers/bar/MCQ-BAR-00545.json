@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00545",
+  "hash": "6c641c7badc0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00545.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. An equity-classified award to a nonemployee is measured at its grant-date fair value, 4,000 × $9 = $36,000, and the cost is recognized as if Polar had paid cash for the work. Cash paid for design work performed evenly over two years would be expensed as the work is done, so half the cost falls in Year 1.\n\n**$0.** This waits until the options vest when the work is finished at the end of Year 2. A nonemployee award has no requisite service period. The cost follows the goods or services, in the same periods a cash payment would, and half the work was performed in Year 1.\n\n**$18,000.** This is the answer: $36,000 × 1/2 = $18,000.\n\n```journal\nDec 31, Year 1\nDr. Design Expense[x] 18,000\nCr. Additional Paid-In Capital (Stock Options)[e] 18,000\n```\n\n**$24,000.** This remeasures the options at their $12 fair value at year-end: 4,000 × $12 × 1/2 = $24,000. Since ASU 2018-07, an equity-classified award to a nonemployee is measured like an employee award: once, at the grant date, and not remeasured afterward.\n\n**$36,000.** This recognizes the whole grant-date fair value on January 1, Year 1, when the options are granted. Polar would expense a cash payment as the work was performed, so the cost is spread with the work: half in Year 1 and half in Year 2.\n\nThe $12 fair value at December 31, Year 1, is there to distract.",
+      "followups": [
+        "What if Polar would have capitalized the design costs?",
+        "Can Polar use the contractual term as the expected term?",
+        "How does this differ from an award to an employee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00545.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how ASC 718 handles share-based payments to nonemployees, such as consultants and suppliers.\n\nThe idea: since ASU 2018-07, a nonemployee award is measured the same way as an employee award, but its cost is recognized differently. A nonemployee does not provide employment, so there is no requisite service period to spread the cost over. Instead, the grantor asks a simple question: what would I have done if I had paid cash?\n\n| | Employee award | Nonemployee award |\n|---|---|---|\n| Measurement | Grant-date fair value, not remeasured | Grant-date fair value, not remeasured |\n| Timing | Over the requisite service period | When goods are received or as services are performed |\n| Asset or expense | Compensation cost, usually an expense | Whatever a cash payment would be: an asset if capitalized, an expense if expensed |\n\nPolar would have expensed cash payments for the design work as the firm performed it, evenly over Years 1 and 2. So the $36,000 grant-date fair value (4,000 × $9) is expensed as the work is done: $18,000 in Year 1 and $18,000 in Year 2. The options vest only at the end of Year 2, but vesting does not set the timing here; the work does. The $12 fair value at year-end is not used, because the award is equity-classified. See [Awards to Nonemployees](/bar/technical-accounting-assets-and-revenue/stock-compensation#awards-to-nonemployees).",
+      "followups": [
+        "How would a supplier paid in options for equipment be recorded?",
+        "Can nonemployee awards have forfeitures too?",
+        "What if the work were all done in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00545.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the award.** Polar will settle the options in shares, so the award is equity-classified and measured once, at the grant date.\n2. **Measure total cost.** 4,000 × $9 = $36,000. The $12 year-end fair value is not used.\n3. **Decide where the cost goes.** Ask what a cash payment would have done. Polar would have expensed cash for the work, so the cost is an expense.\n4. **Decide when.** A cash payment would be expensed as the work is performed, evenly over Years 1 and 2, so half belongs to each year.\n5. **Compute Year 1 cost.** $36,000 × 1/2 = $18,000.\n\nThe answer is $18,000.\n\nOn the exam, for a nonemployee award, replace the share-based payment with cash in your head. Its timing and its asset-or-expense treatment are the answer's timing and treatment.",
+      "followups": [
+        "How much cost does Polar recognize in Year 2?",
+        "What if the firm finished the work in Year 1?",
+        "Why isn't the vesting date the recognition date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00545.mcq-explain-choices": 1,
+    "MCQ-BAR-00545.mcq-concept": 1,
+    "MCQ-BAR-00545.mcq-steps": 1
+  }
+}

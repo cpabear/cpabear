@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00694",
+  "hash": "27a67ff66178",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00694.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800,000. The property's fair value assumes its highest and best use by market participants, and of the uses that are legally permitted, residential development yields the most: $2,000,000 - $200,000 = $1,800,000.\n\n**$1,500,000.** This values the property in its current use. Current use is presumed to be the highest and best use only until market participants would pay more for another use, and they would pay $1,800,000 for the land as a residential site after clearing it.\n\n**$1,800,000.** This is the answer. Residential development is physically possible, legally permissible under the zoning, and financially feasible, and after the $200,000 demolition cost it is worth more than the current use: $1,800,000 against $1,500,000.\n\n**$2,000,000.** This ignores the $200,000 cost of demolishing the warehouse. A buyer paying for a vacant residential site would deduct the cost of making the land vacant.\n\n**$2,100,000.** Office towers would yield the most, but the zoning does not permit them and no change is expected. A use that is not legally permissible cannot be the highest and best use.\n\nThe $900,000 carrying amount and Grizzly's plan to keep the warehouse are there to distract. Fair value is a market-based measure, so neither the property's carrying amount nor Grizzly's own intentions affect it.",
+      "followups": [
+        "What if demolition cost $600,000 instead?",
+        "Does highest and best use apply to financial assets?",
+        "Why doesn't Grizzly's plan to keep the warehouse matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00694.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the highest and best use premise, which applies only to nonfinancial assets such as land, buildings, and equipment.\n\nA buyer pricing property asks what the best thing is that it could do with it. So fair value assumes market participants put the asset to its **highest and best use**: the use that is physically possible, legally permissible, and financially feasible, and that, among those, produces the highest value. The entity's current use is presumed to be the highest and best use unless market or other factors suggest another use would be worth more. What the entity itself plans to do does not matter.\n\nGrizzly's three possible uses:\n\n| Use | Value | Passes all three tests? |\n|---|---:|---|\n| Warehouse, the current use | $1,500,000 | Yes |\n| Residential site, after $200,000 demolition | $1,800,000 | Yes |\n| Office towers | $2,100,000 | No: not legally permissible |\n\nResidential development is the highest value among the permitted uses, so it overcomes the presumption for the current use, and fair value is $1,800,000, even though Grizzly will keep the warehouse. The chapter's parking lot example works the same way. See [Highest and Best Use](/far/special-topics-and-transactions/fair-value-measurement#highest-and-best-use).",
+      "followups": [
+        "Can highest and best use combine the asset with others?",
+        "How is an acquired asset the buyer won't use valued?",
+        "What overcomes the presumption that current use is best?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00694.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the possible uses.** The current use as a warehouse, residential development, and office towers.\n2. **Apply the legal test.** Office towers are not permitted under the zoning, and no change is expected, so the $2,100,000 is out.\n3. **Value each remaining use, net of the cost to get there.** Current use: $1,500,000. Residential: $2,000,000 - $200,000 demolition = $1,800,000.\n4. **Pick the highest.** $1,800,000 is more than $1,500,000, so residential development is the highest and best use, and the presumption for the current use is overcome.\n5. **Ignore entity-specific facts.** The $900,000 carrying amount and Grizzly's plan to keep the warehouse do not enter the measurement.\n\nThe answer is $1,800,000.\n\nOn the exam, screen out any use that is not physically possible, legally permissible, and financially feasible before comparing values, and deduct the cost of getting the asset ready for the use you are valuing.",
+      "followups": [
+        "What if the residential site sold for only $1,600,000?",
+        "Why is the office tower use excluded entirely?",
+        "Does the carrying amount ever matter for fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00694.mcq-explain-choices": 1,
+    "MCQ-FAR-00694.mcq-concept": 1,
+    "MCQ-FAR-00694.mcq-steps": 1
+  }
+}

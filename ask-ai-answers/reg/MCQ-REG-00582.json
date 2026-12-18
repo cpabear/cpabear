@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00582",
+  "hash": "d4f2ccf56c60",
+  "answers": [
+    {
+      "id": "MCQ-REG-00582.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,420. Only the gain above the $500,000 exclusion, $80,000, is taxable, and it enters both net investment income and MAGI. Net investment income of $90,000 is less than the $100,000 by which MAGI exceeds $250,000, so the tax is $90,000 × 3.8% = $3,420.\n\n**$380.** This leaves the home sale out entirely, so net investment income is only the $10,000 of dividends: $10,000 × 3.8%. Gain above the $500,000 exclusion is taxable, so the $80,000 is net investment income and part of MAGI.\n\n**$3,420.** This is the answer. Taxable gain: $580,000 - $500,000 = $80,000. MAGI: $260,000 + $10,000 + $80,000 = $350,000, which is $100,000 over the $250,000 joint threshold. Net investment income: $10,000 + $80,000 = $90,000. The lesser is $90,000, and $90,000 × 3.8% = $3,420.\n\n**$3,800.** This applies 3.8% to the $100,000 of MAGI above the threshold. The tax applies to the lesser of that excess or net investment income, and net investment income is smaller.\n\n**$22,420.** This counts the whole $580,000 gain: net investment income of $590,000, which is less than the MAGI excess, times 3.8%. The $500,000 excluded under §121 is neither net investment income nor part of MAGI.\n\nTheir wages above $250,000 also bring a separate 0.9% additional Medicare tax: $10,000 × 0.9% = $90.",
+      "followups": [
+        "What if this had been their vacation home?",
+        "What if their wages were $200,000?",
+        "Is the $80,000 taxed as long-term capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00582.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the exclusion of gain on the sale of a home interacts with the NIIT.\n\nGain on a home is net investment income, like gain on any property held for personal use or investment, but only the part included in gross income counts. The §121 exclusion (up to $250,000, or $500,000 on a joint return, for an owner who meets the ownership and use tests) takes the excluded gain out of both net investment income and MAGI. Only the taxable gain above the exclusion enters either one. A vacation home gets no exclusion, so all of its gain counts.\n\n| Item | Abby and Cole |\n|---|---:|\n| Gain on the home | $580,000 |\n| Less §121 exclusion | (500,000) |\n| Taxable gain | $80,000 |\n| Net investment income: $80,000 + $10,000 of dividends | $90,000 |\n| MAGI: $260,000 + $10,000 + $80,000 | $350,000 |\n| MAGI above $250,000 | $100,000 |\n| NIIT: 3.8% × the lesser, $90,000 | $3,420 |\n\nWages are never net investment income, but they push MAGI over the threshold, which is why the MAGI excess here is larger than the investment income. See [Gain on the Sale of a Home](/reg/taxation-of-individuals/other-individual-taxes#gain-on-the-sale-of-a-home).",
+      "followups": [
+        "How large is the exclusion for a single owner?",
+        "What if the gain had been exactly $500,000?",
+        "Does passive rental income count as investment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00582.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the exclusion.** $580,000 - $500,000 = $80,000 of taxable gain.\n2. **Compute MAGI.** $260,000 + $10,000 + $80,000 = $350,000.\n3. **Find MAGI above the joint threshold.** $350,000 - $250,000 = $100,000.\n4. **Compute net investment income.** Dividends of $10,000 + taxable gain of $80,000 = $90,000. The wages do not count.\n5. **Take the lesser.** $90,000 is less than $100,000.\n6. **Apply the rate.** $90,000 × 3.8% = $3,420.\n\nThe excluded gain drops out of everything. Leave it out of MAGI and out of net investment income alike, and work only with the taxable $80,000.",
+      "followups": [
+        "What if the home gain were $520,000?",
+        "What if their wages were $350,000?",
+        "How much additional Medicare tax do they owe?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00582.mcq-explain-choices": 1,
+    "MCQ-REG-00582.mcq-concept": 1,
+    "MCQ-REG-00582.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01116",
+  "hash": "3b22f10f7eef",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01116.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,500,000. A change in laws or regulations is measured with the service units approach. The fire code removes 2,000 of the arena's 8,000 seats, or 25% of its service units, and 25% of the $18,000,000 carrying amount is $4,500,000.\n\n**$4,500,000.** This is the answer. Carrying amount: $30,000,000 - $12,000,000 = $18,000,000. Share lost: 2,000 ÷ 8,000 = 25%. Loss: 25% × $18,000,000 = $4,500,000.\n\n**$6,000,000.** This divides the seats lost by the 6,000 seats that remain: 2,000 ÷ 6,000 = one third, and one third of $18,000,000 is $6,000,000. The share of service units lost is measured against the 8,000 seats the arena had before the change.\n\n**$7,000,000.** This applies the 25% to the replacement cost: 25% × $28,000,000 = $7,000,000. The loss is measured in historical-cost terms, so the share lost is applied to the carrying amount. Replacement cost is there to distract; the service units approach does not use it.\n\n**$7,500,000.** This applies the 25% to the arena's historical cost and ignores accumulated depreciation: 25% × $30,000,000 = $7,500,000. The share of service units lost is applied to the carrying amount, cost less accumulated depreciation.\n\nThe county's continued use of the arena matters too: it keeps the arena as a capital asset in service, written down by the lost share, rather than treating it as an asset the government will no longer use.",
+      "followups": [
+        "What entry records this impairment loss?",
+        "What if the fire code change were only temporary?",
+        "How would a fire that damaged the arena be measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01116.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the service units approach to measuring an impairment under GASB 42.\n\nThe idea: a new law or technology can leave an asset physically intact but able to do less. The arena still stands, but it can now seat only 6,000 people instead of 8,000. The part of its cost that bought the lost capacity is gone.\n\nThe rule: impairments caused by changes in laws, regulations, or environmental factors, or by technological obsolescence, are measured with the **service units approach**. The government compares the service units the asset can provide before and after the change, and the impairment loss is the carrying amount times the share of service units lost.\n\n| Step | Amount |\n|---|--:|\n| Carrying amount: $30,000,000 - $12,000,000 | $18,000,000 |\n| Service units lost: (8,000 - 6,000) ÷ 8,000 | 25% |\n| Impairment loss: 25% × $18,000,000 | $4,500,000 |\n\nDifferent causes call for different approaches:\n\n| Cause | Approach |\n|---|---|\n| Physical damage | Restoration cost |\n| Changes in laws, regulations, or environment; obsolescence | Service units |\n| Construction stoppage | Lower of carrying amount or fair value |\n\nThe $28,000,000 cost of a new arena plays no part in the service units approach. See [Other Measurement Approaches](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#other-measurement-approaches).",
+      "followups": [
+        "What counts as a service unit for other assets?",
+        "Must the decline be significant and unexpected?",
+        "How did the Kodiak County jail example work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01116.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the cause and approach.** A new fire code is a change in laws or regulations, so use the service units approach.\n2. **Compute the carrying amount.** $30,000,000 - $12,000,000 = $18,000,000.\n3. **Compute the share of service units lost.** (8,000 - 6,000) ÷ 8,000 = 2,000 ÷ 8,000 = 25%.\n4. **Compute the loss.** 25% × $18,000,000 = $4,500,000.\n5. **Set aside the replacement cost.** The $28,000,000 is not used in this approach.\n\nThe answer is $4,500,000.\n\nOn the exam, the denominator is the capacity before the change, and the base is the carrying amount. Each wrong choice changes one of those two.",
+      "followups": [
+        "What is the arena's carrying amount after the loss?",
+        "What if capacity fell to 7,000 seats instead?",
+        "Which approach applies to a change in manner of use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01116.mcq-explain-choices": 1,
+    "MCQ-BAR-01116.mcq-concept": 1,
+    "MCQ-BAR-01116.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01391",
+  "hash": "373f288f3cd3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01391.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900,000. Payments that grow at a constant rate forever form a growing perpetuity, worth the next payment divided by the required return less the growth rate.\n\n**$450,000.** This divides $54,000 by 9% + 3% = 12%. Adding the growth rate to the discount rate treats growth as if it lowered the value. Larger later payments make the stream worth more, so the formula subtracts growth: r - g.\n\n**$600,000.** This values the stream as a level perpetuity, $54,000 ÷ 0.09. That would be right if every payment stayed at $54,000. Here each payment is 3% larger than the one before, so the stream is worth more.\n\n**$825,688.** This takes $900,000 and discounts it one more year, $900,000 ÷ 1.09. The growing perpetuity formula already gives a value one period before the first payment. The first payment comes one year from today, so $900,000 is a value as of today and needs no further discounting.\n\n**$900,000.** This is the answer: $54,000 ÷ (0.09 - 0.03) = $54,000 ÷ 0.06 = $900,000. The $54,000 is already next year's payment, so it is used as given, not grown by 3% first.\n\nThe 5% after-tax cost of debt is not used. The royalties are discounted at the 9% return Polar requires on this investment.",
+      "followups": [
+        "What if the $54,000 had just been received?",
+        "Why must the required return exceed the growth rate?",
+        "How is a terminal value like a growing perpetuity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01391.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the growing perpetuity. A perpetuity is a payment that continues forever. Payments far in the future are worth almost nothing today, so even an endless stream has a finite value. When each payment grows at a constant rate, the stream is worth more than a level one, but its value is still finite as long as the discount rate exceeds the growth rate.\n\nThe rules:\n\n- Level perpetuity: present value = payment ÷ r.\n- Growing perpetuity: present value = PMT1 ÷ (r - g), where PMT1 is the payment one period from now and r is greater than g. The result is a value one period before that first payment.\n\nApplied to Polar: the first royalty, $54,000, arrives one year from today, so it is PMT1. Polar's required return is 9%, and the payments grow 3% a year. The value is $54,000 ÷ (0.09 - 0.03) = $900,000. Because PMT1 is one year away, the formula's result is a value as of today, which is exactly what Polar needs to decide what to pay. Had the stream been level, it would be worth only $54,000 ÷ 0.09 = $600,000; the growth adds $300,000 of value.\n\nThe chapter's section on [Perpetuities](/bar/business-analysis-prospective/investment-alternatives#perpetuities) covers both formulas and their use for terminal values.",
+      "followups": [
+        "How would 4% growth change the value?",
+        "How do I value a fixed preferred dividend?",
+        "How do I discount a terminal value back to today?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01391.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the pattern.** Payments forever, growing 3% a year: a growing perpetuity.\n2. **Find PMT1.** The first payment, one year from today, is $54,000. It is already next year's amount, so do not grow it.\n3. **Compute r - g.** 9% - 3% = 6%.\n4. **Apply the formula.** $54,000 ÷ 0.06 = $900,000.\n5. **Check the date of the value.** The formula gives a value one period before PMT1. PMT1 is one year away, so $900,000 is today's value, with no more discounting.\n6. **Set aside the unused fact.** The 5% cost of debt is not the rate for this investment.\n\nThe answer is $900,000. On the exam, always ask when the first payment arrives: it tells you which payment goes on top and what date the value is at.",
+      "followups": [
+        "What if the first payment came two years from today?",
+        "How would the value change with no growth?",
+        "Why is the cost of debt not the discount rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01391.mcq-explain-choices": 1,
+    "MCQ-BAR-01391.mcq-concept": 1,
+    "MCQ-BAR-01391.mcq-steps": 1
+  }
+}

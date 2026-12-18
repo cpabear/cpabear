@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00932",
+  "hash": "0bf4b8b1b496",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00932.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4. In a `LIKE` pattern, `_` stands for exactly one character and `%` for any number of characters, including none, and the pattern must fit from the first character unless it starts with `%`.\n\n**2.** This counts only 4000 and 4100, as if `%` stood for exactly one character, which would require four-character codes. `%` can match nothing at all, so the three-character codes 400 and 410 also fit.\n\n**4.** This is the answer. The pattern needs a 4, then any one character, then a 0, then anything or nothing: 400, 4000, 410, and 4100 fit.\n\n**5.** This adds 5400, as if the pattern could be found anywhere in the code, the way `'%4_0%'` would work. Without a leading `%`, the code must begin with 4, and 5400 begins with 5.\n\n**6.** This adds 4010 and 40, as if `_` meant any number of characters, like `%`. `_` takes exactly one character, so the 0 must be the third character: 4010's third character is 1, and 40 has no third character.\n\n| Code | 1st | 2nd | 3rd | Matches? |\n|---|---|---|---|---|\n| 400 | 4 | 0 | 0 | Yes |\n| 4000 | 4 | 0 | 0 | Yes |\n| 4010 | 4 | 0 | 1 | No |\n| 410 | 4 | 1 | 0 | Yes |\n| 4100 | 4 | 1 | 0 | Yes |\n| 40 | 4 | 0 | none | No |\n| 5400 | 5 | 4 | 0 | No |",
+      "followups": [
+        "What would LIKE '4_0' without the % return?",
+        "Does LIKE treat capital and small letters the same?",
+        "Why check the coding convention behind a pattern?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00932.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests pattern matching with `LIKE`. The idea: `LIKE` compares text against a template in which two wildcard characters stand in for the parts you do not want to spell out.\n\nThe rule:\n\n- `%` matches any number of characters, including none.\n- `_` matches exactly one character, whatever it is.\n- Every other character must match exactly, in its position, and the pattern must fit the whole value: `'4_0%'` starts at the first character, and only the final `%` lets the code run on past the 0.\n\nApplied to Panda's codes, `'4_0%'` means first character 4, second character anything, third character 0, then anything or nothing. 400 and 4000 fit (second character 0, third 0), and so do 410 and 4100 (second 1, third 0). 4010 fails on its third character, 1. 40 fails because it has no third character for the 0 to match. 5400 fails at once, since it starts with 5. That leaves 4 rows.\n\nThe audit point is that a pattern finds only what follows the convention it assumes. An account coded outside the pattern would be missed with no warning, so confirm that the chart of accounts follows the convention before relying on the result. The chapter covers the wildcards in [IN, BETWEEN, and LIKE](/isc/data-management/sql-queries#in-between-and-like).",
+      "followups": [
+        "Would AccountCode LIKE '4%' be a safer test?",
+        "How does BETWEEN differ from LIKE for ranges?",
+        "What does '%Inc.' match in the Customers table?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00932.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the pattern position by position.** In `'4_0%'`, position 1 is 4, position 2 is any one character, position 3 is 0, and `%` allows anything after, including nothing.\n2. **Test each code.**\n   - 400: 4, 0, 0. Matches.\n   - 4000: 4, 0, 0, then 0 for the `%`. Matches.\n   - 4010: 4, 0, 1. Fails at position 3.\n   - 410: 4, 1, 0. Matches.\n   - 4100: 4, 1, 0, then 0 for the `%`. Matches.\n   - 40: no position 3. Fails.\n   - 5400: starts with 5. Fails.\n3. **Count the matches.** 400, 4000, 410, and 4100: 4 rows.\n\nThe query returns 4 rows. On the exam, write each value under the pattern one character at a time, and `_` and `%` mistakes show up at once.",
+      "followups": [
+        "Which of these codes would LIKE '4%0' match?",
+        "Can _ match a letter as well as a digit?",
+        "Would '4_0%' match a code written as 4X05?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00932.mcq-explain-choices": 1,
+    "MCQ-ISC-00932.mcq-concept": 1,
+    "MCQ-ISC-00932.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00974",
+  "hash": "c42ca9ff317e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00974.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. The accelerated gain is Kodiak Realty's income in the group, so it raises Bear Co.'s basis in the Kodiak Realty stock before the sale, and the stock gain is measured from that higher basis.\n\n**$50,000.** This is Kodiak Realty's accelerated gain, which the group reports on its 2026 return. It is not Bear Co.'s gain on the stock, which is the $420,000 price less Bear Co.'s adjusted basis.\n\n**$70,000.** This is the answer. Basis rises from $300,000 by the $50,000 gain taken into account, to $350,000, and $420,000 - $350,000 = $70,000.\n\n**$120,000.** This measures the stock gain from the $300,000 basis, without the investment adjustment. The $50,000 would then be taxed twice: once as Kodiak Realty's accelerated gain and again inside Bear Co.'s stock gain. The investment adjustments exist to prevent exactly that.\n\n**$170,000.** This reduces the basis by $50,000, as if the gain were a distribution. A subsidiary's income taken into account on the group's return increases the parent's basis; only losses the group uses, noncapital nondeductible expenses, and distributions reduce it.\n\n| Item | Amount |\n|---|---:|\n| Kodiak Realty's accelerated gain | $50,000 |\n| Bear Co.'s gain on the stock | $70,000 |\n| Group total for 2026 | $120,000 |\n\nThe group's $120,000 equals the $420,000 price less the original $300,000 basis, so the land gain is taxed only once. Bear Co. keeps its cost basis in the land and later reports only its own gain or loss on it.",
+      "followups": [
+        "Why is Kodiak Realty's gain accelerated here?",
+        "What if tax were allocated to Kodiak Realty on the gain?",
+        "What happens when Bear Co. later sells the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00974.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question combines two rules: the acceleration rule and the investment adjustments to stock basis.\n\n**The idea.** When a member leaves the group with a deferred gain still outstanding, the group must report that gain before the member goes. And because the gain is the departing member's income on the group's return, the parent's basis in its stock must go up, or the same income would be taxed again when the parent sells the stock.\n\n**The rules.** If the matching rule can no longer work, as when the selling member leaves the group, the acceleration rule takes its deferred item into account immediately before it leaves. Separately, the parent's basis in a subsidiary's stock rises by the subsidiary's taxable income included in CTI, and a deferred intercompany gain changes basis only in the year it is taken into account.\n\n**Applied here.** Kodiak Realty's $50,000 gain from 2024 was deferred while Bear Co. held the land. When Bear Co. sells the Kodiak Realty stock at the end of 2026, Kodiak Realty is leaving while Bear Co. still holds the land, so the $50,000 is accelerated onto the group's 2026 return. That raises Bear Co.'s basis from $300,000 to $350,000, and Bear Co.'s gain on the stock is $420,000 - $350,000 = $70,000. In all, the group reports $120,000, with the $50,000 counted once.\n\nSee [The Acceleration Rule](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-acceleration-rule) and [Basis in Subsidiary Stock](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
+      "followups": [
+        "What if Bear Co. sold the land instead of the stock?",
+        "Does Bear Co.'s basis in the land change after acceleration?",
+        "What if Bear Co. had an excess loss account in the stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00974.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether the gain is accelerated.** Kodiak Realty leaves the group while Bear Co. still holds the land, so the matching rule can no longer work: the $50,000 is taken into account immediately before it leaves.\n2. **Adjust Bear Co.'s stock basis.** The gain is Kodiak Realty's 2026 income in the group: $300,000 + $50,000 = $350,000.\n3. **Compute the stock gain.** $420,000 - $350,000 = $70,000.\n4. **Check the total.** $50,000 + $70,000 = $120,000, which equals $420,000 - $300,000.\n\nBear Co.'s gain on the stock is $70,000. On the exam, post every year-end investment adjustment, including accelerated items, before computing gain on the stock.",
+      "followups": [
+        "On which return is the accelerated gain reported?",
+        "How would a dividend from Kodiak Realty change the answer?",
+        "What if the group used a Kodiak Realty loss instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00974.mcq-explain-choices": 1,
+    "MCQ-TCP-00974.mcq-concept": 1,
+    "MCQ-TCP-00974.mcq-steps": 1
+  }
+}

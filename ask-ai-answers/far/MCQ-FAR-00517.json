@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00517",
+  "hash": "984fe7bf2bfd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00517.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $44,000. A discount is spread over all performance obligations unless there is observable evidence that it belongs entirely to some of them. Grizzly regularly sells A alone at full price and B and C together for $80,000, a $20,000 discount on their $100,000 of standalone selling prices. That is exactly the contract's $20,000 discount, so it belongs to B and C.\n\n**$35,000.** This assigns the whole $20,000 discount to B: $55,000 - $20,000. The evidence ties the discount to B and C together, so the two share it in proportion to their standalone selling prices.\n\n**$44,000.** This is the answer. A receives its $40,000. B and C share the remaining $80,000: B gets $80,000 × $55,000 ÷ $100,000 = $44,000, and C gets $80,000 × $45,000 ÷ $100,000 = $36,000.\n\n**$47,143.** This spreads the discount over all three products: $120,000 × $55,000 ÷ $140,000. That is the default when there is no evidence, but Grizzly's regular pricing shows the discount relates only to B and C.\n\n**$55,000.** This is B's standalone selling price, with no discount at all. The $120,000 transaction price is $20,000 below the $140,000 total, so some products must get less than their standalone selling prices.",
+      "followups": [
+        "What if A were usually sold at a discount too?",
+        "How much is allocated to product C?",
+        "What if there were no evidence about the discount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00517.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A **discount** exists when the total of the standalone selling prices exceeds the transaction price. By default it is allocated to **all** performance obligations in proportion to their standalone selling prices, so each item bears its share. The exception: when observable evidence shows the discount relates entirely to one or more, but not all, of the obligations, it goes only to those.\n\nThe evidence usually comes from the entity's own pricing. Here:\n\n| Evidence | What it shows |\n|---|---|\n| A is regularly sold alone for $40,000 | A sells at its full standalone selling price |\n| B and C are regularly sold together for $80,000 | B and C carry a $100,000 - $80,000 = $20,000 discount |\n| The contract discount is $140,000 - $120,000 = $20,000 | It matches the B and C discount exactly |\n\nSo A is allocated its full $40,000, and B and C share the $80,000 left, in proportion to their standalone selling prices:\n\n- B: $80,000 × $55,000 ÷ $100,000 = $44,000\n- C: $80,000 × $45,000 ÷ $100,000 = $36,000\n\nTotal: $40,000 + $44,000 + $36,000 = $120,000. Without the evidence, B would have received $120,000 × $55,000 ÷ $140,000, about $47,143. See [Allocating Discounts](/far/special-topics-and-transactions/revenue-recognition#allocating-discounts).",
+      "followups": [
+        "When is variable consideration allocated to just one obligation?",
+        "Is a discount ever allocated to a single product?",
+        "How does the residual approach handle a discount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00517.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total discount.** $40,000 + $55,000 + $45,000 = $140,000 of standalone selling prices, less the $120,000 price: $20,000.\n2. **Look for evidence of where it belongs.** A sells alone at $40,000, its full price. B and C sell together for $80,000, a discount of $100,000 - $80,000 = $20,000. That matches the contract discount, so it belongs to B and C.\n3. **Allocate to A.** A gets its full $40,000.\n4. **Find what is left for B and C.** $120,000 - $40,000 = $80,000.\n5. **Split it by standalone selling price.** B: $80,000 × $55,000 ÷ $100,000 = $44,000. C: $80,000 × $45,000 ÷ $100,000 = $36,000.\n6. **Check.** $40,000 + $44,000 + $36,000 = $120,000.\n\nOn the exam, compare the contract discount with any bundle discount the question describes. If they match, allocate the discount only within that bundle.",
+      "followups": [
+        "What would C get if the discount were spread over all three?",
+        "Why does A keep its full standalone selling price?",
+        "When is revenue for each product recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00517.mcq-explain-choices": 1,
+    "MCQ-FAR-00517.mcq-concept": 1,
+    "MCQ-FAR-00517.mcq-steps": 1
+  }
+}

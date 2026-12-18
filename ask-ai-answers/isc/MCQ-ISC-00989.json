@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00989",
+  "hash": "48019b128493",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00989.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Each member's year of birth.\" Under the safe harbor method, every element of a date except the year must go, and so must every geographic unit smaller than a state, apart from the first three digits of a ZIP code in a populous area.\n\n**City of residence.** A city is a geographic unit smaller than a state, so it must be removed. The mistake is thinking only street addresses count as location identifiers. A limited data set may keep towns and cities, which may be the source of the confusion, but a limited data set is still PHI.\n\n**Five-digit ZIP code.** A full ZIP code also identifies an area smaller than a state. Safe harbor lets the first three digits stay, and only for a populous area. A limited data set may keep the full ZIP code; a de-identified file may not.\n\n**Month and year of service.** The rule removes every element of a date except the year, including dates of service, admission, and birth, so the month must go. The mistake is reading \"keep the year\" as \"drop only the day.\"\n\n**Year of birth.** This is the answer. The year is the one element of a date that the safe harbor method lets the file keep.\n\n| Element | Safe harbor (de-identified) | Limited data set (still PHI) |\n|---|---|---|\n| City | Remove | May keep |\n| Five-digit ZIP code | Remove (first three digits may stay in a populous area) | May keep |\n| Month and year of service | Keep the year only | May keep |\n| Year of birth | May keep | May keep |",
+      "followups": [
+        "What is the expert determination method?",
+        "What must a data use agreement promise?",
+        "Can a limited data set be used for marketing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00989.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The Privacy Rule protects health information that identifies a person. Strip out enough to make identification unlikely and the information is no longer PHI, so the rule's limits fall away. The hard part is that far more than names can point to a person: a full birth date and a ZIP code, for example.\n\nThe rule: health information is de-identified if it does not identify an individual and there is no reasonable basis to believe it could. There are two ways to meet the standard:\n\n1. **Expert determination.** A qualified expert finds the risk of identifying anyone very small.\n2. **Safe harbor.** The covered entity removes a specified list of identifiers and has no actual knowledge that what remains could identify someone. The list includes names, Social Security numbers, street addresses and every other geographic unit smaller than a state (the first three digits of a ZIP code may stay for a populous area), and every element of a date except the year.\n\nApplied here: no expert is involved, so Bear relies on safe harbor. Cities and five-digit ZIP codes are geographic units smaller than a state, so they go. The month of service is an element of a date other than the year, so it goes. The year of birth is the year alone, so it may stay. If Bear wanted to keep cities, ZIP codes, or dates, it could share a limited data set instead, which is still PHI and needs a data use agreement.\n\nSee [De-identified Information](/isc/regulations-standards-and-frameworks#de-identified-information) for how de-identified data and limited data sets compare.",
+      "followups": [
+        "What may a limited data set keep that safe harbor removes?",
+        "Can Bear share de-identified data without any agreement?",
+        "For what purposes may a limited data set be disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00989.mcq-explain-choices": 1,
+    "MCQ-ISC-00989.mcq-concept": 1
+  }
+}

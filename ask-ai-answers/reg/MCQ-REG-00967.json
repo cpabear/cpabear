@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00967",
+  "hash": "0501b58725d2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00967.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the promise is enforceable, because Grizzly's main purpose was to benefit itself. A promise to pay another's debt normally must be in writing, but the main purpose rule removes that requirement when the promisor acts mainly for its own benefit.\n\n**Unenforceable, because it must be in writing.** This states the general Statute of Frauds rule for a promise to answer for another person's debt and stops there. It misses the exception: Grizzly made the promise to keep its only supplier, and so its own plant, running, so no writing is needed.\n\n**Unenforceable, because Grizzly was not paid.** A surety or guarantor does not have to be paid to be bound. Whether it was paid matters only when the creditor and debtor later change the debtor's obligation: an unpaid surety is fully released by a material change made without its consent, while a paid surety is released only if the change materially increases its risk.\n\n**Enforceable only after Polar Bank sues Kodiak and fails to collect.** That is the position of a guarantor of collection. Grizzly promised to pay as soon as Kodiak missed a payment, which makes it a guarantor of payment, liable on default like a surety. Kodiak's other assets do not matter.\n\n**Enforceable, because Grizzly's main purpose was to benefit itself.** This is the answer. The promise is oral, but the main purpose rule applies, and the promise's own terms make Grizzly liable as soon as Kodiak defaults. Polar Bank may demand payment from Grizzly now.",
+      "followups": [
+        "What if Grizzly had no business reason to help Kodiak?",
+        "Does a guaranty of collection also need a writing?",
+        "Can Grizzly recover from Kodiak after paying Polar Bank?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00967.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the Statute of Frauds rule for promises to pay another's debt, and its main purpose exception.\n\nThe idea: a promise to pay someone else's debt is easy to claim and hard to disprove, so the law generally wants it in writing. But when the person making the promise is really acting for its own benefit, the promise looks like an ordinary business deal, and the reason for demanding a writing falls away.\n\nThe rule: a promise to answer for another person's debt must be in writing under the Statute of Frauds, unless the promisor's main purpose is to benefit itself (the main purpose rule). Separately, the terms of a guaranty decide when the creditor can collect: a guarantor of payment, like a surety, is liable as soon as the debtor defaults, while a guarantor of collection is liable only after the creditor tries and fails to collect from the debtor.\n\nApplied here: Grizzly promised to pay Kodiak's loan because it would have to shut down its plant if Kodiak, its only supplier, failed. That is Grizzly's own benefit, so the oral promise is enforceable. And because Grizzly promised to pay as soon as Kodiak missed a payment, it is a guarantor of payment, so Polar Bank may collect from it now, even though Kodiak has other assets and has not been sued.\n\nThe chapter covers both points under [Definitions](/reg/business-law/debtor-creditor-relationships#definitions).",
+      "followups": [
+        "What is the difference between a surety and a guarantor?",
+        "Would a written guaranty of collection change the result?",
+        "Does Polar Bank have to notify Grizzly of the default?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00967.mcq-explain-choices": 1,
+    "MCQ-REG-00967.mcq-concept": 1
+  }
+}

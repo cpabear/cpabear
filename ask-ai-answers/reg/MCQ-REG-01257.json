@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01257",
+  "hash": "7d20f6edc8fb",
+  "answers": [
+    {
+      "id": "MCQ-REG-01257.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $75,000. When a disregarded LLC's owner sells part of her interest to a new member, she is treated as selling that share of each LLC asset, a taxable sale.\n\n**$0.** This treats the change as if Jo had contributed cash to the LLC. In that case, Ivy would be treated as contributing all of the LLC's assets to a new partnership, and neither member would recognize gain under §721. But Jo paid Ivy, not the LLC, so Ivy sold part of what she owned.\n\n**$75,000.** This is the answer. Ivy is treated as selling half of each asset to Jo for $200,000. Her basis in that half is 50% × $250,000 = $125,000, so her gain is $200,000 - $125,000 = $75,000.\n\n**$150,000.** This is the whole appreciation in the LLC's assets, $400,000 - $250,000. Ivy sold only half of each asset. She keeps the other half and is treated as contributing it to the new partnership, which is tax free, so its appreciation is not taxed now.\n\n**$200,000.** This treats the whole price as gain, with no basis. Ivy recovers her basis in the half of the assets she is treated as selling, $125,000.\n\nThe $60,000 of net income has nothing to do with the sale. Honey Bakery's income before July 1 goes on Ivy's own return, and its income from July 1, when it becomes a partnership, goes on its Form 1065.",
+      "followups": [
+        "What if Jo had paid the $200,000 to the LLC?",
+        "Does Honey Bakery file Form 8832 to become a partnership?",
+        "How is Honey Bakery's 2026 income split between returns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01257.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when a single-member LLC gains a second member. Default classification follows the number of members, so the LLC becomes a partnership by itself on the day the second member joins. The tax question is whether anyone is taxed on that change.\n\nThe rule (Rev. Rul. 99-5) turns on where the new member's money goes:\n\n- **Into the LLC.** If the new member contributes cash or property, the original owner is treated as contributing all of the LLC's assets to a new partnership, and the new member as contributing the cash or property. Neither recognizes gain or loss under §721.\n- **To the owner.** If the new member buys part of the owner's interest, the owner is treated as selling that share of each LLC asset, a taxable sale, before both contribute their shares to the partnership.\n\nApplied here: Honey Bakery becomes a partnership on July 1, 2026, with no election. Jo paid Ivy $200,000 for half of her interest, so Ivy is treated as selling half of each asset. Her basis in that half is $125,000, so she recognizes $75,000 of gain. The half she keeps goes into the partnership tax free.\n\nSee [When the number of members changes](/reg/taxation-of-entities/limited-liability-company#when-the-number-of-members-changes).",
+      "followups": [
+        "What if Ivy later bought Jo's interest back?",
+        "Would an elected corporate LLC change classification here?",
+        "Does Jo recognize any gain when she joins?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01257.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the classification change.** Honey Bakery is disregarded until July 1, when Jo becomes a second member. From then it is a partnership, with no election needed.\n2. **Ask where Jo's cash went.** Jo paid Ivy, not the LLC, so Ivy is treated as selling half of each LLC asset to Jo. That sale is taxable.\n3. **Find the basis of what Ivy sold.** Half of the assets' $250,000 basis: 50% × $250,000 = $125,000.\n4. **Compute the gain.** $200,000 - $125,000 = $75,000.\n5. **Set aside the rest.** The half Ivy keeps, and both halves contributed to the new partnership, are tax free under §721. The $60,000 of net income is not part of the computation.\n\nIvy recognizes $75,000 of gain. On the exam, check first whether the new member paid the LLC or the owner: that one fact decides whether anything is taxed.",
+      "followups": [
+        "When does Honey Bakery file its first Form 1065?",
+        "Does the 60-month rule apply to this change?",
+        "What if Jo had bought only a 25% interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01257.mcq-explain-choices": 1,
+    "MCQ-REG-01257.mcq-concept": 1,
+    "MCQ-REG-01257.mcq-steps": 1
+  }
+}

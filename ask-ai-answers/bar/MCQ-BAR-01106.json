@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01106",
+  "hash": "c5d21b33f263",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01106.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,800,000. Historical cost includes the charges needed to place the garage in its intended location and condition: the contract, the architect and engineering fees, and the permits. Interest during construction and insurance after the garage entered service are not part of its cost.\n\n**$3,600,000.** This counts only the contractor's payments. The architect and engineering fees ($180,000) and the building permits ($20,000) are also necessary to put the garage in service, so they are part of its cost.\n\n**$3,800,000.** This is the answer: $3,600,000 + $180,000 + $20,000 = $3,800,000.\n\n**$3,812,000.** This adds the $12,000 of insurance. The policy covers the 12 months after the garage was placed in service, so it is a cost of using the garage, not of getting it ready. It is a prepaid item that becomes an expense over the months it covers.\n\n**$3,950,000.** This adds the $150,000 of construction-period interest: $3,800,000 + $150,000 = $3,950,000. That is what FASB requires for businesses, which capitalize interest during construction. Under GASB 89, a government does not capitalize it: the interest is an expense in the government-wide statements.",
+      "followups": [
+        "Where does the $150,000 of interest appear government-wide?",
+        "How do the governmental funds report these payments?",
+        "When does depreciation of the garage begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01106.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into the historical cost of a capital asset a government builds.\n\nThe idea: an asset's cost is everything it takes to put the asset where it is needed and make it ready for use. Costs of using the asset afterward, or of financing it, are not part of that.\n\nThe rules: capital assets are recorded at **historical cost**, including the charges needed to place the asset into its intended location and condition, such as freight, site preparation, and professional fees. Under **GASB 89**, interest incurred during construction is not capitalized. It is an expense in the government-wide and proprietary fund statements, unlike FASB, where it is capitalized.\n\n| Cost | Treatment | Amount in cost |\n|---|---|--:|\n| Payments to the contractor | Capitalized | $3,600,000 |\n| Architect and engineering fees | Capitalized: professional fees to build it | 180,000 |\n| Building permits | Capitalized: needed to build it | 20,000 |\n| Interest during construction | Expensed under GASB 89 | 0 |\n| Insurance after it entered service | Operating cost, expensed over the policy period | 0 |\n| Cost of the garage | | $3,800,000 |\n\nSo the garage is recorded at $3,800,000 in the government-wide statements and depreciated from November 1, Year 2, when it was placed in service. See [Initial Measurement](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#initial-measurement).",
+      "followups": [
+        "Was the garage in construction in progress before November 1?",
+        "How would the governmental fund report the interest?",
+        "How would the garage be recorded if donated instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01106.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the contract.** Payments to the construction contractor: $3,600,000.\n2. **Add the costs of getting the garage ready.** Architect and engineering fees, $180,000, and building permits, $20,000: $3,600,000 + $180,000 + $20,000 = $3,800,000.\n3. **Exclude the interest.** Under GASB 89, the $150,000 of interest incurred during construction is expensed, not capitalized.\n4. **Exclude the insurance.** The $12,000 covers the year after the garage entered service, so it is an operating cost.\n\nThe answer is $3,800,000.\n\nOn the exam, construction-period interest is the classic GASB and FASB difference. A business capitalizes it; a government expenses it.",
+      "followups": [
+        "What if the county also paid $50,000 for site preparation?",
+        "How would a business measure this garage's cost?",
+        "What entry moves the garage out of construction in progress?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01106.mcq-explain-choices": 1,
+    "MCQ-BAR-01106.mcq-concept": 1,
+    "MCQ-BAR-01106.mcq-steps": 1
+  }
+}

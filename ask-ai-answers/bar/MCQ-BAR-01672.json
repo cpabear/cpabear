@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01672",
+  "hash": "344f0b743aa9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01672.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the financing agreement signed in February, Year 3. Bond anticipation notes are fund liabilities unless the government has taken all legal steps to refinance them and has shown, before the statements are issued, that it can do so on a long-term basis.\n\n**Council resolution of intent.** A resolution stating that the council intends to repay the notes with long-term bonds shows intent, not ability. The criteria call for legal steps and a demonstrated ability to refinance, such as a completed bond sale or a financing agreement. The notes stay a fund liability.\n\n**Notes issued for a bond-financed project.** Every bond anticipation note is issued in anticipation of long-term bonds; that is what the name means. The purpose of the borrowing does not make it long-term debt. Without a completed refinancing or a financing agreement, the notes are short-term borrowing.\n\n**Financing agreement signed in February, Year 3.** This is the answer. The agreement was signed after year-end but before the March statements, and it clearly permits refinancing the notes on a long-term basis. That shows the ability to refinance, so the notes are general long-term liabilities, reported only government-wide, and the fund reports the $4,000,000 as an other financing source, as it would bond proceeds.\n\n**Bonds sold in May, Year 3.** Selling the long-term bonds does demonstrate the ability to refinance, but only when it happens before the statements are issued. The statements were issued in March, so at December 31, Year 2, the notes are a $4,000,000 fund liability.\n\n| Event | Before statements issued? | Shows ability? | Fund reports |\n|---|---|---|---|\n| Council resolution | Yes | No | Note payable |\n| Purpose of the notes | Not an event | No | Note payable |\n| Financing agreement, February | Yes | Yes | Other financing source |\n| Bond sale, May | No | Too late | Note payable |",
+      "followups": [
+        "How are tax anticipation notes reported in the general fund?",
+        "What if the bonds had been sold in February instead?",
+        "How do the government-wide statements report these notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01672.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when bond anticipation notes count as long-term debt in a governmental fund.\n\nThe idea: a governmental fund leaves long-term debt to the government-wide statements, so long-term borrowing shows up in the fund as an other financing source. Short-term borrowing is different: it will be repaid from the fund's current resources, so it is a fund liability. Bond anticipation notes are short-term on their face but are meant to be replaced by long-term bonds. The question is whether that replacement is assured by the time the statements are issued.\n\nThe rule: bond anticipation notes are fund liabilities unless the government has taken all legal steps to refinance them and has shown it can do so on a long-term basis. The chapter gives two ways to show it, both after year-end but before the statements are issued:\n\n- selling the long-term bonds, or\n- signing a financing agreement that clearly permits the refinancing.\n\nNotes that meet the criteria are general long-term liabilities, and the fund reports their proceeds as an other financing source.\n\nApplied to Bear City: the statements are issued in March, Year 3. The February financing agreement falls inside that window and clearly permits long-term refinancing, so the capital projects fund reports a $4,000,000 other financing source and no note payable. A resolution of intent shows no ability, the notes' purpose proves nothing, and a May bond sale comes after the statements.\n\nSee [Short-Term Notes](/bar/governmental-financial-statements/governmental-funds-financial-statements#short-term-notes) in the chapter.",
+      "followups": [
+        "Why is interest the only expenditure on tax anticipation notes?",
+        "What does the fund report if refinancing is not arranged?",
+        "Are the construction costs affected by how the notes are reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01672.mcq-explain-choices": 1,
+    "MCQ-BAR-01672.mcq-concept": 1
+  }
+}

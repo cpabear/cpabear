@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01707",
+  "hash": "2b9cf22d46c9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01707.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Debit property tax payments to other governments; credit due to other governments. Under GASB 84, a fiduciary fund recognizes a liability to its beneficiaries when an event compels it to pay, and the district's request on June 30 is that event.\n\n**Debit net position; credit due to other governments.** The liability is right, but the debit is not. Changes in fiduciary net position are reported on the statement of changes as additions and deductions, which are then closed into net position. Charging net position directly would leave the $500,000 out of the year's deductions.\n\n**Debit property tax payments; credit cash.** This records the payment on June 30, but the county does not pay until July 10. On June 30 the fund still holds the cash and owes it to the district, so it records a liability.\n\n**No entry until July 10.** This waits for the cash. A demand for payment is an event that compels the county to pay, so under the accrual basis the deduction and the liability belong at June 30, when the request was made.\n\n**Debit property tax payments; credit due to other governments.** This is the answer. The deduction reduces fiduciary net position, and the liability shows the amount the county now owes.\n\n```journal\nDr. Payments of Property Tax to Other Governments[ded] 500,000\n    Cr. Due to Other Governments[l] 500,000\n```\n\nThe other $900,000 of the $1,400,000 the fund holds stays in net position restricted for other governments until the district requests it.",
+      "followups": [
+        "How would the fund report the $900,000 not yet requested?",
+        "What entry records the July 10 payment?",
+        "When may a custodial fund report additions in one line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01707.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a custodial fund recognizes a liability to the governments it collects for. The idea: a custodial fund holds money that belongs to others, but it does not owe all of it at once. It owes an amount when something has happened that requires it to pay.\n\nThe rule, from GASB 84: a liability to the beneficiaries is recognized when an event has occurred that compels the government to disburse the resources, such as a demand for payment or the absence of any further condition the beneficiary must meet. Until then, the resources are reported as net position restricted for other governments. Recognizing the liability reduces net position through a deduction on the statement of changes in fiduciary net position.\n\nApplied here: the county releases the taxes only on the district's request, so before June 30 the $1,400,000 was net position. The request for $500,000 compels payment, so on June 30 the fund debits payments of property tax to other governments, a deduction, and credits due to other governments. The $900,000 not requested stays in net position. On July 10 the payment reduces the liability and cash, with no further deduction.\n\nThe chapter's [Custodial Fund Example](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#custodial-fund-example) shows the collection and payment entries and the year-end choice between a liability and net position.",
+      "followups": [
+        "How did agency funds report the same balance?",
+        "What entry records the taxes the county collects?",
+        "Can the county show additions and deductions as single lines?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01707.mcq-explain-choices": 1,
+    "MCQ-BAR-01707.mcq-concept": 1
+  }
+}

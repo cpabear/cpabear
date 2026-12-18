@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00742",
+  "hash": "17e78f1acc21",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00742.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. The lease is sales-type, because four of five years is 80% of the economic life, but collection is not probable. So Grizzly keeps the equipment on its books, records no net investment and no selling profit, and treats the $40,000 it receives as a deposit liability.\n\n**$0.** This is the answer. Grizzly records the Year 1 payment as a liability, not as income:\n\n```journal\nDec 31, Year 1\nDr. Cash[a] 40,000\nCr. Deposit Liability[l] 40,000\n```\n\nThe deposit stays a liability until collection becomes probable, when Grizzly derecognizes the equipment and records the net investment and selling profit as of that date, or until the contract ends with the payments nonrefundable, when the deposit becomes lease income. Neither happened in Year 1.\n\n**$8,316.** This is 6% interest on a net investment of $138,604: $138,604 × 6% = $8,316. It defers the selling profit but still books a net investment. When collection is not probable, there is no net investment to earn interest on.\n\n**$40,000.** This applies the operating lease rule, which limits lease income to the lesser of the straight-line amount and the payments collected. That rule is for operating leases. Doubtful collection does not turn a sales-type lease into an operating lease; in a sales-type lease, the payments received are a deposit liability.\n\n**$46,920.** This is the accounting when collection is probable: a selling profit of $138,604 - $100,000 = $38,604, plus interest of $8,316, for $46,920. Doubtful collection leaves the classification alone but stops Grizzly from derecognizing the equipment and recognizing income.",
+      "followups": [
+        "What if the lease ran only two of the five years?",
+        "When would the deposit become lease income?",
+        "Why can't this lease be direct financing instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00742.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a lessor doubts it will be paid.\n\nThe idea: the five sales-type criteria ask whether the lessee has in effect bought the asset, and collectibility plays no part in them. So a lease that meets one is sales-type even when the lessor doubts the lessee will pay. But a lessor should not book a sale, and its profit, on a deal it may never collect. So the doubt changes the accounting, not the label.\n\nThe rule: if collection of the lease payments (plus any amount needed to satisfy a residual value guarantee) is not probable at commencement, the lessor does not derecognize the asset or recognize a selling profit. It keeps the asset and records each payment as a deposit liability. The same doubt plays out differently in each classification:\n\n| Classification | Effect when collection is not probable |\n|---|---|\n| Sales-type | Still sales-type; asset stays on the books, payments are a deposit liability, no income until the doubt is resolved |\n| Direct financing | Cannot apply, because probable collection is part of the test; the lease is operating |\n| Operating | Lease income limited to the lesser of the straight-line amount and the payments collected |\n\nGrizzly's lease runs four of five years, 80% of the economic life, so it is sales-type. Because collection is not probable at commencement and still is not at year-end, the $40,000 received is a deposit liability, and Grizzly recognizes no selling profit, no interest, and no lease income. Year 1 income from the lease is $0. See [When Collection Is Not Probable](/bar/technical-accounting-combinations-and-reporting/leases#when-collection-is-not-probable).",
+      "followups": [
+        "Does the equipment stay in Grizzly's inventory meanwhile?",
+        "How would an operating lease with doubtful collection differ?",
+        "What entry records the lease once collection becomes probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00742.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the lease.** The lease term is 4 ÷ 5 = 80% of the economic life, a major part of it, so the lease is sales-type. (The payments are also worth $138,604, all of fair value.) Collectibility does not enter this step.\n2. **Check collection at commencement.** It is not probable, so Grizzly does not derecognize the equipment, record a net investment, or recognize the $138,604 - $100,000 = $38,604 selling profit.\n3. **Record the Year 1 payment.** The $40,000 received on December 31, Year 1, is a deposit liability, not income.\n4. **Check again at year-end.** Collection is still not probable, and the contract has not ended, so the deposit stays a liability.\n5. **Add up Year 1 income.** Selling profit $0 + interest $0 + lease income $0 = $0.\n\nThe answer is $0.\n\nOn the exam, classify first and ask about collection second. Doubt never changes a sales-type classification; it changes only whether the lessor books the sale.",
+      "followups": [
+        "What if collection had been probable from the start?",
+        "How would Sloth classify this lease as lessee?",
+        "What if Grizzly repossessed the equipment in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00742.mcq-explain-choices": 2,
+    "MCQ-BAR-00742.mcq-concept": 2,
+    "MCQ-BAR-00742.mcq-steps": 2
+  }
+}

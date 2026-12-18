@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00380",
+  "hash": "749f7b6a3fed",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00380.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. The probable recovery is recognized up to the $180,000 loss written off, and the rest is a gain contingency.\n\n**$0.** This waits for the settlement. The insurer's written acceptance on December 20, Year 1, makes a recovery probable, so Grizzly recognizes a receivable up to the loss it has recognized.\n\n**$160,000.** This subtracts the deductible from the loss: $180,000 - $20,000 = $160,000. The deductible reduces what the insurer pays, but the payment is based on replacement cost: $260,000 - $20,000 = $240,000. That still covers the whole $180,000 loss.\n\n**$180,000.** This is the answer. The receivable is limited to the $180,000 carrying amount written off, so Year 1 shows no net loss. The remaining $240,000 - $180,000 = $60,000 is a gain contingency.\n\n**$240,000.** This recognizes the full expected recovery, including the $60,000 gain, in Year 1. The excess over the loss is a gain contingency, realized when the claim settles on February 5, Year 2. That settlement does not reach back to Year 1, even though it came before the statements were issued.\n\nThe $300,000 cost and $120,000 of accumulated depreciation only produce the $180,000 carrying amount.",
+      "followups": [
+        "What entry records the February settlement?",
+        "What if the insurer had not yet accepted the claim?",
+        "Does replacing the equipment change the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00380.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When insurance pays replacement cost, the recovery can exceed the carrying amount of a depreciated asset, turning a loss into a gain. The destruction is an involuntary conversion, a disposal like a sale. But while the claim is still open at year-end, the timing follows the contingency rules.\n\n- **The loss.** The asset's carrying amount is written off when it is destroyed.\n- **The recovery up to the loss.** If a recovery is probable, a receivable is recognized, but only up to the loss recognized. The net loss can fall to zero, never below.\n- **The recovery above the loss.** That part is a gain contingency, recognized only when realized, typically when the claim settles. The insurer's acceptance makes the recovery probable but does not realize the gain.\n\nFor Grizzly, in Year 1:\n\n```journal\nDec 31, Year 1\nDr. Insurance receivable[a] 180,000\nDr. Accumulated depreciation[ca] 120,000\nCr. Equipment[a] 300,000\n```\n\nAnd in Year 2, when the claim settles for $240,000:\n\n```journal\nFeb 5, Year 2\nDr. Cash[a] 240,000\nCr. Insurance receivable[a] 180,000\nCr. Gain on involuntary conversion[g] 60,000\n```\n\nThe February settlement resolves a gain contingency, so it belongs to Year 2 even though it came before the Year 1 statements were issued. The Year 1 receivable is $180,000. See [Insurance Proceeds Above a Loss](/far/liabilities/contingencies-and-commitments#insurance-proceeds-above-a-loss).",
+      "followups": [
+        "Why can't the receivable exceed the loss recognized?",
+        "What if the policy paid only carrying amount?",
+        "How does business interruption insurance differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00380.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the loss.** Carrying amount = $300,000 cost - $120,000 accumulated depreciation = $180,000, written off on December 5, Year 1.\n2. **Decide whether to recognize a recovery.** The insurer accepted the claim in writing on December 20, Year 1, so recovery is probable.\n3. **Compute the expected recovery.** Replacement cost less the deductible: $260,000 - $20,000 = $240,000.\n4. **Cap the receivable at the loss recognized.** The lesser of $240,000 and $180,000 is $180,000.\n5. **Set aside the excess.** $240,000 - $180,000 = $60,000 is a gain contingency, recognized when the claim settles in February, Year 2.\n6. **Answer.** Insurance receivable: $180,000. Year 1 net loss: $0.\n\nOn the exam, a settlement inside the issuance window measures a loss but never pulls a gain back into the earlier year.",
+      "followups": [
+        "What if the expected recovery were only $150,000?",
+        "What gain does Grizzly report in Year 2?",
+        "What if the claim settled before December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00380.mcq-explain-choices": 1,
+    "MCQ-FAR-00380.mcq-concept": 1,
+    "MCQ-FAR-00380.mcq-steps": 1
+  }
+}

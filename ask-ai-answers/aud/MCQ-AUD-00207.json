@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00207",
+  "hash": "fe8dc78a2d55",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00207.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is current debt reported as long-term. The current ratio is current assets divided by current liabilities. Panda's ratio was 1.52 at the end of Year 1, barely above the covenant's 1.5 minimum, and falling sales make Year 2 harder. If the ratio drops below 1.5, the loan becomes due on demand, so management is under pressure to raise the ratio. Reporting debt due within a year as long-term shrinks current liabilities and does exactly that.\n\n**Current assets reported as noncurrent.** Moving current assets out of the current section lowers the numerator and lowers the ratio. The covenant pressures management to raise the ratio, not lower it.\n\n**Long-term debt reported as current.** Reporting more debt as current raises the denominator and lowers the ratio, the opposite of what the covenant pressures management to do.\n\n**Year 2 sales recorded in Year 3.** Pushing sales into Year 3 would leave the Year 2 receivables out of current assets, with only the lower cost of the goods still sitting in inventory. Current assets would fall, and so would the ratio. The pressure runs the other way.\n\n**Current debt reported as long-term.** This is the answer. Moving debt out of current liabilities lowers the denominator and raises the ratio, which helps Panda stay above 1.5 and keep the loan from becoming due on demand.\n\nThe plant managers' safety bonuses are there to distract. They are a performance measure, but they do not bear on the balance sheet or the current ratio.",
+      "followups": [
+        "Do lenders' covenants count as external performance measures?",
+        "Which outside measures can put pressure on management?",
+        "Why does a target that is hard to reach create fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00207.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the auditor understands the measures used to assess an entity's financial performance. AU-C 315 requires that understanding, for measures used inside the entity (budgets, key performance indicators, incentive pay targets) and outside it (analysts' forecasts, credit ratings, lenders' debt covenants).\n\nThe purpose is not to judge how well management runs the business but to see the **pressure** the measures create. People manage what they are measured on, and a target that is hard to reach may push management to improve the business or to misstate the financial statements. Understanding the measures helps the auditor identify risks of material misstatement, including risks due to fraud.\n\nTo find the risk, the auditor asks which way the measure pushes the numbers:\n\n1. **Identify the measure:** a current ratio of at least 1.5 at each year-end, or the loan becomes due on demand.\n2. **Gauge the pressure:** the ratio was 1.52 at the end of Year 1, and sales fell in Year 2. Missing the covenant has a severe consequence.\n3. **Find the direction:** management wants a higher ratio, meaning more current assets or fewer current liabilities.\n4. **Find the misstatement that moves it that way:** reporting debt due within a year as long-term reduces current liabilities and raises the ratio.\n\nThe other choices would all lower the ratio, so the covenant gives no incentive for them, and the safety bonuses do not bear on the balance sheet. So the auditor would focus on whether Panda's current debt is reported as long-term. See [Measures Used to Assess Financial Performance](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#measures-used-to-assess-financial-performance).",
+      "followups": [
+        "How did Polar's debt to EBITDA covenant shape the audit?",
+        "What should the auditor make of results exactly on budget?",
+        "Are incentive pay targets internal or external measures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00207.mcq-explain-choices": 1,
+    "MCQ-AUD-00207.mcq-concept": 1,
+    "MCQ-AUD-00207.mcq-remember": 1
+  }
+}

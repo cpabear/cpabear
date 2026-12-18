@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00559",
+  "hash": "753955d453ba",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00559.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is predictive. The auditor uses three years of sales and return data to estimate how many recent sales customers will send back. Estimating an outcome that has not happened yet answers \"What is likely to happen?\", the question predictive analytics address.\n\n**Descriptive.** Descriptive analytics summarize what happened, such as last year's total returns. The historical data are an input here, but the auditor is estimating returns that have not happened yet.\n\n**Diagnostic.** Diagnostic analytics explain why something happened, such as drilling into a spike in returns. The auditor is estimating future returns, not explaining past ones.\n\n**Predictive.** This is the answer. A model built from historical sales and returns, used to estimate the returns still to come from units sold in the last 90 days of Year 2, is predictive. It is the same kind of analysis as the chapter's example of modeling expected bad debts from historical collections and the current aging.\n\n**Prescriptive.** Prescriptive analytics recommend what to do, such as where to concentrate testing. The auditor is estimating an outcome, not choosing a course of action.\n\nThe auditor then compares the model's estimate with Panda's recorded refund liability at December 31, Year 2.",
+      "followups": [
+        "What would the auditor do if the estimate differs from Panda's?",
+        "How reliable must the three years of return data be?",
+        "Why does the 90-day return window matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00559.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four categories of data analytics, applied to an accounting estimate.\n\nThe idea: each category answers a different question, and two of them look back while two look forward.\n\n| Category | Question | Looks |\n|---|---|---|\n| Descriptive | What happened? | Back |\n| Diagnostic | Why did it happen? | Back |\n| Predictive | What is likely to happen? | Forward |\n| Prescriptive | What should we do about it? | Forward |\n\nA refund liability is an estimate of something still to come: the refunds Panda will owe on goods customers have not yet returned. With a 90-day return window, units sold in the last 90 days of Year 2 can still come back after year-end. To test the estimate, the auditor builds its own forecast from three years of sales and return data. Using past patterns to estimate a future outcome is predictive analytics, like the chapter's example of modeling expected bad debts from historical collections and the current aging.\n\nHistorical data appear in the procedure, which is why descriptive is tempting, but the output is a forecast, not a summary. Nothing in the procedure explains a past event (diagnostic) or chooses a course of action (prescriptive).\n\nThe auditor then compares its estimate with Panda's recorded refund liability, as it would any expectation. See [Four Categories of Analytics](/aud/audit-evidence-and-procedures/audit-data-analytics#four-categories-of-analytics).",
+      "followups": [
+        "Which category would explain a spike in last year's returns?",
+        "Why does the auditor build its own estimate here?",
+        "Is a predictive model a kind of substantive analytical procedure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00559.mcq-explain-choices": 1,
+    "MCQ-AUD-00559.mcq-concept": 1,
+    "MCQ-AUD-00559.mcq-remember": 1
+  }
+}

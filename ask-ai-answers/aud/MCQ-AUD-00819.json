@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00819",
+  "hash": "ddfa85996970",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00819.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a paragraph citing the note on the revision and the earlier report. When management revises statements that have already been released, the auditor audits the revision and issues a new report that includes an emphasis-of-matter or other-matter paragraph referring to the note explaining the revision and to the auditor's earlier report.\n\n**No new report, because the original report has already been released.** Release does not end the matter once a subsequently discovered fact leads to revised statements. The original report covers statements Bear no longer presents, so the auditor issues a new report on the revised ones.\n\n**A paragraph citing the note on the revision and the earlier report.** This is the answer. The $700,000 of consigned goods belonged to another company, so Bear's year-end inventory was overstated, a fact that existed at the report date. Management revised the statements and agreed to notify the bank and others. The auditor audits the revision, issues a new report with the paragraph, and assesses whether management's steps to inform those who received the original statements are timely and appropriate.\n\n**The original report's wording, redated to the date of the revision.** A new date alone gives readers no signal that the statements changed. Someone comparing the two reports could not tell why the inventory figure differs. The paragraph exists to point readers to the note that explains the revision and to the earlier report.\n\n**A qualified opinion, because the original statements were misstated.** The new report covers the revised statements, which correct the overstatement. A qualified opinion answers a misstatement that remains; here none does. The earlier error is explained in the note, not held against the corrected statements.",
+      "followups": [
+        "What if Bear's management refused to revise the statements?",
+        "How does the auditor judge management's notice to users?",
+        "Why wouldn't dual dating work after release?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00819.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor's new report says when released statements are revised for a subsequently discovered fact.\n\nA subsequently discovered fact existed at the report date and, had the auditor known of it, might have changed the report. When the auditor learns of one after the report has been released, it discusses the matter with management and those charged with governance, determines whether the statements need revision, and asks how management intends to address it. If management **revises** the statements, the auditor:\n\n- performs the necessary procedures on the revision;\n- issues a new report on the revised statements, which includes an emphasis-of-matter or other-matter paragraph referring to the note that explains the revision and to the auditor's earlier report; and\n- assesses whether management's steps to inform anyone who received the original statements are timely and appropriate.\n\nThe paragraph has a job. Users may hold two sets of statements and two reports. The paragraph tells them the statements were revised, where to read why, and which earlier report the new one replaces.\n\nFor Bear, $700,000 of goods held on consignment for another company were counted in year-end inventory, overstating it, and the fact existed at the report date. Management revised the statements and will notify the bank and others, and the auditor audited the revision. The revised statements are fairly stated, so the opinion is not qualified, and a simple redate would hide the change. The new report includes the paragraph. See [After the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#after-the-report-is-released).",
+      "followups": [
+        "Is the paragraph emphasis-of-matter or other-matter?",
+        "What if the report had not been released yet?",
+        "Would an issuer's auditor follow the same steps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00819.mcq-explain-choices": 1,
+    "MCQ-AUD-00819.mcq-concept": 1,
+    "MCQ-AUD-00819.mcq-remember": 1
+  }
+}

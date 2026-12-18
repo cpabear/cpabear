@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01412",
+  "hash": "00132123cfbe",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01412.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $460,000. To find a borrower's net cost with a swap, add every rate it pays and subtract every rate it receives: 6.5% + 4.25% - 5% = 5.75% of $8,000,000.\n\n**$120,000.** This nets the 6.5% loan rate against the 5% SOFR received on the swap, leaving 1.5% × $8,000,000. It forgets that the swap also requires Grizzly to pay a fixed 4.25%.\n\n**$340,000.** This is 4.25% × $8,000,000, the fixed swap rate alone. The swap's SOFR leg cancels the SOFR part of the loan, but not the 1.5% spread, which Grizzly still pays to its lender.\n\n**$460,000.** This is the answer. Grizzly pays SOFR + 1.5% on the loan, pays 4.25% on the swap, and receives SOFR. The SOFR amounts cancel, leaving 1.5% + 4.25% = 5.75%, or $460,000.\n\n**$520,000.** This is the loan interest alone, (5% + 1.5%) × $8,000,000. It ignores the swap, which changes Grizzly's net cost even though the loan itself is unchanged.\n\n| Item | Rate |\n|---|---:|\n| Pay on loan (SOFR + 1.5%) | 6.50% |\n| Receive on swap (SOFR) | (5.00%) |\n| Pay on swap (fixed) | 4.25% |\n| Net cost | 5.75% |\n\nThe 3.5% SOFR on the day the swap began is a distractor: what matters is SOFR during the year, and even that cancels out.",
+      "followups": [
+        "What would the net cost be if SOFR fell to 2%?",
+        "When would a receive-fixed swap suit a borrower?",
+        "How does an interest rate cap differ from this swap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01412.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an interest rate swap changes a borrower's exposure to interest rate risk.\n\nThe idea: Grizzly's loan is variable, so its cost rises when SOFR rises. Instead of refinancing, it can enter a swap that exchanges variable payments for fixed ones. In a pay-fixed, receive-variable swap, Grizzly receives SOFR from the counterparty, which covers the SOFR part of its loan, and pays a fixed rate in return. The variable parts cancel, and the loan becomes synthetic fixed-rate debt.\n\nThe rule: net cost = every rate paid - every rate received. For a variable loan at SOFR + spread hedged with a pay-fixed swap, that is always the fixed swap rate + the spread.\n\nApplied to Grizzly: it pays SOFR + 1.5% on the loan and 4.25% on the swap, and receives SOFR. With SOFR at 5%: 6.5% + 4.25% - 5% = 5.75%, or $460,000 on $8,000,000. At any other level of SOFR, the net rate is still 5.75%, which is the point of the swap. The trade-off is that Grizzly gives up the benefit if rates fall.\n\nThe chapter's Bear Co. example in [Interest Rate Risk](/bar/business-analysis-prospective/risk-management#interest-rate-risk) shows the same netting at two levels of SOFR.",
+      "followups": [
+        "How would a receive-fixed swap affect fixed-rate bonds?",
+        "What does Grizzly give up by fixing its rate?",
+        "How would a cap protect Grizzly differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01412.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List every rate Grizzly pays.** Loan: SOFR + 1.5% = 5% + 1.5% = 6.5%. Swap fixed leg: 4.25%.\n2. **List every rate it receives.** Swap variable leg: SOFR, 5%.\n3. **Net them.** 6.5% + 4.25% - 5% = 5.75%.\n4. **Apply the net rate to the notional.** 5.75% × $8,000,000 = $460,000.\n5. **Check with the shortcut.** For a pay-fixed swap on a SOFR loan, net cost = fixed rate + spread = 4.25% + 1.5% = 5.75%.\n\nThe net interest cost is $460,000. On the exam, write the pay and receive legs in a small table before multiplying, and ignore SOFR on the swap's start date.",
+      "followups": [
+        "What if SOFR averaged 3% instead?",
+        "Why does SOFR cancel out of the net cost?",
+        "How would a 2% loan spread change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01412.mcq-explain-choices": 1,
+    "MCQ-BAR-01412.mcq-concept": 1,
+    "MCQ-BAR-01412.mcq-steps": 1
+  }
+}

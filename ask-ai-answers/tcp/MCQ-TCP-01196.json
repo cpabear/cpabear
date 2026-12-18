@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01196",
+  "hash": "d90962a7eee6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01196.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. A partnership's recapture reaches the partner as ordinary income inside ordinary business income, only its net §1231 gain passes through separately, and the partner applies the lookback to her own five prior years.\n\n**$3,000.** This is the answer. Only the $15,000 net §1231 gain goes in Taylor's Form 4797, Part I. She has no other §1231 items in 2026, and her own $12,000 net §1231 loss from 2023 has not been recaptured, so $12,000 of the gain is ordinary income and $15,000 - $12,000 = $3,000 is long-term capital gain.\n\n**$15,000.** This enters the right amount in Part I but skips the lookback. Taylor's 2023 loss falls within the five years before 2026, and nothing has recaptured it, so it turns $12,000 of the gain into ordinary income.\n\n**$23,000.** This applies the lookback to the draft's $35,000: $35,000 - $12,000. The $35,000 on the supplemental statement includes the $20,000 of recapture that Kodiak already put in ordinary business income, so entering it again counts the recapture twice, once as ordinary income and once as §1231 gain.\n\n**$35,000.** This is the draft's §1231 gain with nothing more done. It counts the recapture a second time and ignores Taylor's 2023 loss.\n\nThe fix to the draft is to remove the $35,000 entry, enter the $15,000 from the K-1 in its place, and let the lookback run on Taylor's own history.",
+      "followups": [
+        "What if Kodiak's equipment had been §179 property?",
+        "What if Taylor also sold business land at a loss?",
+        "Does Kodiak's own §1231 history matter for Taylor's lookback?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01196.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how §1231 results from a partnership reach a partner's return.\n\nThe idea: a partnership is not the last stop for its §1231 gains and losses. It finishes the part that does not depend on the owner, the recapture, and passes the rest on for each owner to finish with the owner's own transactions.\n\nThe rule: a partnership or S corporation generally computes the recapture on the assets it sells, and that recapture is ordinary income inside the ordinary business income on the owner's Schedule K-1. Its net §1231 gain or loss passes through as a separately stated item. The owner reports it on the owner's own Form 4797, Part I, nets it with the owner's other §1231 gains and losses, and then applies the lookback to the owner's own five prior years, not the entity's. Property on which the owners took the §179 deduction is the exception: each owner computes that gain.\n\nApplied here: Taylor's $20,000 share of the recapture is already in the $50,000 of ordinary business income, so the only §1231 item from Kodiak is the $15,000 net §1231 gain. Entering the $35,000 total gain from the supplemental statement taxes the recapture twice. With no other §1231 items, her net §1231 gain is $15,000, and her own $12,000 loss from 2023 makes that much of it ordinary, leaving $3,000 of long-term capital gain.\n\nSee [Gains and Losses from Pass-Through Entities](/tcp/property-transactions/how-to-review-asset-disposition-schedules#gains-and-losses-from-pass-through-entities).",
+      "followups": [
+        "What limits a §1231 loss passed through on a K-1?",
+        "What if the K-1 gain were entered directly on Schedule D?",
+        "How does an S corporation report its §1231 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01196.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find what is already ordinary.** The $20,000 of recapture is inside the $50,000 of ordinary business income on Schedule E. Do not enter it again.\n2. **Enter the separately stated item.** Form 4797, Part I: the $15,000 net §1231 gain from the K-1, not the $35,000 total gain.\n3. **Net with Taylor's own §1231 items.** There are none in 2026, so the net §1231 gain is $15,000.\n4. **Apply the lookback to her own history.** Nonrecaptured net §1231 losses from 2021 through 2025: $12,000 from 2023. That much is ordinary income.\n5. **Find the capital gain.** $15,000 - $12,000 = $3,000.\n\nThe answer is $3,000. On the exam, read the K-1 for what the entity has already characterized before using any supplemental statement.",
+      "followups": [
+        "What if Taylor's 2023 loss had been $20,000?",
+        "What if the loss had been in 2019 instead?",
+        "Where does the $12,000 of ordinary income go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01196.mcq-explain-choices": 2,
+    "MCQ-TCP-01196.mcq-concept": 2,
+    "MCQ-TCP-01196.mcq-steps": 2
+  }
+}

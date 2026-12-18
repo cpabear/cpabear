@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00392",
+  "hash": "201df012745e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00392.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,100. The 1% discount saves $12,000 a year, and ordering and holding costs together rise by only $4,900.\n\nStart from Kodiak's current order size:\n\n$$EOQ = \\sqrt{\\frac{2 \\times 48{,}000 \\times 75}{5}} = \\sqrt{1{,}440{,}000} = 1{,}200 \\text{ units}$$\n\nAt 1,200 units, Kodiak places 40 orders a year ($3,000) and holds 600 units on average ($3,000). At 4,000 units, it places 12 orders ($900) and holds 2,000 units on average ($10,000).\n\n**$5,000.** This counts the $12,000 discount and the $7,000 rise in holding cost but leaves out the lower ordering cost: $12,000 - $7,000 = $5,000. Placing 12 orders instead of 40 saves $3,000 - $900 = $2,100.\n\n**$7,100.** This is the answer: $12,000 of discount + $2,100 of ordering cost saved - $7,000 of added holding cost = $7,100. Put another way, ordering and holding costs rise from $6,000 to $10,900, an increase of $4,900, and $12,000 - $4,900 = $7,100.\n\n**$12,000.** This is the discount alone: 1% × $25 × 48,000 = $12,000. Larger orders also change ordering and holding costs, which together rise by $4,900.\n\n**$14,100.** This adds the ordering cost saved to the discount, $12,000 + $2,100, but ignores the higher holding cost of an average inventory of 2,000 units instead of 600.",
+      "followups": [
+        "Would a 0.5% discount still justify larger orders?",
+        "Why is average inventory half the order size?",
+        "What if holding cost were 20% of the price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00392.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a quantity discount changes the order-size decision.\n\nThe EOQ balances two costs: ordering more often raises ordering cost, and ordering more at a time raises holding cost. It finds the order size where their total is lowest, assuming the price per unit is the same whatever the order size. A quantity discount breaks that assumption. The price now falls for larger orders, so the comparison needs a third cost, the purchase price.\n\nThe rule: compare the annual price savings with the change in ordering and holding costs.\n\n$$EOQ = \\sqrt{\\frac{2DS}{H}} = \\sqrt{\\frac{2 \\times 48{,}000 \\times 75}{5}} = 1{,}200 \\text{ units}$$\n\n| Order size | Orders a year | Ordering cost | Average inventory | Holding cost | Total |\n|---:|---:|---:|---:|---:|---:|\n| 1,200 | 40 | $3,000 | 600 | $3,000 | $6,000 |\n| 4,000 | 12 | 900 | 2,000 | 10,000 | 10,900 |\n\nOrdering and holding costs rise by $4,900, but the discount saves 1% × $25 × 48,000 = $12,000 on purchases, so ordering 4,000 at a time cuts Kodiak's total cost by $12,000 - $4,900 = $7,100 a year. The question holds the holding cost at $5; when part of the holding cost is a percentage of the price, a discount trims it slightly and the gain is a little larger. See [Economic Order Quantity](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#economic-order-quantity).",
+      "followups": [
+        "What assumptions does the EOQ model make?",
+        "Why is the total cost curve flat near the EOQ?",
+        "How does a lower price affect the holding cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00392.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the current EOQ.** 2 × 48,000 × $75 = 7,200,000, and 7,200,000 ÷ $5 = 1,440,000. Its square root is 1,200 units.\n2. **Cost at the EOQ.** Orders: 48,000 ÷ 1,200 = 40, and 40 × $75 = $3,000. Average inventory: 1,200 ÷ 2 = 600, and 600 × $5 = $3,000. Total: $6,000.\n3. **Cost at 4,000 units.** Orders: 48,000 ÷ 4,000 = 12, and 12 × $75 = $900. Average inventory: 4,000 ÷ 2 = 2,000, and 2,000 × $5 = $10,000. Total: $10,900.\n4. **Change in ordering and holding.** $10,900 - $6,000 = $4,900 more.\n5. **Discount.** 1% × $25 × 48,000 = $12,000.\n6. **Net.** $12,000 - $4,900 = $7,100 saved.\n\nThe answer is $7,100.\n\nOn the exam, check step 2 quickly: at the EOQ, ordering cost always equals holding cost.",
+      "followups": [
+        "What if the discount required 6,000-unit orders?",
+        "Why does ordering cost equal holding cost at the EOQ?",
+        "What if annual demand were 96,000 units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00392.mcq-explain-choices": 1,
+    "MCQ-BAR-00392.mcq-concept": 1,
+    "MCQ-BAR-00392.mcq-steps": 1
+  }
+}

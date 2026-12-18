@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00809",
+  "hash": "b9429d037968",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00809.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $395,000. Income tax basis statements use the methods of the tax return, so start from GAAP income and swap in the tax amounts where the methods differ: $400,000 - $15,000 + $10,000 = $395,000.\n\n**$387,000.** This also removes the $8,000 of municipal bond interest: $395,000 - $8,000. Tax-exempt revenue never appears on the return, but it is still reported in income tax basis statements, so they reflect all of Polar's transactions.\n\n**$395,000.** This is the answer. Tax depreciation of $75,000 replaces GAAP depreciation of $60,000, lowering income by $15,000. Warranty cost is the $15,000 paid instead of the $25,000 accrued, raising income by $10,000.\n\n**$399,000.** This adds back the $4,000 fine: $395,000 + $4,000. A nondeductible expense is still reported as an expense in income tax basis statements; it simply never reduces taxable income.\n\n**$405,000.** This reverses both adjustments: $400,000 + $15,000 - $10,000. Tax depreciation is higher than GAAP depreciation, which lowers income, and the tax method deducts warranty costs only when paid, which raises it.",
+      "followups": [
+        "Would Polar report any deferred taxes on this basis?",
+        "How might Polar show the tax-exempt interest?",
+        "What if Polar's tax depreciation were only $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00809.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how income tax basis statements differ from GAAP. The idea: the statements use the same methods the entity uses on its federal tax return. Where GAAP and tax use different methods or timing, the tax amount replaces the GAAP amount. But items the tax law simply leaves off the return still appear, because the statements must reflect all transactions.\n\n| Item | GAAP | Income tax basis | Adjustment to GAAP income |\n|---|---|---|---:|\n| Depreciation | $60,000 | $75,000, the tax method | -$15,000 |\n| Warranty cost | $25,000, accrued at sale | $15,000, deducted when paid | +$10,000 |\n| Municipal bond interest | Revenue | Still reported | None |\n| Nondeductible fine | Expense | Still reported | None |\n\nSo the income tax basis amount is $400,000 - $15,000 + $10,000 = $395,000.\n\nThe tempting mistake is to treat the income tax basis as taxable income. It is not: taxable income would also leave out the $8,000 of tax-exempt interest and the $4,000 fine. Income tax basis statements keep those items, often on separate lines or in the notes. And because the statements use the tax methods, there are no book-tax differences, so there are no deferred taxes. See [Income Tax Basis](/far/specialized-reporting/modified-cash-basis#income-tax-basis).",
+      "followups": [
+        "How are credit losses handled on the income tax basis?",
+        "What title goes on Polar's income statement equivalent?",
+        "How does advance rent differ between the two bases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00809.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with GAAP pretax income.** $400,000.\n2. **Swap depreciation.** Tax depreciation is $75,000 and GAAP depreciation $60,000, so income falls by $75,000 - $60,000 = $15,000: $385,000.\n3. **Swap warranty cost.** The tax method deducts the $15,000 paid, not the $25,000 accrued, so income rises by $25,000 - $15,000 = $10,000: $395,000.\n4. **Keep the municipal interest and the fine.** Both are real transactions, so income tax basis statements still report them, even though neither reaches the tax return.\n5. **Answer.** $395,000.\n\nOn the exam, adjust GAAP income only for items where the tax return uses a different method or timing. Items that never reach the return, such as tax-exempt interest and fines, stay in.",
+      "followups": [
+        "What if Polar paid $30,000 of warranty claims?",
+        "Why are there no deferred taxes on this basis?",
+        "What if Polar filed on the tax cash method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00809.mcq-explain-choices": 1,
+    "MCQ-FAR-00809.mcq-concept": 1,
+    "MCQ-FAR-00809.mcq-steps": 1
+  }
+}

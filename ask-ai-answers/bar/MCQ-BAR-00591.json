@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00591",
+  "hash": "f29d63d173c2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00591.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. Within the battery work, laboratory research and tool design involving new technology are R&D, and the laboratory building contributes only its depreciation. Oil and gas exploration and routine die design fall outside R&D.\n\n**$450,000.** This is the answer. A year's depreciation on the building is $1,200,000 ÷ 20 = $60,000, so laboratory salaries $300,000 + jig design involving new technology $90,000 + depreciation $60,000 = $450,000.\n\n**$490,000.** This adds the routine die design: $450,000 + $40,000 = $490,000. Designing tools, jigs, molds, and dies is R&D only when the design involves new technology. Routine design for an existing battery model is part of manufacturing.\n\n**$950,000.** This adds the geological and geophysical studies: $450,000 + $500,000 = $950,000. Activities unique to the extractive industries, such as oil and gas exploration, are outside ASC 730 and follow the oil and gas rules, even though they search for something new.\n\n**$1,590,000.** This expenses the full cost of the building: $300,000 + $90,000 + $1,200,000 = $1,590,000. A laboratory used for all of Polar's battery research has an alternative future use, so it is capitalized, and only its $60,000 of depreciation for Year 2 is R&D expense.",
+      "followups": [
+        "What if the building served only one battery project?",
+        "Would troubleshooting the battery production line count?",
+        "Would market testing of the new batteries be R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00591.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three of the chapter's boundaries: the extractive industries exclusion, the line between new-technology and routine tool design, and the alternative future use test for facilities.\n\nThe idea: ASC 730 is about a company's search for new knowledge and new products. Exploration for oil and gas also searches for something new, but the extractive industries have their own accounting, so their unique activities sit outside ASC 730. Within the battery work, the question is whether an activity creates something new, and for a facility, whether it has a use beyond one project.\n\n| Cost | Rule | R&D expense |\n|---|---|--:|\n| Geological and geophysical studies | Unique to extractive industries; outside ASC 730 | $0 |\n| Laboratory salaries, new battery chemistry | Research aimed at new knowledge | 300,000 |\n| Jig design involving new technology | Tool design involving new technology is R&D | 90,000 |\n| Routine die design, existing model | Routine tool design is manufacturing | 0 |\n| Laboratory building, all battery research | Alternative future use: capitalize; depreciation is R&D, $1,200,000 ÷ 20 | 60,000 |\n| Total | | $450,000 |\n\nThe jigs and the dies show the same activity landing on both sides of the line: tool design is R&D when it involves new technology, and part of manufacturing when it is routine. See [The General Rule](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#the-general-rule).",
+      "followups": [
+        "What other activities does ASC 730 leave out?",
+        "Would a pilot plant for the new batteries be R&D?",
+        "What if the building were bought on July 1, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00591.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remove the extractive activity.** The geological and geophysical studies are oil and gas exploration, which is outside ASC 730: $0.\n2. **Laboratory research.** Salaries for research on new battery chemistry are R&D: $300,000.\n3. **Tool design.** The jigs involve new technology, so they are R&D: $90,000. The dies are a routine design for an existing model, so they are not: $0.\n4. **Laboratory building.** Used for all battery research, so it has an alternative future use. Capitalize it and expense the depreciation: $1,200,000 ÷ 20 = $60,000.\n5. **Add.** $300,000 + $90,000 + $60,000 = $450,000.\n\nThe answer is $450,000.\n\nOn the exam, a large asset purchase in a list of R&D costs is usually there to test the alternative future use test. Expensing the building in full is the most expensive mistake on the list.",
+      "followups": [
+        "What if the dies also involved the new technology?",
+        "How would Polar record the building's depreciation?",
+        "What if the lab also built single-use test equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00591.mcq-explain-choices": 1,
+    "MCQ-BAR-00591.mcq-concept": 1,
+    "MCQ-BAR-00591.mcq-steps": 1
+  }
+}

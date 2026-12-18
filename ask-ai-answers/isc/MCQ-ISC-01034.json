@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01034",
+  "hash": "361994cd72c1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01034.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is pretexting. The woman invented a believable scenario, a new auditor getting ready for fieldwork, to win the receptionist's trust and draw out information, and she did it face to face.\n\n**Baiting.** Baiting leaves infected media, such as USB drives, where someone will find them and plug them in. It works on curiosity, not conversation, and the woman left nothing behind.\n\n**Vishing.** Vishing is voice phishing by telephone. It can carry a made-up story too, but its medium is a phone call, and this woman came to the front desk in person.\n\n**Spear phishing.** Spear phishing is a targeted email that uses personal details about the victim. No message was sent here; everything happened in a conversation.\n\n**Pretexting.** This is the answer. Pretexting works in any medium, and it rests on a story that makes the requests seem normal. A receptionist has every reason to help someone from the company's own audit firm, and none of the questions, about staff names, the bank, and the payment day, sounded like a request for secrets.\n\nThat last point is why the attack matters. Together, the details tell an attacker whom to impersonate and when a fake payment request would look routine, which sets up a later attack such as business email compromise. Technical controls cannot fully stop social engineering because it targets people. Security awareness training, with procedures such as confirming a visitor's identity with the firm at a known number before discussing company business, is the key control.",
+      "followups": [
+        "How does business email compromise use details like these?",
+        "What makes whaling different from spear phishing?",
+        "How do deepfakes change social engineering?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01034.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the social engineering attacks and how to tell them apart.\n\nThe idea: social engineering manipulates people instead of exploiting technology. The attacks differ mainly in their medium and their method. Phishing, spear phishing, whaling, and business email compromise come by email, vishing by phone, smishing by text message, baiting through infected media left to be found, and deepfake impersonation through fake audio or video. Pretexting is the one defined by its method rather than its medium: the attacker invents a believable scenario to win trust and extract information, in person, by phone, or in writing.\n\nThe rule for the exam: find the medium first, then the method. If the attacker built a story to make the requests seem normal, that is pretexting.\n\nApplied to Bear: the woman came in person, claimed to be a new staff accountant at Bear's own audit firm, and gave a reason for her questions, a manager's request before fieldwork. The receptionist answered questions that each seemed harmless. Together, the staff names, the bank, and the payment day are what an attacker needs to time and aim a fake payment request. Because the attack targets a person, the key control is security awareness training, together with procedures such as confirming who a visitor is with the firm itself before discussing company business.\n\nSee [Social Engineering](/isc/security/threats-and-attacks#social-engineering).",
+      "followups": [
+        "How should staff handle a caller claiming to be a vendor?",
+        "What is the difference between smishing and vishing?",
+        "Why can't technical controls fully stop social engineering?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01034.mcq-explain-choices": 1,
+    "MCQ-ISC-01034.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01542",
+  "hash": "8ae0c8e79fa1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01542.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. In a business combination, acquired in-process research and development is capitalized at fair value and treated as an indefinite-lived intangible asset until the project is completed or abandoned.\n\n**$0.** This expenses the project because it has no alternative future use. That is the rule for in-process R&D bought in an asset acquisition. In a business combination, the project is capitalized at fair value whether or not it has an alternative future use.\n\n**$320,000.** This amortizes the project over the engine's expected five-year life: $400,000 - $400,000 / 5 = $320,000. While the project is still in progress, it is indefinite-lived and not amortized. Amortization starts only when the project is completed and the engine's useful life begins.\n\n**$400,000.** This is the answer. Bear recognizes the project at its $400,000 acquisition-date fair value and carries it there, unamortized, because the project is still in progress at year-end and is not impaired.\n\n**$460,000.** This adds the $60,000 Bear spends after the acquisition. Only the acquired project is capitalized. Research and development costs Bear incurs afterward are its own R&D, expensed as incurred.\n\n| Item | Treatment |\n|---|---|\n| Acquired in-process R&D | Capitalized at $400,000 fair value |\n| Amortization while in progress | None (indefinite-lived) |\n| Bear's later R&D spending | $60,000 expense |",
+      "followups": [
+        "When does Bear start amortizing the project?",
+        "How would an asset acquisition treat this project?",
+        "Is an assembled workforce recognized like this project?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01542.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an acquirer recognizes in-process research and development (IPR&D) in a business combination.\n\nThe idea: when one company buys another in the middle of a project, the project has value the buyer paid for, even though no finished product exists yet. Under the acquisition method, that value is an identifiable asset, not part of goodwill and not an expense.\n\nThe rule: acquired IPR&D is recognized at fair value as an indefinite-lived intangible asset until the project is completed or abandoned. Because it is indefinite-lived, it is not amortized while in progress. Once the project is completed, the asset is amortized over the useful life of what it produced. Costs the acquirer incurs on the project after the acquisition are ordinary research and development, expensed as incurred.\n\nContrast an asset acquisition: there, IPR&D is expensed unless it has an alternative future use. The fact that this project has no alternative future use matters only in that model.\n\nApplied to Bear: the game engine project is recognized at $400,000 on January 1. It is still in progress on December 31, so no amortization is recorded, and the five-year life of the finished engine is not used yet. The $60,000 Bear spends during Year 1 is R&D expense. Bear reports $400,000.\n\nThe chapter states the IPR&D rule in [Recognizing Identifiable Assets and Liabilities](/bar/technical-accounting-combinations-and-reporting/business-combinations#recognizing-identifiable-assets-and-liabilities).",
+      "followups": [
+        "Which intangibles are recognized apart from goodwill?",
+        "How does a private company treat customer-related intangibles?",
+        "Is the project tested for impairment while in progress?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01542.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the model.** Bear acquires a business, so the acquisition method applies, and acquired IPR&D is capitalized whether or not it has an alternative future use.\n2. **Measure the asset.** Record the project at its acquisition-date fair value: $400,000.\n3. **Decide on amortization.** The project is in progress at December 31, so it is indefinite-lived: no Year 1 amortization. The five-year life applies only after completion.\n4. **Handle later spending.** The $60,000 Bear spends in Year 1 is R&D expense, not an addition to the asset.\n5. **Check impairment.** The project is not impaired, so there is no write-down.\n\nBalance sheet amount: $400,000 + $0 - $0 = $400,000. On the exam, read IPR&D questions for two facts: is it a business combination or an asset acquisition, and is the project finished?",
+      "followups": [
+        "How much does Bear expense for the project in Year 1?",
+        "What if the project were completed on December 31?",
+        "Would the answer differ in an asset acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01542.mcq-explain-choices": 1,
+    "MCQ-BAR-01542.mcq-concept": 1,
+    "MCQ-BAR-01542.mcq-steps": 1
+  }
+}

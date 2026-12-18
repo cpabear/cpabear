@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00290",
+  "hash": "aeb674bb71af",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00290.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a message flow, a dashed arrow between the pools. In BPMN, communication between participants is a message flow, and each customer is its own pool, so the purchase order crosses from the customer's pool into Bear's.\n\n**As a sequence flow, a solid arrow into the sales lane.** Sequence flows show the order of activities within one pool, such as the work passing from sales to the warehouse to billing inside Bear Co. The customer is a separate participant, so its communication with Bear is not part of Bear's sequence.\n\n**As a gateway, a diamond marked X where the order enters.** A gateway marks a point where the flow splits or merges, such as a decision. It does not show communication between participants.\n\n**As a data flow, an arrow labeled with the document's name.** Data flows belong to data flow diagrams, a different notation. BPMN shows communication between participants with message flows.\n\n**As a message flow, a dashed arrow between the pools.** This is the answer. The dashed arrow starts from a small circle at the customer's pool and ends at Bear's, where it can trigger the start event in the sales lane, just as the vendor's invoice triggers the start event in the chapter's diagram of Polar Inc.\n\nMessage flows also matter to an auditor: they mark everything that crosses the boundary between Bear and outsiders, so they show where data enters the process and needs input controls.",
+      "followups": [
+        "What does a lane show within Bear's pool?",
+        "How is a start event drawn in BPMN?",
+        "Which DFD diagram also shows what crosses the boundary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00290.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two kinds of arrows in BPMN and the line between them: the edge of a pool.\n\nThe idea: a BPMN diagram is organized by participant. A **pool** is a participant, such as Bear Co. or one of its customers, and a **lane** is a role within a pool, such as sales, the warehouse, or billing. Arrows that stay inside one participant show the order of the work. Arrows that cross between participants show communication.\n\n| Arrow | Drawn as | Connects |\n|---|---|---|\n| Sequence flow | A solid arrow | Activities and events within one pool, across its lanes |\n| Message flow | A dashed arrow starting from a small circle | Two pools |\n\nApplied to Bear, the customer is drawn as its own pool, so the purchase order leaves the customer's pool and arrives in Bear's. That makes it a message flow, and it can trigger the start event in Bear's sales lane. A gateway is a split or merge point, not a communication, and a data flow is DFD vocabulary, not BPMN.\n\nThe distinction is useful when reading a model: message flows mark everything that crosses the boundary between the company and outsiders, so they show where data enters the process and where input controls are needed. See [BPMN Diagrams](/isc/data-management/business-process-models#bpmn-diagrams).",
+      "followups": [
+        "How does BPMN show the order moving from sales to billing?",
+        "What does an event with a thick border mean?",
+        "How would an envelope event fit into this diagram?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00290.mcq-explain-choices": 1,
+    "MCQ-ISC-00290.mcq-concept": 1,
+    "MCQ-ISC-00290.mcq-remember": 1
+  }
+}

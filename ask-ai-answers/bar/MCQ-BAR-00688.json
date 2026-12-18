@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00688",
+  "hash": "c9328c8f41c8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00688.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. When the economy became highly inflationary on January 1, Year 3, the land's translated amount at the end of Year 2 became its historical basis: LCU 5,000,000 × $0.12 = $600,000. As a nonmonetary asset under remeasurement, it stays there.\n\n**$400,000.** This translates the land at the December 31, Year 3, rate: LCU 5,000,000 × $0.08. That is the current rate method, which stopped applying when the economy became highly inflationary. From Year 3 the statements are remeasured, and land keeps a historical dollar amount. Shrinking land with the currency is exactly the \"disappearing plant\" problem the rule exists to prevent.\n\n**$500,000.** This uses the Year 3 average rate: LCU 5,000,000 × $0.10. The average rate is for revenues and most expenses, not for a nonmonetary asset.\n\n**$600,000.** This is the answer. The change is prospective: the land was reported at $600,000 at December 31, Year 2, and that amount is its historical basis for remeasurement from Year 3 on.\n\n**$1,000,000.** This goes back to the rate when the land was bought: LCU 5,000,000 × $0.20. That treats the change as retroactive, as if the subsidiary had always been remeasured. The change is applied prospectively, starting from the translated amounts at the end of the prior period.\n\nThe CTA already in AOCI from the years of translation stays there; the change of method does not release it.",
+      "followups": [
+        "What happens to the existing CTA in AOCI?",
+        "How was the 120% inflation figure tested?",
+        "What if the economy later stops being highly inflationary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00688.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a subsidiary's economy becomes highly inflationary.\n\nThe idea: under the current rate method, a fast-falling currency shrinks the dollar amount of every asset, even land that keeps its real value. U.S. GAAP avoids this \"disappearing plant\" problem by overriding the indicators. A subsidiary in a highly inflationary economy, one with cumulative inflation of about 100% or more over three years, is remeasured as if the reporting currency were its functional currency, so its nonmonetary assets keep historical dollar amounts.\n\nThe rule for the switch: it is applied prospectively. The translated dollar amounts of nonmonetary items at the end of the prior period become their historical basis.\n\n| Date | Method | Land |\n|---|---|--:|\n| December 31, Year 2 | Translation, current rate | LCU 5,000,000 × $0.12 = $600,000 |\n| From January 1, Year 3 | Remeasurement, historical basis | $600,000 |\n| December 31, Year 3 | Remeasurement | $600,000 |\n\nThe land does not go back to its $1,000,000 purchase-date amount, because the method changes going forward only. And it is not translated at $0.08 for $400,000, because translation no longer applies. The CTA built up through Year 2 stays in AOCI until the subsidiary is sold or liquidated. So the land is $600,000. See [Highly Inflationary Economies](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#highly-inflationary-economies).",
+      "followups": [
+        "What would the land be if translation still applied?",
+        "When is the CTA in AOCI released?",
+        "How does the switch back to translation work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00688.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method for Year 3.** Cumulative inflation of 120% over three years makes the economy highly inflationary from January 1, Year 3, so the subsidiary is remeasured with the temporal method.\n2. **Find the land's new historical basis.** The change is prospective, so the land's translated amount at December 31, Year 2, becomes its basis: LCU 5,000,000 × $0.12 = $600,000.\n3. **Remeasure at December 31, Year 3.** Land is nonmonetary, so it keeps that historical dollar amount: $600,000.\n4. **Set aside the other rates.** The $0.08 year-end rate applies to monetary items, the $0.10 average to revenues and most expenses, and the $0.20 purchase rate to the years before the change.\n\nThe answer is $600,000.\n\nOn the exam, when a question names the date an economy became highly inflationary, the rate at the end of the prior period is usually the one that fixes nonmonetary items.",
+      "followups": [
+        "What if the land had been bought during Year 3?",
+        "How would depreciation on a building be remeasured here?",
+        "Where does Year 3's remeasurement gain or loss go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00688.mcq-explain-choices": 1,
+    "MCQ-BAR-00688.mcq-concept": 1,
+    "MCQ-BAR-00688.mcq-steps": 1
+  }
+}

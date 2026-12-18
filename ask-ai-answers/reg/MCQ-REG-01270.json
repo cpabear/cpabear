@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01270",
+  "hash": "c5b989fda359",
+  "answers": [
+    {
+      "id": "MCQ-REG-01270.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000; $30,000. A corporation nets its capital gains and losses for the year, and a net capital loss cannot reduce ordinary income at all: it must be carried back 3 years, then forward 5.\n\n**$170,000; $0.** This deducts the $30,000 net capital loss from the $200,000 of operating income. A corporation's capital losses offset only capital gains, so the net loss leaves ordinary income untouched and goes back to earlier years instead.\n\n**$197,000; $27,000.** This deducts $3,000 of the net capital loss against ordinary income and carries back the rest. The $3,000 allowance belongs to individuals. A corporation gets no allowance, so all $30,000 is carried back.\n\n**$200,000; $30,000.** This is the answer. The $10,000 short-term gain and the $40,000 long-term loss net to a $30,000 net capital loss. Taxable income is the $200,000 from operations, and the $30,000 is carried back to 2023, where it offsets $30,000 of the $50,000 of capital gains.\n\n**$210,000; $40,000.** This taxes the $10,000 short-term gain and carries back the whole $40,000 long-term loss, as though the two could not be netted. A corporation's capital gains and losses for the year are netted first, so the gain absorbs $10,000 of the loss, and only the $30,000 net loss is carried back.\n\n| Item | Amount |\n|---|---:|\n| Short-term capital gain | $10,000 |\n| Long-term capital loss | (40,000) |\n| Net capital loss | (30,000) |\n| Deducted against ordinary income | 0 |\n| Carried back to 2023 | 30,000 |\n\nThe carryback is mandatory, and any part of a carried loss not absorbed would carry forward as a short-term capital loss through 2031.",
+      "followups": [
+        "What if 2023 had only $10,000 of capital gains?",
+        "Is the carried-back loss short-term or long-term?",
+        "What tax rate applies to a corporation's capital gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01270.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a C corporation treats a net capital loss, which is very different from how an individual does.\n\nThe idea: a corporation's capital losses live in their own compartment. They can offset capital gains, this year or in other years, but never ordinary income. Because the corporation pays the same 21% on capital gains as on ordinary income, the compartment matters for timing, not for rates.\n\nThe rules, from the chapter:\n\n- Capital gains are taxed at the regular **21%** rate.\n- A net capital loss **cannot** offset ordinary income, and there is no $3,000 allowance.\n- It is carried **back 3 years**, mandatorily and to the earliest year first, then **forward 5 years**.\n- When carried, it is always a **short-term** capital loss.\n\nApplied to Honey Foods: the $10,000 short-term gain and the $40,000 long-term loss net to a $30,000 net capital loss. None of it touches the $200,000 of operating income, so taxable income is $200,000. The loss goes back to 2023, the earliest of the 3 prior years, and offsets $30,000 of that year's $50,000 of capital gains, producing a refund. If 2023 had not absorbed all of it, the rest would go to 2024, then 2025, then forward.\n\nSee [Capital gains and losses](/reg/taxation-of-entities/c-corporation#capital-gains-and-losses) for the table of corporate rules.",
+      "followups": [
+        "Can Honey Foods elect to skip the carryback?",
+        "How is worthless stock treated for a corporation?",
+        "Does a net capital loss add to an NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01270.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net the capital transactions.** $10,000 short-term gain - $40,000 long-term loss = $30,000 net capital loss.\n2. **Apply the corporate rule.** A net capital loss cannot offset ordinary income, and there is no $3,000 allowance.\n3. **Compute taxable income.** Only the operating income remains: $200,000.\n4. **Carry the loss back.** The full $30,000 goes back 3 years, to 2023 first.\n5. **Check absorption.** 2023 had $50,000 of capital gains, enough to absorb all $30,000, so nothing carries forward.\n\nThe answer is $200,000; $30,000. On the exam, net all capital items first, then keep any net loss out of ordinary income.",
+      "followups": [
+        "What if Honey Foods had a net capital gain instead?",
+        "How much tax does Honey Foods owe on $200,000?",
+        "What happens to any loss 2023 cannot absorb?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01270.mcq-explain-choices": 1,
+    "MCQ-REG-01270.mcq-concept": 1,
+    "MCQ-REG-01270.mcq-steps": 1
+  }
+}

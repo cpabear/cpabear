@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00929",
+  "hash": "f7d5876c80e1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00929.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$0; custodial fund.\" Grizzly County is not obligated in any manner for the bonds, so it reports no liability and acts only as an agent, collecting the assessments and paying the bondholders through a custodial fund.\n\n**$0; custodial fund.** This is the answer. The county is not legally liable for the bonds and has given no indication that it will pay them if owners default, one of the two ways a government avoids being obligated in some manner. Its notes disclose the $3,000,000 of debt and the fact that the county is not liable for it.\n\n**$0; debt service fund.** No liability is right, but a debt service fund reports the government's own debt service. When the government is not obligated in any manner, it collects and pays as an agent, in a custodial fund.\n\n**$3,000,000; custodial fund.** The custodial fund is right, but the county reports no liability for debt it is not obligated in any manner to repay. The notes disclose the debt instead.\n\n**$3,000,000; debt service fund.** This is the treatment when the government is obligated in some manner: the debt is its own, reported with its other long-term debt in the government-wide statements and serviced through a debt service fund. Grizzly County is not legally liable and has given no indication that it will pay, so it is not obligated in any manner.\n\nThe 10-year term and 5% interest are there to distract; they do not affect either half of the answer.",
+      "followups": [
+        "What would make the county obligated in some manner?",
+        "How is the sidewalk construction itself reported?",
+        "What do the notes disclose about the bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00929.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB Statement No. 6 reports special assessment debt.\n\nThe idea: special assessment bonds pay for improvements that benefit a limited group of property owners, and the owners' assessments repay them. The question is whose debt it really is. If the government stands behind the bonds in some way, the debt is treated as the government's. If it does not, the government is only an agent between the owners and the bondholders.\n\nThe rule: a government is **obligated in some manner** unless either\n\n- it is prohibited (by constitution, statute, ordinance, or contract) from assuming the debt if owners default, or\n- it is not legally liable and has given no indication that it will or may honor the debt in a default.\n\n| | Obligated in some manner | Not obligated in any manner |\n|---|---|---|\n| Liability in government-wide statements | Yes, with other long-term debt | None; disclosed in the notes |\n| Collections and payments to bondholders | Debt service fund | Custodial fund |\n\nGrizzly County is not legally liable and has given no indication that it will pay, so it is not obligated in any manner. It reports $0 of liability, runs the collections and payments through a custodial fund, and discloses the $3,000,000 of debt and that it is not liable. The sidewalk construction goes in a capital projects fund, with the money described as a contribution from property owners rather than bond proceeds. See [Special Assessment Debt](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#special-assessment-debt).",
+      "followups": [
+        "What if the county had promised to cover defaults?",
+        "Why are the proceeds not called bond proceeds?",
+        "How does Bear City's paving example compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00929.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test whether the county is obligated in some manner.** It is not legally liable for the bonds and has given no indication that it will pay them in a default. That meets one of the two exceptions, so it is not obligated in any manner.\n2. **Decide the liability.** A government not obligated in any manner reports no liability: $0. The notes disclose the $3,000,000 and that the county is not liable.\n3. **Decide the fund.** The county acts only as an agent for the owners and bondholders, so it collects the assessments and pays the bondholders through a custodial fund.\n4. **Set aside the terms.** The 10-year schedule and 5% interest do not affect either answer.\n\nThe answer is $0; custodial fund.\n\nOn the exam, treat \"not obligated in any manner\" as a high bar: any indication that the government will or may step in after a default makes the debt its own.",
+      "followups": [
+        "What if county law barred it from paying defaults?",
+        "How would the county report the debt if obligated?",
+        "Where is the sidewalk construction reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00929.mcq-explain-choices": 1,
+    "MCQ-BAR-00929.mcq-concept": 1,
+    "MCQ-BAR-00929.mcq-steps": 1
+  }
+}

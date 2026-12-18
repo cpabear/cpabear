@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00983",
+  "hash": "dd77f7da1e7d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00983.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $702,000. The indirect method starts with net income, adds back noncash expenses, subtracts gains whose cash is in investing activities, and adjusts for changes in working capital: $591,000 + $180,000 + $20,000 - $15,000 - $10,000 + $20,000 - $169,000 + $85,000 = $702,000.\n\n**$702,000.** This is the answer. Depreciation, amortization, and deferred tax expense ($220,000) reduced net income without using cash, so they are added. The gains ($25,000) are subtracted. The $169,000 increase in operating assets used cash and is subtracted, and the $85,000 increase in operating liabilities saved cash and is added.\n\n**$727,000.** This leaves both gains in net income: $702,000 + $25,000. The cash from the two sales, gains included, is reported in investing activities, so the gains must come out of operating activities, or that cash would be counted twice.\n\n**$752,000.** This adds the gains back as if they were noncash expenses: $702,000 + $50,000. A gain increased net income, so it is subtracted, not added.\n\n**$786,000.** This adjusts for the noncash items and the gains but skips working capital: $591,000 + $220,000 - $25,000 = $786,000. The $169,000 increase in receivables, inventories, and prepaid expenses is subtracted, and the $85,000 increase in payables, accrued liabilities, and taxes payable is added, a net reduction of $84,000.",
+      "followups": [
+        "Why is deferred tax expense added back?",
+        "How does the receivables change handle credit loss expense?",
+        "What would the direct method show for collections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00983.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the indirect method of reporting operating cash flows. Net income is measured on the accrual basis, so it differs from the cash that operations brought in. The indirect method starts with net income and removes every difference.\n\nThere are three kinds of adjustments:\n\n| Adjustment | Why | Bear's Year 2 |\n|---|---|---:|\n| Add noncash expenses | Depreciation, amortization, and deferred tax expense reduced net income but used no cash this year | +$220,000 |\n| Subtract gains | The cash from the sales, gains included, is reported in investing activities | -$25,000 |\n| Adjust for working capital | An increase in an operating asset used cash; an increase in an operating liability saved cash | -$169,000 and +$85,000 |\n\nDeferred tax expense belongs in the first row because $20,000 of Year 2's tax expense is not owed until later years. The gains are the adjustment most often reversed: a gain raised net income, and its cash already sits in investing activities, so it must come out of operating activities.\n\nApplied to Bear: $591,000 + $220,000 - $25,000 - $169,000 + $85,000 = $702,000 of net cash provided by operating activities, the amount on Bear's statement of cash flows. See [Statements of Cash Flows](/far/financial-statement-presentation/sample-financial-statements#statements-of-cash-flows).",
+      "followups": [
+        "Would a loss on a sale be added back instead?",
+        "Why use the change in net receivables, not gross?",
+        "What does the direct method report instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00983.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $591,000.\n2. **Add the noncash expenses.** Depreciation $180,000 + amortization $20,000 + deferred tax expense $20,000 = $220,000. Running total: $591,000 + $220,000 = $811,000.\n3. **Subtract the gains.** $15,000 on the equipment + $10,000 on the securities = $25,000, because the cash from both sales goes in investing activities. Running total: $811,000 - $25,000 = $786,000.\n4. **Subtract the increase in operating assets.** Receivables, inventories, and prepaid expenses rose $169,000: sales not yet collected and costs paid ahead. Running total: $786,000 - $169,000 = $617,000.\n5. **Add the increase in operating liabilities.** Payables, accrued liabilities, and taxes payable rose $85,000: costs not yet paid in cash. Running total: $617,000 + $85,000 = $702,000.\n6. **Answer.** Net cash provided by operating activities is $702,000.\n\nOn the exam, remember the signs: an operating asset that goes up takes cash away, and an operating liability that goes up adds it. Gains are subtracted and losses added, the opposite of their effect on net income.",
+      "followups": [
+        "What if inventories had decreased instead?",
+        "Where does the cash from the two sales appear?",
+        "How would a loss on the equipment change step 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00983.mcq-explain-choices": 1,
+    "MCQ-FAR-00983.mcq-concept": 1,
+    "MCQ-FAR-00983.mcq-steps": 1
+  }
+}

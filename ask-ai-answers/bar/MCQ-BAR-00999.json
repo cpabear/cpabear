@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00999",
+  "hash": "f71fa0ab3a68",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00999.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000 favorable. The actual column is on the budgetary basis, so convert GAAP-basis expenditures first: $8,850,000 - $120,000 + $200,000 = $8,930,000. That is $70,000 under the final appropriations of $9,000,000.\n\n**$50,000 unfavorable.** This adds the year-end encumbrances but does not remove the beginning ones: $8,850,000 + $200,000 = $9,050,000, which is $50,000 over $9,000,000. The $120,000 of goods received against last year's encumbrances is in GAAP expenditures this year, but it was charged to last year's budget, so this year's budgetary amount leaves it out.\n\n**$70,000 favorable.** This is the answer: $9,000,000 - $8,930,000 = $70,000. For expenditures, spending less than the budget is favorable.\n\n**$130,000 unfavorable.** This uses the right budgetary amount but compares it with the original appropriations: $8,930,000 - $8,800,000 = $130,000. The final-to-actual column uses the final budget, $9,000,000. The $200,000 difference between the two budgets goes in the original-to-final column.\n\n**$150,000 favorable.** This compares GAAP-basis expenditures with the final budget: $9,000,000 - $8,850,000 = $150,000. The actual column must be on the budgetary basis, the same basis as the budget, so it includes the year-end encumbrances and leaves out the goods charged to last year's budget.",
+      "followups": [
+        "What would the original-to-final column show?",
+        "Why does the budget charge encumbrances when orders are issued?",
+        "What if year-end encumbrances were only $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00999.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: the final-to-actual variance uses budgetary-basis actual amounts, and the budget-to-GAAP reconciliation can be run in reverse to find them.\n\nThe idea: the usual reconciliation starts with budgetary amounts and adjusts to GAAP. Here the question gives the GAAP amount, so you undo each adjustment to get back to the budgetary basis, which is what the schedule's actual column needs.\n\nThe rule for encumbrances, in this direction:\n\n- **Beginning encumbrances.** The goods arrived this year, so they are GAAP expenditures this year, but they were charged to last year's budget. Subtract them from GAAP expenditures.\n- **Year-end encumbrances.** They were charged against this year's appropriations when the orders went out, but the goods have not arrived, so they are not GAAP expenditures. Add them.\n\n| Item | Amount |\n|---|---:|\n| GAAP-basis expenditures | $8,850,000 |\n| Less: goods received against beginning encumbrances | (120,000) |\n| Add: encumbrances outstanding at year-end | 200,000 |\n| Budgetary-basis expenditures | $8,930,000 |\n| Final appropriations | 9,000,000 |\n| Final-to-actual variance, favorable | $70,000 |\n\nFor expenditures, spending less than the final budget is favorable. That is why the answer is $70,000 favorable. See [Example Reconciliation](/bar/governmental-financial-statements/budgetary-comparison-reporting#example-reconciliation).",
+      "followups": [
+        "How would the usual GAAP reconciliation present these items?",
+        "How are outstanding encumbrances reported in GAAP fund balance?",
+        "Which type of budget-to-GAAP difference are encumbrances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00999.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Know which basis the column needs.** The final-to-actual column compares the final budget with actual amounts on the budgetary basis. The stem gives GAAP-basis expenditures, $8,850,000, so convert them.\n2. **Remove the beginning encumbrances.** The $120,000 of goods arrived this year and sit in GAAP expenditures, but last year's budget already charged them: $8,850,000 - $120,000 = $8,730,000.\n3. **Add the year-end encumbrances.** The $200,000 of open orders was charged to this year's budget but is not a GAAP expenditure: $8,730,000 + $200,000 = $8,930,000.\n4. **Compare with the final budget.** $9,000,000 - $8,930,000 = $70,000 under budget.\n5. **Label it.** Spending below the appropriation is favorable for expenditures.\n\nThe answer is $70,000 favorable.\n\nOn the exam, when a stem hands you GAAP amounts for a budgetary schedule, convert before you compare. Every wrong choice here skips a step: one leaves out an adjustment, one uses the original budget, and one uses the GAAP figure as is.",
+      "followups": [
+        "What if beginning encumbrances were $250,000?",
+        "Would the $70,000 need an explanation in the notes to RSI?",
+        "How does the original budget figure into this schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00999.mcq-explain-choices": 1,
+    "MCQ-BAR-00999.mcq-concept": 1,
+    "MCQ-BAR-00999.mcq-steps": 1
+  }
+}

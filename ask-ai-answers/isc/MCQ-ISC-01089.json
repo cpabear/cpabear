@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01089",
+  "hash": "40a3cdf21a1e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01089.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is turning on dynamic masking in production. Each stage of the development life cycle has its own protection step, and Polar is about to enter implementation.\n\n**Classifying each data field the application uses.** Classification is the design stage's step: decide what data the application will use and how each class must be protected. Polar did this during design, and everything after it depends on it.\n\n**Building tokenization and encryption into the code.** This is the development stage's step. Polar's developers have already built the protections in.\n\n**Replacing real data with masked test data.** This belongs to the testing stage, where testers use masked, tokenized, or synthetic data so that no one sees real Social Security numbers or card numbers. The application has already passed testing.\n\n**Turning on dynamic masking in production.** This is the answer. At implementation, Polar turns on dynamic masking and access controls in production, so each user sees only what the role needs, and extends data loss prevention monitoring to cover the new application.\n\n| Stage | Protection step |\n|---|---|\n| Design | Classify the data and define how each class is protected |\n| Development | Build in tokenization, masking, and encryption |\n| Testing | Use masked, tokenized, or synthetic test data |\n| Implementation | Turn on dynamic masking and access controls; extend DLP monitoring |\n\nA quick way to work these questions on the exam is to find the stage in the facts first, here \"will move into production next week\", and then pick the step that matches it.",
+      "followups": [
+        "What is the difference between static and dynamic masking?",
+        "Why shouldn't testers use real production data?",
+        "How does tokenization differ from encryption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01089.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how confidential data is protected at each stage of building an application.\n\nIn plain English, developers and testers need realistic data to build and check an application, but they should never see real Social Security numbers or card numbers. And once the application goes live, real users should see only as much as their jobs require. So protection is built in stage by stage.\n\nThe rule from the chapter:\n\n- **Design:** classify the data the application will use and define how each class must be protected.\n- **Development:** build tokenization, masking, and encryption into the application.\n- **Testing:** use masked, tokenized, or synthetic test data instead of real production data.\n- **Implementation:** turn on dynamic masking and access controls in production, and extend data loss prevention monitoring to the new application.\n\nDynamic masking hides data on screen, such as showing only the last four digits, while leaving the stored value intact for the systems that need it. That is why it belongs in production rather than in testing, where static masking or tokens replace the data outright.\n\nApplied to Polar: design, development, and testing are done, and the billing application moves into production next week. The step that belongs to this stage is turning on dynamic masking, along with access controls and DLP monitoring.\n\nSee [Protecting Confidential Data in Applications](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#protecting-confidential-data-in-applications).",
+      "followups": [
+        "When should data be anonymized instead of pseudonymized?",
+        "What does scrambling do to test data?",
+        "Is pseudonymized data still personal data under the GDPR?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01089.mcq-explain-choices": 1,
+    "MCQ-ISC-01089.mcq-concept": 1
+  }
+}

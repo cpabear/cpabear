@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00008",
+  "hash": "04c5a5f65349",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00008.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $235,000. Comprehensive income is net income plus other comprehensive income (OCI), and transactions with owners are left out.\n\n**$235,000.** This is the answer: net income of $250,000 less the $15,000 unrealized loss on AFS debt securities, which is OCI.\n\n**$250,000.** This is net income alone. Comprehensive income also includes OCI, here the $15,000 loss.\n\n**$265,000.** This adds the unrealized loss as if it were a gain: $250,000 + $15,000. A loss reduces OCI and comprehensive income.\n\n**$335,000.** This adds the stock issuance: $235,000 + $100,000. Investments by owners increase equity, but they are transactions with owners, not comprehensive income.\n\nTwo other facts are there to tempt you. The $20,000 gain on the sale of equipment is already in the $250,000 of net income, so adding it would count it twice. The $50,000 of dividends, like the stock issuance, is a transaction with owners: it reduces retained earnings, but it is not part of comprehensive income.",
+      "followups": [
+        "How would Panda present comprehensive income?",
+        "Is the equipment gain part of OCI?",
+        "How does comprehensive income change total equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00008.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests comprehensive income and what it leaves out. Comprehensive income is the change in equity from nonowner sources: net income plus other comprehensive income (OCI).\n\n| Item | Where it goes | In comprehensive income? |\n|---|---|---|\n| Net income, $250,000, with the $20,000 gain inside it | Income statement, then retained earnings | Yes |\n| Unrealized loss on AFS debt securities, $15,000 | OCI, then AOCI | Yes, as a reduction |\n| Cash dividends declared, $50,000 | Retained earnings, as a distribution to owners | No |\n| Stock issued, $100,000 | Contributed capital | No |\n\nSo comprehensive income is $250,000 - $15,000 = $235,000.\n\nTwo traps sit in the facts. The equipment gain is already part of net income, so it is not added again. And dividends and stock issuances do change equity, but as transactions with owners they belong in the statement of changes in stockholders' equity, not in comprehensive income.\n\nThe chapter's Panda example in [A Short Illustration](/far/introduction-and-conceptual-framework/introduction#a-short-illustration) works the same way, with an unrealized gain instead of a loss.",
+      "followups": [
+        "What's the difference between OCI and AOCI?",
+        "Can net income and OCI share one statement?",
+        "How would total equity change for Panda this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00008.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $250,000. The $20,000 equipment gain is already inside it, so leave it alone.\n2. **Find the OCI items.** The unrealized loss on AFS debt securities, net of tax, is OCI: -$15,000.\n3. **Set aside the transactions with owners.** The $50,000 of dividends and the $100,000 stock issuance are not part of comprehensive income.\n4. **Add net income and OCI.** $250,000 - $15,000 = $235,000.\n\nA quick test on the exam: for each item, ask whether it came from a transaction with owners. If it did, it is not comprehensive income.",
+      "followups": [
+        "What if the AFS loss had been a gain?",
+        "Why is the loss reported net of tax?",
+        "How does this flow into total equity at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00008.mcq-explain-choices": 1,
+    "MCQ-FAR-00008.mcq-concept": 1,
+    "MCQ-FAR-00008.mcq-steps": 1
+  }
+}

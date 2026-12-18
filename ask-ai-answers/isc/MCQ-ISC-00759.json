@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00759",
+  "hash": "595f535e45c4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00759.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as a matter for testing Polar's monitoring of Kingfisher. Under the carve-out method, Kingfisher's controls are outside the examination, but Polar's own control over Kingfisher, its annual review of Kingfisher's SOC 2 report, is inside it.\n\n**As a deviation in Polar's physical access controls.** The badge control is Kingfisher's, not Polar's. Under the carve-out method, it is a complementary subservice organization control (CSOC) that Polar's examination does not test, and the opinion is conditioned on CSOCs operating as assumed. A failure there is not a deviation in Polar's controls.\n\n**As a design deficiency in Polar's physical access controls.** Nothing shows that any of Polar's own controls is missing or too weak. The exception arose in a control the description assumes Kingfisher performs.\n\n**As a matter for testing Polar's monitoring of Kingfisher.** This is the answer. Polar's description includes a control under which its security team reviews Kingfisher's SOC 2 report each year and follows up on any exceptions. Kingfisher's exception is evidence for testing that control: whether Polar's team noticed it, evaluated its effect on Polar's commitments, and followed up with Kingfisher.\n\n**As outside the examination, needing no further procedures.** Kingfisher's controls are outside the examination, but Polar's monitoring of Kingfisher is inside it. Ignoring the exception would mean testing the monitoring control without the very item it was meant to catch.\n\nIf Polar's team missed the exception or never followed up, that would be a deviation in Polar's monitoring control, evaluated and reported like any other.",
+      "followups": [
+        "What would change under the inclusive method?",
+        "What if Polar's team never read Kingfisher's report?",
+        "How is a skipped CUEC treated in Polar's examination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00759.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whose control failed, and what the service auditor does when the failure is at a carved-out subservice organization.\n\nThe idea: a SOC 2 report covers the service organization's system, and the service organization decides how to present its vendors. Under the carve-out method, the vendor's controls are left out, and the report assumes the vendor performs them. A failure at the vendor is then outside what Polar's report covers, but Polar's own oversight of that vendor is not.\n\nThe rule: under the carve-out method, the subservice organization's controls are excluded from the examination, and the opinion is conditioned on the complementary subservice organization controls (CSOCs) operating as assumed. A failure at the subservice organization is therefore not a deviation in the service organization's controls. The service auditor tests the service organization's own monitoring of the subservice organization instead.\n\n| Whose control | In Polar's examination? | What the service auditor does with Kingfisher's exception |\n|---|---|---|\n| Kingfisher's badge removal | No: a CSOC under carve-out | Does not treat it as a Polar deviation |\n| Polar's annual review of Kingfisher's SOC 2 report | Yes: in Polar's description | Tests whether Polar caught the exception and followed up |\n\nApplied to Polar: Kingfisher's report discloses three months of badge access left active for departed Kingfisher staff. That exception does not count against Polar's physical access controls, but it is exactly what Polar's monitoring control exists to catch.\n\nSo the service auditor treats it as a matter for testing Polar's monitoring of Kingfisher. See [Common Traps](/isc/soc-engagements/evaluating-soc-2-controls#common-traps).",
+      "followups": [
+        "What are complementary subservice organization controls?",
+        "How is the opinion conditioned on CSOCs?",
+        "What evidence shows Polar followed up with Kingfisher?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00759.mcq-explain-choices": 1,
+    "MCQ-ISC-00759.mcq-concept": 1,
+    "MCQ-ISC-00759.mcq-remember": 1
+  }
+}

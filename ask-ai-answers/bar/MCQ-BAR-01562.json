@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01562",
+  "hash": "f4fccb5e84af",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01562.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"No; yes.\" Whether an entity is a VIE is reconsidered only when a specified event occurs, but the primary beneficiary is reassessed on an ongoing basis.\n\n**Yes; yes.** The second part is right, but the first is not. Losses that exceed an entity's expected losses and reduce its equity are not, by themselves, a reason to reconsider whether it is a VIE, and nothing else in the facts is one of the specified events.\n\n**Yes; no.** This reverses the two schedules. VIE status is the question tied to specified events, and the primary beneficiary is the one reassessed continually.\n\n**No; yes.** This is the answer. None of the specified events has occurred: the governing documents and contractual arrangements did not change, no equity was returned, and Sun Bear took on no new activities or assets and received no new equity. So Polar does not reconsider whether Sun Bear is a VIE. It still reassesses whether it is the primary beneficiary, because that question is revisited on an ongoing basis.\n\n**No; no.** This treats the primary beneficiary like VIE status. Power and exposure can shift as facts change, so the question of who consolidates is reassessed on an ongoing basis, not only after a triggering event.\n\n| Question | When it is revisited |\n|---|---|\n| Is the entity a VIE? | Only when a specified event occurs |\n| Who is the primary beneficiary? | On an ongoing basis |",
+      "followups": [
+        "Which events require reconsidering whether an entity is a VIE?",
+        "What if Sun Bear returned part of its equity to investors?",
+        "How does a primary beneficiary present a VIE's assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01562.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two schedules for revisiting the VIE analysis.\n\nThe idea: the first question, whether an entity is a VIE, is about how the entity is built: its equity, its governing documents, and who holds power. That design does not change often, so the answer stands until something changes it. The second question, who the primary beneficiary is, depends on who holds power and exposure now, which can shift at any time, so it is checked continually.\n\nThe rule: whether an entity is a VIE is decided when the reporting entity first becomes involved with it and is reconsidered only when a specified event occurs:\n\n1. Its governing documents or contractual arrangements change in a way that changes the adequacy or characteristics of its equity at risk.\n2. Some or all of the equity investment is returned to the investors.\n3. It takes on additional activities or assets that increase its expected losses.\n4. It receives additional equity at risk or curtails its activities in a way that reduces its expected losses.\n5. The equity holders as a group lose the power to direct its most significant activities.\n\nLosses that exceed expected losses and wear away the equity are not, by themselves, such an event. The primary beneficiary is reassessed on an ongoing basis.\n\nApplied here: Sun Bear's losses are the only change, so Polar does not reconsider whether Sun Bear is a VIE, but it does reassess whether it is the primary beneficiary.\n\nSee [Reassessment and Presentation of a VIE](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#reassessment-and-presentation-of-a-vie).",
+      "followups": [
+        "Why don't large losses trigger reconsideration of VIE status?",
+        "How could Polar become Sun Bear's primary beneficiary later?",
+        "What must a primary beneficiary show separately on its balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01562.mcq-explain-choices": 1,
+    "MCQ-BAR-01562.mcq-concept": 1
+  }
+}

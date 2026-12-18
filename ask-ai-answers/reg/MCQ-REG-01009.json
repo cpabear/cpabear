@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01009",
+  "hash": "d1981452e13b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01009.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that no contract was formed, because Ava was free to revoke the offer. Only a merchant's signed written assurance makes an offer irrevocable without consideration, and Ava is not a merchant.\n\n**No contract, Ava was free to revoke.** This is the answer. Ava is a dentist selling her own sailboat, so the merchant's firm offer rule does not apply. Under the usual rule, an offer can be revoked any time before acceptance unless the offeree paid to keep it open. Ben paid nothing, and Ava's call on the 10th day ended the offer before Ben accepted on the 12th.\n\n**Contract, the signed letter made the offer firm for 30 days.** This drops the merchant requirement. A signed writing with an assurance meets only two of the three elements of a firm offer; the offer must also come from a merchant.\n\n**Contract, Ben deals in boats.** The firm offer rule looks at the offeror, the party whose offer would become irrevocable. Ben's status as a dealer, as the offeree, changes nothing.\n\n**Contract, a signed offer cannot be revoked for 3 months.** Three months is the cap on how long a merchant's firm offer stays irrevocable, not a period that applies to every signed offer. Even a merchant's offer would have been firm only for the 30 days it stated, and Ava's offer was never firm at all.",
+      "followups": [
+        "What if Ava were a boat dealer instead?",
+        "Could Ben have paid to keep the offer open?",
+        "How long does a firm offer with no stated time last?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01009.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the merchant's firm offer, the UCC's exception to the rule that offers are revocable.\n\n**The idea.** At common law, a promise to keep an offer open is a promise without consideration, so the offeror can break it. The UCC makes such a promise binding, but only when a merchant puts it in a signed writing, because merchants are expected to stand behind written business assurances.\n\n**The rule.** An offer is irrevocable without consideration if it is:\n\n1. made by a merchant,\n2. in a signed writing,\n3. that assures the offer will be held open.\n\nIt stays open for the time stated, or a reasonable time if none is stated, but never more than 3 months. If any element is missing, the usual rule applies: the offer can be revoked any time before acceptance unless the offeree paid to keep it open.\n\n**Applied here.** Ava's letter was signed and promised 30 days, but she is a dentist selling her own boat, so the first element fails. Ben paid nothing to keep the offer open. Ava's revocation on the 10th day was effective, and Ben's acceptance on the 12th came after the offer had ended. Ben being a boat dealer does not help, because the rule asks whether the offeror is a merchant.\n\nSee [Merchant's Firm Offer](/reg/business-law/sales-article-of-the-ucc#merchants-firm-offer).",
+      "followups": [
+        "What if a merchant promised to hold an offer for 6 months?",
+        "Is a merchant's oral promise to hold an offer open binding?",
+        "Who counts as a merchant for the firm offer rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01009.mcq-explain-choices": 1,
+    "MCQ-REG-01009.mcq-concept": 1
+  }
+}

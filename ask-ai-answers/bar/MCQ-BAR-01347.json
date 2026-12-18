@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01347",
+  "hash": "ac2e0df9a3d2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01347.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($17,427). NPV discounts the after-tax savings at the return the company requires and subtracts the cost paid today.\n\n**($125,570).** This applies the 25% tax rate to savings that are already after tax: $120,000 × 75% = $90,000, and $90,000 × 3.604776 = $324,430, which is $125,570 below the cost. The savings are stated after tax, so taxing them again counts the tax twice.\n\n**($17,427).** This is the answer. At Panda's 12% required return, the savings are worth $120,000 × 3.604776 = $432,573 today, and $432,573 - $450,000 = ($17,427). The system falls short of earning 12%.\n\n**$4,894.** This discounts at the 10% borrowing rate: $120,000 × 3.790787 = $454,894, less $450,000. The discount rate is the return Panda requires on investments of this kind, 12%, not what it would pay a lender. Using the lower rate turns a project that fails the hurdle into one that seems to pass it.\n\n**$150,000.** This adds five years of savings, $600,000, and subtracts the cost without discounting. The $450,000 goes out today while the savings come in over five years, so comparing them without discounting overstates the case.\n\n| Approach | PV of savings | NPV |\n|---|---:|---:|\n| 12% required return | $432,573 | ($17,427) |\n| 10% borrowing rate | $454,894 | $4,894 |\n| Savings taxed again, at 12% | $324,430 | ($125,570) |\n| No discounting | $600,000 | $150,000 |",
+      "followups": [
+        "What is the system's benefit-cost ratio?",
+        "What annual saving would make the NPV zero?",
+        "What is the payback period for this system?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01347.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests discounting in a cost-benefit analysis. The idea: money spent today and savings received later are not in the same units, so the savings are converted to today's dollars before they are compared with the cost.\n\nThe rule: discount the incremental after-tax cash flows at the company's required return, the return it demands on investments of this kind, and subtract the cost. A positive NPV means the savings repay the investment and earn the required return with something to spare; a negative NPV means they do not. The benefit-cost ratio, the present value of the benefits divided by the cost, says the same thing in other units: it is above 1 exactly when NPV is positive.\n\nApplied to Panda: the savings are already after tax, so they are discounted as given. The rate is the 12% required return, not the 10% Panda would pay to borrow. With the five-year annuity factor at 12%, $120,000 × 3.604776 = $432,573, and the NPV is $432,573 - $450,000 = ($17,427). The benefit-cost ratio is $432,573 ÷ $450,000 = 0.96. Undiscounted, the savings beat the cost by $150,000, but once timing is counted, the system does not earn the 12% Panda requires.\n\nSee [Discount the Benefits](/bar/business-analysis-prospective/planning-techniques#discount-the-benefits) for Bear Co.'s version of the same calculation.",
+      "followups": [
+        "What does a benefit-cost ratio below 1 tell management?",
+        "Could unpriced benefits still justify Panda's system?",
+        "Is the system's internal rate of return above 12%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01347.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the cash flows.** The cost is $450,000 today. The savings are $120,000 a year after tax for five years, received at year-end, so no further tax adjustment is needed.\n2. **Pick the rate.** Discount at the 12% return Panda requires. The 10% borrowing rate does not apply.\n3. **Discount the savings.** Use the five-period ordinary annuity factor at 12%: $120,000 × 3.604776 = $432,573.\n4. **Subtract the cost.** $432,573 - $450,000 = ($17,427).\n5. **Read the result.** The NPV is negative, and the benefit-cost ratio is $432,573 ÷ $450,000 = 0.96, so the system does not earn 12%.\n\nThe NPV is ($17,427). On the exam, check whether cash flows are already after tax before you apply a tax rate, and discount at the required return.",
+      "followups": [
+        "What would the NPV be at a 10% required return?",
+        "How does a negative NPV relate to the benefit-cost ratio?",
+        "What if the savings were stated before tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01347.mcq-explain-choices": 1,
+    "MCQ-BAR-01347.mcq-concept": 1,
+    "MCQ-BAR-01347.mcq-steps": 1
+  }
+}

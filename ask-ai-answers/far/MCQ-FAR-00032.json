@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00032",
+  "hash": "98d12317f7d8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00032.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. Consolidated statements present Panda and Polar as one economic entity, so their notes receivable are combined and the note one member owes the other is eliminated: $500,000 + $150,000 - $200,000 = $450,000.\n\n**$300,000.** This reports only Panda's notes from outside parties: $500,000 - $200,000. It eliminates the intercompany note but forgets that consolidation combines the parent with its subsidiary, so Polar's $150,000 of notes from outside parties belong in the total too.\n\n**$450,000.** This is the answer. Combine the two balances, $500,000 + $150,000 = $650,000, then eliminate the $200,000 note from Polar against Polar's $200,000 note payable to Panda.\n\n**$500,000.** This is Panda's separate balance. It still includes the $200,000 note from Polar and leaves out Polar's own $150,000 of notes from outside parties.\n\n**$650,000.** This adds the two balances without eliminating the intercompany note: $500,000 + $150,000. A single economic entity cannot have a receivable from itself.\n\nThe 6% interest rate is there to distract. It does not affect the answer, because the interest income and expense on the loan are eliminated as well.",
+      "followups": [
+        "How is the intercompany interest eliminated?",
+        "What happens to Polar's note payable to Panda?",
+        "Why does Panda consolidate Polar at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00032.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the economic entity assumption where the economic unit is wider than one legal entity.\n\nPanda and Polar are separate corporations, but Panda owns all of Polar's voting stock, and a parent and the subsidiaries it controls operate as one economic unit. So Panda presents consolidated financial statements that combine the two as a single reporting entity. Because a single entity cannot earn revenue from itself or owe money to itself, sales, loans, and balances between members of the group are eliminated.\n\nApplied to the notes receivable:\n\n| | Amount |\n|---|---:|\n| Panda's notes receivable | $500,000 |\n| Polar's notes receivable | 150,000 |\n| Combined | 650,000 |\n| Eliminate the note from Polar | (200,000) |\n| Consolidated notes receivable | $450,000 |\n\nThe elimination removes both sides of the loan: Panda's $200,000 receivable and Polar's $200,000 payable, along with the interest income and interest expense on it. What remains are the group's notes from outside parties, $300,000 of Panda's and $150,000 of Polar's. See [Economic Entity Versus Legal Entity](/far/introduction-and-conceptual-framework/conceptual-framework#economic-entity-versus-legal-entity).",
+      "followups": [
+        "Are intercompany sales eliminated the same way?",
+        "Does Panda's separate balance sheet still report the note?",
+        "How does this differ from a sole proprietorship's boundary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00032.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Combine the two balances.** $500,000 (Panda) + $150,000 (Polar) = $650,000.\n2. **Find the intercompany balance.** Panda's $500,000 includes the $200,000 note from Polar, which matches Polar's $200,000 note payable to Panda.\n3. **Eliminate it.** $650,000 - $200,000 = $450,000.\n4. **Check from the other direction.** Count only notes from outside parties: Panda's $500,000 - $200,000 = $300,000, plus Polar's $150,000, gives $450,000.\n\nThe interest rate on a loan within the group never changes the consolidated balance, because the interest income and expense are eliminated too.",
+      "followups": [
+        "What is consolidated interest income from this loan?",
+        "Where does Polar's $200,000 note payable go?",
+        "What if Polar had lent money to Panda instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00032.mcq-explain-choices": 1,
+    "MCQ-FAR-00032.mcq-concept": 1,
+    "MCQ-FAR-00032.mcq-steps": 1
+  }
+}

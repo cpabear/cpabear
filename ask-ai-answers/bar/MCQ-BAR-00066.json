@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00066",
+  "hash": "f09703e4fcc6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00066.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $72,000. The price cut lowers the contribution margin to $36 - $24 = $12 a unit, which raises breakeven to $192,000 ÷ $12 = 16,000 units, or 16,000 × $36 = $576,000 of sales. Expected sales of 18,000 × $36 = $648,000 exceed breakeven by $72,000.\n\n**$24,000.** This is operating income at the new price: 18,000 × $12 - $192,000 = $216,000 - $192,000 = $24,000. The margin of safety measures how far sales could fall before reaching breakeven, in sales, not profit.\n\n**$72,000.** This is the answer: $648,000 - $576,000 = $72,000.\n\n**$120,000.** This is the margin of safety at the current $40 price: sales of 15,000 × $40 = $600,000, less breakeven of $192,000 ÷ $16 = 12,000 units, or $480,000. The question asks about the new price.\n\n**$168,000.** This mixes the two prices: new sales of $648,000 less the old breakeven of $480,000. The lower price lowers the contribution margin to $12, so breakeven rises to $576,000.",
+      "followups": [
+        "What is the margin of safety as a percentage at $36?",
+        "Does the price cut raise or lower Cub's operating income?",
+        "How does margin of safety relate to operating income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00066.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the margin of safety, and how a price change moves breakeven.\n\nThe idea: the margin of safety is a cushion. It measures how far sales could fall before the company reaches breakeven and starts losing money. A bigger cushion means less risk.\n\nThe rules:\n\n- Breakeven (units) = Fixed costs ÷ CM per unit\n- Margin of safety = Budgeted sales - Breakeven sales\n- Margin of safety % = Margin of safety ÷ Budgeted sales\n\nA price cut changes every piece. The contribution margin per unit falls, so breakeven rises, even as expected volume rises too.\n\n| | Current price | New price |\n|---|---:|---:|\n| Price | $40 | $36 |\n| CM per unit | $16 | $12 |\n| Breakeven units | 12,000 | 16,000 |\n| Breakeven sales | $480,000 | $576,000 |\n| Expected sales | $600,000 | $648,000 |\n| Margin of safety | $120,000 | $72,000 |\n| Margin of safety % | 20% | about 11% |\n\nAt the new price, the margin of safety is $72,000. The price cut adds 3,000 units of volume but leaves Cub closer to breakeven, and operating income falls from 15,000 × $16 - $192,000 = $48,000 to $24,000. A handy check: margin of safety × CM ratio = operating income, and $72,000 × ($12 ÷ $36) = $24,000.",
+      "followups": [
+        "Why does a lower price raise the breakeven point?",
+        "What volume at $36 would match the old operating income?",
+        "Can the margin of safety be measured in units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00066.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **New contribution margin.** $36 - $24 = $12 a unit.\n2. **New breakeven in units.** $192,000 ÷ $12 = 16,000 units.\n3. **New breakeven in dollars.** 16,000 × $36 = $576,000.\n4. **Expected sales at the new price.** 18,000 × $36 = $648,000.\n5. **Margin of safety.** $648,000 - $576,000 = $72,000.\n\nThe answer is $72,000.\n\nCheck: margin of safety × CM ratio should equal operating income. $72,000 × ($12 ÷ $36) = $24,000, and 18,000 × $12 - $192,000 = $24,000.\n\nOn the exam, when a question changes the price, recompute breakeven with the new contribution margin before you compare it with sales. The 15,000 units at $40 describe the old plan.",
+      "followups": [
+        "What is the margin of safety in units at $36?",
+        "What operating income does Cub expect at $40?",
+        "What would breakeven be if the price stayed at $40?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00066.mcq-explain-choices": 1,
+    "MCQ-BAR-00066.mcq-concept": 1,
+    "MCQ-BAR-00066.mcq-steps": 1
+  }
+}

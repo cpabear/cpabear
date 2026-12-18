@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00643",
+  "hash": "db41c7ad3079",
+  "answers": [
+    {
+      "id": "MCQ-REG-00643.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,800. Once the medical floor is applied, itemized deductions fall below the standard deduction, so the couple switches to the $32,200 standard deduction, and their deduction drops from $39,000 to $32,200.\n\n**$0.** This leaves the draft as it is. Medical expenses are deductible only to the extent they exceed 7.5% of AGI: $150,000 × 7.5% = $11,250, so only $14,000 - $11,250 = $2,750 of the $14,000 counts.\n\n**$4,450.** This is the gap between the standard deduction and the corrected itemized deductions: $32,200 - $27,750 = $4,450. That gap explains why the couple stops itemizing, but the question asks how much taxable income rises from the draft, which deducted $39,000.\n\n**$6,800.** This is the answer. Corrected itemized deductions are $2,750 + $15,000 + $10,000 = $27,750, below the $32,200 standard deduction. The couple takes the larger, $32,200, so their deduction falls by $39,000 - $32,200 = $6,800, and taxable income rises by the same amount.\n\n**$11,250.** This applies the floor but keeps itemizing: $39,000 - $27,750 = $11,250, which happens to equal the floor itself. The corrected itemized total must be compared with the standard deduction, and $27,750 loses.\n\nThe $15,000 of state and local taxes needs no change: it is under the 2026 cap of $40,400, and AGI of $150,000 is far below the $505,000 where the cap begins to shrink.",
+      "followups": [
+        "Would the answer change if AGI were $100,000?",
+        "What if the couple's medical expenses had been $20,000?",
+        "What if the mortgage interest had been $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00643.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two linked review steps: apply the floor on medical expenses, then compare itemized deductions with the standard deduction.\n\nIn plain English, a taxpayer deducts the larger of itemized deductions or the standard deduction. When a review cuts an itemized deduction, the total can fall below the standard deduction, and then the cut only matters down to the standard deduction.\n\nThe rules:\n\n- Unreimbursed medical expenses are deductible only to the extent they exceed **7.5% of AGI**.\n- The taxpayer takes the **larger** of total itemized deductions or the standard deduction, $32,200 on a 2026 joint return.\n- The effect on taxable income is the change in the deduction actually taken.\n\n| | Draft | Corrected |\n|---|---:|---:|\n| Medical expenses | $14,000 | $2,750 |\n| State and local taxes | 15,000 | 15,000 |\n| Mortgage interest | 10,000 | 10,000 |\n| Itemized deductions | $39,000 | $27,750 |\n| Deduction taken | $39,000 | $32,200 (standard) |\n\nThe floor is $150,000 × 7.5% = $11,250, which leaves $2,750 of medical expenses. Corrected itemized deductions of $27,750 lose to the $32,200 standard deduction, so the deduction taken drops by $6,800, and taxable income rises by $6,800.\n\nThe chapter's checklist makes this a habit: finish AGI, recompute the floors and caps that depend on it, and compare itemized deductions with the standard deduction before computing the effect. See [Review Checklist](/reg/taxation-of-individuals/reviewing-form-1040#review-checklist).",
+      "followups": [
+        "Why must AGI be final before checking the medical floor?",
+        "Can the couple take the standard deduction and deduct medical costs?",
+        "Could the couple itemize with more mortgage interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00643.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the medical floor.** 7.5% × $150,000 = $11,250.\n2. **Find deductible medical expenses.** $14,000 - $11,250 = $2,750.\n3. **Recompute itemized deductions.** $2,750 + $15,000 + $10,000 = $27,750. The $15,000 of taxes is under the 2026 SALT cap of $40,400, and AGI is far below where the cap phases down.\n4. **Compare with the standard deduction.** $27,750 < $32,200, so the couple takes the standard deduction.\n5. **Measure the change from the draft.** $39,000 - $32,200 = $6,800 less deduction.\n6. **Translate to taxable income.** A deduction $6,800 smaller raises taxable income by $6,800.\n\nThe answer is $6,800.\n\nOn the exam, after any change to Schedule A, compare the new total with the standard deduction before you compute the effect. Two of the wrong choices are stops along the way: $11,250 if you keep itemizing, and $4,450 if you compare the standard deduction with the corrected itemized total instead of the draft's.",
+      "followups": [
+        "When does the overall limit on itemized deductions apply?",
+        "How does a change in AGI move the charitable floor?",
+        "Where does the standard deduction go on Form 1040?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00643.mcq-explain-choices": 1,
+    "MCQ-REG-00643.mcq-concept": 1,
+    "MCQ-REG-00643.mcq-steps": 1
+  }
+}

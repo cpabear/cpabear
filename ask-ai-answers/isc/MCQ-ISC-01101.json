@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01101",
+  "hash": "9d770f0647da",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01101.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the attacker who alters the bank details in 200 customers' records. The GDPR's definition of a personal data breach covers the alteration of personal data, not only its disclosure, and it applies only to personal data.\n\n**A firewall blocks an attempt.** The firewall did its job, and no personal data was destroyed, lost, altered, disclosed, or accessed. A blocked attempt is a security event worth logging, but there was no breach of security, so there is no personal data breach.\n\n**A denial-of-service attack on a website with no personal data.** Taking the website down impairs availability, so it is a security incident. But the GDPR defines a breach in terms of personal data, and the site held none. This is the chapter's own example of an incident that is not a personal data breach.\n\n**An attacker alters the bank details.** This is the answer. Customers' bank account details are personal data, and the definition includes the unlawful alteration of personal data, a breach of integrity. Nothing had to leave the network for the breach to occur.\n\n**Ransomware encrypts a server holding only product designs.** Grizzly has lost the use of the designs, which is an availability incident. Had the server held personal data, the loss would be a personal data breach, as the chapter's ransomware example shows. Product designs are not personal data.\n\n| Occurrence | Incident? | Personal data affected? | Personal data breach? |\n|---|---|---|---|\n| Blocked attempt | No | No | No |\n| Denial of service | Yes | No | No |\n| Altered bank details | Yes | Yes | Yes |\n| Encrypted designs | Yes | No | No |\n\nEvery data breach is a security incident, but most incidents are not breaches.",
+      "followups": [
+        "Does Grizzly have to notify the supervisory authority here?",
+        "How does HIPAA's definition of a breach differ?",
+        "Is ransomware on an HR database a personal data breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01101.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between a security incident and a personal data breach under the GDPR.\n\nThe idea: every data breach is a security incident, but not every incident is a breach. Notification laws apply to breaches, so the line matters, and each law draws it in its own words.\n\nThe GDPR defines a personal data breach as \"a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorised disclosure of, or access to, personal data transmitted, stored or otherwise processed\" (Article 4(12)). Two features of that definition decide most cases:\n\n- **It reaches all three security properties.** Disclosure and access are confidentiality, alteration is integrity, and destruction and loss are availability. A breach does not require data to leave the network.\n- **It is limited to personal data.** An incident that affects only other information, such as a public website or product designs, is not a personal data breach, however serious it is.\n\nApplied to Grizzly: the altered bank details are personal data changed without authority, a breach of integrity, so this is a personal data breach even though nothing left the network. The denial-of-service attack and the ransomware on the design server are incidents, but neither involved personal data. The blocked attempt compromised nothing, so it is only an event.\n\nOnce a personal data breach occurs, Grizzly must document it and judge whether it is likely to result in a risk to the customers, which decides whether the supervisory authority must be told within 72 hours. The chapter covers the definitions in [Incidents and Breaches](/isc/confidentiality-privacy-and-incident-response/incident-response#incidents-and-breaches).",
+      "followups": [
+        "What are HIPAA's three exceptions to a breach?",
+        "Does a lost encrypted laptop count as a personal data breach?",
+        "When must Grizzly tell the affected customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01101.mcq-explain-choices": 1,
+    "MCQ-ISC-01101.mcq-concept": 1
+  }
+}

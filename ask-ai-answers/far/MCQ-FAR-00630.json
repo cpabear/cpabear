@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00630",
+  "hash": "ba28d0122f33",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00630.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. Goodwill is the price less the fair value of Polar's identifiable net assets. Polar's old goodwill is not identifiable, and the fees are expensed.\n\n**$200,000.** This is the answer. Polar's identifiable net assets at fair value are $1,050,000 - $250,000 = $800,000. Bear bought 100%, so there is no noncontrolling interest, and goodwill is $1,000,000 - $800,000 = $200,000.\n\n**$230,000.** This adds the $30,000 of legal and advisory fees to the price: $1,030,000 - $800,000. Acquisition-related costs are expensed as incurred and never become part of goodwill.\n\n**$270,000.** This carries over Polar's $70,000 of old goodwill beside the new goodwill: $200,000 + $70,000. Polar's goodwill is not an identifiable asset: it arises from no contract and cannot be sold apart from Polar's business. Bear does not recognize it; whatever value it still has is part of the new $200,000.\n\n**$350,000.** This measures goodwill against the carrying amount of Polar's identifiable net assets, $900,000 - $250,000 = $650,000: $1,000,000 - $650,000. Goodwill is the excess over fair value.",
+      "followups": [
+        "Why isn't Polar's old goodwill an identifiable asset?",
+        "Where do the $30,000 of fees appear in Bear's statements?",
+        "How would a $1,100,000 fair value for Polar's assets change goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00630.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three rules from the chapter: goodwill is a residual measured against fair value, the acquiree's own goodwill is not an identifiable asset, and acquisition-related costs are expensed.\n\n**Goodwill as a residual.** Goodwill is the consideration transferred plus the noncontrolling interest at fair value, less the fair value of the identifiable net assets. It is what the acquirer pays for that cannot be identified as a separate asset.\n\n**The acquiree's old goodwill.** The goodwill on Polar's balance sheet came from Polar's own earlier acquisition of a supplier. To Bear it is not an identifiable asset, since it arises from no contract and cannot be sold apart from the business, so it is not among the assets acquired. Whatever value it still has is absorbed into the new goodwill, which is measured fresh as a residual.\n\n**Costs of the deal.** Legal and advisory fees are acquisition-related costs, expensed as incurred. They are not part of the consideration and never reach goodwill.\n\nPutting them together: identifiable net assets are $1,050,000 - $250,000 = $800,000, and goodwill is $1,000,000 - $800,000 = $200,000. The $30,000 of fees is Year 1 expense, and Polar's $70,000 of old goodwill disappears into the new figure. See [Goodwill and Bargain Purchases](/far/special-topics-and-transactions/business-combinations#goodwill-and-bargain-purchases).",
+      "followups": [
+        "Will Bear amortize the $200,000 of goodwill?",
+        "What expenses does Bear report for this acquisition in Year 1?",
+        "How is Polar's $150,000 asset step-up recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00630.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the identifiable net assets at fair value.** Identifiable assets of $1,050,000 less liabilities of $250,000 = $800,000. Leave out Polar's $70,000 of old goodwill, which is not identifiable.\n2. **Find the consideration.** $1,000,000 in cash. The $30,000 of fees is expensed, not added. Bear owns 100%, so there is no noncontrolling interest.\n3. **Compute goodwill.** $1,000,000 - $800,000 = $200,000.\n\nOn the exam, strike out three things that never enter the goodwill formula: the acquiree's carrying amounts, the acquiree's own goodwill, and acquisition-related costs.",
+      "followups": [
+        "What if Polar's liabilities had a fair value of $300,000?",
+        "How does Bear record the $30,000 of fees?",
+        "Why is goodwill measured as a residual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00630.mcq-explain-choices": 1,
+    "MCQ-FAR-00630.mcq-concept": 1,
+    "MCQ-FAR-00630.mcq-steps": 1
+  }
+}

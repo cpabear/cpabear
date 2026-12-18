@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00820",
+  "hash": "9d1fd50a94c9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00820.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"60 days after year-end; three years.\" A large accelerated filer has the shortest 10-K deadline, and a company that is not a smaller reporting company presents three years of income statements.\n\n**60 days after year-end; two years.** The deadline is right, but two years is the rule for balance sheets, and for every statement of a smaller reporting company. Grizzly is not a smaller reporting company, so its income statements cover three years.\n\n**60 days after year-end; three years.** This is the answer. Grizzly's Year 3 10-K is due 60 days after December 31, Year 3. Item 8 presents balance sheets for two years and the other statements, including the income statement, generally for three, so Grizzly presents income statements for Years 1, 2, and 3.\n\n**75 days after year-end; three years.** The period is right, but 75 days is the deadline for an accelerated filer, with public float of $75 million or more but below $700 million. A large accelerated filer, with float of $700 million or more, has 60 days.\n\n**90 days after year-end; three years.** The period is right, but 90 days is the deadline for a non-accelerated filer, the smallest category. Grizzly has the shortest deadline, not the longest.",
+      "followups": [
+        "How many years of balance sheets does Grizzly's 10-K show?",
+        "What is the 10-Q deadline for a large accelerated filer?",
+        "Does Grizzly need an auditor's attestation on internal control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00820.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two 10-K rules: when the report is due, and how many years its financial statements cover.\n\n**The deadline depends on the filer category.** Larger filers get the shortest deadlines, on the theory that they have the most resources to prepare their filings:\n\n| Filer type | 10-K due after fiscal year-end |\n|---|---|\n| Large accelerated filer | 60 days |\n| Accelerated filer | 75 days |\n| Non-accelerated filer | 90 days |\n\n**The periods depend on smaller reporting company status.** Item 8, Financial Statements and Supplementary Data, holds the audited statements and the auditor's report:\n\n| Statement | Most companies | Smaller reporting company |\n|---|---|---|\n| Balance sheet | 2 years | 2 years |\n| Income statement and the other statements | Generally 3 years | 2 years |\n\nGrizzly is a large accelerated filer, so its Year 3 10-K is due 60 days after December 31, Year 3. It is not a smaller reporting company, so its audited income statements cover three years, Years 1 through 3, while its balance sheets cover Years 2 and 3. That gives \"60 days after year-end; three years.\" See [Form 10-K (Annual Report)](/far/specialized-reporting/public-company-reporting#form-10-k-annual-report).",
+      "followups": [
+        "Which statements does Item 8 of the 10-K include?",
+        "What sets a company's filer category?",
+        "Which 10-K items does FAR focus on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00820.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the filer category.** The stem says Grizzly is a large accelerated filer, with public float of $700 million or more.\n2. **Find the 10-K deadline.** Large accelerated filers have 60 days, accelerated filers 75, and non-accelerated filers 90. Grizzly's Year 3 10-K is due 60 days after December 31, Year 3.\n3. **Check smaller reporting company status.** The stem says Grizzly does not qualify, so the full periods apply, not the two-year scaled ones.\n4. **Find the periods for the income statement.** Item 8 presents balance sheets for two years and the other statements, including income statements, generally for three. Grizzly's income statements cover Years 1, 2, and 3: three years.\n5. **Answer in the order asked.** Deadline first, then years: 60 days after year-end; three years.\n\nOn the exam, a stem that tells you a company \"does not qualify as a smaller reporting company\" is pointing you to the three-year rule for every statement but the balance sheet.",
+      "followups": [
+        "What if Grizzly were an accelerated filer instead?",
+        "How would the answer change for a smaller reporting company?",
+        "When is management's internal control report not required?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00820.mcq-explain-choices": 1,
+    "MCQ-FAR-00820.mcq-concept": 1,
+    "MCQ-FAR-00820.mcq-steps": 1
+  }
+}

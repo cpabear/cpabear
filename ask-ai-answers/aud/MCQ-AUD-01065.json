@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01065",
+  "hash": "c7baa8af9cb9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01065.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask management to tell the predecessor and arrange a three-way meeting. Under AU-C 510, when the successor finds information suggesting the statements the predecessor reported on may require revision, it asks management to inform the predecessor and to arrange for the three parties to discuss the matter and try to resolve it.\n\n**Ask management to tell the predecessor and arrange a three-way meeting.** This is the answer. Management is responsible for Bear's statements, and the predecessor is responsible for its report on Year 1, so both need to be part of resolving it. The successor also gives the predecessor any information it may need to decide whether its report can still be relied on.\n\n**Express a qualified opinion on Year 1 in the Year 2 auditor's report.** Honeycomb & Hollow did not audit Year 1 and expresses no opinion on it, qualified or otherwise. Whether Year 1 needs revision is first a matter for management and the predecessor to work out.\n\n**Contact the predecessor directly, without telling Bear's management first.** The successor works through management, which is responsible for its statements and must consent to communications with the predecessor. Going around management is not the first step.\n\n**Withdraw from the engagement before doing any further work.** Withdrawal comes up only later, if management refuses to inform the predecessor or the matter is not resolved to the successor's satisfaction. Even then, the successor first evaluates the implications for the current audit and may consult legal counsel.\n\nThe 12% sales growth is there to distract; it has nothing to do with the procedure.",
+      "followups": [
+        "What if Bear's management refuses to inform the predecessor?",
+        "How would Year 1 be presented if it is restated?",
+        "Could the successor audit the restatement adjustments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01065.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a successor does when it suspects the prior-period statements, audited by a predecessor, are wrong.\n\nThree parties have a stake. Management prepared the Year 1 statements and is responsible for them. The predecessor issued a report that readers may still rely on. The successor has found the evidence but did not audit Year 1. So the successor does not act alone: it brings the other two together.\n\nUnder AU-C 510, if the successor becomes aware of information that leads it to believe the prior-period statements may require revision:\n\n1. It asks **management to inform the predecessor** and to **arrange for the three parties to discuss** the information and try to resolve the matter.\n2. It gives the predecessor any information the predecessor may need to decide whether its report can still be relied on.\n3. If management refuses to inform the predecessor, or the successor is not satisfied with how the matter is resolved, the successor evaluates the implications for the current audit and whether to withdraw, and it may consult legal counsel.\n\nFor Bear, Honeycomb & Hollow's evidence that Year 1 inventory may be materially overstated triggers the first step. It does not report on Year 1, does not go around management to the predecessor, and does not jump to withdrawal. The 12% sales growth plays no part. See [When the Prior Period Needs Revision](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#when-the-prior-period-needs-revision).",
+      "followups": [
+        "What does the successor's report say if Year 1 is restated?",
+        "Why must management consent to talks with the predecessor?",
+        "Does an overstated opening inventory affect Year 2 too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01065.mcq-explain-choices": 1,
+    "MCQ-AUD-01065.mcq-concept": 1,
+    "MCQ-AUD-01065.mcq-remember": 1
+  }
+}

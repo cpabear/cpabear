@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01604",
+  "hash": "d554da5dbb27",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01604.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to inform the audit committee that the balances were not confirmed. Under AS 2310, when receivables involve a significant risk and the auditor neither confirmed them nor obtained the evidence by direct access, the auditor must tell the audit committee.\n\n**Inform the audit committee.** This is the answer. Polar is an issuer, its receivables carry a significant risk of fictitious sales, and the auditor used neither confirmation nor direct access. That calls for the communication, even though the other procedures produced sufficient evidence.\n\n**Disclaim an opinion.** A disclaimer follows when the auditor cannot obtain sufficient appropriate evidence. When confirmation and direct access are not feasible, AS 2310 calls for other substantive procedures, including tests of details that obtain external evidence indirectly, such as cash received after year-end. The auditor did that and concluded the evidence is sufficient, so there is no scope limitation.\n\n**Management's written representation in place of confirmations.** Representations support other evidence; they never replace procedures the auditor can perform. Nor is a representation what AS 2310 adds in this situation.\n\n**Negative requests as the only procedure.** Under AS 2310, negative requests are never sufficient on their own; they count only alongside other substantive procedures. And these customers do not answer confirmations, so their silence would tell the auditor nothing.\n\nFor a nonissuer, the framing differs: AU-C 330 presumes confirmation, and an auditor who skips it, for example because confirmation would be ineffective, documents how the presumption was overcome.",
+      "followups": [
+        "What does direct access to an external source mean?",
+        "When may a nonissuer's auditor skip confirming receivables?",
+        "What other procedures give external evidence indirectly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01604.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the PCAOB's rule on confirming receivables. The idea: evidence from an independent outside party is stronger than evidence from the client's own records, so the standards expect the auditor to get receivable evidence from outside, and to say so when it could not.\n\nUnder AS 2310, the auditor of an issuer confirms receivables or obtains the evidence by directly accessing information held by a knowledgeable external source. If neither is feasible, the auditor performs other substantive procedures, including tests of details that obtain external evidence indirectly, such as examining cash received after year-end. When a significant risk involves receivables and the auditor neither confirmed nor used direct access, the auditor must tell the audit committee. Nonissuer audits follow AU-C 330 instead, which presumes confirmation and lets the auditor skip it only when the balance is immaterial, confirmation would be ineffective, or the assessed risk is low and other procedures address it.\n\nPolar's facts fit the PCAOB path. The customers will not answer and no direct access exists, so confirmation is not feasible. The auditor turned to cash received after year-end and shipping documents and got sufficient evidence, so the opinion is unaffected. But the risk is significant, so the audit committee must hear that the receivables were not confirmed.\n\nSee [When Confirmation Is Expected](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#when-confirmation-is-expected).",
+      "followups": [
+        "Why is confirmation weaker evidence of valuation?",
+        "How does the PCAOB treat negative confirmation requests?",
+        "What if Polar were a nonissuer instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01604.mcq-explain-choices": 1,
+    "MCQ-AUD-01604.mcq-concept": 1
+  }
+}

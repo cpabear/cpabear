@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00170",
+  "hash": "15e38ab390a4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00170.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $981,000. Without the QTIP election, Pat's life income interest is a terminable interest with no marital deduction, and the children's remainder is a future interest.\n\n**$0.** This allows the marital deduction for the whole transfer. Pat's interest ends at her death and the property then passes to the children, a terminable interest, which qualifies only if the QTIP election is made. Sam did not make it.\n\n**$381,000.** This taxes Pat's income interest but not the children's remainder: $400,000 - $19,000. Funding the irrevocable trust is also a completed gift of the $600,000 remainder to the children, a future interest with no annual exclusion.\n\n**$600,000.** This allows the marital deduction for Pat's income interest and taxes only the remainder. Without the QTIP election, the income interest is a terminable interest that gets no marital deduction.\n\n**$981,000.** This is the answer. Pat's income must be paid to her at least annually, so her interest is a present interest: $400,000 - $19,000 = $381,000. The remainder is a future interest with no exclusion: $1,000,000 - $400,000 = $600,000. Total $381,000 + $600,000 = $981,000.\n\nWith the election, the whole $1,000,000 would have been treated as passing to Pat and would have qualified for the marital deduction, leaving no taxable gift now, and the property would be included in Pat's estate at her death.",
+      "followups": [
+        "How does Sam make the QTIP election?",
+        "Why does the remainder get no annual exclusion?",
+        "What happens to QTIP property when Pat dies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00170.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the terminable interest rule and the QTIP election.\n\nGifts to a spouse who is a U.S. citizen normally get an unlimited marital deduction, because the property will be taxed when that spouse gives it away or dies. A **terminable interest**, one that ends when an event occurs, such as a life estate, breaks that logic: when Pat dies, the property passes to the children and would never be taxed in her estate. So the deduction is generally not allowed for a terminable interest, unless the donor elects to treat it as **qualified terminable interest property (QTIP)**. With the election, the property qualifies for the deduction now and is taxed in the donee spouse's estate later.\n\nFunding the trust is a gift of two interests:\n\n| Interest | Value | Present or future | Marital deduction | Taxable |\n|---|---:|---|---|---:|\n| Pat's life income | $400,000 | Present: paid at least annually | None without the election | $381,000 |\n| Children's remainder | 600,000 | Future | None | 600,000 |\n| Total | $1,000,000 | | | $981,000 |\n\nPat's interest gets the $19,000 annual exclusion because she receives the income now. The remainder gets nothing, because the children wait until her death. See [Marital Deduction](/tcp/gift-taxation/#marital-deduction).",
+      "followups": [
+        "Why is Pat's income interest a present interest?",
+        "Would the QTIP election cost Pat's estate anything later?",
+        "How does a terminable interest differ from an outright gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00170.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the gift into its interests.** Income interest to Pat, $400,000; remainder to the children, $1,000,000 - $400,000 = $600,000.\n2. **Test the marital deduction.** Pat's interest ends at her death and the property passes to others: a terminable interest. No QTIP election, so no deduction.\n3. **Apply the annual exclusion to Pat's interest.** Income paid at least annually is a present interest: $400,000 - $19,000 = $381,000.\n4. **Tax the remainder in full.** The children's remainder is a future interest: $600,000, with no exclusion.\n5. **Add.** $381,000 + $600,000 = $981,000.\n\nAnswer: $981,000.\n\nOn the exam, a trust that pays a spouse for life and then passes to others signals a QTIP question. Check whether the election was made before applying the marital deduction.",
+      "followups": [
+        "What would the taxable gift be with the election?",
+        "Must Sam file Form 709 for this transfer?",
+        "Do these gifts use part of Sam's unified credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00170.mcq-explain-choices": 1,
+    "MCQ-TCP-00170.mcq-concept": 1,
+    "MCQ-TCP-00170.mcq-steps": 1
+  }
+}

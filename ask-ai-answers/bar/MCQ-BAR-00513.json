@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00513",
+  "hash": "a701a9d60f16",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00513.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. Noncash consideration, such as shares received from a customer, is measured at its fair value at contract inception: 10,000 shares × $20 = $200,000. Panda performs all six months of consulting in Year 1, so all of it is Year 1 revenue.\n\n**$200,000.** This is the answer. The transaction price is set by the shares' $20 fair value on January 1, Year 1, the contract's inception. Later changes in Kodiak's share price come from the form of the consideration, not from Panda's work, so they do not change revenue.\n\n**$210,000.** This uses Panda's standalone selling price for the services. That is the fallback only when the fair value of the noncash consideration cannot be reasonably estimated. Kodiak's shares have a known fair value, so they measure the price.\n\n**$230,000.** This measures the shares at their $23 fair value at December 31, Year 1: 10,000 × $23. By then Panda's right to the shares has been unconditional since June 30, and from that date they are an equity investment. The fall from $26 to $23 is a loss on that investment, not a change in revenue.\n\n**$260,000.** This measures the shares at $26, their fair value on June 30, when Panda completes the work and receives them: 10,000 × $26. Until then the shares are accounted for as noncash consideration under Topic 606, and the $6-a-share rise after inception comes from the form of the consideration, not from Panda's performance, so it is not revenue.",
+      "followups": [
+        "What if Kodiak's share price could not be reasonably estimated?",
+        "How does Panda report the shares after June 30?",
+        "What changes if Kodiak paid with its own products instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00513.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a seller measures noncash consideration, and why later changes in its value stay out of revenue.\n\nThe idea: when a customer pays in shares instead of cash, the seller still needs a dollar amount for the transaction price. ASC 606 fixes that amount at contract inception, using the fair value of what the customer promises. After that, the shares can rise or fall for reasons that have nothing to do with the seller's work: the market moves Kodiak's stock, not Panda's consulting. So those changes are not revenue.\n\nThe rule:\n\n- Noncash consideration is measured at fair value at contract inception.\n- If that fair value cannot be reasonably estimated, the seller measures it by the standalone selling price of the goods or services it promised instead.\n- Under ASU 2025-07, shares received from a customer are accounted for as noncash consideration under Topic 606 until the seller's right to receive or keep them is unconditional. From then on they are an investment, and changes in their fair value are investment gains and losses.\n\n| Date | Share price | What it means for Panda |\n|---|---:|---|\n| January 1, Year 1 (inception) | $20 | Sets the transaction price: 10,000 × $20 = $200,000 |\n| June 30, Year 1 (work done, shares received) | $26 | The rise comes from the form of the consideration, not revenue |\n| December 31, Year 1 | $23 | The fall is an investment loss, not revenue |\n\nThe six months of consulting run from January 1 to June 30, Year 1, so Panda recognizes the full $200,000 as Year 1 revenue. See [Noncash Consideration and Consideration Payable to a Customer](/bar/technical-accounting-assets-and-revenue/revenue-recognition#noncash-consideration-and-consideration-payable-to-a-customer).",
+      "followups": [
+        "How does consideration payable to a customer differ from this?",
+        "What does ASU 2025-04 change for shares granted to customers?",
+        "Why isn't the standalone selling price used here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00513.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the consideration.** Kodiak pays with 10,000 of its shares, so the consideration is noncash.\n2. **Pick the measurement date.** Noncash consideration is measured at fair value at contract inception: January 1, Year 1, when a share is worth $20.\n3. **Check the fallback.** The $210,000 standalone selling price is used only if the shares' fair value cannot be reasonably estimated. It can, so the $210,000 is not needed.\n4. **Compute the transaction price.** 10,000 × $20 = $200,000.\n5. **Set aside the later prices.** The $26 on June 30 reflects the form of the consideration, and the $23 on December 31 reflects an equity investment Panda has held since June 30. Neither changes revenue.\n6. **Place the revenue in the year.** The work runs from January 1 to June 30, Year 1, so all $200,000 is Year 1 revenue.\n\nThe answer is $200,000.\n\nOn the exam, a stem that lists the share price on several dates is testing the measurement date. Use the price at contract inception for revenue, and treat the later prices as investment questions.",
+      "followups": [
+        "What if the contract had started on October 1, Year 1?",
+        "Would revenue change if the shares fell to $15 by June 30?",
+        "What if Panda's standalone selling price were $260,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00513.mcq-explain-choices": 2,
+    "MCQ-BAR-00513.mcq-concept": 2,
+    "MCQ-BAR-00513.mcq-steps": 2
+  }
+}

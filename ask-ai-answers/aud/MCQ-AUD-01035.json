@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01035",
+  "hash": "6285264330e8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01035.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $63,000. The auditor communicates the uncorrected misstatements above the clearly trivial threshold, whether or not they are material: $22,000 + $41,000 = $63,000.\n\n**$0.** Every uncorrected misstatement is below materiality, and so is their total: $63,000 is less than $150,000. But the cutoff for communicating uncorrected misstatements is clearly trivial, not materiality. Immaterial uncorrected misstatements are still communicated.\n\n**$63,000.** This is the answer. The $22,000 sales cutoff error and the $41,000 unrecorded repair liability are above the $5,000 clearly trivial threshold, and management declined to correct them. The auditor communicates them, with their effect individually and in the aggregate, and asks that they be corrected.\n\n**$66,500.** This adds the $3,500 prepaid insurance item: $63,000 + $3,500 = $66,500. That item is below the $5,000 clearly trivial threshold, so it is not accumulated in the first place and is not communicated.\n\n**$127,000.** This adds the $64,000 inventory pricing error: $22,000 + $41,000 + $64,000 = $127,000. Management corrected that error, and this communication covers only uncorrected misstatements.\n\nThe $150,000 materiality is the fact that tempts the $0 choice. It matters for judging whether the uncorrected misstatements affect the opinion, not for deciding which ones the committee hears about.",
+      "followups": [
+        "Would the corrected $64,000 error be communicated for an issuer?",
+        "What does the auditor say about prior-period uncorrected misstatements?",
+        "What if the uncorrected total exceeded materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01035.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which misstatements the auditor communicates to those charged with governance, and the cutoff it uses.\n\nThe idea: the audit committee should know what management left wrong in the statements, even when the amounts are too small to change the opinion. The committee may direct management to correct them anyway. Only amounts so small that they are clearly inconsequential are left out.\n\nThe rule: the auditor accumulates every misstatement found during the audit other than those that are **clearly trivial**, and asks management to correct them. Those management declines to correct are communicated, with:\n\n- each uncorrected misstatement and its effect, with material ones identified individually;\n- the aggregate effect on the financial statements, including the effect of uncorrected misstatements from prior periods; and\n- a request that they be corrected.\n\n| Misstatement | Amount | Communicated as uncorrected? |\n|---|---:|---|\n| Prepaid insurance not expensed | $3,500 | No: below the $5,000 clearly trivial threshold |\n| Sales recorded in the wrong period | $22,000 | Yes |\n| Unrecorded liability for repairs | $41,000 | Yes |\n| Inventory pricing error | $64,000 | No: corrected by management |\n\nThe total is $22,000 + $41,000 = $63,000, well below the $150,000 materiality, and it is communicated anyway. See [Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#uncorrected-misstatements).",
+      "followups": [
+        "Can the audit committee make management correct them?",
+        "Must the auditor explain why the misstatements are immaterial?",
+        "Why do misstatements in the same direction matter together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01035.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cutoff.** The threshold for this communication is clearly trivial, $5,000, not materiality of $150,000.\n2. **Drop the clearly trivial item.** Prepaid insurance of $3,500 is below $5,000, so it is not accumulated.\n3. **Drop the corrected item.** Management corrected the $64,000 inventory pricing error, so it is not an uncorrected misstatement.\n4. **Add what remains.** The sales cutoff error and the unrecorded repair liability are above $5,000 and uncorrected: $22,000 + $41,000 = $63,000.\n5. **Ignore materiality for this question.** The $63,000 total is below $150,000, so the misstatements are immaterial, but that affects the opinion, not whether they are communicated.\n\nThe auditor communicates $63,000 of uncorrected misstatements, with their effect and a request that they be corrected.\n\nOn the exam, cross out anything below clearly trivial and anything management corrected, then add the rest. Materiality never enters this count.",
+      "followups": [
+        "What if the prepaid insurance item were $5,500?",
+        "Does the auditor list each misstatement or only the total?",
+        "Would an issuer's auditor also give the committee a schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01035.mcq-explain-choices": 1,
+    "MCQ-AUD-01035.mcq-concept": 1,
+    "MCQ-AUD-01035.mcq-steps": 1
+  }
+}

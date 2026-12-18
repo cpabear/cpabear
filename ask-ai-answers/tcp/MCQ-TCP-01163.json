@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01163",
+  "hash": "5aa24a020fd3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01163.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. A gift does not trigger recapture, but it does not erase it either: the donee takes the donor's basis, and the donor's depreciation carries over and is recaptured along with the donee's own on a later sale.\n\n**$2,000.** This gives Sasha a basis equal to the truck's $30,000 value, less her $4,000 of depreciation, for a $2,000 gain: the result for inherited property. A gift of property worth more than the donor's basis carries over the donor's $24,000 basis, so the gain is larger and the donor's depreciation comes with it.\n\n**$4,000.** This recaptures only the $4,000 of depreciation Sasha claimed herself, as if the gift had wiped out Quinn's. That is the rule for a transfer at death. After a gift, recapture covers the donor's and the donee's depreciation together.\n\n**$8,000.** This is the answer. Sasha's basis is Quinn's $24,000 less her own $4,000, or $20,000, and her gain is $28,000 - $20,000 = $8,000. Total depreciation is $36,000 + $4,000 = $40,000, so recapture is the lesser of $8,000 or $40,000: the whole gain is ordinary income.\n\n**$40,000.** This recaptures all of the depreciation, Quinn's and Sasha's. Recapture is limited to the gain, which is only $8,000; it never creates income beyond the gain itself.\n\n| If Sasha received the truck by | Basis before her depreciation | Depreciation subject to recapture |\n|---|---:|---:|\n| Gift | $24,000 | $40,000 |\n| Inheritance | $30,000 | $4,000 |",
+      "followups": [
+        "What if Sasha had inherited the truck instead?",
+        "What if Sasha sold the truck for $70,000?",
+        "Does Sasha's holding period include Quinn's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01163.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how recapture carries over on a gift, and why that differs from an inheritance.\n\nThe idea: recapture is triggered by a sale or other disposition, but a gift and a transfer at death are both excepted, with opposite results. A gift only postpones recapture: the donor's depreciation stays attached to the property. A transfer at death wipes the slate clean, because the heir's basis becomes the property's fair market value.\n\nThe rules:\n\n- After a gift, the donee takes the donor's basis (here, because the truck was worth more than that basis), and the donor's depreciation carries over.\n- On the donee's later sale, gain is ordinary income up to all of the depreciation, the donor's and the donee's together.\n- After a death, the heir's basis is the fair market value at the date of death, and only the heir's own depreciation can be recaptured.\n- The same two rules apply to §1250 property.\n\nApplied to Sasha: her basis is Quinn's $24,000, reduced by her own $4,000 of depreciation to $20,000. Selling for $28,000 gives an $8,000 gain. The depreciation subject to recapture is $40,000, so the whole $8,000 gain is §1245 ordinary income, and none of it is §1231 gain.\n\nSee [Gifts, Inheritances, and Recapture](/tcp/property-transactions/gains-and-losses-on-asset-disposition#gifts-inheritances-and-recapture).",
+      "followups": [
+        "Does Quinn recognize any income when he makes the gift?",
+        "How is a gifted building's depreciation treated?",
+        "What if the truck sold for more than Quinn's cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01163.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Quinn's basis at the gift.** $60,000 - $36,000 = $24,000.\n2. **Find Sasha's starting basis.** The truck was worth $30,000, more than $24,000, so she takes the carryover basis of $24,000.\n3. **Reduce it by her depreciation.** $24,000 - $4,000 = $20,000.\n4. **Compute the gain.** $28,000 - $20,000 = $8,000.\n5. **Total the depreciation subject to recapture.** Quinn's $36,000 + Sasha's $4,000 = $40,000.\n6. **Apply §1245.** Lesser of the $8,000 gain or $40,000 of depreciation = $8,000 of ordinary income.\n\nThe answer is $8,000. On the exam, carry the donor's depreciation forward with the donor's basis whenever property changes hands by gift.",
+      "followups": [
+        "How much would be §1231 gain at a $70,000 price?",
+        "What if Sasha had inherited the truck instead?",
+        "Does a gift ever trigger recapture for the donor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01163.mcq-explain-choices": 1,
+    "MCQ-TCP-01163.mcq-concept": 1,
+    "MCQ-TCP-01163.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00093",
+  "hash": "a531a4b4b620",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00093.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is giving the auditor access to all information relevant to the statements. An audit is conducted on the premise that management is responsible for preparing the financial statements, for the internal control needed to prepare them, and for giving the auditor access to everything relevant. Only the access item appears among the choices.\n\n**Expressing an opinion on whether the statements are fairly presented.** The opinion is the auditor's responsibility. Management is responsible for the financial statements the auditor reports on, not for the report.\n\n**Obtaining reasonable assurance that the statements are free of material misstatement.** This is the auditor's objective. Management prepares the statements and maintains the internal control needed to prepare them; the auditor obtains reasonable assurance about them.\n\n**Giving the auditor access to all information relevant to the statements.** This is the answer. Without access to everything relevant, the auditor could not obtain the evidence an audit needs, which is why Honeycomb confirms that Cub's management accepts this responsibility before accepting the engagement.\n\n**Designing audit procedures that respond to the assessed risks.** Designing and performing audit procedures is the auditor's work. Management's responsibilities concern the statements, internal control, and access.\n\nThat Cub has used the same bank for ten years is there to distract; it has nothing to do with the premise of an audit.",
+      "followups": [
+        "What are management's other two responsibilities in the premise?",
+        "When does the auditor confirm management accepts these responsibilities?",
+        "Is internal control management's or the auditor's responsibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00093.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the premise an audit rests on: a division of responsibilities between management and the auditor.\n\nThe idea in plain English is that management owns the financial statements and the auditor reports on them. The auditor's opinion adds confidence to statements someone else prepared, so the audit only works if that someone accepts their part.\n\n| Management is responsible for | The auditor is responsible for |\n|---|---|\n| Preparing the financial statements | Obtaining reasonable assurance that they are free from material misstatement |\n| The internal control needed to prepare them | Designing and performing procedures that respond to assessed risks |\n| Giving the auditor access to everything relevant | Expressing an opinion on whether they are presented fairly |\n\nThe auditor confirms that management accepts its responsibilities before accepting the engagement. If management will not take them on, the premise on which an audit is conducted is missing.\n\nCub's management is asked to acknowledge its side of the table. Of the four choices, three are on the auditor's side: the opinion, reasonable assurance, and designing procedures. Giving the auditor access to all information relevant to the statements is management's, so it is the answer. See [What an Audit Is](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#what-an-audit-is).",
+      "followups": [
+        "Why must management accept these responsibilities before the audit?",
+        "What is the purpose of a financial statement audit?",
+        "What assurance does the auditor's opinion provide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00093.mcq-explain-choices": 1,
+    "MCQ-AUD-00093.mcq-concept": 1,
+    "MCQ-AUD-00093.mcq-remember": 1
+  }
+}

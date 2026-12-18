@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00440",
+  "hash": "d360974ac236",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00440.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a SOC 3 report. The provider wants a report anyone can read, about controls over security and availability. SOC 3 is the only one of the four built for general use, and it covers the same Trust Services Criteria as SOC 2.\n\n**A SOC 1 Type 1 report.** A SOC 1 report addresses controls relevant to user entities' internal control over financial reporting, not security and availability as such. Its use is also restricted to the service organization's management, its user entities, and their auditors, so it is not meant to be posted for the public.\n\n**A SOC 1 Type 2 report.** A Type 2 report adds the service auditor's tests of operating effectiveness, but it is still a SOC 1 report: the wrong subject, and restricted use.\n\n**A SOC 2 Type 2 report.** This has the right subject, security and availability, and it is the most detailed of the four. But it includes a detailed description of the tests and results and is restricted to specified parties with sufficient knowledge of the system, such as customers, business partners, and regulators. It is not meant for anyone who happens to visit a website.\n\n**A SOC 3 report.** This is the answer. A SOC 3 report covers the same Trust Services Criteria as a SOC 2 report in a short report, without the detailed description of tests and results, and it is for general use. It shows that an independent CPA examined the controls over security and availability, which is what the provider wants the public to see.\n\nThe deciding words in the stem are \"public website\" and \"anyone.\" They call for general use, and only a SOC 3 report has it.",
+      "followups": [
+        "Which attestation standard covers SOC 2 and SOC 3 reports?",
+        "Could Ursa's auditor rely on the SOC 3 report?",
+        "Who counts as a specified party for a SOC 2 report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00440.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three kinds of SOC reports, sorted by subject and by who may read them.\n\n| Report | Subject | Intended users |\n|---|---|---|\n| SOC 1 | Controls relevant to user entities' internal control over financial reporting | Service organization management, user entities, and user auditors (restricted use) |\n| SOC 2 | Controls relevant to security, availability, processing integrity, confidentiality, or privacy, against the Trust Services Criteria | Specified parties with sufficient knowledge of the system, such as customers, business partners, and regulators (restricted use) |\n| SOC 3 | The same Trust Services Criteria as SOC 2, in a short report without the detailed description of tests and results | Anyone (general use) |\n\nA SOC 2 report includes a detailed description of the system and of each test and its results, and it goes to specified parties with sufficient knowledge of the system. A SOC 3 report gives the conclusions on the same criteria without that detail, so anyone can read it, and the provider can post it on its website.\n\nTwo questions settle this one. Subject: security and availability are Trust Services categories, which rules out SOC 1, the financial reporting report. Audience: the provider wants anyone considering its services to see the report on its public website, which rules out the restricted-use SOC 2 report. Only a SOC 3 report covers the Trust Services Criteria for general use. See [Types of SOC Reports](/aud/internal-control/soc-reports#types-of-soc-reports).",
+      "followups": [
+        "Does every SOC 3 report cover security?",
+        "What would a financial statement auditor need instead?",
+        "What does a SOC 2 report include that SOC 3 leaves out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00440.mcq-explain-choices": 1,
+    "MCQ-AUD-00440.mcq-concept": 1,
+    "MCQ-AUD-00440.mcq-remember": 1
+  }
+}

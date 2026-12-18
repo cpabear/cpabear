@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00514",
+  "hash": "992581ca3e40",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00514.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is high. Grizzly's scale multiplies the two scores: 3 × 4 = 12, which falls in the 10-to-16 band for high.\n\n**Low.** This averages the two scores, (3 + 4) ÷ 2 = 3.5, and maps the average to the bands, where 3.5 would land in the 1-to-4 band. Grizzly's scale multiplies the scores; it does not average them.\n\n**Medium.** This adds the scores, 3 + 4 = 7, which would fall in the 5-to-9 band. Adding understates the combined risk on a scale built for products.\n\n**High.** This is the answer. Likelihood 3 × impact 4 = 12, and 12 falls between 10 and 16.\n\n**Critical.** A year without patches can sound like a key control wholly missing, which a typical scheme would rate critical. But the report applies Grizzly's own scale, and a product of 12 is not in the 20-to-25 band.\n\nThe fact that the server cannot be reached from the internet should not be applied a second time: it is already built into the likelihood score of 3. The same unpatched server open to the internet would score higher for likelihood, and with a likelihood of 5 and the same impact of 4, the product of 20 would be critical. That is why the same condition can carry different ratings in different places.",
+      "followups": [
+        "What would make the impact score higher here?",
+        "Can a compensating control lower the likelihood score?",
+        "Why should the report state the organization's scale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00514.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a finding's risk rating is set from likelihood and impact.\n\nThe idea: a rating measures risk, and risk has two parts. How likely is the weakness to be exploited or to cause harm? And how much harm would follow if it were? A serious-sounding weakness can still carry a moderate rating if it is hard to reach, and a minor-sounding one can rate high if it exposes something important.\n\nThe rule: many organizations score each part on a scale of 1 to 5, multiply the scores, and map the product to a rating band. The rating follows the organization's own scale, which the report should state. Likelihood depends on the facts around the weakness, including exposure and compensating controls. Impact depends on the data, systems, and processes the weakness exposes.\n\nGrizzly's bands:\n\n| Product | Rating |\n|---|---|\n| 1 to 4 | Low |\n| 5 to 9 | Medium |\n| 10 to 16 | High |\n| 20 to 25 | Critical |\n\nApplied to the file server: likelihood is 3, held down because the server cannot be reached from the internet, and impact is 4 for a server holding customer contracts. The product is 3 × 4 = 12, in the high band.\n\nThe chapter's Bear Co. example shows how much exposure matters: default passwords on an internet-facing payroll server score 4 × 5 = 20, critical, while the same passwords on an isolated lab server score 2 × 2 = 4, low. See [Rating Findings by Likelihood and Impact](/isc/security/security-testing#rating-findings-by-likelihood-and-impact).",
+      "followups": [
+        "How does a heat map show the same rating?",
+        "Does accepting the risk change the finding's rating?",
+        "Why does the same condition get different ratings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00514.mcq-explain-choices": 1,
+    "MCQ-ISC-00514.mcq-concept": 1,
+    "MCQ-ISC-00514.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00109",
+  "hash": "6929859ced7a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00109.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Cash received from selling debt securities held in a trading account.\" Securities bought for resale and carried in a trading account are treated much like inventory, so the cash from buying and selling them is operating. Each of the other three relates to borrowing or to a long-term asset.\n\n**Cash paid for the principal portion of finance lease payments.** This repays a liability, so it is a financing outflow. A finance lease payment is split: the interest portion is operating, like other interest paid, and only the principal portion is financing.\n\n**Cash paid to a lender as a penalty for prepaying a bank loan.** Debt prepayment and extinguishment costs are part of the cost of retiring the debt, so they are financing outflows, even though the penalty reduces net income.\n\n**Cash received from insurance for a delivery truck destroyed in a crash.** Insurance proceeds are classified by the nature of the loss. The truck was property, plant, and equipment, so the proceeds are an investing inflow. Had the insurance covered inventory lost in a fire, the proceeds would be operating.\n\n**Cash received from selling debt securities held in a trading account.** This is the answer. Securities are classified by their nature and purpose. Debt securities held as investments, such as available-for-sale securities, are bought and sold in investing activities. Securities bought specifically to trade in the near term are closer to inventory, so their purchases and sales are operating.\n\nOperating is also the default category: a cash flow that is not investing or financing is operating.",
+      "followups": [
+        "Where would insurance proceeds for destroyed inventory go?",
+        "Is the interest on a finance lease operating or financing?",
+        "How are purchases of available-for-sale securities classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00109.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the statement sorts cash flows into its three sections. Classify a cash flow by what it is for. **Operating** activities are the entity's principal revenue-producing activities, and operating is also the default for any cash flow that is not investing or financing. **Investing** covers acquiring and disposing of long-term assets and of investments that are not cash equivalents. **Financing** covers obtaining resources from owners and creditors, returning resources to owners, and repaying amounts borrowed.\n\nThe four choices are a tour of the classifications that are easy to get wrong:\n\n| Cash flow | Section | Reason |\n|---|---|---|\n| Finance lease principal | Financing | Repayment of a liability; only the interest is operating |\n| Debt prepayment penalty | Financing | Part of the cost of retiring the debt |\n| Insurance proceeds for a destroyed truck | Investing | Follows the nature of the loss, here PP&E |\n| Sale of trading debt securities | Operating | Bought for resale, much like inventory |\n\nSecurities are classified by their nature and purpose. Debt securities bought as investments, such as available-for-sale securities, are investing. Securities bought specifically to trade in the near term sit closer to inventory than to a long-term investment, so the cash from buying and selling them is operating. That is why selling debt securities held in a trading account is the operating activity. See [Classifications That Are Easy to Get Wrong](/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong).",
+      "followups": [
+        "Why is interest paid operating under U.S. GAAP?",
+        "Are dividends received operating or investing?",
+        "How are operating lease payments classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00109.mcq-explain-choices": 1,
+    "MCQ-FAR-00109.mcq-concept": 1,
+    "MCQ-FAR-00109.mcq-remember": 1
+  }
+}

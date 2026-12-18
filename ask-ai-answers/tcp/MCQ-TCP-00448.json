@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00448",
+  "hash": "c1d8b1a49b5c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00448.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $56,000. Accounting income is what the instrument makes available to the income beneficiaries: the interest, taxable and tax-exempt, and the cash dividends, less the half of the trustee fees charged to income.\n\n**$56,000.** This is the answer: $40,000 + $6,000 + $14,000 - $4,000 = $56,000. The capital gain, the stock dividend, and the other $4,000 of fees belong to corpus.\n\n**$60,000.** This leaves out the $4,000 of trustee fees charged to income: $40,000 + $6,000 + $14,000 = $60,000. Expenses the instrument charges to income reduce what is available to the income beneficiaries.\n\n**$61,000.** This counts the $5,000 stock dividend as income: $56,000 + $5,000. The instrument allocates stock dividends to corpus, because they are part of the principal investment.\n\n**$76,000.** This adds the $20,000 capital gain: $56,000 + $20,000. The instrument allocates capital gains to corpus, so the gain belongs to the remaindermen, not to the income beneficiaries.\n\nThe item most easily dropped is the $6,000 of tax-exempt interest. Accounting income is not taxable income, so tax-exempt interest counts in full.",
+      "followups": [
+        "Who receives the stock dividend and the capital gain?",
+        "What if the instrument were silent about trustee fees?",
+        "Is accounting income the same as DNI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00448.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests trust accounting income, the amount available to the income beneficiaries. It is set by the trust instrument first, and by state law where the instrument is silent. It is not taxable income.\n\n| Item | Goes to | Cub Family Trust |\n|---|---|---:|\n| Taxable interest | Income | $40,000 |\n| Tax-exempt interest | Income | 6,000 |\n| Cash dividends | Income | 14,000 |\n| Half of the trustee fees | Charged to income | (4,000) |\n| Accounting income | | $56,000 |\n\nThe rest goes to corpus: the $5,000 stock dividend, which is part of the principal investment, the $20,000 capital gain, and the other $4,000 of fees.\n\nTwo contrasts with taxable income help. Tax-exempt interest is in accounting income in full, though it is never taxed. The capital gain is out of accounting income, though it is taxable to the trust. Each item lands where the instrument puts it, which is why the instrument is the first thing to read.\n\nAccounting income matters later in the chapter: it is the amount a simple trust must distribute, and it is the base for dividing depreciation between the trust and its beneficiaries. See [Trust Accounting Income](/tcp/entity-tax-compliance/trusts#trust-accounting-income).",
+      "followups": [
+        "How does a depreciation reserve affect accounting income?",
+        "Why is a stock dividend part of corpus?",
+        "Who pays tax on the $20,000 capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00448.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the instrument's allocations.** Capital gains and stock dividends go to corpus. Trustee fees are charged half to income and half to corpus.\n2. **List the income items.** Taxable interest $40,000, tax-exempt interest $6,000, and cash dividends $14,000. Tax-exempt interest counts, because accounting income is not taxable income.\n3. **Set aside the corpus items.** The $5,000 stock dividend and the $20,000 capital gain.\n4. **Charge the income share of the fees.** $8,000 × 1/2 = $4,000.\n5. **Compute accounting income.** $40,000 + $6,000 + $14,000 - $4,000 = $56,000.\n\nThe answer is $56,000.\n\nFor an accounting income question, sort every item into income or corpus by the instrument before adding anything. Each distractor comes from one item put in the wrong column.",
+      "followups": [
+        "What if all of the fees were charged to corpus?",
+        "Would a stock split be treated like the stock dividend?",
+        "How much must a simple trust distribute here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00448.mcq-explain-choices": 1,
+    "MCQ-TCP-00448.mcq-concept": 1,
+    "MCQ-TCP-00448.mcq-steps": 1
+  }
+}

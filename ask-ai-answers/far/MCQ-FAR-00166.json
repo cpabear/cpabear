@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00166",
+  "hash": "56a0e1d5f304",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00166.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The debt note shows $150,000 due in Year 3; the current portion is $100,000.\" Next year's maturities in the debt note should equal the current portion of long-term debt on the balance sheet, so a $50,000 difference is an inconsistency to trace and correct.\n\n**A reasonably possible loss on a lawsuit is disclosed in a note but not accrued.** This is the correct treatment. A loss that is reasonably possible but not probable is disclosed only, so the note and the statements agree.\n\n**A probable award in Bear's suit against a supplier is disclosed but not recorded.** Also correct. A gain contingency is not recognized before it is realized, even when it is probable. Disclosing it, with care not to imply it will be realized, is consistent with recording nothing.\n\n**A remote loss on a pending claim is neither accrued nor disclosed in the notes.** Also correct. A remote loss contingency generally needs no disclosure, the exception being guarantees, and a pending claim is not a guarantee.\n\n**The debt note shows $150,000 due in Year 3; the current portion is $100,000.** This is the answer. The amount due within one year of December 31, Year 2, is by definition the current portion. Either the note overstates Year 3 maturities, or the balance sheet has $150,000 - $100,000 = $50,000 of debt misclassified as noncurrent. Bear must find which and fix it.\n\nThe three contingency choices test whether a candidate knows the rules well enough to see that \"disclosed but not recorded\" and \"neither accrued nor disclosed\" can both be right. Only the debt figures contradict each other.",
+      "followups": [
+        "What other note totals should tie to the statements?",
+        "How would I find which side of the debt tie is wrong?",
+        "What if the remote claim were a loan guarantee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00166.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the review of notes against the statements, a common FAR simulation task.\n\nThe notes and the statements describe the same facts, so they must agree. When a simulation hands you a set of draft notes, your job is to find where they do not. The chapter groups the checks into four kinds:\n\n- **Tie the numbers.** Totals in the notes (inventory components, PP&E by class, debt maturities, the fair value table) should equal the related balance sheet lines, and next year's debt maturities should equal the current portion of long-term debt. Depreciation in the PP&E note should match the income statement and the cash flow add-back.\n- **Check the policies against the accounting.** If Note 1 says FIFO, the inventory amounts should reflect FIFO.\n- **Look for omissions.** A probable, estimable loss that is disclosed but not accrued, a missing use-of-estimates statement, or an undisclosed concentration.\n- **Check classification language.** A note describing debt as callable should not sit beside a balance sheet showing it as noncurrent, unless a qualifying waiver is described.\n\nBear's debt note shows $150,000 due in Year 3, but the balance sheet shows a current portion of $100,000. Those two numbers measure the same thing, so this is a failed tie, and $50,000 may be misclassified.\n\nThe other three items only look like errors. Under the contingency rules, a reasonably possible loss is disclosed only, a gain contingency is not recorded before realization, and a remote loss usually needs no disclosure. Each matches the statements, which leaves the debt tie as the inconsistency. See [Reviewing the Notes Against the Statements](/far/financial-statement-presentation/notes-to-financial-statements#reviewing-the-notes-against-the-statements).",
+      "followups": [
+        "What does checking classification language involve?",
+        "Which omissions are most common in draft notes?",
+        "How should the depreciation in the PP&E note tie?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00166.mcq-explain-choices": 1,
+    "MCQ-FAR-00166.mcq-concept": 1,
+    "MCQ-FAR-00166.mcq-remember": 1
+  }
+}

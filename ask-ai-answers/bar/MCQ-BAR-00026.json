@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00026",
+  "hash": "e61f5dfa2b39",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00026.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000 unfavorable. A variance is favorable if it raises income and unfavorable if it lowers it. Budgeted operating income is $500,000 - $300,000 - $120,000 = $80,000; actual is $480,000 - $285,000 - $126,000 = $69,000. Income fell $11,000 short of budget.\n\n**$1,000 favorable.** This treats the $6,000 overrun in other operating expenses as favorable: -$20,000 + $15,000 + $6,000 = $1,000. Spending more than budget lowers income, so that variance is unfavorable.\n\n**$11,000 favorable.** The amount is right, but the label is backward. Actual operating income of $69,000 is below the $80,000 budget, so the variance is unfavorable.\n\n**$11,000 unfavorable.** This is the answer. Revenue was $20,000 short (unfavorable), labor costs $15,000 under budget (favorable), and other operating expenses $6,000 over (unfavorable): -$20,000 + $15,000 - $6,000 = -$11,000.\n\n**$41,000 unfavorable.** This adds all three variances as if each lowered income: $20,000 + $15,000 + $6,000. Labor came in under budget, which raises income and offsets part of the other two.\n\nThe labor savings may be tied to the lower revenue, since serving less business usually takes less labor, so an analyst would explain the two together.",
+      "followups": [
+        "Why is spending less than budget a favorable variance?",
+        "How should linked variances be explained together?",
+        "How are unfavorable variances shown in a budget table?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00026.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to compute and label budget variances so they add up to the change in operating income.\n\nThe idea: a variance is the difference between actual and budget, but the label that matters is its effect on income. More revenue or less expense is **favorable**; less revenue or more expense is **unfavorable**. Labeling by effect on income, not by whether the number went up or down, is what lets the line variances sum to the operating income variance.\n\nThe rule: Variance = Actual - Budget, labeled favorable if it raises income and unfavorable if it lowers it. Showing favorable variances as positive amounts and unfavorable ones in parentheses makes the column add to the change in operating income.\n\n| Line item | Budget | Actual | Variance |\n|---|---:|---:|---:|\n| Service revenue | $500,000 | $480,000 | ($20,000) U |\n| Labor costs | 300,000 | 285,000 | $15,000 F |\n| Other operating expenses | 120,000 | 126,000 | ($6,000) U |\n| Operating income | $80,000 | $69,000 | ($11,000) U |\n\nThe variances net to ($11,000), which matches $69,000 - $80,000, so the answer is $11,000 unfavorable.\n\nA good explanation goes further and gives a cause. Sloth's revenue and labor variances are probably linked, because serving less business takes less labor, so they should be judged together rather than praising the labor savings on their own. See [Comparing Actual Results to Budget](/bar/business-analysis-historical/financial-statement-analysis#comparing-actual-results-to-budget).",
+      "followups": [
+        "Is labor cost under budget always good news?",
+        "What makes a variance material enough to explain?",
+        "What would a good explanation of the revenue variance include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00026.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute budgeted operating income.** $500,000 - $300,000 - $120,000 = $80,000.\n2. **Compute actual operating income.** $480,000 - $285,000 - $126,000 = $69,000.\n3. **Find the difference.** $69,000 - $80,000 = -$11,000. Income is below budget, so the variance is unfavorable.\n4. **Check line by line.** Revenue: $480,000 against $500,000, $20,000 unfavorable. Labor: $285,000 against $300,000, $15,000 favorable. Other expenses: $126,000 against $120,000, $6,000 unfavorable. Net: -$20,000 + $15,000 - $6,000 = -$11,000.\n5. **Note the link.** The $15,000 labor saving partly offsets the revenue shortfall, and the two are probably connected, so explain them together.\n\nThe answer is $11,000 unfavorable.\n\nOn the exam, compute operating income both ways, budget and actual, before labeling. If the line-by-line total does not match the change in operating income, a label is wrong.",
+      "followups": [
+        "What was each line's variance as a percentage of budget?",
+        "Which of these variances would most need explaining?",
+        "What if service revenue had come in at $520,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00026.mcq-explain-choices": 1,
+    "MCQ-BAR-00026.mcq-concept": 1,
+    "MCQ-BAR-00026.mcq-steps": 1
+  }
+}

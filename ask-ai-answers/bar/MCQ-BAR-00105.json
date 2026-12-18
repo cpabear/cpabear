@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00105",
+  "hash": "724d13105094",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00105.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 49,000. FIFO equivalent units are the weighted average count less the work already in beginning inventory when June began: 52,000 - (10,000 × 30%) = 49,000.\n\n**49,000.** This is the answer. Weighted average counts all the work in the units completed and in ending work in process, including the 3,000 equivalent units done on beginning inventory in May. FIFO counts only June's work, so 52,000 - 3,000 = 49,000.\n\n**52,000.** This is the weighted average count itself. It includes the 3,000 equivalent units of work done on beginning inventory in May, which FIFO leaves out.\n\n**55,000.** This adds the 3,000 equivalent units done in May instead of subtracting them: 52,000 + 3,000. They are already in the weighted average count, but they are not June's work.\n\n**59,000.** This adds the 7,000 equivalent units needed to finish the beginning units (10,000 × 70%): 52,000 + 7,000. The weighted average count already includes that work, as part of the units completed.\n\nThe ending work in process, 8,000 units at 60%, enters both counts the same way, so it does not affect the difference.",
+      "followups": [
+        "How many units were completed in June?",
+        "How many units were started and completed in June?",
+        "Does the shortcut work for materials added at the start?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00105.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the bridge between weighted average and FIFO equivalent units.\n\nBoth methods count the same work in ending work in process and in the units started and completed during June. The only difference is the beginning inventory. Weighted average counts all the work in the beginning units, including the 30% done in May. FIFO counts only the 70% done in June. So:\n\nFIFO equivalent units = weighted average equivalent units - (beginning units × percent complete at the start of the period)\n\n| Work counted | Weighted average | FIFO |\n|---|---:|---:|\n| Beginning units: work done in May (10,000 × 30%) | 3,000 | 0 |\n| Beginning units: work done in June (10,000 × 70%) | 7,000 | 7,000 |\n| Started and completed in June | 37,200 | 37,200 |\n| Ending work in process (8,000 × 60%) | 4,800 | 4,800 |\n| **Equivalent units** | **52,000** | **49,000** |\n\nThe started-and-completed figure comes from the weighted average count: units completed are 52,000 - 4,800 = 47,200, and 47,200 - 10,000 = 37,200.\n\nThe bridge is a one-step shortcut: 52,000 - 3,000 = 49,000. The trap is the percentage. The 30% is the work already done when June began, and that is what comes out. The remaining 70% is June's work and stays in both counts. See [Why the Two Methods Differ](/bar/business-analysis-historical/costing-methods#why-the-two-methods-differ).",
+      "followups": [
+        "What if the question gave the work remaining instead?",
+        "Why does ending work in process not affect the difference?",
+        "Which count gives June's cost per equivalent unit under FIFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00105.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the work already in beginning inventory.** 10,000 units × 30% = 3,000 equivalent units, done in May.\n2. **Subtract it from the weighted average count.** 52,000 - 3,000 = 49,000.\n3. **Check the long way.** Units completed: 52,000 - (8,000 × 60%) = 52,000 - 4,800 = 47,200. Started and completed: 47,200 - 10,000 = 37,200. FIFO: (10,000 × 70%) + 37,200 + 4,800 = 7,000 + 37,200 + 4,800 = 49,000.\n\nThe answer is 49,000.\n\nThe bridge saves the most time when a question hands you one method's count. On the exam, subtract the work done before the period began, never the work done to finish the beginning units.",
+      "followups": [
+        "What if the beginning units were 80% complete?",
+        "How would I get weighted average from FIFO?",
+        "Why is FIFO's count never larger than weighted average's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00105.mcq-explain-choices": 1,
+    "MCQ-BAR-00105.mcq-concept": 1,
+    "MCQ-BAR-00105.mcq-steps": 1
+  }
+}

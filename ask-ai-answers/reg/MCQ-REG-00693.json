@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00693",
+  "hash": "5d5cbb92d0ff",
+  "answers": [
+    {
+      "id": "MCQ-REG-00693.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $25,000. Morgan's net debt relief, $45,000, is a deemed cash distribution that exceeds his $20,000 basis by $25,000. That excess is gain, and his basis cannot go below zero.\n\n**$0; $25,000.** This is the answer. Morgan's basis starts with the building's $20,000 adjusted basis. Polar assumes the $60,000 mortgage, so he is relieved of $60,000 of debt, and as a partner he takes back 25% of it, $15,000. The net decrease in his liabilities, $60,000 - $15,000 = $45,000, is treated as a cash distribution. It exceeds his $20,000 basis by $25,000, which he recognizes as gain, and his outside basis is $0.\n\n**$0; $40,000.** This compares the whole mortgage with his basis: $60,000 - $20,000 = $40,000. It forgets that Morgan picks up a 25% share of the debt Polar took on. Only the net $45,000 decrease is a deemed distribution.\n\n**$20,000; $0.** This ignores the mortgage altogether, as if Morgan had contributed the building free of debt. When the partnership assumes a partner's debt, the net decrease in his liabilities reduces his basis, and here it is large enough to create gain.\n\n**$55,000; $0.** This starts from the building's $100,000 fair market value: $100,000 - $60,000 + $15,000 = $55,000. Under §721, Morgan's basis starts with the building's $20,000 adjusted basis. The fair market value does not enter basis at all.\n\nPolar's own basis in the building is Morgan's carryover basis, $20,000.",
+      "followups": [
+        "What is Polar's holding period for the building?",
+        "What if Morgan's liability share were 75%?",
+        "Why can't Morgan's basis go below zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00693.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how partnership debt enters a contributing partner's outside basis.\n\nIn plain English, when a partnership takes over a partner's mortgage, the partner is freed of the whole debt but, as a partner, picks up a share of it again. The law treats the net change as cash: a net increase in a partner's liabilities is a cash contribution, and a net decrease is a cash distribution. A cash distribution reduces basis, and to the extent it exceeds basis, it is gain.\n\nFor a contribution of property subject to debt:\n\n| Step | Morgan |\n|---|---:|\n| Adjusted basis of the building | $20,000 |\n| Less the mortgage Polar assumes | (60,000) |\n| Plus his 25% share of Polar's new liability | 15,000 |\n| Result | (25,000) |\n\nBasis cannot be negative. The $25,000 shortfall is the amount by which the $45,000 deemed distribution exceeds his $20,000 basis, so Morgan recognizes $25,000 of gain and his basis is $0.\n\nTwo points keep this straight. First, basis starts with the property's adjusted basis, not its $100,000 fair market value, because §721 carries basis over. Second, only the net debt relief is a distribution: the $15,000 share Morgan takes back offsets part of the $60,000. That is why the answer is $0; $25,000. See [Outside basis](/reg/taxation-of-entities/general-partnership#outside-basis).",
+      "followups": [
+        "What if Polar had other liabilities when Morgan joined?",
+        "Why does basis start at adjusted basis, not value?",
+        "What happens to the building's built-in gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00693.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the property's adjusted basis.** Under §721, Morgan's basis begins with the building's $20,000 adjusted basis. The $100,000 fair market value plays no part.\n2. **Subtract the debt the partnership assumes.** Polar takes over the $60,000 mortgage, so Morgan is relieved of $60,000.\n3. **Add back his share of that debt.** As a 25% partner, he shares the new partnership liability: 25% × $60,000 = $15,000.\n4. **Find the net deemed distribution.** $60,000 - $15,000 = $45,000, treated as a cash distribution.\n5. **Compare it with basis.** $45,000 exceeds the $20,000 basis by $45,000 - $20,000 = $25,000. That excess is gain.\n6. **Set the ending basis.** Basis never goes below zero, so Morgan's outside basis is $0.\n7. **Answer in the order asked.** Basis first, then gain: $0; $25,000.\n\nOn the exam, when the basis computation comes out negative, the negative amount is the gain and the basis is zero.",
+      "followups": [
+        "What if the mortgage were only $24,000?",
+        "What if Morgan's share of liabilities were 50%?",
+        "Does Morgan's gain change Polar's basis in the building?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00693.mcq-explain-choices": 1,
+    "MCQ-REG-00693.mcq-concept": 1,
+    "MCQ-REG-00693.mcq-steps": 1
+  }
+}

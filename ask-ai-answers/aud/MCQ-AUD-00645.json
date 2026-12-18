@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00645",
+  "hash": "ae03ec0125a7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00645.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is testing the completeness of Bear's accounts payable. PPS selects recorded dollars, so it can only find problems in items that carry recorded dollars, and an understatement hides where there are few dollars or none.\n\n**Completeness of accounts payable.** This is the answer. A completeness test looks for understatement: liabilities recorded too low or not recorded at all. A payable recorded at too small an amount has few dollars and is unlikely to be selected, and an unrecorded liability has no dollars and cannot be selected.\n\n**Existence of accounts receivable.** Existence is an overstatement concern, which is where PPS works well. Every recorded dollar has a chance of selection, and the large balances, which can hide the largest overstatements, are certain to be tested once they reach the interval.\n\n**A population in which few misstatements are expected.** This is the setting where PPS is most efficient. Many expected misstatements are what make its allowance for sampling risk grow quickly, so a population with few is a point in its favor.\n\n**Inventory pricing where a few large items dominate.** PPS automatically emphasizes large items, because a large item holds more dollars, so it handles a top-heavy population without a separate stratification step. Any item at least as large as the interval is certain to be selected.",
+      "followups": [
+        "Why can't PPS select an item recorded at zero?",
+        "How does PPS handle credit balances in receivables?",
+        "Why does PPS get conservative when misstatements are many?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00645.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where PPS sampling fits and where it does not. PPS treats each recorded dollar as a sampling unit, so an item's chance of selection is proportional to its recorded amount. That one design choice explains both its strengths and its weakness.\n\n| PPS is well suited to | PPS is poorly suited to |\n|---|---|\n| Testing for overstatement, such as the existence of receivables | Testing for understatement, such as the completeness of payables |\n| Populations with few expected misstatements | Populations with many expected misstatements |\n| Populations dominated by large items, which it emphasizes automatically | Items recorded at small amounts, at zero, or not at all |\n\nThe weakness follows from the design. Items recorded at small amounts are unlikely to be selected, and items recorded at zero or not recorded at all cannot be. An understated account is understated because dollars are missing from the records, and PPS cannot draw a dollar that is not there. Credit balances in a debit population also need separate treatment.\n\nFor Bear Co., testing the existence of receivables, a population with few expected misstatements, and inventory dominated by a few large items all play to PPS's strengths. Testing the completeness of accounts payable looks for liabilities that are understated or missing, so PPS is least appropriate there. See [Advantages and Disadvantages](/aud/audit-sampling/sampling-for-substantive-tests#advantages-and-disadvantages).",
+      "followups": [
+        "Why doesn't PPS need an estimate of the standard deviation?",
+        "Can PPS selection begin before the population is complete?",
+        "What makes PPS efficient when few misstatements are expected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00645.mcq-explain-choices": 1,
+    "MCQ-AUD-00645.mcq-concept": 1,
+    "MCQ-AUD-00645.mcq-remember": 1
+  }
+}

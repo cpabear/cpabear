@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00883",
+  "hash": "56c96024c0e5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00883.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,250,000: assets of $1,500,000, less the $50,000 of matured interest payable and the $200,000 deferred inflow for unavailable property taxes, all of it restricted by the bond covenants.\n\n**$0.** This classifies the balance as assigned to debt service, as a debt service fund's leftover balance would be with no outside constraint. Here the bond covenants limit the fund's resources to principal and interest, and covenants are a constraint imposed by creditors, an outside party. That makes the whole balance restricted.\n\n**$1,130,000.** This also subtracts the $120,000 of interest accrued from November 1 and due May 1, Year 3: $1,250,000 - $120,000. Interest on general long-term debt is not a fund liability until it is due. Until then it is reported only government-wide.\n\n**$1,250,000.** This is the answer: $1,300,000 + $200,000 = $1,500,000 of assets, less $50,000 of matured interest and the $200,000 deferred inflow, all restricted.\n\n**$1,450,000.** This counts the property taxes in fund balance: $1,500,000 - $50,000. None of them will be collected within 60 days after year-end, so they are not available. The receivable is offset by a deferred inflow of resources (unavailable revenue), which keeps them out of fund balance.\n\nThe $10,000,000 of bonds outstanding is there to distract: general long-term debt is reported only in the government-wide statements.",
+      "followups": [
+        "What if the covenants did not limit the resources?",
+        "When does the $120,000 of interest become a fund liability?",
+        "How does the reconciliation treat the $200,000 deferred inflow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00883.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three rules from the chapter: which liabilities a governmental fund reports, how unavailable revenue is reported, and how fund balance is classified.\n\nA governmental fund's balance sheet follows this equation:\n\n$$\\text{Assets} + \\text{Deferred outflows} = \\text{Liabilities} + \\text{Deferred inflows} + \\text{Fund balance}$$\n\nEach item in Bear City's debt service fund lands in one place:\n\n| Item | Amount | Where it goes |\n|---|--:|---|\n| Cash and investments | $1,300,000 | Asset |\n| Year 2 taxes, not available | 200,000 | Asset, offset by a deferred inflow |\n| Interest due December 31, unpaid | 50,000 | Liability (matured) |\n| Interest accrued, due May 1, Year 3 | 120,000 | Government-wide only |\n| Bonds outstanding | 10,000,000 | Government-wide only |\n\nFund balance is the residual: $1,500,000 - $50,000 - $200,000 = $1,250,000.\n\nClassification then follows the source of the constraint. Bond covenants are imposed by creditors, an outside party, so the whole $1,250,000 is restricted, not assigned. See [Balance Sheet: Format and Components](/bar/governmental-financial-statements/governmental-funds-financial-statements#balance-sheet-format-and-components).",
+      "followups": [
+        "What would make part of this balance assigned?",
+        "How is unpaid matured interest reported government-wide?",
+        "Could the city recognize the May interest early?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00883.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the assets.** Cash and investments of $1,300,000 + property taxes receivable of $200,000 = $1,500,000.\n2. **Subtract fund liabilities.** Only the interest that came due December 31: $50,000. The $120,000 due May 1 and the $10,000,000 of bonds are government-wide only.\n3. **Subtract deferred inflows.** The taxes will not be collected within 60 days, so they are offset by a $200,000 deferred inflow.\n4. **Find fund balance.** $1,500,000 - $50,000 - $200,000 = $1,250,000.\n5. **Classify it.** Bond covenants are an external constraint imposed by creditors: all $1,250,000 is restricted.\n\nThe answer is $1,250,000.\n\nOn the exam, a classification question can hide a measurement question. Compute fund balance correctly first, then decide which category it belongs in.",
+      "followups": [
+        "What if half the taxes were collected within 60 days?",
+        "What entry records the matured interest?",
+        "What would governmental activities report for the bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00883.mcq-explain-choices": 1,
+    "MCQ-BAR-00883.mcq-concept": 1,
+    "MCQ-BAR-00883.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00250",
+  "hash": "0ca3db7ee816",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00250.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. The VAT is not an income tax, so Grizzly deducts it: taxable income is $1,030,000 - $30,000 = $1,000,000, and U.S. tax before credits is $210,000. The VAT is a branch expense, so foreign-source income falls to $300,000 and the limitation is $210,000 × $300,000 / $1,000,000 = $63,000. The $60,000 of income tax fits under it, so the tax is $210,000 - $60,000 = $150,000.\n\n**$147,000.** This treats the VAT as a creditable income tax. With $90,000 of \"creditable\" tax and no VAT deduction, U.S. tax is 21% × $1,030,000 = $216,300 and the limitation is $216,300 × $330,000 / $1,030,000 = $69,300, giving $216,300 - $69,300 = $147,000. Only income taxes and taxes in place of them can be credited; a VAT is deducted.\n\n**$150,000.** This is the answer: the VAT deducted, the $60,000 of income tax credited in full under the $63,000 limitation.\n\n**$156,300.** This neither deducts nor credits the VAT, so taxable income stays at $1,030,000 and tax at $216,300, less the $60,000 credit. A foreign tax that cannot be credited is still a business expense, deductible like a state property tax.\n\n**$197,400.** This deducts both taxes: $1,030,000 - $30,000 - $60,000 = $940,000, and 21% × $940,000 = $197,400. Grizzly chose the credit, and in a year the credit is chosen, no deduction is allowed for creditable foreign income taxes. The credit cuts tax by $60,000; a deduction would save only 21% × $60,000 = $12,600.",
+      "followups": [
+        "What if the income tax had been $70,000?",
+        "Is a foreign property tax creditable?",
+        "Can Grizzly credit some income taxes and deduct others?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00250.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which foreign taxes can be credited and how the rest are handled.\n\nOnly foreign **income** taxes, and taxes imposed in place of an income tax (such as a withholding tax on dividends or interest), are creditable. A value-added tax, sales tax, or property tax that a business bears is not. The business deducts it as an ordinary expense instead.\n\nThe credit is elective each year and all or nothing for creditable taxes: a corporation either credits all of its foreign income taxes or deducts all of them, and §275(a)(4) bars the deduction in a year the credit is chosen. Choosing the credit does not stop the corporation from deducting a noncreditable tax like a VAT, because that tax was never eligible for the credit.\n\n| Tax | Nature | Treatment |\n|---|---|---|\n| Country Y income tax, $60,000 | Creditable | Credited, up to the limitation |\n| Country Y VAT, $30,000 | Not an income tax | Deducted as a branch expense |\n\nThe VAT deduction does double duty. It cuts worldwide taxable income to $1,000,000 and, because it is the branch's expense, cuts foreign-source income to $300,000. The limitation of $63,000 exceeds the $60,000 of income tax, so the full $60,000 is credited, and the tax is $150,000. See [Credit or Deduction for Foreign Taxes](/tcp/entity-tax-compliance/c-corporations#credit-or-deduction-for-foreign-taxes).",
+      "followups": [
+        "Why does the VAT reduce foreign-source income?",
+        "Is a dividend withholding tax creditable?",
+        "Why is the credit nearly always better than a deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00250.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the taxes.** Income tax, $60,000: creditable. VAT, $30,000: not creditable, so deductible.\n2. **Taxable income.** $1,030,000 - $30,000 = $1,000,000.\n3. **U.S. tax before credits.** 21% × $1,000,000 = $210,000.\n4. **Foreign-source taxable income.** The VAT is a branch expense: $330,000 - $30,000 = $300,000.\n5. **Limitation.** $210,000 × $300,000 / $1,000,000 = $63,000.\n6. **Credit.** The smaller of $60,000 paid and $63,000: $60,000.\n7. **Tax after the credit.** $210,000 - $60,000 = $150,000.\n\nAnswer: $150,000.\n\nWhen a question lists several foreign taxes, sort them before computing anything. A noncreditable tax changes both taxable income and foreign-source income, so deduct it first; only then build the limitation fraction.",
+      "followups": [
+        "How much U.S. tax does deducting the VAT save?",
+        "Can Grizzly switch to deducting the tax next year?",
+        "What if Grizzly had chosen to deduct the income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00250.mcq-explain-choices": 1,
+    "MCQ-TCP-00250.mcq-concept": 1,
+    "MCQ-TCP-00250.mcq-steps": 1
+  }
+}

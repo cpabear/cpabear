@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00944",
+  "hash": "9baddc3352f4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00944.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000,000. Under the modified approach, the network is not depreciated. Spending to preserve it at the established condition level is expensed, and only additions and improvements are capitalized.\n\n**$0.** This capitalizes the resurfacing as well as the new lanes. Resurfacing existing roads to keep them at the established condition level is a preservation cost, and under the modified approach preservation costs are expensed.\n\n**$3,000,000.** This is the answer. The $3,000,000 of resurfacing preserves the roads at the established condition level, so it is expensed. The $5,000,000 of new lanes increases the network's capacity, an addition, so it is capitalized. No depreciation is recorded.\n\n**$4,000,000.** This records depreciation, which the modified approach replaces. A network reported under the modified approach is not depreciated, so the $4,000,000 figure is there to distract.\n\n**$7,000,000.** This expenses the resurfacing and also records depreciation: $3,000,000 + $4,000,000 = $7,000,000. Preservation costs are expensed in place of depreciation, not in addition to it.",
+      "followups": [
+        "What must the county do to keep using the modified approach?",
+        "How is the modified approach election disclosed?",
+        "Where are the condition assessments reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00944.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **modified approach** for infrastructure, an alternative to depreciation.\n\nThe idea: a road network that is kept in good condition year after year does not wear out the way a single machine does. Instead of estimating depreciation, a government can show what it actually spends to keep the network at a set condition level, and that spending takes the place of depreciation as the expense.\n\nThe rule: a government may elect the modified approach for an infrastructure network or subsystem if it keeps an up-to-date inventory, assesses condition at least every three years, estimates each year the cost to preserve the assets at a condition level it has set, and documents that the assets are preserved at or above that level. Then:\n\n| Spending | Treatment |\n|---|---|\n| Preservation, keeping the existing network at the condition level | Expensed |\n| Additions and improvements, such as new lanes that add capacity | Capitalized |\n| Depreciation | Not recorded |\n\nApplied here: Grizzly County has documented that its roads meet the condition level. The $3,000,000 of resurfacing is preservation, so it is expensed. The $5,000,000 for new lanes adds capacity, so it is capitalized. The $4,000,000 that the depreciation approach would have produced is not recorded. Expense: $3,000,000.\n\nThe election is described in the accounting policies note, and the condition assessments and the comparison of estimated and actual preservation costs are RSI. See [The Modified Approach](/bar/governmental-financial-statements/notes-to-financial-statements#the-modified-approach).",
+      "followups": [
+        "How often must the roads' condition be assessed?",
+        "Would the new lanes ever be depreciated?",
+        "Can a government use the modified approach for buildings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00944.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the approach applies.** Grizzly County uses the modified approach and has documented that the roads are at or above the established condition level, so the network is not depreciated.\n2. **Classify the resurfacing.** $3,000,000 to keep existing roads at the condition level is a preservation cost: expensed.\n3. **Classify the new lanes.** $5,000,000 that increases the network's capacity is an addition: capitalized, not expensed.\n4. **Set aside the depreciation figure.** The $4,000,000 is what the depreciation approach would have recorded. Under the modified approach, it is not recorded at all.\n5. **Total the expense.** $3,000,000 of preservation + $0 of depreciation = $3,000,000.\n\nThe answer is $3,000,000.\n\nOn the exam, when a network uses the modified approach, expense what keeps it the same, capitalize what makes it bigger or better, and depreciate nothing.",
+      "followups": [
+        "What if the resurfacing had cost $6,000,000 instead?",
+        "How does the $5,000,000 appear in the capital asset note?",
+        "What does the RSI comparison of preservation costs show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00944.mcq-explain-choices": 1,
+    "MCQ-BAR-00944.mcq-concept": 1,
+    "MCQ-BAR-00944.mcq-steps": 1
+  }
+}

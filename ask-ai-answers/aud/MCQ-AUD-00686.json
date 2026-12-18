@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00686",
+  "hash": "033a28fb3af5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00686.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $55,000. Control of shipped goods passes at shipment under FOB shipping point and at delivery under FOB destination. Sale 2 ($25,000) was still in transit under FOB destination at year-end, and Sale 3 ($30,000) had not shipped, so $25,000 + $30,000 = $55,000 of Year 1 revenue belongs in Year 2.\n\n**$30,000.** This catches only Sale 3, which shipped on January 2. It misses Sale 2: under FOB destination, control did not pass until delivery on January 4, even though the goods left on December 30.\n\n**$55,000.** This is the answer. Sales 1 and 4 passed control by December 31: Sale 1 at shipment on December 28 under FOB shipping point, and Sale 4 at delivery on December 31 under FOB destination. Sales 2 and 3 did not.\n\n**$65,000.** This treats every FOB destination sale as Year 2 revenue: $25,000 + $30,000 + $10,000 = $65,000. Sale 4 was delivered on December 31, so control passed in Year 1.\n\n**$95,000.** This uses the delivery date for every sale: $40,000 + $25,000 + $30,000 = $95,000. Under FOB shipping point, control of Sale 1 passed when it shipped on December 28, so it is Year 1 revenue even though it arrived January 2.\n\nThe receivables for Sales 2 and 3 are overstated by the same $55,000. The auditor would also review January credit memos and returns for signs of other December sales that should not have been recorded.",
+      "followups": [
+        "What if Sale 4 had been delivered on January 1?",
+        "Why review credit memos recorded after year-end?",
+        "Which documents does the auditor examine in a cutoff test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00686.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Cutoff testing checks that sales near year-end are recorded in the right period. Under ASC 606, revenue from selling goods is recognized when control passes to the customer, and for shipped goods that often depends on the shipping terms:\n\n| Terms | Control usually passes | Year 1 revenue if |\n|---|---|---|\n| FOB shipping point | At shipment | Shipped by December 31 |\n| FOB destination | At delivery | Delivered by December 31 |\n\nThe auditor examines shipping documents for the last few days before and the first few days after year-end and compares them with the dates and terms of the recorded sales. It also reviews credit memos and returns recorded after year-end, since a large January return may reveal a December sale that should not have been recorded.\n\nApplying the table to Panda:\n\n- **Sale 1,** FOB shipping point, shipped December 28: Year 1.\n- **Sale 2,** FOB destination, delivered January 4: Year 2, $25,000.\n- **Sale 3,** FOB shipping point, shipped January 2: Year 2, $30,000.\n- **Sale 4,** FOB destination, delivered December 31: Year 1.\n\nPanda recorded all four in December, so Year 1 revenue, and the related receivables, are overstated by $25,000 + $30,000 = $55,000. See [Cutoff](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#cutoff).",
+      "followups": [
+        "How does a consignment shipment fool a cutoff test?",
+        "What entry corrects Panda's cutoff errors?",
+        "Why is cutoff a common revenue fraud response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00686.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the rule for each term.** FOB shipping point: control passes at shipment. FOB destination: control passes at delivery.\n2. **Sale 1, $40,000.** FOB shipping point, shipped December 28. Control passed in Year 1. Correctly recorded.\n3. **Sale 2, $25,000.** FOB destination, delivered January 4. Control passed in Year 2. Overstated.\n4. **Sale 3, $30,000.** FOB shipping point, shipped January 2. Control passed in Year 2. Overstated.\n5. **Sale 4, $10,000.** FOB destination, delivered December 31. Control passed in Year 1. Correctly recorded.\n6. **Add the errors.** $25,000 + $30,000 = $55,000.\n\nPanda's Year 1 revenue is overstated by $55,000.\n\nOn the exam, for each sale read the terms first, then look at only the one date those terms make relevant: the ship date for shipping point, the delivery date for destination. The other date is there to distract.",
+      "followups": [
+        "What if Sale 1 had been shipped FOB destination?",
+        "Are Panda's receivables overstated by the same amount?",
+        "Would the goods in Sale 2 still be Panda's inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00686.mcq-explain-choices": 1,
+    "MCQ-AUD-00686.mcq-concept": 1,
+    "MCQ-AUD-00686.mcq-steps": 1
+  }
+}

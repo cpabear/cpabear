@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00199",
+  "hash": "9152ca2b1ac1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00199.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000. Life insurance proceeds are included in the insured's gross estate if the insured held any incidents of ownership or the estate is the beneficiary, and a transfer to an irrevocable life insurance trust works only if the insured survives it by three years.\n\n**$500,000.** This includes only the policy Drew still owned and leaves out the $300,000 policy transferred two years before death. A transfer to a trust keeps the proceeds out of the estate only if the insured survives it by three years.\n\n**$800,000.** This is the answer. Drew owned the $500,000 policy at death, and the $300,000 policy was transferred within three years of death, so both are included: $500,000 + $300,000 = $800,000.\n\n**$1,000,000.** This adds the daughter's $200,000 policy because it insured Drew's life: $800,000 + $200,000. Drew never owned it and the estate is not its beneficiary, so it is not included.\n\n**$1,200,000.** This adds the $400,000 policy transferred five years before death: $800,000 + $400,000. Drew survived that transfer by more than three years and kept no incidents of ownership, so the trust keeps those proceeds out of the estate.\n\nEstate inclusion is separate from income tax: every beneficiary receives the proceeds free of income tax.",
+      "followups": [
+        "What counts as an incident of ownership?",
+        "Why was the daughter's policy never in Drew's estate?",
+        "What if a trust policy named Drew's estate as beneficiary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00199.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when life insurance proceeds are included in the insured's gross estate.\n\nIn plain English, life insurance pays out at death, so the question is whether the insured controlled the policy closely enough for it to count as part of what he left behind. If he could change the beneficiary or borrow against it, or if his estate receives the money, it is his. Giving the policy to an irrevocable trust removes it, but only if the gift happens well before death: within three years, it is pulled back in.\n\nThe rules from the chapter:\n\n1. Proceeds are included in the insured's gross estate if the insured held **any incidents of ownership** (such as the right to change the beneficiary or borrow against the policy) or the **estate is the beneficiary**.\n2. Transferring a policy to an irrevocable life insurance trust keeps the proceeds out of the estate, provided the insured **survives the transfer by three years**.\n\n| Policy | Why | Included |\n|---|---|---:|\n| Owned by Drew | Incidents of ownership at death | $500,000 |\n| To a trust 2 years before death | Within three years | 300,000 |\n| To a trust 5 years before death | Survived by more than three years | 0 |\n| Owned from the start by the daughter | Drew never held incidents of ownership | 0 |\n| Gross estate | | $800,000 |\n\nAll four beneficiaries still receive the proceeds free of income tax under §101(a). See [Life Insurance](/tcp/personal-financial-planning/#life-insurance).",
+      "followups": [
+        "What did Connelly decide about corporate-owned policies?",
+        "What is an irrevocable life insurance trust for?",
+        "Does estate inclusion make the proceeds taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00199.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Policy Drew owned at death.** He held incidents of ownership: include $500,000.\n2. **Policy transferred two years before death.** Drew did not survive the transfer by three years: include $300,000.\n3. **Policy transferred five years before death.** Drew survived the transfer by more than three years and kept no incidents of ownership: exclude.\n4. **Daughter's policy.** Drew never owned it, and the estate is not the beneficiary: exclude.\n5. **Add the included policies.** $500,000 + $300,000 = $800,000.\n\nAnswer: $800,000.\n\nExam tip: ask two questions of each policy, in order. Did the insured hold incidents of ownership at death, or is the estate the beneficiary? If the policy was given away, was that within three years of death?",
+      "followups": [
+        "What if the $300,000 trust policy named Drew's estate?",
+        "How are the beneficiaries taxed on the proceeds?",
+        "What if Drew had kept the right to change a trust beneficiary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00199.mcq-explain-choices": 1,
+    "MCQ-TCP-00199.mcq-concept": 1,
+    "MCQ-TCP-00199.mcq-steps": 1
+  }
+}

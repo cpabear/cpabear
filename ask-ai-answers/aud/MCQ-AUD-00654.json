@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00654",
+  "hash": "041ab69a0f6a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00654.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is testing every invoice the clerk prepared and finding no other errors. AU-C 530 lets the auditor treat a misstatement as an anomaly only in extremely rare circumstances, and only after obtaining a high degree of certainty, through additional audit procedures, that it is not representative of the population.\n\n**A written statement from management.** Management's explanation alone is not enough. A representation that the error was a one-time event is a claim to be tested, and the standard calls for audit evidence that the cause did not affect the rest of the population.\n\n**The misstatement is smaller than tolerable misstatement.** Size has nothing to do with whether a misstatement represents the population. A $9,000 error could be one of many like it in the items not sampled.\n\n**Projecting it would push the total past tolerable misstatement.** The effect on the conclusion is never a reason to call a misstatement an anomaly. Excluding an error to avoid an unfavorable result would defeat the purpose of projecting.\n\n**Testing every invoice the clerk prepared finds no other errors.** This is the answer. Management attributes the error to a temporary clerk who worked one week in March. Examining everything the clerk prepared tests that explanation directly: if no other errors turn up, the auditor has evidence that the cause did not reach the rest of the population.\n\nEven then, the $9,000 is not dropped. It is still an actual misstatement, added as found to the projected misstatement from the rest of the sample.",
+      "followups": [
+        "Does the anomaly still go on the summary of misstatements?",
+        "What if the clerk's other invoices showed two more errors?",
+        "How rare should anomaly treatment be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00654.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a misstatement found in a sample can be set aside as an anomaly. Normally, every misstatement in a sample is assumed to represent others like it in the items not tested, which is why it is projected. An anomaly is the exception: a misstatement that is demonstrably not representative of the population.\n\nAU-C 530 sets a high bar:\n\n- Anomaly treatment is allowed only in extremely rare circumstances.\n- The auditor must obtain a high degree of certainty that the misstatement is not representative.\n- That certainty comes from additional audit procedures showing that the cause did not affect the rest of the population.\n\nWhat does not meet the bar: management's explanation alone, the misstatement's size, or the effect that projecting it would have on the auditor's conclusion. And even when the bar is met, the anomaly stays in the results: it is left out of the projection and added as found.\n\nFor Bear Co., management blames a temporary clerk who worked in billing for one week in March. That is a testable claim. Examining every invoice the clerk prepared, and finding no other errors, is the additional procedure that shows the cause stopped with the $9,000 misstatement. That is why it allows anomaly treatment, and a written statement from management, the error's size, or its effect on the total does not.",
+      "followups": [
+        "Can a control deviation be treated as an anomaly?",
+        "What did the auditor do in the chapter's scanner example?",
+        "How does an anomaly change the projected total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00654.mcq-explain-choices": 1,
+    "MCQ-AUD-00654.mcq-concept": 1,
+    "MCQ-AUD-00654.mcq-remember": 1
+  }
+}

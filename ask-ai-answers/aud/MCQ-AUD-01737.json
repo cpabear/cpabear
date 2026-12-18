@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01737",
+  "hash": "a8a9d69134b7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01737.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a description of management's plans to deal with the conditions raising doubt. When the auditor concludes that there is substantial doubt about going concern, it adds representations about management's plans to the letter.\n\n**No conditions raise doubt.** This asks management to deny what the auditor has already concluded. Representations confirm management's statements; they do not override the auditor's evaluation, and a representation that contradicts the evidence would not be reliable. The added item deals with management's response to the doubt.\n\n**The bank has agreed to refinance.** Management can describe its own plan to refinance, but it cannot speak for the bank. If the auditor needs evidence of the bank's willingness, that evidence comes from the bank, for example a written commitment.\n\n**A description of management's plans.** This is the answer. The auditor adds representations as the audit requires, such as management's plans when there is substantial doubt about going concern. Here those plans are the sale of the warehouse and the refinancing of the $3,000,000 loan.\n\n**The auditor has evaluated the plans and found them sufficient.** Representations are management's statements about its own responsibilities, knowledge, and intentions. The auditor's evaluation of the plans is the auditor's own work, documented in its own files, not something management confirms.\n\nRemember that representations support other evidence and never replace it. The auditor still evaluates whether the plans are likely to work, using evidence such as the terms of any sale agreement and the lender's position.",
+      "followups": [
+        "Which representations does AU-C 580 require on every audit?",
+        "What if management refuses a required representation?",
+        "Why is the letter dated as of the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01737.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the representation letter grows to fit the audit, using going concern as the example.\n\nThe idea: the representation letter puts in writing what management has told the auditor. Some items appear in every audit, but the auditor adds others when a matter in this particular audit depends on management's knowledge or intentions. Plans to deal with a going concern problem are exactly that kind of matter: only management can say what it intends to do.\n\nThe rule: AU-C 580 requires representations about management's responsibilities on every audit, and other AU-C sections add items on fraud, estimates, related parties, subsequent events, misstatements, and litigation. The auditor adds others as the audit requires, such as management's plans when there is substantial doubt about the entity's ability to continue as a going concern. Representations are audit evidence, but they never replace evidence the auditor can obtain another way.\n\nApplied to Polar: the auditor concluded that recurring losses and a $3,000,000 loan due in Year 2 raise substantial doubt. Management plans to sell a warehouse and refinance the loan. The auditor adds a representation describing those plans. It does not ask management to deny the doubt, to speak for the bank, or to vouch for the auditor's work, and it still gathers its own evidence about whether the plans can be carried out.\n\nSee [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
+      "followups": [
+        "Who signs the representation letter?",
+        "Can a representation replace evidence from the bank?",
+        "Which part of the sample letter is optional?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01737.mcq-explain-choices": 1,
+    "MCQ-AUD-01737.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00412",
+  "hash": "63104362c1f9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00412.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to adopt just-in-time deliveries. At $96,000 ÷ $1,600,000 = 6.0% per dollar, just-in-time is the cheapest source that is permanent, which is what the matching principle asks for a permanent need.\n\n**Draw on the seasonal bank line.** The line is the cheapest per dollar, $82,500 ÷ $1,500,000 = 5.5%, but it is short-term money meant for seasonal needs. Using it for a permanent need is the aggressive strategy: the balance would not be paid down after the season, and Grizzly would face refinancing risk.\n\n**Take the five-year term loan.** The term loan matches the permanent need, but it costs $112,500 ÷ $1,500,000 = 7.5% per dollar, more than just-in-time deliveries, which are also a permanent source.\n\n**Adopt just-in-time deliveries.** This is the answer. A lasting cut in inventory meets a lasting need, and at 6.0% it costs less than the term loan. The term loan can stand by in case the supplier arrangements prove less reliable than expected.\n\n**Stretch payables to 60 days.** At $225,000 ÷ $1,500,000 = 15.0% per dollar, stretching is the most expensive source, and paying late damages supplier relationships.\n\nCompare the sources by cost per dollar, not total cost, because just-in-time provides $1,600,000 while the others provide $1,500,000.",
+      "followups": [
+        "Why divide by cash provided instead of cash needed?",
+        "What risks come with relying on just-in-time?",
+        "When would the term loan be the better choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00412.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to choose among sources of working capital: by cost per dollar of cash provided, and by whether the source lasts as long as the need.\n\nTotal annual cost misleads when sources provide different amounts of cash, so each is put on the same footing as cost per dollar: annual cost ÷ cash provided. But the cheapest source is not always right. The matching principle says a permanent need should be financed with a permanent source. Short-term money used for a permanent need is the aggressive strategy: it is not paid down after the season, and the company must keep refinancing it.\n\n| Source | Cost per dollar | Fits a permanent need? |\n|---|---:|---|\n| Seasonal bank line | $82,500 ÷ $1,500,000 = 5.5% | No: short-term money |\n| Just-in-time deliveries | $96,000 ÷ $1,600,000 = 6.0% | Yes: a lasting cut in inventory |\n| Five-year term loan | $112,500 ÷ $1,500,000 = 7.5% | Yes |\n| Stretch payables to 60 days | $225,000 ÷ $1,500,000 = 15.0% | Ruled out on cost and supplier damage |\n\nGrizzly's need is permanent, which rules out the line even though it is cheapest. Of the permanent sources, just-in-time costs least, so Grizzly should adopt it and keep the term loan as a fallback in case the suppliers prove less reliable than expected. The chapter reaches the same recommendation for Panda's stove line. See [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
+      "followups": [
+        "How would each source affect Grizzly's current ratio?",
+        "Why does just-in-time's cost exclude the cost of money?",
+        "What is refinancing risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00412.mcq-explain-choices": 1,
+    "MCQ-BAR-00412.mcq-concept": 1,
+    "MCQ-BAR-00412.mcq-remember": 1
+  }
+}

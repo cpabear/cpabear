@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00289",
+  "hash": "3e162df3c445",
+  "answers": [
+    {
+      "id": "MCQ-REG-00289.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $95,000. The amount realized counts everything Polar receives (cash, property at its fair market value, and the debt the buyer takes over), less the commission. Subtracting Polar's $180,000 adjusted basis gives the gain.\n\n**($5,000).** This leaves out the $100,000 mortgage the buyer assumed: $150,000 + $40,000 - $15,000 = $175,000, and $175,000 - $180,000 = a $5,000 loss. Debt of the seller that the buyer assumes is part of the amount realized. Being relieved of a $100,000 debt is worth the same to Polar as receiving $100,000 of cash.\n\n**$55,000.** This leaves out the equipment: $150,000 + $100,000 - $15,000 = $235,000, and $235,000 - $180,000 = $55,000. Property received is part of the amount realized, at its fair market value.\n\n**$80,000.** This counts the equipment at the buyer's $25,000 basis: $150,000 + $25,000 + $100,000 - $15,000 = $260,000, and $260,000 - $180,000 = $80,000. The seller measures property received at its fair market value, $40,000. The buyer's basis tells you nothing about what Polar received.\n\n**$95,000.** This is the answer. Amount realized: $150,000 + $40,000 + $100,000 - $15,000 = $275,000. Realized gain: $275,000 - $180,000 = $95,000.\n\nThe buyer's $25,000 basis in the equipment is there to distract. It matters only to the buyer, when the buyer works out its own gain on giving up the equipment.",
+      "followups": [
+        "Is Polar's gain capital or ordinary?",
+        "Would debt the buyer takes subject to count the same way?",
+        "When is a realized gain not recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00289.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basic formula for gain or loss, and in particular what goes into the amount realized:\n\nGain or loss = amount realized - adjusted basis\n\nThe **amount realized** is the value of everything the seller receives, in whatever form, less what it costs to sell:\n\n| Item | Polar's sale |\n|---|---:|\n| Cash | $150,000 |\n| Property received, at fair market value | 40,000 |\n| Seller's debt the buyer assumes or takes the property subject to | 100,000 |\n| Less selling expenses | (15,000) |\n| Amount realized | $275,000 |\n\nTwo items trip candidates up. Debt relief counts because the buyer now carries a debt that was Polar's; economically, it is the same as the buyer handing Polar $100,000 to pay off the mortgage. And property counts at its fair market value, what it is actually worth to Polar. The buyer's own basis in the equipment is the buyer's concern.\n\n**Adjusted basis** is the other side of the formula: the seller's cost, increased by improvements and reduced by depreciation. The question gives it as $180,000.\n\nSo Polar's realized gain is $275,000 - $180,000 = $95,000. See [Computing Gain or Loss](/reg/property-transactions/gains-and-losses#computing-gain-or-loss) for the chapter's warehouse example, which works the same way.",
+      "followups": [
+        "What counts as a selling expense?",
+        "How do improvements and depreciation change adjusted basis?",
+        "Why does relief from a mortgage count as an amount realized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00289.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add up what Polar receives.** Cash of $150,000, the equipment at its $40,000 fair market value, and the $100,000 mortgage the buyer assumed: $150,000 + $40,000 + $100,000 = $290,000.\n2. **Subtract the selling expenses.** $290,000 - $15,000 commission = $275,000 amount realized.\n3. **Find the adjusted basis.** The question gives it: $180,000.\n4. **Compute the gain.** $275,000 - $180,000 = $95,000 realized gain.\n\nBefore you start, cross out the buyer's $25,000 basis. When a question gives two values for the same property, ask whose number each one is. The seller always uses the fair market value of property received; the other party's basis belongs to the other party's computation.",
+      "followups": [
+        "What would the result be without the commission?",
+        "Would a loss on this investment land be deductible?",
+        "Does the gain differ if Polar sold to a related party?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00289.mcq-explain-choices": 1,
+    "MCQ-REG-00289.mcq-concept": 1,
+    "MCQ-REG-00289.mcq-steps": 1
+  }
+}

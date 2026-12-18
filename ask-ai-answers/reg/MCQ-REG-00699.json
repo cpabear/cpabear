@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00699",
+  "hash": "cd65b32caf55",
+  "answers": [
+    {
+      "id": "MCQ-REG-00699.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $62,000: Jordan reports the $70,000 guaranteed payment and his 40% share of the $20,000 loss that the payment creates, $70,000 - $8,000.\n\n**$20,000.** This treats the guaranteed payment as a distribution, so Jordan reports only 40% × $50,000 = $20,000. A guaranteed payment is compensation, not a withdrawal of profits. Kodiak deducts it, and Jordan reports it as ordinary income.\n\n**$62,000.** This is the answer. Kodiak deducts the payment in computing ordinary business income: $50,000 - $70,000 = a $20,000 loss. Jordan's 40% share of that loss is $8,000. He reports $70,000 of guaranteed payment income and an $8,000 ordinary loss, a net $62,000. The other partners share the remaining $12,000 of loss.\n\n**$70,000.** This reports the guaranteed payment but stops there, as if the payment had no effect on Kodiak's income. Deducting it turns Kodiak's income into a loss, and Jordan bears 40% of that loss like any other item.\n\n**$90,000.** This adds the guaranteed payment to 40% of the $50,000 without deducting the payment at the partnership level: $70,000 + $20,000. Kodiak cannot both pay out $70,000 and still pass through $50,000 of income; the payment is deducted first.\n\nThe facts that Jordan works full time and has enough basis and amount at risk are there so that nothing limits his share of the loss.",
+      "followups": [
+        "Can a guaranteed payment be for the use of capital?",
+        "What if Kodiak earned $100,000 before the payment?",
+        "How does the guaranteed payment affect Jordan's outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00699.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests guaranteed payments: payments to a partner for services or for the use of capital, fixed without regard to the partnership's income.\n\nIn plain English, a guaranteed payment works like a salary. The partnership pays it whether or not it makes money, so it is an expense of the partnership and income to the partner. The partner then also shares in whatever income or loss is left, like every other partner.\n\n| | Treatment |\n|---|---|\n| To Kodiak | Deductible in computing ordinary business income |\n| To Jordan | Ordinary income, whether or not Kodiak has income |\n| Self-employment tax | Subject to it, as a payment for services |\n\nBecause the payment is deducted before income is shared, it can turn income into a loss:\n\n- Ordinary business income: $50,000 - $70,000 = a $20,000 loss\n- Jordan's share: 40% × $20,000 = an $8,000 loss\n- Jordan's net ordinary income: $70,000 - $8,000 = $62,000\n\nHe works full time and has enough basis and amount at risk, so nothing limits his share of the loss. That is why the answer is $62,000. See [Guaranteed payments](/reg/taxation-of-entities/general-partnership#guaranteed-payments).",
+      "followups": [
+        "How is a guaranteed payment different from a distribution?",
+        "When does a partner report a guaranteed payment?",
+        "Is Jordan's guaranteed payment qualified business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00699.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Deduct the guaranteed payment at the partnership level.** $50,000 - $70,000 = a $20,000 ordinary loss for Kodiak.\n2. **Find Jordan's share of the loss.** 40% × $20,000 = $8,000.\n3. **Add the guaranteed payment as Jordan's ordinary income.** $70,000, reported whether or not Kodiak has income.\n4. **Net the two.** $70,000 - $8,000 = $62,000.\n5. **Check the limits.** He has enough basis and amount at risk and works full time, so the whole $8,000 loss is allowed.\n\nJordan reports a net $62,000 of ordinary income from Kodiak.\n\nOn the exam, when the stem gives income \"before deducting\" a guaranteed payment, deduct the payment first, then allocate. The partner who receives the payment also shares the loss it creates.",
+      "followups": [
+        "How much of the loss do the other partners share?",
+        "What if Jordan's guaranteed payment were $40,000?",
+        "Is Jordan's net $62,000 self-employment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00699.mcq-explain-choices": 1,
+    "MCQ-REG-00699.mcq-concept": 1,
+    "MCQ-REG-00699.mcq-steps": 1
+  }
+}

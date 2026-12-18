@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00638",
+  "hash": "a140ba8299bd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00638.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $630,000. The worksheet replaces Bear's $162,000 of equity in Polar's earnings with all of Polar's income, less the depreciation of the fair value adjustments: $450,000 + $200,000 - $20,000 = $630,000.\n\n**$612,000.** This is Bear's separate net income. Under the equity method, with no intercompany profits, it equals the net income attributable to Bear, not consolidated net income. Consolidated net income also includes the noncontrolling interest's share: 10% × ($200,000 - $20,000) = $18,000, and $612,000 + $18,000 = $630,000.\n\n**$630,000.** This is the answer. Bear's equity in earnings is 90% × ($200,000 - $20,000) = $162,000, so its own operations earned $612,000 - $162,000 = $450,000. Consolidation adds all of Polar's $200,000 and the $20,000 of extra depreciation the group records on the fair value adjustments.\n\n**$650,000.** This leaves out the $20,000 of depreciation on the acquisition-date fair value adjustments: $450,000 + $200,000. To the group, Polar's assets were acquired at fair value, so the extra depreciation is a consolidated expense.\n\n**$792,000.** This adds Polar's adjusted income to Bear's full separate net income without eliminating the $162,000 of equity in earnings: $612,000 + $200,000 - $20,000. That counts 90% of Polar's adjusted income twice, once in the equity in earnings and again line by line.\n\nPolar's $80,000 of dividends is there to distract. Under the equity method, Bear recorded them as a reduction of its investment account, not as income, so they need no adjustment to income.",
+      "followups": [
+        "Why does Bear's separate income equal income attributable to Bear?",
+        "How would the cost method change Bear's separate net income?",
+        "What happens to Polar's dividends in the worksheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00638.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The method a parent uses for its subsidiary in its own books does not change the consolidated statements. It only changes the starting point.\n\nUnder the equity method, Bear's income includes one line, equity in Polar's earnings: its share of Polar's net income after the year's depreciation of the acquisition-date fair value adjustments. Dividends from Polar reduce the investment account instead of counting as income. The worksheet eliminates the equity in earnings, along with the investment account, and puts all of Polar's revenues and expenses in its place, so Polar's income is counted once.\n\n| Item | Amount |\n|---|---:|\n| Bear's separate net income | $612,000 |\n| Less: equity in Polar's earnings, 90% × $180,000 | (162,000) |\n| Bear's income from its own operations | $450,000 |\n| Add: Polar's net income | 200,000 |\n| Less: depreciation of fair value adjustments | (20,000) |\n| Consolidated net income | $630,000 |\n\nThe total is then divided: $18,000 (10% × $180,000) to the noncontrolling interest and $612,000 to Bear. That $612,000 matches Bear's separate net income, which is the useful check: when there are no intercompany profits to adjust for, the parent's net income under the equity method equals the net income attributable to the parent. So consolidated net income is that amount plus the noncontrolling interest's share, $630,000. See [When the Parent Uses the Equity Method](/far/special-topics-and-transactions/consolidated-financial-statements#when-the-parent-uses-the-equity-method).",
+      "followups": [
+        "Would unrealized intercompany profit break the equity method check?",
+        "Where does the $20,000 of depreciation come from?",
+        "How is the noncontrolling interest's $18,000 computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00638.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Polar's adjusted income.** $200,000 - $20,000 of depreciation on the fair value adjustments = $180,000.\n2. **Confirm Bear's equity in earnings.** 90% × $180,000 = $162,000, which matches the amount given.\n3. **Find Bear's income from its own operations.** $612,000 - $162,000 = $450,000.\n4. **Build consolidated net income.** Bear's own $450,000, plus Polar's $200,000, less the $20,000 of depreciation: $450,000 + $200,000 - $20,000 = $630,000.\n5. **Check it another way.** Noncontrolling interest's share: 10% × $180,000 = $18,000. Bear's separate net income plus that share: $612,000 + $18,000 = $630,000.\n6. **Ignore the dividends.** Under the equity method, Polar's $80,000 of dividends reduced Bear's investment account, not its income.\n\nConsolidated net income is $630,000.\n\nOn the exam, when the parent uses the equity method and there are no intercompany profits, the quickest route is parent's net income plus the noncontrolling interest's share.",
+      "followups": [
+        "What if Polar had sold inventory to Bear?",
+        "How does the noncontrolling interest's balance change for the year?",
+        "Why isn't the $162,000 simply added to Polar's income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00638.mcq-explain-choices": 1,
+    "MCQ-FAR-00638.mcq-concept": 1,
+    "MCQ-FAR-00638.mcq-steps": 1
+  }
+}

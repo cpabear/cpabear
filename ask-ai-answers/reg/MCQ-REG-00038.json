@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00038",
+  "hash": "b58116f9420b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00038.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Jamie's license stays valid unless the State X board suspends or revokes it. A CPA license is granted under state law, and only the board that issued it can suspend or revoke it. The AICPA's strongest sanction is expulsion from membership.\n\n**The expulsion revokes the license automatically.** This gives the AICPA a power it does not have. The AICPA is a voluntary professional association, and its discipline reaches membership, not a license State X issued under its own law.\n\n**It stays valid unless the State X board suspends or revokes it.** This is the answer. The expulsion ends Jamie's AICPA membership and nothing more. It may prompt the State X board to open its own investigation, and after notice and a hearing the board may impose its own sanction, but until the board acts, the license stays in force.\n\n**It is suspended until the AICPA readmits Jamie as a member.** This makes membership a condition of the license. It is not: many licensed CPAs never join the AICPA, and the board's authority reaches every licensee, member or not.\n\n**It must be surrendered to NASBA, which oversees state licenses.** NASBA is the association through which the boards work together. It does not issue, suspend, or revoke licenses, and it oversees no one's license.\n\nThe fact that Jamie is licensed only in State X keeps the question simple: no other state's board is involved, so the State X board alone decides what happens to the license.",
+      "followups": [
+        "What sanctions short of revocation can a board impose?",
+        "What does NASBA actually do for the boards?",
+        "Can the AICPA discipline a CPA who is not a member?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00038.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who controls a CPA license, and how the AICPA's discipline differs from a state board's.\n\nIn plain English, a license and a membership are two different things given by two different bodies. The state gives the license; the AICPA gives the membership. Each can take back only what it gave.\n\n| Feature | State board of accountancy | AICPA |\n|---|---|---|\n| What it is | Government agency, created by state law | Voluntary professional association |\n| What it controls | The license | Membership |\n| Its strongest sanction | Revocation of the license | Expulsion from membership |\n\nThe rule: only the board that issued a license can suspend or revoke it. The AICPA can expel a member, but expulsion does not affect the license, although it may lead the board to open its own investigation. If the board finds grounds, the licensee receives notice and an opportunity for a hearing before the board imposes a sanction.\n\nApplied to Jamie: the AICPA has ended Jamie's membership, which it may do for a violation of its Code. Jamie's license came from State X, and only the State X board can suspend or revoke it. So the license stays valid unless the State X board suspends or revokes it. See [Sanctions](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#sanctions).",
+      "followups": [
+        "What is the difference between suspension and revocation?",
+        "Could the State X board fine Jamie?",
+        "What if Jamie also held a license in State Y?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00038.mcq-explain-choices": 1,
+    "MCQ-REG-00038.mcq-concept": 1,
+    "MCQ-REG-00038.mcq-remember": 1
+  }
+}

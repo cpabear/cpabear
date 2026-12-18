@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00031",
+  "hash": "cea9be3bc261",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00031.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $165,000: revenue of $300,000 less business expenses of $135,000. Every other item in the table is a transaction between the business and its owner, which does not touch net income.\n\n**$116,000.** This treats the apartment rent and the cash withdrawn as business expenses: $165,000 - $9,000 - $40,000. Both are withdrawals by the owner. They reduce Logan's capital, not net income.\n\n**$156,000.** This deducts the apartment rent: $165,000 - $9,000. The apartment is Logan's personal cost, so paying it from the business account is a withdrawal, not a business expense, even though the cash left the business.\n\n**$165,000.** This is the answer. Under the economic entity assumption, the business is accounted for separately from Logan, even though a sole proprietorship is not a separate legal entity. Net income is $300,000 - $135,000 = $165,000.\n\n**$185,000.** This counts the truck as income: $165,000 + $20,000. An asset the owner moves into the business is an investment by the owner, which increases his capital but is neither revenue nor a gain.\n\nThe $80,000 opening capital balance is there to distract. It affects Logan's ending capital, not net income.",
+      "followups": [
+        "What is Logan's capital balance at the end of Year 2?",
+        "How is the apartment rent recorded in the books?",
+        "Why is a sole proprietorship a separate accounting entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00031.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the economic entity assumption where the accounting entity is narrower than the legal person.\n\nA sole proprietorship has no legal existence apart from its owner, who is personally liable for its debts. For accounting, though, it is a separate entity. That boundary sorts every transaction into one of two kinds:\n\n- **Business activity:** revenue earned and the expenses incurred to earn it. These make up net income.\n- **Transactions with the owner:** withdrawals, often recorded in a drawing account, are distributions that reduce the owner's capital, and assets the owner moves into the business are investments that increase it. Neither is income or expense.\n\nPaying a personal bill from the business account is a withdrawal, even though the cash leaves the business, because the cost belongs to the owner.\n\nFor Brown Bear Landscaping:\n\n| Item | Treatment | Effect |\n|---|---|---|\n| Revenue, $300,000 | Business activity | Increases net income |\n| Business expenses, $135,000 | Business activity | Decreases net income |\n| Apartment rent, $9,000 | Withdrawal | Decreases capital |\n| Cash withdrawn, $40,000 | Withdrawal | Decreases capital |\n| Truck, $20,000 | Investment by owner | Increases capital |\n\nNet income is $300,000 - $135,000 = $165,000. Logan's capital rolls forward to $80,000 + $165,000 + $20,000 - $49,000 = $216,000. See [Economic Entity Versus Legal Entity](/far/introduction-and-conceptual-framework/conceptual-framework#economic-entity-versus-legal-entity).",
+      "followups": [
+        "What entry records Logan's cash withdrawal?",
+        "How do withdrawals compare with a corporation's dividends?",
+        "When is the economic entity wider than one company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00031.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items.** Revenue and business expenses go into net income. Anything personal to Logan, or moved between Logan and the business, is a transaction with the owner.\n2. **Revenue.** Landscaping services: $300,000.\n3. **Expenses.** Wages, fuel, and other business expenses: $135,000. The apartment rent is Logan's personal cost, so it is not a business expense.\n4. **Set aside the owner transactions.** The rent paid for Logan ($9,000) and the cash withdrawn ($40,000) are withdrawals, $49,000 in total. The $20,000 truck is an investment by the owner. The $80,000 opening capital is a balance, not an income item.\n5. **Compute net income.** $300,000 - $135,000 = $165,000.\n\nFor each item on the exam, ask whether it is the business earning revenue or spending to earn it, or the owner putting something in or taking something out. Only the first kind reaches net income.",
+      "followups": [
+        "What if Logan paid a business bill from personal funds?",
+        "Where do the $49,000 of withdrawals appear?",
+        "Does the truck increase the business's total assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00031.mcq-explain-choices": 1,
+    "MCQ-FAR-00031.mcq-concept": 1,
+    "MCQ-FAR-00031.mcq-steps": 1
+  }
+}

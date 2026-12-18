@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00820",
+  "hash": "eef5e0b2be8c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00820.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to assess whether the other tests still support the opinion. Under AU-C 585, the first step after learning of an omitted procedure is to assess how important the omission is to the firm's present ability to support the opinion it expressed.\n\n**Assess whether the other tests still support the opinion.** This is the answer. The team skipped the receivable confirmations, but it traced cash received in January and February, Year 2, to every large year-end account and found no exceptions. Customers paying those balances after year-end is strong evidence that the receivables existed. If the firm concludes that this evidence still supports the opinion, nothing more is required.\n\n**Send the confirmations now and dual date the report.** Two problems. Dual dating is for statements revised after the report date but before release, and this report was released six months ago with no revision. And the firm performs an omitted procedure only if the omission impairs its present ability to support the opinion, which it has not yet assessed and which the cash tests may answer.\n\n**Tell the bank not to rely on the report until confirmations are done.** Acting to prevent reliance is a response to a subsequently discovered fact that management will not address. Here there is no sign of misstatement at all, only a gap in the firm's own work that other evidence may fill.\n\n**Take no action, since an auditor need not review released work.** Half true. The auditor has no duty to look back over released engagements for omissions. But once it learns of one, as the inspection has shown it, it must assess what the omission means for its opinion.\n\nThe bank's reliance matters only if the assessment finds the opinion unsupported. Then the firm promptly performs the omitted procedure or alternative procedures.",
+      "followups": [
+        "What if no other procedure had covered receivables?",
+        "Why does tracing cash receipts support existence?",
+        "What if the bank no longer relied on the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00820.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an auditor does on learning, after the report release date, that a procedure it considered necessary was never performed.\n\nThe situation differs from a subsequently discovered fact. Nothing suggests the statements are wrong; the gap is in the auditor's own work. AU-C 585 (AS 2901 for issuers) covers it. The auditor has no duty to search released engagements for omissions, but once it learns of one, it works through these steps:\n\n1. **Assess** the importance of the omission to its present ability to support the opinion. Other procedures may compensate.\n2. If the omission **impairs** that ability and people rely, or are likely to rely, on the report, **promptly perform** the omitted procedure or alternative procedures.\n3. If that work reveals a fact that existed at the report date and would have affected the report, follow the requirements for subsequently discovered facts.\n4. If the procedures cannot be performed, consult legal counsel.\n\nThe chapter's own illustration fits Kodiak closely: when the team did not confirm receivables but traced cash received after year-end to the same accounts, the opinion may still be supported, and nothing more is needed. Kodiak's team traced January and February receipts to every large year-end account with no exceptions.\n\nSo the firm's first move is the assessment in step 1. Sending confirmations now, warning the bank, or doing nothing all skip it. See [Omitted Procedures Discovered After the Report Release Date](/aud/completing-the-audit-and-reporting/subsequent-events#omitted-procedures-discovered-after-the-report-release-date).",
+      "followups": [
+        "Which standard covers omitted procedures for issuers?",
+        "When must the firm consult legal counsel?",
+        "How is an omitted procedure different from a discovered fact?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00820.mcq-explain-choices": 1,
+    "MCQ-AUD-00820.mcq-concept": 1,
+    "MCQ-AUD-00820.mcq-remember": 1
+  }
+}

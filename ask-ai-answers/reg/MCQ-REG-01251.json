@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01251",
+  "hash": "8af21f050a93",
+  "answers": [
+    {
+      "id": "MCQ-REG-01251.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $210,000. A partner's outside basis includes a share of partnership liabilities, and the two kinds of debt are shared differently: recourse debt goes to the partners who bear the economic risk of loss, and nonrecourse debt is shared by all partners in proportion to profit shares.\n\n**$60,000.** This takes Lee's $20,000 of cash and his 10% share of the mortgage, $40,000, but leaves out the recourse loan. Lee is the only partner personally liable on it, so he bears all of the economic risk of loss, and all $150,000 belongs in his basis.\n\n**$75,000.** This shares both liabilities by profit shares: $20,000 + 10% × ($150,000 + $400,000) = $75,000. Profit shares are the rule only for nonrecourse debt. Recourse debt follows the risk of loss, which here sits entirely with Lee.\n\n**$210,000.** This is the answer: $20,000 of cash, plus the whole $150,000 recourse loan, plus 10% of the $400,000 nonrecourse mortgage, $40,000.\n\n**$570,000.** This gives Lee the whole mortgage as well as the recourse loan, as if the general partner took every liability. No partner is personally liable for nonrecourse debt, so the limited partners share it too, 90% of it here.\n\n| Liability | Rule | Lee's share |\n|---|---|---:|\n| Recourse bank loan, $150,000 | Partner who bears the risk of loss | $150,000 |\n| Nonrecourse mortgage, $400,000 | Profit shares, 10% | 40,000 |\n\nThe warehouse's $650,000 fair market value and the limited partners' $180,000 of contributions do not enter Lee's basis.",
+      "followups": [
+        "What if a limited partner guaranteed the recourse loan?",
+        "How much of the mortgage is in the limited partners' basis?",
+        "Does Lee's share of the mortgage count as amount at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01251.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how partnership debt gets into each partner's outside basis, and how that differs between general and limited partners.\n\nThe idea is that a partner's basis reflects what the partner has put in or could be made to pay. When the partnership borrows, each partner is treated as contributing money equal to his share of the new debt, so every partner's outside basis includes a share of partnership liabilities.\n\nThe rule splits the debt by who bears the risk:\n\n- **Recourse debt** is allocated to the partners who bear the economic risk of loss. That usually means the general partners, because limited partners are not personally liable.\n- **Nonrecourse debt**, which no partner is personally liable for, is generally shared by all partners, limited partners included, in proportion to their profit shares.\n\nApplied to Grizzly, Lee is the only general partner and the only partner liable on the $150,000 bank loan, so all of it is in his basis. The $400,000 mortgage is nonrecourse, so Lee takes his 10% profit share, $40,000, and the limited partners take the other 90%. With his $20,000 of cash, Lee's outside basis is $20,000 + $150,000 + $40,000 = $210,000.\n\nThe chapter's section on [Basis and liabilities](/reg/taxation-of-entities/limited-partnership#basis-and-liabilities) covers this split, and [Amount at risk](/reg/taxation-of-entities/limited-partnership#amount-at-risk) explains why basis from debt does not always mean deductible losses.",
+      "followups": [
+        "Why do limited partners share nonrecourse debt but not recourse debt?",
+        "What happens to Lee's basis when Grizzly repays the bank loan?",
+        "How does Lee's basis change if Grizzly earns income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01251.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with what Lee contributed.** Cash of $20,000.\n2. **Sort the liabilities.** The $150,000 bank loan is recourse, and only Lee is liable. The $400,000 mortgage is nonrecourse.\n3. **Allocate the recourse debt.** It goes to the partner who bears the economic risk of loss, which is Lee alone: $150,000.\n4. **Share the nonrecourse debt by profit shares.** Lee's share is 10% × $400,000 = $40,000.\n5. **Add it up.** $20,000 + $150,000 + $40,000 = $210,000.\n6. **Ignore the extra facts.** The warehouse's fair market value and the limited partners' contributions do not change Lee's basis.\n\nLee's outside basis is $210,000. On the exam, label each liability recourse or nonrecourse before you touch the percentages, because only nonrecourse debt follows profit shares.",
+      "followups": [
+        "What would a limited partner's basis include here?",
+        "How does a deemed distribution arise from paying down debt?",
+        "Would Lee's basis change if the mortgage were recourse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01251.mcq-explain-choices": 1,
+    "MCQ-REG-01251.mcq-concept": 1,
+    "MCQ-REG-01251.mcq-steps": 1
+  }
+}

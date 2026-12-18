@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00819",
+  "hash": "2e3a0e83a45c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00819.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,536. Taking the first RMD in December keeps both RMDs inside the 24% band and keeps the 2027 RMD at $21,000. Waiting stacks $41,800 into 2027, where $16,800 spills into the 32% bracket.\n\n**$1,280.** This holds the 2027 RMD at $21,000, so waiting would put $41,000 in 2027, $16,000 would spill over, and 8% × $16,000 = $1,280. But if Rory waits, the $20,000 is still in the IRA on December 31, 2026, so the 2027 RMD rises to $21,800. The extra $800 is taxed at 32%, and it exists only in the waiting plan.\n\n**$1,344.** This takes the 8-point rate difference on all $16,800 that would spill over: 8% × $16,800 = $1,344. That treats the extra $800 as if it were taxed at 24% in the December plan. It is not taxed in the December plan at all, because if Rory takes the first RMD in December, the $800 stays in the IRA. So the extra $800 costs its full 32%, not 8 points.\n\n**$1,536.** This is the answer. Taken in December, the RMDs cost 24% × $20,000 = $4,800 in 2026 and 24% × $21,000 = $5,040 in 2027, $9,840 in all. Delayed, $20,000 + $21,800 = $41,800 lands in 2027: 24% × $25,000 = $6,000 plus 32% × $16,800 = $5,376, or $11,376. The saving is $11,376 - $9,840 = $1,536.\n\n**$5,376.** This is the 32% tax on the $16,800 that would spill over in 2027, not the saving. In the December plan, $16,000 of that income is still taxed, at 24%, so the saving is the difference between the two plans' totals: $5,376 - 24% × $16,000 = $1,536.\n\nThe senior deduction and the lack of investment income are there to rule out other effects: Rory's MAGI is already past the senior deduction's phase-out, and with no investment income, more MAGI cannot add net investment income tax. Only the brackets matter.",
+      "followups": [
+        "Why is the 2027 RMD larger if Rory waits?",
+        "What happens if Rory misses the April 1 deadline?",
+        "Can Rory convert to a Roth IRA before taking the RMD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00819.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cost of delaying a first required minimum distribution.\n\nIn plain English, the first RMD gets a grace period: it may wait until April 1 of the next year. But the second RMD is still due by December 31 of that next year, so waiting puts two distributions in one year. Two distributions in one year can push income into a higher bracket, and the second RMD is a little larger, because it is figured on the account balance at the end of the first year, and a first RMD not yet taken is still in that balance.\n\nThe rules: RMDs start at 73 for people born from 1951 through 1959, so Rory, born in 1953, has a first RMD for 2026. Each RMD is the prior year-end balance divided by a life expectancy factor and is due by December 31; only the first may wait until April 1.\n\n| Rory's two plans | Take it in December 2026 | Wait until March 2027 |\n|---|---:|---:|\n| RMD income in 2026 | $20,000 | $0 |\n| RMD income in 2027 | $21,000 | $41,800 |\n| Taxed at 24% | $4,800 + $5,040 | $6,000 |\n| Taxed at 32% | $0 | $5,376 |\n| Total tax over two years | $9,840 | $11,376 |\n\nThe $1,536 saving has two parts. Waiting pushes $16,000 of RMD income from the 24% bracket into the 32% bracket, an 8-point cost of $1,280. And waiting creates $800 of extra 2027 RMD, taxed at 32%, or $256. Taking the first RMD in December leaves that $800 in the IRA, untaxed in these two years. $1,280 + $256 = $1,536.\n\nThe April 1 deadline is an option, not a requirement. Project both years before using it. See [Required Minimum Distributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#required-minimum-distributions).",
+      "followups": [
+        "When would waiting until April 1 actually make sense?",
+        "How would waiting affect a client still claiming the senior deduction?",
+        "When does someone born in 1960 start taking RMDs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00819.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the first RMD year.** Rory was born in 1953, so the applicable age is 73, reached in 2026. The 2026 RMD is the first, and it may wait until April 1, 2027.\n2. **Price the December plan.** 2026: 24% × $20,000 = $4,800. 2027: the RMD is $21,000, within the $25,000 taxed at 24%, so 24% × $21,000 = $5,040. Total: $4,800 + $5,040 = $9,840.\n3. **Use the right 2027 RMD for the waiting plan.** The $20,000 is still in the IRA on December 31, 2026, so the 2027 RMD is $21,800, not $21,000.\n4. **Price the waiting plan.** 2026: $0. 2027: $20,000 + $21,800 = $41,800. The first $25,000 costs 24% × $25,000 = $6,000, and the other $41,800 - $25,000 = $16,800 costs 32% × $16,800 = $5,376. Total: $11,376.\n5. **Subtract.** $11,376 - $9,840 = $1,536.\n6. **Check with the parts.** 8% × $16,000 = $1,280 for the bracket shift, plus 32% × $800 = $256 for the larger RMD: $1,536.\n\nAnswer: $1,536.\n\nWhen a question gives two different second-year RMDs, each plan takes its own. The delayed plan always uses the larger one.",
+      "followups": [
+        "What if the 32% bracket started after $45,000 instead?",
+        "How is each year's RMD amount figured?",
+        "Why doesn't the NIIT change with the extra income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00819.mcq-explain-choices": 1,
+    "MCQ-TCP-00819.mcq-concept": 1,
+    "MCQ-TCP-00819.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00377",
+  "hash": "75188e2ec307",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00377.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. With no agreement to prorate, the interim closing method applies, so Sam is allocated the income actually earned through June 30, and that income raises his basis before his gain is figured.\n\n**$5,000.** This gives Sam 25% of the full year's $100,000, $25,000, so his basis becomes $75,000 and his gain $80,000 - $75,000 = $5,000. Sam sold on June 30, and under an interim closing he shares only in what Kodiak earned through that date.\n\n**$15,000.** This is the answer. Sam's share of the January through June income is 25% × $60,000 = $15,000, which raises his outside basis from $50,000 to $65,000. His gain is $80,000 - $65,000 = $15,000, all capital because Kodiak has no hot assets.\n\n**$20,000.** This allocates Sam the second half's income instead: 25% × $40,000 = $10,000, for a basis of $60,000 and a gain of $20,000. The seller gets the results before the sale; the $10,000 from July through December belongs to Pat.\n\n**$30,000.** This uses Sam's January 1 basis: $80,000 - $50,000 = $30,000. The partnership's year closes for Sam on the sale date, and the income allocated to him for that part of the year increases his basis first.\n\nThe two $15,000 figures are a coincidence of these numbers: one is Sam's share of the income, and the other is his gain on the sale. He reports both, the first as ordinary income and the second as capital gain.",
+      "followups": [
+        "What would proration give Sam here?",
+        "What is Pat's outside basis at year-end?",
+        "What if Kodiak had inventory with built-in gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00377.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the year's income is split when a partner sells an interest, and how that split feeds into the seller's gain.\n\nWhen an interest changes hands during the year, the partnership's income for that year must be divided between the seller and the buyer. The default is the **interim closing of the books**: actual results before the sale go to the seller, and actual results after it to the buyer. The partners may agree to use **proration** instead, spreading the full year's results evenly by day.\n\nThe partnership's year closes for the seller on the date of the sale. The seller's share of income for that short year increases his outside basis, and only then is the gain on the sale figured.\n\n| Sam's computation | Amount |\n|---|---:|\n| Outside basis, January 1 | $50,000 |\n| Plus 25% × $60,000 earned through June 30 | 15,000 |\n| Outside basis at the sale | $65,000 |\n| Amount realized (cash; no liabilities) | $80,000 |\n| Gain on the sale | $15,000 |\n\nPat is allocated 25% × $40,000 = $10,000 for July through December. Sam's gain is all capital, because Kodiak has no unrealized receivables or inventory for §751 to reach. See [Allocating the Year's Income When an Interest Is Sold](/tcp/entity-tax-compliance/partnerships#allocating-the-years-income-when-an-interest-is-sold).",
+      "followups": [
+        "Who decides whether to use proration?",
+        "Does Kodiak's year close for the other partners too?",
+        "How would liabilities change Sam's amount realized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00377.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the method.** The partners did not agree to prorate, so the interim closing method applies.\n2. **Allocate Sam's income for the short year.** 25% × $60,000 earned January through June = $15,000.\n3. **Update his outside basis.** $50,000 + $15,000 = $65,000. He received no distributions.\n4. **Find the amount realized.** $80,000 of cash; Kodiak has no liabilities to add.\n5. **Compute the gain.** $80,000 - $65,000 = $15,000.\n6. **Decide its character.** No unrealized receivables or inventory, so none is ordinary under §751: $15,000 of capital gain.\n\nAnswer: $15,000.\n\nIn a sale question, bring the seller's basis up to the sale date before you subtract. The beginning-of-year basis is often planted among the choices.",
+      "followups": [
+        "What if Sam had received a $10,000 distribution in March?",
+        "What if the sale were on September 30?",
+        "What if Sam's share of liabilities were $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00377.mcq-explain-choices": 1,
+    "MCQ-TCP-00377.mcq-concept": 1,
+    "MCQ-TCP-00377.mcq-steps": 1
+  }
+}

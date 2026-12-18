@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00268",
+  "hash": "679f7f6fa897",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00268.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,200,000. Recorded revenue implies 550,000 units sold, but Panda could have had at most 490,000 units to sell, so 60,000 units × $120 = $7,200,000 of revenue could not have been earned.\n\n**$4,800,000.** This reverses the inventory change: it subtracts beginning inventory and adds ending inventory, 500,000 - 20,000 + 30,000 = 510,000 units available. The excess is then 550,000 - 510,000 = 40,000 units × $120 = $4,800,000. Beginning inventory adds to what could be sold, and ending inventory was not sold.\n\n**$6,000,000.** This compares recorded units with production capacity alone: 550,000 - 500,000 = 50,000 units × $120 = $6,000,000. It ignores the inventory change. Units that went into ending inventory could not also have been sold, and units on hand at the start could have been.\n\n**$7,200,000.** This is the answer. Units implied by revenue are $66,000,000 ÷ $120 = 550,000. The most units available to sell are 20,000 + 500,000 - 30,000 = 490,000. The excess is 550,000 - 490,000 = 60,000 units × $120 = $7,200,000.\n\n**$9,600,000.** This subtracts ending inventory but leaves out the 20,000 units on hand at the start of the year: 500,000 - 30,000 = 470,000 units available, and 550,000 - 470,000 = 80,000 units × $120 = $9,600,000. Beginning inventory was also available to sell.\n\nThe 35% gross margin is there to distract. The test works in units and selling prices, so cost does not enter.",
+      "followups": [
+        "What should the auditor do after finding this gap?",
+        "What other analytics point to fictitious sales?",
+        "Why can't Panda sell more units than it had?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00268.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests an analytical procedure that can expose fictitious sales: comparing the sales volume implied by recorded revenue with the entity's production capacity. An entity cannot sell more units than it could make or buy. If recorded revenue implies more units than were available, the excess is revenue that could not have been earned, a strong sign of fictitious sales.\n\nIt is one of two examples AU-C 240 gives for the third of the auditor's required steps: evaluating unusual or unexpected relationships found in analytical procedures, especially those involving revenue.\n\nThe units available to sell follow the usual inventory flow:\n\nBeginning inventory + units produced or bought - ending inventory = most units that could have been sold\n\nFor Panda, which makes one product at one plant and buys no finished goods:\n\n| Item | Units |\n|---|---|\n| Beginning finished goods | 20,000 |\n| Add maximum production | 500,000 |\n| Less ending finished goods | (30,000) |\n| Most units that could have been sold | 490,000 |\n| Units implied by revenue ($66,000,000 ÷ $120) | 550,000 |\n| Excess | 60,000 |\n\nThe excess, 60,000 units × $120 = $7,200,000, is revenue Panda could not have earned from units it was able to produce and sell. The gross margin is not needed. The auditor would treat the gap as a possible sign of fictitious sales and respond, for example, by confirming balances and terms with customers and testing sales recorded near year-end. See [Analytical Procedures That Point to Revenue Fraud](/aud/audit-planning-and-risk-assessment/fraud-risk#analytical-procedures-that-point-to-revenue-fraud).",
+      "followups": [
+        "How does days sales outstanding point to fictitious sales?",
+        "What does a December spike with January returns suggest?",
+        "Why is revenue a presumed fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00268.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the units implied by recorded revenue.** $66,000,000 ÷ $120 = 550,000 units.\n2. **Find the most units Panda could have sold.** Beginning inventory + maximum production - ending inventory = 20,000 + 500,000 - 30,000 = 490,000 units.\n3. **Compare.** 550,000 - 490,000 = 60,000 units more than Panda could have sold.\n4. **Convert the excess to revenue.** 60,000 × $120 = $7,200,000.\n5. **Set aside the gross margin.** The 35% margin concerns cost, and the test works in units and selling prices.\n\nRecorded revenue exceeds the most Panda could have earned by $7,200,000.\n\nOn the exam, write out the inventory flow before you subtract. Reversing the inventory change gives $4,800,000, leaving out beginning inventory gives $9,600,000, and ignoring inventory altogether gives $6,000,000.",
+      "followups": [
+        "What if ending inventory had been 10,000 units?",
+        "Would buying finished goods change the calculation?",
+        "How should the auditor respond to the 60,000-unit gap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00268.mcq-explain-choices": 1,
+    "MCQ-AUD-00268.mcq-concept": 1,
+    "MCQ-AUD-00268.mcq-steps": 1
+  }
+}

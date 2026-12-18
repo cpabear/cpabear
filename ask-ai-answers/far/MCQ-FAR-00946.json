@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00946",
+  "hash": "950153979b4d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00946.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000. A gain or loss on a sale is measured against book value at the sale date, after depreciation through that date. Grizzly depreciates through the month of sale, so the machine gets January through April, four months.\n\n**$0.** This takes a half year of depreciation, $3,000, as a half-year convention would. Accumulated depreciation would be $39,000 and book value $9,000, equal to the proceeds. Grizzly's policy gives the machine four months, or $2,000, not six.\n\n**$1,000.** This is the answer. Depreciation for January through April is $6,000 × 4/12 = $2,000, so accumulated depreciation at the sale date is $36,000 + $2,000 = $38,000. Book value is $48,000 - $38,000 = $10,000, and selling for $9,000 produces a $1,000 loss.\n\n**$1,500.** This stops depreciation at the end of March: $6,000 × 3/12 = $1,500, for a book value of $10,500 and a $1,500 loss. Grizzly's policy includes the month of sale, so April's $500 belongs in accumulated depreciation too.\n\n**$3,000.** This is the loss the ledger recorded. The disposal entry removed only the January 1 balance of $36,000, leaving a book value of $12,000, though $2,000 more had already been posted for January through April.\n\nThe ledger's entry left $2,000 in accumulated depreciation for a machine Grizzly no longer owns and overstated the loss by the same amount. One entry fixes both:\n\n```journal\nDec 31, Year 2\nDr. Accumulated depreciation[ca] 2,000\nCr. Loss on sale of equipment[lo] 2,000\n```",
+      "followups": [
+        "What if the machine had sold for $11,000?",
+        "How would this error show in the rollforward?",
+        "What if Grizzly used a half-year convention instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00946.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of work on a disposal: bring depreciation up to the sale date first, then compare the proceeds with the book value at that date.\n\nIn plain terms, an asset keeps being used, and depreciated, right up until it is sold. So the accumulated depreciation removed on the sale must include the current year's depreciation, not just the opening balance. Grizzly's policy is to depreciate through the month an asset is sold, so the April 30 sale gets four months.\n\n| | Amount |\n|---|---:|\n| Cost | $48,000 |\n| Accumulated depreciation, January 1 | 36,000 |\n| Depreciation, January to April ($6,000 × 4/12) | 2,000 |\n| Accumulated depreciation at the sale date | 38,000 |\n| Book value ($48,000 - $38,000) | 10,000 |\n| Proceeds | 9,000 |\n| Loss | $1,000 |\n\nThe ledger made a common error: the monthly depreciation was posted, but the disposal entry removed only the $36,000 January 1 balance. That left $2,000 in accumulated depreciation for an asset Grizzly no longer owns and inflated the loss to $3,000. The correction debits accumulated depreciation and credits the loss for $2,000, as the chapter's mixer example does in [Corrected Rollforward and Entries](/far/accounting-basics/reconciling-inventory-ppe-and-payables#corrected-rollforward-and-entries).\n\nSo the loss Grizzly should report is $1,000.",
+      "followups": [
+        "Why is the depreciation through April already in the ledger?",
+        "How did the mixer show the same error?",
+        "What would a gain on this sale look like?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00946.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the months of depreciation in Year 2.** Grizzly depreciates through the month of sale, so January through April: 4 months.\n2. **Compute Year 2 depreciation.** $6,000 × 4/12 = $2,000.\n3. **Find accumulated depreciation at the sale date.** $36,000 + $2,000 = $38,000.\n4. **Find book value.** $48,000 - $38,000 = $10,000.\n5. **Compare with the proceeds.** $9,000 - $10,000 = a $1,000 loss.\n6. **Correct the ledger.** It recorded a $3,000 loss, so the loss and accumulated depreciation are each reduced by $2,000.\n\nOn the exam, read the depreciation convention before you compute: \"through the month of sale,\" \"half-year,\" and \"to the end of the prior month\" give three different answers here.",
+      "followups": [
+        "What if the sale had been on July 31?",
+        "What entry should the disposal have been originally?",
+        "What if the proceeds had been $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00946.mcq-explain-choices": 1,
+    "MCQ-FAR-00946.mcq-concept": 1,
+    "MCQ-FAR-00946.mcq-steps": 1
+  }
+}

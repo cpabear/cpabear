@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01315",
+  "hash": "e626670ec304",
+  "answers": [
+    {
+      "id": "MCQ-REG-01315.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Bruin owns the cash, and Derek may only advise on grants. A gift to a donor-advised fund is a completed gift to the sponsoring organization, a public charity, which takes ownership and legal control of the assets.\n\n**Bruin owns the cash, and Derek may only advise.** This is the answer. Bruin, the sponsoring organization, holds the fund and has legal control over it. Derek keeps only the right to recommend which charities should receive grants and when. That is the trade-off for a deduction now, under the public charity limits.\n\n**Derek deducts the gift as the fund makes grants.** This ties the deduction to the fund's grants. Because the gift is complete when it is made, Derek deducts it in 2026, the year he gives the cash, even though the schools receive their grants in 2027 and 2028.\n\n**Derek's deduction is limited to 30% of AGI.** The 30% limit applies to cash given to a private nonoperating foundation. The sponsoring organization is a public charity, so the 60% limit applies: 60% × $250,000 = $150,000, well above the $40,000 gift.\n\n**Derek could deduct $1,000 while taking the standard deduction.** Starting in 2026, a taxpayer who takes the standard deduction may deduct up to $1,000 ($2,000 on a joint return) of cash gifts to public charities, but gifts to donor-advised funds do not count toward it. Derek gets a deduction for this gift only if he itemizes.",
+      "followups": [
+        "What if Derek wanted to control the grants himself?",
+        "How much could Derek deduct in 2026 if he itemizes?",
+        "Does the 0.5% floor apply to donor-advised fund gifts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01315.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a donor-advised fund works. The idea is simple: a donor takes a deduction now and recommends grants later, without the cost of creating a private foundation. The price is control.\n\nThe rule has three parts:\n\n1. **The gift is complete when made.** The donor gives cash or property to a fund held by a sponsoring organization, a public charity such as a community foundation. The sponsoring organization owns the assets and has legal control over them.\n2. **The donor keeps only an advisory role.** The donor may recommend which charities receive grants and when, but cannot direct them.\n3. **The deduction comes in the year of the gift,** under the higher limits for gifts to public charities (60% of AGI for cash), even if the fund makes its grants years later. Gifts to a donor-advised fund do not count toward the deduction for taxpayers who take the standard deduction.\n\nApplied to Derek: his $40,000 belongs to Bruin from December 2026, and his plan to steer grants to three schools is advice that Bruin may follow. He deducts the gift in 2026, if he itemizes, well within the 60% limit of $150,000. A donor who wants to direct the grants needs a private foundation, with its lower deduction limits, excise taxes, and minimum distributions.\n\nSee [Donor-advised funds](/reg/taxation-of-entities/tax-exempt-organizations#donor-advised-funds).",
+      "followups": [
+        "How does a private foundation give a donor more control?",
+        "What limit applies if Derek gives appreciated stock instead?",
+        "Who usually acts as a sponsoring organization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01315.mcq-explain-choices": 1,
+    "MCQ-REG-01315.mcq-concept": 1
+  }
+}

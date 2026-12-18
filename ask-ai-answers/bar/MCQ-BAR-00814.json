@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00814",
+  "hash": "752ebafdb3d3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00814.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $31,600,000. Ending net assets equal beginning net assets plus additions minus deductions: $30,000,000 + $5,700,000 - $4,100,000 = $31,600,000. The increase in accumulated plan benefits is not one of the deductions.\n\n**$29,900,000.** This also deducts the $1,700,000 of benefits accumulated: $31,600,000 - $1,700,000. That increase belongs to the plan's obligation, which is reported with accumulated plan benefits. The obligation never reduces net assets available for benefits.\n\n**$30,200,000.** This leaves out the $1,400,000 of unrealized appreciation, counting only the $600,000 realized: $31,600,000 - $1,400,000. Plan investments are reported at fair value, and net appreciation includes unrealized gains as well as realized ones.\n\n**$31,200,000.** This leaves out the $400,000 of employer contributions still receivable at year-end: $31,600,000 - $400,000. On the accrual basis, a contribution owed to the plan at year-end is an addition for the year and an asset at December 31.\n\n**$31,600,000.** This is the answer. Additions: $1,200,000 + $2,000,000 + $2,500,000 = $5,700,000. Deductions: $3,800,000 + $300,000 = $4,100,000. The net increase of $1,600,000 brings net assets to $31,600,000.",
+      "followups": [
+        "Where is the $1,700,000 of benefits accumulated reported?",
+        "How do benefits paid affect accumulated plan benefits?",
+        "What other items can appear among the additions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00814.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the statement of changes in net assets available for benefits, and keeping a defined benefit plan's two balances apart.\n\nThe idea: a defined benefit plan tracks two balances, and each has its own reconciliation.\n\n| Balance | What changes it |\n|---|---|\n| Net assets available for benefits | Additions (investment income, including net appreciation, and contributions) and deductions (benefits paid and administrative expenses) |\n| Accumulated plan benefits | Benefits accumulated, interest, plan amendments, changes in actuarial assumptions, and benefits paid |\n\nThe rule for the first balance: ending net assets = beginning net assets + additions - deductions. Additions are on the accrual basis, and net appreciation includes realized and unrealized gains. Benefits accumulated during the year change only the second balance. The two balances meet only when they are compared to show the funded status.\n\n| Kodiak Corp. Pension Plan, Year 2 | Amount |\n|---|---:|\n| Net assets available for benefits, January 1 | $30,000,000 |\n| Additions ($1,200,000 + $2,000,000 + $2,500,000) | 5,700,000 |\n| Deductions ($3,800,000 + $300,000) | (4,100,000) |\n| Net assets available for benefits, December 31 | $31,600,000 |\n\nThe full $2,000,000 of net appreciation counts, including the $1,400,000 unrealized, and the full $2,500,000 of employer contributions counts, including the $400,000 receivable. The $1,700,000 of benefits accumulated goes to the statement of changes in accumulated plan benefits. See [Statement of Changes in Net Assets Available for Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-changes-in-net-assets-available-for-benefits).",
+      "followups": [
+        "What items appear in the changes in accumulated plan benefits?",
+        "How is the funded status found from these statements?",
+        "Are participant contributions additions too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00814.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the additions.** Interest and dividends $1,200,000 + net appreciation $2,000,000 + employer contributions $2,500,000 = $5,700,000. Keep the unrealized appreciation and the receivable contributions in: both are part of the year's additions.\n2. **Total the deductions.** Benefits paid $3,800,000 + administrative expenses $300,000 = $4,100,000.\n3. **Set aside the obligation item.** The $1,700,000 of benefits accumulated increases accumulated plan benefits. It is not a deduction from net assets.\n4. **Roll forward.** $30,000,000 + $5,700,000 - $4,100,000 = $31,600,000.\n\nThe answer is $31,600,000.\n\nOn the exam, details in parentheses, like \"$1,400,000 of it unrealized\" and \"$400,000 of it receivable,\" invite you to strip part of an amount out. Under fair value and the accrual basis, the whole amount stays.",
+      "followups": [
+        "How would the statement of net assets show the receivable?",
+        "What if net appreciation were a net depreciation?",
+        "How does the obligation roll forward for the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00814.mcq-explain-choices": 1,
+    "MCQ-BAR-00814.mcq-concept": 1,
+    "MCQ-BAR-00814.mcq-steps": 1
+  }
+}

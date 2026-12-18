@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01058",
+  "hash": "c0d68e279b5f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01058.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is lending Alex $50,000 at a market rate of interest. A loan between a private foundation and a disqualified person is self-dealing whatever the interest rate, because self-dealing does not depend on the price.\n\n**Paying Jo a reasonable salary for managing its grants.** Jo is a foundation manager and so a disqualified person, but reasonable pay to a disqualified person for services the foundation needs is an exception to self-dealing. Only pay above a reasonable amount would be self-dealing.\n\n**Accepting a gift of debt-free stock from Alex.** The gift moves property into the foundation, not out of it. It is not a sale, exchange, or lease, not a loan, and not a use of the foundation's assets, so Alex gets nothing from the foundation.\n\n**Making a grant to a public food bank Alex suggested.** The grant goes to the food bank, which is not a disqualified person. Alex's suggestion does not turn it into a transaction between the foundation and Alex.\n\n**Lending Alex $50,000 at a market rate of interest.** This is the answer. Alex, a substantial contributor, is a disqualified person, and a loan between the foundation and a disqualified person is self-dealing. A market rate would matter under the excess benefit rules for public charities, but the self-dealing rules for private foundations ignore the price.\n\nThe consequence: Alex owes an initial tax of 10% of the amount involved, a foundation manager who knowingly took part owes 5%, up to $20,000 per act, and if the loan is not corrected, additional taxes of 200% and 50% follow.",
+      "followups": [
+        "Who is a disqualified person for a private foundation?",
+        "Is a sale to the foundation at fair value self-dealing?",
+        "What other excise taxes apply only to private foundations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01058.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the self-dealing rules for private foundations under §4941.\n\nThe idea: a private foundation is usually funded and controlled by one family or company, so the people who run it are tempted to deal with it on their own behalf. Instead of asking whether each deal was fair, which is hard to police, the Code bans most deals between the foundation and its insiders outright.\n\nThe rule: almost any transaction between a private foundation and a disqualified person is self-dealing, including a sale, exchange, or lease of property, a loan, or the use of the foundation's assets. Disqualified persons include substantial contributors, foundation managers, and members of their families. Self-dealing does not depend on the price, which is how it differs from an excess benefit transaction at a public charity. The main exception is reasonable pay for services the foundation needs. The disqualified person owes an initial tax of 10% of the amount involved, and a manager who knowingly took part owes 5%, up to $20,000 per act.\n\nApplied here: the loan to Alex, a substantial contributor, is self-dealing even at a market rate. Jo's reasonable salary is within the exception, the gift moves property into the foundation rather than out of it, and the grant goes to a public charity, which is not a disqualified person.\n\nThe rules and rates are in [Private Foundation Excise Taxes](/tcp/entity-tax-compliance/tax-exempt-organizations#private-foundation-excise-taxes).",
+      "followups": [
+        "How is a private foundation's investment income taxed?",
+        "What happens if the loan is not corrected?",
+        "How much must a private foundation distribute each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01058.mcq-explain-choices": 1,
+    "MCQ-TCP-01058.mcq-concept": 1
+  }
+}

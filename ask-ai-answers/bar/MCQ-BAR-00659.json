@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00659",
+  "hash": "e8eb47d9ee6d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00659.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $345,000. Under the current rate method, every revenue and expense, depreciation included, is translated at the weighted-average rate when it is recognized evenly. Net income in euros is €2,000,000 - €1,200,000 - €200,000 - €300,000 = €300,000.\n\n**$270,000.** This translates depreciation at the equipment's $1.40 historical rate, as the temporal method would: (€2,000,000 - €1,200,000 - €200,000) × $1.15 - €300,000 × $1.40 = $690,000 - $420,000 = $270,000. Historical rates for depreciation belong to remeasurement. Sun Bear's functional currency is the euro, so it is translated, and depreciation takes the average rate like any other expense.\n\n**$330,000.** This translates net income at the January 1 rate: €300,000 × $1.10 = $330,000. Revenues and expenses take the rates when they were recognized, and for items spread evenly over the year, the weighted average stands in for those rates.\n\n**$345,000.** This is the answer: €300,000 × $1.15 = $345,000. Line by line, the result is the same: revenues of $2,300,000, less cost of goods sold of $1,380,000, other operating expenses of $230,000, and depreciation of $345,000.\n\n**$360,000.** This translates net income at the year-end rate: €300,000 × $1.20 = $360,000. The year-end rate is for assets and liabilities, not for income statement items.\n\nThe $1.40 historical rate is there to distract. Under translation it is not used anywhere: the equipment itself appears in the balance sheet at the $1.20 year-end rate.",
+      "followups": [
+        "How would remeasurement translate Sun Bear's cost of goods sold?",
+        "Why is the equipment at the year-end rate on the balance sheet?",
+        "What if Sun Bear's sales were bunched into one season?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00659.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rate for income statement items under translation, and how it differs from remeasurement.\n\nThe idea: translation aims to show the subsidiary's results in dollars while keeping its financial relationships intact. If every income statement item takes the same rate, Sun Bear's margins in dollars match its margins in euros. Its net income is €300,000 on €2,000,000 of revenue, 15%, and in dollars it is $345,000 on $2,300,000, still 15%.\n\nThe rule: revenues and expenses are translated at the rates when they were recognized, and a weighted-average rate stands in when they occur evenly. That covers cost of goods sold and depreciation too. Only remeasurement ties those two to the historical rates of the related assets.\n\n| Item | Translation (current rate method) | Remeasurement (temporal method) |\n|---|---|---|\n| Revenues and most expenses | Weighted-average rate | Weighted-average rate |\n| Cost of goods sold and depreciation | Weighted-average rate | Historical rates of the related assets |\n| Equipment on the balance sheet | Year-end rate | Historical rate |\n| Exchange effect | OCI | Net income |\n\nSun Bear's functional currency is the euro, so the left column applies: €300,000 × $1.15 = $345,000. The $1.40 rate when the equipment was bought would matter only if Sun Bear were remeasured.",
+      "followups": [
+        "When would Sun Bear's statements be remeasured instead?",
+        "Why does translation keep margins and ratios intact?",
+        "Where does the gap from the year-end rate go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00659.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute net income in euros.** €2,000,000 - €1,200,000 - €200,000 - €300,000 = €300,000.\n2. **Pick the method.** The functional currency is the euro, Sun Bear's local currency, so its statements are translated under the current rate method.\n3. **Pick the rate.** Revenues and expenses were recognized evenly, so all of them, depreciation included, take the $1.15 weighted-average rate.\n4. **Translate.** €300,000 × $1.15 = $345,000.\n5. **Set aside the other rates.** The $1.10 January 1 rate and the $1.20 year-end rate do not apply to income items, and the $1.40 historical rate is used only under remeasurement.\n\nThe answer is $345,000.\n\nOn the exam, when every income statement item takes the same rate, translate net income in one multiplication. Split out only an item recognized on a single date, such as a gain on a sale.",
+      "followups": [
+        "What would depreciation be under the temporal method?",
+        "Which rate applies to Sun Bear's equipment at year-end?",
+        "How do I translate a gain recognized on one date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00659.mcq-explain-choices": 1,
+    "MCQ-BAR-00659.mcq-concept": 1,
+    "MCQ-BAR-00659.mcq-steps": 1
+  }
+}

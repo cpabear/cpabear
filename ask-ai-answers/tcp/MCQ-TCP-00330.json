@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00330",
+  "hash": "de6fb689653b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00330.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. Increases come first, then distributions, and losses come last, so the loss gets only the basis the distribution leaves.\n\n**$9,000.** This is the answer. The $4,000 of tax-exempt interest raises Sam's basis from $20,000 to $24,000. The $15,000 distribution is tax-free and reduces it to $9,000. The loss comes last and is limited to that $9,000; the other $30,000 - $9,000 = $21,000 is suspended until Sam has basis again.\n\n**$20,000.** This uses beginning basis with none of the year's adjustments. Tax-exempt income increases basis, and the distribution reduces it, before any loss is tested against basis.\n\n**$24,000.** This deducts the loss before the distribution. Distributions reduce basis before losses do, so the loss gets only what is left after the $15,000 comes out. Had the loss gone first, it would have used all $24,000 of basis, and the whole $15,000 distribution would have been capital gain.\n\n**$30,000.** This deducts the whole loss. A loss is limited to stock basis plus debt basis, and Sam has made no loans to Panda, so he has no debt basis.\n\nSam's full-time work in the business keeps the passive activity limit out of the way, and Panda's never having been a C corporation means the distribution has no AE&P layer. Neither changes the basis computation.",
+      "followups": [
+        "What happens to Sam's $21,000 suspended loss next year?",
+        "Would a loan from Sam to Panda change the answer?",
+        "Why do distributions come before losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00330.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis limitation on S corporation losses, and the order in which stock basis is adjusted.\n\nA shareholder can deduct a pass-through loss only up to his basis: stock basis first, then debt basis from loans he made directly to the corporation. Basis cannot go below zero, so when a year has both a distribution and a loss, the order decides how much of the loss is allowed:\n\n1. Increases: contributions and all income items, tax-exempt income included\n2. Distributions that are not dividends\n3. Nondeductible expenses\n4. Losses and deductions\n\nPutting distributions ahead of losses means a distribution is tested before the year's losses use up basis, so it stays tax-free when beginning basis and income cover it. The cost is that the loss gets only what is left.\n\n| Sam's stock basis | Amount |\n|---|---:|\n| Beginning | $20,000 |\n| Plus tax-exempt interest | 4,000 |\n| Less distribution | (15,000) |\n| Basis available for the loss | $9,000 |\n\nSam deducts $9,000 of the $30,000 loss, and his basis falls to zero. The other $21,000 is suspended and carries forward indefinitely until he has basis again. It is personal to Sam and would not pass to a buyer of his stock. See [Adjustments and Their Order](/tcp/entity-tax-compliance/s-corporations#adjustments-and-their-order).",
+      "followups": [
+        "How does debt basis come in after stock basis?",
+        "What other limits apply after the basis limit?",
+        "Can a buyer of Sam's stock use his suspended loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00330.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning stock basis.** $20,000. Sam has made no loans, so he has no debt basis.\n2. **Add income items.** Tax-exempt interest increases basis: $20,000 + $4,000 = $24,000.\n3. **Subtract the distribution.** Panda has never been a C corporation, so it has no AE&P, and the $15,000 is tax-free because basis covers it: $24,000 - $15,000 = $9,000.\n4. **Subtract nondeductible expenses.** There are none.\n5. **Apply the loss.** The $30,000 loss is limited to the $9,000 of basis left. Sam deducts $9,000, and his basis falls to zero.\n6. **Carry the rest forward.** $30,000 - $9,000 = $21,000 is suspended until Sam has basis again.\n\nAnswer: $9,000.\n\nWrite the four steps of the basis order in the margin before you start. Most wrong answers on these questions come from taking the loss before the distribution.",
+      "followups": [
+        "What if Panda's distribution had been $30,000?",
+        "What if Sam had lent Panda $10,000?",
+        "Is any of the $15,000 distribution taxable to Sam?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00330.mcq-explain-choices": 1,
+    "MCQ-TCP-00330.mcq-concept": 1,
+    "MCQ-TCP-00330.mcq-steps": 1
+  }
+}

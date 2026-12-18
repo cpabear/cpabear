@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01642",
+  "hash": "c165442b986e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01642.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Kodiak's bankruptcy is evidence of a condition that existed at year-end. Events up to the date of the auditor's report are good evidence about a year-end estimate when they reflect conditions that existed at the balance sheet date.\n\n**No evidence, since it came after year-end.** Timing alone does not rule an event out. One of the three ways to respond to an estimate is to obtain evidence from events up to the date of the auditor's report, and Kodiak's bankruptcy on February 10 comes before the March 6 report date.\n\n**A new condition that Bear discloses but does not record.** That is the treatment for a customer that was healthy at year-end and failed because of something that happened later, such as a fire in January. Kodiak had been paying more than 120 days late since the spring and had its credit rating cut twice. Its problems existed at December 31.\n\n**A reason to dual-date the report.** Dual dating applies to an event that occurs after the original date of the auditor's report. The bankruptcy comes before the report date, and the issue is what it says about the year-end allowance, not how to date the report.\n\n**Evidence of a condition that existed at year-end.** This is the answer. The bankruptcy confirms what the late payments and credit downgrades already showed: Kodiak was failing at December 31. Bear's allowance applied only its usual loss rate to the $90,000 balance, so the auditor evaluates whether the allowance was understated and should be increased.\n\nThe test to remember: does the later event confirm a year-end condition, or reflect a new one?",
+      "followups": [
+        "How would a January fire at Kodiak change the answer?",
+        "Which estimates get little help from events after year-end?",
+        "Is a February price drop evidence about year-end fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01642.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first way to respond to an estimate, using events after year-end, and the test for whether a later event says anything about the year-end amount.\n\nThe idea: sometimes the answer to an estimate arrives before the audit ends. If a customer's fate becomes clear in February, the auditor may learn what the December 31 allowance should have been, but only if the event reflects something that was already true at year-end.\n\nThe rule: events up to the date of the auditor's report are good evidence about an estimate when they are expected to happen in that window and when they reflect conditions that existed at the balance sheet date. The auditor asks whether a later event confirms a year-end condition or reflects a new one. A customer that was paying on time and failed after a fire in January reflects a new condition, which Bear might disclose but would not record. A customer that had been sliding toward bankruptcy all year confirms a year-end condition.\n\nKodiak is the second kind. It had been more than 120 days late since the spring, and its credit rating was cut twice during Year 1. Its bankruptcy on February 10, before the March 6 report date, is evidence about the year-end allowance. Since Bear applied only its usual loss rate to the $90,000 balance, the auditor evaluates whether the allowance was understated.\n\nSee [Using Events After Year-End](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#using-events-after-year-end).",
+      "followups": [
+        "Why don't later events help much with pension estimates?",
+        "Do January collections count as evidence about the allowance?",
+        "How does a retrospective review differ from this approach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01642.mcq-explain-choices": 1,
+    "MCQ-AUD-01642.mcq-concept": 1
+  }
+}

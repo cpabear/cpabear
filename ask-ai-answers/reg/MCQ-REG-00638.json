@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00638",
+  "hash": "d0c4706db14c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00638.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. Only the contributions Hugo made himself are an adjustment to income. The $3,000 his employer put in, shown in box 12 with code W, was already left out of his box 1 wages.\n\n**$5,000.** This is the answer. Form 5498-SA shows $8,000 of contributions, but $3,000 of it came from the employer, so Hugo deposited $8,000 - $3,000 = $5,000 from the couple's checking account. Total contributions of $8,000 are within the $8,750 family limit, so all $5,000 is deductible on Form 8889 and Schedule 1.\n\n**$5,750.** This deducts the room left under the limit after the employer's contribution: $8,750 - $3,000 = $5,750. The limit is a ceiling, not a deduction. Hugo can deduct only what he actually put in, and he put in $5,000.\n\n**$8,000.** This is the draft's figure, the total from Form 5498-SA. It counts the employer's $3,000 twice: once by leaving it out of wages and again as a deduction. The trustee reports every contribution to the account, whoever made it, so the 5498-SA total cannot go to Schedule 1 until the code W amount comes out.\n\n**$8,750.** This deducts the annual family limit. The limit caps what Hugo and his employer may contribute together. The deduction is the part Hugo contributed himself, within that cap.\n\nThe correction lowers the HSA deduction on Schedule 1 by $8,000 - $5,000 = $3,000, which raises AGI by the same amount.",
+      "followups": [
+        "Does the employer's $3,000 count toward the family limit?",
+        "How are 401(k) deferrals in box 12 treated?",
+        "Which deductions change when AGI rises by $3,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00638.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an HSA contribution reaches the return, which depends on who made it.\n\nIn plain English, an HSA contribution gets its tax break once. Money the employer puts in never shows up in taxable wages, so it is already tax free. Money the employee deposits himself comes from after-tax pay, so he gets the break through a deduction.\n\n| Who contributed | How it is kept out of income | Where it shows |\n|---|---|---|\n| Employer, including pretax contributions through a cafeteria plan | Left out of box 1 wages | Form W-2, box 12, code W |\n| The taxpayer, from his own funds | Deducted as an adjustment to income | Form 8889 and Schedule 1 |\n\nBoth kinds count toward the annual limit, $8,750 for family coverage in 2026, but only the second is deducted.\n\nThe trap in a review is Form 5498-SA. The trustee reports every contribution to the account, so its $8,000 includes the employer's $3,000. A preparer who copies that total to Form 8889 deducts the employer's money a second time. The reviewer ties box 12, code W, to the 5498-SA and deducts only the difference: $8,000 - $3,000 = $5,000. The $8,000 total is under the $8,750 limit, so nothing is excess, and the deduction is $5,000.\n\nThe chapter's Exercise 1 has the same error with Owen's HSA, in Message 5 of the [Solution](/reg/taxation-of-individuals/reviewing-form-1040#solution).",
+      "followups": [
+        "Why aren't employer HSA contributions included in box 1 wages?",
+        "What if the total contributions had exceeded $8,750?",
+        "Where does the HSA deduction appear on Form 1040?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00638.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total contributions.** Form 5498-SA shows $8,000 for 2026.\n2. **Find the employer's part.** Form W-2, box 12, code W shows $3,000. It was excluded from Hugo's box 1 wages, so it is already out of income.\n3. **Find Hugo's own contributions.** $8,000 - $3,000 = $5,000, the amount he deposited from the couple's checking account.\n4. **Test the total against the limit.** $8,000 ≤ $8,750, the family limit, so there is no excess contribution to cut back.\n5. **Deduct Hugo's own part.** The HSA deduction is $5,000.\n6. **Measure the correction.** Schedule 1 falls from $8,000 to $5,000, so adjustments decrease $3,000 and AGI rises $3,000.\n\nThe answer is $5,000.\n\nOn the exam, whenever a Form W-2 shows code W, subtract it from the Form 5498-SA total before deducting anything, then check the total against the limit.",
+      "followups": [
+        "What did Message 5 find on Owen's return?",
+        "Why does Form 5498-SA include the employer's contribution?",
+        "Does this correction change the couple's medical expense floor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00638.mcq-explain-choices": 1,
+    "MCQ-REG-00638.mcq-concept": 1,
+    "MCQ-REG-00638.mcq-steps": 1
+  }
+}

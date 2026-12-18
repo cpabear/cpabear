@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00238",
+  "hash": "4d14ca09bd7d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00238.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an inquiry of Panda's in-house legal counsel. Lawsuits, compliance with permits, and the meaning of contract terms are legal matters, and in-house counsel is the person in the entity placed to know about them.\n\n**An inquiry of Panda's internal audit staff.** Internal audit can tell the auditor about its work on the design and effectiveness of internal control and whether management has responded to its findings. It is not the source for pending litigation or for what a joint venture agreement means.\n\n**An inquiry of Panda's sales and marketing staff.** Sales and marketing personnel know about changes in marketing strategies, sales trends, and contractual arrangements with customers. Lawsuits, permits, and a joint venture with a supplier are outside what they would know.\n\n**An inquiry of Panda's information systems staff.** IT personnel can describe system changes, system or control failures, and other risks arising from IT. They are not the source for legal matters.\n\n**An inquiry of Panda's in-house legal counsel.** This is the answer. The guidance in AU-C 315 describes in-house counsel as placed to know about litigation, compliance with laws and regulations, known or suspected fraud, warranties, post-sale obligations, arrangements such as joint ventures, and the meaning of contract terms. Pending lawsuits, environmental permits, and the joint venture agreement all fall on that list.\n\nThe CFO's answers explain why the auditor keeps asking. Management prepares the statements, so its answers are not independent of what the auditor is testing, and others in the entity often know things management does not mention.",
+      "followups": [
+        "What might those charged with governance tell the auditor?",
+        "Why aren't management's answers enough on their own?",
+        "Who knows whether unusual transactions use proper accounting policies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00238.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests inquiries beyond management. Management prepares the financial statements, so its answers are not independent of what the auditor is testing, and people elsewhere in the entity often know things management does not mention. The auditor therefore also directs inquiries to others in the entity who may have information that helps identify risks of material misstatement.\n\nThe guidance in AU-C 315 describes what each group is placed to know:\n\n| Whom to ask | What they may know |\n|---|---|\n| Those charged with governance | The environment in which the statements are prepared |\n| Internal audit | Its work on internal control, and management's response to its findings |\n| Employees who handle complex or unusual transactions | Whether the accounting policies applied to them are appropriate |\n| In-house legal counsel | Litigation, compliance with laws and regulations, joint ventures and other arrangements, the meaning of contract terms |\n| Marketing or sales personnel | Marketing strategies, sales trends, contractual arrangements with customers |\n| IT personnel | System changes, system or control failures, other IT risks |\n\nThe skill is matching the topic to the person. Panda's auditor wants three things: pending lawsuits (litigation), compliance with environmental permits (laws and regulations), and the meaning of a joint venture agreement (arrangements and contract terms). All three are on in-house counsel's row, so an inquiry of Panda's in-house legal counsel is most likely to provide the information. See [Inquiries Beyond Management](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#inquiries-beyond-management).",
+      "followups": [
+        "What did Polar's sales director reveal in the chapter's example?",
+        "How could a sales employee reveal a revenue risk?",
+        "Should the auditor ask IT staff about system changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00238.mcq-explain-choices": 1,
+    "MCQ-AUD-00238.mcq-concept": 1,
+    "MCQ-AUD-00238.mcq-remember": 1
+  }
+}

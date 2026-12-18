@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00971",
+  "hash": "4caf8765b4c1",
+  "answers": [
+    {
+      "id": "MCQ-REG-00971.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is farm products; equipment. Article 9 classifies goods by how the debtor uses or holds them, and the debtor here is a farmer.\n\n**Inventory; equipment.** The combine half is right, but the wheat is not inventory. Inventory is goods held for sale or lease or used up in a business, and wheat in a grain dealer's warehouse would be inventory. Crops held by the farmer who grew them, in a farming operation, are farm products instead, even while the farmer holds them for sale.\n\n**Farm products; farm products.** The wheat half is right, but farm products are crops, livestock, and their unmanufactured products. A combine is a machine, not a product of farming. Goods used in the debtor's business that fit no other class are equipment.\n\n**Farm products; equipment.** This is the answer. Ben's harvested wheat is a crop held in his farming operation, so it is farm products. The combine is used in his farming business, so it is equipment.\n\n**Inventory; farm products.** This gets both halves wrong. The wheat is farm products, not inventory, and the combine, which is not a crop, livestock, or a product of them, is equipment, not farm products.\n\nThe class matters later in the chapter, for example in deciding whether a purchase money security interest is perfected automatically and which priority exception applies, so work it out from the debtor's use every time.",
+      "followups": [
+        "When would the wheat become inventory?",
+        "Would a combine on a dealer's lot be equipment?",
+        "Why does the collateral's class matter for a PMSI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00971.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how Article 9 classifies goods used as collateral.\n\nThe idea: the same item can be different kinds of collateral in different hands, so Article 9 looks at the debtor, not the item. What matters is how this debtor uses or holds the goods.\n\nThe rule: goods fall into four classes.\n\n- **Consumer goods:** used mainly for personal, family, or household purposes.\n- **Inventory:** held for sale or lease, or as raw materials, work in process, or materials used up in a business.\n- **Farm products:** crops, livestock, or their unmanufactured products, held in a farming operation.\n- **Equipment:** goods used in any other way, typically in a business.\n\nApplied here: Ben is a farmer, and the wheat is a crop he grew and harvested, so it is farm products. That stays true while it sits in his bins waiting to be sold: goods held for sale are inventory only when they are not farm products in the hands of a farming operation. Once a grain dealer buys the wheat to resell, it becomes the dealer's inventory. The combine is used in Ben's farming business and fits none of the other classes, so it is equipment.\n\nThe chapter's sofa example in [Classifying Collateral](/reg/business-law/debtor-creditor-relationships#classifying-collateral) shows the same item changing class with its owner.",
+      "followups": [
+        "Is a PMSI in farm products perfected automatically?",
+        "How would a dealer classify combines on its lot?",
+        "What makes goods consumer goods instead of equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00971.mcq-explain-choices": 1,
+    "MCQ-REG-00971.mcq-concept": 1
+  }
+}

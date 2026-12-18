@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00398",
+  "hash": "979823a859ec",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00398.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reliable suppliers with short, dependable lead times. Just-in-time holds very little inventory, so it works only when goods arrive on time, every time, on short notice.\n\n**Large discounts from suppliers for buying in bulk.** Bulk discounts reward large, infrequent orders, the opposite of just-in-time's frequent small deliveries. Moving to just-in-time would mean giving them up, so they are a cost of the change, not a reason for it.\n\n**Reliable suppliers with short, dependable lead times.** This is the answer. With almost no inventory on hand, a late delivery stops sales. Reliable suppliers and short lead times are what just-in-time needs most, along with predictable demand and close information sharing.\n\n**Customer demand that swings widely and unpredictably.** Just-in-time needs predictable demand. Wide, unpredictable swings would cause stockouts unless Sun Bear held safety stock, the very inventory just-in-time is meant to eliminate.\n\n**Ample warehouse space already paid for and unused.** Space that costs nothing extra lowers the cost of holding inventory. Just-in-time's main benefit is lower holding costs, so cheap storage weakens the case for it.\n\nEach wrong choice describes a condition that favors holding more inventory, not less.",
+      "followups": [
+        "How would Sun Bear price the change in dollars?",
+        "What are just-in-time's main risks?",
+        "How does a lower cost per order support just-in-time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00398.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the conditions that make just-in-time work.\n\nJust-in-time aims to receive goods only as they are needed, so the company holds very little inventory. Its payoff is lower holding costs: less money tied up, and less storage, insurance, and shrinkage. Its price is higher ordering costs and more exposure to supply disruptions, since there is almost no buffer when something goes wrong.\n\nThe chapter lists what just-in-time needs: reliable suppliers, predictable demand, short lead times, and close information sharing. Any condition that raises the value of holding inventory, or lowers its cost, weakens the case:\n\n| Condition | Effect on the case for just-in-time |\n|---|---|\n| Reliable suppliers, short lead times | Supports it |\n| Bulk purchase discounts | Weakens it: they reward large orders |\n| Volatile, unpredictable demand | Weakens it: it calls for safety stock |\n| Unused, already-paid-for warehouse space | Weakens it: holding is cheap |\n\nFor Sun Bear, the one condition that supports the change is reliable suppliers with short, dependable lead times, because without them a late delivery would leave it with no bicycles to sell. See [Just-in-Time](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#just-in-time).",
+      "followups": [
+        "How does just-in-time change ordering costs?",
+        "What happens if a key supplier fails?",
+        "Does just-in-time shorten the cash conversion cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00398.mcq-explain-choices": 1,
+    "MCQ-BAR-00398.mcq-concept": 1,
+    "MCQ-BAR-00398.mcq-remember": 1
+  }
+}

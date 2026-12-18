@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01004",
+  "hash": "b38f092284c7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01004.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $10,000. Outside basis takes the year's increases first and the distributions after them, and a partner's basis in distributed property is limited to the outside basis left after cash.\n\n**$0; $10,000.** This is the answer. Sarah's $25,000 share of income raises her basis from $20,000 to $45,000. The $35,000 of cash leaves $10,000, so there is no gain, and the land takes the lesser of Grizzly's $18,000 basis or her remaining $10,000.\n\n**$0; $18,000.** This gets the gain right but carries over Grizzly's basis in the land. In a nonliquidating distribution, the land takes the lesser of the partnership's basis or the partner's outside basis left after cash, and Sarah has only $10,000 left. The $8,000 of Grizzly's basis that she cannot take is lost to her, though a §754 election would let Grizzly add it to its remaining property.\n\n**$15,000; $0.** This subtracts both distributions from the January 1 basis of $20,000 before adding the year's income. The $35,000 of cash exceeds $20,000 by $15,000, and nothing is left for the land. The increases come first, so the income is added before any distribution.\n\n**$15,000; $18,000.** This treats the June advance as if it reduced the January 1 basis on the day it was paid, then adds the income, leaving $25,000 for the land. An advance against a partner's share of the year's income is treated as made at year end, after the income, so the cash is measured against $45,000.\n\nThe land's $30,000 FMV does not enter the computation. Its $20,000 of appreciation above Sarah's $10,000 basis will be taxed when she sells it.",
+      "followups": [
+        "What if Sarah's share of income had been only $10,000?",
+        "Does Grizzly recognize gain on distributing the appreciated land?",
+        "How would a decrease in liabilities affect this distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01004.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order of basis adjustments in a year with both income and distributions, and the limit on the basis of distributed property. The idea: a partnership's income for the year belongs to the partner before any of it is paid out, so it is counted first. A cash draw during the year is usually just the partner taking out income already earned, not a return of more than the partner has invested.\n\nThe rules:\n\n- **Order:** apply the increases first, then distributions, then losses. An advance against the year's income is treated as a distribution at year end.\n- **Cash:** gain only if cash exceeds outside basis.\n- **Property:** the partner's basis is the lesser of the partnership's inside basis or the partner's outside basis remaining after cash, with no gain or loss.\n\nSarah starts at $20,000 and adds her $25,000 share of income, for $45,000. The $35,000 cash draw comes next and is less than that, so there is no gain, and $10,000 is left. The land then takes the lesser of $18,000 or $10,000, so $10,000, and her outside basis falls to zero. Had the cash been measured against her January 1 basis, she would have reported $15,000 of gain on cash that the year's income covered.\n\nSee [Nonliquidating Distributions](/tcp/entity-tax-compliance/partnerships#nonliquidating-distributions) and [What Changes Outside Basis](/tcp/entity-tax-compliance/partnerships#what-changes-outside-basis).",
+      "followups": [
+        "What if Grizzly also distributed inventory to Sarah?",
+        "Can a nonliquidating distribution ever produce a loss?",
+        "What does §734(b) do with the land's lost basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01004.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with January 1 basis.** $20,000.\n2. **Add the year's income first.** $20,000 + $25,000 = $45,000.\n3. **Subtract the cash.** $45,000 - $35,000 = $10,000. The cash does not exceed basis, so the gain is $0.\n4. **Assign basis to the land.** The lesser of Grizzly's $18,000 or Sarah's remaining $10,000: $10,000.\n5. **Find the ending outside basis.** $10,000 - $10,000 = $0.\n\nThe answer is $0; $10,000. On the exam, add the year's income before testing distributions for gain, and take cash out before property.",
+      "followups": [
+        "What would Sarah's gain be if she later sold the land?",
+        "What if the land's inside basis were $8,000?",
+        "Would a loss for the year come before the distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01004.mcq-explain-choices": 1,
+    "MCQ-TCP-01004.mcq-concept": 1,
+    "MCQ-TCP-01004.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01834",
+  "hash": "866854ab0977",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01834.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to compile the forecast and disclose the lack of independence in the report. A compilation of prospective financial information gives no assurance, so it does not require independence, but the report must disclose the lack of it.\n\n**Decline, because a compilation requires independence.** Independence is required in every examination, review, and agreed-upon procedures engagement. A compilation of prospective financial information is none of these: since SSARS 23 it is an SSARS engagement under AR-C 80, and the accountant need not be independent.\n\n**Compile it, with no mention of independence in the report.** The CPA may compile, but leaving independence out of the report is the mistake. When the accountant is not independent, the compilation report discloses that fact.\n\n**Examine it and disclose the lack of independence in the report.** An examination gives reasonable assurance and always requires independence. Disclosing a lack of independence does not cure it; disclosure works only in a compilation, which gives no assurance.\n\n**Compile it and disclose the lack of independence in the report.** This is the answer. The spouse's interest in Polar impairs the CPA's independence, which rules out an examination, but the CPA may still compile the forecast and disclose the lack of independence.\n\nBecause the forecast includes the summary of significant assumptions, nothing in its presentation bars the report. The report will also state, as every compilation report on prospective information does, that the forecasted results may not be achieved and that the CPA assumes no responsibility to update the report for events and circumstances after its date.",
+      "followups": [
+        "What must a forecast include before a compilation report is issued?",
+        "Which standards govern compiling prospective financial statements?",
+        "Could the CPA perform agreed-upon procedures on the forecast instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01834.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who may compile prospective financial statements and what the report says when the accountant is not independent.\n\nThe idea: independence matters when a CPA gives assurance, because users rely on the CPA's objectivity. A compilation gives no assurance at all, so a CPA who is not independent may still do one, as long as readers are told.\n\nThe rule: the compilation option for prospective statements is not an attestation engagement. SSARS 23 moved it into AR-C 80, alongside compilations of historical statements. A compilation of a forecast or projection gives no assurance, and the accountant need not be independent, although a lack of independence is disclosed in the report. Examinations, reviews, and agreed-upon procedures, by contrast, always require independence.\n\nApplied to Polar: the spouse's 10% interest impairs the CPA's independence. That rules out an examination of the forecast, but the CPA may compile it and disclose the lack of independence. The forecast has its summary of significant assumptions, which must be there before any compilation report on prospective information is issued. The report also states that the forecasted results may not be achieved and that the CPA assumes no responsibility to update the report.\n\nSee [Compiling Prospective Financial Statements](/aud/attestation-and-review-engagements/attestation-engagements#compiling-prospective-financial-statements) for the report's added statements and its presentation requirements.",
+      "followups": [
+        "What two statements does a prospective compilation report add?",
+        "What if the forecast left out its significant assumptions?",
+        "Does compiling a projection have extra requirements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01834.mcq-explain-choices": 1,
+    "MCQ-AUD-01834.mcq-concept": 1
+  }
+}

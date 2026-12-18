@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01441",
+  "hash": "1a15cceae7a3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01441.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the market expects Bear to grow faster. With the same EPS and the same dividend, the only difference between the two companies is the price investors pay, and a higher price per dollar of earnings usually reflects expected growth.\n\n**The market expects Bear to grow faster.** Bear's P/E ratio is $50 ÷ $2.00 = 25.0, and Polar's is $20 ÷ $2.00 = 10.0. Investors pay $25 for each dollar of Bear's current earnings, which makes sense when they expect those earnings to grow.\n\n**Bear's payout ratio is higher.** The payout ratio is dividends per share ÷ EPS, and it is $0.60 ÷ $2.00 = 30% for both companies. The share price does not enter the payout ratio at all, so it cannot explain the difference.\n\n**Bear's dividend yield is higher.** The yield divides the dividend by the price, so the same $0.60 on a higher price gives a lower yield: $0.60 ÷ $50 = 1.2% for Bear and $0.60 ÷ $20 = 3.0% for Polar. A company with a high P/E usually has the lower yield, as Bear does here.\n\n**Bear's stock is cheaper relative to earnings.** This reads the P/E ratio upside down. A P/E of 25.0 means Bear's stock costs more per dollar of earnings than Polar's at 10.0.\n\n| Ratio | Bear | Polar |\n|---|---:|---:|\n| P/E ratio | 25.0 | 10.0 |\n| Dividend payout ratio | 30% | 30% |\n| Dividend yield | 1.2% | 3.0% |",
+      "followups": [
+        "How is dividend yield related to payout and P/E?",
+        "What does a low P/E ratio usually suggest?",
+        "How is EPS computed when there is preferred stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01441.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the price-to-earnings (P/E) ratio and what it says about investors' expectations. The P/E tells you how much investors pay for each dollar of a company's current earnings. When they pay a lot, it is usually because they expect earnings to grow.\n\nThe rule: P/E ratio = market price per common share ÷ earnings per share. Two related market ratios use the same pieces:\n\n- Dividend payout ratio = dividends per share ÷ EPS, with no price involved.\n- Dividend yield = dividends per share ÷ market price, with no earnings involved. It equals the payout ratio ÷ the P/E ratio.\n\nApplied to Bear and Polar: both earn $2.00 a share and pay $0.60, so both pay out 30%. The prices differ, so the P/E ratios differ: $50 ÷ $2.00 = 25.0 for Bear and $20 ÷ $2.00 = 10.0 for Polar. Since current earnings and dividends are identical, the gap reflects what the market expects next, and a high P/E usually signals expected growth. Bear's yield, 30% ÷ 25.0 = 1.2%, is lower than Polar's 30% ÷ 10.0 = 3.0%, the usual pattern for a high-P/E company.\n\nSee [Price-to-Earnings (P/E) Ratio](/far/specialized-reporting/financial-ratio-analysis#price-to-earnings-pe-ratio) and [Dividend Yield](/far/specialized-reporting/financial-ratio-analysis#dividend-yield) in the chapter.",
+      "followups": [
+        "What would Bear's P/E be if its price fell to $40?",
+        "Why does a mature company usually have a higher yield?",
+        "How do preferred dividends affect EPS and P/E?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01441.mcq-explain-choices": 1,
+    "MCQ-FAR-01441.mcq-concept": 1,
+    "MCQ-FAR-01441.mcq-remember": 1
+  }
+}

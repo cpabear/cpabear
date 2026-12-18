@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00876",
+  "hash": "7605e79618ca",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00876.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the group report states the portion of the group the other firm audited. Making reference divides responsibility, and the report tells readers how much of the group the other firm's audit covers.\n\n**The other firm becomes a member of the engagement team.** That describes a component auditor the group auditor involves in the group audit. A referred-to auditor is not part of the engagement team, because the group auditor relies on its separate report instead of directing its work.\n\n**The group opinion is qualified because responsibility is divided.** Making reference divides responsibility, but it is not a modification of the opinion. The opinion on Kodiak's consolidated statements can still be unmodified.\n\n**The group report states the portion the other firm audited.** This is the answer. The report says that Cub's financial statements were audited by other auditors and indicates the magnitude of that portion of the group, for example as a percentage of total assets and revenues.\n\n**The group report names the other firm, whether or not it consents.** A referred-to auditor is not named unless that firm agrees and its report is presented together with the group auditor's report.\n\nBefore making reference, Honeycomb confirms that the other firm is independent and competent, that its report is not restricted as to use, and that its audit was performed under standards that permit reference, such as GAAS. Cub's audit under GAAS meets the last of these.",
+      "followups": [
+        "What changes if Honeycomb involves the other firm instead?",
+        "When may the group report name the other firm?",
+        "Which standards besides GAAS permit making reference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00876.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two ways a group auditor for a nonissuer can treat another firm's work under SAS 149.\n\n| | Involve the firm as a component auditor | Make reference to it as a referred-to auditor |\n|---|---|---|\n| On the engagement team? | Yes | No |\n| Group auditor's role | Directs, supervises, and reviews its work | Relies on its separate audit report |\n| Group report mentions it? | No | Yes: other auditors audited the component, and the portion of the group it represents |\n| Responsibility | The group engagement partner takes all of it | Divided, which is not a modification of the opinion |\n\nWhen the group auditor makes reference, the report does not name the other firm unless that firm agrees and its report is presented with the group auditor's. Before making reference, the group auditor confirms that the referred-to auditor is independent and competent, that its report is not restricted as to use, and that its audit followed standards that permit reference, such as GAAS or PCAOB standards.\n\nHoneycomb chose to make reference to the other firm's report on Cub rather than involve the firm in the group audit. So the other firm is not on the engagement team, the opinion is not qualified on that account, and the firm is not named without its consent. What the report does is state that other auditors audited Cub and indicate the portion of the group Cub represents, such as its share of total assets and revenues. See [Nonissuers Under SAS 149](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149).",
+      "followups": [
+        "What does the group auditor check before making reference?",
+        "Who is responsible for the group auditor's report?",
+        "What did the old AU-C 600 call the no-reference approach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00876.mcq-explain-choices": 1,
+    "MCQ-AUD-00876.mcq-concept": 1,
+    "MCQ-AUD-00876.mcq-remember": 1
+  }
+}

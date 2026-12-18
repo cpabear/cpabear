@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00690",
+  "hash": "751be7f912f3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00690.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is examining Grizzly's payment of the balance after year-end. The question is whether an $80,000 balance, 120 days past due, was collectible at December 31, and cash collected after year-end is direct evidence that it was. That is exactly what the allowance estimate turns on.\n\n**Examining Grizzly's payment after year-end.** This is the answer. If Grizzly paid the $80,000 in January, the balance was collectible, and management's decision to include no allowance for it is supported.\n\n**Sending Grizzly a positive confirmation.** A confirmation is strong evidence that the receivable exists, but weaker evidence of valuation. Grizzly could agree that it owes $80,000 and still be unable to pay.\n\n**Vouching the original invoice and shipping document.** Vouching to source documents supports the occurrence of the sale. It says nothing about whether Grizzly will pay.\n\n**Recalculating the aging schedule.** The aging test shows that the balance sits in the right age category, an input to the allowance. It confirms that the balance is 120 days old, which is the reason for concern, not evidence that this customer will pay.\n\nIf Grizzly had not paid by the time the auditor finished, the auditor would review the account with the credit manager, read Grizzly's credit file, and evaluate management's loss rates against Kodiak's collection history.",
+      "followups": [
+        "What if Grizzly has not paid by the report date?",
+        "How does the auditor evaluate management's loss rates?",
+        "Why is the allowance treated as an accounting estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00690.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests matching the procedure to the assertion. Each procedure on receivables is good evidence of something, but only some of them speak to valuation, whether the balance will be collected.\n\nThe allowance for credit losses is an accounting estimate, and the chapter lists the typical procedures for it: testing the aging schedule, examining cash collected after year-end, evaluating management's loss rates against collection history and forecasts of economic conditions, reviewing large past-due accounts with the credit manager and reading customers' credit files, and comparing last year's allowance with the write-offs that followed. Of these, cash collected after year-end is described as direct evidence that a balance was collectible.\n\n| Procedure | What it best supports |\n|---|---|\n| Cash collected after year-end | Valuation: the balance was collectible |\n| Confirmation | Existence: the customer owes the amount |\n| Vouching invoices and shipping documents | Occurrence: the sale happened |\n| Testing the aging | The age categories used to estimate the allowance |\n\nFor Kodiak, the question is collectibility of one specific past-due balance with no allowance against it. Grizzly's payment after year-end answers that directly, so it is the most persuasive evidence. See [The Allowance for Credit Losses](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#the-allowance-for-credit-losses).",
+      "followups": [
+        "How is the aging schedule tested?",
+        "What does comparing last year's allowance to write-offs show?",
+        "Why is a confirmation weak evidence of collectibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00690.mcq-explain-choices": 1,
+    "MCQ-AUD-00690.mcq-concept": 1,
+    "MCQ-AUD-00690.mcq-remember": 1
+  }
+}

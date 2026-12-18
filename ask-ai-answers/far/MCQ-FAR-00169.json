@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00169",
+  "hash": "2ef01b819510",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00169.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $520,000. The $120,000 installment due on December 31, Year 3, is current under the original schedule, and the covenant violation makes the whole $400,000 bank loan callable at the balance sheet date: $120,000 + $400,000 = $520,000.\n\n**$120,000.** This follows the original maturity schedule only. Because the bank can demand repayment now, the bank loan is current unless the bank has waived or lost its right to demand repayment for more than one year from the balance sheet date. The bank has not waived it, so the June 30, Year 8, maturity no longer controls.\n\n**$400,000.** This classifies the callable bank loan as current but leaves out the $120,000 installment on the note due within one year of December 31, Year 2. That installment is the current portion of the note regardless of the violation.\n\n**$520,000.** This is the answer: the next installment on the note, $120,000, plus the entire callable bank loan, $400,000. The remaining four installments, $600,000 - $120,000 = $480,000, are noncurrent.\n\n**$1,000,000.** This classifies all of the debt as current: $600,000 + $400,000. The violation affects only the bank loan. The installment note is not callable, and four of its five installments are due after Year 3.\n\nThe debt note should describe the violation. A note that calls the loan callable beside a balance sheet that shows it as noncurrent would be an inconsistency to correct.",
+      "followups": [
+        "What if the bank waived its right for 18 months?",
+        "What should the debt note say about the violation?",
+        "Why doesn't the violation affect the installment note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00169.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the classification of long-term debt that becomes callable because of a covenant violation, and how the notes and the balance sheet must agree about it.\n\nThe idea: a current liability is one the entity may have to pay within a year. A loan scheduled for Year 8 normally is not. But when the borrower breaks a covenant and the lender can demand repayment on demand, the original due date no longer protects the borrower. The lender could ask for the money tomorrow, so the loan is current.\n\nThe rule: debt that is callable at the balance sheet date because of a covenant violation is classified as current, unless the lender has waived or lost its right to demand repayment for more than one year from the balance sheet date.\n\n| Debt | Current | Noncurrent |\n|---|---:|---:|\n| Installment note: next installment | $120,000 | |\n| Installment note: four later installments | | $480,000 |\n| Bank loan, callable and not waived | 400,000 | |\n| Total | $520,000 | $480,000 |\n\nThe violation affects only the bank loan, so the installment note keeps its normal split. Bear reports $520,000 as current.\n\nThis is also one of the ties in reviewing the notes against the statements. The debt note describes the violation, and a note describing debt as callable is inconsistent with a balance sheet that shows it as noncurrent, unless a qualifying waiver is also described. See [Reviewing the Notes Against the Statements](/far/financial-statement-presentation/notes-to-financial-statements#reviewing-the-notes-against-the-statements).",
+      "followups": [
+        "What counts as a qualifying waiver from the lender?",
+        "Would the violation also raise going concern questions?",
+        "What makes a liability current in the first place?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00169.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the installment note.** It is unaffected by the violation. The installment due December 31, Year 3, is within one year: $120,000 current. The rest, $600,000 - $120,000 = $480,000, is noncurrent.\n2. **Check the bank loan for a covenant violation.** Bear violated a covenant at year-end, making the loan callable on demand.\n3. **Check for a waiver.** The bank has not waived its right to demand repayment, so the loan is current in full: $400,000.\n4. **Add the current amounts.** $120,000 + $400,000 = $520,000.\n5. **Check the total.** $520,000 current + $480,000 noncurrent = $1,000,000 of debt.\n\nThe answer is $520,000.\n\nOn the exam, a covenant violation question turns on the waiver. No waiver, or one for a year or less, means the callable debt is current; a waiver for more than one year from the balance sheet date keeps it noncurrent.",
+      "followups": [
+        "What if the next installment were $200,000?",
+        "What if the bank loan were due in Year 3 anyway?",
+        "What if the violation also triggered the installment note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00169.mcq-explain-choices": 1,
+    "MCQ-FAR-00169.mcq-concept": 1,
+    "MCQ-FAR-00169.mcq-steps": 1
+  }
+}

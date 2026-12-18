@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00766",
+  "hash": "69021526721d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00766.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $810,000. Work out each correction's effect on net assets without donor restrictions, then add them to the $800,000 Bruin computed before correcting.\n\n**$760,000.** This leaves the board's reserve in net assets with donor restrictions: $810,000 - $50,000. A board designation is an internal decision and never creates a donor restriction, so reversing the bookkeeper's entry moves the $50,000 back to net assets without donor restrictions.\n\n**$780,000.** This leaves out the $30,000 release: $810,000 - $30,000. Spending a restricted gift on its purpose moves that amount to net assets without donor restrictions, where the program expense is already reported.\n\n**$790,000.** This leaves the investments at cost: $810,000 - $20,000. An NFP reports them at fair value, and the $20,000 unrealized gain is investment return without donor restrictions, because no donor restricted the investments.\n\n**$810,000.** This is the answer. Moving the endowment gift to the restricted class removes $90,000, and the release, the gain, and the reversal of the board designation add $30,000, $20,000, and $50,000: $800,000 - $90,000 + $30,000 + $20,000 + $50,000 = $810,000.\n\nOnly the gain changes total net assets, because it is the only correction that changes an asset. The other three move amounts between the two classes.",
+      "followups": [
+        "What is the effect on net assets with donor restrictions?",
+        "What entry reverses the bookkeeper's board designation?",
+        "How is the endowment cash presented after the correction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00766.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how corrections flow through the two classes of net assets, the same work as Grizzly's table in the chapter.\n\nIn plain English, each correction either moves an amount between the two classes or changes an asset or liability. For the without donor restrictions class, you only need to know which direction each correction pushes it.\n\n| Correction | Without donor restrictions | With donor restrictions | Total |\n|---|---:|---:|---:|\n| Endowment gift moved to the restricted class | (90,000) | 90,000 | 0 |\n| Release for the program gift already spent | 30,000 | (30,000) | 0 |\n| Unrealized gain on unrestricted investments | 20,000 | 0 | 20,000 |\n| Board designation moved back | 50,000 | (50,000) | 0 |\n| Net effect | $10,000 | $10,000 | $20,000 |\n\nThe rules behind each line:\n\n- A gift the donor requires to be held in perpetuity is with donor restrictions.\n- Spending a restricted gift on its purpose releases it to the without donor restrictions class.\n- An NFP carries investments at fair value and reports unrealized gains in investment return; with no donor restriction, the gain is without donor restrictions.\n- Only donors can restrict, so a board designation stays without donor restrictions.\n\nNet assets without donor restrictions are $800,000 + $10,000 = $810,000. See [Effect on Net Assets](/far/specialized-reporting/nfp-statement-of-financial-position#effect-on-net-assets).",
+      "followups": [
+        "Why does only the gain change total net assets?",
+        "How would the board designation appear on the corrected statement?",
+        "What entry records the missing release?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00766.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the uncorrected balance.** $800,000.\n2. **Move the endowment gift.** It belongs in contributions with donor restrictions: -$90,000.\n3. **Record the release.** The restricted gift was spent on its program, so the restriction is released: +$30,000.\n4. **Adjust investments to fair value.** The unrealized gain is investment return without donor restrictions: +$20,000.\n5. **Reverse the board designation.** The bookkeeper moved $50,000 into the restricted class; reversing it returns $50,000: +$50,000.\n6. **Total it.** $800,000 - $90,000 + $30,000 + $20,000 + $50,000 = $810,000.\n\nNet assets without donor restrictions after the corrections are $810,000.\n\nOn the exam, list each error with a plus or minus for each class before adding anything. A quick check: the reclassifications sum to zero across the two classes, and only corrections to assets or liabilities change the total.",
+      "followups": [
+        "What if the investments had an unrealized loss instead?",
+        "What if the endowment gift had been a term endowment?",
+        "Does the program expense belong in the restricted class?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00766.mcq-explain-choices": 1,
+    "MCQ-FAR-00766.mcq-concept": 1,
+    "MCQ-FAR-00766.mcq-steps": 1
+  }
+}

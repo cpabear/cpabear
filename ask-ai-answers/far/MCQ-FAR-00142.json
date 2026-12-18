@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00142",
+  "hash": "aed6388ab71c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00142.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $452,000. APIC rises from the issuance and from the treasury reissuance; the large stock dividend adds nothing to it.\n\n**$452,000.** This is the answer: $300,000 + $140,000 + $12,000. The issuance adds 10,000 × ($15 - $1) = $140,000, the excess over par. The reissuance adds 2,000 × ($18 - $12) = $12,000, the excess over cost. The 30% stock dividend is recorded at par, so it moves an amount from retained earnings to common stock only.\n\n**$462,000.** This credits all $150,000 of the issuance proceeds to APIC: $300,000 + $150,000 + $12,000. The $10,000 par value of the new shares (10,000 × $1) goes to the common stock column; only the excess goes to APIC.\n\n**$476,000.** This credits all $36,000 of the reissuance proceeds (2,000 × $18) to APIC: $300,000 + $140,000 + $36,000. The $24,000 cost of the shares (2,000 × $12) comes out of the treasury stock column; only the $12,000 excess goes to APIC.\n\n**$1,079,000.** This records the 30% stock dividend at the market price, as if it were a small stock dividend, adding 33,000 × ($20 - $1) = $627,000 to APIC. A large stock dividend is recorded at par, so its 33,000 shares add $33,000 to common stock and nothing to APIC.\n\nThe stock dividend is 30% of the 110,000 shares outstanding on July 1: 105,000 issued plus 10,000 new, less 5,000 in treasury, which receive no dividend.",
+      "followups": [
+        "How much does common stock increase for Year 2?",
+        "What if the treasury shares were reissued at $10?",
+        "Why don't the treasury shares get the stock dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00142.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which equity transactions change the APIC column. APIC holds amounts paid in above par, and above cost on reissued treasury stock:\n\n| Transaction | Effect on APIC |\n|---|---|\n| Stock issued for cash | Credit for the excess of the price over par |\n| Treasury stock reissued above cost (cost method) | Credit for the excess of proceeds over cost |\n| Small stock dividend | Credit for the excess of fair value over par |\n| Large stock dividend | None: recorded at par, from retained earnings to common stock |\n\nPanda's three transactions:\n\n- **Issuance:** 10,000 × ($15 - $1) = $140,000 to APIC, and $10,000 to common stock.\n- **30% stock dividend:** a large stock dividend, so 33,000 shares × $1 par = $33,000 moves from retained earnings to common stock, and APIC does not change. The 33,000 shares are 30% of the 110,000 shares outstanding on July 1; treasury shares receive no dividends.\n- **Reissuance:** 2,000 × ($18 - $12) = $12,000 to APIC, and $24,000 out of the treasury stock column.\n\nAPIC is $300,000 + $140,000 + $12,000 = $452,000. See [What Changes Each Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#what-changes-each-column).",
+      "followups": [
+        "What would a 10% stock dividend have added to APIC?",
+        "How does the reissuance change total equity?",
+        "What is the treasury stock balance at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00142.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Issuance on March 1.** Proceeds 10,000 × $15 = $150,000. Par to common stock: 10,000 × $1 = $10,000. APIC: $150,000 - $10,000 = $140,000.\n2. **Shares outstanding on July 1.** Issued: 105,000 + 10,000 = 115,000. In treasury: 5,000. Outstanding: 115,000 - 5,000 = 110,000.\n3. **Stock dividend on July 1.** 30% × 110,000 = 33,000 shares. At 30%, it is a large stock dividend, recorded at par: $33,000 from retained earnings to common stock. APIC: no change.\n4. **Reissuance on October 1.** Proceeds 2,000 × $18 = $36,000. Cost out of treasury: 2,000 × $12 = $24,000. APIC: $36,000 - $24,000 = $12,000.\n5. **Add to the beginning balance.** $300,000 + $140,000 + $0 + $12,000 = $452,000.\n\nAPIC at December 31, Year 2, is $452,000.\n\nOn the exam, classify a stock dividend by size before recording it: large ones go at par, small ones at fair value.",
+      "followups": [
+        "What if the stock dividend had been 15%?",
+        "How many shares are outstanding at year-end?",
+        "What is the common stock balance at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00142.mcq-explain-choices": 1,
+    "MCQ-FAR-00142.mcq-concept": 1,
+    "MCQ-FAR-00142.mcq-steps": 1
+  }
+}

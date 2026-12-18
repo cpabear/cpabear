@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01452",
+  "hash": "d09e9145a189",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01452.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is indeterminate; rises. When both curves shift, a variable that the two shifts push the same way has a certain direction, and a variable they push in opposite directions is indeterminate without the sizes of the shifts.\n\nFirst identify the shifts. A cheaper production process lowers costs for every maker, so supply increases. The magazine's praise is a change in tastes, so demand increases.\n\n**Falls; rises.** This is the effect of the supply increase alone. It ignores the demand increase, which pushes the price up. With one shift pushing the price down and the other pushing it up, the price could go either way.\n\n**Indeterminate; rises.** This is the answer. Both shifts push quantity up: more supply means more lamps sold at a lower price, and more demand means more lamps sold at a higher price. On price they disagree, so without the sizes of the shifts its direction cannot be predicted.\n\n**Rises; indeterminate.** This is the pattern for a demand increase combined with a supply decrease, as when an input cost rises while buyers want more. Here costs fell, so supply increased rather than decreased.\n\n**Rises; rises.** This is the effect of the demand increase alone. It leaves out the supply increase, which pushes the price down.\n\n| Shift | Price | Quantity |\n|---|---|---|\n| Supply increases | Falls | Rises |\n| Demand increases | Rises | Rises |\n| Both together | Indeterminate | Rises |",
+      "followups": [
+        "What if supply decreased while demand increased?",
+        "Which variable is certain when both curves decrease?",
+        "What facts would let me predict the price change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01452.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens to equilibrium when supply and demand shift at the same time.\n\nThe idea: each shift on its own predicts a direction for price and for quantity. When two shifts happen together, combine the predictions. If both push a variable the same way, that variable's direction is certain. If they push it in opposite directions, the result depends on which shift is larger, and without their sizes it is indeterminate.\n\nThe rule, from the chapter's table:\n\n- Demand up, supply up: price indeterminate, quantity rises.\n- Demand down, supply down: price indeterminate, quantity falls.\n- Demand up, supply down: price rises, quantity indeterminate.\n- Demand down, supply up: price falls, quantity indeterminate.\n\nA quick check: when both curves move the same way, quantity is certain; when they move in opposite directions, price is certain.\n\nApplied here: the new production process lowers every maker's costs, which increases supply. The magazine's praise changes tastes in the lamps' favor, which increases demand. Both shifts raise the quantity sold, so quantity rises. The supply increase pushes the price down and the demand increase pushes it up, so the price change is indeterminate.\n\nSee [When Both Curves Shift](/bar/business-analysis-prospective/economic-and-market-influences#when-both-curves-shift).",
+      "followups": [
+        "Why does a cost decrease shift supply to the right?",
+        "What happens if demand falls while supply rises?",
+        "Does a change in tastes ever shift supply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01452.mcq-explain-choices": 1,
+    "MCQ-BAR-01452.mcq-concept": 1
+  }
+}

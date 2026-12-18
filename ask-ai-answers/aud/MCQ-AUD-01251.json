@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01251",
+  "hash": "fbf954b12a38",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01251.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion directly on Polar's compliance. The noncompliance is material but not pervasive, which calls for a qualified opinion, and when material noncompliance exists, the practitioner reports directly on compliance, the subject matter, not on management's assertion.\n\n**A qualified opinion on management's assertion about compliance.** The type of opinion is right, but the object is wrong. Management's assertion says Polar complied in all material respects, and that assertion is itself wrong. When material noncompliance exists, the practitioner reports directly on compliance.\n\n**A qualified opinion directly on Polar's compliance.** This is the answer. One of twelve monthly reports was filed with understated figures, noncompliance the CPA judged material but not pervasive. The opinion takes the qualified form: except for the noncompliance described, Polar complied, in all material respects, with the requirements.\n\n**An adverse opinion directly on Polar's compliance.** The object is right, but an adverse opinion is for noncompliance that is both material and pervasive. One of twelve reports is material but not pervasive.\n\n**An unmodified opinion on compliance, with an emphasis paragraph.** An emphasis paragraph cannot cure material noncompliance. When the noncompliance is material, the opinion must be modified.",
+      "followups": [
+        "When may the CPA report on management's assertion?",
+        "What would have made the noncompliance pervasive?",
+        "What if management refused to give any assertion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01251.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two decisions a CPA makes when an examination of compliance finds material noncompliance: what type of opinion to give, and what to give it on.\n\n**The type of opinion** follows the same logic as an audit opinion:\n\n| Situation | Opinion |\n|---|---|\n| Complied in all material respects | Unmodified |\n| Material noncompliance that is not pervasive | Qualified: \"except for the noncompliance described ..., the entity complied, in all material respects ...\" |\n| Material and pervasive noncompliance | Adverse: \"the entity did not comply ...\" |\n| Cannot obtain sufficient appropriate evidence | Qualified or disclaimer |\n\n**The object of the opinion.** In an examination, the practitioner requests a written assertion from the responsible party. When there is no material noncompliance, the report may address either compliance or the assertion. When material noncompliance exists, the practitioner reports directly on compliance, the subject matter, not on the assertion.\n\nPolar's assertion says it complied in all material respects, but one of its twelve monthly reports had understated figures, noncompliance that is material but not pervasive, and management will not change the assertion. So the opinion is qualified, and it is expressed directly on Polar's compliance. An emphasis paragraph on an unmodified opinion is no substitute for modifying it. See [Modified Opinions on Compliance](/aud/attestation-and-review-engagements/reporting-on-compliance#modified-opinions-on-compliance).",
+      "followups": [
+        "What does management's written assertion state?",
+        "When does a compliance examination end in an adverse opinion?",
+        "How does a scope limitation change the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01251.mcq-explain-choices": 1,
+    "MCQ-AUD-01251.mcq-concept": 1,
+    "MCQ-AUD-01251.mcq-remember": 1
+  }
+}

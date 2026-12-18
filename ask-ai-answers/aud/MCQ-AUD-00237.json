@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00237",
+  "hash": "738023d7044e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00237.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the partner decides what to communicate to the staff auditors. AU-C 315 requires the engagement partner and other key members of the team to hold the discussion, and it leaves to the partner which matters to pass on to members who were not part of it.\n\n**The staff auditors must attend a separate discussion before they begin.** Not every team member has to take part, and nothing requires a second meeting for those who join later. The staff auditors learn what affects their areas through what the partner decides to communicate.\n\n**The partner decides what to communicate to the staff auditors.** This is the answer. The engagement partner determines which matters are communicated to team members not involved in the discussion, such as the two staff auditors who will test cash and payables. In the chapter's Kodiak example, the partner briefs the staff who join a week later on the matters that affect their areas.\n\n**The discussion covers fraud only, since error risks are assessed later.** The discussion covers two things: how the applicable financial reporting framework applies to Grizzly's facts and circumstances, and how susceptible Grizzly's statements are to material misstatement, whether due to error or fraud. Fraud is one part of it, not all of it.\n\n**The discussion waits until the risks have been assessed and documented.** This gets the order backward. The discussion is itself a risk assessment procedure: it helps the team identify the risks, so it comes early, before they are assessed. Team members then keep sharing information about risks as the audit goes on.",
+      "followups": [
+        "Does the discussion happen only once per audit?",
+        "Why does the IT specialist join the discussion?",
+        "What does the team discuss about the reporting framework?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00237.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the engagement team discussion, the one risk assessment procedure the team performs among its own members.\n\nThe idea is to pool what the team knows. The partner and the more experienced members share their knowledge of the entity, each member sees how a risk in one area could affect the areas assigned to others, and specialists who attend, such as an IT auditor, add their own view.\n\nThe rule under AU-C 315, for a nonissuer like Grizzly:\n\n- **Who:** the engagement partner and other key engagement team members. Not every member has to attend.\n- **What:** how the applicable financial reporting framework applies to the entity's facts and circumstances, and how susceptible the statements are to material misstatement, whether due to error or fraud.\n- **When:** early, because the discussion helps identify the risks. Team members keep sharing information about risks throughout the audit.\n- **Members who were not there:** the engagement partner determines which matters to communicate to them.\n\nPCAOB AS 2110 requires a similar discussion in an issuer audit.\n\nAt Grizzly, the partner, manager, senior, and IT specialist held the discussion, and two staff auditors arrive the following week. They need not attend a discussion of their own; the partner decides what they should know for their work on cash and payables. See [The Engagement Team Discussion](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-engagement-team-discussion).",
+      "followups": [
+        "What kinds of matters would the partner pass on?",
+        "Does an issuer audit need the same discussion?",
+        "How can a risk in one area affect another?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00237.mcq-explain-choices": 1,
+    "MCQ-AUD-00237.mcq-concept": 1,
+    "MCQ-AUD-00237.mcq-remember": 1
+  }
+}

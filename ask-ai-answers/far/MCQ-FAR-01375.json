@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01375",
+  "hash": "657d848cbb65",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01375.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the policy that lets sale proceeds pay general operating costs. Collection items need not be capitalized only if all three conditions are met, and that policy fails the third.\n\n**Lends the painting for exhibitions.** The first condition is that items are held for public exhibition, education, or research in furtherance of public service, not financial gain. Lending a work for exhibitions elsewhere still serves public exhibition, so the condition holds.\n\n**Kept in a climate-controlled vault.** The second condition is that items are protected, kept unencumbered, cared for, and preserved. Careful storage is part of preserving the painting, so the condition holds.\n\n**Proceeds must buy other collection items.** This is what the third condition requires: proceeds from sales of collection items go to acquire other collection items or to the direct care of existing collections. It supports the election not to capitalize.\n\n**Proceeds may pay general operating costs.** This is the answer. If the policy lets proceeds from selling collection items pay for general operations, the third condition fails. The collection then does not qualify, Polar's preference does not matter, and the painting must be recognized at fair value as an asset and as contribution revenue.\n\n| Condition | Met by |\n|---|---|\n| Held for public exhibition, education, or research | Exhibiting or lending the work |\n| Protected and preserved | Safe storage and care |\n| Proceeds used for collections | A policy limiting proceeds to other items or direct care |",
+      "followups": [
+        "What does Polar record if all three conditions are met?",
+        "Must the policy not to capitalize be disclosed?",
+        "How are donated supplies measured instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01375.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the exception for contributed collection items.\n\n**The idea.** Museums and universities receive art and historical treasures that they hold for the public, not to sell for profit. Putting a value on each item would be costly and would say little about resources the NFP can use. So they may leave such items off the balance sheet, but only if the collection is truly held for the public and sale proceeds stay with the collection.\n\n**The rule.** Works of art, historical treasures, and similar items need not be capitalized if all three conditions are met:\n\n1. They are held for public exhibition, education, or research in furtherance of public service, not financial gain.\n2. They are protected, kept unencumbered, cared for, and preserved.\n3. The NFP's policy requires proceeds from their sale to be used to acquire other collection items or for the direct care of existing collections.\n\nAn NFP that elects not to capitalize records neither an asset nor revenue, and it applies the policy consistently and discloses it.\n\n**Applied here.** Lending and safe storage meet the first two conditions. A policy that lets sale proceeds pay general operating costs fails the third, so Polar must recognize the painting at fair value as an asset and as contribution revenue.\n\nSee [Contributed Collection Items](/far/specialized-reporting/not-for-profit-accounting#contributed-collection-items).",
+      "followups": [
+        "How would a painting received to sell at auction be recorded?",
+        "Can Polar change its collections policy from year to year?",
+        "How are donated materials measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01375.mcq-explain-choices": 1,
+    "MCQ-FAR-01375.mcq-concept": 1,
+    "MCQ-FAR-01375.mcq-remember": 1
+  }
+}

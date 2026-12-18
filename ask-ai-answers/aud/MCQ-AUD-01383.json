@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01383",
+  "hash": "0ca8bbb38c1c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01383.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is fraudulent financial reporting. Intent is what separates fraud from error, and an intentional misapplication of accounting principles for classification, designed to deceive a user of the statements, is fraudulent financial reporting.\n\n**As an error.** This choice looks at the effect on the totals instead of the intent behind the act. Net income and total liabilities do not change, but the CFO knew the note was due within eight months and chose the noncurrent classification to meet the current ratio. A misstatement made on purpose is fraud, whatever it does to the totals.\n\n**As misappropriation of assets.** Misappropriation is theft or misuse of the entity's assets, such as embezzling cash or stealing inventory. Moving a note from current to noncurrent takes nothing from Panda. It misleads the lender, which makes it a reporting fraud, not a theft.\n\n**As fraudulent financial reporting.** This is the answer. Fraudulent financial reporting is an intentional misstatement or omission designed to deceive users, usually committed by management. One of its forms is intentionally misapplying accounting principles for amounts, classification, presentation, or disclosure. The CFO did exactly that to show the lender a current ratio Panda did not have.\n\n**As no misstatement.** Classification is part of what the statements report, and a lender reads it closely: the current ratio in Panda's loan agreement is built from it. Reporting a note due in eight months as noncurrent misstates current liabilities and the ratio.\n\nThe required ratio of 1.5 and the $5,000,000 amount are background. The conclusion would be the same for any ratio the CFO was trying to meet.",
+      "followups": [
+        "What makes management fraud harder to detect than employee fraud?",
+        "Who must the auditor tell about the CFO's misclassification?",
+        "What other forms does fraudulent financial reporting take?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01383.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what fraudulent financial reporting is and how it differs from error and from misappropriation of assets.\n\nThe idea: a misstatement can come from a mistake or from a choice. When someone chooses to misstate the statements to mislead the people who rely on them, it is fraud, even if no money leaves the company.\n\nThe rule: fraud is an intentional act involving deception that results in a misstatement, and intent is what distinguishes it from error. Fraud takes two forms:\n\n- **Fraudulent financial reporting**: an intentional misstatement or omission designed to deceive users of the statements, usually committed by management. It includes manipulating records, intentionally omitting significant information, and intentionally misapplying accounting principles for amounts, classification, presentation, or disclosure.\n- **Misappropriation of assets**: theft or misuse of the entity's assets, by employees at any level, often hidden by false records.\n\nApplied to Panda: the CFO knew the $5,000,000 note was due within eight months, a current liability, and had it reported as noncurrent so that Panda would meet the current ratio in its loan agreement. That is an intentional misapplication of accounting principles for classification, aimed at the lender, a user of the statements. It is fraud because it is intentional, and it is fraudulent financial reporting rather than misappropriation because nothing was taken from Panda. That the totals do not change makes no difference.\n\nSee [Fraudulent Financial Reporting](/aud/audit-planning-and-risk-assessment/fraud-risk#fraudulent-financial-reporting).",
+      "followups": [
+        "Does the auditor decide whether this is legally fraud?",
+        "How does misappropriation usually affect the financial statements?",
+        "Why does reporting fraud usually overstate revenue or assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01383.mcq-explain-choices": 1,
+    "MCQ-AUD-01383.mcq-concept": 1
+  }
+}

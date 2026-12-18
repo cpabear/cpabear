@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00467",
+  "hash": "23b7acc763d8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00467.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $540,000. A 15% stock dividend is small (less than 20% to 25% of the shares outstanding), so it is recorded at the fair value of the new shares on the declaration date.\n\n**$0.** This treats the stock dividend like a stock split, which needs only a memo entry. A stock dividend moves an amount from retained earnings to paid-in capital.\n\n**$60,000.** This is the par value of the new shares, 200,000 × 15% = 30,000 shares × $2 = $60,000, the measure for a large stock dividend. At 15%, the dividend is small, so it is recorded at fair value. The $60,000 is only the credit to Common Stock Dividend Distributable.\n\n**$480,000.** This is the excess of fair value over par, 30,000 × ($18 - $2) = $480,000, which is the credit to APIC. The debit to retained earnings is the full fair value of the shares distributed.\n\n**$540,000.** This is the answer: 30,000 new shares × $18 market price on the declaration date = $540,000.\n\nThe $10 original issue price and the $16 price after distribution are there to distract. Fair value is measured on the declaration date, and the original issue price plays no part.\n\n```journal\nDr. Retained Earnings[e] 540,000\nCr. Common Stock Dividend Distributable[e] 60,000\nCr. APIC (Common)[e] 480,000\n```",
+      "followups": [
+        "Why is a small stock dividend recorded at fair value?",
+        "How is Common Stock Dividend Distributable classified?",
+        "What entry records the distribution of the shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00467.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to record a stock dividend, which depends on its size.\n\nThe idea: a stock dividend sends stockholders more shares and no assets. Each holder's percentage of the company stays the same, so total equity does not change. The dividend just moves an amount out of retained earnings and into contributed capital. The question is how much to move.\n\nThe rule:\n\n| Size of the dividend | Recorded at | Reason |\n|---|---|---|\n| Small: less than 20% to 25% of shares outstanding | Fair value of the new shares on the declaration date | Small enough not to affect the market price |\n| Large: more than 20% to 25% | Par value of the new shares | Likely to reduce the price per share, much like a split |\n\nIn each case, retained earnings is debited, Common Stock Dividend Distributable is credited for par, and for a small dividend APIC is credited for the excess. Common Stock Dividend Distributable is equity, not a liability, because it will be settled in shares.\n\nCub's 15% dividend is small. It distributes 200,000 × 15% = 30,000 shares at $18 on the declaration date, so retained earnings is debited for $540,000: $60,000 to Common Stock Dividend Distributable and $480,000 to APIC. See [Stock Dividends](/far/equity/stockholders-equity#stock-dividends).",
+      "followups": [
+        "What would a 30% stock dividend debit to retained earnings?",
+        "Does a stock dividend change total stockholders' equity?",
+        "How is a stock split different from a stock dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00467.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the dividend.** 15% is less than 20% to 25%, so it is small and recorded at fair value.\n2. **Count the new shares.** 200,000 × 15% = 30,000.\n3. **Measure at fair value on the declaration date.** 30,000 × $18 = $540,000, debited to retained earnings.\n4. **Split the credits.** Common Stock Dividend Distributable gets par: 30,000 × $2 = $60,000. APIC gets the rest: $540,000 - $60,000 = $480,000.\n\nCub debits retained earnings for $540,000.\n\nOn the exam, size the dividend first, then pick the price. Use the market price on the declaration date, not the original issue price and not the price after distribution.",
+      "followups": [
+        "What if Cub declared a 50% stock dividend instead?",
+        "How many shares are outstanding after the distribution?",
+        "What is the APIC credit if par were $1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00467.mcq-explain-choices": 1,
+    "MCQ-FAR-00467.mcq-concept": 1,
+    "MCQ-FAR-00467.mcq-steps": 1
+  }
+}

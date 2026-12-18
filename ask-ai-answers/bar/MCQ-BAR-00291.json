@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00291",
+  "hash": "4f65750f9c90",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00291.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 10.00%. After the recapitalization, debt costs 8% × (1 - 25%) = 6% after tax and equity 14%, so WACC = 50% × 6% + 50% × 14% = 3% + 7% = 10%.\n\n**8.25%.** This takes the cost of equity after tax as well: 14% × 75% = 10.5%, and 50% × 6% + 50% × 10.5% = 3% + 5.25% = 8.25%. Dividends are not deductible, so only the cost of debt gets the tax adjustment.\n\n**8.50%.** This keeps the cost of equity at 11%: 50% × 6% + 50% × 11% = 3% + 5.5% = 8.5%. More debt makes the shareholders' return riskier, so they require more, here 14%.\n\n**9.70%.** This is Grizzly's WACC today: 20% × (6% × 75%) + 80% × 11% = 0.9% + 8.8% = 9.7%. The question asks about the proposed structure, with its new weights and costs.\n\n**10.00%.** This is the answer, with the new weights and both new costs.\n\nShifting toward the cheaper source raises WACC here, from 9.7% to 10.0%, because the higher costs of debt and equity more than offset the change in weights.",
+      "followups": [
+        "Why does the cost of equity rise with more debt?",
+        "Should Grizzly go ahead with the recapitalization?",
+        "What if the costs stayed at 6% and 11%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00291.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change in capital structure feeds back into the cost of each source.\n\nDebt is the cheaper source, so shifting toward it looks as if it should lower WACC. But each added dollar of debt raises financial risk. Lenders then demand a higher rate, and shareholders, whose return now comes after larger fixed payments, demand more too. Whether WACC falls depends on whether the cheaper mix outweighs those higher costs.\n\nThe rule: recompute WACC with the new weights and the new costs, and take only the cost of debt after tax.\n\n| | Today | After recapitalization |\n|---|--:|--:|\n| Weight of debt | 20% | 50% |\n| After-tax cost of debt | 6% × 75% = 4.5% | 8% × 75% = 6% |\n| Weight of equity | 80% | 50% |\n| Cost of equity | 11% | 14% |\n| WACC | 0.9% + 8.8% = 9.7% | 3% + 7% = 10.0% |\n\nWACC rises from 9.7% to 10.0%. This is the trade-off theory at work: the proposal would carry Grizzly past the point where added debt lowers its cost of capital. The optimal capital structure is the mix that minimizes WACC while keeping financial risk acceptable, and this proposal raises WACC while adding risk. See [Modigliani-Miller and the Trade-Off Theory](/bar/business-analysis-prospective/capital-structure#modigliani-miller-and-the-trade-off-theory).",
+      "followups": [
+        "What costs of financial distress push these rates up?",
+        "Is there a debt level where WACC is lowest?",
+        "How would M&M without taxes view this change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00291.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the new after-tax cost of debt.** 8% × (1 - 25%) = 6%.\n2. **Take the new cost of equity.** 14%, with no tax adjustment.\n3. **Weight each.** Debt: 50% × 6% = 3%. Equity: 50% × 14% = 7%.\n4. **Add.** 3% + 7% = 10%.\n5. **Compare with today.** 20% × (6% × 75%) + 80% × 11% = 0.9% + 8.8% = 9.7%. The recapitalization raises WACC by 0.3 percentage points.\n\nThe answer is 10.00%.\n\nOn the exam, when a question changes the capital structure and gives new costs, replace every input: both weights and both costs.",
+      "followups": [
+        "What WACC would 30% debt give at today's costs?",
+        "Why is today's cost of debt 4.5% after tax?",
+        "Does a higher WACC lower the value of Grizzly's projects?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00291.mcq-explain-choices": 1,
+    "MCQ-BAR-00291.mcq-concept": 1,
+    "MCQ-BAR-00291.mcq-steps": 1
+  }
+}

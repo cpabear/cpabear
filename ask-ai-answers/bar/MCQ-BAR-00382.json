@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00382",
+  "hash": "fa8799f9ee4d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00382.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,500. Cutting float by 2.5 days frees 2.5 × $120,000 = $300,000. Grizzly would use it to pay down its bank line, so it saves the 7.5% interest on that debt: $300,000 × 7.5% = $22,500 a year. After $9,000 of fees, the net benefit is $13,500.\n\n**$3,000.** This values the cash freed at the 4% Treasury bill rate: $300,000 × 4% - $9,000 = $12,000 - $9,000 = $3,000. Grizzly would use the cash to repay borrowing that costs 7.5%, so 7.5% is what the cash is worth.\n\n**$13,500.** This is the answer, $22,500 of interest saved less $9,000 of fees.\n\n**$22,500.** This is the interest saved before the $9,000 of fees, which the lockbox costs every year.\n\n**$291,000.** This subtracts the annual fees from the cash freed: $300,000 - $9,000. The cash is freed once; its yearly benefit is the $22,500 of interest it saves.\n\nFreed cash is worth the borrowing rate when it repays debt, and the investment rate only when there is nothing to repay. The lockbox breaks even at a float reduction of $9,000 ÷ ($120,000 × 7.5%) = 1 day, so the bank's 2.5-day estimate leaves plenty of room.",
+      "followups": [
+        "What if Grizzly had nothing drawn on its line?",
+        "Why does the $2,500,000 drawn on the line matter?",
+        "How does a lockbox shorten collection float?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00382.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to value the cash a lockbox frees, and which interest rate to use.\n\nThe idea: a lockbox, a post office box near the customers that the bank empties several times a day, cuts collection float, so less money is in transit at any moment. That frees cash once. Its yearly value depends on what the company does with it:\n\n| Use of the freed cash | Yearly value | Grizzly |\n|---|---|---|\n| Repay borrowing | Interest saved at the borrowing rate | Yes: $2,500,000 drawn at 7.5% |\n| Invest | Interest earned at the investment rate | Only if there were nothing to repay |\n\nGrizzly owes $2,500,000 on its line, more than the $300,000 freed, so all of the cash can go to repaying debt, and paying down 7.5% borrowing beats earning 4% in Treasury bills.\n\nThe rule: a lockbox pays when days saved × daily receipts × the rate exceeds its cost. Here, 2.5 days × $120,000 × 7.5% = $22,500, against $9,000 of fees, for a net benefit of $13,500.\n\nThe break-even float reduction is $9,000 ÷ ($120,000 × 7.5%) = 1 day. At the Treasury bill rate it would be $9,000 ÷ ($120,000 × 4%) = 1.875 days, so the choice of rate changes how good the lockbox looks. That is why the answer is $13,500. See [Float and Lockbox Systems](/bar/business-analysis-prospective/working-capital-management#float-and-lockbox-systems).",
+      "followups": [
+        "What if the lockbox cut float by only 1 day?",
+        "Why is repaying debt worth more than investing here?",
+        "Which parts of float does a lockbox shorten?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00382.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cash freed.** 2.5 days × $120,000 = $300,000.\n2. **Pick the rate.** Grizzly would repay its bank line, which has $2,500,000 drawn, so the cash saves 7.5% interest. The 4% Treasury bill rate does not apply.\n3. **Interest saved.** $300,000 × 7.5% = $22,500 a year.\n4. **Net benefit.** $22,500 - $9,000 = $13,500.\n\nThe answer is $13,500.\n\nAs a check, the break-even float reduction is $9,000 ÷ ($120,000 × 7.5%) = 1 day, so the bank's 2.5-day estimate has plenty of room.\n\nOn the exam, look for what the company will do with freed cash. If it has borrowing to repay, use the borrowing rate; if not, use the rate on its investments.",
+      "followups": [
+        "What if only $200,000 were drawn on the line?",
+        "What if the fees rose to $15,000 a year?",
+        "What would the benefit be at the 4% rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00382.mcq-explain-choices": 1,
+    "MCQ-BAR-00382.mcq-concept": 1,
+    "MCQ-BAR-00382.mcq-steps": 1
+  }
+}

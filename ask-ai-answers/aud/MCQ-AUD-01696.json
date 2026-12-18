@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01696",
+  "hash": "a92ca4127bee",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01696.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. To aggregate uncorrected misstatements, find each one's direction of effect on pretax income and net them; items that affect only the balance sheet stay out of the income total.\n\n**$180,000.** This is the answer. The early revenue ($90,000), the unaccrued wages ($70,000), and the overstated ending inventory ($60,000) all overstate income. The duplicate depreciation ($40,000) overstates expense and so understates income. $90,000 + $70,000 + $60,000 - $40,000 = $180,000.\n\n**$220,000.** This adds the three overstatements, $90,000 + $70,000 + $60,000 = $220,000, and stops. It ignores the duplicate depreciation, which runs the other way and offsets part of the total.\n\n**$260,000.** This includes the duplicate depreciation but adds it: $220,000 + $40,000 = $260,000. Recording depreciation twice overstates expense, which understates income, so it is subtracted, not added.\n\n**$330,000.** This adds the $150,000 debt classification to the $180,000 net overstatement. Reporting long-term debt as current misstates how liabilities are classified on the balance sheet, but no revenue or expense is involved, so income is unaffected.\n\n| Misstatement | Effect on pretax income |\n|---|---:|\n| Early revenue | +$90,000 |\n| Unaccrued wages | +$70,000 |\n| Overstated ending inventory | +$60,000 |\n| Duplicate depreciation | -$40,000 |\n| Debt reported as current | None |\n| Net overstatement | $180,000 |\n\nThe $200,000 materiality is not needed for the computation. It matters for the next step: judging whether the misstatements, including the classification error, are material, individually or in the aggregate.",
+      "followups": [
+        "Is a $180,000 overstatement material if materiality is $200,000?",
+        "What other factors does the auditor weigh in forming the opinion?",
+        "How would biased estimates change this evaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01696.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the factors the auditor weighs in forming the opinion: whether the misstatements management declined to correct are material, individually or in the aggregate.\n\nThe idea: near the end of the audit, the auditor steps back and asks whether the work done supports a conclusion. Part of that is the summary of uncorrected misstatements. Each one may be small, but together they can add up to a material amount, so the auditor aggregates them. Some push income up and some push it down, so aggregating means netting by direction, and items that touch only the balance sheet do not enter the income total.\n\nEach item's effect on income here:\n\n- Revenue recognized for future services overstates revenue, so it overstates income.\n- Unaccrued wages understate expense, so they overstate income.\n- Overstated ending inventory understates cost of sales, so it overstates income.\n- Depreciation recorded twice overstates expense, so it understates income.\n- A misclassified liability changes the balance sheet only.\n\nApplied to Panda: $90,000 + $70,000 + $60,000 - $40,000 = $180,000 net overstatement of pretax income. The auditor then compares that total, and the separate classification error, with materiality and decides whether they are material to the statements as a whole. If they are, the opinion is modified; if not, and the other factors support it, the opinion can be unmodified.\n\nSee [Factors the Auditor Considers in Forming the Opinion](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#factors-the-auditor-considers-in-forming-the-opinion) for the other factors, such as indicators of management bias.",
+      "followups": [
+        "What does the overall analytical review near the end look for?",
+        "How can reasonable estimates still make statements misleading?",
+        "Which completion matters come before forming the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01696.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the uncorrected misstatements.** Early revenue $90,000, unaccrued wages $70,000, overstated ending inventory $60,000, debt reported as current $150,000, and duplicate depreciation $40,000.\n2. **Drop items with no income effect.** The debt classification moves an amount between current and long-term liabilities; no revenue or expense changes. Set it aside.\n3. **Mark the direction of the rest.** Early revenue overstates revenue (+). Unaccrued wages understate expense (+). Overstated ending inventory understates cost of sales (+). Duplicate depreciation overstates expense (-).\n4. **Add the overstatements.** $90,000 + $70,000 + $60,000 = $220,000.\n5. **Subtract the understatement.** $220,000 - $40,000 = $180,000.\n\nPretax income is overstated by a net $180,000. On the exam, write a plus or minus beside each item before adding anything; each wrong choice comes from skipping that step.",
+      "followups": [
+        "Why does overstated ending inventory reduce cost of sales?",
+        "What if the wages had been accrued twice instead?",
+        "Is the classification error ignored in forming the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01696.mcq-explain-choices": 1,
+    "MCQ-AUD-01696.mcq-concept": 1,
+    "MCQ-AUD-01696.mcq-steps": 1
+  }
+}

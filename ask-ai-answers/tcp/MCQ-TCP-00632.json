@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00632",
+  "hash": "65e185cd488b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00632.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. With Kodiak's §754 election in effect, Bear Co. gets a §743(b) adjustment that steps up its share of the land's basis to what it paid, and that adjustment offsets its whole share of the gain.\n\n**$0.** This is the answer. Bear paid $300,000, but its 30% share of Kodiak's inside basis is only 30% × ($400,000 + $200,000) = $180,000. The §743(b) adjustment is $300,000 - $180,000 = $120,000. Cash has no built-in gain, so all of it belongs to the land. When Kodiak sells the land, Bear's share of the gain is 30% × ($600,000 - $200,000) = $120,000, and the $120,000 adjustment offsets it.\n\n**$48,000.** This spreads the $120,000 adjustment over the cash and the land by value: the land is $600,000 of Kodiak's $1,000,000 of assets, so it would get only $120,000 × 60% = $72,000, leaving $120,000 - $72,000 = $48,000 of gain. The adjustment goes to the assets whose value exceeds their basis. Cash is worth exactly its basis, so the land takes all $120,000.\n\n**$120,000.** This is Bear's 30% share of Kodiak's $400,000 gain with no §743(b) adjustment. That would be the result if Kodiak had no §754 election, and it would tax Bear on appreciation it paid full price for.\n\n**$400,000.** This is Kodiak's whole gain on the land. A partnership allocates its gain among its partners, and Bear reports only its 30% share, after its basis adjustment.\n\nKodiak has no liabilities, so Bear's purchase price is its whole outside basis; there is no debt share to add.",
+      "followups": [
+        "What if Kodiak had no §754 election?",
+        "Do the other Kodiak partners get any basis adjustment?",
+        "Does the election change Riley's tax on her sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00632.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the **§754 election** and the **§743(b) adjustment** it gives a buyer of a partnership interest.\n\nIn plain English, a buyer pays today's value for the interest, so its outside basis reflects that value. But the partnership's own basis in its assets, the inside basis, does not change when an interest changes hands. Without an adjustment, the buyer would be taxed on appreciation that happened before it bought in, the very appreciation it paid for. A §754 election fixes that by giving the buyer alone a basis adjustment that aligns its share of inside basis with its outside basis.\n\n| Bear Co.'s interest | Amount |\n|---|---:|\n| Purchase price, Bear's outside basis | $300,000 |\n| Bear's 30% share of inside basis, 30% × ($400,000 + $200,000) | 180,000 |\n| §743(b) adjustment, all to the land | 120,000 |\n| Bear's share of Kodiak's gain on the land, 30% × $400,000 | 120,000 |\n| Less the adjustment | (120,000) |\n| Bear's net gain | $0 |\n\nWithout the election, the inside basis is not adjusted unless the partnership has a substantial built-in loss, and Bear would report $120,000 of gain now and recover the excess outside basis only when it sells or liquidates its interest. That is why the chapter lists offering the buyer a §754 election as a way to make an interest more valuable. See [Planning a Sale](/tcp/entity-tax-planning/tax-planning-for-partnerships#planning-a-sale).",
+      "followups": [
+        "Why would a seller offer a §754 election?",
+        "When is a basis adjustment required without an election?",
+        "What if Bear had bought a 50% interest instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00632.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Kodiak's gain on the land.** $600,000 - $200,000 = $400,000.\n2. **Find Bear's share.** 30% × $400,000 = $120,000.\n3. **Find Bear's share of inside basis.** 30% × ($400,000 cash + $200,000 land) = $180,000.\n4. **Compute the §743(b) adjustment.** Outside basis $300,000 - $180,000 = $120,000.\n5. **Allocate the adjustment.** Cash has no built-in gain, so all $120,000 goes to the land.\n6. **Offset the gain.** $120,000 - $120,000 = $0.\n\nAnswer: $0.\n\nA §743(b) adjustment equals the buyer's outside basis minus its share of inside basis. Check it against the buyer's share of the built-in gain: here both are $120,000, which is why the gain disappears.",
+      "followups": [
+        "What happens to the adjustment if Kodiak keeps the land?",
+        "What if Kodiak sold the land for $700,000?",
+        "How would Kodiak's cash affect the adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00632.mcq-explain-choices": 2,
+    "MCQ-TCP-00632.mcq-concept": 2,
+    "MCQ-TCP-00632.mcq-steps": 2
+  }
+}

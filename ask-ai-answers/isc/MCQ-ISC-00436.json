@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00436",
+  "hash": "ad7d26c642ba",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00436.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is baiting. The attacker left infected USB drives with a tempting label where employees would find them and counted on someone plugging one in.\n\n**Baiting.** This is the answer. Baiting leaves infected media, such as USB drives, where someone will find it and use it. The \"Executive Bonuses - Confidential\" label is the bait: it plays on curiosity, and the clerk's curiosity did the rest.\n\n**Pretexting.** Pretexting invents a believable scenario to win a person's trust and extract information, which takes some kind of contact. The stem says no one contacted the clerk beforehand, so there was no scenario and no conversation.\n\n**Spear phishing.** Spear phishing is a targeted email that uses personal details about the victim. Here the malware arrived on a drive found in the parking lot, not in a message.\n\n**Tailgating.** Tailgating is a physical attack on a door: following an authorized person into a secured area. The attacker never entered the building. The clerk carried the drive in herself.\n\nThe detail that the clerk works in accounts payable does not matter to the classification; anyone who plugged in a drive would have been infected. The defenses are training employees never to plug in found media and technical controls that block unknown USB storage devices.",
+      "followups": [
+        "Which technical controls block unknown USB devices?",
+        "Is baiting a physical attack or social engineering?",
+        "How does pretexting usually work in practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00436.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests baiting, the social engineering attack that uses an object instead of a message or a conversation.\n\nSocial engineering manipulates people rather than exploiting technology. Most forms reach the victim through a message or a conversation: phishing and its relatives by email, vishing by phone, smishing by text, pretexting through an invented story. Baiting is the physical one. The attacker leaves infected media, such as USB drives, where people will find it, and relies on curiosity, often sharpened by a label like \"bonuses\" or \"layoffs\", to get it plugged in. Once it is, the malware installs itself.\n\n| Attack | How it reaches the victim |\n|---|---|\n| Baiting | Infected media left where someone will find it |\n| Pretexting | A believable story to win trust and extract information |\n| Spear phishing | A targeted email using personal details |\n| Tailgating (a physical attack) | Following an authorized person through a secured door |\n\nAt Grizzly, several USB drives labeled \"Executive Bonuses - Confidential\" were left in the parking lot. A clerk picked one up, plugged it into her computer, and gave an outside attacker remote access. No one contacted her and no one entered the building, so it is not pretexting, spear phishing, or tailgating. It is baiting.\n\nBecause the attack works on curiosity, the defenses are training employees never to plug in found media, backed by technical controls that block unknown USB storage devices. See [Social Engineering](/isc/security/threats-and-attacks#social-engineering).",
+      "followups": [
+        "Why do baiting attacks use labels like \"bonuses\"?",
+        "What physical attacks exploit an organization's premises?",
+        "How does security awareness training address baiting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00436.mcq-explain-choices": 1,
+    "MCQ-ISC-00436.mcq-concept": 1,
+    "MCQ-ISC-00436.mcq-remember": 1
+  }
+}

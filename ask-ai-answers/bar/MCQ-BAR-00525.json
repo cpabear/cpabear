@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00525",
+  "hash": "cd520c9603cb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00525.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $175,000: $100,000 of the fixed fee, recognized over the four-year term, plus $75,000 of royalties on Polar's Year 1 sales.\n\n**$100,000.** This recognizes the fixed fee over the term, $400,000 ÷ 4, but leaves out the royalty. A sales-based royalty is recognized as the licensee's sales occur: 3% × $2,500,000 = $75,000 for Year 1.\n\n**$175,000.** This is the answer. A brand name is symbolic IP, so the license is a right to access, recognized over time: $400,000 ÷ 4 = $100,000. The royalty falls under the exception for sales-based royalties and is recognized at the later of Polar's sales and the satisfaction of the obligation it relates to, which here means as Polar sells: $75,000. Total: $100,000 + $75,000 = $175,000.\n\n**$190,000.** This estimates the royalties for the whole term, 3% × $12,000,000 = $360,000, adds them to the fee, and spreads the total evenly: ($400,000 + $360,000) ÷ 4 = $190,000. Sales-based royalties on a license are an exception to the variable consideration rules: they are not estimated at inception, however predictable they are.\n\n**$475,000.** This recognizes the whole $400,000 fee at signing, as for functional IP such as software, plus the $75,000 royalty. A brand has no standalone functionality; its value comes from Bear's ongoing activities, so the license is recognized over time.\n\nThe $12,000,000 sales forecast is there to distract. At December 31, Year 1, Bear reports the $300,000 of the fee not yet earned as a contract liability.",
+      "followups": [
+        "What if the license were for finished software instead?",
+        "How would a usage-based royalty be recognized?",
+        "What if Polar's Year 1 sales were zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00525.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two license rules at once: the nature of the IP, and the exception for sales-based royalties.\n\nThe idea: a brand is worth only what its owner keeps doing to support it, so a licensee of a brand is buying access to something that lives and changes over the license period. Revenue follows the period. A royalty, meanwhile, is not guessed at in advance: it is recognized as the licensee's sales happen.\n\nThe rules:\n\n| Item | Rule | Bear's Year 1 revenue |\n|---|---|--:|\n| Fixed fee for symbolic IP (a brand) | Right to access: over time | $400,000 ÷ 4 = $100,000 |\n| Sales-based royalty | At the later of the customer's sale and satisfaction of the related obligation; not estimated at inception | 3% × $2,500,000 = $75,000 |\n| Total | | $175,000 |\n\nHad the license been for functional IP, such as finished software, the fixed fee would have been recognized when Polar could first use it. And had the royalty been treated like other variable consideration, Bear would have estimated it from the $12,000,000 forecast and constrained it. Neither applies here.\n\nThe license is Bear's only promise, so the royalty relates to an obligation being satisfied over the term, and the later event each year is Polar's sales. That gives $175,000 for Year 1, with $300,000 of the fee left as a contract liability. See [Licenses of Intellectual Property](/bar/technical-accounting-assets-and-revenue/revenue-recognition#licenses-of-intellectual-property).",
+      "followups": [
+        "Why is a brand symbolic rather than functional IP?",
+        "When would functional IP be recognized over time?",
+        "What if the license were not distinct from a service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00525.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the IP.** A brand name has no standalone functionality: symbolic IP, a right to access, recognized over time.\n2. **Recognize the fixed fee.** $400,000 ÷ 4 years = $100,000 for Year 1.\n3. **Apply the royalty exception.** Sales-based royalties are recognized as the licensee's sales occur, not estimated. Year 1: 3% × $2,500,000 = $75,000.\n4. **Set aside the forecast.** The $12,000,000 of expected sales over four years is not used.\n5. **Add.** $100,000 + $75,000 = $175,000.\n6. **Check the balance sheet.** $400,000 - $100,000 = $300,000 of the fee remains a contract liability.\n\nThe answer is $175,000.\n\nOn the exam, split a license payment into its fixed part and its royalty part, and apply a different rule to each: the nature of the IP decides the fixed fee, and the royalty exception decides the rest.",
+      "followups": [
+        "What entry records the $400,000 at signing?",
+        "How much revenue will Bear recognize from the fee in Year 4?",
+        "Would the royalty be estimated if Bear sold goods instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00525.mcq-explain-choices": 1,
+    "MCQ-BAR-00525.mcq-concept": 1,
+    "MCQ-BAR-00525.mcq-steps": 1
+  }
+}

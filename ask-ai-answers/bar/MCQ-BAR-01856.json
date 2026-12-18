@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01856",
+  "hash": "959173f46195",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01856.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,500. Canceling an order reverses the encumbrance still open on it, at its estimated cost, and that much of the appropriation becomes available again.\n\n**$0.** This assumes a cancellation has no budgetary effect because no expenditure is recorded. No expenditure is recorded for goods that never arrive, but their encumbrance stays on the books until it is reversed, and reversing it frees that part of the appropriation.\n\n**$21,250.** This takes the whole order less the invoice: $60,000 - $38,750. That reverses the encumbrance for the 250 chairs received at their invoice amount. The encumbrance for the part received is reversed at its estimate, 250 × $150 = $37,500, so $22,500 remains open, not $21,250.\n\n**$22,500.** This is the answer. The 150 chairs canceled were encumbered at $150 each: 150 × $150 = $22,500. Reversing that encumbrance returns $22,500 to the available appropriation.\n\n**$23,250.** This prices the canceled chairs at the actual cost of those received, $38,750 / 250 = $155 each, so 150 × $155. The open part of an order stays at its original estimate, and the price of the first shipment does not change it.\n\n| Event | Encumbrances | Expenditures |\n|---|---:|---:|\n| Order 400 chairs at $150 | +60,000 | 0 |\n| 250 chairs arrive | -37,500 | +38,750 |\n| Cancel 150 chairs | -22,500 | 0 |\n| End of the order | 0 | 38,750 |\n\nIn all, the order used $38,750 of the appropriation, the actual cost of what arrived.",
+      "followups": [
+        "What entry records the cancellation?",
+        "What if the rest of the order were still open at year-end?",
+        "What were outstanding encumbrances right after the June delivery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01856.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests partial deliveries and canceled orders.\n\n**The idea.** A purchase order sets aside part of the appropriation for goods not yet received. If only some of the goods come, only their share of the set-aside is released. If the rest of the order is called off, the remaining set-aside is released too, and the government can spend that authority on something else.\n\n**The rule.** When part of an order arrives, reverse the encumbrance for the estimated cost of the part received and leave the rest open, and record the expenditure at the actual invoice. When an order is canceled, reverse the remaining encumbrance. No expenditure is recorded for goods that never arrive. Because the available appropriation is appropriations minus expenditures minus outstanding encumbrances, reversing an encumbrance with no expenditure raises the available amount dollar for dollar.\n\n**Applied here.** Bear City encumbered 400 × $150 = $60,000. In June it reversed 250 × $150 = $37,500 and recorded $38,750 of expenditures, leaving $22,500 encumbered for 150 chairs. In August it canceled those chairs and reversed the rest:\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 22,500\nCr. Encumbrances[bud] 22,500\n```\n\nThe available appropriation rises by $22,500.\n\nSee [Partial Deliveries and Canceled Orders](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#partial-deliveries-and-canceled-orders).",
+      "followups": [
+        "Why is the reversal at the estimate, not the invoice?",
+        "How much of the appropriation did the whole order use?",
+        "What if the city had received all 400 chairs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01856.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the original encumbrance.** 400 × $150 = $60,000.\n2. **Reverse the part received at its estimate.** 250 × $150 = $37,500, not the $38,750 invoice.\n3. **Find the encumbrance still open.** $60,000 - $37,500 = $22,500, which is also 150 × $150.\n4. **Cancel the rest.** Reversing the $22,500 encumbrance, with no expenditure, frees $22,500 of the appropriation.\n\nThe cancellation increases the available appropriation by $22,500. On the exam, price every open part of an order at its original estimate, never at the invoice price of what has already arrived.",
+      "followups": [
+        "What were the June entries for the 250 chairs?",
+        "What if the 250 chairs had cost $36,000?",
+        "Would the cancellation change Year 2 expenditures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01856.mcq-explain-choices": 1,
+    "MCQ-BAR-01856.mcq-concept": 1,
+    "MCQ-BAR-01856.mcq-steps": 1
+  }
+}

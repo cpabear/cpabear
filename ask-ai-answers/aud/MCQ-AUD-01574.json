@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01574",
+  "hash": "aaeb7b95d33b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01574.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.25%; yes. The voided invoice is replaced, not counted, so the sample has 1 deviation in 80, and a nonstatistical sample is judged by comparing its rate with the expected rate used in planning.\n\n**1.25%; yes.** This is the answer. 1 ÷ 80 = 1.25%, which does not exceed the 2% expected rate. The auditor can generally conclude that the risk that the true rate exceeds the 7% tolerable rate is acceptable, and the deviation, an isolated oversight with no sign of intent, gives no reason to think otherwise.\n\n**1.25%; no.** The rate is right, but this treats one deviation as enough to rule out reliance. That is how discovery sampling works, where the expected rate is near zero and a single deviation is significant. In an ordinary nonstatistical sample, the auditor compares the sample rate with the expected rate, and 1.25% passes.\n\n**2.50%; yes.** This makes two mistakes. It counts the voided invoice as a deviation (2 ÷ 80 = 2.5%), and then it compares 2.5% with the 7% tolerable rate instead of the 2% expected rate. A sample rate below the tolerable rate is not enough on its own, because the true rate could be higher than the sample shows.\n\n**2.50%; no.** This compares with the right yardstick but counts the voided invoice as a deviation. A properly voided invoice was never subject to the matching control, so the auditor replaces it with another invoice. With the correct count, the rate is 1.25%, not 2.5%.\n\n| Item | Treatment |\n|---|---|\n| Voided invoice | Replaced; not a deviation |\n| Invoice paid without a receiving report | 1 deviation |\n| Sample deviation rate | 1 ÷ 80 = 1.25% |\n| Compared with | 2% expected rate: does not exceed it |",
+      "followups": [
+        "What if the sample had found two deviations?",
+        "Why not compare the sample rate with the tolerable rate?",
+        "What if the deviation looked intentional?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01574.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates a nonstatistical sample for a test of controls.\n\nThe idea: a statistical sample comes with an upper deviation rate that measures sampling risk. A nonstatistical sample does not, so the auditor needs another yardstick. The one the AICPA's audit sampling guide uses is the expected deviation rate from planning. Sample sizes are planned so that finding no more deviations than expected leaves room under the tolerable rate for sampling risk.\n\nThe rule:\n\n- If the sample deviation rate **exceeds** the expected rate used to plan the sample, the auditor generally concludes that the risk that the true rate exceeds the tolerable rate is unacceptably high, and it does not rely on the control as planned.\n- If the sample deviation rate **does not exceed** the expected rate, the auditor can generally conclude that the risk is acceptable, after also considering the nature of the deviations.\n\nThe count must be right first. A properly voided document was never subject to the control, so it is replaced, not counted as a deviation.\n\nApplied to Cub: the voided invoice is replaced, leaving 1 deviation in 80 invoices, a sample rate of 1.25%. That does not exceed the 2% expected rate, and the deviation was an isolated oversight with no sign of intent. The auditor relies on the matching control as planned. Comparing 1.25% with the 7% tolerable rate happens to point the same way here, but it is the wrong test and would mislead in other cases.\n\nSee [Evaluating a Nonstatistical Sample](/aud/audit-sampling/sampling-for-tests-of-controls#evaluating-a-nonstatistical-sample).",
+      "followups": [
+        "Does a nonstatistical sample still carry sampling risk?",
+        "What happens if the sample rate exceeds the expected rate?",
+        "Would a missing invoice count as a deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01574.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Deal with the voided invoice.** It was properly voided, so it was never subject to the control. The auditor replaced it, and it is not a deviation.\n2. **Count the deviations.** One invoice was paid without a matching receiving report: 1 deviation.\n3. **Compute the sample deviation rate.** 1 ÷ 80 = 1.25%.\n4. **Pick the yardstick.** A nonstatistical sample has no upper deviation rate, so compare the sample rate with the 2% expected rate used to plan the sample.\n5. **Compare.** 1.25% does not exceed 2%, so the risk that the true rate exceeds 7% is generally acceptable.\n6. **Consider the nature.** An isolated oversight with no sign of intent does not change the conclusion.\n\nThe answer is 1.25%; yes. On the exam, ask first whether the sample is statistical or nonstatistical, because that decides which rate the sample rate is compared with.",
+      "followups": [
+        "What if two deviations had been found?",
+        "What if the voided invoice had been counted?",
+        "How would a statistical sample be evaluated instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01574.mcq-explain-choices": 1,
+    "MCQ-AUD-01574.mcq-concept": 1,
+    "MCQ-AUD-01574.mcq-steps": 1
+  }
+}

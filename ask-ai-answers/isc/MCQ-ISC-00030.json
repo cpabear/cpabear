@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00030",
+  "hash": "35c8022f3ab8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00030.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is disbursements. The clerk's comparison of the vendor's invoice with the purchase order and the receiving report is the three-way match, and in the chapter's list of AIS business processes, matching invoices is the first activity of disbursements.\n\n**Purchasing.** Purchasing covers requisitioning, selecting vendors, issuing purchase orders, and receiving. It produces two of the three documents in the match, the purchase order and the receiving report, which is what makes it tempting. But purchasing ends when the goods arrive. The invoice comes later, and so does the match.\n\n**Cash collections.** Cash collections covers receiving and depositing customers' payments and applying them to receivables. Kodiak is paying a vendor, not collecting from a customer, so this process is on the wrong side of the transaction.\n\n**Disbursements.** This is the answer. Disbursements covers matching invoices, then authorizing and making payments, and its documents are vendor invoices, payment vouchers, and checks or electronic payments. The comparison decides whether Kodiak pays, since the system schedules payment only for invoices that agree, so it is the first control in disbursements.\n\n**General ledger and reporting.** This process records journal entries and prepares the trial balance and financial statements. The payment will eventually be recorded there, but the invoice match happens before any payment is recorded.\n\nThe details about the buyer issuing a purchase order and the receiving dock preparing a receiving report describe purchasing. They set the scene, but the question asks only about the clerk's comparison.",
+      "followups": [
+        "Where does the purchase-to-pay cycle begin and end?",
+        "Which process records the payment in the ledger?",
+        "Could an RPA bot perform this three-way match?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00030.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the chapter divides the purchase-to-pay cycle between two AIS business processes.\n\nAn AIS supports a set of business processes, each with its own activities and documents. Buying and paying for goods spans two of them:\n\n| Process | Key activities | Key documents |\n|---|---|---|\n| Purchasing | Requisitioning, selecting vendors, issuing purchase orders, receiving | Requisitions, purchase orders, receiving reports |\n| Disbursements | Matching invoices, authorizing and making payments | Vendor invoices, payment vouchers, checks and electronic payments |\n\nThe dividing line is the arrival of the goods. Purchasing ends with the receiving report. Disbursements begins when the vendor's invoice comes in: the invoice is matched with the purchase order and the receiving report (the three-way match), and only then is payment authorized and made.\n\nAt Kodiak, the buyer's purchase order and the dock's receiving report are purchasing. The accounts payable clerk's comparison uses those two documents, but it is triggered by the vendor's invoice and decides whether Kodiak pays: the system schedules payment only for invoices that agree. That makes it the first control in disbursements, which is why disbursements is the answer. See [Accounting Information Systems (AIS)](/isc/information-systems/enterprise-and-accounting-information-systems#accounting-information-systems-ais).",
+      "followups": [
+        "Is the receiving report part of purchasing or disbursements?",
+        "Which documents belong to the sales process?",
+        "What does the treasury process cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00030.mcq-explain-choices": 1,
+    "MCQ-ISC-00030.mcq-concept": 1,
+    "MCQ-ISC-00030.mcq-remember": 1
+  }
+}

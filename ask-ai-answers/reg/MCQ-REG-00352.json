@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00352",
+  "hash": "35fdfe8c5bfb",
+  "answers": [
+    {
+      "id": "MCQ-REG-00352.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $19,500. Rent from the apartments is 82% of the building's gross rental income, at least 80%, so the building is residential rental property, depreciated straight-line over 27.5 years under the mid-month convention: ($1,058,000 - $200,000) ÷ 27.5 × 7.5/12 = $19,500.\n\n**$13,750.** This uses 39 years: $858,000 ÷ 39 × 7.5/12 = $13,750. A mixed-use building is nonresidential only if it fails the 80% test, and $123,000 ÷ $150,000 = 82% passes.\n\n**$15,600.** This applies the half-year convention: $31,200 × 6/12. Residential rental buildings, like all buildings, use the mid-month convention.\n\n**$18,200.** This counts June through December, 7 months, and leaves out May: $31,200 × 7/12. Under the mid-month convention, the month the building is placed in service counts as half a month.\n\n**$19,500.** This is the answer. The depreciable basis leaves out the land: $1,058,000 - $200,000 = $858,000. A full year is $858,000 ÷ 27.5 = $31,200, and half of May plus June through December is 7.5 months: $31,200 × 7.5/12 = $19,500.\n\nPolar's decision not to elect out of bonus depreciation is there to distract. A building's recovery period is longer than 20 years, so it gets no bonus depreciation either way.",
+      "followups": [
+        "What if the pharmacy's rent had been $35,000?",
+        "Does an owner's own apartment count in the 80% test?",
+        "Why does a building get no bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00352.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to classify a mixed-use building and then depreciate it under the mid-month convention.\n\nA building with both apartments and commercial tenants is classified by where its rent comes from, not by how its space is divided. It is **residential rental property**, depreciated straight-line over 27.5 years, if 80% or more of its gross rental income for the year comes from dwelling units. Otherwise it is nonresidential real property, depreciated over 39 years. Either way:\n\n- the land under it is not depreciable,\n- it uses the mid-month convention, so the first month counts as half a month, and\n- it gets no bonus depreciation, because its recovery period is longer than 20 years.\n\n| Step | Polar's building |\n|---|---|\n| Dwelling-unit share of rent | $123,000 ÷ $150,000 = 82%, so 27.5-year property |\n| Depreciable basis | $1,058,000 - $200,000 = $858,000 |\n| Full year | $858,000 ÷ 27.5 = $31,200 |\n| 2026, mid-May through December | $31,200 × 7.5/12 = $19,500 |\n\nSo Polar deducts $19,500. Had the pharmacy's rent pushed the apartments' share below 80%, the same building would be 39-year property. See [Residential Rental Property](/reg/property-transactions/how-to-review-a-depreciation-schedule#residential-rental-property).",
+      "followups": [
+        "Do hotel rooms count as dwelling units?",
+        "What if Polar lived in one of the apartments?",
+        "Is the 80% test based on floor space or rent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00352.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the building.** Dwelling-unit rent ÷ total rent = $123,000 ÷ ($123,000 + $27,000) = $123,000 ÷ $150,000 = 82%. That is at least 80%, so the building is residential rental property: 27.5-year straight-line.\n2. **Remove the land.** $1,058,000 - $200,000 = $858,000.\n3. **Compute a full year.** $858,000 ÷ 27.5 = $31,200.\n4. **Count the months under the mid-month convention.** Placed in service in May: half of May plus June through December = 7.5 months.\n5. **Compute 2026 depreciation.** $31,200 × 7.5/12 = $19,500.\n6. **Skip bonus depreciation.** A building's recovery period is longer than 20 years, so the election facts do not matter.\n\nThe answer is $19,500. On the exam, the 80% test uses rent, not floor space, so compute the percentage from the income figures before choosing 27.5 or 39 years.",
+      "followups": [
+        "What would Polar's 2027 depreciation be?",
+        "What if the building went into service in December?",
+        "How would the deduction change over 39 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00352.mcq-explain-choices": 1,
+    "MCQ-REG-00352.mcq-concept": 1,
+    "MCQ-REG-00352.mcq-steps": 1
+  }
+}

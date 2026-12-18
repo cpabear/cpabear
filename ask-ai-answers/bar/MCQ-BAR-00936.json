@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00936",
+  "hash": "60474df80aaf",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00936.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Debit net investment income; credit investments.\" The change in the fair value of investments is part of net investment income, so a decline reduces it and reduces the carrying amount of the investments.\n\n**Debit administrative expenses; credit investments.** Administrative expenses are the costs of running the plan, such as staff, actuarial, and audit costs. A change in the fair value of investments is part of net investment income, not a cost of administration.\n\n**Debit net position restricted for pensions; credit investments.** The decline does reduce net position, but through the statement of changes, as part of net investment income. Charging net position directly would leave the decline out of the year's additions.\n\n**No entry until the investments are sold.** This waits for a realized loss. Fiduciary funds generally report investments at fair value, so the decline is recognized now, whether or not the investments are sold.\n\n**Debit net investment income; credit investments.** This is the answer:\n\n```journal\nJun 30, Year 2\nDr. Net Investment Income[add] 900,000\nCr. Investments[a] 900,000\n```\n\nWith the $1,100,000 of interest and dividends, net investment income for the year is $1,100,000 - $900,000 = $200,000, reported among additions.",
+      "followups": [
+        "What if the decline exceeded interest and dividends?",
+        "How does the interest and dividends entry look?",
+        "Where are investment manager fees reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00936.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a fiduciary fund records changes in the fair value of its investments.\n\nThe idea: a pension trust fund reports investments at fair value, so every change in value, up or down, is recognized as it happens, sold or not. That change is part of the plan's investment results for the year, so it runs through net investment income, an addition, alongside interest and dividends.\n\nThe rule: net investment income = the net increase (or decrease) in the fair value of investments + interest, dividends, and other investment income - investment expense. It is reported among additions on the statement of changes in fiduciary net position.\n\nFor Bear City's pension trust fund, the $900,000 decline:\n\n```journal\nJun 30, Year 2\nDr. Net Investment Income[add] 900,000\nCr. Investments[a] 900,000\n```\n\nThe interest and dividends received in cash during the year:\n\n```journal\nDr. Cash[a] 1,100,000\nCr. Net Investment Income[add] 1,100,000\n```\n\nNet investment income for the year is $1,100,000 - $900,000 = $200,000, reported among additions. That the fund sold no investments does not matter: under fair value, the decline is recognized now. See [Summary Journal Entries](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#summary-journal-entries).",
+      "followups": [
+        "How would a $900,000 increase be recorded?",
+        "What is separated out as investment expense?",
+        "Where does net investment income appear on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00936.mcq-explain-choices": 1,
+    "MCQ-BAR-00936.mcq-concept": 1,
+    "MCQ-BAR-00936.mcq-remember": 1
+  }
+}

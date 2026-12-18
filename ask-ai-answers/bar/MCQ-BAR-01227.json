@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01227",
+  "hash": "a9de9f0d6766",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01227.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Total appropriations rise by $60,000 and estimated revenues by $40,000, so the planned surplus falls by $60,000 - $40,000 = $20,000. The $150,000 move from streets to police changes no totals.\n\n**$20,000.** This is the answer. The fire increase is a $60,000 credit to Appropriations, the new inspection fee a $40,000 debit to Estimated Revenues, and Budgetary Fund Balance is debited the $20,000 difference. The transfer between departments is a separate entry within Appropriations.\n\n**$60,000.** This records the fire department's $60,000 increase but not the higher revenue estimate. The $40,000 debit to Estimated Revenues offsets part of the new appropriation, so only $60,000 - $40,000 = $20,000 falls to Budgetary Fund Balance.\n\n**$100,000.** This treats the revenue increase as adding to the debit: $60,000 + $40,000 = $100,000. A higher revenue estimate raises the planned surplus, so it reduces the debit to Budgetary Fund Balance rather than adding to it.\n\n**$170,000.** This treats the $150,000 moved to police as new appropriations: $150,000 + $60,000 - $40,000 = $170,000. A transfer between departments debits one appropriation and credits another, leaving the total, and Budgetary Fund Balance, unchanged.\n\nThe entries:\n\n```journal\nDr. Appropriations (Streets)[bud] 150,000\nCr. Appropriations (Police)[bud] 150,000\n```\n\n```journal\nDr. Estimated Revenues[bud] 40,000\nDr. Budgetary Fund Balance[bud] 20,000\nCr. Appropriations (Fire)[bud] 60,000\n```",
+      "followups": [
+        "Did the streets-to-police move need council approval?",
+        "What if the fee raised estimated revenues by $80,000?",
+        "How do these changes appear in the final budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01227.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which budget changes affect Budgetary Fund Balance and which only reshuffle the detail.\n\nThe idea: Budgetary Fund Balance holds the planned surplus or deficit. It moves only when the plan's totals move: when expected inflows or authorized outflows go up or down. Moving spending authority from one department to another leaves both totals where they were, so the planned surplus does not change.\n\nThe rule: each amendment is recorded for its net change. A **transfer between appropriations** debits one department's appropriation and credits another's in the subsidiary ledger, with no effect on total appropriations or Budgetary Fund Balance. An **increase in appropriations** is a credit, an **increase in estimated revenues** is a debit, and Budgetary Fund Balance takes the difference.\n\n| Change | Effect on total appropriations | Effect on estimated revenues | Effect on planned surplus |\n|---|--:|--:|--:|\n| Streets to police | $0 | $0 | $0 |\n| Fire increase | +60,000 | 0 | (60,000) |\n| Inspection fee | 0 | +40,000 | +40,000 |\n| Net | +$60,000 | +$40,000 | ($20,000) |\n\nThe planned surplus falls by $20,000, so Bear City debits Budgetary Fund Balance $20,000. See [Transfers Between Appropriations](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#transfers-between-appropriations).",
+      "followups": [
+        "Why is Appropriations called a control account?",
+        "What if the council had lowered the fire appropriation instead?",
+        "How are the police department's expenditures measured after the move?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01227.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the changes.** The streets-to-police move is a transfer between appropriations. The fire increase and the inspection fee change the budget's totals.\n2. **Drop the transfer.** It debits Appropriations (Streets) and credits Appropriations (Police) $150,000. Total appropriations do not change, so it does not touch Budgetary Fund Balance.\n3. **Record the fire increase.** Credit Appropriations $60,000.\n4. **Record the fee.** Debit Estimated Revenues $40,000.\n5. **Balance the entry.** Credits of $60,000 less debits of $40,000 leave $20,000 needed on the debit side: debit Budgetary Fund Balance $60,000 - $40,000 = $20,000.\n\nThe answer is $20,000.\n\nOn the exam, a move \"from one department to another\" is a transfer between appropriations. Take it out first; only changes in the totals reach Budgetary Fund Balance.",
+      "followups": [
+        "What if the council also cut parks by $30,000?",
+        "How would a planned transfer out change the entry?",
+        "Why does a higher revenue estimate shrink the debit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01227.mcq-explain-choices": 1,
+    "MCQ-BAR-01227.mcq-concept": 1,
+    "MCQ-BAR-01227.mcq-steps": 1
+  }
+}

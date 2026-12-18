@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01624",
+  "hash": "03e691ca59e6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01624.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Panda building costly improvements that will outlast the option date. After commencement, a lessee reassesses the lease term only when a significant event or change in circumstances within its control affects whether it is reasonably certain to exercise an option.\n\n**Market rents rise above the renewal rent.** This does give Panda a reason to renew, but it is a market-based change, outside Panda's control. Market changes alone do not trigger a reassessment; otherwise, lessees would revisit every lease each time the property market moved.\n\n**Panda's borrowing rate rises.** A change in interest rates is outside Panda's control and has nothing to do with whether Panda will renew. It does not trigger a reassessment of the lease term.\n\n**The landlord sells the building.** A new owner steps into the lessor's place, and Panda's rights and incentives under the lease stay the same. This is the lessor's event, not Panda's.\n\n**Panda builds costly improvements.** This is the answer. Building significant leasehold improvements is Panda's own decision, and improvements that will still have value when the option can be exercised are an asset-based incentive to renew: Panda would give that value up by leaving. That can make renewal reasonably certain, so Panda must reassess the lease term.\n\nThe chapter names subleasing the asset beyond the option date as another event of this kind.",
+      "followups": [
+        "What factors decide whether an option is reasonably certain?",
+        "Would subleasing the store past Year 5 trigger a reassessment?",
+        "Does management's intent to renew trigger a reassessment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01624.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a lessee must revisit its judgment about a renewal option after the lease begins.\n\n**The idea.** Whether a lessee is reasonably certain to renew is judged at commencement from its economic incentives. Those incentives can change, but the standard does not want lessees chasing every market move. So it asks for a fresh look only when the lessee itself does something significant that bears on the option.\n\n**The rule.** After commencement, the lessee reassesses the lease term only when a significant event or change in circumstances within its control affects whether it is reasonably certain to exercise (or not exercise) an option. Examples are building major leasehold improvements and subleasing the asset beyond the option date. Changes in market rents, interest rates, or the lessor's ownership are outside the lessee's control and do not trigger a reassessment by themselves.\n\n**Applied to Panda.** At commencement, Panda was not reasonably certain to renew, so the term was five years. If in Year 2 Panda builds costly improvements that will still be valuable at the option date, it has created an asset-based incentive to renew through its own decision. That is a triggering event, and Panda must reassess whether renewal is now reasonably certain.\n\nSee [Judging Whether an Option Is Reasonably Certain](/bar/technical-accounting-combinations-and-reporting/leases#judging-whether-an-option-is-reasonably-certain) for the four kinds of factors.",
+      "followups": [
+        "What are the four kinds of factors in the judgment?",
+        "Does past renewal practice decide the question?",
+        "Why doesn't a market-rent option create an incentive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01624.mcq-explain-choices": 1,
+    "MCQ-BAR-01624.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00537",
+  "hash": "45bf27ad29e8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00537.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $475,000. The parking level is not distinct from the building, so the modification is part of the existing contract, handled with a cumulative catch-up: progress at the end of Year 2 is measured against the new price and the new estimate of total costs.\n\nYear 1 progress was $400,000 ÷ $800,000 = 50%, so Polar recognized 50% × $1,000,000 = $500,000.\n\n**$437,500.** This ignores the modification and measures progress against the original price and cost estimate: $750,000 ÷ $800,000 = 93.75%, × $1,000,000 = $937,500, less $500,000. On January 2, Year 2, the added $300,000 of price and $200,000 of costs became part of the contract.\n\n**$466,667.** This accounts for the modification prospectively: $800,000 of remaining consideration ($1,300,000 - $500,000) spread over $600,000 of remaining costs ($1,000,000 - $400,000), so $350,000 ÷ $600,000 × $800,000. The prospective method applies only when the remaining goods or services are distinct from those already transferred; here the building, parking level included, is a single obligation.\n\n**$475,000.** This is the answer. New price: $1,300,000. New total costs: $1,000,000. Costs to date: $400,000 + $350,000 = $750,000, so progress is 75%. Cumulative revenue: 75% × $1,300,000 = $975,000. Year 2 revenue: $975,000 - $500,000 = $475,000.\n\n**$975,000.** This is cumulative revenue through Year 2. Year 2 revenue is the cumulative amount less the $500,000 recognized in Year 1.\n\nThe $600,000 billed in Year 2 is there to distract: billings affect the contract asset or contract liability, not revenue.",
+      "followups": [
+        "What is Polar's gross profit for Year 2?",
+        "What if the parking level were a distinct service?",
+        "Why is the building recognized over time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00537.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines contract modifications with revenue recognized over time.\n\n**The modification.** A change in scope or price is a separate contract only if it adds distinct goods or services at their standalone selling price. Otherwise:\n\n| Remaining goods or services | Method |\n|---|---|\n| Distinct from those already transferred | Prospective: treat it as a new contract for what remains |\n| Not distinct (part of a single obligation) | Cumulative catch-up adjustment on the existing contract |\n\n**Over-time revenue.** The building is on the customer's land, so Polar's work creates an asset the customer controls, and revenue is recognized over time with the cost-to-cost method. Progress is cumulative: revenue for the year is cumulative revenue less earlier years' revenue.\n\nPut together: the parking level is not distinct from the building, which stays a single performance obligation, so the new price and the new cost estimate replace the old ones, and the catch-up falls in Year 2.\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Contract price | $1,000,000 | $1,300,000 |\n| Estimated total costs | $800,000 | $1,000,000 |\n| Costs to date | $400,000 | $750,000 |\n| Progress | 50% | 75% |\n| Cumulative revenue | $500,000 | $975,000 |\n| Revenue for the year | $500,000 | $475,000 |\n\nSee [Contract Modifications](/far/special-topics-and-transactions/revenue-recognition#contract-modifications).",
+      "followups": [
+        "How does a cumulative catch-up differ from the prospective method?",
+        "Which over-time criterion does building on customer land meet?",
+        "What if the new costs exceeded the new price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00537.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 revenue.** Progress: $400,000 ÷ $800,000 = 50%. Revenue: 50% × $1,000,000 = $500,000.\n2. **Classify the modification.** The parking level is not distinct, and the building stays one performance obligation, so use a cumulative catch-up on the existing contract.\n3. **Update the contract.** Price: $1,000,000 + $300,000 = $1,300,000. Estimated total costs: $800,000 + $200,000 = $1,000,000.\n4. **Costs to date at the end of Year 2.** $400,000 + $350,000 = $750,000.\n5. **Progress.** $750,000 ÷ $1,000,000 = 75%.\n6. **Cumulative revenue.** 75% × $1,300,000 = $975,000.\n7. **Year 2 revenue.** $975,000 - $500,000 = $475,000.\n\nThe $600,000 billed does not enter revenue.\n\nOn the exam, when a modification adds work that is not distinct, fold the new price and costs into the contract totals and let the cumulative computation carry the catch-up.",
+      "followups": [
+        "What if the added costs were only $100,000?",
+        "Why isn't Year 1 revenue adjusted for the modification?",
+        "How do the Year 2 billings affect the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00537.mcq-explain-choices": 1,
+    "MCQ-FAR-00537.mcq-concept": 1,
+    "MCQ-FAR-00537.mcq-steps": 1
+  }
+}

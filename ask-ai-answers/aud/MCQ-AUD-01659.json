@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01659",
+  "hash": "e914f5640932",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01659.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to treat it as a fraud risk factor in assessing the risks of material misstatement. AU-C 550 requires the auditor to consider a related party with dominant influence when identifying and assessing the risks of material misstatement due to fraud.\n\n**Treat it as a fraud risk factor.** This is the answer. A founder who has significant contracts referred to them for final approval and has vetoed board decisions can push through transactions that no one else reviews. That weakens the controls that would check the founder's transactions, so the auditor considers it in assessing fraud risk and responds, for example with more detailed testing of the transactions the founder initiated and a closer reading of board minutes.\n\n**Reduce the testing of contracts the founder approved.** This gets the logic backward. The founder's approval is not independent review, because the founder is the related party whose transactions need checking. Dominant influence calls for more testing of those transactions, not less.\n\n**Withdraw because dominance indicates fraud.** Dominant influence raises the risk of fraud, but it is not evidence of fraud. Many owner-managed companies are run honestly. The mistake is treating a risk factor as a finding. The auditor responds to the risk and withdraws only if later evidence calls for it.\n\n**Modify the opinion because the transactions escape review.** Weak controls over the founder's transactions shape how the auditor plans and performs the audit. They do not by themselves misstate the financial statements or prevent the auditor from obtaining evidence, so they are not a basis for a modified opinion. The mistake is confusing a control weakness with a reporting problem.\n\nNote that the 70% stake was not what showed dominance. Ownership alone does not; behavior such as vetoes and referrals for final approval does.",
+      "followups": [
+        "What are the other signs of dominant influence?",
+        "Does a 70% owner always have dominant influence?",
+        "How would the auditor test the founder's transactions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01659.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor deals with a related party that has dominant influence over the entity. In plain English: when one person can push through any deal without anyone else checking it, the usual safeguards stop working, and the risk of fraud goes up.\n\nThe rule: AU-C 550 requires the auditor, when it identifies fraud risk factors, including a related party with dominant influence, to consider them in identifying and assessing the risks of material misstatement due to fraud. Dominance shows in behavior, not ownership alone. Signs include:\n\n- Vetoing significant business decisions of management or those charged with governance\n- Having significant transactions referred to it for final approval\n- Little or no debate among management and the board about its proposals\n- Transactions with it, or a close family member, that are rarely reviewed and approved independently\n\nDominant influence is not wrongdoing in itself, but it weakens the controls over the related party's transactions, so the auditor responds, for example with more detailed testing of the transactions the party initiated and a closer reading of board minutes.\n\nApplied to Panda, the founder has significant contracts referred for final approval and has vetoed board decisions, two of the signs. The auditor therefore treats the founder's dominance as a fraud risk factor in assessing the risks of material misstatement, and plans its procedures accordingly. It does not withdraw or modify the opinion on that basis alone.\n\nSee [Related Parties with Dominant Influence](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#related-parties-with-dominant-influence) in the chapter.",
+      "followups": [
+        "Is an earnings-based bonus a sign of dominant influence?",
+        "Does dominant influence mean the founder is committing fraud?",
+        "Should board minutes be read differently when dominance exists?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01659.mcq-explain-choices": 1,
+    "MCQ-AUD-01659.mcq-concept": 1
+  }
+}

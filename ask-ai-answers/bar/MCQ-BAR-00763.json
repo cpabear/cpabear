@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00763",
+  "hash": "9148e8fb589b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00763.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,505. The purchase option Sloth is reasonably certain to exercise makes the lease sales-type and is itself a lease payment, so the lease receivable is $106,920 + $33,585 = $140,505, and the selling profit is $140,505 - $110,000 = $30,505.\n\n**($3,080).** This leaves the $40,000 exercise price out of the lease receivable but still treats the lease as sales-type: $40,000 × 2.673012 = $106,920, and $106,920 - $110,000 = ($3,080). The exercise price of a purchase option the lessee is reasonably certain to exercise is a lease payment, so it belongs in the receivable.\n\n**$0.** This treats the lease as operating, looking only at the 3-of-10-year term (30%) and the payments' $106,920, 76% of fair value. A purchase option the lessee is reasonably certain to exercise is a sales-type criterion on its own, so the lease is sales-type and a selling profit arises.\n\n**$30,505.** This is the answer. The receivable is the payments, $106,920, plus the exercise price discounted three periods, $40,000 × 0.839619 = $33,585, for $140,505, equal to fair value. Cost of goods sold is the full $110,000, because Sloth will keep the equipment and Grizzly expects nothing back.\n\n**$36,920.** This adds the $40,000 exercise price without discounting it: $106,920 + $40,000 - $110,000. Sloth pays it at the end of Year 3, so it is included at its present value, $33,585.\n\nThe $80,000 expected fair value at the end of Year 3 does not enter the computation. It only shows why Sloth is reasonably certain to buy.",
+      "followups": [
+        "What interest income does Grizzly earn in Year 1?",
+        "What if Sloth were not reasonably certain to buy?",
+        "How would Sloth measure its lease liability here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00763.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules about a purchase option the lessee is reasonably certain to exercise: it decides the classification, and it is part of the lease payments.\n\nThe idea: if Sloth is almost sure to buy the equipment at a bargain price, it has in substance bought it already. Grizzly has sold the whole equipment, not just three years of its use, and the final $40,000 is the last installment of the price.\n\nThe rules:\n\n- **Classification.** A purchase option the lessee is reasonably certain to exercise is one of the five sales-type criteria. Meeting it alone makes the lease sales-type, whatever the lease term and the present value of the other payments.\n- **Measurement.** The exercise price is a lease payment, discounted like any other. Because the lessee keeps the asset, there is no unguaranteed residual, so cost of goods sold is the full carrying amount.\n\n| Item | Calculation | Amount |\n|---|---|--:|\n| Three payments | $40,000 × 2.673012 | $106,920 |\n| Exercise price | $40,000 × 0.839619 | 33,585 |\n| Revenue (lease receivable) | | $140,505 |\n| Cost of goods sold | Full cost | (110,000) |\n| Selling profit | | $30,505 |\n\n```journal\nJan 1, Year 1\nDr. Net Investment in Lease[a] 140,505\nCr. Equipment Inventory[a] 110,000\nCr. Selling Profit on Lease[r] 30,505\n```\n\nSee [Step 1: The Five Sales-Type Criteria](/bar/technical-accounting-combinations-and-reporting/leases#step-1-the-five-sales-type-criteria).",
+      "followups": [
+        "Why is there no unguaranteed residual asset here?",
+        "What if the option price equaled expected fair value?",
+        "How does Grizzly record the $40,000 when Sloth buys?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00763.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the lease.** Sloth is reasonably certain to exercise the purchase option, so a sales-type criterion is met, even though the term is only 3 ÷ 10 = 30% of the economic life.\n2. **Discount the payments.** $40,000 × 2.673012 = $106,920.\n3. **Add the exercise price.** It is a lease payment: $40,000 × 0.839619 = $33,585.\n4. **Find revenue.** Lease receivable $106,920 + $33,585 = $140,505, equal to fair value.\n5. **Find cost of goods sold.** Sloth keeps the equipment, so there is no unguaranteed residual: $110,000.\n6. **Compute the selling profit.** $140,505 - $110,000 = $30,505.\n\nThe answer is $30,505.\n\nOn the exam, a bargain purchase option does double duty: it decides the classification and it adds a payment. Check for both before you compute.",
+      "followups": [
+        "What would the net investment be at the end of Year 1?",
+        "What if Grizzly had paid a commission to arrange this?",
+        "Would Sloth also classify this as a finance lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00763.mcq-explain-choices": 1,
+    "MCQ-BAR-00763.mcq-concept": 1,
+    "MCQ-BAR-00763.mcq-steps": 1
+  }
+}

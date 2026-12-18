@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00649",
+  "hash": "274cfc374e17",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00649.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,750,000. In classical variables sampling, the auditor accepts a recorded amount that falls inside the confidence interval around the estimate. Here the interval is $3,600,000 ± $150,000, or $3,450,000 to $3,750,000, so the highest acceptable recorded balance is its upper end.\n\n**$3,600,000.** This is the point estimate, the center of the interval. Any recorded amount within the precision range is consistent with the sample, including amounts above the estimate, so the estimate is not a ceiling.\n\n**$3,750,000.** This is the answer: $3,600,000 + $150,000 = $3,750,000. A recorded balance up to that amount falls inside the interval and is accepted as not materially misstated.\n\n**$3,850,000.** This adds tolerable misstatement to the point estimate: $3,600,000 + $250,000. The decision rule compares the recorded amount with the precision range around the estimate, not with a band built from tolerable misstatement. The $250,000 is in the stem to distract.\n\n**$3,900,000.** This adds twice the precision, $3,600,000 + $300,000, treating the full width of the interval as the distance from the estimate. The $150,000 is measured on each side of the estimate, so it is the interval as a whole that spans $300,000.\n\nA recorded balance above $3,750,000 would fall outside the interval, so the balance may be materially misstated, and the auditor would investigate further or propose an adjustment.",
+      "followups": [
+        "What is the lowest recorded balance the auditor could accept?",
+        "What makes the precision range wider or narrower?",
+        "What does the auditor do if the balance falls outside?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00649.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the decision rule in classical variables sampling. The sample gives a point estimate of the population's audited value, but that estimate could be off, so the auditor builds a confidence interval around it. The amount added to and subtracted from the estimate, called precision, is the allowance for sampling risk in classical sampling. It depends on the confidence level, the variability of the sample, and the sample size: a larger sample or a less variable population gives a tighter interval.\n\nThe rule is then a simple comparison:\n\n| Recorded amount | Conclusion |\n|---|---|\n| Inside the interval | Not materially misstated; accept |\n| Outside the interval | May be materially misstated; investigate further or propose an adjustment |\n\nFor Grizzly Industries, the interval is $3,600,000 ± $150,000, or $3,450,000 to $3,750,000. Any recorded balance in that range is accepted, so the highest is $3,750,000. The point estimate is the center of the range, not a limit, and the $250,000 tolerable misstatement is not part of the comparison. See [The Decision Rule](/aud/audit-sampling/sampling-for-substantive-tests#the-decision-rule).",
+      "followups": [
+        "How does a larger sample tighten the precision range?",
+        "Why is the point estimate not the acceptance limit?",
+        "Does the same rule apply to ratio and difference estimates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00649.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the point estimate.** Mean-per-unit puts the audited value at $3,600,000.\n2. **Apply precision on each side.** Lower limit: $3,600,000 - $150,000 = $3,450,000. Upper limit: $3,600,000 + $150,000 = $3,750,000.\n3. **Apply the decision rule.** A recorded amount from $3,450,000 to $3,750,000 is accepted as not materially misstated. One outside that range may be materially misstated, and the auditor would investigate further or propose an adjustment.\n4. **Find the highest acceptable amount.** The top of the interval, $3,750,000.\n5. **Set aside tolerable misstatement.** The $250,000 is not part of this comparison.\n\nThe highest recorded balance the auditor could accept is $3,750,000.\n\nOn the exam, \"±\" means the amount goes on each side. Write out both ends of the interval before reading the choices, and the double-width trap at $3,900,000 disappears.",
+      "followups": [
+        "What if precision were ±$250,000 instead?",
+        "Would a recorded $3,400,000 be accepted?",
+        "How does the sample's variability affect precision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00649.mcq-explain-choices": 1,
+    "MCQ-AUD-00649.mcq-concept": 1,
+    "MCQ-AUD-00649.mcq-steps": 1
+  }
+}

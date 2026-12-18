@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00892",
+  "hash": "733038bd8a6f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00892.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,200. Interest accrues with time, so by December 31, Year 1, Grizzly owes four months of interest at the note's stated rate: $120,000 × 8% × 4/12 = $3,200.\n\n**$2,400.** This counts three months, October through December: $120,000 × 8% × 3/12. The note was signed on September 1, so September is the first month of interest, and four months have passed by December 31.\n\n**$3,200.** This is the answer. September through December is four months, and none of that interest has been paid, since the first payment is not due until August 31, Year 2.\n\n**$6,400.** This is the interest for the eight months from January 1 to August 31, Year 2: $120,000 × 8% × 8/12. That interest has not been incurred yet. It belongs to Year 2, even though it will be paid in the same check.\n\n**$9,600.** This is a full year's interest, $120,000 × 8%, the amount Grizzly will pay on August 31, Year 2. Only the four months that have passed by December 31 are a Year 1 liability.\n\nThe 7% prime rate is there to distract. Interest is computed at the note's stated rate of 8%.\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 3,200\nCr. Interest payable[l] 3,200\n```",
+      "followups": [
+        "How is the August 31, Year 2, payment recorded?",
+        "What if the note had been signed on November 1?",
+        "Where does interest payable appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00892.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests accrued interest, the most common accrued expense.\n\nInterest builds up with the passage of time, whether or not a payment is due. So at the balance sheet date, a borrower records the interest for the time that has passed since the note was signed or interest was last paid, as interest expense and interest payable. The lender records the mirror image, interest receivable and interest income.\n\nThe amount is the principal times the annual rate times the fraction of a year that has passed: principal × annual rate × months outstanding / 12. The rate on a note is an annual rate, so always multiply by the fraction of the year. Count the months from the date the note was signed, or from the last interest payment, to the balance sheet date. Interest for months after year-end belongs to the next period, even though it is paid in the same check.\n\nFor Grizzly, the note was signed September 1, and no interest has been paid. September, October, November, and December make four months: $120,000 × 8% × 4/12 = $3,200. The rest of the $9,600 annual payment, $6,400, is Year 2 expense. The prime rate plays no part, because the note carries its own stated rate. See [Interest on a Note](/far/accounting-basics/adjusting-journal-entries#interest-on-a-note).",
+      "followups": [
+        "What happens to interest payable when Grizzly pays in August?",
+        "How would the bank record its side at year-end?",
+        "What happens if Grizzly never records this accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00892.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the inputs.** Principal $120,000; stated annual rate 8%. Ignore the 7% prime rate.\n2. **Count the months outstanding.** From September 1 to December 31: September, October, November, and December, 4 months. No interest has been paid, so all four are unpaid.\n3. **Compute a full year's interest.** $120,000 × 8% = $9,600.\n4. **Take the fraction of the year.** $9,600 × 4/12 = $3,200.\n5. **Record it.** Debit interest expense and credit interest payable for $3,200.\n\nInterest payable at December 31, Year 1, is $3,200.\n\nOn the exam, count months from the signing date: a note signed on the first of a month earns interest for that month. A note signed September 1 has four months by December 31, not three.",
+      "followups": [
+        "How much interest expense will Grizzly report for Year 2?",
+        "What if interest were paid every December 31?",
+        "What if the note's rate were 6% instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00892.mcq-explain-choices": 1,
+    "MCQ-FAR-00892.mcq-concept": 1,
+    "MCQ-FAR-00892.mcq-steps": 1
+  }
+}

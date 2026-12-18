@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00485",
+  "hash": "7f7fd2232a05",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00485.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $160,000. Grizzly's capital is credited with the land at fair value, less the mortgage the partnership takes on: $250,000 - $90,000 = $160,000.\n\n**$50,000.** This uses Grizzly's $140,000 cost for the land and then deducts the mortgage: $140,000 - $90,000 = $50,000. The partnership records contributed assets at fair value on the date of contribution. What Grizzly paid years ago does not matter on the partnership's books.\n\n**$140,000.** This is Grizzly's original cost for the land, with no deduction for the mortgage. It makes two mistakes: the wrong measure for the land, and no liability.\n\n**$160,000.** This is the answer. The land goes on the books at its $250,000 fair value, the partnership records the $90,000 mortgage it assumes as its own liability, and Grizzly's capital is credited with the net $160,000:\n\n```journal\nDr. Land[a] 250,000\nCr. Mortgage Payable[l] 90,000\nCr. Grizzly, Capital[e] 160,000\n```\n\n**$250,000.** This credits Grizzly with the land's full fair value and ignores the mortgage. Because the partnership now owes the $90,000, Grizzly's net contribution is only $160,000.\n\nPanda's $60,000 of cash and $45,000 of inventory do not affect Grizzly's account. They give Panda capital of $105,000, for total partnership capital of $265,000.",
+      "followups": [
+        "How does Kodiak record Panda's contribution?",
+        "Why doesn't Grizzly's original cost matter?",
+        "What if Grizzly kept the mortgage personally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00485.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partnership records what the partners bring in when it is formed. Each partner's contribution is recorded at **fair value** on the date of contribution, because that is the economic value each partner is putting at risk. The partner's own cost or carrying amount for the asset does not matter on the partnership's books.\n\nWhen the partnership also takes on a debt attached to a contributed asset, the partner's net contribution is smaller: the asset at fair value, less the liability. The partnership records the liability as its own, and the partner's capital account is credited for the net amount.\n\nFor Grizzly:\n\n```journal\nDr. Land[a] 250,000\nCr. Mortgage Payable[l] 90,000\nCr. Grizzly, Capital[e] 160,000\n```\n\nPanda's contribution has no liability attached: cash of $60,000 and inventory at its $45,000 fair value, for capital of $105,000. Total capital after formation is $160,000 + $105,000 = $265,000.\n\nRecording the land at fair value also gives Grizzly credit for the value it actually brings, including the rise from $140,000 to $250,000 that happened before the partnership existed. That is why Grizzly's capital is $160,000. See [Formation](/far/equity/partnerships#formation).",
+      "followups": [
+        "What if the partners agreed to equal capital interests?",
+        "Is the mortgage a liability of the partnership now?",
+        "How is Panda's contributed inventory measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00485.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the land at fair value.** $250,000. Grizzly's $140,000 cost is not used.\n2. **Subtract the liability the partnership assumes.** The $90,000 mortgage becomes Kodiak's debt.\n3. **Compute Grizzly's net contribution.** $250,000 - $90,000 = $160,000.\n4. **Record it.**\n\n```journal\nDr. Land[a] 250,000\nCr. Mortgage Payable[l] 90,000\nCr. Grizzly, Capital[e] 160,000\n```\n\n5. **Set Panda's facts aside.** Panda's cash and inventory, $60,000 + $45,000 = $105,000, go to Panda's capital account, not Grizzly's.\n\nGrizzly's capital account is credited with $160,000.\n\nOn the exam, ask two questions about every noncash contribution: what is it worth today, and what debt comes with it? The capital credit is the difference.",
+      "followups": [
+        "What is Kodiak's total capital after formation?",
+        "What if the land's fair value were $200,000?",
+        "Would the bonus method change Grizzly's credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00485.mcq-explain-choices": 1,
+    "MCQ-FAR-00485.mcq-concept": 1,
+    "MCQ-FAR-00485.mcq-steps": 1
+  }
+}

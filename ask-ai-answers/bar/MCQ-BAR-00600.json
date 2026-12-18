@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00600",
+  "hash": "3f3a4887de75",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00600.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. Bear recognizes every identifiable intangible that meets the contractual-legal or the separability criterion, whether or not Panda recorded it. Three of the four items qualify, so identifiable net assets are $1,300,000 + $150,000 + $50,000 + $200,000 = $1,700,000, and goodwill is $2,000,000 - $1,700,000 = $300,000.\n\n**$180,000.** This also recognizes the $120,000 assembled workforce as a separate asset: $300,000 - $120,000 = $180,000. A workforce arises from no contract or legal right and cannot be sold or transferred apart from the business, so it meets neither criterion. Its value is part of goodwill.\n\n**$300,000.** This is the answer. The customer list is separable, the noncompete agreement arises from a contract, and the registered trademark arises from legal rights. Only the workforce stays in goodwill.\n\n**$350,000.** This leaves the $50,000 noncompete agreement in goodwill: $300,000 + $50,000. A noncompete is a contract, so it meets the contractual-legal criterion. Only a private company that elects the accounting alternative may subsume it into goodwill, and Bear is a public business entity.\n\n**$500,000.** This leaves out the $200,000 trademark because Panda developed it internally and never recorded it: $300,000 + $200,000. An acquirer recognizes identifiable intangibles at fair value whether or not the acquiree recorded them, and a registered trademark arises from legal rights.",
+      "followups": [
+        "Why can't an assembled workforce be sold separately?",
+        "What if Bear were a private company with the election?",
+        "How is a customer list different from customer contracts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00600.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which intangibles an acquirer recognizes apart from goodwill.\n\nThe idea: goodwill is a residual, so everything the acquirer can identify separately comes out of it first. That includes intangibles the acquiree never recorded, such as a brand it built itself. Only value that cannot be pinned to a right or sold on its own stays in goodwill.\n\nThe rule: an intangible asset is recognized separately from goodwill if it meets either criterion:\n\n- **Contractual-legal:** it arises from contractual or other legal rights (patents, trademarks, licenses, franchise agreements, customer contracts, noncompete agreements).\n- **Separability:** it can be separated from the business and sold, transferred, or licensed (a customer list).\n\nAn assembled workforce meets neither and is never recognized separately.\n\n| Item | Criterion met | Treatment |\n|---|---|---|\n| Customer list, $150,000 | Separability | Recognized |\n| Noncompete agreement, $50,000 | Contractual-legal | Recognized |\n| Registered trademark, $200,000 | Contractual-legal | Recognized |\n| Assembled workforce, $120,000 | Neither | In goodwill |\n\nIdentifiable net assets are $1,300,000 + $400,000 = $1,700,000, so goodwill is $2,000,000 - $1,700,000 = $300,000. The words \"public business entity\" matter: a private company could elect not to recognize the noncompete apart from goodwill. See [Recognizing Identifiable Assets and Liabilities](/bar/technical-accounting-combinations-and-reporting/business-combinations#recognizing-identifiable-assets-and-liabilities).",
+      "followups": [
+        "Does an intangible need to meet both criteria?",
+        "How is acquired in-process R&D recognized?",
+        "Why is the workforce's value left in goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00600.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the recorded net assets.** $1,300,000 at fair value.\n2. **Test each unrecorded item.** Customer list: separable, recognized. Noncompete: contractual, recognized. Registered trademark: legal right, recognized. Assembled workforce: neither criterion, left in goodwill.\n3. **Add the recognized intangibles.** $150,000 + $50,000 + $200,000 = $400,000.\n4. **Total the identifiable net assets.** $1,300,000 + $400,000 = $1,700,000.\n5. **Compute goodwill.** $2,000,000 - $1,700,000 = $300,000.\n\nThe answer is $300,000.\n\nOn the exam, ask two things about each unrecorded intangible: does it come from a contract or legal right, and could it be sold on its own? One yes is enough. The assembled workforce is the classic item that fails both.",
+      "followups": [
+        "What would goodwill be if Bear paid $1,600,000?",
+        "Is the trademark amortized after the acquisition?",
+        "Would the noncompete change goodwill for a private company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00600.mcq-explain-choices": 1,
+    "MCQ-BAR-00600.mcq-concept": 1,
+    "MCQ-BAR-00600.mcq-steps": 1
+  }
+}

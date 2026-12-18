@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00794",
+  "hash": "52e2cbab71d5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00794.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The fund measures only current financial resources.\" The measurement focus decides which resources a statement reports, and every governmental fund, the General Fund included, uses the current financial resources focus.\n\n**The fund measures only current financial resources.** This is the answer. The General Fund reports what it can spend in the near term and the near-term claims against those resources. A police station cannot be spent, and bonds not yet due are not a near-term claim. So buying a station is an expenditure, issuing bonds is an other financing source, and neither the building nor the debt stays in the fund.\n\n**GASB does not allow governments to capitalize buildings.** Governments do capitalize and depreciate capital assets, in the government-wide statements and in proprietary funds. Only the governmental funds leave them out, because of their measurement focus.\n\n**The stations and bonds belong in an internal service fund.** An internal service fund reports an activity that sells goods or services to other departments on a cost-reimbursement basis, such as a motor pool. Police stations serve the public through a department financed by the General Fund, mainly with taxes.\n\n**Long-term items are reported only in the notes.** The government-wide statements, on the economic resources focus and the accrual basis, report the stations as capital assets and the bonds as a liability of governmental activities. Long-term items are on the face of those statements, not left to the notes.",
+      "followups": [
+        "What does the General Fund's balance sheet actually report?",
+        "Do proprietary funds report their buildings and bonds?",
+        "Why do the two views need to be reconciled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00794.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a measurement focus is and why the General Fund's balance sheet looks so different from a business's.\n\nThe **measurement focus** is what a statement measures: which resources it reports. Governmental funds use the **current financial resources** focus. It answers a narrow question: what does the fund have available to spend in the near term, and what near-term claims are there against it? Cash, receivables, and investments count. A building does not, because it will never be spent to pay a bill, and bonds due years from now are not a near-term claim.\n\nThat focus drives how the fund records long-lived items:\n\n| Item | General Fund (current financial resources) | Government-wide (economic resources) |\n|---|---|---|\n| Buying a police station | Expenditure when acquired; no asset in the fund | Capital asset, depreciated |\n| Issuing general obligation bonds | Other financing source; no debt in the fund | Liability |\n| Paying bond principal | Expenditure when due | Reduces the liability |\n\nSo the General Fund's balance sheet shows neither the stations nor the bonds. Bear City has not left them out of its reporting, though. The government-wide statements use the economic resources focus, which answers the business-style question of what the government owns and owes, and they report both. The government also reconciles the two views, with capital assets and long-term debt among the reconciling items. See [Measurement Focus and Basis of Accounting](/far/specialized-reporting/governmental-accounting#measurement-focus-and-basis-of-accounting).",
+      "followups": [
+        "What does the basis of accounting add to the measurement focus?",
+        "How does the General Fund report interest on the bonds?",
+        "Where do internal service funds report their capital assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00794.mcq-explain-choices": 1,
+    "MCQ-FAR-00794.mcq-concept": 1,
+    "MCQ-FAR-00794.mcq-remember": 1
+  }
+}

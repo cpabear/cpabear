@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00684",
+  "hash": "2d7838c26e8c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00684.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. The band is not engaged in for profit, so it is a hobby under §183. Derek includes the $9,000 of performance income in gross income, and none of the $12,000 of band expenses is deductible.\n\n**$0.** This is the answer. Hobby expenses are not deductible at all: not against the hobby's income, not on Schedule C, and not as an itemized deduction.\n\n**$6,000.** This applies the rule before 2018: hobby expenses up to hobby income as a miscellaneous itemized deduction, reduced by 2% of AGI. $9,000 - (2% × $150,000) = $9,000 - $3,000 = $6,000. That deduction is no longer allowed.\n\n**$9,000.** This lets the expenses offset the hobby income, so the band nets to zero. Hobby income is fully taxable, and the expenses cannot be netted against it.\n\n**$12,000.** This treats the band as a business, whose expenses would all be deductible on Schedule C. The question says the band is not engaged in for profit, which makes it a hobby.\n\nDerek's $150,000 of AGI and his itemizing are distractors. They mattered under the old 2% floor, but with no deduction at all, they change nothing.",
+      "followups": [
+        "What would make the band a business instead?",
+        "Were hobby expenses ever deductible?",
+        "What if the band's expenses had been only $6,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00684.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the hobby rules of §183.\n\nIf an activity is not engaged in for profit, it is a hobby. The tax treatment is lopsided: hobby income is fully taxable, but hobby expenses are not deductible at all. So a hobby can produce tax on its income with no offsetting deductions, even when it loses money.\n\n| | Business (for profit) | Hobby (not for profit) |\n|---|---|---|\n| Income | Taxable, on Schedule C | Fully taxable |\n| Expenses | Deductible on Schedule C, even when they create a loss | Not deductible |\n| A loss | Can offset other income, subject to the loss limits | Not possible |\n\nWhether an activity is a business depends on nine factors, and a profit in 3 of the last 5 years creates a presumption of a profit motive. Here the question settles the point: the band is not engaged in for profit.\n\nSo Derek reports the $9,000 of performance income and deducts none of the $12,000 of expenses. His AGI and the fact that he itemizes do not matter, because there is no itemized deduction for hobby expenses. See [Losses and Hobby Activities](/reg/taxation-of-entities/sole-proprietorship#losses-and-hobby-activities).",
+      "followups": [
+        "How does the 3-of-5-year presumption work?",
+        "Could a hobby ever produce a deductible loss?",
+        "What loss limits would apply if the band were a business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00684.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the activity.** The band is not engaged in for profit, so it is a hobby under §183.\n2. **Report the income.** The $9,000 of performance fees is included in gross income.\n3. **Look for a deduction.** Hobby expenses are not deductible: not on Schedule C, not against the hobby income, and not as an itemized deduction. Deductible: $0.\n4. **Set aside the distractors.** AGI of $150,000 and itemizing would matter only for the itemized deduction that no longer exists.\n5. **Answer.** $0 of the $12,000.\n\nOn the exam, decide business or hobby first. Everything else follows: a business deducts its expenses on Schedule C, and a hobby deducts none.",
+      "followups": [
+        "What if the band had profits in 3 of 5 years?",
+        "What if Derek's band income were only $2,000?",
+        "Can Derek depreciate the band's equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00684.mcq-explain-choices": 1,
+    "MCQ-REG-00684.mcq-concept": 1,
+    "MCQ-REG-00684.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00158",
+  "hash": "ba852e9c3451",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00158.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3. IDs 7001 to 7400 are 400 numbers. The table accounts for 391 of them and the error log for 6 more, leaving 400 - 391 - 6 = 3 with no recorded cause.\n\n**0.** This treats every gap in an identity column as an expected skip. Identity columns do skip numbers, but each skip has a cause, and a gap with no recorded cause could be a deleted invoice. A gap is a lead, explained with evidence, not with the general remark that identity columns skip.\n\n**1.** This subtracts the 2 voided invoices as well: 400 - 391 - 6 - 2 = 1. But the voided invoices are already among the 391 invoices in the table. They are still there, marked Void, so their records account for their numbers, and subtracting them again counts them twice.\n\n**3.** This is the answer. 400 - 391 = 9 IDs are missing from the table. Most databases never reuse an identity value, even when the insert fails, so the 6 inserts that failed a `CHECK` constraint each used up an ID and explain 6 gaps. That leaves 9 - 6 = 3 unexplained.\n\n**9.** This is every missing ID, 400 - 391 = 9, before the failed inserts are taken into account. The error log explains 6 of them.\n\nThe 3 unexplained IDs call for follow-up, for example in the database's audit log, because a deleted invoice leaves exactly this kind of gap. The 2 voided invoices, by contrast, show the right way to handle a voided document: keep it in the table, marked Void.",
+      "followups": [
+        "Can a server restart also skip identity numbers?",
+        "How should an application handle a voided invoice?",
+        "Where would the auditor look for deleted invoices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00158.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests completeness testing when document numbers are system-assigned keys.\n\nAuditors test a sequence of document numbers for completeness: list the gaps, then account for each missing number. When the numbers come from an identity column, the test needs care. The database gives each new row the next number and, in most databases, never uses a number again once it is handed out, even if the insert then fails or is rolled back. An invoice refused by a `CHECK` constraint leaves a gap with nothing deleted behind it. Some databases also set aside a block of numbers in memory and skip the unused ones after a restart.\n\nThe rule: a system-assigned key is unique, not gapless. A gap is a lead, not proof of a deleted record, and each one is explained with evidence, such as the database's error log.\n\nApplied to Panda:\n\n| Item | IDs |\n|---|---:|\n| Range 7001 to 7400 | 400 |\n| Invoices in the table, including 2 voided | (391) |\n| Missing from the table | 9 |\n| Failed inserts in the error log | (6) |\n| Unexplained | 3 |\n\nThe voided invoices need no separate adjustment: they are in the table, marked Void, so their records account for their numbers. That is the design the chapter recommends wherever every number must be accounted for.\n\nSo 3 IDs remain unexplained, and the auditor follows them up. See [Gaps in System-Assigned Numbers](/isc/data-management/relational-databases#gaps-in-system-assigned-numbers).",
+      "followups": [
+        "Why is deleting a voided invoice a problem?",
+        "Who should assign numbers when every one must be accounted for?",
+        "Is a gap ever proof that an invoice was deleted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00158.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the range.** IDs run from 7001 to 7400 inclusive: 7400 - 7001 + 1 = 400 numbers.\n\n2. **Subtract the IDs the table accounts for.** The table holds 391 invoices in the range, and the 2 voided ones are among them: 400 - 391 = 9 IDs missing from the table.\n\n3. **Subtract the gaps the error log explains.** Each of the 6 failed inserts used up an ID, because most databases never reuse an identity value: 9 - 6 = 3.\n\n4. **Do not subtract the voids again.** The 2 voided invoices are still in the table, marked Void, so they are already in the 391. Subtracting them would give 1, which counts them twice.\n\n5. **Decide what to do with the rest.** The 3 IDs have no recorded cause. A deleted invoice would leave exactly this kind of gap, so the auditor follows them up, for example in the database's audit log.\n\nThe answer is 3.\n\nExam tip: count a range of numbers as last minus first plus 1. 7400 - 7001 alone gives 399 and throws off every later step.",
+      "followups": [
+        "Do rolled-back inserts also use up an identity value?",
+        "How does Bear Co.'s 5001 to 5100 example work out?",
+        "Why are identity columns unique but not gapless?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00158.mcq-explain-choices": 1,
+    "MCQ-ISC-00158.mcq-concept": 1,
+    "MCQ-ISC-00158.mcq-steps": 1
+  }
+}

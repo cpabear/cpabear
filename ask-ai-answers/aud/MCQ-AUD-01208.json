@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01208",
+  "hash": "4d68b515e997",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01208.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 24 hours. An auditor who charges less than 20% of her time each year to GAGAS engagements and only performs engagement procedures may be exempted from the 56-hour part of the CPE requirement, but never from the 24 hours directly related to government. She meets both conditions, so 80 - 56 = 24 hours remain.\n\n**0 hours.** A full exemption from the CPE requirements is available only to a nonsupervisory auditor who charges less than 40 hours a year to GAGAS engagements. She charges about 300 hours a year, far more than 40, so the full exemption is out of reach.\n\n**24 hours.** This is the answer. She charges about 15% of her time to GAGAS work, which is less than 20%, and she only performs engagement procedures, with no role in planning, directing, or reporting. The firm may waive the 56 general hours, but the 24 hours that relate directly to government auditing, the government environment, or the audited entity's specific environment stay.\n\n**56 hours.** This reverses the exemption. The audit organization may waive the 56 hours of general CPE, never the 24 government-related hours.\n\n**80 hours.** This ignores the exemption. The full 80 hours apply to an auditor who qualifies for no exemption, and she meets both conditions for being excused from the 56-hour part.\n\nHer role as an IT specialist does not change the analysis. She performs engagement procedures on GAGAS engagements, so the CPE rules apply to her like any other auditor.",
+      "followups": [
+        "What if she also helped plan one engagement?",
+        "What if she charged 25% of her time to GAGAS work?",
+        "Does the 24-hour requirement get prorated for new hires?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01208.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two GAGAS CPE exemptions. Not everyone who works on a GAGAS engagement needs the full 80 hours: someone who does a little procedural work should still know the government environment, but need not carry the full general CPE load. GAGAS lets the audit organization scale the requirement down in two ways:\n\n| Exemption | Conditions | Hours still required over two years |\n|---|---|---|\n| From the 56-hour part | Charges less than 20% of time each year to GAGAS engagements **and** only performs engagement procedures, with no role in planning, directing, or reporting | 24, directly related to government |\n| From all CPE | A nonsupervisory auditor who charges less than 40 hours a year to GAGAS engagements | 0 |\n\nThe 24 government-related hours can never be waived under the first exemption. Only the second removes them, and it depends on hours charged, not a percentage.\n\nApply both tests to the IT specialist:\n\n- About 15% of her time is less than 20%, and she only performs procedures. She qualifies for the 56-hour exemption.\n- About 300 hours a year is far more than 40. She does not qualify for the full exemption.\n\nWith every allowable exemption granted, she must complete the 24 government-related hours: 80 - 56 = 24. See [Exemptions and Prorated CPE Hours](/aud/attestation-and-review-engagements/governmental-auditing#exemptions-and-prorated-cpe-hours).",
+      "followups": [
+        "Who decides whether to grant these exemptions?",
+        "What topics count toward the 24 hours?",
+        "Does supervising staff affect either exemption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01208.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the full requirement.** 80 hours every two years: 24 directly related to government and 56 that enhance professional expertise.\n2. **Test the full exemption.** It needs a nonsupervisory auditor charging less than 40 hours a year to GAGAS engagements. She charges about 300 hours, so it does not apply.\n3. **Test the 56-hour exemption.** It needs both less than 20% of her time charged to GAGAS engagements and a role limited to performing procedures. She charges about 15% and only performs procedures, so it applies.\n4. **Subtract the waived hours.** 80 - 56 = 24 hours.\n5. **Confirm what remains.** The 24 government-related hours can never be waived under this exemption.\n\nShe must complete at least 24 hours in the two-year period.\n\nOn the exam, test the full exemption first, by hours charged, then the partial one, by percentage of time and role. The two tests use different measures, so read the stem for both.",
+      "followups": [
+        "How would 35 hours a year change the answer?",
+        "What if she reviewed others' work on the engagement?",
+        "Why can the government-related hours never be waived?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01208.mcq-explain-choices": 1,
+    "MCQ-AUD-01208.mcq-concept": 1,
+    "MCQ-AUD-01208.mcq-steps": 1
+  }
+}

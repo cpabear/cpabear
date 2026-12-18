@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00107",
+  "hash": "b4ee56523cb2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00107.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a contribution to Harper's HSA for 2026. Most year-end moves must be completed by December 31, but an HSA contribution for a year can be made until the return's due date, April 15, 2027, without extensions, and it is deductible for AGI for 2026.\n\n**A contribution to Harper's HSA for 2026.** This is the answer. Harper had self-only HDHP coverage and no disqualifying coverage all year and has room under the limit, so a direct contribution made on February 1, 2027, and designated for 2026 is deductible for AGI on the 2026 return.\n\n**An extra pretax deferral from Harper's February 401(k) paycheck.** A 401(k) deferral reduces wages in the year the pay is earned and paid. A deferral from a February 2027 paycheck reduces 2027 wages, not 2026.\n\n**A sale of Polar Inc. shares that Harper holds at a loss.** A loss is recognized in the year of the sale. A sale on February 1, 2027, produces a 2027 loss, which cannot offset 2026 gains.\n\n**A gift of appreciated shares to a donor-advised fund.** A charitable contribution is deductible in the year it is made. A gift in February 2027 is a 2027 deduction.",
+      "followups": [
+        "Could Harper still make a 2026 traditional IRA contribution?",
+        "Does an extension push the HSA deadline past April 15?",
+        "What if Harper's 2026 HSA contributions had hit the limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00107.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which year-end moves have a deadline after year end. Planning is mostly a December exercise, because most moves count in the year they happen. A few contributions are the exception: they can be made for the prior year until the return's due date.\n\n| Move | Last day to count for 2026 |\n|---|---|\n| 401(k) or 403(b) deferral | Withheld from pay by December 31, 2026 |\n| Sale to harvest a loss | December 31, 2026 |\n| Charitable gift, including to a donor-advised fund | December 31, 2026 |\n| Roth conversion | December 31, 2026 |\n| Traditional IRA contribution, if eligible | April 15, 2027 |\n| HSA contribution, if eligible | April 15, 2027 |\n| SEP-IRA contribution | Due date of the return, including extensions |\n\nHarper's CPA is reviewing the projection on February 1, 2027, so every December 31 move is closed. The HSA contribution is still open: Harper had self-only HDHP coverage and no disqualifying coverage for all of 2026, and contributions are below the limit. A direct contribution designated for 2026 is deductible for AGI on the 2026 return, which lowers 2026 taxable income. That is why it is the only choice that still works. See [Planning Checklist](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#planning-checklist).",
+      "followups": [
+        "Why can a SEP contribution wait longer than an HSA's?",
+        "Would a payroll HSA contribution have saved more?",
+        "Must Harper tell the HSA trustee which year it is for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00107.mcq-explain-choices": 1,
+    "MCQ-TCP-00107.mcq-concept": 1,
+    "MCQ-TCP-00107.mcq-remember": 1
+  }
+}

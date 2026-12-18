@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00960",
+  "hash": "22c8649b085d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00960.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $815,000. The group's limit is its business interest income plus 30% of its adjusted taxable income (ATI), and for tax years beginning after 2024, ATI again adds back depreciation and amortization.\n\n**$350,000.** This treats the $1,000,000 of CTI as ATI: $50,000 + 30% × $1,000,000. That CTI is after interest, depreciation, and amortization. ATI is CTI computed without business interest expense or income, the NOL deduction, depreciation, and amortization, so those items must be put back or taken out first.\n\n**$605,000.** This computes ATI without adding back depreciation and amortization: $1,000,000 + $900,000 - $50,000 = $1,850,000, and $50,000 + 30% × $1,850,000 = $605,000. That was the rule for 2022 through 2024. OBBBA restored the add-back for tax years beginning after 2024.\n\n**$765,000.** This is 30% × $2,550,000 alone. The limit also includes the group's business interest income, $50,000, so the group can deduct $50,000 more.\n\n**$815,000.** This is the answer. ATI is $1,000,000 + $900,000 - $50,000 + $600,000 + $100,000 = $2,550,000, and the limit is $50,000 + 30% × $2,550,000 = $815,000. That is less than the $900,000 of bank interest, so the group deducts $815,000 and carries $85,000 forward indefinitely.\n\nBecause no member lends to another, no intercompany interest has to be removed. If there were any, it would be ignored on both sides.",
+      "followups": [
+        "What happens to the $85,000 in 2027?",
+        "How do the members' gross receipts affect the small business exemption?",
+        "What if one member lent money to another member?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00960.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the §163(j) business interest limit as a consolidated group applies it.\n\nThe idea: §163(j) caps how much interest a large business can deduct, measured against its earnings before interest, depreciation, and amortization. A consolidated group is treated like one business: it computes one limit on group totals, so no member can escape the limit, and no member's low earnings of its own shrink it.\n\nThe rule: if the members' combined average annual gross receipts are above the small business threshold, the group may deduct business interest expense up to its business interest income plus 30% of its ATI. ATI is, broadly, CTI computed without business interest expense or income, the NOL deduction, depreciation, and amortization; for tax years beginning after 2024 the add-back for depreciation and amortization is back. Interest between members is ignored. Disallowed interest carries forward indefinitely.\n\nApplied here: start from the $1,000,000 of CTI and undo the items ATI leaves out. Add back the $900,000 of interest expense, subtract the $50,000 of interest income, and add back $600,000 of depreciation and $100,000 of amortization. ATI is $2,550,000. The limit is $50,000 + $765,000 = $815,000, so $85,000 of the $900,000 carries forward to 2027.\n\nSee [The Business Interest Limit](/tcp/entity-tax-compliance/consolidated-returns#the-business-interest-limit).",
+      "followups": [
+        "Why is intercompany interest ignored in the limit?",
+        "Can the group avoid the limit through small subsidiaries?",
+        "Does the NOL deduction reduce ATI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00960.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with CTI before the limit.** $1,000,000.\n2. **Add back business interest expense.** $1,000,000 + $900,000 = $1,900,000.\n3. **Take out business interest income.** $1,900,000 - $50,000 = $1,850,000.\n4. **Add back depreciation and amortization.** $1,850,000 + $600,000 + $100,000 = $2,550,000 of ATI.\n5. **Compute the limit.** $50,000 + 30% × $2,550,000 = $50,000 + $765,000 = $815,000.\n6. **Compare with the interest.** $815,000 is less than $900,000, so the group deducts $815,000 and carries $85,000 forward.\n\nThe answer is $815,000. On the exam, rebuild ATI one adjustment at a time, and remember that the interest income goes into the limit too.",
+      "followups": [
+        "What is the group's CTI after the limit?",
+        "How would an NOL deduction change ATI?",
+        "What if Panda Retail paid interest to Panda Industries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00960.mcq-explain-choices": 2,
+    "MCQ-TCP-00960.mcq-concept": 2,
+    "MCQ-TCP-00960.mcq-steps": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00220",
+  "hash": "32f12d6f806d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00220.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $260,000. The 2028 §382 limitation is the $170,000 annual amount plus the $90,000 of 2027 limitation that the 80% limit kept Panda from using.\n\n**$170,000.** This is the annual §382 limitation alone: $5,000,000 × 3.4% = $170,000. It leaves out the carryforward of unused limitation. In 2027, Panda used only $80,000 of its $170,000, and the unused $90,000 increases the 2028 limit.\n\n**$240,000.** This measures the unused 2027 limitation against taxable income before the 80% limit: $170,000 - $100,000 = $70,000, so $170,000 + $70,000 = $240,000. But the 2023 NOL is a post-2017 NOL, so in 2027 Panda could deduct only 80% × $100,000 = $80,000. Only that $80,000 used the limitation, leaving $90,000 unused.\n\n**$260,000.** This is the answer. In 2027 the deduction is the smaller of the §382 limitation ($170,000) and the 80% limit ($80,000), so Panda deducts $80,000, and $170,000 - $80,000 = $90,000 of limitation carries forward. The 2028 limitation is $170,000 + $90,000 = $260,000, below the 80% limit of 80% × $600,000 = $480,000, so Panda deducts $260,000.\n\n**$480,000.** This applies only the 80% limit. After an ownership change, §382 also caps the use of pre-change NOLs each year, and here that cap is the tighter of the two.",
+      "followups": [
+        "What is Panda's taxable income in 2028?",
+        "What if Panda had stopped its business in 2027?",
+        "How much of the NOL is left after 2028?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00220.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how §382 limits a loss corporation's NOLs after an ownership change, and how it works alongside the 80% limit.\n\nThe idea: the Code stops a profitable buyer from acquiring a loss corporation just to use its NOLs. After an ownership change (an increase of more than 50 percentage points by 5% shareholders over a 3-year testing period), the corporation may use pre-change NOLs each year only up to the §382 limitation:\n\n§382 limitation = value of the stock just before the change × long-term tax-exempt rate\n\nTwo more rules decide this question:\n\n- Any limitation the corporation does not use carries forward and increases the next year's limit.\n- The §382 limitation does not replace the 80% limit for post-2017 NOLs. Each year, the deduction is the smaller of the two.\n\n| | 2027 | 2028 |\n|---|---:|---:|\n| §382 limitation | $170,000 | $260,000 |\n| 80% limit | 80,000 | 480,000 |\n| NOL deduction (smaller) | 80,000 | 260,000 |\n| Unused limitation carried forward | 90,000 | 0 |\n\nIn 2027 the 80% limit binds, so $90,000 of the §382 limitation goes unused and rolls into 2028, where the limitation becomes $170,000 + $90,000 = $260,000. That is now the tighter limit, so Panda deducts $260,000. See [Section 382: NOLs After an Ownership Change](/tcp/entity-tax-compliance/c-corporations#section-382-nols-after-an-ownership-change).",
+      "followups": [
+        "What counts as an ownership change under §382?",
+        "What if the investor had bought only 45%?",
+        "Does §382 limit the NOL forever?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00220.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the annual §382 limitation.** $5,000,000 × 3.4% = $170,000.\n2. **Find the 2027 80% limit.** The 2023 NOL is post-2017, so the deduction cannot exceed 80% × $100,000 = $80,000.\n3. **Take the smaller for 2027.** $80,000 is less than $170,000, so Panda deducts $80,000.\n4. **Carry the unused limitation forward.** $170,000 - $80,000 = $90,000.\n5. **Compute the 2028 §382 limitation.** $170,000 + $90,000 = $260,000.\n6. **Find the 2028 80% limit.** 80% × $600,000 = $480,000.\n7. **Take the smaller for 2028.** $260,000 is less than $480,000, and the NOL left, $2,000,000 - $80,000 = $1,920,000, is more than enough.\n\nAnswer: $260,000.\n\nWork §382 questions year by year. The unused limitation comes from what was actually deducted, after the 80% limit, not from taxable income.",
+      "followups": [
+        "What would the 2029 §382 limitation be?",
+        "What if Panda's 2027 income were $300,000?",
+        "Why does the investor's 70% purchase trigger §382?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00220.mcq-explain-choices": 1,
+    "MCQ-TCP-00220.mcq-concept": 1,
+    "MCQ-TCP-00220.mcq-steps": 1
+  }
+}

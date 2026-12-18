@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01297",
+  "hash": "a6ef66c8160d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01297.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $135,000. The labor hour rate charges Standard with 90% of all overhead, $225,000, while ABC charges it only for the setups and inspections it causes, $90,000.\n\n**$30,000.** This compares only the inspection pool. Under the labor hour rate, Standard carries 90% of $100,000, or $90,000, of inspection cost, and under ABC 1,200 hours × $50 = $60,000, a $30,000 drop. The setup pool shifts too, and by much more.\n\n**$90,000.** This is the overhead ABC assigns to Standard, (100 × $300) + (1,200 × $50). The question asks how much the assignment falls, so it has to be compared with the $225,000 the labor hour rate assigns.\n\n**$105,000.** This compares only the setup pool: 90% of $150,000 = $135,000 under the labor hour rate against 100 × $300 = $30,000 under ABC. Inspections move another $30,000.\n\n**$135,000.** This is the answer: $225,000 - $90,000. Heritage's assignment rises by the same amount, from $25,000 to $160,000, because total overhead does not change.\n\n| Pool | Labor hour rate (Standard) | ABC (Standard) | Decrease |\n|---|---:|---:|---:|\n| Setups | $135,000 | $30,000 | $105,000 |\n| Inspections | $90,000 | $60,000 | $30,000 |\n| Total | $225,000 | $90,000 | $135,000 |\n\nThe chair counts are not needed, since the question asks about the total for the line, not the cost per chair.",
+      "followups": [
+        "What is Heritage's overhead per chair under each method?",
+        "Why does ABC shift cost to low-volume products?",
+        "How would cost-plus pricing be affected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01297.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how activity-based costing moves overhead between a high-volume product and a low-volume one.\n\nThe idea: a plantwide rate per labor hour charges overhead in proportion to labor hours, as if every overhead cost grew with volume. But a setup happens once per batch, and a small specialty batch needs as many setups as a large standard one. So under a volume-based rate, the high-volume product carries part of the specialty product's batch costs.\n\nThe rule: ABC computes a rate for each activity pool, pool cost ÷ total driver volume, and charges each product for the drivers it uses. Total overhead stays the same; only its split changes. ABC usually shifts overhead from high-volume products to low-volume products.\n\nApplied to Bear: the rates are $150,000 ÷ 500 = $300 per setup and $100,000 ÷ 2,000 = $50 per inspection hour. Standard uses 100 setups and 1,200 inspection hours, so ABC assigns it $30,000 + $60,000 = $90,000. The labor hour rate assigns it 90% of $250,000 = $225,000. The decrease is $135,000, and Heritage's overhead rises by the same amount, from $25,000 to $160,000. Heritage causes 80% of the setups but uses only 10% of the labor hours.\n\nThe chapter's [Worked Example: Grizzly Industries](/bar/business-analysis-historical/activity-based-and-variable-costing#worked-example-grizzly-industries) shows the same shift, with costs per unit as well.",
+      "followups": [
+        "How much overhead per chair does Heritage carry under ABC?",
+        "Would ABC matter if both lines ran similar batch sizes?",
+        "What symptoms suggest a traditional rate distorts costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01297.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the activity rates.** Setups: $150,000 ÷ (100 + 400) = $300 per setup. Inspections: $100,000 ÷ (1,200 + 800) = $50 per inspection hour.\n2. **Apply them to Standard.** Setups: 100 × $300 = $30,000. Inspections: 1,200 × $50 = $60,000. ABC overhead: $90,000.\n3. **Compute the traditional allocation.** Total overhead is $150,000 + $100,000 = $250,000. Standard uses 90% of the labor hours: 90% × $250,000 = $225,000.\n4. **Take the difference.** $225,000 - $90,000 = $135,000 decrease.\n5. **Check with Heritage.** ABC: (400 × $300) + (800 × $50) = $160,000, against $25,000 under the labor hour rate, an increase of $135,000. The two changes match, as they must.\n\nStandard's overhead decreases by $135,000. On the exam, check that the shifts between products net to zero, since ABC does not change total overhead.",
+      "followups": [
+        "What is Standard's overhead per chair under each method?",
+        "How would a third pool on machine hours change this?",
+        "Why did Heritage's cost rise so sharply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01297.mcq-explain-choices": 1,
+    "MCQ-BAR-01297.mcq-concept": 1,
+    "MCQ-BAR-01297.mcq-steps": 1
+  }
+}

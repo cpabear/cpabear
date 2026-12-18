@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01189",
+  "hash": "4451a83de40f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01189.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $180,000. A possible recession is a general business risk, so it produces no loss in Year 1, and an appropriation of retained earnings never touches income, in Year 1 or later.\n\n**$0; $0.** This gets Year 1 right but charges the Year 2 flood against the appropriation. No cost or loss may ever be charged against appropriated retained earnings. The flood is a Year 2 event, so its $180,000 loss goes through Year 2 income.\n\n**$0; $180,000.** Nothing is accrued for the recession, and the appropriation is a transfer within equity, so Year 1 shows no loss. In Year 2 the flood destroys uninsured inventory that cost $180,000, so Bear reports a $180,000 loss. The appropriation stays at $500,000 because the board left it in place.\n\n**$500,000; $0.** This treats the appropriation as a reserve: it records a $500,000 loss in Year 1 and then absorbs the flood against that reserve in Year 2. Both steps are wrong. A general business risk is neither accrued nor disclosed under ASC 450, and losses are never charged against an appropriation.\n\n**$500,000; $180,000.** This expenses the appropriation in Year 1 as if it were a loss, while handling the flood correctly in Year 2. An appropriation is recorded by debiting retained earnings and crediting retained earnings appropriated; no expense or liability is involved.\n\nIn short, the board's concern changes how Bear's equity is labeled, not its income.",
+      "followups": [
+        "How does Bear remove the appropriation later?",
+        "Must Bear disclose the recession risk in its notes?",
+        "Is self-insurance treated like the recession risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01189.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how general business risks are treated and what an appropriation of retained earnings can and cannot do.\n\nThe idea: a contingency needs a condition that already exists at the balance sheet date. A possible recession, a tariff increase, or the chance of a future flood is a general business risk with no such condition, so no present obligation exists.\n\nThe rule:\n\n- General or unspecified business risks are not contingencies. They are neither accrued nor disclosed under ASC 450.\n- A board that wants to signal such a risk may appropriate retained earnings. The entry debits retained earnings and credits retained earnings appropriated, so the amount stays in equity.\n- No cost or loss may ever be charged against the appropriation. When a loss happens, it goes through income.\n\nApplied to Bear: at the end of Year 1, the board's $500,000 appropriation moves part of retained earnings into a separate equity account. Year 1 income shows no loss, because no loss event had occurred. In Year 2, the flood destroys uninsured inventory that cost $180,000. That is a real loss from a real event, so Bear reports it in Year 2 income, and it may not reduce the appropriation to absorb the loss. The appropriation stays at $500,000 until the board returns it to unappropriated retained earnings.\n\nThe chapter explains general business risks and appropriations in [What the Notes Disclose](/far/liabilities/contingencies-and-commitments#what-the-notes-disclose).",
+      "followups": [
+        "Why is the word reserve avoided for accrued losses?",
+        "What does the note for an accrued loss include?",
+        "Can an appropriation ever create a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01189.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the Year 1 matter.** A feared recession is a general business risk with no loss event, so nothing is accrued: Year 1 loss is $0.\n2. **Record the appropriation correctly.** Debit retained earnings and credit retained earnings appropriated, $500,000. Both accounts are equity, so income is unaffected.\n3. **Classify the Year 2 event.** The flood destroyed uninsured inventory that cost $180,000, a loss from an actual event.\n4. **Report the loss in income.** No loss may be charged against the appropriation, so Year 2 loss is $180,000.\n5. **Check the appropriation.** The board left it in place, so it is still $500,000 at December 31, Year 2.\n\nThe answer is $0; $180,000. On the exam, treat any appropriation as an equity label: it never creates an expense, a liability, or a place to absorb a loss.",
+      "followups": [
+        "What entry releases the appropriation?",
+        "Would a flood in Year 1 change the Year 1 loss?",
+        "Would the answer differ if the board released the appropriation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01189.mcq-explain-choices": 1,
+    "MCQ-FAR-01189.mcq-concept": 1,
+    "MCQ-FAR-01189.mcq-steps": 1
+  }
+}

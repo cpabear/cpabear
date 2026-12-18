@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01020",
+  "hash": "e3814d7c33de",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01020.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Control 5, Account Management. Panda's role-based rights and multifactor authentication are sound; its weaknesses lie in the accounts themselves, which is where Control 5 works.\n\n**Control 5, Account Management.** This is the answer. Control 5 manages the life cycle of user, administrator, and service accounts, and it targets the accounts attackers abuse, because it is easier to get in with valid credentials than to break in. Panda has three of the kinds the chapter names: administrators using privileged accounts for everyday work instead of dedicated administrator accounts, service accounts with a shared password, and dormant accounts left enabled.\n\n**Control 6, Access Control Management.** Control 6 decides what each account may reach: only the access the role needs, rights defined consistently by role, access granted and revoked through set processes, and strong authentication such as multifactor authentication. Panda does all of that. The trap is that both Controls involve access, but Control 6 starts from accounts that should exist.\n\n**Control 8, Audit Log Management.** Logs could show how these accounts are being used, which would help detect misuse. They would not remove dormant accounts, give administrators separate accounts, or end shared passwords.\n\n**Control 14, Security Awareness and Skills Training.** Panda's phishing training is Control 14 in action. Training reduces human-driven risk, but the fixes here are changes to the accounts, not lessons for the staff.\n\nIn short, Control 5 asks whether the right accounts exist and are protected, and Control 6 asks what each account may do. Panda passes the second test and fails the first.",
+      "followups": [
+        "Why should administrators keep separate administrator accounts?",
+        "Which Control covers revoking access when roles change?",
+        "How do Controls 12 and 13 differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01020.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line CIS draws between Control 5, Account Management, and Control 6, Access Control Management.\n\nThe idea: before asking what an account may do, ask whether it should exist at all and whether it is protected. CIS explains that it is easier for an attacker to get in with valid credentials than to break in, so weak accounts are an open door no matter how carefully access rights are designed.\n\nThe rule: Control 5 manages the accounts themselves (user, administrator, and service accounts) through their life cycle. It targets the accounts attackers abuse: accounts with weak or shared passwords, dormant accounts, accounts still active after a user has left, and privileged accounts that administrators use for everyday work instead of dedicated administrator accounts. Control 6 manages what those accounts can reach: only the access the role needs, consistent rights for each role, set processes to grant and revoke access, and strong authentication.\n\nApplied to Panda: rights by role, quarterly reviews, and multifactor authentication satisfy Control 6. But administrators read email with privileged accounts, three service accounts share a password, and 40 dormant accounts remain enabled. Each is a Control 5 weakness. The fixes are dedicated administrator accounts, a unique password for each service account, and disabling the dormant accounts.\n\nSee [Controls That Are Easy to Confuse](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#controls-that-are-easy-to-confuse).",
+      "followups": [
+        "Why are privileged accounts used for email risky?",
+        "Does multifactor authentication belong to Control 5 or 6?",
+        "What does Control 6 say about granting access?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01020.mcq-explain-choices": 1,
+    "MCQ-ISC-01020.mcq-concept": 1
+  }
+}

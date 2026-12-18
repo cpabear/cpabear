@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00702",
+  "hash": "9fcb6f633594",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00702.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,300,000. Panda's functional currency is the U.S. dollar, so its statements are remeasured, and goodwill, a nonmonetary asset, keeps its historical rate: MXN 20,000,000 × $0.065 = $1,300,000.\n\n**$1,000,000.** This translates goodwill at the $0.050 year-end rate: MXN 20,000,000 × $0.050. That is the rule for a subsidiary whose functional currency is a foreign currency, such as Grizzly with the pound. Panda is remeasured, and nonmonetary assets keep their historical rates.\n\n**$1,040,000.** This uses the $0.052 Year 3 average rate: MXN 20,000,000 × $0.052. The average rate is for revenues and most expenses, not for balance sheet items.\n\n**$1,100,000.** This uses the $0.055 rate at the start of Year 3: MXN 20,000,000 × $0.055. Under remeasurement, goodwill keeps the rate from when it arose, $0.065, not the rate at the start of the current year.\n\n**$1,300,000.** This is the answer. Goodwill stays at its acquisition-date dollar amount, with no exchange effect in any year. Absent an impairment, nothing changes it.",
+      "followups": [
+        "What if Panda's functional currency were the peso?",
+        "Why does goodwill follow the subsidiary's conversion method?",
+        "Which other Panda assets keep historical rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00702.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how goodwill from a foreign acquisition is converted, which depends on the subsidiary's functional currency.\n\nThe idea: goodwill from acquiring a foreign entity is treated as an asset of that entity, so it follows whatever method that entity's statements are converted with.\n\n| Subsidiary's functional currency | Method | Goodwill takes | Change in dollars goes to |\n|---|---|---|---|\n| A foreign currency (Grizzly, pound) | Translation | Current rate | OCI, as part of the CTA |\n| The U.S. dollar (Panda) | Remeasurement | Historical rate | Nowhere: there is no change |\n\nPanda's functional currency is the dollar, so its peso books are remeasured with the temporal method. Goodwill is a nonmonetary asset, like inventory at cost and fixed assets, so it keeps the rate on the date it arose: MXN 20,000,000 × $0.065 = $1,300,000. The peso's fall to $0.050 does not touch it, because under remeasurement only monetary items move with the rate.\n\nSo goodwill stays at $1,300,000, the amount first recorded. The same peso goodwill in a peso-functional subsidiary would be $1,000,000 at year-end, with the decline in OCI. See [Remeasurement: The Temporal Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#remeasurement-the-temporal-method).",
+      "followups": [
+        "How does Grizzly's goodwill change with the pound?",
+        "Is Panda's goodwill ever affected by the peso's rate?",
+        "What other intangibles keep historical rates under remeasurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00702.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method.** Panda's functional currency is the dollar, so its peso books are remeasured with the temporal method.\n2. **Classify goodwill.** It is a nonmonetary asset, so it keeps its historical rate.\n3. **Find the historical rate.** The rate when the goodwill arose, at the acquisition: $0.065.\n4. **Remeasure.** MXN 20,000,000 × $0.065 = $1,300,000, the amount the stem gives.\n5. **Set aside the other rates.** $0.055 (January 1, Year 3), $0.052 (Year 3 average), and $0.050 (year-end) do not apply to goodwill under remeasurement.\n\nThe answer is $1,300,000.\n\nOn the exam, a goodwill question that lists several rates is really a question about the functional currency. Settle that first, and the rate follows.",
+      "followups": [
+        "What would goodwill be if Panda were translated?",
+        "Does impairment testing still apply to Panda's goodwill?",
+        "How are Panda's fixed assets remeasured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00702.mcq-explain-choices": 1,
+    "MCQ-BAR-00702.mcq-concept": 1,
+    "MCQ-BAR-00702.mcq-steps": 1
+  }
+}

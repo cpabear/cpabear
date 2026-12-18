@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00395",
+  "hash": "4418a9112003",
+  "answers": [
+    {
+      "id": "MCQ-REG-00395.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27,000: $23,400 of cash rent, the $600 property tax the tenant paid for Nadia, the $2,000 of advance rent, and the $1,000 of the first deposit she kept.\n\n**$25,000.** This leaves out the $2,000 of January 2027 rent received on December 28, 2026. Advance rent is income in the year received, whatever period it covers and whatever the landlord's accounting method.\n\n**$26,000.** This leaves out the $1,000 of the first tenant's deposit that Nadia kept. A deposit is not income while the landlord must return it, but the part she keeps for damage becomes income in the year she keeps it.\n\n**$26,400.** This leaves out the $600 of property tax the new tenant paid in place of rent. An expense a tenant pays on the landlord's behalf is rent, and Nadia then deducts the $600 as property tax.\n\n**$27,000.** This is the answer. Twelve months at $2,000 is $24,000, of which Nadia received $24,000 - $600 = $23,400 in cash. Gross rental income is $23,400 + $600 + $2,000 + $1,000 = $27,000.\n\nTwo amounts stay out. The new tenant's $3,000 deposit is not income, because Nadia must return it. The $900 repair is a rental expense deducted against the income, not a reduction of gross rental income; it is there to distract.",
+      "followups": [
+        "When would the new tenant's $3,000 deposit become income?",
+        "Can Nadia deduct the $600 property tax?",
+        "Would an accrual-method landlord report the advance rent differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00395.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as gross rental income. It is more than the monthly checks: it is everything the landlord received as rent during the year, in any form.\n\n| Item | Rule | Nadia |\n|---|---|---:|\n| Regular rent received in cash | Income | $23,400 |\n| Landlord's expense paid by the tenant | Rent (the landlord deducts the expense) | 600 |\n| Advance rent | Income when received | 2,000 |\n| Deposit the landlord must return | Not income | 0 |\n| Deposit the landlord keeps | Income when kept | 1,000 |\n| Gross rental income | | $27,000 |\n\nAdvance rent is income when received, whatever period it covers, because the landlord already has the money. A security deposit is different: while Nadia must return it, it is not hers. Whatever she keeps because the tenant damaged the property or broke the lease becomes income in the year she keeps it.\n\nGross rental income comes before expenses. Nadia then deducts the $900 repair and the $600 property tax, along with her other rental expenses, such as insurance and depreciation, and a net rental loss is generally passive. See [Rents](/reg/taxation-of-individuals/gross-income#rents).",
+      "followups": [
+        "Can a net rental loss offset Nadia's wages?",
+        "Which rental expenses can Nadia deduct?",
+        "What if a tenant breaks the lease and forfeits the deposit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00395.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Regular rent.** 12 months × $2,000 = $24,000 of rent for 2026.\n2. **Split out the tenant-paid tax.** Nadia received $24,000 - $600 = $23,400 in cash, and the $600 the tenant paid on her property tax bill is also rent. Together, $24,000.\n3. **Add the advance rent.** The $2,000 for January 2027 arrived December 28, 2026: $24,000 + $2,000 = $26,000.\n4. **Add the deposit she kept.** $26,000 + $1,000 = $27,000.\n5. **Leave out the returnable deposit.** The new tenant's $3,000 must be returned, so it is not income.\n6. **Keep expenses out of gross income.** The $900 repair and the $600 tax are deductions, taken after gross rental income.\n\nOn the exam, list every amount the landlord received or had paid for her, then ask of each one whether she gets to keep it.",
+      "followups": [
+        "What if Nadia had kept $1,500 of the first deposit?",
+        "What if the December payment covered January and February?",
+        "How does the $900 repair affect her net rental income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00395.mcq-explain-choices": 1,
+    "MCQ-REG-00395.mcq-concept": 1,
+    "MCQ-REG-00395.mcq-steps": 1
+  }
+}

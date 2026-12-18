@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00524",
+  "hash": "98ae81e20c62",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00524.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,920,000. The added work is not distinct from the rest of the factory, so the modification is part of the existing contract: the price becomes $3,900,000 and estimated costs $2,500,000. At December 31, Year 2, Polar is $2,000,000 ÷ $2,500,000 = 80% complete, so cumulative revenue is $3,120,000, and Year 2 revenue is $3,120,000 less the $1,200,000 recognized in Year 1.\n\n**$1,200,000.** This uses the revised costs but leaves the $900,000 price increase out of the transaction price: 80% × $3,000,000 = $2,400,000, less $1,200,000. The modification changes both the price and the costs.\n\n**$1,800,000.** This ignores the modification altogether. With the original $2,000,000 cost estimate, $2,000,000 incurred looks like 100% complete: $3,000,000 - $1,200,000 = $1,800,000. The estimate must include the $500,000 of added costs.\n\n**$1,872,000.** This applies the new price to Year 2's costs alone: ($2,000,000 - $800,000) ÷ $2,500,000 = 48%, × $3,900,000 = $1,872,000. It misses the catch-up for the higher price on work already done: 32% × $3,900,000 = $1,248,000 should have been recognized by January 2, against $1,200,000 actually recognized, a $48,000 difference.\n\n**$1,920,000.** This is the answer: 80% × $3,900,000 = $3,120,000, less $1,200,000 = $1,920,000, which includes the $48,000 catch-up recorded on January 2, Year 2.",
+      "followups": [
+        "What entry records the $48,000 catch-up?",
+        "What if the added work were a separate building?",
+        "What gross profit does Polar report for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00524.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the third treatment of a contract modification: part of the existing contract, with a cumulative catch-up.\n\nThe idea: when the added work is just more of the same project, the original contract and the change are one job. Polar measures progress on the new whole as if it had always been the deal. Because both the price and the percent complete change, the revenue recognized so far is suddenly off, and the difference is caught up at once.\n\nThe rule: if the remaining goods or services are not distinct from those already transferred, as with part of one construction project, the modification is treated as part of the existing contract. The seller updates the transaction price and its measure of progress and records a cumulative catch-up adjustment to revenue on the modification date.\n\n| | Before the change | After the change |\n|---|--:|--:|\n| Transaction price | $3,000,000 | $3,900,000 |\n| Estimated total costs | $2,000,000 | $2,500,000 |\n| Progress with $800,000 of costs | 40% | 32% |\n| Cumulative revenue on January 2, Year 2 | $1,200,000 | $1,248,000 |\n\nSo Polar records a $48,000 catch-up on January 2. By year-end, $2,000,000 of costs means 80% complete and $3,120,000 of cumulative revenue. Year 2 revenue is $3,120,000 - $1,200,000 = $1,920,000, catch-up included. That is why it is the answer. See [Contract Modifications](/bar/technical-accounting-assets-and-revenue/revenue-recognition#contract-modifications).",
+      "followups": [
+        "Could a catch-up ever reduce revenue?",
+        "How do the other two modification treatments differ?",
+        "What if the change added price but no costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00524.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the modification.** The added work is not distinct from the factory, so it is part of the existing contract, with a cumulative catch-up.\n2. **Update the contract.** Price: $3,000,000 + $900,000 = $3,900,000. Costs: $2,000,000 + $500,000 = $2,500,000.\n3. **Measure progress at December 31, Year 2.** $2,000,000 ÷ $2,500,000 = 80%.\n4. **Compute cumulative revenue.** 80% × $3,900,000 = $3,120,000.\n5. **Subtract Year 1.** $3,120,000 - $1,200,000 = $1,920,000.\n6. **Check the catch-up.** On January 2: $800,000 ÷ $2,500,000 = 32%, × $3,900,000 = $1,248,000, less $1,200,000 = $48,000. It is part of the $1,920,000.\n\nThe answer is $1,920,000.\n\nOn the exam, the cumulative method (new price × percent complete to date, minus earlier revenue) folds the catch-up in automatically. You only need to compute it separately if a question asks for it.",
+      "followups": [
+        "What revenue is left for Year 3?",
+        "What if total costs rose to $2,600,000 by year-end?",
+        "Why does the percent complete fall on January 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00524.mcq-explain-choices": 1,
+    "MCQ-BAR-00524.mcq-concept": 1,
+    "MCQ-BAR-00524.mcq-steps": 1
+  }
+}

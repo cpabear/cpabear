@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00271",
+  "hash": "7da764aabc86",
+  "answers": [
+    {
+      "id": "MCQ-REG-00271.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $35,000. A transfer to a former spouse as part of a divorce is treated as a gift for income tax purposes, with no dual basis rule. Kim recognizes no loss on the transfer, and her former husband takes her $120,000 adjusted basis, built-in loss and all. His sale for $85,000 produces $85,000 - $120,000 = a $35,000 loss.\n\n**$0; $5,000.** This gets Kim's side right but gives her former husband the dual basis rule for gifts, a $90,000 basis for a loss: $85,000 - $90,000. A transfer to a spouse, or to a former spouse as part of a divorce, carries over the transferor's basis in every case, even when the property is worth less than its basis.\n\n**$0; $35,000.** This is the answer, as computed above. His loss is a capital loss, because he holds the land as an investment.\n\n**$30,000; $5,000.** This treats the transfer as a taxable sale at the $90,000 value, giving Kim a $120,000 - $90,000 = $30,000 loss and her former husband a $90,000 basis. A transfer to a former spouse as part of a divorce produces no gain or loss for the transferor.\n\n**$30,000; $35,000.** This deducts the $30,000 decline twice: once by Kim on the transfer and again by her former husband through her carried-over basis. Because Kim recognizes nothing, the whole decline stays in the basis that carries over, and only he deducts it.",
+      "followups": [
+        "What if Kim had sold the land to him for $90,000?",
+        "Does Kim's holding period carry over to him too?",
+        "What if Kim had given the land to her son instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00271.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis rule for transfers between spouses, which also covers transfers to a former spouse as part of a divorce.\n\nIn plain English, moving property between spouses, or dividing it in a divorce, is not a taxable event, and the property keeps its tax history. The rule:\n\n- The transferor recognizes no gain or loss, even if the spouse pays for the property.\n- The recipient takes the transferor's adjusted basis in every case, and the transferor's holding period tacks on.\n- There is no dual basis rule. A built-in loss carries over, and the recipient can deduct it on a later sale to someone else.\n\nThat last point is where this rule parts from an ordinary gift:\n\n| Transfer of property worth less than its basis | Recipient's basis for a loss |\n|---|---|\n| Gift to a child or anyone else | Fair market value at the date of the gift |\n| Transfer to a spouse, or former spouse as part of a divorce | Transferor's adjusted basis |\n\nKim recognizes nothing when she transfers the land. Her former husband's basis is her $120,000, so selling for $85,000 gives him a $35,000 capital loss: the land's whole decline in value, deducted once. See [Transfers Between Spouses](/reg/property-transactions/determination-of-basis#transfers-between-spouses).",
+      "followups": [
+        "Does the rule still apply if the spouse pays cash?",
+        "What if the land had gained value instead?",
+        "Is the former husband's holding period his own or Kim's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00271.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the transfer.** Kim transfers the land to her former husband under the terms of their divorce, so the rule for transfers between spouses applies.\n2. **Kim's result.** She recognizes no gain or loss on the transfer: $0.\n3. **The former husband's basis.** He takes Kim's adjusted basis, $120,000. The $90,000 value at the transfer does not matter, because there is no dual basis rule for spouses.\n4. **His loss on the sale.** $85,000 - $120,000 = ($35,000).\n5. **Answer in the order asked.** Kim's loss, then his: $0; $35,000.\n\nOn the exam, check that the whole decline, $120,000 - $85,000 = $35,000, is deducted exactly once. A pair of losses that adds up to more than that counts part of the decline twice.",
+      "followups": [
+        "What if he had sold the land for $130,000?",
+        "How is his $35,000 loss characterized?",
+        "What if Kim had transferred the land while still married?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00271.mcq-explain-choices": 1,
+    "MCQ-REG-00271.mcq-concept": 1,
+    "MCQ-REG-00271.mcq-steps": 1
+  }
+}

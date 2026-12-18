@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01159",
+  "hash": "2b88bdc922fe",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01159.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to inquire of management about the reasons for the increase in receivables. A review builds limited assurance mainly from inquiry and analytical procedures, and when an analytical procedure turns up an unexpected difference, the accountant investigates, usually by asking the members of management responsible for financial and accounting matters.\n\n**Inquire of management about the reasons for the increase in receivables.** This is the answer. Receivables grew 40% while sales grew 5%, eight times as fast, with no change in credit terms or customers. That could point to overstated sales or uncollectible accounts, so the accountant asks why, considers whether the answer fits the other evidence, and performs other procedures if needed.\n\n**Confirm the receivable balances directly with Grizzly's largest customers.** Confirmation is an audit procedure. A review does not involve obtaining evidence from outside parties to verify balances.\n\n**Test the operating effectiveness of Grizzly's controls over credit approval.** A review does not involve obtaining an understanding of internal control, let alone testing controls.\n\n**Assess the risk of fraud in revenue recognition and design responses to it.** Assessing fraud risks and designing responses is part of an audit. A review rests on inquiry and analytical procedures, with other procedures only when needed.\n\nThe unchanged credit terms and customer base are what make the increase unexpected. With nothing in the business to explain it, the fluctuation needs an explanation from management.",
+      "followups": [
+        "What topics do review inquiries usually cover?",
+        "What if management's explanation doesn't fit the evidence?",
+        "How is a review different from a compilation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01159.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a review gathers evidence. A review under AR-C 90 gives limited assurance, much less than an audit, and its evidence comes mainly from two procedures, focused on the areas where the accountant believes misstatements are most likely:\n\n- **Analytical procedures** compare recorded amounts with expectations the accountant develops, such as the prior year, the budget, or industry trends.\n- **Inquiries** go to members of management responsible for financial and accounting matters.\n\nThe two work together. When an analytical procedure shows a fluctuation that differs significantly from expectations, the accountant investigates, usually by asking management for an explanation, and performs other procedures if needed.\n\nWhat a review leaves out matters just as much. The accountant does not obtain an understanding of internal control, assess fraud risk, confirm balances, or observe inventory. Those are audit procedures.\n\nAt Grizzly, receivables rose 40% while sales rose 5%, with the same credit terms and customers. That is exactly the kind of unexpected difference an analytical procedure is meant to flag, and the review's next step is to inquire of management about the reasons for the increase. See [Review Procedures](/aud/attestation-and-review-engagements/accounting-and-review-services#review-procedures).",
+      "followups": [
+        "How does the accountant use materiality in a review?",
+        "Does a review include reconciling statements to the records?",
+        "What expectations can review analytical procedures use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01159.mcq-explain-choices": 1,
+    "MCQ-AUD-01159.mcq-concept": 1,
+    "MCQ-AUD-01159.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01773",
+  "hash": "aaae9dcfa35e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01773.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000,000. Only the part of a bond issue that paid for capital assets is capital-related, and the part whose proceeds are still unspent is left out too.\n\n**$29,000,000.** This subtracts the whole $20,000,000 issue and the leases: $50,000,000 - $20,000,000 - $1,000,000. It treats all the bonds as capital-related because some of the money built a fire station. Debt is classified by what each part of the money paid for, not by the issue it came from.\n\n**$31,000,000.** This subtracts $18,000,000: the $14,000,000 spent on the station and the $4,000,000 that covered the operating deficit. The deficit portion bought no capital asset, so it reduces unrestricted net position, like notes issued to cover a deficit.\n\n**$33,000,000.** This subtracts $16,000,000: the station's $14,000,000 plus the $2,000,000 still unspent. The $2,000,000 is meant for capital, but no capital asset exists for it yet. The debt attributable to unspent proceeds is left out of net investment in capital assets and goes into restricted net position with the restricted cash, where the two offset.\n\n**$35,000,000.** This is the answer: $50,000,000 - $14,000,000 - $1,000,000. The $14,000,000 is the only bond debt matched by a capital asset the county reports, and the lease liabilities finance the right-to-use assets.\n\n| Part of the issue | Amount | Component |\n|---|--:|---|\n| Spent on the fire station | $14,000,000 | Net investment in capital assets |\n| Unspent, restricted to the station | $2,000,000 | Restricted, offsetting the cash |\n| Covered the deficit | $4,000,000 | Unrestricted |\n\nThe net pension liability is not capital-related and plays no part.",
+      "followups": [
+        "What happens when the county spends the remaining $2,000,000?",
+        "How are refunding bonds classified?",
+        "Would the answer change if these were revenue bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01773.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to classify a bond issue that paid for more than one thing. The idea is simple: debt is capital-related because of what the borrowed money paid for, not because of the kind of debt or how it will be repaid. One issue can be partly capital-related and partly not.\n\nThe rule has two parts:\n\n- Only the portion of an issue attributable to acquiring, constructing, or improving capital assets reduces net investment in capital assets. The rest, such as money that covered an operating deficit, reduces unrestricted net position.\n- Within the capital portion, the debt attributable to proceeds not yet spent is left out of net investment in capital assets. It goes into the same component as the unspent cash, usually restricted, where the cash and the debt offset.\n\nFor Polar County, the $20,000,000 issue splits three ways. The $14,000,000 that built the fire station matches a capital asset in the $50,000,000, so it is subtracted. The $2,000,000 still in the bank is restricted to the station, so its debt moves to restricted net position. The $4,000,000 that covered the deficit bought nothing lasting, so it falls into unrestricted net position. With the $1,000,000 of lease liabilities, net investment in capital assets is $50,000,000 - $14,000,000 - $1,000,000 = $35,000,000.\n\nThe chapter covers this in [Mixed-Purpose Debt and Refunding Bonds](/bar/governmental-transactions-and-items/net-position-and-components#mixed-purpose-debt-and-refunding-bonds).",
+      "followups": [
+        "How are bonds that refund pension obligation bonds classified?",
+        "Is debt for schools owned by another government capital-related?",
+        "How does restricted net position change as the proceeds are spent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01773.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the issue by what it paid for.** $14,000,000 built the fire station, $2,000,000 is unspent and restricted to the station, and $4,000,000 covered a deficit: $14,000,000 + $2,000,000 + $4,000,000 = $20,000,000.\n2. **Keep only the part matched by a capital asset.** The station's $14,000,000 is capital-related and spent. The $2,000,000 goes with the restricted cash, and the $4,000,000 goes to unrestricted.\n3. **Add other capital-related debt.** Lease liabilities: $14,000,000 + $1,000,000 = $15,000,000.\n4. **Ignore the rest.** The $6,000,000 net pension liability is not capital-related.\n5. **Subtract from net capital assets.** $50,000,000 - $15,000,000 = $35,000,000.\n\nNet investment in capital assets is $35,000,000. On the exam, trace every dollar of a bond issue to what it bought before subtracting any of it.",
+      "followups": [
+        "What would the unspent proceeds add to restricted net position?",
+        "How does the deficit portion affect total net position?",
+        "How does paying down the station bonds change the components?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01773.mcq-explain-choices": 1,
+    "MCQ-BAR-01773.mcq-concept": 1,
+    "MCQ-BAR-01773.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00956",
+  "hash": "20101d621509",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00956.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in its own column on the government-wide statements. Under GASB 103, each major component unit is presented separately in the government-wide statements, or in combining statements if separate columns would make them hard to read. The notes are no longer an option.\n\n**In condensed financial statements in the component unit note.** Presenting major component unit information in the notes was an option before GASB 103, which removed it.\n\n**In the county's governmental activities column, as blended data.** Blending is for blended component units, which are reported as part of the primary government. The hospital authority is discretely presented, so it is kept apart from the primary government.\n\n**In its own column on the government-wide statements.** This is the answer. With one component unit, a major one, the authority appears in its own column. The notes still describe the authority's relationship to the county and where its separate statements can be obtained.\n\n**In a supplementary information schedule after the RSI.** Major component unit information is part of the basic financial statements. Supplementary information, such as combining statements for nonmajor funds, comes after the RSI and is not.",
+      "followups": [
+        "What if a column would make the statements hard to read?",
+        "What does the component unit note still disclose?",
+        "What does the first note say about component units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00956.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 103 changed the presentation of **major component units**, and what the notes still say about them.\n\nThe idea: a major component unit matters enough that readers should see its numbers on the face of the statements, not tucked into a note. GASB 103 makes that the rule. The notes keep their explanatory role: what the component units are and how they relate to the primary government.\n\n| Information | Where it goes |\n|---|---|\n| Which organizations are component units, and whether each is blended or discretely presented | Summary of significant accounting policies |\n| A major discretely presented unit's financial information | Its own column on the government-wide statements, or combining statements after the fund statements if columns would make them hard to read |\n| The unit's relationship to the primary government, and where its separate statements can be obtained | Component unit note |\n\nThe rule: under GASB 103, the notes are no longer an option for major component unit information. Each major component unit is shown in its own column on the government-wide statements or, if that would make them hard to read, in combining statements after the fund financial statements.\n\nApplied here: the hospital authority is Grizzly County's only component unit, major and discretely presented, so it gets its own column. See [Other Required Disclosures](/bar/governmental-financial-statements/notes-to-financial-statements#other-required-disclosures).",
+      "followups": [
+        "Do discretely presented units appear in the fund statements?",
+        "How would a blended authority be reported instead?",
+        "What other disclosures did GASB 103 add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00956.mcq-explain-choices": 1,
+    "MCQ-BAR-00956.mcq-concept": 1,
+    "MCQ-BAR-00956.mcq-remember": 1
+  }
+}

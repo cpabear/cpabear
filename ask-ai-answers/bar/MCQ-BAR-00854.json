@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00854",
+  "hash": "1b56c46abd93",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00854.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $26,800,000. Total net position of governmental activities starts from the governmental funds' total fund balances and adds the full accrual items the funds leave out: $5,000,000 + ($55,000,000 - $15,000,000) - $18,000,000 - $200,000 = $26,800,000.\n\n**$26,800,000.** This is the answer. Capital assets are added net of accumulated depreciation ($40,000,000), and the bonds ($18,000,000) and the accrued interest ($200,000) are subtracted as liabilities.\n\n**$27,000,000.** This leaves out the $200,000 of accrued interest: $26,800,000 + $200,000. On the full accrual basis, interest owed at year-end is a liability even though it is not yet due. The governmental funds generally do not record it until it is due, which is why it is a difference between the two.\n\n**$41,800,000.** This adds capital assets at cost: $5,000,000 + $55,000,000 - $18,000,000 - $200,000. The government-wide statements report capital assets net of the $15,000,000 of accumulated depreciation.\n\n**$44,800,000.** This leaves out the $18,000,000 of bonds: $5,000,000 + $40,000,000 - $200,000. The governmental funds do not report long-term debt, but the government-wide statements report all of it.",
+      "followups": [
+        "What other items can separate fund balance from net position?",
+        "Why don't governmental funds report capital assets?",
+        "How would compensated absences change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00854.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the bridge between the two sets of statements: total fund balances of the governmental funds and total net position of governmental activities.\n\nThe idea: both numbers measure the same funds' resources, but on different bases. Fund balances count only current financial resources. Net position counts everything the government owns and owes. So the bridge starts from fund balances and adds what the funds leave out: long-lived assets in, long-term and accrued liabilities out.\n\n| Item | Amount |\n|---|---:|\n| Total fund balances, governmental funds | $5,000,000 |\n| Add: capital assets, net ($55,000,000 - $15,000,000) | 40,000,000 |\n| Less: general obligation bonds payable | (18,000,000) |\n| Less: accrued interest payable on the bonds | (200,000) |\n| Total net position, governmental activities | $26,800,000 |\n\nEach line follows from the measurement focus. Capital assets are not current financial resources, so the funds leave them out; government-wide they are reported net of depreciation. Long-term debt is not reported in the funds either. Interest accrued on long-term debt is generally not recorded in the funds until it is due, but on the full accrual basis it is a liability now. See [Measurement Focus and Basis of Accounting](/bar/governmental-financial-statements/government-wide-financial-statements#measurement-focus-and-basis-of-accounting).",
+      "followups": [
+        "How is beginning net position found from fund balance?",
+        "Where does the accrued interest show in the statement of activities?",
+        "Why do the funds leave out long-term debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00854.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with total fund balances.** $5,000,000, the governmental funds' measure on the current financial resources focus. It already includes the funds' cash and other current items, so only what the funds leave out is added or subtracted.\n2. **Add capital assets, net of depreciation.** $55,000,000 - $15,000,000 = $40,000,000, and $5,000,000 + $40,000,000 = $45,000,000.\n3. **Subtract the bonds.** $45,000,000 - $18,000,000 = $27,000,000.\n4. **Subtract the accrued interest.** $27,000,000 - $200,000 = $26,800,000.\n\nThe answer is $26,800,000.\n\nOn the exam, write the bridge out line by line rather than as one sum, because each wrong choice drops or distorts one line. Assets the funds leave out are added net of accumulated depreciation, and liabilities they leave out are subtracted in full.",
+      "followups": [
+        "Which component of net position do the bonds reduce?",
+        "What if a $3,000,000 net pension liability existed too?",
+        "How would unspent bond proceeds change this bridge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00854.mcq-explain-choices": 1,
+    "MCQ-BAR-00854.mcq-concept": 1,
+    "MCQ-BAR-00854.mcq-steps": 1
+  }
+}

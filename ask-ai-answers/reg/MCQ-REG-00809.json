@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00809",
+  "hash": "f7903a971eb0",
+  "answers": [
+    {
+      "id": "MCQ-REG-00809.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $14,000. In 2026, client meals are 50% deductible, entertainment is not deductible, and meals an employer provides on its premises for its own convenience are not deductible at all.\n\n**$6,000; $14,000.** This is the answer. Half of the client meals is deductible: $12,000 × 50% = $6,000 on page 1. Everything else is nondeductible: the other half of the client meals, all of the cafeteria meals, and all of the basketball tickets, $6,000 + $5,000 + $3,000 = $14,000 on Schedule K, line 18c.\n\n**$7,500; $12,500.** This deducts half of the season tickets: $6,000 + $3,000 × 50% = $7,500. Entertainment has been wholly nondeductible since 2018, even when the guests are clients, so all $3,000 belongs on line 18c.\n\n**$8,500; $11,500.** This deducts half of the cafeteria meals: $6,000 + $5,000 × 50% = $8,500. That was the rule before 2026. Starting in 2026, meals an employer provides on its premises for its own convenience are not deductible at all (§274(o)).\n\n**$10,000; $10,000.** This applies the 50% limit to all three: $20,000 × 50% = $10,000. Only the client meals keep the 50% deduction in 2026.\n\nEvery choice adds up to the $20,000 the draft deducted, so the only question is how much stays on page 1. Moving the $14,000 off page 1 raises ordinary business income by $14,000, and because line 18c sits outside the total that Schedule M-1 reconciles to, it changes that total too.",
+      "followups": [
+        "Do employees still exclude the on-premises meals from income?",
+        "Why do nondeductible expenses still reduce the partners' bases?",
+        "Who applies the 50% meals limit, Polar or its partners?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00809.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the 2026 rules for meals and entertainment and where a partnership reports the part it cannot deduct.\n\nThe idea is that a business deducts only the share of these costs the Code allows, and reports the rest as a nondeductible expense. The disallowed amount still reaches the partners, on Schedule K, line 18c, because it reduces their bases even though no one deducts it.\n\nThe rules, and how they sort Polar's $20,000:\n\n| Expense | 2026 rule | Page 1 | Line 18c |\n|---|---|---:|---:|\n| Meals with clients | 50% deductible | $6,000 | $6,000 |\n| On-premises cafeteria meals for Polar's convenience | Not deductible (§274(o)) | 0 | 5,000 |\n| Season tickets to entertain clients | Entertainment, not deductible | 0 | 3,000 |\n| Total | | $6,000 | $14,000 |\n\nTwo points trip candidates. First, entertainment is not saved by a business purpose or by the guests being clients. Second, the cafeteria meals used to be 50% deductible, but starting in 2026 they are not deductible at all, even though employees still exclude them from income.\n\nThese limits shape the business's own deduction, so Polar applies them on page 1, before ordinary business income is computed. So the answer is $6,000 deducted and $14,000 reported as nondeductible. See [Classification reference](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference).",
+      "followups": [
+        "What other items go on Schedule K, line 18c?",
+        "Does moving the $14,000 change what Schedule M-1 reconciles to?",
+        "How much does ordinary business income rise after the fix?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00809.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each expense by its 2026 rule.** Client meals: 50% deductible. On-premises meals for the employer's convenience: not deductible. Entertainment: not deductible.\n2. **Client meals.** $12,000 × 50% = $6,000 deductible, and the other $6,000 is nondeductible.\n3. **Cafeteria meals.** All $5,000 is nondeductible, starting in 2026.\n4. **Season tickets.** All $3,000 is nondeductible entertainment.\n5. **Page 1 deduction.** Only the deductible half of the client meals: $6,000.\n6. **Schedule K, line 18c.** $6,000 + $5,000 + $3,000 = $14,000.\n7. **Check the total.** $6,000 + $14,000 = $20,000, the amount the draft deducted in full ($12,000 + $5,000 + $3,000).\n\nThe answer is $6,000; $14,000. On the exam, check the year first: a question set in 2026 or later gives on-premises meals for the employer's convenience no deduction at all, while the 50% rule for client meals is unchanged.",
+      "followups": [
+        "What if Polar were an S corporation instead?",
+        "Why report the nondeductible half if no one deducts it?",
+        "What if the cafeteria meals had been served in 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00809.mcq-explain-choices": 1,
+    "MCQ-REG-00809.mcq-concept": 1,
+    "MCQ-REG-00809.mcq-steps": 1
+  }
+}

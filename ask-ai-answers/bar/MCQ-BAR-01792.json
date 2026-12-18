@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01792",
+  "hash": "3a15803e6727",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01792.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the fence around the public works yard. In the government-wide statements, a capital asset is depreciated or amortized only when it has a finite useful life and has been placed in service.\n\n**A fence around the public works yard.** A fence is an improvement other than a building, the class that also holds parking lots and landscaping. These improvements wear out over a finite life, so Bear depreciates the fence over that life.\n\n**A permanent right-of-way easement.** A permanent easement has no legal, contractual, or other factor that limits its life. It is grouped with land and land improvements with indefinite lives, which are neither depreciated nor amortized. The mistake is treating every intangible asset as amortizable; only finite-lived ones are.\n\n**A fire station still under construction.** This is construction in progress. Its costs accumulate until the station is finished and placed in service, and only then is it moved to buildings and depreciated. The mistake is starting depreciation before the asset is in use.\n\n**A statue that will last indefinitely.** Works of art are generally capitalized, but an inexhaustible item is not used up over time, so it is not depreciated. The mistake is assuming that anything capitalized must be depreciated.\n\n| Asset | Class | Depreciated or amortized? |\n|---|---|---|\n| Fence | Improvements other than buildings | Yes |\n| Permanent easement | Land and indefinite-lived land improvements | No |\n| Unfinished fire station | Construction in progress | Not yet |\n| Inexhaustible statue | Works of art | No |\n\nThe $5,000 capitalization threshold decides only whether an item is capitalized at all. All four items pass it, so it does not separate them.",
+      "followups": [
+        "Is a parking lot depreciated or treated like land?",
+        "When does construction in progress start being depreciated?",
+        "Are easements with a fixed term amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01792.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which capital assets are depreciated or amortized in the government-wide statements.\n\nThe idea is simple: depreciation spreads the cost of an asset over the years it is used up. An asset that is not being used up, or not yet in use, has nothing to spread. So capitalizing an asset and depreciating it are two separate decisions.\n\nThe rule follows the classes of capital assets:\n\n- **Depreciated or amortized:** buildings, improvements other than buildings (parking lots, fencing, landscaping), machinery and equipment, infrastructure (unless the modified approach is used), lease assets, and finite-lived intangible assets.\n- **Not depreciated:** land and land improvements with indefinite lives (including permanent right-of-way easements), construction in progress until it is placed in service, and inexhaustible works of art and historical treasures.\n\nApplied to Bear City, the fence is an improvement other than a building, so it is depreciated. The permanent easement is grouped with land, the unfinished fire station is construction in progress, and the statue is an inexhaustible work of art, so none of those three is depreciated or amortized in Year 2.\n\nThe chapter's table of classes is in [What Counts as a Capital Asset](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#what-counts-as-a-capital-asset).",
+      "followups": [
+        "Must a government capitalize every work of art it owns?",
+        "How does a capitalization threshold work for many small items?",
+        "Are water rights with a fixed term amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01792.mcq-explain-choices": 1,
+    "MCQ-BAR-01792.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01530",
+  "hash": "c854ea90c2f5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01530.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $570,000. ASC 730 covers the search for new knowledge and the work of turning it into a design for a new product or process, up to the start of commercial production; production, marketing, and legal work around the product are not R&D.\n\n**$570,000.** This is the answer. Designing and testing alternative processes ($230,000) and building and operating a pilot plant too small for economical commercial production ($340,000) are both typical R&D activities: $230,000 + $340,000 = $570,000.\n\n**$620,000.** This adds the $50,000 of legal fees in the patent lawsuit. Legal work on patent applications or litigation is a legal cost, not R&D, even when the patent protects the product of the research.\n\n**$645,000.** This adds the $75,000 of market testing. Market research and market testing are selling and marketing activities, aimed at customers rather than at new knowledge.\n\n**$830,000.** This adds the $260,000 to start up the new production facility. Designing, building, relocating, or starting up production facilities builds production capacity, so it is excluded. Only a pilot plant, or a facility used for one R&D project, is R&D.\n\nThe contrast to remember is the two plants: the pilot plant comes before commercial production and is R&D, while starting up the production facility after approval is not. Kodiak still accounts for the excluded costs, but under other GAAP, not as R&D.",
+      "followups": [
+        "Is engineering follow-through in early production R&D?",
+        "How are legal fees for a patent application treated?",
+        "Is routine quality control testing ever R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01530.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between R&D and the activities around a new product that are not R&D.\n\n**The idea.** Many costs near a new product look like research but are really part of producing, selling, or protecting it. ASC 730 includes only work aimed at new knowledge or at turning knowledge into a design, and it stops at the start of commercial production.\n\n**The rule.** R&D includes designing and testing product or process alternatives and building and operating a pilot plant that is not of a scale economically feasible for commercial production. It excludes, among others:\n\n- designing, building, relocating, or starting up production facilities (other than pilot plants and facilities used only for one R&D project);\n- market research and market testing; and\n- legal work on patent applications or litigation.\n\n**Applied here.** Kodiak's process design and testing ($230,000) and its pilot plant ($340,000) are R&D, for $570,000. Starting up the production facility after approval builds capacity, market testing with customers is marketing, and the patent lawsuit is legal work. Those $385,000 of costs are accounted for under other GAAP.\n\nThe full list of exclusions is in the chapter's table under [Costs That Are Not R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-that-are-not-rd).",
+      "followups": [
+        "Is designing molds with new technology R&D?",
+        "What about adapting a product for one customer?",
+        "Are seasonal design changes ever R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01530.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the test.** A cost is R&D if it aims at new knowledge or a new design and comes before commercial production.\n2. **Process design and testing.** Yes, R&D: $230,000.\n3. **Pilot plant too small for commercial production.** Yes, R&D: $340,000.\n4. **Production facility start-up.** No, it builds production capacity.\n5. **Market testing.** No, it is selling and marketing.\n6. **Patent lawsuit.** No, it is a legal cost.\n7. **Add the R&D costs.** $230,000 + $340,000 = $570,000.\n\nR&D expense is $570,000. On the exam, watch for the two kinds of plant: a pilot plant is R&D, a production plant is not.",
+      "followups": [
+        "What if the pilot plant were large enough for production?",
+        "Where do the patent lawsuit fees go?",
+        "Is troubleshooting a production breakdown R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01530.mcq-explain-choices": 1,
+    "MCQ-BAR-01530.mcq-concept": 1,
+    "MCQ-BAR-01530.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01752",
+  "hash": "0a333c97c921",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01752.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"It can sue, be sued, and own property in its own name.\" An organization is legally separate only if it has corporate powers, and these are the corporate powers.\n\n**Its own name and its own governing board.** A name of its own is one of the corporate powers, but by itself it does not make an organization legally separate, and neither does a board. The chapter says it directly: a name, a board, and a budget of its own are not enough. Many city commissions have both and are still part of the city.\n\n**Its own budget and accounting records.** A separate budget and separate books are management arrangements, not legal powers. A city department can adopt a budget and keep its own records and still be part of the city, reported in the city's own funds.\n\n**Costs paid from its own landing fees and rents.** How an activity is financed does not decide whether it is legally separate. A self-supporting airport that is part of the city is reported in the city's own funds, such as an enterprise fund.\n\n**It can sue, be sued, and own property in its own name.** This is the answer. Corporate powers are the capacity to have its own name, the right to sue and be sued in its own name without recourse to a state or local government, and the right to buy, sell, lease, and mortgage property in its own name. These powers usually come from the law or charter that created the organization. With them, the Airport Board is legally separate, and Bear City would next apply the component unit criteria. Without them, the board is part of Bear City, whoever appoints its members.",
+      "followups": [
+        "How is the Airport Board reported if it is not legally separate?",
+        "Does the mayor appointing its members change anything?",
+        "Where do an organization's corporate powers usually come from?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01752.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first step in any reporting entity analysis: deciding whether an organization is **legally separate** from the government at all.\n\nThe idea: governments create many boards, commissions, and authorities. Some are separate legal bodies; others are parts of the government with names of their own. Only a separate legal body can be a component unit. Everything else belongs to the government that holds its legal powers.\n\nThe rule: an organization is legally separate if it has **corporate powers**: the capacity to have its own name, the right to sue and be sued in its own name without recourse to a state or local government, and the right to buy, sell, lease, and mortgage property in its own name. A name, a board, and a budget of its own are not enough. The powers usually come from the law or charter that created the organization.\n\nApplied to the Airport Board: a name and a board, a budget and records, and paying its own way are all common among city departments, so none of them shows legal separation. The right to sue, be sued, and own property in its own name does. If the board has those powers, Bear City asks next whether it is a component unit. If not, the board is part of Bear City, and its airport activities go in the city's own funds, whoever appoints its members and however it is financed.\n\nSee [Organizations That Are Not Legally Separate](/bar/governmental-financial-statements/financial-reporting-entity#organizations-that-are-not-legally-separate).",
+      "followups": [
+        "Which fund would report a city-run airport?",
+        "Can an organization without corporate powers be blended?",
+        "What comes after deciding an organization is legally separate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01752.mcq-explain-choices": 1,
+    "MCQ-BAR-01752.mcq-concept": 1
+  }
+}

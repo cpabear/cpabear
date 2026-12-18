@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01735",
+  "hash": "ab46ef03d100",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01735.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to explain where its views differ and state whether the list of matters is complete. For pending or threatened litigation, management describes and evaluates each matter, and the lawyer comments on that description and on whether anything is missing.\n\n**Explain where its views differ and state whether the list is complete.** This is the answer. Bear's letter asks Thicket & Den to furnish any explanation needed to supplement management's information, including the matters on which its views differ, and to identify any omitted pending or threatened litigation or state that the list is complete.\n\n**Prepare its own description and evaluation of every case.** In the usual form, which the sample follows, management writes the list and the lawyer comments on it. Management can ask the lawyer to prepare the list instead, but Bear's letter does not, and nothing requires it.\n\n**Confirm only its understanding about advising Bear on disclosure.** This is how the letter handles unasserted claims, where the lawyer is not asked to list claims no one has made. For a lawsuit that has already been filed, such as *Ridgeway*, the lawyer comments on management's description and on completeness.\n\n**State whether the accrual and disclosure comply with U.S. GAAP.** The lawyer is asked about the legal matters and management's evaluation of them. The accounting and disclosure are management's responsibility, and evaluating them is the auditor's job.\n\nThe $2,000,000 claimed and management's $0 to $500,000 range are part of the description the lawyer comments on.",
+      "followups": [
+        "How does the letter handle unasserted claims?",
+        "What limits may a lawyer place on the response?",
+        "Why should the lawyer's response be dated near the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01735.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the lawyer's role in the audit inquiry letter for pending or threatened litigation.\n\nThe idea: the auditor cannot judge a lawsuit by itself, and management has every reason to be optimistic about one. The legal letter brings in the people who actually handle the case. Management writes down what it thinks, and the lawyer tells the auditor directly whether it agrees and whether anything was left out.\n\nThe rule: the audit inquiry letter is prepared by management, sent by the auditor, and answered directly to the auditor. For pending or threatened litigation, it describes each matter and management's evaluation, then asks the lawyer to furnish any explanation needed to supplement that information, including the matters on which the lawyer's views differ, and to identify any omitted matters or state that the list is complete. Management may instead ask the lawyer to prepare the list. Unasserted claims are handled differently: the lawyer only confirms that it will advise the client when disclosure may be required.\n\nApplied to Bear: the letter describes *Ridgeway*, the $2,000,000 claim, and management's view that a loss is reasonably possible, between $0 and $500,000. Thicket & Den's job is to say whether it sees the case differently and whether the list of pending or threatened matters is complete. The accounting conclusion stays with management and the auditor.\n\nSee [Audit Inquiry Letter to Legal Counsel](/aud/completing-the-audit-and-reporting/sample-audit-letters#audit-inquiry-letter-to-legal-counsel).",
+      "followups": [
+        "What happens if management refuses to send the letter?",
+        "Who signs the audit inquiry letter?",
+        "Is a materiality threshold in the letter a scope limitation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01735.mcq-explain-choices": 1,
+    "MCQ-AUD-01735.mcq-concept": 1
+  }
+}

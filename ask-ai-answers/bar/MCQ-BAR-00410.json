@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00410",
+  "hash": "1373b56bc187",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00410.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is revolving credit agreement; commitment fee. Only a formal commitment binds the bank to lend even when credit markets tighten, and the bank charges for standing ready.\n\n**Line of credit; no fee on the unused amount.** A line of credit often carries no commitment fee, but it is an informal understanding: the bank states what it expects to lend but is not legally obliged to, and it can decline if conditions change. That is the risk Polar wants to remove.\n\n**Line of credit; commitment fee.** The arrangement is still informal, so it does not give Polar the assurance it wants, whatever it costs.\n\n**Revolving credit agreement; no fee on the unused amount.** The arrangement is right, but a bank that must stand ready to lend up to $5,000,000 charges for that promise, through a fee on the unused portion.\n\n**Revolving credit agreement; commitment fee.** This is the answer. A revolving credit agreement legally commits the bank to lend up to the stated amount for its term, often two or three years, and lets Polar borrow, repay, and borrow again. The commitment fee on the unused portion raises the effective cost of what Polar borrows, so Polar should count it.\n\nPolar's $60,000,000 of sales is there to distract; it does not bear on which arrangement fits.",
+      "followups": [
+        "How does a commitment fee change the effective rate?",
+        "What is a clean-up period on a line?",
+        "What if Polar needed funds for only one season?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00410.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between the two forms of bank borrowing: how firmly the bank is bound, and what that costs.\n\n| | Line of credit | Revolving credit agreement |\n|---|---|---|\n| Nature | Informal understanding | Formal commitment |\n| Must the bank lend? | No; it can decline if conditions change | Yes, up to the stated amount for the term |\n| Term | The coming year | Often two or three years |\n| Fee on the unused amount | Often none | Commitment fee |\n\nThe commitment fee is the price of certainty. The bank must stand ready to lend whether or not Polar draws, so it charges a fee on the part not borrowed. That fee raises the effective rate on what Polar does borrow, just as the chapter's 0.5% fee on an unused $1,500,000 raised Panda's line from 6.67% to 6.85%.\n\nPolar wants assurance that it can borrow up to $5,000,000 at any time over three years, even if credit markets tighten, and it expects to borrow, repay, and borrow again. Only a revolving credit agreement binds the bank that way, and the bank will charge a commitment fee on the unused portion. See [Lines of Credit and Revolving Credit Agreements](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#lines-of-credit-and-revolving-credit-agreements).",
+      "followups": [
+        "How do I compute the effective rate with a commitment fee?",
+        "Why does a seasonal line often require a clean-up period?",
+        "When would an informal line be enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00410.mcq-explain-choices": 1,
+    "MCQ-BAR-00410.mcq-concept": 1,
+    "MCQ-BAR-00410.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01844",
+  "hash": "753a33b82976",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01844.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $330,000. Under GASB 101, a governmental fund recognizes compensated absences expenditures for leave that matured during the year, whether or not it has been paid.\n\n**$330,000.** This is the answer: the $310,000 of leave used and paid, the $14,000 owed to employees who retired in December, Year 2, and the $6,000 of leave used in late December but not yet paid. All of it matured in Year 2, and the $20,000 still owed is a General Fund liability at year-end.\n\n**$335,000.** This is the cash paid during the year, $310,000 + $25,000. Cash is the wrong measure in both directions: the $25,000 settled a liability that matured in Year 1, and the $20,000 that matured in Year 2 has not been paid yet.\n\n**$355,000.** This counts the leave that matured in Year 2 but also adds the $25,000 paid to employees who retired in Year 1. That amount was a Year 1 expenditure, recognized when it matured and reported as a fund liability. Paying it in January only reduced the liability.\n\n**$420,000.** This adds the $90,000 increase in the unmatured liability. Leave that employees will use in later years is not normally liquidated with expendable available financial resources, so it is reported only in the government-wide statements, where the expense is the leave earned.\n\n| Item | Year 2 fund expenditure? |\n|---|---|\n| Leave used and paid, $310,000 | Yes |\n| Paid to Year 1 retirees, $25,000 | No, a Year 1 expenditure |\n| Owed to Year 2 retirees, $14,000 | Yes |\n| Leave used but unpaid, $6,000 | Yes |\n| Unmatured increase, $90,000 | No, government-wide only |",
+      "followups": [
+        "What would the General Fund report as its year-end liability?",
+        "How is compensated absences expense measured government-wide?",
+        "Where is the $90,000 increase reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01844.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a governmental fund measures compensated absences under GASB 101.\n\nThe idea: employees earn vacation and similar leave over time, but a governmental fund reports only claims that its current resources will pay. Most earned leave will be used or paid in later years, so it is a long-term obligation. Leave becomes a claim on current resources when it matures: when employees use it, or when they leave and are owed a payout.\n\nThe rule: a governmental fund recognizes compensated absences expenditures for the amount that would normally be liquidated with expendable available financial resources. In practice, that is leave that has matured: leave used but not yet paid, and accumulated leave owed to employees who resigned or retired before year-end. The rest of the liability is reported only in the government-wide statements.\n\nApplied here: in Year 2, $310,000 of leave was used and paid, $14,000 is owed to December retirees, and $6,000 was used in late December and is unpaid. All of it matured in Year 2, for expenditures of $330,000. The $20,000 unpaid is a fund liability at year-end:\n\n```journal\nDr. Expenditures[xp] 20,000\nCr. Compensated Absences Payable[l] 20,000\n```\n\nThe $25,000 paid in January matured in Year 1, so paying it reduced last year's liability instead. The $90,000 increase in the unmatured liability goes only to the government-wide statements.\n\nSee [Compensated Absences](/bar/governmental-transactions-and-items/expenditures-and-expenses#compensated-absences).",
+      "followups": [
+        "What if a retiree's payout were not due until Year 3?",
+        "How does accrual measure leave expense instead?",
+        "Why isn't future leave a claim on current resources?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01844.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with leave used and paid in Year 2.** $310,000.\n2. **Add matured leave still unpaid at year-end.** Owed to December retirees, $14,000, and used but unpaid, $6,000: $310,000 + $14,000 + $6,000 = $330,000.\n3. **Exclude the payment to Year 1 retirees.** The $25,000 matured, and was an expenditure, in Year 1; paying it only settled the fund liability.\n4. **Exclude the unmatured increase.** The $90,000 of leave to be used in later years is reported only government-wide.\n\nCompensated absences expenditures are $330,000. On the exam, ask of each amount when it matured, not when it was paid.",
+      "followups": [
+        "What liability does the General Fund report at year-end?",
+        "How would the statement of activities measure this expense?",
+        "What if the retirees had been paid on December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01844.mcq-explain-choices": 1,
+    "MCQ-BAR-01844.mcq-concept": 1,
+    "MCQ-BAR-01844.mcq-steps": 1
+  }
+}

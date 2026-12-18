@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00793",
+  "hash": "120788741167",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00793.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,500,000. A major customer provides 10% or more of total revenue, here 10% × $50,000,000 = $5,000,000. After grouping, two customers qualify: the federal government ($6,000,000) and the Kodiak group ($5,500,000).\n\n**$0.** This treats each company and each federal agency as a separate customer. On that view, the largest is the state government at $4,500,000, and none reaches $5,000,000. But a group of entities under common control is one customer, and so is the federal government.\n\n**$6,000,000.** This counts the federal government as one customer, $2,000,000 × 3 = $6,000,000, but treats Kodiak and its subsidiary Sloth Security as two. Entities under common control are one customer, and together they provide $3,000,000 + $2,500,000 = $5,500,000.\n\n**$11,500,000.** This is the answer: $6,000,000 from the federal government plus $5,500,000 from the Kodiak group. Each is at least $5,000,000.\n\n**$16,000,000.** This combines the state government with the federal agencies into one \"government\" customer: $6,000,000 + $4,500,000 = $10,500,000, plus the Kodiak group's $5,500,000. Each level of government is a separate customer, and the state's $4,500,000 is below the threshold.\n\nThe national retailer, at $4,000,000, also falls short. Polar discloses the revenue from each major customer and the segments that report it, but it does not have to name the customers.",
+      "followups": [
+        "Does Polar have to name Kodiak in the note?",
+        "Would two foreign governments count as one customer?",
+        "Which segment information goes with each major customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00793.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the major customer disclosure, one of the entity-wide disclosures under ASC 280.\n\nThe idea: readers want to know how much of a company's revenue depends on a single customer, since losing that customer would hurt. So the disclosure looks through legal form to the real source of the business: companies under common control are one customer, and so is each government.\n\nThe rule: when revenue from a single external customer is 10% or more of total revenue, the company discloses that fact, the amount of revenue from each such customer, and the segment or segments reporting it. It does not have to name the customer. A group of entities under common control counts as one customer, and so do the federal government, a state government, a local government, and a foreign government, each on its own.\n\n| Customer, after grouping | Revenue | At least $5,000,000? |\n|---|---:|---|\n| Federal government (three departments) | $6,000,000 | Yes |\n| Kodiak group (Kodiak and Sloth Security) | 5,500,000 | Yes |\n| State government | 4,500,000 | No |\n| National retailer | 4,000,000 | No |\n\nThe two major customers provide $6,000,000 + $5,500,000 = $11,500,000, which is why the answer is $11,500,000. See [The Full Set of Disclosures](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-full-set-of-disclosures).",
+      "followups": [
+        "What other entity-wide disclosures are required?",
+        "Would a city and a county count as one customer?",
+        "Does the test use total revenue or segment revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00793.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the threshold.** 10% × $50,000,000 = $5,000,000.\n2. **Group entities under common control.** Kodiak and its subsidiary Sloth Security are one customer: $3,000,000 + $2,500,000 = $5,500,000.\n3. **Group each level of government.** The three federal departments are one customer, the federal government: $2,000,000 × 3 = $6,000,000. The state government stays a separate customer at $4,500,000.\n4. **Test each customer.** Federal government, $6,000,000: yes. Kodiak group, $5,500,000: yes. State government, $4,500,000: no. National retailer, $4,000,000: no. Everyone else is at $1,000,000 or less.\n5. **Add the major customers.** $6,000,000 + $5,500,000 = $11,500,000.\n\nThe answer is $11,500,000.\n\nOn the exam, group first, then test. Comparing each name in the list with the threshold before grouping misses customers that are really one.",
+      "followups": [
+        "What if Sloth Security were not Kodiak's subsidiary?",
+        "What if the state agencies totaled $5,000,000?",
+        "What must Polar disclose for each major customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00793.mcq-explain-choices": 1,
+    "MCQ-BAR-00793.mcq-concept": 1,
+    "MCQ-BAR-00793.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01393",
+  "hash": "da3842fcd2da",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01393.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"No effect; increase.\" Accelerated tax depreciation changes when the tax savings arrive, not how much they total, and savings that arrive sooner are worth more.\n\n**No effect; increase.** This is the answer. Either method deducts the machine's $500,000 cost over its life, so the total tax saved is $500,000 × 25% = $125,000 either way. The accelerated method moves more of those savings into the early years, where they are discounted less at 10%. The present value of the tax shield rises, and since nothing else changes, so does the NPV.\n\n**Increase; increase.** The NPV part is right, but faster deductions do not save more tax in total. The machine can be deducted only once, for its $500,000 cost, so the undiscounted savings stay at $125,000.\n\n**No effect; no effect.** The total part is right, but this ignores timing. NPV discounts each year's saving for its year, so $1 of tax saved in Year 1 is worth more than $1 saved in Year 5.\n\n**No effect; decrease.** This treats the larger early depreciation as a cost that lowers the machine's value, perhaps because it lowers early taxable income. Depreciation is not a cash outflow. Its only cash effect is the tax it saves, and a larger early deduction means a larger early saving.\n\nThe straight-line depreciation in the financial statements does not matter here. The tax shield comes from the deductions on the tax return, and book depreciation produces no cash flow.",
+      "followups": [
+        "How do I compute the present value of a tax shield?",
+        "Does book depreciation ever affect a project's cash flows?",
+        "Would a higher tax rate make the timing matter more?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01393.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the timing of depreciation tax savings. Depreciation is not a cash flow, but it is deductible, so it lowers the tax a company pays. That saving, the depreciation tax shield, is part of a project's cash flows. It comes from the deductions on the tax return, which need not match the depreciation in the financial statements.\n\nThe rule: over the asset's life, total tax depreciation equals the asset's cost under any method, so the undiscounted tax savings are the same, cost × tax rate. An accelerated method moves deductions, and the tax they save, into the early years. Because money saved sooner is worth more, faster tax depreciation raises the present value of the tax shield and the project's NPV, without changing the pretax cash flows.\n\nApplied to Sun Bear: the machine costs $500,000, so either method saves $500,000 × 25% = $125,000 of tax in total. Straight-line tax depreciation would save $25,000 a year for five years. The accelerated method saves more in the early years and less later. Discounted at 10%, the front-loaded savings are worth more, so the NPV rises. Sun Bear's choice of straight-line depreciation for its books has no effect on the cash flows.\n\nThe chapter's section on [Tax Depreciation and the Timing of Tax Savings](/bar/business-analysis-prospective/investment-alternatives#tax-depreciation-and-the-timing-of-tax-savings) works an example with three years of deductions.",
+      "followups": [
+        "Why can book and tax depreciation differ?",
+        "What is $25,000 a year for five years worth at 10%?",
+        "Does accelerated tax depreciation raise the IRR too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01393.mcq-explain-choices": 1,
+    "MCQ-BAR-01393.mcq-concept": 1
+  }
+}

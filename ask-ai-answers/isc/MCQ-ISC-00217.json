@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00217",
+  "hash": "cd2a8a486afd",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00217.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4. Test each field against the key (OrderID, ProductID): Quantity depends on the whole key, ProductName on ProductID alone, OrderDate and CustomerID on OrderID alone, and CustomerName on CustomerID. Each group gets a table keyed by what it depends on: order lines, products, orders, and customers.\n\n**1.** This treats the table as already in third normal form because every field holds one value. That makes it 1NF only. ProductName, OrderDate, and CustomerID depend on part of the composite key, and CustomerName depends on a non-key field.\n\n**2.** This moves every field that depends on part of the key into one table. But the product fields depend on ProductID and the order fields on OrderID, two different parts of the key, so each group needs its own table keyed by its own part.\n\n**3.** This stops at second normal form: order lines, products, and orders. Orders would still hold CustomerName, which depends on CustomerID, a non-key field. That transitive dependency is what third normal form removes.\n\n**4.** This is the answer:\n\n| Table | Primary key | Other fields |\n|---|---|---|\n| Order lines | OrderID, ProductID | Quantity |\n| Products | ProductID | ProductName |\n| Orders | OrderID | OrderDate, CustomerID |\n| Customers | CustomerID | CustomerName |\n\nIt is the same shape as Bear Co.'s sales database, and joining the four tables on their keys rebuilds the original rows.",
+      "followups": [
+        "Why does \"each order is for one customer\" matter?",
+        "Which fields become foreign keys in the four tables?",
+        "How does Grizzly's result match Bear Co.'s database?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00217.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the full normalization process, from a single 1NF table to third normal form, using the chapter's test for every field: each non-key field must depend on the key, the whole key, and nothing but the key.\n\nThe idea: every field is a fact about something. Normalization finds what each field is about and gives each of those things a table of its own. Grizzly's sales table mixes facts about four things: the order line, the product, the order, and the customer.\n\nThe rule, applied form by form:\n\n| Field | Determined by | Problem | Moves to |\n|---|---|---|---|\n| Quantity | OrderID and ProductID | None: depends on the whole key | Stays in order lines |\n| ProductName | ProductID alone | Partial dependency (2NF) | Products |\n| OrderDate, CustomerID | OrderID alone | Partial dependency (2NF) | Orders |\n| CustomerName | CustomerID, a non-key field | Transitive dependency (3NF) | Customers |\n\nThe fact that each order is for one customer is what makes CustomerID depend on OrderID alone. Second normal form produces three tables: order lines, products, and orders, with CustomerName still in Orders. Third normal form then moves CustomerName to Customers and keeps CustomerID in Orders as a foreign key. That makes four tables, the same shape as Bear Co.'s Customers, Invoices, Products, and InvoiceLines, and joining them on their keys rebuilds the original rows, so the split is lossless.\n\nThe answer is 4. See [Third Normal Form](/isc/data-management/normalization-and-database-review#third-normal-form).",
+      "followups": [
+        "How did Bear's 1NF table split into three at 2NF?",
+        "Is the order lines table a junction table?",
+        "Can a 2NF table still have update anomalies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00217.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write down the key.** (OrderID, ProductID). Every field holds one value, so the table is in 1NF.\n2. **Test each field for the whole key (2NF).** Quantity needs both an order and a product, so it stays. ProductName needs only ProductID. OrderDate and CustomerID need only OrderID, since each order is for one customer, and CustomerName follows OrderID through CustomerID. Those are partial dependencies.\n3. **Split for 2NF.** Each partial dependency moves to a table keyed by the part it depends on: order lines (OrderID, ProductID, Quantity), Products (ProductID, ProductName), and Orders (OrderID, OrderDate, CustomerID, CustomerName). That is 3 tables.\n4. **Test for non-key dependencies (3NF).** In Orders, CustomerName depends on CustomerID, a non-key field: a transitive dependency.\n5. **Split for 3NF.** Move CustomerName to Customers (CustomerID, CustomerName) and keep CustomerID in Orders as a foreign key: 3 + 1 = 4 tables.\n\nThe answer is 4.\n\nOn the exam, count the things the fields describe, here an order line, a product, an order, and a customer. Each thing with its own identifier ends up as its own table.",
+      "followups": [
+        "Why does CustomerName land in Orders at 2NF first?",
+        "Which table would a UnitPrice field belong in?",
+        "How do the four tables join back to the original rows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00217.mcq-explain-choices": 1,
+    "MCQ-ISC-00217.mcq-concept": 1,
+    "MCQ-ISC-00217.mcq-steps": 1
+  }
+}

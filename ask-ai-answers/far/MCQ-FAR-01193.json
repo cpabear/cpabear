@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01193",
+  "hash": "4f6c19d46851",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01193.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $145,000. Information that arrives before the statements are issued is used to measure conditions that existed at year-end, and the date that matters is when the event behind a claim happened, not when the claim was filed.\n\n**$55,000.** This leaves out the fall because the suit was filed on January 20, Year 2. The fall happened on December 12, Year 1, so the condition existed at year-end, and the probable $90,000 loss is accrued. A late notice does not move the event into Year 2.\n\n**$90,000.** This leaves out the ride-failure suit because it settled in Year 2. The suit existed at year-end, and settling it before the statements are issued does not make it a Year 2 matter. The settlement is evidence of the year-end liability, which Cub accrues at $55,000.\n\n**$130,000.** This includes both Year 1 matters but measures the ride-failure suit at counsel's $40,000 year-end estimate. The $55,000 settlement, reached before the statements are issued, is the best evidence of the loss that existed at December 31, Year 1, so it replaces the estimate.\n\n**$145,000.** The fall ($90,000) and the ride failure ($55,000) both arose from Year 1 events. The January 15 injury happened after year-end, so it is not accrued in Year 1, though Cub discloses it if leaving it out would make the statements misleading.\n\n| Matter | Event date | Accrued at Dec 31, Year 1 |\n|---|---|---|\n| Fall | Dec 12, Year 1 | $90,000 |\n| Ride failure | Year 1 | $55,000 |\n| Injury | Jan 15, Year 2 | $0 |",
+      "followups": [
+        "What if the statements had been issued on February 15?",
+        "How does Cub disclose the January injury?",
+        "What if the ride suit settled for $30,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01193.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how events after the balance sheet date affect loss contingencies. The idea: the likelihood test is applied as of the balance sheet date, but evidence keeps arriving until the statements are issued, and that evidence should be used when it tells us about a condition that already existed at year-end.\n\nThe rule:\n\n- Information received before the statements are issued (or available to be issued) about a condition that **existed at year-end** is used to decide whether to accrue and how much. A settlement in that window is the best evidence of the year-end loss.\n- A loss from an event **after** year-end is never accrued in the year-end statements. It is disclosed if leaving it out would make them misleading.\n- The date that counts is when the **event** behind the claim occurred, not when the claim was filed or the notice arrived.\n\nApplied to Cub, whose statements are issued March 15, Year 2:\n\n- The fall on December 12, Year 1, is a Year 1 event. The January suit is evidence of it, and the probable $90,000 loss is accrued.\n- The ride-failure suit existed at year-end, and its February settlement of $55,000 replaces counsel's $40,000 estimate.\n- The injury on January 15, Year 2, is an event after year-end, so it is not accrued.\n\nThe accrual is $90,000 + $55,000 = $145,000. The chapter covers this timing in [Events After the Balance Sheet Date](/far/liabilities/contingencies-and-commitments#events-after-the-balance-sheet-date).",
+      "followups": [
+        "What if the ride suit settled after March 15?",
+        "When are statements available to be issued?",
+        "Does a settlement after year-end work the same way for gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01193.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note the window.** Year-end is December 31, Year 1; the statements are issued March 15, Year 2. Evidence through March 15 counts for conditions that existed at year-end.\n2. **Date each event, not each filing.** Fall: December 12, Year 1. Ride failure: Year 1. Injury: January 15, Year 2.\n3. **Measure the fall.** Year 1 event, probable loss: $90,000.\n4. **Measure the ride-failure suit.** Year 1 event, settled February 20 inside the window: use the settlement, $55,000, not the $40,000 estimate.\n5. **Drop the injury.** It happened after year-end, so it is disclosed if needed, not accrued.\n6. **Total.** $90,000 + $55,000 = $145,000.\n\nThe answer is $145,000. On the exam, put the event date beside every claim before anything else; the filing date is a distraction.",
+      "followups": [
+        "Would the answer change if the ride suit settled for less?",
+        "What if the January injury came from a December defect?",
+        "Would a fire in February be accrued in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01193.mcq-explain-choices": 1,
+    "MCQ-FAR-01193.mcq-concept": 1,
+    "MCQ-FAR-01193.mcq-steps": 1
+  }
+}

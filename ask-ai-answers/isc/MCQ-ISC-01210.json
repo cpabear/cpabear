@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01210",
+  "hash": "d0bfe94a40d2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01210.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Qualified, for a deficiency confined to one objective.\" A design deficiency is a cause of modification, and pervasiveness decides between a qualified and an adverse opinion.\n\n**Qualified, for a deficiency confined to one objective.** This is the answer. Controls that are not suitably designed to achieve a control objective lead to a modified opinion. Here the effect is material but confined to the payroll tax deposit objective, one of eight, and everything else meets the criteria. A paragraph before the opinion describes the deficiency, and the opinion states that, except for that matter, the controls were suitably designed.\n\n**Unmodified, with the deficiency described in Section IV.** A deviation in test results does not automatically modify the opinion, but this is a material design deficiency that leaves a control objective unachievable. An unmodified opinion would tell users that every objective was supported by suitably designed controls.\n\n**Adverse, since the tax deposit objective was not achieved.** An adverse opinion is for problems that are both material and pervasive, so that the controls as a whole fail to meet the criteria. One objective of eight is a confined problem.\n\n**Disclaimer, since a missing control cannot be tested.** A disclaimer is for a scope limitation with pervasive possible effects, when the service auditor cannot obtain enough evidence. Here the service auditor has the evidence, and it shows the deficiency. Documented failures call for a qualified or adverse opinion, not a disclaimer.\n\n| Cause | Material but confined | Material and pervasive |\n|---|---|---|\n| Misstated description, design deficiency, or operating deviations | Qualified | Adverse |\n| Scope limitation | Qualified | Disclaimer |",
+      "followups": [
+        "How would the opinion on operating effectiveness be affected?",
+        "What if the deficiency affected most of the control objectives?",
+        "Where does the paragraph explaining the qualification go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01210.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the service auditor chooses among the types of opinions in a SOC report.\n\nThe idea: the opinion addresses the same matters as management's assertion: the description, the suitability of design of the controls, and, in a Type 2 report, their operating effectiveness throughout the period. When something is wrong, two questions decide the opinion: what caused the problem, and how far it reaches.\n\nThe rule: an unmodified opinion is issued when the description, design, and operation all meet the criteria in all material respects. A material problem confined to a specific part of the report, such as one control objective, leads to a qualified opinion. A material and pervasive problem leads to an adverse opinion when the evidence shows that the description or the controls fail, and to a disclaimer when the service auditor cannot obtain sufficient appropriate evidence. Controls that are not suitably designed to achieve a control objective are one of the causes of modification, leading to a qualified or adverse opinion depending on pervasiveness.\n\nApplied here: no control compares the tax deposits with the taxes computed, so the controls for that objective are not suitably designed. The effect is material but confined to one of eight objectives, so the opinion on suitability of design is qualified, with a paragraph before the opinion describing the matter. Because this is a Type 2 report, the service auditor also considers what the deficiency means for the opinion on operating effectiveness.\n\nSee [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
+      "followups": [
+        "What makes a problem pervasive rather than confined?",
+        "How is a qualified opinion worded in the report?",
+        "When does a deviation not modify the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01210.mcq-explain-choices": 1,
+    "MCQ-ISC-01210.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00414",
+  "hash": "e2e5dff6212f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00414.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $92,000: the $90,000 of salary and $2,000 of dividends Ruth actually received before she died. Her final return covers January 1 through September 30, 2026, and as a cash-method taxpayer she reports only what she received in that period.\n\n**$92,000.** This is the answer. $90,000 + $2,000 = $92,000.\n\n**$92,500.** This adds the $500 of interest that accrued before her death. The bank credited it on December 31, after she died, so it is income in respect of a decedent (IRD), taxed to the estate that received it.\n\n**$98,000.** This adds the $6,000 final paycheck. Ruth earned it in September, but the employer paid it to her estate in October. Wages earned but not received before death are IRD, taxed to the estate.\n\n**$98,500.** This reports everything Ruth earned before death, as an accrual-method taxpayer would: $92,000 + $6,000 + $500. A cash-method decedent's final return includes only what was received before death.\n\nThe $100,000 of life insurance appears in no choice, for good reason: proceeds paid because of the insured's death are excluded under §101 and are not income to anyone.",
+      "followups": [
+        "How does the estate report the $6,000 paycheck?",
+        "Can a surviving spouse file jointly for the year of death?",
+        "Does IRD get a step-up in basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00414.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes on a decedent's final return, and what is left for the estate.\n\nWhen a taxpayer dies, a final Form 1040 covers January 1 through the date of death. For a cash-method taxpayer, it includes only income actually or constructively received before death. Income she had earned but not yet received is **income in respect of a decedent (IRD)**. IRD is taxed to whoever receives it, the estate or an heir, keeps the character it would have had to the decedent, and gets no step-up in basis.\n\n| Item | Received | Reported by |\n|---|---|---|\n| Salary, $90,000 | Before death | Ruth's final return |\n| Dividends, $2,000 | Before death | Ruth's final return |\n| Final paycheck, $6,000 | October 15, by the estate | Estate, as IRD (wages) |\n| CD interest, $500 | December 31, by the estate | Estate, as IRD (interest) |\n| Life insurance, $100,000 | By her son | No one: excluded under §101 |\n\nSo Ruth's final return reports $90,000 + $2,000 = $92,000. The paycheck and the interest still get taxed: the estate reports them, with the same character they would have had to Ruth. See [Income in the Year of Death](/reg/taxation-of-individuals/gross-income#income-in-the-year-of-death).",
+      "followups": [
+        "Is an inherited IRA balance IRD too?",
+        "What if the interest had been credited before her death?",
+        "What basis does an heir take in inherited stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00414.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the period.** Ruth's final return covers January 1 through September 30, 2026.\n2. **Apply the cash method.** Include only what she actually or constructively received before death: $90,000 of salary and $2,000 of dividends.\n3. **Move post-death receipts to the estate.** The $6,000 paycheck (paid October 15) and the $500 of interest (credited December 31) are IRD, taxed to the estate.\n4. **Exclude the life insurance.** The $100,000 is excluded under §101.\n5. **Add.** $90,000 + $2,000 = $92,000.\n\nOn the exam, the date each item was received, not the date it was earned, decides whether a cash-method decedent's final return includes it.",
+      "followups": [
+        "What if Ruth had been paid the $6,000 on September 29?",
+        "What if Ruth had used the accrual method?",
+        "Is the $100,000 taxable to Ruth's son?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00414.mcq-explain-choices": 1,
+    "MCQ-REG-00414.mcq-concept": 1,
+    "MCQ-REG-00414.mcq-steps": 1
+  }
+}

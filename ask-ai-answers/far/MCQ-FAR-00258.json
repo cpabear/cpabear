@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00258",
+  "hash": "0c1eac778c86",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00258.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900,000. Under component depreciation, each significant part of the aircraft is depreciated separately, over its own useful life and from its own depreciable base.\n\n**$450,000.** This depreciates the whole aircraft over the airframe's 20-year life: ($10,000,000 - $1,000,000) / 20. The engines wear out in five years, so their $3,000,000 is depreciated over five years, not twenty.\n\n**$900,000.** This is the answer. Airframe: ($7,000,000 - $1,000,000) / 20 = $300,000. Engines: ($3,000,000 - $0) / 5 = $600,000. Total: $300,000 + $600,000 = $900,000.\n\n**$950,000.** This ignores the airframe's $1,000,000 salvage value: $7,000,000 / 20 = $350,000, plus $600,000 for the engines. Straight-line depreciation is based on cost less salvage value, so the airframe's base is $6,000,000.\n\n**$1,800,000.** This depreciates the whole aircraft over the engines' five-year life: ($10,000,000 - $1,000,000) / 5. Under component depreciation, each part uses its own life, and the airframe lasts 20 years.",
+      "followups": [
+        "Is component depreciation required under U.S. GAAP?",
+        "What is the aircraft's book value at December 31, Year 2?",
+        "How does composite depreciation differ from this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00258.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **component depreciation**: depreciating each significant part of an asset separately. The idea: an aircraft is not one asset with one life. Its engines wear out far sooner than its airframe, so a single life for the whole aircraft would depreciate the engines too slowly or the airframe too fast. U.S. GAAP permits component depreciation but does not require it.\n\nThe rule is ordinary straight-line, applied part by part: (cost - salvage value) / useful life for each component.\n\n| Component | Cost | Salvage value | Life | Annual depreciation |\n|---|---:|---:|---:|---:|\n| Airframe | $7,000,000 | $1,000,000 | 20 years | $300,000 |\n| Engines | $3,000,000 | $0 | 5 years | $600,000 |\n| Total | $10,000,000 | | | $900,000 |\n\nThe engines are 30% of the cost but take two-thirds of the depreciation, because they are used up four times as fast as the airframe. Year 2 depreciation is $900,000. See [Component and Composite Depreciation](/far/assets/property-plant-and-equipment#component-and-composite-depreciation).",
+      "followups": [
+        "What if the engines had a $500,000 salvage value?",
+        "How would composite depreciation treat a fleet of aircraft?",
+        "Why not use one life for the whole aircraft?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00258.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the cost into components.** Airframe $7,000,000; engines $3,000,000.\n2. **Depreciate the airframe.** ($7,000,000 - $1,000,000) / 20 = $300,000.\n3. **Depreciate the engines.** ($3,000,000 - $0) / 5 = $600,000.\n4. **Add.** $300,000 + $600,000 = $900,000.\n\nThe answer is $900,000. As a check, the engines are fully depreciated after five years ($600,000 × 5 = $3,000,000), and the airframe reaches its $1,000,000 salvage value after 20 years ($300,000 × 20 = $6,000,000). A single life for the whole aircraft would get one of those two wrong.\n\nKeep each component's salvage value with that component. The $1,000,000 belongs to the airframe alone, so it reduces only the airframe's base.",
+      "followups": [
+        "What if the engines lasted four years instead?",
+        "What is accumulated depreciation after Year 3?",
+        "Would SYD change the engines' Year 2 charge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00258.mcq-explain-choices": 1,
+    "MCQ-FAR-00258.mcq-concept": 1,
+    "MCQ-FAR-00258.mcq-steps": 1
+  }
+}

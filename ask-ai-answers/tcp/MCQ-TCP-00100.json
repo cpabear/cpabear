@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00100",
+  "hash": "56751357def1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00100.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $456. The NIIT is 3.8% of the lesser of net investment income ($30,000) or MAGI above $250,000 ($12,000). Deferring $20,000 of business income drops MAGI to $242,000, below the threshold, so the whole $456 goes away.\n\n**$0.** This reasons that business income from a business Jordan works in full time is not investment income, so moving it cannot matter. That is true of the income, but the NIIT base is the lesser of two amounts, and here MAGI over the threshold is the smaller one. Lowering MAGI lowers the NIIT.\n\n**$456.** This is the answer. Before: 3.8% × $12,000 = $456. After: MAGI is $262,000 - $20,000 = $242,000, below $250,000, so the NIIT is $0. The saving is $456.\n\n**$760.** This takes 3.8% of the $20,000 deferred. Only the $12,000 by which MAGI exceeded the threshold was being taxed, so that is the most the deferral can remove.\n\n**$1,140.** This is 3.8% of the $30,000 of investment income, the NIIT if investment income were the smaller amount. It was not: MAGI over the threshold was $12,000.\n\nThe deferral also moves the income tax and self-employment tax on the $20,000 into 2027, which a full plan would weigh as well.",
+      "followups": [
+        "What if their MAGI had been $300,000?",
+        "Does the deferral change their self-employment tax?",
+        "Why isn't Jordan's profit net investment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00100.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two-sided base of the net investment income tax, and why a move that has nothing to do with investments can still lower it.\n\nThe idea: the NIIT is 3.8% of the lesser of net investment income or MAGI above $250,000 on a joint return, a threshold that is not indexed. Which amount is smaller decides which moves help:\n\n| Smaller amount | Moves that lower the NIIT |\n|---|---|\n| Net investment income | Harvest losses, hold municipal bonds, spread a gain with an installment sale |\n| MAGI above the threshold | Anything that lowers MAGI, such as a deferred invoice or a pretax retirement contribution |\n\nFor Dana and Jordan, net investment income is $30,000, but MAGI exceeds $250,000 by only $262,000 - $250,000 = $12,000. The MAGI excess is the smaller amount, so the NIIT is 3.8% × $12,000 = $456. Jordan works full time in the business, so its profit is not investment income, but it is part of MAGI. Deferring $20,000 of invoices to January cuts MAGI to $242,000, below the threshold, and the NIIT disappears.\n\nThe Bruins' case shows the same effect: their MAGI exceeds $250,000 by only $19,435, less than their $47,000 of investment income, so any added income raises the NIIT, and deferring it lowers the NIIT. See [Where the Next Dollar Lands](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#where-the-next-dollar-lands).",
+      "followups": [
+        "When would harvesting losses lower the NIIT instead?",
+        "Is the NIIT threshold adjusted for inflation?",
+        "What other moves lower MAGI before year end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00100.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net investment income.** $30,000 of interest and dividends. Jordan's business profit is not investment income, because Jordan works in the business full time.\n2. **Find MAGI over the threshold.** $262,000 - $250,000 = $12,000.\n3. **Compute the NIIT now.** 3.8% × the lesser of $30,000 or $12,000 = 3.8% × $12,000 = $456.\n4. **Apply the deferral.** MAGI falls to $262,000 - $20,000 = $242,000, below $250,000.\n5. **Compute the NIIT after.** No MAGI over the threshold: $0.\n6. **Find the saving.** $456 - $0 = $456.\n\nAnswer: $456.\n\nA deferral can never save more NIIT than there was to begin with. Compute the tax before and after rather than taking 3.8% of the amount moved.",
+      "followups": [
+        "What if they deferred only $5,000?",
+        "What if their MAGI were $290,000?",
+        "Would a pretax 401(k) contribution work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00100.mcq-explain-choices": 1,
+    "MCQ-TCP-00100.mcq-concept": 1,
+    "MCQ-TCP-00100.mcq-steps": 1
+  }
+}

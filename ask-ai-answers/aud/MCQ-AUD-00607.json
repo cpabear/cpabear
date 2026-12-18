@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00607",
+  "hash": "7dd36a38bb45",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00607.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is about 90 items, about as large as the statistical sample. Statistical and nonstatistical sampling differ in how sampling risk is handled, not in how much evidence the objective needs, so a nonstatistical sample should usually be about as large as a well-designed statistical sample for the same objective.\n\n**About 30 items.** Nonstatistical sampling does not measure sampling risk, but it still has to hold that risk to an acceptable level. A sample a third the size of the statistical one leaves far more risk than the auditor planned to accept.\n\n**About 60 items.** Using judgment instead of probability theory to evaluate the results does not make less evidence enough. The receivables test has the same objective either way, and the same objective calls for about the same amount of evidence.\n\n**About 90 items.** This is the answer. Both approaches are acceptable under AICPA and PCAOB standards, and both can provide sufficient appropriate evidence when properly applied. Properly applied here means a nonstatistical sample close to the 90 items a well-designed statistical sample would hold.\n\n**About 180 items.** Nothing calls for doubling the sample. Not measuring sampling risk is not a reason to add a penalty; a size close to that of a well-designed statistical sample is generally appropriate.",
+      "followups": [
+        "Does nonstatistical sampling still need representative selection?",
+        "Is statistical sampling better evidence than nonstatistical?",
+        "What sets the size of the statistical sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00607.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what actually separates statistical from nonstatistical sampling. Both use a sample to reach a conclusion about a population, and both must hold sampling risk to an acceptable level. The difference is whether that risk is measured.\n\n| Feature | Statistical sampling | Nonstatistical sampling |\n|---|---|---|\n| Selection | Random-based, so every item has a known chance of selection | Judgmental, still expected to be representative |\n| Evaluation | Probability theory measures sampling risk | The auditor's judgment evaluates the results |\n| Sampling risk | Quantified | Considered, but not measured |\n\nBoth are acceptable under AICPA and PCAOB standards, and both can provide sufficient appropriate evidence when properly applied. Because the evidence needed depends on the objective, not on the method, a nonstatistical sample should usually be about as large as a well-designed statistical sample for the same objective. Professional judgment runs through both: the auditor still defines the population, sets the acceptable risk and tolerable error, and decides what the results mean.\n\nFor Kodiak, a well-designed statistical sample for the receivables test would hold about 90 items. Switching to nonstatistical sampling changes how the auditor evaluates the results, not how much evidence the test needs, so the nonstatistical sample should also be about 90 items. See [Statistical and Nonstatistical Sampling](/aud/audit-sampling/audit-sampling-concepts#statistical-and-nonstatistical-sampling).",
+      "followups": [
+        "Why choose nonstatistical sampling at all?",
+        "What makes a sample statistical under AU-C 530?",
+        "Can haphazard selection support a statistical sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00607.mcq-explain-choices": 1,
+    "MCQ-AUD-00607.mcq-concept": 1,
+    "MCQ-AUD-00607.mcq-remember": 1
+  }
+}

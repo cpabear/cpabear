@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01348",
+  "hash": "8ff36e89466b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01348.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is additional procedures on going concern. Recurring losses, the loss of the largest customer, and a loan the bank will not renew are conditions that suggest doubt about Cub's ability to continue as a going concern, and such conditions call for additional procedures.\n\n**A smaller team.** This mistakes the size of the business for the risk of the audit. A shrinking business with these problems is riskier, and higher-risk areas call for more experienced staff and more persuasive evidence.\n\n**Additional procedures on going concern.** This is the answer. Going concern indicators are one of the factors that shape planning: when conditions suggest doubt, the auditor plans more work to evaluate them.\n\n**Fewer procedures.** Knowing that a problem exists is not the same as having evidence about it. The auditor still has to gather evidence on how serious the conditions are and what they mean for the financial statements.\n\n**More reliance on controls.** A reliance strategy depends on the auditor's evaluation of internal control, and the facts say nothing about Cub's controls. This choice applies the internal control factor to a situation that does not raise it.\n\nThe other facts point away from the remaining planning factors: four years of prior audits mean no first-year procedures on opening balances, and a single location means no group or component work.",
+      "followups": [
+        "How do weak controls change the planned approach?",
+        "What extra planning does a first-year audit need?",
+        "Which planning factors would a multinational client add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01348.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the factors that shape planning, and specifically what going concern indicators do to the plan.\n\nThe idea: no two audits are planned alike. The auditor looks at the entity's circumstances and scales the plan to them.\n\nThe rule: the main factors and their planning implications are:\n\n- **Size and complexity**: more staff, time, and often specialists for larger, complex entities\n- **Prior experience**: first-year audits need more planning, including procedures on opening balances\n- **Industry and regulation**: specialized requirements in regulated industries\n- **Internal control**: effective controls may support reliance; weak controls mean more substantive work\n- **Identified risks**: more experienced staff and more persuasive evidence\n- **Information technology**: shapes both the controls and the auditor's approach\n- **Going concern indicators**: conditions that suggest doubt call for additional procedures\n- **Group structure**: coordinating with component auditors\n\nApplied to Cub: losing its largest customer, three years of losses, and a loan its bank will not renew are conditions that suggest doubt about Cub's ability to continue as a going concern. That calls for additional procedures. Honeycomb's four years on the engagement rule out first-year work, and a single location rules out component coordination. Shrinking operations do not shrink the audit when risk is rising.\n\nSee [Factors That Shape Planning](/aud/audit-planning-and-risk-assessment/planning-the-audit#factors-that-shape-planning).",
+      "followups": [
+        "How does the IT environment shape the audit approach?",
+        "What do highly regulated industries add to planning?",
+        "When does group structure require component auditors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01348.mcq-explain-choices": 1,
+    "MCQ-AUD-01348.mcq-concept": 1
+  }
+}

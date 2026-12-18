@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00503",
+  "hash": "28b22f073d91",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00503.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is test their operating effectiveness to support the internal control opinion. Sloth is an issuer in an integrated audit, and AS 2201 requires Honeycomb to test the operating effectiveness of the controls important to its conclusion about each relevant assertion in a significant account. Revenue is a significant account.\n\n**Nothing beyond risk assessment, because a substantive approach is more efficient.** A substantive approach is a choice for a nonissuer, or in a financial statement audit alone. Here Honeycomb must also give an opinion on internal control over financial reporting, and that opinion requires evidence that the controls operated. Efficiency does not override it.\n\n**Evaluate their design and implementation, but not their operation.** Design and implementation show that a control exists and could work. That is part of every audit's risk assessment, but the opinion on internal control also requires evidence that the controls operated effectively during the period.\n\n**Rely on the tests management performed for its own assessment.** Management's assessment is the subject of Honeycomb's opinion, so management's tests cannot take the place of Honeycomb's own. AS 2201 lets the auditor use the work of competent, objective others to reduce its own testing, not to replace it.\n\n**Test their operating effectiveness to support the internal control opinion.** This is the answer. Under SOX Section 404(b), Honeycomb reports on Sloth's internal control over financial reporting, which adds a third situation in which testing controls is required, beyond planned reliance and cases where substantive procedures alone are not enough.\n\nThe 40 large installation contracts are why a substantive approach would appeal in a financial statement audit alone. They still shape how Honeycomb designs its substantive procedures for revenue, but they do not remove the control testing.",
+      "followups": [
+        "Can Honeycomb use the control tests to reduce substantive revenue work?",
+        "What makes revenue a significant account?",
+        "Whose work may Honeycomb use to reduce its own testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00503.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the third situation in which tests of controls are required: the integrated audit of an issuer.\n\nIn a financial statement audit, testing controls is required only when the auditor plans to rely on them or when substantive procedures alone cannot provide sufficient appropriate evidence. Otherwise the auditor may choose a substantive approach, assess control risk at the maximum, and let substantive procedures carry the full load. An opinion on internal control changes that, because the auditor cannot express an opinion on controls it has not tested.\n\n| Engagement | Must the auditor test controls over revenue? |\n|---|---|\n| Financial statement audit alone (issuer or nonissuer) | Only if it plans to rely on them or substantive procedures alone are not enough |\n| Integrated audit of an issuer under SOX Section 404(b) | Yes: AS 2201 requires testing the controls important to each relevant assertion in a significant account |\n\nSloth is an issuer, Honeycomb reports on its internal control over financial reporting, and revenue is a significant account. So Honeycomb must test the operating effectiveness of the controls over revenue, whatever it would prefer for the financial statement audit. Evaluating design and implementation is not enough for the opinion, and management's tests are the subject of that opinion, not a substitute for the auditor's work. The few large contracts still influence the substantive procedures Honeycomb designs for revenue. See [When Tests of Controls Are Required](/aud/audit-evidence-and-procedures/tests-of-controls#when-tests-of-controls-are-required).",
+      "followups": [
+        "Does Honeycomb still need substantive procedures for revenue?",
+        "Can Honeycomb use evidence from prior years' control tests?",
+        "How does benchmarking help in an integrated audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00503.mcq-explain-choices": 1,
+    "MCQ-AUD-00503.mcq-concept": 1,
+    "MCQ-AUD-00503.mcq-remember": 1
+  }
+}

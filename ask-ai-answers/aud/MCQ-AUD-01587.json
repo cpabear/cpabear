@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01587",
+  "hash": "55f015fea8b4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01587.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. A misstatement can be left out of the projection as an anomaly only when additional audit procedures give the auditor a high degree of certainty that it is not representative. A controller's explanation and written representation do not do that, so the $3,500 is projected with the pricing errors.\n\n**$18,000.** This projects the pricing errors alone, $1,500 ÷ $250,000 = 0.6% of $3,000,000, and drops the $3,500 entirely. That is wrong twice over: the misstatement has not been shown to be an anomaly, and even a true anomaly is still an actual misstatement that is added as found.\n\n**$21,500.** This treats the $3,500 as an anomaly: $18,000 projected plus $3,500 as found. That would be right only if the auditor had performed procedures showing that the cause did not affect the rest of the population. Management's explanation alone is not enough.\n\n**$60,000.** This is the answer: ($1,500 + $3,500) ÷ $250,000 = 2%, and 2% × $3,000,000 = $60,000.\n\n**$63,500.** This projects the $3,500 with the pricing errors and then adds it again as found. The projection already includes it, so it is counted twice.\n\nAU-C 530 allows anomaly treatment only in extremely rare circumstances. Had the auditor examined every transaction processed during the upgrade and found no other errors, $21,500 would have been the answer.",
+      "followups": [
+        "What procedures could show the $3,500 is an anomaly?",
+        "Does the size of a misstatement matter for anomaly treatment?",
+        "Can a deviation in a test of controls be an anomaly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01587.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a misstatement can be treated as an anomaly and left out of the projection.\n\nThe idea: now and then a sample turns up a misstatement that looks like a one-off. If it truly does not represent the population, projecting it would overstate the problem. But calling a misstatement a one-off is also an easy way to make bad results go away, so the standard sets a high bar.\n\nThe rule: AU-C 530 lets the auditor treat a misstatement as an anomaly, one that is demonstrably not representative of the population, only in extremely rare circumstances. Before doing so, the auditor must obtain a high degree of certainty that it is not representative, by performing additional audit procedures that show the cause did not affect the rest of the population. Management's explanation alone is not enough, and neither is the misstatement's size. An anomaly is left out of the projection but still added as found.\n\nApplied to Honey: the controller says the $3,500 came from a one-time error during a software upgrade and puts it in writing, but the auditor does nothing to test that claim. Without that evidence, the $3,500 is projected with the $1,500 of pricing errors: $5,000 ÷ $250,000 = 2%, and 2% × $3,000,000 = $60,000.\n\nSee [Anomalous Misstatements](/aud/audit-sampling/sampling-for-substantive-tests#anomalous-misstatements).",
+      "followups": [
+        "What procedures would support anomaly treatment here?",
+        "Why isn't a written representation enough?",
+        "How is a supported anomaly included in projected misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01587.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether the $3,500 is an anomaly.** The only support is the controller's explanation and a written representation, with no additional procedures, so it is not. It is projected.\n2. **Total the misstatements to project.** $1,500 + $3,500 = $5,000.\n3. **Compute the misstatement rate.** $5,000 ÷ $250,000 = 2%.\n4. **Apply it to the population.** No balances were tested in full, so 2% × $3,000,000 = $60,000.\n\nProjected misstatement is $60,000. On the exam, ask what evidence supports an anomaly before you pull any misstatement out of the projection.",
+      "followups": [
+        "What would the answer be if the anomaly were supported?",
+        "What if 5 large balances had been tested in full?",
+        "How does the auditor compare $60,000 with tolerable misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01587.mcq-explain-choices": 1,
+    "MCQ-AUD-01587.mcq-concept": 1,
+    "MCQ-AUD-01587.mcq-steps": 1
+  }
+}

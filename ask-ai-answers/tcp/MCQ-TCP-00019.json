@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00019",
+  "hash": "c12e662e4d3f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00019.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,151. Under the parent's election, Dana adds the child's income above $2,700 to Dana's own income and pays a separate 10% tax on the layer between $1,350 and $2,700.\n\n**$2,016.** This taxes only the $9,000 - $2,700 = $6,300 at Dana's 32% rate: 32% × $6,300 = $2,016. The election also adds a tax of 10% on the child's income between $1,350 and $2,700, which is $135.\n\n**$2,151.** This is the answer. Dana's tax rises by 32% × $6,300 = $2,016 on the amount added to Dana's income, plus 10% × $1,350 = $135 on the middle layer, for $2,016 + $135 = $2,151.\n\n**$2,448.** This taxes everything above the first $1,350 at Dana's rate: 32% × $7,650 = $2,448. The layer between $1,350 and $2,700 bears only the 10% tax.\n\n**$2,880.** This taxes all $9,000 at Dana's rate: 32% × $9,000 = $2,880. The first $1,350 stays tax free, and the next $1,350 bears only 10%.\n\nThe child qualifies for the election: under 19, interest as the only income, gross income more than $1,350 and less than $13,500, no withholding or estimated payments, and no joint return. The tax is the same as the child would owe on the child's own return. The cost of the election is elsewhere: Dana's AGI rises by $6,300.",
+      "followups": [
+        "What if the child also had a summer job?",
+        "What if the child's interest were $15,000?",
+        "How could the higher AGI cost Dana?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00019.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the parent's election to report a child's investment income on the parent's own return (Form 8814).\n\nThe idea: a child who owes the kiddie tax normally files a return of her own with Form 8615. For a child with modest interest and dividend income, a parent can skip that return by reporting the income on the parent's return instead. The layers are the same as the kiddie tax's; they are just taxed on the parent's return.\n\nThe election is available only if the child is under 19 (under 24 if a full-time student), has only interest and dividends, has gross income more than $1,350 but less than $13,500 for 2026, had no estimated tax paid or tax withheld, and does not file a joint return.\n\n| Layer, 2026 | Child's interest | Treatment on Dana's return | Tax |\n|---|---:|---|---:|\n| First $1,350 | $1,350 | Tax free | $0 |\n| Next $1,350 | 1,350 | Separate 10% tax | 135 |\n| Above $2,700 | 6,300 | Added to Dana's income, taxed at 32% | 2,016 |\n| Total | $9,000 | | $2,151 |\n\nThat is why the answer is $2,151. For interest income, the tax usually comes out the same as on the child's own return. The real cost is Dana's higher AGI, which can shrink AGI-based deductions and credits and add to the net investment income tax. See [The Parent's Election](/tcp/individual-compliance-and-tax-planning/#the-parents-election).",
+      "followups": [
+        "Would qualified dividends change the comparison?",
+        "What if tax had been withheld from the child's interest?",
+        "Can a 20-year-old full-time student qualify for the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00019.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check eligibility.** The child is 12, has only interest, has $9,000 of gross income (between $1,350 and $13,500), and had no withholding or estimated tax. The election is available.\n2. **Tax-free layer.** The first $1,350: $0.\n3. **Middle layer.** $2,700 - $1,350 = $1,350, taxed at 10%: $135.\n4. **Amount added to Dana's income.** $9,000 - $2,700 = $6,300.\n5. **Tax at Dana's rate.** 32% × $6,300 = $2,016.\n6. **Total increase.** $2,016 + $135 = $2,151.\n\nAnswer: $2,151.\n\nThe 10% tax on the middle layer is at most $135 for 2026. Once the child's income reaches $2,700, it is always $135, and only the amount above $2,700 is taxed at the parent's rate.",
+      "followups": [
+        "What if the child's interest were only $2,000?",
+        "Would the election raise Dana's net investment income tax?",
+        "Which form does the child file without the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00019.mcq-explain-choices": 1,
+    "MCQ-TCP-00019.mcq-concept": 1,
+    "MCQ-TCP-00019.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01382",
+  "hash": "da1cc8214313",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01382.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $44,070. A multi-year pledge is measured at the present value of the cash Grizzly expects to collect, so the adjusting entry takes both the uncollectible part and the discount out of the $200,000 the bookkeeper recorded.\n\n**$24,070.** This is the discount alone: $180,000 of expected collections less their present value of $155,930. It forgets the allowance. The $20,000 Grizzly does not expect to collect (10% of $200,000) also reduces contribution revenue.\n\n**$34,714.** This uses the annuity due factor: $45,000 × 3.673012 = $165,286, and $200,000 - $165,286 = $34,714. The annuity due factor treats the first installment as due today. Polar's first installment is due December 31, Year 2, a year after the promise, so the ordinary annuity factor applies.\n\n**$44,070.** This is the answer. Expected collections are $45,000 a year (90% of $50,000), and their present value is $45,000 × 3.465106 = $155,930. The entry records a $20,000 allowance and a $24,070 discount ($180,000 - $155,930), and debits revenue for the total, $44,070.\n\n**$46,745.** This discounts the full $50,000 installments ($50,000 × 3.465106 = $173,255) and then takes the $20,000 allowance off as well: $200,000 - $173,255 + $20,000 = $46,745. The 10% comes out before discounting, because what gets discounted is the cash Grizzly expects to receive. Taking an undiscounted allowance off a discounted amount overstates the reduction.\n\n| Step | Amount |\n|---|---:|\n| Face amount recorded | $200,000 |\n| Less allowance (10%) | (20,000) |\n| Expected collections | 180,000 |\n| Less discount | (24,070) |\n| Present value, the correct revenue | $155,930 |\n\nThe clinic's $650,000 expected cost plays no part in the measurement.",
+      "followups": [
+        "How does Grizzly present the pledge on the statement?",
+        "What happens to the discount in Year 2?",
+        "Would a pledge due within a year be discounted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01382.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an NFP measures an unconditional promise to give that will be collected over several years.\n\nThe idea: a promise of $50,000 a year for four years is worth less than $200,000 today, for two reasons. Some of it may never come in, and the rest arrives later, so it is worth less than cash in hand. The revenue should reflect both.\n\nThe rule (ASC 958-605-30 and ASC 958-310): an unconditional promise is recognized when it is made, at the present value of the cash the NFP expects to receive. The receivable can stay at its face amount, reduced by an allowance for uncollectible pledges and a discount. The order matters: first remove what you do not expect to collect, then discount what is left.\n\nApplied to Grizzly:\n\n- Expected collections: 90% of $50,000 = $45,000 a year, $180,000 in all.\n- Present value: $45,000 × 3.465106 = $155,930.\n- Allowance: $200,000 - $180,000 = $20,000.\n- Discount: $180,000 - $155,930 = $24,070.\n\nThe bookkeeper recorded $200,000, so the adjusting entry takes out $44,070:\n\n```journal\nDec 31, Year 1\nDr. Contributions with donor restrictions[r] 44,070\n    Cr. Allowance for uncollectible pledges[ca] 20,000\n    Cr. Discount on pledges receivable[ca] 24,070\n```\n\nThe class stays with donor restrictions: the gift is for the clinic, and its cash arrives in later years. See [1. Discount and Allowance on the Multi-Year Pledge](/far/specialized-reporting/nfp-statement-of-financial-position#1-discount-and-allowance-on-the-multi-year-pledge).",
+      "followups": [
+        "Why is the clinic's expected cost irrelevant here?",
+        "Is discount accretion reported as interest income?",
+        "What portion would be current in a classified statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01382.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the expected cash per installment.** $50,000 × 90% = $45,000.\n2. **Pick the factor.** Payments start a year after the promise, so use the ordinary annuity factor, 3.465106.\n3. **Compute the present value.** $45,000 × 3.465106 = $155,930.\n4. **Compute the allowance.** $200,000 × 10% = $20,000, leaving $180,000 of expected collections.\n5. **Compute the discount.** $180,000 - $155,930 = $24,070.\n6. **Total the adjustment.** $20,000 + $24,070 = $44,070, which equals $200,000 - $155,930.\n\nThe debit to contributions with donor restrictions is $44,070. On the exam, check your total by subtracting the present value from the amount recorded: the two routes must agree.",
+      "followups": [
+        "When would the annuity due factor be the right one?",
+        "How would the entry change if Grizzly expected full collection?",
+        "What is the discount accretion for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01382.mcq-explain-choices": 1,
+    "MCQ-FAR-01382.mcq-concept": 1,
+    "MCQ-FAR-01382.mcq-steps": 1
+  }
+}

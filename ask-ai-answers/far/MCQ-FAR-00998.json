@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00998",
+  "hash": "2ed79389b4ba",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00998.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is investors, lenders, and other creditors. General-purpose financial reporting exists to help the people who decide whether to provide resources to an entity and who, for the most part, cannot demand the information they need directly from it.\n\n**Bear's managers.** Management cares about the same information, but it runs the business and can get whatever it needs from inside the entity. It does not have to rely on general-purpose reports, so the reports are not designed for it.\n\n**The regulators.** A state agency may read Bear's statements and find them useful, but the reports are not directed primarily at regulators. They are built around the needs of those deciding whether to provide resources to Bear.\n\n**Investors, lenders, and other creditors.** This is the answer. Bear's stockholders decide whether to buy, hold, or sell its stock, and its bank decides whether to keep lending to it. Most such users cannot require Bear to hand them information directly, so they rely on general-purpose reports, and the reports are written for them.\n\n**The tax authorities.** Taxing authorities work from tax returns prepared under the tax law, not from GAAP statements. Like regulators, they may look at the statements, but the reports are not directed primarily at them.\n\nReading the statements is not the same as being their primary user. All four groups in the question read Bear's reports, but only the stockholders and the bank are the audience the reports are designed to serve.",
+      "followups": [
+        "What do investors and lenders want to judge from the reports?",
+        "How is liquidity different from solvency?",
+        "Why would a bank focus on current assets and liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00998.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the purpose of general-purpose financial reporting: whom it is for.\n\nThe idea: an entity's managers know its business from the inside. Its outside investors and lenders do not, and most of them cannot demand information directly. General-purpose financial reports fill that gap with one set of statements that serves all of them.\n\nThe rule: general-purpose financial reporting helps existing and potential investors, lenders, and other creditors decide whether to provide resources to the entity. To make that decision, they judge its liquidity and solvency, its profitability and ability to generate cash, the timing and uncertainty of its future cash flows, and how well management has looked after its resources. Management, regulators, and others may use the reports too, but the reports are not directed primarily at them.\n\nApplied to Bear: four groups read the statements. The stockholders are investors and the bank is a lender, so they are the primary users. Bear's managers can get information internally, and the state agency, like the tax authorities, is another party that may find the reports useful but is not the group they are designed for.\n\nPrimary users also weigh things differently. Bear's bank may look first at current assets and current liabilities before renewing the line of credit, while an equity investor may care more about earnings trends and the company's capacity to service its debt.\n\nSee [The Goal of General-Purpose Financial Reporting](/far/introduction-and-conceptual-framework/introduction#the-goal-of-general-purpose-financial-reporting).",
+      "followups": [
+        "Why might an equity investor focus on earnings trends?",
+        "Which statement would a bank study before renewing credit?",
+        "What does a complete set of financial statements include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00998.mcq-explain-choices": 1,
+    "MCQ-FAR-00998.mcq-concept": 1,
+    "MCQ-FAR-00998.mcq-remember": 1
+  }
+}

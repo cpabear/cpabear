@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00583",
+  "hash": "684c771b4cc0",
+  "answers": [
+    {
+      "id": "MCQ-REG-00583.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,300. Unearned income above $2,700, two times the $1,350 base amount, is taxed at the parents' rate: $6,000 - $2,700 = $3,300.\n\n**$1,200.** This lets Nell's larger standard deduction, $3,000 + $450 = $3,450, shelter unearned income first and then taxes the next $1,350 at her rate: $6,000 - $3,450 - $1,350 = $1,200. The larger deduction does not move the $2,700 line, so unearned income above it is still taxed at the parents' rate.\n\n**$3,300.** This is the answer. Nell is under 18, is a dependent, and has unearned income above $2,700, so the kiddie tax applies. Her net unearned income is $6,000 - $2,700 = $3,300.\n\n**$4,650.** This subtracts only the first $1,350: $6,000 - $1,350. The next $1,350 of unearned income is taxed at Nell's own rate, so the parents' rate starts above $2,700.\n\n**$6,000.** This taxes all of the unearned income at the parents' rate. The first $2,700 is sheltered by the standard deduction or taxed at Nell's own rate.\n\nThe $3,000 of wages is always taxed at Nell's own rate. Her bigger standard deduction lowers the income taxed at her rate, not the $3,300 taxed at her parents' rate.",
+      "followups": [
+        "How much of Nell's income is taxed at her own rate?",
+        "What if Nell were 18 and supported herself?",
+        "What if Nell had only $2,500 of unearned income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00583.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the layers of the kiddie tax, and what a child's earned income does and does not change.\n\nThe kiddie tax keeps parents from shifting investment income to a child in a lower bracket. A child's net unearned income above a threshold is taxed at the parent's marginal rate. The threshold works in layers built on an indexed base amount, $1,350 for 2026:\n\n| Unearned income | Treatment |\n|---|---|\n| First $1,350 | Offset by the child's standard deduction |\n| Next $1,350 | Taxed at the child's own rate |\n| Above $2,700 | Taxed at the parent's rate |\n\nEarned income changes only the child's own side. A dependent's standard deduction is the greater of $1,350 or earned income plus $450, so Nell's is $3,000 + $450 = $3,450, and her wages are always taxed at her own rate. But the $2,700 line for unearned income stays where it is.\n\nFor Nell, $6,000 - $2,700 = $3,300 of unearned income is taxed at her parents' rate. Her taxable income is $9,000 - $3,450 = $5,550, so the other $5,550 - $3,300 = $2,250 is taxed at her own rate. See [Kiddie Tax](/reg/taxation-of-individuals/other-individual-taxes#kiddie-tax).",
+      "followups": [
+        "Which children are subject to the kiddie tax?",
+        "What is the base amount for 2027?",
+        "What if Nell had no wages at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00583.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the kiddie tax applies.** Nell is 15, under 18, and her unearned income is above $2,700.\n2. **Find the line.** Two times the base amount: 2 × $1,350 = $2,700.\n3. **Measure unearned income above it.** $6,000 - $2,700 = $3,300.\n4. **Set the wages aside.** The $3,000 of wages is always taxed at Nell's own rate, and the larger standard deduction it brings, $3,450, only lowers the income taxed at her rate.\n5. **Answer.** $3,300 is taxed at her parents' rate.\n\nFor the amount at the parents' rate, look only at unearned income and subtract two times the base amount. Earned income never enters that subtraction.",
+      "followups": [
+        "What if Nell earned $8,000 of wages?",
+        "What if her unearned income were $10,000?",
+        "Does the kiddie tax ever reach Nell's wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00583.mcq-explain-choices": 1,
+    "MCQ-REG-00583.mcq-concept": 1,
+    "MCQ-REG-00583.mcq-steps": 1
+  }
+}

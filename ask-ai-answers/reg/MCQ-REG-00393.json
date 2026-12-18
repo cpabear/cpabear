@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00393",
+  "hash": "533973d20321",
+  "answers": [
+    {
+      "id": "MCQ-REG-00393.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,700; $60,000. Quinn reports only the interest that accrued while he owned the bond, and the $900 of accrued interest he paid the seller is not part of his basis.\n\n**$1,800; $60,000.** This treats the entire June 30 payment as the seller's and counts only the December 31 payment. Only $900 of the June payment, for January through March, accrued before Quinn bought the bond. The other $900, for April through June, is his interest.\n\n**$2,700; $60,000.** This is the answer. Quinn receives $1,800 + $1,800 = $3,600 and subtracts the $900 he paid the seller: $3,600 - $900 = $2,700. That is 9 months at $300 a month ($60,000 × 6% ÷ 12). His basis is the $60,000 he paid for the bond itself.\n\n**$3,600; $60,000.** This reports every dollar Quinn received. The $900 he paid at purchase comes back to him in the June payment, so that part is a return of his own money, not income.\n\n**$3,600; $60,900.** This adds the $900 of accrued interest to the bond's basis instead of subtracting it from interest income. Accrued interest paid at purchase reduces the buyer's interest income; it is not part of the bond's cost.\n\nThe $61,500 year-end market value is there to distract. A change in value is not income until Quinn sells the bond.",
+      "followups": [
+        "How does the seller report the $900?",
+        "What if Quinn had bought the bond on May 1?",
+        "Why isn't the $900 added to Quinn's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00393.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how interest is split when a bond changes hands between interest dates.\n\nThe idea: bond interest accrues every day but is paid only on fixed dates. When the bond is sold in between, the buyer pays the seller the interest accrued so far, on top of the bond's price. The buyer then collects the whole next payment, part of which simply returns that advance. So the tax law splits the interest by ownership:\n\n| Party | Reports |\n|---|---|\n| Seller | Interest accrued before the sale, as interest income (not as part of the amount realized on the sale) |\n| Buyer | Interest received, less the accrued interest paid to the seller |\n\nThe accrued interest the buyer pays is not added to the bond's basis. (On Schedule B, the buyer lists the full payment shown on Form 1099-INT and then subtracts the accrued interest.)\n\nFor Quinn, the bond pays $1,800 every six months, or $300 a month. The seller owned it January through March, so the seller's share is 3 × $300 = $900, which Quinn paid at purchase. Quinn owned it April through December: 9 × $300 = $2,700, the same as the $3,600 he received less the $900 he advanced. His basis is the $60,000 price of the bond. See [Bonds Bought Between Interest Dates](/reg/taxation-of-individuals/gross-income#bonds-bought-between-interest-dates).",
+      "followups": [
+        "What if Quinn sold the bond on October 1?",
+        "How does Quinn show this on Schedule B?",
+        "When would Quinn report the $1,500 rise in value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00393.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the monthly interest.** $60,000 × 6% = $3,600 a year, or $300 a month.\n2. **Add up what Quinn received.** Two payments of $1,800: $3,600.\n3. **Subtract the accrued interest he paid the seller.** $3,600 - $900 = $2,700.\n4. **Check by months.** Quinn owned the bond April through December, 9 months: 9 × $300 = $2,700.\n5. **Find his basis.** Only the price of the bond itself: $60,000. The $900 is not added.\n6. **Set aside the market value.** The $61,500 is unrealized and changes nothing.\n7. **Answer in the order asked.** Interest first, then basis: $2,700; $60,000.\n\nThe month count in step 4 is a quick way to confirm a bond interest answer on the exam.",
+      "followups": [
+        "What if the bond paid 8% instead of 6%?",
+        "What if Quinn had bought the bond on March 1?",
+        "What would Quinn's gain be if he sold at $61,500?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00393.mcq-explain-choices": 1,
+    "MCQ-REG-00393.mcq-concept": 1,
+    "MCQ-REG-00393.mcq-steps": 1
+  }
+}

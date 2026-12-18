@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01054",
+  "hash": "1624eb10499a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01054.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,840. Under the half-year convention, property disposed of during the year is treated as disposed of at the midpoint, so the year of sale gets half of that year's full depreciation.\n\nThe copier's recovery years are 2024 (year 1), 2025 (year 2), and 2026 (year 3), and the table rates apply to the $40,000 unadjusted basis.\n\n**$0.** This allows no depreciation in the year of sale. The half-year convention governs disposals as well as acquisitions, so Grizzly gets half a year for 2026.\n\n**$1,843.** This applies half the third-year rate to the $19,200 not yet recovered: $19,200 × 9.60%. Table rates already build in the decline, so they always apply to the unadjusted basis of $40,000.\n\n**$3,840.** This is the answer: $40,000 × 19.20% = $7,680 for a full third year, and half of it for the year of sale.\n\n**$7,680.** This takes the full third-year depreciation, as if Grizzly had kept the copier all year. Because it sold the copier during 2026, only half a year is allowed.\n\n| Year | Computation | Depreciation |\n|---|---|---:|\n| 2024 | $40,000 × 20.00% | $8,000 |\n| 2025 | $40,000 × 32.00% | $12,800 |\n| 2026 | $40,000 × 19.20% × 1/2 | $3,840 |\n\nThe $18,000 sale price is compared with the copier's adjusted basis to figure the gain on the sale, but it does not change the depreciation.",
+      "followups": [
+        "Would a January sale change the 2026 deduction?",
+        "How does the mid-month convention treat a building sale?",
+        "What if Grizzly had sold the copier in 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01054.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the half-year convention in the year an asset is disposed of. A convention sets how much depreciation is allowed in the year an asset is placed in service and in the year it is disposed of. Most candidates remember the first half of that and forget the second.\n\nThe rule: the half-year convention, the default for all property other than 27.5- and 39-year real property, treats each asset placed in service or disposed of during the year as if that happened at the midpoint of the year. So the first year gets half a year of depreciation, and so does the year of disposition, whatever month the sale actually happens in. With a percentage table, the year of sale gets half of that year's table rate, applied to the unadjusted basis.\n\nApplied to Grizzly: the copier went into service in 2024, so 2026 is its third recovery year, with a table rate of 19.20%. A full year would be $40,000 × 19.20% = $7,680. Because Grizzly sold the copier in August 2026, it gets half: $3,840. The $18,000 sale price affects the gain, not the depreciation.\n\nSee [Half-Year Convention](/reg/property-transactions/cost-recovery-depreciation-and-amortization#half-year-convention) in the chapter.",
+      "followups": [
+        "What basis do the table rates apply to?",
+        "When does the mid-quarter convention replace the half-year one?",
+        "How many tax years does 5-year property take?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01054.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the recovery years.** 2024 is year 1, 2025 is year 2, and 2026 is year 3.\n2. **Find the full-year rate.** The third-year rate is 19.20%.\n3. **Apply it to the unadjusted basis.** $40,000 × 19.20% = $7,680. Table rates always apply to the original $40,000, not to the basis left.\n4. **Apply the half-year convention to the sale.** The copier was disposed of during 2026, so it gets half a year: $7,680 × 1/2 = $3,840.\n5. **Set aside the sale price.** The $18,000 affects the gain, not depreciation.\n\nThe answer is $3,840. On the exam, whenever an asset is sold, ask which convention applies and take that convention's partial year for the year of sale.",
+      "followups": [
+        "What is the copier's adjusted basis when sold?",
+        "Why do table rates apply to the original cost?",
+        "What if Grizzly had kept the copier all of 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01054.mcq-explain-choices": 1,
+    "MCQ-REG-01054.mcq-concept": 1,
+    "MCQ-REG-01054.mcq-steps": 1
+  }
+}

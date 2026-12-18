@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00181",
+  "hash": "376add79fbe3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00181.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000; $1,000. A distribution paid to the employee is tax-free to the extent it is deposited in an IRA within 60 days. Whatever is not deposited is taxable, and for Casey it also bears the additional tax.\n\n**$10,000; $0.** This gets the taxable amount right but waives the additional tax under the exception for employees who leave a job in or after the year they turn 55. Casey is 52, so the exception does not apply, and the $10,000 not rolled over bears 10%.\n\n**$10,000; $1,000.** This is the answer. The whole $100,000 was distributed, including the $20,000 withheld. Casey deposited $90,000 in a traditional IRA within 60 days, so $100,000 - $90,000 = $10,000 is a taxable distribution. Casey is under 59½ and left before the year he turns 55, so it bears $10,000 × 10% = $1,000.\n\n**$20,000; $2,000.** This taxes the full $20,000 that was withheld. Casey replaced $10,000 of it from his savings, and whatever is deposited within 60 days counts as rolled over, whatever its source. Only the $10,000 he did not replace is taxable.\n\n**$100,000; $10,000.** This treats only a direct rollover as tax-free. A distribution paid to the employee is also tax-free to the extent it is deposited in an IRA or another plan within 60 days.\n\nThe $20,000 withheld is credited against Casey's 2026 tax like any other withholding. A direct rollover would have avoided both the withholding and the tax.",
+      "followups": [
+        "What if Casey had left Polar Co. at age 55?",
+        "How would a direct rollover have changed the result?",
+        "How does Casey get credit for the $20,000 withheld?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00181.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a direct rollover and a 60-day rollover of a 401(k) balance, and the cost of the mandatory 20% withholding.\n\nIn plain English, when an employee leaves a job, moving the 401(k) to an IRA can be tax-free, but the route matters. If the plan pays the IRA directly, nothing is withheld or taxed. If the plan pays the employee, it must withhold 20% for federal income tax, and the employee must deposit the full distribution, including an amount equal to the withholding, within 60 days to keep all of it tax-free.\n\nThe rules from the chapter:\n\n1. A plan paying the employee must withhold **20%**.\n2. The employee has **60 days** to deposit the distribution; to roll over all of it, the employee replaces the withholding from other money.\n3. Whatever is not deposited is a taxable distribution and, under 59½, bears the 10% additional tax, unless an exception applies, such as leaving the job in or after the year the employee turns 55 (employer plans only).\n4. The amount withheld is credited against the year's tax.\n\n| Casey's $100,000 distribution | Amount |\n|---|---:|\n| Paid to Casey | $80,000 |\n| Withheld | 20,000 |\n| Deposited in the IRA within 60 days ($80,000 + $10,000 of savings) | 90,000 |\n| Not rolled over, taxable | $10,000 |\n| Additional tax at 10% | $1,000 |\n\nCasey is 52, so the age-55 exception does not help. The answer is $10,000; $1,000. See [Rollovers and Mandatory Withholding](/tcp/personal-financial-planning/#rollovers-and-mandatory-withholding).",
+      "followups": [
+        "Why might a 56-year-old leave money in the 401(k)?",
+        "Does the age-55 exception apply to IRAs?",
+        "What happens if Casey misses the 60-day deadline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00181.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount distributed.** The whole $100,000, including the $20,000 the plan withheld.\n2. **Find the amount rolled over.** Casey deposited $90,000 in a traditional IRA within 60 days: the $80,000 he received plus $10,000 of savings.\n3. **Compute the taxable distribution.** $100,000 - $90,000 = $10,000, ordinary income because the balance was all pretax.\n4. **Test the exceptions.** Casey is 52, under 59½, and left Polar before the year he turns 55, so no exception applies.\n5. **Compute the additional tax.** $10,000 × 10% = $1,000.\n6. **Treat the withholding as a payment.** The $20,000 is credited against Casey's 2026 tax; it does not change either amount asked.\n\nAnswer: $10,000; $1,000.\n\nOn the exam, start from the gross distribution, not the check the employee received. The withholding is part of what was distributed.",
+      "followups": [
+        "What if Casey had deposited only the $80,000?",
+        "What if Casey had been 56 when he left?",
+        "How much would a direct rollover have withheld?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00181.mcq-explain-choices": 1,
+    "MCQ-TCP-00181.mcq-concept": 1,
+    "MCQ-TCP-00181.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01802",
+  "hash": "c3f9779deb91",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01802.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to compare selected amounts, focusing on those that matter most to users. The comparison of other information with the financial statements is targeted, and the auditor picks the items with professional judgment.\n\n**Compare every amount.** This makes the comparison exhaustive. Nothing in AU-C 720 requires the auditor to tie out every figure in a 60-page annual report. It selects items to compare and need not compare every one.\n\n**Compare only amounts management has marked.** The selection is the auditor's, not management's. Leaving it to management would let the entity steer the auditor away from the figures most likely to mislead readers.\n\n**Compare a statistical sample and project the error rate.** Projection belongs to audit sampling, where the auditor tests a population of transactions or balances and estimates the misstatement in it. Reading other information is not a test of a population, and the auditor chooses items for their importance to users, not at random.\n\n**Compare selected amounts, focusing on those that matter most.** This is the answer. The auditor selects amounts or other items in the other information that are intended to be the same as, to summarize, or to provide greater detail about amounts or items in the statements, and compares them with the statements. It gives most attention to items such as revenue, net income, and debt.\n\nThe size of Grizzly's annual report does not change the rule. A longer report simply gives the auditor more items to choose from, and the choice still rests on what matters most to the people who read it.",
+      "followups": [
+        "What does the auditor do with items that have no counterpart?",
+        "Must the auditor search for information management left out?",
+        "How would the auditor check a gross margin percentage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01802.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how much of the other information the auditor compares with the financial statements.\n\nThe idea: an annual report can repeat or rework hundreds of figures from the statements. Checking every one would turn reading into auditing, so the standard asks the auditor to aim at the figures readers rely on most.\n\nThe rule: the auditor selects amounts or other items in the other information that are intended to be the same as, to summarize, or to provide greater detail about amounts or other items in the statements, and compares them with the statements. Which items to select is a matter of professional judgment. The auditor need not compare every one, and it gives most attention to the items that matter most to users, such as revenue, net income, and debt. Items with no counterpart in the statements, such as headcount or market share, are not compared with the statements; the auditor considers them against its knowledge from the audit.\n\nApplied to Grizzly: its MD&A and financial highlights contain hundreds of amounts from the statements. The auditor does not compare all of them, does not let management decide which, and does not sample them statistically. It chooses, with judgment, the ones that matter most, such as revenue, net income, and long-term debt, and checks that they agree with the statements, that breakdowns add to the totals, and that percentages recompute.\n\nSee [Selecting Amounts to Compare](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#selecting-amounts-to-compare).",
+      "followups": [
+        "How does the auditor treat a market share claim?",
+        "What if a selected amount disagrees with the statements?",
+        "How does the comparison differ under PCAOB AS 2710?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01802.mcq-explain-choices": 1,
+    "MCQ-AUD-01802.mcq-concept": 1
+  }
+}

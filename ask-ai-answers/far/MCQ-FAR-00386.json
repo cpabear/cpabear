@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00386",
+  "hash": "e80c858537df",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00386.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,500,000; $2,000,000. The liability is the best estimate, measured on its own, and the receivable is the loss above the deductible, capped at the policy limit.\n\n**$500,000; $0.** This nets the recovery against the liability: $2,500,000 - $2,000,000 = $500,000. Grizzly owes the plaintiff and the insurer owes Grizzly, so offsetting is not allowed; the liability and the receivable are reported gross.\n\n**$2,500,000; $1,900,000.** This subtracts the deductible from the policy limit: $2,000,000 - $100,000. The deductible comes off the loss, leaving $2,500,000 - $100,000 = $2,400,000, and the limit then caps the insurer's payment at $2,000,000.\n\n**$2,500,000; $2,000,000.** This is the answer. The loss above the deductible is $2,400,000, which exceeds the $2,000,000 policy limit, so the insurer pays $2,000,000. The insurer's written acceptance makes that recovery probable, and it does not exceed the $2,500,000 loss recognized.\n\n**$2,500,000; $2,400,000.** This ignores the policy limit. The insurer pays the loss above the deductible only up to $2,000,000.\n\nThe net loss in the income statement is $2,500,000 - $2,000,000 = $500,000: the $100,000 deductible plus the $400,000 above the limit.",
+      "followups": [
+        "What if the best estimate were $1,500,000 instead?",
+        "What if the insurer had disputed coverage at year-end?",
+        "Why can't Grizzly report a $500,000 net liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00386.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a probable insurance recovery is measured and presented.\n\n**The liability is measured on its own.** Grizzly accrues the probable loss at counsel's best estimate, $2,500,000, whatever insurance may pay.\n\n**The recovery is a separate asset.** It is recognized when it is probable, here because the insurer accepted coverage in writing, and only up to the loss recognized. Its amount follows the policy: the deductible comes off the loss first, and the limit then caps what is left.\n\n**The two are reported gross.** Offsetting requires amounts owed between the same two parties. Grizzly owes the plaintiff; the insurer owes Grizzly. In the income statement, the recovery reduces the loss.\n\n| Step | Amount |\n|---|---|\n| Loss (best estimate) | $2,500,000 |\n| Less deductible | (100,000) |\n| Loss above the deductible | $2,400,000 |\n| Recovery, capped at the $2,000,000 limit | $2,000,000 |\n\n```journal\nDec 31, Year 1\nDr. Litigation loss[lo] 500,000\nDr. Insurance receivable[a] 2,000,000\nCr. Litigation liability[l] 2,500,000\n```\n\nSo Grizzly reports a $2,500,000 litigation liability and a $2,000,000 insurance receivable, with a net loss of $500,000. See [Insurance and Other Recoveries](/far/liabilities/contingencies-and-commitments#insurance-and-other-recoveries).",
+      "followups": [
+        "Why does the deductible come off before the limit applies?",
+        "What if the recovery were only reasonably possible?",
+        "How does netting misstate the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00386.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the liability.** The loss is probable with a best estimate of $2,500,000. Litigation liability: $2,500,000.\n2. **Confirm the recovery is probable.** The insurer accepted coverage in writing before year-end.\n3. **Subtract the deductible from the loss.** $2,500,000 - $100,000 = $2,400,000.\n4. **Apply the policy limit.** The insurer pays at most $2,000,000, and $2,400,000 exceeds that, so the recovery is $2,000,000.\n5. **Check the cap at the loss recognized.** $2,000,000 does not exceed $2,500,000, so it stands.\n6. **Report gross.** Liability $2,500,000 and receivable $2,000,000, shown separately.\n7. **Answer in the order asked.** $2,500,000; $2,000,000.\n\nThe net loss is $2,500,000 - $2,000,000 = $500,000. On the exam, apply the deductible to the loss first, then the limit to what remains.",
+      "followups": [
+        "What if the policy limit were $3,000,000?",
+        "How much of the $500,000 net loss is the deductible?",
+        "What if counsel gave a range with no best estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00386.mcq-explain-choices": 1,
+    "MCQ-FAR-00386.mcq-concept": 1,
+    "MCQ-FAR-00386.mcq-steps": 1
+  }
+}

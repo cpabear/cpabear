@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01638",
+  "hash": "eb7300cb603f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01638.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is complexity. AU-C 540 has the auditor judge an estimate's inherent risk by three factors, estimation uncertainty, complexity, and subjectivity, and in Bear's facts only complexity is high.\n\n**Complexity.** This is the answer. Bear's model pulls sales, claims, and repair-cost data from four separate systems and applies a different claim rate to each of 200 product lines. A complicated method and complicated data are exactly what complexity measures, and more moving parts mean more places for an error to slip in.\n\n**Control risk.** Control risk is not an inherent risk factor at all. The auditor assesses inherent risk and control risk separately. Because the auditor will not test controls over the reserve, control risk is at the maximum and the risk of material misstatement equals inherent risk, but that does not make inherent risk any higher.\n\n**Estimation uncertainty.** This is how precisely the amount can be measured at all. Claims have been stable for many years, so the outcome is predictable. The mistake is to treat a complicated model as an uncertain outcome; they are different factors.\n\n**Subjectivity.** This is how much judgment the method, assumptions, and data require, such as choosing a discount rate. Each line's claim rate comes straight from its own claim history, so there is little judgment to exercise.\n\n| Factor | Bear's warranty reserve |\n|---|---|\n| Estimation uncertainty | Low: claims stable for many years |\n| Complexity | High: four systems, 200 claim rates |\n| Subjectivity | Low: rates taken from history |",
+      "followups": [
+        "How does complexity differ from estimation uncertainty?",
+        "When would Bear's reserve become a significant risk?",
+        "What does maximum control risk mean for the overall risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01638.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three inherent risk factors that AU-C 540, as revised by SAS 143, asks the auditor to consider for each accounting estimate.\n\nThe idea is that estimates go wrong for different reasons. Some outcomes are hard to predict, some calculations are hard to get right, and some numbers depend heavily on judgment. The standard names each reason as a factor:\n\n- **Estimation uncertainty**: how precisely the amount can be measured at all.\n- **Complexity**: how complicated the method or data is, such as a model with many inputs.\n- **Subjectivity**: how much judgment the method, assumptions, and data require.\n\nThe higher these factors, the higher the inherent risk, and the more susceptible the estimate is to management bias. The auditor assesses control risk separately. If it does not test controls, control risk is at the maximum and the risk of material misstatement equals inherent risk.\n\nApply this to Bear. Claims have been stable for years, so the outcome is predictable and estimation uncertainty is low. The claim rates come straight from history, so subjectivity is low. But the model combines data from four systems and 200 separate claim rates, so complexity is high, and that is what drives the reserve's inherent risk. The auditor's response would aim at where the complexity creates risk, such as whether the data from each system are complete and accurate and whether the model applies each rate correctly.\n\nSee [Why Estimates Carry Risk](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#why-estimates-carry-risk).",
+      "followups": [
+        "Which estimates usually rank high on all three factors?",
+        "How does a retrospective review help assess these risks?",
+        "Does high complexity mean the auditor needs a specialist?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01638.mcq-explain-choices": 1,
+    "MCQ-AUD-01638.mcq-concept": 1
+  }
+}

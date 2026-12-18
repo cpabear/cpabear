@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00330",
+  "hash": "08c5d8049325",
+  "answers": [
+    {
+      "id": "MCQ-REG-00330.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. When business use of listed property falls to 50% or less, Priya recaptures the depreciation she claimed in earlier years minus the ADS straight-line depreciation that would have been allowed: $40,000 - ($40,000 × 10%) = $40,000 - $4,000 = $36,000.\n\n**$32,000.** This subtracts regular MACRS depreciation, $40,000 × 20% = $8,000, from the $40,000 claimed. Excess depreciation is measured against ADS straight-line, the method listed property must use when business use is 50% or less, not against regular MACRS.\n\n**$35,000.** This computes the ADS depreciation on the full $50,000 cost: $50,000 × 10% = $5,000, and $40,000 - $5,000 = $35,000. Only the 80% business portion could have been depreciated in 2025, so ADS would have allowed $40,000 × 10% = $4,000.\n\n**$36,000.** This is the answer. Priya claimed $40,000 of bonus depreciation for 2025, ADS would have allowed $4,000, and the $36,000 difference is ordinary income in 2026, the first year business use is 50% or less.\n\n**$40,000.** This recaptures all of the bonus depreciation. The recapture is only the excess over the ADS depreciation that would have been allowed for 2025; the $4,000 Priya could have taken anyway stays deducted.\n\nThe 6,500-pound weight explains why Priya could claim the full $40,000 in 2025: an SUV over 6,000 pounds is not a passenger automobile, so no annual cap limited it. From 2026 on, she depreciates the SUV under ADS.",
+      "followups": [
+        "Is the $36,000 ordinary income or capital gain?",
+        "What if business use had fallen to 55% instead?",
+        "How does Priya depreciate the SUV in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00330.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the recapture rule for listed property whose business use drops. The idea is that the fast write-offs were allowed on the promise of mostly business use. When business use falls to 50% or less, the taxpayer gives back the extra benefit, as if the property had been on the slower ADS schedule all along.\n\nThe rule: in the first year business use is **50% or less**, the taxpayer includes in ordinary income the **excess depreciation**, which is:\n\n- all depreciation claimed in earlier years, including bonus depreciation and Section 179,\n- minus the ADS straight-line depreciation that would have been allowed for those years.\n\nThe property is then depreciated under ADS from that year on.\n\nFor Priya:\n\n| Item | Computation | Amount |\n|---|---|---:|\n| Depreciation claimed for 2025 | 100% bonus on $50,000 × 80% | $40,000 |\n| ADS that would have been allowed | $40,000 × 10% | (4,000) |\n| Excess depreciation, ordinary income in 2026 | | $36,000 |\n\nThe ADS figure uses the same business portion that was depreciated in 2025, $40,000, at the first-year ADS rate of 10%: straight-line over 5 years, half a year. See [Partial Business Use and Recapture](/reg/property-transactions/cost-recovery-depreciation-and-amortization#partial-business-use-and-recapture).",
+      "followups": [
+        "Does Section 179 get recaptured the same way?",
+        "Why does ADS use a 10% first-year rate here?",
+        "What if Priya had never claimed bonus depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00330.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the trigger.** Business use fell from 80% to 30%, which is 50% or less, so excess depreciation is recaptured in 2026.\n2. **Find what was claimed.** 100% bonus depreciation on the business portion: $50,000 × 80% = $40,000.\n3. **Find what ADS would have allowed for 2025.** The same $40,000 business portion at the first-year ADS rate: $40,000 × 10% = $4,000.\n4. **Compute the excess.** $40,000 - $4,000 = $36,000.\n5. **Report it.** The $36,000 is ordinary income for 2026, and the SUV is depreciated under ADS from 2026 on.\n\nThe answer is $36,000. On the exam, the question will usually give both the ADS rate and the regular MACRS rate. Recapture always compares against ADS, so the MACRS rate is the distractor.",
+      "followups": [
+        "What if the SUV had cost $60,000?",
+        "What if Priya had used the SUV 60% for business in 2025?",
+        "What if Priya had claimed regular MACRS instead of bonus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00330.mcq-explain-choices": 1,
+    "MCQ-REG-00330.mcq-concept": 1,
+    "MCQ-REG-00330.mcq-steps": 1
+  }
+}

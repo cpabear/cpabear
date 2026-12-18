@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00652",
+  "hash": "b23d381d059f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00652.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $365,000. Cash flows with the noncontrolling shareholders are financing activities, like those with Bear's own stockholders: $150,000 for Polar's shares + $15,000 of Polar's dividends to them + $200,000 of Bear's dividends = $365,000.\n\n**$215,000.** This leaves out the $150,000 paid for Polar's shares, as if it were an investing outflow: $15,000 + $200,000. Bear already controlled Polar, so buying more shares from the noncontrolling shareholders is a transaction between owners, a financing activity. Only cash paid to obtain control is investing.\n\n**$341,000.** This nets the $24,000 of dividends received from Kodiak against the financing outflows: $365,000 - $24,000. Dividends received are a return on an investment, an operating cash inflow, not a financing item.\n\n**$350,000.** This leaves out the $15,000 of dividends paid to Polar's noncontrolling shareholders: $150,000 + $200,000. Only the dividends Polar paid to Bear are eliminated, because they stay inside the group. Those paid to outsiders leave the group, so they are financing outflows.\n\n**$365,000.** This is the answer. All three payments go to owners of the consolidated entity, Bear's stockholders or Polar's noncontrolling shareholders.\n\nThe $35,000 of dividends Polar paid to Bear ($50,000 - $15,000) never leaves the group, so it is eliminated and appears nowhere in the consolidated statement of cash flows.",
+      "followups": [
+        "What if the $150,000 had bought Bear control of Polar?",
+        "How would Bear selling Polar shares be classified?",
+        "How is the purchase of Polar shares recorded in equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00652.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The noncontrolling interest is part of consolidated equity. The noncontrolling shareholders are owners of the group, just as Bear's own stockholders are, so the group's cash flows with them are treated the same way: as financing activities.\n\nThe rule: these are financing activities in the consolidated statement of cash flows:\n\n- dividends paid to the noncontrolling shareholders,\n- cash the parent receives when it sells some of its subsidiary's shares and keeps control, and\n- cash the parent pays to buy shares from the noncontrolling shareholders.\n\nBuying more shares of a subsidiary the parent already controls is a transaction between owners, not an investment, so it is financing. Paying cash to obtain control in the first place is investing.\n\n| Financing outflow | Amount |\n|---|---:|\n| Paid for another 10% of Polar | $150,000 |\n| Polar's dividends to noncontrolling shareholders | 15,000 |\n| Bear's dividends to its stockholders | 200,000 |\n| Net cash used in financing activities | $365,000 |\n\nThe $35,000 of dividends Polar paid to Bear stays inside the group and is eliminated. Kodiak is not part of the group. It is a 30%-owned equity method investee, so its dividends are cash the group receives from an outside investment, an operating inflow. See [Cash Flows and the Noncontrolling Interest](/far/special-topics-and-transactions/consolidated-financial-statements#cash-flows-and-the-noncontrolling-interest).",
+      "followups": [
+        "Why are Kodiak's dividends operating rather than investing?",
+        "Where does consolidated operating cash flow start?",
+        "Does Bear recognize a gain when it buys Polar shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00652.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List every cash flow with an owner of the group.** Bear's stockholders and Polar's noncontrolling shareholders are both owners of the consolidated entity.\n2. **Payment for Polar's shares.** Bear already controlled Polar, so the $150,000 is financing.\n3. **Dividends to noncontrolling shareholders.** $15,000, financing. The other $50,000 - $15,000 = $35,000 went to Bear and is eliminated.\n4. **Bear's own dividends.** $200,000, financing.\n5. **Set aside Kodiak.** The $24,000 of dividends received is an operating inflow.\n6. **Add the financing outflows.** $150,000 + $15,000 + $200,000 = $365,000.\n\nNet cash used in financing activities is $365,000.\n\nOn the exam, ask \"does this cash leave or enter the group, and is the other party an owner?\" Cash with any owner of the group, the parent's or the subsidiary's outside shareholders, is financing; cash between members of the group is eliminated.",
+      "followups": [
+        "What if Bear had sold 10% of Polar for $150,000?",
+        "How are dividends to noncontrolling shareholders shown in equity?",
+        "How is Bear's investment in Kodiak reported on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00652.mcq-explain-choices": 1,
+    "MCQ-FAR-00652.mcq-concept": 1,
+    "MCQ-FAR-00652.mcq-steps": 1
+  }
+}

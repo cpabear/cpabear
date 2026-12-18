@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00544",
+  "hash": "1f44e096c5a4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00544.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. The $12,000 carryforward keeps its long-term character and joins the 2026 netting. The long-term group is a $14,000 net loss ($12,000 + $2,000), and the short-term group a $5,000 net gain. Offsetting them leaves a $9,000 net capital loss, long-term in character. Ida deducts $3,000 against her wages, and $9,000 - $3,000 = $6,000 carries forward to 2027, all long-term.\n\n**$4,000.** This leaves the 2026 long-term loss out of the netting: $12,000 - $5,000 = $7,000, less the $3,000 deduction. The carryforward joins the year's netting along with all of the year's own gains and losses, including the $2,000 loss.\n\n**$6,000.** This is the answer: $14,000 - $5,000 - $3,000.\n\n**$9,000.** This is the net capital loss before the annual deduction. Ida first deducts $3,000 of it against her $80,000 of wages.\n\n**$11,000.** This deducts $3,000 from the $14,000 long-term loss without offsetting the $5,000 short-term gain. When one group ends with a net gain and the other with a net loss, the two are offset before the annual limit applies.\n\nThe question combines two sections, the netting steps and the annual deduction limit with its carryforward. Ida files single, so the limit is $3,000, not the $1,500 for a married individual filing separately.",
+      "followups": [
+        "What if Ida's carryforward had been short-term?",
+        "Can Ida carry part of the loss back to 2024?",
+        "How long can the $6,000 carryforward last?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00544.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how capital gains and losses are netted, and what happens to a net capital loss that exceeds the annual limit.\n\nA capital loss carryforward is not a separate deduction. It keeps its short-term or long-term character and simply joins the next year's netting, as if it were a loss realized that year. Netting then runs as usual: net each group, and if one group ends with a gain and the other with a loss, offset them. Only the resulting net capital loss meets the $3,000 annual limit ($1,500 for a married individual filing separately), and the rest carries forward indefinitely with its character.\n\n| | Short-term | Long-term |\n|---|---:|---:|\n| Carryforward from 2025 | | ($12,000) |\n| 2026 items | $5,000 | (2,000) |\n| Net by group | $5,000 | ($14,000) |\n| After offsetting the groups | | ($9,000) |\n| Deducted against wages | | 3,000 |\n| Carryforward to 2027 | | ($6,000) |\n\nIda's long-term group ends in a $14,000 loss and her short-term group in a $5,000 gain, so they offset to a $9,000 net capital loss, long-term in character. She deducts $3,000 and carries $6,000 forward as a long-term loss. See [Annual Deduction Limit and Carryforward](/reg/taxation-of-individuals/loss-limitations#annual-deduction-limit-and-carryforward).",
+      "followups": [
+        "What if Ida had a $10,000 short-term gain instead?",
+        "Which loss does the $3,000 deduction use first?",
+        "What would a married filer filing separately carry forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00544.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Place the carryforward.** The $12,000 from 2025 is long-term and joins the 2026 long-term group.\n2. **Net the long-term group.** $12,000 + $2,000 = a $14,000 net long-term loss.\n3. **Net the short-term group.** There is one item: a $5,000 net short-term gain.\n4. **Offset the groups.** $14,000 - $5,000 = a $9,000 net capital loss, long-term in character.\n5. **Apply the annual limit.** Ida files single, so she deducts $3,000 against her wages.\n6. **Carry the rest forward.** $9,000 - $3,000 = $6,000, all long-term.\n\nThe answer is $6,000.\n\nOn the exam, net first and limit second. The $3,000 limit applies only to what is left after every group, carryforward included, has been netted.",
+      "followups": [
+        "What if Ida's 2026 long-term item were a $2,000 gain?",
+        "How will the $6,000 enter the 2027 netting?",
+        "Would the limit change if Ida married and filed jointly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00544.mcq-explain-choices": 1,
+    "MCQ-REG-00544.mcq-concept": 1,
+    "MCQ-REG-00544.mcq-steps": 1
+  }
+}

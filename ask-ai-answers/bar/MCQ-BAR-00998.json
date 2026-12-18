@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00998",
+  "hash": "f4b00f3d4ac8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00998.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Disclose the violation and the actions taken in the notes to the basic statements.\" A significant violation of finance-related legal provisions is disclosed in the notes to the basic financial statements, with the actions taken to address it, in addition to the explanation in the notes to RSI.\n\n**Report an $80,000 liability for the overspending in the general fund.** Overspending an appropriation does not create an obligation to anyone outside the government. No liability arises from the budget violation itself.\n\n**Revise the final budget column so that it equals the amount actually spent.** The final budget includes only legally authorized changes. The city cannot raise it to match spending without a legal amendment, and doing so would hide the very violation the schedule is meant to show.\n\n**Present the general fund budgetary comparison among the basic financial statements.** Under GASB 103 the comparison is presented only as RSI. A budget violation does not move it into the basic statements.\n\n**Disclose the violation and the actions taken in the notes to the basic statements.** This is the answer. Parks and recreation spent $1,380,000 - $1,300,000 = $80,000 more than its final appropriation. Because Bear City controls appropriations by function, that is a violation of the budget, even though the general fund as a whole was $400,000 under. The city attorney judged it a significant violation of finance-related legal provisions, so the notes to the basic statements disclose it as well.",
+      "followups": [
+        "What if the city controlled appropriations only at the fund total?",
+        "What do the notes to RSI say about the overspending?",
+        "Could a supplemental appropriation after year-end cure the violation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00998.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a budget violation is reported, which depends on two things: the legal level of budgetary control and how significant the violation is.\n\nThe idea: the legal level of budgetary control is the level at which spending may not exceed appropriations. Bear City controls by function, so each function's spending is tested against its own final appropriation, and savings elsewhere in the general fund cannot cover an overrun.\n\nThe rule: an excess of expenditures over appropriations at the legal level is disclosed in the notes to RSI, and a significant variance is explained there. If the overspending is also a significant violation of finance-related legal provisions, the notes to the basic financial statements disclose it too, with the actions taken to address it.\n\n| Level of reporting | What Bear City reports |\n|---|---|\n| Budgetary comparison schedule (RSI) | Parks and recreation: $80,000 unfavorable final-to-actual variance |\n| Notes to RSI | The excess of expenditures over appropriations, and an explanation of the variance |\n| Notes to the basic financial statements | The significant violation, with the actions taken to address it |\n\nThe overrun is $1,380,000 - $1,300,000 = $80,000. The general fund's $400,000 of overall savings does not matter at function-level control. The schedule itself stays as it is: in RSI, with the final budget showing only legally authorized amounts. That is why the answer is to disclose the violation and the actions taken in the notes to the basic statements. See [Example Budgetary Comparison Schedule](/bar/governmental-financial-statements/budgetary-comparison-reporting#example-budgetary-comparison-schedule).",
+      "followups": [
+        "What if the violation were not significant?",
+        "How does a council choose its legal level of control?",
+        "How would \"over (under)\" labels show the $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00998.mcq-explain-choices": 1,
+    "MCQ-BAR-00998.mcq-concept": 1,
+    "MCQ-BAR-00998.mcq-remember": 1
+  }
+}

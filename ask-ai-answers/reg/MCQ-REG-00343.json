@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00343",
+  "hash": "aa342c25e25e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00343.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,025. The log shows 9,000 ÷ 20,000 = 45% business use, which is not more than 50%, so the sedan gets no bonus depreciation and must use ADS straight-line: $45,000 × 45% = $20,250 of business-use basis, × 10% = $2,025.\n\n**$2,025.** This is the answer. Listed property used 50% or less for business is depreciated under ADS straight-line over 5 years, and the half-year convention gives half a year in the first year: 1/5 × ½ = 10%. The cap without bonus depreciation, $12,300 × 45% = $5,535, is higher and does not bind.\n\n**$4,050.** This uses the regular MACRS first-year rate for 5-year property, 20%: $20,250 × 20%. Regular MACRS needs more than 50% business use. At 45%, only ADS straight-line is allowed.\n\n**$9,135.** This claims bonus depreciation up to the cap, reduced for personal use: $20,300 × 45%. Bonus depreciation and Section 179 both require more than 50% business use, so the $20,300 cap never comes into play.\n\n**$20,300.** This is the software's default: 100% business use, bonus depreciation, and the full cap. The log supports only 45%.\n\nThe president's ownership matters. Because the president owns more than 5% of Polar, the commuting and personal miles cannot be counted as business use, so 45% is the right figure.",
+      "followups": [
+        "What if the log had shown 12,000 business miles?",
+        "Why doesn't the $12,300 cap limit the deduction?",
+        "What happens if business use drops in a later year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00343.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the more-than-50% business-use test for listed property, and what a reviewer does with a vehicle that has no business-use data.\n\nVehicles are listed property, so how they are depreciated depends on how much they are used for business, and that figure must come from a mileage log or other written evidence. Software that finds no percentage often assumes 100%, which the evidence rarely supports.\n\n| Business use | Depreciation allowed |\n|---|---|\n| More than 50% | MACRS, bonus depreciation, and Section 179 on the business portion |\n| 50% or less | ADS straight-line only, with no bonus depreciation or Section 179 |\n\nFor a passenger automobile, annual dollar caps also apply, multiplied by the business-use percentage.\n\nPolar's log shows 9,000 of 20,000 miles, or 45%. The president owns more than 5% of Polar, so the commuting and personal miles cannot be treated as business use. At 45%, the sedan drops to ADS straight-line over 5 years. Its business-use basis is $45,000 × 45% = $20,250, and the first-year ADS rate under the half-year convention is 10%: $2,025. The cap without bonus depreciation, $12,300 × 45% = $5,535, is higher, so it does not bind.\n\nThe reviewer enters 45% on the schedule and answers the evidence questions in Part V of Form 4562. See [Validation Checks and Diagnostics](/reg/property-transactions/how-to-review-a-depreciation-schedule#validation-checks-and-diagnostics).",
+      "followups": [
+        "Does the 50% test apply again in later years?",
+        "Why can't the president's commuting count as business use?",
+        "When would the passenger automobile cap control the deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00343.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute business use from the log.** 9,000 ÷ 20,000 = 45%. The president owns more than 5% of Polar, so the commuting and personal miles stay out of business use.\n2. **Apply the more-than-50% test.** 45% is not more than 50%, so there is no bonus depreciation, no Section 179, and no regular MACRS. The sedan uses ADS straight-line.\n3. **Find the business-use basis.** $45,000 × 45% = $20,250.\n4. **Find the first-year ADS rate.** Straight-line over 5 years is 20% a year, and the half-year convention allows half: 10%.\n5. **Compute depreciation.** $20,250 × 10% = $2,025.\n6. **Check the cap.** Without bonus depreciation, the cap is $12,300 × 45% = $5,535. $2,025 is below it, so the cap does not bind.\n\nThe answer is $2,025. On the exam, settle business use first: it decides whether bonus depreciation, Section 179, and regular MACRS are available at all, before any cap comes into play.",
+      "followups": [
+        "What if business use had been exactly 50%?",
+        "How would the deduction change at 60% business use?",
+        "Where on Form 4562 is the mileage evidence reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00343.mcq-explain-choices": 1,
+    "MCQ-REG-00343.mcq-concept": 1,
+    "MCQ-REG-00343.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00884",
+  "hash": "c203b3dfa075",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00884.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,110,000: revenues of $830,000 less expenditures of $2,940,000. Bond proceeds, the discount, and the transfer all sit below the excess (deficiency) line.\n\n**$110,000.** This counts the $2,000,000 face amount of the bonds as revenue: $2,940,000 - $830,000 - $2,000,000 = $110,000. Bond proceeds are an other financing source, reported after the excess (deficiency) of revenues over expenditures.\n\n**$2,070,000.** This leaves out the $40,000 of issuance costs, netting them against the bond proceeds: $2,900,000 - $830,000. Issuance costs are debt service expenditures, even when the underwriter withholds them, so they add to the deficiency.\n\n**$2,110,000.** This is the answer. Revenues: $800,000 + $30,000 = $830,000. Expenditures: $2,900,000 + $40,000 = $2,940,000. Deficiency: $2,940,000 - $830,000 = $2,110,000.\n\n**$2,130,000.** This also subtracts the bond discount, $2,000,000 × 1% = $20,000 because the bonds sold at 99: $2,110,000 + $20,000. A discount on bonds issued is an other financing use, reported with the other financing sources and uses below the excess (deficiency) line.\n\nThe $300,000 transfer in is also an other financing source. Below the line, fund balance rises by $2,000,000 + $300,000 - $20,000 - $2,110,000 = $170,000.",
+      "followups": [
+        "How much cash did the bond issue bring in?",
+        "Where do the investment earnings appear?",
+        "What if the bonds had sold at a premium?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00884.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the governmental fund operating statement and what belongs above the excess (deficiency) line.\n\nThe statement runs in a fixed order: revenues, expenditures, the excess (deficiency) of revenues over expenditures, then other financing sources and uses, then the net change in fund balance. The excess (deficiency) line shows how well the fund's revenues covered its spending before any borrowing or transfers, so financing flows stay below it, however large they are.\n\n| Library capital projects fund | Section | Amount |\n|---|---|--:|\n| State construction grant | Revenue | $800,000 |\n| Investment earnings | Revenue | 30,000 |\n| Payments to the contractor | Expenditure (capital outlay) | (2,900,000) |\n| Bond issuance costs | Expenditure (debt service) | (40,000) |\n| Deficiency of revenues over expenditures | | (2,110,000) |\n| Face amount of bonds | Other financing source | 2,000,000 |\n| Discount (bonds sold at 99) | Other financing use | (20,000) |\n| Transfer in | Other financing source | 300,000 |\n| Net change in fund balance | | $170,000 |\n\nTwo details trip candidates up. Issuance costs withheld by the underwriter are still expenditures, so they belong above the line. A bond discount, though, is an other financing use, so it belongs below. See [Statement of Revenues, Expenditures, and Changes in Fund Balances](/bar/governmental-financial-statements/governmental-funds-financial-statements#statement-of-revenues-expenditures-and-changes-in-fund-balances).",
+      "followups": [
+        "Why is a discount a financing use, not an expenditure?",
+        "How would a premium be reported instead?",
+        "Where would an unusual or infrequent item go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00884.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the revenues.** Grant of $800,000 + investment earnings of $30,000 = $830,000.\n2. **Total the expenditures.** Contractor payments of $2,900,000 + issuance costs of $40,000 = $2,940,000.\n3. **Compute the deficiency.** $2,940,000 - $830,000 = $2,110,000.\n4. **Set aside everything below the line.** The $2,000,000 face amount and the $300,000 transfer in are other financing sources; the discount, $2,000,000 × (100% - 99%) = $20,000, is an other financing use.\n5. **Check the net change.** -$2,110,000 + $2,000,000 + $300,000 - $20,000 = $170,000.\n\nThe answer is $2,110,000.\n\nOn the exam, when a question asks for the excess or deficiency, draw the line first and sort every item above or below it before adding.",
+      "followups": [
+        "What is ending fund balance if the fund began at zero?",
+        "Why are issuance costs above the line?",
+        "What if the transfer had paid the issuance costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00884.mcq-explain-choices": 1,
+    "MCQ-BAR-00884.mcq-concept": 1,
+    "MCQ-BAR-00884.mcq-steps": 1
+  }
+}

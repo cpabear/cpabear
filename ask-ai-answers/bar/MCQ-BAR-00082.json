@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00082",
+  "hash": "e8b7a0bed271",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00082.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,165,000. Work in Process is debited for the costs traced to jobs, direct materials and direct labor, and for overhead applied at the predetermined rate.\n\n**$725,000.** This includes only direct materials of $285,000 and direct labor of $440,000. Work in Process is also debited for the overhead applied to jobs: 22,000 hours × $20 = $440,000.\n\n**$1,165,000.** This is the answer. Direct materials are $310,000 - $25,000 of indirect materials = $285,000. Direct labor is $440,000. Applied overhead is 22,000 × $20 = $440,000. Total: $285,000 + $440,000 + $440,000 = $1,165,000.\n\n**$1,190,000.** This charges jobs with actual overhead instead of applied: $25,000 + $80,000 + $360,000 = $465,000, plus $725,000 of direct costs. Actual overhead is debited to Manufacturing Overhead as it is incurred; Work in Process receives overhead only at the predetermined rate.\n\n**$1,270,000.** This debits all $310,000 of materials and all $520,000 of wages to Work in Process and then adds the $440,000 of applied overhead. Indirect materials and indirect labor go to Manufacturing Overhead and reach jobs only through the applied rate, so this counts their $105,000 twice.",
+      "followups": [
+        "Is Sun Bear's overhead over- or underapplied for the year?",
+        "How is that overhead balance closed at year-end?",
+        "What entry records the indirect materials?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00082.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which costs reach Work in Process directly and which detour through Manufacturing Overhead.\n\nUnder job order costing, Work in Process holds the costs of jobs. Only costs that can be traced to jobs go there directly: direct materials from requisitions and direct labor from time tickets. Everything else in the factory (indirect materials, indirect labor, depreciation, utilities) is debited to Manufacturing Overhead as it is incurred. Overhead then reaches Work in Process in one entry, at the predetermined rate times the actual base:\n\n```journal\nMaterials requisitioned\nDr. Work in Process[a] 285,000\nDr. Manufacturing Overhead[clr] 25,000\nCr. Raw Materials[a] 310,000\n```\n\n```journal\nFactory labor\nDr. Work in Process[a] 440,000\nDr. Manufacturing Overhead[clr] 80,000\nCr. Wages Payable[l] 520,000\n```\n\n```journal\nOverhead applied\nDr. Work in Process[a] 440,000\nCr. Manufacturing Overhead[clr] 440,000\n```\n\nSo Work in Process receives $285,000 + $440,000 + $440,000 = $1,165,000.\n\nManufacturing Overhead collects actual costs on its debit side, $25,000 + $80,000 + $360,000 = $465,000, and applied overhead on its credit side, $440,000. Its $25,000 debit balance is underapplied overhead, closed at year-end. See [Journal Entries for the Flow of Costs](/bar/business-analysis-historical/costing-methods#journal-entries-for-the-flow-of-costs).",
+      "followups": [
+        "What entry records the $360,000 of other overhead?",
+        "Where do completed jobs go from Work in Process?",
+        "Why isn't actual overhead debited to Work in Process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00082.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate direct from indirect materials.** $310,000 - $25,000 = $285,000 of direct materials go to Work in Process. The $25,000 goes to Manufacturing Overhead.\n2. **Separate direct from indirect labor.** The $440,000 for 22,000 direct labor hours goes to Work in Process. The $80,000 of indirect labor goes to Manufacturing Overhead.\n3. **Apply overhead.** 22,000 direct labor hours × $20 = $440,000, debited to Work in Process.\n4. **Add the debits.** $285,000 + $440,000 + $440,000 = $1,165,000.\n5. **Keep actual overhead out of this account.** Actual overhead, $25,000 + $80,000 + $360,000 = $465,000, sits in Manufacturing Overhead. Against the $440,000 applied, it leaves $25,000 underapplied.\n\nThe answer is $1,165,000.\n\nOn the exam, the phrase \"debit to Work in Process\" means traced costs plus applied overhead. Actual overhead never goes there directly.",
+      "followups": [
+        "How would Sun Bear close the $25,000 underapplied balance?",
+        "What if indirect labor had been $100,000?",
+        "Would a rush-order overtime premium go to Work in Process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00082.mcq-explain-choices": 1,
+    "MCQ-BAR-00082.mcq-concept": 1,
+    "MCQ-BAR-00082.mcq-steps": 1
+  }
+}

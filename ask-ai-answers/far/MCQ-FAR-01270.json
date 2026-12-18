@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01270",
+  "hash": "610b1c46d8e6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01270.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. Kodiak satisfies its obligation over time and measures progress with an output method, miles completed, so revenue follows the miles, not the costs or the billings.\n\n**$360,000.** This is the answer. Kodiak completed 12 of 30 miles, 40% of the work, and 40% × $900,000 = $360,000.\n\n**$380,000.** This recognizes revenue equal to the $380,000 of costs incurred. That is the fallback when progress cannot be reasonably measured and the costs are expected to be recovered. Kodiak can measure progress, by miles completed, so the fallback does not apply.\n\n**$456,000.** This uses the cost-to-cost input method: $380,000 ÷ $750,000 is about 50.7%, and that share of $900,000 is $456,000. Cost-to-cost is a valid method in general, but Kodiak has concluded that miles completed best depicts its performance, and it measures progress with that method.\n\n**$500,000.** This recognizes the amount billed. Billings follow the contract's schedule, not the work. They decide only the contract balance: here Kodiak billed $140,000 more than its revenue, a contract liability.\n\n| Method | Progress | Revenue |\n|---|---|---:|\n| Output: miles completed (used) | 12 ÷ 30 = 40% | $360,000 |\n| Input: cost-to-cost (not used) | $380,000 ÷ $750,000 | $456,000 |",
+      "followups": [
+        "Why might cost-to-cost and miles completed give different results?",
+        "What other output methods could Kodiak use?",
+        "How is the $140,000 contract liability reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01270.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests measuring progress on an obligation satisfied over time. When control passes to the customer as the work is done, revenue is recognized as the work progresses, and the entity needs a measure of how far along it is.\n\nThe rule: progress is measured with an output method or an input method, whichever best depicts the entity's performance. Output methods measure the value transferred to the customer, such as units delivered, milestones reached, or surveys of work performed. Input methods measure the entity's efforts, most often costs incurred relative to total expected costs. Billings measure neither.\n\nThe county controls its roads as Kodiak resurfaces them, so Kodiak recognizes revenue over time. It uses an output method, miles completed. By December 31, Year 1, it has finished 12 of 30 miles, so progress is 40%, and Year 1 revenue is 40% × $900,000 = $360,000. The $380,000 of costs incurred would give a different answer under cost-to-cost, but Kodiak has chosen the output method as the best depiction of its performance. The $500,000 billed exceeds revenue by $140,000, which is a contract liability.\n\nSee [Satisfaction Over Time](/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time).",
+      "followups": [
+        "Which over-time criterion does the road contract meet?",
+        "When would revenue equal the costs incurred on this contract?",
+        "How does a revised cost estimate affect cost-to-cost revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01270.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm over-time recognition.** The county controls the roads as the work is done.\n2. **Use the stated method.** Output method, miles completed.\n3. **Measure progress.** 12 ÷ 30 = 40%.\n4. **Compute revenue.** 40% × $900,000 = $360,000.\n5. **Set aside the other data.** Costs of $380,000 and estimated total costs of $750,000 would matter only under cost-to-cost. Billings of $500,000 decide the contract balance: $500,000 - $360,000 = $140,000 contract liability.\n\nRevenue is $360,000. On the exam, read which progress measure the entity uses before you touch the cost data.",
+      "followups": [
+        "What would Year 1 revenue be under cost-to-cost?",
+        "How are the costs of the work recognized each year?",
+        "What if 18 miles were done by the end of Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01270.mcq-explain-choices": 1,
+    "MCQ-FAR-01270.mcq-concept": 1,
+    "MCQ-FAR-01270.mcq-steps": 1
+  }
+}

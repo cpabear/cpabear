@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00430",
+  "hash": "793528ca298b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00430.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. Polar owes more fixed dollars than it holds: monetary liabilities of $2,900,000 exceed monetary assets of $1,500,000 by $1,400,000, and $1,400,000 × 5% = $70,000 of purchasing power gained.\n\n**($70,000).** The amount is right, but the direction is reversed. A company with net monetary liabilities gains during inflation, because it will repay its debts in dollars that buy less. A loss comes from holding more monetary assets than liabilities.\n\n**$10,000.** This treats inventory as a monetary asset. Monetary assets become $600,000 + $900,000 + $1,200,000 = $2,700,000, so net monetary liabilities shrink to $2,900,000 - $2,700,000 = $200,000, and $200,000 × 5% = $10,000. Inventory is a nonmonetary item: its price tends to rise with the general price level, so it is not part of the net monetary position.\n\n**$70,000.** This is the answer. Monetary assets are cash and receivables, $600,000 + $900,000 = $1,500,000. Monetary liabilities are the note and the payables, $2,500,000 + $400,000 = $2,900,000. The net monetary liabilities of $1,400,000 × 5% give a $70,000 gain.\n\n**$145,000.** This counts the gain on the liabilities, $2,900,000 × 5% = $145,000, but not the loss on the cash and receivables, $1,500,000 × 5% = $75,000. Netting the two gives $145,000 - $75,000 = $70,000.\n\nThe gain is an economic effect. Polar's GAAP financial statements, stated in nominal dollars, do not record it.",
+      "followups": [
+        "Why is inventory a nonmonetary item?",
+        "What if Polar's cash had been $2,000,000 higher?",
+        "Does deflation reverse this gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00430.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the net monetary position: how inflation helps or hurts a company depending on what it holds and what it owes in fixed dollars.\n\nThe idea: inflation erodes amounts fixed in dollars. A receivable collected after a year of 5% inflation brings in dollars that buy about 5% less than when the sale was made. A debt repaid after that year costs the borrower 5% less in purchasing power. Goods like inventory are different, because their prices tend to rise along with everything else.\n\nThe rule:\n\n| Monetary items (fixed in dollars) | Nonmonetary items |\n|---|---|\n| Cash, receivables, payables, most debt | Inventory, equipment, land |\n\nPurchasing power gain (loss) ≈ (monetary liabilities - monetary assets) × inflation rate. Net monetary liabilities gain in real terms during inflation; net monetary assets lose.\n\nFor Polar:\n\n| | Amount |\n|---|---:|\n| Monetary liabilities ($2,500,000 + $400,000) | $2,900,000 |\n| Less monetary assets ($600,000 + $900,000) | (1,500,000) |\n| Net monetary liabilities | $1,400,000 |\n| Purchasing power gain at 5% | $70,000 |\n\nThe $1,200,000 of inventory stays out of the computation. Polar owes more fixed dollars than it holds, so inflation works in its favor, which is why the answer is a $70,000 gain. GAAP statements in nominal dollars do not record it. See [Inflation and the Net Monetary Position](/bar/business-analysis-prospective/economic-and-market-influences#inflation-and-the-net-monetary-position).",
+      "followups": [
+        "Why does inflation benefit borrowers with fixed-rate debt?",
+        "Is equipment monetary or nonmonetary?",
+        "How would Kodiak Partners' example compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00430.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items.** Monetary: cash, accounts receivable, the note payable, and accounts payable. Nonmonetary: inventory, which is set aside.\n2. **Add the monetary assets.** $600,000 + $900,000 = $1,500,000.\n3. **Add the monetary liabilities.** $2,500,000 + $400,000 = $2,900,000.\n4. **Find the net position.** $2,900,000 - $1,500,000 = $1,400,000 of net monetary liabilities.\n5. **Apply the inflation rate.** $1,400,000 × 5% = $70,000.\n6. **Decide the direction.** Net monetary liabilities during inflation produce a gain.\n\nThe answer is a $70,000 gain.\n\nOn the exam, sort the items before you compute anything. Inventory is the usual trap: it is an asset, but not one fixed in dollars, so it stays out of the monetary assets.",
+      "followups": [
+        "What if inflation had been 3%?",
+        "What would the result be with net monetary assets?",
+        "Where would this gain appear in Polar's statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00430.mcq-explain-choices": 1,
+    "MCQ-BAR-00430.mcq-concept": 1,
+    "MCQ-BAR-00430.mcq-steps": 1
+  }
+}

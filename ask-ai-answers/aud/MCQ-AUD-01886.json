@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01886",
+  "hash": "2d6cbef277fe",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01886.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no; yes. The GAGAS report on internal control and compliance gives no opinion, while the single audit report on compliance gives an opinion for each major program.\n\n**No; no.** The first half is right, but the second is not. The report on compliance for each major program, issued under AU-C 935 and the Uniform Guidance, is where the single audit's compliance opinions appear: one for each major program.\n\n**No; yes.** This is right. The GAGAS report accompanies every Yellow Book financial statement audit and covers compliance that could have a direct and material effect on the financial statements, without an opinion. The major program report covers requirements that could have a direct and material effect on each major program and gives a separate opinion on each.\n\n**Yes; no.** This reverses the two reports. A candidate who remembers that one report has an opinion and the other does not, but not which, lands here. The report tied to the financial statement audit is the one without an opinion.\n\n**Yes; yes.** Only the major program report gives an opinion. The GAGAS report addresses compliance matters that affect the financial statements but does not express an opinion on compliance.\n\n| Report | Scope | Opinion? |\n|---|---|---|\n| GAGAS report on internal control and compliance | Matters affecting the financial statements | No |\n| Report on compliance for each major program | Each major program | Yes, one per program |\n\nGrizzly's two major programs therefore get two compliance opinions, in addition to the opinion on its financial statements.",
+      "followups": [
+        "Is materiality set for the statements or each program?",
+        "What amount of federal awards triggers a single audit?",
+        "Does the single audit also report on internal control over compliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01886.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between the two compliance reports in a single audit.\n\nThe idea: a Yellow Book financial statement audit always comes with a report on internal control and compliance, but that report is a by-product of the audit of the statements. A single audit adds a true compliance audit of the major federal programs, which ends in opinions. The two reports share a topic, compliance, but not their scope or their level of assurance.\n\nThe rule:\n\n- **GAGAS report on internal control over financial reporting and on compliance and other matters.** It covers compliance that could have a direct and material effect on the financial statements and gives no opinion.\n- **Report on compliance for each major program.** Under AU-C 935, GAGAS, and the Uniform Guidance, the auditor sets materiality for each major program, tests compliance with the requirements that could have a direct and material effect on it, and expresses a separate opinion on compliance for each, along with a report on internal control over compliance.\n\nApplied to Grizzly Foundation: it expended $3,000,000 of federal awards, well above the $1,000,000 single audit threshold, and has two major programs. The GAGAS report gives no opinion on compliance; the major program report gives one opinion for each of the two programs. So the pair is no; yes.\n\nSee [Compliance Audits of Government Programs (AU-C 935)](/aud/attestation-and-review-engagements/reporting-on-compliance#compliance-audits-of-government-programs-au-c-935).",
+      "followups": [
+        "What if Grizzly had material noncompliance in one program?",
+        "What steps does the auditor take in a compliance audit?",
+        "Does the auditor get written representations about compliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01886.mcq-explain-choices": 1,
+    "MCQ-AUD-01886.mcq-concept": 1
+  }
+}

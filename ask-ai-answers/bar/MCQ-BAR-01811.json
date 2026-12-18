@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01811",
+  "hash": "2f0dbe4b2a8b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01811.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,900,000. The amount due in more than one year is each long-term liability less its current portion, and the current portion counts only principal, or the amount expected to be paid, in the coming year.\n\n**$15,840,000.** This treats the full $260,000 of Year 3 lease payments as due within one year. The $60,000 of interest in those payments is not yet owed at year-end, so only the $200,000 principal portion of the lease liability is current.\n\n**$15,900,000.** This is the answer: $18,000,000 of long-term liabilities less $2,100,000 due within one year ($1,600,000 of bonds, $300,000 of claims, and $200,000 of lease principal).\n\n**$16,020,000.** This adds the $120,000 of accrued interest to the long-term liabilities. Interest accrued at year-end is reported separately, as accrued interest payable, and is not part of the bonds' balance.\n\n**$16,200,000.** This reports all $800,000 of claims as due in more than one year. For claims and compensated absences, the amount due within one year is the amount expected to be paid during the next year, here $300,000.\n\n| Liability | Total | Within one year | More than one year |\n|---|--:|--:|--:|\n| Bonds | $16,000,000 | $1,600,000 | $14,400,000 |\n| Claims | 800,000 | 300,000 | 500,000 |\n| Lease | 1,200,000 | 200,000 | 1,000,000 |\n| **Total** | **$18,000,000** | **$2,100,000** | **$15,900,000** |",
+      "followups": [
+        "Where is the $120,000 of accrued interest reported?",
+        "How is the current portion of compensated absences estimated?",
+        "Does the general fund report the bonds maturing in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01811.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a long-term liability is split on the face of the government-wide statement of net position. A liability with an average maturity of more than one year is reported in two parts: the amount due within one year and the amount due in more than one year. The current part is not simply next year's cash payments.\n\nThe rules by type: for bonds and notes, it is the principal due in the coming year; interest already accrued is reported separately as accrued interest payable, and interest for future periods is not yet a liability. For a lease, it is the principal portion of the next year's payments. For compensated absences and claims, it is the amount expected to be used or paid next year, estimated from experience.\n\nApplied to Grizzly: the current portion is $1,600,000 of bonds, $300,000 of claims, and $260,000 - $60,000 = $200,000 of lease principal, $2,100,000 in all. The three liabilities total $18,000,000, so $15,900,000 is due in more than one year. The $120,000 of accrued interest is its own line.\n\nSee [Amounts Due Within One Year](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#amounts-due-within-one-year).",
+      "followups": [
+        "Why isn't next year's lease interest a liability now?",
+        "How would compensated absences be split?",
+        "Does the general fund report the principal due next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01811.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the long-term liabilities.** $16,000,000 + $800,000 + $1,200,000 = $18,000,000.\n2. **Bonds due within one year.** Principal maturing in Year 3: $1,600,000.\n3. **Claims due within one year.** Expected to be paid in Year 3: $300,000.\n4. **Lease due within one year.** Principal only: $260,000 - $60,000 = $200,000.\n5. **Total current portion.** $1,600,000 + $300,000 + $200,000 = $2,100,000.\n6. **Due in more than one year.** $18,000,000 - $2,100,000 = $15,900,000.\n\nThe answer is $15,900,000. On the exam, take interest out of every scheduled payment before calling any of it current.",
+      "followups": [
+        "What amount is reported as due within one year?",
+        "Where does the accrued interest appear on the statement?",
+        "Would the general fund report any of these liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01811.mcq-explain-choices": 1,
+    "MCQ-BAR-01811.mcq-concept": 1,
+    "MCQ-BAR-01811.mcq-steps": 1
+  }
+}

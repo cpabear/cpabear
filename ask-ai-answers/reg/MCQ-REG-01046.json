@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01046",
+  "hash": "05eac4b936ce",
+  "answers": [
+    {
+      "id": "MCQ-REG-01046.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Noah moved in only 18 months before the sale. For the $500,000 exclusion on a joint return, either spouse may meet the ownership test, but both spouses must meet the use test, and the exclusion must not have been used in the 2 years before the sale.\n\n**Not reinvesting the proceeds.** The exclusion has no reinvestment requirement. If the tests are met, the gain is excluded whether the couple buys another home, rents, or spends the money some other way.\n\n**Only Mia on the title.** This does not matter. For the joint exclusion, the ownership test is met if either spouse owned the home for at least 2 of the 5 years before the sale, and Mia has owned it since 2016.\n\n**Noah's exclusion 3 years ago.** The exclusion is available once every 2 years. An exclusion claimed 3 years before this sale is outside that window, so it does not block the exclusion now.\n\n**Noah moving in 18 months before the sale.** This is the answer. Both spouses must have used the house as their principal residence for at least 2 of the 5 years before the sale. Eighteen months falls short, so Noah would fail the use test, and the couple could not exclude the full $500,000.\n\n| Requirement for $500,000 | Who must meet it | Effect of the fact |\n|---|---|---|\n| Ownership for 2 of 5 years | Either spouse | Mia's title alone is enough |\n| Use for 2 of 5 years | Both spouses | Noah's 18 months falls short |\n| Once every 2 years | Neither spouse excluded gain in the past 2 years | 3 years ago is fine |\n| Reinvesting the proceeds | Not required | No effect |",
+      "followups": [
+        "Must the 2 years of use be consecutive?",
+        "Could they claim a partial exclusion if they moved for work?",
+        "How is gain above the exclusion taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01046.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the requirements for the $500,000 exclusion on a joint return under §121. The idea: the exclusion rewards people who actually live in a home they own, so the Code tests both ownership and use, and it limits how often the exclusion can be claimed.\n\nThe rule: an individual may exclude up to $250,000 of gain on selling a principal residence if they owned the home and used it as a principal residence for at least 2 of the 5 years before the sale. The years of ownership and use need not be the same years or consecutive. On a joint return, the limit is $500,000 if either spouse meets the ownership test and both spouses meet the use test. The exclusion is available only once every 2 years. Nothing requires the sellers to buy another home.\n\nApplied to Mia and Noah: Mia's ownership since 2016 satisfies the ownership test for the couple, even with only her name on the title. Noah's exclusion 3 years ago is outside the 2-year window. Reinvestment is irrelevant. But if Noah had lived in the house for only 18 months, he would not meet the use test, and the couple would not qualify for the full $500,000 exclusion on their $560,000 gain.\n\nSee [Sale of a Principal Residence (§121)](/reg/property-transactions/gains-and-losses#sale-of-a-principal-residence-121).",
+      "followups": [
+        "When can a seller claim a partial exclusion?",
+        "Is a loss on selling a home deductible?",
+        "How does home office depreciation affect the exclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01046.mcq-explain-choices": 1,
+    "MCQ-REG-01046.mcq-concept": 1
+  }
+}

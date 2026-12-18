@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00077",
+  "hash": "19b212d5280a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00077.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $23,000: the $12,000 withheld, the $2,000 paid with the 2025 return, the $3,000 December estimate, and the $6,000 of property tax charged on December 31.\n\n**$17,000.** This leaves out the $6,000 of property tax charged to a credit card, treating it as paid when the card bill is paid in January. A charge made by December 31 is a 2026 payment.\n\n**$20,000.** This leaves out the $3,000 fourth-quarter estimate paid December 20. A December payment of the state estimate is deductible in the year paid when the taxpayer reasonably expects to owe the tax, and the stem says Iris does.\n\n**$21,000.** This leaves out the $2,000 balance paid with the 2025 state return. A cash-method taxpayer deducts state income tax in the year it is paid, whatever year it is for, so the April 15, 2026, payment counts in 2026.\n\n**$23,000.** This is the answer: $12,000 + $2,000 + $3,000 + $6,000 = $23,000, all paid in 2026 and well under the $40,400 cap. The $6,500 paid toward 2027 property tax is not deductible in 2026, because the county had not assessed the tax when Iris paid it.\n\nNo choice includes the $6,500, but it is the item most likely to be wrongly counted: paying property tax before it is assessed does not move the deduction into this year.",
+      "followups": [
+        "When would the $6,500 of property tax become deductible?",
+        "What if Iris's MAGI were above $505,000?",
+        "Is a December state estimate always deductible this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00077.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when state and local taxes are deductible for a cash-method itemizer. The basic rule is that taxes are deductible **when paid**, within the SALT cap ($40,400 for 2026). Two limits keep taxpayers from paying ahead freely:\n\n- **Property tax** is deductible only once assessed. A payment toward a tax the county has not yet assessed does not create a deduction.\n- A **fourth-quarter state estimate** paid in December is deductible this year only if the taxpayer reasonably expects to owe the tax.\n\nOtherwise, timing follows the cash method: withholding counts in the year withheld, a balance paid with last year's return counts in the year paid, and a credit card charge counts when made.\n\n| Payment | Deductible in 2026 |\n|---|---:|\n| State income tax withheld | $12,000 |\n| 2025 balance paid April 15, 2026 | 2,000 |\n| Fourth-quarter estimate paid December 20, tax expected to be owed | 3,000 |\n| 2026 property tax charged December 31 | 6,000 |\n| Toward 2027 property tax, not yet assessed | 0 |\n| Total | $23,000 |\n\nThe total is well under the cap, and Iris's MAGI is below the phase-down threshold, so all $23,000 is deductible. Because the cap stays above $40,000 through 2029, a December state payment can be worth making for a client who itemizes and has room under the cap. See [Timing Income and Deductions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions).",
+      "followups": [
+        "Why isn't the 2027 property tax payment deductible?",
+        "Does prepaying state taxes help in an AMT year?",
+        "What happens to these payments' value after 2029?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00077.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Withholding.** $12,000 withheld from 2026 wages: deductible in 2026.\n2. **The 2025 balance.** Paid April 15, 2026. State income tax is deductible when paid, whatever year it is for: $2,000.\n3. **The December estimate.** Paid December 20, 2026, and Iris reasonably expects to owe the tax: $3,000.\n4. **Property tax charged on the card.** Charged December 31, 2026, so paid in 2026: $6,000.\n5. **The payment toward 2027 property tax.** Not yet assessed, so not deductible in 2026: nothing.\n6. **Add and check the cap.** $12,000 + $2,000 + $3,000 + $6,000 = $23,000, under the $40,400 cap, with MAGI below the phase-down threshold.\n\nAnswer: $23,000.\n\nOn the exam, ask two things of each tax payment: was it paid this year, and was the tax assessed (or, for an estimate, reasonably expected to be owed) when paid?",
+      "followups": [
+        "What if the county had already assessed the 2027 tax?",
+        "How much more could Iris deduct before reaching the cap?",
+        "Would a January payment of the estimate count in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00077.mcq-explain-choices": 1,
+    "MCQ-TCP-00077.mcq-concept": 1,
+    "MCQ-TCP-00077.mcq-steps": 1
+  }
+}

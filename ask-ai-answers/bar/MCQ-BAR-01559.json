@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01559",
+  "hash": "e016d4ec1649",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01559.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,200,000. Equity investment at risk counts only equity that can absorb the entity's losses, so it excludes amounts the entity, or another party involved with it, gave to or financed for the equity investors.\n\n**$2,200,000.** This is the answer: Bear's $1,500,000, plus Polar's $900,000 less the $200,000 structuring fee Den paid it, plus nothing for Grizzly, whose $600,000 was lent by Kodiak, a party involved with Den.\n\n**$2,400,000.** This excludes Grizzly's units but leaves in the $200,000 fee. Den paid that fee to Polar at formation, so $200,000 of Polar's investment effectively came from Den itself and is not at risk. Fees and other payments from the entity to its investors are excluded.\n\n**$2,800,000.** This deducts the fee but keeps Grizzly's $600,000. The exclusion for financed equity is not limited to loans from the entity itself. Kodiak manages Den's warehouses, so it is a party involved with Den, and the equity it financed is excluded too.\n\n**$4,200,000.** This adds Bear's $2,000,000 subordinated loan to the $2,200,000. A subordinated loan is a variable interest and the kind of additional subordinated financial support the first VIE condition asks about, but it is debt, not equity.\n\n| Investor | Paid | Excluded | At risk |\n|---|---:|---:|---:|\n| Bear | $1,500,000 | $0 | $1,500,000 |\n| Polar | $900,000 | $200,000 fee | $700,000 |\n| Grizzly | $600,000 | $600,000 financed by Kodiak | $0 |\n| Total | $3,000,000 | $800,000 | $2,200,000 |\n\nAt about 7.3% of total assets, Den's equity at risk is below 10%, so it is presumed insufficient.",
+      "followups": [
+        "What if Grizzly had borrowed from an unrelated bank instead?",
+        "Can Den rebut the presumption that its equity is insufficient?",
+        "Does nonvoting preferred equity count as equity at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01559.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to measure equity investment at risk, the number behind the first VIE condition.\n\nThe idea: equity protects an entity's lenders only if the equity holders can actually lose it. If the entity hands money back to an investor, or someone involved with the entity lends the investor the money to buy its equity, that part of the equity is not really the investor's own money at risk.\n\nThe rule: equity investment at risk includes equity investments that participate significantly in profits and losses, voting or not. It excludes amounts the entity or another party involved with it provided to the equity investor, such as fees or other payments, and amounts financed for the investor, such as loans. Equity at risk below 10% of total assets is presumed insufficient unless the entity shows otherwise.\n\nApplied to Den:\n\n- Bear's $1,500,000 is fully at risk. Its $2,000,000 subordinated loan is debt, not equity.\n- Polar's $900,000 is at risk only to the extent of $700,000, because Den paid it a $200,000 structuring fee.\n- Grizzly's $600,000 is not at risk at all, because Kodiak, Den's manager, lent it the money.\n\nEquity at risk is $2,200,000, about 7.3% of Den's $30,000,000 of total assets, so Den's equity is presumed insufficient, and Den is presumed to be a VIE unless it can show otherwise.\n\nSee [Measuring Equity at Risk](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#measuring-equity-at-risk).",
+      "followups": [
+        "Is equity of 10% of total assets always enough?",
+        "How can an entity overcome the presumption of insufficient equity?",
+        "Why does a loan from the entity reduce equity at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01559.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each equity investment.** Bear $1,500,000, Polar $900,000, and Grizzly $600,000, a total of $3,000,000.\n2. **Leave out debt.** Bear's $2,000,000 subordinated loan is not equity, so it is not counted.\n3. **Subtract amounts the entity provided to investors.** Den paid Polar a $200,000 fee: $900,000 - $200,000 = $700,000.\n4. **Subtract equity financed by the entity or a party involved with it.** Kodiak, Den's manager, lent Grizzly all $600,000: $600,000 - $600,000 = $0.\n5. **Add what remains.** $1,500,000 + $700,000 + $0 = $2,200,000.\n6. **Compare with total assets.** $2,200,000 / $30,000,000 = about 7.3%, below 10%, so the equity is presumed insufficient.\n\nEquity investment at risk is $2,200,000. On the exam, ask of each dollar of equity whether it came from the investor's own pocket, with no help from the entity or anyone involved with it.",
+      "followups": [
+        "What if Den had paid Polar no fee?",
+        "Would the $2,200,000 be enough if total assets were $20,000,000?",
+        "What makes Kodiak a party involved with Den?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01559.mcq-explain-choices": 1,
+    "MCQ-BAR-01559.mcq-concept": 1,
+    "MCQ-BAR-01559.mcq-steps": 1
+  }
+}

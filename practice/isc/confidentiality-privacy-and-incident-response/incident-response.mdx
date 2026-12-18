@@ -1,0 +1,358 @@
+---
+uid: isc-incident-response-practice
+chapter: isc-incident-response
+title: Incident Response Practice Set
+sidebar_label: Incident Response
+description: Practice questions on incident response for the ISC section of the CPA exam, grouped by the sections of the Incident Response chapter.
+---
+
+These questions practice the [Incident Response](/isc/confidentiality-privacy-and-incident-response/incident-response) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## Security Events and Security Incidents {/* #security-events-and-security-incidents */}
+
+These questions test [Security Events and Security Incidents](/isc/confidentiality-privacy-and-incident-response/incident-response#security-events-and-security-incidents).
+
+<MultipleChoice id="MCQ-ISC-01100">
+
+Polar Inc.'s SOC 2® examination covers the security category. Polar's SIEM collects about 20,000 events a day, analyzes the anomalies among them, and records about 40 a day as security events. One of Polar's controls reads: "Each business day, a security analyst evaluates every security event the SIEM recorded against defined criteria, and any event that could cause, or has caused, Polar to fail to meet its objectives is declared a security incident." To which common criterion does this control most directly relate?
+
+- CC7.2
+  > CC7.2 covers monitoring systems for anomalies and analyzing them to find security events, which Polar's SIEM has already done. The analyst's control starts from those recorded events.
+- [o] CC7.3
+  > CC7.3 covers evaluating security events to find those that could cause, or have caused, the entity to miss its objectives, which are its security incidents. That is what the analyst's daily evaluation does.
+- CC7.4
+  > CC7.4 covers responding to identified incidents through a defined program that understands, contains, remediates, and communicates them. Polar's control ends where that response begins, when an incident is declared.
+- CC7.5
+  > CC7.5 covers recovering from identified incidents. Polar's control decides which events are incidents in the first place, long before any recovery.
+
+Four common criteria trace the path from anomaly to recovery. Under CC7.2 the entity monitors its systems for anomalies and analyzes them to find security events; under CC7.3 it evaluates those events to find the ones that could cause, or have caused, it to miss its objectives, which are its security incidents; under CC7.4 it responds to incidents through a defined incident response program; and under CC7.5 it recovers from them. Polar's control takes recorded security events, applies defined criteria, and declares incidents, so it relates most directly to CC7.3. The number of events the SIEM collects does not change which criterion the control addresses.
+
+</MultipleChoice>
+
+## Incidents and Breaches {/* #incidents-and-breaches */}
+
+These questions test [Incidents and Breaches](/isc/confidentiality-privacy-and-incident-response/incident-response#incidents-and-breaches).
+
+<MultipleChoice id="MCQ-ISC-01101">
+
+Grizzly Inc., a controller subject to the GDPR, records four security occurrences in the same quarter. In none of them did any data leave Grizzly's network. Which of them is a personal data breach under the GDPR?
+
+- A firewall blocks an attempt to reach the customer database
+  > The control worked, and no personal data was destroyed, lost, altered, disclosed, or accessed. A blocked attempt is a security event, not a breach.
+- A denial-of-service attack takes down a website with no personal data
+  > Knocking the website offline is an incident, because it impairs availability, but the GDPR's definition reaches only personal data, and the site held none.
+- [o] An attacker alters the bank details in 200 customers' records
+  > The GDPR's definition includes the unlawful alteration of personal data, a breach of integrity. Nothing needs to leave the network for that to be a personal data breach.
+- Ransomware encrypts a server that holds only product designs
+  > Grizzly has lost the use of the designs, so this is a security incident, but the server held no personal data, so it is not a personal data breach.
+
+Article 4(12) of the GDPR defines a personal data breach as a breach of security leading to the accidental or unlawful destruction, loss, alteration, unauthorized disclosure of, or access to, personal data. The definition reaches all three security properties, so an attacker who changes customers' bank details commits a breach of integrity even though nothing leaves the network. Every data breach is a security incident, but not every incident is a breach: the denial-of-service attack and the ransomware are incidents, yet neither touched personal data, and the blocked attempt compromised nothing at all. Grizzly must document the altered records as a breach and assess whether it must notify the supervisory authority.
+
+</MultipleChoice>
+
+## Cyber Insurance {/* #cyber-insurance */}
+
+These questions test [Cyber Insurance](/isc/confidentiality-privacy-and-incident-response/incident-response#cyber-insurance).
+
+<MultipleChoice id="MCQ-ISC-01102">
+
+Kodiak Corp.'s cyber insurance policy has first-party and third-party coverage and a \$3 million limit. After attackers steal the records of 8,000 customers, Kodiak incurs the following costs. Which of them would the policy pay under its third-party coverage?
+
+- Credit monitoring that Kodiak offers to the affected customers
+  > The customers benefit, but Kodiak chooses to offer the monitoring and pays for it, so it is one of Kodiak's own response costs, paid under first-party coverage.
+- Outside counsel's advice on which notice laws apply
+  > Legal advice to the insured during its response is a first-party cost, like forensics and notification. It is not a claim made against Kodiak.
+- Fees of the forensic firm that investigates the attack
+  > Forensic investigation is a standard first-party cost: Kodiak's own expense to learn what happened.
+- [o] Legal costs of defending a state regulator's investigation
+  > A regulator's investigation is a claim against Kodiak by an outside party, and regulatory defense costs are paid under third-party coverage, along with lawsuits and insurable fines.
+
+First-party coverage pays the insured's own losses: forensic investigation, legal advice, notifying affected people, credit monitoring, restoring data, business interruption, and crisis communications. Third-party coverage pays claims made by others: defending and settling lawsuits, regulatory defense costs, insurable regulatory fines, and payment card assessments. The test is who is making the demand, not who benefits. Credit monitoring helps the customers, but it is a cost Kodiak incurs in its own response. Defending the regulator's investigation answers a claim by an outside party, so it falls under third-party coverage. All of these payments remain subject to the \$3 million limit and any sub-limits.
+
+</MultipleChoice>
+
+## Retentions, Sub-limits, and Waiting Periods {/* #retentions-sub-limits-and-waiting-periods */}
+
+These questions test [Retentions, Sub-limits, and Waiting Periods](/isc/confidentiality-privacy-and-incident-response/incident-response#retentions-sub-limits-and-waiting-periods).
+
+<MultipleChoice id="MCQ-ISC-01103">
+
+Bear Co.'s cyber policy has a \$2 million limit and a \$60,000 retention on forensic and legal costs. Ransom payments, where lawful, are covered up to a \$200,000 sub-limit, and the retention does not apply to them. A ransomware attack encrypts Bear's file servers. Bear lawfully pays a \$350,000 ransom and incurs \$240,000 of forensic and legal costs. Bear's online store, whose lost income the policy covers after a 12-hour waiting period, stays up throughout. How much will the insurer pay in total?
+
+- [o] \$380,000
+  > The insurer pays the forensic and legal costs above the retention, \$240,000 - \$60,000 = \$180,000, and the ransom up to its sub-limit, \$200,000, for a total of \$380,000.
+- \$440,000
+  > This caps the ransom at its sub-limit but skips the \$60,000 retention, which Bear pays on its forensic and legal costs before coverage begins.
+- \$530,000
+  > This deducts the retention but pays the whole \$350,000 ransom. The \$200,000 sub-limit caps what the policy pays for ransom.
+- \$590,000
+  > This pays every dollar Bear spent, ignoring both the retention and the ransom sub-limit.
+
+The insurer pays the covered loss above the retention, up to the applicable sub-limit or limit. Forensic and legal costs: \$240,000 - \$60,000 retention = \$180,000. Ransom: \$350,000, capped at the \$200,000 sub-limit. Total: \$180,000 + \$200,000 = \$380,000, well within the \$2 million limit. Bear bears the \$60,000 retention and the \$150,000 of ransom above the sub-limit. The waiting period does not matter here, because the store lost no income.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-ISC-01104">
+
+Polar Inc.'s cyber policy has a \$1 million limit and a \$250,000 sub-limit for regulatory fines. After a breach of customer data, Polar's covered losses above the retention, not counting fines, come to \$900,000. A regulator then fines Polar \$300,000, and the fine is insurable. Polar's annual premium is \$45,000. How much will the insurer pay in total?
+
+- \$900,000
+  > This leaves the fine out entirely. The fine is insurable, and the policy covers fines up to the \$250,000 sub-limit, as long as the overall limit has room.
+- [o] \$1,000,000
+  > The losses and the capped fine come to \$900,000 + \$250,000 = \$1,150,000, but the \$1 million limit caps everything the policy pays.
+- \$1,150,000
+  > This caps the fine at its sub-limit but treats the sub-limit as coverage added on top of the \$1 million limit. A sub-limit sits inside the overall limit.
+- \$1,200,000
+  > This pays the full \$300,000 fine and ignores both caps: the \$250,000 sub-limit on fines and the \$1 million overall limit.
+
+A policy's limit is the ceiling on everything it pays. A sub-limit caps one kind of loss, such as regulatory fines, and it sits inside the overall limit rather than adding to it. The fine is capped first: \$300,000 is more than the \$250,000 sub-limit, so \$250,000 is covered. Then the total is capped: \$900,000 + \$250,000 = \$1,150,000, more than the \$1 million limit, so the insurer pays \$1,000,000. Polar bears the other \$200,000 (\$50,000 of the fine above the sub-limit and \$150,000 above the overall limit), plus its retention. The premium does not affect the payment.
+
+</MultipleChoice>
+
+## The Incident Response Plan {/* #the-incident-response-plan */}
+
+These questions test [The Incident Response Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan).
+
+<MultipleChoice id="MCQ-ISC-01105">
+
+A consultant reviews Kodiak Corp.'s incident response plan, which senior management approved last year. The plan defines what counts as an incident, names the response team, rates incidents by severity, sets out containment and recovery procedures, and lists every party to be told, inside and outside Kodiak, with how to reach each one. It sets no target response time for any severity level, however, and it does not record when any legally required notice is due. Which component should Kodiak add to the plan?
+
+- Communication
+  > The communication component sets who must be told and how, and Kodiak's plan already lists every party and how to reach it. What the plan lacks is when.
+- Classification and escalation
+  > This component rates incidents and sets when they are escalated, which Kodiak's severity ratings already cover. It does not set how fast each level must be handled.
+- Post-incident review
+  > Post-incident review captures lessons learned and updates the plan after an incident. It does not set response times or notice deadlines.
+- [o] Timelines
+  > The timelines component sets target response times for each severity level and the legal deadlines for notifications, the two things Kodiak's plan leaves out.
+
+The blueprint lists roles, responsibilities, methods, steps, and timelines as typical contents of an incident response plan. The timelines component holds the target response times for each severity level and the legal deadlines for notifications, such as the GDPR's 72 hours for notifying the supervisory authority and HIPAA's 60 days for notifying individuals. Without it, Kodiak's team knows whom to tell but not by when, and a deadline missed for lack of a written timeline can bring fines and put insurance coverage at risk. Management's approval does not fill the gap.
+
+</MultipleChoice>
+
+## Roles and Responsibilities {/* #roles-and-responsibilities */}
+
+These questions test [Roles and Responsibilities](/isc/confidentiality-privacy-and-incident-response/incident-response#roles-and-responsibilities).
+
+<MultipleChoice id="MCQ-ISC-01106">
+
+During a ransomware attack at Grizzly Inc., the response team lead reports that fully containing the attack would require taking Grizzly's online ordering system offline for two days, at a cost of about \$400,000 in lost sales. Legal counsel has already advised on notice duties, and the communications team has a customer message ready. Under a typical incident response plan, which role decides whether to take the ordering system offline?
+
+- Incident commander
+  > The incident commander has overall authority during the incident and decides on escalation and resources. Shutting down a business system is a major decision that the plan gives to executives.
+- Response team lead
+  > The team lead directs the technical response and, here, explains what containment requires. The decision to shut down a business system goes higher.
+- [o] Executive management
+  > Executives receive briefings during the incident and make the major decisions, such as shutting down a business system, weighing the lost sales against the risk.
+- Security and IT analysts
+  > Analysts investigate, contain, eradicate, and recover. They would carry out the shutdown, but they do not decide on it.
+
+An incident response plan assigns each role in advance. The incident commander holds overall authority during the incident and decides on escalation and resources, the response team lead directs the technical work, and the analysts carry it out. Executive management receives briefings and makes the major decisions, such as shutting down a business system. Taking the ordering system offline for two days trades about \$400,000 of sales against the risk of letting the attack spread, a business decision that belongs to executives, made with the team lead's technical advice and counsel's legal advice.
+
+</MultipleChoice>
+
+## Out-of-Band Communication {/* #out-of-band-communication */}
+
+These questions test [Out-of-Band Communication](/isc/confidentiality-privacy-and-incident-response/incident-response#out-of-band-communication).
+
+<MultipleChoice id="MCQ-ISC-01107">
+
+Polar Inc.'s incident response plan names an outside messaging service, reached on company mobile phones, as the backup channel if company email is down or compromised. When ransomware encrypts Polar's file servers and takes down its email and phone system, the team learns that the only copy of its contact list, with the numbers of executives, the insurer, and the forensic firm, was on one of the encrypted file shares. Polar tests its backups monthly. Which change to the plan would best prevent this problem?
+
+- [o] Keep the contact list in print and on team members' phones
+  > Copies that do not depend on internal systems can be reached when those systems are down, which is the point of out-of-band communication.
+- Move the contact list to a folder on the email server
+  > The email server went down with the rest of Polar's systems. A list stored there would have been just as far out of reach.
+- Add a second internal chat system as another backup channel
+  > An internal chat system depends on the same network the ransomware took down, so it is not out of band, and it does nothing about the missing contacts.
+- Restore the file share from backup before calling anyone
+  > Restoring may take days, and the team must reach executives, the insurer, and the forensic firm at once. The contact list must be reachable without the affected systems.
+
+Out-of-band communication uses channels that do not depend on the affected systems, such as mobile phones, a messaging service hosted outside the organization's network, or an outside conference line. A backup channel helps only if the team can reach the people it needs, so the plan should keep the contact list for the response team, executives, legal counsel, the insurer, and outside specialists where it can be reached when internal systems are down, such as in print and on team members' phones. Polar had the channel but not the contacts. A tabletop exercise that tested the switch to the backup channel would likely have exposed the gap, and monthly backup tests do not help, because the first calls cannot wait for a restore.
+
+</MultipleChoice>
+
+## Notification Deadlines the Plan Must Track {/* #notification-deadlines-the-plan-must-track */}
+
+These questions test [Notification Deadlines the Plan Must Track](/isc/confidentiality-privacy-and-incident-response/incident-response#notification-deadlines-the-plan-must-track).
+
+<MultipleChoice id="MCQ-ISC-01108">
+
+Polar Clinic, a covered entity under HIPAA, discovers a breach of unsecured protected health information affecting 1,400 patients: 700 who live in State A, 500 in State B, and 200 in State C. Polar will mail notices to all 1,400 patients within 30 days of discovery. When must Polar notify the Secretary of Health and Human Services (HHS), and in which states must it notify prominent media outlets, respectively?
+
+- Within 60 days after year-end; State A only
+  > The year-end log is only for breaches affecting fewer than 500 people. With 1,400 affected, HHS is told at the same time as the patients.
+- [o] With the patient notices; State A only
+  > A breach affecting 500 or more people goes to HHS at the same time as the individual notices, and media notice is needed only in a state with more than 500 affected residents.
+- With the patient notices; States A and B
+  > The HHS timing is right, but State B has exactly 500 affected residents, and media notice requires more than 500. The 500-or-more test is the one for HHS.
+- With the patient notices; all three states
+  > This applies the media rule to the breach's total. The test is more than 500 residents of one state, which only State A meets.
+
+HIPAA's notices depend on the breach's size. Affected individuals are notified without unreasonable delay and within 60 days of discovery. When 500 or more people are affected in total, HHS is notified at the same time as the individuals; smaller breaches go in a log reported within 60 days after the end of the calendar year. Media notice turns on the residents of one state: prominent media outlets there must be told when more than 500 of its residents are affected. Polar's 1,400 patients put HHS on the same schedule as the patients, and only State A, with 700, passes the media test. State B's 500 is not more than 500.
+
+</MultipleChoice>
+
+## When the HIPAA Clock Starts {/* #when-the-hipaa-clock-starts */}
+
+These questions test [When the HIPAA Clock Starts](/isc/confidentiality-privacy-and-incident-response/incident-response#when-the-hipaa-clock-starts).
+
+<MultipleChoice id="MCQ-ISC-01109">
+
+Polar Clinic, a covered entity under HIPAA, discovers on April 4 that an outsider stole the records of 900 patients, and its notices are ready to mail on April 20. That morning, a police detective tells Polar's privacy officer by phone that notifying the patients now would impede a criminal investigation. The detective never confirms the statement in writing. For how long may Polar delay the notices because of the detective's statement?
+
+- Not at all, since the statement was not in writing
+  > An oral statement also permits a delay. Without written confirmation, though, the delay has a fixed maximum.
+- Until the detective says the investigation is over
+  > The delay lasts only for the period a written statement specifies or, for an unconfirmed oral statement, a fixed maximum. It does not run until the investigation ends.
+- [o] Up to 30 days after the oral statement
+  > When a law enforcement official's statement is oral and not confirmed in writing, the covered entity may delay notice for up to 30 days after the statement.
+- Up to 60 days after the oral statement
+  > Sixty days is HIPAA's outer limit for notifying individuals after discovery. The delay for an unconfirmed oral statement is shorter.
+
+HIPAA requires notice without unreasonable delay and within 60 days of discovery, and the one permitted delay is at the request of law enforcement. When an official states that notice would impede a criminal investigation or damage national security, the entity delays for the period a written statement specifies, or for up to 30 days after an oral statement that is not confirmed in writing. The detective spoke on April 20 and never followed up in writing, so Polar may hold the notices for up to 30 days, until May 20, and should then send them. A written statement specifying a longer period would have allowed a longer delay.
+
+</MultipleChoice>
+
+## What the Notice to the Authority Contains {/* #what-the-notice-to-the-authority-contains */}
+
+These questions test [What the Notice to the Authority Contains](/isc/confidentiality-privacy-and-incident-response/incident-response#what-the-notice-to-the-authority-contains).
+
+<MultipleChoice id="MCQ-ISC-01110">
+
+Kingfisher Industries, a controller subject to the GDPR, became aware 40 hours ago that an attacker reached its customer database. The breach is likely to result in a risk to customers, but not a high risk. Kingfisher estimates that about 15,000 customers were affected but has not confirmed the count, and its forensic firm will not finish its report on how the attacker got in for three weeks. Kingfisher has a data protection officer. Which of the following must Kingfisher's notice to the supervisory authority contain, at a minimum?
+
+- [o] Contact details for its data protection officer
+  > Article 33(3) requires the name and contact details of the data protection officer or another contact point, along with the nature of the breach, its likely consequences, and the measures taken.
+- The forensic firm's final report on how the attacker got in
+  > The notice must describe the breach, but a controller that lacks the full facts may provide them in phases. A report due in three weeks is no reason to miss the 72 hours.
+- A confirmed count of every customer whose record was reached
+  > The notice gives the categories and approximate number of people and records concerned, where possible. Kingfisher's estimate of about 15,000 is enough for now.
+- A copy of the notice it will send to the affected customers
+  > Customers must be told only when the risk to them is high, which it is not here, and the minimum contents of the notice to the authority include no such copy.
+
+Article 33(3) lists the minimum contents of the notice to the supervisory authority: the nature of the breach, including, where possible, the categories and approximate number of people and records concerned; the name and contact details of the data protection officer or another contact point; the likely consequences; and the measures taken or proposed. Where the controller cannot provide everything at once, it may provide the information in phases without undue further delay. Kingfisher became aware 40 hours ago, so it should file within the remaining 32 hours with its estimate, its contact point, the likely consequences, and its measures so far, and follow up when the forensic report is done. Because the risk is not high, it need not tell the customers, but it must document the breach.
+
+</MultipleChoice>
+
+## Encrypted Data and the Duty to Notify {/* #encrypted-data-and-the-duty-to-notify */}
+
+These questions test [Encrypted Data and the Duty to Notify](/isc/confidentiality-privacy-and-incident-response/incident-response#encrypted-data-and-the-duty-to-notify).
+
+<MultipleChoice id="MCQ-ISC-01111">
+
+Polar Clinic, a covered entity under HIPAA, emails an unencrypted file holding the records of 40 patients to the wrong address at Kodiak Medical Group, a physician practice that is also a covered entity. Kodiak's privacy officer confirms in writing that the file was deleted without being opened. Polar documents a risk assessment that shows a low probability that the information was compromised. What does the HIPAA Breach Notification Rule require Polar to do?
+
+- Notify the 40 patients within 60 days, since the file was unencrypted
+  > Unencrypted information is unsecured, so the disclosure is presumed to be a breach, but a documented risk assessment showing a low probability of compromise overcomes the presumption.
+- Notify the 40 patients and HHS at the same time
+  > HHS is told at the same time as individuals only for a breach affecting 500 or more people, and this disclosure is not a breach at all.
+- Log the disclosure and report it to HHS after the year ends
+  > The year-end log is for breaches affecting fewer than 500 people. The risk assessment shows this disclosure is not a breach, so nothing is reported.
+- [o] Send no notices, and keep the risk assessment on file
+  > The documented risk assessment shows a low probability of compromise, so the disclosure is not a breach and no notices are due. The documentation supports that conclusion.
+
+HIPAA requires notice only for a breach of unsecured protected health information. Information encrypted as HHS guidance specifies is secured, but Polar's file was not encrypted, so it was unsecured, and an impermissible disclosure of unsecured information is presumed to be a breach. The presumption gives way when a documented risk assessment shows a low probability that the information was compromised. Polar's assessment, supported by Kodiak's written confirmation that the file was deleted unopened, shows that, so no notices are due to the patients, HHS, or the media. Had the file been encrypted as HHS specifies, with the key kept safe, the information would have been secured and outside the notice rule from the start.
+
+</MultipleChoice>
+
+## Phases of Incident Response {/* #phases-of-incident-response */}
+
+These questions test [Phases of Incident Response](/isc/confidentiality-privacy-and-incident-response/incident-response#phases-of-incident-response).
+
+<MultipleChoice id="MCQ-ISC-01112">
+
+Grizzly Inc.'s incident response plan follows the four phases of NIST SP 800-61 Revision 2. During Year 2, its response team took each of the following steps. Which step belongs to the containment, eradication, and recovery phase?
+
+- Running a tabletop exercise on a ransomware scenario
+  > Tabletop exercises ready the team before an incident occurs, so they belong to preparation.
+- Correlating alerts to set an incident's scope and severity
+  > Correlating events and determining scope and severity are how an incident is recognized and confirmed, which is detection and analysis.
+- [o] Checking a rebuilt server before returning it to service
+  > Recovery restores operations, and it includes verifying systems before they go back into service, the last step of this phase.
+- Adding a detection rule after the lessons-learned review
+  > Updating detection rules after a lessons-learned review is post-incident activity, even though it improves future detection.
+
+NIST SP 800-61 Revision 2 describes four phases. Preparation readies the organization before an incident: the plan, roles, tools, training, tabletop exercises, and arrangements with outside specialists and insurers. Detection and analysis recognizes and confirms an incident by monitoring alerts, analyzing logs, correlating events, and determining scope and severity. Containment, eradication, and recovery limits the damage, removes the threat, and restores operations: isolating systems, preserving evidence, removing malware, closing the vulnerability, restoring from clean backups, and verifying systems before returning them to service. Post-incident activity learns from the incident through a lessons-learned review, the incident report, and updates to the plan and detection rules. In Revision 3's terms, checking the rebuilt server falls under Recover.
+
+</MultipleChoice>
+
+## Preserving Evidence {/* #preserving-evidence */}
+
+These questions test [Preserving Evidence](/isc/confidentiality-privacy-and-incident-response/incident-response#preserving-evidence).
+
+<MultipleChoice id="MCQ-ISC-01113">
+
+Polar Inc.'s responder has disconnected a compromised file server from the network, captured its memory to an external drive, and then shut it down. Polar may need the server's disk as evidence in a lawsuit against a former contractor it suspects. The server was last backed up the night before the attack. What should be done with the disk before analysts examine it?
+
+- Have analysts open the files on the original disk
+  > Working on the original can change it and gives the other side grounds to argue that the evidence was altered. Analysts work on copies of an image instead.
+- [o] Make a bit-for-bit image and record its hash
+  > A forensic image is an exact copy of the disk. Analysts work on copies of it, and a matching hash later shows that the image has not changed since it was made.
+- Copy the affected files to a shared folder for review
+  > Copying selected files captures only those files, not an exact bit-for-bit copy of the whole disk, so it can miss what the attacker left elsewhere.
+- Restore the disk from the night-before backup
+  > Restoring overwrites the evidence before it is collected. Recovery comes after the evidence is preserved.
+
+Evidence is collected in order of volatility. Memory, the most fleeting, was captured before the shutdown. The disk comes next: the team makes a forensic image, an exact bit-for-bit copy, and records its hash. Analysts then work on copies of the image, never the original, and a hash that still matches later shows that the image has not changed since it was made. A chain-of-custody record follows the disk and the image from collection on. Restoring from backup and examining the original both put at risk the evidence Polar may need in court, and the age of the backup matters only for recovery.
+
+</MultipleChoice>
+
+## Testing Whether the Entity Followed Its Plan {/* #testing-whether-the-entity-followed-its-plan */}
+
+These questions test [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).
+
+<MultipleChoice id="MCQ-ISC-01114">
+
+A CPA is testing whether Kingfisher Industries followed its incident response plan in Year 2. The plan requires every incident to be rated with its severity criteria when it is logged. Inspecting the incident log, the CPA finds that 7 of 30 tickets have no severity rating and that two nearly identical phishing incidents were rated critical and low. Every notice required during the year went out on time. What is the most direct implication of this finding?
+
+- [o] Response priorities may be inconsistent
+  > Severity ratings set the speed of the response. Missing and inconsistent ratings mean that similar incidents may be handled with very different urgency.
+- The same weakness may be exploited again
+  > This is the implication of skipping the post-incident review, which leaves a weakness unfixed. The finding here is about classification.
+- Late notices may bring fines and lost coverage
+  > This follows from late or missing notifications, and Kingfisher's notices all went out on time.
+- Team members may not know their own roles
+  > That is what interviews would show if people could not describe their roles, and it means the plan exists on paper only. The log shows a classification problem instead.
+
+Testing whether an entity followed its plan starts with inspecting the incident log and tickets to confirm that incidents were recorded and classified as the plan requires. The severity rating sets how fast the response must be and who is told, so incidents that are not rated, or similar incidents rated very differently, mean that response priorities are inconsistent: a critical incident could wait in a queue meant for minor ones. The CPA reports the exceptions and considers whether the unrated incidents still received the response their severity called for. Timely notices do not cure the classification problem.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-ISC-01115">
+
+Bear Co.'s incident response plan requires the incident commander to notify Bear's cyber insurer within 24 hours after a critical incident is declared. Bear's policy, however, requires notice within 12 hours. A CPA testing Bear's Year 2 response traces all three critical incidents and finds that the insurer was told 18, 20, and 22 hours after each was declared. The insurer has paid every claim so far. What should the CPA report?
+
+- No exception, since every notice met the plan's 24-hour target
+  > Bear followed its plan, but a plan whose timeline is looser than the policy's produces late notice. Meeting a flawed target does not make the plan sound.
+- An operating deviation, since each notice came after the policy's 12 hours
+  > An operating deviation is a failure to do what the plan requires, and each notice met the plan's 24 hours. The problem lies in the plan itself.
+- [o] A design deficiency, since the plan does not reflect the policy
+  > The plan's 24-hour timeline does not reflect the policy's 12-hour notice requirement, so Bear can follow its plan exactly and still give the insurer late notice.
+- No exception, since the insurer has paid every claim so far
+  > Late notice can jeopardize coverage on a future claim. The insurer's past payments do not show that the plan meets the policy's terms.
+
+Testing whether an entity followed its plan compares what happened with what the plan required, and the CPA also reports flaws in the plan itself. A missed target is an operating deviation, and a gap in the plan that lets a failure recur is a design deficiency. Bear met its plan's 24-hour target every time, so there is no operating deviation. But the plan's timelines should reflect every deadline Bear must meet, including the policy's notice requirement, and because the plan allows 24 hours where the policy allows 12, following the plan produces late notice, which can jeopardize coverage. That is a design deficiency, and the fix is to bring the plan's timeline within the policy's 12 hours.
+
+</MultipleChoice>
+
+## When No Incident Occurred {/* #when-no-incident-occurred */}
+
+These questions test [When No Incident Occurred](/isc/confidentiality-privacy-and-incident-response/incident-response#when-no-incident-occurred).
+
+<MultipleChoice id="MCQ-ISC-01116">
+
+Kodiak Corp. had no security incidents during the period of its SOC 2® Type 2 examination, January 1 to December 31, Year 2. The service auditor traced the SIEM's qualifying alerts to closed tickets and confirmed that none met Kodiak's incident criteria. Which of the following controls can the service auditor still test for operating effectiveness for the period?
+
+- Containing each critical incident within two hours of its declaration
+  > This control operates only when a critical incident occurs. With none in the period, it had no occasion to operate and cannot be tested.
+- Notifying affected customers within 72 hours of a critical incident
+  > Notice is triggered by an incident, and there was none. The auditor reports that the control was not tested, which is not a deviation.
+- Holding a lessons-learned review within 30 days after each incident
+  > A post-incident review follows an incident, so with no incidents there is no review to inspect.
+- [o] Running the annual tabletop exercise of the response plan
+  > A tabletop exercise runs on a schedule whether or not an incident occurs, so the auditor can inspect the year's exercise and its results.
+
+Testing a response requires incidents to test. Controls that operate only when an incident occurs, such as containment, customer notice, and the post-incident review, had no occasion to operate, so the service auditor cannot test their operating effectiveness. That is not a deviation: the description of tests and results says that no incidents occurred and that those controls were therefore not tested. The auditor first confirms that the empty log is complete by starting from the source, as Kodiak's auditor did with the SIEM alerts, and then tests the related controls that did operate during the period, such as daily monitoring of alerts, the annual review and approval of the plan, and the tabletop exercise.
+
+</MultipleChoice>

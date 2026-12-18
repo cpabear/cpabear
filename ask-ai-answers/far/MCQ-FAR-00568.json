@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00568",
+  "hash": "02af16d5554d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00568.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. A finance lease produces no investing cash flows here: obtaining the ROU asset involves no cash, and each payment is split between operating and financing activities.\n\n**$0.** This is the answer. Bear's $25,000 payment includes interest of $88,649 × 5% = $4,432, an operating outflow, and principal of $25,000 - $4,432 = $20,568, a financing outflow. The ROU asset was obtained in exchange for a lease liability, a noncash transaction that is disclosed, not reported as a cash flow.\n\n**$20,568.** This is the principal part of the payment. Repaying the lease liability is repaying a financing obligation, so it is a financing outflow, not an investing one.\n\n**$25,000.** This treats the whole payment as a purchase of equipment. A finance lease payment is split: $4,432 of interest in operating activities and $20,568 of principal in financing activities.\n\n**$88,649.** This treats obtaining the ROU asset as a cash purchase. No cash changed hands at commencement; Bear took on a lease liability instead. The transaction appears only in the disclosure of ROU assets obtained in exchange for new lease liabilities.\n\nStraight-line amortization of the ROU asset is a noncash expense, so it is not a cash flow either.",
+      "followups": [
+        "How would an operating lease payment be classified?",
+        "How is the Year 2 payment split?",
+        "What does the noncash disclosure report for this lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00568.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where a finance lease shows up in the statement of cash flows. A finance lease is accounted for as if the lessee borrowed money to buy the right to use an asset, but no cash moves at commencement: the lessor provides the asset and the lessee takes on a liability.\n\n| Item | Classification |\n|---|---|\n| Interest part of each payment | Operating activities |\n| Principal part of each payment | Financing activities |\n| Obtaining the ROU asset for a lease liability | Noncash; disclosed, not a cash flow |\n\nAn operating lease, by contrast, reports the whole payment in operating activities.\n\nBear's Year 1 payment:\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 4,432\nDr. Lease liability[l] 20,568\nCr. Cash[a] 25,000\n```\n\nThe $4,432 of interest is an operating outflow and the $20,568 of principal is a financing outflow. Nothing goes to investing activities, because Bear never paid cash to acquire the asset. That is why the answer is $0. See [Comparison: Operating vs. Finance Lease](/far/special-topics-and-transactions/lease-accounting#comparison-operating-vs-finance-lease).",
+      "followups": [
+        "Is amortization of the ROU asset a cash flow?",
+        "What would operating outflows be under an operating lease?",
+        "What is Bear's Year 1 amortization of the ROU asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00568.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Commencement.** Bear records the ROU asset and the lease liability at $88,649. No cash moves, so nothing is a cash flow; the transaction goes in the noncash disclosure.\n2. **Split the Year 1 payment.** Interest: $88,649 × 5% = $4,432. Principal: $25,000 - $4,432 = $20,568.\n3. **Classify each part.** Interest is an operating outflow, $4,432. Principal is a financing outflow, $20,568.\n4. **Amortization.** Amortization of the ROU asset is a noncash expense, so it is not a cash flow.\n5. **Total investing outflows.** Nothing falls in investing activities: $0.\n\nInvesting outflows related to the lease are $0.\n\nOn the exam, check a finance lease against all three sections in turn: interest in operating, principal in financing, and the asset itself in the noncash disclosure.",
+      "followups": [
+        "What is the lease liability at the end of Year 1?",
+        "What is Bear's total Year 1 expense on the lease?",
+        "Where would a cash purchase of the equipment go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00568.mcq-explain-choices": 1,
+    "MCQ-FAR-00568.mcq-concept": 1,
+    "MCQ-FAR-00568.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01258",
+  "hash": "d4f2ac88f78c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01258.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Treat independence as impaired and decline or end the audit.\" The conceptual framework's last step applies when no safeguard can eliminate a threat or reduce it to an acceptable level: the member declines or ends the service, and for an attest client that means independence is impaired.\n\n**Document the threat and its evaluation, then continue.** Documenting the evaluation is good practice, but it is not a safeguard. Writing down a threat that remains at an unacceptable level does not reduce it.\n\n**Continue, since the audit committee accepts the relationship.** The framework measures an acceptable level against what a reasonable and informed third party, weighing all the facts, would likely conclude. The client's comfort is not that test. Safeguards applied by the client can count, but the firm has already found that no available safeguard works.\n\n**Disclose the threat in the firm's report and continue.** A report that discloses a lack of independence belongs to compilations, which may be performed without independence. An audit requires independence, so no disclosure lets the firm go on.\n\n**Treat independence as impaired and decline or end the audit.** This is the answer. The firm has worked through the steps: it identified the threat, judged it significant, and found no safeguard that would reduce it to an acceptable level. All that is left is to decline or end the engagement.\n\nThe order of the framework matters too. Because no rule or interpretation addresses this relationship, the firm was right to use the framework at all. Had a specific rule prohibited the relationship, independence would have been impaired without any weighing of safeguards.",
+      "followups": [
+        "Who can apply safeguards under the framework?",
+        "When does a specific rule override the framework?",
+        "What makes a threat at an acceptable level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01258.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the conceptual framework ends when safeguards fail.\n\nThe idea: no list of rules can foresee every relationship, so the Code gives members a method for the gaps. The method weighs a threat, tries to fix it, and stops the service if it cannot be fixed.\n\nThe rule: when a relationship or circumstance is not addressed by a specific rule or interpretation, the member:\n\n1. identifies threats to compliance, here threats to independence;\n2. evaluates their significance, asking whether a reasonable and informed third party, weighing all the facts, would likely conclude that compliance is not compromised;\n3. identifies and applies safeguards, created by the profession or law, applied by the client, or applied by the firm, to eliminate the threats or reduce them to an acceptable level; and\n4. declines or ends the service if no safeguard works. For an attest client, independence is impaired.\n\nApplied here: no rule addresses the relationship between Grizzly and the firm, so the framework applies. The firm identified a threat, judged it significant, and found that neither a new engagement partner nor a second partner review would bring it to an acceptable level. That is step 4. The audit committee's comfort is not the reasonable third party's view, documentation is not a safeguard, and an audit cannot go ahead with a disclosed lack of independence. The firm must decline or end the audit.\n\nThe four steps and an example are in [The Conceptual Framework Approach](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-conceptual-framework-approach).",
+      "followups": [
+        "Can a client-applied safeguard ever reduce a threat?",
+        "Is there a framework for members in business?",
+        "Can safeguards rescue a relationship a rule prohibits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01258.mcq-explain-choices": 1,
+    "MCQ-AUD-01258.mcq-concept": 1
+  }
+}

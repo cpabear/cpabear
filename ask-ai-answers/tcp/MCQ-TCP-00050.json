@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00050",
+  "hash": "aa2082aea172",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00050.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,900. Starting in 2026, only 90% of wagering losses are deductible, and only up to wagering gains.\n\n**$0.** This treats wagering losses as a miscellaneous itemized deduction subject to the 2% floor, which is permanently eliminated. Wagering losses are a separate itemized deduction that remains allowed.\n\n**$18,000.** This applies 90% to the $20,000 of winnings: 90% × $20,000 = $18,000. The 90% applies to the losses, and the result is then limited to the winnings.\n\n**$18,900.** This is the answer. 90% × $21,000 = $18,900, which is less than the $20,000 of winnings, so the winnings limit does not bind.\n\n**$20,000.** This applies the rule through 2025, which allowed losses in full up to the winnings, so the $21,000 of losses would have been capped at $20,000. Starting in 2026, only 90% of losses count.\n\nJordan includes the full $20,000 of winnings in gross income. So although Jordan lost $1,000 overall, $20,000 - $18,900 = $1,100 of net gambling income is taxed.",
+      "followups": [
+        "What if Jordan's losses had been $30,000?",
+        "What if Jordan took the standard deduction instead?",
+        "Which other itemized deductions changed starting in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00050.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the wagering loss deduction as OBBBA changed it, starting in 2026.\n\nThe idea: gambling winnings are fully taxable, and losses are deductible only as an itemized deduction and only against winnings. OBBBA added a haircut: only 90% of losses count. A gambler who breaks even, or even comes out a little behind, can now owe tax on net income that was never earned.\n\nThe rule, in order:\n\n1. Include all wagering winnings in gross income.\n2. Take 90% of wagering losses.\n3. Deduct that amount, but no more than the winnings, as an itemized deduction.\n\n| Jordan | Rule through 2025 | Starting in 2026 |\n|---|---:|---:|\n| Winnings included in income | $20,000 | $20,000 |\n| Losses counted | 21,000 | 18,900 |\n| Deduction, limited to winnings | 20,000 | 18,900 |\n| Net gambling income taxed | $0 | $1,100 |\n\nUnder the 2026 rule, losses counted are 90% × $21,000 = $18,900, which is under the $20,000 of winnings.\n\nWagering losses are not a miscellaneous itemized deduction, so the permanent repeal of deductions subject to the 2% floor does not touch them. See [Itemized Deductions](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#itemized-deductions).",
+      "followups": [
+        "How are miscellaneous itemized deductions treated now?",
+        "What if Jordan's winnings were only $15,000?",
+        "Does the 90% haircut apply to a 2025 return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00050.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the rules that apply.** Jordan is not a professional gambler and itemizes, so the losses are an itemized deduction, and the year is 2026, so the 90% rule applies.\n2. **Include the winnings.** $20,000 in gross income.\n3. **Apply the 90% rule to the losses.** 90% × $21,000 = $18,900.\n4. **Limit to the winnings.** $18,900 is less than $20,000, so the limit does not bind.\n5. **Deduct as an itemized deduction.** $18,900.\n6. **See the result.** Net gambling income taxed: $20,000 - $18,900 = $1,100, even though Jordan lost $1,000 overall.\n\nAnswer: $18,900.\n\nOrder matters: take 90% of the losses first, then cap the result at the winnings, not the other way around.",
+      "followups": [
+        "What if Jordan's losses were only $10,000?",
+        "Can Jordan's unused losses offset other income?",
+        "What if Jordan's losses were $25,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00050.mcq-explain-choices": 1,
+    "MCQ-TCP-00050.mcq-concept": 1,
+    "MCQ-TCP-00050.mcq-steps": 1
+  }
+}

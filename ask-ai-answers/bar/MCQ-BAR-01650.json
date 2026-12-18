@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01650",
+  "hash": "0d2e12a80b73",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01650.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,905,000. Deductions are benefits paid and administrative expenses, and a defaulted participant loan treated as a distribution is a benefit paid.\n\n**$1,860,000.** This leaves out the $45,000 of defaulted loans: $1,800,000 + $60,000. While a loan is in good standing, the participant owes it back to the plan. Once it defaults and the plan document treats the unpaid balance as a distribution, nothing is owed back, so the plan removes it from notes receivable and reports it as a benefit paid.\n\n**$1,905,000.** This is the answer: benefits paid of $1,800,000 + $45,000 = $1,845,000, plus $60,000 of administrative expenses.\n\n**$1,930,000.** This also deducts the $25,000 of forfeitures. A participant who leaves before vesting forfeits the nonvested part of the account, but that money does not leave the plan. It stays in net assets until the plan uses it, so a forfeiture is neither an addition nor a deduction.\n\n**$2,205,000.** This also deducts the $300,000 of new loans. Making a loan moves money from investments to notes receivable from participants. The participant owes it back, so net assets do not change, and the loan is not a deduction.\n\n| Item | Deduction? | Amount |\n|---|---|---|\n| Benefits paid in cash | Yes | $1,800,000 |\n| Defaulted loans treated as distributions | Yes, as benefits paid | 45,000 |\n| Administrative expenses | Yes | 60,000 |\n| New loans | No | 0 |\n| Forfeitures | No | 0 |\n| Total deductions | | $1,905,000 |",
+      "followups": [
+        "How do defaulted loans change notes receivable from participants?",
+        "Is interest on participant loans an addition?",
+        "What happens to forfeited balances after a participant leaves?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01650.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how participant loans in default are reported, and why a default, unlike a new loan, changes net assets.\n\nThe idea: a participant loan is money the participant owes back to the plan, usually repaid through payroll deductions. Making the loan or collecting a repayment only moves money between investments and notes receivable. If the participant stops paying, often after leaving the employer, the loan defaults, and the money is no longer coming back. It has become part of the participant's benefit.\n\nThe rule: when a loan defaults under the terms of the plan document, the plan treats the unpaid balance as a distribution, often called a deemed distribution. It removes the balance from notes receivable from participants and reports it as a benefit paid, a deduction. New loans and principal repayments are neither additions nor deductions, and forfeitures stay in the plan, so they are not deductions either.\n\nApplied here: benefits paid are the $1,800,000 paid in cash plus the $45,000 of defaulted loans, or $1,845,000. Adding $60,000 of administrative expenses gives total deductions of $1,905,000. The $300,000 of new loans only changes the mix of the plan's assets, and the $25,000 of forfeitures stays in net assets, so neither is deducted.\n\nThe chapter works an example in [Participant Loans in Default](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#participant-loans-in-default).",
+      "followups": [
+        "How are participant loans measured on the statement of net assets?",
+        "Why don't loan repayments count as additions?",
+        "Where is interest on participant loans reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01650.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash benefits paid.** $1,800,000.\n2. **Add defaulted loans treated as distributions.** They leave notes receivable and become benefits paid: $1,800,000 + $45,000 = $1,845,000.\n3. **Add administrative expenses.** $1,845,000 + $60,000 = $1,905,000.\n4. **Leave out new loans.** The $300,000 moves money from investments to notes receivable, with no change in net assets.\n5. **Leave out forfeitures.** The $25,000 stays in the plan, so it is not a deduction.\n\nTotal deductions are $1,905,000. On the exam, ask of each item whether money left the plan for good: only those items are deductions.",
+      "followups": [
+        "How would these defaults change notes receivable at year-end?",
+        "How would a repayment of loan principal be reported?",
+        "Which items would be additions for this plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01650.mcq-explain-choices": 1,
+    "MCQ-BAR-01650.mcq-concept": 1,
+    "MCQ-BAR-01650.mcq-steps": 1
+  }
+}

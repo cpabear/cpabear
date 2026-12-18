@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01029",
+  "hash": "113459f26482",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01029.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is loss from discontinued operations. The expense disaggregation note breaks out its categories for each relevant expense caption: any expense caption on the face of the income statement, within continuing operations, that contains one of the required categories.\n\n**Cost of goods sold.** This caption is within continuing operations and contains employee compensation, so it is a relevant expense caption. Grizzly discloses the employee compensation in it, along with any inventory purchases and depreciation it contains.\n\n**Research and development expense.** Same reasoning: it is an expense caption within continuing operations that includes employee compensation. Any caption on the face qualifies, not only cost of sales and selling, general, and administrative expenses.\n\n**Selling, general, and administrative expenses.** This is a relevant expense caption too. Grizzly also has a separate requirement here: it must disclose total selling expenses and, in annual periods, how it defines them.\n\n**Loss from discontinued operations.** This is the answer. The loss from discontinued operations is reported below income from continuing operations, net of tax. A relevant expense caption must be within continuing operations, so the compensation inside the discontinued division's results is not broken out.\n\nThe five categories broken out of each relevant expense caption:\n\n1. Purchases of inventory\n2. Employee compensation\n3. Depreciation\n4. Intangible asset amortization\n5. Depreciation, depletion, and amortization in oil- and gas-producing activities (or other depletion expense)",
+      "followups": [
+        "Does the face of the income statement change under these rules?",
+        "Which entities must provide the expense disaggregation disclosures?",
+        "What happens to amounts in a caption not broken out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01029.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the scope of the expense disaggregation disclosures: which captions the tabular note covers.\n\nThe idea: most companies present expenses by function, such as cost of sales and selling, general, and administrative expenses, and investors want to know what is inside those captions. The new disclosures answer that in the notes, without changing the face of the income statement.\n\nThe rule: a public business entity discloses, in a tabular note, the amounts of purchases of inventory, employee compensation, depreciation, intangible asset amortization, and depletion included in each **relevant expense caption**. A relevant expense caption is any expense caption on the face of the income statement, within continuing operations, that contains one of those categories. The table also describes qualitatively what is not broken out, and the entity discloses its total selling expenses and, annually, how it defines them.\n\nApplied to Grizzly: cost of goods sold, research and development expense, and selling, general, and administrative expenses are all within continuing operations and contain employee compensation, so each is a relevant expense caption. The loss from discontinued operations sits below income from continuing operations, so it is outside the definition, and its employee compensation is not broken out.\n\nSee [Expense Disaggregation Disclosures (ASU 2024-03)](/far/financial-statement-presentation/income-statement#expense-disaggregation-disclosures-asu-2024-03).",
+      "followups": [
+        "Do private companies have to provide these disclosures?",
+        "When does a calendar-year company first include them?",
+        "Must Grizzly explain how it defines selling expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01029.mcq-explain-choices": 1,
+    "MCQ-FAR-01029.mcq-concept": 1,
+    "MCQ-FAR-01029.mcq-remember": 1
+  }
+}

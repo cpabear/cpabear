@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01207",
+  "hash": "3ea0efbaef34",
+  "answers": [
+    {
+      "id": "MCQ-REG-01207.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,100. Unemployment compensation is fully taxable, and a state income tax refund is taxable under the tax benefit rule to the extent the earlier deduction reduced tax. Jade's itemized deductions beat her standard deduction by far more than the refund, so all of it is income.\n\n**$3,000.** This is the draft's figure, which excludes the refund as if Jade had taken the standard deduction in 2025. She itemized, and her $24,000 of itemized deductions exceeded the $15,750 standard deduction by $8,250, so the state tax deduction reduced her tax by more than the $1,100 refunded.\n\n**$3,800.** This includes the refund but reports the unemployment compensation net of the $300 withheld: $3,000 - $300 + $1,100. Box 1 is the full amount paid, which already includes the tax withheld, and the $300 is a payment credited against her tax.\n\n**$4,100.** This is the answer: the $3,000 of unemployment compensation plus the whole $1,100 refund. The taxable part of the refund is the lesser of the refund or the excess of itemized deductions over the standard deduction, and $1,100 is less than $8,250.\n\n**$4,400.** This adds the $300 in box 4 as if it were more income. Federal income tax withheld came out of the $3,000 in box 1, so counting it again overstates income by $300.\n\nThe $6,000 of state and local taxes was well below the SALT cap, so the cap does not limit the benefit Jade received. Before entering box 2, the reviewer needs the prior year's return to see whether, and by how much, the taxpayer itemized.",
+      "followups": [
+        "What if Jade's itemized deductions had been $16,000?",
+        "Where does the $300 withheld go on the return?",
+        "Is unemployment compensation ever excluded from income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01207.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the income from Form 1099-G, especially when a state income tax refund is taxable.\n\nThe idea: a refund of state income tax is income only if the taxpayer got a federal tax benefit from deducting that tax in the earlier year. A taxpayer who took the standard deduction got no benefit, so the refund is not income. A taxpayer who itemized got a benefit only to the extent the itemized deductions beat the standard deduction.\n\nThe rule: box 1, unemployment compensation, is fully taxable on Schedule 1. Box 2, a state or local income tax refund, is taxable under the tax benefit rule: not at all after a year with the standard deduction, and otherwise up to the lesser of the refund or the excess of the earlier year's itemized deductions over the standard deduction. Box 4, federal income tax withheld, is a payment, and box 1 already includes it.\n\nApplied to Jade: the $3,000 of unemployment compensation is income in full. In 2025 she itemized $24,000 against a $15,750 standard deduction, an $8,250 benefit, more than the $1,100 refund, so the whole refund is income. Total income from the form is $4,100, and the $300 withheld is credited against her 2026 tax.\n\nSee [Unemployment and Tax Refunds on Form 1099-G](/reg/taxation-of-individuals/how-to-review-form-1040#unemployment-and-tax-refunds-on-form-1099-g).",
+      "followups": [
+        "What if Jade had taken the standard deduction for 2025?",
+        "How would a smaller itemizing benefit change the taxable refund?",
+        "Why does box 4 not add to Jade's income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01207.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take box 1 in full.** Unemployment compensation is fully taxable: $3,000.\n2. **Find the 2025 tax benefit.** Itemized deductions $24,000 - standard deduction $15,750 = $8,250.\n3. **Find the taxable refund.** The lesser of the $1,100 refund or the $8,250 benefit: $1,100.\n4. **Leave box 4 out of income.** The $300 withheld is part of box 1 and is a payment on the return.\n5. **Add.** $3,000 + $1,100 = $4,100.\n\nGross income from the form is $4,100. On the exam, pull the prior year's itemized and standard deductions before you decide how much of a state refund is taxable.",
+      "followups": [
+        "What if the refund had been $9,000?",
+        "What if Jade's 2025 itemized deductions were $16,500?",
+        "How is the $300 withheld reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01207.mcq-explain-choices": 1,
+    "MCQ-REG-01207.mcq-concept": 1,
+    "MCQ-REG-01207.mcq-steps": 1
+  }
+}

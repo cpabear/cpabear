@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00970",
+  "hash": "bf81c24b6007",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00970.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Net position rose $1,000,000, mainly because new construction raised property tax revenue.\" The government-wide analysis must explain why the government's financial position and results changed, not merely restate the amounts.\n\n**Net position of governmental activities increased $1,000,000, or 1.8%, over the prior year.** The numbers are right: $56,000,000 - $55,000,000 = $1,000,000, and $1,000,000 ÷ $55,000,000 ≈ 1.8%. But the sentence only restates what the financial summary already shows. GASB 103 stresses that the analysis must say why balances changed, not just by how much.\n\n**The City's careful stewardship produced another outstanding year for all of its residents.** This is promotional and gives no facts. MD&A must be objective and factual, and it must name the actual causes of the change.\n\n**Net position should increase again next year as the local economy continues to expand.** This is a forecast. MD&A is based on currently known facts, decisions, or conditions, not predictions of future results.\n\n**Net position rose $1,000,000, mainly because new construction raised property tax revenue.** This is the answer. It states the change and explains its main cause with a fact a reader may not know: new construction added to the tax base, so property tax revenue rose $500,000. That is what the government-wide analysis calls for.",
+      "followups": [
+        "What else should the government-wide analysis mention?",
+        "How does the major fund analysis differ from this?",
+        "Where would next year's expected tax changes go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00970.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the detailed analyses section of MD&A must do: explain causes, not repeat numbers.\n\nThe idea: the financial summary already shows how much net position changed. A reader learns nothing new from a sentence that says it again. The analysis earns its place by telling the reader why, especially with facts the reader may not know, since not every reader lives in the area.\n\nThe rule: GASB 103 requires the government-wide analysis to summarize the significant changes in the financial position and results of governmental and business-type activities and explain their causes, not merely restate amounts or percentages. Useful causes include facts a reader may not know, significant policy changes such as new tax rates or a hiring freeze, and important economic factors such as changes in the tax or employment base. The analysis must stay objective and rest on currently known facts.\n\n| Sentence type | Example | Meets the standard? |\n|---|---|---|\n| Restates | \"Increased $1,000,000, or 1.8%\" | No: says how much, not why |\n| Promotes | \"Another outstanding year\" | No: not objective, no facts |\n| Forecasts | \"Should increase again next year\" | No: not a currently known fact |\n| Explains | \"Rose $1,000,000, mainly because new construction raised property tax revenue\" | Yes |\n\nOnly the last sentence gives a cause, a change in the tax base, so it is the answer. See [Section 3: Detailed Analyses](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-3-detailed-analyses).",
+      "followups": [
+        "What policy changes might the analysis need to explain?",
+        "Must every major fund get its own analysis?",
+        "Can the analysis include percentages at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00970.mcq-explain-choices": 1,
+    "MCQ-BAR-00970.mcq-concept": 1,
+    "MCQ-BAR-00970.mcq-remember": 1
+  }
+}

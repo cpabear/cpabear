@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00147",
+  "hash": "a8bb182c6a9f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00147.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,000. When a creditor releases one co-surety without the other's consent, the remaining co-surety is released to the extent of the released co-surety's share of the debt. Panda's share was 20% × $60,000 = $12,000, so Grizzly owes $60,000 - $12,000 = $48,000.\n\n**$30,000.** This splits the $60,000 equally between the two co-sureties and releases Grizzly from half. Shares follow the maximums each agreed to guarantee: Panda's is $25,000 / ($100,000 + $25,000) = 20%, not 50%.\n\n**$40,000.** This uses the right percentage on the wrong base: 20% × $100,000 = $20,000, and $60,000 - $20,000 = $40,000. Bear repaid $40,000 before defaulting, so Panda's share, the amount Grizzly could have recovered in contribution, is based on the $60,000 in default.\n\n**$48,000.** This is the answer. Grizzly's share is 80% and Panda's 20%. Had Panda not been released, Grizzly could have paid the $60,000 and recovered Panda's $12,000 share through contribution. The bank took that right away, so Grizzly's liability falls by $12,000, leaving $48,000, well within its $100,000 limit.\n\n**$60,000.** This ignores the release. A creditor may usually collect the whole unpaid debt from one co-surety, which then recovers the others' shares through contribution. Releasing Panda without Grizzly's consent cut off that recovery, so Grizzly is released to the extent of Panda's share.\n\nBear's insolvency is no defense for a surety, so it does not reduce the amount.",
+      "followups": [
+        "What if Grizzly had consented to Panda's release?",
+        "What if the bank had released Panda before any repayment?",
+        "Can Grizzly still seek reimbursement from Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00147.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a creditor lets one co-surety go.\n\nCo-sureties share a loss among themselves in proportion to the maximum each guaranteed, but each is liable to the creditor for the full amount it promised. The creditor can collect from one surety and leave it to recover the others' shares through contribution. That right of contribution protects each co-surety, so the creditor may not take it away. If it releases one co-surety without the others' consent, the others are released to the extent of the released co-surety's share, the amount they could have recovered from it. They stay liable for the rest.\n\nApply it to Grizzly and Panda:\n\n| | Grizzly | Panda | Total |\n|---|---:|---:|---:|\n| Maximum guaranteed | $100,000 | $25,000 | $125,000 |\n| Share | 80% | 20% | 100% |\n| Share of the $60,000 in default | $48,000 | $12,000 | $60,000 |\n\nBear repaid $40,000, so $60,000 is in default. Polar Bank's release of Panda cost Grizzly the $12,000 it could have recovered from Panda, so Grizzly is released from $12,000 and owes $48,000. Bear's insolvency changes nothing, since a surety cannot use the debtor's insolvency as a defense. See [Release of a Co-Surety](/reg/business-law/debtor-creditor-relationships#release-of-a-co-surety).",
+      "followups": [
+        "How is this different from releasing collateral?",
+        "What if Panda's limit had been $100,000?",
+        "Does releasing Panda affect what Bear owes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00147.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the debt in default.** $100,000 - $40,000 repaid = $60,000.\n2. **Find each co-surety's share.** The maximums total $100,000 + $25,000 = $125,000. Panda's share is $25,000 / $125,000 = 20%, and Grizzly's is 80%.\n3. **Compute Panda's share of the default.** 20% × $60,000 = $12,000. This is what Grizzly could have recovered from Panda in contribution.\n4. **Apply the release.** Polar Bank released Panda without Grizzly's consent, so Grizzly is released to the extent of Panda's share: $60,000 - $12,000 = $48,000.\n5. **Check the limit and the other facts.** $48,000 is within Grizzly's $100,000 limit. Bear's insolvency is not a defense for a surety.\n\nThe answer is $48,000.\n\nOn the exam, base the released share on the debt in default, not the original loan. The $40,000 repayment is there to see whether you notice the smaller base.",
+      "followups": [
+        "What if the bank had released Grizzly instead?",
+        "What if Bear had repaid nothing first?",
+        "Why can't Grizzly raise Bear's insolvency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00147.mcq-explain-choices": 1,
+    "MCQ-REG-00147.mcq-concept": 1,
+    "MCQ-REG-00147.mcq-steps": 1
+  }
+}

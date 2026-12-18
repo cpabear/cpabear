@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00921",
+  "hash": "2383749d30cd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00921.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Priya may elect the procedure, because each year's dispute is $50,000 or less. The small tax case limit is measured one year at a time, not across all the years in a notice.\n\n**She may not elect it, because the two years together exceed $50,000.** This adds the years: $35,000 + $30,000 = $65,000. The limit applies to the dispute for a year, and neither of Priya's years exceeds $50,000.\n\n**She may elect it, because each year's dispute is $50,000 or less.** This is the answer. The $35,000 for 2024 and the $30,000 for 2025, penalties included, are each within the limit, so the informal procedure is open to her.\n\n**She may elect it, but only after she pays the tax.** This confuses the Tax Court with the refund forums. The district courts and the Court of Federal Claims require the taxpayer to pay first and sue for a refund. The Tax Court, small tax cases included, is the one forum where the taxpayer does not pay before trial.\n\n**She may elect it and keep her right to appeal.** The trade-off for the informal procedure is finality: small tax case decisions cannot be appealed. A regular Tax Court decision, by contrast, can be appealed to the U.S. Court of Appeals for the taxpayer's circuit.\n\n| Feature | Regular Tax Court case | Small tax case |\n|---|---|---|\n| Amount in dispute | Any amount | $50,000 or less for a year |\n| Pay the tax first? | No | No |\n| Jury? | No | No |\n| Appeal? | Yes, to the taxpayer's circuit | No |\n| Precedent for other cases? | Yes | No |",
+      "followups": [
+        "Can a small tax case decision be cited as precedent?",
+        "Where would Priya appeal a regular Tax Court decision?",
+        "Could Priya get a jury trial in the Tax Court?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00921.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the Tax Court's small tax case procedure: who can use it and what the taxpayer gives up.\n\nThe idea: the Tax Court offers an informal track for modest disputes, so taxpayers can contest a deficiency without the cost of a full trial. It is still the Tax Court, so the taxpayer does not have to pay the tax first, but the simpler process comes at a price.\n\nThe rule: a taxpayer may elect the small tax case procedure for a dispute of $50,000 or less for a year. The procedure is informal, its decisions cannot be appealed, and its summary opinions are not precedent for any other case. Like every Tax Court case, it has no jury.\n\nApplied to Priya: her notice covers two years, $35,000 for 2024 and $30,000 for 2025. The limit applies to each year, and each is within it, so she may elect the procedure even though the total is $65,000. If she elects it and loses, the decision is final. If she would rather keep the right to appeal, she can litigate under the regular procedure instead, still without paying first.\n\nThe chapter's section on [Trial Courts](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#trial-courts) compares the three forums, and [Weighing Tax Court Decisions](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#weighing-tax-court-decisions) explains why summary opinions are not precedent.",
+      "followups": [
+        "What if one year's dispute were $55,000?",
+        "Which trial courts require paying the tax first?",
+        "Why might Priya choose the regular procedure instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00921.mcq-explain-choices": 1,
+    "MCQ-REG-00921.mcq-concept": 1
+  }
+}

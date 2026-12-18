@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00102",
+  "hash": "9dd69341f46c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00102.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Actual hours above the estimate, with overhead as estimated.\" Applied overhead moves with actual hours, so extra hours push applied overhead above actual overhead, and that is an overapplied balance.\n\n**Actual hours above the estimate, with overhead as estimated.** This is the answer. Applied overhead is the predetermined rate × actual hours, so each extra hour applies another hour's worth of the rate, and applied overhead rises above the estimate. Actual overhead equals the estimate. Applied above actual is overapplied.\n\n**Actual overhead above the estimate, with hours as estimated.** With hours as estimated, applied overhead equals the estimated overhead exactly. Panda then spends more than that, so actual exceeds applied, and the balance is underapplied.\n\n**Actual hours below the estimate, with overhead as estimated.** Fewer hours apply less than the estimated overhead, while actual overhead equals the estimate. Applied falls short of actual, so the balance is underapplied.\n\n**Actual overhead and actual hours both equal to the estimates.** Applied overhead is then the rate × the estimated hours, which is the estimated overhead, and actual overhead is the same amount. There is no balance to close.",
+      "followups": [
+        "How is an overapplied balance closed at year-end?",
+        "Does overapplied overhead raise or lower cost of goods sold?",
+        "Why does applied overhead follow actual hours, not estimates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00102.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what drives over- or underapplied overhead.\n\nOverhead reaches jobs at a predetermined rate, set at the start of the year: estimated overhead ÷ estimated direct labor hours. From then on, two numbers move independently:\n\n- **Applied overhead** = the rate × **actual** hours. It rises and falls with the hours worked.\n- **Actual overhead** is whatever Panda spends.\n\nOverapplied means applied is more than actual; underapplied means applied is less than actual. So each kind of miss pushes the balance one way:\n\n| What differs from the estimate | What it moves | Balance |\n|---|---|---|\n| Hours above estimate | Applied rises | Overapplied |\n| Hours below estimate | Applied falls | Underapplied |\n| Overhead above estimate | Actual rises | Underapplied |\n| Overhead below estimate | Actual falls | Overapplied |\n\nTake round numbers. Suppose Panda estimates $500,000 of overhead and 50,000 hours, a rate of $10. If it works 52,000 hours and spends exactly $500,000, applied overhead is 52,000 × $10 = $520,000, and $20,000 is overapplied. When both move, the larger effect wins: in the chapter's Bear Co. example, 1,000 extra hours added $15,000 to applied overhead, but actual overhead rose $35,000, so overhead ended underapplied.\n\nOf the four choices, only actual hours above the estimate, with overhead as estimated, leaves applied overhead above actual. See [Overapplied and Underapplied Overhead](/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead).",
+      "followups": [
+        "What if overhead and hours both rose above estimates?",
+        "How is the year-end balance closed when immaterial?",
+        "Why is a debit balance called underapplied?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00102.mcq-explain-choices": 1,
+    "MCQ-BAR-00102.mcq-concept": 1,
+    "MCQ-BAR-00102.mcq-remember": 1
+  }
+}

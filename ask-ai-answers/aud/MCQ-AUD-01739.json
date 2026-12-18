@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01739",
+  "hash": "dcd3eef84c70",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01739.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to reassess management's integrity and the reliability of its representations. When the delay comes from management's reluctance over a particular representation, AU-C 580 has the auditor reevaluate how far it can trust management.\n\n**Nothing more, because the letter was signed in the end.** The signature settles the paperwork but not the concern. The CFO hesitated over a statement that management knows of no allegations of fraud, and that hesitation is information the auditor must weigh.\n\n**Date the letter March 6.** The representations are made as of the date of the auditor's report, and the report cannot be dated before the representations. Because the officers signed on March 12, the report date moves to March 12, and the letter states the representations as of that date. A March 6 letter would leave six days uncovered.\n\n**Reassess management's integrity and the reliability of its representations.** This is the answer. AU-C 580 has the auditor discuss the matter with management, reevaluate management's integrity and the reliability of its other representations and of the audit evidence in general, and consider the effect on the opinion.\n\n**Withdraw from the engagement.** Withdrawal or a disclaimer follows when management does not provide the representations about its responsibilities, or when doubts about its integrity make them unreliable. Bear's officers signed every item, including item 13, so hesitation alone does not call for withdrawal, though the reassessment could lead further if it uncovers a problem.\n\nThe stem already handles the dating and the subsequent events work. The question is what else the reluctance calls for.",
+      "followups": [
+        "Why can't the report be dated before the letter?",
+        "Which refused representations lead to a disclaimer?",
+        "Does the release date affect the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01739.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor does when management is slow to sign the representation letter because it hesitates over a particular representation.\n\nThe idea: a late signature has two consequences. The first is mechanical: the report date has to move, because the representations are evidence the opinion needs. The second is about trust. If management balks at a statement, especially one about fraud, the auditor has to ask why, and whether the rest of what management has said can still be believed.\n\nThe rule: the report cannot be dated before the date of the representations, and the letter is dated as of the report date, so the auditor dates the report no earlier than the signing date, extends its subsequent events procedures to that date, and has the letter state the representations as of it. If the delay comes from management's reluctance to give a particular representation, AU-C 580 also has the auditor discuss the matter with management, reevaluate management's integrity and the reliability of its other representations and of the audit evidence in general, and consider the effect on the opinion.\n\nApplied to Bear: the CFO hesitated over item 13, the statement that management knows of no allegations of fraud, and the officers signed only on March 12, Year 2. The report and the representations move to March 12, and because the delay came from reluctance, Honeycomb & Hollow reassesses management's integrity and the reliability of its representations and of the other evidence.\n\nSee [When Management Signs Late](/aud/completing-the-audit-and-reporting/sample-audit-letters#when-management-signs-late).",
+      "followups": [
+        "Could the auditor dual date the report instead?",
+        "What if the CFO never signed item 13?",
+        "Who must sign the representation letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01739.mcq-explain-choices": 1,
+    "MCQ-AUD-01739.mcq-concept": 1
+  }
+}

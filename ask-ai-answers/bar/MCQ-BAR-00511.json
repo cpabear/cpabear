@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00511",
+  "hash": "51dc573df54a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00511.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. The contract has only two possible outcomes, so the most likely amount is the better estimate, and finishing on time is the more likely one: $300,000 + $60,000 = $360,000.\n\n**$300,000.** This leaves out the bonus and the penalty altogether. Grizzly has concluded that the constraint does not limit its estimate, so the estimated outcome goes into the transaction price.\n\n**$340,000.** This adds the bonus and subtracts the penalty: $300,000 + $60,000 - $20,000. But only one of them can happen. If the system is running by June 30, Grizzly earns the bonus and pays no penalty; if not, it pays the penalty and earns no bonus.\n\n**$348,000.** This is the expected value: $360,000 × 85% + $280,000 × 15% = $306,000 + $42,000 = $348,000. With two possible outcomes, the expected value is an amount Grizzly cannot actually receive. The most likely amount better predicts what it will be paid.\n\n**$360,000.** This is the answer. On time, Grizzly receives $300,000 + $60,000 = $360,000; late, $300,000 - $20,000 = $280,000. On time is 85% likely, so the most likely amount is $360,000, and the constraint does not reduce it.\n\nIf Grizzly later finishes after June 30, it updates the estimate to $280,000 and records the change as a cumulative adjustment in that period.",
+      "followups": [
+        "What if Grizzly's chance of finishing on time were 55%?",
+        "How would a weak track record change the answer?",
+        "How is the bonus recognized as the work progresses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00511.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the choice between the two methods of estimating variable consideration.\n\nThe idea: the method should predict what the seller will actually receive. For one contract with a yes-or-no outcome, a probability-weighted average lands between the two possible results, on an amount that can never happen.\n\n| Method | Use it when | Grizzly's result |\n|---|---|---|\n| Expected value | Many possible outcomes, often across many similar contracts | $348,000, which cannot occur |\n| Most likely amount | Only two possible outcomes | $360,000 |\n\nGrizzly's bonus and penalty are two sides of one event, finishing by June 30, so the contract has exactly two outcomes:\n\n- On time, 85%: $300,000 + $60,000 = $360,000\n- Late, 15%: $300,000 - $20,000 = $280,000\n\nThe most likely amount is $360,000. Then comes the constraint: variable consideration is included only to the extent it is probable that a significant reversal will not occur. Grizzly's strong record on similar projects supports that conclusion, so the estimate is not limited. Note which way the test runs: Grizzly must judge that a reversal probably will not happen, a higher bar than judging that a reversal is merely not probable.\n\nThe chapter's Bear Co. consulting bonus works the same way: a 90% chance of a $50,000 bonus gives a most likely amount of $50,000, not an expected value of $45,000. For Grizzly, the transaction price is $360,000. See [Example: Bear Co. Performance Bonus](/bar/technical-accounting-assets-and-revenue/revenue-recognition#example-bear-co-performance-bonus).",
+      "followups": [
+        "Why can't Grizzly use the expected value here?",
+        "What happens to the estimate if the project runs late?",
+        "How is the constraint different from the estimating method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00511.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the outcomes.** On time: $300,000 + $60,000 = $360,000. Late: $300,000 - $20,000 = $280,000. Only one can happen.\n2. **Pick the method.** Two possible outcomes, so the most likely amount.\n3. **Find the more likely outcome.** On time is 85% likely, so the most likely amount is $360,000.\n4. **Apply the constraint.** Grizzly concludes the constraint does not limit the estimate, so $360,000 stands.\n5. **Check the distractor.** Expected value would be $360,000 × 85% + $280,000 × 15% = $306,000 + $42,000 = $348,000, an amount neither outcome produces.\n\nThe answer is $360,000.\n\nOn the exam, a bonus paired with a penalty for the same deadline is still a two-outcome contract. Build the two totals first, then pick the likelier one, rather than netting the bonus against the penalty.",
+      "followups": [
+        "What if the penalty applied to a different deadline?",
+        "What would the price be if late were 85% likely?",
+        "How does Grizzly allocate the bonus if there are several obligations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00511.mcq-explain-choices": 1,
+    "MCQ-BAR-00511.mcq-concept": 1,
+    "MCQ-BAR-00511.mcq-steps": 1
+  }
+}

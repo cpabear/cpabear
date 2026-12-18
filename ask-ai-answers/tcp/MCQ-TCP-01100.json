@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01100",
+  "hash": "adf86ed5cf94",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01100.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000; $300,000. A corporation recognizes gain on each appreciated property it distributes, as if it had sold it, but no loss on property worth less than its basis, and the shareholder's dividend is the FMV of everything received.\n\n**$0; $300,000.** This treats the distribution as tax-free to Bear. A corporation that distributes appreciated property recognizes gain as if it had sold the property at FMV.\n\n**$20,000; $300,000.** This nets Parcel 2's $60,000 loss against Parcel 1's $80,000 gain. Each property is looked at separately: the gain is recognized and the loss is not, so there is nothing to net.\n\n**$80,000; $280,000.** This measures Alex's dividend by Bear's $280,000 total basis in the land. A property distribution is measured at the property's FMV, $300,000, and with ample E&P all of it is a dividend.\n\n**$80,000; $300,000.** This is the answer. Bear recognizes $200,000 - $120,000 = $80,000 on Parcel 1 and nothing on Parcel 2, and Alex has a $300,000 dividend, taking each parcel at its FMV.\n\nA closing note: the $60,000 loss on Parcel 2 disappears, because Alex's basis in it is its $100,000 FMV. Bear should have sold Parcel 2 to an unrelated buyer and distributed the cash. The $60,000 capital loss would have offset the capital gain on Parcel 1, cutting Bear's tax from $16,800 to $4,200, and Alex's dividend would still be $300,000.",
+      "followups": [
+        "What basis does Alex take in each parcel?",
+        "Why must the buyer of Parcel 2 be unrelated?",
+        "Is Bear's $80,000 gain capital or ordinary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01100.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the tax result of distributing property. The idea: when a corporation hands property to its shareholders, the law treats the corporation as if it sold the property, but only for gains. That asymmetry makes distributing loss property a mistake.\n\nThe rule: a corporation that distributes appreciated property recognizes gain equal to FMV minus basis, and the shareholder has a dividend equal to the property's FMV, to the extent of E&P. A corporation recognizes no loss when it distributes property worth less than its basis, and the shareholder takes an FMV basis, so the loss disappears. The better plan for loss property is to sell it to an unrelated buyer, deduct the loss, and distribute the cash.\n\nApplied to Bear: Parcel 1 produces an $80,000 gain. Parcel 2's $60,000 loss is not recognized and cannot offset that gain, because each distributed property is looked at on its own. Alex's dividend is the parcels' combined FMV, $300,000, since Bear has ample E&P. Had Bear sold Parcel 2 first, its $60,000 capital loss would have offset the capital gain on Parcel 1.\n\nSee [Distributing Property](/tcp/entity-tax-planning/tax-planning-for-c-corporations#distributing-property).",
+      "followups": [
+        "What total tax does the distribution cost if Alex pays 23.8%?",
+        "How does a redemption paid with property differ?",
+        "What basis does Alex take in Parcel 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01100.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Parcel 1, corporate gain.** FMV $200,000 - basis $120,000 = $80,000, recognized.\n2. **Parcel 2, corporate loss.** FMV $100,000 - basis $160,000 = a $60,000 loss, not recognized.\n3. **Bear's recognized gain.** $80,000, with no netting.\n4. **Alex's dividend.** FMV received: $200,000 + $100,000 = $300,000. Bear has ample E&P, so all $300,000 is a dividend.\n5. **Note what was lost.** Alex takes Parcel 2 at its $100,000 FMV, so its $60,000 loss is never deducted by anyone.\n\nThe answer is $80,000; $300,000. On the exam, test each distributed property on its own: gains count, losses do not.",
+      "followups": [
+        "How much would selling Parcel 2 first save Bear?",
+        "What basis does Alex take in Parcel 1?",
+        "What if Parcel 2 had been worth more than its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01100.mcq-explain-choices": 1,
+    "MCQ-TCP-01100.mcq-concept": 1,
+    "MCQ-TCP-01100.mcq-steps": 1
+  }
+}

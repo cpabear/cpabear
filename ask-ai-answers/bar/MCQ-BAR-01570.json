@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01570",
+  "hash": "bb72d93d5301",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01570.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $375,000. When the functional currency changes from the local currency to the reporting currency, the translated amounts of nonmonetary assets at the end of the prior period become their historical basis for remeasurement.\n\n**$345,000.** This is £300,000 × $1.15, the year-end rate. That is how the equipment would be translated if the pound were still the functional currency. From January 1, Year 4, Black Bear is remeasured, and remeasurement carries nonmonetary assets such as equipment at historical rates.\n\n**$360,000.** This is £300,000 × $1.20, the Year 4 average rate. An average rate stands in for the rates on the dates revenues and expenses are recognized under translation. It is not the basis for a nonmonetary asset.\n\n**$375,000.** This is the answer. On the change, the equipment's translated amount at December 31, Year 3, £400,000 × $1.25 = $500,000, becomes its historical basis. Year 4 depreciation of £100,000 is remeasured at the same $1.25, or $125,000, leaving £300,000 × $1.25 = $375,000.\n\n**$450,000.** This is £300,000 × $1.50, the rate when the equipment was bought. That would be right only if Black Bear had always been remeasured. The change is reported prospectively and earlier periods are not restated, so the new basis is the translated amount at the end of Year 3.\n\nThe $70,000 cumulative translation adjustment does not affect the equipment. It stays in AOCI after the change and is neither reversed nor released.",
+      "followups": [
+        "When is Black Bear's CTA finally released into net income?",
+        "How would a change to the local currency work instead?",
+        "Is Year 4 depreciation expense remeasured at $1.25 too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01570.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens on the date a subsidiary's functional currency changes from its local currency to the reporting currency.\n\nIn plain English: a business that used to run on its own, in pounds, has become an extension of the parent, so from now on its books are restated in dollars as if they had been kept in dollars. The question is what historical rate to use for assets bought before the change.\n\nThe rule: a change in functional currency is reported prospectively from the date it occurs, and statements for earlier periods are not restated. When the change runs from the local currency to the reporting currency, the translated amounts of nonmonetary assets at the end of the prior period become their historical basis for remeasurement, and the cumulative translation adjustment stays in AOCI. A change in the other direction works differently: nonmonetary assets are translated at the current rate on the date of the change, with the adjustment in OCI.\n\nApplied here: at December 31, Year 3, the equipment was translated at £400,000 × $1.25 = $500,000. That becomes its dollar basis. A year of straight-line depreciation removes £100,000, remeasured at the same $1.25, so the equipment is carried at £300,000 × $1.25 = $375,000 at December 31, Year 4. The original $1.50 rate is not used, because nothing is restated, and the $1.15 year-end rate is not used, because Black Bear is no longer translated.\n\nSee [Changing the Functional Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#changing-the-functional-currency).",
+      "followups": [
+        "What happens to monetary items on the date of the change?",
+        "Why aren't prior periods restated for the change?",
+        "How is the reverse change, dollar to pound, handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01570.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the direction of the change.** The functional currency moved from the pound (local) to the U.S. dollar (reporting), so Black Bear is remeasured from January 1, Year 4, prospectively.\n2. **Find the new historical basis.** Nonmonetary assets take their translated amounts at the end of the prior period: £400,000 × $1.25 = $500,000.\n3. **Compute Year 4 depreciation in pounds.** £400,000 ÷ 4 years = £100,000.\n4. **Remeasure depreciation at the same rate.** £100,000 × $1.25 = $125,000.\n5. **Carry the equipment to year-end.** $500,000 - $125,000 = $375,000, which equals £300,000 × $1.25.\n6. **Ignore the extras.** The $1.50 purchase rate, the $1.20 average, the $1.15 year-end rate, and the $70,000 CTA do not enter the amount.\n\nThe equipment is reported at $375,000. On the exam, first ask which way the functional currency changed, because the two directions follow different rules.",
+      "followups": [
+        "What amount of depreciation expense appears in Year 4?",
+        "What if the change had gone from dollar to pound?",
+        "Would inventory follow the same rule on the change date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01570.mcq-explain-choices": 1,
+    "MCQ-BAR-01570.mcq-concept": 1,
+    "MCQ-BAR-01570.mcq-steps": 1
+  }
+}

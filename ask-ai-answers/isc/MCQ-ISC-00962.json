@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00962",
+  "hash": "e22e9f75e8ba",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00962.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that each large order gets only one of the two approvals. A gateway marked X is exclusive: exactly one of its outgoing paths is taken, so the diagram does not show the dual approval Kodiak's policy requires.\n\n**It gets both approvals, at the same time.** This is how a parallel gateway, marked +, works: every path is taken, with no conditions, and the merge waits until every path arrives. That is what the policy needs, but it is not what an X means.\n\n**It gets both approvals, one after the other.** Approvals in sequence would be drawn as two activities joined by a sequence flow, with no gateway between them. A gateway splits the flow into separate paths, and an X splits it into alternatives.\n\n**It gets only one of the two approvals.** This is the answer. Each order follows exactly one path out of the first X, to the purchasing manager or to the controller, and the merging X passes it straight through to \"Release order.\" Either the diagram is drawn wrong or the process lets a large order out with a single approval, and the reviewer should find out which.\n\n**It gets whichever approvals its conditions call for.** Taking every path whose condition is true, one or more, is what an inclusive gateway, marked O, does. An exclusive gateway takes exactly one path, chosen by its condition.\n\n| Marker | Gateway | At the split | At the merge |\n|---|---|---|---|\n| X | Exclusive | Exactly one path | Each flow passes straight through |\n| + | Parallel | Every path | Waits for every path |\n| O | Inclusive | Every path whose condition is true | Waits for every path started |",
+      "followups": [
+        "How long do two parallel approvals take together?",
+        "What does a parallel merge wait for?",
+        "When would an inclusive gateway fit an approval policy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00962.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three gateway types and why mistaking one for another misreads the controls. The idea: a gateway is a diamond where the flow splits or merges, and the marker inside says how.\n\nThe rule:\n\n- An **exclusive** gateway (X, or no marker) takes exactly one path, chosen by its condition. At a merge, each arriving flow passes straight through.\n- A **parallel** gateway (+) takes every path, with no conditions. At a merge, the flow waits until every incoming path arrives.\n- An **inclusive** gateway (O) takes every path whose condition is true, one or more. At a merge, the flow waits for every path that was started.\n\nSo an X before two approvals means one approval or the other, while a + means both.\n\nApplied to Kodiak: the policy calls for both the purchasing manager and the controller to approve every order over $50,000. The diagram puts an exclusive gateway before the two approvals, so each order takes one path and gets one approval, and the exclusive merge releases it as soon as that approval arrives. The model, as drawn, contradicts the policy. If the process really works this way, a control is missing. If the process is right and the drawing wrong, the drawing needs parallel gateways, which would send every large order to both approvers at once and hold it at the merge until both had approved. The volume of 40 orders a month does not change the reading.\n\nSee [Gateway Types](/isc/data-management/business-process-models#gateway-types).",
+      "followups": [
+        "Why do parallel checks shorten a process?",
+        "What happens at an exclusive merge?",
+        "How would an inclusive gateway handle vendor setup checks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00962.mcq-explain-choices": 1,
+    "MCQ-ISC-00962.mcq-concept": 1
+  }
+}

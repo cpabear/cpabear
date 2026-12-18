@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00244",
+  "hash": "38d81cc4c48e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00244.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. Only the Polar SA dividend meets both §245A tests: Bear Co. owns at least 10% of the payer and has held the stock more than 365 days. The Grizzly AG and Panda Ltd. dividends each fail one test, and a foreign dividend that fails §245A gets no DRD at all.\n\n**$300,000.** This is the answer. Bear Co. owns 40% of Polar SA, well over 10%, has held the stock six years, and the dividend is entirely foreign-source, so all $300,000 is deductible. It does not matter that Polar SA is not a CFC.\n\n**$310,000.** This gives the Panda Ltd. dividend a 50% DRD, 50% × $20,000 = $10,000, as if Panda Ltd. were a less-than-20%-owned domestic corporation. The 50% and 65% DRDs apply to dividends from domestic corporations. A foreign corporation's dividend from foreign earnings gets either the 100% §245A deduction or nothing.\n\n**$320,000.** This allows §245A on the $20,000 Panda Ltd. dividend. Bear Co. owns only 5% of Panda Ltd., and §245A requires at least 10% of the foreign corporation's vote or value, however long the stock has been held.\n\n**$350,000.** This allows §245A on the $50,000 Grizzly AG dividend. The 30% stake passes the ownership test, but Bear Co. must hold the stock more than 365 days during the 731-day period that begins 365 days before the ex-dividend date. Buying two months before the dividend and selling one month after is about three months.",
+      "followups": [
+        "What if Bear Co. had held the Grizzly AG stock two years?",
+        "Does it matter that Polar SA is not a CFC?",
+        "Can an individual shareholder claim the §245A deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00244.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the §245A deduction, the 100% DRD that lets a U.S. corporation bring a foreign subsidiary's foreign earnings home without U.S. tax.\n\nThe idea is that foreign business earnings are taxed abroad and, in part, through the CFC regimes, so an actual dividend of those earnings to a U.S. corporate owner should not be taxed again. But the relief is for real owners, not short-term or small investors. A domestic C corporation deducts 100% of the foreign-source portion of a dividend from a foreign corporation if:\n\n- it owns at least **10%** of the foreign corporation's vote or value (CFC status is not required), and\n- it holds the stock **more than 365 days** during the 731-day period that begins 365 days before the ex-dividend date.\n\nA foreign corporation's foreign-source dividend that fails either test gets no DRD. The 50% and 65% DRDs are for dividends from domestic corporations.\n\n| Payer | Ownership | Holding period | DRD |\n|---|---|---|---:|\n| Polar SA | 40% | Six years | $300,000 |\n| Grizzly AG | 30% | About three months | $0 |\n| Panda Ltd. | 5% | Many years | $0 |\n\nSee [A U.S. Corporation With Foreign Operations: Branch or Subsidiary](/tcp/entity-tax-compliance/c-corporations#a-us-corporation-with-foreign-operations-branch-or-subsidiary).",
+      "followups": [
+        "What if part of Polar SA's dividend were U.S.-source?",
+        "Are foreign taxes on the Polar SA dividend creditable?",
+        "How would a foreign branch's income be taxed instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00244.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Polar SA.** Ownership 40% (at least 10%), held six years (more than 365 days), entirely foreign-source: DRD = 100% × $300,000 = $300,000.\n2. **Grizzly AG.** Ownership 30% passes, but the stock was held about three months, far short of more than 365 days in the 731-day window: DRD = $0.\n3. **Panda Ltd.** Ownership 5%, below 10%, so §245A is not available, and the 50% DRD does not apply to a foreign corporation's foreign earnings: DRD = $0.\n4. **Add.** $300,000 + $0 + $0 = $300,000.\n\nAnswer: $300,000.\n\nBear Co. includes all $370,000 of dividends in gross income, so $70,000 stays taxable. On the exam, test each foreign dividend for ownership and holding period separately, and remember that a foreign dividend that fails goes to zero, not to the 50% or 65% DRD.",
+      "followups": [
+        "How much of the $370,000 is taxable to Bear Co.?",
+        "What if Bear Co. owned exactly 10% of Panda Ltd.?",
+        "Which DRD applies to a dividend from a U.S. corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00244.mcq-explain-choices": 1,
+    "MCQ-TCP-00244.mcq-concept": 1,
+    "MCQ-TCP-00244.mcq-steps": 1
+  }
+}

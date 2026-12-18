@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00776",
+  "hash": "cc9f096c246f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00776.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Decrease of $30,000; no effect.\" Two corrections are needed, and both only move amounts between the two classes of net assets.\n\n**Decrease of $30,000; no effect.** This is the answer. Moving the gift to contributions with donor restrictions removes $50,000 from net assets without donor restrictions. Recording the release for the $20,000 spent on the program returns $20,000. The net effect is -$50,000 + $20,000 = -$30,000. No asset or liability changes, so total net assets do not change.\n\n**Decrease of $50,000; no effect.** This moves the gift but records no release. The $20,000 spent on the summer reading program satisfied that much of the restriction, so it is released to net assets without donor restrictions, where the program expense is already reported.\n\n**Decrease of $30,000; decrease of $30,000.** The first part is right, but the corrections only move resources between the two classes. Net assets with donor restrictions rise by the same $30,000. Total net assets change only when an asset or a liability changes.\n\n**Increase of $20,000; no effect.** This records the release but leaves the gift in the wrong class. The gift belongs in contributions with donor restrictions, and moving it there removes $50,000 from the without donor restrictions class before the $20,000 release comes back.\n\nThe two correcting entries:\n\n```journal\nDr. Contributions without donor restrictions[r] 50,000\nCr. Contributions with donor restrictions[r] 50,000\n```\n\n```journal\nDr. Net assets with donor restrictions[e] 20,000\nCr. Net assets without donor restrictions[e] 20,000\n```",
+      "followups": [
+        "What is the effect on net assets with donor restrictions?",
+        "Why does the program expense stay in the unrestricted class?",
+        "Which corrections would change total net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00776.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how two related errors in a restricted gift affect each class of net assets, and why the total does not move.\n\nIn plain English, a restricted gift goes into the with donor restrictions class when received, and it moves to the without donor restrictions class as the NFP spends it for the donor's purpose. The program expense itself is always reported in the without donor restrictions class, and the release brings resources over to cover it. The bookkeeper skipped both steps, so both must be fixed.\n\nThe rules:\n\n- A gift the donor restricts to a purpose is a contribution with donor restrictions.\n- Spending it on that purpose releases the amount spent to net assets without donor restrictions.\n- Total net assets equal assets minus liabilities, so moving amounts between the classes leaves the total unchanged.\n\n| Correction | Without donor restrictions | With donor restrictions | Total |\n|---|---:|---:|---:|\n| Reclassify the gift | (50,000) | 50,000 | 0 |\n| Record the release | 20,000 | (20,000) | 0 |\n| Net effect | (30,000) | 30,000 | 0 |\n\nAt year-end, the $30,000 left unspent sits in net assets with donor restrictions, where it belongs. Grizzly's table shows the same pattern for its endowment, X-ray release, and board designation: each has a zero in the total column. See [Effect on Net Assets](/far/specialized-reporting/nfp-statement-of-financial-position#effect-on-net-assets).",
+      "followups": [
+        "Would correcting a conditional grant advance change the total?",
+        "What if Bruin had spent all $50,000 on the program?",
+        "Where do releases appear in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00776.mcq-explain-choices": 1,
+    "MCQ-FAR-00776.mcq-concept": 1,
+    "MCQ-FAR-00776.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00542",
+  "hash": "9327de552e27",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00542.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. Options settled in shares are measured once, at their grant-date fair value, and that cost is spread over the requisite service period: 6,000 × $5 = $30,000, and $30,000 / 3 = $10,000 a year.\n\n**$0.** This measures the options at their intrinsic value on the grant date. Because the $20 exercise price equals the $20 market price, intrinsic value is zero. But ASC 718 measures the award at fair value, and the $5 fair value captures the chance that the share price will rise over the options' life. That chance has value to the employees, so it is compensation.\n\n**$6,000.** This remeasures the options at their intrinsic value at year-end: ($23 - $20) × 6,000 × 1/3 = $6,000. It goes wrong twice: the measure should be fair value, not intrinsic value, and an award settled in shares is never remeasured after the grant date.\n\n**$10,000.** This is the answer. The $30,000 grant-date fair value is recognized evenly over the 3-year cliff-vesting period, so Year 1 bears one-third:\n\n```journal\nDec 31, Year 1\nDr. Compensation Expense[x] 10,000\nCr. Additional Paid-In Capital (Stock Options)[e] 10,000\n```\n\n**$30,000.** This recognizes the whole grant-date fair value in Year 1. The employees earn the options by working until they vest at the end of Year 3, so the cost is spread over those 3 years.\n\nThe $23 share price at December 31, Year 1, is there to distract. It would matter for a cash-settled award, which is remeasured, but not for options settled in shares.",
+      "followups": [
+        "What if the options vested one-third each year?",
+        "When does ASC 718 use intrinsic value instead?",
+        "What entry is made when employees exercise the options?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00542.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three moves at the heart of ASC 718: measure the award at fair value, classify it as equity or a liability, and recognize the cost over the period the employee works to earn it.\n\n**Measure.** An option is worth more than its intrinsic value (share price minus exercise price). Even an option with no intrinsic value today, like Polar's at-the-money options, gives the holder the upside if the share price rises, with no downside if it falls. An option pricing model puts a fair value on that, here $5 per option.\n\n**Classify and fix the date.** Polar will settle the options by issuing shares, so they are equity-classified. For an equity-classified award, the grant date is the measurement date, and the fair value is never updated, however much the share price moves.\n\n**Recognize.** The cost is attributed over the requisite service period, usually the vesting period. With 3-year cliff vesting, each year bears one-third.\n\n| Step | Polar's options |\n|---|---|\n| Measure | 6,000 × $5 = $30,000, at the grant date |\n| Classify | Equity, settled in shares |\n| Recognize | $30,000 / 3 years = $10,000 a year |\n\nSo Year 1 compensation cost is $10,000, and the $23 share price at year-end changes nothing. See [The Framework](/bar/technical-accounting-assets-and-revenue/stock-compensation#the-framework).",
+      "followups": [
+        "Why is fair value used instead of intrinsic value?",
+        "What makes an award liability-classified instead?",
+        "What does the requisite service period mean exactly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00542.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the award.** The options are settled in Polar's shares, so they are equity-classified and measured once, at the grant date.\n2. **Measure the total cost.** Use the grant-date fair value the question gives: 6,000 × $5 = $30,000.\n3. **Find the requisite service period.** The options cliff-vest after 3 years, so the employees earn them over Years 1 through 3.\n4. **Attribute the cost to Year 1.** $30,000 / 3 = $10,000.\n5. **Set aside the later share price.** The $23 price at December 31, Year 1, is not used, because an equity-classified award is not remeasured.\n\nThe answer is $10,000.\n\nOn the exam, the fair value is given. For an award settled in shares, find the grant-date figure and ignore every later price in the stem.",
+      "followups": [
+        "How would the answer change if 10% were expected to forfeit?",
+        "What if the options were cash-settled SARs instead?",
+        "How much cost is recognized in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00542.mcq-explain-choices": 1,
+    "MCQ-BAR-00542.mcq-concept": 1,
+    "MCQ-BAR-00542.mcq-steps": 1
+  }
+}

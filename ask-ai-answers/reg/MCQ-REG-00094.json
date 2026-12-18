@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00094",
+  "hash": "9c94808c4fb4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00094.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. Under comparative negligence, the client's recovery is reduced by its share of fault: $60,000 × (100% - 25%) = $45,000.\n\n**$0.** This applies contributory negligence, under which any fault by the client that contributed to the loss bars recovery entirely. The stem says this state follows comparative negligence, so Kodiak's 25% share reduces its recovery rather than ending it.\n\n**$15,000.** This is Kodiak's own share of the loss: $60,000 × 25% = $15,000. It flips the two shares. Under comparative negligence, Kodiak recovers the part of the loss attributable to the CPA, not the part attributable to itself.\n\n**$45,000.** This is the answer. The court found both parties negligent and assigned 25% of the fault to Kodiak, which gave the CPA an incorrect basis figure. The remaining 75% is the CPA's, so Kodiak recovers $60,000 × 75% = $45,000.\n\n**$60,000.** This ignores Kodiak's own negligence. The CPA would owe the full $60,000 if Kodiak were blameless, but under comparative negligence the client's share of fault comes off the top.",
+      "followups": [
+        "What if the state followed contributory negligence instead?",
+        "What counts as a client's own fault?",
+        "Which approach do most states follow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00094.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the client's own fault affects a negligence recovery when both the CPA and the client were careless.\n\nThe idea is fairness in sharing a loss. A client that supplies the CPA with wrong information helped cause the mistake, so it should not shift the whole loss to the CPA. The client's own fault is one of the CPA's defenses, and states apply it in one of two ways:\n\n| Rule | Effect of the client's fault | Kodiak's recovery |\n|---|---|---|\n| Comparative negligence (most states) | Reduces recovery by the client's share of fault | $60,000 × 75% = $45,000 |\n| Contributory negligence | Bars recovery entirely | $0 |\n\nKodiak's claim gets past the elements of negligence: the court found the CPA negligent, and the $60,000 of penalties is the loss. But Kodiak gave the CPA an incorrect basis figure, and the court assigned it 25% of the fault. The state follows comparative negligence, so Kodiak bears its own 25% and recovers the CPA's 75%: $45,000. See [Defenses](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#defenses).",
+      "followups": [
+        "What other defenses can a CPA raise against a client?",
+        "Does withholding information count as the client's fault too?",
+        "How is this different from a no-causation defense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00094.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the claim and the defense.** Kodiak sues for negligence, and the CPA's defense is the client's own fault: Kodiak gave the CPA an incorrect basis figure.\n2. **Find the state's rule.** The stem says comparative negligence, so Kodiak's fault reduces its recovery instead of barring it.\n3. **Find the CPA's share of fault.** Kodiak bears 25%, so the CPA bears 100% - 25% = 75%.\n4. **Apply it to the loss.** $60,000 × 75% = $45,000.\n5. **Check against Kodiak's own share.** $60,000 × 25% = $15,000 is what Kodiak absorbs. $45,000 + $15,000 = $60,000, so the loss is fully split.\n\nThe answer is $45,000.\n\nOn the exam, write down which rule the state follows before doing any math, and multiply the loss by the CPA's share, not the client's. Both shares usually appear among the choices.",
+      "followups": [
+        "What if Kodiak were 40% at fault instead?",
+        "What if the penalties had totaled $80,000?",
+        "Could the CPA argue the basis error caused the whole loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00094.mcq-explain-choices": 1,
+    "MCQ-REG-00094.mcq-concept": 1,
+    "MCQ-REG-00094.mcq-steps": 1
+  }
+}

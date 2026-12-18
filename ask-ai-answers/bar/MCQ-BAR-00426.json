@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00426",
+  "hash": "1be883c4f85f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00426.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is -0.40; complements. Stove sales fell 500 ÷ 5,000 = 10% when the canister price rose $2 ÷ $8 = 25%, so the cross-price elasticity is -10% ÷ 25% = -0.40. A negative value marks complements.\n\n**-2.50; complements.** The label is right, but the ratio is upside down: 25% ÷ 10% = 2.50. Cross-price elasticity puts the percentage change in quantity of the good being studied, the stoves, on top, and the percentage change in the other good's price, the canisters, below.\n\n**-0.40; substitutes.** The value is right, but the sign is read backward. Substitutes have a positive cross-price elasticity: when one gets more expensive, buyers switch to the other, so its sales rise. Here the stove's sales fell.\n\n**-0.40; complements.** This is the answer. Stoves and canisters are used together, so a higher canister price makes a stove more expensive to own, and fewer people buy one.\n\n**0.40; substitutes.** This drops the minus sign and then reads the positive value as substitutes. The sign is the point of the measure: stove sales fell when the canister price rose, so the value is negative.\n\nThe $60 stove price is there to distract. It did not change, so it does not enter this calculation. It would matter for the stove's own price elasticity, which measures the response to a change in the stove's own price.",
+      "followups": [
+        "What value would show the goods are substitutes?",
+        "How is cross-price elasticity different from price elasticity?",
+        "What if Bear had cut its stove price at the same time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00426.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests cross-price elasticity, which measures how demand for one good responds to a change in the price of another.\n\nThe idea: some products are bought together, like printers and ink cartridges, and some compete, like two rival software products. Watching what happens to one product's sales when the other's price changes reveals which relationship they have.\n\nThe rule: cross-price elasticity = % change in quantity demanded of good A ÷ % change in price of good B. The sign classifies the goods:\n\n| Sign | The goods are | Why |\n|---|---|---|\n| Positive | Substitutes | B costs more, so buyers switch to A |\n| Negative | Complements | B costs more, so buyers want less of both |\n\nHere good A is Bear's camping stove and good B is the fuel canister. The canister price rose from $8 to $10, a 25% increase. Stove sales fell from 5,000 to 4,500, a 10% decrease. The elasticity is -10% ÷ 25% = -0.40.\n\nThe negative sign says the goods are complements, which fits the facts: a stove is no use without fuel, so dearer fuel makes owning a stove more expensive. That is why the answer is -0.40; complements. Unlike the stove's own price elasticity, which is compared in absolute value, cross-price elasticity must keep its sign, because the sign is what classifies the goods. See [Cross-Price and Income Elasticity](/bar/business-analysis-prospective/economic-and-market-influences#cross-price-and-income-elasticity).",
+      "followups": [
+        "How does income elasticity classify goods?",
+        "Can two goods have a cross-price elasticity near zero?",
+        "Why doesn't the $60 stove price matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00426.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the two goods.** The quantity is Bear's stoves (good A). The price change is the canisters' (good B).\n2. **Compute the change in stove quantity, from the starting value.** (4,500 - 5,000) ÷ 5,000 = -500 ÷ 5,000 = -10%.\n3. **Compute the change in canister price, from the starting value.** ($10 - $8) ÷ $8 = $2 ÷ $8 = 25%.\n4. **Divide quantity by price.** -10% ÷ 25% = -0.40.\n5. **Read the sign.** Negative means complements.\n6. **Set aside the stove price.** The $60 did not change, so it does not enter the calculation.\n\nThe answer is -0.40; complements.\n\nOn the exam, keep the sign for cross-price and income elasticity. For price elasticity you compare absolute values, but for these two measures the sign is what tells you the kind of good.",
+      "followups": [
+        "What if stove sales had risen to 5,500 units?",
+        "Would the midpoint method change the classification?",
+        "What does a cross-price elasticity of 0.40 mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00426.mcq-explain-choices": 1,
+    "MCQ-BAR-00426.mcq-concept": 1,
+    "MCQ-BAR-00426.mcq-steps": 1
+  }
+}

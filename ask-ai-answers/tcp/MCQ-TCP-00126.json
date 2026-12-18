@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00126",
+  "hash": "ec57c838df57",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00126.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The $40,000 net passive loss is shared by the two loss activities in proportion to their losses, and Activity B's share is $40,000 × $45,000 / $60,000 = $30,000.\n\n**$25,000.** This nets all of Activity A's income against Activity B's loss: $45,000 - $20,000 = $25,000. Activity A's income reduces the losses of both loss activities, not just one, and the suspended loss is split by each loss activity's share of the total losses.\n\n**$30,000.** This is the answer. Net passive loss: $20,000 - $45,000 - $15,000 = ($40,000). Losses of the loss activities: $45,000 + $15,000 = $60,000. Activity B's share: $40,000 × 45/60 = $30,000. Activity C gets $40,000 × 15/60 = $10,000.\n\n**$40,000.** This assigns the whole net loss to the activity with the larger loss. Activity C also lost money, so it carries its proportionate share, $10,000.\n\n**$45,000.** This is Activity B's entire loss. Activity A's $20,000 of income absorbed part of the losses, so only $40,000 in total is suspended.\n\nThe split matters later: if Kerry sells her entire interest in Activity B to an unrelated buyer in a fully taxable sale, B's $30,000 is released, while C's $10,000 stays suspended.",
+      "followups": [
+        "Why does Activity A get no share of the suspended loss?",
+        "What happens to C's $10,000 if Kerry sells C?",
+        "What if Activity A had a loss instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00126.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a suspended passive loss is assigned to activities. The assignment matters because suspended losses are released activity by activity, when a specific activity is sold.\n\nIn plain English, passive income and losses are pooled each year, and whatever loss is left is suspended. That leftover loss is then traced back to the activities that lost money, each taking a share in proportion to its loss for the year. An activity with income takes none, even though its income absorbed part of the losses.\n\nThe rule: under Reg. §1.469-1T(f)(2), the net passive loss is split among the loss activities in proportion to their losses for the year.\n\n| Activity | Result | Share of losses | Suspended loss |\n|---|---:|---:|---:|\n| A | $20,000 | None | $0 |\n| B | (45,000) | 45/60 | 30,000 |\n| C | (15,000) | 15/60 | 10,000 |\n| Net | ($40,000) | | $40,000 |\n\nActivity B carries $30,000, which is the answer. If Kerry later sells her entire interest in B to an unrelated buyer in a fully taxable sale, that $30,000 is released, while C's $10,000 waits for passive income or a disposition of C. See [Netting Passive Gains and Losses](/tcp/passive-activity-and-at-risk-loss-limitations/#netting-passive-gains-and-losses).",
+      "followups": [
+        "How is the suspended loss used in a later year?",
+        "What if B and C had equal losses?",
+        "Can Kerry deduct any of the $40,000 against wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00126.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net the three passive activities.** $20,000 - $45,000 - $15,000 = ($40,000), a net passive loss, suspended.\n2. **Identify the loss activities.** B ($45,000) and C ($15,000). A has income, so it takes no share.\n3. **Total their losses.** $45,000 + $15,000 = $60,000.\n4. **Allocate to B.** $40,000 × $45,000 / $60,000 = $30,000.\n5. **Check with C.** $40,000 × $15,000 / $60,000 = $10,000, and $30,000 + $10,000 = $40,000.\n6. **Record the carryforward by activity.** B carries $30,000 and C carries $10,000. Each share is released when Kerry disposes of that activity in a fully taxable sale to an unrelated party.\n\nAnswer: $30,000.\n\nOn the exam, the denominator is the total of the loss activities' losses, not the net loss: $60,000 here, never $40,000.",
+      "followups": [
+        "What if Activity A had produced $30,000 of income?",
+        "How would B's share be released on a sale?",
+        "Is Activity A's $20,000 of income still taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00126.mcq-explain-choices": 1,
+    "MCQ-TCP-00126.mcq-concept": 1,
+    "MCQ-TCP-00126.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00849",
+  "hash": "9eb4e6e8039e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00849.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000; $30,000. The general fund reports the whole purchase price as an expenditure, and the government-wide statements capitalize the truck and report six months of depreciation: $600,000 ÷ 10 × 6/12 = $30,000.\n\n**$30,000; $30,000.** This gives the general fund the government-wide treatment. A governmental fund uses the current financial resources focus, so it reports the $600,000 it paid as a capital outlay expenditure. It records no asset and no depreciation.\n\n**$600,000; $30,000.** This is the answer. The fund's expenditure is the $600,000 spent. Government-wide, the truck is a capital asset, and depreciation for July through December is $60,000 × 6/12 = $30,000, a direct expense of public safety.\n\n**$600,000; $60,000.** This takes a full year of depreciation: $600,000 ÷ 10 = $60,000. The truck was in service from July 1, so Year 2 gets six months.\n\n**$600,000; $600,000.** This carries the fund's expenditure into the government-wide statements. On the full accrual basis the truck is capitalized, and only depreciation is an expense.",
+      "followups": [
+        "What worksheet entry capitalizes the fire truck?",
+        "Why is the depreciation a direct expense of public safety?",
+        "How does the truck affect net investment in capital assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00849.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one capital purchase appears in the two sets of statements, because each uses a different measurement focus.\n\nThe idea: the general fund asks what current financial resources it used this year. It paid $600,000 for the truck, so it reports $600,000 of expenditures, all in Year 2. The government-wide statements ask what resources the government used up. The truck will serve for 10 years, so only the part used in Year 2 is an expense.\n\n| | General fund | Government-wide |\n|---|---|---|\n| Measurement focus | Current financial resources | Economic resources |\n| The $600,000 purchase | Expenditure (capital outlay) | Capital asset |\n| Year 2 cost | $600,000 | Depreciation: $600,000 ÷ 10 × 6/12 = $30,000 |\n| Where the cost appears | Capital outlay expenditures | Direct expense of public safety |\n\nThe worksheet entries that turn one into the other:\n\n```journal\nDr. Capital Assets[a] 600,000\nCr. Expenditures: Capital Outlay[xp] 600,000\n```\n\n```journal\nDr. Depreciation Expense[x] 30,000\nCr. Accumulated Depreciation[ca] 30,000\n```\n\nThe truck is used only by the fire department, so its depreciation is a direct expense of public safety. See [Measurement Focus and Basis of Accounting](/bar/governmental-financial-statements/government-wide-financial-statements#measurement-focus-and-basis-of-accounting).",
+      "followups": [
+        "How would bond financing change the general fund's statements?",
+        "Where is depreciation of a shared building reported?",
+        "What is the truck's carrying amount at December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00849.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **General fund: report what was spent.** Under the current financial resources focus, the purchase is a capital outlay expenditure of $600,000.\n2. **Government-wide: capitalize the truck.** It becomes a capital asset of $600,000.\n3. **Compute a full year of depreciation.** $600,000 ÷ 10 years = $60,000.\n4. **Prorate for the months in service.** July 1 to December 31 is six months: $60,000 × 6/12 = $30,000.\n5. **Place the expense.** The truck is used only by the fire department, so the $30,000 is a direct expense of public safety.\n\nThe answer is $600,000; $30,000.\n\nOn the exam, keep the order of a \"respectively\" question straight; here the fund amount comes first. Then check the months in service before settling on the depreciation.",
+      "followups": [
+        "What if the truck were bought on October 1?",
+        "How much depreciation will Year 3 carry?",
+        "Which statement shows the $600,000 capital outlay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00849.mcq-explain-choices": 1,
+    "MCQ-BAR-00849.mcq-concept": 1,
+    "MCQ-BAR-00849.mcq-steps": 1
+  }
+}

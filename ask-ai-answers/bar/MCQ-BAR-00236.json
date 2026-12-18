@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00236",
+  "hash": "a00b0758d590",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00236.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($25,696). A 10% drop in volume means 3,000 fewer tickets, and each lost ticket costs Cub its $6 saving after tax. The depreciation tax shield does not depend on volume, so it stays at $30,000.\n\n**($42,754).** This takes the lost savings before tax: 3,000 × $6 = $18,000 a year, worth $18,000 × 3.790787 = $68,234 today, and $25,480 - $68,234 = ($42,754). The savings are taxed at 25%, so Cub loses only $18,000 × 75% = $13,500 a year after tax.\n\n**($37,068).** This cuts the whole annual cash flow by 10%: $165,000 × 90% = $148,500, and $148,500 × 3.790787 - $600,000 = ($37,068). The $30,000 depreciation tax shield comes from the $600,000 investment, not from ticket sales, so it does not shrink.\n\n**($25,696).** This is the answer. At 27,000 tickets, the annual after-tax cash flow is 27,000 × $6 × 75% + $30,000 = $121,500 + $30,000 = $151,500, and the NPV is $151,500 × 3.790787 - $600,000 = ($25,696). Put another way, the lost $13,500 a year is worth $13,500 × 3.790787 = $51,176 today, and $25,480 - $51,176 = ($25,696).\n\n**$22,932.** This lowers the NPV by 10%: $25,480 × 90% = $22,932, as if the NPV moved in proportion to volume. The $600,000 investment does not change, so a 10% drop in volume moves the NPV by $51,176, about twice the base-case NPV, and turns the decision from accept to reject.",
+      "followups": [
+        "At what ticket volume would the NPV be exactly zero?",
+        "Why doesn't the depreciation tax shield change with volume?",
+        "How would a 10% higher volume change the NPV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00236.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests sensitivity analysis: change one assumption, hold every other at its base value, and see how far the result moves.\n\nThe idea: an NPV is built from several estimates, and the decision rests more heavily on some than on others. Moving them one at a time shows which ones matter. The chapter's simplest version moves each assumption 10% in each direction.\n\nFor a change in volume, only the cash flows that depend on volume move. Here that is the saving per ticket, $6 × (1 - 25%) = $4.50 after tax. The investment and the depreciation tax shield are set by the $600,000 cost, so they stay where they are.\n\n| Item | Base, 30,000 tickets | 10% lower, 27,000 tickets |\n|---|---:|---:|\n| After-tax savings at $4.50 a ticket | $135,000 | $121,500 |\n| Depreciation tax shield | 30,000 | 30,000 |\n| Annual after-tax cash flow | $165,000 | $151,500 |\n| Present value at 3.790787 | $625,480 | $574,304 |\n| Less: investment | (600,000) | (600,000) |\n| NPV | $25,480 | ($25,696) |\n\nThe NPV is the small difference between two large numbers, so a modest change in volume moves it by far more than 10%: here by $51,176, about twice the base-case NPV, enough to turn accept into reject. That is what the chapter calls highly sensitive. The answer is ($25,696), and volume is the assumption Cub should verify before it commits. See [One Assumption at a Time](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#one-assumption-at-a-time).",
+      "followups": [
+        "How does a tornado table improve on a 10% table?",
+        "Why does the NPV move more than 10% here?",
+        "Which other assumptions should Cub test this way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00236.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the new volume.** 10% × 30,000 = 3,000 tickets, so volume falls to 27,000.\n2. **Find the after-tax saving per ticket.** $6 × (1 - 25%) = $4.50.\n3. **Compute the new annual cash flow.** 27,000 × $4.50 = $121,500 of after-tax savings, plus the $30,000 depreciation tax shield, which does not change: $151,500.\n4. **Discount it.** $151,500 × 3.790787 = $574,304.\n5. **Subtract the investment.** $574,304 - $600,000 = ($25,696).\n6. **Check with the change alone.** 3,000 × $4.50 = $13,500 a year, and $13,500 × 3.790787 = $51,176. $25,480 - $51,176 = ($25,696).\n\nThe answer is ($25,696).\n\nOn the exam, ask which cash flows the changed assumption touches. Volume moves the savings, after tax; it leaves the investment and the depreciation tax shield alone.",
+      "followups": [
+        "What if the saving per ticket fell 10% instead?",
+        "How much NPV is each 1,000 tickets worth?",
+        "Would a higher tax rate make volume matter less?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00236.mcq-explain-choices": 1,
+    "MCQ-BAR-00236.mcq-concept": 1,
+    "MCQ-BAR-00236.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01389",
+  "hash": "9268985a457a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01389.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. When a term endowment's term ends, its principal is released unless the donor named a purpose for it, and a named purpose keeps it restricted until it is spent for that purpose.\n\n**$0.** This releases the whole $120,000 on January 1, Year 5, when the four years ended. That is right only if the principal could then be used for any purpose. Bruin's donor required it to be spent on scholarships, so the end of the term lifts the time restriction but not the purpose restriction.\n\n**$50,000.** This is the amount released in Year 5, the scholarships awarded. The question asks what remains restricted, which is the principal not yet spent on scholarships.\n\n**$70,000.** This is the answer: $120,000 - $50,000. The $50,000 spent on scholarships satisfied the donor's purpose and was released; the rest waits for future scholarships.\n\n**$120,000.** This keeps the whole principal restricted, as if nothing could be released until all of it is spent. A purpose restriction is released amount by amount as the NFP spends for the purpose.\n\nThe board's $40,000 designation for scholarships is a separate matter. It is the board's own limit on cash no donor restricted, so it stays in net assets without donor restrictions and adds nothing to this answer.\n\n| Date | Event | Restricted principal |\n|---|---|---:|\n| Jan 1, Year 1 | Gift received | $120,000 |\n| Jan 1, Year 5 | Term ends; scholarship purpose remains | 120,000 |\n| During Year 5 | $50,000 awarded and released | 70,000 |",
+      "followups": [
+        "What if the donor allowed any use after four years?",
+        "How is the gift's investment return classified?",
+        "Is the remaining $70,000 available in the liquidity note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01389.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a term endowment is classified during and after its term.\n\nThe idea: a term endowment is a temporary endowment. The donor wants the money invested for a while, then used. So it starts out restricted like any endowment, and what happens at the end depends on what the donor said about its use.\n\nThe rule: in a term endowment, the donor requires the gift to be invested for a stated period, or until a stated event, after which the principal may be spent. Until then, the gift is in net assets with donor restrictions and kept apart from cash available for current use. When the term ends, the restriction on the principal expires and it is released to net assets without donor restrictions, unless the donor named a purpose for it. A named purpose keeps it restricted until it is spent for that purpose.\n\nApplied to Bruin: the $120,000 was restricted from Year 1 through the end of the term on January 1, Year 5. The donor named scholarships, so the principal stayed restricted after the term. The $50,000 of scholarships awarded in Year 5 was released, leaving $70,000 with donor restrictions at December 31, Year 5. The board's $40,000 designation is unrelated and stays without donor restrictions.\n\nHad the donor allowed any use, the whole $120,000 would have been released on January 1, Year 5, like the chapter's five-year example.\n\nSee [Term Endowments](/far/specialized-reporting/nfp-statement-of-financial-position#term-endowments).",
+      "followups": [
+        "What entry records the $50,000 release?",
+        "How does a permanent endowment differ from this gift?",
+        "Was the gift's cash kept apart before it was invested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01389.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the gift.** $120,000, with donor restrictions from January 1, Year 1.\n2. **Apply the end of the term.** On January 1, Year 5, the time restriction ends, but the donor named scholarships, so the principal stays restricted.\n3. **Release what was spent on the purpose.** $50,000 of scholarships in Year 5.\n4. **Compute what remains.** $120,000 - $50,000 = $70,000.\n5. **Leave out the board's designation.** The $40,000 is without donor restrictions.\n\nNet assets with donor restrictions for the principal are $70,000. On the exam, when a term ends, always ask whether the donor named a purpose for the principal.",
+      "followups": [
+        "What if Bruin had awarded no scholarships in Year 5?",
+        "How is the release shown in the statement of activities?",
+        "Why isn't the board's $40,000 restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01389.mcq-explain-choices": 1,
+    "MCQ-FAR-01389.mcq-concept": 1,
+    "MCQ-FAR-01389.mcq-steps": 1
+  }
+}

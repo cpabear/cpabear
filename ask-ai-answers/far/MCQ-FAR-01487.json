@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01487",
+  "hash": "75b7adf8100f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01487.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Overstated; overstated. The record that matches the source document is right, and here that is Grizzly's: it returned the cartons and recorded the debit memo correctly. The vendor's statement is simply behind.\n\n**No effect; no effect.** This treats the reversal as harmless because the subledger now agrees with the statement. Agreement reached by undoing a valid entry makes Grizzly's records wrong. Its books now carry $3,600 too much on each line.\n\n**No effect; overstated.** This sees the $3,600 credit put back into accounts payable but misses the debit that comes with it. Reversing the debit memo restores both sides of the original entry, so the returned cartons go back into inventory too.\n\n**Understated; understated.** This runs the reversal in the wrong direction. The debit memo reduced inventory and payables; reversing it raises both.\n\n**Overstated; overstated.** This is the answer. The reversal debits inventory and credits accounts payable for $3,600. Inventory now includes cartons that are in Sun Bear's warehouse, and payables include an amount Grizzly no longer owes. The staff's entry was:\n\n```journal\nDec 31, Year 2\nDr. Inventory[a] 3,600\n    Cr. Accounts payable[l] 3,600\n```\n\nThat entry should be reversed. The debit memo is a timing difference on the vendor's side: it stays on the vendor statement reconciliation as a reconciling item until Sun Bear issues its credit, and Grizzly asks Sun Bear for that credit memo. No entry is needed in Grizzly's books.",
+      "followups": [
+        "What if Grizzly had never recorded the debit memo?",
+        "How does a payment in transit differ from this?",
+        "When does the debit memo stop being a reconciling item?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01487.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a trap the chapter names: fixing the wrong record. When two records disagree, the one that matches the source document is right, whichever it is, and only the wrong one is corrected.\n\nA vendor statement reconciliation compares Grizzly's subledger account with the vendor's records, and each difference is classified. A timing difference is an item one side has recorded and the other has not yet, such as a payment in the mail or a debit memo the vendor has not yet credited. It needs no entry by Grizzly and clears when the vendor catches up. An error in Grizzly's records needs an entry. An error in the vendor's records is the vendor's to fix.\n\nGrizzly returned $3,600 of cartons on December 20, Sun Bear received them on December 23, and Grizzly recorded the debit memo. Its records match what happened; Sun Bear has not issued its credit yet. Reversing the memo makes the subledger agree with the statement by making Grizzly's records wrong: the debit to inventory brings back cartons Grizzly does not have, and the credit to payables restores a debt Grizzly does not owe. Both are overstated by $3,600.\n\nSee [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4) for Exercise 5.",
+      "followups": [
+        "How should Grizzly follow up on the missing credit memo?",
+        "How does the corrected Sun Bear reconciliation show the memo?",
+        "Which reconciling items need a ledger entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01487.mcq-explain-choices": 1,
+    "MCQ-FAR-01487.mcq-concept": 1,
+    "MCQ-FAR-01487.mcq-remember": 1
+  }
+}

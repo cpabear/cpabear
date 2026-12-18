@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00809",
+  "hash": "1ff4f29abb26",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00809.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an estate's sale of stock in satisfaction of a pecuniary bequest. An executor and a beneficiary of the estate are related under §267, but a sale to satisfy a pecuniary bequest is expressly excepted, so the estate deducts the loss.\n\n**A trust's sale of stock to a beneficiary of the same trust.** A fiduciary of a trust and a beneficiary of that trust are related under §267, so the loss is disallowed.\n\n**Ellis's sale of land to his granddaughter.** A grandchild is a lineal descendant, and lineal descendants are family under §267, so the loss is disallowed even at fair market value. Her plan to hold the land as an investment does not matter.\n\n**An estate's sale of stock in satisfaction of a pecuniary bequest.** This is the answer. The executor and the beneficiary are related parties, but the definition carves out a sale or exchange to satisfy a pecuniary bequest, so the estate's loss is deductible.\n\n**Kodiak Partners' sale of equipment to a partner who owns 60%.** Under §707(b), a partnership and a partner who owns more than 50% of its capital or profits are related, so the loss is disallowed.",
+      "followups": [
+        "Is an estate's sale to a residuary beneficiary also excepted?",
+        "Is a partner who owns 40% related to the partnership?",
+        "Can the granddaughter use Ellis's disallowed loss later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00809.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the breadth of the related party list, which reaches past family to trusts, estates, and partnerships, and the one exception written into it.\n\nIn plain English, the Code treats as insiders not just relatives but parties who sit close to both sides of a deal: a trustee selling to the trust's own beneficiary, an executor selling to the estate's beneficiary, a partnership selling to a controlling partner. A loss on a sale between insiders is disallowed, whatever the price.\n\n| Sale | Relationship | Seller's loss |\n|---|---|---|\n| Trust to its beneficiary | Fiduciary and beneficiary of the same trust (§267) | Disallowed |\n| Ellis to his granddaughter | Lineal descendant, family under §267 | Disallowed |\n| Estate, in satisfaction of a pecuniary bequest | Executor and beneficiary, but this sale is excepted | Deductible |\n| Partnership to a 60% partner | More-than-50% partner (§707(b)) | Disallowed |\n\nThe exception is written into the §267(b) definition itself: an executor and a beneficiary of the estate are related, except for a sale or exchange to satisfy a pecuniary bequest. Any other sale between them falls under the general rule.\n\nSo the estate's sale is the only one in which the seller deducts its loss. See [IRC §267(b)](/tcp/property-transactions/related-party-transactions#irc-267b).",
+      "followups": [
+        "Are a trust's grantor and its fiduciary related?",
+        "Does §707(b) count constructive ownership?",
+        "Is a niece a related party under §267?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00809.mcq-explain-choices": 1,
+    "MCQ-TCP-00809.mcq-concept": 1,
+    "MCQ-TCP-00809.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00935",
+  "hash": "b5ccc1de5f5d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00935.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is nothing, since a disclaimer precludes an Other Information section. AU-C 705 does not allow an Other Information section in a report that disclaims an opinion, so Bear's report is silent about the letter to shareholders and the rest of the annual report.\n\n**Nothing, since a disclaimer precludes an Other Information section.** This is the answer. A disclaimer strips the report down to what the auditor can say: that it was engaged to audit, that it does not express an opinion, why, management's responsibilities, and the independence statement. Commentary on other information, like key audit matters, is not part of that.\n\n**That the auditor read it and found nothing in it that needs reporting.** A conclusion about other information belongs in an Other Information section, and a report that disclaims an opinion may not include one.\n\n**That management is responsible for it, in an Other Information section.** The section is what is precluded, so none of its contents appear, including the description of management's responsibility for the other information.\n\n**That the auditor did not read it, because the opinion was disclaimed.** The report does not describe the auditor's work on the other information at all, whether done or not done. With a disclaimer, the section is simply left out.",
+      "followups": [
+        "What else does a nonissuer disclaimer leave out?",
+        "Why are key audit matters also excluded from a disclaimer?",
+        "How does the disclaimer's opening sentence read?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00935.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how far a nonissuer disclaimer cuts the report. The answer: further than any other opinion.\n\nIn plain English: a disclaimer means the auditor has no basis for saying anything about the financial statements, and the report is cut down to match. AU-C 705 removes the Other Information section along with key audit matters.\n\nWhat a nonissuer disclaimer keeps and drops:\n\n| Kept | Dropped |\n|---|---|\n| \"We were engaged to audit\" and \"We do not express an opinion\" | \"We have audited\" and the opinion |\n| Basis for Disclaimer of Opinion, with the reasons | The statement that the evidence is sufficient and appropriate |\n| Responsibilities of Management section | Reasonable assurance and the bulleted procedures |\n| Independence statement, moved to the auditor's responsibilities section | Key audit matters and any Other Information section |\n\nApplied to Bear: the annual report contains a letter to shareholders and other information that would normally get an Other Information section. Because the firm disclaims an opinion, the section is precluded, and the report says nothing about the other information. See [Disclaimer of Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#disclaimer-of-opinion).",
+      "followups": [
+        "What does the Basis for Disclaimer section say for Bear?",
+        "Does the management section survive a disclaimer?",
+        "Where does the independence statement go in a disclaimer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00935.mcq-explain-choices": 1,
+    "MCQ-AUD-00935.mcq-concept": 1,
+    "MCQ-AUD-00935.mcq-remember": 1
+  }
+}

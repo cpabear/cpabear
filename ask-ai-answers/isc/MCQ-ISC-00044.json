@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00044",
+  "hash": "65ec15563ed0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00044.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a sequence check. Grizzly wants a report of gaps and duplicates in a series of prenumbered checks, and that is exactly what a sequence check produces.\n\n**A sequence check.** This is the answer. A sequence check confirms that records are in order and that a series of prenumbered documents or system-assigned numbers has no gaps and no duplicates. Run against the check numbers in the disbursements journal, it lists every missing or repeated number, so someone can find out whether a missing check was voided, lost, stolen, or used without being recorded. The report is only half the control: it works only if someone investigates every gap and duplicate it reports.\n\n**A duplicate check.** A duplicate check rejects a transaction already entered, such as a second payment of the same invoice. It works on each entry as it is made, so it might stop a check number from being recorded twice. But it cannot see a check that was never recorded, and the missing numbers are Grizzly's main worry.\n\n**A limit check.** A limit check confirms that a value falls within set bounds, such as a payment below a ceiling. A missing check has no amount to test.\n\n**A completeness check.** A completeness check confirms that the required fields of a record are filled in. It works on records that exist, not on a record that is missing from a series. The word \"completeness\" is the lure: it sounds as if it would find missing items, but it checks fields, not sequences.",
+      "followups": [
+        "What could a gap in shipping document numbers mean?",
+        "How does a sequence check differ from a run-to-run total?",
+        "Which control detects records lost between processing runs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00044.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the sequence check, a processing control that finds records missing from a numbered series.\n\nPrenumbered documents are a control only if someone accounts for the numbers. If Grizzly prints checks 1001 through 1100, each number should appear in the disbursements journal once. If 1047 is missing, that check may have been voided, lost, or stolen, or used without being recorded. A sequence check does the accounting automatically: it confirms that a series of prenumbered documents or system-assigned numbers has no gaps and no duplicates, and lists each one for investigation.\n\nThe key point is what the sequence check looks at. The other choices test each entry as it is made:\n\n| Control | Looks at | Can it notice an entry never made? |\n|---|---|---|\n| Duplicate check | Each new entry against entries on file | No |\n| Limit check | One value in an entry | No |\n| Completeness check | The fields of one record | No |\n| Sequence check | The whole numbered series | Yes, as a gap |\n\nA missing check leaves nothing to test except a hole in the numbers, and only a control that looks at the series can see a hole. The chapter adds that the check works only if someone investigates every gap and duplicate it reports.\n\nGrizzly wants a daily list of check numbers missing from the journal or appearing twice. That is a sequence check's report, which is why it is the answer. See [Run-to-Run Totals and Sequence Checks](/isc/information-systems/enterprise-and-accounting-information-systems#run-to-run-totals-and-sequence-checks).",
+      "followups": [
+        "Is a sequence check an input or a processing control?",
+        "Do system-assigned numbers need sequence checks too?",
+        "What happens if no one investigates the reported gaps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00044.mcq-explain-choices": 1,
+    "MCQ-ISC-00044.mcq-concept": 1,
+    "MCQ-ISC-00044.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00080",
+  "hash": "32549cc03c30",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00080.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $321,000. Comprehensive income is net income of $300,000 plus OCI of $21,000: the AFS gain less the translation loss, net of tax.\n\n**$271,000.** This subtracts the dividends: $321,000 - $50,000. Dividends are distributions to owners. They reduce retained earnings but are not part of comprehensive income.\n\n**$321,000.** This is the answer. OCI is ($40,000 - $12,000) × 75% = $21,000, and comprehensive income is $300,000 + $21,000 = $321,000.\n\n**$328,000.** This adds OCI before tax: $300,000 + $28,000. Each OCI item carries its own tax effect, which reduces the $28,000 to $21,000.\n\n**$351,000.** This adds the error correction: $321,000 + $30,000. A prior period adjustment goes directly to beginning retained earnings. It is not part of the current period's net income or comprehensive income.\n\nThe $15,000 gain on equity securities is there to catch double counting. It is already inside the $300,000 of net income, because equity securities with readily determinable fair values are measured at fair value through net income. It is not added again, and it does not belong in OCI.",
+      "followups": [
+        "Why isn't the error correction in comprehensive income?",
+        "What if the equity securities gain had been put in OCI?",
+        "How much does Panda's AOCI change for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00080.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what comprehensive income includes and what it leaves out. Comprehensive income is net income plus OCI, which together make up the current period's changes in equity from nonowner sources. Three kinds of equity change stay out: investments by owners, distributions to owners, and corrections that belong to earlier periods.\n\n| Panda's item | Treatment |\n|---|---|\n| Net income, $300,000, including the $15,000 equity securities gain | In comprehensive income, once |\n| AFS gain, $40,000 before tax | OCI, net of tax |\n| Translation loss, $12,000 before tax | OCI, net of tax |\n| Error correction, $30,000 | Beginning retained earnings, not comprehensive income |\n| Cash dividends, $50,000 | Distribution to owners, not comprehensive income |\n\nOCI is reported net of tax: ($40,000 - $12,000) × (1 - 25%) = $21,000. Comprehensive income is $300,000 + $21,000 = $321,000.\n\nThe equity securities gain is the subtle item. It is unrealized, but equity securities with readily determinable fair values are measured at fair value through net income, so the gain is already counted and never enters OCI.\n\nThe rule that owner transactions and prior period corrections stay out of comprehensive income is in [Comprehensive Income and the Change in Equity](/far/financial-statement-presentation/comprehensive-income#comprehensive-income-and-the-change-in-equity).",
+      "followups": [
+        "How would OCI look in the before-tax format?",
+        "Where does the $30,000 correction appear in the statements?",
+        "Why are equity securities gains never in OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00080.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $300,000. The $15,000 equity securities gain is already in it, so do not add it again.\n2. **Pick out the OCI items.** The $40,000 AFS gain and the $12,000 translation loss.\n3. **Net them before tax.** $40,000 - $12,000 = $28,000.\n4. **Apply the tax.** $28,000 × (1 - 25%) = $21,000 of OCI, net of tax.\n5. **Add.** $300,000 + $21,000 = $321,000.\n6. **Leave out the rest.** The $30,000 error correction adjusts beginning retained earnings, and the $50,000 of dividends is a distribution to owners. Neither is comprehensive income.\n\nComprehensive income is $321,000.\n\nOn the exam, when net income is given, read what it already includes before adding anything to it.",
+      "followups": [
+        "What if the translation loss had no tax effect?",
+        "What if the AFS item had been a loss?",
+        "How would retained earnings change for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00080.mcq-explain-choices": 1,
+    "MCQ-FAR-00080.mcq-concept": 1,
+    "MCQ-FAR-00080.mcq-steps": 1
+  }
+}

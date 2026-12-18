@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00068",
+  "hash": "c7fe5d547219",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00068.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 97.50%. The agreed service time is 200 business hours, and only the 5 hours of weekday outages fall inside it: (200 - 5) ÷ 200 = 97.50%.\n\n**90.00%.** This counts the 15 hours of Sunday maintenance as downtime: (200 - 20) ÷ 200 = 90.00%. Sunday is outside the agreed service time of 8 a.m. to 6 p.m., Monday through Friday, so those hours are not downtime under the SLA.\n\n**97.02%.** This measures against every hour of the four weeks, 4 × 7 × 24 = 672 hours, and counts all 20 hours of outage: (672 - 20) ÷ 672 = 97.02%. The SLA promises availability only during business hours, so both the denominator and the downtime are too large.\n\n**97.50%.** This is the answer. Agreed service time is 10 hours a day × 20 business days = 200 hours. Downtime within it is 5 hours. Availability is (200 - 5) ÷ 200 = 195 ÷ 200 = 97.50%.\n\n**99.26%.** This divides by all 672 hours of the four weeks: (672 - 5) ÷ 672 = 99.26%. The downtime is right, but the denominator should be the 200 agreed hours.\n\nThe fact that the 5 hours came in two outages does not enter the calculation. Two outages averaging 2.5 hours each describe the mean time to repair, a reliability measure, not the availability percentage.",
+      "followups": [
+        "Would a Sunday outage ever count as downtime?",
+        "How much downtime would 99.9% allow in 200 hours?",
+        "How is availability computed from MTBF and MTTR?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00068.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an SLA's agreed service time sets both parts of the availability formula.\n\nThe idea: a provider promises availability only for the hours it agreed to cover. An outage outside those hours breaks no promise, and those hours are not part of the measure at all.\n\n$$\\text{Availability} = \\frac{\\text{Agreed service time} - \\text{Downtime}}{\\text{Agreed service time}} \\times 100\\%$$\n\n- **Agreed service time** is the period the system is supposed to be available, such as 24 hours a day or business hours only.\n- **Downtime** is the time the system is unavailable during the agreed service time.\n\nSo an SLA that covers business hours changes both the numerator and the denominator. An outage at 2 a.m. or maintenance scheduled for a Sunday is not downtime under it, and the denominator is the business hours, not every hour of the period.\n\nApplied to Grizzly:\n\n| Item | Hours | Inside the agreed service time? |\n|---|---:|---|\n| Business hours: 10 a day × 20 days | 200 | Yes, the denominator |\n| Weekday outages | 5 | Yes, so they are downtime |\n| Sunday maintenance | 15 | No, so it is ignored |\n\nAvailability is (200 - 5) ÷ 200 = 97.50%. See [Measures of System Availability](/isc/information-systems/availability#measures-of-system-availability).",
+      "followups": [
+        "How would a round-the-clock SLA change the result?",
+        "Does scheduled maintenance on a weekday count as downtime?",
+        "What do MTBF and MTTR add beyond this percentage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00068.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the SLA's coverage.** 8 a.m. to 6 p.m. is 10 hours a day, Monday through Friday.\n2. **Compute the agreed service time.** 10 hours × 20 business days = 200 hours.\n3. **Sort the outages.** The 5 hours of weekday outages fall during covered hours, so they are downtime. The 15 hours on Sunday fall outside, so they are not.\n4. **Compute the time available.** 200 - 5 = 195 hours.\n5. **Divide.** 195 ÷ 200 = 0.975, or 97.50%.\n\nThe calendar length of the period (four weeks, or 672 hours) never enters the calculation, and neither does the number of outages.\n\nOn the exam, set the denominator from the SLA before you look at any outage, then count only the downtime that falls inside it.",
+      "followups": [
+        "What if the maintenance had run into Monday morning?",
+        "How many outage hours would 99% availability allow here?",
+        "What was the mean time to repair for this period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00068.mcq-explain-choices": 1,
+    "MCQ-ISC-00068.mcq-concept": 1,
+    "MCQ-ISC-00068.mcq-steps": 1
+  }
+}

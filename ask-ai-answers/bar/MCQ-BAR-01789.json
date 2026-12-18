@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01789",
+  "hash": "0a941bc0b744",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01789.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000; $600,000. GASB 54 classifies a stabilization amount by the source of its constraint, and it sets a high bar for committed: formal action that limits spending to specific circumstances that are not expected to occur routinely.\n\n**$0; $1,000,000.** This treats the state-law reserve like one of the board's own ordinances, as committed. A requirement in another government's laws is an outside constraint the township cannot remove, which makes the $400,000 restricted.\n\n**$400,000; $0.** This gets the state-law reserve right but assumes a stabilization amount can never be committed. It can be, when the highest level of decision-making authority sets it aside by formal action for specific, non-routine circumstances. A governor's disaster declaration is such a circumstance, so the $600,000 is committed.\n\n**$400,000; $600,000.** This is the answer. The state law makes $400,000 restricted, and the disaster ordinance makes $600,000 committed.\n\n**$400,000; $1,100,000.** This also counts the revenue-shortfall amount as committed because the board acted by ordinance. Formal action is not enough: revenues can fall short of the budget in any year, so the condition is routine and the $500,000 stays unassigned. It cannot be reported as assigned either.\n\n| Arrangement | Classification | Amount |\n|---|---|---:|\n| State-law emergency reserve | Restricted | $400,000 |\n| Disaster ordinance | Committed | 600,000 |\n| Revenue-shortfall ordinance | Unassigned | 500,000 |\n| Informal repair reserve | Unassigned | 250,000 |",
+      "followups": [
+        "What must Panda disclose about the unassigned arrangements?",
+        "Could the informal reserve be reported as assigned?",
+        "How is the disaster ordinance recorded when adopted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01789.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how GASB 54 classifies stabilization arrangements, the rainy day amounts governments keep for emergencies or revenue shortfalls.\n\nThe idea: a rainy day amount feels set aside, but GASB 54 asks the same question as for any other amount, who imposed the constraint, and it adds a test for commitments so that ordinary budget gaps do not wall off fund balance.\n\nThe rule:\n\n- **Restricted** if enabling legislation, a constitution, or an outside party requires it.\n- **Committed** if the highest level of decision-making authority sets it aside by formal action, with specific circumstances for its use that are not expected to occur routinely.\n- **Unassigned** (in the general fund) if it meets neither test. It is never assigned.\n\nApplied to Panda Township: the state law is an outside requirement, so $400,000 is restricted. The disaster ordinance is formal action with a non-routine trigger, so $600,000 is committed. The revenue-shortfall ordinance is formal action too, but shortfalls happen routinely, so its $500,000 is unassigned, and the informal $250,000 is unassigned as well.\n\nThe chapter's table, and its example of a routine condition, are in [Stabilization Arrangements](/bar/governmental-transactions-and-items/fund-balances-and-components#stabilization-arrangements).",
+      "followups": [
+        "How does a minimum fund balance policy differ?",
+        "What makes a condition routine?",
+        "Are unassigned stabilization amounts described in the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01789.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each arrangement by who imposed it.** State law is an outside party; the ordinances and the informal policy are the board's own.\n2. **Classify the outside requirement.** The state-law reserve is restricted: $400,000.\n3. **Test each ordinance for a non-routine trigger.** A governor's disaster declaration is not routine, so $600,000 is committed. A revenue shortfall can happen in any year, so $500,000 is unassigned.\n4. **Classify the informal amount.** There is no formal action, so the $250,000 is unassigned.\n5. **Total each classification.** Restricted $400,000; committed $600,000.\n\nRestricted and committed fund balance are $400,000 and $600,000. On the exam, a stabilization amount that fails the committed test goes to unassigned, never to assigned.",
+      "followups": [
+        "How much of these arrangements is unassigned?",
+        "Would a board resolution work instead of an ordinance?",
+        "How does the restricted reserve appear in net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01789.mcq-explain-choices": 1,
+    "MCQ-BAR-01789.mcq-concept": 1,
+    "MCQ-BAR-01789.mcq-steps": 1
+  }
+}

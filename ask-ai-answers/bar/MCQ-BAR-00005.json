@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00005",
+  "hash": "be82f3aaff12",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00005.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 24.0%. Return on equity divides net income by average stockholders' equity: $180,000 ÷ [($700,000 + $800,000) ÷ 2] = $180,000 ÷ $750,000 = 24.0%.\n\n**12.0%.** This is the net profit margin: $180,000 ÷ $1,500,000. It measures income per dollar of revenue, not the return on the owners' investment.\n\n**15.0%.** This is return on assets: $180,000 ÷ average total assets of $1,200,000, which is ($1,100,000 + $1,300,000) ÷ 2. ROA measures the return on everything the company uses, however it is financed. ROE uses only the owners' share, equity.\n\n**22.5%.** This divides by ending equity: $180,000 ÷ $800,000. Net income was earned over the whole year, while equity changed during it, so when both balances are given, the denominator is their average.\n\n**24.0%.** This is the answer: $180,000 ÷ $750,000 = 24.0%.\n\nThe gap between ROA and ROE is leverage. Average assets are $1,200,000 ÷ $750,000 = 1.6 times average equity, and 15.0% × 1.6 = 24.0%.",
+      "followups": [
+        "Why is ROE higher than ROA for Cub?",
+        "When should I use ending equity instead of the average?",
+        "How does the DuPont model break down this 24.0%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00005.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests return on equity and why its denominator is an average.\n\nThe idea: ROE asks how much the owners earned on the money they have in the business. Net income is a flow, earned over the whole year. Equity is a balance at a point in time, and Cub's grew from $700,000 to $800,000 during the year. To match a full year's income with the equity in place while it was earned, the ratio uses the average of the beginning and ending balances.\n\nThe rule: ROE = Net income ÷ Average stockholders' equity. The chapter's profitability ratios differ mainly in their denominators:\n\n| Ratio | Formula | Cub, Year 2 |\n|---|---|---:|\n| Net profit margin | Net income ÷ Net revenue | 12.0% |\n| Return on assets | Net income ÷ Average total assets | 15.0% |\n| Return on equity | Net income ÷ Average stockholders' equity | 24.0% |\n\nFor Cub, average equity is ($700,000 + $800,000) ÷ 2 = $750,000, and $180,000 ÷ $750,000 = 24.0%, the answer.\n\nROE is higher than ROA because part of Cub's assets is financed with liabilities: average assets of $1,200,000 are 1.6 times average equity of $750,000. That leverage turns a 15.0% return on assets into a 24.0% return on equity. See [Profitability Ratios](/bar/business-analysis-historical/financial-statement-analysis#profitability-ratios).",
+      "followups": [
+        "What are Cub's average liabilities for Year 2?",
+        "Does a higher ROE always mean better performance?",
+        "What if only the ending equity balance were given?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00005.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Average the equity.** ($700,000 + $800,000) ÷ 2 = $750,000.\n2. **Divide net income by it.** $180,000 ÷ $750,000 = 0.24.\n3. **State it as a percentage.** 24.0%.\n4. **Set aside the other figures.** Revenue and total assets feed other ratios, not ROE. Dividing net income by revenue gives the 12.0% net profit margin, and by average assets of $1,200,000 the 15.0% ROA, both among the choices.\n\nThe answer is 24.0%.\n\nCheck it with the DuPont model: net profit margin of 12.0% ($180,000 ÷ $1,500,000) × asset turnover of 1.25 ($1,500,000 ÷ $1,200,000) × equity multiplier of 1.6 ($1,200,000 ÷ $750,000) = 24.0%.\n\nOn the exam, when a question gives both a beginning and an ending balance for the denominator, average them. Ending equity alone gives 22.5%, one of the choices.",
+      "followups": [
+        "What was Cub's return on assets for Year 2?",
+        "How does the equity multiplier connect ROA and ROE?",
+        "Which ratios use average balances instead of ending ones?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00005.mcq-explain-choices": 1,
+    "MCQ-BAR-00005.mcq-concept": 1,
+    "MCQ-BAR-00005.mcq-steps": 1
+  }
+}

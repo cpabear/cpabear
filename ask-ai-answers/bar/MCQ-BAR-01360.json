@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01360",
+  "hash": "0419d1fb3336",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01360.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $204,702. A tornado ranking moves each assumption across its own plausible range, and the swing is the difference in NPV between the two ends of that range.\n\n**$68,234.** This is the NPV gained at the favorable end, 11,000 units, which is 1,000 units above the base. It is only one side of the range. The swing measures from the unfavorable end all the way to the favorable end.\n\n**$136,468.** This is the NPV lost at the unfavorable end, 8,000 units, which is 2,000 units below the base. It too is only one side. Adding the two sides gives the swing.\n\n**$204,702.** Each unit adds $24 × 75% = $18 a year of after-tax cash flow, so each 1,000 units is worth $18,000 × 3.790787 = $68,234 of NPV. The range spans 11,000 - 8,000 = 3,000 units, so the swing is 3,000 × $18 × 3.790787 = $204,702.\n\n**$272,937.** This values each unit at its $24 pre-tax saving: 3,000 × $24 × 3.790787. The labor saving is taxed at 25%, so only $18 of each $24 reaches cash flow.\n\n| End of range | Volume | NPV |\n|---|---:|---:|\n| Unfavorable | 8,000 | ($76,871) |\n| Base | 10,000 | $59,597 |\n| Favorable | 11,000 | $127,831 |\n\nThe swing, $127,831 + $76,871 = $204,702, is wider than the $120,000 for the labor saving and the $75,000 for the discount rate, so volume goes at the top of the tornado. Its range also crosses zero, which makes it the assumption to verify first.",
+      "followups": [
+        "Why use plausible ranges instead of equal 10% changes?",
+        "What does a range that crosses zero tell management?",
+        "How would I find the volume where the NPV is zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01360.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the tornado ranking, a form of sensitivity analysis that sorts assumptions by how much each can move the result.\n\nThe idea: a table that moves every assumption 10% treats them as equally uncertain, and they are not. A labor saving measured by engineers is known closely; next year's volume is not. So each assumption is moved across its own plausible range, from its unfavorable end to its favorable end, and the swing in NPV between the ends shows how much that assumption could matter. Sorted with the widest swing on top, the bars look like a tornado.\n\nThe rule: the swing is the NPV at the favorable end less the NPV at the unfavorable end, with every other assumption held at base. An assumption whose range crosses zero is one that could reverse the decision.\n\nFor Kodiak, only the labor saving depends on volume. Each unit is worth $24 × 75% × 3.790787, about $68.23 of NPV. The range of 8,000 to 11,000 units spans 3,000 units, so the swing is $204,702: from ($76,871) at 8,000 units to $127,831 at 11,000. That beats the $120,000 swing for the labor saving and the $75,000 for the discount rate, so volume tops the ranking, and its range crosses zero.\n\nThe chapter's Bear Co. tornado reaches the same conclusion about volume. See [Ranking the Assumptions: A Tornado Table](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#ranking-the-assumptions-a-tornado-table).",
+      "followups": [
+        "How is a tornado table drawn as a chart?",
+        "Should Kodiak verify the labor saving second?",
+        "Why does a range crossing zero matter so much?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01360.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what volume changes.** Only the labor saving depends on volume; the contract, depreciation, and investment do not.\n2. **Value one unit after tax.** $24 × 75% = $18 a year.\n3. **Discount it over five years.** $18 × 3.790787 = $68.234 of NPV per unit.\n4. **Measure the range.** 11,000 - 8,000 = 3,000 units.\n5. **Compute the swing.** 3,000 × $68.234 = $204,702.\n6. **Check with the two ends.** At 8,000 units: $59,597 - 2,000 × $68.234 = ($76,871). At 11,000 units: $59,597 + 1,000 × $68.234 = $127,831. The difference is $204,702.\n\nThe swing is $204,702. On the exam, measure the swing across the whole range, not from the base to one end.",
+      "followups": [
+        "What is the NPV at 9,000 units?",
+        "How would a $20 labor saving change the swing?",
+        "Where does volume rank against the other assumptions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01360.mcq-explain-choices": 1,
+    "MCQ-BAR-01360.mcq-concept": 1,
+    "MCQ-BAR-01360.mcq-steps": 1
+  }
+}

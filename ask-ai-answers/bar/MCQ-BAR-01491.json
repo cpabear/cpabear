@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01491",
+  "hash": "b6dd42a9478a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01491.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Step 4, allocating the transaction price. The price of a contract with more than one performance obligation is split in proportion to the obligations' standalone selling prices, so a discount is shared by all of them unless evidence shows it belongs to only some.\n\n**Step 2, identifying the performance obligations.** Bear got this step right. The machine and the maintenance are each distinct, so the contract has two performance obligations, which is what Bear concluded.\n\n**Step 3, determining the transaction price.** The transaction price is the $100,000 Bear expects to receive, and Bear assigned exactly $100,000 in total ($90,000 + $10,000). The total is right; the split is not.\n\n**Step 4, allocating the transaction price.** This is where the error is. The standalone selling prices total $120,000, so the contract carries a $20,000 discount. Allocated by relative standalone selling price, the machine gets $100,000 × $90,000 ÷ $120,000 = $75,000, and the maintenance gets $100,000 × $30,000 ÷ $120,000 = $25,000. Bear gave the machine its full standalone selling price and pushed the whole discount onto the maintenance, with no evidence that the discount belongs there.\n\n**Step 5, recognizing revenue as control transfers.** Bear's timing is right: the machine's share at delivery on July 1, Year 1, and the maintenance's share evenly over the two years. The amounts recognized at those times are wrong only because the allocation is wrong.\n\n| Obligation | Bear's allocation | Correct allocation |\n|---|---:|---:|\n| Machine | $90,000 | $75,000 |\n| Maintenance | $10,000 | $25,000 |\n| Total | $100,000 | $100,000 |\n\nThe machine's revenue is overstated by $15,000, and the maintenance revenue over the two years is understated by the same amount.",
+      "followups": [
+        "What evidence lets a discount go to only some obligations?",
+        "How much revenue should Bear recognize in Year 1?",
+        "What if standalone selling prices change after inception?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01491.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the five-step model as a map for finding where a company's revenue accounting went wrong. BAR rarely asks you to list the steps; it gives you a contract and asks what is wrong with the treatment.\n\nThe five steps are: identify the contract, identify the performance obligations, determine the transaction price, allocate the transaction price, and recognize revenue when or as control transfers. Step 4 splits the transaction price among the performance obligations in proportion to their standalone selling prices. When the obligations are sold together for less than the sum of their standalone selling prices, the discount is spread over all of them unless observable evidence shows it belongs to only some.\n\nBear's contract passes Step 1, has two distinct obligations under Step 2, and has a $100,000 transaction price under Step 3. Bear's recognition pattern under Step 5 also fits: the machine at delivery and the maintenance evenly over two years. The problem is Step 4. The standalone selling prices total $120,000, so the $20,000 discount is shared 75% and 25%: $75,000 to the machine and $25,000 to the maintenance. Bear instead gave the machine its full $90,000 and left only $10,000 for the maintenance, which moves $15,000 of revenue forward to the delivery date.\n\nThe table in [The Five-Step Model in Brief](/bar/technical-accounting-assets-and-revenue/revenue-recognition#the-five-step-model-in-brief) lists where BAR questions focus within each step, and [Allocating a Bundle Discount](/bar/technical-accounting-assets-and-revenue/revenue-recognition#allocating-a-bundle-discount) works through the allocation.",
+      "followups": [
+        "What are the five criteria for a contract in Step 1?",
+        "How does Step 2 decide whether items are distinct?",
+        "Where do BAR questions on Step 3 usually focus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01491.mcq-explain-choices": 1,
+    "MCQ-BAR-01491.mcq-concept": 1
+  }
+}

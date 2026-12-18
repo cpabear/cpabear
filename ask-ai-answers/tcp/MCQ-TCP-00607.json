@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00607",
+  "hash": "68f6e6846fb2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00607.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $38,000. The loss that existed when Jordan contributed the land is his alone, and he also shares 40% of the loss that arose afterward.\n\n**$8,000.** This is only Jordan's 40% share of the decline after the contribution: 40% × ($120,000 - $100,000) = $8,000. It drops the $150,000 - $120,000 = $30,000 built-in loss, as if the loss had vanished at contribution. It has not: §704(c)(1)(C) reserves it for Jordan.\n\n**$20,000.** This splits Kodiak's whole $50,000 tax loss under the 40/60 agreement: 40% × $50,000 = $20,000. That would hand 60% of Jordan's precontribution loss to partners who contributed cash at full value. Only the $20,000 of later decline is shared.\n\n**$30,000.** This allocates the built-in loss to Jordan but stops there. Jordan is also a 40% partner in the $20,000 of loss that arose while Kodiak held the land, so $8,000 more is his.\n\n**$38,000.** This is the answer. Kodiak's tax loss is $100,000 - $150,000 = a $50,000 loss. The first $30,000 is Jordan's built-in loss. For the other partners, the land's basis is treated as its $120,000 FMV at contribution, so the loss they share is $120,000 - $100,000 = $20,000: 40% ($8,000) to Jordan and 60% ($12,000) to the others. Jordan's total is $30,000 + $8,000 = $38,000.\n\nThe three-year wait and the land's investment use would matter for the character of the loss, not for how much of it is Jordan's.",
+      "followups": [
+        "Is Jordan's $30,000 built-in loss capital or ordinary?",
+        "What if Jordan had sold the land before contributing?",
+        "What are the other partners' bases in their share of the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00607.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partnership allocates a **built-in loss** on contributed property.\n\nIn plain English, a contribution of property worth less than its basis is tax-free, just like a contribution of appreciated property, and the partnership takes the contributor's basis. That basis carries a loss nobody has deducted. Without a rule, the other partners could share in a loss that happened before they had any stake in the land.\n\nThe rule, §704(c)(1)(C): the built-in loss can be taken into account **only by the contributing partner**. For allocations to the other partners, the property's basis is treated as its FMV at contribution. So they can share only the decline after the contribution.\n\n| Kodiak's $50,000 tax loss | Jordan (40%) | Other partners (60%) |\n|---|---:|---:|\n| Built-in loss ($150,000 - $120,000) | $30,000 | $0 |\n| Decline after contribution ($120,000 - $100,000) | 8,000 | 12,000 |\n| Total | $38,000 | $12,000 |\n\nThe planning point follows from the table. Jordan waits for the partnership to sell before he gets his $30,000 loss. Had he sold the land to an unrelated buyer and contributed the cash, he could have deducted the loss at once. See [Depreciated Property](/tcp/entity-tax-planning/tax-planning-for-partnerships#depreciated-property).",
+      "followups": [
+        "Why can't the other partners share the built-in loss?",
+        "When is a loss on a sale to a partnership disallowed?",
+        "How does §724 treat this built-in loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00607.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Kodiak's tax loss.** Kodiak took Jordan's $150,000 basis: $100,000 - $150,000 = a $50,000 loss.\n2. **Find the built-in loss at contribution.** Basis $150,000 - FMV $120,000 = $30,000. Under §704(c)(1)(C), only Jordan takes it.\n3. **Find the loss after contribution.** For the other partners, the basis is treated as the $120,000 FMV: $120,000 - $100,000 = $20,000.\n4. **Share the later loss under the agreement.** Jordan 40% × $20,000 = $8,000; the others 60% × $20,000 = $12,000.\n5. **Add Jordan's pieces.** $30,000 + $8,000 = $38,000.\n6. **Check the total.** $38,000 + $12,000 = $50,000, the whole tax loss.\n\nAnswer: $38,000.\n\nSplit a built-in loss question at the FMV on the contribution date, the same way as a built-in gain question: the contributor takes everything between basis and that FMV, and the partners share what happens after.",
+      "followups": [
+        "What if the land had sold for $90,000?",
+        "What is Jordan's outside basis after the sale?",
+        "Does the allocation change if Kodiak uses the remedial method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00607.mcq-explain-choices": 1,
+    "MCQ-TCP-00607.mcq-concept": 1,
+    "MCQ-TCP-00607.mcq-steps": 1
+  }
+}

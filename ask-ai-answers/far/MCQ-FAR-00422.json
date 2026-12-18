@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00422",
+  "hash": "04a18427aeed",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00422.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $216,222. A bond's price is the present value of its face amount plus the present value of its coupons, both discounted at the market rate per period. With semiannual interest, that means 10 periods at 4%.\n\n**$200,000.** This treats the bonds as issued at par, which happens only when the coupon rate equals the market rate. A 10% coupon in an 8% market is worth more than face, so the bonds sell at a premium.\n\n**$215,971.** This uses the annual factors, 8% for five periods, with a $20,000 annual coupon: $200,000 × 0.680583 + $20,000 × 3.992710 = $136,117 + $79,854 = $215,971. Interest is paid every six months, so the rate per period is 8% ÷ 2 = 4%, there are 5 × 2 = 10 periods, and each coupon is $10,000.\n\n**$216,222.** This is the answer. The face amount is worth $200,000 × 0.675564 = $135,113, and the ten coupons $10,000 × 8.110896 = $81,109. The total is $216,222, a premium of $16,222.\n\n**$219,466.** This values the coupons with the annuity due factor: $135,113 + $10,000 × 8.435332 = $135,113 + $84,353 = $219,466. An annuity due assumes each payment comes at the start of a period, but bond interest is paid at the end of each period, so the ordinary annuity factor applies.\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 216,222\nCr. Bonds payable[l] 200,000\nCr. Premium on bonds payable[l] 16,222\n```",
+      "followups": [
+        "What is Panda's interest expense for the first half-year?",
+        "How is the premium shown on the balance sheet?",
+        "When would the annuity due factor be the right one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00422.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests bond pricing. A bond is two promises: one large payment at maturity, the face amount, and a stream of equal interest payments, the coupons. Investors pay today what those promises are worth to them, which is their present value at the return the market demands.\n\nThe rule: issue price = PV of the face amount + PV of the coupons, both discounted at the **market rate**. When interest is paid twice a year, three adjustments come first:\n\n- Coupon per period: $200,000 × 10% ÷ 2 = $10,000\n- Number of periods: 5 years × 2 = 10\n- Market rate per period: 8% ÷ 2 = 4%\n\nThen:\n\n| Piece | Computation | Present value |\n|---|---|--:|\n| Face amount | $200,000 × 0.675564 | $135,113 |\n| Coupons | $10,000 × 8.110896 | 81,109 |\n| Issue price | | $216,222 |\n\nThe face amount uses the present value of $1 factor because it is a single sum. The coupons use the ordinary annuity factor because they are equal payments made at the end of each period. The 10% coupon beats the 8% market rate, so investors pay more than face: a premium of $16,222.\n\nThat is why the answer is $216,222. The chapter's Grizzly example in [Bond Pricing](/far/liabilities/long-term-liabilities-and-bonds#bond-pricing) works the same way for a bond sold at a discount.",
+      "followups": [
+        "Why are the coupons discounted at the market rate, not 10%?",
+        "How does the premium affect interest expense each period?",
+        "What would the price be if the market rate were 10%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00422.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Convert to semiannual terms.** Coupon: $200,000 × 10% ÷ 2 = $10,000. Periods: 5 × 2 = 10. Market rate per period: 8% ÷ 2 = 4%.\n2. **Pick the factors.** Use the 4%, 10 periods column. The face amount is a single sum, so use the present value of $1, 0.675564. The coupons come at the end of each period, so use the ordinary annuity factor, 8.110896, not the annuity due.\n3. **Value the face amount.** $200,000 × 0.675564 = $135,113.\n4. **Value the coupons.** $10,000 × 8.110896 = $81,109.\n5. **Add them.** $135,113 + $81,109 = $216,222.\n6. **Check the direction.** The 10% coupon is above the 8% market rate, so the price should be above $200,000. It is, by a $16,222 premium.\n\nPanda received $216,222.\n\nOn the exam, the factor table often carries an extra column and an extra row, like the 8%, 5 periods column and the annuity due row here. Settle the rate and the number of periods per payment before you look at the table.",
+      "followups": [
+        "How much premium is amortized on June 30, Year 1?",
+        "What if interest were paid only once a year?",
+        "Why is the face amount discounted as a single sum?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00422.mcq-explain-choices": 1,
+    "MCQ-FAR-00422.mcq-concept": 1,
+    "MCQ-FAR-00422.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01153",
+  "hash": "bf95fca7351b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01153.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the disclosure meets DC4, but the related criteria must still be evaluated. Disclosing an incident makes the description right; it does not cure the control failure behind it.\n\n**It cures the failure, so the opinions on the controls can be unmodified.** Disclosure corrects the description, not the control. The backup job failed for nine days without an alert, and the failure cost customers nine days of data against a commitment of no more than one day. That still bears on whether the related criteria were met.\n\n**It meets DC4, but the related criteria must still be evaluated.** This is the answer. The incident resulted from controls that did not operate (the backups and the alerting) and caused a significant failure of a commitment, so DC4 requires it, and Polar's disclosure of its nature, timing, extent, and disposition meets DC4. The service auditor then evaluates the criteria those controls address, and an incident like this often leads to a modified opinion on design or operating effectiveness.\n\n**It requires a modified opinion on the description itself.** It is the reverse. A disclosure with the nature, timing, extent, and disposition is what DC4 asks for. Leaving the incident out would have misstated the description.\n\n**It removes the failed control from the scope of the examination.** Disclosure does not narrow the scope. The backup and alerting controls are stated in the description, and the opinions on design and operating effectiveness cover the controls the description states.\n\nThe 1,850 customers do not affect the answer.",
+      "followups": [
+        "What makes an event a system incident under DC4?",
+        "Is an outage a system incident, or only breaches?",
+        "How much detail should an incident disclosure give?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01153.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what disclosing a system incident does, and what it does not do.\n\nThe idea: a SOC 2® report has separate opinions on the description and on the controls. A disclosure fixes the first. It tells users the truth about what happened, but it cannot turn a failed control into a working one.\n\nThe rule: DC4 requires disclosure of incidents that (a) resulted from controls that were not suitably designed or operating effectively or (b) otherwise caused a significant failure to achieve a commitment or requirement. For each, the description gives its nature, its timing, and its extent (or effect) and disposition, without detail that would help an attacker. Disclosing an incident makes the description right but does not cure the control failure behind it: the service auditor still evaluates whether the related criteria were met, and a disclosed incident often leads to a modified opinion on design or operating effectiveness.\n\nApplied to Polar Inc.: the backup job failed for nine days with no alert, and nine days of data were lost against a commitment of no more than one day. Both DC4 conditions are met, and the disclosure satisfies DC4, so the incident gives no reason to modify the opinion on the description. The backup and alerting controls are still evaluated against their criteria, and the opinions on the controls may well be modified.\n\nSee [DC4: System Incidents](/isc/soc-engagements/the-system-description#dc4-system-incidents).",
+      "followups": [
+        "What is the difference between a system event and an incident?",
+        "Which signs point toward disclosing an incident?",
+        "Does a Type 1 description disclose incidents too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01153.mcq-explain-choices": 1,
+    "MCQ-ISC-01153.mcq-concept": 1
+  }
+}

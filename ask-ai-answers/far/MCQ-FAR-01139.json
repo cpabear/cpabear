@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01139",
+  "hash": "1bff90259c43",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01139.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is prepaid insurance. A financial instrument is cash, an ownership interest in an entity, or a contract that gives one party a right to receive cash or another financial instrument and the other party a matching obligation. Prepaid insurance fits none of these.\n\n**Accounts receivable from customers.** This is a financial instrument. A receivable is a contract that gives Bear the right to collect cash, so it is a financial asset, and the customer owes a matching financial liability. Picking it assumes only investments count, but receivables from operations are financial assets too.\n\n**Notes payable to a bank.** Also a financial instrument. The note obliges Bear to pay cash, so it is a financial liability, and the bank holds the matching financial asset. Picking it assumes a financial instrument must be an asset, but the same contract is an asset to one party and a liability to the other.\n\n**Prepaid insurance for next year.** This is the answer. Bear paid in advance, and the insurer will settle by providing coverage, a service, not by paying cash or delivering another financial instrument. So it is not a financial asset and not a financial instrument, like prepaid rent or inventory.\n\n**Shares of Polar Inc. held as an investment.** A financial instrument. An ownership interest in another entity is named in the definition itself, even though it gives Bear no contractual right to receive cash. Picking it assumes every financial instrument must be a contract to receive cash.\n\n| Item | Settled with | Financial instrument? |\n|---|---|---|\n| Accounts receivable | Cash received | Yes |\n| Notes payable | Cash paid | Yes |\n| Prepaid insurance | Insurance coverage | No |\n| Shares of Polar | Ownership interest | Yes |",
+      "followups": [
+        "Is cash itself a financial instrument?",
+        "Why is inventory not a financial asset?",
+        "Are bonds payable financial instruments for the issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01139.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as a financial instrument. The idea: a financial instrument is a claim settled in money or in other financial claims, not in goods or services.\n\nThe rule: a financial instrument is cash, an ownership interest in an entity, or a contract that creates a financial asset for one party and a financial liability (or equity instrument) for the other. A contract's financial asset is a right to receive cash or another financial instrument, and the matching financial liability is an obligation to deliver them. Receivables, debt securities, and equity securities are financial assets; accounts payable, notes payable, and bonds payable are financial liabilities.\n\nApplied to Bear's items:\n\n- The receivables are rights to collect cash from customers.\n- The note payable is an obligation to pay cash to the bank.\n- The shares of Polar are an ownership interest in an entity.\n- The prepaid insurance is a right to receive coverage, a service. No cash or financial instrument changes hands when it is used up, so it is not a financial instrument.\n\nThe same test rules out inventory, prepaid rent, and equipment: they are assets, but they produce cash only by being used or sold. This chapter covers the investor's side of financial instruments, debt and equity securities held as assets; see [Financial Instruments](/far/assets/investments#financial-instruments).",
+      "followups": [
+        "Which financial instruments does this chapter cover?",
+        "Is unearned revenue a financial liability?",
+        "How is a debt security different from an equity security?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01139.mcq-explain-choices": 1,
+    "MCQ-FAR-01139.mcq-concept": 1,
+    "MCQ-FAR-01139.mcq-remember": 1
+  }
+}

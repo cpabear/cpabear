@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01417",
+  "hash": "e271fc707c34",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01417.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a material lawsuit filed against Kodiak. Part I of Form 10-Q holds the quarter's financial information, and Part II holds other information, such as legal proceedings and material changes to risk factors.\n\n**Statement of cash flows.** The condensed interim financial statements, including the statement of cash flows, are Item 1 of Part I. They are unaudited but reviewed by the independent auditor.\n\n**Interim MD&A.** Management's discussion and analysis is Item 2 of Part I. In a 10-Q it focuses on material changes since the last annual report rather than repeating the full annual discussion.\n\n**Interest rate risk.** Quantitative and qualitative disclosures about market risk are Item 3 of Part I. In a 10-Q they cover material changes in market risk, such as exposure to interest rates, since the last 10-K.\n\n**Material lawsuit.** This is the answer. Legal proceedings are among the other information in Part II, so a material lawsuit filed against Kodiak during the quarter is reported there.\n\n| Part | Item | Content |\n|---|---|---|\n| Part I | Item 1 | Condensed interim financial statements |\n| Part I | Item 2 | Interim MD&A |\n| Part I | Item 3 | Changes in market risk since the last 10-K |\n| Part II | Other information | Legal proceedings, changes to risk factors |",
+      "followups": [
+        "How do the 10-Q items compare with the 10-K items?",
+        "Why is there no 10-Q for the fourth quarter?",
+        "When is a non-accelerated filer's 10-Q due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01417.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how Form 10-Q is organized.\n\nThe idea: the 10-Q keeps investors informed between annual reports. Its first part is the quarter's financial information, the same three kinds of information as Items 7, 7A, and 8 of the 10-K, but condensed and focused on what changed. Its second part collects other matters investors should know about.\n\nThe rule: Part I of the 10-Q contains:\n\n- **Item 1, Financial Statements:** a condensed interim balance sheet, income statement, statement of comprehensive income, statement of cash flows, and analysis of changes in stockholders' equity, with comparative periods and notes. They are reviewed, not audited.\n- **Item 2, MD&A:** an interim discussion focused on material changes since the last annual report.\n- **Item 3, Market Risk:** material changes in market risk since the last 10-K.\n\nPart II covers other information, such as legal proceedings and material changes to risk factors.\n\nApplied to Kodiak: the statement of cash flows belongs in Item 1, the interim MD&A in Item 2, and the change in interest rate exposure in Item 3, all in Part I. A material lawsuit is a legal proceeding, so it goes in Part II.\n\nSee [Form 10-Q (Quarterly Report)](/far/specialized-reporting/public-company-reporting#form-10-q-quarterly-report).",
+      "followups": [
+        "What periods do the 10-Q income statements cover?",
+        "How is income tax expense computed for a quarter?",
+        "What are the 10-Q deadlines for each filer category?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01417.mcq-explain-choices": 1,
+    "MCQ-FAR-01417.mcq-concept": 1,
+    "MCQ-FAR-01417.mcq-remember": 1
+  }
+}

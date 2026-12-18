@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01700",
+  "hash": "bb052cec6259",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01700.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000,000. The government-wide statements report only the primary government's governmental and business-type activities; fiduciary funds, trust and custodial alike, are left out.\n\n**$66,000,000.** This adds the governmental funds' $30,000,000 of fund balances to the $36,000,000 of business-type activities. Fund balance is the governmental funds' modified accrual measure. The government-wide statements use the economic resources measurement focus and the accrual basis, so they report the net position of governmental activities, $84,000,000, instead.\n\n**$120,000,000.** This is the answer: $84,000,000 of governmental activities plus $36,000,000 of business-type activities. Neither fiduciary fund is included.\n\n**$120,500,000.** This adds the $500,000 custodial fund, perhaps on the idea that only trust funds are excluded. Custodial funds are fiduciary funds too. The taxes they hold belong to other governments, so they appear only in the fiduciary fund statements.\n\n**$171,600,000.** This adds both fiduciary funds: $120,000,000 + $51,100,000 + $500,000. Fiduciary funds share the accrual basis with the government-wide statements, which makes this mistake easy, but their resources are held for others and cannot pay for the city's programs. They are never included, not even in a separate column.",
+      "followups": [
+        "Where do the pension trust fund's balances appear instead?",
+        "Is a fiduciary component unit in the government-wide statements?",
+        "Do fiduciary funds report investments at fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01700.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where fiduciary funds appear in a government's basic financial statements. The idea: fiduciary resources belong to others, such as retirees or school districts, so they are kept out of the statements that show the government's own position.\n\nThe rule has two parts. All fiduciary funds use the economic resources measurement focus and the accrual basis, the same as proprietary funds and the government-wide statements: additions are recognized when earned, deductions when incurred, and investments are generally reported at fair value. But fiduciary funds are never included in the government-wide statements. They appear only in the statement of fiduciary net position and the statement of changes in fiduciary net position.\n\nApplied here, the government-wide statement of net position totals the primary government's two kinds of activities: $84,000,000 + $36,000,000 = $120,000,000. The pension trust fund's $51,100,000 and the custodial fund's $500,000 stay out, even though both are measured on the same accrual basis. The $30,000,000 of governmental fund balances is not used either, since the government-wide statements report governmental activities on the accrual basis.\n\nThe warning in [Measurement Focus and Basis of Accounting](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#measurement-focus-and-basis-of-accounting) makes the same point.",
+      "followups": [
+        "When are additions recognized in a fiduciary fund?",
+        "Which statements report the custodial fund's $500,000?",
+        "Are fiduciary component units handled the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01700.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify what the government-wide statements include.** They report governmental activities and business-type activities, which add to the total for the primary government. Fiduciary funds are excluded.\n2. **Pick the governmental figure.** Use the net position of governmental activities, $84,000,000, not the $30,000,000 of governmental fund balances, which is a modified accrual measure.\n3. **Add business-type activities.** $84,000,000 + $36,000,000 = $120,000,000.\n4. **Leave out every fiduciary fund.** The pension trust fund's $51,100,000 and the custodial fund's $500,000 are reported only in the fiduciary fund statements.\n\nTotal net position of the primary government is $120,000,000. On the exam, cross out every fiduciary balance before you add anything for the government-wide statements.",
+      "followups": [
+        "Where does the custodial fund's $500,000 appear?",
+        "Does a fiduciary component unit join the primary government total?",
+        "What basis of accounting do fiduciary funds use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01700.mcq-explain-choices": 1,
+    "MCQ-BAR-01700.mcq-concept": 1,
+    "MCQ-BAR-01700.mcq-steps": 1
+  }
+}

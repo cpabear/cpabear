@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01115",
+  "hash": "8bc03589e76d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01115.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is paying $20,000 of the bank loan under his guarantee. Debt basis comes only from a debt the S corporation owes directly to the shareholder, and a payment under a guarantee is the one choice that makes Polar owe Jordan.\n\n**Guaranteeing a new loan.** A guarantee is a promise to pay if Polar does not. Polar still owes the bank, so the guarantee creates no debt basis unless and until Jordan actually pays. A second guarantee works no differently from the first.\n\n**Pledging his own securities.** Putting up collateral is like a guarantee: Jordan's assets are at risk, but Polar owes the bank, not Jordan. No debt runs from Polar to him, so there is no debt basis.\n\n**Recording the loan as owed to him.** Debt basis depends on the real debt, not on how the corporation's books label it. A bank loan to the corporation that the shareholder guarantees does not create debt basis, however the paperwork describes it.\n\n**Paying $20,000 under his guarantee.** This is the answer. Once Jordan pays the bank, Polar owes him the $20,000 it would otherwise have owed the bank. That is a debt running directly to Jordan, so his debt basis becomes $20,000, and he can deduct up to $20,000 of this year's loss before the at-risk and passive activity rules.\n\n| Arrangement | Does Polar owe Jordan? | Debt basis |\n|---|---|---:|\n| New guarantee | No | $0 |\n| Pledge of collateral | No | 0 |\n| Book entry only | No | 0 |\n| Payment under the guarantee | Yes | $20,000 |\n\nTwo other ways to get debt basis are a direct loan to Polar and a back-to-back loan, in which Jordan borrows on his own note and lends the proceeds to Polar.",
+      "followups": [
+        "How does a back-to-back loan create debt basis?",
+        "What happens to debt basis when Polar repays Jordan?",
+        "Which basis do losses reduce first, stock or debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01115.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where debt basis comes from. The idea: a shareholder can deduct S corporation losses only up to what he has invested in the corporation itself. Stock basis measures his equity; debt basis measures money the corporation owes him. A risk he has taken for the corporation's lenders, such as a guarantee, is not money the corporation owes him.\n\nThe rule: debt basis arises only from a loan the shareholder makes directly to the corporation. That includes a back-to-back loan, in which the shareholder borrows personally and lends the money to the corporation. It does not include a guarantee of the corporation's loan, unless and until the shareholder actually pays on it, and the paperwork cannot turn a guaranteed bank loan into a shareholder loan.\n\nApplied to Jordan: a new guarantee, a pledge of his securities, or a book entry all leave Polar owing the bank, so none gives him basis. Paying $20,000 to the bank under his guarantee does: Polar now owes that $20,000 to Jordan. With $20,000 of debt basis, Jordan can deduct up to $20,000 of this year's loss, and any excess stays suspended until he has more basis.\n\nThe chapter's table of approaches is in [Loans and Debt Basis](/tcp/entity-tax-planning/tax-planning-for-s-corporations#loans-and-debt-basis).",
+      "followups": [
+        "Why doesn't S corporation debt add to stock basis?",
+        "How is a suspended loss used in a later year?",
+        "What gain results if Polar repays Jordan early?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01115.mcq-explain-choices": 1,
+    "MCQ-TCP-01115.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00772",
+  "hash": "f80a18baea69",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00772.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a quarterly check cannot meet a next-morning commitment. A CUEC can be part of a suitable design, but like any control, it counts only if it would catch the problem in time.\n\n**CUECs cannot be considered in evaluating the design of controls.** This has the rule backward. Suitability of design is evaluated assuming that the CUECs in the description are performed, so a customer's control can be part of what makes a design suitable.\n\n**The service auditor did not test whether customers performed it.** The service auditor never tests CUECs. They are performed by user entities, outside the examination, and the opinion is conditioned on user entities performing them. An untested CUEC is normal, not a flaw.\n\n**The reconciliation addresses accuracy, not completeness.** A reconciliation of Panda's inventory records to the customers' own order records would turn up orders that never reached the platform, so it does address completeness. What it cannot do is act fast enough.\n\n**A quarterly check cannot meet a next-morning commitment.** This is the answer. Panda promises that orders are posted by 7:00 a.m. the next day. Even if every customer performed the reconciliation perfectly, a missing feed file would surface weeks or months after that deadline had passed. Because nothing at Panda detects a file that never arrives, the missing control is a design deficiency for PI1.2.\n\nPanda needs a control of its own that acts in time, such as an alert when an expected file has not arrived by its deadline.",
+      "followups": [
+        "What if customers reconciled their records every morning instead?",
+        "How would Panda's missing-file alert be tested?",
+        "Must Panda's description list the reconciliation as a CUEC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00772.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how complementary user entity controls (CUECs) fit into the evaluation of design, and why timing decides whether a control can carry a commitment.\n\nThe idea: a service organization does not have to do everything itself. Some controls belong to its customers, and the description lists them as CUECs. When the service auditor asks whether Panda's controls are suitably designed, it assumes those customer controls are performed. But assuming a control is performed does not make it effective for every purpose. It still has to be able to keep the specific promise.\n\nThe rule: a control is suitably designed if, operating as described and assuming the CUECs and CSOCs are performed, it would provide reasonable assurance that the commitment is achieved. A control helps only if it acts in time to meet the commitment.\n\n| Question | Panda's quarterly reconciliation |\n|---|---|\n| May it count in the design evaluation? | Yes, as a CUEC it is assumed performed |\n| Would it detect a missing feed file? | Yes, eventually |\n| Would it detect it in time to post orders by 7:00 a.m. the next day? | No |\n\nThat last row decides the question. Case 1 has the same pattern: Polar Inc. pointed to customers reconciling their ledgers to bank statements monthly, which cannot achieve a commitment that transactions appear the next morning. So the CUEC does not rescue Panda's design, and the missing control over files that never arrive is a design deficiency. See [Case 1: Processing Integrity](/isc/soc-engagements/soc-2-control-cases#case-1-processing-integrity).",
+      "followups": [
+        "Why does the service auditor never test CUECs?",
+        "What control would make Panda's design suitable?",
+        "Would a sequence check catch a feed file that never arrives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00772.mcq-explain-choices": 1,
+    "MCQ-ISC-00772.mcq-concept": 1,
+    "MCQ-ISC-00772.mcq-remember": 1
+  }
+}

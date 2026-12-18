@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00464",
+  "hash": "c6f762a95865",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00464.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. On January 1, Year 3, the license stops being amortized, and its $600,000 carrying amount is below its fair value at both impairment tests.\n\n**$0.** This is the answer. Carrying amount on January 1, Year 3: $1,000,000 - 2 × $200,000 = $600,000. When the life becomes indefinite, Panda stops amortizing and tests the license: the $1,100,000 fair value exceeds $600,000, so there is no loss. At December 31, Year 3, the $850,000 fair value still exceeds $600,000. No amortization and no impairment.\n\n**$150,000.** This restores the license to its $1,000,000 cost, as if it had been indefinite-lived from the start, then tests it against the $850,000 fair value: $1,000,000 - $850,000 = $150,000. The change is prospective, so amortization already recognized is not reversed.\n\n**$200,000.** This keeps amortizing the license over the rest of its 5-year term: $600,000 ÷ 3 = $200,000. Once its life is indefinite, it is no longer amortized.\n\n**$250,000.** This writes the license up to its $1,100,000 fair value when its life becomes indefinite, then records a loss when fair value falls to $850,000: $1,100,000 - $850,000 = $250,000. The license keeps its $600,000 carrying amount; an intangible is not written up to fair value.",
+      "followups": [
+        "What if the December fair value had been $500,000?",
+        "What if renewals became costly again in Year 5?",
+        "Is the license tested every year from now on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00464.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the change from a finite to an indefinite useful life.\n\nUseful lives are reassessed every year, and the answer can move either way. When a regulator starts renewing a license routinely at little cost and the owner plans to keep renewing, nothing limits the license's life anymore, so it becomes indefinite-lived.\n\nThe rule: the entity stops amortizing and tests the asset for impairment with the indefinite-lived test, fair value against carrying amount. From then on, it is treated like any other indefinite-lived intangible: no amortization, and an impairment test at least annually. The change is prospective:\n\n- Amortization already recognized is not reversed.\n- The asset is not written up to fair value.\n- Its carrying amount on the date of the change becomes its basis.\n\n| Date | Carrying amount | Fair value | Loss |\n|---|---:|---:|---:|\n| January 1, Year 3 (change in life) | $600,000 | $1,100,000 | $0 |\n| December 31, Year 3 (annual test) | 600,000 | 850,000 | 0 |\n\nThe $600,000 is $1,000,000 less two years of amortization at $200,000. With amortization stopped and fair value above $600,000 at both tests, Year 3 expense is $0, and the license stays at $600,000. See [From Finite to Indefinite Life](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#from-finite-to-indefinite-life).",
+      "followups": [
+        "What does the reverse change, indefinite to finite, require?",
+        "Why isn't the earlier amortization added back?",
+        "What other changes can make a life indefinite?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00464.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amortization through Year 2.** $1,000,000 ÷ 5 = $200,000 a year; two years = $400,000.\n2. **Find the carrying amount on the change date.** $1,000,000 - $400,000 = $600,000.\n3. **Stop amortizing.** From January 1, Year 3, the life is indefinite, so Year 3 amortization is $0.\n4. **Test on the change date.** Fair value $1,100,000 against carrying amount $600,000: no loss, and no write-up.\n5. **Run the annual test.** Fair value $850,000 against carrying amount $600,000: no loss.\n6. **Add the expenses.** $0 + $0 = $0.\n\nThe answer is $0.\n\nOn the exam, a drop in fair value is an impairment only if fair value falls below the carrying amount, not merely below an earlier fair value.",
+      "followups": [
+        "What is the license's carrying amount at December 31, Year 3?",
+        "What if the change had come on January 1, Year 5?",
+        "What if the December fair value had been $550,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00464.mcq-explain-choices": 1,
+    "MCQ-BAR-00464.mcq-concept": 1,
+    "MCQ-BAR-00464.mcq-steps": 1
+  }
+}

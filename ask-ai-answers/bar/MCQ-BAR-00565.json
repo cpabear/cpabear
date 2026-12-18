@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00565",
+  "hash": "6d49b03c382e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00565.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($120,000), a benefit. The earnings target is a performance condition, and it was missed, so the RSUs will never vest. Cost for an award with a performance condition is recognized only if the award vests, so cumulative cost falls from $120,000 to zero, and Bear recognizes a $120,000 benefit in Year 3.\n\n**($120,000).** This is the answer: the $60,000 recognized in each of Years 1 and 2 is reversed.\n\n```journal\nDec 31, Year 3\nDr. Additional Paid-In Capital (RSUs)[e] 120,000\nCr. Compensation Expense[x] 120,000\n```\n\n**($60,000).** This reverses only the cost recognized in Year 2. When a performance condition is not met, all the cost recognized for the award is reversed, so cumulative cost falls to zero, including Year 1's $60,000.\n\n**$0.** This stops recognizing cost in Year 3 but keeps the $120,000 recognized in Years 1 and 2. Earlier cost for an award with a performance condition stands only if the award vests, and this one will not, so the cost is reversed.\n\n**$60,000.** This treats the earnings target like a market condition and recognizes the last third because the managers stayed. A market condition is priced into fair value, so its cost stands if the service is provided. An earnings target is a performance condition, which is not built into fair value, so missing it reverses the cost.\n\nThe $14 share price at year-end is there to distract. The RSUs are settled in shares, so their cost was fixed at the $20 grant-date price, and a performance condition affects whether that cost is kept, not its amount.",
+      "followups": [
+        "What if the target were a share price instead?",
+        "What if Bear had judged the target improbable in Year 2?",
+        "What if half the managers had left in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00565.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a performance condition is not met, and how that differs from a market condition.\n\nThe idea: a performance condition, such as an earnings target, is not built into the award's fair value. Instead, it acts like an on-off switch. While meeting the target is probable, cost is recognized over the service period. If the award ends up not vesting because the target is missed, the switch goes off for good, and all the cost recognized for it is reversed. A market condition, such as a share price target, works differently: its chance of being missed is already in the grant-date fair value, so cost stands as long as the employees provide the service.\n\n| Condition missed | Effect on cost already recognized |\n|---|---|\n| Service (employee leaves) | Reversed |\n| Performance (earnings target) | Reversed |\n| Market (share price target) | Kept, if the service is provided |\n\nBear's RSUs were measured at 9,000 × $20 = $180,000, or $60,000 a year, and the target was judged probable through Year 2, so $120,000 was recognized. On December 31, Year 3, the target is missed and the RSUs will never vest. Cumulative cost goes from $120,000 to zero, a $120,000 benefit in Year 3. The managers' staying does not help, because service alone does not vest this award. See [Vesting Conditions](/bar/technical-accounting-assets-and-revenue/stock-compensation#vesting-conditions).",
+      "followups": [
+        "Why is a market condition treated differently?",
+        "How does a performance condition differ from a service condition?",
+        "Would the answer change for stock options?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00565.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure total cost.** RSU fair value is the grant-date share price: 9,000 × $20 = $180,000, or $60,000 a year.\n2. **Find cost recognized so far.** The target was probable in Years 1 and 2: $60,000 + $60,000 = $120,000.\n3. **Name the condition.** An earnings target is a performance condition, not built into fair value.\n4. **Decide whether the award vests.** The target is missed, so the RSUs will never vest, even though the managers stayed.\n5. **Reset cumulative cost.** Cumulative cost for an award that does not vest is $0.\n6. **Year 3 amount.** $0 - $120,000 = ($120,000), a benefit.\n\nThe answer is ($120,000).\n\nOn the exam, a missed performance target wipes out all prior cost, not just one year's. A missed market target wipes out none.",
+      "followups": [
+        "What if the target had been met?",
+        "How would the entry differ for a missed market target?",
+        "What if the share price were $30 at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00565.mcq-explain-choices": 1,
+    "MCQ-BAR-00565.mcq-concept": 1,
+    "MCQ-BAR-00565.mcq-steps": 1
+  }
+}

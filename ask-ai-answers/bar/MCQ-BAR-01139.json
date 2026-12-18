@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01139",
+  "hash": "da822728352b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01139.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a blend of 7% through Year 40 and 4% after that. GASB 68 requires a single discount rate that uses the plan's long-term expected rate of return for as long as plan assets are projected to cover benefit payments, and the 20-year, tax-exempt municipal bond rate (AA/Aa or higher) for the periods after that.\n\n**A blend of 7% through Year 40 and 4% after that.** This is the answer. Kodiak's plan assets are projected to pay benefits through Year 40, so payments in those years are discounted at the 7% expected return. Payments after Year 40, when the assets have run out, are discounted at the 4% municipal bond rate. The two combine into the single rate used to measure the total pension liability.\n\n**The 7% expected rate of return for all periods.** This would be right only if plan assets were projected to cover every benefit payment. After Year 40, there are no plan assets left to earn 7%, so those payments take the municipal bond rate instead.\n\n**The 4% municipal bond rate for all periods.** This is the rule for a plan not administered through a qualifying trust, which has no plan assets at all (GASB 73 for pensions). Kodiak's plan has a qualifying trust whose assets cover 40 years of payments, so the expected return applies to those years.\n\n**The county's 4.5% borrowing rate for all periods.** The employer's own borrowing rate plays no part in GASB 68. The rate is built only from the plan's expected return and the 20-year municipal bond rate. The 4.5% is in the stem to distract.",
+      "followups": [
+        "Why does a lower discount rate increase the liability?",
+        "What if the plan's assets were projected to last forever?",
+        "Which attribution method does GASB 68 require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01139.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the discount rate GASB 68 uses to measure the total pension liability.\n\nThe idea: the total pension liability is the present value of benefits the plan will pay years from now, so the rate used to discount them matters a great deal. GASB ties the rate to where the money will come from. While the plan's invested assets are projected to pay the benefits, those payments are discounted at what the assets are expected to earn. Once the assets are projected to run out, the remaining payments are discounted at a high-quality municipal bond rate.\n\nThe rule: a **single discount rate** that reflects\n\n1. the **long-term expected rate of return** on plan investments, for as long as the plan's fiduciary net position is projected to be enough to pay benefits, and\n2. a **20-year, tax-exempt municipal bond rate** (AA/Aa or higher), for the periods after that.\n\n| Plan | Discount rate |\n|---|---|\n| Qualifying trust, assets projected to cover all payments | Expected return for all periods |\n| Qualifying trust, assets projected to run out (Kodiak) | Expected return, then the municipal bond rate |\n| No qualifying trust | Municipal bond rate for all periods |\n\nKodiak's assets cover payments through Year 40, so the rate blends 7% for those years with 4% for later ones. The county's 4.5% borrowing rate is not part of the rule. See [Measurement](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#measurement).",
+      "followups": [
+        "How often must the actuarial valuation be done?",
+        "Do projected benefit payments include future salary increases?",
+        "Does an OPEB plan use the same discount rate rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01139.mcq-explain-choices": 1,
+    "MCQ-BAR-01139.mcq-concept": 1,
+    "MCQ-BAR-01139.mcq-remember": 1
+  }
+}

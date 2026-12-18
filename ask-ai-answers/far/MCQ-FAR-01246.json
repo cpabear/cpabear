@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01246",
+  "hash": "d75cf42b57fd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01246.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $855,000. An error in previously issued financial statements is corrected as a prior period adjustment, net of tax, to the beginning retained earnings of the earliest period presented, which for Grizzly's single-year statements is January 1, Year 3.\n\n**$855,000.** This is the answer. Counting $60,000 of goods twice overstated December 31, Year 2, inventory, understated Year 2 cost of goods sold, and overstated Year 2 net income by $60,000 before tax. After the 25% tax effect, the overstatement is $45,000, so $900,000 - $45,000 = $855,000.\n\n**$900,000.** This leaves the beginning balance alone and lets the error work its way out through Year 3 income. Once an error in issued statements is found, it is corrected as a prior period adjustment, not run through current net income.\n\n**$945,000.** This adds the $45,000 instead of subtracting it. Overstated ending inventory means cost of goods sold was too low and income too high, so retained earnings was overstated and must come down.\n\n**$1,035,000.** This adds Year 3 net income to the adjusted beginning balance: $855,000 + $180,000. That is part of the way to ending retained earnings, but the question asks for the adjusted balance at January 1, Year 3.\n\n```journal\nDr. Retained Earnings[e] 45,000\nDr. Income Tax Refund Receivable[a] 15,000\n    Cr. Inventory[a] 60,000\n```\n\nThe tax return used the same inventory, so Grizzly overpaid its Year 2 tax, and the $15,000 is a refund receivable.",
+      "followups": [
+        "What if the tax return had used the correct inventory?",
+        "How would comparative statements change the adjustment date?",
+        "Why is the correction not reported in Year 3 income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01246.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a company corrects an error found after the statements were issued. Last year's net income has already closed to retained earnings, so the mistake now sits inside the beginning balance. The fix goes there, not into this year's income, which would mix last year's mistake with this year's performance.\n\nThe rule: a **prior period adjustment** corrects an error in previously issued financial statements. It is reported, net of tax, as an adjustment to the **beginning balance** of retained earnings for the earliest period presented, and any prior periods presented are restated.\n\nApplied to Grizzly: goods costing $60,000 were counted twice in December 31, Year 2, inventory. Higher ending inventory meant lower Year 2 cost of goods sold and $60,000 too much pretax income. The same inventory was on the tax return, so Grizzly paid 25% × $60,000 = $15,000 of tax it did not owe, and net income was overstated by $45,000. Grizzly presents only Year 3, so it reduces retained earnings at January 1, Year 3: $900,000 - $45,000 = $855,000. Year 3 net income of $180,000 is then added to reach the ending balance.\n\nThe chapter works a similar correction in [Prior Period Adjustments](/far/equity/stockholders-equity#prior-period-adjustments).",
+      "followups": [
+        "How does a change in accounting principle adjust retained earnings?",
+        "What if Grizzly presented Year 2 and Year 3?",
+        "Is a change in estimate ever a prior period adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01246.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the direction of the error.** Overstated ending inventory understated Year 2 cost of goods sold, so Year 2 income was too high.\n2. **Measure it before tax.** $60,000.\n3. **Take out the tax effect.** $60,000 × 25% = $15,000; after tax, $60,000 - $15,000 = $45,000.\n4. **Pick the date.** Single-year statements: adjust beginning retained earnings of Year 3.\n5. **Adjust the balance.** $900,000 - $45,000 = $855,000.\n6. **Leave out current income.** Year 3 net income of $180,000 comes after the adjusted beginning balance.\n\nAdjusted retained earnings at January 1, Year 3, is $855,000. On the exam, settle the direction of the error first, then net it of tax.",
+      "followups": [
+        "What would ending retained earnings for Year 3 be?",
+        "How would understated inventory change the sign?",
+        "Which account gets the $15,000 tax effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01246.mcq-explain-choices": 1,
+    "MCQ-FAR-01246.mcq-concept": 1,
+    "MCQ-FAR-01246.mcq-steps": 1
+  }
+}

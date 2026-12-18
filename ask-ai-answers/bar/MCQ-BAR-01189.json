@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01189",
+  "hash": "4e9022bc8ed1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01189.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,880,000. The lien gave Grizzly an enforceable legal claim on December 1, Year 1, so it records the receivable then, net of the allowance. The revenue belongs to Year 2, the year for which the taxes were levied, so until then the net levy is a deferred inflow of resources: $6,000,000 - $120,000 = $5,880,000.\n\n**$900,000.** This defers only the cash collected early, as if the county could record no receivable before Year 2. That would be right if the lien attached on January 1, Year 2. Here it attached on December 1, Year 1, so the receivable, and a deferred inflow for all of it, are recorded then.\n\n**$4,980,000.** This is the net receivable left after the December collections: $5,880,000 - $900,000. Collections reduce the receivable but not the deferred inflow, because the cash is also for Year 2 taxes and is not yet revenue.\n\n**$5,880,000.** This is the answer: the $6,000,000 levy less the 2% allowance of $120,000. At December 31, Year 1, it is matched by $900,000 of cash and a net receivable of $4,980,000.\n\n**$6,000,000.** This defers the gross levy. The receivable is recorded net of the $120,000 allowance, and the deferred inflow equals the net amount.",
+      "followups": [
+        "What if the lien attached on January 1, Year 2?",
+        "When does the deferred inflow become revenue?",
+        "Would the general fund report the same deferred inflow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01189.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two dates that matter for property taxes: when the receivable arises and when the revenue arises.\n\nThe receivable comes first, when the government has an **enforceable legal claim** to the taxes, usually a date set by law and often called the **lien date**, or when cash is received, if that is earlier. The revenue belongs to the period **for which the taxes are levied**. When the lien date falls before that period, the government has a receivable before it has revenue, so it records the receivable, net of the estimated uncollectible amount, with an equal deferred inflow of resources. This is the same on the accrual and modified accrual bases.\n\n```journal\nDec 1, Year 1\nDr. Property Taxes Receivable[a] 6,000,000\nCr. Allowance for Uncollectible Taxes[ca] 120,000\nCr. Deferred Inflows of Resources[di] 5,880,000\n```\n\nWhen taxpayers pay $900,000 in December, the county debits cash and credits the receivable. The deferred inflow does not change, because those taxes are still for Year 2. At December 31, Year 1:\n\n| Item | Amount |\n|---|--:|\n| Cash collected | $900,000 |\n| Net receivable: $5,880,000 - $900,000 | 4,980,000 |\n| Deferred inflow of resources | 5,880,000 |\n\nIn Year 2, the deferred inflow becomes revenue (in the governmental funds, subject to the availability test). See [The Lien Date and Next Year's Levy](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#the-lien-date-and-next-years-levy).",
+      "followups": [
+        "What entry records the $900,000 collected in December?",
+        "What entry moves the deferred inflow to revenue in Year 2?",
+        "Why isn't October 1, the levy date, when the receivable arises?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01189.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the receivable date.** The lien attached on December 1, Year 1, so the receivable is recorded then, before year-end.\n2. **Find the revenue period.** The taxes finance Year 2, so none of them is revenue in Year 1.\n3. **Compute the allowance.** $6,000,000 × 2% = $120,000.\n4. **Compute the deferred inflow.** $6,000,000 - $120,000 = $5,880,000.\n5. **Leave it unchanged for collections.** The $900,000 collected in December moves from the receivable to cash; the deferred inflow stays at $5,880,000.\n\nThe answer is $5,880,000.\n\nOn the exam, the deferred inflow equals the net levy whenever the lien date comes before the levy year. Collections change only the asset side.",
+      "followups": [
+        "What is the net receivable at December 31, Year 1?",
+        "What if the county expected 3% to be uncollectible?",
+        "How would the $900,000 be reported with a January 1 lien date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01189.mcq-explain-choices": 1,
+    "MCQ-BAR-01189.mcq-concept": 1,
+    "MCQ-BAR-01189.mcq-steps": 1
+  }
+}

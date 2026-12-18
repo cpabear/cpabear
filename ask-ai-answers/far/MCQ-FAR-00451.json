@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00451",
+  "hash": "9b9c3fda08c1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00451.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $482,000. A stated value is treated like par, and direct costs of issuing the stock reduce the proceeds, so they come out of APIC.\n\n**$0.** This credits all the proceeds to Common Stock, the rule for no-par stock with no stated value. Grizzly's stock has a $5 stated value, which works like par, so Common Stock receives only 20,000 × $5 = $100,000.\n\n**$475,000.** This also deducts the $7,000 audit fee: $482,000 - $7,000 = $475,000. The annual audit of the Year 1 statements is an ordinary operating expense. It was paid the same month, but it is not a cost of issuing these shares.\n\n**$482,000.** This is the answer. The proceeds are 20,000 × $30 = $600,000. Common Stock is credited for the $100,000 stated value, and the $18,000 of underwriting and legal fees reduces the rest: $600,000 - $100,000 - $18,000 = $482,000.\n\n**$500,000.** This expenses the underwriting and legal fees: $600,000 - $100,000 = $500,000. Those fees were incurred to raise capital from owners, so they are debited to APIC rather than reported as an expense.\n\nThe audit fee is in the question to distract: it is real spending in the same month, but it has nothing to do with the issuance.\n\n```journal\nMar 1, Year 2\nDr. Cash[a] 582,000\nCr. Common Stock[e] 100,000\nCr. Additional Paid-in Capital[e] 482,000\n```",
+      "followups": [
+        "What if the stock had no stated value at all?",
+        "Where does the $7,000 audit fee get recorded?",
+        "Are issuance costs ever reported as an expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00451.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules for recording a stock issuance: how much goes to the stock account, and what to do with the costs of issuing it.\n\n**The split between Common Stock and APIC.** Par value is a legal amount with no tie to market value. The stock account gets par, and the excess goes to APIC. For no-par stock, it depends on whether the board set a stated value:\n\n| Kind of stock | Credit to Common Stock | Credit to APIC |\n|---|---|---|\n| Par value stock | Par × shares | The excess |\n| No-par with a stated value | Stated value × shares | The excess |\n| No-par without a stated value | All proceeds | Nothing |\n\n**Issuance costs.** Direct costs of issuing stock, such as underwriting and legal fees for the offering, reduce the proceeds, so they are debited to APIC rather than expensed. Costs that would exist without the issuance, like the annual audit, are ordinary expenses.\n\nFor Grizzly, the $5 stated value sends 20,000 × $5 = $100,000 to Common Stock. Net proceeds are $600,000 - $18,000 = $582,000, so APIC is $582,000 - $100,000 = $482,000. The $7,000 audit fee is a Year 2 expense. See [Issuing Common Stock](/far/equity/stockholders-equity#issuing-common-stock).",
+      "followups": [
+        "Why are issuance costs charged to APIC, not expense?",
+        "Does par value tell me anything about market value?",
+        "How would no-par stock without a stated value be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00451.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the proceeds.** 20,000 × $30 = $600,000.\n2. **Find the credit to Common Stock.** The stated value is treated like par: 20,000 × $5 = $100,000.\n3. **Sort the costs.** The $18,000 of underwriting and legal fees is directly related to the issuance, so it reduces the proceeds. The $7,000 audit fee is an operating expense; leave it out.\n4. **Compute APIC.** $600,000 - $100,000 - $18,000 = $482,000.\n5. **Check the entry.** Cash is debited for the net $582,000, Common Stock credited for $100,000, and APIC for $482,000.\n\nThe answer is $482,000.\n\nOn the exam, ask of each cost whether it exists only because of the issuance. Underwriting and legal fees for the offering do; an annual audit does not.",
+      "followups": [
+        "What would APIC be if the stock had $1 par?",
+        "What if the issuance costs had not yet been paid?",
+        "How is stock issued for legal services recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00451.mcq-explain-choices": 1,
+    "MCQ-FAR-00451.mcq-concept": 1,
+    "MCQ-FAR-00451.mcq-steps": 1
+  }
+}

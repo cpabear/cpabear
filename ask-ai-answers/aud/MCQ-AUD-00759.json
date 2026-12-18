@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00759",
+  "hash": "a160c70e7f8d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00759.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tests of details, such as tracing the model's inputs to support. When the response to a significant risk consists only of substantive procedures, those procedures must include tests of details.\n\n**Substantive analytical procedures comparing the value with last year's.** Analytical procedures can be part of the response, but they cannot address a significant risk on their own. A comparison of this year's value with last year's, without tests of details, would not satisfy the requirement.\n\n**Tests of the valuation controls' operating effectiveness this year.** Controls over a significant risk must be tested in the current period only if the auditor plans to rely on them. Kodiak's auditor will respond substantively, so it evaluates the controls' design and determines whether they are implemented, but it need not test how they operated. Last year's tests are beside the point either way: they would not be enough even if the auditor did plan to rely on the controls.\n\n**An auditor's point estimate developed by a valuation specialist.** Developing a point estimate is one of the ways to respond to an estimate's risks, not a requirement. The auditor could instead test how management made the estimate, as long as the work includes tests of details.\n\n**Tests of details, such as tracing the model's inputs to support.** This is the answer. Tracing the projected cash flows to board-approved budgets, comparing the discount rate with rates for comparable companies, and recalculating the model are the kinds of tests of details the chapter describes for a significant-risk valuation.",
+      "followups": [
+        "What makes an estimate a significant risk?",
+        "What tests of details suit a discounted cash flow model?",
+        "Why aren't last year's control tests enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00759.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what changes when an estimate is a significant risk.\n\nSAS 143 asks the auditor to place each estimate on a spectrum of inherent risk. An estimate near the top, where estimation uncertainty, complexity, or subjectivity is severe, may be a significant risk, and that label brings three requirements an ordinary risk does not:\n\n| Requirement | Applies when | Kodiak |\n|---|---|---|\n| Identify the controls that address the risk, evaluate their design, and determine whether they are implemented | Always | Required |\n| Test the controls' operating effectiveness in the current period | The auditor plans to rely on them | Not required: no reliance |\n| Include tests of details | The response is substantive only | Required |\n\nThe logic is that a significant risk calls for direct, persuasive evidence. Substantive analytical procedures alone cannot answer it, and evidence about controls from an earlier audit is not enough if the auditor relies on them.\n\nKodiak's valuation is a discounted cash flow model built on unobservable inputs, assessed as a significant risk. The auditor has chosen a substantive-only response, so the controls tested last year do not matter, and the response must include tests of details: for example, tracing the projected cash flows and other inputs to their support. See [Estimates That Are Significant Risks](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#estimates-that-are-significant-risks).",
+      "followups": [
+        "How would the auditor confirm the controls are in place?",
+        "Could an auditor's point estimate include the tests of details?",
+        "Does the PCAOB take the same approach to estimates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00759.mcq-explain-choices": 1,
+    "MCQ-AUD-00759.mcq-concept": 1,
+    "MCQ-AUD-00759.mcq-remember": 1
+  }
+}

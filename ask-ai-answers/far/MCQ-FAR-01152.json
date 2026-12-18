@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01152",
+  "hash": "631122f964bc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01152.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,000. An intangible bought from a third party is capitalized at cost, but internally developed intangibles are expensed, except for the direct costs of obtaining legal protection, such as patent fees.\n\n**$52,000.** This is the answer. The customer list was bought from a competitor, so it is capitalized at its $40,000 cost. The $12,000 of legal and filing fees to patent Panda's own process is the cost of obtaining legal protection, which is also capitalized. $40,000 + $12,000 = $52,000.\n\n**$60,000.** This adds the $8,000 of employee training as if it were a cost of getting the patent ready for use. Training prepares Panda's people, not an asset, and it is one of the internal costs that are expensed as incurred.\n\n**$82,000.** This capitalizes the $30,000 brand campaign. A brand that Panda builds itself is an internally developed intangible, which is never capitalized under U.S. GAAP, however long it is expected to last. The 20-year expectation does not change that; the campaign is advertising, an expense.\n\n**$202,000.** This adds the $150,000 of laboratory salaries and materials to the patent's cost. Those are research and development costs, expensed as incurred even when the research produces something valuable. Only the legal costs of the patent itself are capitalized.\n\n| Cost | Treatment |\n|---|---|\n| Purchased customer list, $40,000 | Capitalize |\n| Patent legal and filing fees, $12,000 | Capitalize |\n| Research salaries and materials, $150,000 | Expense |\n| Brand campaign, $30,000 | Expense |\n| Employee training, $8,000 | Expense |",
+      "followups": [
+        "What if Panda had to defend the patent in court?",
+        "Would a customer list from a business combination be capitalized?",
+        "Over what period should Panda amortize the patent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01152.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which intangibles get onto the balance sheet. The answer turns mainly on how the intangible was obtained, not on how valuable it is.\n\nThe idea: when a company buys an intangible from someone else, the price is objective evidence of its cost, so it is capitalized. When a company builds one itself, the costs are tangled up with running the business: the salaries, campaigns, and training that create a brand or a process also keep the company going. So internally developed intangibles are generally expensed as incurred.\n\nThe rule, under ASC 350-30: purchased intangibles are capitalized at cost, including the costs to get them ready for use. Costs of developing, maintaining, or restoring intangibles that are not specifically identifiable, that have indeterminate lives, or that are inherent in a continuing business are expensed. Internally generated goodwill, brands, and customer lists are never capitalized, and research and development is expensed. The exception is the direct cost of obtaining legal protection for an internally developed intangible, such as patent legal and registration fees, which is capitalized.\n\nFor Panda, the customer list was bought from a competitor, so its $40,000 cost is capitalized. The research that produced the process is R&D, the campaign builds an internally developed brand, and the training prepares employees, so all three are expensed. The $12,000 of patent fees is the exception. Total capitalized: $52,000.\n\nThe chapter covers this under [Recognizing Intangible Assets](/far/assets/intangible-assets#recognizing-intangible-assets).",
+      "followups": [
+        "Why are internally developed customer lists never capitalized?",
+        "Why are patent fees capitalized but research expensed?",
+        "How are intangibles from a business combination measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01152.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each cost by source.** Ask whether it was bought from a third party or developed internally.\n2. **Capitalize the purchase.** The customer list was bought from a competitor: $40,000.\n3. **Apply the legal protection exception.** The patent's legal and filing fees are the direct cost of protecting an internally developed process: $12,000.\n4. **Expense the internal development costs.** Research salaries and materials ($150,000), the brand campaign ($30,000), and employee training ($8,000) are Year 2 expenses: $150,000 + $30,000 + $8,000 = $188,000.\n5. **Add the capitalized amounts.** $40,000 + $12,000 = $52,000.\n\nPanda capitalizes $52,000. On the exam, ignore how long a benefit will last when a cost builds an internal intangible: the source of the intangible decides.",
+      "followups": [
+        "What entry records the patent fees?",
+        "How would Panda amortize the customer list?",
+        "What if the training came bundled with purchased software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01152.mcq-explain-choices": 1,
+    "MCQ-FAR-01152.mcq-concept": 1,
+    "MCQ-FAR-01152.mcq-steps": 1
+  }
+}

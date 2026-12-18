@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01157",
+  "hash": "db244832c996",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01157.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,410,000. OPEB expense takes service cost, interest, and the change of benefit terms in full, plus one-fifth of the assumption change. Benefit payments are not part of it.\n\n**$1,060,000.** This subtracts the $350,000 of benefit payments: $1,410,000 - $350,000. In a plan with no trust, the benefits the county pays reduce the total OPEB liability; they are not part of OPEB expense.\n\n**$1,210,000.** This spreads the $250,000 change of benefit terms over five years, like the assumption change: $600,000 + $400,000 + $50,000 + $160,000. Changes of benefit terms go into OPEB expense immediately.\n\n**$1,410,000.** This is the answer: $600,000 + $400,000 + $250,000 + ($800,000 ÷ 5) = $1,410,000. The other $640,000 of the assumption change is a deferred outflow of resources.\n\n**$2,050,000.** This recognizes the whole assumption change in Year 2: $600,000 + $400,000 + $250,000 + $800,000. Assumption changes are deferred and recognized over the average expected remaining service life of all employees in the plan, here five years.\n\nWith no trust, there are no plan investments, so there are no projected earnings to subtract and no earnings differences to defer.",
+      "followups": [
+        "What is the total OPEB liability's change for Year 2?",
+        "What does the general fund report as OPEB expenditures?",
+        "How long does the $640,000 deferred outflow last?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01157.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests how OPEB expense is built for a plan not administered through a trust, and which items GASB 75 defers.\n\nGASB 75 uses the same framework as GASB 68. Most changes in the total OPEB liability go straight into expense; a few are spread over time:\n\n| Recognized in OPEB expense immediately | Deferred, then recognized over time |\n|---|---|\n| Service cost | Experience differences: over the average remaining service lives of all employees |\n| Interest on the total OPEB liability | Assumption changes: same period |\n| Changes of benefit terms | |\n\nA plan with no trust has no plan investments, so there are no projected earnings to subtract and no investment differences to defer. Benefit payments reduce the liability but never enter expense.\n\nFor Kodiak:\n\n| Component | Amount |\n|---|--:|\n| Service cost | $600,000 |\n| Interest | 400,000 |\n| Change of benefit terms | 250,000 |\n| One-fifth of the $800,000 assumption change | 160,000 |\n| **OPEB expense** | **$1,410,000** |\n\nThe year's government-wide entry:\n\n```journal\nDr. OPEB Expense[x] 1,410,000\nDr. Deferred Outflows of Resources (OPEB)[do] 640,000\nCr. Total OPEB Liability[l] 1,700,000\nCr. Cash[a] 350,000\n```\n\nThe total OPEB liability rises by $600,000 + $400,000 + $250,000 + $800,000 - $350,000 = $1,700,000. See [Example: OPEB Plan Not Administered Through a Trust](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#example-opeb-plan-not-administered-through-a-trust).",
+      "followups": [
+        "Why does a pay-as-you-go plan's liability swing with bond yields?",
+        "How would an experience gain be treated?",
+        "Which discount rate does Kodiak use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01157.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the immediate components.** Service cost $600,000 + interest $400,000 + change of benefit terms $250,000 = $1,250,000.\n2. **Spread the assumption change.** It is recognized over the five-year average remaining service life of all employees: $800,000 ÷ 5 = $160,000 in Year 2, and $640,000 stays a deferred outflow.\n3. **Add.** $1,250,000 + $160,000 = $1,410,000.\n4. **Leave out the benefit payments.** The $350,000 reduces the total OPEB liability, not OPEB expense.\n5. **Note what is missing.** With no trust there are no plan investments, so there are no projected earnings to subtract and no earnings differences to spread.\n\nThe answer is $1,410,000.\n\nOn the exam, classify each item first: benefit terms go in now, assumption and experience changes are spread, and benefit payments stay out of expense entirely.",
+      "followups": [
+        "How much of the assumption change is recognized in Year 3?",
+        "What if the benefit change had reduced the liability?",
+        "Why aren't benefit payments part of OPEB expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01157.mcq-explain-choices": 1,
+    "MCQ-BAR-01157.mcq-concept": 1,
+    "MCQ-BAR-01157.mcq-steps": 1
+  }
+}

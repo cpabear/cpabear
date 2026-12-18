@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00292",
+  "hash": "861da9cead2d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00292.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. A departing member takes the part of the CNOL attributed to it that the group has not used by the end of the year it leaves. In 2026, the group deducts 80% × $400,000 = $320,000 of the CNOL, all of it Cub Supply's, so Cub Supply takes $500,000 - $320,000 = $180,000.\n\n**$0.** This leaves the whole unused CNOL with the group. A CNOL is attributed to the members that produced it, and a departing member takes its unused share with it.\n\n**$100,000.** This lets the group deduct $400,000 in 2026, all of its CTI: $500,000 - $400,000 = $100,000. The NOL deduction is limited to 80% of CTI before the deduction, $320,000.\n\n**$180,000.** This is the answer. After Cub Supply leaves, the Bear Co. group has no CNOL left.\n\n**$500,000.** This lets Cub Supply take its whole share before the group uses any of it. Cub Supply is a member through the end of the day on December 31, 2026, so the group uses the CNOL on its 2026 return first, and Cub Supply takes only what is left.",
+      "followups": [
+        "What is the group's 2026 CTI after the NOL deduction?",
+        "Does the 80% limit still apply on Cub Supply's own returns?",
+        "What if Cub Supply had left at the end of 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00292.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a departing member takes with it when it leaves a group that has a CNOL.\n\nThe idea: the CNOL belongs to the group while all its members stay, and the group keeps using it in the year a member leaves. Whatever part of the departing member's share the group has not used by the end of that year goes with the member to its own separate returns.\n\nThe rules:\n\n- A CNOL is attributed to the members that produced it, in proportion to their separate losses. Here all $500,000 is Cub Supply's.\n- The group deducts the CNOL up to 80% of CTI before the NOL deduction.\n- A departing member takes the part of its share that the group has not used by the end of the year it leaves.\n\n| | Amount |\n|---|---:|\n| CNOL attributed to Cub Supply | $500,000 |\n| Used by the group in 2026: 80% × $400,000 | (320,000) |\n| Taken by Cub Supply to its 2027 separate return | $180,000 |\n\nThe group's 2026 CTI is $400,000 - $320,000 = $80,000. Cub Supply leaves at the end of 2026 with $180,000, and the group has no CNOL left. See [The CNOL and the 80% Limit](/tcp/entity-tax-compliance/consolidated-returns#the-cnol-and-the-80-limit).",
+      "followups": [
+        "What if half the CNOL were attributed to Kodiak Realty?",
+        "Why does attribution matter only when a member leaves?",
+        "Can Cub Supply rejoin the Bear Co. group later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00292.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the CNOL and its owner.** $500,000 from 2025, all attributed to Cub Supply.\n2. **Apply the 80% limit for 2026.** 80% × $400,000 = $320,000. Cub Supply is still a member for all of 2026, so the group deducts this much.\n3. **Compute what is left.** $500,000 - $320,000 = $180,000.\n4. **Send it with the departing member.** Cub Supply leaves at the end of the day on December 31, 2026, and takes the $180,000 to its separate returns, starting with 2027.\n\nThe answer is $180,000.\n\nOn the exam, finish the group's year before you send anything out the door: the year of departure uses the CNOL first.",
+      "followups": [
+        "How much tax does the group owe for 2026?",
+        "What if CTI before the NOL deduction were $700,000?",
+        "Does Cub Supply also take capital loss carryovers with it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00292.mcq-explain-choices": 1,
+    "MCQ-TCP-00292.mcq-concept": 1,
+    "MCQ-TCP-00292.mcq-steps": 1
+  }
+}

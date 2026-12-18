@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00039",
+  "hash": "244b67f72f33",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00039.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to disclose the change, the reason for it, and its effect on the counts. The count of monitored homes is an operating metric, so the SEC's 2020 MD&A guidance on metrics governs it, not the non-GAAP rules.\n\n**Reconcile the new count to the most directly comparable GAAP measure.** Reconciliation is a requirement of Regulation G and Item 10(e) for non-GAAP financial measures. A count of homes is not a financial measure at all, and there is no comparable GAAP measure to reconcile it to.\n\n**Present GAAP revenue with greater prominence than the new count.** The prominence rule also belongs to Item 10(e) and applies only to non-GAAP financial measures. It does not reach an operating metric.\n\n**Drop the metric until two years have been counted the new way.** Nothing requires a company to stop presenting a metric after changing it. The two-year look-back in Item 10(e) limits describing a charge as non-recurring, which has nothing to do with changes to a metric.\n\n**Disclose the change, the reason for it, and its effect on the counts.** This is the answer. When a company changes how it calculates a metric, it should consider disclosing, to the extent material, how the new method differs from the old, why it changed, and the effect on the amounts reported now and in prior periods. Because the change raised the Year 3 count by 4%, Sloth should also consider recasting Years 1 and 2 on the new basis, so its reported growth compares like with like.\n\nThe three wrong choices borrow rules from the non-GAAP framework and apply them to a metric they do not cover.",
+      "followups": [
+        "What must Sloth disclose about the metric every year?",
+        "Is customer retention rate also an operating metric?",
+        "Why should disclosure controls cover a metric in MD&A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00039.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between non-GAAP financial measures and operating metrics, and the rules for each.\n\nA non-GAAP financial measure adjusts a GAAP amount, such as EBITDA or adjusted net income. Regulation G and Item 10(e) govern it: reconciliation, equal or greater prominence for the GAAP measure, and a statement of purpose. A count of monitored homes, subscribers, or stores is not a financial measure at all, so those rules do not apply.\n\nOperating metrics still have rules. The SEC's 2020 interpretive guidance on MD&A covers key performance indicators that management uses to run the business:\n\n| When | What Sloth should provide |\n|---|---|\n| Whenever it presents the metric | A clear definition and how it is calculated, why it is useful to investors, and how management uses it |\n| When it changes the calculation | How the new method differs, why it changed, and the effect on current and prior amounts, to the extent material |\n| If the change is significant | Consider recasting prior periods on the new basis |\n\nCounting trial homes for the first time is a change in calculation, and it raised the Year 3 count by 4%. Without disclosure, part of the reported growth would come from the new definition rather than new customers. That is why Sloth should disclose the change, the reason for it, and its effect on the counts. See [Key Performance Indicators in MD&A](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#key-performance-indicators-in-mda).",
+      "followups": [
+        "How would recasting Years 1 and 2 work here?",
+        "Is same-store sales treated the same way?",
+        "What if the metric rested on estimates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00039.mcq-explain-choices": 1,
+    "MCQ-BAR-00039.mcq-concept": 1,
+    "MCQ-BAR-00039.mcq-remember": 1
+  }
+}

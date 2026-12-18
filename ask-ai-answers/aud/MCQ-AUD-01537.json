@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01537",
+  "hash": "294381bff321",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01537.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to document the reason the low-risk exception applies. AU-C 330 presumes that the auditor of a nonissuer confirms accounts receivable, and when the auditor relies on one of the three exceptions instead, the reason is documented.\n\n**Communicate the decision to those charged with governance.** This borrows a rule from other situations. Communication with those charged with governance follows an unreasonable refusal by management to allow a confirmation, and under PCAOB standards the audit committee hears about a significant risk involving cash or receivables addressed without confirmation or direct access. Kodiak is a nonissuer, and here the auditor, not management, chose not to confirm.\n\n**Document the reason the low-risk exception applies.** This is the answer. The receivables are material, so the immaterial exception is out, but the assessed risk is low and the auditor plans subsequent cash receipts testing and substantive analytical procedures that address it. That is the third exception, and the auditor records it.\n\n**Send negative confirmation requests to all 600 customers.** Negative requests are still confirmations, just a weaker form. Once an exception applies, the auditor need not confirm at all; the other planned procedures provide the evidence. Negative requests might be a sensible choice for many small balances, but nothing requires them here.\n\n**Obtain management's written representation that the balances exist.** A representation from management is internal evidence and does not substitute for evidence about the receivables. What overcomes the presumption is the low risk combined with the other planned substantive procedures, and what the standard asks for is documentation of that reason.\n\nThe 600 customers are background, and the $2,400,000 balance matters only to show that the immaterial exception does not apply.",
+      "followups": [
+        "What if the assessed risk were moderate instead of low?",
+        "When would confirmation procedures be considered ineffective?",
+        "Would an issuer's auditor have the same exception?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01537.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the AICPA presumption to confirm accounts receivable and what the auditor does when it relies on an exception.\n\nThe idea: replies from customers are strong evidence, so the AICPA standards make confirming receivables the default in a nonissuer audit. The auditor can depart from the default only for specific reasons, and it must leave a record of which one.\n\nThe rule: under AU-C 330, the auditor should confirm accounts receivable unless one of these applies:\n\n1. The overall receivables balance is immaterial.\n2. Confirmation procedures would be ineffective, for example because customers are known not to respond.\n3. The assessed risk of material misstatement is low, and other planned substantive procedures address that risk.\n\nWhen the auditor relies on an exception, the reason is documented. The third exception needs both parts: a low risk alone is not enough without other substantive procedures aimed at it.\n\nApplied to Kodiak: the $2,400,000 of receivables is material, so the first exception does not apply, and nothing suggests customers would not respond. But the auditor assessed the risk as low and planned to examine cash received after year-end and perform substantive analytical procedures that address that risk. The third exception applies, so the auditor may skip confirmation and documents why. No communication with governance, negative requests, or extra representation is required.\n\nSee [Nonissuers: AICPA Standards](/aud/audit-evidence-and-procedures/external-confirmations#nonissuers-aicpa-standards).",
+      "followups": [
+        "Does the AICPA require confirming cash for a nonissuer?",
+        "What changes for nonissuers once SAS 150 takes effect?",
+        "Can negative confirmations count as confirming receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01537.mcq-explain-choices": 1,
+    "MCQ-AUD-01537.mcq-concept": 1
+  }
+}

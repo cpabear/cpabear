@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00605",
+  "hash": "09488a2cbb86",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00605.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $170,000. Riley takes the whole gain that was built into the land when he contributed it, plus his one-third share of the gain that arose while Bruin held it.\n\n**$20,000.** This gives Riley only his one-third share of the appreciation after the contribution: ($300,000 - $240,000) ÷ 3 = $20,000. That is what Dana and Sam are each allocated. It leaves out the $240,000 - $90,000 = $150,000 built-in gain, which §704(c) allocates to Riley alone.\n\n**$70,000.** This splits Bruin's whole tax gain equally: ($300,000 - $90,000) ÷ 3 = $70,000. That is what the partnership agreement would do if §704(c) did not exist. It would shift $100,000 of Riley's precontribution gain to Dana and Sam, who contributed cash worth exactly what they got.\n\n**$150,000.** This is only the built-in gain at contribution. The land rose another $60,000 while Bruin held it, and that later gain is shared equally under the agreement, so a third of it is Riley's as well.\n\n**$170,000.** This is the answer. Bruin took Riley's $90,000 basis, so its tax gain is $300,000 - $90,000 = $210,000. The first $150,000 is Riley's built-in gain. The remaining $60,000 is split three ways, $20,000 each. Riley's total is $150,000 + $20,000 = $170,000, and the three allocations add back to $170,000 + $20,000 + $20,000 = $210,000.\n\nThe traditional method matters only when the ceiling rule binds, and it does not bind here: the $210,000 tax gain is larger than the $150,000 built-in gain, so Bruin has enough real gain to give Riley all of his.",
+      "followups": [
+        "What is Riley's outside basis after the sale?",
+        "What if Bruin had sold the land for $200,000?",
+        "Would the remedial method change Riley's allocation here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00605.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests §704(c), the rule that decides who is taxed on gain that already existed when property was contributed.\n\nIn plain English, a contribution of appreciated property is tax-free under §721, but the gain is deferred, not forgiven. The partnership takes the contributor's basis, so the untaxed gain sits inside the partnership's asset. If the agreement's sharing ratio applied to the whole gain on a later sale, the cash partners would be taxed on appreciation that happened before they joined, and the contributor would escape part of it.\n\nThe rule: when the partnership sells the property, it allocates the **built-in gain**, the excess of FMV over basis at contribution, back to the contributing partner. Only appreciation after the contribution is shared under the partnership agreement.\n\n| Gain on Bruin's sale | Riley | Dana | Sam |\n|---|---:|---:|---:|\n| Built-in gain ($240,000 - $90,000) | $150,000 | $0 | $0 |\n| Later appreciation ($300,000 - $240,000), split equally | 20,000 | 20,000 | 20,000 |\n| Total | $170,000 | $20,000 | $20,000 |\n\nThe three totals add to Bruin's $210,000 tax gain. Because that gain is larger than the built-in gain, the ceiling rule that can limit the traditional method never comes into play, and Riley is allocated $170,000. See [Appreciated Property and §704(c)](/tcp/entity-tax-planning/tax-planning-for-partnerships#appreciated-property-and-704c).",
+      "followups": [
+        "Why do Dana and Sam get no share of the built-in gain?",
+        "How does §704(c) affect depreciation on contributed equipment?",
+        "What happens if the land is sold for less than $240,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00605.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find Bruin's basis in the land.** A §721 contribution carries over the contributor's basis: $90,000.\n2. **Compute the tax gain.** $300,000 - $90,000 = $210,000.\n3. **Find the built-in gain at contribution.** FMV $240,000 - basis $90,000 = $150,000. Section 704(c) allocates it to Riley alone.\n4. **Find the gain that arose afterward.** $210,000 - $150,000 = $60,000, the same as $300,000 - $240,000.\n5. **Share the later gain under the agreement.** Equal thirds: $60,000 ÷ 3 = $20,000 each for Riley, Dana, and Sam.\n6. **Check the ceiling rule.** The $210,000 tax gain covers the $150,000 built-in gain, so the traditional method can make the full allocation.\n7. **Add Riley's pieces.** $150,000 + $20,000 = $170,000.\n\nAnswer: $170,000.\n\nDraw a line at the FMV on the contribution date: gain below the line belongs to the contributor, and gain above it is shared. Then check that the partners' amounts add back to the partnership's tax gain.",
+      "followups": [
+        "What if the land had sold for $270,000?",
+        "What are Dana's and Sam's outside bases after the sale?",
+        "Does the three-year wait matter for the allocation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00605.mcq-explain-choices": 2,
+    "MCQ-TCP-00605.mcq-concept": 2,
+    "MCQ-TCP-00605.mcq-steps": 2
+  }
+}

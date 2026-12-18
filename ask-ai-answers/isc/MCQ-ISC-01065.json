@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01065",
+  "hash": "98a6d03c08e1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01065.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is MFA fatigue; number matching. The attacker already held the password and sent approval requests over and over until the employee tapped Approve, which is MFA fatigue, and number matching is the change that blunts it.\n\n**SIM swapping; number matching.** The change is right, but the tactic is misnamed. SIM swapping moves a victim's phone number to the attacker's SIM card so the attacker receives the codes sent by text message. Here the requests went to the employee's own phone, through an authenticator app.\n\n**SIM swapping; a longer password.** Both parts are wrong. No text message codes were involved, so this was not SIM swapping, and a longer password would not have stopped an attacker who had already bought it.\n\n**MFA fatigue; a longer password.** The tactic is named correctly, but the fix misses it. The attacker already had the password; a longer one is just as useless once it is in an attacker's hands, and the approval requests would still have reached her phone.\n\n**MFA fatigue; number matching.** This is the answer. With number matching, the sign-in screen shows a number that the user must type into the app to approve. The employee did not start the sign-in and cannot see the attacker's screen, so a tired tap at 2 a.m. no longer lets the attacker in.\n\nNumber matching blunts MFA fatigue, but it is not phishing-resistant MFA. The chapter reserves that term for FIDO2 security keys, passkeys, and PKI-based smart cards, which remove the step a user can be tricked into.",
+      "followups": [
+        "Why are text message codes weaker than app codes?",
+        "What makes FIDO2 security keys phishing-resistant?",
+        "Can a phishing kit relay an authenticator app code?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01065.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a weakness of push-notification MFA and the control that answers it.\n\nIn plain English: MFA stops an attacker who has only your password, because the attacker still needs your second factor. With push notifications, the second factor is your tap on Approve. An attacker who has the password can keep asking for that tap, hoping you give in.\n\nThe rule: an attacker who has the password sends approval requests over and over until a tired or confused user taps Approve. This is **MFA fatigue**. Requiring the user to type a number shown on the sign-in screen into the app, called **number matching**, blunts it, because a user who did not start the sign-in cannot see the number. Phishing-resistant MFA, such as FIDO2 security keys, passkeys, and PKI-based smart cards, goes further by removing the step a user can be tricked into.\n\nApplied to Kodiak: the attacker bought the employee's password and sent more than 30 requests at 2 a.m. until she approved one. That is MFA fatigue, not SIM swapping, which targets text message codes. A longer password would not help, since the attacker already had it. With number matching, her tap alone would not have approved the sign-in.\n\nThe chapter's section on [Phishing-Resistant MFA](/isc/security/mitigation#phishing-resistant-mfa) compares text codes, app codes, push notifications, and FIDO2 keys.",
+      "followups": [
+        "How does SIM swapping defeat text message codes?",
+        "Why can't a fake site use a FIDO2 key's response?",
+        "Is a password plus an app code true multi-factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01065.mcq-explain-choices": 1,
+    "MCQ-ISC-01065.mcq-concept": 1
+  }
+}

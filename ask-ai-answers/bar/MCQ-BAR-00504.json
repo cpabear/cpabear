@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00504",
+  "hash": "207845e5c5f5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00504.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000: nine months of cleaning, January through September, at $20,000 a month. The contract met Step 1 at inception, so Grizzly recognized revenue as it performed. On October 1, a significant change in Polar's ability to pay made collection for the remaining services no longer probable, so Grizzly stops recognizing revenue from that date. What it had already recognized stands.\n\n**$120,000.** This counts only January through June, the months Polar paid for, reversing the $60,000 for July through September. Revenue already recognized is not reversed when collectibility changes. The unpaid receivable is evaluated for credit losses instead.\n\n**$135,000.** This nets the expected credit loss against revenue: $180,000 - ($60,000 - $15,000) = $135,000. Grizzly does expect to lose $45,000 on the receivable, but a credit loss is reported as an expense, not as a reduction of revenue.\n\n**$180,000.** This is the answer: 9 × $20,000. Grizzly separately recognizes a $45,000 credit loss expense on the July through September receivable.\n\n**$240,000.** This keeps recognizing revenue for October through December: 12 × $20,000. After the significant change, collection of the consideration for the remaining services is no longer probable, so Grizzly stops recognizing revenue for future services, even though it keeps cleaning. Polar paid nothing more in Year 1, so none of that work becomes revenue.\n\nThe year ends with two separate lines on Grizzly's income statement: $180,000 of revenue and a $45,000 credit loss expense.",
+      "followups": [
+        "What if Polar paid for October in January, Year 2?",
+        "What counts as a significant change in facts and circumstances?",
+        "How is the $45,000 credit loss recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00504.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the other direction of the Step 1 test: what happens when a contract that met the criteria stops meeting them.\n\nThe idea: once a contract passes Step 1, the seller does not second-guess it every month. Only a significant change in facts and circumstances, such as a sharp deterioration in the customer's ability to pay, sends it back to the criteria. When that happens, the reassessment looks forward, not back.\n\nThe rule has two parts:\n\n| Period | Treatment |\n|---|---|\n| Before the change (January to September) | Revenue already recognized stands; the unpaid receivable is evaluated for credit losses |\n| After the change (October on) | No revenue for further transfers while collection is not probable |\n\nApplied to Grizzly: nine months at $20,000 is $180,000 of revenue. Polar paid for six months, so $60,000 is still owed for July through September. Grizzly expects to collect $15,000, so it records a credit loss:\n\n```journal\nDec 31, Year 1\nDr. Credit Loss Expense[x] 45,000\nCr. Allowance for Credit Losses[ca] 45,000\n```\n\nThe cleaning in October through December earns nothing in Year 1, because collection for it is not probable and Polar has paid nothing toward it.\n\nKeeping revenue and credit losses apart is the point of the rule: revenue reports what Grizzly earned while the contract was sound, and the expense reports what it will not collect. That is why the answer is $180,000. See [Arrangements That Fail Step 1](/bar/technical-accounting-assets-and-revenue/revenue-recognition#arrangements-that-fail-step-1).",
+      "followups": [
+        "Why isn't the credit loss a reduction of revenue?",
+        "Would a small dip in Polar's credit trigger reassessment?",
+        "What if Grizzly stopped cleaning on October 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00504.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the contract at inception.** Collection was probable, so the contract met Step 1, and Grizzly recognizes $20,000 a month as it cleans.\n2. **Find the significant change.** On October 1, Polar lost its largest customer and its ability to pay deteriorated sharply. Collection for the remaining services is no longer probable.\n3. **Keep revenue before the change.** January through September: 9 × $20,000 = $180,000. None of it is reversed.\n4. **Stop revenue after the change.** October through December: no revenue, since collection is not probable and Polar paid nothing more.\n5. **Handle the receivable separately.** Owed for July through September: 3 × $20,000 = $60,000. Expected to collect $15,000, so the credit loss expense is $60,000 - $15,000 = $45,000. It does not touch revenue.\n6. **Answer.** Year 1 revenue is $180,000.\n\nThe answer is $180,000.\n\nOn the exam, treat a collectibility change as a line drawn in time: revenue before the line stays, revenue after it stops, and the unpaid receivable gets a credit loss.",
+      "followups": [
+        "What is Grizzly's receivable, net of the allowance, at year-end?",
+        "What if Polar's finances recovered in Year 2?",
+        "Does Grizzly report anything for the October to December cleaning?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00504.mcq-explain-choices": 1,
+    "MCQ-BAR-00504.mcq-concept": 1,
+    "MCQ-BAR-00504.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00223",
+  "hash": "595dfe84ba7d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00223.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Capital loss carryovers are used oldest first, and a corporate capital loss expires after 5 carryforward years, so 2026 is the last chance for the 2021 loss.\n\n**$0.** This lets the carryovers offset the $400,000 of ordinary income. A corporation's capital losses offset only capital gains, in the loss year and in every year to which they carry.\n\n**$10,000.** This applies the 2023 loss to the $20,000 gain first, leaving $10,000 of it, and lets the whole 2021 loss expire. Carryovers are used in the order the losses arose, so the 2021 loss absorbs the gain, and only its unused $5,000 expires.\n\n**$30,000.** This is the answer. The 2021 loss can be used from 2022 through 2026. Grizzly had no capital gains from 2018 through 2025, so all $25,000 is still unused. It offsets the $20,000 gain, and its remaining $5,000 expires at the end of 2026. The 2023 loss, usable through 2028, is untouched and carries forward in full.\n\n**$35,000.** This keeps the unused $5,000 of the 2021 loss alive: $5,000 + $30,000 = $35,000. That is the individual's indefinite carryforward. A corporate capital loss carries forward only 5 years, and 2026 is the fifth year after 2021.\n\nThe $400,000 of ordinary income is there to distract; none of it absorbs a capital loss.",
+      "followups": [
+        "Why does the 2021 loss expire after 2026?",
+        "What if the 2026 gain had been $60,000?",
+        "Does it matter that the 2026 gain is long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00223.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two corporate capital loss rules working together: the 5-year carryforward and the order in which carryovers are used.\n\nIn plain English, each capital loss comes with an expiration date, and the oldest loss is used first. A loss that reaches its last year with too little gain to absorb it is simply lost.\n\nThe rules:\n\n- A net capital loss carries back 3 years and forward 5, always as a short-term capital loss that can offset any capital gain.\n- It never offsets ordinary income.\n- Carryovers are used in the order the losses arose.\n\n| Loss | Usable through | Used in 2026 | Result |\n|---|---|---:|---|\n| $25,000 from 2021 | 2026 | $20,000 | $5,000 expires |\n| $30,000 from 2023 | 2028 | 0 | $30,000 carries to 2027 |\n\nThe carrybacks did not help: Grizzly had no capital gains from 2018 through 2025, so both losses reach 2026 intact. The 2021 loss goes first and absorbs the whole $20,000 gain. Its other $5,000 has no year left. The 2023 loss still has two years to run, so all $30,000 moves to 2027. See [Capital Losses](/tcp/entity-tax-compliance/c-corporations#capital-losses).",
+      "followups": [
+        "What if Grizzly had a $10,000 gain in 2024?",
+        "Can Grizzly ever deduct the expired $5,000?",
+        "How would an individual treat these carryovers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00223.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each carryover with its last year.** The 2021 loss carries forward 5 years, 2022 through 2026, so 2026 is its last year. The 2023 loss lasts through 2028.\n2. **Confirm both are still whole.** Grizzly had no capital gains from 2018 through 2025, so neither loss has been used.\n3. **Set aside the ordinary income.** Capital losses offset only capital gains, so the $400,000 absorbs nothing.\n4. **Apply the oldest loss first.** The 2021 loss offsets the $20,000 gain: $25,000 - $20,000 = $5,000 left.\n5. **Expire what is left of it.** 2026 is the 2021 loss's last year, so the $5,000 is lost.\n6. **Carry the newer loss forward.** The 2023 loss was not needed: $30,000 carries to 2027.\n\nAnswer: $30,000.\n\nOn the exam, write each loss's last year next to it before you apply anything. The expiration date usually decides the answer.",
+      "followups": [
+        "What is Grizzly's 2026 taxable income?",
+        "What if the 2026 gain were $50,000?",
+        "Could the 2023 loss have been carried back to 2020?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00223.mcq-explain-choices": 1,
+    "MCQ-TCP-00223.mcq-concept": 1,
+    "MCQ-TCP-00223.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00488",
+  "hash": "6407e7d6fa6b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00488.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,500. Only Kai's $17,000 of voluntary tips are qualified tips; the $3,000 from the mandatory service charge is wages. His MAGI is $15,000 over $150,000, so the deduction is reduced by 15 × $100 = $1,500: $17,000 - $1,500 = $15,500.\n\n**$14,000.** This reduces the deduction by $200 for each $1,000 over $150,000: $17,000 - 15 × $200 = $14,000. That is the rate for the car loan interest deduction. The tips and overtime deductions fall by $100 for each $1,000.\n\n**$15,500.** This is the answer. $17,000 of qualified tips, less the $1,500 phase-down.\n\n**$17,000.** This identifies the qualified tips correctly but skips the phase-down. A single filer's deduction is reduced by $100 for every $1,000 of MAGI over $150,000, and Kai's MAGI is $165,000.\n\n**$18,500.** This counts the $3,000 of service charges as tips: $20,000 - $1,500 = $18,500. A mandatory service charge is not a tip, because qualified tips must be voluntary. The hotel adds the charge to banquet bills whether the guest wants to pay it or not, so it is ordinary wages.\n\nAll $20,000 stays in Kai's gross income and is subject to Social Security and Medicare taxes; the deduction affects only income tax.",
+      "followups": [
+        "Do tip-pool shares count as qualified tips?",
+        "What if Kai were married filing jointly?",
+        "At what MAGI would Kai's deduction reach zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00488.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "For 2025 through 2028, a worker may deduct up to $25,000 of qualified tips per return. Qualified tips are **voluntary** cash or charged tips, including tip-pool shares, received in an occupation Treasury lists as customarily receiving tips. They must be reported on a Form W-2, a Form 1099, or Form 4137, and they cannot be received in an SSTB. A mandatory service charge is not a tip, even when the employer pays it to the staff.\n\nThe deduction is reduced by $100 for every $1,000 of MAGI over $150,000 ($300,000 MFJ), and married taxpayers must file jointly. It is subtracted from AGI, in addition to the standard or itemized deduction, and the tips stay in gross income and subject to Social Security and Medicare taxes.\n\n| Kai's pay | Qualified tips? |\n|---|---|\n| $17,000 of voluntary tips reported on Form W-2 | Yes |\n| $3,000 from the mandatory 18% service charge | No: wages |\n\nThe phase-down is ($165,000 - $150,000) ÷ $1,000 = 15 steps, and 15 × $100 = $1,500. Kai deducts $17,000 - $1,500 = $15,500. The $200-per-$1,000 rate belongs to the car loan interest deduction, a common mix-up. See [Qualified Tips and Qualified Overtime (2025-2028)](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-tips-and-qualified-overtime-2025-2028).",
+      "followups": [
+        "What if Kai were self-employed?",
+        "Can tips received in an SSTB qualify?",
+        "Does the tips deduction lower Kai's AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00488.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the qualified tips.** The $17,000 of voluntary tips count. The $3,000 from the mandatory service charge does not.\n2. **Apply the cap.** $17,000 is under $25,000.\n3. **Find the MAGI excess.** $165,000 - $150,000 = $15,000.\n4. **Count the $1,000 steps.** $15,000 ÷ $1,000 = 15.\n5. **Compute the reduction.** 15 × $100 = $1,500.\n6. **Subtract.** $17,000 - $1,500 = $15,500.\n\nThe answer is $15,500. On the exam, keep the phase-outs straight: tips and overtime lose $100 per $1,000 of MAGI over $150,000 ($300,000 MFJ), and car loan interest loses $200 per $1,000 over $100,000 ($200,000 MFJ).",
+      "followups": [
+        "What if Kai's MAGI were $160,000?",
+        "What if Kai also had $4,000 of qualified overtime?",
+        "What if Kai were married and filed separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00488.mcq-explain-choices": 1,
+    "MCQ-REG-00488.mcq-concept": 1,
+    "MCQ-REG-00488.mcq-steps": 1
+  }
+}

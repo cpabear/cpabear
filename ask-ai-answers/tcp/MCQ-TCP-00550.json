@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00550",
+  "hash": "f130c2af4e3c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00550.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,150. The 1% floor is 1% × $1,500,000 = $15,000 in each year, and the 10% cap is $150,000. Giving $30,000 a year deducts $30,000 - $15,000 = $15,000 each year, $30,000 in all. Giving $60,000 in 2026 deducts $60,000 - $15,000 = $45,000. Bunching adds $15,000 of deductions, worth 21% × $15,000 = $3,150.\n\n**$0.** This assumes the amounts lost to the floor carry forward, so both plans deduct the same total. Contributions lost to the floor carry forward only from a year in which contributions also exceed the 10% cap, and neither plan comes close to $150,000.\n\n**$3,150.** This is the answer. Bunching means Kodiak pays the floor once instead of twice.\n\n**$6,300.** This assumes bunching escapes the floor, so the full $60,000 is deducted against $30,000 under the even plan: 21% × $30,000. The floor applies in every year with gifts, including the bunched one.\n\n**$9,450.** This is the tax value of the whole $45,000 deducted under the bunched plan: 21% × $45,000. The question asks how much more the bunched plan saves than the even plan, which saves 21% × $30,000 = $6,300.",
+      "followups": [
+        "What if Kodiak gave $200,000 in 2026?",
+        "Does the 1% floor create a book-tax difference?",
+        "When did the corporate charitable floor take effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00550.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests OBBBA's 1% floor on corporate charitable deductions and why bunching gifts helps.\n\nIn plain English, a corporation now gets no deduction for the first slice of its giving each year, 1% of its taxable income. That slice is a cost paid in every year the corporation gives. Giving two years' worth in one year pays the floor once instead of twice.\n\nThe rules, for tax years beginning after 2025:\n\n- Charitable contributions are deductible only to the extent they exceed **1%** of taxable income, and not above **10%**.\n- Contributions above the 10% cap carry forward 5 years.\n- Contributions lost to the 1% floor carry forward only from a year in which the 10% cap was also exceeded; otherwise they are lost for good.\n\n| Kodiak | $30,000 each year | $60,000 in 2026 |\n|---|---:|---:|\n| 2026 deduction | $15,000 | $45,000 |\n| 2027 deduction | 15,000 | 0 |\n| Total deducted | $30,000 | $45,000 |\n| Lost to the floor | 30,000 | 15,000 |\n\nBunching adds $15,000 of deductions, and 21% × $15,000 = $3,150. Neither plan reaches the $150,000 cap, so nothing lost to the floor carries forward. See [The Corporate Charitable Floor](/tcp/entity-tax-planning/tax-planning-for-c-corporations#the-corporate-charitable-floor).",
+      "followups": [
+        "How does a rate increase change when to give?",
+        "What happens to giving above the 10% cap?",
+        "Would bunching three years of gifts save more?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00550.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the floor and cap.** Floor: 1% × $1,500,000 = $15,000 a year. Cap: 10% × $1,500,000 = $150,000.\n2. **Even plan.** Each year: $30,000 - $15,000 = $15,000 deducted, $30,000 over two years. The cap is never exceeded, so the other $30,000 is lost.\n3. **Bunched plan.** 2026: $60,000 - $15,000 = $45,000 deducted. 2027: no gift, no deduction.\n4. **Find the extra deduction.** $45,000 - $30,000 = $15,000.\n5. **Convert it to tax.** 21% × $15,000 = $3,150.\n\nAnswer: $3,150.\n\nThe floor is paid once for each year of giving. Count how many times each plan pays it; the difference times the floor is the extra deduction.",
+      "followups": [
+        "What if Kodiak's taxable income were $3,000,000?",
+        "What if Kodiak gave only $10,000 a year?",
+        "Does the floor amount ever carry forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00550.mcq-explain-choices": 1,
+    "MCQ-TCP-00550.mcq-concept": 1,
+    "MCQ-TCP-00550.mcq-steps": 1
+  }
+}

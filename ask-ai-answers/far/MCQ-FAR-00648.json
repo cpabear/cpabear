@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00648",
+  "hash": "7f39bfa34792",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00648.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4.00. Basic EPS is for Bear's common stockholders, so it starts from the net income attributable to Bear, subtracts Bear's preferred dividends, and divides by Bear's own common shares: ($900,000 - $60,000 - $40,000) ÷ 200,000 = $800,000 ÷ 200,000 = $4.00.\n\n**$3.25.** This also subtracts the $150,000 of common dividends: ($800,000 - $150,000) ÷ 200,000 = $650,000 ÷ 200,000. Common dividends distribute income to the common stockholders; they do not reduce the income available to them.\n\n**$4.00.** This is the answer. Net income attributable to Bear is $900,000 - $60,000 = $840,000. Income available to common stockholders is $840,000 - $40,000 = $800,000, and Bear had 200,000 common shares all year.\n\n**$4.20.** This leaves the $40,000 of preferred dividends in the numerator: $840,000 ÷ 200,000. Basic EPS measures the income available to common stockholders, so the preferred dividends are subtracted.\n\n**$4.30.** This starts from consolidated net income: ($900,000 - $40,000) ÷ 200,000 = $860,000 ÷ 200,000. The noncontrolling interest's $60,000 share belongs to Polar's other owners, so EPS starts from the $840,000 attributable to Bear.\n\nSeveral facts are there to distract. Polar's 50,000 shares are not Bear's stock, so they stay out of the denominator. The 80% ownership is already reflected in the $60,000 attributed to the noncontrolling interest. And \"nonconvertible\" matters only for diluted EPS.",
+      "followups": [
+        "How would diluted EPS be computed here?",
+        "What if the preferred dividends had not been declared?",
+        "How is the noncontrolling interest's $60,000 share computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00648.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Earnings per share tells a parent's common stockholders how much of the period's income belongs to each of their shares. Consolidated net income includes income that belongs to someone else, the subsidiary's noncontrolling shareholders, so it is the wrong starting point.\n\nThe rule for a parent's basic EPS:\n\n- **Numerator:** net income attributable to the parent, less the parent's preferred dividends. For cumulative preferred stock, the current year's dividend is subtracted whether or not it is declared.\n- **Denominator:** the parent's own weighted-average common shares outstanding. The subsidiary's shares are not the parent's stock, so they are left out.\n\n| Item | Amount |\n|---|---:|\n| Consolidated net income | $900,000 |\n| Less: net income attributable to the noncontrolling interest | (60,000) |\n| Net income attributable to Bear | $840,000 |\n| Less: preferred dividends | (40,000) |\n| Income available to Bear's common stockholders | $800,000 |\n| Bear's weighted-average common shares | 200,000 |\n| Basic EPS | $4.00 |\n\nThe $150,000 of common dividends is not subtracted, because it is a distribution of income to the same common stockholders EPS is measuring. Diluted EPS starts from the same $840,000 attributable to Bear. See [Earnings per Share](/far/special-topics-and-transactions/consolidated-financial-statements#earnings-per-share).",
+      "followups": [
+        "How do discontinued operations affect a parent's EPS?",
+        "What if Bear issued shares halfway through Year 2?",
+        "Does upstream intercompany profit change Bear's EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00648.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net income attributable to Bear.** $900,000 - $60,000 = $840,000.\n2. **Subtract the preferred dividends.** $840,000 - $40,000 = $800,000 available to common stockholders. Leave the $150,000 of common dividends alone.\n3. **Find the denominator.** Bear's 200,000 common shares, outstanding all year. Polar's 50,000 shares are not Bear's stock.\n4. **Divide.** $800,000 ÷ 200,000 = $4.00.\n\nBear's basic EPS for Year 2 is $4.00.\n\nOn the exam, in a consolidated EPS question, cross out consolidated net income and the subsidiary's share count first. Then compute EPS the usual way from the parent's share of income and the parent's shares.",
+      "followups": [
+        "What would EPS be if there were no noncontrolling interest?",
+        "How does the income statement show the noncontrolling interest's share?",
+        "Why aren't common dividends subtracted in the numerator?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00648.mcq-explain-choices": 1,
+    "MCQ-FAR-00648.mcq-concept": 1,
+    "MCQ-FAR-00648.mcq-steps": 1
+  }
+}

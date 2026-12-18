@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00118",
+  "hash": "919d780f81cb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00118.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $955,000. Cash paid to suppliers = cost of goods sold + increase in inventory - increase in accounts payable. Accounts payable decreased, so its change enters as a negative number: $900,000 + $40,000 - (-$15,000) = $955,000.\n\n**$875,000.** This subtracts the increase in inventory: $900,000 - $40,000 + $15,000. Buying more inventory than was sold takes more cash, so the $40,000 increase is added to cost of goods sold.\n\n**$925,000.** This subtracts the decrease in accounts payable: $900,000 + $40,000 - $15,000. A decrease means Panda paid suppliers more than the year's purchases, so the $15,000 is added.\n\n**$940,000.** This stops at purchases, $900,000 + $40,000, and leaves out the change in accounts payable. Cash paid also includes the $15,000 by which Panda paid down its payables.\n\n**$955,000.** This is the answer. Purchases were $900,000 + $40,000 = $940,000, and Panda paid for all of them plus $15,000 of what it owed at the start of the year: $940,000 + $15,000 = $955,000.\n\nThe $1,500,000 of sales and the $25,000 increase in accounts receivable are there to distract. They belong in cash received from customers, not in cash paid to suppliers.",
+      "followups": [
+        "How would cash received from customers be computed here?",
+        "What if accounts payable had increased by $15,000?",
+        "Does the direct method still need a reconciliation of net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00118.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the direct method turns an income statement amount into cash. Cost of goods sold measures the inventory sold, not the cash paid for inventory, so two balance sheet changes bridge the gap:\n\n- **Inventory.** If inventory grew, Panda bought more than it sold, so purchases exceed cost of goods sold. If it shrank, purchases were smaller.\n- **Accounts payable.** If payables grew, part of the purchases is still unpaid. If they shrank, Panda paid for all of the year's purchases and some of last year's too.\n\nThe chapter's formula, with each change as an increase (a decrease enters as a negative number):\n\n$$\\text{Cash paid to suppliers} = \\text{Cost of goods sold} + \\Delta\\text{Inventory} - \\Delta\\text{Accounts payable}$$\n\nIt is easiest to work in two steps:\n\n| Step | Computation | Amount |\n|---|---|---:|\n| Purchases | $900,000 + $40,000 increase in inventory | $940,000 |\n| Cash paid | $940,000 + $15,000 decrease in payables | $955,000 |\n\nSales and the change in accounts receivable belong to a different line, cash received from customers. An entity using the direct method still reports the same net cash from operations as the indirect method, and it presents a reconciliation of net income to that amount in a separate schedule. See [The Direct Method](/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method).",
+      "followups": [
+        "How is cash paid for operating expenses computed?",
+        "How would cash paid to employees be computed?",
+        "What if inventory had decreased by $40,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00118.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cost of goods sold.** $900,000.\n2. **Adjust for inventory to get purchases.** Inventory increased, so Panda bought more than it sold: $900,000 + $40,000 = $940,000 of purchases.\n3. **Adjust for accounts payable to get cash paid.** Payables decreased, so Panda paid for all of the year's purchases and paid down $15,000 more: $940,000 + $15,000 = $955,000.\n4. **Ignore the customer side.** Sales and the increase in accounts receivable go into cash received from customers, not here.\n\nCash paid to suppliers is $955,000.\n\nOn the exam, ask of each change, \"Did this take more cash or less?\" A bigger inventory and a smaller payable both take more cash, so both are added.",
+      "followups": [
+        "What if both inventory and payables had increased?",
+        "How does the indirect method show these same changes?",
+        "What is Panda's cash received from customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00118.mcq-explain-choices": 1,
+    "MCQ-FAR-00118.mcq-concept": 1,
+    "MCQ-FAR-00118.mcq-steps": 1
+  }
+}

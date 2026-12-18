@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00555",
+  "hash": "949d954cf513",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00555.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800. The underpayment penalty works like interest: the federal short-term rate plus 3 points, here 5% + 3% = 8% a year, charged on the shortfall from the installment's due date until the earlier of the date it is paid or the return's original due date. Bear's $50,000 was short for 73 days: $50,000 × 8% × 73/365 = $800.\n\n**$500.** This uses the 5% federal short-term rate alone: $50,000 × 5% × 73/365. The penalty rate is the short-term rate plus 3 percentage points.\n\n**$800.** This is the answer. Bear paid the shortfall on November 27, so the penalty stopped running that day.\n\n**$2,323.** This runs the penalty from September 15, 2026, to April 15, 2027, the return's original due date, 212 days: $50,000 × 8% × 212/365. The penalty stops on the earlier of that date or the date the shortfall is paid, and Bear paid it after 73 days.\n\n**$4,000.** This charges a full year at 8%: $50,000 × 8%. The penalty runs only for the days the shortfall was outstanding.",
+      "followups": [
+        "What if the short-term rate were 4%?",
+        "How is a later installment applied to an earlier shortfall?",
+        "Does a corporation that owes under $500 face this penalty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00555.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the corporate underpayment penalty is computed.\n\nIn plain English, the penalty is really an interest charge for the time the government was short of money it was owed. It runs on each installment's shortfall separately, at an annual rate, for the days the shortfall is outstanding, so catching up quickly keeps it small.\n\nThe rules:\n\n- **Rate:** the federal short-term rate plus 3 percentage points.\n- **Amount:** the shortfall in each installment.\n- **Period:** from the installment's due date until the earlier of the date the shortfall is paid or the return's original due date.\n- A later installment's payment is applied first to the earliest shortfall.\n\n| Bear's September installment | Amount |\n|---|---:|\n| Shortfall | $50,000 |\n| Rate: 5% + 3% | 8% |\n| Days outstanding (September 15 to November 27) | 73 |\n| Penalty: $50,000 × 8% × 73/365 | $800 |\n\nPaying the shortfall promptly, as Bear did, stops the penalty from growing. See [The Underpayment Penalty](/tcp/entity-tax-planning/tax-planning-for-c-corporations#the-underpayment-penalty).",
+      "followups": [
+        "What if Bear had paid on January 15, 2027?",
+        "Could the annualized method have avoided the shortfall?",
+        "Is the penalty figured separately for each installment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00555.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the rate.** Federal short-term rate 5% + 3 points = 8% a year.\n2. **Find the period.** From the September 15 due date to the November 27 payment: 73 days, which ends before the return's April 15, 2027, due date.\n3. **Set up the formula.** Shortfall × rate × days/365: $50,000 × 8% × 73/365.\n4. **Compute.** $50,000 × 8% = $4,000 a year; $4,000 × 73/365 = $4,000 × 0.2 = $800.\n\nAnswer: $800.\n\n73 days is exactly one-fifth of a 365-day year, a handy shortcut. Watch the end date: the earlier of payment or the return's original due date.",
+      "followups": [
+        "What if the shortfall were paid April 30, 2027?",
+        "Does paying the shortfall erase the penalty already owed?",
+        "What if the shortfall had been $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00555.mcq-explain-choices": 1,
+    "MCQ-TCP-00555.mcq-concept": 1,
+    "MCQ-TCP-00555.mcq-steps": 1
+  }
+}

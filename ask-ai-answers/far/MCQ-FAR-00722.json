@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00722",
+  "hash": "0816ce6d9184",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00722.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000: the $120,000 bequest and the $30,000 signed pledge, both unconditional promises to give in Year 2.\n\n**$0.** This waits for cash. Unconditional promises to give are recognized when the NFP's right to them arises, even if payment comes in a later year. The estate will pay the bequest in March, Year 3, and the pledge is payable in June, Year 3, but both are recognized in Year 2.\n\n**$30,000.** This recognizes the pledge but leaves out the bequest until the estate pays. Once the probate court declares the will valid, the bequest is an unconditional promise to give. That happened in November, Year 2, so the $120,000 is Year 2 revenue.\n\n**$150,000.** This is the answer. The bequest became an unconditional promise when the court declared the will valid in Year 2 ($120,000), and the signed pledge is recognized when it is made in December, Year 2 ($30,000). Both are due within a year and Bruin expects to collect them in full, so it records them at those amounts, with no discount to present value: $120,000 + $30,000 = $150,000.\n\n**$350,000.** This also counts the $200,000 letter from the living donor: $150,000 + $200,000. She can change her will at any time while she lives, so the letter is only an intention to give, not a promise, and nothing is recognized.\n\nThe bequest's donor died in Year 1, but Bruin did not recognize it then. The bequest became an unconditional promise when the probate court declared the will valid, not at the death.",
+      "followups": [
+        "Is the pledge revenue with or without donor restrictions?",
+        "What if the probate court had acted in Year 3?",
+        "What if the pledge were payable over five years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00722.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests when a statement about future giving becomes something an NFP records. The line falls between a promise and an intention.\n\nAn **unconditional promise to give**, written or oral, is recognized as a receivable and contribution revenue when there is sufficient verifiable evidence that the donor made it and the NFP received it, even if the cash comes in a later year. An **intention to give** is not a promise and is not recorded.\n\nA will is the classic intention. Its maker can rewrite it at any time while alive, so a donor's letter saying she has named Bruin in her will gives Bruin nothing it can count on. After the donor dies and the probate court declares the will valid, the bequest becomes an unconditional promise. The NFP then records a receivable and revenue for what it will receive, even if the estate pays months later.\n\nMeasurement depends on when the cash is due. A promise due within one year is recorded at the amount the NFP expects to collect. Only pledges due in more than one year are discounted to present value. Here the estate pays in March, Year 3, and the pledge is due in June, Year 3, both within a year, and Bruin expects to collect both in full.\n\n| Item | What it is in Year 2 | Revenue |\n|---|---|---:|\n| Living donor's letter about her will | Intention to give | $0 |\n| Bequest, will declared valid November, Year 2 | Unconditional promise | 120,000 |\n| Signed pledge, December, Year 2, payable June, Year 3 | Unconditional promise | 30,000 |\n| Total | | $150,000 |\n\n```journal\nNovember, Year 2\nDr. Bequest receivable[a] 120,000\nCr. Contribution revenue[r] 120,000\n```\n\nSee [Intentions to Give and Bequests](/far/specialized-reporting/not-for-profit-accounting#intentions-to-give-and-bequests).",
+      "followups": [
+        "What if the living donor signed an unconditional pledge instead?",
+        "How is a bequest of property measured?",
+        "Why does the donor's death alone not trigger recognition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00722.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each item as a promise or an intention.** A living donor's statement about her will is an intention to give, because she can change the will. The bequest under a will the court has declared valid is an unconditional promise. The signed pledge is an unconditional promise.\n2. **Drop the intention.** The $200,000 letter is not recognized.\n3. **Date the bequest.** It became an unconditional promise when the probate court declared the will valid in November, Year 2. The donor's death in Year 1 and the estate's payment in Year 3 do not set the timing: $120,000 in Year 2.\n4. **Date the pledge.** An unconditional pledge is recognized when made, here in December, Year 2, though it is payable in June, Year 3: $30,000.\n5. **Measure each promise.** Both are due within a year, and Bruin expects to collect both in full, so each is recorded at the amount expected to be collected, with no discount to present value and no allowance: $120,000 and $30,000.\n6. **Add.** $120,000 + $30,000 = $150,000.\n\nOn the exam, a question about a will turns on one fact: is the maker still alive? If so, record nothing. Once the will has been declared valid after the death, record the bequest.",
+      "followups": [
+        "Would Bruin record anything for the bequest in Year 1?",
+        "What if the pledge had a matching condition?",
+        "What if Bruin expected 10% of the pledge to go uncollected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00722.mcq-explain-choices": 2,
+    "MCQ-FAR-00722.mcq-concept": 2,
+    "MCQ-FAR-00722.mcq-steps": 2
+  }
+}

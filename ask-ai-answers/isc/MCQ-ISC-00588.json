@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00588",
+  "hash": "73b9f506d670",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00588.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1,800 patients. HIPAA requires notice only for a breach of unsecured protected health information. The misdirected email (300 patients) and the backup drive with its password attached (1,500) involved unsecured information; the encrypted laptop with its key kept elsewhere (4,000) did not. 300 + 1,500 = 1,800.\n\n**300 patients.** This counts only the email and treats the backup drive as secured because it was encrypted. But encryption secures information only while the key stays safe, and the password that decrypts the drive was on a label attached to it. Anyone holding the drive holds the key, so the 1,500 patients' information is unsecured.\n\n**1,500 patients.** This counts only the backup drive and leaves out the misdirected email. Sending unencrypted records to the wrong outside address is a disclosure the Privacy Rule does not permit, and it is presumed to be a breach because Polar's risk assessment cannot show a low probability of compromise.\n\n**1,800 patients.** This is the answer: 300 from the email plus 1,500 from the backup drive.\n\n**5,800 patients.** This adds the laptop: 300 + 1,500 + 4,000 = 5,800. It ignores the rule that notice is required only for unsecured information. The laptop's drive was encrypted as HHS guidance specifies, and the key was not stored on or with it, so its 4,000 records were secured and the theft needs no notices.\n\nBeyond the 1,800 individual notices, the backup drive breach affects 500 or more people, so Polar notifies HHS at the same time as those patients. The email breach, with 300 people, goes in the log Polar reports to HHS after the year ends.",
+      "followups": [
+        "Must Polar notify the media about the backup drive?",
+        "What if the laptop's key had been on a sticky note?",
+        "When must Polar notify HHS about the email breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00588.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how encryption decides whether a loss of health information triggers HIPAA's notification duties.\n\nThe idea: notification laws protect people from data that an outsider can actually read. If stolen data is unreadable, there is nothing to warn people about. So HIPAA requires notice only for a breach of **unsecured** protected health information.\n\nThe rule has three parts in the chapter:\n\n- Information encrypted as HHS guidance specifies is secured, as long as the key was not compromised too. That is why the guidance says to keep keys apart from the data they protect.\n- Encrypted data whose key travels with it is treated as unencrypted.\n- An impermissible use or disclosure of unsecured information is presumed to be a breach unless a documented risk assessment shows a low probability that the information was compromised.\n\n| Incident | Encrypted? | Key safe? | Unsecured? | Patients to notify |\n|---|---|---|---|---:|\n| Stolen laptop | Yes, per HHS guidance | Yes | No | 0 |\n| Misdirected email | No | n/a | Yes, and no low-probability showing | 300 |\n| Stolen backup drive | Yes | No, password on the drive | Yes | 1,500 |\n\nPolar notifies 300 + 1,500 = 1,800 patients. This is why the chapter tells the response team to establish early whether data was encrypted and whether the key was safe: the answer can start, or stop, every notification clock. See [Encrypted Data and the Duty to Notify](/isc/confidentiality-privacy-and-incident-response/incident-response#encrypted-data-and-the-duty-to-notify).",
+      "followups": [
+        "How does the GDPR treat encrypted data in a breach?",
+        "What does a risk assessment need to show?",
+        "Do state breach laws exempt encrypted data too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00588.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the laptop.** Encrypted as HHS guidance specifies, and the key was not stored on or with the laptop. The information is secured, so no notice: 0 patients.\n2. **Test the email.** The spreadsheet was unencrypted, so the information is unsecured. Sending it to the wrong outside address is an impermissible disclosure, and Polar's risk assessment cannot show a low probability of compromise, so it is a breach: 300 patients.\n3. **Test the backup drive.** It was encrypted, but the password that decrypts it was on a label attached to the drive. A compromised key means the information is unsecured, so it is a breach: 1,500 patients.\n4. **Add the breaches.** 0 + 300 + 1,500 = 1,800 patients.\n\nThe answer is 1,800 patients.\n\nOn the exam, ask two questions of every encrypted device: was it encrypted to the standard, and was the key kept apart from it? Only a yes to both removes the duty to notify.",
+      "followups": [
+        "Does the 1,500-patient breach require notice to HHS now?",
+        "What if the email had gone to another hospital employee?",
+        "How quickly must Polar notify the 1,800 patients?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00588.mcq-explain-choices": 1,
+    "MCQ-ISC-00588.mcq-concept": 1,
+    "MCQ-ISC-00588.mcq-steps": 1
+  }
+}

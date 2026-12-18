@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01178",
+  "hash": "6edc47e7bc62",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01178.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is over the leave, as the scientist performs the research. A sabbatical is accrued in advance only when it pays for past service; a leave granted to do work that benefits the employer pays for that future work.\n\n**Ratably over the seven years of service.** This is the rule for an unrestricted sabbatical, where the employee has no duties during the leave. That pay compensates the years already worked, so the right accumulates and is accrued over the required service period. Kodiak's leave is different: the scientist must do research for Kodiak, so the pay is for that research, not for the seven years.\n\n**In full when the scientist completes seven years.** Eligibility is not what creates the cost. Even an unrestricted sabbatical is accrued gradually over the service years, not all at once at the end. For Kodiak's research leave, the work being paid for has not started when the scientist becomes eligible.\n\n**In full when Kodiak adopts the program.** Adopting a program is a plan, not an obligation. No past event has created a present obligation, because no one has yet rendered the service the pay is for.\n\n**Over the leave, as the scientist performs the research.** This is the answer. The pay compensates six months of research that benefits Kodiak's product development, so Kodiak recognizes the cost as the work is performed, just as it would ordinary wages.",
+      "followups": [
+        "What if the scientists had no duties during the leave?",
+        "How much would an unrestricted sabbatical accrue each year?",
+        "Why does an unrestricted sabbatical count as accumulating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01178.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to account for a sabbatical, and the key is what the leave pays for.\n\nSome sabbaticals reward years already worked: the employee gets months of paid leave and is free to spend them as they wish, with no duties to the employer. That pay is compensation for past service. ASC 710-10 treats the right as accumulating, so when the other conditions for compensated absences are met, the employer accrues the cost over the required service period, before the leave is taken. This applies when the benefit does not grow with additional years of service.\n\nOther leaves are granted only so the employee can do research or public service that benefits the employer. The pay is then for that future work, not for past service. Nothing is accrued in advance; the cost is recognized as the employee performs the work during the leave.\n\nKodiak's leave is the second kind. The scientist must spend the six months doing research at a university laboratory on a project for Kodiak's product development. The seven years of service only make the scientist eligible. So Kodiak accrues nothing during those years and recognizes the salary as expense over the six months of leave, as the research is done.\n\nThe chapter's section on [Sabbatical Leave](/far/liabilities/current-liabilities-and-contingencies#sabbatical-leave) works through an unrestricted sabbatical with numbers.",
+      "followups": [
+        "How is an unrestricted sabbatical accrued each year?",
+        "Does a sabbatical have to vest to be accrued?",
+        "Which compensated absence conditions apply to sabbaticals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01178.mcq-explain-choices": 1,
+    "MCQ-FAR-01178.mcq-concept": 1,
+    "MCQ-FAR-01178.mcq-remember": 1
+  }
+}

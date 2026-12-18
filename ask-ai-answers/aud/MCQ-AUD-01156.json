@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01156",
+  "hash": "f2b4611d547f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01156.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to bring the matter to management's attention and request corrected information. A compilation does not require the accountant to verify information, but the accountant must read the statements for obvious material misstatement, and when information management supplied appears incorrect or incomplete, AR-C 80 has the accountant ask for corrected information.\n\n**Issue the compilation report, because a compilation does not involve verifying information.** It is true that a compilation involves no verification, but the CPA may not ignore an obvious material misstatement noticed while reading the statements. Equipment used all year with no depreciation is exactly that.\n\n**Perform analytical procedures on equipment to estimate the missing depreciation expense.** Analytical procedures belong to a review. A compilation does not call for them; the CPA asks management for corrected information instead.\n\n**Express a qualified conclusion in the compilation report because of the missing depreciation.** A compilation report expresses no conclusion of any kind, so there is nothing to qualify. If management will not correct a departure, the report discloses it in a separate paragraph.\n\n**Bring the matter to management's attention and request corrected information.** This is the answer. Kodiak used $2,400,000 of equipment all year, so statements with no depreciation expense contain an obvious departure from GAAP, and the first step is to ask management to fix it.\n\nIf management refuses, the CPA discloses the departure in a separate paragraph of the compilation report, or withdraws if disclosure would not adequately communicate the problem.",
+      "followups": [
+        "What if Kodiak's management refuses to record depreciation?",
+        "What must the CPA understand before reading the statements?",
+        "When would the CPA withdraw instead of disclosing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01156.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a compilation requires of the accountant, and what it does not. In a compilation under AR-C 80, the accountant applies accounting and financial reporting expertise to help management present financial statements, then issues a compilation report. The work is not designed to find errors, but it is not blind either:\n\n| The accountant must | The accountant need not |\n|---|---|\n| Understand the applicable framework and the entity's significant accounting policies | Make inquiries |\n| Read the statements to consider whether they are appropriate in form and free from obvious material misstatement | Perform analytical procedures |\n| Ask for corrected information when management's information is incorrect or incomplete | Verify anything |\n\nSo acting on a problem the accountant notices is part of a compilation, while searching for problems is not.\n\nKodiak's balance sheet shows $2,400,000 of equipment used all year, yet the statements report no depreciation expense. The CPA did not have to test anything to see this; it was obvious on reading the statements. The response is to bring the matter to management and request corrected information. If management refuses, the departure goes in a separate paragraph of the compilation report, or the CPA withdraws if that would not communicate the problem adequately. See [Compilation Engagements (AR-C 80)](/aud/attestation-and-review-engagements/accounting-and-review-services#compilation-engagements-ar-c-80).",
+      "followups": [
+        "How would a review handle the same missing depreciation?",
+        "What statements does the compilation report make?",
+        "Must the CPA be independent of Kodiak to compile?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01156.mcq-explain-choices": 1,
+    "MCQ-AUD-01156.mcq-concept": 1,
+    "MCQ-AUD-01156.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00817",
+  "hash": "f267f18234c5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00817.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($35,000). Grizzly's losses exceed its income this year, so the distributions are taken into account first. They reduce AAA from $15,000 to zero and no further. Then the net decrease, $40,000 - $5,000 = $35,000, takes AAA to ($35,000).\n\n**($45,000).** This subtracts the whole $25,000 of distributions and takes AAA below zero: $15,000 + $5,000 - $40,000 - $25,000 = ($45,000). Distributions can reduce AAA to zero but not below it. The $10,000 of distributions beyond AAA reduces stock basis, not AAA.\n\n**($35,000).** This is the answer. Distributions first: $15,000 - $15,000 = $0, using $15,000 of the $25,000. Then the net decrease: $0 - $35,000 = ($35,000).\n\n**($20,000).** This applies the loss before the distributions: $15,000 + $5,000 - $40,000 = ($20,000), after which AAA is already below zero and the distributions cannot reduce it further. That is the order for a year with net income. In a year with a net decrease, distributions come first, so they use up the opening $15,000.\n\n**$0.** This stops AAA at zero. Only distributions are limited that way; losses and deductions can make AAA negative.\n\nThe $2,000 of tax-exempt interest goes to the other adjustments account, not AAA, so it plays no part in either the net decrease or the ending balance.",
+      "followups": [
+        "Why do distributions come first in a net loss year?",
+        "How is the extra $10,000 of distributions treated?",
+        "What if the interest income had been $45,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00817.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the ordering rule for AAA in a year when losses and deductions exceed income.\n\nIn plain English, AAA normally takes the year's income and deductions first and the distributions last. But when the year's decreases outweigh its increases, the order flips: the distributions are taken into account first, against the opening balance, and the net decrease comes after. The effect is that a loss year does not reduce the AAA available to the year's distributions.\n\nTwo limits apply:\n\n- **Distributions** can reduce AAA to zero but not below it.\n- **Losses and deductions** can take AAA below zero.\n\n| Step | Grizzly |\n|---|---:|\n| Beginning AAA | $15,000 |\n| Is there a net decrease? Interest $5,000 - loss $40,000 | Yes, $35,000 |\n| Distributions first, limited to the balance ($25,000 paid) | (15,000) |\n| AAA after distributions | 0 |\n| Net decrease | (35,000) |\n| Ending AAA | ($35,000) |\n\nThe other $10,000 of distributions reduces the shareholders' stock basis but not AAA, and the $2,000 of tax-exempt interest goes to the other adjustments account. So Schedule M-2 shows ending AAA of ($35,000). See [Schedule M-2 and the accumulated adjustments account](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#schedule-m-2-and-the-accumulated-adjustments-account).",
+      "followups": [
+        "In a profitable year, which comes first, income or distributions?",
+        "Does tax-exempt interest ever enter AAA?",
+        "How should a reviewer tie M-2 distributions to Schedule K?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00817.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items.** Increases: interest income, $5,000. Decreases: ordinary business loss, $40,000. Skips AAA: tax-exempt interest, $2,000 (other adjustments account). Distributions: $25,000.\n2. **Decide the order.** Decreases ($40,000) exceed increases ($5,000), so there is a net decrease of $40,000 - $5,000 = $35,000, and the distributions come first.\n3. **Apply the distributions, but not below zero.** $15,000 - $25,000 would be negative, so AAA stops at $0. Only $15,000 of the distributions reduces AAA.\n4. **Apply the net decrease.** $0 - $35,000 = ($35,000). Losses can take AAA below zero.\n5. **Report the ending balance.** ($35,000) on Schedule M-2.\n\nThe answer is ($35,000). On the exam, check whether the year has a net decrease before anything else. That one question decides whether distributions go first or last, and the two orders give different answers here, ($35,000) or ($20,000).",
+      "followups": [
+        "What if beginning AAA had been $40,000?",
+        "What if the ordinary loss had been only $4,000?",
+        "What if Grizzly had distributed only $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00817.mcq-explain-choices": 1,
+    "MCQ-REG-00817.mcq-concept": 1,
+    "MCQ-REG-00817.mcq-steps": 1
+  }
+}

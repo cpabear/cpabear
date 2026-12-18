@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00751",
+  "hash": "2710676fa6d2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00751.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $147,703. The two pledges take different measures: Polar's, due within one year, at net realizable value, and Kodiak's, due in two years, at present value.\n\n**$144,989.** This also discounts the Polar pledge with the one-year factor: $57,000 × 0.952381 = $54,286, plus Kodiak's $90,703. Bruin measures pledges due within one year at net realizable value, the amount it expects to collect, without discounting. The one-year factor in the table is there for this mistake.\n\n**$147,703.** This is the answer. Polar's pledge at net realizable value is $60,000 × 95% = $57,000. Kodiak's pledge is due December 31, Year 3, two years after the balance sheet date, and Bruin expects to collect all of it: $100,000 × 0.907029 = $90,703. The total is $57,000 + $90,703 = $147,703.\n\n**$150,703.** This leaves the Polar pledge at its $60,000 face amount: $60,000 + $90,703. Net realizable value drops the discount, not the allowance. Bruin expects 5% of the pledge to go uncollected, so it is measured at $57,000.\n\n**$157,000.** This leaves the Kodiak pledge undiscounted: $57,000 + $100,000. A pledge due in more than one year is measured at the present value of the cash Bruin expects to receive.\n\nBoth pledges are contributions with donor restrictions: Kodiak's for the reading center and its timing, and Polar's because its cash arrives in Year 2, an implied time restriction. The class does not change either amount.",
+      "followups": [
+        "Why is Polar's pledge restricted if it is for general operations?",
+        "What entry records the Polar pledge?",
+        "What happens to the Kodiak discount in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00751.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two measures for unconditional pledges: present value for pledges collected over more than a year, and net realizable value for pledges collected within one year.\n\nIn plain English, discounting matters only when the wait is long. For a pledge collected within a year, the amount the NFP expects to collect is a reasonable estimate of fair value, so the standards let it skip the discount. The allowance for amounts not expected to be collected applies either way.\n\n| Pledge | Due | Measure | Amount |\n|---|---|---|---|\n| Polar | March 31, Year 2, within one year | Net realizable value: $60,000 × 95% | $57,000 |\n| Kodiak | December 31, Year 3, two years out | Present value: $100,000 × 0.907029 | $90,703 |\n\nThe entries:\n\n```journal\nDr. Pledges receivable[a] 60,000\nCr. Allowance for uncollectible pledges[ca] 3,000\nCr. Contributions with donor restrictions[r] 57,000\n```\n\n```journal\nDr. Pledges receivable[a] 100,000\nCr. Discount on pledges receivable[ca] 9,297\nCr. Contributions with donor restrictions[r] 90,703\n```\n\nPledges receivable, net, is $57,000 + $90,703 = $147,703. Both credits are with donor restrictions. Polar named no purpose, but its cash arrives in a later period, so the pledge carries an implied time restriction until Bruin collects it. See [Pledges Due Within One Year](/far/specialized-reporting/nfp-statement-of-financial-position#pledges-due-within-one-year).",
+      "followups": [
+        "Does net realizable value ever include a discount?",
+        "When is the time restriction on Polar's pledge released?",
+        "How would Bruin show these pledges on the statement's face?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00751.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the pledges by when the cash arrives.** Polar's is due March 31, Year 2, within one year of December 31, Year 1. Kodiak's is due December 31, Year 3, two years out.\n2. **Measure Polar's pledge at net realizable value.** Apply the allowance but do not discount: $60,000 × 95% = $57,000.\n3. **Measure Kodiak's pledge at present value.** Bruin expects all of it, and it is due in two periods: $100,000 × 0.907029 = $90,703.\n4. **Add them.** $57,000 + $90,703 = $147,703.\n\nPledges receivable, net, is $147,703.\n\nOn the exam, check each pledge's due date against the balance sheet date first. The date decides whether you discount; the expected collection rate decides the allowance, and it applies to both.",
+      "followups": [
+        "What if Polar's pledge were due in Year 3 instead?",
+        "Why is no discount needed within one year?",
+        "Which class of net assets holds each pledge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00751.mcq-explain-choices": 1,
+    "MCQ-FAR-00751.mcq-concept": 1,
+    "MCQ-FAR-00751.mcq-steps": 1
+  }
+}

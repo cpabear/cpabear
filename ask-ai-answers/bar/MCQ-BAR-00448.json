@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00448",
+  "hash": "aa586829f749",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00448.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is threat of new entrants. A new installer needs only a few vans and trained staff, little capital, and no special technology or licenses, and several open in Sloth's region every year. Easy entry holds down prices and margins.\n\n**Threat of new entrants.** This is the answer. Barriers to entry, such as large capital requirements, proprietary technology, licenses, and brand loyalty, protect an industry's profits. Alarm installation has almost none, and the steady stream of new installers shows it.\n\n**Bargaining power of suppliers.** Sloth buys its equipment from several competing distributors, so no supplier can dictate terms.\n\n**Competitive rivalry.** Rivalry concerns how intensely existing firms compete, such as through price wars. The newcomers may well sharpen competition once they arrive, but what the facts describe is how easily firms get into the business, and Porter treats that as a separate force.\n\n**Threat of substitutes.** Substitutes are different products that meet the same need, such as security cameras that homeowners install themselves. Nothing in the facts concerns them.",
+      "followups": [
+        "Why do low barriers to entry hold down margins?",
+        "How would a licensing requirement change Sloth's position?",
+        "What facts would point to intense competitive rivalry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00448.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the threat of new entrants, one of Porter's five forces.\n\nThe idea: when an industry earns good profits and it is easy to get in, newcomers arrive and compete those profits away. Barriers to entry are what keep them out. The higher the barriers, the safer the profits of the firms already inside.\n\nThe rule: the threat of new entrants asks how easily new competitors can enter. Barriers include large capital requirements, proprietary technology, licenses, and brand loyalty. The chapter's contrast: industries with high barriers to entry and weak buyer power, such as pharmaceuticals, tend to earn higher margins than industries with low barriers and intense rivalry, such as general retail.\n\nMatching Sloth's facts to the forces:\n\n| Fact | Force it speaks to | Pressure on Sloth |\n|---|---|---|\n| A few vans, little capital, no technology or licenses needed | Threat of new entrants | High |\n| Several new installers open each year | Threat of new entrants | High |\n| Several competing equipment distributors | Bargaining power of suppliers | Low |\n\nThe facts point to one force, and the evidence is direct: entry costs little and newcomers keep arriving. That is why the answer is the threat of new entrants. New competitors fighting for the same customers limit how much Sloth can charge. See [Porter's Five Forces](/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces).",
+      "followups": [
+        "Which force do substitutes like self-installed cameras represent?",
+        "How does supplier power differ from buyer power?",
+        "When is buyers' bargaining power high?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00448.mcq-explain-choices": 1,
+    "MCQ-BAR-00448.mcq-concept": 1,
+    "MCQ-BAR-00448.mcq-remember": 1
+  }
+}

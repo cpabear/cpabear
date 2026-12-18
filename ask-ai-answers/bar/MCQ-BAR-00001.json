@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00001",
+  "hash": "e9e624a48a36",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00001.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 20.0%. In horizontal analysis, a percentage change divides the dollar change by the prior period's amount, here Year 2.\n\n**16.7%.** This divides the $540,000 increase by Year 3 revenue: $540,000 ÷ $3,240,000 = 16.7%. The base of a percentage change is the earlier period, not the later one.\n\n**20.0%.** This is the answer. Revenue rose $3,240,000 - $2,700,000 = $540,000, and $540,000 ÷ $2,700,000 = 20.0%.\n\n**22.5%.** This divides the right increase, $540,000, by Year 1 revenue of $2,400,000. Year 1 would be the base for a trend index, but a change from one year to the next is measured against the year just before it, Year 2.\n\n**35.0%.** This measures the change across two years: ($3,240,000 - $2,400,000) ÷ $2,400,000 = $840,000 ÷ $2,400,000 = 35.0%. The question asks only about Year 2 to Year 3.\n\nThe net income row is there to distract: the question asks about revenue, so it plays no part. For context, revenue grew 12.5% from Year 1 to Year 2 ($300,000 ÷ $2,400,000), so growth sped up in Year 3.",
+      "followups": [
+        "What was the percentage change in net income for Year 3?",
+        "How would I compute a trend index for Year 3 revenue?",
+        "What does a faster growth rate tell an analyst?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00001.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests horizontal analysis, which lines up the same item across periods to show how it changed over time.\n\nThe idea: a dollar change alone does not say whether growth was large or small. An increase of $540,000 means more for a company with $2,700,000 of revenue than for one with $27,000,000. Dividing the change by where the company started puts it in proportion.\n\nThe rule:\n\n- Dollar change = Current period - Prior period\n- Percentage change = (Current period - Prior period) ÷ Prior period × 100\n\nThe prior period is always the base. For Grizzly:\n\n| Year | Revenue | Dollar change | % change |\n|---|---:|---:|---:|\n| Year 1 | $2,400,000 | N/A | N/A |\n| Year 2 | $2,700,000 | $300,000 | 12.5% |\n| Year 3 | $3,240,000 | $540,000 | 20.0% |\n\nFrom Year 2 to Year 3, $540,000 ÷ $2,700,000 = 20.0%, so 20.0% is the answer. The table also shows the trend the method is meant to reveal: growth sped up from 12.5% to 20.0%. The numbers alone cannot say why. An analyst would look for a cause, such as a new product line or a price increase. See [Horizontal Analysis (Trend Analysis)](/bar/business-analysis-historical/financial-statement-analysis#horizontal-analysis-trend-analysis).",
+      "followups": [
+        "How is a trend index different from a percentage change?",
+        "When should I use a base year instead?",
+        "How would vertical analysis look at the same revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00001.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the two amounts.** Prior period (Year 2): $2,700,000. Current period (Year 3): $3,240,000.\n2. **Compute the dollar change.** $3,240,000 - $2,700,000 = $540,000.\n3. **Divide by the prior period.** $540,000 ÷ $2,700,000 = 0.20.\n4. **Convert to a percentage.** 0.20 × 100 = 20.0%.\n5. **Set aside what the question does not ask.** Year 1 revenue and the net income row are not needed.\n6. **Put it in context.** From Year 1 to Year 2, revenue grew $300,000 ÷ $2,400,000 = 12.5%, so growth sped up in Year 3.\n\nThe answer is 20.0%.\n\nOn the exam, name the base before you divide: \"from Year 2\" puts Year 2 in the denominator. Every wrong choice here comes from the wrong denominator or the wrong pair of years.",
+      "followups": [
+        "What was revenue growth from Year 1 to Year 2?",
+        "Why can't a net loss year serve as the base?",
+        "How do I read a change in index points?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00001.mcq-explain-choices": 1,
+    "MCQ-BAR-00001.mcq-concept": 1,
+    "MCQ-BAR-00001.mcq-steps": 1
+  }
+}

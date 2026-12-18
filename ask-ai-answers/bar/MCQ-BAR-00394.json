@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00394",
+  "hash": "67d0ba899e76",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00394.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4,000 units. The EOQ moves with the square root of demand. Demand rises from 50,000 to 200,000 units, a factor of 4, so the EOQ rises by the square root of 4, a factor of 2: 2,000 × 2 = 4,000 units.\n\n**2,000 units.** This keeps the order size unchanged because the ordering and holding costs did not change. But demand is also in the formula, and it quadruples.\n\n**3,464 units.** This multiplies by the square root of 3: 2,000 × 1.732 = 3,464. The 3 comes from the increase in demand, 150,000 units, divided by the old demand. The formula uses the new demand, which is 4 times the old, not 3.\n\n**4,000 units.** This is the answer. Polar's orders rise from 50,000 ÷ 2,000 = 25 a year to 200,000 ÷ 4,000 = 50, and its average inventory rises from 1,000 units to 2,000.\n\n**8,000 units.** This raises the EOQ in proportion to demand, 2,000 × 4. Because the EOQ is a square root, quadrupling demand only doubles it.\n\nThe part's $12 cost is there to distract. It matters only through the holding cost, which the question says does not change.",
+      "followups": [
+        "What if the holding cost doubled as well?",
+        "Why does inventory grow more slowly than sales?",
+        "What if the cost per order fell to a quarter instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00394.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the EOQ responds when one of its inputs changes.\n\nBecause the EOQ is a square root, it moves less than its inputs. When demand grows, a company orders somewhat more at a time and somewhat more often, rather than scaling either one up in full.\n\n$$EOQ = \\sqrt{\\frac{2DS}{H}}$$\n\nHere D is annual demand, S the cost per order, and H the holding cost per unit. The EOQ rises with the square root of D and of S, and falls with the square root of H:\n\n| Change | Effect on the EOQ |\n|---|---|\n| Demand or cost per order doubles | Rises about 41% (the square root of 2 is about 1.414) |\n| Demand or cost per order quadruples | Doubles |\n| Holding cost doubles | Falls about 29% |\n\nFor Polar, S and H are unchanged, and D rises from 50,000 to 200,000, a factor of 4. The new EOQ is 2,000 × the square root of 4 = 2,000 × 2 = 4,000 units. Orders a year double from 25 to 50, and average inventory doubles from 1,000 to 2,000 units, while demand rises fourfold. That is one reason a growing company's inventory can rise more slowly than its sales. See [How the EOQ Responds to Change](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#how-the-eoq-responds-to-change).",
+      "followups": [
+        "How does a lower cost per order support just-in-time?",
+        "What happens to total ordering cost when demand quadruples?",
+        "Can I solve this without knowing S and H?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00394.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the factor of change in demand.** 200,000 ÷ 50,000 = 4.\n2. **Take its square root.** The square root of 4 is 2.\n3. **Scale the old EOQ.** 2,000 × 2 = 4,000 units.\n4. **Check the other inputs.** The cost per order and the holding cost per unit do not change, so nothing else moves. The $12 unit cost would matter only through the holding cost.\n5. **Confirm.** Orders a year rise from 25 to 50, and average inventory from 1,000 to 2,000 units.\n\nThe answer is 4,000 units.\n\nOn the exam, a ratio is faster than recomputing the EOQ from scratch, and here it is the only way, since the question gives neither the cost per order nor the holding cost.",
+      "followups": [
+        "What demand would triple the EOQ?",
+        "What if demand only doubled?",
+        "Does the part's price ever affect the EOQ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00394.mcq-explain-choices": 1,
+    "MCQ-BAR-00394.mcq-concept": 1,
+    "MCQ-BAR-00394.mcq-steps": 1
+  }
+}

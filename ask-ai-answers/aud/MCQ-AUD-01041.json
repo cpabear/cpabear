@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01041",
+  "hash": "a4af72c44262",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01041.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Material, because the revenue overstatement is material on its own.\" Revenue is overstated by $620,000 against materiality of $500,000, and a misstatement that is material on its own is unlikely to be offset by other misstatements.\n\n**Immaterial, because the net overstatement of pretax income is only $40,000.** This nets the two errors: $620,000 - $580,000 = $40,000. The auditor evaluates uncorrected misstatements individually as well as in the aggregate, and in relation to particular accounts, not only pretax income. The revenue line is misstated by more than materiality whatever the net effect.\n\n**Immaterial, because overstated expenses make the statements conservative.** Overstated expenses are a misstatement too, not a cushion. The duplicate accrual misstates operating expenses and accrued liabilities by $580,000, more than materiality on its own. Each error misstates its own lines, and both are materially wrong.\n\n**Material, because the revenue overstatement is material on its own.** This is the answer. Revenue recognized before the services were performed overstates revenue by $620,000, which exceeds $500,000. An unrelated expense error that happens to offset most of its effect on pretax income does not cure it.\n\n**Material, so the auditor must disclaim an opinion on the financial statements.** The conclusion is right, but the consequence is wrong. A disclaimer answers an inability to obtain sufficient appropriate evidence. Material misstatements that management will not correct lead to a qualified or adverse opinion.",
+      "followups": [
+        "Would the answer change if both errors were below $500,000?",
+        "How is a misclassification treated in the aggregate?",
+        "Would these misstatements lead to a qualified or adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01041.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor evaluates uncorrected misstatements: individually and in the aggregate, and against particular accounts as well as the statements as a whole.\n\nIn plain terms, the auditor does not judge the statements by one bottom-line number. Users read individual lines, so a line that is materially wrong makes the statements materially misstated even if another error happens to bring pretax income back near the right amount.\n\nThe rule: the auditor considers whether uncorrected misstatements are material individually or in the aggregate, considering their size and nature in relation to particular accounts, classes of transactions, and disclosures, and to the financial statements as a whole. Two rules of thumb follow from the chapter:\n\n- A misstatement that is material on its own is unlikely to be offset by other misstatements.\n- Misstatements affect different totals, so each is evaluated against the lines it changes.\n\nApplied to Bear:\n\n| Misstatement | Lines affected | Compared with $500,000 |\n|---|---|---|\n| Revenue recognized early, $620,000 | Revenue overstated | Material on its own |\n| Accrual recorded twice, $580,000 | Operating expenses overstated | Material on its own |\n| Net effect on pretax income | $620,000 - $580,000 = $40,000 overstated | Not the test |\n\nThe $40,000 net figure hides two large errors in different directions. Revenue alone is overstated by more than materiality, so the statements are materially misstated, and if Bear will not correct the misstatements, the auditor modifies the opinion. See [Then Evaluate Individually and in the Aggregate](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#then-evaluate-individually-and-in-the-aggregate).",
+      "followups": [
+        "Do prior-period uncorrected misstatements count in the aggregate?",
+        "Why reassess materiality before this evaluation?",
+        "Can a misstatement below materiality still be material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01041.mcq-explain-choices": 1,
+    "MCQ-AUD-01041.mcq-concept": 1,
+    "MCQ-AUD-01041.mcq-remember": 1
+  }
+}

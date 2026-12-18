@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01140",
+  "hash": "7155f7ad8173",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01140.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,400,000. Pension expense is service cost, interest, and the change of benefit terms, less projected earnings and employee contributions, plus administrative expense and the first fifth of the investment earnings shortfall.\n\n**$1,200,000.** This subtracts the county's $2,200,000 of employer contributions: $3,400,000 - $2,200,000. Contributions add to the plan's fiduciary net position and so reduce the net pension liability, but they are not part of pension expense. In the governmental funds, the contributions are the pension expenditure.\n\n**$2,500,000.** This leaves out the $900,000 change of benefit terms, as if it were deferred like an experience difference or an assumption change: $3,400,000 - $900,000. Changes of benefit terms go into pension expense immediately.\n\n**$3,100,000.** This defers the whole $1,500,000 earnings shortfall: $3,400,000 - $300,000. The difference between projected and actual earnings is recognized over a closed five-year period that begins in the current year, so $1,500,000 ÷ 5 = $300,000 is expense in Year 2.\n\n**$3,400,000.** This is the answer: $2,000,000 + $3,500,000 + $900,000 - $2,800,000 - $600,000 + $100,000 + $300,000 = $3,400,000. The other $1,200,000 of the shortfall is a deferred outflow of resources, recognized over the next four years.",
+      "followups": [
+        "How would the earnings shortfall affect Year 3's expense?",
+        "Which items would create deferred inflows instead?",
+        "What would the general fund report as pension expenditures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01140.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 68 builds pension expense, and which changes in the net pension liability it defers.\n\nThe idea: pension expense measures the cost of the year's pension promises, not the cash the county sends the plan. Most changes in the net pension liability go straight into expense. A few, the ones that come from estimates and market swings, are spread over time so that a single year's surprise does not swamp the statement of activities.\n\n| Recognized immediately | Deferred, then recognized over time |\n|---|---|\n| Service cost | Experience differences: over the average remaining service lives of all employees |\n| Interest on the total pension liability | Assumption changes: same period |\n| Changes of benefit terms | Projected vs. actual earnings: closed five-year period |\n| Less projected earnings | |\n| Less employee contributions | |\n| Plan administrative expense | |\n\nEmployer contributions appear in neither column. They reduce the net pension liability but are not part of pension expense.\n\nFor Kodiak:\n\n| Component | Amount |\n|---|--:|\n| Service cost | $2,000,000 |\n| Interest | 3,500,000 |\n| Change of benefit terms | 900,000 |\n| Less projected earnings | (2,800,000) |\n| Less employee contributions | (600,000) |\n| Administrative expense | 100,000 |\n| One-fifth of the $1,500,000 earnings shortfall | 300,000 |\n| **Pension expense** | **$3,400,000** |\n\nThe other $1,200,000 of the shortfall waits as a deferred outflow of resources. See [Pension Expense](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#pension-expense).",
+      "followups": [
+        "Why does expense use projected earnings, not actual earnings?",
+        "How would an assumption change be handled?",
+        "Where do employer contributions after the measurement date go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01140.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the immediate increases.** Service cost $2,000,000 + interest $3,500,000 + change of benefit terms $900,000 = $6,400,000.\n2. **Subtract the offsets.** Projected earnings $2,800,000 and employee contributions $600,000: $6,400,000 - $3,400,000 = $3,000,000.\n3. **Add administrative expense.** $3,000,000 + $100,000 = $3,100,000.\n4. **Add this year's share of the earnings shortfall.** $1,500,000 ÷ 5 = $300,000, starting in Year 2: $3,100,000 + $300,000 = $3,400,000.\n5. **Leave out the employer contributions.** The $2,200,000 is not part of pension expense.\n\nThe answer is $3,400,000.\n\nOn the exam, list the components and mark each one \"now,\" \"spread,\" or \"not in expense.\" Employer contributions are the usual distractor; they belong to the net pension liability and to the governmental funds' expenditures.",
+      "followups": [
+        "What deferred outflow remains at the end of Year 2?",
+        "What if actual earnings had exceeded projected earnings?",
+        "How would an experience loss be spread?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01140.mcq-explain-choices": 1,
+    "MCQ-BAR-01140.mcq-concept": 1,
+    "MCQ-BAR-01140.mcq-steps": 1
+  }
+}

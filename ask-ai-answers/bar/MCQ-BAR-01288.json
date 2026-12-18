@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01288",
+  "hash": "9aeb9fec6a5e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01288.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the job that runs many machine hours in Cutting for each labor hour. A plantwide rate on labor hours charges every labor hour the same $32, so a job that uses much more of Cutting's costly machine time than the average job is charged less than the overhead it uses.\n\n**Many machine hours in Cutting for each labor hour.** This is the answer. Departmental rates charge such a job $30 for every machine hour in Cutting, which adds up fast when it runs many machine hours for each labor hour. The plantwide rate charges only $32 for each labor hour, because it spreads Cutting's machine-driven overhead over every labor hour in the plant, so this job escapes much of it. The chapter's Kodiak Corp. Job 640 is this kind of job: $1,820 of overhead at departmental rates but only $900 at the plantwide rate.\n\n**Nearly all labor hours in Finishing.** This job would be overcosted, not undercosted. Its departmental rate is $15 an hour, but the plantwide rate charges $32, because it loads part of Cutting's overhead onto Finishing's hours too. The chapter makes the same point: a job that spent all its hours in Assembly would be overcharged.\n\n**The plant's average proportions.** A job that uses the departments in about the same mix as the plant as a whole is charged about the same either way. Plantwide and departmental rates part ways only for jobs that use the departments differently from the average.\n\n**A large amount of direct materials.** Materials are traced to each job separately and are not an allocation base here, so a job's materials change its overhead under neither approach.\n\nThe rule from the chapter: when jobs differ in how they use the departments, and the departments' rates differ, departmental rates cost the jobs more accurately.",
+      "followups": [
+        "How is a plantwide rate on direct labor hours computed?",
+        "How does activity-based costing take this idea further?",
+        "How do service department costs get into departmental rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01288.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a plantwide overhead rate distorts job costs, and in which direction.\n\nThe idea: overhead should follow what drives it. In a plant where one department's overhead is driven by machines and another's by people, a single rate on labor hours treats every labor hour as if it carried the same overhead. It does not. An hour in Cutting comes with expensive machine time; an hour in Finishing comes with supervision.\n\nThe rule from the chapter: a plantwide rate and departmental rates give about the same job costs when every job uses the departments in about the same proportions. When jobs differ in how they use the departments, and the departments' rates differ, departmental rates cost the jobs more accurately. A job heavy in the high-overhead department's activity is undercosted by the plantwide rate, and a job that spends its time in the low-overhead department is overcosted.\n\nApplied to Panda: the plantwide rate charges $32 for every labor hour. A job that runs many machine hours in Cutting for each labor hour would be charged $30 for each of those machine hours under departmental rates, far more than $32 for each of its few labor hours, so the plantwide rate undercosts it. A job working mostly in Finishing pays $32 an hour instead of $15 and is overcosted. A job with the plant's average mix comes out about the same, and direct materials do not enter overhead at all.\n\nSee [Plantwide and Departmental Rates](/bar/business-analysis-historical/costing-methods#plantwide-and-departmental-rates) for the Kodiak Corp. example.",
+      "followups": [
+        "How is a departmental rate computed for each department?",
+        "How does activity-based costing refine this further?",
+        "Why would Panda ever prefer a single plantwide rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01288.mcq-explain-choices": 1,
+    "MCQ-BAR-01288.mcq-concept": 1
+  }
+}

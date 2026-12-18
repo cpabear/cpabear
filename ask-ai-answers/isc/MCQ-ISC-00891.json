@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00891",
+  "hash": "33e0901e8e63",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00891.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is VendorID. The test for a field made of digits is whether anyone will add, average, or compare its values as quantities. Codes fail that test and belong in a text type; system-assigned keys are the exception, because the database generates them as plain whole numbers.\n\n**VendorID.** This is the answer. The database assigns each vendor a whole number with no leading zeros and no formatting characters, so an `INTEGER` stores every value exactly as assigned.\n\n**PostalCode.** Nobody adds two postal codes, so a postal code is a code. In a numeric type, 02134 and 2134 are the same number, so the leading zero disappears and the code comes back with four digits.\n\n**ExpenseAccount.** An account code of 0450 would come back as 450, which no longer matches the chart of accounts. A numeric account code also invites arithmetic that means nothing, such as a total of the codes on a report.\n\n**TaxID.** A numeric type cannot store the hyphen in 36-1234567, so the TIN would have to lose it, and any TIN that starts with a zero would lose that digit too. A TIN is an identifier, not a quantity.\n\nThe three codes belong in text types, such as `CHAR(5)` for the postal code, each with a `CHECK` on its length or format where the data dictionary defines one.",
+      "followups": [
+        "What happens to a routing number with a leading zero?",
+        "Should a telephone number field be numeric or text?",
+        "What CHECK suits a nine-digit bank routing number?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00891.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests codes that look like numbers.\n\nSome fields are made entirely of digits without being numbers: postal codes, telephone numbers, bank routing and account numbers, taxpayer identification numbers, and account codes such as 0450. The test is whether anyone will ever add, average, or compare the values as quantities. Nobody adds two postal codes, so a postal code is a code, and codes belong in a text type such as `CHAR(5)` or `VARCHAR(20)`.\n\nA numeric type stores a number's value, not the characters typed, and that costs a code three ways. Leading zeros disappear, so 02134 becomes 2134 and 0450 becomes 450. Formatting characters cannot be stored, so 36-1234567 loses its hyphen. And the field invites arithmetic that means nothing.\n\nThe exception is the system-assigned key. The database generates keys such as VendorID as whole numbers with no leading zeros, so an `INTEGER` loses nothing.\n\nApplied to Panda's Vendors table: VendorID can be declared `INTEGER`. PostalCode, ExpenseAccount, and TaxID should be text, each with a `CHECK` on its length or format where the data dictionary defines one, such as exactly five digits for a postal code.\n\nSee [Codes That Look Like Numbers](/isc/data-management/relational-databases#codes-that-look-like-numbers).",
+      "followups": [
+        "Why does 0450 fail to match the chart of accounts?",
+        "Is a check number a code or a quantity?",
+        "Why is a system-assigned key safe as an integer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00891.mcq-explain-choices": 1,
+    "MCQ-ISC-00891.mcq-concept": 1
+  }
+}

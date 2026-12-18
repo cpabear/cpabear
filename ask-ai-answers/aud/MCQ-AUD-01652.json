@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01652",
+  "hash": "680a5748ce6b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01652.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to treat the suit as an inherent uncertainty whose disclosure the auditor evaluates. The lawyer's wording does not support remote, and when clarification does not produce a clear evaluation, the uncertainty is disclosed, not ignored.\n\n**A remote matter needing no disclosure.** \"Meritorious defenses\" are defenses substantial enough not to be dismissed out of hand. The phrase does not say that Panda will win, so it gives no support for remote. To accept remote, the auditor needs clear wording, such as an opinion that the plaintiff's case is without merit or that the action will not result in any liability.\n\n**A scope limitation.** A scope limitation arises when the lawyer refuses to furnish the requested information. Panda's lawyer responded and met with the auditor and management; the lawyer simply cannot predict the outcome. That is an inherent uncertainty about the case, not a gap in the audit evidence.\n\n**An inherent uncertainty.** This is the answer. Once the auditor has asked for clarification and the lawyer still cannot give a clear evaluation, the auditor evaluates whether the financial statements disclose the suit and its uncertainty adequately, rather than treating it as remote and leaving it out.\n\n**A probable loss accrued at $6,000,000.** An unclear evaluation does not make a loss probable, and the $6,000,000 the plaintiff seeks is not the measure of a loss. Without a loss that is probable and can be reasonably estimated, there is nothing to accrue.\n\nSo management's plan to leave the suit out of the notes does not stand.",
+      "followups": [
+        "What wording would support treating the suit as remote?",
+        "What if management still refuses to disclose the suit?",
+        "How should the auditor document the clarification meeting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01652.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor reads a lawyer's evaluation, and what happens when the lawyer cannot give a clear one.\n\nThe idea: lawyers choose their words with care, and many reassuring phrases say much less than they seem to. The auditor accepts a remote evaluation only when the wording says so clearly, and it does not fill the gap with management's optimism.\n\nThe rule:\n\n- Wording such as \"this action will not result in any liability\" or \"the plaintiff's case is without merit\" supports remote.\n- Phrases such as \"meritorious defenses\", \"a substantial chance of prevailing\", \"a reasonable opportunity to succeed\", or \"can be settled for less than the damages claimed\" do not.\n- When the evaluation is unclear, the auditor asks the lawyer to clarify it, in a follow-up letter or a meeting that includes management, and documents the result.\n- If the lawyer still cannot give a clear evaluation, the matter is an inherent uncertainty. The auditor evaluates whether it is adequately disclosed. It is neither a scope limitation nor a remote matter.\n\nApplied to Panda: \"meritorious defenses\" does not support management's remote conclusion, and the clarification meeting did not produce a clearer evaluation. So the auditor evaluates the disclosure of the $6,000,000 suit, and management's plan to omit it cannot stand.\n\nSee [Reading the Lawyer's Evaluation](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#reading-the-lawyers-evaluation).",
+      "followups": [
+        "Does \"a substantial chance of prevailing\" support remote?",
+        "When is a lawyer's response a scope limitation?",
+        "What disclosure does a reasonably possible loss require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01652.mcq-explain-choices": 1,
+    "MCQ-AUD-01652.mcq-concept": 1
+  }
+}

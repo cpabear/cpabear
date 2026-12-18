@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01053",
+  "hash": "efe0f66fa648",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01053.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Storing its strong password in a password vault.\" An account that can sign in as administrator on every workstation is a privileged account, and it needs the same protection as one.\n\n**Sharing its password with the help desk.** The scanner's account should be used only by the scanner. Sharing it would put administrator rights on all 300 workstations in the hands of many people for many tasks, and misuse would be hard to trace to anyone. The mistake is treating a privileged account as a convenient shared tool.\n\n**Excluding its sign-ins from logging.** The scanner's account signs in to every workstation every week, so it does produce many log entries. But logging is one of the protections a privileged account needs: without it, someone who stole the account could use it unnoticed. The mistake is trading the means of detecting misuse for smaller logs.\n\n**Using the backup system's account.** Fewer privileged accounts can be a sound goal, but not by sharing one between systems. A shared account is used for more than scanning, so its use cannot be limited to the scanner, and the logs cannot tell scanning from backups. The mistake is applying \"fewer accounts\" in a way that breaks the limit on use.\n\n**Storing its strong password in a password vault.** The account has broad rights on every system it scans, so it gets the protection of a privileged account: a strong password kept in a vault, use limited to the scanner, and logging of its use. The vault keeps the password out of people's hands and out of places where it could be copied.\n\n| Protection | What breaks it here |\n|---|---|\n| Strong password in a vault | Handing the password to the help desk |\n| Use limited to the scanner | Sharing the account with the backup system |\n| Logging | Leaving the account's sign-ins out of the logs |",
+      "followups": [
+        "What can a credentialed scan find that an uncredentialed scan misses?",
+        "When is an uncredentialed scan from the internet useful?",
+        "Why do credentialed scans report fewer false positives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01053.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A scanner that signs in sees far more than one that probes from outside, but the account it signs in with becomes a target. This question tests the second half of that trade.\n\nThe idea: an uncredentialed scan probes each system over the network without signing in, so it sees roughly what an outside attacker would see. A credentialed scan signs in with an account set up for the scanner and reads installed software, patch levels, and configuration settings directly. It finds far more vulnerabilities, such as an outdated PDF reader that never listens on the network, and reports fewer false positives.\n\nThe rule: the scanner's account usually has broad rights on every system it scans, so it is a privileged account and needs the same protection as one:\n\n- A strong password kept in a vault\n- Use limited to the scanner\n- Logging\n\nApplied to Kodiak: its scanner's account can sign in as administrator on all 300 workstations. Whoever steals or misuses it has administrator rights everywhere. Kodiak should keep the password in a vault, let only the scanner use the account (not the help desk, not the backup system), and log its sign-ins, even though weekly scans of 300 workstations produce many entries. The Sunday-night schedule does not change any of this.\n\nThe chapter's section on [Credentialed and Uncredentialed Scans](/isc/security/mitigation#credentialed-and-uncredentialed-scans) explains both kinds of scan and the protection the scanner's account needs.",
+      "followups": [
+        "Why were Kodiak's uncredentialed scan reports nearly clean?",
+        "Which kind of scan shows what outsiders can see?",
+        "Should an organization run both kinds of scan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01053.mcq-explain-choices": 1,
+    "MCQ-ISC-01053.mcq-concept": 1
+  }
+}

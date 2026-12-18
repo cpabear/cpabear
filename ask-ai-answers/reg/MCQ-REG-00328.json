@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00328",
+  "hash": "165b13874600",
+  "answers": [
+    {
+      "id": "MCQ-REG-00328.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,400. The SUV is listed property used only 40% for business, so Marcus must use ADS straight-line on the business portion and may not claim bonus depreciation or Section 179: $60,000 × 40% = $24,000, and $24,000 × 10% = $2,400.\n\n**$2,400.** This is the answer. Only the business portion, $24,000, is depreciated, at the first-year ADS rate of 10% (straight-line over 5 years, half a year in 2026).\n\n**$4,800.** This applies the regular MACRS rate: $24,000 × 20%. The business portion is right, but listed property used 50% or less for business must use ADS straight-line, not regular MACRS.\n\n**$6,000.** This applies the ADS rate to the full cost: $60,000 × 10%. Whatever the business use, only the business-use percentage of the cost is depreciated, so the 60% personal portion gets nothing.\n\n**$24,000.** This claims 100% bonus depreciation on the $24,000 business portion. Listed property used 50% or less for business does not qualify for bonus depreciation or Section 179.\n\nThe 7,000-pound weight matters less than it seems. An SUV over 6,000 pounds is not a passenger automobile, so the annual depreciation caps do not apply. It is still listed property, though, so the 50% business-use rule does.",
+      "followups": [
+        "What is the Section 179 limit for heavy SUVs in 2026?",
+        "What if the SUV weighed 5,000 pounds instead?",
+        "Can Marcus deduct anything for the personal portion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00328.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rules for listed property, property that lends itself to personal use, mainly passenger automobiles and other vehicles. Because such property is easy to use personally, the tax law gives the generous write-offs only when business use is the main use.\n\nThe rules:\n\n- **Only the business portion is depreciated,** whatever the business use.\n- **Business use of 50% or less** requires ADS straight-line depreciation, and Section 179 and bonus depreciation are not allowed.\n- **Business use of more than 50%** allows regular MACRS, bonus depreciation, and Section 179.\n\n| Business use | Method | Bonus and Section 179 |\n|---|---|---|\n| More than 50% | Regular MACRS | Allowed |\n| 50% or less | ADS straight-line | Not allowed |\n\nAn SUV with a gross vehicle weight rating over 6,000 pounds is not a passenger automobile, so the annual dollar caps do not apply to it. But it is still listed property, because it is used for transportation.\n\nMarcus uses his SUV 40% for business. The business portion is $60,000 × 40% = $24,000, and ADS straight-line over 5 years, with half a year in 2026, gives the 10% first-year rate: $24,000 × 10% = $2,400. See [Listed Property and Vehicles](/reg/property-transactions/cost-recovery-depreciation-and-amortization#listed-property-and-vehicles).",
+      "followups": [
+        "What are the luxury auto limits?",
+        "Why is a heavy SUV not a passenger automobile?",
+        "What is the ADS recovery period for automobiles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00328.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the vehicle.** An SUV over 6,000 pounds is not a passenger automobile, so no annual dollar caps apply. It is still listed property.\n2. **Test business use.** 40% is 50% or less, so Marcus must use ADS straight-line, with no bonus depreciation and no Section 179.\n3. **Find the business portion.** $60,000 × 40% = $24,000.\n4. **Pick the rate.** The ADS first-year rate for 5-year property under the half-year convention is 10%, as the question gives. The 20% regular MACRS rate does not apply.\n5. **Compute.** $24,000 × 10% = $2,400.\n\nThe answer is $2,400. On the exam, test the business-use percentage before anything else in a vehicle question: at 50% or less, every faster option drops out at once.",
+      "followups": [
+        "What if business use were exactly 50%?",
+        "What would Marcus deduct for 2027 at the same use?",
+        "How would 70% business use change the deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00328.mcq-explain-choices": 1,
+    "MCQ-REG-00328.mcq-concept": 1,
+    "MCQ-REG-00328.mcq-steps": 1
+  }
+}

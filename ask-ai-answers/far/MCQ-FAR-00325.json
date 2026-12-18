@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00325",
+  "hash": "10e99b2820f5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00325.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. The current portion of long-term debt is the principal due within one year of the balance sheet date, and only the term loan installment due June 30, Year 2, qualifies.\n\n**$100,000.** This is the answer. The first $100,000 installment falls within 12 months of December 31, Year 1. The other four installments, $400,000, are due in Years 3 through 6, and the note is due in Year 3, so both are noncurrent.\n\n**$120,000.** This adds the $20,000 of accrued interest. Accrued interest is a current liability too, but it is reported separately as interest payable, not as part of the debt's principal.\n\n**$350,000.** This adds the $250,000 note. The note is due April 1, Year 3, 15 months after the balance sheet date, so it stays noncurrent at December 31, Year 1. It becomes current on the Year 2 balance sheet.\n\n**$500,000.** This reports the whole term loan as current because its first installment is due within the year. A loan repaid in installments is split: the installment due within 12 months is current, and the rest is noncurrent.\n\nBear reports $650,000 as long-term debt, net of current portion: the remaining $400,000 of the term loan plus the $250,000 note.",
+      "followups": [
+        "When does the $250,000 note become current?",
+        "Where is the $20,000 of accrued interest reported?",
+        "What if the first installment were due January 31, Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00325.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the current portion of long-term debt.\n\nIn plain English: a long-term loan is not all long-term. Each payment due in the coming year will use current assets, so that part belongs with current liabilities, even though the loan as a whole runs for years.\n\nThe rule: the part of a long-term obligation due within one year of the balance sheet date (or the operating cycle, if longer) is classified as a current liability. The rest is reported as long-term debt, net of current portion. Interest accrued at year-end is a separate current liability, interest payable, not part of the principal.\n\nApplied to Bear at December 31, Year 1:\n\n| Item | Due | Classification | Amount |\n|---|---|---|---:|\n| Term loan installment | June 30, Year 2 | Current portion of long-term debt | $100,000 |\n| Remaining term loan installments | Years 3 through 6 | Long-term debt | 400,000 |\n| Note payable | April 1, Year 3 | Long-term debt | 250,000 |\n| Accrued interest | With the June 30 installment | Interest payable (current) | 20,000 |\n\nThe current portion of long-term debt is $100,000. The $20,000 is also current, but it is reported as interest payable. See [Current Portion of Long-Term Debt](/far/liabilities/current-liabilities-and-contingencies#current-portion-of-long-term-debt).",
+      "followups": [
+        "How would refinancing the next installment change this?",
+        "How is the $20,000 of interest computed?",
+        "Does the operating cycle ever extend the one-year test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00325.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Mark the balance sheet date and the cutoff.** December 31, Year 1. Anything due by December 31, Year 2, is current.\n2. **Term loan.** Five $100,000 installments starting June 30, Year 2. Only the first falls by December 31, Year 2: $100,000 current, $400,000 noncurrent.\n3. **Note payable.** Due April 1, Year 3, which is after the cutoff: all $250,000 noncurrent.\n4. **Accrued interest.** $500,000 × 8% × 6/12 = $20,000, a current liability, but interest payable, not principal. Leave it out of the current portion of long-term debt.\n5. **Answer.** Current portion of long-term debt: $100,000.\n\nOn the exam, read what line the question asks for. \"Current portion of long-term debt\" is principal only; \"total current liabilities\" would include the interest too.",
+      "followups": [
+        "What is total long-term debt, net of current portion?",
+        "What would the current portion be at December 31, Year 2?",
+        "What if the note were due April 1, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00325.mcq-explain-choices": 1,
+    "MCQ-FAR-00325.mcq-concept": 1,
+    "MCQ-FAR-00325.mcq-steps": 1
+  }
+}

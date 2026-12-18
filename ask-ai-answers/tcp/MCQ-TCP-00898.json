@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00898",
+  "hash": "e7e6985dcae7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00898.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,000. Under gift splitting, every gift either spouse makes to a third party is treated as made half by each, and each spouse applies his or her own exclusion for each donee.\n\n**$0.** This applies $38,000 per donee against Pat's half of each gift, so her $30,000 and $25,000 halves look fully covered. Gift splitting doubles the exclusion for each gift as a whole because each spouse uses one exclusion against his or her half. Pat has only her own $19,000 per donee.\n\n**$6,000.** This splits only Pat's own gift: half of $50,000 is $25,000, less $19,000. The election covers every gift either spouse makes to a third party during the year, so Pat also reports half of Sam's gifts.\n\n**$17,000.** This is the answer. Pat's half is $30,000 to the daughter ($11,000 taxable), $5,000 to the nephew (fully excluded), and $25,000 to the niece ($6,000 taxable): $11,000 + $0 + $6,000.\n\n**$31,000.** This ignores the election and has Pat report her own $50,000 gift less one exclusion. With the election, half of that gift belongs to Sam, and half of each of Sam's gifts belongs to Pat.\n\n| Donee | Total gift | Pat's half | Exclusion | Pat's taxable gift |\n|---|---:|---:|---:|---:|\n| Daughter | $60,000 | $30,000 | ($19,000) | $11,000 |\n| Nephew | 10,000 | 5,000 | (5,000) | 0 |\n| Niece | 50,000 | 25,000 | (19,000) | 6,000 |\n| Total | | | | $17,000 |\n\nSam reports the same $17,000, for $34,000 in all, compared with $72,000 without the election.",
+      "followups": [
+        "Can a couple split only some of their gifts?",
+        "Must both spouses be U.S. citizens to split gifts?",
+        "Would a gift from Sam to Pat be split too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00898.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the gift-splitting election and the fact that it reaches all of a couple's gifts to third parties for the year.\n\nThe idea: a married couple's wealth often sits mostly with one spouse, but the couple acts as one economic unit. Gift splitting lets them treat each gift either spouse makes as made half by each, so both spouses' annual exclusions, and both lifetime exclusions, can shelter it. In effect, it doubles the annual exclusion per donee.\n\nThe rules: both spouses must consent on Form 709, both must be U.S. citizens or residents and married to each other when the gift is made, and the election applies to all gifts either spouse makes to third parties that year. Each spouse then reports half of every such gift and applies his or her own $19,000 exclusion per donee.\n\nApplied to Sam and Pat: the gifts total $60,000 to the daughter, $10,000 to the nephew, and $50,000 to the niece. Each spouse is treated as giving half: $30,000, $5,000, and $25,000. Pat's taxable gifts are $30,000 - $19,000 = $11,000 for the daughter and $25,000 - $19,000 = $6,000 for the niece, with the nephew's $5,000 fully excluded: $17,000. Pat reports half of Sam's gifts even though none of that money was hers.\n\nSee [Gift Splitting](/tcp/gift-taxation#gift-splitting).",
+      "followups": [
+        "Why does splitting help most when one spouse gives everything?",
+        "Can a couple split gifts made before they married?",
+        "How much could they give each child with no taxable gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00898.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each donee's total gift.** Daughter $60,000, nephew $10,000, niece $50,000.\n2. **Split every gift in half.** The election covers both spouses' gifts, so Pat's half is $30,000, $5,000, and $25,000.\n3. **Apply Pat's own exclusion per donee.** Daughter: $30,000 - $19,000 = $11,000. Nephew: $5,000 is fully excluded, $0. Niece: $25,000 - $19,000 = $6,000.\n4. **Add Pat's taxable gifts.** $11,000 + $0 + $6,000 = $17,000.\n\nPat reports $17,000 of taxable gifts. On the exam, when gift splitting is elected, halve every gift to a third party by either spouse first, then take one $19,000 exclusion per donee for each spouse.",
+      "followups": [
+        "What would Sam report without the election?",
+        "Do Pat's split gifts use her own unified credit?",
+        "What if Pat gave the niece only $30,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00898.mcq-explain-choices": 1,
+    "MCQ-TCP-00898.mcq-concept": 1,
+    "MCQ-TCP-00898.mcq-steps": 1
+  }
+}

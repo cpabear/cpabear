@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00714",
+  "hash": "e9f229e4a307",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00714.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the reason makes the omission more likely to be material to users. Intent is one of the qualitative factors in judging description materiality, and a removal made to keep a customer from seeing the outage shows the description was shaped to influence the people who rely on it.\n\n**It has no effect, since materiality depends on the outage's size.** For a description, materiality is mostly qualitative. How long the outage lasted is one consideration, not the only one, and whether the misstatement was intentional is a factor of its own that can outweigh size.\n\n**It makes the omission more likely to be material to users.** This is the answer. The three-hour outage, caused by a firewall change made without the required approval, is a control failure DC4 requires the description to disclose. The chief operating officer removed the disclosure on purpose, so that a large customer considering renewal would not see it. An omission made on purpose to influence users is more likely to be material than the same omission made by oversight.\n\n**It has no effect, since management's motives are outside the criteria.** The description criteria measure the description, true, but materiality asks whether a misstatement would influence users' judgments, and whether it was intentional is part of that judgment.\n\n**It requires adverse opinions on the description and the controls.** An adverse opinion requires a misstatement that is material and pervasive. Intent bears on materiality, but one omitted outage is confined to the incident disclosures. If management will not restore it, the opinion on the description is qualified.\n\nGrizzly's 2,400 customers are there to distract; the count does not affect the answer. Beyond the opinion, a deliberate omission also leads the service auditor to reconsider its reliance on management's representations.",
+      "followups": [
+        "How should the service auditor respond to the COO's removal?",
+        "What if the outage had been left out by mistake?",
+        "Why does an unapproved firewall change make this a DC4 incident?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00714.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how intent enters the judgment of materiality for a description.\n\nThe idea: the same omission can weigh differently depending on why it happened. A disclosure dropped by oversight might be a borderline matter. A disclosure cut so that a particular customer would not see it shows that management shaped the description to influence its readers, and that makes the omission weigh more.\n\nThe rule: materiality for the description is mostly qualitative, asking whether a misstatement, alone or with others, would influence the judgments of the report's users. Whether the misstatement was intentional is one of the factors, and it can outweigh size. Intent also reaches beyond the misstatement: a deliberate misstatement raises doubt about management's integrity, so the service auditor reconsiders its reliance on management's written representations and other evidence from management, and considers extending its procedures.\n\n| | Omitted by oversight | Removed on purpose |\n|---|---|---|\n| Materiality | Judged on the other factors; a short outage may be borderline | More likely material |\n| Reliance on management | Unchanged | Reconsidered; procedures may be extended |\n\nGrizzly's chief operating officer removed the disclosure of a three-hour outage, a control failure DC4 requires the description to disclose, so that a large customer considering renewal would not see it. The chapter's Kodiak Corp. example has the same shape: a two-hour outage deleted to avoid looking bad during the renewal season. Deliberate removal makes the omission more likely to be material. See [Intentional Misstatements](/isc/soc-engagements/evaluating-the-system-description#intentional-misstatements).",
+      "followups": [
+        "What evidence from management would the service auditor retest?",
+        "When would the service auditor consider withdrawing?",
+        "What other factors bear on description materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00714.mcq-explain-choices": 1,
+    "MCQ-ISC-00714.mcq-concept": 1,
+    "MCQ-ISC-00714.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01794",
+  "hash": "d314b9553aae",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01794.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion on both years, with no other-matter paragraph. A continuing auditor updates its opinion on the prior period, and when nothing has changed, the updated opinion is the same as the one originally issued.\n\n**A qualified opinion on both years, with no other-matter paragraph.** This is the answer. Kodiak's unrecognized leases still misstate both years by a material but not pervasive amount. The updated opinion on Year 1 is qualified, as it was last year, and the same departure qualifies the opinion on Year 2.\n\n**A qualified opinion on both years, plus an other-matter paragraph.** This adds a paragraph that is needed only when the updated opinion on the prior period differs from the one originally issued. In that case the paragraph gives the date and type of the earlier opinion, the substantive reasons for it, and the fact that the updated opinion differs. Here the opinion on Year 1 has not changed.\n\n**A qualified opinion on Year 2 only.** This treats Year 1 as already reported on and finished. When the same auditor audited both years presented, the current report expresses an opinion on each, updating the opinion on the prior period.\n\n**An unmodified opinion on Year 1 and a qualified opinion on Year 2.** The opinion on Year 1 would become unmodified only if the matter had been resolved, for example by restating Year 1 to recognize the leases. Nothing was restated, so the departure still misstates Year 1.\n\nThe 10% revenue growth does not bear on the report.",
+      "followups": [
+        "What if Kodiak restated Year 1 to recognize the leases?",
+        "What does the other-matter paragraph say when opinions differ?",
+        "Would a pervasive effect make the opinion adverse instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01794.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a continuing auditor does with its opinion on the prior period in comparative statements.\n\nIn plain English: when the same firm audited both years shown, its current report covers both, and it takes a fresh look at the earlier year with everything it has learned since. If its view has not changed, it expresses the same opinion again. If its view has changed, it explains why.\n\nThe rule: the continuing auditor updates the opinion on the prior period. The chapter sets out three cases:\n\n| Situation | What the auditor does |\n|---|---|\n| Nothing has changed | Expresses the same opinion on the prior period |\n| The prior period was restated to correct a material misstatement | Expresses an opinion on the restated prior period, with an emphasis-of-matter paragraph |\n| The updated opinion differs from the one originally issued | Expresses the new opinion, with an other-matter paragraph on the earlier opinion |\n\nApplied to Kodiak: the lease departure that qualified the Year 1 opinion is still there at both year-ends, material but not pervasive. Nothing was restated and the opinion on Year 1 has not changed, so this is the first case. The report expresses a qualified opinion covering both years, and no other-matter paragraph is needed.\n\nSee [The Continuing Auditor Updates the Prior-Period Opinion](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#the-continuing-auditor-updates-the-prior-period-opinion).",
+      "followups": [
+        "How does reporting change when a predecessor audited Year 1?",
+        "What if management refuses to correct a known prior misstatement?",
+        "When does a restatement call for an emphasis-of-matter paragraph?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01794.mcq-explain-choices": 1,
+    "MCQ-AUD-01794.mcq-concept": 1
+  }
+}

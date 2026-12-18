@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01059",
+  "hash": "4782dadff800",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01059.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $105,000. Under the direct method, each operating line in the income statement is converted to the cash it brought in or paid out, and noncash expenses have no line; the total matches the indirect method.\n\n**$105,000.** This is the answer: cash from customers of $675,000, less $415,000 paid to suppliers, $125,000 paid to employees, and $30,000 paid for income taxes.\n\n**$125,000.** This subtracts the $10,000 decrease in accounts payable when finding cash paid to suppliers: $420,000 - $15,000 - $10,000 = $395,000, which overstates net cash by $20,000. Cash paid to suppliers = cost of goods sold + change in inventory - change in accounts payable. Payables decreased, so the change enters as a negative number and adds $10,000: Grizzly paid its suppliers more than the year's purchases.\n\n**$145,000.** This adds the $40,000 of depreciation, as the indirect method does. The direct method never subtracted depreciation as a payment, because it is not one, so there is nothing to add back.\n\n**$155,000.** This adds the $25,000 increase in accounts receivable to sales, giving $725,000 from customers, which overstates net cash by $50,000. Cash from customers = revenue - change in receivables + change in unearned revenue. Sales that customers have not paid for brought in no cash.\n\nA check through the indirect method gives the same total: $80,000 + $40,000 - $25,000 + $15,000 - $10,000 + $5,000 = $105,000. The two methods always agree on net cash from operating activities.",
+      "followups": [
+        "What reconciliation must Grizzly present with the direct method?",
+        "How would unearned revenue change cash received from customers?",
+        "Why is the direct method rarely used in practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01059.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the direct method, which reports the actual cash receipts and payments from operations, line by line, instead of starting from net income.\n\nThe idea: each operating line in the income statement is turned into cash by adjusting it for the related balance sheet change. Revenue becomes cash from customers once uncollected sales are taken out. Cost of goods sold becomes cash paid to suppliers once you account for changes in inventory and in what is owed to suppliers. Expenses that never use cash, such as depreciation, simply drop out.\n\nThe rules, with each change measured as an increase (a decrease enters as a negative number):\n\n- Cash from customers = revenue - change in accounts receivable + change in unearned revenue.\n- Cash paid to suppliers = cost of goods sold + change in inventory - change in accounts payable.\n- Cash paid for operating expenses = expenses excluding noncash items + change in prepaids - change in accrued liabilities.\n\nApplied to Grizzly:\n\n- Customers: $700,000 - $25,000 = $675,000.\n- Suppliers: $420,000 + (-$15,000) - (-$10,000) = $415,000.\n- Employees: $130,000 - $5,000 = $125,000.\n- Income taxes: $30,000, all paid.\n\nNet cash provided by operating activities is $675,000 - $415,000 - $125,000 - $30,000 = $105,000, the same total the indirect method gives. The chapter covers the formulas and the required reconciliation in [The Direct Method](/far/financial-statement-presentation/statement-of-cash-flows#the-direct-method).",
+      "followups": [
+        "How would prepaid expenses affect cash paid for operating expenses?",
+        "Which method do most companies use?",
+        "What does the required reconciliation schedule look like?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01059.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cash from customers.** Sales less the increase in receivables: $700,000 - $25,000 = $675,000.\n2. **Cash paid to suppliers.** Purchases = $420,000 - $15,000 inventory decrease = $405,000. Add the $10,000 paydown of payables: $415,000.\n3. **Cash paid to employees.** Wages expense less the increase in wages payable: $130,000 - $5,000 = $125,000.\n4. **Cash paid for income taxes.** All $30,000 was paid.\n5. **Skip depreciation.** It used no cash and has no direct method line.\n6. **Total.** $675,000 - $415,000 - $125,000 - $30,000 = $105,000.\n\nNet cash provided by operating activities is $105,000. Exam habit: check the total with the indirect method, $80,000 + $40,000 - $25,000 + $15,000 - $10,000 + $5,000 = $105,000; the two must agree.",
+      "followups": [
+        "What if inventory had increased by $15,000 instead?",
+        "How would a gain on sale of equipment appear here?",
+        "What if wages payable had decreased by $5,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01059.mcq-explain-choices": 1,
+    "MCQ-FAR-01059.mcq-concept": 1,
+    "MCQ-FAR-01059.mcq-steps": 1
+  }
+}

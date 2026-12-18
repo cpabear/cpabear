@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00950",
+  "hash": "0f855b3fa060",
+  "answers": [
+    {
+      "id": "MCQ-REG-00950.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Only Polar is liable, because it was a disclosed principal.\" When the third party knows both that there is a principal and who it is, and the agent acts with authority, the contract is the principal's alone.\n\n**Only Polar, disclosed principal.** This is the answer. Jo told Kodiak she was buying for Polar and signed as \"Polar Co., by Jo, agent,\" so Kodiak knew the principal and its identity. Jo had written authority to spend up to $30,000, and the $27,000 contract was within it. Polar is bound, and Jo, as agent for a disclosed principal, is generally not liable on the contract.\n\n**Only Jo, she signed.** Signing does not by itself make an agent a party. Jo signed in Polar's name as its agent, not in her own name, and a contract signed with authority for a disclosed principal binds the principal.\n\n**Both liable, Kodiak may elect.** This is the undisclosed principal rule. When the third party thinks it is dealing with the agent alone, the agent is liable, and once the principal is discovered, the third party may elect which one to hold liable. Kodiak knew from the start that it was dealing with Polar.\n\n**Both liable, Polar refused to pay.** A principal's breach does not shift liability onto its agent. The agent's liability depends on what the third party knew about the principal when it contracted, not on whether the principal later performs.\n\n| Type of principal | Principal liable? | Agent liable? |\n|---|---|---|\n| Disclosed (this case) | Yes, if the agent had authority | Generally no |\n| Partially disclosed | Yes, if the agent had authority | Yes |\n| Undisclosed | Yes, if the agent had actual authority | Yes |",
+      "followups": [
+        "What if Jo had not named Polar to Kodiak?",
+        "What if Jo had agreed to pay $35,000?",
+        "Is Jo liable if she had no authority at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00950.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who is liable on a contract an agent signs. In plain English, a third party is entitled to look to whoever it thought it was dealing with. If it knew it was dealing with a named principal, it relied on that principal's credit, not the agent's, so the agent drops out.\n\nThe rule depends on what the third party knew. For a disclosed principal, where the third party knows there is a principal and who it is, the principal is liable if the agent had authority, and the agent generally is not. For a partially disclosed principal, where the third party knows there is a principal but not who, both are liable. For an undisclosed principal, both are liable, the principal only if the agent had actual authority, and the third party elects which one to hold. An agent who acts with no authority at all is personally liable for breaching the implied promise of authority.\n\nApplied here: Jo told Kodiak she was buying for Polar and signed \"Polar Co., by Jo, agent,\" so Polar is a disclosed principal. Her written authority covered purchases up to $30,000, and the contract was for $27,000. Polar is bound, and Jo is not personally liable, so Kodiak's suit against her fails. Its claim is against Polar for refusing to pay.\n\nThe chapter's table of principals is in [Contracts](/reg/business-law/agency#contracts).",
+      "followups": [
+        "Why can't an undisclosed principal be bound by apparent authority?",
+        "What makes a principal partially disclosed?",
+        "When does an agent breach the implied promise of authority?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00950.mcq-explain-choices": 1,
+    "MCQ-REG-00950.mcq-concept": 1
+  }
+}

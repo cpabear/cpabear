@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01026",
+  "hash": "dd175f8b67ba",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01026.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is enterprise size. Design factors describe the enterprise and influence how its governance system is designed; focus areas are topics that a collection of objectives and components can address.\n\n**Cloud computing.** Cloud computing is one of COBIT's examples of a focus area. The trap is that Grizzly is moving to the cloud, which does bear on one of its design factors, the sourcing model for IT (outsourcing, cloud, insourced, or hybrid). But the item as listed is the topic, and the topic is a focus area.\n\n**Digital transformation.** This is another of COBIT's examples of a focus area: a governance topic for which guidance can include variants of the components suited to it.\n\n**Enterprise size.** This is the answer. Enterprise size is one of COBIT's 11 design factors, alongside enterprise strategy, enterprise goals, risk profile, I&T-related issues, threat landscape, compliance requirements, role of IT, sourcing model for IT, IT implementation methods, and technology adoption strategy. Grizzly's 400 employees are a fact about the enterprise that shapes the design.\n\n**Small and medium enterprises.** This is a focus area, and it is the closest trap, since it sounds like a statement about size. As a focus area it is a topic, with guidance written for smaller enterprises. The design factor is enterprise size itself.\n\n| Item | What it is |\n|---|---|\n| Enterprise size | Design factor |\n| Small and medium enterprises | Focus area |\n| Sourcing model for IT | Design factor |\n| Cloud computing | Focus area |",
+      "followups": [
+        "What are the four design factors about how IT is used?",
+        "Why does COBIT say focus areas are virtually unlimited?",
+        "How do design factors relate to the dynamic principle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01026.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two ways COBIT 2019 adapts its core model: design factors and focus areas.\n\nThe idea: COBIT's 40 governance and management objectives are a starting point, not a uniform prescription. Two concepts fit them to a particular enterprise. One looks at the enterprise itself; the other looks at a topic the enterprise needs to govern.\n\nThe rule:\n\n- **Design factors** are factors that can influence the design of an enterprise's governance system and position it for success in its use of I&T. COBIT lists 11, including enterprise strategy, risk profile, threat landscape, compliance requirements, role of IT, sourcing model for IT, and enterprise size.\n- A **focus area** is a governance topic, domain, or issue that a collection of governance and management objectives and their components can address. COBIT's examples include small and medium enterprises, cybersecurity, digital transformation, cloud computing, privacy, and DevOps. Because new topics keep arising, the number of focus areas is virtually unlimited.\n\nApplied to Grizzly: three of the CIO's items, cloud computing, digital transformation, and small and medium enterprises, are topics, so they are focus areas. Enterprise size describes Grizzly itself, so it is a design factor. A useful test: if the item describes the enterprise's situation, it is a design factor; if it names a subject for which guidance can be written, it is a focus area.\n\nSee [Design Factors and Focus Areas](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#design-factors-and-focus-areas).",
+      "followups": [
+        "What values can the sourcing model for IT take?",
+        "Which design factor describes how fast technology is adopted?",
+        "Which principles do design factors connect to?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01026.mcq-explain-choices": 1,
+    "MCQ-ISC-01026.mcq-concept": 1
+  }
+}

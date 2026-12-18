@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01283",
+  "hash": "65db445da35c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01283.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $213,210. Payments that depend on an index are lease payments, measured using the index at commencement, and payments based on usage are left out.\n\n**$205,010.** This discounts the $50,000 base rent stated in the lease: $50,000 × 4.100197. But the rent is tied to the CPI, and at commencement the CPI is 4% above the base, so each payment at that level is $52,000. The liability uses the index at commencement, not at the base month.\n\n**$213,210.** This is the answer: $52,000 × 4.100197 = $213,210.24. Expected future CPI increases are not built in. When the CPI changes later, the difference is recognized in expense as it occurs, and the liability is not remeasured for that change alone.\n\n**$228,135.** This uses the annuity due factor: $52,000 × 4.387211. Rent is due at the end of each year, so the ordinary annuity factor applies.\n\n**$229,611.** This adds the expected $4,000 a year of hourly charges: $56,000 × 4.100197. Payments based on usage or performance are excluded from the lease liability entirely and expensed as incurred, however predictable they seem.\n\n| Payment | In the liability? | Amount used |\n|---|---|---|\n| CPI-linked rent | Yes | $52,000, at the commencement CPI |\n| Expected future CPI increases | No | Expensed as they occur |\n| $2 per hour of use | No | Expensed as incurred |",
+      "followups": [
+        "How does Polar record a CPI increase in Year 2?",
+        "Would rent tied to an interest rate work the same way?",
+        "Are the hourly charges part of Polar's lease cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01283.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which variable payments belong in the lease liability. The liability holds the payments the lessee is committed to at commencement. A payment tied to an index or rate is committed; only its amount moves with the index. A payment tied to how much the lessee uses the asset is not committed until the use happens.\n\nThe rule:\n\n- Variable payments that depend on an **index or rate**, such as rent adjusted for the CPI, are included, measured using the index or rate at commencement. Later changes are recognized in expense as they occur; the liability is not remeasured for them alone.\n- Variable payments based on **usage or performance** are excluded from the liability and expensed as incurred.\n\nApplied to Polar: the CPI at commencement puts each payment at $52,000, so that is the amount discounted, even though the lease states $50,000 and Polar expects the CPI to keep rising. The charge of $2 an hour is usage-based, so the expected $4,000 a year stays out. With payments at year-end, the liability is $52,000 × 4.100197 = $213,210.\n\nThe chapter covers this under [Lease Payments](/far/special-topics-and-transactions/lease-accounting#lease-payments).",
+      "followups": [
+        "What else is included in lease payments besides fixed rent?",
+        "How is a residual value guarantee included?",
+        "Would rent of 1% of sales be included?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01283.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the payments.** The CPI-linked rent depends on an index, so it is a lease payment. The $2 per hour depends on usage, so it is excluded.\n2. **Measure the index payment at commencement.** The CPI is 4% above the base: $50,000 × 1.04 = $52,000. Ignore the expected 3% future increases.\n3. **Pick the factor.** Rent is due at the end of each year, so use the ordinary annuity factor, 4.100197.\n4. **Discount.** $52,000 × 4.100197 = $213,210.24.\n\nThe lease liability is $213,210. On the exam, ask of each variable payment: does it move with an index or rate, or with use?",
+      "followups": [
+        "What would Polar's Year 1 interest be?",
+        "How would a later CPI rise reach the income statement?",
+        "Is the right-of-use asset measured the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01283.mcq-explain-choices": 1,
+    "MCQ-FAR-01283.mcq-concept": 1,
+    "MCQ-FAR-01283.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00839",
+  "hash": "fce0983fd95c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00839.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to refinance the loan under a signed five-year commitment whose conditions Cub meets. Management's plans alleviate substantial doubt only if it is probable that they will be effectively implemented and probable that, once implemented, they will mitigate the conditions within the look-ahead period. Only the refinancing passes both tests.\n\n**Explore a sale of the company to buyers not yet identified.** With no buyer and no agreement, there is nothing to show the sale will happen at all, let alone before the $3,000,000 loan comes due in five months. It is an intention, not a plan the auditor can count on.\n\n**Sell a warehouse that the bank holds as collateral and has barred Cub from selling.** Selling assets can work, but the auditor asks whether there are restrictions on selling them. The bank has barred this sale, so Cub cannot count on it to raise cash, and it is not probable the plan can be carried out.\n\n**Refinance the loan under a signed five-year commitment whose conditions Cub meets.** This is the answer. A lender's signed commitment, with conditions Cub already satisfies, makes it probable that the refinancing will happen. And replacing a loan due in five months with five-year financing removes the near-term maturity Cub could not pay from operations, mitigating the condition within the look-ahead period.\n\n**Issue new shares to investors whom management has not yet approached.** An equity plan alleviates doubt only when investors are identified and committed. With no one even approached, the offering is still hypothetical.\n\nThe pattern: the auditor looks for commitments, not intentions.",
+      "followups": [
+        "What if the lender's commitment had unmet conditions?",
+        "Would the notes still describe the conditions and the plan?",
+        "How does the auditor evaluate a plan to cut spending?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00839.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when management's plans alleviate substantial doubt.\n\nOnce conditions raise substantial doubt, the auditor evaluates management's plans to mitigate them. Under ASC 205-40 and AU-C 570, the plans alleviate the doubt only if both of these are probable:\n\n1. the plans will be **effectively implemented**; and\n2. once implemented, they will **mitigate the conditions** within the look-ahead period (for a nonissuer under U.S. GAAP, one year after the date the statements are issued or available to be issued).\n\nFor each kind of plan, the auditor asks a specific question:\n\n| Plan | What the auditor examines | Cub's version |\n|---|---|---|\n| Borrow or refinance | A lender's commitment, and whether the borrower meets its conditions | Signed five-year commitment, conditions met |\n| Sell assets | Marketability, restrictions on sale, enough proceeds | Warehouse the bank has barred Cub from selling |\n| Issue equity | Identified, committed investors, or a hypothetical offering | Investors not yet approached |\n| Sell the company (strategic alternatives) | An identified buyer under agreement | No buyer identified |\n\nOnly the refinancing rests on a commitment rather than an intention. It is probable it will be implemented, and pushing the $3,000,000 maturity five years out removes the condition Cub could not otherwise meet. Even so, the auditor still evaluates the disclosures GAAP requires about the conditions and the plan. See [Evaluating Management's Plans](/aud/completing-the-audit-and-reporting/going-concern#evaluating-managements-plans).",
+      "followups": [
+        "What written representations does the auditor get about plans?",
+        "What if the plan depends on a forecast?",
+        "Does the auditor tell governance about its findings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00839.mcq-explain-choices": 1,
+    "MCQ-AUD-00839.mcq-concept": 1,
+    "MCQ-AUD-00839.mcq-remember": 1
+  }
+}

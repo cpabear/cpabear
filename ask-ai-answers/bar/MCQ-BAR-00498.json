@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00498",
+  "hash": "624930bbd053",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00498.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700,000. Each project follows its own rules. The internal-use human resources system capitalizes direct payroll during application development, $250,000. The product to sell capitalizes the costs of its product masters between technological feasibility and general release, $400,000 + $50,000 = $450,000. Total: $250,000 + $450,000 = $700,000.\n\n**$700,000.** This is the answer. The product masters include documentation and training materials, so the $50,000 is capitalized with the coding and testing.\n\n**$730,000.** This adds the $30,000 of training Panda's human resources staff. Training employees to use internal-use software is expensed, even during the application development stage. Training materials built into a product for sale are a different thing: they are part of the product master.\n\n**$740,000.** This adds the $40,000 of customer support after general release. Maintenance and customer support after release are expensed.\n\n**$800,000.** This adds the $100,000 of coding before technological feasibility, as if the product followed the internal-use rules, where coding after the funding commitment is capitalized. Under ASC 985-20, costs before feasibility are research and development expense.",
+      "followups": [
+        "When does each project start being amortized?",
+        "What if the HR system were later licensed to others?",
+        "Where does the $100,000 of early coding appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00498.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the chapter's main contrast: the same kind of work is treated differently depending on whether the software is for the company's own use or for sale. The deciding question is always purpose.\n\n| | Internal use (ASC 350-40) | For sale (ASC 985-20) |\n|---|---|---|\n| Capitalization starts | Preliminary stage complete, funding committed, completion probable | Technological feasibility |\n| Capitalization stops | Ready for intended use | Available for general release |\n| What is capitalized | External direct costs, direct payroll, interest | Costs of the product masters, including documentation and training materials |\n| Always expensed | Preliminary stage, training, overhead, data conversion | Costs before feasibility (R&D), maintenance and support |\n\nApplying it to Panda:\n\n- Human resources system: the $250,000 of development payroll is capitalized; the $30,000 of staff training is expensed.\n- Product: the $100,000 of coding before feasibility is R&D; the $400,000 of coding and testing and the $50,000 of documentation and training materials for the masters are capitalized; the $40,000 of support is expensed.\n\n\"Training\" is the tricky word. Training Panda's own employees is a period cost, but training materials that ship with a product are part of what is sold. Panda capitalizes $250,000 + $400,000 + $50,000 = $700,000. See [Summary](/bar/technical-accounting-assets-and-revenue/internally-developed-software#summary).",
+      "followups": [
+        "How does amortization differ between the two projects?",
+        "How is each project tested for impairment?",
+        "Why is pre-feasibility coding expensed but internal coding capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00498.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the two projects.** The human resources system is internal-use software (ASC 350-40); the product is software to be sold (ASC 985-20).\n2. **Internal-use system.** Direct payroll during application development: capitalize $250,000. Training staff: expense $30,000.\n3. **Product to sell.**\n   - Coding before technological feasibility: R&D expense, $100,000.\n   - Coding and testing after feasibility, before release: capitalize $400,000.\n   - Documentation and training materials for the product masters: capitalize $50,000.\n   - Customer support after release: expense $40,000.\n4. **Add the capitalized amounts.** $250,000 + $400,000 + $50,000 = $700,000.\n\nThe answer is $700,000.\n\nOn the exam, sort a mixed list into its projects before you look at a single amount.",
+      "followups": [
+        "What is Panda's total Year 1 expense from these costs?",
+        "What entry records the capitalized software costs?",
+        "Where is the product's amortization reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00498.mcq-explain-choices": 1,
+    "MCQ-BAR-00498.mcq-concept": 1,
+    "MCQ-BAR-00498.mcq-steps": 1
+  }
+}

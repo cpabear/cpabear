@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01002",
+  "hash": "5bd2a285ce9b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01002.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Requirement 8, identify users and authenticate access. A shared account means no action can be traced to one person, which is what Requirement 8 exists to prevent.\n\n**Requirement 2, apply secure configurations.** Requirement 2 is about how system components are set up, such as removing vendor default accounts and settings. Kodiak's problem is not the system's configuration. It is that 12 people use one identity.\n\n**Requirement 7, restrict access by business need to know.** Requirement 7 asks whether each person who has access needs it. Every cashier needs the point-of-sale system to do the job, so access is properly limited. The issue is not who has access but whether each person can be told apart.\n\n**Requirement 8, identify users and authenticate access.** This is the answer. Requirement 8 calls for each user to be identified, typically with a unique ID, and authenticated before getting access, so actions can be traced to an individual. With one shared \"cashier\" account, the system cannot say which cashier issued the false refunds.\n\n**Requirement 10, log and monitor all access.** Logging is happening: the system records each refund with the account that issued it. A log can only record the identity it is given, though. Requirement 10 depends on Requirement 8; until each cashier has an ID of their own, the logs cannot name a person.\n\nChanging the shared password every 90 days does not help. It still belongs to everyone, so it still identifies no one.",
+      "followups": [
+        "Which goal groups Requirements 7, 8, and 9?",
+        "What does Requirement 10 need from Requirement 8?",
+        "Does PCI DSS ever allow shared accounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01002.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what Requirement 8 of PCI DSS covers and how it differs from its neighbors.\n\nThe idea: accountability starts with knowing who did what. If several people use one login, the system's records can say only that \"cashier\" acted. Fraud, mistakes, and abuse all become impossible to pin on anyone.\n\nThe rule: PCI DSS groups three requirements under the goal of implementing strong access control measures:\n\n- **Requirement 7** restricts access to system components and cardholder data by business need to know.\n- **Requirement 8** identifies users and authenticates access to system components.\n- **Requirement 9** restricts physical access to cardholder data.\n\nRequirement 10, under a different goal, logs and monitors all access, and its logs are only as good as the identities Requirement 8 supplies.\n\nApplied to Kodiak: each cashier genuinely needs the point-of-sale system, so Requirement 7 is satisfied. The system logs refunds, so Requirement 10's logging is in place. But all 12 cashiers log in as one shared account, so no refund can be traced to a person. That is a failure to identify users, which is Requirement 8. The fix is a unique ID for each cashier, with authentication, so the existing logs start naming people.\n\nThe chapter's table of [The 12 Requirements, Grouped by Six Goals](/isc/regulations-standards-and-frameworks#the-12-requirements-grouped-by-six-goals) lists all twelve under their goals.",
+      "followups": [
+        "What would a Requirement 7 failure look like at Kodiak?",
+        "Which requirements protect account data directly?",
+        "How is Requirement 9 different from Requirement 8?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01002.mcq-explain-choices": 1,
+    "MCQ-ISC-01002.mcq-concept": 1
+  }
+}

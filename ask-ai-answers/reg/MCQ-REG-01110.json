@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01110",
+  "hash": "d6114dfeb0df",
+  "answers": [
+    {
+      "id": "MCQ-REG-01110.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is October 15, 2027. A decedent's personal representative may replace a survivor's joint return with a separate return for the decedent within one year after the due date, including extensions.\n\n**April 15, 2027.** This counts one year from the original due date of the 2025 return, April 15, 2026, as if the extension did not matter. Ignoring extensions is the rule for the other direction, when separate filers switch to a joint return. The executor's period runs from the due date including extensions.\n\n**September 20, 2027.** This counts one year from the day Vic was appointed. The period does not depend on when the executor is appointed; it runs from the return's due date.\n\n**October 15, 2027.** This is the answer. Uma's extension moved the due date of the 2025 return to October 15, 2026, and Vic has one year after that date to file a separate return for Tom.\n\n**April 15, 2029.** This is the 3-year period that spouses who filed separate returns have to replace them with a joint return, counted from the original due date. It runs the other way: moving from a joint return to separate returns is far more limited.\n\n| Change | Who may make it | Deadline |\n|---|---|---|\n| Separate returns to a joint return | Both spouses | 3 years after the original due date, without extensions |\n| Joint return to separate returns | Living spouses | Not after the due date |\n| Survivor's joint return to a separate return for the decedent | The decedent's personal representative | 1 year after the due date, including extensions |\n\nHere the joint return was filed by the survivor, Uma, so the personal representative's one-year rule applies.",
+      "followups": [
+        "What if Uma had not obtained an extension?",
+        "Could Uma herself switch to a separate return after filing?",
+        "What events cut short the 3-year window for a joint return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01110.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a joint return can be changed to separate returns, and the one exception for a decedent.\n\nThe idea: the choice between joint and separate returns can be changed later, but mostly in one direction. Spouses who filed separately may switch to a joint return within 3 years after the original due date, not counting extensions, because a joint return usually lowers the tax. Going the other way is much harder. Once spouses file jointly, they cannot change to separate returns after the return's due date.\n\nThe exception protects a decedent's estate. When a surviving spouse files a joint return that includes the decedent, the decedent's executor or other personal representative may replace it with a separate return for the decedent. The deadline is one year after the due date of the return, including extensions. This matters when the survivor filed jointly before anyone was appointed for the estate, as the survivor may do, and the executor later decides the estate is better off without the joint return's shared liability.\n\nApplied here: Tom died in 2025, and Uma, his widow, filed a 2025 joint return on extension. The extended due date was October 15, 2026. Vic, appointed as executor in September 2026, has one year after that date, until October 15, 2027, to file a separate return for Tom. The date of his appointment and the date Uma filed do not change the deadline.\n\nSee [Switching Between Separate and Joint Returns](/reg/taxation-of-individuals/filing-status#switching-between-separate-and-joint-returns) for both directions with an example.",
+      "followups": [
+        "Who decides whether a decedent joins in a joint return?",
+        "Why would an executor prefer a separate return for the decedent?",
+        "Do extensions lengthen the 3-year window for switching to joint?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01110.mcq-explain-choices": 1,
+    "MCQ-REG-01110.mcq-concept": 1
+  }
+}

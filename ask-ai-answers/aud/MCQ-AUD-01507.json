@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01507",
+  "hash": "f8316c676fcc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01507.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Maximum; below the maximum.\" When a control changes during the year, each version is a different control, and each supports reliance only for the time it operated and only if it is tested.\n\n**Maximum; below the maximum.** This is the answer. The automated limit began on May 1, and the auditor tested it together with its IT general controls, so it supports control risk below the maximum for refunds from May through December. The manual approval was the control before May 1, and it was not tested, so control risk for refunds from January through April stays at the maximum.\n\n**Maximum; maximum.** This treats a change during the year as ruling out reliance altogether. It does not. The auditor may rely on the tested automated limit for the months in which it operated, even though the earlier control was not tested.\n\n**Below the maximum; maximum.** This reverses the periods. The tests of the automated limit say something only about May through December, when it existed. The first four months were covered by the manual approval, which was not tested.\n\n**Below the maximum; below the maximum.** This extends the automated limit's results back to January. The manual approval is a different control, and the effectiveness of its replacement says nothing about it. To rely on refund controls for January through April, the auditor would have had to test the manual approval for those months.\n\nBecause control risk is at the maximum for the first four months, the auditor designs the substantive procedures for refunds recorded then without any reliance on controls. The $900,000 of yearly refunds does not change the answer.",
+      "followups": [
+        "How would the auditor test the manual approval for those months?",
+        "Why does the automated limit need its IT general controls tested?",
+        "How are controls over a year-end inventory count timed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01507.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the period of reliance when a control changes during the year.\n\nIn plain English: a test of controls supports reliance only for the time it covers. If an entity replaces one control with another partway through the year, a test of the new one says nothing about the months before it existed.\n\nThe rule from the chapter: a control the auditor relies on over a period must be tested at relevant times throughout that period. When a control changes during the year, the old and new versions are different controls, and each is tested for the time it operated. If the auditor tests only the new control, that supports reliance for the months after the change. For the months before it, control risk stays at the maximum, and the substantive procedures for transactions recorded in those months are designed accordingly.\n\nApplied to Kodiak: the automated refund limit started on May 1, and the auditor tested it and its IT general controls and found them effective. That supports control risk below the maximum for refunds from May through December. The supervisor's manual approval ran from January through April and was not tested, so control risk for refunds in those months is at the maximum. The answer is \"Maximum; below the maximum.\"\n\nThe chapter's Cub Entertainment example in [Testing for the Period of Reliance](/aud/audit-evidence-and-procedures/tests-of-controls#testing-for-the-period-of-reliance) works through the same situation with a July 1 change.",
+      "followups": [
+        "Why is the automated limit treated as a different control?",
+        "How do substantive procedures change for January through April?",
+        "When can evidence from a single point in time be enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01507.mcq-explain-choices": 1,
+    "MCQ-AUD-01507.mcq-concept": 1
+  }
+}

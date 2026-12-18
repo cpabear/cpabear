@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00346",
+  "hash": "e68faaac1156",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00346.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $81,000: the $50,000 note, three months of accrued interest ($50,000 × 8% × 3/12 = $1,000), and the $30,000 cash dividend.\n\n**$81,000.** This is the answer. The note is due July 1, Year 2, within one year, so it is current. Interest has accrued for October, November, and December, and the cash dividend became a liability when the board declared it on December 15: $50,000 + $1,000 + $30,000 = $81,000.\n\n**$83,000.** This accrues all nine months of interest, $50,000 × 8% × 9/12 = $3,000. Interest accrues with time, and only three months had passed by December 31. The other $2,000 is Year 2 expense.\n\n**$106,000.** This adds the $25,000 stock dividend. A stock dividend is settled in Kodiak's own shares, not with cash or other assets, so it creates no liability. Until distribution it is shown in equity as stock dividend distributable.\n\n**$121,000.** This adds the $40,000 of dividends in arrears. They are owed to cumulative preferred stockholders only once the board declares them, so they are disclosed in the notes, not recorded.",
+      "followups": [
+        "How much does Kodiak pay when the note matures?",
+        "Where does stock dividend distributable appear in equity?",
+        "When would the dividends in arrears become a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00346.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines accrued interest with the rules for which dividends are liabilities.\n\n**Accrued interest.** Interest accrues with time, so at year-end Kodiak records the interest for the months the note has been outstanding, even though it pays all interest at maturity:\n\nAccrued interest = $50,000 × 8% × 3/12 = $1,000\n\n**Dividends.** A liability is a present obligation to transfer an economic benefit. Only one of the three dividend items meets that test:\n\n| Item | Liability? | Why |\n|---|---|---|\n| Cash dividend declared December 15 | Yes, $30,000 | Declaration obligates Kodiak to pay cash |\n| 5% stock dividend declared December 15 | No | Settled in Kodiak's own shares; stays in equity |\n| Dividends in arrears, undeclared | No | Not owed until declared; disclosed |\n\nKodiak's year-end entries for the liabilities:\n\n```journal\nDec 15, Year 1\nDr. Retained earnings[e] 30,000\nCr. Dividends payable[l] 30,000\n```\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 1,000\nCr. Interest payable[l] 1,000\n```\n\nThe nine-month note, due July 1, Year 2, is current too. Total: $50,000 + $1,000 + $30,000 = $81,000. See [Dividends Payable](/far/liabilities/current-liabilities-and-contingencies#dividends-payable).",
+      "followups": [
+        "What if the dividend were payable in cash instead of shares?",
+        "What entry records the cash dividend payment?",
+        "What if the note were due in 15 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00346.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note payable.** Nine months from October 1, Year 1, is July 1, Year 2, within one year: $50,000 current.\n2. **Accrued interest.** October through December is 3 months: $50,000 × 8% × 3/12 = $1,000.\n3. **Cash dividend.** Declared December 15, payable January 15: $30,000 current.\n4. **Stock dividend.** Settled in shares, so it stays in equity: $0.\n5. **Dividends in arrears.** Not declared, so disclosed only: $0.\n6. **Add.** $50,000 + $1,000 + $30,000 = $81,000.\n\nThe answer is $81,000. On the exam, run each item through the same test: has a past event obligated the company to pay cash or other assets? Declaration does that for a cash dividend, but never for a stock dividend.",
+      "followups": [
+        "What if the cash dividend were declared on January 5?",
+        "What interest expense does Kodiak report in Year 2?",
+        "What if the note were signed on September 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00346.mcq-explain-choices": 1,
+    "MCQ-FAR-00346.mcq-concept": 1,
+    "MCQ-FAR-00346.mcq-steps": 1
+  }
+}

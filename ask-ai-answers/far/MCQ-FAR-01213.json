@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01213",
+  "hash": "856039180b32",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01213.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the fine assessed in February, Year 2, for discharges in November, Year 1. When reviewing documents, find the condition and its date: a condition that existed at the balance sheet date is recognized even if the evidence arrives later, before the statements are issued, while a condition that arose after year-end is not.\n\n**Suit over a January, Year 2, injury.** The injury occurred and the suit was filed after December 31, Year 1. No condition existed at year-end, so nothing is accrued in Year 1. Bear discloses the suit if it is material.\n\n**Uninsured fire loss in February, Year 2.** The fire happened after year-end. It is a nonrecognized subsequent event: disclosed if material, never accrued in the Year 1 statements.\n\n**Credit loss after a January, Year 2, flood.** The customer was ruined by a flood after year-end, so the event behind the loss did not exist at the balance sheet date. A customer whose finances were already failing at December 31 would be different: that loss would belong to Year 1.\n\n**Fine for November, Year 1, discharges.** This is the answer. The discharges, the condition that gives rise to the fine, happened before year-end. The February assessment is evidence about that condition, received before the statements are issued, so Bear accrues the fine in Year 1.\n\n| Matter | Condition arose | Recognized in Year 1? |\n|---|---|---|\n| Customer injury suit | January, Year 2 | No |\n| Warehouse fire | February, Year 2 | No |\n| Flood that ruined the customer | January, Year 2 | No |\n| Wastewater discharges | November, Year 1 | Yes |",
+      "followups": [
+        "What if the injury had happened in December, Year 1?",
+        "How are the three unrecognized losses disclosed?",
+        "What if the fine came after the statements were issued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01213.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first step in reviewing supporting documentation: find the condition and its date. Documents found during the year-end review are dated after December 31, but what matters is when the event behind them happened, not when the paper arrived.\n\nThe rule: a loss is recognized in the year-end statements when the condition that causes it existed at the balance sheet date and the evidence, even evidence received after year-end, arrives before the statements are issued. A condition that arose after year-end cannot be accrued; if it is material, it is disclosed instead.\n\nApplied to Bear's four losses:\n\n- **Fine for November, Year 1, discharges.** The discharges happened before year-end, so the February assessment is evidence about a Year 1 condition. Bear accrues it.\n- **Suit over a January, Year 2, injury.** The injury happened after year-end, so there is no Year 1 condition.\n- **Warehouse fire in February, Year 2.** An event after year-end.\n- **Credit loss after a January, Year 2, flood.** The flood that ruined the customer came after year-end.\n\nThe chapter's exercise uses the same reasoning for Grizzly's environmental notice: it arrived in January, but the contamination happened years earlier, so the cost was accrued.\n\nSee [Reviewing Supporting Documentation](/far/liabilities/commitments-and-warranties#reviewing-supporting-documentation).",
+      "followups": [
+        "What other documents reveal conditions that existed at year-end?",
+        "What does a lawyer's response letter usually reveal?",
+        "How should Bear measure a fine given as a range?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01213.mcq-explain-choices": 1,
+    "MCQ-FAR-01213.mcq-concept": 1,
+    "MCQ-FAR-01213.mcq-remember": 1
+  }
+}

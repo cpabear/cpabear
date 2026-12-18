@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00720",
+  "hash": "55d6f55454bd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00720.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,000. An option that is not designated as a hedge is carried at fair value, with every change in earnings: $26,000 - $12,000 = $14,000.\n\n**$8,000.** This writes off the whole $12,000 premium and counts only the $20,000 of intrinsic value: $20,000 - $12,000. But the premium was not lost. It is the option's fair value on the day Panda bought it, and $6,000 of that time value remains at year-end.\n\n**$14,000.** This is the answer. The option was recorded at the $12,000 premium and is worth $26,000 at year-end, a $14,000 gain. In parts: intrinsic value rose from $0 to $20,000, and time value fell from $12,000 to $6,000, so $20,000 - $6,000 = $14,000.\n\n**$20,000.** This is the change in intrinsic value alone: ($4.50 - $4.30) × 100,000 = $20,000. Without a hedge designation, the $6,000 decline in time value also goes to earnings.\n\n**$26,000.** This treats the whole year-end fair value as a gain, ignoring the $12,000 Panda paid. The option was recorded as an asset at that premium when bought, so only the increase is a gain.",
+      "followups": [
+        "What happens to the time value by March 31?",
+        "How would a cash flow hedge designation change this?",
+        "What if corn had risen to $4.70 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00720.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a purchased option is measured, and what happens to its value when it is not designated as a hedge.\n\nA purchased option is recorded at the premium paid, its fair value that day. That fair value has two parts:\n\n- **Intrinsic value:** what the option would be worth if exercised now. For a put, the amount by which the strike price exceeds the underlying's price, never less than zero.\n- **Time value:** the rest. It reflects the chance that the option will gain intrinsic value before it expires, and it shrinks to zero by expiration.\n\nWhen Panda bought the put, corn sold at the $4.50 strike, so the option had no intrinsic value and the whole $12,000 was time value. At year-end, intrinsic value is ($4.50 - $4.30) × 100,000 = $20,000, and time value is $26,000 - $20,000 = $6,000:\n\n| | October 1 | December 31 | Change |\n|---|--:|--:|--:|\n| Intrinsic value | $0 | $20,000 | $20,000 |\n| Time value | 12,000 | 6,000 | (6,000) |\n| Fair value | $12,000 | $26,000 | $14,000 |\n\nAn option that is not designated as a hedge is carried at fair value, with every change in earnings, including the change in time value. So Panda reports a $14,000 gain:\n\n```journal\nDec 31, Year 1\nDr. Put Option[a] 14,000\nCr. Gain on Put Option[g] 14,000\n```\n\nSee [Options: Intrinsic Value and Time Value](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#options-intrinsic-value-and-time-value).",
+      "followups": [
+        "Why does time value shrink as expiration approaches?",
+        "How is a call option's intrinsic value computed?",
+        "What is the most Panda can lose on this put?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00720.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the starting value.** The option was recorded at the $12,000 premium.\n2. **Split the year-end fair value.** Intrinsic value: ($4.50 - $4.30) × 100,000 = $20,000. Time value: $26,000 - $20,000 = $6,000.\n3. **Find each part's change.** Intrinsic value: $0 to $20,000, up $20,000, since the option was at the money when bought. Time value: $12,000 to $6,000, down $6,000.\n4. **Combine, since the option is not a hedge.** Both changes go to earnings: $20,000 - $6,000 = $14,000.\n5. **Check with the fair values.** $26,000 - $12,000 = $14,000.\n\nThe answer is $14,000.\n\nOn the exam, an undesignated option needs only its two fair values: the gain is the change from the premium. The split into intrinsic and time value matters when the option is a hedge and its time value is excluded.",
+      "followups": [
+        "What would intrinsic value be if corn fell to $4.00?",
+        "Where would the time value change go in a hedge?",
+        "What entry records the option's purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00720.mcq-explain-choices": 1,
+    "MCQ-BAR-00720.mcq-concept": 1,
+    "MCQ-BAR-00720.mcq-steps": 1
+  }
+}

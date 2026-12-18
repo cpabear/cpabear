@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00702",
+  "hash": "5e4267a5444c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00702.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A corporate bond that rarely trades, priced from yields on similar bonds.\" The inputs decide the level, and a measurement takes the level of the lowest-level input that is significant to it. The bond has no active market of its own, so it is priced from observable inputs other than a quoted price for the identical item, which makes it Level 2.\n\n**A corporate bond that rarely trades, priced from yields on similar bonds.** This is the answer. Yields on similar bonds that do trade are observable market data, but they are not a quoted price for this bond. Pricing a bond this way, matrix pricing, uses only observable inputs, so it is a Level 2 measurement.\n\n**Listed common stock, at its unadjusted closing price on the exchange.** An unadjusted quoted price for the identical security in an active market that Kodiak can access is a Level 1 input.\n\n**Shares of a private company, valued with Kodiak's own cash flow forecasts.** Kodiak's forecasts are unobservable inputs that are significant to the measurement, so the whole measurement is Level 3.\n\n**An interest in a hedge fund, at the fund's net asset value per share.** For investments in certain funds without readily determinable fair values, such as hedge funds, an entity may use NAV per share as a practical expedient. An investment measured that way is not classified within the hierarchy at all: it is not Level 1, 2, or 3.",
+      "followups": [
+        "What other measurements fall outside ASC 820 entirely?",
+        "Would a quoted price in an inactive market be Level 2?",
+        "Which funds may use the NAV practical expedient?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00702.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three levels of the fair value hierarchy and the one kind of investment that sits outside it.\n\nThe hierarchy ranks the **inputs** to a measurement:\n\n| Level | Inputs | Kodiak's investment |\n|---|---|---|\n| Level 1 | Unadjusted quoted prices for identical items in active markets the entity can access | Listed stock at its closing price |\n| Level 2 | Other observable inputs: quoted prices for similar items, prices in inactive markets, yields, credit spreads | Rarely traded bond priced from similar bonds' yields |\n| Level 3 | Unobservable inputs, the entity's own assumptions | Private company shares on Kodiak's forecasts |\n| Outside the hierarchy | NAV per share used as a practical expedient | Hedge fund interest |\n\nA measurement is classified in its entirety at the lowest level input that is significant to it, and the inputs, not the technique, decide the level.\n\nThe NAV practical expedient is a separate shortcut: for investments in certain funds without readily determinable fair values, such as hedge funds and private equity funds, an entity may use the fund's net asset value per share, and investments measured that way are not classified within the hierarchy.\n\nThe rarely traded bond has no quoted price of its own, but the yields of similar bonds are observable, so its measurement is Level 2. See [Scope Exceptions and the NAV Practical Expedient](/far/special-topics-and-transactions/fair-value-measurement#scope-exceptions-and-the-nav-practical-expedient).",
+      "followups": [
+        "Is matrix pricing a market approach technique?",
+        "What if a significant input to the bond were unobservable?",
+        "Are share-based payment awards measured under ASC 820?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00702.mcq-explain-choices": 1,
+    "MCQ-FAR-00702.mcq-concept": 1,
+    "MCQ-FAR-00702.mcq-remember": 1
+  }
+}

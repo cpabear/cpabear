@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01182",
+  "hash": "6212746f36e9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01182.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $54,294. An asset retirement obligation grows each year by accretion, computed on its balance at the start of the year, so accretion compounds and rises every year.\n\n**$47,360.** This applies 7% to the asset retirement cost after Year 1 depreciation: ($724,892 - $48,326) × 7%. Depreciation reduces the asset, not the liability. The obligation goes up each year, so accretion is computed on the obligation's growing balance.\n\n**$48,326.** This is depreciation of the asset retirement cost, $724,892 ÷ 15. It is a real Year 2 expense, but a separate one: the asset side is depreciated, and the liability side is accreted.\n\n**$50,742.** This is Year 1 accretion, $724,892 × 7%. It treats accretion as a constant amount each year. Year 1 accretion was added to the obligation, raising it to $775,634, so Year 2 accretion is computed on that larger balance.\n\n**$54,294.** This is the answer. The obligation starts at $2,000,000 × 0.362446 = $724,892, grows by $50,742 in Year 1 to $775,634, and accretes $775,634 × 7% = $54,294 in Year 2.\n\n| Year | Beginning obligation | Accretion at 7% | Ending obligation |\n|---|---:|---:|---:|\n| 1 | $724,892 | $50,742 | $775,634 |\n| 2 | $775,634 | $54,294 | $829,928 |\n\nThe pipeline's $6,000,000 cost affects only its own depreciation, $400,000 a year.",
+      "followups": [
+        "What is total Year 2 expense from the retirement obligation?",
+        "How is a gain or loss on settlement computed?",
+        "What if the removal estimate rose in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01182.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an asset retirement obligation (ARO) is measured after it is first recognized. An ARO is a legal obligation to dismantle, remove, or remediate a long-lived asset when it is retired. It is recorded at the present value of the future cost, so the liability starts well below the cash that will be spent and must grow to that amount by the retirement date.\n\nThe rule, under ASC 410-20: the obligation is recognized at fair value, the present value of the estimated cost at the credit-adjusted risk-free rate, and the same amount is added to the asset as the asset retirement cost. Each period, the liability grows by accretion expense, the rate times the obligation's beginning balance, and the asset retirement cost is depreciated over the asset's useful life. Accretion is an operating expense, not interest expense.\n\nApplied to Polar: the obligation is $2,000,000 × 0.362446 = $724,892. Year 1 accretion of $724,892 × 7% = $50,742 brings it to $775,634, and Year 2 accretion is $775,634 × 7% = $54,294. Because the base grows, accretion rises every year, and by the end of Year 15 it has carried the obligation to $2,000,000. Depreciation of the asset retirement cost stays at $48,326 a year.\n\nThe chapter's section on [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20) walks through an offshore platform the same way.",
+      "followups": [
+        "How is an increase in the removal estimate discounted?",
+        "What entry records Year 2 accretion?",
+        "Why is accretion not classified as interest expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01182.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the obligation.** $2,000,000 × 0.362446 = $724,892.\n2. **Compute Year 1 accretion.** $724,892 × 7% = $50,742.\n3. **Roll the obligation forward.** $724,892 + $50,742 = $775,634 at the end of Year 1.\n4. **Compute Year 2 accretion.** $775,634 × 7% = $54,294.\n5. **Set aside the other figures.** The pipeline's $6,000,000 cost and the $48,326 of annual depreciation on the asset retirement cost are not accretion.\n\nAccretion expense for Year 2 is $54,294. Exam habit: accretion compounds, so roll the obligation forward one year at a time before applying the rate.",
+      "followups": [
+        "What is the obligation at the end of Year 2?",
+        "What is total Year 2 depreciation on the pipeline?",
+        "What entry records the obligation on January 1, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01182.mcq-explain-choices": 1,
+    "MCQ-FAR-01182.mcq-concept": 1,
+    "MCQ-FAR-01182.mcq-steps": 1
+  }
+}

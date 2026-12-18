@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00529",
+  "hash": "fd2fabeae28a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00529.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tested timekeeping hours times union contract pay rates. An expectation is only as good as the data behind it, and this is the only source that is both reliable and a fit for Grizzly's own workforce.\n\n**Average wages per worker published by a national trade group.** This is the tempting one, because independent external sources are generally more reliable. But reliability also depends on comparability. Grizzly's staff is mostly part-time, unlike most of the industry's, so an industry average would not fit its payroll, however trustworthy the trade group is.\n\n**The monthly wage budget management set as a stretch goal.** A stretch goal shows what management hopes for, not what it expects. Its nature makes it a weak basis for predicting what wages actually were, and it comes from management rather than an independent source.\n\n**A headcount summary the payroll clerk prepared, never tested.** The data come from the employee who records payroll, with no tested controls or audit work behind them. If payroll were misstated, a summary from the same person could carry the same error.\n\n**Tested timekeeping hours times union contract pay rates.** This is the answer. The hours come from a system whose controls the auditor tested, and the rates are fixed in a contract with a third party, the union. Both describe Grizzly's own workers, so the data are comparable and relevant as well as reliable.",
+      "followups": [
+        "When would industry data be a good basis for an expectation?",
+        "Could a budget ever support a substantive expectation?",
+        "How does testing controls make the hours more reliable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00529.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second step of a substantive analytical procedure: evaluating the reliability of the data the expectation is built on. The idea is simple. If the data are wrong or do not fit, the expectation is wrong, and a recorded amount that \"agrees\" with it proves nothing.\n\nThe chapter lists four things the auditor considers:\n\n- **Source:** independent external sources are generally more reliable.\n- **Comparability:** industry averages may not fit an entity with an unusual mix, such as Grizzly's mostly part-time staff.\n- **Nature and relevance:** a budget prepared to be achievable differs from one prepared as a stretch goal.\n- **Controls:** the controls over preparing the data, and whether the data were themselves audited or tested.\n\nMeasured against those four:\n\n| Source | Where it falls short |\n|---|---|\n| Trade group averages | Comparability: built on a workforce unlike Grizzly's |\n| Stretch-goal budget | Nature: a target, not a prediction |\n| Untested headcount from the payroll clerk | Source and controls: untested, from the person who records payroll |\n| Tested hours times union contract rates | None: tested controls, third-party rates, Grizzly's own workers |\n\nNote that external is not automatically best. A reliable source still fails if the data do not describe the entity being audited. The timekeeping hours priced at contract rates pass every test, so they give the most reliable basis. See [Step 2: Evaluate the Reliability of the Data](/aud/audit-evidence-and-procedures/analytical-procedures#step-2-evaluate-the-reliability-of-the-data).",
+      "followups": [
+        "What if the timekeeping controls had not been tested?",
+        "How does data reliability affect an expectation's precision?",
+        "Would audited prior-year payroll be a reliable source?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00529.mcq-explain-choices": 1,
+    "MCQ-AUD-00529.mcq-concept": 1,
+    "MCQ-AUD-00529.mcq-remember": 1
+  }
+}

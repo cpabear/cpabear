@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00903",
+  "hash": "021fc3ad3048",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00903.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $606,000. Two rollforwards share a line: the inventory rollforward gives purchases, and purchases are the increase line in the payables rollforward, which gives payments.\n\n**$582,000.** This subtracts the $12,000 increase in inventory from cost of goods sold, so purchases come out at $588,000 and payments at $40,000 + $588,000 - $46,000 = $582,000. Inventory grew, which means Kodiak bought more than it sold: purchases are $600,000 + $12,000 = $612,000.\n\n**$594,000.** This treats cost of goods sold as purchases: $40,000 + $600,000 - $46,000. It skips the inventory rollforward, which shows that the $12,000 added to inventory was also bought during the year.\n\n**$606,000.** This is the answer. Inventory: $84,000 + purchases - $600,000 = $96,000, so purchases are $612,000. Payables: $40,000 + $612,000 - payments = $46,000, so payments are $606,000.\n\n**$618,000.** This adds the $6,000 increase in payables to purchases: $612,000 + $6,000. Payables grew because Kodiak paid less than it bought, so payments are $612,000 - $6,000 = $606,000.\n\nThe $850,000 of sales is there to distract. Sales are at selling price and appear in neither rollforward; cost of goods sold is the inventory decrease. The facts that Kodiak wrote off no inventory and returned no goods mean there are no other lines to include.",
+      "followups": [
+        "What if Kodiak had $5,000 of inventory shrinkage?",
+        "How would $3,000 of returns to suppliers change payments?",
+        "What if inventory had decreased during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00903.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question chains two rollforwards. Every account follows the same identity, beginning balance + increases - decreases = ending balance, and one account's activity line can be another account's source.\n\nFor a company that buys all of its inventory on account, purchases appear in both:\n\n| Account | Increases | Decreases |\n|---|---|---|\n| Inventory | Purchases | Cost of goods sold (and shrinkage and returns, none here) |\n| Accounts payable | Purchases | Payments to suppliers (and returns, none here) |\n\nThe inventory rollforward has every line but purchases, so solve it first: $84,000 + purchases - $600,000 = $96,000, which gives $612,000. Then carry the $612,000 into the payables rollforward and solve for payments: $40,000 + $612,000 - payments = $46,000, which gives $606,000.\n\nThe intuition is worth keeping. Inventory rose by $12,000, so Kodiak bought $12,000 more than it sold. Payables rose by $6,000, so it paid $6,000 less than it bought: $600,000 + $12,000 - $6,000 = $606,000.\n\nSolving for a missing line is the way to answer an exam question when a fact is withheld. The chapter adds a caution: it is not a review procedure. A rollforward that solves for one of its lines agrees with the ledger by construction, so in practice payments would be taken from the cash disbursements journal and the result compared with the ledger. See [The Rollforward Identity](/far/accounting-basics/reconciliations-and-rollforwards#the-rollforward-identity).",
+      "followups": [
+        "Why does a solved rollforward line prove nothing?",
+        "Where would payments come from in a real review?",
+        "Which source supports cost of goods sold here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00903.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set up the inventory rollforward.** Beginning inventory + purchases - cost of goods sold = ending inventory. There were no write-offs or returns, so there are no other lines.\n2. **Solve for purchases.** $84,000 + purchases - $600,000 = $96,000, so purchases = $96,000 + $600,000 - $84,000 = $612,000.\n3. **Set up the payables rollforward.** All inventory is bought on account, so purchases are the increase line: beginning payables + purchases - payments = ending payables.\n4. **Solve for payments.** $40,000 + $612,000 - payments = $46,000, so payments = $40,000 + $612,000 - $46,000 = $606,000.\n5. **Check the direction.** Inventory rose, so purchases should exceed cost of goods sold ($612,000 > $600,000). Payables rose, so payments should fall short of purchases ($606,000 < $612,000). Both hold.\n\nLeave the $850,000 of sales aside: it is a selling-price figure and belongs to neither rollforward.\n\nOn the exam, a quick direction check catches the two most common slips, adding a change that should be subtracted and the reverse.",
+      "followups": [
+        "What if payables had decreased by $6,000 instead?",
+        "How does inventory shrinkage fit into the inventory rollforward?",
+        "Could I work this from the changes alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00903.mcq-explain-choices": 1,
+    "MCQ-FAR-00903.mcq-concept": 1,
+    "MCQ-FAR-00903.mcq-steps": 1
+  }
+}

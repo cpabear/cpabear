@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00958",
+  "hash": "fcf19cf9604e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00958.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is apart from the bonds, with its default and acceleration terms. A loan made directly to the county by a bank is a direct borrowing, and information about direct borrowings and direct placements is shown separately from other debt, including terms such as events of default and acceleration clauses.\n\n**In one total with the bonds, since both are general long-term debt.** Direct borrowings and direct placements are disclosed separately from the government's other debt, so the loan cannot be folded into the $40,000,000 of publicly sold bonds.\n\n**In the rollforward only, with no description of the loan's terms.** The loan belongs in the rollforward, but the note must also describe significant terms of the debt, such as events of default and acceleration clauses.\n\n**Outside the rollforward, as a contingent liability.** The loan is an existing liability, not a contingency, so it is rolled forward with the other long-term liabilities. The bank's right to demand repayment is a term of the debt, disclosed with it.\n\n**Apart from the bonds, with its default and acceleration terms.** This is the answer. Grizzly discloses the $6,000,000 bank loan separately from the bonds, together with the bank's right to demand immediate repayment of the whole loan if the county misses a payment.",
+      "followups": [
+        "Why do readers need a loan's acceleration terms?",
+        "What other debt terms does the note describe?",
+        "Would bonds sold privately to one investor count too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00958.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the long-term liabilities note treats **direct borrowings and direct placements**.\n\nThe idea: publicly sold bonds come with terms that many investors share. A loan straight from a bank, or bonds placed directly with one investor, can carry terms the public market never sees, such as the lender's right to demand the whole balance at once after a missed payment. Those terms can change how soon the government must pay, so readers need to see them, and to see which debt carries them.\n\nThe rule: the long-term liabilities note discloses the terms of the government's debt: interest rates, maturities, and what secures it. For direct borrowings and direct placements, that information, including terms such as **events of default** and **acceleration clauses**, is shown **separately** from other debt.\n\n| Debt | What the note discloses |\n|---|---|\n| $40,000,000 of bonds sold to the public | Terms such as interest rates, maturities, and security |\n| $6,000,000 loan made directly by a bank | The same kinds of terms, plus events of default and acceleration clauses, shown separately from the bonds |\n\nApplied here: Grizzly includes the bank loan in its long-term liabilities note apart from the publicly sold bonds and discloses that a missed payment lets the bank demand immediate repayment of the whole loan. See [Long-Term Liabilities](/bar/governmental-financial-statements/notes-to-financial-statements#long-term-liabilities).",
+      "followups": [
+        "What terms does the note give for revenue bonds?",
+        "What's included in the debt service requirements schedule?",
+        "Is the legal debt margin disclosed in this note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00958.mcq-explain-choices": 1,
+    "MCQ-BAR-00958.mcq-concept": 1,
+    "MCQ-BAR-00958.mcq-remember": 1
+  }
+}

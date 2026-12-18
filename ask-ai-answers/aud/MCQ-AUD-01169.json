@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01169",
+  "hash": "771c7be54cef",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01169.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to disclose the departure in a separate paragraph of the report. Panda's statements are meant to include all GAAP disclosures, so leaving out the substantial doubt about its ability to continue as a going concern is a departure from GAAP. A compilation discloses a departure that management will not correct in a separate paragraph of the compilation report.\n\n**Issue the standard compilation report, since a compilation tests nothing.** A compilation does not call for procedures to find going concern problems, but the accountant cannot ignore a known departure that comes to its attention. Management itself told the CPA about the called loan and agreed that substantial doubt exists.\n\n**Add a going concern section that states the conclusion is not modified.** That section belongs in a review report when the doubt is adequately disclosed. Here the disclosure is missing, and a compilation report has no conclusion to leave unmodified.\n\n**Disclose the departure in a separate paragraph of the report.** This is the answer. The CPA has concluded that modifying the report would adequately communicate the problem, so it does not need to withdraw; the separate paragraph tells users about the missing going concern disclosure.\n\n**Express a qualified conclusion because the disclosure is inadequate.** A qualified conclusion is the review's response to inadequate going concern disclosure. A compilation report expresses no conclusion, so there is nothing to qualify.",
+      "followups": [
+        "When would the CPA withdraw instead?",
+        "How would a review handle the same missing note?",
+        "Does a compilation require going concern procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01169.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas: a missing going concern disclosure is a departure from GAAP, and each SSARS engagement responds to a departure in its own way.\n\nFirst, the departure. When substantial doubt exists about an entity's ability to continue as a going concern, GAAP requires the notes to disclose it. Panda's statements are meant to include all GAAP disclosures, management agrees that substantial doubt exists after the lender called a $5,000,000 loan Panda cannot repay, and management refuses to add a note. That is a known departure.\n\nSecond, the response. The accountant first asks management to correct it. If management refuses:\n\n| Engagement | Response to inadequate going concern disclosure |\n|---|---|\n| Compilation | A separate paragraph in the compilation report disclosing the departure |\n| Review | A qualified or adverse conclusion |\n| Either | Withdrawal, if modifying the report would not adequately communicate the problem |\n\nA compilation does not look for going concern problems, but it cannot ignore one that management has described. And the review report's going concern section, with its unmodified conclusion, is for doubt that is adequately disclosed, which this is not.\n\nThe CPA concluded that modifying the report would communicate the problem adequately, so withdrawal is not needed. The CPA discloses the departure in a separate paragraph of the compilation report. See [When the Statements Are Materially Misstated](/aud/attestation-and-review-engagements/accounting-and-review-services#when-the-statements-are-materially-misstated).",
+      "followups": [
+        "What would a review report say if the note were adequate?",
+        "How would a preparation engagement handle this omission?",
+        "What is the CPA's first step with a known departure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01169.mcq-explain-choices": 1,
+    "MCQ-AUD-01169.mcq-concept": 1,
+    "MCQ-AUD-01169.mcq-remember": 1
+  }
+}

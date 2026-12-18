@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01036",
+  "hash": "f1a0f35460a4",
+  "answers": [
+    {
+      "id": "MCQ-REG-01036.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $280,000. Under the residual method, the price fills the asset classes in order, each asset up to its fair market value, and when the price runs out, the later classes get less or nothing.\n\n**$220,000.** This gives the customer list its full $60,000 value first: $280,000 - $60,000 = $220,000. The classes go in a fixed order, and equipment, in Class V, comes before Section 197 intangibles such as customer lists, in Class VI.\n\n**$266,667.** This spreads the $500,000 over all the assets in proportion to their values: $500,000 × $320,000 ÷ $600,000. Proportional allocation is the rule for land and a building bought together, not for the assets of a business, which use the residual method.\n\n**$280,000.** This is the answer. Cash ($40,000), receivables ($60,000), and inventory ($120,000) take $220,000 first. The $280,000 left goes to the equipment, less than its $320,000 value.\n\n**$320,000.** This gives the equipment its full value, as if the price were large enough to cover every asset. The identifiable assets are worth $600,000, but Bear paid only $500,000, so after Classes I through IV, only $280,000 is left for the equipment.\n\n| Class | Asset | Allocated |\n|---|---|---:|\n| I | Cash | $40,000 |\n| III | Accounts receivable | 60,000 |\n| IV | Inventory | 120,000 |\n| V | Equipment | 280,000 |\n| VI | Customer list | 0 |\n| VII | Goodwill | 0 |\n| | Total | $500,000 |\n\nThe seller's $190,000 basis in the equipment does not affect Bear.",
+      "followups": [
+        "What if Bear had paid $700,000 instead?",
+        "How is goodwill's basis recovered after the purchase?",
+        "What form reports the allocation to the IRS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01036.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the price of a business is **allocated** among its assets. When a buyer pays one price for a whole business, each asset needs its own basis, because each is recovered differently: equipment through depreciation, and Section 197 intangibles such as customer lists and goodwill over 15 years.\n\nThe rule: under the residual method of §1060, the price is assigned to seven classes in order, from cash (Class I) through inventory (Class IV), other assets such as equipment (Class V), Section 197 intangibles other than goodwill (Class VI), and finally goodwill and going-concern value (Class VII). No asset receives more than its fair market value, and whatever is left after the first six classes is goodwill.\n\nApplied to Bear: the identifiable assets are worth $600,000, more than the $500,000 price, so there is no goodwill, and the shortfall falls on the last classes the price reaches. Cash, receivables, and inventory take $220,000. The remaining $280,000 goes to the equipment, $40,000 short of its value, and nothing is left for the customer list. Bear's basis in the equipment is $280,000.\n\nThe chapter's own example shows the more common case, a price above the assets' values, where goodwill takes the premium: see [Allocating the Price of a Business](/reg/property-transactions/determination-of-basis#allocating-the-price-of-a-business).",
+      "followups": [
+        "What class does a covenant not to compete belong to?",
+        "Over what period is goodwill amortized?",
+        "Does the seller use the same allocation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01036.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the identifiable assets.** $40,000 + $60,000 + $120,000 + $320,000 + $60,000 = $600,000, more than the $500,000 price, so there is no goodwill.\n2. **Allocate Classes I through IV.** Cash $40,000, receivables $60,000, inventory $120,000: $220,000 in all.\n3. **Find what is left.** $500,000 - $220,000 = $280,000.\n4. **Allocate Class V.** The equipment can take up to $320,000, but only $280,000 remains, so it gets $280,000.\n5. **Classes VI and VII.** Nothing remains for the customer list or goodwill.\n\nBear's basis in the equipment is $280,000. On the exam, fill the classes in order, each up to its fair market value, until the price runs out.",
+      "followups": [
+        "What would the customer list's basis be at $560,000?",
+        "How would a $750,000 price change the goodwill?",
+        "Why doesn't the seller's basis affect Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01036.mcq-explain-choices": 1,
+    "MCQ-REG-01036.mcq-concept": 1,
+    "MCQ-REG-01036.mcq-steps": 1
+  }
+}

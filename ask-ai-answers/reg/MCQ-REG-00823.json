@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00823",
+  "hash": "e1f4ebb8023b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00823.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Guaranteed payments are excepted from the related party rule, so Kodiak deducts Jordan's $30,000 when accrued. The interest and the rent are owed to cash-method partners, and for a partnership every partner is related, so both wait until they are paid in 2027.\n\n**$0.** This applies the related party rule to the guaranteed payment too. Guaranteed payments are excepted: Kodiak deducts the payment for 2026, and Jordan reports it for 2026 as well, even though it is paid in January.\n\n**$30,000.** This is the answer. Only the guaranteed payment is deductible for 2026. The $5,000 of interest to Sarah and the $12,000 of rent to Ben are deducted in 2027, when the partners include them in income.\n\n**$42,000.** This deducts Ben's rent as well: $30,000 + $12,000. It treats Ben as unrelated because he owns only 5%, applying a more-than-50% test. For a partnership, §267(e) treats every partner as related for this rule, however small the interest.\n\n**$47,000.** This deducts every accrual: $30,000 + $5,000 + $12,000. It ignores the related party rule. Interest and rent owed to cash-method partners are deductible only when the partners include them in income.\n\nThe question pairs a 60% partner with a 5% partner so that only one test works for both: every partner is related, whatever the percentage.",
+      "followups": [
+        "Where does Kodiak deduct the guaranteed payment on Form 1065?",
+        "When does Jordan report the $30,000 in income?",
+        "What if Ben used the accrual method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00823.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the related party rule for amounts a partnership accrues to its partners, and the exception for guaranteed payments.\n\nIn plain English, when an accrual-method business owes money to one of its owners who reports on the cash method, the business may not deduct the amount until the owner reports it as income. That keeps the deduction and the income in the same year. A partnership applies this to all of its partners, not only the large ones.\n\nThe rules, as the chapter gives them:\n\n- Under §267(a)(2), an accrual-method payer cannot deduct an amount owed to a related cash-method person until the day the payee includes it in income.\n- For a partnership, §267(e) treats **every partner** as related, however small the interest.\n- **Guaranteed payments are excepted.** The partnership deducts them in the year it accrues them, and the partner reports them for that same year.\n\n| Accrued item | Rule | 2026 deduction |\n|---|---|---:|\n| Guaranteed payment to Jordan | Exception: deduct when accrued | $30,000 |\n| Interest to Sarah (60%) | Related; deduct when paid | 0 |\n| Rent to Ben (5%) | Related; deduct when paid | 0 |\n| Total | | $30,000 |\n\nThe guaranteed payment keeps its match through the exception itself: Jordan includes the $30,000 in his 2026 income, the same year Kodiak deducts it. See [Amounts owed to owners at year end](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#amounts-owed-to-owners-at-year-end).",
+      "followups": [
+        "Does the same rule apply to an S corporation's shareholders?",
+        "How does a reviewer find accruals owed to partners?",
+        "What if Kodiak used the cash method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00823.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the accruals by payee.** All three are owed to partners, and all of the partners use the cash method.\n2. **Apply the guaranteed payment exception.** Jordan's $30,000 is a guaranteed payment for managing the business, so Kodiak deducts it when accrued, in 2026.\n3. **Apply the related party rule to the rest.** For a partnership, every partner is related. Sarah's $5,000 of interest and Ben's $12,000 of rent are deductible when paid, in January 2027.\n4. **Ignore the percentages.** Sarah's 60% and Ben's 5% lead to the same result.\n5. **Add the 2026 deductions.** $30,000 + $0 + $0 = $30,000.\n\nThe answer is $30,000. On the exam, when a partnership accrues something to a partner, ask first whether it is a guaranteed payment. If it is, deduct it when accrued; if not, wait until the partner is paid.",
+      "followups": [
+        "How much will Kodiak deduct in 2027?",
+        "What if the rent were owed to a nonpartner landlord?",
+        "Does the deferral change ordinary business income for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00823.mcq-explain-choices": 1,
+    "MCQ-REG-00823.mcq-concept": 1,
+    "MCQ-REG-00823.mcq-steps": 1
+  }
+}

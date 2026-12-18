@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00190",
+  "hash": "ac90491ec4c1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00190.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500. Adjust the general ledger only for errors in the ledger itself, and only the unposted credit memo is a ledger error.\n\n**$1,500.** This is the answer. The credit memo was approved and entered in the subledger, but never posted to the ledger, so the control account still includes $1,500 that customers no longer owe. The ledger falls to $86,500 - $1,500 = $85,000.\n\n**$1,900.** This books the whole difference between the two records as a plug: $86,500 - $84,600 = $1,900. Part of that difference comes from errors in the subledger, which the ledger does not share. Plugging would make the ledger wrong to match a subledger that is also wrong.\n\n**$2,100.** This also takes the duplicated invoice out of the ledger: $1,500 + $600 = $2,100. The ledger recorded that invoice once, which is correct. The second copy is in the subledger, and it is deleted there.\n\n**$2,500.** This also removes the valid invoice from the ledger to match the subledger: $1,500 + $1,000 = $2,500. The ledger is right about that invoice; the customer's subledger account is missing it and needs it added.\n\nAfter the corrections, both records agree. The ledger is $86,500 - $1,500 = $85,000, and the subledger is $84,600 + $1,000 - $600 = $85,000. The ledger entry:\n\n```journal\nDec 31, Year 2\nDr. Sales returns and allowances[cr] 1,500\nCr. Accounts receivable[a] 1,500\n```",
+      "followups": [
+        "Why not just plug the difference in the ledger?",
+        "What if the credit memo was never approved?",
+        "How is the duplicated invoice corrected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00190.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests reconciling the accounts receivable subledger to the general ledger control account.\n\nThe subledger lists each customer's balance, and its total should equal the control account. When they differ, the difference is not something to plug. Trace each item to its source and ask which record is wrong. Then **adjust the general ledger only for errors in the ledger itself, and correct subledger errors in the subledger.**\n\nPolar's three items:\n\n| Item | Which record is wrong | Correction |\n|---|---|---|\n| Credit memo, $1,500, not posted to the ledger | Ledger | Ledger down $1,500 |\n| Valid invoice, $1,000, missing from the subledger | Subledger | Subledger up $1,000 |\n| Invoice entered twice in the subledger, $600 | Subledger | Subledger down $600 |\n\nBoth records then show the same, correct balance:\n\n- Ledger: $86,500 - $1,500 = $85,000\n- Subledger: $84,600 + $1,000 - $600 = $85,000\n\nSo the general ledger falls by $1,500, recorded with a debit to sales returns and allowances and a credit to accounts receivable. The other two items are fixed in the customers' accounts, with no ledger entry. See [Rollforwards and Reconciliations](/far/assets/cash-and-receivables#rollforwards-and-reconciliations).",
+      "followups": [
+        "Why is sales returns and allowances debited?",
+        "What if a memo were posted but missing from the subledger?",
+        "What other errors could cause a subledger difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00190.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the difference.** $86,500 - $84,600 = $1,900. This is what needs explaining, not what to book.\n2. **Classify the credit memo.** Entered in the subledger, never posted to the ledger: a ledger error. The ledger is $1,500 too high.\n3. **Classify the missing invoice.** In the ledger, not in the subledger: a subledger error. Add $1,000 to the customer's account.\n4. **Classify the duplicate.** Twice in the subledger, once in the ledger: a subledger error. Remove $600 from the customer's account.\n5. **Check that the corrections close the gap.** Ledger: $86,500 - $1,500 = $85,000. Subledger: $84,600 + $1,000 - $600 = $85,000. They agree.\n6. **Answer.** Reduce the general ledger by $1,500.\n\nOn the exam, the plug is almost always offered as a choice. Book only what is wrong in the ledger, and prove it by showing both records land on the same figure.",
+      "followups": [
+        "What if the invoice had been entered twice in the ledger?",
+        "What entry reduces the ledger by $1,500?",
+        "Which corrections need no journal entry at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00190.mcq-explain-choices": 1,
+    "MCQ-FAR-00190.mcq-concept": 1,
+    "MCQ-FAR-00190.mcq-steps": 1
+  }
+}

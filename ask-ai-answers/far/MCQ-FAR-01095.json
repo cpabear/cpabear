@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01095",
+  "hash": "aa1c579b92c4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01095.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000. The provision for credit losses is the amount needed to bring the allowance, after write-offs and recoveries, up to the losses the bank expects on its loans.\n\n**$200,000.** This is the net change in the allowance, $2,600,000 - $2,400,000. It ignores that write-offs took $900,000 out of the allowance during the year and recoveries put $100,000 back, so more than $200,000 is needed to reach the target.\n\n**$800,000.** This is the year's net write-offs, $900,000 - $100,000. The provision equals net write-offs only when the allowance ends the year where it began. Kodiak's expected losses grew, so the provision must also build the allowance by $200,000.\n\n**$900,000.** This expenses the loans written off, as the direct write-off method would. Under the allowance method, write-offs are charged against the allowance, and the expense is whatever brings the allowance to expected losses.\n\n**$1,000,000.** This is the answer. Before the provision, the allowance is $2,400,000 - $900,000 + $100,000 = $1,600,000. To reach the $2,600,000 of expected lifetime losses, Kodiak needs a provision of $1,000,000.\n\n| Allowance for loan losses | Amount |\n|---|---:|\n| Beginning balance | $2,400,000 |\n| Write-offs | (900,000) |\n| Recoveries | 100,000 |\n| Provision for credit losses | 1,000,000 |\n| Ending balance | $2,600,000 |",
+      "followups": [
+        "How would Kodiak report its loans on the balance sheet?",
+        "Where does the provision appear on a bank's income statement?",
+        "What is total net revenue for a bank?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01095.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the provision for credit losses, a line that a bank's income statement gives special prominence.\n\nA bank's main assets are loans, and some borrowers will not repay. The bank keeps an allowance for the losses it expects, and each year it records an expense, the provision, to bring the allowance to the right level. Because lending is a bank's business, the provision is one of its largest and most closely watched costs, so it gets its own line, after total net revenue.\n\nThe rule: the allowance is set to the credit losses expected over the lives of the loans. Write-offs reduce the allowance, recoveries of loans written off earlier increase it, and the provision makes up the difference:\n\nBeginning allowance - write-offs + recoveries + provision = ending allowance.\n\nApplied to Kodiak: $2,400,000 - $900,000 + $100,000 + provision = $2,600,000, so the provision is $1,000,000. On the balance sheet, the $160,000,000 of loans is shown with the $2,600,000 allowance subtracted, as JPMorgan Chase shows its loans net of the allowance for loan losses.\n\nSee [How Industries Differ](/far/financial-statement-presentation/sample-financial-statements#how-industries-differ).",
+      "followups": [
+        "Why is a bank's balance sheet unclassified?",
+        "How does net interest income differ from total net revenue?",
+        "Why is a bank's equity so small relative to assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01095.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set up the allowance roll-forward.** Beginning - write-offs + recoveries + provision = ending.\n2. **Start with the beginning balance.** $2,400,000.\n3. **Take out the write-offs.** $2,400,000 - $900,000 = $1,500,000.\n4. **Add back the recoveries.** $1,500,000 + $100,000 = $1,600,000.\n5. **Compare with the target.** The ending allowance must equal expected losses, $2,600,000.\n6. **Solve for the provision.** $2,600,000 - $1,600,000 = $1,000,000.\n\nThe provision for credit losses is $1,000,000. On the exam, the total loans of $160,000,000 do not enter the computation; work the allowance's T-account and let the provision be the plug.",
+      "followups": [
+        "What if Kodiak expected only $1,500,000 of losses?",
+        "How would the allowance appear on the balance sheet?",
+        "Why doesn't the bank expense write-offs directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01095.mcq-explain-choices": 1,
+    "MCQ-FAR-01095.mcq-concept": 1,
+    "MCQ-FAR-01095.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00201",
+  "hash": "f0eb6f4ec229",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00201.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,300. Qualified long-term care premiums count as medical expenses only up to the age-based limit, and the total is deductible only above 7.5% of AGI.\n\n**$2,300.** This is the answer. The premiums count up to the $4,800 limit, so medical expenses are $4,800 + $2,000 = $6,800. The floor is $60,000 × 7.5% = $4,500, and the deduction is $6,800 - $4,500 = $2,300.\n\n**$3,000.** This counts all $5,500 of premiums: $5,500 + $2,000 = $7,500, less $4,500 = $3,000. Long-term care premiums are medical expenses only up to the age-based limit for Lee's age.\n\n**$4,800.** This deducts the capped premiums in full, above the line, as a self-employed individual could. Lee is retired, so the premiums are itemized medical expenses subject to the 7.5% floor.\n\n**$6,800.** This leaves out the 7.5% of AGI floor. Medical expenses are deductible only to the extent they exceed $4,500.\n\nBenefits Lee later receives under the contract are generally tax-free up to the per diem limit or the actual cost of care.",
+      "followups": [
+        "What if Lee were self-employed?",
+        "How are long-term care benefits taxed when paid?",
+        "Are umbrella policy premiums deductible too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00201.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the tax treatment of qualified long-term care insurance premiums.\n\nIn plain English, long-term care insurance pays for nursing home, assisted living, and home health care that health insurance and Medicare do not cover. Because it is a kind of medical coverage, its premiums count as medical expenses, with two limits: only premiums up to an age-based amount count, and, like all medical expenses for someone who is not self-employed, they help only once total medical costs pass 7.5% of AGI.\n\nThe rules from the chapter:\n\n| Item | Treatment |\n|---|---|\n| Qualified long-term care premiums | Medical expenses up to age-based limits (indexed) |\n| Medical expense deduction | Itemized, to the extent total medical expenses exceed 7.5% of AGI |\n| Self-employed individuals | Can deduct the premiums above the line |\n| Benefits | Generally tax-free up to a per diem limit or the actual cost of care |\n\n| Lee, 2026 | Amount |\n|---|---:|\n| Premiums counted (lesser of $5,500 and $4,800) | $4,800 |\n| Other unreimbursed medical expenses | 2,000 |\n| Total medical expenses | $6,800 |\n| Less 7.5% of $60,000 AGI | (4,500) |\n| Itemized medical deduction | $2,300 |\n\nLee is retired and itemizes, so the above-the-line route is not open to Lee. See [Long-Term Care Insurance](/tcp/personal-financial-planning/#long-term-care-insurance).",
+      "followups": [
+        "Are disability insurance premiums medical expenses?",
+        "What care does long-term care insurance cover?",
+        "What if Lee's AGI were $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00201.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cap the premiums.** The lesser of the $5,500 paid and the $4,800 age-based limit: $4,800.\n2. **Add the other medical expenses.** $4,800 + $2,000 = $6,800.\n3. **Compute the floor.** $60,000 × 7.5% = $4,500.\n4. **Subtract the floor.** $6,800 - $4,500 = $2,300.\n5. **Confirm where the deduction goes.** Lee is retired, not self-employed, and itemizes, so it is an itemized medical deduction.\n\nAnswer: $2,300.\n\nExam tip: apply the premium cap before the floor. Each wrong choice here skips a step: the cap ($3,000), the floor ($6,800), or the floor and the other expenses together ($4,800).",
+      "followups": [
+        "What if Lee had paid only $3,000 of premiums?",
+        "What if Lee's AGI were $80,000?",
+        "Could Lee deduct these premiums without itemizing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00201.mcq-explain-choices": 1,
+    "MCQ-TCP-00201.mcq-concept": 1,
+    "MCQ-TCP-00201.mcq-steps": 1
+  }
+}

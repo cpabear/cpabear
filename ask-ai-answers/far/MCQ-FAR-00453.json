@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00453",
+  "hash": "cbb58c336754",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00453.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $64,000. The subscription credits contributed capital for the full $160,000 when it is received, but the $96,000 still unpaid is a deduction from equity, so equity grows only by the cash collected.\n\n**$0.** This waits for the shares to be issued. Panda records the subscription when it is received, crediting Common Stock Subscribed and APIC, even though the shares are issued only when fully paid. Issuing the shares later just moves par from Common Stock Subscribed to Common Stock.\n\n**$50,000.** This counts only the par credited to Common Stock Subscribed: 5,000 × $10 = $50,000. APIC is also credited for 5,000 × ($32 - $10) = $110,000, and the deduction is the unpaid $96,000, not the APIC.\n\n**$64,000.** This is the answer. The subscription price is 5,000 × $32 = $160,000, and the down payment is 40% × $160,000 = $64,000. The receivable left is $160,000 - $64,000 = $96,000, a contra-equity account. Equity rises by $50,000 + $110,000 - $96,000 = $64,000.\n\n**$160,000.** This reports the unpaid $96,000 as an asset. A subscription receivable may be an asset only with substantial evidence that the subscriber will pay within a reasonably short period. Payment is not due until June 30, Year 4, and Panda has no such evidence, so the receivable is deducted from equity.",
+      "followups": [
+        "When could the receivable be shown as an asset?",
+        "What entry does Panda make when the shares are issued?",
+        "How does equity change when the balance is collected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00453.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests stock subscriptions: an investor agrees to buy shares now and pay for them later. The company records the commitment right away, but a promise to pay from an owner is not the same as capital in hand.\n\nThe rule has two parts:\n\n- **When the subscription is received,** debit Stock Subscriptions Receivable for the full price, credit Common Stock Subscribed for par, and credit APIC for the excess. The shares are issued only once they are fully paid.\n- **Until it is paid,** the receivable is generally reported as a **deduction from stockholders' equity**, not as an asset. It may be an asset only when there is substantial evidence the subscriber will pay within a reasonably short period, and SEC registrants generally must show it as contra-equity.\n\nPanda's entries:\n\n```journal\nNov 1, Year 2\nDr. Stock Subscriptions Receivable[ce] 160,000\nCr. Common Stock Subscribed[e] 50,000\nCr. APIC (Common)[e] 110,000\n```\n\n```journal\nNov 1, Year 2\nDr. Cash[a] 64,000\nCr. Stock Subscriptions Receivable[ce] 64,000\n```\n\nContributed capital rose by $160,000, and the $96,000 receivable offsets it, so equity is up by $64,000, the cash collected. Each later payment adds to equity as it comes in. See [Stock Rights and Subscriptions](/far/equity/stockholders-equity#stock-rights-and-subscriptions).",
+      "followups": [
+        "Why isn't the subscription receivable usually an asset?",
+        "How are stock rights different from subscriptions?",
+        "Is Common Stock Subscribed part of capital stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00453.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the subscription price.** 5,000 × $32 = $160,000.\n2. **Split the credits.** Common Stock Subscribed gets par: 5,000 × $10 = $50,000. APIC gets the rest: $160,000 - $50,000 = $110,000.\n3. **Compute the cash collected.** 40% × $160,000 = $64,000.\n4. **Find the unpaid balance.** $160,000 - $64,000 = $96,000.\n5. **Classify the receivable.** It is due June 30, Year 4, and there is no evidence of earlier payment, so it is a deduction from equity.\n6. **Net the effect on equity.** $50,000 + $110,000 - $96,000 = $64,000.\n\nEquity increased by $64,000.\n\nOn the exam, when the receivable is contra-equity, the increase in equity always equals the cash collected so far. That is a quick check on the longer computation.",
+      "followups": [
+        "What if 75% had been collected up front?",
+        "How would equity change if the receivable were an asset?",
+        "What happens when the subscribers pay in Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00453.mcq-explain-choices": 1,
+    "MCQ-FAR-00453.mcq-concept": 1,
+    "MCQ-FAR-00453.mcq-steps": 1
+  }
+}

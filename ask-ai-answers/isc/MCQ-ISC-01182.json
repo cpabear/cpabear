@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01182",
+  "hash": "a590829c64dc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01182.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is evaluating the control's design by inspecting the procedure and setup. When the event that triggers a control never occurs, the control never operates. Its operation cannot be tested, but its design can still be evaluated.\n\n**Conclude that it operated effectively, since the job never failed.** A control that never had to act cannot be shown to have operated effectively. Nothing happened for it to handle, so there is no instance to test. The results must say that the circumstances did not occur and that operating effectiveness was not tested.\n\n**Evaluate its design by inspecting the procedure and setup.** This is the answer. Design asks whether the control would meet the criterion if performed as described, and that does not depend on the event occurring. Inspecting the rerun procedure, and how the system is set up to alert the on-call operator when the job fails, shows whether a failed job would be rerun in time.\n\n**Report a deviation, since no rerun was performed all period.** A deviation is an instance the control should have handled but did not. With no failed jobs, nothing went unhandled, so there is no deviation.\n\n**Test its operation using a rerun from the prior period.** A Type 2 report covers operation during this period. A rerun from an earlier period shows nothing about this one, and the fact that the procedure has not changed in three years does not supply evidence for the current period either.\n\nNote that the service auditor has already done the other necessary step: it corroborated from the scheduler's own log, not management's word, that the job never failed.",
+      "followups": [
+        "How should the results entry for this control be worded?",
+        "Why can't the results say \"No exceptions noted\"?",
+        "What if the scheduler's log showed one failed job?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01182.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the service auditor handles a control whose triggering event never occurred.\n\n**The idea.** Some controls act only when something happens: a failed job, an emergency change, a critical alert. If that never happens during the period, the control never acts. Nothing went wrong, but nothing was tested either.\n\n**The rule.** A control that never had to operate is neither an operating deviation, since nothing it was meant to handle went unhandled, nor a design deficiency, since the control as designed would still meet the criterion. It is not a clean result either. The service auditor first corroborates that the event did not occur, using the system's own records for the whole period. The results then say that the circumstances calling for the control did not occur and that its operating effectiveness was therefore not tested. The design can still be evaluated by inspecting the procedure and how the system is set up to route the event.\n\n**Applied here.** Polar's rerun control acts only when the nightly posting job fails. The service auditor inspected the scheduler's log for every night and confirmed the job never failed, which corroborates that the control never had to act. It cannot conclude the control operated effectively, report a deviation, or borrow a rerun from an earlier period. It can inspect the rerun procedure and the alerting setup to evaluate design.\n\nSee [When the Control Never Had to Operate](/isc/soc-engagements/evaluating-soc-2-controls#when-the-control-never-had-to-operate).",
+      "followups": [
+        "Why isn't management's statement enough to show no failures occurred?",
+        "How do untested controls appear in the results?",
+        "Is a control that never operated a design deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01182.mcq-explain-choices": 1,
+    "MCQ-ISC-01182.mcq-concept": 1
+  }
+}

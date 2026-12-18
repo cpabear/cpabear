@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01465",
+  "hash": "8d219122989f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01465.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. A bank reconciliation leads to entries only for book-side items: things the bank recorded that the books have not, and errors in the books. Both causes of this difference sit on the bank side.\n\n**$0.** This is the answer. The $1,100 check cleared in November, so it is no longer outstanding, and taking it off the list raises the adjusted balance per bank by $1,100. The $400 check belongs to another bank customer, so it is the bank's error, and adding it back raises the adjusted balance per bank by $400. Together they close the $1,500 gap, and Polar's books need nothing for either.\n\n**$400.** This treats the bank's error as a book-side item. Polar never wrote the check, and its books are right. The $400 is added back to the balance per bank, and Polar asks the bank to reverse it.\n\n**$1,100.** This treats the cleared check as an error in the books. Polar recorded the check correctly when it wrote it. The only mistake was carrying it on the outstanding list after the bank paid it.\n\n**$1,500.** This books the whole difference as a plug, debiting an expense and crediting cash. Both causes are on the bank side, so the entry would understate Polar's cash by $1,500, hide the errors in the reconciliation, and leave a later reconciliation off when the bank reverses its $400 error.\n\nThe $30 service charge is the draft's book-side item, and Polar records it whatever the difference.",
+      "followups": [
+        "Which bank reconciliation items always need an entry?",
+        "How should Polar keep its outstanding check list accurate?",
+        "What does a difference of twice an item suggest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01465.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the corrected bank reconciliation and which items reach the books. In plain English, a bank reconciliation deals with two different records. Errors and timing items on the bank's side are fixed on the bank's side of the schedule, and only items on the books' side become journal entries.\n\nThe rule: in the chapter's corrected reconciliation, Bear records only the book-side items, in one entry: the service charge, the interest, the NSF check, and its own error on a check. The deposit in transit, the outstanding checks, and the bank's error in charging another customer's check stay on the bank side with no entry. The chapter also shows what a plug would have done: understated cash, and left the next reconciliation out of balance when the bank reversed its error.\n\nApplied to Polar:\n\n- The $1,100 check cleared in November, so it comes off the outstanding list: + $1,100 to the adjusted balance per bank.\n- The $400 charge belongs to another customer, so it is added back to the balance per bank: + $400.\n\nTogether, $1,100 + $400 = $1,500, which closes the difference. Neither item changes Polar's books, so none of the $1,500 needs an entry. The $30 service charge is a book-side item and is recorded on its own.\n\nSee [Corrected Reconciliation and Entry](/far/accounting-basics/reconciliations-and-rollforwards#corrected-reconciliation-and-entry).",
+      "followups": [
+        "What entry records an NSF check and a service charge?",
+        "How is a book error on a check corrected?",
+        "Why must the NSF check also post to the subledger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01465.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Locate each cause.** A cleared check still listed as outstanding, and a bank charge that belongs to another customer.\n2. **Measure each on the bank side.** Removing the cleared check adds $1,100 to the adjusted balance per bank. Adding back the bank's error adds $400.\n3. **Check that they explain the gap.** $1,100 + $400 = $1,500, the full difference.\n4. **Ask whether the books are wrong for either.** Polar recorded its check correctly and never wrote the $400 check, so no.\n5. **Conclude.** The adjusting entries needed for the $1,500 total $0.\n\nThe answer is $0. On the exam, label each item bank side or book side before you think about entries; only book-side items are recorded.",
+      "followups": [
+        "What if the cleared check had been recorded at the wrong amount?",
+        "How would booking the plug affect next month's reconciliation?",
+        "Which side does a deposit in transit go on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01465.mcq-explain-choices": 1,
+    "MCQ-FAR-01465.mcq-concept": 1,
+    "MCQ-FAR-01465.mcq-steps": 1
+  }
+}

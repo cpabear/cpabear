@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01039",
+  "hash": "8128f984176e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01039.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in separate rows below the primary government's activities. A discretely presented component unit is reported in the government-wide statements apart from the primary government, and in the statement of activities that means rows of its own.\n\n**In separate rows below the primary government's activities.** This is the answer. The authority's expenses and program revenues appear in their own rows below the primary government's governmental and business-type activities, and its net (expense) revenue and changes in net position appear in their own columns.\n\n**In the health and welfare function of governmental activities.** Combining the hospital with the city's own functions is blending. A discretely presented component unit is kept apart from the primary government.\n\n**In business-type activities, because the hospital charges fees.** Business-type activities are the primary government's own enterprise activities. Charging fees does not bring a discretely presented component unit into them.\n\n**In condensed statements in the notes, not on the statement.** A discretely presented component unit appears on the face of the government-wide statements. GASB 103 also removed the option to present major component unit information in condensed form in the notes.",
+      "followups": [
+        "How does the statement of net position show the authority?",
+        "Where would a blended hospital's expenses appear?",
+        "Does the authority appear in any fund statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01039.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the shape a discretely presented component unit takes in the government-wide **statement of activities**.\n\nThe idea: the statement of activities shows each function's expenses, program revenues, and net (expense) revenue. A discretely presented component unit is shown on the same statement so readers see the whole reporting entity, but it is kept apart from the primary government so they can tell the two apart.\n\nThe rule:\n\n| Statement | Presentation of a discretely presented component unit |\n|---|---|\n| Government-wide statement of net position | Columns to the right of the primary government total, one for each major component unit (or a total column supported by combining statements) |\n| Government-wide statement of activities | Separate rows for its expenses and program revenues, and separate columns for its net (expense) revenue and changes in net position |\n| Fund financial statements | Not included |\n\nApplied here: the hospital authority's expenses and program revenues go in their own rows below the primary government's governmental and business-type activities. They are never combined with a function of governmental activities, such as health and welfare, or with business-type activities, even though the hospital charges fees. Only a blended component unit is combined with the primary government's activities. See [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
+      "followups": [
+        "What if the hospital authority were nonmajor?",
+        "How are subsidies from the city to the authority shown?",
+        "Which statements show a fiduciary component unit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01039.mcq-explain-choices": 1,
+    "MCQ-BAR-01039.mcq-concept": 1,
+    "MCQ-BAR-01039.mcq-remember": 1
+  }
+}

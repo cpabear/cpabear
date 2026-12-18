@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00370",
+  "hash": "032e150b0d14",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00370.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,200. A lockbox frees cash once, and its annual benefit is what that cash earns, less the annual fees. Cutting float by 3 days frees 3 × $150,000 = $450,000, which earns $450,000 × 5% = $22,500 a year. Grizzly receives 100 × 365 = 36,500 checks a year, so the fees are 36,500 × $0.20 = $7,300 plus $5,000, or $12,300. Net: $22,500 - $12,300 = $10,200.\n\n**$10,200.** This is the answer, the earnings on the freed cash less both kinds of fees.\n\n**$15,200.** This leaves out the $5,000 fixed fee: $22,500 - $7,300 = $15,200. Both the per-check fees and the fixed annual fee are costs of the lockbox.\n\n**$17,500.** This leaves out the per-check fees: $22,500 - $5,000 = $17,500. At 100 checks a day, those fees come to $7,300 a year.\n\n**$437,700.** This subtracts the annual fees from the cash freed: $450,000 - $12,300 = $437,700. That compares a one-time amount with a yearly cost. The $450,000 is freed once; its yearly benefit is the $22,500 it earns.\n\nThe lockbox would break even at a float reduction of $12,300 ÷ ($150,000 × 5%) = 1.64 days, well below the 3 days the bank expects, so Grizzly has room for error in the bank's estimate.",
+      "followups": [
+        "How does a lockbox actually cut float?",
+        "What if freed cash could repay a 7% loan?",
+        "How is the break-even float reduction computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00370.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to judge a lockbox: a one-time release of cash against a yearly cost.\n\nThe idea: collection float is the time from when a customer sends a check to when the money is usable. A lockbox is a post office box near the customers that the bank empties several times a day, depositing the checks at once. It cuts mail and processing time, so less money is in transit at any moment. That drop is cash freed, once. The bank charges for the service every year, so the freed cash has to earn more each year than the fees.\n\nThe rule: a lockbox pays when days saved × daily receipts × the interest rate exceeds its cost.\n\n| Item | Annual amount |\n|---|---:|\n| Cash freed: 3 days × $150,000 = $450,000, at 5% | $22,500 |\n| Fees: 36,500 checks × $0.20, plus $5,000 fixed | (12,300) |\n| Net annual benefit | $10,200 |\n\nThe check count is 100 a day × 365 days = 36,500, and the fees are $7,300 + $5,000 = $12,300.\n\nSetting the benefit equal to the cost gives the break-even float reduction: $12,300 ÷ ($150,000 × 5%) = 1.64 days. The bank expects 3 days, so the lockbox still pays if that estimate proves somewhat optimistic. That is why the answer is $10,200. See [Float and Lockbox Systems](/bar/business-analysis-prospective/working-capital-management#float-and-lockbox-systems).",
+      "followups": [
+        "What are the three parts of collection float?",
+        "How is disbursement float different?",
+        "Do electronic payments make lockboxes less useful?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00370.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cash freed.** 3 days × $150,000 = $450,000.\n2. **Annual earnings on it.** $450,000 × 5% = $22,500.\n3. **Checks a year.** 100 × 365 = 36,500.\n4. **Per-check fees.** 36,500 × $0.20 = $7,300.\n5. **Total fees.** $7,300 + $5,000 = $12,300.\n6. **Net annual benefit.** $22,500 - $12,300 = $10,200.\n\nThe answer is $10,200.\n\nAs a check, the lockbox breaks even at $12,300 ÷ ($150,000 × 5%) = 1.64 days of float saved, well below the 3 days the bank expects.\n\nOn the exam, keep the units straight: cash freed is a one-time amount and fees are yearly, so turn the cash into a yearly amount at the interest rate before comparing.",
+      "followups": [
+        "What if the freed cash repaid a 6% loan instead?",
+        "What if the bank charged $0.30 a check?",
+        "What if the lockbox saved only 2 days?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00370.mcq-explain-choices": 1,
+    "MCQ-BAR-00370.mcq-concept": 1,
+    "MCQ-BAR-00370.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01170",
+  "hash": "1f0f7679e85e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01170.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. For qualified small business stock acquired after July 4, 2025, §1202 excludes 50% of the gain after 3 years, 75% after 4, and 100% after 5. Quinn held the Grizzly shares from August 2025 to October 2028, about 3 years and 2 months, so half of the $1,200,000 gain is excluded and half is included.\n\n**$0.** This excludes the whole gain. A 100% exclusion requires a holding period of at least 5 years, so Quinn would have had to hold the shares until August 2030.\n\n**$300,000.** This applies the 75% exclusion and includes only 25% of the gain: 25% × $1,200,000. The 75% tier requires at least 4 years, and Quinn sold about 10 months short of that.\n\n**$600,000.** This is the answer: $1,200,000 - (50% × $1,200,000). The included half is taxed at a maximum 28% rate, the rate for the taxable part of the gain when a partial exclusion applies.\n\n**$1,200,000.** This applies the rule for older stock, which allows no exclusion unless the stock is held more than 5 years. The 50% and 75% tiers apply to stock acquired after July 4, 2025, and Quinn's August 2025 purchase is on the right side of that date.\n\nThe other facts all check out: Grizzly is a domestic C corporation in manufacturing, a qualified business; Quinn bought newly issued stock; $40 million of gross assets is within the $75,000,000 limit for newer stock; and the gain is far below the per-issuer cap, the greater of the indexed $15,000,000 or 10 times basis.\n\n| Holding period (stock acquired after July 4, 2025) | Exclusion | Included on Quinn's $1,200,000 gain |\n|---|---|---|\n| At least 3 years | 50% | $600,000 |\n| At least 4 years | 75% | $300,000 |\n| At least 5 years | 100% | $0 |",
+      "followups": [
+        "What if Quinn had bought the stock in June 2025?",
+        "How is the included $600,000 taxed?",
+        "Could Quinn have deferred the gain under §1045 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01170.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the §1202 exclusion for qualified small business stock (QSBS) and the tiered holding periods that OBBBA added. The idea: the Code rewards investors who back a small C corporation that succeeds, by letting them exclude some or all of the gain when they sell.\n\nThe rule: a noncorporate taxpayer who sells QSBS can exclude gain, up to a per-issuer cap. QSBS is stock of a domestic C corporation acquired at original issuance, where gross assets did not exceed the limit at issuance and at least 80% of the assets are used in an active qualified business. For stock acquired after July 4, 2025, the exclusion is 50% if the stock is held at least 3 years, 75% at 4 years, and 100% at 5 years or more, and the taxable part of a partially excluded gain is taxed at a maximum 28%. Older stock needs more than 5 years for any exclusion.\n\nApplied to Quinn: Grizzly is a manufacturer with $40 million of gross assets, within the $75,000,000 limit, and Quinn bought newly issued shares in August 2025. The sale in October 2028 comes after about 3 years and 2 months, so the 50% tier applies. Of the $1,200,000 gain, $600,000 is excluded and $600,000 is included in gross income.\n\nSee [Section 1202 Qualified Small Business Stock](/tcp/property-transactions/gains-and-losses-on-asset-disposition#section-1202-qualified-small-business-stock).",
+      "followups": [
+        "Is the excluded gain an AMT preference?",
+        "What is the per-issuer gain cap for newer stock?",
+        "Which businesses cannot issue qualified small business stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01170.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gain.** $1,600,000 - $400,000 = $1,200,000.\n2. **Confirm QSBS.** Domestic C corporation, manufacturing, newly issued stock, gross assets of $40 million (within $75,000,000), active business: it qualifies.\n3. **Check the per-issuer cap.** The cap is the greater of the indexed $15,000,000 or 10 × $400,000 = $4,000,000. The $1,200,000 gain is under it.\n4. **Measure the holding period.** August 2025 to October 2028 is about 3 years and 2 months: at least 3 years, less than 4.\n5. **Apply the exclusion.** Acquired after July 4, 2025, so 50%: $1,200,000 × 50% = $600,000 excluded.\n6. **Included amount.** $1,200,000 - $600,000 = $600,000, taxed at up to 28%.\n\nThe answer is $600,000. On the exam, check the acquisition date first, because it decides which set of rules applies.",
+      "followups": [
+        "What if Quinn sold in September 2029 instead?",
+        "How much would be excluded after 5 years?",
+        "What if Grizzly's gross assets had been $80 million?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01170.mcq-explain-choices": 1,
+    "MCQ-TCP-01170.mcq-concept": 1,
+    "MCQ-TCP-01170.mcq-steps": 1
+  }
+}

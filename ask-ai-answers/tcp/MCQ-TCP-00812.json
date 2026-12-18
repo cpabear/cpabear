@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00812",
+  "hash": "87b2daab4bcd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00812.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $0. Ellis is related to Bear through the partner rule, so his $40,000 loss is disallowed, and it wipes out Bear's $25,000 gain on the later sale.\n\n**$0; ($15,000).** This uses the rest of Ellis's disallowed loss to create a loss for Bear: $25,000 - $40,000. The disallowed loss can reduce Bear's gain to zero but never below it, and the unused $15,000 is gone.\n\n**$0; $0.** This is the answer. Because Ellis owns Bear stock directly, he is treated as owning the 25% owned by Reese, his partner: 30% + 25% = 55%. His loss of $100,000 - $140,000 = ($40,000) is disallowed. Bear's basis is its $100,000 cost, so its realized gain is $125,000 - $100,000 = $25,000. That is less than the disallowed loss, so Bear recognizes no gain and no loss.\n\n**$0; $25,000.** This disallows Ellis's loss but forgets that the buyer can use it to reduce a later gain on a sale to an unrelated party.\n\n**$40,000; $25,000.** This treats Ellis and Bear as unrelated by counting only his 30%. The partner rule adds Reese's 25%, for 55%.\n\nKodiak Partners owns no Bear stock, so the only route to 55% is the partner rule.",
+      "followups": [
+        "What if Ellis owned no Bear stock himself?",
+        "What if Bear later sold the land for $150,000?",
+        "Would §1239 treat Ellis as related to Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00812.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the partner rule from constructive ownership with the second of the three outcomes on a buyer's later sale.\n\nIn plain English, two separate ideas decide it. First, Ellis is treated as owning his business partner's Bear stock, because he owns Bear stock himself, so he is related to Bear. Second, the disallowed loss can shrink Bear's later gain, but only down to zero.\n\n**Who is related.** An individual who owns stock other than through family attribution is treated as owning the stock his partners own: 30% + 25% = 55%, more than 50%.\n\n**The later sale.**\n\n| Item | Amount |\n|---|---:|\n| Bear's amount realized | $125,000 |\n| Bear's basis (its cost) | (100,000) |\n| Realized gain | $25,000 |\n| Disallowed loss used | (25,000) |\n| Recognized gain | $0 |\n| Disallowed loss left over, gone for good | $15,000 |\n\nWhen the buyer's gain is equal to or smaller than the disallowed loss, the buyer recognizes no gain and no loss, and the unused part of the disallowed loss is lost.\n\nSo Ellis deducts $0 and Bear recognizes $0. See [Scenario 2: Gain Is Less Than the Disallowed Loss](/tcp/property-transactions/related-party-transactions#scenario-2-gain-is-less-than-the-disallowed-loss).",
+      "followups": [
+        "Does the partner rule require Ellis to own Bear stock?",
+        "What if Bear sold the land for $90,000?",
+        "Could Reese's wife's shares be attributed to Ellis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00812.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count Ellis's ownership.** 30% directly. He owns Bear stock himself, so the partner rule adds Reese's 25%: 55%.\n2. **Test it.** 55% is more than 50%, so Ellis and Bear are related under §267.\n3. **Compute Ellis's loss.** $100,000 - $140,000 = ($40,000), disallowed. Ellis deducts $0.\n4. **Set Bear's basis.** Its cost, $100,000.\n5. **Compute Bear's realized gain.** $125,000 - $100,000 = $25,000.\n6. **Apply the disallowed loss, but not below zero.** $25,000 of the $40,000 offsets the gain, so Bear recognizes $0. The other $15,000 is gone for good.\n7. **Answer in the order asked.** $0; $0.\n\nThe disallowed loss can only take the buyer's gain down to zero. A choice that shows a loss for the buyer built from the seller's leftover is always wrong.",
+      "followups": [
+        "What if Bear sold the land for $145,000?",
+        "What if Reese were Ellis's brother instead?",
+        "Is the partner rule used for §1239 too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00812.mcq-explain-choices": 1,
+    "MCQ-TCP-00812.mcq-concept": 1,
+    "MCQ-TCP-00812.mcq-steps": 1
+  }
+}

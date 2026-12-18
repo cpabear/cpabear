@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01695",
+  "hash": "69357375542e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01695.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ethical requirements, including independence. A member of the engagement team who owns shares of the client has a financial interest in it, which is an independence matter, and compliance with relevant ethical requirements, including independence, applies throughout every audit.\n\n**Professional skepticism.** Skepticism is a questioning mind and a critical assessment of evidence, including evidence that contradicts management. It concerns how the auditor treats evidence and explanations. The senior's shareholding concerns the senior's relationship with Bear, so it is not the requirement this fact bears on most directly.\n\n**Professional judgment.** Judgment is applying training, knowledge, and experience to decisions about materiality, risk, procedures, and conclusions. Owning stock in the client is not a decision of that kind.\n\n**Sufficient appropriate evidence.** This requirement concerns the quantity of evidence (sufficiency) and its quality (relevance and reliability). The facts say the senior's working papers are complete and well supported, so the evidence is not what is in question.\n\n**Ethical requirements, including independence.** This is the requirement at stake. Independence is part of the ethical requirements that apply to every GAAS audit, and a financial interest in the client held by a member of the engagement team bears directly on it.\n\nThe chapter's memory aid for the five general requirements is SEJEC: skepticism, ethics, judgment, evidence, and compliance with the standards. The quality of the senior's work, the senior's three years on the engagement, and the $25,000 value of the shares do not change which requirement applies.",
+      "followups": [
+        "What does professional skepticism require of the auditor?",
+        "How is sufficiency of evidence different from appropriateness?",
+        "Do PCAOB standards set similar general requirements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01695.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the general requirements that apply throughout every audit, and in particular the ethics requirement.\n\nThe idea: some requirements are not tied to one stage of the audit or one account. They apply from planning to the report. AU-C 200 sets them out for GAAS audits, and the PCAOB's general standard, AS 1000, sets similar ones for issuer audits. The chapter summarizes them as SEJEC:\n\n| | Requirement | What it means |\n|---|---|---|\n| S | Professional skepticism | A questioning mind and a critical assessment of evidence |\n| E | Ethics | Compliance with relevant ethical requirements, including independence |\n| J | Professional judgment | Applying training, knowledge, and experience to decisions |\n| E | Sufficient appropriate evidence | Enough evidence of good enough quality |\n| C | Compliance with the standards | Following every relevant AU-C section or PCAOB standard |\n\nThe key to a question like this one is matching the fact to the requirement it concerns. Skepticism and judgment describe how the auditor thinks and decides. Evidence describes what the auditor gathers. Compliance describes following the standards. Ethics, including independence, covers the auditor's relationship with the client.\n\nApplied to Bear: a senior on the engagement team owns Bear's stock. That is a financial interest in the client, a question about the relationship between the auditor and Bear, so it falls under ethics, including independence. The quality of the senior's working papers answers the evidence question but not the independence one.\n\nSee [General Requirements of Every Audit](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#general-requirements-of-every-audit) for the chapter's table.",
+      "followups": [
+        "Does skepticism mean assuming management is dishonest?",
+        "What decisions does professional judgment cover in an audit?",
+        "What does compliance with the standards require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01695.mcq-explain-choices": 1,
+    "MCQ-AUD-01695.mcq-concept": 1
+  }
+}

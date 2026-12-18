@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00554",
+  "hash": "446acfc9ff53",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00554.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. Cash-settled SARs are liabilities, remeasured at fair value at each reporting date. The liability is $6 × 9,000 × 1/4 = $13,500 at the end of Year 1 and $7 × 9,000 × 2/4 = $31,500 at the end of Year 2, so Year 2 expense is $31,500 - $13,500 = $18,000.\n\n**$11,250.** This spreads the $5 grant-date fair value evenly over four years: $5 × 9,000 / 4 = $11,250. That is the method for an equity-classified award. For a cash-settled award, the grant-date value plays no role.\n\n**$13,500.** This repeats Year 1's measurement, $6 × 9,000 × 1/4, without remeasuring. At December 31, Year 2, the whole liability is updated to the $7 fair value.\n\n**$15,750.** This applies the $7 fair value to Year 2's quarter of service only: $7 × 9,000 × 1/4 = $15,750. Remeasurement also updates the quarter of service already provided in Year 1, from $6 to $7: ($7 - $6) × 9,000 × 1/4 = $2,250. Adding it gives $15,750 + $2,250 = $18,000.\n\n**$18,000.** This is the answer, the increase in the liability during Year 2:\n\n```journal\nDec 31, Year 2\nDr. Compensation Expense[x] 18,000\nCr. SAR Liability[l] 18,000\n```",
+      "followups": [
+        "What if the fair value fell to $4 in Year 3?",
+        "What happens to the liability after the SARs vest?",
+        "Would a nonpublic company measure these differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00554.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how expense is measured for a liability-classified award, such as cash-settled SARs.\n\nThe idea: Bear will pay cash based on its share price when the SARs are exercised, so the total cost is not known until settlement. In the meantime, Bear keeps the liability at its best current estimate. At each reporting date, it multiplies the current fair value by the number of awards and by the portion of the service period completed. The period's expense is whatever change brings the liability to that amount, which may include a catch-up for service already provided.\n\n| | Year 1 | Year 2 |\n|---|--:|--:|\n| Fair value per SAR | $6 | $7 |\n| Portion of service completed | 1/4 | 2/4 |\n| Liability (9,000 SARs) | $13,500 | $31,500 |\n| Expense for the year | $13,500 | $18,000 |\n\nContrast an equity-classified award: it would be measured once, at the $5 grant-date fair value, and expensed at $11,250 a year whatever happened to the share price. For the SARs, the $5 is never used.\n\nIf the fair value falls later, the cumulative cost falls with it, and Bear records a credit to compensation expense. So Year 2 expense is $18,000: a year of service at the new $7 value, plus the update of Year 1's quarter from $6 to $7. See [Example: Polar Inc. Cash-Settled SARs](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-polar-inc-cash-settled-sars).",
+      "followups": [
+        "Why is the grant-date fair value ignored for SARs?",
+        "How is the liability settled when employees exercise?",
+        "What if Bear settled the SARs in shares instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00554.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the award.** The SARs are cash-settled, so they are a liability, remeasured at each reporting date. The $5 grant-date value is not used.\n2. **Liability at December 31, Year 1.** $6 × 9,000 × 1/4 = $13,500, which was Year 1 expense.\n3. **Liability at December 31, Year 2.** $7 × 9,000 × 2/4 = $31,500.\n4. **Year 2 expense.** $31,500 - $13,500 = $18,000.\n5. **Check by parts.** Year 2's own quarter: $7 × 9,000 × 1/4 = $15,750. Update of Year 1's quarter: ($7 - $6) × 9,000 × 1/4 = $2,250. Total: $18,000.\n\nThe answer is $18,000.\n\nOn the exam, compute the liability at each year-end first and then subtract. Working from cumulative balances keeps the catch-up from slipping out.",
+      "followups": [
+        "What if the fair value were $8 in Year 3?",
+        "How much total cost will Bear recognize?",
+        "What if 1,000 SARs were forfeited in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00554.mcq-explain-choices": 1,
+    "MCQ-BAR-00554.mcq-concept": 1,
+    "MCQ-BAR-00554.mcq-steps": 1
+  }
+}

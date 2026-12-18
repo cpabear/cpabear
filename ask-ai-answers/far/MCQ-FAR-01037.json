@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01037",
+  "hash": "97da312e1fbd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01037.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the business with a translation adjustment from a foreign subsidiary. U.S. GAAP requires an entity that has OCI to report comprehensive income, with two exemptions: an entity with no OCI items in the periods presented, and a not-for-profit entity.\n\n**Translation adjustment.** Translating a foreign subsidiary's statements from its functional currency into the reporting currency produces a translation adjustment, which goes to OCI. With an OCI item, this business must report comprehensive income, in a single continuous statement or in two separate but consecutive statements.\n\n**Transaction gains on receivables.** Gains and losses on receivables and payables denominated in a foreign currency are transaction gains and losses, and they go to net income. This business has no OCI items, so it does not need to report comprehensive income.\n\n**Unrealized gains on equity securities.** Fair value changes on equity securities go to net income, so their gains never reach OCI. With no OCI items, this business is exempt as well.\n\n**Not-for-profit college.** Not-for-profit entities are not required to report comprehensive income, whatever gains and losses they have. The gains on its debt securities do not change that.\n\nThe question combines two ideas from the chapter: which items are OCI, and who must present comprehensive income. Only the translation adjustment is on the OCI list, and it belongs to a business.",
+      "followups": [
+        "What formats can a business use to present comprehensive income?",
+        "Must each OCI component's tax effect be shown?",
+        "Can OCI appear only in the statement of changes in equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01037.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who must report comprehensive income. Comprehensive income adds OCI to net income, so the statement matters only when there is OCI to show, and the requirement applies to businesses, not to not-for-profit entities.\n\nThe rule: an entity with OCI must present it in a statement of comprehensive income, either a single continuous statement or two separate but consecutive statements, and may not present it only in the statement of changes in equity. An entity with no OCI items does not need to report comprehensive income, and not-for-profit entities are not required to report it.\n\nApplied to the four entities:\n\n| Entity | OCI item? | Must report? |\n|---|---|---|\n| Business with a translation adjustment | Yes | Yes |\n| Business with foreign currency transaction gains | No, net income | No |\n| Business with gains on equity securities | No, net income | No |\n| Not-for-profit college | Exempt entity | No |\n\nOnly the translation adjustment is an OCI item, so only that business must report comprehensive income. The other two businesses report their gains in net income, and the college is exempt as a not-for-profit entity.\n\nSee [Presenting Comprehensive Income](/far/financial-statement-presentation/comprehensive-income#presenting-comprehensive-income).",
+      "followups": [
+        "What does a single continuous statement look like?",
+        "How is comprehensive income split with a noncontrolling interest?",
+        "Can OCI components be shown before tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01037.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Think of it as two gates. Gate one: is there any OCI? Use PUFI: pension adjustments, unrealized AFS gains and losses and cash flow hedges, foreign currency translation, and instrument-specific credit risk. If nothing passes, there is no comprehensive income beyond net income to present. Gate two: is the entity a not-for-profit? If so, it is exempt anyway.\n\nOnly the business with the translation adjustment passes both gates. The common confusion is translation versus transaction: **translation** of a foreign subsidiary's statements goes to OCI, while **transaction** gains on foreign currency receivables and payables go to net income. Equity securities never pass gate one, because their fair value changes go to net income.",
+      "followups": [
+        "What is remeasurement, and where do its gains go?",
+        "Which pension amounts go to OCI?",
+        "Must a business with OCI use two statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01037.mcq-explain-choices": 1,
+    "MCQ-FAR-01037.mcq-concept": 1,
+    "MCQ-FAR-01037.mcq-remember": 1
+  }
+}

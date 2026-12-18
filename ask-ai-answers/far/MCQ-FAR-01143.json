@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01143",
+  "hash": "64d080290d87",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01143.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $1,419 gain. An available-for-sale bond bought at a premium is tracked at two amounts: amortized cost, for interest income, and fair value, for the balance sheet. OCI for a year is the change in the gap between them.\n\n**$1,200 gain.** This computes Year 2 interest income on the $420,000 fair value: $420,000 × 4% = $16,800, so only $3,200 of premium is amortized and amortized cost would be $411,319. Interest income is always measured on amortized cost, never on fair value, so the premium amortization is $3,419, not $3,200.\n\n**$1,419 gain.** This is the answer. Amortized cost falls to $414,519 at the end of Year 1 and $411,100 at the end of Year 2. The gap over fair value grows from $5,481 ($420,000 - $414,519) to $6,900 ($418,000 - $411,100), and OCI records the $1,419 increase.\n\n**$2,000 loss.** This is the change in fair value, $418,000 - $420,000, the right approach only for a bond bought at par, whose amortized cost never moves. Here amortized cost fell by $3,419 of premium amortization, more than fair value fell, so the gap widened.\n\n**$6,900 gain.** This is the whole gap at December 31, Year 2, the AOCI balance. Year 1 OCI already reported $5,481 of it, so Year 2 OCI reports only the change.\n\n| | End of Year 1 | End of Year 2 |\n|---|---:|---:|\n| Fair value | $420,000 | $418,000 |\n| Amortized cost | 414,519 | 411,100 |\n| Gap (AOCI balance) | $5,481 | $6,900 |",
+      "followups": [
+        "How would a discount bond change the direction of amortization?",
+        "What is Year 2 interest income on these bonds?",
+        "What if the bonds were held-to-maturity instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01143.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an available-for-sale bond bought at a premium or discount is measured in later years. The idea: such a bond lives on two tracks. One track is amortized cost, which drives interest income exactly as for a held-to-maturity bond. The other is fair value, which the balance sheet shows. The difference between the two is the unrealized gain or loss, held in AOCI.\n\nThe rule: interest income is the effective interest rate times amortized cost, never fair value. At each reporting date, the unrealized holding gain or loss is fair value minus amortized cost, and OCI for the period records only the change in that difference since the last balance sheet.\n\nApplied to Bear: Year 1 interest income is $417,807 × 4% = $16,712, so $3,288 of premium is amortized and amortized cost is $414,519. Year 2 interest income is $414,519 × 4% = $16,581, so $3,419 is amortized and amortized cost is $411,100. The gap is $5,481 at the end of Year 1 and $6,900 at the end of Year 2. Fair value fell by $2,000, but amortized cost fell by $3,419, so the gap grew and Year 2 OCI is a $1,419 gain.\n\nThe chapter's section on [Available-for-Sale Bonds Bought at a Discount or Premium](/far/assets/investments#available-for-sale-bonds-bought-at-a-discount-or-premium) works the same two tracks for a discount bond.",
+      "followups": [
+        "Why is interest income never based on fair value?",
+        "What journal entry records the Year 2 OCI gain?",
+        "What happens to AOCI when the bonds are sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01143.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 amortization.** Interest income: $417,807 × 4% = $16,712. Cash: $400,000 × 5% = $20,000. Premium amortized: $20,000 - $16,712 = $3,288. Amortized cost: $417,807 - $3,288 = $414,519.\n2. **Year 1 gap.** $420,000 - $414,519 = $5,481 gain in AOCI.\n3. **Year 2 amortization.** Interest income: $414,519 × 4% = $16,581. Premium amortized: $20,000 - $16,581 = $3,419. Amortized cost: $414,519 - $3,419 = $411,100.\n4. **Year 2 gap.** $418,000 - $411,100 = $6,900.\n5. **Year 2 OCI.** $6,900 - $5,481 = $1,419 gain.\n\nThe answer is a $1,419 gain. On the exam, build the amortization schedule first, then compare fair value with amortized cost at each date and take the change.",
+      "followups": [
+        "What would Year 2 OCI be at a $410,000 fair value?",
+        "How does the premium affect Year 2 interest income?",
+        "At what amount are the bonds reported at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01143.mcq-explain-choices": 1,
+    "MCQ-FAR-01143.mcq-concept": 1,
+    "MCQ-FAR-01143.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01688",
+  "hash": "5649ede9a8d6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01688.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether the Year 1 deficiencies have been resolved. In an integrated audit, AS 2201 adds representations about internal control, and among them management states whether deficiencies communicated in earlier years have been resolved.\n\n**Whether the Year 1 deficiencies have been resolved.** This is the answer. Grizzly's draft already covers management's responsibility, its COSO evaluation and conclusion, that it did not use the auditor's procedures, and its disclosure of deficiencies and fraud. What it leaves out is the status of the two significant deficiencies communicated to the audit committee in Year 1. Management should also state whether internal control changed significantly after year-end.\n\n**That internal control will remain effective throughout Year 3.** Management's conclusion is about internal control as of year-end, December 31, Year 2. Management reports significant changes after that date, but it does not forecast effectiveness in future periods.\n\n**That the auditor's tests of controls found no material weakness.** The auditor's findings belong to the auditor and appear in the auditor's own report. Management cannot represent them. Management instead represents that it did not use the auditor's procedures as part of the basis for its own assessment.\n\n**That no deficiencies in internal control existed at year-end.** Management represents that it has disclosed all deficiencies it identified, separately identifying significant deficiencies and material weaknesses. It does not represent that none exist, and internal control can be effective while still having deficiencies that are not material weaknesses.",
+      "followups": [
+        "Which framework may management use to evaluate internal control?",
+        "Must management separately identify material weaknesses in the letter?",
+        "What does management say about changes after year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01688.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the extra representations an issuer's auditor requests in an integrated audit.\n\nThe idea: in an integrated audit, the auditor reports on internal control over financial reporting as well as on the financial statements. Management makes its own assessment of internal control, so the letter puts on record what management did, what it concluded, and what it knows about deficiencies, past and present.\n\nThe rule: under AS 2201, management represents that it is responsible for establishing and maintaining effective internal control; that it evaluated internal control against stated criteria, such as COSO, and reached a stated conclusion as of year-end; that it did not use the auditor's procedures as part of the basis for its assessment; that it has disclosed all deficiencies it identified, separately identifying significant deficiencies and material weaknesses; and that it has described the fraud it must disclose. Management also states whether deficiencies communicated in earlier years have been resolved and whether internal control changed significantly after year-end. A failure to obtain these representations is a scope limitation in the audit of internal control.\n\nApplied to Grizzly: the draft covers the first five points but says nothing about the two significant deficiencies communicated in Year 1. The auditor asks management to state whether they have been resolved, and whether internal control changed significantly after December 31, Year 2.\n\nSee [Representations in an Integrated Audit](/aud/completing-the-audit-and-reporting/written-representations#representations-in-an-integrated-audit).",
+      "followups": [
+        "Which fraud must management describe in an integrated audit?",
+        "What opinion follows a refusal in an integrated audit?",
+        "Does a refusal affect the financial statement representations too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01688.mcq-explain-choices": 1,
+    "MCQ-AUD-01688.mcq-concept": 1
+  }
+}

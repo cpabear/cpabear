@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01229",
+  "hash": "343d60859957",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01229.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a finding that reports the $12,000 of known questioned costs. The federal award findings must include known questioned costs whenever known **or likely** questioned costs exceed $25,000 for a type of compliance requirement in a major program, and likely questioned costs here are $38,000.\n\n**No finding, since known questioned costs are below $25,000.** This tests only the known amount. The $25,000 test looks at known or likely questioned costs, and the likely amount, $38,000, exceeds it. Once it does, the known questioned costs must be reported.\n\n**No finding, since the noncompliance is immaterial to the program.** Material noncompliance is one reason to report a federal award finding, but not the only one. The questioned cost test stands on its own, so a finding is required even when the noncompliance is not material.\n\n**A finding that reports the $12,000 of known questioned costs.** This is the answer. $38,000 exceeds $25,000 for the allowable costs requirement, so the auditor reports a finding with the $12,000 specifically identified in the sample, along with the criteria, condition, cause, effect, and a recommendation.\n\n**A finding that reports $50,000, the known plus likely costs.** This adds $12,000 + $38,000 = $50,000. But the $38,000 best estimate already includes the $12,000 found in the sample, so adding them counts it twice. And the questioned costs the finding reports are the known ones.\n\nThe program's $2,000,000 of expenditures is there to distract: the $25,000 test is a dollar amount for each type of compliance requirement, not a percentage of the program.",
+      "followups": [
+        "What else must each federal award finding include?",
+        "Would known costs of $30,000 change anything?",
+        "What makes a cost a questioned cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01229.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when questioned costs must be reported as a federal award finding. **Questioned costs** are costs the auditor questions because they result from a violation of a requirement, are not supported by adequate documentation, or appear unreasonable. Two amounts matter here:\n\n- **Known questioned costs:** those the auditor specifically identifies, here the $12,000 found in the sample.\n- **Likely questioned costs:** the auditor's best estimate of the total, projected from the sample, here $38,000, which includes the $12,000.\n\nThe federal award findings must include:\n\n- Significant deficiencies and material weaknesses in internal control over major programs\n- Material noncompliance related to a major program\n- **Known questioned costs whenever known or likely questioned costs exceed $25,000** for a type of compliance requirement in a major program\n- Known or likely fraud affecting a federal award\n\nThese are separate triggers. Kodiak's noncompliance is not material, so the second trigger does not apply, but the third does: likely questioned costs of $38,000 exceed $25,000 for the allowable costs requirement. The finding reports the known amount, $12,000, with the criteria, condition, cause, effect, and a recommendation. See [Schedule of Findings and Questioned Costs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#schedule-of-findings-and-questioned-costs).",
+      "followups": [
+        "What are the three parts of the schedule of findings?",
+        "Is the $25,000 test applied per program or per requirement?",
+        "How does the auditee respond to each finding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01229.mcq-explain-choices": 1,
+    "MCQ-AUD-01229.mcq-concept": 1,
+    "MCQ-AUD-01229.mcq-remember": 1
+  }
+}

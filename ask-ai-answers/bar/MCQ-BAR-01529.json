@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01529",
+  "hash": "9851c53f6df6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01529.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. A nonrefundable advance for goods or services to be used in future R&D is capitalized and expensed as the goods are delivered or the services are performed.\n\n**$45,000.** This is the answer. The organization performed $45,000 of the study by December 31, Year 1, so that much of the advance is R&D expense. The other $315,000 of the advance and the $30,000 for materials not yet delivered are prepaid research and development.\n\n**$60,000.** This spreads the advance evenly over the study's 12 months: $360,000 × 2/12 = $60,000 for November and December. The advance is expensed as the services are actually performed, not with the passage of time, and only $45,000 of work was done.\n\n**$75,000.** This adds the $30,000 materials payment, expensing it when paid. The materials will not be delivered until February, Year 2, so the payment is an asset at year-end. It becomes R&D expense as the goods are delivered.\n\n**$390,000.** This expenses both payments in full because the money cannot be returned. That is the tempting mistake ASC 730-20 rules out: being nonrefundable does not make a payment an expense. The goods and services are still to come, so the payments are deferred.\n\n| Payment | Year 1 expense | Prepaid at December 31 |\n|---|---:|---:|\n| Study advance | $45,000 | $315,000 |\n| Materials advance | $0 | $30,000 |\n| Total | $45,000 | $345,000 |",
+      "followups": [
+        "What if Panda cancels the study in Year 2?",
+        "What entry records the November 1 payment?",
+        "Does this rule change total R&D expense or only timing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01529.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the treatment of nonrefundable advance payments for R&D.\n\n**The idea.** Contract research often starts with a check: a laboratory or supplier wants money up front for work or goods to come. Because the money cannot be returned, it is tempting to expense it when paid. But the company has not yet received anything, so the payment is really a prepayment for future R&D.\n\n**The rule.** Under ASC 730-20, a nonrefundable advance payment for goods or services that will be used or rendered in future R&D activities is deferred and capitalized. It is recognized as R&D expense as the goods are delivered or the services are performed. If the company stops expecting the goods or services, for example because it cancels the project, it charges the remaining advance to expense at once. The rule changes only the timing: the whole advance becomes expense eventually.\n\n**Applied here.** Of the $360,000 study advance, only the $45,000 of work performed by December 31 is Year 1 R&D expense. The $30,000 for materials arriving in February, Year 2, is not yet expense. Panda reports $45,000 of R&D expense for Year 1 and $345,000 of prepaid research and development at year-end.\n\nThe chapter's section on [Nonrefundable Advance Payments](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#nonrefundable-advance-payments) shows the journal entries.",
+      "followups": [
+        "What happens to the advance if the supplier cannot perform?",
+        "Why isn't the advance expensed evenly over the study?",
+        "What if the materials had arrived in December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01529.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the two advances.** Both are nonrefundable payments for goods or services to be used in future R&D, so both start as prepaid research and development.\n2. **Expense the services performed.** The organization performed $45,000 of the study by December 31: R&D expense of $45,000.\n3. **Check the goods.** The materials arrive in February, Year 2, so none of the $30,000 is expense in Year 1.\n4. **Total the Year 1 expense.** $45,000 + $0 = $45,000.\n5. **Check the asset left.** ($360,000 - $45,000) + $30,000 = $345,000 of prepaid research and development.\n\nR&D expense from the payments is $45,000. On the exam, expense an R&D advance by what has been delivered or performed, never by the calendar or the payment date.",
+      "followups": [
+        "What entry records the year-end expense?",
+        "What if Panda halted the project in March, Year 2?",
+        "How would Panda's own research salaries affect this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01529.mcq-explain-choices": 1,
+    "MCQ-BAR-01529.mcq-concept": 1,
+    "MCQ-BAR-01529.mcq-steps": 1
+  }
+}

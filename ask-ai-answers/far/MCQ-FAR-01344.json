@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01344",
+  "hash": "edb80f7d0a54",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01344.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is March 11, Year 2. An entity that is not an SEC filer evaluates subsequent events through the date its statements are available to be issued: complete in a form that complies with GAAP, with every approval needed for issuance obtained.\n\n**February 20, Year 2.** On this date the statements were complete and complied with GAAP, but none of the required approvals had been given. Completion is only half of the test, so the statements were not yet available to be issued.\n\n**March 4, Year 2.** The board's approval was one of the approvals needed, but not the last. Sloth's shareholders' agreement also requires the majority shareholder to approve the statements before they are issued, so the evaluation period runs past March 4.\n\n**March 11, Year 2.** This is the answer. Once the majority shareholder approved the statements, they were complete and had every approval needed for issuance. Sloth evaluates events through this date and discloses it, stating that it is the date the statements were available to be issued.\n\n**March 20, Year 2.** This is the date Sloth actually sent the statements out. Evaluating through the issuance date is the rule for SEC filers. Sloth is a private company, so its window closes on the earlier, available-to-be-issued date.\n\n| Date | What happened | Available to be issued? |\n|---|---|---|\n| February 20 | Statements complete | No, approvals missing |\n| March 4 | Board approval | No, shareholder approval missing |\n| March 11 | Majority shareholder approval | Yes |\n| March 20 | Sent to lender and shareholders | Issued, the SEC filer's date |",
+      "followups": [
+        "What if Sloth were an SEC filer instead?",
+        "What must Sloth's note say about this date?",
+        "What happens to an event on March 15, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01344.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where the subsequent events window ends. Subsequent events happen after the balance sheet date but before the statements are issued or available to be issued, and which of those two end dates applies depends on the entity.\n\nThe rule from ASC 855:\n\n- An **SEC filer** evaluates events through the date its statements are **issued** (filed with the SEC) and need not disclose that date.\n- **Every other entity** evaluates events through the date its statements are **available to be issued** and discloses that date, saying whether it is the date the statements were issued or the date they were available to be issued.\n\nStatements are available to be issued when two conditions are both met: they are complete in a form and format that complies with GAAP, and all approvals necessary for issuance have been obtained. Which approvals are necessary depends on the entity's own arrangements, and they can include its board and significant shareholders.\n\nApplied to Sloth: the statements were complete on February 20, Year 2, the board approved them on March 4, and the majority shareholder, whose approval the shareholders' agreement requires, approved them on March 11. Only on March 11 were both conditions met, so that is the end of the evaluation period. The March 20 date would matter only if Sloth were an SEC filer.\n\nSee [The Evaluation Period](/far/special-topics-and-transactions/subsequent-events#the-evaluation-period) for the comparison of the two kinds of entities.",
+      "followups": [
+        "What if the board's approval had been the last one needed?",
+        "How do state and local governments set this date?",
+        "Which date applies if Sloth later reissues these statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01344.mcq-explain-choices": 1,
+    "MCQ-FAR-01344.mcq-concept": 1,
+    "MCQ-FAR-01344.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00436",
+  "hash": "73112f88caf5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00436.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The product line nets $90,000 - $20,000 = $70,000 a year, and its opportunity cost is the $60,000 of rent from the best use given up: $70,000 - $60,000 = $10,000.\n\n**($35,000).** This charges the product line for both other uses: $70,000 - ($60,000 + $45,000) = -$35,000. Grizzly can choose only one use, so it could never have had both the rent and the storage savings. The opportunity cost is the best single alternative.\n\n**$10,000.** This is the answer. The product line leaves Grizzly $10,000 a year better off than renting, the best of the other uses.\n\n**$25,000.** This compares the product line with storing inventory: $70,000 - $45,000 = $25,000. Opportunity cost is the benefit of the best alternative given up, which is the $60,000 of rent, not the $45,000 of storage savings.\n\n**$70,000.** This is the product line's own net benefit, with no charge for the space. The warehouse is already owned, but it is not free to use: putting the product line there gives up $60,000 a year of rent.\n\nThe $400,000 book value is there to distract. It is a sunk cost, the same whichever use Grizzly chooses, so it does not affect the choice.",
+      "followups": [
+        "Why are the added fixed costs relevant here?",
+        "What if rent were $75,000 a year?",
+        "Why doesn't the warehouse's book value matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00436.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests opportunity cost: the benefit given up by choosing one alternative over the next best one.\n\nThe idea: owning the warehouse makes it feel free, and the accounting records show no cost for using it. But the space could earn something, so using it for one purpose gives up what it could have earned in another. Opportunity cost never appears in the books, yet ignoring it leads to poor choices.\n\nThe rule: opportunity cost = benefit of the best alternative not chosen. Compare the chosen option with the **best** alternative, not the worst, and not with all of them added together.\n\n| Use | Annual benefit |\n|---|---:|\n| Make the new product line ($90,000 - $20,000) | $70,000 |\n| Rent it to another company | $60,000 |\n| Store Grizzly's own inventory | $45,000 |\n\nChoosing the product line gives up the best other use, renting, so its opportunity cost is $60,000. The net advantage is $70,000 - $60,000 = $10,000, which is why that is the answer. Storage is not added in, because Grizzly could have chosen only one of the other uses anyway.\n\nThe $20,000 of added fixed costs counts because the product line creates it. The $400,000 book value does not, because it is a sunk cost that no choice changes. See [Opportunity Cost](/bar/business-analysis-prospective/economic-and-market-influences#opportunity-cost).",
+      "followups": [
+        "How does opportunity cost apply to make-or-buy decisions?",
+        "What is the opportunity cost of renting the space?",
+        "When does a special order carry an opportunity cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00436.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the product line's own benefit.** $90,000 of contribution margin - $20,000 of added fixed costs = $70,000. The fixed costs count because the line adds them.\n2. **Rank the other uses.** Rent $60,000; storage savings $45,000.\n3. **Take the best one as the opportunity cost.** $60,000 of rent.\n4. **Compute the net advantage.** $70,000 - $60,000 = $10,000.\n5. **Set aside the book value.** The $400,000 is sunk and does not change with the choice.\n\nThe answer is $10,000.\n\nOn the exam, when the alternatives exclude one another, charge only the single best one given up. Adding them together charges for benefits the company could never have had at once.",
+      "followups": [
+        "What if storage saved $65,000 a year instead?",
+        "Should Grizzly still choose the product line?",
+        "How would the answer change without the added fixed costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00436.mcq-explain-choices": 1,
+    "MCQ-BAR-00436.mcq-concept": 1,
+    "MCQ-BAR-00436.mcq-steps": 1
+  }
+}

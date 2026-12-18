@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00159",
+  "hash": "581e28860705",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00159.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. The remaining performance obligation is the transaction price allocated to service not yet performed: the $540,000 contract price less the $90,000 of revenue recognized for the six months of Year 1 ($540,000 × 6/36).\n\n**$360,000.** This subtracts the $180,000 collected at signing instead of the revenue recognized: $540,000 - $180,000. The disclosure is about performance, not billing or collection. Of the $180,000 collected, only $90,000 has been earned. The other $90,000 is a contract liability for service Panda still owes, so it belongs in the remaining obligation.\n\n**$450,000.** This is the answer. Six of the 36 months of service were performed from July 1 to December 31, Year 1, so revenue recognized is $540,000 × 6/36 = $90,000, and $540,000 - $90,000 = $450,000 remains unsatisfied. It includes both the $90,000 already collected and the $360,000 not yet billed.\n\n**$510,000.** This adds the $60,000 left on the 12-month cleaning contracts: $450,000 + $60,000. Panda elected the practical expedient, so performance obligations in contracts with an original expected duration of one year or less are left out of the disclosure.\n\n**$540,000.** This is the whole contract price. The six months performed in Year 1 are satisfied, and revenue recognized for them is no longer a remaining obligation.\n\nPanda also discloses when it expects to recognize the $450,000: $540,000 × 12/36 = $180,000 within the next year and $450,000 - $180,000 = $270,000 after that.",
+      "followups": [
+        "What contract liability does Panda report at year-end?",
+        "What if Panda had not elected the practical expedient?",
+        "Can a private company skip this disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00159.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the remaining performance obligations disclosure in the revenue note under ASC 606.\n\nIn plain English, this disclosure tells readers how much contracted revenue is still to come: the work the entity has promised but not yet done. It is a backlog measured in transaction price, and it does not matter whether the customer has paid, been billed, or neither.\n\nThe rule:\n\n- Disclose the total transaction price allocated to performance obligations that are unsatisfied, or partly unsatisfied, at the balance sheet date.\n- Disclose when the entity expects to recognize it as revenue, in time bands (such as within one year and after one year) or qualitatively.\n- An entity may leave out performance obligations in contracts with an original expected duration of one year or less.\n- An entity that is not a public business entity may elect to omit the disclosure.\n\nFor Panda's maintenance contract at December 31, Year 1:\n\n| Part of the $540,000 price | Amount |\n|---|---:|\n| Revenue recognized in Year 1 ($540,000 × 6/36) | $90,000 |\n| Collected but not yet earned (contract liability: $180,000 - $90,000) | 90,000 |\n| Not yet billed ($180,000 due July 1 of each of Years 2 and 3) | 360,000 |\n| Remaining performance obligation ($90,000 + $360,000) | $450,000 |\n\nThe cleaning contracts run 12 months, and Panda elected the practical expedient, so their $60,000 is left out. The remaining obligation is $450,000: $180,000 expected within one year and $270,000 after that. See [Revenue From Contracts With Customers](/far/financial-statement-presentation/notes-to-financial-statements#revenue-from-contracts-with-customers).",
+      "followups": [
+        "How do contract balances differ from remaining performance obligations?",
+        "Why does unbilled revenue count as a remaining obligation?",
+        "What do the time bands tell a reader?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00159.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the monthly revenue.** The contract runs 36 months for $540,000: $540,000 ÷ 36 = $15,000 a month.\n2. **Count the months performed in Year 1.** July 1 to December 31 is 6 months: 6 × $15,000 = $90,000 of revenue recognized.\n3. **Compute the unsatisfied part.** $540,000 - $90,000 = $450,000.\n4. **Ignore the cash.** The $180,000 collected does not reduce the obligation; Panda still owes service for $90,000 of it.\n5. **Apply the practical expedient.** The 12-month cleaning contracts have an original expected duration of one year or less, and Panda elected the expedient, so their $60,000 is excluded.\n6. **Add the time bands.** Within one year: 12 × $15,000 = $180,000. After one year: $450,000 - $180,000 = $270,000.\n\nThe answer is $450,000.\n\nOn the exam, start a remaining performance obligation from the total transaction price and subtract revenue recognized to date. Payments and billings never enter the computation.",
+      "followups": [
+        "What if the contract had started on October 1, Year 1?",
+        "What if the customer had paid all $540,000 upfront?",
+        "What would the remaining obligation be at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00159.mcq-explain-choices": 1,
+    "MCQ-FAR-00159.mcq-concept": 1,
+    "MCQ-FAR-00159.mcq-steps": 1
+  }
+}

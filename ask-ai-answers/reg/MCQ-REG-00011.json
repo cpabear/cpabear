@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00011",
+  "hash": "93cd2e9f695c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00011.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. A Circular 230 monetary penalty may be as large as the gross income derived (or to be derived) from the conduct that gave rise to it, and Sarah derived $30,000 of fees from the false opinions. The three smaller choices each borrow a formula from a Code penalty, a separate system with its own amounts.\n\n**$1,000.** This is the §6701 penalty per document for aiding and abetting an understatement of an individual's tax. That is a penalty under the Code, not a sanction OPR imposes under Circular 230.\n\n**$15,000.** This is the §6694(a) penalty on preparers for unreasonable positions: the greater of $1,000 or 50% × $30,000 = $15,000. Circular 230 does not use that formula.\n\n**$22,500.** This is the §6694(b) penalty for willful or reckless conduct: the greater of $5,000 or 75% × $30,000 = $22,500. It is still a Code penalty, and Circular 230 does not borrow its formula either.\n\n**$30,000.** This is the answer. OPR's limit is the gross income from the conduct, all $30,000, not a percentage of it.\n\nOPR may also impose the monetary penalty alone or on top of censure, suspension, or disbarment, and on Sarah, her firm, or both.",
+      "followups": [
+        "Could OPR also disbar Sarah for the false opinions?",
+        "Could the IRS assess §6694 penalties on top of this?",
+        "Why is a knowingly false opinion disreputable conduct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00011.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the monetary penalty OPR may impose under Circular 230, and the difference between Circular 230 sanctions and the Code's preparer penalties.\n\nThe IRS Office of Professional Responsibility enforces Circular 230. For incompetence, disreputable conduct, or a willful violation, it may impose:\n\n| Sanction | Effect |\n|---|---|\n| Censure | Public reprimand; the practitioner keeps the right to practice |\n| Suspension | Loss of the right to practice for a set period |\n| Disbarment | Loss of the right to practice; reinstatement may be sought after 5 years |\n| Monetary penalty | Up to the gross income derived from the conduct; on the practitioner, the firm, or both, alone or with another sanction |\n\nThe Code's preparer penalties are a separate system, with their own formulas: §6694(a) is the greater of $1,000 or 50% of the preparer's income from the return, and §6694(b) the greater of $5,000 or 75%. Those percentages do not set OPR's limit.\n\nGiving a false opinion knowingly is one of Circular 230's examples of disreputable conduct, so OPR may sanction Sarah. The ceiling on a monetary penalty is the gross income she derived from the conduct, the $30,000 of fees. See [Sanctions](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#sanctions).",
+      "followups": [
+        "What is the difference between censure and suspension?",
+        "When can a disbarred practitioner ask for reinstatement?",
+        "Can OPR fine Sarah's firm instead of Sarah?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00011.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the system.** The question names OPR and Circular 230, so the Code's preparer penalties (§6694, §6701) do not apply to this computation.\n2. **Confirm a sanction is available.** OPR may sanction incompetence, disreputable conduct, or a willful violation. Knowingly giving a false opinion is one of Circular 230's examples of disreputable conduct, and OPR found it after notice and a hearing.\n3. **Find the limit.** A Circular 230 monetary penalty may not exceed the gross income derived (or to be derived) from the conduct giving rise to it.\n4. **Measure the gross income.** Sarah earned $30,000 of fees from the engagements with the false opinions. Gross income means the full fees, with no percentage applied.\n5. **Answer.** The maximum monetary penalty is $30,000.\n\nOn the exam, check who is imposing the penalty first. If it is OPR under Circular 230, the limit is the gross income from the conduct; if it is the IRS under §6694, use the greater-of formulas.",
+      "followups": [
+        "What if Sarah had earned only $3,000 from the opinions?",
+        "Could OPR suspend Sarah and also impose this penalty?",
+        "What other conduct counts as disreputable under Circular 230?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00011.mcq-explain-choices": 1,
+    "MCQ-REG-00011.mcq-concept": 1,
+    "MCQ-REG-00011.mcq-steps": 1
+  }
+}

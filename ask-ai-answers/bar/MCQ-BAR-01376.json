@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01376",
+  "hash": "5e0bb420c141",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01376.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 6.00%. The after-tax cost of debt is the pretax rate on new borrowing times (1 - the marginal tax rate): 8% × (1 - 25%).\n\n**6.00%.** This is the answer. Grizzly can borrow today at 8%, and each dollar of interest it pays saves 25 cents of tax at its marginal rate. The net cost is 8% × 0.75 = 6.00%.\n\n**6.56%.** This uses the 18% effective tax rate: 8% × (1 - 18%) = 6.56%. The effective rate is total tax after credits divided by total income, an average over all of last year's income. The interest deduction removes the last dollars of income, which are taxed at the marginal rate of 25%. The chapter's formula uses the marginal tax rate.\n\n**8.00%.** This is the pretax rate. It leaves out the tax shield: interest is deductible, so the government in effect pays a quarter of it.\n\n**10.67%.** This divides 8% by 0.75, which grosses the rate up instead of reducing it. Dividing by (1 - T) is how you find the pretax equivalent of preferred dividends, which are not deductible. Interest is deductible, so you multiply by (1 - T).\n\nThe 5% coupon on the older bonds is a distractor too. A coupon set years ago shows what lenders required then, not now. The cost of debt in WACC is the rate Grizzly would pay to borrow today, the 8% on its new bonds.",
+      "followups": [
+        "What if Grizzly's older bonds traded at a premium?",
+        "Why doesn't the cost of equity get a tax adjustment?",
+        "How does a lower tax rate change the cost of debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01376.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the after-tax cost of debt, the first piece of the weighted average cost of capital.\n\nThe idea: interest is a deductible expense, so every dollar of interest lowers taxable income and saves tax. The government in effect pays part of the interest, which makes debt cheaper than its stated rate.\n\nThe rule: after-tax cost of debt = pretax rate × (1 - T). The pretax rate is the rate lenders require today: the market yield on the company's debt, or the rate on new debt of the same risk. T is the marginal tax rate, the rate on the last dollars of income, which are the ones the interest deduction removes.\n\nApplied to Grizzly: lenders require 8% today, the rate on its new bonds at par, and its marginal tax rate is 25%, so its after-tax cost of debt is 8% × (1 - 25%) = 6.00%. Two facts in the question do not belong in the formula. The 18% effective rate averages tax over all of last year's income after credits, so it understates the tax saved by one more dollar of interest. The 5% coupon on the older bonds reflects market rates when they were issued, not what lenders require now.\n\nThis 6.00% is the cost of debt that goes into WACC, weighted by debt's share of total capital.\n\nSee [Cost of Debt (After-Tax)](/bar/business-analysis-prospective/capital-structure#cost-of-debt-after-tax).",
+      "followups": [
+        "Why use the yield to maturity instead of the coupon?",
+        "How does the cost of debt enter WACC?",
+        "Why does more debt eventually raise its cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01376.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the pretax rate lenders require today.** Grizzly can issue new bonds at par at 8%, so the pretax cost is 8%. The 5% coupon on the older bonds is historical, so set it aside.\n2. **Pick the right tax rate.** The interest deduction saves tax at the marginal rate, 25%, not the 18% effective rate.\n3. **Apply the tax shield.** 8% × (1 - 0.25) = 8% × 0.75 = 6.00%.\n4. **Check the direction.** The after-tax cost must be lower than the pretax rate, and 6.00% is below 8%.\n\nThe after-tax cost of debt is 6.00%. On the exam, circle the marginal rate and the current market rate before you compute; the effective rate and the old coupon are there to tempt you.",
+      "followups": [
+        "What would the cost be at a 21% marginal rate?",
+        "How is this 6% weighted in WACC?",
+        "Does the cost of preferred stock get a tax adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01376.mcq-explain-choices": 1,
+    "MCQ-BAR-01376.mcq-concept": 1,
+    "MCQ-BAR-01376.mcq-steps": 1
+  }
+}

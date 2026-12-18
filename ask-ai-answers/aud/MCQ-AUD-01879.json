@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01879",
+  "hash": "6404fc85cec2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01879.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is cause. The sentence explains why the condition happened: staff did not know the grant's end date, and the system did not stop late charges.\n\n**Criteria.** The criteria are the requirements the auditee should have met, here the grant's period of performance, which allows only costs incurred within it. The sentence does not state a requirement.\n\n**Condition.** The condition is what the auditor found: $40,000 of costs incurred after the period of performance ended were charged to the grant. The sentence takes that condition as given and explains it.\n\n**Cause.** This is the answer. The cause is the reason the condition occurred. Accounting staff who were never told the end date, and a system that did not block charges dated after it, are why the late costs reached the grant.\n\n**Effect.** The effect is the result of the condition: unallowable costs charged to the federal grant, reported as $40,000 of questioned costs. The sentence describes the reason, not the result.\n\n| Element | In this finding |\n|---|---|\n| Criteria | Costs must be incurred within the period of performance |\n| Condition | $40,000 charged after the period ended |\n| Cause | Staff not told the end date; no system block |\n| Effect | Unallowable costs charged; $40,000 questioned |\n\nThe cause matters because the recommendation usually answers it, such as setting the system to reject charges after an award ends.",
+      "followups": [
+        "What else must each federal award finding present?",
+        "Who responds to the finding with a corrective action plan?",
+        "Must the finding say whether it repeats a prior finding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01879.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the elements of a federal award finding in the schedule of findings and questioned costs.\n\nThe idea: a finding is written so that a federal agency can understand the problem and act on it. That means stating the rule, what actually happened, why, and what it led to, followed by what should be done.\n\nThe rule: each federal award finding presents the federal program and award, the criteria, the condition, the cause, the effect, any questioned costs, whether the finding repeats a prior finding, a recommendation, and the views of responsible officials. The criteria are the requirement that should have been met. The condition is what the auditor found. The cause is why the condition happened. The effect is the result of the condition.\n\nApplied to Grizzly Foundation: the criteria are the grant's period of performance, which allows only costs incurred within it. The condition is $40,000 of costs incurred after the period ended and charged to the grant. The sentence in the question, that staff were never told the end date and the system did not block later charges, explains why the condition occurred, so it is the cause. The effect is unallowable costs charged to the grant, reported as $40,000 of questioned costs, and the recommendation would aim at the cause.\n\nSee [Schedule of Findings and Questioned Costs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#schedule-of-findings-and-questioned-costs).",
+      "followups": [
+        "Which compliance requirement covers costs charged after a grant ends?",
+        "Must the $40,000 be reported as known questioned costs?",
+        "Where do the views of responsible officials appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01879.mcq-explain-choices": 1,
+    "MCQ-AUD-01879.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00609",
+  "hash": "e3469b0c4e0b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00609.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the description criteria for a cybersecurity program. A SOC for Cybersecurity examination uses two sets of criteria, and the description is measured against the AICPA's description criteria for an entity's cybersecurity risk management program.\n\n**The NIST Cybersecurity Framework that management selected.** This is Grizzly's control criteria. It measures whether the controls within the program were effective to achieve Grizzly's cybersecurity objectives. It is a yardstick for the controls, not for the description, and management's choosing it does not make it the measure for everything in the engagement.\n\n**The SOC 2® description criteria for a service organization's system.** DC section 200 governs the description of a service organization's system in a SOC 2® report. Grizzly has no user entities and is not describing a system it runs for customers. A cybersecurity risk management program has description criteria of its own, separate from DC section 200.\n\n**The common criteria of the Trust Services Criteria.** The common criteria are control criteria. Had management chosen the Trust Services Criteria, they would have measured Grizzly's controls, but they do not measure a description.\n\n**The description criteria for a cybersecurity program.** This is the answer. Management prepares its description under these criteria, and the practitioner evaluates it against them. They ask about the nature of the business and the information at risk, the program's objectives, the factors that drive inherent cybersecurity risk, and how the entity governs, assesses, communicates about, monitors, and controls those risks.\n\nGrizzly's 2,400 employees are there to distract. The entity's size does not change which criteria measure the description.",
+      "followups": [
+        "What does management assert in a SOC for Cybersecurity examination?",
+        "Could Grizzly have used ISO/IEC 27001 as its control criteria?",
+        "Who can receive a SOC for Cybersecurity report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00609.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two sets of criteria in a SOC for Cybersecurity examination and what each one measures.\n\nA SOC for Cybersecurity report has three parts: management's description of its cybersecurity risk management program, management's assertion, and the practitioner's report. The assertion and the practitioner's opinion each address two matters, and each matter has its own yardstick:\n\n| Criteria | What they measure | In Grizzly's engagement |\n|---|---|---|\n| Description criteria for a cybersecurity risk management program | Management's description of the program | The AICPA's description criteria |\n| Control criteria | Whether the controls within the program were effective to achieve the entity's cybersecurity objectives | The NIST Cybersecurity Framework, which management selected |\n\nThe description criteria ask about the nature of the business and the information at risk, the program's objectives, the factors that drive inherent risk, and how the entity governs, assesses, communicates about, monitors, and controls cybersecurity risk. They are separate from the SOC 2® description criteria in DC section 200, which describe a service organization's system.\n\nGrizzly chose the NIST Cybersecurity Framework, so NIST measures its controls. The question asks about the description itself, which is measured against the description criteria for a cybersecurity program. See [SOC for Cybersecurity Examinations](/isc/soc-engagements/planning-and-performing-soc-engagements#soc-for-cybersecurity-examinations).",
+      "followups": [
+        "How does SOC for Cybersecurity differ from a SOC 2® examination?",
+        "What two matters does the practitioner's opinion address?",
+        "Why can't DC section 200 measure Grizzly's description?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00609.mcq-explain-choices": 1,
+    "MCQ-ISC-00609.mcq-concept": 1,
+    "MCQ-ISC-00609.mcq-remember": 1
+  }
+}

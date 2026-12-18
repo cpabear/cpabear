@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01456",
+  "hash": "b36cfb5645f1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01456.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($48,000), a purchasing power loss. During inflation, a company loses on the monetary items it holds and gains on the monetary items it owes, and the overall effect is about (monetary liabilities - monetary assets) × the inflation rate.\n\n**($108,000).** This counts only the loss on the cash and receivables: $1,800,000 × 6%. It leaves out the payables, which Bear will repay in cheaper dollars, a gain of $1,000,000 × 6% = $60,000 that offsets part of the loss.\n\n**($96,000).** This treats the $800,000 of inventory as a monetary asset, which makes monetary assets $2,600,000 and the net position $1,600,000. Inventory is nonmonetary: its price tends to rise with the general price level, so inflation does not erode it the same way.\n\n**($48,000).** This is the answer. Monetary assets are $500,000 + $1,300,000 = $1,800,000, monetary liabilities are $600,000 + $400,000 = $1,000,000, and the net monetary assets of $800,000 × 6% = $48,000 is the loss.\n\n**$48,000.** The amount is right, but the sign is flipped. A company gains only when it owes more fixed dollars than it holds. Bear holds more, so it loses.\n\n| Item | Monetary? | Amount |\n|---|---|---|\n| Cash | Yes, asset | $500,000 |\n| Accounts receivable | Yes, asset | $1,300,000 |\n| Inventory | No | $800,000 |\n| Land | No | $2,000,000 |\n| Accounts payable | Yes, liability | $600,000 |\n| Note payable | Yes, liability | $400,000 |\n\nThe loss is an economic effect; Bear's GAAP statements, stated in nominal dollars, do not record it.",
+      "followups": [
+        "How could Bear turn this loss into a gain?",
+        "What happens to Bear's position under deflation?",
+        "Why don't GAAP statements show this loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01456.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how inflation affects a company's monetary items.\n\nIn plain English, monetary items are fixed numbers of dollars: cash, receivables, payables, and most debt. When prices rise, each of those dollars buys less. If you hold them, you lose purchasing power. If you owe them, you gain, because you repay the debt in cheaper dollars. Nonmonetary items such as inventory, equipment, and land tend to rise in price with the general price level, so inflation does not erode them the same way.\n\nThe rule:\n\nPurchasing power gain (loss) ≈ (monetary liabilities - monetary assets) × inflation rate\n\nA company with net monetary liabilities gains during inflation; one with net monetary assets loses.\n\nApplied to Bear: its monetary assets are cash and receivables, $500,000 + $1,300,000 = $1,800,000. Its monetary liabilities are the payables and the note, $600,000 + $400,000 = $1,000,000. Inventory and land are left out. The formula gives ($1,000,000 - $1,800,000) × 6% = -$48,000, a loss of about $48,000. Bear held $800,000 more in fixed dollars than it owed, and 6% inflation eroded that net claim. Its GAAP statements, stated in nominal dollars, will not show the loss.\n\nSee [Inflation and the Net Monetary Position](/bar/business-analysis-prospective/economic-and-market-influences#inflation-and-the-net-monetary-position).",
+      "followups": [
+        "Is a fixed-rate note always a monetary liability?",
+        "Why does inflation benefit borrowers with fixed-rate debt?",
+        "How would 3% inflation change Bear's loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01456.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the monetary assets.** Cash $500,000 + receivables $1,300,000 = $1,800,000.\n2. **Pick out the monetary liabilities.** Payables $600,000 + note $400,000 = $1,000,000.\n3. **Leave out nonmonetary items.** Inventory ($800,000) and land ($2,000,000) are not part of the net monetary position.\n4. **Find the net position.** $1,000,000 - $1,800,000 = -$800,000, so Bear holds net monetary assets of $800,000.\n5. **Apply the inflation rate.** -$800,000 × 6% = -$48,000.\n\nThe result is a purchasing power loss of about $48,000. On the exam, check the sign: net monetary assets lose during inflation, and net monetary liabilities gain.",
+      "followups": [
+        "What if Bear's note payable were $1,500,000?",
+        "How would 2% deflation affect Bear?",
+        "Would equipment count as a monetary asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01456.mcq-explain-choices": 1,
+    "MCQ-BAR-01456.mcq-concept": 1,
+    "MCQ-BAR-01456.mcq-steps": 1
+  }
+}

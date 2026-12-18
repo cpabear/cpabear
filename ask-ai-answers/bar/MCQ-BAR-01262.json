@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01262",
+  "hash": "a49766054e31",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01262.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 7.0%. Same-store sales growth compares the same set of theaters in both years, so new theaters come out of Year 2 and closed theaters come out of Year 1.\n\n**2.9%.** This removes the new theaters' $4.0 million from Year 2 but leaves the closed theaters' $2.0 million in Year 1: ($53.5 million - $52.0 million) ÷ $52.0 million = 2.9%. The two closed theaters were not open in Year 2, so keeping them in Year 1 compares different sets of theaters and drags the growth rate down.\n\n**6.5%.** This gets the $3.5 million increase right but divides by Year 2 comparable revenue: $3.5 million ÷ $53.5 million = 6.5%. Growth is measured against the prior period, $50.0 million.\n\n**7.0%.** This is the answer. Comparable revenue is $52.0 million - $2.0 million = $50.0 million in Year 1 and $57.5 million - $4.0 million = $53.5 million in Year 2, so growth is $3.5 million ÷ $50.0 million = 7.0%.\n\n**10.6%.** This is total revenue growth: ($57.5 million - $52.0 million) ÷ $52.0 million = 10.6%. It mixes in the theaters that opened and closed, which is exactly what same-store sales are designed to strip out.\n\nThe 46 theaters at year-end are not needed. The gap between 10.6% total growth and 7.0% same-store growth shows how much of the headline came from opening theaters.",
+      "followups": [
+        "Is same-store sales a non-GAAP financial measure?",
+        "What if a theater opened midway through Year 1?",
+        "How much of Cub's growth came from new theaters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01262.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests same-store sales, also called comparable-store sales. A chain can grow by selling more at existing locations or by opening new ones. Same-store sales isolate the first kind, organic growth, by including only locations open during both periods.\n\nThe rule: same-store sales growth = (current comparable revenue - prior comparable revenue) ÷ prior comparable revenue. Each company defines which locations are comparable. Under a definition that counts a location only if it was open for all of both years, a location that opened in the current year comes out of the current year, and one that closed comes out of every year it appears in, so both periods compare exactly the same set.\n\nFor Cub:\n\n| | Year 1 | Year 2 |\n|---|--:|--:|\n| Total revenue | $52.0 million | $57.5 million |\n| Less: theaters opened in Year 2 | 0.0 | (4.0) |\n| Less: theaters closed at the end of Year 1 | (2.0) | 0.0 |\n| Comparable revenue | $50.0 million | $53.5 million |\n\nGrowth is $3.5 million ÷ $50.0 million = 7.0%, against total growth of 10.6%. The difference came from changes in the set of theaters, mainly the new ones. See [Same-Store Sales (Comparable-Store Sales)](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#same-store-sales-comparable-store-sales).",
+      "followups": [
+        "Why must closed theaters come out of Year 1?",
+        "How should Cub disclose a change in its definition?",
+        "Why do analysts watch same-store sales so closely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01262.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the closed theaters out of Year 1.** $52.0 million - $2.0 million = $50.0 million.\n2. **Take the new theaters out of Year 2.** $57.5 million - $4.0 million = $53.5 million.\n3. **Find the change.** $53.5 million - $50.0 million = $3.5 million.\n4. **Divide by the prior year.** $3.5 million ÷ $50.0 million = 7.0%.\n\nSame-store sales grew 7.0%. On the exam, make sure both years contain the same locations before you divide, and always divide by the earlier year.",
+      "followups": [
+        "What was Cub's total revenue growth?",
+        "What if the closed theaters had closed midway through Year 2?",
+        "Would higher ticket prices count in same-store growth?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01262.mcq-explain-choices": 1,
+    "MCQ-BAR-01262.mcq-concept": 1,
+    "MCQ-BAR-01262.mcq-steps": 1
+  }
+}

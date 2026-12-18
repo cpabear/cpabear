@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00831",
+  "hash": "cee58a745f06",
+  "answers": [
+    {
+      "id": "MCQ-REG-00831.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to raise the reasonable compensation issue with the client. The return reports what happened: no wages were paid, and distributions belong on Schedule K, line 16d. But shareholders who work full time with no wages invite the IRS to recharacterize distributions as wages, and that is a problem the reviewer cannot fix on the income tax return.\n\n**Raise the reasonable compensation issue with the client.** This is the answer. An S corporation must pay reasonable compensation to shareholders who perform substantial services before it makes distributions to them. The IRS can recharacterize part of the $180,000 as wages and assess employment taxes and penalties. The client needs to know, and to run payroll for the owners in the future. The reviewer documents the discussion.\n\n**Reclassify part of the distributions as wages on line 7.** Wages are compensation paid through payroll, with withholding and Forms W-2. Wages that were never paid cannot be created by moving amounts on the return.\n\n**Report the distributions as guaranteed payments to owners.** Guaranteed payments are a partnership concept. An S corporation pays its shareholder-employees through wages, and Bear paid none.\n\n**Clear the message, because distributions are never deductible.** The distributions are reported correctly, but the message points to a real risk. Clearing it with a note that the reporting is right misses why the software raised it.\n\nCompare the chapter's Cub Supply exercise, where the same message appeared but the payroll records showed $200,000 of officer wages mapped to line 8. There the fix was on the return: move the wages to line 7. Here there are no wages to move.",
+      "followups": [
+        "What if the wages had been paid but put on line 8?",
+        "What can the IRS do with unpaid reasonable compensation?",
+        "Why is line 7 where the IRS looks for reasonable pay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00831.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reasonable compensation issue and what a reviewer can and cannot fix on the return.\n\nIn plain English, an S corporation shareholder who works in the business wears two hats: employee and owner. Wages for the work are subject to employment taxes; distributions to the owner are not. So paying owners only through distributions saves employment taxes, and the IRS can push back by treating part of the distributions as wages.\n\nThe rules the chapter applies:\n\n- An S corporation must pay reasonable compensation to shareholders who perform substantial services before it makes distributions to them.\n- Wages are compensation paid through payroll, with withholding and Forms W-2. Wages never paid cannot be invented on the return.\n- The IRS can recharacterize distributions as wages and assess employment taxes and penalties.\n\n| What the payroll records show | What the reviewer does |\n|---|---|\n| Officer wages paid, but on line 8 | Move them to line 7; the return changes |\n| No wages paid at all | Leave the return as it is; raise the issue with the client and document it |\n\nBear is the second case. Its return correctly shows $180,000 of distributions on line 16d and zero on line 7, so there is nothing to correct on it. The exposure is real, though, so the right response is to raise reasonable compensation with the client, who should run payroll for the owners in the future. See [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution).",
+      "followups": [
+        "Do distributions to shareholders reduce stock basis?",
+        "Are shareholder-employee wages W-2 wages for QBI?",
+        "What form must Bear attach for officer compensation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00831.mcq-explain-choices": 1,
+    "MCQ-REG-00831.mcq-concept": 1,
+    "MCQ-REG-00831.mcq-remember": 1
+  }
+}

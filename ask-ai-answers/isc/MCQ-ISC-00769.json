@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00769",
+  "hash": "c8ec7a56e113",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00769.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is its inspection of all 14 terminations in the window, with the results. When a test finds deviations, the results state the extent of testing that found them, including the number of items tested, and the number and nature of the deviations. The inspection of the window is part of that testing, and it found more deviations than the sample did.\n\n**Its inspection of all 14 terminations in the window, with the results.** This is the answer. The 3 late items in the sample all fell in the maintenance window, a sign of a systematic cause, so the service auditor examined every item that cause could have touched. The entry should state both procedures: the sample of 25 of the 200 terminations, with 3 disabled late, and the inspection of all 14 terminations in the window, each disabled 3 to 9 days late. Because the 3 sampled items are among the 14, the late removals found total 14, not 17.\n\n**A statement that the deviations were confined to the window and not significant.** Whether deviations are significant is a conclusion, and conclusions belong in the opinion. The results state facts in the service auditor's voice. The cause can be given, and the draft already gives it, but \"not significant\" is a judgment.\n\n**Management's statement that maintenance windows now include manual checks.** A fix is management's own statement about events after the deviations, and it does not change what happened during the period. It belongs in management's response, in the other information.\n\n**Nothing further, since the sample of 25 already discloses the exception.** Reporting only the sample understates both how much was tested and how much went wrong: the sample shows 3 late removals, while the window held 14. The entry must give the extent of testing, including the additional procedures that measured the full effect of the systematic cause.",
+      "followups": [
+        "How does a systematic cause differ from an isolated one?",
+        "Could CC6.2 still be met with 14 late removals?",
+        "Where would management's fix appear in the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00769.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what the results entry for a test of controls must say when deviations have a systematic cause.\n\nThe idea: a systematic deviation has a cause that affects every item it touches, such as a system change. Sampling more items adds little, so the service auditor identifies every item the cause could have reached and examines each one. Deviations that cluster in one month, location, or employee point to such a cause, and Panda's 3 late removals all fell in a two-week maintenance window.\n\nThe results then report all of that testing. With deviations, the entry states:\n\n- The **extent of testing** that found them, including the number of items tested.\n- The **number and nature** of the deviations.\n- Every deviation, **even if the criterion was still met**.\n- Where the service auditor has identified it, the **cause**, which helps users.\n\nWhat stays out: conclusions, such as \"isolated and not significant,\" which belong in the opinion, and management's fixes, which go in its response in the other information.\n\nPanda's draft has the sample (3 of 25 late) and the cause. It lacks the second procedure: the inspection of all 14 terminations in the window, each disabled 3 to 9 days late. Those 14 include the 3 sampled items, so the entry reports 14 late removals in all. Leaving the inspection out would understate both the testing and the deviations, so the entry should add it, with its results. See [Writing the Test Result](/isc/soc-engagements/evaluating-soc-2-controls#writing-the-test-result).",
+      "followups": [
+        "Why does extending the sample help little for systematic deviations?",
+        "How should the results entry for this test be worded?",
+        "When do operating deviations lead to a modified opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00769.mcq-explain-choices": 2,
+    "MCQ-ISC-00769.mcq-concept": 2,
+    "MCQ-ISC-00769.mcq-remember": 2
+  }
+}

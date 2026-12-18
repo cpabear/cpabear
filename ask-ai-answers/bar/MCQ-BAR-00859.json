@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00859",
+  "hash": "5d2b101ec244",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00859.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $470,000: the $350,000 collected for the Year 3 levy plus the $120,000 of Year 2 taxes that will arrive after the 60-day window.\n\n**$120,000.** This catches only the Year 2 taxes that are not yet available. It misses the $350,000 collected in December for the Year 3 levy. Property taxes are revenue of the year for which they are levied, so that cash is not Year 2 revenue, and the county owes nothing back to the taxpayers, so it is not a liability. It is a deferred inflow of resources until Year 3 begins.\n\n**$470,000.** This is the answer. Both items are resources the county has received or recorded that belong to a later period: $350,000 + $120,000 = $470,000.\n\n**$550,000.** This adds the $80,000 grant advance: $470,000 + $80,000. The state paid before the county met the grant's eligibility requirement, incurring qualifying costs, so the county is not yet entitled to keep the money. That makes it a liability (unearned revenue), not a deferred inflow.\n\n**$970,000.** This adds the $500,000 of Year 2 taxes expected within 60 days after year-end: $470,000 + $500,000. Those taxes are available, so they are Year 2 revenue, with nothing deferred.",
+      "followups": [
+        "How does the $350,000 become revenue in Year 3?",
+        "Why is the grant advance a liability, not a deferred inflow?",
+        "Do the government-wide statements defer the $350,000 too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00859.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between a deferred inflow of resources and a liability in a governmental fund.\n\nA **deferred inflow of resources** is something the county has received or recorded that belongs to a later period, with no obligation to give it back. A **liability** is money the county may have to return because it has not yet done what entitles it to keep it.\n\n| Item | Amount | Reported as | Why |\n|---|--:|---|---|\n| Cash for the Year 3 levy, received in Year 2 | $350,000 | Deferred inflow | Taxes belong to the year for which they are levied; nothing is owed back |\n| Year 2 taxes due after the 60-day window | 120,000 | Deferred inflow (unavailable revenue) | Not available |\n| Year 2 taxes due within 60 days | 500,000 | Revenue | Measurable and available |\n| Grant advance before costs are incurred | 80,000 | Liability (unearned revenue) | Eligibility requirement not met |\n\nThe early taxes and the grant advance are the pair to compare. Paying early does not change the year a tax is levied for, a time requirement, but the county keeps the money either way. A reimbursement grant paid in advance is money the county is not yet entitled to keep, because it has not incurred the costs the grant covers.\n\nDeferred inflows total $350,000 + $120,000 = $470,000. See [Property Taxes Collected in Advance](/bar/governmental-financial-statements/governmental-funds-financial-statements#property-taxes-collected-in-advance).",
+      "followups": [
+        "What entry records the early tax payments?",
+        "When does the grant advance become revenue?",
+        "Is the $120,000 also deferred government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00859.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cash for the Year 3 levy, $350,000.** Property taxes are revenue of the year for which they are levied, so this is not Year 2 revenue. Nothing is owed back, so it is not a liability. Deferred inflow.\n2. **Year 2 taxes due within 60 days, $500,000.** Available, so Year 2 revenue. Not deferred.\n3. **Year 2 taxes due later in Year 3, $120,000.** Not available. Deferred inflow (unavailable revenue).\n4. **Grant advance, $80,000.** The eligibility requirement is not met, so it is a liability (unearned revenue). Not deferred.\n5. **Add the deferred inflows.** $350,000 + $120,000 = $470,000.\n\nThe answer is $470,000.\n\nOn the exam, ask of every receipt: could the government have to give it back? If yes, it is a liability. If no, but it belongs to a later period, it is a deferred inflow.",
+      "followups": [
+        "Where does the $80,000 appear on the balance sheet?",
+        "How would the $350,000 appear in Year 3?",
+        "What entry defers the $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00859.mcq-explain-choices": 1,
+    "MCQ-BAR-00859.mcq-concept": 1,
+    "MCQ-BAR-00859.mcq-steps": 1
+  }
+}

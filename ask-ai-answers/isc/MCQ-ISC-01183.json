@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01183",
+  "hash": "f66866b2b823",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01183.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to inspect the update's change record and the connection's error logs. The service auditor investigates the nature and cause of every deviation, and management's explanation is itself evidence to corroborate, not a conclusion to accept.\n\n**Accept it, since the identity manager knows the system best.** Expertise does not change what kind of evidence an explanation is. The identity manager's account is inquiry, and inquiry alone does not establish the cause.\n\n**Obtain the explanation in a written representation from management.** A written representation is the same explanation on paper. It adds no evidence about what actually happened to the connection between the identity system and the HR system.\n\n**Inspect the update's change record and the connection's error logs.** This is the answer. The change record shows when the vendor update was installed, and the error logs show when the connection failed and when it recovered. Together they confirm, from the system's own records, both the cause and the window it covered, May 2 to May 6.\n\n**Test 15 more terminations and evaluate all 40 together.** Extending a sample estimates how often a control failed. It does not show why it failed. And if the update was the cause, it is a cause that touched every termination in the window, so more random items would add little.\n\nOnce the cause is confirmed, the next step follows from it: a system change that broke the connection for four days affected every termination recorded in those days, so the service auditor would examine all of them.",
+      "followups": [
+        "What causes of deviations does the service auditor look for?",
+        "How many terminations should be examined after confirming the cause?",
+        "Would this deviation be isolated or systematic?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01183.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first step in investigating a deviation: finding out what went wrong and why, with evidence.\n\n**The idea.** Two deviations can look alike and mean very different things. A late removal caused by a typo is a one-off; one caused by a broken connection may have hit every item for days. So before deciding what a deviation means, the service auditor pins down its cause, and it does not take anyone's word for it.\n\n**The rule.** The service auditor investigates the nature and cause of every deviation. A review done two days late differs from one never done. The cause might be human error, an absence with no backup assigned, a system change, or deliberate circumvention. Management's explanation is itself evidence to corroborate: if a manager says a file was kept on purpose, the service auditor inspects the document that authorized it.\n\n**Applied here.** The identity manager blames a vendor update installed on May 2 and repaired on May 6, a system change. That explanation is inquiry. The service auditor corroborates it with the system's own records: the change record for the update and the error logs for the connection to the HR system. If they confirm the cause and the dates, the service auditor knows which terminations were exposed and can examine all of them.\n\nSee [Nature and Cause](/isc/soc-engagements/evaluating-soc-2-controls#nature-and-cause).",
+      "followups": [
+        "What if the deviation was caused by deliberate circumvention?",
+        "How does a late review differ from a skipped one?",
+        "What happens after the cause is found to be systematic?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01183.mcq-explain-choices": 1,
+    "MCQ-ISC-01183.mcq-concept": 1
+  }
+}

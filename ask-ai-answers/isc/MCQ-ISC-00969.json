@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00969",
+  "hash": "f68767784ef8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00969.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is raising matching's capacity to 110 an hour. A process can handle no more than its bottleneck, the step with the lowest capacity, and here that is matching at 80 an hour. Only a change that raises the slowest step raises the output.\n\n**Raising capture's capacity to 300 an hour.** Capture already handles 150 an hour, more than matching. Doubling it adds nothing to the output, which stays at 80; it only lengthens the queue in front of matching.\n\n**Raising matching's capacity to 110 an hour.** This is the answer. With capture at 150, matching at 110, and approval at 100, the slowest step is now approval, so the process handles 100 an hour, up from 80 and enough for the 95 arriving at month-end. It does not reach 110, because once the bottleneck is relieved, the next slowest step becomes the limit.\n\n**Raising approval's capacity to 140 an hour.** Approval is not the bottleneck. With matching still at 80, the process still handles 80.\n\n**Shifting staff so approval falls to 75 and matching rises to 105.** This relieves matching but makes approval, at 75, the new slowest step, so the process falls from 80 to 75 an hour. The mistake is assuming that helping the bottleneck always helps the process, without checking the new limit.\n\n| Change | Capture | Matching | Approval | Process |\n|---|---:|---:|---:|---:|\n| None | 150 | 80 | 100 | 80 |\n| Capture to 300 | 300 | 80 | 100 | 80 |\n| Matching to 110 | 150 | 110 | 100 | 100 |\n| Approval to 140 | 150 | 80 | 140 | 80 |\n| Shift staff | 150 | 105 | 75 | 75 |",
+      "followups": [
+        "What happens to the queue in front of a bottleneck?",
+        "What would raise Bear's output above 100 an hour?",
+        "How is capacity different from cycle time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00969.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests capacity and the bottleneck. The idea: a process is a chain of steps in sequence, and work cannot leave it faster than it gets through the slowest step.\n\n- **Capacity** is how many items a step can handle in a period.\n- The step with the lowest capacity is the **bottleneck**, and the process as a whole can handle no more than its bottleneck.\n- Adding capacity anywhere else adds nothing to the output; it only lengthens the queue in front of the bottleneck.\n- Once the bottleneck is relieved, the next slowest step becomes the limit.\n\nApplied to Bear: capture handles 150 an hour, matching 80, and approval 100, so the process handles 80, below the 95 that arrive each hour at month-end. Faster capture or faster approval leaves the output at 80. Raising matching to 110 lifts the process, but only to 100, the next slowest step. Shifting staff from approval to matching shows why the last rule matters: matching rises to 105, but approval falls to 75 and becomes the bottleneck, so the process handles fewer invoices than before. On the exam, recompute every step's capacity after a change and take the lowest.\n\nSee [Cycle Time and Capacity](/isc/data-management/business-process-models#cycle-time-and-capacity).",
+      "followups": [
+        "How does a bottleneck show on a process diagram?",
+        "Why does adding staff elsewhere lengthen the queue?",
+        "How does relieving a bottleneck affect cycle time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00969.mcq-explain-choices": 1,
+    "MCQ-ISC-00969.mcq-concept": 1
+  }
+}

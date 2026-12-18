@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01130",
+  "hash": "220555d1307b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01130.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Panda Industries' statements under the accounting provisions of its franchise agreement. Accounting provisions in an agreement with a third party other than a regulator form a contractual basis, and a report on contractual-basis statements must include an alert restricting its use.\n\n**Kodiak Partners' statements on the basis used for its partnership tax return.** The basis used for the tax return is the tax basis. Its report includes a Basis of Accounting paragraph but no restricted-use alert.\n\n**Sloth Bear Advisors' statements of cash receipts and disbursements, given to its bank.** Statements of cash receipts and disbursements are on the cash basis, which needs no restricted-use alert, even when a bank receives them. Who receives the statements does not decide the alert.\n\n**Grizzly Mutual's statutory statements, distributed to the public as general-purpose statements.** Statutory statements are on a regulatory basis, which normally takes an alert, but not when the statements are intended for general use. Then the report gives an opinion on GAAP, usually adverse, and a separate opinion on the statutory basis, and an alert is not appropriate.\n\n**Panda Industries' statements under the accounting provisions of its franchise agreement.** This is the answer. A franchisor is a party to an agreement, not a regulator, so the basis is contractual. The report must restrict its use to the specified parties, such as Panda's management and the franchisor, because the provisions are written for the parties to the contract.\n\nNone of the choices names its framework outright, so the first step is to translate each one: tax basis, cash basis, regulatory basis intended for general use, and contractual basis.",
+      "followups": [
+        "What would the alert in Panda's report say?",
+        "Does Panda's report also describe the statements' purpose?",
+        "Who controls who receives a restricted-use report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01130.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an auditor's report on special-purpose statements must restrict its use.\n\nSome frameworks are written for particular readers. A contract's accounting provisions are written for the parties to the contract, and a regulator's rules for the regulator. Statements on those bases are meaningful mainly to those readers, so the report includes an alert, in an other-matter paragraph usually headed \"Restriction on Use,\" stating that the report is intended solely for the information and use of the specified parties and is not intended to be and should not be used by anyone else.\n\n| Framework | Restricted-use alert? |\n|---|---|\n| Cash basis | No |\n| Tax basis | No |\n| Other basis | No |\n| Regulatory basis | Yes, unless the statements are intended for general use |\n| Contractual basis | Yes |\n\nThe auditor is not responsible for controlling who actually receives a restricted-use report; the alert tells readers who it was written for.\n\nApplied to the four reports: Kodiak's statements are on the tax basis and Sloth Bear's on the cash basis, so neither needs an alert, whoever receives them. Grizzly Mutual's statutory statements are intended for general use, so an alert is not appropriate. Panda's statements follow the accounting provisions of a franchise agreement, a contractual basis, so its report must include the alert. See [When the Report Restricts Its Use](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#when-the-report-restricts-its-use).",
+      "followups": [
+        "Where in the report does the alert appear?",
+        "Why doesn't a tax-basis report need an alert?",
+        "Must Panda's statements describe its contract interpretations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01130.mcq-explain-choices": 1,
+    "MCQ-AUD-01130.mcq-concept": 1,
+    "MCQ-AUD-01130.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00324",
+  "hash": "c47a4bdb5186",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00324.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Its NPV is negative, and its IRR is below 10%.\" A profitability index of 0.92 means the inflows are worth $460,000 against a $500,000 outlay, so the NPV is $460,000 - $500,000 = -$40,000. Because the NPV is already negative at 10%, the rate that brings it to zero, the IRR, must be lower than 10%.\n\n**Its NPV is positive, and its IRR is above 10%.** This reads the profitability index as if any positive index meant a positive NPV. The dividing line is 1.0, not zero. An index of 0.92 means each dollar invested brings back only $0.92 in present value.\n\n**Its NPV is positive, but its IRR is below 10%.** The NPV is negative, not positive. And for a project with an outlay followed by inflows, these two results cannot go together: a positive NPV at 10% would mean the IRR is above 10%.\n\n**Its NPV is negative, but its IRR is above 10%.** The NPV is right, but the IRR is on the wrong side. For a project like this, raising the discount rate lowers the NPV. If the NPV is already negative at 10%, a higher rate would push it further below zero, so zero can only be reached at a rate below 10%.\n\n**Its NPV is negative, and its IRR is below 10%.** This is the answer. PI, NPV, and IRR all reject the project.\n\nThe 4.1-year payback period is there to distract. A project can pay back within its six-year life in raw cash and still fail to earn its required return.",
+      "followups": [
+        "How can a project pay back yet have negative NPV?",
+        "What PI would make the NPV exactly zero?",
+        "Would discounted payback occur within the six years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00324.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how three discounted measures, the profitability index, NPV, and IRR, tell the same accept-or-reject story for a project like this one, with an outlay followed by inflows.\n\nEach one compares the present value of the inflows with the outlay, in a different form:\n\n| Measure | Accept when | Polar's project |\n|---|---|---|\n| NPV = PV of inflows - outlay | Above $0 | $460,000 - $500,000 = -$40,000 |\n| PI = PV of inflows ÷ outlay | Above 1.0 | $460,000 ÷ $500,000 = 0.92 |\n| IRR = rate where NPV = $0 | Above the required return | Below 10% |\n\nThe first two are the same comparison: a PI below 1.0 is a negative NPV. The IRR follows from how NPV behaves. For a project whose outlay comes first and whose later cash flows are all positive, NPV falls as the discount rate rises. Polar's NPV is already below zero at 10%, so the only way to bring it up to zero is a lower rate. The IRR is below 10%.\n\nThat is why the measures agree here: all three reject the project. They can differ in ranking competing projects, but not on whether a single project like this one earns its required return.\n\nThe payback period, 4.1 years, does not discount, so it cannot overturn that conclusion. See [Profitability Index (PI)](/bar/business-analysis-prospective/investment-alternatives#profitability-index-pi).",
+      "followups": [
+        "Why does NPV fall as the discount rate rises?",
+        "When can cash flows produce more than one IRR?",
+        "When does PI rank projects better than NPV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00324.mcq-explain-choices": 1,
+    "MCQ-BAR-00324.mcq-concept": 1,
+    "MCQ-BAR-00324.mcq-remember": 1
+  }
+}

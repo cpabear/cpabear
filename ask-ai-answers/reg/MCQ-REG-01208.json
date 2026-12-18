@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01208",
+  "hash": "b762271291a1",
+  "answers": [
+    {
+      "id": "MCQ-REG-01208.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Dee's distribution. A distribution that does not pay qualified medical expenses is included in gross income and bears a 20% additional tax unless the account holder is 65 or older, disabled, or has died. Dee is the only one with a nonmedical distribution and no exception.\n\n**Amy, dependent son's dental bills.** Dental care is medical care, and an HSA can pay the qualified medical expenses of the account holder, his or her spouse, or dependents. Amy's distribution is excluded from gross income entirely, so there is no income and no additional tax.\n\n**Ben, disabled, car repair.** A car repair is not a medical expense, so Ben includes the distribution in gross income. Disability is one of the three exceptions to the additional tax, though, so he owes no 20% tax.\n\n**Cal, age 67, new roof.** The roof is not a medical expense either, so the distribution is income. Once the account holder reaches 65, a nonmedical distribution is still income, but the additional tax no longer applies.\n\n**Dee, age 58, family vacation.** This is the answer. The vacation is not a medical expense, Dee is under 65, she is not disabled, and she is living. Her distribution is included in gross income on Schedule 1 and also bears the 20% additional tax.\n\n| Account holder | Included in income? | 20% additional tax? |\n|---|---|---|\n| Amy | No | No |\n| Ben | Yes | No (disabled) |\n| Cal | Yes | No (65 or older) |\n| Dee | Yes | Yes |",
+      "followups": [
+        "How is the 20% additional tax on Dee's distribution reported?",
+        "What form sorts HSA distributions into medical and nonmedical?",
+        "Can Cal's HSA pay his wife's medical bills tax free?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01208.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an HSA distribution reported on Form 1099-SA is taxed, and when the additional tax applies.\n\nThe idea: an HSA is meant for medical costs. Money taken out for medical care comes out tax free. Money taken out for anything else is taxed as income, and before age 65 it also bears a penalty that discourages using the account as an ordinary savings account.\n\nThe rule: Form 1099-SA reports the total distributed without saying what it paid for. On Form 8889, the taxpayer excludes the part used for qualified medical expenses of the account holder, his or her spouse, or dependents. The rest is included in gross income on Schedule 1 and also bears a 20% additional tax unless the account holder is 65 or older, disabled, or has died. The reviewer's job is to match the receipts to the distribution.\n\nApplied to the four account holders: Amy's distribution paid her dependent son's dental bills, a qualified medical expense, so it is excluded. Ben's car repair and Cal's roof are not medical expenses, so both distributions are income, but Ben is disabled and Cal is over 65, so neither owes the additional tax. Dee's vacation is not a medical expense, and she meets none of the exceptions, so her distribution is income and bears the 20% additional tax.\n\nSee [HSA Distributions on Form 1099-SA](/reg/taxation-of-individuals/how-to-review-form-1040#hsa-distributions-on-form-1099-sa).",
+      "followups": [
+        "What if Dee turns 65 before her next distribution?",
+        "How does the IRA additional tax rate differ from the HSA's?",
+        "Can expenses paid from an HSA also be deducted on Schedule A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01208.mcq-explain-choices": 1,
+    "MCQ-REG-01208.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00378",
+  "hash": "26c4ad36b9ad",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00378.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Under §706(d), a new partner shares only in results after joining, so with an interim closing Blake's 25% applies to the $60,000 lost from July 1 on.\n\n**$15,000.** This is the answer. Grizzly's results are split at July 1. Blake had no interest in the $180,000 lost before he joined, and his share of the $60,000 lost afterward is 25% × $60,000 = $15,000.\n\n**$30,000.** This splits the year's loss evenly between the two halves: 25% × $240,000 / 2 = $30,000. That is roughly what proration by day would give, but Grizzly uses an interim closing, which looks at actual results. Most of Grizzly's loss came before July, so Blake's real share is smaller.\n\n**$45,000.** This is 25% × $180,000, Blake's percentage of the loss from before he joined. He had no interest in Grizzly from January through June, so none of that loss can be his.\n\n**$60,000.** This follows the amended agreement and gives Blake 25% × $240,000 for the whole year. An allocation of loss incurred before a partner joined is a retroactive allocation, and it is not respected for tax purposes, even though the partners agreed to it.\n\nBlake's $100,000 contribution sets his outside basis, which is more than enough to absorb a $15,000 loss, so the basis limit does not change the answer.",
+      "followups": [
+        "Why can't partners agree to a retroactive allocation?",
+        "What would proration by day give Blake?",
+        "Who is allocated the $180,000 lost before July 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00378.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests §706(d), which keeps a partner who joins during the year from sharing in results from before joining.\n\nEach partner's share of the year's items must reflect the partner's varying interest during the year. A partnership does that with an interim closing of the books or, if the partners agree, proration by day. Either way, a new partner shares only in income and loss after joining.\n\nThe rule keeps a partnership from handing a late-joining partner a share of losses incurred before the partner had any stake. An agreement that does that is a **retroactive allocation**, and it is not respected for tax purposes, even when every partner signs on.\n\n| Grizzly's 2026 loss | Total | Blake's 25% |\n|---|---:|---:|\n| January 1 through June 30 (before Blake) | $180,000 | $0 |\n| July 1 through December 31 (after Blake) | 60,000 | 15,000 |\n| Year | $240,000 | $15,000 |\n\nThe amended agreement's 25% of $240,000, $60,000, gives way to the statute, and Blake's share is $15,000. See [A New Partner's Share of the Year](/tcp/entity-tax-compliance/partnerships#a-new-partners-share-of-the-year).",
+      "followups": [
+        "Does §706(d) apply to a partner admitted for services?",
+        "How does the interim closing method work for a sale?",
+        "What is Blake's outside basis at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00378.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method.** Grizzly allocates by an interim closing, so its year is split at Blake's July 1 entry date.\n2. **Set aside the loss before he joined.** $180,000, January through June, goes to the existing partners.\n3. **Find the loss after he joined.** $60,000, July through December.\n4. **Apply Blake's share to that part only.** 25% × $60,000 = $15,000.\n5. **Disregard the agreement's full-year allocation.** Giving Blake 25% of $240,000 would be a retroactive allocation, which §706(d) does not respect.\n6. **Check against basis.** His $100,000 contribution covers the $15,000 loss.\n\nAnswer: $15,000.\n\nWhen a partner joins mid-year, mark the entry date on the year first. Only the slice after it carries the new partner's percentage.",
+      "followups": [
+        "What if Blake had joined on October 1?",
+        "What would the existing partners' total share be?",
+        "What if Grizzly had $60,000 of income after July 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00378.mcq-explain-choices": 1,
+    "MCQ-TCP-00378.mcq-concept": 1,
+    "MCQ-TCP-00378.mcq-steps": 1
+  }
+}

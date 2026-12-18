@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00125",
+  "hash": "3d5c907988a7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00125.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is one nonpassive activity, because Shea's 515 hours exceed 500. Once two businesses are properly grouped, they are one activity, and Shea's hours in both count together.\n\n**Two passive activities, because Shea works 500 hours or less in each.** This tests each bakery separately. Shea has grouped them as one activity, with the required disclosure, so the material participation tests apply to the combined activity.\n\n**Two nonpassive activities, under the significant participation test.** Grouped, the bakeries are one activity, not two. Even tested separately they would fail test 4: the 95-hour bakery is not a significant participation activity, which needs more than 100 hours, and 420 hours alone is not more than 500.\n\n**One passive activity, because the employees work more hours than Shea.** Other people's hours matter only under the tests that compare the owner's participation with theirs, such as test 3. Under test 1, more than 500 hours is enough on its own.\n\n**One nonpassive activity, because Shea's 515 hours exceed 500.** This is the answer. The bakeries share a manager, suppliers, and a payroll system, have common ownership, and sit in the same town, so they form an appropriate economic unit under Reg. §1.469-4. Combined, Shea works 420 + 95 = 515 hours, which meets test 1.",
+      "followups": [
+        "What if Shea worked only 400 hours in the first bakery?",
+        "Can Shea undo the grouping next year?",
+        "Could Shea group a rental building with the bakeries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00125.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests grouping, which decides what counts as one activity before the material participation tests are applied.\n\nThe tests run activity by activity, so where the boundary is drawn matters. Two related businesses tested apart may each fall short, while the same hours counted together may clear a test easily.\n\nThe rule, from Reg. §1.469-4: a taxpayer may treat two or more trade or business activities as a single activity if together they form an appropriate economic unit for measuring gain or loss. The factors are similarities and differences in the types of business, common control, common ownership, geographic location, and interdependencies such as shared customers, employees, suppliers, or accounting. A new grouping must be disclosed on the return and generally kept in later years.\n\n| Tested as | Shea's hours | Meets test 1? |\n|---|---:|---|\n| First bakery alone | 420 | No |\n| Second bakery alone | 95 | No |\n| One grouped activity | 515 | Yes |\n\nTwo bakeries in one town with a shared manager, suppliers, and payroll fit the appropriate economic unit factors, and Shea disclosed the grouping. The combined 515 hours exceed 500, so the one activity is nonpassive under test 1, and the employees' greater hours do not matter for that test. See [Grouping Activities](/tcp/passive-activity-and-at-risk-loss-limitations/#grouping-activities).",
+      "followups": [
+        "What if the bakeries were in different states?",
+        "When can a grouping be changed in a later year?",
+        "How did grouping help Blair in the chapter's example?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00125.mcq-explain-choices": 1,
+    "MCQ-TCP-00125.mcq-concept": 1,
+    "MCQ-TCP-00125.mcq-remember": 1
+  }
+}

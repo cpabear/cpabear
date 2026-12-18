@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01481",
+  "hash": "d49cf2a19f51",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01481.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. Year 1 expense for the system is the costs that are never capitalized plus six months of amortization on the costs that are.\n\n**$120,000.** This correctly expenses the feasibility study ($60,000), the training ($40,000), and the maintenance ($20,000), but it stops there. The $480,000 capitalized starts amortizing on July 1, when the system was ready for its intended use, so Year 1 also carries $480,000 ÷ 4 × 6/12 = $60,000 of amortization.\n\n**$127,500.** This capitalizes the $60,000 feasibility study, giving a $540,000 asset and $67,500 of amortization, plus $60,000 of training and maintenance. A feasibility study and vendor evaluation are preliminary project stage work, which is expensed.\n\n**$145,000.** This capitalizes the $40,000 of training because it happened in June, before go-live. That gives a $520,000 asset and $65,000 of amortization, plus $80,000 for the feasibility study and maintenance. Training is always expensed, even during the application development stage.\n\n**$180,000.** This is the answer: $120,000 of costs expensed as incurred plus $60,000 of amortization.\n\n| Cost | Treatment | Year 1 expense |\n|---|---|---:|\n| Feasibility study, $60,000 | Expensed | $60,000 |\n| Consultant, salaries, and testing, $480,000 | Capitalized | $60,000 of amortization |\n| Training, $40,000 | Expensed | $40,000 |\n| Maintenance, $20,000 | Expensed | $20,000 |\n| Total | | $180,000 |",
+      "followups": [
+        "What journal entry records Kodiak's Year 1 costs?",
+        "When would amortization start if go-live were delayed?",
+        "Would interest on project borrowings be capitalized here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01481.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the full internal-use model on one project: sort the costs by stage and type, capitalize the qualifying ones, and amortize from the ready date. The income statement then shows two kinds of expense: costs that were never capitalized, and amortization of those that were.\n\nThe rules:\n\n- Preliminary project costs, such as feasibility studies and vendor evaluation, are expensed.\n- During application development, external direct costs (the consultant), direct payroll (the programmers' salaries), and interest are capitalized. Testing before go-live is part of this stage.\n- Training is always expensed, and maintenance after launch is post-implementation work, also expensed.\n- Amortization begins when the software is ready for its intended use, on a straight-line basis over its useful life.\n\nFor Kodiak, the consultant, salaries, and testing are capitalized: $280,000 + $120,000 + $80,000 = $480,000. The feasibility study, training, and maintenance, $120,000 in all, are expensed when incurred. The system was ready on July 1, so Year 1 amortization is $480,000 ÷ 4 × 6/12 = $60,000. Total Year 1 expense is $180,000.\n\nThe chapter works through the same kind of project, with its journal entry, in [Example: Bear Co. Builds an ERP System](/bar/technical-accounting-assets-and-revenue/internally-developed-software#example-bear-co-builds-an-erp-system).",
+      "followups": [
+        "Is testing after go-live capitalized too?",
+        "Where does the amortization appear on the income statement?",
+        "What if the consultant also trained Kodiak's staff?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01481.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs by stage and type.** Feasibility study (January): preliminary, expensed. Consultant, programmers' salaries, and testing (February through June): application development, capitalized. Training: always expensed. Maintenance after go-live: post-implementation, expensed.\n2. **Total the capitalized cost.** $280,000 + $120,000 + $80,000 = $480,000.\n3. **Total the costs expensed as incurred.** $60,000 + $40,000 + $20,000 = $120,000.\n4. **Compute Year 1 amortization.** Ready for intended use July 1, so six months: $480,000 ÷ 4 × 6/12 = $60,000.\n5. **Add the two kinds of expense.** $120,000 + $60,000 = $180,000.\n\nTotal Year 1 expense is $180,000. On the exam, when a question asks for total expense, remember that amortization of the capitalized costs is part of it.",
+      "followups": [
+        "What is the system's carrying amount at December 31, Year 1?",
+        "How would a September 1 ready date change the answer?",
+        "What if the system were built in separate modules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01481.mcq-explain-choices": 1,
+    "MCQ-BAR-01481.mcq-concept": 1,
+    "MCQ-BAR-01481.mcq-steps": 1
+  }
+}

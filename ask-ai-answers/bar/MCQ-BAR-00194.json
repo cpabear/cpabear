@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00194",
+  "hash": "0e1b677a1c95",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00194.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000. Start with Year 2's annual forecast, spread it evenly over the quarters, then apply the third quarter's index: $4,000,000 × 1.20 = $4,800,000; $4,800,000 ÷ 4 = $1,200,000; $1,200,000 × 1.25 = $1,500,000.\n\n**$960,000.** This divides the average quarter by the index, $1,200,000 ÷ 1.25, which deseasonalizes. Dividing removes a seasonal effect from actual results; to forecast a season's sales, multiply the average quarter by the index.\n\n**$1,200,000.** This is the average quarter, $4,800,000 ÷ 4, with no seasonal adjustment. An index of 1.25 means the third quarter typically runs 25% above an average quarter.\n\n**$1,250,000.** This applies the index to Year 1's average quarter: $4,000,000 ÷ 4 = $1,000,000, and $1,000,000 × 1.25 = $1,250,000. It leaves out the 20% growth; the forecast starts from Year 2's projected sales.\n\n**$1,500,000.** This is the answer. As a check, the four quarters' forecasts, $900,000, $1,020,000, $1,500,000, and $1,380,000, add back to $4,800,000, because the indexes sum to 4.00.",
+      "followups": [
+        "What would the first-quarter forecast be?",
+        "Why do the quarterly indexes add up to 4.00?",
+        "How would I deseasonalize actual third-quarter sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00194.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests seasonal indexes. A trend forecast gives the level of a year's sales, but not how they fall across the seasons. A seasonal index compares each period with an average period: 1.25 means the quarter typically runs 25% above an average quarter, and 0.75 means 25% below. Quarterly indexes average 1.00, so they add to 4.00.\n\nThe index works in two directions:\n\n| Purpose | Computation |\n|---|---|\n| Seasonalize an annual forecast | (Annual forecast ÷ 4) × index |\n| Deseasonalize actual results | Actual results ÷ index |\n\nBear is forecasting a quarter, so it seasonalizes. Each quarter's forecast is the average quarter, $4,800,000 ÷ 4 = $1,200,000, times its index:\n\n| Quarter | Index | Forecast |\n|---|--:|--:|\n| First | 0.75 | $900,000 |\n| Second | 0.85 | 1,020,000 |\n| Third | 1.25 | 1,500,000 |\n| Fourth | 1.15 | 1,380,000 |\n| Total | 4.00 | $4,800,000 |\n\nThe seasons move sales between quarters, but the year's total stays at the $4,800,000 trend forecast. The third quarter is $1,500,000. See [Seasonal Indexes](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#seasonal-indexes).",
+      "followups": [
+        "What if third-quarter actual sales were $1,425,000?",
+        "Can monthly seasonal indexes be used the same way?",
+        "Where does the 20% growth rate come from?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00194.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Project Year 2 sales.** $4,000,000 × 1.20 = $4,800,000.\n2. **Find the average quarter.** $4,800,000 ÷ 4 = $1,200,000.\n3. **Apply the third-quarter index.** $1,200,000 × 1.25 = $1,500,000.\n4. **Check the direction.** The index is above 1.00, so the third quarter should come out above the average quarter, and $1,500,000 does.\n\nThe answer is $1,500,000.\n\nOn the exam, multiply by the index to forecast a season and divide by it to strip a season out of actual results. If the forecast for a busy quarter comes out below average, the division went the wrong way.",
+      "followups": [
+        "What if growth were 10% instead of 20%?",
+        "Why multiply by the index rather than divide?",
+        "Which quarter would have the lowest forecast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00194.mcq-explain-choices": 1,
+    "MCQ-BAR-00194.mcq-concept": 1,
+    "MCQ-BAR-00194.mcq-steps": 1
+  }
+}

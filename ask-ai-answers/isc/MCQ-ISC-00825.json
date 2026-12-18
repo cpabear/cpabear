@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00825",
+  "hash": "5a85e5f48e57",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00825.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is broad network access. NIST uses that characteristic for a service reached over the network from many kinds of devices, such as laptops, tablets, and phones, which is how Kodiak's employees use the expense application.\n\n**Broad network access.** This is the answer. Employees submit expense reports from laptops at the office, tablets on sales calls, and phones while traveling, all over the internet through a browser or the provider's app. One service reached from many kinds of devices over the network is broad network access.\n\n**On-demand self-service.** This means the customer sets up computing resources itself, as needed, without asking anyone at the provider. The facts say nothing about how Kodiak set up the service; they describe how employees reach it.\n\n**Measured service.** Measured service means use is metered so that it can be monitored, controlled, reported, and billed. Kodiak's invoice based on the number of reports processed shows it, but the question asks about access from many devices, not billing. The mistake is answering about the wrong fact in the stem.\n\n**Rapid elasticity.** Rapid elasticity is capacity scaling out and back in quickly, often automatically, to match demand. Reaching the service from different devices does not change its capacity.\n\n| Characteristic | What it means |\n|---|---|\n| On-demand self-service | The customer sets up resources itself |\n| Broad network access | Reached over the network from many kinds of devices |\n| Resource pooling | Many customers served from a shared pool |\n| Rapid elasticity | Capacity scales out and back in with demand |\n| Measured service | Use is metered and billed |",
+      "followups": [
+        "What is an example of resource pooling?",
+        "How does rapid elasticity differ from resource pooling?",
+        "Does access from personal phones raise security risks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00825.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests NIST's five essential characteristics of cloud computing. Cloud computing delivers processing power, storage, databases, networking, and software over the internet, on demand, usually with the customer paying for what it uses. NIST's widely used definition sums up what makes a service a cloud service in five characteristics:\n\n1. **On-demand self-service:** the customer sets up resources itself, as needed, without asking anyone at the provider.\n2. **Broad network access:** the service is reached over the network from many kinds of devices, such as laptops, tablets, and phones.\n3. **Resource pooling:** the provider serves many customers from a shared pool, assigning and reassigning resources as demand changes.\n4. **Rapid elasticity:** capacity scales out and back in quickly, often automatically.\n5. **Measured service:** use is metered, so it can be monitored, controlled, reported, and billed.\n\nExam questions often describe a scenario with more than one characteristic in it and ask about one. Here two show up. Employees reaching the application from office laptops, tablets on sales calls, and phones while traveling is broad network access, which is what the question asks about. The invoice based on reports processed is measured service, which it does not ask about. Read the last sentence of the stem first, then match the fact it points to.\n\nSee [Cloud Computing](/isc/information-systems/it-infrastructure#cloud-computing).",
+      "followups": [
+        "Which characteristic shows when servers scale up for holidays?",
+        "What does on-demand self-service look like in practice?",
+        "Why do some controls move to the provider in the cloud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00825.mcq-explain-choices": 1,
+    "MCQ-ISC-00825.mcq-concept": 1
+  }
+}

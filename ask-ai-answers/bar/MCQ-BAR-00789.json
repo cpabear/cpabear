@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00789",
+  "hash": "38863be08565",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00789.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Separately, as a segment of continuing significance.\" A segment that was reportable in the immediately preceding period stays separate, even after it falls below all the thresholds, if management judges it to be of continuing significance.\n\n**In all other, since it meets none of the 10% tests.** This applies the tests as if each year stood alone. ASC 280 looks back one period: Marine was reportable in Year 1, and management judges it to be of continuing significance, so it is still reported separately.\n\n**In all other, with Year 1 restated to put it there too.** Restatement runs the other way. Prior periods are restated to show a newly reportable segment separately. Nothing moves a segment of continuing significance into all other, and nothing calls for restating Year 1 here.\n\n**Separately, only if it is needed to reach the 75% level.** The 75% test is one way a small segment becomes reportable, but not the only one. Bear's other reportable segments already have 92% of consolidated revenue, so the 75% test adds nothing, and Marine stays separate because of its continuing significance.\n\n**Separately, as a segment of continuing significance.** This is the answer. Both conditions are met: Marine was reportable in Year 1, the immediately preceding period, and management expects it to recover in Year 3 and judges it to be of continuing significance. Reporting it separately keeps Bear's Year 1 and Year 2 segment information comparable.",
+      "followups": [
+        "What if Marine had not been reportable in Year 1?",
+        "What if management expected Marine to stay small?",
+        "Would Bear restate Marine's Year 1 data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00789.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a reportable segment falls below the thresholds.\n\nThe idea: the 10% tests are applied every year, so a segment can cross a threshold in either direction. If segments moved in and out of the note with every dip, the years presented would not be comparable. ASC 280 smooths this out so readers can follow a segment from one year to the next.\n\nThe rule covers three kinds of change:\n\n| Change | Treatment |\n|---|---|\n| A segment drops below the thresholds | If it was reportable in the immediately preceding period and management judges it to be of continuing significance, keep reporting it separately |\n| A segment newly meets a threshold | Restate the prior-period segment data to show it separately, unless impracticable |\n| The company reorganizes | Recast earlier periods to the new structure, unless impracticable, and disclose whether it did |\n\nMarine falls in the first row. A strike pushed it below every test in Year 2, but it was reportable in Year 1, and management expects it to recover and judges it to be of continuing significance. The 75% test, already met at 92%, does not remove a segment kept for its continuing significance.\n\nSo Bear reports Marine separately in Year 2, which is why the answer is \"Separately, as a segment of continuing significance.\" See [Changes in Reportable Segments](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#changes-in-reportable-segments).",
+      "followups": [
+        "What does impracticable mean for restating segment data?",
+        "How is a newly reportable segment shown for earlier years?",
+        "Could management report Marine separately for usefulness instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00789.mcq-explain-choices": 1,
+    "MCQ-BAR-00789.mcq-concept": 1,
+    "MCQ-BAR-00789.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00396",
+  "hash": "31184f112b77",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00396.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 580 units. Daily usage is 15,000 ÷ 250 = 60 units, so the reorder point is 60 × 8 + 100 = 580 units.\n\n**429 units.** This spreads annual usage over 365 days: 15,000 ÷ 365 = 41.1 units a day, × 8 = 329, + 100 = 429. Polar uses the part only on its 250 working days, and the lead time is in working days, so daily usage is 60.\n\n**480 units.** This is normal usage during the lead time, 60 × 8. It leaves out the 100 units of safety stock held against higher-than-normal demand.\n\n**580 units.** This is the answer. When inventory falls to 580 units, Polar orders. In the 8 working days before the order arrives, it expects to use 480, leaving the 100 units of safety stock as a cushion.\n\n**1,600 units.** This is the most inventory Polar expects to hold, just after an order arrives: the 1,500-unit order plus the 100 units of safety stock. The reorder point depends on usage during the lead time, not on the order size.\n\nThe 1,500-unit EOQ is there to distract. It sets how much to order, not when.",
+      "followups": [
+        "Why use working days instead of 365?",
+        "What is Polar's average inventory with safety stock?",
+        "How does Polar decide how much safety stock to hold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00396.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between when to order and how much to order.\n\nTwo numbers run an inventory system. The economic order quantity sets how much to order. The reorder point sets when: it is the inventory level at which the next order must go out so that the goods arrive before the shelves run bare.\n\n$$\\text{Reorder point} = \\text{Daily usage} \\times \\text{Lead time in days} + \\text{Safety stock}$$\n\nDaily usage and lead time must be counted in the same kind of day. Polar uses the part evenly over 250 working days, and the supplier's lead time is 8 working days, so:\n\n| Item | Polar |\n|---|---:|\n| Daily usage (15,000 ÷ 250) | 60 units |\n| Usage during the lead time (60 × 8) | 480 units |\n| Safety stock | 100 units |\n| Reorder point | 580 units |\n\nAt 580 units Polar orders 1,500 more. It expects to use 480 while it waits, so the 100 units of safety stock remain when the order arrives, unless demand runs high. The order then lifts inventory to about 1,600 units, the top of the cycle. The 1,500-unit EOQ plays no part in the reorder point. See [Reorder Point and Safety Stock](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#reorder-point-and-safety-stock).",
+      "followups": [
+        "What if the lead time doubled to 16 days?",
+        "How do I choose the right level of safety stock?",
+        "How many orders will Polar place each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00396.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Daily usage.** The part is used evenly over 250 working days: 15,000 ÷ 250 = 60 units a day.\n2. **Lead-time usage.** The lead time is 8 working days: 60 × 8 = 480 units.\n3. **Add safety stock.** 480 + 100 = 580 units.\n4. **Set aside the EOQ.** The 1,500-unit order size decides how much to order, not when.\n\nThe answer is 580 units.\n\nOn the exam, match the days used for daily usage to the days used for the lead time: working days with working days, calendar days with calendar days.",
+      "followups": [
+        "What if daily usage rose to 75 units?",
+        "Where does safety stock show up in holding cost?",
+        "Why doesn't the order size affect the reorder point?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00396.mcq-explain-choices": 1,
+    "MCQ-BAR-00396.mcq-concept": 1,
+    "MCQ-BAR-00396.mcq-steps": 1
+  }
+}

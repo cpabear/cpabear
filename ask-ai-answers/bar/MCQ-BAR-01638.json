@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01638",
+  "hash": "c20f8c57b634",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01638.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the annual profit, asset, and significant expense disclosures. The expanded segment requirements brought interim segment reporting up to the annual level: all annual disclosures about segment profit or loss and assets, plus the significant expenses and other segment items, appear in interim periods too.\n\n**None, since segment information is annual only.** ASC 280 applies to interim statements as well as annual ones; public entities report segment information in both. A 10-Q with no segment information would not comply.\n\n**Segment profit and assets only, with significant expenses left for the 10-K.** This treats the significant expense disclosures as annual only. They apply annually and in interim periods, so Grizzly's quarterly statements show each segment's cost of sales and employee compensation as well.\n\n**Significant expenses only, without the profit and asset disclosures.** This gets the new disclosures right but drops the rest. The expanded requirements add to the interim disclosures rather than replacing anything, and all the annual disclosures about segment profit or loss and assets are now required each quarter.\n\n**The annual profit, asset, and significant expense disclosures.** This is the answer. For each of its three reportable segments, Grizzly's first-quarter 10-Q includes its measure of segment profit or loss, the significant expenses regularly provided to the CODM (cost of sales and employee compensation), other segment items, and the other annual disclosures about profit or loss and assets.",
+      "followups": [
+        "What are other segment items?",
+        "Must a single-segment company give these disclosures?",
+        "What must be disclosed about the CODM?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01638.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the interim reach of the expanded segment disclosures (ASU 2023-07). The update's main aim was to let investors see each segment's major expenses, and it also brought interim segment reporting up to the annual level.\n\nThe main changes:\n\n- **Significant segment expenses:** the expense categories and amounts regularly provided to the CODM and included in segment profit or loss.\n- **Other segment items:** the difference between revenue less those expenses and segment profit or loss, with a qualitative description.\n- **Interim reporting:** all the annual disclosures about segment profit or loss and assets are now required in interim periods, and the significant expense and other segment item disclosures apply annually and in interim periods.\n- **The CODM's title and position,** and how the CODM uses the reported measures.\n- **Single-segment entities** provide all the disclosures.\n\nThe 10% tests, the 75% test, and the aggregation criteria did not change.\n\nGrizzly's CODM receives cost of sales and employee compensation for each segment every month, and Grizzly already discloses them annually as significant segment expenses. In its first-quarter 10-Q, it discloses the same things for the quarter: each segment's measure of profit or loss, those significant expenses, other segment items, and the other annual disclosures about profit or loss and assets.\n\nSee [Updated Requirements (ASU 2023-07)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#updated-requirements-asu-2023-07).",
+      "followups": [
+        "How are other segment items calculated?",
+        "Can a company report more than one profit measure?",
+        "Which expenses count as significant segment expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01638.mcq-explain-choices": 1,
+    "MCQ-BAR-01638.mcq-concept": 1
+  }
+}

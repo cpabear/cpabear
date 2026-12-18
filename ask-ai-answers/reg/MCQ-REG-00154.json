@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00154",
+  "hash": "2c893151007b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00154.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. The proceeds of a commercially reasonable sale pay, in order, the expenses of repossession and sale, the secured debt, and any junior secured party that sent a signed demand before distribution. Grizzly gets what is left: $60,000 - $3,000 - $45,000 - $8,000 = $4,000.\n\n**$4,000.** This is the answer. Polar Bank first takes its $3,000 of expenses, then its $45,000 loan, leaving $12,000. Kodiak sent a signed demand before the proceeds were distributed, so its $8,000 junior claim is paid next, and Grizzly receives the $4,000 surplus.\n\n**$7,000.** This leaves out the $3,000 of repossession and sale expenses: $60,000 - $45,000 - $8,000 = $7,000. Those expenses come out of the proceeds first, before the secured debt.\n\n**$12,000.** This leaves out Kodiak's $8,000: $60,000 - $3,000 - $45,000 = $12,000. A junior secured party is paid before the debtor gets a surplus if it sends a signed demand before the proceeds are distributed, and Kodiak did.\n\n**$15,000.** This subtracts only Polar Bank's loan: $60,000 - $45,000 = $15,000. Both the expenses of the sale and Kodiak's junior interest come ahead of the debtor.\n\nThe peaceful repossession and the commercially reasonable auction show the sale was proper, so the proceeds are simply applied in the usual order.",
+      "followups": [
+        "What if Kodiak had not sent a demand?",
+        "What if the sale brought only $40,000?",
+        "Could Grizzly have redeemed the equipment before the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00154.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a secured party does with collateral after a default, and who shares the money from its sale.\n\nAfter a default, the secured party may repossess the collateral without going to court if it can do so without a breach of the peace. It may then sell it in a commercially reasonable manner after giving the debtor reasonable notice. The proceeds are applied in a fixed order:\n\n1. The reasonable expenses of repossessing and selling the collateral\n2. The debt secured by the interest under which the collateral was sold\n3. Any junior secured party that sends a signed demand for payment before the proceeds are distributed\n4. The debtor, who receives any surplus (or owes any deficiency if the proceeds fall short)\n\nApply the order to the $60,000 auction:\n\n| Step | Paid | Left |\n|---|---:|---:|\n| Expenses of repossession and sale | $3,000 | $57,000 |\n| Polar Bank's loan | $45,000 | $12,000 |\n| Kodiak's junior interest, after its signed demand | $8,000 | $4,000 |\n| Grizzly, the debtor | $4,000 | $0 |\n\nKodiak's signed demand before distribution is what puts it ahead of Grizzly. Without it, Kodiak would not share in these proceeds, and Grizzly would receive $12,000. That is why Grizzly receives $4,000. See [Default](/reg/business-law/debtor-creditor-relationships#default).",
+      "followups": [
+        "What does commercially reasonable mean for a sale?",
+        "Could Polar Bank keep the equipment instead of selling it?",
+        "What does the debtor owe if proceeds fall short?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00154.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the proceeds.** The auction brought $60,000.\n2. **Pay the expenses first.** $60,000 - $3,000 = $57,000.\n3. **Pay the debt under which the collateral was sold.** That is Polar Bank's $45,000 loan: $57,000 - $45,000 = $12,000.\n4. **Check for a junior secured party.** Kodiak sent a signed demand before the proceeds were distributed, so its $8,000 is paid next: $12,000 - $8,000 = $4,000.\n5. **Give the debtor the surplus.** Grizzly receives the $4,000 left.\n\nThe answer is $4,000.\n\nOn the exam, write the four layers in order (expenses, the secured debt, a junior party that demanded payment, the debtor) and subtract down. Each wrong choice skips a layer: $7,000 skips the expenses, $12,000 skips Kodiak, and $15,000 skips both.",
+      "followups": [
+        "What if the auction brought only $50,000?",
+        "Would Grizzly owe a deficiency at a lower price?",
+        "Does Kodiak get paid without a signed demand?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00154.mcq-explain-choices": 1,
+    "MCQ-REG-00154.mcq-concept": 1,
+    "MCQ-REG-00154.mcq-steps": 1
+  }
+}

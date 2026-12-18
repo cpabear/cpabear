@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00185",
+  "hash": "ffcc8bf3a42d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00185.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,800. Bruin is a tax-exempt employer, so its credit is 35% of the premiums it pays: 35% × $48,000 = $16,800.\n\n**$16,800.** This is the answer. Bruin qualifies: it has 8 full-time equivalent employees, fewer than 25, with low average wages, and it pays $48,000 of $80,000, or 60%, of the premiums for SHOP coverage, which meets the at-least-half requirement. The credit uses the tax-exempt rate and Bruin's own contributions: 35% × $48,000 = $16,800.\n\n**$24,000.** This uses the 50% rate for taxable employers: 50% × $48,000 = $24,000. A tax-exempt employer's credit is limited to 35% of its premium contributions.\n\n**$28,000.** This applies the right 35% rate to the wrong base, the total premiums: 35% × $80,000 = $28,000. The credit is based only on the premiums the employer pays, not the $32,000 its employees pay.\n\n**$40,000.** This applies the taxable employers' 50% rate to the total premiums: 50% × $80,000 = $40,000. Both the rate and the base are wrong for Bruin.",
+      "followups": [
+        "What if Bruin paid only 40% of the premiums?",
+        "How many years can Bruin claim this credit?",
+        "What if Bruin had 16 full-time equivalents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00185.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the small business health care credit, which helps small, low-wage employers pay for their employees' health coverage.\n\nThe idea: the Affordable Care Act rewards a small employer for paying a meaningful share of its employees' premiums. The rule has three eligibility conditions, two rates, one base, and a time limit:\n\n| Part of the rule | Requirement |\n|---|---|\n| Size | Fewer than 25 full-time equivalent employees |\n| Wages | Low average wages |\n| Contribution | Pays at least half of employees' premiums for coverage bought through SHOP |\n| Rate | Up to 50% for a taxable employer; up to 35% for a tax-exempt employer |\n| Base | The premiums the employer pays, not the employees' share |\n| Duration | Two consecutive years |\n\nThe full rate goes only to the smallest, lowest-paying employers; the credit phases out as size and wages rise. The question says to assume Bruin qualifies for the full percentage.\n\nBruin has 8 full-time equivalents and low average wages, and it pays $48,000 of $80,000, or 60%, of the premiums. It is tax-exempt, so its rate is 35%, applied to its own $48,000: 35% × $48,000 = $16,800. Because 2026 is its first year, it can claim the credit again for 2027. See [The Small Business Health Care Credit](/reg/business-law/government-regulation-of-business#the-small-business-health-care-credit).",
+      "followups": [
+        "How do the size and wage reductions combine?",
+        "Does the employees' share of premiums ever count?",
+        "What if Bruin had 30 full-time equivalents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00185.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check size.** Bruin has 8 full-time equivalent employees, fewer than 25.\n2. **Check wages.** The stem says its average wages are low.\n3. **Check the contribution.** $48,000 ÷ $80,000 = 60%, at least half of the premiums for SHOP coverage.\n4. **Pick the rate.** Bruin is tax-exempt, so the rate is 35%, not the 50% for taxable employers.\n5. **Pick the base.** Use only the premiums Bruin pays, $48,000, not the $80,000 total.\n6. **Compute.** 35% × $48,000 = $16,800.\n\nThe answer is $16,800.\n\nOn the exam, a small business credit question has two independent choices to get right: the rate, which turns on whether the employer is taxable or tax-exempt, and the base, which is always the employer's own premium payments. The distractors usually mix them up.",
+      "followups": [
+        "What would a taxable employer's credit be here?",
+        "Does the credit apply to coverage bought outside SHOP?",
+        "What if Bruin's wages were twice the indexed amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00185.mcq-explain-choices": 1,
+    "MCQ-REG-00185.mcq-concept": 1,
+    "MCQ-REG-00185.mcq-steps": 1
+  }
+}

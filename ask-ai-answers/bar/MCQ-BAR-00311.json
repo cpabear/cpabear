@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00311",
+  "hash": "70513b5fd882",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00311.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the accounting rate of return. The question sets two tests, ignoring the time value of money and using accounting income, and ARR is the only common method that fails both.\n\n**Accounting rate of return.** This is the answer. ARR divides average annual net income by the average investment. Net income is an accounting measure, after depreciation, not a cash flow, and nothing is discounted, so income in the last year counts the same as income in the first.\n\n**Discounted payback period.** This fails neither test. It measures recovery with cash flows, and it discounts them, so it does consider the time value of money. Its weakness is a different one: it ignores the cash flows that arrive after the cost is recovered.\n\n**Economic value added (EVA).** This fails only one test. EVA starts from NOPAT, an income measure, but it subtracts a capital charge at the WACC, which brings the cost of money, and with it the time value of money, into the measure.\n\n**Simple payback period.** This also fails only one test. Simple payback ignores the time value of money, since a dollar in Year 3 counts the same as one today, but it measures how quickly the investment comes back in cash flows, not accounting income.",
+      "followups": [
+        "Why does EVA's capital charge count as time value?",
+        "Which methods use both cash flows and discounting?",
+        "Is ARR ever the right tool for a decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00311.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the capital budgeting methods differ on two basic questions: does the method discount for the time value of money, and does it measure returns in cash or in accounting income?\n\nThe chapter's comparison table answers both for each method:\n\n| Method | Considers time value? | Uses cash flows? |\n|---|---|---|\n| NPV | Yes | Yes |\n| IRR | Yes | Yes |\n| Payback | No (simple version) | Yes |\n| Discounted payback | Yes | Yes |\n| ARR | No | No (uses income) |\n| PI | Yes | Yes |\n| EVA | Yes (through WACC) | No (uses NOPAT) |\n\nMost methods discount cash flows, which is what finance theory favors: cash is what an investor can spend, and a dollar sooner is worth more than a dollar later.\n\nThree methods fall short in one way or another. Simple payback uses cash but does no discounting. EVA uses income (NOPAT) but charges for capital at the WACC. Only ARR fails both: it divides accounting net income by the average investment, with no discounting at all.\n\nThat is why the answer is the accounting rate of return, and why the chapter warns that ARR should not be the only basis for a decision. See [Comparison of Capital Budgeting Methods](/bar/business-analysis-prospective/investment-alternatives#comparison-of-capital-budgeting-methods).",
+      "followups": [
+        "What is each method best used for?",
+        "Why do most methods prefer cash flows to income?",
+        "How is ARR computed from the accounting records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00311.mcq-explain-choices": 1,
+    "MCQ-BAR-00311.mcq-concept": 1,
+    "MCQ-BAR-00311.mcq-remember": 1
+  }
+}

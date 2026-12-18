@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01407",
+  "hash": "96497069dbec",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01407.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Reconciliation.\" Comparing the subsidiary ledger's total with the control account in the general ledger, and investigating any difference, is the classic reconciliation.\n\n**Authorization and approval.** An authorization or approval permits a transaction before it takes place, such as a manager approving purchase orders over $10,000 before they are sent. The accountant approves nothing and compares records after the transactions are posted.\n\n**Verification.** A verification checks an individual transaction against other information, such as the system matching each vendor invoice to its purchase order and receiving report before payment. The accountant is not checking individual transactions but comparing the totals of two sets of records that should agree.\n\n**Reconciliation.** A reconciliation compares two sets of records or balances that should agree and investigates the differences, like reconciling the bank account to the general ledger each month. The subsidiary ledger and the control account should carry the same total, so the comparison is a reconciliation. It is also detective, because it finds errors after they are recorded.\n\n**Supervisory control.** A supervisory control is a review of someone else's work, such as a supervisor checking a sample of reconciliations prepared by staff. The accountant performs the comparison directly. If a supervisor later reviewed the accountant's reconciliation, that review would be the supervisory control.\n\nThe $2.4 million balance does not change the type of control. The accountant's lack of access to cash matters for segregation of duties, not for how this control is classified.",
+      "followups": [
+        "Is a reconciliation preventive or detective?",
+        "How do physical controls differ from logical access controls?",
+        "What does Principle 12 say about policies and procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01407.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the common types of control activities and how to tell them apart.\n\nThe idea in plain English: control activities are the actions that carry out management's directives to mitigate risks. They come in a handful of familiar types, and each works in its own way: approving in advance, checking a transaction, comparing records, protecting assets, limiting system access, reviewing others' work, or splitting duties.\n\nThe rule: control activities are the actions, established through policies and procedures, that help ensure management's directives to mitigate risks are carried out (Principles 10 to 12). The blueprint names these types:\n\n| Type | How it works |\n|---|---|\n| Authorizations and approvals | Permit a transaction before it happens |\n| Verifications | Check a transaction against other information |\n| Reconciliations | Compare two sets of records and investigate differences |\n| Physical controls | Protect tangible assets and locations |\n| Logical access controls | Protect systems and data |\n| Supervisory controls | Review work done by others |\n| Segregation of duties | Separate authorization, recordkeeping, and custody |\n\nApplied to Honey: the accounts receivable subsidiary ledger and the general ledger control account should carry the same total. The accountant compares them each month and investigates any difference, which is a reconciliation.\n\nThe chapter gives an example of each type in [Control Activities](/aud/internal-control/coso-framework#control-activities).",
+      "followups": [
+        "What are general control activities over technology?",
+        "Why can weak logical access undo strong physical security?",
+        "Who should review the accountant's reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01407.mcq-explain-choices": 1,
+    "MCQ-AUD-01407.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00944",
+  "hash": "282a15fec856",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00944.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $26,500. `NOT IN` keeps every value that is not on the list, including values nobody expected, so \"not on the high-limit list\" is a wider population than \"on the low-limit list.\"\n\n**$0.** This applies the `NOT IN` NULL trap where it does not arise. The trap empties a result only when the subquery's list contains a NULL. This subquery returns CustomerID, the primary key, which is never NULL. Sun Bear Sporting's NULL is in CreditLimit, and its row fails `CreditLimit >= 40000` anyway, because the comparison is unknown, so it is simply not on the list.\n\n**$22,500.** This is what the analyst intended: Panda's $9,500 and $6,000 plus Kodiak's $7,000. It misses that invoice 5007's customer, 199, is not on the list either, so `NOT IN` keeps that invoice too.\n\n**$26,500.** This is the answer. The list holds 101 and 102. Every other invoice passes: $9,500 + $6,000 + $7,000 + $4,000 = $26,500.\n\n**$105,000.** This is the `IN` result: Polar's $12,000 and $18,000 plus Grizzly's $45,000 and $30,000. `NOT IN` keeps the opposite set.\n\n| Invoices | Customer | On the list? | Returned? |\n|---|---|---|---|\n| 5001, 5003 | 101 | Yes | No |\n| 5002, 5005 | 102 | Yes | No |\n| 5004, 5008 | 103 | No | Yes |\n| 5006 | 104 | No | Yes |\n| 5007 | 199 | No | Yes |\n\nTo get the intended population, state it directly: `CustomerID IN (SELECT CustomerID FROM Customers WHERE CreditLimit < 40000)` returns $22,500. The orphan invoice and the customer with no limit then deserve tests of their own.",
+      "followups": [
+        "When does a NULL in the list empty NOT IN?",
+        "How would NOT EXISTS handle this test?",
+        "Would Sun Bear's invoices pass this NOT IN test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00944.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how `NOT IN` with a subquery defines a population, and why its complement is wider than it looks.\n\nA subquery in `WHERE` returns a list. `IN` keeps rows whose value is on it, and `NOT IN` keeps rows whose value differs from every value on it. The chapter's warning is about NULLs: if the list holds even one NULL, every `NOT IN` test is unknown and the result is empty. A list drawn from a primary key never holds a NULL, so that trap does not arise here.\n\nThe subtler point is relevance. \"Not on the list of customers with a limit of $40,000 or more\" takes in every customer value other than 101 and 102: Panda (103) and Kodiak (104), which the analyst wanted, but also orphan customer 199, who has no limit because it has no record, and Sun Bear Sporting (105), whose limit is NULL. Sun Bear has no invoices, so only customer 199 changes the answer: the query returns $9,500 + $6,000 + $7,000 + $4,000 = $26,500, not the intended $22,500.\n\nWhen the population is customers with a limit below $40,000, write it that way, with `IN` and `CreditLimit < 40000`, and test the orphans and the missing limits separately. See [Subqueries](/isc/data-management/sql-joins-and-query-review#subqueries).",
+      "followups": [
+        "How do I fix NOT IN when the list holds a NULL?",
+        "Why isn't Sun Bear on the subquery's list?",
+        "How would a left join find invoice 5007?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00944.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Run the subquery first.** Customers with `CreditLimit >= 40000`: Polar (101, $50,000) and Grizzly (102, $60,000). Panda and Kodiak fall short, and Sun Bear's NULL makes the comparison unknown, so it is not listed.\n2. **Check the list for NULLs.** The list holds CustomerIDs 101 and 102, with no NULL, so `NOT IN` works normally.\n3. **Keep invoices whose customer is not 101 or 102.** 5004 ($9,500), 5006 ($7,000), 5007 ($4,000), and 5008 ($6,000).\n4. **Add them.** $9,500 + $7,000 + $4,000 + $6,000 = $26,500.\n\nThe answer is $26,500. On the exam, write out the subquery's values first, then test each outer row against the list.",
+      "followups": [
+        "What would IN with CreditLimit < 40000 return?",
+        "What if Panda's limit were exactly $40,000?",
+        "Would an invoice to Sun Bear change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00944.mcq-explain-choices": 1,
+    "MCQ-ISC-00944.mcq-concept": 1,
+    "MCQ-ISC-00944.mcq-steps": 1
+  }
+}

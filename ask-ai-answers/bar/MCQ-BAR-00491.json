@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00491",
+  "hash": "e4103d13fcc9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00491.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. Year 1 amortization was the greater of $900,000 × ($1,200,000 ÷ $3,000,000) = $360,000 and $900,000 ÷ 4 = $225,000, so $360,000, leaving $540,000. In Year 2, the revenue-based amount is $540,000 × ($360,000 ÷ $1,800,000) = $108,000, and the straight-line amount is $540,000 ÷ 3 = $180,000. Amortization is the greater, $180,000.\n\n**$64,800.** This applies Year 2 revenue to the original $3,000,000 total: $360,000 ÷ $3,000,000 = 12%, and $540,000 × 12% = $64,800. Each year's ratio uses the revenue still expected at the start of that year, $3,000,000 - $1,200,000 = $1,800,000 for Year 2, and is applied to the unamortized cost.\n\n**$108,000.** This is the revenue-based amount alone. Amortization is the greater of that amount and the straight-line amount, and the straight-line $180,000 is higher.\n\n**$135,000.** This spreads the $540,000 unamortized cost over the original 4-year life: $540,000 ÷ 4 = $135,000. The straight-line amount uses the remaining economic life including the current year, and at the start of Year 2 only 3 years remain.\n\n**$180,000.** This is the answer. Year 2's $360,000 is only 20% of the revenue still expected, less than the one-third that straight-line over 3 years takes, so the straight-line floor sets the amount.",
+      "followups": [
+        "How much is left to amortize after Year 2?",
+        "Why is straight-line a floor rather than a cap?",
+        "What if Polar cut its revenue estimate in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00491.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how software to be sold is amortized. The idea is that the cost should be expensed at least as fast as the product earns its revenue, and never more slowly than evenly over its life.\n\nThe rule: amortization begins at general release, and each year it is the **greater of**:\n\n1. **Revenue-based:** unamortized cost at the start of the year × current-year gross revenue ÷ (current + expected future gross revenue).\n2. **Straight-line:** unamortized cost at the start of the year ÷ remaining estimated economic life, including the current year.\n\nBoth work from the unamortized balance, which keeps total amortization equal to the capitalized cost.\n\n| | Year 1 | Year 2 |\n|---|--:|--:|\n| Unamortized cost, beginning of year | $900,000 | $540,000 |\n| Revenue ratio | $1,200,000 ÷ $3,000,000 = 40% | $360,000 ÷ $1,800,000 = 20% |\n| Revenue-based amount | $360,000 | $108,000 |\n| Straight-line amount | $900,000 ÷ 4 = $225,000 | $540,000 ÷ 3 = $180,000 |\n| Amortization (greater) | $360,000 | $180,000 |\n\nIn Year 1 the product earned 40% of its expected revenue, so the revenue-based amount won. In Year 2 it earned only 20% of what was still expected, less than the one-third that straight-line over 3 years takes, so the floor sets Year 2 amortization at $180,000. See [Amortization](/bar/technical-accounting-assets-and-revenue/internally-developed-software#amortization-1).",
+      "followups": [
+        "How would a lower revenue estimate change Year 2?",
+        "How is internal-use software amortized by comparison?",
+        "When must Polar test the asset for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00491.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 revenue-based amount.** $900,000 × ($1,200,000 ÷ $3,000,000) = $900,000 × 40% = $360,000.\n2. **Year 1 straight-line amount.** $900,000 ÷ 4 = $225,000. The greater is $360,000.\n3. **Unamortized cost at the start of Year 2.** $900,000 - $360,000 = $540,000.\n4. **Revenue still expected at the start of Year 2.** $3,000,000 - $1,200,000 = $1,800,000.\n5. **Year 2 revenue-based amount.** $540,000 × ($360,000 ÷ $1,800,000) = $540,000 × 20% = $108,000.\n6. **Year 2 straight-line amount.** $540,000 ÷ 3 remaining years = $180,000.\n7. **Take the greater.** $180,000.\n\nThe answer is $180,000, leaving $360,000 for Years 3 and 4.\n\nOn the exam, recompute both amounts every year from the start-of-year balance; the method that wins in Year 1 need not win in Year 2.",
+      "followups": [
+        "What entry records Year 2 amortization?",
+        "Where is this amortization reported?",
+        "What if Year 2 revenue had been $900,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00491.mcq-explain-choices": 1,
+    "MCQ-BAR-00491.mcq-concept": 1,
+    "MCQ-BAR-00491.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00386",
+  "hash": "f1178a1223f7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00386.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $81,435. The business income limit holds the Section 179 deduction to $60,000, and the other $40,000 carries forward. But the basis for MACRS is reduced by the full $100,000 elected, not just the amount deducted: ($250,000 - $100,000) × 14.29% = $21,435. Total: $60,000 + $21,435 = $81,435.\n\n**$81,435.** This is the answer: $60,000 of Section 179 deducted, plus MACRS on $150,000.\n\n**$87,151.** This reduces basis only by the $60,000 deducted: $190,000 × 14.29% = $27,151, plus $60,000. The full amount elected reduces basis; the $40,000 carryover will be deducted later, not depreciated.\n\n**$95,725.** This applies MACRS to the full $250,000 cost, $35,725, plus the $60,000. The amount elected under Section 179 reduces the basis that MACRS depreciates.\n\n**$121,435.** This deducts the full $100,000 elected plus the $21,435 of MACRS. Section 179 cannot exceed the business income limit, $60,000; the other $40,000 goes on Form 4562, line 13, as a carryover to 2027.",
+      "followups": [
+        "When can Grizzly deduct the $40,000 carryover?",
+        "What if Grizzly sold the machine before using the carryover?",
+        "Why is income measured after MACRS on the machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00386.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two Section 179 rules that work together when the business income limit binds.\n\n1. **The limit.** Section 179 cannot exceed taxable income from the business figured after every other deduction but before Section 179 itself. Anything elected above the limit carries forward on Form 4562, line 13.\n2. **The basis.** The full amount elected reduces the asset's basis, even the part that is carried forward. The carryover is deducted in a later year as Section 179, not depreciated.\n\n| Grizzly's machine | Amount |\n|---|---:|\n| Section 179 elected | $100,000 |\n| Business income limit | 60,000 |\n| Section 179 deducted in 2026 | 60,000 |\n| Carryover to 2027 | 40,000 |\n| MACRS basis: $250,000 - $100,000 | 150,000 |\n| MACRS: $150,000 × 14.29% | 21,435 |\n| Total 2026 deduction: $60,000 + $21,435 | $81,435 |\n\nThe Kodiak exercise works the same way: the full $300,000 elected reduced the roasting line's basis, though only $264,182 was deducted, and the $35,818 carryover went on line 13. If an asset is sold before its carryover is used, the unused amount is added back to its basis. See [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "Is the 2027 carryover deduction subject to limits?",
+        "What if Grizzly's income were $150,000 instead?",
+        "How does bonus depreciation differ from Section 179 here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00386.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the business income limit.** The stem gives taxable income after every other deduction, including MACRS on the machine, but before Section 179: $60,000.\n2. **Limit Section 179.** Grizzly elected $100,000, so it deducts $60,000 and carries $100,000 - $60,000 = $40,000 to 2027.\n3. **Find the MACRS basis.** Subtract the full $100,000 elected, not the $60,000 deducted: $250,000 - $100,000 = $150,000.\n4. **Compute MACRS.** Grizzly elected out of bonus depreciation for 7-year property, so $150,000 × 14.29% = $21,435.\n5. **Add.** $60,000 + $21,435 = $81,435.\n\nThe answer is $81,435. On the exam, two different numbers come out of the Section 179 step: the amount deducted, which the income limit can cut, and the amount elected, which always comes off basis. Use each in its own place.",
+      "followups": [
+        "What is the machine's basis at the end of 2026?",
+        "What if Grizzly had elected only $60,000?",
+        "Where does the $40,000 appear on the 2027 Form 4562?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00386.mcq-explain-choices": 1,
+    "MCQ-REG-00386.mcq-concept": 1,
+    "MCQ-REG-00386.mcq-steps": 1
+  }
+}

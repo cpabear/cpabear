@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00906",
+  "hash": "0f7022e447e3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00906.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $650,000. The direct method converts the expense to cash: $700,000 of supplies and maintenance expense, less the $20,000 drawn from inventory bought earlier, less the $30,000 still owed to suppliers: $700,000 - $20,000 - $30,000 = $650,000.\n\n**$650,000.** This is the answer. Part of the year's expense was supplies bought in an earlier year, and part was bought this year but not yet paid for. Both make cash paid lower than the expense.\n\n**$670,000.** This adjusts for the payables but ignores the $20,000 decrease in inventory: $700,000 - $30,000 = $670,000. Using up supplies on hand adds to expense without any cash going out this year, so the decrease must also be subtracted.\n\n**$750,000.** This adds the two changes instead of subtracting them: $700,000 + $20,000 + $30,000 = $750,000. A decrease in inventory and an increase in unpaid bills both mean less cash left the fund than the expense shows.\n\n**$900,000.** This adds depreciation: $650,000 + $250,000 = $900,000. Depreciation uses no cash, so it is never part of cash paid to suppliers.\n\nThe $2,400,000 of charges and the $60,000 increase in receivables are there to distract. They determine cash received from customers, $2,400,000 - $60,000 = $2,340,000, not cash paid to suppliers.",
+      "followups": [
+        "What is cash received from customers in this question?",
+        "How would an increase in inventory change the answer?",
+        "Where does depreciation show up in the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00906.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the direct method turns an accrual expense into the cash actually paid.\n\nThe idea: an expense measures what the fund used up during the year; cash paid measures what it handed over. The two differ when the fund uses supplies it bought earlier, or buys supplies it has not paid for yet. The changes in inventory and in payables to suppliers capture both gaps.\n\nThe rule: cash paid to suppliers equals the expense, adjusted for changes in the related operating assets and liabilities:\n\n| Change | Effect on cash paid |\n|---|---|\n| Inventory decreases | Subtract: used supplies bought earlier |\n| Inventory increases | Add: bought more than was used |\n| Payables increase | Subtract: bills not yet paid |\n| Payables decrease | Add: paid down old bills |\n\nDepreciation is never part of the computation, because it involves no supplier and no cash.\n\nFor the golf course: $700,000 - $20,000 - $30,000 = $650,000. The chapter's water utility example works the same way: $2,960,000 of supplier expenses, less $30,000 drawn from inventory and the $40,000 increase in payables, gives $2,890,000 paid to suppliers.\n\nThese direct-method lines and the reconciliation of operating income come from the same changes, which is why a proprietary fund effectively prepares both. See [Reconciliation of Operating Income to Operating Cash Flows](/bar/governmental-financial-statements/proprietary-funds-financial-statements#reconciliation-of-operating-income-to-operating-cash-flows).",
+      "followups": [
+        "How is cash paid to employees computed?",
+        "Why must proprietary funds use the direct method?",
+        "What would net cash from operating activities be here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00906.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the related expense.** Supplies and maintenance expense: $700,000.\n2. **Adjust for inventory.** Inventory decreased $20,000, so that much of the expense came from supplies bought earlier: $700,000 - $20,000 = $680,000 of purchases this year.\n3. **Adjust for payables.** Payables to suppliers rose $30,000, so that much of this year's purchases is still unpaid: $680,000 - $30,000 = $650,000.\n4. **Leave out the rest.** Depreciation is noncash. Charges for services and the receivables change affect cash received from customers, not cash paid to suppliers.\n\nThe answer is $650,000.\n\nOn the exam, go in two hops: expense to purchases (through inventory), then purchases to cash paid (through payables). Each hop has one change to apply.",
+      "followups": [
+        "What if accounts payable had decreased by $30,000?",
+        "How are purchases different from supplies expense?",
+        "What would the reconciliation show for these items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00906.mcq-explain-choices": 1,
+    "MCQ-BAR-00906.mcq-concept": 1,
+    "MCQ-BAR-00906.mcq-steps": 1
+  }
+}

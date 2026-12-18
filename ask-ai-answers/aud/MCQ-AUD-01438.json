@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01438",
+  "hash": "90f6806cd7ad",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01438.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is financial close and reporting. It is the one process that is significant in every audit, because every account and disclosure passes through it.\n\n**Purchase to pay.** This process creates purchases and payables. At Ursa, accounts payable are not significant and equipment purchases are small, so the auditor, who starts from the significant accounts, need not document it. Choosing it treats the auditor's work as a tour of all of Ursa's processes rather than the ones behind its significant accounts.\n\n**Inventory and production.** Ursa provides guard services and holds no inventory. No significant account comes from an inventory process, so there is nothing to understand here.\n\n**Acquisition and disposal of equipment.** Ursa buys little equipment, so no significant account comes from this process either. A process belongs in the auditor's understanding when it creates significant transactions or data, and this one does not.\n\n**Financial close and reporting.** This is the answer. The financial close covers how transaction totals reach the general ledger, how journal entries are initiated, authorized, recorded, and processed, and how the statements and disclosures are prepared. Revenue, receivables, and payroll expense all reach the statements through it. It also carries the journal entries: under AU-C 315, controls over journal entries are always among the controls the auditor identifies, because management override usually works through entries made outside the normal flow.\n\nThe scope of the understanding comes from the significant accounts, with one fixed addition. Order to cash and payroll come from Ursa's significant accounts; the financial close comes with every audit.",
+      "followups": [
+        "What does AS 2201 require for the period-end process?",
+        "Why are journal entries a focus for management override?",
+        "How does an outsourced payroll provider affect the understanding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01438.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor decides which processes to understand, and why one process is always on the list.\n\nIn plain English, the auditor does not document every process the entity runs. It works backward from the statements: which accounts and disclosures matter, and which processes create them?\n\nThe rule has two parts:\n\n1. **Start from what is significant.** For each significant class of transactions, account balance, and disclosure, and its relevant assertions, the auditor identifies the process that creates the transactions and the IT applications that capture, store, and process the data. Revenue and receivables lead to order to cash; payroll expense leads to payroll.\n2. **Always include the financial close.** Financial close and reporting is significant in every audit. It covers how transaction totals reach the general ledger, how journal entries are initiated, authorized, recorded, and processed, and how the statements and disclosures are prepared. Under AU-C 315, controls over journal entries are always among the controls the auditor identifies, because management override usually works through entries made outside the normal flow. In an integrated audit, AS 2201 also requires the auditor to evaluate the period-end financial reporting process.\n\nApplied to Ursa: its significant accounts point to order to cash and payroll. Purchase to pay, inventory, and equipment create nothing significant at a guard service with small purchases and no inventory. But every one of Ursa's accounts reaches the statements through the close, so the auditor must understand it as well.\n\nSee [The Financial Close and Journal Entry Process](/aud/internal-control/business-processes-and-walkthroughs#the-financial-close-and-journal-entry-process) and [From Significant Accounts to Processes](/aud/internal-control/business-processes-and-walkthroughs#from-significant-accounts-to-processes).",
+      "followups": [
+        "What are nonstandard journal entries?",
+        "Which controls must be identified in every nonissuer audit?",
+        "What systems support the order-to-cash process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01438.mcq-explain-choices": 1,
+    "MCQ-AUD-01438.mcq-concept": 1
+  }
+}

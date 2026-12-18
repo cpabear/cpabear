@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01015",
+  "hash": "d32eb8b5830a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01015.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Kim's schedule, which starts from what she paid for her interest. Item L plus item K1 normally equals outside basis, but a partner who bought her interest has a basis that starts at her cost, while her capital account carries over from the seller.\n\n**Sam: guaranteed payments added.** A guaranteed payment is treated like a payment to an outsider: Sam reports it as income, and Kodiak deducts it in figuring the income the partners share. It never increases basis, so adding it is an error that overstates basis.\n\n**Pat: land at FMV.** Contributed property enters outside basis at its adjusted basis, net of any liabilities the partnership assumes, and the tax-basis capital account in item L records it the same way. Recording it at FMV builds the land's unrealized gain into basis, which is an error.\n\n**Dana: the whole loan added.** A partner's outside basis includes only her share of partnership liabilities, and item K1 reports that share. Adding all of a new Kodiak loan overstates her basis by the other partners' shares.\n\n**Kim: starts from what she paid.** This is the answer. A buyer's basis starts at the price plus her share of liabilities, while her capital account carries over from the seller. When she pays more than the seller's capital account, her basis exceeds item L plus item K1 by the difference, and the reviewer accepts it once the purchase agreement supports the price.\n\nThe chapter names only three legitimate reasons for a gap: a purchased or inherited interest, a loss suspended under §704(d), and a distribution that exceeds basis. Any other difference usually points to an error on the schedule.",
+      "followups": [
+        "Why does a §704(d) loss open a gap?",
+        "How does an inherited interest affect item L?",
+        "What document supports Kim's purchase price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01015.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the fastest check a reviewer has on a partner's basis schedule. Capital and outside basis move with the same items: contributions, income, losses, and distributions. Outside basis also includes the partner's share of partnership liabilities. So, as a rule, a partner's outside basis equals the ending capital in item L plus the share of liabilities in item K1.\n\nThree differences are legitimate. First, a partner who bought or inherited the interest starts with a basis of cost or value plus her share of liabilities, while the capital account generally carries over from the former partner. Second, a loss suspended under §704(d) reduces capital in full, and capital can go below zero, while basis stops at zero. Third, a distribution of more money than the partner's basis, or of property whose basis to the partnership exceeds the basis she has left, reduces capital in full while basis stops at zero. Any other difference usually points to an error.\n\nApplied here, Kim's gap comes from the first exception: her basis began at her purchase price, and her capital account began at the seller's. The other three gaps come from errors: guaranteed payments never change basis, contributed land enters at its adjusted basis, and only her share of a loan belongs in a partner's basis.\n\nSee [Cross-Checking a Partner's Basis With the K-1](/tcp/entity-tax-compliance/how-to-review-basis-schedules#cross-checking-a-partners-basis-with-the-k-1).",
+      "followups": [
+        "What is a tax-basis capital account?",
+        "Why does capital fall below zero but basis not?",
+        "How does a property distribution affect item L?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01015.mcq-explain-choices": 1,
+    "MCQ-TCP-01015.mcq-concept": 1
+  }
+}

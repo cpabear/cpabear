@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01131",
+  "hash": "3e66b64293b5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01131.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000 if the distribution is nonliquidating and $50,000 if it liquidates Riley's interest. Cash comes first either way; the difference is what happens to the outside basis that is left.\n\n**$30,000; $50,000.** This is the answer. Cash reduces Riley's $70,000 basis to $50,000. In a nonliquidating distribution, the land takes the lesser of Grizzly's $30,000 basis or $50,000, so $30,000, and she keeps $20,000 of outside basis. In a liquidating distribution, she has no interest left, so the whole $50,000 goes to the land.\n\n**$30,000; $70,000.** This handles the nonliquidating case correctly but gives the land all of Riley's original $70,000 basis in the liquidation. The $20,000 of cash reduces her basis first, so only $50,000 is left for the land.\n\n**$40,000; $40,000.** This gives the land its FMV, the rule for property a corporation distributes to a shareholder. Partnership distributions use basis, not value: the partnership's inside basis in a nonliquidating distribution, and the partner's remaining outside basis in a liquidating one.\n\n**$50,000; $50,000.** This gives the land all remaining outside basis in both cases. That is the liquidating rule only. In a nonliquidating distribution, property never takes more than the partnership's basis; the extra stays in Riley's interest.\n\n| Step | Nonliquidating | Liquidating |\n|---|---|---|\n| Outside basis | $70,000 | $70,000 |\n| Less cash | ($20,000) | ($20,000) |\n| Basis left | $50,000 | $50,000 |\n| Land's basis | $30,000 (inside basis) | $50,000 (all that is left) |\n| Outside basis kept | $20,000 | $0 |",
+      "followups": [
+        "When can a liquidating distribution produce a loss?",
+        "What if Grizzly also distributed inventory?",
+        "How would cash above $70,000 be taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01131.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the basis of distributed property differs between nonliquidating and liquidating distributions.\n\nThe idea: in a nonliquidating distribution, the partner keeps an interest that can hold any leftover basis, so the property simply carries over the partnership's basis, up to what is available. In a liquidating distribution, the partner's interest ends, so the basis must go somewhere, and it goes to the property received.\n\nThe rule: in both kinds, cash reduces outside basis first, and gain arises only if cash exceeds basis. In a nonliquidating distribution, property takes the lesser of its inside basis or the remaining outside basis. In a liquidating distribution, unrealized receivables and inventory take the partnership's basis, never more, and any outside basis left goes to other property, such as land, even if that is more than the partnership's basis.\n\nApplied here: the $20,000 of cash reduces Riley's $70,000 basis to $50,000. If the distribution is nonliquidating, the land takes Grizzly's $30,000 basis and Riley keeps $20,000. If it is liquidating, the land takes all $50,000, more than Grizzly's basis and more than its $40,000 value. Riley recognizes no gain or loss in either case.\n\nSee [Contributions, Distributions, and Sales](/tcp/entity-tax-planning/tax-planning-for-partnerships#contributions-distributions-and-sales).",
+      "followups": [
+        "When does a partner recognize a loss on liquidation?",
+        "What if the land were inventory instead?",
+        "What happens to Riley's $20,000 of remaining basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01131.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the cash.** $70,000 - $20,000 = $50,000 of outside basis left; no gain, since the cash is less than basis.\n2. **Nonliquidating basis.** Lesser of Grizzly's $30,000 inside basis or $50,000: $30,000. Riley keeps $20,000 of outside basis.\n3. **Liquidating basis.** The land is other property, so it takes all $50,000 of remaining basis.\n4. **Check for gain or loss.** None in either case: the cash is below basis, and the land absorbs any leftover basis in the liquidation.\n\nThe answer is $30,000; $50,000. On the exam, first ask whether the distribution ends the partner's interest; that decides whether the leftover basis stays with her or moves to the property.",
+      "followups": [
+        "What if Grizzly distributed only cash and inventory?",
+        "What if Riley's outside basis were $15,000?",
+        "What if the cash were $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01131.mcq-explain-choices": 1,
+    "MCQ-TCP-01131.mcq-concept": 1,
+    "MCQ-TCP-01131.mcq-steps": 1
+  }
+}

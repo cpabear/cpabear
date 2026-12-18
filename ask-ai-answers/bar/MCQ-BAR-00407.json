@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00407",
+  "hash": "15e870754e65",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00407.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 12.41%. The cost per period is 2 ÷ 98, and paying on day 70 instead of day 10 gives 60 extra days of credit: 0.02 ÷ 0.98 × 365 ÷ 60 = 2.041% × 6.083 = 12.41%.\n\n**10.64%.** This spreads the cost over all 70 days: 2.041% × 365 ÷ 70 = 10.64%. Kodiak could pay on day 10 at no cost, so the 2% buys only the days after day 10: 70 - 10 = 60.\n\n**12.17%.** This uses the 2% discount as the cost per period: 2% × 6.083 = 12.17%. Kodiak gives up $2 to keep $98 longer, so the cost per period is 2 ÷ 98, or 2.041%.\n\n**12.41%.** This is the answer: the simple annual cost of skipping the discount and paying on day 70.\n\n**37.24%.** This is the cost of skipping the discount and paying on the due date, day 30: 2.041% × 365 ÷ 20 = 37.24%. Kodiak stretches to day 70, so the 2% buys 60 days of credit, not 20.\n\nStretching lowers the formula's rate, but 12.41% is still above the 9% bank line, and the formula leaves out the real costs of paying 40 days late, such as late fees and a weaker credit record. Kodiak should borrow on the line and pay on day 10.",
+      "followups": [
+        "What hidden costs does stretching carry?",
+        "What is the compounded cost of paying on day 70?",
+        "Is stretching payables ever a sound strategy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00407.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests stretching payables, paying after the due date, and why its low formula rate misleads.\n\nThe cost of skipping a discount falls the longer the buyer keeps the money, because the same 2% buys more days of credit. Under 2/10, net 30, paying on day 30 makes the 2% buy 20 days; stretching to day 70 makes it buy 60. The formula is the usual one, with the day the buyer actually pays in place of the net period: 0.02 ÷ 0.98 × 365 ÷ (70 - 10) = 12.41%.\n\n| Payment day | Extra days of credit | Simple annual cost |\n|---|---:|---:|\n| Day 30, the due date | 20 | 37.24% |\n| Day 70, stretched | 60 | 12.41% |\n\nThe rate falls, but it is still above Kodiak's 9% bank line, and the formula leaves out what paying late really costs: late fees, loss of the discount privilege, being moved to cash-in-advance terms, lower priority when goods are scarce, higher prices in future quotes, and a weaker trade credit record that raises the cost of other credit. Stretching that becomes policy also raises ethical questions about honoring agreed terms. Lengthening payables by negotiating longer terms is legitimate; paying late is not a strategy. See [Stretching Payables](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#stretching-payables).",
+      "followups": [
+        "How can Kodiak lengthen payables legitimately?",
+        "What if Kodiak stretched to day 100?",
+        "Why does the rate fall as payment slows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00407.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cost per period.** 0.02 ÷ 0.98 = 2.041%.\n2. **Extra days of credit.** Kodiak could pay on day 10 at no cost and pays on day 70: 70 - 10 = 60 days.\n3. **Periods a year.** 365 ÷ 60 = 6.083.\n4. **Simple annual cost.** 2.041% × 6.083 = 12.41%.\n5. **Compare.** 12.41% is above the 9% bank line even before the hidden costs of paying late, so Kodiak should borrow and pay on day 10.\n\nThe answer is 12.41%.\n\nOn the exam, measure the extra days from the end of the discount period to the day the buyer actually pays, whether that is the due date or later.",
+      "followups": [
+        "At what payment day would the rate fall to 9%?",
+        "How does the compounded formula change the answer?",
+        "What if the terms were 1/10, net 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00407.mcq-explain-choices": 1,
+    "MCQ-BAR-00407.mcq-concept": 1,
+    "MCQ-BAR-00407.mcq-steps": 1
+  }
+}

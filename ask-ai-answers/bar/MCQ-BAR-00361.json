@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00361",
+  "hash": "44fe440865cb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00361.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.33. Current liabilities include all short-term debt, whatever it finances: $2,500,000 of payables and accruals plus $3,500,000 of average bank borrowing is $6,000,000, and $8,000,000 ÷ $6,000,000 = 1.33.\n\n**1.33.** This is the answer. With annual averages throughout, current assets of $8,000,000 are divided by average current liabilities of $6,000,000.\n\n**1.78.** This uses the bank borrowing at the seasonal low: $8,000,000 ÷ ($2,500,000 + $2,000,000) = $8,000,000 ÷ $4,500,000 = 1.78. The question asks for annual averages, and the $8,000,000 of current assets is an average, so the borrowing must be the average too, $3,500,000.\n\n**2.29.** This leaves out the payables and accruals: $8,000,000 ÷ $3,500,000 = 2.29. Accounts payable and accrued liabilities are current liabilities along with the bank borrowing.\n\n**3.20.** This counts only the payables and accruals: $8,000,000 ÷ $2,500,000 = 3.20, treating the bank borrowing as long-term because part of it finances permanent current assets. Debt is classified by when it is due, not by what it pays for. Notes that must be rolled over are short-term debt, and that is what makes the strategy aggressive.\n\nThe $4,000,000 of long-term debt is there to distract. It is not a current liability, so it does not enter the ratio.",
+      "followups": [
+        "What is Polar's working capital on these averages?",
+        "Would Polar meet a 1.5 minimum current ratio covenant?",
+        "Why does the aggressive strategy keep the current ratio low?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00361.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the aggressive strategy shows up in the current ratio.\n\nThe aggressive strategy finances its seasonal needs and part of its permanent current assets with short-term debt that must be rolled over. That debt is a current liability, whatever it pays for. So the more of its permanent needs a company funds short term, the larger its current liabilities and the lower its current ratio, even with the same current assets.\n\nThe rule: current ratio = current assets ÷ current liabilities, and with annual averages, every balance in it is an average.\n\n| Item | Annual average |\n|---|---:|\n| Accounts payable and accrued liabilities | $2,500,000 |\n| Short-term bank borrowing | 3,500,000 |\n| Current liabilities | $6,000,000 |\n| Current assets | $8,000,000 |\n| Current ratio: $8,000,000 ÷ $6,000,000 | 1.33 |\n\nWorking capital is $8,000,000 - $6,000,000 = $2,000,000. The $4,000,000 of long-term debt does not enter either measure.\n\nThe chapter's Panda comparison shows the same pattern: the aggressive plan's current ratio is 1.11, against 2.00 for matching and 3.50 for conservative. A low ratio is not a mistake in this strategy. It is part of the price of cheaper short-term financing, along with refinancing risk and the chance of breaking a loan covenant that sets a minimum current ratio.\n\nThat is why the answer is 1.33. See [Comparing the Three Strategies at Panda Industries](/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries).",
+      "followups": [
+        "Would moving to matching raise Polar's current ratio?",
+        "What does refinancing risk mean for Polar?",
+        "How much of the borrowing finances permanent current assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00361.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Use averages throughout.** The question asks for annual averages, so pair the average current assets with the average borrowing.\n2. **Find current liabilities.** Accounts payable and accrued liabilities $2,500,000 + average short-term borrowing $3,500,000 = $6,000,000.\n3. **Leave out long-term debt.** The $4,000,000 is not due within a year.\n4. **Divide.** $8,000,000 ÷ $6,000,000 = 1.33.\n\nThe answer is 1.33.\n\nOn the same averages, working capital is $8,000,000 - $6,000,000 = $2,000,000. The seasonal low and peak of the borrowing ($2,000,000 and $5,000,000) describe the strategy, but they are not annual averages. On the exam, when a question says \"using annual averages,\" make sure every balance in the formula is an average.",
+      "followups": [
+        "How does this compare with Panda's aggressive current ratio?",
+        "Why doesn't the long-term debt enter the current ratio?",
+        "How would refinancing $1,000,000 long term change the ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00361.mcq-explain-choices": 1,
+    "MCQ-BAR-00361.mcq-concept": 1,
+    "MCQ-BAR-00361.mcq-steps": 1
+  }
+}

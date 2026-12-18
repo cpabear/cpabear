@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00924",
+  "hash": "1e304784e560",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00924.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that dictionary updates are not part of Grizzly's change management. The dictionary was complete when written, but nine approved changes since then added fields without updating it, which points to the change process rather than to any single change.\n\n**Dictionary updates are not part of change management.** This is the answer. The examination asks whether the dictionary exists, covers every field, agrees with the schema, and names an owner for each table, and whether its updates are part of change management. Grizzly's dictionary fails on coverage and agreement, and the pattern, every one of 9 approved changes skipping it, shows why. The gap will widen with each new change until the process requires a dictionary update before release.\n\n**The changes were made without proper authorization.** The evidence says the opposite: each change was approved, tested, and moved to production by a release manager. The weakness is in what the approved process covers.\n\n**The database has no data dictionary that the examiner can use.** It has one. It names an owner for all 14 tables and describes every field that existed two years ago. An incomplete dictionary is a finding, but a different one from a missing dictionary.\n\n**The 9 new fields must be dropped until the dictionary describes them.** Approved programs use those fields, so dropping them would break the programs. The fix runs the other way: document the fields, confirm their rules with the tables' owners, and build the dictionary update into the change process.",
+      "followups": [
+        "What should each new dictionary entry record?",
+        "How does an examiner compare a dictionary with the schema?",
+        "Which examination step comes after the data dictionary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00924.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the data dictionary step of the checklist for examining a database's structure.\n\nIn plain English, the dictionary is the database's documentation: what each field means, its type, whether it is required, its rules, and who owns the data. It is useful only if it describes the database as it is today, and it stays current only if every change to the database also updates it.\n\nThe rule: the checklist gathers the evidence, works through entity, referential, and domain integrity, then the data dictionary, then normalization, and concludes on each problem. For the dictionary it asks: does it exist, cover every field, agree with the schema, and name an owner for each table? And are its updates part of change management?\n\nApplied to Grizzly: the dictionary exists and names owners for all 14 tables, but 9 fields added by approved changes are missing from it, so it no longer covers every field or agrees with the schema. Every one of those changes went through approval, testing, and release without touching the dictionary, so the root cause is the change process. The conclusion states the rule broken, the error it allows (fields whose meaning and rules nobody has documented), that it has already happened 9 times, and the fix: document the fields and make a dictionary update a required step of each change.\n\nSee [Examining a Database's Structure](/isc/data-management/normalization-and-database-review#examining-a-databases-structure).",
+      "followups": [
+        "Why does a dictionary need a named owner for each table?",
+        "What evidence does the examiner gather before starting?",
+        "How can an outdated dictionary hide domain integrity problems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00924.mcq-explain-choices": 1,
+    "MCQ-ISC-00924.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01118",
+  "hash": "763fd2f53ae9",
+  "answers": [
+    {
+      "id": "MCQ-REG-01118.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,900. The deduction covers interest on a qualified education loan only, a loan taken out solely to pay qualified higher education expenses, up to $2,500 a year.\n\n**$0.** This treats all of the interest as nondeductible personal interest. Interest on a qualified education loan is an exception: it is an adjustment to income, and Tara meets every condition (MAGI below the phase-out, not MFS, not a dependent).\n\n**$1,900.** This is the answer. Only the federal loans were used solely for tuition, and their $1,900 of interest is under the $2,500 limit.\n\n**$2,500.** This lumps the car loan in with the student loans and then applies the cap: $1,900 + $1,100 = $3,000, capped at $2,500. The car loan paid for a car, not for education, so it is not a qualified education loan, even though Tara drove the car to campus.\n\n**$3,000.** This deducts all of the interest with no cap. The car loan does not qualify, and the deduction could not exceed $2,500 in any case.\n\nThe interest on the used-car loan is nondeductible personal interest. The temporary deduction for car loan interest for 2025 through 2028 covers only loans to buy new vehicles.",
+      "followups": [
+        "What if Tara could be claimed as her parents' dependent?",
+        "Does the $2,500 limit apply per loan or per return?",
+        "What counts as qualified higher education expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01118.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the student loan interest deduction, an adjustment that helps people paying off loans for college or graduate school.\n\nThe rule: a taxpayer may deduct up to $2,500 a year of interest on a qualified education loan, meaning a loan taken out solely to pay qualified higher education expenses. The $2,500 is fixed by statute, and the deduction phases out over an indexed MAGI range. A taxpayer who files MFS, or who can be claimed as someone else's dependent, cannot claim it at all.\n\nApplied to Tara: her federal loans paid only tuition, so they are qualified education loans, and their $1,900 of interest counts. The bank loan bought a car. Driving the car to campus does not make it an education loan, because the loan was not taken out solely to pay education expenses, so its $1,100 of interest is personal interest. Tara files single, is no one's dependent, and is below the phase-out, so she deducts the $1,900, which is under the cap.\n\nSee [Student Loan Interest](/reg/taxation-of-individuals/adjustments-and-deductions#student-loan-interest).",
+      "followups": [
+        "Can married taxpayers filing separately claim this deduction?",
+        "Is the $2,500 limit indexed for inflation?",
+        "Does Tara need to itemize to take it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01118.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the loans.** Federal loans used solely for tuition: qualified education loans. Bank loan for a used car: not qualified.\n2. **Total the qualifying interest.** $1,900.\n3. **Apply the $2,500 cap.** $1,900 is under $2,500, so all of it counts.\n4. **Check the barriers.** MAGI below the phase-out, single rather than MFS, and no one can claim her as a dependent: no reduction.\n5. **Deduct.** $1,900 as an adjustment to income.\n\nThe answer is $1,900. On the exam, test each loan's purpose before applying the cap, then check filing status, dependency, and MAGI.",
+      "followups": [
+        "What if her qualifying interest had been $3,200?",
+        "How does the MAGI phase-out reduce the deduction?",
+        "Is the used-car loan interest deductible anywhere else?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01118.mcq-explain-choices": 1,
+    "MCQ-REG-01118.mcq-concept": 1,
+    "MCQ-REG-01118.mcq-steps": 1
+  }
+}

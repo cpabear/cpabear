@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00664",
+  "hash": "ac1a90f61759",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00664.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,500. Of the three items, only the translation adjustment goes to OCI, and it is reported net of its tax effect.\n\n**$37,500.** This is the answer: the $50,000 translation gain less deferred tax of 25% × $50,000 = $12,500, or $50,000 - $12,500 = $37,500. The remeasurement gain and the transaction loss are reported in net income.\n\n**$41,500.** This adds the remeasurement gain and subtracts the transaction loss: $37,500 + $12,000 - $8,000 = $41,500. Both of those go to net income. The loss on the euro payable is a foreign currency transaction loss, which is recognized in net income as the rate moves.\n\n**$49,500.** This adds the remeasurement gain: $37,500 + $12,000 = $49,500. The Mexican subsidiary's functional currency is the U.S. dollar, so its statements are remeasured, and a remeasurement gain or loss goes to net income, not OCI.\n\n**$50,000.** This ignores the tax effect. OCI is presented net of tax, or before tax with the tax shown on its own line. Either way, the amount net of tax is $37,500. Bear records the tax because it does not plan to reinvest the U.K. subsidiary's earnings indefinitely.\n\nBear's Year 2 net income, not its OCI, includes the $12,000 remeasurement gain and the $8,000 transaction loss.",
+      "followups": [
+        "Why does indefinite reinvestment mean no deferred taxes?",
+        "How would Bear show the translation gain before tax?",
+        "What if the Mexican subsidiary's functional currency were the peso?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00664.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where each kind of foreign exchange effect is reported. There are three kinds and only two homes:\n\n| Item | What causes it | Reported in | Bear, Year 2 |\n|---|---|---|---|\n| Translation adjustment | Translating a subsidiary whose functional currency is a foreign currency | OCI | $50,000 gain |\n| Remeasurement gain or loss | Remeasuring a subsidiary whose functional currency is the dollar | Net income | $12,000 gain |\n| Transaction gain or loss | A receivable or payable denominated in a foreign currency | Net income | $8,000 loss |\n\nThe reason for the split: a translation adjustment is an unrealized effect of rate changes on a long-term investment that will not be turned into cash any time soon, so it stays out of net income while the subsidiary is held. Remeasurement and transaction gains and losses reflect items that will be settled in dollars, so they hit net income as rates move.\n\nOCI is shown net of tax, or before tax with the tax effect on its own line. Often there is no tax effect, because a parent that intends to reinvest a subsidiary's earnings indefinitely records no deferred taxes on its investment. Bear does not intend that, so it records tax at 25%: $50,000 × 25% = $12,500, leaving OCI of $50,000 - $12,500 = $37,500. See [Presenting the Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#presenting-the-translation-adjustment).",
+      "followups": [
+        "What does the CTA rollforward in the notes show?",
+        "Does a net investment hedge gain also go to OCI?",
+        "When does the translation gain move into net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00664.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item by its home.** The U.K. subsidiary's functional currency is the pound, so its translation adjustment goes to OCI. The Mexican subsidiary's functional currency is the dollar, so its remeasurement gain goes to net income. The loss on the euro payable is a transaction loss, also in net income.\n2. **Compute the tax on the OCI item.** $50,000 × 25% = $12,500.\n3. **Net it.** $50,000 - $12,500 = $37,500.\n4. **Confirm nothing else is in OCI.** Bear has no other items of other comprehensive income.\n\nThe answer is $37,500.\n\nOn the exam, \"functional currency is the U.S. dollar\" signals remeasurement, so that gain or loss belongs in net income no matter how it is labeled in the table.",
+      "followups": [
+        "How much do these items add to Bear's net income?",
+        "What if Bear did plan to reinvest indefinitely?",
+        "Where does the $37,500 accumulate on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00664.mcq-explain-choices": 1,
+    "MCQ-BAR-00664.mcq-concept": 1,
+    "MCQ-BAR-00664.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01105",
+  "hash": "e5548a5f2731",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01105.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $950,000. A donated capital asset is recorded at acquisition value: the price the county would pay on the acquisition date to acquire an asset with equivalent service potential.\n\n**$0.** This applies the governmental fund treatment. No financial resources were received, so the governmental funds make no entry, but the government-wide statements record the land as a capital asset.\n\n**$400,000.** This carries over the developer's historical cost. The county did not pay that amount, and it is years out of date. A donated capital asset is measured at its value on the date the county receives it.\n\n**$900,000.** This is fair value, the price that would be received to sell the land in an orderly transaction between market participants: an exit price. GASB measures donated capital assets at acquisition value, an entry price, not at fair value.\n\n**$950,000.** This is the answer: the price the county would have to pay for land with equivalent service potential. In the government-wide statements:\n\n```journal\nDr. Land[a] 950,000\nCr. Capital Grants and Contributions[r] 950,000\n```\n\nCapital grants and contributions is program revenue, here of the function that will use the park, typically culture and recreation.",
+      "followups": [
+        "Does the donated land get depreciated?",
+        "Is donated land ever reported in a governmental fund?",
+        "What if the county had bought the land for $950,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01105.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a government measures a capital asset it receives as a donation.\n\nThe idea: when a government buys an asset, what it paid is the natural measure. When it gets one for free, there is no price, so GASB asks what the asset would cost the government to acquire. That is the value of the service the government now has.\n\nThe rules:\n\n- Purchased capital assets are recorded at **historical cost**, including the charges needed to place them in their intended location and condition.\n- Donated capital assets are recorded at **acquisition value**: the price that would be paid to acquire an asset with equivalent service potential on the acquisition date. It is an entry price, not fair value.\n\n| Measure | What it asks | Grizzly's parcel |\n|---|---|--:|\n| Developer's cost | What someone else paid years ago | $400,000 |\n| Fair value (exit price) | What the county could sell it for | $900,000 |\n| Acquisition value (entry price) | What the county would pay to acquire it | $950,000 |\n\nOnly the last is the GASB measure for a donation, so Grizzly records land of $950,000, with capital grants and contributions as program revenue. The governmental funds record nothing, because no financial resources changed hands. See [Initial Measurement](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#initial-measurement).",
+      "followups": [
+        "Which other assets are measured at acquisition value?",
+        "Where does the contribution appear in the statement of activities?",
+        "Is interest during construction part of an asset's cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01105.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the transaction.** A donated capital asset, so it is measured at acquisition value.\n2. **Find the entry price.** The amount the county would have to pay to acquire land with equivalent service potential on the donation date: $950,000.\n3. **Set aside the other figures.** The developer's $400,000 cost is someone else's old price. The $900,000 is what the county could sell the land for, a fair value (exit price).\n4. **Record it government-wide.** Debit Land $950,000; credit Capital Grants and Contributions $950,000.\n5. **Check the funds.** No financial resources were received, so no governmental fund entry.\n\nThe answer is $950,000.\n\nOn the exam, \"would have to pay to acquire\" signals acquisition value, and \"could be sold for\" signals fair value. For donated capital assets, take the price to acquire.",
+      "followups": [
+        "Which function reports the contribution for a park?",
+        "Would a donated collection item use the same measure?",
+        "What entry would the governmental funds make?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01105.mcq-explain-choices": 1,
+    "MCQ-BAR-01105.mcq-concept": 1,
+    "MCQ-BAR-01105.mcq-steps": 1
+  }
+}

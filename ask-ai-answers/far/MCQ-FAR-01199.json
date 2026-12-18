@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01199",
+  "hash": "21b8ecadfda0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01199.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Overstated; understated. A gain contingency is not recognized until it is realized, so recording a probable gain early moves income from the year it is realized into an earlier year.\n\n**Overstated; understated.** Panda added a $300,000 gain to Year 1 income although the suit was unresolved at year-end. The gain was realized in May, Year 2, when the court's award became final and was paid. Because Panda had already booked a receivable, its May collection only cleared that receivable, so Year 2 shows no gain. Year 1 is too high and Year 2 too low, by $300,000 each.\n\n**No effect; no effect.** This accepts the accrual because the judgment was probable and the court later awarded the same amount. Gain contingencies are never accrued, however likely; a probable gain may only be disclosed. That the outcome turned out as expected does not make the early entry right.\n\n**Overstated; no effect.** This sees the Year 1 overstatement but misses the other half. A gain recorded in the wrong year is missing from the right one: Year 2 income should include the $300,000 and does not.\n\n**Understated; overstated.** This reverses the directions. Panda recognized the gain too early, not too late, so it raised Year 1 income and left Year 2 short.\n\nOver the two years together, total income is right; the error is one of timing, which is exactly what the rule for gain contingencies controls.",
+      "followups": [
+        "How should Panda have disclosed the suit in Year 1?",
+        "What if the defendant had appealed the May award?",
+        "Would a settlement in February, Year 2, change Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01199.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rule that gain contingencies are never accrued. The idea: a loss that is probable and estimable is recorded at once, but even a probable gain waits until it is realized, because recording it early could recognize income that never arrives. The two sides are deliberately asymmetric.\n\nThe rule:\n\n- A gain contingency is recognized only when **realized**, typically when a court judgment is final or a settlement is reached.\n- Until then, a probable or reasonably possible gain may be disclosed, with care not to mislead readers about the likelihood of realizing it.\n- A jury verdict that the defendant has appealed is still a gain contingency.\n\nApplied to Panda: at December 31, Year 1, the trial had not even been held, so the suit was a gain contingency, however strong. The correct Year 1 treatment was disclosure only. The gain was realized in May, Year 2, when the court awarded $300,000 and the defendant paid without appealing, so it belongs in Year 2 income.\n\nBy recording a receivable and gain in Year 1, Panda moved $300,000 of income from Year 2 to Year 1. Year 1 net income is overstated, and because the May collection only cleared the receivable, Year 2 net income is understated by the same amount.\n\nThe chapter explains this in [Gain Contingencies](/far/liabilities/contingencies-and-commitments#gain-contingencies).",
+      "followups": [
+        "Is a jury verdict under appeal ever recognized?",
+        "When is a settlement realized if the cash comes later?",
+        "How should the note about a probable gain be worded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01199.mcq-explain-choices": 1,
+    "MCQ-FAR-01199.mcq-concept": 1,
+    "MCQ-FAR-01199.mcq-remember": 1
+  }
+}

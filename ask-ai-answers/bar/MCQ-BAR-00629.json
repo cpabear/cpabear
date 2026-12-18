@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00629",
+  "hash": "9b3e7cf8fdb8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00629.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,170,000. Contingent consideration can be a right to get consideration back as well as an obligation to pay more. Either way, it is recognized at its acquisition-date fair value as part of the consideration transferred. Polar's right to a refund is an asset worth $30,000, so the consideration is $1,200,000 - $30,000 = $1,170,000.\n\n**$1,100,000.** This subtracts the full $100,000 the sellers might return. The right is measured at fair value, which reflects the chance that Kodiak misses the target, so it is $30,000.\n\n**$1,170,000.** This is the answer.\n\n**$1,200,000.** This ignores the right because the refund is uncertain. Contingent consideration is recognized at fair value whatever the probability; the probability is built into the fair value.\n\n**$1,230,000.** This adds the $30,000 as if it were an earn-out Polar owes the sellers. A right to get money back is Polar's asset, so it reduces what Polar has given up.\n\nThe $25,000 of legal fees is expensed and stays out of the consideration.",
+      "followups": [
+        "What happens to the $30,000 asset if Kodiak misses the target?",
+        "How does this right affect goodwill?",
+        "What entry records the cash paid and the right?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00629.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests contingent consideration that runs in the acquirer's favor: a right to the return of consideration.\n\nThe idea: an earn-out raises the price if the acquiree does well, and a refund right lowers it if the acquiree does badly. Both are part of the price agreed for the business, so both are measured the same way: at fair value on the acquisition date, with the probability of payment reflected in that fair value rather than used as a test for recognition.\n\n| | Earn-out | Right to the return of consideration |\n|---|---|---|\n| Possible payment | Acquirer pays the sellers more | Sellers return part of the price |\n| Acquirer recognizes | A liability or equity | An asset |\n| Effect on consideration transferred | Increases it | Reduces it |\n| Measured at | Acquisition-date fair value | Acquisition-date fair value |\n\nPolar paid $1,200,000 and holds a right, worth $30,000, to get up to $100,000 back. The consideration transferred is $1,200,000 - $30,000 = $1,170,000, and goodwill is measured from that amount. The $25,000 of legal fees is expensed. See [Contingent Consideration](/bar/technical-accounting-combinations-and-reporting/business-combinations#contingent-consideration).",
+      "followups": [
+        "What if the right's fair value were $0?",
+        "How are later changes in an earn-out handled?",
+        "What if the target looked very likely to be met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00629.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the cash paid.** $1,200,000.\n2. **Identify the contingent consideration.** The sellers may have to return up to $100,000: a right for Polar, so an asset.\n3. **Measure it at fair value.** $30,000, not the $100,000 maximum.\n4. **Subtract the right.** $1,200,000 - $30,000 = $1,170,000.\n5. **Leave out the legal fees.** The $25,000 is expensed.\n\nThe answer is $1,170,000.\n\nOn the exam, ask which way the contingent money flows. Money that may come back to the acquirer reduces the consideration; money that may go out to the sellers increases it.",
+      "followups": [
+        "What goodwill results if Kodiak's net assets are $1,000,000?",
+        "What if Polar also owed a $50,000 earn-out?",
+        "How would an asset acquisition treat this right?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00629.mcq-explain-choices": 1,
+    "MCQ-BAR-00629.mcq-concept": 1,
+    "MCQ-BAR-00629.mcq-steps": 1
+  }
+}

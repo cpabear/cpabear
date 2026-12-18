@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00905",
+  "hash": "33f50cfdaddd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00905.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"An invoice for goods shipped in January, recorded in both records in December.\" A reconciliation finds only differences between the two records it compares, so an error made the same way in both leaves them in agreement.\n\n**A credit memo entered in the subledger that failed to post to the ledger.** The memo reduced the subledger but not the ledger, so the ledger would exceed the subledger by the memo's amount. The reconciliation would show it.\n\n**A manual entry to the control account for a customer price adjustment.** An entry posted directly to the control account never reaches the subledger, so the two would differ by its amount. That is why manual entries are the first place to look when a difference appears.\n\n**A customer payment applied in the subledger but credited to revenue in the ledger.** The subledger shows the customer's balance reduced, but the ledger's receivables were not, so the ledger would exceed the subledger.\n\n**An invoice for goods shipped in January, recorded in both records in December.** This is the answer. The same transaction is in both records, in the same wrong period, so they agree. Only evidence from outside the books, such as a cutoff test against shipping records, would show that the sale belongs in January.\n\nThe lesson is the chapter's: agreement is not proof. If a transaction is missing from both records, or both put it in the wrong period, the two agree and are both wrong.",
+      "followups": [
+        "How would a cutoff test find the January sale?",
+        "What other errors can leave both records in agreement?",
+        "Where should I look first when a difference appears?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00905.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A reconciliation compares two records and explains every difference between them. That makes it good at one kind of error and blind to another.\n\nIt catches errors that reach one record and not the other. In an integrated system the same transaction posts to the subledger and the control account, so differences come from a short list: a manual entry posted directly to the control account, a transaction in the subledger that never reached the ledger, a posting to the wrong ledger account, or two reports run as of different dates. The failed credit memo, the manual price adjustment, and the payment credited to revenue are all on that list, so each would show up as a difference.\n\nIt cannot catch an error made the same way in both records. If a transaction is missing from both, or both record it in the wrong period, the two agree and are both wrong. The chapter puts it in four words: agreement is not proof. So each reconciliation is paired with evidence from outside the books, such as the bank statement, the physical count, vendor statements, and shipping and receiving records around year-end.\n\nHere, the January shipment was invoiced and recorded in December in both the subledger and the ledger, so the reconciliation balances. Only comparing shipping records with the invoices around year-end would show that the sale and the receivable belong in January. That is why the invoice recorded in both records in December is the error that leaves them in agreement. See [Reconciling a Subledger to the General Ledger](/far/accounting-basics/reconciliations-and-rollforwards#reconciling-a-subledger-to-the-general-ledger).",
+      "followups": [
+        "Why do manual entries cause subledger differences?",
+        "How can two reports run on different dates differ?",
+        "What entry fixes a sale recorded in the wrong period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00905.mcq-explain-choices": 1,
+    "MCQ-FAR-00905.mcq-concept": 1,
+    "MCQ-FAR-00905.mcq-remember": 1
+  }
+}

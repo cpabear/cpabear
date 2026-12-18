@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00213",
+  "hash": "d0f36b00cd61",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00213.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $205,250. Dollar-value LIFO restates each year-end inventory to base-year prices to see whether the quantity grew or shrank, then prices each remaining layer at the index of the year it was added.\n\n**$205,250.** This is the answer. Year 1 at base-year prices: $231,000 ÷ 1.05 = $220,000, so a $20,000 layer was added in Year 1. Year 2 at base-year prices: $225,500 ÷ 1.10 = $205,000, a $15,000 decrease that comes out of the Year 1 layer, leaving $5,000 of it. Inventory is $200,000 × 1.00 + $5,000 × 1.05 = $205,250.\n\n**$205,500.** This prices the remaining $5,000 layer at the Year 2 index: $200,000 + $5,000 × 1.10. Each layer keeps the index of the year it was added, and this one came from Year 1.\n\n**$221,000.** This is the Year 1 balance, $200,000 + $20,000 × 1.05, carried forward unchanged. Inventory at base-year prices fell in Year 2, so part of the Year 1 layer was used up.\n\n**$225,500.** This is inventory at current year-end prices. Dollar-value LIFO uses that amount only as the starting point for the conversion to base-year prices.\n\nInventory at year-end prices fell only $5,500, from $231,000 to $225,500, but prices rose over the year, so the real quantity fell by $15,000 at base-year prices. That is why you deflate before comparing.",
+      "followups": [
+        "What if Year 2 inventory at base prices had risen?",
+        "How is the Year 1 layer priced at $21,000?",
+        "Which layer would a further decrease come from next?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00213.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests dollar-value LIFO. Instead of tracking units, the company measures its inventory in dollars at base-year prices, so a change in that measure is a change in quantity, not price. When quantity grows, a new layer is added at that year's price index. When it shrinks, the most recent layer is used up first, just as unit LIFO would do.\n\nThe rule, at each year-end:\n\n1. Convert inventory at year-end prices to base-year prices by dividing by the year's index.\n2. Compare with the prior year's base-year amount. An increase is a new layer; a decrease comes out of the most recent layer first, then older ones.\n3. Price each layer at the index for the year it was added.\n\n| Layer | At base-year prices | Index | Dollar-value LIFO |\n|---|---:|---:|---:|\n| Base | $200,000 | 1.00 | $200,000 |\n| Year 1 ($20,000, less $15,000 used up in Year 2) | 5,000 | 1.05 | 5,250 |\n| December 31, Year 2 | $205,000 | | $205,250 |\n\nYear 2's inventory of $225,500 ÷ 1.10 = $205,000 at base-year prices is $15,000 below Year 1's $220,000, so no Year 2 layer is added, and the decrease comes out of the Year 1 layer. The $5,000 left keeps its Year 1 index of 1.05. See [LIFO Layers and Dollar-Value LIFO](/far/assets/inventory#lifo-layers-and-dollar-value-lifo).",
+      "followups": [
+        "Why do companies use dollar-value LIFO instead of unit LIFO?",
+        "What is a LIFO liquidation, and why does it matter?",
+        "Does the LIFO conformity rule apply to dollar-value LIFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00213.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Convert Year 1 to base-year prices.** $231,000 ÷ 1.05 = $220,000.\n2. **Find the Year 1 layer.** $220,000 - $200,000 = $20,000 at base-year prices, priced at 1.05: $21,000. Year 1 inventory was $221,000.\n3. **Convert Year 2 to base-year prices.** $225,500 ÷ 1.10 = $205,000.\n4. **Compare.** $220,000 - $205,000 = a decrease of $15,000. No new layer; the decrease comes out of the most recent layer, Year 1, leaving $20,000 - $15,000 = $5,000.\n5. **Price the remaining layers.** Base: $200,000 × 1.00 = $200,000. Year 1: $5,000 × 1.05 = $5,250.\n6. **Add.** $200,000 + $5,250 = $205,250.\n\nOn the exam, always divide by the current index before comparing years, and price a surviving layer at its own year's index, never the current one.",
+      "followups": [
+        "What if Year 2 inventory at year-end prices were $264,000?",
+        "How would a Year 3 increase be layered?",
+        "What if the decrease exceeded the whole Year 1 layer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00213.mcq-explain-choices": 1,
+    "MCQ-FAR-00213.mcq-concept": 1,
+    "MCQ-FAR-00213.mcq-steps": 1
+  }
+}

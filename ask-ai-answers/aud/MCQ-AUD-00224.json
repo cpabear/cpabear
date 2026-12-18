@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00224",
+  "hash": "5bd461733ca8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00224.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the client whose one-time lawsuit settlement sharply cut this year's pretax income. Normalizing fixes a year that does not look like the entity's usual year.\n\n**A one-time lawsuit settlement cut this year's pretax income.** This is the answer. An unusual event has made current earnings exceptionally low, so a percentage of them would reflect the settlement rather than the business users are judging. A normalized figure, such as pretax income before the settlement or an average of recent years, may better reflect what users focus on.\n\n**Steady growth of about 5% a year for a decade.** Steady, predictable earnings are exactly when current-year pretax income works well as a benchmark. Nothing unusual happened, so there is nothing to normalize.\n\n**A not-for-profit whose donors focus on program spending.** This calls for a different benchmark, total expenses, not a normalized version of income. Choosing the benchmark and choosing the figure to apply it to are separate decisions, and this client's issue is the first.\n\n**Many misstatements in accrued liabilities in prior audits.** A history of misstatements affects performance materiality, which the auditor sets lower to leave more room for undetected misstatements. It does not change the figure the benchmark percentage is applied to.",
+      "followups": [
+        "How would the auditor average recent years' earnings?",
+        "Should an unusually high year be normalized too?",
+        "Is the normalized figure explained in the audit documentation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00224.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the auditor normalizes the benchmark figure. Setting overall materiality is two decisions: which benchmark (pretax income, revenue, total expenses, and so on), and which figure to apply the percentage to. Normalizing belongs to the second.\n\nThe rule: materiality is based on the relevant financial data, adjusted for significant changes in circumstances. When an unusual event makes the current year's earnings exceptionally high or low, the auditor may conclude that a normalized figure better reflects what users focus on: pretax income excluding the one-time item, or an average of recent years.\n\nThe reason is that users judge a business by its ongoing earnings. Suppose Bear Co. usually earns about $4,000,000 before taxes, but a one-time $3,000,000 lawsuit settlement cuts this year's figure to $1,000,000. Five percent of $1,000,000 is $50,000, a quarter of the $200,000 that 5% of Bear's usual earnings gives, and it reflects the settlement, not the business.\n\nThe other three clients need something else:\n\n| Client | What it needs |\n|---|---|\n| Steady 5% growth | Nothing: current pretax income works well |\n| Not-for-profit focused on program spending | A different benchmark, total expenses |\n| Many misstatements in prior audits | A lower performance materiality |\n\nSo the client with the lawsuit settlement is the one most likely to get a normalized amount. See [Normalized and Annualized Benchmarks](/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks).",
+      "followups": [
+        "How is normalizing different from annualizing?",
+        "Would a major acquisition change the figure used?",
+        "What if earnings have been near zero for years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00224.mcq-explain-choices": 1,
+    "MCQ-AUD-00224.mcq-concept": 1,
+    "MCQ-AUD-00224.mcq-remember": 1
+  }
+}

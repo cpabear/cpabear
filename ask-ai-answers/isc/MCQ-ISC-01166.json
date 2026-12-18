@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01166",
+  "hash": "5cdfbc92da2a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01166.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the accounts payable vendor file and new contracts. To test whether a list that management keeps is complete, the service auditor reads a record kept for another purpose, one that could show something the list leaves out.\n\n**The schedule of service credits paid to customers.** Service credits are paid when Polar misses an availability or performance commitment. They point to outages and possible incidents under DC4, not to the providers Polar relies on.\n\n**The accounts payable vendor file and new contracts.** This is the answer. A provider Polar relies on is ordinarily paid through accounts payable and works under a contract. A payee or a new contract that does not appear on the vendor list may be a provider whose controls Polar depends on, a possible subservice organization that DC7 would require the description to present.\n\n**Customer complaints and escalated help desk tickets.** These reveal outages, errors, and security concerns that were never logged as incidents. They bear on DC4, not on which vendors Polar uses.\n\n**Management's written statement that the vendor list is complete.** A statement from management repeats management's view. It cannot contradict the list it vouches for, so it gives the service auditor no independent evidence of completeness.\n\n| Record | What it can reveal |\n|---|---|\n| Schedule of service credits | Missed commitments (DC4) |\n| Complaints and escalated tickets | Outages and security concerns never logged as incidents (DC4) |\n| Board and committee minutes | Decisions on platforms, providers, and reorganizations (DC7, DC9) |\n| Correspondence with regulators and breach notifications | Incidents that triggered legal duties (DC4) |\n| Accounts payable vendor file and new contracts | Providers missing from the vendor list (DC7) |\n\nA vendor list not updated in 14 months makes the test more important but does not change which record answers it.",
+      "followups": [
+        "Would board minutes also reveal new providers?",
+        "How can service credits reveal an unlogged incident?",
+        "Is every vendor Polar pays a subservice organization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01166.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the service auditor checks whether management's own records are complete.\n\nIf a description is built from a list, it can only be as complete as the list. To check the list, the service auditor looks at records kept for some other reason, which would show a gap if one exists. Payments are a good trail: a company pays the providers it relies on.\n\nThe rule: the incident log and the change log are management's own records, and so is the vendor list. To test whether the DC4, DC7, and DC9 disclosures are complete, the service auditor also reads records kept for other purposes. The chapter lists several: service credits and customer complaints for incidents (DC4), board and committee minutes for decisions on platforms, providers, and reorganizations (DC7, DC9), correspondence with regulators for incidents that triggered legal duties (DC4), and the accounts payable vendor file and new contracts for providers missing from the vendor list (DC7). Each record sets an expectation that the description must answer.\n\nApplied to Polar: the description presents the two subservice organizations on a vendor list last updated 14 months ago, and the question is whether Polar began relying on other providers during the period. The accounts payable vendor file and new contracts show whom Polar paid and signed with, so they can reveal a provider the list misses. The service auditor then asks whether that provider's controls are needed to meet Polar's commitments, which would make it a subservice organization under DC7.\n\nSee [Records That Reveal Incidents and Changes](/isc/soc-engagements/the-system-description#records-that-reveal-incidents-and-changes).",
+      "followups": [
+        "Which record best reveals a reorganization of the security team?",
+        "How do breach notifications help test the incident log?",
+        "What makes a provider a subservice organization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01166.mcq-explain-choices": 1,
+    "MCQ-ISC-01166.mcq-concept": 1
+  }
+}

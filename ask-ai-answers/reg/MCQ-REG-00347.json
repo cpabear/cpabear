@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00347",
+  "hash": "7775ba496a9a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00347.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300. For property converted from personal use, the depreciable basis is the lesser of adjusted basis and fair market value at conversion, and a home office is 39-year nonresidential real property under the mid-month convention: $31,200 ÷ 39 × 4.5/12 = $300.\n\n**$300.** This is the answer. Split out the land first. The building's adjusted basis is $464,000 - $100,000 = $364,000, and its value on August 1, 2026, is $422,000 - $110,000 = $312,000. The lesser is $312,000, and the office is 10% of it: $31,200. A full year is $31,200 ÷ 39 = $800, and the mid-month convention allows half of August plus September through December, 4.5 months: $800 × 4.5/12 = $300.\n\n**$350.** This uses the building's adjusted basis: $364,000 × 10% = $36,400, and $36,400 ÷ 39 × 4.5/12 = $350. When value has fallen below basis, the lower value controls, so a decline in value while the home was personal is never deducted as depreciation.\n\n**$425.** This uses 27.5 years: $31,200 ÷ 27.5 × 4.5/12 ≈ $425. The 27.5-year period is for buildings rented out as dwellings. The business part of a home is nonresidential real property, depreciated over 39 years, even though the home itself is residential.\n\n**$800.** This is a full year's depreciation. The office was placed in service on August 1, 2026, the date of conversion, not when Sam bought the home in 2018, so 2026 gets only 4.5 months.\n\nThe note that Sam's business income far exceeds his home office expenses is there so that nothing limits the deduction; it does not enter the computation.",
+      "followups": [
+        "Why is the land split out before comparing values?",
+        "What if the home were worth more than Sam paid?",
+        "Why isn't a home office residential rental property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00347.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two inputs a reviewer checks when personal property is put to business use: the basis and the class.\n\n**Basis.** Software usually takes cost as the basis, but for converted property the depreciable basis is the lesser of the property's adjusted basis and its fair market value on the date of conversion. That keeps a decline in value while the property was personal from being deducted as depreciation. For a home, only the building is depreciable, so the land is split out of both figures before the lesser one is chosen. The placed-in-service date is the date of conversion, not the purchase date.\n\n**Class.** The business part of a home is nonresidential real property: 39-year straight-line under the mid-month convention. The 27.5-year period is only for buildings rented out as dwellings.\n\nFor Sam:\n\n| | Home | Land | Building |\n|---|---:|---:|---:|\n| Adjusted basis | $464,000 | $100,000 | $364,000 |\n| Value on August 1, 2026 | $422,000 | $110,000 | $312,000 |\n\nThe lesser building figure is $312,000, and the office is 10% of it: $31,200. Over 39 years that is $800 a year, and from the middle of August through December, 4.5 months, it is $800 × 4.5/12 = $300. See [Property Converted From Personal Use](/reg/property-transactions/how-to-review-a-depreciation-schedule#property-converted-from-personal-use).",
+      "followups": [
+        "What placed-in-service date goes on Sam's schedule?",
+        "How is a converted car's depreciable basis figured?",
+        "What if the office were 15% of the home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00347.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split out the land.** Building adjusted basis: $464,000 - $100,000 = $364,000. Building value at conversion: $422,000 - $110,000 = $312,000.\n2. **Take the lesser.** $312,000 is lower, so it is the building's basis for depreciation.\n3. **Apply the business percentage.** $312,000 × 10% = $31,200.\n4. **Pick the class.** A home office is nonresidential real property: 39-year straight-line, mid-month convention.\n5. **Compute a full year.** $31,200 ÷ 39 = $800.\n6. **Count the months.** Placed in service August 1 and treated as placed in service mid-August: half of August plus September through December = 4.5 months.\n7. **Compute 2026 depreciation.** $800 × 4.5/12 = $300.\n\nThe answer is $300. On the exam, when a stem gives both cost and value for a converted asset, it is testing the lesser-of rule. Split the land out of both numbers before comparing them.",
+      "followups": [
+        "What would Sam's 2027 depreciation on the office be?",
+        "Why does August count as only half a month?",
+        "What if the conversion had happened on January 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00347.mcq-explain-choices": 1,
+    "MCQ-REG-00347.mcq-concept": 1,
+    "MCQ-REG-00347.mcq-steps": 1
+  }
+}

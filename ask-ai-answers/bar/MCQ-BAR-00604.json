@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00604",
+  "hash": "d9dda62dd9e1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00604.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $650,000. In a business combination, a contingency whose acquisition-date fair value can be determined is recognized at that fair value, even if ASC 450 would accrue nothing. Grizzly recognizes the lawsuit at $150,000, so identifiable net assets are $2,500,000 - $150,000 = $2,350,000, and goodwill is $3,000,000 - $2,350,000 = $650,000.\n\n**$350,000.** This adds the $150,000 liability to the net assets instead of subtracting it: $3,000,000 - ($2,500,000 + $150,000) = $350,000. A liability assumed reduces the identifiable net assets, which increases goodwill.\n\n**$500,000.** This applies ASC 450 and recognizes nothing because the loss is only reasonably possible: $3,000,000 - $2,500,000 = $500,000. In a business combination, the fair value test comes first, and here the fair value can be determined from recent settlements.\n\n**$650,000.** This is the answer.\n\n**$900,000.** This measures the liability at the $400,000 of damages if Cub loses: $3,000,000 - ($2,500,000 - $400,000) = $900,000. Fair value reflects the chance of losing as well as the amount, which is why it is $150,000.\n\nThe lawyers' judgment and Cub's lack of an accrual pull toward the ASC 450 rule, but they decide nothing once the fair value can be determined.",
+      "followups": [
+        "What if Grizzly could not determine the fair value?",
+        "How would a seller's indemnity change goodwill?",
+        "What if the loss were probable and estimable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00604.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a business combination recognizes an acquiree's contingencies, which differs from ASC 450.\n\nThe idea: under ASC 450, a company accrues a loss contingency only when the loss is probable and can be reasonably estimated. An acquirer, though, is measuring what it bought at fair value, and a pending lawsuit is part of what it took on even if losing is only reasonably possible. Fair value captures that by reflecting the chance of losing as well as the amount.\n\nThe rule:\n\n1. If the acquisition-date fair value of the contingency can be determined during the measurement period, recognize it at that fair value.\n2. If it cannot, recognize it only if it is probable that the liability had been incurred at the acquisition date and the amount can be reasonably estimated.\n3. Otherwise, recognize nothing at the acquisition date, and account for the contingency afterward under ASC 450.\n\n| | Cub on its own (ASC 450) | Grizzly's acquisition accounting |\n|---|---|---|\n| Test | Probable and reasonably estimable | Fair value can be determined |\n| Lawsuit liability | $0, only reasonably possible | $150,000 |\n\nGrizzly can determine the fair value from recent settlements of similar suits, so the first rule applies. Identifiable net assets are $2,500,000 - $150,000 = $2,350,000, and goodwill is $3,000,000 - $2,350,000 = $650,000. See [Contingencies and Indemnification Assets](/bar/technical-accounting-combinations-and-reporting/business-combinations#contingencies-and-indemnification-assets).",
+      "followups": [
+        "Why can fair value put a reasonably possible loss on the books?",
+        "What happens if the fair value appears later in the measurement period?",
+        "How does an indemnification asset follow this liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00604.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether to recognize the lawsuit.** Grizzly can determine its acquisition-date fair value, so it recognizes the liability at fair value, whatever ASC 450's probable threshold would say.\n2. **Use fair value, not the damages.** The liability is $150,000, which already reflects the chance of losing. The $400,000 is only the amount if Cub loses.\n3. **Compute identifiable net assets.** $2,500,000 - $150,000 = $2,350,000.\n4. **Compute goodwill.** $3,000,000 - $2,350,000 = $650,000.\n\nThe answer is $650,000.\n\nOn the exam, when a business combination stem gives a contingency's fair value, use it. The probable, reasonably possible, and remote labels matter only when fair value cannot be determined.",
+      "followups": [
+        "What would goodwill be if fair value were $250,000?",
+        "Would a measurement period appraisal change this liability?",
+        "What would goodwill be with no lawsuit at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00604.mcq-explain-choices": 1,
+    "MCQ-BAR-00604.mcq-concept": 1,
+    "MCQ-BAR-00604.mcq-steps": 1
+  }
+}

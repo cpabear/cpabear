@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01398",
+  "hash": "dd89962fc771",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01398.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.16. The profitability index is the present value of the future cash flows divided by the initial investment, and that present value is the investment plus the NPV.\n\n**0.16.** This divides the NPV by the investment, $40,000 ÷ $250,000. That ratio shows the value each dollar adds beyond its cost, but the profitability index divides the whole present value of the inflows, $290,000, by the investment. The two differ by exactly 1.\n\n**0.86.** This divides $250,000 by $290,000, turning the ratio upside down. The present value of the future cash flows goes on top, so a project that creates value has an index above 1.0.\n\n**1.16.** This is the answer. NPV = present value of inflows - investment, so the present value of the inflows is $250,000 + $40,000 = $290,000, and $290,000 ÷ $250,000 = 1.16.\n\n**1.44.** This divides the undiscounted inflows, $360,000, by the investment. The index uses present values discounted at the required return. Undiscounted cash ignores the time value of money and overstates the return.\n\nThe 3.4-year payback period plays no part. A PI of 1.16 agrees with the positive NPV: each dollar Panda invests returns about $1.16 in present value.",
+      "followups": [
+        "How do I rank projects under capital rationing?",
+        "What PI goes with an NPV of zero?",
+        "Why can PI ranking fail when projects can't be split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01398.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the profitability index, which measures value per dollar invested rather than in total. It answers the question: how much present value does each dollar of investment buy?\n\nThe rule: PI = present value of future cash flows ÷ initial investment. A PI above 1.0 means the present value of the inflows exceeds the cost, the same as a positive NPV; below 1.0 means a negative NPV. Because NPV = present value of inflows - investment, you can also find PI as 1 + NPV ÷ investment.\n\nApplied to Panda: the question gives the NPV, $40,000, not the present value of the inflows. Add it back to the investment: $250,000 + $40,000 = $290,000. Then PI = $290,000 ÷ $250,000 = 1.16, or 1 + $40,000 ÷ $250,000 = 1.16. The $360,000 of undiscounted inflows and the 3.4-year payback are not inputs to the index.\n\nPI is most useful under capital rationing, when a company has more positive-NPV projects than it can fund and must rank them. The highest-PI projects give the most present value per dollar of a limited budget, though when projects cannot be split, the goal is the combination with the largest total NPV.\n\nThe chapter's section on [Profitability Index (PI)](/bar/business-analysis-prospective/investment-alternatives#profitability-index-pi) shows the formula and the capital rationing approach.",
+      "followups": [
+        "When should I use PI instead of NPV?",
+        "Can a project have a high PI but low NPV?",
+        "What does a PI below 1.0 tell me?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01398.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recall the formula.** PI = present value of future cash flows ÷ initial investment.\n2. **Find the present value of the inflows.** NPV = present value - investment, so present value = $250,000 + $40,000 = $290,000.\n3. **Divide.** $290,000 ÷ $250,000 = 1.16.\n4. **Check.** 1 + NPV ÷ investment = 1 + $40,000 ÷ $250,000 = 1.16. It is above 1.0, consistent with a positive NPV.\n5. **Set aside the extras.** The $360,000 is undiscounted, and payback is irrelevant.\n\nThe answer is 1.16. On the exam, when a question gives NPV instead of the present value of the inflows, add the investment back before dividing.",
+      "followups": [
+        "What would PI be if NPV were negative $40,000?",
+        "What if the project cost $300,000 with the same inflows?",
+        "How does PI relate to the project's IRR?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01398.mcq-explain-choices": 1,
+    "MCQ-BAR-01398.mcq-concept": 1,
+    "MCQ-BAR-01398.mcq-steps": 1
+  }
+}

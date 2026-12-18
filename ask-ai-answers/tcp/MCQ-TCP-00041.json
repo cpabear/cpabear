@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00041",
+  "hash": "ecbc45a94681",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00041.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $31,000. The long-term Polar Inc. stock is deducted at its $25,000 value, the short-term Grizzly Inc. stock only at its $8,000 basis, and the $33,000 total is then reduced by the 0.5% floor.\n\n**$16,000.** This deducts both blocks at basis: $10,000 + $8,000 = $18,000, less the $2,000 floor. The Grizzly Inc. stock is limited to basis, but the Polar Inc. stock, held 4 years, is long-term capital gain property, deductible at its full $25,000 fair market value when given to a public charity.\n\n**$31,000.** This is the answer. $25,000 + $8,000 = $33,000, far below the AGI limits (30% of AGI for long-term capital gain property at FMV, 50% for ordinary income property). Starting in 2026, gifts are deductible only to the extent they exceed 0.5% of the contribution base, here 0.5% × $400,000 = $2,000, so the deduction is $33,000 - $2,000 = $31,000.\n\n**$33,000.** This values both blocks correctly but leaves out the 0.5% floor, which applies to the year's total itemized gifts from 2026 on.\n\n**$34,000.** This deducts the Grizzly Inc. stock at its $11,000 value: $25,000 + $11,000 - $2,000. Stock held 7 months is ordinary income property, deductible only at basis (or FMV if lower), so its $3,000 of short-term appreciation is never deducted.\n\nPat's 35% bracket does not enter the computation: it sets what the deduction saves, not how much is deducted. The one check it raises is the 2/37 limit, which reaches only donors whose taxable income plus itemized deductions reaches the 37% bracket, and Pat's $400,000 of AGI caps that sum far below it.",
+      "followups": [
+        "What if Pat held the Grizzly stock 13 months?",
+        "Would selling the Polar stock and giving cash save more?",
+        "How does the 30% AGI limit apply here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00041.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a gift of property is measured, and the two limits OBBBA added to the charitable deduction.\n\nThe idea is that a donor deducts property at fair market value only when the appreciation would have been long-term capital gain. Appreciation that would have been ordinary income or short-term gain is not deductible, so the deduction falls back to basis.\n\nFor gifts to a public charity:\n\n| Property | Deduction | AGI limit |\n|---|---|---|\n| Long-term capital gain property (held more than 1 year) | Fair market value | 30% |\n| Ordinary income property (including property held 1 year or less) | Basis (or FMV if lower) | 50% |\n\nTwo more rules apply starting in 2026. The year's total itemized gifts are deductible only above a floor of 0.5% of the contribution base (generally AGI). And the 2/37 limit trims itemized deductions for donors whose taxable income plus itemized deductions reaches the 37% bracket.\n\nFor Pat, the Polar Inc. stock, held 4 years, counts at its $25,000 FMV, and the Grizzly Inc. stock, held 7 months, at its $8,000 basis, for $33,000, well within both AGI limits. The floor is 0.5% × $400,000 = $2,000, and Pat's $400,000 of AGI keeps taxable income plus itemized deductions far below the 37% bracket. That leaves $33,000 - $2,000 = $31,000, the answer. Waiting until the Grizzly Inc. stock had been held more than one year would have raised its deduction to $11,000. See [Charitable Contributions of Noncash Property](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property).",
+      "followups": [
+        "What is the deduction if Pat gave $33,000 in cash instead?",
+        "When can a donor elect to deduct capital gain property at basis?",
+        "What happens to gifts that exceed the AGI limits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00041.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each block by holding period.** Polar Inc., held 4 years, is long-term capital gain property. Grizzly Inc., held 7 months, is ordinary income property.\n2. **Value each gift.** Polar Inc. at fair market value: $25,000. Grizzly Inc. at the lower of basis or FMV: $8,000.\n3. **Total the gifts.** $25,000 + $8,000 = $33,000.\n4. **Check the AGI limits.** 30% × $400,000 = $120,000 for the FMV gift and 50% × $400,000 = $200,000 for the basis gift. Neither binds.\n5. **Apply the 0.5% floor.** 0.5% × $400,000 = $2,000, so $33,000 - $2,000 = $31,000.\n6. **Check the 2/37 limit.** Taxable income plus itemized deductions cannot exceed Pat's $400,000 AGI, far below the start of the 37% bracket for a single filer, so it does not apply.\n\nAnswer: $31,000.\n\nThe 35% bracket is not part of the computation. On the exam, read the holding period of every block of donated stock first: one year or less means basis, and that single fact usually separates the right answer from the distractors.",
+      "followups": [
+        "What tax does Pat save at a 35% rate?",
+        "What if Pat's AGI were only $40,000?",
+        "Does the floor apply to a non-itemizer's cash gifts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00041.mcq-explain-choices": 2,
+    "MCQ-TCP-00041.mcq-concept": 2,
+    "MCQ-TCP-00041.mcq-steps": 2
+  }
+}

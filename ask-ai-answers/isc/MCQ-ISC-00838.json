@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00838",
+  "hash": "43a2a530cea8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00838.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a trading partner agreement. Before two companies exchange documents by EDI, they set out each party's responsibilities in a trading partner agreement, and the facts describe exactly those terms: liability for transmission errors, acknowledgment timing, and security methods.\n\n**A trading partner agreement.** This is the answer. The agreement is the written foundation of the exchange. It decides who bears the loss when something goes wrong, what each party must do, and how documents will be secured and confirmed. The other EDI controls operate under it.\n\n**A value-added network.** A VAN is a third-party network provider that receives, stores, and forwards each partner's documents. Bear and Grizzly already plan to use one, but it is the carrier for their documents, not a statement of their responsibilities to each other.\n\n**An acknowledgment of each transmission.** Acknowledgments confirm that each transmission was received, which supports completeness. The partners are deciding how soon acknowledgments must arrive, which is one term in their agreement, not the agreement itself.\n\n**Authentication of each trading partner.** Authentication confirms that a document comes from the partner it claims to come from. It is one of the security methods the partners will agree on, again a term in the agreement.\n\nThe common EDI controls fit together this way: the trading partner agreement assigns responsibilities; authentication, encryption, and acknowledgments protect each transmission; and edit checks and logs cover the documents once they arrive.",
+      "followups": [
+        "Why does EDI raise the risk of fictitious transactions?",
+        "How can Bear detect an EDI order that never arrived?",
+        "What does encryption protect in an EDI exchange?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00838.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the controls over electronic data interchange. EDI is the computer-to-computer exchange of business documents, such as purchase orders, invoices, shipping notices, and payment remittances, between trading partners in a standard format, so the receiving system can process each document without anyone re-entering it. Partners connect directly or through a value-added network, a third party that receives, stores, and forwards their documents.\n\nEDI removes keying errors but also removes the paper trail and most human review. Its risks are unauthorized or fictitious transactions, transmission errors, and duplicate processing. The chapter lists the common controls:\n\n- A trading partner agreement that sets out each party's responsibilities\n- Authentication of each partner\n- Encryption in transit\n- Acknowledgments confirming each transmission was received\n- Edit checks on incoming documents\n- Logs of all transactions sent and received\n\nBear and Grizzly have not started exchanging documents. They are deciding, in writing and in advance, who bears the loss from a garbled order, how fast acknowledgments must come, and what security each uses. That is the trading partner agreement. Acknowledgments and authentication will be terms within it, and the VAN is simply the network the documents travel over.\n\nSee [Electronic Data Interchange (EDI)](/isc/information-systems/enterprise-and-accounting-information-systems#electronic-data-interchange-edi).",
+      "followups": [
+        "What does a value-added network do?",
+        "Which EDI control stops an impostor's orders?",
+        "How does EDI speed up the purchase-to-pay cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00838.mcq-explain-choices": 1,
+    "MCQ-ISC-00838.mcq-concept": 1
+  }
+}

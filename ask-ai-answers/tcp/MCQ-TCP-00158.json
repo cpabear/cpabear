@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00158",
+  "hash": "c693945aff3d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00158.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000. Pat's exclusion is her own $15,000,000 plus her husband's $8,000,000 DSUE amount, and the $2,000,000 of gifts above that is taxed at 40%.\n\n**$0.** This adds her husband's full $13,990,000 exclusion to her own: $15,000,000 + $13,990,000 = $28,990,000, more than her gifts. Only the part he did not use carries over: $13,990,000 - $5,990,000 = $8,000,000.\n\n**$396,000.** This measures the DSUE amount with the 2026 exclusion: $15,000,000 - $5,990,000 = $9,010,000, so Pat's exclusion becomes $24,010,000, and ($25,000,000 - $24,010,000) × 40% = $396,000. The DSUE amount is fixed at the husband's death, using the $13,990,000 then in effect, and is not indexed afterward.\n\n**$800,000.** This is the answer. The DSUE amount is $13,990,000 - $5,990,000 = $8,000,000. Pat's exclusion is $15,000,000 + $8,000,000 = $23,000,000. Her gifts exceed it by $25,000,000 - $23,000,000 = $2,000,000, and her cumulative transfers are far above $1,000,000, so the excess is taxed at 40%: $800,000.\n\n**$4,000,000.** This ignores the DSUE amount: ($25,000,000 - $15,000,000) × 40%. Because the executor elected portability on a timely return, Pat adds her husband's unused exclusion to her own and may use it for lifetime gifts.\n\nWithout the election, the $8,000,000 of unused exclusion would have been lost, costing Pat 40% × $8,000,000 = $3,200,000 more in gift tax.",
+      "followups": [
+        "Does Pat use the DSUE amount before her own exclusion?",
+        "What if the executor had missed the portability election?",
+        "What happens to the DSUE amount if Pat remarries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00158.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests portability, the rule that lets a surviving spouse use the exclusion a deceased spouse left unused.\n\nEach person has a basic exclusion amount that shelters taxable gifts and the taxable estate combined. If the first spouse to die does not use all of it, the executor can elect, on a timely estate tax return, to pass the unused part to the survivor. That amount is the **deceased spousal unused exclusion (DSUE)**.\n\nThe rules:\n\n1. The DSUE amount is the lesser of the basic exclusion amount at the first spouse's death or the part of it that the taxable estate and adjusted taxable gifts did not use.\n2. It is **fixed at that death** and not indexed afterward.\n3. The survivor adds it to the survivor's own basic exclusion amount and uses it first, for gifts or at death.\n4. Only the most recently deceased spouse's DSUE amount counts.\n\n| Item | Amount |\n|---|---:|\n| Husband's exclusion at his 2025 death | $13,990,000 |\n| Used by his taxable estate and adjusted taxable gifts | (5,990,000) |\n| DSUE amount | $8,000,000 |\n| Pat's own 2026 basic exclusion amount | 15,000,000 |\n| Pat's total exclusion | $23,000,000 |\n| Pat's 2026 taxable gifts | $25,000,000 |\n| Excess, taxed at 40% | $2,000,000 |\n\nGift tax is 40% × $2,000,000 = $800,000. See [One Rate Schedule, One Credit](/tcp/gift-taxation/#one-rate-schedule-one-credit).",
+      "followups": [
+        "Why isn't the DSUE amount indexed after 2025?",
+        "How does the unified credit relate to the exclusion?",
+        "Could Pat use the DSUE amount at her death instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00158.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the DSUE amount.** Husband's exclusion at death $13,990,000 - $5,990,000 used = $8,000,000. It stays fixed at that figure.\n2. **Find Pat's total exclusion for 2026.** $15,000,000 + $8,000,000 = $23,000,000.\n3. **Compare it with her gifts.** She made no earlier taxable gifts, so cumulative gifts are $25,000,000. Excess: $25,000,000 - $23,000,000 = $2,000,000.\n4. **Apply the rate.** Cumulative transfers are far above $1,000,000, so the excess is taxed at 40%: $2,000,000 × 40% = $800,000.\n\nAnswer: $800,000.\n\nThe shortcut in step 4 works because both the gifts and the exclusion are far above $1,000,000, where every dollar is taxed at 40%. In that range, the gift tax is simply 40% of the excess over the exclusion.",
+      "followups": [
+        "How would the tax change if Pat gave $20,000,000?",
+        "What is the tentative tax on $25,000,000?",
+        "How much exclusion is left for Pat's estate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00158.mcq-explain-choices": 1,
+    "MCQ-TCP-00158.mcq-concept": 1,
+    "MCQ-TCP-00158.mcq-steps": 1
+  }
+}

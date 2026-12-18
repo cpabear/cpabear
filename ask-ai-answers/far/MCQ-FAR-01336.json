@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01336",
+  "hash": "e754fb7779d3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01336.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $12,000 loss. Only a transaction to be settled in a currency other than the functional currency creates exposure, and only the monetary items it leaves behind (cash, receivables, and payables) are remeasured at the balance sheet date.\n\n**$12,000 gain.** This gets the direction backward. The euro fell from $1.10 to $1.06, so each euro Polar will collect is worth fewer dollars. A weaker foreign currency is a loss on a receivable; it would be a gain only on a payable.\n\n**$12,000 loss.** This is the answer. The German receivable was recorded at €300,000 × $1.10 = $330,000 and is remeasured to €300,000 × $1.06 = $318,000, a $12,000 loss in Year 1 net income.\n\n**$16,000 loss.** This also remeasures the equipment, adding €100,000 × $0.04 = $4,000. The purchase was a foreign currency transaction, but Polar paid at once, so no payable is left to remeasure, and the equipment is a nonmonetary item. It stays at its historical cost of $110,000.\n\n**$18,000 loss.** This treats the Canadian sale as exposed: it converts the $150,000 to C$200,000 at $0.75 and remeasures it at $0.72, a $6,000 loss. But the sale was invoiced in U.S. dollars, so Polar will collect exactly $150,000. The customer's location does not matter; the currency of settlement does.\n\n| Item | Settled in | Monetary item left at year-end | Remeasured? |\n|---|---|---|---|\n| German sale | Euros | Euro receivable | Yes |\n| Canadian sale | U.S. dollars | Dollar receivable | No |\n| Italian equipment | Euros, paid at once | None | No |",
+      "followups": [
+        "What if Polar had not yet paid for the equipment?",
+        "Would euro cash in a bank account be remeasured?",
+        "What if the Canadian sale were invoiced in Canadian dollars?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01336.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which items expose a company to exchange rate changes. Two filters decide it.\n\nFirst, is the transaction denominated in a foreign currency? A foreign currency transaction is one to be settled in a currency other than the entity's functional currency. The other party's location does not matter: a sale to a Canadian customer invoiced in U.S. dollars fixes the receivable in dollars, and the customer bears the exchange risk.\n\nSecond, does the transaction leave a monetary item behind? Monetary items (cash, receivables, and payables denominated in the foreign currency) are remeasured to the spot rate at each balance sheet date, and the change is a transaction gain or loss in net income. Nonmonetary items, such as inventory or equipment, stay at their historical dollar amount.\n\nApplied to Polar, the German sale passes both filters, and its receivable drops from $330,000 to $318,000, a $12,000 loss. The Canadian sale fails the first filter, because it is settled in dollars. The equipment purchase passes the first filter but fails the second: Polar paid at once, so no payable remains, and the equipment stays at $110,000. The net transaction loss is $12,000.\n\nThe chapter sets out the rule in [What Counts as a Foreign Currency Transaction](/far/special-topics-and-transactions/foreign-currency-issues#what-counts-as-a-foreign-currency-transaction).",
+      "followups": [
+        "Is a loan from a U.S. bank repayable in euros exposed?",
+        "Why is equipment a nonmonetary item?",
+        "Where does the transaction loss appear in the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01336.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the foreign currency items.** The German sale is invoiced in euros. The Canadian sale is in U.S. dollars, so it drops out. The equipment was bought for euros.\n2. **Keep only monetary items still outstanding.** The euro receivable is outstanding. The equipment was paid at once, so no payable remains, and the equipment is nonmonetary.\n3. **Record the receivable at the transaction date.** €300,000 × $1.10 = $330,000.\n4. **Remeasure it at year-end.** €300,000 × $1.06 = $318,000.\n5. **Compute and sign the change.** $330,000 - $318,000 = $12,000. The euro weakened and this is a receivable, so it is a loss.\n\nPolar reports a $12,000 transaction loss. On the exam, screen each item with two questions before computing anything: what currency settles it, and is it monetary?",
+      "followups": [
+        "What journal entry records the loss on December 31?",
+        "How would the result change if the euro rose to $1.12?",
+        "How does Polar record the collection on February 1, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01336.mcq-explain-choices": 1,
+    "MCQ-FAR-01336.mcq-concept": 1,
+    "MCQ-FAR-01336.mcq-steps": 1
+  }
+}

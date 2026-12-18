@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01122",
+  "hash": "11e22cc346ab",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01122.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is CC9, risk mitigation. The supplemental criteria, CC6 through CC9, add security detail that COSO's principles do not spell out, and CC9 covers business disruption and vendor risk.\n\n**CC4, monitoring activities.** CC4 restates COSO's monitoring principles: ongoing and separate evaluations of whether the entity's own internal control is working, and communicating deficiencies. The word \"reviews\" in the control makes CC4 tempting, but the review checks whether a vendor met its contract, which is managing vendor risk.\n\n**CC6, logical and physical access.** CC6 covers logical and physical access to systems and data. A vendor's security requirements may well include access rules, but the control itself assesses vendors, sets contract terms, and checks compliance. The mistake is mapping the control by a detail rather than by what it does.\n\n**CC8, change management.** CC8 covers authorizing, testing, and approving changes to the system before they are deployed. Nothing in this control changes the system, so CC8 is a criterion from another topic.\n\n**CC9, risk mitigation.** This is the answer. Assessing a vendor's risks before engaging it, writing security requirements into the contract, and reviewing each year whether the vendor met them is vendor risk management, which CC9 addresses.\n\n| Criteria | Topic |\n|---|---|\n| CC1 to CC5 | COSO's 17 principles, by component |\n| CC6 | Logical and physical access |\n| CC7 | System operations |\n| CC8 | Change management |\n| CC9 | Risk mitigation: business disruption and vendor risk |\n\nKodiak's 85 vendors, 12 of which handle customer data, show how far the control reaches, but they do not change where it maps.",
+      "followups": [
+        "Which criteria cover detecting and responding to security events?",
+        "How do CC1 to CC5 relate to COSO's components?",
+        "When do the additional specific criteria apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01122.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the common criteria are organized, and in particular what the supplemental criteria cover.\n\nThe common criteria apply in every SOC 2® examination and are the complete criteria for security. They have two layers. The first restates the COSO Internal Control - Integrated Framework (2013), so anyone who knows COSO already knows its shape. The second adds security topics that COSO's principles do not spell out.\n\nThe rule:\n\n- **CC1 through CC5** restate COSO's 17 principles, grouped by its five components: control environment, information and communication, risk assessment, monitoring activities, and control activities.\n- **CC6 through CC9** are supplemental criteria: CC6 for logical and physical access, CC7 for system operations (detecting and responding to security events), CC8 for change management, and CC9 for risk mitigation (business disruption and vendor risk).\n\nApplied to Kodiak: the control assesses each vendor that will handle customer data, writes Kodiak's security requirements into the contract, and checks each year whether the vendor met them. That is managing the risk that vendors bring, so it maps to CC9. It does not grant or restrict access (CC6), change the system (CC8), or evaluate Kodiak's own internal control (CC4).\n\nSee [How the Criteria Are Organized](/isc/soc-engagements/planning-and-performing-soc-engagements#how-the-criteria-are-organized).",
+      "followups": [
+        "What are points of focus, and must each be addressed?",
+        "Which COSO component does CC3 restate?",
+        "What are the additional criteria for availability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01122.mcq-explain-choices": 1,
+    "MCQ-ISC-01122.mcq-concept": 1
+  }
+}

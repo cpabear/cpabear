@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01885",
+  "hash": "a3b82bce6f21",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01885.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the examination report refers to the separate report as an integral part of the GAGAS examination. GAGAS requires the auditor to report all significant deficiencies and material weaknesses it identified, and it lets the auditor put them in a separate report as long as the examination report points to it.\n\n**Nothing, because Sloth complied in all material respects.** Compliance decides the opinion, not whether control findings are reported. GAGAS adds internal control reporting to the examination, so the material weakness must be reported whether or not Sloth complied. Discussing it with the chief information officer during the engagement does not change that either.\n\n**Qualify the opinion on compliance because of the material weakness.** This mixes up the subject matter and the control findings. The opinion is on compliance, and Sloth complied in all material respects, so it stays unmodified. A weakness in controls is reported, but it is not noncompliance.\n\n**Refer to it as an integral part of the GAGAS examination.** This is right. When the auditor reports deficiencies, noncompliance, or fraud in a separate report, the examination report refers to that report and states that it is an integral part of the GAGAS examination. That way a reader of the opinion does not miss the control findings.\n\n**Express a separate opinion on internal control over compliance.** GAGAS asks the auditor to report the deficiencies it found, not to give an opinion on the controls. An opinion on the effectiveness of internal control over compliance would take its own examination engagement, under the general examination standard, AT-C 205.",
+      "followups": [
+        "How is less-than-material noncompliance reported under GAGAS?",
+        "Does GAGAS add requirements to agreed-upon procedures on compliance?",
+        "Must a significant deficiency also be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01885.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what Government Auditing Standards add to a compliance examination, and how the reporting works when the auditor uses a separate report.\n\nThe idea: a grantor or contracting agency that requires a GAGAS examination wants more than an opinion on compliance. It also wants to hear about weaknesses in the controls that keep the entity compliant, and about serious noncompliance and fraud. GAGAS builds those findings into the reporting.\n\nThe rule: GAGAS incorporates the attestation standards and adds reporting requirements. The examination report states that the examination was conducted in accordance with GAGAS and includes:\n\n- all significant deficiencies and material weaknesses in internal control that the auditor identified, even those communicated earlier, and\n- identified or suspected noncompliance with a material effect on the subject matter, and material fraud.\n\nIf the auditor reports these matters in a separate report, the examination report refers to it and states that it is an integral part of the GAGAS examination. Noncompliance or fraud that is less than material but warrants the attention of those charged with governance goes to officials in writing instead.\n\nApplied to Sloth: Sloth complied in all material respects, so the opinion on compliance is unmodified. The material weakness in access controls must still be reported, and because the auditor chose a separate report, the examination report refers to it as an integral part of the GAGAS examination.\n\nSee [Compliance Examinations Under Government Auditing Standards](/aud/attestation-and-review-engagements/reporting-on-compliance#compliance-examinations-under-government-auditing-standards).",
+      "followups": [
+        "What if Sloth also had material noncompliance?",
+        "Where does less-than-material fraud get reported?",
+        "What does a GAGAS agreed-upon procedures report include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01885.mcq-explain-choices": 1,
+    "MCQ-AUD-01885.mcq-concept": 1
+  }
+}

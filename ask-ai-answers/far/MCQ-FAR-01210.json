@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01210",
+  "hash": "7f02742e6a30",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01210.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. Maintenance included in a product's price is a separate performance obligation: it takes its share of the price, allocated by standalone selling prices, and that share is earned over the coverage period.\n\n**$24,000.** This earns a full year of the plans in Year 1: $48,000 × 12/24 = $24,000 left. The ovens were sold on July 1, so only 6 of the 24 months passed by December 31, Year 1.\n\n**$36,000.** This is the answer. Each plan's share is $4,800 × 500/5,000 = $480, or $48,000 for 100 ovens. Six months are earned, $12,000, and 18 months remain: $48,000 × 18/24 = $36,000.\n\n**$37,500.** This gives each plan its full $500 standalone price: 100 × $500 × 18/24. The bundle sells for $4,800, $200 less than the $5,000 total of standalone prices, and that discount is shared by the oven and the plan in proportion to their standalone selling prices.\n\n**$48,000.** This defers the plans' whole share and earns none of it in Year 1. Polar performed six months of maintenance in Year 1, so a quarter of the share is revenue.\n\n| Item | Amount |\n|---|---:|\n| Plans' share of the price (100 × $480) | $48,000 |\n| Earned in Year 1 (6/24) | (12,000) |\n| Unearned service revenue, December 31, Year 1 | $36,000 |\n\nThe $60 per oven for the assurance warranty, $6,000 in all, is accrued separately as warranty expense and a warranty liability.",
+      "followups": [
+        "How much revenue does Polar recognize for the ovens?",
+        "What if the plan began when the assurance warranty expired?",
+        "What if Polar could not separate the two kinds of coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01210.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests coverage that goes beyond assurance even though the customer pays nothing extra for it. A warranty does not have to be sold separately to be service-type. Scheduled maintenance is a service, not a promise that the oven works, so it is a separate performance obligation inside the price.\n\nThe rule: allocate the transaction price between the product and the service in proportion to their standalone selling prices. The product's share is revenue when control transfers, and the service's share is recognized over the coverage period. Any assurance coverage is still accrued as a cost at the sale.\n\nApplied to Polar:\n\n- Standalone prices total $4,500 + $500 = $5,000, so the $4,800 price is 96% of them.\n- The oven gets $4,800 × 4,500/5,000 = $4,320, revenue on July 1, Year 1.\n- The plan gets $4,800 × 500/5,000 = $480, or $48,000 for 100 ovens, earned over 24 months.\n- By December 31, Year 1, 6 months have passed: $12,000 earned and $36,000 still unearned.\n- The assurance warranty's $6,000 expected cost is a warranty expense and liability, separate from the unearned revenue.\n\nSee [Service-Type Coverage Included in the Price](/far/liabilities/commitments-and-warranties#service-type-coverage-included-in-the-price).",
+      "followups": [
+        "What journal entry records each oven sale?",
+        "How much maintenance revenue does Polar recognize in Year 2?",
+        "Why isn't the maintenance accrued as a cost like the warranty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01210.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the standalone selling prices.** $4,500 + $500 = $5,000.\n2. **Allocate the price to the plan.** $4,800 × 500/5,000 = $480 per oven.\n3. **Multiply by the units.** 100 × $480 = $48,000.\n4. **Count the months earned.** July 1 to December 31, Year 1, is 6 of 24 months: $48,000 × 6/24 = $12,000 earned.\n5. **Compute the unearned balance.** $48,000 - $12,000 = $36,000.\n6. **Keep the assurance warranty apart.** Its $6,000 expected cost is a warranty liability, not unearned revenue.\n\nThe answer is $36,000. On the exam, allocate the bundle price by standalone prices before you count months.",
+      "followups": [
+        "How much revenue does each oven sale produce in Year 1?",
+        "What if the maintenance plan were three years long?",
+        "Where does the $6,000 assurance accrual appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01210.mcq-explain-choices": 1,
+    "MCQ-FAR-01210.mcq-concept": 1,
+    "MCQ-FAR-01210.mcq-steps": 1
+  }
+}

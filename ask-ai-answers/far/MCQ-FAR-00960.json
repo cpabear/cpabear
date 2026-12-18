@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00960",
+  "hash": "b19bf1c6e85f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00960.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $97,000. The vacation liability is measured from its schedule, and the expense is whatever it takes to bring the account to that balance: the ending liability, plus vacation paid during the year, less the beginning liability.\n\n**$12,000.** This is only the change in the liability, $52,000 - $40,000. The $85,000 paid for vacation taken reduced the liability during the year, so the expense also had to replace it.\n\n**$85,000.** This is the vacation paid, as on a cash basis. Under accrual accounting the expense is the vacation employees earned, which covered the $85,000 paid and also raised the liability by $12,000.\n\n**$97,000.** This is the answer. Rolling the liability forward: $40,000 + expense - $85,000 = $52,000, so the expense is $52,000 + $85,000 - $40,000 = $97,000.\n\n**$137,000.** This leaves out the beginning balance: $52,000 + $85,000. The $40,000 owed at January 1 was expensed in Year 1, when the employees earned it, and part of this year's payments settled it.\n\nThe 4% raise does not need its own adjustment. The schedule prices the unused days at current pay rates, so the raise is already in the $52,000, and through it in the expense.",
+      "followups": [
+        "Why does the raise reprice the whole vacation balance?",
+        "What if no vacation had been paid during the year?",
+        "How is the vacation liability reconciled at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00960.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an accrued liability measured from a schedule determines its expense.\n\n**The idea.** Employees earn vacation as they work, so the cost is an expense when earned, not when the vacation is taken and paid. At year-end, the liability is the vacation earned but not used, priced at current pay rates. The expense is not computed directly; it is whatever it takes to move the account from its beginning balance to the schedule's ending balance, after the payments out of it.\n\n**The rule.** As with the allowance for credit losses, the schedule sets the ending balance, and the expense is the amount that brings the account to it:\n\n| Vacation liability | Amount |\n|---|---:|\n| Balance, January 1 | $40,000 |\n| Add: vacation expense | 97,000 |\n| Less: vacation paid | (85,000) |\n| Balance, December 31, per schedule | $52,000 |\n\nSo the expense is $52,000 + $85,000 - $40,000 = $97,000.\n\n**Why raises matter.** The schedule prices every unused day at current rates, so a raise reprices the whole balance, including days earned before the raise. That is why the year's expense is not simply the days earned at last year's rates. Kodiak's 4% raise is already in the $52,000, so it needs no separate entry. See [Payroll Liabilities](/far/accounting-basics/reconciling-inventory-ppe-and-payables#payroll-liabilities).",
+      "followups": [
+        "Why does the schedule, not the expense, come first?",
+        "What entry records the year's vacation expense?",
+        "How does this compare with the allowance for credit losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00960.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set up the rollforward.** Beginning liability + expense - payments = ending liability.\n2. **Fill in what is known.** $40,000 + expense - $85,000 = $52,000.\n3. **Solve for the expense.** Expense = $52,000 + $85,000 - $40,000 = $97,000.\n4. **Check the raise.** The schedule already prices unused days at the new rates, so there is nothing more to add.\n\nThe answer is $97,000.\n\nOn the exam, an account measured from a schedule, such as accrued vacation pay or the allowance for credit losses, works the same way: the ending balance comes from the schedule, and the expense is what brings the beginning balance, less what was charged against it (payments or write-offs), up to it.",
+      "followups": [
+        "What if the schedule had shown $35,000 instead?",
+        "What if Kodiak paid $100,000 for vacation taken?",
+        "Would the expense change if the raise came in December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00960.mcq-explain-choices": 1,
+    "MCQ-FAR-00960.mcq-concept": 1,
+    "MCQ-FAR-00960.mcq-steps": 1
+  }
+}

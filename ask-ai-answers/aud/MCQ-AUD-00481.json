@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00481",
+  "hash": "1094ebcd0f0b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00481.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is agreeing it to bank evidence the auditor obtains directly. A reconciliation is only as good as the two balances it starts from, and Bear's treasury staff typed in the bank balance. Evidence from the bank that never passes through Bear's hands, such as a confirmation or a statement the auditor receives directly, is evidence Bear's staff could not change.\n\n**Agreeing it to the copy of the December bank statement in Bear's files.** The copy has passed through Bear's hands, so it could have been altered along with the reconciliation. Agreeing a typed-in figure to a document from the same source does not test it independently.\n\n**Agreeing it to bank evidence the auditor obtains directly.** This is the answer. A confirmation or statement from the bank, received directly by the auditor, tests the $1,240,000 against an independent source.\n\n**Recomputing the reconciliation and agreeing the book balance to the ledger.** Recomputation checks the arithmetic, $1,240,000 - $310,000 + $95,000 = $1,025,000, and takes the bank balance as given. The book balance is the other side of the reconciliation and already agrees with the ledger.\n\n**Tracing the deposits in transit to the January bank statement.** This tests one reconciling item, the $95,000, which the auditor also does. It gives no evidence about the bank balance itself.\n\nThe outstanding checks and deposits in transit are there to make the reconciliation look complete. The question is only about its starting point.",
+      "followups": [
+        "How would the auditor test the outstanding checks?",
+        "Why trace deposits in transit to the January statement?",
+        "What if the confirmed bank balance were $1,200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00481.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second feature of **reconciliations produced by automation**: a reconciliation is only as good as the two **balances** it starts from.\n\nThe idea in plain English: a reconciliation explains the difference between two balances. If one of those balances is wrong, the reconciliation can still look perfect: the reconciling items will simply explain a difference that should not exist. So the auditor agrees each balance to a reliable source, not to a figure someone typed into the reconciliation, and then examines the reconciling items that remain, paying attention to large or old items.\n\nBear's reconciliation at December 31, Year 1:\n\n| Line | Amount |\n|---|---|\n| Bank balance (typed in by treasury staff) | $1,240,000 |\n| Less outstanding checks | (310,000) |\n| Add deposits in transit | 95,000 |\n| Book balance (agrees with the general ledger) | $1,025,000 |\n\nThe arithmetic works: $1,240,000 - $310,000 + $95,000 = $1,025,000. The book balance is supported by the ledger. The bank balance is not supported by anything yet, and it was typed in by Bear's own staff.\n\nThe best evidence is bank evidence the auditor obtains directly, such as a confirmation or a statement from the bank. A copy from Bear's files could have been altered, recomputing takes the balance as given, and tracing deposits in transit tests a reconciling item rather than the balance. See [Reconciliations Produced by Automation](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#reconciliations-produced-by-automation).",
+      "followups": [
+        "Which reconciling items deserve the most attention?",
+        "What do matching rules have to do with reconciliations?",
+        "Why is a client-held bank statement less reliable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00481.mcq-explain-choices": 1,
+    "MCQ-AUD-00481.mcq-concept": 1,
+    "MCQ-AUD-00481.mcq-remember": 1
+  }
+}

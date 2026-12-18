@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00480",
+  "hash": "a000699b5605",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00480.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $985,000. Retained earnings rises by net income and falls by dividends at their recorded amounts and by any treasury stock shortfall left after APIC (Treasury Stock) is used up. The appropriation leaves the total alone.\n\n**$982,000.** This charges the whole treasury stock shortfall, $50,000 - $42,000 = $8,000, to retained earnings. The $3,000 of APIC from treasury stock transactions absorbs the shortfall first, so only $8,000 - $3,000 = $5,000 reaches retained earnings.\n\n**$985,000.** This is the answer: $900,000 + $250,000 - $100,000 - $60,000 - $5,000 = $985,000. The property dividend is recorded at the land's $100,000 fair value, and the gain on remeasuring the land is already inside the $250,000 of net income.\n\n**$990,000.** This leaves out the treasury stock shortfall: $900,000 + $250,000 - $100,000 - $60,000 = $990,000. Once APIC (Treasury Stock) is used up, the remaining $5,000 is charged to retained earnings.\n\n**$1,015,000.** This records the property dividend at the land's $70,000 carrying amount: $900,000 + $250,000 - $70,000 - $60,000 - $5,000 = $1,015,000. The land is remeasured to fair value, and the dividend is recorded at $100,000.\n\nThe $100,000 appropriation is there to test a rule, not to be subtracted. It splits total retained earnings into $100,000 appropriated and $885,000 unappropriated.\n\n| Panda Industries retained earnings, Year 2 | Amount |\n|---|---:|\n| Balance, January 1 | $900,000 |\n| Net income | 250,000 |\n| Property dividend, at fair value | (100,000) |\n| Cash dividends | (60,000) |\n| Shortfall on reissued treasury stock, after $3,000 of APIC | (5,000) |\n| **Balance, December 31** | **$985,000** |",
+      "followups": [
+        "How much gain on the land is in net income?",
+        "What entry records the treasury stock reissuance?",
+        "How is the appropriation shown in the equity section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00480.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question pulls together every way retained earnings can change in the chapter, plus one way it does not.\n\nThe rollforward is beginning retained earnings, plus net income, less dividends declared, plus or minus prior period adjustments, less certain charges from equity transactions once the related APIC is used up. Each of Panda's items falls into one of those slots:\n\n| Item | Rule | Effect |\n|---|---|---|\n| Net income, $250,000 | Closes to retained earnings | +$250,000 |\n| Property dividend | Remeasure the land to fair value, gain in income; dividend at fair value | -$100,000 |\n| Cash dividends | Charged on declaration | -$60,000 |\n| Treasury shares reissued below cost | Shortfall of $8,000 charged to APIC (Treasury Stock) first, then retained earnings | -$5,000 |\n| Appropriation | A reclassification within retained earnings | No change |\n\nThe property dividend is the subtle one. Remeasuring the land creates a $30,000 gain ($100,000 - $70,000), which is already in net income, and the dividend is recorded at the full $100,000. Net, retained earnings falls by the land's $70,000 carrying amount, but the two pieces are reported separately.\n\nSo total retained earnings is $900,000 + $250,000 - $100,000 - $60,000 - $5,000 = $985,000, of which $100,000 is appropriated. See [Retained Earnings](/far/equity/stockholders-equity#retained-earnings).",
+      "followups": [
+        "Why does an appropriation leave total retained earnings unchanged?",
+        "When would a treasury shortfall avoid retained earnings entirely?",
+        "How would a prior period adjustment fit into this rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00480.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** $900,000.\n2. **Add net income.** It already includes the land's remeasurement gain: $900,000 + $250,000 = $1,150,000.\n3. **Subtract the property dividend at fair value.** $1,150,000 - $100,000 = $1,050,000.\n4. **Subtract the cash dividends.** $1,050,000 - $60,000 = $990,000.\n5. **Charge the treasury stock shortfall.** Shortfall: $50,000 - $42,000 = $8,000. APIC (Treasury Stock) absorbs $3,000, leaving $5,000: $990,000 - $5,000 = $985,000.\n6. **Handle the appropriation.** It does not change the total; $100,000 is appropriated and $885,000 unappropriated.\n\nPanda reports total retained earnings of $985,000.\n\nOn the exam, list each item with its sign before adding. Appropriations and stock splits are the usual items that look like reductions but are not.",
+      "followups": [
+        "What if APIC from treasury stock had been $10,000?",
+        "What if net income excluded the land gain?",
+        "How much retained earnings is available for dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00480.mcq-explain-choices": 1,
+    "MCQ-FAR-00480.mcq-concept": 1,
+    "MCQ-FAR-00480.mcq-steps": 1
+  }
+}

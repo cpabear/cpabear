@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00835",
+  "hash": "9cc0898177a9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00835.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is restoring the backup and reapplying the logged transactions. In real-time processing the master files change with every transaction, so recovery needs both a copy of the files at a known moment and a record of every change since.\n\n**Restoring the master files from the midnight backup.** This brings the files back only to midnight. The 1,800 orders entered between midnight and 2 p.m. updated inventory and customer balances, and restoring the backup alone would wipe out those updates. Inventory would look higher, and customer balances lower, than they really are.\n\n**Rebuilding the master files from the general ledger's balances.** Polar posts orders to the ledger in a nightly batch, so today's orders are not in it yet. The ledger also holds account balances, not the item-by-item inventory and customer-by-customer detail the master files keep.\n\n**Comparing the record count of today's orders with the log.** A count comparison is a detective control. It could confirm that records are missing, but it does not restore any of them.\n\n**Restoring the backup and reapplying the logged transactions.** This is the answer. The backup returns the files to their state at midnight, and reapplying each transaction in the log, in order, brings them forward to the moment of the failure. The log records each transaction with its user and time, which is what this rebuild needs.\n\nThis is one of the costs of real-time processing: because the files change continuously, the system must keep both backups and a transaction log.",
+      "followups": [
+        "Why does batch processing suit batch totals?",
+        "What controls replace batch totals in real-time processing?",
+        "When are customer balances out of date in batch processing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00835.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how real-time processing differs from batch processing, and what that means for recovering from a failure.\n\nIn batch processing, transactions are collected and processed together in one run, so the master files change only when a batch runs. In online real-time processing, each transaction updates the master files as soon as it is entered. That keeps figures current: when one clerk enters an order, the next clerk sees the reduced inventory at once. The cost is that the files are changing all the time, so there is no natural point at which they are settled.\n\nThe chapter states the consequence: real-time processing needs a way to rebuild the files after a failure, such as a backup plus the log of transactions since the backup. It also relies on edit checks at entry, access controls, and logs that record each transaction, user, and time, since there is no batch to total.\n\nPolar's facts fit exactly. The midnight backup is the starting point, and the log holds the 1,800 orders entered since. Restoring the backup and reapplying those orders returns the files to where they stood at 2 p.m. The general ledger cannot help, because Polar posts it in a nightly batch, a common mix of real-time entry and batch posting.\n\nSee [Batch and Real-Time Processing](/isc/information-systems/enterprise-and-accounting-information-systems#batch-and-real-time-processing).",
+      "followups": [
+        "What are the drawbacks of batch processing?",
+        "Why do real-time systems need edit checks at entry?",
+        "Can one system use both batch and real-time processing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00835.mcq-explain-choices": 1,
+    "MCQ-ISC-00835.mcq-concept": 1
+  }
+}

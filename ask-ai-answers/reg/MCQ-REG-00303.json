@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00303",
+  "hash": "d554e262179c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00303.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. The 2 years the lake house was a vacation home are nonqualified use after 2008, and the gain allocated to them by time cannot be excluded: $400,000 × 2/8 = $100,000.\n\n**$0.** This excludes the whole $400,000 because it is under the $500,000 joint limit. Gain allocated to periods of nonqualified use after 2008 is taxed even when the total gain fits within the limit.\n\n**$25,000.** This scales the $500,000 maximum exclusion by the 6 qualifying years out of 8: $500,000 × 6/8 = $375,000, and $400,000 - $375,000 = $25,000. The nonqualified use fraction applies to the gain, not to the exclusion limit.\n\n**$100,000.** This is the answer. Robin and Sam owned the house from January 1, 2019, to December 31, 2026, 8 years. The vacation home years, 2019 and 2020, are 2 of them: $400,000 × 2/8 = $100,000 is taxed. The other $300,000 is excluded, because they lived in the house for more than 2 of the 5 years before the sale and $300,000 is within the $500,000 limit.\n\n**$160,000.** This divides by the 5-year look-back period: $400,000 × 2/5 = $160,000. The denominator is the total period of ownership, 8 years.",
+      "followups": [
+        "What if they had rented the house out after moving out?",
+        "Would years as a vacation home before 2009 count?",
+        "What if Robin had lived there but Sam had not?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00303.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The nonqualified use rule closes a gap in the home sale exclusion. Without it, a couple could own a vacation house for years, move in for the last 2 years, and exclude all of the appreciation, including the part earned while the house was not their home. The rule taxes that part.\n\nGain is taxed to the extent it belongs to periods of **nonqualified use** after 2008: time when neither spouse used the property as a principal residence, such as years as a vacation home or rental before the owners moved in. The gain, apart from any depreciation, is allocated by time: the gain times nonqualified use after 2008, divided by the total period of ownership.\n\nTwo kinds of time do not count as nonqualified use: time after the owner moves out, if it falls within the 5 years before the sale, and temporary absences of up to 2 years for work or health.\n\nFor Robin and Sam:\n\n| Period | Years |\n|---|---:|\n| Vacation home, 2019 and 2020 (nonqualified use) | 2 |\n| Principal residence, 2021 through 2026 | 6 |\n| Total ownership | 8 |\n\nTaxed: $400,000 × 2/8 = $100,000. The other $300,000 qualifies for the exclusion, because they meet the 2-of-5-year tests and $300,000 is under the $500,000 joint limit. They never claimed depreciation, so no other gain is carved out, and they recognize $100,000.",
+      "followups": [
+        "How does depreciation interact with nonqualified use?",
+        "What if their total gain had been $800,000?",
+        "Does the same rule apply to a single owner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00303.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total period of ownership.** January 1, 2019, to December 31, 2026: 8 years.\n2. **Find the nonqualified use after 2008.** 2019 and 2020, as a vacation home before they moved in: 2 years.\n3. **Allocate the gain.** $400,000 × 2/8 = $100,000 cannot be excluded.\n4. **Check the rest against the exclusion.** $400,000 - $100,000 = $300,000. They lived in the house as their principal residence for 6 years, so they meet the 2-of-5-year tests, and $300,000 is under the $500,000 joint limit, so it is all excluded.\n5. **Recognized gain.** $100,000.\n\nCheck the fraction twice: its denominator is the whole period of ownership, not 5 years, and it multiplies the gain, not the exclusion.",
+      "followups": [
+        "How is the $100,000 taxed: long-term or short-term?",
+        "What if they had moved in on January 1, 2025?",
+        "Do temporary absences for work count as nonqualified use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00303.mcq-explain-choices": 1,
+    "MCQ-REG-00303.mcq-concept": 1,
+    "MCQ-REG-00303.mcq-steps": 1
+  }
+}

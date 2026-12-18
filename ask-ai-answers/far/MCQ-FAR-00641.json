@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00641",
+  "hash": "d1c6550738a2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00641.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $639,000. Polar carries the intercompany goods at the $91,000 it paid, which includes Bear's 30% markup on cost. The profit in them is $91,000 × 30/130 = $21,000, so consolidated inventory is $400,000 + $260,000 - $21,000 = $639,000.\n\n**$623,600.** This applies Bear's 40% gross margin on outside sales: $660,000 - 40% × $91,000 = $660,000 - $36,400. The intercompany goods were priced at a 30% markup on cost, so their profit is 30/130 of the price Polar paid. The margin on outside sales has nothing to do with these goods.\n\n**$632,700.** This takes 30% of the $91,000 selling price: $660,000 - $27,300. A markup on cost is a percentage of cost, not of the selling price. The goods cost Bear $91,000 ÷ 1.30 = $70,000, and 30% × $70,000 = $21,000 is the profit.\n\n**$639,000.** This is the answer. Combined inventory is $400,000 + $260,000 = $660,000. Removing the $21,000 of unrealized profit carries Polar's intercompany goods at the group's $70,000 cost.\n\n**$643,200.** This eliminates only 80% of the unrealized profit: $660,000 - 80% × $21,000 = $660,000 - $16,800. Intercompany profit is eliminated in full whatever the ownership percentage. The sale is downstream, so all of it comes out of Bear's share of income.\n\nTwo facts are there to distract: the 40% gross margin on Bear's outside sales and the 80% ownership. Neither enters the calculation.",
+      "followups": [
+        "What if the 30% were a gross margin on sales?",
+        "How would an upstream sale change who bears the $21,000?",
+        "What entry removes the $21,000 from inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00641.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The buyer carries intercompany goods at the price it paid, and that price includes the seller's profit. To remove the profit, you need it as a share of the selling price, and exam questions often give it on a different base.\n\nA **markup on cost** is a percentage of the seller's cost. A **gross margin on sales** is a percentage of the selling price. To use a markup on cost against inventory stated at the selling price, restate it:\n\n$$\\text{Profit as a share of selling price} = \\frac{\\text{Markup on cost}}{1 + \\text{Markup on cost}}$$\n\nA 30% markup on cost is 30/130 of the selling price. Polar's $91,000 of goods from Bear therefore contain $91,000 × 30/130 = $21,000 of profit, and they cost Bear $91,000 ÷ 1.30 = $70,000. A quick check: $70,000 × 1.30 = $91,000.\n\nConsolidation carries those goods at the group's $70,000 cost, so consolidated inventory is $400,000 + $260,000 - $21,000 = $639,000.\n\nThe 40% gross margin applies to Bear's sales to outside customers, not to these goods, and the 80% ownership never changes how much intercompany profit is eliminated. Because this sale is downstream, the whole $21,000 reduces Bear's share of income. See [Markups on Cost and Gross Margins on Sales](/far/special-topics-and-transactions/consolidated-financial-statements#markups-on-cost-and-gross-margins-on-sales).",
+      "followups": [
+        "How does a 25% markup on cost convert to sales?",
+        "Does the unrealized profit also change consolidated cost of goods sold?",
+        "Why is a markup on cost smaller as a share of price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00641.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the two inventories.** $400,000 + $260,000 = $660,000.\n2. **Find the intercompany goods.** Polar holds $91,000 of goods from Bear, stated at the price Polar paid. Bear holds none from Polar.\n3. **Find their cost to the group.** A 30% markup on cost means price = cost × 1.30: $91,000 ÷ 1.30 = $70,000.\n4. **Find the unrealized profit.** $91,000 - $70,000 = $21,000, the same as $91,000 × 30/130.\n5. **Eliminate it in full.** $660,000 - $21,000 = $639,000.\n\nConsolidated inventory is $639,000.\n\nOn the exam, check the base of every percentage before you use it. With a markup on cost, divide the price by 1 plus the markup to find cost; with a gross margin on sales, multiply the price by the margin to find the profit. Ignore percentages, like the 40% margin on outside sales, that describe other goods.",
+      "followups": [
+        "What if Bear's inventory also held goods from Polar?",
+        "How is the $21,000 shared with the noncontrolling interest?",
+        "Where does the $21,000 go in the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00641.mcq-explain-choices": 1,
+    "MCQ-FAR-00641.mcq-concept": 1,
+    "MCQ-FAR-00641.mcq-steps": 1
+  }
+}

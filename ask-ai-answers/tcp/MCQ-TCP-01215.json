@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01215",
+  "hash": "b0596291c209",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01215.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000; $300,000. Section 1239 makes all of the gain ordinary when property is sold between related persons and is depreciable in the buyer's hands, whatever the property was in the seller's hands.\n\n**$0; $300,000.** This looks at the cabin from Morgan's side. He used it only as a vacation home, so it was a personal-use capital asset that he never depreciated, and without §1239 its gain would be long-term capital gain. But §1239 asks whether the property is depreciable by the buyer. Bear will rent the cabin out and depreciate it, so the rule applies.\n\n**$120,000; $180,000.** The ordinary income is right, but Bear's basis is not. A carryover basis comes with a nontaxable transfer, such as a gift or a transfer between spouses. Morgan recognizes his gain on a taxable sale, so Bear's basis is what it paid, $300,000. That stepped-up basis is exactly what §1239 is aimed at: Bear will depreciate it against ordinary income, so Morgan's gain is taxed as ordinary income too.\n\n**$120,000; $300,000.** This is the answer. Morgan owns 100% of Bear, so Bear is his controlled entity. The cabin's gain is $300,000 - $180,000 = $120,000, all of it ordinary, and Bear's basis is its $300,000 cost.\n\n**$160,000; $300,000.** This sweeps the land's $40,000 gain ($100,000 - $60,000) into ordinary income too. Land is not depreciable in anyone's hands, so §1239 does not reach it, and its gain stays long-term capital gain.\n\n| Asset | Gain | Character |\n|---|---|---|\n| Cabin | $120,000 | Ordinary income under §1239 |\n| Land | $40,000 | Long-term capital gain |",
+      "followups": [
+        "What if Morgan owned exactly 50% of Bear?",
+        "Would §1239 apply if Morgan sold the cabin at a loss?",
+        "Can Morgan use the installment method for the cabin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01215.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basic §1239 rule. The idea: an owner should not be able to sell an asset to his own company, pay tax at capital gain rates, and let the company depreciate the stepped-up basis against ordinary income. Section 1239 closes that gap by making the seller's gain ordinary to match the buyer's deductions.\n\nThe rule has three requirements:\n\n1. **A sale at a gain.** Losses are left to §267.\n2. **Property depreciable in the buyer's hands.** The test looks at the buyer, not the seller.\n3. **Related persons,** such as a person and an entity the person controls (more than 50% of the value of a corporation's stock).\n\nWhen all three are met, all of the seller's gain is ordinary income, not just the part that recapture would reach.\n\nHere, Morgan owns all of Bear, so Bear is his controlled entity. The cabin was never depreciable to Morgan, who used it as a vacation home, but Bear will rent it out and depreciate it, so the second requirement is met. The $120,000 gain on the cabin is ordinary income. The land fails the second requirement, because land is not depreciable, so its $40,000 gain stays long-term capital gain. Bear's basis in the cabin is its $300,000 cost, because it bought the cabin in a taxable sale.\n\nThe chapter's [The Rule](/tcp/property-transactions/related-party-transactions#the-rule) section has the requirements table, and [Related Persons Under §1239](/tcp/property-transactions/related-party-transactions#related-persons-under-1239) lists who counts as related.",
+      "followups": [
+        "How is control measured when family members own stock too?",
+        "Does §1239 apply to a sale between siblings?",
+        "How does §1239 differ from §1245 recapture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01215.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the relationship.** Morgan owns 100% of Bear, more than 50%, so Bear is his controlled entity under §1239.\n2. **Split the price by asset.** Cabin $300,000; land $100,000.\n3. **Compute each gain.** Cabin: $300,000 - $180,000 = $120,000. Land: $100,000 - $60,000 = $40,000.\n4. **Ask whether each asset is depreciable by the buyer.** Bear will rent out and depreciate the cabin, so yes. Land is never depreciable, so no.\n5. **Apply §1239.** The cabin's $120,000 gain is all ordinary income. The land's $40,000 gain stays long-term capital gain.\n6. **Find Bear's basis.** A taxable purchase gives a cost basis: $300,000 for the cabin.\n\nThe answer is $120,000; $300,000. On the exam, test depreciability in the buyer's hands, asset by asset, and ignore how the seller used the property.",
+      "followups": [
+        "What is Bear's basis in the land?",
+        "What if Bear held the cabin for resale to customers?",
+        "What if Morgan's wife owned the Bear stock instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01215.mcq-explain-choices": 1,
+    "MCQ-TCP-01215.mcq-concept": 1,
+    "MCQ-TCP-01215.mcq-steps": 1
+  }
+}

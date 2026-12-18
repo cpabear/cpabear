@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00972",
+  "hash": "4b7108eccb49",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00972.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000 for the land and $460,000 for the stock. A member that receives property from another member is treated as it would be for a cash dividend: it excludes the distribution, reduces its basis in the distributing member's stock by the property's value, and takes the property at its fair market value.\n\n**$80,000; $520,000.** This carries Kodiak Realty's $80,000 basis over to Bear Co. and uses it for the stock reduction too. The receiving member takes distributed property at its fair market value under §301(d), and the stock basis falls by that value.\n\n**$140,000; $460,000.** This is the answer. Bear Co.'s basis in the land is its $140,000 value, and its basis in the Kodiak Realty stock falls by the same amount: $600,000 - $140,000 = $460,000.\n\n**$140,000; $520,000.** This gets the land right but reduces the stock basis by only $80,000, Kodiak Realty's basis in the land. The reduction is the amount distributed, which is the property's value, the same $140,000 Bear Co. excludes.\n\n**$140,000; $600,000.** This treats an excluded distribution as having no effect on stock basis. Excluding it from income is exactly why basis must fall: otherwise Bear Co. could take value out of Kodiak Realty tax-free and still have its full basis to use on a later sale.\n\nKodiak Realty's $60,000 gain on the distribution ($140,000 - $80,000) is an intercompany item. It is deferred while Bear Co. holds the land, so it does not change the stock basis in 2026. It will increase the basis in the year Kodiak Realty takes it into account.",
+      "followups": [
+        "When does Kodiak Realty's $60,000 gain come into income?",
+        "What if the land were worth less than its basis?",
+        "What happens if the distribution exceeds Bear Co.'s stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00972.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a distribution of property from one member to another, and its effect on the parent's stock basis.\n\n**The idea.** A distribution of land from a subsidiary to its parent moves the land between two divisions of one business. The group should not be taxed on it now, but its built-in gain should not disappear either, and the parent's basis in the subsidiary should reflect that value has left the subsidiary.\n\n**The rule.** The distributing member's gain is an intercompany item, deferred and later taken into account under the matching and acceleration rules (a loss is deferred the same way rather than lost). The receiving member excludes the distribution from income, reduces its basis in the distributing member's stock by the property's value, and takes the property at its fair market value (§301(d)). A deferred gain changes stock basis only when it is taken into account.\n\n**Applied here.** Kodiak Realty distributes land worth $140,000 with an $80,000 basis. Its $60,000 gain is deferred while Bear Co. holds the land. Bear Co. excludes the $140,000, takes the land at $140,000, and reduces its basis in the Kodiak Realty stock from $600,000 to $460,000. When Bear Co. later sells the land, it reports its own gain or loss from $140,000, and Kodiak Realty's $60,000 comes in the same year.\n\nSee [Distributions of Property Between Members](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#distributions-of-property-between-members) and [Basis in Subsidiary Stock](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
+      "followups": [
+        "How would §311(b) apply outside a consolidated group?",
+        "What if Bear Co. sells the land for $150,000?",
+        "Does Kodiak Realty's gain ever increase Bear Co.'s stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00972.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Basis in the land.** Bear Co. takes distributed property at fair market value: $140,000.\n2. **Amount of the distribution.** The property's value, $140,000, which Bear Co. excludes from income.\n3. **Reduce the stock basis.** $600,000 - $140,000 = $460,000.\n4. **Check Kodiak Realty's gain.** $140,000 - $80,000 = $60,000, deferred while Bear Co. holds the land, so no basis increase in 2026.\n\nThe land's basis is $140,000 and the stock's is $460,000. On the exam, use the property's value for both the distributee's basis and the stock basis reduction.",
+      "followups": [
+        "What does the group's 2026 CTI include from the distribution?",
+        "What if Kodiak Realty leaves the group in 2027?",
+        "How does a cash dividend change Bear Co.'s basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00972.mcq-explain-choices": 1,
+    "MCQ-TCP-00972.mcq-concept": 1,
+    "MCQ-TCP-00972.mcq-steps": 1
+  }
+}

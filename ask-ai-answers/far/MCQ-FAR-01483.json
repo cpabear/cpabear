@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01483",
+  "hash": "3913a77bbeea",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01483.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Overhauling an oven to extend its life by four years.\" A cost that extends an asset's life or adds capacity belongs in the asset; a cost that only keeps it working is expensed.\n\n**Overhauling an oven.** This is the answer. The overhaul gives Grizzly four more years of use from the oven, so it is a cost of the asset, not of Year 2's operations. It should be capitalized and depreciated, not charged to repairs and maintenance expense.\n\n**Yearly cleaning and lubrication.** Cleaning and lubricating keep the ovens running as they always have. They add no life and no capacity, so they are ordinary maintenance and are expensed when incurred.\n\n**Replacing worn mixer belts on schedule.** Scheduled replacement of parts that wear out is an ordinary repair. It is part of running the mixers for their expected lives, so it stays in expense.\n\n**Repainting the warehouse.** Repainting maintains the building's condition. It neither extends the warehouse's life nor adds capacity, so it is expensed.\n\nScanning repairs and maintenance expense is the reviewer's search for costs that belong in an asset. Vouching additions to invoices and work orders finds the opposite error, repairs that were capitalized. Correcting the overhaul moves its cost out of expense and into the asset, and depreciation on it runs from the month of the overhaul, not from the month the error is found.",
+      "followups": [
+        "How does capitalizing the overhaul change Year 2 income?",
+        "What if a routine repair had been capitalized instead?",
+        "Which costs of a new machine are capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01483.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between costs that belong in an asset and repairs, which reviewers test in both directions when they examine the additions line.\n\nThe idea: some spending buys future service, and some only keeps today's service going. A cost that makes an asset last longer or do more is part of the asset and is spread over the years it benefits. A cost that keeps an asset in working order belongs to the period it is spent.\n\nThe rule: ordinary repairs and maintenance, which keep an asset in working order without extending its life or adding capacity, are expensed. Costs needed to get a new asset ready for use (freight, installation, testing) and overhauls that extend an asset's life are capitalized. Reviewers vouch additions to invoices and work orders to find repairs that were capitalized, and scan repairs and maintenance expense for large items to find costs that should have been capitalized. Either error also misstates depreciation, because the register depreciates whatever cost it holds.\n\nApplied here: of Grizzly's repairs and maintenance charges, only the oven overhaul adds anything to an asset, four more years of life, so it should have been capitalized. The cleaning, the scheduled belt replacements, and the repainting keep existing assets working and stay in expense.\n\nThe chapter explains both tests in [Testing Additions](/far/accounting-basics/reconciling-inventory-ppe-and-payables#testing-additions).",
+      "followups": [
+        "How is a repair that was capitalized by mistake corrected?",
+        "Does capitalizing the overhaul change Year 2 depreciation?",
+        "Where does the corrected cost appear in the rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01483.mcq-explain-choices": 1,
+    "MCQ-FAR-01483.mcq-concept": 1,
+    "MCQ-FAR-01483.mcq-remember": 1
+  }
+}

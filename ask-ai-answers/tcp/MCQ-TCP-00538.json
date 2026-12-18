@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00538",
+  "hash": "2a2ff97fbd3a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00538.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. A corporation's net capital loss goes back 3 years first, starting with the earliest, and offsets only capital gains. The 2026 loss absorbs the gains of 2023 ($20,000), 2024 ($10,000), and 2025 ($15,000), $45,000 in all, and the other $60,000 - $45,000 = $15,000 carries forward.\n\n**$15,000.** This is the answer. The carryback produces a refund of 21% × $45,000 = $9,450, and the $15,000 left is carried forward as a short-term capital loss through 2031.\n\n**$35,000.** This carries the loss back only 2 years, to 2024 and 2025: $60,000 - $10,000 - $15,000 = $35,000. Two years was the NOL carryback period under the old law. A corporate capital loss goes back 3 years, so 2023 counts too.\n\n**$57,000.** This applies the individual rules: no carryback, and $3,000 deducted against ordinary income, $60,000 - $3,000 = $57,000. A corporation carries a capital loss back and can deduct none of it against ordinary income, however much it has.\n\n**$60,000.** This carries the whole loss forward, the way an NOL that arose after 2017 works. A corporate capital loss is carried back 3 years before it is carried forward.\n\nThe $30,000 gain for 2022 is there to distract: 2022 is the fourth year back, outside the window.",
+      "followups": [
+        "How much refund does the carryback produce?",
+        "Why is the carryforward treated as short-term?",
+        "What if Bear had no capital gains in 2023?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00538.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the corporate capital loss carryover rules, which differ from both the NOL rules and the individual capital loss rules.\n\nIn plain English, a corporation's capital losses live in their own box: they can offset only capital gains. When a year ends with a net capital loss, the corporation first looks back for capital gains it already paid tax on and claims a refund, then looks forward for gains to come.\n\nThe rules:\n\n- A net capital loss is carried **back 3 years**, to the earliest year first, then **forward 5 years**.\n- It offsets only capital gains, never ordinary income.\n- A carryforward is used as a short-term capital loss, whatever its original character.\n\n| Year | Capital gain | Loss used |\n|---|---:|---:|\n| 2023 (third year back) | $20,000 | $20,000 |\n| 2024 | 10,000 | 10,000 |\n| 2025 | 15,000 | 15,000 |\n| Total carried back | | 45,000 |\n| Carried forward ($60,000 - $45,000) | | $15,000 |\n\nThe 2022 gain is outside the 3-year window. The carryback refund is 21% × $45,000 = $9,450, and the $15,000 carryforward lasts through 2031, so Bear should plan to realize capital or §1231 gains before then. See [Capital Loss Carryovers](/tcp/entity-tax-planning/tax-planning-for-c-corporations#capital-loss-carryovers).",
+      "followups": [
+        "How would an individual treat the same $60,000 loss?",
+        "Can §1231 gains absorb the carryforward?",
+        "What happens to any carryforward left after 2031?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00538.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carryback window.** A 2026 capital loss goes back 3 years: 2023, 2024, and 2025. 2022 is outside it.\n2. **Start with the earliest year.** 2023: $20,000 of gain absorbs $20,000; $40,000 of loss remains.\n3. **Move to 2024.** $10,000 absorbed; $30,000 remains.\n4. **Move to 2025.** $15,000 absorbed; $15,000 remains.\n5. **Carry the rest forward.** $60,000 - $45,000 = $15,000, used as a short-term capital loss in 2027 through 2031.\n\nAnswer: $15,000.\n\nFor a corporation, write out the three carryback years before touching the gains. A gain listed just outside the window, like 2022 here, is a common distractor.",
+      "followups": [
+        "What refund does Bear receive from the carryback?",
+        "What if the 2026 loss were $100,000?",
+        "Could the carryback reduce tax on ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00538.mcq-explain-choices": 1,
+    "MCQ-TCP-00538.mcq-concept": 1,
+    "MCQ-TCP-00538.mcq-steps": 1
+  }
+}

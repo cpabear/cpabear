@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01500",
+  "hash": "841d50ec1aec",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01500.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to test the operating effectiveness of the controls Honeycomb plans to rely on. When the risk assessment assumes that controls operate effectively, AU-C 330 requires tests of operating effectiveness to support that assumption.\n\n**Nothing more, because the walkthrough showed the controls were implemented.** This confuses understanding a control with testing it. Evaluating design and determining implementation is part of risk assessment on every audit. It shows that the controls exist and could work. It does not show that they worked consistently throughout the year, which is what a smaller substantive sample depends on.\n\n**Test the operating effectiveness of the controls it plans to rely on.** This is the answer. Honeycomb's risk assessment assumes the controls operate effectively, and it wants to vouch fewer sales because of that assumption. AU-C 330 requires tests of operating effectiveness whenever the auditor plans to rely on controls in this way.\n\n**Obtain a written representation that the controls operated effectively.** Management's written representations support other evidence; they do not replace it. A representation is not evidence of how a control actually operated, so it cannot support control risk below the maximum.\n\n**Assess control risk at the maximum, because Kodiak is a nonissuer.** This mixes up the integrated audit requirement with reliance in general. An integrated audit of an issuer adds a requirement to test controls, but a nonissuer's auditor may also rely on controls. If it does, it must test them. If it does not, control risk is at the maximum by the auditor's choice, not because of the entity's status.\n\nThe 20,000 sales a year do not change the rule. They only make reliance on controls more attractive.",
+      "followups": [
+        "What if Honeycomb chose a substantive approach instead?",
+        "When must controls be tested even without planned reliance?",
+        "How does an integrated audit change the testing requirement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01500.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between understanding a control and testing it, and when that test becomes mandatory.\n\nIn plain English: during risk assessment, the auditor learns how a control is designed and checks that it has been put in place. That tells the auditor the control exists and could work. A test of operating effectiveness asks a different question: did it actually work, consistently, throughout the period? Only that test can justify relying on the control to do less substantive work.\n\nThe rule under AU-C 330 is that tests of operating effectiveness are required in two situations: when the auditor's risk assessment assumes that controls operate effectively, and when substantive procedures alone cannot provide sufficient appropriate evidence. An integrated audit of an issuer adds a third. Otherwise testing is a choice, and if the auditor skips it, control risk is assessed at the maximum and the risk of material misstatement equals inherent risk.\n\nApplied to Kodiak: Honeycomb's walkthrough covered design and implementation only. Its risk assessment assumes the controls operate effectively, and it wants to vouch a smaller sample because of that. That is planned reliance, so Honeycomb must test the controls' operating effectiveness. Kodiak being a nonissuer does not matter: any auditor that relies on controls must test them.\n\nThe chapter's section on [When Tests of Controls Are Required](/aud/audit-evidence-and-procedures/tests-of-controls#when-tests-of-controls-are-required) lays out all three situations in a table.",
+      "followups": [
+        "Why isn't a walkthrough enough to support reliance?",
+        "What does control risk at the maximum mean for RMM?",
+        "Which procedures could Honeycomb use to test these controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01500.mcq-explain-choices": 1,
+    "MCQ-AUD-01500.mcq-concept": 1
+  }
+}

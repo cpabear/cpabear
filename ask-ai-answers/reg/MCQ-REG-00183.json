@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00183",
+  "hash": "462cfb09f58e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00183.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 54. Applicable large employer status for 2026 depends on Panda's workforce in 2025: 44 full-time employees plus 20 × 60 ÷ 120 = 10 full-time equivalents.\n\n**40.** This uses Panda's 2026 workforce, after the January 1 layoffs. Status for a year is based on the employer's workforce in the prior calendar year, so what Panda looks like in 2026 does not matter.\n\n**44.** This counts only the full-time employees. The hours of part-time employees are converted into full-time equivalents and added. Part-time employees count toward ALE status, even though the mandate concerns offers to full-time employees only.\n\n**54.** This is the answer. Each month of 2025, Panda's part-time employees worked 20 × 60 = 1,200 hours, and 1,200 ÷ 120 = 10 full-time equivalents. Add the 44 full-time employees for 54 a month. The count was the same every month, so the 12-month average is 54, and because 54 is at least 50, Panda is an ALE for all of 2026.\n\n**64.** This counts each part-time employee as a full-time employee: 44 + 20 = 64. Part-time hours are pooled and divided by 120, so 20 employees working 60 hours each make only 10 equivalents.\n\nThe layoffs on January 1, 2026, are there to distract. They change Panda's workforce for 2026, which will matter for its 2027 status, but not for 2026.",
+      "followups": [
+        "Does Panda need to offer coverage to its 40 employees?",
+        "What if Panda's count varied from month to month?",
+        "How does an employer count a full-time employee each month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00183.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an employer decides whether it is an applicable large employer (ALE) under the Affordable Care Act.\n\nThe idea: an employer is large enough for the employer mandate if, over the prior year, its workforce averaged 50 or more full-time employees, counting part-time workers by their hours. Status is fixed for the whole year from the prior year's numbers, so an employer knows on January 1 whether the mandate applies.\n\nThe rule, month by month in the prior calendar year:\n\n| Count | How |\n|---|---|\n| Full-time employees | Employees with at least 130 hours of service in the month |\n| Full-time equivalents | Total hours of all other employees, up to 120 per employee, divided by 120 |\n| Monthly total | Full-time employees plus full-time equivalents |\n\nAverage the 12 monthly totals. If the average is 50 or more, the employer is an ALE for the current year.\n\nPanda's 2025 months each had 44 full-time employees and 20 part-time employees at 60 hours, or 1,200 hours. That is 1,200 ÷ 120 = 10 full-time equivalents, for 54 a month and an average of 54. So Panda is an ALE for 2026, even though it has only 40 employees after its layoffs, and it risks a §4980H payment if it does not offer them affordable coverage. See [Counting Full-Time Equivalents](/reg/business-law/government-regulation-of-business#counting-full-time-equivalents).",
+      "followups": [
+        "What if the part-time employees worked 150 hours each?",
+        "Do independent contractors count toward ALE status?",
+        "What does an ALE owe if it offers no coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00183.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the right year.** ALE status for 2026 depends on the workforce in 2025, so use the 2025 numbers and ignore the 2026 layoffs.\n2. **Count full-time employees each month.** 44.\n3. **Total the part-time hours each month.** 20 employees × 60 hours = 1,200 hours. Each worked 60 hours, under the 120-hour limit per employee, so all hours count.\n4. **Convert to full-time equivalents.** 1,200 ÷ 120 = 10.\n5. **Add for the monthly total.** 44 + 10 = 54. The numbers were the same every month, so the 12-month average is 54.\n6. **Compare with 50.** 54 is at least 50, so Panda is an ALE for 2026.\n\nThe answer is 54.\n\nOn the exam, check which year the workforce figures come from before you count. A question that describes a change on January 1 of the current year is usually testing whether you use the prior year.",
+      "followups": [
+        "What if the part-time employees worked 30 hours each?",
+        "Would Panda be an ALE for 2027 on these facts?",
+        "Can Panda lose ALE status partway through 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00183.mcq-explain-choices": 1,
+    "MCQ-REG-00183.mcq-concept": 1,
+    "MCQ-REG-00183.mcq-steps": 1
+  }
+}

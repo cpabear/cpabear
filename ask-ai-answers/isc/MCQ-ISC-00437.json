@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00437",
+  "hash": "4548e1314a1f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00437.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is pharming. The attacker changed the DNS records Kodiak's computers rely on, so the bank's correct address led to the attacker's server.\n\n**Spear phishing.** Spear phishing lures a particular person to a fake site with a targeted message. The stem says no one received an email or text message about the bank; the employees typed the correct address themselves.\n\n**Pharming.** This is the answer. Pharming corrupts the lookup that turns a web address into the numeric address of a server, by changing DNS records, planting false answers in a DNS server's cache, or altering the hosts file on the victim's computer. Here the records on Kodiak's DNS server were changed, so a correctly typed address led to a copy of the bank's sign-in page.\n\n**Watering hole attack.** A watering hole attack compromises a real website the targets often visit and uses it to infect their computers. The employees never reached the real bank site, and nothing was installed on their computers; they were sent to a different server.\n\n**Cross-site scripting.** XSS injects a script into a legitimate web page so that other users' browsers run it. That attack happens on the real site. Kodiak's employees were sent to a different server entirely.\n\nThe up-to-date antivirus software is a distraction. Pharming needs no malware on the victim's computer, so antivirus has nothing to find. The defenses protect the lookup itself: DNS Security Extensions (DNSSEC), tight control over who can change DNS records and hosts files, and stopping when the browser warns that a site's certificate is not valid.",
+      "followups": [
+        "How does DNSSEC protect against pharming?",
+        "Can pharming happen through a computer's hosts file?",
+        "Why doesn't phishing training help against pharming?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00437.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests pharming, an attack that sends victims to a fake site without asking them to click anything.\n\nEvery time someone types a web address, the computer looks up the numeric address of the server, usually by asking the domain name system (DNS). Pharming corrupts that lookup. The attacker can change the records on a DNS server, plant false answers in a DNS server's cache, or alter the hosts file on the victim's own computer, which the computer checks before it asks DNS. The victim types the right address and lands on the attacker's copy of the site, which collects the password.\n\nThat is the key difference from phishing:\n\n| | Phishing | Pharming |\n|---|---|---|\n| How the victim reaches the fake site | Follows a link in a message | Types the correct address |\n| Did the victim do anything wrong? | Yes, trusted the message | No |\n| Main defense | Awareness training | Protecting the lookup itself |\n\nBecause the victim did nothing wrong, training people to spot suspicious links does not help. The defenses are DNS Security Extensions (DNSSEC), which let a DNS server check that the answers it receives are genuine; tight control over who can change DNS records and hosts files; and heeding browser warnings that a site's security certificate is not valid.\n\nAt Kodiak, employees typed the bank's correct address, received no message, and landed on a fake sign-in page because the DNS server's records had been changed. That is pharming. Their antivirus software was beside the point, since no malware ran on their computers. See [Pharming and Watering Hole Attacks](/isc/security/threats-and-attacks#pharming-and-watering-hole-attacks).",
+      "followups": [
+        "What should employees do when a certificate warning appears?",
+        "How does pharming differ from a watering hole attack?",
+        "Who should be allowed to change DNS records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00437.mcq-explain-choices": 1,
+    "MCQ-ISC-00437.mcq-concept": 1,
+    "MCQ-ISC-00437.mcq-remember": 1
+  }
+}

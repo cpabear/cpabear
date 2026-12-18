@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00603",
+  "hash": "693b8da04932",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00603.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000; $150,000. Kodiak recognizes the brand at its fair value based on how market participants would use it, and because it holds the brand only to keep it from others, it amortizes it as a defensive intangible asset over the four years its value declines: $600,000 / 4 = $150,000.\n\n**$0; $0.** This measures the brand by Kodiak's own plan to retire it. The acquisition method measures acquired assets at fair value from market participants' point of view, not by the acquirer's intended use. Kodiak paid for the brand, and keeping it out of competitors' hands has value.\n\n**$600,000; $0.** This gets the amount right but treats the brand as indefinite-lived. A defensive intangible asset is rarely indefinite-lived. Its value fades as customers forget the retired brand, so it is amortized over that period.\n\n**$600,000; $150,000.** This is the answer: $600,000 at the acquisition date, then $600,000 / 4 = $150,000 for Year 1.\n\n**$600,000; $600,000.** This writes the brand off in Year 1 because Kodiak does not use it. A defensive asset contributes to Kodiak's cash flows indirectly, by steering Panda's customers to Kodiak's own brand, so it is amortized over the four years, not expensed at once.",
+      "followups": [
+        "Could Kodiak add the brand to its own brand's cost?",
+        "What if the brand lost value over ten years?",
+        "How does the brand enter the acquisition entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00603.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests defensive intangible assets: intangibles an acquirer buys but does not intend to use.\n\nThe idea: an acquirer sometimes buys a competitor's brand only to retire it so that customers switch to its own. The brand may seem worthless to the acquirer, but keeping it from competitors is part of what the acquirer paid for. Recording it at zero, or writing it off on the acquisition date, would ignore that.\n\nThe rules:\n\n- **Measurement.** The acquisition method recognizes the asset at fair value based on how market participants would use it, not on the acquirer's own plans.\n- **Unit of accounting.** ASC 350 calls it a **defensive intangible asset**. It is a separate asset, not added to the cost of the acquirer's own brand.\n- **Amortization.** It is rarely indefinite-lived. It is amortized over the period in which it contributes, directly or indirectly, to the acquirer's cash flows, which is the period over which its fair value declines as customers forget the retired brand.\n\nKodiak recognizes the brand at $600,000 on January 1, Year 1, and since it expects the value to fade evenly over four years, it records Year 1 amortization of $600,000 / 4 = $150,000:\n\n```journal\nDec 31, Year 1\nDr. Amortization expense[x] 150,000\nCr. Brand name[a] 150,000\n```\n\nSee [Defensive Intangible Assets](/bar/technical-accounting-combinations-and-reporting/business-combinations#defensive-intangible-assets).",
+      "followups": [
+        "How is a defensive asset different from goodwill?",
+        "What does market participant use mean here?",
+        "Why is a defensive asset rarely indefinite-lived?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00603.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the brand at fair value.** Market participants would keep using it, and its fair value on that basis is $600,000. Kodiak's plan to retire it does not change the measurement.\n2. **Classify it.** Kodiak holds the brand to keep it from others, so it is a defensive intangible asset, a separate unit of accounting.\n3. **Set the amortization period.** The period over which its fair value declines: four years, evenly.\n4. **Compute Year 1 amortization.** $600,000 / 4 = $150,000.\n5. **Answer in the order asked.** Acquisition-date amount, then Year 1 amortization: $600,000; $150,000.\n\nOn the exam, \"will not use\" or \"will retire\" in a business combination stem points to a defensive intangible asset: full fair value at acquisition, then amortization over the period its value declines.",
+      "followups": [
+        "What is the brand's carrying amount after Year 2?",
+        "How does the brand affect the goodwill computation?",
+        "Would the answer change if Kodiak used the brand?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00603.mcq-explain-choices": 1,
+    "MCQ-BAR-00603.mcq-concept": 1,
+    "MCQ-BAR-00603.mcq-steps": 1
+  }
+}

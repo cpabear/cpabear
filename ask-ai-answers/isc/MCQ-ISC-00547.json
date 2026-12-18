@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00547",
+  "hash": "6d847d8f4596",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00547.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is dynamic masking. The agents and the billing system read the same stored number but need different views of it, and dynamic masking is the method that hides digits on a screen while leaving the stored value whole.\n\n**Dynamic masking.** This is the answer. Dynamic masking hides data on the screen, showing the agents only what they need, such as XXXX-XXXX-XXXX-1234, while the stored card number stays intact. The billing system, which reads the stored value, still gets the full number to charge each card every month.\n\n**Pseudonymization.** Pseudonymization replaces identifiers with artificial ones and keeps the link back elsewhere. The agents would see an artificial value, not the last four digits they need to confirm a customer's identity.\n\n**Scrambling.** Scrambling mixes up characters or swaps values among records. It suits test environments, where realistic but false data is the goal. Here the agents would see digits that are not the customer's, which defeats the identity check.\n\n**Static masking.** Static masking would show the agents the last four digits, but it does so by permanently replacing the hidden digits in the stored data. The billing system reads the same database, so it would lose the full number it needs every month.\n\nThe detail that settles the question is that the billing system reads the same database. If only the agents used the data, static masking would hide the digits too; because a system still needs the full value, the masking has to happen on the screen, not in storage.",
+      "followups": [
+        "What controls should go with dynamic masking in production?",
+        "Where does static masking fit in application testing?",
+        "Would tokenization work for the billing system?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00547.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two kinds of masking and where each one acts.\n\n**Masking** replaces some or all characters of a value with substitutes, so that a viewer sees only part of it. The two kinds differ in where the replacement happens:\n\n| | Static masking | Dynamic masking |\n|---|---|---|\n| Where it acts | In the stored data, permanently | On the screen, as the data is shown |\n| Stored value | The hidden characters are gone | Stays intact |\n| Typical use | Test data and reports, where the full value is never needed | Production screens, where some users need part of a value and some systems need all of it |\n\nIn production, dynamic masking goes with access controls that decide which roles, if any, may see the full value.\n\nKingfisher has two users of the same stored card number. The call center agents should see only the last four digits; the billing system must read the full number every month. Static masking would satisfy the agents but strip the digits billing needs. Pseudonymization and scrambling would show the agents values that are not the customer's, which defeats the identity check. Dynamic masking hides all but the last four digits on the agents' screens and leaves the stored number intact for billing, so it is the answer.",
+      "followups": [
+        "What does scrambling do to data in a test environment?",
+        "What protection step belongs in the implementation stage?",
+        "How is masking different from tokenization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00547.mcq-explain-choices": 1,
+    "MCQ-ISC-00547.mcq-concept": 1,
+    "MCQ-ISC-00547.mcq-remember": 1
+  }
+}

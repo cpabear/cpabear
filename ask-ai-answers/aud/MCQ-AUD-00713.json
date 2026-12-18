@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00713",
+  "hash": "cab6ab30c8bb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00713.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. Grizzly uses FIFO, so it measures inventory at the lower of cost and net realizable value. The January sales show net realizable value of $48 - $3 = $45 a unit, $5 below the $50 cost: 2,000 × $5 = $10,000.\n\n**$4,000.** This compares cost with the $48 selling price and ignores the $3 commission: 2,000 × ($50 - $48) = $4,000. Net realizable value is the selling price less the costs to sell.\n\n**$10,000.** This is the answer. The sales after year-end, made before the auditor's report date, are direct evidence of what the units could be sold for at December 31, Year 1.\n\n**$12,000.** This writes the units down to their $44 replacement cost: 2,000 × ($50 - $44) = $12,000. Replacement cost is \"market\" under the lower of cost or market rule, which applies to entities using LIFO or the retail method, not to a FIFO entity.\n\n**$18,000.** This writes the units down to net realizable value less the normal profit margin, $45 - $4 = $41, the floor under the lower of cost or market rule: 2,000 × ($50 - $41) = $18,000. That rule does not apply to Grizzly either.\n\nThe replacement cost and the normal profit margin are there to distract. A FIFO entity uses neither.",
+      "followups": [
+        "Why are January sales evidence of year-end value?",
+        "Which entities use lower of cost or market instead?",
+        "What if the units had not sold by the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00713.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the measurement rule for inventory with the auditor's main test of net realizable value.\n\n**The measurement rule.** Inventory is measured at the lower of cost and net realizable value, except for entities using LIFO or the retail method, which use the lower of cost or market. Net realizable value is the expected selling price less the costs to complete and sell. Replacement cost and a normal profit margin are inputs to the lower of cost or market rule only.\n\n**The audit evidence.** The auditor tests net realizable value by comparing carrying amounts with selling prices after year-end, less the costs to sell. An item that sold in January for less than its cost needs a write-down. Discontinued products like Grizzly's are the classic risk.\n\nFor Grizzly:\n\n| Per unit | Amount |\n|---|---:|\n| January selling price | $48 |\n| Less sales commission | (3) |\n| Net realizable value | $45 |\n| FIFO cost | $50 |\n| Write-down | $5 |\n\nThe units sold before the report date, so the price they fetched shows what they were worth at year-end. The write-down is 2,000 × $5 = $10,000. The $44 replacement cost and the $4 normal profit margin would matter only if Grizzly used LIFO or the retail method. See [Valuation](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#valuation).",
+      "followups": [
+        "How does the auditor test the cost side of this measurement?",
+        "What other evidence of obsolescence would the auditor gather?",
+        "What if the units sold for $55 in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00713.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the measurement rule.** Grizzly uses FIFO, so the rule is the lower of cost and net realizable value. Set aside replacement cost and the normal profit margin, which belong to the lower of cost or market rule.\n2. **Find net realizable value.** The January sales, made before the report date, are direct evidence: $48 selling price - $3 commission = $45 a unit.\n3. **Compare with cost.** Cost of $50 is above net realizable value of $45, so a write-down is needed: $50 - $45 = $5 a unit.\n4. **Multiply by the units.** 2,000 × $5 = $10,000.\n\nGrizzly should record a write-down of $10,000 at December 31, Year 1.\n\nOn the exam, check the costing method first. Only LIFO or the retail method brings replacement cost and the normal profit margin into the measurement.",
+      "followups": [
+        "Why deduct the commission but not replacement cost?",
+        "Why does the report date matter for the January sales?",
+        "How would the auditor treat units that never sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00713.mcq-explain-choices": 1,
+    "MCQ-AUD-00713.mcq-concept": 1,
+    "MCQ-AUD-00713.mcq-steps": 1
+  }
+}

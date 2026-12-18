@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00293",
+  "hash": "1f7d12a44790",
+  "answers": [
+    {
+      "id": "MCQ-REG-00293.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,500. Two of Derek's 2026 events are taxable dispositions: exchanging a unit for another digital asset, and using a unit to pay the contractor. Each unit has a $4,000 basis.\n\n**$5,500.** This is the answer. The exchange gives $7,000 - $4,000 = $3,000 of gain, and the payment to the contractor gives $6,500 - $4,000 = $2,500, for $3,000 + $2,500 = $5,500. Derek bought the units in March 2025 and disposed of them in June 2026, more than a year later, so the gain is long-term.\n\n**$6,000.** This adds the $500 staking reward: $5,500 + $500. A staking reward is ordinary income at its fair market value when received, not a capital gain. The $500 becomes Derek's basis in the units he received.\n\n**$9,500.** This also taxes the move to his own hardware wallet: 2 units × ($6,000 - $4,000) = $4,000, and $5,500 + $4,000 = $9,500. Moving digital assets between one's own wallets or accounts is not a disposition. Derek owns the same 2 units before and after the move.\n\n**$13,500.** This counts the full $7,000 and $6,500 received as gain, with no basis subtracted: $7,000 + $6,500. Gain is the amount realized less adjusted basis, and each unit carries a $4,000 basis.\n\nPaying for the kitchen remodel is taxable even though it feels like spending money. For tax purposes a digital asset is property, not currency, so paying with it disposes of property, just as paying the contractor with shares of stock would.",
+      "followups": [
+        "What is Derek's basis in the digital asset he received?",
+        "Does the wash sale rule apply to this cryptocurrency?",
+        "How does Derek report these dispositions on his return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00293.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "For federal tax purposes, digital assets are **property, not currency**. Every time Derek parts with a unit, he has disposed of property and must compare what he received with his basis, exactly as if he had sold a share of stock. A digital asset held as an investment is a capital asset.\n\nThe chapter sorts the events this way:\n\n- **Taxable dispositions:** selling a digital asset for dollars or another currency, exchanging one digital asset for another, and using a digital asset to pay for goods or services.\n- **Not taxable:** buying with dollars, holding, and moving units between one's own wallets or accounts.\n- **Ordinary income, not capital gain:** digital assets received as payment for services or as mining or staking rewards, at their fair market value when received. That amount becomes their basis.\n\nDerek's 2026 events:\n\n| Event | Treatment | Capital gain |\n|---|---|---:|\n| Moved 2 units to his own wallet | Not a disposition | $0 |\n| Exchanged 1 unit for a $7,000 digital asset | $7,000 - $4,000 | 3,000 |\n| Paid the contractor with 1 unit worth $6,500 | $6,500 - $4,000 | 2,500 |\n| Received a $500 staking reward | Ordinary income | 0 |\n| Total | | $5,500 |\n\nThe exchange does not qualify for like-kind treatment, because §1031 applies only to real property. And both units he disposed of were held from March 2025 to June 2026, more than one year, so Derek's $5,500 capital gain is long-term.",
+      "followups": [
+        "Can an NFT be taxed at the 28% collectibles rate?",
+        "What does Form 1099-DA report for these sales?",
+        "Is mining income treated like the staking reward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00293.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the basis per unit.** $16,000 / 4 units = $4,000 a unit, fees included.\n2. **Sort the events.** The move to his own hardware wallet is not a disposition. The exchange and the payment to the contractor are taxable dispositions. The staking reward is ordinary income, not a capital gain.\n3. **Gain on the exchange.** $7,000 - $4,000 = $3,000.\n4. **Gain on the payment.** $6,500 - $4,000 = $2,500.\n5. **Add the capital gains.** $3,000 + $2,500 = $5,500.\n6. **Check the holding period.** March 2025 to June 2026 is more than one year, so the gain is long-term.\n\nThe answer is $5,500. On the exam, ask of each event whether the taxpayer gave a unit up to someone else. A transfer to his own wallet fails that test, so the $6,000 value at the time of the move is irrelevant; paying a contractor passes it.",
+      "followups": [
+        "What if Derek had held the units less than a year?",
+        "Is buying cryptocurrency with dollars a taxable event?",
+        "What if Derek had received the units as wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00293.mcq-explain-choices": 1,
+    "MCQ-REG-00293.mcq-concept": 1,
+    "MCQ-REG-00293.mcq-steps": 1
+  }
+}

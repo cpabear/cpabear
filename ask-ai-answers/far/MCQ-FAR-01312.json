@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01312",
+  "hash": "a24c0a4031a8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01312.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $342,600. A mistake found in the same period, before the books are closed, is fixed with a correcting entry that moves the amounts to the right accounts, so the correction runs through Year 2's own income.\n\n**$342,000.** This moves the $8,000 repair to expense but leaves the $600 of depreciation recorded on it. That depreciation was charged on an amount that never belonged in Equipment, so it must be reversed too: $350,000 - $8,000 = $342,000 is $600 too low.\n\n**$342,600.** Expensing the repair lowers pretax income by $8,000. Reversing the depreciation recorded on it, $8,000 ÷ 10 × 9/12 = $600, raises it by $600. Pretax income is $350,000 - $8,000 + $600 = $342,600.\n\n**$342,800.** This reverses a full year of depreciation on the $8,000, or $800. Grizzly depreciates from the month an amount is added, and the repair sat in Equipment from April through December, 9 months, so only $600 was recorded.\n\n**$350,000.** This leaves Year 2 income alone, as if the correction went through retained earnings. That treatment is for errors in periods whose books are already closed. Grizzly's mistake is in Year 2 and the Year 2 books are still open, so the correcting entry goes through Year 2's accounts.\n\nThe correcting entry:\n\n```journal\nDr. Repairs expense[x] 8,000\nDr. Accumulated depreciation[ca] 600\n    Cr. Equipment[a] 8,000\n    Cr. Depreciation expense[x] 600\n```\n\nThe 25% tax rate does not matter, since the question asks for pretax income.",
+      "followups": [
+        "What if Grizzly found the error after closing Year 2?",
+        "How do correcting entries differ from adjusting entries?",
+        "What would Year 2 net income be after tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01312.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests correcting entries for a mistake found in the same period it was made.\n\nThe idea: as long as a period's books are open, its income statement accounts still exist, so a mistake can simply be undone by moving amounts to where they belong. Retained earnings comes into play only once the books for the period with the mistake have been closed.\n\nThe rule: a correcting entry fixes a mistake whenever it is found. If it is found in the same period, before closing, the entry moves amounts to the right accounts. If it affects a closed period, the correction goes through retained earnings. Correcting entries differ from adjusting entries, which are routine end-of-period accruals and deferrals.\n\nApplied to Grizzly:\n\n- The $8,000 repair was capitalized in Year 2 and found before closing, so it moves from Equipment to repairs expense.\n- The year-end depreciation entry charged $8,000 ÷ 10 × 9/12 = $600 on that amount, which is also reversed.\n- Pretax income falls by a net $7,400, from $350,000 to $342,600.\n\nSee [Correcting Entries](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#correcting-entries).",
+      "followups": [
+        "Why is the depreciation reversal part of the correction?",
+        "How would a closed-period error be corrected instead?",
+        "Is a correcting entry the same as an adjusting entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01312.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the timing.** The mistake was made in Year 2 and found before closing, so the correction goes through Year 2 accounts, not retained earnings.\n2. **Move the repair to expense.** Repairs expense rises $8,000: $350,000 - $8,000 = $342,000.\n3. **Compute the depreciation recorded on it.** $8,000 ÷ 10 = $800 a year; April through December is 9 months: $800 × 9/12 = $600.\n4. **Reverse that depreciation.** Depreciation expense falls $600: $342,000 + $600 = $342,600.\n5. **Ignore the tax rate.** The question asks for pretax income.\n\nThe answer is $342,600. Exam habit: when an amount was capitalized by mistake, check whether depreciation was already taken on it and reverse that too.",
+      "followups": [
+        "What correcting entry records these changes?",
+        "What would net income be at a 25% tax rate?",
+        "What if the repair had been found after closing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01312.mcq-explain-choices": 1,
+    "MCQ-FAR-01312.mcq-concept": 1,
+    "MCQ-FAR-01312.mcq-steps": 1
+  }
+}

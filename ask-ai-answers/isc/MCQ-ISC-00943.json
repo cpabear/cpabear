@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00943",
+  "hash": "5a633ae0d20e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00943.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5. A full outer join keeps every row from both tables, and like any join it pairs a row with every matching row on the other side.\n\n**3.** This is the inner join's count: D-21 with receipt 801, and D-22 with receipts 802 and 803. A full outer join also keeps the rows that match nothing, receipt 804 and bank deposit D-24.\n\n**4.** This gives each deposit reference one row: D-21, D-22, D-23, and D-24. It forgets that D-22 matches two receipts. A join returns one row per matching pair, so D-22 appears twice.\n\n**5.** This is the answer. Three matched rows (801 with D-21, 802 with D-22, 803 with D-22), plus receipt 804 with NULL bank columns, plus deposit D-24 with NULL receipt columns: 3 + 1 + 1 = 5.\n\n**7.** This adds the two tables' row counts, 4 + 3, as if no row matched or the tables were stacked with `UNION ALL`. A join puts matching rows side by side in one row, so a matched pair is one row, not two.\n\n| Result row | Receipt side | Bank side |\n|---|---|---|\n| 1 | 801, D-21 | D-21 |\n| 2 | 802, D-22 | D-22 |\n| 3 | 803, D-22 | D-22 |\n| 4 | 804, D-23 | NULL |\n| 5 | NULL | D-24 |\n\nNote what the repetition does to totals: the bank's $4,000 D-22 deposit appears on two rows, so summing the bank amounts over the result counts it twice. Total the receipts by deposit before comparing the two sides.",
+      "followups": [
+        "How would I list only the reconciling items?",
+        "What would a left join from Receipts return here?",
+        "Why is deposit D-24 worth investigating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00943.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the full outer join, and how it combines with the rule that a join repeats rows when a key is not unique.\n\nA full outer join keeps every row from both tables. Rows that match are joined side by side; a row with no match still appears, with NULLs in the other table's columns. That is why it suits a two-way reconciliation such as receipts to a bank file: unmatched items on either side show up in one query.\n\nThe repetition rule comes from inner joins: a join pairs each row with every matching row in the other table, so when the join column is not unique on one side, rows repeat. Here one bank deposit can hold several receipts, so DepositRef is not unique in Receipts.\n\nWorking the tables: D-21 matches one receipt (1 row). D-22 matches receipts 802 and 803 (2 rows). Receipt 804, for D-23, has no bank deposit (1 row, NULLs on the bank side). Bank deposit D-24 has no receipt (1 row, NULLs on the receipt side). Total: 5 rows.\n\nTwo reconciling items need follow-up: D-23, $3,000 recorded but not in the bank's file, and D-24, $2,200 in the bank that the books do not show. See [Right and Full Outer Joins](/isc/data-management/sql-joins-and-query-review#right-and-full-outer-joins).",
+      "followups": [
+        "How can a right join be rewritten as a left join?",
+        "What WHERE clause keeps only the unmatched rows?",
+        "How do I total receipts by deposit before comparing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00943.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the keys on each side.** Receipts: D-21, D-22, D-22, D-23. BankDeposits: D-21, D-22, D-24.\n2. **Count matched pairs.** D-21: 1 receipt × 1 deposit = 1. D-22: 2 receipts × 1 deposit = 2. Matched rows: 3.\n3. **Add unmatched rows from the left.** Receipt 804 (D-23) has no deposit: +1.\n4. **Add unmatched rows from the right.** Deposit D-24 has no receipt: +1.\n5. **Total.** 3 + 1 + 1 = 5.\n\nThe answer is 5. On the exam, count a full outer join as matched pairs plus the unmatched rows from each side, and multiply when a key repeats.",
+      "followups": [
+        "What would an inner join return for these tables?",
+        "How many rows if D-22 appeared twice in BankDeposits?",
+        "Why not use UNION ALL for this reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00943.mcq-explain-choices": 1,
+    "MCQ-ISC-00943.mcq-concept": 1,
+    "MCQ-ISC-00943.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00897",
+  "hash": "4103dff741c8",
+  "answers": [
+    {
+      "id": "MCQ-REG-00897.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Jamie may act for the estate, because an executor is treated as the taxpayer. A fiduciary stands in the taxpayer's place, so the rules on who may represent a taxpayer do not apply to the fiduciary at all.\n\n**Jamie may act, as the taxpayer.** This is the answer. An executor, trustee, or other fiduciary is treated as the taxpayer rather than as a representative. Jamie deals with the IRS as the estate itself, and anyone may represent themselves, so no enrollment is needed.\n\n**Marcus's son, as immediate family.** The immediate family rule lets a spouse, parent, child, sibling, grandparent, or grandchild represent an individual taxpayer. The taxpayer here is the estate, which is separate from Marcus, so the son's relationship to Marcus gives him no right to represent it. The mistake is applying a rule for individuals to an estate.\n\n**Outside bookkeeper paid by the hour.** A trust or estate may be represented by a regular full-time employee. An outside bookkeeper paid by the hour is not a full-time employee. The chapter makes the same point about corporations: the relationship must be the one listed.\n\n**Jamie, only after enrollment.** Enrollment matters for people who represent others as a profession. Jamie is not representing the estate as an outsider; as executor, she is treated as the estate. The mistake is assuming that only CPAs, attorneys, and enrolled agents may ever deal with the IRS for someone else.\n\n| Person | Relationship | May appear for the estate? |\n|---|---|---|\n| Jamie | Executor (fiduciary) | Yes, as the taxpayer |\n| Marcus's son | Family of the decedent | No |\n| Outside bookkeeper | Not a full-time employee | No |",
+      "followups": [
+        "Who may represent a corporation under the limited practice rules?",
+        "Could the son have represented Marcus while Marcus was alive?",
+        "Can a suspended practitioner represent a family member?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00897.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests limited practice without enrollment: who may appear before the IRS because of a relationship to the taxpayer rather than a professional credential.\n\nThe idea is simple. CPAs, attorneys, and enrolled agents represent clients as a profession. Circular 230 §10.7 also lets certain insiders appear for a taxpayer, if they present satisfactory identification and proof of authority:\n\n- An individual: a member of the immediate family, or a regular full-time employee of the individual as an employer.\n- A partnership: a general partner or a regular full-time employee.\n- A corporation: a bona fide officer or a regular full-time employee.\n- A trust or estate: a regular full-time employee.\n\nA fiduciary, such as an executor or a trustee, is different. The fiduciary is treated as the taxpayer, not as a representative. These rights are not limited to the examination, but they are not available to anyone suspended or disbarred.\n\nApplied here, the taxpayer is Marcus's estate. Jamie, the executor, is treated as the estate itself and may deal with the IRS without enrollment. The son's family relationship runs to Marcus, an individual, not to the estate, so it gives him no rights. An outside bookkeeper paid by the hour is not a regular full-time employee of the estate.\n\nSee [Limited Practice Without Enrollment](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#limited-practice-without-enrollment) for the full table.",
+      "followups": [
+        "Could a full-time employee of the estate represent it?",
+        "Who may represent a partnership without enrollment?",
+        "Are step-relatives part of an individual's immediate family?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00897.mcq-explain-choices": 1,
+    "MCQ-REG-00897.mcq-concept": 1
+  }
+}

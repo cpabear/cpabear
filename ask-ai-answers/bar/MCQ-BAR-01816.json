@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01816",
+  "hash": "82be86f4e7ef",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01816.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $960,000; $300,000. Government-wide OPEB expense follows the accrual rules, with the assumption change spread over five years; the general fund's expenditure is the benefits paid as they came due.\n\n**$960,000; $300,000.** This is the answer. OPEB expense is $650,000 + $390,000 - ($400,000 ÷ 5) = $960,000. The general fund's expenditure is the $300,000 of benefits paid.\n\n**$960,000; $960,000.** This puts the accrual-basis expense in the general fund. A governmental fund reports a liability only for benefit payments that are due and payable, and its expenditures equal the benefits paid plus the change in matured amounts. With nothing matured and unpaid, that is $300,000.\n\n**$1,040,000; $300,000.** This leaves the assumption change out of expense entirely. Assumption changes are deferred and recognized over the average expected remaining service lives of all employees in the plan, beginning in the year of the change, so one-fifth, $80,000, belongs in Year 2.\n\n**$1,120,000; $300,000.** This recognizes $80,000 of the assumption change but adds it, as if the change had increased the liability. A higher municipal bond rate lowered the liability, so the change is a deferred inflow of resources, and recognizing it reduces expense.\n\nThe government-wide entry for the year:\n\n```journal\nDr. OPEB Expense[x] 960,000\nCr. Deferred Inflows of Resources (OPEB)[di] 320,000\nCr. Total OPEB Liability[l] 340,000\nCr. Cash[a] 300,000\n```\n\nThe liability rises by $650,000 + $390,000 - $400,000 - $300,000 = $340,000.",
+      "followups": [
+        "What deferred inflow remains at the end of Year 3?",
+        "How would a change of benefit terms be recognized?",
+        "What if $20,000 of benefits were due but unpaid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01816.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two views of a pay-as-you-go OPEB plan. In the government-wide statements, OPEB is accrued as employees earn it, through the total OPEB liability. In the general fund, which uses the current financial resources measurement focus, the cost is the benefits that came due.\n\nThe rules: OPEB expense is service cost plus interest on the total OPEB liability, plus changes of benefit terms, plus or minus the recognized portion of experience differences and assumption changes, which are spread over the average expected remaining service lives of all employees in the plan. Benefit payments reduce the total OPEB liability; they are not OPEB expense. In the general fund, expenditures equal the benefits paid plus the change in matured amounts.\n\nApplied to Bear City: the higher municipal bond rate cut the liability by $400,000. One-fifth, $80,000, reduces Year 2 expense, and $320,000 remains a deferred inflow of resources. Expense is $650,000 + $390,000 - $80,000 = $960,000. The general fund reports the $300,000 of benefits paid as they came due.\n\nThe chapter's Kodiak County example shows the same pattern with an assumption change that increased the liability: see [Example: OPEB Plan Not Administered Through a Trust](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#example-opeb-plan-not-administered-through-a-trust).",
+      "followups": [
+        "Why does a higher bond rate lower the liability?",
+        "What is the change in Bear's total OPEB liability?",
+        "How would a qualifying trust change the accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01816.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with service cost and interest.** $650,000 + $390,000 = $1,040,000.\n2. **Recognize this year's share of the assumption change.** $400,000 ÷ 5 = $80,000. The change decreased the liability, so it reduces expense: $1,040,000 - $80,000 = $960,000.\n3. **Leave benefit payments out of expense.** The $300,000 reduces the total OPEB liability.\n4. **General fund expenditures.** Benefits paid as they came due, with nothing matured and unpaid: $300,000.\n\nThe answer is $960,000; $300,000. On the exam, check the direction of each deferred item before you add or subtract it.",
+      "followups": [
+        "What deferred inflow remains at the end of Year 2?",
+        "What is the government-wide journal entry for Year 2?",
+        "How would unpaid matured benefits change the fund expenditure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01816.mcq-explain-choices": 1,
+    "MCQ-BAR-01816.mcq-concept": 1,
+    "MCQ-BAR-01816.mcq-steps": 1
+  }
+}

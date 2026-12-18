@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01429",
+  "hash": "f45c412b89ec",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01429.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.60. The current ratio divides current assets by current liabilities, and the key is classifying each item correctly, especially the notes payable.\n\n**0.77.** This divides $440,000 by total liabilities of $575,000, treating all of the notes as current. Only the $75,000 due within the next year is a current liability. The other $300,000 is long-term and stays out of the ratio.\n\n**1.49.** This leaves the $30,000 of prepaid expenses out of current assets: $410,000 ÷ $275,000. Prepaids are current assets, so they count in the current ratio. The quick ratio is the one that excludes them.\n\n**1.60.** Current assets are cash, net receivables, inventory, and prepaids: $70,000 + $130,000 + $210,000 + $30,000 = $440,000. Current liabilities are accounts payable, accrued liabilities, and the current portion of the notes: $150,000 + $50,000 + $75,000 = $275,000. $440,000 ÷ $275,000 = 1.60.\n\n**2.20.** This leaves out the $75,000 current portion of the long-term notes: $440,000 ÷ $200,000. The part of long-term debt due within a year is a current liability, so it belongs in the denominator.\n\n| Item | Current? |\n|---|---|\n| Cash, net receivables, inventory, prepaids | Yes, current assets |\n| Equipment, net | No |\n| Accounts payable, accrued liabilities | Yes, current liabilities |\n| Current portion of notes ($75,000) | Yes, current liability |\n| Notes less current portion ($300,000) | No |",
+      "followups": [
+        "What would Bear's quick ratio be?",
+        "How would paying the current portion change the ratio?",
+        "What is Bear's working capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01429.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the current ratio, the most basic liquidity measure. It asks whether the assets that will turn into cash within a year cover the obligations due within a year.\n\nThe rule: current ratio = current assets ÷ current liabilities, both at the balance sheet date. Current assets include cash, net receivables, inventory, and prepaid expenses. Current liabilities include accounts payable, accrued liabilities, and the portion of long-term debt due within the next year. Noncurrent items, such as equipment and the long-term part of a note, stay out of both totals.\n\nApplied to Bear:\n\n- Current assets: $70,000 + $130,000 + $210,000 + $30,000 = $440,000.\n- Current liabilities: $150,000 + $50,000 + $75,000 = $275,000.\n- Current ratio: $440,000 ÷ $275,000 = 1.60.\n\nBear has $1.60 of current assets for every $1.00 it owes within a year, and working capital of $440,000 - $275,000 = $165,000. A ratio above 1.0 reassures creditors, though a ratio far above it can mean assets are not being used efficiently.\n\nThe chapter's section on the [Current Ratio](/far/specialized-reporting/financial-ratio-analysis#current-ratio) also shows how paying a liability moves the ratio while working capital stays the same.",
+      "followups": [
+        "Why can a very high current ratio be a bad sign?",
+        "Does borrowing short-term cash raise or lower the ratio?",
+        "How does the cash ratio differ from the current ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01429.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the current assets.** Cash $70,000, net receivables $130,000, inventory $210,000, and prepaid expenses $30,000. Equipment is noncurrent. Total: $440,000.\n2. **Pick out the current liabilities.** Accounts payable $150,000, accrued liabilities $50,000, and the current portion of the notes $75,000. The $300,000 of notes due later is long-term. Total: $275,000.\n3. **Divide.** $440,000 ÷ $275,000 = 1.60.\n\nThe current ratio is 1.60. On the exam, sort every balance sheet line into current or noncurrent before you add anything, and watch for the current portion of long-term debt.",
+      "followups": [
+        "What if Bear's prepaid expenses were $60,000?",
+        "Would a long-term investment count in current assets?",
+        "Is a current ratio of 1.60 good for Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01429.mcq-explain-choices": 1,
+    "MCQ-FAR-01429.mcq-concept": 1,
+    "MCQ-FAR-01429.mcq-steps": 1
+  }
+}

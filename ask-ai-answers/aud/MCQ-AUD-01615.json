@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01615",
+  "hash": "04593714bd16",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01615.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 37,000 units. In a first-year audit, the auditor can test opening inventory by reconciling the year-end count back through the year's receipts and shipments, when the records of those movements are reliable.\n\n**37,000 units.** This is the answer. Going backward, units received are taken out and units shipped are put back: 42,000 + 175,000 - 180,000 = 37,000. That is the quantity that, with the year's movements, produces the 42,000 units counted.\n\n**40,000 units.** This is Cub's own opening balance, the very amount the auditor is testing. Accepting it would provide no evidence. The reconciliation supports only 37,000, leaving 3,000 units unexplained.\n\n**42,000 units.** This treats the year-end count as the opening balance, as if nothing came in or went out during Year 1. Receipts exceeded shipments by 5,000 units, so the opening balance must be lower than the closing one.\n\n**47,000 units.** This runs the reconciliation forward instead of back: 42,000 + 180,000 - 175,000. Adding receipts and subtracting shipments moves from the opening balance to the closing one. Starting from the closing balance, the signs reverse.\n\nThe 3,000-unit gap is worth $45,000 at $15 a unit. Because opening inventory flows into Year 1 cost of sales, the auditor investigates it. If the auditor cannot obtain sufficient appropriate evidence about opening inventory, the year-end balance sheet is unaffected, and any modification falls on the opinion on results of operations and cash flows.",
+      "followups": [
+        "What opinion results if the gap stays unexplained?",
+        "Why is the year-end balance sheet unaffected?",
+        "What if a predecessor had audited the prior year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01615.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an auditor gets evidence about opening inventory in a first-year audit.\n\nThe idea: cost of sales depends on two inventory balances. The auditor observed the year-end count, but nobody audited the count a year earlier, and an error in that opening balance flows straight into this year's cost of sales and net income.\n\nThe rule: AU-C 510 requires sufficient appropriate evidence about whether the opening balances contain misstatements that materially affect the current period. Sources include a predecessor's working papers, the prior-year count sheets and costing, and, when the entity keeps reliable perpetual records, a current count reconciled back to the opening quantities through the year's purchases and sales. If none of these is enough, the auditor modifies the opinion on results of operations and cash flows, while the opinion on financial position can be unmodified.\n\nApplied to Cub: there is no predecessor, since the prior year was unaudited, but the controls over receiving and shipping are effective, so the records of the year's movements can be relied on. Working back from the 42,000 units counted: 42,000 + 175,000 shipped - 180,000 received = 37,000 units. Cub's records show 40,000, so the auditor investigates the 3,000-unit difference.\n\nSee [Opening Inventory in a First-Year Audit](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#opening-inventory-in-a-first-year-audit).",
+      "followups": [
+        "What if the possible effects were pervasive?",
+        "How do a predecessor's working papers help?",
+        "Why does opening inventory affect net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01615.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the year-end count.** 42,000 units, which the auditor observed.\n2. **Put back the units shipped.** They were on hand earlier in the year: 42,000 + 175,000 = 217,000.\n3. **Take out the units received.** They were not on hand at the start of the year: 217,000 - 180,000 = 37,000.\n4. **Compare with the records.** Cub's opening balance is 40,000 units, 3,000 more than the reconciliation supports.\n5. **Size the difference.** 3,000 × $15 = $45,000, a possible misstatement that flows into Year 1 cost of sales.\n\nThe reconciliation supports 37,000 units. On the exam, write the forward formula (opening + received - shipped = closing) and solve it for the opening balance, so the signs cannot flip.",
+      "followups": [
+        "How does the 3,000-unit gap affect cost of sales?",
+        "What if Cub's perpetual records were not reliable?",
+        "Can the same reconciliation help when engaged after year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01615.mcq-explain-choices": 1,
+    "MCQ-AUD-01615.mcq-concept": 1,
+    "MCQ-AUD-01615.mcq-steps": 1
+  }
+}

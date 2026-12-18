@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00267",
+  "hash": "dd95eee82b2f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00267.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to document the reasons for concluding that the presumption does not apply. The presumed risk of fraud in revenue recognition is rebuttable, and when the auditor concludes it does not apply, the audit documentation must include the reasons.\n\n**Treat revenue as a significant risk anyway, because the presumption cannot be rebutted.** The revenue recognition presumption is rebuttable, when the auditor concludes it does not apply to the engagement. It is the risk of management override that can never be set aside.\n\n**Also conclude that management override is not a fraud risk for the engagement.** Management override is a fraud risk in every audit and cannot be rebutted, whatever the auditor concludes about revenue. The procedures that respond to it are still required.\n\n**Document the reasons for concluding that the presumption does not apply.** This is the answer. Bear's revenue is a single type of simple rental revenue: monthly rent under fixed-price leases with no variable payments. That is the chapter's own example of a case where the presumption may not apply, and the auditor must document why it reached that conclusion.\n\n**Obtain the approval of those charged with governance for the conclusion.** The conclusion is the auditor's professional judgment. No approval from those charged with governance is required.",
+      "followups": [
+        "Why is revenue presumed to carry a fraud risk?",
+        "What are the three management override procedures?",
+        "What revenue schemes does the presumption guard against?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00267.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two fraud risks presumed in every audit, and the one difference between them.\n\n**Revenue recognition.** The auditor must presume there are risks of fraud in revenue recognition and evaluate which types of revenue, revenue transactions, or assertions give rise to them. Revenue earns the presumption because it is usually the largest line item, often involves judgments about timing and measurement, comes with pressure to meet targets, and is easy to manipulate through fictitious sales, premature recognition, channel stuffing, improper cutoff, bill-and-hold arrangements, and side agreements. The presumption is **rebuttable**, but only when the auditor concludes it does not apply to the engagement, for example a single type of simple rental revenue, and the auditor must document the reasons.\n\n**Management override.** This one exists in every entity, so it is a significant risk that **cannot be rebutted**, and its three procedures (journal entries, estimates, and unusual transactions) are always required.\n\n| Presumed fraud risk | Can it be rebutted? | What a rebuttal requires |\n|---|---|---|\n| Revenue recognition | Yes, when it does not apply to the engagement | Documented reasons |\n| Management override | Never | Not applicable |\n\nBear's revenue fits the chapter's example: one stream of monthly rent under simple, fixed-price leases with no variable payments. The auditor may conclude the presumption does not apply, but it must document the reasons for that conclusion. See [Revenue Recognition: A Presumed Fraud Risk](/aud/audit-planning-and-risk-assessment/fraud-risk#revenue-recognition-a-presumed-fraud-risk).",
+      "followups": [
+        "Would variable lease payments change the conclusion?",
+        "How does the auditor test journal entries for override?",
+        "Does SAS 151 keep the revenue presumption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00267.mcq-explain-choices": 1,
+    "MCQ-AUD-00267.mcq-concept": 1,
+    "MCQ-AUD-00267.mcq-remember": 1
+  }
+}

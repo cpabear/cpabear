@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00214",
+  "hash": "57b9dde7b201",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00214.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $104,200. Under periodic LIFO, the newest costs go to cost of goods sold first. Kodiak sold 300 more units than it bought, so it dipped into its old layers, starting with the most recent.\n\n**$97,600.** This is FIFO, which sends the beginning layers out first: 600 × $10 + 400 × $14 + 4,300 × $20 = $6,000 + $5,600 + $86,000 = $97,600. Kodiak uses LIFO.\n\n**$100,000.** This charges only the 5,000 units bought in Year 2, 5,000 × $20. Kodiak sold 5,300 units, so the other 300 must come out of the beginning layers.\n\n**$103,000.** This takes the 300 extra units from the base layer at $10: $100,000 + $3,000. A LIFO liquidation works down from the top, so the most recent layer, Year 1 at $14, goes first.\n\n**$104,200.** This is the answer: 5,000 × $20 = $100,000, plus 300 × $14 = $4,200 from the Year 1 layer. Ending inventory is the 600-unit base layer ($6,000) and the 100 units left of the Year 1 layer ($1,400), $7,400.\n\nThe $35 selling price is there to distract: it sets revenue, not cost of goods sold. The liquidation does matter for income, though. Had Kodiak bought 300 more units at $20, cost of goods sold would have been $106,000, so the old $14 costs raised gross profit by $1,800.",
+      "followups": [
+        "What would ending inventory be under FIFO?",
+        "Why does a LIFO liquidation inflate income?",
+        "What if Kodiak had sold 5,500 units instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00214.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests LIFO layers and LIFO liquidation. Each year a LIFO company buys more than it sells, the extra units form a new layer, priced at that year's costs, on top of the older layers. In a year it sells more than it buys, it reaches down into those layers, the most recent first. That is a LIFO liquidation.\n\nThe rule: under periodic LIFO, cost of goods sold takes the current year's purchases first. Units sold beyond them come out of the most recent layer, then the next older one.\n\nKodiak's Year 2 costs, newest first:\n\n| Source | Units | Unit cost | Cost |\n|---|---:|---:|---:|\n| Year 2 purchases | 5,000 | $20 | $100,000 |\n| Year 1 layer | 400 | 14 | 5,600 |\n| Base layer | 600 | 10 | 6,000 |\n\nSelling 5,300 units uses all 5,000 Year 2 units and 300 of the 400 Year 1 units: $100,000 + $4,200 = $104,200.\n\nWhy it matters: when prices have been rising, a liquidation pushes old, low costs into cost of goods sold and inflates income. Here the 300 units cost $14 instead of the current $20, raising gross profit by 300 × $6 = $1,800. See [LIFO Layers and Dollar-Value LIFO](/far/assets/inventory#lifo-layers-and-dollar-value-lifo).",
+      "followups": [
+        "What is the LIFO reserve, and why is it disclosed?",
+        "How does dollar-value LIFO handle a liquidation?",
+        "Would perpetual LIFO change this answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00214.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare units sold with units bought.** Sold 5,300; bought 5,000. The extra 300 units are a LIFO liquidation.\n2. **Cost the current purchases first.** 5,000 × $20 = $100,000.\n3. **Take the extra units from the most recent layer.** The Year 1 layer has 400 units at $14: 300 × $14 = $4,200.\n4. **Add.** $100,000 + $4,200 = $104,200.\n5. **Check with ending inventory.** Units left: 1,000 + 5,000 - 5,300 = 700, the 600-unit base layer at $10 and 100 Year 1 units at $14: $6,000 + $1,400 = $7,400. Goods available are $6,000 + $5,600 + $100,000 = $111,600, and $111,600 - $7,400 = $104,200.\n\nOn the exam, when units sold exceed purchases under LIFO, work down the layers from the newest, and expect a choice that wrongly starts at the base.",
+      "followups": [
+        "What is Kodiak's gross profit for Year 2?",
+        "How much did the liquidation raise gross profit?",
+        "What if Kodiak had bought 5,300 units instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00214.mcq-explain-choices": 1,
+    "MCQ-FAR-00214.mcq-concept": 1,
+    "MCQ-FAR-00214.mcq-steps": 1
+  }
+}

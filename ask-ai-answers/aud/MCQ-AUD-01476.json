@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01476",
+  "hash": "f80c61064cce",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01476.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is testing whether Bear's approvals of payroll changes operated. When the user auditor relies on controls at a service organization, it tests the complementary user entity controls those controls depend on.\n\n**Testing Bear's approvals.** This is the answer. The processor's controls achieve their objectives only if Bear approves payroll changes before sending them. Because Bear's auditor plans to rely on the processor's controls, it determines whether Bear performs the approvals and tests them.\n\n**Designing and performing the approvals.** This is the job of Bear's management, which monitors the service organization and designs and operates the complementary user entity controls. The auditor tests the control; it does not perform it. An auditor that ran its client's controls would be doing management's work.\n\n**Testing the processor's controls.** In a Type 2 engagement, the service auditor tests the operating effectiveness of the processor's controls and describes the tests and their results. Bear's auditor evaluates those tests and results rather than repeating them. The mistake is confusing the user auditor with the service auditor.\n\n**Providing a written assertion.** The processor's management prepares the description of its system; identifies the control objectives, the complementary user entity controls, and any subservice organizations; and provides a written assertion about the description, the design, and, for a Type 2 report, operating effectiveness. Neither auditor provides it.\n\n| Party | Role here |\n|---|---|\n| Processor's management | Prepares the description, provides the written assertion |\n| Service auditor | Tests the processor's controls, gives an opinion |\n| Bear's management | Designs and operates the approvals of payroll changes |\n| Bear's auditor | Tests the approvals, evaluates and uses the report |",
+      "followups": [
+        "What if Bear's auditor planned no reliance on the controls?",
+        "Who decides the effect on Bear's audit opinion?",
+        "What does the service auditor's Type 2 opinion cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01476.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who does what when a SOC 1 report is prepared and used. In plain English: four parties touch a SOC report, and each has its own job. Mixing them up is a common exam trap.\n\n**The rule.** Service organization management prepares the description of the system; identifies control objectives, complementary user entity controls, and subservice organizations; and provides a written assertion about the description, design, and (Type 2) operating effectiveness. The service auditor examines the description and controls and issues an opinion on them; for Type 2, it tests operating effectiveness and describes the tests and results. User entity management monitors the service organization and designs and operates the complementary user entity controls. The user auditor understands the services, evaluates and uses the SOC report, tests complementary user entity controls when relying on them, addresses any gap period, and decides on further procedures and the effect on the opinion.\n\n**Applied here.** Bear's approval of payroll changes is a complementary user entity control. Bear's management designs and performs it. The processor's management wrote the description that lists it and provided the written assertion, and the service auditor tested the processor's own controls. Bear's auditor plans to rely on the processor's controls, which work only if Bear's approvals do, so testing those approvals falls to Bear's auditor.\n\nSee [Who Is Responsible for What](/aud/internal-control/soc-reports#who-is-responsible-for-what).",
+      "followups": [
+        "How should Bear's management monitor the processor?",
+        "Who identifies subservice organizations in the description?",
+        "What if Bear's approvals were skipped for a month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01476.mcq-explain-choices": 1,
+    "MCQ-AUD-01476.mcq-concept": 1
+  }
+}

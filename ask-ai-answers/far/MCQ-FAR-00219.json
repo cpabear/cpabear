@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00219",
+  "hash": "f9f5f4007282",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00219.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. A loss on a noncancelable purchase commitment is recognized when the market price falls below the contract price, measured at the balance sheet date: 20,000 × ($6.00 - $5.10) = $18,000.\n\n**$0.** This waits until the resin is delivered. Polar cannot escape the contract, so the loss already exists at December 31, Year 2, and Polar records it, with a liability, in the period the price declined.\n\n**$18,000.** This is the answer. The contract price exceeds the December 31 market price by $0.90 a pound, and 20,000 × $0.90 = $18,000.\n\n**$24,000.** This uses the February 15 price: 20,000 × ($6.00 - $4.80). The loss is measured with the market price at the balance sheet date. The further $0.30 decline after year-end is a Year 3 loss, even though it happened before the statements were issued.\n\n**$120,000.** This records the whole contract price, 20,000 × $6.00, as if Polar had already bought the resin. Until delivery, Polar records only the loss on the commitment and a liability for it.\n\nThe year-end entry:\n\n```journal\nDec 31, Year 2\nDr. Estimated loss on purchase commitment[lo] 18,000\nCr. Estimated liability on purchase commitment[l] 18,000\n```",
+      "followups": [
+        "What entry does Polar make when the resin arrives?",
+        "What if Polar had a firm contract to sell the resin?",
+        "Why doesn't Polar record the resin as inventory yet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00219.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests losses on firm purchase commitments. If a company has signed a contract it cannot cancel to buy goods at a fixed price, and the market price falls below that price, the company is already worse off: it will pay more for the goods than they are worth, and nothing can change that. So it recognizes the loss in the period the price falls, rather than waiting for the goods to arrive.\n\nThe rule: at the balance sheet date, the loss is the quantity × (contract price - market price). Debit an estimated loss and credit an estimated liability. When the goods arrive, they go into inventory at market, and the liability absorbs the loss already recognized.\n\nFor Polar, 20,000 × ($6.00 - $5.10) = $18,000 at December 31, Year 2. The drop to $4.80 by February 15 happened after the balance sheet date, so it belongs to Year 3. If the price is still $4.80 when the resin arrives:\n\n```journal\nMar 1, Year 3\nDr. Inventory[a] 96,000\nDr. Estimated liability on purchase commitment[l] 18,000\nDr. Loss on purchase commitment[lo] 6,000\nCr. Cash[a] 120,000\n```\n\nThe resin goes in at 20,000 × $4.80 = $96,000, and the extra $6,000 is a Year 3 loss. At December 31, Year 2, the liability is $18,000. See [Firm Purchase Commitments](/far/assets/inventory#firm-purchase-commitments).",
+      "followups": [
+        "Why isn't the full contract price recorded as a liability?",
+        "What if the year-end price had been $5.50?",
+        "How is this different from an inventory write-down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00219.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm a loss must be recognized.** The contract is noncancelable, and the market price at December 31 ($5.10) is below the contract price ($6.00).\n2. **Use the year-end market price.** The balance sheet date is December 31, Year 2, so use $5.10, not the $4.80 price on February 15.\n3. **Compute the loss per pound.** $6.00 - $5.10 = $0.90.\n4. **Multiply by the quantity.** 20,000 × $0.90 = $18,000.\n5. **Answer.** Polar reports an $18,000 estimated liability on the purchase commitment, and an $18,000 loss in Year 2.\n\nOn the exam, the date the statements are issued is a common trap. Measure the loss at the balance sheet date; later declines are next year's loss.",
+      "followups": [
+        "What if the year-end price had been $6.20?",
+        "Would the answer change if statements were issued January 10?",
+        "How much loss does Polar report in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00219.mcq-explain-choices": 1,
+    "MCQ-FAR-00219.mcq-concept": 1,
+    "MCQ-FAR-00219.mcq-steps": 1
+  }
+}

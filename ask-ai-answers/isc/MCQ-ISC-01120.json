@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01120",
+  "hash": "6875332aac91",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01120.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a Type 2 report for July 1, Year 3, to June 30, Year 4. Once a service organization moves to Type 2 reports, each report usually picks up where the last one ended, so users have no gap in coverage.\n\n**A Type 2 report for July 1, Year 3, to June 30, Year 4.** This is the answer. Kodiak's first Type 2 report covered the six months ended June 30, Year 3, so the next annual period starts the following day.\n\n**A Type 2 report for October 1, Year 3, to September 30, Year 4.** This starts the new period after the last report was issued on September 28 rather than after its period ended. The issue date does not matter for coverage; the period does. July through September, Year 3, would fall between the two reports.\n\n**A Type 2 report for January 1, Year 4, to December 31, Year 4.** Lining up with the clients' December 31 year-ends is tempting, but this jumps from June 30, Year 3, to January 1, Year 4, and leaves six months uncovered.\n\n**A Type 1 report as of June 30, Year 4.** A Type 1 report speaks as of a date and covers only the description and the suitability of design. Kodiak's controls have already run for a period, and user auditors who rely on controls need the opinion on operating effectiveness that a Type 2 report gives.\n\n| Report | Coverage |\n|---|---|\n| Type 1 | As of November 30, Year 2 |\n| First Type 2 | January 1 to June 30, Year 3 |\n| Next Type 2 | July 1, Year 3, to June 30, Year 4 |",
+      "followups": [
+        "Why can't a new system get a Type 2 report right away?",
+        "What does a Type 1 opinion cover?",
+        "How long is a typical Type 2 period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01120.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a service organization moves from a Type 1 report to Type 2 reports and keeps its coverage continuous.\n\nA Type 2 report needs history. It gives an opinion on whether controls operated effectively throughout a period, so the controls must first have run for one. That is why a new system's first report is often a Type 1, which speaks as of a date and covers the description and the suitability of design. A Type 1 report is a starting point, though, not a substitute: user auditors who plan to rely on controls need a Type 2 report.\n\nThe rule from the chapter: once the controls have run for a period, usually 6 to 12 months, the service organization moves to Type 2. After that, each report usually picks up where the last one ended, so users have no gap in coverage.\n\nApplied to Kodiak: its system started on September 1, Year 2. It issued a Type 1 report as of November 30, Year 2, then a Type 2 report for the six months ended June 30, Year 3. For annual Type 2 reports with no gap, the next period runs from July 1, Year 3, to June 30, Year 4. The September 28 issue date and the clients' December 31 year-ends do not set the period; the end of the last period does.\n\nSee [Choosing Type 1 or Type 2](/isc/soc-engagements/planning-and-performing-soc-engagements#choosing-type-1-or-type-2).",
+      "followups": [
+        "Can a user auditor rely on controls using a Type 1 report?",
+        "What tests does a Type 2 examination include?",
+        "What if the Type 2 period does not match a client's year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01120.mcq-explain-choices": 1,
+    "MCQ-ISC-01120.mcq-concept": 1
+  }
+}

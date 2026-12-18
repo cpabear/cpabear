@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00124",
+  "hash": "c341b6bff225",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00124.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the controller, as the data owner of the general ledger data. Under data governance, each important data set has a data owner, usually a business manager, who is accountable for it and approves who may access it and how long it is kept. For general ledger data, that is usually the controller.\n\n**The data steward who maintains the field definitions and quality rules.** A data steward looks after a data set's definitions and quality day to day. That is real work in governance, but it is not accountability for the data set or the decisions about access and retention.\n\n**The database administrator who manages the ledger database.** The database administrator runs the technology and carries out access changes once they are approved. The decision about who may see financial data belongs to the business, not to the person who operates the database.\n\n**The controller, as the data owner of the general ledger data.** This is the answer. The controller is the business manager responsible for the general ledger and is accountable for its data. Grizzly's policy describes the data owner's role exactly: one accountable person who approves access and retention.\n\n**The internal auditor who tests the access and retention controls.** Internal audit evaluates the controls independently. If the auditor also owned the data, the auditor would be testing its own decisions about access and retention, which would undercut that independence.\n\nWhen nobody owns a data set, its life-cycle controls tend to slip, which is why the policy names one accountable person.",
+      "followups": [
+        "What does a data steward do day to day?",
+        "Who carries out the access changes the controller approves?",
+        "Why does data governance matter for the data life cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00124.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the roles in **data governance**: the policies, roles, and standards that set how data is defined, classified, kept accurate, retained, and destroyed.\n\nThe idea: controls over data run only if someone is answerable for them. Governance gives that accountability to the business, through a data owner, rather than to the people who operate the systems or test the controls.\n\n| Role | What it does |\n|---|---|\n| Data owner, usually a business manager | Accountable for the data set; approves who may access it and how long it is kept |\n| Data steward | Looks after definitions and quality day to day |\n| IT staff, such as the database administrator | Carry out the owner's decisions |\n| Internal audit | Evaluates the controls independently |\n\nThe chapter names the controller as the usual data owner of general ledger data, and notes that when nobody owns a data set, its life-cycle controls tend to slip.\n\nGrizzly's policy calls for one person accountable for the general ledger data, including approving access and retention. That is the data owner's role word for word, and for general ledger data the owner is usually the controller. The steward, the database administrator, and the internal auditor each have a part in governance, but none of them is the accountable owner. See [The Data Life Cycle](/isc/data-management/#the-data-life-cycle).",
+      "followups": [
+        "Which life-cycle stages depend on the owner's retention decisions?",
+        "Why shouldn't IT own the general ledger data?",
+        "How does a data steward support the data owner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00124.mcq-explain-choices": 1,
+    "MCQ-ISC-00124.mcq-concept": 1,
+    "MCQ-ISC-00124.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00348",
+  "hash": "c28670b25bfd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00348.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3.09. The bond-financed buyback lowers both net income (by the after-tax interest) and the shares outstanding (by the shares retired): $1,080,000 ÷ 350,000 = $3.09.\n\n**$2.70.** This lowers net income by the after-tax interest, to $1,080,000, but divides by the original 400,000 shares: $1,080,000 ÷ 400,000 = $2.70. At $40 a share, the $2,000,000 retires 50,000 shares.\n\n**$2.97.** This subtracts the full $160,000 of interest: ($1,200,000 - $160,000) ÷ 350,000 = $1,040,000 ÷ 350,000 = $2.97. Interest is deductible, so it saves $160,000 × 25% = $40,000 of tax, and net income falls by only $120,000.\n\n**$3.09.** This is the answer. Interest: $2,000,000 × 8% = $160,000; after tax, $160,000 × (1 - 25%) = $120,000. Net income: $1,200,000 - $120,000 = $1,080,000. Shares: 400,000 - ($2,000,000 ÷ $40) = 400,000 - 50,000 = 350,000. EPS: $1,080,000 ÷ 350,000 = $3.09.\n\n**$3.43.** This divides the original net income by the smaller share count: $1,200,000 ÷ 350,000 = $3.43. The new bonds add $120,000 of after-tax interest, which lowers net income.\n\nThe 0.60 debt-to-equity ratio is there to distract. It will rise, but it does not enter EPS.",
+      "followups": [
+        "What would EPS be if the shares traded at $80?",
+        "What is the earnings yield, and why does it matter?",
+        "How would a midyear buyback change the share count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00348.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to EPS when a company borrows to buy back its own shares. The transaction pulls EPS in two directions: net income falls by the after-tax interest on the new debt, and the shares outstanding fall by the shares bought. Which effect wins depends on one comparison.\n\nThe rule: EPS rises when the after-tax interest rate is below the **earnings yield** on the shares bought (EPS divided by the price paid, the inverse of the price-earnings ratio), and falls when it is above.\n\nFor Grizzly:\n\n- **Earnings yield:** EPS before is $1,200,000 ÷ 400,000 = $3.00, and $3.00 ÷ $40 = 7.5%.\n- **After-tax cost of the bonds:** 8% × (1 - 25%) = 6%.\n\nSince 6% is below 7.5%, EPS should rise, and the numbers confirm it:\n\n| | Before | After |\n|---|---:|---:|\n| Net income | $1,200,000 | $1,080,000 |\n| Shares outstanding | 400,000 | 350,000 |\n| EPS | $3.00 | $3.09 |\n\nHigher EPS does not by itself make shareholders better off: the added leverage makes each share riskier. And because the bonds are issued at the start of the year, the 50,000 retired shares are out of the count for the whole year. See [Earnings per Share After a Debt-Financed Buyback](/bar/business-analysis-prospective/risk-management#earnings-per-share-after-a-debt-financed-buyback).",
+      "followups": [
+        "Does higher EPS mean shareholders are better off?",
+        "What happens to debt-to-equity after the buyback?",
+        "At what share price would EPS stay at $3.00?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00348.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the baseline EPS.** $1,200,000 ÷ 400,000 = $3.00.\n2. **Find the shares retired.** $2,000,000 ÷ $40 = 50,000 shares, leaving 400,000 - 50,000 = 350,000.\n3. **Compute the interest.** $2,000,000 × 8% = $160,000.\n4. **Take it after tax.** $160,000 × (1 - 25%) = $120,000.\n5. **Compute the new net income.** $1,200,000 - $120,000 = $1,080,000.\n6. **Compute the new EPS.** $1,080,000 ÷ 350,000 = $3.09.\n7. **Check the direction.** The bonds cost 6% after tax, below the 7.5% earnings yield ($3.00 ÷ $40), so EPS should rise, and it does.\n\nThe answer is $3.09.\n\nOn the exam, the direction check in step 7 takes seconds and catches a forgotten share reduction or tax effect, since either mistake here gives an EPS below $3.00.",
+      "followups": [
+        "What is Grizzly's price-earnings ratio before the buyback?",
+        "What if the bonds paid 12% instead?",
+        "Why is the interest taken after tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00348.mcq-explain-choices": 1,
+    "MCQ-BAR-00348.mcq-concept": 1,
+    "MCQ-BAR-00348.mcq-steps": 1
+  }
+}

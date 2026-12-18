@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00581",
+  "hash": "ced129c2ccb9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00581.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is human resources, to handle the employee matter. The new finding is that a current salesperson copied the lists and discipline may follow, and under a typical plan human resources joins when an insider is involved or discipline may follow.\n\n**Communications.** Communications handles messages to customers, the media, and employees. It may be needed later if customers must be told, but the finding that an employee is involved does not call for it. Nothing in the stem says anyone outside must be told yet.\n\n**Executive management.** Executives receive briefings and make major business decisions, such as shutting down a business system. Nothing here calls for that kind of decision, and the employee matter belongs to another role.\n\n**Outside forensic specialists.** Forensic firms help gather and analyze evidence, but Bear's security analysts are already doing that work, and the logs have already shown what happened. What is new is an insider, which brings in a different role.\n\n**Human resources.** This is the answer. Human resources holds the employment records and the procedures for interviewing and disciplining an employee. It works with legal counsel, already on the team, so that the salesperson is interviewed fairly and the evidence holds up if discipline or litigation follows.\n\nThe question asks which role joins \"because of this finding.\" The incident commander, analysts, and counsel stay on the team; the finding of an insider is what adds human resources.",
+      "followups": [
+        "Why should HR work with legal counsel here?",
+        "When would communications join this response?",
+        "How should Bear preserve the log evidence against the salesperson?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00581.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a plan's roles bring the right people in at the right time.\n\nA typical plan names a core team that runs every significant response, plus roles that join when the facts call for them. The incident commander, the response team lead, the analysts, and legal counsel form the core. Others are added by trigger:\n\n| Role | Joins when |\n|---|---|\n| Communications | Customers, the media, or employees must be told |\n| Executive management | A major business decision is needed, such as shutting down a system |\n| Human resources | An insider is involved or discipline may follow |\n| Outside specialists | Specialized work is needed, such as forensics or notification services |\n\nAssigning these in advance means the team does not have to work out, in the middle of an incident, whose job something is.\n\nBear's team began with the commander, analysts, and counsel. Then the logs showed that a current salesperson copied the price lists to a personal cloud account, and discipline may follow. That finding is the human resources trigger. HR handles the employment side: it holds the employee's records, follows the procedures for interviewing and disciplining, and works with legal counsel so the investigation is handled fairly and its evidence holds up. None of the other triggers has occurred. No one outside needs to be told yet, no system needs to be shut down, and the analysts already have the evidence. So human resources should join. See [Roles and Responsibilities](/isc/confidentiality-privacy-and-incident-response/incident-response#roles-and-responsibilities).",
+      "followups": [
+        "Is copying files to a personal cloud account an incident?",
+        "What does the response team lead do in this case?",
+        "Who would decide whether to notify customers about the leak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00581.mcq-explain-choices": 1,
+    "MCQ-ISC-00581.mcq-concept": 1,
+    "MCQ-ISC-00581.mcq-remember": 1
+  }
+}

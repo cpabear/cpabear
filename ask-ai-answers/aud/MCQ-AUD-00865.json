@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00865",
+  "hash": "1f73f2b60de1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00865.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is PCAOB standards, because Panda has securities registered with the SEC. An issuer is a company with securities registered with the SEC, and bonds are securities just as stock is.\n\n**PCAOB standards, because of the registered securities.** This is the answer. Panda's public bond offering was registered with the SEC, and Panda now files annual reports with the SEC. That makes it an issuer, and audits of issuers follow the PCAOB's auditing standards.\n\n**AICPA standards, because the common stock is not traded.** Issuer status does not depend on publicly traded stock. A family-held company with registered bonds is still an issuer.\n\n**AICPA standards, because a bank loan agreement requires the audit.** Who asks for the audit does not decide which standards apply. The bank's requirement adds a user of the statements; it does not change Panda's status.\n\n**International Standards on Auditing.** The SASs are largely converged with the ISAs, but convergence does not make the ISAs the governing standards. U.S. audits follow the SASs for nonissuers and PCAOB standards for issuers.\n\nThe family ownership and the bank loan are there to pull toward AICPA standards. The fact that decides the question is whether the company has securities registered with the SEC.",
+      "followups": [
+        "What if Panda repaid the bonds and deregistered them?",
+        "Which rules differ between issuer and nonissuer audits?",
+        "Does the PCAOB also inspect the firm auditing Panda?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00865.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the client's status decides which auditing standards apply.\n\nThere are two sets of standards for U.S. audits:\n\n| Client | Standard setter | Standards |\n|---|---|---|\n| Nonissuer: private companies, not-for-profits, governments | AICPA Auditing Standards Board | SASs, codified as AU-C sections |\n| Issuer: a company with securities registered with the SEC | PCAOB | PCAOB auditing standards (AS sections), approved by the SEC |\n\nThe test is registration, and the definition says securities, not stock. A company that registers a public bond offering with the SEC is an issuer even if one family holds every share and the shares never trade. Most concepts are shared between the two sets, but report format, critical audit matters, and several independence and documentation rules differ, which is why exam questions state whether the entity is an issuer or a nonissuer.\n\nPanda's stock is privately held, which points toward a nonissuer at first glance. But Panda sold bonds in an offering registered with the SEC and now files annual reports with it. Its registered bonds make it an issuer, so its audit follows PCAOB standards. The bank's requirement for audited statements adds another reader but does not change the standards. See [Two Sets of Standards](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#two-sets-of-standards).",
+      "followups": [
+        "Who approves the PCAOB's auditing standards?",
+        "Are any nonissuers required to use PCAOB standards?",
+        "What if Panda had sold its bonds privately instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00865.mcq-explain-choices": 1,
+    "MCQ-AUD-00865.mcq-concept": 1,
+    "MCQ-AUD-00865.mcq-remember": 1
+  }
+}

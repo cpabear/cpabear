@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01832",
+  "hash": "e5aebfa721c5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01832.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000 of deferred outflows and a $250,000 advance. A provider applies the same eligibility requirements as the recipient, so what the county reports as a deferred inflow or a liability, the state reports as a deferred outflow or an asset.\n\n**$0; $250,000.** This expenses the fiscal Year 3 aid when the state pays it. Until that time requirement is met, the payment is a deferred outflow of resources, the mirror of the county's deferred inflow. The advance figure is right.\n\n**$250,000; $600,000.** This swaps the two items. A deferred outflow is used only when the passage of time is all that is missing, which describes the fiscal Year 3 aid. The unused part of the reimbursement advance is an asset, because the county still has to incur allowable costs.\n\n**$600,000; $250,000.** This is the answer. The fiscal Year 3 aid is a deferred outflow of $600,000. The $400,000 advance becomes expense as the county incurs allowable costs, so $400,000 - $150,000 = $250,000 remains an asset.\n\n**$600,000; $400,000.** This leaves the whole advance as an asset. The county met the reimbursement requirement for the $150,000 of costs it incurred, so the state expenses that much and the advance falls to $250,000.\n\n| Payment | State reports | County reports |\n|---|---|---|\n| Fiscal Year 3 aid, $600,000 | Deferred outflow | Deferred inflow |\n| Unused advance, $250,000 | Asset (advance) | Liability |\n| Advance used, $150,000 | Expense | Revenue |\n| Unrestricted aid, $900,000 | Expense | Revenue |",
+      "followups": [
+        "What grant expense does the state report for fiscal Year 2?",
+        "When does the state expense the fiscal Year 3 aid?",
+        "How does Polar County record the $400,000 advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01832.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the provider's side of a government-mandated or voluntary nonexchange transaction. The giver and the receiver look at the same eligibility requirements, so they recognize the transaction at the same moment: the provider's expense when the recipient's revenue.\n\nThe rule: a provider recognizes expense (and a liability, if it has not yet paid) when all eligibility requirements are met. When it pays early, what it records depends on why the transaction is not yet recognized:\n\n- Paid before a **time requirement** is met, with everything else met: a **deferred outflow of resources**, the mirror of the recipient's deferred inflow.\n- Paid before **another requirement** is met, such as a reimbursement requirement: an **asset**, an advance, the mirror of the recipient's liability.\n\nApplied to the state: the $600,000 for fiscal Year 3 is missing only time, so it is a deferred outflow until fiscal Year 3. The $400,000 advance was paid before the county incurred costs; the county has now incurred $150,000, which the state expenses, leaving a $250,000 advance. The $900,000 of unrestricted aid met every requirement, so it is all expense.\n\nThe chapter's table in [What to Record When Cash Arrives Early](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#what-to-record-when-cash-arrives-early) shows both columns, recipient and provider.",
+      "followups": [
+        "Why is a grant advance a liability, not a deferred inflow?",
+        "What does the recipient record for the fiscal Year 3 aid?",
+        "Do derived taxes received early follow the same rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01832.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each payment by what is missing.** Fiscal Year 3 aid: only time. Reimbursement advance: allowable costs. Unrestricted aid: nothing.\n2. **Time only: deferred outflow.** The $600,000 for fiscal Year 3 is a deferred outflow of resources.\n3. **Costs missing: advance.** Start with the $400,000 advance and expense what the county has earned: $400,000 - $150,000 = $250,000 asset.\n4. **Nothing missing: expense.** The $900,000 of unrestricted aid is expense and affects neither balance.\n5. **Read off the pair.** Deferred outflows $600,000; advance $250,000.\n\nThe answer is $600,000; $250,000. On the exam, ask what is still missing for each payment: time alone means a deferred outflow or inflow, and anything else means an asset or a liability.",
+      "followups": [
+        "What would the state report as grant expense?",
+        "What if the county had incurred $450,000 of costs?",
+        "How would the county report the fiscal Year 3 aid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01832.mcq-explain-choices": 1,
+    "MCQ-BAR-01832.mcq-concept": 1,
+    "MCQ-BAR-01832.mcq-steps": 1
+  }
+}

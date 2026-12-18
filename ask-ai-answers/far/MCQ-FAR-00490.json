@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00490",
+  "hash": "691be1d9e061",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00490.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $23,500. The agreement bases interest on weighted-average capital, so each of Bear's balances counts for the months it was outstanding: $200,000 × 3/12 + $260,000 × 6/12 + $220,000 × 3/12 = $235,000, and 10% of that is $23,500.\n\n**$20,000.** This uses Bear's $200,000 beginning capital: 10% × $200,000. That would be right under an agreement based on beginning capital. Kodiak's is based on weighted-average capital, which reflects the April contribution and the October withdrawal for the part of the year each was outstanding.\n\n**$21,000.** This averages only the beginning and ending balances: ($200,000 + $220,000) ÷ 2 = $210,000, and 10% is $21,000. A simple average ignores how long each balance lasted, and Bear's capital was $260,000 for six months, half the year.\n\n**$22,000.** This uses Bear's $220,000 ending capital: 10% × $220,000. The agreement bases interest on weighted-average capital, not the year-end balance.\n\n**$23,500.** This is the answer. Bear's capital was $200,000 from January 1 to March 31 (3 months), $260,000 from April 1 to September 30 (6 months), and $220,000 from October 1 to December 31 (3 months). Weighted, that is $50,000 + $130,000 + $55,000 = $235,000, and interest at 10% is $23,500.\n\nKodiak's $90,000 of net income is not needed to compute the allowance. It matters only for the next step: after Bear's $23,500 and Polar's 10% × $150,000 = $15,000, the remaining $51,500 is split equally.",
+      "followups": [
+        "What is Bear's total share of net income?",
+        "What if Bear's contribution had been made on July 1?",
+        "Why do agreements use weighted-average capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00490.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests interest on weighted-average capital, a common variation on the standard division of net income.\n\nInterest on capital rewards partners for the money they have invested. Basing it on beginning capital is simple, but it ignores contributions and withdrawals during the year: a partner who added capital in February would earn nothing on it, and one who withdrew capital in February would keep earning interest on money no longer in the business. Weighted-average capital fixes that by weighting each balance by the fraction of the year it was outstanding.\n\nThe rule: list each balance with the months it lasted, multiply each by months ÷ 12, add the results, and apply the interest rate.\n\n| Period | Balance | Months | Weighted |\n|---|---:|---:|---:|\n| Jan 1 to Mar 31 | $200,000 | 3 | $50,000 |\n| Apr 1 to Sep 30 | 260,000 | 6 | 130,000 |\n| Oct 1 to Dec 31 | 220,000 | 3 | 55,000 |\n| Weighted-average capital | | 12 | $235,000 |\n\nBear's interest allowance is 10% × $235,000 = $23,500. Like any interest allowance, it is a step in dividing net income, not an expense. Polar's allowance is $15,000, and the $90,000 - $23,500 - $15,000 = $51,500 remainder is divided equally. See [Bonuses and Interest on Average Capital](/far/equity/partnerships#bonuses-and-interest-on-average-capital).",
+      "followups": [
+        "What if Bear's withdrawal had been on July 1?",
+        "Is the interest allowance an expense of Kodiak?",
+        "How would beginning-capital interest change Bear's total share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00490.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lay out Bear's balances on a timeline.** $200,000 from January 1. $200,000 + $60,000 = $260,000 from April 1. $260,000 - $40,000 = $220,000 from October 1.\n2. **Count the months for each.** January to March: 3. April to September: 6. October to December: 3. The months add up to 12.\n3. **Weight each balance.** $200,000 × 3/12 = $50,000. $260,000 × 6/12 = $130,000. $220,000 × 3/12 = $55,000.\n4. **Add.** $50,000 + $130,000 + $55,000 = $235,000 of weighted-average capital.\n5. **Apply the rate.** 10% × $235,000 = $23,500.\n\nBear's interest allowance is $23,500. The $90,000 of net income is not needed for this amount; it comes in only when the remainder is divided.\n\nOn the exam, check that the months add up to 12 before you weight the balances. A miscounted month is the usual slip.",
+      "followups": [
+        "What is Polar's total share of net income?",
+        "What if net income were only $30,000?",
+        "How would a February 1 contribution change the weighting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00490.mcq-explain-choices": 1,
+    "MCQ-FAR-00490.mcq-concept": 1,
+    "MCQ-FAR-00490.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00922",
+  "hash": "058b0a1335e2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00922.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,900. A self-employed individual deducts qualified long-term care premiums above the line, but only up to the age-based limit for the insured's age.\n\n**$0.** This treats the premiums only as an itemized medical expense. Because Kim takes the standard deduction, an itemized deduction would give her nothing, but self-employed individuals have a second route: they can deduct qualified long-term care premiums above the line, whether or not they itemize.\n\n**$1,900.** This is the answer. The premiums count only up to the assumed age-based limit of $1,900, and as a self-employed individual with $90,000 of net earnings and no employer plan available, Kim deducts that amount above the line.\n\n**$2,500.** This deducts all of the premiums. Qualified long-term care premiums are treated as medical care only up to the age-based limit, and the same cap applies to the above-the-line deduction. The other $600 is not deductible.\n\n**$5,500.** This adds the $3,000 of other medical expenses to the $2,500 of premiums and deducts the total above the line. Only the insurance premiums get the self-employed deduction; other medical expenses are itemized deductions, deductible only above 7.5% of AGI, and Kim takes the standard deduction.\n\n| Item | Paid | Deductible |\n|---|---:|---:|\n| Long-term care premiums, up to the limit | $1,900 | $1,900 |\n| Premiums above the limit | $600 | $0 |\n| Other medical expenses (Kim does not itemize) | $3,000 | $0 |",
+      "followups": [
+        "What if Kim were a retired employee who itemizes?",
+        "Are long-term care benefits taxable when Kim receives them?",
+        "Are umbrella liability premiums ever deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00922.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The idea: long-term care insurance gets a tax break because it pays for care that health insurance and Medicare do not, but the break is capped so that only a reasonable premium for the insured's age counts. How the deduction is taken depends on whether the taxpayer is self-employed.\n\nThe rules:\n\n- Qualified long-term care premiums count as medical expenses up to age-based limits (indexed), subject to the 7.5% of AGI floor when itemized.\n- Self-employed individuals can deduct them above the line instead.\n- Benefits are generally tax-free up to a per diem limit (indexed) or the actual cost of care.\n\nApplied to Kim: she is self-employed, so the premiums go above the line, where the 7.5% floor and her choice of the standard deduction do not matter. The age-based cap still applies, so $1,900 of the $2,500 counts. Her $3,000 of other medical expenses could be deducted only by itemizing, and only above 7.5% of AGI, so with the standard deduction they give no benefit. Her deduction is $1,900. A retiree with the same premiums would get only an itemized medical deduction, after the 7.5% floor.\n\nSee [Long-Term Care Insurance](/tcp/personal-financial-planning#long-term-care-insurance).",
+      "followups": [
+        "How does the 7.5% of AGI floor work?",
+        "What is the per diem limit on benefits?",
+        "Why are disability premiums not deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00922.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cap the premiums.** Kim paid $2,500, and the age-based limit is $1,900, so $1,900 counts.\n2. **Pick the route.** Kim is self-employed, with $90,000 of net earnings and no employer plan available, so the capped premiums are deductible above the line.\n3. **Handle the other medical costs.** The $3,000 could be deducted only as an itemized deduction. Kim takes the standard deduction, so it gives nothing.\n4. **Total the deduction.** $1,900 + $0 = $1,900.\n\nThe answer is $1,900. On the exam, cap long-term care premiums at the age-based limit first, then ask whether the taxpayer is self-employed (above the line) or must itemize (7.5% floor).",
+      "followups": [
+        "What if Kim itemized with AGI of $40,000?",
+        "What if Kim's premiums were below the age limit?",
+        "What if Kim were eligible for an employer plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00922.mcq-explain-choices": 1,
+    "MCQ-TCP-00922.mcq-concept": 1,
+    "MCQ-TCP-00922.mcq-steps": 1
+  }
+}

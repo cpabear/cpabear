@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01747",
+  "hash": "301a99d77494",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01747.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800,000; 70.0%. A cost-sharing employer's proportionate share is its proportion of the collective net pension liability, and the funded ratio column describes the plan as a whole.\n\n**$1,800,000; 30.0%.** The share is right, but 30.0% is the collective net pension liability over the total pension liability: $360,000,000 ÷ $1,200,000,000. The column shows the other side, plan fiduciary net position over the total pension liability.\n\n**$1,800,000; 70.0%.** This is the answer. The collective net pension liability is $1,200,000,000 - $840,000,000 = $360,000,000, and 0.5% of it is $1,800,000. The funded ratio is $840,000,000 ÷ $1,200,000,000 = 70.0%.\n\n**$1,800,000; 75.0%.** The share is right, but 75.0% is Panda's proportionate share as a percentage of its covered payroll: $1,800,000 ÷ $2,400,000. That ratio is a different column of the same schedule.\n\n**$6,000,000; 70.0%.** The funded ratio is right, but this applies Panda's 0.5% to the collective total pension liability: 0.5% × $1,200,000,000. The proportion applies to the collective net pension liability, after the plan's fiduciary net position is subtracted.\n\n| Column | Panda's schedule |\n|---|---|\n| Proportion of the collective net pension liability | 0.5% |\n| Proportionate share | $1,800,000 |\n| Covered payroll | $2,400,000 |\n| Proportionate share as a percentage of covered payroll | 75.0% |\n| Plan fiduciary net position as a percentage of total pension liability | 70.0% |\n\nThe last column is the same for every employer in the plan; the ratio to covered payroll is Panda's own.",
+      "followups": [
+        "How is a cost-sharing employer's proportion usually determined?",
+        "As of what date is this schedule measured?",
+        "What does Panda's contributions schedule compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01747.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cost-sharing employer's schedule of its proportionate share of the net pension liability.\n\nThe idea: in a cost-sharing plan, the liability belongs to the plan as a whole, and each employer carries a slice of it. The employer has no liability of its own to roll forward, so its RSI shows its slice, how that slice compares with its payroll, and the plan's overall funding.\n\nThe rule: a cost-sharing employer presents a 10-year schedule showing, for each year, its proportion (a percentage) of the collective net pension liability, its proportionate share (the amount), its covered payroll, its proportionate share as a percentage of covered payroll, and the plan's fiduciary net position as a percentage of the total pension liability. The schedule is measured as of the plan's measurement date. The funded ratio is the plan's, the same for every employer; the payroll ratio is the employer's own.\n\nApplied to Panda County: the collective net pension liability is $1,200,000,000 - $840,000,000 = $360,000,000. Panda's 0.5% proportion gives a share of $1,800,000. The plan's fiduciary net position is $840,000,000 ÷ $1,200,000,000 = 70.0% of its total pension liability. Panda's own ratio is $1,800,000 ÷ $2,400,000 = 75.0% of covered payroll.\n\nSee [Schedules for Cost-Sharing Employers](/bar/governmental-financial-statements/required-supplementary-information#schedules-for-cost-sharing-employers).",
+      "followups": [
+        "Would every employer in the plan show 70.0%?",
+        "How does this differ from a single employer's schedule?",
+        "What date does the contributions schedule use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01747.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the collective net pension liability.** $1,200,000,000 - $840,000,000 = $360,000,000.\n2. **Apply Panda's proportion.** 0.5% × $360,000,000 = $1,800,000.\n3. **Compute the plan's funded ratio.** $840,000,000 ÷ $1,200,000,000 = 70.0%.\n4. **Set aside the payroll ratio.** $1,800,000 ÷ $2,400,000 = 75.0% is a separate column of the same schedule, Panda's own ratio, not the one asked for.\n\nThe answer is $1,800,000; 70.0%. Exam habit: apply the proportion to the net liability, never the total, and remember that the funded ratio describes the whole plan.",
+      "followups": [
+        "What would Panda's share be at a 0.6% proportion?",
+        "How would lower plan assets change both amounts?",
+        "Why is the funded ratio the same for every employer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01747.mcq-explain-choices": 1,
+    "MCQ-BAR-01747.mcq-concept": 1,
+    "MCQ-BAR-01747.mcq-steps": 1
+  }
+}

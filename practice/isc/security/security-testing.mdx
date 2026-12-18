@@ -1,0 +1,335 @@
+---
+uid: isc-security-testing-practice
+chapter: isc-security-testing
+title: Security Testing Practice Set
+sidebar_label: Security Testing
+description: Practice questions on security testing for the ISC section of the CPA exam, grouped by the sections of the Security Testing chapter.
+---
+
+These questions practice the [Security Testing](/isc/security/security-testing) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## What an Effective Program Includes {/* #what-an-effective-program-includes */}
+
+These questions test [What an Effective Program Includes](/isc/security/security-testing#what-an-effective-program-includes).
+
+<MultipleChoice id="MCQ-ISC-01068">
+
+Kodiak Corp. trains every new hire in the first week and gives all staff an online refresher each year, with an extra module on payment fraud for treasury staff who can send wire transfers. Its training system records who completed each course and when. Every quarter, Kodiak sends all staff a simulated phishing email and emails a short reminder to each employee who clicks, but it keeps no record of how many people clicked or reported each email. Which element of an effective program is Kodiak missing?
+
+- Participation tracking of who completed which training
+  > Kodiak's training system records who completed each course and when, so participation is tracked.
+- Phishing simulations that test whether employees recognize phishing
+  > Kodiak sends a simulated phishing email to all staff every quarter, so it runs simulations. What it lacks is any measure of their results.
+- [o] Metrics such as click rates, reporting rates, and their trends
+  > Kodiak keeps no count of how many people clicked or reported each simulated email, so it has no click rate, no reporting rate, and no trend to show whether the program works.
+- Role-specific content for staff in higher-risk roles
+  > Treasury staff who can send wire transfers take an extra module on payment fraud, so a higher-risk role gets content of its own.
+
+An effective program measures whether it works. Its metrics are completion rates, simulation click rates, reporting rates, and their trends over time. Kodiak has the other elements: training at onboarding and every year, role-specific content for treasury, records of completions, and quarterly simulations. But because it counts nothing about each simulation, it cannot tell whether employees are getting better at spotting phishing, or show management that the program is working. Kodiak should record each simulation's click and reporting rates and report their trend to management.
+
+</MultipleChoice>
+
+## Procedures to Understand and Evaluate the Program {/* #procedures-to-understand-and-evaluate-the-program */}
+
+These questions test [Procedures to Understand and Evaluate the Program](/isc/security/security-testing#procedures-to-understand-and-evaluate-the-program).
+
+<MultipleChoice id="MCQ-ISC-01069">
+
+Polar Inc.'s security awareness course teaches employees to lock their screens when they step away, to keep printed customer data off their desks, and to badge in one at a time rather than hold doors open for others. Every employee completed the course this year, with an average quiz score of 92%. A CPA wants to know whether employees actually follow these practices at work. Which procedure would provide the most relevant evidence?
+
+- [o] Observing workspaces and building entrances during the workday
+  > Observation shows what employees actually do: whether screens are locked, desks are clear, and people badge in one at a time. That is direct evidence of whether practice matches training.
+- Interviewing a sample of employees about the practices the course teaches
+  > Interviews gauge what employees know. An employee who can describe the clean desk rule may still leave customer data on the desk.
+- Inspecting the course materials for coverage of the three practices
+  > The materials show whether the course teaches the practices. They do not show whether employees follow them.
+- Inspecting completion records and quiz scores for the current year
+  > Completion records and quiz scores show participation and what employees learned, not how they behave at their desks and doors.
+
+Each procedure answers a different question. Inspecting the materials tests content, completion records and quiz scores test participation and learning, and interviews gauge what people know. Only observing behavior, such as locked screens, badge use, and clean desks, shows whether practice matches training. Polar's 92% quiz average shows that employees learned the rules; walking the offices and watching the entrances shows whether they follow them.
+
+</MultipleChoice>
+
+## Common Deficiencies {/* #common-deficiencies */}
+
+These questions test [Common Deficiencies](/isc/security/security-testing#common-deficiencies).
+
+<MultipleChoice id="MCQ-ISC-01070">
+
+Illini Entertainment adds recent attack examples to its annual security course each year, and every employee completed this year's course. Its quarterly phishing simulations, which Illini tracks by employee, show the overall click rate falling from 11% to 6% during the year. The same 14 employees clicked in all four simulations. Clicking a simulated phishing email has no consequence: no extra training, no message from a manager, and no other follow-up. Which deficiency in the program do these facts point to?
+
+- Not all personnel complete the required training
+  > Every employee completed this year's course, so participation is not the gap.
+- Training content is not updated for new tactics
+  > Illini adds recent attack examples to the course each year, so its content keeps up with current tactics.
+- Completion and simulation results are not tracked
+  > Illini tracks simulation results by employee, which is how it knows that the same 14 people clicked every time.
+- [o] Repeated simulation failures get no follow-up
+  > The same 14 employees clicked in every simulation and nothing happened to them, so the people most likely to fall for a real attack keep putting Illini at risk.
+
+A falling overall click rate can hide a small group that keeps failing. Repeat clickers keep putting the entity at risk, which is why no follow-up on repeated simulation failures is a common deficiency. Illini's training is complete and current, and its tracking is what reveals the 14 repeat clickers, but nothing happens when they click. An effective program follows up, for example with short targeted training after each click and escalation to the employee's manager when failures repeat.
+
+</MultipleChoice>
+
+## Testing Completion Against the HR Roster {/* #testing-completion-against-the-hr-roster */}
+
+These questions test [Testing Completion Against the HR Roster](/isc/security/security-testing#testing-completion-against-the-hr-roster).
+
+<MultipleChoice id="MCQ-ISC-01071">
+
+Grizzly Inc.'s policy requires all employees and contractors to complete security awareness training by October 31 each year. Its training system reports that 423 of 470 enrolled users completed this year's course, or 90%. A CPA compares the enrollment with HR's roster of 480 active employees and procurement's list of 60 contractors covered by the policy. She finds that 450 of the enrolled users are on HR's roster, that the other 20 enrolled users left Grizzly before the deadline without completing the course, and that no contractor is enrolled. What completion rate should the CPA compute, measured against the people the policy requires to be trained?
+
+- 75.5%
+  > This adds the 30 unenrolled employees and the 60 contractors to the system's 470 enrolled users, or 560 people, but keeps the 20 users who left. People who have left are no longer required to be trained.
+- [o] 78.3%
+  > The policy covers HR's 480 active employees and the 60 contractors, or 540 people, and 423 of them completed the course: 423 ÷ 540 = 78.3%.
+- 88.1%
+  > This measures completions against HR's 480 employees only, 423 ÷ 480. The policy also covers the 60 contractors, none of whom was enrolled.
+- 90.0%
+  > This is the training system's own rate, 423 ÷ 470. It counts the 20 users who left and misses everyone who was never enrolled.
+
+A completion report covers only the people enrolled in the training system, so the CPA measures completion against an independent list of everyone the policy requires to be trained: 480 active employees + 60 contractors = 540 people. The 20 enrolled users who left drop out of the count, and since none of them completed the course, all 423 completions belong to current employees. Completion is 423 ÷ 540 = 78.3%, not the 90% the system reports. The 117 people who did not complete the training are 27 enrolled employees who did not finish (450 - 423), 30 employees who were never enrolled (480 - 450), and all 60 contractors.
+
+</MultipleChoice>
+
+## Security Assessment Reports {/* #security-assessment-reports */}
+
+These questions test [Security Assessment Reports](/isc/security/security-testing#security-assessment-reports).
+
+<MultipleChoice id="MCQ-ISC-01072">
+
+Kingfisher Industries' security assessment reports rate findings on a typical scheme: critical when a key control is missing or wholly ineffective and the risk is immediate, high when a significant weakness could lead to serious harm if exploited, medium when a control works only partly, and low for minor improvements. Each rating carries a remediation deadline, from 7 days for a critical finding to 180 days for a low one. Which of the following findings should be rated critical?
+
+- [o] A firewall change opened the payment servers to the internet, and outsiders now probe them
+  > The firewall, a key control over the payment servers, now blocks nothing, so it is wholly ineffective, and the probing shows that the risk is immediate. Both conditions for critical are met.
+- The firewall documentation still lists two servers that were retired from service last year
+  > Documentation that names servers no longer in use is a minor improvement, which the scheme rates low.
+- Managers finished 3 of 25 sampled quarterly access reviews a week after the deadline
+  > The reviews are done, but not always on time, so the control works only partly, which the scheme rates medium.
+- A flaw found in the customer portal could, if exploited, let a user read other customers' data
+  > A significant weakness that could lead to serious harm if exploited fits high. Nothing suggests anyone is exploiting it, so the risk is not yet immediate.
+
+Organizations rate severity on their own scales, and the report applies the scale the entity uses. On Kingfisher's scheme, critical needs two things: a key control that is missing or wholly ineffective, and a risk that is immediate. A firewall opened to all internet traffic in front of the payment servers meets the first, and outside parties already probing the servers meet the second. The portal flaw is serious but not yet under attack (high), the late reviews show a control that works only partly (medium), and the stale documentation is a minor improvement (low).
+
+</MultipleChoice>
+
+## Writing Recommendations {/* #writing-recommendations */}
+
+These questions test [Writing Recommendations](/isc/security/security-testing#writing-recommendations).
+
+<MultipleChoice id="MCQ-ISC-01073">
+
+A CPA's security assessment report for Polar Inc. includes a finding, rated high, that the nightly backup of its billing database failed on 9 nights during the third quarter and no one noticed. The backup software sends an alert on each failure, but the alerts go to the personal mailbox of an administrator who left Polar in June, and no one else receives them. Which recommendation best addresses the finding?
+
+- Improve the monitoring of all backup jobs across the organization
+  > This names no specific action and no owner, so management cannot tell what to do or who should do it.
+- [o] Route backup failure alerts to a team queue that a role owns
+  > The cause is that failure alerts depended on one person, who left. Sending them to a queue owned by a role rather than a person removes that cause and survives the next departure.
+- Confirm that every nightly backup since the testing has succeeded
+  > Checking recent backups addresses the condition, the failures no one noticed. The alerts would still go to the former administrator's mailbox.
+- Remind the IT staff to check the backup logs every morning
+  > A reminder leaves detection to people remembering a manual step, while the alerts the software already sends would still reach no one.
+
+A useful recommendation fixes the cause of a finding, names a specific action, suggests who should own it, and where possible replaces a step that depends on someone remembering with one the system enforces or monitors. Polar's backup failures went unnoticed because the alerts depended on one person, and that person left. Routing the alerts to a queue that a role owns fixes that cause, just as assigning a task to a role rather than a person does. Checking recent backups clears only the condition, a call to improve monitoring is not specific, and a reminder leaves detection to memory.
+
+</MultipleChoice>
+
+## Rating Findings by Likelihood and Impact {/* #rating-findings-by-likelihood-and-impact */}
+
+These questions test [Rating Findings by Likelihood and Impact](/isc/security/security-testing#rating-findings-by-likelihood-and-impact).
+
+<MultipleChoice id="MCQ-ISC-01074">
+
+A CPA rating a finding for Bear Co.'s security assessment report scores likelihood and impact separately on a scale of 1 to 5 and multiplies the two scores. The finding is that one of Bear's servers still uses the vendor's default administrator password. Which of the following facts bears on the impact score rather than the likelihood score?
+
+- The server can be reached by anyone on the internet
+  > Whether attackers can reach the server affects how likely the weakness is to be exploited, so it bears on likelihood.
+- Monitoring would alert the security team to any sign-in within minutes
+  > A compensating control that would catch misuse quickly lowers the likelihood of harm. It does not change what is at stake.
+- [o] The server holds the payroll records of every Bear employee
+  > Impact depends on what the weakness exposes. A server holding every employee's payroll records puts sensitive data at stake, which raises the impact score.
+- Default passwords for this product are published on the vendor's website
+  > A published default password makes the weakness easier to exploit, so it bears on likelihood.
+
+A risk rating combines two judgments: how likely the weakness is to be exploited or to cause harm, and how much harm would follow if it were. Likelihood depends on the facts around the weakness, including other controls: internet exposure and a published password raise it, and monitoring that would catch misuse quickly lowers it. Impact depends on what is at stake, the data, systems, and processes the weakness exposes. Every employee's payroll records are what an attacker would reach, so they set the impact score. This is why the same default password can rate critical on one server and low on another.
+
+</MultipleChoice>
+
+## Following Up on Findings {/* #following-up-on-findings */}
+
+These questions test [Following Up on Findings](/isc/security/security-testing#following-up-on-findings).
+
+<MultipleChoice id="MCQ-ISC-01075">
+
+Grizzly Inc.'s internal auditors reported a finding that department managers skipped the quarterly user access review in two of the last four quarters, because nothing reminded them when a review was due. Management responded by deploying a review tool on November 1 that assigns each review, sends reminders, and escalates overdue reviews to the CIO. Each review is due 30 days after quarter-end. On December 10, management asks the auditors to close the finding and shows them the tool's configuration. What should the auditors do?
+
+- [o] Keep the finding open until a review under the new tool can be tested
+  > The control operates quarterly. The third-quarter review was due October 30, before the tool went live, so the first review under it covers the fourth quarter and is due January 30. Until then there is no instance to retest.
+- Close the finding, since the tool's configuration shows the fix is in place
+  > The configuration shows how the tool is set up, not that a review has been completed under it. A finding stays open until there is evidence that the fix works.
+- Close the finding after the managers complete reviews for the skipped quarters
+  > Making up the skipped reviews addresses the condition the report found. It shows nothing about whether reviews now happen on time under the new process.
+- Report it as a repeat finding and escalate it to senior management
+  > A repeat finding is one that turns up again in a later assessment after an earlier fix. No retest has failed here; the fix cannot be tested yet.
+
+A finding stays open until there is evidence that the fix works, usually from a retest of what happened after the fix. The retest needs instances of the control operating under the new process, and a control that operates quarterly cannot be retested until at least one quarter has passed under it. Grizzly's tool went live on November 1, after the third-quarter review was due on October 30, so the first review under it covers the fourth quarter and is due January 30. On December 10, the configuration shows only intent, and making up the skipped reviews would clear only the original condition. The auditors keep the finding open and test the fourth-quarter reviews once they are due.
+
+</MultipleChoice>
+
+## Walkthroughs of IT Security Procedures {/* #walkthroughs-of-it-security-procedures */}
+
+These questions test [Walkthroughs of IT Security Procedures](/isc/security/security-testing#walkthroughs-of-it-security-procedures).
+
+<MultipleChoice id="MCQ-ISC-01076">
+
+Kodiak Corp.'s policy requires each department manager, within 30 days after quarter-end, to review the list of users in the department who have access to the purchasing system, remove anyone who no longer needs access, and sign the list. In a walkthrough of the third-quarter review, a CPA makes the following observations. Which one should the CPA document as a difference between practice and policy?
+
+- IT generated each manager's list of users directly from the purchasing system
+  > Drawing each list from the system itself gives the manager a complete list to review, which is how the procedure should start.
+- Every manager signed his or her list within the 30 days that the policy allows
+  > The policy allows 30 days after quarter-end, and every manager met it.
+- The warehouse manager removed two users, and IT disabled both of them the next day
+  > A manager acting on the list and IT carrying out the removals is the procedure working as intended.
+- [o] A manager signed a list unchanged that named two staff who transferred out in May
+  > The policy requires managers to review the list and remove access no longer needed. Signing a list that still names two people who left the department months earlier shows a signature without a review.
+
+A walkthrough compares observed practice with the documented requirement. For access reviews, what to look for is whether managers actually review and act on their lists, not just sign them. Lists drawn from the system, sign-offs on time, and removals that IT carries out are the procedure working. A list signed without change while it still named two people who had moved to other departments in May is a review in name only. The CPA documents the difference and asks why it happened, for example whether managers understand what the review is for.
+
+</MultipleChoice>
+
+## Walking Through IT Risk Management {/* #walking-through-it-risk-management */}
+
+These questions test [Walking Through IT Risk Management](/isc/security/security-testing#walking-through-it-risk-management).
+
+<MultipleChoice id="MCQ-ISC-01077">
+
+A CPA walking through Panda Industries' IT risk management process traces the move of its payroll processing to an outside provider. The risk register shows that Panda assessed the move before it took place, rated the risk of a data breach at the provider as high, and named the CFO as the risk's owner. In response, Panda added a contract clause requiring the provider to reimburse Panda's losses from a breach and bought a cyber insurance policy that covers them. Which risk response did Panda choose?
+
+- Accept the risk
+  > Accepting a risk means keeping it without further action, which for a high risk needs approval at a stated level of management. Panda acted to shift the losses to others.
+- Avoid the risk
+  > Avoiding a risk means not doing the activity that creates it, such as keeping payroll in-house. Panda went ahead with the move.
+- Mitigate the risk
+  > Mitigating a risk means reducing its likelihood or impact with controls, such as requiring the provider to encrypt payroll data. A reimbursement clause and insurance shift the losses instead.
+- [o] Transfer the risk
+  > A clause that makes the provider pay for breach losses and insurance that covers them both move the financial consequences to another party, which is transferring the risk.
+
+An IT risk management policy usually requires each risk to have an owner and a response: mitigate, transfer, avoid, or accept. Transferring a risk shifts its financial consequences to another party, typically through a contract or insurance, and Panda's reimbursement clause and cyber insurance do both. In the walkthrough, the CPA confirms each step of the trace: the move was assessed, rated, given an owner and a response, approved at the level the policy requires, and recorded in the register.
+
+</MultipleChoice>
+
+## Choosing Where to Start a Trace {/* #choosing-where-to-start-a-trace */}
+
+These questions test [Choosing Where to Start a Trace](/isc/security/security-testing#choosing-where-to-start-a-trace).
+
+<MultipleChoice id="MCQ-ISC-01078">
+
+A CPA walking through Bear Co.'s procedure for granting access to its treasury system selects 10 approved access requests from the ticketing system and traces each one forward. For each request, she finds an account in the treasury system with exactly the access that was approved. What does this trace show?
+
+- That every treasury system account is backed by an approved request
+  > Starting from approved requests can reach only accounts that have one. An account set up without a request could never be selected, so the trace cannot show this.
+- [o] That each approved request was set up in the system as approved
+  > Following each request forward to the system shows whether the procedure carried out what was approved, which is what all 10 instances show.
+- That access is removed promptly when users leave Bear
+  > Removing access is a different procedure, which the CPA would trace forward from HR's list of departures.
+- That no user's access exceeds what his or her job requires
+  > The trace compares each account with what was approved, not with what the job needs, and it cannot reach access granted outside the request process.
+
+Where a trace starts decides what it can find. Following records forward, from approved requests to the system, shows whether each recorded event was handled as it should be: here, that each approved request was set up as approved. It can never reach an account that no request mentions. To find accounts set up outside the process, the CPA starts from the system's list of active accounts and works back to an approved request and a current person for each.
+
+</MultipleChoice>
+
+## Using Vulnerability Scans and Penetration Tests {/* #using-vulnerability-scans-and-penetration-tests */}
+
+These questions test [Using Vulnerability Scans and Penetration Tests](/isc/security/security-testing#using-vulnerability-scans-and-penetration-tests).
+
+<MultipleChoice id="MCQ-ISC-01079">
+
+Kingfisher Industries runs automated vulnerability scans of the systems within the scope of its SOC 2® examination every month and after significant changes, and it tracks each finding until it is fixed. The service auditor inspects the scan reports and the tracking records. A point of focus in which series of the common criteria addresses this scanning?
+
+- CC4, monitoring activities
+  > A point of focus for CC4.1 names penetration testing as one kind of separate evaluation. Scanning for vulnerabilities and fixing what scans find is addressed under CC7.
+- CC6, logical and physical access
+  > CC6 covers access security and protection against outside threats. Detecting vulnerabilities belongs to system operations.
+- [o] CC7, system operations
+  > CC7 covers detecting vulnerabilities and anomalies. A point of focus for CC7.1 has the entity run vulnerability scans periodically and after significant changes and fix what they find on a timely basis.
+- CC8, change management
+  > Scans run after significant changes, but they look for weaknesses in the system rather than control how changes are authorized, tested, and approved, which is what CC8 covers.
+
+The Trust Services Criteria point to both kinds of technical testing. A point of focus for CC7.1, in the system operations series, has the entity run vulnerability scans periodically and after significant changes and fix what they find on a timely basis. A point of focus for CC4.1, in the monitoring series, names penetration testing as one kind of separate evaluation. In using Kingfisher's scan reports as evidence, the service auditor asks whether the scans covered the in-scope systems, ran as often as policy requires, were performed by qualified people, and led to findings that were fixed or formally accepted on time.
+
+</MultipleChoice>
+
+## Testing Remediation Deadlines {/* #testing-remediation-deadlines */}
+
+These questions test [Testing Remediation Deadlines](/isc/security/security-testing#testing-remediation-deadlines).
+
+<MultipleChoice id="MCQ-ISC-01080">
+
+Panda Industries' policy requires critical scan findings to be fixed within 15 days and high-risk findings within 30 days after the scan that first reports them, unless the CISO formally accepts the risk in writing before the deadline. Panda confirms each fix with a rescan. In Panda's SOC 2® Type 2 examination covering Year 1, the service auditor examines the year's critical and high-risk findings:
+
+| Finding | Severity | First reported | What the records show |
+|---|---|---|---|
+| 1 | Critical | February 2 | Clean rescan on February 20 |
+| 2 | High | April 5 | Clean rescan on April 30 |
+| 3 | High | June 1 | Ticket closed June 20; rescan on July 6 still reports it; clean rescan on July 20 |
+| 4 | Critical | August 10 | CISO's written risk acceptance on August 20 |
+| 5 | High | October 1 | Clean rescan on October 21 |
+| 6 | High | November 10 | Still open at December 31 |
+
+How many operating deviations should the service auditor report?
+
+- 2
+  > This accepts finding 3's closed ticket as the fix, 19 days after the finding was reported. A rescan still reported the finding after the ticket closed, so it was fixed only on July 20, after 49 days.
+- [o] 3
+  > Findings 1 (critical, fixed in 18 days), 3 (high, fixed in 49 days), and 6 (high, open 51 days at year-end) missed their deadlines. Findings 2 and 5 were fixed within 30 days, and the risk of finding 4 was accepted on day 10.
+- 4
+  > This counts finding 4 as a deviation. The CISO accepted its risk in writing on day 10, before the 15-day deadline, which is an outcome the policy allows.
+- 5
+  > This applies the 15-day critical deadline to every finding, which makes findings 2 (25 days) and 5 (20 days) late. High-risk findings have 30 days.
+
+For each finding, the service auditor measures the time from the scan that first reported it to the clean rescan and compares it with the deadline for its severity. Finding 1 (critical) took 18 days, past 15. Findings 2 and 5 (high) took 25 and 20 days, within 30. Finding 3's ticket closed on June 20, but a later rescan still reported it, so it was fixed on July 20, 49 days after it was first reported. Finding 4's risk was formally accepted on day 10, before its deadline, which the policy allows. Finding 6 had been open 51 days at year-end, past its deadline. The deviations are findings 1, 3, and 6.
+
+</MultipleChoice>
+
+## Design Deficiencies and Operating Deviations {/* #design-deficiencies-and-operating-deviations */}
+
+These questions test [Design Deficiencies and Operating Deviations](/isc/security/security-testing#design-deficiencies-and-operating-deviations).
+
+<MultipleChoice id="MCQ-ISC-01081">
+
+In Polar Inc.'s SOC 2® Type 2 examination covering security, the service auditor reports four findings. Which one is a design deficiency rather than an operating deviation?
+
+- [o] The access procedure lets each requester approve his or her own request
+  > Performed exactly as written, the procedure lets anyone grant themselves access, so it would not meet the criterion even if performed perfectly. That is a design deficiency.
+- The semiannual firewall rule review was skipped in July while its owner was on leave
+  > The review is a suitably designed control that was not performed once during the period, an operating deviation.
+- Two monthly vulnerability scans were skipped during a move to a new scanning tool
+  > Monthly scanning is suitably designed. Skipping two months is a failure to operate as designed, an operating deviation.
+- Encryption was off on 3 of 40 sampled laptops after a failed software update
+  > The encryption control is suitably designed but did not operate on three laptops, an operating deviation.
+
+Ask whether the control would meet the criterion if it were performed perfectly every time. A procedure that lets requesters approve their own access would not: followed exactly as written, it still lets anyone grant themselves whatever access they ask for, so it is a design deficiency, like a password policy that allows 4-character passwords. The other three are suitably designed controls that did not operate as designed during the period: a review skipped once, scans skipped during a migration, and encryption that failed on three laptops. Those are operating deviations.
+
+</MultipleChoice>
+
+## Matching Findings to the CC6 Criteria {/* #matching-findings-to-the-cc6-criteria */}
+
+These questions test [Matching Findings to the CC6 Criteria](/isc/security/security-testing#matching-findings-to-the-cc6-criteria).
+
+<MultipleChoice id="MCQ-ISC-01082">
+
+In Grizzly Inc.'s SOC 2® examination covering security, the service auditor learns that when a purchasing clerk moved to the accounts payable department in March, she received the access her new job needs but kept her old ability to create and approve purchase orders, so she can now both order goods and pay vendors. Grizzly's procedures for creating accounts only on an approved request and for disabling the accounts of people who leave operate as described. Under which criterion should the service auditor evaluate this finding?
+
+- CC6.1
+  > CC6.1 covers the logical access architecture, such as individual accounts that let the system tell who signed in. The clerk has her own account; the problem is what it allows.
+- CC6.2
+  > CC6.2 asks whether each user should have credentials at all: registering and authorizing users, and removing the credentials of people who leave. The clerk is a current employee who should have an account.
+- [o] CC6.3
+  > CC6.3 covers authorizing, changing, and removing access based on roles and responsibilities, with least privilege and segregation of duties. A transfer that leaves old access in place breaches both.
+- CC6.6
+  > CC6.6 covers protection against threats from outside the system's boundaries. The risk here comes from an insider's excess access.
+
+The service auditor maps each finding to the specific criterion it affects. CC6.2 asks whether each user should have credentials at all, while CC6.3 asks what each user's access allows. The clerk should have an account, so CC6.2 is not the issue; the problem is that her access was not changed when her role changed. Keeping the ability to create and approve purchase orders after moving to accounts payable gives her more access than her job needs and lets her both order goods and pay for them, a failure of least privilege and segregation of duties under CC6.3.
+
+</MultipleChoice>

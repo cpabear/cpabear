@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00071",
+  "hash": "504ccd9c8ed6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00071.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000; $20,000. Under the equity method, Grizzly takes 25% of Kodiak's net income into its own net income and 25% of Kodiak's OCI into its own OCI.\n\n**$75,000; $20,000.** This reduces equity in earnings by Grizzly's share of the dividends: $100,000 - (25% × $100,000) = $75,000. Dividends from an equity method investee return part of the investment. They reduce the investment account and are not income, so they do not reduce equity in earnings either.\n\n**$100,000; $0.** This gets net income right but leaves out Grizzly's share of Kodiak's OCI. The equity method gives the investor its slice of every change in the investee's equity from nonowner sources, and OCI is one of them.\n\n**$100,000; $20,000.** This is the answer. Equity in earnings is 25% × $400,000 = $100,000, in net income, and Grizzly's share of the translation gain is 25% × $80,000 = $20,000, in OCI.\n\n**$120,000; $0.** This puts the share of Kodiak's OCI into net income: $100,000 + $20,000. Each slice keeps its character, so Grizzly's share of Kodiak's translation gain is OCI, not equity in earnings.\n\nThe $1,500,000 fair value of the investment is there to distract: the equity method does not remeasure the investment to fair value.",
+      "followups": [
+        "How do Kodiak's dividends affect Grizzly's investment account?",
+        "What if Kodiak had an other comprehensive loss instead?",
+        "What is Grizzly's comprehensive income from Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00071.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the equity method carries an investee's OCI to the investor. An equity method investor reports its share of every change in the investee's equity from nonowner sources, and each share keeps its character:\n\n| Investee item | Investor's share goes to | Investment account |\n|---|---|---|\n| Net income | Net income, as equity in earnings | Increase |\n| OCI | OCI | Increase |\n| Dividends | Neither: a return of the investment | Decrease |\n\nFor Grizzly, with 25% of Kodiak:\n\n```journal\nDr. Investment in Kodiak[a] 120,000\nCr. Equity in earnings of Kodiak[r] 100,000\nCr. Share of investee's OCI[oci] 20,000\nDr. Cash[a] 25,000\nCr. Investment in Kodiak[a] 25,000\n```\n\nNet income includes $100,000 (25% × $400,000), OCI includes $20,000 (25% × $80,000), and the investment rises by $120,000 - $25,000 = $95,000. The $20,000 then sits in Grizzly's accumulated other comprehensive income beside its own OCI items. The investment's $1,500,000 fair value plays no part, because the equity method does not carry the investment at fair value.\n\nSo Grizzly reports $100,000 in net income and $20,000 in OCI. See [An Equity Method Investee's OCI](/far/financial-statement-presentation/comprehensive-income#an-equity-method-investees-oci).",
+      "followups": [
+        "Why aren't dividends from Kodiak reported as income?",
+        "Where does the $20,000 appear on Grizzly's balance sheet?",
+        "Would a consolidated subsidiary's OCI be handled differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00071.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Grizzly's share of Kodiak's net income.** 25% × $400,000 = $100,000. This is equity in earnings, in Grizzly's net income.\n2. **Grizzly's share of Kodiak's OCI.** 25% × $80,000 = $20,000. The translation gain keeps its character, so this goes to Grizzly's OCI.\n3. **Set the dividends aside.** Grizzly receives 25% × $100,000 = $25,000. It reduces the investment account and is not income, so it changes neither answer.\n4. **Ignore the fair value.** The $1,500,000 fair value is not used under the equity method.\n5. **Answer in the order asked.** Net income first, then OCI: $100,000; $20,000.\n\nAs a check, the investment account rises by $100,000 + $20,000 - $25,000 = $95,000 for Year 2.\n\nOn the exam, give each investee amount a home before you compute: net income to net income, OCI to OCI, and dividends to the investment account.",
+      "followups": [
+        "What if Grizzly owned 40% of Kodiak instead?",
+        "How would Grizzly record the $25,000 dividend?",
+        "Does Grizzly's share of OCI go into retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00071.mcq-explain-choices": 1,
+    "MCQ-FAR-00071.mcq-concept": 1,
+    "MCQ-FAR-00071.mcq-steps": 1
+  }
+}

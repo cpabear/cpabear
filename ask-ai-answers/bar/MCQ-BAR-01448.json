@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01448",
+  "hash": "56dec1b2a78d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01448.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Factoring also shifts credit losses and collections to the factor.\" Effective rates compare sources on cost, but the sources differ in quality: factoring without recourse buys credit protection and collection services along with the money.\n\n**Factoring also shifts credit losses and collections.** This is the answer. Without recourse, the factor bears the losses on customers who do not pay and takes over collecting from them. For a company with a small credit department and struggling customers, handing off that risk and work can justify paying 2.9 percentage points more than the line.\n\n**The factor returns its reserve.** The reserve is not a cost to begin with: the factor holds it back against returns and disputes, and Kodiak receives it as customers pay. A properly computed effective rate already leaves it out, so it cannot lower the 9.6% further.\n\n**Factoring is spontaneous financing.** Spontaneous financing, such as accounts payable, grows with purchases without any negotiation. Factoring requires an agreement with a factor and charges fees and interest.\n\n**The line's compensating balance raises its cost above 9.6%.** The 6.7% is already the effective cost: the interest divided by the money Kodiak can actually use after the compensating balance. It cannot be pushed above 9.6% by counting the balance a second time.\n\nOn cost alone, the line wins. Factoring makes sense for a company that cannot get a bank line or that values handing off credit risk and collections.",
+      "followups": [
+        "How is factoring's effective cost computed?",
+        "What changes if the factoring is with recourse?",
+        "Which sources are cheapest in the chapter's comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01448.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to compare short-term financing sources. Every source of short-term money can be reduced to one number, its effective annual rate: annual cost, net of any savings, divided by the money the company can actually use. That puts a bank line, factoring, discounted loans, and trade credit on the same scale.\n\nThe chapter adds a caution: the rates differ in quality. Factoring buys credit protection and collection services along with the money, and stretching payables carries costs that its rate does not show. Factoring can still be the better choice for a company that cannot get a bank line, or that values handing off credit risk and collections, even though a line is cheaper on cost alone.\n\nKodiak's bank line costs 6.7% and factoring 9.6%, so the line wins on cost. Kodiak's situation, a small credit department and several struggling customers, is the kind that makes factoring's services worth something: without recourse, the factor bears the losses when customers do not pay and takes over collecting from them. Whether those services are worth 2.9 percentage points is a judgment, but they are the reason a company might pay the higher rate. The other explanations misread the rates: the reserve is not a cost, and the line's 6.7% already includes its compensating balance.\n\nSee [Comparing Short-Term Financing Sources](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#comparing-short-term-financing-sources).",
+      "followups": [
+        "Why does factoring cost more than a bank line?",
+        "How does a compensating balance raise a loan's rate?",
+        "Who can issue commercial paper?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01448.mcq-explain-choices": 1,
+    "MCQ-BAR-01448.mcq-concept": 1
+  }
+}

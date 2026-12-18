@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00393",
+  "hash": "75b050346684",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00393.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is issuing materials only against approved, prenumbered requisitions. The risk sits at the storeroom door: materials leave on a phone call, and the day's issues are recorded from memory at the end of the shift. The fix has to act when the materials leave.\n\n**Locking the finished goods warehouse and limiting access to it.** This protects completed goods. The risk is in the raw materials storeroom, where materials leave on a phone call.\n\n**Investigating material usage variances from standard each month.** A variance analysis works on the quantities charged to production, in total, after the month ends. It is too broad and too late to make sure each issue is recorded when the materials leave.\n\n**Issuing materials only against approved, prenumbered requisitions.** This is the answer. An approved requisition tied to a production order authorizes each issue and documents it as it happens, and accounting for the prenumbered forms shows that every issue was charged to production. Grizzly's ERP does the same job electronically: the storekeeper scans each item against a supervisor's approved requisition that names an open production order, and the order is charged automatically.\n\n**Comparing the raw materials perpetual records with a physical count at year-end.** A count would reveal a shortage, but only at year-end, long after the fact, and it could not show which jobs the missing materials went to.",
+      "followups": [
+        "How do move tickets control transfers to finished goods?",
+        "Who should keep the perpetual inventory records?",
+        "What can a material usage variance reveal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00393.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a basic idea of the inventory and production process: each movement of goods should be authorized and recorded when it happens.\n\nFor a manufacturer, goods move from the storeroom to production, from production to finished goods, and out to customers. Each move should leave a record, and each record is only as good as the authority behind the move. The chapter lists the controls:\n\n- **Materials requisitions:** the storeroom releases materials only against an approved, prenumbered requisition tied to a production order.\n- **Move tickets and production reports:** completed units move on prenumbered tickets or scans, and accounting accounts for the sequence.\n- **Perpetual records and counts:** kept by people without custody of the goods, and compared with counts by people independent of both.\n- **Standard costs:** significant variances are investigated.\n- **Physical safeguards:** locked storerooms that only storeroom staff may enter.\n\nThese work at different times. Requisitions act at the moment of issue; counts and variance reviews act later, on totals.\n\nAt Panda, materials leave on a phone call and are recorded from memory at the end of the shift, so nothing authorizes or documents each issue as it happens. A requisition fixes both gaps at once: the approval authorizes the issue, the form records it and charges it to a job, and the prenumbering lets accounting show that none went unrecorded. A count or a variance review might show later that something is off, but not which issue or which job. See [Controls in the Inventory and Production Process](/aud/internal-control/controls-in-business-processes#controls-in-the-inventory-and-production-process).",
+      "followups": [
+        "What does accounting for a prenumbered sequence prove?",
+        "Why keep perpetual records apart from custody of goods?",
+        "How does Grizzly's ERP handle materials issues?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00393.mcq-explain-choices": 1,
+    "MCQ-AUD-00393.mcq-concept": 1,
+    "MCQ-AUD-00393.mcq-remember": 1
+  }
+}

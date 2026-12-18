@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00151",
+  "hash": "436652e2b8be",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00151.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $31,000. Listed stock is valued at the mean of the highest and lowest selling prices on the date of the gift.\n\n**$1,000.** This values the gift at Dana's cost: 500 × $40 = $20,000, less the $19,000 exclusion. A gift is valued at FMV on the date of the gift. Dana's basis matters only to her nephew, who takes it over for figuring gain on a later sale.\n\n**$29,500.** This uses the $97 closing price: 500 × $97 = $48,500, less $19,000. The regulations value listed stock at the mean of the day's high and low, not at the close.\n\n**$30,000.** This uses the $98 close on the day before the gift: 500 × $98 = $49,000, less $19,000. The value is fixed on the date of the gift, March 10, and a closing price is the wrong measure on any day.\n\n**$31,000.** This is the answer. The mean of the day's high and low is ($96 + $104) ÷ 2 = $100 a share, so the gift is 500 × $100 = $50,000. Shares given outright are a present interest, so the $19,000 annual exclusion applies: $50,000 - $19,000 = $31,000.\n\nThe $40 cost and the two closing prices are there to distract. None of them enters the value of the gift.",
+      "followups": [
+        "What if the stock did not trade on March 10?",
+        "What is the nephew's basis if he sells at a gain?",
+        "Does Dana owe gift tax on the $31,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00151.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a gift of publicly traded stock is valued. Every gift is measured at its FMV on the date of the gift, and for stock traded on an exchange or over the counter, the regulations fix the method: FMV is the **mean of the highest and lowest quoted selling prices** on the gift date (Reg. §25.2512-2(b)).\n\nThat rule shuts out the other figures a question may offer:\n\n| Figure | Sets the gift's value? |\n|---|---|\n| Mean of the gift date's high and low | Yes |\n| Closing price on the gift date | No |\n| Price on another day, such as the day before | No |\n| Donor's cost (basis) | No |\n\nIf the stock did not trade on the gift date, the value is a weighted average of the means on the nearest trading dates before and after, with the closer date counting more.\n\nFor Dana, the mean is ($96 + $104) ÷ 2 = $100, so 500 shares are worth $50,000. An outright gift of shares is a present interest, so the nephew's $19,000 annual exclusion applies, leaving a $31,000 taxable gift. Dana's $20,000 basis plays no part in the gift. It carries over to the nephew and matters only when he sells. See [Valuing Gifts of Stock](/tcp/gift-taxation/#valuing-gifts-of-stock).",
+      "followups": [
+        "How is the value set when the gift falls on a weekend?",
+        "When does the gift-date value become the donee's basis?",
+        "Why doesn't the closing price count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00151.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the mean price on the gift date.** ($96 + $104) ÷ 2 = $100 a share. Ignore the $97 close and the prior day's $98 close.\n2. **Value the gift.** 500 shares × $100 = $50,000.\n3. **Confirm a present interest.** The nephew receives the shares outright, so the annual exclusion applies.\n4. **Subtract the annual exclusion.** $50,000 - $19,000 = $31,000.\n5. **Set the basis aside.** Dana's cost of 500 × $40 = $20,000 does not enter the gift's value. It becomes the nephew's basis.\n\nAnswer: $31,000.\n\nStock gift questions on the exam often give the close, the prior day's close, and the donor's cost. Find the high and the low on the gift date and average them; the rest is noise.",
+      "followups": [
+        "What if Dana gave 1,000 shares instead?",
+        "How much gain does the nephew have selling at $110?",
+        "Could Dana spread the shares over two years instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00151.mcq-explain-choices": 1,
+    "MCQ-TCP-00151.mcq-concept": 1,
+    "MCQ-TCP-00151.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00583",
+  "hash": "1e061c374fb3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00583.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000; $800,000. Kodiak had essentially completed the process before the investors put in their money, so it is presumed to have an obligation to repay them, whatever the agreement says. The funding is a borrowing, and all of Kodiak's research costs are R&D expense.\n\n**$400,000; $0.** This follows the written terms: repayment only if the process succeeds, so the investors seem to bear the risk and Kodiak seems to be performing R&D for them. But the presumption overrides the wording. A company that had essentially completed the project before entering the arrangement is presumed to repay, and nothing rebuts that here.\n\n**$400,000; $800,000.** This records the liability but treats the $100,000 spent finishing the process as a contract cost. Once the funding is a borrowing, the project is Kodiak's own R&D, so its costs are R&D expense like any other.\n\n**$500,000; $0.** This expenses all the research costs but records no liability for the funds. Because repayment is presumed, the $800,000 is a liability.\n\n**$500,000; $800,000.** This is the answer. R&D expense is $100,000 + $400,000 = $500,000, and the $800,000 of funding is a liability at December 31, Year 1:\n\n```journal\nJul 1, Year 1\nDr. Cash[a] 800,000\nCr. Obligation Under R&D Funding Arrangement[l] 800,000\n```",
+      "followups": [
+        "What other conditions create the presumption of repayment?",
+        "Does the written agreement ever decide the accounting?",
+        "What if the investors were related to Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00583.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when ASC 730-20 presumes that a company will repay R&D funding, even though the contract says it need not.\n\nThe idea: a company keeps funding off its balance sheet only if the financial risk of the research has really passed to the funders. Kodiak's investors seem to take that risk, since they are repaid only if the process succeeds. But Kodiak had essentially finished the process before they invested, so little risk was left to pass. In substance, they lent Kodiak money against a nearly certain result.\n\nThe rule: the company is presumed to have an obligation to repay when surrounding conditions make it probable that it will repay regardless of the outcome. The conditions include:\n\n1. It has indicated that it intends to repay regardless of the outcome.\n2. It would suffer a severe economic penalty if it did not repay.\n3. A significant related party relationship exists with the funders when it enters the arrangement.\n4. It essentially completed the project before entering the arrangement.\n\nOnly substantial evidence to the contrary overcomes the presumption. When it applies, the company records a liability and charges its R&D costs to expense as incurred.\n\nKodiak meets the fourth condition, and the stem says nothing rebuts the presumption. So the $800,000 is a liability, and both the $100,000 to finish the process and the $400,000 on other projects are R&D expense: $500,000; $800,000. See [When Repayment Is Presumed](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#when-repayment-is-presumed).",
+      "followups": [
+        "How would Kodiak account for it without the presumption?",
+        "What counts as a severe economic penalty?",
+        "Does the presumption apply if Kodiak just started the project?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00583.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read past the written terms.** The agreement says Kodiak repays only if the process succeeds, which would normally make this R&D performed for others.\n2. **Check for a presumption of repayment.** Kodiak had essentially completed the process before entering the arrangement. That is one of the conditions that presume repayment, and no evidence rebuts it.\n3. **Treat the funding as a borrowing.** The $800,000 is a liability at December 31, Year 1.\n4. **Treat the project as Kodiak's own R&D.** The $100,000 spent finishing the process is R&D expense, along with the $400,000 on other projects: $100,000 + $400,000 = $500,000.\n5. **Answer in the order asked.** R&D expense first, then the liability: $500,000; $800,000.\n\nOn the exam, a stem that says the project was essentially complete, or names a related party, an intent to repay, or a harsh penalty, is pointing at the presumption. The written terms then stop deciding the answer.",
+      "followups": [
+        "How would Kodiak record the $100,000 spent finishing?",
+        "What if Kodiak had spent $300,000 finishing the process?",
+        "Is the $800,000 liability reduced as Kodiak spends the funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00583.mcq-explain-choices": 1,
+    "MCQ-BAR-00583.mcq-concept": 1,
+    "MCQ-BAR-00583.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01390",
+  "hash": "9b2fbde54f8c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01390.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is channel stuffing: pushing customers to take goods early, here with discounts and longer payment terms, so that revenue lands in the current year.\n\n**Fictitious sales.** Fictitious sales never happened: no real customer, no real shipment. Polar's distributors are real, and the goods were shipped to them. The problem is the timing and terms of real sales, not their existence.\n\n**Channel stuffing.** This is the answer. Under pressure to meet a revenue target, Polar's sales staff induced distributors to take goods they did not expect to need until well into Year 3. That pulls future revenue into Year 2. It is one of the classic ways to manipulate revenue, and one reason the auditor presumes a risk of fraud in revenue recognition.\n\n**Improper cutoff.** Improper cutoff records next period's sales in this period, for example a January shipment recorded in December. Here the goods were shipped and invoiced before December 31, Year 2, so the sales were recorded in the period of shipment. The manipulation happened before the shipment, in persuading customers to take goods early.\n\n**A bill-and-hold arrangement.** In a bill-and-hold arrangement, the seller bills the customer but keeps the goods. When it lacks substance, revenue is recognized on goods that never left. Polar shipped these goods to its distributors, so this does not fit.\n\nExtra discounts and longer terms near year-end are also a reason to look for side agreements, such as a right to return unsold goods, that change the terms of the sales.",
+      "followups": [
+        "How might a side agreement change the revenue recognized?",
+        "What analytical procedure could reveal returns of these goods?",
+        "When can the revenue presumption be rebutted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01390.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the revenue recognition presumption and the common ways revenue is manipulated.\n\nThe idea: revenue is a natural target for anyone trying to dress up results. It is usually the largest line item, it involves judgments about timing and measurement, management is pressed to meet revenue targets, and it is easy to manipulate. So the auditor starts from the assumption that a fraud risk exists there.\n\nThe rule: the auditor must presume that there are risks of fraud in revenue recognition and evaluate which types of revenue, revenue transactions, or assertions give rise to them. The presumption is rebuttable only when the auditor concludes it does not apply, with the reasons documented. The common manipulations include fictitious sales, premature recognition, channel stuffing (pushing customers to take goods early), improper cutoff, bill-and-hold arrangements without substance, and side agreements that change the terms of a sale.\n\nApplied to Polar: the sales staff, facing a revenue target, offered distributors extra discounts and longer payment terms to take goods they would not need until Year 3. The goods really shipped in Year 2, so the sales are not fictitious and cutoff was observed. What makes it a manipulation is pushing customers to take goods early: channel stuffing. The auditor would respond, for example, by confirming terms with the distributors and testing sales and returns around year-end.\n\nSee [Revenue Recognition: A Presumed Fraud Risk](/aud/audit-planning-and-risk-assessment/fraud-risk#revenue-recognition-a-presumed-fraud-risk).",
+      "followups": [
+        "What does a bill-and-hold arrangement without substance look like?",
+        "How does the auditor document rebutting the revenue presumption?",
+        "How does premature recognition differ from channel stuffing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01390.mcq-explain-choices": 1,
+    "MCQ-AUD-01390.mcq-concept": 1
+  }
+}

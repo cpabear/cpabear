@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00234",
+  "hash": "504e8425b30c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00234.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. `WHERE` keeps the four customers outside New York, and `COALESCE` turns Sun Bear Sporting's NULL into 0 before `AVG` sees it, so all four count: $100,000 ÷ 4 = $25,000.\n\n**$20,000.** This divides the right total, $100,000, by all five customers in the table. `WHERE State <> 'NY'` has already removed Grizzly Inc., so only four rows are averaged.\n\n**$25,000.** This is the answer. The four rows are Polar Inc. ($50,000), Panda Industries ($30,000), Kodiak Partners ($20,000), and Sun Bear Sporting (NULL, which `COALESCE` makes 0). $50,000 + $30,000 + $20,000 + $0 = $100,000, and $100,000 ÷ 4 = $25,000.\n\n**$32,000.** This averages all five customers with the NULL replaced by 0, $160,000 ÷ 5, ignoring the `WHERE` clause that leaves out Grizzly Inc. It is what `AVG(COALESCE(CreditLimit, 0))` returns over the whole table.\n\n**$33,333.** This is the average without `COALESCE`: `AVG` would skip the NULL and divide $100,000 by 3, giving $33,333 rounded. `COALESCE` turns the NULL into a 0, which is a real value, so `AVG` counts it.\n\nWhich figure is useful depends on the question. $25,000 is the average credit approved per customer, counting a customer with no limit as approved for nothing; $33,333 is the average of the limits on file.",
+      "followups": [
+        "What would AVG(CreditLimit) return for all five customers?",
+        "Should the workpapers say the NULL was replaced?",
+        "How does COALESCE work inside a WHERE clause?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00234.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how `COALESCE` changes what an aggregate counts, inside a filtered population.\n\n`AVG` normally ignores NULLs: it adds the values present and divides by how many there are. That fits if a NULL means \"not known,\" but it silently shrinks the population. `COALESCE` returns the first of its arguments that is not NULL, so `COALESCE(CreditLimit, 0)` hands `AVG` a 0 instead of a NULL, and a 0 is a real value that `AVG` counts.\n\nThe query runs in order: `WHERE` keeps the rows, then `AVG` works on what is left.\n\n| Customer | State | CreditLimit | Value `AVG` sees |\n|---|---|---:|---:|\n| Polar Inc. | IL | $50,000 | $50,000 |\n| Grizzly Inc. | NY | $60,000 | Filtered out |\n| Panda Industries | CA | $30,000 | $30,000 |\n| Kodiak Partners | IL | $20,000 | $20,000 |\n| Sun Bear Sporting | TX | NULL | $0 |\n\nFour values total $100,000, and $100,000 ÷ 4 = $25,000, which is why that is the answer. Without `COALESCE`, `AVG` would skip Sun Bear Sporting and return $100,000 ÷ 3 = $33,333, rounded.\n\nNeither figure is wrong in itself; they answer different questions. $25,000 is the average credit approved per customer, treating a customer with no limit as approved for nothing. $33,333 is the average of the limits on file. The chapter's advice is to replace a NULL only when the replacement means what the procedure needs, and to say in the workpapers what was replaced. See [NULL in Calculations and COALESCE](/isc/data-management/sql-queries#null-in-calculations-and-coalesce).",
+      "followups": [
+        "Why does AVG ignore NULLs but count zeros?",
+        "What would COUNT(CreditLimit) return for these four customers?",
+        "When should a NULL credit limit be treated as zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00234.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the WHERE.** `State <> 'NY'` drops Grizzly Inc. Sun Bear Sporting's State is TX, not NULL, so it stays. Four rows remain: Polar Inc., Panda Industries, Kodiak Partners, and Sun Bear Sporting.\n2. **Apply COALESCE row by row.** Polar $50,000, Panda $30,000, Kodiak $20,000, and Sun Bear Sporting's NULL becomes $0.\n3. **Add.** $50,000 + $30,000 + $20,000 + $0 = $100,000.\n4. **Count the values.** The 0 is a value, so `AVG` counts all 4 rows.\n5. **Divide.** $100,000 ÷ 4 = $25,000.\n\nThe answer is $25,000.\n\nOn the exam, check which column the NULL is in. A NULL credit limit is handled by `COALESCE`, but a NULL in the filtered column, State, would have made the `WHERE` test unknown and dropped the row before `AVG` saw it.",
+      "followups": [
+        "What would the average be without COALESCE?",
+        "What if the query had no WHERE clause?",
+        "Would SUM(COALESCE(CreditLimit, 0)) differ from SUM(CreditLimit)?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00234.mcq-explain-choices": 1,
+    "MCQ-ISC-00234.mcq-concept": 1,
+    "MCQ-ISC-00234.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01161",
+  "hash": "ed1eee665be2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01161.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,400,000. In a governmental fund, bond proceeds and transfers in are other financing sources, while an interfund loan is a liability and a grant is revenue.\n\n**$3,000,000.** This counts only the bond proceeds. The $400,000 from the general fund, with no repayment required, is a transfer in, and a governmental fund reports transfers in as other financing sources, in the same section as bond proceeds.\n\n**$3,400,000.** This is the answer: $3,000,000 of bond proceeds plus the $400,000 transfer in.\n\n**$3,900,000.** This adds the $500,000 state grant: $3,400,000 + $500,000 = $3,900,000. A grant from the state is intergovernmental revenue, reported among the fund's revenues, above the excess of revenues over expenditures. It is not a financing source.\n\n**$4,200,000.** This adds the $800,000 advance from the general fund: $3,400,000 + $800,000 = $4,200,000. An interfund loan must be repaid, so the capital projects fund records a liability, an advance from the general fund, and the general fund records a matching receivable. Unlike the bonds, which are general long-term debt reported only in the government-wide statements, the advance stays on the fund's own balance sheet. Nothing about it goes to other financing sources, however long its term.",
+      "followups": [
+        "Why do bond proceeds raise fund balance but the advance does not?",
+        "Where are the bonds reported if not in the fund?",
+        "What if the general fund forgave part of the advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01161.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a governmental fund treats borrowing from investors and borrowing from another fund so differently.\n\nA governmental fund reports no long-term debt. When it issues bonds, the cash comes in but the debt stays out of the fund: the bonds are general long-term debt, reported only in the government-wide statements. To account for the cash, the fund reports the proceeds as an **other financing source**, and its fund balance rises.\n\nBorrowing from another fund works the other way. Interfund loans are reported only as interfund receivables and payables. The borrowing fund records a liability, due to the lending fund or, for a long-term loan, an **advance from** it, and keeps it on its own balance sheet until the loan is repaid. Cash and the liability rise together, so fund balance does not change.\n\n| Inflow | Capital projects fund reports |\n|---|---|\n| Bond proceeds, $3,000,000 | Other financing source |\n| Transfer in, $400,000 | Other financing source |\n| State grant, $500,000 | Intergovernmental revenue |\n| Advance from the general fund, $800,000 | Liability |\n\nThe financing inflows in one entry:\n\n```journal\nDr. Cash[a] 4,200,000\nCr. Other Financing Sources (Bond Proceeds)[ofs] 3,000,000\nCr. Transfer In from General Fund[ofs] 400,000\nCr. Advance From General Fund[l] 800,000\n```\n\nOther financing sources total $3,000,000 + $400,000 = $3,400,000. See [Borrowing From Another Fund vs. Issuing Bonds](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#borrowing-from-another-fund-vs-issuing-bonds).",
+      "followups": [
+        "How does the general fund record the $800,000 advance?",
+        "Does the general fund report the $400,000 as an expenditure?",
+        "How is the advance shown in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01161.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each inflow.** Bond proceeds: an other financing source. State grant: intergovernmental revenue. Advance from the general fund, repayable over five years: an interfund loan. Transfer from the general fund with no repayment required: a transfer in.\n2. **Remove the revenue.** The $500,000 grant is reported among revenues, not financing sources.\n3. **Remove the loan.** The $800,000 advance must be repaid, so the fund reports it as a liability, an advance from the general fund.\n4. **Add the other financing sources.** $3,000,000 + $400,000 = $3,400,000.\n\nThe answer is $3,400,000.\n\nOn the exam, \"repayable\" marks an interfund loan, which stays on the balance sheet, while \"no repayment required\" marks a transfer, which is an other financing source or use.",
+      "followups": [
+        "What is the fund's net change in fund balance from these inflows?",
+        "Where does the state grant appear in the operating statement?",
+        "How would a proprietary fund report the $400,000 transfer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01161.mcq-explain-choices": 1,
+    "MCQ-BAR-01161.mcq-concept": 1,
+    "MCQ-BAR-01161.mcq-steps": 1
+  }
+}

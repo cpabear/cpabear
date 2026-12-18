@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00546",
+  "hash": "915b6ec8288e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00546.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,500. With the rate rising from 21% to 28% in 2027, income belongs in 2026 and deductions in 2027. Shipping the order in December saves 7% × $150,000 = $10,500, and doing the repairs in January saves 7% × $200,000 = $14,000, for $24,500.\n\n**$0.** This keeps the current plan, which defers income and accelerates deductions. That is the right plan when rates are falling. With rates rising, Bear should do the opposite.\n\n**$10,500.** This moves only the shipment, so the $150,000 of revenue is taxed at 21% instead of 28%. Moving the repairs to January also saves tax, because the deduction is then worth 28% instead of 21%.\n\n**$14,000.** This moves only the repairs. Shipping in December saves another $10,500, because Bear recognizes the revenue when it ships.\n\n**$24,500.** This is the answer: $10,500 + $14,000. Each move is worth the 7-point rate difference on its amount.\n\nThe $100,000 of interest accrued each year is there to distract. An accrual-method corporation accrues interest as it is earned, so Bear cannot move it between years.",
+      "followups": [
+        "What if the rate were falling to 15% instead?",
+        "Why can't Bear shift the interest income?",
+        "Would prepaying 2027 expenses in December help Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00546.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basic timing rule when tax rates are expected to change.\n\nIn plain English, a dollar of income costs the most tax in the high-rate year, and a dollar of deduction saves the most in the high-rate year. So when rates are going up, recognize income now, while it is taxed lightly, and save deductions for later, when they are worth more.\n\n| Expected change | Income | Deductions |\n|---|---|---|\n| Rates going up | Accelerate into the current year | Defer to the later year |\n| Rates going down | Defer to the later year | Accelerate into the current year |\n\nEach dollar moved is worth the rate difference, here 28% - 21% = 7 points. Timing must stay within the corporation's accounting method: an accrual-method corporation includes income when all events have fixed its right to it, so Bear can move revenue only by moving the event, here the shipment.\n\n| Bear's move | Amount | Saving at 7% |\n|---|---:|---:|\n| Ship the order in December 2026 | $150,000 | $10,500 |\n| Do the repairs in January 2027 | 200,000 | 14,000 |\n| Total | | $24,500 |\n\nThe interest accrues as earned whatever Bear does, so it stays where it is. See [The Basic Rule](/tcp/entity-tax-planning/tax-planning-for-c-corporations#the-basic-rule).",
+      "followups": [
+        "Which timing tools can move deductions between years?",
+        "How does an installment sale fit this rule?",
+        "Can Bear defer revenue it has already earned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00546.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the direction of the change.** The rate rises from 21% to 28% in 2027, so accelerate income into 2026 and defer deductions to 2027.\n2. **Find the rate difference.** 28% - 21% = 7 points.\n3. **Value moving the shipment.** Shipping in December taxes $150,000 of revenue at 21% instead of 28%: 7% × $150,000 = $10,500.\n4. **Value moving the repairs.** Doing them in January deducts $200,000 at 28% instead of 21%: 7% × $200,000 = $14,000.\n5. **Set aside the interest.** It accrues as earned in each year under the accrual method and cannot be moved.\n6. **Add the savings.** $10,500 + $14,000 = $24,500.\n\nAnswer: $24,500.\n\nIncome and deductions move in opposite directions. When a question offers two moves, value each at the rate difference and add them.",
+      "followups": [
+        "What if the new rate were 25% instead?",
+        "How much more tax does Bear pay for 2026?",
+        "Would electing out of bonus depreciation help here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00546.mcq-explain-choices": 1,
+    "MCQ-TCP-00546.mcq-concept": 1,
+    "MCQ-TCP-00546.mcq-steps": 1
+  }
+}

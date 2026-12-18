@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01350",
+  "hash": "e8e941250019",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01350.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $190,000. Held-for-sale criteria first met after the balance sheet date are a new development: the asset stays held and used in the year-end statements, and the write-down to fair value less costs to sell happens in the period the criteria are met.\n\n**$0; $130,000.** The Year 1 amount is right, but this measures the studio at its $1,060,000 fair value in Year 2: $1,190,000 - $1,060,000 = $130,000. An asset held for sale is measured at the lower of its carrying amount and its fair value less costs to sell, so the $60,000 of costs to sell come off too.\n\n**$0; $190,000.** This is the answer. The studio passed the recoverability test at year-end, so there is no Year 1 loss. Cub depreciates it for January, Year 2, then writes its $1,190,000 carrying amount down to $1,000,000 on January 31.\n\n**$0; $200,000.** This writes the studio down from its $1,200,000 year-end carrying amount and skips January's depreciation. Depreciation stops only when the held-for-sale criteria are met, so Cub records $10,000 for January before measuring the studio.\n\n**$200,000; $0.** This treats the board's January decision as evidence about year-end and writes the studio down in Year 1. Because the criteria were first met after the balance sheet date, ASC 360 keeps the studio held and used in the Year 1 statements, and Cub only discloses the planned sale.\n\n| Date | Classification | Carrying amount | Loss |\n|---|---|---:|---:|\n| December 31, Year 1 | Held and used | $1,200,000 | $0 |\n| January 31, Year 2, before reclassifying | Held and used | $1,190,000 | |\n| January 31, Year 2, after reclassifying | Held for sale | $1,000,000 | $190,000 |",
+      "followups": [
+        "What does Cub disclose about the planned sale?",
+        "What if the criteria were met on December 20, Year 1?",
+        "Does Cub depreciate the studio after January 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01350.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a plan to sell an asset that is made after year-end. Management's decision to sell is a new development, not evidence about the asset at the balance sheet date, so it does not change the year-end statements.\n\nThe rule from ASC 360: when the criteria for classifying a long-lived asset as held for sale are first met after the balance sheet date but before the statements are issued or available to be issued, the asset stays held and used in those statements. It stays in property, plant, and equipment, is depreciated through year-end, and is not remeasured to fair value less costs to sell. The notes describe the expected sale and its expected manner and timing. In the period the criteria are met, the asset is reclassified, depreciation stops, and the asset is measured at the lower of its carrying amount and its fair value less costs to sell.\n\nApplied to Cub: the studio passed the recoverability test at December 31, Year 1, so it is reported at $1,200,000 with no Year 1 loss, and the planned sale is disclosed. In Year 2, January's depreciation brings the carrying amount to $1,190,000. On January 31, the studio is measured at $1,060,000 - $60,000 = $1,000,000, a loss of $190,000.\n\nSee [Plans to Sell an Asset After Year-End](/far/special-topics-and-transactions/subsequent-events#plans-to-sell-an-asset-after-year-end) for the chapter's warehouse example.",
+      "followups": [
+        "What if fair value less costs to sell exceeded $1,190,000?",
+        "Where does the studio appear once it is held for sale?",
+        "How is a plan made in December, Year 1, handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01350.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Date the plan.** The held-for-sale criteria were first met on January 31, Year 2, after year-end, so the studio stays held and used in Year 1.\n2. **Check Year 1 for impairment.** Undiscounted cash flows exceed the $1,200,000 carrying amount, so there is no Year 1 loss.\n3. **Depreciate until the criteria are met.** $1,200,000 - $10,000 = $1,190,000 on January 31, Year 2.\n4. **Find fair value less costs to sell.** $1,060,000 - $60,000 = $1,000,000.\n5. **Measure at the lower amount.** $1,190,000 - $1,000,000 = $190,000 loss in Year 2.\n\nThe losses are $0 for Year 1 and $190,000 for Year 2. Exam habit: date the held-for-sale criteria first, then bring depreciation up to that date before you measure.",
+      "followups": [
+        "Does Cub keep depreciating the studio after January 31?",
+        "What if the criteria were met on December 20, Year 1?",
+        "How does Cub's note describe the planned sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01350.mcq-explain-choices": 1,
+    "MCQ-FAR-01350.mcq-concept": 1,
+    "MCQ-FAR-01350.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01304",
+  "hash": "dc1c40d18dd1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01304.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to accept the framework if it suits the statements' purpose and their intended users. A basis set out in a loan agreement is a special purpose framework, and a special purpose framework can meet the framework precondition when it fits what the statements are for and who will use them.\n\n**Accept it if it suits the purpose and users.** This is the answer. Polar's statements go only to the lender, and the lender's own loan agreement defines the basis, so the basis fits the statements' purpose and their single user. The audit then follows AU-C 800 as well as the rest of GAAS.\n\n**Accept it without evaluation.** An acceptable framework is a precondition the auditor must establish before accepting the engagement. The lender's choice of basis is strong evidence that the basis suits the lender, but the firm still makes the determination itself.\n\n**Accept it only if it reconciles to U.S. GAAP.** This treats a special purpose framework as a variation of GAAP that must be tied back to it. A special purpose framework is judged on its own terms: whether it suits the statements' purpose and their users. No reconciliation is required for it to be acceptable.\n\n**Reject it, since only recognized standard setters qualify.** Frameworks from the FASB, the GASB, the FASAB, and the IASB are presumed acceptable for the entities they were written for. That presumption does not make every other framework unacceptable. The cash, tax, regulatory, and contractual bases can all be acceptable when they suit the purpose and users.\n\n| Framework | When acceptable |\n|---|---|\n| FASB, GASB, FASAB, or IASB standards | Presumed, for the entities they were written for |\n| Cash, tax, regulatory, or contractual basis | When it suits the statements' purpose and intended users |",
+      "followups": [
+        "What does AU-C 800 add to this audit?",
+        "Would the GASB's standards ever fit Polar?",
+        "What factors decide whether a framework is acceptable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01304.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first precondition for an audit: an acceptable financial reporting framework. The framework is the yardstick. Without one, management has no proper basis for preparing the statements, and the auditor has no suitable criteria for evaluating them.\n\nThe rule: in deciding whether a framework is acceptable, AU-C 210 points the auditor to the nature of the entity, the purpose of the financial statements (the common needs of a wide range of users, or the needs of specific users), the nature of the statements (a complete set or a single statement), and whether law or regulation prescribes the framework. Frameworks from recognized standard setters are presumed acceptable for the kinds of entities they were written for. A special purpose framework, such as the cash, tax, regulatory, or contractual basis, can be acceptable when it suits the purpose of the statements and the needs of their intended users. When statements use one, AU-C 800 adds its own requirements, starting with an understanding of the statements' purpose, their intended users, and the steps management took to decide that the framework is acceptable.\n\nApplied to Polar: the statements are for one specific user, the lender, and that lender's loan agreement defines the basis. The contractual basis suits that purpose and that user, so the framework precondition can be met, and the audit follows AU-C 800 as well.\n\nSee [Determining Whether the Framework Is Acceptable](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#determining-whether-the-framework-is-acceptable).",
+      "followups": [
+        "Is the tax basis acceptable for statements sent to partners?",
+        "Can a single financial statement be audited?",
+        "Who decides first that the framework is acceptable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01304.mcq-explain-choices": 1,
+    "MCQ-AUD-01304.mcq-concept": 1
+  }
+}

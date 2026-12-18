@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01853",
+  "hash": "fa00120bc693",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01853.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the section must state that the conclusion is not modified with respect to the matter. When substantial doubt remains and is adequately disclosed, AR-C 90 requires a separate section in the review report, headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern,\" that points to the note and makes clear that the conclusion stands.\n\n**Repeat the conditions in Note 2 in full.** The section draws attention to the note; it does not replace it. The financial statements carry the disclosure, and the report directs readers to it. If the note were inadequate, the accountant could not fix it by writing the disclosure into the report; the statements would depart from GAAP, calling for a qualified or adverse conclusion.\n\n**Give a conclusion on the refinancing plan.** Management's plan matters to the accountant's evaluation, since the question is whether substantial doubt remains after the plan is considered. But the report gives no separate conclusion on whether the plan will succeed, and Birch & Burrow has already concluded that the doubt remains.\n\n**Describe the inquiries made.** The review report describes the review in general terms, as primarily analytical procedures and inquiries. The going concern section does not list the procedures applied to one matter.\n\n**State that the conclusion is not modified.** This is the answer. The section draws attention to Note 2, which describes the conditions and management's plan, says that substantial doubt exists, and states that the accountant's conclusion is not modified with respect to the matter. Readers learn that the matter is serious and that the statements disclose it.\n\nThe two years of losses and the $2,000,000 note explain why the doubt exists, but once Birch & Burrow concludes that it remains and is adequately disclosed, the section follows the same pattern for any going concern matter. It is not an emphasis-of-matter paragraph: that optional paragraph is for doubt that management's plans alleviate, and it is what a compilation report may use.",
+      "followups": [
+        "Must a compilation report mention going concern doubt?",
+        "What if Note 2 did not disclose the doubt adequately?",
+        "When may a review report use an emphasis-of-matter paragraph?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01853.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how substantial doubt about going concern appears in a review report.\n\nThe idea: a review is not designed to find going concern problems, but the accountant cannot ignore signs of them. When the doubt is real and the statements disclose it properly, the statements are not wrong, so there is nothing to qualify. Still, the matter is important enough that the report points readers to it.\n\nThe rule: if information suggests the entity may not continue as a going concern for a reasonable period, the accountant asks management to consider the matter, including its plans and the need for disclosure, and evaluates the disclosure. If substantial doubt remains after management's plans and the disclosure is adequate, AR-C 90 requires a separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern.\" It draws attention to the note describing the conditions and management's plans, says that substantial doubt exists, and states that the conclusion is not modified with respect to the matter. If management's plans alleviate the doubt and the disclosure is adequate, no section is required, though the accountant may add an emphasis-of-matter paragraph. If the disclosure is inadequate, the statements depart from GAAP and the conclusion is qualified or adverse. In a compilation, an emphasis-of-matter paragraph about going concern is optional; an audit, like a review, gives substantial doubt a section of its own.\n\nApplied to Polar: Birch & Burrow concludes that doubt remains after the refinancing plan and that Note 2 is adequate. The report keeps its unmodified conclusion and adds the going concern section, which refers to Note 2 and says the conclusion is not modified.\n\nThe rules and the chapter's example are in [Going Concern in a Review Report](/aud/attestation-and-review-engagements/sample-accountant-reports#going-concern-in-a-review-report).",
+      "followups": [
+        "Why isn't the conclusion qualified for the going concern doubt?",
+        "What if the review also found a material departure?",
+        "Is a review designed to find going concern problems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01853.mcq-explain-choices": 2,
+    "MCQ-AUD-01853.mcq-concept": 2
+  }
+}

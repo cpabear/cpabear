@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00298",
+  "hash": "f87287590126",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00298.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $172,485. The first payment arrives today and the rest at the start of each year, so the five payments form an annuity due: $40,000 × 3.992710 × 1.08 = $172,485.\n\n**$132,485.** This values only the four later payments: $40,000 × 3.312127 = $132,485. Those payments, one to four years away, do form a four-period ordinary annuity, but the $40,000 received today is left out. It needs no discounting, so it adds its full amount.\n\n**$147,878.** This divides the ordinary annuity value by 1.08: $159,708 ÷ 1.08 = $147,878. Dividing pushes every payment one period later, when these payments actually come one period earlier than an ordinary annuity's. The conversion to an annuity due multiplies by (1 + r).\n\n**$159,708.** This treats the payments as an ordinary annuity: $40,000 × 3.992710 = $159,708. The ordinary annuity factor assumes each payment comes at the end of its year, so it discounts the first payment for a full year even though Polar receives it today.\n\n**$172,485.** This is the answer. Converting the ordinary annuity value gives $159,708 × 1.08 = $172,485. Splitting the stream gives the same result: $40,000 today plus $132,485 for the four later payments is $172,485.",
+      "followups": [
+        "Why does multiplying by 1.08 shift every payment one period?",
+        "What if the first payment came at the end of Year 1?",
+        "When would an ordinary annuity factor alone be correct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00298.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between an ordinary annuity and an annuity due.\n\nBoth are equal payments at regular intervals. What differs is timing. In an **ordinary annuity**, payments come at the end of each period, so the first one is a full period away. In an **annuity due**, they come at the beginning, so the first is received right away and every payment arrives one period sooner.\n\nAnnuity tables are built for ordinary annuities. To value an annuity due, multiply the ordinary annuity's present value by (1 + r), because each payment is discounted one period less. Or value the first payment at face and treat the rest as an ordinary annuity one period shorter. Both routes give the same answer.\n\n| Payment timing | Type | Present value of Polar's payments |\n|---|---|---:|\n| End of each year | Ordinary annuity | $40,000 × 3.992710 = $159,708 |\n| Start of each year | Annuity due | $159,708 × 1.08 = $172,485 |\n\nPolar receives the first $40,000 today and the rest at the start of each of the next four years. That is an annuity due, so the payments are worth $172,485, more than the ordinary annuity value because every dollar arrives a year sooner. See [Annuities](/bar/business-analysis-prospective/investment-alternatives#annuities).",
+      "followups": [
+        "How would a lease paid in advance be valued?",
+        "Is an annuity due always worth more than an ordinary annuity?",
+        "What is the future value of these five payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00298.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the stream.** Five equal payments, the first one today: an annuity due.\n2. **Value it as an ordinary annuity.** $40,000 × 3.992710 (five periods) = $159,708.\n3. **Convert to an annuity due.** Multiply by (1 + r): $159,708 × 1.08 = $172,485.\n4. **Check by splitting the stream.** The payment today is worth $40,000. The four later payments, one to four years away, are worth $40,000 × 3.312127 = $132,485. Together: $40,000 + $132,485 = $172,485.\n\nThe answer is $172,485.\n\nOn the exam, \"today\", \"in advance\", and \"at the start of each year\" signal an annuity due. When the question gives the factors for both n and n - 1 periods, it is often inviting the second route.",
+      "followups": [
+        "What if Polar discounted the payments at 10%?",
+        "Why is the payment today not discounted at all?",
+        "How would six payments starting today be valued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00298.mcq-explain-choices": 1,
+    "MCQ-BAR-00298.mcq-concept": 1,
+    "MCQ-BAR-00298.mcq-steps": 1
+  }
+}

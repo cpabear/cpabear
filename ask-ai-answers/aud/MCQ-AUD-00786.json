@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00786",
+  "hash": "0cab6644c594",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00786.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is testing Polar's controls over identifying and accruing legal matters. The procedures under AS 2505 are the same in substance as those under AU-C 501. What an integrated audit adds is a controls dimension: the auditor tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters.\n\n**Sending the letter itself instead of through management.** This reverses the two standards. Under AS 2505 the auditor asks management to send the letter; under AU-C 501 the auditor sends it. Either way, management prepares it and the lawyer replies directly to the auditor.\n\n**Obtaining a legal opinion from the firm's own counsel.** Neither standard calls for the auditor's own legal opinion on the lawsuits. The auditor corroborates management's information through the company's lawyers.\n\n**Testing Polar's controls over legal matters.** This is the answer. In the integrated audit, Honeycomb & Hollow tests the controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates whether any deficiency in them is a significant deficiency or material weakness.\n\n**Relying on management's representations in place of a lawyer's letter.** Under both standards, management's representations supplement the lawyer's response; they never replace it.",
+      "followups": [
+        "When is a litigation reserve a critical audit matter?",
+        "Who sends the inquiry letter for a nonissuer?",
+        "Do the substantive procedures differ for an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00786.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what changes in auditing legal matters when the client is an issuer.\n\nVery little changes in the substantive work. AS 2505 and AU-C 501 work the same way in substance: inquiries of management, reading minutes and legal invoices, the letter of audit inquiry, and management's written representations. The differences:\n\n| | Nonissuer (AU-C 501) | Issuer in an integrated audit (AS 2505) |\n|---|---|---|\n| Who sends the inquiry letter | The auditor | Management, at the auditor's request |\n| Controls over legal matters | No opinion on internal control | Tested: identifying, evaluating, accruing, and disclosing legal matters |\n\nAn integrated audit gives an opinion on internal control over financial reporting as well as on the financial statements. So for Polar, Honeycomb & Hollow tests the company's controls over identifying, evaluating, accruing, and disclosing legal matters, and evaluates whether any deficiency in them is a significant deficiency or material weakness. That is the additional work.\n\nA large, judgmental litigation reserve is also a common critical audit matter in an issuer's report, but that affects the report, not the procedures this question asks about. See [Issuers](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#issuers).",
+      "followups": [
+        "Does Polar's auditor still need the lawyer's letter?",
+        "Who prepares the letter under each standard?",
+        "Does the letter itself differ for an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00786.mcq-explain-choices": 1,
+    "MCQ-AUD-00786.mcq-concept": 1,
+    "MCQ-AUD-00786.mcq-remember": 1
+  }
+}

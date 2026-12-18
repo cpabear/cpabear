@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00732",
+  "hash": "085587e858f7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00732.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,000. A building uses the mid-month convention in the year of sale, so it gets depreciation through the middle of the month it is sold.\n\n**$0.** This applies the rule for property placed in service and disposed of in the same year, which gets no depreciation at all. The warehouse was placed in service in 2016, so it gets depreciation for the part of 2026 that Kodiak held it.\n\n**$12,000.** This applies the half-year convention, half of the $24,000 annual amount. The half-year convention is for personal property such as machinery. Buildings use the mid-month convention.\n\n**$17,000.** This is the answer. Under the mid-month convention, a building sold in September is treated as sold in the middle of September: eight full months (January through August) plus half of September, or 8.5 months. $24,000 × 8.5/12 = $17,000.\n\n**$24,000.** This is the draft's full year, which the ledger computed because the disposal date was never entered. Depreciation stops at the middle of the month of sale.\n\nThe exact date, September 18, does not matter under the mid-month convention; any sale in September gives the same 8.5 months. Correcting the draft lowers the deduction by $7,000 and raises the building's adjusted basis by $7,000, so the gain on the sale falls by $7,000 too.",
+      "followups": [
+        "What if Kodiak had sold the warehouse in January?",
+        "How does mid-quarter depreciation work in the year of sale?",
+        "Does the land get any depreciation in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00732.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests depreciation in the year an asset is sold, and why the disposal date matters.\n\nAn asset sold during the year still gets depreciation for the part of the year the client held it, and that depreciation reduces basis before the gain is computed. Software figures the amount from the disposal date, so an asset retired without a date keeps a full year's depreciation. That is the draft's error.\n\nThe convention that applied when the asset was placed in service also sets the amount for the year of sale:\n\n| Convention | Depreciation in the year of sale |\n|---|---|\n| Half-year | Half of a full year, whatever the month |\n| Mid-quarter | To the middle of the quarter: 12.5%, 37.5%, 62.5%, or 87.5% of a full year |\n| Mid-month (buildings) | The months before the month of sale, plus half of that month |\n\nProperty placed in service and disposed of in the same year gets none.\n\nKodiak's warehouse is a building placed in service in 2016, so the mid-month convention applies. Sold in September, it gets January through August plus half of September, 8.5 months: $24,000 × 8.5/12 = $17,000.\n\nThe correction lowers the deduction by $7,000 and raises the building's adjusted basis by the same amount, so the gain on the sale falls by $7,000 too. The answer is $17,000. See [Depreciation in the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#depreciation-in-the-year-of-sale).",
+      "followups": [
+        "What if the client skips depreciation in the year of sale?",
+        "Why does a machine get half a year regardless of month?",
+        "Why must the building and land be split on Form 4797?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00732.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check when the building was placed in service.** 2016, an earlier year, so it gets depreciation for the part of 2026 that Kodiak held it.\n2. **Pick the convention.** A building uses the mid-month convention, in the year of sale as in the year it was placed in service.\n3. **Count the months.** Sold in September: January through August is 8 full months, plus half of September, for 8.5 months.\n4. **Compute the depreciation.** $24,000 × 8.5/12 = $17,000.\n5. **Compare with the draft.** $24,000 - $17,000 = $7,000 too much, which also understates the building's basis, and overstates the gain, by $7,000.\n\nAnswer: $17,000.\n\nFor a building, count the full months before the month of sale and add one half. The day of the month never matters.",
+      "followups": [
+        "What would a May sale give at $24,000 a year?",
+        "How would a machine sold in September be treated?",
+        "What if the sale had been entered in 2027 by mistake?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00732.mcq-explain-choices": 1,
+    "MCQ-TCP-00732.mcq-concept": 1,
+    "MCQ-TCP-00732.mcq-steps": 1
+  }
+}

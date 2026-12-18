@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01397",
+  "hash": "64205d63fe00",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01397.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to question the reliability of all of management's representations. When management appears to be involved in noncompliance, the auditor must question management's integrity and the reliability of every representation it has made, and consider whether to withdraw from the engagement.\n\n**Keep relying on the CEO's answers about unrelated areas.** This treats the discharges as an isolated problem. But a CEO who directs staff to break the law to save money is the same person who answered the auditor's questions about inventory, related parties, and litigation. The involvement reaches every representation, not only those about the environment.\n\n**Question the reliability of all of management's representations.** This is the answer. The auditor considers the implications for the rest of the audit, including the risk assessment and the reliability of written representations. With the CEO involved, the auditor reconsiders evidence that rested on the CEO's word, takes the matter to the next higher level of authority, such as the audit committee, and considers whether to withdraw.\n\n**Report the discharges to the state environmental agency.** The auditor's duty of confidentiality ordinarily prevents reporting noncompliance outside the entity. Exceptions come from law, regulation, or the type of engagement, such as a subpoena or a government audit, and none is described here.\n\n**Determine whether the discharges legally violated environmental law.** Whether an act is noncompliance is ultimately a legal determination, outside the auditor's expertise. The auditor obtains an understanding of the act and may suggest that Panda consult legal counsel, but it does not decide the legal question.",
+      "followups": [
+        "Whom does the auditor tell when the CEO is involved?",
+        "When should the auditor consider withdrawing from the engagement?",
+        "How would the possible fines be accounted for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01397.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor does once noncompliance is identified or suspected, and how management's involvement changes the picture.\n\nThe idea: possible noncompliance raises two questions. What could it do to the statements? And what does it say about the people whose word the auditor relies on?\n\nThe rule: when the auditor becomes aware of possible noncompliance, it:\n\n1. Obtains an understanding of the act and the circumstances in which it occurred\n2. Obtains further information to evaluate the possible effect on the statements\n3. Discusses the matter with management and, where appropriate, those charged with governance\n4. Considers the implications for the rest of the audit, including the risk assessment and the reliability of written representations\n5. Documents the matter, the discussions, and the conclusions\n\nIf management or those charged with governance appear to be involved, the auditor must question management's integrity and the reliability of every representation it has made, and consider whether to withdraw from the engagement.\n\nApplied to Panda: the evidence points to the CEO directing the discharges, which makes step 4 the critical one. The CEO's earlier answers about inventory, related parties, and litigation can no longer be taken at face value, even though they concern other areas. The auditor still evaluates the possible fines and penalties, does not decide the legal question itself, and does not report to the state agency, since confidentiality applies.\n\nSee [When Noncompliance Is Identified or Suspected](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#when-noncompliance-is-identified-or-suspected).",
+      "followups": [
+        "What if only a plant supervisor had been involved?",
+        "Should the auditor suggest that Panda consult legal counsel?",
+        "How could the discharges affect the auditor's opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01397.mcq-explain-choices": 1,
+    "MCQ-AUD-01397.mcq-concept": 1
+  }
+}

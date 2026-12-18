@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00311",
+  "hash": "3de3d1e074f4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00311.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. Year 1 expense has three parts: amortization of the initial franchise fee, the pre-opening training, and the continuing fee.\n\n**$18,000.** This adds the $20,000 continuing fee to the franchise's cost and amortizes it with the initial fee: ($40,000 + $20,000) ÷ 10 = $6,000, plus $12,000 of training. The continuing fee pays for the current year's rights and is expensed as the sales occur.\n\n**$25,200.** This capitalizes the training as part of the franchise: ($40,000 + $12,000) ÷ 10 = $5,200, plus the $20,000 continuing fee. Training before the opening is a start-up cost, expensed as incurred.\n\n**$32,000.** This expenses the training and the continuing fee, $12,000 + $20,000, but leaves out amortization of the franchise. A franchise with a 10-year term is a finite-lived intangible, amortized over its term.\n\n**$36,000.** This is the answer. Amortization of $40,000 ÷ 10 = $4,000, training of $12,000, and the continuing fee of 4% × $500,000 = $20,000: $4,000 + $12,000 + $20,000 = $36,000.",
+      "followups": [
+        "What is the franchise's carrying amount at December 31, Year 1?",
+        "Would training after the opening be treated differently?",
+        "What if the franchise term were 20 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00311.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three rules from the chapter, one for each kind of cost a new franchisee typically pays.\n\n**The initial franchise fee** buys a right that lasts for the franchise term, so it is an intangible asset. Kodiak records it at cost (at the present value of the payments, when they are spread out) and amortizes it over the period of expected benefit, usually the term: $40,000 ÷ 10 = $4,000.\n\n**Training before the opening** is a start-up cost. Under ASC 720, start-up costs are expensed as incurred, even though they look like they create long-term benefits: $12,000.\n\n**The continuing fee** pays for the current year's rights, so it is expensed as the sales occur and is never part of the franchise's cost: 4% × $500,000 = $20,000.\n\n| Cost | Treatment | Year 1 expense |\n|---|---|---:|\n| Initial franchise fee, $40,000 | Capitalize, amortize over 10 years | $4,000 |\n| Pre-opening training | Start-up cost, expense | 12,000 |\n| Continuing fee, 4% of sales | Expense as sales occur | 20,000 |\n| Total | | $36,000 |\n\nSee [Franchises](/far/assets/intangible-assets#franchises).",
+      "followups": [
+        "Are other pre-opening costs, like rent, also expensed?",
+        "How would a note for the initial fee change its cost?",
+        "Is the continuing fee ever capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00311.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Amortize the initial fee.** The $40,000 franchise is a finite-lived intangible with a 10-year term: $40,000 ÷ 10 = $4,000 for Year 1.\n2. **Expense the training.** The $12,000 spent before the February 1 opening is a start-up cost, expensed as incurred.\n3. **Compute the continuing fee.** 4% × $500,000 = $20,000, expensed as the sales occur.\n4. **Add them up.** $4,000 + $12,000 + $20,000 = $36,000.\n\nOn the exam, sort franchise costs into three bins before computing anything: the initial fee (capitalize and amortize), start-up costs (expense), and continuing fees (expense as sales occur).",
+      "followups": [
+        "How would Kodiak record the continuing fee?",
+        "What if Year 1 sales were $800,000?",
+        "What if Kodiak also paid rent before the opening?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00311.mcq-explain-choices": 1,
+    "MCQ-FAR-00311.mcq-concept": 1,
+    "MCQ-FAR-00311.mcq-steps": 1
+  }
+}

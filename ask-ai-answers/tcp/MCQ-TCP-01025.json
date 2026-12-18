@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01025",
+  "hash": "df7151c42d98",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01025.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $29,000. When a partnership repays a partner's loan, her share of liabilities falls by the amount repaid, a deemed distribution of money; the cash and the interest she receives as a lender do not touch her outside basis.\n\n**$19,000.** This counts the repayment twice: once as the $10,000 decrease in Pat's share of liabilities and again as a $10,000 cash distribution. The cash simply repays a debt, so it is not a distribution. Only the decrease in liabilities reduces basis.\n\n**$25,000.** This takes out the $10,000 decrease but leaves out Pat's $4,000 share of Kodiak's income, which increases her basis like any partner's income: $35,000 - $10,000 = $25,000.\n\n**$27,000.** This treats the $2,000 of interest as a distribution. Interest on a partner's loan is a payment to her as a lender under §707(a): ordinary income to her and a deduction for Kodiak, already reflected in her $4,000 share of income. It does not change outside basis.\n\n**$29,000.** This is the answer: $35,000 + $4,000 - $10,000 = $29,000. The deemed distribution is less than her basis, so there is no gain.\n\nAfter the repayment, Pat's basis still includes the $15,000 balance Kodiak owes her, because a loan from a partner on which no other partner is liable is allocated entirely to the lender. A reviewer who sees a partner's loan shrink in item K1 looks for the matching reduction on the basis schedule.",
+      "followups": [
+        "When would repaying Pat's loan produce a gain?",
+        "How is the $2,000 of interest taxed to Pat?",
+        "Why is the loan allocated entirely to Pat?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01025.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two hats a lending partner wears. As a lender, she gets her principal back tax-free and reports the interest as ordinary income (§707(a)). As a partner, she carried the whole loan in her outside basis, because a loan from a partner on which no other partner is personally liable is allocated entirely to her (Reg. §1.752-2(c)(1)).\n\nThe rule: when the partnership repays, the loan stops being a partnership liability to that extent, her share of liabilities falls, and the decrease is a deemed distribution of money under §752(b). It reduces outside basis, and any excess over basis is gain under §731(a). The repayment cash itself is not a distribution, so it is not counted a second time.\n\nApplied here, Pat's basis of $35,000 rises by her $4,000 share of income to $39,000. Kodiak repays $10,000 of principal, so her share of liabilities falls by $10,000 and her basis falls to $29,000. That is still positive, so there is no gain. The $2,000 of interest is ordinary income to her as a lender, and Kodiak's deduction for it is already in her share of income. Her basis still includes the $15,000 Kodiak owes her.\n\nSee [Repaying a Partner's Loan](/tcp/entity-tax-compliance/how-to-review-basis-schedules#repaying-a-partners-loan).",
+      "followups": [
+        "What if Pat's basis had been only $8,000?",
+        "How does an S corporation loan repayment differ?",
+        "Where does the deemed distribution show on the K-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01025.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $35,000, including the $25,000 loan.\n2. **Add the year's income.** $35,000 + $4,000 = $39,000.\n3. **Subtract the decrease in liabilities.** The $10,000 principal repayment cuts Pat's share of liabilities by $10,000: $39,000 - $10,000 = $29,000.\n4. **Leave out the cash and the interest.** The $10,000 of cash repays a debt, and the $2,000 of interest is lender income; neither changes basis.\n5. **Test for gain.** The $10,000 deemed distribution is less than $39,000 of basis, so there is no gain.\n\nThe answer is $29,000. On the exam, count a repaid partner loan once, as a decrease in liabilities, never also as cash.",
+      "followups": [
+        "What if Kodiak repaid the full $25,000?",
+        "Does the interest income increase Pat's basis?",
+        "What if the deemed distribution exceeded Pat's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01025.mcq-explain-choices": 1,
+    "MCQ-TCP-01025.mcq-concept": 1,
+    "MCQ-TCP-01025.mcq-steps": 1
+  }
+}

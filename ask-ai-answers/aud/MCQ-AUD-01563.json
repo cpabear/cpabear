@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01563",
+  "hash": "883d3bf9e0ba",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01563.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is nonstatistical, because the items were not selected at random. A statistical sample needs both random selection and a statistical evaluation that measures sampling risk; haphazard selection fails the first.\n\n**Statistical, because sampling risk was measured.** This looks at only one of the two features. The formula did compute an allowance for sampling risk at 95% confidence, but probability theory measures sampling risk only when every item had a known chance of selection. Invoices pulled haphazardly from the files do not, so the sample is not statistical however rigorous the evaluation.\n\n**Statistical, because the selection avoided conscious bias.** Avoiding conscious bias is exactly what haphazard selection does, and it is why haphazard selection can still give a representative nonstatistical sample. It is not random-based selection, though, so it cannot support a statistical sample at all.\n\n**Nonstatistical, because the items were not selected at random.** This is the answer. AU-C 530 defines statistical sampling by two features, random selection of the items and a statistical technique to evaluate the results, and a sample missing either one is nonstatistical. Polar's auditor has the evaluation but not the selection.\n\n**Not audit sampling, because the items were chosen by judgment.** The procedure was applied to fewer than all of Polar's invoices, the items were meant to be representative, and the results are evaluated for the whole population. That is audit sampling. Choosing items by judgment makes it nonstatistical, not something other than sampling.\n\nThe sample of 75 and the 95% confidence level are background. To make the sample statistical, the auditor would select the invoices with random-based selection, such as a random number generator.",
+      "followups": [
+        "Is nonstatistical sampling acceptable under PCAOB standards?",
+        "What does statistical sampling offer that nonstatistical does not?",
+        "Can block selection ever support a statistical sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01563.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes a sample statistical.\n\nThe idea: statistical sampling puts a number on sampling risk, and that number is only meaningful if chance, not the auditor, decided which items were picked. A clever formula cannot rescue a sample chosen by hand, and a random sample evaluated by judgment does not measure anything.\n\nThe rule: AU-C 530 defines statistical sampling by two features, and a sample must have both:\n\n1. **Random selection** of the sample items, and\n2. **A statistical technique to evaluate the results**, including a measurement of sampling risk.\n\nA sample that lacks either one is nonstatistical. Haphazard selection (picking items without a structured technique while avoiding conscious bias) and block selection are not random-based, so they cannot support a statistical sample at all. Nonstatistical sampling is still acceptable and can provide sufficient appropriate evidence when properly applied.\n\nApplied to Polar: the auditor evaluated the results with a formula that measured sampling risk, which meets the second feature. But it pulled the 75 invoices from the files without a structured technique, which is haphazard selection, so the first feature is missing. The sample is nonstatistical. Selecting the invoices with a random number generator would fix it.\n\nSee [What Makes a Sample Statistical](/aud/audit-sampling/audit-sampling-concepts#what-makes-a-sample-statistical).",
+      "followups": [
+        "What if the items were random but evaluated by judgment?",
+        "What are the costs of statistical sampling?",
+        "Should a nonstatistical sample be smaller than a statistical one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01563.mcq-explain-choices": 1,
+    "MCQ-AUD-01563.mcq-concept": 1
+  }
+}

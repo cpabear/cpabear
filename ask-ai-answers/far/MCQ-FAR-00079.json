@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00079",
+  "hash": "53b0fb2e6310",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00079.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Decrease; no effect.\" The amortization raises pension expense, and the matching reclassification adjustment raises OCI by the same $18,000, so net income falls and comprehensive income does not change.\n\n**Decrease; no effect.** This is the answer. Net income falls by $18,000 because pension expense rises. OCI rises by $18,000 because the cost leaves AOCI. Comprehensive income, net income plus OCI, is unchanged.\n\n**Decrease; decrease.** This records the expense but leaves out the reclassification adjustment. The cost moves out of AOCI as it enters pension expense, so OCI rises by the same $18,000 and offsets the decrease.\n\n**No effect; no effect.** This treats the amortization as a transfer within equity that bypasses net income. Amortized prior service cost is part of pension expense, so it reduces net income.\n\n**No effect; increase.** This records only the OCI side. The same $18,000 that raises OCI also raises pension expense, which reduces net income, so comprehensive income cannot increase.\n\nThe plan's $300,000 underfunded status is there to distract: it does not change the answer. Comprehensive income is unaffected because the prior service cost was already in comprehensive income in the year of the plan amendment, and counting it again would count it twice.",
+      "followups": [
+        "Why was the prior service cost in OCI to begin with?",
+        "What journal entry records the amortization?",
+        "Does an AFS reclassification work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00079.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a reclassification adjustment does to net income and comprehensive income. An item enters comprehensive income once, in the year it arises. If it later moves into net income, OCI gives it back in the same year, so comprehensive income is not hit twice.\n\nFor prior service cost, the sequence runs over several years:\n\n| Year | Net income | OCI | Comprehensive income |\n|---|---|---|---|\n| Plan amendment | No effect | Decrease (cost enters AOCI) | Decrease |\n| Each year of amortization | Decrease (pension expense) | Increase (reclassification) | No effect |\n\nThe amortization entry shows both sides at once:\n\n```journal\nDr. Pension expense[x] 18,000\nCr. OCI (amortization of prior service cost)[oci] 18,000\n```\n\nApplied to Polar: the $18,000 of amortization raises pension expense, so net income decreases by $18,000. The reclassification raises OCI by $18,000, so comprehensive income, net income plus OCI, does not change. The plan's funded status plays no part.\n\nThat is why the answer is \"Decrease; no effect.\" See [Reclassifying Pension Amounts](/far/financial-statement-presentation/comprehensive-income#reclassifying-pension-amounts).",
+      "followups": [
+        "When did the prior service cost reduce comprehensive income?",
+        "Does AOCI go up or down from the amortization?",
+        "How does this compare with selling AFS securities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00079.mcq-explain-choices": 1,
+    "MCQ-FAR-00079.mcq-concept": 1,
+    "MCQ-FAR-00079.mcq-remember": 1
+  }
+}

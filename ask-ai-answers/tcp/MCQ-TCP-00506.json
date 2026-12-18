@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00506",
+  "hash": "050df96cd9a3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00506.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $160,000; $250,000. Dana's $30,000 is too small to make her a transferor, so Riley's 50 of the 156 shares outstanding fall far short of 80%, and his exchange is taxable.\n\n**$0; $90,000.** This counts Dana as a transferor, which would put all 156 shares in the control group and make Riley's exchange tax-free with a $90,000 substituted basis. But Dana's $30,000 is only 6% of the $500,000 value of the stock she already owned, short of the IRS's 10% guideline, and she transferred it mainly to qualify Riley's exchange. Her shares do not count toward control.\n\n**$160,000; $90,000.** The gain is right, but the basis is not. Stock received in a taxable exchange takes a basis equal to its FMV, $250,000. A substituted basis belongs only to a tax-free §351 exchange.\n\n**$160,000; $250,000.** This is the answer. Riley owns 50 of 100 + 50 + 6 = 156 shares, about 32%, so §351 does not apply. He recognizes $250,000 - $90,000 = $160,000 of gain and takes an FMV basis of $250,000 in his shares.\n\n**$250,000; $250,000.** This taxes the full value of the stock Riley receives. His gain is the amount realized, $250,000, less his $90,000 basis in the equipment.",
+      "followups": [
+        "How much cash would Dana have needed to transfer?",
+        "How does an existing shareholder join the control group?",
+        "Does §351 apply only to newly formed corporations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00506.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how §351 works when a new investor joins an existing corporation, and when an existing shareholder's transfer counts.\n\nSection 351 applies to any transfer of property to a corporation for its stock, new corporation or old, if the transferors as a group own at least 80% of the stock immediately afterward. The catch for an existing corporation is that the old shareholders' shares count toward control only if those shareholders are transferors in the same exchange. A newcomer who ends up with less than 80%, with no one else transferring property, is taxed as if he sold his property.\n\nAn existing shareholder can join the control group by transferring property too, but a token transfer does not count. Stock issued for property of relatively small value, compared with the stock the shareholder already owns, is not treated as issued for property when the main purpose is to qualify someone else's exchange. Under the IRS's ruling guidelines, property worth at least 10% of the shareholder's existing stock is not of relatively small value.\n\n| Test | Panda Industries |\n|---|---|\n| Dana's transfer | $30,000 |\n| 10% of Dana's existing $500,000 of stock | $50,000 |\n| Dana a transferor? | No: $30,000 is less than $50,000 |\n| Riley's share of the 156 shares outstanding | 50 / 156, about 32% |\n| Control? | No |\n\nWithout control, Riley's exchange is a taxable one: $250,000 - $90,000 = $160,000 of gain and a $250,000 FMV basis in his stock. See [Transfers to an Existing Corporation](/tcp/entity-tax-planning/formation-and-liquidation#transfers-to-an-existing-corporation).",
+      "followups": [
+        "Why don't Dana's old shares count toward control?",
+        "What if Dana's stock were worth only $250,000?",
+        "How would a partnership admit Riley instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00506.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Count the shares after the exchange.** 100 + 50 + 6 = 156.\n2. **Decide whether Dana is a transferor.** The guideline is 10% of the value of her existing stock: 10% × $500,000 = $50,000. She transferred $30,000, mainly to qualify Riley, so she is not a transferor, and her 106 shares do not count toward control.\n3. **Test Riley alone.** 50 / 156 = about 32%, far short of 80%. §351 does not apply.\n4. **Find Riley's gain.** $250,000 FMV received - $90,000 basis = $160,000.\n5. **Find Riley's basis.** In a taxable exchange, the stock takes its FMV: $250,000.\n\nAnswer: $160,000; $250,000.\n\nOn the exam, when a newcomer joins an existing corporation, ask whether any old shareholder also transferred property, then compare that transfer with 10% of the value of the stock that shareholder already owned.",
+      "followups": [
+        "What would Riley's basis be if §351 applied?",
+        "What if Dana had transferred $60,000 for 12 shares?",
+        "What if Riley had received some cash as well?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00506.mcq-explain-choices": 2,
+    "MCQ-TCP-00506.mcq-concept": 2,
+    "MCQ-TCP-00506.mcq-steps": 2
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00830",
+  "hash": "16faf5b949ca",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00830.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is storing data only where the contract allows. A cloud provider must handle customer data lawfully, storing and processing it only where and how the contract and the law allow, and Polar's contract limits its data to data centers in the European Union.\n\n**Keeping the service available as its SLA promises.** The service met every availability target, so this duty was met. Backups do support availability, which may make this choice tempting, but where the provider stores those backups is a question of data handling, not uptime.\n\n**Storing data only where the contract allows.** This is the answer. Polar's contract, which Polar negotiated as part of its GDPR compliance, requires storage and processing in the European Union. Copying Polar's backups to a U.S. data center breaks that term, whatever the reason and even though no outsider reached the data. Backups are still Polar's data.\n\n**Notifying customers promptly of security incidents.** Prompt notice of incidents and outages is a provider duty, but nothing in the facts describes an attack or outage the provider failed to report. The problem is where the data went.\n\n**Giving customers assurance through SOC reports.** Providers give assurance over their controls through SOC reports and other certifications. Nothing in the facts concerns the provider's reports.\n\nThe facts that the service stayed available and no outsider reached the data are there to rule out the other duties. Polar's part is to make sure the contract assigns these duties clearly and to monitor that the provider meets them.",
+      "followups": [
+        "What should the provider do with Polar's data at exit?",
+        "Who monitors whether the provider meets its contract?",
+        "Why does data location matter under laws like the GDPR?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00830.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cloud service provider's own responsibilities. The provider's role is to deliver the service it sells on the terms of its contract and service level agreement (SLA). Whatever the service model, its responsibilities usually include:\n\n- **Operating and securing the layers it controls:** always the facilities, hardware, network, and virtualization layer, plus the operating system under PaaS and the application under SaaS.\n- **Keeping the service available** as the SLA promises, with its own redundancy, backups, and disaster recovery, and a controlled change process.\n- **Notifying customers promptly** of security incidents and outages that affect them.\n- **Handling data lawfully:** storing and processing customer data only where and how the contract and the law allow, and returning or deleting it when the contract ends.\n- **Giving customers assurance** over its controls, usually through SOC reports and other certifications.\n\nThe customer's job is to confirm that the contract assigns these duties clearly and to monitor that the provider meets them.\n\nApplied to Polar: the contract, as part of Polar's GDPR compliance, limits storage and processing to the European Union. The provider kept the service available and suffered no breach, but it copied Polar's backups to a U.S. data center. That fails the duty to handle data lawfully, because the data went somewhere the contract does not allow. Polar's monitoring of the provider is what should catch a lapse like this.\n\nSee [Role and Responsibilities of the Cloud Service Provider](/isc/information-systems/it-infrastructure#role-and-responsibilities-of-the-cloud-service-provider).",
+      "followups": [
+        "Which layers does the provider secure under PaaS?",
+        "How should Polar's contract handle the end of service?",
+        "Which governance question covers data location?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00830.mcq-explain-choices": 1,
+    "MCQ-ISC-00830.mcq-concept": 1
+  }
+}

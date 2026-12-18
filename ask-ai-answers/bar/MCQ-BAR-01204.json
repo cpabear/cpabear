@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01204",
+  "hash": "3b1a5507ec1c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01204.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000; $9,000. The general fund's purchase method charges the whole payment as an expenditure when it is made, while the government-wide statements, on the accrual basis, expense only the three months of coverage that expired in Year 2.\n\n**$9,000; $9,000.** The expense is right, but the expenditure follows the consumption method, which would charge only the expired portion and carry the rest as a prepaid asset. Polar uses the purchase method and does not report prepaid items, so the full payment is an expenditure of the period in which it is made.\n\n**$36,000; $9,000.** This is the answer. The fund reports the $36,000 paid on October 1. Government-wide, October through December is three months of a 12-month policy: $36,000 × 3/12 = $9,000 of insurance expense. The other $36,000 × 9/12 = $27,000 is prepaid insurance, an asset of governmental activities at December 31.\n\n**$36,000; $27,000.** The expense amount is the unexpired portion, the nine months of coverage that fall in Year 3. That $27,000 is the prepaid asset at year-end, not the cost of Year 2.\n\n**$36,000; $36,000.** This carries the fund's purchase method into the government-wide statements. The accrual basis always allocates the cost of a policy to the periods it covers, whatever method the fund uses.\n\nWhen the fund's expenditures are converted to government-wide expenses, the $27,000 difference is removed from expenditures and reported as prepaid insurance.",
+      "followups": [
+        "What would the consumption method report as expenditures here?",
+        "Why may prepaid items be left off the fund's balance sheet?",
+        "What happens to the $27,000 prepaid asset in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01204.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a prepaid item is reported under the purchase method, and how that differs from the accrual basis.\n\nA governmental fund may use the purchase method or the consumption method for both supplies and prepaid items. The purchase method charges the payment to expenditures when it is made. For supplies inventory, significant amounts must still be put on the balance sheet at year-end. **Prepaid items need not be**: payments for insurance and similar services that extend over more than one period may be reported as expenditures of the period paid, with no asset carried forward. Under the consumption method, the unexpired portion is a prepaid asset, and only the expired portion is an expenditure.\n\nThe government-wide statements use the accrual basis, which always spreads the cost over the periods covered. For Polar's $36,000 policy, paid October 1:\n\n| | Purchase method (Polar's fund) | Consumption method | Government-wide |\n|---|--:|--:|--:|\n| Insurance for Year 2 | $36,000 | $9,000 | $9,000 |\n| Prepaid insurance, December 31 | None | $27,000 | $27,000 |\n\nThree months expired in Year 2: $36,000 × 3/12 = $9,000. Polar's fund reports the whole $36,000 as an expenditure, and governmental activities report $9,000 of expense. See [Prepaid Insurance and Similar Items](/bar/governmental-transactions-and-items/expenditures-and-expenses#prepaid-insurance-and-similar-items).",
+      "followups": [
+        "How is supplies inventory treated differently under the purchase method?",
+        "What entries does the consumption method record for this policy?",
+        "Is any fund balance nonspendable for prepaid items here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01204.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the fund's expenditure.** The general fund uses the purchase method and does not report prepaid items, so the whole payment is a Year 2 expenditure: $36,000.\n2. **Count the months that expired in Year 2.** October 1 to December 31 is 3 months of the 12-month policy.\n3. **Compute the government-wide expense.** $36,000 × 3/12 = $9,000.\n4. **Compute the prepaid asset.** $36,000 - $9,000 = $27,000, which covers January through September of Year 3.\n\nThe answer is $36,000; $9,000.\n\nOn the exam, a \"respectively\" question about a fund and governmental activities asks for two different bases. Answer the fund on modified accrual with its stated method, then the government-wide statements on accrual.",
+      "followups": [
+        "What if the policy had been paid on July 1?",
+        "How much insurance expense will Year 3 report government-wide?",
+        "Does the fund report any expenditure for this policy in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01204.mcq-explain-choices": 1,
+    "MCQ-BAR-01204.mcq-concept": 1,
+    "MCQ-BAR-01204.mcq-steps": 1
+  }
+}

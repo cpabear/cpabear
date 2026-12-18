@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00142",
+  "hash": "71fee73ff7de",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00142.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is timing; extract both sources as of the same cutoff. The CRM extract stops at 6 p.m. but the ERP extract runs to midnight, so orders entered and shipped between the two reach the data set only as shipments. A gap limited to exactly those hours is the signature of a timing difference.\n\n**Duplicate records; merge the customers recorded in both systems.** Duplicate customer records make a customer appear twice under different IDs. They would not make shipments appear without orders, and they would not be limited to orders entered in the evening.\n\n**Format differences; convert both systems' dates to one format.** Dates in different formats must be converted before data is combined, but a format difference would affect every order, not only those entered after 6 p.m.\n\n**Meaning; define \"order\" the same way in both systems.** A difference in what \"order\" means would affect orders at every hour of the day. The mismatch here appears only between the two extract times.\n\n**Timing; extract both sources as of the same cutoff.** This is the answer. Sources extracted at different times do not agree at a given moment. Extracting both as of the same time, or filtering both to the same cutoff timestamp, puts orders and shipments on the same footing, and Grizzly should confirm the parameters each extract used.",
+      "followups": [
+        "What if both extracts ran at midnight?",
+        "How would a cutoff timestamp work in each extract's query?",
+        "Which other integration challenges should Grizzly check for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00142.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **timing** challenge in data integration, and how to tell it from the other challenges by the pattern of the errors.\n\nThe idea: when two systems are extracted at different times, each data set is a snapshot of a different moment. Anything that happens between the two snapshots appears in one and not the other, even though both systems are right.\n\nThe chapter lists five integration challenges. A useful way to tell them apart is to ask which rows each would affect:\n\n| Challenge | Which rows it affects |\n|---|---|\n| Format differences | Every row whose field is stored differently, such as all dates |\n| Duplicate records | Customers or vendors held in both systems |\n| Data quality | Rows with missing values or errors, wherever they fall |\n| Meaning | Every row that uses the differently defined term |\n| Timing | Only activity between the two sources' cutoffs |\n\nGrizzly's mismatch is confined to orders entered between 6 p.m. and midnight, exactly the window between the CRM extract and the ERP extract. Those orders are missing from the CRM data, but their same-evening shipments are in the ERP data, so they show as shipments with no matching order. Nothing else explains a gap tied to those hours. The fix is a common cutoff: extract both sources as of the same time, or filter both to the same cutoff timestamp, and confirm the parameters each extract used. See [Data Integration](/isc/data-management/#data-integration).",
+      "followups": [
+        "What does confirming an extract's parameters involve?",
+        "How would a 6 p.m. cutoff on both extracts work?",
+        "Which challenge would affect every order's date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00142.mcq-explain-choices": 1,
+    "MCQ-ISC-00142.mcq-concept": 1,
+    "MCQ-ISC-00142.mcq-remember": 1
+  }
+}

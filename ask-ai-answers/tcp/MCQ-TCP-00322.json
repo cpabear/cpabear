@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00322",
+  "hash": "d6ba1c7fb979",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00322.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $38,000. Grizzly takes $9,000 into account under the matching rule for the 2025 goods Sun Bear Sporting sold to customers in 2026, and the remaining $9,000 + $20,000 = $29,000 is accelerated immediately before Sun Bear Sporting leaves the group.\n\n**$0.** This keeps all of the profit deferred until Sun Bear Sporting sells the goods. But half of the 2025 goods were sold to customers before June 30, so that profit is matched now. And once Sun Bear Sporting leaves the group, its later sales of the rest will not be on the group's return, so the rest of the profit is accelerated.\n\n**$9,000.** This is only the profit matched with Sun Bear Sporting's sales to customers: half of $18,000. It leaves the profit on goods Sun Bear Sporting still holds deferred, as if it could wait for sales after the buyer has left. The acceleration rule takes that profit into account immediately before it leaves.\n\n**$29,000.** This is only the accelerated profit, $9,000 still deferred on the 2025 goods plus the $20,000 on the 2026 goods. Grizzly also takes $9,000 into account under the matching rule for the 2025 goods Sun Bear Sporting sold between January 1 and June 30.\n\n**$38,000.** This is the answer: $9,000 matched plus $29,000 accelerated. All $38,000 of Grizzly's deferred intercompany profit, the $18,000 from 2025 and the $20,000 from 2026, is taken into account on the group's 2026 return.\n\nThe $20,000 from 2026 sales is easy to miss because none of those goods were resold. That is exactly why it is accelerated: none of it can ever be matched once Sun Bear Sporting is gone.",
+      "followups": [
+        "What if Sun Bear Sporting had resold half the 2026 goods?",
+        "What if Grizzly had sold only 10% of the stock?",
+        "Which member reports the accelerated profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00322.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the matching rule and the acceleration rule in the same year, when the **buying** member leaves the group.\n\nIn plain English, Grizzly's inventory profit has been waiting for Sun Bear Sporting to sell the goods to customers. Some sales happen while Sun Bear Sporting is still a member, and those bring in the matching profit as usual. Then Grizzly sells Sun Bear Sporting. Its later sales of the remaining goods will be on its own separate returns, where they can never be matched with Grizzly's profit, so the rest of the profit comes in immediately before it leaves.\n\nThe rules from the chapter:\n\n1. **Matching.** S's profit on inventory is taken into account as B sells the goods to outsiders.\n2. **Acceleration.** When the matching rule can no longer work, because S or B is leaving the group, S's remaining deferred item is taken into account immediately before the event.\n\n| Source of the profit | Matched | Accelerated |\n|---|---:|---:|\n| 2025 goods sold to customers in 2026: 50% × $18,000 | $9,000 | |\n| 2025 goods still held at June 30 | | $9,000 |\n| 2026 goods, none resold | | 20,000 |\n| Total | $9,000 | $29,000 |\n\nGrizzly takes $9,000 + $29,000 = $38,000 into account on the group's 2026 return. See [The Acceleration Rule](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-acceleration-rule).",
+      "followups": [
+        "How is this different when the seller leaves?",
+        "Would land held by Sun Bear Sporting be accelerated too?",
+        "What if Sun Bear Sporting left on December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00322.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the deferred profit at the start of 2026.** $18,000 on 2025 goods.\n2. **Match the 2026 resales.** Sun Bear Sporting sold half of those goods by June 30: 50% × $18,000 = $9,000 taken into account.\n3. **Add the new deferral.** The 2026 sales produced $20,000 of profit, none resold, so all of it is deferred at first.\n4. **Find the remaining deferred profit at June 30.** $18,000 - $9,000 + $20,000 = $29,000.\n5. **Accelerate.** Sun Bear Sporting leaves the group at the end of June 30, so the $29,000 is taken into account immediately before it leaves.\n6. **Add.** $9,000 + $29,000 = $38,000.\n\nAnswer: $38,000.\n\nWhen the buyer leaves, every dollar of deferred profit on goods it holds comes in. A quick check: the total equals all deferred profit, old and new, $18,000 + $20,000 = $38,000.",
+      "followups": [
+        "What if Sun Bear Sporting had resold all the 2025 goods?",
+        "What if the 2026 profit had been a $20,000 loss?",
+        "What is Grizzly's matched amount if it sold no stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00322.mcq-explain-choices": 1,
+    "MCQ-TCP-00322.mcq-concept": 1,
+    "MCQ-TCP-00322.mcq-steps": 1
+  }
+}

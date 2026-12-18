@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00566",
+  "hash": "527cb0d4e9b3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00566.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Grizzly elected straight-line attribution, but cumulative cost at any date must at least equal the value of the RSUs vested by then. That floor sets cumulative cost at $120,000 at the end of Year 1 and $180,000 at the end of Year 2, so Year 2 cost is $180,000 - $120,000 = $60,000.\n\n**$40,000.** This applies the floor in Year 1 but not in Year 2: straight-line cumulative cost of $240,000 × 2/3 = $160,000, less the $120,000 recognized in Year 1. By the end of Year 2, three quarters of the award, $180,000, has vested, and cumulative cost must at least equal it.\n\n**$50,000.** This is Year 2 cost under graded attribution: the second tranche ($60,000 over 2 years, $30,000) plus the third ($60,000 over 3 years, $20,000). Grizzly elected straight-line attribution, subject to the vested-amount floor.\n\n**$60,000.** This is the answer. Cumulative cost must be at least the $180,000 vested by the end of Year 2, which exceeds straight-line's $160,000, and $120,000 was recognized in Year 1.\n\n**$80,000.** This is plain straight-line cost, $240,000 / 3 = $80,000, with no floor. Because half the RSUs vest in Year 1, the floor raised Year 1 cost to $120,000 and lifts cumulative cost to $180,000 by the end of Year 2.",
+      "followups": [
+        "How much cost is left for Year 3?",
+        "What if the RSUs vested a third each year?",
+        "When must graded attribution be used instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00566.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests straight-line attribution for a graded-vesting award, and the floor that comes with it.\n\nThe idea: when an award vests in pieces, the entity may elect to spread its whole cost evenly over the total service period instead of treating each tranche separately. But it may not recognize less cost than the part of the award that has already vested. A vested RSU is earned outright, so its cost cannot still be waiting in the future.\n\nThe rule: under the straight-line election, which is available only for awards with service conditions alone, cumulative cost at each date is the **greater** of straight-line cumulative cost and the grant-date value of the tranches vested.\n\nGrizzly's total cost is 8,000 × $30 = $240,000. Half vests at the end of Year 1, a quarter at the end of Year 2, and a quarter at the end of Year 3:\n\n| | Year 1 | Year 2 | Year 3 |\n|---|--:|--:|--:|\n| Straight-line cumulative | $80,000 | $160,000 | $240,000 |\n| Value vested, cumulative | 120,000 | 180,000 | 240,000 |\n| Cumulative cost (greater) | 120,000 | 180,000 | 240,000 |\n| Cost for the year | $120,000 | $60,000 | $60,000 |\n\nThe heavy first tranche makes the floor bind in both Years 1 and 2. Year 2 cost is $60,000. See [Graded Vesting](/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting).",
+      "followups": [
+        "Why must cumulative cost cover the vested tranches?",
+        "How would graded attribution spread this award?",
+        "Does the floor ever bind when tranches are equal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00566.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure total cost.** 8,000 × $30 = $240,000.\n2. **Value each tranche.** Half: $120,000, vesting end of Year 1. A quarter: $60,000, end of Year 2. A quarter: $60,000, end of Year 3.\n3. **Year 1.** Straight-line: $240,000 × 1/3 = $80,000. Vested: $120,000. Take the greater: $120,000.\n4. **Year 2 cumulative.** Straight-line: $240,000 × 2/3 = $160,000. Vested: $120,000 + $60,000 = $180,000. Take the greater: $180,000.\n5. **Year 2 cost.** $180,000 - $120,000 = $60,000.\n6. **Check Year 3.** $240,000 - $180,000 = $60,000, and the total is $120,000 + $60,000 + $60,000 = $240,000.\n\nThe answer is $60,000.\n\nOn the exam, under straight-line with graded vesting, test the floor at every year-end, not just the first. Compare cumulative amounts, then subtract.",
+      "followups": [
+        "What would Year 1 cost be under graded attribution?",
+        "What if Grizzly expected some forfeitures?",
+        "How would a performance condition change the method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00566.mcq-explain-choices": 1,
+    "MCQ-BAR-00566.mcq-concept": 1,
+    "MCQ-BAR-00566.mcq-steps": 1
+  }
+}

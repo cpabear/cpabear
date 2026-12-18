@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00300",
+  "hash": "753885cb1374",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00300.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,852,347. The cash flows after Year 4 form a growing perpetuity whose first payment is the Year 5 cash flow, $200,000 × 1.04 = $208,000. Its value at the end of Year 4 is $208,000 ÷ (0.12 - 0.04) = $2,600,000, worth $2,600,000 × 0.635518 = $1,652,347 today. Adding the $1,200,000 for Years 1 to 4 gives $2,852,347.\n\n**$2,301,565.** This divides the Year 5 cash flow by the 12% required return alone: $208,000 ÷ 0.12 = $1,733,333, worth $1,101,565 today, plus $1,200,000. Dividing by r alone values a level perpetuity. These cash flows grow 4% a year, so the denominator is r - g = 8%.\n\n**$2,675,310.** This discounts the terminal value for five periods: $2,600,000 × 0.567427 = $1,475,310, plus $1,200,000. The growing perpetuity formula gives a value one period before its first payment. The first payment is in Year 5, so the $2,600,000 is a Year 4 value and needs only four periods of discounting.\n\n**$2,788,795.** This puts the Year 4 cash flow in the numerator: $200,000 ÷ 0.08 = $2,500,000, worth $1,588,795 today, plus $1,200,000. The formula uses the next period's cash flow, so the $200,000 must first grow one year to $208,000.\n\n**$2,852,347.** This is the answer, with the right numerator ($208,000), the right denominator (8%), and the right timing (four periods).\n\nThe 6% after-tax cost of debt is there to distract. Kodiak discounts the business's cash flows at its 12% required return.",
+      "followups": [
+        "What if the growth rate were 12% or higher?",
+        "Why is the terminal value so large a share of the total?",
+        "How would a 5% growth rate change the value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00300.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **terminal value** of a forecast: how to value cash flows that go on growing after the years forecast one by one.\n\nAnalysts forecast a business year by year for a few years, then assume the cash flow grows at a steady rate forever. That tail is a growing perpetuity, valued with:\n\n$$PV = \\frac{PMT_1}{r - g}$$\n\nThe formula works only when r is greater than g. Two timing points trip people up:\n\n- **The numerator is the next payment.** It is the first cash flow the perpetuity covers, not the one just received. Kodiak's tail starts in Year 5, so the numerator is $200,000 × 1.04 = $208,000.\n- **The result sits one period before that payment.** The formula values the Year 5 onward flows as of the end of Year 4, so the terminal value is discounted four periods, like any other Year 4 amount.\n\nApplied to Kodiak:\n\n| Piece | Computation | Value today |\n|---|---|---:|\n| Years 1 to 4 | Given | $1,200,000 |\n| Year 5 on | $208,000 ÷ 0.08 = $2,600,000 at the end of Year 4; × 0.635518 | 1,652,347 |\n| Business | | $2,852,347 |\n\nMore than half the value comes from the years after the forecast, which is why the growth rate and the timing deserve care. The answer is $2,852,347. See [Perpetuities](/bar/business-analysis-prospective/investment-alternatives#perpetuities).",
+      "followups": [
+        "Why must the discount rate exceed the growth rate?",
+        "What discount rate belongs on free cash flows here?",
+        "How does a level perpetuity differ from a growing one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00300.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the first cash flow after the forecast.** The Year 4 cash flow grows 4%: $200,000 × 1.04 = $208,000 in Year 5.\n2. **Value the growing perpetuity.** $208,000 ÷ (0.12 - 0.04) = $208,000 ÷ 0.08 = $2,600,000.\n3. **Place it in time.** The formula gives a value one period before its first cash flow: the end of Year 4.\n4. **Discount it to today.** Four periods at 12%: $2,600,000 × 0.635518 = $1,652,347.\n5. **Add the forecast years.** $1,200,000 + $1,652,347 = $2,852,347.\n\nThe answer is $2,852,347.\n\nOn the exam, line up the timing before you pick a factor: a Year 5 first cash flow gives a Year 4 value, so use the four-period factor. The five-period factor in the stem is the trap.",
+      "followups": [
+        "What if the Year 5 cash flow were given directly?",
+        "What if the forecast ran five years instead of four?",
+        "Why is the cost of debt not used here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00300.mcq-explain-choices": 1,
+    "MCQ-BAR-00300.mcq-concept": 1,
+    "MCQ-BAR-00300.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00259",
+  "hash": "443208310afb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00259.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. After an impairment, the asset's fair value becomes its new cost basis, depreciated over its remaining useful life, and the loss is never reversed.\n\nFirst, the impairment at December 31, Year 2. Annual depreciation was $900,000 / 6 = $150,000, so the carrying amount was $900,000 - $300,000 = $600,000. Undiscounted cash flows of $520,000 are less than $600,000, so the equipment is impaired and written down to its $480,000 fair value, a $120,000 loss.\n\n**$80,000.** This spreads the new $480,000 basis over the original six-year life: $480,000 / 6. After an impairment, the new basis is depreciated over the remaining useful life, which is four years.\n\n**$110,000.** This writes the equipment down to fair value less costs to sell, $480,000 - $40,000 = $440,000, then divides by four. Costs to sell are deducted only for assets held for sale. Polar is keeping this equipment, so it is written down to fair value.\n\n**$120,000.** This is the answer: $480,000 / 4 = $120,000 a year.\n\n**$150,000.** This keeps depreciating the $600,000 carrying amount, $600,000 / 4, as if there were no impairment, or as if the Year 3 recovery undid it. An impairment loss on an asset held for use is never reversed under U.S. GAAP.\n\nThe Year 3 recovery in fair value to $500,000 is there to distract. The new cost basis stays at $480,000.",
+      "followups": [
+        "What journal entry records the Year 2 impairment?",
+        "What is the equipment's carrying amount at December 31, Year 3?",
+        "What if the equipment had been held for sale instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00259.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how to **measure an impairment** of an asset held for use, and how to **depreciate after** one.\n\n**Measuring the impairment.** The test has two steps. First, recoverability: compare the carrying amount with undiscounted expected future cash flows. Second, measurement: if the asset fails, write it down to fair value. Polar's equipment had a carrying amount of $900,000 - ($150,000 × 2) = $600,000 at December 31, Year 2. Cash flows of $520,000 fall short, so it is written down to its $480,000 fair value, a $120,000 loss. Costs to sell do not enter, because Polar is keeping the equipment.\n\n**After the impairment.** The written-down carrying amount becomes the asset's **new cost basis**, and depreciation continues over the **remaining** useful life. For assets held for use, impairment losses are **never reversed** under U.S. GAAP, even if fair value later recovers.\n\n| Item | Amount |\n|---|---:|\n| New cost basis, December 31, Year 2 | $480,000 |\n| Remaining useful life | 4 years |\n| Year 3 depreciation | $120,000 |\n\nThe rise in fair value to $500,000 during Year 3 changes nothing. Year 3 depreciation is $120,000. See [Impairment of Assets Held for Use](/far/assets/property-plant-and-equipment#impairment-of-assets-held-for-use).",
+      "followups": [
+        "How would a held-for-sale asset treat the recovery?",
+        "What triggering events call for an impairment test?",
+        "What if fair value had fallen further in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00259.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount at December 31, Year 2.** $900,000 / 6 = $150,000 a year; two years is $300,000; $900,000 - $300,000 = $600,000.\n2. **Test recoverability.** $520,000 of undiscounted cash flows is less than $600,000, so the equipment is impaired.\n3. **Write it down to fair value.** It is held for use, so fair value, not fair value less costs to sell: $480,000. The loss is $600,000 - $480,000 = $120,000.\n4. **Find the remaining life.** Six years less the two used: four years.\n5. **Depreciate the new basis.** $480,000 / 4 = $120,000.\n6. **Ignore the recovery.** The Year 3 rise in fair value to $500,000 is not recognized.\n\nThe answer is $120,000.\n\nAfter an impairment, treat the fair value as a fresh cost and divide by the years left, never by the original life.",
+      "followups": [
+        "What if fair value had been $400,000?",
+        "What if undiscounted cash flows had been $650,000?",
+        "Why are costs to sell left out here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00259.mcq-explain-choices": 1,
+    "MCQ-FAR-00259.mcq-concept": 1,
+    "MCQ-FAR-00259.mcq-steps": 1
+  }
+}

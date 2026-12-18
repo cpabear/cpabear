@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00140",
+  "hash": "cb373c9065de",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00140.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $62,000. AOCI rolls forward from $50,000: add the holding gain net of tax, subtract the reclassification net of tax, and subtract the translation loss.\n\n**$12,000.** This is Polar's OCI for Year 2 alone: $30,000 - $9,000 - $9,000. The balance sheet reports the accumulated balance, which starts from the $50,000 at January 1.\n\n**$32,000.** This leaves out the holding gain on the AFS securities, as if it went to net income: $50,000 - $9,000 - $9,000. That is the treatment for trading securities; unrealized gains on AFS debt securities go to OCI.\n\n**$59,000.** This subtracts the reclassification before tax while adding the holding gain net of tax: $50,000 + $30,000 - $12,000 - $9,000. The reclassification comes out net of tax too: $12,000 × 75% = $9,000.\n\n**$62,000.** This is the answer: $50,000 + ($40,000 × 75%) - ($12,000 × 75%) - $9,000 = $50,000 + $30,000 - $9,000 - $9,000 = $62,000.\n\nPolar's $210,000 of net income is there to distract: it goes to retained earnings, not AOCI. The translation loss is already net of tax, so it is not taxed again.",
+      "followups": [
+        "Why is the reclassified gain removed from AOCI?",
+        "What is Polar's comprehensive income for Year 2?",
+        "How does the AOCI column tie to the other statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00140.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the AOCI column of the statement of changes in stockholders' equity. AOCI is a running balance: it starts where last year ended, adds each period's OCI by type, and subtracts amounts reclassified into net income, all net of tax.\n\n| AOCI rollforward | Amount |\n|---|---:|\n| Beginning AOCI | $50,000 |\n| Unrealized holding gain on AFS debt securities ($40,000 × 75%) | 30,000 |\n| Reclassification of realized gain to net income ($12,000 × 75%) | (9,000) |\n| Foreign currency translation loss, net of tax | (9,000) |\n| Ending AOCI | $62,000 |\n\nThe reclassification is the line that keeps the realized gain from being counted twice. The $12,000 gain was in OCI when it arose; once the securities were sold, it was counted in net income, so it leaves AOCI in the same year. It leaves net of tax, the same way it went in.\n\nNet income of $210,000 flows to the retained earnings column, not here. The two columns tie to the statement of comprehensive income separately: net income to retained earnings, and the year's OCI, $30,000 - $9,000 - $9,000 = $12,000, to AOCI.\n\nThat is why AOCI is $62,000. See [The AOCI Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#the-aoci-column).",
+      "followups": [
+        "What if the translation loss were given before tax?",
+        "Where does the $12,000 realized gain appear?",
+        "Does the AOCI column ever feed retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00140.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning AOCI.** $50,000.\n2. **Put each item on the same basis.** The rollforward is net of tax. Holding gain: $40,000 × 75% = $30,000. Reclassification: $12,000 × 75% = $9,000. The translation loss is already net of tax: $9,000.\n3. **Add the holding gain.** $50,000 + $30,000 = $80,000.\n4. **Subtract the reclassification.** The gain moved into net income: $80,000 - $9,000 = $71,000.\n5. **Subtract the translation loss.** $71,000 - $9,000 = $62,000.\n6. **Leave out net income.** The $210,000 goes to retained earnings.\n\nPolar reports AOCI of $62,000.\n\nOn the exam, convert every OCI item to net of tax before rolling the balance forward, and watch for items the question already gives net of tax.",
+      "followups": [
+        "What if the tax rate were 30%?",
+        "How would the reclassification appear before tax?",
+        "What if Polar had sold no AFS securities in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00140.mcq-explain-choices": 1,
+    "MCQ-FAR-00140.mcq-concept": 1,
+    "MCQ-FAR-00140.mcq-steps": 1
+  }
+}

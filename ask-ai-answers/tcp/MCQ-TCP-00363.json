@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00363",
+  "hash": "139b4b383c9e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00363.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,600. The organization costs are the legal, accounting, and filing fees, $30,000 + $7,000 + $4,000 = $41,000. The broker's commissions are syndication costs, which are never deducted.\n\n**$1,100.** This counts the $25,000 of commissions as organization costs, so the total becomes $66,000. That is $16,000 over $50,000, which wipes out the $5,000 immediate deduction, and the amortization is $66,000 × 3 / 180 = $1,100. Commissions for selling interests are syndication costs: neither deducted nor amortized.\n\n**$5,000.** This takes the immediate deduction and stops. The other $41,000 - $5,000 = $36,000 is amortized over 180 months, and amortization starts with the month Grizzly begins business, October 2026.\n\n**$5,600.** This is the answer. The $41,000 of organization costs does not exceed $50,000, so the full $5,000 is deductible in 2026. The remaining $36,000 is amortized over 180 months from October: $36,000 × 3 / 180 = $600. Total: $5,000 + $600 = $5,600.\n\n**$7,400.** This amortizes the $36,000 for a full year: $36,000 × 12 / 180 = $2,400, plus $5,000. Grizzly began business on October 1, so 2026 has only October, November, and December.\n\nGrizzly's decision not to capitalize matters: a partnership is treated as electing the deduction and amortization unless it chooses on a timely return to capitalize instead.",
+      "followups": [
+        "What if the organization costs had been $53,000?",
+        "Is a registration fee an organization or syndication cost?",
+        "How much would Grizzly amortize each later year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00363.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests §709, which treats the two kinds of start-up cost a new partnership pays differently.\n\n**Organization costs** create the partnership: legal fees for drafting the partnership agreement, accounting fees for setting up its books, and state filing fees. **Syndication costs** raise its capital by selling interests: brokers' commissions, registration fees, and printing an offering memorandum.\n\nThe rules:\n\n| Cost | Treatment |\n|---|---|\n| Organization costs | Deduct up to $5,000 in the year business begins, reduced dollar for dollar by the amount the total exceeds $50,000; amortize the rest over 180 months, starting with the month business begins |\n| Syndication costs | Neither deducted nor amortized |\n\nThe deduction and amortization apply automatically unless the partnership elects on a timely return to capitalize the costs.\n\n| Grizzly's 2026 deduction | Amount |\n|---|---:|\n| Organization costs: $30,000 + $7,000 + $4,000 | $41,000 |\n| Immediate deduction (total under $50,000) | $5,000 |\n| Amortization: ($41,000 - $5,000) × 3 / 180 | 600 |\n| Total 2026 deduction | $5,600 |\n| Broker's commissions (syndication) | Never deducted |\n\nThe answer is $5,600. See [Organization and Syndication Costs](/tcp/entity-tax-compliance/partnerships#organization-and-syndication-costs).",
+      "followups": [
+        "Why are syndication costs never deducted?",
+        "When does the $5,000 deduction disappear entirely?",
+        "What does electing to capitalize do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00363.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** Organization: legal fees $30,000, accounting fees $7,000, filing fees $4,000. Syndication: the $25,000 of broker's commissions.\n2. **Total the organization costs.** $30,000 + $7,000 + $4,000 = $41,000.\n3. **Find the immediate deduction.** The total does not exceed $50,000, so there is no phase-down: $5,000.\n4. **Find the amount to amortize.** $41,000 - $5,000 = $36,000.\n5. **Count the months in 2026.** Grizzly began business on October 1, so October through December: 3 months.\n6. **Compute the amortization.** $36,000 × 3 / 180 = $600.\n7. **Add the pieces.** $5,000 + $600 = $5,600. The commissions add nothing.\n\nAnswer: $5,600.\n\nSort the costs into the two kinds before any arithmetic. Every wrong choice here comes from a sorting or month-counting slip, not from the formula.",
+      "followups": [
+        "What if Grizzly began business on July 1?",
+        "What would Grizzly deduct in 2027?",
+        "What if the legal fees had been $45,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00363.mcq-explain-choices": 1,
+    "MCQ-TCP-00363.mcq-concept": 1,
+    "MCQ-TCP-00363.mcq-steps": 1
+  }
+}

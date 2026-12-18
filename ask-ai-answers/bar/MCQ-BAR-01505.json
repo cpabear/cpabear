@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01505",
+  "hash": "b3b0d251fc66",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01505.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. A modification that adds distinct services at less than their standalone selling price is not a separate contract, and when the remaining services are distinct from those already provided, it is accounted for prospectively.\n\n**$54,000.** This uses a cumulative catch-up. Five years of fees total $270,000 + $120,000 = $390,000, or $78,000 a year, so Years 1 and 2 should have carried $156,000 rather than $180,000, and the $24,000 difference comes out of Year 3: $78,000 - $24,000 = $54,000. A catch-up applies only when the remaining services are not distinct from those already transferred, such as more work on one building. Weekly cleaning services are distinct.\n\n**$70,000.** The consideration not yet recognized is $90,000 for Year 3 plus $120,000 for Years 4 and 5, or $210,000, spread evenly over the three remaining years. Grizzly treats the modification as if it ended the old contract and began a new one.\n\n**$78,000.** This averages all five years of consideration, $390,000 ÷ 5, from Year 3 on. That reaches back to the $180,000 already recognized without making the matching catch-up. Under prospective accounting, revenue already recognized stays as it is, and only the consideration still to be recognized is spread forward.\n\n**$90,000.** This keeps Year 3 at the original price, which is right only if the extension is a separate contract. That requires the added services to be priced at their standalone selling price. At $60,000 against an $80,000 standalone selling price, the extension carries a discount, so it is not a separate contract.\n\n| Treatment | When it applies | Year 3 revenue |\n|---|---|---:|\n| Separate contract | Distinct services added at SSP | $90,000 |\n| Prospective | Not at SSP, remaining services distinct | $70,000 |\n| Cumulative catch-up | Remaining services not distinct | $54,000 |",
+      "followups": [
+        "What if the extension were priced at $80,000 a year?",
+        "How would a catch-up work on a construction contract?",
+        "What revenue will Grizzly recognize in Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01505.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to account for a contract modification.\n\nThe idea: when the parties change a contract, the seller has to decide whether the change is a new deal that stands on its own or a renegotiation of the old one. A change priced like a fresh sale is a new contract. A change that carries a discount is a renegotiation, and the discount has to be spread over what is left to deliver.\n\nThe rule: a modification is a separate contract only if it adds distinct goods or services and the added price reflects their standalone selling price. If it is not a separate contract and the remaining goods or services are distinct from those already transferred, the seller treats the change as ending the old contract and starting a new one: the consideration not yet recognized, from the original contract and the modification, is spread over the remaining goods or services. If the remaining goods or services are not distinct, the modification is part of the existing contract, with a cumulative catch-up on the modification date.\n\nApplied to Grizzly: the two added years are priced at $60,000 against an $80,000 standalone selling price, so the extension is not a separate contract. Each week's cleaning is distinct, so the modification is prospective. The $90,000 still to be earned for Year 3 plus the $120,000 for Years 4 and 5 is $210,000, spread over three years at $70,000 a year. The $180,000 already recognized for Years 1 and 2 is not changed.\n\nSee [Contract Modifications](/bar/technical-accounting-assets-and-revenue/revenue-recognition#contract-modifications).",
+      "followups": [
+        "When is a modification a separate contract?",
+        "How does a cumulative catch-up differ from prospective treatment?",
+        "Does paying each year's fee in advance change anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01505.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for a separate contract.** The added services are distinct, but $60,000 a year is below the $80,000 standalone selling price, so the modification is not a separate contract.\n2. **Ask whether the remaining services are distinct.** Weekly cleaning services are distinct from those already provided, so account for the change prospectively.\n3. **Total the consideration not yet recognized.** Year 3 under the original contract, $90,000, plus the extension, 2 × $60,000 = $120,000: $210,000 in all.\n4. **Spread it over the remaining periods.** $210,000 ÷ 3 years = $70,000 a year.\n5. **Leave the past alone.** The $180,000 recognized for Years 1 and 2 stays as it is.\n\nYear 3 revenue is $70,000. On the exam, run the two tests in order: is the addition priced at its standalone selling price, and if not, are the remaining items distinct?",
+      "followups": [
+        "What would Year 3 revenue be under a cumulative catch-up?",
+        "How much revenue does Grizzly recognize in Years 4 and 5?",
+        "What if the extension had been priced at $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01505.mcq-explain-choices": 1,
+    "MCQ-BAR-01505.mcq-concept": 1,
+    "MCQ-BAR-01505.mcq-steps": 1
+  }
+}

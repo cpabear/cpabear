@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01495",
+  "hash": "cbf894e426de",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01495.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a contract exists with a transaction price of $450,000. Grizzly intends from the start to accept less than it invoices, so the shortfall is an implicit price concession: it makes the consideration variable and reduces the transaction price, and Step 1 collectibility is judged on the reduced amount.\n\n**No contract exists, because collecting $600,000 is not probable.** This applies the collectibility test to the invoiced price. The test looks at the amount Grizzly expects to be entitled to after the concession it intends to grant. Bear can and will pay $450,000, so collection of that amount is probable, and the contract exists. A planned concession does not by itself make collection doubtful.\n\n**A contract exists, with revenue of $600,000 and a $150,000 credit loss.** This treats the concession as credit risk. A credit loss covers amounts the seller expects not to collect because the customer may be unable to pay. Grizzly expects to accept less as a business decision to build the relationship, so the $150,000 reduces revenue instead of being reported as an expense.\n\n**A contract exists, with a $600,000 price until Bear asks for a reduction.** This waits for the concession to be granted. Grizzly intends to grant it when it enters into the contract, so the consideration is variable from inception, and the expected concession is estimated and deducted at once.\n\n**A contract exists, with a transaction price of $450,000.** This is the answer. Grizzly recognizes $450,000 of revenue when control of the equipment passes on delivery, and because Bear can pay that amount, no credit loss is expected.",
+      "followups": [
+        "What if Bear could pay only part of the $450,000?",
+        "What business practices signal an implicit price concession?",
+        "How do I tell a concession from a credit loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01495.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests implicit price concessions and how they differ from credit risk. The idea: the price on the invoice is not always the price. If the seller already plans to accept less, the amount it expects to receive, not the invoiced amount, is what it has earned.\n\nThe rule: consideration is variable, even when the contract states a fixed amount, if the seller's customary business practices, published policies, or specific statements lead the customer to expect a concession, or other facts show that the seller intends to offer one when it enters into the contract. The expected concession reduces the transaction price. An amount the seller expects not to collect because the customer may be unable to pay is different: revenue is recognized at the transaction price, and the shortfall is a credit loss under ASC 326, reported as an expense. The Step 1 collectibility test is applied to the price after expected concessions.\n\nGrizzly invoices $600,000 but intends, from the start, to accept $450,000 to enter a new market. That $150,000 is an implicit price concession, so the transaction price is $450,000. Collectibility is judged on $450,000, which Bear can and will pay, so a contract exists. Grizzly recognizes $450,000 of revenue at delivery, and with no doubt about Bear's ability to pay that amount, there is no credit loss.\n\nSee [Implicit Price Concessions](/bar/technical-accounting-assets-and-revenue/revenue-recognition#implicit-price-concessions).",
+      "followups": [
+        "How would a 5% expected credit loss be recorded here?",
+        "Can a price concession make an arrangement fail Step 1?",
+        "What are the other Step 1 contract criteria?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01495.mcq-explain-choices": 1,
+    "MCQ-BAR-01495.mcq-concept": 1
+  }
+}

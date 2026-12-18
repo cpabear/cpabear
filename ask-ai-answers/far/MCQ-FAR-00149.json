@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00149",
+  "hash": "d9180c14cae8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00149.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. Accumulated depreciation rose by $80,000 during the year even though $50,000 was removed for the equipment sold, so the year's depreciation had to cover both: $80,000 + $50,000 = $130,000.\n\n**$30,000.** This subtracts the $50,000 removed on the sale instead of adding it back: $80,000 - $50,000. The sale lowered accumulated depreciation, so depreciation expense had to replace that $50,000 as well as raise the balance by $80,000.\n\n**$80,000.** This is the net change in accumulated depreciation, $500,000 - $420,000. It would be the expense only if nothing had left the account. The equipment sold took $50,000 of accumulated depreciation with it, so the expense is larger than the net change.\n\n**$130,000.** This is the answer. Rolling the account forward: $420,000 beginning balance + $130,000 depreciation - $50,000 removed on the sale = $500,000 ending balance.\n\n**$170,000.** This adds back the equipment's $90,000 cost instead of its accumulated depreciation: $80,000 + $90,000. The $90,000 cost comes out of the equipment account. Only the $50,000 of accumulated depreciation came out of the accumulated depreciation account.\n\nThe $45,000 of proceeds is there to distract. It produces a $5,000 gain ($45,000 - ($90,000 - $50,000)), but neither the cash nor the gain touches accumulated depreciation. The cost column and the land are not needed either.",
+      "followups": [
+        "How would an equipment purchase change this rollforward?",
+        "Where else must the $130,000 appear?",
+        "Why doesn't the $45,000 of proceeds affect the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00149.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the rollforward of accumulated depreciation, the tie between the PP&E note and the income statement.\n\nAccumulated depreciation grows each year by depreciation expense and shrinks when assets leave, because the accumulated depreciation on a sold asset is removed with it. So the account's change for the year is not the year's expense:\n\n| Accumulated depreciation | Amount |\n|---|---:|\n| Balance, January 1, Year 2 | $420,000 |\n| Depreciation expense for Year 2 | ? |\n| Removed on the sale of equipment | (50,000) |\n| Balance, December 31, Year 2 | $500,000 |\n\nSolving for the missing line: $500,000 - $420,000 + $50,000 = $130,000.\n\nThe sale entry shows why the $50,000 leaves the account:\n\n```journal\nDr. Cash[a] 45,000\nDr. Accumulated depreciation[ca] 50,000\nCr. Equipment[a] 90,000\nCr. Gain on sale of equipment[g] 5,000\n```\n\nThe PP&E note discloses depreciation expense for the period, and that $130,000 must match depreciation expense in the income statement and the add-back in the statement of cash flows. When a simulation asks you to correct the note, this is the tie you check. The proceeds and the gain do not affect accumulated depreciation, so they do not change the answer. See [Property, Plant, and Equipment](/far/financial-statement-presentation/notes-to-financial-statements#property-plant-and-equipment).",
+      "followups": [
+        "What else does the PP&E note disclose by asset class?",
+        "How would I roll forward the equipment cost account?",
+        "Why isn't land shown with accumulated depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00149.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Set up the accumulated depreciation rollforward.** Beginning balance + depreciation expense - accumulated depreciation removed on disposals = ending balance.\n2. **Fill in what you know.** Beginning balance $420,000 (given), ending balance $500,000 (from the note), removed on the sale $50,000.\n3. **Solve for depreciation expense.** $500,000 - $420,000 + $50,000 = $130,000.\n4. **Check it.** $420,000 + $130,000 - $50,000 = $500,000.\n5. **Ignore what the account does not use.** The $45,000 of proceeds and the $5,000 gain ($45,000 - ($90,000 - $50,000)) do not touch accumulated depreciation, and the $90,000 cost of the equipment leaves the equipment account, not this one.\n\nThe answer is $130,000, which should also match depreciation expense in the income statement and the add-back in the statement of cash flows.\n\nOn the exam, sketch a T-account whenever a question gives the beginning and ending balances of an account and one movement. The missing number is the other movement.",
+      "followups": [
+        "What if Bear had sold no equipment during Year 2?",
+        "What if the equipment sold had $70,000 of accumulated depreciation?",
+        "Does the gain on sale reduce depreciation expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00149.mcq-explain-choices": 2,
+    "MCQ-FAR-00149.mcq-concept": 2,
+    "MCQ-FAR-00149.mcq-steps": 2
+  }
+}

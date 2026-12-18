@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01660",
+  "hash": "45cfa84d9d45",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01660.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"the cost of public safety that general revenues must cover.\" Net (expense) revenue is a function's expenses less its program revenues, so it measures the burden the function places on taxes and other general revenues.\n\n**Expenses less every revenue dedicated to it.** This would subtract the $2,000,000 sales tax that voters dedicated to public safety, giving ($4,800,000). But all taxes are general revenues, even taxes earmarked for one program. The statement subtracts only program revenues: charges for services and grants and contributions restricted to the function.\n\n**Cash spent beyond fees and grants.** The statement of activities uses the economic resources measurement focus and the full accrual basis. Public safety's $8,500,000 of expenses includes depreciation of its stations and vehicles and costs incurred but not yet paid, so the result is not a cash figure.\n\n**Spending in excess of budget.** Net (expense) revenue has nothing to do with the budget. It compares the function's expenses with the program revenues it brought in, not with the amounts appropriated for it.\n\n**Cost that general revenues must cover.** This is the answer. Public safety's $8,500,000 of expenses less $1,200,000 of charges for services and $500,000 of operating grants leaves $6,800,000. A negative amount like this is typical of governmental activities, which are supported by taxes; a positive amount means a function is self-supporting, as business-type activities usually are.\n\nThe dedicated sales tax shows up lower on the statement, among the general revenues that are added to the functions' total net (expense) revenue to reach the change in net position.",
+      "followups": [
+        "Where does the dedicated sales tax appear on the statement?",
+        "What does a positive net revenue amount mean?",
+        "Which revenues count as program revenues?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01660.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the statement of activities' unusual format is designed to show.\n\nThe idea: a business subtracts all its expenses from all its revenues. The statement of activities instead asks, function by function, how much each program costs the taxpayers. It subtracts the revenues a function brings in on its own from its expenses, and what is left must be paid from general revenues.\n\nThe rule: for each function or program, expenses less program revenues equals net (expense) revenue. Program revenues are charges for services, operating grants and contributions, and capital grants and contributions. Everything else, including every tax, is a general revenue, reported below the functions and added to the total net (expense) revenue to reach the change in net position.\n\nApplied to Bear City: public safety's expenses of $8,500,000 less charges for services of $1,200,000 and operating grants of $500,000 leave a net expense of $6,800,000. That is the part of public safety's cost that taxes and other general revenues must cover. The $2,000,000 sales tax dedicated to public safety does not reduce it, because all taxes are general revenues. It appears with the other general revenues, where it helps cover public safety's net expense and those of the other functions.\n\nSee [Net (Expense) Revenue Format](/bar/governmental-financial-statements/government-wide-financial-statements#net-expense-revenue-format) in the chapter.",
+      "followups": [
+        "What items are reported below general revenues?",
+        "Why is a gasoline tax for roads a general revenue?",
+        "How are unusual or infrequent items presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01660.mcq-explain-choices": 1,
+    "MCQ-BAR-01660.mcq-concept": 1
+  }
+}

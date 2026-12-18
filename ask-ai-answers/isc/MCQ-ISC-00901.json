@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00901",
+  "hash": "40da38879d0b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00901.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the copy kept a removed customer and missed a new one. A count comparison catches missing or extra rows only when they do not offset each other, and it cannot show which customers are in the copy.\n\n**The interface failed and copied no customers at all.** The copy would hold no customers against the CRM's 2,480, so the counts would disagree at once.\n\n**The interface stopped partway and copied 1,900 customers.** The copy would hold 1,900 against 2,480. A count comparison is built to catch exactly this.\n\n**An order refers to a customer who is missing from the copy.** This cannot happen. The foreign key from Orders to the copy refuses any order for a customer who is not in the copy, whoever enters it.\n\n**The copy kept a removed customer and missed a new one.** This is the answer. One customer too many and one too few leave both sides at 2,480. The new customer's orders would be refused, which someone would soon notice, but the removed customer's orders would still be accepted, though the credit department no longer approves that customer.\n\nThe fix is the second half of the reconciliation: compare the customer numbers themselves, not only the record counts, so any customer in one list and not the other is listed.",
+      "followups": [
+        "Why can't Orders refer to the CRM's table directly?",
+        "How would I test orders if no copy were kept?",
+        "Why does the copy become the weak point?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00901.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how referential integrity is applied when a relationship crosses two systems.\n\nA foreign key works only inside one database: it can refer to a table the same database holds, not to a table in another system. So when customers live in a CRM and orders in an order system, the usual design copies the customer list into the order system through an interface, often nightly, and declares the foreign key to the copy.\n\nThe copy then becomes the weak point, so the control has two parts. The foreign key keeps every order pointing to a customer in the copy. A regular reconciliation of the copy to the CRM, comparing record counts and the customer numbers themselves, shows that the copy is complete and current.\n\nApplied to Grizzly: the foreign key does its job, so no order can name a customer missing from the copy. But a reconciliation of counts alone is blind to offsetting errors. If the copy still holds a customer the CRM has removed and lacks one the CRM has added, both sides show 2,480. Orders for the removed customer keep being accepted, outside the credit department's approval. Comparing the customer numbers would list both differences.\n\nSee [Links Between Databases](/isc/data-management/relational-databases#links-between-databases).",
+      "followups": [
+        "How is an orphan check run across two systems?",
+        "What if the order system kept no copy at all?",
+        "Why can't a foreign key refer to another database?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00901.mcq-explain-choices": 1,
+    "MCQ-ISC-00901.mcq-concept": 1
+  }
+}

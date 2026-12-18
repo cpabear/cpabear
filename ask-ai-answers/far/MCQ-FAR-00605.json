@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00605",
+  "hash": "117fd95ae727",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00605.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $760,000. Charging the land to repairs expense understated Year 2 income, so the prior period adjustment increases opening retained earnings, net of tax.\n\n**$640,000.** This subtracts the $60,000 after-tax correction: $700,000 - $60,000. The direction is backward. Expensing a cost that should have been capitalized understates income, so retained earnings is too low and the correction raises it.\n\n**$700,000.** This leaves opening retained earnings as previously reported, as if the correction could run through Year 3 income. An error in prior-period statements is corrected by a prior period adjustment to opening retained earnings, never through current income.\n\n**$760,000.** This is the answer. The $80,000 expense understated Year 2 pretax income by $80,000. Kodiak also deducted it on its Year 2 return, which it will amend, so it now owes $80,000 × 25% = $20,000 of tax. The after-tax effect is $80,000 - $20,000 = $60,000, and restated retained earnings at January 1, Year 3, is $700,000 + $60,000 = $760,000.\n\n**$780,000.** This adds the full $80,000 before tax. The correction also creates $20,000 of income taxes payable, so the prior period adjustment is net of tax.\n\nThe Year 3 net income of $150,000 and dividends of $40,000 are there to distract. They come after January 1, Year 3, and carry the restated balance forward to $760,000 + $150,000 - $40,000 = $870,000 at December 31, Year 3.\n\n```journal\nJan 1, Year 3\nDr. Land[a] 80,000\nCr. Income taxes payable[l] 20,000\nCr. Retained earnings[e] 60,000\n```",
+      "followups": [
+        "Why is no depreciation involved in this correction?",
+        "What if Kodiak had not deducted the cost for taxes?",
+        "How would comparative statements show this error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00605.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an error in previously issued statements is corrected.\n\nAn error comes from a mathematical mistake, a misapplication of GAAP, or the oversight or misuse of facts that existed when the statements were prepared. Charging the cost of land to repairs expense misapplies GAAP: land is an asset.\n\nA material error is corrected by restatement. The cumulative effect on periods before the earliest one presented is a **prior period adjustment** to that period's beginning retained earnings, net of tax. The correction never runs through current-year income, because the income belonged to an earlier year.\n\nKodiak presents only Year 3, so the adjustment goes to January 1, Year 3:\n\n| Item | Amount |\n|---|--:|\n| Year 2 pretax income understated by the expensed land | $80,000 |\n| Tax Kodiak owes on amending its return ($80,000 × 25%) | (20,000) |\n| Retained earnings at January 1, Year 3, understated | $60,000 |\n\nThe statement of retained earnings shows the correction as an adjustment to the beginning balance:\n\n| Line | Amount |\n|---|--:|\n| Beginning retained earnings, as previously reported | $700,000 |\n| Prior period adjustment, net of tax | 60,000 |\n| Beginning retained earnings, as restated | 760,000 |\n| Net income | 150,000 |\n| Dividends | (40,000) |\n| Ending retained earnings | $870,000 |\n\nThe restated opening balance, $760,000, is the answer. See [Error Corrections](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections).",
+      "followups": [
+        "Why can't the correction go through Year 3 income?",
+        "What disclosures does an error correction require?",
+        "Is moving from the cash basis to GAAP also an error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00605.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the effect on prior income.** The $80,000 land cost was charged to Year 2 repairs expense, so Year 2 pretax income was understated by $80,000.\n2. **Find the tax effect.** The expense was also deducted on the Year 2 return, which Kodiak will amend. It now owes $80,000 × 25% = $20,000 more tax.\n3. **Compute the after-tax correction.** $80,000 - $20,000 = $60,000, or $80,000 × 75%.\n4. **Set the direction.** Income was understated, so retained earnings is understated, and the correction adds to it.\n5. **Restate opening retained earnings.** $700,000 + $60,000 = $760,000.\n6. **Set aside the Year 3 activity.** The $150,000 of net income and $40,000 of dividends come after January 1, Year 3. They lead to ending retained earnings of $760,000 + $150,000 - $40,000 = $870,000, which the question does not ask for.\n\nOn the exam, decide which way the error ran before you compute: an expensed asset understates income, and an unrecorded expense overstates it.",
+      "followups": [
+        "What journal entry corrects the error?",
+        "How would the answer change at a 21% tax rate?",
+        "Does the correction change Year 3 net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00605.mcq-explain-choices": 1,
+    "MCQ-FAR-00605.mcq-concept": 1,
+    "MCQ-FAR-00605.mcq-steps": 1
+  }
+}

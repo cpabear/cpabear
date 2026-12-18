@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00156",
+  "hash": "88a41df4bf5d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00156.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. Only tuition paid to the school and medical care paid to the provider are left out of gifts; the room and board and the check are ordinary gifts.\n\n**$0.** This excludes every payment. The exclusion covers only tuition paid directly to an educational institution and medical expenses paid directly to a provider. The room and board and the $25,000 check fall outside it.\n\n**$6,000.** This excludes the room and board as if it were tuition, leaving only the check: $25,000 - $19,000. The tuition exclusion covers tuition alone, not books, room, or board, even when the payment goes straight to the university.\n\n**$11,000.** This excludes the check because the grandson spent it on school costs, leaving only the room and board: $30,000 - $19,000. The exclusion requires payment directly to the school, and only for tuition. A check to the student is a gift, whatever he buys with it.\n\n**$36,000.** This is the answer. The $40,000 of tuition and the $30,000 hospital payment are not gifts. The $30,000 of room and board and the $25,000 check are gifts to the grandson, $55,000 in all, and his one $19,000 exclusion leaves $55,000 - $19,000 = $36,000.",
+      "followups": [
+        "What if Sam paid the bookstore directly for the textbooks?",
+        "Does the hospital payment use the grandson's annual exclusion?",
+        "Must Sam file Form 709 for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00156.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exclusion for tuition and medical payments (§2503(e)). Paying someone's tuition directly to a school, or medical bills directly to a provider, is not a gift at all. These payments are unlimited and do not use the annual exclusion.\n\nThe exclusion is narrow in two ways:\n\n1. **Direct payment.** The money must go to the school or the provider. A check to the student or patient is an ordinary gift, even if it pays the bill.\n2. **Tuition only.** For education, it covers tuition, not books, room, or board, even when those are paid to the school.\n\n| Payment | Treatment | Gift |\n|---|---|---:|\n| $40,000 of tuition, paid to the university | Not a gift | $0 |\n| $30,000 of room and board, paid to the university | Not tuition | 30,000 |\n| $30,000 for surgery, paid to the hospital | Not a gift | 0 |\n| $25,000 check to the grandson | Not a direct payment | 25,000 |\n| Gifts to the grandson | | $55,000 |\n| Less one annual exclusion | | (19,000) |\n| Taxable gifts | | $36,000 |\n\nAll the gifts go to one donee, so they share one $19,000 exclusion. The planning lesson is to pay tuition and medical bills straight to the school or provider and keep other support within the annual exclusion. See [Tuition and Medical Payments](/tcp/gift-taxation/#tuition-and-medical-payments).",
+      "followups": [
+        "Are political contributions also free of gift tax?",
+        "How could Sam have avoided any taxable gift?",
+        "Would paying the hospital through the grandson change anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00156.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remove what is not a gift.** Tuition paid directly to the university ($40,000) and surgery paid directly to the hospital ($30,000) are left out entirely.\n2. **List the gifts.** Room and board, $30,000 (not tuition, even though paid to the school), and the $25,000 check (paid to the grandson, not to a school or provider).\n3. **Total the gifts to the grandson.** $30,000 + $25,000 = $55,000.\n4. **Apply one annual exclusion.** One donee, one exclusion: $55,000 - $19,000 = $36,000.\n\nAnswer: $36,000.\n\nOn the exam, ask two questions of every education or medical payment: was it paid straight to the school or provider, and is it tuition or medical care? Only a yes to both keeps it out of gifts.",
+      "followups": [
+        "What if Sam were married and they split gifts?",
+        "How much more could Sam pay the hospital tax-free?",
+        "What if the room and board had been $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00156.mcq-explain-choices": 1,
+    "MCQ-TCP-00156.mcq-concept": 1,
+    "MCQ-TCP-00156.mcq-steps": 1
+  }
+}

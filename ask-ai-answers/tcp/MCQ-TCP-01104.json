@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01104",
+  "hash": "83384419ec67",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01104.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,600. Once recognized built-in gain over the recognition period reaches NUBIG, no more built-in gains tax applies, so Kodiak's 2026 gain is taxed only up to the NUBIG left after 2024.\n\n**$2,100.** This subtracts the $50,000 NOL a second time: 21% × ($60,000 - $50,000). The NOL offset part of the 2024 gain and was used up then. A carryforward can be used only once.\n\n**$12,600.** This is the answer. NUBIG of $260,000 less the $200,000 recognized in 2024 leaves $60,000. The parcel's built-in gain is $90,000, so only $60,000 of it is taxed: 21% × $60,000 = $12,600.\n\n**$18,900.** This taxes the parcel's full $90,000 of built-in gain and skips the NUBIG ceiling, which counts the $200,000 recognized in 2024. Nor does the NOL make room: it reduced the gain taxed in 2024, not the gain counted against the ceiling.\n\n**$21,000.** This taxes the whole $100,000 gain on the parcel. The $10,000 of appreciation after conversion ($150,000 - $140,000) is never built-in gain, and the NUBIG ceiling cuts the rest to $60,000.\n\n| Step | Amount |\n|---|---:|\n| Gain on the sale | $100,000 |\n| Built-in gain at conversion | 90,000 |\n| NUBIG left ($260,000 - $200,000) | 60,000 |\n| Taxable income as if a C corporation | 400,000 |\n| Gain taxed (the smallest) | 60,000 |\n| Tax at 21% | $12,600 |\n\nKodiak has now used all of its NUBIG, so sales in 2027 bear no built-in gains tax even though the recognition period runs through that year.",
+      "followups": [
+        "What if the 2024 gain had been only $150,000?",
+        "Do the shareholders still report the full $100,000 gain?",
+        "Can capital loss carryforwards offset built-in gain too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01104.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the NUBIG ceiling, one of the strategies the chapter lists for keeping the built-in gains tax down. The idea: the tax is meant to reach only the net appreciation a corporation had on the day it became an S corporation. NUBIG measures that amount, so once the corporation has recognized that much built-in gain, there is nothing left to tax.\n\nThe rule: total recognized built-in gain over the 5-year recognition period cannot exceed NUBIG. Each year, the gain taxed is limited to NUBIG less the built-in gain recognized in earlier years. A C year NOL reduces the gain taxed in the year it is used, but that gain still counts in full against the ceiling.\n\nApplied to Kodiak: NUBIG was $260,000, and Kodiak recognized $200,000 of built-in gain in 2024, so $60,000 of room remains. The NOL that offset $50,000 of the 2024 gain does not change that. The 2026 parcel has $90,000 of built-in gain, more than the room left, so only $60,000 is taxed: 21% × $60,000 = $12,600. After this sale, Kodiak has reached its ceiling, and later sales in the recognition period bear no tax. That is why the chapter recommends tracking cumulative recognized built-in gain against NUBIG.\n\nSee [Minimizing the Tax](/tcp/entity-tax-planning/tax-planning-for-s-corporations#minimizing-the-tax) for the full list of strategies.",
+      "followups": [
+        "Why sell low-gain assets during the recognition period?",
+        "Does an installment sale avoid the built-in gains tax?",
+        "How does an appraisal at conversion help later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01104.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the recognition period.** Conversion on January 1, 2023, so the period runs through December 31, 2027. The 2026 sale is inside it.\n2. **Find the gain.** $150,000 - $50,000 = $100,000.\n3. **Find the built-in gain at conversion.** $140,000 - $50,000 = $90,000.\n4. **Find the NUBIG left.** $260,000 - $200,000 recognized in 2024 = $60,000. The 2024 NOL does not change this.\n5. **Take the smallest limit.** The lesser of $100,000, $90,000, $60,000, and $400,000 of taxable income is $60,000.\n6. **Check for carryforwards.** The NOL was used up in 2024, so none remain.\n7. **Compute the tax.** 21% × $60,000 = $12,600.\n\nThe tax is $12,600. On the exam, keep a running total of built-in gain recognized against NUBIG, year by year.",
+      "followups": [
+        "What if Kodiak had $20,000 of NOL left?",
+        "Would a 2028 sale of this parcel be taxed?",
+        "What if 2026 taxable income were only $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01104.mcq-explain-choices": 1,
+    "MCQ-TCP-01104.mcq-concept": 1,
+    "MCQ-TCP-01104.mcq-steps": 1
+  }
+}

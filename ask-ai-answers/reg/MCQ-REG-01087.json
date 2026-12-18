@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01087",
+  "hash": "4d99aa2938f7",
+  "answers": [
+    {
+      "id": "MCQ-REG-01087.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000; $600. Stock received for services is compensation at its fair market value when received, and that value becomes the employee's basis, so only later appreciation is gain.\n\n**$0; $4,600.** This waits until the sale to tax the shares and treats Leo as having no basis in them. Compensation paid in property is income when the employee receives it, not when he sells it, so the whole $4,600 of proceeds is not gain.\n\n**$4,000; $600.** This is the answer. The shares are compensation of 100 × $40 = $4,000 in February. That $4,000 is Leo's basis, so the November sale for 100 × $46 = $4,600 produces a $600 gain, short-term because he held the shares for less than a year.\n\n**$4,000; $4,600.** This includes the shares as compensation but then gives them a zero basis, so the same $4,000 is taxed twice, once as wages and again as gain. The amount included as compensation becomes basis.\n\n**$4,600; $0.** This measures the compensation at the November sale price. Compensation is fixed at the value on the day Leo receives the shares; the $6 a share of later appreciation is a capital gain, not wages.\n\nTwo facts play no part: the $1 par value, which says nothing about what the shares are worth, and the $85,000 salary, which is compensation but not from the shares.",
+      "followups": [
+        "What if Leo had held the shares for over a year?",
+        "How would a bitcoin bonus be treated instead?",
+        "What if Leo sold the shares for $35 each?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01087.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests compensation paid in property. Gross income includes pay for services in any form, cash, property, or digital assets, and paying in property does not delay the tax.\n\nThe rule has two halves. First, property received as compensation is income at its fair market value on the day the employee receives it. Second, that same value becomes the employee's basis in the property. Together they make sure each dollar is taxed once: the value at receipt as ordinary compensation, and only the change in value after that as capital gain or loss when the property is sold.\n\nFor Leo, the 100 unrestricted shares are worth $40 each when he gets them, so he has $4,000 of compensation in February, taxed like the rest of his pay. His basis is $4,000. When he sells in November for $46 a share, he realizes $4,600, and his gain is $4,600 - $4,000 = $600, a short-term capital gain because he held the shares for less than a year.\n\nThe chapter works through the same idea with a bitcoin bonus in [Wages, Salaries, Bonuses, and Tips](/reg/taxation-of-individuals/gross-income#wages-salaries-bonuses-and-tips).",
+      "followups": [
+        "What if Grizzly also paid Leo's country club dues?",
+        "Does the overtime deduction reduce gross income?",
+        "When must an employee report cash tips?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01087.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the shares when received.** 100 shares × $40 = $4,000 of compensation in February 2026.\n2. **Set the basis.** The amount included as compensation is Leo's basis: $4,000.\n3. **Compute the amount realized.** 100 shares × $46 = $4,600 in November.\n4. **Compute the gain.** $4,600 - $4,000 = $600.\n5. **Classify it.** Held from February to November, less than a year, so the $600 is a short-term capital gain.\n6. **Set aside the noise.** The par value and the $85,000 salary do not affect the shares.\n\nThe answer is $4,000; $600. On the exam, whenever property is paid for services, write its value at receipt down twice: once as income and once as basis.",
+      "followups": [
+        "What if the shares were sold for $3,500?",
+        "Is the $600 taxed at capital gain rates?",
+        "Would a cash bonus change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01087.mcq-explain-choices": 1,
+    "MCQ-REG-01087.mcq-concept": 1,
+    "MCQ-REG-01087.mcq-steps": 1
+  }
+}

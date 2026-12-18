@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01664",
+  "hash": "d2df5a3f11fd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01664.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is March 3; February 26. The entity evaluates subsequent events through the date its statements are issued or available to be issued, but the auditor's search ends at the date of the auditor's report.\n\n**February 26; February 26.** This stops Polar's evaluation on the day its audit committee approved the statements. Only an entity that is not an SEC filer evaluates through the date its statements are available to be issued. Polar is an SEC filer, so it evaluates through the date its statements are issued, March 3.\n\n**February 26; March 3.** This reverses the two dates, giving the entity the auditor's cutoff and the auditor the entity's. Polar evaluates through the issue date, and the auditor searches through its report date.\n\n**March 3; February 26.** This is the answer. Polar filed its Form 10-K, which issued the statements, on March 3, so its evaluation runs to that date. Honeycomb & Hollow dated its report February 26, which ends its responsibility to search for subsequent events.\n\n**March 3; March 3.** This gets Polar's date right but extends the auditor's search to the filing date. After the report date, the auditor has no obligation to perform any procedures on the statements. It responds only to facts that come to its attention.\n\n| Party | Search or evaluation runs through | Polar's date |\n|---|---|---|\n| SEC filer | Date the statements are issued | March 3 |\n| Auditor | Date of the auditor's report | February 26 |\n\nThe April 15 shareholders' meeting affects neither date.",
+      "followups": [
+        "What date must a nonissuer disclose about subsequent events?",
+        "What if the auditor learns of a problem on March 1?",
+        "How does the auditor decide what date to put on its report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01664.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests whose subsequent events period runs to which date. Management and the auditor both look at events after year-end, but their responsibilities end at different points.\n\n**The entity.** Under ASC 855, an entity evaluates subsequent events through the date its financial statements are issued, if it is an SEC filer, or available to be issued, for other entities, which must also disclose that date. The statements are the entity's, so its evaluation runs until they leave its hands.\n\n**The auditor.** The auditor's responsibility to search for subsequent events runs through the date of the auditor's report. The report is dated no earlier than the date the auditor has sufficient appropriate evidence, and after that date the auditor has no obligation to perform any audit procedures. It responds only to facts that come to its attention.\n\nApplied to Polar: as an SEC filer, Polar evaluates through March 3, when it issued the statements by filing its Form 10-K. The audit committee's approval on February 26 would matter only for an entity that evaluates through the date its statements are available to be issued. Honeycomb & Hollow's search ends on its report date, February 26. So the dates are March 3 for Polar and February 26 for the auditor.\n\nSee the end of [Two Types of Subsequent Events](/aud/completing-the-audit-and-reporting/subsequent-events#two-types-of-subsequent-events) and [The Report Date Ends the Search](/aud/completing-the-audit-and-reporting/subsequent-events#the-report-date-ends-the-search).",
+      "followups": [
+        "What is a subsequently discovered fact?",
+        "Why does a registration statement extend the auditor's search?",
+        "Does dual dating change how far the auditor searches?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01664.mcq-explain-choices": 1,
+    "MCQ-AUD-01664.mcq-concept": 1
+  }
+}

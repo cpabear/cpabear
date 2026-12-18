@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00803",
+  "hash": "b92914d56716",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00803.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $487,000. Accrual revenue is the cash collected, plus the increase in receivables, less the increase in unearned fees: $480,000 + $15,000 - $8,000 = $487,000.\n\n**$457,000.** This subtracts the $15,000 increase in receivables: $480,000 - $15,000 - $8,000. Receivables grew because Polar billed $15,000 more for work it did than it collected, so the increase is added to cash collected.\n\n**$487,000.** This is the answer: $480,000 + $55,000 - $40,000 + $12,000 - $20,000 = $487,000.\n\n**$495,000.** This adjusts for receivables but not for unearned fees: $480,000 + $15,000. The $8,000 increase in unearned fees is cash collected in Year 2 for work Polar has not yet done, so it comes out of revenue.\n\n**$503,000.** This adds the increase in unearned fees: $480,000 + $15,000 + $8,000. Cash collected in advance increases a liability, not revenue, so the increase is subtracted.\n\nThe $310,000 paid for salaries and rent is there to distract: it affects expenses, not revenue.",
+      "followups": [
+        "What if unearned consulting fees had decreased instead?",
+        "How would accounts written off change this computation?",
+        "How do I convert the $310,000 to accrual expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00803.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests converting cash collections to accrual revenue. Cash collected in a year and revenue earned in that year differ for two reasons: customers may owe for work already done (receivables), and customers may have paid for work not yet done (unearned revenue).\n\nThe rule follows the T-accounts: accrual revenue = cash collected + ending receivables - beginning receivables + beginning unearned revenue - ending unearned revenue.\n\nThe signs follow the logic:\n\n| Change during the year | What it means | Adjustment to cash collected |\n|---|---|---|\n| Receivables increase | Earned but not yet collected | Add |\n| Receivables decrease | Collected for last year's revenue | Subtract |\n| Unearned revenue increases | Collected but not yet earned | Subtract |\n| Unearned revenue decreases | Earned from cash collected earlier | Add |\n\nPolar's receivables rose $15,000, from $40,000 to $55,000: Polar earned $15,000 it has not yet collected, so add it. Its unearned consulting fees rose $8,000, from $12,000 to $20,000: $8,000 of the cash it collected is for work still to come, so subtract it.\n\n$480,000 + $15,000 - $8,000 = $487,000. See [Converting Cash Basis to Accrual Basis](/far/specialized-reporting/modified-cash-basis#converting-cash-basis-to-accrual-basis).",
+      "followups": [
+        "Why does an increase in unearned revenue reduce revenue?",
+        "How does the expense formula mirror this one?",
+        "Can I convert net income without rebuilding revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00803.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash collected.** $480,000.\n2. **Adjust for receivables.** They rose from $40,000 to $55,000, an increase of $15,000. Polar earned that revenue but has not collected it, so add: $480,000 + $15,000 = $495,000.\n3. **Adjust for unearned fees.** They rose from $12,000 to $20,000, an increase of $8,000. That cash came in for work not yet done, so subtract: $495,000 - $8,000 = $487,000.\n4. **Ignore the payments.** The $310,000 paid for salaries and rent affects expenses, not revenue.\n5. **Check with the formula.** $480,000 + $55,000 - $40,000 + $12,000 - $20,000 = $487,000.\n\nOn the exam, ask of each balance whether its change means revenue earned but not collected (add) or cash collected but not earned (subtract).",
+      "followups": [
+        "What if receivables had fallen by $15,000?",
+        "How would a $5,000 write-off change the answer?",
+        "What would Polar's accrual net income need besides revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00803.mcq-explain-choices": 1,
+    "MCQ-FAR-00803.mcq-concept": 1,
+    "MCQ-FAR-00803.mcq-steps": 1
+  }
+}

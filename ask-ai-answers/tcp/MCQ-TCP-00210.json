@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00210",
+  "hash": "6b7c267bfb5b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00210.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. The exclusion ratio splits each payment until the investment is recovered, and every payment after that is fully taxable.\n\n**$3,000.** This applies the exclusion ratio to all 12 payments: $250 × 12 = $3,000. Jordan recovers the last of the $90,000 investment partway through the year, so the payments after that are fully taxable.\n\n**$4,500.** This taxes only the last 6 payments, in full: $750 × 6 = $4,500. The first 6 payments this year are still split by the exclusion ratio, and $250 of each is income.\n\n**$6,000.** This is the answer. The exclusion ratio is $90,000 ÷ $135,000 = two-thirds, so $500 of each $750 payment is tax-free and $250 is taxable. After 174 payments, Jordan has recovered 174 × $500 = $87,000, leaving $3,000, which the first 6 payments this year recover. Those 6 payments are taxable at $250 each, $1,500, and the last 6 are fully taxable, $4,500. Total $1,500 + $4,500 = $6,000.\n\n**$9,000.** This taxes every payment in full: $750 × 12 = $9,000. At the start of the year Jordan still has $3,000 of investment to recover.",
+      "followups": [
+        "What happens to the exclusion ratio after full recovery?",
+        "What if Jordan had received only 160 payments before?",
+        "How are annuity withdrawals taxed before annuitization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00210.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exclusion ratio for annuity payments, including what happens once the investment has been fully recovered.\n\nIn plain English, each annuity payment returns part of what the owner paid in, tax-free, and the rest is income. But the owner can recover the investment only once. When the tax-free parts add up to the full investment, the exclusion stops, and every later payment is fully taxable.\n\nThe rules from the chapter:\n\n1. Exclusion ratio = investment in the contract ÷ expected return.\n2. Each payment's tax-free part = payment × exclusion ratio.\n3. Once the full investment is recovered, every later payment is fully taxable.\n\n| Jordan | Amount |\n|---|---:|\n| Exclusion ratio: $90,000 ÷ $135,000 | 2/3 |\n| Tax-free part of each $750 payment | $500 |\n| Taxable part of each payment | $250 |\n| Recovered after 174 payments: 174 × $500 | $87,000 |\n| Investment left to recover | $3,000 |\n| Payments needed to recover it: $3,000 ÷ $500 | 6 |\n\nSo this year has two parts:\n\n| Payments | Taxable each | Taxable total |\n|---|---:|---:|\n| First 6 | $250 | $1,500 |\n| Last 6 | $750 | 4,500 |\n| Total | | $6,000 |\n\nThe answer is $6,000. See [Annuities](/tcp/personal-financial-planning/#annuities).",
+      "followups": [
+        "How much of next year's payments will be taxable?",
+        "Do annuity costs usually exceed mutual fund fees?",
+        "How long did it take Jordan to recover the $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00210.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the exclusion ratio.** $90,000 ÷ $135,000 = 2/3.\n2. **Split one payment.** Tax-free: $750 × 2/3 = $500. Taxable: $750 - $500 = $250.\n3. **Find what Jordan has recovered so far.** 174 × $500 = $87,000.\n4. **Find what is left to recover.** $90,000 - $87,000 = $3,000.\n5. **Count the payments that finish recovery.** $3,000 ÷ $500 = 6 payments.\n6. **Tax the first 6 payments at the ratio.** 6 × $250 = $1,500.\n7. **Tax the last 6 payments in full.** 6 × $750 = $4,500.\n8. **Add them.** $1,500 + $4,500 = $6,000.\n\nAnswer: $6,000.\n\nExam tip: when an annuity question gives the number of payments already received, it is testing the end of recovery. Multiply the tax-free part by the payments so far and compare the result with the investment.",
+      "followups": [
+        "What if Jordan had paid $99,000 for the annuity?",
+        "How much does Jordan receive tax-free this year?",
+        "Is the taxable part ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00210.mcq-explain-choices": 1,
+    "MCQ-TCP-00210.mcq-concept": 1,
+    "MCQ-TCP-00210.mcq-steps": 1
+  }
+}

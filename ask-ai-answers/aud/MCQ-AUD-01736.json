@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01736",
+  "hash": "f2ae763895be",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01736.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion. The lawyer's refusal, with no alternative evidence, is a scope limitation, and when its possible effects are material but not pervasive, the auditor qualifies the opinion.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph points readers to something already properly presented and disclosed in the statements. It is not a way to report missing evidence. The auditor could not obtain sufficient appropriate evidence about a material matter, so an unmodified opinion is not available.\n\n**A qualified opinion.** This is the answer. A lawyer's refusal to respond, when alternative procedures cannot fill the gap, leaves the auditor unable to obtain sufficient appropriate evidence. Because the possible effects are material but not pervasive, the opinion is qualified.\n\n**An adverse opinion.** An adverse opinion says the statements are materially and pervasively misstated. A scope limitation is about evidence the auditor could not get, not misstatements it found, so it leads to a qualified opinion or a disclaimer, not an adverse opinion.\n\n**A disclaimer of opinion.** A disclaimer follows when the possible effects of the scope limitation are both material and pervasive. The chapter also points to a disclaimer or withdrawal when management refuses to send the letter or to let the auditor talk to the lawyer. Neither applies: the effects are not pervasive, and Bear's management consented and asked the lawyer to reply.\n\n| The lawyer refuses, and the possible effects are | Opinion |\n|---|---|\n| Material but not pervasive | Qualified |\n| Material and pervasive | Disclaimer |",
+      "followups": [
+        "What limits on a lawyer's response are acceptable?",
+        "What makes the effects of a scope limitation pervasive?",
+        "What if management refused to send the letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01736.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens to the auditor's opinion when the client's lawyer refuses to respond to the audit inquiry letter.\n\nThe idea: the legal letter is the auditor's main way to corroborate what management says about litigation. If the lawyer will not answer and nothing else can stand in for the answer, the auditor is missing evidence it needs. Missing evidence is a scope limitation, and the opinion has to reflect it.\n\nThe rule: if the lawyer refuses to respond and alternative procedures cannot provide sufficient appropriate evidence, the auditor modifies the opinion: a qualified opinion when the possible effects are material but not pervasive, and a disclaimer when they are material and pervasive. If management refuses to send the letter or to let the auditor talk to the lawyer, the limitation is imposed by management, which points to a disclaimer or, when practicable, withdrawal. Normal limits on the response, such as restricting it to matters given substantive attention or to amounts above a stated threshold, are not scope limitations at all.\n\nApplied to Bear: Thicket & Den refused outright, even after management consented, so the limitation came from the lawyer. No alternative procedure could provide the evidence about *Ridgeway*, and the auditor judged the possible effects material but not pervasive. Honeycomb & Hollow expresses a qualified opinion.\n\nSee [Audit Inquiry Letter to Legal Counsel](/aud/completing-the-audit-and-reporting/sample-audit-letters#audit-inquiry-letter-to-legal-counsel).",
+      "followups": [
+        "Could management's representation replace the lawyer's response?",
+        "Why is a scope limitation never an adverse opinion?",
+        "When does the auditor need an updated response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01736.mcq-explain-choices": 1,
+    "MCQ-AUD-01736.mcq-concept": 1
+  }
+}

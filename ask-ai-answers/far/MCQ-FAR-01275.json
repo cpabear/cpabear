@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01275",
+  "hash": "275bf6df9d9f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01275.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as a lease, with Bear as the lessor. Grizzly holds a put option priced below the original selling price, and it has a significant economic incentive to exercise it, so it does not really obtain control of the equipment.\n\n**Financing arrangement.** A put option is a financing arrangement only when the repurchase price is at or above the original selling price and exceeds the asset's expected market value. Grizzly's $150,000 repurchase price is below the $200,000 it paid, so this branch does not apply.\n\n**Sale with a right of return.** A put option below the original price is a sale with a right of return only when the customer has no significant economic incentive to exercise it. Grizzly can sell the equipment back for $150,000 when it expects it to be worth $110,000, so it has a strong incentive.\n\n**Sale, with $200,000 of revenue.** Grizzly is expected to hand the equipment back, so it never obtains control in substance. No sale is recorded.\n\n**Lease, with Bear as lessor.** This is the answer. Grizzly pays $200,000 and expects to get $150,000 back, so it in effect pays $50,000 for two years' use of the equipment.\n\n| Put option repurchase price | Customer incentive | Accounting |\n|---|---|---|\n| Below original price | Significant | Lease |\n| Below original price | Not significant | Sale with a right of return |\n| At or above original price and above expected market value | Any | Financing arrangement |",
+      "followups": [
+        "What if Bear, not Grizzly, held the repurchase right?",
+        "How would Bear record a financing arrangement?",
+        "What if the repurchase price were $210,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01275.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests repurchase agreements, where a seller sells an asset but may have to take it back. If the asset is likely to come back, the customer never really obtained control, and recording a sale would overstate revenue.\n\nThe rule: when the seller must or may repurchase the asset (a forward or a call option), no sale is recorded; the arrangement is a lease if the repurchase price is below the original selling price and a financing arrangement if it is at or above it. When the customer can require the seller to repurchase (a put option) at a price below the original selling price, the arrangement is a lease if the customer has a significant economic incentive to exercise, and otherwise a sale with a right of return. A put at or above the original price is a financing arrangement if the price exceeds the asset's expected market value, and otherwise a sale with a right of return.\n\nGrizzly holds a put at $150,000, below the $200,000 original price, and the equipment is expected to be worth only $110,000, so Grizzly has a significant economic incentive to put it back. That makes the arrangement a lease, with Bear as the lessor: Grizzly in effect pays $50,000 for two years' use.\n\nSee [Repurchase Agreements](/far/special-topics-and-transactions/revenue-recognition#repurchase-agreements).",
+      "followups": [
+        "How does a call option differ from a put option here?",
+        "When is a repurchase agreement treated as financing?",
+        "What liability does a seller record in a financing arrangement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01275.mcq-explain-choices": 1,
+    "MCQ-FAR-01275.mcq-concept": 1,
+    "MCQ-FAR-01275.mcq-remember": 1
+  }
+}

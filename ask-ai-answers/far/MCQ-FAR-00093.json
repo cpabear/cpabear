@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00093",
+  "hash": "96b8019b7e86",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00093.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000: accounts payable, accrued interest, the gift card liability, the dividends payable, and the first $100,000 installment of the note.\n\n**$150,000.** This leaves the whole note in noncurrent liabilities: $250,000 - $100,000. The note is payable in five equal installments of $500,000 / 5 = $100,000, and the first is due June 30, Year 3, within a year of the balance sheet date. That installment is the current portion of long-term debt.\n\n**$232,000.** This leaves out the gift cards: $250,000 - $18,000. Cash received for gift cards is unearned revenue, a liability until the cards are redeemed, and Grizzly expects all of them to be redeemed in Year 3, so the $18,000 is current.\n\n**$250,000.** This is the answer: $90,000 + $12,000 + $18,000 + $30,000 + $100,000 = $250,000. The cash dividend counts because declaring it on December 20 created the obligation, even though Grizzly will not pay it until January 15, Year 3.\n\n**$650,000.** This classifies the whole note as current: $250,000 + $400,000. Only the installment due within one year is current; the other four installments, $400,000, are due after Year 3 and remain noncurrent.\n\nThe $300,000 of bonds due in Year 8 is in no choice, and rightly so: it is a noncurrent liability.",
+      "followups": [
+        "What if the first installment were due in Year 4?",
+        "Is a declared stock dividend a current liability too?",
+        "When would the bonds move to current liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00093.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs in current liabilities: obligations expected to be settled within one year (or the operating cycle, if longer), usually with current assets.\n\nThe chapter lists the usual categories:\n\n| Category | Grizzly's items |\n|---|---|\n| Accounts payable | $90,000 |\n| Accrued liabilities | Interest payable, $12,000 |\n| Unearned revenue | Unredeemed gift cards, $18,000 |\n| Dividends payable | Declared cash dividend, $30,000 |\n| Current portion of long-term debt | First installment, $500,000 / 5 = $100,000 |\n\nTwo items need a closer look.\n\n**The dividend.** A cash dividend becomes a liability when the board declares it, because the declaration creates the obligation. Grizzly records it on December 20:\n\n```journal\nDec 20, Year 2\nDr. Retained earnings[e] 30,000\nCr. Dividends payable[l] 30,000\n```\n\n**The installment note.** Long-term debt is split by its payment schedule. The $100,000 due June 30, Year 3, will be paid with current assets within the year, so it is reclassified to current liabilities. The remaining $400,000 stays noncurrent, along with the bonds due in Year 8.\n\nCurrent liabilities are $90,000 + $12,000 + $18,000 + $30,000 + $100,000 = $250,000. See [Current Liabilities](/far/financial-statement-presentation/balance-sheet#current-liabilities).",
+      "followups": [
+        "Why are gift cards a liability rather than revenue?",
+        "How is accrued interest on the note classified?",
+        "How are customer deposits classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00093.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the plainly current items.** Accounts payable $90,000 and accrued interest $12,000: $102,000.\n2. **Add the unearned revenue.** The $18,000 of gift cards will be redeemed in Year 3, so it is a current liability: $102,000 + $18,000 = $120,000.\n3. **Add the declared cash dividend.** Declared December 20, Year 2, so it is a liability at year-end: $120,000 + $30,000 = $150,000.\n4. **Split the installment note.** $500,000 / 5 = $100,000 a year. The installment due June 30, Year 3, is current: $150,000 + $100,000 = $250,000. The other $400,000 is noncurrent.\n5. **Leave the bonds out.** The $300,000 is due in Year 8, so it is noncurrent.\n6. **Total current liabilities: $250,000.**\n\nOn the exam, every installment note gets split: find the payment due in the next 12 months and move only that amount to current liabilities.",
+      "followups": [
+        "What if the note were due in one payment in Year 3?",
+        "How much would Grizzly report as noncurrent liabilities?",
+        "Would refinancing the first installment change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00093.mcq-explain-choices": 1,
+    "MCQ-FAR-00093.mcq-concept": 1,
+    "MCQ-FAR-00093.mcq-steps": 1
+  }
+}

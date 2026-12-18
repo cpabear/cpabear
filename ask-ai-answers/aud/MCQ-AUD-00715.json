@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00715",
+  "hash": "a9fdcdbde47c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00715.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 6.0 times; obsolete or slow-moving goods. Turnover is cost of sales over average inventory: $3,600,000 ÷ (($500,000 + $700,000) ÷ 2) = $3,600,000 ÷ $600,000 = 6.0. A drop from 9.0 means inventory is piling up relative to the goods sold.\n\n**6.0 times; obsolete or slow-moving goods.** This is the answer. With prices, product mix, and suppliers unchanged, slower turnover points to goods that are not selling, which may be carried above net realizable value and need a write-down.\n\n**6.0 times; understated ending inventory.** The turnover is right, but the risk runs the wrong way. Understated ending inventory would overstate cost of sales and lower average inventory, and both raise turnover, not lower it.\n\n**7.2 times; obsolete or slow-moving goods.** This divides cost of sales by beginning inventory alone: $3,600,000 ÷ $500,000 = 7.2. Turnover uses the average of beginning and ending inventory, $600,000.\n\n**8.0 times; obsolete or slow-moving goods.** This divides sales by average inventory: $4,800,000 ÷ $600,000 = 8.0. Inventory is carried at cost, so turnover uses cost of sales.\n\nThe auditor would follow up with aging reports, inquiries about obsolete items, and tests of net realizable value.",
+      "followups": [
+        "What would rising turnover suggest instead?",
+        "How does an aging report help find slow-moving goods?",
+        "Why use cost of sales rather than sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00715.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines analytical procedures on cost of sales with the valuation risk of obsolete goods.\n\n**Inventory turnover** measures how many times inventory is sold and replaced during the year:\n\n**Inventory turnover = cost of sales ÷ average inventory**\n\nInventory is carried at cost, so the numerator is cost of sales, not sales. Average inventory is (beginning + ending) ÷ 2, so it reflects the whole year rather than one date.\n\n**What a change means.** The auditor compares turnover with the prior year, budgets, and industry data. When prices, product mix, and suppliers have not changed, slower turnover means inventory is growing faster than goods are being sold. That points to obsolete or slow-moving goods, the classic valuation risk, which may be carried above net realizable value.\n\nFor Kodiak:\n\n- Average inventory: ($500,000 + $700,000) ÷ 2 = $600,000\n- Turnover: $3,600,000 ÷ $600,000 = 6.0 times, down from 9.0\n\nInventory grew 40% during the year while turnover fell by a third. The auditor follows up with aging reports, inquiries of management, production, and sales personnel about obsolete items, and tests of net realizable value against later selling prices. See [Cost of Sales](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#cost-of-sales).",
+      "followups": [
+        "Why is average inventory used instead of ending inventory?",
+        "How does the auditor test net realizable value?",
+        "How does gross margin analysis differ from turnover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00715.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find average inventory.** ($500,000 + $700,000) ÷ 2 = $600,000.\n2. **Compute turnover.** Cost of sales ÷ average inventory: $3,600,000 ÷ $600,000 = 6.0 times.\n3. **Compare with the prior year.** Turnover fell from 9.0 to 6.0 times, so goods are sitting in inventory longer.\n4. **Rule out business explanations.** Prices, product mix, and suppliers did not change, so the business does not explain the slowdown.\n5. **Name the risk.** Inventory piling up relative to the goods sold points to obsolete or slow-moving goods that may be carried above net realizable value. Understated ending inventory would do the opposite and raise turnover.\n\nThe answer is 6.0 times; obsolete or slow-moving goods.\n\nOn the exam, use cost of sales, not sales, and average inventory, not one balance. The wrong turnover figures here come from exactly those two slips.",
+      "followups": [
+        "What procedures follow up on slow-moving goods?",
+        "What would understated ending inventory do to turnover?",
+        "Is the $4,800,000 of sales used anywhere?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00715.mcq-explain-choices": 1,
+    "MCQ-AUD-00715.mcq-concept": 1,
+    "MCQ-AUD-00715.mcq-steps": 1
+  }
+}

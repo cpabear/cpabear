@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00201",
+  "hash": "0ae5e999b02d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00201.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $29,000. Solve the allowance rollforward for the missing line: $18,000 + $30,000 + $3,000 - write-offs = $22,000, so write-offs are $29,000.\n\n**$23,000.** This subtracts the recoveries: $18,000 + $30,000 - $3,000 - $22,000 = $23,000. Reinstating a recovered account credits the allowance, so recoveries add to the allowance, alongside credit loss expense. Only write-offs reduce it.\n\n**$26,000.** This leaves out the $3,000 of recoveries: $18,000 + $30,000 - $22,000 = $26,000. The recoveries raised the allowance during the year, so more had to be written off to end at $22,000.\n\n**$29,000.** This is the answer. The allowance started at $18,000, rose by $30,000 of expense and $3,000 of recoveries to $51,000, and ended at $22,000. The $51,000 - $22,000 = $29,000 that left the account was written off.\n\n**$30,000.** This assumes write-offs equal credit loss expense, as they would under the direct write-off method. Under the allowance method, expense is the amount that brings the allowance to its required balance, and write-offs are a separate line. The two differ whenever the allowance balance changes.\n\nThe change in gross receivables, from $400,000 to $450,000, is there to distract. It is not needed to solve the allowance rollforward.",
+      "followups": [
+        "What entries record a recovery of a written-off account?",
+        "What would net receivables be at year-end?",
+        "How would the receivables rollforward use these write-offs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00201.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the allowance for credit losses rollforward, used here to solve for write-offs.\n\nA rollforward explains how a balance moved from the beginning of the period to the end, and it can solve for any one missing line. The allowance moves for three reasons:\n\n- **Credit loss expense** builds it up, through the year-end adjustment.\n- **Recoveries** build it up too: reinstating an account written off earlier credits the allowance before the cash is collected.\n- **Write-offs** draw it down, removing specific accounts from both receivables and the allowance.\n\n| Allowance for credit losses | Amount |\n|---|---:|\n| Beginning balance | $18,000 |\n| Add: credit loss expense | 30,000 |\n| Add: recoveries | 3,000 |\n| Less: write-offs | ? |\n| **Ending balance** | **$22,000** |\n\nThe increases bring the account to $18,000 + $30,000 + $3,000 = $51,000. To end at $22,000, write-offs must be $51,000 - $22,000 = $29,000.\n\nGross receivables are not part of this rollforward. Their change from $400,000 to $450,000 would matter for the receivables rollforward, where write-offs appear again as a decrease. See [Rollforwards and Reconciliations](/far/assets/cash-and-receivables#rollforwards-and-reconciliations).",
+      "followups": [
+        "How would I solve for credit loss expense instead?",
+        "Why doesn't a write-off change net receivables?",
+        "What lines are in the receivables rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00201.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the rollforward.** Beginning balance + credit loss expense + recoveries - write-offs = ending balance.\n2. **Fill in the knowns.** $18,000 + $30,000 + $3,000 - write-offs = $22,000.\n3. **Add the increases.** $18,000 + $30,000 + $3,000 = $51,000.\n4. **Solve for write-offs.** $51,000 - $22,000 = $29,000.\n5. **Ignore the gross receivables.** Their change is not part of the allowance rollforward.\n6. **Check.** $18,000 + $30,000 + $3,000 - $29,000 = $22,000, the ending balance.\n\nOn the exam, recoveries sit on the same side as credit loss expense. Sketch the allowance as a T-account, with credits for the beginning balance, expense, and recoveries, and debits for write-offs, and the missing amount falls out.",
+      "followups": [
+        "What if recoveries had been $5,000?",
+        "How do write-offs affect credit loss expense?",
+        "What if the ending allowance were $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00201.mcq-explain-choices": 1,
+    "MCQ-FAR-00201.mcq-concept": 1,
+    "MCQ-FAR-00201.mcq-steps": 1
+  }
+}

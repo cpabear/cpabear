@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00733",
+  "hash": "8961ebf00b4c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00733.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a liability; not at all.\" Panda kept the unilateral right to redirect the money to another hospital, so the transfer is not a contribution to anyone yet. The foundation holds the cash with an equal liability, and the hospital has nothing to recognize.\n\n**As contribution revenue; not at all.** This treats Panda's right to redirect the gift as if it were variance power, which would make the gift the foundation's contribution. But variance power is a power the donor grants to the recipient. A right the donor keeps for itself means the donor has not yet given the money away.\n\n**As contribution revenue; as an increase in its interest in the foundation.** This applies the rule for financially interrelated entities, and the foundation and hospital are interrelated. But that rule decides how a contribution is reported. Panda's retained right means the transfer is not a contribution at all, so the rule never comes into play.\n\n**As a liability; as an increase in its interest in the foundation.** The foundation's side is right, but the hospital's interest follows the foundation's net assets, and those do not change when the foundation records cash and an equal liability. The hospital also has no right to money that Panda can still send elsewhere.\n\n**As a liability; not at all.** This is the answer. A transfer is not a contribution, whatever the relationship between recipient and beneficiary, if the resource provider keeps the unilateral right to redirect the assets to another beneficiary. The foundation records cash and a liability, and Panda, not the hospital, still has a claim to the money.\n\nIf Panda later gives up that right, the transfer becomes a contribution. The foundation would then report contribution revenue, and the hospital an increase in its interest in the foundation's net assets.",
+      "followups": [
+        "What happens when Panda gives up its right to redirect?",
+        "How does Panda account for the $200,000 now?",
+        "What other transfers are not contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00733.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests transfers that are not contributions at all. Before asking how a gift held for a beneficiary is reported, ask whether the resource provider has really given anything away.\n\nThe idea: a contribution is an unconditional, nonreciprocal transfer. If the resource provider can still send the assets elsewhere or take them back, it has not let go of them, and the recipient is only holding them.\n\nThe rule: the recipient reports the assets it holds and an equal liability, and the resource provider keeps an asset, when any of these is true:\n\n- The resource provider keeps the unilateral right to redirect the assets to another beneficiary.\n- The transfer is revocable or repayable.\n- The resource provider controls the recipient and names an unaffiliated beneficiary.\n- The resource provider names itself or its affiliate as the beneficiary, unless the two entities are financially interrelated and the transfer is an equity transaction.\n\nThe first item is the key contrast with variance power:\n\n| Who holds the power to redirect | Effect |\n|---|---|\n| The recipient, granted by the donor (variance power) | The gift is the recipient's contribution |\n| The donor, kept for itself | No contribution yet; the recipient has a liability |\n\nPanda kept the right to redirect, so the foundation has a liability, not revenue. The hospital's interest follows the foundation's net assets, which do not change, and the hospital has no right to the money, so it reports nothing. See [Other Transfers That Are Not Contributions](/far/specialized-reporting/not-for-profit-accounting#other-transfers-that-are-not-contributions).",
+      "followups": [
+        "What if the transfer were revocable instead?",
+        "When does the financial interrelationship start to matter here?",
+        "How is a transfer that names the donor as beneficiary reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00733.mcq-explain-choices": 1,
+    "MCQ-FAR-00733.mcq-concept": 1,
+    "MCQ-FAR-00733.mcq-remember": 1
+  }
+}

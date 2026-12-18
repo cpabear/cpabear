@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00296",
+  "hash": "96b1a4385268",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00296.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1.65; $1.50. Borrowing adds interest but no shares, and issuing stock adds shares but no interest.\n\n**$1.65; $1.50.** This is the answer. Borrowing: interest is 5% × $4,000,000 = $200,000, so net income is ($2,400,000 - $200,000) × 75% = $1,650,000, or $1.65 on 1,000,000 shares. Stock: net income is $2,400,000 × 75% = $1,800,000, spread over 1,000,000 + 200,000 = 1,200,000 shares, or $1.50.\n\n**$1.65; $1.80.** The borrowing plan is right, but the stock plan divides $1,800,000 by the original 1,000,000 shares. The 200,000 new shares share in the earnings.\n\n**$1.69; $1.50.** This deducts after-tax interest of $200,000 × 75% = $150,000 from EBIT and then taxes the result: ($2,400,000 - $150,000) × 75% ÷ 1,000,000 = $1.69. That counts the tax saving on interest twice. Interest is deducted in full before tax.\n\n**$2.20; $2.00.** These are pretax earnings per share: $2,200,000 ÷ 1,000,000 and $2,400,000 ÷ 1,200,000. EPS is based on net income, after the 25% income tax.\n\nDebt gives the higher EPS because Polar's expected EBIT of $2,400,000 is well above the indifference point of $1,200,000, where (EBIT - $200,000) ÷ 1,000,000 = EBIT ÷ 1,200,000.",
+      "followups": [
+        "What would EPS be under each plan at $1,000,000 EBIT?",
+        "How is the indifference point of $1,200,000 found?",
+        "What does the debt plan do to Polar's risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00296.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the EPS comparison between debt and equity financing.\n\nThe two plans hit EPS in different places. Debt adds fixed interest, which lowers net income (less the tax it saves), but adds no shares. New stock adds no interest but spreads net income over more shares. Which plan gives higher EPS depends on whether the earnings on the new funds exceed the cost of the debt.\n\nThe rule: EPS = (EBIT - Interest) × (1 - T) ÷ Shares outstanding.\n\n| | Borrow at 5% | Issue 200,000 shares |\n|---|--:|--:|\n| EBIT | $2,400,000 | $2,400,000 |\n| Interest | (200,000) | 0 |\n| Pretax income | $2,200,000 | $2,400,000 |\n| Tax at 25% | (550,000) | (600,000) |\n| Net income | $1,650,000 | $1,800,000 |\n| Shares | 1,000,000 | 1,200,000 |\n| EPS | $1.65 | $1.50 |\n\nAnother way to see it: borrowing costs 5% × (1 - 25%) = 3.75% after tax, while each new share sold at $20 gives away $1.50 of earnings, an earnings yield of 7.5%. At this level of EBIT, debt is the cheaper way to raise the money.\n\nThe plans tie at the indifference point, where (EBIT - $200,000) ÷ 1,000,000 = EBIT ÷ 1,200,000, or EBIT of $1,200,000. Above it, debt wins, at the price of more financial risk. See [Comparing Debt and Equity: EPS Analysis](/bar/business-analysis-prospective/capital-structure#comparing-debt-and-equity-eps-analysis).",
+      "followups": [
+        "Below what EBIT would the stock plan win?",
+        "How does the debt plan affect times interest earned?",
+        "Why does the earnings yield matter in this comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00296.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Borrowing plan: compute interest.** 5% × $4,000,000 = $200,000.\n2. **Borrowing plan: compute EPS.** ($2,400,000 - $200,000) × (1 - 25%) = $1,650,000, and $1,650,000 ÷ 1,000,000 = $1.65.\n3. **Stock plan: count the shares.** 1,000,000 + 200,000 = 1,200,000. (200,000 × $20 = $4,000,000, the amount needed.)\n4. **Stock plan: compute EPS.** $2,400,000 × 75% = $1,800,000, and $1,800,000 ÷ 1,200,000 = $1.50.\n5. **Answer in the order asked.** Borrowing first, then stock: $1.65; $1.50.\n\nThe answer is $1.65; $1.50.\n\nOn the exam, subtract interest at its full pretax amount, then tax the remainder. That order already gives the interest its tax saving, so do not reduce the interest for tax first.",
+      "followups": [
+        "What if Polar could borrow at 8% instead?",
+        "What if the new shares sold for $25 each?",
+        "Which plan gives higher EPS at $1,200,000 of EBIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00296.mcq-explain-choices": 1,
+    "MCQ-BAR-00296.mcq-concept": 1,
+    "MCQ-BAR-00296.mcq-steps": 1
+  }
+}

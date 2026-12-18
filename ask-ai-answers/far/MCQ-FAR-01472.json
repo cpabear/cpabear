@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01472",
+  "hash": "711b43c92212",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01472.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to subtract $360 from the balance per bank and ask the bank to correct it. The record that matches the source document is right, whichever it is, and here the canceled check and the invoice both show $2,840.\n\n**Add $360 to the balance per bank.** This sees that the bank made the error but runs the adjustment the wrong way. The bank deducted $2,480 instead of $2,840, so it took $360 too little out of Bear's account, and its balance is $360 too high. A bank-side overstatement is subtracted.\n\n**Debit cash and credit accounts payable so the books agree with the bank.** This fixes the wrong record. Bear's books match the check and the invoice. Changing them would add $360 of cash that the bank is about to take back, and put $360 in payables for an invoice Bear has paid in full.\n\n**Debit cash and credit miscellaneous income to clear the difference.** This plugs a difference whose cause is known. When the bank corrects its error, the $360 will leave the account, and the income will have been fictitious.\n\n**Subtract $360 from the balance per bank and ask the bank to correct it.** This is the answer. A bank error is fixed on the bank side of the reconciliation, with no entry in Bear's books, and the bank is asked to correct its record.\n\nContrast check 2209 in the chapter's Bear Co. exercise, which cleared at its correct amount while the books recorded it wrong. There the books were the wrong record and got the entry. The source document decides which record to fix.",
+      "followups": [
+        "What if the books had recorded $2,480 instead?",
+        "How does a transposition show up in a difference?",
+        "Which bank reconciliation items need a journal entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01472.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the chapter's common traps: fixing the wrong record. In plain English, when two records disagree, the one to correct is the one that disagrees with the source document. It may be the books, the subledger, the bank, or a vendor.\n\nThe rule: the record that matches the source document is right, whichever it is. Errors in the general ledger are corrected with an entry; errors in an outside record, such as the bank's, are corrected by asking the bank or vendor to fix its record, with no ledger entry. In a bank reconciliation, a bank error adjusts the balance per bank. The related traps are reversing a valid item to make the records agree, which makes both wrong, and booking a plug.\n\nApplied to Bear: the invoice and the canceled check, which shows $2,840 in both figures and words, are the source documents, and Bear's books show $2,840. The bank paid the check at $2,480, so the bank is wrong. It deducted $360 too little, leaving its balance $360 too high. On the reconciliation, Bear subtracts $360 from the balance per bank and asks the bank to correct its error. Bear's books need nothing.\n\nIn the chapter's Bear Co. exercise, check 2209 ran the other way: it cleared at its correct amount of $2,930 but was recorded as $2,390, so the books were corrected.\n\nSee [Common Traps](/far/accounting-basics/reconciliations-and-rollforwards#common-traps).",
+      "followups": [
+        "What is the trap with deposits in transit?",
+        "Why does agreement between two records not prove them right?",
+        "Which record gets corrected for a duplicate subledger invoice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01472.mcq-explain-choices": 1,
+    "MCQ-FAR-01472.mcq-concept": 1,
+    "MCQ-FAR-01472.mcq-remember": 1
+  }
+}

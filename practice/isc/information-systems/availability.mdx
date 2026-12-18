@@ -1,0 +1,278 @@
+---
+uid: isc-availability-practice
+chapter: isc-availability
+title: Availability Practice Set
+sidebar_label: Availability
+description: Practice questions on availability for the ISC section of the CPA exam, grouped by the sections of the Availability chapter.
+---
+
+These questions practice the [Availability](/isc/information-systems/availability) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## Business Resiliency, Continuity, and Disaster Recovery {/* #business-resiliency-continuity-and-disaster-recovery */}
+
+These questions test [Business Resiliency, Continuity, and Disaster Recovery](/isc/information-systems/availability#business-resiliency-continuity-and-disaster-recovery).
+
+<MultipleChoice id="MCQ-ISC-00847">
+
+After a storm closed its main office for two days last year, Bear Co.'s board asked management to strengthen the company's business resiliency. Which description fits that term?
+
+- A plan that restores IT systems and data after a disruption occurs
+  > This describes the disaster recovery plan, which restores servers, networks, databases, and applications. It is one of the plans that put resiliency into practice, not the goal itself.
+- [o] The ability to anticipate, absorb, respond to, and recover from disruptions
+  > Business resiliency is the broad goal: the organization's ability to anticipate, absorb, respond to, and recover from disruptions, whatever their cause.
+- A plan that keeps the critical business functions running during a disruption
+  > This describes the business continuity plan, which covers people, processes, and facilities across the whole organization. It puts resiliency into practice, but it is a plan, not the broad ability.
+- An analysis of what a disruption to each critical business function would cost
+  > This describes a business impact analysis, which identifies critical functions and sets recovery objectives. It shapes the plans, but it is not resiliency itself.
+
+Business resiliency is an organization's ability to anticipate, absorb, respond to, and recover from disruptions, whether the cause is a cyberattack, a storm, an equipment failure, or a pandemic. It is the broad goal, and two plans put it into practice: the business continuity plan keeps critical business functions running during and after a disruption, and the disaster recovery plan, usually a component of the BCP, restores the IT systems and data behind them. The business impact analysis decides what those plans protect first and how fast. Strengthening Bear's resiliency could mean improving any of them, but the term names the ability, not a particular plan or analysis.
+
+</MultipleChoice>
+
+## Alternate Processing Sites {/* #alternate-processing-sites */}
+
+These questions test [Alternate Processing Sites](/isc/information-systems/availability#alternate-processing-sites).
+
+<MultipleChoice id="MCQ-ISC-00848">
+
+Panda Industries' business impact analysis sets a recovery time objective of 30 days and a maximum tolerable downtime of 45 days for its fixed asset system, which runs on two servers in Panda's data center and is used mainly at month-end. Management wants the lowest-cost recovery arrangement that still meets the objective. Which arrangement best fits?
+
+- A second data center that mirrors the system in real time
+  > Mirroring gives near-instant failover, but Panda would pay for a second facility and continuous copying to protect a system that can wait 30 days.
+- A hot site with current systems and data, ready to take over
+  > A hot site would bring the system back in minutes to hours, but it is the most expensive site, far more than a 30-day objective requires.
+- A warm site with hardware and connections already in place
+  > A warm site resumes in hours to days, well within 30 days, but it costs more than a cold site, which also meets the objective.
+- [o] A cold site with space, power, and cooling only
+  > Equipment must be delivered and installed, which takes days to weeks, so a cold site can meet a 30-day objective, and it is the lowest-cost site.
+
+The recovery site must meet the recovery time objective first, and among the sites that do, the cheapest is the best fit. A hot site resumes in minutes to hours at the highest cost, a warm site in hours to days at moderate cost, and a cold site in days to weeks at the lowest cost. With 30 days allowed, a cold site, where equipment is delivered and installed after the disaster, is fast enough, and anything faster spends money on speed the fixed asset system does not need. The 45-day maximum tolerable downtime is the outer limit; the site is chosen to meet the shorter recovery time objective.
+
+</MultipleChoice>
+
+## Protecting the Primary Site {/* #protecting-the-primary-site */}
+
+These questions test [Protecting the Primary Site](/isc/information-systems/availability#protecting-the-primary-site).
+
+<MultipleChoice id="MCQ-ISC-00849">
+
+Grizzly Inc.'s server room has a UPS that can carry its load for 20 minutes and a generator that starts within 30 seconds of a utility outage, and both are tested under load each month. Each server has a single power supply. Last week the power supply inside the ERP server failed, and the server was down for three hours, though utility power never went off. Which protection would have prevented that outage?
+
+- A UPS whose batteries last two hours
+  > A UPS takes over when utility power fails. Power kept reaching the ERP server; the failure was in the server's own power supply, which a longer-lasting battery does not replace.
+- A second utility feed into the building
+  > A second feed protects against the loss of one utility line. The building had power the whole time; the component that failed was inside the server.
+- A second generator with a larger fuel tank
+  > A generator matters only when utility power fails, which did not happen. It cannot keep a server running once the server's own power supply has failed.
+- [o] A second power supply in each server
+  > With two power supplies on separate circuits, one can fail while the other keeps the server running. That redundant power path protects against a failed component.
+
+Power protections are layered, and each covers a different failure. The UPS carries the first minutes of a utility outage, the generator carries the load for hours or days once it starts, and redundant power paths, such as two utility feeds or two power supplies in each server on separate circuits, keep one failed component from stopping the equipment. Grizzly's outage was not a utility failure, so the UPS and the generator never had anything to do: the single power supply inside the server failed. Only a second power supply in the server would have kept it running. The monthly tests of the UPS and generator are sound practice, but they protect against a different failure.
+
+</MultipleChoice>
+
+## Mirroring and Replication {/* #mirroring-and-replication */}
+
+These questions test [Mirroring and Replication](/isc/information-systems/availability#mirroring-and-replication).
+
+<MultipleChoice id="MCQ-ISC-00850">
+
+Kodiak Corp. mirrors its accounting database in real time to a second data center 30 miles away and takes a full backup every night. Which event could Kodiak recover from by failing over to the mirror, with essentially no data loss?
+
+- A clerk deletes last month's vendor invoices by mistake
+  > Every write goes to both copies at once, so the deletion reaches the mirror at the same moment. Recovering the invoices takes a backup made before the deletion.
+- [o] A fire destroys the servers in the primary data center
+  > The fire does not reach the mirror 30 miles away, which holds an exact, current copy, so Kodiak can fail over almost at once with essentially no data lost.
+- Ransomware encrypts the database files on the primary server
+  > The mirror copies each change as it happens, including the encrypted files. Only a backup the ransomware cannot reach, taken before the attack, gives a clean copy.
+- A faulty program change misposts entries for a week
+  > A week of wrong postings is copied to the mirror as faithfully as correct ones. Going back to the data as it stood before the change takes a backup from before it.
+
+Mirroring keeps an exact, real-time copy on a separate disk or system, so it protects against the loss of whatever holds the primary copy: a disk, a server, or a whole site. A fire at the primary data center leaves the mirror 30 miles away intact and current, and Kodiak fails over with essentially no data loss. A mirror copies everything, though, including mistakes: a deletion, encrypted files, and a week of wrong postings all reach it as faithfully as good transactions. For those events, Kodiak must restore a backup taken before the damage began, which is why mirroring supplements backups and never replaces them.
+
+</MultipleChoice>
+
+## Redundant Disks: RAID {/* #redundant-disks-raid */}
+
+These questions test [Redundant Disks: RAID](/isc/information-systems/availability#redundant-disks-raid).
+
+<MultipleChoice id="MCQ-ISC-00851">
+
+Bear Co. needs a storage array for its ERP database with at least 12 TB of usable space that keeps running, with no data lost, if any two disks fail at the same time. It will use 3 TB disks, which cost \$400 each. What is the fewest disks Bear can use?
+
+- 4 disks
+  > Four 3 TB disks hold 12 TB only as RAID 0, striping with no redundant copy, which loses data if any one disk fails.
+- 5 disks
+  > This is RAID 5: (5 - 1) × 3 TB = 12 TB, but its single set of parity survives only one failed disk.
+- [o] 6 disks
+  > RAID 6 gives up two disks' worth of space to its two sets of parity: (6 - 2) × 3 TB = 12 TB, and any two disks can fail.
+- 8 disks
+  > This is RAID 10, mirrored pairs that give up half the space: 8 × 3 TB ÷ 2 = 12 TB. It survives one failure in each pair, but not any two, since both disks of one pair could fail.
+
+Surviving any two disk failures points to RAID 6, which stripes data with two sets of parity and gives up two disks' worth of space. Usable space is (number of disks - 2) × 3 TB, so 12 TB takes 12 ÷ 3 + 2 = 6 disks. RAID 5 would reach 12 TB with 5 disks but survives only one failure, and RAID 10 would need 8 disks and could still lose data if both disks of one mirrored pair failed. The price of each disk does not enter the count. Whatever the level, the array still needs backups, because RAID copies a deletion or an encrypted file to every disk.
+
+</MultipleChoice>
+
+## Business Impact Analysis (BIA) {/* #business-impact-analysis-bia */}
+
+These questions test [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).
+
+<MultipleChoice id="MCQ-ISC-00852">
+
+During Polar Inc.'s business impact analysis, the sales manager explains that all orders arrive by phone and are also written on paper forms, so the team could re-enter up to 6 hours of lost orders. Customers will accept a delay of up to 12 hours in processing their orders, but after 4 days many would move to competitors for good. IT says it can currently restore the order system from backup in about 8 hours. What recovery point objective and recovery time objective should the analysis set for the order system, respectively?
+
+- 6 hours; 8 hours
+  > The 8 hours is what IT can do now, not what the business needs. Objectives come from the impact of a disruption, and the recovery design is then measured against them.
+- [o] 6 hours; 12 hours
+  > Six hours of orders can be re-entered, so that much data loss is acceptable, and customers accept up to 12 hours of downtime, the longest acceptable time to restore.
+- 6 hours; 96 hours
+  > Four days, or 96 hours, is when the damage becomes irreversible: the maximum tolerable downtime. The recovery time objective is the shorter 12 hours customers accept.
+- 12 hours; 6 hours
+  > This reverses the two objectives. The recovery point objective measures acceptable data loss, the 6 hours of orders that can be re-entered, and the recovery time objective measures acceptable downtime.
+
+A business impact analysis sets objectives from what a disruption would do to the business. The recovery point objective is the largest acceptable data loss, measured in time: Polar can re-enter 6 hours of orders from paper, so the RPO is 6 hours, and the order system must be backed up or replicated at least that often. The recovery time objective is the longest acceptable time to restore the function: customers tolerate 12 hours. The maximum tolerable downtime is 4 days, or 96 hours, the point at which customers leave for good, and the RTO sits well inside it. IT's current 8-hour restore meets the 12-hour RTO, but it is a fact to test against the objective, not the objective itself.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-ISC-00853">
+
+Grizzly Inc.'s business impact analysis finds that an outage of its online store would lose about \$8,000 of sales an hour from the moment it starts. An outage of its payroll system would cause no harm until the next payday, five days away, but a missed payday would bring legal penalties and lasting damage to employee relations. Which system should have the shorter recovery time objective?
+
+- [o] The online store, because its losses begin at once
+  > The recovery time objective reflects how soon the damage starts and how fast it grows. The store loses sales from the first hour, so it must come back within hours.
+- The online store, because its losses are financial
+  > The store is the right system, but not because its losses are financial. The analysis weighs legal, operational, and reputational impact too; what sets the RTO is how soon the harm arrives.
+- Payroll, because a missed payday brings legal penalties
+  > The penalties are serious, but they arrive only on payday, five days away. Payroll can be down for days without harm, so its RTO can be far longer than the store's.
+- Payroll, because its harm could not be undone
+  > Harm that cannot be undone marks the maximum tolerable downtime, but for payroll that point is days away. The store's harm starts at once, so it needs the shorter objective.
+
+A business impact analysis assesses the impact of a disruption on each function, financial, operational, legal, and reputational, and how that impact grows over time, and then sets recovery objectives from it. The recovery time objective is the longest acceptable time to restore a function. Grizzly's store starts losing about \$8,000 of sales in the first hour, so its RTO must be measured in hours. Payroll causes no harm for five days, so it can wait much longer, though it must be back before payday, when the penalties would start. Severe harm far off calls for a later deadline, not an earlier one: the timing of the harm, not its kind, decides which function must come back first.
+
+</MultipleChoice>
+
+## Measures of System Availability {/* #measures-of-system-availability */}
+
+These questions test [Measures of System Availability](/isc/information-systems/availability#measures-of-system-availability).
+
+<MultipleChoice id="MCQ-ISC-00854">
+
+Kingfisher Industries' service level agreement with its cloud ERP provider promises 99.5% availability during an agreed service time of 7 a.m. to 7 p.m., Monday through Friday. The provider's scheduled maintenance runs for 6 hours each Saturday night. In a 30-day month with 22 business days, what is the most downtime during the agreed service time that the provider can have and still meet the agreement?
+
+- [o] 1.32 hours
+  > The agreed service time is 12 hours × 22 business days = 264 hours, and 0.5% of 264 hours is 1.32 hours, about 79 minutes.
+- 1.80 hours
+  > This applies 12 hours a day to all 30 days, or 360 hours. Weekends are outside the agreed service time, so they are not part of the base.
+- 2.64 hours
+  > This counts every hour of the 22 business days, or 528 hours. The agreement covers only 7 a.m. to 7 p.m., so nights are outside the base.
+- 3.60 hours
+  > This uses every hour of the month, 720 hours, as for an agreement that runs around the clock. Only the 264 hours of agreed service time count.
+
+Availability is (agreed service time - downtime) ÷ agreed service time, so the most downtime allowed is the agreed service time times the share that may be lost. Kingfisher's agreed service time is 12 hours a day for 22 business days, or 264 hours. At 99.5% availability, the provider may lose 0.5% of that: 264 × 0.005 = 1.32 hours, about 79 minutes. The Saturday maintenance falls outside the agreed service time, so it is not downtime under the agreement and uses none of the allowance.
+
+</MultipleChoice>
+
+## Availability from MTBF and MTTR {/* #availability-from-mtbf-and-mttr */}
+
+These questions test [Availability from MTBF and MTTR](/isc/information-systems/availability#availability-from-mtbf-and-mttr).
+
+<MultipleChoice id="MCQ-ISC-00855">
+
+Panda Industries' warehouse system runs an average of 594 hours between failures and takes an average of 6 hours to repair, for availability of 99%. Management is weighing four projects. Which project would raise availability by lowering the mean time to repair (MTTR) rather than by raising the mean time between failures (MTBF)?
+
+- Buying servers with a better record of reliability
+  > More reliable hardware fails less often. That raises the MTBF; it does not change how long each repair takes.
+- Adding redundant disks and fans to each server
+  > Redundant components keep a single part's failure from stopping the system, so the system fails less often. That raises the MTBF.
+- Testing and approving every change before release
+  > Disciplined change management prevents failures caused by faulty changes, which raises the MTBF rather than speeding repairs.
+- [o] Monitoring that alerts staff to a failure at once
+  > A failure noticed at once is repaired sooner, because no time passes before anyone knows of it. That lowers the MTTR.
+
+Availability is MTBF ÷ (MTBF + MTTR), so there are two ways to raise it. Fewer failures raise the MTBF: more reliable hardware, redundant components, and disciplined change management. Faster repairs lower the MTTR: monitoring that detects a failure at once, spare parts on hand, documented recovery procedures, and automatic failover. Panda's system is now at 594 ÷ (594 + 6) = 99%. Monitoring works on the repair side: if it cut the average repair to 4 hours, availability would rise to 594 ÷ 598, about 99.33%. Cutting repair time is often the cheaper route.
+
+</MultipleChoice>
+
+## Data Backup Types {/* #data-backup-types */}
+
+These questions test [Data Backup Types](/isc/information-systems/availability#data-backup-types).
+
+<MultipleChoice id="MCQ-ISC-00856">
+
+Panda Industries takes a full backup of its 300 GB inventory database every Saturday night and a partial backup every other night of the week. The database fails on Thursday morning, before any backup that day. To recover the data as of Wednesday night, how many backup sets must Panda restore if its partial backups are differential, and if they are incremental, respectively?
+
+- 1; 4
+  > This counts only the partial backups. Differential and incremental backups hold only changes, so either way Saturday's full backup must be restored first.
+- 2; 2
+  > The differential count is right, but only a differential holds every change since the full backup. Each incremental holds only the changes since the backup before it, so all four are needed after the full backup.
+- [o] 2; 5
+  > Differential: Saturday's full backup and Wednesday's differential. Incremental: Saturday's full backup and the Sunday, Monday, Tuesday, and Wednesday incrementals, in order.
+- 5; 2
+  > This reverses the two. Each differential holds every change since the full backup, so only the latest is needed, while every incremental must be restored.
+
+A differential backup copies everything changed since the last full backup, so a restore needs the full backup and the latest differential: Saturday's full backup and Wednesday night's differential, 2 sets. An incremental backup copies only what changed since the last backup of any type, so a restore needs the full backup and every incremental since, in order: Saturday's full backup and the Sunday, Monday, Tuesday, and Wednesday incrementals, 5 sets. That is the trade-off: incrementals are the quickest to take and use the least storage, but they are the slowest to restore. The size of the database does not change either count.
+
+</MultipleChoice>
+
+## Recovery Considerations {/* #recovery-considerations */}
+
+These questions test [Recovery Considerations](/isc/information-systems/availability#recovery-considerations).
+
+<MultipleChoice id="MCQ-ISC-00857">
+
+Polar Inc.'s billing system has a recovery point objective of 4 hours and a recovery time objective of 24 hours. IT backs up the database every 3 hours, encrypts each backup, and writes it to a second disk inside the production server. The restore procedure is documented, and a test restore last month took 20 hours. Which finding is a weakness in the backup strategy?
+
+- Backups are taken every 3 hours.
+  > Backups every 3 hours mean at most 3 hours of data could be lost, within the 4-hour recovery point objective.
+- A test restore took 20 hours.
+  > A tested restore of 20 hours fits within the 24-hour recovery time objective, and testing restores is itself sound practice.
+- Each backup is encrypted before it is stored.
+  > Backups holding sensitive data need the same protection as the original, so encryption is part of a sound strategy.
+- [o] Backups are stored in the production server.
+  > A backup on the same server is lost along with it if the server fails, the site is destroyed, or ransomware reaches it. Backups belong in a separate location.
+
+Evaluate a backup strategy one question at a time. Frequency: backups every 3 hours meet the 4-hour RPO. Restore time: the tested restore of 20 hours meets the 24-hour RTO, and the procedure is documented. Protection: the backups are encrypted. Location: the backups sit on a disk inside the production server, so anything that destroys or locks up the server, from a hardware failure to a fire to ransomware, takes the backups with it. Polar should copy them to a separate location, off site, and keep at least one copy offline or unchangeable.
+
+</MultipleChoice>
+
+## Backup Retention and the 3-2-1 Rule {/* #backup-retention-and-the-3-2-1-rule */}
+
+These questions test [Backup Retention and the 3-2-1 Rule](/isc/information-systems/availability#backup-retention-and-the-3-2-1-rule).
+
+<MultipleChoice id="MCQ-ISC-00858">
+
+Kodiak Corp. keeps four copies of its accounting data: the production database at headquarters, a replica at a second data center kept current by asynchronous replication, a nightly backup on a disk appliance connected to the headquarters network, and a weekly backup on tape stored offline in an off-site vault. Ransomware spreads across Kodiak's network and encrypts every file it can reach. Which copy can Kodiak restore clean data from?
+
+- The replica at the second data center
+  > Replication copies each change to the replica shortly after it occurs, including the encrypted files, so the replica is encrypted too.
+- The nightly backup on the disk appliance
+  > The appliance is connected to the network, and ransomware looks for backups it can reach and encrypts them too.
+- [o] The weekly backup on tape in the vault
+  > The tape is offline, so the ransomware cannot reach it. It is the clean copy, though the work done since it was taken must be redone.
+- The production database, once the ransomware is removed
+  > Removing the ransomware stops further damage, but the files it already encrypted stay encrypted. Production is the copy that was attacked.
+
+Each copy guards against a different failure. Replication gives a fast failover after an outage, but it copies an attack as faithfully as good data. A backup that can be reached over the network can be found and encrypted, because ransomware looks for backups. That is why many organizations, beyond the 3-2-1 rule's three copies on two types of storage with one off site, keep one copy offline or immutable. Kodiak's tape in the vault is that copy: it restores clean data as of the day it was taken, and the work entered since then must be entered again.
+
+</MultipleChoice>
+
+## Availability Controls in a SOC 2® Engagement {/* #availability-controls-in-a-soc-2-engagement */}
+
+These questions test [Availability Controls in a SOC 2® Engagement](/isc/information-systems/availability#availability-controls-in-a-soc-2-engagement).
+
+<MultipleChoice id="MCQ-ISC-00859">
+
+In a SOC 2® Type 2 examination of Bear Co.'s payroll processing service that includes the availability category, the service auditor tests a control under which IT compares server and storage use with forecasts of demand each month and adds capacity when use passes 75%. Which availability criterion does this control most directly address?
+
+- [o] A1.1, monitoring and managing processing capacity
+  > A1.1 calls for the entity to monitor and manage processing capacity so it can meet demand, adding capacity when needed, which is what the monthly comparison does.
+- A1.2, backup processes and recovery infrastructure
+  > A1.2 covers environmental protections, software, data backups, and recovery infrastructure. Adding servers to meet growing demand is about capacity, not recovery.
+- A1.3, testing of recovery plan procedures
+  > A1.3 covers testing the recovery plan, including whether backup data can be restored. Comparing use with forecasts tests no recovery procedure.
+- Processing integrity, complete and timely processing
+  > Processing integrity is a separate category, about whether processing is complete, valid, accurate, timely, and authorized. Capacity to meet demand is named in the availability criteria, in A1.1.
+
+When a SOC 2® engagement includes the availability category, three criteria apply in addition to the common criteria. A1.1 covers monitoring and managing processing capacity so the system can meet demand; A1.2 covers environmental protections, software, data backup processes, and recovery infrastructure, including offsite backups and alternate processing sites; and A1.3 covers testing the recovery plan procedures, including whether backup data is complete and can be restored. Bear's monthly comparison of use with forecasts, followed by added capacity, is a capacity control, so it maps to A1.1. Because the examination is Type 2, the auditor also tests whether the comparison was actually made each month of the period.
+
+</MultipleChoice>

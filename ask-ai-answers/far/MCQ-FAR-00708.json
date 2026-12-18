@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00708",
+  "hash": "19c5b6502ecd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00708.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Valuing stock warrants with a binomial option pricing model.\" The income approach converts future amounts, such as cash flows or earnings, to a single present value, and option pricing models do exactly that.\n\n**Pricing a bond from the quoted prices of similar benchmark bonds.** This is matrix pricing, which uses prices from market transactions in comparable securities. It is a market approach technique.\n\n**Applying comparable companies' price-to-earnings ratios.** Market multiples, such as P/E or EV/EBITDA, come from the prices of comparable companies, so they are a market approach technique too. Earnings appear in the ratio, but the value comes from other companies' market prices, not from discounting future amounts.\n\n**Valuing stock warrants with a binomial option pricing model.** This is the answer. Option pricing models, such as binomial and Black-Scholes models, convert the warrants' possible future payoffs to a single present value, which places them in the income approach.\n\n**Estimating the cost to replace a machine's service capacity.** Current replacement cost, adjusted for obsolescence, is the cost approach.\n\nThe trap is the P/E ratio: the word \"earnings\" suggests the income approach, but a multiple taken from market prices is a market approach technique.",
+      "followups": [
+        "What is the multi-period excess earnings method used for?",
+        "Would matrix pricing be Level 1 or Level 2?",
+        "Can an entity use more than one approach at once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00708.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how valuation techniques sort into ASC 820's three approaches. The approach depends on what the technique works from:\n\n| Approach | Works from | Techniques |\n|---|---|---|\n| Market | Prices and other information from market transactions in identical or comparable items | Quoted prices, matrix pricing, market multiples (P/E, EV/EBITDA) |\n| Cost | The amount needed today to replace an asset's service capacity | Current replacement cost less obsolescence |\n| Income | Future amounts converted to a single present value | Discounted cash flow models, option pricing models (binomial, Black-Scholes), the multi-period excess earnings method |\n\nAn option pricing model estimates what a warrant's possible future payoffs are worth today. That conversion of future amounts to one present value is the mark of the income approach, so the binomial model for the warrants is the answer.\n\nThe other three choices each belong elsewhere: matrix pricing and P/E multiples to the market approach, and replacement cost to the cost approach. Whatever the approach, an entity uses a technique that is appropriate and for which sufficient data are available, and it maximizes the use of observable inputs. See [Valuation Approaches](/far/special-topics-and-transactions/fair-value-measurement#valuation-approaches).",
+      "followups": [
+        "Which approach suits a specialized machine?",
+        "Does the approach decide the hierarchy level?",
+        "How does matrix pricing value a bond?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00708.mcq-explain-choices": 1,
+    "MCQ-FAR-00708.mcq-concept": 1,
+    "MCQ-FAR-00708.mcq-remember": 1
+  }
+}

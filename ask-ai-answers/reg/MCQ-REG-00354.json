@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00354",
+  "hash": "e2a4d681ad16",
+  "answers": [
+    {
+      "id": "MCQ-REG-00354.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $65,000. For an individual, the business income limit is the net taxable income from all actively conducted trades or businesses plus wages earned as an employee, figured before the Section 179 deduction: $35,000 - $10,000 + $40,000 = $65,000. Mateo deducts $65,000 and carries $90,000 - $65,000 = $25,000 forward.\n\n**$25,000.** This nets the two businesses, $35,000 - $10,000, but leaves out the wages. Working as an employee is treated as a trade or business, so the $40,000 of wages counts.\n\n**$35,000.** This uses only the landscaping business that bought the equipment. The limit combines all of Mateo's active businesses, including the snow-removal loss, plus his wages.\n\n**$65,000.** This is the answer. Landscaping profit of $35,000, less the $10,000 snow-removal loss, plus $40,000 of wages is $65,000, which is less than the $90,000 elected.\n\n**$75,000.** This adds the wages but leaves out the snow-removal loss: $35,000 + $40,000. Income and losses from all active businesses are netted, so a loss from one reduces the income from another.\n\nThe $6,000 of dividends is there to distract. Dividends from a brokerage account are investment income and do not count toward the limit.",
+      "followups": [
+        "When can Mateo deduct the $25,000 carryforward?",
+        "What if Mateo filed a joint return with a working spouse?",
+        "Does half of self-employment tax reduce the limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00354.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the Section 179 business income limit for an individual. Section 179 cannot exceed the taxable income from the taxpayer's active trades or businesses, and any amount elected above the limit carries forward. For an individual, drafts often draw the limit from the wrong set of income.\n\nWhat counts:\n\n- taxable income from every trade or business the individual actively conducts, added together, so a loss from one reduces the income from another, and\n- wages, salaries, and tips earned as an employee, because working as an employee is treated as a trade or business.\n\nWhat does not: investment income, such as interest on personal savings, dividends, and gains from a brokerage account. The total is figured before the Section 179 deduction itself, the deduction for one-half of self-employment tax, and any net operating loss carryover, and on a joint return both spouses' amounts are combined.\n\n| Mateo's item | Amount |\n|---|---:|\n| Landscaping profit before Section 179 | $35,000 |\n| Snow-removal loss | (10,000) |\n| Wages from the nursery | 40,000 |\n| Dividends | Left out |\n| Business income limit | $65,000 |\n\nMateo elected $90,000, so he deducts $65,000 and carries the remaining $25,000 to 2027, where it is deductible subject to that year's limits. See [The Business Income Limit for Individuals](/reg/property-transactions/how-to-review-a-depreciation-schedule#the-business-income-limit-for-individuals).",
+      "followups": [
+        "What if the snow-removal loss had been $50,000?",
+        "Why do wages count as business income here?",
+        "How does a corporation's business income limit differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00354.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide what counts.** Landscaping profit before Section 179: counts. Snow-removal loss: counts, because Mateo actively runs that business. Nursery wages: count, because working as an employee is a trade or business. Dividends: investment income, left out.\n2. **Net the active businesses.** $35,000 - $10,000 = $25,000.\n3. **Add the wages.** $25,000 + $40,000 = $65,000. This is the business income limit.\n4. **Compare with the amount elected.** Mateo elected $90,000, and the dollar limit does not bind, so the deduction is the lesser of $90,000 and $65,000: $65,000.\n5. **Carry the rest forward.** $90,000 - $65,000 = $25,000 carries to 2027.\n\nThe answer is $65,000. On the exam, sort an individual's income into three piles, active business, wages, and investment, before adding anything. Only the first two count.",
+      "followups": [
+        "What if Mateo had no wages at all?",
+        "Is the carryforward subject to 2027's limits?",
+        "Is the limit figured before or after Section 179?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00354.mcq-explain-choices": 1,
+    "MCQ-REG-00354.mcq-concept": 1,
+    "MCQ-REG-00354.mcq-steps": 1
+  }
+}

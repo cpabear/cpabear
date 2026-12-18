@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01192",
+  "hash": "485771ab6f33",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01192.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $260,000. Property received in a like-kind exchange goes on the depreciation schedule at a carryover basis, its FMV less the deferred gain, and exchange expenses first reduce the cash boot received.\n\n**$240,000.** This starts from the warehouse's $260,000 basis, subtracts all $50,000 of cash received, and adds the $30,000 of gain. It forgets that the $20,000 of exchange expenses offset part of the cash. Form 8824 subtracts expenses from the boot received, so only $30,000 of net boot comes out of basis.\n\n**$260,000.** This is the answer. Realized gain is $650,000 + $50,000 - $20,000 - $260,000 = $420,000. Net boot is $50,000 - $20,000 = $30,000, which is the gain recognized. Basis is $260,000 - $30,000 + $30,000 = $260,000, which checks against the $650,000 FMV less the $390,000 deferred gain.\n\n**$290,000.** This adds the $30,000 of gain to the warehouse's basis but never subtracts the boot received. Cash Grizzly takes out of the exchange is a recovery of part of its investment, so it reduces the new property's basis.\n\n**$650,000.** This is the draft's figure, the value of the office building and land. That would be their basis only in a taxable purchase. Here $390,000 of gain is deferred, and the deferral lives on as a lower basis, which means smaller depreciation deductions going forward.\n\nThe reviewer ties the boot and the expenses to the closing statements, then confirms that the depreciation schedule uses the carryover basis, split between the building and the land by their values.",
+      "followups": [
+        "How is the $260,000 split between building and land?",
+        "What if Grizzly had received no cash at all?",
+        "What if the other party assumed Grizzly's mortgage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01192.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a reviewer checks the basis of property received in a like-kind exchange, the number that goes on the depreciation schedule.\n\nThe idea: a like-kind exchange defers gain rather than forgiving it. The deferred gain is preserved by giving the new property a lower basis than its value, so the gain shows up later through smaller depreciation deductions or a larger gain on a sale.\n\nThe rule: realized gain is the FMV received plus boot received, less exchange expenses and the basis given up. Gain is recognized to the extent of net boot received, and Form 8824 subtracts exchange expenses from the boot received, though not below zero. The new property's basis is its FMV less the deferred gain, which equals the old basis, less net boot received, plus gain recognized.\n\nHere: realized gain is $680,000 - $260,000 = $420,000. Net boot is $50,000 of cash less $20,000 of expenses, or $30,000, so $30,000 is recognized and $390,000 is deferred. The office building and land take $650,000 - $390,000 = $260,000. The draft's $650,000 would give Grizzly depreciation on gain it never paid tax on.\n\nSee [Like-Kind Exchanges on Form 8824](/tcp/property-transactions/how-to-review-asset-disposition-schedules#like-kind-exchanges-on-form-8824), which lists the dates, the boot, and the basis as the three things to tie to the closing statements.",
+      "followups": [
+        "What deadlines apply if this were a deferred exchange?",
+        "Why are related-party exchanges reported for two more years?",
+        "What if Grizzly's expenses exceeded the cash it received?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01192.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the amount realized.** $650,000 FMV + $50,000 cash - $20,000 expenses = $680,000.\n2. **Compute the realized gain.** $680,000 - $260,000 = $420,000.\n3. **Net the boot.** $50,000 cash - $20,000 expenses = $30,000 of net boot received.\n4. **Find the gain recognized.** The lesser of $30,000 or $420,000 = $30,000.\n5. **Find the deferred gain.** $420,000 - $30,000 = $390,000.\n6. **Compute the basis.** $650,000 - $390,000 = $260,000. Check: $260,000 - $30,000 + $30,000 = $260,000.\n\nThe answer is $260,000. On the exam, compute basis both ways, FMV less deferred gain and old basis plus adjustments, and make sure they agree.",
+      "followups": [
+        "What if Grizzly had paid $50,000 instead of receiving it?",
+        "Would the answer change if expenses were $60,000?",
+        "Where does the $30,000 gain go on the return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01192.mcq-explain-choices": 1,
+    "MCQ-TCP-01192.mcq-concept": 1,
+    "MCQ-TCP-01192.mcq-steps": 1
+  }
+}

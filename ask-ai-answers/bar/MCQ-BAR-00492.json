@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00492",
+  "hash": "f7d4b19e8d5a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00492.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $210,000. Year 1 amortization was the greater of $700,000 × ($800,000 ÷ $2,000,000) = $280,000 and $700,000 ÷ 4 = $175,000, leaving $420,000. The Year 2 ratio uses the latest estimate: $300,000 ÷ ($300,000 + $300,000) = 50%, so the revenue-based amount is $420,000 × 50% = $210,000, more than the straight-line $420,000 ÷ 3 = $140,000.\n\n**$140,000.** This keeps the original estimate, under which $2,000,000 - $800,000 = $1,200,000 of revenue was still expected at the start of Year 2. The ratio would then be $300,000 ÷ $1,200,000 = 25%, giving $105,000, below the straight-line floor of $140,000. A change in the estimate is absorbed prospectively, through the current year's ratio, which uses the latest estimate of future revenue.\n\n**$175,000.** This is straight-line amortization of the original $700,000 over the original 4 years, the way internal-use software is amortized. Software to be sold is amortized at the greater of the revenue-based and straight-line amounts, both applied to the unamortized cost.\n\n**$210,000.** This is the answer: the revised ratio applied to the $420,000 unamortized cost.\n\n**$350,000.** This applies the 50% ratio to the original $700,000 cost. The ratio is applied to the unamortized cost at the start of the year.\n\nThe $40,000 of future costs does not affect amortization. It enters the net realizable value test: $300,000 - $40,000 = $260,000 exceeds the $210,000 left after Year 2, so no write-down is needed.",
+      "followups": [
+        "Is Year 1 amortization restated for the new estimate?",
+        "What if NRV had fallen below $210,000?",
+        "How is Year 3 amortization computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00492.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change in the revenue estimate flows into amortization of software to be sold. ASC 985-20 does not go back and fix earlier years. It absorbs the change prospectively, through the current year's revenue ratio.\n\nThe rule: each year's ratio is current gross revenue divided by current gross revenue plus the anticipated future gross revenue under the latest estimate, applied to the unamortized cost at the start of the year. The straight-line floor still applies over the remaining economic life. Amortization already recorded is not restated.\n\n| | Year 1 | Year 2 |\n|---|--:|--:|\n| Unamortized cost, beginning of year | $700,000 | $420,000 |\n| Revenue ratio | $800,000 ÷ $2,000,000 = 40% | $300,000 ÷ $600,000 = 50% |\n| Revenue-based amount | $280,000 | $210,000 |\n| Straight-line amount | $700,000 ÷ 4 = $175,000 | $420,000 ÷ 3 = $140,000 |\n| Amortization (greater) | $280,000 | $210,000 |\n\nThe cut in expected revenue makes Year 2 a larger share of what is left, so amortization speeds up. A lower estimate does not by itself mean the asset is impaired; the net realizable value test still applies at each balance sheet date. Here NRV is $300,000 - $40,000 = $260,000, above the $210,000 left, so there is no write-down. See [When the Revenue Estimate Changes](/bar/technical-accounting-assets-and-revenue/internally-developed-software#when-the-revenue-estimate-changes).",
+      "followups": [
+        "What if Kodiak had raised its revenue estimate instead?",
+        "How is the straight-line floor computed after a change?",
+        "Which future costs reduce net realizable value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00492.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 amortization.** Revenue-based: $700,000 × ($800,000 ÷ $2,000,000) = $280,000. Straight-line: $700,000 ÷ 4 = $175,000. The greater is $280,000.\n2. **Unamortized cost at the start of Year 2.** $700,000 - $280,000 = $420,000.\n3. **Year 2 ratio with the latest estimate.** $300,000 ÷ ($300,000 + $300,000) = 50%.\n4. **Revenue-based amount.** $420,000 × 50% = $210,000.\n5. **Straight-line amount.** $420,000 ÷ 3 remaining years = $140,000.\n6. **Take the greater.** $210,000.\n7. **Run the NRV test.** Remaining cost $420,000 - $210,000 = $210,000; NRV $300,000 - $40,000 = $260,000. No write-down.\n\nThe answer is $210,000.\n\nOn the exam, when an estimate changes at year-end, put the new estimate into that same year's denominator, and leave earlier years alone.",
+      "followups": [
+        "What entry records Year 2 amortization?",
+        "What if expected future costs had been $100,000?",
+        "Where does Kodiak report this amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00492.mcq-explain-choices": 1,
+    "MCQ-BAR-00492.mcq-concept": 1,
+    "MCQ-BAR-00492.mcq-steps": 1
+  }
+}

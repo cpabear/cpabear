@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01340",
+  "hash": "523d49545520",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01340.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900,000. The four quarterly seasonal indexes add up to 4.00, so the missing fourth-quarter index is 0.60, and the forecast is Year 2's average quarter times 0.60.\n\n**$750,000.** This applies the 0.60 index to Year 1's average quarter: $5,000,000 ÷ 4 = $1,250,000, and $1,250,000 × 0.60 = $750,000. The forecast is for Year 2, so it starts from Year 2's projected sales, which include the 20% growth.\n\n**$900,000.** This is the answer. The fourth-quarter index is 4.00 - (0.90 + 1.20 + 1.30) = 0.60. Year 2 sales are $5,000,000 × 1.20 = $6,000,000, an average quarter of $1,500,000, and $1,500,000 × 0.60 = $900,000.\n\n**$1,500,000.** This is the average quarter with no seasonal adjustment, as if the missing index were 1.00. The three given indexes already total 3.40, so the fourth quarter must be well below average to bring the total to 4.00.\n\n**$2,500,000.** This divides the average quarter by the index: $1,500,000 ÷ 0.60 = $2,500,000. Dividing by an index deseasonalizes actual results; to seasonalize a forecast, multiply.\n\nA quick check confirms the answer: the four quarters' forecasts, $1,350,000, $1,800,000, $1,950,000, and $900,000, add up to the $6,000,000 annual forecast.",
+      "followups": [
+        "How would Polar deseasonalize its actual fourth-quarter sales?",
+        "What does an index of 1.30 mean in plain terms?",
+        "Why must quarterly indexes add up to 4.00?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01340.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how seasonal indexes spread an annual forecast across the quarters, and the fact that the indexes add up to 4.00.\n\nThe idea: many businesses sell more in some seasons than in others. A trend gives you the year's total, but not how it falls across the quarters. A seasonal index compares each quarter with an average quarter: 1.30 means 30% above average, and 0.60 means 40% below.\n\nThe rules: the four quarterly indexes average 1.00, so they sum to 4.00. To seasonalize an annual forecast, divide it by 4 to get the average quarter, then multiply by the quarter's index. To deseasonalize actual results, divide them by the index.\n\nApplied to Polar: the given indexes total 0.90 + 1.20 + 1.30 = 3.40, so the fourth quarter's index is 4.00 - 3.40 = 0.60. Year 2 sales are $5,000,000 × 1.20 = $6,000,000, or $1,500,000 for an average quarter. The fourth quarter typically runs 40% below that, so its forecast is $1,500,000 × 0.60 = $900,000. The other three quarters come to $1,350,000, $1,800,000, and $1,950,000, and all four add back to $6,000,000, which confirms the indexes are consistent.\n\nSee [Seasonal Indexes](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#seasonal-indexes).",
+      "followups": [
+        "What if Polar's actual first-quarter sales were $1,260,000?",
+        "How would seasonal indexes work with monthly data?",
+        "Why can't a moving average show seasonal swings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01340.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the missing index.** The four indexes sum to 4.00: 4.00 - (0.90 + 1.20 + 1.30) = 4.00 - 3.40 = 0.60.\n2. **Project Year 2 sales.** $5,000,000 × 1.20 = $6,000,000.\n3. **Find the average quarter.** $6,000,000 ÷ 4 = $1,500,000.\n4. **Seasonalize.** $1,500,000 × 0.60 = $900,000.\n5. **Check.** $1,350,000 + $1,800,000 + $1,950,000 + $900,000 = $6,000,000.\n\nPolar should forecast $900,000 for the fourth quarter. On the exam, multiply to put a season into a forecast and divide to take it out of actual results.",
+      "followups": [
+        "What is Polar's second-quarter forecast for Year 2?",
+        "How would the answer change with 10% growth?",
+        "What annual rate would $1,950,000 of third-quarter sales imply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01340.mcq-explain-choices": 1,
+    "MCQ-BAR-01340.mcq-concept": 1,
+    "MCQ-BAR-01340.mcq-steps": 1
+  }
+}

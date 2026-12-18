@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00575",
+  "hash": "d6a3a4320da0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00575.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700,000. R&D expense includes the people doing the work, outside parties working on Grizzly's own project, items with no alternative future use, and materials consumed, but not general and administrative costs unrelated to research.\n\n**$520,000.** This capitalizes the patent and amortizes it over its 10-year legal life: $200,000 ÷ 10 = $20,000, so $260,000 + $40,000 + $90,000 + $20,000 + $110,000 = $520,000. The patent was bought for this project only and has no alternative future use, so its full $200,000 is R&D expense when acquired.\n\n**$610,000.** This leaves out the university laboratory's $90,000 of fees: $700,000 - $90,000 = $610,000. Contract services that outside parties, such as contract labs and universities, perform for the entity's own R&D are R&D expense.\n\n**$700,000.** This is the answer: salaries $260,000 + benefits $40,000 + university fees $90,000 + patent $200,000 + materials consumed $110,000 = $700,000.\n\n**$740,000.** This expenses all $150,000 of materials bought: $700,000 + $40,000 = $740,000. The $40,000 still on hand is for future research projects, so it has an alternative future use and stays an asset until it is used.\n\nThe $70,000 of general and administrative costs is there to distract. Only indirect costs clearly related to R&D are included, so Grizzly reports it as general and administrative expense.",
+      "followups": [
+        "Would allocated overhead for the research lab be included?",
+        "What if the patent could be used on other projects?",
+        "Do employee benefits always follow salaries into R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00575.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which costs make up R&D expense.\n\nThe idea: R&D expense is meant to capture the full cost of the research effort, whoever performs it, while leaving out the company's general overhead and anything that still has a use beyond the project.\n\nThe rule: R&D expense includes\n\n- **Salaries, wages, and benefits** of employees engaged in R&D.\n- **Contract services**, the cost of work outside parties perform for the entity's own R&D.\n- **Materials, equipment, and purchased intangibles**: the full cost of items with no alternative future use, and only the consumption, depreciation, or amortization of items that have one.\n- A **reasonable allocation of indirect costs** clearly related to R&D. General and administrative costs not clearly related to R&D are excluded.\n\nApplied to Grizzly:\n\n| Cost | Included | Amount |\n|---|---|--:|\n| Salaries | Yes | $260,000 |\n| Benefits | Yes | 40,000 |\n| University laboratory fees | Yes, contract services | 90,000 |\n| Patent, this project only | Yes, full cost | 200,000 |\n| Materials consumed | Yes | 110,000 |\n| Materials on hand | No, still an asset | 0 |\n| G&A not related to research | No | 0 |\n| R&D expense | | $700,000 |\n\nSee [Personnel, Contract Services, and Indirect Costs](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#personnel-contract-services-and-indirect-costs).",
+      "followups": [
+        "Would a contract lab's fees for a client's project count?",
+        "Why are the university's fees R&D if Grizzly didn't do the work?",
+        "Where do the $40,000 of materials on hand appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00575.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **People.** Salaries $260,000 + benefits $40,000 = $300,000.\n2. **Outside work on Grizzly's own project.** The university laboratory's fees are contract services: $90,000.\n3. **Patent.** Bought for this project only, with no alternative future use, so the full $200,000 is expensed now. Ignore the 10-year legal life.\n4. **Materials.** Only the $110,000 consumed. The other $150,000 - $110,000 = $40,000 is on hand for future projects and stays an asset.\n5. **Exclude G&A.** The $70,000 is not clearly related to research, so it is not R&D.\n6. **Add.** $300,000 + $90,000 + $200,000 + $110,000 = $700,000.\n\nThe answer is $700,000.\n\nOn the exam, list every cost in a column and mark it in, out, or partly in before adding. Each wrong choice here comes from one row marked the wrong way.",
+      "followups": [
+        "What if only $80,000 of materials had been consumed?",
+        "How would Grizzly record the patent purchase?",
+        "What if the G&A were clearly related to research?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00575.mcq-explain-choices": 1,
+    "MCQ-BAR-00575.mcq-concept": 1,
+    "MCQ-BAR-00575.mcq-steps": 1
+  }
+}

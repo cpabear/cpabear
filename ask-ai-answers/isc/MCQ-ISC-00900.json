@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00900",
+  "hash": "b2596f5b7ff1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00900.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Customers, Products, Invoices, InvoiceLines. With foreign key enforcement on, the database checks each row as it is inserted, so every parent table must be loaded before any child table that refers to it.\n\n**Customers, Products, Invoices, InvoiceLines.** This is the answer. Customers and Products refer to no other table, so they can go first. Each invoice's CustomerID then finds its customer, and each line's InvoiceID and ProductID find their invoice and product.\n\n**Invoices, Customers, Products, InvoiceLines.** The invoices would arrive before the customers they refer to. Every invoice's CustomerID would match nothing, so every invoice would be refused as an orphan.\n\n**Customers, Invoices, InvoiceLines, Products.** Customers and invoices load correctly, but the lines arrive before the products they refer to. Each line's ProductID would match nothing, so every line would be refused.\n\n**InvoiceLines, Invoices, Products, Customers.** This loads each child before its parents. Every invoice line and every invoice would be refused, and only Products and Customers would load.\n\n| Table | Refers to | Must load after |\n|---|---|---|\n| Customers | Nothing | Nothing |\n| Products | Nothing | Nothing |\n| Invoices | Customers | Customers |\n| InvoiceLines | Invoices, Products | Invoices and Products |\n\nA load with enforcement turned off would accept any order, and with it orphans such as the sample database's invoice 5007, so the loaded data would need an orphan check.",
+      "followups": [
+        "How would I check the loaded data for orphans?",
+        "What happens if a customer with invoices is deleted?",
+        "When may a foreign key value be NULL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00900.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests referential integrity: every foreign key value must match an existing record in the parent table, or be NULL where the design allows a missing link.\n\nA child record with no parent is an orphan, such as the sample database's invoice 5007, which points to customer 199, who does not exist. An enforced foreign key refuses an orphan when it is inserted, with an error such as \"FOREIGN KEY constraint failed.\" The check happens row by row, at the moment of each insert.\n\nThat timing decides the load order. A row is accepted only if every parent it names is already there, so parent tables must be loaded first. In Bear Co.'s database, Customers and Products are parents only. Invoices is a child of Customers. InvoiceLines is a child of both Invoices and Products, through the two foreign keys that make up its composite key.\n\nApplied to the move: Customers and Products go first, in either order, then Invoices, then InvoiceLines. Any order that puts a child ahead of one of its parents has every row of that child refused. An orphan is also a reporting problem, not only a loading one: an invoice with no matching customer vanishes from any report that joins invoices to customers.\n\nSee [Referential Integrity](/isc/data-management/relational-databases#referential-integrity).",
+      "followups": [
+        "Can Products be loaded before Customers?",
+        "Why does an orphan vanish from joined reports?",
+        "How is referential integrity applied across two systems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00900.mcq-explain-choices": 1,
+    "MCQ-ISC-00900.mcq-concept": 1
+  }
+}

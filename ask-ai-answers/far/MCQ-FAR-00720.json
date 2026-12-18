@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00720",
+  "hash": "0319c3ab2b68",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00720.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. The grant is a conditional contribution whose barrier is incurring allowable costs, and Bruin overcame $120,000 of that barrier in Year 1.\n\n**$0.** This waits until the whole program is finished. The barrier is overcome piece by piece: each allowable cost Bruin incurs entitles it to that much reimbursement, so revenue is recognized as the costs are incurred.\n\n**$90,000.** This is the cash received by December 31. Revenue does not follow cash here. Bruin earned its right to reimbursement for all $120,000 of costs incurred in Year 1, and the $30,000 the state paid in January, Year 2, is a receivable at year-end.\n\n**$120,000.** This is the answer: the allowable costs incurred in Year 1. Bruin records $120,000 of grant revenue, with $90,000 collected and a $30,000 receivable.\n\n**$300,000.** This recognizes the whole award when it is made, as if it were an unconditional promise. The state owes nothing for amounts Bruin does not spend on allowable costs, so the grant has a barrier and a right of release. The other $180,000 is not revenue yet; Bruin discloses it as a conditional promise.\n\nThe grant is a contribution in the first place because the state receives nothing of commensurate value in return. The job training benefits the public, and a benefit to the public is not value received by the government.",
+      "followups": [
+        "What would make a government grant an exchange transaction?",
+        "What journal entry records the $30,000 receivable?",
+        "How does Bruin disclose the remaining $180,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00720.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP accounts for a cost-reimbursement grant from a government. Two questions decide it.\n\n**Is it a contribution or an exchange?** In an exchange, each side gives up about equal value. A government that funds job training for local residents gets no value itself; the benefit goes to the public. So the grant is a contribution under the NFP contribution rules, not exchange revenue under ASC 606.\n\n**Is it conditional?** A promise is conditional only if it has both a barrier the NFP must overcome and a right of return or release if it does not. A cost-reimbursement grant has both: Bruin is entitled to money only as it incurs allowable costs (the barrier), and the state owes nothing for amounts Bruin does not spend (the release).\n\nA conditional contribution is recognized as its barrier is overcome. Here the barrier is overcome one dollar of cost at a time, so revenue equals allowable costs incurred:\n\n```journal\nDr. Cash[a] 90,000\nDr. Grant receivable[a] 30,000\nCr. Grant revenue[r] 120,000\n```\n\nThe remaining $300,000 - $120,000 = $180,000 is not recorded; Bruin discloses it as a conditional promise. Year 1 grant revenue is $120,000, regardless of when the state paid. See [Contributions: General Rules](/far/specialized-reporting/not-for-profit-accounting#contributions-general-rules).",
+      "followups": [
+        "How is a grant with no right of release recorded?",
+        "Why is a restriction on use not a condition?",
+        "Does ASU 2025-10 apply to grants to NFPs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00720.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the grant.** The state receives nothing of equal value; the training benefits the public. It is a contribution, not an exchange.\n2. **Test for a condition.** Bruin must incur allowable costs to be entitled to the money (a barrier), and the state owes nothing for unspent amounts (a right of release). The grant is conditional.\n3. **Measure the barrier overcome in Year 1.** Revenue is recognized as allowable costs are incurred: $120,000.\n4. **Split cash and receivable.** The state paid $90,000 by December 31, so the receivable is $120,000 - $90,000 = $30,000. The timing of payment does not change revenue.\n5. **Leave the rest unrecorded.** $300,000 - $120,000 = $180,000 is disclosed as a conditional promise, not recorded.\n\nGrant revenue for Year 1 is $120,000.\n\nOn the exam, a cost-reimbursement grant almost always means revenue equals the allowable costs incurred. Set aside both the award amount and the cash received.",
+      "followups": [
+        "What would Year 2 revenue be if Bruin spends $150,000?",
+        "Is the $30,000 receivable reported net of anything?",
+        "Would a $300,000 advance payment change Year 1 revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00720.mcq-explain-choices": 1,
+    "MCQ-FAR-00720.mcq-concept": 1,
+    "MCQ-FAR-00720.mcq-steps": 1
+  }
+}

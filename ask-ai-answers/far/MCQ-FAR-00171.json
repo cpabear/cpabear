@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00171",
+  "hash": "a7252f46320c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00171.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A guarantee of a bank loan made to an unrelated dealer.\" Remote loss contingencies generally need neither accrual nor disclosure, but guarantees of the debts of others are the exception: they are disclosed even when the chance of having to pay is remote.\n\n**A pending lawsuit by a customer claiming $300,000 of damages.** A remote loss contingency needs no disclosure, however large the claim. The size of the claim does not change the likelihood test, and disclosure begins only when a loss is at least reasonably possible.\n\n**A guarantee of a bank loan made to an unrelated dealer.** This is the answer. Bear has promised to pay the bank if the dealer defaults. Even with default remote, Bear discloses the nature of the guarantee and the maximum amount it could have to pay, because readers need to know about obligations Bear has taken on for others.\n\n**A regulator's claim for cleanup costs at a former plant site.** An environmental claim is a loss contingency like any other. With a remote chance of loss, no disclosure is required.\n\n**A possible expropriation of its assets in a foreign country.** The threat that a foreign government will seize Bear's assets is also a loss contingency. When the chance of loss is remote, no disclosure is required.\n\nThe question sets every matter at the same likelihood, so the only thing that can separate them is the kind of matter. Of the four, only a guarantee is disclosed regardless of likelihood.",
+      "followups": [
+        "What does Bear disclose about the guarantee?",
+        "What if the lawsuit loss became reasonably possible?",
+        "Must remote gain contingencies be disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00171.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the likelihood ladder for loss contingencies and its one exception for remote matters.\n\nA contingency is an existing condition with an uncertain outcome that a future event will resolve. For losses, the treatment rises with the likelihood:\n\n| Likelihood | Loss contingency |\n|---|---|\n| Probable | Accrue if reasonably estimable, and disclose |\n| Reasonably possible | Disclose only |\n| Remote | No disclosure required (except guarantees) |\n\nThe logic is that the notes should flag real exposures without burying readers in every unlikely claim. A remote lawsuit, cleanup claim, or expropriation threat is unlikely enough to leave out.\n\nGuarantees are treated differently. When Bear guarantees a dealer's bank loan, it has taken on an obligation for someone else's debt, one that readers could not otherwise see. So a guarantee of the debts of others is disclosed even when default is remote, including the nature of the guarantee and the maximum amount Bear could have to pay.\n\nApplied to Bear, all four matters are remote. The customer lawsuit, the regulator's cleanup claim, and the expropriation threat are ordinary loss contingencies, so none is accrued or disclosed. The dealer guarantee is the exception and must be disclosed. See [Contingencies](/far/financial-statement-presentation/notes-to-financial-statements#contingencies).",
+      "followups": [
+        "How are gain contingencies treated at each likelihood?",
+        "What if the cleanup loss were probable but not estimable?",
+        "Why does a guarantee get special treatment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00171.mcq-explain-choices": 1,
+    "MCQ-FAR-00171.mcq-concept": 1,
+    "MCQ-FAR-00171.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01015",
+  "hash": "38a6f2a9835f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01015.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to deliver the chairs to a carrier and arrange reasonable transportation. When a carrier is involved, a shipment contract is presumed, and this contract does not require delivery at a particular destination.\n\n**Make the chairs available at the Ohio plant.** This is the seller's basic duty when no carrier is involved: make the goods available at the seller's place of business and notify the buyer. This contract requires Panda to send the chairs by carrier, so Panda must do more than wait for Bear to collect them.\n\n**Deliver the chairs to Bear's warehouse in Denver.** That is the duty under a destination contract, such as one with an FOB destination term. Naming Bear's warehouse as the \"ship to\" address tells the carrier where to take the chairs, but it does not make Panda responsible for getting them there.\n\n**Deliver to a carrier and arrange reasonable transportation.** This is the answer. Because the contract requires shipment by carrier and does not require delivery at a destination, it is a shipment contract, and Panda's duty is to deliver conforming chairs to a carrier and arrange reasonable transportation.\n\n**Keep the chairs until Bear receives them, as a merchant.** This borrows a risk of loss rule. A merchant seller keeps the risk until the buyer receives the goods only when no carrier is involved. It does not describe the delivery duty, and it does not apply to goods shipped by carrier.",
+      "followups": [
+        "When would the risk of loss pass to Bear here?",
+        "Is a CIF contract a shipment or destination contract?",
+        "What does an FAS term require the seller to do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01015.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests delivery terms and the presumption in favor of shipment contracts.\n\n**The idea.** When goods travel by carrier, the seller's job can end at one of two points: handing the goods to the carrier, or getting them to the buyer. The UCC picks the first unless the parties clearly choose the second.\n\n**The rule.** Unless the parties agree otherwise, the seller's basic duty is to make the goods available at its place of business and notify the buyer. When a carrier is involved, the contract is either:\n\n- a **shipment contract**, in which the seller must deliver the goods to a carrier and arrange reasonable transportation (FOB shipping point, FAS, and CIF all create one); or\n- a **destination contract**, in which the seller must deliver the goods to a specified destination (FOB destination).\n\nA shipment contract is presumed.\n\n**Applied here.** Panda must send the chairs by carrier, so the no-carrier default does not apply. The contract has no FOB destination or similar term, and a \"ship to\" address only tells the carrier where to go. With nothing requiring Panda to deliver at a destination, the presumption makes this a shipment contract, and Panda completes delivery by handing conforming chairs to a carrier and arranging reasonable transportation to Denver.\n\nSee [Delivery Terms](/reg/business-law/sales-article-of-the-ucc#delivery-terms).",
+      "followups": [
+        "When does title to the chairs pass to Bear?",
+        "Who bears the loss if the chairs are damaged in transit?",
+        "What would change under an FOB destination term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01015.mcq-explain-choices": 1,
+    "MCQ-REG-01015.mcq-concept": 1
+  }
+}

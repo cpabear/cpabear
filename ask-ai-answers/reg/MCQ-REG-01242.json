@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01242",
+  "hash": "400d4bd79579",
+  "answers": [
+    {
+      "id": "MCQ-REG-01242.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $185,000. Ordinary business income nets only the items every partner treats the same way; anything that faces its own limit, rate, or netting at the partner level is separately stated.\n\n**$185,000.** This is the answer: $700,000 sales - $300,000 cost of goods sold - $150,000 wages - $40,000 guaranteed payment - $25,000 depreciation. The guaranteed payment belongs here as a deduction, and it is also reported on Jordan's K-1.\n\n**$191,000.** This adds the $6,000 gain on the land. The parking lot was used in the business for more than a year, so it is a §1231 asset, and land is not depreciated, so there is no §1245 recapture to put in ordinary income. The whole gain is separately stated §1231 gain, netted with each partner's other §1231 items.\n\n**$193,000.** This adds the $8,000 of qualified dividends. Dividends on investment stock are portfolio income, and qualified dividends get preferential rates, so they go on Schedule K separately.\n\n**$200,000.** This adds the $15,000 of net rental income. Rental real estate income is separately stated because each partner applies the passive activity rules to it.\n\nThe foreign income taxes are one more separately stated item, because each partner takes them as a credit or a deduction.\n\n| Item | Where it goes |\n|---|---|\n| Sales, cost of goods sold, wages, guaranteed payment, depreciation | Ordinary business income |\n| Qualified dividends | Separately stated |\n| Net rental real estate income | Separately stated |\n| §1231 gain on the land | Separately stated |\n| Foreign income taxes | Separately stated |",
+      "followups": [
+        "Why is §179 expense separately stated too?",
+        "What if Kodiak had sold equipment at a gain instead?",
+        "How does Jordan report his guaranteed payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01242.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the split between **ordinary business income** and **separately stated items** on Form 1065.\n\n**The idea.** Some items come out the same for every partner, so the partnership can net them into one number. Others depend on the partner's own situation: a rate, a limit, or a netting process that applies on the partner's return. Netting those at the partnership level would hide what each partner needs, so they are reported one by one.\n\n**The rule.** Ordinary business income is the net of sales, cost of goods sold, operating expenses, guaranteed payments, and regular depreciation, computed on page 1 of Form 1065. Separately stated items include capital and §1231 gains and losses, interest and dividends, rental real estate income and losses, charitable contributions, §179 expense, foreign taxes, and investment interest expense.\n\n**Applied here.** Page 1 nets $700,000 - $300,000 - $150,000 - $40,000 - $25,000 = $185,000. The qualified dividends get preferential rates, the rental income is subject to the passive activity rules, the land gain is netted with each partner's §1231 items, and the foreign taxes become a credit or deduction for each partner. All four go on Schedule K and the K-1s instead.\n\nSee [Ordinary business income vs. separately stated items](/reg/taxation-of-entities/general-partnership#ordinary-business-income-vs-separately-stated-items).",
+      "followups": [
+        "Are charitable contributions deducted in ordinary business income?",
+        "How are distributions to partners treated on Form 1065?",
+        "Why are guaranteed payments deducted and also shown separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01242.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with sales.** $700,000.\n2. **Subtract cost of goods sold.** $700,000 - $300,000 = $400,000.\n3. **Subtract wages.** $400,000 - $150,000 = $250,000.\n4. **Subtract the guaranteed payment.** It is deductible like wages: $250,000 - $40,000 = $210,000.\n5. **Subtract regular depreciation.** $210,000 - $25,000 = $185,000.\n6. **Set aside the separately stated items.** Qualified dividends ($8,000), net rental income ($15,000), the §1231 gain on the land ($6,000), and foreign taxes ($2,000) all go to Schedule K, not page 1.\n\nAnswer: $185,000. Exam habit: before adding anything, mark each line of the list as page 1 or Schedule K.",
+      "followups": [
+        "What if Kodiak also made $5,000 of charitable contributions?",
+        "Would §179 expense reduce ordinary business income?",
+        "What would each of four equal partners report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01242.mcq-explain-choices": 1,
+    "MCQ-REG-01242.mcq-concept": 1,
+    "MCQ-REG-01242.mcq-steps": 1
+  }
+}

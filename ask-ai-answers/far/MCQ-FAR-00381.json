@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00381",
+  "hash": "0164177efb17",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00381.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Recognize no income until the claim is settled in Year 2.\" Lost profits were never recorded, so the recovery offsets no recognized loss, and the whole claim is a gain contingency.\n\n**Recognize no income until the claim is settled in Year 2.** This is the answer. Business interruption insurance pays for profits that were never earned and never recorded. A probable recovery can be recognized only up to a loss already recognized, and here there is none. The whole recovery waits until it is realized, at the February 10, Year 2, settlement.\n\n**Recognize income of $250,000, the recovery counsel considers probable.** This applies the recovery rule without the loss it needs. A probable recovery is recognized only up to a loss already recognized. Lost profits are not a recognized loss, so that rule gives nothing to recognize.\n\n**Recognize income of $280,000, the amount of the February settlement.** This uses the settlement as evidence of a year-end amount. Evidence after year-end measures a loss that existed at year-end, but a gain contingency is recognized only when realized. The February settlement is Year 2 income.\n\n**Recognize income of $300,000, the lost profits that Kodiak claimed.** The amount claimed is not even the amount settled, and the claim was unresolved at year-end. A gain is not recognized before it is realized.\n\nKodiak may disclose the pending claim in its Year 1 statements, with care not to overstate it.",
+      "followups": [
+        "How would property damage from the fire be handled?",
+        "What should Kodiak's note about the claim say?",
+        "What if the claim had settled in December, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00381.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "An insurance recovery can be recognized before the claim settles only to the extent it offsets a loss already on the books. The receivable for a probable recovery is capped at the loss recognized; anything beyond that is a gain contingency, recognized only when realized.\n\nBusiness interruption insurance tests that rule at its edge. It pays for **profits lost** while operations are shut down. Those profits were never earned, so they were never recorded, and there is no recognized loss for the recovery to offset. The cap is zero, and the entire recovery is a gain contingency.\n\n| Insurance type | Loss on the books | Recognized before settlement |\n|---|---|---|\n| Property damage | Carrying amount written off | Probable recovery, up to that loss |\n| Business interruption | None (lost profits were never recorded) | Nothing |\n\nKodiak's facts fit the second row. The insurer acknowledged coverage and counsel considers at least $250,000 probable, but probability is not realization. The February 10, Year 2, settlement for $280,000 realizes the gain in Year 2, and as with any gain contingency, a settlement after year-end does not reach back. So Kodiak recognizes no income in Year 1 and may disclose the pending claim. See [Insurance Proceeds Above a Loss](/far/liabilities/contingencies-and-commitments#insurance-proceeds-above-a-loss).",
+      "followups": [
+        "Why does a probable property recovery get recognized but not this?",
+        "What does \"realized\" mean for an insurance claim?",
+        "Would recording a loss first change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00381.mcq-explain-choices": 1,
+    "MCQ-FAR-00381.mcq-concept": 1,
+    "MCQ-FAR-00381.mcq-remember": 1
+  }
+}

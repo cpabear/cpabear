@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00482",
+  "hash": "ed32d7cb15bd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00482.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,773. The reduction is 2/37 of the lesser of the itemized deductions ($80,000) or the amount by which taxable income plus itemized deductions exceeds the start of the 37% bracket: $740,000 + $80,000 - $768,700 = $51,300. The lesser is $51,300, and 2/37 × $51,300 = $2,773.\n\n**$0.** This compares taxable income alone with the start of the bracket: $740,000 is below $768,700, so the limit seems not to reach Hal and Ines. The test adds the itemized deductions back first. Without them, taxable income would be $820,000, and $51,300 of it would fall in the 37% bracket.\n\n**$1,026.** This takes 2% of the $51,300 excess, reading the limit as a 2-point rate cut. The reduction is a fraction, 2/37, of the smaller amount, and 2/37 is about 5.4%, not 2%.\n\n**$2,773.** This is the answer. $51,300 is less than $80,000, so the base is $51,300, and 2/37 × $51,300 = $2,772.97, or $2,773.\n\n**$4,324.** This applies 2/37 to all $80,000 of itemized deductions. That would be right only if the excess over the bracket start were larger than the deductions, as it is for a couple deep in the bracket. Here only $51,300 of the deductions offsets income that would otherwise be taxed at 37%.",
+      "followups": [
+        "When would the full $80,000 be the base?",
+        "Does this limit come before or after the SALT cap?",
+        "Does the limit apply to the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00482.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the overall limit on itemized deductions for the 37% bracket, which OBBBA added starting in 2026. Without it, a dollar of itemized deductions that offsets income in the 37% bracket saves a top-bracket taxpayer 37 cents. The limit trims that saving to about 35 cents.\n\nThe rule: itemized deductions are reduced by **2/37** of the lesser of\n\n1. the itemized deductions, or\n2. the amount by which taxable income (computed before this limit) plus itemized deductions exceeds the start of the 37% bracket.\n\nThe second amount measures how many dollars of deductions are sheltering income that would otherwise be taxed at 37%. The limit is applied after every other limit, such as the SALT cap and the charitable floor.\n\nFor Hal and Ines, taxable income before their deductions would be $740,000 + $80,000 = $820,000, which reaches $820,000 - $768,700 = $51,300 into the 37% bracket. Only $51,300 of their $80,000 of deductions offsets 37% income; the other $28,700 offsets income in lower brackets and keeps its full value. The reduction is 2/37 × $51,300 = $2,773. See [Overall Limit for the 37% Bracket](/reg/taxation-of-individuals/adjustments-and-deductions#overall-limit-for-the-37-bracket).",
+      "followups": [
+        "What if their taxable income were $900,000?",
+        "Which limits are applied before this one?",
+        "Why is the fraction 2/37 rather than 2%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00482.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the itemized deductions back.** $740,000 + $80,000 = $820,000.\n2. **Find the excess over the bracket start.** $820,000 - $768,700 = $51,300.\n3. **Take the lesser.** Compare $51,300 with the $80,000 of itemized deductions: $51,300 is smaller.\n4. **Apply 2/37.** 2/37 × $51,300 = $2,772.97, or $2,773.\n\nThe answer is $2,773. Their itemized deductions after the limit are $80,000 - $2,773 = $77,227. On the exam, use the itemized deductions after the SALT cap and the charitable floor, and remember that the taxable income in the test is the figure before this limit.",
+      "followups": [
+        "What is their taxable income after the limit?",
+        "What if their taxable income were $760,000?",
+        "What if their itemized deductions were $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00482.mcq-explain-choices": 1,
+    "MCQ-REG-00482.mcq-concept": 1,
+    "MCQ-REG-00482.mcq-steps": 1
+  }
+}

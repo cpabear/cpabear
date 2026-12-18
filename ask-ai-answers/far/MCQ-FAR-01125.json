@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01125",
+  "hash": "b0b63bd80b7d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01125.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $274,000; $60,000. Land carries every cost to acquire it and make it ready for use, while improvements that wear out go to a separate land improvements account and are depreciated.\n\n**$260,000; $74,000.** This moves the $14,000 of draining and grading from land to land improvements. Grading and draining are permanent changes to the land itself, so they are part of land, which is not depreciated.\n\n**$274,000; $60,000.** This is the answer. Land is $250,000 + $3,000 + $7,000 + $14,000 = $274,000: the price, the title and recording fees, the lien Panda assumed, and the draining and grading. Land improvements are the fence, parking lot, and irrigation system: $16,000 + $34,000 + $10,000 = $60,000.\n\n**$294,000; $60,000.** This adds the $20,000 of architect's fees to land. Those fees are for designing the distribution center, so they are part of the cost of the building.\n\n**$334,000; $0.** This puts the fence, parking lot, and irrigation system in land. They have limited lives and wear out, so they are recorded as land improvements and depreciated.\n\n| Item | Account |\n|---|---|\n| Price, title and recording fees, lien, draining and grading | Land |\n| Fence, parking lot, irrigation system | Land improvements |\n| Architect's fees | Building |",
+      "followups": [
+        "What if Panda had razed an old building on the site?",
+        "Would back property taxes assumed from the seller go to land?",
+        "Why is land never depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01125.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between land and land improvements. Land does not wear out, so it is never depreciated. Things built on or into the land that do wear out, such as paving and fences, are depreciated, so they need their own account.\n\nThe rule: land is recorded at all costs to acquire it and prepare it for use. That includes the purchase price, closing costs such as title search, legal, and recording fees, liens or back taxes the buyer assumes, permanent improvements such as grading and draining, and the cost of demolishing old structures, net of salvage. **Land improvements**, such as parking lots, fences, lighting, and irrigation systems, go in a separate account and are depreciated.\n\nApplied to Panda:\n\n- **Land:** $250,000 price + $3,000 title and recording fees + $7,000 assumed lien + $14,000 draining and grading = $274,000.\n- **Land improvements:** $16,000 fence + $34,000 parking lot + $10,000 irrigation system = $60,000.\n- **Building:** the $20,000 of architect's fees, which relate to the distribution center.\n\nThe test for each item is whether it becomes a permanent part of the land or is a separate thing that will wear out and need replacing. See [Land and Land Improvements](/far/assets/property-plant-and-equipment#land-and-land-improvements).",
+      "followups": [
+        "How are salvage proceeds from a demolished building treated?",
+        "Is outdoor lighting land or a land improvement?",
+        "How is land held as an investment reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01125.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item.** Decide whether it is a permanent part of the land, an improvement that wears out, or a cost of the building.\n2. **Total the land.** Price, title and recording fees, assumed lien, and draining and grading: $250,000 + $3,000 + $7,000 + $14,000 = $274,000.\n3. **Total the land improvements.** Fence, parking lot, and irrigation system: $16,000 + $34,000 + $10,000 = $60,000.\n4. **Set aside the building cost.** The $20,000 of architect's fees goes to the distribution center building.\n5. **Check the total.** $274,000 + $60,000 + $20,000 = $354,000, which equals the sum of all eight items.\n\nLand is $274,000 and land improvements are $60,000. On the exam, list every item under one of three headings before adding anything, so nothing lands in two places.",
+      "followups": [
+        "Which of these costs will Panda depreciate?",
+        "What if Panda sold materials salvaged from an old building?",
+        "Where do title insurance costs on the purchase go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01125.mcq-explain-choices": 1,
+    "MCQ-FAR-01125.mcq-concept": 1,
+    "MCQ-FAR-01125.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00136",
+  "hash": "2cfb92fb469f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00136.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $38,000. The excess business loss became part of the NOL, and the 2027 NOL deduction is limited to 80% of taxable income computed without it: 80% × $250,000 = $200,000, leaving $238,000 - $200,000 = $38,000 to carry forward.\n\n**$38,000.** This is the answer. The couple has no QBI deduction, so $250,000 is the base for the limit. They deduct $200,000 of the $238,000 NOL, report $250,000 - $200,000 = $50,000 of taxable income, and carry $38,000 to 2028.\n\n**$47,600.** This limits the deduction to 80% of the NOL: 80% × $238,000 = $190,400, leaving $238,000 - $190,400 = $47,600. The 80% limit applies to taxable income computed without the NOL deduction, not to the NOL itself.\n\n**$50,000.** This is the couple's 2027 taxable income after the NOL deduction, $250,000 - $200,000, not the NOL left over.\n\n**$238,000.** This treats the carryforward as still limited to business income, which the couple does not have in 2027. Once it is an NOL, it can offset wages and interest, up to the 80% limit. The NOL deduction is not a business deduction for §461(l), so the excess business loss limit does not apply to it again.",
+      "followups": [
+        "Can the NOL be carried back to an earlier year?",
+        "What if 2027 taxable income were $300,000?",
+        "Why does the NOL escape the excess business loss limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00136.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to an excess business loss after the year it arises: it becomes part of a net operating loss, and the NOL rules of §172 take over.\n\nIn plain English, §461(l) only delays the loss. The disallowed part rolls into the NOL, which can then offset any kind of income in later years, but not all of it at once: each year's NOL deduction is capped at 80% of taxable income, so some income is taxed every year until the NOL is used up.\n\nThe rules:\n\n- An NOL arising after 2020 generally cannot be carried back but carries forward indefinitely.\n- The NOL deduction is limited to 80% of taxable income computed without the NOL deduction and without the QBI deduction. What the limit blocks carries forward again.\n- The NOL deduction is not counted when the next year's excess business loss is figured (§461(l)(3)(A)), so it can offset wages and investment income.\n\n| Kai and Lee, 2027 | Amount |\n|---|---:|\n| Taxable income before the NOL deduction | $250,000 |\n| Limit: 80% × $250,000 | 200,000 |\n| NOL available | 238,000 |\n| NOL deduction, the lesser | 200,000 |\n| Carryforward to 2028: $238,000 - $200,000 | $38,000 |\n\nThe couple reports $50,000 of taxable income for 2027 and carries $38,000 to 2028. See [The Carryforward as a Net Operating Loss](/tcp/passive-activity-and-at-risk-loss-limitations/#the-carryforward-as-a-net-operating-loss).",
+      "followups": [
+        "Which losses can still be carried back?",
+        "Does the QBI deduction affect the 80% base?",
+        "How long can the $38,000 carry forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00136.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the NOL.** The 2026 excess business loss, $238,000, is the couple's only NOL.\n2. **Find the base for the 80% limit.** Taxable income computed without the NOL deduction and without the QBI deduction: $250,000. They have no QBI deduction, so nothing changes.\n3. **Compute the limit.** 80% × $250,000 = $200,000.\n4. **Take the lesser.** NOL $238,000 or limit $200,000: deduct $200,000.\n5. **Compute the carryforward.** $238,000 - $200,000 = $38,000 to 2028.\n6. **Check taxable income.** $250,000 - $200,000 = $50,000 reported for 2027.\n\nAnswer: $38,000.\n\nOn the exam, apply the 80% to taxable income, never to the NOL. A choice equal to 20% of the NOL is the tell.",
+      "followups": [
+        "What happens to the $38,000 in 2028?",
+        "What if 2027 taxable income were only $100,000?",
+        "Does Kai's break-even business matter to the limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00136.mcq-explain-choices": 1,
+    "MCQ-TCP-00136.mcq-concept": 1,
+    "MCQ-TCP-00136.mcq-steps": 1
+  }
+}

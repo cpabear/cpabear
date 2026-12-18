@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00002",
+  "hash": "602d5d05b9b9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00002.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a compromise of the host or hypervisor could reach both servers at once. Virtualization saves hardware, but it puts the general ledger database and the public web server on one shared foundation.\n\n**The virtual servers no longer need operating system patches of their own.** Each virtual machine runs its own operating system, which must still be patched, hardened, and logged like a physical server's. Virtualization adds a layer beneath the operating systems; it does not replace them.\n\n**Responsibility for the servers' security passes to the hypervisor's vendor.** Bear bought the hypervisor software, but Bear's IT staff run the host, the hypervisor, and both virtual machines in Bear's own data center. Buying software from a vendor does not hand the vendor the job of running it securely. In some cloud arrangements a provider does run the virtualization layer, but nothing like that applies here.\n\n**A compromise of the host or hypervisor could reach both servers at once.** This is the answer. Both virtual machines depend on the same physical host and the same hypervisor. Whoever controls or compromises either one, or a failure that crashes it, affects the internet-facing web server and the general ledger database together. That is why the host and the hypervisor need tight access control and patching of their own.\n\n**Access controls on each server can be dropped because the hypervisor isolates them.** The hypervisor keeps the virtual machines apart from each other, but it does nothing about users and attackers who reach a server directly, such as through the web server's internet connection. Each server still needs its own access controls.\n\nVirtualization adds a layer to protect and takes none away.",
+      "followups": [
+        "What controls should protect the host and hypervisor themselves?",
+        "How do containers differ from these virtual machines?",
+        "Would the answer change if a cloud provider ran the host?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00002.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the control trade-off of virtualization.\n\nA server is a computer, or a program, that provides data or services to other computers over a network. It can be a physical machine or a virtual machine: software that behaves like a separate computer. Many virtual machines can run on one physical host under a layer of software called a hypervisor.\n\nThe chapter's rule is that virtualization saves hardware and makes new servers quick to create, but it concentrates risk:\n\n- A failure or compromise of the physical host or the hypervisor reaches every virtual machine on it, so the host and the hypervisor need tight access control and patching of their own.\n- Each virtual machine still runs its own operating system, which must be patched, hardened, and logged like a physical server's.\n\nApplied to Bear, two servers that used to stand on separate machines now share one. Before the move, a problem with the web server's machine did not by itself touch the database server's machine. Now both rest on the same host and hypervisor. If someone gains control of either, or the host fails, the internet-facing web server and the general ledger database are exposed or go down together.\n\nSo the correct statement is that a compromise of the host or hypervisor could reach both servers at once. Bear now has one more layer to protect, the host and hypervisor, on top of everything it protected before. See [Servers](/isc/information-systems/it-infrastructure#servers).",
+      "followups": [
+        "What does each type of server do?",
+        "What does hardening a virtual server involve?",
+        "Where does virtualization sit in the technology stack?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00002.mcq-explain-choices": 1,
+    "MCQ-ISC-00002.mcq-concept": 1,
+    "MCQ-ISC-00002.mcq-remember": 1
+  }
+}

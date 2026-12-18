@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00858",
+  "hash": "46e1b84527f0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00858.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $550,000. A reimbursement grant is earned as Grizzly County incurs qualifying costs, $600,000 here, but under modified accrual only the part that is available counts: $450,000 + $100,000 = $550,000.\n\n**$450,000.** This counts only the reimbursements received during Year 2. The county treats grant revenue as available if collected within 60 days after year-end, so the $100,000 the state paid in that window is also Year 2 revenue.\n\n**$550,000.** This is the answer. The grant's eligibility requirement is met as the county incurs the $600,000 of qualifying costs, and $550,000 of that is collected during the year or within the 60-day period.\n\n**$600,000.** This recognizes everything the county earned, as the full accrual basis in the government-wide statements would. The $50,000 expected five months after year-end is not available, so the road fund reports it as a receivable offset by a deferred inflow of resources (unavailable revenue).\n\n**$900,000.** This is the grant's maximum. A reimbursement grant is earned only as qualifying costs are incurred, and the county had incurred $600,000. The other $300,000 is not revenue on any basis until the county spends more on qualifying road repairs.",
+      "followups": [
+        "When does the $50,000 become revenue?",
+        "What if the state had paid before any costs were incurred?",
+        "How would the government-wide statements report this grant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00858.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two revenue tests: when a reimbursement grant is earned, and whether the money is available.\n\n**Earned.** An expenditure-driven (reimbursement) grant pays the county back for costs it incurs. Incurring the qualifying costs is the eligibility requirement, so the grant is earned dollar for dollar as the costs are incurred, up to the grant's maximum. Grizzly County incurred $600,000, so it earned $600,000, not $900,000.\n\n**Available.** Modified accrual adds a second test: the cash must come in during the year or soon enough after it to pay the year's liabilities. Grizzly County uses 60 days.\n\n| Piece of the grant | Amount | Road fund, Year 2 |\n|---|--:|---|\n| Paid during Year 2 | $450,000 | Revenue |\n| Paid within 60 days after year-end | 100,000 | Revenue |\n| Expected five months after year-end | 50,000 | Deferred inflow (unavailable revenue) |\n| Not yet earned | 300,000 | Nothing recorded |\n\nSo the road fund reports $450,000 + $100,000 = $550,000 of grant revenue, while the government-wide statements, which skip the availability test, report $600,000. The road fund still reports the full $600,000 of repair costs as expenditures, because those liabilities were incurred in Year 2. See [Revenue Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#revenue-recognition).",
+      "followups": [
+        "Why isn't the $50,000 a liability?",
+        "What if the county had incurred $1,000,000 of costs?",
+        "How do other grants differ from reimbursement grants?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00858.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what the county earned.** A reimbursement grant is earned as qualifying costs are incurred: $600,000, below the $900,000 cap.\n2. **Sort the earned amount by when it is collected.** During Year 2: $450,000. Within 60 days after year-end: $100,000. Five months after year-end: $50,000.\n3. **Apply the 60-day availability rule.** Revenue = $450,000 + $100,000 = $550,000.\n4. **Defer the rest.** The $50,000 is a receivable offset by a deferred inflow of resources until it becomes available.\n5. **Check.** $550,000 + $50,000 = $600,000 earned.\n\nThe answer is $550,000.\n\nOn the exam, a reimbursement grant's ceiling is the costs incurred, not the grant's maximum. Find that ceiling first, then apply availability.",
+      "followups": [
+        "What entry defers the $50,000 at year-end?",
+        "Would a 180-day availability period change the answer?",
+        "What expenditures does the road fund report for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00858.mcq-explain-choices": 1,
+    "MCQ-BAR-00858.mcq-concept": 1,
+    "MCQ-BAR-00858.mcq-steps": 1
+  }
+}

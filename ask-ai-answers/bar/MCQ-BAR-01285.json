@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01285",
+  "hash": "2d983da57f31",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01285.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $242,000. The materials requisitioned come from the Raw Materials account, and only the direct part goes to Work in Process; indirect materials go to Manufacturing Overhead.\n\n**$242,000.** This is the answer. Materials requisitioned are $18,000 + $260,000 - $22,000 = $256,000. Taking out the $14,000 of indirect materials leaves $242,000 of direct materials for jobs.\n\n**$246,000.** This subtracts the indirect materials from purchases, $260,000 - $14,000, and ignores the change in the Raw Materials balance. Purchases are not the same as materials used: Grizzly bought $4,000 more than it requisitioned, and that $4,000 is still on the shelf.\n\n**$250,000.** This gets the inventory change backward: $260,000 + $22,000 - $18,000 - $14,000. An increase in Raw Materials means some purchases were not used, so the increase is subtracted from purchases, not added.\n\n**$256,000.** This is all the materials requisitioned. It forgets that the $14,000 of glue, sandpaper, and finishes is indirect, debited to Manufacturing Overhead. Indirect materials reach jobs only through the overhead rate, so debiting them to Work in Process as well would count them twice.\n\nThe entry for the year's requisitions:\n\n```journal\nMaterials requisitioned\nDr. Work in Process[a] 242,000\nDr. Manufacturing Overhead[clr] 14,000\nCr. Raw Materials[a] 256,000\n```\n\nThe $45,000 of supervisors' salaries is indirect labor, debited to Manufacturing Overhead; it has nothing to do with materials.",
+      "followups": [
+        "How is the supervisors' pay recorded in the accounts?",
+        "What entry records materials purchased on account?",
+        "How do indirect materials eventually reach the jobs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01285.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how materials flow through the accounts in job order costing.\n\nMaterials are bought into Raw Materials, an inventory account. When they are requisitioned to the factory floor, they leave Raw Materials and go one of two ways. Direct materials, which can be traced to a job, are debited to Work in Process and recorded on the job's cost sheet. Indirect materials, such as glue and sandpaper, cannot be traced, so they are debited to Manufacturing Overhead and reach jobs only through the predetermined overhead rate.\n\nThe Raw Materials account gives the amount requisitioned: beginning balance + purchases - ending balance.\n\nFor Grizzly Inc.:\n\n- Requisitioned: $18,000 + $260,000 - $22,000 = $256,000\n- Indirect, to Manufacturing Overhead: $14,000\n- Direct, to Work in Process: $256,000 - $14,000 = $242,000\n\n```journal\nMaterials requisitioned\nDr. Work in Process[a] 242,000\nDr. Manufacturing Overhead[clr] 14,000\nCr. Raw Materials[a] 256,000\n```\n\nLabor follows the same logic: factory supervisors' pay is indirect labor, so it is debited to Manufacturing Overhead, not Work in Process.\n\nSee [Journal Entries for the Flow of Costs](/bar/business-analysis-historical/costing-methods#journal-entries-for-the-flow-of-costs) for a full year of entries at Bear Co.",
+      "followups": [
+        "What entry records overhead applied to jobs?",
+        "What is credited when factory labor is recorded?",
+        "How are finished jobs moved to Finished Goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01285.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the materials requisitioned from the Raw Materials account.** $18,000 beginning + $260,000 purchases - $22,000 ending = $256,000.\n2. **Take out indirect materials.** $256,000 - $14,000 = $242,000.\n3. **Set aside the labor fact.** The $45,000 of supervisors' salaries is indirect labor, not materials.\n4. **Check with the entry.** Debit Work in Process $242,000 and Manufacturing Overhead $14,000; credit Raw Materials $256,000.\n\nGrizzly debits $242,000 to Work in Process for direct materials. On the exam, roll the Raw Materials account forward first, then split what was used into direct and indirect.",
+      "followups": [
+        "What if ending raw materials had been $12,000?",
+        "Do purchases of materials ever go straight to Work in Process?",
+        "Where do the indirect materials show up on job cost sheets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01285.mcq-explain-choices": 1,
+    "MCQ-BAR-01285.mcq-concept": 1,
+    "MCQ-BAR-01285.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01651",
+  "hash": "092db910e027",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01651.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000; $35,000. Forfeitures stay in the plan until they are used, and when they pay administrative expenses, the expenses are still deductions in full.\n\n**$60,000; $35,000.** This nets the $30,000 of forfeitures used against the fees, reporting only the $60,000 charged to participants' accounts. But all $90,000 of fees were paid out of plan assets to the recordkeeper and auditor. Which part of net assets paid them does not change the expense. The forfeiture balance is right.\n\n**$90,000; $10,000.** The expense is right, but this computes forfeitures as $40,000 - $30,000, leaving out the $25,000 held from earlier years. Forfeitures not yet used at year-end stay in net assets and carry forward until the plan uses them.\n\n**$90,000; $35,000.** This is the answer. Administrative expenses are the full $90,000 of fees. Unallocated forfeitures are $25,000 + $40,000 - $30,000 = $35,000, which the plan discloses along with how it will use them.\n\n**$120,000; $35,000.** This deducts the $30,000 of forfeitures used as if it were a separate outflow on top of the $90,000 of fees. The $30,000 is part of the $90,000, not an extra amount, so counting it again overstates the deductions.\n\n| Forfeiture rollforward | Amount |\n|---|---|\n| Unallocated forfeitures, January 1 | $25,000 |\n| Forfeited during Year 3 | 40,000 |\n| Used to pay fees | (30,000) |\n| Unallocated forfeitures, December 31 | $35,000 |",
+      "followups": [
+        "What if forfeitures reduced Kodiak's contributions instead?",
+        "Is the $40,000 forfeited an addition for the year?",
+        "What must the plan disclose about unused forfeitures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01651.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a defined contribution plan accounts for forfeitures and for their use.\n\nThe idea: participants are always fully vested in their own contributions, but employer contributions often vest over several years. A participant who leaves early forfeits the nonvested part of the account. The money does not leave the plan; it moves out of that participant's account into a pool of unallocated forfeitures, still part of net assets.\n\nThe rule: a forfeiture is neither an addition nor a deduction. The plan document says how forfeitures are used. Most plans use them to reduce the employer's future contributions or to pay plan administrative expenses, and some reallocate them to the remaining participants. When they pay expenses, the expenses are still deductions, because the money leaves the plan. Forfeitures not yet used at year-end remain in net assets, and the plan discloses the amount and how it will use them.\n\nApplied here: the plan paid $90,000 of fees, $30,000 from forfeitures and $60,000 from participants' accounts, so administrative expenses are $90,000. The forfeiture pool started at $25,000, grew by $40,000 from departing participants, and shrank by the $30,000 used, ending at $35,000.\n\nThe chapter covers the rules in [Forfeitures](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#forfeitures).",
+      "followups": [
+        "How are forfeitures that reduce employer contributions reported?",
+        "Does a departing participant's benefit paid include the forfeited part?",
+        "Why are participants always vested in their own contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01651.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find administrative expenses.** All fees paid from plan assets are deductions: $30,000 from forfeitures + $60,000 from participants' accounts = $90,000.\n2. **Start the forfeiture rollforward.** Unallocated forfeitures at January 1: $25,000.\n3. **Add new forfeitures.** $25,000 + $40,000 = $65,000.\n4. **Subtract forfeitures used.** $65,000 - $30,000 = $35,000.\n5. **Check net assets.** The $40,000 forfeited and the $30,000 used only move money within the plan; the $90,000 of fees is the only deduction here.\n\nThe answer is $90,000; $35,000. On the exam, roll the forfeiture pool forward like any account: beginning, plus forfeited, minus used.",
+      "followups": [
+        "What if forfeitures reduced Kodiak's matching contribution instead?",
+        "How does a departure with forfeitures change net assets?",
+        "Where does the $35,000 appear in the financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01651.mcq-explain-choices": 1,
+    "MCQ-BAR-01651.mcq-concept": 1,
+    "MCQ-BAR-01651.mcq-steps": 1
+  }
+}

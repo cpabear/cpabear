@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00704",
+  "hash": "da1af7bb2969",
+  "answers": [
+    {
+      "id": "MCQ-REG-00704.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. Using BASE: $40,000 + $28,000 + $2,000 + $6,000 - $30,000 - $1,000 = $45,000.\n\n**$39,000.** This ignores the change in Jamie's share of partnership liabilities: $40,000 + $28,000 + $2,000 - $30,000 - $1,000. Her share rose from $10,000 to $16,000, and that $6,000 increase is treated as a cash contribution, which adds to basis.\n\n**$43,000.** This leaves out the $2,000 of tax-exempt interest. Tax-exempt income increases basis. If it did not, Jamie would pay tax on it later, as extra gain when she sold her interest, and the exemption would be lost.\n\n**$45,000.** This is the answer. Beginning basis of $40,000, plus $28,000 of ordinary business income, $2,000 of tax-exempt interest, and the $6,000 increase in her share of liabilities, minus the $30,000 distribution and her $1,000 share of nondeductible expenses. The distribution is tax free, because it does not exceed her basis before it.\n\n**$55,000.** This adds the full $16,000 year-end share of liabilities: $40,000 + $28,000 + $2,000 + $16,000 - $30,000 - $1,000. Her beginning basis already includes her $10,000 share, so only the $6,000 increase is new.",
+      "followups": [
+        "What if Jamie's share of liabilities had fallen to $4,000?",
+        "Why do nondeductible expenses reduce basis?",
+        "When would the $30,000 distribution be taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00704.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partner's outside basis changes during the year, which the chapter sums up as BASE: Beginning basis, Add, Subtract, Ending basis.\n\nThe idea: outside basis tracks the partner's investment in the partnership measured in tax dollars. Income she is taxed on, and tax-exempt income that should stay untaxed, adds to it. Money she takes out, and amounts the partnership loses or spends without a deduction, reduce it. Because a partner's share of partnership liabilities is part of basis, a change in that share counts too: an increase is treated as a cash contribution and a decrease as a cash distribution.\n\n| BASE | Jamie's item | Amount |\n|---|---|---:|\n| Beginning | Includes her $10,000 share of liabilities | $40,000 |\n| Add | Ordinary business income | 28,000 |\n| Add | Tax-exempt interest | 2,000 |\n| Add | Increase in liability share, $16,000 - $10,000 | 6,000 |\n| Subtract | Cash distribution | (30,000) |\n| Subtract | Nondeductible expenses | (1,000) |\n| Ending | | $45,000 |\n\nTwo points decide this question. Tax-exempt income is added, so it is never taxed later as gain. And only the change in the liability share is added, because the beginning basis already includes the $10,000 she had at January 1. That is why the answer is $45,000. See [The BASE mnemonic](/reg/taxation-of-entities/general-partnership#the-base-mnemonic).",
+      "followups": [
+        "Does the order of the BASE adjustments matter?",
+        "Do recourse and nonrecourse debts both count in basis?",
+        "How does this differ from an S corporation shareholder's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00704.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $40,000, which already includes Jamie's $10,000 share of liabilities.\n2. **Add the income items.** $28,000 of ordinary business income and $2,000 of tax-exempt interest: $40,000 + $30,000 = $70,000.\n3. **Add the increase in her liability share.** $16,000 - $10,000 = $6,000, treated as a cash contribution: $70,000 + $6,000 = $76,000.\n4. **Subtract the distribution.** $76,000 - $30,000 = $46,000. The $30,000 is less than the $76,000 of basis before it, so it is tax free.\n5. **Subtract the nondeductible expenses.** $46,000 - $1,000 = $45,000.\n\nJamie's outside basis at December 31, 2026, is $45,000.\n\nOn the exam, when a K-1 gives the year-end share of liabilities, compare it with the share already in beginning basis and use only the change.",
+      "followups": [
+        "What if the distribution had been $80,000?",
+        "How would a $5,000 share of capital loss change it?",
+        "Could a decrease in her liability share create gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00704.mcq-explain-choices": 1,
+    "MCQ-REG-00704.mcq-concept": 1,
+    "MCQ-REG-00704.mcq-steps": 1
+  }
+}

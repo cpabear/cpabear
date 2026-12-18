@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00972",
+  "hash": "ceac1c2e878e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00972.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $225,000: the $180,000 of inventory Grizzly acquired after signing, plus the $45,000 of identifiable cash proceeds.\n\n**$45,000.** This counts only the cash proceeds, as if the inventory Grizzly bought after January 2 needed a new security agreement. The after-acquired property clause, \"all inventory Grizzly now owns or later acquires,\" attaches the interest to each new item as soon as Grizzly gets rights in it. That is how inventory lenders keep their collateral as stock turns over.\n\n**$180,000.** This counts the inventory but leaves out the cash. A security interest attaches automatically to identifiable proceeds of the collateral, whether or not the agreement mentions them, and cash kept in an account that holds nothing else is identifiable.\n\n**$225,000.** This is the answer: $180,000 + $45,000.\n\n**$295,000.** This adds the $70,000 of store equipment. The agreement covers inventory only, and the equipment is not proceeds of inventory, so it is outside Polar Bank's interest.\n\nThe original $200,000 of inventory is in no choice for a reason: Grizzly sold it to customers in the ordinary course of business, and those buyers took it free of Polar Bank's interest. Polar Bank's protection for those sales is the proceeds rule, which carries its interest into the money the buyers paid.",
+      "followups": [
+        "Is Polar Bank's interest in the bank account still perfected?",
+        "Could Grizzly's customers lose their goods to Polar Bank?",
+        "Does the after-acquired clause work for consumer goods too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00972.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two ways a security interest reaches property the debtor did not have when it signed: after-acquired property clauses and proceeds.\n\nThe idea: inventory is always moving. Goods are sold, cash comes in, and new goods are bought with it. A lender secured by inventory would soon have nothing if its interest stayed with the original goods, so Article 9 lets the interest follow the business.\n\nThe rules:\n\n- **After-acquired property.** A clause covering property the debtor \"now owns or later acquires\" attaches the security interest to each new item as soon as the debtor gets rights in it, with no new agreement. The only limit is for consumer goods, which the clause reaches only if acquired within 10 days after the secured party gives value.\n- **Proceeds.** A security interest attaches automatically to identifiable proceeds, such as cash, checks, or accounts receivable, received when the collateral is sold, whether or not the agreement mentions them. If the original interest was perfected, so is the interest in the proceeds.\n\nApplied here: the $180,000 of inventory bought after January 2 is covered by the clause, and the $45,000 in the separate account is identifiable cash proceeds of inventory sales. The store equipment is neither inventory nor proceeds. The collateral totals $225,000.\n\nSee [After-Acquired Property and Proceeds](/reg/business-law/debtor-creditor-relationships#after-acquired-property-and-proceeds).",
+      "followups": [
+        "Why can buyers take the inventory free of Polar Bank's interest?",
+        "Does Polar Bank need a new filing for the new inventory?",
+        "Would a supplier's PMSI in new inventory beat Polar Bank?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00972.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify what the agreement covers.** Inventory Grizzly now owns or later acquires, plus, automatically, identifiable proceeds.\n2. **Count the after-acquired inventory.** The inventory bought after January 2 is covered by the clause: $180,000.\n3. **Count identifiable proceeds.** The separate account holds only cash from inventory sales: $45,000.\n4. **Exclude what is not covered.** The $70,000 of store equipment is neither inventory nor proceeds. The original $200,000 of inventory was sold to buyers in the ordinary course, who took it free of the interest.\n5. **Add.** $180,000 + $45,000 = $225,000.\n\nThe answer is $225,000. On the exam, sort every item into covered collateral, proceeds, or neither before adding anything.",
+      "followups": [
+        "What if the agreement covered only inventory Grizzly then owned?",
+        "Is the interest in the deposit perfected without control?",
+        "How does the proceeds rule protect Polar Bank after sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00972.mcq-explain-choices": 1,
+    "MCQ-REG-00972.mcq-concept": 1,
+    "MCQ-REG-00972.mcq-steps": 1
+  }
+}

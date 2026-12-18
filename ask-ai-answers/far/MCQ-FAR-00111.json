@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00111",
+  "hash": "3fd56be41db9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00111.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $105,000. Investing outflows are the equipment, $150,000, and the loan to the supplier, $30,000, for $180,000. Investing inflows are the land proceeds, $55,000, and the principal collected, $20,000, for $75,000. $180,000 - $75,000 = $105,000 of net cash used.\n\n**$102,000.** This counts the $3,000 of interest collected as an investing inflow: $105,000 - $3,000. Collecting a note's principal is investing, but under U.S. GAAP the interest on the same note is operating, because interest received enters net income.\n\n**$105,000.** This is the answer, as computed above.\n\n**$120,000.** This reports only the land's $40,000 carrying amount as the inflow: $180,000 - $40,000 - $20,000. The investing inflow is the full $55,000 of cash received. The $15,000 gain is in net income, so the indirect method subtracts it in operating activities to avoid counting it twice.\n\n**$130,000.** This treats the Treasury bill as an investment: $105,000 + $25,000. A bill bought with 60 days to maturity is a cash equivalent, so buying it only moves money within cash and cash equivalents and is not a cash flow.\n\nThe $18,000 of dividends paid to Polar's stockholders is a financing outflow, so it plays no part here.",
+      "followups": [
+        "What if the Treasury bill had matured in six months?",
+        "How is the $15,000 gain shown in operating activities?",
+        "Is a loan to an officer also an investing activity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00111.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what investing activities include and what they leave out. Investing activities are acquiring and disposing of long-term assets and of investments that are not cash equivalents, including making loans to others and collecting their principal.\n\nA useful habit: the cash side of a journal entry gives the amount, and the other account gives the classification.\n\n| Transaction | Section | Investing amount |\n|---|---|---:|\n| Purchase of equipment | Investing | (150,000) |\n| Sale of land | Investing, at the cash received | 55,000 |\n| Loan to a supplier | Investing | (30,000) |\n| Principal collected on a note receivable | Investing | 20,000 |\n| Interest collected on that note | Operating | None |\n| 60-day Treasury bill | Not a cash flow (cash equivalent) | None |\n| Dividends paid | Financing | None |\n\nThree rules decide the tricky lines. Interest received is operating, even when the principal of the same note is investing. A sale is reported at the cash received, $55,000, not the $40,000 carrying amount, and the $15,000 gain is removed from net income in operating activities. And a Treasury bill bought with 60 days to maturity is a cash equivalent, so buying it is not reported at all.\n\nNet cash used in investing activities is $180,000 - $75,000 = $105,000. See [Classifications That Are Easy to Get Wrong](/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong).",
+      "followups": [
+        "Is a note from a customer for a sale also investing?",
+        "Can equipment purchases and sales be reported net?",
+        "Are dividends received operating or investing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00111.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each transaction.** The equipment purchase, the land sale, the supplier loan, and the principal collected are investing. The interest collected is operating. The dividends paid are financing. The 60-day Treasury bill is a cash equivalent, so buying it is not a cash flow.\n2. **Total the investing outflows.** $150,000 + $30,000 = $180,000.\n3. **Total the investing inflows.** Use the cash received for the land, not its carrying amount: $55,000 + $20,000 = $75,000. The $15,000 gain ($55,000 - $40,000) is handled in operating activities, where the indirect method subtracts it from net income.\n4. **Net them.** $180,000 - $75,000 = $105,000 of net cash used in investing activities.\n\nOn the exam, cross off cash equivalents and interest first. They are the items most often put in investing by mistake.",
+      "followups": [
+        "What if Polar had sold the land at a loss?",
+        "Where do the dividends paid appear in the statement?",
+        "Would a six-month certificate of deposit change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00111.mcq-explain-choices": 1,
+    "MCQ-FAR-00111.mcq-concept": 1,
+    "MCQ-FAR-00111.mcq-steps": 1
+  }
+}

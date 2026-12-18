@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00318",
+  "hash": "4133265b8101",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00318.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the auditor must treat it as a significant risk and perform the required procedures. Bear is a nonissuer audited under AU-C 240, which treats the risk of management override as present in every entity.\n\n**The auditor may conclude that the risk does not apply, as it may for revenue recognition.** This borrows a rule from the neighboring presumption. The presumed fraud risk in revenue recognition can be rebutted in particular circumstances. The risk of management override cannot be set aside, however trustworthy management seems.\n\n**The auditor may omit journal entry testing if controls over entries are well designed.** Override is the risk that management goes around controls that otherwise work, so well-designed controls over journal entries do not remove it. Journal entry testing is one of the three procedures required on every audit.\n\n**The auditor must treat it as a significant risk and perform the required procedures.** This is the answer. The risk's level varies from entity to entity, but it is a risk of material misstatement due to fraud and therefore a significant risk. The auditor tests journal entries and other adjustments, reviews accounting estimates for bias, and evaluates the business rationale for significant unusual transactions.\n\n**The auditor must assess control risk at the maximum for every relevant assertion.** This overreacts. Override risk calls for the specific procedures and professional skepticism, not a blanket conclusion that no control can be relied on.\n\nThe 20 years of tenure, the clean history with the auditor, and the lack of outside lenders or investors are there to make the risk sound negligible. They may bear on how high it is, but not on whether it exists. An owner-manager who is involved in everything has, if anything, more opportunity to override controls.",
+      "followups": [
+        "What makes override a significant risk on every audit?",
+        "Does a lower override risk change the required procedures?",
+        "Why does an owner-manager have more opportunity to override?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00318.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why management override is the one fraud risk that is always there.\n\nIn plain English: management sits above the control system. It designed the controls, knows their weaknesses, and can direct staff to go around them at any time and in unpredictable ways. No control can stop the people it answers to. So AU-C 240, for nonissuers like Bear, and AS 2401, for issuers, treat the risk as present in every entity.\n\nThe rule has three parts:\n\n- The risk of management override is present in every entity, though its level varies.\n- It is a risk of material misstatement due to fraud and therefore a significant risk.\n- Unlike the presumed fraud risk in revenue recognition, it cannot be set aside.\n\n| Presumption | Can the auditor conclude it does not apply? |\n|---|---|\n| Fraud risk in revenue recognition | Yes, in particular circumstances |\n| Risk of management override | No |\n\nThe response is fixed too: test journal entries and other adjustments, review accounting estimates for bias, and evaluate the business rationale for significant unusual transactions.\n\nBear's facts, a 20-year owner-manager with no disputes and no outside lenders or investors, are the kind that tempt an auditor to relax. They may bear on how high the risk is, never on whether it exists. A small company's owner-manager, involved in everything, has if anything more opportunity to override. So the auditor must treat the risk as significant and perform the required procedures. See [Management Override: A Risk in Every Audit](/aud/internal-control/limitations-of-controls-and-management-override#management-override-a-risk-in-every-audit).",
+      "followups": [
+        "Why have major frauds so often involved management override?",
+        "Is override risk handled the same way under AS 2401?",
+        "What raises override risk above its usual level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00318.mcq-explain-choices": 1,
+    "MCQ-AUD-00318.mcq-concept": 1,
+    "MCQ-AUD-00318.mcq-remember": 1
+  }
+}

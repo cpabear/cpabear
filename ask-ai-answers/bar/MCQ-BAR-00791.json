@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00791",
+  "hash": "1ed37414de89",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00791.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. Other segment items are the difference between segment revenue, less the significant segment expenses, and segment profit: $3,000,000 - $1,200,000 - $700,000 - $800,000 = $300,000.\n\n**$0.** This assumes costs not regularly provided to the CODM drop out of the disclosure. Other segment items exist to capture exactly those costs: the rent, travel, and other operating costs that are in segment operating income but are not reported to the CODM separately.\n\n**$300,000.** This is the answer. Revenue of $3,000,000 less the significant expenses of $1,200,000 + $700,000 = $1,900,000 leaves $1,100,000. Segment operating income is $800,000, so other segment items are $1,100,000 - $800,000 = $300,000, which Polar describes qualitatively as rent, travel, and other operating costs.\n\n**$450,000.** This adds the $150,000 corporate overhead allocation: $300,000 + $150,000. That allocation is not included in segment operating income, so it is not part of the bridge to that measure. It appears in the reconciliation to consolidated income instead.\n\n**$1,100,000.** This is revenue less the significant expenses. Other segment items are the difference between that amount and segment profit, not the amount itself.",
+      "followups": [
+        "What makes an expense a significant segment expense?",
+        "Where does the $150,000 overhead allocation appear?",
+        "Do these disclosures apply in interim periods too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00791.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two disclosures added by ASU 2023-07: significant segment expenses and other segment items.\n\nThe idea: the update's main aim is to let investors see each segment's major expenses, not just its revenue and profit. It opens up the middle using the expense categories the CODM actually sees, so the disclosure still follows the management approach.\n\nThe rule, for each reportable segment:\n\n- **Significant segment expenses** are the expense categories and amounts that are regularly provided to the CODM and included in segment profit or loss.\n- **Other segment items** are the difference between segment revenue, less those significant expenses, and segment profit or loss, with a qualitative description of what they include.\n\nCloud's segment note then reads like this:\n\n| Cloud segment | Amount |\n|---|---:|\n| Revenue | $3,000,000 |\n| Less: cost of revenue | (1,200,000) |\n| Less: employee compensation | (700,000) |\n| Less: other segment items (rent, travel, and other operating costs) | (300,000) |\n| Segment operating income | $800,000 |\n\nThe $150,000 of corporate overhead is not in segment operating income, so it stays out of this table and shows up in the reconciliation of segment profit to consolidated income.\n\nOther segment items are what makes the table add up, which is why the answer is $300,000. See [Updated Requirements (ASU 2023-07)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#updated-requirements-asu-2023-07).",
+      "followups": [
+        "Must Polar disclose its CODM's title and position?",
+        "What if the CODM also received rent separately?",
+        "Does a single-segment company make these disclosures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00791.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the significant segment expenses.** They must be regularly provided to the CODM and included in segment operating income: cost of revenue, $1,200,000, and employee compensation, $700,000.\n2. **Total them.** $1,200,000 + $700,000 = $1,900,000.\n3. **Subtract them from revenue.** $3,000,000 - $1,900,000 = $1,100,000.\n4. **Subtract segment operating income.** $1,100,000 - $800,000 = $300,000. This is other segment items.\n5. **Check what stays out.** The $150,000 overhead allocation is not in segment operating income, so it is not part of the bridge. It belongs in the reconciliation to consolidated income.\n6. **Describe it.** The $300,000 is mainly rent and travel, which Polar describes qualitatively.\n\nThe answer is $300,000.\n\nOn the exam, treat other segment items as a plug: work backward from segment profit, and include only what the CODM's measure includes.",
+      "followups": [
+        "What if segment operating income had been $900,000?",
+        "Would the overhead count if the CODM's measure included it?",
+        "Would cost of revenue count if the CODM never saw it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00791.mcq-explain-choices": 1,
+    "MCQ-BAR-00791.mcq-concept": 1,
+    "MCQ-BAR-00791.mcq-steps": 1
+  }
+}

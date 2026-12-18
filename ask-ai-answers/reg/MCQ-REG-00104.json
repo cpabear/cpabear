@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00104",
+  "hash": "66636dc24b6e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00104.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $46,200. Grizzly must indemnify the agent for the $45,000 she paid on an authorized purchase and reimburse her $1,200 of authorized travel costs: $45,000 + $1,200 = $46,200.\n\n**$1,200.** This reimburses the travel but leaves the agent to bear the $45,000. She was personally liable to the seller because Grizzly was an undisclosed principal, so the seller could collect from her. But as between Grizzly and the agent, the purchase was Grizzly's business, made within her authority, and Grizzly must indemnify her.\n\n**$45,000.** This indemnifies the agent for the purchase but leaves out the $1,200 of travel costs. Those were authorized expenses she paid while acting for Grizzly, and the duty of reimbursement covers them.\n\n**$46,200.** This is the answer. The $45,000 purchase was within her $50,000 authority, so when the seller collected from her, Grizzly's duty to indemnify required it to repay her. The $1,200 of authorized travel is reimbursable. The $3,000 van repair is excluded, because it came from her own careless driving, and the $2,000 fee has already been paid.\n\n**$49,200.** This also charges Grizzly for the $3,000 van repair: $45,000 + $1,200 + $3,000 = $49,200. A principal need not indemnify an agent for a loss caused by the agent's own negligence.\n\nTwo figures in the stem are there to distract: the $50,000 limit, which matters only to confirm the purchase was authorized, and the $2,000 fee, which Grizzly already paid and so adds nothing to what it owes.",
+      "followups": [
+        "Was the seller right to collect from the agent?",
+        "What if the purchase had exceeded the $50,000 limit?",
+        "What if Grizzly had never paid the $2,000 fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00104.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the principal's duties to reimburse and indemnify its agent, and their limits.\n\nThe idea is that an agent should not pay for the principal's business out of her own pocket. Two duties do the work:\n\n- **Reimbursement** covers expenses the agent pays while acting within her actual authority, such as travel.\n- **Indemnification** covers losses and liabilities the agent incurs in carrying out authorized acts. The most common example is a contract on which the agent is personally liable because the principal was undisclosed or partially disclosed: if the third party collects from the agent, the principal must repay her.\n\nNeither duty covers losses the agent brings on herself: unauthorized expenses, losses from her own negligence, or acts she knew were unauthorized or illegal.\n\n| Item | Amount | Owed by Grizzly? |\n|---|---|---|\n| Purchase price the seller collected from the agent | $45,000 | Yes: indemnification for an authorized act |\n| Authorized travel costs | $1,200 | Yes: reimbursement |\n| Van repair after careless driving | $3,000 | No: her own negligence |\n| Fee | $2,000 | Already paid |\n\nGrizzly owes $45,000 + $1,200 = $46,200. The chapter's Honey Security example works the same way, with a parking fine in place of the van repair. See [Reimbursement and Indemnification](/reg/business-law/agency#reimbursement-and-indemnification).",
+      "followups": [
+        "Who is liable on a contract for an undisclosed principal?",
+        "When must an agent indemnify the principal instead?",
+        "What does the duty of cooperation require of a principal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00104.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that the purchase was authorized.** The agent bought $45,000 of equipment under a $50,000 limit, so she acted within her actual authority.\n2. **Indemnify the liability she paid.** Grizzly was undisclosed, so the agent was personally liable to the seller, who collected $45,000 from her. Grizzly must repay it: $45,000.\n3. **Reimburse authorized expenses.** The travel costs were authorized: $1,200.\n4. **Exclude losses she caused herself.** The $3,000 van repair came from her careless driving, so Grizzly owes nothing for it.\n5. **Check what is already paid.** The $2,000 fee was paid, so nothing more is due for compensation.\n6. **Add.** $45,000 + $1,200 = $46,200.\n\nThe answer is $46,200.\n\nOn the exam, sort each item into reimburse, indemnify, already paid, or agent's own fault before adding anything. The wrong choices are usually built by dropping one item or adding one that belongs in the last group.",
+      "followups": [
+        "What if the travel had not been authorized?",
+        "What if the seller had collected $48,000 instead?",
+        "Would a parking fine on the trip be reimbursed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00104.mcq-explain-choices": 1,
+    "MCQ-REG-00104.mcq-concept": 1,
+    "MCQ-REG-00104.mcq-steps": 1
+  }
+}

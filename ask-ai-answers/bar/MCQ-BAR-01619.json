@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01619",
+  "hash": "08c6cbfdcebd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01619.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $165,909. An operating lease reports one straight-line expense, but its lease liability is still measured like a loan: it accrues interest and is reduced by each payment.\n\n**$149,909.** This subtracts the whole $50,091 payment from the $200,000 liability. Part of the payment covers interest that accrued during the year, $200,000 × 8% = $16,000, so only $50,091 - $16,000 = $34,091 reduces the liability.\n\n**$165,909.** This is the answer: $200,000 + $16,000 - $50,091.\n\n**$200,000.** This leaves the liability at its commencement amount. Because Polar reports a single lease expense of $50,091, it is tempting to think nothing happens to the liability, but behind that expense the liability accrues interest and is reduced by the payment, and the right-of-use asset is reduced by the difference.\n\n**$200,364.** This is the four payments still due, undiscounted: 4 × $50,091. The lease liability is measured at present value, not at the sum of the remaining payments.\n\nThe other facts set up the sale. The leaseback covers 5 ÷ 12 = 42% of the remaining economic life, and its payments are worth $200,000, 77% of the $260,000 fair value, so it is an operating lease. With title passing and no repurchase option, the transfer is a sale, and Polar recognizes a gain of $260,000 - $180,000 = $80,000 at commencement.",
+      "followups": [
+        "What is Polar's right-of-use asset at December 31, Year 1?",
+        "What if the leaseback were a finance lease?",
+        "What entry does Polar record for the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01619.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the seller-lessee's accounting once a sale and leaseback qualifies as a sale, and in particular what happens to the leaseback's lease liability after commencement.\n\n**The idea.** When the transfer is a sale, the seller-lessee is done with the asset: it derecognizes it and takes the full gain. From then on, it is simply a lessee, and the leaseback is accounted for like any other lease.\n\n**The rule.** At commencement, the seller-lessee records a right-of-use asset and a lease liability at the present value of the leaseback payments. For an operating leaseback with level payments, it reports a single straight-line lease expense equal to the payment. Behind that expense, the liability accrues interest at the discount rate and is reduced by each payment, and the right-of-use asset is reduced by the difference.\n\n**Applied to Polar.** The leaseback is operating (42% of the remaining life, 77% of fair value), so the sale stands, with an $80,000 gain. The liability starts at $200,000, accrues 8% interest of $16,000, and is reduced by the $50,091 payment, leaving $165,909. Polar's income statement shows lease expense of $50,091, not interest.\n\nThe chapter's [Example: Bear Co. Sells and Leases Back Its Building](/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-sells-and-leases-back-its-building) walks through the same entries.",
+      "followups": [
+        "How is Polar's right-of-use asset reduced each year?",
+        "Why is the gain recognized all at once?",
+        "How would a finance leaseback change Polar's accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01619.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the sale.** The leaseback covers 5 ÷ 12 = 42% of the remaining life, and its payments are worth $200,000 ÷ $260,000 = 77% of fair value. It is an operating lease, title passes, and there is no repurchase option, so the transfer is a sale.\n2. **Start with the liability at commencement.** $200,000.\n3. **Accrue a year's interest.** $200,000 × 8% = $16,000.\n4. **Apply the payment.** $50,091 - $16,000 = $34,091 reduces the liability.\n5. **Compute the year-end balance.** $200,000 - $34,091 = $165,909.\n\nThe lease liability is $165,909. On the exam, remember that an operating lease's single expense hides an ordinary amortization schedule for the liability.",
+      "followups": [
+        "What is the right-of-use asset balance at year-end?",
+        "How much gain does Polar recognize at commencement?",
+        "What would the liability be at the end of Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01619.mcq-explain-choices": 1,
+    "MCQ-BAR-01619.mcq-concept": 1,
+    "MCQ-BAR-01619.mcq-steps": 1
+  }
+}

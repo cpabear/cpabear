@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00195",
+  "hash": "923585fcf5a3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00195.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,400,000. To remove the seasonal effect, divide actual results by the seasonal index, then annualize: $2,000,000 ÷ 1.25 = $1,600,000 for an average quarter at the current pace, and $1,600,000 × 4 = $6,400,000 a year.\n\n**$1,600,000.** This is the deseasonalized sales for the quarter. The question asks for an annual rate, which is four average quarters.\n\n**$6,400,000.** This is the answer. Sales are running about 8.6% below the $7,000,000 budget: ($7,000,000 - $6,400,000) ÷ $7,000,000 = 8.6%.\n\n**$8,000,000.** This annualizes the actual quarter without removing the seasonal effect: $2,000,000 × 4. The fourth quarter normally runs 25% above average, so four times its sales overstates the annual rate.\n\n**$10,000,000.** This multiplies by the index instead of dividing: $2,000,000 × 1.25 × 4. Multiplying adds a seasonal effect; dividing removes it.\n\nThe $7,000,000 budget does not enter the computation. It is the benchmark the annual rate is compared with, and the comparison shows that a quarter that looks strong is behind plan.",
+      "followups": [
+        "What fourth-quarter sales did the budget imply?",
+        "What if the fourth-quarter index were 0.90?",
+        "Why does the fourth quarter look stronger than it is?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00195.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests deseasonalizing, the second use of a seasonal index. A busy quarter can look strong just because it is normally busy. Dividing actual results by the seasonal index strips out the normal seasonal swing and leaves the sales of an average quarter at the current pace, which shows whether the business is really ahead of or behind plan.\n\n| Direction | Use | Computation |\n|---|---|---|\n| Seasonalize | Forecast a season from an annual figure | (Annual ÷ 4) × index |\n| Deseasonalize | Read actual results without the season | Actual ÷ index |\n\nFor Kodiak:\n\n- Deseasonalized fourth quarter: $2,000,000 ÷ 1.25 = $1,600,000.\n- Annual rate: $1,600,000 × 4 = $6,400,000.\n- Against the budget: $6,400,000 is $600,000, about 8.6%, below $7,000,000.\n\nThe same conclusion appears from the other direction. The budget implies a fourth quarter of $7,000,000 ÷ 4 × 1.25 = $2,187,500, and actual sales of $2,000,000 fell short of it. The annual rate is $6,400,000. See [Seasonal Indexes](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#seasonal-indexes).",
+      "followups": [
+        "What would $2,250,000 of fourth-quarter sales mean?",
+        "Can deseasonalized results reveal real growth between quarters?",
+        "What does an index of exactly 1.00 mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00195.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remove the seasonal effect.** $2,000,000 ÷ 1.25 = $1,600,000, an average quarter at the current pace.\n2. **Annualize.** $1,600,000 × 4 = $6,400,000.\n3. **Compare with the budget.** $7,000,000 - $6,400,000 = $600,000 short, and $600,000 ÷ $7,000,000 ≈ 8.6%.\n\nThe answer is $6,400,000.\n\nOn the exam, when a question asks what sales are really running at, or asks you to remove the seasonal effect, divide by the index. An index above 1.00 should lower the figure, and one below 1.00 should raise it.",
+      "followups": [
+        "How would I forecast the fourth quarter instead?",
+        "What if actual sales were $2,500,000?",
+        "Do the four quarterly indexes have to add to 4.00?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00195.mcq-explain-choices": 1,
+    "MCQ-BAR-00195.mcq-concept": 1,
+    "MCQ-BAR-00195.mcq-steps": 1
+  }
+}

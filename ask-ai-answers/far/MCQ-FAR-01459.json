@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01459",
+  "hash": "4118682b6a16",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01459.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $136,000. A subledger reconciliation has two halves: start each with its own balance, correct each for the errors on its side, and show that both reach the same corrected balance.\n\n**$131,900.** This subtracts the $4,100 unapplied payment from the ledger as well as the subledger. The payment went through the cash disbursements journal, so the ledger already has it, and $136,000 - $4,100 = $131,900 counts it twice. Only the vendor's account in the subledger is missing the payment.\n\n**$133,300.** This reverses the duplicate manual entry ($134,800 - $1,500) but misses the failed interface batch. The $2,700 invoice is a real liability that reached the subledger and not the ledger, so the ledger needs it too.\n\n**$136,000.** This is the answer. Ledger: $134,800 + $2,700 - $1,500 = $136,000. Subledger: $140,100 - $4,100 = $136,000. Both halves agree.\n\n**$137,500.** This records the invoice that failed to post ($134,800 + $2,700) but leaves the duplicate in the ledger. A manual entry that posts an invoice the ledger already had overstates payables, so it is reversed.\n\n| Item | Wrong record | Fix |\n|---|---|---|\n| Failed interface batch, $2,700 | Ledger | Record the invoice |\n| Duplicate manual entry, $1,500 | Ledger | Reverse it |\n| Unapplied payment, $4,100 | Subledger | Apply it, with no ledger entry |",
+      "followups": [
+        "Why do manual entries to a control account cause differences?",
+        "Would agreement of the two halves prove the balance is right?",
+        "What if an invoice were missing from both records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01459.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to reconcile a subledger to its control account. A subledger holds the detail behind a control account in the general ledger, here one balance per vendor. In an integrated system the same transaction posts to both, so differences come from a short list of places: a manual journal entry posted directly to the control account, a transaction in the subledger that never reached the ledger (such as a failed interface batch), a posting to the wrong account, or reports run as of different dates.\n\nThe rule is to reconcile in two halves, the way a bank reconciliation is prepared. Start each half with its own balance, correct each for the errors on its side, and show that both arrive at the same corrected balance. Only the ledger's errors need journal entries; the subledger's are fixed in the subledger.\n\nFor Grizzly:\n\n- Ledger: $134,800, plus the $2,700 invoice from the failed batch, less the $1,500 duplicate manual entry, is $136,000. Both items need ledger entries.\n- Subledger: $140,100, less the $4,100 payment that was never applied, is $136,000. The payment is applied to the vendor's account, with no ledger entry.\n\nBoth halves reach $136,000, the payable Grizzly reports. Agreement is not proof by itself: a transaction missing from both records would leave them agreeing, which is why payables are also checked against evidence from outside the books, such as vendor statements.\n\nSee [Reconciling a Subledger to the General Ledger](/far/accounting-basics/reconciliations-and-rollforwards#reconciling-a-subledger-to-the-general-ledger).",
+      "followups": [
+        "How would reports run on different dates show up?",
+        "Why is the unapplied payment not a ledger entry?",
+        "What outside evidence supports a payables balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01459.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item by the record it affects.** The failed batch and the duplicate manual entry are ledger errors; the unapplied payment is a subledger error.\n2. **Correct the ledger.** $134,800 + $2,700 for the invoice that never posted = $137,500. $137,500 - $1,500 for the duplicate = $136,000.\n3. **Correct the subledger.** $140,100 - $4,100 for the payment not applied = $136,000.\n4. **Confirm that both halves agree.** $136,000 = $136,000, so the reconciliation is complete.\n5. **Decide the entries.** Record the $2,700 invoice and reverse the $1,500 duplicate in the ledger; apply the $4,100 payment in the subledger only.\n\nAccounts payable is $136,000. On the exam, never correct one record toward the other; correct each toward the truth and check that they meet.",
+      "followups": [
+        "What entry reverses the duplicate manual posting?",
+        "What if the payment had missed the ledger instead?",
+        "Why can't Grizzly just adjust the ledger to the subledger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01459.mcq-explain-choices": 1,
+    "MCQ-FAR-01459.mcq-concept": 1,
+    "MCQ-FAR-01459.mcq-steps": 1
+  }
+}

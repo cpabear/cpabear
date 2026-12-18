@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01540",
+  "hash": "91e6cedba388",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01540.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that most customers are known to discard Kodiak's mail unopened. Under AICPA standards, negative confirmations can stand alone only if all four conditions hold, and one of them is that the auditor knows of no reason recipients would disregard the requests.\n\n**Most customers are known to discard Kodiak's mail unopened.** This is the answer. A negative request treats silence as agreement. If customers throw Kodiak's mail away, their silence shows nothing about whether the balances are right, so the fourth condition fails and negative requests cannot be the only substantive procedure.\n\n**The receivables, taken together, are material to the statements.** Materiality is not one of the conditions. The population as a whole can be material; what matters is that it consists of many small, homogeneous balances, which these 2,500 accounts from $150 to $1,900 are. Treating materiality as a bar confuses the negative confirmation conditions with the immaterial exception to confirming receivables at all.\n\n**The auditor expects very few customers to report any difference.** A very low expected exception rate is the third condition, so this fact supports the plan rather than blocking it.\n\n**Positive requests will go to Kodiak's 15 large commercial customers.** Positive requests for large balances and negative requests for many small ones are a common combination. The positive requests cover different accounts and do not affect whether the negative requests may stand alone for the retail accounts.\n\nThe four conditions, all required:\n\n1. A low assessed risk, with evidence that the relevant controls operate effectively\n2. A large number of small, homogeneous balances\n3. A very low expected exception rate\n4. No known circumstances that would cause recipients to disregard the requests",
+      "followups": [
+        "Would the answer change if Kodiak were an issuer?",
+        "What happens if many negative requests come back with differences?",
+        "Why are negative confirmations weaker than positive ones?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01540.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when negative confirmations can be the only substantive procedure under AICPA standards.\n\nThe idea: a negative request asks the customer to respond only if it disagrees, so silence is treated as agreement. That is cheap and convenient, but the auditor cannot tell whether a silent customer checked the balance or never read the request. So the standards allow relying on negative requests alone only when the setting makes silence meaningful.\n\nThe rule: under AICPA standards, negative confirmations may be the sole substantive procedure for an assertion only when all of these are met:\n\n1. The risk of material misstatement is assessed as low, and the auditor has evidence that the relevant controls operate effectively.\n2. The population is a large number of small, homogeneous balances or transactions.\n3. A very low exception rate is expected.\n4. The auditor knows of no circumstances that would cause recipients to disregard the requests.\n\nUnder PCAOB standards, negative confirmations are never enough on their own.\n\nApplied to Kodiak: the risk is low and the billing and cash receipts controls tested effective, which meets the first condition, and 2,500 similar retail accounts under $1,900 meet the second. An expected low exception rate would meet the third. But customers known to discard Kodiak's mail unopened violate the fourth: their silence would look like agreement although no one read the request. One failed condition is enough to rule out relying on negative requests alone.\n\nSee [Negative Confirmations](/aud/audit-evidence-and-procedures/external-confirmations#negative-confirmations).",
+      "followups": [
+        "How does the auditor follow up nonresponses to negative requests?",
+        "Can negative and positive requests be used in the same audit?",
+        "What procedures could supplement the negative requests here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01540.mcq-explain-choices": 1,
+    "MCQ-AUD-01540.mcq-concept": 1
+  }
+}

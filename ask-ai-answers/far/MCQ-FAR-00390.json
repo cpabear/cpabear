@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00390",
+  "hash": "b0732aa2f1c7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00390.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Panda's suit is a gain contingency, and gain contingencies are recognized only when realized. Neither the rejected offer nor the probable judgment realizes anything.\n\n**$0.** This is the answer. Panda rejected the offer, and the trial has not happened, so nothing is settled or final. However likely the judgment and however firm the offer, no receivable or gain is recognized. Panda may disclose the suit, with care not to mislead readers about the likelihood of collecting.\n\n**$200,000.** This treats the rejected offer as the low end of a range, as if this were a loss measured at the minimum. A gain is not recognized before it is realized, and an offer Panda turned down realizes nothing.\n\n**$350,000.** This is the midpoint between the offer and the expected judgment: ($200,000 + $500,000) / 2 = $350,000. Gain contingencies are not measured and accrued at all, so no point in a range applies.\n\n**$500,000.** This accrues the probable judgment. Gain contingencies are never accrued, whatever their likelihood.\n\nThe $40,000 of legal fees is there to distract. It is an expense of Year 1 whatever the outcome, and it does not create or offset any receivable.",
+      "followups": [
+        "What if Panda had accepted the $200,000 offer in December?",
+        "How should Panda word its note on the suit?",
+        "When will Panda recognize a gain from the trial?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00390.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Gains and losses are treated asymmetrically under ASC 450. A probable, estimable loss is accrued now; a gain waits until it is realized, typically when a settlement is reached or a judgment is final. Even a probable gain may only be disclosed, with care not to mislead readers about how likely it is to be realized. The reason is that recording a gain early could recognize income that never arrives.\n\nThat asymmetry means the loss-measurement tools do not carry over to gains. There is no best estimate, no minimum of a range, and no midpoint for a gain contingency, because nothing is accrued at all.\n\n| Fact | Effect on Year 1 |\n|---|---|\n| $200,000 offer, rejected | Nothing realized; no receivable |\n| $500,000 judgment, probable, trial in June, Year 2 | Gain contingency; may disclose |\n| $40,000 of legal fees | Year 1 expense, whatever the outcome |\n\nHad Panda accepted the offer in December, the settlement would have realized a $200,000 gain in Year 1. Because it rejected the offer and the trial is still ahead, Panda reports no receivable for the suit. See [Gain Contingencies](/far/liabilities/contingencies-and-commitments#gain-contingencies).",
+      "followups": [
+        "Is a jury verdict for Panda enough to recognize the gain?",
+        "What if the competitor were the plaintiff instead?",
+        "Can Panda disclose the $500,000 expected judgment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00390.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the suit.** Panda is the plaintiff seeking damages, so the suit is a gain contingency.\n2. **Check whether the gain is realized.** A gain is realized when a settlement is reached or a judgment is final. Panda rejected the $200,000 offer, and the trial is set for June, Year 2. Nothing is realized.\n3. **Ignore likelihood.** Counsel's view that a $500,000 judgment is probable does not matter; gain contingencies are never accrued.\n4. **Ignore measurement tools.** The offer and the expected judgment do not form a range to accrue from.\n5. **Handle the legal fees.** The $40,000 is a Year 1 expense and has nothing to do with the receivable.\n6. **Answer.** Receivable for the suit: $0.\n\nOn the exam, once a question names the company as the plaintiff, ask only \"Is it settled or final?\" If not, the answer for recognition is $0.",
+      "followups": [
+        "What if the trial ended in December with a final judgment?",
+        "What does Panda disclose about the rejected offer?",
+        "What if the competitor's offer were accepted in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00390.mcq-explain-choices": 1,
+    "MCQ-FAR-00390.mcq-concept": 1,
+    "MCQ-FAR-00390.mcq-steps": 1
+  }
+}

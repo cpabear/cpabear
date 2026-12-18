@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01327",
+  "hash": "94cacf1fdb58",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01327.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the welding supervisor, because she assigned the crew. A variance is charged to the manager who could have influenced it, and here the cause was a staffing choice, not the wage scales.\n\n**Personnel.** Personnel often shares responsibility for the labor rate variance, because wage scales and pay changes are its business. But nothing about the wage scales changed: senior welders earned their usual $38 and juniors their usual rate. The higher average rate came from who did the work, which personnel did not decide.\n\n**Sales.** Sales answers for the sales price, mix, and quantity variances. Here the jobs were simple ones that junior welders normally do, there was no overtime, and nothing came from a sales commitment, so sales had no hand in the cost.\n\n**No one.** Each welder's rate is fixed, but the average rate paid for the department's hours depends on which welders work them. Using senior welders on junior work was a choice, so the variance was avoidable and controllable.\n\n**The welding supervisor.** This is the answer. The department's single $30 standard rate assumes the usual blend of senior and junior welders. By putting more expensive senior welders on simple jobs, the supervisor raised the average rate paid, which produced the $7,200 unfavorable rate variance. A different mix of workers is one of the common causes of a labor rate variance, and the manager who chose the mix controls it.\n\nIf the senior welders' work really is better, the supervisor can argue for a different standard. Until the standard changes, though, the variance is hers to explain.",
+      "followups": [
+        "Who usually answers for the labor efficiency variance?",
+        "What if a sales promise had forced overtime instead?",
+        "When does a rate variance belong to personnel?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01327.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule that responsibility follows control.\n\nThe idea: a variance is a signal about a decision, so it should be charged to the manager who made the decision, or who could have prevented the cost. That is usually, but not always, the department where the variance shows up.\n\nThe chapter's table gives the usual owners. The labor rate variance usually answers to production and personnel, and its common causes are overtime, a different mix of workers, and wage changes. Which manager answers depends on the cause:\n\n- **Wage changes**, such as a new contract or pay scale, are not the supervisor's doing.\n- **Overtime** points to whoever made it necessary, which is not always the department that worked it.\n- **A different mix of workers** points to the supervisor who staffed the work.\n\nApplied to Grizzly: wage scales did not change and no overtime was worked, so the only cause left is the mix. The department's $30 standard rate assumes its usual blend of senior and junior welders, and the supervisor chose to put $38 senior welders on simple jobs. She controlled the choice, so she answers for the $7,200 unfavorable rate variance. Charging it to personnel would blame a department that changed nothing and would hide the staffing decision that caused the cost.\n\nSee [Who Is Responsible](/bar/business-analysis-historical/mix-yield-and-sales-variances#who-is-responsible).",
+      "followups": [
+        "Who answers for a price variance caused by a rush order?",
+        "What if the senior welders also worked faster?",
+        "Should Grizzly change the welding standard rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01327.mcq-explain-choices": 1,
+    "MCQ-BAR-01327.mcq-concept": 1
+  }
+}

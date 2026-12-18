@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00078",
+  "hash": "00575ceb9f70",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00078.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Year 2 OCI has three pieces, all increases: the $15,000 reclassification for amortized prior service cost, the $20,000 actuarial gain, and the $5,000 AFS gain.\n\n**$10,000.** This treats the amortization as a decrease: -$15,000 + $20,000 + $5,000. Amortizing prior service cost moves a debit out of AOCI and into pension expense, so the reclassification adjustment increases OCI.\n\n**$20,000.** This leaves out the net actuarial gain: $15,000 + $5,000. Actuarial gains and losses are recognized first in OCI, not in pension expense.\n\n**$25,000.** This leaves out the reclassification adjustment, as if amortizing prior service cost affected only pension expense: $20,000 + $5,000. The $15,000 that enters pension expense also leaves AOCI, which increases OCI.\n\n**$40,000.** This is the answer: $15,000 + $20,000 + $5,000.\n\nThe $90,000 beginning balance of prior service cost is there to distract. It is part of AOCI, a balance, and only the $15,000 amortized in Year 2 affects Year 2 OCI. After Year 2, the pension amounts in AOCI are a $55,000 debit: $90,000 - $15,000 - $20,000.",
+      "followups": [
+        "Why does amortizing prior service cost increase OCI?",
+        "How does the amortization affect net income?",
+        "What would OCI be if the actuarial result were a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00078.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests reclassification adjustments for pension amounts. Prior service cost and net actuarial gains and losses enter OCI in the year they arise. Prior service cost then leaves AOCI gradually, as it is amortized into pension expense, and each year's amortization is a reclassification adjustment.\n\nThe direction matters. Prior service cost sits in AOCI as a debit, a cost not yet in expense. Amortizing it increases pension expense, which reduces net income, and moves the same amount out of AOCI, which increases OCI:\n\n```journal\nDr. Pension expense[x] 15,000\nCr. OCI (amortization of prior service cost)[oci] 15,000\n```\n\nSo Bear's Year 2 OCI has three increases:\n\n| Year 2 other comprehensive income | Amount |\n|---|---:|\n| Reclassification adjustment for amortized prior service cost | $15,000 |\n| Net actuarial gain | 20,000 |\n| Unrealized holding gain on AFS debt securities | 5,000 |\n| Other comprehensive income | $40,000 |\n\nThe $90,000 beginning balance is AOCI, not Year 2 OCI. The amortization itself does not change comprehensive income, because the cost was already in comprehensive income in the year of the plan amendment.\n\nThat is why OCI is $40,000. See [Reclassifying Pension Amounts](/far/financial-statement-presentation/comprehensive-income#reclassifying-pension-amounts).",
+      "followups": [
+        "Why doesn't the amortization change comprehensive income?",
+        "When are net actuarial gains amortized?",
+        "What is the pension balance in AOCI at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00078.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the balance from Year 2 activity.** The $90,000 of unamortized prior service cost is the January 1 AOCI balance, not Year 2 OCI. Set it aside.\n2. **Reclassification for the amortization.** $15,000 of prior service cost moved from AOCI into pension expense. Removing a debit from AOCI increases OCI: +$15,000.\n3. **Net actuarial gain.** It is not yet in pension expense, so it is OCI: +$20,000.\n4. **AFS gain.** An unrealized holding gain on AFS debt securities: +$5,000.\n5. **Add.** $15,000 + $20,000 + $5,000 = $40,000.\n\nOCI for Year 2 is $40,000.\n\nAs a check on the pension side, AOCI moves from a $90,000 debit to a $55,000 debit: $90,000 - $15,000 - $20,000.\n\nOn the exam, give each pension amount a sign from AOCI's point of view: a cost leaving AOCI is a plus, and a new loss entering it is a minus.",
+      "followups": [
+        "What if the AFS securities had lost $5,000 instead?",
+        "By how much did the amortization reduce net income?",
+        "How would a 25% tax rate change OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00078.mcq-explain-choices": 1,
+    "MCQ-FAR-00078.mcq-concept": 1,
+    "MCQ-FAR-00078.mcq-steps": 1
+  }
+}

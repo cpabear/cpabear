@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00225",
+  "hash": "ca27a32f95b3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00225.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Panda Industries. The query keeps the customers with a limit of $30,000 or more, then sorts them from smallest to largest limit, and Panda's $30,000 is the smallest one kept.\n\n**Grizzly Inc.** Grizzly has the highest limit, $60,000, so it would come first only if the query said `ORDER BY CreditLimit DESC`. With no direction stated, `ORDER BY` sorts ascending, and Grizzly comes last.\n\n**Kodiak Partners.** Kodiak has the lowest limit in the table, $20,000, which is what makes it tempting in an ascending sort. But `WHERE` runs before the sort and keeps only limits of $30,000 or more, so Kodiak is not in the result at all.\n\n**Panda Industries.** This is the answer. `>=` keeps a limit of exactly $30,000, so Panda passes along with Polar Inc. ($50,000) and Grizzly Inc. ($60,000). Sorted ascending, the result is Panda, Polar, Grizzly.\n\n**Sun Bear Sporting.** Some databases put NULLs first when they sort, which makes this look possible. But Sun Bear Sporting never reaches the sort: a comparison with its NULL limit is unknown, not true, and `WHERE` keeps only rows whose condition is true.\n\nThe query filters first and sorts last. The sort only orders the three rows that survive the filter; it never changes which rows are returned.",
+      "followups": [
+        "What would the query list first with ORDER BY CreditLimit DESC?",
+        "How would I include customers with no credit limit?",
+        "Does ORDER BY ever affect a query's completeness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00225.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two things about reading a query: the filter runs before the sort, and a sort with no direction is ascending.\n\nA query is written in one order but processed in another. `WHERE` decides which rows are kept at step 2, and `ORDER BY` sorts what is left at the very end, step 7. So to find the first row, work out which rows survive the filter, then sort only those.\n\nThe rules that apply here:\n\n- `>=` includes the boundary, so a limit of exactly $30,000 passes.\n- A comparison with NULL is unknown, and `WHERE` keeps only rows whose condition is true, so a NULL limit is dropped.\n- `ORDER BY` sorts ascending (`ASC`) unless `DESC` is stated.\n- Sorting never adds or removes rows.\n\nApplied to Bear Co.'s Customers table:\n\n| Customer | CreditLimit | Passes `>= 30000`? |\n|---|---:|---|\n| Polar Inc. | $50,000 | Yes |\n| Grizzly Inc. | $60,000 | Yes |\n| Panda Industries | $30,000 | Yes, the boundary is included |\n| Kodiak Partners | $20,000 | No |\n| Sun Bear Sporting | NULL | No, the comparison is unknown |\n\nThe three survivors, sorted ascending, are Panda Industries ($30,000), Polar Inc. ($50,000), and Grizzly Inc. ($60,000). That is why Panda Industries is listed first. Notice too what the filter silently left out: Sun Bear Sporting, the one customer with no limit on file.",
+      "followups": [
+        "Where do NULLs land when a column is sorted?",
+        "Why does WHERE drop a row with a NULL limit?",
+        "What would change if the filter were > 30000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00225.mcq-explain-choices": 1,
+    "MCQ-ISC-00225.mcq-concept": 1,
+    "MCQ-ISC-00225.mcq-remember": 1
+  }
+}

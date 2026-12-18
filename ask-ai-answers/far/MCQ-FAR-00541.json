@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00541",
+  "hash": "6fbb0060c297",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00541.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $72,000. Two of Sloth's costs are capitalized contract costs: the $30,000 commission, a cost of obtaining the contract, and the $60,000 of data migration and testing, a cost of fulfilling it. The $90,000 is amortized evenly over the five-year contract, so $18,000 comes off in Year 1.\n\n**$72,000.** This is the answer: $90,000 - $90,000 ÷ 5 = $72,000.\n\n**$78,400.** This also capitalizes the $8,000 of legal fees: ($90,000 + $8,000) × 4/5. Sloth would have paid them whether or not it won the contract, so they are not incremental and are expensed as incurred.\n\n**$84,000.** This also capitalizes the $15,000 of cameras: ($90,000 + $15,000) × 4/5. The cameras are property, plant, and equipment that Sloth owns. Costs covered by another standard are accounted for under it, so the cameras are recorded as equipment and depreciated, not treated as costs to fulfill a contract.\n\n**$90,000.** This leaves out the Year 1 amortization. Capitalized contract costs are amortized as the related service is provided, one-fifth in Year 1.\n\nThe data work qualifies as a fulfillment cost because it relates directly to the contract, creates resources Sloth will use to provide the monitoring, and is expected to be recovered, even though it transfers nothing to the customer.",
+      "followups": [
+        "How are the cameras accounted for instead?",
+        "What if the data work transferred a service to the customer?",
+        "How would these costs be tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00541.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "ASC 606 capitalizes two kinds of contract costs, each with its own test:\n\n| Kind | Test | Sloth's cost |\n|---|---|---|\n| Incremental cost of obtaining a contract | Would not have been incurred without the contract; expected to be recovered | $30,000 commission |\n| Cost to fulfill a contract, not covered by another standard | Relates directly to the contract; generates or enhances resources used to satisfy future obligations; expected to be recovered | $60,000 data migration and testing |\n\nTwo costs fail. The $8,000 of legal fees would have been paid even if Sloth lost the bid, so they are not incremental: they are expensed. The $15,000 of cameras is covered by another standard: Sloth owns the cameras, so they are property, plant, and equipment, depreciated under that guidance.\n\nCapitalized contract costs are **amortized** on a systematic basis consistent with the transfer of the related service. Sloth provides monitoring evenly for five years, so the $90,000 is amortized at $18,000 a year, leaving $72,000 at December 31, Year 1. The asset is also tested for impairment, and under U.S. GAAP an impairment loss on contract costs is never reversed. See [Costs to Obtain and Fulfill a Contract](/far/special-topics-and-transactions/revenue-recognition#costs-to-obtain-and-fulfill-a-contract).",
+      "followups": [
+        "What journal entry records the Year 1 amortization?",
+        "Why is the setup work not a performance obligation?",
+        "When is the practical expedient for commissions available?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00541.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** The $30,000 commission is an incremental cost of obtaining the contract: capitalize. The $60,000 of data migration and testing meets all three fulfillment criteria: capitalize. The $15,000 of cameras is owned equipment, covered by other guidance: not a contract cost. The $8,000 of legal fees would have been paid anyway: expense.\n2. **Total the capitalized costs.** $30,000 + $60,000 = $90,000.\n3. **Set the amortization period.** The monitoring is provided evenly over the five-year contract.\n4. **Amortize Year 1.** $90,000 ÷ 5 = $18,000.\n5. **Find the year-end asset.** $90,000 - $18,000 = $72,000.\n\nOn the exam, run each cost through three questions in order: Is it covered by another standard? Is it an incremental cost of obtaining the contract? Does it meet the three fulfillment criteria?",
+      "followups": [
+        "What if Sloth expected a renewal without a new commission?",
+        "What if the contract ran three years instead?",
+        "Is the commission amortized over the same period as the setup?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00541.mcq-explain-choices": 1,
+    "MCQ-FAR-00541.mcq-concept": 1,
+    "MCQ-FAR-00541.mcq-steps": 1
+  }
+}

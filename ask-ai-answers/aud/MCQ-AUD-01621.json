@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01621",
+  "hash": "e4b376ecc3f8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01621.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether expenditures for equipment were charged to expense. Scanning repairs and maintenance expense looks for capital costs that never reached the asset accounts, so it tests the completeness of PP&E.\n\n**Whether recorded equipment additions were authorized.** Authorization is tested by vouching recorded additions to approved capital expenditure requests or board approval. The mistake is mixing up the repairs scan with vouching additions: this procedure starts from expense, not from the additions in PP&E.\n\n**Whether equipment in the register exists.** Existence is tested by selecting assets in the register and inspecting them. Invoices charged to repairs expense say nothing about whether recorded assets are there.\n\n**Whether expenditures for equipment were charged to expense.** This is the answer. The auditor examines each large charge for work that extended an asset's life, increased its capacity, or improved its efficiency. Those costs should be capitalized, and leaving them in repairs understates PP&E and income, so the procedure gives evidence about the completeness of PP&E and the classification of the costs.\n\n**Whether repairs were recorded in the right period.** That is a cutoff question. The invoices are examined for the nature of the work, not its date, so timing is not what this procedure is designed to test.\n\nThe $1,350,000 balance and the $25,000 threshold set the scope of the work; they do not change its aim. When the scan finds a capital item, the auditor proposes moving it to PP&E and also considers depreciation from the date the asset was placed in service.",
+      "followups": [
+        "Which repair charges should stay in expense?",
+        "What entry moves a capital item out of repairs?",
+        "How does expensing a capital item affect net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01621.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why the auditor searches repairs and maintenance expense, one of the most productive PP&E procedures even though it looks outside PP&E entirely.\n\nThe idea: some spending on existing assets is ordinary upkeep, and some makes an asset better or longer-lived. Upkeep is expensed; improvements are capitalized. When a client charges an improvement to repairs, PP&E ends up too low. A test that starts from the asset accounts cannot find a cost that never got there, so the auditor goes to the expense account where it landed.\n\nThe rule: the auditor scans repairs and maintenance expense for large or unusual charges and examines the invoices for any that extend an asset's life, increase its capacity, or improve its efficiency. Those costs should be capitalized. Expensing them understates assets and income, so the procedure tests the completeness of PP&E. Data analytics makes it easy to list every charge over a threshold for review.\n\nApplied to Bear: listing every charge over $25,000 in the $1,350,000 account and reading the invoices is exactly this search. The auditor is looking for equipment costs charged to expense. The authorization of additions, the existence of recorded equipment, and the cutoff of repairs are tested by other procedures.\n\nSee [Searching Repairs Expense for Capital Items](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#searching-repairs-expense-for-capital-items).",
+      "followups": [
+        "Is replacing a building's HVAC system a capital expenditure?",
+        "Why consider depreciation on a reclassified item?",
+        "How does capitalizing a repair affect assets and income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01621.mcq-explain-choices": 1,
+    "MCQ-AUD-01621.mcq-concept": 1
+  }
+}

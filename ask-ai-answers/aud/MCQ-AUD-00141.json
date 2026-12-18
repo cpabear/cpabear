@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00141",
+  "hash": "d0636bb46293",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00141.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000. The magnitude of the misstatement that could result from a deficiency depends on the financial statement amounts or the total of the transactions exposed to it. The clerk's combined duties affect the freight payments, which total $1,500,000 for the year.\n\n**$2,000.** This is the misstatement the sample happened to find. Magnitude depends on the amounts exposed to the deficiency, not on what turned up in testing. A small error in a sample says little about how much could be misstated in the $1,500,000 the deficient control is supposed to protect.\n\n**$300,000.** This is materiality. It is the threshold the potential misstatement is compared with to decide whether the deficiency could be a material weakness, not a measure of how large the misstatement could be.\n\n**$1,500,000.** This is the answer: the freight payments the clerk processed and approved without review. That is the population exposed to the deficiency, and it is five times materiality ($1,500,000 ÷ $300,000 = 5).\n\n**$22,000,000.** This is all of Panda's cash disbursements. Most of them go through other processes that this deficiency does not affect. Only the freight payments are exposed to it.\n\nLikelihood is a separate question. To classify the deficiency, the auditor also considers how susceptible the payments are to fraud and whether another control would catch an improper one.",
+      "followups": [
+        "What factors would the auditor weigh for likelihood?",
+        "Does the $2,000 overpayment matter at all?",
+        "How would volume of freight activity affect magnitude?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00141.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor measures the magnitude side of a deficiency's severity. In plain English, magnitude asks how much money flows past the broken control, because that is how much could be misstated if the control fails.\n\nThe rule from AU-C 265's guidance: magnitude depends on the **financial statement amounts or the total of the transactions exposed** to the deficiency, and on the **volume of activity** in the account or class of transactions, in the current period or expected in future periods. The misstatements the auditor happened to find are not the measure.\n\nThe exposed amount is then weighed against materiality. Magnitude is only half the analysis: the auditor also judges likelihood, such as how susceptible the transactions are to fraud and whether another control would catch a problem.\n\nApplied to Panda:\n\n| Amount | What it is | Role in the analysis |\n|---|---|---|\n| $2,000 | Overpayments found in the sample | Evidence the control fails, not the size of the exposure |\n| $300,000 | Materiality | The yardstick for comparison |\n| $1,500,000 | Freight payments exposed to the deficiency | Main reference point for magnitude |\n| $22,000,000 | All cash disbursements | Too broad: most are not exposed |\n\nThe clerk can process and approve freight invoices with no review, so all $1,500,000 of freight payments are exposed, and that is the auditor's main reference point. See [Factors That Affect Severity](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#factors-that-affect-severity).",
+      "followups": [
+        "How would a monthly budget comparison affect likelihood?",
+        "Who must be told if this is a significant deficiency?",
+        "What if the sample had found no overpayments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00141.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify what the deficiency touches.** The clerk processes freight invoices and approves them for payment, with no review. Only freight payments flow through that broken control.\n2. **Find the amount exposed.** Panda paid freight invoices of $1,500,000 during the year. That is the total of the transactions exposed to the deficiency, the main reference point for magnitude.\n3. **Set aside the amounts that measure something else.**\n   - $2,000 is what the sample found. It shows the control can fail, but it does not cap the potential misstatement.\n   - $22,000,000 is all cash disbursements. Most go through other processes the deficiency does not affect.\n   - $300,000 is materiality, the threshold the exposure is compared with, not the exposure itself.\n4. **Compare the exposure with materiality.** $1,500,000 ÷ $300,000 = 5. The exposed amount is five times materiality, so a misstatement of material size could result from this deficiency.\n5. **Remember likelihood is separate.** Whether the deficiency is a material weakness also depends on likelihood: payments are susceptible to fraud, and the auditor asks whether another control would catch an improper one.\n\nThe auditor's main reference point is $1,500,000.\n\nOn the exam, when a stem lists several amounts for a deficiency, ask which population actually passes through the weak control. That population, not the error found or the company-wide total, measures magnitude.",
+      "followups": [
+        "What if the clerk also handled utility payments?",
+        "How does materiality enter the final classification?",
+        "Would an issuer's auditor weigh magnitude the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00141.mcq-explain-choices": 1,
+    "MCQ-AUD-00141.mcq-concept": 1,
+    "MCQ-AUD-00141.mcq-steps": 1
+  }
+}

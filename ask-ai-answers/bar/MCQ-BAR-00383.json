@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00383",
+  "hash": "f5d70d066164",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00383.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39,000. Only cash beyond operating needs is invested: $1,500,000 - $500,000 = $1,000,000, which earns $1,000,000 × 4.5% = $45,000 a year. The 30 purchases and sales cost 30 × $200 = $6,000, so the net benefit is $45,000 - $6,000 = $39,000.\n\n**$39,000.** This is the answer, the Treasury bill income on the excess cash less the transaction costs.\n\n**$45,000.** This leaves out the transaction costs. Each of the 30 purchases and sales costs $200, or $6,000 a year.\n\n**$61,500.** This invests all $1,500,000: $1,500,000 × 4.5% - $6,000 = $67,500 - $6,000 = $61,500. Polar must keep $500,000 on hand for daily operations, so only $1,000,000 is available to invest.\n\n**$64,000.** This values the investment at the bank line's 7%: $1,000,000 × 7% - $6,000 = $70,000 - $6,000 = $64,000. Polar has nothing drawn on the line to repay, so the cash earns the 4.5% Treasury bill rate.\n\nThe more often securities must be bought and sold, the smaller the gain, which is why a company invests only the cash it does not expect to need soon.",
+      "followups": [
+        "What if Polar needed 60 transactions a year?",
+        "Why keep $500,000 in cash that earns nothing?",
+        "Which instruments suit surplus cash besides Treasury bills?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00383.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the trade-off between holding cash and investing it.\n\nThe idea: cash in the bank earns nothing, so a company should hold only what it needs to run safely and invest the rest. Investing has costs, though: each purchase or sale of a security carries a fee, and a company that must sell often to pay its bills pays that fee often. The gain from investing is the return on the excess cash less those costs.\n\nThe rule: net benefit = (cash - operating needs) × investment yield - transaction costs.\n\n| Item | Amount |\n|---|---:|\n| Cash beyond operating needs: $1,500,000 - $500,000 | $1,000,000 |\n| Treasury bill income: $1,000,000 × 4.5% | $45,000 |\n| Transaction costs: 30 × $200 | (6,000) |\n| Net annual benefit | $39,000 |\n\nThe yield is the investment rate because Polar has nothing drawn on its line. Freed cash is worth the borrowing rate only when it repays debt.\n\nThe same trade-off explains why surplus cash goes into Treasury bills, commercial paper, money market funds, or negotiable certificates of deposit, chosen for safety and liquidity first and yield second. Cash that will be needed soon would have to be sold again, at a cost and perhaps at a loss. That is why the answer is $39,000. See [Cash Versus Short-Term Investments](/bar/business-analysis-prospective/working-capital-management#cash-versus-short-term-investments).",
+      "followups": [
+        "At how many transactions would investing stop paying?",
+        "How would a tax-exempt investment change the comparison?",
+        "When should freed cash be valued at the borrowing rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00383.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cash available to invest.** $1,500,000 - $500,000 kept for operations = $1,000,000.\n2. **Pick the rate.** Polar has nothing drawn on its bank line, so the cash earns the 4.5% Treasury bill rate, not the 7% it would save by repaying debt.\n3. **Annual income.** $1,000,000 × 4.5% = $45,000.\n4. **Transaction costs.** 30 × $200 = $6,000.\n5. **Net benefit.** $45,000 - $6,000 = $39,000.\n\nThe answer is $39,000.\n\nOn the exam, a question about investing surplus cash usually hides three adjustments: an amount that must stay in cash, the costs of buying and selling, and a borrowing rate that does not apply.",
+      "followups": [
+        "What if Polar needed to keep $800,000 for operations?",
+        "What if each transaction cost $500?",
+        "What if the Treasury bills yielded 4%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00383.mcq-explain-choices": 1,
+    "MCQ-BAR-00383.mcq-concept": 1,
+    "MCQ-BAR-00383.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00854",
+  "hash": "b3319a89ec3f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00854.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.32 hours. Downtime is measured only within the agreed service time, so the allowance is the agreed service time times the 0.5% the SLA lets the provider lose.\n\n**1.32 hours.** The agreed service time is 7 a.m. to 7 p.m., 12 hours a day, on 22 business days: 12 × 22 = 264 hours. At 99.5% availability, up to 0.5% can be lost: 264 × 0.005 = 1.32 hours, about 79 minutes.\n\n**1.80 hours.** This applies 12 hours a day to all 30 days of the month, 360 hours. Weekends are outside the agreed service time, so they belong in neither the base nor the downtime.\n\n**2.64 hours.** This counts all 24 hours of each of the 22 business days, 528 hours. The SLA covers only 7 a.m. to 7 p.m., so nights on business days fall outside the base.\n\n**3.60 hours.** This uses every hour of the 30-day month, 720 hours, as for an SLA that runs around the clock. That is the right method for a 24-hour agreement but the wrong base here.\n\n| Base used | Hours | 0.5% of the base |\n|---|---|---|\n| Business hours on business days | 264 | 1.32 hours |\n| Business hours on all 30 days | 360 | 1.80 hours |\n| All hours of the business days | 528 | 2.64 hours |\n| All hours of the month | 720 | 3.60 hours |\n\nThe 6 hours of Saturday maintenance fall outside the agreed service time, so they are not downtime under the agreement and use none of the 1.32-hour allowance.",
+      "followups": [
+        "Does maintenance during business hours count as downtime?",
+        "How do I compute actual availability after an outage?",
+        "How does availability differ from mean time to repair?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00854.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "An SLA's availability promise covers only the hours the system is supposed to be up. Outages outside those hours do not count against the provider, and those hours do not count in the base either.\n\nThe rule: availability is built from two measures. **Agreed service time** is the period during which the system is supposed to be available, such as 24 hours a day or business hours only. **Downtime** is the time the system is unavailable during the agreed service time. Then:\n\nAvailability = (agreed service time - downtime) ÷ agreed service time × 100%\n\nTurned around, the most downtime allowed is the agreed service time times (100% minus the promised availability). Only time inside the agreed service time counts: an outage at 2 a.m. or maintenance on a weekend is not downtime under a business-hours SLA, and the denominator is the business hours, not every hour of the month.\n\nApplied to Kingfisher: the agreed service time is 12 hours a day for 22 business days, or 264 hours. A 99.5% promise allows 0.5% of that to be lost: 264 × 0.005 = 1.32 hours, about 79 minutes. The Saturday maintenance is outside the agreed service time, so it neither counts as downtime nor reduces the allowance. If the same promise covered every hour of a 30-day month, the base would be 720 hours and the allowance 3.6 hours.\n\nSee [Measures of System Availability](/isc/information-systems/availability#measures-of-system-availability).",
+      "followups": [
+        "What if the SLA covered 24 hours a day?",
+        "How is actual availability computed after a two-hour outage?",
+        "Does an outage at 2 a.m. count as downtime?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00854.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the agreed service time per day.** 7 a.m. to 7 p.m. is 12 hours.\n2. **Count the days covered.** Monday through Friday: 22 business days in the month.\n3. **Compute the agreed service time.** 12 × 22 = 264 hours.\n4. **Find the share that may be lost.** 100% - 99.5% = 0.5%.\n5. **Compute the allowance.** 264 × 0.005 = 1.32 hours, or 1.32 × 60 = 79.2 minutes.\n6. **Drop what falls outside.** The 6-hour Saturday maintenance is outside the agreed service time, so it uses none of the allowance.\n\nThe provider can have 1.32 hours of downtime. On the exam, fix the agreed service time first: every wrong choice here comes from the wrong base.",
+      "followups": [
+        "What would 99.9% allow over the same 264 hours?",
+        "How does an around-the-clock SLA change the base?",
+        "Would a 2-hour outage break this agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00854.mcq-explain-choices": 1,
+    "MCQ-ISC-00854.mcq-concept": 1,
+    "MCQ-ISC-00854.mcq-steps": 1
+  }
+}

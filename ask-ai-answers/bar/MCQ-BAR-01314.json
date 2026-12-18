@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01314",
+  "hash": "e724e2332a86",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01314.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,170 unfavorable. The variable overhead spending variance compares actual variable overhead with the budget for the hours actually worked.\n\n**$45 unfavorable.** This compares actual variable overhead of $45,045 with the flexible budget for the 6,000 standard hours allowed, 6,000 × $7.50 = $45,000. That is the total variable overhead variance, which combines spending and efficiency. The spending variance uses actual hours.\n\n**$1,125 favorable.** This is the variable overhead efficiency variance: Grizzly worked 150 fewer hours than the 6,000 allowed, and 150 × $7.50 = $1,125 favorable. It measures the overhead that the hours saved are assumed to have avoided, not spending.\n\n**$1,170 unfavorable.** This is the answer. The budget for 5,850 actual hours is 5,850 × $7.50 = $43,875, and actual variable overhead of $45,045 exceeds it by $1,170.\n\n**$1,200 unfavorable.** This finds the actual rate per hour, $45,045 ÷ 5,850 = $7.70, and multiplies the $0.20 excess by the 6,000 standard hours. Like the labor rate variance, the spending variance applies to the hours actually worked: 5,850 × $0.20 = $1,170.\n\n| Amount | Computation | Total |\n|---|---|---:|\n| Actual variable overhead | Given | $45,045 |\n| Budget for actual hours | 5,850 × $7.50 | $43,875 |\n| Budget for standard hours | 6,000 × $7.50 | $45,000 |\n\nSpending is $45,045 - $43,875 = $1,170 U; efficiency is $43,875 - $45,000 = $1,125 F; the total is $45 U.",
+      "followups": [
+        "What causes a variable overhead spending variance?",
+        "Why does this efficiency variance move with labor efficiency?",
+        "What if overhead were applied on machine hours instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01314.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the variable overhead spending variance. Variable overhead (supplies, power, and the like) is applied on a base such as direct labor hours, so its variances mirror the labor variances. The spending variance plays the role of the rate variance: it compares what was actually spent with what the actual hours should have cost.\n\nThe rules:\n\n- **Spending variance** = actual variable OH - (AH × standard variable OH rate)\n- **Efficiency variance** = (AH - SH allowed) × standard variable OH rate\n\nThe spending variance captures everything other than hours: paying more for supplies and power, or using more of them per hour. The efficiency variance measures only the overhead that extra or saved hours are assumed to drive.\n\nApplied to Grizzly: the 5,850 hours actually worked should have cost 5,850 × $7.50 = $43,875 of variable overhead. Actual overhead was $45,045, or $7.70 an hour, so the spending variance is $1,170 unfavorable. The crews used 150 fewer hours than the 6,000 allowed, an efficiency variance of $1,125 favorable. The two net to $45 unfavorable, so the total looks almost on budget while spending per hour ran over. That is why the split matters.\n\nSee [Variable Overhead Variances](/bar/business-analysis-historical/variance-analysis#variable-overhead-variances).",
+      "followups": [
+        "What does the variable overhead efficiency variance really measure?",
+        "How do these variances fit into three-way analysis?",
+        "Was Grizzly's labor efficiency variance favorable too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01314.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Budget for actual hours.** 5,850 × $7.50 = $43,875.\n2. **Spending variance.** $45,045 - $43,875 = $1,170, unfavorable because actual is higher.\n3. **Check with efficiency.** Standard hours allowed: 3,000 × 2 = 6,000. Efficiency: (5,850 - 6,000) × $7.50 = -$1,125, favorable.\n4. **Check the total.** Applied overhead: 6,000 × $7.50 = $45,000. Then $45,045 - $45,000 = $45 U, and $1,170 U - $1,125 F = $45 U.\n\nThe variable overhead spending variance is $1,170 unfavorable. On the exam, use actual hours in the spending variance and standard hours only in the efficiency variance.",
+      "followups": [
+        "What was the actual variable overhead rate per hour?",
+        "How would two-way analysis treat these amounts?",
+        "What if Grizzly had worked 6,200 hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01314.mcq-explain-choices": 1,
+    "MCQ-BAR-01314.mcq-concept": 1,
+    "MCQ-BAR-01314.mcq-steps": 1
+  }
+}

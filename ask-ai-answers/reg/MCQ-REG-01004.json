@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01004",
+  "hash": "6f1793d4137b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01004.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Dee, a longtime shareholder whose written demand the board rejected last week. Under the RMBCA, a derivative plaintiff must have owned shares when the wrong occurred, must make a written demand on the corporation, and must then wait 90 days unless the demand is rejected sooner or waiting would cause irreparable injury.\n\n**Ann.** She bought her shares in June, after the March sale. A shareholder must have owned shares when the wrong occurred, so Ann cannot sue derivatively over it. The mistake is thinking any current shareholder may enforce the corporation's claim.\n\n**Bo.** He owned shares at the right time and made a written demand, but only 30 days have passed. The board has not rejected the demand, and the facts say waiting would not cause Polar irreparable injury, so Bo must wait until 90 days have run. The mistake is suing too early.\n\n**Cy.** He owned shares at the right time but made no demand because he expects the board to refuse. Under the RMBCA, the written demand comes first; the expectation that it will be refused does not excuse it. The mistake is skipping the demand.\n\n**Dee.** This is the answer. She owned shares when the wrong occurred and made a written demand, and the board's rejection ends the 90-day wait, so she may sue now.\n\n| Shareholder | Owned shares at the time? | Written demand? | Wait over? |\n|---|---|---|---|\n| Ann | No | Not reached | Not reached |\n| Bo | Yes | Yes | No, 30 of 90 days |\n| Cy | Yes | No | Not reached |\n| Dee | Yes | Yes | Yes, demand rejected |",
+      "followups": [
+        "Who receives the money if Dee wins the suit?",
+        "Can Dee recover her attorney's fees?",
+        "Is a claim for a declared but unpaid dividend derivative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01004.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the procedure for a derivative suit. The idea is that a derivative suit enforces a claim that belongs to the corporation, usually against its own directors or officers, when the board will not act. Because the shareholder is borrowing the corporation's claim, the law first gives the board a chance to deal with it and limits who may step in.\n\nThe rules under the RMBCA:\n\n- The shareholder must have **owned shares when the wrong occurred**.\n- The shareholder must first make a **written demand** that the corporation take suitable action.\n- The shareholder then must wait **90 days** before suing, unless the corporation **rejects** the demand sooner or waiting would cause **irreparable injury** to the corporation.\n- Any recovery goes to the **corporation**. If the suit substantially benefits the corporation, the court may order it to pay the shareholder's reasonable expenses, including attorney's fees.\n\nHere the wrong is a director's sale of a warehouse to Polar for twice its value, which harmed Polar itself, so the claim is derivative. Ann bought after the wrong; Cy never made a demand; Bo made one but has waited only 30 days, with no rejection and no irreparable injury. Dee owned shares in March, made a written demand, and was rejected, so she may file now. If she wins, the director pays Polar.\n\nSee [Derivative Suits](/reg/business-law/business-structures#derivative-suits) for the difference between derivative and direct suits.",
+      "followups": [
+        "How do I tell a derivative claim from a direct one?",
+        "When does the 90-day wait not apply?",
+        "Does Dee get a share of Polar's recovery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01004.mcq-explain-choices": 1,
+    "MCQ-REG-01004.mcq-concept": 1
+  }
+}

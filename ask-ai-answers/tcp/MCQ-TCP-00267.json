@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00267",
+  "hash": "3e8a37a9f468",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00267.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Sloth Security's loss from April 1 goes on the group's 2026 return. Once a group files consolidated returns, every includible corporation that is a member is part of the return for the time it is a member, and the member has no say in it.\n\n**May file separately for 2026 and join the group in 2027.** This lets a new member pick when to join. A corporation becomes a member at the end of the day its ownership changes, so Sloth Security is a member from the end of the day on March 31, and its items from April 1 belong on the group's return.\n\n**May file separately if the IRS consents.** IRS permission, granted for good cause, is what the whole group needs to stop filing consolidated returns. It is not a way for one member to stay out of a group that files them.\n\n**May file separately if it pays its own share of the tax.** How members share the tax is a matter for a tax-sharing agreement among them. It does not take a member off the return, and if Sloth Security filed its own return anyway, its tax would still be computed on a consolidated basis.\n\n**Its loss from April 1 goes on the group's 2026 return.** This is the answer. The $75,000 loss for April through December offsets the other members' 2026 income. Its results for January 1 through March 31 go on its own separate return for the short year that ends when it joins.\n\nThe managers' wish to save the loss for Sloth Security's own future income is exactly the choice the rules deny: the election is made for the group, not corporation by corporation.",
+      "followups": [
+        "What return covers Sloth Security's January through March results?",
+        "What if Sloth Security had a June 30 tax year?",
+        "Can the whole group stop filing consolidated returns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00267.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rule that every member is included in the group's consolidated return.\n\nThe idea: the election is made for the group, not corporation by corporation. If members could choose year by year, a group would leave out a loss member to save its loss for later, or leave out a profitable one so its income would not use up the others' losses. The rules close that door.\n\nThe rules:\n\n- Once the group files a consolidated return, every includible corporation that is a member at any time during a later year is part of that year's return for the time it is a member.\n- A corporation the group buys becomes a member at the end of the day it is bought, and its items go on the group's return from the next day.\n- Filing a separate return does not get a member out: its tax is still computed on a consolidated basis, and what it paid on the separate return is treated as paid on the consolidated return.\n- A member gets out only by ceasing to be a member, and the group as a whole can stop filing consolidated returns only with IRS permission.\n\nBear Co. buys all of Sloth Security at the end of the day on March 31, 2026. Sloth Security's January through March results go on its own short-year return, and its $75,000 loss for April through December goes on the group's 2026 return, where it offsets the other members' income. The managers' plan to carry the loss forward on Sloth Security's own returns is not available. See [Every Member Is Included](/tcp/entity-tax-compliance/consolidated-returns#every-member-is-included).",
+      "followups": [
+        "What if Sloth Security's income were simply left off the return?",
+        "Does Sloth Security need to sign a Form 1122?",
+        "When does a member stop being part of the return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00267.mcq-explain-choices": 1,
+    "MCQ-TCP-00267.mcq-concept": 1,
+    "MCQ-TCP-00267.mcq-remember": 1
+  }
+}

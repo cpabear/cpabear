@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01235",
+  "hash": "5465df292fc6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01235.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. Actual inflows exceed actual outflows by $8,200,000 - $7,900,000 - $250,000 = $50,000, which is closed to unassigned fund balance, and then the $40,000 of open orders moves from unassigned to assigned: $50,000 - $40,000 = $10,000.\n\n**$10,000.** This is the answer. The closing entry for the actual accounts credits unassigned $50,000. The open orders are payable from general fund resources with no other constraint, so the reclassification entry debits unassigned $40,000 and credits assigned $40,000. Unassigned rises by $10,000 and assigned by $40,000.\n\n**$50,000.** This is the increase in total fund balance. It stops before the second entry. The open purchase orders are reported within assigned fund balance, so $40,000 moves out of unassigned, even though total fund balance does not change.\n\n**$130,000.** This also adds the $120,000 planned surplus: $10,000 + $120,000 = $130,000. Budgetary Fund Balance is closed by reversing the budget and never reaches the fund balance reported in the statements.\n\n**$260,000.** This leaves out the $250,000 transfer out: $8,200,000 - $7,900,000 - $40,000 = $260,000. A transfer out is an other financing use, and other financing uses are closed to fund balance along with revenues and expenditures.",
+      "followups": [
+        "What entry closes the $120,000 in Budgetary Fund Balance?",
+        "How does the county record the orders in Year 3?",
+        "What if the orders were paid from restricted grant money?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01235.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the year-end entries for actual results and open orders change the fund balance classifications, and why the budgetary accounts do not.\n\nThe idea: three kinds of year-end entries run side by side. The budgetary closing entry takes the plan off the books and touches nothing real. The actual closing entry moves what really happened, revenues less expenditures and other financing uses, into fund balance. And the encumbrance entries close the open orders in the budgetary accounts and show the amount within fund balance.\n\nThe rule: revenues, expenditures, and other financing sources and uses are closed to fund balance; in this book's entries, to unassigned. Open orders payable from ordinary general fund resources are then moved from unassigned to assigned, which leaves total fund balance unchanged.\n\n```journal\nDec 31, Year 2\nDr. Revenues[r] 8,200,000\nCr. Expenditures[xp] 7,900,000\nCr. Other Financing Uses (Transfer Out)[ofu] 250,000\nCr. Fund Balance (Unassigned)[e] 50,000\n```\n\n```journal\nDec 31, Year 2\nDr. Fund Balance (Unassigned)[e] 40,000\nCr. Fund Balance (Assigned)[e] 40,000\n```\n\n| Entry | Unassigned | Assigned | Total |\n|---|--:|--:|--:|\n| Close actual accounts | $50,000 | $0 | $50,000 |\n| Report open orders | (40,000) | 40,000 | 0 |\n| Close budgetary accounts | 0 | 0 | 0 |\n| Net change | $10,000 | $40,000 | $50,000 |\n\nUnassigned fund balance increases by $10,000. See [Closing the Actual Accounts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#closing-the-actual-accounts).",
+      "followups": [
+        "How is the transfer out reported in the operating statement?",
+        "Why doesn't the encumbrance reduce total fund balance?",
+        "What reverses the $40,000 assignment next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01235.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Close the actual accounts.** Revenues less expenditures less the transfer out: $8,200,000 - $7,900,000 - $250,000 = $50,000, credited to unassigned fund balance.\n2. **Report the open orders.** The $40,000 of purchase orders, payable from resources with no other constraint, moves from unassigned to assigned: unassigned down $40,000.\n3. **Ignore the budgetary accounts.** The $120,000 credit in Budgetary Fund Balance is reversed in the budgetary closing entry and does not reach reported fund balance.\n4. **Net the change in unassigned.** $50,000 - $40,000 = $10,000.\n\nThe answer is $10,000.\n\nOn the exam, separate the change in total fund balance ($50,000 here) from the change in one classification. A question about unassigned needs the reclassification step too.",
+      "followups": [
+        "How would a $100,000 transfer in change the answer?",
+        "What if the planned surplus had been $200,000?",
+        "What if appropriations did not lapse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01235.mcq-explain-choices": 1,
+    "MCQ-BAR-01235.mcq-concept": 1,
+    "MCQ-BAR-01235.mcq-steps": 1
+  }
+}

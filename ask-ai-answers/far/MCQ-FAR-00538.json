@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00538",
+  "hash": "d89949f4a7cf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00538.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Under FOB shipping point, the customer obtains control of the goods at shipment on December 30, Year 1. Kodiak elected to treat shipping and handling after control transfers as a fulfillment cost, so the delivery is not a separate performance obligation, and the whole price is revenue at shipment.\n\n**$0.** This waits until the goods arrive on January 3, Year 2, as if they were shipped FOB destination. Under FOB shipping point, control passes when the goods are shipped.\n\n**$48,000.** This treats the delivery as a separate performance obligation: it allocates $2,000 of the price to delivery, using the standalone selling prices, and defers it until the goods arrive in Year 2. Without the election, that would be right. Kodiak's election makes the delivery an activity to fulfill its promise to transfer the goods, not a separate obligation.\n\n**$48,500.** This subtracts the $1,500 delivery cost from revenue: $50,000 - $1,500. A fulfillment cost is an expense, not a reduction of the transaction price.\n\n**$50,000.** This is the answer. The whole price is recognized on December 30, Year 1.\n\nBecause the delivery has not happened by year-end, Kodiak accrues its $1,500 cost as an expense in Year 1, alongside the revenue. Once the election applies, the standalone selling prices are not needed.",
+      "followups": [
+        "What if Kodiak had not made the election?",
+        "How is shipping before control transfers treated?",
+        "What if the goods were shipped FOB destination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00538.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Shipping and handling raise one question: is the shipping a separate promise to the customer, or part of getting the goods to it? The answer depends on when the customer obtains control:\n\n| Shipping performed | Treatment |\n|---|---|\n| Before the customer obtains control | Fulfillment cost, never a performance obligation |\n| After the customer obtains control | A promised service (a separate obligation), unless the entity elects to treat it as a fulfillment cost |\n\nWhen the election is made, the shipping is part of fulfilling the promise to transfer the goods. All of the price goes with the goods and is recognized when control transfers, and the shipping cost is accrued then if the shipping has not yet happened.\n\nKodiak shipped FOB shipping point on December 30, Year 1, so the customer obtained control that day, and the delivery to its warehouse happened after control passed. Without the election, Kodiak would allocate the $50,000 by standalone selling prices, $48,000 to the goods and $2,000 to delivery, and recognize the $2,000 when the goods arrived in Year 2. With the election, all $50,000 is revenue on December 30, and Kodiak accrues the $1,500 delivery cost in Year 1. See [Step 2: Identify Performance Obligations](/far/special-topics-and-transactions/revenue-recognition#step-2-identify-performance-obligations).",
+      "followups": [
+        "What journal entry accrues the delivery cost?",
+        "How does FOB destination change the timing?",
+        "Does the election apply to shipping before control transfers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00538.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find when control transfers.** FOB shipping point: the customer obtains control at shipment, December 30, Year 1.\n2. **Classify the delivery.** It happens after control transfers, so it would normally be a separate service. Kodiak's election makes it a fulfillment cost instead.\n3. **Determine the performance obligations.** With the election, there is one: the goods. All $50,000 goes to it, and no allocation is needed.\n4. **Recognize revenue.** $50,000 on December 30, Year 1.\n5. **Handle the delivery cost.** The $1,500 is an expense, not a reduction of revenue. The delivery happens in Year 2, so Kodiak accrues the cost in Year 1.\n\nOn the exam, find the moment control transfers first. Then ask whether the shipping happens before or after it, and whether the election was made.",
+      "followups": [
+        "How would Kodiak record the accrued delivery cost?",
+        "What if the goods had arrived on December 31?",
+        "When would the $2,000 standalone selling price matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00538.mcq-explain-choices": 1,
+    "MCQ-FAR-00538.mcq-concept": 1,
+    "MCQ-FAR-00538.mcq-steps": 1
+  }
+}

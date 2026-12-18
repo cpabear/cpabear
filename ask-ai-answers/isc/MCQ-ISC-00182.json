@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00182",
+  "hash": "2ce5909c680f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00182.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the rule that a credit limit may not be negative. Allowed values are metadata, data about the data, and a dictionary entry records them along with the field's meaning, type, key status, source, and owner.\n\n**Polar Inc.'s current credit limit of $50,000.** That is a value stored in the field for one customer, which is data. The dictionary describes the field, not what any one row holds.\n\n**The total credit extended to all customers.** A total of the field's values is a query result, which is also data. It changes every time a limit changes; the dictionary entry does not.\n\n**The rule that a credit limit may not be negative.** This is the answer. Allowed values (a range, a list, or a format, and whether the field may be empty) are one of the elements every entry records. The auditor then checks that the schema applies the rule, and Bear's does, with `CHECK (CreditLimit >= 0)`.\n\n**Each change to a customer's limit, with who made it.** A history of changes is a log of activity against the data. The dictionary names the owner, who is accountable for the field and approves changes; it does not record each change made.\n\nA quick test: if it would change when someone edits a customer's row, it is data, not dictionary.",
+      "followups": [
+        "Does CHECK (CreditLimit >= 0) allow a NULL limit?",
+        "What would the entry say about the field's source?",
+        "Where would a history of limit changes be kept?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00182.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a data dictionary holds: metadata, not data.\n\nData is what the database stores about customers, invoices, and payments. Metadata is what is written down about the fields themselves: what each one means and how it behaves. A dictionary entry reads the same whether Bear has five customers or five thousand.\n\nThe chapter lists the elements of an entry. For Customers.CreditLimit, an entry might read:\n\n| Element | Customers.CreditLimit |\n|---|---|\n| Description | The most the customer may owe Bear |\n| Type and size | Decimal |\n| Allowed values | Zero or more |\n| Source | Set by the credit department |\n| Owner | The credit manager |\n\nKey status is another element (CreditLimit is not a key), and many dictionaries also record a default value, a sensitivity classification, a retention period, and the data steward.\n\nNow sort the choices. Polar Inc.'s limit of $50,000 is a value in one row: data. The total credit extended is a query result: data. A history of changes with who made them is a log of activity against the data. The rule that a credit limit may not be negative is an allowed value, so it belongs in the entry.\n\nThe auditor then uses the entry as the standard for the schema, which here shows the rule as `CHECK (CreditLimit >= 0)`. See [What a Data Dictionary Records](/isc/data-management/relational-databases#what-a-data-dictionary-records).",
+      "followups": [
+        "Why is the dictionary the examiner's standard?",
+        "What does \"required\" in an entry become in the schema?",
+        "How does Sun Bear Sporting's NULL limit fit the rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00182.mcq-explain-choices": 1,
+    "MCQ-ISC-00182.mcq-concept": 1,
+    "MCQ-ISC-00182.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00061",
+  "hash": "cfe60d62dcaf",
+  "answers": [
+    {
+      "id": "MCQ-REG-00061.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. Both penalties are based on the $40,000 not paid by the due date, both run for 4 months because a partial month counts as a full one, and in a month when both apply the failure-to-file penalty is reduced by the failure-to-pay penalty, for a combined 5% a month.\n\n**$6,000.** This uses the right combined rate and base, 5% × 3 × $40,000, but counts only 3 months. Priya filed and paid 3 months and 10 days late, and the extra 10 days count as a fourth month for both penalties.\n\n**$8,000.** This is the answer. The failure-to-pay penalty is 0.5% × 4 × $40,000 = $800. The failure-to-file penalty, reduced by it, is (5% - 0.5%) × 4 × $40,000 = $7,200. Together, $800 + $7,200 = $8,000.\n\n**$8,800.** This adds the full 5% failure-to-file penalty, 5% × 4 × $40,000 = $8,000, to the $800 failure-to-pay penalty. In a month when both apply, the failure-to-file penalty is reduced by the failure-to-pay penalty, so the combined rate is 5%, not 5.5%.\n\n**$10,000.** This applies the combined 5% for 4 months to the $50,000 total tax: 5% × 4 × $50,000. The $10,000 withheld from her wages counts as paid by the due date, so the penalties apply only to the $40,000 that was unpaid.\n\nThe minimum penalty for a return more than 60 days late does not matter here, because the computed penalty is far larger.",
+      "followups": [
+        "What if Priya had filed on time but paid late?",
+        "What is the minimum penalty for a very late return?",
+        "When does the failure-to-pay rate rise to 1%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00061.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the failure-to-file and failure-to-pay penalties work together.\n\nIn plain English, filing late and paying late are two separate failures, each with its own penalty. Filing late is punished far more heavily, which is why a taxpayer who cannot pay should still file on time. When both failures run in the same month, the law trims the filing penalty so the taxpayer is not charged twice at full rates.\n\n| Penalty | Rate | Cap |\n|---|---|---|\n| Failure to file | 5% per month or partial month of the unpaid tax | 25% |\n| Failure to pay | 0.5% per month or partial month of the unpaid tax | 25% |\n\nThree details decide the computation:\n\n- **The base is the unpaid tax**, the tax not paid by the due date. Withholding counts as paid on time.\n- **A partial month counts as a full month.**\n- **In a month when both apply,** the failure-to-file penalty is reduced by the failure-to-pay penalty, so the combined rate is 5%.\n\nFor Priya, the unpaid tax is $50,000 - $10,000 = $40,000, and 3 months and 10 days count as 4 months. The failure-to-pay penalty is 0.5% × 4 × $40,000 = $800, and the reduced failure-to-file penalty is 4.5% × 4 × $40,000 = $7,200, for a total of $8,000. See [Filing and Payment Penalties](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#filing-and-payment-penalties).",
+      "followups": [
+        "How long until the failure-to-file penalty hits 25%?",
+        "Does an extension stop the failure-to-pay penalty?",
+        "What is the rate under an installment agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00061.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the unpaid tax.** Total tax of $50,000 less $10,000 withheld, which counts as paid on time: $50,000 - $10,000 = $40,000.\n2. **Count the months.** Priya filed and paid 3 months and 10 days after the due date. A partial month counts as a full month, so both penalties run for 4 months.\n3. **Compute the failure-to-pay penalty.** 0.5% × 4 × $40,000 = $800.\n4. **Compute the failure-to-file penalty, reduced by the failure-to-pay penalty.** (5% - 0.5%) × 4 × $40,000 = 4.5% × 4 × $40,000 = $7,200.\n5. **Add them.** $800 + $7,200 = $8,000.\n6. **Check the minimum.** For a return more than 60 days late, the failure-to-file penalty is at least the lesser of an indexed minimum or 100% of the tax due. The $7,200 is far above that floor, so it changes nothing.\n\nThe answer is $8,000.\n\nOn the exam, when a return is both filed and paid late, a quick check is 5% × months × unpaid tax: 5% × 4 × $40,000 = $8,000. Then split it 0.5% to failure to pay and 4.5% to failure to file if the question asks for each.",
+      "followups": [
+        "What if Priya had filed 2 months late instead?",
+        "What if she paid only $20,000 with the return?",
+        "How does reasonable cause affect these penalties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00061.mcq-explain-choices": 1,
+    "MCQ-REG-00061.mcq-concept": 1,
+    "MCQ-REG-00061.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01618",
+  "hash": "60cae91f18a1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01618.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. A repurchase option keeps the transfer from being a sale unless the price is fair value at exercise and substantially similar assets are readily available, and without a sale there is no gain.\n\n**$0.** This is the answer. Grizzly's option is priced at fair value, which meets the first condition, but no similar properties are readily available, so the second fails. Kodiak has not obtained control under ASC 606. Grizzly keeps the resort on its books, keeps depreciating it, and records the $5,000,000 as a financial liability.\n\n**$200,000.** This spreads the $1,000,000 gain over the five-year leaseback, $200,000 a year. ASC 842 does not defer a gain over the leaseback: a qualifying sale recognizes its full gain at once, and this transfer does not qualify at all.\n\n**$750,000.** This recognizes only the part of the gain that relates to the rights transferred to Kodiak, $1,000,000 × ($5,000,000 - $1,250,000) ÷ $5,000,000, as IFRS does. U.S. GAAP has no partial gain, and in any case there is no sale here.\n\n**$1,000,000.** This is the gain if the transfer were a sale: $5,000,000 - $4,000,000. It treats a fair-value repurchase price as enough to keep the sale, but both conditions are required, and a lakefront resort with no similar properties on the market fails the second.\n\nThe operating leaseback does not save the sale. A finance leaseback and a disqualifying repurchase option are separate barriers, and either one alone means control has not passed to the buyer-lessor.",
+      "followups": [
+        "How would Kodiak record its side of this transfer?",
+        "What if similar resorts were readily available?",
+        "How are Grizzly's payments to Kodiak recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01618.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests whether a sale and leaseback is a sale at all, the first question in every sale and leaseback.\n\n**The idea.** A company that sells an asset and leases it back wants cash while keeping the use of the asset. The accounting asks whether the buyer really got control of the asset, as ASC 606 defines it. If the seller can take the asset back on terms the buyer cannot escape by buying a similar asset, the buyer has not.\n\n**The rule.** The transfer is not a sale if the leaseback is a finance lease, or if the seller-lessee has an option to repurchase the asset. The one exception for a repurchase option is when both conditions hold: the exercise price is the asset's fair value at the time of exercise, and substantially similar assets are readily available in the market. In a failed sale, the seller-lessee keeps the asset and records the cash as a financial liability, with no gain or loss.\n\n**Applied to Grizzly.** The leaseback would be an operating lease, so only the option matters. Its price is fair value at exercise, but no similar resorts are readily available, so the exception does not apply. Control has not passed, the transfer is a financing, and Grizzly recognizes no gain: it records the $5,000,000 as a financial liability and keeps depreciating the resort.\n\nSee [Sale and Leaseback Transactions](/bar/technical-accounting-combinations-and-reporting/leases#sale-and-leaseback-transactions) for the decision tree.",
+      "followups": [
+        "Why does the availability of similar assets matter?",
+        "What if the repurchase price were fixed instead?",
+        "How does a finance leaseback cause a failed sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01618.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the leaseback.** It would be an operating lease, so it does not by itself prevent a sale.\n2. **Check the repurchase option.** An option prevents a sale unless the price is fair value at exercise and substantially similar assets are readily available.\n3. **Test both conditions.** The price is fair value at exercise, which passes. No similar properties are readily available, which fails.\n4. **Conclude.** The transfer is not a sale. Grizzly keeps the resort and records the $5,000,000 received as a financial liability.\n5. **Find the gain.** No sale means no gain: $0. The $5,000,000 - $4,000,000 = $1,000,000 difference between the price and the carrying amount is not recognized.\n\nThe answer is $0. On the exam, settle whether there is a sale before you compute any gain.",
+      "followups": [
+        "How does Grizzly account for the resort after the transfer?",
+        "What would Grizzly record if the transfer were a sale?",
+        "Does the leaseback's present value affect the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01618.mcq-explain-choices": 1,
+    "MCQ-BAR-01618.mcq-concept": 1,
+    "MCQ-BAR-01618.mcq-steps": 1
+  }
+}

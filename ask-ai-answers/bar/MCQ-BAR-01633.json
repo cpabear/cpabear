@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01633",
+  "hash": "7c2493a2e54a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01633.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Panda may not aggregate the two segments, since their gross margins are not similar. Aggregation has two gates, similar economic characteristics and similarity in each of five qualitative areas, and Coastal and Inland pass only the second.\n\n**It may aggregate them, since they match in all five areas.** Coastal and Inland do match in products, production processes, customers, distribution methods, and regulatory environment. But that is only part of the test. The segments must also have similar economic characteristics, such as similar long-term gross margins, and margins of about 45% and 20% are far apart.\n\n**It may not aggregate them, since their gross margins are not similar.** This is the answer. Long-term gross margin is the chapter's example of an economic characteristic. Inland's much stronger price competition leaves it with less than half of Coastal's margin, so the two segments do not have similar economic characteristics, and aggregating them would hide a real difference from investors.\n\n**It must aggregate them, since they match in all five areas.** Aggregation is optional: segments that meet the criteria may be aggregated, but nothing requires it. And here the criteria are not met, so aggregation is not allowed at all.\n\n**It may not aggregate them, since Coastal's revenue is twice Inland's.** Size is not an aggregation criterion. Segments of very different sizes may be aggregated if their economics and the five qualitative areas are similar. The difference that matters here is margin, not revenue.",
+      "followups": [
+        "Is aggregation considered before or after the 10% tests?",
+        "Can small segments be combined under a looser standard?",
+        "What are the five qualitative aggregation areas?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01633.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when operating segments may be aggregated. Aggregation lets a company report two or more operating segments as one when they are so alike that separate reporting would add little. The risk is that combining unlike businesses hides information investors need, so ASC 280 sets a high bar.\n\nTwo or more operating segments may be aggregated only if:\n\n- aggregation is consistent with the objective of ASC 280,\n- the segments have **similar economic characteristics**, such as similar long-term gross margins, and\n- they are similar in **each** of five areas: the nature of products and services, the nature of production processes, the type or class of customer, distribution methods, and the regulatory environment.\n\nCoastal and Inland look alike from the outside: the same frozen seafood, similar plants, the same grocery chain customers, the same distributors, and the same regulations. All five qualitative areas match. But Inland faces stronger price competition, and its long-term gross margin is about 20%, against Coastal's 45%. Their economics differ, so Panda may not aggregate them, and each is tested on its own under the 10% tests. Coastal's larger revenue plays no part.\n\nSee [Aggregation](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#aggregation).",
+      "followups": [
+        "Must segments that qualify for aggregation be aggregated?",
+        "How does combining segments below the thresholds differ?",
+        "Must a company disclose that it aggregated segments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01633.mcq-explain-choices": 1,
+    "MCQ-BAR-01633.mcq-concept": 1
+  }
+}

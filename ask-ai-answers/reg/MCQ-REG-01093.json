@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01093",
+  "hash": "2add7bd0ce1d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01093.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,200. Once provisional income passes the second base amount, the taxable portion is the lesser of 85% of the benefits or a two-piece sum.\n\nProvisional income is $40,000 + $4,000 + (50% × $24,000) = $56,000, above the $44,000 second base amount for a joint return.\n\n**$10,200.** This is only the first piece: 85% × ($56,000 - $44,000). The formula adds a second piece, the smaller of 50% of the benefits or $6,000 for a joint return.\n\n**$12,000.** This is 50% of the benefits, the most that can be taxable when provisional income falls between the two base amounts. The couple is above the second base amount, where up to 85% can be taxable.\n\n**$14,700.** This adds $4,500 as the second piece, the amount for a single or head of household filer. A joint return uses $6,000.\n\n**$16,200.** This is the answer. $10,200 + $6,000 = $16,200, which is less than 85% of the benefits ($20,400), so $16,200 is taxable.\n\nThe $4,000 of municipal bond interest is excluded from gross income, but it is added back in computing provisional income; leaving it out would put provisional income at $52,000 and lower the answer. The senior deduction comes later on the return and does not change this computation.",
+      "followups": [
+        "What if their provisional income were $40,000?",
+        "What base amount applies to married filing separately?",
+        "Are the base amounts indexed for inflation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01093.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how much of a taxpayer's Social Security benefits is taxable. The idea is that benefits are tax free for retirees with modest income and become partly taxable as other income rises, up to a ceiling of 85%.\n\nThe measuring stick is provisional income: AGI before the benefits, plus tax-exempt interest, plus half of the benefits. It is compared with two base amounts fixed by statute: $32,000 and $44,000 for a joint return ($25,000 and $34,000 for a single filer).\n\n- Below the first base amount, nothing is taxable.\n- Between the base amounts, the taxable portion is the lesser of 50% of the benefits or 50% of provisional income above the first base amount.\n- Above the second base amount, it is the lesser of 85% of the benefits or the sum of 85% of provisional income above the second base amount and the smaller of 50% of the benefits or $6,000 ($4,500 for a single filer).\n\nHal and Iva's provisional income is $40,000 + $4,000 + $12,000 = $56,000, above $44,000. The sum is 85% × $12,000 = $10,200, plus $6,000, or $16,200, below the $20,400 ceiling, so $16,200 is taxable.\n\nSee [Retirement Income and Social Security](/reg/taxation-of-individuals/gross-income#retirement-income-and-social-security).",
+      "followups": [
+        "Why is municipal bond interest added back?",
+        "What if one spouse filed separately?",
+        "Does the senior deduction change provisional income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01093.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute provisional income.** $40,000 + $4,000 + (50% × $24,000) = $56,000.\n2. **Locate the tier.** Above the $44,000 second base amount for a joint return.\n3. **First piece.** 85% × ($56,000 - $44,000) = 85% × $12,000 = $10,200.\n4. **Second piece.** The smaller of 50% × $24,000 = $12,000 or $6,000: $6,000.\n5. **Sum.** $10,200 + $6,000 = $16,200.\n6. **Apply the ceiling.** 85% × $24,000 = $20,400. The lesser of $16,200 or $20,400 is $16,200.\n\nThe answer is $16,200. On the exam, always finish with the 85% ceiling comparison; it decides the answer when income is high.",
+      "followups": [
+        "When would the 85% ceiling be the answer?",
+        "What if they were single filers instead?",
+        "How would $10,000 more pension change it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01093.mcq-explain-choices": 1,
+    "MCQ-REG-01093.mcq-concept": 1,
+    "MCQ-REG-01093.mcq-steps": 1
+  }
+}

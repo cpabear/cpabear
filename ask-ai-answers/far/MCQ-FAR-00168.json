@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00168",
+  "hash": "1fabc87b5fc3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00168.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. The maturity analysis lists undiscounted payments: 5 × $30,000 + $60,000 = $210,000. The lease liabilities on the balance sheet are the present value of those payments, $165,000, so the difference, $210,000 - $165,000 = $45,000, is the interest still to be recognized.\n\n**$0.** This assumes the maturity analysis lists discounted amounts that already equal the liability. It lists undiscounted payments, the cash Kodiak will actually pay, so a reconciling line for interest is needed to reach the discounted liability.\n\n**$15,000.** This compares the liability with only the next five years of payments: $165,000 - $150,000. The maturity analysis also includes a total for the years after the fifth, here $60,000 after Year 7, and the liability covers those payments too.\n\n**$45,000.** This is the answer. Total undiscounted payments of $150,000 + $60,000 = $210,000, less the $165,000 lease liability, leave $45,000 of interest to be recognized over the remaining lease terms.\n\n**$52,000.** This subtracts the $158,000 right-of-use asset: $210,000 - $158,000. The maturity analysis reconciles to the lease liabilities, not the asset. The two can differ, for example because of prepaid rent, lease incentives, or initial direct costs.\n\nThe $158,000 right-of-use asset is there to distract. It is a real balance on Kodiak's balance sheet, but it plays no part in the maturity analysis.",
+      "followups": [
+        "Why does the maturity analysis use undiscounted payments?",
+        "How does this compare with the debt maturity disclosure?",
+        "What if payments after Year 7 totaled $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00168.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the lessee's maturity analysis of lease liabilities under ASC 842.\n\nA lease liability is measured at the present value of the remaining lease payments, so it is smaller than the cash the lessee will actually pay. Readers want to see both: the cash going out year by year, and how that cash connects to the liability on the balance sheet. The maturity analysis shows both.\n\nThe rule: a lessee shows the undiscounted payments for each of the next five years and a total for the years after that, reconciled to the discounted lease liability on the balance sheet. The difference between the two totals is the interest still to be recognized.\n\nFor Kodiak at December 31, Year 2:\n\n| Maturity analysis | Amount |\n|---|---:|\n| Years 3 through 7 (5 × $30,000) | $150,000 |\n| Years after Year 7 | 60,000 |\n| Total undiscounted lease payments | $210,000 |\n| Less: interest | (45,000) |\n| Lease liabilities | $165,000 |\n\nThe $45,000 is the reconciling line. It will be recognized as part of lease cost over the remaining terms, as the discount on the liability unwinds. The right-of-use asset is not part of the reconciliation: it starts from the liability but can differ from it, for example because of prepaid rent, lease incentives, or initial direct costs. This disclosure works like the debt note's five-year maturity schedule, with the added step back to the present value. See [Long-Term Debt and Leases](/far/financial-statement-presentation/notes-to-financial-statements#long-term-debt-and-leases).",
+      "followups": [
+        "Why can the right-of-use asset differ from the liability?",
+        "What does the first year's total tell a reader?",
+        "Why does the analysis split out the first five years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00168.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the next five years.** $30,000 in each of Years 3 through 7: 5 × $30,000 = $150,000.\n2. **Add the later years.** $150,000 + $60,000 = $210,000 of undiscounted lease payments.\n3. **Find the discounted liability.** Operating lease liabilities on the balance sheet: $165,000.\n4. **Subtract.** $210,000 - $165,000 = $45,000, the interest that reconciles the undiscounted payments to the liability.\n5. **Set aside the asset.** The $158,000 right-of-use asset is not part of the reconciliation. It can differ from the liability, for example because of prepaid rent, lease incentives, or initial direct costs.\n6. **Lay out the reconciliation.** Undiscounted payments $210,000, less interest $45,000, equals lease liabilities of $165,000.\n\nThe answer is $45,000.\n\nOn the exam, the maturity analysis always reconciles to the lease liability, never to the right-of-use asset. Start from all the undiscounted payments, including the total after year five.",
+      "followups": [
+        "What if the lease liabilities were $180,000 instead?",
+        "What if Kodiak's payments were $40,000 a year?",
+        "What if the right-of-use asset were $170,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00168.mcq-explain-choices": 1,
+    "MCQ-FAR-00168.mcq-concept": 1,
+    "MCQ-FAR-00168.mcq-steps": 1
+  }
+}

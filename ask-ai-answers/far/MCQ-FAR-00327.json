@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00327",
+  "hash": "e42ad8e641cd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00327.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $33,000. The bonus is 10% of net income after both the bonus and taxes, and because the bonus is deductible, the tax depends on the bonus. Solving the two equations together gives B = 0.10 × 0.75 × ($473,000 - B), so B = $33,000.\n\n**$32,250.** This computes tax on the full $473,000, as if the bonus were not deductible: T = 25% × $473,000 = $118,250, then B = 10% × ($473,000 - B - $118,250), which gives $32,250. The bonus is deductible, so tax is 25% of income after the bonus.\n\n**$33,000.** This is the answer. Check it against the formula: income after the bonus is $473,000 - $33,000 = $440,000, tax is 25% × $440,000 = $110,000, net income is $440,000 - $110,000 = $330,000, and 10% of $330,000 is $33,000.\n\n**$43,000.** This deducts the bonus but not income taxes, solving B = 10% × ($473,000 - B): 1.1B = $47,300, so B = $43,000. The formula deducts taxes too.\n\n**$47,300.** This takes 10% of income before both the bonus and taxes: 10% × $473,000. The formula bases the bonus on income after deducting both.",
+      "followups": [
+        "What if the bonus were not tax deductible?",
+        "How would the bonus be recorded at year-end?",
+        "What if the bonus were based on income after taxes only?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00327.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to compute a bonus whose base depends on the bonus itself.\n\nIn plain English: the president gets 10% of net income, but net income is computed after subtracting the bonus and the income taxes. Paying a bigger bonus shrinks net income, and because the bonus is deductible it also shrinks the tax, which in turn raises net income a little. So the bonus and the tax have to be solved together.\n\nThe rule: write one equation for each, then substitute.\n\n- Bonus: B = 10% × (Income - B - T)\n- Tax: T = 25% × (Income - B)\n\nSubstituting the tax equation into the bonus equation leaves Income - B - 25% × (Income - B) = 75% × (Income - B), so:\n\nB = 10% × 75% × ($473,000 - B) = 0.075 × ($473,000 - B)\n\nSolving gives 1.075B = $35,475 and B = $33,000. Polar accrues it in the year the president earns it:\n\n```journal\nDec 31\nDr. Bonus expense[x] 33,000\nCr. Bonus payable[l] 33,000\n```\n\nThe wrong choices come from reading the base wrongly: before both items ($47,300), after the bonus only ($43,000), or with tax on the full income ($32,250). See [Accrued Liabilities](/far/liabilities/current-liabilities-and-contingencies#accrued-liabilities).",
+      "followups": [
+        "How do I check a bonus answer quickly?",
+        "Why does the bonus's deductibility change the tax?",
+        "When is a bonus accrued as a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00327.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the bonus equation.** B = 10% × (Income - B - T).\n2. **Write the tax equation.** The bonus is deductible, so T = 25% × ($473,000 - B).\n3. **Simplify net income.** Income after the bonus and tax is ($473,000 - B) × (1 - 25%) = 75% × ($473,000 - B).\n4. **Substitute.** B = 10% × 75% × ($473,000 - B) = 0.075 × ($473,000 - B) = $35,475 - 0.075B.\n5. **Solve.** B + 0.075B = $35,475, so 1.075B = $35,475 and B = $35,475 ÷ 1.075 = $33,000.\n6. **Check.** $473,000 - $33,000 = $440,000. Tax: 25% × $440,000 = $110,000. Net income: $440,000 - $110,000 = $330,000. Bonus: 10% × $330,000 = $33,000.\n\nThe answer is $33,000. On the exam, always run the check: plug the answer back into the formula as written. It catches a misread base in seconds.",
+      "followups": [
+        "What would the bonus be at a 20% tax rate?",
+        "What if the bonus were 10% of income before taxes?",
+        "How much income tax does Polar owe here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00327.mcq-explain-choices": 1,
+    "MCQ-FAR-00327.mcq-concept": 1,
+    "MCQ-FAR-00327.mcq-steps": 1
+  }
+}

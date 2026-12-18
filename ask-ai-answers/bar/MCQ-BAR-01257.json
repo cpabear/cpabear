@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01257",
+  "hash": "7e0078330ceb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01257.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $740,000. EBITDA adds interest, income taxes, depreciation, and amortization back to net income, wherever on the income statement those amounts sit.\n\n**$530,000.** This adds the $100,000 of depreciation and the $40,000 of amortization to net income of $390,000 and stops there: $390,000 + $140,000 = $530,000. It leaves out interest and income taxes, the first two add-backs in the name.\n\n**$600,000.** This is operating income: $2,500,000 - $1,400,000 - $500,000 = $600,000. Operating income here is EBIT, earnings before interest and taxes. The mistake is forgetting that depreciation and amortization were deducted inside cost of goods sold and selling and administrative expenses, so they still need to be added back.\n\n**$700,000.** This spots the depreciation in cost of goods sold and adds it to operating income, $600,000 + $100,000, but misses the $40,000 of amortization inside selling and administrative expenses. EBITDA removes amortization too, whichever caption it is reported in.\n\n**$740,000.** This is the answer: $390,000 + $80,000 + $130,000 + $100,000 + $40,000 = $740,000. Starting from operating income gives the same result: $600,000 + $140,000 = $740,000.\n\nThe $60,000 of dividends is a distraction. Dividends are a distribution to owners, not an expense, so they never reduced net income and nothing about them is added back.",
+      "followups": [
+        "What is Polar's EBITDA margin for Year 2?",
+        "Is EBITDA a substitute for cash flow from operations?",
+        "Why do analysts add back depreciation and amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01257.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how EBITDA is built. EBITDA (earnings before interest, taxes, depreciation, and amortization) strips out the effects of financing decisions (interest), tax jurisdictions (taxes), and noncash cost allocations (depreciation and amortization). What is left is a rough measure of operating earning power that compares more easily across companies with different capital structures.\n\nThe rule is a formula: EBITDA = net income + interest expense + income tax expense + depreciation + amortization.\n\nThe trap in this question is where depreciation and amortization sit. Many income statements do not show them on lines of their own. A manufacturer usually includes depreciation of its plant in cost of goods sold, and amortization of intangibles often sits in selling and administrative expenses. EBITDA adds them back whatever the caption.\n\nFor Polar, net income of $390,000 plus $80,000 of interest, $130,000 of income taxes, $100,000 of depreciation, and $40,000 of amortization is $740,000. As a check, operating income (EBIT) is $600,000, and adding the $140,000 of depreciation and amortization gives the same $740,000. Dividends are not an expense, so they do not enter.\n\nKeep in mind that EBITDA is not a GAAP measure and not a substitute for operating cash flow: it ignores working capital, capital expenditures, and debt repayments. The chapter's [EBITDA](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#ebitda) section works through Bear Co.'s calculation.",
+      "followups": [
+        "What does EBITDA leave out that operating cash flow includes?",
+        "How does EBIT differ from EBITDA?",
+        "Why is EBITDA easier to compare across capital structures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01257.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the formula.** EBITDA = net income + interest + income taxes + depreciation + amortization.\n2. **Find each add-back.** Interest is $80,000 and income taxes $130,000. Depreciation of $100,000 sits in cost of goods sold, and amortization of $40,000 sits in selling and administrative expenses.\n3. **Add them to net income.** $390,000 + $80,000 + $130,000 + $100,000 + $40,000 = $740,000.\n4. **Check from operating income.** $2,500,000 - $1,400,000 - $500,000 = $600,000 of EBIT, and $600,000 + $100,000 + $40,000 = $740,000.\n5. **Leave out what does not belong.** Dividends are not an expense, so the $60,000 is ignored.\n\nEBITDA is $740,000. On the exam, read every expense caption for \"including depreciation\" or \"including amortization\" before you add.",
+      "followups": [
+        "What is Polar's EBIT margin for Year 2?",
+        "How would a lender use this figure in a leverage covenant?",
+        "What would adjusted EBITDA add on top of this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01257.mcq-explain-choices": 1,
+    "MCQ-BAR-01257.mcq-concept": 1,
+    "MCQ-BAR-01257.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01114",
+  "hash": "61f3da8ef4a2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01114.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,100,000. Under the modified approach, the road network is not depreciated. Costs to preserve it, the resurfacing and the repairs, are expensed as incurred: $1,800,000 + $300,000 = $2,100,000. The new lane adds capacity, so it is capitalized.\n\n**$1,200,000.** This is the depreciation the county would record without the modified approach. A government using the modified approach records no depreciation on the network; it expenses its preservation costs instead.\n\n**$2,100,000.** This is the answer: resurfacing to maintain condition ($1,800,000) plus pothole and crack repairs ($300,000) are preservation and maintenance, expensed when incurred.\n\n**$3,300,000.** This records depreciation on top of the preservation costs: $2,100,000 + $1,200,000 = $3,300,000. The modified approach replaces depreciation. It does not add to it.\n\n**$4,600,000.** This also expenses the new lane: $2,100,000 + $2,500,000 = $4,600,000. Additions and improvements that increase capacity or efficiency are capitalized, even under the modified approach. The lane is added to infrastructure.",
+      "followups": [
+        "What must Grizzly do to keep using the modified approach?",
+        "What if the roads fell below the established condition level?",
+        "How is the new lane reported in the capital asset note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01114.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the modified approach for infrastructure under GASB 34.\n\nThe idea: depreciation assumes an asset wears out. A road network that is resurfaced and repaired to stay in the same condition year after year has not been used up. So a government that can show it is preserving the network may skip depreciation and expense the cost of preserving it instead.\n\nThe conditions: the government manages eligible infrastructure with an asset management system (an up-to-date inventory, condition assessments at least every three years, and an annual estimate of what it takes to preserve the assets at the established condition level), and it documents that the assets are preserved approximately at or above that level. Grizzly has done so.\n\nThe treatment:\n\n| Cost | Under the modified approach | Grizzly, Year 2 |\n|---|---|--:|\n| Preservation and maintenance | Expensed when incurred | $1,800,000 + $300,000 = $2,100,000 |\n| Additions and improvements that increase capacity or efficiency | Capitalized | $2,500,000 lane |\n| Depreciation | Not recorded | $0 (would have been $1,200,000) |\n\nSo the road network costs Grizzly $2,100,000 of expense in Year 2, and its infrastructure grows by $2,500,000. If the county later stops meeting the requirements, it begins depreciating the network prospectively, as a change in accounting estimate. See [Infrastructure and the Modified Approach](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#infrastructure-and-the-modified-approach).",
+      "followups": [
+        "What information does the modified approach require as RSI?",
+        "How often must condition assessments be performed?",
+        "Can buildings use the modified approach too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01114.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the approach.** Grizzly uses the modified approach and has documented the required condition level, so no depreciation is recorded.\n2. **Sort each cost.** Resurfacing to maintain condition: preservation. Pothole and crack repairs: maintenance. Adding a lane to increase capacity: an addition.\n3. **Expense preservation and maintenance.** $1,800,000 + $300,000 = $2,100,000.\n4. **Capitalize the addition.** The $2,500,000 lane goes to infrastructure.\n5. **Ignore the depreciation figure.** The $1,200,000 would apply only without the modified approach.\n\nThe answer is $2,100,000.\n\nOn the exam, ask whether each cost keeps the roads as they are or makes them do more. Keeping them as they are is an expense; making them do more is capitalized.",
+      "followups": [
+        "What if the lane were added under ordinary depreciation?",
+        "What happens to the $2,500,000 in Year 3?",
+        "What if Grizzly had not documented the condition level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01114.mcq-explain-choices": 1,
+    "MCQ-BAR-01114.mcq-concept": 1,
+    "MCQ-BAR-01114.mcq-steps": 1
+  }
+}

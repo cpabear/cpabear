@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00998",
+  "hash": "9344157080c7",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00998.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is notice to the supervisory authority within 72 hours only. The GDPR uses two different thresholds: any breach likely to result in a risk goes to the authority, and only a high-risk breach must also be told to the individuals.\n\n**No notice, because the risk is not high.** This applies the wrong threshold to the authority. The controller must notify the supervisory authority unless the breach is unlikely to result in a risk to individuals. Sun Bear concluded the breach is likely to result in a risk, so the authority must be told.\n\n**Notice to the customers only, without undue delay.** This reverses the two tests. Telling the affected individuals is required only when the risk to them is high. The authority notice has the lower threshold, so a breach can require it without requiring notice to individuals, but not the other way around.\n\n**Notice to the supervisory authority within 72 hours only.** This is the answer. The breach is likely to result in a risk, which triggers the 72-hour notice to the authority, counted from when Sun Bear became aware of it. The risk is not high, so the customers need not be told.\n\n**Notice to the authority and to the customers.** Both notices are required only for a high-risk breach, such as one that exposes health records. Sun Bear assessed the risk as real but not high.\n\n| Assessed risk to individuals | Notify supervisory authority (72 hours) | Notify individuals (without undue delay) |\n|---|---|---|\n| Unlikely to result in a risk | No | No |\n| Likely to result in a risk, not high | Yes | No |\n| High risk | Yes | Yes |",
+      "followups": [
+        "When does the 72-hour clock start running?",
+        "What if a processor had sent the file by mistake?",
+        "How does HIPAA's breach deadline compare with the GDPR's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00998.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the GDPR's breach notification rules, which scale the notices to the risk a breach poses to the people whose data is involved.\n\nThe idea: not every breach is equally serious. A misdirected email with names and purchases is a real problem, but far less serious than exposed medical records. So the GDPR asks the controller to assess the risk and give notices that match it.\n\nThe rule has two thresholds:\n\n1. **Supervisory authority.** The controller notifies the authority within 72 hours of becoming aware of the breach, unless the breach is unlikely to result in a risk to individuals.\n2. **Individuals.** The controller tells the affected individuals without undue delay when the breach is likely to result in a high risk to them.\n\nA processor that discovers a breach notifies the controller without undue delay, and the controller then decides on these notices.\n\nApplied to Sun Bear: it is the controller, and it concluded that the breach is likely to result in a risk, so the first threshold is met and the authority must hear from it within 72 hours. It also concluded that the risk is not high, so the second threshold is not met and the 400 customers need not be told. The file holding no special categories of data is part of why the risk is not high.\n\nThe chapter's [Key Concepts](/isc/regulations-standards-and-frameworks#key-concepts) table sets out the breach notification rule with the other GDPR terms.",
+      "followups": [
+        "What makes a breach high risk rather than just a risk?",
+        "Does encryption change whether Sun Bear must notify anyone?",
+        "Who notifies the authority when a processor causes the breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00998.mcq-explain-choices": 1,
+    "MCQ-ISC-00998.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00912",
+  "hash": "0cce38dab4d4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00912.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion, with the maturities in an explanatory paragraph. Two decisions are packed into the choices: what opinion the omission calls for, and whether the report supplies the missing information.\n\n**An unqualified opinion, with the maturities in an explanatory paragraph.** Putting the maturities in the auditor's report does not fix Polar's financial statements. The notes still leave out a disclosure GAAP requires, and that material omission is a departure from GAAP, so the opinion must be modified.\n\n**A qualified opinion, with no maturities given in the report.** The opinion is right, but the report falls short. Under PCAOB standards, the auditor provides omitted information in the report if practicable, and it is practicable here: the maturities come straight from the loan agreements the firm has already examined, and copying them out does not make the firm a preparer of financial information.\n\n**A qualified opinion, with the maturities in an explanatory paragraph.** This is the answer. The omission is material but not pervasive, so the opinion is qualified. Because the maturities are reasonably obtainable from Polar's records, the explanatory paragraph after the opinion paragraph describes the omission and sets out the maturities for each of the five years.\n\n**An adverse opinion, with the maturities in an explanatory paragraph.** The second half is right, but an adverse opinion is for a departure whose effects are pervasive. One missing table of debt maturities, with the rest of the statements fairly presented, is material but not pervasive.",
+      "followups": [
+        "When would supplying omitted information make the auditor a preparer?",
+        "What if Polar were a nonissuer?",
+        "Where in the issuer report do the maturities appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00912.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor reports a departure from GAAP that is something missing rather than something wrong.\n\nIn plain English: a required disclosure left out of the notes is a departure from GAAP just as a wrong amount is. The opinion follows the usual size test, and then the report goes one step further and gives readers what management withheld, when the auditor reasonably can.\n\nThe rule for issuers has two parts:\n\n1. **The opinion.** A material omission leads to a qualified opinion, or to an adverse opinion if its effects are pervasive.\n2. **The information.** The auditor provides the omitted information in the report if practicable, meaning it is reasonably obtainable from management's accounts and records and providing it does not require the auditor to assume the position of a preparer of financial information.\n\nApplied to Polar:\n\n| Test | Polar's facts | Result |\n|---|---|---|\n| Material? Pervasive? | Material, but one disclosure; the rest is fairly presented | Qualified opinion |\n| Reasonably obtainable? | Maturities are in the loan agreements the firm examined | Yes |\n| Preparer role? | Copying out scheduled maturities is not preparing statements | No |\n\nSo the report expresses a qualified opinion, and the explanatory paragraph after the opinion gives the maturities. The chapter's example of Bear's omitted $2,000,000 of related-party purchases works the same way. See [Omitted Disclosures and Statements](/aud/completing-the-audit-and-reporting/sample-audit-reports#omitted-disclosures-and-statements).",
+      "followups": [
+        "Why doesn't the auditor supply a missing statement of cash flows?",
+        "Why is copying maturities different from preparing statements?",
+        "Could one omitted disclosure ever be pervasive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00912.mcq-explain-choices": 1,
+    "MCQ-AUD-00912.mcq-concept": 1,
+    "MCQ-AUD-00912.mcq-remember": 1
+  }
+}

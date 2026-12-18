@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00815",
+  "hash": "5dc9cc7360c4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00815.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $0. The loan is over $100,000, so neither de minimis rule limits it, and the full $6,000 of forgone interest is imputed. The deemed gift of $6,000 is within the $19,000 annual exclusion.\n\n**$0; $0.** This treats the imputed interest as zero because Reese's net investment income, $800, is $1,000 or less. That rule is part of the cap for gift loans of $100,000 or less, and Harper's loan is $150,000.\n\n**$800; $0.** This caps the imputed interest at Reese's $800 of net investment income. The cap applies only to gift loans of $100,000 or less.\n\n**$6,000; $0.** This is the answer. Forgone interest at the short-term AFR is $150,000 × 4% = $6,000. Harper is treated as giving Reese $6,000, which Reese pays back as interest, so Harper reports $6,000 of interest income. The $6,000 gift is within the $19,000 annual exclusion, and Harper makes no other gifts to Reese, so her taxable gift is $0.\n\n**$6,000; $6,000.** This treats the whole deemed gift as taxable. The forgone interest is a present-interest gift, covered here by the $19,000 annual exclusion.\n\nReese's use of the money for a home does not change Harper's side. It bears only on whether Reese can deduct the deemed interest.",
+      "followups": [
+        "What if the loan had been $90,000?",
+        "Can Reese deduct the $6,000 of deemed interest?",
+        "What if Harper also gave Reese $15,000 in cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00815.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the gift loan de minimis rules stop helping, and the two sides of a gift loan recast: gift tax and income tax.\n\nIn plain English, the generous rules for family loans fade as the loan grows. Loans of $10,000 or less are usually ignored; loans up to $100,000 are capped at the borrower's investment income. Above $100,000, the full forgone interest is imputed every year the loan is outstanding.\n\n| Gift loan size | Imputed interest |\n|---|---|\n| $10,000 or less | None, unless used for income-producing assets |\n| More than $10,000, up to $100,000 | Limited to net investment income; $0 if that income is $1,000 or less |\n| More than $100,000 | The full forgone interest |\n\nHarper's $150,000 loan is in the last row, so Reese's $800 of investment income does not matter. Forgone interest is $150,000 × 4% = $6,000.\n\nThe recast has two legs:\n\n- **Gift tax:** Harper is treated as giving Reese $6,000. That is a present-interest gift, and with no other gifts to Reese, it is within the $19,000 annual exclusion. Taxable gift: $0.\n- **Income tax:** Reese is treated as paying the $6,000 back to Harper as interest. Harper reports $6,000 of interest income, and Reese deducts it only if it qualifies.\n\nSo the answer is $6,000; $0. See [De Minimis Exceptions](/tcp/property-transactions/related-party-transactions#de-minimis-exceptions).",
+      "followups": [
+        "What if Reese's net investment income were $5,000?",
+        "Would the answer change for a loan of exactly $100,000?",
+        "How would a gift term loan be measured for gift tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00815.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loan.** An interest-free demand loan from a mother to her daughter: a gift loan between individuals.\n2. **Find the de minimis tier.** $150,000 is more than $100,000, so neither the $10,000 exception nor the net investment income cap applies. Reese's $800 of investment income is irrelevant.\n3. **Compute the forgone interest.** $150,000 × 4% short-term AFR = $6,000.\n4. **Harper's interest income.** Reese is treated as paying the $6,000 back as interest: $6,000.\n5. **Harper's deemed gift.** $6,000 to Reese.\n6. **Apply the annual exclusion.** $6,000 is less than the $19,000 exclusion, and there are no other gifts to Reese, so the taxable gift is $6,000 - $6,000 = $0.\n7. **Answer in the order asked.** $6,000; $0.\n\nCheck the loan's size against $100,000 before you touch the borrower's investment income. Above that line, the income figure is a distractor.",
+      "followups": [
+        "What if the short-term AFR were 5%?",
+        "What if Harper had already given Reese $15,000 this year?",
+        "What if Harper charged 1% interest instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00815.mcq-explain-choices": 1,
+    "MCQ-TCP-00815.mcq-concept": 1,
+    "MCQ-TCP-00815.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00726",
+  "hash": "d35e98405023",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00726.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,435,000. The accumulated depreciation rollforward adds the year's depreciation expense and removes the accumulated depreciation on assets disposed of, measured through the disposal date: $1,200,000 + $300,000 - ($60,000 + $5,000) = $1,435,000.\n\n**$1,400,000.** This removes the machine's $100,000 cost from accumulated depreciation: $1,500,000 - $100,000. The cost comes out of the equipment account; accumulated depreciation loses only the depreciation recorded on the machine.\n\n**$1,435,000.** This is the answer. The machine carried $60,000 of accumulated depreciation at January 1 and picked up $5,000 more before the July 1 sale, so $65,000 comes off.\n\n**$1,440,000.** This removes only the $60,000 at the start of the year: $1,500,000 - $60,000. The $5,000 recorded in Year 2 before the sale is part of the $300,000 of expense already added, so it must come off too.\n\n**$1,500,000.** This ignores the sale: $1,200,000 + $300,000. When an asset is disposed of, its accumulated depreciation comes off the books along with its cost.\n\nThe $45,000 of proceeds is there to distract. It is used to recalculate the gain on the sale, $45,000 - ($100,000 - $65,000) = $10,000, not in the rollforward.",
+      "followups": [
+        "What entry would record the sale of the machine?",
+        "Why must depreciation run up to the sale date?",
+        "How does the auditor test the $300,000 of expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00726.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the accumulated depreciation rollforward with the rule that depreciation runs up to the date of disposal.\n\n**The rollforward.** Accumulated depreciation is rolled forward like the asset accounts:\n\n**Beginning balance + depreciation expense - accumulated depreciation on disposals = ending balance**\n\nThe auditor agrees the beginning balance to the prior year's audited figures and tests the two moving parts.\n\n**Disposals.** When an asset is sold, its cost leaves the equipment account and its accumulated depreciation leaves this one. Depreciation must be recorded up to the date of disposal first; skipping it overstates the carrying amount and misstates the gain or loss. So the amount removed is everything recorded on the asset through the sale date.\n\nFor Kodiak's machine:\n\n- Accumulated depreciation removed: $60,000 + $5,000 = $65,000\n- Ending balance: $1,200,000 + $300,000 - $65,000 = $1,435,000\n- Carrying amount at the sale: $100,000 - $65,000 = $35,000\n- Gain: $45,000 - $35,000 = $10,000\n\nThe auditor recalculates that gain and agrees it to the recorded entry. The $5,000 sits inside the $300,000 of expense, which is why it comes back out with the rest of the machine's depreciation. See [Reviewing Disposals](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#reviewing-disposals).",
+      "followups": [
+        "What does the equipment account remove for this sale?",
+        "Why agree the beginning balance to last year's audit?",
+        "Could depreciation analytics catch an error in the $300,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00726.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the audited beginning balance.** Accumulated depreciation of $1,200,000 at January 1, Year 2.\n2. **Add the year's depreciation expense.** $1,200,000 + $300,000 = $1,500,000. This includes the $5,000 on the machine before the sale.\n3. **Find the machine's accumulated depreciation at the sale date.** $60,000 + $5,000 = $65,000.\n4. **Remove it.** $1,500,000 - $65,000 = $1,435,000.\n5. **Use the proceeds only for the gain.** Carrying amount: $100,000 - $65,000 = $35,000. Gain: $45,000 - $35,000 = $10,000.\n\nThe auditor should expect accumulated depreciation of $1,435,000 at December 31, Year 2.\n\nOn the exam, whatever depreciation the rollforward adds for an asset disposed of during the year must also come off with it.",
+      "followups": [
+        "How would the gain change if the $5,000 were skipped?",
+        "What if the machine had been scrapped for nothing?",
+        "Does a $10,000 gain hint that lives are too short?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00726.mcq-explain-choices": 1,
+    "MCQ-AUD-00726.mcq-concept": 1,
+    "MCQ-AUD-00726.mcq-steps": 1
+  }
+}

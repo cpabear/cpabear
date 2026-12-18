@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01370",
+  "hash": "cb2918933326",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01370.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000,000; $300,000. Tuition is an exchange transaction, recognized as Polar satisfies its performance obligation, while an unconditional contribution is recognized when received, whatever its restrictions.\n\n**$5,000,000; $0.** The tuition is right, but this defers the $300,000 gift until the lecture series is held in Year 2. A restriction affects classification, not timing: the gift is revenue with donor restrictions when received, released when Polar holds the lectures.\n\n**$5,000,000; $300,000.** This is the answer. The fall semester's $5,000,000 is earned in Year 1 because Polar taught it. The spring tuition is collected but not yet earned. The lecture gift is unconditional, so it is revenue in Year 1, with donor restrictions.\n\n**$7,000,000; $0.** This swaps the two rules. It recognizes the spring tuition when collected, as if it were a gift, and defers the gift until the lectures, as if Polar had to earn it by performing. Exchange revenue waits for performance; contributions do not.\n\n**$7,000,000; $300,000.** The contribution is right, but this recognizes the $2,000,000 of spring tuition when collected. Tuition follows ASC 606, so cash received before the semester is a liability (deferred revenue) at December 31, Year 1, recognized as Polar teaches in Year 2.\n\n| Item | Kind | Year 1 revenue |\n|---|---|---|\n| Fall tuition | Exchange | $5,000,000, without donor restrictions |\n| Spring tuition | Exchange | None; deferred revenue |\n| Lecture gift | Contribution | $300,000, with donor restrictions |",
+      "followups": [
+        "How would merit scholarships change Polar's tuition revenue?",
+        "Are membership dues exchange transactions or contributions?",
+        "When is the lecture gift released from restriction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01370.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between exchange transactions and contributions.\n\n**The idea.** In an exchange, each side gives and gets roughly equal value: a student pays tuition and receives teaching. In a contribution, the donor gets nothing of equal value back. Because they are different deals, they follow different recognition rules.\n\n**The rule.** Exchange transactions, such as tuition, patient fees, and membership dues that provide substantial benefits to members, follow ASC 606: revenue is recognized when (or as) the NFP satisfies a performance obligation, and it is classified as without donor restrictions. Contributions follow ASC 958: an unconditional gift is recognized when received or promised, and a donor restriction affects only its classification.\n\n**Applied here.** Polar taught the fall semester in Year 1, so its $5,000,000 is Year 1 tuition revenue. The $2,000,000 collected in December for the spring semester is not yet earned: it is deferred revenue, a liability, until Polar teaches in Year 2. The $300,000 lecture gift is unconditional, so it is Year 1 contribution revenue, reported with donor restrictions until the lectures are held.\n\nSee [Exchange Transactions](/far/specialized-reporting/not-for-profit-accounting#exchange-transactions).",
+      "followups": [
+        "How are tuition receivables measured for credit losses?",
+        "What makes a government grant a contribution, not an exchange?",
+        "How is a scholarship allowance reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01370.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each item.** Tuition is an exchange transaction (ASC 606). The lecture gift is a contribution (ASC 958).\n2. **Recognize tuition as it is earned.** The fall Year 1 semester was taught in Year 1: $5,000,000.\n3. **Defer tuition not yet earned.** The $2,000,000 for spring Year 2 is deferred revenue at December 31, Year 1.\n4. **Recognize the unconditional gift when received.** $300,000 in Year 1.\n5. **Classify the gift.** The donor restricted it to the lecture series, so it is revenue with donor restrictions, released when the lectures are held.\n\nTuition revenue is $5,000,000 and contribution revenue is $300,000. On the exam, decide exchange or contribution first; the timing rule follows from that.",
+      "followups": [
+        "What entry does Polar make when it collects spring tuition?",
+        "In which column does tuition revenue appear?",
+        "When does the lecture gift move to without donor restrictions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01370.mcq-explain-choices": 1,
+    "MCQ-FAR-01370.mcq-concept": 1,
+    "MCQ-FAR-01370.mcq-steps": 1
+  }
+}

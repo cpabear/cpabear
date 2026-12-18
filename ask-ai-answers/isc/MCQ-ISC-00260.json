@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00260",
+  "hash": "d88b4f810d31",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00260.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3. `UPPER` and `TRIM` make three of the K-200 variants identical, but they do not remove the dash, so K200 stays different, and K-201 is a different invoice.\n\n**2.** This assumes the functions also remove the dash, so that K200 matches K-200. `UPPER` changes only capitals, and `TRIM` only spaces at the start and end. Removing the dash would take `REPLACE`.\n\n**3.** This is the answer. After cleaning, payments 9201 through 9205 read K-200, K-200, K-200, K200, and K-201. `COUNT(DISTINCT ...)` counts the different values: K-200, K200, and K-201.\n\n**4.** This leaves the trailing space on payment 9203, as if `TRIM` removed only leading spaces, which is what `LTRIM` does. `TRIM` removes spaces at both ends, so `'K-200 '` becomes K-200.\n\n**5.** This is the count with no cleaning at all, where the small k and the trailing space make each K-200 variant look different. The functions remove those differences.\n\nThe result should prompt follow-up rather than comfort. Four payments of $2,500 under variants of one invoice number look like one invoice paid four times, and grouping on `REPLACE(UPPER(TRIM(InvoiceNumber)), '-', '')` would put all four together.",
+      "followups": [
+        "What does REPLACE add to this cleaning?",
+        "Is K-201 for $1,800 worth any follow-up?",
+        "How would GROUP BY show the four payments together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00260.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what each string function changes, and what it leaves alone.\n\nText keyed by people disagrees in small ways: capitals, extra spaces, dashes. String functions clean text so that values meaning the same thing compare as equal, but each one cleans only one kind of difference:\n\n| Function | Removes | Leaves |\n|---|---|---|\n| `UPPER()` | Differences in capitals | Spaces and dashes |\n| `TRIM()` | Spaces at the start and end | Capitals and inner characters |\n| `REPLACE(x, '-', '')` | Every dash | Everything else |\n\nApplied to vendor 305's payments:\n\n| Payment | As keyed | After `UPPER(TRIM(...))` |\n|---:|---|---|\n| 9201 | K-200 | K-200 |\n| 9202 | k-200 | K-200 |\n| 9203 | `K-200 ` | K-200 |\n| 9204 | K200 | K200 |\n| 9205 | K-201 | K-201 |\n\n`COUNT(DISTINCT ...)` counts three different values, so the answer is 3. The missing dash in K200 is a difference these two functions cannot see, so this count still treats one of the four $2,500 payments as a separate invoice. See [String Functions](/isc/data-management/sql-joins-and-query-review#string-functions).",
+      "followups": [
+        "What is the difference between TRIM and LTRIM?",
+        "Would LOWER work as well as UPPER here?",
+        "Why does the chapter call exact text matching a risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00260.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Filter.** `WHERE VendorID = 305` keeps all five payments.\n2. **Apply `TRIM` first, since it is innermost.** Payment 9203's `'K-200 '` loses its trailing space and becomes K-200. The others are unchanged.\n3. **Apply `UPPER`.** Payment 9202's k-200 becomes K-200. The values are now K-200, K-200, K-200, K200, and K-201.\n4. **Check what still differs.** K200 has no dash, and neither function adds or removes one, so it stays a separate value. K-201 is a different number.\n5. **Count the distinct values.** K-200, K200, and K-201: 3.\n\nOn the exam, apply nested functions from the inside out, and ask of each one exactly what it changes.",
+      "followups": [
+        "What would the count be with REPLACE added?",
+        "What if payment 9203 had a leading space instead?",
+        "Which of these payments look like one invoice paid twice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00260.mcq-explain-choices": 1,
+    "MCQ-ISC-00260.mcq-concept": 1,
+    "MCQ-ISC-00260.mcq-steps": 1
+  }
+}

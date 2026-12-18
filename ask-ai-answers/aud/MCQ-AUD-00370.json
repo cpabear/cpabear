@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00370",
+  "hash": "b9170086d617",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00370.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the adjustment for the forecast of economic conditions. An assumption is a judgment by management about an uncertain matter, and a forecast of the economy is exactly that.\n\n**The receivables balances in each aging category.** The balances are data: facts drawn from the receivables records that the method works on. They can be incomplete or inaccurate, but no one at Panda chooses them.\n\n**The spreadsheet that multiplies each category by its rate.** The spreadsheet calculation is the method, the measurement technique that turns data and assumptions into an estimate. It can be the wrong technique or contain a broken formula, but it is not itself a judgment about the future.\n\n**The adjustment for the forecast of economic conditions.** This is the answer. Management has to decide how a coming change in the economy will move its loss rates, and reasonable people could reach different answers. That makes it an assumption, and the input most open to bias. The control that matters for it is review by someone with the authority and expertise to challenge it.\n\n**The invoice dates that determine each balance's age.** Invoice dates are data recorded in the system. They decide which aging category a balance falls into, but the sorting is mechanical, and no judgment is involved.",
+      "followups": [
+        "What control would address the forecast adjustment?",
+        "Where could the data in this estimate go wrong?",
+        "How does reviewing last year's allowance help the auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00370.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three inputs to an accounting estimate that the auditor must understand.\n\nSome significant accounts come from an estimate rather than a stream of transactions, and an estimate has a process like any other. AU-C 540 (as revised by SAS 143) requires the auditor to understand how management identifies the need for estimates; how it selects the methods, assumptions, and data it uses; how it addresses estimation uncertainty; the controls over the process; and how it reviews the outcomes of past estimates. PCAOB AS 2501 has a similar requirement for issuers.\n\nThe three inputs are different in kind:\n\n| Input | What it is | At Panda |\n|---|---|---|\n| Method | The measurement technique | The spreadsheet that applies a rate to each category |\n| Data | The facts the method works on | The balances and the invoice dates that age them |\n| Assumptions | Management's judgments about uncertain matters | The adjustment for the economic forecast |\n\nThe difference matters because each fails in its own way: a method can be the wrong technique or contain a broken formula, data can be incomplete or inaccurate, and assumptions can be unreasonable or biased. Judgments are where bias enters, so controls over assumptions, such as review by someone with the authority and expertise to challenge them, deserve particular attention.\n\nThe forecast adjustment is the only choice that requires management to judge an uncertain future, so it is the assumption. See [Processes Behind Accounting Estimates](/aud/internal-control/business-processes-and-walkthroughs#processes-behind-accounting-estimates).",
+      "followups": [
+        "Why are assumptions the input most open to bias?",
+        "What controls fit the method and the data?",
+        "Does AS 2501 require the same understanding for issuers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00370.mcq-explain-choices": 1,
+    "MCQ-AUD-00370.mcq-concept": 1,
+    "MCQ-AUD-00370.mcq-remember": 1
+  }
+}

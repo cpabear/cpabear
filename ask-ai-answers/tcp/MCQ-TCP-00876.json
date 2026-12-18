@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00876",
+  "hash": "4739f62cf314",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00876.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,900. HSA eligibility for 2026 depends on coverage during 2026, contributions for 2026 can be made until April 15, 2027, and employer contributions count toward the same limit.\n\nTaylor's 2026 limit is the $4,400 self-only amount plus the $1,000 catch-up for age 55 or older, $5,400 in all.\n\n**$0.** This assumes that enrolling in Medicare in 2027 ends the right to make a 2026 contribution. Medicare ends eligibility from the month it begins, but Taylor was eligible for every month of 2026, and the 2026 contribution can still be made by April 15, 2027.\n\n**$1,900.** This leaves out the $1,000 catch-up: $4,400 - $2,500. Taylor is 64, well past 55, so the catch-up applies.\n\n**$2,900.** This is the answer: $5,400 - $2,000 - $500. Both Taylor's payroll contributions and the employer's contribution count toward the limit.\n\n**$3,400.** This subtracts only Taylor's own $2,000 and ignores the employer's $500. Employer contributions, including salary reductions through a cafeteria plan, count toward the same annual limit.\n\nThe $8,750 family limit does not apply, because Taylor's coverage is self-only. Because 2026 is Taylor's last full year of eligibility, the remaining $2,900 is worth contributing; it is deductible for AGI on the 2026 return.",
+      "followups": [
+        "Can Taylor still use the HSA after Medicare starts?",
+        "Would a payroll contribution have saved more than a direct one?",
+        "What if Taylor's Medicare coverage began in July 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00876.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the HSA contribution room in a client's last year of eligibility, one of the smaller items that completes the Bruins' plan.\n\n**The idea.** An HSA gives a deduction going in and tax-free withdrawals for medical costs, so unused room is a lost deduction. Room for a year can still be used after the year ends, which makes the HSA one of the few moves a client can make after December 31.\n\n**The rule.** Anyone who had HDHP coverage and no disqualifying coverage can contribute for 2026 until April 15, 2027. The 2026 limit is $4,400 for self-only coverage or $8,750 for family coverage, plus a $1,000 catch-up at 55 or older. Employer contributions, including salary reductions through a cafeteria plan, count toward the same limit, so the room left is the limit minus everything already contributed. Eligibility ends when Medicare begins, so the year before a client enrolls is the last full year to contribute.\n\n**Applied here.** Taylor had self-only HDHP coverage all of 2026 and enrolls in Medicare only in 2027, so 2026 is a full year of eligibility with a $5,400 limit. With $2,500 already in, Taylor can add $2,900 by April 15, 2027. The Bruins' plan does the same for Drew: $8,750 plus $1,000, less $6,000 through payroll, leaves $3,750.\n\nSee [Refining the Plan](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#refining-the-plan).",
+      "followups": [
+        "How much would the $2,900 contribution save Taylor?",
+        "Can Taylor contribute anything for 2027?",
+        "Why does Drew's limit use the family amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00876.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm eligibility for 2026.** HDHP coverage all year, no other coverage, and no Medicare until 2027: eligible for all 12 months.\n2. **Find the limit.** Self-only $4,400 + $1,000 catch-up = $5,400.\n3. **Total contributions so far.** $2,000 from Taylor + $500 from the employer = $2,500.\n4. **Find the room left.** $5,400 - $2,500 = $2,900.\n5. **Check the deadline.** A 2026 contribution can be made until April 15, 2027.\n\nTaylor can still contribute $2,900. On the exam, subtract every source of contributions, and remember that next year's Medicare does not touch this year's room.",
+      "followups": [
+        "What if Taylor had family HDHP coverage?",
+        "Is the contribution deductible for AGI?",
+        "Can Taylor make the contribution directly instead of through payroll?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00876.mcq-explain-choices": 1,
+    "MCQ-TCP-00876.mcq-concept": 1,
+    "MCQ-TCP-00876.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00298",
+  "hash": "620431d777f6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00298.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $135,000. Cub Supply reports its own gross profit of $90,000 on its sales to customers, and Bear Co. takes into account the $45,000 of its intercompany profit that matches the goods Cub Supply resold.\n\n**$45,000.** This is only Bear Co.'s share: 75% × ($300,000 - $240,000) = $45,000. It leaves out Cub Supply, which also earns gross profit when it sells the goods to customers.\n\n**$90,000.** This is only Cub Supply's gross profit: $315,000 - $225,000. Its cost of goods sold is the price it paid Bear Co. for the goods it resold, 75% × $300,000 = $225,000. Bear Co.'s profit on those same goods has now left the group, so Bear Co. takes it into account too.\n\n**$135,000.** This is the answer. Cub Supply's $90,000 plus Bear Co.'s $45,000. The other $15,000 of Bear Co.'s $60,000 profit, on the 25% of the goods still in Cub Supply's inventory, stays deferred. The total equals what a single corporation would have earned: $315,000 of sales less its own cost of the goods sold, 75% × $240,000 = $180,000.\n\n**$150,000.** This adds all of Bear Co.'s $60,000 profit to Cub Supply's $90,000. The profit on the 25% of the goods still held, $15,000, is deferred until Cub Supply sells them.\n\nThe $315,000 resale price matters only for Cub Supply's gross profit. Bear Co.'s share depends on the percentage of goods resold, not on what customers paid.",
+      "followups": [
+        "When does Bear Co. take the deferred $15,000 into account?",
+        "Why is Cub Supply's cost based on $300,000, not $240,000?",
+        "How would this show on the consolidation worksheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00298.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the matching rule splits the group's profit on inventory between the two members. In plain English, the group is one business that bought goods for $240,000 and sold three quarters of them to customers. Its profit on those goods is the same however it is divided between Bear Co. and Cub Supply.\n\nThe chapter's rule: S's profit on goods sold to another member is deferred until B sells the goods to an outsider. B's cost of goods sold reflects the price it paid S, so the two members' items together give the right total.\n\n| Member | Computation | Gross profit |\n|---|---|---:|\n| Cub Supply (buyer) | $315,000 - 75% × $300,000 | $90,000 |\n| Bear Co. (seller), taken into account | 75% × $60,000 | $45,000 |\n| Total | | $135,000 |\n| Single corporation | $315,000 - 75% × $240,000 | $135,000 |\n\nBear Co. defers the remaining 25% × $60,000 = $15,000 until Cub Supply sells the rest of the goods. Neither member's figure alone is the group's profit: Cub Supply's $90,000 is measured from its higher cost, and Bear Co.'s $45,000 is only the markup it charged on goods that have left the group. Together they report $135,000.",
+      "followups": [
+        "What if Cub Supply had resold all the goods?",
+        "Does Cub Supply's inventory carry the $300,000 cost?",
+        "How is the deferred $15,000 handled next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00298.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Bear Co.'s intercompany profit.** $300,000 - $240,000 = $60,000.\n2. **Compute Cub Supply's cost of goods sold.** 75% × $300,000 = $225,000.\n3. **Compute Cub Supply's gross profit.** $315,000 - $225,000 = $90,000.\n4. **Compute the part of Bear Co.'s profit taken into account.** 75% × $60,000 = $45,000. The other $15,000 is deferred.\n5. **Add the two members' amounts.** $90,000 + $45,000 = $135,000.\n6. **Check against a single corporation.** $315,000 - 75% × $240,000 = $315,000 - $180,000 = $135,000.\n\nAnswer: $135,000.\n\nStep 6 is a fast shortcut on the exam: the two members together always report what one corporation would have, so outside sales less the group's original cost of those goods gives the total directly.",
+      "followups": [
+        "What if Cub Supply resold the goods for $280,000?",
+        "How much profit is in Cub Supply's ending inventory?",
+        "Would the answer change if Bear Co. sold at a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00298.mcq-explain-choices": 1,
+    "MCQ-TCP-00298.mcq-concept": 1,
+    "MCQ-TCP-00298.mcq-steps": 1
+  }
+}

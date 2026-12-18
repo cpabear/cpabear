@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01691",
+  "hash": "d88071e64d51",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01691.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000. Under GASB 103, noncapital subsidies are resources received or provided with nothing in return, plus all other transfers, when they are not for capital.\n\n**$1,000,000.** This is the answer: the state grant ($800,000) and the transfer in for operating costs ($300,000), less the transfer out as a payment in lieu of taxes ($100,000). The grant keeps fares lower while the state gets nothing back, so it is a subsidy received, and both transfers are subsidies because GASB 103 treats all other transfers as subsidies.\n\n**$1,100,000.** This leaves out the transfer out. Subsidies run both ways, received and provided, and a transfer out is a subsidy too. It appears as a negative amount among the noncapital subsidies, just as the water utility's transfer to the General Fund does in the chapter's example.\n\n**$1,250,000.** This adds the school district's bus pass fees. The district receives bus passes in return, so the fees come from an exchange: operating revenue, reported above operating income.\n\n**$1,500,000.** This adds the $500,000 transfer restricted to buying buses. Transfers restricted for capital assets are reported with the other nonoperating revenues and expenses, alongside capital grants and contributions, not as noncapital subsidies.\n\n| Item | Where it goes |\n|---|---|\n| State grant | Noncapital subsidy, +$800,000 |\n| Operating transfer in | Noncapital subsidy, +$300,000 |\n| Payment in lieu of taxes | Noncapital subsidy, -$100,000 |\n| Capital transfer in | Other nonoperating revenue |\n| Bus pass fees | Operating revenue |",
+      "followups": [
+        "What subtotal follows the noncapital subsidies?",
+        "How would a federal grant for buses be reported?",
+        "Where do these items go in the statement of cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01691.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests GASB 103's definition of subsidies and where they go on the operating statement.\n\nThe idea: GASB 103 wants operating income to show how the fund's own business performed, and then to show separately how much outside support kept its prices down. So it pulls subsidies out of operations and reports them right after operating income.\n\nThe rule: a subsidy is (a) resources received from another party or fund that gets no goods or services in return and that keep the fund's fees lower than they would otherwise be; (b) resources the fund provides to another party or fund that gives nothing in return, which the fund recovers through its pricing; or (c) all other transfers. Subsidies for operations are noncapital subsidies, followed by the subtotal operating income (loss) and noncapital subsidies. Capital contributions and transfers restricted for capital assets go with the other nonoperating revenues and expenses instead.\n\nApplied to the transit fund: the state grant is a subsidy received, and the two transfers not restricted for capital, the $300,000 in and the $100,000 out, are subsidies under the \"all other transfers\" part. The total is $800,000 + $300,000 - $100,000 = $1,000,000. The bus pass fees come from an exchange with the school district, so they are operating revenue, and the capital transfer is another nonoperating revenue.\n\nSee [Operating and Nonoperating Items Under GASB 103](/bar/governmental-financial-statements/proprietary-funds-financial-statements#operating-and-nonoperating-items-under-gasb-103).",
+      "followups": [
+        "What are the five nonoperating categories under GASB 103?",
+        "How did the old GASB 34 format report transfers?",
+        "Is a capital grant ever a noncapital subsidy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01691.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out resources received with nothing in return.** The state grant keeps fares lower: +$800,000.\n2. **Add transfers not restricted for capital.** Transfer in for operations: +$300,000. Transfer out as a payment in lieu of taxes: -$100,000.\n3. **Exclude capital items.** The $500,000 transfer for buses goes to other nonoperating revenues.\n4. **Exclude exchanges.** The school district gets bus passes, so the $250,000 is operating revenue.\n5. **Total.** $800,000 + $300,000 - $100,000 = $1,000,000.\n\nThe answer is $1,000,000. On the exam, ask two questions of each item: did the payer get something back, and is it for capital?",
+      "followups": [
+        "How would the fund report a federal capital grant?",
+        "Where do the transfers appear in the statement of cash flows?",
+        "Why isn't the payment in lieu of taxes an operating expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01691.mcq-explain-choices": 1,
+    "MCQ-BAR-01691.mcq-concept": 1,
+    "MCQ-BAR-01691.mcq-steps": 1
+  }
+}

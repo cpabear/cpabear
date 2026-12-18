@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00557",
+  "hash": "f83c5648efb0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00557.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is decrease; decrease. A shorter expected term leaves less time for the share price to rise above the exercise price, and higher expected dividends, which go to shareholders rather than option holders, lower the expected share price. Both lower the option's fair value.\n\n**Increase; increase.** This reverses both effects. More time and lower dividends are what add value to an option, so less time and higher dividends take value away.\n\n**Increase; decrease.** This gets the dividend right but the term wrong. An option holder gains from upside and has limited downside, so a longer term, which widens the range of possible share prices, adds value. Cutting the term from 6 years to 5 narrows that range and lowers the value.\n\n**Decrease; increase.** This gets the term right but the dividend wrong. Dividends lower the share price when they are paid, and the option holder does not receive them. Raising the expected yield from 1% to 2% lowers the option's value.\n\n**Decrease; decrease.** This is the answer: both changes reduce the estimated fair value.\n\nThe reasons Bear gives for the changes, its employees' exercise history and the board's dividend announcement, explain why the inputs moved. They do not change the direction of the effects.",
+      "followups": [
+        "Which inputs increase an option's fair value?",
+        "What does a higher risk-free rate do to the value?",
+        "When is a binomial model better than Black-Scholes-Merton?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00557.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the inputs to an option pricing model move the fair value of an option.\n\nThe idea: an option holder gets the upside of a share without its downside. If the share price ends above the exercise price, the holder gains; if it ends below, the holder simply lets the option lapse. So anything that widens the range of possible share prices adds value, because the extra upside counts and the extra downside does not. Anything that lowers the expected share price, or makes the holder pay more, takes value away.\n\nThe Black-Scholes-Merton model has six inputs:\n\n| Input | Effect of an increase on option value |\n|---|---|\n| Current share price | Increases |\n| Exercise price | Decreases |\n| Expected term | Increases |\n| Risk-free interest rate | Increases |\n| Expected volatility | Increases |\n| Expected dividends | Decreases |\n\nBear changed two of them. Shortening the expected term from 6 years to 5 gives the share price less time to rise, so the value decreases. Raising the expected dividend yield from 1% to 2% means more of the company's value goes out to shareholders, lowering the share price, and option holders receive none of it, so the value decreases too. That is why the answer is decrease; decrease. See [Valuation Inputs](/bar/technical-accounting-assets-and-revenue/stock-compensation#valuation-inputs).",
+      "followups": [
+        "Why does higher volatility make an option more valuable?",
+        "What practical expedient helps a nonpublic entity estimate the term?",
+        "Do these input changes affect options already granted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00557.mcq-explain-choices": 1,
+    "MCQ-BAR-00557.mcq-concept": 1,
+    "MCQ-BAR-00557.mcq-remember": 1
+  }
+}

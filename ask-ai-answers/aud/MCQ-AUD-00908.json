@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00908",
+  "hash": "3ae9057fae2b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00908.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a statement of the year the firm began serving as the company's auditor. That is the statement of auditor tenure, which AS 3101 requires in every issuer report and AU-C 700 does not require at all.\n\n**A statement that the auditor is required to be independent.** Both reports have one, in different words. Polar's report says the firm is required to be independent of Polar and to meet its other ethical responsibilities under the relevant ethical requirements. Bear's report says the firm is required to be independent under the U.S. federal securities laws and the rules of the SEC and the PCAOB. The source of the rule differs, but the statement appears in both.\n\n**A description of management's responsibility for the financial statements.** Both reports describe it too. The nonissuer report gives it a full section, Responsibilities of Management for the Financial Statements, covering fair presentation, internal control, and the going concern evaluation. The issuer report covers it in one sentence at the start of Basis for Opinion: \"These financial statements are the responsibility of the Company's management.\" Shorter is not the same as missing.\n\n**A statement of the year the firm began serving as the company's auditor.** This is the answer. Below the signature, Bear's report reads \"We have served as the Company's auditor since 20X0.\" Polar's report has no such line, because the AICPA's standards do not ask for it. Being a smaller reporting company does not exempt Bear.\n\n**The firm's name as the signature.** Both standards require the report to be signed in the name of the firm, not an individual partner, followed by the city and state and the report date. This is common ground, so it cannot be the difference.",
+      "followups": [
+        "What else appears only in the issuer report?",
+        "Does a smaller reporting company's report include critical audit matters?",
+        "What does the nonissuer management section cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00908.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which elements belong only to the issuer report. The two reports are built on the same skeleton, so the exam likes to ask about the few pieces that one has and the other lacks.\n\nBoth reports contain an opinion, a basis for the opinion, a statement of the independence requirement, a description of management's and the auditor's responsibilities, and a signature in the firm's name with the city, state, and date. The differences are mostly in packaging:\n\n| Element | Nonissuer (AU-C 700) | Issuer (AS 3101) |\n|---|---|---|\n| Responsibilities | Two full sections, management's and the auditor's | Two sentences at the top of Basis for Opinion |\n| PCAOB registration | Not stated | Stated in Basis for Opinion |\n| Critical audit matters | Not applicable (key audit matters only if engaged) | Required for most issuers |\n| Auditor tenure | Not required | \"We have served as the Company's auditor since...\" below the signature |\n\nOnly the last three rows are elements one report has and the other lacks entirely, and of the four choices, only tenure appears in that list. Independence, management's responsibility, and the firm signature are in both reports, worded differently.\n\nSo the statement of the year the firm began serving as Bear's auditor appears in Bear's report and not in Polar's. See [Unmodified Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#unmodified-opinion).",
+      "followups": [
+        "Do both reports open with the same sentence?",
+        "Where does the issuer report state PCAOB registration?",
+        "Can a nonissuer report include key audit matters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00908.mcq-explain-choices": 1,
+    "MCQ-AUD-00908.mcq-concept": 1,
+    "MCQ-AUD-00908.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00279",
+  "hash": "8cd82deacc62",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00279.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $29,000. Before measuring the gain, Bear brings the equity method up to the date of sale. The shares sold then carry their proportionate part of the updated investment account.\n\n**$11,000.** This records Bear's share of Polar's income for the whole year, 30% × $240,000 = $72,000, before the sale: $480,000 + $72,000 - $15,000 = $537,000, one-third is $179,000, and $190,000 - $179,000 = $11,000. Only three months had passed, so only $18,000 of income belongs before the sale.\n\n**$24,000.** This treats the $15,000 dividend as income, so it never reduces the investment: $480,000 + $18,000 = $498,000, one-third is $166,000, and $190,000 - $166,000 = $24,000. Under the equity method, dividends reduce the carrying amount, including that of the shares later sold.\n\n**$29,000.** This is the answer. On April 1, the carrying amount is $480,000 + $18,000 (30% × $240,000 × 3/12) - $15,000 (30% × $50,000) = $483,000. The 10,000 shares sold are one-third of Bear's 30,000, so they carry $483,000 ÷ 3 = $161,000, and the gain is $190,000 - $161,000 = $29,000.\n\n**$35,000.** This leaves out Bear's $18,000 share of January through March income: $480,000 - $15,000 = $465,000, one-third is $155,000, and $190,000 - $155,000 = $35,000. The equity method is applied up to the date of sale before the gain is measured.\n\nBear keeps 20% and still has significant influence, so it continues the equity method on the remaining $483,000 - $161,000 = $322,000.",
+      "followups": [
+        "What if Bear lost significant influence after the sale?",
+        "Why must income be recorded before measuring the gain?",
+        "What is Bear's equity in earnings for all of Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00279.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to sell part of an equity method investment.\n\nThe investment account reflects everything recognized under the equity method so far, so it must be brought up to date before any shares leave it. The steps:\n\n1. **Bring the equity method up to the date of sale.** Record the investor's share of the investee's income, and any dividends, for the part of the year the shares were held.\n2. **Find the carrying amount of the shares sold.** It is the same fraction of the investment account as the fraction of the investor's shares sold.\n3. **Measure the gain or loss.** Proceeds minus that carrying amount.\n4. **Account for the rest.** With significant influence remaining, the equity method continues on the shares kept. Without it, the retained shares keep their carrying amount and are accounted for as equity securities from then on.\n\nFor Bear:\n\n| Item | Amount |\n|---|---:|\n| Carrying amount, January 1 | $480,000 |\n| Share of income, January to March (30% × $240,000 × 3/12) | 18,000 |\n| Share of the February 15 dividend (30% × $50,000) | (15,000) |\n| Carrying amount, April 1 | $483,000 |\n| One-third sold (10,000 of 30,000 shares) | $161,000 |\n\n```journal\nApr 1, Year 2\nDr. Cash[a] 190,000\nCr. Investment in Polar[a] 161,000\nCr. Gain on sale of investments[g] 29,000\n```\n\nSee [Selling an Equity Method Investment](/far/assets/investments#selling-an-equity-method-investment).",
+      "followups": [
+        "How are retained shares measured without significant influence?",
+        "Does the February dividend reduce the shares sold?",
+        "What if Bear had sold all 30,000 shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00279.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Bring income up to the sale date.** 30% × $240,000 × 3/12 = $18,000 for January through March.\n2. **Subtract the dividend received before the sale.** 30% × $50,000 = $15,000, paid February 15.\n3. **Update the carrying amount.** $480,000 + $18,000 - $15,000 = $483,000.\n4. **Find the fraction sold.** 10,000 ÷ 30,000 = one-third.\n5. **Find the carrying amount of the shares sold.** $483,000 ÷ 3 = $161,000.\n6. **Compute the gain.** $190,000 - $161,000 = $29,000.\n\nThe gain on the sale is $29,000, and Bear continues the equity method on the remaining $322,000.\n\nOn the exam, use the fraction of the investor's own shares, here 10,000 of 30,000, not the fraction of the investee's outstanding shares, 10,000 of 100,000.",
+      "followups": [
+        "What entry records the sale?",
+        "What if the dividend had been paid after April 1?",
+        "What percentage of Polar's income does Bear record after April?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00279.mcq-explain-choices": 1,
+    "MCQ-FAR-00279.mcq-concept": 1,
+    "MCQ-FAR-00279.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01833",
+  "hash": "65fdc0fa7afb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01833.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a forecast, suitable for general use. Prospective statements built on the conditions the responsible party expects and the course of action it expects to take are a forecast, and a forecast may be distributed to any third party.\n\n**Forecast; general use, including the bond offering.** This is the answer. Kodiak's statements reflect the conditions management expects to exist and a price increase the board has already approved. No assumption is a hypothetical \"what if\", so the statements are a forecast, and a forecast is suitable for general use, including a public offering document.\n\n**Forecast; limited use by parties negotiating with Kodiak.** The type is right but the use is not. Limited use belongs to projections, whose hypothetical assumptions call for readers who can ask about them directly. A forecast can go to any third party.\n\n**Projection; limited use by parties negotiating with Kodiak.** This treats the price increase as a hypothetical assumption. A hypothetical assumption is a \"what if\", such as \"what if we build the new plant?\" A price increase the board has already approved is part of the course of action Kodiak expects to take.\n\n**Projection; general use, including the bond offering.** This gets both halves wrong. The statements are not a projection, and even if they were, a projection is limited to the responsible party and third parties negotiating directly with it, so it would not belong in a public offering.\n\n| Type | Built on | Use |\n|---|---|---|\n| Forecast | Expected conditions and expected course of action | General |\n| Projection | One or more hypothetical assumptions | Limited |\n\nThe audit of Kodiak's historical statements does not affect either half of the answer.",
+      "followups": [
+        "What engagements can a CPA perform on a forecast?",
+        "What does an examination report on a forecast say?",
+        "How would a plan to build a new plant change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01833.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between the two kinds of prospective financial statements and who may receive each.\n\nThe idea: some forward-looking statements show what management actually expects to happen; others show what would happen if something management has not settled on did happen. The first kind can be handed to anyone. The second can mislead a reader who does not understand the \"what if\", so it goes only to people who can ask about it directly.\n\nThe rule: a **forecast** presents expected financial position, results, and cash flows based on the conditions the responsible party expects to exist and the course of action it expects to take. It is for **general use** and may be distributed to any third party. A **projection** presents expected results given one or more **hypothetical assumptions**. It is for **limited use**: the responsible party and third parties negotiating directly with it.\n\nApplied to Kodiak: the statements rest on expected conditions and a price increase the board has already approved, which is an expected course of action, not a hypothetical. So they are a forecast and may go into a public bond offering. Kodiak's CPA may examine them under AT-C 305, compile them, or perform agreed-upon procedures on them, but may not review them.\n\nSee [Prospective Financial Statements](/aud/attestation-and-review-engagements/attestation-engagements#prospective-financial-statements) for the comparison table and an example.",
+      "followups": [
+        "Why can't a CPA review prospective financial statements?",
+        "Who counts as negotiating directly with the responsible party?",
+        "What does a compilation report on a forecast add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01833.mcq-explain-choices": 1,
+    "MCQ-AUD-01833.mcq-concept": 1
+  }
+}

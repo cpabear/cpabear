@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00696",
+  "hash": "dd0691887fb5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00696.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $63,600 loss. The translation adjustment for Cub Nordic starts at zero on April 1, the acquisition date: a $60,000 loss on the net assets acquired, plus a $3,600 loss on the income earned after the acquisition.\n\n**$63,600 loss.** This is the answer. Net assets acquired: SEK 10,000,000 × ($0.096 - $0.090) = $60,000 loss. Post-acquisition income: SEK 900,000 × ($0.094 - $0.090) = $3,600 loss. Total: $63,600.\n\n**$64,500 loss.** This translates the post-acquisition income at the $0.095 full-year average: SEK 900,000 × ($0.095 - $0.090) = $4,500, plus $60,000. The income was earned from April through December, so it takes the $0.094 average for that period.\n\n**$65,400 loss.** This applies the full change since April 1 to the ending net assets: SEK 10,900,000 × $0.006 = $65,400. The SEK 900,000 of income came in during the year at the $0.094 average, so it was exposed only to the fall from $0.094 to $0.090, not from $0.096.\n\n**$103,600 loss.** This measures the change on the net assets from January 1: SEK 10,000,000 × ($0.100 - $0.090) = $100,000, plus $3,600. Grizzly did not own Cub Nordic before April 1, so the rate changes from January to April are not part of the group's results.\n\nThe January 1 rate, the full-year average, and the SEK 300,000 earned before April 1 are all there to distract. The income earned before the acquisition is part of the net assets Grizzly bought.",
+      "followups": [
+        "How much of Cub Nordic's income enters consolidated net income?",
+        "What rate applies to the equity eliminated against the investment?",
+        "How is goodwill from this acquisition translated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00696.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a subsidiary acquired during the year enters the consolidated translation adjustment.\n\nThe idea: the group's results begin on the day it owns the subsidiary. Before April 1, Cub Nordic's income and its exchange rate swings belonged to the sellers. So the acquisition date is the starting point: the net assets acquired, including fair value adjustments and goodwill, are translated at the April 1 spot rate, which becomes their historical rate, and the CTA for Cub Nordic starts at zero on that date.\n\nThe rule, worked as a plug:\n\n| Item | Kronor | Rate | Dollars |\n|---|--:|---|--:|\n| Net assets acquired, April 1 | SEK 10,000,000 | $0.096 spot | $960,000 |\n| Income after April 1 | 900,000 | $0.094 average, April to December | 84,600 |\n| Translation adjustment | | Plug | (63,600) |\n| Net assets, December 31 | SEK 10,900,000 | $0.090 current | $981,000 |\n\nAs a check, the net assets acquired lost $0.006 per krona from April 1 ($60,000), and the income lost $0.004 per krona from its average ($3,600). The SEK 300,000 earned before April 1 is part of the net assets Grizzly paid for, not part of consolidated income. So Grizzly reports a $63,600 translation loss in OCI. The chapter's Polar Iberia example works the same table. See [A Subsidiary Acquired During the Year](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#a-subsidiary-acquired-during-the-year).",
+      "followups": [
+        "Why does income take $0.094 rather than $0.095?",
+        "How does the Polar Iberia example reach its $41,200 loss?",
+        "What if the krona had risen after April 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00696.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start at the acquisition date.** Grizzly owns Cub Nordic from April 1, so its CTA starts at zero then. The January 1 rate and the income earned before April 1 drop out.\n2. **Translate the net assets acquired.** SEK 10,000,000 × $0.096 = $960,000.\n3. **Translate the post-acquisition income.** SEK 900,000 × $0.094 = $84,600.\n4. **Translate year-end net assets.** SEK 10,000,000 + SEK 900,000 = SEK 10,900,000, and SEK 10,900,000 × $0.090 = $981,000.\n5. **Find the plug.** $981,000 - ($960,000 + $84,600) = $981,000 - $1,044,600 = -$63,600, a loss.\n6. **Check it directly.** SEK 10,000,000 × $0.006 = $60,000, plus SEK 900,000 × $0.004 = $3,600: $63,600.\n\nThe answer is a $63,600 loss.\n\nOn the exam, cross out every rate and amount from before the acquisition date before you start working an acquisition made during the year.",
+      "followups": [
+        "Where does the SEK 300,000 earned before April 1 go?",
+        "What would Cub Nordic add to consolidated net income?",
+        "How would a dividend after April 1 affect the plug?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00696.mcq-explain-choices": 1,
+    "MCQ-BAR-00696.mcq-concept": 1,
+    "MCQ-BAR-00696.mcq-steps": 1
+  }
+}

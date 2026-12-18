@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01312",
+  "hash": "3fbc4425a466",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01312.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,500 unfavorable. The efficiency variance is (AH - SH allowed) × SR, so the work is in finding the actual hours from the payroll.\n\n**$1,550 unfavorable.** This is the labor rate variance: the 3,100 hours actually worked × the $0.50 paid above the $25.00 standard. It measures the wage paid per hour, not the number of hours used.\n\n**$2,500 unfavorable.** This is the answer. The standard cost allowed is 3,000 hours × $25.00 = $75,000, so payroll was $75,000 + $4,050 = $79,050. At $25.50 an hour that is 3,100 hours, 100 more than allowed, and 100 × $25.00 = $2,500.\n\n**$2,550 unfavorable.** This prices the 100 extra hours at the actual $25.50 rate. The same number comes from computing the rate variance on the 3,000 standard hours ($1,500) and subtracting it from the total. Either way, the extra $0.50 on those 100 hours lands in the efficiency variance. It belongs in the rate variance, which uses actual hours; the efficiency variance uses the standard rate.\n\n**$4,050 unfavorable.** This is the total direct labor variance, the whole gap between payroll and the standard cost allowed. It combines the rate and efficiency variances.\n\n| Amount | Hours × rate | Total |\n|---|---|---:|\n| Actual payroll | 3,100 × $25.50 | $79,050 |\n| Actual hours at standard rate | 3,100 × $25.00 | $77,500 |\n| Standard cost allowed | 3,000 × $25.00 | $75,000 |\n\nThe rate variance is $79,050 - $77,500 = $1,550 U, and the efficiency variance is $77,500 - $75,000 = $2,500 U.",
+      "followups": [
+        "Why is the rate variance based on actual hours?",
+        "What might cause both labor variances to be unfavorable?",
+        "What would the variable overhead efficiency variance be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01312.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two labor variances and how they split the total labor variance. Labor cost depends on two things: how many hours the crew worked and what each hour cost. The rate variance isolates the wage, and the efficiency variance isolates the hours.\n\nThe rules:\n\n- **Labor rate variance** = AH × (AR - SR)\n- **Labor efficiency variance** = (AH - SH allowed) × SR\n\nSH allowed is the standard hours for the actual output. Pricing the efficiency variance at the standard rate keeps the wage difference out of it, so each effect is counted once. Together the two equal actual payroll minus the standard cost allowed.\n\nApplied to Moon Bear: 5,000 lanterns allow 5,000 × 0.6 = 3,000 hours, a standard cost of $75,000. Payroll exceeded that by $4,050, so it was $79,050, and at $25.50 an hour the crews worked 3,100 hours. The 100 extra hours at the $25.00 standard rate give an efficiency variance of $2,500 unfavorable. The rate variance is 3,100 × $0.50 = $1,550 unfavorable, and $2,500 + $1,550 = $4,050. Working backward from a total is a common exam pattern: once the hours are known, both variances follow.\n\nSee [Direct Labor Variances](/bar/business-analysis-historical/variance-analysis#direct-labor-variances).",
+      "followups": [
+        "How do I find hours from an efficiency variance alone?",
+        "What would the journal entry for this labor be?",
+        "Can the labor rate and efficiency variances be linked?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01312.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Standard hours allowed.** 5,000 lanterns × 0.6 = 3,000 hours.\n2. **Standard cost allowed.** 3,000 × $25.00 = $75,000.\n3. **Actual payroll.** $75,000 + $4,050 = $79,050.\n4. **Actual hours.** $79,050 ÷ $25.50 = 3,100 hours.\n5. **Efficiency variance.** (3,100 - 3,000) × $25.00 = $2,500 unfavorable.\n6. **Check with the rate variance.** 3,100 × ($25.50 - $25.00) = $1,550 U, and $2,500 + $1,550 = $4,050.\n\nThe labor efficiency variance is $2,500 unfavorable. On the exam, when a question gives a total, rebuild the missing piece (here, actual hours) first, then apply the formulas.",
+      "followups": [
+        "What if payroll had been below the standard cost allowed?",
+        "What is the labor rate variance here?",
+        "How would I record these variances in a journal entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01312.mcq-explain-choices": 1,
+    "MCQ-BAR-01312.mcq-concept": 1,
+    "MCQ-BAR-01312.mcq-steps": 1
+  }
+}

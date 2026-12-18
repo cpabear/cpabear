@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00675",
+  "hash": "0e3349a85c46",
+  "answers": [
+    {
+      "id": "MCQ-REG-00675.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,500; $2,000. Under the regular method, mortgage interest and real estate taxes come first, and operating expenses and depreciation are allowed only up to what is left of the business's income: $6,000 - $3,500 - $2,000 = $500.\n\n**$2,500; $0.** This gets the deduction right but treats the disallowed $2,000 as lost. That is the simplified method's rule. Under the regular method, amounts disallowed by the income limit carry forward to the next year.\n\n**$2,500; $2,000.** This is the answer. Ana deducts the $2,000 of interest and taxes, then $500 of the $1,000 of operating expenses, and no depreciation: $2,000 + $500 = $2,500. The remaining $500 of operating expenses and $1,500 of depreciation, $2,000 in all, carry forward to 2027.\n\n**$3,000; $1,500.** This allows all $1,000 of operating expenses and limits only the depreciation. Operating expenses are limited too: only $500 of income remains after interest and taxes, so only $500 of them is allowed.\n\n**$4,500; $0.** This ignores the income limit: $2,000 + $1,000 + $1,500. Operating expenses and depreciation cannot create or increase a loss from the business.\n\nThe deduction of $2,500 brings the business exactly to zero: $6,000 - $3,500 - $2,500 = $0.",
+      "followups": [
+        "What if Ana's gross income had been $9,000?",
+        "What if Ana had used the simplified method?",
+        "How does the carryforward work in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00675.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the regular method's ordering and income limit for the home office deduction.\n\nThe idea: a home office deduction may reduce the business's income to zero, but operating expenses and depreciation cannot create or increase a loss. So the expenses are taken in a set order, and the ones that would push the business below zero wait for a later year.\n\nThe order on Form 8829:\n\n1. The business share of mortgage interest and real estate taxes.\n2. Operating expenses, such as utilities, insurance, and repairs.\n3. Depreciation on the home.\n\nThe limit for the second and third tiers is the business's gross income, less its other expenses, less the business share of interest and taxes. Any amount disallowed carries forward to the next year. For Ana, the limit is $6,000 - $3,500 - $2,000 = $500.\n\n| Tier | Expense | Allowed | Carried forward |\n|---|---:|---:|---:|\n| 1. Interest and taxes | $2,000 | $2,000 | $0 |\n| 2. Operating expenses (limit $500) | 1,000 | 500 | 500 |\n| 3. Depreciation (no limit left) | 1,500 | 0 | 1,500 |\n| Total | | $2,500 | $2,000 |\n\nThe simplified method has a similar income limit, but an amount it disallows is lost. See [Home Office Deduction](/reg/taxation-of-entities/sole-proprietorship#home-office-deduction).",
+      "followups": [
+        "What if Ana's other expenses had been $5,000?",
+        "Could Ana deduct the interest and taxes elsewhere?",
+        "Does the home office deduction reduce self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00675.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find income before the home office.** $6,000 - $3,500 = $2,500.\n2. **Take interest and taxes first.** $2,000 is allowed. Income left for the rest: $2,500 - $2,000 = $500.\n3. **Take operating expenses next.** $1,000 against a $500 limit: $500 allowed, $500 carried forward.\n4. **Take depreciation last.** No income is left: $0 allowed, $1,500 carried forward.\n5. **Total the deduction.** $2,000 + $500 = $2,500.\n6. **Total the carryforward.** $500 + $1,500 = $2,000.\n7. **Answer in the order asked.** $2,500; $2,000.\n\nOn the exam, check the method before deciding what happens to a disallowed amount: carried forward under the regular method, lost under the simplified method.",
+      "followups": [
+        "What if Ana's operating expenses had been $400?",
+        "Which expenses count as operating expenses?",
+        "How is the business percentage of home expenses found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00675.mcq-explain-choices": 1,
+    "MCQ-REG-00675.mcq-concept": 1,
+    "MCQ-REG-00675.mcq-steps": 1
+  }
+}

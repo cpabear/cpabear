@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00286",
+  "hash": "ceac5d3f9c80",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00286.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. A probable penalty that can be reasonably estimated is accrued at the best estimate within the range. Counsel's best estimate is $450,000, and Kodiak has accrued $200,000, so the liability is understated by $450,000 - $200,000 = $250,000.\n\n**$0.** This accepts Kodiak's accrual of the low end of the range. Accruing the minimum is right only when no amount in the range is a better estimate than another. Counsel has named $450,000 as the most likely amount, so the minimum rule does not apply.\n\n**$250,000.** This is the answer: the best estimate, $450,000, less the $200,000 already accrued.\n\n**$450,000.** This is the full amount Kodiak should have accrued, not the understatement. It ignores the $200,000 Kodiak has already recorded.\n\n**$500,000.** This accrues the top of the range and subtracts the existing accrual: $700,000 - $200,000 = $500,000. ASC 450 accrues the best estimate, not the maximum.\n\nOverall materiality of $180,000 plays no part in the computation. It tells the auditor that the $250,000 understatement is material, so if Kodiak will not correct it, the auditor considers a qualified or adverse opinion. Kodiak must also disclose the reasonably possible loss above the accrual, up to $700,000 - $450,000 = $250,000 more.",
+      "followups": [
+        "What if counsel had no best estimate within the range?",
+        "How should Kodiak disclose the loss above the accrual?",
+        "Which opinion follows if Kodiak won't correct the accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00286.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor evaluates management's accounting for a fine or penalty. A possible penalty from noncompliance is a loss contingency, so the auditor compares what management recorded with what ASC 450 requires, and the difference is a misstatement.\n\n| Likelihood | Required accounting |\n|---|---|\n| Probable, and reasonably estimable | Accrue the best estimate within the range, or the minimum if no amount is a better estimate than another; disclose any reasonably possible loss above the accrual |\n| Probable, but not reasonably estimable | Disclose, with an estimate of the possible loss or range, or a statement that no estimate can be made |\n| Reasonably possible | Disclose the same way, without accruing |\n| Remote | No accrual or disclosure required |\n\nThe minimum is a fallback, used only when no amount in the range is more likely than another. When there is a best estimate, it governs.\n\nKodiak's counsel says the penalty is probable, gives a range of $200,000 to $700,000, and names $450,000 as the most likely amount. That is a best estimate, so Kodiak should accrue $450,000. It has accrued $200,000, so the liability is understated by $450,000 - $200,000 = $250,000. That exceeds overall materiality of $180,000, so the misstatement is material. Kodiak should also disclose that the penalty could be up to $700,000 - $450,000 = $250,000 more.\n\nThe chapter's Bear Co. example is the contrast: with no amount in its range more likely than another, Bear accrues the minimum. Kodiak's counsel has a best estimate, so Kodiak's accrued liability is understated by $250,000. See [Evaluating the Accounting for Fines and Penalties](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#evaluating-the-accounting-for-fines-and-penalties).",
+      "followups": [
+        "Does an omitted disclosure count as a misstatement too?",
+        "How does the auditor get counsel's view of the penalty?",
+        "Is a remote penalty ever disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00286.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the penalty.** It is a loss contingency. Counsel says it is probable, and the range shows it can be reasonably estimated, so ASC 450 requires an accrual.\n2. **Pick the amount to accrue.** Counsel names $450,000 as the most likely amount within the $200,000 to $700,000 range. A best estimate takes priority over the minimum, so the required accrual is $450,000.\n3. **Compare with what Kodiak recorded.** Kodiak accrued $200,000. Understatement: $450,000 - $200,000 = $250,000.\n4. **Judge materiality.** $250,000 exceeds overall materiality of $180,000, so the misstatement is material. Materiality does not change the amount; it tells the auditor the misstatement matters.\n5. **Note the disclosure.** Kodiak must also disclose the reasonably possible loss above the accrual, up to $700,000 - $450,000 = $250,000 more.\n\nThe accrued liability is understated by $250,000.\n\nOn the exam, look for \"most likely\" or \"best estimate\" in a range. If one appears, accrue that amount; fall back to the low end only when no amount is better than another.",
+      "followups": [
+        "What if the penalty were only reasonably possible?",
+        "What if the most likely amount were $200,000?",
+        "Would a $150,000 understatement still affect the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00286.mcq-explain-choices": 1,
+    "MCQ-AUD-00286.mcq-concept": 1,
+    "MCQ-AUD-00286.mcq-steps": 1
+  }
+}

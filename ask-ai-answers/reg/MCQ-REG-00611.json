@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00611",
+  "hash": "b8e107346b21",
+  "answers": [
+    {
+      "id": "MCQ-REG-00611.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $84,000. Line 1a is box 1 of Form W-2, which already reflects the exclusions and inclusions the employer handles: the $16,000 of 401(k) deferrals is out, and the $300 of group-term life coverage is in.\n\n**$84,000.** This is the answer. Nothing is added to or subtracted from box 1.\n\n**$84,300.** This adds the code C amount: $84,000 + $300. The taxable cost of group-term life coverage over $50,000 is already part of box 1; code C only identifies it.\n\n**$93,000.** This adds the code DD amount: $84,000 + $9,000. The cost of employer-sponsored health coverage is reported for information only and is never taxable.\n\n**$100,000.** This uses Medicare wages from box 5, which include the $16,000 of 401(k) deferrals: $84,000 + $16,000. Elective deferrals are excluded from income tax wages but still subject to payroll taxes, which is why boxes 3 and 5 are higher than box 1.\n\nThe draft's $100,300 combines two of these mistakes, box 5 plus the code C amount. It taxes the deferrals and counts the life insurance twice. Correcting line 1a lowers wages by $100,300 - $84,000 = $16,300.",
+      "followups": [
+        "Why are boxes 3 and 5 higher than box 1?",
+        "What does code W in box 12 mean?",
+        "Is group-term life coverage under $50,000 taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00611.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what box 1 of Form W-2 already contains. Line 1a takes box 1 of each Form W-2, and box 1 is the income tax figure: already net of pay excluded from income tax, and already including the taxable fringe benefits the employer reports. Box 12 explains pieces of box 1; it does not add to it.\n\n| Item on Quinn's Form W-2 | Status in box 1 | Effect on line 1a |\n|---|---|---|\n| Code D, 401(k) deferrals, $16,000 | Already excluded | None |\n| Code C, group-term life over $50,000, $300 | Already included | None |\n| Code DD, employer health coverage, $9,000 | Never taxable; information only | None |\n| Boxes 3 and 5, $100,000 | Payroll tax wages, which include deferrals | Not used for line 1a |\n\nBoxes 3 and 5 are often higher than box 1 because elective deferrals to a 401(k) or 403(b) plan are still subject to Social Security and Medicare taxes. Here $84,000 + $16,000 = $100,000.\n\nA draft that uses box 5, or adds box 12 amounts to box 1, overstates wages. This one did both: box 5 plus code C, $100,300. Line 1a should be $84,000, a $16,300 decrease. See [Wages on Form W-2](/reg/taxation-of-individuals/how-to-review-form-1040#wages-on-form-w-2).",
+      "followups": [
+        "Are Roth 401(k) deferrals excluded from box 1 too?",
+        "Do employer HSA contributions appear in box 1?",
+        "What does line 1a show with two Forms W-2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00611.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with box 1.** $84,000. This is the income tax wage figure.\n2. **Check code D.** The $16,000 of 401(k) deferrals is already excluded from box 1. No change.\n3. **Check code C.** The $300 cost of group-term life coverage over $50,000 is already included in box 1. No change.\n4. **Check code DD.** The $9,000 cost of health coverage is for information only and never taxable. No change.\n5. **Set boxes 3 and 5 aside.** They are payroll tax wages, which include the deferrals: $84,000 + $16,000 = $100,000.\n6. **Report line 1a.** $84,000.\n\nCompared with the draft, wages fall by $100,300 - $84,000 = $16,300: the $16,000 of deferrals it taxed and the $300 of life insurance it counted twice.\n\nOn the exam, treat line 1a as box 1 unless the facts point to something box 1 cannot show, such as deferrals over the limit across two employers.",
+      "followups": [
+        "What if Quinn's deferrals had been Roth, code AA?",
+        "Where would an excess deferral show up?",
+        "Which box 12 codes are already in box 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00611.mcq-explain-choices": 1,
+    "MCQ-REG-00611.mcq-concept": 1,
+    "MCQ-REG-00611.mcq-steps": 1
+  }
+}

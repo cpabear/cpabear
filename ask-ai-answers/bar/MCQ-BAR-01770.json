@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01770",
+  "hash": "48cd1ded8e39",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01770.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $26,050,000. The worksheet carries the beginning net capital assets forward, capitalizes the year's capital outlay, records depreciation, and removes the book value of the equipment sold.\n\n**$26,050,000.** This is the answer: $25,000,000 + $3,000,000 - $1,800,000 - $150,000. The beginning net amount is $40,000,000 - $15,000,000 = $25,000,000, and the equipment's book value is $600,000 - $450,000 = $150,000.\n\n**$26,100,000.** This reduces capital assets by the $100,000 of proceeds. The sale removes the equipment's cost and its accumulated depreciation, a net $150,000, whatever the county received. The $50,000 by which book value exceeds the proceeds is a loss in the statement of activities.\n\n**$26,200,000.** This leaves out the sale. The funds recorded only the cash and an other financing source, but the worksheet must also take the equipment off the books.\n\n**$27,850,000.** This leaves out depreciation. The funds never record depreciation, so the worksheet adds the $1,800,000 to accumulated depreciation and to expense.\n\nThe worksheet entries behind the answer:\n\n```journal\nDr. Capital Assets[a] 3,000,000\nCr. Expenditures (Capital Outlay)[xp] 3,000,000\n```\n\n```journal\nDr. Depreciation Expense[x] 1,800,000\nCr. Accumulated Depreciation[ca] 1,800,000\n```\n\n```journal\nDr. Other Financing Sources (Sale of Capital Assets)[ofs] 100,000\nDr. Accumulated Depreciation[ca] 450,000\nDr. Loss on Sale of Capital Assets[lo] 50,000\nCr. Capital Assets[a] 600,000\n```",
+      "followups": [
+        "How does the sale appear in the change reconciliation?",
+        "What if the equipment had been scrapped with no proceeds?",
+        "How would a donated asset be added on the worksheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01770.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the conversion worksheet turns modified accrual amounts into accrual amounts for capital assets. The funds treat capital assets as spending: capital outlay is an expenditure, and sale proceeds are an other financing source. They never record the assets or their depreciation, so the worksheet supplies what is missing.\n\nThe rule, as in the chapter's worksheet entries:\n\n- **Capitalize current-year capital outlay.** Debit capital assets and credit the capital outlay expenditures.\n- **Record depreciation expense.** Debit depreciation expense and credit accumulated depreciation.\n- **Remove assets disposed of.** Take out their cost and accumulated depreciation. When there were proceeds, remove the other financing source too, and recognize a gain or loss on the book value.\n\nApplied to Kodiak County:\n\n- Beginning net capital assets: $40,000,000 - $15,000,000 = $25,000,000.\n- Capital outlay capitalized: + $3,000,000.\n- Depreciation: - $1,800,000.\n- Equipment sold: its book value of $600,000 - $450,000 = $150,000 is removed, and the $100,000 of proceeds less that book value is a $50,000 loss.\n\nEnding capital assets, net: $25,000,000 + $3,000,000 - $1,800,000 - $150,000 = $26,050,000. See [The Conversion Worksheet](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#the-conversion-worksheet).",
+      "followups": [
+        "How do the worksheet entries for bonds work?",
+        "What would the gain be if proceeds were $200,000?",
+        "How does the loss affect the change in net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01770.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute beginning net capital assets.** $40,000,000 - $15,000,000 = $25,000,000.\n2. **Add the capital outlay capitalized on the worksheet.** $25,000,000 + $3,000,000 = $28,000,000.\n3. **Subtract the year's depreciation.** $28,000,000 - $1,800,000 = $26,200,000.\n4. **Remove the book value of the equipment sold.** $600,000 - $450,000 = $150,000; $26,200,000 - $150,000 = $26,050,000.\n5. **Note the loss, which does not change the balance.** $100,000 of proceeds - $150,000 of book value = a $50,000 loss.\n\nCapital assets, net, are $26,050,000. On the exam, remove a disposed asset at its book value, never at the proceeds.",
+      "followups": [
+        "How would the loss show in the change reconciliation?",
+        "What if the county scrapped the equipment for nothing?",
+        "How would a donated asset change the ending balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01770.mcq-explain-choices": 1,
+    "MCQ-BAR-01770.mcq-concept": 1,
+    "MCQ-BAR-01770.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00626",
+  "hash": "cb5f4e530c1d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00626.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is raising the tolerable deviation rate from 5% to 8%. In attribute sampling, the confidence level and the expected deviation rate move in the same direction as sample size, the tolerable deviation rate moves in the opposite direction, and population size has little effect except for very small populations.\n\n**Raising the confidence level from 90% to 95%.** Higher confidence means accepting a lower risk of assessing control risk too low, 5% instead of 10%, and a lower acceptable risk requires a larger sample.\n\n**Raising the expected deviation rate from 1% to 2%.** The more deviations the auditor expects, the larger the sample needed to conclude that the true rate does not exceed the tolerable rate. In the chapter's figures, at 95% confidence and a 5% tolerable rate, moving the expected rate from 1% to 2% raises the sample from 93 items to 181.\n\n**Increasing the population from 5,000 to 50,000.** Population size has little effect on sample size for large populations. If anything, a larger population increases the sample slightly; it does not reduce it.\n\n**Raising the tolerable deviation rate from 5% to 8%.** This is the answer. Accepting a higher rate of deviation, for example because the auditor plans less reliance on the control, loosens the limit the sample has to show the true rate is under, so fewer items are needed.",
+      "followups": [
+        "Why does population size matter so little?",
+        "What if the expected rate reached the tolerable rate?",
+        "How does planned reliance set the tolerable rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00626.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four factors that drive the size of an attribute sample, and which way each one pushes.\n\n| Factor | Change | Effect on sample size |\n|---|---|---|\n| Confidence level (1 minus the risk of assessing control risk too low) | Higher | Larger |\n| Expected population deviation rate | Higher | Larger |\n| Tolerable deviation rate | Higher | Smaller |\n| Population size | Larger | Little effect, except for very small populations |\n\nThe logic: the sample has to show, at the chosen confidence, that the true deviation rate is no higher than the tolerable rate. More confidence demands more evidence. A higher expected rate leaves less room under the tolerable rate, so more items are needed to show the true rate still fits. A higher tolerable rate widens that room, so fewer items will do. Once the population is large, its size hardly matters.\n\nThe chapter's figures show the scale: at 95% confidence with no deviations expected, a 5% tolerable rate needs 59 items and a 10% rate 29; with a 5% tolerable rate, expecting 1% raises the sample to 93, and expecting 2% raises it to 181.\n\nFor Bear's credit memos, raising the confidence level or the expected rate would increase the sample, and growing the population from 5,000 to 50,000 changes little. Only raising the tolerable rate from 5% to 8% reduces it. See [Factors That Drive Sample Size](/aud/audit-sampling/sampling-for-tests-of-controls#factors-that-drive-sample-size).",
+      "followups": [
+        "Where do auditors get attribute sample sizes?",
+        "How does the confidence level relate to overreliance?",
+        "Do I need to memorize the table's sample sizes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00626.mcq-explain-choices": 1,
+    "MCQ-AUD-00626.mcq-concept": 1,
+    "MCQ-AUD-00626.mcq-remember": 1
+  }
+}

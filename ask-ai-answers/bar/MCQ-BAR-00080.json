@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00080",
+  "hash": "2795be640979",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00080.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $235. Job 52 costs $3,000 of materials, $2,700 of labor, and $1,350 of overhead applied at Sun Bear's machine hour rate, or $7,050 for 30 cases.\n\n**$190.** This leaves out overhead: ($3,000 + $2,700) ÷ 30 = $190. Every job carries its share of overhead through the predetermined rate, even though overhead cannot be traced to it.\n\n**$235.** This is the answer. The rate is $720,000 ÷ 48,000 machine hours = $15. The job's 90 machine hours carry 90 × $15 = $1,350 of overhead, and labor is 150 hours × $18 = $2,700. Total cost is $3,000 + $2,700 + $1,350 = $7,050, and $7,050 ÷ 30 = $235.\n\n**$265.** This uses the right $15 rate but multiplies it by the job's 150 direct labor hours: 150 × $15 = $2,250 of overhead, and ($3,000 + $2,700 + $2,250) ÷ 30 = $265. A rate is applied to the base it was built on, machine hours.\n\n**$310.** This builds the rate on direct labor hours, $720,000 ÷ 30,000 = $24, and applies 150 × $24 = $3,600: ($3,000 + $2,700 + $3,600) ÷ 30 = $310. Sun Bear's allocation base is machine hours.\n\nThe $750,000 of actual overhead is there to distract. Under normal costing, the job cost sheet carries applied overhead; the gap between actual and applied overhead is dealt with at year-end.",
+      "followups": [
+        "When would a company use machine hours as its base?",
+        "Why does the job cost sheet ignore actual overhead?",
+        "How would a direct labor cost base change the rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00080.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a job cost sheet is built under normal costing: actual direct costs plus overhead applied at a predetermined rate.\n\nThe cost of a job has three parts. Direct materials and direct labor are traced to the job from requisitions and time records. Overhead cannot be traced, so it is applied:\n\n- The **predetermined rate** is estimated overhead ÷ the estimated allocation base, set at the start of the year.\n- **Applied overhead** is that rate × the job's actual use of the same base.\n\nThe second point is where this question sets its trap. Sun Bear builds its rate on machine hours, so the rate must be applied to the job's machine hours, not its labor hours. A machine hour rate times labor hours, or a rate built on the wrong base, gives a number with no meaning.\n\n| Cost | Computation | Amount |\n|---|---|---:|\n| Direct materials | Given | $3,000 |\n| Direct labor | 150 hours × $18 | $2,700 |\n| Overhead applied | 90 machine hours × ($720,000 ÷ 48,000) | $1,350 |\n| **Total job cost** | | **$7,050** |\n| **Cost per case** | $7,050 ÷ 30 | **$235** |\n\nActual overhead of $750,000 does not touch the cost sheet. The overhead on a job is an estimate, the rate times the job's hours, and the difference from actual overhead is closed at year-end. See [The Job Cost Sheet](/bar/business-analysis-historical/costing-methods#the-job-cost-sheet).",
+      "followups": [
+        "What is the cost per case used for?",
+        "How is the job cost sheet tied to Work in Process?",
+        "What if Sun Bear applied overhead on labor cost instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00080.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the rate on the stated base.** Sun Bear applies overhead on machine hours: $720,000 ÷ 48,000 = $15 per machine hour.\n2. **Apply it to the job's machine hours.** 90 × $15 = $1,350 of overhead.\n3. **Cost the direct labor.** 150 hours × $18 = $2,700.\n4. **Add the job's costs.** $3,000 + $2,700 + $1,350 = $7,050.\n5. **Divide by the units in the job.** $7,050 ÷ 30 cases = $235.\n\nThe answer is $235.\n\nOn the exam, circle the allocation base before you compute anything. Questions often give both machine hours and labor hours, and actual overhead too, so that each wrong base or wrong total produces a choice.",
+      "followups": [
+        "How is Job 52 recorded when it is finished?",
+        "What happens if Job 52 is unsold at year-end?",
+        "How does a percentage of labor cost rate work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00080.mcq-explain-choices": 1,
+    "MCQ-BAR-00080.mcq-concept": 1,
+    "MCQ-BAR-00080.mcq-steps": 1
+  }
+}

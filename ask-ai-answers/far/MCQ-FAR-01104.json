@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01104",
+  "hash": "81a41d7a0c07",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01104.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,200. Grizzly elected the practical expedient for current receivables, so it leaves out the forecast, and the related election for entities other than public business entities lets it skip the allowance on balances collected before the statements were available to be issued.\n\n**$2,700.** This is credit loss expense, not the allowance. The unadjusted allowance is a $1,500 credit, so the adjustment to the required $4,200 is $4,200 - $1,500 = $2,700. The balance sheet reports the full required balance.\n\n**$4,200.** This is the answer. Collections of $260,000 by March 3 leave $400,000 - $260,000 = $140,000 unpaid, and 3% of $140,000 is $4,200.\n\n**$7,000.** This uses the 5% rate from the recession forecast ($140,000 × 5%). Under the practical expedient, Grizzly assumes conditions at December 31 do not change over the receivables' remaining life, so the forecast is left out. It still adjusts its history for current conditions, which the 3% rate already does.\n\n**$12,000.** This applies 3% to all $400,000. Grizzly elected to consider cash collected after the balance sheet date, and balances collected by the time the statements were available to be issued need no allowance.\n\n| Amount | What it reflects |\n|---|---|\n| $2,700 | Expense, not the ending balance |\n| $4,200 | Both elections applied |\n| $7,000 | The forecast the expedient removes |\n| $12,000 | Collections after year-end ignored |",
+      "followups": [
+        "Could a public business entity use the collection election?",
+        "What would the allowance be without either election?",
+        "Does the expedient remove the adjustment for current conditions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01104.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the practical expedient for current receivables and the related election to consider cash collected after the balance sheet date.\n\nThe idea: CECL normally asks for a forecast of conditions over a receivable's life. For trade receivables collected within a month or two, building a forecast adds work and little information, and a private company may already know, by the time it issues its statements, which balances customers have paid.\n\nThe rule: for current accounts receivable and current contract assets arising under ASC 606, any entity may elect to assume that conditions at the balance sheet date do not change over the asset's remaining life. That removes the forecast, though historical loss rates must still be adjusted for current conditions. An entity other than a public business entity that elects the expedient may also elect to consider cash collected after the balance sheet date but before the statements are available to be issued: balances collected by then need no allowance.\n\nApplied to Grizzly: it is not a public business entity and made both elections. The $260,000 collected by March 3 needs no allowance, leaving $140,000. The 3% rate already reflects conditions at December 31, and the 5% recession forecast is left out. The allowance is $140,000 × 3% = $4,200, and with a $1,500 credit balance before adjustment, credit loss expense is $2,700.\n\nSee [Estimating the Allowance](/far/assets/cash-and-receivables#estimating-the-allowance).",
+      "followups": [
+        "Which receivables qualify for the practical expedient?",
+        "How would an aging schedule work alongside this election?",
+        "What if Grizzly were a public business entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01104.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remove balances already collected.** Grizzly elected to consider collections through March 3: $400,000 - $260,000 = $140,000 still unpaid.\n2. **Pick the right rate.** The practical expedient assumes December 31 conditions continue, so use 3%, not the 5% forecast rate.\n3. **Compute the required allowance.** $140,000 × 3% = $4,200.\n4. **Check what the question asks.** It asks for the allowance, the balance sheet amount, so the $1,500 unadjusted balance does not change it. Expense would be $4,200 - $1,500 = $2,700.\n5. **Answer.** The allowance is $4,200.\n\nExam habit: read each election in the stem as an instruction, and note whether the question wants the ending balance or the expense.",
+      "followups": [
+        "What if the allowance had a $1,500 debit balance?",
+        "How would the answer change without the collection election?",
+        "Would Grizzly still adjust for a customer in distress?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01104.mcq-explain-choices": 1,
+    "MCQ-FAR-01104.mcq-concept": 1,
+    "MCQ-FAR-01104.mcq-steps": 1
+  }
+}

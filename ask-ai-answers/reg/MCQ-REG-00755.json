@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00755",
+  "hash": "0c9a2cbb8b40",
+  "answers": [
+    {
+      "id": "MCQ-REG-00755.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. For business property that is damaged but not destroyed, the loss before insurance is the lesser of the decline in fair market value and the adjusted basis: the lesser of $80,000 - $20,000 = $60,000 and $50,000, or $50,000. The $30,000 of insurance reduces it to $20,000.\n\n**$19,900.** This subtracts the $100 floor from $20,000. The floor applies only to an individual's personal casualty losses. A corporation deducts a casualty loss on business property as an ordinary loss, with no $100 floor and no 10%-of-AGI limit.\n\n**$20,000.** This is the answer. $50,000 - $30,000 = $20,000, an ordinary deduction.\n\n**$30,000.** This starts from the $60,000 decline in value: $60,000 - $30,000. A loss on property that is only damaged is limited to its adjusted basis when that is lower, and the truck's $50,000 basis is lower than the $60,000 decline.\n\n**$50,000.** This ignores the insurance. A casualty loss is deductible only to the extent it is not compensated by insurance or other reimbursement.\n\nThe fact that the truck was repaired confirms it was damaged, not destroyed, which is why the lesser-of test applies. The repairs themselves are not part of the loss: Panda's basis in the truck falls by the $50,000 loss measured before insurance (the $30,000 recovered plus the $20,000 deducted) and then rises by the cost of the repairs.",
+      "followups": [
+        "What if the flood had destroyed the truck completely?",
+        "Is the $20,000 an ordinary loss or a capital loss?",
+        "What is Panda's basis in the truck after the flood?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00755.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a corporation measures a casualty loss on business property.\n\nA casualty loss is the part of the property's tax basis that the casualty wiped out and insurance did not cover. The tax law caps the loss at basis, because a deduction cannot exceed what the owner has invested, and it measures partial damage by the drop in value.\n\n| Situation | Loss before insurance |\n|---|---|\n| Business property completely destroyed | Adjusted basis |\n| Business property only damaged | Lesser of the decline in fair market value and adjusted basis |\n\nInsurance or other reimbursement then reduces the loss. A corporation deducts what is left as an ordinary loss, without the $100 floor or the 10%-of-AGI limit that apply to an individual's personal casualty losses.\n\nPanda's truck was damaged, not destroyed:\n\n| Step | Amount |\n|---|---:|\n| Decline in value: $80,000 - $20,000 | $60,000 |\n| Adjusted basis | 50,000 |\n| Loss before insurance: the lesser | 50,000 |\n| Less: insurance | (30,000) |\n| Deductible loss | $20,000 |\n\nSo Panda deducts $20,000. See [Business casualty losses](/reg/taxation-of-entities/c-corporation#business-casualty-losses).",
+      "followups": [
+        "Why is a destroyed asset's loss measured at basis?",
+        "What if insurance proceeds exceed the truck's basis?",
+        "Does a corporation ever face the 10%-of-AGI limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00755.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether the truck was destroyed or damaged.** It was repaired, so it was damaged. Use the lesser of the decline in value and the adjusted basis.\n2. **Compute the decline in value.** $80,000 - $20,000 = $60,000.\n3. **Compare with adjusted basis.** The lesser of $60,000 and $50,000 is $50,000.\n4. **Subtract the insurance.** $50,000 - $30,000 = $20,000.\n5. **Apply any floor.** None. A corporation's business casualty loss has no $100 floor and no 10%-of-AGI limit.\n\nPanda deducts $20,000 as an ordinary loss.\n\nOn the exam, list the three numbers side by side: decline in value, adjusted basis, and insurance. Take the lesser of the first two, then subtract the third.",
+      "followups": [
+        "What if the truck's adjusted basis were $70,000?",
+        "What if the insurer paid nothing?",
+        "What if the truck's value fell only to $60,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00755.mcq-explain-choices": 1,
+    "MCQ-REG-00755.mcq-concept": 1,
+    "MCQ-REG-00755.mcq-steps": 1
+  }
+}

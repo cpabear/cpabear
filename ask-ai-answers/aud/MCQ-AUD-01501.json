@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01501",
+  "hash": "931c726f27a1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01501.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reperforming a sample of the reconciliations from across the year. Reperformance, in which the auditor independently executes the control, gives the strongest evidence of operating effectiveness, and it suits reconciliations.\n\n**Asking the staff accountant how she prepares each reconciliation.** This is inquiry, the weakest procedure. It helps the auditor understand the control, but inquiry alone is never sufficient to test operating effectiveness. Her description has to be corroborated with evidence of what she actually did.\n\n**Observing the staff accountant prepare one month's reconciliation.** Observation is good evidence for the moment observed and weak evidence for any other time. Watching one month says nothing about the other eleven, and people tend to follow procedures more carefully while the auditor is watching.\n\n**Inspecting the monthly reconciliations for the accountant's initials.** Inspection is strong evidence for controls that leave a documentary trail, and initials show that a reconciliation was prepared. They do not show that it was prepared correctly: a reconciliation with a wrong ledger balance or an unsupported reconciling item can carry the same initials.\n\n**Reperforming a sample of the reconciliations from across the year.** This is the answer. For each month sampled, the auditor agrees the book balance to the general ledger and the bank balance to the statement, and checks the reconciling items, for example by tracing outstanding checks to the next month's statement. That shows whether the control produced the right result, and sampling across the year covers the whole period of reliance.\n\n| Procedure | Strength of evidence |\n|---|---|\n| Inquiry | Weakest; never sufficient alone |\n| Observation | Moderate; point in time only |\n| Inspection | Strong |\n| Reperformance | Strongest |",
+      "followups": [
+        "How many monthly reconciliations should the auditor sample?",
+        "When is observation the best procedure for testing a control?",
+        "How would the auditor test a supervisor's review of reconciliations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01501.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the four procedures used to test controls and how strong the evidence from each is.\n\nThe idea: a test of controls asks whether a control actually worked, and some procedures answer that better than others. Hearing how a control works is weaker than seeing it performed, seeing it performed once is weaker than examining the records it left, and examining records is weaker than doing the control yourself and checking the result.\n\nThe rule, as the chapter ranks them:\n\n- **Inquiry** is the weakest and never sufficient alone.\n- **Observation** is moderate, good only for the moment observed.\n- **Inspection** of signatures, initials, or approvals is strong, and practical for controls with a documentary trail.\n- **Reperformance**, the auditor independently executing the control, is the strongest, and suits calculations, reconciliations, and automated controls.\n\nApplied to Polar: the control is a monthly bank reconciliation. The initials only show that a reconciliation exists. Reperforming a sample of reconciliations from across the year, agreeing each balance to the ledger and the bank statement and checking each reconciling item, shows whether the control produced the right answer in every month tested. Because the control is periodic, the population is the twelve reconciliations, not the 1,500 checks that clear each month.\n\nSee [Reperformance](/aud/audit-evidence-and-procedures/tests-of-controls#reperformance) for the chapter's comparison of the four procedures.",
+      "followups": [
+        "Why is inquiry never enough by itself?",
+        "How is reperformance used for an automated control?",
+        "What population does the auditor sample for a periodic control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01501.mcq-explain-choices": 1,
+    "MCQ-AUD-01501.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00239",
+  "hash": "1c2766cad74f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00239.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Interest is capitalized from January 1 until September 30, when the warehouse was substantially complete and ready for use. The three months after that are interest expense.\n\nInterest on the loan is $1,200,000 × 10% = $120,000 for the year, or $10,000 a month.\n\n**$0.** This capitalizes all $120,000 because the loan financed the warehouse. Capitalization ends when the asset is substantially complete and ready for its intended use, so the interest for October through December is expensed, even though the loan paid for the building.\n\n**$10,000.** This keeps capitalizing until Bear moved in on December 1, so only December's interest is expensed. The capitalization period ends when the warehouse is ready for use, September 30, whenever Bear starts using it. Waiting to move in does not extend it.\n\n**$30,000.** This is the answer. Interest for October, November, and December: $1,200,000 × 10% × 3/12 = $30,000. The other $90,000, for January through September, is capitalized in the warehouse's cost.\n\n**$35,000.** This also expenses two weeks of interest for the July strike: $30,000 + $5,000 (half a month at $10,000). An interruption imposed by outside parties, like a supplier's strike, does not stop capitalization. Only a deliberate suspension of substantially all work by Bear itself would.\n\nBear paid the whole $1,200,000 on January 1, so weighted-average accumulated expenditures for those nine months equal the loan, and all of the loan's interest for that period is avoidable.",
+      "followups": [
+        "What if Bear had deliberately halted work for two months?",
+        "When does the capitalization period begin?",
+        "How does the capitalized $90,000 affect later depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00239.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **capitalization period**: the window during which interest becomes part of a constructed asset's cost. Outside it, interest is an expense.\n\n**When it begins.** Three conditions must all be present: expenditures for the asset have been made, activities to get it ready for its intended use are in progress, and interest cost is being incurred. For Bear, all three began on January 1.\n\n**When it ends.** When the asset is substantially complete and ready for its intended use, even if the company starts using it later. The warehouse was ready on September 30, so capitalization ended then, not on December 1 when Bear moved in.\n\n**Interruptions.** If the company deliberately suspends substantially all work, capitalization stops until work resumes. Brief interruptions, interruptions imposed by outside parties, and delays that are part of the construction process do not stop it. The two-week strike by a supplier's drivers was imposed by outsiders, so capitalization continued through July.\n\n| Period | Treatment | Interest |\n|---|---|---:|\n| January 1 to September 30 | Capitalized | $1,200,000 × 10% × 9/12 = $90,000 |\n| October 1 to December 31 | Interest expense | $1,200,000 × 10% × 3/12 = $30,000 |\n\nSo Bear reports $30,000 of interest expense for Year 2. See [When Capitalization Begins and Ends](/far/assets/property-plant-and-equipment#when-capitalization-begins-and-ends).",
+      "followups": [
+        "What counts as a deliberate suspension of work?",
+        "Why doesn't the move-in date matter?",
+        "What if Bear had paid the builder in installments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00239.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find total interest for the year.** $1,200,000 × 10% = $120,000, or $10,000 a month.\n2. **Find when capitalization began.** January 1: Bear paid the $1,200,000, construction began, and interest was being incurred.\n3. **Find when it ended.** September 30, when the warehouse was substantially complete and ready for use. The December 1 move-in does not matter.\n4. **Check for interruptions.** The two-week strike was imposed by an outside party, so capitalization did not stop.\n5. **Compute capitalized interest.** The whole $1,200,000 was spent on January 1, so all of it was outstanding for the nine months: $1,200,000 × 10% × 9/12 = $90,000.\n6. **Compute interest expense.** $120,000 - $90,000 = $30,000.\n\nThe answer is $30,000.\n\nOn the exam, circle the date the asset was ready for use, and ignore the date the company first used it.",
+      "followups": [
+        "What if the warehouse had been ready on June 30?",
+        "What journal entry records Bear's Year 2 interest?",
+        "Why does the whole loan count as avoidable interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00239.mcq-explain-choices": 1,
+    "MCQ-FAR-00239.mcq-concept": 1,
+    "MCQ-FAR-00239.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01470",
+  "hash": "00fcf1d22817",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01470.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $823,000. Some reductions take receivables off the books with no cash from customers, and each gets its own line in the rollforward. A transfer that fails the sale conditions is not one of them.\n\n**$793,000.** This also subtracts the $30,000 transferred in September. That transfer fails the sale conditions and is accounted for as a borrowing, so Bear still owns the receivables and still collects them. They stay in the rollforward and the subledger, and the loan is a liability.\n\n**$823,000.** This is the answer: $120,000 + $900,000 - $7,000 of write-offs - $50,000 sold to the factor - $140,000 ending balance = $823,000.\n\n**$826,000.** This subtracts only the $47,000 Bear received from the factor. A sale removes the receivables at their $50,000 face amount; the $3,000 difference is the factor's fee, recorded as a loss. Using $47,000 leaves $3,000 to be counted as customer collections.\n\n**$873,000.** This leaves the $50,000 sale out of the rollforward, so the solved figure counts it as cash from customers. After the sale, the factor owns and collects those receivables; the cash Bear got came from the factor, not from its customers.\n\n| Transfer | Receivables leave? | Rollforward line |\n|---|---|---|\n| Sale to the factor, $50,000 | Yes, at face | Decrease of $50,000 |\n| Failed sale to the lender, $30,000 | No | None |",
+      "followups": [
+        "What if the factor held back part of the price?",
+        "How are pledged receivables treated in the rollforward?",
+        "Must the sold receivables leave the subledger too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01470.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests reductions of receivables that are not collections. A basic receivables rollforward has three decreases: collections, credit memos, and write-offs. But some events take receivables off the books with no cash from customers, and a rollforward that solves for collections counts them as cash.\n\nThe rules from the chapter: when a customer signs a note for its balance, the amount moves to notes receivable. When receivables are factored in a transfer that qualifies as a sale, they leave at their face amount, though the cash received is less: the factor's fee is a loss, and any holdback is a receivable from the factor. Each is its own line. Receivables only pledged as collateral stay in the rollforward and the subledger, because the company still owns and collects them, and the same is true of a transfer that fails the sale conditions, which is accounted for as a borrowing.\n\nFor Bear:\n\n- $120,000 + $900,000 credit sales - $7,000 write-offs - $50,000 sold - collections = $140,000\n- Collections = $823,000\n\nThe $30,000 borrowing transfer gets no line: those receivables are still Bear's, and its collections on them are ordinary collections from customers. The $47,000 of proceeds and the $3,000 loss are recorded in the sale entry, not in the collections line.\n\nSee [Reductions That Are Not Collections](/far/accounting-basics/reconciliations-and-rollforwards#reductions-that-are-not-collections).",
+      "followups": [
+        "How is a note received for a past-due account handled?",
+        "Where does a factor's holdback appear on the balance sheet?",
+        "What if the September transfer had qualified as a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01470.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the rollforward with collections unknown.** Beginning + credit sales - write-offs - receivables sold - collections = ending.\n2. **Put each noncash reduction on its own line.** Write-offs, $7,000; receivables sold, at face, $50,000. The $30,000 borrowing transfer stays in, so it gets no line.\n3. **Fill in the amounts.** $120,000 + $900,000 - $7,000 - $50,000 - collections = $140,000.\n4. **Solve.** $1,020,000 - $57,000 = $963,000, and $963,000 - $140,000 = $823,000.\n5. **Record the sale separately.** Debit cash $47,000 and loss on sale of receivables $3,000; credit accounts receivable $50,000.\n\nCollections are $823,000. On the exam, ask of every transfer whether the receivables left the books, and at what amount.",
+      "followups": [
+        "What if Bear also converted an account into a note?",
+        "Why does the factor's fee not reduce collections?",
+        "How does Bear record the cash from the lender?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01470.mcq-explain-choices": 1,
+    "MCQ-FAR-01470.mcq-concept": 1,
+    "MCQ-FAR-01470.mcq-steps": 1
+  }
+}

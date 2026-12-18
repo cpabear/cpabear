@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01306",
+  "hash": "9e21bb499eeb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01306.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000 unfavorable. The sales volume variance compares the flexible budget with the static budget. Both use budgeted prices and costs, so it isolates the effect of selling a different number of units.\n\n**$9,000 favorable.** This is the flexible budget variance, not the sales volume variance. Actual operating income of $145,000 (14,000 × $25 - $205,000) beat the flexible budget of $136,000 by $9,000. That measures how well Grizzly priced and spent at the volume it achieved.\n\n**$15,000 unfavorable.** This is the static budget variance: actual operating income of $145,000 against the static budget of $160,000. It mixes the volume effect with the pricing and spending effect, which is exactly what the flexible budget is there to pull apart.\n\n**$24,000 unfavorable.** This is the answer. The flexible budget for 14,000 units is 14,000 × $24 - $200,000 = $136,000, and the static budget is 15,000 × $24 - $200,000 = $160,000. The difference is 1,000 units × $24 of budgeted contribution margin.\n\n**$25,000 unfavorable.** This prices the 1,000 lost units at the actual contribution margin of $25 ($62 - $37). The sales volume variance uses the budgeted $24, so the $2 higher price and the $1 higher variable cost stay in the flexible budget variance, where they belong.\n\n| Measure | Amount |\n|---|---:|\n| Static budget operating income | $160,000 |\n| Flexible budget operating income | $136,000 |\n| Actual operating income | $145,000 |\n| Sales volume variance | $24,000 U |\n| Flexible budget variance | $9,000 F |\n| Static budget variance | $15,000 U |",
+      "followups": [
+        "Why don't fixed costs affect the sales volume variance?",
+        "Which variance shows the effect of the higher selling price?",
+        "What if Grizzly had sold 16,000 units instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01306.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the static budget variance splits into a volume effect and a performance effect. A static budget is set for the volume planned, so comparing actual results with it mixes two things: selling a different number of units, and how well the company priced and spent. The flexible budget, restated for the units actually sold at budgeted prices and costs, pulls them apart.\n\nThe rule:\n\n- **Sales volume variance** = flexible budget amount - static budget amount. For operating income, it equals the change in units × the budgeted contribution margin per unit, because fixed costs are the same in both budgets.\n- **Flexible budget variance** = actual result - flexible budget amount.\n\nA variance is favorable when it makes operating income higher than the benchmark.\n\nApplied to Grizzly: the budgeted contribution margin is $60 - $36 = $24 a unit. Selling 14,000 units instead of 15,000 cost 1,000 × $24 = $24,000 of operating income, so the sales volume variance is $24,000 unfavorable. The actual price and costs do not enter it. They show up in the flexible budget variance: actual operating income of $145,000 against the flexible budget of $136,000, or $9,000 favorable. Together, $24,000 U and $9,000 F explain the $15,000 unfavorable static budget variance.\n\nSee [The Variance Framework](/bar/business-analysis-historical/variance-analysis#the-variance-framework), and the [Worked Example: Polar Inc.](/bar/business-analysis-historical/variance-analysis#worked-example-polar-inc) for the same split line by line.",
+      "followups": [
+        "Can a plant manager control the sales volume variance?",
+        "Why use budgeted rather than actual contribution margin?",
+        "How does the flexible budget variance split into parts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01306.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the budgeted contribution margin per unit.** $60 - $36 = $24.\n2. **Compute static budget operating income.** 15,000 × $24 - $200,000 = $160,000.\n3. **Compute flexible budget operating income for the units actually sold.** 14,000 × $24 - $200,000 = $136,000.\n4. **Take the difference.** $136,000 - $160,000 = -$24,000, a $24,000 unfavorable sales volume variance. Shortcut: (14,000 - 15,000) × $24 = -$24,000.\n5. **Check against actual.** Actual operating income is 14,000 × ($62 - $37) - $205,000 = $145,000, so the flexible budget variance is $9,000 F, and $24,000 U + $9,000 F = $15,000 U, the static budget variance.\n\nThe sales volume variance is $24,000 unfavorable. On the exam, set up the three columns (actual, flexible budget, static budget) before computing anything, and use budgeted amounts in both budget columns.",
+      "followups": [
+        "How much of the $9,000 came from the higher price?",
+        "Why is the $1 higher variable cost not in this variance?",
+        "What if fixed costs had been $210,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01306.mcq-explain-choices": 1,
+    "MCQ-BAR-01306.mcq-concept": 1,
+    "MCQ-BAR-01306.mcq-steps": 1
+  }
+}

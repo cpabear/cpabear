@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00028",
+  "hash": "fed1c966ef4d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00028.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. A health FSA must make the full annual election available from the first day of the plan year, however little has been withheld so far.\n\n**$250.** This limits the reimbursement to what was withheld before the surgery, January's $250. A health FSA does not work like a savings account that pays out only what has gone in: Logan's full $3,000 election is available from January 1.\n\n**$3,000.** This is the answer. The FSA pays up to the amount Logan elected, $3,000, even though only $250 has been withheld by February 10. The remaining $3,000 - $250 = $2,750 comes out of Logan's pay over the rest of the year.\n\n**$3,400.** This uses the 2026 limit on health FSA salary reductions. That limit caps what Logan could have elected; the plan pays no more than the $3,000 Logan actually elected.\n\n**$3,600.** This reimburses the whole cost of the surgery. Reimbursements stop at the $3,000 election, so Logan pays the other $3,600 - $3,000 = $600 with after-tax dollars.\n\nThe lack of a carryover or grace period does not matter here. Those features deal with money left unspent at year end, and Logan uses the whole election in February.",
+      "followups": [
+        "What happens if Logan leaves the job in March?",
+        "How would a carryover change Logan's planning?",
+        "Could Logan have used an HSA the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00028.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a feature that sets the health FSA apart: the employee's full annual election is available from the first day of the plan year.\n\nA health FSA is funded by salary reduction spread over the year, but it does not pay out only what has been contributed so far. If Logan needs the whole election in February, the plan pays it in February. The employer carries the risk: if an employee spends the full election early and then leaves, the employer bears the shortfall. The trade-off runs the other way at year end, when unspent amounts are generally forfeited, unless the plan allows a limited carryover or a grace period of up to two and a half months.\n\nTwo limits apply, at different levels:\n\n| Limit | What it caps | Logan |\n|---|---|---:|\n| Annual limit on salary reductions (2026) | How much an employee can elect | $3,400 |\n| The employee's election | How much the plan can reimburse | $3,000 |\n\nThe surgery costs $3,600, so the FSA reimburses the full $3,000 election in February, though only $250 has been withheld. The other $600 is paid with after-tax dollars, and the remaining $2,750 of the election is withheld over the rest of 2026.\n\nThis is one of the advantages the chapter credits to the health FSA over an HSA: the full annual amount can be spent on day one. See [Flexible Spending Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#flexible-spending-accounts).",
+      "followups": [
+        "What does Logan forfeit if medical costs come in lower?",
+        "How long can a health FSA grace period run?",
+        "What is the health FSA limit for 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00028.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Logan's election.** $3,000 for 2026, withheld at $250 a month.\n2. **Apply the first-day rule.** A health FSA makes the full annual election available from January 1, so on February 10 the whole $3,000 can be reimbursed, though only January's $250 has been withheld.\n3. **Compare the cost with the election.** The surgery costs $3,600, more than the $3,000 election, so the reimbursement is $3,000.\n4. **Find what Logan pays.** $3,600 - $3,000 = $600, with after-tax dollars.\n5. **Check the withholding still to come.** $3,000 - $250 = $2,750, at $250 in each of the 11 remaining months: 11 × $250 = $2,750.\n6. **Set aside the $3,400 limit.** It caps what Logan could have elected, not what the plan pays.\n\nAnswer: $3,000.\n\nOn the exam, when a health FSA question gives both the annual limit and the employee's election, the reimbursement stops at the election.",
+      "followups": [
+        "What if the surgery had cost only $2,000?",
+        "Who bears the loss if Logan quits in March?",
+        "Would a $3,400 election have covered more of the surgery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00028.mcq-explain-choices": 1,
+    "MCQ-TCP-00028.mcq-concept": 1,
+    "MCQ-TCP-00028.mcq-steps": 1
+  }
+}

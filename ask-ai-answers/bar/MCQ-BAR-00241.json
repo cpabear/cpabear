@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00241",
+  "hash": "c6f87132ae0d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00241.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,054. The expected NPV weights each scenario by its probability. Because every scenario has the same investment and the same five-year life, you can weight the annual cash flows first and discount once.\n\n**$7,054.** This is the answer. The expected annual cash flow is 0.30 × $40,000 + 0.50 × $90,000 + 0.20 × $120,000 = $12,000 + $45,000 + $24,000 = $81,000, and $81,000 × 3.790787 - $300,000 = $307,054 - $300,000 = $7,054.\n\n**$15,899.** This gives each scenario equal weight: ($40,000 + $90,000 + $120,000) ÷ 3 = $83,333, and $83,333 × 3.790787 - $300,000 = $15,899. The worst case (30%) is more likely than the best case (20%), so the weights must be the probabilities.\n\n**$41,171.** This is the NPV of the base case alone: $90,000 × 3.790787 - $300,000 = $41,171. The base case is the most likely single scenario, but the expected value weights all three.\n\n**$105,000.** This skips the discounting: $81,000 × 5 - $300,000 = $105,000. Cash received over five years is worth less than the $300,000 spent today, so the cash flows must be discounted at 10%.\n\nWeighting the three scenario NPVs gives the same answer: 0.30 × (-$148,369) + 0.50 × $41,171 + 0.20 × $154,894 = $7,054. The expected NPV is barely positive, and it hides a 30% chance of losing about $148,000 in present value.",
+      "followups": [
+        "Why can I weight the cash flows before discounting?",
+        "Should Panda accept a barely positive expected NPV?",
+        "How would I measure the spread of these outcomes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00241.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests probability-weighted expected value, the way scenario analysis combines several cases into one number.\n\nThe idea: when management can put a probability on each scenario, the expected value is the average outcome, with each outcome counted in proportion to how likely it is. It is not a forecast of what will happen; it is the average result if the same bet could be made many times.\n\nThe rule: expected NPV = the sum of probability × NPV across the scenarios. Here every scenario has the same investment and annuity factor, so weighting the annual cash flows first and discounting once gives the same result.\n\n| Scenario | Probability | Annual cash flow | NPV | Probability × NPV |\n|---|---:|---:|---:|---:|\n| Worst | 30% | $40,000 | ($148,369) | ($44,511) |\n| Base | 50% | 90,000 | 41,171 | 20,586 |\n| Best | 20% | 120,000 | 154,894 | 30,979 |\n| Expected | | $81,000 | | $7,054 |\n\nThe expected NPV is positive, so on average the investment creates value, but only barely. Behind that average is a 30% chance of losing about $148,000 in present value, and whether Panda can accept that is a judgment the numbers inform but do not make. The probabilities are estimates too. The answer is $7,054. See [Probability-Weighted Expected Value](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#probability-weighted-expected-value).",
+      "followups": [
+        "What does the expected value leave out?",
+        "How would a standard deviation describe this risk?",
+        "What would sensitivity analysis add to these scenarios?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00241.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Weight each scenario's cash flow by its probability.** 0.30 × $40,000 = $12,000; 0.50 × $90,000 = $45,000; 0.20 × $120,000 = $24,000.\n2. **Add them.** $12,000 + $45,000 + $24,000 = $81,000 of expected annual cash flow.\n3. **Discount it.** $81,000 × 3.790787 = $307,054.\n4. **Subtract the investment.** $307,054 - $300,000 = $7,054.\n5. **Check by scenario, if time allows.** Worst: $40,000 × 3.790787 - $300,000 = ($148,369). Base: $90,000 × 3.790787 - $300,000 = $41,171. Best: $120,000 × 3.790787 - $300,000 = $154,894. Weighted: 0.30 × (-$148,369) + 0.50 × $41,171 + 0.20 × $154,894 = $7,054.\n\nThe answer is $7,054.\n\nOn the exam, check that the probabilities add to 100% and use them as the weights. When every scenario shares the same investment and life, weighting the cash flows first saves time.",
+      "followups": [
+        "What if the probabilities were 20%, 50%, and 30%?",
+        "Is $7,054 the NPV Panda will actually earn?",
+        "How would I compute the coefficient of variation here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00241.mcq-explain-choices": 1,
+    "MCQ-BAR-00241.mcq-concept": 1,
+    "MCQ-BAR-00241.mcq-steps": 1
+  }
+}

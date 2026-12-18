@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01421",
+  "hash": "c612ec7d3a0a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01421.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the warranty liability. A retrospective review looks for a pattern, and the warranty liability is the only estimate that fell short every year, always in the same direction.\n\n**Allowance for credit losses.** The outcomes were +6%, -4%, and +3%: small differences on both sides of the estimate. Estimates made with the information available at the time will rarely be exact, and differences that change direction are what honest estimating looks like.\n\n**Warranty liability.** This is the answer. Actual claims exceeded the estimate by 17%, 21%, and 19%. Each year the liability was too low and income too high, by a similar margin. A consistent shortfall in one direction suggests that management is shading its estimates, and that it may be doing so again in the Year 4 estimate.\n\n**Inventory obsolescence reserve.** The differences were -5%, +2%, and -3%. They are small and change direction, so they show no lean toward higher or lower income.\n\n**Litigation accrual.** The Year 3 difference of +150% is by far the largest number in the table, which makes this choice tempting. But it is one difference, after two years with none. An estimate can turn out differently without having been wrong, as when a case is lost unexpectedly. A single difference, however large, does not by itself show bias or mean that the prior statements were misstated.\n\nWhat follows: the auditor raises the assessed risk for the valuation of the Year 4 warranty liability, applies more skepticism to management's assumptions, and obtains more persuasive evidence about it, such as an independent estimate.",
+      "followups": [
+        "Does the warranty pattern mean the prior statements were misstated?",
+        "Can individually reasonable estimates still indicate bias?",
+        "Which estimates are most open to management bias?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01421.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the retrospective review, part of the second required procedure: reviewing accounting estimates for bias.\n\nThe idea: one way to judge whether management's current estimates lean toward a desired result is to look at how its past estimates turned out. If they missed in random directions, that is normal. If they missed in the same direction year after year, management may be bending its judgment.\n\nThe rule: the auditor evaluates whether the judgments and decisions behind significant estimates indicate possible bias, even if each estimate is individually reasonable, and performs a retrospective review comparing the judgments and assumptions behind significant estimates in the prior year's financial statements with how things actually turned out. The review is not a second look at last year's audit. An estimate can turn out differently without having been wrong, so a single difference does not mean the prior statements were misstated. The review looks for a pattern, such as estimates that consistently turn out too low.\n\nApplied to Kodiak: the allowance and the obsolescence reserve missed by small amounts in both directions. The litigation accrual missed badly once, which a single unexpected loss can explain. The warranty liability fell short by 17% to 21% every year, always toward lower expense and higher income. That consistent direction is the indicator of possible bias, so the auditor raises the assessed risk for the warranty liability and gathers more persuasive evidence.\n\nSee [2. Review Accounting Estimates for Bias](/aud/internal-control/limitations-of-controls-and-management-override#2-review-accounting-estimates-for-bias).",
+      "followups": [
+        "How does bias show up across several current estimates?",
+        "What should the auditor do if estimates indicate bias?",
+        "Why isn't the retrospective review used to restate prior years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01421.mcq-explain-choices": 1,
+    "MCQ-AUD-01421.mcq-concept": 1
+  }
+}

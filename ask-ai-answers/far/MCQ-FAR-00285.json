@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00285",
+  "hash": "33ca7614949d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00285.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $158,000. Grizzly's equity method loss is its share of Kodiak's net loss plus the year's amortization of the excess it paid for Kodiak's equipment. Because Grizzly has guaranteed Kodiak's loans, it recognizes the loss in full, even though that takes the investment below zero.\n\n**$120,000.** This stops at the investment's $120,000 carrying amount. An investor without a guarantee or commitment would stop there, but Grizzly has guaranteed $1,000,000 of Kodiak's bank loans, so it keeps recording its share of the losses past zero.\n\n**$142,000.** This subtracts the $8,000 of amortization from Grizzly's $150,000 share of the loss: $150,000 - $8,000. Amortizing the equipment excess is extra depreciation, which adds to the loss.\n\n**$150,000.** This is Grizzly's 30% × $500,000 = $150,000 share of Kodiak's loss without the $8,000 of amortization, which reduces equity method income every year, whether the investee earns income or loses money.\n\n**$158,000.** This is the answer: $150,000 + $8,000 = $158,000, recognized in full because of the guarantee. The investment's $120,000 debit balance becomes a $120,000 - $158,000 = -$38,000 balance, a $38,000 credit that Grizzly reports as a liability.",
+      "followups": [
+        "Where does the $38,000 credit balance appear?",
+        "What if Grizzly had not guaranteed the loans?",
+        "How is the $8,000 of amortization usually computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00285.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two equity method rules together: amortizing an excess of cost, and recognizing losses that would take the investment below zero.\n\n**Excess amortization.** Grizzly paid more than book value for its share of Kodiak's equipment. Kodiak's depreciation is based on its own carrying amount, so Grizzly records the extra depreciation on its share of the excess, $8,000 a year, as a reduction of equity method income. In a loss year, that makes the loss bigger.\n\n**Losses below zero.** An investor records its share of losses until the investment reaches zero and then generally stops, keeping track of the losses it skipped. The exception is an investor that has guaranteed the investee's obligations or committed to provide more support: it keeps recording losses, because it stands to bear them.\n\n| Item | Without a guarantee | With Grizzly's guarantee |\n|---|---:|---:|\n| Share of loss (30% × $500,000) | $150,000 | $150,000 |\n| Excess amortization | 8,000 | 8,000 |\n| Total equity method loss | $158,000 | $158,000 |\n| Loss recognized in Year 2 | $120,000 | $158,000 |\n| Investment balance, December 31 | $0 | $38,000 credit, a liability |\n\nGrizzly's guarantee of $1,000,000 of Kodiak's loans puts it in the right-hand column, so it recognizes the full $158,000. See [Core Mechanics](/far/assets/investments#core-mechanics).",
+      "followups": [
+        "What if Kodiak returns to profit next year?",
+        "Does a commitment to provide support count like a guarantee?",
+        "How would Kodiak's dividends affect Grizzly's investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00285.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take Grizzly's share of the loss.** 30% × $500,000 = $150,000.\n2. **Add the excess amortization.** The $8,000 of extra depreciation on the equipment excess increases the loss: $150,000 + $8,000 = $158,000.\n3. **Check the zero limit.** The investment is only $120,000, so without a guarantee Grizzly would stop there.\n4. **Apply the guarantee exception.** Grizzly guaranteed $1,000,000 of Kodiak's loans, so it recognizes the full $158,000.\n5. **Find the ending balance.** $120,000 - $158,000 = -$38,000, a credit balance reported as a liability.\n\nGrizzly recognizes a $158,000 equity method loss for Year 2.\n\nOn the exam, whenever losses exceed the carrying amount, look for a guarantee or a commitment to support the investee. It decides whether losses stop at zero.",
+      "followups": [
+        "What entry records the $158,000 loss?",
+        "What if Kodiak's loss had been $300,000?",
+        "Why does excess amortization continue in a loss year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00285.mcq-explain-choices": 1,
+    "MCQ-FAR-00285.mcq-concept": 1,
+    "MCQ-FAR-00285.mcq-steps": 1
+  }
+}

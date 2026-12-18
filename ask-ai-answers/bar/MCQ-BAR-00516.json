@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00516",
+  "hash": "052f69d154e4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00516.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,200,000. Bear leaves the $600,000 of wasted work out of the progress measure: ($3,000,000 - $600,000) ÷ $6,000,000 = 40%, and 40% × $8,000,000 = $3,200,000.\n\n**$2,600,000.** This subtracts the waste from revenue: $3,200,000 - $600,000. Wasted costs are expensed as incurred and left out of the progress measure, but they are costs, not a reduction of revenue.\n\n**$3,200,000.** This is the answer: progress on productive costs only, measured against the latest estimate of total costs.\n\n**$3,840,000.** This uses the original estimate of total costs: $2,400,000 ÷ $5,000,000 = 48%, × $8,000,000 = $3,840,000. Progress is measured against the latest estimate, $6,000,000.\n\n**$4,000,000.** This counts the wasted costs as progress: $3,000,000 ÷ $6,000,000 = 50%, × $8,000,000 = $4,000,000. Tearing out and rebuilding a floor brings the laboratory no closer to completion, so those costs transfer nothing to Kodiak.\n\nBear's Year 1 income statement shows $3,200,000 of revenue and all $3,000,000 of costs, waste included, for $200,000 of gross profit. The mistake lowers profit, as it should, without inflating revenue.",
+      "followups": [
+        "What other costs are left out of cost-to-cost?",
+        "What if the price had included an allowance for rework?",
+        "How would the waste affect a loss calculation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00516.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests costs that do not depict progress, one of two adjustments ASC 606 makes to cost-to-cost.\n\nThe idea: cost-to-cost assumes every dollar spent moves the job forward. A dollar spent fixing a mistake does not: the customer gets nothing more for it. Counting it as progress would let a seller recognize more revenue for being less efficient.\n\nThe rule: costs of significant inefficiencies that were not reflected in the contract price, such as materials ruined by a mistake or labor spent redoing defective work, are expensed as incurred and left out of both costs incurred to date and total estimated costs.\n\n| | Amount |\n|---|--:|\n| Costs incurred in Year 1 | $3,000,000 |\n| Less: wasted work (floor torn out and rebuilt) | (600,000) |\n| Costs that depict progress | $2,400,000 |\n| Latest estimated total costs, excluding waste | $6,000,000 |\n| Percent complete | 40% |\n| Revenue: 40% × $8,000,000 | $3,200,000 |\n\nThe waste still reaches the income statement as a Year 1 cost, so Bear's results show the mistake. It just does not count as progress. And the denominator is the latest estimate, $6,000,000, not the $5,000,000 Bear expected at inception. That is why the answer is $3,200,000. See [Costs That Do Not Depict Progress](/bar/technical-accounting-assets-and-revenue/revenue-recognition#costs-that-do-not-depict-progress).",
+      "followups": [
+        "How are uninstalled materials handled in cost-to-cost?",
+        "Why isn't the $600,000 added to the total estimate?",
+        "Is all rework a significant inefficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00516.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remove the waste from costs incurred.** $3,000,000 - $600,000 = $2,400,000.\n2. **Use the latest estimate of total costs.** $6,000,000, which already excludes the waste.\n3. **Compute percent complete.** $2,400,000 ÷ $6,000,000 = 40%.\n4. **Compute revenue.** 40% × $8,000,000 = $3,200,000.\n5. **Expense the waste.** The $600,000 is a Year 1 cost, so Year 1 costs total $3,000,000, and gross profit is $3,200,000 - $3,000,000 = $200,000.\n6. **See what the adjustment did.** Counting the waste as progress would give $3,000,000 ÷ $6,000,000 = 50%, 10 points more, or $800,000 of revenue for work that moved the job no further.\n\nThe answer is $3,200,000.\n\nOn the exam, when a stem mentions rework, ruined materials, or a crew's mistake \"not reflected in the contract price,\" take it out of the numerator and make sure the denominator excludes it too, before you divide.",
+      "followups": [
+        "What if the estimate of $6,000,000 included the waste?",
+        "How much gross profit does Bear report for Year 1?",
+        "What revenue remains for later years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00516.mcq-explain-choices": 1,
+    "MCQ-BAR-00516.mcq-concept": 1,
+    "MCQ-BAR-00516.mcq-steps": 1
+  }
+}

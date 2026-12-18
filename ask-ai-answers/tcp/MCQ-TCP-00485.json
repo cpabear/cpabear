@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00485",
+  "hash": "42947bc5f859",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00485.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Panda Foods, thanked on banners by name, logo, and website. A name, a logo, and a web address only acknowledge the sponsor, so Panda receives no substantial return benefit, and its payment is a qualified sponsorship payment.\n\n**Polar Bank, \"the best bank in town.\"** \"The best\" is qualitative and comparative language, which makes the message advertising rather than an acknowledgment. The size or prominence of the banner is not the issue; the words are.\n\n**Grizzly Coffee, 20% off a latte.** A discount is an indication of savings and an inducement to buy, so the message is advertising.\n\n**Kodiak Air, payment rising with attendance.** A payment that depends on attendance, broadcast ratings, or other measures of public exposure is not a qualified sponsorship payment, whatever the banners say.\n\n**Panda Foods, thanked by name, logo, and website.** This is the answer. The name, logo, and web address are acknowledgment, so none of the $40,000 is unrelated business income.\n\nThe equal $40,000 payments and the three-month length of the exhibition are there to distract. The test looks at what the message says and how the payment is set, not at its size. The exhibition is not a periodical either, so the rule that disqualifies acknowledgments in a regularly published magazine does not come into play.",
+      "followups": [
+        "What if Panda's banners listed its products without praise?",
+        "Would an ad in the museum's monthly magazine qualify?",
+        "Can the museum name Panda as the exclusive sponsor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00485.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between a **qualified sponsorship payment**, which is excluded from unrelated business income, and advertising, which is not (§513(i)).\n\nA sponsor that is only thanked receives no substantial return benefit, so its payment is excluded. Once the organization promotes the sponsor's products, the sponsor is buying advertising, and the payment is no longer a qualified sponsorship payment. The line depends on what the message says, not on how large or prominent it is.\n\n| Acknowledgment (excluded) | Advertising |\n|---|---|\n| Name, logo, and slogans without qualitative or comparative claims | Qualitative or comparative language, such as \"the best\" |\n| Locations, telephone numbers, and web addresses | Prices, discounts, coupons, or other indications of savings or value |\n| A value-neutral list or display of products | An endorsement or an invitation to buy |\n| Naming the exclusive sponsor of the event | Agreeing the sponsor will be the exclusive provider of its kind of product |\n\nTwo other limits apply whatever the message: a payment for an acknowledgment in a regularly scheduled periodical never qualifies, and neither does a payment that depends on attendance, ratings, or other measures of public exposure.\n\nPolar Bank's \"best bank\" claim is comparative, Grizzly Coffee's 20% off is a discount, and Kodiak Air's payment rises with attendance. Only Panda Foods' name, logo, and website are pure acknowledgment, so its payment is the qualified sponsorship payment. See [Sponsorship or Advertising](/tcp/entity-tax-compliance/tax-exempt-organizations#sponsorship-or-advertising).",
+      "followups": [
+        "How much of an advertiser's payment can still qualify?",
+        "Would a slogan with no claims still be acknowledgment?",
+        "How is the advertising income tested for unrelated business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00485.mcq-explain-choices": 2,
+    "MCQ-TCP-00485.mcq-concept": 2,
+    "MCQ-TCP-00485.mcq-remember": 1
+  }
+}

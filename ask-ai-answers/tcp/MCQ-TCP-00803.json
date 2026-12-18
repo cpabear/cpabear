@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00803",
+  "hash": "ad00de6db836",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00803.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450. The $10,000 de minimis exception does not apply, because Casey used the loan to buy dividend-paying stock. The forgone interest at the short-term AFR is $450, and Casey's $1,500 of net investment income is more than that, so the cap does not reduce it.\n\n**$0.** This applies the $10,000 de minimis exception for gift loans between individuals. That exception does not cover a loan used to buy or carry income-producing assets, and dividend-paying stock is one.\n\n**$450.** This is the answer: $9,000 × 5% = $450. The loan is not over $100,000, so imputed interest is limited to Casey's net investment income, $1,500, which is over $1,000. The $450 is below that cap, so all of it is imputed.\n\n**$540.** This uses the 6% mid-term rate: $9,000 × 6%. A demand loan uses the short-term AFR.\n\n**$1,500.** This imputes Casey's net investment income. That figure is only a ceiling on the imputed interest. The amount imputed is the forgone interest, $450, because it is lower.",
+      "followups": [
+        "What if Casey had used the $9,000 for rent?",
+        "What if Casey's net investment income were $800?",
+        "Does Morgan make a gift to Casey here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00803.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the two de minimis rules for gift loans fit together, and the exception that switches off the first one.\n\nIn plain English, a small loan between family members is usually ignored, but not when the money goes into investments. Then the borrower is earning income with money the lender could have invested himself, which is the shifting of income these rules aim at.\n\nThe rules for gift loans between individuals:\n\n1. **$10,000 or less:** no imputed interest, unless the loan is used to buy or carry income-producing assets.\n2. **$100,000 or less:** imputed interest is limited to the borrower's net investment income, and is treated as $0 if that income is $1,000 or less.\n\n| Test | Result |\n|---|---|\n| $10,000 exception | Does not apply: the loan bought dividend-paying stock |\n| Forgone interest, $9,000 × 5% | $450 |\n| Investment income cap | $1,500, over $1,000, so the cap is $1,500 |\n| Imputed interest, the lesser of $450 or $1,500 | $450 |\n\nMorgan is treated as giving Casey $450, which Casey pays back as interest, so Morgan reports $450 of interest income. See [De Minimis Exceptions](/tcp/property-transactions/related-party-transactions#de-minimis-exceptions).",
+      "followups": [
+        "Can Casey deduct the $450 as investment interest?",
+        "What if the loan were $12,000 for living expenses?",
+        "Does the $10,000 rule work the same for employee loans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00803.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loan.** A $9,000 interest-free demand loan from a father to his son: a gift loan between individuals.\n2. **Test the $10,000 exception.** The loan is under $10,000, but Casey used it to buy dividend-paying stock, an income-producing asset, so the exception does not apply.\n3. **Pick the rate.** Demand loan: short-term AFR, 5%.\n4. **Compute the forgone interest.** $9,000 × 5% = $450.\n5. **Apply the $100,000 cap.** Imputed interest is limited to net investment income. Casey's is $1,500, over $1,000, so the cap is $1,500.\n6. **Take the lesser.** The lesser of $450 or $1,500 is $450.\n\nAnswer: $450.\n\nRead the cap as a ceiling, never as the answer. Compute the forgone interest first, then compare it with net investment income.",
+      "followups": [
+        "What if Casey's net investment income were $300?",
+        "What if the loan were $11,000 and spent on a car?",
+        "How much is Morgan's deemed gift to Casey?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00803.mcq-explain-choices": 1,
+    "MCQ-TCP-00803.mcq-concept": 1,
+    "MCQ-TCP-00803.mcq-steps": 1
+  }
+}

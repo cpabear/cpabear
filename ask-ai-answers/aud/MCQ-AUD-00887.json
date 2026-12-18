@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00887",
+  "hash": "4afde90cb317",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00887.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is March 6, Year 2. The report is dated no earlier than the date on which the auditor has obtained sufficient appropriate evidence for the opinion, and under AICPA standards that evidence includes three things: the audit documentation has been reviewed, all the statements, including the notes, have been prepared, and management has asserted that it takes responsibility for them. The last of the three is met on March 6.\n\n**February 20, Year 2.** The end of fieldwork was the report date under older standards. Today the date waits for all the evidence the opinion needs, and on February 20 the documentation review and management's assertion were still to come.\n\n**March 2, Year 2.** By this date the engagement partner has reviewed the documentation, and the statements and notes are in final draft. But management has not yet asserted that it takes responsibility for them, and that assertion is part of the evidence the date requires.\n\n**March 6, Year 2.** This is the answer. Management approves the final statements and asserts in writing that it takes responsibility for them, the last condition to be met. From that day the auditor has sufficient appropriate evidence, so March 6 is the earliest date the report can carry.\n\n**March 15, Year 2.** This is the delivery date. The report date marks when the auditor had sufficient appropriate evidence, not when the report reaches its readers. Dating the report March 15 would also stretch the auditor's responsibility for subsequent events from March 6 to March 15 for no reason.\n\nThe date matters because it ends the auditor's responsibility for searching out subsequent events.",
+      "followups": [
+        "What if management signed its assertion on March 10?",
+        "Why does the report date end the subsequent events search?",
+        "What happens if a major event occurs after March 6?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00887.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor's report is dated. The idea: the date tells readers how far the auditor's work reaches, so it should be the day the auditor actually had everything needed to support the opinion.\n\nThe rule under AU-C 700 is that the report is dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence for the opinion. That evidence includes evidence that:\n\n1. The audit documentation has been reviewed.\n2. All the statements, including the disclosures, have been prepared.\n3. Management has asserted that it takes responsibility for them.\n\nThe report date is neither the end of fieldwork nor the delivery date. It matters because it marks the end of the auditor's responsibility for searching out subsequent events.\n\nApplied to Bear's timeline:\n\n| Date | Event | All three conditions met? |\n|---|---|---|\n| February 20 | Fieldwork substantially complete | No |\n| March 2 | Documentation reviewed; statements and notes in final draft | No: management has not asserted responsibility |\n| March 6 | Management approves the statements and asserts responsibility in writing | Yes |\n| March 15 | Report delivered to the board | Already met; delivery does not set the date |\n\nThe last condition is met on March 6, so that is the earliest date the report can carry. See [Dating the Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#dating-the-report).",
+      "followups": [
+        "Why isn't the end of fieldwork the report date anymore?",
+        "Can the auditor date the report later than March 6?",
+        "When can the auditor dual date the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00887.mcq-explain-choices": 1,
+    "MCQ-AUD-00887.mcq-concept": 1,
+    "MCQ-AUD-00887.mcq-remember": 1
+  }
+}

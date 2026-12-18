@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00785",
+  "hash": "e2dc294073c5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00785.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $950,000. The revenue test compares each segment's revenue, including intersegment sales, with 10% of the combined revenue of all operating segments, also including intersegment sales: 10% × ($8,000,000 + $1,500,000) = $950,000.\n\n**$800,000.** This is 10% × $8,000,000, which leaves out intersegment sales. The test counts them on both sides: in each segment's revenue and in the combined base.\n\n**$820,000.** This is 10% × $8,200,000, consolidated revenue. Consolidated revenue is the wrong base twice over: it excludes the $1,500,000 of intersegment sales and includes the headquarters' $200,000. The base is the combined revenue of the operating segments.\n\n**$950,000.** This is the answer. Combined segment revenue is $8,000,000 external plus $1,500,000 intersegment, or $9,500,000, and 10% of it is $950,000.\n\n**$970,000.** This is 10% × ($9,500,000 + $200,000), which adds the headquarters' rental revenue to the base. Headquarters is not an operating segment, so its revenue is not part of combined segment revenue.\n\nThe headquarters' $200,000 belongs in neither segment total. It is a reconciling item between segment revenue and consolidated revenue.",
+      "followups": [
+        "Why does consolidated revenue exclude intersegment sales?",
+        "Where does the headquarters' rental revenue appear in the note?",
+        "Which test uses consolidated revenue as its base?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00785.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the base for the 10% revenue test.\n\nThe idea: the revenue test asks whether a segment is big relative to the other segments, using the same revenue figures the CODM sees. Internally, a segment's sales to other segments are real revenue to that segment, so the test counts them, and to keep the comparison consistent, it counts them in the base too.\n\nThe rule: an operating segment is reportable if its revenue, including intersegment sales, is at least 10% of the combined revenue, external and intersegment, of all operating segments. Only operating segments are in the base. Headquarters, which is not an operating segment, stays out.\n\n| Revenue | In the 10% revenue test base? | In consolidated revenue? |\n|---|---|---|\n| Segments' external sales, $8,000,000 | Yes | Yes |\n| Intersegment sales, $1,500,000 | Yes | No |\n| Headquarters' rental revenue, $200,000 | No | Yes |\n| Total | $9,500,000 | $8,200,000 |\n\nSo consolidated revenue, $8,200,000, is not the base: it drops the intersegment sales and adds revenue from outside the segments. Consolidated revenue is the base for the separate 75% test, which compares the reportable segments' external revenue with it.\n\nThe combined revenue of Bear's six operating segments is $9,500,000, and 10% of it is $950,000. That is why the answer is $950,000. See [The Quantitative Tests](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-quantitative-tests).",
+      "followups": [
+        "What are the other two 10% tests?",
+        "Does a segment selling only to other segments qualify?",
+        "How is headquarters revenue shown in the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00785.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the base.** The revenue test uses the combined revenue of all operating segments, including intersegment sales.\n2. **Add the segments' revenue.** $8,000,000 external + $1,500,000 intersegment = $9,500,000.\n3. **Leave out headquarters.** Headquarters is not an operating segment, so its $200,000 of rental revenue is not in the base.\n4. **Ignore consolidated revenue.** The $8,200,000 belongs to the 75% test, not this one.\n5. **Take 10%.** 10% × $9,500,000 = $950,000.\n\nThe answer is $950,000. Each segment's own revenue, including its intersegment sales, is compared with that amount.\n\nOn the exam, match the two sides of the test: if a segment's revenue includes intersegment sales, the base must too.",
+      "followups": [
+        "What if intersegment sales were $2,000,000 instead?",
+        "Would a segment with $900,000 external and $100,000 intersegment revenue qualify?",
+        "What is the 75% test's threshold for Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00785.mcq-explain-choices": 1,
+    "MCQ-BAR-00785.mcq-concept": 1,
+    "MCQ-BAR-00785.mcq-steps": 1
+  }
+}

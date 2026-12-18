@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00967",
+  "hash": "48929b86e4b5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00967.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,500. Correct the records and the count before calling anything shrinkage. The December 31 shipment was sold FOB shipping point, so it belongs in Year 2, and the records still carry its cost only because the invoice was recorded late. The supplier's consigned goods come out of the count.\n\n**$1,500.** This removes the $10,000 selling price from the records instead of the $6,000 cost: $250,000 - $10,000 = $240,000, and $240,000 - $238,500 = $1,500. The perpetual records carry goods at cost, so recording the sale relieves inventory by $6,000.\n\n**$2,500.** This corrects the records but leaves the supplier's consigned goods in the count: $244,000 - $241,500 = $2,500. Kodiak does not own the $3,000 of consigned goods, so they come out before the count is compared with the records.\n\n**$5,500.** This is the answer. The corrected records are $250,000 - $6,000 = $244,000, the goods Kodiak owns are $241,500 - $3,000 = $238,500, and the residual is $244,000 - $238,500 = $5,500.\n\n**$11,500.** This treats the goods shipped on December 31 as missing: $250,000 - $238,500. They were sold, and control passed at shipment; they are not shrinkage.\n\nKodiak records the sale in Year 2, then the shrinkage:\n\n```journal\nDec 31, Year 2\nDr. Accounts receivable[a] 10,000\nDr. Cost of goods sold[x] 6,000\nCr. Sales revenue[r] 10,000\nCr. Inventory[a] 6,000\n```\n\n```journal\nDec 31, Year 2\nDr. Cost of goods sold[x] 5,500\nCr. Inventory[a] 5,500\n```",
+      "followups": [
+        "What if the goods had been shipped FOB destination?",
+        "How does the late sale affect Year 2 revenue?",
+        "Why are the consigned goods removed from the count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00967.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines sales cutoff with the chapter's method for isolating shrinkage: adjust the count to the goods the company owns, correct the records for their own errors, and only then call the residual shrinkage.\n\n**Sales cutoff.** Under FOB shipping point terms, control passes to the customer when the goods ship. Kodiak shipped on December 31, so the sale, and the transfer of the goods out of inventory, belong in Year 2. Kodiak relieves inventory when it records the invoice, and it recorded the invoice on January 4, so the perpetual records still carry the goods' $6,000 cost at year-end. That is an error in the records, and recording the sale in Year 2 fixes it.\n\n**The count.** The count correctly left out the shipped goods, which had left the building and were no longer Kodiak's. But it included $3,000 of goods held for a supplier, which Kodiak does not own, so they come out.\n\n| Perpetual records | | Physical count | |\n|---|---:|---|---:|\n| Balance | $250,000 | As counted | $241,500 |\n| Less: goods sold December 31, at cost | (6,000) | Less: supplier's consigned goods | (3,000) |\n| **Corrected** | **$244,000** | **Owned** | **$238,500** |\n\nThe residual, $5,500, is shrinkage, charged to cost of goods sold. The records carry goods at cost, so the sale relieves $6,000 of inventory, not the $10,000 selling price. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-2).",
+      "followups": [
+        "How would a purchase cutoff error compare with this one?",
+        "How does recording the sale change Year 2 gross profit?",
+        "Why isn't the late invoice a Year 3 sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00967.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether the shipment is a Year 2 sale.** FOB shipping point, shipped December 31: control passed at shipment, so yes.\n2. **Correct the records.** Recording the sale relieves inventory at cost: $250,000 - $6,000 = $244,000.\n3. **Check the count for the shipped goods.** They were excluded, which is right; no change.\n4. **Adjust the count for goods Kodiak does not own.** Remove the supplier's consigned goods: $241,500 - $3,000 = $238,500.\n5. **Take the residual.** $244,000 - $238,500 = $5,500 of shrinkage.\n\nThe answer is $5,500.\n\nOn the exam, a sale recorded late leaves its goods in the records but not in the warehouse. Fix the records at cost, not at the selling price, before you compare them with the count.",
+      "followups": [
+        "What if the goods were shipped January 2 instead?",
+        "What entry records the Year 2 sale?",
+        "How would goods out on consignment change the count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00967.mcq-explain-choices": 1,
+    "MCQ-FAR-00967.mcq-concept": 1,
+    "MCQ-FAR-00967.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00476",
+  "hash": "28ff8b97b4b9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00476.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is implementing a cloud payroll service it subscribes to. ASC 350-40 covers software developed or obtained solely to meet the entity's internal needs, with no substantive plan to market it, and it also covers the implementation costs of a cloud computing arrangement. The other three projects are all software to be marketed, so they follow ASC 985-20.\n\n**Coding a scheduling product to sell to dental offices.** Software developed to be sold is the core of ASC 985-20. Grizzly expenses the costs as research and development until the product reaches technological feasibility, rather than capitalizing them from the funding commitment as it would for internal-use software.\n\n**Building an internal ERP system it has a substantive plan to market.** The word \"internal\" does not decide the scope; the plan does. Internal-use software is software with no substantive plan to market it externally. Once such a plan exists while the software is being built, the project falls under ASC 985-20.\n\n**Developing a working model of an app it will lease to clients.** Leasing software to clients is a way of marketing it, so ASC 985-20 applies. The working model points the same way: under ASC 985-20, a tested working model is how a company without a detailed program design reaches technological feasibility.\n\n**Implementing a cloud payroll service it subscribes to.** This is the answer. Grizzly is the customer of a hosted service, using it to run its own payroll, with no plan to sell it. The implementation costs of a cloud computing arrangement follow ASC 350-40, the same guidance as software developed or obtained solely for internal needs.",
+      "followups": [
+        "What if the plan to market came after development?",
+        "Does a hosted subscription service follow ASC 985-20?",
+        "When does capitalization start under ASC 350-40?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00476.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the scope line between the two software models. The deciding question is purpose: is the software for the company's own operations, or is it to be sold, leased, or otherwise marketed?\n\nASC 350-40 applies when software is developed or obtained solely to meet the entity's internal needs and there is no substantive plan to market it externally. It also covers software bought from a vendor and the implementation costs of a cloud computing arrangement. ASC 985-20 applies to software a company develops (or buys and modifies) with the intent to sell, lease, or otherwise market it, and it takes over an internal project once a substantive plan to market it exists.\n\n| Project | Purpose | Guidance |\n|---|---|---|\n| Scheduling product for dental offices | Sell | ASC 985-20 |\n| ERP system with a substantive plan to market | Market | ASC 985-20 |\n| App to lease to clients | Lease | ASC 985-20 |\n| Implementing a subscribed cloud payroll service | Run Grizzly's own payroll | ASC 350-40 |\n\nThe choice matters because the two models start capitalizing at different points: ASC 350-40 once the preliminary project stage is complete and management commits to funding, ASC 985-20 only after technological feasibility. Only the cloud payroll implementation serves Grizzly's internal needs with no plan to market, so it is the project that follows the internal-use guidance. See [Scope](/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope).",
+      "followups": [
+        "Why does the timing of a marketing plan matter?",
+        "Is software bought from a vendor internal-use software?",
+        "How is technological feasibility established for software to sell?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00476.mcq-explain-choices": 1,
+    "MCQ-BAR-00476.mcq-concept": 1,
+    "MCQ-BAR-00476.mcq-remember": 1
+  }
+}

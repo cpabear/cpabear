@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00893",
+  "hash": "f94c1cb14b95",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00893.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,700,000. GASB 18 recomputes the cumulative liability each year at estimated total current cost, undiscounted, and expenses the increase: 35% × $22,000,000 = $7,700,000, less the $4,000,000 already recognized.\n\n**$900,000.** This applies the 35% to the present value: 35% × $14,000,000 = $4,900,000, less $4,000,000 = $900,000. The liability is measured at estimated total current cost, what it would cost to buy the equipment, facilities, and services at today's prices, and that estimate is not discounted. The $14,000,000 present value is there to distract.\n\n**$3,300,000.** This applies only Year 2's share of capacity to the revised estimate: 750,000 / 5,000,000 = 15%, and 15% × $22,000,000 = $3,300,000. It misses the catch-up for Year 1. The formula recomputes the cumulative amount, so the $2,000,000 increase in the estimate also applies to the 20% of capacity used in Year 1: 20% × $2,000,000 = $400,000. $3,300,000 + $400,000 = $3,700,000.\n\n**$3,700,000.** This is the answer. Cumulative use is 1,000,000 + 750,000 = 1,750,000 cubic yards, or 35% of the 5,000,000 capacity. The liability at the end of Year 2 is 35% × $22,000,000 = $7,700,000, and the Year 2 expense is $7,700,000 - $4,000,000 = $3,700,000.\n\n**$7,700,000.** This is the total liability at the end of Year 2, not the expense for the year. The $4,000,000 recognized in Year 1 is already in the liability, so only the increase is Year 2 expense.\n\n```journal\nDec 31, Year 2\nDr. Landfill Closure and Postclosure Care Expense[x] 3,700,000\nCr. Landfill Closure and Postclosure Care Liability[l] 3,700,000\n```",
+      "followups": [
+        "What if the estimate had dropped to $18,000,000?",
+        "How would a governmental fund report this landfill?",
+        "Why isn't the estimate discounted to present value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00893.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an enterprise fund recognizes landfill closure and postclosure care costs under GASB 18.\n\nThe idea: a landfill must be capped when it is full and then monitored for years, often 30. Those costs are paid long after the tipping fees that should cover them are collected. Accrual accounting matches the cost to the years the landfill is used, so the fund builds up a liability as capacity is consumed rather than waiting until it pays.\n\nThe rule: each year the fund estimates the **total current cost** of closure and postclosure care, what it would cost at today's prices, updated for inflation and changes in plans, technology, or regulations, and **not discounted**. Then:\n\n$$\\text{Expense} = \\frac{\\text{Total current cost} \\times \\text{Cumulative capacity used}}{\\text{Total capacity}} - \\text{Amount previously recognized}$$\n\nBecause the formula recomputes the cumulative amount, a change in the estimate is absorbed in full in the year it is made.\n\nFor Grizzly County at the end of Year 2:\n\n| | Amount |\n|---|--:|\n| Cumulative capacity used: 1,750,000 / 5,000,000 | 35% |\n| Required liability: 35% × $22,000,000 | $7,700,000 |\n| Less: recognized through Year 1 | (4,000,000) |\n| Year 2 expense | $3,700,000 |\n\nThe $14,000,000 present value plays no part, because the measure is current cost. See [Landfill Closure and Postclosure Care Costs](/bar/governmental-financial-statements/proprietary-funds-financial-statements#landfill-closure-and-postclosure-care-costs).",
+      "followups": [
+        "How much of the $3,700,000 comes from the revised estimate?",
+        "What liability remains to be recognized after Year 2?",
+        "Why does the fund recognize the cost before paying it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00893.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find cumulative capacity used.** 1,000,000 + 750,000 = 1,750,000 cubic yards. 1,750,000 / 5,000,000 = 35%.\n2. **Pick the right estimate.** Use the revised estimated total current cost, $22,000,000. Ignore the $14,000,000 present value; GASB 18 does not discount.\n3. **Compute the required liability.** 35% × $22,000,000 = $7,700,000.\n4. **Subtract what was already recognized.** $7,700,000 - $4,000,000 = $3,700,000.\n5. **Check by parts.** Year 2's own use: 15% × $22,000,000 = $3,300,000. Catch-up on Year 1's 20% for the higher estimate: 20% × ($22,000,000 - $20,000,000) = $400,000. $3,300,000 + $400,000 = $3,700,000.\n\nThe answer is $3,700,000.\n\nOn the exam, always work cumulatively: liability to date, less the amount already booked. Working only with the current year's capacity misses the catch-up whenever the estimate changes.",
+      "followups": [
+        "What journal entry records the Year 2 expense?",
+        "What if no capacity were used in Year 2?",
+        "How was the $4,000,000 at the end of Year 1 computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00893.mcq-explain-choices": 1,
+    "MCQ-BAR-00893.mcq-concept": 1,
+    "MCQ-BAR-00893.mcq-steps": 1
+  }
+}

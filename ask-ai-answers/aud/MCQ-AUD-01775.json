@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01775",
+  "hash": "ce8fe29baf25",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01775.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the firm's views on the significant unusual transaction. Significant unusual transactions are on both lists: AU-C 260 covers them for nonissuers, and AS 1301 for issuers.\n\n**The company's critical accounting policies and practices.** This is one of the items AS 1301 adds for issuers, along with critical accounting estimates. AU-C 260 has the auditor give its views on the qualitative aspects of the entity's significant accounting practices, but it has no requirement to communicate critical accounting policies and practices.\n\n**Its views on the significant unusual transaction.** This is the answer. Under AU-C 260, the auditor's views on the qualitative aspects of the entity's accounting practices include significant unusual transactions. AS 1301 requires the same for issuers, so both committees hear about their company's transaction.\n\n**A draft of the auditor's report and its critical audit matters.** Providing a draft of the report, including the critical audit matters, and discussing it with the audit committee is an AS 1301 requirement. Critical audit matters are a PCAOB requirement, and AU-C 260 has no draft report requirement.\n\n**A written affirmation that the firm is independent.** This comes from PCAOB Rule 3526, which applies to auditors of issuers. AU-C 260 has no comparable written independence communication, though a nonissuer's auditor may discuss independence matters with those charged with governance.\n\n| Item | Grizzly (issuer) | Panda (nonissuer) |\n|---|---|---|\n| Significant unusual transactions | Yes | Yes |\n| Critical accounting policies and practices | Yes | No |\n| Draft report with critical audit matters | Yes | No |\n| Written affirmation of independence | Yes | No |",
+      "followups": [
+        "What other issuer communications are also required for nonissuers?",
+        "What does AS 1301 require about related party transactions?",
+        "Must Panda's auditor discuss independence with the committee at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01775.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which communications nonissuer and issuer audits share, and which AS 1301 adds for issuers.\n\nThe idea: both sets of standards give those charged with governance the auditor's significant findings, so their core is the same. The PCAOB, which sets standards for audits of public companies, adds items that fit their reporting, such as critical audit matters in the auditor's report.\n\nThe rule: AS 1301 requires, among other items, communication of the company's critical accounting policies and practices and critical accounting estimates, the auditor's evaluation of the company's related party transactions, and a draft of the auditor's report, including the critical audit matters, which the auditor provides to the audit committee and discusses. Some items on the issuer list are not extra, because AU-C 260 requires them too:\n\n- Significant unusual transactions\n- Difficult or contentious matters on which the auditor consulted outside the engagement team\n- Management's consultations with other accountants\n\nApplied here: both companies entered into a significant unusual transaction, so both audit committees hear the firm's views on it. Only Grizzly's committee receives the communication of critical accounting policies and practices and a draft report with its two critical audit matters, and only Grizzly's gets the written independence affirmation, which comes from PCAOB Rule 3526.\n\nSee [Additional Communications for Issuers](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#additional-communications-for-issuers) and [Significant Findings from the Audit](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#significant-findings-from-the-audit).",
+      "followups": [
+        "Why does the auditor discuss the draft report with the committee?",
+        "How are alternative accounting treatments communicated for issuers?",
+        "Does Panda's committee hear about consultations with other accountants?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01775.mcq-explain-choices": 1,
+    "MCQ-AUD-01775.mcq-concept": 1
+  }
+}

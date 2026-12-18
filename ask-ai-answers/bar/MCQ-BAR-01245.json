@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01245",
+  "hash": "04d82155a492",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01245.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 25.0%. Vertical analysis expresses every line of a statement as a percentage of one base in the same period, and the base of a common-size balance sheet is total assets.\n\n**7.5%.** This divides inventory of $180,000 by net revenue of $2,400,000. Net revenue is the base of a common-size income statement. Dividing a balance sheet amount by an income statement base does not give a common-size percentage.\n\n**20.0%.** This is the change in inventory from Year 1 to Year 2, $30,000 ÷ $150,000. That is horizontal analysis, which compares the same item across periods. Vertical analysis compares the items within one period.\n\n**25.0%.** This is the answer: $180,000 ÷ $720,000 of total assets = 25.0%.\n\n**40.0%.** This divides inventory by total current assets of $450,000. A common-size balance sheet uses one base for every line, so current assets themselves appear as a percentage of total assets (62.5%), and so does inventory.\n\n| Figure | Base | Inventory as a percentage |\n|---|---|---:|\n| Common-size balance sheet | Total assets, $720,000 | 25.0% |\n| Share of current assets | Current assets, $450,000 | 40.0% |\n| Against revenue | Net revenue, $2,400,000 | 7.5% |\n\nOnly the first is the common-size figure. The others answer different questions, and the Year 1 inventory balance belongs to horizontal analysis.",
+      "followups": [
+        "What base does a common-size income statement use?",
+        "How would I compare Polar with a larger competitor?",
+        "What percentage of total assets are current assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01245.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests vertical analysis, also called common-size statements. Instead of comparing one item across years, you compare every item with a base in the same statement and period. The result shows the statement's composition: how much of the assets is inventory, or how much of revenue goes to cost of goods sold.\n\nThe rule is: common-size percentage = line item ÷ base amount × 100. On the income statement the base is net revenue. On the balance sheet the base is total assets. Every line, including subtotals such as total current assets, uses the same base, so the percentages add up the way the amounts do.\n\nFor Polar, inventory of $180,000 ÷ total assets of $720,000 = 25.0%. Total current assets are 62.5% of total assets, and inventory's 25.0% is part of that. Net revenue and the Year 1 inventory balance are not needed: one is the income statement's base, and the other belongs to horizontal analysis.\n\nBecause each line is a percentage, common-size statements let an analyst compare companies of different sizes, or compare a company with its industry average. If competitors hold inventory equal to 15% of total assets, Polar's 25% would prompt questions about slow-moving stock or a different way of doing business.\n\nThe chapter's example is in [Vertical Analysis (Common-Size Statements)](/bar/business-analysis-historical/financial-statement-analysis#vertical-analysis-common-size-statements).",
+      "followups": [
+        "Why can common-size figures compare companies of different sizes?",
+        "What might a rising inventory percentage suggest?",
+        "Can horizontal and vertical analysis be used together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01245.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the base.** The question asks about a common-size balance sheet, so the base is total assets, $720,000.\n2. **Take the line item at the same date.** Inventory at December 31, Year 2, is $180,000.\n3. **Divide.** $180,000 ÷ $720,000 = 0.25.\n4. **Express it as a percentage.** 0.25 × 100 = 25.0%.\n5. **Set aside what is not needed.** Net revenue is the income statement's base, and the Year 1 inventory belongs to horizontal analysis.\n\nThe answer is 25.0%. On the exam, name the statement first: a balance sheet means total assets, and an income statement means net revenue.",
+      "followups": [
+        "What share of total assets is noncurrent?",
+        "How much did inventory grow from Year 1 to Year 2?",
+        "What would inventory be as a share of current assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01245.mcq-explain-choices": 1,
+    "MCQ-BAR-01245.mcq-concept": 1,
+    "MCQ-BAR-01245.mcq-steps": 1
+  }
+}

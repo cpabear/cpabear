@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01086",
+  "hash": "a4cd8a1f0d95",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01086.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,017,000. Current assets are cash and the assets a company expects to collect or use up within a year, and receivables count at their net amount.\n\n**$992,000.** This leaves out the $25,000 of prepaid expenses. Prepaid expenses will not be turned into cash, but they will be used up in operations within the year, so they are current assets. Bear's balance sheet lists its prepaid expenses with its current assets for the same reason.\n\n**$1,017,000.** This is the answer: cash of $210,000, accounts receivable of $322,000 net of the allowance ($340,000 - $18,000), inventories of $460,000, and prepaid expenses of $25,000.\n\n**$1,035,000.** This reports accounts receivable at its gross $340,000. The allowance for credit losses is a contra account, so the balance sheet shows receivables net, with the allowance in the caption, as Bear does.\n\n**$1,167,000.** This adds the $150,000 of available-for-sale debt securities. Grizzly holds them as a long-term investment and does not expect to sell them in the coming year, so they are noncurrent, like Bear's.\n\n| Item | Current? | Amount |\n|---|---|---:|\n| Cash | Yes | $210,000 |\n| Accounts receivable, net | Yes | 322,000 |\n| Inventories | Yes | 460,000 |\n| Prepaid expenses | Yes | 25,000 |\n| AFS securities held long-term | No | - |\n| Patent | No | - |\n\nThe patent's amount and the securities' amortized cost are not needed for the total.",
+      "followups": [
+        "When would the AFS securities be current assets?",
+        "Why is the allowance shown in the receivables caption?",
+        "How is the current portion of long-term debt classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01086.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a classified balance sheet sorts assets. Readers want to know which resources a company will have in cash, or will use up, within the next year, so the balance sheet groups those assets together and gives them a subtotal.\n\nThe rule: current assets are cash and assets expected to be turned into cash, sold, or used up within one year of the balance sheet date (or the operating cycle, if longer). They include receivables, inventories, and prepaid expenses. Receivables are reported net of the allowance for credit losses. Investments the company intends to hold beyond the next year are noncurrent, even when they could be sold quickly, and intangible assets such as patents are noncurrent.\n\nApplied to Grizzly:\n\n- Cash, $210,000, is current.\n- Accounts receivable are current at $340,000 - $18,000 = $322,000.\n- Inventories, $460,000, and prepaid expenses, $25,000, are current.\n- The available-for-sale securities are held as a long-term investment, so they are noncurrent, as Bear's are.\n- The patent is noncurrent.\n\nTotal current assets are $1,017,000. Bear's balance sheet in [Balance Sheets](/far/financial-statement-presentation/sample-financial-statements#balance-sheets) shows the same layout, with the allowance and the securities' amortized cost in their captions.",
+      "followups": [
+        "What does an operating cycle longer than a year change?",
+        "How does Bear show its securities' amortized cost?",
+        "Why does Bear subtract treasury stock within equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01086.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the current assets.** Cash, accounts receivable, inventories, and prepaid expenses will be collected or used up within the year.\n2. **Net the receivables.** $340,000 - $18,000 allowance = $322,000.\n3. **Exclude the noncurrent items.** The AFS securities are held as a long-term investment, and the patent is an intangible asset. Both are noncurrent.\n4. **Ignore the caption details.** The securities' $142,000 amortized cost appears in their caption and changes no total.\n5. **Add.** $210,000 + $322,000 + $460,000 + $25,000 = $1,017,000.\n\nTotal current assets are $1,017,000. On the exam, read each caption for intent and contra accounts before you add: words like \"held long-term\" and \"allowance\" change the total.",
+      "followups": [
+        "What if Grizzly planned to sell the securities next year?",
+        "Do prepaid expenses ever count as noncurrent?",
+        "How would working capital use this total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01086.mcq-explain-choices": 1,
+    "MCQ-FAR-01086.mcq-concept": 1,
+    "MCQ-FAR-01086.mcq-steps": 1
+  }
+}

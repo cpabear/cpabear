@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00537",
+  "hash": "e764e31391dc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00537.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500,000; yes. The expectation has to follow the headcount through the year, and the difference is compared with the threshold the auditor set for the procedure.\n\n**$7,200,000; yes.** This uses 120 employees for all 12 months: 120 × $5,000 × 12 = $7,200,000. Headcount rose to 130 on July 1, so the second half of the year needs the higher count.\n\n**$7,500,000; no.** The expectation is right, but the conclusion compares the $140,000 difference with $200,000 of performance materiality. Performance materiality informs the threshold; it is not the figure the difference is compared with. The auditor set $100,000 for differences accepted without further investigation, and $140,000 exceeds it.\n\n**$7,500,000; yes.** This is the answer. The first half is 120 × $5,000 × 6 = $3,600,000, and the second half is 130 × $5,000 × 6 = $3,900,000, for a total of $7,500,000. Recorded wages of $7,640,000 exceed it by $140,000, more than the $100,000 threshold.\n\n**$7,800,000; yes.** This uses 130 employees for all 12 months: 130 × $5,000 × 12 = $7,800,000. Grizzly had only 120 employees from January through June.\n\nInvestigating means the auditor asks management for an explanation, corroborates it with evidence, and performs other procedures if it cannot be corroborated. A difference that stays unexplained is treated as a potential misstatement.",
+      "followups": [
+        "What evidence could explain the extra $140,000 in wages?",
+        "How does assessed risk affect the threshold?",
+        "What if the pay rate had changed on July 1 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00537.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two steps of a substantive analytical procedure: developing the expectation and comparing it with a threshold.\n\n**The expectation.** A reasonableness test builds an independent estimate from operating data, here headcount times average pay. It gives moderate to high precision when the data are reliable, and Grizzly's are: headcount from a tested payroll system and pay fixed by the union contract. Because headcount changed mid-year, the estimate is built in two pieces rather than from one annual average.\n\n| Period | Employees | Pay per month | Months | Wages |\n|---|---:|---:|---:|---:|\n| January to June | 120 | $5,000 | 6 | $3,600,000 |\n| July to December | 130 | $5,000 | 6 | $3,900,000 |\n| Expectation | | | | $7,500,000 |\n\n**The threshold.** Before comparing, the auditor decides how large a difference it can accept without further investigation. That threshold is based on materiality, usually performance materiality, and on the assurance wanted from the procedure, so it can be smaller than performance materiality, as it is here. Once set, the threshold is the yardstick.\n\nRecorded wages of $7,640,000 exceed the expectation by $140,000. That is under the $200,000 performance materiality but over the $100,000 threshold, and the threshold is what counts. So the auditor investigates: inquiry, corroboration, and other procedures if needed.\n\nThe answer is $7,500,000; yes. See [Step 4: Set the Threshold and Compare](/aud/audit-evidence-and-procedures/analytical-procedures#step-4-set-the-threshold-and-compare).",
+      "followups": [
+        "How does the auditor choose a $100,000 threshold?",
+        "Would a regression give a more precise wage expectation?",
+        "What makes the payroll data reliable enough here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00537.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the year where the headcount changes.** 120 employees for January through June, 130 for July through December.\n2. **First half.** 120 × $5,000 × 6 = $3,600,000.\n3. **Second half.** 130 × $5,000 × 6 = $3,900,000.\n4. **Expectation.** $3,600,000 + $3,900,000 = $7,500,000.\n5. **Difference.** $7,640,000 - $7,500,000 = $140,000.\n6. **Compare with the threshold, not performance materiality.** $140,000 is more than the $100,000 threshold, so the auditor investigates.\n\nThe answer is $7,500,000; yes.\n\nOn the exam, when a driver such as headcount or a rate changes during the year, split the year at the change and compute each part on its own. Then find the number the stem calls the threshold for differences accepted without further investigation, and compare with that one.",
+      "followups": [
+        "What if headcount had changed on October 1 instead?",
+        "What does the auditor do after inquiring of management?",
+        "Would a $90,000 difference need any follow-up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00537.mcq-explain-choices": 1,
+    "MCQ-AUD-00537.mcq-concept": 1,
+    "MCQ-AUD-00537.mcq-steps": 1
+  }
+}

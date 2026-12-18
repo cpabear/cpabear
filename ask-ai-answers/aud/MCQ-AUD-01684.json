@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01684",
+  "hash": "0e0408aea8ac",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01684.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to disagree, because the representation cannot replace planned procedures. Written representations are necessary but not sufficient evidence: they support other audit evidence and never replace procedures the auditor would otherwise perform.\n\n**Agree, because representations are strong evidence.** This treats the CEO's and CFO's statement as if it were independent proof. A written representation comes from management itself, the party whose assertions are being audited. It puts management on record, but it cannot show that recorded sales actually occurred or were shipped on the stated terms. Vouching sales to shipping documents does that.\n\n**Agree, if the representation is limited to material sales.** Many representations may be limited to material matters once management and the auditor agree on what material means. That limit only defines the scope of what management states. It does not turn the representation into a substitute for testing, whatever its wording.\n\n**Disagree, because the representation cannot replace planned procedures.** This is the answer. The representation about side agreements is a sensible addition to the revenue work, since side agreements are hard to detect any other way, but the auditor still vouches the 60 items it planned.\n\n**Disagree, because representations must come from the sales staff.** The conclusion is right but the reason is wrong. Representations come from members of management with appropriate responsibilities for the financial statements and knowledge of the matters, normally the CEO and CFO. They may ask the sales staff before signing, but the sales staff do not sign. The problem with the senior's proposal is the cut in testing, not who signs.\n\nThe $48,000,000 of sales is background: the rule does not depend on the size of the account.",
+      "followups": [
+        "When are written representations most valuable as evidence?",
+        "What if a representation contradicts the sales testing?",
+        "Can a representation ever reduce the sample size needed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01684.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the role of written representations in an audit: what they are for, and what they cannot do.\n\nThe idea: near the end of the audit, management puts in writing what it has told the auditor throughout. That makes management formally accountable for its statements, but a statement by the people being audited is weak evidence on its own. So representations add to the auditor's evidence and never stand in for it.\n\nThe rule: written representations do two things. They confirm management's responsibilities for the financial statements, and they support other audit evidence about specific matters, especially matters within management's knowledge that are hard to verify any other way, such as intentions or side agreements. They are necessary but not sufficient evidence. They never replace procedures the auditor would otherwise perform, and a representation that conflicts with other evidence is a problem to investigate, not a tiebreaker in management's favor.\n\nApplied to Grizzly: a representation that all recorded sales are valid and that there are no side agreements is worth obtaining, because side agreements may leave no trace in the records the auditor tests. But the auditor planned to vouch 60 sales to shipping documents because that much testing was needed to address the risk. The representation does not change that need, so the sample stays at 60.\n\nSee [What Written Representations Are For](/aud/completing-the-audit-and-reporting/written-representations#what-written-representations-are-for).",
+      "followups": [
+        "Why is management's intent hard to verify without representations?",
+        "Which matters most need a written representation?",
+        "What happens if management refuses to sign the letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01684.mcq-explain-choices": 1,
+    "MCQ-AUD-01684.mcq-concept": 1
+  }
+}

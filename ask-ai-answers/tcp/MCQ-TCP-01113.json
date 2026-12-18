@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01113",
+  "hash": "c0e1b73b3081",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01113.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000 of dividend income and $30,000 of capital gain. For an S corporation with AE&P, a distribution comes out in four layers: AAA (tax-free up to basis), AE&P (dividend), remaining basis (tax-free), and capital gain.\n\n**$0; $60,000.** This treats Cub as if it had no AE&P: the whole $120,000 is a return of Morgan's $60,000 basis and then $60,000 of capital gain. Cub does have $30,000 of AE&P, and the layer that comes from it is a dividend.\n\n**$30,000; $0.** This gets the dividend right but applies Morgan's full $60,000 basis to the last $50,000. The $40,000 from AAA already reduced her basis to $20,000, so only $20,000 of the last $50,000 is a return of basis.\n\n**$30,000; $30,000.** This is the answer. The $40,000 from AAA is tax-free and reduces basis to $20,000. The next $30,000 is a dividend out of AE&P and does not reduce basis. Of the last $50,000, $20,000 recovers the remaining basis and $30,000 is capital gain.\n\n**$80,000; $0.** This treats everything after AAA as a dividend, the C corporation rule. The dividend layer stops at the $30,000 of AE&P; anything beyond it goes against basis and then becomes capital gain.\n\n| Layer | Amount | Tax result | Basis after |\n|---|---:|---|---:|\n| AAA | $40,000 | Tax-free | $20,000 |\n| AE&P | 30,000 | Dividend | 20,000 |\n| Remaining basis | 20,000 | Tax-free | 0 |\n| Excess | 30,000 | Capital gain | 0 |\n| Total | $120,000 | | |\n\nA §1368(e)(3) election would have put AE&P first, but because this distribution uses up both AAA and AE&P, the totals would come out the same.",
+      "followups": [
+        "Why doesn't the dividend reduce Morgan's stock basis?",
+        "What if Morgan's stock basis were $100,000?",
+        "How would the election change Cub's AAA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01113.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order in which an S corporation with accumulated E&P distributes cash. The idea: income taxed to the shareholders while the corporation was an S corporation (tracked in AAA) has already been taxed once, so it comes out tax-free. Earnings from the C corporation years (AE&P) have not been taxed to the shareholders, so they come out as dividends. The ordering rules decide which comes first.\n\nThe default order:\n\n1. **AAA**, tax-free to the extent of stock basis.\n2. **AE&P**, a taxable dividend that does not reduce basis.\n3. **Remaining stock basis**, a tax-free return of capital.\n4. **Anything left**, capital gain.\n\nUnder §1368(e)(3), the corporation can elect, with the consent of every shareholder who receives a distribution that year, to take AE&P first.\n\nApplied to Cub: the $120,000 distribution takes $40,000 from AAA (basis falls to $20,000), $30,000 from AE&P as a dividend, $20,000 from remaining basis, and the last $30,000 as capital gain. Morgan reports $30,000 of dividend income and $30,000 of capital gain, and Cub's AAA and AE&P are both gone.\n\nThe chapter explains the ordering and the election in [Distributions From AAA and AE&P](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributions-from-aaa-and-aep).",
+      "followups": [
+        "When is the AE&P-first election worth making?",
+        "What if Cub had no AE&P at all?",
+        "How does the deemed dividend election differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01113.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take AAA first.** $40,000 from AAA, covered by Morgan's $60,000 basis: tax-free. Basis: $60,000 - $40,000 = $20,000.\n2. **Take AE&P next.** $30,000 is a dividend. Basis stays at $20,000.\n3. **Recover the remaining basis.** Distribution left: $120,000 - $40,000 - $30,000 = $50,000. The first $20,000 is tax-free. Basis: $0.\n4. **Treat the rest as capital gain.** $50,000 - $20,000 = $30,000.\n\nMorgan reports a $30,000 dividend and $30,000 of capital gain. On the exam, track stock basis down each layer, and remember that the dividend layer does not reduce it.",
+      "followups": [
+        "What if the distribution were only $60,000?",
+        "Would the election change Morgan's total income here?",
+        "What if Cub's AAA were $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01113.mcq-explain-choices": 1,
+    "MCQ-TCP-01113.mcq-concept": 1,
+    "MCQ-TCP-01113.mcq-steps": 1
+  }
+}

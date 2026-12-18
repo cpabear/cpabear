@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00041",
+  "hash": "8f0be1425ff5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00041.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is deciding to examine a sample of contracts and inquire of box office staff. Skepticism is the attitude and judgment is the decision-making, and choosing which procedures to perform, and how many items to examine, is a decision about the appropriate course of action.\n\n**Noticing that the increase does not fit the auditor's expectation.** This is skepticism identifying the issue. A questioning mind, alert to conditions that may indicate misstatement, sees that deferred revenue up 60% with flat ticket sales is unusual.\n\n**Deciding to examine a sample of contracts and inquire of box office staff.** This is the answer. Once the issue is spotted, the auditor has to decide how to investigate it: which procedures, how many contracts, whom to ask. Designing the response is professional judgment.\n\n**Questioning whether management's explanation agrees with the signed contracts.** This is skepticism evaluating the results: a critical assessment of whether the explanation holds up against the evidence.\n\n**Doubting whether a contract with an altered date is authentic.** Questioning whether documents are authentic is part of professional skepticism. An altered date is the kind of condition a skeptical auditor stays alert to.\n\nThree of the four choices describe noticing, questioning, or doubting, which is the attitude. Only one describes deciding what to do.",
+      "followups": [
+        "What step comes after skepticism evaluates the results?",
+        "Why does skepticism without judgment fail?",
+        "Is choosing the sample size also professional judgment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00041.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how professional skepticism and professional judgment divide the work on an engagement.\n\nIn plain English: skepticism raises questions, and judgment decides what to do about them. Skepticism is the mindset (a questioning mind, alertness to possible misstatement, and a critical assessment of evidence). Judgment is the application of training, knowledge, and experience, within the standards, to make informed decisions about the appropriate course of action.\n\nThe chapter describes them working in a cycle, using this very example of Honey Entertainment's deferred revenue:\n\n1. **Skepticism identifies the issue.** A questioning mind notices the unexpected jump.\n2. **Judgment designs the response.** The auditor decides how to investigate: examine contracts, test a sample of transactions, or inquire of people outside accounting.\n3. **Skepticism evaluates the results.** The auditor critically assesses whether the evidence is sufficient and whether management's explanations hold up.\n4. **Judgment forms the conclusion.** The auditor decides whether a misstatement exists and, if so, whether it is material.\n\nMatching the choices to the cycle: noticing the increase is step 1, questioning whether the explanation agrees with the contracts and doubting an altered contract are step 3, and choosing to sample contracts and inquire of box office staff is step 2. That design step is the one that is primarily professional judgment. See [How Skepticism and Judgment Work Together](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-skepticism-and-judgment-work-together).",
+      "followups": [
+        "Is deciding whether a misstatement is material judgment too?",
+        "Is setting materiality also a matter of judgment?",
+        "How do the definitions of skepticism and judgment differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00041.mcq-explain-choices": 1,
+    "MCQ-AUD-00041.mcq-concept": 1,
+    "MCQ-AUD-00041.mcq-remember": 1
+  }
+}

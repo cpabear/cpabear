@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01413",
+  "hash": "680b963fe4e1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01413.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the interest revenue on municipal bonds that is exempt from federal tax. Income tax basis statements use the methods of the tax return, but they still report every transaction, including revenue that is never taxed.\n\n**Deferred tax liability.** Deferred taxes arise from temporary differences between book and tax methods. On the income tax basis the books use the tax methods, so there are no book-tax differences to defer. Panda's higher tax depreciation is simply its depreciation expense.\n\n**Allowance for credit losses.** GAAP estimates expected credit losses through an allowance. Tax law deducts credit losses only when specific accounts are written off, so the income tax basis keeps no allowance and reports credit losses as accounts are written off.\n\n**Accrued warranty expense.** GAAP accrues warranty costs when the products are sold. Tax law deducts them when paid, so the income tax basis reports warranty expense as claims are paid.\n\n**Municipal bond interest.** This is the answer. The interest never appears on the return as taxable income, but the income tax basis still reports it so the statements reflect all of Panda's transactions. It is often shown on a separate line or disclosed in the notes.\n\n| Item | GAAP | Income tax basis |\n|---|---|---|\n| Deferred taxes | Recognized for temporary differences | None |\n| Credit losses | Allowance for expected losses | When accounts are written off |\n| Warranty costs | Accrued at sale | When paid |\n| Tax-exempt interest | Reported | Still reported |",
+      "followups": [
+        "How are nondeductible fines reported on this basis?",
+        "Does Panda still report current income tax expense?",
+        "How would statements on the tax cash method differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01413.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what income tax basis statements include.\n\nThe idea: income tax basis statements use the same methods the entity uses on its federal income tax return, so owners and lenders can tie them to the return. Wherever GAAP and tax law measure an item differently, the statements follow tax law. But they are still financial statements, so they report every transaction, even ones the return leaves out.\n\nThe rule, item by item: depreciation follows tax methods and lives; credit losses are deducted when specific accounts are written off; warranty costs are deducted when paid; there are no deferred income taxes, because there are no book-tax differences to defer; and nontaxable revenue and nondeductible expenses, such as municipal bond interest and fines, are still reported, often shown separately or disclosed.\n\nApplied to Panda: its excess tax depreciation is just its depreciation, so no deferred tax liability arises. Its receivables carry no allowance, and its warranty costs are expensed as paid. Its tax-exempt municipal bond interest is still reported as revenue, which makes it the one item on the list that belongs in the statements.\n\nSee [Income Tax Basis](/far/specialized-reporting/modified-cash-basis#income-tax-basis) for the full comparison with GAAP.",
+      "followups": [
+        "How would Panda report a nondeductible fine?",
+        "What changes if Panda files on the cash method?",
+        "How is GAAP income converted to income tax basis income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01413.mcq-explain-choices": 1,
+    "MCQ-FAR-01413.mcq-concept": 1,
+    "MCQ-FAR-01413.mcq-remember": 1
+  }
+}

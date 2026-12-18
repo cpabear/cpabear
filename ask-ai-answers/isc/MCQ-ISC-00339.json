@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00339",
+  "hash": "b5803c419a5b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00339.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 32.5 hours. The clerk's time has two parts: checking captured data, which does not depend on the match rate, and working exceptions, which does.\n\n**7.5 hours.** This counts only the exceptions. At 95%, 5% × 1,500 = 75 invoices fail the match, and 75 × 6 minutes = 450 minutes, or 7.5 hours. But the clerk still checks the captured data on all 1,500 invoices.\n\n**15.0 hours.** This is the reduction from 47.5 hours, not the hours that remain: 47.5 - 32.5 = 15.0. The improvement comes entirely from exceptions, which fall from 225 to 75, saving 150 × 6 minutes = 900 minutes, or 15.0 hours.\n\n**25.0 hours.** This counts only the checking of captured data, 1,500 × 1 minute = 1,500 minutes, or 25.0 hours. It leaves out the 75 invoices that still fail the match.\n\n**32.5 hours.** This is the answer. Checking captured data takes 25.0 hours, and the 75 exceptions take 7.5 hours, so the process takes 25.0 + 7.5 = 32.5 hours a month.\n\nThe 47.5 hours at 85% is a useful check: 225 exceptions × 6 minutes = 22.5 hours, plus the same 25.0 hours of checking, gives 47.5. Only the exception part moves with the match rate. Improving the purchase order data upstream so fewer invoices fail is the root-cause fix the chapter favors.",
+      "followups": [
+        "What is the monthly saving at $40 an hour?",
+        "Why doesn't checking captured data fall with the match rate?",
+        "What would a 100% match rate leave for the clerk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00339.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to model the clerk time in an automated process, separating work that is fixed per invoice from work that depends on how many invoices fail.\n\nThe idea in plain English: once the ERP captures and matches invoices, the clerk does two things. She checks the captured data on every invoice, a fixed cost per invoice. And she works the exceptions, the invoices that fail the automatic match. Only the second depends on the match rate, so improving the match rate shrinks the exception work and leaves the checking unchanged.\n\nThe rule: total clerk time = invoices × checking minutes + (invoices × failure rate) × exception minutes.\n\n| Part | At 85% match | At 95% match |\n|---|---:|---:|\n| Checking: 1,500 × 1 minute | 25.0 hours | 25.0 hours |\n| Exceptions | 225 × 6 minutes = 22.5 hours | 75 × 6 minutes = 7.5 hours |\n| Total | 47.5 hours | 32.5 hours |\n\nSo raising Polar's match rate from 85% to 95% cuts the exceptions from 225 to 75 a month and the clerk's time from 47.5 to 32.5 hours.\n\nThe lesson goes past the arithmetic. Exceptions are rework: an invoice that fails the match comes back to a person. The cheapest exception is the one that never happens, so better purchase order data upstream, which lets more invoices pass on the first try, is the root-cause fix. See [The Improved Process](/isc/data-management/reconciling-and-improving-processes#the-improved-process).",
+      "followups": [
+        "How did the improved process compare with 230 hours today?",
+        "What causes an invoice to fail the automatic match?",
+        "Who works the exception queue, and what controls apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00339.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the clerk's time into two parts.** Checking captured data on every invoice, and working the invoices that fail the match.\n2. **Checking time.** 1,500 invoices × 1 minute = 1,500 minutes ÷ 60 = 25.0 hours. This does not change with the match rate.\n3. **Exceptions at 95%.** 1,500 × (100% - 95%) = 1,500 × 5% = 75 invoices.\n4. **Exception time.** 75 × 6 minutes = 450 minutes ÷ 60 = 7.5 hours.\n5. **Total.** 25.0 + 7.5 = 32.5 hours a month.\n6. **Check against the stem.** At 85%, 15% × 1,500 = 225 exceptions × 6 minutes = 1,350 minutes = 22.5 hours; 22.5 + 25.0 = 47.5 hours, which matches the figure given.\n\nThe answer is 32.5 hours. On the exam, rebuild the figure the stem gives before changing an input; if your model reproduces it, you know which part moves.",
+      "followups": [
+        "How many exceptions a month at a 90% match rate?",
+        "What if checking took 2 minutes an invoice?",
+        "What match rate would bring the work under 30 hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00339.mcq-explain-choices": 1,
+    "MCQ-ISC-00339.mcq-concept": 1,
+    "MCQ-ISC-00339.mcq-steps": 1
+  }
+}

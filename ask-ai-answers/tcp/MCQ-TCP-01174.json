@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01174",
+  "hash": "81ed06baff4a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01174.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $96,000. A mortgage the buyer assumes is left out of the contract price, unless it exceeds the seller's basis plus selling expenses, and selling expenses reduce gross profit. The gross profit percentage then applies to each payment received.\n\n**$56,000.** This subtracts the $200,000 mortgage from gross profit as well as from the contract price: ($480,000 - $200,000) ÷ $600,000 = 46.67%, times $120,000. The buyer taking over the mortgage is part of the price, so it does not change Panda's gain. It affects only the contract price.\n\n**$72,000.** This uses the $800,000 selling price as the denominator: $480,000 ÷ $800,000 = 60%, times $120,000. A mortgage the buyer assumes is not a payment, so it is taken out of the contract price, which is $600,000.\n\n**$80,000.** This applies the right 80% percentage to $100,000, the closing payment less the $20,000 of selling expenses. The selling expenses were already subtracted in computing gross profit, so subtracting them again from the payment counts them twice.\n\n**$96,000.** This is the answer. Gross profit is $800,000 - $300,000 - $20,000 = $480,000. The $200,000 mortgage is less than basis plus selling expenses ($320,000), so none of it is a payment, and the contract price is $800,000 - $200,000 = $600,000. The percentage is 80%, and 80% × $120,000 = $96,000.\n\nOver the life of the sale, Panda recognizes 80% of the $600,000 it actually collects, or $480,000, exactly the gross profit.",
+      "followups": [
+        "What if the mortgage had been $400,000?",
+        "How much gain does Panda report in 2028?",
+        "When is an assumed mortgage treated as a payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01174.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the installment method when the buyer assumes the seller's mortgage and the seller pays selling expenses. The idea is that the gain is spread over the cash the seller will actually collect. When the buyer takes over the seller's mortgage, the seller never collects that part of the price in cash, so it is kept out of the base the gain is spread over.\n\nThe rule: gross profit is the selling price less adjusted basis and selling expenses. The contract price is the selling price less the mortgage the buyer assumes, plus any excess of the mortgage over the seller's basis (plus selling expenses). The gross profit percentage is gross profit divided by the contract price, and each payment times that percentage is gain. A mortgage the buyer assumes is not a payment, except for any part that exceeds basis plus selling expenses.\n\nApplied to Panda: gross profit is $800,000 - $300,000 - $20,000 = $480,000. The $200,000 mortgage does not exceed the $320,000 of basis plus selling expenses, so the contract price is $800,000 - $200,000 = $600,000, and the percentage is 80%. The $120,000 received at closing brings $96,000 of gain in 2027, and each later $120,000 installment brings the same. Five payments of $96,000 add up to the $480,000 gross profit.\n\nSee [Installment Sale with a Mortgage](/tcp/property-transactions/gains-and-losses-on-asset-disposition#installment-sale-with-a-mortgage).",
+      "followups": [
+        "What happens when the mortgage exceeds basis?",
+        "Do selling expenses change the contract price?",
+        "How is interest on the buyer's note taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01174.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the mortgage.** Basis plus selling expenses = $300,000 + $20,000 = $320,000. The $200,000 mortgage does not exceed it, so there is no deemed payment.\n2. **Gross profit.** $800,000 - $300,000 - $20,000 = $480,000.\n3. **Contract price.** $800,000 - $200,000 = $600,000.\n4. **Gross profit percentage.** $480,000 ÷ $600,000 = 80%.\n5. **2027 gain.** $120,000 received at closing × 80% = $96,000.\n6. **Check.** Total payments are $120,000 + 4 × $120,000 = $600,000, and 80% of that is $480,000, the gross profit.\n\nThe answer is $96,000. On the exam, compare the mortgage with basis plus selling expenses before you compute the contract price.",
+      "followups": [
+        "What if the mortgage had been $350,000?",
+        "What gain does Panda recognize in 2028?",
+        "How would the answer change with no selling expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01174.mcq-explain-choices": 1,
+    "MCQ-TCP-01174.mcq-concept": 1,
+    "MCQ-TCP-01174.mcq-steps": 1
+  }
+}

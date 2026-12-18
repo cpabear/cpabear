@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00580",
+  "hash": "3f68447ecab4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00580.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. R&D expense is the research effort itself: the staff doing it, the materials it uses up, and indirect costs clearly related to it. Legal, marketing, and general administrative costs are left out, even when they concern the same new product.\n\n**$400,000.** This is the answer: R&D salaries $300,000 + materials consumed $60,000 + overhead clearly related to R&D $40,000 = $400,000.\n\n**$425,000.** This adds the $25,000 of legal fees for the patent application. Legal work on patent applications or litigation is a legal cost, not R&D. Patent application costs may instead be capitalized as part of the patent.\n\n**$435,000.** This adds the $35,000 of market research. Market research and market testing are selling and marketing activities. Learning whether consumers want the cookware does not create new knowledge about how to make it.\n\n**$455,000.** This adds the $55,000 of general corporate administrative costs. Only a reasonable allocation of indirect costs clearly related to R&D is included, so administrative costs not clearly related to research are general and administrative expense.\n\nEach wrong choice adds exactly one of the excluded costs to the $400,000, so a candidate who sorts the six rows correctly lands on the answer.",
+      "followups": [
+        "Could the patent application fees be capitalized?",
+        "Would fees paid to an outside testing lab count?",
+        "What if the overhead weren't clearly related to research?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00580.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between R&D and the other costs that surround a new product.\n\nThe idea: a new product draws spending from all over the company. Lawyers protect it, marketers study demand for it, and the head office supports everyone. ASC 730 captures only the research effort itself, so a cost does not become R&D just because it relates to a new product.\n\nThe rule: R&D expense includes salaries, wages, and benefits of employees engaged in R&D, materials consumed, contract services for the entity's own R&D, and a reasonable allocation of indirect costs clearly related to R&D. It excludes, among others, legal work on patent applications or litigation, market research and market testing, and general and administrative costs not clearly related to R&D.\n\n| Cost | R&D? | Reported as |\n|---|---|---|\n| R&D salaries, $300,000 | Yes | R&D expense |\n| Materials consumed, $60,000 | Yes | R&D expense |\n| Overhead clearly related to R&D, $40,000 | Yes | R&D expense |\n| Patent application legal fees, $25,000 | No | Legal cost; may be capitalized as part of the patent |\n| Market research, $35,000 | No | Selling and marketing |\n| General administrative costs, $55,000 | No | General and administrative |\n\nR&D expense is $300,000 + $60,000 + $40,000 = $400,000. See [Example: Bear Co. Computes R&D Expense](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-bear-co-computes-rd-expense).",
+      "followups": [
+        "Is market testing of a prototype treated like market research?",
+        "Does a purchased patent ever count as R&D expense?",
+        "What other legal costs fall outside R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00580.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Mark each cost in or out of R&D.**\n   - Salaries of R&D staff: in, $300,000\n   - Materials consumed in experiments: in, $60,000\n   - Overhead clearly related to R&D: in, $40,000\n   - Legal fees for the patent application: out (legal cost)\n   - Market research: out (selling and marketing)\n   - General corporate administrative costs: out (not clearly related to R&D)\n2. **Add the costs marked in.** $300,000 + $60,000 + $40,000 = $400,000.\n3. **Check the excluded total.** $25,000 + $35,000 + $55,000 = $115,000, which Panda reports elsewhere.\n\nThe answer is $400,000.\n\nOn the exam, the phrase \"clearly related to research\" is the signal for overhead. Overhead described that way is in; overhead described as general or corporate is out.",
+      "followups": [
+        "What if Panda also bought single-use test equipment?",
+        "How would multi-use lab equipment change the total?",
+        "What if the materials were bought but not yet used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00580.mcq-explain-choices": 1,
+    "MCQ-BAR-00580.mcq-concept": 1,
+    "MCQ-BAR-00580.mcq-steps": 1
+  }
+}

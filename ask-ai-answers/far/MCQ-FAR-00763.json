@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00763",
+  "hash": "82722ae51632",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00763.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Kodiak named how long the van must be used, so the restriction expires over those six years, $15,000 a year, rather than all at once.\n\n**$0.** This releases the whole restriction when the van is placed in service. That is the rule when a donor is silent about how long an asset must be used. Kodiak required six years of use in the mobile library program, so the restriction expires over that period.\n\n**$60,000.** This is the answer. The restriction expires evenly over the six-year required period: $90,000 ÷ 6 = $15,000 a year. Two years, Year 1 and Year 2, have passed: $90,000 - (2 × $15,000) = $60,000.\n\n**$75,000.** This releases only one year's share: $90,000 - $15,000. By December 31, Year 2, two of the six years have passed, so two releases have been recorded.\n\n**$90,000.** This keeps the whole gift restricted until the six years are over. The restriction expires as the van is used over the required period, so part of it is released each year.\n\nEach year's release matches the year's depreciation, because the required period equals the van's useful life. The depreciation is an expense of the without donor restrictions class, and the equal release offsets it there.",
+      "followups": [
+        "What if Kodiak had not said how long to use the van?",
+        "What entries does Bruin make each year?",
+        "Is the van gift itself contribution revenue with donor restrictions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00763.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exception to the placed-in-service rule: what happens when the donor says how long an asset must be used.\n\nIn plain English, if a donor gives a van and says nothing more, the donor's wish is met once the van is in use. But if the donor says \"use it in the mobile library for six years,\" the wish is met only bit by bit, one year at a time.\n\nThe rules:\n\n- A gift of a long-lived asset that the donor requires to be used for a stated period is a contribution with donor restrictions.\n- The restriction expires over that period, so the NFP releases part of it each year.\n- When the period matches the asset's useful life, each year's release equals the year's depreciation, so the depreciation, an expense of the without donor restrictions class, is matched by an equal release.\n\nFor Bruin, the van's $90,000 fair value is restricted for six years. Each year:\n\n```journal\nDec 31, Year 1\nDr. Depreciation expense[x] 15,000\nCr. Accumulated depreciation[ca] 15,000\n```\n\n```journal\nDec 31, Year 1\nDr. Net assets with donor restrictions[e] 15,000\nCr. Net assets without donor restrictions[e] 15,000\n```\n\nAfter Year 1 and Year 2, $30,000 has been released, leaving $60,000 with donor restrictions. See [When the Donor Says How Long](/far/specialized-reporting/nfp-statement-of-financial-position#when-the-donor-says-how-long).",
+      "followups": [
+        "Why is depreciation an expense of the unrestricted class?",
+        "What if the required period were shorter than the useful life?",
+        "How would Grizzly's X-ray release change under this rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00763.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the restricted amount.** The van's fair value on the date of the gift, $90,000, is a contribution with donor restrictions.\n2. **Check whether the donor named a period.** Kodiak required six years of use, so the restriction expires over six years instead of when the van is placed in service.\n3. **Find the yearly release.** $90,000 ÷ 6 = $15,000, the same as the straight-line depreciation with no salvage value.\n4. **Count the years passed.** Year 1 and Year 2: 2 × $15,000 = $30,000 released.\n5. **Find the balance.** $90,000 - $30,000 = $60,000.\n\nNet assets with donor restrictions for the van are $60,000 at December 31, Year 2.\n\nOn the exam, look for the words \"required to use\" or \"for its useful life.\" Without them, the release happens all at once when the asset goes into service.",
+      "followups": [
+        "What would the balance be at December 31, Year 6?",
+        "How is the van gift measured when received?",
+        "Where is the yearly release shown in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00763.mcq-explain-choices": 1,
+    "MCQ-FAR-00763.mcq-concept": 1,
+    "MCQ-FAR-00763.mcq-steps": 1
+  }
+}

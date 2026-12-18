@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01044",
+  "hash": "dc575d995baa",
+  "answers": [
+    {
+      "id": "MCQ-REG-01044.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $8,000. A capital loss carryforward keeps its character, and a long-term carryforward is netted in the 28% group, so it offsets collectibles gain before other long-term gain.\n\n**$0; $8,000.** This is the answer. The $6,000 long-term carryforward first absorbs the $4,000 gain on the coin collection, a collectibles gain in the 28% group. The remaining $2,000 offsets the 0/15/20% group, leaving $10,000 - $2,000 = $8,000. The $2,000 short-term gain stays short-term.\n\n**$0; $10,000.** This treats the carryforward as short-term. In the short-term group it would absorb the $2,000 short-term gain and leave a $4,000 net short-term loss, which would then wipe out the coin gain and leave the stock gain whole. But a long-term carryforward stays long-term and never offsets short-term gain first.\n\n**$1,000; $10,000.** This uses only $3,000 of the carryforward, as if the $3,000 limit capped it. The limit applies only to a net capital loss deducted against ordinary income. Against capital gains, the whole carryforward is used.\n\n**$4,000; $4,000.** This nets the carryforward against the stock gain first. That shelters gain taxed at lower rates and leaves the coin gain, taxed at up to 28%, untouched. A long-term carryforward is netted in the 28% group first.\n\n| Group | Gain | Carryforward applied | After |\n|---|---:|---:|---:|\n| Short-term | $2,000 | $0 | $2,000 |\n| 28% (coins) | 4,000 | (4,000) | 0 |\n| 0/15/20% (stock) | 10,000 | (2,000) | 8,000 |\n\nRowan's $70,000 of other taxable income does not change the netting.",
+      "followups": [
+        "What if Rowan's carryforward had been short-term instead?",
+        "How does the $3,000 deduction decide which losses carry forward?",
+        "Does an individual's capital loss carryforward ever expire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01044.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a capital loss carryforward is used in a later year. The idea is that a carryforward is not one pool of loss: it keeps the character, short-term or long-term, that it had in the year it arose, and that character decides which gains it offsets next year.\n\nThe rule: a short-term carryforward is treated as a short-term capital loss and netted in the short-term group. A long-term carryforward is treated as a long-term capital loss and netted in the 28% group, so it offsets collectibles and qualified small business stock gain first. Whatever it does not absorb there offsets the 25% group and then the 0/15/20% group. The $3,000 limit plays no part here, because it applies only to a net capital loss deducted against ordinary income.\n\nFor Rowan, the $6,000 long-term carryforward goes to the 28% group, where it eliminates the $4,000 gain on the coin collection. The remaining $2,000 reduces the $10,000 stock gain in the 0/15/20% group to $8,000. The $2,000 short-term gain is untouched and is taxed at ordinary rates. So Rowan has $0 in the 28% group and $8,000 in the 0/15/20% group.\n\nSee [Which Losses Carry Forward](/reg/property-transactions/gains-and-losses#which-losses-carry-forward).",
+      "followups": [
+        "How did Rowan's loss become a long-term carryforward?",
+        "Which loss does the $3,000 deduction use up first?",
+        "What if Rowan also had unrecaptured §1250 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01044.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note the carryforward's character.** It is a $6,000 long-term capital loss, so it is netted in the 28% group.\n2. **Leave the short-term gain alone.** The $2,000 short-term gain stays in the short-term group.\n3. **Apply the carryforward to the 28% group.** $4,000 coin gain - $4,000 = $0, leaving $6,000 - $4,000 = $2,000 of carryforward.\n4. **Apply the rest to the 0/15/20% group.** $10,000 - $2,000 = $8,000.\n5. **Ignore the $3,000 limit and the other income.** The limit applies only to a net capital loss, and Rowan has net gains.\n\nThe answer is $0; $8,000. On the exam, write each carryforward's character next to it before you net.",
+      "followups": [
+        "What is Rowan's total net capital gain for 2026?",
+        "How would a short-term carryforward be netted?",
+        "What if the carryforward were larger than all the gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01044.mcq-explain-choices": 1,
+    "MCQ-REG-01044.mcq-concept": 1,
+    "MCQ-REG-01044.mcq-steps": 1
+  }
+}

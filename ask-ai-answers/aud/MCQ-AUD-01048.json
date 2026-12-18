@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01048",
+  "hash": "17a1c58c75f0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01048.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a material weakness. A material weakness requires both a reasonable possibility (more than remote) of a misstatement and a potential misstatement that is material, and the auditor concluded that both conditions are met. The clean substantive results do not lower the severity, because severity depends on what could happen, not on what did.\n\n**Not a deficiency, because no misstatement occurred.** The monthly review of inventory price changes, Bear's only control over the prices used to value inventory, was not performed from August through December. A control that does not operate as designed for five months is a deficiency in operation, whether or not a misstatement resulted.\n\n**A deficiency, but not a significant deficiency.** This understates the severity. A deficiency that leaves a reasonable possibility of a material misstatement goes well beyond an ordinary deficiency.\n\n**A significant deficiency, but not a material weakness.** A significant deficiency is less severe than a material weakness. It fits when one of the two conditions is missing, such as when a compensating control makes a material misstatement not reasonably possible. Here Bear has no other control over prices, and the auditor has concluded that a material misstatement was reasonably possible, so both conditions are met.\n\n**A material weakness.** This is the answer. Inventory is material, the only pricing control stopped working for five months, and the auditor concluded there is a reasonable possibility of a material misstatement going undetected. The substantive tests support the opinion on the financial statements, but they do not change what could have happened. The auditor communicates the material weakness in writing to those charged with governance and to management.",
+      "followups": [
+        "What would a compensating control have changed here?",
+        "Does a material weakness affect the opinion on the statements?",
+        "What are the indicators of a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01048.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor judges the severity of a control deficiency.\n\nSeverity rests on two questions:\n\n1. **How likely** is it that the deficiency could result in a misstatement?\n2. **How large** could that misstatement be?\n\nA material weakness needs both a reasonable possibility (more than remote) and a potential misstatement that is material. If either is missing, the deficiency may still be a significant deficiency, a judgment about whether it deserves governance's attention. The auditor also considers compensating controls that would reduce the risk.\n\nThe key point is that severity depends on what **could** happen, not on whether a misstatement actually occurred. A control exists to prevent or catch errors that might happen. If it stops working, the risk is there whether or not an error happened to slip through this year.\n\n| Question | Bear's facts | Answer |\n|---|---|---|\n| Is there a deficiency? | The only pricing control was not performed for five months | Yes, in operation |\n| Is a misstatement reasonably possible? | The auditor concluded yes; no compensating control | Yes |\n| Could it be material? | Inventory is material | Yes |\n| Did one occur? | Substantive tests found none | Does not affect severity |\n\nBoth conditions are met, so the deficiency is a material weakness. The clean substantive results still matter: they support the opinion on the financial statements. But they do not reduce the severity of the control failure. See [Evaluating Severity](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#evaluating-severity).",
+      "followups": [
+        "What does \"more than remote\" mean in practice?",
+        "Would one missed month change the classification?",
+        "How must the auditor communicate this material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01048.mcq-explain-choices": 1,
+    "MCQ-AUD-01048.mcq-concept": 1,
+    "MCQ-AUD-01048.mcq-remember": 1
+  }
+}

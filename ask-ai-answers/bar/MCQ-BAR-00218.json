@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00218",
+  "hash": "9b23570f4eed",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00218.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The contribution margins are $80 - $50 = $30 for the Basic and $150 - $80 = $70 for the Pro. At the new mix, the weighted-average contribution margin is 0.75 × $30 + 0.25 × $70 = $22.50 + $17.50 = $40, so operating income is 12,000 × $40 - $450,000 = $480,000 - $450,000 = $30,000.\n\n**$30,000.** This is the answer, as computed above.\n\n**$102,000.** This is the budgeted income at the 60/40 mix: 0.60 × $30 + 0.40 × $70 = $46, and 12,000 × $46 - $450,000 = $102,000. It ignores the shift. Kodiak sold the chairs it planned, but more of them were the lower-margin Basic, so the average margin falls by $6 a chair.\n\n**$150,000.** This uses a simple average of the two margins, ($30 + $70) ÷ 2 = $50, and 12,000 × $50 - $450,000 = $150,000. A simple average assumes a 50/50 mix. The average must be weighted by the actual mix, three Basic chairs for every Pro.\n\n**$270,000.** This reverses the weights: 0.75 × $70 + 0.25 × $30 = $60, and 12,000 × $60 - $450,000 = $270,000. The 75% share belongs to the Basic chair, not the Pro.",
+      "followups": [
+        "What is Kodiak's breakeven at the new mix?",
+        "How many chairs would restore the budgeted income?",
+        "How does the shift change Kodiak's margin of safety?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00218.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change in sales mix moves operating income even when total units hit the budget.\n\nThe idea: the weighted-average contribution margin is an average across products, so it depends on what share of the units each product makes up. Shift the mix toward the lower-margin product and the average falls, so every unit sold earns less, even if the count of units is exactly as planned.\n\nThe rule: weighted-average CM per unit = the sum of each product's share of units × its CM per unit. Operating income = units × weighted-average CM - fixed costs.\n\n| | Budget (60/40) | Actual (75/25) |\n|---|---:|---:|\n| Weighted-average CM per chair | $46 | $40 |\n| Contribution margin on 12,000 chairs | $552,000 | $480,000 |\n| Fixed costs | (450,000) | (450,000) |\n| Operating income | $102,000 | $30,000 |\n| Breakeven chairs | about 9,783 | 11,250 |\n\nThe shift moves 15% of the 12,000 chairs, 1,800 chairs, from the Pro to the Basic. Each gives up $70 - $30 = $40 of margin, and 1,800 × $40 = $72,000, exactly the fall in income. The chapter's Bear Co. example shows the same effect: a shift from 60/40 to 70/30 cuts income at 10,000 coolers from $240,000 to $190,000. See [When the Mix Shifts](/bar/business-analysis-prospective/planning-techniques#when-the-mix-shifts).",
+      "followups": [
+        "Why does breakeven rise when the mix shifts?",
+        "How does variance analysis measure this after the fact?",
+        "Would a shift toward the Pro lower breakeven?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00218.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find each chair's contribution margin.** Basic: $80 - $50 = $30. Pro: $150 - $80 = $70.\n2. **Weight by the actual mix.** 0.75 × $30 + 0.25 × $70 = $22.50 + $17.50 = $40 a chair.\n3. **Find total contribution margin.** 12,000 × $40 = $480,000.\n4. **Subtract fixed costs.** $480,000 - $450,000 = $30,000.\n5. **Compare with the budget.** At the 60/40 mix, the weighted CM is $46 and income is $102,000, so the shift costs $72,000.\n\nThe answer is $30,000.\n\nOn the exam, use the mix that actually happened to compute actual income. The budgeted mix's result usually shows up as a wrong choice.",
+      "followups": [
+        "What if the mix shifted to 50/50 instead?",
+        "How many chairs must Kodiak sell to break even now?",
+        "How would I compute this with bundles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00218.mcq-explain-choices": 1,
+    "MCQ-BAR-00218.mcq-concept": 1,
+    "MCQ-BAR-00218.mcq-steps": 1
+  }
+}

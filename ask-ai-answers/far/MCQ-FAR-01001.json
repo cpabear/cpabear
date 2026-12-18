@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01001",
+  "hash": "3117320bca21",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01001.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. The statement of cash flows explains the change in cash, cash equivalents, and restricted cash between the beginning and ending balance sheets, all three taken together.\n\n**$20,000.** This is the answer. The three balances totaled $120,000 + $40,000 = $160,000 at January 1, Year 2, and $150,000 + $30,000 = $180,000 at December 31, Year 2. The statement explains the $20,000 net increase.\n\n**$30,000.** This is the change in cash and cash equivalents alone, $150,000 - $120,000. It leaves out restricted cash, which fell by $10,000. Restricted cash is part of the beginning and ending amounts the statement reconciles.\n\n**$45,000.** This adds the $25,000 increase in equity securities to the $20,000. Investments in equity securities are not cash or cash equivalents, so their balance is not part of what the statement explains. Any cash Bear spent buying them is one of the cash flows the statement reports, not part of the cash balance.\n\n**$85,000.** This is net income. Net income is measured on the accrual basis, so it does not equal the change in cash whenever revenues and expenses differ from the cash received and paid in the same year.\n\n| Item | January 1 | December 31 | Included? |\n|---|---:|---:|---|\n| Cash and cash equivalents | $120,000 | $150,000 | Yes |\n| Restricted cash | 40,000 | 30,000 | Yes |\n| Equity securities | 70,000 | 95,000 | No |\n| Total explained | $160,000 | $180,000 | |",
+      "followups": [
+        "What makes a short-term investment a cash equivalent?",
+        "How does net income tie to retained earnings?",
+        "What else ties one statement to another?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01001.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the links that tie the financial statements together.\n\nThe idea: the statements articulate, meaning they share numbers. The balance sheet shows how much cash Bear had at the start and end of the year, and the statement of cash flows explains how it got from one to the other, by sorting the year's cash receipts and payments into operating, investing, and financing activities.\n\nThe rule: the statement of cash flows explains the change in cash and cash equivalents, including any restricted cash, between the beginning and ending balance sheets. The other two links the chapter stresses are net income flowing into retained earnings and other comprehensive income flowing into AOCI.\n\nApplied to Bear: the beginning total is $120,000 + $40,000 = $160,000, and the ending total is $150,000 + $30,000 = $180,000, so the statement of cash flows must explain a $20,000 net increase. The equity securities are investments, not cash equivalents, so their change is not part of the total, and the $85,000 of net income is an accrual measure that the change in cash need not match.\n\nBecause the statements tie together, a simulation may give you some amounts and ask for a missing one, or give you all of them and ask you to find the error.\n\nSee [How the Statements Articulate](/far/introduction-and-conceptual-framework/introduction#how-the-statements-articulate).",
+      "followups": [
+        "How do I find net income from retained earnings?",
+        "Where does other comprehensive income accumulate?",
+        "How are cash flows sorted into the three activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01001.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the balances the statement explains.** Cash and cash equivalents, and restricted cash. Leave out the equity securities, which are investments, and net income, which is not a cash balance.\n2. **Total the beginning balance.** $120,000 + $40,000 = $160,000 at January 1, Year 2.\n3. **Total the ending balance.** $150,000 + $30,000 = $180,000 at December 31, Year 2.\n4. **Take the difference.** $180,000 - $160,000 = $20,000 net increase.\n\nThe answer is $20,000. Exam habit: before reconciling cash, decide which lines are cash, cash equivalents, or restricted cash, and total only those at both dates.",
+      "followups": [
+        "Is restricted cash included even if it is noncurrent?",
+        "Why does net income differ from the change in cash?",
+        "What would the answer be if restricted cash rose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01001.mcq-explain-choices": 1,
+    "MCQ-FAR-01001.mcq-concept": 1,
+    "MCQ-FAR-01001.mcq-steps": 1
+  }
+}

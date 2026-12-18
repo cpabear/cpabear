@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01419",
+  "hash": "1a7a8b70ea81",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01419.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is adding entries posted midyear to seldom-used accounts. Unpredictability means testing what management would not expect, and Bear's controller knows exactly what the auditor has looked at for four years.\n\n**Adding midyear entries to seldom-used accounts.** This is the answer. It breaks both familiar criteria: the entries are not tied to a size threshold, and they do not fall in the last three days of the year. Entries to unusual or seldom-used accounts are also one of the characteristics associated with fraudulent entries, and the auditor must consider the need to test entries made throughout the period, not only at the end.\n\n**Twice as many entries under the same criteria.** This changes the extent of testing, not its predictability. An entry kept just under $500,000, or posted a few days before the last three days of the year, still falls outside both criteria, no matter how many entries the auditor selects inside them.\n\n**Telling the controller in advance which accounts will be tested.** Advance notice is the opposite of unpredictability. It tells management where not to put an inappropriate entry.\n\n**Asking the controller to confirm no unusual entries were made.** The auditor does ask people involved in the financial reporting process about inappropriate or unusual activity, but a confirmation from the person who knows the criteria adds nothing management would not expect, and it is not evidence about the entries themselves.\n\nThe 9,000 entries Bear posts a year do not change the answer. Whatever the size of the population, the point is to choose some entries in a way management cannot anticipate.",
+      "followups": [
+        "Which characteristics mark an entry as possibly fraudulent?",
+        "Must the auditor test entries from throughout the year?",
+        "How else can the auditor build in unpredictability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01419.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests unpredictability in journal entry testing, the first of the three procedures required on every audit to respond to management override.\n\nThe idea: journal entry testing catches override only if management cannot steer around it. Anyone who knows the auditor's selection criteria can keep an inappropriate entry just below the threshold or just outside the date range. A test that never changes is a test management can learn.\n\nThe rule: in testing the appropriateness of journal entries and other adjustments, the auditor obtains an understanding of the financial reporting process and the controls over entries, asks people involved in financial reporting about inappropriate or unusual activity, selects entries and adjustments made at the end of the reporting period, and considers the need to test entries made throughout the period. It looks for characteristics of fraudulent entries, such as entries to unusual or seldom-used accounts, entries by people who do not normally make them, entries after closing with little explanation, and round numbers. Varying the selection criteria from year to year, or adding tests management would not expect, builds unpredictability into the audit.\n\nApplied to Bear: the same two criteria have been used for four years, and the controller knows them. Adding midyear entries to seldom-used accounts tests a part of the population management would not expect the auditor to reach, while larger samples, advance notice, or a confirmation leave the familiar pattern in place.\n\nSee [1. Test the Appropriateness of Journal Entries and Other Adjustments](/aud/internal-control/limitations-of-controls-and-management-override#1-test-the-appropriateness-of-journal-entries-and-other-adjustments).",
+      "followups": [
+        "How does the auditor check that the entry population is complete?",
+        "Do consolidation adjustments belong in the population?",
+        "Whom should the auditor ask about unusual entry activity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01419.mcq-explain-choices": 1,
+    "MCQ-AUD-01419.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01137",
+  "hash": "b596a274e2e9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01137.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Net liability relief is boot received, but recognized gain is the lesser of net boot received or realized gain, and Bear's realized gain is only $60,000.\n\n**$0.** This sees that each company's equity is $200,000 ($500,000 - $300,000 for Bear and $400,000 - $200,000 for Grizzly) and concludes the swap is even. Equal equity means no cash has to change hands, but Bear still gets rid of $300,000 of debt while taking on only $200,000. That $100,000 of net relief is boot received.\n\n**$60,000.** This is the answer. Bear's amount realized is $400,000 + $300,000 - $200,000 = $500,000, and its realized gain is $500,000 - $440,000 = $60,000. Net boot of $100,000 exceeds that, so all $60,000 is recognized.\n\n**$100,000.** This recognizes the full net boot. Boot only measures how much of the realized gain can be taxed; it can never make Bear recognize more gain than it realized.\n\n**$260,000.** This ignores the $200,000 mortgage Bear assumes. Without it, the amount realized would be $700,000, the realized gain $260,000, and the $300,000 of gross relief would pull all of that gain into income. The mortgage Bear takes on both lowers its amount realized and offsets the debt it is relieved of.\n\nBecause Bear recognizes its entire realized gain, nothing is deferred, and the warehouse's basis is $440,000 - $300,000 + $200,000 + $60,000 = $400,000, its fair market value.",
+      "followups": [
+        "What does Grizzly recognize in this exchange?",
+        "What if Bear's adjusted basis were $300,000?",
+        "Would cash Bear paid reduce its net boot?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01137.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests liabilities on both sides of an exchange and the ceiling on recognized gain. The idea: when each party takes over the other's mortgage, the two debts are netted, and only the party that sheds more debt than it takes on has boot received. And boot never makes a taxpayer recognize more than its realized gain.\n\nThe rules from the chapter:\n\n- Liability relief is boot received, and a liability assumed is boot given. Liabilities moving in both directions are netted, and only net liability relief counts as boot received.\n- Recognized gain = the lesser of net boot received or realized gain.\n- Basis of new property = old basis - boot received + boot given + gain recognized.\n\nBear is relieved of a $300,000 mortgage and assumes Grizzly's $200,000 mortgage, for $100,000 of net boot received. Its amount realized is the $400,000 warehouse plus the $100,000 of net relief, or $500,000, and its realized gain is $500,000 - $440,000 = $60,000. Bear recognizes the lesser of $100,000 or $60,000, which is $60,000. Its basis in the warehouse is $440,000 - $300,000 + $200,000 + $60,000 = $400,000, the warehouse's value, because no gain is deferred. Grizzly, which assumes more debt than it is relieved of, gave boot and recognizes no gain.\n\n[Example 4: Liabilities on Both Sides](/tcp/property-transactions/nontaxable-disposition-of-assets#example-4-liabilities-on-both-sides) works a similar exchange in which part of the gain is deferred.",
+      "followups": [
+        "How does cash received interact with liabilities assumed?",
+        "What if Grizzly also paid Bear $20,000 of cash?",
+        "When does net liability relief exceed realized gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01137.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net the liabilities.** Relieved $300,000 - assumed $200,000 = $100,000 of net boot received.\n2. **Find the amount realized.** $400,000 warehouse + $300,000 relief - $200,000 assumed = $500,000.\n3. **Compute realized gain.** $500,000 - $440,000 = $60,000.\n4. **Recognize the lesser.** The lesser of $100,000 or $60,000 is $60,000.\n5. **Check basis.** $440,000 - $300,000 + $200,000 + $60,000 = $400,000, the warehouse's FMV, so no gain is deferred.\n\nThe answer is $60,000. On the exam, compute both the net boot and the realized gain before you pick: recognized gain is always the smaller.",
+      "followups": [
+        "What if Bear's basis were $340,000 instead?",
+        "Would Grizzly recognize any gain here?",
+        "How do I handle cash paid along with liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01137.mcq-explain-choices": 1,
+    "MCQ-TCP-01137.mcq-concept": 1,
+    "MCQ-TCP-01137.mcq-steps": 1
+  }
+}

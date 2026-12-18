@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00459",
+  "hash": "f423235aabe9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00459.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500; $150. Both $5,000 contributions count for 2026, Dev deducts the $7,500 limit, and the $10,000 - $7,500 = $2,500 excess he leaves in the IRA carries a 6% excise tax: $2,500 × 6% = $150.\n\n**$5,000; $0.** This counts only the contribution made during 2026. A contribution made by the due date of the return, not including extensions (generally April 15, 2027), and designated for 2026 counts for 2026. Dev's April 1, 2027, contribution meets both conditions.\n\n**$7,500; $0.** This limits the deduction correctly but leaves out the excise tax. An excess avoids the 6% tax only if it is withdrawn, with its earnings, by the due date of the return, including extensions. Dev never withdraws it.\n\n**$7,500; $150.** This is the answer. Dev has $40,000 of wages and is not an active participant in an employer plan, so the full $7,500 limit is deductible. The $2,500 excess is not deductible and is taxed at 6% for 2026, and again for each later year it remains in the IRA at year-end.\n\n**$10,000; $0.** This deducts both contributions in full. The deduction cannot exceed the $7,500 annual limit, and at 45 Dev has no catch-up.",
+      "followups": [
+        "How could Dev have avoided the $150 excise tax?",
+        "What if Dev had contributed on May 1, 2027?",
+        "Are the earnings on a withdrawn excess taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00459.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two IRA timing rules that run on different deadlines.\n\n**When a contribution counts.** An IRA contribution for a year does not have to be made during that year. A taxpayer may contribute for a year until the due date of that year's return, not including extensions (generally April 15 of the next year), and the contribution counts for the year the taxpayer designates.\n\n**What happens to an excess.** A contribution above the taxpayer's limit is an excess contribution. It is not deductible, and it carries a 6% excise tax for each year it remains in the IRA at year-end. The taxpayer avoids the tax by withdrawing the excess, with any earnings on it, by the due date of the return, including extensions.\n\n| Action | Deadline |\n|---|---|\n| Making a contribution for the prior year | Return due date, without extensions |\n| Withdrawing an excess to avoid the 6% tax | Return due date, with extensions |\n\nDev's April 1, 2027, contribution beat the first deadline and was designated for 2026, so his 2026 contributions total $5,000 + $5,000 = $10,000. He deducts the $7,500 limit, since he is not an active participant. He never withdraws the $2,500 excess, so he misses the second deadline and owes 6% × $2,500 = $150 for 2026. Filing his return on April 10 changes neither result. See [Contribution Deadline and Excess Contributions](/reg/taxation-of-individuals/adjustments-and-deductions#contribution-deadline-and-excess-contributions).",
+      "followups": [
+        "What if Dev were an active participant in a 401(k)?",
+        "What if Dev's wages were only $6,000?",
+        "Does an extension give more time to contribute?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00459.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Assign each contribution to a year.** The May 2026 contribution is for 2026. The April 1, 2027, contribution was made by the due date of the 2026 return, without extensions, and designated for 2026, so it counts for 2026 too. Total: $5,000 + $5,000 = $10,000.\n2. **Find Dev's limit.** He is 45, so there is no catch-up, and his $40,000 of wages exceeds the limit: $7,500.\n3. **Check deductibility.** He is not an active participant in an employer plan, so the full $7,500 is deductible.\n4. **Find the excess.** $10,000 - $7,500 = $2,500.\n5. **Check whether he withdrew it in time.** He never withdraws it, so it is still in the IRA after the due date of his return, including extensions.\n6. **Compute the excise tax.** 6% × $2,500 = $150.\n7. **Answer in the order asked.** Deduction first, then the excise tax: $7,500; $150.\n\nOn the exam, keep the two deadlines straight: extensions do not extend the time to contribute, but they do extend the time to withdraw an excess.",
+      "followups": [
+        "Does the $150 tax repeat in later years?",
+        "What if Dev had contributed $4,000 each time?",
+        "How are traditional IRA distributions taxed later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00459.mcq-explain-choices": 1,
+    "MCQ-REG-00459.mcq-concept": 1,
+    "MCQ-REG-00459.mcq-steps": 1
+  }
+}

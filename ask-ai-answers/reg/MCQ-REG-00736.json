@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00736",
+  "hash": "623fc12ac8c8",
+  "answers": [
+    {
+      "id": "MCQ-REG-00736.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. Kodiak Ventures elected S status, so Jamie's basis is stock basis: her $30,000 contribution less her $5,000 share of the loss. The LLC's bank loan does not add to it.\n\n**$20,000.** This charges Jamie with the whole $10,000 loss: $30,000 - $10,000 = $20,000. Losses pass through to the shareholders pro rata, and Jamie owns half, so her share is $10,000 × 50% = $5,000.\n\n**$25,000.** This is the answer. $30,000 contributed - $5,000 share of the loss = $25,000. An S corporation shareholder gets debt basis only for loans the shareholder makes to the corporation, not for the entity's own borrowing, so the $80,000 bank loan has no effect.\n\n**$30,000.** This leaves out the loss. A shareholder's stock basis is reduced by her pro rata share of the corporation's losses, even in a year with no distributions.\n\n**$65,000.** This adds half of the bank loan: $30,000 + $40,000 - $5,000 = $65,000. That is the rule for an LLC taxed as a partnership, where debt that no member guarantees is shared among the members and adds to their outside basis. Kodiak Ventures elected S status, so the S corporation rules apply, and entity-level debt never adds to a shareholder's basis.\n\nThe bank loan is the main distractor. The same facts give $65,000 or $25,000 depending only on the classification, which is why the classification comes first.",
+      "followups": [
+        "How could Jamie get debt basis in the S corporation?",
+        "Would guaranteeing the bank loan change Jamie's basis?",
+        "Why does partnership basis include the LLC's debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00736.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why an LLC's tax classification must be identified before computing a member's basis. The same LLC can give very different bases as a partnership or as an S corporation, and the difference is entity debt.\n\n| Item | Taxed as a partnership | Taxed as an S corporation |\n|---|---|---|\n| Starting basis | Cash contributed | Cash contributed |\n| LLC's bank loan | Member's share adds to outside basis | Does not count |\n| Share of the loss | Reduces basis | Reduces basis |\n\nIn a partnership, a member's outside basis includes her share of the LLC's liabilities, and a loan that no member guarantees is shared among the members. In an S corporation, a shareholder has stock basis, plus debt basis only for loans she personally makes to the corporation. The corporation's own borrowing never adds to it.\n\nKodiak Ventures filed a timely Form 2553 and meets every requirement, so it is analyzed as an S corporation. Jamie's basis is her stock basis: $30,000 contributed, less her 50% share of the $10,000 ordinary loss, $5,000, for $25,000. The $80,000 bank loan does not count. Had the LLC kept its default partnership status, her basis would have been $30,000 + $40,000 - $5,000 = $65,000. See [How classification drives the analysis](/reg/taxation-of-entities/limited-liability-company#how-classification-drives-the-analysis).",
+      "followups": [
+        "Why is the LLC's loan shared equally between the members?",
+        "What if the LLC had earned $10,000 instead?",
+        "Does the S election change Jamie's self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00736.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the classification.** Kodiak Ventures filed a timely Form 2553 and meets every requirement, so it is an S corporation. Jamie's basis is stock basis.\n2. **Start with her contribution.** $30,000 of cash.\n3. **Decide whether the bank loan counts.** It is the LLC's own borrowing. Under the S corporation rules, entity-level debt never adds to a shareholder's basis, so add nothing.\n4. **Find her share of the loss.** The members are equal: $10,000 × 50% = $5,000.\n5. **Subtract it.** $30,000 - $5,000 = $25,000.\n6. **Check for distributions.** There were none, so nothing more comes off.\n\nJamie's stock basis at December 31, 2026, is $25,000.\n\nOn the exam, when an LLC question mentions the entity's debt, the classification decides whether the debt matters. Identify the classification before touching the numbers.",
+      "followups": [
+        "What would Jamie's basis be with a $4,000 distribution?",
+        "What if Jamie had lent the LLC $10,000 herself?",
+        "What would Sarah's basis be at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00736.mcq-explain-choices": 1,
+    "MCQ-REG-00736.mcq-concept": 1,
+    "MCQ-REG-00736.mcq-steps": 1
+  }
+}

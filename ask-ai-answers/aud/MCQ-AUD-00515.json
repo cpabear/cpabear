@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00515",
+  "hash": "3d70ff7ab38c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00515.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,800,000. The average headcount is (138 + 162) ÷ 2 = 150, Year 2 pay is $50,000 × 1.04 = $52,000, and the expectation is 150 × $52,000 = $7,800,000.\n\n**$7,176,000.** This uses the 138 employees at the start of the year: 138 × $52,000 = $7,176,000. Hiring was spread evenly over the year, so the workforce grew from 138 to 162, and the average headcount of 150 is what Sloth paid for during the year.\n\n**$7,500,000.** This uses the right headcount but Year 1 pay: 150 × $50,000 = $7,500,000. Every employee received a 4% raise effective January 1, Year 2, so the whole year's pay reflects it.\n\n**$7,800,000.** This is the answer. It combines the average headcount with Year 2 pay: 150 × $52,000 = $7,800,000. Both inputs come from data the auditor tested and found reliable, and the relationship between headcount, pay, and payroll expense is plausible and predictable.\n\n**$8,424,000.** This uses the 162 employees at year-end: 162 × $52,000 = $8,424,000. The employees hired during the year were not on the payroll for the full year, so year-end headcount overstates the expense.\n\nThe recorded $7,950,000 is not part of the expectation. An expectation must be independent of the amount it tests. The auditor compares the two afterward: $7,950,000 - $7,800,000 = $150,000, and investigates the difference if it exceeds the amount it can accept without further investigation.",
+      "followups": [
+        "How does the auditor decide if $150,000 needs investigation?",
+        "What if the raise took effect on July 1 instead?",
+        "Why must the data behind the expectation be tested first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00515.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a substantive analytical procedure builds its expectation.\n\nA substantive analytical procedure develops an independent **expectation** of a recorded amount and compares it with the amount recorded. If the difference is larger than the auditor can accept, the auditor investigates. The procedure works best when:\n\n- the relationships among the data are **plausible and predictable**;\n- the data used to build the expectation are **reliable**; and\n- the expectation is **precise** enough to detect a material misstatement.\n\nPayroll fits well: expense follows from how many people were paid and how much each was paid. The chapter's model is average headcount × average pay per period × number of pay periods; with annual pay, that becomes average headcount × average annual pay.\n\nPrecision comes from getting each input right for the year being tested:\n\n| Input | Wrong choice | Right choice |\n|---|---|---|\n| Headcount | 138 at the start or 162 at the end | (138 + 162) ÷ 2 = 150, since hiring was spread evenly |\n| Pay | $50,000, Year 1 pay | $50,000 × 1.04 = $52,000, since the raise took effect January 1, Year 2 |\n\nSo the expectation is 150 × $52,000 = $7,800,000. The auditor then compares it with the recorded $7,950,000 and investigates the $150,000 difference if it exceeds the threshold. See [Substantive Analytical Procedures](/aud/audit-evidence-and-procedures/substantive-procedures#substantive-analytical-procedures).",
+      "followups": [
+        "Why not build the expectation from recorded payroll by month?",
+        "How could the expectation be made more precise?",
+        "When are analytical procedures not enough for payroll?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00515.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Choose the model.** Payroll expense = average headcount × average annual pay for Year 2.\n2. **Average the headcount.** Hiring was spread evenly, so use the midpoint: (138 + 162) ÷ 2 = 150 employees.\n3. **Update the pay.** The 4% raise took effect January 1, Year 2, so it applies all year: $50,000 × 1.04 = $52,000.\n4. **Compute the expectation.** 150 × $52,000 = $7,800,000.\n5. **Compare with the recorded amount.** $7,950,000 - $7,800,000 = $150,000. The auditor investigates if that exceeds the difference it can accept without further investigation.\n\nThe auditor's expectation is $7,800,000.\n\nOn the exam, check the timing of every input: when hiring happened and when raises took effect. Each wrong choice here uses one input from the wrong point in time.",
+      "followups": [
+        "What if all 24 new hires joined on December 31?",
+        "Is this expectation precise enough to detect a material misstatement?",
+        "What might explain the $150,000 difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00515.mcq-explain-choices": 1,
+    "MCQ-AUD-00515.mcq-concept": 1,
+    "MCQ-AUD-00515.mcq-steps": 1
+  }
+}

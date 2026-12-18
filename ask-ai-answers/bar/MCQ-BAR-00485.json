@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00485",
+  "hash": "87ba9fef4fa5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00485.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. The scheduling module cannot run without data from the plant monitoring module, so its amortization begins only when both are ready, September 1: $240,000 ÷ 4 × 4/12 = $20,000.\n\n**$0.** This waits for the January 2, Year 2, in-service date. Amortization begins when the module and the module it depends on are both ready for their intended use, September 1, Year 1, whether or not the system is in service.\n\n**$20,000.** This is the answer: four months, September through December, at $60,000 a year.\n\n**$40,000.** This starts amortization on May 1, when the scheduling module itself was ready: $60,000 × 8/12 = $40,000. That works only for a module that functions on its own. A module whose functionality depends entirely on another module is not amortized until that module is ready too.\n\n**$60,000.** This takes a full year of amortization, as if the module had been ready on January 1. It could not be used until September 1.",
+      "followups": [
+        "When does the plant monitoring module start amortizing?",
+        "Why doesn't the January 2 in-service date matter?",
+        "How is a module's ready date defined?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00485.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exception in the module-by-module amortization rule. A module that works on its own is a usable asset the day it is ready. A module that cannot do anything on its own is not, so its clock waits.\n\nThe rule: amortization of each module begins when that module is ready for its intended use, even if the whole system will be placed in service later. But if a module's functionality depends entirely on the completion of other modules, its amortization begins only when it and the modules it depends on are all ready for their intended use.\n\n| Date | Event | Effect on the scheduling module |\n|---|---|---|\n| May 1, Year 1 | Scheduling module ready | None: it cannot run without plant monitoring data |\n| September 1, Year 1 | Plant monitoring module ready | Amortization starts |\n| January 2, Year 2 | Whole system placed in service | None |\n\nAnnual amortization is $240,000 ÷ 4 = $60,000, and September through December is four months: $60,000 × 4/12 = $20,000. See [Software Completed in Modules](/bar/technical-accounting-assets-and-revenue/internally-developed-software#software-completed-in-modules).",
+      "followups": [
+        "How does this differ from modules that work independently?",
+        "What is the scheduling module's carrying amount at year-end?",
+        "Where is the module's amortization reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00485.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the module works on its own.** It does not: the scheduling module can operate only on data from the plant monitoring module.\n2. **Find the start date.** A dependent module is amortized once it and the module it depends on are both ready. The ready dates are May 1 and September 1, so amortization starts September 1. The January 2, Year 2, in-service date does not matter.\n3. **Compute annual amortization.** $240,000 ÷ 4 = $60,000.\n4. **Prorate for Year 1.** September through December is 4 months: $60,000 × 4/12 = $20,000.\n\nThe answer is $20,000.\n\nOn the exam, a dependent module starts on the later of the two ready dates, never on its own earlier one.",
+      "followups": [
+        "What entry records the module's Year 1 amortization?",
+        "What would the answer be if it worked alone?",
+        "How much amortization does Year 2 carry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00485.mcq-explain-choices": 1,
+    "MCQ-BAR-00485.mcq-concept": 1,
+    "MCQ-BAR-00485.mcq-steps": 1
+  }
+}

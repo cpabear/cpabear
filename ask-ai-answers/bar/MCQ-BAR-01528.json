@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01528",
+  "hash": "dbb1e60e7660",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01528.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $820,000; $180,000. R&D expense includes the people doing the research, contract services performed for the entity's own R&D, and indirect costs clearly related to R&D; general and administrative costs not clearly related to R&D stay out.\n\n**$710,000; $290,000.** This moves the university's $110,000 of fees into general and administrative expense, as if they were professional fees. The university is running experiments on Polar's own project, so its work is contract services, which ASC 730 includes in R&D.\n\n**$750,000; $250,000.** This moves the laboratory's $70,000 of utilities, insurance, and maintenance into general and administrative expense. Those are indirect costs, but they are clearly related to R&D, so a reasonable allocation of them belongs in R&D expense.\n\n**$820,000; $180,000.** This is the answer. R&D is $640,000 + $110,000 + $70,000 = $820,000, and the accounting department's $180,000 is general and administrative.\n\n**$1,000,000; $0.** This charges the accounting department to R&D as well, as if supporting the company made it part of the research. ASC 730 excludes general and administrative costs that are not clearly related to R&D.\n\nThe sales staff's $150,000 is selling expense, so it belongs in neither amount. Notice that the two amounts in every choice add to $1,000,000: each choice places the same costs, and the question is only where each one goes.",
+      "followups": [
+        "How should overhead shared with production be allocated?",
+        "What if Polar ran the experiments for the university instead?",
+        "Is a research manager's salary R&D expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01528.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which personnel, outside services, and indirect costs ASC 730 counts as R&D.\n\n**The idea.** R&D expense should capture what the research effort actually costs: the people, the outside help, and the facilities the work uses. It should not absorb the company's general running costs just because research is part of the business.\n\n**The rule.** R&D expense includes:\n\n- salaries, wages, and benefits of employees engaged in R&D;\n- contract services, the cost of work that outside parties such as contract laboratories and universities perform for the entity's own R&D; and\n- a reasonable allocation of indirect costs clearly related to R&D.\n\nGeneral and administrative costs that are not clearly related to R&D are excluded.\n\n**Applied here.** The research staff's $640,000 is personnel cost. The university's $110,000 is contract services for Polar's own project. The laboratory's $70,000 of utilities, insurance, and maintenance is an indirect cost clearly related to R&D. Together they make $820,000 of R&D expense. The corporate accounting department's $180,000 is not clearly related to research, so it remains general and administrative expense, and the sales staff's $150,000 is selling expense.\n\nThe chapter covers these items in [Personnel, Contract Services, and Indirect Costs](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#personnel-contract-services-and-indirect-costs).",
+      "followups": [
+        "How would Polar allocate a building shared with production?",
+        "Is research Polar performs for a client R&D expense?",
+        "Are legal fees on a patent application R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01528.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each cost into R&D, general and administrative, or selling.**\n   - Research staff salaries and benefits: R&D.\n   - University fees for Polar's own project: R&D (contract services).\n   - Laboratory utilities, insurance, and maintenance: R&D (indirect costs clearly related).\n   - Corporate accounting department: general and administrative.\n   - Sales staff: selling.\n2. **Add the R&D costs.** $640,000 + $110,000 + $70,000 = $820,000.\n3. **Add the general and administrative costs.** $180,000.\n4. **Leave out the selling costs.** The $150,000 of sales salaries is in neither amount.\n\nThe answer is $820,000; $180,000. On the exam, ask of each indirect cost whether it is clearly related to R&D, and of each outside fee whose project the work serves.",
+      "followups": [
+        "What if the laboratory also housed quality control testing?",
+        "Would a share of headquarters rent count as R&D?",
+        "Where is total R&D expense presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01528.mcq-explain-choices": 1,
+    "MCQ-BAR-01528.mcq-concept": 1,
+    "MCQ-BAR-01528.mcq-steps": 1
+  }
+}

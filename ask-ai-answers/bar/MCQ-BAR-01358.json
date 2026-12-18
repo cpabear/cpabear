@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01358",
+  "hash": "2b6f7e658408",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01358.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,650,000. Cash breakeven covers only the fixed costs paid in cash, so noncash fixed costs such as depreciation and amortization come out before dividing by the contribution margin ratio.\n\n**$600,000.** This divides the noncash costs, $180,000 + $60,000 = $240,000, by 40%. Those are the costs to remove, not the costs to cover. Cash breakeven covers the other $660,000.\n\n**$1,650,000.** This is the answer. Cash fixed costs are $900,000 - $180,000 - $60,000 = $660,000, and $660,000 ÷ 40% = $1,650,000.\n\n**$1,800,000.** This removes the depreciation but keeps the $60,000 of patent amortization: $720,000 ÷ 40%. Amortization, like depreciation, spreads an outlay made in the past over later years, so it uses no cash either.\n\n**$2,250,000.** This is the accounting breakeven point, $900,000 ÷ 40%. It covers every fixed cost, including the $240,000 that uses no cash, so it answers whether Grizzly reports a profit, not whether it runs short of cash.\n\nBetween $1,650,000 and $2,250,000 of sales, Grizzly would report an operating loss but still take in more cash than it pays out. The 25% tax rate does not enter, because below accounting breakeven there is no income to tax. The budgeted $3,000,000 is above both points.",
+      "followups": [
+        "Why is cash breakeven a floor, not a target?",
+        "What is Grizzly's margin of safety at budgeted sales?",
+        "What is cash breakeven for Bear Co.'s automated plant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01358.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests cash breakeven. In plain English, ordinary breakeven asks how much a company must sell to avoid reporting a loss. Cash breakeven asks a narrower question: how much must it sell to avoid running short of cash? Some fixed costs, such as depreciation and amortization, spread money already spent over later years, so this year's sales do not have to cover them in cash.\n\nThe rule: cash breakeven = (fixed costs - noncash fixed costs) ÷ contribution margin, per unit or as a ratio. Income taxes do not enter, because below accounting breakeven there is no operating income to tax.\n\nApplied to Grizzly: of its $900,000 of fixed costs, $180,000 of depreciation and $60,000 of patent amortization use no cash, leaving $660,000 of cash fixed costs. At a 40% CM ratio, cash breakeven is $660,000 ÷ 40% = $1,650,000 of sales, against an accounting breakeven point of $900,000 ÷ 40% = $2,250,000. Between the two, Grizzly reports a loss but covers its cash costs.\n\nCash breakeven measures liquidity, not profitability: a company that only breaks even in cash is not earning back what it spent on its equipment and patent. See [Cash Breakeven](/bar/business-analysis-prospective/planning-techniques#cash-breakeven).",
+      "followups": [
+        "Why doesn't the tax rate affect cash breakeven?",
+        "What is Bear Co.'s cash breakeven in coolers?",
+        "Is a loss between the two breakeven points a warning sign?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01358.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the noncash fixed costs.** Depreciation of $180,000 + amortization of $60,000 = $240,000.\n2. **Find cash fixed costs.** $900,000 - $240,000 = $660,000.\n3. **Divide by the CM ratio.** $660,000 ÷ 40% = $1,650,000.\n4. **Compare with accounting breakeven.** $900,000 ÷ 40% = $2,250,000.\n5. **Leave out taxes.** There is no operating income to tax below $2,250,000.\n\nCash breakeven is $1,650,000 of sales. On the exam, strip out every noncash fixed cost, amortization as well as depreciation, before you divide.",
+      "followups": [
+        "What is cash breakeven in units at a $50 price?",
+        "How far can sales fall before cash runs short?",
+        "What if the patent amortization were $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01358.mcq-explain-choices": 1,
+    "MCQ-BAR-01358.mcq-concept": 1,
+    "MCQ-BAR-01358.mcq-steps": 1
+  }
+}

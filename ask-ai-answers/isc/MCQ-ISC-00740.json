@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00740",
+  "hash": "0e63fa45468b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00740.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the token collection is not included in Bear's description of its system. A redundant or compensating control can carry a criterion only if it is in the description, was tested and operated effectively, and addresses the risk in time to meet the commitment. The token collection fails the first condition.\n\n**It is not included in Bear's description of its system.** This is the answer. The opinion covers the controls stated in the description, so a control left out of it cannot support the conclusion that CC6.2 was met, however well it worked. The inspection of HR's checkout records for all 25 sampled departures suggests that the collection meets the other two conditions. If it was in place throughout the period, management could add it to the description, and the service auditor would then test it.\n\n**It is performed by HR rather than by the identity team.** Who performs a control does not matter, as long as it is in the description, tested, and timely. Many access controls depend on HR's part of the process.\n\n**It is a physical control rather than a logical one.** CC6 covers both logical and physical access, and a physical control can address a logical access risk. Signing in to any Bear system requires the token, so taking it back removes a credential the departing employee needs.\n\n**It occurs on the employee's last day, not within 24 hours.** Collecting the token on the last day is sooner than the 24-hour commitment requires. Timing is the token collection's strength, not its problem.\n\nWhatever the service auditor concludes, the 4 late removals out of 25 are reported in the results.",
+      "followups": [
+        "What if the token collection had been in the description?",
+        "How should the 4 late removals appear in the results?",
+        "Can management add a control to the description late?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00740.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests when a control other than the one that failed can still carry a criterion.\n\nThe idea: the service auditor reaches its conclusion for the criterion as a whole, considering every control that addresses it. So when one control fails, another may still show that the criterion was met. A **redundant** control independently addresses the same risk; a **compensating** control makes up for a weakness in another. Either counts only if it passes three conditions:\n\n| Condition | Bear's token collection |\n|---|---|\n| It is in the description | No |\n| It was tested and operated effectively | Appears met: all 25 sampled tokens were collected on the last day |\n| It addresses the risk in time to meet the commitment | Yes: the last day is within 24 hours |\n\nThe first condition is not a formality. The opinion covers the system as the description presents it, so it can rest only on controls that the description includes. A control management points to during fieldwork is not part of the system the report describes to users.\n\nApplied to Bear, the identity team's removal control was late for 4 of 25 departures, more than the methodology tolerates. The token collection would otherwise be a strong candidate: HR performing it does not matter, being physical does not matter because CC6 covers physical as well as logical access, and the last day is within the commitment. But it is not in the description, so the service auditor cannot rely on it. If it operated all period, management could add it to the description and the service auditor would test it. See [Other Controls That Address the Criterion](/isc/soc-engagements/evaluating-soc-2-controls#other-controls-that-address-the-criterion).",
+      "followups": [
+        "What is the difference between redundant and compensating controls?",
+        "Why can't a quarterly access review make up for late removals?",
+        "What qualitative factors weigh in deciding whether CC6.2 was met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00740.mcq-explain-choices": 2,
+    "MCQ-ISC-00740.mcq-concept": 2,
+    "MCQ-ISC-00740.mcq-remember": 2
+  }
+}

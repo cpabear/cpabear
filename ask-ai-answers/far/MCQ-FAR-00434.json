@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00434",
+  "hash": "24636f4273f3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00434.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. This restructuring combines two methods, and the debtor takes them in order: first reduce the debt by the fair value of the equity granted, then apply the modification-of-terms test to what is left.\n\nThe debt's carrying amount, including accrued interest, is $900,000 + $90,000 = $990,000. The shares are worth 20,000 × $15 = $300,000, leaving $990,000 - $300,000 = $690,000. Future payments under the new terms are $500,000 + 3 × ($500,000 × 4%) = $500,000 + $60,000 = $560,000.\n\n**$130,000.** This is the answer: $690,000 - $560,000 = $130,000. The restructured note is carried at $560,000.\n\n**$190,000.** This compares the remaining $690,000 with the new $500,000 principal alone. The test uses all future cash payments, including the $60,000 of interest still to be paid.\n\n**$410,000.** This reduces the debt by the shares' $20,000 par value instead of their fair value: $990,000 - $20,000 - $560,000 = $410,000. Shares granted in a restructuring are measured at fair value, $300,000. Par only splits that amount between common stock and additional paid-in capital.\n\n**$690,000.** This treats the shares as settling the whole debt: $990,000 - $300,000. The shares settle only $300,000 of it. The rest stays outstanding under the new terms and produces a gain only to the extent it exceeds the future payments.\n\nThe 9% market rate is there to distract, because the modification test uses undiscounted payments.\n\n```journal\nDec 31, Year 2\nDr. Notes payable[l] 900,000\nDr. Interest payable[l] 90,000\nCr. Common stock[e] 20,000\nCr. Additional paid-in capital[e] 280,000\nCr. Restructured note payable[l] 560,000\nCr. Gain on restructuring[g] 130,000\n```",
+      "followups": [
+        "What if future payments had exceeded $690,000?",
+        "Why does issuing the shares produce no gain by itself?",
+        "How are later interest payments on the note recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00434.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a troubled debt restructuring that mixes two methods: the bank takes shares for part of the debt and modifies the terms of the rest. The debtor handles the pieces in a fixed order.\n\n**Step one: the equity granted.** Kodiak records the shares at fair value, 20,000 × $15 = $300,000, and reduces the carrying amount of the debt by that amount. This step produces no gain on restructuring. The debt's carrying amount, including accrued interest, falls from $990,000 to $690,000.\n\n**Step two: the modification test on what remains.** Kodiak compares the remaining $690,000 with the total undiscounted future payments under the new terms: $500,000 of principal plus three years of $20,000 interest, or $560,000. A gain is recognized only if the remaining carrying amount exceeds those payments.\n\n| Item | Amount |\n|---|--:|\n| Carrying amount of debt ($900,000 + $90,000) | $990,000 |\n| Less fair value of shares | (300,000) |\n| Remaining carrying amount | $690,000 |\n| Less total future payments | (560,000) |\n| Gain on restructuring | $130,000 |\n\nThe restructured note is carried at $560,000, so later payments reduce it with no interest expense. Had the payments exceeded $690,000, there would be no gain: the note would stay at $690,000, and a new effective rate would apply.\n\nThat is why the answer is $130,000. See [Combination of Types](/far/liabilities/long-term-liabilities-and-bonds#combination-of-types).",
+      "followups": [
+        "How is the $300,000 split between stock and paid-in capital?",
+        "What if the bank had taken land instead of shares?",
+        "Why isn't the 9% market rate used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00434.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the debt's carrying amount.** $900,000 + $90,000 = $990,000.\n2. **Measure the shares at fair value.** 20,000 × $15 = $300,000. Par, 20,000 × $1 = $20,000, goes to common stock, and $280,000 to additional paid-in capital.\n3. **Reduce the debt by the shares.** $990,000 - $300,000 = $690,000.\n4. **Total the future payments under the new terms.** Annual interest is $500,000 × 4% = $20,000, so $500,000 + 3 × $20,000 = $560,000.\n5. **Compare.** $690,000 exceeds $560,000, so the gain on restructuring is $690,000 - $560,000 = $130,000.\n6. **Set the restructured note.** It is carried at $560,000.\n\nKodiak reports a $130,000 gain on restructuring.\n\nOn the exam, do not compute the gain until the shares or assets transferred have been taken off the debt at fair value. The order of the steps is exactly what the wrong choices test.",
+      "followups": [
+        "What if the shares were worth $20 each?",
+        "How is each later $20,000 payment recorded?",
+        "What if the shares had settled the whole debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00434.mcq-explain-choices": 1,
+    "MCQ-FAR-00434.mcq-concept": 1,
+    "MCQ-FAR-00434.mcq-steps": 1
+  }
+}

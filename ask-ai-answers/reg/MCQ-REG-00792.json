@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00792",
+  "hash": "246211222b4d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00792.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. Lee's $30,000 payment on the guarantee and his $40,000 loan to Grizzly both leave Grizzly owing money to Lee himself: $30,000 + $40,000 = $70,000.\n\n**$30,000.** This leaves out the $40,000 Lee lent Grizzly because the money came from his bank. What matters is to whom the corporation owes the money, not where the cash came from. Grizzly's note runs to Lee, so the loan creates debt basis, even though Lee owes his own bank in turn.\n\n**$40,000.** This leaves out the $30,000 Lee paid on the guarantee, perhaps because a guarantee alone creates no basis. Signing the guarantee created nothing, but paying the bank $30,000 from his savings makes Lee Grizzly's creditor for that amount, so it creates debt basis.\n\n**$70,000.** This is the answer. The guarantee payment adds $30,000 and the back-to-back loan adds $40,000. The $70,000 Grizzly still owes the bank on the guaranteed loan ($100,000 - $30,000) adds nothing, because Lee has not paid it.\n\n**$95,000.** This also counts the brother's $25,000 loan: $70,000 + $25,000. Debt basis comes only from debt the corporation owes the shareholder himself. A loan from a relative, like a loan from a bank, is owed to someone else, and there is no family attribution for debt basis.\n\nThe question asks for debt basis before the year's income or loss, so no loss reduces the $70,000 yet.",
+      "followups": [
+        "What if Lee later pays the remaining $70,000 to the bank?",
+        "Would a loan from another company Lee owns count?",
+        "How would a 2026 loss use Lee's debt basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00792.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two refinements of the rule that S corporation shareholders get debt basis only from their own loans to the corporation.\n\nThe idea in plain English: debt basis measures money the shareholder has actually put at risk with the corporation, as its creditor. So the test is always, \"Does the corporation owe this money to the shareholder?\"\n\n- **Payment on a guarantee.** A guarantee alone creates no basis. But once the shareholder pays the lender with his own money, the corporation owes him for that amount, so he gets debt basis for what he paid. The unpaid part of the loan still adds nothing.\n- **Back-to-back loan.** If the shareholder borrows personally and lends the proceeds to the corporation, the corporation's debt runs to him, so it creates debt basis, even though a bank supplied the cash.\n- **Loans from anyone else**, such as a relative or another company the shareholder owns, create no basis for the shareholder.\n\n| Event | Does Grizzly owe Lee? | Debt basis |\n|---|---|---:|\n| Lee pays $30,000 on the guarantee | Yes | $30,000 |\n| Lee lends Grizzly $40,000 he borrowed | Yes | 40,000 |\n| Brother lends Grizzly $25,000 | No | 0 |\n| Remaining guaranteed bank debt | No | 0 |\n| Total | | $70,000 |\n\nSee [Payments on a guarantee and back-to-back loans](/reg/taxation-of-entities/s-corporation#payments-on-a-guarantee-and-back-to-back-loans).",
+      "followups": [
+        "Why does a guarantee alone create no basis?",
+        "What if Lee had signed the guarantee but paid nothing?",
+        "How does this differ from a partner's share of debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00792.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with debt basis at the beginning of the year.** $0.\n2. **Test the guarantee payment.** Lee paid the bank $30,000 of his own money, so Grizzly now owes Lee that amount. Add $30,000.\n3. **Leave out the unpaid guaranteed debt.** $100,000 - $30,000 = $70,000 is still owed to the bank, not to Lee. Add nothing.\n4. **Test the back-to-back loan.** Grizzly's note is payable to Lee, even though Lee borrowed the cash from his bank. Add $40,000.\n5. **Test the brother's loan.** Grizzly owes the brother, not Lee. Add nothing.\n6. **Total.** $30,000 + $40,000 = $70,000.\n\nOn the exam, follow the note, not the cash: ask who holds the corporation's promise to repay. Only a note payable to the shareholder, or a debt he has paid off for the corporation, builds his debt basis.",
+      "followups": [
+        "What if Lee had paid the bank $50,000 instead?",
+        "What if Grizzly owed Lee on open account instead?",
+        "Does Lee's personal bank loan add any basis itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00792.mcq-explain-choices": 1,
+    "MCQ-REG-00792.mcq-concept": 1,
+    "MCQ-REG-00792.mcq-steps": 1
+  }
+}

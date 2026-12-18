@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01142",
+  "hash": "49bd988058c7",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01142.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A scope limitation, which usually rules out an unmodified opinion.\" Written representations are required evidence, so when management refuses one, the service auditor cannot obtain everything it needs.\n\n**A scope limitation.** This is the answer. The representation that management has provided all relevant information and the access agreed to is one of the standard representations, and refusing it limits the evidence available to the service auditor. After discussing the refusal with management and reconsidering management's integrity and the reliability of other evidence, the service auditor takes appropriate action: depending on which representations are missing, a qualified opinion, a disclaimer, or withdrawal.\n\n**A deviation.** A deviation is an instance in which a control did not operate as designed, and it is reported in the description of tests. Management's refusal to give a representation is not a control that failed to operate.\n\n**A subsequent event.** Subsequent events are events between the end of the period and the report date that could significantly affect management's assertion, such as a breach discovered in January. A refusal to provide representations is a limit on evidence, not an event of that kind.\n\n**A matter of form only.** Written representations are required in every SOC 1® and SOC 2® engagement, and tests cannot replace them. A refusal to confirm that all relevant information was provided also casts doubt on the evidence the tests relied on.\n\nThe 3 deviations found in testing are reported in the description of tests either way. They are not what affects the opinion here.",
+      "followups": [
+        "What should the service auditor do first after a refusal?",
+        "As of what date are representations made?",
+        "Who provides representations under the inclusive method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01142.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the role of management's written representations and what follows when management refuses to give one.\n\nThe idea: some things only management can confirm, such as that it has handed over everything relevant and disclosed what it knows. The service auditor gets those confirmations in writing, and without them its evidence has a gap that testing cannot fill.\n\nThe rule: the service auditor must obtain written representations from service organization management in every SOC 1® and SOC 2® engagement, dated as of the date of the service auditor's report. Management reaffirms its assertion; accepts responsibility for the description, the assertion, and selecting the criteria; confirms that it has provided all relevant information and access agreed to; and states that it has disclosed known deviations, design deficiencies, fraud, noncompliance, system incidents (in SOC 2®), and events after the period that could significantly affect its assertion. If management refuses a requested representation, the service auditor discusses the matter, reconsiders management's integrity and the reliability of other evidence, and takes appropriate action. The refusal is a scope limitation that usually rules out an unmodified opinion and can lead to a qualified opinion, a disclaimer, or withdrawal.\n\nApplied here: Polar's management struck out the representation about providing all relevant information and access. That refusal is a scope limitation, whatever the tests found.\n\nSee [Management's Written Representations](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-written-representations) in the chapter.",
+      "followups": [
+        "Can an oral representation replace the written one?",
+        "Does subservice management give representations under carve-out?",
+        "Why are representations dated as of the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01142.mcq-explain-choices": 1,
+    "MCQ-ISC-01142.mcq-concept": 1
+  }
+}

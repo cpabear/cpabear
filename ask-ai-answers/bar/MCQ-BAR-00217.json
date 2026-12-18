@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00217",
+  "hash": "421f3b69f740",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00217.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 12,000 packs. A bundle of two Day packs and three Expedition packs earns contribution margin of 2 × ($30 - $18) + 3 × ($50 - $30) = $24 + $60 = $84. Breakeven is $336,000 ÷ $84 = 4,000 bundles, and each bundle holds three Expedition packs: 4,000 × 3 = 12,000.\n\n**4,000 packs.** This stops at the number of bundles. The question asks for Expedition packs, and each bundle holds three.\n\n**12,000 packs.** This is the answer, as computed above.\n\n**12,600 packs.** This uses a simple average contribution margin, ($12 + $20) ÷ 2 = $16, so breakeven is $336,000 ÷ $16 = 21,000 packs, and 60% of them, 12,600, are Expedition packs. Kodiak sells more of the higher-margin Expedition pack, so the weighted average is $84 ÷ 5 = $16.80, and total breakeven is $336,000 ÷ $16.80 = 20,000 packs.\n\n**20,000 packs.** This is the total breakeven volume of both products. Only three of every five packs sold are Expedition packs: 20,000 × 3/5 = 12,000.",
+      "followups": [
+        "How many Day packs does Kodiak sell at breakeven?",
+        "What is Kodiak's breakeven in sales dollars?",
+        "What if the mix were three Day packs to two Expedition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00217.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the composite unit method for multi-product breakeven, and the last step candidates often skip: converting bundles back into units of each product.\n\nThe idea: when products sell in a fixed ratio, treat one bundle in that ratio as if it were a single product. Find the bundle's contribution margin, divide fixed costs by it, and you have breakeven in bundles. Then multiply by what each bundle contains.\n\nThe rule:\n\nBreakeven bundles = Fixed costs ÷ Contribution margin per bundle\n\n| | Day | Expedition | Bundle |\n|---|---:|---:|---:|\n| Units in a bundle | 2 | 3 | 5 |\n| CM per unit | $12 | $20 | |\n| CM in a bundle | $24 | $60 | $84 |\n| Breakeven units (4,000 bundles) | 8,000 | 12,000 | 20,000 |\n\n$336,000 ÷ $84 = 4,000 bundles, which hold 8,000 Day packs and 12,000 Expedition packs. To check: 8,000 × $12 + 12,000 × $20 = $96,000 + $240,000 = $336,000, exactly the fixed costs.\n\nThe chapter lists stopping at composite units as a common trap: 4,000 bundles is not the answer to a question that asks for Expedition packs. See [Several Products and the Sales Mix](/bar/business-analysis-prospective/planning-techniques#several-products-and-the-sales-mix).",
+      "followups": [
+        "How does the weighted-average CM per unit method compare?",
+        "Why does a simple average CM give the wrong answer?",
+        "What if Kodiak wanted $42,000 of operating income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00217.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find each pack's contribution margin.** Day: $30 - $18 = $12. Expedition: $50 - $30 = $20.\n2. **Build a bundle at the mix.** Two Day packs and three Expedition packs.\n3. **Find the bundle's contribution margin.** 2 × $12 + 3 × $20 = $24 + $60 = $84.\n4. **Find breakeven in bundles.** $336,000 ÷ $84 = 4,000 bundles.\n5. **Convert to Expedition packs.** 4,000 × 3 = 12,000.\n6. **Check.** Day packs: 4,000 × 2 = 8,000. Then 8,000 × $12 + 12,000 × $20 = $336,000.\n\nThe answer is 12,000 packs.\n\nOn the exam, reread what the question asks for once you have the bundles: total units, units of one product, or sales dollars. Two of the wrong choices here are the bundle count and the total.",
+      "followups": [
+        "What is the weighted-average CM per pack?",
+        "What if fixed costs rose by $84,000?",
+        "What if the Expedition pack's variable cost rose to $34?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00217.mcq-explain-choices": 1,
+    "MCQ-BAR-00217.mcq-concept": 1,
+    "MCQ-BAR-00217.mcq-steps": 1
+  }
+}

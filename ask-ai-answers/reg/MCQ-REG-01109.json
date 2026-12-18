@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01109",
+  "hash": "cd6fe613a7c5",
+  "answers": [
+    {
+      "id": "MCQ-REG-01109.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the child tax credit. Filing separately costs a married taxpayer many benefits, but the child tax credit is not one of them; it only phases out at a lower threshold than on a joint return.\n\n**The child and dependent care credit.** On a separate return, this credit is available only to a spouse who is legally separated or who lived apart from the other spouse for the last six months of the year. Kay and Lou lived together all year, so Kay cannot claim it, even though she pays for after-school care so she can work.\n\n**The deduction for qualified tips.** A married taxpayer must file jointly to claim the deduction for qualified tips, as for the senior deduction and the deduction for qualified overtime. Kay's tips as a server do not help her on a separate return.\n\n**The student loan interest deduction.** This deduction is simply not available to a married taxpayer filing separately, whatever the couple's living arrangements.\n\n**The child tax credit.** This is the answer. A separate filer may claim it for a qualifying child, and its phase-out begins at $200,000 of modified AGI for every filer other than a joint return. Kay's modified AGI is $80,000, well below that, so she claims the full credit for her son, age 10.\n\n| Benefit | Available on Kay's separate return? |\n|---|---|\n| Child and dependent care credit | No (lived together) |\n| Qualified tips deduction | No (joint return required) |\n| Student loan interest deduction | No |\n| Child tax credit | Yes |",
+      "followups": [
+        "What if Kay and Lou had lived apart since May?",
+        "Can Kay take the standard deduction if Lou itemizes?",
+        "What is the capital loss limit for a separate return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01109.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a married taxpayer gives up by filing separately.\n\nThe idea: married filing separately is the least favorable status, and the tax law discourages it by withholding a long list of benefits. Couples still choose it, for example to keep one spouse from being liable for the other's tax, as Kay does here, or to clear the 7.5% medical floor on a lower separate AGI.\n\nThe rule, as the chapter lists it:\n\n- The standard deduction is half the joint amount, and if one spouse itemizes, the other must too.\n- Education credits and the student loan interest deduction are not available.\n- The earned income credit, the child and dependent care credit, and the adoption credit are available only to a spouse who is legally separated or lived apart from the other spouse for the last six months of the year.\n- The senior deduction and the deductions for qualified tips and overtime require a joint return.\n- The SALT cap, the capital loss limit, and many phase-out thresholds are cut in half.\n\nApplied to Kay: she and Lou lived together all year, so the care credit is out; her tips deduction needs a joint return; and the student loan interest deduction is barred outright. The child tax credit is not on the list. Its phase-out starts at $200,000 of modified AGI for a separate filer, and Kay's is $80,000, so she claims it for her son.\n\nSee [5. Married Filing Separately (MFS)](/reg/taxation-of-individuals/filing-status#5-married-filing-separately-mfs) for the full list.",
+      "followups": [
+        "When does filing separately make sense despite these costs?",
+        "How are Social Security benefits taxed for separate filers living together?",
+        "Can Kay and Lou switch to a joint return later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01109.mcq-explain-choices": 1,
+    "MCQ-REG-01109.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00995",
+  "hash": "ef98345ca26b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00995.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Cash dividends of $246,000.\" The equity statement deducts dividends declared from retained earnings, and the statement of cash flows reports dividends paid as a financing outflow. Bear declared and paid in the same year, so the same $246,000 appears in both.\n\n**Other comprehensive income of $1,500.** OCI appears in the statement of comprehensive income and in the AOCI column of the equity statement, but it records changes in the fair value of Bear's securities, not cash received or paid, so it is not in the statement of cash flows.\n\n**Gain on sale of equipment of $15,000.** The gain appears in the income statement and is subtracted in operating activities. But it reaches the equity statement only inside net income, not as a line of its own.\n\n**Deferred income taxes of $20,000.** Deferred tax expense is added back in operating activities and shown in the income tax note. Like the gain, it reaches equity only as part of net income.\n\n**Cash dividends of $246,000.** This is the answer. The equity statement shows \"Cash dividends, $1.20 per share\" of ($246,000) in the retained earnings column, and the financing section shows \"Cash dividends paid\" of ($246,000).\n\nThe December timing matters. Had Bear declared the dividend in December, Year 2, but paid it in January, Year 3, the equity statement would still show $246,000 declared, but the Year 2 statement of cash flows would show no payment, and the balance sheet would carry a dividends payable.",
+      "followups": [
+        "Do stock issues also appear in both statements?",
+        "Why isn't OCI a cash flow?",
+        "Where does net income appear in each statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00995.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the statement of changes in stockholders' equity and the statement of cash flows overlap. They measure different things: the equity statement explains how each equity balance changed, on the accrual basis, while the statement of cash flows explains how cash changed.\n\nNet income is in both, as a row of the retained earnings column and the first line of operating activities. Beyond it, an item appears in both as a line of its own only if it is a change in equity that is also a cash flow. Transactions with owners settled in cash are: stock issued for cash, treasury stock bought for cash, and dividends paid. Bear's dividends qualify because it declared and paid them in the same year, so the $246,000 declared in the retained earnings column is also the $246,000 paid in financing activities.\n\nThe other three choices each miss one of the two statements:\n\n| Item | Equity statement | Statement of cash flows |\n|---|---|---|\n| OCI, $1,500 | Own line, in the AOCI column | Not a cash flow |\n| Gain on equipment, $15,000 | Only inside net income | Subtracted in operating activities |\n| Deferred income taxes, $20,000 | Only inside net income | Added back in operating activities |\n| Cash dividends, $246,000 | Own line, in retained earnings | Financing outflow |\n\nBear's stock issue ($400,000) and treasury stock purchase ($225,000) also appear in both statements, but the question offers only the dividend. See [Statements of Changes in Stockholders' Equity](/far/financial-statement-presentation/sample-financial-statements#statements-of-changes-in-stockholders-equity).",
+      "followups": [
+        "What if the dividend were paid in January, Year 3?",
+        "Why is the treasury stock purchase a financing outflow?",
+        "How does the equity statement tie to the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00995.mcq-explain-choices": 1,
+    "MCQ-FAR-00995.mcq-concept": 1,
+    "MCQ-FAR-00995.mcq-remember": 1
+  }
+}

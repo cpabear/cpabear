@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00748",
+  "hash": "6336f9e952d6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00748.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. The transfer is a sale, because the leaseback is an operating lease and the repurchase option meets both conditions that keep an option from blocking a sale. Grizzly recognizes the full gain: $450,000 - $300,000 = $150,000.\n\n**$0.** This treats any repurchase option as preventing a sale. An option does not, as long as the exercise price is the asset's fair value at the time of exercise and substantially similar assets are readily available in the market. Grizzly's option meets both, so Kodiak obtains control and the transfer is a sale.\n\n**$50,000.** This defers the $150,000 gain and recognizes it evenly over the three-year leaseback: $150,000 ÷ 3. Under ASC 842, the gain on a transfer that qualifies as a sale is recognized in full at the sale.\n\n**$120,000.** This recognizes only the part of the gain that relates to the rights transferred to Kodiak, as IFRS does. Under U.S. GAAP, the seller-lessee recognizes the full gain.\n\n**$150,000.** This is the answer. The sale is at fair value, so the gain is the $450,000 price less the $300,000 carrying amount.\n\nThe $90,000 present value of the leaseback payments does not affect the gain. It becomes Grizzly's right-of-use asset and lease liability for the leaseback.",
+      "followups": [
+        "What if Grizzly's option price were fixed at $400,000?",
+        "What would make this leaseback a finance lease?",
+        "How does Kodiak record the purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00748.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a sale and leaseback counts as a sale, and what the seller-lessee recognizes when it does.\n\nThe idea: Grizzly raises cash by selling the equipment and keeps using it by leasing it back. Whether that is really a sale depends on whether Kodiak got control of the equipment. If Grizzly kept control, through a leaseback that is in substance a purchase or a right to buy the asset back at something other than its fair value, nothing was really sold.\n\nThe rule: the transfer is a sale under ASC 606 unless:\n\n- the leaseback is a finance lease for the seller-lessee, or\n- the seller-lessee has an option to repurchase the asset, unless the exercise price is the asset's fair value at the time of exercise **and** substantially similar assets are readily available in the market.\n\nIf it is a sale at fair value, the seller-lessee derecognizes the asset, recognizes the full gain or loss, and accounts for the leaseback like any other lease.\n\nGrizzly's leaseback is operating, and its option is at fair value with similar equipment readily available, so both tests are passed:\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 450,000\nCr. Equipment[a] 300,000\nCr. Gain on Sale of Equipment[g] 150,000\n```\n\n```journal\nJan 1, Year 1\nDr. Right-of-Use Asset[a] 90,000\nCr. Lease Liability[l] 90,000\n```\n\nThe gain is $150,000. See [Sale and Leaseback Transactions](/bar/technical-accounting-combinations-and-reporting/leases#sale-and-leaseback-transactions).",
+      "followups": [
+        "Why does a finance leaseback mean control never passed?",
+        "What if the sale price were above fair value?",
+        "What expense does Grizzly report on the leaseback in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00748.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the leaseback.** It is an operating lease, so it does not block a sale. (Three of eight years is 37.5% of the remaining life, and $90,000 is 20% of fair value.)\n2. **Check the repurchase option.** The price is fair value at exercise, and similar equipment is readily available, so the option does not block a sale either.\n3. **Conclude.** Kodiak obtains control: the transfer is a sale.\n4. **Check the price.** $450,000 is fair value, so there is no off-market adjustment.\n5. **Compute the gain.** $450,000 - $300,000 = $150,000, recognized in full at the sale.\n6. **Record the leaseback.** Right-of-use asset and lease liability of $90,000; this does not change the gain.\n\nThe answer is $150,000.\n\nOn the exam, a repurchase option needs both conditions to pass: a fair value price **and** readily available similar assets. Missing either one makes the transfer a failed sale.",
+      "followups": [
+        "What if similar equipment were not readily available?",
+        "How would a failed sale change Grizzly's entries?",
+        "Does the leaseback ever change the gain amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00748.mcq-explain-choices": 1,
+    "MCQ-BAR-00748.mcq-concept": 1,
+    "MCQ-BAR-00748.mcq-steps": 1
+  }
+}

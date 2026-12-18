@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01228",
+  "hash": "86ed350fb4a7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01228.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. A change in terms that is not a troubled debt restructuring is a modification when the present values differ by less than 10%, and in a modification, fees paid to the lender are amortized as an adjustment of interest expense while third-party costs are expensed as incurred.\n\n**$0.** This defers both costs. The lender's fee is indeed deferred, through a new effective rate, but the $8,000 paid to Polar's attorneys is a third-party cost, which is expensed as incurred in a modification.\n\n**$8,000.** This is the answer. The 6% difference in present values is under 10%, so the change is a modification. The $8,000 of attorneys' fees is expensed now, and the $20,000 fee paid to the lender adjusts interest expense over the remaining four years.\n\n**$20,000.** This reverses the two treatments, expensing the lender's fee and deferring the attorneys' fees. In a modification it is the other way around: lender fees are amortized, and third-party costs are expensed.\n\n**$28,000.** This expenses both costs at once. Only the third-party costs are expensed when incurred; the lender's fee is spread over the remaining term.\n\nThe treatment flips for an extinguishment, which makes the table worth remembering:\n\n| | Modification (under 10%) | Extinguishment (10% or more) |\n|---|---|---|\n| Fees paid to the lender | Amortized as an adjustment of interest expense | Included in the gain or loss |\n| Third-party costs | Expensed as incurred | Issue costs of the new debt |",
+      "followups": [
+        "What if the present values differed by 12%?",
+        "How does the $20,000 fee change future interest expense?",
+        "Why does Polar's financial condition matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01228.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a change in debt terms that is not a troubled debt restructuring is accounted for, and what happens to the costs of making the change.\n\nThe idea: when a healthy borrower renegotiates its debt, the accounting depends on how big the change is. A small change is treated as the same loan with new terms, a modification. A big change is treated as paying off the old loan and taking out a new one, an extinguishment.\n\nThe rule: the new terms are substantially different if the present value of the new cash flows, including fees paid to the lender, differs by at least 10% from the present value of the remaining old cash flows, both discounted at the original effective rate. Under 10% is a modification:\n\n- The old carrying amount continues, with a new effective rate applied prospectively.\n- Fees paid to the lender are amortized as an adjustment of interest expense.\n- Third-party costs are expensed as incurred.\n\nPolar is not in financial difficulty, so this is not a troubled debt restructuring. The present values differ by 6%, so it is a modification. The $8,000 paid to the attorneys is expensed on January 1, Year 3, and the $20,000 paid to the lender is amortized through interest expense over the four remaining years.\n\nSee [Modification or Extinguishment](/far/liabilities/long-term-liabilities-and-bonds#modification-or-extinguishment).",
+      "followups": [
+        "What gain or loss arises in an extinguishment?",
+        "How is the new debt measured in an extinguishment?",
+        "Which rate discounts the cash flows in the 10% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01228.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Rule out a troubled debt restructuring.** Polar is not in financial difficulty, so go to the 10% test.\n2. **Apply the 10% test.** The present values differ by 6%, less than 10%, so the change is a modification.\n3. **Classify each cost.** The $20,000 fee is paid to the lender; the $8,000 is paid to a third party, the attorneys.\n4. **Apply the modification treatment.** Lender fees are amortized as an adjustment of interest expense; third-party costs are expensed as incurred.\n5. **Expense now.** $8,000.\n\nPolar expenses $8,000 on January 1, Year 3. On the exam, decide between modification and extinguishment first; the treatment of each cost follows from that.",
+      "followups": [
+        "What if the change had been an extinguishment?",
+        "How is the 10% difference computed?",
+        "Would financial difficulty change the analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01228.mcq-explain-choices": 1,
+    "MCQ-FAR-01228.mcq-concept": 1,
+    "MCQ-FAR-01228.mcq-steps": 1
+  }
+}

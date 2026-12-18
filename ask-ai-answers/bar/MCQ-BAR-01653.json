@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01653",
+  "hash": "4026131fd9f9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01653.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,050,000. Ending net assets equal beginning net assets plus additions minus deductions, so the one missing addition is whatever makes the statement balance.\n\n**$960,000.** This leaves out the $90,000 of administrative expenses: $900,000 + $1,500,000 - $1,440,000. Trustee, recordkeeping, audit, and legal fees are deductions, so the additions must be $90,000 larger to reach the same ending balance.\n\n**$1,050,000.** This is the answer. Net assets rose $900,000. Deductions are $1,500,000 + $90,000 = $1,590,000, so total additions are $2,490,000. The other additions are $480,000 + $760,000 + $200,000 = $1,440,000, leaving $1,050,000 of employer contributions.\n\n**$1,300,000.** This is Kodiak's net periodic pension cost, the sponsor's expense in its own statements under ASC 715. It measures what the pension costs Kodiak for the year, not what Kodiak paid or committed to pay into the plan, and it plays no part in the plan's statements.\n\n**$1,550,000.** This counts only the $260,000 of realized appreciation and leaves out the $500,000 that is unrealized: $900,000 + $1,590,000 - ($480,000 + $260,000 + $200,000). Plan investments are at fair value, and net appreciation combines realized and unrealized gains, so all $760,000 is an addition.\n\n| Statement of changes | Amount |\n|---|---|\n| Interest and dividends | $480,000 |\n| Net appreciation in fair value | 760,000 |\n| Employer contributions | 1,050,000 |\n| Participant contributions | 200,000 |\n| Total additions | 2,490,000 |\n| Benefits paid | (1,500,000) |\n| Administrative expenses | (90,000) |\n| Net increase | 900,000 |\n| Net assets, January 1 | 12,000,000 |\n| Net assets, December 31 | $12,900,000 |",
+      "followups": [
+        "Why is Kodiak's pension cost not the plan's contribution?",
+        "How would a contribution receivable affect this amount?",
+        "What other items can be additions in a pension plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01653.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the statement of changes in net assets available for benefits fits together.\n\nThe idea: the statement explains why net assets moved during the year. Money comes in as investment income and contributions, and goes out as benefits and expenses. Because the statement always ties beginning net assets to ending net assets, any one missing line can be found from the rest.\n\nThe rule: additions are investment income (interest, dividends, and net appreciation in fair value, which combines realized and unrealized gains and losses), employer contributions, and participant contributions. Deductions are benefits paid and administrative expenses. Ending net assets equal beginning net assets plus additions minus deductions. The sponsor's net periodic pension cost belongs in the sponsor's own statements and does not appear in the plan's.\n\nApplied here: Kodiak's plan grew from $12,000,000 to $12,900,000, a $900,000 increase. Deductions were $1,590,000, so additions were $2,490,000. Interest and dividends, all $760,000 of net appreciation, and participant contributions add up to $1,440,000, leaving $1,050,000 of employer contributions. Kodiak's $1,300,000 of pension cost does not enter the computation.\n\nThe chapter prepares the full statement in [Practice Problem](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#practice-problem).",
+      "followups": [
+        "How is net appreciation in fair value computed?",
+        "Does this statement include accumulated plan benefits?",
+        "How does this statement tie to the statement of net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01653.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the net increase.** $12,900,000 - $12,000,000 = $900,000.\n2. **Total the deductions.** Benefits paid $1,500,000 + administrative expenses $90,000 = $1,590,000.\n3. **Find total additions.** Net increase + deductions: $900,000 + $1,590,000 = $2,490,000.\n4. **Total the known additions.** Interest and dividends $480,000 + net appreciation $760,000 (realized and unrealized) + participant contributions $200,000 = $1,440,000.\n5. **Solve for employer contributions.** $2,490,000 - $1,440,000 = $1,050,000.\n6. **Ignore the sponsor's pension cost.** The $1,300,000 belongs in Kodiak's own statements.\n\nEmployer contributions are $1,050,000. On the exam, write out the rollforward, beginning plus additions minus deductions equals ending, and solve for the one unknown.",
+      "followups": [
+        "What if the unrealized $500,000 had been a loss?",
+        "Would a contribution receivable at year-end be included?",
+        "How would participant loans affect this rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01653.mcq-explain-choices": 1,
+    "MCQ-BAR-01653.mcq-concept": 1,
+    "MCQ-BAR-01653.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01682",
+  "hash": "edea18dbb5e2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01682.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Our opinion is not modified with respect to this matter.\" When substantial doubt remains and the disclosure is adequate, a nonissuer's report keeps an unmodified opinion and adds a separate going concern section that ends with this sentence.\n\n**\"Our opinion is not modified...\"** This is the answer. The AICPA's going concern section closes with it, telling users that the section draws attention to an uncertainty rather than changing the opinion. The PCAOB's explanatory paragraph for an issuer has no such sentence, but Sloth is a nonissuer.\n\n**\"Accordingly, our opinion ... is qualified.\"** Adequately disclosed substantial doubt is neither a misstatement nor a scope limitation, so it does not modify the opinion. A going concern section never turns an unmodified opinion into a qualified one.\n\n**\"We expect that Sloth will be unable to pay its debts...\"** The auditor is not predicting the future. The section describes the conditions and the substantial doubt, using the terms \"substantial doubt\" and \"going concern,\" and points to the note; it does not forecast how the uncertainty will turn out.\n\n**\"Because of this uncertainty, we do not express an opinion.\"** A disclaimer responds to a scope limitation or, rarely, to several significant uncertainties together. One uncertainty with adequate disclosure calls for an unmodified opinion with a going concern section.\n\nThe section, headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern\" (the AICPA illustration says \"Company's\"), also refers to the note describing the conditions and management's plans, and it must avoid conditional language such as \"may be unable to continue.\"",
+      "followups": [
+        "Where does this section go in a nonissuer's report?",
+        "How would an issuer's report word this differently?",
+        "What if Sloth's note on the doubt were inadequate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01682.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor reports when substantial doubt remains and the entity's disclosure of it is adequate.\n\n**The idea.** Substantial doubt is an uncertainty, not an error. If management has told users about it properly, the statements are not misstated, so the opinion stays unmodified. The auditor's job in the report is to point users to the uncertainty in words they cannot miss.\n\n**The rule.** The opinion is not modified. For a nonissuer, AU-C 570 calls for a separate section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern,\" which in the AICPA illustrations follows the Basis for Opinion section. The section:\n\n- Uses the terms \"substantial doubt\" and \"going concern\"\n- Avoids conditional language, such as saying the entity \"may\" be unable to continue\n- Refers to the note that describes the conditions and management's plans\n- States that the opinion is not modified\n\nFor an issuer, AS 2415 calls for an explanatory paragraph immediately following the opinion paragraph, without the closing sentence about the opinion.\n\n**Applied here.** Sloth is a nonissuer, the doubt remains, and its note is adequate, with no other reason to modify the opinion. So the report carries an unmodified opinion and a going concern section that ends with \"Our opinion is not modified with respect to this matter.\" A qualified opinion, a forecast of failure, and a disclaimer all misread what the section is for.\n\nSee [When Substantial Doubt Remains and Disclosure Is Adequate](/aud/completing-the-audit-and-reporting/going-concern#when-substantial-doubt-remains-and-disclosure-is-adequate).",
+      "followups": [
+        "What does the AICPA example going concern section say?",
+        "Is the going concern section repeated the following year?",
+        "When would substantial doubt lead to a modified opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01682.mcq-explain-choices": 1,
+    "MCQ-AUD-01682.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00185",
+  "hash": "623a5c6db1c4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00185.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,100. Under the SIMPLE IRA matching option, Bear matches each employee's deferrals dollar for dollar, up to 3% of that employee's compensation.\n\n**$2,100.** This is the answer. Pat deferred $6,000, more than 3% of her $70,000 pay, which is $2,100, so her match stops at $2,100. Quinn deferred nothing, so he receives no match. Total: $2,100 + $0 = $2,100.\n\n**$2,200.** This is the 2% nonelective contribution for both employees: $70,000 × 2% = $1,400 for Pat and $40,000 × 2% = $800 for Quinn. That option goes to every eligible employee whether or not he or she defers, but Bear chose the match for 2026, which goes only to employees who defer.\n\n**$3,300.** This matches 3% of both employees' pay: $2,100 + $40,000 × 3% = $2,100 + $1,200 = $3,300. A match never exceeds what each employee defers, so Quinn, at $0 deferred, gets nothing.\n\n**$6,000.** This matches all of Pat's deferrals. The match stops at 3% of the employee's compensation.\n\nBear's 20 employees are within the 100-employee limit for a SIMPLE IRA; the number does not enter the computation.",
+      "followups": [
+        "When would the 2% option cost Bear less than the match?",
+        "What if Pat had deferred only $1,500?",
+        "Are Bear's contributions vested immediately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00185.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the employer contribution in a SIMPLE IRA plan.\n\nIn plain English, a SIMPLE IRA lets a small employer (100 or fewer employees) offer a salary-deferral plan without the cost and paperwork of a 401(k). In exchange, the employer must put something in each year, and it picks one of two formulas. One rewards employees who save; the other goes to everyone.\n\nThe rules from the chapter:\n\n| Option | Who receives it | Amount |\n|---|---|---|\n| Matching contribution | Employees who defer | Dollar for dollar, up to 3% of the employee's compensation |\n| Nonelective contribution | Every eligible employee | 2% of compensation, whether or not the employee defers |\n\nEvery contribution is fully vested at once.\n\nBear chose the match:\n\n| Employee | Pay | Deferred | 3% of pay | Match (the lesser) |\n|---|---:|---:|---:|---:|\n| Pat | $70,000 | $6,000 | $2,100 | $2,100 |\n| Quinn | 40,000 | 0 | 1,200 | 0 |\n| Total | | | | $2,100 |\n\nThe match is the lesser of the deferral and 3% of pay, so Pat's $6,000 deferral is matched only to $2,100, and Quinn gets nothing. Under the 2% option Bear would have paid $2,200, more than the match here, because Quinn would have received $800 too. See [SEP and SIMPLE IRAs](/tcp/personal-financial-planning/#sep-and-simple-iras).",
+      "followups": [
+        "How does a SEP's contribution rule differ from a SIMPLE's?",
+        "Can Bear skip its SIMPLE contribution in a lean year?",
+        "What is the additional tax on an early SIMPLE withdrawal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00185.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the formula.** Bear chose the dollar-for-dollar match up to 3% of compensation for 2026.\n2. **Find Pat's cap.** $70,000 × 3% = $2,100.\n3. **Match Pat.** The lesser of her $6,000 deferral and $2,100: $2,100.\n4. **Find Quinn's cap.** $40,000 × 3% = $1,200.\n5. **Match Quinn.** The lesser of his $0 deferral and $1,200: $0.\n6. **Add them.** $2,100 + $0 = $2,100.\n\nAnswer: $2,100.\n\nExam tip: under a match, each employee's contribution is the lesser of two amounts, what the employee deferred and the percentage of pay. A nonelective contribution has only one amount, the percentage of pay.",
+      "followups": [
+        "What would the 2% nonelective option cost Bear?",
+        "What if Quinn had deferred $500?",
+        "Could Bear give Pat a 2% contribution and skip Quinn?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00185.mcq-explain-choices": 1,
+    "MCQ-TCP-00185.mcq-concept": 1,
+    "MCQ-TCP-00185.mcq-steps": 1
+  }
+}

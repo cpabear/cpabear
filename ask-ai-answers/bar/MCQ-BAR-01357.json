@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01357",
+  "hash": "6d0fd1bb09ed",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01357.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 22,000 lanterns. When a price change also changes fixed costs, the volume that holds operating income is (current total contribution margin + added fixed costs) ÷ new contribution margin per unit.\n\n**12,000 lanterns.** This is breakeven at the new price including the campaign: ($120,000 + $24,000) ÷ $12. It covers all fixed costs but earns nothing, so Moon Bear would give up its current $120,000 of operating income.\n\n**16,500 lanterns.** This divides the $264,000 needed by the current $16 margin. After the cut, each lantern earns only $36 - $24 = $12, so the same contribution margin takes more lanterns.\n\n**20,000 lanterns.** This holds the current $240,000 of contribution margin, $240,000 ÷ $12, but forgets the campaign. The $24,000 of advertising is a new fixed cost that comes with the price cut, so it must also be covered.\n\n**22,000 lanterns.** This is the answer. Current contribution margin is 15,000 × $16 = $240,000. At $36, the margin is $12 a lantern, and Moon Bear needs $240,000 + $24,000 = $264,000 of contribution margin: $264,000 ÷ $12 = 22,000 lanterns.\n\nThe check: 22,000 × $12 = $264,000, less fixed costs of $120,000 + $24,000 = $144,000, leaves $120,000, the current operating income. A 10% price cut that takes $4 out of a $16 margin needs about 47% more volume just to stand still, so it pays only if marketing expects sales to rise by more than 7,000 lanterns.",
+      "followups": [
+        "What if the campaign were not needed?",
+        "Would a price increase be easier to justify here?",
+        "How do I test the cut against a volume forecast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01357.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to evaluate a proposed price change with CVP. In plain English, a price cut lowers the margin on every lantern, including the ones Moon Bear would have sold anyway, so it needs a lot more volume to come out ahead. An advertising campaign to announce the cut raises the hurdle further.\n\nThe rule: volume to hold operating income = current total contribution margin ÷ new contribution margin per unit. If the price change also changes fixed costs, add that change to the numerator.\n\nApplied to Moon Bear: at $40, the margin is $16, and 15,000 lanterns earn $240,000 of contribution margin, or $120,000 of operating income after $120,000 of fixed costs. At $36, the margin drops to $12, so a 10% price cut takes away a quarter of the margin. With the $24,000 campaign, Moon Bear needs ($240,000 + $24,000) ÷ $12 = 22,000 lanterns, about 47% more than it sells now. Unless marketing expects volume to rise above 22,000, the cut and campaign lower operating income.\n\nSee [Testing a Price Change](/bar/business-analysis-prospective/planning-techniques#testing-a-price-change), where Bear Co.'s $10 cut on the Standard cooler needs a third more volume.",
+      "followups": [
+        "What if marketing forecasts 21,000 lanterns at $36?",
+        "Why does a small price cut need so much volume?",
+        "What is Moon Bear's breakeven point at the new price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01357.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the current margin.** $40 - $24 = $16 a lantern, and 15,000 × $16 = $240,000 of contribution margin.\n2. **Find current operating income.** $240,000 - $120,000 = $120,000.\n3. **Find the new margin.** $36 - $24 = $12 a lantern.\n4. **Add the new fixed cost.** Moon Bear must earn $240,000 + $24,000 = $264,000 of contribution margin.\n5. **Divide.** $264,000 ÷ $12 = 22,000 lanterns.\n6. **Check.** 22,000 × $12 - ($120,000 + $24,000) = $120,000.\n\nMoon Bear must sell 22,000 lanterns. On the exam, put any fixed cost that comes with the price change in the numerator before dividing.",
+      "followups": [
+        "How much would income change at 20,000 lanterns?",
+        "What percentage increase in volume does the cut need?",
+        "What if variable cost also fell $2 a lantern?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01357.mcq-explain-choices": 1,
+    "MCQ-BAR-01357.mcq-concept": 1,
+    "MCQ-BAR-01357.mcq-steps": 1
+  }
+}

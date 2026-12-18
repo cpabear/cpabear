@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00915",
+  "hash": "03dfa090364c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00915.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3.25%. An after-tax return is the pretax return × (1 - the tax rate on that kind of income), and Harper's qualified dividends bear 15% plus the 3.8% NIIT.\n\n**2.45%.** This taxes the dividends at Harper's 35% ordinary rate plus the NIIT: 4% × (1 - 0.388). That rate belongs to interest and other ordinary income. Harper's qualified dividends are taxed at 15%.\n\n**3.25%.** This is the answer: 4% × (1 - 0.15 - 0.038) = 4% × 0.812 = 3.25%.\n\n**3.40%.** This uses the 15% rate but leaves out the NIIT: 4% × 0.85. Harper owes the 3.8% NIIT, which applies to dividends as well as to interest and gains.\n\n**4.93%.** This divides 4% by 0.812, which is the tax-equivalent yield formula, used to restate a tax-exempt yield as a taxable one. An after-tax return multiplies by 1 minus the rate, so it can never exceed the pretax return.\n\n| Income | Combined rate | After-tax return |\n|---|---:|---:|\n| Stock dividends (qualified) | 15% + 3.8% = 18.8% | 4% × 0.812 = 3.25% |\n| Bond interest (ordinary) | 35% + 3.8% = 38.8% | 5% × 0.612 = 3.06% |\n\nThe bond's higher stated yield loses after tax, because its interest is taxed at ordinary rates.",
+      "followups": [
+        "Does the NIIT apply to municipal bond interest?",
+        "How is the stock's appreciation taxed?",
+        "What if Harper's dividends were not qualified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00915.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the return on an investment net of tax, and how the rate depends on the kind of income.\n\nThe idea: what an investor keeps is what matters, and different kinds of investment income are taxed at different rates. A stock paying qualified dividends can beat a higher-yielding bond once both are taxed.\n\nThe rule: after-tax return = pretax return × (1 - marginal tax rate). The rate is the one that applies to that income: qualified dividends at 0%, 15%, or 20%, and interest and other dividends at ordinary rates. High-income investors also owe the 3.8% net investment income tax on taxable interest, dividends, and gains, but not on tax-exempt interest.\n\nApplied to Harper: her qualified dividends bear 15% + 3.8% = 18.8%, so the stock's 4% yield becomes 4% × 0.812 = 3.25% after tax. The bond's interest bears 35% + 3.8% = 38.8%, so its 5% becomes 3.06%. The stock wins on income alone, before counting any growth in its price, which is not taxed until the stock is sold.\n\nDo not confuse this with the tax-equivalent yield, which divides a tax-exempt yield by 1 minus the rate to compare it with taxable yields. See [Return on Investment Net of Tax](/tcp/personal-financial-planning#return-on-investment-net-of-tax).",
+      "followups": [
+        "How would a 20% dividend rate change the answer?",
+        "When should I use the tax-equivalent yield?",
+        "Can qualified dividends be taxed at 0%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00915.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the kind of income.** The stock pays qualified dividends, taxed at 15% for Harper.\n2. **Add the NIIT.** Harper owes 3.8% on investment income: 15% + 3.8% = 18.8%.\n3. **Apply the formula.** 4% × (1 - 0.188) = 4% × 0.812 = 3.248%, or 3.25%.\n4. **Leave out what the question excludes.** State taxes and price changes are out, and the bond's 5% yield is not needed for the stock's return.\n\nThe answer is 3.25%. On the exam, match the rate to the kind of income first, then multiply; divide only when converting a tax-exempt yield.",
+      "followups": [
+        "What is the bond's after-tax return for Harper?",
+        "What if Harper did not owe the NIIT?",
+        "What municipal bond yield would match the stock's dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00915.mcq-explain-choices": 1,
+    "MCQ-TCP-00915.mcq-concept": 1,
+    "MCQ-TCP-00915.mcq-steps": 1
+  }
+}

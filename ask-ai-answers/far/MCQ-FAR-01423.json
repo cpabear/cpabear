@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01423",
+  "hash": "f0587ddcce5d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01423.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 278,000 shares. Basic EPS weights each block of shares by the fraction of the year it was outstanding, counting from the date of each change to year-end.\n\n**250,000.** This weights each change by the months before it rather than the months after it: 60,000 × 2/12, 24,000 × 5/12, and 12,000 × 10/12. Shares issued on March 1 are outstanding from March through December, ten months, so they count as 60,000 × 10/12 = 50,000, not 10,000.\n\n**276,000.** This weights the issuance and the treasury stock purchase correctly but leaves out the reissue: 240,000 + 50,000 - 14,000. Treasury shares sold again are outstanding from the date they are reissued, so they add 12,000 × 2/12 = 2,000.\n\n**278,000.** This is the answer: 240,000 + 50,000 - 14,000 + 2,000.\n\n**288,000.** This is the number of shares outstanding at December 31: 240,000 + 60,000 - 24,000 + 12,000. Basic EPS uses a weighted average, not the year-end count.\n\n| Date | Change | Months outstanding | Weighted |\n|---|---:|---:|---:|\n| January 1 | 240,000 | 12 | 240,000 |\n| March 1 | 60,000 | 10 | 50,000 |\n| June 1 | (24,000) | 7 | (14,000) |\n| November 1 | 12,000 | 2 | 2,000 |\n| Total | | | 278,000 |\n\nThe $35 reissue price, $5 above cost, affects equity accounts, not the share count.",
+      "followups": [
+        "How would a 2-for-1 split on September 1 change this?",
+        "Do treasury shares count in the denominator while held?",
+        "How would shares issued on December 1 be weighted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01423.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the denominator of basic EPS, the weighted average number of common shares outstanding.\n\nThe idea: earnings are produced over the whole year, so they are divided by the shares outstanding on average during the year, not by the count on one date. Shares issued partway through the year provided capital for only part of it, and shares bought back stopped sharing in earnings when they were reacquired.\n\nThe rule: weight each block of shares by the fraction of the year it was outstanding. New shares issued for cash count from the issue date. Treasury shares reduce the count from the date they are reacquired, and treasury shares reissued count again from the date they are sold.\n\nApplied to Panda: the 240,000 beginning shares count for 12 months. The 60,000 shares issued March 1 count for 10 months, 50,000. The 24,000 treasury shares bought June 1 come out for 7 months, (14,000). The 12,000 reissued November 1 come back for 2 months, 2,000. The weighted average is 240,000 + 50,000 - 14,000 + 2,000 = 278,000 shares.\n\nSee [Denominator: Weighted Average Shares Outstanding](/far/specialized-reporting/public-company-reporting#denominator-weighted-average-shares-outstanding).",
+      "followups": [
+        "How do stock dividends change the weighted average?",
+        "What if the treasury shares had been retired instead?",
+        "Do shares issued in a conversion count from their issue date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01423.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning shares.** 240,000 × 12/12 = 240,000.\n2. **Add the March 1 issue.** Outstanding March through December, 10 months: 60,000 × 10/12 = 50,000.\n3. **Subtract the June 1 treasury purchase.** Gone June through December, 7 months: 24,000 × 7/12 = 14,000.\n4. **Add back the November 1 reissue.** Outstanding November and December, 2 months: 12,000 × 2/12 = 2,000.\n5. **Total.** 240,000 + 50,000 - 14,000 + 2,000 = 278,000.\n\nThe denominator is 278,000 shares. On the exam, count months from each event to year-end, and skip facts about prices, which never change the share count.",
+      "followups": [
+        "What would basic EPS be with net income of $834,000?",
+        "How would an August stock dividend change the weighting?",
+        "Why don't treasury shares count while they are held?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01423.mcq-explain-choices": 1,
+    "MCQ-FAR-01423.mcq-concept": 1,
+    "MCQ-FAR-01423.mcq-steps": 1
+  }
+}

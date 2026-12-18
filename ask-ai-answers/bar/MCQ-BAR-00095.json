@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00095",
+  "hash": "f10018607ca6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00095.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 26,000. FIFO counts only the work done in July: finishing the beginning gallons, making the gallons started and completed, and starting the ending gallons.\n\n**24,000.** This counts the 22,000 gallons started and completed and the 2,000 equivalent units in ending work in process, but leaves out the work done in July to finish the beginning gallons: 5,000 × 40% = 2,000.\n\n**26,000.** This is the answer. The department completed 5,000 + 30,000 - 8,000 = 27,000 gallons, of which 27,000 - 5,000 = 22,000 were started and completed. July's work is (5,000 × 40%) + 22,000 + (8,000 × 25%) = 2,000 + 22,000 + 2,000 = 26,000.\n\n**27,000.** This counts the beginning gallons at 60%, the conversion done in June: 3,000 + 22,000 + 2,000. FIFO counts the work done this period, the remaining 40%.\n\n**29,000.** This is the weighted average count: 27,000 gallons completed plus 2,000 in ending work in process. It treats June's work on the beginning gallons as if it were done in July.\n\nThe $520,000 of conversion cost is there to distract; the question asks only for equivalent units. July's FIFO cost per equivalent unit would be $520,000 ÷ 26,000 = $20.",
+      "followups": [
+        "Why does FIFO count only the remaining 40%?",
+        "What conversion cost goes to ending work in process?",
+        "How do materials equivalent units compare under FIFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00095.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests FIFO equivalent units, and how they relate to the weighted average count.\n\nFIFO measures the work done in the current period, so that this period's costs can be compared with this period's output. The beginning gallons came into July already 60% converted. That 60% was June's work, and FIFO leaves it in June. In July, the department did three pieces of work:\n\n| July's work | Conversion equivalent units |\n|---|---:|\n| Finish beginning work in process: 5,000 × 40% | 2,000 |\n| Start and complete: 27,000 completed - 5,000 beginning | 22,000 |\n| Start ending work in process: 8,000 × 25% | 2,000 |\n| **FIFO equivalent units** | **26,000** |\n\nWeighted average counts all the work in the units completed and in ending work in process: 27,000 + 2,000 = 29,000. The difference, 3,000, is exactly the June work already in beginning inventory, 5,000 × 60%. That gives a shortcut:\n\nFIFO equivalent units = weighted average equivalent units - (beginning units × percent complete at the start of the period)\n\n29,000 - 3,000 = 26,000, the same answer. The key is to read whether the percentage given for beginning work in process is the work already done (60% here) or the work remaining (40%). See [Why the Two Methods Differ](/bar/business-analysis-historical/costing-methods#why-the-two-methods-differ).",
+      "followups": [
+        "Why is FIFO better for measuring July's performance?",
+        "What would materials equivalent units be under each method?",
+        "What is July's conversion cost per equivalent unit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00095.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the units completed.** 5,000 + 30,000 - 8,000 = 27,000 gallons.\n2. **Split them.** 5,000 came from beginning work in process; 27,000 - 5,000 = 22,000 were started and completed.\n3. **Work to finish the beginning gallons.** They were 60% done, so July did 40%: 5,000 × 40% = 2,000.\n4. **Work on the ending gallons.** 8,000 × 25% = 2,000.\n5. **Add July's work.** 2,000 + 22,000 + 2,000 = 26,000.\n6. **Check with the shortcut.** Weighted average is 27,000 + 2,000 = 29,000; subtract the June work, 5,000 × 60% = 3,000: 29,000 - 3,000 = 26,000.\n\nThe answer is 26,000.\n\nOn the exam, underline whether the beginning percentage is work done or work remaining before you multiply. Here 60% is the work done, so the work left for July is 40%.",
+      "followups": [
+        "What if the beginning gallons were 20% complete?",
+        "Which count do I use for the cost per equivalent unit?",
+        "How much July cost goes to finishing the beginning gallons?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00095.mcq-explain-choices": 1,
+    "MCQ-BAR-00095.mcq-concept": 1,
+    "MCQ-BAR-00095.mcq-steps": 1
+  }
+}

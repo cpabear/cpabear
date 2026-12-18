@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00799",
+  "hash": "a372ba38721d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00799.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $6,000. Grizzly's compensation deduction offsets its interest income, while Casey reports compensation and cannot deduct the interest, because the loan paid for a personal car.\n\n**$0; $0.** This lets Casey deduct the deemed interest against the deemed compensation. Interest on a loan used to buy a personal car is nondeductible personal interest, so the compensation is taxed with nothing to offset it.\n\n**$0; $6,000.** This is the answer. The forgone interest on a demand loan is computed at the short-term AFR: $150,000 × 4% = $6,000. Grizzly is treated as paying Casey $6,000 of compensation, which it deducts, and receiving $6,000 back as interest income, so its taxable income does not change. Casey reports $6,000 of compensation and gets no deduction for the interest.\n\n**$0; $7,500.** This uses the 5% mid-term rate: $150,000 × 5%. A demand loan uses the short-term AFR.\n\n**$6,000; $6,000.** This treats the deemed transfer as a dividend, which Grizzly could not deduct. Casey owns no stock and is unrelated to the owners, so the loan is compensation-related, and Grizzly deducts the deemed compensation.",
+      "followups": [
+        "What if Casey used the loan to buy stocks?",
+        "What if Casey owned 70% of Grizzly?",
+        "Would an $8,000 loan to Casey be recast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00799.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a compensation-related below-market loan, where the recast affects the employer and the employee differently.\n\nIn plain English, an interest-free loan to an employee is a form of pay: the employee gets the use of money without paying for it. Section 7872 makes that explicit. The employer is treated as paying the forgone interest to the employee as compensation, and the employee as paying it right back as interest.\n\n| | Grizzly (employer) | Casey (employee) |\n|---|---|---|\n| Deemed compensation, $6,000 | Deduction | Income |\n| Deemed interest, $6,000 | Income | Deductible only if it qualifies |\n| Net change | $0 | Up to +$6,000 |\n\nThe forgone interest on a demand loan is computed at the short-term AFR: $150,000 × 4% = $6,000.\n\nFor Grizzly, the two legs cancel. For Casey, they cancel only if the interest is deductible under the usual rules, for example as investment interest or home mortgage interest. Casey spent the money on a personal car, so the interest is nondeductible personal interest, and Casey's taxable income rises by the full $6,000.\n\nSo the answer is $0; $6,000. See [Loans to Employees](/tcp/property-transactions/related-party-transactions#loans-to-employees).",
+      "followups": [
+        "When does an employee come out even on such a loan?",
+        "How would a dividend recast change Grizzly's result?",
+        "What if Casey used the loan to buy a home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00799.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loan.** Casey is an employee who owns no stock and is unrelated to the owners: a compensation-related loan. At $150,000, it is well over the $10,000 de minimis limit.\n2. **Pick the rate.** Demand loan: short-term AFR, 4%.\n3. **Compute the forgone interest.** $150,000 × 4% = $6,000.\n4. **Grizzly's side.** Deemed compensation paid: a $6,000 deduction. Deemed interest received: $6,000 of income. Net change: $0.\n5. **Casey's side.** Deemed compensation: $6,000 of income. Deemed interest paid on a personal car loan: nondeductible personal interest, so no deduction. Net change: +$6,000.\n6. **Answer in the order asked.** $0; $6,000.\n\nFor an employee loan, check what the employee did with the money. That decides whether the deemed interest offsets the deemed compensation.",
+      "followups": [
+        "Does Grizzly's E&P matter for this loan?",
+        "What if the loan charged 2% interest?",
+        "What if the loan were exactly $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00799.mcq-explain-choices": 1,
+    "MCQ-TCP-00799.mcq-concept": 1,
+    "MCQ-TCP-00799.mcq-steps": 1
+  }
+}

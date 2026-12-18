@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00300",
+  "hash": "4777156baf56",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00300.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Bear amortizes the implementation costs on a straight-line basis over the term of the arrangement, including the renewal it is reasonably certain to exercise, starting when the software is ready for use.\n\n**$60,000.** This takes a full year of amortization over the three-year noncancelable term: $90,000 ÷ 3 = $30,000. Amortization starts July 1, when the software is ready for use, and the term includes the two-year renewal.\n\n**$72,000.** This starts on July 1 but leaves out the renewal, so it amortizes over the 30 months to December 31, Year 4: $90,000 × 6/30 = $18,000. The term includes renewals Bear is reasonably certain to exercise.\n\n**$80,000.** This is the answer. With the renewal, the term runs five years, from January 1, Year 2, to December 31, Year 6. From July 1, Year 2, that leaves 54 months. Six months of amortization is $90,000 × 6/54 = $10,000, leaving $80,000.\n\n**$81,000.** This amortizes over five full years starting July 1, Year 2: $90,000 ÷ 60 × 6 = $9,000. The arrangement ends December 31, Year 6, so only 54 months remain when the software is ready for use.\n\nThe $80,000 is presented in the same balance sheet line as prepaid hosting fees, and the $10,000 of amortization in the same income statement line as the hosting fees.",
+      "followups": [
+        "Why does amortization wait until July 1?",
+        "How are these implementation costs tested for impairment?",
+        "Are hosting fees capitalized along with these costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00300.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how capitalized implementation costs of a hosting arrangement that is a service contract are amortized: over what period, and from when.\n\nThe idea: the implementation costs make the hosted service usable, so they are spread over the time Bear will use that service. That time includes a renewal Bear is reasonably certain to exercise, because the setup work keeps paying off through it. And the spreading starts only when the software is ready to use.\n\nThe rule: amortize capitalized implementation costs on a straight-line basis over the **term of the hosting arrangement, including renewals the customer is reasonably certain to exercise**, starting when the hosted software, or a module of it, is **ready for its intended use** and running to the end of that term.\n\nFor Bear:\n\n| Item | Detail |\n|---|---|\n| Term with renewal | January 1, Year 2, to December 31, Year 6 (3 + 2 years) |\n| Amortization starts | July 1, Year 2 |\n| Months of amortization | 6 in Year 2 + 48 in Years 3 to 6 = 54 |\n| Year 2 amortization | $90,000 × 6/54 = $10,000 |\n\nThe balance at December 31, Year 2, is $90,000 - $10,000 = $80,000, presented with prepaid hosting fees, not as an intangible asset. See [Cloud Computing Arrangements](/far/assets/intangible-assets#cloud-computing-arrangements).",
+      "followups": [
+        "What if the software were ready on January 1, Year 2?",
+        "How are the implementation payments classified for cash flows?",
+        "Which implementation costs could Bear capitalize?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00300.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the term.** Three years plus a two-year renewal Bear is reasonably certain to exercise: January 1, Year 2, to December 31, Year 6.\n2. **Find the start of amortization.** The software was ready for its intended use on July 1, Year 2.\n3. **Count the months from start to end of term.** July 1, Year 2, to December 31, Year 6: 6 months in Year 2 + 12 × 4 years = 54 months.\n4. **Compute Year 2 amortization.** Six of the 54 months: $90,000 × 6/54 = $10,000.\n5. **Find the year-end balance.** $90,000 - $10,000 = $80,000.\n\nOn the exam, the amortization period runs from the ready-for-use date to the end of the term, not for the term's full length. Counting months keeps it exact.",
+      "followups": [
+        "What is the balance at December 31, Year 3?",
+        "What if the renewal option were only one year?",
+        "Where does the amortization appear in the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00300.mcq-explain-choices": 1,
+    "MCQ-FAR-00300.mcq-concept": 1,
+    "MCQ-FAR-00300.mcq-steps": 1
+  }
+}

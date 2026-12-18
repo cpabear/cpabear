@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01088",
+  "hash": "2371f5a8d9fb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01088.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $389,500. Comprehensive income is net income plus other comprehensive income, and OCI is reported net of tax, with a reclassification adjustment for any gain that has moved into net income.\n\n**$386,000.** This subtracts the OCI loss before tax: $400,000 - $14,000. Each OCI item carries its own tax effect, so the $14,000 loss is reported as $10,500 after the 25% tax.\n\n**$389,500.** This is the answer. OCI is the $8,000 holding loss plus the $6,000 reclassification out of OCI, a $14,000 loss before tax, or $14,000 × (1 - 25%) = $10,500 after tax. $400,000 - $10,500 = $389,500.\n\n**$394,000.** This includes the holding loss net of tax, $8,000 × 75% = $6,000, but leaves out the reclassification adjustment. The $6,000 gain built up in OCI in earlier years and is now in net income. Without taking it out of OCI, comprehensive income would count it twice.\n\n**$398,500.** This adds the reclassification instead of subtracting it: ($6,000 - $8,000) × 75% = a $1,500 loss. A realized gain leaves OCI as it enters net income, so the adjustment reduces OCI.\n\nThe $20,000 beginning balance of accumulated OCI is a balance sheet amount. It is the starting point for the AOCI roll-forward, not part of the year's comprehensive income.",
+      "followups": [
+        "What will Panda's ending AOCI balance be?",
+        "How would a realized loss be reclassified?",
+        "Why is the reclassification shown net of tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01088.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the statement of comprehensive income and its reclassification adjustment. Comprehensive income is net income plus other comprehensive income. Net income captures most gains and losses; OCI captures a few that are not yet realized, such as changes in the fair value of available-for-sale debt securities. When such a gain is realized by selling the securities, it moves from OCI into net income.\n\nThe rule: comprehensive income = net income + OCI, with each OCI item reported net of tax. A gain that was in accumulated OCI and is realized this year is taken back out of OCI through a reclassification adjustment, so it is counted only once.\n\nApplied to Panda:\n\n- Holding loss arising in Year 2: -$8,000.\n- Reclassification of the realized gain, now in net income: -$6,000.\n- OCI before tax: -$14,000; after the 25% tax: -$10,500.\n- Comprehensive income: $400,000 - $10,500 = $389,500.\n\nBear's statement shows the same structure with gains: a $9,000 holding gain net of tax, less a $7,500 reclassification, for OCI of $1,500. See [Statements of Comprehensive Income](/far/financial-statement-presentation/sample-financial-statements#statements-of-comprehensive-income).",
+      "followups": [
+        "Where does the tax on OCI items go?",
+        "What other items besides AFS securities go to OCI?",
+        "How does OCI flow into the statement of changes in equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01088.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the holding gain or loss.** Unrealized holding losses arose during the year: -$8,000 before tax.\n2. **Find the reclassification.** The $6,000 realized gain is now in net income, so it comes out of OCI: -$6,000.\n3. **Total OCI before tax.** -$8,000 - $6,000 = -$14,000.\n4. **Apply the tax.** -$14,000 × (1 - 25%) = -$10,500.\n5. **Add to net income.** $400,000 - $10,500 = $389,500.\n6. **Set aside the extra fact.** The $20,000 beginning AOCI balance is not needed.\n\nComprehensive income is $389,500. On the exam, treat a realized gain as a subtraction from OCI and tax every OCI line before you total.",
+      "followups": [
+        "What would OCI be if the sale produced a loss?",
+        "How would Panda's AOCI roll forward for Year 2?",
+        "How does the tax on OCI affect deferred taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01088.mcq-explain-choices": 1,
+    "MCQ-FAR-01088.mcq-concept": 1,
+    "MCQ-FAR-01088.mcq-steps": 1
+  }
+}

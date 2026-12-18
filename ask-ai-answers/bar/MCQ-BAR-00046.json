@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00046",
+  "hash": "e8d3a0923757",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00046.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is order fulfillment cycle time. It measures how well Polar runs the process of filling orders, the internal process its strategy says it must excel at.\n\n**Percentage of orders delivered on time.** This is close, but it measures the result the grocery chains see. On-time delivery is how customers experience Polar's service, so it belongs in the customer perspective. The internal process measure tracks the operation that produces that result.\n\n**Revenue from grocery chain customers.** Revenue is a financial outcome of the strategy. It belongs in the financial perspective, at the end of the cause-and-effect chain.\n\n**Training hours per warehouse employee.** Training builds the capabilities of employees, so it belongs in the learning and growth perspective, at the start of the chain.\n\n**Order fulfillment cycle time.** This is the answer. Cycle time measures the process itself: how long it takes Polar's warehouses to fill an order. The chapter lists order fulfillment time as an internal process measure.\n\nAll four measures fit Polar's strategy, which is what makes the question hard. Each belongs to a different link in the chain, and only one is the process link.",
+      "followups": [
+        "Why isn't on-time delivery an internal process measure?",
+        "What other internal process measures could Polar use?",
+        "How would training hours lead to more revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00046.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the four balanced scorecard perspectives link together, and where a given measure sits in the chain.\n\nThe scorecard is most useful when its measures form a cause-and-effect chain: learning and growth drives internal processes, which drive customer results, which drive financial results. Each perspective answers its own question:\n\n| Perspective | Key question | Polar's measure |\n|---|---|---|\n| Learning and growth | Can we keep improving? | Training hours per warehouse employee |\n| Internal process | What must we excel at? | Order fulfillment cycle time |\n| Customer | How do customers see us? | Percentage of orders delivered on time |\n| Financial | How do we look to shareholders? | Revenue from grocery chain customers |\n\nPolar's chain reads: training should shorten order fulfillment, which should improve on-time delivery and win grocery chains, which should raise revenue.\n\nThe subtle pair is cycle time and on-time delivery, because one drives the other. Cycle time measures the process from the inside: how long Polar takes to fill an order. On-time delivery measures the outcome from the customer's side: whether the order arrived when promised. The balanced scorecard puts the customer's view in the customer perspective, which is why order fulfillment cycle time is the internal process measure. See [Linking the Perspectives](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#linking-the-perspectives).",
+      "followups": [
+        "Is the defect rate also an internal process measure?",
+        "Which perspective does net promoter score belong to?",
+        "Why start the chain with learning and growth?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00046.mcq-explain-choices": 1,
+    "MCQ-BAR-00046.mcq-concept": 1,
+    "MCQ-BAR-00046.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01615",
+  "hash": "85b6e5e6687a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01615.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. In an operating lease, the lessor recognizes lease income straight-line over the lease term, so a payment made in advance is earned over the term, and the excess of cash received over income recognized is a liability.\n\n**$0.** This treats each payment as income when received, so nothing is unearned. Lease income is straight-line, $180,000 ÷ 4 = $45,000 a year, so the $20,000 paid at signing is earned over the four years, not on January 1, Year 1.\n\n**$10,000.** This is the answer. Through Year 2, Polar has received $20,000 + $40,000 + $40,000 = $100,000 and recognized 2 × $45,000 = $90,000. The $10,000 difference is still unearned.\n\n**$15,000.** This is the balance at the end of Year 1: $60,000 received less $45,000 earned. In Year 2, Polar earns $45,000 but receives only $40,000, so the liability falls by $5,000, to $10,000.\n\n**$20,000.** This holds the whole signing payment as a liability until the lease ends, as if it were a refundable security deposit. It is a lease payment, so it goes into the straight-line total and is earned $5,000 a year.\n\n| Year | Cash received | Lease income | Liability at year-end |\n|---|---:|---:|---:|\n| 1 | $60,000 | $45,000 | $15,000 |\n| 2 | $40,000 | $45,000 | $10,000 |\n| 3 | $40,000 | $45,000 | $5,000 |\n| 4 | $40,000 | $45,000 | $0 |",
+      "followups": [
+        "How would rising payments create a receivable instead?",
+        "How would Polar treat a $6,000 leasing commission?",
+        "What if collection of the payments were not probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01615.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a lessor recognizes income in an operating lease when the payments are uneven.\n\nThe idea: in an operating lease, the lessor still owns the asset and is renting it out. It earns the rent evenly as time passes, whatever the payment schedule. When the lessee pays ahead, the lessor still owes the use of the warehouse for that cash, so the excess is a liability until it is earned.\n\nThe rule: in an operating lease, the lessor keeps the asset on its balance sheet, keeps depreciating it, and recognizes lease income on a straight-line basis over the lease term, even if the payments are uneven. Initial direct costs are deferred and expensed over the term. If collection is not probable, lease income to date is limited to the lesser of the straight-line amount and the payments collected.\n\nApplied to Polar: the payments total $20,000 + 4 × $40,000 = $180,000, so lease income is $45,000 a year. Through Year 2, Polar has collected $100,000 and earned $90,000, so it reports a $10,000 liability. The liability shrinks by $5,000 a year as each $40,000 payment falls short of the $45,000 earned, and it reaches zero at the end of the lease. The $25,000 of depreciation is a separate expense on the warehouse Polar still owns.\n\nSee [Operating Leases](/bar/technical-accounting-combinations-and-reporting/leases#operating-leases).",
+      "followups": [
+        "What is Polar's net Year 1 income from the warehouse?",
+        "How would a rent-free first year change the pattern?",
+        "When is lease income limited to the payments collected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01615.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the lease payments.** $20,000 at signing + 4 × $40,000 = $180,000.\n2. **Straight-line income.** $180,000 ÷ 4 = $45,000 a year.\n3. **Cash received through Year 2.** $20,000 + $40,000 + $40,000 = $100,000.\n4. **Income recognized through Year 2.** 2 × $45,000 = $90,000.\n5. **Liability.** $100,000 - $90,000 = $10,000.\n\nThe answer is $10,000. On the exam, compare cumulative cash with cumulative straight-line income: cash ahead means a liability, and cash behind means a receivable.",
+      "followups": [
+        "What is the liability at the end of Year 3?",
+        "What entry does Polar make on January 1, Year 1?",
+        "How would a $4,000 commission affect Year 1 income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01615.mcq-explain-choices": 1,
+    "MCQ-BAR-01615.mcq-concept": 1,
+    "MCQ-BAR-01615.mcq-steps": 1
+  }
+}

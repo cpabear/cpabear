@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01489",
+  "hash": "b5fc162ace82",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01489.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,600. A withholding account should hold only the amounts withheld, plus the employer's matching taxes when they share the account, for payrolls not yet remitted.\n\n**$15,300.** This is the balance the account should end at, not the correcting entry. The account must go from $45,900 to $15,300, which takes a debit of $45,900 - $15,300 = $30,600.\n\n**$30,600.** This is the answer. The only unremitted payroll is December 31: $7,650 withheld from employees plus Grizzly's $7,650 match, or $15,300. Everything above that, $30,600, was remitted in the fourth quarter but posted to payroll tax expense instead of to the liability.\n\n**$38,250.** This keeps only the employees' $7,650 in the account ($45,900 - $7,650). Grizzly's matching FICA is recorded in the same account and stays unpaid until the December 31 payroll is remitted, so it stays in the balance too.\n\n**$45,900.** This clears the whole account, as if every payroll had been remitted. The December 31 payroll's $15,300 is still owed to the government, so it remains a liability.\n\nThe correcting entry reclassifies the misposted remittances from expense to the liability they settled:\n\n```journal\nDec 31, Year 2\nDr. FICA taxes payable[l] 30,600\n    Cr. Payroll tax expense[x] 30,600\n```\n\nThe $100,000 of gross wages only confirms the 7.65% rate behind the $7,650; it does not change the computation.",
+      "followups": [
+        "Why does a growing withholding balance signal misposted remittances?",
+        "What would a debit balance in the account mean?",
+        "How is accrued vacation pay reconciled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01489.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how payroll liability accounts are reconciled when no vendor subledger stands behind them. Their support is the payroll records.\n\nAmounts withheld from employees, and the employer's own payroll taxes, are owed to the government until they are remitted. Remittances usually follow each payroll within days, so at year-end only the last payroll or two should still be owed.\n\nThe rule: a withholding account should equal the amounts withheld, plus the employer's matching taxes where they share the account, for pay periods not yet remitted. A balance that keeps growing, or a debit balance, means remittances are being posted somewhere else, often to expense. The remittance settled the liability, so the fix is a reclassification from that expense to the liability.\n\nGrizzly's account holds both employee and employer FICA. Only the December 31 payroll is unremitted: $7,650 + $7,650 = $15,300. The account shows $45,900, so $30,600 of fourth-quarter remittances were debited to payroll tax expense instead of to the account. Grizzly debits FICA taxes payable and credits payroll tax expense for $30,600, which leaves the account at $15,300 and takes out expense that had been recorded twice.\n\nSee [Payroll Liabilities](/far/accounting-basics/reconciling-inventory-ppe-and-payables#payroll-liabilities).",
+      "followups": [
+        "What if only employee FICA were in this account?",
+        "Which records support the FICA taxes payable balance?",
+        "How are withheld health insurance premiums reconciled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01489.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the unremitted payrolls.** Only December 31.\n2. **Compute the correct balance.** Both shares sit in the account: $7,650 + $7,650 = $15,300.\n3. **Compare with the ledger.** $45,900 - $15,300 = $30,600 too much in the account.\n4. **Find where it went.** The fourth-quarter remittances were debited to payroll tax expense, so the $30,600 is reclassified from that expense.\n5. **Record the entry.** Debit FICA taxes payable $30,600; credit payroll tax expense $30,600.\n\nThe answer is $30,600. Exam habit: compute the balance the account should hold first, then subtract it from the ledger balance to get the correction.",
+      "followups": [
+        "What if two payrolls were unremitted at year-end?",
+        "How does this error affect Year 2 net income?",
+        "Is the employees' share ever an expense of Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01489.mcq-explain-choices": 1,
+    "MCQ-FAR-01489.mcq-concept": 1,
+    "MCQ-FAR-01489.mcq-steps": 1
+  }
+}

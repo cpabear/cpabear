@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01282",
+  "hash": "a1ed40e0b55d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01282.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. When an S election ends during the year, the year's income is split between the short S year and the short C year, pro rata by day unless the books are closed, and the books must be closed when 50% or more of the stock is sold or exchanged during the year.\n\n**$150,000.** This is the answer. Ben's sale of 60% of the stock makes closing the books mandatory, so the S short year, January 1 through June 30, takes the $150,000 the books show for that period. Ana's refusal to consent does not matter.\n\n**$181,000.** This uses the default pro rata method: $365,000 ÷ 365 = $1,000 a day, times the 181 days from January 1 through June 30. Pro rata allocation would apply if less than 50% of the stock had changed hands and the shareholders had not agreed to close the books, but a 60% sale rules it out.\n\n**$215,000.** This is the C short year's income under a closing of the books, $365,000 - $150,000. It belongs on Grizzly's short C corporation return for July 1 through December 31, not on the S return.\n\n**$365,000.** This passes the whole year's income through to the shareholders, as if the election lasted all year. A sale to an ineligible shareholder, here a partnership, ends the election on the date of the sale, so the S year ends June 30 and Grizzly is a C corporation from July 1.\n\n| Method | S short year | C short year |\n|---|---:|---:|\n| Pro rata by day (not allowed here) | $181,000 | $184,000 |\n| Closing of the books (required) | $150,000 | $215,000 |",
+      "followups": [
+        "What if Ben had sold only 30% of the stock?",
+        "Who must consent to close the books voluntarily?",
+        "How many days are in Grizzly's short C year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01282.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how income is divided in the year an S election ends. When an ineligible shareholder buys stock, the election ends on the date of the sale. The year then splits into two short tax years: an S short year that ends the day before, whose income passes through to the shareholders, and a C short year that starts that day, whose income the corporation pays tax on itself.\n\nThe rules for dividing the income:\n\n- **Pro rata by day** is the default. The year's income is spread evenly over its days.\n- **Closing of the books** assigns to each short year the income actually earned in it. The corporation can use it if every affected shareholder consents.\n- **Closing is required,** with or without consent, when 50% or more of the stock is sold or exchanged during the year.\n\nApplied to Grizzly: Ben's sale to Polar Partners, a partnership, ends the election on July 1, 2027, so the S short year runs from January 1 through June 30 and the C short year from July 1 through December 31. Ben sold 60% of the stock, more than the 50% threshold, so the books must be closed even though Ana refuses to consent. The S short year reports the $150,000 the books show for January through June, and Grizzly pays corporate tax on the other $215,000. Pro rata allocation, which would have put $181,000 in the S year, is not available.\n\nThe chapter's [Short years and the 5-year wait](/reg/taxation-of-entities/s-corporation#short-years-and-the-5-year-wait) section states both methods and when closing is required.",
+      "followups": [
+        "When can Grizzly elect S status again?",
+        "What if Ben had sold his shares to an individual?",
+        "Could the IRS waive the termination as inadvertent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01282.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the termination date.** A partnership is not an eligible shareholder, so the election ends on July 1, 2027, the date of the sale.\n2. **Set the two short years.** S short year: January 1 through June 30. C short year: July 1 through December 31.\n3. **Choose the allocation method.** Ben sold 60% of the stock. Because 50% or more changed hands, the books must be closed, and Ana's refusal does not matter.\n4. **Take the S year's income from the books.** The books show $150,000 earned from January 1 through June 30.\n5. **Check the C year.** $365,000 - $150,000 = $215,000 goes on the short C corporation return.\n\nThe short S return reports $150,000. On the exam, check the percentage of stock sold before you divide by days: at 50% or more, the pro rata method is gone.",
+      "followups": [
+        "What would the pro rata split have been for each year?",
+        "Does Ana report any of the $215,000?",
+        "What if two shareholders each sold 25% of the stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01282.mcq-explain-choices": 1,
+    "MCQ-REG-01282.mcq-concept": 1,
+    "MCQ-REG-01282.mcq-steps": 1
+  }
+}

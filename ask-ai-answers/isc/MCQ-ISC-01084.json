@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01084",
+  "hash": "acc70e56216d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01084.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the file differs from the one Polar hashed. A hash is computed from the input by a one-way function: the same input always gives the same hash, and changing even one character gives a completely different one.\n\n**Someone outside the two companies has read the file.** This confuses integrity with confidentiality. Hashing checks whether data has changed. It cannot tell anyone who has looked at the file, and a file can be read without changing its hash at all.\n\n**The file is intact, since a hash changes each time it is computed.** This gets the basic property backward. Hash the same file twice and you get the same result, which is why comparing hashes works. A different hash means a different input.\n\n**SHA-256 is broken, so its hash values cannot be relied on.** SHA-256, part of SHA-2, is the current standard. The broken algorithms are MD5 and SHA-1, because attackers can create collisions, two inputs with the same hash. Even a broken algorithm would not explain a mismatch, since a collision produces matching hashes, not differing ones.\n\n**The file differs from the one Polar hashed.** This is the answer. The mismatch shows that the file Bear holds is not the file that produced Polar's hash, whether it was altered, corrupted, or replaced. That the file opens and its totals look reasonable proves nothing; a changed pay rate or bank account number would look just as normal.\n\nBear should hold the file and ask Polar to confirm the hash and send the file again before it runs payroll.",
+      "followups": [
+        "Why are MD5 and SHA-1 no longer acceptable?",
+        "Does a matching hash prove no one read the file?",
+        "How does TLS protect a file's integrity in transit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01084.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what hashing does and what it does not do.\n\nIn plain English, a hash is a fingerprint of data. Any file, of any size, gets a short fixed-length fingerprint, and the smallest change to the file gives a completely different fingerprint. You cannot rebuild the file from its fingerprint, but you can check whether two files are the same by comparing fingerprints.\n\nThe rule from the chapter: hashing is a one-way function that turns any input into a fixed-length output, and the input cannot be recovered from the hash. Changing even one character produces a completely different hash. Hashing therefore checks **integrity** (has the data changed?) rather than providing confidentiality. MD5 and SHA-1 are broken because attackers can create collisions; SHA-256 and SHA-3 are current standards.\n\nApplied to Bear: Polar hashed the file before sending it, and Bear hashed what it received. The two results differ, so the two inputs differ. The file changed somewhere between Polar's hashing and Bear's, no matter how normal it looks. The hash says nothing about who may have read the file, because hashing does not provide confidentiality; for that, Polar would need to encrypt the file.\n\nSee [Hashing](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#hashing) for the algorithms and their status.",
+      "followups": [
+        "Why can't a hash be turned back into the original file?",
+        "What is a collision, and why does it matter?",
+        "How are hashes used to store passwords?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01084.mcq-explain-choices": 1,
+    "MCQ-ISC-01084.mcq-concept": 1
+  }
+}

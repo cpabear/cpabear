@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00761",
+  "hash": "96a40f02c12a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00761.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $165,435. Because Bear is reasonably certain to terminate at the end of Year 4, the lease term is four years and the $12,000 penalty is a lease payment: $45,000 × 3.465106 = $155,930, plus $12,000 × 0.792094 = $9,505.\n\n**$155,930.** This measures the four payments but leaves out the penalty. When the lease term reflects the lessee terminating, the termination penalty is a lease payment, discounted like any other.\n\n**$165,435.** This is the answer: $155,930 + $9,505 = $165,435, discounted at the 6% incremental borrowing rate because the implicit rate is not readily determinable.\n\n**$167,930.** This adds the $12,000 penalty without discounting it: $155,930 + $12,000. Bear pays it at the end of Year 4, so it is included at its present value, $9,505.\n\n**$221,280.** This measures the lease over the full six years: $45,000 × 4.917324. Because Bear is reasonably certain to terminate, the lease term ends after Year 4, and the Year 5 and Year 6 payments are not lease payments.\n\nThe six-period factors are there to distract. They would apply only if Bear were reasonably certain **not** to terminate. The signed contract for its own distribution center, ready at the end of Year 4, is what makes termination reasonably certain.",
+      "followups": [
+        "What if Bear were reasonably certain not to terminate?",
+        "What interest expense does Bear report in Year 1?",
+        "What makes an incentive strong enough to be reasonably certain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00761.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a termination option changes the lease term and the lease payments.\n\nThe idea: the lease term is how long the lessee will really use the asset. If Bear has every reason to leave after four years, measuring six years of payments would overstate what it owes. But leaving costs $12,000, and that cost is part of what Bear will pay for its four years.\n\nThe rule: the lease term is the noncancelable period, plus periods covered by an option to extend that the lessee is reasonably certain to exercise, plus periods covered by an option to terminate that the lessee is reasonably certain **not** to exercise. The test works in reverse for a termination option: if the lessee is reasonably certain to terminate, the term ends at the termination date, and the termination penalty becomes a lease payment.\n\n| Bear's expectation | Lease term | Lease payments |\n|---|---|---|\n| Reasonably certain to terminate (this question) | 4 years | Four $45,000 payments plus the $12,000 penalty |\n| Reasonably certain not to terminate | 6 years | Six $45,000 payments, no penalty |\n\nAt Bear's 6% incremental borrowing rate, the liability is $45,000 × 3.465106 = $155,930 plus $12,000 × 0.792094 = $9,505, or $165,435. See [Judging Whether an Option Is Reasonably Certain](/bar/technical-accounting-combinations-and-reporting/leases#judging-whether-an-option-is-reasonably-certain).",
+      "followups": [
+        "Why is the penalty included only when termination is expected?",
+        "How does a renewal option compare with this?",
+        "When would Bear reassess the lease term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00761.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the lease term.** Bear is reasonably certain to terminate at the end of Year 4, so the term is 4 years.\n2. **List the lease payments.** Four payments of $45,000 at year-end, plus the $12,000 penalty at the end of Year 4.\n3. **Discount the payments.** $45,000 × 3.465106 = $155,930.\n4. **Discount the penalty.** $12,000 × 0.792094 = $9,505.\n5. **Total.** $155,930 + $9,505 = $165,435.\n\nThe answer is $165,435.\n\nOn the exam, a termination option and its penalty travel together: if the term stops at the termination date, the penalty is in; if the term runs the full length, the penalty is out.",
+      "followups": [
+        "What is the liability after the first payment?",
+        "How would the liability change without the penalty clause?",
+        "What if Bear could terminate at Year 4 with no penalty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00761.mcq-explain-choices": 1,
+    "MCQ-BAR-00761.mcq-concept": 1,
+    "MCQ-BAR-00761.mcq-steps": 1
+  }
+}

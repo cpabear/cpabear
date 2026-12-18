@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01299",
+  "hash": "165cf6da8b1b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01299.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,000. When a new rate is enacted, deferred tax balances are remeasured at once, and the whole effect goes to income tax expense from continuing operations in the period of enactment, whatever the original item was.\n\n**$0.** This waits for the differences to reverse at the new rate. Deferred taxes are measured at enacted rates, so the balances are adjusted when the law is enacted, in Year 2, not when the differences reverse.\n\n**$5,000.** This remeasures only the depreciation liability, $100,000 × (25% - 20%), and sends the $2,000 effect on the securities back to other comprehensive income. The effect of a rate change goes to continuing operations even when the deferred tax was first recorded in OCI; it is not traced back.\n\n**$7,000.** This is the answer. Both liabilities are remeasured: $140,000 × (25% - 20%) = $7,000, all of it a benefit in income from continuing operations for Year 2.\n\n**$28,000.** This is the remeasured liability, $140,000 × 20%. The benefit is the decrease in the liability, from $35,000 to $28,000.\n\n| Difference | At 25% | At 20% | Decrease |\n|---|--:|--:|--:|\n| Depreciation, $100,000 | $25,000 | $20,000 | $5,000 |\n| AFS securities, $40,000 | 10,000 | 8,000 | 2,000 |\n| Total | $35,000 | $28,000 | $7,000 |\n\n```journal\nYear 2\nDr. Deferred tax liability[l] 7,000\n    Cr. Income tax expense[x] 7,000\n```",
+      "followups": [
+        "What if the new rate were only proposed, not enacted?",
+        "How would a rate increase affect a deferred tax asset?",
+        "What if part of the differences reversed in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01299.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an enacted change in tax rates affects deferred taxes. Deferred tax balances are measured at the rates that will apply when the differences reverse, so when the law changes those rates, the balances must be updated.\n\nThe rule: deferred taxes use enacted rates, never rates that are only proposed. When a new rate is enacted, the balances are remeasured, and the entire effect goes to income tax expense from continuing operations in the period of enactment. The adjustment is the temporary difference balance times the change in rate.\n\nPanda's two differences total $140,000, measured at 25%, so its liabilities were $35,000. The June, Year 2, law sets 20% for Year 3 and later, when both differences reverse, so the liabilities become $140,000 × 20% = $28,000. The $7,000 decrease is a deferred tax benefit in Year 2, the year of enactment. All of it goes to income from continuing operations, including the $2,000 that relates to the securities, even though the original deferred tax on those gains was recorded in other comprehensive income.\n\nSee [Enacted Tax Rate Changes](/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes).",
+      "followups": [
+        "How are reversals scheduled when future rates differ by year?",
+        "Does the rate change affect Year 2 current tax?",
+        "How is the deferred tax on AFS gains first recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01299.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the differences affected.** $100,000 + $40,000 = $140,000.\n2. **Measure the old balance.** $140,000 × 25% = $35,000.\n3. **Measure the new balance.** Both differences reverse in Year 3 or later, at 20%: $140,000 × 20% = $28,000.\n4. **Take the change.** $35,000 - $28,000 = $7,000 decrease in the liability.\n5. **Report it.** The whole effect goes to income tax expense from continuing operations in Year 2, the period of enactment, including the part on the securities.\n\nThe benefit is $7,000. On the exam, remeasure every deferred balance in the year the law is enacted, and send the whole effect to continuing operations.",
+      "followups": [
+        "What deferred tax liability does Panda report after the change?",
+        "What if the new rate applied only from Year 4?",
+        "How does a rate change appear in the rate reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01299.mcq-explain-choices": 1,
+    "MCQ-FAR-01299.mcq-concept": 1,
+    "MCQ-FAR-01299.mcq-steps": 1
+  }
+}

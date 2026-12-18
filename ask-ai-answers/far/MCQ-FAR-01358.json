@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01358",
+  "hash": "e1088f4e489f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01358.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a description of the change in technique and the reason for making it. A change in valuation technique is accounted for as a change in accounting estimate, but it carries the fair value disclosures, not the usual change-in-estimate disclosures.\n\n**Description of the change and the reason.** This is the answer. For Level 2 and Level 3 measurements, the fair value disclosures describe the valuation techniques and inputs and any change in approach or technique, with the reason for it. Kodiak's investment is Level 3, and its reason is that reliable forecasts became available.\n\n**Effect on income from continuing operations and EPS.** This is the kind of disclosure that normally accompanies a change in accounting estimate. A change in valuation technique is accounted for as a change in estimate, but those disclosures are not required for it.\n\n**Restated prior-period fair values.** Restatement goes with retrospective treatment, used for a change in accounting principle. A change in technique is applied prospectively: Year 2 and later years reflect the new technique, and earlier years stand, so there is nothing restated to disclose.\n\n**Cumulative effect on opening retained earnings.** An adjustment to opening retained earnings comes with retrospective application of a change in accounting principle. Kodiak's change is a change in estimate, so the new measurement simply becomes part of Year 2's change in fair value.\n\n| Question | Answer for a change in technique |\n|---|---|\n| How is it accounted for? | Change in estimate, prospectively |\n| Are prior periods restated? | No |\n| Usual change-in-estimate disclosures? | Not required |\n| Fair value disclosures? | Describe the change and the reason |",
+      "followups": [
+        "When is a change in valuation technique appropriate?",
+        "Can an entity use two techniques and average them?",
+        "What disclosures apply to Level 3 measurements generally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01358.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a change in valuation technique is accounted for and disclosed.\n\nThe idea: a valuation technique is a way of estimating fair value. When new information lets an entity estimate better, it switches techniques, and the result is a better estimate, not the correction of a past mistake or a new accounting policy.\n\nThe rule: techniques are applied consistently from period to period, and a change in technique, or in how one is applied, is appropriate when it gives an equally or more representative measurement, for example because new markets develop, new information becomes available, or market conditions change. The revised measurement is a change in accounting estimate, applied prospectively, with no restatement of prior periods. The disclosures normally required for a change in estimate are not required. Instead, the fair value disclosures for Level 2 and Level 3 measurements describe the change in approach or technique and the reason for it.\n\nApplied here: Kodiak switched from market multiples to a discounted cash flow model because reliable forecasts became available, and the new technique is more representative. The change affects Year 2 and later years. The investment is a Level 3 measurement, so Kodiak describes the change and its reason in its fair value disclosures, and it gives no change-in-estimate disclosures, restated amounts, or cumulative effect.\n\nSee [Using and Changing Valuation Techniques](/far/special-topics-and-transactions/fair-value-measurement#using-and-changing-valuation-techniques).",
+      "followups": [
+        "What if the investment were a Level 1 measurement?",
+        "How is the lower fair value reported in Year 2?",
+        "What other events justify changing a valuation technique?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01358.mcq-explain-choices": 1,
+    "MCQ-FAR-01358.mcq-concept": 1,
+    "MCQ-FAR-01358.mcq-remember": 1
+  }
+}

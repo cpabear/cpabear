@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00363",
+  "hash": "678d65b24347",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00363.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. A rise in short-term rates reaches only debt whose rate resets: the average $6,000,000 of short-term borrowing. Interest rises by $6,000,000 × 2% = $120,000, and because interest is deductible, net income falls by $120,000 × (1 - 25%) = $90,000.\n\n**$90,000.** This is the answer, the after-tax cost of 2 more percentage points on the average short-term balance.\n\n**$120,000.** This is the increase in interest before tax. Higher interest also lowers taxable income, saving $120,000 × 25% = $30,000 of tax, so net income falls by only 75% of the increase.\n\n**$150,000.** This applies the increase to the $10,000,000 borrowed at the seasonal peak: $10,000,000 × 2% × 75% = $150,000. The peak lasts only part of the year. Over the year, Grizzly owes $6,000,000 on average, and that is the balance the higher rate applies to.\n\n**$165,000.** This applies the increase to the long-term debt too: ($6,000,000 + $5,000,000) × 2% × 75% = $165,000. The long-term debt carries a fixed 8% rate, so a rise in market rates does not change its interest.\n\nThe 8% rate on the long-term debt and the $2,000,000 seasonal low are there to distract; neither enters the computation.",
+      "followups": [
+        "Why does the conservative strategy avoid this risk?",
+        "What other risks does the aggressive strategy carry?",
+        "Would a fixed-rate term loan remove this exposure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00363.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the interest rate risk of the aggressive working capital strategy.\n\nThe idea: debt whose rate resets with the market passes every rate change straight into interest expense. Short-term borrowing resets often, because each note is renewed at the going rate. Fixed-rate long-term debt keeps its rate until it matures. So the more of a company's financing is short term, the more its earnings move with short-term rates.\n\nThe rule: change in net income = average floating-rate debt × change in rate × (1 - tax rate).\n\n| Debt | Average balance | Rate | Affected? |\n|---|---:|---|---|\n| Short-term bank borrowing | $6,000,000 | Resets with the market | Yes |\n| Long-term debt | $5,000,000 | Fixed at 8% | No |\n\nFor Grizzly: $6,000,000 × 2% = $120,000 more interest, and $120,000 × (1 - 25%) = $90,000 less net income.\n\nThe chapter's Panda comparison shows how this risk ranks across strategies. If short-term rates rise 3 percentage points, the aggressive plan, with $5,000,000 of average short-term debt, loses $112,500 of net income; the matching plan, with $2,000,000, loses $45,000; and the conservative plan, with none, is unaffected. Grizzly, borrowing $6,000,000 on average and $2,000,000 even at its seasonal low, sits at the aggressive end.\n\nThat is why the answer is $90,000. See [Reading the Trade-Off](/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off).",
+      "followups": [
+        "How is refinancing risk different from interest rate risk?",
+        "Why use the average balance rather than the peak?",
+        "How would an inverted yield curve change the aggressive plan's appeal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00363.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the debt the rate change reaches.** Only the short-term borrowing resets with the market. The $5,000,000 of long-term debt is fixed at 8%, so it is unaffected.\n2. **Pick the balance.** The rise lasts the whole year, so apply it to the average short-term borrowing, $6,000,000, not the $10,000,000 peak or the $2,000,000 low.\n3. **Compute the added interest before tax.** $6,000,000 × 2% = $120,000.\n4. **Adjust for tax.** Interest is deductible, so net income falls by $120,000 × (1 - 25%) = $90,000.\n\nThe answer is $90,000.\n\nOn the exam, a question about net income wants the after-tax figure, and the pretax amount is usually among the choices.",
+      "followups": [
+        "What if short-term rates rose by 3 percentage points?",
+        "What happens to net income if rates fall instead?",
+        "How much would Panda's matching plan lose from a rate rise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00363.mcq-explain-choices": 1,
+    "MCQ-BAR-00363.mcq-concept": 1,
+    "MCQ-BAR-00363.mcq-steps": 1
+  }
+}

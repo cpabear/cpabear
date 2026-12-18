@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01315",
+  "hash": "cb86dbee8a11",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01315.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Confirmation exceptions showing receivables risk was set too low.\" Results that indicate the financial statements could be materially misstated, or that the risk assessment needs revision, are significant findings or issues, and they call for the fullest documentation in the file.\n\n**Clearly trivial petty cash difference.** A clearly trivial difference that Panda has corrected does not point to a material misstatement, involve a significant risk, or create difficulty in applying procedures. It needs no record of alternatives or consultation.\n\n**Bank confirmation that agreed.** This is ordinary evidence with no exception. It is documented as part of the cash procedures (what was confirmed, the result, and the conclusion), but nothing about it is a hard call.\n\n**Confirmation exceptions showing the risk was set too low.** This is the answer. The team assessed receivables at low risk and planned limited procedures. Exceptions that show the assessment was too low are results indicating that the statements could be materially misstated and that the risk assessment and the planned responses need revision. For a matter like this, the file documents the basis for the conclusion, the alternatives considered, and any consultation with others.\n\n**Change in the staff accountant.** A staffing change is an administrative matter. It says nothing about the financial statements, the risks, or the procedures.\n\n| Category of significant finding | Panda example |\n|---|---|\n| Matters involving significant risks | None given |\n| Results suggesting material misstatement or a revised risk assessment | Receivables exceptions |\n| Significant difficulty in applying procedures | None given |\n| Findings that could lead to a modified report | Possibly, if receivables stay misstated |",
+      "followups": [
+        "What should the file show about consulting a specialist?",
+        "Would management delays in providing records be significant?",
+        "How should the team document talks with Panda's CFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01315.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which matters count as significant findings or issues, the hard calls the file must document most fully.\n\n**The idea.** Most audit work is routine and needs only the standard record of what was done and found. A few matters require real judgment, and those are what reviewers and inspectors most want to see. The file has to show how the auditor reasoned through them.\n\n**The rule.** Significant findings and issues include:\n\n- matters involving significant risks;\n- results indicating that the financial statements could be materially misstated or that the risk assessment needs revision;\n- circumstances that caused significant difficulty in applying procedures; and\n- findings that could lead to a modified report.\n\nFor each, the auditor documents the basis for the conclusion, the alternatives considered, and any consultation with others.\n\n**Applied here.** Panda's receivables were assessed at low risk, with limited procedures planned. Confirmation exceptions that show the risk was set too low fall squarely in the second category: they suggest a possible material misstatement and force a revision of the risk assessment and the planned responses. The trivial petty cash difference, the clean bank confirmation, and the staffing change raise no hard judgment.\n\nSee [Significant Matters and Judgments](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#significant-matters-and-judgments).",
+      "followups": [
+        "What must the file show about alternatives the team considered?",
+        "Do discussions with management about significant issues need documentation?",
+        "What if evidence contradicts the team's final conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01315.mcq-explain-choices": 1,
+    "MCQ-AUD-01315.mcq-concept": 1
+  }
+}

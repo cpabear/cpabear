@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00083",
+  "hash": "56f294c282d2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00083.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. The loss would net against their $20,000 long-term gain, and that gain is already taxed at 0%, so the loss removes no tax.\n\n**$0.** This is the answer. Their ordinary taxable income is $70,000 - $20,000 = $50,000, and the gain stacks on top of it, from $50,000 to $70,000, well below the $98,900 end of the 0% band. A $10,000 long-term loss nets against the long-term gain first and only reduces gain taxed at 0%.\n\n**$360.** This lets $3,000 of the loss offset ordinary income at 12%: 12% × $3,000. A capital loss offsets capital gains first, and only a net capital loss reaches ordinary income. Here the $20,000 gain absorbs all $10,000.\n\n**$1,200.** This prices the whole loss at the 12% bracket: 12% × $10,000. Their ordinary income is taxed at 12%, but the loss offsets long-term gain, which is taxed at 0% at their income.\n\n**$1,500.** This prices the loss at the usual 15% long-term rate: 15% × $10,000. Their gain sits inside the 0% band, so the loss saves nothing.\n\nThe $100,800 end of the 12% bracket is there to distract; the breakpoint that matters is the end of the 0% band. Selling would also leave a lower basis in any replacement shares. They would do better to keep the loss for a year when it offsets gain taxed at 15% or more, or to harvest gains instead: $98,900 - $70,000 = $28,900 more of long-term gain fits in the 0% band this year.",
+      "followups": [
+        "How much gain could they harvest tax-free instead?",
+        "When is a harvested loss worth the most?",
+        "What if their ordinary taxable income were $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00083.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a harvested loss is worth anything. A capital loss saves tax only to the extent it removes income that would have been taxed. The chapter's rule: a harvested loss is worth the most against short-term gains and against long-term gains taxed at 15% or 20% plus the NIIT, and nothing against a gain that would have been taxed at 0%.\n\nThe netting order decides the value. A long-term loss nets against long-term gains first; only a net capital loss reaches ordinary income, up to $3,000. So the loss is worth the rate on the gain it removes.\n\n| Layer of Emery and Sage's taxable income | Range | Rate |\n|---|---|---|\n| Ordinary income | $0 to $50,000 | 10% and 12% |\n| Long-term gain | $50,000 to $70,000 | 0% |\n\nThe whole $20,000 gain sits below $98,900, so every dollar of it is taxed at 0%. Netting $10,000 of loss against it cuts the gain to $10,000, still taxed at 0%, and the tax does not change. Worse, if they bought the fund back, the replacement would start with a basis $10,000 lower, so some of the loss's future value would be spent for nothing.\n\nThe better move in a year like this is the mirror image: harvest gains to raise basis while the 0% band has room. That is why the answer is $0. See [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
+      "followups": [
+        "What if the gain were taxed at 15% instead?",
+        "How does gain harvesting raise basis?",
+        "Would the loss reach ordinary income at all here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00083.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split taxable income into layers.** Ordinary taxable income is $70,000 - $20,000 = $50,000. The $20,000 long-term gain stacks on top, from $50,000 to $70,000.\n2. **Find the rate on the gain.** The 0% band runs to $98,900 of taxable income on a 2026 joint return. $70,000 is below it, so all $20,000 is taxed at 0%.\n3. **Net the loss.** The fund was held three years, so the $10,000 loss is long-term and nets against the long-term gain, leaving $10,000 of gain. No net capital loss remains to offset ordinary income.\n4. **Price the change.** The loss removed $10,000 of gain taxed at 0%: 0% × $10,000 = $0.\n\nAnswer: $0.\n\nBefore pricing a harvested loss, ask what rate the income it offsets would have paid. Against a gain in the 0% band, a loss is worth nothing.",
+      "followups": [
+        "How much gain could they still realize at 0%?",
+        "What if the fund had been held only six months?",
+        "Would a $25,000 loss save any tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00083.mcq-explain-choices": 1,
+    "MCQ-TCP-00083.mcq-concept": 1,
+    "MCQ-TCP-00083.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00075",
+  "hash": "63321880e955",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00075.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $555,000. Cost of goods manufactured is the cost of the goods finished during the year: beginning work in process, plus the manufacturing cost added, minus ending work in process.\n\n**$555,000.** This is the answer. Direct materials used are $30,000 + $250,000 - $40,000 = $240,000. Adding direct labor and overhead gives $240,000 + $180,000 + $150,000 = $570,000 of manufacturing cost added. Then $45,000 + $570,000 - $60,000 = $555,000.\n\n**$565,000.** This uses the $250,000 of materials purchased in place of the $240,000 used: $45,000 + ($250,000 + $180,000 + $150,000) - $60,000 = $565,000. Raw materials grew by $10,000 during the year, so that much was bought but never put into production.\n\n**$570,000.** This is the manufacturing cost added during the year, and it stops one step short. Work in process grew from $45,000 to $60,000, so $15,000 of the year's cost is still sitting in unfinished goods.\n\n**$575,000.** This goes one step too far, to cost of goods sold: $555,000 + $70,000 - $50,000 = $575,000. Cost of goods manufactured stops before the finished goods adjustment.\n\nThe $95,000 of selling and administrative expenses is there to distract. They are period costs, expensed as incurred, and never enter the inventory accounts.",
+      "followups": [
+        "What if some of the materials used were indirect?",
+        "How does cost of goods manufactured feed cost of goods sold?",
+        "Why is applied overhead used rather than actual overhead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00075.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how product costs move through the three inventory accounts, and where cost of goods manufactured sits in that flow.\n\nProduct costs travel in a line: Raw Materials, then Work in Process, then Finished Goods, then Cost of Goods Sold. Each account works the same way. Its beginning balance, plus what comes in, minus its ending balance, is what moves on to the next account. Cost of goods manufactured is what moves out of Work in Process into Finished Goods.\n\n| Account | Beginning + in - ending | Moves on as |\n|---|---|---|\n| Raw materials | $30,000 + $250,000 - $40,000 | $240,000 of direct materials used |\n| Work in process | $45,000 + ($240,000 + $180,000 + $150,000) - $60,000 | $555,000 of cost of goods manufactured |\n| Finished goods | $70,000 + $555,000 - $50,000 | $575,000 of cost of goods sold |\n\nThe precise rule: cost of goods manufactured = beginning work in process + direct materials used + direct labor + manufacturing overhead - ending work in process. Panda's is $555,000.\n\nThe wrong choices each stop at the wrong account or skip one. Using purchases skips the raw materials adjustment, $570,000 skips the work in process adjustment, and $575,000 carries on through finished goods to cost of goods sold. Selling and administrative expenses are period costs and never pass through these accounts at all. See [Product Costs and the Flow of Costs](/bar/business-analysis-historical/costing-methods#product-costs-and-the-flow-of-costs).",
+      "followups": [
+        "What is the difference between prime cost and conversion cost?",
+        "Where do indirect materials go in this flow?",
+        "Why are selling expenses kept out of inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00075.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find direct materials used.** Beginning raw materials plus purchases minus ending raw materials: $30,000 + $250,000 - $40,000 = $240,000. The question says all of it was direct.\n2. **Add the year's manufacturing cost.** $240,000 + $180,000 of direct labor + $150,000 of applied overhead = $570,000.\n3. **Adjust for work in process.** Add the beginning balance and subtract the ending one: $45,000 + $570,000 - $60,000 = $555,000.\n4. **Stop there.** That is cost of goods manufactured. The finished goods balances, $70,000 and $50,000, lead on to cost of goods sold, $575,000, which the question does not ask for.\n5. **Leave out period costs.** The $95,000 of selling and administrative expenses never enters the calculation.\n\nThe answer is $555,000.\n\nOn the exam, write the three inventory accounts in a row and work across them. Read the question once more before you pick an amount: cost of goods manufactured and cost of goods sold are both among the choices.",
+      "followups": [
+        "How would underapplied overhead change cost of goods sold?",
+        "What if ending work in process had fallen instead?",
+        "Why does a rise in raw materials lower materials used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00075.mcq-explain-choices": 1,
+    "MCQ-BAR-00075.mcq-concept": 1,
+    "MCQ-BAR-00075.mcq-steps": 1
+  }
+}

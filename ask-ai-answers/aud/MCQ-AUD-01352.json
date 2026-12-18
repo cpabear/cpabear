@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01352",
+  "hash": "f89e2c20f038",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01352.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is presentation. A disclosure must be relevant and understandable, with items clearly described, and a note that readers cannot follow fails that test even when it is accurate and complete.\n\n**Presentation.** This is the answer. Under SAS 145, presentation means disclosures are relevant and understandable, with items suitably aggregated or disaggregated and clearly described. Long passages of legal language that leave a reader unable to tell what Panda pays, or on what terms, are a presentation problem.\n\n**Occurrence.** Occurrence asks whether the disclosed events and transactions actually happened and pertain to Panda. Nothing suggests the lease is fictitious, so occurrence is not in doubt.\n\n**Completeness.** Completeness asks whether every required disclosure is included. The auditor found that the note includes every required item, so nothing is missing.\n\n**Accuracy.** Accuracy asks whether the amounts and other information disclosed are appropriately measured and described. The amounts agree with the lease agreement, so they are right. The trouble is not that the note is wrong; it is that a reader cannot understand it.\n\nThe stem gives facts that clear the other three assertions one by one. That is a common pattern: when a note is real, complete, and correct but still unclear, the answer is presentation.",
+      "followups": [
+        "How does the auditor test completeness of disclosures?",
+        "What would an accuracy problem in this note look like?",
+        "Do disclosures without amounts carry assertions too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01352.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests assertions about disclosures, and in particular presentation.\n\nThe idea: notes can be misstated just as balances can. A note can describe something that did not happen, leave out what is required, get the numbers wrong, or be so unclear that a reader learns nothing from it.\n\nThe rule: under SAS 145, each assertion covers the related disclosures, and the auditor can adapt the assertions for disclosures that do not tie to a recorded amount. Applied to disclosures:\n\n- **Occurrence** (and rights and obligations): the events and transactions disclosed happened and pertain to the entity\n- **Completeness**: every disclosure the framework requires is included\n- **Accuracy**: amounts and other information are appropriately measured and described\n- **Presentation**: disclosures are relevant and understandable, with items suitably aggregated or disaggregated and clearly described\n\nApplied to Panda: the lease with the CEO's company is real, so occurrence holds. The note includes every required item, so it is complete. Its amounts agree with the lease agreement, so it is accurate. But it copies legal language so heavily that a reader cannot tell what Panda pays or on what terms. That is a presentation problem: the note is correct but not understandable, like the chapter's example of a covenant note too technical to follow.\n\nSee [Assertions About Disclosures](/aud/audit-planning-and-risk-assessment/planning-the-audit#assertions-about-disclosures).",
+      "followups": [
+        "Why does completeness of disclosures need special care?",
+        "What sources reveal omitted commitments or guarantees?",
+        "How does recomputing a maturity table test accuracy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01352.mcq-explain-choices": 1,
+    "MCQ-AUD-01352.mcq-concept": 1
+  }
+}

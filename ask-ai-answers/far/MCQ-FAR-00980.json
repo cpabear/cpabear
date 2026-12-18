@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00980",
+  "hash": "587e5513b74d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00980.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,966,000. Retained earnings rises by net income and falls by dividends: $1,621,000 + $591,000 - $246,000 = $1,966,000, with the dividend computed on the 205,000 shares outstanding when Bear declared it.\n\n**$1,741,000.** This also subtracts the $225,000 cost of the treasury stock: $1,966,000 - $225,000. Under the cost method, buying treasury stock does not touch retained earnings. Its cost sits in its own treasury stock account, a separate deduction from total equity.\n\n**$1,960,000.** This computes the dividend on all 210,000 shares issued: $1.20 × 210,000 = $252,000, and $1,621,000 + $591,000 - $252,000 = $1,960,000. The 5,000 treasury shares receive no dividends, so only the 205,000 outstanding shares are paid.\n\n**$1,966,000.** This is the answer. Shares outstanding when the dividend was declared were 200,000 + 10,000 - 5,000 = 205,000, so the dividend was $1.20 × 205,000 = $246,000.\n\n**$1,972,000.** This computes the dividend on the 200,000 shares outstanding at the start of the year: $1.20 × 200,000 = $240,000, and $1,621,000 + $591,000 - $240,000 = $1,972,000. A dividend is paid on the shares outstanding when it is declared, which here is after the year's stock issue and buyback.\n\nThe $1,500 of other comprehensive income is there to distract. OCI goes to accumulated other comprehensive income, a separate component of equity, not to retained earnings.",
+      "followups": [
+        "Where does the $1,500 of OCI end up?",
+        "What if Bear had retired the shares instead?",
+        "Why don't treasury shares receive dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00980.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the retained earnings roll-forward, one column of the statement of changes in stockholders' equity.\n\nRetained earnings is the income a company has earned and kept. It grows by net income and shrinks by dividends declared. Other changes in equity go to their own columns: OCI to accumulated other comprehensive income, stock issued to common stock and additional paid-in capital, and treasury stock bought under the cost method to the treasury stock column.\n\nThe one computation inside is the dividend, which is paid per share outstanding when it is declared. Outstanding shares are those issued less those held in the treasury:\n\n| Shares | Count |\n|---|---:|\n| Issued at December 31, Year 1 | 200,000 |\n| Issued in Year 2 | 10,000 |\n| Less held in the treasury | (5,000) |\n| Outstanding when the dividend was declared | 205,000 |\n\nSo the dividend is $1.20 × 205,000 = $246,000, and the roll-forward is $1,621,000 + $591,000 - $246,000 = $1,966,000.\n\nThat is the retained earnings line on Bear's December 31, Year 2, balance sheet. The retained earnings column of Bear's equity statement in [Statements of Changes in Stockholders' Equity](/far/financial-statement-presentation/sample-financial-statements#statements-of-changes-in-stockholders-equity) shows the same three rows. The $225,000 of treasury stock and the $1,500 of OCI appear in that statement too, but in other columns.",
+      "followups": [
+        "How does the stock issue split between common stock and APIC?",
+        "What does the AOCI column show for Year 2?",
+        "Why is treasury stock given its own column?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00980.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the shares outstanding at declaration.** 200,000 + 10,000 issued - 5,000 in the treasury = 205,000.\n2. **Compute the dividend.** $1.20 × 205,000 = $246,000.\n3. **Roll retained earnings forward.** $1,621,000 + $591,000 net income - $246,000 dividends = $1,966,000.\n4. **Leave out what goes elsewhere.** The $1,500 of OCI goes to accumulated other comprehensive income, and the $225,000 of treasury stock goes to its own account under the cost method. Neither changes retained earnings.\n5. **Answer.** Retained earnings at December 31, Year 2, is $1,966,000.\n\nOn the exam, when a dividend is given per share, check each share transaction's date against the declaration date, and remember that treasury shares get nothing.",
+      "followups": [
+        "What if the dividend were declared before the buyback?",
+        "What is Bear's total equity at year-end?",
+        "How is the treasury stock shown on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00980.mcq-explain-choices": 1,
+    "MCQ-FAR-00980.mcq-concept": 1,
+    "MCQ-FAR-00980.mcq-steps": 1
+  }
+}

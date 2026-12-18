@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01377",
+  "hash": "7203e678a902",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01377.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 10.00%. The dividend growth model gives the cost of equity as next year's dividend divided by the current price, plus the growth rate, and retained earnings use the full price because they carry no flotation costs.\n\n**4.00%.** This is the dividend yield alone: $2.12 ÷ $53. Shareholders expect more than the dividend; they expect it, and the share price, to grow 6% a year. The model adds the growth rate to the yield.\n\n**9.77%.** This divides the $2.00 dividend just paid by the price: $2.00 ÷ $53 = 3.77%, plus 6%. The model needs next year's dividend, so when a question gives the dividend just paid, grow it one year first: $2.00 × 1.06 = $2.12.\n\n**10.00%.** This is the answer: $2.12 ÷ $53 + 6% = 4.00% + 6% = 10.00%. That is the return shareholders require on the earnings Polar keeps and reinvests.\n\n**10.35%.** This divides by the net proceeds of new shares, $53 × (1 - 8%) = $48.76: $2.12 ÷ $48.76 = 4.35%, plus 6%. That is the cost of new common stock. Polar is financing with retained earnings, which involve no issuance, so there are no flotation costs to subtract.\n\n| Source | Denominator | Cost |\n|---|--:|--:|\n| Retained earnings | $53.00 | 10.00% |\n| New common stock | $48.76 | 10.35% |",
+      "followups": [
+        "Why does new common stock cost more than retained earnings?",
+        "When should I use CAPM instead of this model?",
+        "At what point would Polar have to issue new shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01377.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the dividend growth (Gordon growth) model for the cost of common equity, and the difference between retained earnings and new shares.\n\nThe idea: shareholders have no contract that states their return, so the cost of equity has to be estimated. If dividends grow at a steady rate, a shareholder's return is the dividend yield plus the growth rate, because the share price grows along with the dividend.\n\nThe rule: cost of equity = D1 ÷ P0 + g, where D1 is next year's expected dividend, P0 is the current price, and g is the constant growth rate. If a question gives the dividend just paid (D0), grow it one year: D1 = D0 × (1 + g). For retained earnings, use the full price. For newly issued shares, use the price less flotation costs, which makes new equity cost more.\n\nApplied to Polar: D1 = $2.00 × 1.06 = $2.12. Retained earnings cost $2.12 ÷ $53 + 6% = 4.00% + 6% = 10.00%. Retained earnings are not free: they cost the return shareholders require, but no flotation costs. The 8% flotation cost would apply only if Polar sold new shares, which would cost $2.12 ÷ $48.76 + 6% = 10.35%.\n\nSee [Cost of Common Equity](/bar/business-analysis-prospective/capital-structure#cost-of-common-equity).",
+      "followups": [
+        "What if Polar's dividends were expected to grow 5%?",
+        "How does CAPM estimate the cost of equity?",
+        "How does the cost of retained earnings enter WACC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01377.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the model.** The question gives a dividend and a growth rate, not a beta, so use the dividend growth model: D1 ÷ P0 + g.\n2. **Grow the dividend one year.** The $2.00 was just paid, so D1 = $2.00 × 1.06 = $2.12.\n3. **Pick the denominator.** Retained earnings carry no flotation costs, so use the full $53 price.\n4. **Compute the dividend yield.** $2.12 ÷ $53 = 0.04, or 4.00%.\n5. **Add growth.** 4.00% + 6% = 10.00%.\n\nThe cost of retained earnings is 10.00%. On the exam, check two things before you divide: whether the dividend is the one just paid or next year's, and whether the question asks about retained earnings or new shares.",
+      "followups": [
+        "How would I compute the cost of new shares here?",
+        "What if the $2.00 were next year's dividend?",
+        "How does a higher growth rate change the cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01377.mcq-explain-choices": 1,
+    "MCQ-BAR-01377.mcq-concept": 1,
+    "MCQ-BAR-01377.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01007",
+  "hash": "0193b2810ed5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01007.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"It is voluntary, and Panda may use it to manage cybersecurity risk.\" The NIST CSF is a voluntary, risk-based framework, and CSF 2.0 is written for organizations of every size and sector.\n\n**Voluntary, and Panda may use it.** This is the answer. Nothing requires a private furniture maker to adopt the CSF, and nothing stops it. CSF 2.0 deliberately broadened the framework's audience beyond critical infrastructure, so a company like Panda, with 80 employees and no government contracts, is exactly the kind of organization the current version is written for.\n\n**Mandatory for every U.S. business.** This mistakes a broad audience for a requirement. The CSF is voluntary: CSF 2.0 means that any organization can use it, not that every organization must.\n\n**Only for critical infrastructure.** This applies the focus of the framework's earlier versions, which were aimed at critical infrastructure. CSF 2.0 broadened the audience to organizations of every size and sector, so Panda's lack of critical infrastructure does not shut it out.\n\n**Only for organizations that run federal information systems.** This confuses the CSF with NIST SP 800-53, whose controls are required for federal information systems under FISMA. SP 800-53 is a control catalog; the CSF is a framework of outcomes that any organization can use.\n\nThe facts that Panda has no government contracts and no critical infrastructure are there to tempt the last two choices. Under CSF 2.0, neither one matters.",
+      "followups": [
+        "What did CSF 2.0 change from earlier versions?",
+        "What are the three parts of the CSF?",
+        "How does the CSF differ from SP 800-53?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01007.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the NIST Cybersecurity Framework is and who it is for.\n\n**The idea.** A framework is a published structure that an organization adopts to decide what its security program should achieve. The CSF, from the National Institute of Standards and Technology, describes cybersecurity outcomes and leaves each organization to decide how to pursue them based on its own risks. No one is forced to use it; organizations adopt it because it gives them a common language for managing cybersecurity risk.\n\n**The rule.** The CSF is a voluntary, risk-based framework for managing cybersecurity risk. The current version, CSF 2.0, made two big changes: it broadened the audience from critical infrastructure to organizations of every size and sector, and it added a sixth Function, Govern. The framework has three parts: the Core, the Tiers, and the Organizational Profiles.\n\n**Applied here.** Panda is a small private manufacturer with no critical infrastructure and no government contracts. Under the earlier focus on critical infrastructure, someone might think the CSF was not meant for it, but CSF 2.0 is written for organizations like Panda, and adopting it is Panda's choice. The NIST publication with required controls, for federal information systems, is SP 800-53, a different document.\n\nSee [NIST Cybersecurity Framework (CSF)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-cybersecurity-framework-csf) for the three parts of the framework.",
+      "followups": [
+        "What does each of the CSF's three parts do?",
+        "Why did CSF 2.0 add the Govern Function?",
+        "Which NIST publication is required for federal systems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01007.mcq-explain-choices": 1,
+    "MCQ-ISC-01007.mcq-concept": 1
+  }
+}

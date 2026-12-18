@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00671",
+  "hash": "cbb22d31a1fb",
+  "answers": [
+    {
+      "id": "MCQ-REG-00671.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $19,000: add $15,000 for bad debts and $12,000 for the advance rent, and subtract $8,000 for the unrealized gain.\n\n**$19,000.** This is the answer. Book bad debt expense is the change in the allowance plus the write-offs: $35,000 - $20,000 + $10,000 = $25,000. The return deducts only the $10,000 written off, so $15,000 is added back. The $12,000 of advance rent is taxable when received but not yet in book income, so it is added. The $8,000 unrealized gain is in book income but not taxed until the stock is sold, so it is subtracted. $15,000 + $12,000 - $8,000 = $19,000.\n\n**$27,000.** This leaves the unrealized gain in taxable income: $15,000 + $12,000. Gains on stock are taxed only when the stock is sold, so the $8,000 is subtracted now.\n\n**$29,000.** This adds back all $25,000 of bad debt expense: $25,000 + $12,000 - $8,000. The $10,000 written off is deductible for tax, so only the $15,000 increase in the allowance is added back.\n\n**$35,000.** This adds the unrealized gain instead of subtracting it: $15,000 + $12,000 + $8,000. The gain is in book income but not in taxable income, so it reduces the reconciliation.\n\nAll three differences are temporary. The allowance becomes deductible as accounts are written off, the rent enters book income in January 2027, and the gain is taxed when the stock is sold.",
+      "followups": [
+        "Do these three differences create deferred tax assets or liabilities?",
+        "What if the stock had an $8,000 unrealized loss instead?",
+        "What if the rent were an advance payment for services?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00671.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests reading an adjusted trial balance for book-tax differences. Certain accounts should prompt a check, and each of Grizzly's three points to a temporary difference.\n\n| Account | What to check | Schedule M-1 |\n|---|---|---:|\n| Allowance for doubtful accounts | Book expense versus write-offs: ($35,000 - $20,000 + $10,000) - $10,000 | Add $15,000 |\n| Unearned rent | Advance rent is taxed when received | Add 12,000 |\n| Investment at fair value | Unrealized gain is not taxed until sale | Subtract 8,000 |\n| Net | | Add $19,000 |\n\nThe allowance is the one that takes a step. The trial balance gives the allowance, not the expense, so rebuild the expense: the change in the allowance plus the write-offs, $25,000. For tax, a bad debt is deductible only when a specific account is written off, so the return deducts $10,000 and the excess, $15,000, is added back. That equals the growth in the allowance.\n\nThe other two follow simple rules. Rent collected in advance is taxable when received, whatever the books do, so the $12,000 in unearned rent is added. An unrealized gain on stock carried at fair value is in book income but not taxable until sale, so it is subtracted. See [Reviewing a Trial Balance for Book-Tax Differences](/reg/taxation-of-entities/book-tax-differences#reviewing-a-trial-balance-for-book-tax-differences).",
+      "followups": [
+        "Which trial balance accounts point to permanent differences?",
+        "How would these three items reverse in 2027?",
+        "What does the deferred revenue account signal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00671.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Rebuild bad debt expense.** $35,000 - $20,000 + $10,000 = $25,000.\n2. **Find the bad debt add-back.** The return deducts the $10,000 written off: $25,000 - $10,000 = $15,000 added. (It equals the growth in the allowance.)\n3. **Advance rent.** The $12,000 collected in December for January 2027 is taxable when received: add $12,000.\n4. **Unrealized gain.** The $8,000 is in book income but not taxable until the stock is sold: subtract $8,000.\n5. **Net the three.** $15,000 + $12,000 - $8,000 = $19,000.\n\nOn the exam, give each account its sign before you add anything up. Each wrong choice here comes from one slip on a single item.",
+      "followups": [
+        "What if the allowance had fallen during the year?",
+        "What if Grizzly sold the stock in 2027 at no further gain?",
+        "What if $15,000 of accounts had been written off?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00671.mcq-explain-choices": 1,
+    "MCQ-REG-00671.mcq-concept": 1,
+    "MCQ-REG-00671.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00743",
+  "hash": "739bfa4e2dbf",
+  "answers": [
+    {
+      "id": "MCQ-REG-00743.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. An accrual-method corporation deducts a year-end bonus in the year accrued only if it pays the bonus within 2½ months after year end, here by March 15, 2027, and only if it is not owed to a related cash-method person. The vice president's bonus is the only one that passes both tests.\n\n**$60,000.** This is the answer. The vice president owns no Bear stock, so the related-party rule does not apply, and the bonus was paid on March 10, 2027, before the March 15 deadline.\n\n**$85,000.** This adds the plant manager's $25,000. The plant manager owns only 2% of the stock, so the related-party rule is not the problem; timing is. The bonus was paid on April 20, 2027, after the March 15 deadline, so Bear deducts it when paid, in 2027.\n\n**$100,000.** This adds the president's $40,000. The president was paid on February 5, in time, but owns 60% of the stock, more than 50%, and uses the cash method. Bear cannot deduct an amount owed to a related cash-method person until the year that person includes it in income, which is 2027.\n\n**$125,000.** This deducts every accrued bonus: $60,000 + $40,000 + $25,000. Accrual alone is not enough. Each bonus must also be paid by March 15, 2027, and must not be owed to a related cash-method person.\n\nThe fact that Bear is not publicly held takes the $1,000,000 limit on pay to covered employees off the table, though none of these amounts comes near it anyway.",
+      "followups": [
+        "What if the president had owned exactly 50%?",
+        "When can Bear deduct the plant manager's bonus?",
+        "What if the president's bonus were unreasonably high?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00743.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two timing rules for an accrual-method corporation's deduction of compensation.\n\nCompensation is deductible if it is reasonable and paid for services actually performed. An accrual-method corporation normally deducts an expense when it accrues, but the law blocks two ways of getting a deduction this year for pay that reaches the employee much later:\n\n| Rule | What it requires | Effect if it fails |\n|---|---|---|\n| 2½-month rule | The accrued bonus is paid within 2½ months after year end (March 15 for a calendar year) | Deducted in the year paid |\n| Related-party rule | The amount is not owed to a related cash-method person, such as a shareholder owning more than 50% of the stock | Deducted in the year the person includes it in income |\n\nApply both to Bear's bonuses:\n\n| Employee | Paid by March 15, 2027? | Related cash-method person? | Deductible in 2026 |\n|---|---|---|---:|\n| Vice president | Yes | No | $60,000 |\n| President (60%) | Yes | Yes | 0 |\n| Plant manager (2%) | No | No | 0 |\n\nOnly the vice president's bonus clears both rules, so Bear deducts $60,000 for 2026. The other two are not lost; both become 2027 deductions. See [Compensation](/reg/taxation-of-entities/c-corporation#compensation).",
+      "followups": [
+        "Does a cash-method corporation face the 2½-month rule?",
+        "Does the related-party rule apply to a 2% shareholder?",
+        "How does the $1 million limit work for public companies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00743.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the deadline.** 2½ months after December 31, 2026, is March 15, 2027.\n2. **Test each bonus for timing.** The vice president was paid March 10 and the president February 5, both in time. The plant manager was paid April 20, too late, so that $25,000 is a 2027 deduction.\n3. **Test the bonuses paid in time for the related-party rule.** The vice president owns no stock, so he is not related. The president owns 60%, more than 50%, and uses the cash method, so Bear must wait until 2027, when the president includes the $40,000 in income.\n4. **Add what passes both tests.** Only the vice president's bonus: $60,000.\n\nOn the exam, run each bonus through both tests separately. A bonus paid in time can still fail the related-party test, as the president's does.",
+      "followups": [
+        "What if the vice president were paid on March 20, 2027?",
+        "What if the president used the accrual method?",
+        "How much does Bear deduct in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00743.mcq-explain-choices": 1,
+    "MCQ-REG-00743.mcq-concept": 1,
+    "MCQ-REG-00743.mcq-steps": 1
+  }
+}

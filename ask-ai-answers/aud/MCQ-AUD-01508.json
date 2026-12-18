@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01508",
+  "hash": "494b6d6d6e0b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01508.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Increase; increase.\" The sample deviation rate exceeds the tolerable rate, so control risk goes up, and because control risk and substantive testing move in the same direction, the substantive tests of details expand.\n\n**Increase; decrease.** This confuses the extent of substantive tests with detection risk. Higher control risk raises the risk of material misstatement, which lowers the detection risk the auditor can accept. Lower acceptable detection risk calls for more substantive testing, not less.\n\n**Increase; increase.** This is the answer. The deviation rate is 6 ÷ 60 = 10%, twice the 5% tolerable rate, so the control cannot be relied on as planned, and control risk is assessed at or near the maximum rather than low. With inherent risk moderate and control risk higher, the risk of material misstatement rises, and the auditor expands its tests of details for existence, for example by confirming more receivables.\n\n**Increase; no effect.** This treats the substantive plan as if it depended only on inherent risk. Under SAS 145, inherent risk and control risk are assessed separately, but both feed the risk of material misstatement, which sets the substantive work. Higher control risk means more substantive work.\n\n**No effect; increase.** This keeps the planned control risk even though the test failed. The results of tests of controls set control risk, and a planned assessment of low cannot stand when the deviation rate is above the tolerable rate.\n\n| Test results | Control risk | Substantive procedures |\n|---|---|---|\n| Deviations within the tolerable rate | Below maximum | May be reduced |\n| Deviations above the tolerable rate | Maximum or close to it | Expanded |\n\nThe $8,000,000 balance does not affect the direction of either effect.",
+      "followups": [
+        "How does detection risk change when control risk rises?",
+        "Can effective controls ever eliminate tests of details?",
+        "Should the auditor also evaluate these deviations as a deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01508.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the results of tests of controls feed into control risk and the substantive work that follows.\n\nIn plain English: the auditor tests controls to earn the right to do less substantive work. If the test fails, that right is lost, and the substantive work has to make up the difference.\n\nThe rule: under SAS 145, the auditor assesses inherent risk and control risk separately, and the results of tests of controls set control risk. Control risk and the needed amount of substantive testing move in the same direction. Controls that operated effectively, with deviations within the tolerable rate, support control risk below the maximum and allow substantive procedures to be reduced in nature, timing, or extent. Deviations above the tolerable rate push control risk to the maximum, or close to it, and substantive procedures are expanded to compensate. Behind this is the audit risk model: a higher risk of material misstatement leaves a lower acceptable detection risk, which takes more substantive evidence.\n\nApplied to Polar: 6 ÷ 60 = 10%, above the 5% tolerable rate. The planned low control risk for the existence of receivables cannot stand, so control risk increases. With moderate inherent risk and higher control risk, the risk of material misstatement rises, and the auditor increases its substantive tests of details for existence, such as confirmations.\n\nSee [Using the Results: Control Risk and Substantive Testing](/aud/audit-evidence-and-procedures/tests-of-controls#using-the-results-control-risk-and-substantive-testing).",
+      "followups": [
+        "What happens to RMM if controls are not tested at all?",
+        "What if the deviation rate were within the tolerable rate?",
+        "Why can substantive procedures never be eliminated entirely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01508.mcq-explain-choices": 1,
+    "MCQ-AUD-01508.mcq-concept": 1
+  }
+}

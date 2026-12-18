@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00410",
+  "hash": "3047ddcc3129",
+  "answers": [
+    {
+      "id": "MCQ-REG-00410.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is giving her son shares of stock before any dividend on them is declared. Income is taxed to the person who earns it, or to the owner of the property that produces it, so Mona can shift future income from property only by giving away the property itself.\n\n**Directing a client to pay her son a $10,000 fee.** Mona earned the fee with her own services, so it is taxed to her wherever the client sends it. This is the classic assignment of income: in *Lucas v. Earl*, the fruit is taxed to the tree that grew it.\n\n**Directing her bank to pay her son the interest.** Mona still owns the savings account, the property that earns the interest. Redirecting the payments assigns the fruit but keeps the tree, so the interest is still hers.\n\n**Giving her son the right to a dividend already declared.** Mona keeps the stock, and the dividend was declared while she owned it. Handing over the right to collect it is another assignment of fruit already grown, taxed to her.\n\n**Giving her son shares before any dividend is declared.** This is the answer. Once the son owns the shares, the dividends later declared on them come from his own property and are his income. A large gift may require Mona to file a gift tax return, but the income shifts.\n\nThe son's age and lower bracket explain Mona's motive. They do not change the result, which turns on who earns the income or owns the property, not on who receives the payment.",
+      "followups": [
+        "What if Mona gave the shares after a dividend was declared?",
+        "Would giving her son the savings account shift future interest?",
+        "How does community property split income between spouses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00410.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the assignment of income doctrine: income is taxed to the person who earns it, and a taxpayer cannot shift it by directing that it be paid to someone else.\n\nThe Supreme Court's image in *Lucas v. Earl* (1930) is a tree and its fruit. Services and property are the tree; fees, interest, and dividends are the fruit. The fruit is taxed to whoever owns the tree that grew it.\n\n| Mona gives away | Who is taxed |\n|---|---|\n| The fruit: a fee she earned, interest on her account, a dividend already declared on stock she keeps | Mona |\n| The tree: the shares themselves, before dividends are declared | Her son, on dividends declared afterward |\n\nIncome from services cannot be shifted this way, because Mona cannot give away her own work: wherever the fee goes, she earned it. Income from property can be shifted, but only by transferring the property, and only for income that arises after the transfer. A dividend already declared is fruit that grew on Mona's tree.\n\nSo the one step that works is giving her son the shares before any dividend on them is declared. See [Assignment of Income](/reg/taxation-of-individuals/gross-income#assignment-of-income).",
+      "followups": [
+        "Why is a client's fee always taxed to Mona?",
+        "Does a gift of stock require a gift tax return?",
+        "How does constructive receipt differ from assignment of income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00410.mcq-explain-choices": 1,
+    "MCQ-REG-00410.mcq-concept": 1,
+    "MCQ-REG-00410.mcq-remember": 1
+  }
+}

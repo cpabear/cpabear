@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00992",
+  "hash": "9ca953576e84",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00992.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,890,000. Gross accounts receivable rise with credit sales and fall with collections and write-offs: $600,000 + $6,000,000 - collections - $30,000 = $680,000, so collections are $5,890,000.\n\n**$5,884,000.** This subtracts the $36,000 credit loss expense instead of the $30,000 of write-offs: $600,000 + $6,000,000 - $36,000 - $680,000. Credit loss expense is credited to the allowance, not to receivables. The receivables that left without cash are the $30,000 written off.\n\n**$5,890,000.** This is the answer: $600,000 + $6,000,000 - $30,000 - $680,000 = $5,890,000.\n\n**$5,920,000.** This subtracts the $80,000 increase in receivables from sales, $6,000,000 - $80,000, and stops there. That treats the $30,000 written off as if it had been collected. A write-off removes a receivable without any cash, so it must come out too.\n\n**$6,080,000.** This adds the $80,000 increase in receivables to sales. A rising balance means some of the year's sales are still owed, so the increase is subtracted.\n\nThe $36,000 credit loss expense is there to distract. It changes the allowance, not gross receivables, so it does not enter the computation.",
+      "followups": [
+        "How does the allowance for credit losses roll forward here?",
+        "What would collections be if nothing were written off?",
+        "How does the indirect method handle the receivables change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00992.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the roll-forward of gross accounts receivable, which is how the direct method finds cash collected from customers.\n\nEvery credit sale adds to receivables. A receivable leaves the account in one of two ways: the customer pays, or Bear gives up and writes it off. So:\n\n| Accounts receivable (gross) | Amount |\n|---|---:|\n| Beginning balance | $600,000 |\n| Plus credit sales | 6,000,000 |\n| Less write-offs | (30,000) |\n| Less collections | (5,890,000) |\n| Ending balance | $680,000 |\n\nCollections are the plug: $600,000 + $6,000,000 - $30,000 - $680,000 = $5,890,000.\n\nCredit loss expense does not belong in this account. Recording it debits credit loss expense and credits the allowance for credit losses, a separate contra-asset; no receivable leaves. A write-off is the event that removes receivables, by debiting the allowance and crediting accounts receivable. Bear's allowance rolls forward on its own: $25,000 + $36,000 - $30,000 = $31,000, the amount in its balance sheet caption.\n\nThe chapter computes this same $5,890,000 in its walkthrough of working capital, from the gross balances. See [How the Statements Tie Together](/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together).",
+      "followups": [
+        "Why does the indirect method use net receivables instead?",
+        "How do I find cash paid to suppliers the same way?",
+        "Where is credit loss expense reported in Bear's statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00992.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set up gross receivables.** Beginning + credit sales - write-offs - collections = ending.\n2. **Fill in what you know.** $600,000 + $6,000,000 - $30,000 - collections = $680,000.\n3. **Solve for collections.** $600,000 + $6,000,000 - $30,000 - $680,000 = $5,890,000.\n4. **Ignore the credit loss expense.** The $36,000 goes to the allowance, not to gross receivables, so it has no place in this roll-forward.\n5. **Answer.** Bear collected $5,890,000 from customers.\n\nA quick check: sales of $6,000,000 less the $80,000 increase in receivables is $5,920,000, and the $30,000 written off was never collected, so $5,920,000 - $30,000 = $5,890,000.\n\nOn the exam, use write-offs with gross receivables. With net receivables, credit loss expense takes the place of write-offs as the reduction that brings in no cash.",
+      "followups": [
+        "How would I compute collections from net receivables?",
+        "What if Bear had written off $50,000 instead?",
+        "Where do collections appear on a direct-method statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00992.mcq-explain-choices": 1,
+    "MCQ-FAR-00992.mcq-concept": 1,
+    "MCQ-FAR-00992.mcq-steps": 1
+  }
+}

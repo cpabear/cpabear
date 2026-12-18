@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00640",
+  "hash": "ad7ccbfa56db",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00640.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,306,000. Start from combined cost of goods sold, eliminate the intercompany sale, realize the profit from beginning inventory, and defer the profit in ending inventory: $1,500,000 - $200,000 - $10,000 + $16,000 = $1,306,000.\n\n**$1,294,000.** This reverses the two inventory adjustments: $1,300,000 + $10,000 - $16,000. Profit in ending inventory is deferred by increasing cost of goods sold, and profit in beginning inventory is realized by decreasing it.\n\n**$1,300,000.** This eliminates the $200,000 intercompany sale but makes no adjustment for unrealized profit in either inventory: $1,500,000 - $200,000. The $10,000 from Year 1 is earned this year and the $16,000 is not, so both need an adjustment.\n\n**$1,304,800.** This adjusts for only 80% of each amount: $1,300,000 - 80% × $10,000 + 80% × $16,000 = $1,300,000 - $8,000 + $12,800. Intercompany profit is eliminated in full. The 80% ownership decides only how an upstream elimination is shared with the noncontrolling interest, not how much is eliminated.\n\n**$1,306,000.** This is the answer. Combined cost of goods sold is $900,000 + $600,000 = $1,500,000. The $200,000 intercompany sale comes out. The $10,000 of profit in Bear's beginning inventory was deferred in Year 1; Bear sold those goods to outsiders in Year 2, so the group earns it now and cost of goods sold falls by $10,000. The $16,000 in ending inventory is still unearned, so cost of goods sold rises by $16,000.\n\nBecause the sales are upstream, the net $6,000 reduction in consolidated income ($16,000 - $10,000) is shared: $4,800 to Bear and $1,200 to the noncontrolling interest.",
+      "followups": [
+        "How is the $10,000 handled in Year 2's worksheet?",
+        "How does the $16,000 affect consolidated inventory?",
+        "What would change if the sales were downstream?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00640.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Unrealized intercompany profit is a timing problem. The profit is not lost; it is earned in the year the goods finally leave the group. So the worksheet defers profit on goods still inside the group at year-end, and it realizes profit deferred last year once those goods are sold to outsiders.\n\nThe rule, for cost of goods sold:\n\n| Item | Effect on consolidated cost of goods sold |\n|---|---|\n| Intercompany sales for the year | Decrease by the full selling price |\n| Profit in beginning inventory, now sold to outsiders | Decrease (profit realized this year) |\n| Profit in ending inventory | Increase (profit deferred to next year) |\n\nApplied here: $1,500,000 - $200,000 - $10,000 + $16,000 = $1,306,000. The $10,000 was removed from Year 1's consolidated income; Bear sold those goods in Year 2, so Year 2's consolidated income gets it. The $16,000 will be earned in a later year, when Bear sells the goods it still holds.\n\nAmounts are always eliminated in full. The direction of the sale matters for something else: who bears the effect. Polar, the subsidiary, is the seller here, so its income includes the profit, and the net $6,000 reduction in consolidated income is shared in proportion to ownership: 80% × $6,000 = $4,800 for Bear and 20% × $6,000 = $1,200 for the noncontrolling interest. See [Upstream Sale (Subsidiary to Parent)](/far/special-topics-and-transactions/consolidated-financial-statements#upstream-sale-subsidiary-to-parent).",
+      "followups": [
+        "Why does beginning inventory profit reduce cost of goods sold?",
+        "How does the noncontrolling interest's share of income change here?",
+        "What entry defers the $16,000 at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00640.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the two companies' cost of goods sold.** $900,000 + $600,000 = $1,500,000.\n2. **Eliminate the intercompany sales.** $1,500,000 - $200,000 = $1,300,000.\n3. **Realize last year's deferred profit.** Bear sold all the goods in beginning inventory to outsiders, so the $10,000 is earned this year and cost of goods sold decreases: $1,300,000 - $10,000 = $1,290,000.\n4. **Defer this year's unrealized profit.** The $16,000 in ending inventory is not yet earned, so cost of goods sold increases: $1,290,000 + $16,000 = $1,306,000.\n5. **Leave the 80% out of the amount.** All of each profit is adjusted. The ownership share only splits the net $6,000 effect: $4,800 to Bear and $1,200 to the noncontrolling interest.\n\nConsolidated cost of goods sold is $1,306,000.\n\nTo keep the signs straight, think of the inventory equation: beginning inventory goes into cost of goods sold, ending inventory comes out. Overstated beginning inventory overstates cost of goods sold, so its profit is subtracted; overstated ending inventory understates it, so its profit is added.",
+      "followups": [
+        "What if Bear still held some beginning inventory at year-end?",
+        "How is net income attributable to Bear affected?",
+        "What if the profit were given as a markup on cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00640.mcq-explain-choices": 1,
+    "MCQ-FAR-00640.mcq-concept": 1,
+    "MCQ-FAR-00640.mcq-steps": 1
+  }
+}

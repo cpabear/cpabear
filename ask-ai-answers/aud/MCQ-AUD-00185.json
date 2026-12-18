@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00185",
+  "hash": "4a5919a2cbc3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00185.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is performing procedures on the opening balances. In a first-year audit, the auditor has no audit of its own from the prior year to build on, so it must obtain evidence that the opening balances do not contain misstatements that materially affect the current year's statements, and that accounting policies have been applied consistently.\n\n**Coordinating the work of component auditors.** Component auditors matter when a group has multiple components. Panda has no subsidiaries and operates from a single location, so there is no group structure to coordinate.\n\n**Assigning specialists in industry regulation.** Highly regulated industries, such as banking and health care, bring specialized requirements, and with them the need for people who know the rules. Panda is not in a regulated industry.\n\n**Testing controls to support a reliance strategy.** Whether to rely on controls depends on the auditor's evaluation of Panda's internal control. Effective controls may support a reliance strategy in any year, first or tenth, so this does not arise because the engagement is new.\n\n**Performing procedures on the opening balances.** This is the answer. Panda's January 1, Year 2, balances came out of the Year 1 statements, which another firm audited. They feed this year's statements, so Honeycomb needs evidence that they are not materially misstated and that Panda's accounting policies have been applied consistently. On a recurring engagement, Honeycomb's own prior audit would give it that knowledge.\n\nThe single location, the lack of subsidiaries, and the unregulated industry are in the stem to rule out the other planning factors. Each one switches off a factor from the chapter's table, leaving prior experience as the one that applies.",
+      "followups": [
+        "Why do opening balances matter to the current year's statements?",
+        "What prior knowledge does a recurring engagement build on?",
+        "What would change if Panda had foreign subsidiaries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00185.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how prior experience with a client shapes planning. Recurring engagements build on prior knowledge: the auditor already understands the client and audited last year's closing balances itself. A first-year audit lacks that knowledge, so it needs more planning, including procedures on opening balances.\n\nOpening balances matter because they carry straight into the current year. Beginning inventory, for example, flows into this year's cost of goods sold, so a misstatement at the start of the year can misstate the current year's results. In a first-year audit, the auditor must obtain evidence that the opening balances do not contain misstatements that materially affect the current year's statements, and that accounting policies have been applied consistently.\n\nThe chapter lists the factors that shape planning, and the stem lines up with them one by one:\n\n| Factor | Planning implication | Panda |\n|---|---|---|\n| Prior experience | First-year audits need more planning, including opening balances | First audit by Honeycomb: applies |\n| Group structure | Multiple components require coordinating with component auditors | No subsidiaries, one location: does not apply |\n| Industry and regulation | Highly regulated industries bring specialized requirements | Not regulated: does not apply |\n| Internal control | Effective controls may support a reliance strategy | Depends on the controls, not on the engagement being new |\n\nOnly one consideration arises because this is Honeycomb's first audit of Panda: procedures on the opening balances, which another firm audited. See [Factors That Shape Planning](/aud/audit-planning-and-risk-assessment/planning-the-audit#factors-that-shape-planning).",
+      "followups": [
+        "Does it matter that another firm audited Year 1?",
+        "What does applying accounting policies consistently mean here?",
+        "How do size and complexity affect planning?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00185.mcq-explain-choices": 1,
+    "MCQ-AUD-00185.mcq-concept": 1,
+    "MCQ-AUD-00185.mcq-remember": 1
+  }
+}

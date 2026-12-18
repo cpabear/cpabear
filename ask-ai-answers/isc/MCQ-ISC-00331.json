@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00331",
+  "hash": "e2ce2e084ae4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00331.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that ERP roles now limit vendor changes to Purchasing. The documented design was always right; the problem was that the system never enforced it, so the fix is in the access rights, not the drawing.\n\n**The vendor master file moves into the ERP system's box.** The improved flowchart leaves the vendor master in Purchasing, as the question says. And moving a symbol on a diagram would change nothing about who can edit the file. Access is decided by system roles, not by where a data store is drawn.\n\n**The AP clerk now handles vendor changes as exceptions.** The clerk's lane in the improved process holds only match exceptions. Giving AP any part in vendor changes would recreate the conflict the walkthrough found: a clerk who can change a vendor's bank account and also record and release its invoices could redirect payments or pay a fictitious vendor.\n\n**The treasurer approves vendor changes in the bank portal.** The treasurer approves payment batches in the bank portal. Vendor records live in the ERP, and changes to them go through the vendor master team, not the bank.\n\n**ERP roles now limit vendor changes to Purchasing.** This is the answer. The walkthrough found that the AP clerk role could create and change vendor records, a control gap no flowchart could show. The improved process keeps the design and enforces it: AP roles lose vendor master rights, every change goes through the vendor master team and its callback, and someone outside AP and Purchasing reviews the monthly change report.\n\nThis is also why a walkthrough inspects the access listing as well as the flowchart.",
+      "followups": [
+        "What should happen with the two October bank account changes?",
+        "Who should review the monthly vendor change report?",
+        "Why was this a control gap and not a deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00331.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between what process documentation shows and what system access allows.\n\nIn plain English, a diagram shows who is supposed to do what. System access decides who can. The two can disagree without anything on the drawing changing, and when they do, the drawing is not the thing to fix.\n\nAt Polar Inc., the documented design was sound: the vendor master file sat in Purchasing's box, and the narrative said AP staff had view-only access. But the walkthrough's look at the ERP access listing showed the AP clerk role could create and change vendor records, and the October change log showed 11 of 38 vendor master changes made by AP clerks, including 2 changes to bank accounts. The documented control was never put in place, so it was a control gap.\n\n| Source | Who can change vendor records? |\n|---|---|\n| Narrative and both flowcharts | Purchasing only; AP view-only |\n| ERP roles found in the walkthrough | Purchasing and AP clerks |\n| ERP roles in the improved process | Purchasing only |\n\nThe improved process fixes the gap where it lives, in the roles: AP roles lose vendor master rights, every change goes through the vendor master team and its callback, and someone outside AP and Purchasing reviews the monthly change report. The chapter's comparison of the two flowcharts says it plainly: the vendor master stays in Purchasing, as designed, and the ERP roles now enforce it.\n\nThe lesson for a walkthrough is to inspect the access listing as well as the documentation, because no flowchart can show a role that grants more than the design allows. See [The Improved Process](/isc/data-management/reconciling-and-improving-processes#the-improved-process).",
+      "followups": [
+        "How did the walkthrough discover the clerks' vendor access?",
+        "What can a clerk with vendor master access do?",
+        "What other changes does the improved flowchart show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00331.mcq-explain-choices": 1,
+    "MCQ-ISC-00331.mcq-concept": 1,
+    "MCQ-ISC-00331.mcq-remember": 1
+  }
+}

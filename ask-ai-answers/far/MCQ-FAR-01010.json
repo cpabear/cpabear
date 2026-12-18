@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01010",
+  "hash": "83de3c1b1157",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01010.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $122,000. A liability is a present obligation to transfer an economic benefit: it must already exist at the balance sheet date, but it need not be due soon, and its amount can be an estimate.\n\n**$22,000.** This counts only the wages and the warranties ($14,000 + $8,000) and leaves out the bank note. The mistake is thinking an obligation due in three years is not yet a liability. Grizzly borrowed the money on December 31, Year 2, so it owes the $100,000 now; only the payment date is in the future.\n\n**$114,000.** This counts the wages and the note ($14,000 + $100,000) and leaves out the warranties. The mistake is thinking an estimated amount cannot be a liability. The products were sold in Year 2, so the obligation to repair them already exists, and $8,000 is its estimated amount.\n\n**$122,000.** This is the answer: $14,000 + $100,000 + $8,000. The employees have done the work, the bank has lent the money, and the products have been sold. Each obligation comes from something that has already happened.\n\n**$157,000.** This adds the $35,000 advertising campaign. The board approved it, but no contract has been signed, so Grizzly can still cancel or change it. An approved plan is not a present obligation.\n\n| Item | Liability? | Why |\n|---|---|---|\n| Earned wages, $14,000 | Yes | Work already done |\n| Bank note, $100,000 | Yes | Cash already received |\n| Warranties, $8,000 | Yes | Products already sold |\n| Approved campaign, $35,000 | No | Can still be canceled |\n| Planned hiring, $60,000 | No | No one hired, no service received |",
+      "followups": [
+        "Is a declared dividend a liability before it is paid?",
+        "Why are expected future operating losses never accrued?",
+        "Is a customer's advance deposit a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01010.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A balance sheet reports what an entity owes today, not what it plans to spend. The test is whether something has already happened that ties the entity to a future outflow it cannot avoid.\n\nThe rule: the framework defines a liability as a present obligation of an entity to transfer an economic benefit, and the word present does the work. An obligation exists when, at the balance sheet date, the entity already owes something, usually because of a past event: goods or services received, money borrowed, cash collected in advance, a dividend declared. A plan, a budget, or an expectation of future spending is not enough, because the entity can still change course. The obligation does not have to be due immediately, and its amount can be an estimate.\n\nApplied here: the wages ($14,000) are owed because employees have already worked. The note ($100,000) is owed because the bank has already lent the cash, even though repayment is three years away. The warranty repairs ($8,000) are owed because the products have already been sold, even though the amount is estimated. The total is $122,000. The $35,000 campaign is only an approved plan with no contract, and the $60,000 of salaries depends on hiring that has not happened, so Grizzly can avoid both.\n\nSee the worked table in [When an Obligation Is Present](/far/introduction-and-conceptual-framework/conceptual-framework#when-an-obligation-is-present).",
+      "followups": [
+        "How does the present-right test apply to assets?",
+        "What did the old SFAC No. 6 liability definition say?",
+        "Can a liability exist before its exact amount is known?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01010.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask one question of each item:** has the event that creates the obligation already happened?\n2. **Wages, $14,000.** Employees worked in December. Yes.\n3. **Bank note, $100,000.** Grizzly received the cash on December 31. Yes, even though it is due in Year 5.\n4. **Warranties, $8,000.** The products were sold in Year 2. Yes, even though the amount is an estimate.\n5. **Advertising campaign, $35,000.** Approved, but no contract. No: Grizzly can cancel it.\n6. **Future salaries, $60,000.** The employees have not been hired. No.\n7. **Add the yes items.** $14,000 + $100,000 + $8,000 = $122,000.\n\nThe answer is $122,000. Exam habit: a distant due date or an estimated amount never disqualifies a liability; only the lack of a past event does.",
+      "followups": [
+        "Is interest on the note a liability at December 31?",
+        "Is unearned revenue a liability under this test?",
+        "Why is the planned hiring not an obligation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01010.mcq-explain-choices": 1,
+    "MCQ-FAR-01010.mcq-concept": 1,
+    "MCQ-FAR-01010.mcq-steps": 1
+  }
+}

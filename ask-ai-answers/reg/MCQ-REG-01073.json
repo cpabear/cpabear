@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01073",
+  "hash": "feacf235b870",
+  "answers": [
+    {
+      "id": "MCQ-REG-01073.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,300. Each intangible or cost on the amortization schedule has its own period and start month: a Section 197 intangible goes over 180 months from the month acquired, and loan costs go over the term of the loan from the month it begins.\n\n**$2,100.** This puts the loan fees on the Section 197 schedule: $18,000 ÷ 180 × 3 = $300, plus $1,800 for the trade name. Loan fees are not a Section 197 intangible. They are amortized over the 36-month term of the loan.\n\n**$3,300.** The trade name: $108,000 ÷ 180 = $600 a month. The loan fees: $18,000 ÷ 36 = $500 a month. Both start in October, so 2026 has 3 months of each: $1,800 + $1,500 = $3,300.\n\n**$6,600.** This takes a full year of each, $7,200 for the trade name and $6,000 for the loan fees, and halves the total, as a half-year convention would. Amortization has no such convention: it runs month by month from the month it begins.\n\n**$19,800.** This deducts the $18,000 of loan fees at once and adds $1,800 for the trade name. Fees paid to obtain a loan are capitalized and amortized over the loan's term.\n\nThe $9,000 of interest is a separate deduction, not amortization, so it stays off the amortization schedule.",
+      "followups": [
+        "How are start-up costs amortized?",
+        "How would a covenant not to compete be amortized?",
+        "Where does amortization go on Form 1120?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01073.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the amortization periods a reviewer checks on the schedule.\n\nThe idea: intangibles and certain capitalized costs are recovered through amortization rather than depreciation. Each kind has its own Code section, period, and start month, and a schedule that lumps them together, or uses one period for everything, gets the deduction wrong. Amortization is also totaled separately from depreciation.\n\nThe rule: Section 197 intangibles, such as goodwill, customer lists, trade names, and covenants not to compete in a business purchase, are amortized over 15 years (180 months) from the month acquired. Loan costs are amortized over the term of the loan from the month the loan begins. Start-up and organizational costs use 180 months from the month the business begins, after any first-year deduction.\n\nApplied here: the trade name came with the purchase of the roaster's business, so it is a Section 197 intangible: $108,000 ÷ 180 × 3 = $1,800 for October through December. The loan fees follow the 3-year loan: $18,000 ÷ 36 × 3 = $1,500. The 2026 amortization is $3,300. The interest on the loan is a separate deduction.\n\nSee [Amortization Periods](/reg/property-transactions/how-to-review-a-depreciation-schedule#amortization-periods).",
+      "followups": [
+        "How is foreign research amortized?",
+        "Is a covenant not to compete amortized over its term?",
+        "When does start-up cost amortization begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01073.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each item.** The trade name from a business purchase is a Section 197 intangible: 180 months. The loan fees are loan costs: the 36-month loan term.\n2. **Find the start month.** Both start in October 2026, so 2026 has 3 months.\n3. **Trade name.** $108,000 ÷ 180 = $600 a month. $600 × 3 = $1,800.\n4. **Loan fees.** $18,000 ÷ 36 = $500 a month. $500 × 3 = $1,500.\n5. **Add.** $1,800 + $1,500 = $3,300. Leave the $9,000 of interest out.\n\nKodiak's 2026 amortization is $3,300. On the exam, give each intangible its own row with its own period and start month.",
+      "followups": [
+        "What is Kodiak's 2027 amortization for these items?",
+        "How would goodwill from the purchase be amortized?",
+        "What if the loan had a 5-year term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01073.mcq-explain-choices": 1,
+    "MCQ-REG-01073.mcq-concept": 1,
+    "MCQ-REG-01073.mcq-steps": 1
+  }
+}

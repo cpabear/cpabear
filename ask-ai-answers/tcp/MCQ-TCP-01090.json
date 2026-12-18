@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01090",
+  "hash": "ef8c27c67c06",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01090.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $155,000. A throwback rule pulls sales into the shipping state only when the destination state cannot tax the seller, so becoming taxable in State Z ends the throwback and lets each state tax its own share at its own rate.\n\n**$80,000.** This is State X's tax alone: 8% × 20% × $5,000,000. It leaves out State Z, which taxes Panda once the office gives it nexus there: 5% × 30% × $5,000,000 = $75,000.\n\n**$155,000.** This is the answer. State X's share falls to its own customers' sales, $2,000,000 ÷ $10,000,000 = 20%, for a tax of $80,000. State Z's share is $3,000,000 ÷ $10,000,000 = 30%, for a tax of $75,000. Together they are $155,000.\n\n**$200,000.** This applies State X's 8% rate to State Z's share: $80,000 + 8% × $1,500,000 = $200,000. State Z taxes its share at its own 5% rate. The total happens to equal Panda's State X tax today, with throwback.\n\n**$275,000.** This keeps throwing the State Z sales back to State X, so State X's tax stays at $200,000, and then adds State Z's $75,000. Throwback applies only to sales into a state that cannot tax the seller, so once Panda is taxable in State Z, State X drops those sales from its numerator.\n\nA closing note: Panda pays $200,000 to State X today, so opening the office saves $45,000 a year, because $1,500,000 of income moves from an 8% rate to a 5% rate.",
+      "followups": [
+        "What would a throwout rule do to State X's share?",
+        "How are service receipts sourced for the sales factor?",
+        "Could shipping from another state avoid the throwback?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01090.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how sales of goods are sourced for the sales factor and how throwback works. Sales of goods belong to the destination state, where the customer receives them. When the seller cannot be taxed in that state, the sale would otherwise be taxed nowhere, and a throwback state fills the gap by adding such sales to its own numerator when the goods ship from it.\n\nThe rule: throwback applies only to sales into a state that cannot tax the seller. A corporation can escape it by becoming taxable in the destination state, or by shipping from a state that has neither a throwback nor a throwout rule.\n\nApplied to Panda: today State X's numerator holds its own $2,000,000 of sales plus the $3,000,000 thrown back from State Z, a 50% share and $200,000 of tax. Opening the office makes Panda taxable in State Z, so the throwback stops. State X's share drops to 20% ($80,000 of tax), and State Z taxes its 30% share at 5% ($75,000). The combined $155,000 is $45,000 less than now, because the State Z sales are taxed at State Z's lower rate.\n\nSee [Sourcing Sales for the Sales Factor](/tcp/entity-tax-planning/tax-planning-for-c-corporations#sourcing-sales-for-the-sales-factor).",
+      "followups": [
+        "What is the difference between throwback and throwout?",
+        "How does market-based sourcing treat service receipts?",
+        "Why does State Z's rate matter to the decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01090.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Source the sales after the office opens.** State X customers: $2,000,000. State Z customers: $3,000,000, now in a state that can tax Panda. The other $5,000,000 goes to other states.\n2. **Drop the throwback.** Panda is taxable in State Z, so State X no longer adds the $3,000,000 to its numerator.\n3. **State X's tax.** Share: $2,000,000 ÷ $10,000,000 = 20%. Tax: 8% × 20% × $5,000,000 = $80,000.\n4. **State Z's tax.** Share: $3,000,000 ÷ $10,000,000 = 30%. Tax: 5% × 30% × $5,000,000 = $75,000.\n5. **Add them.** $80,000 + $75,000 = $155,000.\n\nThe answer is $155,000, compared with $200,000 of State X tax today. On the exam, first ask whether the seller is taxable in the destination state, because throwback depends on it.",
+      "followups": [
+        "What would Panda's State X tax be under a throwout rule?",
+        "How much does opening the office save each year?",
+        "What if State Z taxed corporate income at 9%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01090.mcq-explain-choices": 1,
+    "MCQ-TCP-01090.mcq-concept": 1,
+    "MCQ-TCP-01090.mcq-steps": 1
+  }
+}

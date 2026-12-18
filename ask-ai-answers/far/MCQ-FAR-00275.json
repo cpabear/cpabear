@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00275",
+  "hash": "92fb5afdbdbc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00275.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $105,000. Grizzly's equity in earnings is its share of Kodiak's net income, less amortization of the excess it paid for its share of Kodiak's equipment.\n\n**$45,000.** This amortizes the whole $400,000 equipment excess, $400,000 ÷ 5 = $80,000 a year, for $125,000 - $80,000. Grizzly paid for only its 25% share of the excess, 25% × $400,000 = $100,000, so it amortizes $100,000 ÷ 5 = $20,000 a year.\n\n**$55,000.** This also subtracts Grizzly's 25% × $200,000 = $50,000 share of the dividends: $105,000 - $50,000. Dividends reduce the carrying amount of the investment, not equity method income.\n\n**$105,000.** This is the answer. Grizzly's $900,000 cost exceeds its $750,000 share of book value (25% × $3,000,000) by $150,000: $100,000 for the equipment and $50,000 of goodwill, which is not amortized. Its share of Kodiak's net income is 25% × $500,000 = $125,000, and less the $20,000 of equipment amortization, equity in earnings is $125,000 - $20,000 = $105,000.\n\n**$125,000.** This leaves out the amortization. Kodiak depreciates the equipment on its carrying amount, so its net income has no depreciation on the extra $100,000 Grizzly paid for its share. Grizzly records that extra depreciation itself.\n\nThe $980,000 fair value is there to distract. Equity method investments are not remeasured to fair value.",
+      "followups": [
+        "What is Grizzly's investment balance at year-end?",
+        "Why isn't the $50,000 of goodwill amortized?",
+        "How is the $50,000 dividend recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00275.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the equity method treats an excess of cost over the investor's share of the investee's book value.\n\nAn investor usually pays more than its share of book value, because some of the investee's assets are worth more than their carrying amounts, and because of goodwill. The investor does not record these pieces separately; they sit inside the single investment account. But they affect income, because the investee's income statement is based on its own carrying amounts. Kodiak's equipment is worth more than its carrying amount, so from Grizzly's point of view Kodiak's depreciation is too low, and Grizzly records the extra depreciation on its share of the excess.\n\n| Item | Treatment of the excess |\n|---|---|\n| Depreciable assets | Amortized over the remaining useful life |\n| Inventory | Expensed as the investee sells it |\n| Land | Not amortized |\n| Goodwill | Not amortized |\n\nFor Grizzly:\n\n| Component | Amount |\n|---|---:|\n| Cost | $900,000 |\n| Share of book value (25% × $3,000,000) | (750,000) |\n| Total excess | $150,000 |\n| Allocated to equipment (25% × $400,000) | (100,000) |\n| Goodwill | $50,000 |\n\nThe equipment excess is amortized over five years, $20,000 a year:\n\n```journal\nDec 31, Year 2\nDr. Equity in earnings of investee[r] 20,000\nCr. Investment in Kodiak[a] 20,000\n```\n\nEquity in earnings is $125,000 - $20,000 = $105,000, and the year-end carrying amount is $900,000 + $105,000 - $50,000 = $955,000. See [Excess of Cost Over Book Value](/far/assets/investments#excess-of-cost-over-book-value).",
+      "followups": [
+        "What if the excess related to land instead?",
+        "How is goodwill in an equity method investment evaluated?",
+        "What if the equipment had a ten-year life?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00275.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Grizzly's share of book value.** 25% × $3,000,000 = $750,000.\n2. **Find the excess.** $900,000 - $750,000 = $150,000.\n3. **Allocate it.** Equipment: 25% × $400,000 = $100,000. The remaining $50,000 is goodwill, which is not amortized.\n4. **Amortize the equipment excess.** $100,000 ÷ 5 years = $20,000 a year.\n5. **Take Grizzly's share of net income.** 25% × $500,000 = $125,000.\n6. **Subtract the amortization.** $125,000 - $20,000 = $105,000.\n\nEquity in earnings is $105,000. The 25% × $200,000 = $50,000 of dividends reduces the investment, not income, and the $980,000 fair value is not used.\n\nOn the exam, take the investor's percentage of the fair value excess before dividing by the useful life. Amortizing the investee's whole excess is a common trap.",
+      "followups": [
+        "How would an inventory excess be treated?",
+        "What happens after the equipment excess is fully amortized?",
+        "What if Grizzly had paid exactly book value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00275.mcq-explain-choices": 1,
+    "MCQ-FAR-00275.mcq-concept": 1,
+    "MCQ-FAR-00275.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00733",
+  "hash": "833c9549e66c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00733.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is neither, since both were handled as the control provides. Polar's control has two approval paths, and both emergency changes followed the second one exactly.\n\n**As a design deficiency, since emergency changes skip prior approval.** The change management criterion (CC8.1) expects a process for changes needed in emergencies. Approval by the on-call engineering lead with ratification by the change manager within 2 business days is such a process. Skipping the change manager's prior approval is how the control is designed to handle emergencies, not a gap in it.\n\n**As operating deviations, since the change manager approved them late.** This judges the emergency changes by the normal path. For an emergency change, the change manager's role is to ratify it within 2 business days, and both were ratified the next business day, inside that window.\n\n**As neither, since both were handled as the control provides.** This is the answer. Each item is compared with the control as described, including any exceptions the control itself provides for. Both changes were approved by the on-call lead and ratified in time, so neither is an exception to report.\n\n**As operating deviations only if either change caused an incident.** Whether a deviation exists depends on whether the control operated as designed, not on whether harm followed. These two changes followed the control, so they are not deviations whatever happened afterward.\n\n\"Neither\" does not mean \"take management's word for it.\" The service auditor still corroborates that the changes really were emergencies and inspects the ratifications, and it watches for heavy use of the emergency path, which could signal a design or operating problem.",
+      "followups": [
+        "What if a ratification came three business days later?",
+        "How would the auditor corroborate that a change was an emergency?",
+        "When does heavy use of the emergency path become a problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00733.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the third classification in the chapter's framework: **neither**. Not every item that looks unusual is a finding.\n\nThe idea: the service auditor measures each item against the control as it is described, not against the control's most common path. Many controls build in an approved alternative for special situations. An item that takes that alternative, exactly as written, is the control working.\n\nThe rule, from the chapter's exam tip: if the control would meet the criterion when performed perfectly and it did what it was designed to do every time, the result is neither a design deficiency nor an operating deviation, even if the result looks odd at first. The chapter's table lists \"an emergency change approved through the control's emergency procedure\" as an example of neither.\n\nApplied to Polar's changes:\n\n| Changes | Path in the control | What happened | Result |\n|---|---|---|---|\n| 23 | Change manager approves before deployment | Approved before deployment | No exception |\n| 2 | On-call lead approves; change manager ratifies within 2 business days | Approved by on-call lead; ratified the next business day | Neither |\n\nThe design is fine, because CC8.1 expects a process for emergency changes, and the operation is fine, because both changes met every step of that process.\n\nSo the 2 emergency changes are neither. The service auditor still corroborates the emergency status and the ratifications with evidence rather than inquiry, and keeps an eye on how often the emergency path is used. See [Telling Them Apart](/isc/soc-engagements/evaluating-soc-2-controls#telling-them-apart).",
+      "followups": [
+        "How does this differ from approval by an unauthorized developer?",
+        "What if no emergency changes occurred during the period?",
+        "Is a legal hold on deleted data another \"neither\" case?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00733.mcq-explain-choices": 1,
+    "MCQ-ISC-00733.mcq-concept": 1,
+    "MCQ-ISC-00733.mcq-remember": 1
+  }
+}

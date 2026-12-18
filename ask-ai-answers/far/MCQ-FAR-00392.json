@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00392",
+  "hash": "21baeb83f590",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00392.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000,000. The fixed and determinable portion is the minimum Kodiak is still bound to buy after the balance sheet date: four years, Year 3 through Year 6, of 10,000 units at $50.\n\n**$2,000,000.** This is the answer. Each remaining year's minimum is 10,000 × $50 = $500,000, and four years remain: 4 × $500,000 = $2,000,000. The note also gives the amount for each of the next five years: $500,000 for each of Year 3 through Year 6.\n\n**$2,400,000.** This uses the 12,000 units Kodiak expects to buy: 4 × 12,000 × $50. Only the 10,000-unit minimum is fixed and determinable. Purchases above the minimum are Kodiak's choice, not an obligation.\n\n**$2,500,000.** This counts five years, 5 × $500,000, including Year 2. Kodiak has already met its Year 2 minimum, so that year is no longer part of the obligation at December 31, Year 2.\n\n**$3,000,000.** This is the original six-year minimum, 6 × $500,000. Two years have been fulfilled, so only four remain.\n\nThe $56 market price is there to distract. It does not enter the disclosure, and because it is above the $50 contract price, there is no loss to recognize on the commitment. Kodiak also discloses its purchases under the contract, 12,000 × $50 = $600,000 in each of Year 1 and Year 2.",
+      "followups": [
+        "What if the market price fell to $45?",
+        "Why must the supplier's financing be part of the deal?",
+        "What else goes in the purchase obligation note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00392.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the disclosure of an **unconditional purchase obligation**. Under a take-or-pay contract, the buyer must pay for a minimum quantity whether or not it takes the goods. Suppliers often use such contracts to finance the plant that makes the goods. Nothing is recorded, because the purchases have not happened yet, but readers need to know the buyer is locked in.\n\nASC 440 requires disclosure of an unrecorded obligation that is:\n\n1. Noncancelable, or cancelable only in remote or costly circumstances,\n2. Negotiated as part of arranging financing for the facilities that will provide the goods, and\n3. More than one year from ending.\n\nKodiak's contract meets all three: it is noncancelable, Polar used it to finance the plant, and four years remain.\n\nThe note gives the nature and term of the obligation, the **fixed and determinable portion** at the balance sheet date in total and for each of the next five years, any variable components, and the amounts purchased in each year presented. The fixed portion is the minimum still owed: not what the buyer expects to buy, and not years already completed.\n\n| Remaining years | Minimum units a year | Price | Amount |\n|---|---:|---:|---:|\n| Year 3 through Year 6 (4 years) | 10,000 | $50 | $500,000 a year |\n| **Total** | | | **$2,000,000** |\n\nThat is why the answer is $2,000,000. Kodiak also discloses $600,000 of purchases in each of Year 1 and Year 2. See [Unconditional Purchase Obligations](/far/liabilities/commitments-and-warranties#unconditional-purchase-obligations).",
+      "followups": [
+        "Would a price tied to an index change the amount?",
+        "Is a take-or-pay contract ever recorded as a liability?",
+        "How is the disclosure split among the next five years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00392.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the contract must be disclosed.** It is noncancelable, Polar used it to finance the plant, and more than one year remains. It is an unconditional purchase obligation.\n2. **Find the years remaining at the balance sheet date.** The contract runs Year 1 through Year 6. At December 31, Year 2, Years 1 and 2 are complete, so Year 3 through Year 6 remain: 4 years.\n3. **Find the fixed amount per year.** Use the minimum, not expected purchases: 10,000 × $50 = $500,000.\n4. **Total it.** 4 × $500,000 = $2,000,000.\n5. **Check for a loss.** The $56 market price is above the $50 contract price, so no loss is recognized.\n\nThe answer is $2,000,000.\n\nOn the exam, count the remaining years from the balance sheet date, and ignore expected purchases above the minimum.",
+      "followups": [
+        "What would Kodiak disclose for each of the next five years?",
+        "How would a variable price component be disclosed?",
+        "When would a take-or-pay contract cause a recognized loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00392.mcq-explain-choices": 1,
+    "MCQ-FAR-00392.mcq-concept": 1,
+    "MCQ-FAR-00392.mcq-steps": 1
+  }
+}

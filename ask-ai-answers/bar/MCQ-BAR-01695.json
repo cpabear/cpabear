@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01695",
+  "hash": "b2095e8a0f95",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01695.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,950,000. Under the direct method, cash received from customers is operating revenue adjusted for the change in customer receivables.\n\n**$7,750,000.** This leaves out the $200,000 of connection fees: $8,000,000 - $250,000. Connection fees that only recover the cost of hooking up a customer are operating revenue, and they are billed to customers' accounts, so collecting them is part of cash received from customers.\n\n**$7,950,000.** This is the answer. Operating revenues are $8,000,000 + $200,000 = $8,200,000. Receivables rose by $250,000, meaning that much was billed but not collected, so cash received is $8,200,000 - $250,000 = $7,950,000.\n\n**$8,200,000.** This reports operating revenue as if it were all cash. Revenue is recorded on the accrual basis when billed, so the increase in receivables has to come out.\n\n**$8,550,000.** This adds the $600,000 of system development fees to the correct $7,950,000. Those fees help pay for plant capacity, so they are capital contributions, and the cash from them is a capital and related financing inflow, not an operating receipt.\n\nThe $90,000 increase in accounts payable to suppliers does not belong here. It enters the computation of cash paid to suppliers, where an increase in payables lowers the cash paid.",
+      "followups": [
+        "How would a decrease in receivables change the answer?",
+        "How is cash paid to employees computed?",
+        "Where does the reconciliation show the change in receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01695.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the direct method in a proprietary fund's statement of cash flows, starting with cash received from customers.\n\nThe idea: the operating statement is on the accrual basis, so revenue is reported when billed. The statement of cash flows reports when the cash came in. Converting one to the other means adjusting each revenue for the change in the related receivable.\n\nThe rule: proprietary funds must use the direct method, so each line of operating cash flows is converted separately. Cash received from customers equals operating revenue, less an increase (or plus a decrease) in customer receivables. Only operating revenue counts: under GASB 103, connection fees that only recover hookup costs are operating, while system development fees that help pay for capacity are capital contributions, and their cash goes to capital and related financing activities. The chapter's water utility works the same way: customers paid $8,540,000 of revenue less a $220,000 increase in receivables, or $8,320,000.\n\nApplied to Grizzly County's sewer utility: operating revenues are $8,000,000 + $200,000 = $8,200,000. Receivables rose by $250,000, so cash received from customers is $7,950,000. The $600,000 of system development fees is a capital and related financing inflow, and the change in payables affects cash paid to suppliers.\n\nSee [Example](/bar/governmental-financial-statements/proprietary-funds-financial-statements#example-1), the water utility's statement of cash flows.",
+      "followups": [
+        "How is cash paid to suppliers computed?",
+        "Why does GASB also require a reconciliation of operating income?",
+        "What other items go in capital and related financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01695.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify operating revenues.** Charges for services of $8,000,000 plus connection fees of $200,000: $8,000,000 + $200,000 = $8,200,000. The system development fees are capital contributions, so leave them out.\n2. **Adjust for receivables.** An increase means some billings were not collected: $8,200,000 - $250,000 = $7,950,000.\n3. **Ignore the payables change.** It belongs in cash paid to suppliers.\n\nThe answer is $7,950,000. On the exam, pair each operating revenue or expense with its own balance sheet account, and adjust only for that account's change.",
+      "followups": [
+        "How would the system development fees appear in the statement?",
+        "What would cash received be if receivables fell $250,000?",
+        "How does this tie to the reconciliation schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01695.mcq-explain-choices": 1,
+    "MCQ-BAR-01695.mcq-concept": 1,
+    "MCQ-BAR-01695.mcq-steps": 1
+  }
+}

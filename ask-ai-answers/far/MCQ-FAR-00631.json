@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00631",
+  "hash": "0296467022dd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00631.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,630,000. Consolidation includes all of the subsidiary's liabilities at their acquisition-date fair values and the parent's own liabilities at their carrying amounts, and the noncontrolling interest goes in equity.\n\n**$1,497,500.** This includes only 75% of Polar's liabilities: $1,100,000 + 75% × ($150,000 + $380,000) = $1,100,000 + $397,500. Consolidation brings in all of a subsidiary's liabilities, whatever the parent's ownership share.\n\n**$1,630,000.** This is the answer: Bear's $1,100,000, plus Polar's $150,000 of accounts payable, plus its bonds at their $380,000 fair value.\n\n**$1,650,000.** This carries Polar's bonds at their $400,000 carrying amount. Liabilities assumed are measured at fair value. Market rates have risen since Polar issued the bonds, so they are worth $20,000 less, and the elimination entry records a $20,000 discount.\n\n**$1,840,000.** This reports the $210,000 noncontrolling interest as a liability: $1,630,000 + $210,000. The noncontrolling interest is the ownership interest of Polar's other shareholders and is presented within equity.\n\nThe $660,000 price is not needed here; it matters for goodwill.",
+      "followups": [
+        "Why does a rise in market rates lower the bonds' fair value?",
+        "Does the $20,000 bond discount raise or lower goodwill?",
+        "Why isn't the noncontrolling interest a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00631.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three points: the subsidiary's liabilities are measured at fair value, all of them are consolidated, and the noncontrolling interest is equity.\n\n**Fair value applies to liabilities too.** The acquisition method measures liabilities assumed at their acquisition-date fair values. Fixed-rate bonds are worth less than their carrying amount when market rates have risen since they were issued, because their rate is now below the market's. Polar's bonds enter at $380,000, and the elimination entry records the $20,000 difference as a discount. That raises Polar's identifiable net assets and lowers goodwill.\n\n**All, not 75%.** Bear controls Polar, so the consolidated balance sheet includes every liability Polar owes, just as it includes every asset.\n\n**The noncontrolling interest is equity.** It is the claim of Polar's other owners, not an obligation to pay anyone, so it is presented within consolidated equity.\n\n| Liability | Measured at | Amount |\n|---|---|---:|\n| Bear's own liabilities | Carrying amount | $1,100,000 |\n| Polar's accounts payable | Fair value | 150,000 |\n| Polar's bonds payable | Fair value | 380,000 |\n| Consolidated liabilities | | $1,630,000 |\n\nThe $210,000 noncontrolling interest goes to equity. See [When Fair Value Reduces Net Assets](/far/special-topics-and-transactions/business-combinations#when-fair-value-reduces-net-assets).",
+      "followups": [
+        "What if market rates had fallen since Polar issued the bonds?",
+        "Where is the bond discount recorded in the elimination entry?",
+        "Would total liabilities change if Bear owned 100% of Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00631.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with Bear's own liabilities.** At their carrying amount: $1,100,000.\n2. **Add Polar's accounts payable.** $150,000.\n3. **Add Polar's bonds at fair value.** Market rates have risen, so the bonds are worth $380,000, not their $400,000 carrying amount.\n4. **Include all of Polar's liabilities.** Bear owns 75%, but consolidation includes 100%.\n5. **Total.** $1,100,000 + $150,000 + $380,000 = $1,630,000.\n6. **Leave the noncontrolling interest out.** The $210,000 is equity, not a liability.\n\nOn the exam, remember the direction: when market rates rise, a fixed-rate bond's fair value falls below its carrying amount, and when they fall, it rises above.",
+      "followups": [
+        "How does the bond discount affect goodwill here?",
+        "What elimination entry line records the bond discount?",
+        "How is consolidated equity affected by the noncontrolling interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00631.mcq-explain-choices": 1,
+    "MCQ-FAR-00631.mcq-concept": 1,
+    "MCQ-FAR-00631.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01084",
+  "hash": "d4d7449612ef",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01084.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to omit the Other Information section from the report. Under AU-C 720, the section appears when the auditor has obtained some or all of the other information by the report date. Bear's letter and operating highlights will arrive two weeks after that date, so the auditor has obtained none of it.\n\n**Include an Other Information section stating that none was read.** The section identifies the other information obtained before the report date. With none obtained, there is nothing for it to identify, and AU-C 720 does not call for it.\n\n**Omit the Other Information section from the report.** This is the answer. The auditor's duty does not end with the report, though. Management's written representation commits it to provide the documents, and when they arrive the auditor reads them and responds if they contain a material misstatement that management will not correct.\n\n**Add an other-matter paragraph saying the information was unavailable.** Other information is never reported in an other-matter paragraph. It has its own section under AU-C 720, used when the information is obtained by the report date.\n\n**Delay dating the report until the auditor has read the information.** The report date depends on when the auditor has sufficient appropriate evidence for its opinion on the financial statements. The other information is not evidence for that opinion, so its timing does not move the report date.",
+      "followups": [
+        "What does the auditor do if the late letter is misstated?",
+        "Why does the auditor need a written representation here?",
+        "What if the highlights arrived before the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01084.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a nonissuer's auditor's report includes the Other Information section. The section describes other information the auditor actually has in hand, so whether it appears depends on timing.\n\n| By the report date, the auditor has obtained... | Other Information section? |\n|---|---|\n| All of the other information | Yes, identifying it |\n| Some of it | Yes, identifying what was obtained |\n| None of it | No |\n\nTwo other rules go with the timing rule. First, the auditor discusses with management which documents will make up the annual report and when they will be issued, and arranges to obtain the final versions, before the report date if possible. If some will come later, it obtains a written representation that management will provide them. Second, the auditor still reads other information it obtains after the report date. If it finds a material misstatement that management will not correct, it considers its legal rights and obligations and takes steps to bring the matter to users' attention, such as communicating with those charged with governance.\n\nBear Co. will deliver the letter and highlights two weeks after the report date, so the auditor has none of the other information when it dates the report. The report has no Other Information section, and the report date stays where the evidence for the opinion puts it. For an issuer, AS 2710 never calls for a separate section at all. See [Nonissuers](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#nonissuers).",
+      "followups": [
+        "Does the auditor reissue the report once the letter arrives?",
+        "What sets the date of the auditor's report?",
+        "Would an issuer's report ever include this section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01084.mcq-explain-choices": 1,
+    "MCQ-AUD-01084.mcq-concept": 1,
+    "MCQ-AUD-01084.mcq-remember": 1
+  }
+}

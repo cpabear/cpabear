@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00608",
+  "hash": "d732f4349497",
+  "answers": [
+    {
+      "id": "MCQ-REG-00608.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. All of Tess's traditional IRAs count as one: $30,000 + $100,000 at year-end, plus the $20,000 she withdrew, is $150,000. Her $15,000 of basis is 10% of that, so 10% of the distribution, $2,000, is a tax-free return of basis, and $20,000 - $2,000 = $18,000 is taxable.\n\n**$5,000.** This recovers all of the basis first: $20,000 - $15,000. Contributions-first ordering is the rule for Roth IRAs. A traditional IRA distribution carries basis only in proportion to the value of all of the taxpayer's IRAs.\n\n**$14,000.** This uses only the Kodiak Bank IRA in the ratio: $15,000 ÷ ($30,000 + $20,000) = 30%, so $6,000 tax free and $14,000 taxable. The ratio includes all of Tess's traditional, SEP, and SIMPLE IRAs wherever they are held, including the rollover IRA at Sun Bear Securities.\n\n**$17,692.** This divides the basis by the year-end value alone: $20,000 × $15,000 ÷ $130,000 = $2,308 tax free, leaving $17,692. The $20,000 distributed during the year left the accounts before year-end, so it is added back to the denominator.\n\n**$18,000.** This is the answer: $20,000 × $15,000 ÷ $150,000 = $2,000 nontaxable, and $18,000 taxable.\n\nTess is 62, over 59½, so no additional tax applies, and Form 8606 carries her remaining $15,000 - $2,000 = $13,000 of basis to 2027.",
+      "followups": [
+        "Why does the rollover IRA count in the ratio?",
+        "What if Tess had no other IRA?",
+        "How would a Roth conversion enter the ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00608.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how basis comes out of a traditional IRA. Nondeductible contributions give the owner basis, tracked from year to year on Form 8606. Basis does not come out first. Every distribution is partly a tax-free return of basis and partly taxable, in the ratio of total basis to the combined value of all of the taxpayer's traditional, SEP, and SIMPLE IRAs, wherever they are held:\n\n$$\\text{Nontaxable part} = \\text{Distribution} \\times \\frac{\\text{Total basis}}{\\text{Year-end value of all IRAs} + \\text{Distributions during the year}}$$\n\nThe year's distributions are added back because they left the accounts before year-end.\n\nFor Tess, the denominator is $30,000 + $100,000 + $20,000 = $150,000. The pretax rollover IRA counts even though it is held elsewhere and has no basis of its own. So:\n\n- Ratio: $15,000 ÷ $150,000 = 10%\n- Nontaxable part: 10% × $20,000 = $2,000\n- Taxable part: $20,000 - $2,000 = $18,000\n\nThe chapter names two common review errors, and both lead somewhere wrong here: copying a box 2a amount that shows the whole distribution as taxable, as the draft did with its $20,000, and computing the ratio with only the account that paid the distribution, which gives $14,000. Roth IRAs follow a different rule, contributions first, which is why recovering all $15,000 of basis first is wrong for Tess. See [Nondeductible IRA Contributions and Form 8606](/reg/taxation-of-individuals/how-to-review-form-1040#nondeductible-ira-contributions-and-form-8606).",
+      "followups": [
+        "What happens to Tess's remaining $13,000 of basis?",
+        "Does the 10% additional tax apply to Tess?",
+        "Would a SEP IRA also go into the ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00608.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the basis.** $15,000 from nondeductible contributions.\n2. **Gather every traditional IRA at year-end.** Kodiak Bank $30,000 + Sun Bear Securities rollover IRA $100,000 = $130,000.\n3. **Add back the year's distributions.** $130,000 + $20,000 = $150,000. There were no conversions.\n4. **Compute the ratio.** $15,000 ÷ $150,000 = 10%.\n5. **Find the nontaxable part.** 10% × $20,000 = $2,000.\n6. **Find the taxable part.** $20,000 - $2,000 = $18,000.\n7. **Carry the rest of the basis forward.** $15,000 - $2,000 = $13,000 goes to 2027 on Form 8606.\n\nOn the exam, build the denominator from every traditional, SEP, and SIMPLE IRA, then add back the year's distributions and conversions. Leaving out either piece produces one of the tempting wrong choices.",
+      "followups": [
+        "What if Tess had also converted $10,000 to a Roth?",
+        "What if the rollover money were still in a 401(k)?",
+        "How is basis in a Roth IRA recovered instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00608.mcq-explain-choices": 1,
+    "MCQ-REG-00608.mcq-concept": 1,
+    "MCQ-REG-00608.mcq-steps": 1
+  }
+}

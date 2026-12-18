@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00264",
+  "hash": "65e6d39d9e71",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00264.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $375,000. With no `WHERE` clause, the `UPDATE` changes every row in Customers, including Sun Bear Sporting's NULL limit: 5 × $75,000 = $375,000.\n\n**$160,000.** This is the total before the statement, $50,000 + $60,000 + $30,000 + $20,000, with Sun Bear's NULL skipped. It assumes the database refuses an `UPDATE` with no `WHERE` clause. It does not; the statement runs, on every row.\n\n**$175,000.** This is what the intended statement, with `WHERE CustomerID = 102`, would leave: $160,000 - $60,000 + $75,000 = $175,000. The statement that ran had no `WHERE` clause.\n\n**$300,000.** This changes only the four customers that had a limit, 4 × $75,000, as if the NULL row were skipped. `SET` replaces whatever is in the column, NULL included, so Sun Bear Sporting gets $75,000 too.\n\n**$375,000.** This is the answer. All five customers now have a $75,000 limit: 5 × $75,000 = $375,000.\n\nSun Bear Sporting now looks approved for $75,000 of credit that no one approved. No constraint stops the statement, because $75,000 is a valid limit. The controls lie outside the statement: limiting who can change production data directly, requiring an approved request for each change, and logging and reviewing what was run.",
+      "followups": [
+        "How could the administrator undo this mistake?",
+        "Would a CHECK constraint have stopped this statement?",
+        "Why should the database log record who ran it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00264.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rule that `UPDATE` and `DELETE` act on every row their `WHERE` clause selects, so the `WHERE` clause is the whole control.\n\n`UPDATE Customers SET CreditLimit = 75000 WHERE CustomerID = 102` changes Grizzly Inc. only. Leave out the `WHERE` clause, and the same statement changes every customer. The database does not warn, ask, or refuse: a missing clause is not an error, and $75,000 is a valid credit limit.\n\n`SET` also replaces whatever is in the column. A NULL can make a `WHERE` comparison unknown and so skip a row, but here there is no comparison at all, so Sun Bear Sporting's NULL is overwritten like any other value.\n\n| Customer | Limit before | Limit after |\n|---|---:|---:|\n| Polar Inc. | $50,000 | $75,000 |\n| Grizzly Inc. | $60,000 | $75,000 |\n| Panda Industries | $30,000 | $75,000 |\n| Kodiak Partners | $20,000 | $75,000 |\n| Sun Bear Sporting | NULL | $75,000 |\n| `SUM(CreditLimit)` | $160,000 | $375,000 |\n\nSo the sum afterward is $375,000. The control lesson is that only database administrators, working under change control, should be able to run data changes directly in production, and the database log should record who did. See [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).",
+      "followups": [
+        "Does DELETE without WHERE behave the same way?",
+        "Why are direct production changes a control risk?",
+        "How do approved procedures replace direct data changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00264.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the rows the statement changes.** There is no `WHERE` clause, so it changes all five rows of Customers.\n2. **Apply the `SET`.** Every CreditLimit becomes $75,000, including Sun Bear Sporting's NULL, since `SET` replaces the value without comparing it to anything.\n3. **Sum.** 5 × $75,000 = $375,000. No NULL is left for `SUM` to skip.\n4. **Compare with the intended result.** With `WHERE CustomerID = 102`, only Grizzly would change: $160,000 - $60,000 + $75,000 = $175,000.\n\nOn the exam, read an `UPDATE` statement's `WHERE` clause first. If there is none, every row changes.",
+      "followups": [
+        "What would the sum be with WHERE CreditLimit IS NULL?",
+        "How would a transaction have helped here?",
+        "What does COUNT(CreditLimit) return afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00264.mcq-explain-choices": 1,
+    "MCQ-ISC-00264.mcq-concept": 1,
+    "MCQ-ISC-00264.mcq-steps": 1
+  }
+}

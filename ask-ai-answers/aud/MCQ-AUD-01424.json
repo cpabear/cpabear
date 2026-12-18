@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01424",
+  "hash": "1c560e588905",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01424.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the auditor's communications about the suspected kickbacks. Communications about fraud with management, those charged with governance, and others are one of the items the auditor must document, and Grizzly's file already has the rest.\n\n**A signed statement from the purchasing manager.** The fraud documentation requirements do not call for a statement from the person suspected. The auditor documents its own assessment, responses, results, and communications, not statements from employees.\n\n**A forensic accountant's report quantifying the kickbacks.** Nothing in the standards requires a forensic specialist whenever fraud is suspected. The auditor decides whether one is needed based on the assessed risks, and the file documents what was actually done.\n\n**A list of every payment Grizzly made to the supplier.** The auditor documents its procedures and their results, such as the journal entry selection criteria and what testing found. It does not need to copy the full population into the file.\n\n**The auditor's communications about the suspected kickbacks.** This is the answer. The auditor reported the matter to the CFO and to the audit committee, and those communications belong in the file.\n\nThe full list of fraud documentation:\n\n1. The significant decisions from the engagement team's discussion of fraud risks.\n2. The identified and assessed risks of material misstatement due to fraud, including management override, at the financial statement and assertion levels.\n3. The overall responses and specific procedures, linked to the assessed risks.\n4. The results of those procedures, including the journal entry selection criteria, the estimates reviewed for bias, and the unusual transactions evaluated.\n5. Communications about fraud with management, those charged with governance, and others.",
+      "followups": [
+        "Why must the responses be linked to the assessed risks?",
+        "What results of journal entry testing go in the file?",
+        "How does the auditor document the review of estimates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01424.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the documentation of the auditor's fraud risk assessment and response, including the response to management override.\n\nThe idea: the file has to show a reviewer the whole chain of the auditor's thinking about fraud: what the team discussed, what risks it found, what it did about them, what it found, and whom it told. A gap anywhere in that chain leaves the response unsupported.\n\nThe rule: the auditor documents:\n\n1. the significant decisions reached in the engagement team's discussion of fraud risks;\n2. the identified and assessed risks of material misstatement due to fraud, including management override, at the financial statement and assertion levels;\n3. the overall responses and the specific procedures performed, linked to the assessed risks;\n4. the results of those procedures, including the journal entry selection criteria, the estimates reviewed for bias, and the unusual transactions evaluated; and\n5. communications about fraud with management, those charged with governance, and others.\n\nApplied to Grizzly: the file already covers the team discussion, the assessed risks, the procedures and the risks they respond to, and the results. The auditor reported the suspected kickbacks to the CFO and the audit committee, so the missing link is the record of those communications. A statement from the suspect, a forensic report, or a list of every payment is not required.\n\nSee [Documenting the Response](/aud/internal-control/limitations-of-controls-and-management-override#documenting-the-response).",
+      "followups": [
+        "What goes in the memo on the team's fraud discussion?",
+        "How is a retrospective review shown in the audit file?",
+        "Must the auditor document override when risk is normal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01424.mcq-explain-choices": 1,
+    "MCQ-AUD-01424.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00127",
+  "hash": "1ec0ef0e5315",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00127.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. The warehouse rent is nonpassive under the self-rental rule, so only the $5,000 from the other partnership is passive income for the Kodiak loss to offset.\n\n**$0.** This deducts the whole loss, as if it were nonpassive. Hayden is a limited partner who does not materially participate in Kodiak, so the loss is passive and offsets only passive income.\n\n**$4,000.** This treats the warehouse rent as passive income: $45,000 - $36,000 - $5,000 = $4,000. Rental income would ordinarily be passive, but net rental income from property rented for use in a business in which the taxpayer materially participates is nonpassive. Hayden works full time in Panda Industries, so the $36,000 is nonpassive.\n\n**$40,000.** This is the answer. Passive income: the $5,000 from the other partnership. Hayden deducts $5,000 of the Kodiak loss against it, and $45,000 - $5,000 = $40,000 is suspended and carried forward.\n\n**$45,000.** This suspends the whole loss. The $5,000 of net income from the other partnership is passive, because Hayden does not materially participate there either, so it absorbs part of the Kodiak loss.\n\nHayden's 60% stake in Panda Industries does not drive the result. What matters is that Hayden materially participates in the business that uses the warehouse.",
+      "followups": [
+        "What if the warehouse lease produced a net loss?",
+        "Would the rule apply if Panda were a C corporation?",
+        "What if Hayden stopped working at Panda Industries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00127.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the self-rental rule, which keeps an owner from manufacturing passive income out of the business the owner runs.\n\nThe setup it blocks: an owner rents a building to their own business. The business deducts the rent against nonpassive income, and the rent, as rental income, would be passive, ready to absorb suspended losses from other investments. The owner could move income from the nonpassive basket to the passive one at will.\n\nThe rule in Reg. §1.469-2(f)(6): net rental income from property rented for use in a trade or business in which the taxpayer materially participates is treated as nonpassive. A net loss from the same rental stays passive, so the rule cuts only one way. It applies whatever the form of the business, and it reaches only the net income from that property.\n\n| Hayden's item | Basket |\n|---|---|\n| Warehouse rent from Panda Industries, $36,000 | Nonpassive (self-rental) |\n| Other partnership income, $5,000 | Passive |\n| Kodiak loss, $45,000 | Passive |\n\nThe Kodiak loss offsets only the $5,000 of passive income, so $45,000 - $5,000 = $40,000 is suspended. See [Property Rented to the Owner's Business](/tcp/passive-activity-and-at-risk-loss-limitations/#property-rented-to-the-owners-business).",
+      "followups": [
+        "Why does a net loss from the self-rental stay passive?",
+        "Does the rule touch Hayden's rentals to unrelated tenants?",
+        "How did the rule work in Quinn's warehouse example?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00127.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the Kodiak loss reaches the passive rules.** It clears the basis and at-risk limits, and Hayden does not materially participate, so it is a $45,000 passive loss.\n2. **Classify the warehouse rent.** Hayden works full time in Panda Industries, so Hayden materially participates in the business that uses the warehouse. Under the self-rental rule, the $36,000 is nonpassive.\n3. **Classify the other partnership.** No material participation, so its $5,000 of net income is passive.\n4. **Net the passive basket.** $5,000 - $45,000 = ($40,000).\n5. **Split the Kodiak loss.** $5,000 is deducted against the passive income, and $40,000 is suspended and carried forward.\n\nAnswer: $40,000.\n\nOn the exam, rent from a building leased to the taxpayer's own active business is a planted trap: it looks passive and is not.",
+      "followups": [
+        "What would change if Hayden did not work at Panda?",
+        "What if the other partnership allocated a $5,000 loss?",
+        "Could future passive income absorb the suspended $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00127.mcq-explain-choices": 1,
+    "MCQ-TCP-00127.mcq-concept": 1,
+    "MCQ-TCP-00127.mcq-steps": 1
+  }
+}

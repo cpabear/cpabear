@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00530",
+  "hash": "9c18eb7a9b77",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00530.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Pat's outside basis starts with her $180,000 basis in the building, drops by the $90,000 mortgage the partnership takes over, and rises by her one-third share of it, $30,000.\n\n**$120,000.** This is the answer. $180,000 - $90,000 + $30,000 = $120,000. Her net liability relief, $90,000 - $30,000 = $60,000, is well under her $180,000 basis, so she recognizes no gain under §721.\n\n**$180,000.** This ignores the mortgage altogether, as if Pat still owed it. The partnership assumes the $90,000, which reduces her basis, and she gets back only her one-third share.\n\n**$210,000.** This adds Pat's $30,000 share of the mortgage, $180,000 + $30,000, but does not subtract the $90,000 the partnership assumes from her. Both adjustments apply.\n\n**$240,000.** This is Pat's equity in the building at its value, $330,000 - $90,000. Outside basis starts from the building's $180,000 adjusted basis, not its value; the $150,000 of appreciation stays untaxed and is not in her basis.\n\nKim and Jordan each contribute $240,000 of cash, matching Pat's $240,000 of equity in the building, and each partner bears one-third of the mortgage. Each of them has an outside basis of $240,000 + $30,000 = $270,000, and Spirit Bear takes a carryover $180,000 basis in the building.",
+      "followups": [
+        "What if the mortgage were $300,000?",
+        "What if Pat's share of the mortgage were $45,000?",
+        "Would Pat recognize gain in a corporation instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00530.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partner's outside basis is figured when she contributes property subject to a liability.\n\nThe idea: outside basis tracks what the partner has invested, plus her share of what the partnership owes. When the partnership takes over Pat's mortgage, she is relieved of the whole debt, which reduces her basis as if she had received cash. But as a partner she bears a share of the same debt, which increases her basis as if she had contributed cash.\n\nThe rule: outside basis = basis of property and cash contributed - liabilities the partnership assumes + the partner's share of partnership liabilities. Gain arises only if net liability relief exceeds the basis of everything contributed.\n\n| Pat's outside basis | Amount |\n|---|---:|\n| Basis of the building contributed | $180,000 |\n| Less: mortgage assumed by Spirit Bear | (90,000) |\n| Plus: Pat's one-third share of the mortgage | 30,000 |\n| Outside basis | $120,000 |\n\nHer net relief of $60,000 is under her basis, so no gain. Kim and Jordan each start at $240,000 and add their $30,000 shares, for $270,000 each. Compare a corporation: under §351 Pat would keep no share of the debt, so her stock basis would be $180,000 - $90,000 = $90,000, with no gain because the mortgage is below her basis. See [Partnership (§721)](/tcp/entity-tax-planning/formation-and-liquidation#partnership-721).",
+      "followups": [
+        "How do Kim's and Jordan's bases include the mortgage?",
+        "What is Spirit Bear's basis in the building?",
+        "Why doesn't outside basis use the building's value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00530.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the basis contributed.** The building's adjusted basis: $180,000.\n2. **Subtract the liability the partnership assumes.** $180,000 - $90,000 = $90,000.\n3. **Find Pat's share of the mortgage.** The partners share it equally: $90,000 / 3 = $30,000.\n4. **Add her share.** $90,000 + $30,000 = $120,000.\n5. **Check for gain.** Net relief is $90,000 - $30,000 = $60,000, less than her $180,000 basis, so no gain and no further adjustment.\n\nAnswer: $120,000.\n\nOn the exam, the liability enters outside basis twice, once out in full and once back in at the partner's share. Write both lines before you total.",
+      "followups": [
+        "Could Pat face the 7-year rules on a later distribution?",
+        "What if the building were worth $500,000?",
+        "What if Pat's basis in the building were $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00530.mcq-explain-choices": 1,
+    "MCQ-TCP-00530.mcq-concept": 1,
+    "MCQ-TCP-00530.mcq-steps": 1
+  }
+}

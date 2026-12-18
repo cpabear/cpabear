@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00451",
+  "hash": "48730152ce91",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00451.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. Grizzly records the defensive trade name at its $800,000 fair value and amortizes it over the 4 years in which that value is expected to fade: $800,000 ÷ 4 = $200,000, leaving $800,000 - $200,000 = $600,000.\n\n**$0.** This treats the trade name as worthless because Grizzly will not use it, or as abandoned on the acquisition date. An acquired intangible is measured at fair value as market participants would use it, whatever the acquirer's own plans, and a defensive intangible is not treated as abandoned. Keeping the name away from competitors is itself a benefit to Grizzly.\n\n**$600,000.** This is the answer. The useful life of a defensive intangible is the period over which its fair value is expected to diminish as it leaves the market, here 4 years, so Year 1 amortization is $200,000.\n\n**$640,000.** This amortizes over the 5 years left on the registration: $800,000 ÷ 5 = $160,000, and $800,000 - $160,000 = $640,000. For a defensive intangible, the life is the period over which its fair value declines, not its legal term.\n\n**$800,000.** This treats the trade name as indefinite-lived because market participants would use it indefinitely. That view sets the fair value, but not the useful life to Grizzly. Grizzly holds the name defensively and expects its value to fade over 4 years, so the life is finite. A defensive intangible is rarely indefinite-lived.\n\nThe cheap renewal of the registration is there to distract: it would support an indefinite life for an active brand, but Grizzly is not keeping this one alive in the market.",
+      "followups": [
+        "Why is fair value based on market participants' use?",
+        "Could a defensive intangible ever be indefinite-lived?",
+        "Is the trade name added to the cost of Grizzly's brand?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00451.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests defensive intangible assets: intangibles an acquirer holds to keep others from using them, not to use them itself.\n\nWhen Grizzly retires Sun Bear's name so customers move to its own brand, but keeps the rights so no competitor can revive it, the rights still have value to Grizzly. Two rules capture that:\n\n1. **Measurement.** The asset is recognized at fair value, based on how market participants would use it, not at zero because Grizzly will not use it. It is a separate asset, not part of the cost of Grizzly's own trade name, and it is not treated as abandoned on the acquisition date.\n2. **Useful life.** The life is the period over which the entity expects the asset's fair value to diminish as it disappears from the market, because that is how long keeping it from competitors benefits the entity. So a defensive intangible is rarely indefinite-lived, even when a market participant that kept using it would treat it as indefinite-lived.\n\nThe two rules take different viewpoints. Market participants would use the name indefinitely, which gives the $800,000 fair value. Grizzly expects that value to fade over 4 years, which gives the life. Year 1 amortization is $800,000 ÷ 4 = $200,000:\n\n```journal\nDec 31, Year 1\nDr. Amortization Expense[x] 200,000\nCr. Accumulated Amortization (Trade Name)[ca] 200,000\n```\n\nThe carrying amount at December 31, Year 1, is $600,000. See [Defensive Intangible Assets](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#defensive-intangible-assets).",
+      "followups": [
+        "How would Grizzly treat the name if it kept using it?",
+        "Does Grizzly record a loss on the acquisition date?",
+        "What if the name fades faster than Grizzly expected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00451.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the asset.** Record the trade name at its fair value as market participants would use it: $800,000. Grizzly's plan not to use it does not lower this.\n2. **Find its useful life.** Grizzly holds the name defensively, so the life is the period over which its fair value is expected to diminish: 4 years. The 5-year registration term and the cheap renewal do not set it.\n3. **Compute Year 1 amortization.** $800,000 ÷ 4 = $200,000, straight-line with no residual value.\n4. **Compute the carrying amount.** $800,000 - $200,000 = $600,000.\n\nThe answer is $600,000.\n\nOn the exam, when an acquirer plans to retire an acquired name, look for the period over which its value fades; that is the amortization period.",
+      "followups": [
+        "What is the carrying amount at the end of Year 2?",
+        "Would a private company still recognize this trade name separately?",
+        "What makes an intangible defensive rather than active?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00451.mcq-explain-choices": 1,
+    "MCQ-BAR-00451.mcq-concept": 1,
+    "MCQ-BAR-00451.mcq-steps": 1
+  }
+}

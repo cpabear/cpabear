@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01136",
+  "hash": "f60afebeeca3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01136.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Polar's management; the description criteria in DC section 200.\" The description is management's account of its own system, and in a SOC 2® engagement the service auditor measures it against the description criteria.\n\n**Honeycomb & Hollow; the description criteria in DC section 200.** The criteria are right, but the preparer is wrong. Management prepares the description; the service auditor evaluates it.\n\n**Polar's management; the Trust Services Criteria.** The preparer is right, but the criteria are not. The Trust Services Criteria are the criteria for evaluating the controls. The description is evaluated against the description criteria.\n\n**Polar's management; the description criteria in DC section 200.** This is the answer. Polar's management prepares the description of the services, the infrastructure, software, people, procedures, and data that provide them, and the controls over them. The service auditor evaluates whether it is presented in accordance with DC1-DC9 in DC section 200.\n\n**Honeycomb & Hollow; the Trust Services Criteria.** This combines both mistakes: the wrong preparer and the criteria meant for the controls.\n\n| Engagement | The description is evaluated for | Against |\n|---|---|---|\n| SOC 1® | Fair presentation | Criteria that include the elements listed in AT-C section 320 |\n| SOC 2® | Presentation in accordance with the description criteria | DC1-DC9 in DC section 200 |\n\nThe 1,850 customers and the June 30 year-end do not affect the answer.",
+      "followups": [
+        "What does a SOC 1® description have to include?",
+        "What are the Trust Services Criteria used to evaluate?",
+        "What does management's assertion say about the description?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01136.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who is responsible for the system description and what it is measured against.\n\nThe idea: in a SOC examination, management tells the story of its system and the service auditor checks the story. Each part needs its own measuring stick: one for the description and another for the controls.\n\nThe rule: the system description is management's account of the system, covering the services, the infrastructure, software, people, procedures, and data that provide them, and the controls over them. Management prepares it. The service auditor evaluates whether it is fairly presented (SOC 1®, against criteria that must include the elements listed in AT-C section 320) or presented in accordance with the description criteria (SOC 2®, criteria DC1-DC9 in DC section 200). In SOC 2®, the controls themselves are evaluated against the applicable Trust Services Criteria.\n\nApplied here: Polar Ledger's examination is a SOC 2® examination. Polar's management prepares the description, and Honeycomb & Hollow evaluates whether it is presented in accordance with DC1-DC9. The Trust Services Criteria come in when the service auditor evaluates the design and operating effectiveness of the controls, not when it evaluates the description.\n\nSee [The System Description](/isc/soc-engagements/planning-and-performing-soc-engagements#the-system-description) in the chapter.",
+      "followups": [
+        "Who is responsible for selecting the criteria?",
+        "What does management assert about its description?",
+        "Does a SOC 3® report include the detailed description?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01136.mcq-explain-choices": 1,
+    "MCQ-ISC-01136.mcq-concept": 1
+  }
+}

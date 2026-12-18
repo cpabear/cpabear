@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00339",
+  "hash": "e8504d720a65",
+  "answers": [
+    {
+      "id": "MCQ-REG-00339.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. Bear amortized $400,000 ÷ 5 × 1/2 = $40,000 for 2024, leaving an unamortized balance of $400,000 - $40,000 = $360,000. It elected to deduct that balance ratably over 2025 and 2026: $360,000 ÷ 2 = $180,000 a year.\n\n**$0.** This assumes Bear deducted the whole balance in 2025. That was the other option for its first tax year beginning after 2024, but Bear chose to spread the balance over 2025 and 2026.\n\n**$80,000.** This continues the old 5-year amortization: $400,000 ÷ 5. Bear did not keep amortizing; it elected to accelerate the unamortized balance into two years.\n\n**$160,000.** This takes a full year of amortization for 2024, $400,000 ÷ 5 = $80,000, leaving $320,000, and splits that: $320,000 ÷ 2. Amortization started at the midpoint of 2024, so only half a year, $40,000, was deducted that year.\n\n**$180,000.** This is the answer: half of the $360,000 balance falls in 2026.\n\nThe $250,000 of new 2026 research costs is there to distract. It is deducted currently under §174A, separately from the 2024 costs, and the question asks only about the costs paid in 2024.",
+      "followups": [
+        "What if Bear had deducted the whole balance in 2025?",
+        "Why did 2024 get only half a year of amortization?",
+        "What if the 2024 costs had been for foreign research?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00339.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the transition rule for domestic research costs paid in 2022 through 2024.\n\nIn those years, the law required domestic research and experimental expenditures to be capitalized and amortized over 5 years, starting at the midpoint of the year paid. Starting with tax years beginning after 2024, new §174A lets domestic research costs be deducted currently again. To bring the old costs in line, a taxpayer may deduct their unamortized balance in its first tax year beginning after 2024, or spread it over that year and the next.\n\nFor Bear:\n\n| Year | Computation | Deduction |\n|---|---|---:|\n| 2024 | $400,000 ÷ 5 × 1/2 | $40,000 |\n| 2025 | ($400,000 - $40,000) ÷ 2 | 180,000 |\n| 2026 | ($400,000 - $40,000) ÷ 2 | 180,000 |\n| Total | | $400,000 |\n\nThe midpoint start in 2024 is what makes the balance $360,000 rather than $320,000. And the two-year election is what makes the 2026 deduction $180,000 rather than $0.\n\nThe $250,000 of research Bear pays in 2026 falls under the new rule and is deducted currently, apart from this computation. Foreign research is different: it still must be amortized over 15 years from the midpoint of the year. See [Research and Experimental Expenditures](/reg/property-transactions/cost-recovery-depreciation-and-amortization#research-and-experimental-expenditures).",
+      "followups": [
+        "Can Bear elect to amortize its 2026 domestic costs?",
+        "What will Bear deduct in 2027 for the 2024 costs?",
+        "Does software development fall under these research rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00339.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the 2024 amortization.** Five years, starting at the midpoint of 2024: $400,000 ÷ 5 × 1/2 = $40,000.\n2. **Find the unamortized balance.** $400,000 - $40,000 = $360,000 at the start of 2025.\n3. **Apply Bear's election.** It chose to spread the balance ratably over 2025 and 2026: $360,000 ÷ 2 = $180,000 a year.\n4. **Pick out 2026.** $180,000.\n5. **Set aside the new costs.** The $250,000 of research paid in 2026 is deducted currently, but the question asks only about the 2024 costs.\n\nThe answer is $180,000. On the exam, watch for the midpoint start: the old 5-year domestic amortization, like the 15-year foreign amortization, gives the first year only half a year, so the balance carried forward is larger than a full-year computation suggests.",
+      "followups": [
+        "What if Bear had paid the $400,000 in 2023?",
+        "What if the 2024 costs had been $600,000?",
+        "What is Bear's total 2026 research deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00339.mcq-explain-choices": 1,
+    "MCQ-REG-00339.mcq-concept": 1,
+    "MCQ-REG-00339.mcq-steps": 1
+  }
+}

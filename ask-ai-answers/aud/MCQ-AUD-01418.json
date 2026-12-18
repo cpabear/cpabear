@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01418",
+  "hash": "4830b26cf53e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01418.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is examining January payments and the invoices behind them. Holding December invoices until January understates Year 2 expenses and liabilities, and the place those invoices surface is in the payments made after year-end.\n\n**Comparing shipping and recording dates for late December sales.** This is a sales cutoff test. It detects January shipments recorded as December sales, the technique of keeping the books open to advance revenue. Holding vendor invoices delays expenses, a different technique on the other side of the income statement, and a test of revenue does not reach it.\n\n**Reviewing credit memos issued after year-end.** Credit memos in January reveal returns of goods sold in the old year, which can point to sales made under side agreements or to inflated year-end sales. They say nothing about whether expenses were recorded in the right year.\n\n**Vouching recorded December expenses to vendor invoices.** Vouching starts from the recorded amounts and goes to the support, so it tests occurrence: did the recorded expenses really happen? The problem here is expenses that were never recorded in Year 2. Those invoices are not in the population, so vouching cannot find them.\n\n**Examining January payments and the invoices behind them.** This is the answer. A test for what was left out has to start outside the recorded amounts. Grizzly pays most vendors within 30 days, so the December invoices that were held should be paid in January. Tracing January payments to their invoices and checking when the work was performed shows whether it was done in December, which makes it a Year 2 liability and expense.\n\nThe direction of the test is the key: to find what was left out, start from evidence that exists whether or not the transaction was recorded.",
+      "followups": [
+        "How does holding invoices affect Year 2 and Year 3 income?",
+        "How does the auditor find side agreements with customers?",
+        "What is a sales cutoff test looking for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01418.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the override techniques beyond the three that the required procedures target, and how the auditor matches a response to each.\n\nThe idea: management can manipulate results simply by recording transactions in the wrong period. Advancing revenue or delaying expenses moves income from one year to another. The misstatement reverses over two years, but each year's financial statements are misstated.\n\nThe rule: AU-C 240 lists techniques such as omitting, advancing, or delaying the recognition of transactions and events that occurred during the period, and concealing facts that affect recorded amounts. Each calls for a response aimed at it. Timing manipulation is tested through cutoff procedures: comparing the shipping dates of sales recorded in the last days of the year with the dates they were recorded, reviewing returns and credit memos issued after year-end, and examining payments made after year-end for liabilities that belonged in the old year.\n\nApplied to Grizzly: the suspected technique is delaying expenses by holding December invoices until January. The held invoices are not in Year 2's records, so any test that starts from recorded expenses will miss them. Payments made in January, after year-end, lead back to invoices for goods and services received before it. Since Grizzly pays most vendors within 30 days, the held invoices should show up among January's payments, for work done in December.\n\nSee [Other Override Techniques](/aud/internal-control/limitations-of-controls-and-management-override#other-override-techniques).",
+      "followups": [
+        "How would the auditor detect sales recorded too early?",
+        "Why are side agreements hard to find in the records?",
+        "How much is income misstated if $90,000 is held?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01418.mcq-explain-choices": 1,
+    "MCQ-AUD-01418.mcq-concept": 1
+  }
+}

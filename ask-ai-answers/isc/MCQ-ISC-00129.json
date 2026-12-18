@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00129",
+  "hash": "9beb572b9b42",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00129.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is `HAVING`. The condition tests each vendor's total, and totals exist only after the rows are grouped. `HAVING` filters groups after they are totaled; `WHERE` filters individual rows before grouping.\n\n**`WHERE`.** `WHERE` works on one payment at a time, before any grouping, so it can test only single payments. `WHERE Amount > 100000` would keep individual payments over $100,000, not vendors whose payments add up to more than $100,000. A vendor paid $60,000 twice would be left out, though its total is $60,000 × 2 = $120,000.\n\n**`GROUP BY`.** `GROUP BY VendorID` forms the groups, one per vendor, so that `SUM` can total each vendor's payments. It names the field to group on and filters nothing.\n\n**`HAVING`.** This is the answer. `HAVING SUM(Amount) > 100000` keeps only the vendor groups whose total exceeds $100,000. In the auditor's query, `WHERE` keeps the Year 2 payments, `GROUP BY VendorID` forms one group per vendor, and `HAVING` then drops the vendors paid $100,000 or less in total.\n\n**`ORDER BY`.** `ORDER BY` sorts the result. Sorting by each vendor's total would put the largest vendors first, but every vendor would still be listed, including those paid less than $100,000.\n\nThe rule of thumb from the chapter: `WHERE` filters rows, and `HAVING` filters totals.",
+      "followups": [
+        "Can a query use both WHERE and HAVING?",
+        "What would WHERE Amount > 100000 actually return here?",
+        "How would I sort the vendors by total paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00129.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between filtering rows and filtering groups in SQL.\n\nThe idea: a query that totals data works in stages. First it decides which rows to use, then it groups them and computes totals, and then it can decide which groups to keep. A condition about a total can be tested only at that last stage, because before grouping there is no total to test.\n\nThe chapter lays out the clauses: `SELECT` names the columns to return, `FROM` the tables to read, `WHERE` the rows to keep, `GROUP BY` and `HAVING` how to group and total them (with aggregate functions such as `SUM` and `COUNT`), and `ORDER BY` how to sort the result. In the auditor's query:\n\n| Clause | What it does |\n|---|---|\n| `WHERE` | Keeps the Year 2 payments, row by row |\n| `GROUP BY VendorID` | Forms one group per vendor |\n| `HAVING SUM(Amount) > 100000` | Keeps the vendors whose total exceeds $100,000 |\n| `ORDER BY` (optional) | Sorts the vendors that remain |\n\nThe condition \"a vendor's total exceeds $100,000\" is about a group, not a payment. Put in `WHERE`, it would test single payments and miss a vendor paid in many smaller amounts. In `HAVING`, it tests each vendor's total after grouping, which is what the auditor wants. The rule of thumb: `WHERE` filters rows, and `HAVING` filters totals. See [Structured Query Language (SQL)](/isc/data-management/#structured-query-language-sql).",
+      "followups": [
+        "Which clause keeps only the Year 2 payments?",
+        "What does COUNT do in a grouped query?",
+        "Why can't the total test go in WHERE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00129.mcq-explain-choices": 1,
+    "MCQ-ISC-00129.mcq-concept": 1,
+    "MCQ-ISC-00129.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01440",
+  "hash": "ccf025555362",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01440.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. The covenant caps interest-bearing debt at 3.0 times EBITDA, so the room left is 3.0 × EBITDA minus the debt Grizzly already has.\n\n**$0.** This multiplies EBIT, $255,000 + $85,000 + $60,000 = $400,000, by 3.0, which gives a cap of $1,200,000 and suggests Grizzly is already $50,000 over it. EBITDA also adds back the $100,000 of depreciation and amortization, so the cap is higher.\n\n**$50,000.** This counts the $200,000 of accounts payable as debt, which gives $1,450,000 against the $1,500,000 cap. The agreement defines debt as interest-bearing borrowings, and accounts payable is an operating liability.\n\n**$70,000.** This adds back taxes and depreciation and amortization but not interest: $255,000 + $85,000 + $100,000 = $440,000, a cap of $1,320,000. EBITDA is earnings before interest too, so the $60,000 of interest is added back.\n\n**$250,000.** EBITDA is $255,000 + $85,000 + $60,000 + $100,000 = $500,000, so debt may reach 3.0 × $500,000 = $1,500,000. Debt is the notes, current portion included: $150,000 + $1,100,000 = $1,250,000. The room left is $1,500,000 - $1,250,000 = $250,000.\n\nGrizzly's actual ratio is $1,250,000 ÷ $500,000 = 2.5. Leaving out the $150,000 current portion would be another mistake: the part of a note due within a year is still interest-bearing debt.",
+      "followups": [
+        "What is Grizzly's times interest earned ratio?",
+        "How would an operating lease affect Grizzly's EBITDA?",
+        "Why do lenders cap debt-to-EBITDA in loan agreements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01440.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests debt-to-EBITDA, a leverage measure lenders favor. It asks how many years of EBITDA, earnings before interest, taxes, depreciation, and amortization, it would take to repay what a company has borrowed.\n\nThe rule: debt-to-EBITDA = interest-bearing debt ÷ EBITDA.\n\n- **Debt** is borrowed money: notes, bonds, and other loans, including the current portion of long-term debt, measured at year-end. Operating liabilities such as accounts payable are left out.\n- **EBITDA** is net income + interest + taxes + depreciation + amortization, for the year.\n\nLoan agreements often cap the ratio as a covenant, and a covenant test follows the agreement's definitions.\n\nApplied to Grizzly: EBITDA is $255,000 + $85,000 + $60,000 + $100,000 = $500,000. Debt is $150,000 + $1,100,000 = $1,250,000, a ratio of 2.5, under the 3.0 cap. The cap allows debt of 3.0 × $500,000 = $1,500,000, so Grizzly could borrow $1,500,000 - $1,250,000 = $250,000 more. The interest on new borrowing would not reduce EBITDA, which is measured before interest.\n\nThe chapter's [Debt-to-EBITDA](/far/specialized-reporting/financial-ratio-analysis#debt-to-ebitda) section explains the ratio, and [EBITDA](/far/specialized-reporting/financial-ratio-analysis#ebitda) shows how to build it from net income.",
+      "followups": [
+        "How is debt-to-EBITDA different from debt-to-equity?",
+        "What if the agreement counted accounts payable as debt?",
+        "Is EBITDA a GAAP measure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01440.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute EBITDA.** $255,000 + $85,000 + $60,000 + $100,000 = $500,000.\n2. **Find the debt cap.** 3.0 × $500,000 = $1,500,000.\n3. **Measure current debt.** Interest-bearing notes only: $150,000 + $1,100,000 = $1,250,000. Accounts payable is excluded.\n4. **Find the room left.** $1,500,000 - $1,250,000 = $250,000.\n5. **Check the ratio.** Now $1,250,000 ÷ $500,000 = 2.5; at the limit, $1,500,000 ÷ $500,000 = 3.0.\n\nGrizzly could borrow $250,000 more. On the exam, read the covenant's definition of debt first, then build EBITDA from net income by adding back all four items.",
+      "followups": [
+        "What if Grizzly's EBITDA fell to $400,000?",
+        "How much EBITDA keeps $1,600,000 of debt under 3.0?",
+        "Does the current portion of notes count as debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01440.mcq-explain-choices": 1,
+    "MCQ-FAR-01440.mcq-concept": 1,
+    "MCQ-FAR-01440.mcq-steps": 1
+  }
+}

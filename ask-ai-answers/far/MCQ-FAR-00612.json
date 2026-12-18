@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00612",
+  "hash": "5ac6c56ab343",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00612.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000. The switch to straight-line is a change in estimate effected by a change in principle, and the new useful life is a change in estimate, so both are applied prospectively: the book value at January 1, Year 3, less salvage value, is spread over the four years left in the revised life.\n\n**$28,000.** This spreads the $168,000 remaining depreciable amount over six years: $168,000 ÷ 6. Six is the remaining life under the old eight-year estimate and also the revised total life, but neither is the right divisor. Two of the six revised years have passed, so four remain.\n\n**$42,000.** This is the answer. The sum of the years' digits for eight years is 36, and the depreciable base is $300,000 - $12,000 = $288,000. Year 1 depreciation was $288,000 × 8/36 = $64,000 and Year 2 was $288,000 × 7/36 = $56,000, so book value at January 1, Year 3, is $300,000 - $120,000 = $180,000. Year 3 straight-line depreciation is ($180,000 - $12,000) ÷ (6 - 2) = $42,000.\n\n**$45,000.** This spreads the $180,000 book value over the four remaining years, $180,000 ÷ 4, but ignores the $12,000 salvage value, which is never depreciated.\n\n**$48,000.** This is straight-line over six years from the date of purchase: $288,000 ÷ 6. That would apply both changes retrospectively, as if Kodiak had always used straight-line and a six-year life. Both are prospective, so the sum-of-the-years'-digits depreciation for Years 1 and 2 stands.",
+      "followups": [
+        "Must Kodiak disclose why straight-line is preferable?",
+        "What if only the useful life had changed?",
+        "How is the sum of the years' digits computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00612.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two prospective changes made at once: a change in depreciation method and a change in useful life.\n\n- A **change in depreciation method** is a change in estimate effected by a change in principle. The new method reflects a new view of how the asset's benefits are consumed, so it is applied prospectively. Because it is also a change in principle, the new method must be preferable.\n- A **change in useful life** is a change in estimate, also applied prospectively.\n\nSince both are prospective, they work together in one computation: take the book value at the date of change, subtract salvage value, and spread the rest under the new method over the remaining life under the new estimate. Nothing recorded in Years 1 and 2 is restated, and there is no catch-up.\n\n| Item | Amount |\n|---|--:|\n| Cost | $300,000 |\n| Sum-of-the-years'-digits depreciation, Years 1 and 2 ($64,000 + $56,000) | (120,000) |\n| Book value, January 1, Year 3 | 180,000 |\n| Salvage value | (12,000) |\n| Remaining depreciable amount | 168,000 |\n| Remaining life (6 - 2) | 4 years |\n| Year 3 depreciation | $42,000 |\n\nThe revised life is a total life of six years, and two have passed, so four remain. That is why the answer is $42,000. See [Changes in Accounting Estimate](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-estimate).",
+      "followups": [
+        "Why does salvage value stay out of the depreciation?",
+        "What if the salvage value had also changed?",
+        "Why isn't the change in method applied retrospectively?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00612.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Depreciable base.** $300,000 - $12,000 = $288,000.\n2. **Sum of the years' digits for 8 years.** 8 × 9 ÷ 2 = 36 (or 8 + 7 + 6 + 5 + 4 + 3 + 2 + 1).\n3. **Year 1 depreciation.** $288,000 × 8/36 = $64,000.\n4. **Year 2 depreciation.** $288,000 × 7/36 = $56,000.\n5. **Book value at January 1, Year 3.** $300,000 - $64,000 - $56,000 = $180,000.\n6. **Remaining depreciable amount.** $180,000 - $12,000 = $168,000.\n7. **Remaining life.** The revised total life is 6 years, and 2 have passed: 6 - 2 = 4 years.\n8. **Year 3 straight-line depreciation.** $168,000 ÷ 4 = $42,000.\n\nOn the exam, a revised life is usually a total life. Subtract the years already used before you divide.",
+      "followups": [
+        "What will Year 4 depreciation be?",
+        "What if the six years were the remaining life?",
+        "What entry records Year 3 depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00612.mcq-explain-choices": 1,
+    "MCQ-FAR-00612.mcq-concept": 1,
+    "MCQ-FAR-00612.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00406",
+  "hash": "94cf925686f4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00406.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,820,000. A cash rebate refunds part of the price, so it is variable consideration that reduces revenue at the sale by the rebates expected, not only the rebates paid.\n\n**$2,400,000.** This deducts a rebate for every unit sold: $3,000,000 - (50,000 × $12) = $2,400,000. Bear expects only 30% of buyers to claim one, so it deducts 50,000 × 30% = 15,000 rebates.\n\n**$2,820,000.** This is the answer. Gross sales are 50,000 × $60 = $3,000,000. Expected rebates are 15,000 × $12 = $180,000. Net sales revenue is $3,000,000 - $180,000 = $2,820,000.\n\n**$2,892,000.** This deducts only the 9,000 rebates paid: $3,000,000 - (9,000 × $12) = $2,892,000. Expected rebates reduce revenue when the sale is made. The 6,000 still to be paid, $72,000, are a refund liability at December 31, Year 1.\n\n**$3,000,000.** This reports revenue at the gross price, as if rebates were an expense, the way a premium of free goods is treated. A cash rebate gives the customer money back, so it reduces revenue rather than adding to expense.\n\nOf the $180,000 of expected rebates, $108,000 (9,000 × $12) has been paid, and $72,000 remains as the refund liability.",
+      "followups": [
+        "What if Bear's rebate estimate changes at year-end?",
+        "How is a cash rebate different from a free premium?",
+        "What entries record the sales and the rebates paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00406.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a mail-in cash rebate reduces revenue instead of creating an expense.\n\nA rebate looks like a premium offer, but what the customer gets back is cash, and that changes the accounting. A cash rebate refunds part of the price, so under ASC 606 it is **variable consideration**: Bear does not expect to keep the whole $60 on every unit. At the sale, the company estimates the rebates it expects to pay, using an expected value or the most likely amount, recognizes revenue net of them, and records a **refund liability**. Rebates paid reduce the liability, and a later change in the estimate adjusts revenue, not expense.\n\nFor Bear, 50,000 × 30% = 15,000 rebates are expected, at $12 each, or $180,000:\n\n```journal\nYear 1\nDr. Cash[a] 3,000,000\nCr. Sales revenue[r] 2,820,000\nCr. Refund liability[l] 180,000\n```\n\n```journal\nYear 1\nDr. Refund liability[l] 108,000\nCr. Cash[a] 108,000\n```\n\nNet sales revenue is $2,820,000, the answer, and the refund liability at year-end is $180,000 - $108,000 = $72,000 for the 6,000 rebates still expected.\n\n| Offer | What the customer gets | Accounting |\n|---|---|---|\n| Cash rebate | Money back | Reduces revenue; refund liability |\n| Premium (cost-accrual approach) | Goods | Premium expense; estimated liability |\n\nSee [Cash Rebates](/far/liabilities/commitments-and-warranties#cash-rebates).",
+      "followups": [
+        "What if claims data showed only 25% will claim?",
+        "Why does variable consideration reduce revenue?",
+        "How does an expected value estimate the rebates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00406.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Gross sales.** 50,000 × $60 = $3,000,000.\n2. **Rebates expected.** 50,000 × 30% = 15,000.\n3. **Amount of rebates expected.** 15,000 × $12 = $180,000.\n4. **Net sales revenue.** $3,000,000 - $180,000 = $2,820,000.\n5. **Split the expected rebates.** Paid: 9,000 × $12 = $108,000. Still expected: $180,000 - $108,000 = $72,000, a refund liability at December 31, Year 1.\n\nThe answer is $2,820,000. The 9,000 rebates paid affect the refund liability, not revenue.\n\nOn the exam, when an offer gives cash back, reduce revenue; when it gives goods, look for premium expense.",
+      "followups": [
+        "What is the refund liability at year-end?",
+        "What if 40% of buyers were expected to claim?",
+        "Would revenue change if no rebates were paid until Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00406.mcq-explain-choices": 1,
+    "MCQ-FAR-00406.mcq-concept": 1,
+    "MCQ-FAR-00406.mcq-steps": 1
+  }
+}

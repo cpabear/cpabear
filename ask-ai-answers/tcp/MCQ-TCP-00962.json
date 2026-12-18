@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00962",
+  "hash": "923c0d795152",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00962.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,040,000. Because Grizzly's stake rose by only 45 points, there was no ownership change, so §382 does not apply and the SRLY rule limits Den Builders' NOL to 80% of its own contribution to CTI.\n\n**$700,000.** This deducts all $500,000 as if it were the group's own CNOL, which the group's 80% limit of $960,000 would allow. But the loss arose in 2024, before Den Builders joined the group, so it is a SRLY loss and can offset only income Den Builders itself earns inside the group.\n\n**$1,000,000.** This applies the SRLY limit of $200,000 but forgets that, for a loss arising after 2017, the 80% limit applies to that contribution too. Only $160,000 can be deducted.\n\n**$1,025,000.** This applies a §382 limitation: $5,000,000 × 3.5% = $175,000. Section 382 needs an ownership change, an increase of more than 50 percentage points in ownership by 5% shareholders within three years. Grizzly went from 40% to 85%, 45 points. With no ownership change, §382 never applies, and the overlap rule has nothing to work on.\n\n**$1,040,000.** This is the answer. The SRLY limit is 80% × $200,000 = $160,000, well below the group's own 80% limit of $960,000. CTI is $1,200,000 - $160,000 = $1,040,000, and $340,000 of the NOL carries forward, still usable only against Den Builders' future income in the group.\n\nThe stock value and the tax-exempt rate are the extra facts here: they would matter only if the purchase were an ownership change.",
+      "followups": [
+        "What if Grizzly had owned only 30% before the purchase?",
+        "How does the cumulative contribution work over several years?",
+        "Can the remaining $340,000 offset Grizzly's own income later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00962.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which rule limits an NOL that a new member brings into a group: the SRLY rule, §382, or both.\n\nThe idea: a group cannot buy a loss corporation and freely use its old losses against the group's income. Two rules stand in the way. The SRLY rule ties the old loss to the loss member's own income inside the group. Section 382 caps the yearly use of losses after a big shift in ownership. When both would apply to the same purchase, the overlap rule keeps only §382.\n\nThe rule: the SRLY rule applies to a loss from a year when the member was not part of the group and limits the group's deduction to the member's cumulative contribution to CTI, with the 80% limit applied to that contribution for losses arising after 2017. Section 382 applies only after an ownership change, an increase of more than 50 percentage points in ownership by 5% shareholders within three years. If a corporation joins within six months of an ownership change, only §382 applies.\n\nApplied here: Grizzly's ownership rose from 40% to 85%, 45 points, so there was no ownership change; §382 does not apply, and neither does the overlap rule. The SRLY rule allows 80% × $200,000 = $160,000, and CTI is $1,040,000.\n\nSee [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
+      "followups": [
+        "When does the overlap rule apply?",
+        "How is the §382 limitation computed?",
+        "Does the SRLY rule limit Den Builders' losses after it joins?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00962.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for an ownership change.** Grizzly went from 40% to 85%, an increase of 45 points, not more than 50. There is no ownership change, so §382 and the overlap rule do not apply.\n2. **Identify the SRLY loss.** The $500,000 NOL arose in 2024, before Den Builders joined, so the SRLY rule limits it.\n3. **Compute the SRLY limit.** Den Builders contributes $200,000, and the loss arose after 2017: 80% × $200,000 = $160,000.\n4. **Check the group's own 80% limit.** 80% × $1,200,000 = $960,000, which does not bind.\n5. **Compute CTI.** $1,200,000 - $160,000 = $1,040,000. The other $340,000 carries forward.\n\nThe answer is $1,040,000. On the exam, decide whether there was an ownership change before you touch the §382 numbers.",
+      "followups": [
+        "What would CTI be if §382 applied?",
+        "How much NOL carries forward to 2027?",
+        "What if Den Builders had a loss in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00962.mcq-explain-choices": 1,
+    "MCQ-TCP-00962.mcq-concept": 1,
+    "MCQ-TCP-00962.mcq-steps": 1
+  }
+}

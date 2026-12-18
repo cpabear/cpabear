@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00490",
+  "hash": "b15542b4ce92",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00490.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $370,000. Kodiak has no detailed program design, so technological feasibility came with the tested working model on March 31. The costs of producing the product masters between then and general release on September 30 are capitalized: coding $250,000 + testing $90,000 + documentation and training materials $30,000 = $370,000.\n\n**$370,000.** This is the answer. A product master is the completed software, documentation, and training materials, ready for copying, so the $30,000 of documentation and training materials belongs with the coding and testing.\n\n**$405,000.** This adds the $35,000 of customer support after release. Maintenance and customer support after general release are expensed as incurred.\n\n**$410,000.** This adds the $40,000 of duplicating and packaging. Those costs come after the product masters are finished; they are inventory costs, charged to cost of sales as units are sold.\n\n**$450,000.** This adds the $80,000 of coding and testing the working model before March 31. Costs incurred to establish technological feasibility are research and development expense, even when the work is coding and testing.\n\nThe $120,000 of planning and concept design is research and development expense too, so Kodiak expenses $120,000 + $80,000 = $200,000 of costs before feasibility.",
+      "followups": [
+        "Why are training materials capitalized but employee training expensed?",
+        "Where does the $40,000 of duplication appear?",
+        "When does Kodiak begin amortizing the $370,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00490.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which costs of software to be sold are capitalized. ASC 985-20 capitalizes the cost of building the finished original, the product master, once the product is shown to be feasible, and treats every other cost by its nature: research before feasibility, inventory for the copies, and period expense for support.\n\nThe rule: between technological feasibility and general release, the costs of producing the product masters are capitalized. A product master is the completed version of the software, documentation, and training materials, ready for copying, and coding and testing after feasibility are part of its cost. Three kinds of cost are not capitalized as software: costs before feasibility, duplicating and packaging, and maintenance and customer support after release.\n\n| Cost | Kodiak's amount | Treatment |\n|---|--:|---|\n| Before feasibility: planning, and coding and testing the working model | $200,000 | R&D expense |\n| Coding, testing, documentation, and training materials, March 31 to September 30 | $370,000 | Capitalize as software |\n| Duplicating and packaging copies | $40,000 | Inventory, then cost of sales |\n| Customer support after release | $35,000 | Expense |\n\nWithout a detailed program design, Kodiak reached feasibility with the tested working model on March 31, so capitalized software costs are $250,000 + $90,000 + $30,000 = $370,000. See [Which Costs Are Capitalized](/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized-1).",
+      "followups": [
+        "What if Kodiak had used a detailed program design?",
+        "Are purchased components treated the same way?",
+        "How do these rules compare with internal-use software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00490.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find technological feasibility.** Kodiak has no detailed program design, so feasibility is the tested working model, March 31.\n2. **Find the end of capitalization.** General release, September 30.\n3. **Place each cost.**\n   - Planning and concept design, before March 31: R&D expense, $120,000.\n   - Coding and testing the working model, before March 31: R&D expense, $80,000.\n   - Coding after March 31: capitalize $250,000.\n   - Testing after March 31, before release: capitalize $90,000.\n   - Documentation and training materials for the product masters, before release: capitalize $30,000.\n   - Duplicating and packaging, after release: inventory, $40,000.\n   - Customer support, after release: expense $35,000.\n4. **Add the capitalized costs.** $250,000 + $90,000 + $30,000 = $370,000.\n\nThe answer is $370,000.\n\nOn the exam, look for the words \"product masters\": documentation and training materials made for the masters are capitalized, while copies made from the masters are inventory.",
+      "followups": [
+        "What entry records Kodiak's Year 1 costs?",
+        "How much R&D expense does Kodiak report?",
+        "When do the packaged copies reach cost of sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00490.mcq-explain-choices": 1,
+    "MCQ-BAR-00490.mcq-concept": 1,
+    "MCQ-BAR-00490.mcq-steps": 1
+  }
+}

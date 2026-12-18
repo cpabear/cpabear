@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00531",
+  "hash": "29f12c69441f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00531.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,125. The extended warranty is a service-type warranty, a separate performance obligation. The $15,000 Polar received for it is earned evenly over 24 months, and 21 months remain at December 31, Year 1.\n\n**$0.** This recognizes the extended warranty revenue at the point of sale. A warranty sold separately is a service-type warranty, so its price is recognized over its two-year coverage period. Until then, the unearned part is a contract liability.\n\n**$1,875.** This is the part earned by December 31: $15,000 × 3/24 = $1,875 for October through December. The contract liability is the part not yet earned.\n\n**$8,000.** This is the expected cost of the standard warranties: 400 × $20. Those are assurance-type warranties, so Polar accrues the $8,000 as a warranty liability at the sale. That is a cost accrual, not consideration received for a service not yet performed, so it is not a contract liability.\n\n**$13,125.** This is the answer: 100 × $150 = $15,000 received, less $1,875 earned = $13,125, or $15,000 × 21/24.\n\nThe laptops' $480,000 (400 × $1,200) is revenue at the point of sale.",
+      "followups": [
+        "What journal entry records the extended warranty sales?",
+        "When is a warranty a service-type warranty?",
+        "What if the coverage began January 1, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00531.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Warranties come in two kinds, and the difference decides whether part of the price is deferred:\n\n| Kind | What it does | Accounting |\n|---|---|---|\n| **Assurance-type** | Assures the product works as agreed | Not a performance obligation; expected cost accrued as a liability at the sale |\n| **Service-type** | Sold separately, or provides a service beyond assurance | A separate performance obligation; part of the price is allocated to it and recognized over the coverage period |\n\nA warranty is more likely to be service-type if it is not required by law, its coverage period is long, or it promises specified tasks beyond fixing defects. Coverage for accidental damage goes beyond assuring the laptop works.\n\nPolar has one of each:\n\n- **Standard 1-year warranty**, assurance-type. The $480,000 for the laptops is revenue at the sale, and Polar accrues the $8,000 expected cost (400 × $20) as a warranty liability, not a contract liability.\n- **2-year extended warranty**, service-type. Polar received 100 × $150 = $15,000, which it earns over 24 months. By December 31, Year 1, it has earned 3 months, $1,875, and the other $13,125 is a contract liability.\n\nTwo liabilities appear at year-end, and only the second is a contract liability. See [Warranties](/far/special-topics-and-transactions/revenue-recognition#warranties).",
+      "followups": [
+        "What if the extended warranty were bundled in the laptop price?",
+        "How much warranty revenue does Polar recognize in Year 2?",
+        "Why does accidental damage coverage go beyond assurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00531.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each warranty.** The standard 1-year warranty assures the laptops work, so it is assurance-type: no revenue is deferred for it. The extended warranty is sold separately and covers accidental damage, so it is service-type: a separate performance obligation.\n2. **Find the consideration for the extended warranty.** 100 × $150 = $15,000.\n3. **Find the coverage period.** 24 months, beginning October 1, Year 1.\n4. **Compute the amount earned in Year 1.** October through December is 3 months: $15,000 × 3/24 = $1,875.\n5. **Compute the contract liability.** $15,000 - $1,875 = $13,125.\n6. **Set aside the standard warranty.** Its $8,000 expected cost (400 × $20) is a warranty liability, not a contract liability.\n\nOn the exam, a contract liability is only consideration received for performance still owed. Cost accruals, even for warranties, are a different liability.",
+      "followups": [
+        "How is the $8,000 warranty cost recorded?",
+        "What if all 400 customers bought the extended warranty?",
+        "When will the contract liability be fully earned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00531.mcq-explain-choices": 1,
+    "MCQ-FAR-00531.mcq-concept": 1,
+    "MCQ-FAR-00531.mcq-steps": 1
+  }
+}

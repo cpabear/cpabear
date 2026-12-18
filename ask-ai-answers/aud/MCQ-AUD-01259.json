@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01259",
+  "hash": "ff5430c22eb3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01259.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The audit senior decides which of Grizzly's customer balances to write off.\" A management participation threat arises when the member takes on management responsibilities, and deciding which receivables to write off is a management decision.\n\n**A partner writes to Grizzly's lenders urging them to extend its credit line.** Promoting the client's position to outsiders is advocacy. The firm is taking Grizzly's side before its lenders, which can compromise the objectivity it needs as auditor.\n\n**The engagement partner has led the audit for 15 years and golfs weekly with the CFO.** A long association and a close personal tie can make the partner too sympathetic to the client and too ready to accept the CFO's explanations. That is a familiarity threat.\n\n**The audit senior decides which customer balances to write off.** This is the answer. Making decisions, authorizing transactions, and hiring or directing the client's staff are management responsibilities. When a member makes such a decision, the firm is participating in management, and it cannot then audit the result objectively. The nonattest services requirements treat assuming a management responsibility as impairing independence.\n\n**Grizzly's CEO says the firm will lose the tax work unless it drops an adjustment.** Pressure from the client that could lead the auditor to subordinate judgment is undue influence.\n\n| Threat | Picture |\n|---|---|\n| Advocacy | Speaking for the client to others |\n| Familiarity | Growing too close to the client |\n| Management participation | Making the client's decisions |\n| Undue influence | Being pressured by the client |",
+      "followups": [
+        "How is proposing an adjustment different from deciding a write-off?",
+        "Which threat does a large share of fees create?",
+        "What creates an adverse interest threat?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01259.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the seven categories of threats, and in particular management participation.\n\nThe idea: an auditor checks management's work. If the auditor starts doing management's job, making the client's decisions, no one independent is checking those decisions, and the auditor has a stake in defending them.\n\nThe rule: the Code names seven threats: adverse interest, advocacy, familiarity, management participation, self-interest, self-review, and undue influence. A management participation threat is the threat that the member will take on the role of management, such as making decisions, authorizing transactions, hiring staff, or approving payments. The nonattest services requirements reflect it: the client must perform all management responsibilities, and a member who assumes one impairs independence.\n\nApplied here: deciding which customer balances to write off is a management decision about the client's assets and accounting, so the senior who makes it creates a management participation threat. Each of the other situations creates a different threat. Writing to Grizzly's lenders on its behalf is advocacy. The partner's 15 years on the audit and weekly golf with the CFO are familiarity. The CEO's threat to take away the tax work is undue influence. Naming the threat is the first step of the conceptual framework, before the firm checks for a specific rule and weighs safeguards.\n\nThe chapter's table of the seven threats, each with an example, is in [The Seven Threats](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-seven-threats).",
+      "followups": [
+        "What counts as a management responsibility?",
+        "Can the auditor propose write-offs without participating in management?",
+        "Which threat does a long audit relationship create?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01259.mcq-explain-choices": 1,
+    "MCQ-AUD-01259.mcq-concept": 1
+  }
+}

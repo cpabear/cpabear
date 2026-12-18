@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01459",
+  "hash": "dbf896de0582",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01459.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the information the review uses. The review is only as good as the list it works from, and Cub's list is typed by hand and never checked against the ERP.\n\n**The precision of the review.** Precision asks whether the control would catch a misstatement that matters. The director agrees every credit memo on the list to an approved return or dispute record, with no threshold, so she is precise about the items she sees. The trouble is the items she never sees.\n\n**The timing of the review.** A monthly review of the month's credit memos is early and often enough for errors to be found and corrected before the statements are prepared. Timing is sound.\n\n**The independence of the reviewer.** The director has no access to billing, so she is not checking her own work. The performer question is answered well.\n\n**The information the review uses.** This is the answer. The list is built by typing each credit memo from the ERP into a spreadsheet, and no one agrees it back to the ERP. A credit memo left off, by error or on purpose, or typed with the wrong amount, would never reach the director. A careful review of an incomplete list controls nothing about what is missing.\n\nThe $2 million annual total is background. It does not change which design question fails.\n\nThe fix would be a system report of all credit memos whose logic is tested, or a check that the spreadsheet's count and total agree to the ERP.",
+      "followups": [
+        "How does the auditor test a system report's reliability?",
+        "What is an IT-dependent manual control?",
+        "Would a $5,000 review threshold raise a precision issue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01459.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the information question in the design of a control: whether the information a control uses is complete and accurate.\n\nThe idea: many manual controls are reviews of a list or report. The reviewer can only act on what the list shows. If the list leaves something out or gets it wrong, the review misses it, however carefully the reviewer works. So the design of a review includes the design of how its list is produced.\n\nThe rule: among the seven design questions, information asks whether the information a control uses is complete and accurate, and for an automated control, whether general IT controls protect its logic and settings. A control that works from a system report is IT-dependent, and the auditor needs evidence that the report is complete and accurate. A hand-built spreadsheet with no check against its source is weaker still.\n\nApplied to Cub: the sales director's review is precise (every credit memo agreed to support), timely (monthly), and independent (she has no access to billing). But her list is typed by hand from the ERP, and nobody agrees it back. Any credit memo missing from the list is never reviewed. The review fails the information question, so it is not effectively designed until the list is made reliable.\n\nSee [Is the Control Effectively Designed?](/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed).",
+      "followups": [
+        "What are the other six design questions?",
+        "How would a system report change the conclusion?",
+        "Is this a design deficiency or an operation deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01459.mcq-explain-choices": 1,
+    "MCQ-AUD-01459.mcq-concept": 1
+  }
+}

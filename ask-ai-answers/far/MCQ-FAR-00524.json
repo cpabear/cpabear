@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00524",
+  "hash": "1155e655d947",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00524.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Revenue of $4,000 and a contract asset of $4,000.\" Delivering product X satisfies one performance obligation, so the $4,000 allocated to it is revenue now. Kodiak cannot bill until product Y is delivered too, so its right to the $4,000 depends on more than the passage of time.\n\n**Revenue of $4,000 and a contract asset of $4,000.** This is the answer. A contract asset is a right to consideration that is conditional on something other than the passage of time, here Kodiak's own delivery of product Y.\n\n```journal\nDec 20, Year 1\nDr. Contract asset[a] 4,000\nCr. Revenue[r] 4,000\n```\n\n**Revenue of $4,000 and an account receivable of $4,000.** The revenue is right, but a receivable is an unconditional right to payment, needing only the passage of time. Kodiak cannot collect anything until it also delivers product Y.\n\n**Revenue of $10,000 and a contract liability of $6,000.** Revenue is recognized as each obligation is satisfied, not for the whole contract at the first delivery. And a contract liability arises only when consideration has been received or is due for goods not yet transferred. The customer has paid nothing and owes nothing yet, so there is no liability.\n\n**No revenue until product Y is delivered to the customer.** Control of product X passed on December 20, so that obligation is satisfied now. Payment terms decide whether the asset is a contract asset or a receivable, not when revenue is recognized.\n\nWhen product Y is delivered in February, Year 2, Kodiak reclassifies the $4,000 to accounts receivable and records a receivable for the other $6,000.",
+      "followups": [
+        "What entry does Kodiak record when it delivers product Y?",
+        "When does a contract asset become a receivable?",
+        "How would a customer prepayment change the entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00524.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When performance and payment happen at different times, a contract creates an asset or a liability. Three terms divide the possibilities:\n\n| Term | What it is |\n|---|---|\n| **Contract asset** | A right to consideration that depends on something other than the passage of time, often the entity's own further performance |\n| **Receivable** | An unconditional right to consideration: only time must pass |\n| **Contract liability** | An obligation to transfer goods or services for which consideration was received or is due |\n\nThe test between the first two is: **what stands between the entity and its cash?** If only time, it holds a receivable. If it still has to do something, such as deliver another product in the same contract, it holds a contract asset.\n\nWhen revenue is recognized is a separate question, answered by control. Kodiak transferred product X on December 20, Year 1, satisfying one obligation, so it recognizes the $4,000 allocated to X. But the customer owes nothing until both products arrive, so Kodiak's right still depends on delivering Y: a contract asset of $4,000. When Y is delivered in February, Year 2, the condition is met, and the whole $10,000 becomes a receivable. See [Contract Assets and Contract Liabilities](/far/special-topics-and-transactions/revenue-recognition#contract-assets-and-contract-liabilities).",
+      "followups": [
+        "What creates a contract liability on a subscription?",
+        "How do long-term contracts present these balances?",
+        "What if the customer could be billed for X right away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00524.mcq-explain-choices": 1,
+    "MCQ-FAR-00524.mcq-concept": 1,
+    "MCQ-FAR-00524.mcq-remember": 1
+  }
+}

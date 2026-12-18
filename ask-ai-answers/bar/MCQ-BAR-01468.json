@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01468",
+  "hash": "8a6d4de91355",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01468.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $880,000. Goodwill is measured for the whole acquiree: the consideration plus the fair value of the noncontrolling interest, less the fair value of the identifiable net assets.\n\n**$500,000.** This is $3,600,000 - $3,100,000, which leaves out the noncontrolling interest. Grizzly bought 90% but gained control of all of Cub Outdoor, and it recognizes 100% of the identifiable net assets. The goodwill computation must match, so the $380,000 fair value of the 10% noncontrolling interest is added to the consideration.\n\n**$680,000.** This treats the $200,000 of goodwill on Cub Outdoor's books as an identifiable asset and adds it to the net assets: $3,980,000 - $3,300,000. Goodwill the acquiree recorded in its own earlier deal is not identifiable. Grizzly ignores it and measures its own goodwill as what is left over.\n\n**$810,000.** This measures the noncontrolling interest at its proportionate share of the identifiable net assets, 10% × $3,100,000 = $310,000, giving $3,910,000 - $3,100,000. IFRS allows that choice. U.S. GAAP requires the noncontrolling interest at its acquisition-date fair value, $380,000.\n\n**$880,000.** This is the answer: $3,600,000 + $380,000 - $3,100,000.\n\nThe $2,500,000 carrying amount of Cub Outdoor's net assets is a distractor too. Goodwill is measured against fair values, never book values.",
+      "followups": [
+        "What if Grizzly had owned 20% of Cub Outdoor beforehand?",
+        "How would a bargain purchase change the result?",
+        "Why is the noncontrolling interest worth less per share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01468.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how goodwill is measured when the acquirer buys less than 100% of a business.\n\nOnce Grizzly controls Cub Outdoor, it consolidates all of Cub Outdoor's assets and liabilities, not just 90% of them. So goodwill is measured for the whole business too. The other owners' stake, the noncontrolling interest, is valued and added to what Grizzly paid, giving a value for 100% of the company. Whatever that total exceeds the fair value of the identifiable net assets is goodwill.\n\nThe rule (ASC 805): goodwill = consideration transferred + fair value of the noncontrolling interest + fair value of any previously held interest - fair value of the identifiable net assets. U.S. GAAP measures the noncontrolling interest at its acquisition-date fair value; IFRS also allows its proportionate share of the identifiable net assets, but U.S. GAAP does not. The acquiree's book values, including any goodwill on its books, do not enter the computation.\n\nApplied here: Grizzly paid $3,600,000 and held nothing before, and the noncontrolling interest is worth $380,000, so 100% of Cub Outdoor is valued at $3,980,000. The identifiable net assets are worth $3,100,000. Goodwill is $3,980,000 - $3,100,000 = $880,000. Cub Outdoor's $200,000 of old goodwill is not an identifiable asset; Grizzly's own measurement replaces it.\n\nSee [Goodwill and Its Initial Measurement](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#goodwill-and-its-initial-measurement) in the chapter.",
+      "followups": [
+        "How would goodwill differ under the IFRS proportionate method?",
+        "What gain arises when an earlier interest is remeasured?",
+        "Does a 100% purchase use the same formula?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01468.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the whole acquiree.** Consideration $3,600,000 + noncontrolling interest at fair value $380,000 + previously held interest $0 = $3,980,000.\n2. **Take the identifiable net assets at fair value.** $3,100,000. Ignore the $2,500,000 book value and the $200,000 of goodwill already on Cub Outdoor's books.\n3. **Subtract.** $3,980,000 - $3,100,000 = $880,000.\n\nGoodwill is $880,000. On the exam, write out the four-term formula every time, fill each term with a fair value, and put zero in any term that does not apply.",
+      "followups": [
+        "What if the noncontrolling interest were worth $310,000?",
+        "What entry records the acquisition?",
+        "What if identifiable net assets exceeded $3,980,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01468.mcq-explain-choices": 1,
+    "MCQ-BAR-01468.mcq-concept": 1,
+    "MCQ-BAR-01468.mcq-steps": 1
+  }
+}

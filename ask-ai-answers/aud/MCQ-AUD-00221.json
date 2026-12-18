@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00221",
+  "hash": "9a14a53f77ad",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00221.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Bruin's donors and grantors focus on program spending, so total expenses is the benchmark: 1% × $8,000,000 = $80,000.\n\n**$15,000.** This applies 1% to the $1,500,000 change in net assets, the not-for-profit counterpart of income. It is the wrong benchmark twice over: it swings widely with investment returns, and it is not what Bruin's donors and grantors watch.\n\n**$80,000.** This is the answer. Firm guidelines use total expenses for not-for-profit entities and governments, because users of their statements care most about how much the entity spends on its programs. 1% × $8,000,000 = $80,000.\n\n**$95,000.** This applies 1% to total revenue, gains, and other support of $9,500,000. Revenue is the benchmark for a business with volatile or near-zero earnings, not for a foundation whose users focus on spending.\n\n**$200,000.** This applies 1% to total assets of $20,000,000. Total assets suit asset-based entities, such as banks and investment funds, where users focus on the assets held.\n\nEvery choice uses the same 1%, so the question is entirely about the benchmark. The standards prescribe no benchmark or percentage; the auditor picks one with the primary users in mind, guided by firm guidelines and professional judgment.",
+      "followups": [
+        "Would a government use the same benchmark?",
+        "When would total equity be the right benchmark?",
+        "What percentage range applies to total expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00221.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor sets overall materiality: a percentage applied to a benchmark that reflects what the primary users care about most. The standards do not prescribe a benchmark or a percentage. Audit firms publish guidelines, and the auditor applies judgment. The chapter's table of typical guidelines:\n\n| Benchmark | Typical range | When used |\n|---|---|---|\n| Income before taxes | 5% to 10% | Profit-oriented entities with stable earnings |\n| Total revenue | 0.5% to 1% | Entities with volatile or near-zero earnings |\n| Total assets | 0.5% to 1% | Asset-based entities such as banks and investment funds |\n| Total equity | 1% to 2% | Entities where users focus on net assets |\n| Total expenses | 0.5% to 1% | Not-for-profit entities and governments |\n\nThe logic is that materiality should move with the number users actually read. Donors and grantors of a not-for-profit want to know how much it spends on its mission, so expenses are the natural yardstick. Bruin fits that pattern exactly, and the stem adds a second reason to avoid the income-like figure: its change in net assets swings with investment returns, so a percentage of it would jump around from year to year.\n\nSo overall materiality is 1% × $8,000,000 = $80,000, just as the chapter's Polar Foundation, with total expenses of $10 million, gets 1% × $10,000,000 = $100,000. See [Materiality for the Financial Statements as a Whole](/aud/audit-planning-and-risk-assessment/materiality#materiality-for-the-financial-statements-as-a-whole).",
+      "followups": [
+        "Why don't the standards prescribe a percentage?",
+        "What if Bruin's change in net assets were stable?",
+        "How is performance materiality set from the $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00221.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the primary users and what they focus on.** Bruin is a nongovernmental, not-for-profit entity, and its donors and grantors focus on program spending.\n2. **Choose the benchmark.** For a not-for-profit, firm guidelines use total expenses. The change in net assets swings with investment returns, so it is a poor benchmark, and total revenue and total assets suit other kinds of entities.\n3. **Apply the percentage.** The stem gives 1%: 1% × $8,000,000 = $80,000.\n4. **See where the other choices come from.** The rest of the table supplies them: 1% × $1,500,000 = $15,000, 1% × $9,500,000 = $95,000, and 1% × $20,000,000 = $200,000.\n\nOverall materiality is $80,000.\n\nOn the exam, read the stem for who the users are and what they watch before you look at the numbers. Here every choice is 1% of something, so the benchmark is the whole question.",
+      "followups": [
+        "What if the auditor applied 0.5% instead?",
+        "How would a bank's overall materiality be set?",
+        "Could the auditor average several years' expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00221.mcq-explain-choices": 1,
+    "MCQ-AUD-00221.mcq-concept": 1,
+    "MCQ-AUD-00221.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01666",
+  "hash": "fafae2b4c5c4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01666.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000,000. Roll capital assets and capital-related debt forward to year-end, then subtract the debt from the net capital assets.\n\n**$13,000,000.** This leaves the year's $5,000,000 of capital outlay out of capital assets: $30,000,000 - $2,000,000 = $28,000,000, less $15,000,000 of bonds. In the government-wide statements, capital outlay is capitalized, so it adds to capital assets.\n\n**$17,000,000.** This rolls capital assets forward correctly to $33,000,000 but leaves the bonds at $16,000,000, ignoring the $1,000,000 principal payment. Government-wide, a principal payment reduces the liability rather than being an expense, so bonds payable are $15,000,000.\n\n**$18,000,000.** This is the answer. Capital assets, net: $30,000,000 + $5,000,000 - $2,000,000 = $33,000,000. Bonds payable: $12,000,000 + $4,000,000 - $1,000,000 = $15,000,000. All the bonds financed capital assets and their proceeds are spent, so $33,000,000 - $15,000,000 = $18,000,000.\n\n**$20,000,000.** This leaves out the year's $2,000,000 of depreciation, using capital assets of $35,000,000. Net investment in capital assets starts from capital assets net of accumulated depreciation.\n\nThe $600,000 of compensated absences is not capital-related debt, so it reduces unrestricted net position and has no effect here.",
+      "followups": [
+        "What if $1,000,000 of the new bond proceeds were unspent?",
+        "How would total net position be computed from here?",
+        "How is unrestricted net position found in the chapter's example?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01666.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the third step in preparing the government-wide statements: building the statement of net position, and in particular its first component, net investment in capital assets.\n\nThe idea: the governmental funds do not carry capital assets or long-term debt, so the worksheet rebuilds both balances from the beginning amounts and the year's fund activity. Net investment in capital assets then compares the two.\n\nThe rule: net investment in capital assets is capital assets net of accumulated depreciation, less the outstanding debt used to acquire, build, or improve them, leaving out debt whose proceeds are unspent. The balances come from the same adjustments as the first step: capital outlay adds to capital assets, depreciation reduces them, bond proceeds add to bonds payable, and principal payments reduce it.\n\nApplied to Bear County:\n\n- Capital assets, net: $30,000,000 + $5,000,000 - $2,000,000 = $33,000,000.\n- Bonds payable: $12,000,000 + $4,000,000 - $1,000,000 = $15,000,000, all capital-related, with the proceeds spent.\n- Net investment in capital assets: $33,000,000 - $15,000,000 = $18,000,000.\n\nThe compensated absences are a liability of governmental activities but not capital-related, so they fall in unrestricted net position. See [Step 3: Statement of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#step-3-statement-of-net-position) in the chapter, which builds the same lines for its example.",
+      "followups": [
+        "How is unrestricted net position determined?",
+        "What if some bonds had paid for operating costs?",
+        "How do the two government-wide statements tie together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01666.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Roll capital assets forward.** $30,000,000 + $5,000,000 of capital outlay = $35,000,000.\n2. **Subtract depreciation.** $35,000,000 - $2,000,000 = $33,000,000.\n3. **Roll bonds forward.** $12,000,000 + $4,000,000 of new bonds = $16,000,000.\n4. **Subtract principal paid.** $16,000,000 - $1,000,000 = $15,000,000.\n5. **Check for unspent proceeds and other debt.** All proceeds are spent and all bonds are capital-related; the compensated absences did not finance capital assets.\n6. **Subtract.** $33,000,000 - $15,000,000 = $18,000,000.\n\nNet investment in capital assets is $18,000,000. On the exam, write both roll-forwards as separate lines before subtracting.",
+      "followups": [
+        "What if $500,000 of the new proceeds were unspent?",
+        "What if depreciation were $3,000,000?",
+        "Where do the compensated absences appear in net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01666.mcq-explain-choices": 1,
+    "MCQ-BAR-01666.mcq-concept": 1,
+    "MCQ-BAR-01666.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00499",
+  "hash": "68780aa28768",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00499.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,010. As a single-member LLC with no election, Jordan pays self-employment tax on his whole profit; as an S corporation, only his $40,000 salary bears payroll tax.\n\n**$8,010.** This is the answer. Self-employment tax applies to net earnings of 92.35% × $100,000 = $92,350, and 15.3% × $92,350 = $14,130 (rounded). As an S corporation, payroll tax is 7.65% withheld from Jordan's salary plus 7.65% paid by the corporation: 15.3% × $40,000 = $6,120. The other $60,000 of profit passes through free of both taxes. The saving is $14,130 - $6,120 = $8,010.\n\n**$9,180.** This figures self-employment tax on the full $100,000: 15.3% × $100,000 = $15,300, and $15,300 - $6,120 = $9,180. Net earnings from self-employment are only 92.35% of the profit, so the tax is $14,130.\n\n**$11,070.** This counts only the 7.65% withheld from Jordan's salary, 7.65% × $40,000 = $3,060, and $14,130 - $3,060 = $11,070. The corporation pays a matching 7.65% itself, and the business bears both halves, so the payroll tax is $6,120.\n\n**$14,130.** This assumes the S corporation pays Jordan no salary, so the whole self-employment tax disappears. An S corporation must pay a working owner a reasonable salary, here $40,000, and if it paid too little, the IRS could treat the distributions as wages.\n\nThe facts that both amounts are below the Social Security wage base and that Jordan is below the additional Medicare tax threshold are there so the full 15.3% applies to each and nothing else enters the computation.",
+      "followups": [
+        "What if the reasonable salary were $70,000?",
+        "Why are net earnings only 92.35% of profit?",
+        "What happens above the Social Security wage base?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00499.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how payroll and self-employment taxes enter the choice between an S corporation and a business with no election, for an owner who works in it.\n\nThe idea: an owner who runs a business through a single-member LLC with no election (or as a partner) pays self-employment tax on the whole profit, because all of it is self-employment income. An S corporation splits the profit into two pieces. The owner's salary is wages and bears payroll tax; the rest passes through as the owner's share of corporate income, free of both payroll and self-employment tax.\n\nThe rules:\n\n- Self-employment tax is 15.3% (12.4% Social Security plus 2.9% Medicare) of net earnings from self-employment, which are 92.35% of the profit, up to the wage base.\n- Payroll tax on a salary is 7.65% withheld from the employee plus 7.65% paid by the employer, 15.3% in all, up to the wage base.\n- The S corporation's salary must be reasonable for the owner's work.\n\n| Jordan's business | Base | Tax |\n|---|---:|---:|\n| Single-member LLC, no election | 92.35% × $100,000 = $92,350 | $14,130 |\n| S corporation | $40,000 salary | $6,120 |\n| Difference | | $8,010 |\n\nThe saving comes entirely from the $60,000 of profit above the salary, which the S corporation lets pass through untouched by these taxes. See [Payroll Taxes in the Comparison](/tcp/entity-tax-planning/formation-and-liquidation#payroll-taxes-in-the-comparison).",
+      "followups": [
+        "What makes a salary reasonable for an owner's work?",
+        "Does the 0.9% additional Medicare tax change this?",
+        "Would a general partnership owe self-employment tax too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00499.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net earnings from self-employment.** 92.35% × $100,000 = $92,350.\n2. **Find the self-employment tax.** 15.3% × $92,350 = $14,129.55, or $14,130 rounded.\n3. **Find the S corporation's payroll tax.** 7.65% withheld from Jordan plus 7.65% paid by the corporation: 15.3% × $40,000 = $6,120.\n4. **Confirm the rest is free of both taxes.** The $100,000 - $40,000 = $60,000 left after the salary passes through to Jordan with no payroll or self-employment tax.\n5. **Find the difference.** $14,130 - $6,120 = $8,010.\n\nAnswer: $8,010.\n\nOn the exam, apply the 92.35% to self-employment income only. Wages bear payroll tax on the full salary, with no 92.35% factor.",
+      "followups": [
+        "How much would a $50,000 salary save instead?",
+        "Is the employer's half of payroll tax deductible?",
+        "What if Jordan's LLC had two members?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00499.mcq-explain-choices": 1,
+    "MCQ-TCP-00499.mcq-concept": 1,
+    "MCQ-TCP-00499.mcq-steps": 1
+  }
+}

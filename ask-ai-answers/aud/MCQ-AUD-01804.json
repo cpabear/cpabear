@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01804",
+  "hash": "ace0432729a4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01804.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to include an Other Information section that identifies only the letter to shareholders. The section is required once the auditor has obtained some of the other information by the report date, and it identifies what was obtained by then.\n\n**Omit the section until all of it is obtained.** The trigger is some or all of the other information by the report date, not all of it. Honeycomb had the letter by March 8, Year 2, so the section is required. The section is left out only when none of the other information has been obtained by the report date.\n\n**Include a section identifying the letter only.** This is the answer. The section states that management is responsible for the other information, identifies the other information obtained before the report date, states that the opinion does not cover it and that no opinion or any form of assurance is expressed on it, describes the auditor's responsibility to read and consider it, and states that the auditor must describe any uncorrected material misstatement. Only the letter was obtained before March 8.\n\n**Include a section identifying both documents.** The section identifies the other information obtained before the report date. The selected financial data will not be ready until April, so Honeycomb has not obtained or read them when it dates the report.\n\n**Dual-date the report.** Dual dating is one way to date a report when the financial statements are amended after the report date for a subsequent event: the report gets a second date for that amendment. Reading other information that arrives later does not change the financial statements, so the report keeps its single date.\n\nWhen the selected financial data arrive, Honeycomb reads them and, if it finds a material misstatement that management will not correct, takes appropriate steps, such as communicating with those charged with governance.",
+      "followups": [
+        "What if Honeycomb had obtained none of the other information?",
+        "What does Honeycomb do if the April data are misstated?",
+        "What wording does the section use when nothing is wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01804.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a nonissuer's report includes an Other Information section and what the section identifies.\n\nThe idea: the report tells readers what the auditor did with the other information, and it can speak only to what the auditor had in hand when it dated the report.\n\nThe rule under AU-C 720: when the auditor has obtained some or all of the other information by the report date, the report includes a separate section titled \"Other Information.\" It:\n\n- States that management is responsible for the other information\n- Identifies the other information obtained before the report date\n- States that the opinion does not cover it and that the auditor expresses no opinion or any form of assurance on it\n- Describes the auditor's responsibility to read and consider it\n- States that the auditor must describe any uncorrected material misstatement, and describes one if it exists\n\nIf the auditor has obtained none of the other information by the report date, the section is left out.\n\nApplied to Bear: Honeycomb obtained the final letter to shareholders on March 3, Year 2, before dating its report March 8, Year 2, and found no misstatement. The selected financial data come in April. Because part of the other information was obtained by the report date, the section is included, and it identifies only the letter. Management's written representation covers the data, which Honeycomb reads when they arrive.\n\nSee [Nonissuers](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#nonissuers).",
+      "followups": [
+        "What if the letter contained an uncorrected material misstatement?",
+        "Does an issuer's report need an Other Information section?",
+        "Why is the report date not moved for the April data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01804.mcq-explain-choices": 1,
+    "MCQ-AUD-01804.mcq-concept": 1
+  }
+}

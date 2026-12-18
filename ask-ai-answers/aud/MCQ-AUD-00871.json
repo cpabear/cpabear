@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00871",
+  "hash": "88c3b4d47f3a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00871.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to investigate the increase and perform further procedures as needed. An unexplained fluctuation in the final analytical review sends the auditor back to work before it forms an opinion.\n\n**Conclude that the statements are fairly presented, since the tests found no errors.** Clean results from earlier tests do not explain the new finding. A gross margin that moves eight points, from 31% to 39%, with no change in prices or product mix suggests the earlier procedures may have missed something.\n\n**Express a qualified opinion, because the change is unexplained.** An unexplained fluctuation is a reason to gather more evidence, not a misstatement in itself. The opinion is modified only if the auditor concludes that the statements are materially misstated or it cannot obtain sufficient appropriate evidence.\n\n**Investigate the increase and perform further procedures as needed.** This is the answer. Analytical procedures near the end of the audit test whether the statements are consistent with the auditor's understanding of the entity, and here they are not. The auditor inquires of management, obtains evidence about the response, performs other procedures as necessary, and may need to revise its risk assessment.\n\n**Accept management's written representation that the margin is accurate.** Written representations support other evidence but cannot replace it, least of all for a change that the evidence does not explain.\n\nThe earlier clean tests of inventory and cost of sales are the tempting fact. They tell the auditor what those tests found, not why the margin rose.",
+      "followups": [
+        "What if management's explanation can't be corroborated?",
+        "Could the unexplained change lead to a revised risk assessment?",
+        "When would the auditor modify the opinion after investigating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00871.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the overall analytical review near the end of the audit.\n\nBefore forming its opinion, the auditor performs analytical procedures to confirm that the statements are consistent with its understanding of the entity. It is a final reasonableness check: do the numbers, taken as a whole, make sense given what the auditor knows about the business? The chapter's rule is short: a fluctuation no one can explain at this stage sends the auditor back to work.\n\nThe work follows a sequence:\n\n1. Inquire of management about the difference.\n2. Obtain evidence that corroborates management's response.\n3. Perform other procedures as necessary, and revise the risk assessment if needed.\n\nOnly then does the auditor decide whether the evidence supports its opinion.\n\nCub's gross margin rose from 31% to 39%, eight percentage points, although its prices and product mix did not change. That does not fit the auditor's understanding of Cub, and no one on the team can explain it. The earlier substantive tests of inventory and cost of sales found nothing, but that does not explain the margin; if anything, it suggests those tests may have missed something. So the auditor investigates the increase and performs further procedures as needed, rather than concluding, qualifying, or leaning on a representation. See [Factors the Auditor Considers in Forming the Opinion](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#factors-the-auditor-considers-in-forming-the-opinion).",
+      "followups": [
+        "What other factors does the auditor weigh before the opinion?",
+        "Is management's explanation enough without corroboration?",
+        "What does \"consistent with the auditor's understanding\" mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00871.mcq-explain-choices": 1,
+    "MCQ-AUD-00871.mcq-concept": 1,
+    "MCQ-AUD-00871.mcq-remember": 1
+  }
+}

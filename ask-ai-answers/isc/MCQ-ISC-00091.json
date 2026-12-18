@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00091",
+  "hash": "d4960aff12fb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00091.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the acceptance was signed by IT rather than by payroll users. Acceptance testing asks whether the change meets the business's needs, so the users or the business owner must perform it and approve it. Polar's policy requires user acceptance, and no payroll user took part.\n\n**The acceptance tests were run in staging rather than in production.** Staging is the right place for acceptance tests. It mirrors production without putting live payroll data at risk, and a change should not reach production until it has been accepted.\n\n**The system tests were finished before the acceptance tests began.** That is the normal order. Testing widens from unit to integration to system to acceptance, and acceptance is usually the last step before deployment.\n\n**The developer wrote and ran the unit tests on the change.** Unit testing is the developer's job. The independence that matters comes at the later levels, above all at acceptance, and Polar's QA team handled integration and system testing.\n\n**The acceptance was signed by IT rather than by payroll users.** This is the answer. Only the people who asked for the change can say whether the new overtime calculation does what payroll needs. An IT project manager who runs the acceptance tests and signs off is grading IT's own work. The payroll department never confirmed that the change meets its acceptance criteria, so the policy's requirement was not met, whatever the reason for the shortcut.\n\nYear-end pressure explains why it happened, but it does not make IT's sign-off a substitute for the users'.",
+      "followups": [
+        "What should Polar have done with payroll staff busy?",
+        "When should acceptance criteria be written?",
+        "What evidence of acceptance should the ticket hold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00091.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who owns each level of testing, and why the owner matters most at acceptance.\n\nThe idea in plain English: each test answers a different question, so each belongs to the people who can answer it. Developers know whether their code works; QA knows whether the pieces work together and meet the specifications; only the business knows whether the change does what it needs.\n\n| Level | Natural owner |\n|---|---|\n| Unit testing | Developers |\n| Integration and system testing | QA or test team |\n| Acceptance testing (UAT) | Users or the business owner |\n\nThe rule: user acceptance testing is measured against acceptance criteria agreed with the business owner when the change is requested. When the tests pass, the business owner signs off that the criteria were met, and the sign-off and test results are kept with the ticket. An IT employee who signs off on acceptance is grading IT's own work.\n\nApplied to Polar, everything about the overtime change was in order except the last step. The developer ran unit tests, QA ran integration and system tests in staging, and acceptance came last, in staging. But the IT project manager ran the acceptance tests and signed the acceptance because payroll staff were busy. No payroll user confirmed that the new overtime calculation meets payroll's criteria, so the policy's requirement of user acceptance was not met. The weakness is the IT sign-off. See [Acceptance Criteria and User Sign-Off](/isc/information-systems/change-management#acceptance-criteria-and-user-sign-off).",
+      "followups": [
+        "Why must acceptance criteria be set before the change is built?",
+        "Who is the business owner for a payroll change?",
+        "How would an auditor test the acceptance criteria policy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00091.mcq-explain-choices": 1,
+    "MCQ-ISC-00091.mcq-concept": 1,
+    "MCQ-ISC-00091.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01047",
+  "hash": "9e419ecd7668",
+  "answers": [
+    {
+      "id": "MCQ-REG-01047.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,000. Gain equal to depreciation claimed after May 6, 1997, cannot be excluded, but renting out a former home after moving out, within the 5 years before the sale, is not nonqualified use.\n\n**$0.** This excludes the whole $214,000 gain because it is under the $250,000 limit. The exclusion never covers gain equal to depreciation claimed after May 6, 1997, so the $14,000 of depreciation Elle took while renting the house is taxed.\n\n**$14,000.** This is the answer. Elle meets the ownership and use tests: she owned the house 8 years and lived in it from 2022 through 2024, 3 of the 5 years before the sale. The rental period came after she moved out and within the 5 years before the sale, so it is not nonqualified use. Only the $14,000 equal to the depreciation is taxed, as unrecaptured §1250 gain at up to 25%. The other $200,000 is excluded.\n\n**$64,000.** This treats the 2 rental years as nonqualified use: $14,000 + ($200,000 × 2/8) = $14,000 + $50,000 = $64,000. Nonqualified use covers periods such as years as a vacation home or rental before the owner moves in. Time after the owner moves out does not count if it falls within the 5 years before the sale.\n\n**$214,000.** This denies the exclusion because the house was a rental, not Elle's residence, when she sold it. The use test looks back over the 5 years before the sale, and Elle lived there for 3 of them, so the exclusion is available.",
+      "followups": [
+        "What if Elle had rented the house before moving in?",
+        "What if she had rented it out for four years instead?",
+        "How is the $14,000 of depreciation gain taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01047.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two limits on the home sale exclusion: depreciation and nonqualified use. The idea is that the exclusion is for gain from living in a home, so gain tied to other uses, such as renting it out, can stay taxable.\n\nThe rules:\n\n- **Depreciation.** Gain equal to any depreciation claimed after May 6, 1997, cannot be excluded. It is taxed as unrecaptured §1250 gain at up to 25%.\n- **Nonqualified use.** Gain is also taxed in proportion to periods after 2008 when neither spouse used the home as a principal residence, such as rental years before the owners moved in. But time after the owner moves out does not count if it falls within the 5 years before the sale.\n\nElle lived in the house from 2019 through 2024, so she used it as her principal residence for 3 of the 5 years before the December 31, 2026, sale and meets both tests. Her 2 rental years came after she moved out and fall within those 5 years, so they are not nonqualified use, and no gain is allocated to them. The only taxable gain is the $14,000 equal to her depreciation. The other $200,000 is within her $250,000 exclusion.\n\nSee [Depreciation and Nonqualified Use](/reg/property-transactions/gains-and-losses#depreciation-and-nonqualified-use).",
+      "followups": [
+        "How is gain allocated to a vacation home period?",
+        "Does a home office inside the house split the gain?",
+        "Do temporary absences for work count as nonqualified use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01047.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the ownership and use tests.** The 5 years before the December 31, 2026, sale reach back to the end of 2021. Elle owned the house throughout and lived in it in 2022, 2023, and 2024, 3 years. Both tests are met.\n2. **Check for nonqualified use.** The rental in 2025 and 2026 came after she moved out and within the 5-year window, so it does not count.\n3. **Carve out the depreciation.** Gain equal to the $14,000 of depreciation cannot be excluded.\n4. **Exclude the rest.** $214,000 - $14,000 = $200,000, within the $250,000 limit.\n5. **Recognized gain.** $14,000.\n\nThe answer is $14,000. On the exam, ask whether rental time came before the owner moved in or after the owner moved out.",
+      "followups": [
+        "What rate applies to the $14,000 of gain?",
+        "What if Elle had rented the house in 2019 and 2020?",
+        "What if her gain had been $300,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01047.mcq-explain-choices": 1,
+    "MCQ-REG-01047.mcq-concept": 1,
+    "MCQ-REG-01047.mcq-steps": 1
+  }
+}

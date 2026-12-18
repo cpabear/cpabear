@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00514",
+  "hash": "b149605f75c1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00514.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is inappropriate, since the absence of misstatements is not evidence of effective controls. Substantive results bear on controls in one direction only: a misstatement can show that a control failed, but finding none does not show that it worked.\n\n**Appropriate, since effective controls are the usual reason for clean results.** Clean results can have other causes. No errors may have happened to occur, errors may have been caught outside the control, or the testing may have covered only part of the population. Clean amounts are consistent with effective controls, but they are just as consistent with weak controls and a quiet year.\n\n**Appropriate, since tests of details give stronger evidence than tests of controls.** Tests of details give strong evidence about amounts, not about whether controls operated. The two kinds of tests answer different questions, so one cannot be \"stronger\" evidence for the other's question.\n\n**Inappropriate, since substantive procedures cannot be performed without first testing controls.** This reaches the right verdict for the wrong reason. A substantive approach without tests of controls is acceptable; control risk is then assessed at the maximum, and substantive procedures carry the full load, as Panda's auditor chose.\n\n**Inappropriate, since the absence of misstatements is not evidence of effective controls.** This is the answer. Evidence that a control works comes only from testing the control. Panda's auditor chose not to test inventory controls, so it can draw no conclusion about them, and control risk for inventory stays at the maximum.",
+      "followups": [
+        "What would the auditor need to conclude the controls work?",
+        "What if the tests had found a misstatement instead?",
+        "When can substantive results say something about controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00514.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one-way link between substantive results and the auditor's view of controls.\n\nSubstantive procedures test amounts. Their results can still bear on internal control, but only in one direction:\n\n| Substantive result | What it says about the related control |\n|---|---|\n| A misstatement the control should have prevented or detected | Evidence that the control is not operating effectively |\n| No misstatements found | Nothing: not evidence that the control is effective |\n\nThe second row is the one this question tests. Amounts can be right for reasons that have nothing to do with the control: no errors happened to occur, someone caught them outside the control, or the testing covered only part of the population. Evidence that a control works comes only from testing the control.\n\nThe chapter's Polar example makes the same point: the auditor's tests of details of payroll found no misstatements, but it had not tested payroll controls, so it drew no conclusion about them.\n\nPanda's auditor took a substantive approach to inventory, which is acceptable, and its extensive tests of details found no misstatements. That supports the inventory amounts. It says nothing about Panda's inventory controls, which were never tested, so control risk for inventory stays at the maximum and the staff accountant's conclusion is inappropriate. See [What Substantive Results Say About Controls](/aud/audit-evidence-and-procedures/substantive-procedures#what-substantive-results-say-about-controls).",
+      "followups": [
+        "Why can misstatements count against controls but not for them?",
+        "Does the clean result support the inventory balance itself?",
+        "What does control risk at the maximum mean for inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00514.mcq-explain-choices": 1,
+    "MCQ-AUD-00514.mcq-concept": 1,
+    "MCQ-AUD-00514.mcq-remember": 1
+  }
+}

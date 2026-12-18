@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00856",
+  "hash": "bc6f8d678bce",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00856.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"2; 5.\" A differential restore needs the full backup and the latest differential; an incremental restore needs the full backup and every incremental since, in order.\n\n**1; 4.** This counts only the partial backups and forgets the full backup underneath them. Differential and incremental backups hold only changes, so without Saturday's full backup, all the data that did not change during the week would be missing. Both counts are one short.\n\n**2; 2.** The differential count is right, but this treats incrementals as if they worked like differentials. An incremental copies only the changes since the last backup of any type, so Wednesday's incremental holds only Wednesday's changes. Sunday's, Monday's, and Tuesday's are needed too.\n\n**2; 5.** Differential: Saturday's full backup plus Wednesday night's differential, which holds every change since Saturday, for 2 sets. Incremental: Saturday's full backup plus the Sunday, Monday, Tuesday, and Wednesday incrementals, applied in order, for 5 sets.\n\n**5; 2.** This reverses the two schemes. The differential scheme is the one that needs only the latest partial backup, because each differential holds everything changed since the last full backup.\n\n| Scheme | Sets to restore | Which ones |\n|---|---|---|\n| Differential | 2 | Saturday's full, Wednesday's differential |\n| Incremental | 5 | Saturday's full, then Sunday through Wednesday incrementals |\n\nThis is the trade-off between the two: incrementals are the quickest to take and use the least storage but are the slowest to restore, while differentials grow each day but restore in two steps. The 300 GB size of the database does not change either count.",
+      "followups": [
+        "Which scheme uses more storage by Wednesday night?",
+        "Why do differential backups grow each day?",
+        "What if the full backup ran Wednesday night instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00856.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Full, incremental, and differential backups differ in what each partial backup copies, and that decides how many backup sets a restore needs.\n\nThe rule, from the chapter:\n\n- A **full** backup copies all data. It takes longest and uses the most storage, but a restore needs only that one set.\n- An **incremental** backup copies the data changed since the **last backup of any type**. It is the quickest and smallest, but a restore needs the last full backup and then every incremental since, in order.\n- A **differential** backup copies the data changed since the **last full backup**. It grows each day until the next full backup, and a restore needs only the last full backup and the latest differential.\n\nApplied to Panda: the full backup runs Saturday night, and partial backups run Sunday, Monday, Tuesday, and Wednesday nights before the Thursday morning failure. If the partials are differential, Wednesday's holds every change since Saturday, so Panda restores 2 sets: the full backup and Wednesday's differential. If they are incremental, each holds only one day's changes, so Panda restores 5 sets: the full backup and all four incrementals, in order. Either way, the partial backups cannot stand alone, because they hold only changes.\n\nSee [Data Backup Types](/isc/information-systems/availability#data-backup-types).",
+      "followups": [
+        "Which backup type is fastest to take each night?",
+        "Which scheme gives the shortest restore time?",
+        "Does a slower restore matter for the recovery time objective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00856.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the backups before the failure.** Saturday night: full. Sunday, Monday, Tuesday, and Wednesday nights: partial, 4 in all.\n2. **Count the differential restore.** Each differential holds every change since the last full backup, so only the latest is needed: Saturday's full + Wednesday's differential = 2 sets.\n3. **Count the incremental restore.** Each incremental holds only the changes since the previous backup, so all are needed, in order: Saturday's full + 4 incrementals = 5 sets.\n4. **Ignore the size.** The 300 GB size of the database does not change either count.\n\nThe answer is 2; 5. On the exam, count the partial backups between the last full backup and the failure, and remember that the full backup always comes first.",
+      "followups": [
+        "In what order are incrementals applied during a restore?",
+        "What if the failure happened Sunday morning instead?",
+        "Which scheme makes the nightly backup quickest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00856.mcq-explain-choices": 1,
+    "MCQ-ISC-00856.mcq-concept": 1,
+    "MCQ-ISC-00856.mcq-steps": 1
+  }
+}

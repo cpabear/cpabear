@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00286",
+  "hash": "0f434449605e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00286.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 16.50%. The equipment adds $240,000 of EBIT and the debt costs $2,000,000 × 8% = $160,000 of interest, so net income rises by ($240,000 - $160,000) × (1 - 25%) = $60,000, to $660,000, and $660,000 ÷ $4,000,000 = 16.5%.\n\n**11.00%.** This divides net income of $660,000 by total capital of $6,000,000, debt included. Return on equity measures income against the owners' investment only, which stays at $4,000,000 because borrowing does not change equity.\n\n**16.50%.** This is the answer.\n\n**17.00%.** This adds the $80,000 of added pretax income without taxing it: ($600,000 + $80,000) ÷ $4,000,000 = 17.0%. At a 25% tax rate, net income rises by only $60,000.\n\n**19.50%.** This adds the new earnings after tax, $240,000 × 75% = $180,000, but leaves out the interest on the new debt: ($600,000 + $180,000) ÷ $4,000,000 = 19.5%. The $160,000 of interest is the cost of the money that bought the equipment.\n\nROE rises from $600,000 ÷ $4,000,000 = 15% to 16.5% because the new assets earn 9% after tax ($180,000 ÷ $2,000,000), more than the 6% after-tax cost of the debt (8% × 0.75).",
+      "followups": [
+        "What if the equipment added only $160,000 of EBIT?",
+        "How would issuing stock instead affect ROE?",
+        "What happens to Grizzly's debt-to-equity ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00286.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how debt financing affects return on equity.\n\nWhen a company borrows to buy assets, the owners keep whatever the assets earn beyond the cost of the debt. If the assets earn more after tax than the debt costs after tax, the surplus goes to the shareholders without any new equity, so ROE rises. If they earn less, ROE falls. That is financial leverage working on returns.\n\nThe rule: more debt increases ROE if the after-tax return on the new assets exceeds the after-tax cost of debt.\n\n| Measure | Grizzly |\n|---|---|\n| After-tax return on the new assets | $240,000 × 75% ÷ $2,000,000 = 9% |\n| After-tax cost of debt | 8% × (1 - 25%) = 6% |\n| Added net income | ($240,000 - $160,000) × 75% = $60,000 |\n| ROE before | $600,000 ÷ $4,000,000 = 15.0% |\n| ROE after | $660,000 ÷ $4,000,000 = 16.5% |\n\nThe 9% beats the 6%, so ROE rises to 16.5%. The price is more risk: debt-to-equity goes from 0 to $2,000,000 ÷ $4,000,000 = 0.5, Grizzly now has interest to cover, and its net income swings more with operating income. See [Effects on the Financial Statements](/bar/business-analysis-prospective/capital-structure#effects-on-the-financial-statements).",
+      "followups": [
+        "Could borrowing ever lower ROE?",
+        "What is Grizzly's times interest earned after the loan?",
+        "How does the interest tax shield show up here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00286.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the new interest.** $2,000,000 × 8% = $160,000.\n2. **Compute the added pretax income.** $240,000 of new EBIT - $160,000 of interest = $80,000.\n3. **Tax it.** $80,000 × (1 - 25%) = $60,000.\n4. **Find the new net income.** $600,000 + $60,000 = $660,000.\n5. **Divide by equity.** Borrowing does not change equity, so it stays $4,000,000: $660,000 ÷ $4,000,000 = 16.5%.\n\nThe answer is 16.50%.\n\nOn the exam, take the added EBIT, subtract the added interest, then tax the difference. Skipping either step gives one of the wrong choices.",
+      "followups": [
+        "What was Grizzly's ROE before the expansion?",
+        "What if the loan carried 10% interest?",
+        "Why does equity stay at $4,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00286.mcq-explain-choices": 1,
+    "MCQ-BAR-00286.mcq-concept": 1,
+    "MCQ-BAR-00286.mcq-steps": 1
+  }
+}

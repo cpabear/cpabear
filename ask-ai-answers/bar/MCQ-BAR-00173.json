@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00173",
+  "hash": "2e242c1c4ccf",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00173.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,800 unfavorable. The production manager controls how much wire is used, not what the supplier charges, so the variance to answer for is the materials quantity variance, priced at the standard price.\n\n**$4,800 unfavorable.** This is the answer: (11,600 - 11,000) × $8.00 = 600 extra pounds × $8.00. Pricing the extra pounds at standard keeps the supplier's increase out of the production manager's results.\n\n**$5,100 unfavorable.** This prices the 600 extra pounds at the new $8.50 price. The extra $0.50 a pound is a price effect, which belongs in the price variance, not the quantity variance.\n\n**$6,000 unfavorable.** This is the materials price variance at purchase, 12,000 × ($8.50 - $8.00). It reflects the supplier's increase and belongs to purchasing, or, if the increase is market-wide and lasting, to the standard itself, which should be updated.\n\n**$10,800 unfavorable.** This adds the price and quantity variances, $6,000 + $4,800. The production manager answers for usage, not for the supplier's price, so only the $4,800 belongs to production.\n\nKodiak records the price variance at purchase, which is why it is based on the 12,000 pounds bought rather than the 11,600 used. That choice affects only the price variance; the quantity variance is the same either way.",
+      "followups": [
+        "What would the price variance be if recorded at use?",
+        "Who answers if the supplier's increase is market-wide?",
+        "What could cause the 600 extra pounds of usage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00173.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the materials variances divide responsibility between purchasing and production.\n\nEach variance changes one thing and holds the other at standard. The price variance measures what the company paid against the standard price, and purchasing usually answers for it. The quantity variance measures how much material the output used against the standard quantity allowed, priced at the standard price, and production answers for it. Pricing usage at standard is what keeps the two apart: a supplier's price increase cannot leak into production's results.\n\n| Variance | Computation | Amount | Answers to |\n|---|---|---:|---|\n| Price, at purchase | 12,000 × ($8.50 - $8.00) | $6,000 U | Purchasing, or the standard if the increase lasts |\n| Quantity | (11,600 - 11,000) × $8.00 | $4,800 U | Production |\n\nThe price variance is measured at purchase, when the higher price was paid, so it uses the 12,000 pounds bought. The quantity variance uses only the pounds used. If the supplier's increase is market-wide and lasting, the right response is to update the standard, not to blame anyone. The production manager answers for the 600 extra pounds: $4,800 unfavorable. See [Case 1: A Supplier Raises Its Price](/bar/business-analysis-historical/mix-yield-and-sales-variances#case-1-a-supplier-raises-its-price).",
+      "followups": [
+        "Why record the price variance at purchase rather than use?",
+        "When should Kodiak update its standard price?",
+        "Who answers for extra usage caused by poor materials?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00173.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify what production controls.** Usage, not price, so the variance is the materials quantity variance.\n2. **Find the extra quantity.** 11,600 pounds used - 11,000 pounds allowed = 600 pounds.\n3. **Price it at standard.** 600 × $8.00 = $4,800. More wire than allowed, so unfavorable.\n4. **Set aside the price variance.** 12,000 × ($8.50 - $8.00) = $6,000 U belongs to purchasing, not production.\n\nThe answer is $4,800 unfavorable.\n\nOn the exam, the price variance uses the pounds purchased (when it is recorded at purchase), and the quantity variance uses the pounds used. Mixing those up, or pricing the quantity variance at the actual price ($5,100), is the usual trap.",
+      "followups": [
+        "What is the total of the two materials variances?",
+        "Why are the 400 unused pounds left out of quantity?",
+        "What if the standard quantity allowed were 11,800 pounds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00173.mcq-explain-choices": 1,
+    "MCQ-BAR-00173.mcq-concept": 1,
+    "MCQ-BAR-00173.mcq-steps": 1
+  }
+}

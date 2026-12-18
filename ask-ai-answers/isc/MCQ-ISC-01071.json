@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01071",
+  "hash": "4febac6c7cf4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01071.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 78.3%. A training system's completion rate covers only the people enrolled in it, so the CPA measures completion against everyone the policy requires to be trained.\n\n**75.5%.** This builds the population from the training system's 470 enrolled users and adds the 30 employees who were never enrolled and the 60 contractors: 470 + 30 + 60 = 560, and 423 ÷ 560 = 75.5%. The mistake is keeping the 20 enrolled users who left Grizzly. People who have left are no longer required to be trained, so they drop out of the count.\n\n**78.3%.** This is the answer. The policy covers HR's 480 active employees and procurement's 60 contractors, or 540 people. None of the 20 who left completed the course, so all 423 completions belong to current employees: 423 ÷ 540 = 78.3%.\n\n**88.1%.** This uses HR's roster alone: 423 ÷ 480 = 88.1%. It drops the departed users correctly but forgets the 60 contractors, whom the policy also covers and none of whom was enrolled.\n\n**90.0%.** This is the system's own figure, 423 ÷ 470. It is wrong twice: it counts the 20 users who left, and it misses the 30 employees and 60 contractors who were never enrolled.\n\n| Population | Count |\n|---|---|\n| HR's active employees | 480 |\n| Contractors covered by the policy | 60 |\n| Required to be trained | 540 |\n| Completed | 423 |\n| Did not complete | 117 |",
+      "followups": [
+        "Why not simply trust the training system's report?",
+        "What if some of the 20 who left had completed?",
+        "Who keeps the list of contractors the policy covers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01071.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why a CPA tests the population before relying on a completion rate.\n\nThe idea: a training system can report only on the people enrolled in it. A new hire whom HR never enrolled, or a contractor brought in by a department manager, is not late on the report; he or she is not on it at all. Meanwhile, people who have left may still be enrolled. So a system's rate can look high while many people the policy covers were never trained.\n\nThe rule: obtain an independent list of everyone the policy requires to be trained, usually HR's roster of active employees plus the list of contractors kept by procurement or vendor management, and compare it name by name with the system's enrollment. Anyone required but not enrolled has not completed the training, and anyone enrolled who has left drops out of the count. The completion rate is the number who completed divided by the number required, not by the number enrolled.\n\nApplied to Grizzly: the required population is 480 employees + 60 contractors = 540. The 20 enrolled users who left drop out, and since none of them completed, all 423 completions count. Completion is 423 ÷ 540 = 78.3%, well below the 90% the system reports, with 30 employees and every contractor never enrolled.\n\nSee [Testing Completion Against the HR Roster](/isc/security/security-testing#testing-completion-against-the-hr-roster).",
+      "followups": [
+        "What should Grizzly change so contractors get enrolled?",
+        "How would the 60 unenrolled contractors be classified in SOC 2?",
+        "Does this kind of population test apply to access reviews?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01071.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify who the policy covers.** All employees and contractors: HR's 480 active employees and procurement's 60 contractors.\n2. **Compute the required population.** 480 + 60 = 540 people.\n3. **Remove people who are not required.** The 20 enrolled users who left Grizzly are not on HR's roster, so they drop out. None of them completed the course, so no completions drop out with them.\n4. **Count completions among the required.** All 423 completions belong to current employees.\n5. **Compute the rate.** 423 ÷ 540 = 0.7833, or 78.3%.\n6. **Check the gap.** 540 - 423 = 117 did not complete: 450 - 423 = 27 enrolled employees who did not finish, 480 - 450 = 30 employees never enrolled, and 60 contractors. 27 + 30 + 60 = 117.\n\nThe answer is 78.3%. On the exam, build the denominator from the independent lists, never from the training system's enrollment.",
+      "followups": [
+        "What if 5 of the 20 who left had completed?",
+        "Why does the enrolled count overstate the program's reach?",
+        "How would the rate change if contractors were enrolled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01071.mcq-explain-choices": 1,
+    "MCQ-ISC-01071.mcq-concept": 1,
+    "MCQ-ISC-01071.mcq-steps": 1
+  }
+}

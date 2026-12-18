@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01670",
+  "hash": "ac16043d6cdc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01670.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000,000; $5,000,000. Property taxes are revenue of the year for which they are levied in both the general fund and the government-wide statements, so the $600,000 paid early for Year 3 is Year 3 revenue in both.\n\n**$5,000,000; $5,000,000.** This is the answer. The Year 2 levy is all Year 2 revenue. The government-wide statements recognize the whole collectible levy, and the general fund recognizes all of it too, because $4,700,000 was collected during Year 2 and the other $300,000 in January, within 60 days. The $600,000 paid for the Year 3 levy is a deferred inflow of resources in both.\n\n**$5,000,000; $5,600,000.** This treats the early payments as revenue on the full accrual basis because the cash has been received. Full accrual does not change the time requirement: property taxes are revenue of the period for which they are levied, so the government-wide statements also report the $600,000 as a deferred inflow.\n\n**$5,600,000; $5,000,000.** This treats the early payments as general fund revenue because the cash is in hand and clearly available. Availability is only part of the test. The taxes were levied for Year 3, so they cannot be Year 2 revenue in the fund either.\n\n**$5,600,000; $5,600,000.** This recognizes the Year 3 taxes when they are received in both sets of statements. Neither reports property taxes as revenue before the year for which they are levied.\n\nThe early payments are not a liability either. The city will not have to give the money back; it holds resources that belong to a later period, which is exactly what a deferred inflow of resources reports.",
+      "followups": [
+        "What entry records the $600,000 when it is received?",
+        "How does a grant advance differ from these early payments?",
+        "When does the $600,000 become revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01670.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the time requirement for property taxes and how early payments are reported.\n\nThe idea: some taxpayers pay next year's property taxes before this year ends. The city has the cash, but the taxes were levied to pay for next year's services, so they belong to next year.\n\nThe rule: property taxes are revenue of the period for which they are levied, and early payment does not change that. Cash received before the levy year is not a liability, because the city will not have to give it back. It is a deferred inflow of resources until the levy year begins, in the general fund and in the government-wide statements alike. Compare a reimbursement grant paid in advance, before the government has incurred the costs: that money is not yet the government's to keep, so it is a liability (unearned revenue).\n\nApplied to Bear City:\n\n- Year 2 levy, $5,000,000: all of it was collected during Year 2 or within 60 days after, so it is Year 2 revenue in the general fund. The government-wide statements recognize the collectible levy, also $5,000,000.\n- Year 3 levy paid early, $600,000: a deferred inflow of resources at December 31, Year 2, in both sets of statements, and Year 3 revenue.\n\nWhen the early payments come in, the general fund records:\n\n```journal\nDr. Cash[a] 600,000\nCr. Deferred Inflows: Property Taxes Levied for Year 3[di] 600,000\n```\n\nThe chapter covers this in [Property Taxes Collected in Advance](/bar/governmental-financial-statements/governmental-funds-financial-statements#property-taxes-collected-in-advance).",
+      "followups": [
+        "Can a fund report two kinds of property tax deferred inflows?",
+        "Why is a grant advance a liability instead?",
+        "What if the Year 2 levy were collected in May, Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01670.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the cash by levy year.** The $4,700,000 and $300,000 relate to the Year 2 levy; the $600,000 relates to the Year 3 levy.\n2. **Apply the time requirement.** Property taxes are revenue of the year for which they are levied, so the $600,000 is not Year 2 revenue in either set of statements. It is a deferred inflow of resources.\n3. **General fund, Year 2 levy.** Collected during Year 2 or within 60 days: $4,700,000 + $300,000 = $5,000,000.\n4. **Government-wide, Year 2 levy.** The whole collectible levy: $5,000,000.\n5. **Pair the answers.** General fund $5,000,000; government-wide $5,000,000.\n\nOn the exam, ask \"levied for which year?\" before you ask whether the cash is available.",
+      "followups": [
+        "What if $200,000 of the Year 2 levy came in April, Year 3?",
+        "Where does the $600,000 appear on the Year 2 balance sheet?",
+        "What is the Year 3 entry for the early payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01670.mcq-explain-choices": 1,
+    "MCQ-BAR-01670.mcq-concept": 1,
+    "MCQ-BAR-01670.mcq-steps": 1
+  }
+}

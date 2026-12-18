@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00671",
+  "hash": "ac5587219b9a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00671.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000; $400,000. The $80,000 the qualified intermediary paid Ursa is cash boot, so that much of the $500,000 realized gain is recognized, and the gain recognized is added back in the basis formula.\n\n**$0; $320,000.** This treats the $80,000 as a tax-free return of basis: $400,000 - $80,000. Cash Ursa receives is boot, which triggers gain up to the realized gain.\n\n**$0; $400,000.** This leaves the cash out of the exchange because the QI, not the buyer, paid it. Cash a QI passes on to the taxpayer is boot received. The basis happens to come out right, because the boot received and the gain recognized offset each other, but the gain is not $0.\n\n**$80,000; $320,000.** This subtracts the boot from basis but leaves out the gain it triggered. Gain recognized is added to basis.\n\n**$80,000; $400,000.** This is the answer. Ursa's realized gain is $820,000 + $80,000 - $400,000 = $500,000, and it recognizes the lesser of the $80,000 of cash boot or that gain. Its basis is $400,000 - $80,000 + $0 + $80,000 = $400,000, which is the building's $820,000 FMV less the $420,000 deferred gain.\n\nBoth deadlines were met: June 1 is within 45 days after the May 1 transfer, and September 15 is within 180 days.",
+      "followups": [
+        "How could Ursa have avoided the $80,000 of gain?",
+        "When did Ursa's 180-day exchange period end?",
+        "What if Ursa had identified the building on day 50?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00671.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests cash boot in a deferred exchange.\n\nIn a deferred exchange, the qualified intermediary holds all of the proceeds from the relinquished property. Whatever it does not spend on the replacement eventually comes to the taxpayer as cash, and that cash is boot just as if the buyer had handed it over directly. In effect, Ursa traded down: it gave up a $900,000 building and took back an $820,000 one plus $80,000 of cash.\n\nCompare the chapter's own Ursa Security example, where Ursa traded up:\n\n| | Chapter's example | This question |\n|---|---|---|\n| Proceeds held by the QI | $900,000 | $900,000 |\n| Replacement cost | $950,000 | $820,000 |\n| Cash | Ursa pays $50,000 (boot given) | Ursa receives $80,000 (boot received) |\n| Recognized gain | $0 | $80,000 |\n| Basis of replacement | $550,000 | $400,000 |\n\nGain is recognized to the extent of net boot received, so Ursa recognizes $80,000 of its $500,000 realized gain and defers $420,000. Its basis, $400,000 - $80,000 + $80,000 = $400,000, is the $820,000 FMV less that deferred gain. See [Deferred (Starker) Exchanges](/tcp/property-transactions/nontaxable-disposition-of-assets#deferred-starker-exchanges).",
+      "followups": [
+        "Why must the QI hold all of the proceeds?",
+        "What if the proceeds had gone into Ursa's own account?",
+        "Could Ursa have identified a backup property too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00671.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the deadlines.** May 1 + 45 days = June 15, and Ursa identified the building on June 1. May 1 + 180 days = October 28, and the QI bought it on September 15. The exchange is valid.\n2. **Find the amount realized.** $820,000 building + $80,000 cash = $900,000.\n3. **Find the realized gain.** $900,000 - $400,000 = $500,000.\n4. **Find the boot.** The $80,000 of cash the QI paid Ursa.\n5. **Find the recognized gain.** The lesser of $80,000 or $500,000 = $80,000.\n6. **Find the basis.** $400,000 - $80,000 + $0 + $80,000 = $400,000. Check: $820,000 - $420,000 deferred gain = $400,000.\n\nAnswer: $80,000; $400,000.\n\nIn a deferred exchange, compare the replacement's price with the proceeds the QI holds. Any shortfall comes back to the taxpayer as boot.",
+      "followups": [
+        "What if the replacement had cost $950,000?",
+        "What if Ursa paid $10,000 of exchange expenses too?",
+        "Does the old building's holding period tack on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00671.mcq-explain-choices": 1,
+    "MCQ-TCP-00671.mcq-concept": 1,
+    "MCQ-TCP-00671.mcq-steps": 1
+  }
+}

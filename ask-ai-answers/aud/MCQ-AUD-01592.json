@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01592",
+  "hash": "6f4b137ff743",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01592.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. Kiting overstates cash when a transfer's receipt is recorded before year-end and its disbursement after, so the same cash is counted in both accounts. Only Transfer 2 fits that pattern.\n\n**$0.** This assumes transfers between Polar's own accounts can never change total cash. They cannot when both sides are recorded in the same period, but Transfer 2's deposit was recorded on December 31 and its check not until January 2. At year-end, the books show the $45,000 in Bank B and still in Bank A.\n\n**$45,000.** Transfer 2 has a December receipt and a January disbursement, so year-end cash per books includes the $45,000 twice. The correction removes it.\n\n**$75,000.** This adds Transfer 3's $30,000 because its disbursement was recorded in January. But its receipt was recorded in January too, so both sides fall after year-end and December 31 cash is unaffected.\n\n**$115,000.** This adds Transfer 1's $70,000 because its check had not cleared Bank A by year-end. Clearing dates are not the test. Both sides of Transfer 1 were recorded in the books on December 30, so the books count it once, and the uncleared check is an ordinary outstanding check on the Bank A reconciliation.\n\n| Transfer | Receipt in books | Disbursement in books | Effect on year-end cash |\n|---|---|---|---|\n| 1 | Dec. 30 | Dec. 30 | None |\n| 2 | Dec. 31 | Jan. 2 | Overstated by $45,000 |\n| 3 | Jan. 4 | Jan. 4 | None |",
+      "followups": [
+        "What if the disbursement came in December, the receipt in January?",
+        "How can kiting conceal a shortage in one account?",
+        "Why compare book dates rather than bank clearing dates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01592.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how kiting works and how the bank transfer schedule exposes it.\n\nThe idea: kiting exploits the float, the days between depositing a check in one bank and that check clearing the bank it was drawn on. If a transfer's deposit is recorded before year-end but the matching check is not recorded until after, the same cash sits in both accounts on the balance sheet.\n\nThe rule: the auditor prepares a bank transfer schedule listing every transfer between the client's accounts in the days around year-end, with the dates each side was recorded in the books and cleared each bank. The warning sign is a receipt recorded in the books before year-end with its disbursement recorded after. Bank clearing dates explain normal reconciling items; book dates decide whether cash is counted twice. The opposite pattern, a December disbursement with a January receipt, understates cash and is a cutoff error rather than kiting.\n\nApplied to Polar: Transfer 1 was recorded on both sides in December and Transfer 3 on both sides in January, so neither affects year-end cash. Transfer 2's receipt was recorded December 31 and its disbursement January 2, so $45,000 is counted twice and cash per books is overstated by that amount.\n\nSee [Kiting](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#kiting).",
+      "followups": [
+        "How would the auditor correct Polar's cash for Transfer 2?",
+        "Why is Transfer 1's uncleared check not a problem?",
+        "How does the opposite cutoff error affect year-end cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01592.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Use the book dates.** For each transfer, note when the receipt and the disbursement were recorded in the books. Set aside the bank clearing dates for this test.\n2. **Transfer 1.** Receipt December 30, disbursement December 30. Both sides fall in Year 1: no effect.\n3. **Transfer 2.** Receipt December 31, disbursement January 2. The receipt is in year-end cash but the disbursement is not, so $45,000 is counted twice.\n4. **Transfer 3.** Receipt January 4, disbursement January 4. Both sides fall in Year 2: no effect.\n5. **Total the overstatement.** $0 + $45,000 + $0 = $45,000.\n\nCash per books is overstated by $45,000. On the exam, label each transfer by the period in which each side was recorded in the books; only a December receipt with a January disbursement overstates cash.",
+      "followups": [
+        "What if Transfer 3's receipt were recorded December 31?",
+        "How does a transfer schedule differ from a bank reconciliation?",
+        "Why might management kite cash near year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01592.mcq-explain-choices": 1,
+    "MCQ-AUD-01592.mcq-concept": 1,
+    "MCQ-AUD-01592.mcq-steps": 1
+  }
+}

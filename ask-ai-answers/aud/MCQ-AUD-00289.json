@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00289",
+  "hash": "35a4ecc133fc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00289.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Grizzly must give the predecessor permission to respond. The predecessor's duty of confidentiality still applies, so it answers the successor's inquiries once the client gives permission.\n\n**Honeycomb must first accept the engagement.** This reverses the order. Under SAS 147, the successor makes its inquiries about fraud and noncompliance before it accepts, so that what it learns can affect the decision to accept.\n\n**Grizzly must give the predecessor permission to respond.** This is the answer. A successor's inquiries are one of the recognized ways information about noncompliance leaves the entity, but only with the client's permission. If Grizzly refused, Honeycomb would consider what the refusal means for accepting the engagement.\n\n**The predecessor must first report any noncompliance to the regulator.** Confidentiality ordinarily prevents reporting noncompliance outside the entity, and a successor's inquiry creates no duty to go to a regulator. Outside reporting comes only from law, regulation, or the type of engagement.\n\n**Honeycomb must sign a letter limiting its use of the working papers.** A predecessor may ask for a letter like that when a successor reviews its working papers after accepting the engagement. It is not a condition for answering the required inquiries before acceptance.\n\nHoneycomb must also document the inquiries.",
+      "followups": [
+        "What if Grizzly refused to give permission?",
+        "Why must the inquiries come before acceptance?",
+        "What else does NOCLAR require during an audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00289.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the successor auditor's inquiries under SAS 147 and the confidentiality rule that governs the predecessor's answers.\n\nThe idea: a firm considering a new client wants to know whether the previous auditor ran into fraud or illegal acts there. But the predecessor learned those facts in confidence, so it cannot share them unless the client agrees.\n\nTwo rules work together:\n\n- **The successor must ask, before accepting.** Under SAS 147, before accepting an engagement the successor auditor asks the predecessor about any identified or suspected fraud and noncompliance with laws and regulations, and documents the inquiries. Asking first lets the answers shape the decision to accept.\n- **The predecessor answers with the client's permission.** The duty of confidentiality ordinarily prevents reporting noncompliance outside the entity. The chapter lists successor auditor inquiries as one of the exceptions, and the predecessor responds once the client gives permission.\n\nNothing in the process requires the predecessor to report to a regulator first, and a letter about the working papers belongs to a later review, after the successor has accepted.\n\nSo before the predecessor answers Honeycomb, Grizzly must give the predecessor permission to respond. See [The AICPA Code's NOCLAR Requirements](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#the-aicpa-codes-noclar-requirements).",
+      "followups": [
+        "When did the NOCLAR interpretations take effect?",
+        "Is answering a successor a breach of confidentiality?",
+        "What other exceptions allow reporting outside the entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00289.mcq-explain-choices": 1,
+    "MCQ-AUD-00289.mcq-concept": 1,
+    "MCQ-AUD-00289.mcq-remember": 1
+  }
+}

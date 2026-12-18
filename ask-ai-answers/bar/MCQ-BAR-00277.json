@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00277",
+  "hash": "d25b35816fcd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00277.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 12.6%. A project in a new line of business is discounted at a rate for that line's risk. With the pure-play beta of 1.8, the cost of equity is 4% + 1.8 × (10% - 4%) = 14.8%, and at Moon Bear's mix the rate is 25% × 6% + 75% × 14.8% = 1.5% + 11.1% = 12.6%.\n\n**9.9%.** This is Moon Bear's own WACC, which reflects the risk of its existing business, with a beta of 1.2. The new line is riskier, as its betas of 1.8 show, so it needs a higher rate. Using 9.9% would lead Moon Bear to accept the project, since 11.5% clears it.\n\n**12.6%.** This is the answer: the pure-play cost of equity, 14.8%, blended with the 6% after-tax cost of debt at 25% debt and 75% equity.\n\n**14.8%.** This is the new line's cost of equity alone. The project is financed 25% with debt that costs only 6% after tax, so the rate blends the two.\n\n**18.0%.** This multiplies the pure-play beta by the full 10% market return: 4% + 1.8 × 10% = 22% for equity, and 25% × 6% + 75% × 22% = 1.5% + 16.5% = 18.0%. CAPM multiplies beta by the market risk premium, 10% - 4% = 6%.\n\nThe project's expected 11.5% return is not needed to find the rate, but it shows why the rate matters: 11.5% falls short of 12.6%, so Moon Bear should reject the project.",
+      "followups": [
+        "What if the pure-play companies carried much more debt?",
+        "Would a safer project get a rate below 9.9%?",
+        "How was Moon Bear's own 9.9% computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00277.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests risk-adjusting a hurdle rate with the pure-play method.\n\nA company's WACC reflects the risk of the business it already runs. It is the right hurdle rate for a new project only if the project carries about the same risk. A company that uses one rate for everything accepts risky projects that do not earn enough for their risk, rejects safe ones that do, and drifts over time into riskier businesses.\n\nThe pure-play method sets a rate for the project's own risk:\n\n1. Find companies that operate only in the project's line of business.\n2. Use their beta in CAPM to get a cost of equity for that line.\n3. Blend it with the cost of debt at the project's financing mix.\n\nIf the comparable companies carried much more or much less debt than Moon Bear, their betas would first be adjusted for the difference in leverage. Here their capital structures are like Moon Bear's, so the beta of 1.8 is used as it is.\n\n| | Moon Bear today | New line |\n|---|--:|--:|\n| Beta | 1.2 | 1.8 |\n| Cost of equity: 4% + beta × 6% | 11.2% | 14.8% |\n| Rate: 25% × 6% + 75% × cost of equity | 9.9% | 12.6% |\n\nThe project's expected 11.5% return clears Moon Bear's 9.9% WACC but not the 12.6% its own risk calls for, so Moon Bear should reject it. See [Adjusting for Project Risk](/bar/business-analysis-prospective/capital-structure#adjusting-for-project-risk).",
+      "followups": [
+        "Why does one rate for everything drift into riskier businesses?",
+        "What is a pure-play company?",
+        "Does the cost of debt change for the new line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00277.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the market risk premium.** 10% - 4% = 6%.\n2. **Compute the new line's cost of equity with the pure-play beta.** 4% + 1.8 × 6% = 4% + 10.8% = 14.8%.\n3. **Weight the cost of debt.** 25% × 6% = 1.5%. The 6% is already after tax.\n4. **Weight the cost of equity.** 75% × 14.8% = 11.1%.\n5. **Add.** 1.5% + 11.1% = 12.6%.\n6. **Apply it.** The project's 11.5% expected return falls short of 12.6%, so it should be rejected, even though it beats the 9.9% company WACC.\n\nThe answer is 12.6%.\n\nOn the exam, \"a new line of business\" plus a set of comparable betas means building a new rate. The company's own beta and WACC are there for contrast.",
+      "followups": [
+        "What return would the project need to be accepted?",
+        "What if the pure-play beta were 1.0?",
+        "Why use Moon Bear's capital structure for the project?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00277.mcq-explain-choices": 1,
+    "MCQ-BAR-00277.mcq-concept": 1,
+    "MCQ-BAR-00277.mcq-steps": 1
+  }
+}

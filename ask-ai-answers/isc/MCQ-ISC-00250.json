@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00250",
+  "hash": "0e8631bbe529",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00250.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 8. The left join keeps every customer: a customer with invoices appears once per invoice, and Sun Bear Sporting, with none, appears once with NULLs.\n\n**5.** This assumes a left join returns one row per customer. It guarantees each customer at least one row, but a customer with several invoices appears once for each: Polar Inc., Grizzly Inc., and Panda Industries each produce two rows.\n\n**7.** This is the inner join's count, the seven invoices that match a customer. A left join also keeps Sun Bear Sporting, which has no invoices, as one row with NULL in every invoice column.\n\n**8.** This is the answer. Polar 2, Grizzly 2, Panda 2, Kodiak Partners 1, and Sun Bear Sporting 1 (with NULLs): 2 + 2 + 2 + 1 + 1 = 8. `COUNT(*)` counts rows, so Sun Bear's row of NULLs counts.\n\n**9.** This also counts invoice 5007, billed to customer 199. The query starts from Customers, so it keeps every customer, not every invoice, and an invoice with no customer drops out. Only a full outer join would keep both Sun Bear Sporting and invoice 5007.\n\nThe count of 8 happens to equal the number of rows in Invoices, which could fool a reviewer who reconciled counts alone. The control total gives it away: the result's amounts total $127,500, against $131,500 in Invoices.",
+      "followups": [
+        "What would COUNT(i.InvoiceID) return for this join?",
+        "How would I find the customers with no invoices?",
+        "Why does invoice 5007 drop out of this query?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00250.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a left join guarantees: every row of the left table appears at least once, not exactly once.\n\nA left join returns every row of the first table, matched where possible, with NULLs where the second table has no match. The left table decides which rows are guaranteed to appear. Each customer gets one row per matching invoice, or a single row of NULLs if it has none, and rows of the right table with no match are dropped.\n\n| Customer | Matching invoices | Rows |\n|---|---|---:|\n| Polar Inc. | 5001, 5003 | 2 |\n| Grizzly Inc. | 5002, 5005 | 2 |\n| Panda Industries | 5004, 5008 | 2 |\n| Kodiak Partners | 5006 | 1 |\n| Sun Bear Sporting | None (one row of NULLs) | 1 |\n| Total | | 8 |\n\nInvoice 5007, billed to customer 199, has no customer row to attach to, so it is not in the result. That makes the count a coincidence worth noticing: 8 rows, the same as Invoices, yet one invoice is missing and one row is a placeholder. Only the control total, $127,500 against $131,500, shows the gap, which is why the chapter reconciles both the count and the total. See [Left Joins and Finding Unmatched Records](/isc/data-management/sql-joins-and-query-review#left-joins-and-finding-unmatched-records).",
+      "followups": [
+        "Which table decides the rows in a left join?",
+        "How many rows would a full outer join return here?",
+        "Why does Sun Bear Sporting show a count of 0 elsewhere?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00250.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the left table.** `FROM Customers AS c LEFT JOIN Invoices AS i` puts Customers on the left, so every customer appears at least once.\n2. **Count each customer's matching invoices.** Polar (101): 5001 and 5003, 2. Grizzly (102): 5002 and 5005, 2. Panda (103): 5004 and 5008, 2. Kodiak (104): 5006, 1.\n3. **Add a row for each customer with no match.** Sun Bear Sporting (105) has no invoices: 1 row with NULLs.\n4. **Drop unmatched rows of the right table.** Invoice 5007 (customer 199) matches no customer and is not kept.\n5. **Add up.** 2 + 2 + 2 + 1 + 1 = 8. `COUNT(*)` counts every row, including Sun Bear's row of NULLs.\n\nOn the exam, for a left join, count the matches for each left-table row, and give each left row with no match exactly one row.",
+      "followups": [
+        "What would the same join from Invoices return?",
+        "What if the query added WHERE i.Status = 'Open'?",
+        "What would an inner join count instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00250.mcq-explain-choices": 1,
+    "MCQ-ISC-00250.mcq-concept": 1,
+    "MCQ-ISC-00250.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01000",
+  "hash": "f4c13afbb566",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01000.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,170,000. Two budget-to-GAAP differences apply: GAAP moves the transfer out of expenditures, and the consumption method removes supplies bought but not used. $9,600,000 - $400,000 - $30,000 = $9,170,000.\n\n**$9,170,000.** This is the answer. The $400,000 transfer to the debt service fund is an other financing use under GAAP, not an expenditure. Supplies inventory rose $30,000, so purchases exceeded the supplies used by $30,000; the budget charged all purchases, but the consumption method charges only what was used.\n\n**$9,200,000.** This removes the transfer but leaves out the inventory adjustment: $9,600,000 - $400,000 = $9,200,000. Under the consumption method, supplies bought but not yet used are not expenditures, so the $30,000 increase comes out too.\n\n**$9,230,000.** This adds the inventory increase instead of subtracting it: $9,600,000 - $400,000 + $30,000 = $9,230,000. Purchases exceeded consumption by $30,000, so GAAP expenditures are lower than budgetary expenditures, not higher.\n\n**$9,570,000.** This leaves the transfer in expenditures: $9,600,000 - $30,000 = $9,570,000. GAAP reports a transfer to another fund as an other financing use, after the excess of revenues over expenditures.\n\nThe final appropriations of $9,750,000 are there to distract. They matter for the final-to-actual variance column, not for the GAAP amount. The budget's treatment of encumbrances does not matter either, since this budget does not charge them.",
+      "followups": [
+        "What final-to-actual variance would the schedule report?",
+        "How does the transfer affect the GAAP net change in fund balance?",
+        "What if supplies inventory had decreased by $30,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01000.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to move budgetary expenditures to GAAP expenditures when the two bases differ in more than one way.\n\nThe idea: each difference between the budget and GAAP is either a change in classification or a change in measurement. The transfer is a classification difference: it leaves expenditures and reappears as an other financing use, so the net change in fund balance is the same on both bases. The supplies are a measurement difference: GAAP charges less this year than the budget did.\n\nThe rule:\n\n- **Transfers.** A budget may treat a transfer as an expenditure, but in GAAP governmental fund statements, transfers are other financing sources (uses).\n- **Inventory.** A budget usually charges supplies when bought, the purchases method. Under the consumption method, supplies are charged when used. When inventory rises, purchases exceeded use, so GAAP expenditures are lower by the increase.\n\n| Item | Amount |\n|---|---:|\n| Expenditures (budgetary basis) | $9,600,000 |\n| Less: transfer to the debt service fund, an other financing use under GAAP | (400,000) |\n| Less: increase in supplies inventory (consumption method) | (30,000) |\n| Expenditures (GAAP basis) | $9,170,000 |\n\nThat is why the answer is $9,170,000. See [Budgetary Basis and GAAP Basis](/bar/governmental-financial-statements/budgetary-comparison-reporting#budgetary-basis-and-gaap-basis).",
+      "followups": [
+        "Where does the $400,000 appear in the GAAP statement?",
+        "How would encumbrances change this reconciliation?",
+        "Can GAAP fund statements use the purchases method instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01000.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with budgetary expenditures.** $9,600,000, which includes the $400,000 transfer.\n2. **Reclassify the transfer.** GAAP reports a transfer to another fund as an other financing use, not an expenditure: $9,600,000 - $400,000 = $9,200,000.\n3. **Apply the consumption method.** The budget charged supplies when bought. Inventory rose $30,000, so $30,000 of the supplies bought were not used and are not GAAP expenditures: $9,200,000 - $30,000 = $9,170,000.\n4. **Check for other differences.** The budget does not charge encumbrances, so there is no encumbrance adjustment. The $9,750,000 of final appropriations is for the variance column, not the GAAP amount.\n\nThe answer is $9,170,000.\n\nOn the exam, set the direction of the inventory adjustment by asking what the budget charged that GAAP did not. An increase in inventory means the budget charged more, so subtract.",
+      "followups": [
+        "How would the debt service fund report the $400,000?",
+        "Does the inventory increase change the GAAP net change in fund balance?",
+        "Where can the budget-to-GAAP reconciliation be presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01000.mcq-explain-choices": 1,
+    "MCQ-BAR-01000.mcq-concept": 1,
+    "MCQ-BAR-01000.mcq-steps": 1
+  }
+}

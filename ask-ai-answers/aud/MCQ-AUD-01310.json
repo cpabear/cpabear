@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01310",
+  "hash": "15f56e3ce41e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01310.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to agree and set out the terms of the review in a new written agreement. A genuine misunderstanding about the nature of the service originally requested is a reasonable justification for the change, and once the auditor agrees, the new terms are put in writing.\n\n**Agree, and set out the review's terms in writing.** This is the answer. The general partner asked for an audit because he thought it was the same as a review, and the bank confirms it has only ever needed reviewed statements. The request comes before any problem has surfaced and with little audit work done, so nothing suggests an attempt to avoid an unfavorable result. The firm and Kodiak agree on the new terms in writing.\n\n**Agree, and describe the audit work in the review report.** The change is justified, but this gets the reporting rule wrong. The report for the new engagement does not mention the original engagement, any procedures performed under it, or any scope limitation that led to the change.\n\n**Agree, but first issue a disclaimer on the audit.** This treats the abandoned audit as if it still needed a report. Once the engagement is properly changed, the only report is the one for the new engagement, the review.\n\n**Refuse, because the change comes after fieldwork starts.** Timing is not the test. A change is unjustified when it is an attempt to avoid an unfavorable result, such as a request that follows the discovery of a problem or would hide a scope limitation. A misunderstanding about the service is one of the legitimate reasons the chapter names.\n\n| Reason for the request | Justified? |\n|---|---|\n| The user no longer needs an audit | Yes |\n| Misunderstanding about the service requested | Yes |\n| The auditor found a problem | No |\n| The change would hide a scope limitation | No |",
+      "followups": [
+        "What if Kodiak asked for the change after a problem surfaced?",
+        "What does the firm do if management stops the audit?",
+        "Does the amount of audit work already done matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01310.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an auditor may agree to change an audit into a lower level of service, and what happens next. The concern is that a client might switch to a review or compilation to escape something the audit is about to reveal, so the auditor asks why the client wants the change.\n\nThe rule: the auditor agrees only if there is reasonable justification. Legitimate reasons include a change in circumstances that affects the need for the service, such as a lender that no longer requires audited statements, and a misunderstanding about the nature of the service originally requested. A change is not justified when it is an attempt to avoid an unfavorable result, such as a request that follows the auditor's discovery of a problem or that would hide a scope limitation. The auditor also considers how much additional work the original engagement would need. If the auditor agrees, the auditor and management agree on the new terms in writing, and the report for the new engagement does not mention the original engagement, its procedures, or any scope limitation.\n\nApplied to Kodiak: the general partner misunderstood what he was asking for, the bank confirms it needs only a review, nothing unfavorable has surfaced, and little work is done. The firm may agree, put the review's terms in writing, and issue a review report that does not mention the audit.\n\nSee [Changes in the Terms of the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changes-in-the-terms-of-the-engagement).",
+      "followups": [
+        "What should the firm do if it refuses the change?",
+        "Could Kodiak change the audit to a compilation instead?",
+        "Why can't the review report mention the audit procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01310.mcq-explain-choices": 1,
+    "MCQ-AUD-01310.mcq-concept": 1
+  }
+}

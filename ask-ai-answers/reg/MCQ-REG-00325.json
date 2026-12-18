@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00325",
+  "hash": "826c09130277",
+  "answers": [
+    {
+      "id": "MCQ-REG-00325.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000,000. Section 179 applies two limits in turn. The dollar limit is $2,640,000 - ($4,300,000 - $4,230,000) = $2,570,000, and the business income limit then holds the deduction to Polar's $2,000,000 of taxable income from its active business.\n\n**$2,000,000.** This is the answer. Polar elects the largest amount the dollar limit allows, $2,570,000, but deducts only $2,000,000 for 2027. The other $2,570,000 - $2,000,000 = $570,000 carries forward indefinitely.\n\n**$2,570,000.** This applies the phase-out correctly but stops there. The deduction also cannot exceed taxable income from the active conduct of a trade or business, figured before the Section 179 deduction, and Polar's is $2,000,000.\n\n**$2,640,000.** This is the full dollar limit, before the phase-out. Polar placed $4,300,000 - $4,230,000 = $70,000 of Section 179 property in service above the threshold, which cuts the limit dollar for dollar to $2,570,000. And the business income limit is lower still.\n\n**$4,300,000.** This expenses the entire cost, as 100% bonus depreciation could. Section 179 has its own dollar limit and business income limit. The cost it does not expense is left for bonus depreciation or MACRS.\n\nUnlike bonus depreciation, Section 179 can never create a loss. That is the job of the business income limit.",
+      "followups": [
+        "At what cost would Polar's Section 179 limit reach zero?",
+        "How is the $570,000 carryforward used in later years?",
+        "Could bonus depreciation cover the rest of the equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00325.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two limits on the Section 179 deduction. Section 179 is aimed at businesses that are not heavy buyers of property, so the dollar limit shrinks once a business's purchases pass a threshold. And it is meant to offset business income, not create a loss, so the deduction cannot exceed that income.\n\n| Limit | Rule | Polar for 2027 |\n|---|---|---:|\n| Dollar limit | $2,640,000, less every dollar of Section 179 property placed in service above $4,230,000 | $2,640,000 - $70,000 = $2,570,000 |\n| Business income limit | Taxable income from active trades or businesses, before the Section 179 deduction | $2,000,000 |\n\nThe limits apply in that order. The dollar limit sets how much Polar can elect, $2,570,000. The business income limit then caps the deduction for the year at $2,000,000, and the $570,000 it disallows carries forward indefinitely, to be deducted in a later year when there is business income to absorb it.\n\nSo Polar's 2027 deduction is $2,000,000. Bonus depreciation works differently: it has no dollar limit and no taxable income limit, so it can create or increase a net operating loss. See [The Limits](/reg/property-transactions/cost-recovery-depreciation-and-amortization#the-limits).",
+      "followups": [
+        "Can Polar revoke its Section 179 election later?",
+        "What counts as business income for an individual?",
+        "What were the dollar limit and threshold for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00325.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the excess over the threshold.** $4,300,000 - $4,230,000 = $70,000.\n2. **Reduce the dollar limit dollar for dollar.** $2,640,000 - $70,000 = $2,570,000. This is the most Polar can elect.\n3. **Find the business income limit.** Polar's taxable income from its active business, before the Section 179 deduction, is $2,000,000, and it has no carryover to add.\n4. **Take the smaller amount.** $2,000,000 is less than $2,570,000, so Polar deducts $2,000,000.\n5. **Carry the rest forward.** $2,570,000 - $2,000,000 = $570,000 carries forward indefinitely.\n\nThe answer is $2,000,000. On the exam, the phase-out subtracts only the excess over the threshold, never the whole cost. For 2027, the limit reaches zero once Section 179 property reaches $2,640,000 + $4,230,000 = $6,870,000.",
+      "followups": [
+        "What if the equipment had cost $5,000,000?",
+        "What if Polar's business income were $3,000,000?",
+        "Would a partnership face the same two limits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00325.mcq-explain-choices": 1,
+    "MCQ-REG-00325.mcq-concept": 1,
+    "MCQ-REG-00325.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00060",
+  "hash": "30e3b275bd7a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00060.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. Only costs that differ between making and buying are relevant: the materials and labor, 5,000 × $8 = $40,000, and the $5,000 fixture, which Kodiak would buy only for this order.\n\n**$45,000.** This is the answer: $40,000 + $5,000 = $45,000. Kodiak would compare it with the supplier's price for the 5,000 brackets.\n\n**$55,000.** This adds the $10,000 of plant overhead that the cost system would allocate to the brackets. Total plant overhead is the same whether Kodiak makes or buys, so the allocation only moves existing cost onto the brackets.\n\n**$57,000.** This adds a year's $12,000 of depreciation on the machine. Depreciation spreads a cost paid two years ago, and it will be recorded whatever Kodiak decides, so it does not differ between the alternatives.\n\n**$81,000.** This adds the machine's $36,000 carrying amount. The machine was bought two years ago and has no other use and no resale value, so using it for the brackets gives up nothing. Its cost is sunk.\n\nThe machine's $60,000 original cost is a distractor too: no version of the machine's cost belongs in the decision.",
+      "followups": [
+        "When would plant overhead become relevant to this decision?",
+        "Why isn't depreciation on the machine relevant?",
+        "What supplier price would make buying the better choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00060.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests relevant costs. A cost matters to a decision only if it differs between the alternatives being considered. Costs that are the same either way, including sunk costs already incurred, cannot change which choice is better, so they are left out.\n\nApply the test to each of Kodiak's costs by asking, \"Would this cost change if Kodiak made the brackets instead of buying them?\"\n\n| Cost | Differs between make and buy? | Relevant? |\n|---|---|---|\n| Materials and labor, 5,000 × $8 = $40,000 | Yes: incurred only if Kodiak makes | Yes |\n| Fixture, $5,000 | Yes: bought only for this order | Yes |\n| Machine's $60,000 cost and $36,000 carrying amount | No: paid two years ago, no other use or resale value | No, sunk |\n| Depreciation, $12,000 a year | No: recorded either way | No |\n| Allocated plant overhead, $10,000 | No: total overhead does not change | No |\n\nThe relevant cost of making is $40,000 + $5,000 = $45,000, which Kodiak compares with the supplier's price.\n\nThe traps are the accounting figures that look like costs of the brackets. Depreciation and the carrying amount describe a past purchase, and the overhead allocation only reassigns cost the plant incurs anyway. None of them changes Kodiak's total spending, whichever way it decides.",
+      "followups": [
+        "How is a sunk cost different from a fixed cost?",
+        "Why are allocated costs usually irrelevant to decisions?",
+        "Does the same test apply to a special order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00060.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the costs of making.** Materials and labor, the fixture, the machine (its cost, carrying amount, and depreciation), and the allocated plant overhead.\n2. **Test each one: does it differ between make and buy?**\n   - Materials and labor: yes. 5,000 × $8 = $40,000.\n   - Fixture: yes, bought only for this order. $5,000.\n   - Machine: no. It was bought two years ago and has no other use or resale value, so its $36,000 carrying amount is sunk, and its $12,000 of depreciation is recorded either way.\n   - Allocated overhead: no. Total plant overhead does not change, so the $10,000 allocation adds no cost.\n3. **Add the relevant costs.** $40,000 + $5,000 = $45,000.\n\nThe answer is $45,000. Making is cheaper only if the supplier charges more than $45,000 for the 5,000 brackets, or $45,000 ÷ 5,000 = $9 a bracket.\n\nOn the exam, phrases like \"will be recorded either way,\" \"total overhead would not change,\" and \"no other use and no resale value\" tell you a cost is not relevant.",
+      "followups": [
+        "What if total plant overhead rose by $3,000?",
+        "Is the machine's $60,000 original cost ever relevant?",
+        "How does this compare with a special order decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00060.mcq-explain-choices": 1,
+    "MCQ-BAR-00060.mcq-concept": 1,
+    "MCQ-BAR-00060.mcq-steps": 1
+  }
+}

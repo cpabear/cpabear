@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00567",
+  "hash": "2e9518b90500",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00567.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $270,000. For tax years beginning after 2024, adjusted taxable income is computed without the business interest deduction, depreciation, or amortization: $180,000 + $320,000 + $300,000 + $100,000 = $900,000. Grizzly has no business interest income, so the limit is 30% × $900,000 = $270,000, and the other $320,000 - $270,000 = $50,000 carries forward indefinitely.\n\n**$150,000.** This adds back the interest but not the depreciation or amortization: 30% × ($180,000 + $320,000) = $150,000. That was the rule for 2022 through 2024. For tax years beginning after 2024, depreciation and amortization are added back too.\n\n**$174,000.** This adds back depreciation and amortization but not the interest: 30% × ($180,000 + $300,000 + $100,000). Adjusted taxable income is computed before the business interest deduction, so the $320,000 is added back as well.\n\n**$240,000.** This adds back the interest and depreciation but not the $100,000 of amortization: 30% × $800,000. Amortization is added back too.\n\n**$270,000.** This is the answer. Because depreciation is added back, the $300,000 of bonus depreciation no longer shrinks the interest limit.",
+      "followups": [
+        "What happens to the $50,000 of disallowed interest?",
+        "What if Grizzly had $40,000 of business interest income?",
+        "Why does the small business threshold matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00567.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the §163(j) limit on business interest and how OBBBA changed adjusted taxable income.\n\nIn plain English, a business above the small business threshold cannot deduct unlimited interest. The cap is tied to a measure of its operating earnings, adjusted taxable income (ATI): the wider ATI is, the more interest is deductible. From 2022 through 2024, depreciation and amortization reduced ATI. For tax years beginning after 2024, they are added back again, so ATI works like EBITDA, and accelerating depreciation no longer shrinks the limit.\n\nThe rules:\n\n- Business interest expense is deductible up to business interest income plus 30% of ATI.\n- For tax years beginning after 2024, ATI is taxable income computed without the business interest deduction, depreciation, or amortization.\n- Disallowed interest carries forward indefinitely.\n\n| Grizzly's ATI | Amount |\n|---|---:|\n| Taxable income | $180,000 |\n| Add back business interest expense | 320,000 |\n| Add back bonus depreciation | 300,000 |\n| Add back amortization | 100,000 |\n| Adjusted taxable income | $900,000 |\n| Limit: 30% of ATI | $270,000 |\n\nGrizzly deducts $270,000 and carries $50,000 forward. See [Timing Tools](/tcp/entity-tax-planning/tax-planning-for-c-corporations#timing-tools).",
+      "followups": [
+        "How did the 2022 through 2024 rule differ?",
+        "Does bonus depreciation still affect the interest limit?",
+        "How is carried-forward interest used in later years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00567.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with taxable income.** $180,000, after all deductions.\n2. **Add back the business interest deduction.** $180,000 + $320,000 = $500,000.\n3. **Add back depreciation.** $500,000 + $300,000 = $800,000.\n4. **Add back amortization.** $800,000 + $100,000 = $900,000 of ATI.\n5. **Apply 30%.** 30% × $900,000 = $270,000. With no business interest income, that is the limit.\n6. **Compare with the interest expense.** $320,000 exceeds $270,000, so Grizzly deducts $270,000 and carries $50,000 forward.\n\nAnswer: $270,000.\n\nCheck which year's ATI rule applies before computing. For tax years beginning after 2024, add back interest, depreciation, and amortization. Each wrong choice here leaves out an add-back: amortization ($240,000), the interest ($174,000), or both depreciation and amortization ($150,000).",
+      "followups": [
+        "What is Grizzly's taxable income after the limit?",
+        "What if Grizzly's interest expense were only $200,000?",
+        "Would regular MACRS instead of bonus change the limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00567.mcq-explain-choices": 1,
+    "MCQ-TCP-00567.mcq-concept": 1,
+    "MCQ-TCP-00567.mcq-steps": 1
+  }
+}

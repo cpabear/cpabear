@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00488",
+  "hash": "16beed265155",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00488.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $420,000. Grizzly uses a detailed program design, so technological feasibility came when that design was complete, May 31. Costs from then until general release on December 1 are capitalized: $300,000 + $120,000 = $420,000.\n\n**$120,000.** This treats the working model on September 30 as the point of technological feasibility and capitalizes only October and November. The working model is the test only for a company that does not use a detailed program design.\n\n**$300,000.** This stops capitalizing when the working model is complete. Capitalization continues until the product is available for general release, December 1, so the October and November coding and testing count too.\n\n**$420,000.** This is the answer: the coding and testing from June through November, between feasibility and general release.\n\n**$480,000.** This adds the $60,000 of preparing the detailed program design. Costs incurred to establish technological feasibility are research and development expense, and completing the design is what establishes it.\n\nThe $90,000 of planning and product design is research and development as well, and the $20,000 of customer support in December comes after release and is expensed.",
+      "followups": [
+        "Are costs after general release ever capitalized?",
+        "When does Grizzly start amortizing the $420,000?",
+        "Why is the program design itself expensed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00488.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when capitalization starts and stops for software to be sold. Under ASC 985-20, everything up to the point where the company has shown the product can be built is treated as research: the outcome is uncertain, so the costs are research and development expense. After that point, the company is producing a product, and its costs are capitalized.\n\nThe rule: technological feasibility is established when the company has completed either a detailed program design or, if it does not use one, a working model tested and confirmed to be consistent with the product design. Capitalization continues until the product is available for general release; after that, costs are expensed and amortization begins.\n\n| Period | Grizzly's costs | Treatment |\n|---|---|---|\n| Before May 31 (design complete) | Planning $90,000; detailed program design $60,000 | R&D expense |\n| May 31 to December 1 (general release) | Coding and testing, $300,000 + $120,000 | Capitalize |\n| After December 1 | Customer support $20,000 | Expense |\n\nBecause Grizzly uses a detailed program design, the working model on September 30 is not a milestone here. Capitalized costs total $420,000. See [Scope and Technological Feasibility](/bar/technical-accounting-assets-and-revenue/internally-developed-software#scope-and-technological-feasibility).",
+      "followups": [
+        "Why do companies often capitalize little under ASC 985-20?",
+        "What costs are part of the product masters?",
+        "How does this differ from internal-use software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00488.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find technological feasibility.** Grizzly uses a detailed program design, so feasibility is the date the design was complete: May 31. The September 30 working model is not the milestone.\n2. **Find the end of capitalization.** General release, December 1.\n3. **Place each cost.**\n   - Planning and product design, January through March: before feasibility, R&D expense, $90,000.\n   - Preparing the detailed program design, April and May: establishes feasibility, R&D expense, $60,000.\n   - Coding and testing, June through September: capitalize $300,000.\n   - Coding and testing, October and November: capitalize $120,000.\n   - Customer support, December: after release, expense $20,000.\n4. **Add.** $300,000 + $120,000 = $420,000.\n\nThe answer is $420,000.\n\nOn the exam, check first whether the company uses a detailed program design. That one fact decides which date is technological feasibility.",
+      "followups": [
+        "What is Grizzly's total R&D expense from these costs?",
+        "How would the answer change with only a working model?",
+        "What entry records Grizzly's Year 1 software costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00488.mcq-explain-choices": 1,
+    "MCQ-BAR-00488.mcq-concept": 1,
+    "MCQ-BAR-00488.mcq-steps": 1
+  }
+}

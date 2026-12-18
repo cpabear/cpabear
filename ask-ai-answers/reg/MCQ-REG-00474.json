@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00474",
+  "hash": "3084a96336f4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00474.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,900. Lucia's contributions are $4,000 of cash to her church and $600 - $200 = $400 for the gala tickets, $4,400 in all. The 0.5%-of-AGI floor, $100,000 × 0.5% = $500, leaves $4,400 - $500 = $3,900. Her volunteer hours add nothing.\n\n**$3,900.** This is the answer. The gala tickets count only for what Lucia paid above the value of the dinner and entertainment she received. The $4,400 total is well under the AGI limits, so only the floor reduces it.\n\n**$4,100.** This deducts the full $600 for the tickets: $4,000 + $600 - $500 = $4,100. Only the part of a payment above the value of the benefit received is a contribution, here $400.\n\n**$4,400.** This leaves out the floor. Starting in 2026, itemized charitable deductions are allowed only to the extent they exceed 0.5% of AGI, $500 here.\n\n**$7,900.** This adds the value of Lucia's 40 hours at her $100 billing rate: 40 × $100 = $4,000, and $4,400 + $4,000 - $500 = $7,900. Time is not property, so the value of services donated to a charity is never deductible, however much the volunteer could have earned.",
+      "followups": [
+        "Could Lucia deduct her costs of driving to the food bank?",
+        "How does Lucia learn how much of the ticket is deductible?",
+        "What if the dinner had been worth $600?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00474.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two limits on what counts as a charitable contribution: benefits received and services donated. Both follow from one idea: a charitable deduction is for what the donor gives up.\n\n- **Benefits received.** When a donor gets something in return, such as a gala dinner, only the part of the payment above the value of the benefit is a contribution. A charity that receives a payment of more than $75 of this kind must tell the donor in writing how much of it is deductible.\n- **Services donated.** Time is not property, so the value of a volunteer's services is never deductible. The unreimbursed costs of volunteering, such as supplies, required uniforms not suitable for everyday wear, and travel, are deductible.\n\nThe 2026 floor then applies to the total: itemized charitable deductions count only above 0.5% of AGI.\n\n| Item | Contribution |\n|---|---:|\n| Cash to her church | $4,000 |\n| Gala tickets: $600 paid - $200 of dinner and entertainment | 400 |\n| 40 hours at the food bank | 0 |\n| Total | $4,400 |\n| Less: 0.5% × $100,000 | (500) |\n| Deduction | $3,900 |\n\nSee [Benefits Received and Services Donated](/reg/taxation-of-individuals/adjustments-and-deductions#benefits-received-and-services-donated).",
+      "followups": [
+        "Can Lucia deduct a uniform the food bank requires?",
+        "How much cash could Lucia give before the 60% limit?",
+        "What if she gave her church stock instead of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00474.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the cash gift.** $4,000 to her church.\n2. **Net the benefit out of the gala tickets.** $600 paid - $200 of dinner and entertainment = $400.\n3. **Leave out the volunteer hours.** 40 hours at $100 would be $4,000, but the value of services is never deductible.\n4. **Total the contributions.** $4,000 + $400 = $4,400, well under the AGI limits.\n5. **Compute the floor.** $100,000 × 0.5% = $500.\n6. **Subtract.** $4,400 - $500 = $3,900.\n\nThe answer is $3,900. On the exam, a volunteer's hourly rate is there to tempt; the value of time never enters the computation.",
+      "followups": [
+        "What if Lucia's AGI were $300,000?",
+        "What if the gala tickets had cost $1,000?",
+        "What if Lucia took the standard deduction instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00474.mcq-explain-choices": 1,
+    "MCQ-REG-00474.mcq-concept": 1,
+    "MCQ-REG-00474.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00864",
+  "hash": "2e859fdcb348",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00864.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the daughter, age 20, who is not a student. The gift strategy works only when the child's own rates apply, and the kiddie tax overrides them for younger children and for students who depend on their parents.\n\nThe kiddie tax taxes a child's unearned income above $2,700 at the parent's rate. It reaches children under 18, and children who are 18 or full-time students under 24 if their earned income does not exceed half their support. A gain on gifted shares is unearned income.\n\n**The daughter, 20, not a student.** This is the answer. She is past 18 and not a full-time student, so the kiddie tax does not reach her, even though she lives at home and her parents may support her. Her gain is taxed at her own rates, 0% within the band.\n\n**The son, 17.** Every child under 18 is within the kiddie tax, whatever his earned income or support. His unearned income above $2,700 would be taxed at his parents' rate.\n\n**The son, 18.** An 18-year-old is within the kiddie tax when his earned income does not exceed half his support. His wages cover only a third, so the kiddie tax applies.\n\n**The daughter, 22, a student.** A full-time student under 24 whose earned income does not exceed half her support is within the kiddie tax. Being supported by her parents keeps her in it.\n\n| Child | Under 18? | 18, or a student under 24? | Earned income over half of support? | Kiddie tax? |\n|---|---|---|---|---|\n| Son, 17 | Yes | Not needed | Not needed | Yes |\n| Son, 18 | No | Yes | No | Yes |\n| Daughter, 20 | No | No | Not needed | No |\n| Daughter, 22 | No | Yes | No | Yes |",
+      "followups": [
+        "What if the 22-year-old's wages covered most of her support?",
+        "How is the kiddie tax figured on the child's return?",
+        "Does the 17-year-old owe anything on the first $2,700?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00864.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the main limit on giving appreciated shares to children: the kiddie tax.\n\n**The idea.** Parents in high brackets can shift a long-term gain to a child in the 0% band by giving shares the child then sells. The kiddie tax closes that door for children who are young or still depend on their parents: for them, investment income above a small amount is taxed at the parents' rate.\n\n**The rule.** The kiddie tax taxes a child's unearned income above $2,700 (for 2026) at the parent's rate. It reaches children under 18, and children who are 18 or full-time students under 24 if their earned income does not exceed half their support. A gain on gifted shares is unearned income. A child outside those groups is taxed at the child's own rates, and the strategy works if the child's taxable income, gain included, stays within the 0% band.\n\n**Applied here.** The 17-year-old is under 18. The 18-year-old earns only a third of his support. The 22-year-old is a full-time student supported by her parents. All three are within the kiddie tax, so their gains above $2,700 would be taxed at Kai and Lennox's rate. The 20-year-old is past 18 and not a student, so the kiddie tax cannot reach her, and her gain is taxed at 0%. The gift must also be real: the shares and the proceeds belong to her.\n\nSee [Gifts of Appreciated Shares to Family](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#gifts-of-appreciated-shares-to-family).",
+      "followups": [
+        "What counts as unearned income for the kiddie tax?",
+        "Does the child keep the parents' holding period?",
+        "What happens if the child gives the proceeds back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00864.mcq-explain-choices": 1,
+    "MCQ-TCP-00864.mcq-concept": 1
+  }
+}

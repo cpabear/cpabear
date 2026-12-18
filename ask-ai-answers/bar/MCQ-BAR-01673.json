@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01673",
+  "hash": "9ed04dca8a6c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01673.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,260,000. The governmental fund balance sheet reports only current financial resources and the claims against them.\n\n**$1,260,000.** This is the answer: cash and investments $900,000, net property taxes receivable $300,000, due from the road fund $40,000, and prepaid insurance $20,000. Receivables, amounts due from other funds, and prepaid items are all on the chapter's list of fund balance sheet assets.\n\n**$1,410,000.** This adds the $150,000 of pension deferred outflows. Those deferred outflows go with the net pension liability, a long-term liability reported only in the government-wide statements. The funds report neither; the reconciliation from fund balance to net position adds the deferred outflows and subtracts the liability.\n\n**$1,860,000.** This adds the $600,000 of police vehicles. Under the current financial resources focus, capital assets are not reported in a governmental fund. Buying the vehicles was a capital outlay expenditure, and they appear only in the government-wide statements, net of depreciation.\n\n**$2,010,000.** This adds both the vehicles and the pension deferred outflows. That follows the economic resources focus of the government-wide statement of net position, not the current financial resources focus of the fund balance sheet.\n\n| Item | On the fund balance sheet? |\n|---|---|\n| Cash and investments | Yes |\n| Property taxes receivable, net | Yes |\n| Due from the road fund | Yes |\n| Prepaid insurance | Yes |\n| Police vehicles | No |\n| Pension deferred outflows | No |",
+      "followups": [
+        "How is the prepaid insurance classified in fund balance?",
+        "How does the reconciliation treat the police vehicles?",
+        "Which liabilities are left off the fund balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01673.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the current financial resources measurement focus puts on a governmental fund balance sheet.\n\nThe idea: the fund balance sheet shows resources the government can use soon and the claims that will be paid from them. Items tied to long-lived assets, or to obligations paid years from now, stay off it.\n\nThe rule: the balance sheet follows Assets + Deferred Outflows of Resources = Liabilities + Deferred Inflows of Resources + Fund Balances. Its assets are items such as cash and investments, receivables, amounts due from other funds, inventories, and prepaid items. Capital assets, bonds and notes payable, the net pension and OPEB liabilities, and interest accrued on long-term debt that is not yet due are not on it; they appear only in the government-wide statement of net position. Pension deferred outflows go with the net pension liability, so they are not in the funds either, and the reconciliation to net position adds them back.\n\nApplied to Grizzly County: cash and investments ($900,000), net property taxes receivable ($300,000), the amount due from the road fund ($40,000), and prepaid insurance ($20,000) are current financial resources. The police vehicles are capital assets, and the pension deferred outflows relate to a long-term liability. Total assets and deferred outflows are $900,000 + $300,000 + $40,000 + $20,000 = $1,260,000.\n\nThe chapter lists the components in [Balance Sheet: Format and Components](/bar/governmental-financial-statements/governmental-funds-financial-statements#balance-sheet-format-and-components).",
+      "followups": [
+        "Where do the police vehicles appear in Grizzly County's statements?",
+        "Why is accrued interest not yet due left off?",
+        "Does the road fund report a matching liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01673.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the current financial resources.** Cash and investments $900,000, property taxes receivable (net) $300,000, due from the road fund $40,000, prepaid insurance $20,000.\n2. **Add them.** $900,000 + $300,000 + $40,000 + $20,000 = $1,260,000.\n3. **Exclude capital assets.** The $600,000 of police vehicles is reported only government-wide.\n4. **Exclude pension deferred outflows.** The $150,000 goes with the net pension liability, which the funds do not report.\n\nTotal assets and deferred outflows are $1,260,000. On the exam, ask of each item whether it is a current financial resource; if not, it belongs only in the government-wide statements.",
+      "followups": [
+        "What would the statement of net position report instead?",
+        "Does the road fund report a matching liability?",
+        "Which fund balance classification covers prepaid insurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01673.mcq-explain-choices": 1,
+    "MCQ-BAR-01673.mcq-concept": 1,
+    "MCQ-BAR-01673.mcq-steps": 1
+  }
+}

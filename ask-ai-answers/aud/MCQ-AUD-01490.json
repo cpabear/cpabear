@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01490",
+  "hash": "13ab6d5fa63c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01490.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Agreeing selected items' dates and aging categories to source documents.\" An invoice's date decides its aging category, so the way to test whether invoices sit in the right category is to compare that field with the original documents.\n\n**Agreeing selected items' dates and aging categories to source documents.** This is the answer. Agreeing key fields of selected items to original source documents tests accuracy. For an aging report, the date is the field that matters, because it places each invoice in a category, so the auditor compares each selected date with the invoice and shipping documents and checks the category it falls in. A selection that reaches different customers, categories, and dollar ranges, plus large or unusual items, would show whether invoices are aged as newer than they are.\n\n**Footing the aging categories and agreeing the total to the general ledger.** The total already agrees. Footing tests the report's arithmetic, and agreement with the ledger shows completeness in total. An invoice placed in the current column instead of the over-90 column leaves every total unchanged, so neither test can find it.\n\n**Obtaining a credit report on Bear's largest customer.** A credit report obtained directly from a credit agency is reliable external evidence, but it answers a different question: whether a customer can pay. It does not test whether Bear's report dates each invoice correctly.\n\n**Comparing the share of receivables over 90 days with last year's.** An analytic like this could hint that something has shifted, but it cannot show which invoices, if any, are in the wrong category, and a real change in customers' paying habits could explain any shift.\n\nThe 2,140 invoices and the $6,480,000 total matter only in one way: the total already agrees, so another test at the level of the total adds nothing.",
+      "followups": [
+        "Which documents best support an invoice's date?",
+        "How should I choose which invoices to agree?",
+        "Does agreeing items to invoices test the report's completeness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01490.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the most direct procedure for validating data: agreeing information to original sources.\n\nIn plain English, a report can add up and agree with the ledger while individual lines are wrong. To find out whether the lines are right, the auditor goes back to the documents that created them.\n\nThe rule: the auditor selects items from the data and agrees them to original source documents such as invoices, contracts, purchase orders, or receipts. Comparing the key fields (date, amount, customer or vendor, description) tests accuracy, and finding legitimate support tests authenticity. Selections should cover different periods, transaction types, and dollar ranges, plus any large or unusual items, so the test reaches the parts of the data that matter most.\n\nApplied to Bear: the aging report comes from Bear's own ERP system, so it is internal information that needs testing. Its total already agrees with the ledger, which shows completeness in total but says nothing about which category each invoice is in. The concern is that some invoices look newer than they are, which would understate the allowance. The field that decides an invoice's category is its date, so the auditor agrees the dates of selected invoices to the invoices and shipping documents and checks that each one sits in the right aging category.\n\nSee [Agreeing Information to Original Sources](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#agreeing-information-to-original-sources), and the receivables aging example in [Internal vs. External Sources](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#internal-vs-external-sources).",
+      "followups": [
+        "What does finding legitimate support for an item test?",
+        "Why can't agreeing to the ledger reveal misaged invoices?",
+        "How do tested IT general controls reduce this testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01490.mcq-explain-choices": 1,
+    "MCQ-AUD-01490.mcq-concept": 1
+  }
+}

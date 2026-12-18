@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01063",
+  "hash": "0005ffe4d518",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01063.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.50%; 2.00%. The false acceptance rate is the share of unauthorized attempts the system wrongly accepts, and the false rejection rate is the share of authorized attempts it wrongly rejects. Each rate uses its own group's attempts as the base.\n\n**0.25%; 1.67%.** This divides both error counts by all 2,400 attempts: 6 ÷ 2,400 = 0.25% and 40 ÷ 2,400 = 1.67%. Mixing the groups dilutes each rate with attempts that could never produce that kind of error: an enrolled employee cannot be falsely accepted, and a person who is not enrolled cannot be falsely rejected.\n\n**0.30%; 10.00%.** This divides each error count by the other group's attempts: 6 ÷ 2,000 = 0.30% and 40 ÷ 400 = 10.00%. False acceptances happen to people who are not enrolled, so they are measured against those 400 attempts; false rejections happen to enrolled employees, so they are measured against those 2,000.\n\n**1.50%; 2.00%.** This is the answer. False acceptance rate: 6 ÷ 400 = 1.50%. False rejection rate: 40 ÷ 2,000 = 2.00%.\n\n**2.00%; 1.50%.** These are the right two rates in the wrong order. Turning away enrolled employees is false rejection, and letting in people who are not enrolled is false acceptance.\n\nThe vendor's crossover error rate of 1.80% does not enter the computation. It is the point at which the two rates are equal, useful for comparing the accuracy of systems, but it is not a rate the trial produced.",
+      "followups": [
+        "What does a lower crossover error rate tell you?",
+        "How does a stricter setting change FAR and FRR?",
+        "Which error rate matters more for a data center?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01063.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the error rates used to judge biometric systems.\n\nIn plain English: a biometric system can fail in two ways. It can let in someone it should keep out, or keep out someone it should let in. Each failure is counted against the people who could suffer it.\n\nThe rule:\n\n- The **false acceptance rate (FAR)** is the share of unauthorized users wrongly let in.\n- The **false rejection rate (FRR)** is the share of authorized users wrongly kept out.\n- The **crossover error rate (CER)** is the point at which the two are equal. A lower CER means a more accurate system.\n\nApplied to Kodiak's trial: the people who were not enrolled are the unauthorized group. They made 400 attempts, and 6 were accepted, so FAR = 6 ÷ 400 = 1.50%. The enrolled employees are the authorized group. They made 2,000 attempts, and 40 were rejected, so FRR = 40 ÷ 2,000 = 2.00%. The vendor's CER of 1.80% describes where the two rates meet; it is used to compare systems, not to compute the trial's rates.\n\nFor a data center, Kodiak may prefer a stricter setting, which lets in fewer unauthorized users but turns away more authorized ones: turning away an employee now and then is better than letting in an intruder.\n\nThe chapter's section on [Identification and Authentication](/isc/security/mitigation#identification-and-authentication) covers these rates along with the three factor categories.",
+      "followups": [
+        "How do you compare readers with different factory settings?",
+        "Which factor category does a facial scan belong to?",
+        "Is a fingerprint plus a facial scan multi-factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01063.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the attempts into two groups.** Enrolled employees are authorized: 2,000 attempts. People not enrolled are unauthorized: 400 attempts.\n2. **Match each error to its group.** Accepting someone not enrolled is a false acceptance: 6. Rejecting an enrolled employee is a false rejection: 40.\n3. **Compute the false acceptance rate.** 6 ÷ 400 = 0.015 = 1.50%.\n4. **Compute the false rejection rate.** 40 ÷ 2,000 = 0.020 = 2.00%.\n5. **Set aside the crossover error rate.** The vendor's 1.80% compares systems; it does not enter the trial's rates.\n6. **Answer in the order asked.** False acceptance first, then false rejection: 1.50%; 2.00%.\n\nThe answer is 1.50%; 2.00%. On the exam, write each rate as errors over the attempts of the group that could make that error, and check the order the question asks for before picking a pair.",
+      "followups": [
+        "What would FAR be if 10 of the 400 succeeded?",
+        "Why do vendors quote the crossover error rate?",
+        "What happens to FRR when the system is made stricter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01063.mcq-explain-choices": 1,
+    "MCQ-ISC-01063.mcq-concept": 1,
+    "MCQ-ISC-01063.mcq-steps": 1
+  }
+}

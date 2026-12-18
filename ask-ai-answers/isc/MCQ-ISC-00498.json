@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00498",
+  "hash": "1b6938ea6391",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00498.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 7 days; 30 days. A score of 9.0 is the bottom of the critical range (9.0-10.0), and 7.0 is the bottom of the high range (7.0-8.9). Bear's policy gives critical vulnerabilities 7 days and high ones 30 days.\n\n**7 days; 30 days.** This is the answer. Each CVSS range includes its lower boundary, so 9.0 is critical and 7.0 is high, and the policy's deadlines for those ratings are 7 days and 30 days.\n\n**7 days; 90 days.** This gets the 9.0 right but rates 7.0 as medium. The medium range is 4.0-6.9, so it ends at 6.9, and 7.0 is the first score in the high range.\n\n**30 days; 30 days.** This gets the 7.0 right but rates 9.0 as high. The high range is 7.0-8.9, so it ends at 8.9, and 9.0 is the first score in the critical range.\n\n**30 days; 90 days.** This puts both scores in the band below, as if each range began just above its boundary. Each range starts at its boundary: 9.0 is critical, not high, and 7.0 is high, not medium.\n\nThe other two vulnerabilities, 8.9 on the public web server (high, 30 days) and 6.9 on the printer (medium, 90 days), test the same boundaries from the other side, but the question asks only about 9.0 and 7.0. The systems named, payroll server and file server, also do not change the answer: they matter when Bear decides the order of work within each deadline, but under this policy the deadline depends only on the rating.",
+      "followups": [
+        "Which vulnerability should Bear fix first within the 30 days?",
+        "What does a CVSS score of 0.0 mean?",
+        "How does a CVE identifier relate to a CVSS score?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00498.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how CVSS scores turn into severity ratings, and how a patch policy uses them.\n\nVulnerability management runs as a cycle: discover, scan, assess and prioritize, remediate, verify. In the prioritizing step, two public resources help. **CVE** gives each publicly known vulnerability a standard identifier. The **Common Vulnerability Scoring System (CVSS)** rates its severity from 0.0 to 10.0. A good policy then sets remediation deadlines by severity, such as applying critical patches within days. Here are the CVSS bands next to Bear's deadlines:\n\n| CVSS score | Severity | Bear's deadline |\n|---|---|---|\n| 0.0 | None | Not stated |\n| 0.1-3.9 | Low | Not stated |\n| 4.0-6.9 | Medium | 90 days |\n| 7.0-8.9 | High | 30 days |\n| 9.0-10.0 | Critical | 7 days |\n\nEach band includes its lower boundary, so a score that falls exactly on a boundary belongs to the higher band. The 9.0 on the payroll server is critical, the lowest critical score, and must be fixed within 7 days. The 7.0 on the internal file server is high, the lowest high score, and must be fixed within 30 days. The 8.9 and 6.9 vulnerabilities sit just below those boundaries, in the high and medium bands, which is why the question includes them.\n\nThe importance of each system still matters in the assess-and-prioritize step, where it sets the order of work within each deadline. But under Bear's policy the rating alone sets the deadline. See [Vulnerability Management](/isc/security/mitigation#vulnerability-management).",
+      "followups": [
+        "Why does patch management matter so much here?",
+        "What deadline applies to a low-rated vulnerability?",
+        "How does Bear confirm each fix worked?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00498.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write down the CVSS bands.** Low 0.1-3.9, medium 4.0-6.9, high 7.0-8.9, critical 9.0-10.0. Each band starts at a score ending in .0.\n2. **Rate the 9.0 vulnerability.** 9.0 is the lower boundary of the critical band (9.0-10.0), so it is critical, not high.\n3. **Rate the 7.0 vulnerability.** 7.0 is the lower boundary of the high band (7.0-8.9), so it is high, not medium.\n4. **Match each rating to Bear's policy.** Critical: within 7 days. High: within 30 days.\n5. **Set aside what the question does not ask.** The 8.9 (high, 30 days) and 6.9 (medium, 90 days) vulnerabilities are not part of the question, and under this policy the affected system does not change a deadline.\n6. **Answer in the order asked.** The question says \"respectively,\" so the 9.0 deadline comes first: 7 days; 30 days.\n\nOn the exam, a score that lands exactly on a boundary belongs to the higher band. Every wrong choice here comes from dropping a boundary score into the band below.",
+      "followups": [
+        "What rating would a 4.0 score get?",
+        "Would the payroll server change the 7-day deadline?",
+        "What if Bear's policy rated by system importance too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00498.mcq-explain-choices": 1,
+    "MCQ-ISC-00498.mcq-concept": 1,
+    "MCQ-ISC-00498.mcq-steps": 1
+  }
+}

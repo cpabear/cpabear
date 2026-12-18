@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01297",
+  "hash": "381177cb893e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01297.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,000. Form 4797 splits each sale: gain on equipment up to the depreciation taken is §1245 recapture, ordinary income on page 1; gain above it, and gain on business property held more than a year with no recapture, is §1231 gain on Schedule K, line 10. Property held one year or less produces ordinary income on page 1.\n\n**$10,000.** This treats the land's $24,000 gain as a capital gain. Land used in the business and held more than a year is §1231 property even though it is not depreciated, so its gain belongs on line 10.\n\n**$24,000.** This treats the machine's whole $60,000 gain as recapture and counts only the land. Recapture is limited to the $50,000 of depreciation taken, so the $10,000 by which the price exceeds the original cost is §1231 gain.\n\n**$34,000.** This is the answer: the machine's $10,000 of §1231 gain plus the land's $24,000. The truck's $30,000 gain is less than its $40,000 of depreciation, so it is all recapture, and the forklift was held only seven months.\n\n**$37,000.** This adds the forklift's $3,000 gain ($27,000 - $24,000 adjusted basis). Business property held one year or less is not §1231 property; its gain is ordinary income that flows from Form 4797, Part II, to page 1, line 6.\n\n| Asset | Gain | Ordinary, page 1 | §1231, Schedule K, line 10 |\n|---|---:|---:|---:|\n| Truck | $30,000 | $30,000 | $0 |\n| Machine | $60,000 | $50,000 | $10,000 |\n| Forklift | $3,000 | $3,000 | $0 |\n| Land | $24,000 | $0 | $24,000 |\n| Total | $117,000 | $83,000 | $34,000 |",
+      "followups": [
+        "What if the forklift had been held for 13 months?",
+        "How would a loss on the land be reported?",
+        "What if Polar had sold a building instead of land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-01297.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how a sale of business property splits between page 1 and Schedule K.\n\nThe idea: ordinary income from a sale belongs in ordinary business income, but §1231 gain or loss is separately stated, because each owner nets it with his or her own §1231 items.\n\nThe rules, applied through Form 4797:\n\n- **§1245 recapture.** Gain on equipment up to the depreciation taken is ordinary income. It flows from Form 4797, Part II, to page 1 (line 6 of Form 1065).\n- **Short holding period.** Gain or loss on business property held one year or less is also ordinary and goes to page 1.\n- **§1231 gain or loss.** Gain above the recapture, and gain or loss on business property held more than a year with no recapture, goes from Form 4797, Part I, to Schedule K (line 10 of Form 1065).\n\nApplied to Polar:\n\n- The truck's gain ($50,000 - $20,000 = $30,000) is below its $40,000 of depreciation, so it is all recapture.\n- The machine's gain ($100,000 - $40,000 = $60,000) is $50,000 of recapture and $10,000 of §1231 gain.\n- The forklift was held seven months, so its $3,000 gain is ordinary.\n- The land, held six years, gives $24,000 of §1231 gain.\n\nSchedule K, line 10, is $10,000 + $24,000 = $34,000, and page 1 gets $30,000 + $50,000 + $3,000 = $83,000. See [Sales of business property](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#sales-of-business-property).",
+      "followups": [
+        "Why does a building's straight-line depreciation create no recapture here?",
+        "What is unrecaptured §1250 gain, and where is it reported?",
+        "How is a sale of §179 property reported to the partners?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-01297.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute each adjusted basis.** Truck $60,000 - $40,000 = $20,000; machine $90,000 - $50,000 = $40,000; forklift $30,000 - $6,000 = $24,000; land $80,000.\n2. **Compute each gain.** Truck $50,000 - $20,000 = $30,000; machine $100,000 - $40,000 = $60,000; forklift $27,000 - $24,000 = $3,000; land $104,000 - $80,000 = $24,000.\n3. **Set aside short-term property.** The forklift was held seven months, so its $3,000 is ordinary income on page 1.\n4. **Split the equipment gains.** Truck: recapture is the lesser of the $30,000 gain and $40,000 of depreciation, so all $30,000 is recapture. Machine: $50,000 recapture and $60,000 - $50,000 = $10,000 of §1231 gain.\n5. **Add the land.** Its $24,000 gain is §1231 gain.\n6. **Total line 10.** $10,000 + $24,000 = $34,000.\n\nExam habit: build a table with each asset's gain, recapture, and §1231 portion before you read the choices.",
+      "followups": [
+        "What would page 1, line 6, show for these sales?",
+        "What if the machine had sold for $35,000?",
+        "How do the partners treat the net §1231 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01297.mcq-explain-choices": 2,
+    "MCQ-REG-01297.mcq-concept": 2,
+    "MCQ-REG-01297.mcq-steps": 2
+  }
+}

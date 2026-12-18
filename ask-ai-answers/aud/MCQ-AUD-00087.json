@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00087",
+  "hash": "6c2248d656ea",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00087.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate whether the shortfall keeps it from the audit's overall objectives. When an objective in a relevant AU-C section cannot be achieved, AU-C 200 sends the auditor back to the big picture before deciding anything about the opinion or the engagement.\n\n**Withdraw from the engagement, because a GAAS objective was not achieved.** Withdrawal is one possible outcome, not the automatic one. The auditor first evaluates the effect. Only if the shortfall prevents it from achieving the overall objectives does it modify the opinion or withdraw, where withdrawal is possible.\n\n**Evaluate whether the shortfall keeps it from the audit's overall objectives.** This is the answer. The overall objectives are to obtain reasonable assurance about the financial statements as a whole and to report on them as GAAS require. Whether Ursa's audit can still meet them decides what happens next.\n\n**Continue the audit unchanged, because every required procedure was performed.** The objectives are a check on the requirements. Having followed a section's requirements, the auditor asks whether its objective was met. Performing the required procedures does not settle the matter when the objective has not been met.\n\n**Disclose in the auditor's report which section's objective was not achieved.** The auditor's report does not list unmet objectives. The auditor evaluates the effect on the overall objectives, and the failure is documented in the audit file as a significant finding or issue.\n\n\"No other part of the audit is affected so far\" is a reminder that the evaluation has not been done yet; it does not answer it.",
+      "followups": [
+        "What are the audit's overall objectives?",
+        "When does a missed objective lead to a modified opinion?",
+        "How is the failure documented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00087.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the objectives in the AU-C sections work. Each section states an objective, a summary of what the auditor is trying to accomplish in that area, and AU-C 200 tells the auditor to use those objectives in planning and performing the audit.\n\nThe objectives work as a check on the requirements. Following a section's procedures is not the end of the job: the auditor asks whether the section's objective has been met, and whether more procedures are needed to meet it.\n\nWhen an objective cannot be achieved, the rule runs in a set order:\n\n1. **Evaluate.** Does the shortfall prevent the auditor from achieving its overall objectives, reasonable assurance about the financial statements as a whole and a report as GAAS require?\n2. **Respond.** If it does, the auditor modifies the opinion or withdraws, where withdrawal is possible under applicable law or regulation. If it does not, the audit continues to an opinion that fits the evidence.\n3. **Document.** Either way, the failure is a significant finding or issue.\n\nUrsa's auditor has performed every required procedure in the section and still concluded the objective was not achieved. The next step is the first one: evaluate whether the shortfall keeps it from the audit's overall objectives. Withdrawal and report changes come later, if at all. See [When an Objective Cannot Be Achieved](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#when-an-objective-cannot-be-achieved).",
+      "followups": [
+        "What if the shortfall does prevent the overall objectives?",
+        "Is a missed objective documented even with an unmodified opinion?",
+        "How do objectives tell the auditor more work is needed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00087.mcq-explain-choices": 1,
+    "MCQ-AUD-00087.mcq-concept": 1,
+    "MCQ-AUD-00087.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01367",
+  "hash": "2fbccae24e6c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01367.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the brochure whose only call to action is to send a donation. Joint costs may be allocated only if the activity meets all three criteria (purpose, audience, and content), and a call for money alone fails purpose and content.\n\n**Recipients who recently adopted pets.** This supports allocation. The audience criterion fails when the audience is chosen mainly for its ability or likelihood to give. New pet owners were chosen because they need and can act on the program message, so the audience criterion is met.\n\n**Urges readers to spay or neuter their pets.** This also supports allocation. It is a call for a specific action that helps accomplish the mission, fewer unwanted animals, which is what the purpose and content criteria look for, like the chapter's \"read to your child every day.\"\n\n**Includes a reply card asking for donations.** This does not block allocation. Every joint activity includes a fundraising element; that is why its costs are joint. The question is whether the activity also has a real program component.\n\n**Only call to action is to send a donation.** This is the answer. Without a call for an action that furthers the mission, the brochure is a fundraising piece that happens to describe the shelter's work. The purpose and content criteria fail, and when any criterion fails, every cost of the activity, including the cost of its descriptive content, is fundraising expense.",
+      "followups": [
+        "How is the cost split when all three criteria are met?",
+        "What if the audience were past donors who also adopted pets?",
+        "Does describing the mission count as program content?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01367.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the criteria for allocating the joint costs of an activity that mixes program and fundraising.\n\n**The idea.** A mailing can educate the public and ask for money at the same time. An NFP would like to report part of its cost as program services, but that is easy to abuse: a plain appeal for money could be dressed up as education. So the costs may be split only when the program part is real.\n\n**The rule.** Joint costs may be allocated between functions only if the activity meets all three criteria: purpose, audience, and content. The purpose and content criteria require a call for a specific action that helps accomplish the mission, such as \"read to your child every day,\" rather than only asking for money. The audience criterion fails if the audience was chosen mainly for its ability or likelihood to give, unless it was also chosen because it needs or can act on the program message. If any criterion fails, all costs of the activity are fundraising.\n\n**Applied here.** A brochure whose only call to action is to donate fails the purpose and content criteria, so its whole cost is fundraising expense. A mission-related call to action, an audience of new pet owners, and a reply card are all consistent with allocation.\n\nSee [Joint Cost Allocation](/far/specialized-reporting/not-for-profit-accounting#joint-cost-allocation).",
+      "followups": [
+        "What share goes to programs when the criteria are met?",
+        "Is a list of past donors always a failing audience?",
+        "How are a failed joint activity's costs reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01367.mcq-explain-choices": 1,
+    "MCQ-FAR-01367.mcq-concept": 1,
+    "MCQ-FAR-01367.mcq-remember": 1
+  }
+}

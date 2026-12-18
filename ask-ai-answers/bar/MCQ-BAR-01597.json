@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01597",
+  "hash": "be80e5194567",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01597.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Panda may apply hedge accounting from April 1, Year 1. Hedge accounting normally requires documentation at inception, but private companies that are not financial institutions get more time for this kind of swap.\n\n**From April 1, Year 1.** This is right. Panda uses the simplified hedge accounting approach for a pay-fixed, receive-variable swap that hedges a variable-rate borrowing. Such a company may complete its hedge documentation as late as the date its financial statements are available to be issued. Panda finished on February 15, Year 2, before its Year 1 statements were available to be issued on March 20, Year 2, so the hedge counts from inception.\n\n**Only from February 15, Year 2.** This applies the rule for a public business entity, which can apply hedge accounting only from the date it designates and documents the hedge. Panda's relief lets later documentation count from inception.\n\n**Not to the swap at all.** Late documentation rules out hedge accounting only when no relief applies. Panda qualifies for the private company relief and met its deadline.\n\n**Needed to document by December 31, Year 1.** The deadline under the relief is not the balance sheet date. It is the date the financial statements are available to be issued, March 20, Year 2.\n\n| Entity | Documentation deadline |\n|---|---|\n| Public business entity | At inception |\n| Private company, not a financial institution, simplified approach for this swap | When the financial statements are available to be issued |",
+      "followups": [
+        "What relief do private companies get for their other hedges?",
+        "What must the hedge documentation include?",
+        "What if Panda finished documenting on April 1, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01597.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the documentation requirement for hedge accounting and the relief private companies get from it.\n\nHedge accounting is elective, and it must be earned. One of its requirements is formal designation and documentation at the inception of the hedge: the hedging instrument, the hedged item, the risk being hedged, the risk management objective and strategy, and how effectiveness will be assessed. Documenting up front keeps companies from choosing hedge accounting after they see which way the derivative moved. If the documentation is missing at inception, a public business entity cannot apply hedge accounting until it designates and documents the hedge.\n\nPrivate companies that are not financial institutions get more time:\n\n- One that uses the simplified hedge accounting approach for a pay-fixed, receive-variable interest rate swap that hedges a variable-rate borrowing may complete its documentation as late as the date its financial statements are available to be issued.\n- For their other hedges, such companies may document the method of assessing effectiveness, and perform the first assessment, by that date.\n\nPanda is a private company, not a financial institution, using the simplified approach for exactly that kind of swap. It finished documenting on February 15, Year 2, before its Year 1 statements were available to be issued on March 20, Year 2. So it applies hedge accounting from April 1, Year 1, the day it entered the swap.\n\nSee [Qualifying for Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#qualifying-for-hedge-accounting) for all the requirements.",
+      "followups": [
+        "What makes a forecasted transaction an eligible hedged item?",
+        "How effective must a hedge be to qualify?",
+        "What happens if the hedge later stops being highly effective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01597.mcq-explain-choices": 1,
+    "MCQ-BAR-01597.mcq-concept": 1
+  }
+}

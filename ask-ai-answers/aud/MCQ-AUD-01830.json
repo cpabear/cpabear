@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01830",
+  "hash": "656e0381f884",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01830.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the statement that the CPA is not aware of any material modifications needed to the schedule. A review gives limited assurance, and its report ends with that negative-form conclusion.\n\n**In our opinion, the schedule is presented in accordance with the criteria.** This is the opinion of an examination, which gives reasonable assurance through extensive procedures. Grizzly asked for limited assurance at less cost, and the CPA performed mainly inquiry and analytical procedures, which cannot support an opinion. A review report in fact states that no opinion is expressed.\n\n**We are not aware of any material modifications needed to the schedule.** This is the answer. The full conclusion reads: \"Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria].\" It is called negative assurance because it says what the practitioner did not find rather than what is true.\n\n**We express no opinion, conclusion, or any form of assurance on the schedule.** This is compilation language. A compilation gives no assurance, but a review gives limited assurance and does express a conclusion.\n\n**We traced each complaint in the schedule to the log and found no exceptions.** Listing a procedure and its findings is how an agreed-upon procedures report reads. That report gives no conclusion, and users draw their own. A review report ends with a conclusion instead.\n\nA review is allowed here because a complaint schedule is not prospective financial information, internal control, or compliance, the three subject matters the SSAEs bar from review.",
+      "followups": [
+        "What else must a review report state besides the conclusion?",
+        "Why can't a CPA review a financial forecast?",
+        "When would a review report restrict its use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01830.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a review engagement under AT-C 210 reports.\n\nThe idea: a review sits in the middle of the assurance ladder. Users get some comfort at a lower cost than an examination, and the report says so carefully: the practitioner does not say the subject matter is right, only that nothing came to light suggesting it needs material changes.\n\nThe rule: a review under AT-C 210, as revised by SSAE 22, provides limited assurance. The practitioner performs mainly inquiry and analytical procedures. The report follows the examination report's structure, with a title that includes the word \"independent\" and a statement that the practitioner is independent, but it states that a review is substantially less in scope than an examination and that no opinion is expressed. It ends with a negative-form conclusion: \"Based on our review, we are not aware of any material modifications that should be made to [the subject matter] in order for it to be in accordance with [the criteria].\"\n\nApplied to Grizzly: the company wanted limited assurance at less cost, its complaint schedule is a subject matter the SSAEs allow to be reviewed, and the CPA's inquiry and analytical procedures turned up nothing that needs to change. The report therefore ends with the negative-form conclusion, not with an opinion, a compilation's disclaimer of assurance, or a list of findings.\n\nSee [Review Engagements](/aud/attestation-and-review-engagements/attestation-engagements#review-engagements) for the report's wording and the subject matters that cannot be reviewed.",
+      "followups": [
+        "Why are internal control and compliance excluded from reviews?",
+        "How does limited assurance differ from reasonable assurance?",
+        "What would an examination of this schedule add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01830.mcq-explain-choices": 1,
+    "MCQ-AUD-01830.mcq-concept": 1
+  }
+}

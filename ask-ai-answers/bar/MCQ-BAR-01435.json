@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01435",
+  "hash": "cb8d03509636",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01435.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Character. The five Cs split a credit decision into separate questions, and character asks whether the customer will try to pay, as distinct from whether it can.\n\n**Capacity.** Capacity is the ability to pay from the cash the business generates, judged from cash flow from operations and debt service coverage. Sun Bear's operating cash flow covers its loan payments three times over, so its capacity is strong.\n\n**Capital.** Capital is the financial cushion, judged from equity and the debt-to-equity ratio. Sun Bear's low debt-to-equity ratio shows a solid cushion.\n\n**Conditions.** Conditions are how the economy and the industry will affect the customer. A strong regional economy is a favorable condition, not a concern.\n\n**Character.** This is the answer. Character is the willingness to pay, judged from payment history, credit reports, and trade references. Two trade references say Sun Bear pays 60 days late and disputes invoices to delay payment even though it has the cash. That is a customer that can pay but chooses not to pay on time.\n\nThe chapter's own example runs the other way: a customer with a spotless record (strong character) whose operating cash flow barely covered its loan payments (weak capacity). Here strong financial figures do not make up for a record of paying late on purpose. Panda might grant a small limit or ask for collateral until the record improves.",
+      "followups": [
+        "What evidence would show weak capacity instead?",
+        "How could collateral reduce Panda's risk here?",
+        "How do the five Cs relate to credit standards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01435.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the five Cs of credit, the framework credit managers use to judge whether one customer meets the company's credit standards.\n\n| C | Question it answers |\n|---|---|\n| Character | Will the customer try to pay? |\n| Capacity | Can it pay from the cash its business generates? |\n| Capital | How large a financial cushion does it have? |\n| Collateral | What secures the debt if it does not pay? |\n| Conditions | How will the economy and its industry affect it? |\n\nThe key distinction is between the first two: character is about willingness to pay, and capacity about ability. A customer can be strong on one and weak on the other, so a credit manager weighs them separately.\n\nSun Bear has strong capacity (operating cash flow covers its loan payments three times), strong capital (low debt to equity), and favorable conditions (a strong regional economy). But its trade references say it pays 60 days late and disputes invoices to delay payment while it has the cash. That is a weakness in character, and it is Panda's main concern: a customer that is able to pay but slow to do so still ties up Panda's money and raises its collection costs.\n\nSee [Setting Credit Standards: The Five Cs of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#setting-credit-standards-the-five-cs-of-credit).",
+      "followups": [
+        "Which evidence best shows a customer's capacity?",
+        "How does loosening credit standards affect bad debts?",
+        "What does collateral add to a credit decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01435.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember the **five Cs of credit**: Character, Capacity, Capital, Collateral, and Conditions. Then split the two that are easiest to confuse:\n\n- **Character** is \"will they pay?\" (willingness): payment history, credit reports, trade references.\n- **Capacity** is \"can they pay?\" (ability): cash flow from operations, debt service coverage.\n\nThe other three describe the cushion (capital), the security (collateral), and the outside world (conditions).\n\nIn this question, every figure says Sun Bear can pay, and the trade references say it chooses to pay late. \"Can, but won't\" points to character.",
+      "followups": [
+        "What if Sun Bear paid on time but lacked cash?",
+        "Which C does a pledged asset address?",
+        "How would a recession show up in the five Cs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01435.mcq-explain-choices": 1,
+    "MCQ-BAR-01435.mcq-concept": 1,
+    "MCQ-BAR-01435.mcq-remember": 1
+  }
+}

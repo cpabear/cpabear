@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00355",
+  "hash": "8c8919472abc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00355.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. Outside basis takes the increases first, then the distributions, and the loss comes last, limited to whatever basis is left.\n\n**$25,000.** This is the answer. The $5,000 of tax-exempt interest raises Jamie's basis from $40,000 to $45,000. The $10,000 of cash and the $10,000 decrease in Jamie's share of Grizzly's liabilities, which is treated as a cash distribution, bring it down to $45,000 - $20,000 = $25,000. Jamie deducts $25,000 of the loss, basis falls to zero, and $60,000 - $25,000 = $35,000 is suspended.\n\n**$35,000.** This subtracts the $10,000 of cash but not the $10,000 drop in Jamie's share of liabilities: $45,000 - $10,000 = $35,000. A decrease in a partner's share of partnership liabilities is a deemed cash distribution and reduces basis just like the real cash.\n\n**$45,000.** This applies the loss before the distributions, so the loss gets all of the $45,000 of basis after the tax-exempt interest. Distributions come before losses. The order protects the distributions from becoming taxable, and the cost is that the loss gets only what they leave.\n\n**$60,000.** This deducts the whole loss. A partner's loss is limited to outside basis, and Jamie does not have $60,000 of it. The excess is not lost; it carries forward until Jamie has basis again.\n\nThe at-risk and passive activity limits come after the basis limit, and the question sets them aside.",
+      "followups": [
+        "What happens to Jamie's $35,000 suspended loss next year?",
+        "Why does a liability decrease count as cash?",
+        "Would the cash be taxable if the loss came first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00355.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order in which a partner's outside basis is adjusted, and the rule that basis limits the loss a partner can deduct.\n\nOutside basis is the partner's investment in the partnership for tax purposes. It goes up with what the partner puts in and earns, and down with what the partner takes out and loses. Debt counts too: a partner's share of partnership liabilities is treated as cash the partner contributed, so a drop in that share is treated as cash the partner received.\n\nThe rule has three parts:\n\n1. Apply the increases first (contributions, income, tax-exempt income, a larger share of liabilities).\n2. Then subtract distributions, including any decrease in the share of liabilities.\n3. Then subtract losses, but never below zero. A loss larger than the basis left is suspended and carried forward.\n\n| Jamie's outside basis | Amount |\n|---|---:|\n| Beginning of 2026 | $40,000 |\n| Plus tax-exempt interest | 5,000 |\n| Less cash distributed | (10,000) |\n| Less decrease in share of liabilities | (10,000) |\n| Basis available for the loss | $25,000 |\n\nSo Jamie deducts $25,000 of the $60,000 loss and carries $35,000 forward. See [What Changes Outside Basis](/tcp/entity-tax-compliance/partnerships#what-changes-outside-basis).",
+      "followups": [
+        "Do nondeductible expenses come before or after the loss?",
+        "How do the at-risk rules apply after basis?",
+        "What would an increase in Jamie's liability share do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00355.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning outside basis.** $40,000.\n2. **Add the increases.** Tax-exempt interest increases basis: $40,000 + $5,000 = $45,000.\n3. **Subtract the cash distribution.** $45,000 - $10,000 = $35,000. Basis covers it, so the cash is tax-free.\n4. **Subtract the deemed distribution.** The $10,000 decrease in Jamie's share of Grizzly's liabilities is treated as cash: $35,000 - $10,000 = $25,000.\n5. **Apply the loss last.** The $60,000 ordinary loss is limited to the $25,000 of basis left. Jamie deducts $25,000, and basis falls to zero.\n6. **Carry the rest forward.** $60,000 - $25,000 = $35,000 is suspended until Jamie has basis again.\n\nAnswer: $25,000.\n\nWhen a stem mentions a change in a partner's share of liabilities, treat it as cash in or cash out before you do anything else. It is an easy line to leave off a basis schedule.",
+      "followups": [
+        "What if Jamie's liability share had increased by $10,000?",
+        "What is Jamie's outside basis at the end of 2026?",
+        "What if the tax-exempt interest were $30,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00355.mcq-explain-choices": 1,
+    "MCQ-TCP-00355.mcq-concept": 1,
+    "MCQ-TCP-00355.mcq-steps": 1
+  }
+}

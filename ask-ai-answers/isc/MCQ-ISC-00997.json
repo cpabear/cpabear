@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00997",
+  "hash": "3887713d552a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00997.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the GDPR still applies, because the coded data is still personal data. Replacing names with codes while keeping the link table elsewhere is pseudonymization, and pseudonymized data remains personal data.\n\n**No longer applies, because the data is now anonymous.** This confuses pseudonymization with anonymization. Anonymous data can no longer be linked to anyone. Sun Bear keeps a table that links every code to a customer, so the people in the database are still identifiable.\n\n**Still applies, because the coded data is still personal data.** This is the answer. Pseudonymization means processing data so it cannot be linked to a person without additional information that is held separately. Sun Bear holds that information, so the coded records still relate to identifiable people and remain subject to the GDPR.\n\n**No longer applies, because the analysts cannot identify anyone.** Identifiability is not judged by what one team happens to see. Sun Bear, the controller, can link the codes back to its customers whenever it wants. Keeping the table out of the analysts' reach is a good safeguard, but it does not change what the data is.\n\n**Applies only to the key table.** The key table is personal data, but so is the coded database. The codes mean nothing without the table, but Sun Bear has both. Separating them protects the data; it does not take either one outside the GDPR.\n\nThe 40,000 customers and the encryption of the key system do not affect the answer. Pseudonymization reduces risk and is a sound protection measure, but the GDPR's principles, lawful bases, and data subject rights still apply to the coded database.",
+      "followups": [
+        "How is pseudonymized data different from anonymous data?",
+        "Does pseudonymization help if Sun Bear suffers a breach?",
+        "Is pseudonymization an example of data protection by design?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00997.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what pseudonymization is and what it is not. In plain English, pseudonymization swaps the names in a data set for codes and locks the code key away somewhere else. Someone looking at the coded data cannot tell who is who, but the organization that holds the key can put the names back.\n\nThe rule: the GDPR defines pseudonymization as processing personal data so that it cannot be linked to a person without additional information that is kept separately. Pseudonymized data is still personal data. Only data that can no longer be linked to an identifiable person at all falls outside the GDPR.\n\nApplied to Sun Bear:\n\n- The sales database replaces names and email addresses with random codes.\n- The table that links codes to customers sits in a separate, encrypted system.\n- Sun Bear holds that table, so it can identify every customer behind every code.\n\nThat is pseudonymization, not anonymization, so the head of analytics is wrong. The coded database is still personal data, and the GDPR still governs how Sun Bear processes it. What Sun Bear gains is a safer way to let analysts work: they study buying patterns without seeing who the customers are, which lowers the risk if the database is ever exposed.\n\nThe chapter's [Key Concepts](/isc/regulations-standards-and-frameworks#key-concepts) table defines pseudonymization alongside personal data, processing, and the other terms the GDPR builds on.",
+      "followups": [
+        "What makes data count as personal data under the GDPR?",
+        "Would deleting the key table make the data anonymous?",
+        "Which GDPR principle does pseudonymization support?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00997.mcq-explain-choices": 1,
+    "MCQ-ISC-00997.mcq-concept": 1
+  }
+}

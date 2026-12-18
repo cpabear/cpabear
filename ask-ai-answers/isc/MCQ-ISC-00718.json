@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00718",
+  "hash": "7ad1114c8a78",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00718.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that customers enforce MFA at their own identity provider. For these 420 customers, the customer's identity provider, not Polar Ledger, decides who gets in, so Polar's access controls depend on the customer requiring strong authentication there.\n\n**Customers remove access for their own employees who leave.** This CUEC is already in the draft. It covers users who have departed, not how the remaining users prove who they are when they sign in.\n\n**Customers enforce MFA at their own identity provider.** This is the answer. When a customer's users sign in through the customer's own identity provider, Polar Ledger skips its own password and multi-factor authentication settings. Polar's commitment to restrict access to customer data to authorized users then rests on the customer enforcing strong authentication, including multi-factor authentication, at its identity provider. That is a control management assumed user entities would perform, and it is necessary with Polar's controls to meet the commitment, so DC6 requires the description to present it. It affects 22.7% of Polar's customers (420 / 1,850).\n\n**Customers limit API keys to integrations they authorize.** Polar does need a CUEC over API keys, because 610 customers have created keys that let other systems read and post to their ledgers. But that CUEC addresses other systems' access, not users signing in. It is the second CUEC the comparison adds, not the one this arrangement requires.\n\n**Polar requires MFA for every customer's users at sign-in.** This is a control Polar would perform, which would be described under DC5, not as a CUEC. And for these customers Polar skips its own settings, so the statement would not even describe the system.",
+      "followups": [
+        "Why does the API key CUEC also need to be added?",
+        "Was DC6 met in Polar's draft description?",
+        "How did the team learn about the identity provider sign-ins?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00718.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes a control a CUEC that the description must present under DC6.\n\nThe idea: a service organization designs its system around some things its customers must do. If a customer does not do them, the service organization's own controls cannot deliver what it promised. Those customer-side controls are complementary user entity controls, and the description has to tell users about them so they know their part.\n\nThe rule: DC6 asks for the controls that management, in designing the system, assumed user entities would perform and that are necessary, with the service organization's controls, to meet the commitments and requirements.\n\n| Sign-in path | Who authenticates the user? | What Polar's access commitment depends on |\n|---|---|---|\n| Polar Ledger's own sign-in | Polar Ledger, with its password and MFA settings | Polar's own controls (DC5) |\n| The customer's identity provider (420 customers) | The customer's identity provider | The customer enforcing strong authentication, including MFA (a CUEC) |\n\nPolar commits to restrict access to customer data to authorized users. For the 420 customers, 22.7% of the total, Polar Ledger skips its own authentication settings and trusts the customer's identity provider. So the commitment holds only if those customers enforce strong authentication, including multi-factor authentication, there. That assumption is necessary and must be added as a CUEC, alongside a second one for keeping API keys to authorized integrations. In the case, the draft listed only the departed-employee CUEC, so DC6 was not met. See [Solution](/isc/soc-engagements/evaluating-the-system-description#solution).",
+      "followups": [
+        "How does the service auditor find CUECs the draft leaves out?",
+        "Where does the description put Polar's own MFA settings?",
+        "How might the new CUEC be worded in the description?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00718.mcq-explain-choices": 1,
+    "MCQ-ISC-00718.mcq-concept": 1,
+    "MCQ-ISC-00718.mcq-remember": 1
+  }
+}

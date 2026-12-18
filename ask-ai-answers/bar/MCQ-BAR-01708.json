@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01708",
+  "hash": "e0f18ed1db62",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01708.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,500,000. Under GASB Statement No. 6, a government reports special assessment debt as its own liability whenever it is obligated in some manner, which is every case except two: it is prohibited from assuming the debt, or it is not legally liable and has given no indication that it will or may honor it.\n\n**$0.** This treats all three issues as the property owners' debt, handled through a custodial fund. That treatment is only for debt the government is not obligated in any manner to repay. Bear City is obligated for two of the issues.\n\n**$1,000,000.** This counts only the streetlight bonds, which the city guaranteed. The sewer bonds also count: the city is not legally liable, but the council's resolution to cover any default is an indication that it will honor the debt. That makes the city obligated in some manner.\n\n**$2,500,000.** This is the answer: the sewer bonds of $1,500,000 plus the streetlight bonds of $1,000,000. The city reports them with its other long-term debt in the government-wide statements and accounts for their debt service in a debt service fund.\n\n**$4,500,000.** This adds the sidewalk bonds. The charter prohibits the city from paying them if owners default, so it is not obligated in any manner. It collects the assessments and pays the bondholders through a custodial fund and discloses the $2,000,000 in its notes.\n\n| Issue | Obligated in some manner? | Liability |\n|---|---|--:|\n| Sidewalk bonds | No: prohibited | $0 |\n| Sewer bonds | Yes: indicated it will pay | $1,500,000 |\n| Streetlight bonds | Yes: guaranteed | $1,000,000 |",
+      "followups": [
+        "How is the sidewalk construction itself reported?",
+        "What do the notes say about the sidewalk bonds?",
+        "Which fund pays the sewer bonds' debt service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01708.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a government reports special assessment debt. The idea: when a government borrows to build improvements for a limited group of property owners and repays the bonds from assessments on those owners, the question is whether the debt is really the government's. If the government would step in when owners default, it is.\n\nThe rule, under GASB Statement No. 6: the government is obligated in some manner unless it is prohibited, by constitution, statute, ordinance, or contract, from assuming the debt if owners default, or it is not legally liable for the debt and has given no indication that it will or may honor it. When obligated in some manner, it reports the debt with its other long-term debt in the government-wide statements and services it through a debt service fund. When not obligated in any manner, it acts as an agent, collects and pays through a custodial fund, reports no liability, and discloses the debt in its notes.\n\nApplied here: the charter prohibits the city from paying the sidewalk bonds, so they are not its liability. The sewer bonds are not a legal obligation, but the council's resolution indicates the city will honor them, so the city is obligated in some manner. The guarantee makes the city legally liable for the streetlight bonds. The liability is $1,500,000 + $1,000,000 = $2,500,000.\n\nSee [Special Assessment Debt](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#special-assessment-debt).",
+      "followups": [
+        "How does the capital projects fund describe the money received?",
+        "Which fund collects assessments for the sidewalk bonds?",
+        "What do the notes disclose for debt the city does not owe?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01708.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the two ways out.** The city is not obligated in any manner only if it is prohibited from assuming the debt, or it is not legally liable and has given no indication it will pay.\n2. **Test the sidewalk bonds.** The charter prohibits the city from paying them, so they are not a liability: $0.\n3. **Test the sewer bonds.** The city is not legally liable, but the council resolved to cover any default. That is an indication it will pay, so it is obligated in some manner: $1,500,000.\n4. **Test the streetlight bonds.** The guarantee makes the city legally liable: $1,000,000.\n5. **Add the liabilities.** $1,500,000 + $1,000,000 = $2,500,000.\n\nThe liability is $2,500,000. On the exam, start from obligated in some manner and look only for the two ways out.",
+      "followups": [
+        "How would the sewer bonds be reported without the resolution?",
+        "Where is the $2,000,000 of sidewalk bonds disclosed?",
+        "Which fund records debt service on the streetlight bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01708.mcq-explain-choices": 1,
+    "MCQ-BAR-01708.mcq-concept": 1,
+    "MCQ-BAR-01708.mcq-steps": 1
+  }
+}

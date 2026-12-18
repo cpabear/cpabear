@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00416",
+  "hash": "68330b732591",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00416.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 16.54%. The fee of $146,000 plus interest of $162,000, less $40,000 of credit department savings, is $268,000, on an advance of $1,620,000.\n\n**8.64%.** This charges the 1% fee on the $1,800,000 average balance: $18,000 + $162,000 - $40,000 = $140,000, and $140,000 ÷ $1,620,000 = 8.64%. The fee applies to the $14,600,000 of receivables the factor buys each year: $146,000.\n\n**10.37%.** This subtracts the $100,000 of bad debts as a saving: $268,000 - $100,000 = $168,000, and $168,000 ÷ $1,620,000 = 10.37%. With recourse, Kodiak still bears the credit losses, so factoring saves nothing on bad debts.\n\n**14.89%.** This divides the $268,000 net cost by the full $1,800,000 balance: 14.89%. The factor holds back a 10% reserve and advances only 90% × $1,800,000 = $1,620,000, the money Kodiak can use.\n\n**16.54%.** This is the answer. Fee: 1% × $14,600,000 = $146,000. Interest: 10% × $1,620,000 = $162,000. Less the $40,000 of credit department savings, the net cost is $268,000, and $268,000 ÷ $1,620,000 = 16.54%.\n\nFactoring without recourse would remove the bad debts too, usually for a higher fee.",
+      "followups": [
+        "What if the factoring were without recourse at the same fee?",
+        "Why isn't the reserve counted as a cost?",
+        "How does this compare with a bank line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00416.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how recourse changes the cost of factoring.\n\nWhen a company factors receivables, the factor charges a fee and interest, and it may take over work the company used to do. Whether it also takes over the credit risk depends on recourse:\n\n| | Without recourse | With recourse |\n|---|---|---|\n| Who bears credit losses? | The factor | The seller, Kodiak |\n| Are bad debts a saving? | Yes | No |\n| Are collection costs saved? | Yes | Yes, when the factor collects |\n\nThe effective annual cost is the net annual cost divided by the money advanced:\n\n| Item | Annual amount |\n|---|---:|\n| Factoring fee (1% × $14,600,000) | $146,000 |\n| Interest (10% × $1,620,000 advanced) | 162,000 |\n| Credit department costs saved | (40,000) |\n| Net annual cost | $268,000 |\n\n$268,000 ÷ $1,620,000 = 16.54%. Kodiak's $100,000 of bad debts stays with Kodiak, so it is not subtracted. Without recourse it would be, which is why that version usually carries a higher fee. See [Financing with Receivables: Factoring Versus a Line of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-receivables-factoring-versus-a-line-of-credit).",
+      "followups": [
+        "Why is the fee charged on annual sales, not the balance?",
+        "How does pledging receivables differ from factoring with recourse?",
+        "When is factoring worth its higher cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00416.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fee.** 1% × $14,600,000 = $146,000.\n2. **Advance.** 90% × $1,800,000 = $1,620,000.\n3. **Interest.** 10% × $1,620,000 = $162,000.\n4. **Savings.** Credit department costs, $40,000. Bad debts are not a saving, because the factoring is with recourse.\n5. **Net cost.** $146,000 + $162,000 - $40,000 = $268,000.\n6. **Rate.** $268,000 ÷ $1,620,000 = 16.54%.\n\nThe answer is 16.54%.\n\nOn the exam, put each figure on its own base: the fee on the receivables sold in a year, and the interest and the denominator on the cash advanced.",
+      "followups": [
+        "What if the reserve were 20% instead?",
+        "What if credit department savings were $100,000?",
+        "How would a bank line at 10% compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00416.mcq-explain-choices": 1,
+    "MCQ-BAR-00416.mcq-concept": 1,
+    "MCQ-BAR-00416.mcq-steps": 1
+  }
+}

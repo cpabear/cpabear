@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00946",
+  "hash": "3a3f0776296b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00946.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4. `NOT EXISTS` returns each outer row for which the subquery finds no row, and its answer is always true or false, never unknown.\n\n**0.** This is the `NOT IN` result. With a NULL in the list, `VendorID NOT IN (SELECT VendorID FROM ApprovedVendors)` is unknown for every payment not on the list, so nothing is returned. `NOT EXISTS` does not test against the list as a whole; it asks whether a matching row exists, and the NULL row simply never matches.\n\n**2.** This counts the unapproved vendors, 403 and 404, once each. The query reads Payments and counts payments. `NOT EXISTS` never repeats an outer row, but it does return every outer row that qualifies, and vendor 403 was paid twice.\n\n**3.** This leaves out payment 84, as if a payment with no vendor could not be an exception. For payment 84, `a.VendorID = p.VendorID` compares with a NULL and is unknown on every row, so the subquery finds nothing and `NOT EXISTS` is true.\n\n**4.** This is the answer: payments 82 and 86 (vendor 403), 85 (vendor 404), and 84 (no vendor).\n\n| Payment | Vendor | Match found? | Returned? |\n|---|---|---|---|\n| 81 | 401 | Yes | No |\n| 82 | 403 | No | Yes |\n| 83 | 402 | Yes | No |\n| 84 | NULL | No | Yes |\n| 85 | 404 | No | Yes |\n| 86 | 403 | No | Yes |\n\nThe NULL row in ApprovedVendors changes nothing, which is why the chapter calls `NOT EXISTS` the safe replacement for `NOT IN`.",
+      "followups": [
+        "How would I make the NOT IN version work correctly?",
+        "Does SELECT 1 versus SELECT * matter in EXISTS?",
+        "Would a left join return the same four payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00946.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests `NOT EXISTS`, and why it is the safe replacement for `NOT IN` when NULLs are present.\n\n`EXISTS` asks a yes-or-no question about each row of the outer query: does the subquery find at least one row? The subquery usually refers to the outer row, so in effect it runs once for each. `NOT EXISTS` keeps the outer rows for which the answer is no. What the subquery selects does not matter, only whether it finds a row.\n\nThe rule that makes it safe: the answer is always true or false, never unknown. A NULL in the subquery's table can only fail to match, so it cannot empty the result the way a NULL in a `NOT IN` list does. And an outer row whose own value is NULL matches no row of the list, so it is returned as an exception.\n\nApplied to Panda's tables: for payments 81 and 83 the subquery finds vendors 401 and 402, so they are not returned. For 82 and 86 (vendor 403) and 85 (vendor 404) it finds nothing. For payment 84, with no vendor, every comparison with its NULL is unknown, so again nothing is found. Four payments are returned, while `NOT IN` against the same list would have returned none, a clean-looking test that hid every exception. See [EXISTS and NOT EXISTS](/isc/data-management/sql-joins-and-query-review#exists-and-not-exists).",
+      "followups": [
+        "Why does EXISTS never repeat an outer row?",
+        "What would EXISTS return for the same tables?",
+        "How does a NULL in the list break NOT IN?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00946.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the outer table.** The query counts payments, so the answer is a number of Payments rows.\n2. **Test each payment.** Does ApprovedVendors hold a row with the same VendorID?\n   - 81 (401) and 83 (402): yes, so not returned.\n   - 82 and 86 (403) and 85 (404): no, so returned.\n   - 84 (NULL): the comparison is unknown on every row, so no row is found, and it is returned.\n3. **Ignore the NULL row in the list.** It never equals anything, so it matches no payment.\n4. **Count.** Payments 82, 84, 85, and 86: 4.\n\nThe answer is 4. On the exam, read `NOT EXISTS` row by row and remember that a NULL never finds a match.",
+      "followups": [
+        "What would NOT IN return with this same list?",
+        "What if ApprovedVendors had no NULL row?",
+        "How would I list the payments instead of counting them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00946.mcq-explain-choices": 1,
+    "MCQ-ISC-00946.mcq-concept": 1,
+    "MCQ-ISC-00946.mcq-steps": 1
+  }
+}

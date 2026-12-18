@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00071",
+  "hash": "5f080a30783e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00071.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Saturday's full backup and all three incrementals, in order. Each incremental holds only the changes since the backup before it, so Bear needs every link in the chain.\n\n**Saturday's full backup and all three incrementals, in order.** This is the answer. Saturday's full backup restores everything as of Saturday night. Then Sunday's incremental adds Sunday's changes, Monday's adds Monday's, and Tuesday's adds Tuesday's, bringing the database to Tuesday night.\n\n**Saturday's full backup and only Tuesday's incremental.** A full backup plus only the latest partial backup works for differential backups, each of which holds every change since the last full backup. Tuesday's incremental holds only Tuesday's changes, so Sunday's and Monday's would be missing.\n\n**The Sunday, Monday, and Tuesday incrementals, without Saturday's full backup.** Incrementals hold only changes. Without the full backup underneath them, every record that did not change during the week would be missing.\n\n**Saturday's full backup alone.** This restores the database as of Saturday night and loses every change made Sunday through Tuesday, which the incrementals hold.\n\nWhichever backups are restored, the work entered on Wednesday before the corruption is lost unless Bear also backs up during the day. That gap is why the backup frequency must meet the recovery point objective.",
+      "followups": [
+        "Which backups would a differential scheme need here?",
+        "Does the order of applying incrementals matter?",
+        "Why are incremental backups the quickest to take?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00071.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how incremental backups are restored.\n\nThe idea: an incremental backup copies only the data changed since the last backup of any type. That makes it the quickest backup to take and the smallest to store, but each incremental is one link in a chain that starts at the last full backup. To restore, the chain has to be rebuilt from the start, in order.\n\nBear's week looks like this:\n\n| Night | Backup | What it holds |\n|---|---|---|\n| Saturday | Full | Everything |\n| Sunday | Incremental | Sunday's changes |\n| Monday | Incremental | Monday's changes |\n| Tuesday | Incremental | Tuesday's changes |\n\nTo recover the data as of Tuesday night, Bear restores Saturday's full backup, then applies the Sunday, Monday, and Tuesday incrementals, in that order. Leaving out any link loses that day's changes; leaving out the full backup loses everything that did not change.\n\nA **differential** backup works differently: it copies everything changed since the last full backup, so a restore needs only the last full backup and the latest differential. That faster restore is paid for with differentials that take longer and grow each night. Under a differential scheme, Bear would need only Saturday's full backup and Tuesday's differential. See [Data Backup Types](/isc/information-systems/availability#data-backup-types).",
+      "followups": [
+        "Why does a differential grow larger each night?",
+        "Which backup type uses the least storage?",
+        "How often must Bear back up to meet a 4-hour RPO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00071.mcq-explain-choices": 1,
+    "MCQ-ISC-00071.mcq-concept": 1,
+    "MCQ-ISC-00071.mcq-remember": 1
+  }
+}

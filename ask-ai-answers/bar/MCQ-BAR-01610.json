@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01610",
+  "hash": "7ed56e53b79b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01610.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$9,000; $3,000.\" In a sales-type lease, a selling loss is recognized at commencement, and initial direct costs are expensed at commencement whenever fair value differs from carrying amount.\n\n**$0; $0.** This defers both the loss and the commission into the net investment. Neither is deferred here. A selling loss is not deferred, and initial direct costs are deferred only when fair value equals carrying amount, that is, when there is no selling profit or loss.\n\n**$0; $3,000.** This expenses the commission but defers the selling loss, perhaps by borrowing the direct financing rule for profits. A direct financing lease defers a selling profit, but even it recognizes a selling loss at commencement, and this is a sales-type lease, which recognizes either one.\n\n**$9,000; $0.** This recognizes the loss but defers the commission. That treatment applies only when fair value equals carrying amount. Here the $121,000 fair value differs from the $130,000 carrying amount, so the commission is expensed.\n\n**$9,000; $3,000.** This is the answer. Revenue is $121,000, the fair value and the lease receivable, and cost of goods sold is the $130,000 carrying amount (no residual is expected), for a $9,000 selling loss. The $3,000 commission is expensed because fair value and carrying amount differ.\n\nThe commencement entries:\n\n```journal\nJan 1, Year 1\nDr. Net Investment in Lease[a] 121,000\nDr. Selling Loss on Lease[lo] 9,000\nCr. Inventory[a] 130,000\n```\n\n```journal\nJan 1, Year 1\nDr. Commission Expense[x] 3,000\nCr. Cash[a] 3,000\n```",
+      "followups": [
+        "What if the excavator's fair value equaled its carrying amount?",
+        "How would a direct financing lease treat this commission?",
+        "How much interest income does Kodiak earn in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01610.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a lessor recognizes at the commencement of a sales-type lease, and when initial direct costs are expensed.\n\nThe idea: a sales-type lease is treated like a sale on credit. The lessor gives up the asset, books a receivable, and recognizes whatever profit or loss the sale produces right away. Costs of getting the lease, such as a commission, follow the same logic: when the lessor recognizes a profit or loss on the sale, they are a cost of that sale.\n\nThe rule: at commencement, the lessor derecognizes the asset, records a net investment in the lease, and recognizes any selling profit or loss, revenue minus cost of goods sold. Initial direct costs are expensed at commencement if fair value differs from carrying amount, that is, if there is a selling profit or loss. If fair value equals carrying amount, they are deferred and included in the net investment.\n\nApplied to Kodiak: the lease term equals the excavator's remaining economic life, so the lease is sales-type. Revenue is $121,000 and cost of goods sold $130,000, a $9,000 selling loss recognized on January 1, Year 1. Because fair value ($121,000) differs from carrying amount ($130,000), the $3,000 commission is expensed the same day. Kodiak's total charge at commencement is $12,000.\n\nSee [Sales-Type Leases](/bar/technical-accounting-combinations-and-reporting/leases#sales-type-leases).",
+      "followups": [
+        "Would a direct financing lease recognize this selling loss?",
+        "How is the net investment measured with an unguaranteed residual?",
+        "How are initial direct costs handled in an operating lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01610.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the lease.** The term equals the remaining economic life, so the lease is sales-type.\n2. **Find revenue.** Fair value, or the lease receivable if lower. Both are $121,000.\n3. **Find cost of goods sold.** The $130,000 carrying amount, less any unguaranteed residual asset ($0): $130,000.\n4. **Compute the selling profit or loss.** $121,000 - $130,000 = a $9,000 loss, recognized now.\n5. **Test the commission.** Fair value ($121,000) differs from carrying amount ($130,000), so the $3,000 is expensed now.\n\nSelling loss $9,000; commission expense $3,000. On the exam, compare fair value with carrying amount first: that one comparison tells you whether there is a profit or loss and whether initial direct costs are expensed.",
+      "followups": [
+        "What is Kodiak's net investment after the first payment?",
+        "What if a $10,000 unguaranteed residual were expected?",
+        "How would the entries differ if fair value were $130,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01610.mcq-explain-choices": 1,
+    "MCQ-BAR-01610.mcq-concept": 1,
+    "MCQ-BAR-01610.mcq-steps": 1
+  }
+}

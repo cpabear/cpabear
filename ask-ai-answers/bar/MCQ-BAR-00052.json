@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00052",
+  "hash": "06c9d24f92d2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00052.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3.4 hours. Ticket response time is an average over tickets, so each region's average is weighted by the number of tickets it handled.\n\n**3.0 hours.** This leaves out the West's 400 tickets: (2,400 × 2.5 + 1,200 × 4.0) ÷ 3,600 = 10,800 ÷ 3,600 = 3.0 hours. The West is not an outlier to discard. A company-wide average includes every ticket, and the West's slow responses are exactly what internal benchmarking should bring to light.\n\n**3.4 hours.** This is the answer: (2,400 × 2.5 + 1,200 × 4.0 + 400 × 7.0) ÷ 4,000 = (6,000 + 4,800 + 2,800) ÷ 4,000 = 13,600 ÷ 4,000 = 3.4 hours.\n\n**3.7 hours.** This weights the regions by support agents: (30 × 2.5 + 10 × 4.0 + 10 × 7.0) ÷ 50 = 185 ÷ 50 = 3.7 hours. The measure is the average time per ticket, so the weights must be tickets, not agents.\n\n**4.5 hours.** This is a simple average of the three regional figures: (2.5 + 4.0 + 7.0) ÷ 3 = 4.5 hours. It gives the West's 400 tickets the same weight as the East's 2,400.\n\nThe support agent counts are there to tempt the wrong weights. They would matter for a measure per agent, such as tickets handled per agent, but not for response time per ticket.",
+      "followups": [
+        "How should Sloth act on the West's 7-hour response time?",
+        "What does tickets per agent show for each region?",
+        "Which type of benchmarking is this comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00052.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two ideas: how to combine averages correctly, and what internal benchmarking is for.\n\nTicket response time is the average time from a customer inquiry to the first response. Each region reports its own average, but the regions handled very different numbers of tickets. To get a company-wide average, go back to the underlying total: total hours of response time divided by total tickets. That is the same as weighting each region's average by its tickets.\n\n| Region | Tickets | Average (hours) | Total hours |\n|---|---:|---:|---:|\n| East | 2,400 | 2.5 | 6,000 |\n| Central | 1,200 | 4.0 | 4,800 |\n| West | 400 | 7.0 | 2,800 |\n| Company | 4,000 | 3.4 | 13,600 |\n\nThe company-wide average is 13,600 ÷ 4,000 = 3.4 hours, which looks healthy. But comparing regions within the company, which is internal benchmarking, shows the West taking nearly three times as long as the East. That gap is where management should look first, and it is invisible in the company-wide figure.\n\nSo the answer is 3.4 hours, and the more useful finding is the spread behind it. See [Benchmarking](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#benchmarking).",
+      "followups": [
+        "Which scorecard perspective tracks ticket response time?",
+        "Why might the West respond so much more slowly?",
+        "How would Sloth benchmark response time externally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00052.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find each region's total response hours.** East: 2,400 × 2.5 = 6,000. Central: 1,200 × 4.0 = 4,800. West: 400 × 7.0 = 2,800.\n2. **Add the hours.** 6,000 + 4,800 + 2,800 = 13,600 hours.\n3. **Add the tickets.** 2,400 + 1,200 + 400 = 4,000 tickets.\n4. **Divide.** 13,600 ÷ 4,000 = 3.4 hours.\n\nThe answer is 3.4 hours.\n\nOn the exam, before averaging averages, ask what the measure is \"per.\" Response time is per ticket, so tickets are the weights. A simple average of regional figures is right only when every region has the same volume.",
+      "followups": [
+        "Is ticket response time a leading indicator?",
+        "How much would the average fall if the West matched the East?",
+        "Why isn't a simple average of the regions correct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00052.mcq-explain-choices": 1,
+    "MCQ-BAR-00052.mcq-concept": 1,
+    "MCQ-BAR-00052.mcq-steps": 1
+  }
+}

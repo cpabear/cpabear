@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01458",
+  "hash": "d21685de2760",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01458.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is collections on account in the cash receipts journal. A rollforward is evidence only when each activity line comes from its own journal or source documents, not from the account being tested, and when a journal total is split into the parts that touch the account.\n\n**The total of the cash receipts journal.** The journal includes cash sales and the proceeds from the delivery van. Neither ever passed through receivables: a cash sale debits cash and credits sales, and the van sale credits the van. Subtracting the whole total would understate the ending balance the sources support.\n\n**The credits posted to the receivables control account.** This takes the line from the ledger account being tested. If a payment was posted to the wrong account, or a manual entry hit the control account, the rollforward would carry the same error and could not reveal it.\n\n**The amount that makes the rollforward equal the ledger.** A balancing figure makes the rollforward agree with the ledger by construction. Solving for a missing amount is a way to answer an exam question when a fact is withheld, not a review procedure, and it would absorb any error in the ledger.\n\n**Collections on account in the cash receipts journal.** This is the answer. The cash receipts journal records the money customers paid, and the part that is collections on account is the amount that reduced receivables. Polar computes the ending balance from all the sourced lines and then compares it with the ledger.",
+      "followups": [
+        "Do recoveries of written-off accounts belong in the rollforward?",
+        "What should Polar do if the rollforward and ledger differ?",
+        "Which source supports the credit memo line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01458.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes a rollforward evidence rather than arithmetic: where each line comes from.\n\nIn plain English, a rollforward is a test of the ledger balance. It can only test the ledger if its lines come from somewhere other than the ledger. Take a line from the account itself, or solve for it, and the rollforward simply repeats the ledger's number back to you.\n\nThe rule from the chapter: the beginning balance agrees to last period's closing balance, and each activity line is built from its own journal or source documents, not from the ledger account being tested. A journal total is not always a rollforward line. The cash receipts journal includes cash sales, loan proceeds, and proceeds from selling assets along with collections from customers, and only the collections reduce receivables.\n\nFor Polar, the trade receivables lines come from:\n\n| Line | Source |\n|---|---|\n| Credit sales | Sales journal |\n| Collections on account | Cash receipts journal, collections part only |\n| Credit memos | Credit memo register |\n| Write-offs | Approved write-off list |\n\nThe cash sales and the delivery van proceeds stay out. Polar compares the computed ending balance with the ledger, and any difference is where the investigation starts.\n\nSee [The Rollforward Identity](/far/accounting-basics/reconciliations-and-rollforwards#the-rollforward-identity).",
+      "followups": [
+        "Why can a solved line answer an exam question?",
+        "Where does the recoveries reinstated line come from?",
+        "What if the computed balance is below the ledger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01458.mcq-explain-choices": 1,
+    "MCQ-FAR-01458.mcq-concept": 1,
+    "MCQ-FAR-01458.mcq-remember": 1
+  }
+}

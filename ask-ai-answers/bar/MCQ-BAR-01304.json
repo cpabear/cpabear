@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01304",
+  "hash": "6af0838eaaca",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01304.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is variable costing. A manufacturer makes three separate choices, and only the choice between absorption and variable costing changes which manufacturing costs are carried in inventory.\n\n**Variable costing.** This is the answer. It carries only the variable manufacturing costs in inventory and expenses fixed manufacturing overhead as incurred. Polar can use it for the Freezing plant's internal report while keeping process costing to accumulate costs and activity-based rates to assign overhead. Its lenders still receive absorption costing statements, as GAAP requires.\n\n**Job order costing.** This is a way to accumulate costs, by job rather than by department. Choosing it would replace process costing, which the controller does not propose to change, and it says nothing about whether fixed overhead is inventoried.\n\n**Operation costing.** This is also a way to accumulate costs, a hybrid that traces materials to each batch and charges conversion cost by operation. It changes how costs are gathered, not which costs stay in inventory.\n\n**Departmental overhead rates.** This is a way to assign overhead, an alternative to one plantwide rate or activity-based rates. It changes how much overhead each product receives, not whether fixed overhead is inventoried.\n\n| Choice | Options |\n|---|---|\n| How to accumulate costs | Job order, process, or a hybrid such as operation costing |\n| How to assign overhead | Plantwide rate, departmental rates, or activity-based rates |\n| What to inventory | Absorption costing or variable costing |",
+      "followups": [
+        "Can a company use process costing with variable costing?",
+        "Why must external statements use absorption costing?",
+        "Which method fits distinct jobs or client engagements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01304.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the costing methods fit together: they answer different questions, so a company combines them rather than picking one.\n\nThe idea: every manufacturer decides how to gather costs, how to spread overhead over products, and which costs to keep in inventory. These decisions are independent. A company can use process costing, activity-based rates, and variable costing at once, or job order costing with a plantwide rate and absorption costing.\n\nThe rule: the three choices are how to accumulate costs (job order, process, or a hybrid such as operation costing), how to assign overhead (one plantwide rate, departmental rates, or activity-based rates), and what to inventory (all manufacturing costs under absorption costing, required for external reporting, or only the variable ones under variable costing, for internal use).\n\nApplied to Polar: the controller wants to change which manufacturing costs are carried in inventory, the third choice, while leaving the first two alone. That is variable costing for the internal report. Polar keeps process costing for its continuous production, keeps its activity-based rates, and still reports to its lenders under absorption costing. This matches the chapter's example of an ice cream maker that uses process costing with activity-based overhead, reports under absorption costing, and evaluates plant managers on variable costing.\n\nThe chapter's section [Comparing the Methods](/bar/business-analysis-historical/activity-based-and-variable-costing#comparing-the-methods) sets out the three choices and a comparison table.",
+      "followups": [
+        "When is operation costing a better fit than process costing?",
+        "Which method answers what each job cost?",
+        "What key calculation goes with variable costing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01304.mcq-explain-choices": 1,
+    "MCQ-BAR-01304.mcq-concept": 1
+  }
+}

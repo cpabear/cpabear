@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01031",
+  "hash": "72ec110da119",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01031.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a mantrap that admits one person at a time. The man got in by tailgating, following an authorized person through a secured door, and the defense has to keep a second person from passing on one badge.\n\n**A mantrap that admits one person at a time.** This is the answer. A mantrap is an entry with two interlocking doors that admits one person at a time. The employee's badge lets her through, but the man behind her cannot slip in on the same opening, however helpful she wants to be.\n\n**Recording the entrance with additional cameras.** Cameras are detective, not preventive. Polar's cameras already recorded the entry; the footage sat unreviewed for a week while the device stayed plugged into the switch. More cameras would record the same thing.\n\n**Privacy screens on the server room's monitors.** Privacy screens answer shoulder surfing, someone watching a screen or keyboard to capture passwords or data. The man did not need to read anything; he needed to get through the door.\n\n**Cross-cut shredding of printed network diagrams.** Shredding answers dumpster diving, searching discarded paper and equipment. It protects what leaves the building, not who comes in.\n\n| Physical attack | Defense |\n|---|---|\n| Tailgating | Badge readers, guards, mantraps |\n| Dumpster diving | Cross-cut shredding, wiping or destroying drives |\n| Shoulder surfing | Privacy screens, clean-desk rules |\n| Device theft | Device encryption |\n\nThe badge reader did its job: it opened only for a valid badge. The weakness was that one badge let two people in, which is exactly what a mantrap is built to prevent.",
+      "followups": [
+        "Are tailgating and piggybacking the same attack?",
+        "Why are physical attacks hard for software controls to stop?",
+        "How does device encryption protect a stolen laptop?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01031.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests physical attacks, which exploit the physical environment rather than software, and the controls that match each one.\n\nThe idea: a lock is only as good as the habits of the people who use it. In tailgating, also called piggybacking, the attacker follows an authorized person through a secured door. The badge reader works perfectly; it is the employee who lets the attacker in, often out of courtesy.\n\nThe rule: physical attacks get physical and procedural defenses. Against tailgating, the chapter names badge readers, guards, and mantraps, an entry with two interlocking doors that admits one person at a time. Against dumpster diving, cross-cut shredding and wiping or destroying old drives. Against shoulder surfing, privacy screens and clean-desk rules. Against device theft, device encryption.\n\nApplied to Polar: the server room already had a badge reader, and the man defeated it by walking in behind an employee who held the door for someone carrying boxes. The cameras recorded it, but cameras only detect, and no one looked for a week. A mantrap closes the gap the badge reader leaves, because only one person can pass on each badge, so the man would have been stuck outside however polite the employee was.\n\nSee [Physical Attacks](/isc/security/threats-and-attacks#physical-attacks).",
+      "followups": [
+        "What controls defeat dumpster diving?",
+        "Why are cameras called a detective control?",
+        "How do clean-desk rules stop shoulder surfing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01031.mcq-explain-choices": 1,
+    "MCQ-ISC-01031.mcq-concept": 1
+  }
+}

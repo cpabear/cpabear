@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00778",
+  "hash": "86f14914d6a0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00778.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Economic resources; accrual.\" An internal service fund is a proprietary fund, and every proprietary fund reports the way a business does.\n\n**Economic resources; accrual.** This is the answer. The motor pool's fund statements measure all of its economic resources, including the vehicles and any long-term debt, and recognize revenues and expenses when they are earned and incurred. So the pool capitalizes its vehicles and depreciates them, much as a car rental company would.\n\n**Current financial resources; modified accrual.** This is the pairing for governmental funds. It is tempting because the motor pool's customers are the police, public works, and parks departments, all governmental activities. But the fund's category decides its measurement focus and basis, not its customers, and an internal service fund is a proprietary fund.\n\n**Economic resources; modified accrual.** This mixes the two pairings. Modified accrual goes only with the current financial resources focus of governmental funds. A fund that measures all economic resources recognizes them on the accrual basis.\n\n**Current financial resources; accrual.** This mixes them the other way. The current financial resources focus belongs to governmental funds, which pair it with modified accrual. Proprietary funds measure all economic resources, capital assets and long-term debt included.\n\nWhere the customers do matter is the government-wide statements. Because the motor pool mainly serves governmental departments, its balances are generally folded into governmental activities there. That changes where it appears, not how it is measured: the government-wide statements also use the economic resources focus and the accrual basis.",
+      "followups": [
+        "Why does the motor pool depreciate its vehicles?",
+        "When would the motor pool be an enterprise fund instead?",
+        "Do fiduciary funds use the accrual basis too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00778.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Every set of governmental statements answers two questions. The **measurement focus** is what is measured: which resources the statement reports. The **basis of accounting** is when transactions are recognized. The two always come in matched pairs:\n\n| Pairing | Used by | What it reports |\n|---|---|---|\n| Current financial resources focus, modified accrual basis | Governmental funds | Spendable resources and the near-term claims against them |\n| Economic resources focus, accrual basis | Proprietary funds, fiduciary funds, and the government-wide statements | All assets and liabilities, including capital assets and long-term debt |\n\nThe current financial resources focus asks what a fund has available to spend in the near term. The economic resources focus asks the business-style question: what does the government own and owe, and what did its services cost this year?\n\nProprietary funds operate like businesses inside the government, so they get the business-style pairing. That holds for both proprietary fund types: enterprise funds, which sell to the public, and internal service funds, which sell to the government's own departments on a cost-reimbursement basis.\n\nGrizzly County's motor pool is an internal service fund, so its fund statements use the economic resources focus and the accrual basis. It reports its vehicles as capital assets, depreciates them, and recognizes rental revenue when it provides the vehicles. That its customers are governmental departments does not move it into the governmental fund pairing. See [Measurement Focus and Basis of Accounting](/far/specialized-reporting/governmental-accounting#measurement-focus-and-basis-of-accounting).",
+      "followups": [
+        "Why does a governmental fund report no capital assets?",
+        "What does \"measurable and available\" mean under modified accrual?",
+        "Where does the motor pool appear in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00778.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember the pairs by fund category, never by customer:\n\n| Fund category | Measurement focus | Basis |\n|---|---|---|\n| Governmental (GRaSPP) | Current financial resources | Modified accrual |\n| Everything else: proprietary (SE), fiduciary (CIPPOE), and government-wide | Economic resources | Accrual |\n\nOnly the five governmental fund types use the current financial resources pairing. \"Proprietary\" comes from \"proprietor,\" a business owner, so proprietary funds keep their books like a business.\n\nThe pairs never mix. \"Economic resources; modified accrual\" and \"Current financial resources; accrual\" are always wrong.\n\nThe trap in this question is the customers. A motor pool that serves police and parks departments feels governmental, but it is still an internal service fund, so it is still a proprietary fund.",
+      "followups": [
+        "Which funds use modified accrual?",
+        "What is the difference between an expenditure and an expense?",
+        "Which fund types make up the proprietary category?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00778.mcq-explain-choices": 1,
+    "MCQ-FAR-00778.mcq-concept": 1,
+    "MCQ-FAR-00778.mcq-remember": 1
+  }
+}

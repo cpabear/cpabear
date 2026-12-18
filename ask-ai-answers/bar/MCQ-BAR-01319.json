@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01319",
+  "hash": "a0b5f96801bb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01319.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. A material variance is prorated in proportion to the standard cost of the related input in each account, and a materials price variance recorded at purchase also relates to the materials still in Raw Materials.\n\n**$15,000.** This is the answer. The standard cost of the materials bought totals $50,000 + $25,000 + $75,000 + $150,000 = $300,000. Cost of goods sold holds $150,000, or 50%, so it takes $30,000 × 50% = $15,000.\n\n**$18,000.** This prorates among work in process, finished goods, and cost of goods sold only: $150,000 ÷ $250,000 = 60%. That base suits a variance that relates only to production, such as a labor variance. A price variance taken at purchase also relates to the materials not yet used, so Raw Materials takes its share.\n\n**$20,000.** This leaves out both Raw Materials and work in process: $150,000 ÷ $225,000 = 2/3. Units still in process carry standard materials cost too, and they take their share of the variance.\n\n**$30,000.** This closes the whole variance to cost of goods sold, the usual practice when variances are immaterial. Polar considers this one material, and closing it would leave inventory at a standard cost far from actual cost.\n\n| Account | Standard materials cost | Share | Variance assigned |\n|---|---:|---:|---:|\n| Raw Materials | $50,000 | 1/6 | $5,000 |\n| Work in process | 25,000 | 1/12 | 2,500 |\n| Finished goods | 75,000 | 1/4 | 7,500 |\n| Cost of goods sold | 150,000 | 1/2 | 15,000 |\n| **Total** | **$300,000** | | **$30,000** |",
+      "followups": [
+        "When can variances simply be closed to cost of goods sold?",
+        "Why must standard cost approximate actual cost for inventory?",
+        "How would a favorable variance be prorated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01319.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how variances are disposed of at period-end. Standard costing carries inventory at standard cost and collects the differences from actual cost in variance accounts. At year-end those accounts are closed, and how they are closed depends on their size.\n\nThe rules:\n\n- **Immaterial variances** are usually closed to cost of goods sold: unfavorable ones increase it and favorable ones decrease it.\n- **Material variances** are prorated among work in process, finished goods, and cost of goods sold in proportion to the standard cost of the related input in each. GAAP accepts standard costs for inventory only when they reasonably approximate cost under a recognized method, so a large variance cannot all go to expense.\n- A **materials price variance recorded at purchase** also relates to materials still in the storeroom, so its proration includes Raw Materials.\n\nApplied to Polar: the $30,000 price variance is material and was recorded at purchase, so it is spread over every account that holds the materials bought, $300,000 of standard cost in all. Cost of goods sold holds half, so it takes $15,000. Raw Materials takes $5,000, work in process $2,500, and finished goods $7,500. Only $15,000 reduces Year 2 income; the rest stays in inventory and is expensed as the materials are used and the goods are sold.\n\nSee [Disposing of Variances at Period-End](/bar/business-analysis-historical/variance-analysis#disposing-of-variances-at-period-end).",
+      "followups": [
+        "How would a material labor efficiency variance be prorated?",
+        "What is the effect on Year 2 operating income?",
+        "What entry closes an immaterial variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01319.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide between closing and prorating.** The variance is material, so prorate it.\n2. **Choose the accounts.** It is a price variance recorded at purchase, so include Raw Materials along with work in process, finished goods, and cost of goods sold.\n3. **Total the base.** $50,000 + $25,000 + $75,000 + $150,000 = $300,000.\n4. **Find cost of goods sold's share.** $150,000 ÷ $300,000 = 50%.\n5. **Apply it.** $30,000 × 50% = $15,000.\n\nPolar adds $15,000 to cost of goods sold. On the exam, check first whether the variance is a materials price variance taken at purchase; that decides whether Raw Materials joins the base.",
+      "followups": [
+        "How much of the variance goes to Raw Materials?",
+        "What if the variance were immaterial?",
+        "How would the base differ for a labor variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01319.mcq-explain-choices": 1,
+    "MCQ-BAR-01319.mcq-concept": 1,
+    "MCQ-BAR-01319.mcq-steps": 1
+  }
+}

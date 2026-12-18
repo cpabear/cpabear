@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00968",
+  "hash": "33bcbee7d16e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00968.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask a court to order Kodiak to pay the debt. That is exoneration, the one surety right available before the surety pays anything.\n\n**Ask a court to order Kodiak to pay the debt.** This is the answer. Exoneration lets a surety, before paying, ask a court to compel the debtor to pay a debt that is due. Kodiak's loan came due on March 1, and Kodiak has $90,000 in the bank, so Grizzly need not wait to be called on and then chase Kodiak.\n\n**Recover $60,000 from Kodiak as reimbursement.** Reimbursement lets a surety recover from the debtor the amount it paid. It arises only after payment, and Grizzly has paid nothing, so there is nothing yet to reimburse.\n\n**Take over Polar Bank's rights against Kodiak.** This is subrogation: a surety that pays the debt steps into the creditor's shoes, including its rights in any collateral. Like reimbursement, it comes only after the surety pays.\n\n**Collect Panda's share of the debt as contribution.** Contribution lets a co-surety that has paid more than its share recover the excess from the other co-sureties. Grizzly has paid nothing, so it has not paid more than its share.\n\n| Right | When | Runs against |\n|---|---|---|\n| Exoneration | Before paying | The debtor |\n| Reimbursement | After paying | The debtor |\n| Subrogation | After paying | The debtor, using the creditor's rights |\n| Contribution | After paying more than its share | Co-sureties |",
+      "followups": [
+        "If Grizzly pays, can it use both reimbursement and subrogation?",
+        "Why would a surety ask for exoneration instead of paying?",
+        "How is Panda's contribution share calculated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00968.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when each of a surety's rights becomes available.\n\nThe idea: a surety backs someone else's debt, so the law gives it ways to protect itself. Most of those protections arise after the surety pays, but one lets the surety act before it is out of pocket.\n\nThe rule: a surety has four rights.\n\n- **Exoneration:** before paying, ask a court to compel the debtor to pay a debt that is due.\n- **Reimbursement:** after paying, recover the amount paid from the debtor.\n- **Subrogation:** after paying, step into the creditor's shoes, including its rights in any collateral.\n- **Contribution:** after paying more than its share, recover the excess from co-sureties.\n\nApplied here: the loan is due, Kodiak has the cash but refuses to pay, and neither surety has paid anything. The only right Grizzly can use now is exoneration, asking a court to order Kodiak to pay Polar Bank. If Grizzly later pays the debt, reimbursement and subrogation open up against Kodiak, and if it pays more than its share, contribution opens up against Panda.\n\nThe chapter's table of these rights is in [The Surety's Rights](/reg/business-law/debtor-creditor-relationships#the-suretys-rights).",
+      "followups": [
+        "Must Polar Bank sue Kodiak before demanding payment from Grizzly?",
+        "What does subrogation give a surety when there is collateral?",
+        "How would Grizzly and Panda split the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00968.mcq-explain-choices": 1,
+    "MCQ-REG-00968.mcq-concept": 1
+  }
+}

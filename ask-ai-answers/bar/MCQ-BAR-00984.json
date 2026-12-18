@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00984",
+  "hash": "114171b17481",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00984.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"To show whether spending stayed within appropriations.\" Legal compliance is the first objective of a budgetary comparison, and it drives the schedule's design: an appropriation is a legal limit set on the budgetary basis, so actual spending must be measured the same way to be compared with it.\n\n**To agree with the amounts in the government-wide statements.** The government-wide statements use the accrual basis. That differs from Bear City's near-cash budget, which charges encumbrances, and from the modified accrual basis of its fund statements. The budgetary basis does not tie to either.\n\n**To make results comparable with those of other governments.** Each government chooses its own budgetary basis, so budgetary amounts vary from one government to the next. Comparability across governments is a goal of GAAP reporting, not of the budgetary basis.\n\n**To show whether spending stayed within appropriations.** This is the answer. Bear City's appropriations are measured on a near-cash basis and charged with encumbrances when purchase orders go out. Comparing them with modified accrual expenditures, which leave encumbrances out, would mix two measures, and the schedule could not show whether the city stayed within its legal limits. A separate reconciliation ties the budgetary amounts to the GAAP amounts in the fund statements.\n\n**To use the basis that the auditor's opinion covers.** The schedule is required supplementary information, which the auditor's opinion on the basic financial statements does not cover. The auditor applies only limited procedures to it, so the opinion gives no reason to pick one basis over the other.",
+      "followups": [
+        "What does the budget-to-GAAP reconciliation show?",
+        "What are the other objectives of a budgetary comparison?",
+        "Where in the annual report does the schedule appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00984.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the actual column of a budgetary comparison is measured on the budgetary basis.\n\nThe idea: once a government adopts its budget, the budget is law, and appropriations set the legal limit on spending. A comparison can show whether the government obeyed that limit only if both sides are measured with the same ruler. If the budget counts a purchase order as spending the day it is issued, the actual column must count it the same way.\n\nThe rule: a budgetary comparison serves four objectives, legal compliance, accountability, transparency, and performance evaluation, and legal compliance drives the design. So the actual column is reported on the budgetary basis, even when that basis differs from GAAP.\n\nBear City's three sets of numbers use three bases:\n\n| Report | Basis | Encumbrances |\n|---|---|---|\n| Budget and the schedule's actual column | Near-cash budgetary basis | Charged against appropriations |\n| Governmental fund statements | Modified accrual | Not expenditures |\n| Government-wide statements | Accrual | Not expenses |\n\nOnly the first row can test compliance with the budget, because it is the basis the appropriations were set on. When the budgetary basis differs from GAAP, as Bear City's does, a separate reconciliation ties the budgetary amounts to the GAAP amounts in the fund statements. That is why the answer is to show whether spending stayed within appropriations. See [Purpose and Objectives](/bar/governmental-financial-statements/budgetary-comparison-reporting#purpose-and-objectives).",
+      "followups": [
+        "How are encumbrances reported under GAAP instead?",
+        "Which funds need a budgetary comparison schedule?",
+        "What items usually differ between budgetary and GAAP bases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00984.mcq-explain-choices": 1,
+    "MCQ-BAR-00984.mcq-concept": 1,
+    "MCQ-BAR-00984.mcq-remember": 1
+  }
+}

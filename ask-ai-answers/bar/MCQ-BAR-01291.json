@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01291",
+  "hash": "ac690e69eb24",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01291.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $51,000. In a later department, transferred-in cost is treated like a material added at the start, so every unit in ending work in process has all of it, and under weighted average each cost per equivalent unit blends beginning inventory's costs with the current month's.\n\n**$6,000.** This costs only the conversion in ending work in process, 3,000 × 40% = 1,200 equivalent units at $5.00. It leaves out the transferred-in cost. A unit cannot enter Finishing without the Molding cost it brings, so each of the 3,000 units in process carries a full $15.00 of it.\n\n**$51,000.** This is the answer: 3,000 × $15.00 = $45,000 of transferred-in cost plus 1,200 × $5.00 = $6,000 of conversion.\n\n**$58,650.** This divides all $391,000 of cost by the 20,000 physical units, $19.55 each, and charges the 3,000 units in process that amount. It ignores that they are only 40% converted.\n\n**$60,000.** This costs the 3,000 units at the full $20.00 per equivalent unit, as if they were finished. They have all their transferred-in cost but only 40% of their conversion.\n\n| Equivalent units | Transferred-in | Conversion |\n|---|---:|---:|\n| Completed (2,000 + 18,000 - 3,000) | 17,000 | 17,000 |\n| Ending work in process | 3,000 | 1,200 |\n| Total | 20,000 | 18,200 |\n| Beginning cost + September cost | $29,000 + $271,000 | $4,000 + $87,000 |\n| Per equivalent unit | $15.00 | $5.00 |\n\nThe 17,000 units transferred out carry 17,000 × $20.00 = $340,000, and $340,000 + $51,000 = $391,000, all the costs to account for.",
+      "followups": [
+        "What would FIFO's transferred-in cost per equivalent unit be?",
+        "Why is transferred-in cost treated like a material?",
+        "How much cost does Finishing transfer out for September?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01291.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the weighted average method in a department that receives units from an earlier one.\n\nTwo ideas combine. First, in a later department, the cost of the units received from the earlier department is **transferred-in cost**, treated like a material added at the start of the process: a unit cannot enter the department without it, so every unit there has all of it. Second, **weighted average** counts all the work in the units completed and in ending work in process, whenever it was done, and divides all the costs, beginning inventory's plus the current month's, by those equivalent units.\n\nThe rules: equivalent units = units completed + (ending units × percent complete for that input), and cost per equivalent unit = (beginning cost + current cost) ÷ equivalent units.\n\nFor Grizzly Industries' Finishing Department:\n\n- Units completed: 2,000 + 18,000 - 3,000 = 17,000\n- Transferred-in: 17,000 + 3,000 = 20,000 equivalent units, and ($29,000 + $271,000) ÷ 20,000 = $15.00\n- Conversion: 17,000 + 1,200 = 18,200 equivalent units, and ($4,000 + $87,000) ÷ 18,200 = $5.00\n- Ending work in process: (3,000 × $15.00) + (1,200 × $5.00) = $51,000\n\nSee [Weighted Average](/bar/business-analysis-historical/costing-methods#weighted-average) for the method, and [FIFO](/bar/business-analysis-historical/costing-methods#fifo) for how cost moves from one department to the next.",
+      "followups": [
+        "How would FIFO equivalent units differ here?",
+        "What journal entry records Finishing's transfer out?",
+        "Does beginning inventory's percent complete matter under weighted average?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01291.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Units completed.** 2,000 + 18,000 - 3,000 = 17,000.\n2. **Equivalent units of transferred-in cost.** Treated as added at the start: 17,000 + 3,000 = 20,000.\n3. **Equivalent units of conversion.** 17,000 + (3,000 × 40%) = 18,200.\n4. **Costs per equivalent unit, including beginning inventory.** Transferred-in: ($29,000 + $271,000) ÷ 20,000 = $15.00. Conversion: ($4,000 + $87,000) ÷ 18,200 = $5.00.\n5. **Cost ending work in process.** (3,000 × $15.00) + (1,200 × $5.00) = $45,000 + $6,000 = $51,000.\n6. **Check.** Transferred out: 17,000 × $20.00 = $340,000, and $340,000 + $51,000 = $391,000 = $29,000 + $4,000 + $271,000 + $87,000.\n\nEnding work in process is $51,000. On the exam, give transferred-in cost a column of its own and fill it at 100% for every unit in process.",
+      "followups": [
+        "What would ending work in process be at 80% converted?",
+        "How would spoilage found at the end change these figures?",
+        "What is the cost of each unit transferred out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01291.mcq-explain-choices": 1,
+    "MCQ-BAR-01291.mcq-concept": 1,
+    "MCQ-BAR-01291.mcq-steps": 1
+  }
+}

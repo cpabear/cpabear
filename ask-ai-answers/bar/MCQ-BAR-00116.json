@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00116",
+  "hash": "4d655b08da4f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00116.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $270,000. Under absorption costing, fixed manufacturing overhead is a product cost: $300,000 ÷ 25,000 units = $12 a unit, so each unit costs $24 + $12 = $36. Sales of 20,000 × $60 = $1,200,000, less cost of goods sold of 20,000 × $36 = $720,000 and selling and administrative costs of (20,000 × $3) + $150,000 = $210,000, leave $270,000.\n\n**$150,000.** This starts from variable costing income of $210,000 and subtracts the $60,000 of fixed overhead in ending inventory instead of adding it. When production exceeds sales, absorption costing defers fixed overhead in inventory, so its income is higher.\n\n**$210,000.** This is operating income under variable costing, which expenses all $300,000 of fixed overhead: $1,200,000 - $480,000 - $60,000 - $300,000 - $150,000 = $210,000. Absorption costing carries 5,000 × $12 = $60,000 of it in the unsold units.\n\n**$270,000.** This is the answer, as computed above. It is $60,000 more than variable costing income, the fixed overhead in the 5,000 units of ending inventory.\n\n**$300,000.** This also treats the $150,000 of fixed selling and administrative cost as a product cost, $6 a unit, and defers 5,000 × $6 = $30,000 of it in ending inventory. Selling and administrative costs are period costs under both methods.",
+      "followups": [
+        "What is ending inventory under each method?",
+        "Which method shows higher income when sales exceed production?",
+        "Why isn't fixed selling cost included in inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00116.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests absorption costing income, and why it exceeds variable costing income when production exceeds sales.\n\nUnder absorption costing, which GAAP requires, fixed manufacturing overhead is a product cost. It is spread over the units produced and expensed only as those units are sold. Selling and administrative costs, fixed and variable, are period costs under both methods.\n\nSun Bear's year under both methods:\n\n| Year 1 | Absorption | Variable |\n|---|---:|---:|\n| Sales, 20,000 × $60 | $1,200,000 | $1,200,000 |\n| Cost of goods sold, 20,000 at $36 and at $24 | (720,000) | (480,000) |\n| Variable selling and administrative, 20,000 × $3 | (60,000) | (60,000) |\n| Fixed manufacturing overhead | | (300,000) |\n| Fixed selling and administrative | (150,000) | (150,000) |\n| Operating income | $270,000 | $210,000 |\n\nThe fixed overhead rate is $300,000 ÷ 25,000 = $12 a unit. Absorption costing expensed 20,000 × $12 = $240,000 of the $300,000 through cost of goods sold and carried the other 5,000 × $12 = $60,000 in ending inventory. Variable costing expensed all $300,000. That $60,000 is the whole gap between the incomes, as the chapter's formula says: change in inventory units × fixed overhead per unit = 5,000 × $12 = $60,000. See [Why the Choice Matters to Managers](/bar/business-analysis-historical/activity-based-and-variable-costing#why-the-choice-matters-to-managers).",
+      "followups": [
+        "What happens to the deferred $60,000 next year?",
+        "Which income would a manager paid on profit prefer here?",
+        "What gross profit does Sun Bear report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00116.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fixed overhead per unit.** $300,000 ÷ 25,000 units produced = $12.\n2. **Absorption cost per unit.** $24 + $12 = $36.\n3. **Sales.** 20,000 × $60 = $1,200,000.\n4. **Cost of goods sold and gross profit.** 20,000 × $36 = $720,000, so gross profit is $1,200,000 - $720,000 = $480,000.\n5. **Selling and administrative costs.** (20,000 × $3) + $150,000 = $60,000 + $150,000 = $210,000.\n6. **Operating income.** $480,000 - $210,000 = $270,000.\n\nThe answer is $270,000.\n\nCheck: variable costing income is $210,000, and the $60,000 difference equals the 5,000 units added to inventory × $12. On the exam, compute the fixed overhead rate on units produced, not units sold: all 25,000 units carry the $300,000, and only 20,000 of them reach cost of goods sold.",
+      "followups": [
+        "What is Sun Bear's contribution margin under variable costing?",
+        "What if Sun Bear had sold all 25,000 units?",
+        "What is ending inventory under absorption costing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00116.mcq-explain-choices": 1,
+    "MCQ-BAR-00116.mcq-concept": 1,
+    "MCQ-BAR-00116.mcq-steps": 1
+  }
+}

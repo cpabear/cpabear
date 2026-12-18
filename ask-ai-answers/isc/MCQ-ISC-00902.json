@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00902",
+  "hash": "01988fbab850",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00902.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that customer 312 is deleted and its invoices now show customer 999. A foreign key's referential action decides what happens to child records when their parent is deleted, and `SET DEFAULT` moves them to the field's default value.\n\n**The delete is refused.** That is what `RESTRICT` or `NO ACTION` does: it refuses to delete a parent record while children still point to it. Grizzly's key declares `ON DELETE SET DEFAULT`, which lets the delete go ahead and changes the invoices instead. The mistake is assuming every foreign key blocks deletes.\n\n**Customer 312 is deleted, and its invoices now show customer 999.** This is the answer. The field's default is 999, so the database writes 999 into both invoices' CustomerID. Customer 999, Unassigned, exists in Customers, so the changed invoices still pass the foreign key and the delete completes.\n\n**Customer 312 is deleted, and its two invoices are deleted with it.** That is `CASCADE`, which deletes the children along with the parent. `SET DEFAULT` keeps the invoices and changes only the field that points to the customer.\n\n**Customer 312 is deleted, and its invoices keep no CustomerID.** That is `SET NULL`. It would also fail here, because CustomerID is declared `NOT NULL`. `SET DEFAULT` fills in the default rather than a NULL.\n\n| Action | What happens to the invoices |\n|---|---|\n| `RESTRICT` or `NO ACTION` | Delete refused; invoices unchanged |\n| `CASCADE` | Deleted with the customer |\n| `SET NULL` | Kept, with no CustomerID |\n| `SET DEFAULT` | Kept, moved to customer 999 |\n\nThe $8,000 of open receivables survive, but they now belong to a placeholder customer, so the records no longer show who owes them. For financial records, `RESTRICT`, with customers deactivated rather than deleted, is the safe design.",
+      "followups": [
+        "Why is RESTRICT the safe rule for financial records?",
+        "When is ON DELETE CASCADE the right choice?",
+        "How should Grizzly retire a customer that has invoices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00902.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests referential actions: what a foreign key does to child records when someone deletes the parent they point to. Referential integrity can be broken from the parent's side as well as the child's, so each foreign key declares an action for that case.\n\nThere are four:\n\n- **`RESTRICT` or `NO ACTION`** refuses the delete while children still point to the parent.\n- **`CASCADE`** deletes the children too.\n- **`SET NULL`** keeps the children and blanks their foreign key, which fails if the field is `NOT NULL`.\n- **`SET DEFAULT`** keeps the children and moves them to the field's default value.\n\nGrizzly's key uses `SET DEFAULT` with a default of 999, an Unassigned customer that exists in Customers. Deleting customer 312 therefore succeeds, and its two open invoices, $8,000 in all, now point to customer 999. Nothing disappears from the ledger, but the receivables are detached from the customer who owes them: they cannot be billed or confirmed with that customer, and the audit trail no longer shows whose they were.\n\nThat is why `RESTRICT` is the safe rule for financial records. Customers, vendors, and accounts that have transactions should be deactivated, not deleted, and cascading belongs only between a document and its own parts, such as an invoice and its lines. See [What Happens When a Parent Record Changes](/isc/data-management/relational-databases#what-happens-when-a-parent-record-changes).",
+      "followups": [
+        "What does ON UPDATE CASCADE do when a key is renumbered?",
+        "Why does SET NULL fail on a NOT NULL field?",
+        "Why should customers with invoices be deactivated instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00902.mcq-explain-choices": 1,
+    "MCQ-ISC-00902.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01071",
+  "hash": "bbcdad064063",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01071.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $40,000. In a §351 exchange, a transferor who receives boot recognizes gain equal to the boot, but never more than her realized gain. Her stock basis is the basis of what she transferred, minus boot, plus gain recognized.\n\n**$0; $34,000.** This treats the $10,000 of cash as tax-free and simply subtracts it from basis: $44,000 - $10,000. Cash is boot, and boot triggers gain up to the realized gain. The gain recognized is then added back to basis.\n\n**$6,000; $40,000.** This is the answer. Pat realizes $50,000 - $44,000 = $6,000 of gain and receives $10,000 of boot, so she recognizes the smaller amount, $6,000. Her stock basis is $44,000 - $10,000 + $6,000 = $40,000.\n\n**$6,000; $50,000.** The gain is right, but $50,000 is Grizzly's basis in the equipment: Pat's $44,000 basis plus the $6,000 gain. Her stock basis is also reduced by the $10,000 of cash she took out, which gives $40,000.\n\n**$10,000; $44,000.** This recognizes gain equal to all of the boot. Boot measures the gain only up to the realized gain, and Pat cannot recognize $10,000 of gain on property that has gone up only $6,000.\n\nA quick check: Pat recognized all of her realized gain, so her stock basis equals its $40,000 FMV, and Grizzly's basis in the equipment equals its $50,000 FMV. When the whole gain is taxed, nothing is left to defer.",
+      "followups": [
+        "How would a loss on the equipment be treated?",
+        "What if Grizzly also assumed a liability on the equipment?",
+        "Does Riley recognize anything on his cash transfer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01071.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the boot rule in a §351 formation of a C corporation.\n\nThe idea: §351 lets owners move property into a corporation they control without tax, because they have only changed the form of their investment. When a transferor also takes out cash or other property, she has cashed out part of that investment, so that part is taxed. But the tax can never reach more than the gain actually built into the property.\n\nThe rule, from the chapter's table:\n\n- **Gain** is recognized only to the extent of boot received, up to the realized gain, or to the extent liabilities assumed exceed basis.\n- **Loss** is never recognized.\n- **Shareholder's stock basis** = basis of property transferred - boot received - liabilities assumed + gain recognized.\n- **Corporation's basis** in the property = shareholder's basis + gain recognized.\n\nApplied to Pat: Riley and Pat together own 100% of Grizzly, so control is met. Pat's realized gain is $50,000 - $44,000 = $6,000, and she receives $10,000 of boot, so she recognizes $6,000. Her stock basis is $44,000 - $10,000 + $6,000 = $40,000, and Grizzly's basis in the equipment is $44,000 + $6,000 = $50,000. Because her whole gain was recognized, both bases end up at FMV.\n\nSee [C Corporation (§351)](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation-351).",
+      "followups": [
+        "What if Pat also received stock for services?",
+        "When is an assumed liability treated as boot?",
+        "How is the corporation's basis limited for built-in loss property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01071.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm control.** Riley (80 shares) and Pat (20 shares) are both transferors and own 100%, so §351 applies.\n2. **Compute realized gain.** $50,000 FMV - $44,000 basis = $6,000.\n3. **Identify boot.** $10,000 of cash.\n4. **Recognized gain.** The lesser of boot and realized gain: $6,000.\n5. **Stock basis.** $44,000 - $10,000 boot + $6,000 gain = $40,000.\n6. **Corporation's basis.** $44,000 + $6,000 = $50,000.\n\nThe answer is $6,000; $40,000. On the exam, always compute realized gain first, since it caps the gain recognized on boot.",
+      "followups": [
+        "What if the boot were only $5,000?",
+        "How is Riley's stock basis figured?",
+        "Does the equipment's $70,000 original cost matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01071.mcq-explain-choices": 1,
+    "MCQ-TCP-01071.mcq-concept": 1,
+    "MCQ-TCP-01071.mcq-steps": 1
+  }
+}

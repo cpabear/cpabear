@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00484",
+  "hash": "79843bed3947",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00484.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Interest on a partner's loan is interest expense, which reduces net income before the partnership agreement divides it, so Kodiak's net income is $158,000 - $8,000 = $150,000.\n\n**$60,000.** This is the answer. Interest on the loan is $100,000 × 8% = $8,000, so net income is $150,000. Polar takes its $30,000 salary allowance first, leaving $120,000, which is divided equally: Bear's share is $120,000 ÷ 2 = $60,000.\n\n**$64,000.** This leaves the interest out of net income and divides $158,000: ($158,000 - $30,000) ÷ 2 = $64,000. A loan from a partner is a liability of the partnership, and the interest on it is an expense, just as it would be on a bank loan.\n\n**$68,000.** This treats the $8,000 of interest as an allowance to Bear, a step in dividing net income: $8,000 + ($158,000 - $30,000 - $8,000) ÷ 2 = $68,000. Only interest on capital balances is an allowance. Interest on a loan is interest expense.\n\n**$75,000.** This splits the $150,000 of net income equally, $75,000 each, without first giving Polar its $30,000 salary allowance. The agreement allocates the salary allowance before the equal split.\n\nBear does receive the $8,000 of interest, but as a lender, not as a partner. It is not part of Bear's share of net income, and it does not change Bear's capital balance.",
+      "followups": [
+        "How is Bear's loan reported on Kodiak's balance sheet?",
+        "Is repaying Bear's loan treated as a drawing?",
+        "What is Polar's total share of net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00484.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between a partner acting as a lender and a partner acting as an owner. A partner can put money into the business in two ways, and they are accounted for differently:\n\n| | Capital contribution | Loan |\n|---|---|---|\n| Recorded as | A credit to the partner's capital account | A liability, such as Loan Payable to Bear |\n| Return on it | Interest on capital, a step in dividing net income | Interest expense, which reduces net income |\n| Getting it back | A reduction of capital | Repayment of a liability, not a drawing |\n\nBecause the partnership owes a loan back on stated terms, the loan is a liability, reported with the partnership's other debts, and the interest on it is interest expense. Expenses come out first to arrive at net income. Only then does the partnership agreement divide what is left.\n\nHere, Bear's $100,000 loan at 8% costs Kodiak $8,000 of interest expense, so net income is $158,000 - $8,000 = $150,000. The agreement then gives Polar a $30,000 salary allowance and splits the $120,000 remainder equally, so Bear's share is $60,000 and Polar's is $90,000.\n\nBear benefits from Kodiak in two capacities this year: $8,000 of interest as a lender and a $60,000 share of net income as a partner. Only the $60,000 is allocated net income, which is why it is the answer. See [Loans From Partners](/far/equity/partnerships#loans-from-partners).",
+      "followups": [
+        "What if Bear had lent the money on July 1?",
+        "What entry records the loan from Bear?",
+        "Would interest on Bear's capital reduce net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00484.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the interest on the loan.** $100,000 × 8% = $8,000 for the full year, since the loan was made on January 1.\n2. **Compute net income.** The loan is a liability, and the interest is an expense: $158,000 - $8,000 = $150,000.\n3. **Give Polar its salary allowance.** $150,000 - $30,000 = $120,000 left to divide.\n4. **Split the remainder equally.** $120,000 ÷ 2 = $60,000 to each partner.\n5. **Total each partner's share.** Bear: $60,000. Polar: $30,000 + $60,000 = $90,000. Check: $60,000 + $90,000 = $150,000, which is net income.\n\nThe $8,000 Bear received as interest is not part of the answer. Bear received it as a lender, outside the division of net income.\n\nOn the exam, when a partner lends money \"separately from its capital,\" take out the interest expense first and divide only what is left.",
+      "followups": [
+        "How would interest on capital change the division?",
+        "What if Kodiak had not yet paid the interest?",
+        "Does the loan change Bear's capital balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00484.mcq-explain-choices": 1,
+    "MCQ-FAR-00484.mcq-concept": 1,
+    "MCQ-FAR-00484.mcq-steps": 1
+  }
+}

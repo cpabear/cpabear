@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01107",
+  "hash": "2efc324c3a7c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01107.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $145,000: depreciation of the fire station, $75,000, plus depreciation of the police vehicles, $70,000. Land is not depreciated, and city hall's depreciation is on the unallocated line.\n\n**$145,000.** This is the answer. Fire station: $3,000,000 ÷ 40 = $75,000. Police vehicles: ($480,000 - $60,000) ÷ 6 = $70,000. Both serve public safety, so that function reports $75,000 + $70,000 = $145,000.\n\n**$155,000.** This ignores the vehicles' salvage value: $480,000 ÷ 6 = $80,000, so $75,000 + $80,000 = $155,000. Straight-line depreciation spreads cost less salvage value over the useful life, $420,000 ÷ 6.\n\n**$157,500.** This depreciates the land over the fire station's 40-year life: $500,000 ÷ 40 = $12,500, so $145,000 + $12,500 = $157,500. Land has an indefinite life and is never depreciated, even the land under a depreciable building.\n\n**$345,000.** This adds city hall's depreciation: $8,000,000 ÷ 40 = $200,000, so $145,000 + $200,000 = $345,000. City hall serves essentially all functions, and Bear reports its depreciation as a separate unallocated depreciation line, not in public safety.",
+      "followups": [
+        "How would Bear report city hall's $200,000 of depreciation?",
+        "Where is depreciation of general infrastructure usually charged?",
+        "What if the vehicles had no salvage value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01107.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two things: how to compute straight-line depreciation, and where the statement of activities reports it.\n\n**Computing it.** Capital assets with finite useful lives are depreciated in the government-wide statements. Straight-line is the most common method:\n\n$$\\text{Annual depreciation} = \\frac{\\text{Cost} - \\text{Salvage value}}{\\text{Useful life}}$$\n\nLand has an indefinite life and is not depreciated.\n\n**Reporting it.** The statement of activities is organized by function, and depreciation is charged to the **function that uses the asset**. Depreciation of an asset that serves essentially all functions, such as city hall, may be reported as a separate unallocated depreciation line.\n\n| Asset | Year 2 depreciation | Reported in |\n|---|--:|---|\n| Fire station | $3,000,000 ÷ 40 = $75,000 | Public safety |\n| Land under the fire station | None | |\n| Police vehicles | ($480,000 - $60,000) ÷ 6 = $70,000 | Public safety |\n| City hall | $8,000,000 ÷ 40 = $200,000 | Unallocated depreciation |\n\nPublic safety therefore reports $75,000 + $70,000 = $145,000:\n\n```journal\nDr. Depreciation Expense (Public Safety)[x] 145,000\nCr. Accumulated Depreciation (Buildings)[ca] 75,000\nCr. Accumulated Depreciation (Machinery and Equipment)[ca] 70,000\n```\n\nSee [Depreciation](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#depreciation).",
+      "followups": [
+        "Do governmental funds report any of this depreciation?",
+        "Can a government use a method other than straight-line?",
+        "Why is land under a building not depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01107.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the public safety assets.** The fire station, its land, and the police vehicles. City hall goes on the unallocated line.\n2. **Depreciate the fire station.** ($3,000,000 - $0) ÷ 40 = $75,000.\n3. **Skip the land.** Land is not depreciated: $0.\n4. **Depreciate the police vehicles.** ($480,000 - $60,000) ÷ 6 = $420,000 ÷ 6 = $70,000.\n5. **Add public safety depreciation.** $75,000 + $70,000 = $145,000.\n6. **Check city hall.** $8,000,000 ÷ 40 = $200,000, reported on the separate unallocated depreciation line.\n\nThe answer is $145,000.\n\nOn the exam, first sort assets by function, then depreciate. Each wrong choice comes from one slip: forgetting salvage value, depreciating land, or putting a shared building in a single function.",
+      "followups": [
+        "What entry records the public safety depreciation?",
+        "What would total depreciation expense be for Year 2?",
+        "Would a leased police vehicle be amortized the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01107.mcq-explain-choices": 1,
+    "MCQ-BAR-01107.mcq-concept": 1,
+    "MCQ-BAR-01107.mcq-steps": 1
+  }
+}

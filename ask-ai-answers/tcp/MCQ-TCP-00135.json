@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00135",
+  "hash": "638ee99ca563",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00135.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $168,000. On a joint return the couple's business income and losses are combined, and the excess is the amount by which the business loss exceeds business income plus the $512,000 threshold: $800,000 - $120,000 - $512,000 = $168,000.\n\n**$128,000.** This treats the $40,000 of dividends as business income: $800,000 - $120,000 - $40,000 - $512,000 = $128,000. Dividends are portfolio income, not income from a trade or business.\n\n**$168,000.** This is the answer. Drew's $800,000 loss less Jesse's $120,000 of S corporation business income leaves $680,000, and $680,000 - $512,000 = $168,000. It is carried to 2027 as part of the couple's NOL.\n\n**$288,000.** This leaves out Jesse's S corporation income: $800,000 - $512,000 = $288,000. Jesse's $120,000 of ordinary business income is income from a trade or business, and on a joint return both spouses' business items are combined.\n\n**$424,000.** This uses the $256,000 threshold for other filers: $800,000 - $120,000 - $256,000 = $424,000. A married couple filing jointly uses $512,000.\n\nJesse's $600,000 of wages stays out of the computation as well: wages are not business income, so they do not reduce the excess.",
+      "followups": [
+        "How much of Drew's loss is allowed in 2026?",
+        "What if Jesse's S corporation income were $300,000?",
+        "Where does the $168,000 go in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00135.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the excess business loss limit combines a married couple's business results.\n\nIn plain English, §461(l) caps how far business losses can reach into other kinds of income in one year. The cap works on net business results: business losses first offset business income, from either spouse on a joint return, and then, up to the threshold, wages and investment income. Anything beyond that is carried forward.\n\nThe rule: the excess business loss is the amount by which total deductions from all trades or businesses exceed total business income and gains plus the threshold, $512,000 for joint filers and $256,000 for other filers in 2026. Wages, interest, dividends, and other portfolio income are not business income.\n\n| Drew and Jesse | Amount |\n|---|---:|\n| Drew's sole proprietorship loss | ($800,000) |\n| Jesse's S corporation income | 120,000 |\n| Net business loss | ($680,000) |\n| Joint threshold | 512,000 |\n| Excess business loss | ($168,000) |\n\nThe $168,000 becomes part of the couple's NOL carried to 2027. The other $632,000 of Drew's loss is allowed in 2026: $120,000 against the S corporation income and $512,000 against the wages and dividends. See [Excess Business Loss Limitation (IRC §461(l))](/tcp/passive-activity-and-at-risk-loss-limitations/#excess-business-loss-limitation-irc-461l).",
+      "followups": [
+        "Why are dividends left out of business income?",
+        "How is the NOL deduction limited in 2027?",
+        "Does this limit apply before or after the passive rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00135.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Gather the business items from both spouses.** Drew: an $800,000 loss that clears the earlier limits. Jesse: $120,000 of S corporation ordinary business income.\n2. **Set aside nonbusiness income.** Jesse's $600,000 of wages and the $40,000 of qualified dividends are not business income.\n3. **Net the business items.** $800,000 - $120,000 = $680,000 net business loss.\n4. **Pick the threshold.** Joint return, 2026: $512,000.\n5. **Compute the excess.** $680,000 - $512,000 = $168,000.\n6. **Split the loss.** Allowed in 2026: $800,000 - $168,000 = $632,000. The $168,000 joins the NOL carried to 2027.\n\nAnswer: $168,000.\n\nOn the exam, check that the threshold matches the filing status in the stem, since questions often list both.",
+      "followups": [
+        "What if Jesse's S corporation had a loss instead?",
+        "Does the $632,000 offset the dividends too?",
+        "What if Drew's loss were only $600,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00135.mcq-explain-choices": 1,
+    "MCQ-TCP-00135.mcq-concept": 1,
+    "MCQ-TCP-00135.mcq-steps": 1
+  }
+}

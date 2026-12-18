@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01735",
+  "hash": "c2e163a0e9f9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01735.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000 favorable. The final-to-actual variance for the net change in fund balance compares the actual net change with the net change in the final budget, and it equals the sum of the line variances.\n\n**$30,000 favorable.** This is the answer. The final budget projects a net change of $10,000,000 - $9,600,000 - $300,000 = $100,000. The actual net change is $9,850,000 - $9,420,000 - $300,000 = $130,000. Actual beats the final budget by $30,000, which is favorable. Line by line: revenues $150,000 unfavorable, expenditures $180,000 favorable, other financing uses $0.\n\n**$130,000 favorable.** This compares the actual net change of $130,000 with the original budget, which projected $9,800,000 - $9,500,000 - $300,000 = $0. The final-to-actual column always uses the final budget; the original budget appears only in the original-to-final column.\n\n**$150,000 unfavorable.** This is the revenue variance by itself: $9,850,000 collected against $10,000,000 budgeted. It is unfavorable because the city collected less than budgeted, but the net change in fund balance also reflects spending.\n\n**$180,000 favorable.** This is the expenditure variance by itself: $9,420,000 spent against $9,600,000 appropriated. It is favorable because the city spent less than budgeted, but it ignores the revenue shortfall.\n\n| | Final budget | Actual | Variance |\n|---|---:|---:|---:|\n| Revenues | $10,000,000 | $9,850,000 | (150,000) |\n| Expenditures | 9,600,000 | 9,420,000 | 180,000 |\n| Other financing uses | (300,000) | (300,000) | 0 |\n| Net change in fund balance | $100,000 | $130,000 | $30,000 |",
+      "followups": [
+        "What is the original-to-final variance for revenues?",
+        "Which variances must the notes to RSI explain?",
+        "What if expenditures had exceeded the final budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01735.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to compute and read the final-to-actual variance column, and how favorable and unfavorable work for revenues and expenditures.\n\nThe idea: the final-to-actual column tells readers whether each line helped or hurt the government's results against the budget it ended the year with. Collecting more than expected helps, and spending less than expected helps.\n\nThe rule: the final-to-actual column compares actual amounts on the budgetary basis with the **final** budget. A revenue variance is favorable when actual revenue exceeds the budget, and an expenditure variance is favorable when actual spending is less than the budget. Line variances add up, so the variance for the net change in fund balance equals the actual net change less the final budget's net change. GASB's own illustrations label the columns \"over (under)\" instead; either labeling works if it is applied consistently.\n\nApplied to Bear City: revenues came in $150,000 below the final budget, which is unfavorable. Expenditures came in $180,000 below the final appropriations, which is favorable. Other financing uses matched the budget. The net is $30,000 favorable, which equals the actual net change of $130,000 less the final budget's net change of $100,000. The original budget plays no part in this column.\n\nThe chapter's [Example Budgetary Comparison Schedule](/bar/governmental-financial-statements/budgetary-comparison-reporting#example-budgetary-comparison-schedule) shows a full schedule with both variance columns.",
+      "followups": [
+        "When does overspending violate the budget?",
+        "Why is the actual column on the budgetary basis?",
+        "How would over (under) labeling show these variances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01735.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set aside the original budget.** The final-to-actual column never uses it.\n2. **Compute the final budget's net change.** $10,000,000 - $9,600,000 - $300,000 = $100,000.\n3. **Compute the actual net change on the budgetary basis.** $9,850,000 - $9,420,000 - $300,000 = $130,000.\n4. **Take the difference.** $130,000 - $100,000 = $30,000. Actual is higher than budgeted, so the variance is favorable.\n5. **Check line by line.** Revenues: $10,000,000 - $9,850,000 = $150,000 unfavorable. Expenditures: $9,600,000 - $9,420,000 = $180,000 favorable. Other financing uses: $0. Net: $180,000 - $150,000 = $30,000 favorable.\n\nThe variance is $30,000 favorable. On the exam, label each line favorable or unfavorable before you net them, so a revenue shortfall and a spending saving offset rather than add.",
+      "followups": [
+        "What is the original-to-final variance for the net change?",
+        "How is a transfer out shown in the schedule?",
+        "What if revenues had beaten the final budget instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01735.mcq-explain-choices": 1,
+    "MCQ-BAR-01735.mcq-concept": 1,
+    "MCQ-BAR-01735.mcq-steps": 1
+  }
+}

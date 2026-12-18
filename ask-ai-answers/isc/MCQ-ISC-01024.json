@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01024",
+  "hash": "4bd099a7a215",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01024.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the framework rests on a consistent model of components and their relationships. That is what \"based on a conceptual model\" means, and it is one of the three principles that describe how the COBIT framework itself is built.\n\n**Takes in new content and adapts to new issues.** This describes the open and flexible principle. It explains, for example, why COBIT can keep adding guidance for new focus areas. It is a framework principle, but not the one asked about.\n\n**Aligns with related standards, frameworks, and regulations.** This describes the aligned to major standards principle, which lets COBIT sit alongside frameworks such as the NIST CSF and the CIS Controls rather than replace them. It is also a framework principle, but a different one.\n\n**Built from different types of components that work together.** This describes the holistic approach. The mention of components is the trap: the holistic approach is a governance system principle, about the system an enterprise builds, while the conceptual model is about how COBIT itself is put together.\n\n**Rests on a consistent model of components and their relationships.** This is the answer. Based on a conceptual model means the framework rests on a consistent model of its key components and the relationships among them.\n\n| Governance framework principle | Meaning |\n|---|---|\n| Based on a conceptual model | Consistent model of key components and relationships |\n| Open and flexible | Can take in new content and adapt to new issues |\n| Aligned to major standards | Aligns with related standards, frameworks, and regulations |",
+      "followups": [
+        "What are COBIT's six governance system principles?",
+        "Why does COBIT align with other major frameworks?",
+        "How do focus areas show COBIT is open and flexible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01024.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests COBIT 2019's three governance framework principles, and the difference between them and the six governance system principles.\n\nThe idea: COBIT has two sets of principles that answer different questions. The governance system principles describe what an enterprise's governance system should be. The governance framework principles describe how the COBIT framework itself is built: the tool, rather than what an enterprise builds with it.\n\nThe rule: the three governance framework principles are:\n\n1. **Based on a conceptual model:** the framework rests on a consistent model of key components and relationships.\n2. **Open and flexible:** the framework can take in new content and adapt to new issues.\n3. **Aligned to major standards:** the framework aligns with related standards, frameworks, and regulations.\n\nApplied to the question: the statement about a consistent model of components and their relationships is the first principle. The other two framework principles concern adding new content and aligning with other standards. The statement about components of different types working together sounds similar because it mentions components, but it is the holistic approach, a governance system principle about Kodiak's own system rather than about COBIT.\n\nThe chapter's warning is worth keeping in mind: do not confuse the six system principles with the three framework principles.\n\nSee [Governance Framework Principles (Three)](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#governance-framework-principles-three).",
+      "followups": [
+        "What are the seven components of a governance system?",
+        "Which governance system principle concerns scope?",
+        "How does COBIT meet the NIST CSF?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01024.mcq-explain-choices": 1,
+    "MCQ-ISC-01024.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00301",
+  "hash": "84aae4f25fa4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00301.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Only the perpetual software license is an investing outflow. Everything paid for the hosted payroll system, a service contract, is operating.\n\n**$50,000.** This is the answer. The license for software installed on Polar's own servers is purchased internal-use software, an intangible asset. Cash paid to buy it is an investing outflow, like cash paid for equipment.\n\n**$62,000.** This adds the $12,000 of hosting fees paid in December for January, Year 3. A prepayment for a service creates a prepaid asset at year-end, but the cash is still an operating outflow.\n\n**$110,000.** This adds the $60,000 of capitalized implementation costs. Cash paid for implementation costs of a hosting arrangement is classified the same way as cash paid for the hosting fees, as operating, even though the costs are capitalized.\n\n**$158,000.** This treats every payment for the payroll system except training as a purchase of software: $50,000 + $48,000 + $60,000. The payroll system is a service contract, so its fees and implementation costs are operating outflows.\n\nThe $9,000 of training is expensed and operating too, so the payroll system's payments, $48,000 + $60,000 + $9,000 = $117,000, are all operating outflows.",
+      "followups": [
+        "Why do implementation costs follow the hosting fees?",
+        "Is the training cost part of the implementation costs?",
+        "How is the $50,000 license amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00301.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the statement of cash flows classifies payments for software and for a cloud service.\n\nThe idea: a cash payment is classified by what it buys. Buying a long-lived asset is investing. Paying for a service is operating. Software can be either, depending on whether the company bought a license or a service.\n\nThe rules:\n\n| Payment | Classification |\n|---|---|\n| Purchased internal-use software license (an intangible asset) | Investing |\n| Hosting fees for a service contract, including prepayments | Operating |\n| Capitalized implementation costs of a service contract | Operating, the same as the hosting fees |\n| Training and other expensed costs | Operating |\n\nThe third row is the one that surprises candidates. The implementation costs are capitalized as an asset, but the presentation rules for a hosting arrangement keep everything about it together: the costs sit with prepaid hosting fees on the balance sheet, their amortization sits with the hosting fees in the income statement, and their cash flows sit with the hosting fees too.\n\nFor Polar, the only investing outflow is the $50,000 license. The $48,000 of fees, the $60,000 of implementation costs, and the $9,000 of training, $117,000 in all, are operating. See [Cash Flows of a Hosting Arrangement](/far/assets/intangible-assets#cash-flows-of-a-hosting-arrangement).",
+      "followups": [
+        "What if Polar had bought the payroll software outright?",
+        "Where does the implementation amortization appear?",
+        "How are capitalized implementation costs shown on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00301.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify what each payment buys.**\n   - Perpetual license for software on Polar's own servers: purchased internal-use software, an intangible asset.\n   - Hosted payroll fees: a service contract.\n   - Payroll implementation costs: capitalized, but part of the service contract.\n   - Training: an expense.\n2. **Classify the license.** Cash paid for an intangible asset is investing: $50,000.\n3. **Classify the hosting fees.** Payments for a service are operating, including the $12,000 paid in advance: $48,000 operating.\n4. **Classify the implementation costs.** They follow the hosting fees: $60,000 operating.\n5. **Classify the training.** Expensed and operating: $9,000.\n6. **Total the investing outflows.** $50,000.\n\nAs a check, operating outflows for these items are $48,000 + $60,000 + $9,000 = $117,000, and $50,000 + $117,000 = $167,000, which is every payment in the table.\n\nOn the exam, \"capitalized\" does not mean \"investing.\" Ask what the payment buys: a long-lived asset of the company's own, or a service.",
+      "followups": [
+        "How is the $12,000 prepayment shown at year-end?",
+        "How would Polar record the license purchase?",
+        "Would equipment for the payroll team be investing too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00301.mcq-explain-choices": 1,
+    "MCQ-FAR-00301.mcq-concept": 1,
+    "MCQ-FAR-00301.mcq-steps": 1
+  }
+}

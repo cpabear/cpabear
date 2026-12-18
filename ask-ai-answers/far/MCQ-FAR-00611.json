@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00611",
+  "hash": "cd6df48c22a3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00611.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A switch from accelerated to straight-line depreciation.\" Preferability is the test for a change in accounting principle, and a change in depreciation method is a change in principle, even though it is accounted for like a change in estimate.\n\n**A switch from accelerated to straight-line depreciation.** This is the answer. A change in depreciation method is a change in estimate effected by a change in principle. Panda applies it prospectively and discloses its effect on income, as for a change in estimate. Because it is also a change in principle, Panda discloses the nature of and reason for the change, including why the new method is preferable.\n\n**A change in the estimated useful lives of its delivery trucks.** This is a pure change in estimate, a response to new information. It needs no preferability justification. Panda discloses its effect on income from continuing operations, net income, and per-share amounts if it affects several future periods or is material.\n\n**A change in its warranty cost estimate based on recent claims.** Revising an estimate for new experience is a change in estimate. There is no new method to justify, only a new estimate.\n\n**A correction of depreciation omitted from its Year 1 statements.** An error correction restates the prior periods and discloses that the statements were restated, the nature of the error, and its effects. No method changes, so there is nothing to call preferable.",
+      "followups": [
+        "What else must Panda disclose about the depreciation change?",
+        "Is the switch to straight-line applied retrospectively?",
+        "What disclosures go with an error correction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00611.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the disclosures that go with each type of accounting change, and in particular with the hybrid.\n\nA company may change an accounting principle voluntarily only if the new principle is **preferable**, so every change in principle comes with a disclosure of why. A change in estimate is different: it responds to new information, and no one has to argue that a new estimate beats the old one. An error correction has no new method at all.\n\nA change in depreciation method sits between the two. It is a change in principle, but it reflects a new view of how the asset's benefits are consumed, which is an estimate. So it takes something from each side:\n\n| From the change-in-estimate side | From the change-in-principle side |\n|---|---|\n| Prospective application | Nature of and reason for the change |\n| Effect on income from continuing operations, net income, and per-share amounts for the current period | Why the new method is preferable |\n\nThe other three changes in the question are two pure changes in estimate (useful lives and warranty costs) and an error correction, none of which has a method to justify. Only the switch from accelerated to straight-line depreciation requires Panda to disclose why the new method is preferable. See [Disclosures](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#disclosures).",
+      "followups": [
+        "What does a change in reporting entity require disclosing?",
+        "When does a routine estimate change need disclosure?",
+        "How is the new depreciation computed after the switch?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00611.mcq-explain-choices": 1,
+    "MCQ-FAR-00611.mcq-concept": 1,
+    "MCQ-FAR-00611.mcq-remember": 1
+  }
+}

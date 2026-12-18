@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00184",
+  "hash": "86c9b7af9850",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00184.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Panda's annual cost is predictable.\" In a 401(k), the employer promises a contribution, not a benefit, so its cost is the match it agreed to pay.\n\n**Panda's annual cost is predictable.** This is the answer. Panda's cost is the 5% match on what employees defer, which it can budget each year. A pension's cost depends on investment returns and can be large and variable.\n\n**Panda bears the investment risk.** This describes the pension. In a 401(k), each employee's benefit is whatever the account is worth, so employees bear the investment risk. In a pension, Panda promises a set benefit and must make up any shortfall.\n\n**Each benefit is set by a formula of service and pay.** This also describes the pension. A 401(k) benefit depends on contributions and investment performance, not on a formula.\n\n**Employees generally cannot take their benefits when they leave.** This is a pension feature too: pension benefits are generally not portable. A 401(k) balance can generally be rolled over to an IRA when an employee leaves.\n\nThree of the four choices are true statements, but about the defined benefit plan. Only one describes the defined contribution plan.",
+      "followups": [
+        "Why does the employer bear the risk in a pension?",
+        "How does vesting work in each kind of plan?",
+        "Are SEP and SIMPLE IRAs defined contribution plans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00184.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a defined contribution plan, such as a 401(k), and a defined benefit plan, a traditional pension.\n\nThe names say it. A **defined contribution** plan defines what goes in: the employer promises a contribution (here, a 5% match), and the employee gets whatever the account grows to. A **defined benefit** plan defines what comes out: the employer promises a benefit set by a formula of years of service and pay, and must fund whatever it takes to pay it.\n\nEverything else follows from who made which promise:\n\n| Feature | 401(k) (defined contribution) | Pension (defined benefit) |\n|---|---|---|\n| Investment risk | Employee | Employer |\n| Benefit at retirement | Contributions plus investment performance | Formula of service and pay |\n| Portability | Generally portable (rollover to an IRA) | Generally not portable |\n| Employer cost | Predictable | Variable and potentially large |\n\nPanda's cost under the 401(k) is the 5% match on what employees defer, so it knows its cost in advance. Under the pension, poor investment returns would raise what Panda must put in. So \"Panda's annual cost is predictable\" is the 401(k) feature, and the other three choices describe the pension. See [Employer Plans: Defined Contribution versus Defined Benefit](/tcp/personal-financial-planning/#employer-plans-defined-contribution-versus-defined-benefit).",
+      "followups": [
+        "Why is a pension's cost hard to predict?",
+        "What makes a 401(k) balance portable?",
+        "Who bears the investment risk in a SIMPLE IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00184.mcq-explain-choices": 1,
+    "MCQ-TCP-00184.mcq-concept": 1,
+    "MCQ-TCP-00184.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01032",
+  "hash": "a71481e761dc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01032.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is rootkit. Malware types are told apart by what they do and how they arrive, and this software was installed by the attacker after getting in, hides in the operating system, and keeps a way back in.\n\n**Keylogger.** A keylogger records keystrokes to capture passwords and card numbers. The facts describe nothing of the kind. This software's job is to hide the attacker's files, programs, and connections and to keep the access open.\n\n**Worm.** A worm replicates itself and spreads across networks automatically by exploiting vulnerabilities. This software stayed on the one server where the attacker installed it.\n\n**Rootkit.** This is the answer. A rootkit hides deep in the operating system to give the attacker persistent, hidden access, and it is installed after an initial compromise. All three marks are here: the attacker already had administrator rights, the software changed the operating system so its activity no longer shows in the server's own tools, and it survives restarts.\n\n**Trojan horse.** A Trojan horse is malware disguised as legitimate software that a user installs, believing it useful. No user installed anything here; the attacker did, after getting in.\n\n| Malware | How it gets there | What it does |\n|---|---|---|\n| Worm | Spreads by itself through network flaws | Replicates across systems |\n| Trojan horse | A user installs it, fooled by its disguise | Whatever it carries |\n| Keylogger | Through a Trojan or physical access | Records keystrokes |\n| Rootkit | Installed after an initial compromise | Hides and keeps access open |",
+      "followups": [
+        "How does a virus differ from a worm?",
+        "At which attack stage do attackers install rootkits?",
+        "Why does ransomware now often steal data too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01032.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the malware types, and in particular the one built for staying in rather than getting in.\n\nThe idea: once an attacker has broken into a system, the next worry is being found and thrown out. A rootkit solves that problem for the attacker. It works from inside the operating system, so the tools an administrator would use to look for intruders report that all is well.\n\nThe rule: a rootkit hides deep in the operating system to give the attacker persistent, hidden access. It is installed after an initial compromise, not used to get in. That sets it apart from the other types in the chapter's table: a virus needs a user to run an infected file, a worm spreads itself through network vulnerabilities, a Trojan horse is installed by a user who thinks it is useful, and spyware and keyloggers watch and record.\n\nApplied to Panda: the attacker already had administrator rights, which is the initial compromise. The software changed the operating system so that the attacker's files, programs, and connections no longer appear in the server's own tools, which is hiding. It lets the attacker return at will, even after a restart, which is persistent access. In the stages of a cyber-attack, installing it belongs to maintaining access, the stage in which the attacker makes the access survive reboots and password changes.\n\nSee [Malware](/isc/security/threats-and-attacks#malware).",
+      "followups": [
+        "What does the maintaining access stage involve?",
+        "How does a Trojan horse get onto a computer?",
+        "Why can a rootkit fool the server's own tools?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01032.mcq-explain-choices": 1,
+    "MCQ-ISC-01032.mcq-concept": 1
+  }
+}

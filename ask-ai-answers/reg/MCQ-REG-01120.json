@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01120",
+  "hash": "1b857d0e9548",
+  "answers": [
+    {
+      "id": "MCQ-REG-01120.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,700. A taxpayer who is eligible for only part of the year earns 1/12 of the annual limit, catch-up included, for each month in which he is eligible on the first day, and Medicare enrollment ends eligibility.\n\n**$2,700.** This is the answer. Walt was eligible on the first day of January through June, 6 months: 6/12 × ($4,400 + $1,000) = $2,700.\n\n**$3,150.** This counts July as a seventh month: 7/12 × $5,400. Walt's Medicare coverage began on July 1, so on the first day of July he was already enrolled and not eligible.\n\n**$3,200.** This prorates the $4,400 limit (6/12 × $4,400 = $2,200) but adds the whole $1,000 catch-up. The catch-up is prorated the same way as the rest of the limit, so only $500 of it is available.\n\n**$5,400.** This allows the full-year limit because Walt kept his HDHP all year. A taxpayer enrolled in Medicare is not eligible for any month of enrollment, whatever other coverage he has. The last-month rule does not help either, because Walt was not eligible on December 1.\n\nHis $18,000 account balance does not affect the limit, and because his employer contributed nothing, all $2,700 is his to contribute and deduct.",
+      "followups": [
+        "What if Walt's Medicare coverage began on December 1?",
+        "Are Walt's HSA withdrawals for medical care still tax free?",
+        "Would employer contributions reduce his $2,700 limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01120.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the HSA limit works when a taxpayer is eligible for only part of the year. The annual limits assume a full year, so a taxpayer who is eligible for less earns the limit month by month.\n\nThe rule: the limit is 1/12 of the annual amount for each month in which the taxpayer is eligible on the first day of the month. The $1,000 catch-up for age 55 or older is prorated the same way. A taxpayer enrolled in Medicare is not eligible for any month of enrollment. The last-month rule, which allows the full limit to a taxpayer who is eligible on December 1, is the one exception.\n\nApplied to Walt: he had HDHP coverage all year, but his Medicare coverage began July 1, so he was eligible on the first day of January through June only. His full-year limit would be $4,400 + $1,000 = $5,400, and he earns 6/12 of it, $2,700. He was not eligible on December 1, so the last-month rule does not apply. His employer contributed nothing, so he may deduct the full $2,700.\n\nSee [Partial-Year Eligibility](/reg/taxation-of-individuals/adjustments-and-deductions#partial-year-eligibility).",
+      "followups": [
+        "How does the last-month rule's testing period work?",
+        "What if Walt were 50 instead of 65?",
+        "What happens to contributions above the prorated limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01120.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the full-year limit.** Self-only $4,400 plus the $1,000 catch-up, since Walt is over 55: $5,400.\n2. **Count eligible months.** Eligible on the first day of January, February, March, April, May, and June. Medicare began July 1, so July through December do not count: 6 months.\n3. **Check the last-month rule.** Not eligible on December 1, so no full-year limit.\n4. **Prorate.** 6/12 × $5,400 = $2,700.\n5. **Subtract employer contributions.** $2,700 - $0 = $2,700.\n\nThe answer is $2,700. On the exam, count months by eligibility on the first day of each month, and prorate the catch-up too.",
+      "followups": [
+        "What if Walt enrolled in Medicare in October instead?",
+        "How would a $1,000 employer contribution change the answer?",
+        "Does family coverage use the same proration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01120.mcq-explain-choices": 1,
+    "MCQ-REG-01120.mcq-concept": 1,
+    "MCQ-REG-01120.mcq-steps": 1
+  }
+}

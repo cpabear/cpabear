@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00624",
+  "hash": "5aabb773c5b0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00624.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to sample January to June, and test the new workflow separately. When an entity replaces one control with a substantially different one partway through the year, the auditor considers each control separately and needs evidence about each one for the part of the period it plans to rely on it.\n\n**Sample all of Year 2 as a single population.** The supervisor's signature and the automated workflow are substantially different controls. Lumping their vouchers together would blend two controls into one deviation rate, letting results for one stand in for the other, so neither would be properly tested.\n\n**Test only the new workflow.** The workflow ran only from July to December, so testing it covers half the year. To rely on approval for all of Year 2, the auditor also needs evidence about the signature control for January to June.\n\n**Sample January to June only.** An automated control still needs testing, though usually only one or a few instances, supported by effective IT general controls. Skipping it leaves July to December uncovered.\n\n**Sample January to June, and test the new workflow separately.** This is the answer. The signed vouchers from January through June form one population, tested with an attribute sample. The workflow is tested with one or a few instances, and because Kodiak's IT general controls are effective, those instances support reliance for the months it ran. Together the two tests cover the whole period of reliance.",
+      "followups": [
+        "What if Kodiak's IT general controls were ineffective?",
+        "Which IT general controls matter most for the workflow?",
+        "What if the auditor relied only on the new workflow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00624.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the population is defined when a control changes during the year. The population is defined by the control, not just by the transactions it covers. Two different controls doing the same job are still two populations.\n\nThe rules:\n\n- When the entity replaces a control with a substantially different one partway through the period, each version is its own population, covering the part of the period it operated.\n- The auditor needs evidence about each version for the part of the period it plans to rely on it.\n- The method can differ: a manual control is tested with an attribute sample, while an automated control that replaced it can usually be tested with one or a few instances, supported by effective IT general controls for the months it ran.\n\n| Period | Control | Test |\n|---|---|---|\n| January 1 to June 30 | Supervisor's signature (manual) | Attribute sample of the signed vouchers |\n| July 1 to December 31 | Automated approval workflow | One or a few instances, with effective IT general controls |\n\nKodiak's auditor plans to rely on approval for all of Year 2 and has found the IT general controls effective. So it samples the signed vouchers from January to June and tests the workflow separately; together the two cover the year. See [When the Control Changes During the Period](/aud/audit-sampling/sampling-for-tests-of-controls#when-the-control-changes-during-the-period).",
+      "followups": [
+        "What makes two controls substantially different?",
+        "Why do IT general controls matter for the workflow?",
+        "How should the January to June sample be sized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00624.mcq-explain-choices": 1,
+    "MCQ-AUD-00624.mcq-concept": 1,
+    "MCQ-AUD-00624.mcq-remember": 1
+  }
+}

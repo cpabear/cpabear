@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01021",
+  "hash": "090ca694ede4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01021.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Control 12, Network Infrastructure Management. Polar watches its network well but neglects the devices that make it up, and managing those devices is Control 12's job.\n\n**Control 1, Inventory and Control of Enterprise Assets.** Control 1 asks the enterprise to know every device connected to its environment, so unmanaged ones can be found and removed. Polar's complete inventory of network devices meets that. Knowing a router exists does not keep its software current or record changes to it.\n\n**Control 12, Network Infrastructure Management.** This is the answer. Control 12 covers the network devices themselves, such as firewalls, routers, switches, wireless access points, and gateways: a secure network architecture, devices kept up to date, documentation of the architecture, and tracking of changes. Polar's out-of-date software, missing architecture documentation, and unrecorded setting changes are a list of Control 12 gaps.\n\n**Control 13, Network Monitoring and Defense.** Control 13 starts from the premise that network defenses will not be perfect, so it watches the network: analyzing traffic, centralizing security alerts, and detecting intrusions. Polar's managed provider does exactly that. Strong monitoring is the trap; it tells Polar when an attack is crossing the network but does nothing to keep the devices sound.\n\n**Control 15, Service Provider Management.** Control 15 evaluates service providers that hold sensitive data or run critical platforms. Polar evaluated its provider before signing, so this Control is in place, and the weaknesses are in devices Polar runs itself.\n\nThe chapter's shorthand settles it: Control 12 asks whether the network is built and maintained securely, and Control 13 whether anyone would notice an attack crossing it.",
+      "followups": [
+        "What kinds of devices fall under Control 12?",
+        "Why does Control 13 assume network defenses will fail?",
+        "How does Control 1 differ from Control 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01021.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between CIS Control 12, Network Infrastructure Management, and Control 13, Network Monitoring and Defense.\n\nThe idea: a network needs two kinds of care. Its devices must be built and kept in good order, and someone must watch the traffic crossing it, because even well-kept defenses can be bypassed. The two Controls split that work.\n\nThe rule: Control 12 covers the network devices themselves, such as firewalls, routers, switches, wireless access points, and gateways. It calls for a secure network architecture, devices kept up to date, documentation of the architecture, and tracking of changes. Control 13 assumes those defenses will not be perfect, so it monitors the network: analyzing traffic, centralizing security alerts, and detecting and blocking intrusions as they happen.\n\nApplied to Polar: the managed provider's traffic analysis and central alerts are Control 13, and they run around the clock. But the firewalls and routers run software years out of date, no one has documented the architecture, and no record shows what was changed on the devices. Each of those is a Control 12 gap. The device inventory (Control 1) and the evaluated provider (Control 15) are in place, and neither fixes it.\n\nSee [Controls That Are Easy to Confuse](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#controls-that-are-easy-to-confuse).",
+      "followups": [
+        "What does Control 13 do once an intrusion is detected?",
+        "Which Control covers evaluating Polar's managed provider?",
+        "Which Control manages the accounts on network devices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01021.mcq-explain-choices": 1,
+    "MCQ-ISC-01021.mcq-concept": 1
+  }
+}

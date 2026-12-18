@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00046",
+  "hash": "bce1c9a69775",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00046.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to include quality, such as inspection results, in evaluations and pay. Under SQMS No. 1, personnel are held accountable or recognized for their commitment to quality through timely evaluations, compensation, promotion, and other incentives.\n\n**Leave pay unchanged, since the quality standards do not address pay.** The premise is false. SQMS No. 1 includes a quality objective that speaks directly to evaluations, compensation, promotion, and other incentives.\n\n**Pay staff bonuses for finishing engagements under budget.** This adds another reward for cutting procedures. It pushes staff the same way the partners' formula pushes partners, against quality rather than toward it.\n\n**Include quality, such as inspection results, in evaluations and pay.** This is the answer. A formula based only on billings and client retention rewards exactly the behavior that erodes skepticism: selling more and keeping clients happy. Adding quality measures, such as inspection results and the handling of difficult matters, makes quality part of what partners are paid for.\n\n**Keep the formula but require partners to sign an annual quality pledge.** A pledge is words; the formula is money. Partners would still be paid only for billings and client retention, so the incentive that matters is unchanged.",
+      "followups": [
+        "How does SQMS No. 1 address audit budgets?",
+        "Why does paying for client retention erode skepticism?",
+        "What counts as a quality measure for partner evaluations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00046.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a firm aligns its people's incentives with audit quality.\n\nIn plain English: people tend to do what they are rewarded for. If partners are paid only for billings and client retention, the rational move is to sell more work and avoid friction with clients, which is the opposite of taking a hard position when the evidence calls for one. The chapter lists the desire to keep a profitable client among the incentives that impede skepticism and judgment.\n\nAn individual auditor cannot fix incentives that the firm creates, so SQMS No. 1 puts the responsibility on the firm. One of its quality objectives for resources concerns people: personnel must demonstrate a commitment to quality through their actions and behaviors, and they are held **accountable or recognized** through timely **evaluations, compensation, promotion, and other incentives**.\n\n| Change | Does it change what partners are paid for? |\n|---|---|\n| Nothing | No |\n| Under-budget bonuses | Yes, but toward cutting procedures |\n| A quality pledge | No |\n| Quality in evaluations and pay | Yes, toward quality |\n\nHoneycomb & Hollow's formula rewards exactly the behavior that erodes skepticism. Adding quality measures, such as inspection results, to evaluations and pay is the change that ties compensation to the commitment to quality the standard requires. The chapter's example firm does the same, alongside risk-based budgets. See [How the Firm Addresses Incentives](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-the-firm-addresses-incentives).",
+      "followups": [
+        "What other quality objectives does SQMS No. 1 include?",
+        "How do incentives differ from threats as impediments?",
+        "Should budgets also reflect each engagement's risks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00046.mcq-explain-choices": 1,
+    "MCQ-AUD-00046.mcq-concept": 1,
+    "MCQ-AUD-00046.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00762",
+  "hash": "42f2e314e9d5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00762.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $95,000. A gift restricted to buying a long-lived asset is released when the asset is placed in service, unless the donor says how long it must be used, and a program gift is released as it is spent.\n\n**$19,000.** This releases the van gift as the van is depreciated, $80,000 ÷ 5 × 3/12 = $4,000, plus the $15,000 program release. Releasing over the asset's life applies only when the donor requires the asset to be used for a stated period. This donor said nothing about that, so the five-year life does not matter here.\n\n**$80,000.** This releases the van gift but not the $15,000 spent on the summer program. Spending restricted money for its purpose releases that much of the restriction.\n\n**$95,000.** This is the answer. The $80,000 van gift is released in full on October 1, Year 2, when the van is placed in service, and $15,000 of the program gift is released as it is spent: $80,000 + $15,000 = $95,000.\n\n**$105,000.** This releases the van's full $90,000 cost: $90,000 + $15,000. Only the $80,000 the donor restricted can be released. The other $10,000 came from resources without donor restrictions, and there is no restriction on it to release.\n\nThe other $15,000 of the summer program gift is still restricted at year-end.",
+      "followups": [
+        "What if the donor required the van be used five years?",
+        "Why can't the extra $10,000 of cost be released?",
+        "What remains in net assets with donor restrictions at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00762.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a purpose restriction expires, especially for a gift to buy a long-lived asset.\n\nIn plain English, a purpose restriction lasts until the NFP does what the donor asked. For a program gift, that happens as the money is spent on the program. For a gift to buy equipment, the donor's purpose is met once the equipment is bought and put to use.\n\nThe rules:\n\n- A purpose restriction expires when the NFP spends the money for the purpose, and the amount is released from net assets with donor restrictions to net assets without donor restrictions.\n- For a gift restricted to buying a long-lived asset, the restriction expires when the asset is **placed in service**, unless the donor says how long it must be used.\n- The release is limited to the restricted gift. Any cost beyond it came from unrestricted resources and has nothing to release.\n\nFor Bruin:\n\n| Gift | What happened in Year 2 | Released |\n|---|---|---:|\n| Van, $80,000 | Van bought for $90,000 and placed in service October 1 | $80,000 |\n| Summer program, $30,000 | $15,000 spent on the program | 15,000 |\n| Total | | $95,000 |\n\n```journal\nOct 1, Year 2\nDr. Net assets with donor restrictions[e] 80,000\nCr. Net assets without donor restrictions[e] 80,000\n```\n\nSee [Release for the X-Ray Unit](/far/specialized-reporting/nfp-statement-of-financial-position#7-release-for-the-x-ray-unit), where Grizzly releases $50,000 for a $58,000 X-ray unit on the same reasoning.",
+      "followups": [
+        "Is depreciation on the van a restricted expense?",
+        "When would buying the van not release the restriction?",
+        "Where do releases appear in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00762.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the van gift.** It is restricted to buying a van, and the donor did not say how long the van must be used. The restriction expires when the van is placed in service, October 1, Year 2.\n2. **Limit the release to the gift.** The van cost $90,000, but only $80,000 was restricted. Release $80,000.\n3. **Take the summer program gift.** It is released as it is spent: $15,000 in Year 2. The other $15,000 stays restricted.\n4. **Set aside the distractors.** The five-year useful life would matter only if the donor had named a period of use. The extra $10,000 of cost came from unrestricted resources.\n5. **Add the releases.** $80,000 + $15,000 = $95,000.\n\nNet assets released from restrictions in Year 2 are $95,000.\n\nOn the exam, the release for an asset purchase never exceeds the restricted gift, and it happens when the asset goes into service, not when it is bought or as it is depreciated.",
+      "followups": [
+        "What if the van went into service in Year 3?",
+        "How much remains restricted at December 31, Year 2?",
+        "How does the release affect total net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00762.mcq-explain-choices": 1,
+    "MCQ-FAR-00762.mcq-concept": 1,
+    "MCQ-FAR-00762.mcq-steps": 1
+  }
+}

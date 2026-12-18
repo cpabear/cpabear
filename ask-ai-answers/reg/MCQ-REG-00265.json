@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00265",
+  "hash": "2dab46c1d1bf",
+  "answers": [
+    {
+      "id": "MCQ-REG-00265.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,610. Cost is $60,000 + $4,000 of sales tax + $6,000 for delivery and installation = $70,000. Adjusted basis subtracts every recovery of that cost: the $20,000 Section 179 deduction and the MACRS depreciation of $7,145 + $12,245 = $19,390. So $70,000 - $20,000 - $19,390 = $30,610.\n\n**$30,610.** This is the answer, as computed above. The $3,000 of routine maintenance is deducted as a repair and leaves basis alone.\n\n**$33,610.** This adds the $3,000 of routine maintenance: $30,610 + $3,000. Maintenance that keeps the machine in its ordinary operating condition is expensed. Only capital improvements, which better, restore, or adapt the property, increase basis.\n\n**$42,855.** This subtracts the Section 179 deduction and the 2025 depreciation only: $70,000 - $20,000 - $7,145. That is the adjusted basis at the start of 2026. The question asks for December 31, 2026, so the $12,245 claimed for 2026 comes off too.\n\n**$50,610.** This subtracts the depreciation but not the Section 179 deduction: $70,000 - $19,390. Expensing $20,000 under Section 179 recovers that part of the cost right away, so it reduces basis just as depreciation does.\n\nBecause Bear elected out of bonus depreciation, there is no bonus deduction to subtract; the recoveries are the ones the question lists.",
+      "followups": [
+        "What if Bear had replaced the machine's motor instead?",
+        "Does a casualty loss also reduce basis?",
+        "How would bonus depreciation change the adjusted basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00265.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests adjusted basis: how an asset's basis changes after it is bought.\n\nBasis starts at cost, which for a machine is the price plus sales tax, delivery, and installation, everything it took to acquire the machine and get it ready for use. From there, basis tracks the part of the investment the taxpayer has not yet recovered. Capital improvements add to it. Every deduction that recovers the cost takes away from it: depreciation, amortization, casualty losses, and Section 179 expensing.\n\n$$\\text{Adjusted Basis} = \\text{Cost} + \\text{Capital Improvements} - \\text{Depreciation and Other Recoveries}$$\n\nApplied to Bear's machine:\n\n| Item | Amount |\n|---|---:|\n| Price, sales tax, delivery and installation | $70,000 |\n| Section 179 expensing | (20,000) |\n| MACRS depreciation, 2025 | (7,145) |\n| MACRS depreciation, 2026 | (12,245) |\n| Adjusted basis, December 31, 2026 | $30,610 |\n\nThe $3,000 of routine maintenance is not in the table. It keeps the machine running as it was, so it is deducted as a repair and basis does not change. Section 179 is the item most often missed: it deducts part of the cost now, so that part has already been recovered and cannot stay in basis. See [Adjusted Basis](/reg/property-transactions/determination-of-basis#adjusted-basis).",
+      "followups": [
+        "Why does Section 179 reduce basis like depreciation?",
+        "What kinds of costs count as capital improvements?",
+        "How does adjusted basis affect gain on a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00265.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Build the cost basis.** $60,000 price + $4,000 sales tax + $6,000 delivery and installation = $70,000.\n2. **Subtract the Section 179 deduction.** $70,000 - $20,000 = $50,000.\n3. **Subtract each year's depreciation through the date asked.** 2025: $50,000 - $7,145 = $42,855. 2026: $42,855 - $12,245 = $30,610.\n4. **Decide what to do with the $3,000.** Routine maintenance keeps the machine in its ordinary operating condition, so it is deducted and does not change basis.\n5. **Answer.** Adjusted basis at December 31, 2026, is $30,610.\n\nOn the exam, list every addition and recovery in a column before you compute, and check the date the question asks about: a basis at December 31, 2026, includes the 2026 depreciation.",
+      "followups": [
+        "What if Bear sold the machine for $35,000 at year-end?",
+        "Would a $5,000 overhaul be capitalized instead?",
+        "Does sales tax always go into basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00265.mcq-explain-choices": 1,
+    "MCQ-REG-00265.mcq-concept": 1,
+    "MCQ-REG-00265.mcq-steps": 1
+  }
+}

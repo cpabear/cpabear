@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00945",
+  "hash": "b5c0b5620d52",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00945.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The machine's $64,000 carrying amount exceeds its $50,000 of undiscounted future cash flows, so it is impaired and written down to its $40,000 fair value. That $40,000 is the new basis, depreciated over the 4 remaining years.\n\n**$5,000.** This spreads the new carrying amount over the machine's original 8-year life: $40,000 ÷ 8. Half the $128,000 cost has been depreciated, so 4 years have passed and 4 remain. After an impairment, the written-down amount is depreciated over the remaining useful life.\n\n**$10,000.** This is the answer. $40,000 ÷ 4 years = $10,000 a year.\n\n**$12,500.** This depreciates the $50,000 of undiscounted cash flows: $50,000 ÷ 4. Those cash flows only decide whether the asset is impaired. The loss and the new basis use fair value.\n\n**$16,000.** This is what the uncorrected register would compute from the $64,000 carrying amount before the impairment: $64,000 ÷ 4. Because Grizzly posts depreciation from the register, leaving the register alone would overstate the ledger's depreciation by $16,000 - $10,000 = $6,000 a year.\n\nThe impairment loss is $64,000 - $40,000 = $24,000, which Grizzly records in accumulated depreciation:\n\n```journal\nDec 31, Year 2\nDr. Impairment loss[lo] 24,000\nCr. Accumulated depreciation[ca] 24,000\n```\n\nThe register must record it too, so that it computes $10,000 for Year 3.",
+      "followups": [
+        "What if undiscounted cash flows had exceeded $64,000?",
+        "What is the machine's carrying amount at the end of Year 3?",
+        "How does the register error reach the ledger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00945.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests depreciation after an impairment, and why the fixed asset register has to record the impairment as well as the ledger.\n\n**The impairment.** An asset held for use is tested in two steps. First, recoverability: if its carrying amount exceeds the undiscounted future cash flows it is expected to produce, it is impaired. Second, measurement: the loss is the carrying amount less fair value. Here $64,000 exceeds $50,000, so the machine is impaired, and the loss is $64,000 - $40,000 = $24,000.\n\n**Depreciation afterward.** The written-down amount becomes the asset's new basis and is depreciated over its remaining useful life, not its original life. With 4 years left and no salvage value, Year 3 depreciation is $40,000 ÷ 4 = $10,000.\n\n**Why the register matters.** Grizzly's register computes depreciation and the ledger takes it from there. If the register still carries the $64,000 amount, it will compute $16,000 a year, and the ledger will overstate depreciation by $6,000 a year. The chapter's exercise shows the same problem: the packaging machine's impairment was recorded in the ledger but missing from the register, which would have depreciated it at $15,000 in the next year instead of $9,000. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-3).\n\nSo the answer is $10,000: the $40,000 fair value spread over the 4 remaining years.",
+      "followups": [
+        "Why does fair value, not cash flows, set the new basis?",
+        "What if the machine had 5 years remaining?",
+        "Where does the impairment appear in the rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00945.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount.** $128,000 - $64,000 = $64,000.\n2. **Test for recoverability.** Compare it with the undiscounted future cash flows: $64,000 is more than $50,000, so the machine is impaired.\n3. **Measure the loss.** Carrying amount less fair value: $64,000 - $40,000 = $24,000. The new carrying amount is $40,000.\n4. **Find the remaining life.** The stem gives 4 years, with no salvage value.\n5. **Compute Year 3 depreciation.** $40,000 ÷ 4 = $10,000.\n6. **Check the register.** Uncorrected, it would compute $64,000 ÷ 4 = $16,000, so it must record the impairment too.\n\nOn the exam, keep the two impairment numbers in their roles: undiscounted cash flows answer \"is it impaired?\", and fair value answers \"by how much?\" and sets the new basis.",
+      "followups": [
+        "What entry records the impairment at Grizzly?",
+        "What would depreciation be in Year 4?",
+        "How does the register catch up after the impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00945.mcq-explain-choices": 1,
+    "MCQ-FAR-00945.mcq-concept": 1,
+    "MCQ-FAR-00945.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01518",
+  "hash": "6a6cb6adbf23",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01518.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Regression analysis; highest.\" A procedure that predicts an account from a statistical model of its drivers is regression analysis, and regression typically gives the most precise expectation of the four types.\n\n**Trend analysis; lowest.** The precision is right for a trend, but the type is wrong. A trend analysis compares the current balance with prior periods, such as this year's utilities expense against last year's. Polar's auditor uses the 36 months of history to fit a model that predicts each month's expense from machine hours and cold days, which is a different technique.\n\n**Reasonableness test; moderate to high.** A reasonableness test also uses operating data, which makes it easy to confuse with regression. But a reasonableness test builds the estimate directly, such as headcount times average pay or units times price. Here the relationship between the expense and its drivers comes from a statistical model fit to past data.\n\n**Regression analysis; lowest.** The type is right, but the ranking is upside down. Regression sits at the top of the precision scale; trend analysis sits at the bottom.\n\n**Regression analysis; highest.** This is the answer. The statistical model makes it regression analysis, and with tested machine-hour records and weather data from a government agency behind it, it can give a precise expectation.\n\n| Type | Typical precision |\n|---|---|\n| Trend analysis | Lowest |\n| Ratio analysis | Low to moderate |\n| Reasonableness test | Moderate to high |\n| Regression analysis | Highest |",
+      "followups": [
+        "Why does a more precise expectation give more assurance?",
+        "How would I build a reasonableness test for utilities expense?",
+        "How does disaggregation improve an expectation's precision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01518.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the four types of analytical procedures and how precise each one typically is.\n\nIn plain English, every analytical procedure compares what the auditor expects with what was recorded. The types differ in how the expectation is built, and that decides how close it is likely to be to the correct amount.\n\nThe rule, from the chapter's table:\n\n- **Trend analysis** compares the current balance with prior periods: lowest precision.\n- **Ratio analysis** compares ratios with prior periods, budgets, or the industry: low to moderate.\n- **Reasonableness test** builds an independent estimate from operating data, such as units times price: moderate to high.\n- **Regression analysis** uses a statistical model of the relationship between the account and one or more drivers: highest.\n\nPrecision matters because a more precise expectation can detect smaller misstatements, so it provides more assurance.\n\nApplied to Polar: the auditor fits a statistical model to 36 months of data, predicting utilities expense from two drivers, machine hours and cold days. That is regression analysis, the most precise type. The data behind it are reliable too: the auditor tested the controls over machine hours, and the weather data come from an independent government agency. The $1,800,000 of Year 2 expense does not affect the classification.\n\nSee [Types of Analytical Procedures](/aud/audit-evidence-and-procedures/analytical-procedures#types-of-analytical-procedures) for the table.",
+      "followups": [
+        "What makes ratio analysis less precise than a reasonableness test?",
+        "Why do analytical procedures suit income statement accounts?",
+        "Why are external data sources generally more reliable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01518.mcq-explain-choices": 1,
+    "MCQ-AUD-01518.mcq-concept": 1
+  }
+}

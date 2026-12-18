@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00836",
+  "hash": "d750c389eb19",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00836.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,250,000. Restricted net position is restricted assets less the liabilities related to them: ($900,000 - $150,000) + ($600,000 - $100,000) = $750,000 + $500,000 = $1,250,000.\n\n**$750,000.** This counts only the grant cash, net of the job training payables. The debt service reserve is restricted too, by creditors through the bond indenture, and it is reported the same way: $600,000 less the $100,000 of interest to be paid from it, or $500,000.\n\n**$850,000.** This subtracts every payable, including the $400,000 to be paid from general resources: $1,250,000 - $400,000. A liability reduces restricted net position only when it relates to the restricted assets, meaning it arose from the same resource flow or will be paid with them. The other payables reduce unrestricted net position.\n\n**$1,250,000.** This is the answer. Each restricted asset is reduced by the liability it will pay: $750,000 for the grant and $500,000 for the reserve.\n\n**$1,500,000.** This reports the restricted assets gross: $900,000 + $600,000. Restricted net position is not the total of the restricted assets. Part of the grant cash and part of the reserve are already committed to the $150,000 and $100,000 of liabilities they will pay.",
+      "followups": [
+        "Do deferred inflows also reduce restricted net position?",
+        "What if the training payables were paid from general resources?",
+        "Where do the $400,000 of other payables go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00836.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how restricted net position is measured: it is a net amount, not a list of restricted assets.\n\nThe idea: restricted cash that is already owed to a vendor is no longer available for the restricted purpose. So the restricted component shows what is left after the liabilities the restricted resources will pay.\n\nThe rule, from GASB Statement No. 63: restricted net position is restricted assets reduced by the liabilities and deferred inflows of resources related to those assets. A liability is related if it arose from the same resource flow or will be paid with the restricted assets. Liabilities paid from other resources reduce unrestricted net position.\n\n| Item | Restricted assets | Related liabilities | Restricted net position |\n|---|---:|---:|---:|\n| Job training grant cash | $900,000 | $150,000 | $750,000 |\n| Debt service reserve | 600,000 | 100,000 | 500,000 |\n| Total | $1,500,000 | $250,000 | $1,250,000 |\n\nThe $400,000 of other accounts payable will be paid from general resources, so it stays out of the table and reduces unrestricted net position instead.\n\nBear City reports restricted net position of $1,250,000. See [Liabilities Related to Restricted Assets](/bar/governmental-financial-statements/government-wide-financial-statements#liabilities-related-to-restricted-assets).",
+      "followups": [
+        "How does this rule treat unspent bond proceeds?",
+        "What makes the debt service reserve restricted?",
+        "Who can impose a restriction on net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00836.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the restricted assets.** The grant cash ($900,000) is restricted by the grantor, and the debt service reserve ($600,000) by the bond indenture.\n2. **Match each liability to what will pay it.** The job training payables ($150,000) will be paid from the grant cash, and the accrued interest ($100,000) from the reserve. The other accounts payable ($400,000) will be paid from general resources, so they belong to unrestricted net position.\n3. **Net the grant.** $900,000 - $150,000 = $750,000.\n4. **Net the reserve.** $600,000 - $100,000 = $500,000.\n5. **Add.** $750,000 + $500,000 = $1,250,000.\n\nThe answer is $1,250,000.\n\nOn the exam, read the phrase after each liability. \"To be paid from\" tells you which component it reduces.",
+      "followups": [
+        "What if the interest were paid from general resources?",
+        "How would a deferred inflow on the grant change this?",
+        "Does the $400,000 affect total net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00836.mcq-explain-choices": 1,
+    "MCQ-BAR-00836.mcq-concept": 1,
+    "MCQ-BAR-00836.mcq-steps": 1
+  }
+}

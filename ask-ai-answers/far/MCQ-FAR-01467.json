@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01467",
+  "hash": "4db434e1a22a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01467.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is overstated; no effect. When the two sides of a transfer are recorded in different periods, the receipt before year-end and the disbursement after, the same cash is counted in both accounts, and the side recorded late is the one in error.\n\n**No effect; no effect.** This treats both sides as bank timing items. A transfer between Grizzly's own accounts leaves total cash unchanged only when the books record both sides on the same date. Here the receipt is in Year 2 and the disbursement in Year 3, so at December 31 the $30,000 sits in both accounts.\n\n**No effect; overstated.** This places the error in the payroll account and assumes it nets out in total. The deposit was made on December 31, so recording the receipt then was right. Nothing offsets the missing disbursement, so total cash cannot be right.\n\n**Overstated; no effect.** This is the answer. Total cash is overstated by $30,000. The payroll account recorded its side on time and is right; the operating account, which recorded the check in Year 3, is overstated. Grizzly records the check at December 31, Year 2.\n\n**Overstated; overstated.** This treats the receipt as the late side because the payroll bank credited it on January 2. The bank's date does not decide the books' date: a deposit made on December 31 is recorded then and is a deposit in transit at year-end. The check is the side recorded late.\n\nAfter the correction, the $30,000 is an outstanding check in the operating account's reconciliation and a deposit in transit in the payroll account's, and total cash counts it once.",
+      "followups": [
+        "What if the disbursement were recorded first and the receipt later?",
+        "What does the auditor's bank transfer schedule look for?",
+        "How do the two reconciliations show a properly recorded transfer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01467.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests transfers between bank accounts. When a company moves cash from one of its accounts to another, the transfer appears in two reconciliations. Recorded properly, the books show both sides on the same date, a disbursement from one account and a receipt in the other, so total cash does not change. The banks catch up a few days later: until the paying bank pays the check, it is an outstanding check in that account's reconciliation, and until the receiving bank credits the deposit, it is a deposit in transit in the other. Both are bank-side timing items with no entry.\n\nTrouble starts when the two sides are recorded in different periods. If the receipt is recorded before year-end and the disbursement after, the same cash is counted in both accounts, and cash is overstated. Recorded the other way round, the cash is in neither account, and cash is understated. Either way, the side recorded late is recorded in the right period.\n\nFor Grizzly, the deposit was made and recorded on December 31, so the payroll account is right. The check was written December 31 but recorded January 2, so the operating account still includes $30,000 that has left it. Total cash is overstated by $30,000, and the payroll account has no error. Grizzly records the check at December 31, Year 2.\n\nSee [Transfers Between Bank Accounts](/far/accounting-basics/reconciliations-and-rollforwards#transfers-between-bank-accounts).",
+      "followups": [
+        "What if Grizzly recorded the receipt late instead?",
+        "Why does a properly recorded transfer need no entry?",
+        "How does this pattern relate to kiting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01467.mcq-explain-choices": 1,
+    "MCQ-FAR-01467.mcq-concept": 1,
+    "MCQ-FAR-01467.mcq-remember": 1
+  }
+}

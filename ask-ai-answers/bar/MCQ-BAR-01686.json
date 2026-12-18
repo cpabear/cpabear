@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01686",
+  "hash": "44ef339e33b7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01686.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,150,000; $250,000. GASB 10 caps what a self-insurance internal service fund may charge other funds at an actuarial (or historical cost) amount plus a reasonable provision for future catastrophe losses, and anything charged above that is a transfer.\n\n**$1,900,000; $500,000.** This caps the allowed charge at the claims paid during the year. The limit is not the year's claims: it is the actuarially determined cost of the program plus a reasonable catastrophe provision. Claims in any one year can run above or below that amount.\n\n**$2,000,000; $400,000.** This uses the actuarial amount alone and leaves out the $150,000 provision for expected future catastrophe losses. GASB 10 lets the charge include a reasonable provision of that kind, so it is part of the price for insurance, not a transfer.\n\n**$2,150,000; $250,000.** This is the answer. The allowed charge is $2,000,000 + $150,000 = $2,150,000, an interfund service that the General Fund, a governmental fund, reports as expenditures. The remaining $2,400,000 - $2,150,000 = $250,000 is a transfer out.\n\n**$2,400,000; $0.** This treats the whole billing as the price of insurance. Charges above the limit are not a price for anything, so both funds report the excess as a transfer: a transfer out for the General Fund and a transfer in, among noncapital subsidies, for the risk management fund.\n\n| Part of the charge | Amount | General Fund reports |\n|---|--:|---|\n| Actuarial amount | $2,000,000 | Expenditures |\n| Catastrophe provision | 150,000 | Expenditures |\n| Excess over the limit | 250,000 | Transfer out |",
+      "followups": [
+        "How does the risk management fund report the $250,000?",
+        "What happens if charges fall short of the program's costs?",
+        "Would a utility paying the charge report expenses instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01686.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how GASB 10 limits what a self-insurance internal service fund may charge the funds it covers.\n\nThe idea is that an internal service fund for risk management should act like an insurer charging a fair premium, not a place to move extra money. So GASB caps the charge at what the coverage actually costs, measured over time.\n\nThe rule: the total charged to other funds must be based on an actuarial method or on historical cost information, adjusted over a reasonable period so the fund's revenues and expenses are about equal, and it may include a reasonable provision for expected future catastrophe losses. Charges within that limit are interfund services: operating revenue of the internal service fund and expenditures or expenses of the paying funds. Anything charged above the limit is a transfer for both sides, and under GASB 103 the internal service fund reports its transfer in as a noncapital subsidy.\n\nApplied to Bear City: the limit is $2,000,000 + $150,000 = $2,150,000. The General Fund, a governmental fund, reports that much as expenditures. The other $2,400,000 - $2,150,000 = $250,000 is a transfer out. The $1,900,000 of claims paid during the year does not change the limit.\n\nThe chapter works a similar case from the internal service fund's side in [Internal Service Funds for Self-Insurance](/bar/governmental-financial-statements/proprietary-funds-financial-statements#internal-service-funds-for-self-insurance).",
+      "followups": [
+        "How is a deficit in the risk management fund handled?",
+        "Where does the transfer in appear on the fund's operating statement?",
+        "Is a government ever required to use an internal service fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01686.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the allowed charge.** Actuarial amount plus the reasonable catastrophe provision: $2,000,000 + $150,000 = $2,150,000.\n2. **Classify the allowed part.** It is an interfund service. The General Fund is a governmental fund, so it reports $2,150,000 of expenditures.\n3. **Find the excess.** Total billed less the allowed charge: $2,400,000 - $2,150,000 = $250,000.\n4. **Classify the excess.** Charges above the limit are transfers, so the General Fund reports a $250,000 transfer out.\n5. **Set aside the extra fact.** The $1,900,000 of claims paid does not affect the limit.\n\nThe answer is $2,150,000; $250,000. On the exam, compute the limit first, then split the billing at that line.",
+      "followups": [
+        "What would the risk management fund report as operating revenue?",
+        "What if Bear City billed less than the limit?",
+        "How would a water utility record its share of a charge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01686.mcq-explain-choices": 1,
+    "MCQ-BAR-01686.mcq-concept": 1,
+    "MCQ-BAR-01686.mcq-steps": 1
+  }
+}

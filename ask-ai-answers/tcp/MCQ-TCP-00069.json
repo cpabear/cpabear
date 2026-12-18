@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00069",
+  "hash": "af3a9f019421",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00069.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800. Giving the long-term lot and selling the short-term lot wins on both counts: the gift is deductible at full value, and the sale produces the smaller tax.\n\n**$600.** This compares only the tax on the two sales: selling Lot A costs 15% × $12,000 = $1,800, and selling Lot B costs 24% × $5,000 = $1,200, a $600 difference. It misses that the deductions differ too. Lot B was held only five months, so as a gift it is deductible only at its $15,000 basis.\n\n**$1,200.** This compares only the deductions: $20,000 for Lot A against $15,000 for Lot B, a $5,000 difference worth 24% × $5,000 = $1,200. It misses the $600 difference in tax on the sales.\n\n**$1,800.** This is the answer. Giving Lot A saves 24% × $20,000 = $4,800, and selling Lot B costs 24% × $5,000 = $1,200: a net saving of $3,600. Giving Lot B saves 24% × $15,000 = $3,600, and selling Lot A costs 15% × $12,000 = $1,800: a net saving of $1,800. The difference is $3,600 - $1,800 = $1,800, which is the $1,200 of deduction plus the $600 of sale tax.\n\n**$2,250.** This taxes Lot B's $5,000 short-term gain at 15%, $750, so the first plan nets $4,800 - $750 = $4,050 and beats the second by $2,250. A gain on stock held one year or less is short-term and taxed at ordinary rates, 24% for Blake.",
+      "followups": [
+        "Could Blake give Lot A and then buy the shares back?",
+        "What if Lot B had been held 13 months?",
+        "Should Blake ever give a lot worth less than basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00069.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which property to give when a donor holds several lots. Two rules decide it:\n\n1. **Long-term appreciated property** given to a public charity is deductible at fair market value, and the appreciation is never taxed.\n2. **Property held one year or less** is deductible only at basis (or value, if lower), so its appreciation earns no deduction.\n\nOn the other side, the lot Blake sells is taxed: long-term gain at 15%, short-term gain at ordinary rates, 24%.\n\n| | Give A, sell B | Give B, sell A |\n|---|---:|---:|\n| Deduction | $20,000 (value) | $15,000 (basis) |\n| Tax saved by the deduction at 24% | $4,800 | $3,600 |\n| Gain on the lot sold | $5,000 short-term | $12,000 long-term |\n| Tax on the sale | $1,200 (24%) | $1,800 (15%) |\n| Net tax saved | $3,600 | $1,800 |\n\nGiving Lot A wins by $1,800. The long-term lot carries the most appreciation, and giving it both earns a full-value deduction and keeps that appreciation out of income for good. Giving Lot B wastes $5,000 of its value as a deduction, because short-term property is limited to basis, and leaves the bigger gain to be taxed on the sale of Lot A. See [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
+      "followups": [
+        "What percentage-of-AGI limit applies to a stock gift?",
+        "What if Blake also owed the 3.8% NIIT?",
+        "Why should loss property be sold, not given?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00069.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Plan one, the gift: give Lot A.** Held three years, so it is deductible at its $20,000 value: 24% × $20,000 = $4,800 saved.\n2. **Plan one, the sale: sell Lot B.** Gain $20,000 - $15,000 = $5,000, short-term (five months), taxed at 24%: $1,200.\n3. **Net for plan one.** $4,800 - $1,200 = $3,600 saved.\n4. **Plan two, the gift: give Lot B.** Held one year or less, so deductible only at its $15,000 basis: 24% × $15,000 = $3,600 saved.\n5. **Plan two, the sale: sell Lot A.** Gain $20,000 - $8,000 = $12,000, long-term, taxed at 15%: $1,800.\n6. **Net for plan two.** $3,600 - $1,800 = $1,800 saved.\n7. **Compare.** $3,600 - $1,800 = $1,800.\n\nAnswer: $1,800.\n\nOn the exam, when a question pairs a gift with a sale, net each plan's deduction saving against its sale tax before comparing. Pricing only one side is the usual trap.",
+      "followups": [
+        "What if both lots were held over a year?",
+        "How much tax does giving Lot A avoid on its gain?",
+        "What if Blake were in the 32% bracket?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00069.mcq-explain-choices": 1,
+    "MCQ-TCP-00069.mcq-concept": 1,
+    "MCQ-TCP-00069.mcq-steps": 1
+  }
+}

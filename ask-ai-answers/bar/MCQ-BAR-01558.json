@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01558",
+  "hash": "47d14f783d7f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01558.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Den is a VIE because its voting rights are nonsubstantive. An entity is a VIE if any one of the four conditions is met, and Den meets the fourth even though it passes the other three.\n\n**Not a VIE, because its equity at risk is sufficient.** Sufficient equity at risk avoids only the first condition. The conditions are alternatives, so an entity with plenty of equity is still a VIE if another condition applies.\n\n**Not a VIE, because Panda holds a majority of the votes.** Panda's 60% would decide control under the voting interest model, but the VIE analysis comes first. Votes that are out of proportion to the economics, in an entity that works almost entirely for the investor with too few votes, are not taken at face value.\n\n**A VIE, because Grizzly absorbs most of its losses.** Grizzly absorbs 70% of the losses because it holds 70% of the equity, which is how equity normally works. The condition about losses asks whether the equity holders as a group absorb the expected losses, and here they do.\n\n**A VIE, because its voting rights are nonsubstantive.** This is the answer. Both parts of the condition are met: Grizzly's 40% of the votes is out of proportion to its 70% share of profits and losses, and substantially all of Den's activities, buying materials for Grizzly and selling its products, are conducted on Grizzly's behalf.\n\nBecause Den is a VIE, the VIE model, not Panda's vote count, decides who consolidates it.",
+      "followups": [
+        "How does Den being a VIE change who consolidates it?",
+        "What if Den also sold products for unrelated companies?",
+        "What other conditions make an entity a VIE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01558.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the fourth condition that makes an entity a variable interest entity: nonsubstantive voting rights.\n\nThe idea: the voting interest model trusts votes to show who is in charge. That works when each investor's votes match its economic stake. If an entity is set up so that one investor bears most of the risks and rewards while another holds most of the votes, and the entity exists to serve the first investor, the votes do not show who really benefits. ASC 810 then treats the voting rights as nonsubstantive.\n\nThe rule: an entity is a VIE if any of these is true:\n\n1. Its equity at risk is not enough to finance its activities without additional subordinated financial support.\n2. Its equity holders as a group cannot direct its most significant activities.\n3. They do not absorb its expected losses or receive its expected residual returns.\n4. Some investors' voting rights are out of proportion to their economic interests, and substantially all of its activities involve or are conducted on behalf of an investor with disproportionately few votes.\n\nApplied to Den: the equity is sufficient, and the equity holders vote and absorb losses in proportion to their equity. But Grizzly has 70% of the economics and only 40% of the votes, and substantially all of Den's activities serve Grizzly. Both parts of the fourth condition are met, so Den is a VIE.\n\nSee [Variable Interests and VIEs](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#variable-interests-and-vies).",
+      "followups": [
+        "What counts as a variable interest in an entity?",
+        "How would the primary beneficiary test apply to Den?",
+        "Why does the VIE analysis come before the voting interest model?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01558.mcq-explain-choices": 1,
+    "MCQ-BAR-01558.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00493",
+  "hash": "8a49b91d58ae",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00493.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $85,000. Under the bonus method, Grizzly's capital is 30% of total capital after admission. Grizzly contributed less than that, so Bear and Polar give Grizzly a bonus, shared in their equal profit-and-loss ratio.\n\n**$84,000.** This charges Bear with 60% of the $10,000 bonus, because Bear's $90,000 is 60% of the $150,000 of existing capital: $90,000 - $6,000 = $84,000. A bonus is shared in the profit-and-loss ratio, which is equal here, not in the ratio of capital balances.\n\n**$85,000.** This is the answer. Total capital is $90,000 + $60,000 + $50,000 = $200,000, and Grizzly's 30% is $60,000. That is $10,000 more than Grizzly contributed, so Bear and Polar each give up $5,000: $90,000 - $5,000 = $85,000.\n\n**$90,000.** This leaves Bear's capital unchanged, as if Grizzly were credited with just the $50,000 it contributed, or the difference were recorded as goodwill. Under the bonus method, Grizzly's capital is 30% of total capital, and the difference comes out of the existing partners' accounts.\n\n**$95,000.** This gives the bonus to Bear and Polar instead of Grizzly: $90,000 + $5,000. Grizzly paid less than the $60,000 book value of the interest it received, so the bonus goes to Grizzly.\n\nThe entry:\n\n```journal\nDr. Cash[a] 50,000\nDr. Bear, Capital[e] 5,000\nDr. Polar, Capital[e] 5,000\nCr. Grizzly, Capital[e] 60,000\n```",
+      "followups": [
+        "What if Grizzly contributed $80,000 for 30%?",
+        "Why isn't the bonus split by capital balances?",
+        "How would revaluing assets first change the bonus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00493.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the bonus method when a new partner pays less than the book value of the interest it receives.\n\nThe bonus method keeps total capital equal to prior capital plus the new partner's contribution. The partners then rearrange that total so the new partner's account matches the agreed share, and any difference between the contribution and the share is a bonus:\n\n- If the new partner pays more than the book value of its share, the excess is a bonus to the existing partners.\n- If the new partner pays less, the shortfall is a bonus to the new partner, taken from the existing partners.\n\nEither way, the existing partners give or receive the bonus in their profit-and-loss ratio, not their capital ratio.\n\nFor Kodiak:\n\n| Step | Amount |\n|---|---:|\n| Capital before admission ($90,000 + $60,000) | $150,000 |\n| Grizzly's contribution | 50,000 |\n| Total capital after admission | $200,000 |\n| Grizzly's 30% share | $60,000 |\n| Bonus to Grizzly ($60,000 - $50,000) | $10,000 |\n\nBear and Polar share profits equally, so each gives up $5,000. Bear's capital falls from $90,000 to $85,000, and Polar's from $60,000 to $55,000. See [Bonus Method](/far/equity/partnerships#bonus-method).",
+      "followups": [
+        "Why would partners give a new partner a bonus?",
+        "How does the goodwill method differ from this?",
+        "What if Bear and Polar shared profits 70:30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00493.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute total capital after admission.** $90,000 + $60,000 + $50,000 = $200,000.\n2. **Compute Grizzly's capital.** 30% × $200,000 = $60,000.\n3. **Compare it with the contribution.** $60,000 - $50,000 = $10,000. Grizzly receives more than it paid, so the $10,000 is a bonus to Grizzly.\n4. **Charge the bonus to the existing partners in their profit-and-loss ratio.** Equal: $5,000 each.\n5. **Compute Bear's capital.** $90,000 - $5,000 = $85,000.\n\nCheck: Bear $85,000 + Polar $55,000 + Grizzly $60,000 = $200,000, and $60,000 is 30% of it.\n\nOn the exam, compare the new partner's contribution with its share of the new total. Paying less means the bonus goes to the new partner; paying more means it goes to the old partners.",
+      "followups": [
+        "What journal entry records Grizzly's admission?",
+        "What if Bear and Polar shared profits 60:40?",
+        "Does the bonus change Kodiak's total capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00493.mcq-explain-choices": 1,
+    "MCQ-FAR-00493.mcq-concept": 1,
+    "MCQ-FAR-00493.mcq-steps": 1
+  }
+}

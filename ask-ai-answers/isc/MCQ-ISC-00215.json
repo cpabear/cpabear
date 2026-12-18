@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00215",
+  "hash": "7382b4542a41",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00215.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $46,500. Inner joins keep only rows with a match on both sides, and they repeat a row once for every match. So PO 9004's lines drop out and PO 9002's lines are counted twice: $50,000 - $6,000 + $2,500 = $46,500.\n\n**$41,500.** This drops PO 9002's lines along with PO 9004's: $50,000 - $6,000 - $2,500 = $41,500. A duplicated PO number does not remove lines from an inner join; each line matches both rows numbered 9002 and appears twice.\n\n**$44,000.** This drops the orphan PO 9004 but counts PO 9002's lines only once: $50,000 - $6,000 = $44,000. Each of those lines matches two purchase order rows, and both of those rows match a vendor that exists, so the $2,500 comes through twice.\n\n**$46,500.** This is the answer. PO 9004's lines match its purchase order, but that order matches no vendor, so the join to Vendors drops the $6,000. PO 9002's $2,500 appears twice. Every other PO matches once, so its lines come through once.\n\n**$52,500.** This counts PO 9002 twice but keeps PO 9004: $50,000 + $2,500 = $52,500. An inner join drops a row with no match, so the orphan's $6,000 falls out.\n\nThe $3,500 gap between the report and POLines ($50,000 - $46,500) is the net of two errors, a $6,000 omission and a $2,500 double count. A reconciliation finds both only if each part of the difference is explained.",
+      "followups": [
+        "Which constraint would have stopped the duplicate PO 9002?",
+        "How does a left join find PO 9004's missing vendor?",
+        "Why can a small gap hide two larger errors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00215.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how inner joins behave when the data breaks entity and referential integrity, and why a report built on joins can misstate a total.\n\nThe idea: an inner join pairs rows that match on both sides. Two rules follow, and each turns an integrity failure into a reporting error:\n\n- **No match, no row.** An orphan, a row whose foreign key points to a missing parent, drops out.\n- **Two matches, two rows.** A row that matches a duplicated key appears once for each match.\n\nKodiak's database has both failures. With no primary key on PurchaseOrders, PO 9002 appears twice; with foreign key enforcement off, PO 9004 points to a vendor that does not exist.\n\n| PO | Lines total | Rows in PurchaseOrders | Matching vendor? | In the report |\n|---|---:|---:|---|---:|\n| 9002 | $2,500 | 2 | Yes, for both rows | $5,000 |\n| 9004 | $6,000 | 1 | No | $0 |\n| All others | $41,500 | 1 each | Yes | $41,500 |\n| Total | $50,000 | | | $46,500 |\n\nThe report shows $46,500. The chapter's Polar Inc. example has the same pattern: a report of orders by vendor built with inner joins totals $22,400 against $34,000 in POLines, because PO 7004's $12,000 drops out and PO 7003's $400 of labels counts twice. In both, the gap is a net figure, so a reconciliation finds both errors only if each part of the difference is explained. See [Solution](/isc/data-management/normalization-and-database-review#solution).",
+      "followups": [
+        "What fixes would stop both errors from recurring?",
+        "How would the auditor explain each part of the gap?",
+        "Why can't POLines declare a foreign key to PurchaseOrders here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00215.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the source total.** POLines totals $50,000.\n2. **Apply the first join, POLines to PurchaseOrders.** PO 9002 appears twice in PurchaseOrders, so each of its lines matches two rows and its $2,500 comes through twice. PO 9004 appears once, so its $6,000 comes through. Running total: $50,000 + $2,500 = $52,500.\n3. **Apply the second join, PurchaseOrders to Vendors.** Both rows for PO 9002 point to vendors that exist, so both stay. PO 9004 points to a vendor that does not exist, so the inner join drops it. Running total: $52,500 - $6,000 = $46,500.\n4. **Check the other POs.** Each appears once, for a vendor that exists, so nothing else changes.\n5. **Explain the gap.** $50,000 - $46,500 = $3,500, which is the $6,000 omission less the $2,500 double count.\n\nThe answer is $46,500.\n\nOn the exam, take the joins one at a time and ask of each problem row how many matches it finds. No match removes it, and two matches double it.",
+      "followups": [
+        "What would a LEFT JOIN to Vendors do to the total?",
+        "Which query finds PO numbers that appear twice?",
+        "Would a primary key on PurchaseOrders fix the double count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00215.mcq-explain-choices": 1,
+    "MCQ-ISC-00215.mcq-concept": 1,
+    "MCQ-ISC-00215.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00980",
+  "hash": "068db0cafcb7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00980.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. A preference is a transfer to a creditor on an existing debt, made while the debtor was insolvent, within 90 days before filing (1 year for an insider), that gives the creditor more than it would receive in a Chapter 7 liquidation.\n\nTwo transfers qualify: the $20,000 supplier payment on September 15, 77 days before filing, and the $10,000 repayment to the majority shareholder on February 1, an insider within the 1-year window.\n\n**$20,000.** This counts only the supplier payment, applying the 90-day window to everyone. The majority shareholder is an insider, so the look-back for that repayment is 1 year, and February 1 is 10 months before filing.\n\n**$30,000.** This is the answer: $20,000 + $10,000. Each paid an existing unsecured debt in full while unsecured creditors will receive only 20 cents on the dollar.\n\n**$42,000.** This adds the $12,000 paid to the fully secured lender. That lender would have been paid in full from its collateral in a Chapter 7 case anyway, so the payment gave it nothing more.\n\n**$45,000.** This applies the 1-year look-back to every creditor and adds the $15,000 bank payment on August 1, about 4 months before filing. The bank is not an insider, so only the 90-day window applies to it.\n\nThe $8,000 cash purchase on October 20 is in no choice: paying cash when supplies are delivered is a contemporaneous exchange, not a payment on an existing debt.",
+      "followups": [
+        "What if the shareholder repayment had been 14 months earlier?",
+        "How is a fraudulent transfer different from a preference?",
+        "Who counts as an insider of a corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00980.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which payments before bankruptcy a trustee can recover as preferences.\n\nThe idea: when a debtor is sliding toward bankruptcy, it may pay some creditors in full and leave the rest with little. The preference rules undo those payments so that similar creditors share equally. Insiders, who know the most about the debtor's trouble and can steer payments to themselves, face a longer look-back.\n\nThe rule: the trustee can recover a transfer to a creditor on an existing debt, made while the debtor was insolvent, within 90 days before filing (1 year for an insider, such as a relative, officer, or affiliate), that gives the creditor more than it would receive in a Chapter 7 liquidation. The debtor is presumed insolvent during the 90 days. Two kinds of payments are not preferences: a payment to a fully secured creditor, and a contemporaneous exchange, such as cash paid on delivery.\n\nApplied here: the September 15 supplier payment falls within 90 days and paid an old debt in full when others will get 20 cents on the dollar. The February 1 repayment to the majority shareholder is outside 90 days but within an insider's 1-year window. The August 1 bank payment is outside the 90-day window, the cash purchase is a contemporaneous exchange, and the fully secured lender got only what its collateral assured it. The total is $30,000.\n\nSee [Preferences and Fraudulent Transfers](/reg/business-law/debtor-creditor-relationships#preferences-and-fraudulent-transfers).",
+      "followups": [
+        "Would the bank payment be a preference if made in October?",
+        "What is the look-back period for fraudulent transfers?",
+        "Why is a payment to a fully secured creditor safe?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00980.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Mark the windows.** 90 days before December 1 reaches back to early September; 1 year reaches back to the prior December.\n2. **February 1, majority shareholder, $10,000.** An insider, within 1 year, on an existing unsecured debt: a preference.\n3. **August 1, unrelated bank, $15,000.** Not an insider and about 4 months before filing: outside 90 days, not a preference.\n4. **September 15, unrelated supplier, $20,000.** 77 days before filing, on an old invoice: a preference.\n5. **October 20, cash on delivery, $8,000.** A contemporaneous exchange: not a preference.\n6. **November 10, fully secured lender, $12,000.** No more than its collateral would give it: not a preference.\n7. **Add the preferences.** $10,000 + $20,000 = $30,000.\n\nThe answer is $30,000. On the exam, check who received each payment before you choose the window.",
+      "followups": [
+        "What if the supplier had been paid on August 25?",
+        "Would the answer change if Polar were solvent in February?",
+        "What happens to the money the trustee recovers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00980.mcq-explain-choices": 1,
+    "MCQ-REG-00980.mcq-concept": 1,
+    "MCQ-REG-00980.mcq-steps": 1
+  }
+}

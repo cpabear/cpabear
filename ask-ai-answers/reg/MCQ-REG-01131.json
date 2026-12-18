@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01131",
+  "hash": "c999e6ab565a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01131.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $420. A charitable deduction is for what the donor gives up: the part of a payment above the value of any benefit received, plus unreimbursed costs of volunteering, such as driving for the charity.\n\n**$390.** This uses the standard rate for the driving: 1,500 × $0.14 = $210, then $150 + $210 + $30 = $390. The 14-cents-a-mile rate is an option, not a requirement. Nadia may deduct her actual cost of gas and oil instead, and since she uses the larger amount, $240 beats $210.\n\n**$420.** This is the answer: $150 for the auction ($450 - $300), $240 of actual gas and oil, and $30 of tolls.\n\n**$720.** This deducts the full $450 paid at the auction: $450 + $240 + $30. Nadia received a weekend stay worth $300 in return, so only the $150 she paid above its value is a gift.\n\n**$820.** This adds $400 of depreciation and insurance to the gas and oil: $150 + $240 + $400 + $30. For driving a personal car for a charity, the deduction is the actual cost of gas and oil or 14 cents a mile, plus parking and tolls. The general costs of owning the car, such as depreciation and insurance, are not part of either method.\n\n| Item | Amount |\n|---|--:|\n| Auction payment above the stay's value ($450 - $300) | $150 |\n| Gas and oil (larger than $210 at 14 cents a mile) | $240 |\n| Tolls | $30 |\n| Total contributions | $420 |",
+      "followups": [
+        "Are Nadia's volunteer hours deductible at any value?",
+        "What must the charity tell Nadia about her auction payment?",
+        "Would a required uniform count as a contribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01131.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as a contribution when the donor gets something back or gives time rather than property. The idea: the deduction measures what the donor actually gives up.\n\nTwo rules apply:\n\n- **Benefits received.** When a payment buys something, such as a dinner or an auction prize, only the part above the benefit's value is a contribution. A charity that receives more than $75 in such a payment must tell the donor in writing how much of it is deductible.\n- **Services donated.** Time is not property, so the value of a volunteer's hours is never deductible. Unreimbursed costs of volunteering are: supplies, required uniforms not suitable for everyday wear, and travel. For a personal car, the deduction is the actual cost of gas and oil or 14 cents a mile, plus parking and tolls.\n\nApplied to Nadia: she paid $450 for a stay worth $300, so her auction contribution is $150. For 1,500 miles of errands, the standard rate gives $210 and her actual gas and oil cost $240, so she takes $240. Depreciation and insurance are not part of either method. Adding $30 of tolls, her contributions total $150 + $240 + $30 = $420, before the 0.5% floor and the AGI limits.\n\nSee [Benefits Received and Services Donated](/reg/taxation-of-individuals/adjustments-and-deductions#benefits-received-and-services-donated).",
+      "followups": [
+        "What if the cabin stay were worth $500?",
+        "How does the 0.5% floor apply to Nadia's total?",
+        "Is parking deductible along with the mileage rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01131.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Auction.** The contribution is the excess over the benefit: $450 - $300 = $150.\n2. **Driving at the standard rate.** 1,500 × $0.14 = $210.\n3. **Driving at actual cost.** Gas and oil only: $240. Depreciation and insurance do not count.\n4. **Pick the larger.** $240 is more than $210, so use $240.\n5. **Add tolls.** Parking and tolls are added under either method: $30.\n6. **Total.** $150 + $240 + $30 = $420.\n\nNadia's contributions are $420 before any floor or limit. On the exam, strip out the value received and the costs of owning the car before adding.",
+      "followups": [
+        "What if her actual gas and oil were only $180?",
+        "Would her volunteer hours change the total?",
+        "What AGI limit applies to her cash gifts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01131.mcq-explain-choices": 1,
+    "MCQ-REG-01131.mcq-concept": 1,
+    "MCQ-REG-01131.mcq-steps": 1
+  }
+}

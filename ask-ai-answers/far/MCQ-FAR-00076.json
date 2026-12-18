@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00076",
+  "hash": "49a9f0821234",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00076.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $69,000. The noncontrolling interest shares only in Panda's results: 30% of Panda's net income and 30% of Panda's OCI.\n\n**$60,000.** This is the NCI's share of net income only: 30% × $200,000. Comprehensive income attributable to the NCI also includes its 30% share of Panda's $30,000 of OCI.\n\n**$69,000.** This is the answer: 30% × $200,000 = $60,000 of net income, plus 30% × $30,000 = $9,000 of OCI, for $60,000 + $9,000 = $69,000.\n\n**$75,000.** This applies 30% to all $50,000 of consolidated OCI: $60,000 + $15,000. The $20,000 actuarial gain arose in Grizzly's own pension plan, so it belongs entirely to Grizzly's shareholders.\n\n**$285,000.** This applies 30% to consolidated comprehensive income of $900,000 + $50,000 = $950,000. Most of that total, the $700,000 of net income Grizzly earned itself and the $20,000 actuarial gain, is Grizzly's own, and the NCI has no claim on it.\n\nThe $100,000 of dividends Grizzly declared is there to distract. They are distributions to Grizzly's own shareholders and do not affect comprehensive income. Comprehensive income attributable to Grizzly is $950,000 - $69,000 = $881,000.",
+      "followups": [
+        "How much of consolidated net income belongs to Grizzly?",
+        "What if Grizzly owned 90% of Panda?",
+        "Is the NCI's share an expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00076.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how consolidated comprehensive income is divided between the parent and the noncontrolling interest (NCI). A consolidated statement reports the whole group's net income and OCI, including the parts that belong to the subsidiary's outside shareholders. After the totals, it shows how much of net income and of comprehensive income is attributable to each group of owners.\n\nThe rule: the NCI shares only in the results of the subsidiary whose shares it holds. OCI that arises in the parent itself belongs entirely to the parent.\n\n| Attributable to | Net income | OCI | Comprehensive income |\n|---|---:|---:|---:|\n| Grizzly Inc. | $840,000 | $41,000 | $881,000 |\n| Noncontrolling interest | 60,000 | 9,000 | 69,000 |\n| Total | $900,000 | $50,000 | $950,000 |\n\nThe NCI's $9,000 of OCI is 30% of the $30,000 gain on Panda's AFS securities; none of the $20,000 actuarial gain on Grizzly's own plan goes to the NCI. The NCI's share is not an expense: consolidated net income and consolidated comprehensive income include it, and the attribution only divides each total between the two groups of owners.\n\nThat is why comprehensive income attributable to the NCI is $69,000. See [Noncontrolling Interest](/far/financial-statement-presentation/comprehensive-income#noncontrolling-interest).",
+      "followups": [
+        "Why does none of Grizzly's pension gain go to the NCI?",
+        "Where is the NCI shown in consolidated equity?",
+        "How is the attribution shown on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00076.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the subsidiary's results.** Panda's net income is $200,000, and Panda's OCI is the $30,000 AFS gain. The $20,000 actuarial gain is on Grizzly's own plan, so it is not Panda's.\n2. **Find the NCI's percentage.** Grizzly owns 70%, so the NCI owns 100% - 70% = 30%.\n3. **NCI's share of net income.** 30% × $200,000 = $60,000.\n4. **NCI's share of OCI.** 30% × $30,000 = $9,000.\n5. **Add them.** $60,000 + $9,000 = $69,000.\n6. **Ignore the dividends.** Grizzly's $100,000 of dividends go to its own shareholders and are not part of comprehensive income.\n\nComprehensive income attributable to the NCI is $69,000, and the rest of the $950,000 total, $881,000, is attributable to Grizzly.\n\nOn the exam, trace each OCI item to the company it arose in before you apply the NCI percentage.",
+      "followups": [
+        "What if the actuarial gain had been on Panda's plan?",
+        "Does the NCI's share reduce consolidated comprehensive income?",
+        "How would a Panda translation loss be split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00076.mcq-explain-choices": 1,
+    "MCQ-FAR-00076.mcq-concept": 1,
+    "MCQ-FAR-00076.mcq-steps": 1
+  }
+}

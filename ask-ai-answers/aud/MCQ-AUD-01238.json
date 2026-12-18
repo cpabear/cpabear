@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01238",
+  "hash": "debc20ca4b16",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01238.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an attestation examination of Kodiak's compliance. Compliance is the principal objective, the department wants an opinion, and neither a governmental audit requirement nor the CPA's own financial statement audit is involved, so the CPA examines compliance under the attestation standards (AT-C 315).\n\n**An attestation examination of Kodiak's compliance.** This is the answer. When compliance with specified requirements is the principal objective outside the other two settings, AT-C 315 applies, and an examination is the AT-C 315 engagement that ends in an opinion on compliance.\n\n**A compliance report given with a financial statement audit.** That report (AU-C 806) is a by-product of the auditor's own audit: negative assurance on contract or regulatory terms that relate to accounting matters. It fails here on every count. This CPA is not Kodiak's auditor, since another firm audits the statements; claims-handling rules are not an accounting matter; and the report would give negative assurance, not an opinion.\n\n**A compliance audit of government programs.** The GAAS compliance audit section (AU-C 935) applies to compliance audits under a governmental audit requirement, such as a single audit, performed with GAAS and GAGAS. Kodiak receives no government awards and administers no government programs.\n\n**An attestation review of Kodiak's compliance.** The SSAEs do not permit a review of compliance, and a review would give limited assurance, not the opinion the department requires.",
+      "followups": [
+        "Could the CPA perform agreed-upon procedures instead?",
+        "What written assertion does the CPA need from Kodiak?",
+        "What would an AU-C 806 report from Kodiak's auditor cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01238.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the map at the start of the chapter: the three settings in which a CPA reports on compliance, each with its own standard and its own kind of report.\n\n| Setting | Standard | What the CPA reports |\n|---|---|---|\n| Report in connection with a financial statement audit | AU-C 806 | Negative assurance on contract or regulatory terms that relate to accounting matters |\n| Compliance attestation, where compliance is the principal objective | AT-C 315 | Examination opinion, or agreed-upon procedures findings |\n| Compliance audit under a governmental audit requirement | AU-C 935, with GAGAS and the Uniform Guidance | Opinion on compliance for each major program |\n\nThe key distinction is whether compliance is **incidental** or **principal**. In an AU-C 806 report, compliance is incidental: the auditor relies on the evidence already gathered in the financial statement audit and plans no separate compliance procedures. In AT-C 315 and AU-C 935 engagements, compliance is a principal objective, and the CPA plans procedures aimed directly at it.\n\nKodiak's engagement is all about compliance: the insurance department wants an opinion on whether Kodiak followed its claims-handling rules. The CPA is not Kodiak's financial statement auditor, and Kodiak has no government awards that would bring in AU-C 935. That leaves AT-C 315, and since an opinion is required, an examination. AT-C 315 does not permit a review.\n\nSo the CPA performs an attestation examination of Kodiak's compliance. See [Three Settings for Compliance Reporting](/aud/attestation-and-review-engagements/reporting-on-compliance#three-settings-for-compliance-reporting).",
+      "followups": [
+        "What does incidental compliance mean for the auditor's procedures?",
+        "How does an AUP engagement on compliance differ?",
+        "Which setting gives an opinion for each major program?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01238.mcq-explain-choices": 1,
+    "MCQ-AUD-01238.mcq-concept": 1,
+    "MCQ-AUD-01238.mcq-remember": 1
+  }
+}

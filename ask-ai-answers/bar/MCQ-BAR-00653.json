@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00653",
+  "hash": "47101ac2ce0d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00653.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $280,000. Only the second sale reaches net income. In Year 3, Bear keeps control (90% to 70%), so the sale is an equity transaction recorded in APIC. In Year 4, Bear loses control (70% to 30%) and deconsolidates Kodiak: ($560,000 + $420,000 + $300,000) - $1,000,000 = $280,000.\n\n**$80,000.** This uses the $100,000 NCI from before the Year 3 sale: $560,000 + $420,000 + $100,000 - $1,000,000 = $80,000. The Year 3 sale raised the NCI by 20% × $1,000,000 = $200,000, to $300,000, and that is the carrying amount removed when control is lost.\n\n**$160,000.** This is only the gain on the shares sold in Year 4: $560,000 - 40% × $1,000,000 = $160,000. On a loss of control, the retained 30% is also remeasured to fair value: $420,000 - 30% × $1,000,000 = $120,000, which is part of the gain.\n\n**$280,000.** This is the answer: $160,000 on the shares sold plus $120,000 from remeasuring the retained 30%, all in Year 4 net income. Year 3 adds nothing to net income.\n\n**$340,000.** This also puts the Year 3 result in net income: $260,000 - $200,000 = $60,000, and $280,000 + $60,000 = $340,000. A sale that leaves the parent in control is an equity transaction, so that $60,000 goes to additional paid-in capital.",
+      "followups": [
+        "How is the NCI presented after the Year 3 sale?",
+        "How does Bear account for the retained 30%?",
+        "Does the Year 3 sale change Kodiak's goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00653.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the chapter's two treatments of a change in ownership, which turn on one question: does the parent still have control afterward?\n\n| Control after the change | Treatment | Net income effect |\n|---|---|---|\n| Kept | Equity transaction: adjust the NCI, difference to APIC | None |\n| Lost | Deconsolidate: remove net assets and NCI, remeasure any retained investment to fair value | Gain or loss |\n\nThe idea: a sale that leaves Bear in control just moves equity between owners inside the group. A sale that ends control removes Kodiak from the group, which is treated like a sale of the whole subsidiary.\n\n**Year 3, control kept (90% to 70%).** The NCI rises by 20% × $1,000,000 = $200,000, to $300,000, and the $60,000 excess of the $260,000 price goes to APIC:\n\n```journal\nJan 1, Year 3\nDr. Cash[a] 260,000\nCr. Noncontrolling Interest[e] 200,000\nCr. Additional Paid-In Capital[e] 60,000\n```\n\n**Year 4, control lost (70% to 30%).** Bear deconsolidates. The NCI removed is the $300,000 left after the Year 3 sale:\n\n```journal\nJan 1, Year 4\nDr. Cash[a] 560,000\nDr. Investment in Kodiak Corp.[a] 420,000\nDr. Noncontrolling Interest[e] 300,000\nCr. Net Assets of Kodiak Corp.[a] 1,000,000\nCr. Gain on Deconsolidation[g] 280,000\n```\n\nTotal in net income for the two years: $0 + $280,000 = $280,000. See [Changes in the Parent's Ownership Interest](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#changes-in-the-parents-ownership-interest).",
+      "followups": [
+        "What if the Year 3 sale had brought only $180,000?",
+        "Would AOCI related to Kodiak change the Year 4 gain?",
+        "Why is the NCI $300,000 at deconsolidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00653.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 3: test control.** 90% - 20% = 70%. Bear keeps control, so this is an equity transaction with no gain or loss.\n2. **Year 3: update the NCI.** Increase: 20% × $1,000,000 = $200,000, so the NCI becomes $100,000 + $200,000 = $300,000. The other $260,000 - $200,000 = $60,000 goes to APIC, not net income.\n3. **Year 4: test control.** 70% - 40% = 30%, which gives significant influence only. Bear loses control and deconsolidates Kodiak.\n4. **Year 4: compute the gain.** ($560,000 + $420,000 + $300,000) - $1,000,000 = $1,280,000 - $1,000,000 = $280,000.\n5. **Check by parts.** Shares sold: $560,000 - 40% × $1,000,000 = $160,000. Retained 30%: $420,000 - 30% × $1,000,000 = $120,000. $160,000 + $120,000 = $280,000.\n6. **Total the two years.** $0 + $280,000 = $280,000.\n\nThe answer is $280,000.\n\nIn a question with several ownership changes, carry the NCI forward after each step. The deconsolidation formula uses the NCI's carrying amount on the date control is lost.",
+      "followups": [
+        "What if the retained 30% were worth $300,000?",
+        "What entry records the Year 3 sale?",
+        "What if Bear had kept 55% after Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00653.mcq-explain-choices": 1,
+    "MCQ-BAR-00653.mcq-concept": 1,
+    "MCQ-BAR-00653.mcq-steps": 1
+  }
+}

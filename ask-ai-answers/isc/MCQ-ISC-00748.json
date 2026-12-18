@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00748",
+  "hash": "3d505f05f6ea",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00748.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tracing one recorded termination to its disabled accounts. An automated control does the same thing every time until someone changes it, and with the general IT controls effective all period, a test of one speaks for the whole period.\n\n**Inquiry of the identity manager about how the control works.** Inquiry alone never supports a conclusion on operating effectiveness. It must be combined with inspection, observation, or reperformance.\n\n**Tracing one recorded termination to its disabled accounts.** This is the answer. The automated control is tested once for the condition it is meant to handle: a termination recorded in HR leads to disabled accounts. The service auditor's tests found that change management (CC8.1) and logical access over the platform's configuration (CC6) operated effectively all period, so the setting could not have been changed without authorization. That makes one test enough.\n\n**A random sample of 25 terminations drawn across the period.** Twenty-five is the methodology's size for a manual control performed daily or many times a day. An automated control does not vary from item to item, so sampling adds little once the general IT controls are effective.\n\n**Examination of all 210 terminations recorded in the period.** Testing every termination would support the conclusion, but the question asks for the least testing that would ordinarily do so. The test of one, backed by effective general IT controls, already does.\n\nThe 210 terminations in the stem are a fact the rule does not use. The population size matters for a manual control, but not for an automated one whose change controls held all year.",
+      "followups": [
+        "What if the change management controls had not been effective?",
+        "How does a test of one differ from a walkthrough?",
+        "Would a second condition need its own test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00748.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why an automated control can be tested once instead of sampled.\n\nThe idea: a person reviewing terminations might do it well on Monday and forget on Friday, so a manual control is sampled across the period to see how consistently it worked. A system configured to disable accounts does exactly the same thing for every termination, as long as its configuration stays the same. Test it once and confirm nobody could change it without authorization, and the service auditor knows how it behaved all year.\n\nThe rule: an automated control is tested once for each condition it is meant to handle, often called a test of one. That single test speaks for the whole period only if the general IT controls around it operated effectively all period: changes to its settings or code were authorized, tested, and approved (CC8.1), and only authorized people could make them (CC6). If those controls failed, the service auditor would need direct evidence about the rest of the period.\n\n| Kind of control | Ordinary test of operation |\n|---|---|\n| Manual, performed daily or many times a day | Sample of 25 instances across the period |\n| Automated, with effective general IT controls | One instance for each condition it handles |\n\nApplied to Polar: the identity platform disables accounts automatically when HR records a termination, and the service auditor found the change management and logical access controls over its configuration effective all period. So tracing one recorded termination to its disabled accounts is enough.\n\nSo the least testing that would ordinarily support the conclusion is tracing one termination. See [Testing Automated Controls](/isc/soc-engagements/evaluating-soc-2-controls#testing-automated-controls).",
+      "followups": [
+        "Why must the logical access controls also be effective?",
+        "What direct evidence works when change controls fail?",
+        "Does inquiry play any role in a test of one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00748.mcq-explain-choices": 1,
+    "MCQ-ISC-00748.mcq-concept": 1,
+    "MCQ-ISC-00748.mcq-remember": 1
+  }
+}

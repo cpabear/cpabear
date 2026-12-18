@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01800",
+  "hash": "9210d5b41e5f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01800.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000,000. When a government stops meeting the modified approach's requirements, it starts depreciating the network prospectively, as a change in accounting estimate.\n\n**$0.** This keeps the modified approach. The county's condition assessment shows the roads are no longer preserved approximately at the condition level it established, which is one of the two requirements. Without it, the roads must be depreciated from Year 3.\n\n**$1,500,000.** This spreads the $72,000,000 over the original 48-year life: $72,000,000 ÷ 48 = $1,500,000. A change in estimate looks forward. The carrying amount at the date of the change is spread over the remaining life, 36 years, not the total life.\n\n**$2,000,000.** The roads were never depreciated, so their carrying amount is their $72,000,000 historical cost. Spread over the 36 remaining years with no salvage value: $72,000,000 ÷ 36 = $2,000,000.\n\n**$19,500,000.** This treats the change as if the roads had always been depreciated: an $18,000,000 catch-up for the past 12 years plus a year at $1,500,000. A change in accounting estimate is applied prospectively, so there is no catch-up adjustment and earlier years are not restated.\n\nThe $18,000,000 figure is the trap in the question. It describes what depreciation would have been, and under prospective treatment it is never recorded. The same rule governs any change in useful life or salvage value: carrying amount at the date of the change, less revised salvage, over the remaining life.",
+      "followups": [
+        "What two requirements must the modified approach meet?",
+        "Which road costs are capitalized under the modified approach?",
+        "What RSI does a modified approach government present?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01800.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when a government using the modified approach for infrastructure no longer qualifies for it.\n\nThe idea: the modified approach lets a government skip depreciation on a network, such as roads, as long as it keeps the network in the same condition year after year. The theory is that a road preserved at a set condition is not being used up. Once the government stops preserving it at that level, that theory fails, and the roads must be depreciated like other capital assets.\n\nThe rules:\n\n- To use the modified approach, a government must manage the network with an asset management system (an up-to-date inventory, condition assessments at least every three years, and an annual estimate of preservation costs) and document that the assets are preserved approximately at or above the condition level it established and disclosed.\n- If the requirements stop being met, the government begins depreciating the network **prospectively**, as a change in accounting estimate. Past years are not restated.\n\nApplied to Grizzly County: the roads' carrying amount is their $72,000,000 cost, since they were never depreciated. Spread over the 36 years that remain: $72,000,000 ÷ 36 = $2,000,000 for Year 3.\n\nThe requirements and the switch to depreciation are in [Infrastructure and the Modified Approach](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#infrastructure-and-the-modified-approach).",
+      "followups": [
+        "How often must condition assessments be performed?",
+        "What if the county had kept preserving the roads?",
+        "Why is the change treated as a change in estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01800.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether the roads are depreciated.** The county no longer meets the modified approach's requirements, so depreciation begins in Year 3.\n2. **Identify the treatment.** The switch is a change in accounting estimate, applied prospectively. No catch-up.\n3. **Find the carrying amount.** The roads were never depreciated, so it is their historical cost: $72,000,000.\n4. **Find the remaining life.** 36 years, with no salvage value.\n5. **Compute Year 3 depreciation.** $72,000,000 ÷ 36 = $2,000,000.\n\nDepreciation is $2,000,000. On the exam, when a question offers \"what depreciation would have been,\" treat it as a distractor: prospective changes never look back.",
+      "followups": [
+        "What is the roads' carrying amount after Year 3?",
+        "How would a salvage value change the computation?",
+        "Must the county restate its earlier statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01800.mcq-explain-choices": 1,
+    "MCQ-BAR-01800.mcq-concept": 1,
+    "MCQ-BAR-01800.mcq-steps": 1
+  }
+}

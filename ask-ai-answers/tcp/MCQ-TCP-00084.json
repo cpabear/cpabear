@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00084",
+  "hash": "142f5c6fd590",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00084.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,956. Fund X's loss is short-term, so it nets first against the short-term gain, taxed at 32% plus the 3.8% NIIT, and only the $2,000 left over reaches the long-term gain.\n\n**$2,256.** This is what selling Fund Y would save: 18.8% × $12,000. Fund Y's loss is long-term and nets against the long-term gain, taxed at 15% plus 3.8%. Fund X's loss is short-term, so it reaches the more heavily taxed short-term gain first.\n\n**$3,580.** This stops after the short-term gain: 35.8% × $10,000. The $12,000 loss exceeds the $10,000 short-term gain, and the $2,000 net short-term loss left over crosses over to offset $2,000 of the long-term gain, saving another 18.8% × $2,000 = $376.\n\n**$3,840.** This prices the whole loss at 32% and leaves out the NIIT: 32% × $12,000. Only $10,000 of the loss offsets income taxed at the ordinary rate, the rest offsets long-term gain at 15%, and the NIIT applies to every dollar because Alex's MAGI exceeds $200,000 by more than the investment income.\n\n**$3,956.** This is the answer. The first $10,000 of the loss offsets the short-term gain: 35.8% × $10,000 = $3,580. The remaining $2,000 offsets long-term gain: 18.8% × $2,000 = $376. Total: $3,580 + $376 = $3,956.",
+      "followups": [
+        "Why does the NIIT apply to every dollar here?",
+        "What if Alex sold both funds?",
+        "What if Fund X's loss were only $8,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00084.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which loss to harvest when a client holds more than one losing position. The holding period of each loss decides what it offsets, and so what it saves.\n\nThe netting rule: short-term losses net first against short-term gains, and long-term losses against long-term gains. Only a net loss left in one group crosses over to the other. So a short-term loss is worth the ordinary rate as long as short-term gains remain to absorb it, while a long-term loss is worth only the capital gain rate as long as long-term gains remain.\n\nFor Alex, every dollar also carries the 3.8% NIIT, because MAGI exceeds $200,000 by more than net investment income.\n\n| Loss sold | What it offsets | Saving |\n|---|---|---:|\n| Fund X, short-term | $10,000 short-term gain at 35.8% | $3,580 |\n| | $2,000 long-term gain at 18.8% | 376 |\n| | Total | $3,956 |\n| Fund Y, long-term | $12,000 long-term gain at 18.8% | $2,256 |\n\nFund X saves $3,956 - $2,256 = $1,700 more, because most of its loss lands on income taxed at the ordinary rate. If Alex will sell only one losing position before year end, the short-term one is the better choice, and selling it saves $3,956. See [Which Loss to Harvest](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#which-loss-to-harvest).",
+      "followups": [
+        "Does the wash sale rule limit replacing Fund X?",
+        "When would a long-term loss save the ordinary rate?",
+        "What if Alex were below the NIIT threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00084.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loss.** Fund X was bought 8 months ago, so its $12,000 loss is short-term.\n2. **Net within the short-term group.** $10,000 gain - $12,000 loss = $2,000 net short-term loss. The whole $10,000 gain is removed.\n3. **Cross over.** The $2,000 net short-term loss offsets $2,000 of the $20,000 long-term gain.\n4. **Find the rates.** Short-term gain: 32% + 3.8% NIIT = 35.8%. Long-term gain: 15% + 3.8% = 18.8%. The NIIT reaches every dollar, because Alex's MAGI exceeds $200,000 by more than net investment income.\n5. **Price each piece.** 35.8% × $10,000 = $3,580. 18.8% × $2,000 = $376.\n6. **Add.** $3,580 + $376 = $3,956.\n\nAnswer: $3,956.\n\nWhen a loss is larger than the gains in its own group, follow the leftover across to the other group and price it at that group's rate.",
+      "followups": [
+        "How much would selling Fund Y save instead?",
+        "What if Alex's short-term gain were $15,000?",
+        "When does the $3,000 ordinary income limit come in?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00084.mcq-explain-choices": 1,
+    "MCQ-TCP-00084.mcq-concept": 1,
+    "MCQ-TCP-00084.mcq-steps": 1
+  }
+}

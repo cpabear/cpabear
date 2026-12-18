@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00550",
+  "hash": "d7034b2f189d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00550.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $65,000. Under graded attribution, each of the four tranches is treated as a separate award, worth 8,000 × $30 / 4 = $60,000, and expensed over its own vesting period. By Year 2, tranche 1 is fully expensed, and tranches 2, 3, and 4 each add a year's share: $60,000 / 2 + $60,000 / 3 + $60,000 / 4 = $30,000 + $20,000 + $15,000 = $65,000.\n\n**$60,000.** This is straight-line attribution over the 4-year total service period: $240,000 / 4 = $60,000. That method is allowed for a service-only award, but Grizzly elected graded attribution, which front-loads the cost.\n\n**$65,000.** This is the answer, the Year 2 share of tranches 2, 3, and 4.\n\n**$125,000.** This is the Year 1 cost under graded attribution: $60,000 + $30,000 + $20,000 + $15,000 = $125,000. It includes all of tranche 1, which vested on December 31, Year 1, and has nothing left to expense in Year 2.\n\n**$190,000.** This is the cumulative cost through Year 2: $125,000 + $65,000 = $190,000. The question asks for the cost added in Year 2 alone.",
+      "followups": [
+        "What would Year 3 cost be under graded attribution?",
+        "When is graded attribution required rather than elected?",
+        "Why does graded attribution front-load the cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00550.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests graded vesting and the two ways to attribute its cost.\n\nThe idea: when an award vests in pieces, each piece (tranche) is really earned over a different period. The first quarter of Grizzly's RSUs is earned in one year of work, the last quarter in four. Graded attribution respects that: it treats each tranche as its own award and spreads its cost over its own vesting period. Because the early tranches are earned quickly, the cost lands heavily in the early years.\n\nThe rule: for an award with only service conditions, the entity elects either straight-line over the total service period (with cumulative cost at least equal to the value of the tranches already vested) or graded attribution. An award with performance or market conditions must use graded attribution.\n\nGrizzly's total cost is 8,000 × $30 = $240,000, or $60,000 per tranche:\n\n| Tranche | Vests | Year 1 | Year 2 | Year 3 | Year 4 |\n|---|---|--:|--:|--:|--:|\n| 1 | End of Year 1 | $60,000 | | | |\n| 2 | End of Year 2 | 30,000 | $30,000 | | |\n| 3 | End of Year 3 | 20,000 | 20,000 | $20,000 | |\n| 4 | End of Year 4 | 15,000 | 15,000 | 15,000 | $15,000 |\n| Total | | $125,000 | $65,000 | $35,000 | $15,000 |\n\nYear 2 cost is the Year 2 column: $65,000. Straight-line would give $60,000 every year; both methods total $240,000. See [Graded Vesting](/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting).",
+      "followups": [
+        "How does the straight-line floor work for this award?",
+        "What if the award also had a performance condition?",
+        "Does the election change total cost over four years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00550.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure total cost.** 8,000 × $30 = $240,000.\n2. **Split into tranches.** One-fourth vests each year, so each tranche costs $240,000 / 4 = $60,000.\n3. **Give each tranche its own period.** Tranche 1: 1 year. Tranche 2: 2 years. Tranche 3: 3 years. Tranche 4: 4 years.\n4. **Find each tranche's yearly cost.** $60,000, $30,000, $20,000, and $15,000.\n5. **Keep the tranches still being earned in Year 2.** Tranche 1 finished in Year 1, so Year 2 includes tranches 2, 3, and 4: $30,000 + $20,000 + $15,000 = $65,000.\n6. **Check.** Year 1: $125,000. Year 2: $65,000. Year 3: $20,000 + $15,000 = $35,000. Year 4: $15,000. Total: $240,000.\n\nThe answer is $65,000.\n\nOn the exam, build the tranche grid. Each later year drops the tranche that has vested, so a quick total check against the full cost catches most slips.",
+      "followups": [
+        "What is Year 2 cost under straight-line attribution?",
+        "How much is recognized cumulatively by the end of Year 3?",
+        "What if 10% of the RSUs were expected to forfeit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00550.mcq-explain-choices": 1,
+    "MCQ-BAR-00550.mcq-concept": 1,
+    "MCQ-BAR-00550.mcq-steps": 1
+  }
+}

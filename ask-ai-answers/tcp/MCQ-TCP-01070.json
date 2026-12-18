@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01070",
+  "hash": "ac698a4c9f46",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01070.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Sun Bear is treated as liquidating, with tax at both the corporate and member levels. Under the check-the-box rules, a change in classification is treated as a transaction, and a corporation that elects to be taxed as a partnership is treated as liquidating.\n\n**No tax effect.** This treats the election as a new label. State law decides what Sun Bear is, an LLC, but the check-the-box regulations decide how it is taxed, and a change in that classification has the tax results of the transaction it is treated as.\n\n**Liquidating, with tax at both levels.** This is the answer. Sun Bear is treated as distributing all of its assets and liabilities to its members in a complete liquidation. As a corporation, it recognizes gain on its appreciated assets, and the members recognize gain on the difference between what they are treated as receiving and the basis of their interests. The members are then treated as contributing the assets to a new partnership.\n\n**Not allowed for 60 months.** After an entity changes its classification, it generally cannot change again for 60 months. But a new entity's election that is effective on the day it is formed does not count as a change. Sun Bear's 2024 election took effect on its formation date, so the 2027 election is its first change, and it is allowed.\n\n**Tax-free contribution under §721.** This skips the first step. The contribution to a new partnership does happen, but only after the deemed liquidation, which is where the tax arises.\n\nThe lesson for planning: moving a corporation's business into partnership form is expensive when its assets have appreciated, so check the values before filing the election.",
+      "followups": [
+        "What happens when a partnership elects to be a corporation?",
+        "Can a single-member LLC elect to be an S corporation?",
+        "How far back can a Form 8832 election take effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01070.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the check-the-box regulations: how an eligible entity is classified, when it can change, and what a change does.\n\nThe idea: state law decides what an entity is, but the check-the-box rules decide how it is taxed. A domestic LLC is an eligible entity, so it has a default classification (a partnership with two or more owners, disregarded with one) and can elect on Form 8832 to be taxed as a corporation, or elect back later.\n\nThe rules:\n\n- **Timing limit.** Once an entity changes its classification, it generally cannot change again for 60 months. A new entity's election effective on the day it is formed does not count as a change.\n- **A change is a transaction.** A disregarded entity that elects corporate status is treated as making a §351 contribution to a new corporation. A partnership that elects corporate status is treated as contributing its assets to a new corporation and distributing the stock to its partners. A corporation that elects to be a partnership is treated as liquidating, with both levels of tax.\n\nApplied to Sun Bear: its 2024 corporate election took effect when it was formed, so it was not a change, and the 60-month limit does not block the 2027 election. That election turns a corporation into a partnership, so Sun Bear is treated as liquidating: it is taxed on its appreciated assets, and its members are taxed on what they are treated as receiving.\n\nSee [Default Classification and the Check-the-Box Election](/tcp/entity-tax-planning/formation-and-liquidation#default-classification-and-the-check-the-box-election).",
+      "followups": [
+        "Which entities cannot make a check-the-box election?",
+        "How is a disregarded entity's corporate election taxed?",
+        "Does filing Form 2553 also elect corporate classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01070.mcq-explain-choices": 2,
+    "MCQ-TCP-01070.mcq-concept": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00088",
+  "hash": "e3a53c0e0438",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00088.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,500. Riley's 2027 limit is the $9,000 family limit plus the $1,000 catch-up, $10,000, and both the employer's $2,500 and Riley's $4,000 of salary reductions count against it: $10,000 - $6,500 = $3,500.\n\n**$0.** This uses the self-only limit: $4,500 + $1,000 = $5,500, which the $6,500 already contributed exceeds. Riley has family HDHP coverage, so the family limit applies.\n\n**$2,500.** This leaves out the catch-up: $9,000 - $6,500 = $2,500. Riley is 57, and the $1,000 catch-up is available at 55 or older.\n\n**$3,500.** This is the answer. Limit: $9,000 + $1,000 = $10,000. Already contributed: $2,500 + $4,000 = $6,500. Room: $3,500. Riley can contribute it directly until April 15, 2028, and deduct it for AGI.\n\n**$6,000.** This does not count the employer's contribution: $10,000 - $4,000 = $6,000. Employer contributions, including salary reductions through a cafeteria plan, count toward the same annual limit.\n\nRiley's spouse has no HSA, so the family limit is Riley's alone rather than shared between two accounts.",
+      "followups": [
+        "Would a payroll contribution save more than a direct one?",
+        "When does Riley's HSA eligibility end?",
+        "What if Riley had self-only coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00088.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how much room is left in an HSA at year end.\n\nThe idea: the HSA limit is one annual cap, and it does not care who puts the money in. Whatever the employer contributes, and whatever the employee puts in by salary reduction through a cafeteria plan, uses up the same limit. The room left is the limit minus everything already contributed.\n\n| Piece | Riley's 2027 amount |\n|---|---:|\n| Family limit (family HDHP coverage) | $9,000 |\n| Catch-up at 55 or older | 1,000 |\n| Riley's limit | $10,000 |\n| Employer contribution | (2,500) |\n| Salary reduction | (4,000) |\n| Room left | $3,500 |\n\nTo contribute at all, Riley needs HDHP coverage and no disqualifying coverage, which Riley has all year. A direct contribution for 2027 can be made until April 15, 2028, and is deductible for AGI. A contribution through payroll is excluded from wages and also escapes FICA, so if the employer still allows one, a December payroll contribution saves a little more. Eligibility ends when Medicare begins, so the year before enrollment is the last full year to contribute, catch-up included.\n\nThat is why the answer is $3,500. See [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
+      "followups": [
+        "Why does a payroll HSA contribution beat a direct one?",
+        "Can Riley contribute after enrolling in Medicare?",
+        "How is an HSA different from a health FSA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00088.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the base limit.** Riley has family HDHP coverage all year: $9,000.\n2. **Add the catch-up.** Riley is 57, so add $1,000: $10,000.\n3. **Total what is already in.** Employer $2,500 + salary reduction $4,000 = $6,500. Both count, because employer contributions, including cafeteria plan salary reductions, share the same limit.\n4. **Subtract.** $10,000 - $6,500 = $3,500.\n5. **Confirm eligibility and timing.** Riley had HDHP coverage and no other health coverage all year, so the full-year limit applies. A direct contribution for 2027 can be made until April 15, 2028, and is deductible for AGI.\n\nAnswer: $3,500.\n\nOn HSA questions, check the coverage type and the age before you pick the limit, then list every contribution from every source before you subtract.",
+      "followups": [
+        "What if the employer had contributed $5,000?",
+        "What if Riley were 53 instead?",
+        "How much FICA would a payroll contribution save?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00088.mcq-explain-choices": 1,
+    "MCQ-TCP-00088.mcq-concept": 1,
+    "MCQ-TCP-00088.mcq-steps": 1
+  }
+}

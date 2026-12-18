@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00745",
+  "hash": "53a309bed954",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00745.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is accepting a higher tolerable rate of deviation. If the control may fail more often and still be considered effective, fewer items are needed to support that conclusion.\n\n**Expecting some deviations rather than none.** This pushes the sample the other way. The more deviations the service auditor expects, the more items it must test to show that the rate still stays below the tolerable rate. A higher expected rate calls for a larger sample.\n\n**Accepting a higher tolerable rate of deviation.** This is the answer. The tolerable rate is the highest rate at which a control can fail and still be considered effective. Raising it lowers the bar the sample has to clear, so a smaller sample can clear it. The rate is set before testing, as part of planning, which is what this question describes.\n\n**Clean results for this control in last year's examination.** Evidence from prior engagements does not reduce the testing of operating effectiveness in the current period, even when combined with evidence from the current period. Each Type 2 examination must obtain its own evidence that controls operated throughout its period.\n\n**Learning the review runs several times a day, not once.** A control that operates more often has a larger population, which calls for at least as many items, not fewer. In Honeycomb & Hollow's methodology, a daily control and one that runs many times a day both get 25 items, so this finding cannot shrink the sample.\n\nOf the three planning choices that drive sample size (the tolerable rate, the expected rate, and how often the control operates), only a higher tolerable rate moves the sample down.",
+      "followups": [
+        "Who sets the tolerable rate, and when?",
+        "Why do sample sizes assume no expected deviations?",
+        "How many items does a quarterly control need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00745.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what drives the sample size in a test of controls.\n\nThe idea: a sample has to be big enough to show, with reasonable confidence, that the control does not fail more often than the service auditor can accept. The looser the limit, the less evidence it takes to show the control is within it. The more failures the service auditor expects, or the more often the control runs, the more evidence it takes.\n\nThe rule: the **tolerable rate of deviation** is the highest rate at which a control can fail and still be considered effective. The service auditor sets it, and the rate it expects (usually none), before testing, and with how often the control operates, those choices set the sample size:\n\n| Planning factor | Effect on sample size |\n|---|---|\n| Higher tolerable rate | Smaller sample |\n| Higher expected rate | Larger sample |\n| More frequent control | At least as large a sample |\n| Clean results last year | No effect |\n\nFirms set the actual sizes in their own methodologies. Honeycomb & Hollow's, typical of practice, tests 25 items for a daily control and 25 for one that runs many times a day. The exam tests the logic, not any firm's table.\n\nApplied to Polar's daily review of security alerts: expecting deviations would enlarge the sample, more frequent operation would not reduce it, and last year's results play no part. Only accepting a higher tolerable rate lets the service auditor test fewer days.\n\nSo a higher tolerable rate of deviation allows a smaller sample. See [Tolerable Deviations and Sample Sizes](/isc/soc-engagements/evaluating-soc-2-controls#tolerable-deviations-and-sample-sizes).",
+      "followups": [
+        "Why can one miss fail a monthly control?",
+        "Why can't prior-year evidence reduce this year's testing?",
+        "What happens when a sample of 25 finds one deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00745.mcq-explain-choices": 1,
+    "MCQ-ISC-00745.mcq-concept": 1,
+    "MCQ-ISC-00745.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00852",
+  "hash": "33ebd156740c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00852.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to keep it on the summary, with management's reasons for disagreeing. Management may put its disagreement on record, but whether the item is a misstatement is the auditor's judgment.\n\n**Leave it off the summary, because management does not agree.** Management's disagreement does not remove an item. The summary lists the misstatements the auditor accumulated that management has not corrected, and the auditor, not management, decides what is a misstatement.\n\n**Keep it on the summary, with management's reasons.** This is the answer. The $45,000 stays on the attached summary, and management may add wording such as \"We do not agree that this item constitutes a misstatement because...\" followed by its reasons. That records management's view without changing what the summary contains.\n\n**Keep it on the summary, but leave it out of the auditor's evaluation.** The auditor considered management's reasons and still regards the item as a misstatement, so it counts. The auditor evaluates all $120,000 of uncorrected misstatements, individually and in the aggregate.\n\n**Leave it off, because the total is below materiality either way.** The summary lists the uncorrected misstatements whatever their total. That $120,000 is below the $250,000 materiality is what management represents about them, not a reason to drop one.\n\nWith the $45,000 included, the uncorrected misstatements total $120,000, below materiality of $250,000, so they are not material. The auditor also communicates them to those charged with governance, as usual.",
+      "followups": [
+        "What if management's reasons had persuaded the auditor?",
+        "Who receives the list of uncorrected misstatements besides management?",
+        "What would happen if the total exceeded $250,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00852.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when management disputes an item on the summary of uncorrected misstatements.\n\nThe representation letter includes management's belief that the effects of uncorrected misstatements are immaterial, individually and in the aggregate, with a summary of them attached. Sometimes management does more than decline to correct an item: it argues the item is not a misstatement at all, often because it considers its own estimate reasonable.\n\nThe rule separates two things:\n\n- **Management's view goes on record.** Management may add wording such as \"We do not agree that items X and Y constitute misstatements because...\" with its reasons.\n- **The auditor's judgment decides.** The item stays on the summary. The auditor considers management's reasons, and unless they show the item is not a misstatement after all, the auditor includes it when evaluating whether uncorrected misstatements are material and communicates it to those charged with governance.\n\nUrsa's management argues that its inventory reserve reflects its best estimate. The auditor considered that argument and was not persuaded. So the $45,000 stays on the summary with management's reasons for disagreeing, and the auditor evaluates the full $120,000 against $250,000 materiality and concludes that the uncorrected misstatements are not material. The disagreement changes what the letter says about the item, not whether the item is there. See [Uncorrected Misstatements Management Disputes](/aud/completing-the-audit-and-reporting/written-representations#uncorrected-misstatements-management-disputes).",
+      "followups": [
+        "Why is a summary attached to the letter at all?",
+        "Can a reasonable estimate still be a misstatement?",
+        "Does management's disagreement change the auditor's report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00852.mcq-explain-choices": 1,
+    "MCQ-AUD-00852.mcq-concept": 1,
+    "MCQ-AUD-00852.mcq-remember": 1
+  }
+}

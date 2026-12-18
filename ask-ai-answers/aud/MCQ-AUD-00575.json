@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00575",
+  "hash": "01f011f813a0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00575.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,000. Not every exception is a misstatement, so each reported difference has to be classified first. Two of the four are errors in Polar's records: the unrecorded return of $10,000 and the sale recorded a period early for $6,000, so $10,000 + $6,000 = $16,000.\n\n**$10,000.** This counts only the unrecorded return and treats the December 30 shipment as a timing difference. But control passed to the customer on delivery, January 4, Year 2, so Polar had no sale and no receivable at December 31, Year 1. Recording it in December is a cutoff error that overstates receivables by $6,000.\n\n**$16,000.** This is the answer. The $10,000 return arrived in December but was never recorded, so Polar's receivable is overstated by that amount. The $6,000 sale was recorded in Year 1 although control passed in Year 2. Together, $10,000 + $6,000 = $16,000 of overstatement.\n\n**$19,000.** This also counts the customer's $3,000 posting error: $16,000 + $3,000 = $19,000. The customer applied a payment meant for another supplier to Polar's account and agrees it erred. That is a respondent error, resolved with the customer; Polar's balance is correct.\n\n**$24,000.** This also counts the $8,000 payment in transit: $16,000 + $8,000 = $24,000. Polar did not receive the cash until January 3, Year 2, so its receivable was correctly stated at December 31, Year 1. The customer simply recorded the payment first. That is a timing difference, not an error.",
+      "followups": [
+        "Why does the auditor ask why the return was missed?",
+        "How does the auditor verify a payment in transit?",
+        "What if control had passed to the customer at shipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00575.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor evaluates confirmation exceptions. A difference between the customer's reply and the client's records is a lead to investigate, not automatically an error.\n\n| Type of exception | Common cause | Error in the client's records? |\n|---|---|---|\n| Timing difference | Payment or goods in transit at year-end | No, if cutoff is correct |\n| Dispute | Customer disputes an invoice or claims an unrecorded credit | Possibly; investigate |\n| Misstatement | Wrong amount recorded, or a fictitious transaction | Yes |\n| Respondent error | The confirming party made a mistake | No |\n\nThe cutoff check is the subtle one. Goods in transit at year-end are a timing difference only if the client recorded the sale in the right period. If control had not passed by year-end, a sale recorded in December is a cutoff misstatement.\n\nApplied to Polar's four differences:\n\n- The $8,000 payment mailed December 30 and received January 3 is a timing difference. Polar correctly carried the receivable until the cash arrived.\n- The $6,000 shipment passed control on delivery in January, but Polar recorded it in December. That is a cutoff misstatement.\n- The $10,000 disputed invoice is for goods returned in December that Polar never recorded. That is a misstatement.\n- The $3,000 shortfall comes from the customer's own posting error, a respondent error.\n\nSo the misstatement is $10,000 + $6,000 = $16,000, an overstatement of receivables. The auditor also asks why the return and the cutoff were missed. See [Exceptions](/aud/audit-evidence-and-procedures/external-confirmations#exceptions).",
+      "followups": [
+        "When does a dispute turn out not to be a misstatement?",
+        "What would a fictitious sale look like in a reply?",
+        "Why does the shipment's delivery date matter so much?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00575.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each difference before adding anything.** A confirmation exception is a misstatement only if Polar's own records are wrong at December 31, Year 1.\n2. **Payment in transit, $8,000.** The customer mailed it December 30, and Polar received and recorded it January 3, Year 2. At year-end Polar had not received the cash, so its receivable was correct. Timing difference: $0.\n3. **Shipment on December 30, $6,000.** Control passed on delivery, January 4, Year 2, so the sale and the receivable belong in Year 2. Polar recorded them in December. Cutoff misstatement: $6,000 overstatement.\n4. **Disputed invoice, $10,000.** The goods came back in December, and Polar's receiving records show the return arrived, but it was never recorded. Misstatement: $10,000 overstatement.\n5. **Customer's misposted payment, $3,000.** The customer applied another supplier's payment to Polar's account and agrees it erred. Respondent error: $0.\n6. **Add the misstatements.** $6,000 + $10,000 = $16,000.\n\nThe total misstatement of Polar's receivables is $16,000.\n\nOn the exam, check the terms before calling goods in transit a timing difference: the period in which control passes decides whether the client's cutoff was right.",
+      "followups": [
+        "What if the return had arrived in January instead?",
+        "How does the auditor resolve a respondent error?",
+        "Does a cutoff error point to a fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00575.mcq-explain-choices": 1,
+    "MCQ-AUD-00575.mcq-concept": 1,
+    "MCQ-AUD-00575.mcq-steps": 1
+  }
+}

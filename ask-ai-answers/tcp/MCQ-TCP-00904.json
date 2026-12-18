@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00904",
+  "hash": "c1975b2687a3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00904.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. When property is worth less than the donor's basis at the time of the gift, the donee uses the donor's basis to figure a gain and the lower FMV at the gift date to figure a loss. A sale above the donor's basis is a gain, measured from the donor's basis.\n\n**$0.** This lets the father's $30,000 decline before the gift offset Kim's gain, as if his unused loss carried over to her. It does not: a decline that occurs while the donor owns the property is lost for good once he gives it away, and it never reduces the donee's gain.\n\n**$17,600.** This adds the whole $12,400 of gift tax to Kim's basis: $110,000 - $92,400. Only gift tax attributable to net appreciation (FMV less the donor's basis) increases basis. The stock was worth $30,000 less than the father's basis, so there was no appreciation and no increase.\n\n**$30,000.** This is the answer: $110,000 - $80,000. The sale price is above the father's $80,000 basis, so Kim uses that basis and has a gain.\n\n**$60,000.** This uses the $50,000 FMV at the date of the gift as Kim's basis: $110,000 - $50,000. That lower basis applies only to figure a loss. For a gain, Kim uses her father's $80,000 basis.\n\n| Sale price | Basis used | Result |\n|---|---|---|\n| Above $80,000 (here $110,000) | $80,000, the donor's basis | Gain |\n| Between $50,000 and $80,000 | Neither | No gain or loss |\n| Below $50,000 | $50,000, the FMV at the gift | Loss |",
+      "followups": [
+        "What if Kim had sold the stock for $65,000?",
+        "When does gift tax paid increase a donee's basis?",
+        "What should the father have done instead of giving the stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00904.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the donee's basis in property that was worth less than the donor's basis when it was given, and why gift tax paid does not raise that basis.\n\nThe idea: the tax law will not let a donor shift a built-in loss to someone else. So a donee of loss property gets two bases. If the property later rises, the donee figures gain from the donor's basis, the higher number. If it keeps falling, the donee figures loss from the lower FMV at the gift date, so the decline before the gift can never be deducted. A sale between the two produces neither gain nor loss.\n\nThe rules: for gain, the donee uses the donor's basis; for loss, the lower FMV at the date of the gift. Gift tax paid increases basis only by the part attributable to net appreciation, the FMV less the donor's basis, and loss property has none.\n\nApplied to Kim: her father's basis was $80,000, and the stock was worth $50,000 at the gift. The $12,400 of gift tax adds nothing, because there was no appreciation. She sells for $110,000, above the $80,000 gain basis, so she recognizes $30,000 of gain. Her father's $30,000 decline is gone for good; he could have deducted it only by selling the stock himself and giving Kim the cash.\n\nSee [Giving Property With a Loss](/tcp/gift-taxation#giving-property-with-a-loss) and [Giving Appreciated Property](/tcp/gift-taxation#giving-appreciated-property).",
+      "followups": [
+        "How is gift tax added to basis for appreciated stock?",
+        "Why is giving loss property usually a poor plan?",
+        "Would Kim's basis differ if she had inherited the stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00904.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare FMV with the donor's basis.** The $50,000 FMV at the gift is below the father's $80,000 basis, so Kim has two bases: $80,000 for gain and $50,000 for loss.\n2. **Check the gift tax adjustment.** Net appreciation is $50,000 - $80,000, less than zero, so none of the $12,400 of gift tax is added.\n3. **Decide which basis applies.** The $110,000 sale price is above $80,000, so the gain basis applies.\n4. **Compute the gain.** $110,000 - $80,000 = $30,000.\n\nKim recognizes $30,000 of gain. On the exam, place the sale price against both bases first: above the donor's basis is a gain, below the gift-date FMV is a loss, and between them is neither.",
+      "followups": [
+        "What if Kim sold for $40,000 instead?",
+        "What would Kim's basis be if the stock had appreciated?",
+        "Does the father get any deduction for the decline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00904.mcq-explain-choices": 1,
+    "MCQ-TCP-00904.mcq-concept": 1,
+    "MCQ-TCP-00904.mcq-steps": 1
+  }
+}

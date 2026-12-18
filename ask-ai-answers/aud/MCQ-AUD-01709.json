@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01709",
+  "hash": "e1754aa63ad3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01709.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an unmodified opinion with no reference to the inventory count. A scope limitation exists only when the auditor cannot obtain sufficient appropriate evidence, and here the alternative procedures supplied it.\n\n**An unmodified opinion with an other-matter paragraph on the count.** This assumes readers must be told that the auditor did not observe the year-end count. The report does not describe how the auditor obtained its evidence for a particular account. With sufficient appropriate evidence about inventory, nothing about the inventory work belongs in the report.\n\n**An unmodified opinion with no reference to the inventory count.** This is the answer. Counting the inventory later in January and testing the purchases and sales between December 31 and the count date gave the auditor sufficient appropriate evidence about the year-end balance. It has the evidence for every other account too, so there is no scope limitation and no misstatement.\n\n**A qualified opinion because of the scope limitation.** This treats the missed count itself as a scope limitation. Being engaged after year-end is a circumstance that can cause one, but only if the auditor cannot verify inventory by other means. The chapter's example of a qualified opinion is an auditor who could not observe inventory or verify it any other way.\n\n**A disclaimer of opinion on the financial statements.** This requires an inability to obtain evidence whose possible effects are material and pervasive. The auditor has the evidence it needs, so there is no limitation to judge for pervasiveness.",
+      "followups": [
+        "What if the auditor could not verify inventory by any means?",
+        "How should the auditor respond to a limitation management imposes?",
+        "When does a scope limitation call for a disclaimer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01709.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a scope limitation is. In plain English, a scope limitation is not about which procedures the auditor performed. It is about whether the auditor, in the end, got enough evidence to support an opinion.\n\nThe rule: a modified opinion for lack of evidence applies when the auditor is unable to obtain sufficient appropriate audit evidence. Limitations come from circumstances, such as records destroyed in a fire or an auditor engaged after year-end who could not observe the inventory count, or from limits management imposes. When the possible effects are material but not pervasive, the opinion is qualified; when they are material and pervasive, the auditor disclaims. But when alternative procedures provide sufficient appropriate evidence, there is no limitation to report.\n\nApplied to Kodiak: the auditor missed the December 31 count because it was engaged in January. It then observed a count later in January and tested the purchases and sales between year-end and the count date, which gave it sufficient appropriate evidence about the year-end inventory. It also has evidence for every other account, including the opening balances. With the evidence in hand and no misstatement found, the opinion is unmodified, and the report says nothing about the count. Had the auditor been unable to verify inventory at all, a limitation confined to material inventory, like the chapter's Grizzly Industries example, would have led to a qualified opinion if its possible effects were not pervasive.\n\nThe chapter's section [When the Auditor Cannot Obtain Enough Evidence](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-auditor-cannot-obtain-enough-evidence) covers both sources of limitations.",
+      "followups": [
+        "Does it matter whether management imposed the limitation?",
+        "What does a disclaimer of opinion say?",
+        "When should the auditor withdraw instead of disclaiming?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01709.mcq-explain-choices": 1,
+    "MCQ-AUD-01709.mcq-concept": 1
+  }
+}

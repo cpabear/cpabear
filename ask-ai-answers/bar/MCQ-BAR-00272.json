@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00272",
+  "hash": "f6f3a04f900b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00272.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 11.00%. CAPM adds a premium for systematic risk to the risk-free rate. The market risk premium is 9% - 4% = 5%, and the cost of equity is 4% + 1.4 × 5% = 11%.\n\n**8.25%.** This takes the cost of equity after tax: 11% × (1 - 25%) = 8.25%. Dividends are not deductible, so the cost of equity gets no tax adjustment. Only the cost of debt does.\n\n**9.00%.** This is the expected market return. It is the cost of equity only for a stock with a beta of 1.0, one that moves with the market. Polar's beta of 1.4 means its stock carries more systematic risk than the market, so its shareholders demand more.\n\n**11.00%.** This is the answer. Market risk premium: 9% - 4% = 5%. Cost of equity: 4% + 1.4 × 5% = 4% + 7% = 11%.\n\n**16.60%.** This multiplies beta by the full 9% market return, 1.4 × 9% = 12.6%, and then adds the 4% risk-free rate. The market return already includes the risk-free rate, so this counts it twice. CAPM multiplies beta by the market risk premium, the market return less the risk-free rate.\n\nThe 6% bond yield and the 25% tax rate are there to distract. They belong in the after-tax cost of debt, 6% × 75% = 4.5%, not in the cost of equity.",
+      "followups": [
+        "What if the question gave a 5% market risk premium?",
+        "What does a beta below 1.0 mean?",
+        "How would Polar's WACC use this 11%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00272.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the capital asset pricing model.\n\nShareholders have no contract that states their return, so the cost of equity has to be estimated. CAPM says shareholders demand the risk-free rate plus a premium for the stock's systematic (market) risk. Beta scales that premium: a stock with a beta of 1.0 moves with the market and earns the market's premium, and a stock with a beta of 1.4 carries 40% more market risk, so it earns 40% more premium.\n\n$$k_e = R_f + \\beta \\times (R_m - R_f)$$\n\nThe term in parentheses is the market risk premium. When a question gives the expected market return rather than the premium, subtract the risk-free rate first.\n\n| Input | Polar |\n|---|---|\n| Risk-free rate | 4% |\n| Expected market return | 9% |\n| Market risk premium | 9% - 4% = 5% |\n| Beta × premium | 1.4 × 5% = 7% |\n| Cost of equity | 4% + 7% = 11% |\n\nTwo slips are common. Multiplying beta by the full 9% market return counts the risk-free rate twice and gives 16.6%. Taking the result after tax gives 8.25%, but dividends are not deductible, so only the cost of debt is adjusted for tax. Polar's 6% bond yield belongs there: 6% × 75% = 4.5%. See [Cost of Common Equity](/bar/business-analysis-prospective/capital-structure#cost-of-common-equity).",
+      "followups": [
+        "When should I use the dividend growth model instead?",
+        "Why isn't the cost of equity reduced for taxes?",
+        "How is the market risk premium different from the market return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00272.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Choose the model.** The question gives a beta and market data, so use CAPM.\n2. **Find the market risk premium.** The question gives the expected market return, not the premium, so subtract the risk-free rate: 9% - 4% = 5%.\n3. **Scale it by beta.** 1.4 × 5% = 7%.\n4. **Add the risk-free rate.** 4% + 7% = 11%.\n5. **Set aside the debt figures.** The 6% bond yield and the 25% tax rate give the after-tax cost of debt, 4.5%. The cost of equity gets no tax adjustment.\n\nThe answer is 11.00%.\n\nOn the exam, check whether the market figure is labeled a return or a premium before computing. Only a return needs the risk-free rate subtracted.",
+      "followups": [
+        "What would a beta of 0.8 give?",
+        "How does a higher risk-free rate change the result?",
+        "Is the cost of equity always above the cost of debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00272.mcq-explain-choices": 1,
+    "MCQ-BAR-00272.mcq-concept": 1,
+    "MCQ-BAR-00272.mcq-steps": 1
+  }
+}

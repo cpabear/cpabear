@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01294",
+  "hash": "9b5954406964",
+  "answers": [
+    {
+      "id": "MCQ-REG-01294.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to leave both amounts and write a note explaining why. A diagnostic points to an item worth checking; when the trace shows the item is already right, the reviewer documents that rather than changing the return.\n\n**Move the $9,000 on page 1 to line 16c.** This would treat all of the meals as nondeductible. In 2026 that is the rule for entertainment and for meals an employer provides on its premises for its own convenience, but meals with customers remain 50% deductible. Moving the deductible half would understate Bear's deductions and overstate ordinary business income by $9,000.\n\n**Move the $9,000 on line 16c back to page 1.** This would deduct all $18,000. Business meals are only 50% deductible, so the disallowed $9,000 belongs on Schedule K, line 16c, where it reduces the shareholders' stock basis without reducing their taxable income.\n\n**Report the $9,000 on page 1 as a separately stated item.** This confuses the meals limit with limits that depend on each owner, such as the charitable contribution limits. The 50% limit applies to the business's own deduction, so Bear applies it in computing ordinary business income, and the deductible half stays there.\n\n**Leave both amounts and write a note explaining why.** This is the answer. The four-step routine ends with correcting the input and rerunning the checks or, if the item was already right, leaving it with a short note. Here the preparer split the $18,000 exactly as the 2026 rules require.\n\n| Amount | Where it belongs | Why |\n|---|---|---|\n| $9,000 | Page 1, other deductions | Deductible half of meals with customers |\n| $9,000 | Schedule K, line 16c | Disallowed half, nondeductible |",
+      "followups": [
+        "Which meals are fully nondeductible starting in 2026?",
+        "How should a reviewer treat entertainment found in other deductions?",
+        "How do nondeductible expenses affect the shareholders' basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01294.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the last step of working a diagnostic message: deciding whether anything needs fixing at all.\n\nTax software raises two kinds of messages. Validation checks test whether the return agrees with itself, and diagnostics flag items that look out of place, often because of an account's description. Both tell the reviewer where to look; neither gives the answer. The chapter's routine is the same for every message:\n\n1. Read the message and find the amount.\n2. Trace the amount to the source data.\n3. Classify the item.\n4. Correct the input and rerun, or, if the item was already right, leave it and write a short note explaining why.\n\nWhat the reviewer never does is make a message go away without understanding its cause.\n\nHere the diagnostic flagged a $9,000 meals account among the other deductions. The trace shows $18,000 of meals with customers, and in 2026 business meals with customers are 50% deductible. The preparer deducted $9,000 on page 1 and reported the other $9,000 as a nondeductible expense on Schedule K, line 16c. That is the correct split, so step 3 finds no misclassification, and step 4 calls for a note rather than a change. Moving either half would turn a correct return into a wrong one.\n\nSee [How to work a diagnostic message](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#how-to-work-a-diagnostic-message), and the meals rules in [Classification reference](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference).",
+      "followups": [
+        "What is the difference between a validation check and a diagnostic?",
+        "Why is plugging Schedule M-1 never an acceptable fix?",
+        "What kinds of items usually trigger a diagnostic?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01294.mcq-explain-choices": 1,
+    "MCQ-REG-01294.mcq-concept": 1
+  }
+}

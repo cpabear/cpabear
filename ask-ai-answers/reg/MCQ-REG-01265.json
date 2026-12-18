@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01265",
+  "hash": "ad1a4543b168",
+  "answers": [
+    {
+      "id": "MCQ-REG-01265.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,500,000. A publicly held corporation may deduct no more than $1,000,000 a year of pay to each covered employee, and anyone who was a covered employee in any year after 2016 stays covered.\n\n**$2,600,000.** This applies a single $1,000,000 limit to the $3,600,000 paid to the three covered employees together, then adds the $1,600,000 for the head of research. The limit applies to each covered employee, so each of the three is tested separately against $1,000,000.\n\n**$3,900,000.** This also caps the head of research at $1,000,000, as if the next five highest-paid employees were already covered. That expansion applies to tax years beginning after 2026. For 2026, the covered employees are the CEO, the CFO, the three other highest-paid officers, and former covered employees, and the head of research is not an officer.\n\n**$4,500,000.** This is the answer:\n\n| Employee | Paid | Deductible |\n|---|---:|---:|\n| CEO | $1,400,000 | $1,000,000 |\n| CFO | 900,000 | 900,000 |\n| Former COO | 1,300,000 | 1,000,000 |\n| Head of research | 1,600,000 | 1,600,000 |\n| Total | $5,200,000 | $4,500,000 |\n\n**$4,800,000.** This deducts all $1,300,000 paid to the former COO, treating retirement as ending the limit. The former COO was a covered employee in 2021, a year after 2016, so the limit still applies to the deferred compensation paid in 2026, and $300,000 of it is nondeductible.\n\nIn all, $700,000 is nondeductible: $400,000 of the CEO's pay and $300,000 of the former COO's.",
+      "followups": [
+        "Would the head of research be covered starting in 2027?",
+        "Does this limit apply to a privately held corporation?",
+        "What if a subsidiary paid part of the CEO's pay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01265.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the $1 million limit on deducting pay to a public company's top executives.\n\nThe idea: Congress caps the deduction for very high executive pay at public companies. The corporation can still pay whatever it wants; it just cannot deduct more than $1,000,000 a year for each covered employee. Pay above that is simply nondeductible.\n\nThe rule, as the chapter states it:\n\n- It applies to a **publicly held** corporation.\n- **Covered employees** are the CEO, the CFO, the three other highest-paid officers, and anyone who was a covered employee in any year after 2016. Once covered, always covered, including after retirement.\n- The limit is **$1,000,000 per covered employee** per year.\n- Starting in 2026, pay from every member of the controlled group counts toward the limit. For tax years beginning after 2026, the next five highest-paid employees are added.\n\nApplied to Bear: the CEO's $1,400,000 is cut to $1,000,000. The CFO's $900,000 is under the limit. The former COO was covered in 2021, so the $1,300,000 of deferred compensation is cut to $1,000,000 even though the COO has retired. The head of research is not an officer, and the expansion to the next five highest-paid employees has not started for 2026, so the full $1,600,000 is deductible. Bear deducts $4,500,000 of the $5,200,000.\n\nSee [Compensation](/reg/taxation-of-entities/c-corporation#compensation) for this limit and the other compensation rules.",
+      "followups": [
+        "What happens to unreasonable pay to a shareholder-employee?",
+        "When must Bear pay an accrued bonus to deduct it?",
+        "Can Bear deduct pay owed to a majority shareholder?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01265.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the limit applies.** Bear is publicly held, so pay to each covered employee is deductible only up to $1,000,000.\n2. **Identify the covered employees for 2026.** The CEO and CFO are covered. The former COO was covered in 2021 and stays covered. The head of research is not an officer, and the next-five rule starts only after 2026, so that employee is not covered.\n3. **Apply the limit to each covered employee.** CEO: $1,400,000 limited to $1,000,000. CFO: $900,000, under the limit. Former COO: $1,300,000 limited to $1,000,000.\n4. **Add the pay that is not limited.** Head of research: $1,600,000 in full.\n5. **Total.** $1,000,000 + $900,000 + $1,000,000 + $1,600,000 = $4,500,000.\n\nBear deducts $4,500,000, and $700,000 is nondeductible. On the exam, sort the employees into covered and not covered before you touch the numbers.",
+      "followups": [
+        "How much of Bear's pay is nondeductible in total?",
+        "Would pay from a subsidiary count toward the limit?",
+        "What if the CFO had been paid $1.2 million?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01265.mcq-explain-choices": 1,
+    "MCQ-REG-01265.mcq-concept": 1,
+    "MCQ-REG-01265.mcq-steps": 1
+  }
+}

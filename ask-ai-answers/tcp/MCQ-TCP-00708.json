@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00708",
+  "hash": "82998de7813f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00708.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $105,000. Depreciation recapture is never deferred: all of it is recognized in the year of sale, and only the gain above it is spread over the payments.\n\n**$30,000.** This applies the installment method to the whole $120,000 gain: $120,000 ÷ $200,000 = 60%, and 60% × $50,000 = $30,000. The $100,000 of §1245 recapture cannot be deferred; it is all ordinary income in 2027, whatever cash Avery receives.\n\n**$100,000.** This reports the recapture but leaves out the installment gain on the $50,000 received in 2027. The $20,000 of gain above the recapture is reported as payments arrive, and one payment arrived in 2027.\n\n**$105,000.** This is the answer. The gain is $200,000 - $80,000 = $120,000. The first $100,000, equal to the depreciation, is §1245 recapture, all recognized in 2027. The recapture is added to basis in computing gross profit, so gross profit is $200,000 - $80,000 - $100,000 = $20,000, and the gross profit percentage is $20,000 ÷ $200,000 = 10%. The 2027 payment brings 10% × $50,000 = $5,000, for $100,000 + $5,000 = $105,000.\n\n**$120,000.** This recognizes the whole gain in the year of sale. Only the recapture is accelerated; the $20,000 above it is §1231 gain reported as the payments arrive, $5,000 a year.\n\nOver the four years, Avery recognizes $105,000 + 3 × $5,000 = $120,000, the full gain, with nothing taxed twice.",
+      "followups": [
+        "Why is recapture added to basis for the percentage?",
+        "Is unrecaptured §1250 gain also accelerated?",
+        "How much gain does Avery recognize in 2029?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00708.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how depreciation recapture interacts with the installment method.\n\nIn plain English, the installment method lets a seller pay tax as the cash comes in. But depreciation recapture is ordinary income that offsets deductions already taken, and Congress does not let it wait. So the recapture is taxed in full in the year of sale, even with little or no cash, and only the gain above the recapture is spread over the payments.\n\nThe rules:\n\n1. All §1245 and §1250 recapture is recognized **in the year of sale**.\n2. The recapture is **added to basis** when computing gross profit, so it is not taxed twice.\n3. Only the gain above the recapture is reported under the installment method.\n4. Unrecaptured §1250 gain is not recapture, so it is spread over the payments like other §1231 gain.\n\nAvery's sale:\n\n| Item | Amount |\n|---|---:|\n| Gain ($200,000 - $80,000) | $120,000 |\n| §1245 recapture (lesser of gain or $100,000 depreciation) | 100,000 |\n| Installment gain ($200,000 - $80,000 - $100,000) | 20,000 |\n| Gross profit percentage ($20,000 ÷ $200,000) | 10% |\n\n| Year | Payment | Installment gain | Recapture | Total recognized |\n|---|---:|---:|---:|---:|\n| 2027 | $50,000 | $5,000 | $100,000 | $105,000 |\n| 2028 to 2030, each | 50,000 | 5,000 | 0 | 5,000 |\n\nThat is why the answer is $105,000. See [Depreciation Recapture Is Never Deferred](/tcp/property-transactions/gains-and-losses-on-asset-disposition#depreciation-recapture-is-never-deferred).",
+      "followups": [
+        "What if Avery had sold land instead of equipment?",
+        "How is the $5,000 a year characterized?",
+        "What if the buyer paid nothing until 2028?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00708.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gain.** $200,000 - $80,000 = $120,000.\n2. **Compute the recapture.** The lesser of the $120,000 gain or the $100,000 of depreciation: $100,000, all ordinary income in 2027.\n3. **Compute the installment gross profit.** Add the recapture to basis: $200,000 - ($80,000 + $100,000) = $20,000.\n4. **Compute the gross profit percentage.** No mortgage, so the contract price is $200,000: $20,000 ÷ $200,000 = 10%.\n5. **Compute the 2027 installment gain.** 10% × $50,000 = $5,000.\n6. **Add the two.** $100,000 + $5,000 = $105,000.\n\nAnswer: $105,000.\n\nOn any installment sale of depreciated property, take the recapture out first. It goes entirely into the year of sale, and it shrinks the gross profit that the percentage is built from.",
+      "followups": [
+        "What if the equipment's depreciation had been $150,000?",
+        "What if the sale price had been only $150,000?",
+        "How much ordinary income does Avery report in 2028?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00708.mcq-explain-choices": 2,
+    "MCQ-TCP-00708.mcq-concept": 2,
+    "MCQ-TCP-00708.mcq-steps": 2
+  }
+}

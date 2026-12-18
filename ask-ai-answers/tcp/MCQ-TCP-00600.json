@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00600",
+  "hash": "c772b40c4ff7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00600.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $229,000. The distribution is taxed as a sale: the $150,000 gain raises Jordan's basis to $450,000, the land's $200,000 FMV reduces it to $250,000, and the $21,000 built-in gains tax passes through as a loss, leaving $229,000.\n\n**$100,000.** This treats the distribution as producing no gain or tax and simply subtracts the land's FMV: $300,000 - $200,000. A distribution of appreciated property is taxed as if Bear sold it, and the gain passes through and increases basis before the distribution reduces it.\n\n**$229,000.** This is the answer. Deemed sale: $200,000 - $50,000 = $150,000 gain. Recognized built-in gain is the lesser of that or the $100,000 built-in gain at conversion ($150,000 - $50,000), so Bear pays 21% × $100,000 = $21,000. Basis: $300,000 + $150,000 - $200,000 - $21,000 = $229,000.\n\n**$250,000.** This handles the gain and the distribution but leaves out the built-in gains tax. The land was held at conversion and distributed within the recognition period, so Bear owes the tax, and the tax passes through to Jordan as a loss that reduces his stock basis.\n\n**$379,000.** This reduces basis by Bear's $50,000 basis in the land instead of its FMV: $300,000 + $150,000 - $50,000 - $21,000. A property distribution reduces stock basis by the property's FMV, here $200,000.\n\nBear has no AE&P, so the whole distribution is tax-free to the extent of basis, and Jordan takes a $200,000 basis in the land. Of the $150,000 gain, only $100,000 bears the corporate tax; the $50,000 of appreciation since conversion does not.",
+      "followups": [
+        "Why does the tax reduce Jordan's stock basis?",
+        "What basis does Jordan take in the land?",
+        "What if Bear distributed the land in 2029?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00600.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three of the chapter's rules: a property distribution is a deemed sale, a deemed sale within the recognition period triggers the built-in gains tax, and the gain and the tax both flow into the shareholder's stock basis.\n\nIn plain English, Bear cannot escape tax on appreciated land by handing it to Jordan. The distribution is treated as a sale at FMV, so Bear recognizes the gain, which passes through to Jordan. Because the land was held at conversion and the distribution falls within the recognition period, Bear also pays the built-in gains tax on the part of the gain that existed at conversion. That tax is a corporate cost, and it passes through to Jordan as a loss.\n\n| Jordan's stock basis | Amount |\n|---|---:|\n| Before the distribution | $300,000 |\n| Plus: gain on the deemed sale ($200,000 - $50,000) | 150,000 |\n| Less: FMV of the land distributed | (200,000) |\n| Less: built-in gains tax as a loss (21% × $100,000) | (21,000) |\n| End of 2026 | $229,000 |\n\nThe built-in gains tax is on $100,000, the lesser of the $150,000 gain or the $100,000 built-in gain at conversion ($150,000 - $50,000). Income increases basis first, then the distribution reduces it, then the loss for the tax.\n\nThe planning lesson is timing: waiting until the recognition period ended, after 2028, would have avoided the $21,000 of corporate tax. See [Distributing Property](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributing-property).",
+      "followups": [
+        "How would a sale of the land differ from distributing it?",
+        "What if the land's FMV were below its basis?",
+        "What if Bear had accumulated E&P?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00600.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Treat the distribution as a sale at FMV.** $200,000 - $50,000 = $150,000 gain, which passes through to Jordan.\n2. **Find the recognized built-in gain.** Built-in gain at conversion: $150,000 - $50,000 = $100,000. The lesser of $150,000 or $100,000: $100,000. NUBIG and taxable income do not limit it.\n3. **Compute the built-in gains tax.** 21% × $100,000 = $21,000.\n4. **Increase basis for the gain.** $300,000 + $150,000 = $450,000.\n5. **Reduce basis for the distribution at FMV.** $450,000 - $200,000 = $250,000.\n6. **Reduce basis for the tax, which passes through as a loss.** $250,000 - $21,000 = $229,000.\n\nAnswer: $229,000.\n\nThe FMV at conversion appears in this question at $150,000, the same as the gain. Keep the two apart: the gain is $150,000, but the built-in gain is $100,000.",
+      "followups": [
+        "What if Jordan's starting basis were $100,000?",
+        "What if the land's FMV at conversion were $250,000?",
+        "How much gain does Jordan report net of the tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00600.mcq-explain-choices": 1,
+    "MCQ-TCP-00600.mcq-concept": 1,
+    "MCQ-TCP-00600.mcq-steps": 1
+  }
+}

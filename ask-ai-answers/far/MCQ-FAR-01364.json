@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01364",
+  "hash": "e345c205b843",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01364.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000. Only a donor's requirement to maintain the principal permanently makes a restriction perpetual. Restrictions that end with time or when a purpose is met are purpose or time restrictions, and board designations are not donor restrictions at all.\n\n**$1,000,000.** This is the answer. The endowment gifts that donors require Polar to maintain permanently are the only perpetual restriction. Polar may spend only their investment return, subject to any further restrictions.\n\n**$1,300,000.** This adds the $300,000 quasi-endowment. The board created it from gifts with no donor restrictions, and the board can reverse its own designation at any time, so it stays in net assets without donor restrictions. It is not donor-restricted, let alone perpetual.\n\n**$1,400,000.** This adds the $400,000 gift Polar must invest until Year 10. The donor lets Polar spend it after that, so the restriction ends with time. It is a time restriction, not a perpetual one, even though the gift works like an endowment for now.\n\n**$1,450,000.** This is the whole net assets with donor restrictions class: $1,000,000 + $400,000 + $50,000. The question asks only for the perpetual part, and the term gift and the scholarship gifts are restricted by time and purpose.\n\n| Item | Class | Kind |\n|---|---|---|\n| Permanent endowment gifts | With donor restrictions | Perpetual, $1,000,000 |\n| Gift invested until Year 10 | With donor restrictions | Time, $400,000 |\n| Scholarship gifts | With donor restrictions | Purpose, $50,000 |\n| Quasi-endowment | Without donor restrictions | Board-designated, $300,000 |",
+      "followups": [
+        "How is the term gift reported after Year 10?",
+        "Can the board undo a quasi-endowment?",
+        "What liquidity information must Polar disclose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01364.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two kinds of donor restrictions inside net assets with donor restrictions.\n\n**The idea.** Donors can limit a gift in two ways. Some say how or when the money may be used, and those limits eventually end, when the purpose is met or the time passes. Others say the principal must be kept forever, as in a permanent endowment, so only the investment return can ever be spent.\n\n**The rule.** Net assets with donor restrictions hold resources subject to donor-imposed stipulations of two kinds: purpose or time restrictions, and perpetual restrictions that require the principal to be maintained permanently. The notes describe the amounts and purposes of donor restrictions and board designations. A board designation, such as a quasi-endowment, stays in net assets without donor restrictions, because the board can reverse it.\n\n**Applied here.** The permanent endowment gifts ($1,000,000) are perpetual. The gift Polar must invest until Year 10 is restricted by time, since Polar may spend it afterward, and the scholarship gifts are restricted by purpose: together $450,000. The $300,000 quasi-endowment is outside the class entirely. So $1,000,000 is perpetual in nature.\n\nSee [Net Assets With Donor Restrictions](/far/specialized-reporting/not-for-profit-accounting#net-assets-with-donor-restrictions).",
+      "followups": [
+        "What happens to the scholarship gifts when Polar awards them?",
+        "Is the endowment's investment return also restricted?",
+        "Where are board designations disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01364.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Drop anything a donor did not create.** The quasi-endowment ($300,000) is a board designation, so it is in net assets without donor restrictions.\n2. **Total the donor-restricted items.** $1,000,000 + $400,000 + $50,000 = $1,450,000 of net assets with donor restrictions.\n3. **Ask of each whether the restriction ever ends.** The scholarship gifts are released when spent on scholarships (purpose). The term gift is released after Year 10 (time). The endowment gifts are never released (perpetual).\n4. **Total the perpetual items.** $1,000,000.\n5. **Check the rest.** $1,450,000 - $1,000,000 = $450,000 is purpose or time restricted.\n\nPerpetual net assets are $1,000,000. On the exam, sort each item first by who imposed the limit, then by whether the limit ever ends.",
+      "followups": [
+        "How would a board-designated endowment appear on the balance sheet?",
+        "How does a pledge carry an implied time restriction?",
+        "How are underwater endowments classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01364.mcq-explain-choices": 1,
+    "MCQ-FAR-01364.mcq-concept": 1,
+    "MCQ-FAR-01364.mcq-steps": 1
+  }
+}

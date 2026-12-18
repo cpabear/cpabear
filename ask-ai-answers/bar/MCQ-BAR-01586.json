@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01586",
+  "hash": "8c641eedf9db",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01586.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the subsidiary that keeps its books in Swiss francs and whose functional currency is the euro. Remeasurement and translation are separate steps, and a subsidiary needs both only when the currency of its books, its functional currency, and the reporting currency are all different.\n\n**Books in pesos, functional currency the peso.** The books are already in the functional currency, so there is nothing to remeasure. The peso statements are translated into dollars under the current rate method, with the translation adjustment in OCI. One step.\n\n**Books in pesos, functional currency the U.S. dollar.** The peso books are remeasured into dollars under the temporal method, with the remeasurement gain or loss in net income. Once in dollars, they are already in Bear's reporting currency, so no translation follows. One step.\n\n**Books in U.S. dollars, functional currency the U.S. dollar.** The books are kept in the functional currency, which is also the reporting currency. Neither step is needed; the statements go straight into consolidation.\n\n**Books in Swiss francs, functional currency the euro.** This is the answer. The franc books are first remeasured into euros, the functional currency, with the gain or loss in net income. The euro statements are then translated into dollars, with the adjustment in OCI. The order matters: remeasure first, then translate.\n\n| Books | Functional currency | Steps |\n|---|---|---|\n| Pesos | Peso | Translate only |\n| Pesos | U.S. dollar | Remeasure only |\n| U.S. dollars | U.S. dollar | Neither |\n| Swiss francs | Euro | Remeasure, then translate |",
+      "followups": [
+        "Why must remeasurement come before translation?",
+        "Where do the two adjustments go in this case?",
+        "What if the franc subsidiary's economy were highly inflationary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01586.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when the two-step process applies: remeasuring a subsidiary's books into its functional currency, then translating them into the parent's reporting currency.\n\nThe idea: three currencies can be in play. The books are kept in one, usually the local currency. The functional currency is the currency of the environment in which the subsidiary mainly operates. The reporting currency is the parent's, here the dollar. Each step moves the statements one link along that chain.\n\nThe rule: remeasurement (the temporal method) takes the books into the functional currency, with the gain or loss in net income. Translation (the current rate method) takes functional currency statements into the reporting currency, with the adjustment in OCI. When the books are in a currency that is neither the functional currency nor the reporting currency, both steps apply, in that order.\n\nApplied here: only the subsidiary with franc books and a euro functional currency has three different currencies. Its franc books are remeasured into euros, producing the statements it would have kept in euros, and those are translated into dollars. The peso subsidiaries need one step each, and the subsidiary that keeps dollar books with a dollar functional currency needs none.\n\nSee [Two Steps: Local to Functional to Reporting Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#two-steps-local-to-functional-to-reporting-currency).",
+      "followups": [
+        "How does the Cub Entertainment example apply both steps?",
+        "Which rate does equipment take in each step?",
+        "Can one year's rate changes hit both net income and OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01586.mcq-explain-choices": 1,
+    "MCQ-BAR-01586.mcq-concept": 1
+  }
+}

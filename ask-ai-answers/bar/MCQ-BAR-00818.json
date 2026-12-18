@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00818",
+  "hash": "076a0b9108ee",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00818.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$630,000; $2,140,000.\" Notes receivable rise with new loans and fall with principal repayments and with defaulted loans treated as distributions, and those defaulted loans are reported as benefits paid.\n\n**$630,000; $2,140,000.** This is the answer. Notes receivable: $600,000 + $250,000 - $180,000 - $40,000 = $630,000. Benefits paid: $2,100,000 in cash + $40,000 of defaulted loans treated as distributions = $2,140,000.\n\n**$670,000; $2,100,000.** This ignores the defaults on both sides: $600,000 + $250,000 - $180,000 = $670,000, and only the cash benefits. Once a loan is treated as a distribution under the plan document, it is no longer owed back to the plan, so it leaves notes receivable and becomes a benefit paid.\n\n**$670,000; $2,140,000.** This reports the $40,000 as a benefit paid but leaves it in notes receivable too. The same $40,000 cannot be both a distribution to the participants and an amount still owed to the plan.\n\n**$810,000; $2,140,000.** This leaves out the $180,000 of principal repayments: $630,000 + $180,000. Repayments reduce the notes receivable, and the cash goes back into the participants' investments.",
+      "followups": [
+        "Do new loans and repayments change net assets?",
+        "What is a deemed distribution?",
+        "How do the defaulted loans affect net assets for Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00818.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a defined contribution plan reports participant loans that go into default.\n\nThe idea: a loan in good standing is money the participant owes back, so the plan reports it as a note receivable from the participant, and making or repaying a loan only shifts money between notes receivable and investments. A default ends that. Once the participant stops paying and the plan document treats the unpaid balance as a distribution (often called a deemed distribution), nothing is owed back: the money has become part of the participant's benefit.\n\nThe rule: the plan removes a defaulted balance from notes receivable from participants and reports it as a benefit paid. Unlike a new loan or a repayment, a default reduces net assets.\n\n| Event | Notes receivable | Benefits paid | Net assets |\n|---|---|---|---|\n| New loans, $250,000 | Increase | No effect | No effect |\n| Principal repaid, $180,000 | Decrease | No effect | No effect |\n| Defaults treated as distributions, $40,000 | Decrease | Increase | Decrease |\n| Cash paid to participants who retire or leave, $2,100,000 | No effect | Increase | Decrease |\n\nNotes receivable at December 31, Year 3: $600,000 + $250,000 - $180,000 - $40,000 = $630,000. Benefits paid: $2,100,000 + $40,000 = $2,140,000. See [Participant Loans in Default](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#participant-loans-in-default).",
+      "followups": [
+        "Why is a default a deduction when a new loan is not?",
+        "How are notes receivable from participants measured?",
+        "When does a participant loan usually go into default?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00818.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Roll forward notes receivable.** Start at $600,000. Add new loans: $600,000 + $250,000 = $850,000. Subtract principal repaid: $850,000 - $180,000 = $670,000.\n2. **Remove the defaulted loans.** They are treated as distributions, so they are no longer owed to the plan: $670,000 - $40,000 = $630,000.\n3. **Add the deemed distributions to benefits paid.** $2,100,000 in cash + $40,000 of defaulted loans = $2,140,000.\n\nThe answer is \"$630,000; $2,140,000.\"\n\nOn the exam, follow the $40,000 across both halves of the answer: it must leave notes receivable and enter benefits paid. A choice that moves it only one way, or not at all, is wrong.",
+      "followups": [
+        "Where do these loans appear on the statement of net assets?",
+        "Is interest on participant loans an addition?",
+        "Where does the cash from loan repayments go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00818.mcq-explain-choices": 1,
+    "MCQ-BAR-00818.mcq-concept": 1,
+    "MCQ-BAR-00818.mcq-steps": 1
+  }
+}

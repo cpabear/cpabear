@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01156",
+  "hash": "707f53d1dd90",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01156.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,500; ($500). A staking reward is ordinary income at its fair market value when the taxpayer gains control of it, that amount becomes its basis, and a later sale produces a separate capital gain or loss.\n\n**$0; $2,000.** This waits until the sale to tax anything and treats the whole $2,000 as gain, as if the ether had no basis. Receiving a staking reward is a taxable event on its own: Morgan has $2,500 of ordinary income on August 1, 2026.\n\n**$1,900; $100.** This measures the income at the ether's $1,900 value on December 31, 2026, and then computes a $100 gain from that basis. The income is fixed on the day Morgan gained control of the ether, when it was worth $2,500. Year-end values play no part.\n\n**$2,500; ($500).** This is the answer. Morgan reports $2,500 of ordinary income for 2026, and that $2,500 is the ether's basis. Selling it for $2,000 in 2027 gives a $500 capital loss, short-term because Morgan held the ether from August 2, 2026, to May 3, 2027, less than one year.\n\n**$2,500; $2,000.** This gets the income right but gives the ether a zero basis on the sale. The amount included in income becomes the basis, so it is not taxed again as gain; the sale produces a $500 loss, not a $2,000 gain.\n\nThe two events are taxed separately. A drop in price after the reward arrives does not shrink the $2,500 of income already reported. It shows up only as a capital loss when Morgan sells, usable against capital gains and then against up to $3,000 a year of other income.",
+      "followups": [
+        "Would Morgan owe self-employment tax on the staking reward?",
+        "What if Morgan held the ether more than one year?",
+        "How is mining income treated compared with staking?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01156.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests digital assets received as income rather than bought.\n\nThe idea: when a taxpayer receives a digital asset for services or as a mining or staking reward, there are two separate tax events. Receiving it is income, like being paid in cash. Selling it later is a disposition of property, measured from what was already taxed.\n\nThe rules:\n\n- The reward is **ordinary income** equal to the asset's fair market value when the taxpayer gains control of it.\n- That amount becomes the asset's **basis**, and the holding period starts the next day.\n- A later sale produces a **capital gain or loss** from that basis, long-term only if the asset is held more than one year after it was received.\n- A later fall in price does not reduce the income already reported; it becomes a capital loss when the asset is sold.\n\nApplied to Morgan: the ether was worth $2,500 on August 1, 2026, when Morgan gained control of it, so Morgan reports $2,500 of ordinary income for 2026 and has a $2,500 basis. The $1,900 year-end value changes nothing. The sale for $2,000 on May 3, 2027, produces a $500 capital loss, short-term because the holding period began August 2, 2026.\n\nSee [Digital Assets Received as Income](/tcp/property-transactions/gains-and-losses-on-asset-disposition#digital-assets-received-as-income) for the same rules applied to a freelancer paid in ether.",
+      "followups": [
+        "What if the ether rose to $4,000 before the sale?",
+        "Is staking income reported in the year of the sale?",
+        "How much of a capital loss offsets ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01156.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the reward when control passes.** On August 1, 2026, the ether was worth $2,500, so Morgan has $2,500 of ordinary income for 2026.\n2. **Set the basis.** The amount included in income becomes the basis: $2,500. The holding period starts August 2, 2026.\n3. **Ignore the year-end value.** The $1,900 value on December 31, 2026, changes neither the income nor the basis.\n4. **Compute the sale.** $2,000 - $2,500 = ($500), a capital loss.\n5. **Check the holding period.** August 2, 2026, to May 3, 2027, is less than one year, so the loss is short-term.\n\nThe answer is $2,500; ($500). On the exam, split a digital asset received as income into two events: income at receipt, then gain or loss from that basis at sale.",
+      "followups": [
+        "What if Morgan sold the ether for $3,100 instead?",
+        "Can the $500 loss offset Morgan's wages?",
+        "When would the loss have been long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01156.mcq-explain-choices": 1,
+    "MCQ-TCP-01156.mcq-concept": 1,
+    "MCQ-TCP-01156.mcq-steps": 1
+  }
+}

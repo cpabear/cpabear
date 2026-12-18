@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00668",
+  "hash": "ab90337ef846",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00668.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $12,000 gain. Bear carried the payable at €200,000 × $1.14 = $228,000 at December 31, Year 1, and settled it for €200,000 × $1.08 = $216,000. The euro weakened, so Bear needed $12,000 fewer dollars.\n\n**$4,000 gain.** This compares the payment with the $220,000 recorded on November 15: $220,000 - $216,000. That is the net effect over the payable's whole life. Bear already remeasured the payable to $228,000 at December 31, Year 1, so the Year 2 effect is measured from that amount.\n\n**$8,000 loss.** This is the Year 1 effect: the euro strengthened from $1.10 to $1.14 by year-end, so the payable rose by €200,000 × $0.04 = $8,000, and Bear reported that loss in Year 1. The question asks about Year 2.\n\n**$12,000 loss.** This gets the direction backward. The euro weakened during Year 2, so Bear needed fewer dollars to settle its euro debt. A weaker foreign currency means a gain on a payable and a loss only on a receivable.\n\n**$12,000 gain.** This is the answer: $228,000 - $216,000.\n\nThe equipment and its depreciation are there to distract. The equipment is nonmonetary, recorded once at €200,000 × $1.10 = $220,000, and never remeasured.",
+      "followups": [
+        "What would the answer be for a euro receivable?",
+        "Is the equipment's depreciation based on $220,000?",
+        "Where does Bear report the $12,000 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00668.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure a transaction gain or loss for one particular year. The rule: measure from the rate at the **later** of the transaction date and the last balance sheet date, to the rate at settlement (or at the next balance sheet date, if the item is still open).\n\nThe payable's life spans two years, and each year reports only its own piece:\n\n| Period | Rates | Payable | Effect |\n|---|---|---|---|\n| Year 1 | $1.10 to $1.14 | $220,000 to $228,000 | $8,000 loss |\n| Year 2 | $1.14 to $1.08 | $228,000 to $216,000 | $12,000 gain |\n| Whole life | $1.10 to $1.08 | $220,000 to $216,000 | $4,000 net gain |\n\nThe direction follows the chapter's summary: for a payable, a stronger foreign currency means a loss and a weaker one a gain. The euro rose in Year 1 and fell in Year 2.\n\nThe settlement entry:\n\n```journal\nFeb 15, Year 2\nDr. Accounts payable[l] 228,000\nCr. Cash[a] 216,000\nCr. Foreign currency gain[g] 12,000\n```\n\nThe equipment stays at its $220,000 historical cost throughout, so its depreciation does not affect the answer. See [Summary of Exchange Rate Effects](/far/special-topics-and-transactions/foreign-currency-issues#summary-of-exchange-rate-effects).",
+      "followups": [
+        "Why isn't the equipment remeasured when the euro moves?",
+        "What if Bear had paid on December 31, Year 1?",
+        "Would the gain go to other comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00668.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the purchase.** €200,000 × $1.10 = $220,000 on November 15, Year 1.\n2. **Remeasure at the Year 1 balance sheet date.** €200,000 × $1.14 = $228,000, an $8,000 loss reported in Year 1.\n3. **Find the Year 2 starting point.** The payable enters Year 2 at $228,000, not $220,000.\n4. **Settle.** €200,000 × $1.08 = $216,000 paid on February 15, Year 2.\n5. **Compute the Year 2 effect.** $228,000 - $216,000 = $12,000. Bear paid less than the carrying amount, so it is a gain.\n6. **Ignore the equipment.** It is nonmonetary, and its depreciation does not affect the gain or loss.\n\nOn the exam, check the direction with one question: did the company pay more or fewer dollars than the payable's carrying amount? Fewer means a gain.",
+      "followups": [
+        "What if the euro had risen to $1.20 by February?",
+        "What is the net effect over both years?",
+        "How could Bear have locked in the rate in advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00668.mcq-explain-choices": 1,
+    "MCQ-FAR-00668.mcq-concept": 1,
+    "MCQ-FAR-00668.mcq-steps": 1
+  }
+}

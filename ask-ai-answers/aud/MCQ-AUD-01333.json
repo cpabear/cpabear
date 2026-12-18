@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01333",
+  "hash": "e0969314c0b8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01333.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the risk that teams for the firm's first crypto audits may lack the expertise those audits need. A quality risk under SQMS 1 is a risk to the firm's own quality objectives that has a reasonable possibility of occurring.\n\n**Teams may lack crypto expertise.** This meets both parts of the definition. It is reasonably possible, since none of the firm's auditors has worked in the industry, and it could adversely affect a quality objective, such as having teams with the competence the work requires. The firm designs a response, for example training, hiring, or required consultation with specialists.\n\n**Digital assets may be materially misstated.** This is a risk of material misstatement in a client's financial statements. The engagement team assesses it on that audit. It is not a risk to the firm's system of quality management, though a team that lacks expertise would be less able to respond to it.\n\n**Losing clients to a competitor.** This is a business risk to the firm's revenue. By itself, it does not threaten a quality objective, such as competence, independence, or the appropriateness of reports. Not every risk the firm faces is a quality risk.\n\n**Both data sites destroyed at once.** This could affect quality objectives, but a quality risk must also have a reasonable possibility of occurring. The loss of a main data center and a backup site in another state on the same day is remote, so it falls outside the definition.\n\nThe location of the backup site is the detail that makes the last risk remote; the firm's lack of crypto experience is the detail that makes the first one real.",
+      "followups": [
+        "What are specified responses, and which are required?",
+        "How would a small firm's quality risks differ?",
+        "What response might the firm design for the crypto risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01333.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as a quality risk under SQMS 1's risk-based approach.\n\n**The idea.** The older quality control standards told every firm which policies to have. SQMS 1 instead asks each firm to look at its own practice, spot what could go wrong with quality, and respond. That makes the definition of a quality risk important: it decides which risks need a response.\n\n**The rule.** Through its risk assessment process, the firm establishes quality objectives for each component, identifies and assesses quality risks, and designs and implements responses. A quality risk is a risk that has a reasonable possibility of occurring and that could, alone or together with other risks, adversely affect achieving one or more quality objectives. Both parts must be met.\n\n**Applied here.** Honeycomb & Hollow is entering an industry where it has no experience, so it is reasonably possible that teams on its first crypto audits will lack the expertise those audits need, and that would threaten the objective that teams have the competence the work requires. That is a quality risk calling for a response. A client's risk of material misstatement belongs to the engagement team's risk assessment on that audit. Losing clients is a business risk, not a risk to a quality objective. And the loss of two data centers in different states on the same day is remote, so it does not meet the reasonable possibility test.\n\nSee [A Risk-Based Approach](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#a-risk-based-approach).",
+      "followups": [
+        "Which responses must every firm have regardless of risk?",
+        "Who evaluates the system each year?",
+        "How do quality objectives relate to the eight components?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01333.mcq-explain-choices": 1,
+    "MCQ-AUD-01333.mcq-concept": 1
+  }
+}

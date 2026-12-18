@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01790",
+  "hash": "c929a1d4c66d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01790.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to include an emphasis-of-matter paragraph about the change. A change required by a new standard is still a change in accounting principle, but the standard setter, not management, has established that the new principle is preferable.\n\n**Ask management to justify the new principle as preferable.** This applies the rule for voluntary changes. When an entity chooses on its own between two acceptable principles, management must justify the new one as preferable, and the auditor evaluates that justification. Here a new FASB standard requires the change, so preferability is already established and there is nothing for management to justify.\n\n**Qualify the opinion for the lack of a preferability justification.** This follows from the same mistake. A missing preferability justification is a reason to modify the opinion only for a voluntary change. Polar's change is required, and it is properly accounted for and disclosed, so nothing is wrong with it.\n\n**Include an emphasis-of-matter paragraph about the change.** This is the answer. The adoption is a change in accounting principle with a material effect, so the report on this nonissuer includes an emphasis-of-matter paragraph. The paragraph describes the change, refers to the note that explains it, and states that the opinion is not modified.\n\n**Omit any paragraph.** This treats a required change as if it were not a consistency matter. A change in principle breaks comparability whether the entity chooses it or a standard requires it. The changes that generally fall outside the paragraph are changes in estimate and reclassifications applied to all periods presented.\n\nThe 4% decline in net income is a distractor. Whether a change raises or lowers income plays no part in how the auditor reports it.",
+      "followups": [
+        "Would an issuer's auditor add an explanatory paragraph instead?",
+        "How long does the paragraph stay in later reports?",
+        "What if Polar had changed principles voluntarily instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01790.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor treats a change in accounting principle that a new standard requires, as opposed to one the entity chooses.\n\nIn plain English: readers compare years, so any switch from one accepted principle to another affects comparability and has to be pointed out. What differs between the two kinds of change is who decides that the new principle is better. For a voluntary change, management must make that case. For a change required by a new standard, the standard setter has already made it.\n\nThe rule: a change in accounting principle is either voluntary or required by a new standard. For a voluntary change, management must justify the new principle as preferable, and the auditor evaluates that justification. For a required change, preferability is established by the standard setter. In both cases the auditor evaluates whether the change is properly accounted for and disclosed, and if its effect is material, the report on a nonissuer includes an emphasis-of-matter paragraph (an explanatory paragraph for an issuer). The opinion is modified only if something is wrong with the change.\n\nApplied to Polar: the new credit loss standard requires the change, so the lack of a preferability analysis from management is not a problem. The change is material and properly accounted for and disclosed, so the auditor adds an emphasis-of-matter paragraph and keeps the opinion unmodified.\n\nSee [Change in Accounting Principle](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#change-in-accounting-principle) and [Reporting a Consistency Matter](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#reporting-a-consistency-matter).",
+      "followups": [
+        "What would make the auditor modify the opinion on this change?",
+        "Is a change in depreciation method a change in principle?",
+        "What does the emphasis-of-matter paragraph say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01790.mcq-explain-choices": 1,
+    "MCQ-AUD-01790.mcq-concept": 1
+  }
+}

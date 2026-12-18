@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01137",
+  "hash": "ff0e833cf356",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01137.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,700,000. The amount due within one year is the principal of each long-term liability that will be paid or used in Year 3: the bond principal maturing, the principal part of the lease payments, and the compensated absences expected to be used or paid.\n\n**$1,700,000.** This is the answer: $1,200,000 of bond principal, $180,000 - $30,000 = $150,000 of lease principal, and $350,000 of compensated absences. $1,200,000 + $150,000 + $350,000 = $1,700,000.\n\n**$1,730,000.** This uses the full $180,000 of Year 3 lease payments. The $30,000 of interest in them accrues during Year 3 and is not yet owed at December 31, Year 2, so it is not part of the lease liability at all. Only the $150,000 of principal reduces the liability, so only that is due within one year.\n\n**$1,790,000.** This adds the $90,000 of interest accrued on the bonds: $1,700,000 + $90,000. That interest is a liability, but it is reported separately, as accrued interest payable, not as part of the long-term liabilities.\n\n**$2,250,000.** This treats all of the compensated absences as current: $1,200,000 + $150,000 + $900,000. The liability is split by when the leave is expected to be used or paid. Only the $350,000 expected in Year 3 is due within one year; the other $550,000 is due later.\n\nEverything else, ($12,000,000 + $600,000 + $900,000) - $1,700,000 = $11,800,000, is reported as due in more than one year.",
+      "followups": [
+        "Where is the $90,000 of accrued interest reported?",
+        "How would claims and judgments be split?",
+        "How much of the lease liability is noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01137.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the government-wide statement of net position splits a long-term liability into its current and noncurrent parts.\n\nEach long-term liability with an average maturity of more than one year is reported in two parts: the amount **due within one year** and the amount **due in more than one year**. The first part is not the next year's cash payments. It is the part of the liability itself that will be settled next year, which depends on the kind of liability:\n\n| Liability | Due within one year | Bear City |\n|---|---|--:|\n| Bonds and notes | Principal due in the coming year | $1,200,000 |\n| Lease | Principal portion of next year's payments | 150,000 |\n| Compensated absences and claims | Amount expected to be used or paid next year | 350,000 |\n| **Total** | | **$1,700,000** |\n\nInterest needs care in both directions. Interest already accrued at year-end, the $90,000 here, is a liability, but it is reported separately as accrued interest payable. Interest for future periods, such as the $30,000 inside the Year 3 lease payments, is not yet a liability at all.\n\nSo Bear City reports $1,700,000 due within one year and $11,800,000 due in more than one year. See [Amounts Due Within One Year](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#amounts-due-within-one-year).",
+      "followups": [
+        "Why isn't future interest a liability at year-end?",
+        "How is the compensated absences current portion estimated?",
+        "Does the general fund report the bond principal due in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01137.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Bonds.** The current portion is the principal maturing in the coming year, $1,200,000 on June 1, Year 3.\n2. **Lease.** Only the principal part of the Year 3 payments reduces the lease liability: $180,000 - $30,000 = $150,000.\n3. **Compensated absences.** The amount expected to be used or paid in Year 3, from experience: $350,000.\n4. **Accrued interest.** The $90,000 is a liability, but it is reported separately as accrued interest payable, so it adds nothing here.\n5. **Add.** $1,200,000 + $150,000 + $350,000 = $1,700,000.\n6. **Check the rest.** ($12,000,000 + $600,000 + $900,000) - $1,700,000 = $11,800,000 is due in more than one year.\n\nThe answer is $1,700,000.\n\nOn the exam, strip interest out of every figure first. The current portion of a long-term liability is principal only, whether the interest is already accrued or still in the future.",
+      "followups": [
+        "What amount is due in more than one year?",
+        "How would a serial bond schedule change the current portion?",
+        "How are these liabilities shown on the face of the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01137.mcq-explain-choices": 1,
+    "MCQ-BAR-01137.mcq-concept": 1,
+    "MCQ-BAR-01137.mcq-steps": 1
+  }
+}

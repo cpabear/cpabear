@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00790",
+  "hash": "ade974db97f0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00790.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to obtain an updated response from the lawyer close to March 25. The lawyer's response should be effective close to the date of the auditor's report, and when significant time passes before the report is dated, the auditor obtains an update.\n\n**Date the report February 1, Year 2.** The report is dated when the auditor has obtained sufficient appropriate evidence for the opinion, here March 25, not on the date of one piece of that evidence.\n\n**Rely on management's representations after February 1.** Management's representations supplement the lawyer's response; they do not replace the lawyer's corroboration for the weeks the response does not cover.\n\n**Accept the response, because it reported no changes.** A response covers matters only through its effective date. \"No changes\" as of February 1 says nothing about the period from then to March 25, when a suit could settle, be filed, or take a turn.\n\n**Obtain an updated response close to March 25.** This is the answer. Nearly two months separate the response from the report date, so the auditor obtains an update, often by a short letter asking whether anything has changed since February 1.",
+      "followups": [
+        "Why must the response date be close to the report date?",
+        "How does the auditor request the update?",
+        "Are management's representations also dated March 25?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00790.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the effective date of the lawyer's response.\n\nThe idea: evidence about legal matters is only as current as its date. The auditor's report is dated when the auditor has obtained sufficient appropriate evidence for the opinion, and the lawyer's evidence needs to reach close to that date. So the letter of audit inquiry asks the lawyer to state the date as of which the response is effective, which should be close to the date of the auditor's report. If significant time passes before the report is dated, the auditor obtains an update.\n\n| Date | What happens |\n|---|---|\n| February 1, Year 2 | The lawyer's response is effective |\n| March 25, Year 2 | Sufficient appropriate evidence obtained; report dated; management's representations dated |\n\nFor Bear, nearly two months separate the two dates, so the February 1 response leaves a gap. Management's representations, dated March 25, supplement the lawyer's corroboration but cannot fill the gap, and the report cannot be dated back to the response. The auditor obtains an updated response close to March 25, often a short letter asking whether anything has changed since February 1. See [What the Letter Contains](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#what-the-letter-contains).",
+      "followups": [
+        "What else must the inquiry letter ask the lawyer?",
+        "What if the lawyer refuses to update the response?",
+        "Does the update need the full inquiry letter again?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00790.mcq-explain-choices": 1,
+    "MCQ-AUD-00790.mcq-concept": 1,
+    "MCQ-AUD-00790.mcq-remember": 1
+  }
+}

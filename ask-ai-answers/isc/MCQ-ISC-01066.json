@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01066",
+  "hash": "ea0859a31a42",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01066.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is separate accounts used only for administrative work. The risk is that the administrators read email and browse the web with accounts that hold full rights across the network, so one phishing email that takes over such an account hands the attacker everything. Separate accounts break that link.\n\n**Monthly access reviews.** Reviews confirm that people still need the access they have, and these administrators do need administrator rights. Reviewing more often would confirm the same thing more often, while the accounts they use for email kept those rights.\n\n**Separate accounts for administrative work.** This is the answer. The administrators would read email and browse with ordinary accounts and sign in to their administrator accounts only for administrative tasks. A phishing email that takes over an everyday account then gets ordinary rights, not control of the network.\n\n**Discretionary access control.** Switching to a model in which each system's owner grants access changes who grants it, not what the everyday accounts can do. It would also give up the central control that role-based access control provides, making access harder to oversee.\n\n**Logging administrator actions in a SIEM.** Logging what privileged accounts do is one of the tighter treatments they should get, but it is detective. It can reveal misuse after it starts; it does not reduce the chance that a phished account carries administrator rights.\n\nThe chapter lists four tighter treatments for privileged accounts: separate accounts used only for administrative work, MFA, logging of what they do, and access granted only for the time it is needed. Of these, separate accounts most directly keep administrator rights away from email and the web.",
+      "followups": [
+        "What does granting access only for the time needed mean?",
+        "Who should review users' access, and why?",
+        "Why is role-based access control common in business systems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01066.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how identity and access management treats privileged accounts.\n\nIn plain English: an administrator account is the most valuable account an attacker can take. The more it is used, and the more places it is used, the more chances an attacker has to take it. Everyday activities such as email and web browsing are exactly where phishing happens.\n\nThe rule: choosing an authorization model is only the start. Identity and access management keeps access right over time: access is provisioned only on an approved request, reviewed periodically, changed when people move jobs, and removed promptly when they leave. Administrator and other privileged accounts get tighter treatment: separate accounts used only for administrative work, MFA, logging of what they do, and access granted only for the time it is needed.\n\nApplied to Grizzly: role-based access control and quarterly reviews are in place, and the administrators really do need full rights, so neither the model nor the reviews are the gap. The gap is that the same accounts that hold full rights are used to read email and browse the web. Giving each administrator a separate account used only for administrative work means the account a phishing email reaches holds only ordinary rights.\n\nThe chapter's section on [Authorization Models](/isc/security/mitigation#authorization-models) covers the three models and the access lifecycle.",
+      "followups": [
+        "Which access lifecycle steps do service auditors test most?",
+        "What are account restrictions, and when do they help?",
+        "How does mandatory access control differ from role-based?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01066.mcq-explain-choices": 1,
+    "MCQ-ISC-01066.mcq-concept": 1
+  }
+}

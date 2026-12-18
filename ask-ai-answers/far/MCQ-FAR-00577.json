@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00577",
+  "hash": "978d4e69bc29",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00577.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,700. Both the obsolescence reserve and the capitalized costs make the inventory's tax basis higher than its book basis, and the whole excess will be deducted when the goods are sold or scrapped.\n\n**$4,200.** This counts only the capitalized costs: $20,000 × 21%. The obsolescence reserve also lifts the tax basis above the book basis, by another $50,000, because the books have written the inventory down but the tax return has not.\n\n**$6,300.** This nets the two items against each other: ($50,000 - $20,000) × 21%. They work in the same direction. The reserve lowers the book basis, and the capitalized costs raise the tax basis, so both are future deductions and they add.\n\n**$10,500.** This counts only the obsolescence reserve: $50,000 × 21%. The $20,000 of costs capitalized for tax will also be deducted, as part of cost of goods sold, when the goods are sold.\n\n**$14,700.** This is the answer. The book basis is $600,000 - $50,000 = $550,000, and the tax basis is $600,000 + $20,000 = $620,000. The $70,000 excess of tax basis over book basis is a future deduction: $70,000 × 21% = $14,700.\n\nTwo facts are there to distract. The $800,000 of taxable income gives current tax, not this balance. And because Panda uses FIFO for both books and tax, the cost flow creates no difference of its own.",
+      "followups": [
+        "What if the asset began Year 2 at $8,400?",
+        "Which costs do the uniform capitalization rules add to inventory?",
+        "What happens to this asset when the goods are scrapped?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00577.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests inventory basis differences, which create deferred tax assets.\n\nInventory often carries a different amount in the books and on the tax return, for two common reasons. First, the uniform capitalization rules of the Internal Revenue Code require larger businesses to add some costs to inventory for tax, such as certain purchasing, warehousing, and administrative costs, that the books expense right away. Second, an obsolescence reserve writes inventory down in the books when the loss is estimated, but the loss is deductible for tax only when the goods are sold or scrapped. Either way, the tax return has more cost still to deduct than the books do.\n\nThe rule is the same as for any asset: compare the two bases at year-end. When an asset's tax basis exceeds its book basis, the excess is a future deductible amount, which creates a deferred tax asset.\n\n| | Books | Tax |\n|---|--:|--:|\n| Cost of ending inventory | $600,000 | $600,000 |\n| Obsolescence reserve | (50,000) | Not yet deductible |\n| Costs capitalized under uniform capitalization | Expensed | 20,000 |\n| Basis at December 31, Year 2 | $550,000 | $620,000 |\n\nThe $70,000 difference will be deducted as the goods are sold or scrapped, so Panda reports a deferred tax asset of $70,000 × 21% = $14,700. The change in that asset during the year is the year's deferred tax benefit or expense from inventory. See [Inventory Basis Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#inventory-basis-differences).",
+      "followups": [
+        "Why does the obsolescence reserve create a deferred tax asset?",
+        "Is this deferred tax asset current or noncurrent?",
+        "How does this asset affect Year 2 deferred tax expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00577.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the book basis.** Cost less the obsolescence reserve: $600,000 - $50,000 = $550,000.\n2. **Find the tax basis.** The reserve is not deductible yet, so tax starts from the full $600,000 of cost, and the uniform capitalization rules add $20,000: $600,000 + $20,000 = $620,000.\n3. **Compare the bases.** $620,000 - $550,000 = $70,000. The tax basis is higher, so the excess will be deducted when the goods are sold or scrapped: a deferred tax asset.\n4. **Apply the rate.** $70,000 × 21% = $14,700.\n\nOn the exam, build the two bases side by side instead of tracking each item's direction in your head. Items that seem to pull opposite ways, a reserve in the books and an addition for tax, turn out to push the same way.",
+      "followups": [
+        "What if the reserve were $20,000 and capitalized costs $50,000?",
+        "Is this deferred tax asset netted with Panda's liabilities?",
+        "How would a 25% future rate change this asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00577.mcq-explain-choices": 1,
+    "MCQ-FAR-00577.mcq-concept": 1,
+    "MCQ-FAR-00577.mcq-steps": 1
+  }
+}

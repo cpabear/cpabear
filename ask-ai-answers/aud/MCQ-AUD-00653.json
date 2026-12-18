@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00653",
+  "hash": "aa6377b6aecd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00653.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. The pricing errors are representative, so they are projected: $2,000 ÷ $400,000 = 0.5%, and 0.5% × $3,600,000 = $18,000. The duplicate invoice is an anomaly, so it is left out of the projection but added as found: $18,000 + $6,000 = $24,000.\n\n**$18,000.** This projects the pricing errors correctly but drops the duplicate invoice. An anomaly is not projected, but it is still an actual misstatement in the account, so it is added as found.\n\n**$24,000.** This is the answer. The auditor examined every invoice billed that day and found no other duplicates, which gives it the high degree of certainty needed to treat the $6,000 as an anomaly. It is kept out of the rate and added at its actual amount.\n\n**$72,000.** This projects the anomaly along with the pricing errors: ($2,000 + $6,000) ÷ $400,000 = 2%, and 2% × $3,600,000 = $72,000. A misstatement shown with a high degree of certainty to be an anomaly is not projected.\n\n**$78,000.** This projects the anomaly with the pricing errors and then adds it again as found, $72,000 + $6,000, counting the duplicate invoice twice.",
+      "followups": [
+        "What evidence supported treating the duplicate as an anomaly?",
+        "What if another duplicate had turned up that day?",
+        "Can a misstatement be called an anomaly because of its size?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00653.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an anomaly is treated when projecting misstatements. An anomaly is a misstatement that is demonstrably not representative of the population, such as an error caused by a one-time event. Projecting it would assume the rest of the population holds errors like it, which the auditor has shown it does not.\n\nAU-C 530 allows this treatment only in extremely rare circumstances, and only after the auditor obtains a high degree of certainty, by performing additional audit procedures, that the misstatement is not representative. Once that bar is met:\n\n- **The anomaly is left out of the projection.** The rate is computed on the representative misstatements only.\n- **The anomaly is still counted.** It is an actual misstatement in the account, so it is added as found.\n\nFor Kodiak Partners, the auditor examined every invoice billed on the day of the power failure and found no other duplicates, which supports treating the $6,000 duplicate as an anomaly. The pricing errors project to $2,000 ÷ $400,000 = 0.5% of $3,600,000, or $18,000, and the $6,000 is added as found, for $24,000. Projecting the duplicate too would have given $72,000, three times as much, which shows how much rides on the decision and why the bar is high. See [Anomalous Misstatements](/aud/audit-sampling/sampling-for-substantive-tests#anomalous-misstatements).",
+      "followups": [
+        "Is management's explanation enough to call something an anomaly?",
+        "Can a deviation in a test of controls be an anomaly?",
+        "How rare are anomalies supposed to be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00653.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the misstatements.** The $2,000 of pricing errors is representative. The $6,000 duplicate is an anomaly, supported by the auditor's examination of every invoice billed that day.\n2. **Compute the rate on representative errors only.** $2,000 ÷ $400,000 = 0.5%.\n3. **Project to the population.** No balances were tested in full, so the rate applies to all $3,600,000: 0.5% × $3,600,000 = $18,000.\n4. **Add the anomaly as found.** $18,000 + $6,000 = $24,000.\n\nThe total projected misstatement is $24,000.\n\nOn the exam, an anomaly gets exactly one ride: left out of the rate, then added once at its actual amount. A choice that leaves it out entirely ($18,000) or puts it in the rate ($72,000 or $78,000) is wrong.",
+      "followups": [
+        "What if the auditor had not examined that day's invoices?",
+        "Does the anomaly go on the summary of misstatements?",
+        "How would a 1% pricing error rate change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00653.mcq-explain-choices": 1,
+    "MCQ-AUD-00653.mcq-concept": 1,
+    "MCQ-AUD-00653.mcq-steps": 1
+  }
+}

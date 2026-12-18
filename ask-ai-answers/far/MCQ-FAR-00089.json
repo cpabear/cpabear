@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00089",
+  "hash": "a3e827e59286",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00089.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,000: $30,000 of rent for Year 3 plus $18,000 of insurance for the nine months of Year 3 the policy still covers.\n\n**$0.** This leaves out prepaid expenses because they will never be converted into cash. They are current assets anyway, because paying in advance spares current assets that would otherwise be used during the coming year.\n\n**$48,000.** This is the answer. The rent costs $90,000 / 3 = $30,000 a year, and only the $30,000 for Year 3 will be used up in the coming year. The insurance costs $24,000 / 12 = $2,000 a month, and the nine months from January through September, Year 3, leave 9 × $2,000 = $18,000. Together, $30,000 + $18,000 = $48,000.\n\n**$54,000.** This leaves the whole $24,000 premium in prepaid insurance: $30,000 + $24,000. The policy started on October 1, Year 2, so three months, 3 × $2,000 = $6,000, expired in Year 2 and are insurance expense. Only $18,000 remains.\n\n**$78,000.** This classifies all $60,000 of unexpired rent as current: $60,000 + $18,000. A prepayment that covers several years is current only for the part that will be used up in the coming year. The $30,000 for Year 4 is a noncurrent asset, reported with other noncurrent assets.",
+      "followups": [
+        "Why is expired insurance no longer an asset?",
+        "What if the insurance policy had started on July 1?",
+        "How would the rent be classified a year later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00089.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how prepaid expenses are classified, especially a prepayment that covers more than one year.\n\nPrepaid expenses will never turn into cash, yet they are current assets. The reason is that paying in advance spares current assets that would otherwise be spent during the coming year: Panda will not need cash for Year 3's rent because it has already paid it.\n\nThe rule follows from that reason. A prepayment is current only for the part that will be used up in the coming year (or the operating cycle, if longer); the rest is a noncurrent asset. And whatever has already expired is not an asset at all, but an expense of the year it covered.\n\n| Prepayment | Expired in Year 2 | Current (Year 3) | Noncurrent (Year 4) |\n|---|---:|---:|---:|\n| Rent, $90,000 | $30,000 | $30,000 | $30,000 |\n| Insurance, $24,000 | 6,000 | 18,000 | 0 |\n| **Total** | **$36,000** | **$48,000** | **$30,000** |\n\nSo Panda reports $48,000 of prepaid expenses within current assets and $30,000 of prepaid rent with other noncurrent assets. The chapter's Bear Co. example splits a $36,000 three-year policy the same way: $12,000 current and $24,000 noncurrent. See [Installment Receivables and Long-Term Prepayments](/far/financial-statement-presentation/balance-sheet#installment-receivables-and-long-term-prepayments).",
+      "followups": [
+        "Why is a prepaid expense current if it never becomes cash?",
+        "How much rent expense does Panda report for Year 2?",
+        "Would the split change if the operating cycle were two years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00089.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the yearly rent.** $90,000 / 3 = $30,000 a year, for Year 2, Year 3, and Year 4.\n2. **Classify the rent at December 31, Year 2.** Year 2's $30,000 has expired and is expense. Of the $60,000 left, Year 3's $30,000 is current and Year 4's $30,000 is noncurrent.\n3. **Find the monthly insurance.** $24,000 / 12 = $2,000 a month.\n4. **Remove the expired insurance.** October, November, and December of Year 2 have passed: 3 × $2,000 = $6,000 of expense.\n5. **Classify the rest of the insurance.** 9 × $2,000 = $18,000 covers January through September, Year 3, all within the coming year, so all of it is current.\n6. **Add the current parts.** $30,000 + $18,000 = $48,000.\n\nOn the exam, split every prepayment into three pieces, expired, next year, and later, before you add anything up.",
+      "followups": [
+        "What if the insurance policy covered two years instead?",
+        "What if the rent covered Year 3 through Year 5?",
+        "How would total assets change if the rent were misclassified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00089.mcq-explain-choices": 1,
+    "MCQ-FAR-00089.mcq-concept": 1,
+    "MCQ-FAR-00089.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00730",
+  "hash": "d42390347db5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00730.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an operating deviation, for lack of evidence of review. A control with no evidence that it was performed counts as a deviation.\n\n**As neither, since the security manager confirmed the review.** Her statement is inquiry, and inquiry alone is not evidence that a control operated. The service auditor must corroborate it with inspection, observation, or reperformance. For this week there is no signature and no other record, so there is nothing to corroborate it with.\n\n**As an operating deviation, for lack of evidence of review.** This is the answer. The design, a weekly review evidenced by a signature, is suitable. For this one week, nothing shows the review happened, and the chapter treats an undocumented instance the same as a skipped one.\n\n**As a design deficiency, since a signature is easy to forget.** A signed weekly review would meet the criterion if it were done every week, so the design is fine. One missing signature is a failure to operate in one instance, not a flaw that keeps the control from working.\n\n**As neither, since no unauthorized changes were made that week.** Whether harm occurred is not the test. The service auditor's finding that no unauthorized rule changes were made is a fact the rule does not use: it shows the week turned out well, not that the control operated. The question is whether the review happened, and nothing shows that it did.\n\nFrom here, the service auditor investigates the cause of the deviation and evaluates it together with the rest of the 5 weeks it sampled.",
+      "followups": [
+        "What would count as other evidence of the review?",
+        "How does one deviation in 5 weeks affect the conclusion?",
+        "Does the cause of a missing signature matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00730.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as an operating deviation, and in particular how missing evidence is treated.\n\nThe idea: a test of operating effectiveness asks whether the control actually worked as described, for every instance, throughout the period. The service auditor can only judge that from evidence. When an instance leaves no trace, the service auditor cannot tell it apart from one that never happened, so it is treated as one that never happened.\n\nThe rule: an **operating deviation** is an instance in which a suitably designed control did not operate as designed: it was skipped, performed late or by someone without the required authority, or, for an automated control, turned off or changed. A control with no evidence that it was performed counts as a deviation. Tests always combine inquiry with inspection, observation, or reperformance, so a person's word alone cannot clear an instance.\n\nApplied to Polar's firewall review:\n\n- **Design:** a weekly review of firewall rule changes, signed to show it was done, would meet the criterion if performed every week. Suitable.\n- **Operation:** for one of the 5 weeks tested, there is no signature and no other record. The security manager's statement is uncorroborated inquiry.\n- **Outcome:** no unauthorized changes that week, which is good fortune, not evidence that the control operated.\n\nSo the week is an operating deviation, for lack of evidence of review. The service auditor then investigates its cause and evaluates it with the rest of the sample. See [Operating Effectiveness](/isc/soc-engagements/evaluating-soc-2-controls#operating-effectiveness).",
+      "followups": [
+        "What procedures can corroborate an inquiry about a control?",
+        "How many weeks does a weekly control's sample usually cover?",
+        "When would a missing signature point to a design problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00730.mcq-explain-choices": 1,
+    "MCQ-ISC-00730.mcq-concept": 1,
+    "MCQ-ISC-00730.mcq-remember": 1
+  }
+}

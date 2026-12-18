@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01606",
+  "hash": "9e0e5e2c8c4a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01606.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Operating, because it meets none of the classification tests.\" A purchase option counts toward sales-type classification only when the lessee is reasonably certain to exercise it, and Polar's is not, so the lease fails every test.\n\n**Operating, because it meets none of the tests.** This is the answer. Title does not transfer, the option is not reasonably certain to be exercised, the term is 6 ÷ 10 = 60% of the economic life, the payments are $208,030 ÷ $245,840 = 85% of fair value, and the machine is not specialized. With no residual guaranteed by Polar or an unrelated third party, the direct financing test also gives 85%.\n\n**Sales-type, because Polar holds an option.** Having an option is not enough. The criterion is a purchase option the lessee is reasonably certain to exercise. An option priced at what the machine is expected to be worth then gives Polar no economic reason to buy, so it does not meet the criterion.\n\n**Sales-type, because the payments and option price equal fair value.** This adds the $37,810 present value of the option price to the payments: $208,030 + $37,810 = $245,840, all of fair value. But an exercise price is a lease payment only when the lessee is reasonably certain to exercise the option. Here it is not, so the present value test uses the payments alone, 85%.\n\n**Direct financing, because collection is probable.** Probable collection is only one of the two conditions. The payments plus any residual guaranteed by the lessee or an unrelated third party must also be substantially all of fair value. No one guarantees a residual, so the total is still 85%, short of 90%.\n\n| Test | Result |\n|---|---|\n| Ownership transfer | Not met |\n| Purchase option reasonably certain | Not met |\n| Lease term, 60% of economic life | Not met |\n| Present value, 85% of fair value | Not met |\n| Specialized asset | Not met |\n| Direct financing, 85% with probable collection | Not met |",
+      "followups": [
+        "What if the option price were only $20,000?",
+        "How would Bear account for this operating lease each year?",
+        "Would a residual guarantee from Polar change the classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01606.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the five criteria a lessor applies first, and in particular when a purchase option counts.\n\nThe idea: a lease is sales-type when the lessee has, in substance, bought the asset. A purchase option shows that only if the lessee is expected to use it. An option to buy at what the asset will be worth then is just a chance to make an ordinary purchase later; nothing pushes the lessee to take it.\n\nThe rule: the lessor applies the same five criteria a lessee uses, and any one makes the lease sales-type: ownership transfer, a purchase option the lessee is reasonably certain to exercise, a lease term that is a major part (often 75%) of the remaining economic life, a present value of the lease payments plus any residual guaranteed by the lessee that is substantially all (often 90%) of fair value, and a specialized asset. An option's exercise price counts as a lease payment only when the option is reasonably certain to be exercised. If no criterion is met, the lease is direct financing when a residual guaranteed by an unrelated third party lifts the present value to substantially all and collection is probable; otherwise it is operating.\n\nApplied to Bear: the option fails the reasonably certain test, so it is neither a criterion nor part of the payments. The term is 60% of the economic life, and the payments alone are 85% of fair value. No one guarantees a residual, so the direct financing test gives 85% too, and the lease is operating.\n\nSee [Step 1: The Five Sales-Type Criteria](/bar/technical-accounting-combinations-and-reporting/leases#step-1-the-five-sales-type-criteria).",
+      "followups": [
+        "What makes a purchase option reasonably certain to be exercised?",
+        "Are the 75% and 90% benchmarks required by ASC 842?",
+        "Would Polar classify this lease the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01606.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember the five sales-type criteria as **OWNES**. Meeting any one letter makes the lease sales-type for the lessor:\n\n- **O**wnership transfers to the lessee by the end of the term\n- **W**ritten purchase option the lessee is reasonably certain to exercise\n- **N**inety percent: the payments plus any lessee-guaranteed residual are substantially all of fair value\n- **E**conomic life: the term is a major part (75%) of it\n- **S**pecialized asset with no alternative use to the lessor\n\nThe W carries a condition: the option must be reasonably certain to be exercised. Polar's option is priced at the machine's expected value, so the W fails, and its price stays out of the N test too. Bear's lease meets no letter: 60% for E and 85% for N.",
+      "followups": [
+        "What if the purchase option were a bargain?",
+        "How does the direct financing test differ from the N test?",
+        "Which test counts a third party's residual guarantee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01606.mcq-explain-choices": 1,
+    "MCQ-BAR-01606.mcq-concept": 1,
+    "MCQ-BAR-01606.mcq-remember": 1
+  }
+}

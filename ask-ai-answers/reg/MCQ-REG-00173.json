@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00173",
+  "hash": "c3b67c0132bb",
+  "answers": [
+    {
+      "id": "MCQ-REG-00173.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,526. Bear's payroll tax expense for this employee is its own share of FICA plus FUTA: $11,439 of Social Security tax, $3,045 of Medicare tax, and $42 of FUTA.\n\n**$14,484.** This is Bear's share of FICA, $11,439 + $3,045, with FUTA left out. FUTA is paid only by the employer, so it is part of Bear's payroll tax expense: 0.6% × $7,000 = $42.\n\n**$14,526.** This is the answer. Social Security: the wages pass the wage base, so 6.2% × $184,500 = $11,439. Medicare: 1.45% × $210,000 = $3,045, with no cap. FUTA: the 6.0% rate less the full 5.4% credit leaves 0.6%, on the first $7,000 of wages, or $42. Total: $11,439 + $3,045 + $42 = $14,526.\n\n**$14,616.** This adds the 0.9% additional Medicare tax on the $10,000 of wages above $200,000, or $90. That tax is the employee's alone. Bear withholds it from the employee's pay, but it has no matching share, so none of it is Bear's expense.\n\n**$16,107.** This applies the 6.2% Social Security rate to all $210,000 of wages: $13,020 + $3,045 + $42 = $16,107. Social Security tax stops at the $184,500 wage base. Only Medicare applies to every dollar.",
+      "followups": [
+        "How much does Bear withhold from this employee's pay?",
+        "Does Bear owe FUTA on payments to independent contractors?",
+        "When does an employer owe FUTA at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00173.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an employer pays out of its own pocket on an employee's wages, as distinct from what it withholds.\n\nAn employer matches the employee's regular FICA, and it alone pays FUTA. It does not match the additional Medicare tax, which is the employee's alone. Each tax has its own base:\n\n| Tax | Bear's rate | Wages it applies to | Bear's cost |\n|---|---|---|---:|\n| Social Security | 6.2% | Up to the $184,500 wage base | $11,439 |\n| Medicare | 1.45% | All $210,000 | $3,045 |\n| Additional Medicare | None; employee only | Wages above $200,000 | $0 |\n| FUTA | 6.0% less the 5.4% state credit = 0.6% | First $7,000 | $42 |\n| Total | | | $14,526 |\n\nFUTA's base is tiny next to FICA's. Once an employee's wages reach $7,000, an employer that receives the full state credit owes 0.6% × $7,000 = $42 of FUTA for that employee and no more, however much the employee earns. Nothing is withheld from the employee for it. FUTA is reported annually on Form 940.\n\nSo Bear's expense is $11,439 + $3,045 + $42 = $14,526. See [FUTA](/reg/business-law/government-regulation-of-business#futa).",
+      "followups": [
+        "Is the employer's share of FICA deductible?",
+        "How does the state unemployment credit reduce FUTA?",
+        "Who must withhold the additional Medicare tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00173.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Social Security, employer's share.** The $210,000 of wages pass the $184,500 wage base, so the tax stops there: 6.2% × $184,500 = $11,439.\n2. **Medicare, employer's share.** No cap: 1.45% × $210,000 = $3,045.\n3. **Additional Medicare tax.** It applies to wages above $200,000, but only the employee pays it. Bear's share: $0.\n4. **FUTA.** The net rate is 6.0% - 5.4% = 0.6%, on the first $7,000 of wages: 0.6% × $7,000 = $42.\n5. **Add.** $11,439 + $3,045 + $42 = $14,526.\n\nThe answer is $14,526.\n\nOn the exam, when a question asks for an employer's payroll tax expense, list each tax and ask who bears it before you compute anything. The employer bears its FICA match and FUTA; it only withholds the employee's taxes.",
+      "followups": [
+        "What if the wages were $150,000 instead?",
+        "What would FUTA be without the state credit?",
+        "How is FUTA reported and deposited?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00173.mcq-explain-choices": 1,
+    "MCQ-REG-00173.mcq-concept": 1,
+    "MCQ-REG-00173.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01209",
+  "hash": "1a97f7463e82",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01209.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000. The capital outlay expenditure follows the work: it is recognized as the contractor performs and bills, because that is when the fund liability is incurred. Year 2 billings were $1,500,000, including the 10% the county retained.\n\n**$1,200,000.** This counts only the cash paid. An expenditure is recognized when the fund liability is incurred, not when cash goes out. The $150,000 still due at year-end and paid in January is contracts payable, and the retainage is a liability too.\n\n**$1,350,000.** This leaves out the retainage: $1,500,000 - 10% × $1,500,000 = $1,350,000. The $150,000 withheld is part of the cost of work already performed. It is reported as a liability, contracts payable (retained percentage), not as a reduction of the expenditure.\n\n**$1,500,000.** This is the answer. The billing is recorded in full:\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 1,500,000\nCr. Contracts Payable[l] 1,350,000\nCr. Contracts Payable (Retained Percentage)[l] 150,000\n```\n\nOf the $1,350,000 due, $1,200,000 was paid in Year 2, leaving $150,000 of contracts payable at year-end, beside the $150,000 retained.\n\n**$3,000,000.** This treats the encumbrance as an expenditure. Signing the contract creates only a budgetary commitment. The $1,500,000 of work not yet performed remains an encumbrance at year-end, neither an expenditure nor a liability.",
+      "followups": [
+        "How is the $1,500,000 reported in the government-wide statements?",
+        "When does the county pay the retained percentage?",
+        "What happens to the encumbrance as the contractor bills?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01209.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a construction contract becomes an expenditure in a capital projects fund.\n\nThe idea: the fund owes the contractor only for work actually done. So the expenditure follows the work, not the contract and not the cash.\n\nThe rules:\n\n- **Signing the contract** creates no expenditure. The fund records an encumbrance, a budgetary commitment, for the contract amount.\n- **Progress billings** for work performed are capital outlay expenditures, because that is when the fund liability is incurred. The matching amount of the encumbrance is reversed.\n- **Retainage** withheld from a billing is part of the cost of work already done. The fund records the full billing as an expenditure and reports the amount withheld as contracts payable (retained percentage), which it will pay from current resources once the work is accepted.\n\nPolar's position at December 31, Year 2:\n\n| Part of the $3,000,000 contract | Reported as |\n|---|---|\n| $1,200,000 billed and paid | Expenditure |\n| $150,000 billed, due, and paid in January | Expenditure; contracts payable |\n| $150,000 billed and retained | Expenditure; contracts payable (retained percentage) |\n| $1,500,000 not yet performed | Encumbrance only |\n\nCapital outlay expenditures are $1,200,000 + $150,000 + $150,000 = $1,500,000. Government-wide, the same $1,500,000 is construction in progress, a capital asset, not an expense. See [Construction Contracts and Retained Percentages](/bar/governmental-transactions-and-items/expenditures-and-expenses#construction-contracts-and-retained-percentages).",
+      "followups": [
+        "Why isn't the retainage deducted from the expenditure?",
+        "What happens to the open encumbrance at year-end?",
+        "Does signing the contract create a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01209.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Signing on March 1.** The $3,000,000 contract is an encumbrance. No expenditure.\n2. **Find the work performed and billed in Year 2.** $1,500,000. This is the capital outlay expenditure, recognized in full.\n3. **Split the liability.** Retainage: $1,500,000 × 10% = $150,000. Amount due: $1,500,000 - $150,000 = $1,350,000. Paid by December 31: $1,200,000. Contracts payable at year-end: $1,350,000 - $1,200,000 = $150,000.\n4. **Find the remaining encumbrance.** $3,000,000 - $1,500,000 = $1,500,000 of work not yet performed.\n5. **Confirm the expenditure.** $1,200,000 paid + $150,000 payable + $150,000 retained = $1,500,000.\n\nThe answer is $1,500,000.\n\nOn the exam, the billings for work done set the expenditure. Cash paid and amounts retained only decide which liability, if any, is left at year-end.",
+      "followups": [
+        "What if the contractor had billed $1,800,000 instead?",
+        "How much of the encumbrance is reversed in Year 2?",
+        "What journal entry records the January payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01209.mcq-explain-choices": 1,
+    "MCQ-BAR-01209.mcq-concept": 1,
+    "MCQ-BAR-01209.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00247",
+  "hash": "788d20012b07",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00247.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $408,000. Bear Co. owns 60% of a CFC, so it includes 60% of the CFC's Subpart F income in full, $120,000, and 60% of its tested income as NCTI, $480,000, less the 40% §250 deduction of $192,000: $120,000 + $288,000 = $408,000. Nothing has to be distributed for the inclusion to happen.\n\n**$360,000.** This applies the 40% deduction to both kinds of income: 60% × ($200,000 + $800,000) × 60% = $360,000. The §250 deduction is for the NCTI inclusion only. Subpart F income, such as this passive interest, is included in full.\n\n**$408,000.** This is the answer: $120,000 of Subpart F income plus $480,000 of NCTI less $192,000, or $288,000. The U.S. tax on it is 21% × $408,000 = $85,680.\n\n**$600,000.** This is $120,000 + $480,000 with no §250 deduction. A domestic C corporation deducts 40% of its NCTI inclusion, so only 60% of the $480,000 is taxed.\n\n**$680,000.** This counts all of Bear GmbH's income rather than Bear Co.'s 60% share: the full $200,000 of Subpart F income plus $800,000 of tested income less the 40% deduction, $480,000. A U.S. shareholder includes only its pro rata share of each, so the 40% that foreign persons own is left out.\n\nThe order of the steps is: take the share first, then apply the deduction to the NCTI piece only.",
+      "followups": [
+        "What if Bear GmbH had paid foreign income tax?",
+        "What if all of Bear GmbH's income were tested income?",
+        "Who counts as a U.S. shareholder of a CFC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00247.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two regimes that tax a U.S. shareholder on a CFC's income before it is distributed.\n\nA CFC is a foreign corporation more than 50% owned by U.S. shareholders, each a U.S. person owning at least 10%. Bear Co.'s 60% makes Bear GmbH a CFC. Each U.S. shareholder then includes its pro rata share of two kinds of income every year:\n\n| Regime | What it covers | Deduction for a domestic C corporation |\n|---|---|---|\n| **Subpart F income** | Mainly passive, easily moved income, such as dividends, interest, rents, and royalties | None; included in full |\n| **Net CFC tested income (NCTI)**, formerly GILTI | Most of the CFC's remaining income | 40% of the inclusion under §250 |\n\nThe 40% deduction leaves 60% of NCTI taxed at 21%, an effective rate of 12.6%, while Subpart F income bears the full 21%. Applied here:\n\n- Subpart F: 60% × $200,000 = $120,000, included in full.\n- NCTI: 60% × $800,000 = $480,000, less 40%, leaves $288,000.\n\nThe inclusion is $408,000. These earnings become previously taxed, so when Bear GmbH later distributes them, they are not taxed again. See [Controlled Foreign Corporations](/tcp/entity-tax-compliance/c-corporations#controlled-foreign-corporations).",
+      "followups": [
+        "What did OBBBA change about GILTI?",
+        "What counts as Subpart F income?",
+        "Why is NCTI taxed at an effective 12.6%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00247.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm CFC status.** Bear Co. owns 60%, at least 10%, so it is a U.S. shareholder, and 60% is more than 50%. Bear GmbH is a CFC.\n2. **Subpart F share.** 60% × $200,000 = $120,000, included in full.\n3. **NCTI share.** 60% × $800,000 = $480,000.\n4. **§250 deduction.** 40% × $480,000 = $192,000, so net NCTI is $480,000 - $192,000 = $288,000.\n5. **Total increase in taxable income.** $120,000 + $288,000 = $408,000.\n\nAnswer: $408,000.\n\nIf the question had asked for the tax, it would be 21% × $408,000 = $85,680. Keep the two inclusions in separate lines: the share percentage applies to both, but the 40% deduction applies only to NCTI.",
+      "followups": [
+        "What if Bear Co. owned only 40% of Bear GmbH?",
+        "What if Bear GmbH distributed its earnings this year?",
+        "What tax rate applies to the Subpart F income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00247.mcq-explain-choices": 1,
+    "MCQ-TCP-00247.mcq-concept": 1,
+    "MCQ-TCP-00247.mcq-steps": 1
+  }
+}

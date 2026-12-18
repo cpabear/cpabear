@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01329",
+  "hash": "50d1a561e40e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01329.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $1,500,000. Cost of performance gives all of the receipts to the state with the largest share of the costs, which is State A, while market-based sourcing gives State B its own customers' receipts.\n\n**$0; $0.** The first amount is right, but the second applies cost of performance again. Market-based sourcing assigns each receipt to the state where the customer receives the benefit of the service, so State B's numerator includes the $1,500,000 from State B customers.\n\n**$0; $1,500,000.** This is the answer. Under cost of performance, State A's 45% share of costs is the largest of the three states, so State A takes all $3,000,000, and State B takes nothing. Under market-based sourcing, State B takes the $1,500,000 its customers paid.\n\n**$1,050,000; $1,500,000.** This splits the receipts by State B's 35% share of costs: 35% × $3,000,000 = $1,050,000. Cost of performance does not split receipts; it is all or nothing.\n\n**$1,500,000; $1,500,000.** This assigns receipts by customer location under both rules. Cost of performance looks to where the income-producing activity is performed, measured by costs, not to where the customer is.\n\nA common trap is thinking a state needs more than half of the costs to win under cost of performance. It needs only the largest share: State A's 45% beats State B's 35% and State C's 20%.",
+      "followups": [
+        "What would State A's numerator be under each rule?",
+        "Why have most states moved to market-based sourcing?",
+        "How are sales of goods assigned in the sales factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01329.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a state's sales factor assigns receipts from services, under the two rules states use.\n\nThe idea: for goods, the sales factor uses the state of delivery. Services are not delivered the same way, so states need another rule. The older rule looks to where the company does the work; the newer one looks to where the customer is.\n\nThe rule: UDITPA's original rule is cost of performance. Receipts belong to the state where the income-producing activity is performed, and when it is performed in more than one state, all of the receipts go to the state where the largest share of the costs of performance is incurred. It is all or nothing. Most states now use market-based sourcing, which the Multistate Tax Commission adopted for its model version of UDITPA in 2014: receipts go to the state where the customer receives the benefit of the service.\n\nApplied to Panda: State A incurs 45% of the costs, more than State B's 35% or State C's 20%, so under cost of performance all $3,000,000 is State A's, and State B's numerator is $0. Under market-based sourcing, State B's customers received the benefit of $1,500,000 of services, so that amount goes in State B's numerator.\n\nSee [Sales of services](/reg/taxation-of-entities/state-and-local-taxation#sales-of-services).",
+      "followups": [
+        "Who benefits when a state adopts market-based sourcing?",
+        "What would State C's numerator be under each rule?",
+        "Does cost of performance apply to sales of goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01329.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the state with the largest share of costs.** State A's 45% beats State B's 35% and State C's 20%.\n2. **Apply cost of performance.** All $3,000,000 goes to State A, so State B's numerator is $0.\n3. **Apply market-based sourcing.** Each receipt goes where the customer receives the benefit; State B's customers paid $1,500,000.\n4. **Put the amounts in the order asked.** Cost of performance first, market-based sourcing second: $0; $1,500,000.\n\nState B's numerator is $0 under cost of performance and $1,500,000 under market-based sourcing. On the exam, remember that cost of performance picks one winner by the largest share, not by a majority, and never splits receipts.",
+      "followups": [
+        "What is State B's sales factor under market-based sourcing?",
+        "What if State B incurred 50% of the costs?",
+        "Which of the two rules do most states use now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01329.mcq-explain-choices": 1,
+    "MCQ-REG-01329.mcq-concept": 1,
+    "MCQ-REG-01329.mcq-steps": 1
+  }
+}

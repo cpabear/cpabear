@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00919",
+  "hash": "a7b85a31a731",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00919.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an adverse opinion, because the misstatement is material and pervasive. The auditor has the evidence, knows GAAP requires consolidation, and knows that consolidating Cub Credit would change many elements of the statements.\n\n**A qualified opinion, because the misstatement involves a single investment.** The departure starts with one investment, but its effects do not stay there. Consolidation would bring Cub Credit's receivables, debt, revenue, and cash flows into Bear's statements, so the effects reach many elements. Effects that are material and pervasive call for more than an \"except for.\"\n\n**An adverse opinion, because the misstatement is material and pervasive.** This is the answer. A controlled subsidiary must be consolidated, and GAAP has no exception for a finance business. Because the failure to consolidate affects many elements of the statements, the statements as a whole do not present fairly, and the opinion says so.\n\n**A disclaimer of opinion, because the effects have not been determined.** A disclaimer is for an inability to obtain evidence. Here the auditor has sufficient appropriate evidence that Bear controls Cub Credit and knows the statements are misstated. That management has not worked out the amounts does not turn a known misstatement into an evidence problem; the Basis for Adverse Opinion section simply says \"The effects on the financial statements of the failure to consolidate have not been determined.\"\n\n**An unmodified opinion with an emphasis-of-matter paragraph on Cub Credit.** An emphasis-of-matter paragraph points to a matter that is appropriately presented in the statements. Carrying a controlled subsidiary at cost is a departure from GAAP, so an unmodified opinion is not possible.",
+      "followups": [
+        "Why doesn't the auditor need the amounts to go adverse?",
+        "How does the adverse opinion sentence read?",
+        "Does the adverse report still say \"We have audited\"?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00919.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor chooses among the modified opinions. Two questions decide it.\n\n**What kind of problem is it?** A misstatement, where the auditor has the evidence and knows the statements depart from GAAP, or a lack of evidence, where the auditor cannot tell.\n\n**How far do its effects reach?** An effect is pervasive if it is not confined to specific elements, accounts, or items, or if it is confined but represents a substantial portion of the statements.\n\n| | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Misstatement | Qualified | Adverse |\n| Lack of evidence | Qualified | Disclaimer |\n\nApplied to Bear:\n\n- **Kind of problem.** The auditor has sufficient appropriate evidence that Bear controls Cub Credit, and GAAP requires a controlled subsidiary to be consolidated. That is a misstatement. Management's failure to determine the amounts does not create an evidence problem; the report states that the effects have not been determined.\n- **Reach.** Consolidation would change receivables, debt, revenue, and cash flows, many elements of the statements. The effect is pervasive.\n\nA misstatement that is material and pervasive leads to an adverse opinion: the statements \"do not present fairly\" Bear's financial position \"or the results of its operations or its cash flows.\" See [Adverse Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#adverse-opinion).",
+      "followups": [
+        "Can a misstatement confined to one account be pervasive?",
+        "What does the Basis for Adverse Opinion section say here?",
+        "Does the adverse opinion cover both years presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00919.mcq-explain-choices": 1,
+    "MCQ-AUD-00919.mcq-concept": 1,
+    "MCQ-AUD-00919.mcq-remember": 1
+  }
+}

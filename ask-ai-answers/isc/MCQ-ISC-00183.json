@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00183",
+  "hash": "3c7aa076bed0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00183.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ShipDate. Under FOB shipping point terms, control of the goods passes to the customer at shipment, so the date the goods left the warehouse decides the period each sale belongs in.\n\n**OrderDate.** Accepting an order does not transfer control of the goods. A sale ordered in December and shipped in January belongs in January, so the order date says nothing about when the revenue is earned.\n\n**ShipDate.** This is the answer. Revenue is recognized when control passes, and Kodiak's terms pass control at shipment. The dictionary describes ShipDate as the date the goods left the warehouse, so it is the standard each sale's recorded period is compared with.\n\n**InvoiceDate.** Kodiak prints invoices the business day after shipment, so goods shipped on the last day of the year carry an invoice date in the next year. Bear Co.'s dictionary defines its InvoiceDate as the shipping date, so at Bear that field would work; at Kodiak the same name means something else. A test built on Kodiak's InvoiceDate would push every last-day shipment into the wrong year.\n\n**PostDate.** The posting date shows the period in which the sale was recorded. That is what the cutoff test checks, so it cannot also be the standard it is checked against.\n\nThe broader lesson: field names alone can mislead. Read the dictionary's description before choosing the field a test depends on.",
+      "followups": [
+        "Why does Bear Co.'s InvoiceDate work for cutoff?",
+        "How does the test use PostDate?",
+        "Which dictionary element told the auditor what each date means?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00183.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an auditor uses the data dictionary to choose the right field for a test, here a revenue cutoff test.\n\nA cutoff test compares, for each sale near year-end, the period in which it was recorded with the period in which it should have been recorded. So two fields play two different roles:\n\n- **The standard:** the date that decides which period the sale belongs in. Revenue is recognized when control passes to the customer, and under FOB shipping point that happens at shipment.\n- **What is tested:** the date that shows which period the sale was recorded in, the posting date.\n\nField names cannot say which field holds which date; the dictionary's descriptions can. Kodiak's four dates sort out like this:\n\n| Field | Role in the test |\n|---|---|\n| OrderDate | None: accepting an order does not pass control |\n| ShipDate | The standard: control passes at shipment |\n| InvoiceDate | None at Kodiak: printed a business day after shipment |\n| PostDate | What is being tested |\n\nThe chapter's sample dictionary makes the same point from the other side: Bear Co.'s InvoiceDate is defined as the date the goods shipped, which tells an auditor it is the field to use in a revenue cutoff test. Kodiak's InvoiceDate has the same name and a different meaning.\n\nSo the auditor compares ShipDate with the year-end date. See [A Sample Dictionary](/isc/data-management/relational-databases#a-sample-dictionary).",
+      "followups": [
+        "What would InvoiceDate do to a December 31 shipment?",
+        "What else should an examiner read in the dictionary first?",
+        "Why can't PostDate serve as its own standard?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00183.mcq-explain-choices": 1,
+    "MCQ-ISC-00183.mcq-concept": 1,
+    "MCQ-ISC-00183.mcq-remember": 1
+  }
+}

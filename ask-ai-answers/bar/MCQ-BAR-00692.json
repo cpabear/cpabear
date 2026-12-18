@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00692",
+  "hash": "364e46504b4b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00692.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,640. The equipment takes its historical rate when it is remeasured into yen, and the current rate when the yen statements are translated into dollars: HK$720,000 × ¥16.0 × $0.0070 = $80,640.\n\n**$80,640.** This is the answer. Net carrying amount: HK$800,000 less HK$80,000 of Year 1 depreciation (HK$800,000 ÷ 10) = HK$720,000. Remeasured at the ¥16.0 historical rate: ¥11,520,000. Translated at the $0.0070 year-end rate: $80,640.\n\n**$86,400.** This translates the yen amount at the $0.0075 average rate: ¥11,520,000 × $0.0075. The average rate is for income statement items; in the translation step every asset, equipment included, takes the year-end rate.\n\n**$90,720.** This remeasures the equipment into yen at the ¥18.0 current rate, as if it were monetary: HK$720,000 × ¥18.0 = ¥12,960,000, then × $0.0070. In the remeasurement step, equipment is nonmonetary and keeps the ¥16.0 rate from when it was bought.\n\n**$92,160.** This keeps a historical rate in both steps: ¥11,520,000 × $0.0080. Historical rates for nonmonetary assets belong to the remeasurement step only. Once the books are in yen, the current rate method translates all assets at the year-end rate.",
+      "followups": [
+        "What is Year 1 depreciation expense in U.S. dollars?",
+        "Where does the change in the equipment's dollar amount go?",
+        "What if Grizzly Trading's functional currency were the U.S. dollar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00692.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one asset can take a historical rate in one step and the current rate in the next.\n\nThe idea: in the two-step case, each step has its own purpose. Remeasurement rebuilds the books as if Grizzly Trading had kept them in yen from the start, so a nonmonetary asset stays at its yen cost on the day it was bought. Translation then expresses those yen statements in dollars at today's rate, the way any subsidiary with a foreign functional currency is translated.\n\n| Step | Rate for equipment | Calculation | Result |\n|---|---|---|--:|\n| Depreciate in HK$ | | HK$800,000 - HK$80,000 | HK$720,000 |\n| 1. Remeasure into yen | ¥16.0 historical | HK$720,000 × ¥16.0 | ¥11,520,000 |\n| 2. Translate into dollars | $0.0070 current | ¥11,520,000 × $0.0070 | $80,640 |\n\nThe mistake to avoid is carrying a rule from one step into the other. \"Equipment keeps its historical rate\" is a temporal method rule, and it applies only in step 1. In step 2, the current rate method translates all assets at the year-end rate. So the equipment is $80,640 in the consolidated balance sheet. The chapter's Cub Entertainment example handles its equipment the same way. See [Example: Cub Entertainment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#example-cub-entertainment).",
+      "followups": [
+        "What rate does Year 1 depreciation take in each step?",
+        "How does the step 2 change reach OCI?",
+        "Would cash take the same kind of rate in both steps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00692.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the order.** Books in Hong Kong dollars, functional currency yen, reporting currency U.S. dollars: remeasure first, then translate.\n2. **Find the net carrying amount in Hong Kong dollars.** Depreciation: HK$800,000 ÷ 10 = HK$80,000. Net: HK$800,000 - HK$80,000 = HK$720,000.\n3. **Remeasure into yen at the historical rate.** Equipment is nonmonetary, so it keeps the January 1 rate: HK$720,000 × ¥16.0 = ¥11,520,000.\n4. **Translate into dollars at the current rate.** All assets take the year-end rate: ¥11,520,000 × $0.0070 = $80,640.\n\nThe answer is $80,640.\n\nOn the exam, write the kind of rate beside each step before you multiply: historical for step 1, current for step 2. Each of the three other choices here comes from using the wrong kind of rate in one of the steps.",
+      "followups": [
+        "What would the equipment be if only translation applied?",
+        "What rate does depreciation expense take in step 2?",
+        "Where does the translation change on the equipment go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00692.mcq-explain-choices": 1,
+    "MCQ-BAR-00692.mcq-concept": 1,
+    "MCQ-BAR-00692.mcq-steps": 1
+  }
+}

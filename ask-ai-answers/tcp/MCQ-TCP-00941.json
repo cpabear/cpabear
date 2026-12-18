@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00941",
+  "hash": "0b2e872145c8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00941.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. Each kind of income has its own source rule, and each rule looks at a single fact: where services are performed, where property is located, where the payer resides, or where the seller resides.\n\n**$250,000.** This is the answer: the rent ($120,000), the interest ($50,000), and the dividends ($80,000). Rent is sourced where the property is located, Canada. Interest is sourced by the payer's residence, Germany. Dividends are sourced by the paying corporation's country of incorporation, Mexico.\n\n**$310,000.** This adds the $60,000 gain on the Japanese stock, sourcing it by where the issuing corporation is incorporated. That is the rule for dividends the corporation pays, not for gain on selling its stock. Gain on personal property other than inventory is generally sourced by the seller's residence. Bear Co. is a U.S. corporation, so the gain is U.S.-source.\n\n**$450,000.** This adds the $200,000 of consulting fees because the client is French. Compensation for services is sourced where the services are performed. Bear Co. did the work in the United States, so the fees are U.S.-source wherever the client is.\n\n**$510,000.** This treats all five items as foreign-source, since each involves a foreign country or party. The source rules do not ask whether anything foreign is involved; each asks one question, and two of the items give a U.S. answer.\n\n| Item | Rule | Source |\n|---|---|---|\n| Canadian warehouse rent | Where the property is located | Foreign |\n| German bond interest | Residence of the payer | Foreign |\n| Consulting fees | Where services are performed | U.S. |\n| Mexican dividends | Payer's country of incorporation | Foreign |\n| Gain on Japanese stock | Residence of the seller | U.S. |",
+      "followups": [
+        "How is gain on inventory Bear Co. manufactures sourced?",
+        "Why does sourcing matter to a U.S. corporation at all?",
+        "What if the consultants had done the work in France?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00941.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the source rules, which decide whether income comes from the United States or from abroad.\n\nFor a U.S. corporation like Bear Co., all income is taxed wherever it is earned, so sourcing matters mainly for the foreign tax credit, which is limited by foreign-source taxable income. For a foreign corporation, sourcing decides whether the United States can tax the income at all.\n\nEach rule looks at one fact tied to the kind of income:\n\n- Compensation for services: where the services are performed.\n- Rents and royalties: where the property is located or used.\n- Interest: the residence of the payer.\n- Dividends: the country of incorporation of the paying corporation.\n- Purchased inventory: where title passes; produced inventory: where it is produced.\n- Other personal property, such as stock: generally the residence of the seller.\n\nApplied to Bear Co.: the warehouse is in Canada, so the rent is foreign-source even though the tenant is a U.S. company. A German corporation pays the interest and a Mexican corporation the dividends, so both are foreign-source. The consulting work was done in the United States, so the fees are U.S.-source despite the French client. Bear Co. sold the Japanese stock and is a U.S. resident, so the gain is U.S.-source. Foreign-source income is $120,000 + $50,000 + $80,000 = $250,000.\n\nSee [Sourcing of Income](/tcp/entity-tax-compliance/c-corporations#sourcing-of-income).",
+      "followups": [
+        "How does sourcing feed into the foreign tax credit limitation?",
+        "Where is royalty income from a patent sourced?",
+        "How is inventory bought and resold sourced?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00941.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Rent.** Sourced where the property is located. The warehouse is in Canada: foreign, $120,000.\n2. **Interest.** Sourced by the payer's residence. The payer is a German corporation: foreign, $50,000.\n3. **Consulting fees.** Sourced where the services are performed. The work was done in the United States: U.S.-source, so $0 foreign.\n4. **Dividends.** Sourced by the payer's country of incorporation. The payer is Mexican: foreign, $80,000.\n5. **Gain on stock.** Personal property is sourced by the seller's residence. Bear Co. is a U.S. corporation: U.S.-source, so $0 foreign.\n6. **Add the foreign items.** $120,000 + $50,000 + $80,000 = $250,000.\n\nForeign-source income is $250,000. On the exam, name the kind of income first, then find the one fact its rule uses and ignore the rest, such as where the customer or tenant is.",
+      "followups": [
+        "How would the answer change if the fees were earned abroad?",
+        "Where is interest on a U.S. corporation's bonds sourced?",
+        "Is gain on inventory sourced by the seller's residence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00941.mcq-explain-choices": 1,
+    "MCQ-TCP-00941.mcq-concept": 1,
+    "MCQ-TCP-00941.mcq-steps": 1
+  }
+}

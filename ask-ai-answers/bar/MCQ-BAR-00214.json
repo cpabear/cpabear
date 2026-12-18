@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00214",
+  "hash": "4ab88bbd8aef",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00214.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. The unpriced benefits must make up the $47,548 shortfall in present value. Spread over four years, that is $47,548 ÷ 3.169865 = $15,000 a year after tax, and before the 25% tax it is $15,000 ÷ (1 - 25%) = $20,000 a year.\n\n**$15,000.** This turns the shortfall into an annual amount but stops after tax. Benefits such as lower fraud losses would raise taxable income, so Cub keeps only 75% of each pretax dollar. To keep $15,000, the benefits must be worth $15,000 ÷ 0.75 = $20,000 before tax.\n\n**$20,000.** This is the answer, as computed above.\n\n**$47,548.** This is the whole shortfall in present value terms. The benefits would arrive every year for four years, so the shortfall must be spread over those years with the annuity factor.\n\n**$63,397.** This grosses up the whole shortfall for tax, $47,548 ÷ 0.75 = $63,397, without spreading it over the four years. It is a pretax present value, not an annual amount.",
+      "followups": [
+        "What if Cub's tax rate were 40%?",
+        "How do I check that $20,000 closes the gap?",
+        "What if the system's NPV were positive instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00214.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the chapter weighs benefits and costs that cannot be priced: turn the NPV into an annual threshold that management can judge.\n\nThe idea: some effects of a project, like happier customers or less fraud, are real but hard to measure. Rather than guess a number for each, ask how large they would have to be to change the decision. Management may not know exactly what better customer satisfaction is worth, but it can usually judge whether it is plausibly worth more than a given amount a year.\n\nThe rule:\n\n1. The unpriced benefits must have a present value at least equal to the negative NPV.\n2. Divide that amount by the annuity factor to get an annual amount after tax.\n3. Divide by (1 - tax rate) to get the annual amount before tax.\n\n| Step | Computation | Result |\n|---|---|---:|\n| Shortfall in present value | Given | $47,548 |\n| Annual amount after tax | $47,548 ÷ 3.169865 | $15,000 |\n| Annual amount before tax | $15,000 ÷ 0.75 | $20,000 |\n\nSo the system is worth buying only if management believes the satisfaction and fraud benefits are worth at least $20,000 a year before tax. The same method works the other way for a positive NPV: Bear Co.'s $110,773 becomes about $38,962 a year before tax, the amount its unpriced costs would have to exceed to reverse the decision. See [Intangible and Nonfinancial Factors](/bar/business-analysis-prospective/planning-techniques#intangible-and-nonfinancial-factors).",
+      "followups": [
+        "Which nonfinancial factors could weigh against the system?",
+        "Why convert the shortfall to an annual amount?",
+        "Should Cub try to quantify the fraud savings directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00214.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the target.** The unpriced benefits must have a present value of at least $47,548 to bring the NPV to zero.\n2. **Turn it into an annual amount.** The benefits come each year for four years, so divide by the annuity factor: $47,548 ÷ 3.169865 = $15,000 a year after tax.\n3. **Gross up for tax.** Cub keeps 75% of each pretax dollar of benefit, so $15,000 ÷ (1 - 25%) = $20,000 a year before tax.\n4. **Check.** $20,000 × 75% = $15,000 after tax, and $15,000 × 3.169865 = $47,548, exactly the shortfall.\n\nThe answer is $20,000.\n\nOn the exam, read what the question asks for: annual or total, before tax or after. Each wrong choice here stops at one of those steps or skips one.",
+      "followups": [
+        "What if the question asked for the after-tax amount?",
+        "How would a five-year life change the threshold?",
+        "What if management could price the fraud savings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00214.mcq-explain-choices": 1,
+    "MCQ-BAR-00214.mcq-concept": 1,
+    "MCQ-BAR-00214.mcq-steps": 1
+  }
+}

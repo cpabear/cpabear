@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00657",
+  "hash": "58d850e184de",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00657.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,110,000; outside. The sample's audited values are $3,600 below its recorded values, an average overstatement of $3,600 ÷ 120 = $30 per account. Projected to 3,000 accounts, that is $90,000, so the estimate is $5,200,000 - $90,000 = $5,110,000, and the interval of $5,050,000 to $5,170,000 does not reach the recorded $5,200,000.\n\n**$5,110,000; outside.** This is the answer, as computed above. The recorded balance is $30,000 above the top of the interval, so the balance may be materially misstated, and the auditor would investigate further or propose an adjustment.\n\n**$5,110,000; inside.** The estimate is right, but the interval is not. Treating the full width of $120,000 as the distance from the estimate gives $4,990,000 to $5,230,000, which would include $5,200,000. Precision of ±$60,000 is measured on each side of the estimate, so the interval stops at $5,170,000.\n\n**$5,196,400; inside.** This subtracts only the $3,600 found in the sample from the recorded total. Difference estimation projects the average difference per account to all 3,000 accounts.\n\n**$5,290,000; outside.** This adds the projected $90,000 instead of subtracting it. The audited values in the sample are lower than the recorded values, so receivables are overstated, and the estimate falls below the recorded total.",
+      "followups": [
+        "How would ratio estimation treat this same sample?",
+        "What should the auditor do now that the balance is outside?",
+        "When does difference estimation fit better than ratio estimation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00657.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas: difference estimation, which produces the estimate, and the decision rule, which judges the recorded balance against it.\n\n**Difference estimation** computes the average difference between audited and recorded values in the sample and projects it to the population by the number of items:\n\nEstimated misstatement = Mean difference per item × Number of items in population\n\nIt works best when misstatements are roughly constant in dollar amount, regardless of item size.\n\n**The decision rule** compares the recorded amount with the confidence interval around the estimate. Precision, the allowance for sampling risk, is added to and subtracted from the estimate. A recorded amount inside the interval is accepted as not materially misstated; one outside means the balance may be materially misstated, and the auditor investigates further or proposes an adjustment.\n\nFor Cub Entertainment:\n\n| Step | Result |\n|---|---:|\n| Average overstatement: $3,600 ÷ 120 | $30 per account |\n| Projected overstatement: $30 × 3,000 | $90,000 |\n| Estimated audited value: $5,200,000 - $90,000 | $5,110,000 |\n| Interval: $5,110,000 ± $60,000 | $5,050,000 to $5,170,000 |\n\nThe recorded $5,200,000 lies above the interval, so the answer is $5,110,000; outside. See [The Decision Rule](/aud/audit-sampling/sampling-for-substantive-tests#the-decision-rule).",
+      "followups": [
+        "What does precision depend on in classical sampling?",
+        "What if precision had been ±$100,000?",
+        "Why use difference estimation rather than mean-per-unit here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00657.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the sample's total difference.** $180,000 - $176,400 = $3,600 of overstatement.\n2. **Average it per account.** $3,600 ÷ 120 = $30.\n3. **Project to the population.** $30 × 3,000 = $90,000.\n4. **Compute the estimate.** The sample is overstated, so subtract: $5,200,000 - $90,000 = $5,110,000.\n5. **Build the interval.** $5,110,000 - $60,000 = $5,050,000, and $5,110,000 + $60,000 = $5,170,000.\n6. **Apply the decision rule.** The recorded $5,200,000 is above $5,170,000, so it falls outside. The balance may be materially misstated, and the auditor would investigate further or propose an adjustment.\n\nThe answer is $5,110,000; outside.\n\nOn the exam, check the direction before you add or subtract. When audited values are below recorded values, the estimate must come in below the recorded balance.",
+      "followups": [
+        "How would a $40 average overstatement change the answer?",
+        "What if the sample's audited total were $178,200?",
+        "Why is the interval built around the estimate, not the recorded amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00657.mcq-explain-choices": 1,
+    "MCQ-AUD-00657.mcq-concept": 1,
+    "MCQ-AUD-00657.mcq-steps": 1
+  }
+}

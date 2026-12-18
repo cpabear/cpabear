@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01128",
+  "hash": "1ec1a57ab962",
+  "answers": [
+    {
+      "id": "MCQ-REG-01128.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The SALT cap phases down by 30% of MAGI above the threshold, but never below the $10,000 floor.\n\n**$5,900.** This applies the phase-down and stops there: $40,400 - (30% × $115,000) = $40,400 - $34,500 = $5,900. The reduced cap cannot fall below $10,000 ($5,000 for MFS), so the floor takes over.\n\n**$10,000.** This is the answer. The phase-down would cut the cap to $5,900, below the floor, so the cap is $10,000, and Vera's $65,000 of taxes is far above it.\n\n**$40,400.** This uses the full 2026 cap and skips the phase-down. Vera's MAGI of $620,000 is $115,000 above the $505,000 threshold, so the cap shrinks.\n\n**$65,000.** This deducts the state income tax and the home's real property tax in full. The cap limits the combined deduction for state and local income (or sales) and property taxes.\n\nThe $3,000 of general sales tax does not matter: Vera deducts income tax or sales tax, not both, and her income tax is larger. With the cap at its floor, it would not change the answer anyway.",
+      "followups": [
+        "At what MAGI does the floor start to apply?",
+        "What would Vera deduct if she filed MFS?",
+        "Could a pass-through entity tax avoid this cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01128.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the SALT cap shrinks for high-income taxpayers and where it stops. OBBBA quadrupled the old $10,000 cap but takes much of the increase back from taxpayers with high MAGI, while leaving everyone at least the old $10,000.\n\nThe rule: for 2026 the combined deduction for state and local income (or sales), real property, and personal property taxes is capped at $40,400 ($20,200 MFS). The cap is reduced by 30% of MAGI above $505,000 (half for MFS), but never below $10,000 ($5,000 MFS). These amounts are written into the statute rather than indexed, so they are fair game on the exam.\n\nApplied to Vera: her MAGI is $620,000 - $505,000 = $115,000 over the threshold, so the reduction is 30% × $115,000 = $34,500. That would leave $40,400 - $34,500 = $5,900, which is below the floor, so her cap is $10,000. Her taxes before the cap are $45,000 of income tax (larger than her sales tax) plus $20,000 of property tax, $65,000, so she deducts $10,000.\n\nSee [The SALT Cap](/reg/taxation-of-individuals/adjustments-and-deductions#the-salt-cap).",
+      "followups": [
+        "What will the SALT cap be after 2029?",
+        "Are property taxes on a rental subject to this cap?",
+        "How is MAGI different from AGI here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01128.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the taxes before the cap.** Income tax of $45,000 (larger than the $3,000 of sales tax) + property tax of $20,000 = $65,000.\n2. **Find the excess MAGI.** $620,000 - $505,000 = $115,000.\n3. **Compute the reduction.** 30% × $115,000 = $34,500.\n4. **Reduce the cap.** $40,400 - $34,500 = $5,900.\n5. **Apply the floor.** $5,900 is below $10,000, so the cap is $10,000.\n6. **Take the lesser.** The lesser of $65,000 or $10,000 = $10,000.\n\nThe answer is $10,000. On the exam, after any phase-down, check the floor before taking the lesser amount.",
+      "followups": [
+        "What if Vera's MAGI were $560,000?",
+        "How much MAGI brings the cap down to exactly $10,000?",
+        "What if Vera filed married filing separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01128.mcq-explain-choices": 1,
+    "MCQ-REG-01128.mcq-concept": 1,
+    "MCQ-REG-01128.mcq-steps": 1
+  }
+}

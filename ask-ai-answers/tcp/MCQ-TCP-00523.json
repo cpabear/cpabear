@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00523",
+  "hash": "1101118d4861",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00523.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,750. Bear Co.'s LIFO recapture amount is income for its last C year, and the tax it adds is paid in four equal installments, the first by the original due date of the 2026 return.\n\n**$0.** This treats the conversion as free of immediate tax. A C corporation that elects S status generally owes no tax on converting, but a LIFO corporation must include its LIFO recapture amount in income for its last C year, and the first installment of the tax on it is due with that year's return.\n\n**$15,750.** This is the answer. The recapture amount is the FIFO value less the LIFO value: $1,100,000 - $800,000 = $300,000. It adds 21% × $300,000 = $63,000 of tax, payable in four equal installments of $63,000 / 4 = $15,750. The first is due by the original due date of the 2026 return.\n\n**$63,000.** This pays all of the tax on the recapture at once. It is payable in four equal installments: the first with the 2026 return and the others by the due dates of the returns for 2027, 2028, and 2029.\n\n**$75,000.** This divides the $300,000 recapture amount, not the tax, by four: $300,000 / 4 = $75,000. The installments are of the $63,000 of tax.\n\nThe $500,000 of other taxable income is there to distract. The tax on it is due in full with the 2026 return as usual, and at a flat 21% it does not change the tax on the recapture.",
+      "followups": [
+        "Is interest charged on the deferred installments?",
+        "What happens to Bear's inventory basis after the recapture?",
+        "What if Bear Co. used FIFO instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00523.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one immediate tax cost of converting a C corporation that uses LIFO into an S corporation.\n\nThe idea: LIFO lets a C corporation keep older, cheaper costs on its balance sheet, so its inventory carries untaxed appreciation, the LIFO reserve. The built-in gains tax would reach that appreciation only if the inventory left within the recognition period, and under LIFO the old layers might never leave. So the law taxes the reserve up front, in the last C year (§1363(d)), and softens the blow by letting the corporation pay the extra tax over four years.\n\nThe rules:\n\n1. The LIFO recapture amount is the excess of the inventory's FIFO value over its LIFO value at the end of the last C year. It is income for that year.\n2. The tax it adds is paid in four equal installments, without interest: the first by the original due date of the last C corporation return, and the other three by the due dates of the next three returns, filed as an S corporation.\n3. The corporation increases its inventory basis by the amount included in income.\n\n| Bear Co. | Amount |\n|---|---:|\n| FIFO value | $1,100,000 |\n| LIFO value | (800,000) |\n| LIFO recapture amount | $300,000 |\n| Tax added at 21% | $63,000 |\n| Each of four installments | $15,750 |\n\nSo $15,750 is due by the original due date of the 2026 return, along with the full tax on Bear's other $500,000 of income. See [Converting Between Entities](/tcp/entity-tax-planning/formation-and-liquidation#converting-between-entities).",
+      "followups": [
+        "Does the built-in gains tax also apply after converting?",
+        "When are the other three installments due?",
+        "How does an S to C conversion work instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00523.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the LIFO recapture amount.** FIFO $1,100,000 - LIFO $800,000 = $300,000, included in 2026 income.\n2. **Find the tax it adds.** 21% × $300,000 = $63,000. (The rate is flat, so the $500,000 of other income does not change it.)\n3. **Split it into installments.** $63,000 / 4 = $15,750.\n4. **Find what is due with the 2026 return.** The first installment, $15,750. The rest are due by the due dates of the 2027, 2028, and 2029 returns.\n\nAnswer: $15,750.\n\nOn the exam, divide the tax, not the income, by four, and remember that only the tax on the recapture is spread out. The tax on the year's other income is due in full.",
+      "followups": [
+        "What if the FIFO value were $1,500,000?",
+        "What total tax does Bear owe with its 2026 return?",
+        "What if the LIFO value exceeded the FIFO value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00523.mcq-explain-choices": 1,
+    "MCQ-TCP-00523.mcq-concept": 1,
+    "MCQ-TCP-00523.mcq-steps": 1
+  }
+}

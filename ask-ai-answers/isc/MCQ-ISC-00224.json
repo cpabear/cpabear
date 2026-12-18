@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00224",
+  "hash": "465b7ab72eed",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00224.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 7. `DISTINCT` removes output rows that repeat in every selected column, so this query counts the different combinations of CustomerID and Status, not the different customers or the different statuses.\n\n**3.** This counts the different statuses, Paid, Open, and Disputed, as if `DISTINCT` applied only to Status. It applies to the whole output row, so customer 101's Paid invoice and its Open invoice give two rows, not one.\n\n**5.** This counts the different customer IDs, 101, 102, 103, 104, and 199, as if `DISTINCT` applied only to CustomerID. Customers 101 and 103 each have invoices in two different statuses, so each of them appears twice: 5 + 2 = 7.\n\n**7.** This is the answer. The eight invoices give these pairs: 101 Paid, 102 Open, 101 Open, 103 Disputed, 102 Open, 104 Open, 199 Open, and 103 Open. Only invoices 5002 and 5005 share a pair, customer 102 and Open, so 8 - 1 = 7 rows remain.\n\n**8.** This is the number of invoices, the result without `DISTINCT`. Invoices 5002 and 5005 produce the same output row, and `DISTINCT` keeps only one of them.\n\nListing the combinations of two fields this way is a quick profile of the data, such as which customers have invoices in more than one status. But its row count is a count of combinations, so it cannot be read as a number of customers or of statuses.",
+      "followups": [
+        "What would SELECT DISTINCT Status alone return?",
+        "Where does DISTINCT fall in the processing order?",
+        "Would adding ORDER BY change the number of rows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00224.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what `DISTINCT` compares.\n\nIn plain English, `SELECT DISTINCT` says \"show each different result once.\" The key word is result. The database builds the output rows from the columns listed, then removes any output row that matches another in every column. With one column, that gives each different value once: `SELECT DISTINCT Status FROM Invoices` returns Paid, Open, and Disputed. With two columns, it gives each different pair once.\n\nThe rule: `DISTINCT` applies to the whole `SELECT` list, never to just the column right after it. It runs at step 6 of the processing order, after `SELECT` has built the output columns, so it compares only what the query returns.\n\nFor Bear Co.'s invoices, the pairs of CustomerID and Status are:\n\n| Pair | Invoices |\n|---|---|\n| 101 Paid | 5001 |\n| 101 Open | 5003 |\n| 102 Open | 5002, 5005 |\n| 103 Disputed | 5004 |\n| 103 Open | 5008 |\n| 104 Open | 5006 |\n| 199 Open | 5007 |\n\nThere are seven different pairs, so the query returns 7 rows. Only one pair, customer 102 with Open, repeats. The count is of combinations: Bear's invoices have 5 different customers and 3 different statuses, and neither number answers this query. See [The Basic Shape](/isc/data-management/sql-queries#the-basic-shape).",
+      "followups": [
+        "How would I count the different customers instead?",
+        "Does DISTINCT treat two NULLs as the same value?",
+        "Why is DISTINCT useful before writing a WHERE filter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00224.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read what DISTINCT covers.** It follows `SELECT` and applies to every column listed, so the query returns each different pair of CustomerID and Status once.\n2. **Write the pair for each invoice.** 5001: 101 Paid. 5002: 102 Open. 5003: 101 Open. 5004: 103 Disputed. 5005: 102 Open. 5006: 104 Open. 5007: 199 Open. 5008: 103 Open.\n3. **Find the repeats.** Only 102 Open appears twice, for invoices 5002 and 5005. Customers 101 and 103 also appear twice, but with different statuses, so their pairs differ.\n4. **Count.** 8 invoices - 1 repeated pair = 7 rows.\n\nThe answer is 7.\n\nOn the exam, write the output row for every source row before you count. Counting one column's different values gives 5 or 3, and both are there to catch that shortcut.",
+      "followups": [
+        "What if the query selected only CustomerID?",
+        "Would adding WHERE Status = 'Open' change the count?",
+        "How many rows would SELECT DISTINCT Status return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00224.mcq-explain-choices": 1,
+    "MCQ-ISC-00224.mcq-concept": 1,
+    "MCQ-ISC-00224.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00366",
+  "hash": "a2c0c1604949",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00366.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000,000. Each lever is converted at its own daily amount, then added. Sales per day are $54,750,000 ÷ 365 = $150,000, and cost of goods sold per day is $32,850,000 ÷ 365 = $90,000.\n\n**$1,200,000.** This subtracts the payables lever: $1,200,000 + $900,000 - $900,000 = $1,200,000. Paying suppliers 10 days later keeps another $900,000 in Grizzly's hands, so it adds to the cash freed.\n\n**$2,100,000.** This counts faster collections ($1,200,000) and lower inventory ($900,000) but leaves out paying later, which frees another 10 days of cost of goods sold, $900,000.\n\n**$2,520,000.** This converts the whole 28-day cut in the cycle at cost of goods sold per day: 28 × $90,000 = $2,520,000. The cycle does fall 28 days, from 70 + 50 - 30 = 90 to 60 + 42 - 40 = 62, but the 8 days of DSO are days of sales, worth $150,000 each.\n\n**$3,000,000.** This is the answer:\n\n- Collect faster: 50 - 42 = 8 days × $150,000 = $1,200,000\n- Hold less inventory: 70 - 60 = 10 days × $90,000 = $900,000\n- Pay later: 40 - 30 = 10 days × $90,000 = $900,000\n\nTotal: $1,200,000 + $900,000 + $900,000 = $3,000,000.\n\nThe 7% bank line rate is there to distract. It would turn the freed cash into interest saved, $3,000,000 × 7% = $210,000 a year, but the question asks only for the cash freed.",
+      "followups": [
+        "What does each of these levers usually cost?",
+        "Why is a day of receivables worth more than inventory?",
+        "Which lever frees the most cash per day?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00366.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what each day of the cash conversion cycle is worth in dollars.\n\nThe idea: a days figure is a balance divided by a daily amount, so a change in days times that daily amount is a change in the balance. Smaller receivables or inventory, or larger payables, leave cash in the company's hands. The catch is that the three figures use different daily amounts. A day of DSO is worth a day of sales, because receivables are carried at selling price. A day of DIO or DPO is worth a day of cost of goods sold, because inventory and payables are carried at cost.\n\nThe rule: convert each lever at its own daily rate, then add.\n\n| Lever | Days | Value of one day | Cash freed |\n|---|---:|---:|---:|\n| Collect faster (DSO 50 to 42) | 8 | $150,000 | $1,200,000 |\n| Hold less inventory (DIO 70 to 60) | 10 | 90,000 | 900,000 |\n| Pay suppliers later (DPO 30 to 40) | 10 | 90,000 | 900,000 |\n| Total | 28 | | $3,000,000 |\n\nThe cycle shortens by 28 days, from 90 to 62, but no single daily figure turns 28 days into the right amount: 28 × $90,000 = $2,520,000 understates it, and 28 × $150,000 = $4,200,000 overstates it. Only lever by lever gives $3,000,000.\n\nAt Grizzly's 7% borrowing rate, the freed cash would save $210,000 a year of interest, before counting what each lever costs: discounts to speed collection, more frequent orders and stockouts with less inventory, and lost discounts or supplier goodwill from paying later. See [What Each Day Is Worth](/bar/business-analysis-prospective/working-capital-management#what-each-day-is-worth).",
+      "followups": [
+        "Does paying suppliers later have hidden costs?",
+        "How do these levers compare with Panda's targets?",
+        "Why isn't the cycle in days enough for a decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00366.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the two daily amounts.** Sales per day: $54,750,000 ÷ 365 = $150,000. Cost of goods sold per day: $32,850,000 ÷ 365 = $90,000.\n2. **Collect faster.** DSO falls 50 - 42 = 8 days: 8 × $150,000 = $1,200,000.\n3. **Hold less inventory.** DIO falls 70 - 60 = 10 days: 10 × $90,000 = $900,000.\n4. **Pay suppliers later.** DPO rises 40 - 30 = 10 days: 10 × $90,000 = $900,000 more held as payables, which frees cash.\n5. **Add the levers.** $1,200,000 + $900,000 + $900,000 = $3,000,000.\n\nThe answer is $3,000,000.\n\nAs a check, the cycle falls from 70 + 50 - 30 = 90 days to 60 + 42 - 40 = 62 days, a 28-day cut, and the levers' days add to 8 + 10 + 10 = 28. On the exam, a choice equal to the total days times one daily figure is a trap.",
+      "followups": [
+        "What if DPO stayed at 30 days?",
+        "How much interest would the $3,000,000 save?",
+        "What if Grizzly cut DSO to 35 days instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00366.mcq-explain-choices": 1,
+    "MCQ-BAR-00366.mcq-concept": 1,
+    "MCQ-BAR-00366.mcq-steps": 1
+  }
+}

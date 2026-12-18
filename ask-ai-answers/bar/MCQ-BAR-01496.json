@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01496",
+  "hash": "a57fdb1bce41",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01496.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the harvest depends heavily on rainfall. Variable consideration goes into the transaction price only to the extent it is probable that a significant reversal of cumulative revenue will not occur, and an amount driven by factors outside the seller's influence, such as weather, carries a higher risk of reversal.\n\n**Kodiak has provided the same service under many similar contracts.** Experience lowers the risk of a reversal, because Kodiak's estimate rests on a track record. The factor that raises the risk is the opposite: limited experience with similar contracts.\n\n**The harvest depends heavily on rainfall during the season.** This is the answer. Kodiak cannot influence rainfall, so its estimate of whether Bear's harvest beats the target can be badly wrong for reasons it does not control. That makes it harder to conclude that a reversal probably will not happen.\n\n**The size of the harvest will be known shortly after the season ends.** A short-lived uncertainty lowers the risk of a reversal. The factor that raises it is an uncertainty expected to last a long time.\n\n**The bonus is either earned in full or not earned at all.** Two possible outcomes tell Kodiak which estimation method to use, the most likely amount. They are not one of the factors that raise the risk of a reversal; the factor on the list is a broad range of possible outcomes.\n\n| Factor | Raises the risk | Lowers the risk |\n|---|---|---|\n| Influence over the outcome | Outside factors, such as weather | Factors the entity can influence |\n| Length of the uncertainty | Long | Short |\n| Experience with similar contracts | Limited | Extensive |\n| Range of possible outcomes | Broad | Narrow |",
+      "followups": [
+        "What does a significant reversal of cumulative revenue mean?",
+        "Can the constraint include part of a bonus but not all?",
+        "How often must Kodiak reassess the constraint?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01496.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the constraint on variable consideration. The idea: a seller should not book revenue it may have to take back. Even a reasonable estimate of a bonus stays out of revenue if there is too much risk that a later correction will reverse a large amount.\n\nThe rule: variable consideration is included in the transaction price only to the extent it is probable that a significant reversal of cumulative revenue will not occur once the uncertainty is resolved. The test runs in a demanding direction: the seller must judge that a reversal probably will not happen. The chapter lists the factors that raise the risk of a reversal:\n\n- The amount depends on factors outside the entity's influence, such as market prices or weather.\n- The uncertainty will last a long time.\n- The entity has limited experience with similar contracts.\n- The range of possible outcomes is broad.\n\nKodiak's bonus turns on the size of Bear's harvest, and the harvest depends heavily on rainfall, which Kodiak cannot influence. That is the first factor, and it makes it harder for Kodiak to conclude that including the bonus will not lead to a significant reversal. Kodiak's experience and the quick resolution point the other way, and a two-outcome bonus affects the estimation method rather than the risk.\n\nSee [The Constraint](/bar/technical-accounting-assets-and-revenue/revenue-recognition#the-constraint).",
+      "followups": [
+        "Why are fund management incentive fees usually constrained?",
+        "How does the constraint work with the expected value method?",
+        "What happens when a constrained bonus is finally earned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01496.mcq-explain-choices": 1,
+    "MCQ-BAR-01496.mcq-concept": 1
+  }
+}

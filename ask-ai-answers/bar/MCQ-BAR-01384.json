@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01384",
+  "hash": "dad8d8f790ee",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01384.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,300,000. The lender's minimum caps total debt service at EBITDA ÷ 1.25, interest uses part of that cap, and principal gets the rest.\n\n**$900,000.** This starts from EBIT: $1,500,000 ÷ 1.25 = $1,200,000, less $300,000 of interest. The lender measures cash available for debt service as EBITDA, which adds back the $500,000 of depreciation and amortization because they are noncash expenses.\n\n**$1,300,000.** This is the answer. EBITDA is $1,500,000 + $500,000 = $2,000,000, which supports total debt service of $2,000,000 ÷ 1.25 = $1,600,000. Interest is $300,000, so principal can be $1,300,000. Check: $2,000,000 ÷ ($300,000 + $1,300,000) = 1.25.\n\n**$1,600,000.** This is the most total debt service the minimum allows, not the most principal. Debt service is interest plus scheduled principal, so the $300,000 of interest has to come out first. With $1,600,000 of principal, coverage would be $2,000,000 ÷ $1,900,000 = 1.05.\n\n**$1,700,000.** This is EBITDA less interest, which would leave exactly enough cash for the payments and a coverage ratio of 1.0. The lender requires a cushion above that, so only $2,000,000 ÷ 1.25 can go to debt service.\n\nThe 25% tax rate is not used, because the loan agreement measures cash available for debt service before taxes. Some lenders subtract taxes or required capital spending; the agreement decides.",
+      "followups": [
+        "How does DSCR differ from times interest earned?",
+        "What if the lender subtracted taxes from EBITDA?",
+        "What happens if Kodiak's DSCR falls below 1.25?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01384.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the debt service coverage ratio and how a lender's minimum limits a borrower's repayment schedule.\n\nThe idea: times interest earned asks only whether earnings cover interest. A term loan also requires principal payments, which are not expenses but take cash all the same. Lenders on amortizing loans therefore compare the cash the business generates with everything it owes the lender for the year, and they write a minimum ratio into the loan as a financial covenant.\n\nThe rule: DSCR = cash available for debt service ÷ (interest + scheduled principal). Cash available is commonly EBITDA, because depreciation and amortization are noncash, but the loan agreement defines the measure. A ratio below 1.0 means the business does not generate enough cash for the year's payments, so lenders require a cushion, such as a minimum of 1.25.\n\nApplied to Kodiak: EBITDA is $1,500,000 + $500,000 = $2,000,000. A minimum of 1.25 means total debt service can be at most $2,000,000 ÷ 1.25 = $1,600,000. Interest takes $300,000, so scheduled principal can be at most $1,300,000. A loan with faster repayment would breach the covenant from the start, so Kodiak would need a longer repayment schedule or a smaller loan.\n\nSee [Debt Service Coverage](/bar/business-analysis-prospective/capital-structure#debt-service-coverage).",
+      "followups": [
+        "Why are principal payments left out of the income statement?",
+        "What is Kodiak's times interest earned here?",
+        "What can the lender do if Kodiak breaches the minimum?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01384.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute cash available.** EBITDA = EBIT + depreciation and amortization = $1,500,000 + $500,000 = $2,000,000.\n2. **Find the debt service cap.** DSCR = cash available ÷ debt service must be at least 1.25, so debt service can be at most $2,000,000 ÷ 1.25 = $1,600,000.\n3. **Subtract interest.** $1,600,000 - $300,000 = $1,300,000 of principal.\n4. **Check.** $2,000,000 ÷ ($300,000 + $1,300,000) = $2,000,000 ÷ $1,600,000 = 1.25.\n\nThe most principal is $1,300,000. On the exam, rearrange the ratio to solve for the limit, and remember that debt service is interest plus principal.",
+      "followups": [
+        "What DSCR would $1,000,000 of principal give?",
+        "How would higher depreciation change the answer?",
+        "What if the minimum DSCR were 1.5?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01384.mcq-explain-choices": 1,
+    "MCQ-BAR-01384.mcq-concept": 1,
+    "MCQ-BAR-01384.mcq-steps": 1
+  }
+}

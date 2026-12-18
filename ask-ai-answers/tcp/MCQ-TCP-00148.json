@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00148",
+  "hash": "fffd850e87aa",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00148.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. A sale to a related party, such as a brother, does not release suspended losses, so they can offset only passive income, here the $10,000 gain on the sale.\n\n**$0.** This is the answer. The losses stay suspended. In the ordinary netting, $10,000 of them offsets the $10,000 gain, which is passive income, and the other $40,000 - $10,000 = $30,000 stays suspended. Nothing reaches nonpassive income.\n\n**$10,000.** This is the part of the losses that offsets the $10,000 gain. That gain is passive income, so the loss that offsets it is used against passive income, not nonpassive income.\n\n**$30,000.** This treats the sale as a releasing disposition: $40,000 - $10,000 = $30,000 nonpassive. A sale to a related party does not release the losses; they stay suspended until the brother disposes of the interest to an unrelated party.\n\n**$40,000.** This releases all the losses and ignores the gain. The sale to a brother releases nothing, and even a qualifying release would first offset the $10,000 gain.\n\nThe sale at fair market value does not change the result: the release rule turns on who the buyer is, not on the price.",
+      "followups": [
+        "When will Skyler's $30,000 finally be released?",
+        "Can Skyler use the $30,000 against other passive income?",
+        "Would a gift to the brother have been better?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00148.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the related-party exception to the release of suspended losses on a disposition.\n\nIn plain English, the release rule rewards a true exit from an investment. A sale to a family member keeps the investment in the family, so it does not count as an exit, and the losses stay suspended.\n\nThe rule: suspended losses are released only by a fully taxable disposition of the entire interest to an unrelated party. After a sale to a related party, they stay suspended until the related buyer disposes of the interest to an unrelated party. Meanwhile, they can still offset passive income in the ordinary netting, and the gain on the sale is passive income.\n\n| Requirement for release | Skyler's sale |\n|---|---|\n| Fully taxable | Yes |\n| Entire interest | Yes |\n| Unrelated buyer | No, a brother |\n\nOne requirement fails, so nothing is released. The $10,000 gain absorbs $10,000 of the suspended losses; the other $30,000 stays suspended, usable against Skyler's future passive income. None of the $40,000 offsets nonpassive income in 2026, so the answer is $0. See [Disposition of a Passive Activity](/tcp/passive-activity-and-at-risk-loss-limitations/#disposition-of-a-passive-activity).",
+      "followups": [
+        "What if the brother later sells to an unrelated buyer?",
+        "How would a gift to the brother differ?",
+        "What if Skyler had sold to an unrelated buyer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00148.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the disposition.** Fully taxable and the entire interest, but the buyer is Skyler's brother, a related party. The losses are not released.\n2. **Classify the gain.** The $10,000 gain on selling the passive interest is passive income.\n3. **Net the passive basket.** $10,000 - $40,000 = ($30,000). The suspended losses offset the gain in the ordinary netting.\n4. **Find what reaches nonpassive income.** Nothing: the $30,000 net passive loss stays suspended.\n5. **Track the carryforward.** The $30,000 stays with Skyler, usable against future passive income, until the brother sells the interest to an unrelated party.\n\nAnswer: $0.\n\nOn the exam, check the buyer before you release anything. A relative as the buyer turns the release rule off, and the question becomes ordinary passive netting.",
+      "followups": [
+        "How much of the $40,000 is used in 2026?",
+        "What if Skyler also had $12,000 of passive income?",
+        "Does the brother get Skyler's suspended losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00148.mcq-explain-choices": 1,
+    "MCQ-TCP-00148.mcq-concept": 1,
+    "MCQ-TCP-00148.mcq-steps": 1
+  }
+}

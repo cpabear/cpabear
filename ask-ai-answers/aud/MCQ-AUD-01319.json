@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01319",
+  "hash": "f55181d5fbc6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01319.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Add a correction showing when, by whom, and why.\" After the documentation completion date, the file can grow but not shrink: additions are allowed if they are properly identified, and nothing may be deleted or discarded before the end of the retention period.\n\n**Replace the workpaper, since corrected copies need not be kept.** This borrows a rule from the assembly period. Earlier copies of documents corrected for typographical errors may be left out when the final file is assembled. Ursa's file was locked on May 15, Year 2, 60 days after the March 16 release, so in October, replacing the workpaper would discard documentation.\n\n**Fix the number on the original without notation.** An unmarked change rewrites the record without showing when it was changed, by whom, or why. Any change after the documentation completion date must carry that information, so a reviewer can tell the original from the later change.\n\n**Leave the error, since the file may not be changed.** The lock applies to deletions, not additions. The auditor may add to the file after the completion date, as long as the addition is identified.\n\n**Add a correction showing when, by whom, and why.** This is the answer. The firm adds the corrected information with the date it was added, who made and reviewed it, and the specific reason (the typographical error found in the peer review). The original workpaper stays in the file beside it.\n\nBecause the error affects no conclusion, a simple identified correction is enough.",
+      "followups": [
+        "How long must Ursa's audit file be retained?",
+        "What if the peer reviewer found undocumented work instead?",
+        "Could the senior have fixed the error during assembly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01319.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule for changing the audit file after the documentation completion date.\n\n**The idea.** Once the file is complete, it becomes the permanent record of the audit. Reviewers and inspectors need to trust that what they read is what existed when the file was closed, so later changes must be visible as later changes.\n\n**The rule.** After the documentation completion date:\n\n- the auditor must not delete or discard any documentation before the end of the retention period; and\n- if the auditor needs to add to or modify the file, the addition must show when it was made, who made and reviewed it, and the specific reasons for it, and the original documentation stays in the file.\n\nAdditions typically arise from a subsequently discovered fact, or from an inspection or peer review that requires the auditor to explain work that was performed but not clearly documented.\n\n**Applied here.** Ursa is a nonissuer, so its file was locked 60 days after the March 16 release, on May 15, Year 2. The October peer review finds a typographical error in a bank account number. The rule that corrected earlier copies need not be kept applied only during assembly. Now the firm adds an identified correction and keeps the original workpaper.\n\nSee [Changes After the Documentation Completion Date](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#changes-after-the-documentation-completion-date).",
+      "followups": [
+        "What may be removed from the file during assembly?",
+        "Does the PCAOB follow the same rule after completion?",
+        "How is an addition for a subsequently discovered fact documented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01319.mcq-explain-choices": 1,
+    "MCQ-AUD-01319.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01864",
+  "hash": "b30e0034fd49",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01864.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in writing to officials of the audited entity. GAGAS sorts fraud and noncompliance by how much they matter: material matters go in the report on internal control and compliance, and matters that are less than material but warrant the attention of those charged with governance are communicated in writing to officials of the audited entity.\n\n**Orally to management, since it is not material.** The late filings are not material, but the auditor has concluded that they warrant the attention of those charged with governance. For that kind of matter GAGAS requires a written communication, so an oral mention is not enough.\n\n**In the report on internal control and compliance.** That report covers significant deficiencies and material weaknesses in internal control, and identified or suspected fraud and noncompliance that are material to the financial statements. The mistake is putting every instance of noncompliance there. A less than material matter is communicated separately.\n\n**In writing to officials of the audited entity.** This is the answer. The noncompliance is less than material but warrants the attention of those charged with governance, which is exactly the case GAGAS sends to audited entity officials in writing.\n\n**Directly to the state agency that made the grant.** Reporting outside the entity is reserved for two situations: management fails to meet a legal or regulatory requirement to report a matter to outside parties, or management fails to take timely and appropriate steps on fraud or noncompliance that is likely to have a material effect and involves government funding. Late reports with no effect on the financial statements fit neither, and nothing suggests management has failed to act.\n\nThe $2,000,000 grant amount does not change the answer.",
+      "followups": [
+        "What goes into the GAGAS report on internal control and compliance?",
+        "Is the GAGAS report issued if there are no findings?",
+        "What are the elements of a GAGAS finding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01864.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a GAGAS auditor communicates noncompliance found in a financial audit. The idea: public money is involved, so GAGAS wants problems with laws, regulations, contracts, and grant agreements put on paper, but it scales the communication to how much the problem matters.\n\nThe rule: besides the opinion on the financial statements, a GAGAS financial audit produces a report on internal control over financial reporting and on compliance with provisions of laws, regulations, contracts, and grant agreements. That report includes significant deficiencies and material weaknesses, along with identified or suspected fraud and noncompliance that are material to the financial statements, and it gives no opinion. Fraud and noncompliance that are less than material but still warrant the attention of those charged with governance are communicated in writing to officials of the audited entity.\n\nApplied here: Grizzly County filed two quarterly grant reports about three weeks late, which breaks the grant agreement. The filings did not affect any amount in the financial statements, so the noncompliance is not material and stays out of the GAGAS report. But the auditor judged that it warrants the attention of those charged with governance, so the auditor puts it in writing to county officials. Nothing here triggers a report to the state agency, which GAGAS requires only when management fails to report as the law requires or fails to act on material fraud or noncompliance involving government funding.\n\nThe chapter covers the report and its contents in [Additional Reporting in a GAGAS Financial Audit](/aud/attestation-and-review-engagements/governmental-auditing#additional-reporting-in-a-gagas-financial-audit).",
+      "followups": [
+        "Does the GAGAS report give an opinion on compliance?",
+        "Does the opinion refer to the separate GAGAS report?",
+        "When must the auditor report to an outside agency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01864.mcq-explain-choices": 1,
+    "MCQ-AUD-01864.mcq-concept": 1
+  }
+}

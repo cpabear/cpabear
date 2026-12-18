@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01241",
+  "hash": "8ac55aaf09c8",
+  "answers": [
+    {
+      "id": "MCQ-REG-01241.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is June 15, 2027. Form 1065 is due by the 15th day of the 3rd month after the partnership's tax year ends, and a six-month extension is available.\n\n**December 15, 2026.** This is Polar's original due date: counting three months from September 30 reaches December, so the return is due December 15, 2026. It is the right starting point, but Polar requested an extension, which moves the deadline six months later.\n\n**April 15, 2027.** This is the due date of the partners' own calendar-year returns. A partnership's deadline runs from the end of its own tax year, not its partners', so the partners' filing calendar plays no part.\n\n**June 15, 2027.** This is the answer. The original due date, December 15, 2026, plus the six-month extension gives June 15, 2027.\n\n**July 15, 2027.** This counts six months from January 15, 2027, the 15th day of the 4th month after year-end, which is the timing for a C corporation's return. A partnership files a month earlier than that, so its extended deadline is a month earlier too.\n\n| Step | Date |\n|---|---|\n| Tax year ends | September 30, 2026 |\n| Original due date (15th day of 3rd month) | December 15, 2026 |\n| Extended due date (6 more months) | June 15, 2027 |",
+      "followups": [
+        "When is Form 1065 due for a calendar-year partnership?",
+        "Why is a partnership return due before individual returns?",
+        "What does Schedule K-1 show each partner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01241.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the filing deadline for Form 1065, the partnership's information return.\n\n**The idea.** A partnership pays no federal income tax itself. Its income, deductions, gains, losses, and credits flow through to the partners on Schedule K-1, and the partners report them on their own returns. Because the partners need their K-1s to file, the partnership's return is due earlier: one month before an individual's return for calendar-year filers.\n\n**The rule.** Form 1065 is due by the 15th day of the 3rd month after the end of the partnership's tax year, which is March 15 for a calendar-year partnership. A six-month extension is available.\n\n**Applied here.** Polar's tax year ends September 30, 2026. Counting three months (October, November, December) puts the original due date at December 15, 2026. Polar requested an extension, which adds six months: June 15, 2027. That Polar's partners file calendar-year returns does not change the count, which always runs from the end of the partnership's own year.\n\nSee [How Form 1065 works](/reg/taxation-of-entities/general-partnership#how-form-1065-works).",
+      "followups": [
+        "What does Schedule K show compared with each K-1?",
+        "Does Polar pay any federal income tax itself?",
+        "When would a calendar-year partnership's extended return be due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01241.mcq-explain-choices": 1,
+    "MCQ-REG-01241.mcq-concept": 1
+  }
+}

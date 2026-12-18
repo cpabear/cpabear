@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01385",
+  "hash": "a571683b9862",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01385.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. A cash dividend lowers current assets dollar for dollar and leaves current liabilities unchanged, so Sloth can pay out only the current assets above 1.5 times its current liabilities.\n\n**$200,000.** This solves $3,000,000 ÷ 1.5 - $1,800,000, which is how much current liabilities could grow before the ratio hits 1.5. That approach fits a dividend declared but not yet paid at year-end, which adds a dividend payable to current liabilities. Sloth's board will pay the dividend before year-end, so it reduces cash instead.\n\n**$300,000.** This is the answer. The covenant needs current assets of at least 1.5 × $1,800,000 = $2,700,000. Sloth has $3,000,000, so it can pay $300,000 and land exactly on 1.5.\n\n**$1,000,000.** This is all of Sloth's cash, which ignores the covenant. Paying it would leave current assets of $2,000,000 and a current ratio of $2,000,000 ÷ $1,800,000 = 1.11, a breach.\n\n**$1,200,000.** This is working capital, $3,000,000 - $1,800,000. Paying it out would bring the current ratio down to 1.0, well below 1.5, and Sloth has only $1,000,000 of cash anyway.\n\nNet income of $900,000 does not enter the calculation: the covenant tests the balance sheet at year-end, not the year's earnings. Breaching it would be a technical default even if every loan payment were on time, which would let the lender accelerate the loan.",
+      "followups": [
+        "What if the dividend were declared but paid in January?",
+        "What else may a lender do after a technical default?",
+        "How does a negative covenant limit dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01385.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests financial covenants: ratio thresholds in a loan agreement that the borrower must keep, and how they limit what the company can do.\n\nThe idea: lenders protect themselves by writing promises into the loan agreement. Affirmative covenants require actions, negative covenants forbid them, and financial covenants set ratios the borrower must maintain, such as a minimum current ratio. Any decision that moves a ratio, such as paying a dividend, has to fit inside the limits.\n\nThe rule: current ratio = current assets ÷ current liabilities. To stay at a minimum, current assets must be at least the minimum × current liabilities. Breaking a covenant is a technical default, even if every payment has been made, and the lender may then accelerate the loan, charge a penalty rate, or freeze credit lines.\n\nApplied to Sloth: the minimum of 1.5 requires current assets of at least 1.5 × $1,800,000 = $2,700,000. A dividend paid in cash before year-end comes straight out of current assets and leaves current liabilities alone, so Sloth can pay at most $3,000,000 - $2,700,000 = $300,000. Its $900,000 of net income does not change the limit, because the covenant tests the balance sheet, not earnings.\n\nSee [Loan Covenants](/bar/business-analysis-prospective/capital-structure#loan-covenants).",
+      "followups": [
+        "Which covenants are affirmative rather than financial?",
+        "How would borrowing long-term affect the current ratio?",
+        "When does a covenant breach make debt current?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01385.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the minimum current assets.** 1.5 × $1,800,000 = $2,700,000.\n2. **Find the room.** $3,000,000 - $2,700,000 = $300,000.\n3. **Confirm the dividend's effect.** Paid in cash before year-end, it lowers cash, a current asset, and leaves current liabilities unchanged.\n4. **Check.** ($3,000,000 - $300,000) ÷ $1,800,000 = $2,700,000 ÷ $1,800,000 = 1.5.\n5. **Confirm there is enough cash.** $300,000 is less than the $1,000,000 of cash.\n\nThe largest dividend is $300,000. On the exam, work out which side of the ratio a transaction moves before you solve for the limit.",
+      "followups": [
+        "What if Sloth also paid $200,000 of current liabilities?",
+        "How would declaring without paying change the limit?",
+        "What is Sloth's working capital after the dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01385.mcq-explain-choices": 1,
+    "MCQ-BAR-01385.mcq-concept": 1,
+    "MCQ-BAR-01385.mcq-steps": 1
+  }
+}

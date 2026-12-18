@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00293",
+  "hash": "95c54f177abb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00293.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $47,500. The license costs $380,000, has no residual value, and is amortized over the 8 years Polar expects to use it.\n\n**$23,750.** This amortizes over the 16-year term of the license: $380,000 ÷ 16 = $23,750. An intangible is amortized over the shorter of its contractual life and its useful life to the company, and Polar expects to use the license for only 8 years.\n\n**$40,000.** This deducts Polar's $60,000 estimate as a residual value: ($380,000 - $60,000) ÷ 8 = $40,000. Residual value is assumed to be zero unless a third party has committed to buy the asset or an existing market gives its value. Polar has neither, and its own estimate does not qualify.\n\n**$45,000.** This leaves the $20,000 of legal fees out of the license's cost: $360,000 ÷ 8 = $45,000. The costs of acquiring the license and putting it in Polar's name are part of its cost.\n\n**$47,500.** This is the answer. Cost is $360,000 + $20,000 = $380,000, residual value is zero, and the period is 8 years: $380,000 ÷ 8 = $47,500.",
+      "followups": [
+        "How is an allowed residual value measured?",
+        "What if Polar expected to use the license for 20 years?",
+        "Are the legal fees amortized over the same 8 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00293.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the residual value of a finite-lived intangible, together with the rules for its cost and amortization period.\n\nThe idea: intangibles usually have nothing left at the end of their useful lives, and ASC 350-30 turns that habit into a requirement. A company may count on selling an intangible later only when something outside the company backs up the amount.\n\nThe rule: residual value is **zero** unless the asset is expected to be useful to another entity at the end of its useful life to the company **and** either:\n\n- a third party has committed to buy it at that time, or\n- its residual value can be determined from an existing market for the asset that is expected to still exist then.\n\nManagement's own estimate of what it could sell the asset for is not enough. When a residual value is allowed, it is deducted from cost before amortizing.\n\nApplied to Polar:\n\n- **Cost:** $360,000 + $20,000 of legal fees to transfer the license = $380,000.\n- **Period:** the shorter of the 16-year contract and the 8-year useful life, so 8 years.\n- **Residual value:** Polar expects to sell for about $60,000, but no buyer has committed and no market exists, so it is zero.\n- **Amortization:** $380,000 ÷ 8 = $47,500.\n\nIf a manufacturer had signed an agreement to buy the license for $60,000, amortization would be ($380,000 - $60,000) ÷ 8 = $40,000. See [Residual Value](/far/assets/intangible-assets#residual-value).",
+      "followups": [
+        "Do disposal costs reduce an allowed residual value?",
+        "What if licenses like this traded in an active market?",
+        "Why is management's estimate not enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00293.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cost.** $360,000 + $20,000 of legal fees = $380,000.\n2. **Find the amortization period.** Shorter of the 16-year contractual life and the 8-year useful life: 8 years.\n3. **Find the residual value.** It is zero unless a third party has committed to buy the license or an existing market sets its value. Neither applies, so Polar's $60,000 estimate is ignored.\n4. **Compute amortization.** ($380,000 - $0) ÷ 8 = $47,500 a year. Polar bought the license on January 1, Year 2, so Year 2 gets a full year: $47,500.\n\nOn the exam, a residual value for an intangible needs a committed buyer or an existing market. Phrases like \"by its own estimate\" or \"management expects\" signal a residual value of zero.",
+      "followups": [
+        "What would amortization be with a committed $60,000 buyer?",
+        "What is the carrying amount at December 31, Year 3?",
+        "What if Polar bought the license on April 1, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00293.mcq-explain-choices": 1,
+    "MCQ-FAR-00293.mcq-concept": 1,
+    "MCQ-FAR-00293.mcq-steps": 1
+  }
+}

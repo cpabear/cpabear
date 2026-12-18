@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00175",
+  "hash": "de3c6c867596",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00175.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is teams in four offices used an outdated firm going concern template. Not every inspection finding is a deficiency. SQMS 1 has the firm evaluate its findings, individually and in combination, to decide whether they point to a gap in the system itself: a quality objective or quality risk the firm missed, or a response or other part of the system that is not designed, implemented, or operating effectively.\n\n**One reviewer's sign-off date was missing from a single workpaper.** This is an isolated lapse on one workpaper. It is a finding, but by itself it points to no gap in the firm's quality objectives, risks, or responses.\n\n**One audit's lead schedule had a small rounding difference.** A trivial clerical difference on one engagement does not point to a weakness in how the firm's system is designed or operates.\n\n**One team covered every checklist step in a memo rather than on the firm's form.** The work the checklist requires was done and documented, only in a different format. That is a minor departure on one engagement, not evidence that a response failed.\n\n**Teams in four offices used an outdated firm going concern template.** This is the answer. The same problem in four offices traces to a firm resource, the template library, rather than to one team's lapse. That pattern shows that a response in the system was not designed or implemented effectively, which is a deficiency. The firm would then assess its severity and pervasiveness, investigate its root cause, and remediate it.",
+      "followups": [
+        "Would a problem in four offices count as pervasive?",
+        "Can several small findings together add up to a deficiency?",
+        "Which SQMS 1 component covers the firm's templates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00175.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first step after monitoring under SQMS 1: deciding whether findings indicate a deficiency in the firm's system.\n\nThe idea: inspections always find something. A missing date or a rounding difference shows that people make occasional mistakes, which no system can prevent entirely, since reasonable assurance is high but not absolute. A deficiency is different: it shows that the system itself has a gap.\n\nThe rule: the firm evaluates its findings, individually and in combination, to determine whether they indicate a deficiency, which is either:\n\n- a quality objective or quality risk the firm missed; or\n- a response, or another part of the system, that is not designed, implemented, or operating effectively.\n\nIsolated lapses on single engagements usually do not meet that test. The same problem appearing in several offices, and traced to something the firm provides to every team, usually does. Once the firm identifies a deficiency, it assesses its severity and pervasiveness, investigates its root cause, and designs and implements remedial actions.\n\nApplied here, three findings are one-off matters on one workpaper or one engagement, and in the checklist case the required work was done. The outdated going concern template appeared in four offices and comes from the firm's own template library, so it points to a response that did not work across the firm. That finding most clearly indicates a deficiency. See [Monitoring and Remediation](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#monitoring-and-remediation).",
+      "followups": [
+        "What happens after the firm identifies the deficiency?",
+        "How did the Ursa Security example show the same pattern?",
+        "Who evaluates the whole system once deficiencies are known?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00175.mcq-explain-choices": 1,
+    "MCQ-AUD-00175.mcq-concept": 1,
+    "MCQ-AUD-00175.mcq-remember": 1
+  }
+}

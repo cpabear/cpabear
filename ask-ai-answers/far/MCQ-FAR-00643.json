@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00643",
+  "hash": "d4c648e738e4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00643.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $284,000. Polar depreciates its $120,000 cost, which includes Bear's $30,000 unrealized gain. The group depreciates only the $90,000 original book value, so the $6,000 of excess depreciation is eliminated: $200,000 + $90,000 - $6,000 = $284,000.\n\n**$266,000.** This removes all $24,000 of Polar's depreciation on the equipment: $290,000 - $24,000. The group still owns and uses the equipment, so it still depreciates it, at $90,000 ÷ 5 = $18,000 a year. Only the $6,000 excess comes out.\n\n**$278,000.** This eliminates two years of excess depreciation: $290,000 - 2 × $6,000. Each year's worksheet eliminates that year's $6,000. Year 1's excess was part of Year 1's expense, so in Year 2 it affects opening retained earnings, not Year 2 depreciation expense.\n\n**$284,000.** This is the answer. Bear's gain was $120,000 - ($150,000 - $60,000) = $30,000. Polar's depreciation is $120,000 ÷ 5 = $24,000 a year, but the group's $90,000 book value supports only $18,000. The $6,000 difference, which is also $30,000 ÷ 5, is eliminated.\n\n**$290,000.** This adds the two companies' depreciation, $200,000 + $90,000, without eliminating the excess. Polar's $24,000 is based on a price that includes Bear's $30,000 gain, which the group has not realized.\n\nPolar's $150,000 of net income and the 80% ownership are there to distract. Neither enters consolidated depreciation expense.",
+      "followups": [
+        "What is the equipment's consolidated carrying amount at December 31, Year 2?",
+        "How much of Bear's gain is realized each year?",
+        "What entry restores the equipment to its original cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00643.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When one affiliate sells a depreciable asset to another at a gain, the group has not earned that gain. The asset is still in use inside the group, so consolidation treats the sale as if it never happened.\n\nThat takes two steps. First, eliminate the unrealized gain and restore the asset and accumulated depreciation to the seller's original amounts: here, $150,000 of cost and $60,000 of accumulated depreciation, a book value of $90,000. Second, eliminate the excess depreciation each year, because the buyer depreciates the higher price it paid.\n\n| Item | Polar's books | Consolidated |\n|---|---:|---:|\n| Basis being depreciated | $120,000 | $90,000 |\n| Depreciation per year (÷ 5) | $24,000 | $18,000 |\n\nThe $6,000 difference is eliminated every year of the remaining life:\n\n```journal\nDec 31, Year 2\nDr. Accumulated depreciation[ca] 6,000\nCr. Depreciation expense[x] 6,000\n```\n\nConsolidated depreciation expense for Year 2 is $200,000 + $90,000 - $6,000 = $284,000.\n\nThe elimination also does something else: each year, the lower consolidated depreciation realizes $6,000 of Bear's $30,000 gain, so after five years the whole gain has been earned through use of the asset. Because the sale was downstream, the gain and its realization affect only Bear's share of income. See [Intercompany Land and Depreciable Assets](/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-land-and-depreciable-assets).",
+      "followups": [
+        "How would an upstream sale change the noncontrolling interest's share?",
+        "Why is excess depreciation called realization of the gain?",
+        "How does Year 1's excess depreciation affect Year 2's worksheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00643.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the book value at the sale.** $150,000 - $60,000 = $90,000.\n2. **Find Bear's unrealized gain.** $120,000 - $90,000 = $30,000.\n3. **Compute Polar's depreciation.** $120,000 ÷ 5 = $24,000 a year, which matches the amount given.\n4. **Compute the group's depreciation.** $90,000 ÷ 5 = $18,000 a year.\n5. **Find the excess.** $24,000 - $18,000 = $6,000, the same as $30,000 ÷ 5.\n6. **Adjust Year 2's combined expense.** $200,000 + $90,000 - $6,000 = $284,000. Eliminate only this year's $6,000.\n\nConsolidated depreciation expense for Year 2 is $284,000.\n\nOn the exam, check that the buyer's depreciation in the stem matches your computation. It confirms you have the right basis and life before you subtract the excess.",
+      "followups": [
+        "Why doesn't Polar's $150,000 of net income matter here?",
+        "What happens to the excess after the equipment is fully depreciated?",
+        "Does the excess depreciation change the noncontrolling interest's income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00643.mcq-explain-choices": 1,
+    "MCQ-FAR-00643.mcq-concept": 1,
+    "MCQ-FAR-00643.mcq-steps": 1
+  }
+}

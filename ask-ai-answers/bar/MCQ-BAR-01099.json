@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01099",
+  "hash": "a98d55d69407",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01099.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $0: committed fund balance of $50,000 and assigned fund balance of $0 remain for park maintenance. Panda has its own spending order, and when a government states one, it governs instead of the GASB 54 default.\n\n**$0; $50,000.** This follows the GASB 54 default: the $20,000 grant, then all $100,000 committed, then $30,000 of assigned, leaving $80,000 - $30,000 = $50,000 assigned. The default applies only when a government has no policy. Panda's policy spends assigned amounts before committed amounts.\n\n**$30,000; $0.** This spends the assigned and committed amounts before the grant: $80,000 assigned plus $70,000 committed, leaving $100,000 - $70,000 = $30,000 committed and the $20,000 grant unspent. The township's policy uses restricted amounts first, so the grant goes before any unrestricted amount.\n\n**$50,000; $0.** This is the answer. The grant takes $20,000, leaving $150,000 - $20,000 = $130,000. Assigned goes next under Panda's policy, all $80,000, leaving $50,000. That comes from committed fund balance: $100,000 - $50,000 = $50,000 remains committed.\n\n**$100,000; $80,000.** This charges the spending to unassigned fund balance, leaving the committed and assigned amounts untouched. Panda's policy spends unassigned amounts last, after the restricted, assigned, and committed amounts for the purpose. Unassigned fund balance stays at $700,000.\n\nThe question asks for committed first and assigned second, the reverse of the order Panda spends them, so match the pair carefully.",
+      "followups": [
+        "What if Panda's policy spent unrestricted amounts first?",
+        "Where must Panda disclose its spending order?",
+        "What if Panda spent $250,000 on park maintenance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01099.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests the spending order when a government has its own policy, and contrasts it with the GASB 54 default.\n\nThe idea: when one purpose has money in several classifications, the spending order decides which classification each dollar of spending comes out of, and so what each reports at year-end. GASB 54 leaves the main choices to the government.\n\nThe rule:\n\n| Choice | Who decides | Default with no policy |\n|---|---|---|\n| Restricted or unrestricted first | The government's policy | On the exam, assume restricted first |\n| Order among committed, assigned, unassigned | The government's policy | Committed, then assigned, then unassigned |\n\nEither way, the policy is disclosed in the notes.\n\nPanda's policy covers both: restricted first, then assigned, then committed, then unassigned. Its $150,000 of park spending runs through the pots in that order:\n\n| Source | Available | Used | Left |\n|---|--:|--:|--:|\n| Restricted grant | $20,000 | $20,000 | $0 |\n| Assigned | 80,000 | 80,000 | 0 |\n| Committed | 100,000 | 50,000 | 50,000 |\n| Unassigned | 700,000 | 0 | 700,000 |\n\nCommitted fund balance for parks is $50,000 and assigned is $0. Under the default, the answer would flip to $0 committed and $50,000 assigned, which is why the policy matters. See [Spending Order](/bar/governmental-transactions-and-items/fund-balances-and-components#spending-order).",
+      "followups": [
+        "What if Panda had no policy at all?",
+        "Could a policy spend unassigned before committed?",
+        "Does the spending order change total fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01099.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the stated policy.** Restricted first; then assigned, committed, and unassigned, in that order.\n2. **Spend the restricted grant.** $20,000. Remaining spending: $150,000 - $20,000 = $130,000.\n3. **Spend the assigned amount.** All $80,000. Remaining: $130,000 - $80,000 = $50,000.\n4. **Spend from committed.** $50,000 of the $100,000. Committed left: $100,000 - $50,000 = $50,000.\n5. **Check unassigned.** Nothing remains to spend, so unassigned fund balance stays at $700,000.\n6. **Answer in the order asked.** Committed, then assigned: $50,000; $0.\n\nOn the exam, a stated policy always beats the GASB 54 default. Underline the policy sentence before you start spending.",
+      "followups": [
+        "What if the township spent only $90,000?",
+        "How would the GASB 54 default change these balances?",
+        "What year-end entry adjusts the committed balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01099.mcq-explain-choices": 1,
+    "MCQ-BAR-01099.mcq-concept": 1,
+    "MCQ-BAR-01099.mcq-steps": 1
+  }
+}

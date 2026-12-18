@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01174",
+  "hash": "ffa652591cf2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01174.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27,000. Property taxes are expensed ratably over the taxing authority's fiscal year, so at any balance sheet date the company shows an accrual for months that have passed but are unpaid, or a prepayment for months paid in advance.\n\n**$0.** This treats property tax as a cost of the period in which it is paid. Polar pays the bill on March 1, Year 2, but six months of the county's fiscal year, July through December, Year 1, have already passed. The tax for those months is incurred and must be accrued.\n\n**$27,000.** This is the answer. The $54,000 bill covers July 1, Year 1, through June 30, Year 2. Half of that period has passed by December 31, and Polar has paid nothing toward it: $54,000 × 6/12 = $27,000.\n\n**$51,000.** This is Polar's property tax expense for Year 1, not its liability. The expense combines $24,000 for January through June under the earlier levy ($48,000 × 6/12) and $27,000 for July through December under the new one. Polar paid the $24,000 on March 1, Year 1, so it is not owed at year-end.\n\n**$54,000.** This records the whole bill as owed at December 31. January through June, Year 2, have not yet passed, so that half of the tax belongs to Year 2 and has not been incurred.\n\n| Months | Levy | Polar's expense | Status at Dec 31, Year 1 |\n|---|---|---|---|\n| Jan-Jun, Year 1 | $48,000 bill | $24,000 in Year 1 | Paid March 1, Year 1 |\n| Jul-Dec, Year 1 | $54,000 bill | $27,000 in Year 1 | Unpaid, accrued |\n| Jan-Jun, Year 2 | $54,000 bill | $27,000 in Year 2 | Not yet incurred |",
+      "followups": [
+        "What if Polar had paid the $54,000 bill in October?",
+        "How much property tax expense does Polar report for Year 1?",
+        "Why does the county's fiscal year matter rather than Polar's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01174.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when property taxes become a liability. A property tax bill pays for a span of time set by the taxing authority, so the cost belongs to the months the levy covers, not to the date the bill arrives or is paid.\n\nThe rule: property taxes are accrued ratably over the taxing authority's fiscal year. Each month that passes adds one-twelfth of the levy to expense. If the company pays before those months pass, the payment is a prepaid asset; if the months pass before payment, the unpaid tax is accrued as a liability. When the company's fiscal year differs from the tax year, its expense combines parts of two bills.\n\nHere the county's year runs from July to June. At December 31, Year 1, six months of the county's year ending June 30, Year 2, have passed, and the $54,000 bill is not due until March 1, Year 2. Polar has incurred $54,000 × 6/12 = $27,000 that it has not paid, so it reports $27,000 as property taxes payable. The other $27,000 relates to January through June, Year 2, and is neither an expense nor a liability yet. The earlier bill was paid in March, Year 1, and its period ended June 30, Year 1, so it leaves nothing owed.\n\nThe chapter's section on [Property Taxes](/far/liabilities/current-liabilities-and-contingencies#property-taxes) shows the monthly accrual entry.",
+      "followups": [
+        "What entry does Polar make each month for property taxes?",
+        "When would Polar report prepaid property taxes instead?",
+        "How is this like accruing interest on a note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01174.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the tax period.** The county's fiscal year runs July 1 to June 30, so the $54,000 bill covers July 1, Year 1, through June 30, Year 2.\n2. **Count the months passed at the balance sheet date.** July through December, Year 1: 6 of 12 months.\n3. **Compute the tax incurred.** $54,000 × 6/12 = $27,000.\n4. **Subtract what has been paid.** Nothing has been paid toward this bill; it is due March 1, Year 2. Liability: $27,000 - $0 = $27,000.\n5. **Set aside the earlier levy.** The $48,000 bill was paid on March 1, Year 1, and its period ended June 30, Year 1, so nothing is owed on it.\n\nPolar reports $27,000 as property taxes payable. Exam habit: lay the tax year over the company's year and ask, for each month, whether it has passed and whether it has been paid.",
+      "followups": [
+        "What is Polar's property tax expense for Year 1?",
+        "What if the bill had been due on December 1, Year 1?",
+        "How would prepaid property taxes appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01174.mcq-explain-choices": 1,
+    "MCQ-FAR-01174.mcq-concept": 1,
+    "MCQ-FAR-01174.mcq-steps": 1
+  }
+}

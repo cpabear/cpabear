@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01490",
+  "hash": "f67b0ce7857d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01490.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. At each balance sheet date, the unamortized cost of software to be sold, after the year's amortization, is compared with net realizable value, and any excess is written off.\n\n**$0.** This leaves maintenance and customer support out of net realizable value, giving $300,000 - $30,000 = $270,000, which is above the $240,000 unamortized cost. Net realizable value deducts all estimated future costs of completing and disposing of the product, including maintenance and customer support.\n\n**$30,000.** This is the answer. Year 2 amortization is the greater of $480,000 × ($300,000 ÷ $600,000) = $240,000 and $480,000 ÷ 3 = $160,000, so $240,000 remains. Net realizable value is $300,000 - $30,000 - $60,000 = $210,000, and the write-down is $240,000 - $210,000 = $30,000.\n\n**$110,000.** This records only the straight-line $160,000 of amortization, leaving $320,000, and writes that down to $210,000. Amortization is the greater of the revenue-based and straight-line amounts, so the revenue-based $240,000 applies.\n\n**$270,000.** This compares net realizable value with the $480,000 unamortized cost at the start of the year, before Year 2 amortization. The test applies to the unamortized cost at the balance sheet date, so the year's amortization comes first.\n\nAfter the write-down, $210,000 becomes the new cost basis. It is not written back up if the estimates improve later.",
+      "followups": [
+        "How does this test differ from internal-use software impairment?",
+        "What journal entry records the $30,000 write-down?",
+        "What if Kodiak expected $360,000 of future revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01490.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the impairment test for capitalized software to be sold. The idea: the asset should never be carried at more than the product can still bring in, net of what it will cost to finish, sell, and support.\n\nThe rule: at each balance sheet date, compare the unamortized capitalized cost with the product's net realizable value, which is the estimated future gross revenue minus the estimated future costs of completing and disposing of it, including maintenance and customer support. Any excess of cost over net realizable value is written off. The reduced amount becomes the new cost basis and is not written back up later. Unlike the ASC 360 test for internal-use software, there is no undiscounted cash flow screen and no fair value measure, and the test runs at every balance sheet date, not only when an event suggests trouble.\n\nApplying it to Kodiak: first record Year 2 amortization. The revenue-based amount is $480,000 × 50% = $240,000, above the straight-line $160,000, so $240,000 remains at December 31. Net realizable value is $300,000 - $30,000 - $60,000 = $210,000. Cost exceeds it by $30,000, so Kodiak writes off $30,000 and carries the software at $210,000.\n\nSee [Impairment: The Net Realizable Value Test](/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-the-net-realizable-value-test).",
+      "followups": [
+        "Can the write-down be reversed if revenue estimates rise?",
+        "Where is the write-down loss reported?",
+        "Why are maintenance costs subtracted from future revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01490.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the Year 2 revenue ratio.** $300,000 ÷ ($300,000 + $300,000) = 50%.\n2. **Revenue-based amortization.** $480,000 × 50% = $240,000.\n3. **Straight-line amortization.** $480,000 ÷ 3 = $160,000.\n4. **Record the greater and find the year-end balance.** $480,000 - $240,000 = $240,000.\n5. **Compute net realizable value.** $300,000 - $30,000 - $60,000 = $210,000.\n6. **Compare and write down.** $240,000 - $210,000 = $30,000.\n\nThe loss is $30,000. On the exam, amortize first, then run the net realizable value test on what is left, and subtract every future cost, support included.",
+      "followups": [
+        "What is Year 3 amortization on the $210,000?",
+        "Does the write-down change Year 3's revenue ratio?",
+        "How would fair value matter here, if at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01490.mcq-explain-choices": 1,
+    "MCQ-BAR-01490.mcq-concept": 1,
+    "MCQ-BAR-01490.mcq-steps": 1
+  }
+}

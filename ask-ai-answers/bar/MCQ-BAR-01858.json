@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01858",
+  "hash": "899c8dc3978d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01858.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is within assigned fund balance. Whether or not appropriations lapse, an open purchase order is reported within the fund balance classification that fits the resources that will pay for it, and for ordinary general fund resources that is assigned.\n\n**As expenditures and vouchers payable.** This treats the open order as spending and a debt. An outstanding encumbrance is never an expenditure or a liability in the GAAP statements. Nothing has been received, so nothing is owed. That Grizzly's appropriations do not lapse changes only the budgetary bookkeeping, not this.\n\n**As a separate encumbrances category.** GASB 54 does not allow a separate encumbrances category of fund balance. The reserve account used during the year is a budgetary account, not one of the five classifications. Encumbered amounts are reported within the classification that already applies: restricted, committed, or assigned.\n\n**Within unassigned fund balance.** This leaves the amount where ordinary resources usually sit. Encumbered amounts are not reported as unassigned. Resources set aside for an open order that management approved reflect an intended use, which is what assigned fund balance shows.\n\n**Within assigned fund balance.** This is the answer. The order is payable from resources with no other constraint, and the purchasing department, not the board by formal action, approved the use, so the $75,000 is assigned. Significant encumbrances are also disclosed in the notes.\n\n| Resources that will pay for the order | Where the encumbered amount goes |\n|---|---|\n| Restricted, such as a state grant | Restricted |\n| Committed by the governing body | Committed |\n| Ordinary, with no other constraint | Assigned |",
+      "followups": [
+        "What if appropriations lapsed at year-end instead?",
+        "What if the order were payable from a restricted grant?",
+        "Can open orders appear as expenditures in the budgetary schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01858.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how outstanding encumbrances at year-end are reported, and why the lapse question does not change the GAAP answer.\n\n**The idea.** At year-end some purchase orders are still open. The budget side has to decide what happens to the authority behind them, but the financial statements answer a different question: what does the fund owe, and what are its resources set aside for? An open order is not a debt, but the resources behind it are earmarked.\n\n**The rule.** If appropriations lapse, the government closes its encumbrances at year-end and re-establishes them next year. If they do not lapse, the authority carries into the next year and the encumbrance can stay open until the goods arrive. Either way, the GAAP reporting is the same: an outstanding encumbrance is never an expenditure or a liability, and GASB 54 does not allow a separate encumbrances category of fund balance. Encumbered amounts are reported within restricted, committed, or assigned, whichever already applies to the resources that will pay for them. For ordinary general fund resources, that is usually assigned, because a purchase order reflects an intended use approved by management.\n\n**Applied here.** Grizzly's appropriations do not lapse, so its $75,000 encumbrance simply stays open into Year 3. In the December 31, Year 2, statements, the order is neither an expenditure nor a payable. It will be paid from unconstrained general fund resources and was approved by the purchasing department, so the $75,000 is reported within assigned fund balance.\n\nSee [Outstanding Encumbrances](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#outstanding-encumbrances).",
+      "followups": [
+        "Why is an encumbrance never reported as a liability?",
+        "What if the board had committed the resources by ordinance?",
+        "Are significant encumbrances disclosed in the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01858.mcq-explain-choices": 1,
+    "MCQ-BAR-01858.mcq-concept": 1
+  }
+}

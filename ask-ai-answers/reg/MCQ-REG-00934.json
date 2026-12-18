@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00934",
+  "hash": "29a3a4cb0992",
+  "answers": [
+    {
+      "id": "MCQ-REG-00934.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Ava. A U.S. person must file an FBAR when the foreign accounts in which the person has a financial interest or signature authority have an aggregate value of more than $10,000 at any time during the year. Ava's signature authority over her employer's $40,000 account is enough.\n\n**Ava, who can sign on her employer's account.** This is the answer. Signature authority means she can control the disposition of the money in the account by direct communication with the bank. An employee with signature authority over an employer's foreign account must file even though she owns none of it. Her employer is privately held, so the exceptions for employees of certain banks, regulated financial institutions, and publicly traded companies do not apply.\n\n**Ben, who owns exactly 50%.** A person has a financial interest in a corporation's accounts only by owning more than 50% of its vote or value. Ben's 50% is not more than 50%, and he cannot sign on the account, so it does not count for him. The corporation itself, as a domestic entity, may have to file.\n\n**Cy, with accounts of $6,000 and $4,000.** The threshold is the aggregate of all foreign accounts, and Cy's total is $10,000. The test is whether the total exceeds $10,000, and exactly $10,000 does not.\n\n**Dee, a French citizen.** The FBAR applies to U.S. persons: citizens, residents, and domestic entities. Dee has never lived in the United States, so she is not a U.S. person, whatever her account holds.",
+      "followups": [
+        "Would Ava's employer also have to file an FBAR?",
+        "How long must FBAR records be kept?",
+        "What if Ben owned 51% of the corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00934.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which connections to a foreign account bring a U.S. person into the FBAR rules.\n\nThe idea: the FBAR reaches more than the accounts a person owns outright. Anyone who controls an account, or owns most of an entity that holds one, is treated as connected to it, because either way the person can reach the money.\n\nThe rule: a U.S. person (a citizen, resident, or domestic entity) must file an FBAR if the aggregate value of the foreign financial accounts in which the person has a financial interest or signature authority exceeds $10,000 at any time during the calendar year.\n\n- **Financial interest** includes being the owner of record or holding legal title, having an agent or nominee hold the account, and owning more than 50% of the vote or value of a corporation, or more than 50% of the profits or capital of a partnership, that holds the account.\n- **Signature authority** means the ability to control the disposition of the account's assets by direct communication with the institution, alone or together with someone else.\n\nApplied here: Ava has signature authority over a $40,000 account, so she must file even though she owns none of it. Ben owns exactly 50%, which is not more than 50%. Cy's accounts total exactly $10,000, which does not exceed the threshold. Dee is not a U.S. person.\n\nThe chapter's section on [Financial Interest and Signature Authority](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#financial-interest-and-signature-authority) works an example with a company controller.",
+      "followups": [
+        "Does a partnership interest create a financial interest?",
+        "Must an account holding only virtual currency be reported?",
+        "What records must an FBAR filer keep?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00934.mcq-explain-choices": 1,
+    "MCQ-REG-00934.mcq-concept": 1
+  }
+}

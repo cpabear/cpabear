@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01139",
+  "hash": "53d04d39a543",
+  "answers": [
+    {
+      "id": "MCQ-REG-01139.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,200. For 2025 through 2028, each taxpayer 65 or older gets a $6,000 senior deduction, and on a joint return each $6,000 is reduced by 6% of MAGI over $150,000.\n\n**$0.** This uses the $75,000 threshold for other filers: 6% × ($190,000 - $75,000) = $6,900, which more than wipes out each $6,000. On a joint return the reduction starts at $150,000 of MAGI.\n\n**$3,600.** This gives only one spouse the deduction. Both Walt and June are 65 or older, both SSNs are on the return, and they file jointly, so each spouse gets one.\n\n**$7,200.** This is the answer. The reduction is 6% × ($190,000 - $150,000) = $2,400. Each spouse has $6,000 - $2,400 = $3,600, and two spouses give $7,200.\n\n**$9,600.** This combines the two deductions into $12,000 and subtracts the $2,400 reduction once. The reduction applies to each $6,000 separately. That is why a joint deduction disappears at $250,000 of MAGI, where 6% × $100,000 = $6,000, rather than at a much higher income.\n\nThe $36,000 of Social Security benefits does not enter the computation: MAGI is given, and the senior deduction does not change how the benefits are taxed. The deduction is allowed on top of the standard deduction and the additional standard deduction for age.",
+      "followups": [
+        "What if only Walt were 65 or older?",
+        "Could they claim it if they filed separately?",
+        "Does the senior deduction reduce their AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01139.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the senior deduction for 2025 through 2028. The idea: older taxpayers with moderate incomes get an extra deduction on top of the standard deduction, and it fades out as income rises.\n\nThe rules:\n\n- Each taxpayer who is **65 or older by year-end** may deduct an extra **$6,000**, in addition to the additional standard deduction for age. On a joint return, each qualifying spouse gets one.\n- Each $6,000 is reduced by **6%** of MAGI over $75,000 ($150,000 on a joint return), so it disappears at $175,000 of MAGI for a single filer and $250,000 on a joint return.\n- The qualifying person's SSN must be on the return, and married taxpayers must file jointly.\n- It is subtracted from AGI whether or not the taxpayer itemizes, and it does not change how Social Security benefits are taxed.\n\nApplied to Walt and June: both are over 65 and both SSNs are on their joint return, so each has a $6,000 deduction. Their MAGI is $40,000 over $150,000, so each $6,000 is reduced by 6% × $40,000 = $2,400, leaving $3,600 each and $7,200 in total.\n\nSee [Senior Deduction (2025-2028)](/reg/taxation-of-individuals/adjustments-and-deductions#senior-deduction-2025-2028).",
+      "followups": [
+        "At what MAGI would their deduction reach zero?",
+        "Does the deduction still help if they itemize?",
+        "How is the additional standard deduction for age different?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01139.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the qualifying spouses.** Walt (68) and June (66) are both 65 or older, file jointly, and have SSNs on the return: two deductions.\n2. **Find the excess MAGI.** $190,000 - $150,000 = $40,000.\n3. **Compute the reduction.** 6% × $40,000 = $2,400.\n4. **Reduce each $6,000.** $6,000 - $2,400 = $3,600 per spouse.\n5. **Add them.** $3,600 × 2 = $7,200.\n\nTheir senior deductions total $7,200. On the exam, apply the reduction to each spouse's $6,000, not to the combined amount.",
+      "followups": [
+        "What if their MAGI were $260,000?",
+        "What would a single 70-year-old with this MAGI get?",
+        "Is MAGI here the same as AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01139.mcq-explain-choices": 1,
+    "MCQ-REG-01139.mcq-concept": 1,
+    "MCQ-REG-01139.mcq-steps": 1
+  }
+}

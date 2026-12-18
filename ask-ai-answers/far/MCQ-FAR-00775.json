@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00775",
+  "hash": "755e6f8b01fd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00775.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $85,000. A gift for buying a long-lived asset is released when the asset is placed in service, not when it is bought, and a program gift is released as it is spent.\n\n**$15,000.** This releases the machine gift when the machine is bought on December 15, Year 1, leaving only the $15,000 of the tutoring gift. The restriction expires when the machine is placed in service, January 10, Year 2, so all $70,000 is still restricted at December 31, Year 1.\n\n**$85,000.** This is the answer. The $70,000 machine gift is still restricted because the machine was not yet in service, and $25,000 - $10,000 = $15,000 of the tutoring gift is unspent. The computer gift was released in June, Year 1, when the computers went into service. $70,000 + $15,000 = $85,000.\n\n**$95,000.** This keeps the $10,000 spent on tutoring in the restricted class: $70,000 + $25,000. Spending a gift for its purpose releases that amount.\n\n**$125,000.** This keeps the computer gift restricted: $85,000 + $40,000. A gift for buying a long-lived asset is released when the asset is placed in service, unless the donor says how long it must be used, and none of these donors did.\n\nThe computers cost $46,000, more than the $40,000 gift. The release is limited to the $40,000 the donor restricted, which is all of it, and the other $6,000 came from unrestricted resources.",
+      "followups": [
+        "Why does buying the machine not release the gift?",
+        "How much was released from restrictions in Year 1?",
+        "What if a donor required the computers be used three years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00775.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when purpose restrictions expire, and in particular the date that matters for a gift to buy a long-lived asset.\n\nIn plain English, a donor who gives money \"to buy a machine\" wants the machine working for the NFP. The wish is fulfilled when the machine goes into use, not when the order is placed. Program gifts are simpler: each dollar spent on the program fulfills that much of the wish.\n\nThe rules:\n\n- A purpose restriction expires when the NFP spends the money for the purpose.\n- For a gift restricted to buying a long-lived asset, that happens when the asset is **placed in service**, unless the donor says how long it must be used.\n- The release never exceeds the restricted gift.\n\n| Gift | Status at December 31, Year 1 | Restricted |\n|---|---|---:|\n| Machine, $70,000 | Bought, but placed in service January 10, Year 2 | $70,000 |\n| Tutoring, $25,000 | $10,000 spent and released | 15,000 |\n| Computers, $40,000 | Placed in service in June, Year 1; released in full | 0 |\n| Net assets with donor restrictions | | $85,000 |\n\nThe computer release follows Grizzly's X-ray unit: the release is the restricted gift, not the larger cost. See [Release for the X-Ray Unit](/far/specialized-reporting/nfp-statement-of-financial-position#7-release-for-the-x-ray-unit).",
+      "followups": [
+        "What entry releases the machine gift in Year 2?",
+        "Is depreciation on the computers a restricted expense?",
+        "Where do releases appear in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00775.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Machine gift, $70,000.** Bruin bought the machine on December 15, Year 1, but placed it in service on January 10, Year 2. The restriction expires at placement in service, so all $70,000 is still restricted at year-end.\n2. **Tutoring gift, $25,000.** It is released as spent: $25,000 - $10,000 = $15,000 still restricted.\n3. **Computer gift, $40,000.** The computers went into service in June, Year 1, so the gift is released. The release is limited to the $40,000 gift even though the computers cost $46,000: $0 still restricted.\n4. **Check the donors' terms.** None said how long an asset must be used, so the placed-in-service rule applies to both equipment gifts.\n5. **Add what remains.** $70,000 + $15,000 = $85,000.\n\nNet assets with donor restrictions at December 31, Year 1, are $85,000.\n\nOn the exam, a question that gives both a purchase date and an in-service date is testing which one releases the restriction. It is the in-service date.",
+      "followups": [
+        "What if the machine went into service December 20?",
+        "What if all of the tutoring gift had been spent?",
+        "What entry releases the computer gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00775.mcq-explain-choices": 1,
+    "MCQ-FAR-00775.mcq-concept": 1,
+    "MCQ-FAR-00775.mcq-steps": 1
+  }
+}

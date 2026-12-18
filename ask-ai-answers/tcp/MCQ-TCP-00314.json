@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00314",
+  "hash": "d09ecb68daa7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00314.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $468,500. Bear Co.'s basis rises by Cub Supply's $150,000 of taxable income and $10,000 of tax-exempt income, and falls by the $31,500 of tax allocated to it and the $60,000 dividend: $400,000 + $160,000 - $91,500 = $468,500.\n\n**$468,500.** This is the answer. Every investment adjustment the year calls for is made, and the deferred land gain is left out because it has not been taken into account yet.\n\n**$488,500.** This adds the $20,000 deferred gain on the land Cub Supply sold to Bear Co.: $468,500 + $20,000. A deferred intercompany gain changes basis only in the year it is taken into account, when Bear Co. sells the land outside the group or the gain is accelerated. Until then it is not in CTI, so it does not raise basis.\n\n**$500,000.** This does not subtract the $31,500 of federal income tax allocated to Cub Supply: $468,500 + $31,500. Federal income tax is a noncapital, nondeductible expense, and those reduce basis just as they reduce the cash the subsidiary has left.\n\n**$528,500.** This does not subtract the $60,000 dividend: $468,500 + $60,000. Bear Co. excludes the dividend from income, and the price of that exclusion is a reduction in its basis in the Cub Supply stock.\n\nThe tax-exempt interest is easy to drop because it never appears in CTI, but it is a real gain in Cub Supply's value. If it did not increase basis, a later sale of the stock would tax it after all.",
+      "followups": [
+        "When will the $20,000 land gain increase basis?",
+        "Why does allocated tax reduce basis?",
+        "What if Cub Supply had a taxable loss instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00314.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **investment adjustment** rules for a parent's basis in a subsidiary's stock.\n\nIn plain English, the subsidiary's income is taxed on the group's return as it is earned. If the parent's basis did not rise with that income, selling the stock later would tax the same earnings a second time. Likewise, cash paid out and taxes paid shrink what the stock is worth, so basis falls for them. The aim is for basis to track the subsidiary's after-tax, undistributed results.\n\nThe rules from the chapter:\n\n| Increases basis | Decreases basis |\n|---|---|\n| The subsidiary's taxable income included in CTI | Its taxable loss, to the extent the group uses it |\n| Its tax-exempt income | Its noncapital, nondeductible expenses, including allocated federal income tax |\n| | Distributions it pays to the parent |\n\nA deferred intercompany gain changes basis only when it is taken into account.\n\nApplied to Cub Supply:\n\n| Bear Co.'s basis | Amount |\n|---|---:|\n| Start of 2026 | $400,000 |\n| Taxable income | 150,000 |\n| Tax-exempt interest | 10,000 |\n| Allocated federal income tax | (31,500) |\n| Dividend to Bear Co. | (60,000) |\n| End of 2026 | $468,500 |\n\nThe $20,000 land gain stays out until the year it is taken into account. See [Basis in Subsidiary Stock](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
+      "followups": [
+        "What is an excess loss account?",
+        "How do adjustments work for a lower-tier subsidiary?",
+        "Does a capital loss Cub Supply cannot use reduce basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00314.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $400,000.\n2. **Add taxable income in CTI.** $150,000.\n3. **Add tax-exempt income.** The $10,000 of municipal bond interest.\n4. **Subtract allocated federal income tax.** $31,500.\n5. **Subtract distributions to Bear Co.** The $60,000 dividend.\n6. **Leave out the deferred gain.** The $20,000 is not yet taken into account, so it does not adjust basis this year.\n7. **Compute.** $400,000 + $150,000 + $10,000 - $31,500 - $60,000 = $468,500.\n\nAnswer: $468,500.\n\nSet up the roll-forward with two columns, increases and decreases, and place each fact before you add. Each wrong choice here comes from dropping one line or adding one that does not belong.",
+      "followups": [
+        "What if Cub Supply paid a $500,000 dividend?",
+        "What if Bear Co. sold the land outside in 2026?",
+        "What gain if Bear Co. then sold the stock for $500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00314.mcq-explain-choices": 1,
+    "MCQ-TCP-00314.mcq-concept": 1,
+    "MCQ-TCP-00314.mcq-steps": 1
+  }
+}

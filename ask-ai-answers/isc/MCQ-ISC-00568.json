@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00568",
+  "hash": "ac0c4095410f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00568.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no, because the backup copy of each key can still decrypt the data. Crypto-shredding works only when every copy of the key is destroyed, and Bear's deletions never reach the backup module.\n\n**No, because the backup copy of each key can still decrypt the data.** This is the answer. Bear deleted each former client's key from its key management system, but the system had already copied every key to a backup hardware security module, and the deletion was not passed on. As long as a copy of the key survives, the encrypted data in the database, its replicas, and its backups can still be read.\n\n**No, because crypto-shredding works only on media that Bear owns.** This reverses the method's strength. Crypto-shredding destroys keys, not media, which is why it is often the only practical method in the cloud, where the customer cannot reach the provider's drives. The \"No\" is right, but the reason is wrong.\n\n**Yes, because the key in the key management system has been deleted.** Deleting one copy of a key is not enough. Key management calls for backing up keys, and destroying a key means destroying every copy, backups included.\n\n**Yes, because the data was encrypted from the start with a separate key.** Encryption from the start and a separate key for each client are what make crypto-shredding possible, and Bear has both. But they do not complete it. The keys must also be destroyed, in every location.\n\nBear should extend its deletion procedure to the backup module and document the destruction of every copy.",
+      "followups": [
+        "Why are keys backed up in the first place?",
+        "What does a separate key for each client make possible?",
+        "How should Bear document the destruction of the keys?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00568.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests crypto-shredding and how it interacts with another key management practice, backing up keys.\n\n**Crypto-shredding** makes data unrecoverable by destroying the encryption keys for data that was always stored encrypted. Without the key, every encrypted copy of the data is unreadable wherever it sits, including replicas and backups the customer cannot touch. That is why it is often the only practical method in the cloud. It works only if the data was encrypted from the start and the keys were kept apart from it.\n\n**Key management** says keys are backed up securely and separately, because data encrypted under a lost key cannot be recovered. It also says keys are destroyed when no longer needed, along with every backup copy.\n\nPut the two together and the rule is plain: a crypto-shred is complete only when the last copy of the key is gone.\n\n| Step | Bear |\n|---|---|\n| Data encrypted from the start | Yes |\n| Separate key for each client | Yes |\n| Key deleted from the key management system | Yes |\n| Backup copy in the recovery site's module destroyed | No |\n\nBear did everything except the last step. The backup module still holds each former client's key, so the data can still be decrypted, and the answer is no. Bear should extend its deletion procedure to the backup module and document the destruction of every copy. See [Key Management](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#key-management).",
+      "followups": [
+        "Why is crypto-shredding often the only option in the cloud?",
+        "Which NIST sanitization level does crypto-shredding reach?",
+        "What else does key management require besides backups?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00568.mcq-explain-choices": 1,
+    "MCQ-ISC-00568.mcq-concept": 1,
+    "MCQ-ISC-00568.mcq-remember": 1
+  }
+}

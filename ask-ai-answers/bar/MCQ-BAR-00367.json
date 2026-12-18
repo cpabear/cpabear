@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00367",
+  "hash": "69016a75e922",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00367.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $51,200. Sales per day are $21,900,000 ÷ 365 = $60,000, and cost of goods sold per day is $14,600,000 ÷ 365 = $40,000. Faster collection frees 6 × $60,000 = $360,000, holding less inventory frees 12 × $40,000 = $480,000, and paying 5 days sooner uses 5 × $40,000 = $200,000. The net $640,000 freed saves $640,000 × 8% = $51,200 of interest a year.\n\n**$41,600.** This converts the net 13-day cut in the cycle (6 + 12 - 5) at cost of goods sold per day: 13 × $40,000 = $520,000, and $520,000 × 8% = $41,600. The 6 days of faster collection are days of sales, worth $60,000 each.\n\n**$51,200.** This is the answer, converting each lever at its own daily rate and subtracting the one that moves the wrong way.\n\n**$62,400.** This converts the net 13 days at sales per day: 13 × $60,000 = $780,000, and $780,000 × 8% = $62,400. Inventory and payables are carried at cost, so their days are worth $40,000 each.\n\n**$83,200.** This treats paying suppliers sooner as freeing cash: ($360,000 + $480,000 + $200,000) × 8% = $1,040,000 × 8% = $83,200. Paying 5 days sooner shrinks payables by $200,000, so Kodiak finances that much more itself, and it subtracts from the cash freed.\n\nKodiak borrows on its bank line, so the cash freed is worth the 8% interest it saves.",
+      "followups": [
+        "What if the supplier kept its current terms?",
+        "Why is freed cash worth the borrowing rate here?",
+        "By how many days does Kodiak's cycle shorten?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00367.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to turn changes in the cash conversion cycle into dollars, and then into interest.\n\nThe idea: each days figure ties up a balance. Collecting faster shrinks receivables and holding less inventory shrinks inventory, so both put cash back in Kodiak's hands. Paying suppliers sooner does the opposite: payables shrink, so Kodiak finances more of its inventory itself.\n\nThe rule has two parts. First, convert each lever at its own daily amount: a day of DSO at sales per day, because receivables are carried at selling price, and a day of DIO or DPO at cost of goods sold per day, because inventory and payables are carried at cost. Second, value the net cash at what it would earn or save, here the 8% Kodiak pays on its bank line.\n\n| Lever | Days | Value of one day | Cash freed (used) |\n|---|---:|---:|---:|\n| Collect faster (DSO) | 6 | $60,000 | $360,000 |\n| Hold less inventory (DIO) | 12 | 40,000 | 480,000 |\n| Pay suppliers sooner (DPO) | (5) | 40,000 | (200,000) |\n| Total | 13 | | $640,000 |\n\nInterest saved: $640,000 × 8% = $51,200 a year.\n\nThe cycle shortens by a net 13 days, but converting those 13 days at either daily amount gives the wrong dollars, because the days are not all worth the same. Lever by lever, with the wrong-way lever subtracted, gives $51,200. See [What Each Day Is Worth](/bar/business-analysis-prospective/working-capital-management#what-each-day-is-worth).",
+      "followups": [
+        "How would this change if Kodiak had no borrowing to repay?",
+        "What does each lever usually cost to pull?",
+        "Why are inventory days worth less than receivable days?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00367.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the two daily amounts.** Sales per day: $21,900,000 ÷ 365 = $60,000. Cost of goods sold per day: $14,600,000 ÷ 365 = $40,000.\n2. **Collect faster.** 6 days × $60,000 = $360,000 freed.\n3. **Hold less inventory.** 12 days × $40,000 = $480,000 freed.\n4. **Pay suppliers sooner.** 5 days × $40,000 = $200,000 used, because payables shrink.\n5. **Net the cash.** $360,000 + $480,000 - $200,000 = $640,000.\n6. **Turn the cash into interest saved.** Kodiak would pay down its bank line: $640,000 × 8% = $51,200 a year.\n\nThe answer is $51,200.\n\nOn the exam, give each lever a sign before converting it: shorter DSO or DIO and longer DPO free cash, and the reverse uses it.",
+      "followups": [
+        "What if Kodiak earned only 4% on freed cash?",
+        "What if the supplier required payment 10 days sooner?",
+        "How much does the faster collection alone save in interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00367.mcq-explain-choices": 1,
+    "MCQ-BAR-00367.mcq-concept": 1,
+    "MCQ-BAR-00367.mcq-steps": 1
+  }
+}

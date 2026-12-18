@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01878",
+  "hash": "a8b5959f1aa9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01878.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,000. The auditor reports known questioned costs whenever known or likely questioned costs exceed $25,000 for a type of compliance requirement in a major program, and only eligibility passes that test.\n\n**$0.** This compares the known questioned costs, $8,000 and $14,000, with $25,000 and finds neither above it. The test looks at known or likely questioned costs, and eligibility's likely questioned costs of $32,000 exceed $25,000.\n\n**$14,000.** This is the answer. Eligibility's likely questioned costs of $32,000 exceed $25,000, so its $14,000 of known questioned costs is reported. Allowable costs' likely questioned costs of $21,000 do not exceed $25,000.\n\n**$22,000.** This adds the known questioned costs of both requirements, $8,000 + $14,000, because their likely questioned costs together are $21,000 + $32,000 = $53,000. The $25,000 test is applied to each type of compliance requirement separately, not to the program as a whole.\n\n**$32,000.** This reports eligibility's likely questioned costs. Likely questioned costs, the auditor's best estimate of the total, decide whether the test is met, but what the auditor reports is the known questioned costs, those it specifically identified.\n\n| Requirement | Known | Likely | Over $25,000? | Reported |\n|---|---|---|---|---|\n| Allowable costs | $8,000 | $21,000 | No | $0 |\n| Eligibility | $14,000 | $32,000 | Yes | $14,000 |\n\nBecause the noncompliance is not material, there is no significant deficiency or material weakness, and there is no sign of fraud, nothing else in these results requires a federal award finding. The program's $3,000,000 of expenditures does not enter the test.",
+      "followups": [
+        "What else must a federal award finding include?",
+        "What if allowable costs' likely questioned costs were $26,000?",
+        "Would material noncompliance under $25,000 still need a finding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01878.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when questioned costs must be reported in the federal award findings.\n\nThe idea: questioned costs are costs the auditor questions because they violate a requirement, lack adequate documentation, or appear unreasonable. Not every small amount needs a finding, so the Uniform Guidance sets a reporting floor, and it measures that floor with the auditor's best estimate, not just what the sample happened to catch.\n\nThe rule: the federal award findings must include significant deficiencies and material weaknesses in internal control over major programs, material noncompliance, known or likely fraud, and known questioned costs whenever known or likely questioned costs exceed $25,000 for a type of compliance requirement in a major program. Known questioned costs are those the auditor specifically identified; likely questioned costs are its best estimate of the total, including the known costs. The test is applied to each type of compliance requirement separately.\n\nApplied to Kodiak Partners: allowable costs has likely questioned costs of $21,000, below $25,000. Eligibility has likely questioned costs of $32,000, above $25,000, so the auditor reports its $14,000 of known questioned costs in a finding, with the criteria, condition, cause, effect, and a recommendation. The two requirements are not combined, and the noncompliance is not material, so the allowable costs results need not be reported as a finding.\n\nSee [Schedule of Findings and Questioned Costs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#schedule-of-findings-and-questioned-costs).",
+      "followups": [
+        "What are the three parts of the schedule of findings?",
+        "What makes a cost a questioned cost?",
+        "Who prepares the corrective action plan for this finding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01878.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **State the test.** Report known questioned costs when known or likely questioned costs exceed $25,000 for a type of compliance requirement in a major program.\n2. **Test allowable costs.** Known $8,000; likely $21,000. Neither exceeds $25,000, so nothing is reported.\n3. **Test eligibility.** Likely $32,000 exceeds $25,000, so report the known questioned costs, $14,000.\n4. **Do not combine requirements.** The combined likely amount, $21,000 + $32,000 = $53,000, is irrelevant; each type is tested alone.\n5. **Check other reasons for a finding.** The noncompliance is not material, there is no significant deficiency or material weakness, and there is no fraud, so nothing else is added.\n\nThe auditor reports $14,000. On the exam, run the $25,000 test one compliance requirement at a time, using likely questioned costs, then report the known amount.",
+      "followups": [
+        "What if eligibility's likely questioned costs were exactly $25,000?",
+        "Would a $20,000 fraud need to be reported?",
+        "Does the program's size change the $25,000 test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01878.mcq-explain-choices": 1,
+    "MCQ-AUD-01878.mcq-concept": 1,
+    "MCQ-AUD-01878.mcq-steps": 1
+  }
+}

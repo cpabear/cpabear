@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01076",
+  "hash": "304edbb655c0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01076.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the lawsuit with a probable loss whose amount cannot be reasonably estimated. Accrual needs two things, a probable loss and a reasonable estimate. When one is missing but a loss is at least reasonably possible, the contingency is disclosed only.\n\n**Probable loss that cannot be estimated.** This is the answer. The loss is probable, but without a reasonable estimate there is nothing to accrue. Panda discloses the nature of the claim and states that an estimate cannot be made.\n\n**Probable loss estimated at $90,000.** Both conditions are met, so Panda accrues $90,000 and also discloses the nature of the claim. It is accrued and disclosed, not disclosed only.\n\n**Probable loss between $50,000 and $80,000.** A range is a reasonable estimate, not a lack of one. Panda accrues the best estimate within the range, or the $50,000 minimum if no amount is better than any other, and discloses the possible additional loss up to $80,000. The mistake here is treating a range as an amount that cannot be estimated.\n\n**Remote chance of loss on a $300,000 claim.** A remote loss contingency generally needs neither accrual nor disclosure, however large the claim. Guarantees are the exception, and this is a lawsuit.\n\n| Lawsuit | Accrue? | Disclose? |\n|---|---|---|\n| Probable, not estimable | No | Yes |\n| Probable, $90,000 | Yes | Yes |\n| Probable, $50,000 to $80,000 | Yes, best estimate or minimum | Yes |\n| Remote | No | No |",
+      "followups": [
+        "What would Panda accrue if $65,000 were the best estimate?",
+        "What if the first lawsuit's loss were only reasonably possible?",
+        "How are gain contingencies from lawsuits treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01076.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two conditions for accruing a loss contingency and what happens when only one is met. The idea: the balance sheet records a liability only when the company is likely to lose and can say roughly how much. When it cannot put a number on a likely loss, readers still need to know the claim exists.\n\nThe rule, under ASC 450: a loss contingency is accrued when it is probable and reasonably estimable, and it is disclosed as well. A loss that is not accrued, because it is only reasonably possible or because it cannot be estimated, is disclosed if a loss is at least reasonably possible, with an estimate of the possible loss or range, or a statement that no estimate can be made. A remote loss generally needs no disclosure, except for guarantees. A range is a reasonable estimate: the best estimate in it is accrued, or the minimum when no amount is better.\n\nApplied to Panda: the first lawsuit is probable but not estimable, so it is disclosed only. The $90,000 loss and the $50,000 to $80,000 range are both accrued and disclosed. The remote claim is neither accrued nor disclosed.\n\nSee [Contingencies](/far/financial-statement-presentation/notes-to-financial-statements#contingencies).",
+      "followups": [
+        "Must Panda disclose a remote guarantee of another company's debt?",
+        "How would Panda word the disclosure for the first lawsuit?",
+        "Does a probable gain on a countersuit get accrued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01076.mcq-explain-choices": 1,
+    "MCQ-FAR-01076.mcq-concept": 1,
+    "MCQ-FAR-01076.mcq-remember": 1
+  }
+}

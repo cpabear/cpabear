@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00881",
+  "hash": "7512c984108b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00881.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a deduction from total stockholders' equity.\" Treasury stock is the company's own stock, reacquired and not retired. It is a contra-equity account with a normal debit balance, and it reduces total equity.\n\n**As a current asset, because Bear will reissue the shares.** A company cannot hold a claim on itself. Buying back its shares returns capital to the owners who sold them. Bear's plan to reissue the shares to employees does not change that: treasury stock is never an asset, whatever the company intends to do with it.\n\n**As an expense of Year 2, the year Bear paid the cash.** Treasury stock does have a debit balance, like an expense, but buying back shares is a transaction with owners. Transactions with owners change equity directly and never pass through the income statement.\n\n**As a long-term investment in equity securities.** Equity investments are holdings in other entities. Bear's own shares are a claim on Bear itself, so reacquiring them reduces Bear's equity rather than adding an investment.\n\n**As a deduction from total stockholders' equity.** This is the answer. Bear records the purchase at cost:\n\n```journal\nDr. Treasury Stock[ce] 30,000\nCr. Cash[a] 30,000\n```\n\nOn the balance sheet, the $30,000 is subtracted in the equity section, much as owner's withdrawals reduce a proprietor's equity.",
+      "followups": [
+        "Is treasury stock closed at year-end like dividends?",
+        "How do owner's withdrawals compare with treasury stock?",
+        "Why isn't the buyback reported on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00881.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests contra-equity accounts, using treasury stock.\n\nEquity is the owners' residual claim on the company's assets. When Bear pays $30,000 to buy back 1,000 of its own shares, it hands cash back to the owners who sold, and the owners' claim on Bear shrinks. Nothing new comes into Bear: shares of Bear are not a resource Bear can use, because a company cannot hold a claim on itself. So the $30,000 is not an asset, even though Bear plans to reissue the shares.\n\nThe account that records this is **Treasury Stock**, a contra-equity account. Like every contra account, it carries the opposite balance of the accounts it reduces: equity accounts have credit balances, so treasury stock has a debit balance. In a sole proprietorship or partnership, **Owner's Withdrawals** play a similar role.\n\n| Account | Type | Normal balance | Where it appears |\n|---|---|---|---|\n| Common stock, APIC, retained earnings | Equity | Credit | Equity section |\n| Treasury stock | Contra-equity | Debit | Equity section, as a deduction |\n\nThe debit balance is the source of the traps. It makes treasury stock look like an asset or an expense, but buying back shares is a transaction with owners, which changes equity directly and never touches the income statement. So Bear reports the $30,000 as a deduction from total stockholders' equity. See [Contra-Equity](/far/accounting-basics/types-of-accounts#contra-equity).",
+      "followups": [
+        "How does treasury stock change total equity?",
+        "How do contra-assets differ from contra-equity accounts?",
+        "How does buying treasury stock fit the accounting equation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00881.mcq-explain-choices": 1,
+    "MCQ-FAR-00881.mcq-concept": 1,
+    "MCQ-FAR-00881.mcq-remember": 1
+  }
+}

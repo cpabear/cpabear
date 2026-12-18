@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01126",
+  "hash": "016be4b8ed3d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01126.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,300,000. A governmental fund reports short-term borrowings and long-term debt that has matured. The tax anticipation notes and the road project's bond anticipation notes are fund liabilities; the library's notes and the bonds are general long-term liabilities.\n\n**$500,000.** This counts only the tax anticipation notes and treats all of the bond anticipation notes as long-term. Only notes that meet the refinancing test become general long-term liabilities. The city has taken no steps to refinance the $800,000 of road project notes, so they are short-term borrowings, reported in the fund.\n\n**$1,300,000.** This is the answer: $500,000 of tax anticipation notes plus $800,000 of road project notes.\n\n**$1,700,000.** This adds the $400,000 of bond principal due June 1, Year 3: $1,300,000 + $400,000. Coming due within a year is not the same as having matured. At December 31, Year 2, that principal is not yet due and payable, so it remains a general long-term liability, and the debt service fund will record it as an expenditure when it falls due in June. Government-wide, it is part of the amount due within one year.\n\n**$3,300,000.** This treats every note as a fund liability because all of them are short-term: $500,000 + $800,000 + $2,000,000. The library notes meet both conditions of the refinancing test: all legal steps to refinance them with long-term bonds have been taken, and the city has demonstrated its ability to complete the refinancing. That makes them general long-term liabilities, reported only in the government-wide statements.",
+      "followups": [
+        "Where does the $400,000 bond principal appear government-wide?",
+        "Why are tax anticipation notes never general long-term liabilities?",
+        "What entry records the June principal payment in the debt service fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01126.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where short-term notes and maturing debt go when a government keeps two sets of statements.\n\nA governmental fund measures current financial resources, so its balance sheet holds the obligations it will pay from those resources: short-term borrowings and long-term debt that has matured, meaning it has become due and payable. Everything else is a general long-term liability, reported only in the government-wide statements.\n\nTwo kinds of notes, and one piece of the bonds, test the line:\n\n| Obligation | Fund liability? | Why |\n|---|---|---|\n| Tax anticipation notes | Yes | Borrowing against taxes about to be collected |\n| Bond anticipation notes, no refinancing steps taken | Yes | A short-term borrowing like any other |\n| Bond anticipation notes, all legal steps taken and the ability to refinance demonstrated | No | A general long-term liability |\n| Bond principal due next year | No | Not yet due and payable at year-end |\n\nFor Bear City, the fund liabilities are the tax anticipation notes and the road project notes: $500,000 + $800,000 = $1,300,000. The $2,000,000 of library notes stays out of the funds because it meets the refinancing test, and the $6,000,000 of bonds stays out because none of it has matured, including the $400,000 due June 1, Year 3. That installment becomes a fund expenditure only when it falls due. See [Types of Long-Term Liabilities](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#types-of-long-term-liabilities).",
+      "followups": [
+        "What if the city had taken only some of the legal steps?",
+        "How are the library notes reported government-wide?",
+        "Does a matured bond installment become an expenditure too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01126.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Tax anticipation notes.** These are always fund liabilities: $500,000.\n2. **Road project bond anticipation notes.** No steps have been taken to refinance them, so they are short-term borrowings reported in the fund: $800,000.\n3. **Library bond anticipation notes.** All legal steps to refinance have been taken and the ability to complete the refinancing has been demonstrated, so they are general long-term liabilities: $0 in the fund.\n4. **General obligation bonds.** None of the principal has matured at December 31, Year 2. The $400,000 due June 1, Year 3, is still a general long-term liability: $0 in the fund.\n5. **Add the fund liabilities.** $500,000 + $800,000 = $1,300,000.\n\nThe answer is $1,300,000.\n\nOn the exam, check bond anticipation notes for both conditions: the legal steps taken and the ability to refinance demonstrated. If either is missing, the notes stay in the fund.",
+      "followups": [
+        "How much of these obligations is reported government-wide?",
+        "What makes a long-term liability \"matured\"?",
+        "Would the library notes count toward total indebtedness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01126.mcq-explain-choices": 1,
+    "MCQ-BAR-01126.mcq-concept": 1,
+    "MCQ-BAR-01126.mcq-steps": 1
+  }
+}

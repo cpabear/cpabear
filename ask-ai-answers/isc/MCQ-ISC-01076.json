@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01076",
+  "hash": "31ad87be0040",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01076.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is A manager signed a list unchanged that named two staff who transferred out in May. In a walkthrough of access reviews, the thing to look for is whether managers actually review and act on their lists, not just sign them.\n\n**IT generated each list from the purchasing system.** Drawing the list straight from the system gives each manager a complete picture of who has access. That is how the review should start, so there is no difference from policy.\n\n**Every manager signed within the 30 days.** The policy allows 30 days after quarter-end, and every manager met that deadline. Timing matches the policy.\n\n**The warehouse manager removed two users, and IT disabled them the next day.** A manager removing people who no longer need access, and IT carrying out the removals promptly, is the procedure working as designed.\n\n**A manager signed a list unchanged that named two transferred staff.** The policy requires managers to remove anyone who no longer needs access. Two people who had moved to other departments in May were still on the list at the third-quarter review, and the manager signed without removing them. The signature is there, but the review it is supposed to evidence did not happen. The CPA documents this difference.\n\nThe CPA would then ask why. If the manager did not understand that the review means checking each name, the fix is training; if the procedure itself makes a real review impractical, it may need redesign. Each cause leads to a different recommendation.",
+      "followups": [
+        "Which CC6 criterion covers a transferred employee's leftover access?",
+        "Does one walkthrough show the review operated all year?",
+        "How does the CPA find out why the manager just signed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01076.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a walkthrough of an IT security procedure looks for.\n\nThe idea: a walkthrough follows a procedure from start to finish to see how the entity actually performs it, then compares that with what the documented policy requires. The steps are to select the procedure, read the documentation, observe or trace an instance, ask the people who perform it, compare practice with the requirement, and document any differences.\n\nFor each area, the chapter says what to look for. For access reviews, it is managers actually reviewing and acting on the lists, not just signing them. A signature is the evidence that a review happened, so a signature without a review is exactly the gap a walkthrough can expose.\n\nApplied to Kodiak: the policy requires each manager to review the list, remove anyone who no longer needs access, and sign within 30 days. Lists drawn from the system, sign-offs on time, and removals that IT processes the next day all match the policy. A list signed with no changes while it still named two people who had transferred out of the department in May does not: the manager signed, but did not remove access that was no longer needed.\n\nA difference can mean that people are not following the procedure, that the policy is out of date, or that training is inadequate, so the CPA asks why it exists.\n\nSee [Walkthroughs of IT Security Procedures](/isc/security/security-testing#walkthroughs-of-it-security-procedures).",
+      "followups": [
+        "Can a walkthrough reveal a design problem in the review?",
+        "What should a walkthrough of incident response look for?",
+        "What more is needed to test operating effectiveness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01076.mcq-explain-choices": 1,
+    "MCQ-ISC-01076.mcq-concept": 1
+  }
+}

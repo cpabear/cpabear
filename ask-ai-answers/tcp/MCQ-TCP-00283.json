@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00283",
+  "hash": "770968d9e553",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00283.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $860,000. Buying all of Salmon Logistics' stock is both an ownership change under §382 and a SRLY event, and because Salmon Logistics joined the group at the same time as the ownership change, the overlap rule applies only §382. The §382 limitation is $4,000,000 × 3.5% = $140,000, under the group's 80% limit of $800,000, so the group deducts $140,000: $1,000,000 - $140,000 = $860,000.\n\n**$860,000.** This is the answer, with only the §382 limitation and the group's 80% limit in play.\n\n**$888,000.** This takes 80% of the §382 limitation: 80% × $140,000 = $112,000, and $1,000,000 - $112,000 = $888,000. The 80% limit applies to income, here the group's $1,000,000 of CTI, not to the §382 amount.\n\n**$900,000.** This limits the deduction to Salmon Logistics' $100,000 contribution to CTI, a SRLY limit, and leaves out the 80% piece as well. Under the overlap rule, the SRLY limit does not apply at all.\n\n**$920,000.** This applies the SRLY limit, 80% × $100,000 = $80,000. The arithmetic is right but the rule is not: Salmon Logistics joined within six months of an ownership change, so only §382 applies, and here it allows more, $140,000 rather than $80,000.\n\nThe other $900,000 - $140,000 = $760,000 of the NOL carries forward.",
+      "followups": [
+        "What if Salmon Logistics' stock had been worth $30,000,000?",
+        "Would SRLY apply if Grizzly had owned 70% since 2019?",
+        "Why does buying 100% count as an ownership change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00283.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the overlap rule between the SRLY limit and §382.\n\nThe idea: both rules aim at the same abuse, buying a loss corporation to use its losses. When a group buys a loss corporation outright, the purchase triggers both. Rather than stack two limits, the regulations apply only §382 when the two events coincide.\n\nThe rules:\n\n- **§382** applies after an ownership change, an increase of more than 50 percentage points in ownership by 5% shareholders within three years. It caps the annual use of pre-change losses at the value of the loss corporation's stock times the long-term tax-exempt rate.\n- **SRLY** limits a loss from a year when the member was not in the group to the member's own contribution to CTI (80% of it for a post-2017 loss).\n- **The overlap rule:** if the corporation joins the group within six months of an ownership change, only §382 applies.\n- The group's 80% limit on CTI still applies.\n\n| Limit | Computation | Applies here? |\n|---|---|---|\n| §382 | $4,000,000 × 3.5% = $140,000 | Yes, and it binds |\n| Group's 80% limit | 80% × $1,000,000 = $800,000 | Yes, but it does not bind |\n| SRLY | 80% × $100,000 = $80,000 | No: overlap rule |\n\nThe group deducts $140,000, and CTI is $860,000. See [Losses Brought Into the Group: SRLY and §382](/tcp/entity-tax-compliance/consolidated-returns#losses-brought-into-the-group-srly-and-382).",
+      "followups": [
+        "When does the SRLY rule matter on its own?",
+        "What if Salmon Logistics joined a year after the purchase?",
+        "Does the overlap rule apply to capital loss carryovers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00283.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for an ownership change.** Grizzly buys 100% of Salmon Logistics, far more than a 50-point increase, so §382 applies.\n2. **Apply the overlap rule.** Salmon Logistics joins the group at the same moment as the ownership change, within six months, so the SRLY limit is turned off.\n3. **Compute the §382 limitation.** $4,000,000 × 3.5% = $140,000.\n4. **Compute the group's 80% limit.** 80% × $1,000,000 = $800,000.\n5. **Take the lowest of the NOL and the limits.** $900,000, $140,000, and $800,000: the deduction is $140,000.\n6. **Compute CTI.** $1,000,000 - $140,000 = $860,000. The other $900,000 - $140,000 = $760,000 carries forward.\n\nThe answer is $860,000.\n\nOn the exam, decide which regime applies before you compute anything. A purchase of 80% or more at once means §382 alone; a step from a long-held majority up to 80% means SRLY.",
+      "followups": [
+        "Which stock value goes into the §382 computation?",
+        "How much 2026 tax does the Grizzly group pay?",
+        "What if the long-term tax-exempt rate were 2%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00283.mcq-explain-choices": 1,
+    "MCQ-TCP-00283.mcq-concept": 1,
+    "MCQ-TCP-00283.mcq-steps": 1
+  }
+}

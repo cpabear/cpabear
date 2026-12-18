@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00988",
+  "hash": "04f4d0e4c34e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00988.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000 favorable. The final budget includes every legally authorized change applicable to the fiscal year, whenever it is approved, so it includes the August appropriation: $1,500,000 + $100,000 + $60,000 = $1,660,000. Spending of $1,640,000 is $20,000 below it.\n\n**$20,000 favorable.** This is the answer: $1,660,000 - $1,640,000 = $20,000 under the final appropriation. For an expenditure, spending less than the budget is favorable.\n\n**$20,000 unfavorable.** The amount is right, but the label is reversed. An expenditure variance is unfavorable only when actual spending exceeds the budget, and the county spent less.\n\n**$40,000 unfavorable.** This leaves out the August appropriation: $1,640,000 - ($1,500,000 + $100,000) = $40,000 over. The $60,000 was approved after June 30, but it applies to the year just ended, so it belongs in that year's final budget.\n\n**$140,000 unfavorable.** This compares spending with the original budget: $1,640,000 - $1,500,000 = $140,000. The final-to-actual column uses the final budget, which includes both amendments. The difference between the two budgets, a $160,000 increase, goes in the original-to-final column.",
+      "followups": [
+        "Why does an appropriation approved in August count for the prior year?",
+        "What would the original-to-final column show for parks?",
+        "What if parks were the legal level of control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00988.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into the final budget, and how the final-to-actual variance is labeled.\n\nThe idea: the final budget is the spending authority the legislative body gave for the year, all told. A change counts if it applies to that year, even if the vote came after the year ended. What matters is the year the appropriation is for, not the date it was signed.\n\nThe rule: the final budget is the original budget adjusted for all legally authorized changes applicable to the fiscal year, whenever they are signed into law or otherwise authorized. In the final-to-actual column, an expenditure variance is favorable when actual spending is less than the budget.\n\n| Parks | Amount |\n|---|---:|\n| Original appropriation | $1,500,000 |\n| Added during the year | 100,000 |\n| Added in August, for the year just ended | 60,000 |\n| Final appropriation | $1,660,000 |\n| Actual spending (budgetary basis) | 1,640,000 |\n| Final-to-actual variance, favorable | $20,000 |\n\nWithout the August appropriation, parks would look $40,000 over budget, a variance the notes to RSI would have to explain. With it, Grizzly County spent within its authority. The original-to-final column shows a $160,000 increase. That is why the answer is $20,000 favorable. See [Original and Final Budget Amounts](/bar/governmental-financial-statements/budgetary-comparison-reporting#original-and-final-budget-amounts).",
+      "followups": [
+        "What changes belong in the original budget instead?",
+        "How is a revenue variance labeled favorable?",
+        "Can GASB's \"over (under)\" labels replace favorable and unfavorable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00988.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Build the final appropriation.** Original $1,500,000 + $100,000 added during the year + $60,000 approved in August for the year just ended = $1,660,000. The August amount counts because it applies to that fiscal year, whenever it was approved.\n2. **Take actual spending on the budgetary basis.** $1,640,000.\n3. **Compute the variance.** $1,660,000 - $1,640,000 = $20,000.\n4. **Label it.** Spending was below the appropriation, and for expenditures that is favorable: $20,000 favorable.\n5. **Check the other column.** The original-to-final column shows $1,660,000 - $1,500,000 = $160,000 increase, the two amendments together.\n\nThe answer is $20,000 favorable.\n\nOn the exam, ask which year an appropriation applies to, not when it was approved. A post-year-end supplemental appropriation for the year just ended is the classic way to turn an apparent overrun into a favorable variance.",
+      "followups": [
+        "What if the August appropriation were for the new year?",
+        "Would overspending by parks be disclosed somewhere?",
+        "How would a $20,000 revenue shortfall be labeled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00988.mcq-explain-choices": 1,
+    "MCQ-BAR-00988.mcq-concept": 1,
+    "MCQ-BAR-00988.mcq-steps": 1
+  }
+}

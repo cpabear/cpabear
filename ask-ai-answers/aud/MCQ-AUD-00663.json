@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00663",
+  "hash": "451b4a486228",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00663.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is comparing the details on deposit slips with the postings to customer accounts. The scheme in the stem is lapping, and lapping leaves its trace in the gap between whose money came in and whose account got the credit.\n\n**A schedule of transfers between Panda's bank accounts.** A bank transfer schedule is the tool for kiting, which exploits the float between two banks around year-end. Lapping involves no transfers between bank accounts; it moves a shortage from one customer's account to another's, which a transfer schedule never looks at.\n\n**Comparing deposit slip details with customer postings.** This is the answer. The detailed deposit slip, or the remittance list prepared when the mail is opened, shows which customer paid, when, and how much. Under lapping, those details do not match the subsidiary ledger: a payment from one customer shows up as a credit to another, or a credit is posted days after the cash arrived.\n\n**Tracing deposits in transit to the cutoff statement.** This tests whether year-end deposits were real and recorded in the right period. The later payments that cover the theft are deposited in the ordinary way; the problem is the account they are posted to, so the bank side looks normal.\n\n**A surprise count of petty cash.** A surprise count tests the petty cash fund. The scheme involves customer remittances and receivables postings, not petty cash.",
+      "followups": [
+        "How does a bank transfer schedule detect kiting?",
+        "Would the remittance list work as well as deposit slips?",
+        "What control would prevent lapping in the first place?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00663.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Lapping hides the theft of a customer's payment by applying later payments to that customer's account. In the chapter's example, an employee at Panda Industries pockets a $1,000 check from Customer A. When Customer B pays $1,200, the employee credits $1,000 of it to Customer A. When Customer C pays, part of that payment goes to Customer B, and so on. The shortage never disappears; it moves from account to account, usually growing over time.\n\nTwo facts follow from how it works:\n\n- **It needs combined duties.** The employee must both handle receipts and post to customer accounts. At Panda, one person opens the mail, prepares the deposit, and posts to the subsidiary ledger, which is exactly that opening.\n- **It leaves mismatches.** Each covering credit goes to the wrong customer, or reaches the right one days after the cash arrived.\n\nSo the detective procedure compares the names, dates, and amounts on the detailed deposit slips, or on the remittance list prepared when the mail is opened, with the postings to individual customer accounts. Confirming receivables can also expose lapping, because customers whose payments were diverted report balances lower than the client's records show.\n\nFor Panda, comparing deposit slip details with customer postings is the procedure aimed at this scheme. A bank transfer schedule targets kiting, while tracing deposits in transit and counting petty cash test other things. See [Lapping](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#lapping).",
+      "followups": [
+        "How would confirming receivables reveal lapping?",
+        "Why does a lapping shortage usually grow over time?",
+        "Who should post payments to customer accounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00663.mcq-explain-choices": 1,
+    "MCQ-AUD-00663.mcq-concept": 1,
+    "MCQ-AUD-00663.mcq-remember": 1
+  }
+}

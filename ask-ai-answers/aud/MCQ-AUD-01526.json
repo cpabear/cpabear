@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01526",
+  "hash": "966ead6f5570",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01526.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Plan the ADA. Every analytic starts with a clear objective: the risk or assertion it addresses, the population, the technique, and what will count as a notable item. Kodiak's staff skipped that step, and the rest of the process cannot make up for it.\n\n**Plan the ADA.** This is the step that failed. The staff never decided which risk or assertion the work would address, so they ran every available test. The result, 3,400 flagged entries tied to no account or assertion, is a list of oddities, not audit evidence. Planning would have chosen the test, the population, and the threshold for a notable item before anything ran.\n\n**Access and prepare the data.** The staff obtained the full general ledger, all 210,000 entries, and loaded it into the tool. Nothing in the facts suggests the extraction or transformation went wrong.\n\n**Consider relevance and reliability.** Agreeing the record count and dollar total to Kodiak's system is the kind of check this step calls for, since it addresses whether the data are complete. The weakness lies before this step, not in it.\n\n**Evaluate the results and conclude.** The team does struggle here, because it cannot tell which items deserve follow-up. But that is a symptom. Evaluation measures the results against the objective and the definition of a notable item set during planning, and here neither exists. Working through all 3,400 items would not fix the problem; going back to planning would.",
+      "followups": [
+        "What should a well-planned ADA objective look like?",
+        "How does the auditor decide what counts as a notable item?",
+        "What happens in the access and prepare step?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01526.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the five-step ADA process and why planning comes first. In plain English: an analysis is only useful if you know what question it answers before you run it.\n\nThe AICPA's guidance describes five steps:\n\n1. Plan the ADA: define the objective, the population, the technique, and what will count as a notable item.\n2. Access and prepare the data.\n3. Consider the relevance and reliability of the data.\n4. Perform the ADA.\n5. Evaluate the results and conclude.\n\nPlanning ties the analysis to a risk or an assertion. That link is what turns a flagged item into evidence: if the objective is to test the occurrence of revenue, an invoice with no shipment means something specific, and the auditor knows what to do with it. Without the link, a flagged item is only something odd.\n\nAt Kodiak, steps 2 and 3 were done: the ledger was loaded, and its record count and total agreed to the system. Step 4 happened too, but with every test at once. Because no one decided what the work was for, step 5 has nothing to measure against, and 3,400 flagged entries sit unexplained. The planning step is where many analytics go wrong, and it is where Kodiak's went wrong.\n\nSee [The ADA Process](/aud/audit-evidence-and-procedures/audit-data-analytics#the-ada-process) for the steps and the key questions at each one.",
+      "followups": [
+        "Why is data reliability considered before running the ADA?",
+        "How does an ADA objective link to an assertion?",
+        "Can one ADA serve more than one audit purpose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01526.mcq-explain-choices": 1,
+    "MCQ-AUD-01526.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00261",
+  "hash": "6a9be511dd7e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00261.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$105,000; $63,000.\" As a branch, the operation is part of Bear Co., so its $500,000 is taxed at 21% as earned: $105,000. As a CFC with no Subpart F income, the $500,000 is tested income that Bear Co. includes currently as NCTI, deducts 40% of under §250, and pays 21% × $300,000 = $63,000.\n\n**$63,000; $63,000.** This applies the 40% deduction to the branch's income too. The §250 deduction is for an NCTI inclusion from a CFC. A branch's income is Bear Co.'s own business income, taxed in full at 21%.\n\n**$105,000; $0.** This defers U.S. tax on the CFC's earnings until they are distributed. A U.S. shareholder includes a CFC's net CFC tested income every year, whether or not anything is distributed, so having no dividend does not mean having no tax.\n\n**$105,000; $52,500.** This uses a 50% deduction: 21% × 50% × $500,000. That was the deduction for GILTI before 2026. For NCTI, a domestic C corporation deducts 40%, so 60% of the income is taxed.\n\n**$105,000; $63,000.** This is the answer. The CFC route is cheaper: an effective rate of 21% × 60% = 12.6%, against 21% for the branch.\n\nWhen the CFC later distributes these earnings, they are previously taxed and are not taxed again.",
+      "followups": [
+        "What if the CFC earned only Subpart F income?",
+        "How would a branch use foreign taxes it pays?",
+        "What did OBBBA change about GILTI besides the name?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00261.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question compares how a foreign branch and a CFC's earnings are taxed to a U.S. corporation each year.\n\nA **branch** is an unincorporated part of the U.S. corporation, so its income is on the U.S. return as earned, taxed at 21%. A **foreign subsidiary** is a separate corporation, and its earnings are not taxed to its U.S. owner as earned, except for two inclusions when it is a CFC:\n\n| Inclusion | What it covers | Deduction for a domestic C corporation |\n|---|---|---|\n| Subpart F income | Mainly passive, easily moved income | None |\n| Net CFC tested income (NCTI) | Most remaining income | 40% under §250 |\n\nBecause NCTI picks up most of what Subpart F misses, a CFC's active income no longer escapes current U.S. tax. But the 40% deduction leaves only 60% of it taxed, for an effective rate of 12.6%.\n\n| Structure | Taxable to Bear Co. | U.S. tax |\n|---|---:|---:|\n| Branch | $500,000 | $105,000 |\n| CFC | $500,000 - 40% = $300,000 | $63,000 |\n\nDistributions of the CFC's earnings later are previously taxed, so the $63,000 is the whole U.S. tax on these earnings. See [Controlled Foreign Corporations](/tcp/entity-tax-compliance/c-corporations#controlled-foreign-corporations).",
+      "followups": [
+        "Why might a loss-making operation still favor a branch?",
+        "How is a CFC's Subpart F income taxed?",
+        "Who counts as a U.S. shareholder of a CFC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00261.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Branch.** The income is Bear Co.'s own: 21% × $500,000 = $105,000.\n2. **CFC status.** Bear Co. owns 100%, so the corporation is a CFC.\n3. **Classify the CFC's income.** None is Subpart F income, so all $500,000 is tested income, included as NCTI.\n4. **§250 deduction.** 40% × $500,000 = $200,000, leaving $300,000.\n5. **Tax on the CFC route.** 21% × $300,000 = $63,000.\n6. **Order the pair.** Branch first, then CFC: $105,000; $63,000.\n\nAnswer: $105,000; $63,000.\n\nWatch for questions built on the pre-2026 GILTI rules. Under NCTI the deduction is 40%, not 50%, so the effective rate is 12.6%, not 10.5%.",
+      "followups": [
+        "What if $100,000 of the income were Subpart F income?",
+        "What is the effective U.S. rate on NCTI?",
+        "Is a later dividend from the CFC taxed again?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00261.mcq-explain-choices": 1,
+    "MCQ-TCP-00261.mcq-concept": 1,
+    "MCQ-TCP-00261.mcq-steps": 1
+  }
+}

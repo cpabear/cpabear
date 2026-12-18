@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01314",
+  "hash": "ce22c1c8d206",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01314.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The justification and how alternatives met the requirement's intent.\" When the auditor departs from a presumptively mandatory requirement, AU-C 230 asks for two things in the file: why the departure was justified, and how the alternative procedures achieved what the requirement was meant to achieve.\n\n**Only the alternative procedures and results.** This records what was done instead but skips the two things that make a departure acceptable. Without the justification, a reviewer cannot tell why the requirement was not followed. Without the link to the requirement's intent, a reviewer cannot tell whether the alternatives were enough.\n\n**Management's written consent.** Departing from a requirement is the auditor's professional judgment about how to perform the audit. Management does not approve how the auditor applies the auditing standards, and its consent would not justify the departure.\n\n**A description in the auditor's report.** The requirement is a documentation rule, so the support belongs in the audit file, where an experienced auditor reviewing the work can evaluate it.\n\n**The justification and how the alternatives met the intent.** This is the answer. It is one of the specific items the chapter lists under what documentation must show, alongside the identifying characteristics of the items tested, who performed and reviewed the work and when, the conclusions, discussions of significant matters, and how inconsistent information was addressed.\n\nThe senior's work and the manager's review still get their ordinary sign-offs, but sign-offs do not replace the justification.",
+      "followups": [
+        "What else must the file show for each procedure?",
+        "How must inconsistent information be documented?",
+        "Who signs off when the alternative procedures are reviewed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01314.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests what the file must show when the auditor departs from a requirement of the standards.\n\n**The idea.** A presumptively mandatory requirement is one the auditor must follow whenever it is relevant, except in rare circumstances where the auditor judges a departure necessary and uses other procedures instead. Because that is an exception, the file has to show that it was warranted and that the audit still did its job.\n\n**The rule.** If the auditor departs from a presumptively mandatory requirement, the documentation must give:\n\n1. the justification for the departure; and\n2. how the alternative audit procedures achieved the requirement's intent.\n\nThis sits beside the other content requirements: the identifying characteristics of the items tested, who performed the work and when, who reviewed it and when, the conclusions, discussions of significant findings, and how information inconsistent with a final conclusion on a significant matter was addressed.\n\n**Applied here.** Polar's partner decided a required procedure would not be effective, and the team substituted alternatives. A file that shows only the alternatives and their results leaves an experienced auditor asking why the requirement was set aside and whether the substitute did the same job. The justification and the explanation of intent answer both questions.\n\nSee [What Documentation Must Show](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#what-documentation-must-show).",
+      "followups": [
+        "What must the file record about the items tested?",
+        "How are discussions of significant findings documented?",
+        "What if evidence contradicts the team's final conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01314.mcq-explain-choices": 2,
+    "MCQ-AUD-01314.mcq-concept": 2
+  }
+}

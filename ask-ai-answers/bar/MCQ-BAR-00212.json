@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00212",
+  "hash": "f48ba512a4ca",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00212.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $93,285. Kodiak's 10% rate is nominal, so the savings must be stated in nominal dollars too: $50,000 × 1.05 = $52,500 in Year 1 and $50,000 × 1.05 × 1.05 = $55,125 in Year 2. Their present value is $52,500 × 0.909091 + $55,125 × 0.826446 = $47,727 + $45,558 = $93,285.\n\n**$86,777.** This discounts the savings at today's prices: $50,000 × 0.909091 + $50,000 × 0.826446 = $86,777. The nominal rate charges the project for inflation, but these cash flows never get credit for it, so the present value is understated. Either inflate the savings or discount them at the real rate.\n\n**$91,116.** This inflates both years by only one year: $52,500 × 0.909091 + $52,500 × 0.826446 = $91,116. By Year 2, prices have risen twice, so the saving is $52,500 × 1.05 = $55,125.\n\n**$93,285.** This is the answer, as computed above.\n\n**$107,625.** This adds the nominal savings, $52,500 + $55,125, without discounting them. Savings received in one and two years are worth less than their face amount today.\n\nThe $85,000 cost is there to distract. It matters for the NPV, $93,285 - $85,000 = $8,285, not for the present value of the savings.",
+      "followups": [
+        "What real rate would give the same present value?",
+        "What would the NPV be using uninflated savings?",
+        "Do depreciation tax savings rise with inflation too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00212.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the consistency rule for inflation in a cost-benefit analysis.\n\nThe idea: a required return like Kodiak's 10% is almost always nominal, meaning it already includes compensation for the inflation investors expect. Cash flows can be stated two ways as well: nominal, the dollars Kodiak will actually receive after prices rise, or real, at today's prices. Mixing the two misstates the answer. Discounting savings at today's prices with a nominal rate charges the project for inflation in the rate but never credits it in the cash flows, so it understates the present value.\n\nThe rule: discount nominal cash flows at the nominal rate, or real cash flows at the real rate, where (1 + nominal rate) = (1 + real rate) × (1 + inflation rate).\n\n| Year | Saving at today's prices | Nominal saving | Factor at 10% | Present value |\n|---:|---:|---:|---:|---:|\n| 1 | $50,000 | $52,500 | 0.909091 | $47,727 |\n| 2 | $50,000 | $55,125 | 0.826446 | $45,558 |\n| Total | | | | $93,285 |\n\nEach year's saving is inflated once for every year that passes, then discounted at the nominal rate. Discounting the uninflated $50,000 a year at 10% would give only $86,777, and an NPV of $1,777 instead of $8,285. See [Inflation: Keep the Cash Flows and the Rate Consistent](/bar/business-analysis-prospective/planning-techniques#inflation-keep-the-cash-flows-and-the-rate-consistent).",
+      "followups": [
+        "How do I find the real rate from the nominal rate?",
+        "Why does mixing real and nominal understate the NPV?",
+        "Which cash flows should not be inflated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00212.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the rate.** The 10% is nominal, so the savings must be nominal too.\n2. **Inflate Year 1.** $50,000 × 1.05 = $52,500.\n3. **Inflate Year 2.** Two years of inflation: $50,000 × 1.05 × 1.05 = $55,125.\n4. **Discount Year 1.** $52,500 × 0.909091 = $47,727.\n5. **Discount Year 2.** $55,125 × 0.826446 = $45,558.\n6. **Add.** $47,727 + $45,558 = $93,285.\n\nThe answer is $93,285. The $85,000 cost does not enter the present value of the savings; it would only give the NPV of $8,285.\n\nOn the exam, first ask whether the rate and the cash flows are on the same basis. If the stem says the savings are at today's prices and the rate is nominal, inflate before you discount.",
+      "followups": [
+        "What if the savings grew 3% a year instead?",
+        "How would I solve this with the real rate?",
+        "What is the system's NPV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00212.mcq-explain-choices": 1,
+    "MCQ-BAR-00212.mcq-concept": 1,
+    "MCQ-BAR-00212.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01283",
+  "hash": "923c1309e3e5",
+  "answers": [
+    {
+      "id": "MCQ-REG-01283.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is January 1, 2032. After an S election is terminated or revoked, the corporation generally cannot elect S status again for five tax years without IRS consent, and the five years start with the first year the termination is effective.\n\n**January 1, 2028.** This treats the revocation as easy to undo, as if Bear could file a new Form 2553 and be an S corporation again the next year. The five-year wait is there to keep corporations from moving in and out of S status from year to year, so without IRS consent Bear must wait.\n\n**January 1, 2031.** This counts five years from 2026, Bear's last S corporation year, which leaves only four C corporation years, 2027 through 2030. The count starts with 2027, the first year the revocation is effective.\n\n**January 1, 2032.** This is the answer. Bear is a C corporation for 2027, 2028, 2029, 2030, and 2031, five tax years, so a new election can first take effect for 2032.\n\n**January 1, 2033.** This waits five full years after 2027, which would make Bear a C corporation for six years. The year the revocation takes effect is itself the first of the five.\n\n| Years | Status |\n|---|---|\n| 2019 through 2026 | S corporation |\n| 2027 through 2031 | C corporation (the five-year wait) |\n| 2032 | Earliest S year without IRS consent |\n\nThe 70% vote and Bear's history since 2019 do not change the count. The vote only confirms that the revocation was valid, since a revocation needs consent from holders of more than 50% of the shares.",
+      "followups": [
+        "How much of the stock must consent to a revocation?",
+        "Does the five-year wait apply after an inadvertent termination?",
+        "What if the revocation had named July 1, 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01283.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the waiting period after an S election ends. The idea is to keep corporations from treating S status as a switch, electing in when pass-through treatment helps and out when it does not, year after year. So once an election ends, it stays ended for a while.\n\nThe rule: after a termination or revocation, a corporation generally cannot re-elect S status for five tax years without IRS consent. The five years are the C corporation years that begin with the first year for which the termination is effective. Separately, the IRS can waive a termination that was inadvertent and promptly corrected, so that the election is treated as never having ended.\n\nApplied to Bear: shareholders holding 70% of the shares, more than the 50% a revocation needs, revoked the election effective January 1, 2027. Bear's five C corporation years are 2027 through 2031, so the earliest a new election can take effect without IRS consent is January 1, 2032. Because the shareholders chose to revoke, the relief for inadvertent terminations does not help.\n\nThe chapter covers the wait in [Short years and the 5-year wait](/reg/taxation-of-entities/s-corporation#short-years-and-the-5-year-wait) and revocation in [1. Voluntary revocation](/reg/taxation-of-entities/s-corporation#1-voluntary-revocation).",
+      "followups": [
+        "When does a revocation filed after March 15 take effect?",
+        "Could Bear ask the IRS to allow an earlier election?",
+        "What if a corporation had bought Bear stock instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01283.mcq-explain-choices": 1,
+    "MCQ-REG-01283.mcq-concept": 1
+  }
+}

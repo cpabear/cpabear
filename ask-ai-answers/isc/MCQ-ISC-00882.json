@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00882",
+  "hash": "a70f7298b116",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00882.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is active use; encryption in transit. Each stage of the data life cycle has its own key controls, and data being shared over a network needs protection on its way.\n\n**Active use; encryption in transit.** This is the answer. Active use covers data that is accessed, processed, analyzed, and shared. Polar's HR system is sharing current pay data, including bank account numbers, with an outside processor over the internet, so encryption in transit keeps anyone who intercepts the file from reading it.\n\n**Storage; backup and recovery.** Backup and recovery are storage controls, protecting data kept in databases and other repositories against loss. The pay data is stored in Polar's HR system too, but what the question describes is sending it to another company.\n\n**Archival; retrieval procedures.** Archival is for data no longer in active use but still required, such as old invoices kept for their retention period. Current pay data sent for this pay period's processing is in active use.\n\n**Creation or collection; input validation.** Input validation belongs to the stage when data is first generated or collected, to make sure it is entered correctly. The pay data already exists; here it is being shared.\n\n| Stage | Key controls |\n|---|---|\n| Creation or collection | Input validation, authorization, data quality checks |\n| Storage | Access controls, encryption, backup and recovery |\n| Active use | Access controls, processing integrity controls, audit trails, encryption in transit |\n| Archival | Retention policies, access controls, retrieval procedures |\n| Disposition | Secure deletion or destruction, documentation, adherence to retention schedules |",
+      "followups": [
+        "Who decides who may access the payroll data?",
+        "Which controls apply once pay data is archived?",
+        "Why is disposition the stage most often neglected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00882.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the data life cycle: the span of the use of information, from creation, through active use and storage, to final disposition. The idea is that data needs different protection at different points in its life, so each stage has its own key controls.\n\n1. **Creation or collection:** input validation, authorization, and data quality checks.\n2. **Storage:** access controls, encryption, and backup and recovery.\n3. **Active use**, when data is accessed, processed, analyzed, and shared: access controls, processing integrity controls, audit trails, and encryption in transit.\n4. **Archival:** retention policies, access controls, and retrieval procedures.\n5. **Disposition:** secure deletion or destruction, documentation of destruction, and adherence to retention schedules.\n\nApplied to Polar: each pay period, the HR system sends current pay data, including bank account numbers, to the outside payroll processor over the internet. The data is being shared for processing, which is active use, and the risk at that moment is that someone intercepts it on the way. Encryption in transit addresses that risk. The same data, while it sits in the HR system, is also in storage and needs that stage's controls, such as access controls and backups, but those do not protect the file while it travels.\n\nData governance decides these controls: each important data set has a data owner, usually a business manager, who approves who may access it and how long it is kept.\n\nSee [The Data Life Cycle](/isc/data-management#the-data-life-cycle).",
+      "followups": [
+        "Which stage calls for input validation?",
+        "What does a data steward do?",
+        "How does an archive differ from a backup?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00882.mcq-explain-choices": 1,
+    "MCQ-ISC-00882.mcq-concept": 1
+  }
+}

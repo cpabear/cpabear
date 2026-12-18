@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01280",
+  "hash": "489e2fb741d1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01280.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. Prime cost and conversion cost both contain direct labor, so adding them counts direct labor twice, and the amount by which their sum exceeds total manufacturing cost is direct labor.\n\n**$50,000.** This subtracts conversion cost from prime cost: $340,000 - $290,000. Direct labor cancels out of that difference, which leaves direct materials minus overhead ($210,000 - $160,000). Direct labor is what the two groupings share, not what separates them.\n\n**$130,000.** This is the answer. Prime cost plus conversion cost is $340,000 + $290,000 = $630,000, which is materials + labor + labor + overhead. Total manufacturing cost counts labor once, so $630,000 - $500,000 = $130,000 is direct labor.\n\n**$160,000.** This is manufacturing overhead: $500,000 - $340,000. Taking prime cost out of total manufacturing cost leaves overhead, not labor.\n\n**$210,000.** This is direct materials: $500,000 - $290,000. Taking conversion cost out of total manufacturing cost leaves materials, not labor.\n\n| Cost | Amount | In prime cost? | In conversion cost? |\n|---|---:|---|---|\n| Direct materials | $210,000 | Yes | No |\n| Direct labor | $130,000 | Yes | Yes |\n| Manufacturing overhead | $160,000 | No | Yes |\n| Total | $500,000 | $340,000 | $290,000 |\n\nThe $85,000 of selling and administrative expenses is a period cost and belongs to none of these groupings.",
+      "followups": [
+        "How is conversion cost used in process costing?",
+        "Are sales commissions ever part of manufacturing overhead?",
+        "How do I get cost of goods manufactured from these costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01280.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two groupings of product costs and how they overlap.\n\nA manufacturer's product costs are direct materials, direct labor, and manufacturing overhead. Two groupings of them come up again and again. **Prime cost** is direct materials plus direct labor, the costs traced straight to the product. **Conversion cost** is direct labor plus manufacturing overhead, the cost of turning materials into a product. Direct labor sits in both groupings, so it is the bridge between them.\n\nThat overlap gives a quick rule: prime cost + conversion cost = total manufacturing cost + direct labor. So direct labor = prime cost + conversion cost - total manufacturing cost.\n\nFor Polar Inc.:\n\n- Prime cost + conversion cost = $340,000 + $290,000 = $630,000\n- Direct labor = $630,000 - $500,000 = $130,000\n- Direct materials = $340,000 - $130,000 = $210,000\n- Overhead = $290,000 - $130,000 = $160,000\n\nThe three add back to $500,000, which confirms the split. Selling and administrative expenses are period costs: they are expensed when incurred and never enter prime cost, conversion cost, or the inventory accounts.\n\nSee [Product Costs and the Flow of Costs](/bar/business-analysis-historical/costing-methods#product-costs-and-the-flow-of-costs) for the groupings and how product costs move through the inventory accounts.",
+      "followups": [
+        "Why is factory rent overhead and not a period cost?",
+        "Is idle time direct labor or overhead?",
+        "Where does indirect labor fit in these groupings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01280.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write each grouping as its parts.** Prime cost = DM + DL = $340,000. Conversion cost = DL + MOH = $290,000. Total manufacturing cost = DM + DL + MOH = $500,000.\n2. **Add the two groupings.** $340,000 + $290,000 = $630,000, which is DM + DL + DL + MOH.\n3. **Subtract total manufacturing cost.** $630,000 - $500,000 = $130,000 of direct labor.\n4. **Check by solving for the others.** DM = $340,000 - $130,000 = $210,000; MOH = $290,000 - $130,000 = $160,000; $210,000 + $130,000 + $160,000 = $500,000.\n5. **Ignore the period cost.** The $85,000 of selling and administrative expenses is not a manufacturing cost.\n\nDirect labor is $130,000. On the exam, write the three equations before you subtract anything; the cost that appears in both groupings is the one their sum counts twice.",
+      "followups": [
+        "What would direct materials be if prime cost were $360,000?",
+        "How do I find overhead from conversion cost alone?",
+        "How does cost of goods manufactured differ from these costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01280.mcq-explain-choices": 1,
+    "MCQ-BAR-01280.mcq-concept": 1,
+    "MCQ-BAR-01280.mcq-steps": 1
+  }
+}

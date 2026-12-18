@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00916",
+  "hash": "0e7aa393da7c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00916.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The whole key; second normal form.\" WarehouseCity depends on WarehouseID alone, only part of the composite key (WarehouseID, ProductID), and a field that depends on part of a composite key breaks the \"whole key\" test, which is second normal form.\n\n**The key; first normal form.** \"The key\" stands for first normal form: every field holds one atomic value, there are no repeating groups, and a key identifies each row. WarehouseStock passes it. Its composite key identifies each row, and WarehouseCity holds a single city, so the problem lies higher up.\n\n**Nothing but the key; third normal form.** \"Nothing but the key\" forbids a non-key field that depends on another non-key field, a transitive dependency. WarehouseCity does depend on WarehouseID, but WarehouseID is part of the key, not a non-key field. A dependency on part of the key is partial, not transitive.\n\n**The whole key; second normal form.** This is the answer. A warehouse's city is the same whatever product you look at, so WarehouseID alone determines it. That is a partial dependency, and second normal form requires every non-key field to depend on the whole key. With 2,400 rows for 6 warehouses, each city repeats on about 400 rows.\n\n**The whole key; third normal form.** This picks the right part of the phrase but the wrong form. Each part maps to one form, in order:\n\n| Part of the phrase | Normal form | What it forbids |\n|---|---|---|\n| The key | First | Lists, repeating groups, rows with no key |\n| The whole key | Second | Dependency on part of a composite key |\n| Nothing but the key | Third | Dependency on another non-key field |",
+      "followups": [
+        "Would WarehouseCity break 2NF if the key were one field?",
+        "Where does QuantityOnHand belong after normalizing?",
+        "What would the Warehouses table hold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00916.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the phrase that sums up the first three normal forms: every non-key field must depend on the key, the whole key, and nothing but the key.\n\nIn plain English, each field in a table should describe the thing the table's key identifies, all of it, and nothing else. Each part of the phrase is one normal form:\n\n- **The key (first normal form).** Every field holds one atomic value, there are no repeating groups, and a key identifies each row.\n- **The whole key (second normal form).** When the key has several fields, every non-key field depends on all of them. A field that depends on only part is a partial dependency.\n- **Nothing but the key (third normal form).** No non-key field depends on another non-key field. A chain from the key through a non-key field is a transitive dependency.\n\nWarehouseStock's key is (WarehouseID, ProductID). QuantityOnHand needs both: it is the stock of one product in one warehouse. WarehouseCity needs only WarehouseID, since a warehouse sits in the same city whatever product you look at. That breaks \"the whole key,\" so the table fails second normal form, and each city repeats on about 400 rows. The fix moves the city to a Warehouses table keyed by WarehouseID.\n\nThe chapter's [Normalization](/isc/data-management/normalization-and-database-review#normalization) section introduces the phrase, and [Second Normal Form](/isc/data-management/normalization-and-database-review#second-normal-form) shows how to test each field.",
+      "followups": [
+        "Can a table with a single-field key fail second normal form?",
+        "What is a transitive dependency in simple terms?",
+        "Are there normal forms beyond third normal form?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00916.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember the classic phrase: every non-key field depends on \"the key, the whole key, and nothing but the key\" (often finished with \"so help me Codd,\" after E. F. Codd, who introduced the normal forms). Read it as three tests, in order:\n\n- **The key:** first normal form, one value per field and a key for each row.\n- **The whole key:** second normal form, no dependency on part of a composite key.\n- **Nothing but the key:** third normal form, no dependency on another non-key field.\n\nWarehouseCity depends on WarehouseID, part of the key, so it fails \"the whole key\": second normal form. Had it depended on a non-key field instead, it would fail \"nothing but the key.\" A quick check: a partial dependency needs a composite key; a transitive one needs a non-key middleman.",
+      "followups": [
+        "How do I tell partial from transitive dependencies quickly?",
+        "Which part of the phrase does a repeating group break?",
+        "Why is third normal form the usual target?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00916.mcq-explain-choices": 1,
+    "MCQ-ISC-00916.mcq-concept": 1,
+    "MCQ-ISC-00916.mcq-remember": 1
+  }
+}

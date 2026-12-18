@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00157",
+  "hash": "f93607814e77",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00157.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $67,000. A spouse who is not a U.S. citizen gets a larger annual exclusion instead of the marital deduction, and each donee has an exclusion of his or her own.\n\n**$11,000.** This gives the gift to Kim the unlimited marital deduction, leaving only the mother's $30,000 - $19,000. The marital deduction is allowed only for a spouse who is a U.S. citizen, because property given to a noncitizen spouse could leave the U.S. transfer tax system.\n\n**$67,000.** This is the answer. Kim's gift is taxable to the extent it exceeds the $194,000 exclusion for a noncitizen spouse: $250,000 - $194,000 = $56,000. The mother's gift gets the ordinary exclusion: $30,000 - $19,000 = $11,000. Total $56,000 + $11,000 = $67,000.\n\n**$86,000.** This gives the mother's gift no exclusion, as if the exclusion for Kim had used up Sam's: $56,000 + $30,000. The annual exclusion is allowed separately for each donee, so the mother has her own $19,000.\n\n**$242,000.** This applies the regular $19,000 exclusion to the gift to Kim: $250,000 - $19,000 = $231,000, plus $11,000. A gift to a spouse who is not a U.S. citizen gets the larger $194,000 exclusion.\n\nSpreading the gifts to Kim over two years would have kept each year's gift within the $194,000 exclusion.",
+      "followups": [
+        "What if Kim became a U.S. citizen before the gift?",
+        "Can Sam and Kim elect to split gifts?",
+        "How much could Sam give Kim tax-free in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00157.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the marital deduction and the special rule for a spouse who is not a U.S. citizen.\n\nGifts to a spouse who is a U.S. citizen get an **unlimited marital deduction**, because the property stays inside the U.S. transfer tax system and will be taxed when that spouse gives it away or dies. A noncitizen spouse could leave and take the property beyond the reach of the estate tax, so the deduction is not allowed. In its place, gifts to a noncitizen spouse get a much larger annual exclusion: $194,000 for 2026.\n\n| Donee | Rule | Gift | Taxable |\n|---|---|---:|---:|\n| Kim, wife, not a U.S. citizen | $194,000 exclusion, no marital deduction | $250,000 | $56,000 |\n| Mother | Ordinary $19,000 exclusion | 30,000 | 11,000 |\n| Total | | | $67,000 |\n\nEach donee has an exclusion of his or her own, so the larger spousal exclusion neither replaces nor reduces the mother's. Sam's taxable gifts are $56,000 + $11,000 = $67,000. See [Marital Deduction](/tcp/gift-taxation/#marital-deduction).",
+      "followups": [
+        "Why can't a noncitizen spouse get the marital deduction?",
+        "What makes a gift to a spouse a terminable interest?",
+        "Is the noncitizen spouse exclusion indexed for inflation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00157.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify Kim's gift.** Kim is not a U.S. citizen, so there is no marital deduction. Her gift gets the special $194,000 annual exclusion.\n2. **Compute Kim's taxable gift.** $250,000 - $194,000 = $56,000.\n3. **Compute the mother's taxable gift.** Cash given outright is a present interest with its own $19,000 exclusion: $30,000 - $19,000 = $11,000.\n4. **Add them.** $56,000 + $11,000 = $67,000.\n\nAnswer: $67,000.\n\nOn the exam, check the spouse's citizenship before applying the marital deduction. It decides between an unlimited deduction and a capped exclusion, and the cap is easy to confuse with the ordinary $19,000.",
+      "followups": [
+        "What if Sam gave Kim $125,000 in each of two years?",
+        "Must Sam file Form 709 for 2026?",
+        "Would a gift to a citizen wife change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00157.mcq-explain-choices": 1,
+    "MCQ-TCP-00157.mcq-concept": 1,
+    "MCQ-TCP-00157.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00520",
+  "hash": "f7c3892f04a0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00520.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is HR's list of employees who left during the year. To test whether a procedure responds to every event that should set it off, the CPA starts from an independent record of those events and follows each one forward.\n\n**IT's tickets for access removed during the year.** Tickets exist only for removals IT was asked to make. A departure that never reached IT has no ticket, so it could never be selected. This population can show whether IT acted on time once told, but it cannot reveal the departures IT never heard about, which is what the CPA wants to find.\n\n**HR's list of employees who left during the year.** This is the answer. HR records departures independently of IT. For each selected departure, the CPA looks for the person's account in the system and compares the date access was disabled with the employee's last day. That reveals both late removals and departures IT never processed at all.\n\n**The system's list of currently active user accounts.** Matching active accounts to current staff works backward from the system. It finds departed employees whose access is still open today, but it cannot show whether access already removed was removed within one business day.\n\n**The access policy and IT's written procedures.** The documents state what should happen. A trace follows actual instances to see what did happen.",
+      "followups": [
+        "What would starting from active accounts find instead?",
+        "How does the CPA test the one-business-day deadline?",
+        "What if HR's list itself missed some departures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00520.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the starting point of a trace decides what it can find.\n\nThe idea: a procedure has a beginning, the event that should set it off, and an end, the record it should produce. The CPA can follow instances in either direction, but each direction can only find certain problems. A sample drawn from the end of the procedure contains only instances that reached the end, so it can never show an event that the procedure missed.\n\nThe rule, as the chapter puts it:\n\n| Goal | Start from | Follow to | Can find |\n|---|---|---|---|\n| Did every event set off the procedure? | An independent record of the events | The system | Events never processed, and late processing |\n| Is everything in the system supported? | The system's records | Independent support | Records with no valid basis |\n\nApplied to Bear: the CPA wants to know whether the removal procedure catches every departure, including any IT never heard about. That is the first goal. HR's list of departures is the independent record of the triggering events, so the CPA selects from it and follows each departure forward to the system. IT's tickets are the procedure's own output, so a missed departure is invisible in them.\n\nSo the CPA selects from HR's list of employees who left during the year. See [Choosing Where to Start a Trace](/isc/security/security-testing#choosing-where-to-start-a-trace).",
+      "followups": [
+        "When would the CPA work backward from the system?",
+        "Why is HR's list called an independent record?",
+        "Can one walkthrough use both directions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00520.mcq-explain-choices": 1,
+    "MCQ-ISC-00520.mcq-concept": 1,
+    "MCQ-ISC-00520.mcq-remember": 1
+  }
+}

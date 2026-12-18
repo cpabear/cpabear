@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00020",
+  "hash": "c8aaa69d2a84",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00020.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000; $8,000. Section 7872 recasts the interest-free loan as if Bear Co. paid Alex the forgone interest as a dividend and Alex paid it back as interest. Bear Co. reports the interest and cannot deduct the dividend; Alex reports the dividend and cannot deduct the interest.\n\n**$0; $0.** This ignores §7872. A $200,000 interest-free demand loan fits none of the exceptions, so forgone interest of 4% × $200,000 = $8,000 is imputed.\n\n**$0; $8,000.** This gives Bear Co. a deduction that offsets its imputed interest income. That is the treatment of a loan to an employee, where the deemed payment is deductible compensation. Alex is a shareholder, so the deemed payment is a dividend, and a dividend is not deductible.\n\n**$8,000; $0.** This lets Alex deduct the deemed interest against the dividend. Alex used the money to buy a boat for personal use, so the deemed interest is nondeductible personal interest. Even deductible investment interest would be an itemized deduction, which does not reduce AGI.\n\n**$8,000; $8,000.** This is the answer. Bear Co. has $8,000 of interest income and no deduction, so its taxable income rises by $8,000. Alex has an $8,000 dividend, fully taxable because Bear Co. has ample earnings and profits, and no deduction for the interest, so his AGI rises by $8,000.",
+      "followups": [
+        "What if Alex had been an employee, not a shareholder?",
+        "What if Alex had used the loan to buy bonds?",
+        "How does a gift loan differ from this one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00020.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how §7872 recasts a below-market loan from a corporation to its shareholder.\n\nThe idea: a loan at less than market interest gives the borrower something of value, the use of money at a discount. Section 7872 makes that visible. It treats the lender as charging interest at the applicable federal rate (AFR), and treats the forgone interest as moving from the lender to the borrower and then back as interest. What the first transfer is called depends on why the lender gave the benefit.\n\n| Loan | Deemed transfer to borrower | Lender reports | Borrower reports |\n|---|---|---|---|\n| Employer to employee | Compensation | Interest income, plus a deduction for the compensation | Compensation income, plus deemed interest paid |\n| Corporation to shareholder | Dividend, to the extent of E&P | Interest income, with no deduction for the dividend | Dividend income, plus deemed interest paid |\n\nThe borrower's deemed interest is deductible only if it qualifies, as investment or home mortgage interest.\n\nBear Co.'s forgone interest is 4% × $200,000 = $8,000. Because Alex is a shareholder, Bear Co. reports $8,000 of interest income with no offsetting deduction. Alex reports an $8,000 dividend, and the deemed interest on a loan used for a personal boat is nondeductible personal interest. Both amounts rise by $8,000, which is why the answer is $8,000; $8,000. See [Imputed Interest on Below-Market Loans](/tcp/individual-compliance-and-tax-planning/#imputed-interest-on-below-market-loans).",
+      "followups": [
+        "What if Alex had used the loan to buy his home?",
+        "Why can't Bear Co. deduct the deemed dividend?",
+        "What if Bear Co. had charged 2% interest instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00020.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the loan.** Corporation to shareholder, interest-free, $200,000, payable on demand. No exception applies.\n2. **Forgone interest.** 4% × $200,000 = $8,000.\n3. **Deemed transfer to Alex.** An $8,000 dividend, since Bear Co. has ample earnings and profits.\n4. **Deemed payment back.** Alex is treated as paying Bear Co. $8,000 of interest.\n5. **Bear Co.** $8,000 of interest income and no deduction for the dividend, so taxable income rises by $8,000.\n6. **Alex.** An $8,000 dividend, and the deemed interest is personal interest (the boat), which is not deductible, so AGI rises by $8,000.\n\nAnswer: $8,000; $8,000.\n\nName the relationship first: gift, compensation, or dividend. Only compensation gives the lender an offsetting deduction.",
+      "followups": [
+        "What if the loan were outstanding only six months?",
+        "What if the applicable federal rate were 3%?",
+        "Who reports the $8,000 of deemed interest as income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00020.mcq-explain-choices": 1,
+    "MCQ-TCP-00020.mcq-concept": 1,
+    "MCQ-TCP-00020.mcq-steps": 1
+  }
+}

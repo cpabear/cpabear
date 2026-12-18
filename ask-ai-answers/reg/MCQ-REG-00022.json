@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00022",
+  "hash": "984087b988f3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00022.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a felony, punishable by up to 3 years in prison. Section 7206(2) makes it a felony to willfully aid or assist in, or advise on, the preparation of a return that is false or fraudulent as to any material matter, punishable by a fine and up to 3 years in prison.\n\n**A felony, punishable by up to 3 years in prison.** This is the answer. Casey willfully added fictitious charitable deductions, which make each return false as to a material matter, so each false return exposes her to prosecution.\n\n**A misdemeanor, punishable by up to 1 year in prison.** This is the crime of knowingly or recklessly disclosing return information under §7216. Preparing a false return is the more serious crime.\n\n**None, because the clients did not know the returns were false.** Section 7206(2) applies whether or not the taxpayer knew of the falsity. The crime turns on the preparer's own willfulness, and Casey acted willfully. Her clients' ignorance does not excuse her.\n\n**A felony, but only after the IRS assesses a §6694(b) penalty.** Criminal prosecution does not depend on any civil penalty. The government may prosecute whether or not the IRS has assessed one; the civil penalty and the crime are separate consequences of the same conduct.",
+      "followups": [
+        "What civil penalty would Casey face for these returns?",
+        "Could the government also bar Casey from preparing returns?",
+        "Does §7206(2) apply to someone who only advises?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00022.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests criminal liability for preparing false returns under §7206(2). In plain English, a preparer who deliberately puts false numbers on a client's return commits a serious federal crime, and the client's innocence is no defense for the preparer.\n\nThe rule: anyone who willfully aids or assists in, or advises on, the preparation of a return or other document that is false or fraudulent as to any material matter commits a felony, punishable by a fine and up to 3 years in prison. Three features matter:\n\n- **Willfulness is the preparer's.** It makes no difference whether the taxpayer knew the return was false.\n- **It reaches anyone,** not only paid preparers, who aids, assists, or advises.\n- **It stands apart from civil penalties.** Prosecution does not wait for, or depend on, a §6694(b) penalty.\n\nCompare the other crime in the chapter:\n\n| Crime | Conduct | Class and prison term |\n|---|---|---|\n| §7206(2) | Willfully aiding in a false return | Felony, up to 3 years |\n| §7216 | Knowingly or recklessly disclosing return information | Misdemeanor, up to 1 year |\n\nCasey willfully added fictitious charitable deductions to her clients' returns. Each return is false as to a material matter, so each exposes her to a felony charge with up to 3 years in prison, whether or not her clients knew and whether or not the IRS ever assesses a civil penalty. See [Injunctions and Criminal Prosecution](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#injunctions-and-criminal-prosecution).",
+      "followups": [
+        "Could Casey also owe a §6701 penalty?",
+        "Does §7206(2) reach someone who is not a paid preparer?",
+        "Can the IRS assess civil penalties and still prosecute?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00022.mcq-explain-choices": 2,
+    "MCQ-REG-00022.mcq-concept": 2,
+    "MCQ-REG-00022.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01464",
+  "hash": "2e99d991287e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01464.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. A divestiture makes sense when a unit is worth more to the company as cash it can redeploy at a higher return, so compare what the sale proceeds would earn with the cash flows the unit produces.\n\n**($120,000).** This assumes Panda would redeploy the unit's $6,500,000 book value: $6,500,000 × 12% = $780,000, less the $900,000 the unit produces. But the cash Panda would actually have to invest is the $8,000,000 sale price. Book value is an accounting figure, not cash.\n\n**$60,000.** This is the answer. The $8,000,000 of proceeds would earn $8,000,000 × 12% = $960,000 a year in the core business. Selling gives up the unit's $900,000 a year. The net advantage is $960,000 - $900,000 = $60,000 a year.\n\n**$960,000.** This counts what the proceeds would earn but forgets what Panda gives up. Once the unit is sold, its $900,000 of annual cash flows go with it, the lost revenue the chapter lists as a risk of divestitures.\n\n**$1,500,000.** This is the accounting gain on the sale, $8,000,000 - $6,500,000. It is a one-time figure that depends on book value. The decision turns on the cash each choice produces each year.\n\n| | Annual cash |\n|---|---|\n| Sell and reinvest at 12% | $960,000 |\n| Keep the unit | $900,000 |\n| Advantage of selling | $60,000 |\n\nThe unit's $4,000,000 of revenue does not enter the comparison; its cash flows already reflect it.",
+      "followups": [
+        "What price would make Panda indifferent to selling?",
+        "What other reasons can justify a divestiture?",
+        "How does a divestiture differ from an acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01464.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when selling a business unit makes sense.\n\nIn plain English, a divestiture turns a business unit into cash. That is worth doing when the unit no longer fits the strategy, is underperforming and absorbing resources, must be separated for regulatory reasons, or, as here, when the cash would earn more somewhere else. The comparison is an opportunity cost: keeping the unit means giving up what the sale proceeds could earn.\n\nThe rule: compare the return the proceeds would earn if redeployed with the cash flows the unit would keep producing. Book value and accounting gains do not drive the decision; cash does. The chapter frames the valuation question for a divestiture as whether the company is getting fair value for the unit.\n\nApplied to Panda: the buyer offers $8,000,000. Invested in Panda's core business at 12%, that cash would earn $960,000 a year. Keeping the unit brings $900,000 a year. Selling leaves Panda $60,000 a year better off, and it also lets Panda refocus on its core operations, since the unit no longer fits its strategy. The $6,500,000 book value and the $1,500,000 accounting gain do not enter the comparison, and neither does the unit's revenue, because its cash flows already reflect it.\n\nSee [Divestitures](/bar/business-analysis-prospective/economic-and-market-influences#divestitures).",
+      "followups": [
+        "What risks come with divesting a business unit?",
+        "Why are acquisition synergies often overestimated?",
+        "How do I value an acquisition target with multiples?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01464.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cash Panda would redeploy.** The sale brings $8,000,000.\n2. **Compute what it would earn.** $8,000,000 × 12% = $960,000 a year.\n3. **Find what selling gives up.** The unit produces $900,000 a year.\n4. **Compare.** $960,000 - $900,000 = $60,000 a year in favor of selling.\n5. **Set aside the accounting figures.** The $6,500,000 book value, the $1,500,000 gain, and the $4,000,000 of revenue do not affect the cash comparison.\n\nSelling gives Panda a net advantage of $60,000 a year. On the exam, compare cash with cash: what the proceeds would earn against what the unit produces.",
+      "followups": [
+        "At what offer price would selling break even?",
+        "What if Panda could earn only 10% on the proceeds?",
+        "Why doesn't the accounting gain matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01464.mcq-explain-choices": 1,
+    "MCQ-BAR-01464.mcq-concept": 1,
+    "MCQ-BAR-01464.mcq-steps": 1
+  }
+}

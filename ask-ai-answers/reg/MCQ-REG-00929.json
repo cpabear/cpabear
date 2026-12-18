@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00929",
+  "hash": "ed32d131edd1",
+  "answers": [
+    {
+      "id": "MCQ-REG-00929.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Dee. For an individual with an automatic extension, reasonable cause for late payment is presumed for the extension period only if at least 90% of the tax shown on the return was paid by the original due date and the balance is paid with the return, filed by the extended due date.\n\n**Ava, 88% paid, balance with her August 1 return.** Ava filed and paid within the extension, but she paid only 88% by April 15, short of 90%. The failure-to-pay penalty runs on her balance from April 15 until August 1.\n\n**Ben, 95% paid, filed September 1, paid in November.** Ben paid enough by April 15 and filed on time, but the balance must be paid with the return. Paying it later loses the presumption.\n\n**Cy, 96% paid, balance with his November 20 return.** Cy paid enough by April 15, but his return was due by October 15. A return filed after the extended due date does not qualify, and Cy is also exposed to the failure-to-file penalty.\n\n**Dee, 92% paid, balance with her October 10 return.** This is the answer. Dee paid at least 90% by April 15 and paid the rest with a return filed before October 15, so reasonable cause is presumed and no failure-to-pay penalty applies for the extension period.\n\nEven Dee owes interest on her balance from April 15 until October 10. Interest compensates the government for money it was owed and did not have, and reasonable cause does not excuse it.",
+      "followups": [
+        "How would Ava's failure-to-pay penalty be computed?",
+        "Does a corporation get a similar presumption?",
+        "Can the IRS waive Dee's interest for reasonable cause?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00929.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between an extension to file and an extension to pay, and the presumption that softens it.\n\nThe idea: Form 4868 gives an individual 6 more months to file, but not to pay. Tax still owed after April 15 accrues interest, and the failure-to-pay penalty can run on it from April 15. The regulations ease the penalty for taxpayers who paid nearly everything on time and settle up when they file.\n\nThe rule: for an individual with an automatic extension, reasonable cause is presumed for the extension period, so no failure-to-pay penalty applies for it, if both of these are true:\n\n1. The tax paid by the original due date, through withholding, estimated payments, and any payment sent with the extension request, is at least 90% of the tax shown on the return.\n2. The balance due is paid with the return, filed by the extended due date.\n\nInterest still runs on the unpaid balance from the original due date either way.\n\nApplied here: Dee paid 92% by April 15 and the balance with a return filed October 10, so she meets both conditions. Ava fails the 90% test, Ben fails the payment-with-the-return condition, and Cy fails the extended-due-date condition.\n\nThe chapter's section on [Extensions and the Failure-to-Pay Penalty](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#extensions-and-the-failure-to-pay-penalty) works an example with the 90% test.",
+      "followups": [
+        "What if Dee had paid exactly 90% by April 15?",
+        "Does the extension stop the failure-to-file penalty?",
+        "What rate of interest applies to Dee's balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00929.mcq-explain-choices": 1,
+    "MCQ-REG-00929.mcq-concept": 1
+  }
+}

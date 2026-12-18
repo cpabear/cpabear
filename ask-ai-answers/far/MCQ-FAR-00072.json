@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00072",
+  "hash": "0abd317e2465",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00072.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $57,000. Year 2 OCI is a $3,000 loss net of tax, which reduces the $60,000 beginning AOCI.\n\n**$57,000.** This is the answer. Three items are OCI: the $24,000 AFS gain, less the $8,000 reclassification adjustment, less the $20,000 actuarial loss, a $4,000 loss before tax. Net of 25% tax, that is $4,000 × 75% = $3,000. AOCI is $60,000 - $3,000 = $57,000.\n\n**$63,000.** This leaves out the reclassification adjustment: ($24,000 - $20,000) × 75% = $3,000, added to $60,000. The $8,000 gain was realized and moved into net income, so it must come out of AOCI, or it would be counted twice.\n\n**$64,500.** This includes the gain on equity securities: ($24,000 + $10,000 - $8,000 - $20,000) × 75% = $4,500, added to $60,000. Equity securities with readily determinable fair values are measured at fair value through net income, so their $10,000 gain reaches retained earnings, not AOCI.\n\n**$72,000.** This leaves out the actuarial loss, as if it went straight to pension expense: ($24,000 - $8,000) × 75% = $12,000, added to $60,000. Net actuarial gains and losses are recognized first in OCI and amortized into pension expense later.\n\nAOCI is reported net of tax, so every OCI item is taken at 75% of its pretax amount before it is combined with the beginning balance.",
+      "followups": [
+        "Why does the reclassification adjustment reduce OCI?",
+        "Where does the $10,000 equity securities gain end up?",
+        "How would AOCI be broken down by component?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00072.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how OCI accumulates in equity. Each period's OCI, net of tax, flows into accumulated other comprehensive income (AOCI), a separate component of stockholders' equity, the way net income flows into retained earnings. AOCI decreases when an item is reclassified into net income.\n\nSo ending AOCI is the beginning balance, plus the year's OCI items, less reclassifications, all net of tax. For Bear, sort the four items first:\n\n| Item | Before tax | In OCI? |\n|---|---:|---|\n| Unrealized gain on AFS debt securities | $24,000 | Yes, adds |\n| Reclassification of a realized AFS gain | 8,000 | Yes, subtracts |\n| Net actuarial loss | 20,000 | Yes, subtracts |\n| Gain on equity securities | 10,000 | No, net income |\n\nOCI before tax is $24,000 - $8,000 - $20,000 = a $4,000 loss. Its tax effect at 25% is a $1,000 benefit, so OCI net of tax is a $3,000 loss, and AOCI falls from $60,000 to $57,000.\n\nThe reclassification is the step most often missed. The $8,000 gain was in OCI when it arose. When the securities were sold, it moved into net income, so it leaves OCI in the same year and comprehensive income counts it only once.\n\nThat is why AOCI is $57,000. See [Accumulated Other Comprehensive Income](/far/financial-statement-presentation/comprehensive-income#accumulated-other-comprehensive-income).",
+      "followups": [
+        "What if Bear presented the items before tax?",
+        "How does AOCI differ from retained earnings?",
+        "When does the actuarial loss leave AOCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00072.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the OCI items.** The AFS gain, the reclassification adjustment, and the net actuarial loss. The $10,000 gain on equity securities is in net income, so leave it out.\n2. **Net them before tax.** $24,000 - $8,000 - $20,000 = -$4,000, a $4,000 loss.\n3. **Apply the tax.** The tax effect is $4,000 × 25% = $1,000, a benefit, so OCI net of tax is a loss of $4,000 - $1,000 = $3,000.\n4. **Roll AOCI forward.** The beginning balance is already net of tax: $60,000 - $3,000 = $57,000.\n\nThe answer is $57,000.\n\nOn the exam, check that the beginning AOCI and the year's items are on the same tax basis before you combine them. Here the beginning balance is net of tax and the items are before tax.",
+      "followups": [
+        "What if the beginning AOCI were a debit balance?",
+        "How are reclassifications disclosed in the notes?",
+        "What if the tax rate were 30%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00072.mcq-explain-choices": 1,
+    "MCQ-FAR-00072.mcq-concept": 1,
+    "MCQ-FAR-00072.mcq-steps": 1
+  }
+}

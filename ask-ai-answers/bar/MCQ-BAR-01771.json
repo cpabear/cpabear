@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01771",
+  "hash": "51a44943e3bc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01771.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is bonds payable issued to build a courthouse. Net position includes capital assets and long-term debt; fund balance, measured on current financial resources, leaves both out.\n\n**Cash restricted to road repairs.** Cash is a current financial resource, so it appears in both measures. In the governmental funds it is part of restricted fund balance, and in the government-wide statements it is part of restricted net position, because the grantor, an external party, restricts it.\n\n**Supplies inventory.** The governmental funds report supplies inventory as an asset, classified in nonspendable fund balance because of its form. The government-wide statements report it too, so it is in both.\n\n**Accounts payable due in January.** A liability that will be paid early in the next year is paid from current financial resources, so the funds report it. The government-wide statements report it as well, so it is in both.\n\n**Bonds payable for a courthouse.** This is the answer. Long-term debt is not paid from current financial resources, so the governmental funds leave it off their balance sheet. The government-wide statements, on the economic resources measurement focus and accrual basis, report the bonds as a liability, and they reduce net position. Because the bonds built a capital asset, they reduce net investment in capital assets in particular.\n\n| | Net position | Fund balance |\n|---|---|---|\n| Measurement focus and basis | Economic resources, accrual | Current financial resources, modified accrual |\n| Capital assets and long-term debt | Included | Left out |\n| Where it appears | Government-wide, proprietary, and fiduciary statements | Governmental fund balance sheets |",
+      "followups": [
+        "How does the courthouse itself appear in each statement?",
+        "Why do deferred outflows of resources increase net position?",
+        "What are the five classifications of fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01771.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between net position and fund balance. Both are a residual, what is left of resources after obligations, but they are measured differently.\n\nNet position is measured on the economic resources measurement focus and accrual basis. It appears in the government-wide statement of net position and in proprietary and fiduciary fund statements, and it counts everything the government owns and owes, including capital assets and long-term debt. Net position equals assets plus deferred outflows of resources, less liabilities and deferred inflows of resources.\n\nFund balance is measured on the current financial resources measurement focus and modified accrual basis. It appears on the governmental funds' balance sheets and counts only current resources and the claims that will be paid from them. Capital assets and long-term debt are left out.\n\nSo an item that is current, such as cash, supplies inventory, or a payable due next month, appears in both measures. A long-term item, such as a capital asset or bonds payable, appears only in net position. Bear City's courthouse bonds are long-term debt, so they reduce the net position of governmental activities but never touch the fund balance of the governmental funds.\n\nThe chapter compares the two side by side in [Net Position vs. Fund Balance](/bar/governmental-transactions-and-items/net-position-and-components#net-position-vs-fund-balance).",
+      "followups": [
+        "Does a proprietary fund report net position or fund balance?",
+        "Why can unrestricted net position be negative?",
+        "What are the three components of net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01771.mcq-explain-choices": 1,
+    "MCQ-BAR-01771.mcq-concept": 1
+  }
+}

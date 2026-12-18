@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00839",
+  "hash": "02cc85ee2f8d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00839.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that any of the 30 employees could authorize transfers in Grizzly's name. On a blockchain, the private key is what authorizes a participant's transactions, so whoever can read Grizzly's key can act as Grizzly.\n\n**Other members could alter Grizzly's earlier payment records.** Each block carries a cryptographic hash of the block before it, so changing an old record would break the chain and be obvious to everyone. That protection comes from the chain's structure and does not depend on where Grizzly keeps its key.\n\n**The network could stop reaching consensus on new blocks.** The consensus mechanism is the set of rules the participants follow to agree which new blocks are valid. It works across the whole network, and one member's key storage has no effect on it.\n\n**The interface could drop settled payments during the nightly import.** Dropped or duplicated records are a real interface risk, met with record counts, control totals, and reconciliation of the imported data to the ledger. But that risk exists however the key is stored, so it is not the risk this arrangement creates.\n\n**Any of the 30 employees could authorize transfers in Grizzly's name.** This is the answer. A private key on a shared drive is like a signed blank check left on a common desk. Any employee who opens the file can send Grizzly's payments, and the blockchain will treat each transfer as authorized. The key should be held only by the people whose job requires it, in storage protected from everyone else.",
+      "followups": [
+        "Does a blockchain replace Grizzly's general ledger?",
+        "What is a smart contract?",
+        "How do permissioned and public blockchains differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00839.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a blockchain fits with a company's ERP and accounting systems, and which questions still need answering when it does. A blockchain is a ledger shared across a network of participants. Each block carries a hash of the block before it, so altering an old record breaks the chain visibly, and a consensus mechanism decides which new blocks are valid. A permissioned blockchain limits participation to approved members.\n\nFor the exam, a blockchain is one more system that exchanges data with the ERP system through an interface. It does not replace the company's own books, and the chapter lists the questions that still apply: is the data coming from the blockchain complete and accurate, does it reconcile to the ledger, and who controls the private keys that authorize transactions?\n\nGrizzly's facts raise the last question. Its transfers are authorized with a private key, and the key sits in a file that 30 accounting employees can open. The blockchain's own protections, hashing and consensus, do nothing about this: they guard the records once they are added, not who may add them in Grizzly's name. Anyone with the key can authorize a transfer, so the key needs the care of a bank password, limited to the people who need it.\n\nSee [Blockchain](/isc/information-systems/enterprise-and-accounting-information-systems#blockchain).",
+      "followups": [
+        "Does hashing prove a recorded shipment actually happened?",
+        "What interface controls does a blockchain import need?",
+        "What is a consensus mechanism?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00839.mcq-explain-choices": 1,
+    "MCQ-ISC-00839.mcq-concept": 1
+  }
+}

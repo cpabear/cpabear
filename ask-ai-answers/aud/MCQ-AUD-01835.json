@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01835",
+  "hash": "3181a47e3dba",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01835.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an audit of Bear's Year 2 financial statements. The assurance on pro forma financial information cannot exceed the assurance on the historical statements it is built on, so an examination requires audited historical statements.\n\n**An alert restricting the report's use to the lender.** A restricted-use alert controls who may read a report. It does nothing to the assurance on Bear's historical statements, which remain reviewed, so the pro forma information still could be reviewed but not examined.\n\n**An audit of Bear's Year 2 financial statements.** This is the answer. Once Bear's statements are audited, the historical base carries reasonable assurance, and AT-C 310 allows an examination of the pro forma information built on it.\n\n**An audit of the furniture division's results alone.** The pro forma information starts from Bear's statements as a whole and removes the division from them. The remaining historical amounts would still have only review-level assurance, so auditing the division alone leaves the limit in place.\n\n**Disclosure in the report that the statements were only reviewed.** Disclosure tells readers about the limit but does not lift it. Reviewed statements support a review of the pro forma information, not an examination.\n\n| Historical statements | Pro forma engagements under AT-C 310 |\n|---|---|\n| Audited | Examination or review |\n| Reviewed | Review only |\n\nThe date of the sale and the lender's request do not change the rule: what matters is the assurance on the historical statements.",
+      "followups": [
+        "What does a pro forma examination opinion cover?",
+        "How does the rule work for a business combination?",
+        "Can an accountant compile pro forma financial information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01835.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the link between the assurance on pro forma financial information and the assurance on the historical statements it starts from.\n\nThe idea: pro forma information takes historical statements and adjusts them as if a transaction, such as Bear's sale of its division, had happened earlier. The adjustments rest on the historical numbers, so the CPA cannot give more comfort on the result than anyone has given on the starting point.\n\nThe rule, under AT-C 310: a practitioner may examine or review pro forma financial information. The historical statements it is built on must have been audited or reviewed, and the assurance on the pro forma information cannot exceed the assurance on those statements. An examination of pro forma information therefore requires audited historical statements. For a business combination, the test applies to each significant constituent part, and the lowest level among them sets the limit. An accountant can also compile pro forma information, but that is an SSARS engagement under AR-C 120.\n\nApplied to Bear: its Year 2 statements were reviewed, so a CPA could review the pro forma information now but could not examine it. The lender wants an examination, so Bear's Year 2 statements must first be audited. A restricted-use alert or a disclosure in the report does not change the assurance on the historical base, and auditing the division alone leaves the rest of Bear's statements at review level.\n\nSee [Pro Forma Financial Information](/aud/attestation-and-review-engagements/attestation-engagements#pro-forma-financial-information) for the rule and an example.",
+      "followups": [
+        "What if Bear had acquired a company instead of selling one?",
+        "Does the pro forma examination recheck the historical amounts?",
+        "What does \"not necessarily indicative\" mean in the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01835.mcq-explain-choices": 1,
+    "MCQ-AUD-01835.mcq-concept": 1
+  }
+}

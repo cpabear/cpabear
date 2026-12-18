@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00802",
+  "hash": "8b4c1e2a848e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00802.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that management disclosed all related parties it is aware of. Because the risk with related parties is that management leaves something out, the written representations include management's statement that it has disclosed to the auditor the identity of all related parties and all related party relationships and transactions of which it is aware, and that they are appropriately accounted for and disclosed.\n\n**That management disclosed all related parties it is aware of.** This is the answer. Management puts on the record that it has told the auditor everything it knows about its related parties.\n\n**That all related party transactions were on arm's-length terms.** Related party transactions often are not at arm's length, and a claim that they were needs evidence, not just management's word. It is not a standard representation.\n\n**That the auditor's procedures found every related party.** Representations are management's statements about its own knowledge and the financial statements. Management cannot vouch for the results of the auditor's work.\n\n**That each related party is able to pay the balance it owes.** A related party's ability to pay is evaluated with evidence, such as the party's financial statements, not with a representation from Bear's management.\n\nThat the auditor has already tested the two identified related parties does not change the representation. It covers every related party management is aware of, not just the two on the list.",
+      "followups": [
+        "What does the auditor tell those charged with governance?",
+        "Can a representation replace testing related party transactions?",
+        "How does the auditor assess a related party's ability to pay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00802.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what management's written representations say about related parties.\n\nIn plain English, the auditor cannot know all of management's relationships, so it asks management to put on the record that it has told the auditor everything it knows. The representation includes management's statement that:\n\n- it has disclosed to the auditor the identity of all related parties and all related party relationships and transactions of which it is aware, and\n- those relationships and transactions have been appropriately accounted for and disclosed.\n\nTwo limits shape what belongs in it. A representation covers management's own knowledge and its financial statements, so management cannot vouch for what the auditor found. And it does not replace evidence where evidence is required:\n\n| Matter | Settled by |\n|---|---|\n| All known related parties were disclosed to the auditor | Management's written representation |\n| Arm's-length terms | Evidence that substantiates the claim |\n| A related party's ability to pay a large balance | Evidence, such as the party's financial statements |\n\nFor Bear, the representation that belongs in the letter is that management disclosed all related parties it is aware of. See [Representations and Communications](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#representations-and-communications).",
+      "followups": [
+        "What must an issuer's auditor tell the audit committee?",
+        "Why does the wording say \"of which it is aware\"?",
+        "Why can't management simply represent arm's-length terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00802.mcq-explain-choices": 1,
+    "MCQ-AUD-00802.mcq-concept": 1,
+    "MCQ-AUD-00802.mcq-remember": 1
+  }
+}

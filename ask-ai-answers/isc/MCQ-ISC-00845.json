@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00845",
+  "hash": "fd50fa3d2f35",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00845.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the approval control is implemented as the narrative describes. A walkthrough of one transaction shows that a control exists and was performed as documented on that transaction. It does not show how the control worked all year.\n\n**It operated effectively for all 900 changes during the year.** One traced transaction says nothing about the other 899. To conclude that the approval operated throughout the period, the auditor would test a sample of the year's changes, which is a test of operating effectiveness, not a walkthrough.\n\n**It is implemented as the narrative describes.** This is the answer. The traced change followed every documented step and carries the payroll manager's approval, with her user ID and the date. That is evidence that the control exists in the process and is performed as documented.\n\n**Its documentation is out of date and needs revision.** Out-of-date documentation is a conclusion for a walkthrough that finds the process has moved away from its narrative. Here every step, document, and person matched.\n\n**It is missing from the design of the process.** A design gap means no control addresses a risk. The approval is in the narrative and was observed on the change traced, so it is part of the design.\n\nThe walkthrough classifications (out-of-date documentation, an inefficient step, a missing control, or a deviation) apply to differences. When there are none, the walkthrough supports implementation, and the auditor still needs tests of operating effectiveness for the period.",
+      "followups": [
+        "How should a skipped documented approval be classified?",
+        "What documentation does a walkthrough compare against?",
+        "What is an inefficient step in a walkthrough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00845.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a walkthrough can and cannot show. Organizations document their processes in flowcharts, business process diagrams, and narratives. To reconcile what actually happens with that documentation, the auditor performs a walkthrough: trace a transaction from initiation through processing, recording, and reporting, and compare each observed step, document, person, and tool with the documentation.\n\nEach difference is sorted as out-of-date documentation, an inefficient step, a control missing from the design, or a documented control that was not performed. The chapter adds a limit: a walkthrough shows only that a control is implemented, not that it operated throughout a period.\n\nPolar's walkthrough found no differences. The traced pay rate change matched the narrative at every step and carried the payroll manager's approval with her user ID and the date. So the documentation is current and the approval control is implemented. What the walkthrough cannot say is whether the approval was given on the other 899 changes. That needs a test of operating effectiveness, such as examining a sample of changes from across the year for the manager's approval.\n\nSee [Reconciling Actual Processes to Documented Procedures](/isc/information-systems/enterprise-and-accounting-information-systems#reconciling-actual-processes-to-documented-procedures).",
+      "followups": [
+        "When is a difference out-of-date documentation?",
+        "What is BPMN?",
+        "How does a design deficiency differ from a deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00845.mcq-explain-choices": 1,
+    "MCQ-ISC-00845.mcq-concept": 1
+  }
+}

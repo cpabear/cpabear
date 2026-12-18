@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00372",
+  "hash": "1d8246942f59",
+  "answers": [
+    {
+      "id": "MCQ-REG-00372.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. A customer list is a Section 197 intangible, amortized straight-line over 180 months beginning with the month it is acquired, and Cub acquired the list when the purchase closed in September. $270,000 ÷ 180 = $1,500 a month, for September through December: $1,500 × 4 = $6,000.\n\n**$6,000.** This is the answer. The $270,000 cost includes the deposit, and amortization starts with the month of closing.\n\n**$9,000.** This takes half a year, as if the half-year convention applied: $18,000 × ½. Section 197 intangibles are amortized monthly from the month acquired, with no convention.\n\n**$16,500.** This starts amortization in February, the month of the letter of intent and the deposit, as the draft did: $1,500 × 11. A letter of intent and a deposit do not transfer the list; Cub acquired it when the purchase closed.\n\n**$18,000.** This claims a full year of amortization: $270,000 ÷ 15. Amortization starts in the month the intangible is acquired, so 2026 gets only 4 months.",
+      "followups": [
+        "Is the $25,000 deposit amortized separately?",
+        "Would tax software flag the February start date?",
+        "Where is the amortization deducted on Form 1120?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00372.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when Section 197 amortization begins, and why the review has to go back to the source documents.\n\nA customer list bought from another business is a Section 197 intangible, amortized straight-line over 180 months beginning with the month it is **acquired**. There is no half-year or other convention. A letter of intent and a deposit show that a deal is coming, but the buyer acquires the list when the purchase closes.\n\n| Event | Date | Starts amortization? |\n|---|---|---|\n| Letter of intent and $25,000 deposit | February 2026 | No |\n| Purchase closes, $270,000 in total | September 10, 2026 | Yes |\n\nThe deposit is part of the $270,000 cost, so the monthly amount is $270,000 ÷ 180 = $1,500, and 2026 has September through December: $1,500 × 4 = $6,000. The draft's February start overstates 2026 by $1,500 × 7 = $10,500.\n\nSoftware cannot catch this error: a February start date looks perfectly normal, and only the purchase agreement shows the closing. Kodiak's customer list in the exercise has the same error. See [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "How did the same error change Kodiak's amortization?",
+        "Is a customer list reported as depreciation or amortization?",
+        "What if the closing had slipped to January 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00372.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the asset.** A purchased customer list is a Section 197 intangible: 180 months, straight-line, from the month acquired.\n2. **Find the cost.** $270,000, which already includes the $25,000 deposit.\n3. **Find the start month.** The list was acquired when the purchase closed on September 10, not when the letter of intent was signed in February.\n4. **Compute the monthly amount.** $270,000 ÷ 180 = $1,500.\n5. **Count the months.** September through December = 4.\n6. **Compute 2026 amortization.** $1,500 × 4 = $6,000.\n\nThe answer is $6,000. On the exam, when a stem gives several dates for an intangible, look for the one that transfers ownership; Section 197 counts from that month.",
+      "followups": [
+        "What is Cub's 2027 amortization for the list?",
+        "How much did the draft overstate 2026 amortization?",
+        "What if the closing had been on September 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00372.mcq-explain-choices": 1,
+    "MCQ-REG-00372.mcq-concept": 1,
+    "MCQ-REG-00372.mcq-steps": 1
+  }
+}

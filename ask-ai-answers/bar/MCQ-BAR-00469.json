@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00469",
+  "hash": "01f065a8ca7f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00469.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. Cub Mining's $2,800,000 of identifiable net assets exceeds the $2,000,000 paid plus the $500,000 fair value of the noncontrolling interest by $300,000, and that excess is a bargain purchase gain.\n\n**$0.** This treats the excess as negative goodwill that reduces the amounts assigned to the acquired assets. U.S. GAAP does not do that. Kodiak first rechecks that it identified and measured every asset and liability correctly, and any excess that remains is a bargain purchase gain in earnings.\n\n**$240,000.** This compares the price with Kodiak's 80% share of the identifiable net assets: 80% × $2,800,000 = $2,240,000, and $2,240,000 - $2,000,000 = $240,000. Kodiak consolidates all of Cub Mining's identifiable net assets, so the comparison is for the whole acquiree, with the noncontrolling interest at fair value.\n\n**$300,000.** This is the answer. $2,000,000 + $500,000 - $2,800,000 = ($300,000), a negative result for goodwill. The reassessment confirmed the amounts, so the $300,000 is a gain, and no goodwill is recognized.\n\n**$800,000.** This leaves out the noncontrolling interest: $2,800,000 - $2,000,000 = $800,000. Like goodwill, a bargain purchase is measured for the whole acquiree, so the $500,000 fair value of the noncontrolling interest is added to the consideration.\n\nThe owners' need to sell quickly explains why a bargain was possible; it does not change the computation.",
+      "followups": [
+        "What if Kodiak had paid $2,400,000 instead?",
+        "What entry records the acquisition of Cub Mining?",
+        "What if the reassessment found an unrecorded liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00469.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a bargain purchase: a business combination in which the acquirer pays less than the fair value of the identifiable net assets it gains control of.\n\nThe goodwill formula covers it. Goodwill is the consideration transferred, plus the fair value of the noncontrolling interest and of any previously held interest, less the fair value of the identifiable net assets. When that result is negative, there is no goodwill. A bargain is unusual, often the result of a forced sale like this one, so the acquirer first rechecks that it identified and measured every asset and liability correctly. Any excess that remains is a bargain purchase gain in earnings, not negative goodwill.\n\n| | Amount |\n|---|---:|\n| Consideration transferred for 80% | $2,000,000 |\n| Fair value of the 20% noncontrolling interest | 500,000 |\n| Total for 100% of Cub Mining | $2,500,000 |\n| Fair value of identifiable net assets | 2,800,000 |\n| Bargain purchase gain | $300,000 |\n\n```journal\nApr 1, Year 2\nDr. Identifiable Net Assets of Cub Mining[a] 2,800,000\nCr. Cash[a] 2,000,000\nCr. Noncontrolling Interest[e] 500,000\nCr. Gain on Bargain Purchase[g] 300,000\n```\n\nKodiak confirmed the amounts, so it recognizes the $300,000 gain and no goodwill. See [Example: Bear Co. Acquires Cub Entertainment](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-bear-co-acquires-cub-entertainment), which ends with the bargain purchase rule.",
+      "followups": [
+        "What if the noncontrolling interest were worth $900,000?",
+        "Where does the bargain purchase gain appear?",
+        "How would a previously held interest change this computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00469.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add up the fair value of the whole ownership.** Consideration for 80%: $2,000,000. Fair value of the 20% noncontrolling interest: $500,000. Total: $2,500,000.\n2. **Compare with the identifiable net assets.** $2,500,000 - $2,800,000 = ($300,000). The result is negative, so there is no goodwill.\n3. **Check the reassessment.** Kodiak rechecked that every asset and liability was identified and measured correctly and confirmed the amounts.\n4. **Recognize the excess as a gain.** $2,800,000 - $2,500,000 = $300,000 bargain purchase gain in earnings.\n\nThe answer is $300,000.\n\nOn the exam, run the goodwill formula the same way whether you expect goodwill or a gain; a negative result that survives the reassessment is a bargain purchase gain.",
+      "followups": [
+        "Why must Kodiak recheck the amounts before recording a gain?",
+        "What if Kodiak had bought 100% for $2,500,000?",
+        "Is any goodwill tested for impairment after this acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00469.mcq-explain-choices": 1,
+    "MCQ-BAR-00469.mcq-concept": 1,
+    "MCQ-BAR-00469.mcq-steps": 1
+  }
+}

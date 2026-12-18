@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00513",
+  "hash": "47b582a64f7a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00513.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $562,000. A payment to a customer reduces the transaction price unless it buys a distinct good or service, and even then, any amount paid above that good or service's fair value reduces it too.\n\n**$562,000.** This is the answer. The $30,000 shelf placement fee buys nothing distinct, so all of it reduces revenue. The advertising is a distinct service worth $12,000, so Bear expenses $12,000 as advertising, and the $20,000 - $12,000 = $8,000 excess reduces revenue. $600,000 - $30,000 - $8,000 = $562,000.\n\n**$570,000.** This reduces revenue by the shelf fee alone, $600,000 - $30,000, and expenses the whole $20,000 advertising payment. Only the $12,000 fair value of the advertising is an expense. The $8,000 paid above it is a price concession to Grizzly.\n\n**$580,000.** This reverses the two payments: it expenses the shelf fee and treats the whole advertising payment as a price reduction, $600,000 - $20,000. The shelf fee is the one that buys nothing distinct, so all of it reduces revenue, while only the $8,000 excess of the advertising payment does.\n\n**$600,000.** This treats both payments as expenses. Payments to a customer reduce the transaction price by default; only a payment for a distinct good or service, up to its fair value, is an expense.",
+      "followups": [
+        "What if the advertising's fair value could not be estimated?",
+        "Why isn't shelf placement a distinct service?",
+        "How is share-based consideration to a customer measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00513.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When a seller pays its own customer, the payment usually amounts to a discount on what the customer buys. It is **consideration payable to a customer**, and it **reduces the transaction price**. Slotting fees and shelf placement fees are the classic examples: the retailer gives the seller nothing it could buy separately.\n\nThe exception is a payment for a **distinct good or service** the seller receives from the customer, such as advertising the retailer performs for it. That part is a purchase, recorded as an expense, but only up to the fair value of what is received:\n\n| Payment | Treatment |\n|---|---|\n| For nothing distinct | Reduces revenue in full |\n| For a distinct good or service, up to its fair value | Expense |\n| For a distinct good or service, above its fair value | Excess reduces revenue |\n| For a distinct good or service whose fair value cannot be reasonably estimated | Reduces revenue in full |\n\nFor Bear:\n\n- Shelf placement, $30,000: nothing distinct, so it reduces revenue.\n- In-store advertising, $20,000: distinct, with a fair value of $12,000. Bear expenses $12,000, and the $8,000 excess reduces revenue.\n\nRevenue is $600,000 - $30,000 - $8,000 = $562,000. See [Consideration Payable to a Customer](/far/special-topics-and-transactions/revenue-recognition#consideration-payable-to-a-customer).",
+      "followups": [
+        "What journal entry records the shelf placement fee?",
+        "Do cooperative advertising allowances always reduce revenue?",
+        "How do warrants issued to a customer affect revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00513.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with gross sales.** $600,000.\n2. **Classify the shelf fee.** Prominent shelf placement gives Bear nothing distinct, so the $30,000 is consideration payable to a customer: reduce revenue by $30,000.\n3. **Classify the advertising payment.** In-store advertising is a distinct service with a fair value of $12,000, so Bear expenses $12,000 as advertising.\n4. **Find the excess.** $20,000 - $12,000 = $8,000 paid above fair value. It reduces revenue.\n5. **Compute revenue.** $600,000 - $30,000 - $8,000 = $562,000.\n\nOf the $50,000 paid to Grizzly, $12,000 is advertising expense and $38,000 reduces revenue.\n\nOn the exam, split each payment to a customer into the part that buys something distinct at fair value (an expense) and the rest (a reduction of revenue).",
+      "followups": [
+        "What if the advertising payment had been exactly $12,000?",
+        "How would Bear record the advertising payment?",
+        "Are slotting fees ever treated as an expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00513.mcq-explain-choices": 1,
+    "MCQ-FAR-00513.mcq-concept": 1,
+    "MCQ-FAR-00513.mcq-steps": 1
+  }
+}

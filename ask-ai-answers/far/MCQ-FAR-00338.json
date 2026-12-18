@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00338",
+  "hash": "3c3bfa52cb44",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00338.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. Severance paid under an established practice falls under ASC 712, so it is accrued when payment is probable and the amount is reasonably estimable, even before employees are told. The one-time bonus falls under ASC 420 and is not a liability until it is communicated.\n\n**$0.** This waits until employees are notified. That is the rule for one-time benefits under ASC 420. Grizzly's severance comes from a long-standing practice its employees know of, so ASC 712 applies, and both of its conditions are met at year-end.\n\n**$72,000.** This spreads the severance over the five months to the closing date, $180,000 × 2/5, the way ASC 420 spreads one-time benefits that require service beyond the minimum retention period. Severance under an established practice is not spread that way. It is accrued in full once it is probable and estimable.\n\n**$90,000.** This accrues the one-time bonus instead of the severance, applying each rule to the wrong benefit. The bonus will not be communicated until January, Year 2, so it is not a liability at December 31, Year 1. The severance is.\n\n**$180,000.** This is the answer. Management decided on November 1 to close the plant, and payment of $180,000 under the established practice is probable and reasonably estimable at year-end.\n\nThe fact that employees have not yet been told points toward the ASC 420 rule, but it matters only for the bonus, not for the severance.",
+      "followups": [
+        "When will Grizzly start recognizing the $90,000 bonus?",
+        "Would a written severance plan be treated the same way?",
+        "What if the severance amount couldn't be estimated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00338.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which standard governs termination benefits, because the two standards have different triggers.\n\nIn plain English: if a company has always paid severance a certain way and employees expect it, the severance is not a new promise. It is part of the deal employees already have, so the company accrues it as soon as payment is probable and the amount can be estimated. A one-time benefit, created just for this closing, is a new promise, and it does not exist until employees are told about it.\n\n| Benefit | Standard | Recognized |\n|---|---|---|\n| Severance under an ongoing plan or established practice | ASC 712 | When payment is probable and the amount is reasonably estimable, even before employees are notified |\n| One-time termination benefits | ASC 420 | When communicated to employees; spread over future service if they must work beyond the minimum retention period |\n\nApplied to Grizzly at December 31, Year 1:\n\n- **Severance, $180,000.** Established practice, probable, estimable: accrue in full.\n- **Retention bonus, $90,000.** One-time, to be communicated in January, Year 2: nothing yet. Grizzly begins recognizing it in Year 2, once it is communicated.\n\nThe liability for termination benefits is $180,000. See [Exit or Disposal Activities (ASC 420)](/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420).",
+      "followups": [
+        "How does the minimum retention period affect the bonus?",
+        "What makes a benefit \"one-time\" under ASC 420?",
+        "What entry records the severance accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00338.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the severance.** It follows a long-standing practice employees know of, so ASC 712 applies.\n2. **Test the ASC 712 conditions.** Payment is probable and $180,000 is reasonably estimable at December 31, Year 1. Accrue $180,000. Notice to employees is not required.\n3. **Classify the bonus.** It is a one-time benefit created for this closing, so ASC 420 applies.\n4. **Test the ASC 420 trigger.** The bonus is not communicated until January, Year 2. Accrue $0 in Year 1.\n5. **Add.** $180,000 + $0 = $180,000.\n\nThe answer is $180,000. On the exam, decide first whether a benefit is ongoing (a plan or established practice) or one-time. The standard follows from that, and each has its own trigger.",
+      "followups": [
+        "What if the bonus had been communicated on December 1?",
+        "Is the severance liability current or noncurrent?",
+        "What if the practice paid one week per year of service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00338.mcq-explain-choices": 1,
+    "MCQ-FAR-00338.mcq-concept": 1,
+    "MCQ-FAR-00338.mcq-steps": 1
+  }
+}

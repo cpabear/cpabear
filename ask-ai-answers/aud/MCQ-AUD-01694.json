@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01694",
+  "hash": "3e54fc15da1f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01694.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that absolute assurance is not attainable, even if every sale is examined. An audit provides reasonable assurance because of inherent limitations, and sampling is only one of them.\n\n**Examining every sale would give absolute assurance.** This treats sampling as the only reason an audit falls short of absolute assurance. Examining all 18,000 sales would remove sampling from the test of those transactions, but the other limitations remain: evidence would still be persuasive rather than conclusive, and a sale supported by forged documents or concealed through collusion could still pass every test.\n\n**Absolute assurance is not attainable.** This is right. The chapter names three inherent limitations. Financial reporting involves judgment, so Polar's estimates of credit losses and warranty costs cannot be measured precisely. Audit procedures have limits: evidence is persuasive rather than conclusive, and fraud may be concealed through collusion, forgery, or management override. And an audit must be timely and cost-effective. None of these goes away with more testing.\n\n**GAAS does not permit examining every item.** There is no such prohibition. An auditor may examine every item in a population when it judges that appropriate. Audits usually test on a sample basis because examining everything is rarely cost-effective, not because the standards forbid it.\n\n**Absolute assurance only under PCAOB standards.** Issuer audits under PCAOB standards also provide reasonable assurance. The inherent limitations apply to every audit, whichever standards govern it.\n\nThe automated processing of Polar's sales does not change the answer.",
+      "followups": [
+        "Does a fraud discovered later mean the audit failed?",
+        "What does reasonable assurance mean in an audit?",
+        "Does an audit opinion say management runs the business well?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01694.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why an audit provides reasonable rather than absolute assurance.\n\nThe idea: an audit's purpose is to increase the confidence users can place in the financial statements, through an opinion on whether they are fairly presented. That opinion rests on reasonable assurance, a high but not absolute level, because every audit has inherent limitations that extra work does not remove.\n\nThe chapter lists three:\n\n- **Financial reporting involves judgment.** Estimates such as useful lives, credit losses, and fair values cannot be measured precisely.\n- **Audit procedures have limits.** The auditor tests on a sample basis, evidence is persuasive rather than conclusive, and fraud may be concealed through collusion, forgery, or management override.\n- **An audit must be timely and cost-effective.** The auditor focuses on the areas of highest risk rather than examining everything.\n\nApplied to Polar: the board's request addresses only one part of the second limitation, sampling. Examining all 18,000 sales would still leave Polar's estimates of credit losses and warranty costs imprecise, evidence persuasive rather than conclusive, and concealed fraud possible. So absolute assurance is not attainable. What the standards demand is that the auditor plan and perform the audit to obtain reasonable assurance that the statements as a whole are free of material misstatement, whether due to fraud or error.\n\nThe chapter's section on [Purpose and Limits of an Audit](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#purpose-and-limits-of-an-audit) covers each limitation.",
+      "followups": [
+        "Why can collusion defeat procedures performed under GAAS?",
+        "Is detecting fraud within the scope of an audit?",
+        "Does an unmodified opinion promise the company will survive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01694.mcq-explain-choices": 1,
+    "MCQ-AUD-01694.mcq-concept": 1
+  }
+}

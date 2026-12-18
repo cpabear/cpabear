@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00603",
+  "hash": "407fa8e7f47b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00603.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Recover. Restoring data from clean backups, checking that systems work, and returning them to service are restoration activities, and Revision 3 places restoring assets and operations under the Recover function.\n\n**Protect.** Protect is part of the preparation layer, with Govern and Identify. It covers safeguards put in place before an incident, such as making the backups in the first place. Using those backups to restore operations after an incident belongs to a later function.\n\n**Detect.** Detect finds and analyzes possible incidents. Checking that restored systems work correctly can sound like monitoring, but it is part of returning them to service, not part of detecting an incident.\n\n**Respond.** Respond covers handling a detected incident, including containment and eradication. Illini has already done that work: it removed the ransomware and closed the flaw the attackers used. What remains is restoration, which comes next.\n\n**Recover.** This is the answer. Revision 3 maps Revision 2's containment, eradication, and recovery phase to two functions, Respond and Recover. Removing the ransomware and closing the flaw were Respond activities; restoring data from clean backups, verifying the systems, and returning them to service are Recover activities.\n\nThe stem's opening sentence is the key: it reports the Respond work as already finished, so only Recover is left.",
+      "followups": [
+        "Which Revision 2 phase did removing the ransomware belong to?",
+        "Where do lessons learned go under Revision 3?",
+        "Why restore from clean backups rather than the latest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00603.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how NIST SP 800-61 Revision 3 maps incident response onto the six functions of the NIST Cybersecurity Framework 2.0.\n\nRevision 3 treats incident response as part of everyday cybersecurity risk management. Govern, Identify, and Protect are the preparation layer: broader activities that also support incident response. Detect, Respond, and Recover are the incident response itself. NIST maps the old Revision 2 phases this way:\n\n| Revision 2 phase | CSF 2.0 functions in Revision 3 |\n|---|---|\n| Preparation | Govern, Identify, Protect |\n| Detection and analysis | Detect |\n| Containment, eradication, and recovery | Respond, Recover |\n| Post-incident activity | Identify (its Improvement category) |\n\nThe third row is the one to know for this question. Revision 2 kept containment, eradication, and recovery in a single phase; Revision 3 splits it. Containing the incident and removing the threat are Respond. Restoring assets and operations is Recover.\n\nIllini's work divides cleanly along that line. Removing the ransomware (eradication) and closing the flaw the attackers used were Respond. Restoring data from clean backups, checking that the systems work correctly, and returning them to service are restoration, so they are Recover. Protect may have produced the backups, and Detect would have found the attack, but neither describes what Illini is doing now. See [Phases of Incident Response](/isc/confidentiality-privacy-and-incident-response/incident-response#phases-of-incident-response).",
+      "followups": [
+        "Which functions make up Revision 3's preparation layer?",
+        "How does the chapter's Illini example map to Revision 2?",
+        "Which Trust Services criterion covers recovery from incidents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00603.mcq-explain-choices": 1,
+    "MCQ-ISC-00603.mcq-concept": 1,
+    "MCQ-ISC-00603.mcq-remember": 1
+  }
+}

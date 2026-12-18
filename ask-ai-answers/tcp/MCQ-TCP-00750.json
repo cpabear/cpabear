@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00750",
+  "hash": "eb35e28cfeeb",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00750.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. When business property is completely destroyed, the loss starts from its adjusted basis, even if its value had fallen below basis, and insurance reduces it.\n\n**$8,000.** This is the draft's figure, the $18,000 FMV before the flood less the $10,000 of insurance. Measuring from FMV fits property that is only damaged, where the loss is the lesser of the decline in FMV or the adjusted basis. For business property that is completely destroyed, the loss is its adjusted basis.\n\n**$15,000.** This is the answer. $25,000 adjusted basis - $0 salvage - $10,000 of insurance = $15,000. A business casualty loss has no $100 floor and no 10%-of-AGI limit, and it is reported on Form 4684, Section B.\n\n**$18,000.** This is the machine's FMV before the flood, with no reduction for insurance. The loss starts from adjusted basis, and the $10,000 reimbursement reduces it.\n\n**$25,000.** This is the adjusted basis with no reduction for the $10,000 the insurer paid. Reimbursements reduce a casualty loss.",
+      "followups": [
+        "What if the flood had only damaged the machine?",
+        "What if the insurer had paid $30,000 instead?",
+        "How is a claim still pending at year-end handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00750.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a casualty loss on business property is measured.\n\nThe measurement depends on how badly the property was hit:\n\n| Business property | Loss before reimbursement |\n|---|---|\n| Only damaged | Lesser of the decline in FMV or the adjusted basis |\n| Stolen or completely destroyed | Adjusted basis, less any salvage value, even if FMV had fallen below basis |\n\nEither way, insurance and other reimbursements reduce the loss, including a claim still pending at year-end if recovery is reasonably expected. A business casualty loss also has no $100 floor and no 10%-of-AGI limit.\n\nWhen a business asset is gone entirely, the whole unrecovered cost is lost, so the loss starts from adjusted basis. Grizzly's machine was completely destroyed with no salvage, so its loss is $25,000 - $10,000 = $15,000, reported on Form 4684, Section B.\n\nThe draft started from the $18,000 FMV, the measure that fits a partial loss, and understated the deduction by $7,000. The reviewer measures the loss from the insurance file: the adjuster's report, the settlement letter, and any appraisal of value before and after. The answer is $15,000. See [Casualties and Thefts on Form 4684](/tcp/property-transactions/how-to-review-asset-disposition-schedules#casualties-and-thefts-on-form-4684).",
+      "followups": [
+        "What if the machine had a $2,000 salvage value?",
+        "How is a later difference in the insurance settlement reported?",
+        "What happens when insurance exceeds the adjusted basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00750.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether the property was damaged or destroyed.** Completely destroyed, so the loss starts from adjusted basis, not the decline in FMV.\n2. **Start from adjusted basis.** $25,000.\n3. **Subtract salvage.** None: $25,000 - $0 = $25,000.\n4. **Subtract the insurance.** $25,000 - $10,000 = $15,000.\n5. **Apply limits.** Business property has no $100 floor and no 10%-of-AGI limit, so the loss stays $15,000.\n\nAnswer: $15,000.\n\nWhen a casualty question gives an FMV below basis, ask first whether the property was destroyed or only damaged. That one word decides which figure to start from.",
+      "followups": [
+        "What if the machine's FMV had been $30,000 before the flood?",
+        "Where does a net casualty loss go on Form 4797?",
+        "Would the answer change if the machine had been stolen?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00750.mcq-explain-choices": 1,
+    "MCQ-TCP-00750.mcq-concept": 1,
+    "MCQ-TCP-00750.mcq-steps": 1
+  }
+}

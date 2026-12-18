@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00337",
+  "hash": "1598c4b571c5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00337.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Performance. Estimating the likelihood and cost of water shortages, ranking water risk against Polar's other risks, and deciding which responses to fund first are the work of principles 10-14.\n\n**Performance.** This is the answer. The Performance component identifies risks, assesses their severity, prioritizes them, implements responses, and develops a portfolio view. Polar's team assesses severity (likelihood and cost at each plant), prioritizes (ranks water risk against other risks), and decides on responses (which to fund first). The COSO and WBCSD guidance applies the same five components to ESG risks as to any other, so the ESG label changes nothing.\n\n**Strategy and Objective-Setting.** This component analyzes the business context, defines risk appetite, and evaluates alternative strategies. If Polar were deciding how much water risk it is willing to accept, that would belong here. Assessing and ranking a specific risk comes later.\n\n**Review and Revision.** This component asks whether ERM is still working, for example by tracking emissions against reduction targets or responding to a substantial change. It looks back at results; it does not assess individual risks.\n\n**Governance and Culture.** This component covers board oversight, operating structures, culture, and core values, which set the tone for how Polar treats ESG risk. The work described is management's assessment of one risk, not oversight or values.",
+      "followups": [
+        "What would ESG work under Review and Revision look like?",
+        "Which principles make up the Performance component?",
+        "How would Polar define its appetite for water risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00337.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how COSO's guidance fits ESG risks into the ERM framework. In 2018, COSO and the World Business Council for Sustainable Development (WBCSD) issued guidance whose message is that ESG risks belong in the same ERM process as every other risk, not in a separate silo. A water shortage is handled the way a supplier failure or a currency swing would be.\n\nSo the guidance walks each ESG risk through the same five components:\n\n| Component | What happens to an ESG risk |\n|---|---|\n| Governance and Culture | The board oversees ESG risks and sets the tone |\n| Strategy and Objective-Setting | ESG factors enter the business context, risk appetite, and planning |\n| Performance | ESG risks are identified, assessed, prioritized with other risks, and given responses |\n| Review and Revision | ESG exposures are monitored against targets, and the approach is revised |\n| Information, Communication, and Reporting | ESG risk information is communicated inside the entity and reported to stakeholders |\n\nPolar's team estimates how likely and how costly water shortages are at each plant (assessing severity), ranks water risk against its other risks (prioritizing), and decides which responses to fund first (choosing responses). Those are principles 10-14, so the work belongs to Performance. See [ESG Risk Management](/bar/business-analysis-prospective/risk-management#esg-risk-management).",
+      "followups": [
+        "What are examples of social and governance risks?",
+        "Who issued the guidance on ESG-related risks?",
+        "Are the SEC's climate disclosure rules tested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00337.mcq-explain-choices": 1,
+    "MCQ-BAR-00337.mcq-concept": 1,
+    "MCQ-BAR-00337.mcq-remember": 1
+  }
+}

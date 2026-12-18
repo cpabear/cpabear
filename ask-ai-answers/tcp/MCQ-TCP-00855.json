@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00855",
+  "hash": "4195a155b506",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00855.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $47,500. A taxpayer deducts the larger of itemized deductions or the standard deduction, and deductions allowed either way, such as the senior deduction, come on top without affecting that choice.\n\n**$35,500.** This chooses correctly between the standard deduction and itemizing but stops there. The senior deduction is allowed whether or not the couple itemizes, and each spouse qualifies for $6,000.\n\n**$41,500.** This allows one $6,000 senior deduction per return. On a joint return, each spouse who is 65 or older gets one, so Ellis and Jamie take $12,000.\n\n**$46,000.** This itemizes, $34,000 plus $12,000 of senior deductions, because $34,000 is more than the basic $32,200 standard deduction. It misses the $1,650 added for each spouse 65 or older, which raises their standard deduction to $35,500, more than their itemized deductions.\n\n**$47,500.** This is the answer: the $35,500 standard deduction plus two full $6,000 senior deductions. Their MAGI of $120,000 is under the $150,000 phase-out threshold, so neither senior deduction is reduced.\n\n| Deduction | Amount |\n|---|---:|\n| Basic standard deduction | $32,200 |\n| Additional amount, 2 × $1,650 | $3,300 |\n| Senior deductions, 2 × $6,000 | $12,000 |\n| Total | $47,500 |\n\nBecause they made no cash gifts to public charities, the non-itemizer charitable deduction adds nothing.",
+      "followups": [
+        "Would bunching charitable gifts help this couple?",
+        "What if their MAGI were $170,000?",
+        "Could they deduct cash gifts without itemizing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00855.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the itemize-or-standard choice and which deductions sit outside it.\n\nEach year, a taxpayer deducts the larger of itemized deductions or the standard deduction. For a 2026 joint return, the standard deduction is $32,200, plus $1,650 for each spouse 65 or older. Some deductions are allowed either way and do not affect the choice, such as the senior deduction and the QBI deduction. The senior deduction is $6,000 for each spouse 65 or older, reduced by 6% of MAGI over $150,000 on a joint return.\n\nThe practical point for year-end planning is to compare itemized deductions with the right standard deduction, including the additional amounts for age, before deciding whether bunching or prepaying deductions would help.\n\nEllis and Jamie are both over 65, so their standard deduction is $32,200 + $3,300 = $35,500. Their itemized deductions of $34,000 fall short, so they take the standard deduction. Their MAGI of $120,000 is under $150,000, so each takes the full $6,000 senior deduction, $12,000 in all. Their total deductions from AGI are $35,500 + $12,000 = $47,500. With itemized deductions this close to the line, a year of bunched charitable gifts could let them itemize in that year.\n\nSee [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
+      "followups": [
+        "How does a donor-advised fund make bunching practical?",
+        "What if only one spouse were 65?",
+        "Does the QBI deduction depend on itemizing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00855.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the standard deduction.** $32,200 + 2 × $1,650 = $35,500.\n2. **Compare with itemized deductions.** $35,500 is more than $34,000, so they take the standard deduction.\n3. **Check the senior deduction phase-out.** MAGI of $120,000 is below $150,000, so there is no reduction.\n4. **Compute the senior deductions.** 2 × $6,000 = $12,000.\n5. **Add.** $35,500 + $12,000 = $47,500.\n\nThey deduct $47,500 from AGI. On the exam, add the age amounts to the standard deduction before comparing it with itemized deductions, then add the deductions allowed either way.",
+      "followups": [
+        "What if their MAGI were $160,000?",
+        "How much would gifts need to be for itemizing to win?",
+        "Would a $2,000 cash gift to their church change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00855.mcq-explain-choices": 1,
+    "MCQ-TCP-00855.mcq-concept": 1,
+    "MCQ-TCP-00855.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00620",
+  "hash": "c100a8c69595",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00620.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The appraisal is a measurement period adjustment: it is new information about the equipment's value on October 1, Year 1, received within one year. Prior periods are not restated, so Bear records in Year 2 the full effect on earnings, calculated as if the accounting had been completed on the acquisition date. The $40,000 increase is depreciated at $40,000 / 5 = $8,000 a year: $2,000 for October 1 to December 31, Year 1, plus $8,000 for Year 2, or $10,000.\n\n**$6,000.** This depreciates the increase only from April 1, Year 2, after the appraisal: $8,000 × 9/12 = $6,000. The adjustment is calculated as if the accounting had been complete on October 1, Year 1, so depreciation runs from then.\n\n**$8,000.** This records only Year 2's own depreciation, as if the Year 1 statements were restated for their $2,000. Prior periods are not restated; the $2,000 catch-up goes into Year 2.\n\n**$10,000.** This is the answer.\n\n**$16,000.** This catches up a full year for Year 1: $8,000 + $8,000. Bear owned the equipment for only three months of Year 1, so the catch-up is $8,000 × 3/12 = $2,000.\n\nThe question asks only about the $40,000 increase. Depreciation on the provisional $300,000 continues as before.",
+      "followups": [
+        "What entry records the $40,000 increase in equipment?",
+        "How does Bear disclose the $2,000 from Year 1?",
+        "What if the appraisal arrived on November 30, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00620.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests measurement period adjustments: how provisional amounts are refined and how the income effects are recorded.\n\nThe idea: valuations of an acquired business often are not finished by the first reporting date, so the acquirer records provisional amounts and refines them later. When the refinement arrives, the acquirer does not go back and reissue the earlier statements. It records the whole effect now.\n\nThe rules:\n\n- **What qualifies.** New information about facts and circumstances that existed at the acquisition date, learned within the measurement period, which ends when the acquirer has the information it was seeking and never lasts more than one year.\n- **Balance sheet.** The provisional asset or liability is adjusted, and goodwill takes the other side.\n- **No restatement.** The adjustment is recognized in the reporting period in which it is determined.\n- **Income effects.** If it changes depreciation, the acquirer records in current-period earnings the full amount, calculated as if the accounting had been completed on the acquisition date, and discloses (or presents) the portion that relates to earlier periods.\n\nFor Bear, the March 31, Year 2, appraisal raises equipment by $40,000 and lowers goodwill by $40,000:\n\n```journal\nMar 31, Year 2\nDr. Equipment[a] 40,000\nCr. Goodwill[a] 40,000\n```\n\nThe extra depreciation is $40,000 / 5 = $8,000 a year. Year 2 earnings carry $2,000 for the three months of Year 1 plus $8,000 for Year 2: $10,000. See [Measurement Period Adjustments](/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments).",
+      "followups": [
+        "What if a fire had damaged the equipment instead?",
+        "How long can the measurement period last?",
+        "What is the equipment's carrying amount at the end of Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00620.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm it is a measurement period adjustment.** The appraisal gives information about the equipment's value on October 1, Year 1, and arrives on March 31, Year 2, within one year.\n2. **Find the annual depreciation on the increase.** $40,000 / 5 = $8,000.\n3. **Compute the Year 1 portion.** October 1 to December 31 is 3 months: $8,000 × 3/12 = $2,000.\n4. **Compute Year 2's own depreciation.** A full year: $8,000.\n5. **Put both in Year 2.** Year 1 is not restated, so $2,000 + $8,000 = $10,000.\n\nThe answer is $10,000.\n\nOn the exam, run depreciation on a measurement period adjustment from the acquisition date, and put any part that belongs to earlier periods into the period the adjustment is determined.",
+      "followups": [
+        "What if the equipment were worth $40,000 less instead?",
+        "How does the adjustment change goodwill?",
+        "What if the equipment had a 4-year remaining life?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00620.mcq-explain-choices": 1,
+    "MCQ-BAR-00620.mcq-concept": 1,
+    "MCQ-BAR-00620.mcq-steps": 1
+  }
+}

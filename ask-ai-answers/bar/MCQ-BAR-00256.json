@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00256",
+  "hash": "5327334ba93e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00256.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the two advertising budgets move too closely together. Panda sets each store's online budget at about half its television budget, so the two drivers rise and fall in step and the regression cannot tell their effects apart. That is multicollinearity.\n\n**Advertising has no reliable link to sales.** A model that explains 91% of the variation in sales with these two drivers shows that advertising, taken together, is strongly linked to sales. The low t statistics say only that the data cannot split the effect between the two budgets.\n\n**Online advertising lowers sales, so Panda should cut it.** The negative sign is a symptom of the two budgets moving together, not evidence that online advertising hurts sales. With correlated drivers, individual coefficients can take signs that make no business sense and swing sharply when a few observations are added or dropped.\n\n**The model is being applied outside the range of its data.** Nothing in the facts involves predicting beyond the data. Extrapolation affects predictions for new cases, not the t statistics of a model fitted to the data it was given.\n\n**The two advertising budgets move too closely together.** This is the answer. A regression works out each driver's coefficient from the times that driver changes while the other does not, and Panda's budgets almost never do that. So the model as a whole fits well, while each coefficient has a large standard error and a low t (1.1 and 0.9). Dropping one budget, or combining the two into a total advertising budget, would fix it.",
+      "followups": [
+        "Can Panda still use the model to predict sales?",
+        "Why would combining the budgets fix the problem?",
+        "How is multicollinearity different from overfitting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00256.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests multicollinearity: what happens when two drivers in a regression move together.\n\nThe idea: a regression works out each driver's effect from the times that driver changes while the others hold still. If two drivers almost always rise and fall together, there are almost no such times, and the model cannot tell how much of the result belongs to each. Panda sets each store's online budget at about half its television budget, so the two never move independently.\n\nThe symptoms match Panda's output:\n\n| Symptom | Panda's output |\n|---|---|\n| The model as a whole fits well | R Square of 0.91 |\n| The correlated drivers have low t statistics | 1.1 and 0.9 |\n| A coefficient has a sign that makes no business sense | Online advertising is negative |\n\nWhat it does and does not ruin: the model's predictions stay reasonable as long as Panda keeps setting the budgets the same way. What cannot be trusted is any one coefficient, so the model cannot say what would happen if Panda changed one budget alone. The remedies are to drop one of the correlated drivers, combine them into a single measure such as total advertising, or gather data in which they move independently.\n\nThe answer is that the two advertising budgets move too closely together. See [Drivers That Move Together: Multicollinearity](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#drivers-that-move-together-multicollinearity).",
+      "followups": [
+        "How does Bear Co.'s model avoid this problem?",
+        "Why do the standard errors grow when drivers move together?",
+        "What data would let Panda separate the two effects?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00256.mcq-explain-choices": 1,
+    "MCQ-BAR-00256.mcq-concept": 1,
+    "MCQ-BAR-00256.mcq-remember": 1
+  }
+}

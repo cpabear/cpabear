@@ -1,0 +1,522 @@
+[
+  {
+    "file": "circle-01-knockout-disc.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Circular logo: a solid charcoal disc with the silhouette of a bear walking in side profile cut out of it as negative space, so the bear shows through as transparent. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379811,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 167,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 167
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 991
+      }
+    }
+  },
+  {
+    "file": "circle-02-ring-walking-bear.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Circular logo: a thick charcoal ring with a solid charcoal silhouette of a bear walking in side profile inside it, the bear's feet resting on the inner edge of the ring. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379820,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 169,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 169
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 993
+      }
+    }
+  },
+  {
+    "file": "circle-03-monoline-ring.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Circular monoline logo: one even, heavy stroke weight throughout, charcoal on transparent, a simple bear walking in profile drawn with rounded line caps inside a circle drawn with the same stroke. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379812,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 171,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 171
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 995
+      }
+    }
+  },
+  {
+    "file": "circle-04-head-in-circle.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Circular logo: a front-facing bear head whose round face fills the circle, the two round ears breaking just past the top of the circle, solid dark brown with small cream eyes and a cream muzzle. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379821,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 174,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 174
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 998
+      }
+    }
+  },
+  {
+    "file": "circle-05-rising-bear.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Circular logo: a solid navy disc with the head and shoulders of a bear in profile rising from the bottom edge, the bear in cream, as if the bear is coming over a hill. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379811,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 172,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 172
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 996
+      }
+    }
+  },
+  {
+    "file": "circle-06-curled-sleeper.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Circular logo: a bear curled up asleep so its body forms the circle itself, nose tucked against its back paw, solid warm brown silhouette with a few bold cream negative-space lines for the ear and eye. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379821,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 175,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 175
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 999
+      }
+    }
+  },
+  {
+    "file": "circle-07-navy-cream-profile.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Circular badge logo: a navy disc with a cream bear head in side profile facing right, simple bold shapes, the ear, eye, and snout defined by clean silhouette edges. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379815,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 170,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 170
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 994
+      }
+    }
+  },
+  {
+    "file": "circle-08-geometric-circles.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Circular geometric logo: a front-facing bear head built only from circles, a large circle for the face, two smaller circles for the ears, and a circle for the snout, solid black with one accent color, perfectly symmetric. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379823,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 180,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 180
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 1004
+      }
+    }
+  },
+  {
+    "file": "circle-09-ring-path.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Circular logo: a thick forest green ring with a small solid forest green bear walking along the inside of the bottom of the ring, as if the ring were a path, lots of open space above it. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379817,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 175,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 175
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 999
+      }
+    }
+  },
+  {
+    "file": "circle-10-two-color-badge.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Circular two-color badge logo: a honey amber disc with a dark brown bear standing on all fours in side profile, centered, with a thin gap of transparency between a dark brown outer ring and the disc. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379828,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 175,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 175
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 999
+      }
+    }
+  },
+  {
+    "file": "circle-11-minimal-face.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Circular minimal logo: a solid dark brown disc showing only a bear's face: two round ears on top of the disc, two small round eyes, and an oval nose, in cream, nothing else. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379822,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 175,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 175
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 999
+      }
+    }
+  },
+  {
+    "file": "circle-12-seal-standing.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Circular seal logo: a solid black disc with a white bear standing upright on its hind legs in side profile, bold and heraldic but simple, no ornaments and no lettering band. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379832,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 170,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 170
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 994
+      }
+    }
+  },
+  {
+    "file": "circle-13-diagonal-split.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Circular duotone logo: a disc split diagonally into navy and teal halves, with a bear head in profile whose silhouette crosses the split, the bear's color inverting across the line. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379826,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 173,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 173
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 997
+      }
+    }
+  },
+  {
+    "file": "circle-14-breakout-ring.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Circular logo: an open charcoal ring with a gap at the top right, where the head of a bear in profile pushes out past the ring, the rest of the bear's body inside the ring. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379836,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 174,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 174
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 998
+      }
+    }
+  },
+  {
+    "file": "circle-15-concentric-head.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Circular logo: concentric circular bands of charcoal and transparency forming a front-facing bear head, the outermost band also forming two round ears, bold and simple like a target. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379828,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 169,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 169
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 993
+      }
+    }
+  },
+  {
+    "file": "circle-16-sticker-face.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Circular sticker logo: a friendly round bear face with a thick dark outline, light honey fill, small dark eyes, and a dark nose, the face itself being the circle with ears on top. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379835,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 173,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 173
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 997
+      }
+    }
+  },
+  {
+    "file": "circle-17-standing-front.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Circular logo: a solid forest green disc with a cream bear standing upright facing the viewer, arms relaxed, a simple symmetric silhouette. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379833,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 160,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 160
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 984
+      }
+    }
+  },
+  {
+    "file": "circle-18-swiss-silhouette-disc.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Circular Swiss minimalist logo: a solid black silhouette of a bear standing on all fours in side profile, smooth simplified curves, placed inside a bold black ring with even space around it. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379840,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 170,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 170
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 994
+      }
+    }
+  },
+  {
+    "file": "circle-19-amber-profile.png",
+    "model": "gpt-image-2.6-flare",
+    "prompt": "Circular logo: a solid honey amber disc with the dark brown silhouette of a bear's head in profile whose neck forms a bold curve along the lower edge, minimal and warm. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379834,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 169,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 169
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 993
+      }
+    }
+  },
+  {
+    "file": "circle-20-monoline-head.png",
+    "model": "gpt-image-2.6-sunburst",
+    "prompt": "Circular monoline logo: a heavy, even stroke in charcoal drawing a front-facing bear head inside a circle of the same stroke weight, the ears sharing the circle's line, rounded caps, no fills. The circle is the outer shape of the whole mark: everything sits inside or on one circle, and the area outside the circle is fully transparent. The subject is a bear only: no books, no props, no scenery, and no other objects. Logo mark only: no text, no letters, no numbers, no words, no initials, no watermark. Flat bold shapes, at most two colors, no gradients, no fine detail, no thin lines, no texture. It must stay recognizable as a bear at 16 to 32 pixels, like a favicon or app icon. The circle fills the canvas with a small even margin.",
+    "response": {
+      "created": 1796379843,
+      "background": "transparent",
+      "output_format": "png",
+      "quality": "low",
+      "safety_identifier": null,
+      "size": "1024x1024",
+      "usage": {
+        "input_tokens": 175,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 175
+        },
+        "output_tokens": 824,
+        "output_tokens_details": {
+          "image_tokens": 824,
+          "text_tokens": 0
+        },
+        "total_tokens": 999
+      }
+    }
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00007",
+  "hash": "f2a6b3ab6ad0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00007.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,400,000. Offsetting is improper unless a right of setoff exists, and that requires two parties that owe each other. Neither the bondholders nor the mortgage lender owes Grizzly anything, so both liabilities are reported in full.\n\n**$700,000.** This nets both liabilities against the assets related to them: the bonds against the sinking fund ($1,000,000 - $300,000) and the mortgage against the factory. A related asset is not a right of setoff.\n\n**$1,000,000.** This nets the mortgage against the factory that secures it. Collateral does not create a right of setoff, so the $400,000 mortgage stays.\n\n**$1,100,000.** This nets the $300,000 sinking fund against the bonds: $700,000 + $400,000. The fund is an asset Grizzly holds to repay the bonds, not a debt the bondholders owe Grizzly.\n\n**$1,400,000.** This is the answer: the bonds, $1,000,000, plus the mortgage note, $400,000, each reported gross.\n\nThe assets stay on their own side of the balance sheet: the sinking fund among noncurrent assets as an investment, and the factory in property, plant, and equipment.",
+      "followups": [
+        "How is a bond sinking fund classified?",
+        "Would a current portion of the mortgage change the answer?",
+        "Why does GAAP forbid netting related items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00007.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the general rule against offsetting assets and liabilities. A liability is reported gross, even when a related asset exists, unless a right of setoff meets all four conditions: two parties owe each other determinable amounts, the entity has the right to set off, it intends to set off, and the right is enforceable at law.\n\nThe first condition decides this question. Setoff needs two parties that each owe the other, and Grizzly's two pairs fail it:\n\n- **Bonds and sinking fund.** The sinking fund is Grizzly's own asset, held by a trustee to repay the bonds. The bondholders owe Grizzly nothing, so the fund does not reduce bonds payable.\n- **Mortgage and factory.** The factory secures the loan, but the lender owes Grizzly nothing. A building is not reported net of the mortgage on it.\n\nSo the noncurrent liabilities are $1,000,000 + $400,000 = $1,400,000. On the asset side, the sinking fund appears as a noncurrent investment, and the factory in property, plant, and equipment at $900,000.\n\nThe reason for the rule is that netting hides both numbers. A reader who saw only $700,000 of bonds would not know Grizzly owes $1,000,000. See [Offsetting Assets and Liabilities](/far/introduction-and-conceptual-framework/introduction#offsetting-assets-and-liabilities).",
+      "followups": [
+        "Can a company ever net assets against liabilities?",
+        "Is the sinking fund a current or noncurrent asset?",
+        "What exceptions to offsetting do other topics allow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00007.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the liabilities.** Bonds payable, $1,000,000, and the mortgage note payable, $400,000. The sinking fund and the factory are assets.\n2. **Check each liability for a right of setoff.** Setoff needs two parties that owe each other. The bondholders do not owe Grizzly anything, and neither does the mortgage lender. So nothing is netted: not the sinking fund against the bonds, and not the factory against the mortgage.\n3. **Classify them.** The bonds are due in Year 9 and the mortgage in Year 7, both more than a year after December 31, Year 2, so both are noncurrent.\n4. **Add them.** $1,000,000 + $400,000 = $1,400,000.\n\nOn the exam, words like \"to repay\" or \"secured by\" signal a related asset. Related is not enough: without debts the two parties owe each other, both sides are reported gross.",
+      "followups": [
+        "What if part of the mortgage were due next year?",
+        "Where would the sinking fund be reported?",
+        "How would netting mislead a reader of the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00007.mcq-explain-choices": 1,
+    "MCQ-FAR-00007.mcq-concept": 1,
+    "MCQ-FAR-00007.mcq-steps": 1
+  }
+}

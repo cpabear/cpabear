@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00306",
+  "hash": "bcad5afd9fa2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00306.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,000. Jordan's later gain absorbs $8,000 of his father's $15,000 disallowed loss, and the other $7,000 is never deducted by anyone.\n\n**$0.** This treats Marcus's disallowed loss like a wash sale loss, carried in full into the buyer's basis, where none of it would be lost. Under §267 the buyer takes a cost basis, $30,000 here, and may use the seller's loss only to reduce a gain on a later sale.\n\n**$7,000.** This is the answer. Marcus's loss is $30,000 - $45,000 = $15,000, disallowed because Jordan is his son. Jordan's gain on the resale is $38,000 - $30,000 = $8,000. He offsets it with $8,000 of the disallowed loss and reports no gain. The rest, $15,000 - $8,000 = $7,000, is lost permanently.\n\n**$8,000.** This is the part of the disallowed loss that Jordan uses against his gain. The question asks for the part that is lost, which is what remains after that offset.\n\n**$15,000.** This assumes the disallowed loss is lost entirely. When the related buyer later sells to an unrelated party at a gain, the seller's disallowed loss reduces that gain, so $8,000 of it still produces a tax benefit, for Jordan.",
+      "followups": [
+        "What if Jordan had sold the shares for $50,000?",
+        "What if Jordan had sold the shares for $25,000?",
+        "Would the answer change if Jordan were Marcus's nephew?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00306.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what becomes of a loss that §267 disallows. Marcus cannot deduct a loss on selling to his son. The Code gives the family a limited second chance: the loss does not move into Jordan's basis, but Jordan may use it to reduce a gain when he later sells to an unrelated party, though not below zero. It never creates or increases a loss for Jordan.\n\nSo the disallowed loss works only as a shield against the buyer's future gain, and whatever the gain does not use is gone.\n\n| Step | Computation | Amount |\n|---|---|---:|\n| Marcus's disallowed loss | $30,000 - $45,000 | $15,000 |\n| Jordan's basis | His cost | 30,000 |\n| Jordan's realized gain | $38,000 - $30,000 | 8,000 |\n| Disallowed loss used | Limited to the gain | 8,000 |\n| Jordan's recognized gain | $8,000 - $8,000 | 0 |\n| Loss lost permanently | $15,000 - $8,000 | 7,000 |\n\nCompare a wash sale, where the whole disallowed loss is added to the basis of the replacement shares and nothing is lost. Under §267, Jordan's $8,000 gain is the most of Marcus's loss that can ever be used, so the other $7,000 is lost permanently. See [Related Party Losses (§267)](/reg/property-transactions/gains-and-losses#related-party-losses-267).",
+      "followups": [
+        "Who are related parties under §267?",
+        "Why doesn't Jordan's basis include his father's loss?",
+        "Does §267 apply to a sale to a controlled corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00306.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Marcus's loss.** $30,000 - $45,000 = a $15,000 loss, disallowed because Jordan is his son.\n2. **Set Jordan's basis.** His cost, $30,000. The disallowed loss does not add to it.\n3. **Compute Jordan's realized gain.** $38,000 - $30,000 = $8,000.\n4. **Apply the disallowed loss to that gain.** Up to the gain and not below zero: $8,000 is used, and Jordan recognizes $0.\n5. **Find what is left.** $15,000 - $8,000 = $7,000 lost permanently.\n\nRead the last line of a §267 question carefully. The same facts support three different questions: Jordan's recognized gain ($0), the loss he uses ($8,000), and the loss that is lost ($7,000), and each appears among the choices.",
+      "followups": [
+        "How would a $3,000 resale gain change the answer?",
+        "Who reports the $8,000 offset, Marcus or Jordan?",
+        "What if Marcus had sold to his son-in-law?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00306.mcq-explain-choices": 1,
+    "MCQ-REG-00306.mcq-concept": 1,
+    "MCQ-REG-00306.mcq-steps": 1
+  }
+}

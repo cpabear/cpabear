@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00982",
+  "hash": "1c212ac94d72",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00982.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $470,000. The preferred stock is a second class of stock, so the election ends on May 1, and because the shareholders consented to close the books, the C short year reports the income Panda actually earned from May 1 on.\n\n**$260,000.** This is the income earned January 1 through April 30, the S short year's share. It passes through to the shareholders on Form 1120-S. Putting it on Form 1120 reverses the two periods.\n\n**$470,000.** This is the answer: $730,000 - $260,000. The election to close the books assigns each item to the period in which it actually arose, so the C short year, May 1 through December 31, gets everything earned after April 30.\n\n**$490,000.** This is the default daily split: $730,000 / 365 = $2,000 a day, times the 245 days of the C short year. It would be right without an election, but everyone who had to consent did, so actual results replace the daily method.\n\n**$730,000.** This treats the whole year as a C year, as if the termination reached back to January 1. An election that ends because the corporation stops meeting the requirements ends on that day, so January 1 through April 30 remains an S short year.\n\n| Period | Days | Return | Daily method | Closed books |\n|---|---:|---|---:|---:|\n| S short year, Jan 1 to Apr 30 | 120 | Form 1120-S | $240,000 | $260,000 |\n| C short year, May 1 to Dec 31 | 245 | Form 1120 | $490,000 | $470,000 |",
+      "followups": [
+        "Who must consent to the election to close the books?",
+        "When are the two short-year returns due?",
+        "Does issuing nonvoting common stock end the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00982.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a year is divided when an S election ends partway through it. Panda loses its status in May by issuing preferred stock, which gives it a second class of stock. It does not lose S status for the whole year; the year splits in two.\n\nThe rule (§1362(e)): the S short year runs from the first day of the year through the day before the termination date and is reported on Form 1120-S. The C short year begins on the termination date and is reported on Form 1120, with its income annualized to figure the tax. Both returns are due on the C short year's due date. Items are split pro rata by days unless the corporation elects to close its books, which needs the consent of everyone who was a shareholder during the S short year and everyone who is a shareholder on the first day of the C short year. If 50% or more of the stock is sold or exchanged during the year, closing the books is required.\n\nApplied to Panda: the election ends May 1, so the S short year is January 1 through April 30 and the C short year is May 1 through December 31. The required shareholders consented to close the books, so the C short year takes the income actually earned from May 1 on: $730,000 - $260,000 = $470,000. Without the election, it would have taken 245 days at $2,000 a day, or $490,000.\n\nSee [The S and C Short Years](/tcp/entity-tax-compliance/s-corporations#the-s-and-c-short-years).",
+      "followups": [
+        "Which other events end an S election partway through a year?",
+        "Why is the C short year's income annualized?",
+        "What if the termination happened on January 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00982.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the termination date.** Preferred stock with a dividend and liquidation preference is a second class of stock, so the election ends on May 1, the day it is issued.\n2. **Set the two periods.** S short year: January 1 through April 30, 120 days, on Form 1120-S. C short year: May 1 through December 31, 365 - 120 = 245 days, on Form 1120.\n3. **Choose the allocation method.** Everyone required consented to close the books, so items go to the period in which they actually arose rather than by days.\n4. **Compute the C short year's income.** $730,000 total - $260,000 earned through April 30 = $470,000.\n5. **Check against the daily method.** $730,000 / 365 = $2,000 a day; $2,000 × 245 = $490,000. That figure applies only without the election.\n\nPanda reports $470,000 on Form 1120 for the C short year. On the exam, find the termination date first, then ask whether the books are closed by election, by a 50% sale, or not at all.",
+      "followups": [
+        "How would the answer change without the shareholders' consent?",
+        "What if 60% of the common stock had changed hands?",
+        "How is the S short year's income split among shareholders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00982.mcq-explain-choices": 1,
+    "MCQ-TCP-00982.mcq-concept": 1,
+    "MCQ-TCP-00982.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01636",
+  "hash": "ac34b4d9a0b6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01636.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is pay for periods after an employee's termination date in HR. A ghost employee is a fictitious name or a former employee left on the payroll so that someone can collect the pay, and payments after a termination date are one of the patterns payroll analytics look for.\n\n**Pay after a termination date.** HR recorded that this person left, yet the payroll file kept paying for later periods. That is the former-employee version of a ghost: the name stays active, and someone else collects the deposits. The auditor would find the bank account that received the payments and ask why the termination was never processed, as in the chapter's Polar example.\n\n**Pay rates above HR-approved rates.** These are real, authorized employees; what is wrong is how much they are paid. That points to unauthorized raises or rate errors, a problem with the accuracy or authorization of pay, not with whether the employees exist.\n\n**Warehouse overtime that doubled in December.** A seasonal peak explains extra overtime. The auditor might test whether the overtime was approved or compare it with prior periods, but more hours for real workers is not a fictitious employee.\n\n**Varying net pay for hourly employees.** Hourly workers' hours change from period to period, so their pay should change too. A result the auditor would expect is no sign of fraud.\n\nThe other patterns the chapter lists for ghost employees are employees who share a bank account or address and employees with no tax withholdings.",
+      "followups": [
+        "What does the auditor do after finding a ghost employee?",
+        "Which control keeps former employees off the payroll?",
+        "How would analytics find employees sharing a bank account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01636.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the ghost employee risk in payroll and how data analytics help the auditor find it.\n\nThe idea: payroll pays many people the same way every period, so a name that should not be there can be paid for months without anyone noticing. The fraudster may invent a person, or simply keep a departed employee on the payroll and redirect the pay. Because payroll data is complete and structured, the auditor can test every record rather than a sample.\n\nThe rule: the classic payroll fraud is the ghost employee, a fictitious name (or a former employee) left on the payroll so that someone can collect the pay. Keeping authorization in human resources, separate from the people who prepare and distribute payroll, is the main defense. The auditor uses data analytics over the whole payroll file to find employees who share a bank account or address, employees with no tax withholdings, and payments to people after their termination dates. With direct deposit now the norm, these analytics do much of the work a surprise payroll distribution once did.\n\nApplied to Polar: Polar pays everyone by direct deposit, so there are no paychecks to hand out. Comparing the payroll file with HR's termination dates finds pay for periods after someone left, which fits the ghost pattern. The other results describe real employees whose pay varies or needs approval.\n\nSee [The Payroll Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#the-payroll-cycle).",
+      "followups": [
+        "Which direction of tracing tests for ghost employees?",
+        "How do HR, payroll, and the treasurer divide payroll duties?",
+        "When is a surprise payroll distribution still useful?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01636.mcq-explain-choices": 1,
+    "MCQ-AUD-01636.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00765",
+  "hash": "188a7a12ecdb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00765.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,316: a selling profit of $41,316 (revenue of $126,371 less cost of goods sold of $85,055), less the $5,000 commission, which is expensed because fair value differs from carrying amount.\n\n**$21,371.** This charges the machine's full $100,000 cost to cost of goods sold: $126,371 - $100,000 - $5,000. The unguaranteed residual asset of $20,000 × 0.747258 = $14,945 has not been sold, so it is left out of cost of goods sold as well as revenue.\n\n**$36,316.** This is the answer. Revenue is the lease receivable, $30,000 × 4.212364 = $126,371. Cost of goods sold is $100,000 - $14,945 = $85,055. The selling profit is $126,371 - $85,055 = $41,316, and the $5,000 commission is expensed: $41,316 - $5,000 = $36,316.\n\n**$41,316.** This leaves out the commission. Initial direct costs are deferred into a sales-type lease's net investment only when fair value equals carrying amount. Here fair value ($141,316) exceeds cost ($100,000), so the $5,000 is expensed at commencement.\n\n**$51,261.** This counts the unguaranteed residual twice: it uses the $141,316 fair value as revenue while also leaving the residual out of cost of goods sold, $141,316 - $85,055 - $5,000. With an unguaranteed residual, revenue is the lease receivable, which is lower than fair value.\n\nAs a check, the $41,316 profit equals fair value less cost, $141,316 - $100,000. The lease is sales-type because the five-year term is 5 ÷ 6 = 83% of the economic life.",
+      "followups": [
+        "What is Panda's net investment in the lease?",
+        "What if Panda's commission were deferred instead?",
+        "How much interest does Panda earn in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00765.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three sales-type lease rules: the classification, the treatment of an unguaranteed residual, and the treatment of initial direct costs.\n\nThe idea: Panda has sold the machine on credit, except for the part it expects back at the end. Its profit on the sale is the value it gave up less what that part cost, and the commission it paid to make the sale is a selling cost of the period, like any commission on a sale.\n\nThe rules:\n\n- **Classification.** The five-year term is 83% of the six-year economic life, so the lease is sales-type.\n- **Revenue and cost.** Revenue is fair value or, if lower, the lease receivable; cost of goods sold is the carrying amount minus the unguaranteed residual asset. The residual is excluded from both.\n- **Initial direct costs.** Expensed at commencement if fair value differs from carrying amount; otherwise deferred into the net investment.\n\n| Item | Calculation | Amount |\n|---|---|--:|\n| Revenue (lease receivable) | $30,000 × 4.212364 | $126,371 |\n| Cost of goods sold | $100,000 - $20,000 × 0.747258 | (85,055) |\n| Selling profit | | $41,316 |\n| Commission expense | | (5,000) |\n| Net effect on pretax income | | $36,316 |\n\n```journal\nJan 1, Year 1\nDr. Lease Receivable[a] 126,371\nDr. Unguaranteed Residual Asset[a] 14,945\nDr. Cost of Goods Sold[x] 85,055\nCr. Sales Revenue[r] 126,371\nCr. Machinery Inventory[a] 100,000\n```\n\n```journal\nJan 1, Year 1\nDr. Commission Expense[x] 5,000\nCr. Cash[a] 5,000\n```\n\nSee [Sales-Type Leases](/bar/technical-accounting-combinations-and-reporting/leases#sales-type-leases).",
+      "followups": [
+        "Why is the residual excluded from both revenue and cost?",
+        "What if the machine's fair value equaled its cost?",
+        "How would a direct financing lease change this result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00765.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify.** 5 ÷ 6 = 83% of the economic life: sales-type.\n2. **Lease receivable (revenue).** $30,000 × 4.212364 = $126,371, lower than the $141,316 fair value.\n3. **Unguaranteed residual asset.** $20,000 × 0.747258 = $14,945.\n4. **Cost of goods sold.** $100,000 - $14,945 = $85,055.\n5. **Selling profit.** $126,371 - $85,055 = $41,316. Check: $141,316 - $100,000 = $41,316.\n6. **Commission.** Fair value differs from carrying amount, so expense the $5,000.\n7. **Net effect.** $41,316 - $5,000 = $36,316.\n\nThe answer is $36,316.\n\nOn the exam, the selling profit always equals fair value less carrying amount when the residual is handled correctly. Use that as a quick check before you deal with the commission.",
+      "followups": [
+        "What would the net effect be with no residual?",
+        "What entry records Polar's first payment?",
+        "What if Polar guaranteed the $20,000 residual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00765.mcq-explain-choices": 1,
+    "MCQ-BAR-00765.mcq-concept": 1,
+    "MCQ-BAR-00765.mcq-steps": 1
+  }
+}

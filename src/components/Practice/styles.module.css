@@ -1,0 +1,165 @@
+/* The practice pages (/practice and /practice/<section>): one column in
+   Inter, like the book's interface text, with no cards or fills. Chapters
+   are rows divided by hairlines. */
+
+.page {
+  width: 100%;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+  font-family: var(--ifm-font-family-base);
+}
+
+/* The six sections, each a quiet icon and code; the current one in the
+   link color with a rule under it, like a tab. */
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin-bottom: 2.5rem;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: -1px;
+  padding: 0.5rem 0 0.6rem;
+  border-bottom: 2px solid transparent;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.tab:hover {
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+}
+
+.tabCurrent,
+.tabCurrent:hover {
+  border-bottom-color: var(--cpab-link-accent);
+  color: var(--ifm-link-color);
+}
+
+.header {
+  margin-bottom: 2.5rem;
+}
+
+.kicker {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0 0 0.5rem;
+  color: var(--ifm-link-color);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.sectionIcon {
+  flex-shrink: 0;
+}
+
+.title {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.lead {
+  margin: 0 0 1rem;
+  color: var(--ifm-color-emphasis-800);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.arrowLink {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--ifm-link-color);
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.arrowLink svg {
+  transition: transform 0.15s;
+}
+
+.arrowLink:hover svg {
+  transform: translateX(2px);
+}
+
+.part + .part {
+  margin-top: 2.25rem;
+}
+
+.partTitle {
+  margin: 0 0 0.25rem;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.chapters {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.chapter {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.chapter > .sectionIcon {
+  color: var(--ifm-color-emphasis-700);
+}
+
+.chapterText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.chapterTitle {
+  color: var(--ifm-font-color-base);
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.chapterTitle:hover {
+  color: var(--ifm-link-color);
+}
+
+/* A chapter's review set and practice set links, stacked at the right. */
+.chapterLinks {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: flex-end;
+  gap: 0.3rem;
+}
+
+.chapterMeta {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arrowLink svg {
+    transition: none;
+  }
+}

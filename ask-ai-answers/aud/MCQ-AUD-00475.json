@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00475",
+  "hash": "9cc2e24c5eeb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00475.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Test the billing data more directly, such as agreeing more invoices to contracts.\" The reliability of system data depends on the IT general controls over the system that produces it. With deficient program change controls, the auditor cannot rely on the billing data to the same degree, so it tests the data more extensively, obtains it from another source, or relies less on procedures that depend on it.\n\n**Use the data as planned, since the extract's total agrees to the ledger.** The ledger is fed by the same billing system. If an untested program change corrupted the data, the corrupted figures would flow to both, so the agreement cannot show the data are intact.\n\n**Use the data as planned, and report the deficiency to those charged with governance.** The deficiency may need to be communicated, but reporting a problem does not fix it. The data are no more reliable after the communication than before.\n\n**Test the billing data more directly, such as agreeing more invoices to contracts.** This is the answer. Agreeing more invoices to contracts and shipping evidence tests the data at the source, outside the system whose logic may have been changed. The other responses the chapter names, obtaining the data from another source or shifting to substantive work that does not depend on it, would also be acceptable.\n\n**Express a qualified opinion, since the billing data cannot be relied on.** A deficiency in IT general controls is not a scope limitation. The auditor can still obtain sufficient appropriate evidence through other procedures.\n\nThe detail that several programmers actually changed the program during the year matters: the risk is not hypothetical, so the planned analytical procedure cannot rest on the data as it stands.",
+      "followups": [
+        "What are the other ITGC areas besides change management?",
+        "Could the auditor still run the analytic after more testing?",
+        "How would obtaining data from another source work here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00475.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how **IT general controls** support the reliability of system data, and what the auditor does when they fail.\n\nThe idea in plain English: data from a system is only as trustworthy as the controls over that system. If programmers can change the billing program in production without testing or approval, the program's logic could have been altered in ways that corrupt the invoices it produces, and nothing in the data would show it.\n\n| ITGC area | Why it matters for data |\n|---|---|\n| Access controls | Limit who can create, change, or delete data |\n| Program change management | Keep system changes from corrupting data or altering processing logic |\n| IT operations | Make sure batch jobs, interfaces, and backups run completely and correctly |\n| Program development | Make sure new applications are tested before they go live |\n\nWhen ITGCs are deficient, the auditor cannot rely on the affected data to the same degree. The chapter gives three responses:\n\n1. Test the data more extensively.\n2. Obtain it from another source.\n3. Rely less on data-dependent procedures and do more of other substantive work.\n\nSloth's deficiency is in program change management, and it was not just possible but used: several programmers changed the program during the year. A substantive analytical procedure leans on the data being right, so the auditor tests the billing data more directly, for example by agreeing more invoices to contracts and shipping evidence. Agreement with the ledger proves nothing, since the same system feeds it, and the deficiency is not a scope limitation.\n\nSee [IT General Controls Over Data-Generating Systems](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#it-general-controls-over-data-generating-systems).",
+      "followups": [
+        "How do effective ITGCs change the testing needed?",
+        "Why isn't an ITGC deficiency a scope limitation?",
+        "What would good change management look like for billing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00475.mcq-explain-choices": 1,
+    "MCQ-AUD-00475.mcq-concept": 1,
+    "MCQ-AUD-00475.mcq-remember": 1
+  }
+}

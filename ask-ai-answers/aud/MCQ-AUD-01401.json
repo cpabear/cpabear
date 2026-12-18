@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01401",
+  "hash": "0338ea248439",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01401.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $230,000. Under ASC 450, Bear accrues the two probable penalties, the environmental fine at the minimum of its range and the customs penalty at its best estimate, and only discloses the reasonably possible back pay.\n\n**$210,000.** This accrues the minimum of both ranges: $150,000 + $60,000. The minimum is right only when no amount in the range is a better estimate than another. Counsel has a best estimate for the customs penalty, $80,000, so that amount is accrued.\n\n**$230,000.** This is the answer: $150,000 for the environmental fine plus $80,000 for the customs penalty. Both are probable and can be reasonably estimated. For the environmental fine no amount is better than another, so the minimum is accrued; for the customs penalty the best estimate is accrued.\n\n**$380,000.** This accrues the midpoint of the environmental range, $300,000, plus the $80,000 customs penalty. ASC 450 does not use the midpoint: when no amount in a range is a better estimate, the minimum is accrued and the rest of the range is disclosed.\n\n**$430,000.** This adds the reasonably possible back pay: $150,000 + $80,000 + $200,000. A reasonably possible loss is disclosed, with an estimate of the possible loss, but it is not accrued.\n\n| Matter | Likelihood | Accrue | Disclose |\n|---|---|---|---|\n| Environmental fine | Probable, no best estimate | $150,000 | Up to $300,000 more |\n| Customs penalty | Probable, best estimate | $80,000 | Up to $40,000 more |\n| Wage-law back pay | Reasonably possible | $0 | About $200,000 |\n\nOverall materiality of $100,000 does not change what ASC 450 requires. It matters later, when the auditor evaluates any difference between Bear's accounting and these amounts.",
+      "followups": [
+        "Why is the minimum accrued instead of the midpoint?",
+        "What if the back pay later became probable?",
+        "What if counsel judged the customs penalty remote?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01401.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates the accounting for fines and penalties that result from noncompliance.\n\nThe idea: before the auditor can decide on the opinion, it must know whether the statements reflect the noncompliance properly. That is an accounting question: a possible fine, penalty, or damages award is a loss contingency under ASC 450.\n\nThe rule:\n\n| Likelihood | Required accounting |\n|---|---|\n| Probable, amount reasonably estimable | Accrue the best estimate, or the minimum of the range if no amount is better; disclose any reasonably possible loss above the accrual |\n| Probable, not estimable | Disclose, with an estimate or a statement that none can be made |\n| Reasonably possible | Disclose, without accruing |\n| Remote | Nothing required |\n\nThe difference between what management recorded or disclosed and what ASC 450 requires is a misstatement, and an omitted disclosure counts as much as a missing accrual.\n\nApplied to Bear: the environmental fine is probable with no best estimate, so the minimum, $150,000, is accrued. The customs penalty is probable with a best estimate, so $80,000 is accrued. The back pay is reasonably possible, so it is disclosed but not accrued. The auditor expects accruals of $230,000. If Bear's accounting differs, the difference is a misstatement to evaluate, and if management will not correct a material one, the opinion is qualified or adverse.\n\nSee [Evaluating the Accounting for Fines and Penalties](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#evaluating-the-accounting-for-fines-and-penalties).",
+      "followups": [
+        "What if counsel could not estimate the customs penalty?",
+        "How does an omitted disclosure affect the auditor's opinion?",
+        "Is a remote fine disclosed at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01401.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each matter by likelihood.** The environmental fine and the customs penalty are probable. The back pay is reasonably possible.\n2. **Set aside what is not accrued.** A reasonably possible loss is disclosed, not accrued, so the $200,000 of back pay adds nothing to the liability.\n3. **Measure the environmental fine.** The range is $150,000 to $450,000 with no better estimate, so accrue the minimum: $150,000.\n4. **Measure the customs penalty.** Counsel's best estimate within the $60,000 to $120,000 range is $80,000, so accrue $80,000.\n5. **Add the accruals.** $150,000 + $80,000 = $230,000.\n6. **Note the disclosures.** Bear discloses up to $300,000 more for the environmental fine ($450,000 - $150,000), up to $40,000 more for the customs penalty ($120,000 - $80,000), and about $200,000 of back pay.\n\nThe auditor expects Bear to accrue $230,000. On the exam, classify every contingency by likelihood before you look at any amount, and leave materiality out of the computation.",
+      "followups": [
+        "What if Bear had accrued only $80,000?",
+        "How would a remote antitrust claim be treated?",
+        "What opinion follows if Bear omits the back pay disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01401.mcq-explain-choices": 1,
+    "MCQ-AUD-01401.mcq-concept": 1,
+    "MCQ-AUD-01401.mcq-steps": 1
+  }
+}

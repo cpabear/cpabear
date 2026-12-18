@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01207",
+  "hash": "9d06e661a679",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01207.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $190,000. Under §707(b), two partnerships in which the same persons own more than 50% of the capital or profits interests are related, a loss on a sale between them is disallowed, and the buyer's basis is its own cost.\n\n**$0; $190,000.** This is the answer. Riley is treated as owning her husband's interests, so she owns 35% + 20% = 55% of Kodiak and 40% + 15% = 55% of Grizzly. Kodiak's $60,000 loss ($190,000 - $250,000) is disallowed, and Grizzly's basis is the $190,000 it paid.\n\n**$0; $250,000.** This disallows the loss but gives Grizzly Kodiak's $250,000 basis. A carryover basis is the rule for transfers between spouses under §1041. A buyer from a related party under §707(b) or §267 takes a cost basis, and the disallowed loss can only reduce a later gain.\n\n**$60,000; $190,000.** This treats the partnerships as unrelated because Riley owns only 35% and 40% directly, and Sam only 20% and 15%. Ownership under §707(b) includes interests owned constructively under the §267(c) family rule, and counting Sam's interests gives Riley 55% of each.\n\n**$60,000; $250,000.** This deducts the loss and also gives Grizzly Kodiak's basis, so the same $60,000 would produce a deduction now and a smaller gain later. When the loss is disallowed, the buyer's basis is its cost.\n\nIf Grizzly later sells the land to an unrelated buyer for more than $190,000, Kodiak's $60,000 disallowed loss reduces Grizzly's gain, as it would under §267.",
+      "followups": [
+        "What if Grizzly later sells the land for $280,000?",
+        "When is gain between related partnerships ordinary income?",
+        "Is a 50% partner related to the partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01207.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests §707(b), which applies the related party idea to partnerships. A partnership and a partner who owns more than 50% of its capital or profits are related, and so are two partnerships in which the same persons own more than 50%. A loss on a sale between related parties is disallowed, and a gain is ordinary if the property is not a capital asset in the buyer's hands.\n\nOwnership counts interests held directly and constructively. Under the family rule of §267(c), a person is treated as owning interests held by a spouse, siblings, ancestors, and lineal descendants.\n\nHere no partner owns more than 50% of either partnership directly, which makes the sale look like one between unrelated parties. But Riley is treated as owning her husband Sam's interests: 35% + 20% = 55% of Kodiak and 40% + 15% = 55% of Grizzly. The same person owns more than 50% of each, so the partnerships are related. Kodiak's $60,000 loss is disallowed. Grizzly's basis is its $190,000 cost, not Kodiak's basis, and Kodiak's disallowed loss can reduce Grizzly's gain if Grizzly later sells the land at a gain.\n\nThe rule is in [IRC §707(b): Partnerships](/tcp/property-transactions/related-party-transactions#irc-707b-partnerships), and the attribution rules are in [Constructive Ownership Under §267(c)](/tcp/property-transactions/related-party-transactions#constructive-ownership-under-267c).",
+      "followups": [
+        "Is a loss between a partnership and a 60% partner disallowed?",
+        "What if Sam owned only 10% of Grizzly?",
+        "Does the buyer's holding period start on the purchase date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01207.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count Riley's interest in Kodiak.** She owns 35% and is treated as owning her husband's 20%: 35% + 20% = 55%.\n2. **Count Riley's interest in Grizzly.** 40% + 15% = 55%.\n3. **Decide whether the partnerships are related.** The same person owns more than 50% of each, so they are related under §707(b).\n4. **Compute Kodiak's loss.** $190,000 - $250,000 = ($60,000), which is disallowed. Kodiak recognizes $0.\n5. **Set Grizzly's basis.** A buyer from a related party takes its cost: $190,000.\n\nThe answer is $0; $190,000. On the exam, when no one owns more than 50% directly, add family members' interests before you conclude the parties are unrelated.",
+      "followups": [
+        "What gain would Grizzly recognize selling the land for $230,000?",
+        "What if Riley and Sam had divorced three years earlier?",
+        "Would Grizzly's gain be ordinary if the land were inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01207.mcq-explain-choices": 1,
+    "MCQ-TCP-01207.mcq-concept": 1,
+    "MCQ-TCP-01207.mcq-steps": 1
+  }
+}

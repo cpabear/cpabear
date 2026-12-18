@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00136",
+  "hash": "b23c3357d98b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00136.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000 U; $12,000 U. Because Bear records the price variance at purchase, it applies to all 50,000 pounds bought, while the quantity variance applies to the 46,000 pounds used.\n\n**$13,800 U; $12,000 U.** The quantity variance is right, but the price variance uses the 46,000 pounds used: 46,000 × $0.30 = $13,800. That is the price variance measured at use. Bear measures it at purchase, so it covers all 50,000 pounds.\n\n**$15,000 U; $12,000 U.** This is the answer. The actual price is $315,000 ÷ 50,000 = $6.30, so the price variance is 50,000 × ($6.30 - $6.00) = $15,000 U. The 11,000 units allow 11,000 × 4 = 44,000 pounds, so the quantity variance is (46,000 - 44,000) × $6.00 = $12,000 U.\n\n**$15,000 U; $12,600 U.** This prices the 2,000 extra pounds at the actual $6.30: 2,000 × $6.30 = $12,600. The quantity variance uses the standard price, so the price difference is counted only once, in the price variance.\n\n**$15,000 U; $36,000 U.** This compares the 50,000 pounds purchased, rather than the 46,000 used, with the 44,000 allowed: 6,000 × $6.00 = $36,000. Material still in the storeroom has not been used inefficiently.\n\nThe 4,000 pounds left over stay in Raw Materials at the $6.00 standard, 4,000 × $6.00 = $24,000.",
+      "followups": [
+        "What is the journal entry for June's purchase?",
+        "When would the two price variance methods agree?",
+        "Why is the quantity variance priced at standard?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00136.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two materials variances and the one choice that changes the price variance: when it is measured.\n\nThe rules:\n\n- **Materials price variance** = AQ × (AP - SP). It measures paying more or less than standard per pound.\n- **Materials quantity variance** = (AQ used - SQ allowed) × SP. It measures using more or less material than the output should need, priced at standard so that market prices cannot leak into it.\n\nThe AQ in the price formula depends on timing. **At purchase**, AQ is the quantity bought, and Raw Materials is carried at standard. **At use**, AQ is the quantity used. Measuring at purchase is the more common method and the better control, because it reports the variance when the purchasing manager acts.\n\nFor Bear:\n\n| Variance | Computation | Amount |\n|---|---|---:|\n| Price, at purchase | 50,000 × ($6.30 - $6.00) | $15,000 U |\n| Quantity | (46,000 - 44,000) × $6.00 | $12,000 U |\n| Price, at use (for contrast) | 46,000 × $0.30 | $13,800 U |\n\nThe $1,200 difference between the two price variances belongs to the 4,000 pounds still on hand (4,000 × $0.30). Bear records the variance at purchase, so the answer is $15,000 U; $12,000 U. See [Direct Materials Variances](/bar/business-analysis-historical/variance-analysis#direct-materials-variances).",
+      "followups": [
+        "Which manager usually answers for the price variance?",
+        "How do the purchase and use entries look?",
+        "What if Bear had bought exactly 46,000 pounds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00136.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the actual price.** $315,000 ÷ 50,000 = $6.30 a pound.\n2. **Price variance at purchase.** Use the pounds bought: 50,000 × ($6.30 - $6.00) = $15,000. Bear paid more than standard, so unfavorable.\n3. **Standard quantity allowed.** 11,000 units × 4 pounds = 44,000 pounds.\n4. **Quantity variance.** Use the pounds used, priced at standard: (46,000 - 44,000) × $6.00 = $12,000. More than allowed, so unfavorable.\n5. **Put them in order.** Price first, then quantity: $15,000 U; $12,000 U.\n\nThe answer is $15,000 U; $12,000 U.\n\nOn the exam, read the stem for \"at purchase\" or \"at use\" before computing the price variance. When purchases and usage differ, the two methods give different answers, and both usually appear among the choices.",
+      "followups": [
+        "What would the price variance be measured at use?",
+        "What if the standard price had been $6.40?",
+        "What if Bear had used 43,000 pounds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00136.mcq-explain-choices": 1,
+    "MCQ-BAR-00136.mcq-concept": 1,
+    "MCQ-BAR-00136.mcq-steps": 1
+  }
+}

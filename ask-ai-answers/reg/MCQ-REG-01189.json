@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01189",
+  "hash": "70784d0bdb80",
+  "answers": [
+    {
+      "id": "MCQ-REG-01189.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $64,700. Income is taxable whether or not anyone reports it on an information return, so the reviewer adds every receipt that is income, with or without a form.\n\n**$61,000.** This is the draft's figure: only the wages on Form W-2. It assumes that income without a Form 1099 can be left off, but a missing form is never a reason to leave income off the return.\n\n**$62,900.** This includes the digital asset but nets the $1,800 of entry fees and travel against the $2,500 of prize money: $61,000 + $700 + $1,200. Hobby income is included in full, and hobby expenses are not deductible, so there is nothing to net.\n\n**$63,500.** This includes the full hobby income but leaves out the digital asset ($61,000 + $2,500), as if a digital asset were taxed only when sold. Property received as pay for services is income at its fair market value when received, here $1,200.\n\n**$64,700.** This is the answer: $61,000 + $2,500 + $1,200. The $500 manufacturer's rebate stays out because it reduces the price Ava paid for the refrigerator; it is not income.\n\n| Item | Included? | Amount |\n|---|---|---:|\n| Wages | Yes | $61,000 |\n| Dog show prize money (hobby) | Yes, in full | $2,500 |\n| Hobby expenses | Not deductible | $0 |\n| Digital asset for logo design | Yes, at fair market value | $1,200 |\n| Manufacturer's rebate | No | $0 |\n| Gross income | | $64,700 |",
+      "followups": [
+        "Where does hobby income go on Form 1040?",
+        "Is the logo income subject to self-employment tax?",
+        "How are staking rewards taxed without a Form 1099?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01189.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule that income is taxable whether or not an information return reports it.\n\nMost of Form 1040 is built from Forms W-2 and 1099, so a draft prepared from the forms alone misses anything no one reported: cash tips, payments below a reporting threshold, digital assets received for services or as staking rewards, and hobby sales. A missing Form 1099 is never a reason to leave income off. The reviewer classifies each receipt in the client's records the same way as one that came with a form.\n\nTwo classification rules matter here. Hobby income is included in gross income in full, on Schedule 1, and the expenses of a hobby are not deductible. And property received for services, including a digital asset, is income at its fair market value when received, not when it is later sold.\n\nApplied to Ava: the $2,500 of dog show prize money is hobby income, with no offset for the $1,800 of fees and travel. The $1,200 digital asset from Polar Inc. is pay for designing its logo. The $500 manufacturer's rebate is a reduction in the price of the refrigerator, not income. Gross income is $61,000 + $2,500 + $1,200 = $64,700.\n\nSee [Information Returns That Do Not Match](/reg/taxation-of-individuals/how-to-review-form-1040#information-returns-that-do-not-match).",
+      "followups": [
+        "What if Polar had issued Ava an incorrect Form 1099?",
+        "How does the nominee procedure work for joint accounts?",
+        "Should hobby expenses be entered anywhere on the return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01189.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the draft.** The draft reports only the Form W-2 wages: $61,000.\n2. **Add the hobby income in full.** The dog show prize money is hobby income, included without netting the $1,800 of expenses: $61,000 + $2,500 = $63,500.\n3. **Add the digital asset at fair market value.** Polar Inc. paid Ava for services, so the asset is income at its $1,200 value when received: $63,500 + $1,200 = $64,700.\n4. **Leave out what is not income.** The $500 rebate reduces the refrigerator's cost, and the hobby expenses are not deductible.\n\nGross income is $64,700. On the exam, list every receipt in the client's records, form or no form, and classify each one before adding.",
+      "followups": [
+        "What if the dog shows were run as a business?",
+        "Would the rebate ever be taxable?",
+        "How are cash tips handled when no form reports them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01189.mcq-explain-choices": 1,
+    "MCQ-REG-01189.mcq-concept": 1,
+    "MCQ-REG-01189.mcq-steps": 1
+  }
+}

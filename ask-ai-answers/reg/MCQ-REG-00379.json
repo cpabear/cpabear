@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00379",
+  "hash": "51f02b1f0ebd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00379.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the new roof with Section 179 expense and no bonus. A roof is a structural component of a nonresidential building, so it is 39-year property, which bonus depreciation does not cover. But Section 179 expressly covers roofs, HVAC, fire protection and alarm systems, and security systems on nonresidential buildings. The schedule is right as reported, so the reviewer leaves it and documents why.\n\n**A warehouse placed in service in May is set to the half-year convention.** This is a real error. A nonresidential building must use the mid-month convention, so the convention has to be corrected.\n\n**New fencing around the parking lot has no bonus depreciation.** This is a real error. Fencing is a 15-year land improvement, which qualifies for 100% bonus depreciation unless the taxpayer elected out for the class. Grizzly elected out for no class, so the allowance is missing.\n\n**New interior walls in its 2010 office building are coded as 39-year property.** This is a real error. Interior, nonstructural improvements made after a building was first placed in service are qualified improvement property: 15-year property eligible for bonus depreciation.\n\n**A new roof on the office building has Section 179 expense and no bonus.** This is the answer. Both halves of the message describe the right treatment: no bonus depreciation because the roof is 39-year property, and Section 179 because a roof is one of the building components Section 179 covers.",
+      "followups": [
+        "Would a new elevator qualify for Section 179 like the roof?",
+        "Which Kodiak message was right as reported?",
+        "How does a reviewer document a message left unchanged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00379.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two things a reviewer must know: which building-related costs get bonus depreciation or Section 179, and that not every software message points to an error.\n\n| Item | Class | Bonus | Section 179 |\n|---|---|---|---|\n| Nonresidential building | 39-year, mid-month | No | No |\n| Roof, HVAC, fire protection, alarm, or security system on a nonresidential building | 39-year, mid-month | No | Yes |\n| Interior, nonstructural improvements (QIP) | 15-year, straight-line | Yes | Yes |\n| Land improvements, such as fencing | 15-year, 150% DB | Yes | No |\n\nGrizzly's four messages sort out this way. The warehouse needs the mid-month convention, the fencing needs its 100% allowance, and the interior walls are QIP, so each of those needs a change. The roof is 39-year property with no bonus depreciation but qualifies for Section 179, which is exactly what the schedule shows.\n\nThe chapter's exam tip applies: expect at least one message that is right as reported. The correct response to it is an explanation in a workpaper note, not a change to the schedule. In the Kodiak exercise, that was message 4, the 20% bonus rate on a roasting line bought under a 2024 binding contract. See [Review Checklist](/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist).",
+      "followups": [
+        "Is a roof ever qualified improvement property?",
+        "What should the workpaper note on the roof say?",
+        "What bonus rate applies to Grizzly's new fencing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00379.mcq-explain-choices": 1,
+    "MCQ-REG-00379.mcq-concept": 1,
+    "MCQ-REG-00379.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01729",
+  "hash": "f83827b19f5e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01729.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the adopted Year 3 budget's planned $1,200,000 decrease in general fund balance. The final section of MD&A describes facts, decisions, or conditions already known when the statements are issued, and an adopted budget is a decision already made.\n\n**The adopted Year 3 budget plans a $1,200,000 decrease.** This is the answer. GASB 103's examples for this section include the factors used in developing next year's budget and expected changes in budgetary fund balance or net position. The decrease rests on a budget the council has adopted, not on a guess about the future.\n\n**Capital assets rose $3,000,000 in Year 2.** This describes the year's capital asset activity, which belongs in the section on significant capital asset and long-term financing activity. It looks back at Year 2 rather than ahead.\n\n**Net position rose $1,000,000 in Year 2.** This explains why this year's results changed, which is the job of the detailed analyses.\n\n**Sales tax revenue should grow about 4% in Year 3.** This looks ahead, which makes it tempting, but it is a forecast. It rests on an assumption about a condition not yet known, how fast the economy will grow. MD&A may describe the expected effect of a known fact or decision, such as an adopted tax rate, but it does not project revenues from assumptions.\n\n| Statement | Rests on | Where it goes |\n|---|---|---|\n| Adopted budget's planned change in fund balance | A decision already made | Currently known facts section |\n| Capital asset additions in Year 2 | This year's activity | Capital asset and long-term financing section |\n| Why net position rose in Year 2 | This year's results | Detailed analyses |\n| Sales tax growth from economic growth | An assumption | Nowhere in MD&A |",
+      "followups": [
+        "Is a tax increase effective next year a subsequent event?",
+        "What economic trends can this section describe?",
+        "Can MD&A mention new state legislation affecting the city?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01729.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a currently known decision and a forecast, the line that defines MD&A's final section. The idea: this section looks ahead, but only from what management already knows when the statements are issued. It may describe the effects of things that have happened or been decided; it may not predict results from assumptions.\n\nThe rule, under GASB 103: the section describes facts, decisions, or conditions expected to significantly affect financial position or to make future results differ significantly from this year's. Examples include trends in economic and demographic data, the factors used in developing next year's budget, expected changes in budgetary fund balance or net position, actions the government has taken on long-term financing, and actions others have taken, such as new legislation. A known fact or decision is one that has occurred or has been enacted, adopted, agreed upon, or contracted.\n\nApplied to Panda City: the Year 3 budget has been adopted, so the $1,200,000 decrease it plans in general fund balance is a currently known decision, and MD&A may describe it. Growth in sales tax revenue that depends on how fast the economy expands rests on conditions not yet known, so it is a forecast and stays out. The capital asset and net position statements look back at Year 2 and belong in other sections.\n\nThe chapter's section [Section 5: Currently Known Facts, Decisions, or Conditions](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-5-currently-known-facts-decisions-or-conditions) explains what separates this section from a forecast.",
+      "followups": [
+        "Does a signed labor contract belong in this section?",
+        "What if the budget were adopted after the statements were issued?",
+        "How does this section relate to subsequent events?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01729.mcq-explain-choices": 1,
+    "MCQ-BAR-01729.mcq-concept": 1
+  }
+}

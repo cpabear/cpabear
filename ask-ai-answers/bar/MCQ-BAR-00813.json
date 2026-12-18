@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00813",
+  "hash": "12b0623f13bb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00813.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. Net appreciation in fair value combines the realized gains and losses on investments sold during the year with the unrealized gains and losses on investments still held, reported as one line: $150,000 + $400,000 - $100,000 = $450,000.\n\n**$300,000.** This counts only the net unrealized appreciation on investments still held: $400,000 - $100,000. Net appreciation also includes the $150,000 increase on investments sold during the year, up to the date of sale.\n\n**$450,000.** This is the answer: the realized $150,000 on investments sold, plus the $400,000 increase and less the $100,000 decrease on investments still held.\n\n**$550,000.** This leaves out the $100,000 decrease: $150,000 + $400,000. Net appreciation nets the losses on investments that fell in value against the gains on those that rose.\n\n**$650,000.** This adds the $200,000 of interest and dividends: $450,000 + $200,000. Interest and dividends are investment income too, and they bring total investment income to $650,000, but they are reported on their own lines, apart from net appreciation.",
+      "followups": [
+        "What if the investments had a net decline for the year?",
+        "Must the plan report realized and unrealized gains separately?",
+        "Where does net appreciation appear among the additions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00813.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a plan reports changes in the fair value of its investments.\n\nThe idea: plan investments are carried at fair value, so every change in their value during the year is part of the plan's activity. A plan does not set apart a gain it locked in by selling from a gain on investments it still holds. Both are reported together as **net appreciation (depreciation) in fair value of investments**, generally a single line among the additions.\n\nThe rule: net appreciation combines\n\n- realized gains and losses on investments sold during the year, measured up to the date of sale, and\n- unrealized gains and losses on investments still held at year-end.\n\nInterest and dividends are also investment income, but they are reported on separate lines.\n\n| Item | Net appreciation | Separate lines |\n|---|---:|---:|\n| Increase in fair value of investments sold, up to sale | $150,000 | |\n| Increase in fair value of investments still held | 400,000 | |\n| Decrease in fair value of other investments still held | (100,000) | |\n| Interest and dividends | | $200,000 |\n| Total | $450,000 | $200,000 |\n\nSo Grizzly reports net appreciation of $450,000 and total investment income of $450,000 + $200,000 = $650,000. See [Statement of Changes in Net Assets Available for Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-changes-in-net-assets-available-for-benefits).",
+      "followups": [
+        "What are the other additions to net assets?",
+        "Are rents part of a plan's investment income?",
+        "What deductions appear on this statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00813.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the realized change.** Investments sold during the year rose $150,000 up to the date of sale.\n2. **Net the unrealized changes.** $400,000 increase - $100,000 decrease = $300,000 on investments still held.\n3. **Combine them.** $150,000 + $300,000 = $450,000.\n4. **Set aside interest and dividends.** The $200,000 is investment income reported on its own lines, not part of net appreciation.\n\nThe answer is $450,000.\n\nOn the exam, the word \"net\" does two jobs here: it nets losses against gains, and it combines realized with unrealized changes. Leaving out either one produces a wrong choice.",
+      "followups": [
+        "What is Grizzly's total investment income for Year 2?",
+        "Why aren't realized gains reported on their own line?",
+        "Is net appreciation an addition or a deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00813.mcq-explain-choices": 1,
+    "MCQ-BAR-00813.mcq-concept": 1,
+    "MCQ-BAR-00813.mcq-steps": 1
+  }
+}

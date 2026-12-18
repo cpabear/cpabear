@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00789",
+  "hash": "8da7d2c86eef",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00789.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $25,000. Riley owns 55% of Bear Co. counting the grandfather's shares, so Riley's $30,000 loss is disallowed, and Bear uses it to cut its $55,000 gain to $25,000.\n\n**$0; $25,000.** This is the answer. Riley owns 45% directly and 10% through a grandparent, an ancestor, for 55%. The loss, $110,000 - $140,000 = ($30,000), is disallowed. Bear's basis is its $110,000 cost, so its 2027 gain is $165,000 - $110,000 = $55,000. Because that exceeds the disallowed loss, Bear recognizes $55,000 - $30,000 = $25,000.\n\n**$0; $55,000.** This disallows Riley's loss but forgets that the buyer can use it. When the related buyer later sells to an unrelated party at a gain, the seller's disallowed loss reduces that gain.\n\n**$30,000; $25,000.** This lets Riley deduct the loss and also lets Bear use it, counting the same $30,000 twice. The buyer's benefit exists only because the seller's loss is disallowed.\n\n**$30,000; $55,000.** This treats Riley and Bear as unrelated by counting only Riley's 45%. A grandparent is an ancestor, so the grandfather's 10% is attributed to Riley in full.\n\nThe sale at fair market value does not protect Riley's loss: §267 applies whatever the price.",
+      "followups": [
+        "What if Bear sold the land for $125,000?",
+        "Would a cousin's 10% count toward Riley's ownership?",
+        "Can Riley ever deduct the $30,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00789.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question puts the chapter's two steps together: decide whether the parties are related, then follow the disallowed loss to the buyer's later sale.\n\nIn plain English, §267 stops a taxpayer from selling property at a loss to a company the family controls and deducting the loss while the property stays in the family's hands. The seller never deducts the loss. The buyer gets a limited benefit instead: if it later sells to an outsider at a gain, the seller's disallowed loss reduces that gain.\n\n**Step 1: Related?** An individual and a corporation are related when the individual owns more than 50% of its stock, counting family. Family includes ancestors, so Riley's 45% plus the grandfather's 10% is 55%. Related.\n\n**Step 2: The seller's loss.** $110,000 - $140,000 = ($30,000), disallowed. Bear's basis is its $110,000 cost.\n\n**Step 3: The buyer's later sale.**\n\n| Item | Amount |\n|---|---:|\n| Amount realized | $165,000 |\n| Bear's basis | (110,000) |\n| Realized gain | $55,000 |\n| Less: Riley's disallowed loss | (30,000) |\n| Recognized gain | $25,000 |\n\nThe gain is larger than the disallowed loss, so Bear recognizes the difference. Riley deducts $0 for 2025, and Bear recognizes $25,000 in 2027. See [Putting the Steps Together](/tcp/property-transactions/related-party-transactions#putting-the-steps-together).",
+      "followups": [
+        "What if the 10% belonged to Riley's uncle instead?",
+        "What happens if Bear's gain is smaller than $30,000?",
+        "Is Bear's basis ever Riley's $140,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00789.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count Riley's ownership.** 45% directly + 10% from the grandfather (an ancestor, so family) = 55%.\n2. **Test it.** 55% is more than 50%, so Riley and Bear Co. are related under §267.\n3. **Compute Riley's loss.** $110,000 - $140,000 = ($30,000). It is disallowed, so Riley deducts $0 for 2025.\n4. **Set Bear's basis.** Its cost, $110,000.\n5. **Compute Bear's realized gain.** $165,000 - $110,000 = $55,000.\n6. **Apply the disallowed loss.** The gain exceeds the $30,000 disallowed loss, so Bear recognizes $55,000 - $30,000 = $25,000.\n\nAnswer: $0; $25,000.\n\nIn a \"respectively\" question about a related party sale, work each party's year separately, and remember the disallowed loss is used once, by the buyer, never by both.",
+      "followups": [
+        "What if Bear sold the land for $100,000?",
+        "What if the grandfather owned only 5%?",
+        "Does the fair market value price protect Riley's loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00789.mcq-explain-choices": 1,
+    "MCQ-TCP-00789.mcq-concept": 1,
+    "MCQ-TCP-00789.mcq-steps": 1
+  }
+}

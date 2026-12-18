@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00034",
+  "hash": "51a2beb34986",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00034.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,500. The tips deduction is capped at $25,000, and the capped amount is then reduced by $100 for each $1,000 of MAGI over $150,000.\n\n**$20,000.** This uses the car loan interest phase-out, $200 for each $1,000: 25 × $200 = $5,000 off $25,000. The tips deduction falls by only $100 for each $1,000.\n\n**$22,500.** This is the answer. Skyler's $30,000 of tips qualify, but the deduction is limited to $25,000. MAGI exceeds $150,000 by $175,000 - $150,000 = $25,000, so the reduction is 25 × $100 = $2,500, and $25,000 - $2,500 = $22,500.\n\n**$25,000.** This applies the cap but leaves out the phase-out. Skyler's MAGI is $25,000 over the $150,000 threshold for a single filer.\n\n**$27,500.** This takes the $2,500 phase-out from all $30,000 of tips and skips the cap: $30,000 - $2,500. Cap first, then phase out; the reduction comes off the $25,000.\n\nThe tips qualify because they are voluntary, received in a listed occupation outside a specified service trade or business, and reported on Form W-2. The deduction lowers taxable income, not AGI, and all $30,000 remains subject to FICA.",
+      "followups": [
+        "What if the tips were mandatory service charges?",
+        "Would filing jointly change Skyler's deduction?",
+        "Can Skyler take this and the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00034.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the temporary deduction for qualified tips and the order of its two limits.\n\nIn plain English: a tipped worker can deduct tips from taxable income up to a ceiling, and the ceiling shrinks for higher earners. The order matters: cap the deduction first, then phase it out.\n\nThe rule:\n\n- **Qualifying tips:** voluntary tips in an occupation on Treasury's list of tipped occupations, reported on a W-2, 1099, or Form 4137, and not earned in a specified service trade or business.\n- **Maximum:** $25,000 per return.\n- **Phase-out:** $100 for each $1,000 of MAGI over $150,000 ($300,000 MFJ).\n- **Other conditions:** a Social Security number on the return, and married taxpayers must file jointly. The deduction is taken after AGI, and FICA still applies.\n\n| Skyler | Amount |\n|---|---:|\n| Qualified tips | $30,000 |\n| Limited to the cap | $25,000 |\n| Phase-out: 25 × $100 for MAGI $25,000 over $150,000 | (2,500) |\n| Deduction | $22,500 |\n\nThe tips deduction shares its phase-out rate with the overtime deduction. The car loan interest deduction phases out twice as fast, at $200 for each $1,000, and the senior deduction uses a percentage, 6% of the excess. See [Temporary Deductions for 2025-2028](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#temporary-deductions-for-2025-2028).",
+      "followups": [
+        "At what MAGI would Skyler's tips deduction disappear?",
+        "Which businesses are specified service trades or businesses?",
+        "Does a question's \"wages\" include tips on the exam?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00034.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that the tips qualify.** Voluntary cash tips, a listed occupation, reported on Form W-2, and the restaurant is not a specified service trade or business. Skyler has a valid Social Security number. All $30,000 qualifies.\n2. **Apply the cap.** The lesser of $30,000 and $25,000: $25,000.\n3. **Measure the excess MAGI.** $175,000 - $150,000 = $25,000.\n4. **Compute the phase-out.** $100 for each $1,000: 25 × $100 = $2,500.\n5. **Subtract from the capped amount.** $25,000 - $2,500 = $22,500.\n\nAnswer: $22,500.\n\nThe temporary deductions use different phase-outs. Tips and overtime lose $100 for each $1,000 of excess MAGI; car loan interest loses $200 for each $1,000 or part; the senior deduction loses 6% of the excess.",
+      "followups": [
+        "What if Skyler's MAGI were $140,000?",
+        "What if Skyler had only $20,000 of tips?",
+        "Do Skyler's tips still owe FICA after the deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00034.mcq-explain-choices": 1,
+    "MCQ-TCP-00034.mcq-concept": 1,
+    "MCQ-TCP-00034.mcq-steps": 1
+  }
+}

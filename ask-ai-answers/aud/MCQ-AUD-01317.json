@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01317",
+  "hash": "8a47d0149211",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01317.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"June 8, Year 2; April 9, Year 7.\" For a nonissuer, AU-C 230 gives 60 days to complete the final file and requires at least 5 years of retention, both counted from the report release date, the date the auditor grants the entity permission to use the report.\n\n**April 23, Year 2; April 9, Year 9.** These are the PCAOB's issuer rules: 14 days after release (April 9 + 14 days = April 23) and 7 years of retention. Kodiak is a nonissuer, so the AICPA's 60 days and 5 years apply.\n\n**June 1, Year 2; April 2, Year 7.** These count from the report date, April 2. Sixty days from April 2 is June 1 (28 days left in April, 31 in May, 1 in June). Both periods run from the report release date, not the date of the report.\n\n**June 8, Year 2; April 9, Year 7.** This is the answer. From April 9, 21 days remain in April, then 31 in May (52 so far), then 8 in June (60), so the file is due June 8, Year 2. Five years after April 9, Year 2, is April 9, Year 7.\n\n**June 15, Year 2; April 16, Year 7.** These count from April 16, the day Kodiak sent the statements to its bank. What the client does with the report does not set the release date; the firm's permission does.\n\n| | Nonissuer (AU-C 230) | Issuer (AS 1215) |\n|---|---|---|\n| Completion | 60 days after release | 14 days after release |\n| Retention | 5 years from release | 7 years from release |",
+      "followups": [
+        "What may the team do during the 60-day assembly period?",
+        "What if Kodiak were an issuer with the same dates?",
+        "Can the firm keep Kodiak's file longer than 5 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01317.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the two deadlines that follow the auditor's report: when the file must be complete and how long it must be kept.\n\n**The idea.** After the report is released, the team gets a short window to finalize the file. After that, the file is locked and stored. Both clocks start on the same day, the report release date, which is the date the auditor grants the entity permission to use the report.\n\n**The rule.**\n\n| | AICPA (AU-C 230), nonissuers | PCAOB (AS 1215), issuers |\n|---|---|---|\n| Documentation completion date | No later than 60 days after release | No later than 14 days after release |\n| Minimum retention | 5 years from release | 7 years from release |\n\nRetention means keeping the file confidential, protected from unauthorized changes, and retrievable for the whole period. Firms may keep files longer than the minimums, and laws or regulators may require them to.\n\n**Applied here.** Kodiak is a nonissuer. The report date (April 2) and the day Kodiak sent the statements to its bank (April 16) do not start the clocks; the firm granted permission to use the report on April 9, Year 2. Sixty days later is June 8, Year 2, and 5 years later is April 9, Year 7.\n\nSee [Assembly and Retention](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention).",
+      "followups": [
+        "Why does the report date not start the assembly period?",
+        "What must the firm's retention policies protect against?",
+        "What changed in the PCAOB's completion window?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01317.mcq-explain-choices": 2,
+    "MCQ-AUD-01317.mcq-concept": 2
+  }
+}

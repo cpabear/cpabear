@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00969",
+  "hash": "b27e333ac034",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00969.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $35,000 gain for Panda Industries and an $18,000 loss for Panda Retail. Stock of a corporation outside the group is property that is not depreciated, so it works like land: the seller's gain waits until the buyer sells outside the group, and the buyer measures its own gain or loss from its cost.\n\n**$0; $17,000 gain.** This gives Panda Retail Panda Industries' $45,000 basis and drops Panda Industries' gain, which is how consolidated financial statements handle it. For tax, the matching rule does not change the buyer's basis. Panda Retail's basis is its $80,000 cost.\n\n**$0; $18,000 loss.** This gets Panda Retail's loss right but keeps Panda Industries' gain deferred, or treats it as gone. The shares left the group in 2027, so the matching rule takes the whole $35,000 into account in 2027.\n\n**$35,000 gain; $0.** This defers Panda Retail's loss as if it were an intercompany loss. Panda Retail sold on the exchange, to an outsider, so its own loss is recognized in 2027.\n\n**$35,000 gain; $18,000 loss.** This is the answer. Panda Industries' intercompany gain is $80,000 - $45,000 = $35,000, deferred in 2026 and taken into account in 2027. Panda Retail's loss is $62,000 - $80,000 = $18,000.\n\nThe two items net to $17,000, the gain a single corporation would have had: $62,000 - $45,000. Both are long-term, because the holding periods are added together and the shares have been held since 2020.",
+      "followups": [
+        "Would Panda Retail's loss be disallowed as a related party loss?",
+        "What does the group report in 2026?",
+        "What if Panda Retail sold the shares to another member?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00969.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the matching rule for nondepreciable property other than land.\n\n**The idea.** Treated as one corporation, Panda Industries and Panda Retail bought the shares for $45,000 in 2020 and sold them for $62,000 in 2027, a $17,000 gain. The sale between them in 2026 should not, by itself, produce income.\n\n**The rule.** For land and other property that is not depreciated, the selling member's entire gain or loss is deferred until the buyer sells the property outside the group. Then the seller takes its item into account and the buyer reports its own gain or loss, measured from its own cost. The two together equal the single-corporation result, and the holding periods are added together.\n\n**Applied here.** Panda Industries' $35,000 gain on the 2026 sale is deferred. In 2027, Panda Retail sells the shares on the exchange for $62,000. Its basis is its $80,000 cost, so it reports an $18,000 loss, and Panda Industries takes its $35,000 into account in the same year. The group's net is $35,000 - $18,000 = $17,000, matching a single corporation's $62,000 - $45,000. Both items are long-term because the group has held the shares since 2020.\n\nSee [Land and Other Property Held by the Group](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#land-and-other-property-held-by-the-group).",
+      "followups": [
+        "What if the shares had fallen below $45,000?",
+        "How would this change for depreciable equipment?",
+        "Does the deferred gain change Panda Industries' stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00969.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Panda Industries' intercompany gain.** $80,000 - $45,000 = $35,000, deferred in 2026 while the shares stay in the group.\n2. **Panda Retail's own result in 2027.** Its basis is its $80,000 cost: $62,000 - $80,000 = $18,000 loss.\n3. **When Panda Industries' gain comes in.** The shares left the group in 2027, so all $35,000 is taken into account in 2027.\n4. **Check against a single corporation.** $35,000 - $18,000 = $17,000, and $62,000 - $45,000 = $17,000.\n\nPanda Industries reports a $35,000 gain and Panda Retail an $18,000 loss. On the exam, always check the two members' items against the single-corporation result.",
+      "followups": [
+        "What is the character of each item?",
+        "What would the group report if the shares stayed in the group?",
+        "How is a loss on a sale between members handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00969.mcq-explain-choices": 1,
+    "MCQ-TCP-00969.mcq-concept": 1,
+    "MCQ-TCP-00969.mcq-steps": 1
+  }
+}

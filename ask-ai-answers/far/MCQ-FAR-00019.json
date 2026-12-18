@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00019",
+  "hash": "7737f3caa84a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00019.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Verifiability, an enhancing characteristic.\" Two knowledgeable, independent parties reproduced Grizzly's $2,000,000 estimate from the same data and each came within 2% of it.\n\n**Comparability, an enhancing characteristic.** Comparability lets users identify similarities and differences between entities or periods. It always needs at least two things to compare, and nothing here compares Grizzly with another entity or another year.\n\n**Confirmatory value, a component of relevance.** Confirmatory value is feedback on earlier evaluations, such as actual results compared with a forecast. Here independent parties reproduce a current estimate; no one is checking an earlier expectation against an outcome. The word \"confirm\" is what makes this choice tempting.\n\n**Verifiability, an enhancing characteristic.** This is the answer. Information is verifiable when different knowledgeable and independent observers could reach consensus, though not necessarily complete agreement, that it is faithfully represented. Verification can be direct, such as observing or counting, or indirect, such as checking a model's inputs and recalculating its outputs with the same method. The specialist and the engineering firm did the indirect kind, and landing within 2% is consensus.\n\n**Neutrality, a component of faithful representation.** Neutrality is the absence of bias in selecting or presenting information. Grizzly's estimate may well be neutral, but independent observers agreeing on an amount shows that it can be verified, which is a separate quality.",
+      "followups": [
+        "What is the difference between direct and indirect verification?",
+        "Does verifiability require observers to agree exactly?",
+        "Must an item be verifiable to be recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00019.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests verifiability, one of the four enhancing qualitative characteristics. The enhancing characteristics make information that is already relevant and faithfully represented more useful:\n\n| Characteristic | Description |\n|---|---|\n| Comparability | Users can identify similarities and differences between entities or periods |\n| Verifiability | Different knowledgeable and independent observers could reach consensus that the information is faithfully represented |\n| Timeliness | Information is available before it loses its capacity to influence decisions |\n| Understandability | Information is classified, characterized, and presented clearly and concisely |\n\nVerifiability does not require everyone to land on the same number; consensus is enough. It comes in two forms. Direct verification observes or counts the item itself, such as counting cash. Indirect verification checks the inputs to a model and recalculates the outputs with the same method.\n\nGrizzly's $2,000,000 cleanup estimate comes from an engineering model. The auditor's specialist and an outside engineering firm, working independently from the same site data, each arrived within 2% of it. That is indirect verification reaching consensus, so the results demonstrate verifiability. The other choices name real qualities, but none of them is about independent observers reproducing an amount. See [Enhancing Characteristics](/far/introduction-and-conceptual-framework/conceptual-framework#enhancing-characteristics).",
+      "followups": [
+        "What makes information timely under the framework?",
+        "How do enhancing characteristics differ from fundamental ones?",
+        "Can an estimate from a model be faithfully represented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00019.mcq-explain-choices": 1,
+    "MCQ-FAR-00019.mcq-concept": 1,
+    "MCQ-FAR-00019.mcq-remember": 1
+  }
+}

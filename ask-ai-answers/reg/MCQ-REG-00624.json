@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00624",
+  "hash": "3033ea20538d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00624.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Only the unemployment compensation in box 1 is income. The state tax refund is excluded under the tax benefit rule, because Hal took the standard deduction for 2025, and the tax withheld in box 4 is part of the box 1 amount, not extra income.\n\n**$6,000.** This is the answer: box 1, fully taxable on Schedule 1.\n\n**$6,600.** This adds the tax withheld in box 4: $6,000 + $600. The $600 was withheld from the $6,000 paid, so it is already inside box 1. Hal claims it as a payment against his tax.\n\n**$6,900.** This includes the state tax refund: $6,000 + $900. Hal took the standard deduction for 2025, so the state tax he paid never reduced his federal tax, and its refund is not income.\n\n**$7,500.** This is the draft's figure, which treats every amount on the form as income: $6,000 + $900 + $600. Only box 1 is income here, so the draft overstates gross income by $1,500.\n\nBefore entering box 2 of a Form 1099-G, the reviewer needs last year's return, to see whether the taxpayer itemized.",
+      "followups": [
+        "What if Hal had itemized deductions for 2025?",
+        "Where does the $600 withheld go on the return?",
+        "Is unemployment compensation ever partly excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00624.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three boxes of Form 1099-G that most often reach Form 1040, each with its own treatment:\n\n| Box | What it is | Treatment |\n|---|---|---|\n| 1 | Unemployment compensation | Fully taxable, on Schedule 1 |\n| 2 | Refund of state or local income tax | Taxable only under the tax benefit rule |\n| 4 | Federal income tax withheld | A payment credited against the tax; already included in box 1 |\n\nThe tax benefit rule asks whether the earlier deduction did any good. A refund of state income tax is income only to the extent the tax, deducted in the earlier year, reduced federal tax. A taxpayer who took the standard deduction in the year the tax was paid got no benefit from it, so the refund is not income at all. A taxpayer who itemized includes the refund only to the extent the earlier deduction reduced tax.\n\nHal took the standard deduction on his 2025 return, so none of the $900 refund is taxable. The $600 in box 4 was withheld from the $6,000 and goes on the return as a payment, not as income. Gross income from the form is $6,000, and the draft's $7,500 overstated it by $1,500. See [Unemployment and Tax Refunds on Form 1099-G](/reg/taxation-of-individuals/how-to-review-form-1040#unemployment-and-tax-refunds-on-form-1099-g).",
+      "followups": [
+        "How is the taxable refund figured if Hal itemized?",
+        "Why does a reviewer need last year's return?",
+        "Is the $600 withheld credited against 2026 tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00624.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Box 1, unemployment compensation.** Fully taxable: $6,000.\n2. **Box 2, state tax refund.** Check the 2025 return. Hal took the standard deduction, so the state tax never reduced his federal tax. Under the tax benefit rule, none of the $900 is income.\n3. **Box 4, tax withheld.** The $600 was withheld from the $6,000 already counted. It is a payment against his 2026 tax, not income.\n4. **Total.** $6,000 + $0 = $6,000.\n5. **Compare with the draft.** $7,500 - $6,000 = $1,500 overstated: the $900 refund plus the $600 withheld.\n\nOn the exam, a state tax refund question turns on one fact about the prior year: the standard deduction or itemized deductions. Find it before you add anything.",
+      "followups": [
+        "What if Hal had itemized $2,000 over his standard deduction?",
+        "Does the $600 withheld affect Hal's refund or balance due?",
+        "What if the refund had been for local income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00624.mcq-explain-choices": 1,
+    "MCQ-REG-00624.mcq-concept": 1,
+    "MCQ-REG-00624.mcq-steps": 1
+  }
+}

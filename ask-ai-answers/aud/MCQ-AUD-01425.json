@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01425",
+  "hash": "be4e687a6c2f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01425.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate their design and determine their implementation. At risk assessment, the auditor treats the general IT controls it identifies like any other identified controls: it judges whether each one is designed to address its risk and whether the entity has actually put it in place.\n\n**Test whether they operated effectively.** Operating effectiveness is tested only when the auditor plans to rely on a control. Grizzly's auditor has not decided that yet, and risk assessment is not a test of controls. The mistake here is skipping ahead to the response stage.\n\n**Evaluate their design and determine their implementation.** This is the answer. Under AU-C 315, as revised by SAS 145, once the auditor identifies the general IT controls that address the risks arising from IT, it evaluates the design of each one and determines whether it has been implemented, whether or not it later relies on them.\n\n**List them without evaluating them.** Identifying the controls is a step, not the end of the work. Stopping at a list leaves out the design and implementation evaluation the standard requires.\n\n**Communicate them to those charged with governance.** The auditor communicates significant deficiencies and material weaknesses in writing, not the entity's controls themselves. This choice confuses a reporting requirement with a risk assessment step.\n\nThe custom ERP is a useful fact, but it does not change the answer. It tells you which general IT controls matter most: because Grizzly's own programmers can change the code, program change controls will get close attention.",
+      "followups": [
+        "How does the auditor evaluate a control's design?",
+        "When would the auditor test operating effectiveness?",
+        "Which applications count as relevant to the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01425.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor does with general IT controls during risk assessment. The idea: the auditor needs to know whether the IT environment behind the relevant applications is sound, but understanding a control is different from testing it.\n\nThe rule, from AU-C 315 as revised by SAS 145, runs in steps:\n\n1. Understand how the entity uses IT to capture, store, and process information.\n2. Identify the IT applications relevant to the audit, such as those whose automated controls the auditor may rely on or that produce reports it will use as evidence.\n3. Identify the risks arising from the use of IT for those applications, such as unauthorized changes to programs or unauthorized access to data.\n4. Identify the general IT controls that address those risks.\n5. Evaluate the design of each of those controls and determine whether it has been implemented.\n\nTesting operating effectiveness is a separate, later step that happens only if the auditor plans to rely on the controls.\n\nApplied to Grizzly: the auditor has completed the first four steps and has not decided on reliance, so what remains at this stage is the fifth, design and implementation. Because the ERP is custom software that Grizzly's programmers maintain, unauthorized program changes are a leading risk, and program change controls will be central.\n\nSee [The IT Environment](/aud/internal-control/information-technology-controls#the-it-environment).",
+      "followups": [
+        "Why does custom software raise program change risk?",
+        "What changes for packaged software the entity cannot modify?",
+        "What if the ERP were a SaaS application instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01425.mcq-explain-choices": 1,
+    "MCQ-AUD-01425.mcq-concept": 1
+  }
+}

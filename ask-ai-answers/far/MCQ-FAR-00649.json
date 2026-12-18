@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00649",
+  "hash": "3057f998e3ef",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00649.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,250,000. The consolidated income statement includes all of Bear's revenue for the year, Polar's revenue only from July 1, when Bear obtained control, and no sales within the group: $1,000,000 + $300,000 - $50,000 = $1,250,000.\n\n**$1,190,000.** This includes only 80% of Polar's post-acquisition revenue: $1,000,000 + 80% × $300,000 - $50,000 = $1,000,000 + $240,000 - $50,000. Consolidation includes 100% of a controlled subsidiary's revenues and expenses. The noncontrolling interest's share is separated only at net income.\n\n**$1,250,000.** This is the answer. Polar earned its revenue evenly, so its revenue for July through December is $600,000 × 6/12 = $300,000. That amount includes the $50,000 of sales to Bear, which are eliminated in full.\n\n**$1,300,000.** This includes the right period of Polar's revenue but does not eliminate the $50,000 of sales to Bear: $1,000,000 + $300,000. A group cannot sell to itself, so sales within the group come out in full.\n\n**$1,550,000.** This includes Polar's revenue for the whole year: $1,000,000 + $600,000 - $50,000. Revenue Polar earned before July 1 belongs to the period before Bear controlled it. Polar's earnings before that date are part of the equity Bear bought, not income the group earned.",
+      "followups": [
+        "How are Polar's expenses before July 1 treated?",
+        "Would the 80% matter for net income attributable to Bear?",
+        "What if Bear had sold goods to Polar instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00649.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A consolidated income statement reports what the group earned while it was a group. Bear did not control Polar until July 1, Year 1, so whatever Polar earned before that date was earned by a company Bear did not yet control.\n\nThe rules for the consolidated income statement:\n\n- Include 100% of the parent's revenues and expenses for the full year.\n- Include 100% of the subsidiary's revenues and expenses for the **post-acquisition period only**, not the parent's ownership percentage of them.\n- Eliminate intercompany revenues and expenses.\n- Then divide consolidated net income between the noncontrolling interest and the parent.\n\nApplied here:\n\n| Item | Amount |\n|---|---:|\n| Bear's revenue, full year | $1,000,000 |\n| Polar's revenue, July 1 to December 31: $600,000 × 6/12 | 300,000 |\n| Less: Polar's sales to Bear | (50,000) |\n| Consolidated revenue | $1,250,000 |\n\nThe 80% ownership comes in only at the bottom of the income statement, where the noncontrolling interest's 20% share of Polar's adjusted post-acquisition income is separated from Bear's share. See [Presenting the Consolidated Statements](/far/special-topics-and-transactions/consolidated-financial-statements#presenting-the-consolidated-statements).",
+      "followups": [
+        "How is a mid-year acquisition shown in the statement of cash flows?",
+        "Where does the noncontrolling interest appear in the balance sheet?",
+        "Does unrealized profit on the $50,000 also need eliminating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00649.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take all of Bear's revenue.** $1,000,000 for the full year.\n2. **Find Polar's post-acquisition revenue.** Polar earned its revenue evenly, and Bear controlled it for July through December: $600,000 × 6/12 = $300,000.\n3. **Add them.** $1,000,000 + $300,000 = $1,300,000.\n4. **Eliminate the sales within the group.** All $50,000 of Polar's sales to Bear came after July 1, so they are inside the $300,000: $1,300,000 - $50,000 = $1,250,000.\n\nConsolidated revenue for Year 1 is $1,250,000.\n\nOn the exam, a mid-year acquisition date is a signal to prorate the subsidiary's revenues and expenses. Do it before eliminating intercompany sales, and check that those sales fall in the post-acquisition period.",
+      "followups": [
+        "What if Polar's revenue were not earned evenly?",
+        "How would consolidated cost of goods sold be computed?",
+        "What if the acquisition had happened on October 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00649.mcq-explain-choices": 1,
+    "MCQ-FAR-00649.mcq-concept": 1,
+    "MCQ-FAR-00649.mcq-steps": 1
+  }
+}

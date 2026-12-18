@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01764",
+  "hash": "6b1c7483b21c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01764.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,580,000. A donated capital asset is recorded government-wide at its acquisition value, with the same amount as revenue, and is then depreciated like any other asset except land. The governmental funds record nothing.\n\n**$1,185,000.** This measures the streets at the developer's $1,200,000 cost and depreciates that cost for six months: $1,200,000 - $15,000. What the donor paid does not matter. The measure is acquisition value, the price that would be paid for an asset with equivalent service potential on the date the city receives it.\n\n**$1,560,000.** This uses the right value but charges a full year of depreciation: $1,600,000 ÷ 40 = $40,000. The streets arrived on July 1, so Year 2 bears only six months, $20,000.\n\n**$1,580,000.** This is the answer: $1,600,000 of capital grants and contributions revenue less $20,000 of depreciation ($1,600,000 ÷ 40 × 6/12).\n\n**$1,600,000.** This records the revenue but no depreciation. Only land goes undepreciated; streets and storm drains are infrastructure that the city depreciates over 40 years.\n\nIn the reconciliation of the net change in fund balances, the $1,600,000 donation is added, and the $20,000 joins the depreciation expense that is subtracted.",
+      "followups": [
+        "What if the developer had donated land instead?",
+        "Which function reports the capital contribution revenue?",
+        "How does the donation affect the balance sheet reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01764.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests donated capital assets. When a developer deeds streets to a city, no current financial resources change hands, so the governmental funds record nothing. The city now controls an economic resource it will use to provide services, so the government-wide statements record it.\n\nThe rule: a donated capital asset is measured at its acquisition value, the price that would be paid to acquire an asset with equivalent service potential in an orderly market transaction on the date the government receives it. The same amount is revenue, normally capital grants and contributions of the function that will use the asset. The asset is then depreciated like any other, unless it is land.\n\nApplied to Bear City:\n\n- The streets and storm drains are recorded at $1,600,000, and $1,600,000 of capital grants and contributions revenue is reported. The developer's $1,200,000 cost is irrelevant.\n- Depreciation runs from July 1: $1,600,000 ÷ 40 × 6/12 = $20,000.\n- The net effect on the change in net position is $1,600,000 - $20,000 = $1,580,000.\n\nBecause the funds never see the donation, it adds to both reconciliations: the asset, net of depreciation, is added to fund balance, and the revenue is added to the net change in fund balances. See [Donated Capital Assets](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#donated-capital-assets).",
+      "followups": [
+        "What worksheet entry records the donated streets?",
+        "Would donated land be depreciated?",
+        "What amount does the balance sheet reconciliation add at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01764.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the funds.** No cash changed hands, so the funds recorded nothing; every effect comes from the conversion.\n2. **Measure the donation.** Use acquisition value, $1,600,000, not the developer's $1,200,000 cost. This is capital grants and contributions revenue.\n3. **Compute depreciation for the months held.** $1,600,000 ÷ 40 = $40,000 a year; $40,000 × 6/12 for July through December = $20,000.\n4. **Net the two.** $1,600,000 - $20,000 = $1,580,000.\n\nThe donation and its depreciation increase the change in net position by $1,580,000. On the exam, circle the date received: it fixes both the date for measuring acquisition value and the months of depreciation.",
+      "followups": [
+        "How would the answer change if the city received land?",
+        "What if the streets were received on January 1?",
+        "How is the donation recorded on the conversion worksheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01764.mcq-explain-choices": 1,
+    "MCQ-BAR-01764.mcq-concept": 1,
+    "MCQ-BAR-01764.mcq-steps": 1
+  }
+}

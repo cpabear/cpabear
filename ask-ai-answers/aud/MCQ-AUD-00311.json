@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00311",
+  "hash": "cdeeb6188443",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00311.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is considering the potential for fraud. Principle 8, in the risk assessment component, calls for considering the potential for fraud in assessing risks, including the incentives and pressures that could lead people to commit it and the ways they could do so. Bear's analysis of whether its bonus plan could tempt salespeople to record sales early or invent them, and how they might do it, is that principle at work.\n\n**Considering the potential for fraud.** This is the answer. The bonus plan is an incentive, and management is asking how it could lead to fraudulent reporting and how the fraud would be carried out.\n\n**Demonstrating commitment to integrity and ethical values.** Principle 1, in the control environment, concerns standards of conduct and the tone at the top. Bear's analysis does not set standards of conduct; it assesses a specific fraud risk.\n\n**Selecting and developing control activities.** Principle 10, in control activities, is the response to a risk once it is assessed, such as matching recorded sales to shipping records. The analysis comes first.\n\n**Performing ongoing and separate evaluations.** Principle 16, in monitoring, concerns evaluating whether existing controls are present and functioning, not analyzing risks.\n\nThe stem itself places the activity: management is \"identifying and analyzing risks to reliable reporting.\" That is risk assessment, and the focus on deliberate misstatement narrows it to Principle 8.",
+      "followups": [
+        "What controls could respond to the bonus plan risk?",
+        "How does Principle 8 differ from Principle 7?",
+        "Would a code of conduct address this fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00311.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests Principle 8 of the COSO framework, and how it fits with the principles around it.\n\nRisk assessment is the entity's process for identifying and analyzing risks to achieving its objectives. Its four principles:\n\n| # | Principle |\n|---|---|\n| 6 | Specify objectives clearly enough to identify and assess related risks |\n| 7 | Identify and analyze risks to achieving objectives |\n| 8 | Consider the potential for fraud in assessing risks |\n| 9 | Identify and assess significant changes |\n\nPrinciple 8 asks management to look beyond honest mistakes and consider how someone could deliberately misstate the records or steal: what incentives and pressures could lead people to do it, and how they would go about it. The chapter's Polar Inc. example is a case in point: management considers whether employees with new system access could create fictitious credit memos.\n\nThe neighboring components handle what comes before and after. The control environment (Principle 1) sets standards of conduct for everyone. Control activities (Principle 10) respond to a risk once it is assessed. Monitoring (Principle 16) checks that the responses keep working.\n\nBear's large quarterly bonuses create an incentive to record sales early or to invent them. Management's analysis of whether that could happen, and how, is the fraud piece of risk assessment. The controls Bear designs in response, such as matching sales to shipping records, would be control activities. So the analysis most directly reflects considering the potential for fraud. See [Risk Assessment](/aud/internal-control/coso-framework#risk-assessment).",
+      "followups": [
+        "What other fraud risks could the bonus plan create?",
+        "How would monitoring check Bear's sales controls later?",
+        "What does Principle 9 on significant changes cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00311.mcq-explain-choices": 1,
+    "MCQ-AUD-00311.mcq-concept": 1,
+    "MCQ-AUD-00311.mcq-remember": 1
+  }
+}

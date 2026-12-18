@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00537",
+  "hash": "15df91bba0ab",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00537.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $29,400. After the ownership change, Kodiak's deduction for its pre-change NOLs is the smaller of the §382 limitation and 80% of taxable income. The §382 limitation, $4,000,000 × 3.5% = $140,000, is the smaller, and it saves 21% × $140,000 = $29,400.\n\n**$29,400.** This is the answer. The 80% limit alone would allow 80% × $300,000 = $240,000, but §382 caps the use of pre-change NOLs at $140,000 a year. Kodiak deducts $140,000, pays tax on $160,000, and carries $760,000 forward.\n\n**$50,400.** This applies only the 80% limit: 21% × $240,000 = $50,400. It ignores the ownership change, after which §382 also limits the pre-change NOLs each year, and here that limit is the tighter one.\n\n**$63,000.** This lets the NOLs offset all $300,000 of income: 21% × $300,000. It skips both limits. NOLs from 2021 through 2024 arose after 2017, so they offset at most 80% of taxable income, and §382 cuts the deduction further.\n\n**$140,000.** This is the NOL deduction, not the tax it saves. The question asks for the saving, which is the deduction times the 21% rate.",
+      "followups": [
+        "How many years will Kodiak need to use its NOLs?",
+        "What if Kodiak had a net unrealized built-in gain?",
+        "How could Kodiak have avoided the ownership change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00537.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how §382 limits NOLs after an ownership change, and how that limit works alongside the 80% limit.\n\nIn plain English, a loss corporation's NOLs are worth something to a buyer, so §382 rations them after the corporation changes hands. Each year, the old NOLs can be used only up to an amount tied to what the corporation was worth when the change happened.\n\nThe rules:\n\n- **§382 limitation:** the value of the loss corporation's stock at the change times the long-term tax-exempt rate.\n- **80% limit:** a post-2017 NOL still offsets at most 80% of taxable income.\n- In a year after the change, the NOL deduction is the **smaller** of the two.\n\n| Kodiak's 2026 | Amount |\n|---|---:|\n| §382 limitation: $4,000,000 × 3.5% | $140,000 |\n| 80% limit: 80% × $300,000 | 240,000 |\n| NOL deduction (the smaller) | 140,000 |\n| Tax saved at 21% | $29,400 |\n\nAt $140,000 a year, the $900,000 of NOLs takes years to use. That is why a buyer should value a target's NOLs at the present value of the tax they can actually save, well below 21% of their face amount. See [Section 382 Planning](/tcp/entity-tax-planning/tax-planning-for-c-corporations#section-382-planning).",
+      "followups": [
+        "What counts as an ownership change under §382?",
+        "When would the 80% limit control instead of §382?",
+        "Why value NOLs at present value rather than face?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00537.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the §382 limitation.** Stock value at the change times the long-term tax-exempt rate: $4,000,000 × 3.5% = $140,000.\n2. **Compute the 80% limit.** 80% × $300,000 = $240,000.\n3. **Take the smaller.** $140,000 is less than $240,000 and less than the $900,000 of NOLs, so the NOL deduction is $140,000.\n4. **Convert the deduction to tax saved.** 21% × $140,000 = $29,400.\n5. **Check what is left.** Kodiak is taxed on $300,000 - $140,000 = $160,000 and carries $900,000 - $140,000 = $760,000 forward.\n\nAnswer: $29,400.\n\nWhen a question asks how much tax a deduction saves, finish by multiplying by the rate. The deduction itself, $140,000, is usually waiting among the choices.",
+      "followups": [
+        "What is Kodiak's 2026 tax after the NOL deduction?",
+        "What if Kodiak's income were only $150,000?",
+        "What if Kodiak's stock had been worth $10,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00537.mcq-explain-choices": 2,
+    "MCQ-TCP-00537.mcq-concept": 2,
+    "MCQ-TCP-00537.mcq-steps": 2
+  }
+}

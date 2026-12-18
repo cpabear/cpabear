@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00951",
+  "hash": "e32644c96dff",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00951.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no liability, with a note giving the outstanding principal. The bonds are conduit debt obligations: issued in Grizzly County's name, but for Polar Inc., which received the proceeds and is primarily liable for repayment.\n\n**No liability, with a note giving the outstanding principal.** This is the answer. Under GASB 91, the issuer does not report a conduit debt obligation as a liability. Because the bonds carry the county's name, its notes describe the bonds and its commitment and disclose the $16,000,000 aggregate outstanding principal at June 30, Year 2.\n\n**A $16,000,000 liability, offset by a receivable from Polar.** This treats the county as the borrower, lending the money on to Polar. The county is a pass-through: Polar received the proceeds and is primarily liable, so the county records neither a liability nor a receivable.\n\n**A $16,000,000 liability, with Polar's payments as program revenue.** This treats the bonds as the county's own debt, serviced from Polar's payments. Polar, not the county, is primarily liable, so the county reports neither a liability nor revenue.\n\n**No liability and no note, since Polar pays all debt service.** The county reports no liability, but the bonds carry its name, so GASB 91 requires a general description of the bonds and the county's commitment and their aggregate outstanding principal.\n\nThe county's commitment, maintaining the bonds' tax-exempt status, is a limited commitment. Even an additional commitment, such as a moral obligation pledge, would lead to a liability only if the county became more likely than not to support debt service. The $18,000,000 original issue is not the amount disclosed: the note gives the principal outstanding at year-end.",
+      "followups": [
+        "What if the county made a moral obligation pledge?",
+        "What extra disclosures come with an additional commitment?",
+        "Why does the county issue the bonds at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00951.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an issuer reports **conduit debt obligations** under GASB 91.\n\nThe idea: a government can lend its name, and its ability to issue tax-exempt debt, to a business or nonprofit. The bonds carry the government's name, but the third party gets the money and owes the payments. The government is a pass-through, so the debt is not its liability. Because its name is on the bonds, readers still need to know they exist.\n\nThe rule: a conduit debt obligation is debt issued in a government's name for the benefit of a third party that receives the proceeds and is primarily liable for repaying it. The issuer does not report it as a liability.\n\n| Issuer's commitment | Liability? | Notes |\n|---|---|---|\n| Limited, such as keeping the debt tax-exempt | No | General description of the obligations and the commitment, and aggregate outstanding principal |\n| Additional, such as a moral obligation pledge | Only when more likely than not to support debt service | The same, plus more detail, such as the legal authority for the commitment and how long it lasts |\n\nApplied here: Polar received the proceeds and pays all debt service, and Grizzly's only commitment is to keep the bonds tax-exempt, a limited commitment. So the county reports no liability, and its notes describe the bonds and its commitment and disclose the $16,000,000 outstanding at June 30, Year 2. The $18,000,000 issued is not the amount disclosed. See [Conduit Debt Obligations](/bar/governmental-financial-statements/notes-to-financial-statements#conduit-debt-obligations).",
+      "followups": [
+        "What counts as an additional commitment?",
+        "When would the county have to record a liability?",
+        "Is the outstanding principal disclosed bond by bond?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00951.mcq-explain-choices": 1,
+    "MCQ-BAR-00951.mcq-concept": 1,
+    "MCQ-BAR-00951.mcq-remember": 1
+  }
+}

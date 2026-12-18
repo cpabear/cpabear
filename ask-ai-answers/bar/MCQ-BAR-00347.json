@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00347",
+  "hash": "ef65cf101f00",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00347.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4.67. The notes add $1,000,000 of cash and no current liability, and paying suppliers removes $600,000 from both sides: $2,800,000 ÷ $600,000 = 4.67.\n\n**1.75.** This classifies the new notes as current liabilities: $2,800,000 ÷ ($600,000 + $1,000,000) = $2,800,000 ÷ $1,600,000 = 1.75. No principal is due within the next year, so the notes are long-term debt.\n\n**2.83.** This adds the $1,000,000 of proceeds to current assets but leaves out the payment to suppliers: $3,400,000 ÷ $1,200,000 = 2.83. Paying accounts payable lowers both cash and current liabilities by $600,000.\n\n**3.00.** This records the payment of accounts payable but not the cash the notes bring in: ($2,400,000 - $600,000) ÷ ($1,200,000 - $600,000) = $1,800,000 ÷ $600,000 = 3.00.\n\n**4.67.** This is the answer. Current assets: $2,400,000 + $1,000,000 - $600,000 = $2,800,000. Current liabilities: $1,200,000 - $600,000 = $600,000. $2,800,000 ÷ $600,000 = 4.67.\n\nThe 7% rate, the 25% tax rate, total liabilities, and equity are there to distract. They matter for net income and debt-to-equity, not for the current ratio immediately after the transaction.",
+      "followups": [
+        "What would working capital be after the transaction?",
+        "How does the transaction affect debt-to-equity?",
+        "What if the notes were due in six months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00347.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests step 3 of the chapter's five-step approach, applying a transaction to every affected account, here for a liquidity measure.\n\nThe idea: borrowing long term and using part of the money to pay short-term bills improves liquidity in two ways. The cash kept adds to current assets, and the payables paid off leave current liabilities. Because the new debt is not due within a year, it does not count against the current ratio at all.\n\n| | Before | Notes | Pay suppliers | After |\n|---|---:|---:|---:|---:|\n| Current assets | $2,400,000 | +1,000,000 | -600,000 | $2,800,000 |\n| Current liabilities | 1,200,000 | | -600,000 | 600,000 |\n| Current ratio | 2.00 | | | 4.67 |\n\nWorking capital rises from $1,200,000 to $2,200,000, exactly the $1,000,000 borrowed long term, since paying suppliers moves both sides equally.\n\nThe interpretation step matters too. The added liquidity comes at a cost: total liabilities rise to $3,000,000 + $1,000,000 - $600,000 = $3,400,000, so debt-to-equity rises from 0.75 to 0.85, and the $70,000 of annual interest, $52,500 after tax, lowers net income. See [Worked Example: Bear Co. Borrows to Buy Back Stock](/bar/business-analysis-prospective/risk-management#worked-example-bear-co-borrows-to-buy-back-stock).",
+      "followups": [
+        "Why does paying payables raise a ratio above 1.0?",
+        "How much does the new interest lower net income?",
+        "Would ROE rise or fall after this borrowing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00347.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the baseline.** $2,400,000 ÷ $1,200,000 = 2.00.\n2. **Record the notes.** Cash rises by $1,000,000. No principal is due within a year, so the notes are long-term debt and current liabilities do not change.\n3. **Record the payment to suppliers.** Cash falls by $600,000 and accounts payable fall by $600,000.\n4. **Recompute current assets.** $2,400,000 + $1,000,000 - $600,000 = $2,800,000.\n5. **Recompute current liabilities.** $1,200,000 - $600,000 = $600,000.\n6. **Compute the ratio.** $2,800,000 ÷ $600,000 = 4.67.\n\nThe answer is 4.67.\n\nOn the exam, remember that paying a current liability with cash leaves working capital unchanged but moves the current ratio. When the ratio is above 1.0, as here, paying down payables raises it.",
+      "followups": [
+        "What would the ratio be if Grizzly kept all the cash?",
+        "How does working capital change in this transaction?",
+        "How does a higher current ratio relate to liquidity risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00347.mcq-explain-choices": 1,
+    "MCQ-BAR-00347.mcq-concept": 1,
+    "MCQ-BAR-00347.mcq-steps": 1
+  }
+}

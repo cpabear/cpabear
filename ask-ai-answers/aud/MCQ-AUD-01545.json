@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01545",
+  "hash": "843de597d63d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01545.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Not every exception is a misstatement: only the rebate Bear never recorded and the shipment it billed twice are errors in Bear's records.\n\n**$15,000.** This is the answer: $9,000 + $6,000. Bear agreed in December to credit the customer for a rebate earned in Year 2 but never recorded the credit, so the receivable is overstated by $9,000. Billing a shipment twice overstates it by another $6,000.\n\n**$19,000.** This adds the $4,000 of goods shipped FOB shipping point, treating them as a cutoff error. Under FOB shipping point, the sale was complete when the goods left Bear on December 30, so Bear correctly recorded a December sale. The customer simply recorded its purchase on arrival in January, a timing difference on the customer's side.\n\n**$22,000.** This adds the $7,000 disputed invoice, accepting the customer's claim. The auditor investigated, and the customer's own signed delivery receipt shows it received the goods. The dispute is the customer's error, resolved with the customer, and Bear's balance is correct.\n\n**$29,000.** This adds the $14,000 check in transit. The customer mailed the check on December 31 and Bear received it on January 4, so at year-end Bear still held the receivable. A payment in transit is a timing difference, and Bear's balance was right.\n\n| Difference | Type | Misstatement |\n|---|---|---:|\n| Check in transit | Timing difference | $0 |\n| Unrecorded rebate | Misstatement | $9,000 |\n| Disputed invoice, delivery receipt on file | Customer's error | $0 |\n| Goods shipped FOB shipping point | Timing difference | $0 |\n| Shipment billed twice | Misstatement | $6,000 |\n| Total | | $15,000 |",
+      "followups": [
+        "How should the auditor follow up the duplicate billing?",
+        "When does a confirmation exception suggest fraud?",
+        "What if the customer's dispute had no delivery receipt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01545.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates confirmation exceptions.\n\nThe idea: when a customer's reply differs from the client's records, the difference may come from the client, from the customer, or from timing. The auditor investigates each one to find out which, because only errors in the client's records are misstatements.\n\nThe rule: exceptions fall into four types:\n\n| Type | Common cause | Auditor's response |\n|---|---|---|\n| Timing difference | Payment or goods in transit at year-end | Verify the timing; check cutoff |\n| Dispute | Customer disputes an invoice or claims an unrecorded credit | Investigate whether the recorded balance is correct |\n| Misstatement | Wrong amount recorded, or a fictitious transaction | Propose an adjustment; consider the cause, including fraud |\n| Respondent error | The confirming party made a mistake | Resolve with the respondent |\n\nApplied to Bear: the check mailed December 31 and the goods shipped FOB shipping point on December 30 are timing differences, and in both cases Bear's records were right at year-end. The disputed invoice turned out to be the customer's mistake, since the customer signed for the goods. The unrecorded rebate began as a claim for an unrecorded credit, and the investigation showed the claim was valid, so it is a $9,000 misstatement. The duplicate billing is a $6,000 misstatement. The total is $15,000, and the auditor proposes the adjustment and asks why Bear's controls missed both errors.\n\nSee [Exceptions](/aud/audit-evidence-and-procedures/external-confirmations#exceptions).",
+      "followups": [
+        "How does the auditor verify a payment in transit?",
+        "What would make an exception point to a fictitious sale?",
+        "How would a cutoff error show up in a customer's reply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01545.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each difference by cause.** For each one, ask whether Bear's record is wrong, or whether the difference is timing or the customer's mistake.\n2. **Check in transit, $14,000.** Bear received the cash on January 4, so it correctly held the receivable at December 31. Timing difference: $0.\n3. **Unrecorded rebate, $9,000.** Bear agreed to the credit in December but never recorded it. Misstatement: $9,000.\n4. **Disputed invoice, $7,000.** The customer signed a delivery receipt, so it received the goods. Customer's error: $0.\n5. **Goods shipped FOB shipping point, $4,000.** The sale was complete at shipment on December 30, so Bear's December sale is correct. Timing difference: $0.\n6. **Duplicate billing, $6,000.** Bear billed one shipment twice. Misstatement: $6,000.\n7. **Add the misstatements.** $9,000 + $6,000 = $15,000.\n\nReceivables are overstated by $15,000. On the exam, classify every difference before adding anything: timing differences and customer errors never go into the total.",
+      "followups": [
+        "What if the goods had been shipped FOB destination?",
+        "Which differences would the auditor check against January records?",
+        "What procedures follow when an exception reveals a fictitious sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01545.mcq-explain-choices": 1,
+    "MCQ-AUD-01545.mcq-concept": 1,
+    "MCQ-AUD-01545.mcq-steps": 1
+  }
+}

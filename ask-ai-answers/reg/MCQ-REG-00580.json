@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00580",
+  "hash": "cd86278b38d1",
+  "answers": [
+    {
+      "id": "MCQ-REG-00580.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $540. A self-employment loss does not reduce the wages measured against the threshold, so Gwen's tax is ($260,000 - $200,000) × 0.9% = $540.\n\n**$0.** This is what Gwen still owes with her return, not her tax. Grizzly withholds 0.9% on wages above $200,000, so the $540 was paid during the year, but the tax is still $540.\n\n**$90.** This uses the $250,000 joint threshold: $10,000 × 0.9%. Gwen files single, so her threshold is $200,000.\n\n**$270.** This subtracts the $30,000 bakery loss from her wages: ($230,000 - $200,000) × 0.9%. Combining works in one direction only. Self-employment income above zero is added to wages, but a self-employment loss is ignored and does not reduce them.\n\n**$540.** This is the answer. Wages of $260,000 exceed the $200,000 single threshold by $60,000, and $60,000 × 0.9% = $540.\n\nThe $8,000 of interest income is there to distract: it matters for the net investment income tax, not this one. The bakery loss does reduce Gwen's AGI for income tax.",
+      "followups": [
+        "What if Gwen were married filing separately?",
+        "Is the additional Medicare tax deductible like half of SE tax?",
+        "What if the bakery had a $30,000 profit instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00580.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a taxpayer with wages has a self-employment loss.\n\nFor the additional Medicare tax, wages and self-employment income are combined in applying the threshold, but only in one direction:\n\n| Self-employment result | Effect on the 0.9% tax |\n|---|---|\n| Income above zero | Added; the threshold is first reduced by wages, though not below zero, and the income above what is left bears the tax |\n| A loss | Ignored; it does not reduce the wages measured against the threshold |\n\nSo an employee with a losing side business owes the 0.9% tax on wages above the threshold as if the business did not exist.\n\nFor Gwen, the $30,000 bakery loss drops out, and her $260,000 of wages exceed the $200,000 single threshold by $60,000: $60,000 × 0.9% = $540. Grizzly withheld all of it, because it withholds on wages above $200,000. The loss still counts for income tax, where it reduces her AGI. See [Self-Employment Losses and the Threshold](/reg/taxation-of-individuals/other-individual-taxes#self-employment-losses-and-the-threshold).",
+      "followups": [
+        "What if Gwen's wages were $190,000?",
+        "How does the threshold work when the business has a profit?",
+        "Does Gwen's interest income matter for any surtax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00580.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the earnings for this tax.** Wages of $260,000. The bakery's $30,000 loss is ignored, because a self-employment loss does not reduce the wages measured against the threshold. The interest is investment income, which this tax never reaches.\n2. **Use the single threshold.** $260,000 - $200,000 = $60,000.\n3. **Apply the rate.** $60,000 × 0.9% = $540.\n4. **Check withholding.** Grizzly withholds 0.9% on wages above $200,000, so it withheld the full $540 during the year, and nothing more is due with the return.\n\nThe question asks for the tax, not the balance due. When withholding covers the tax, $0 owed with the return is a trap.",
+      "followups": [
+        "What if Gwen's wages were $210,000?",
+        "Where does Gwen report the additional Medicare tax?",
+        "Does the bakery loss reduce her income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00580.mcq-explain-choices": 1,
+    "MCQ-REG-00580.mcq-concept": 1,
+    "MCQ-REG-00580.mcq-steps": 1
+  }
+}

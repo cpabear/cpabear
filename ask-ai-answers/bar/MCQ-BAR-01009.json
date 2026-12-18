@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01009",
+  "hash": "40befdd793dc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01009.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The methods and assumptions used to calculate the ADC.\" The notes to RSI sit beside the RSI schedules and explain them. Everything else in this list describes the plan or the liability, and belongs in the notes to the financial statements.\n\n**The methods and assumptions used to calculate the ADC.** This is the answer. The ADC appears in the schedule of employer contributions, which is RSI, so the significant methods and assumptions behind it are presented as notes to RSI, along with the factors that significantly affect the trends in the schedules.\n\n**A description of the plan and the benefits it provides.** This is basic information about the plan, the employees it covers, and its benefit terms. It is part of the notes to the financial statements.\n\n**The discount rate used to measure the total pension liability.** The discount rate and the other significant assumptions used to measure the total pension liability support the net pension liability reported in the statements, so they are disclosed in the notes to the financial statements.\n\n**The net pension liability at discount rates 1 point higher and lower.** This sensitivity analysis is also a note disclosure in the financial statements, not RSI. It shows how much the reported liability depends on the discount rate.",
+      "followups": [
+        "What else goes in the notes to RSI for pensions?",
+        "Why does the discount rate go in the regular notes?",
+        "Is OPEB sensitivity analysis RSI or a note disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01009.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between the notes to RSI and the notes to the financial statements.\n\nThe idea: each set of notes explains what it sits next to. The notes to the financial statements explain the amounts in the basic financial statements, such as the net pension liability. The notes to RSI explain the RSI schedules, such as the schedule of employer contributions and its ADC column.\n\n| Notes to RSI | Notes to the financial statements |\n|---|---|\n| Significant methods and assumptions used to calculate the ADC | A description of the plan and its benefit terms |\n| Factors that significantly affect the trends, such as changes of benefit terms or assumptions | The discount rate and other assumptions used to measure the total pension liability |\n| | The net pension liability at a discount rate 1 percentage point higher and lower |\n\nGrizzly County's ADC is calculated each year and appears in its schedule of employer contributions, which is RSI. The methods and assumptions behind it explain that schedule, so they are presented as notes to RSI. The plan description, the discount rate, and the sensitivity analysis all explain the net pension liability in the statements, so they go in the notes to the financial statements. See [The Schedule of Employer Contributions](/bar/governmental-financial-statements/required-supplementary-information#the-schedule-of-employer-contributions).",
+      "followups": [
+        "Does the auditor give an opinion on the notes to RSI?",
+        "What trend factors would the notes to RSI describe?",
+        "Are OPEB sensitivity disclosures handled the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01009.mcq-explain-choices": 1,
+    "MCQ-BAR-01009.mcq-concept": 1,
+    "MCQ-BAR-01009.mcq-remember": 1
+  }
+}

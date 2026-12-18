@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00547",
+  "hash": "8f4f1b414c74",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00547.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $173,179. Bear has not elected the practical expedient, so it separates the maintenance from the lease and discounts only the part of each payment allocated to the lease.\n\n**$173,179.** This is the answer. Bear allocates its $50,000 payment by relative standalone prices: $48,000 ÷ ($48,000 + $12,000) = 80% to the lease, or $40,000 a year, and the other $10,000 to maintenance. The payments come at the end of each year, so the ordinary annuity factor applies: $40,000 × 4.329477 = $173,179.\n\n**$181,838.** This uses the annuity due factor: $40,000 × 4.545951. That factor is for payments at the start of each period, and Bear pays at the end of each year.\n\n**$207,815.** This discounts the $48,000 standalone price of the lease: $48,000 × 4.329477. Standalone prices are used only to split Bear's actual $50,000 payment. Bear does not pay $48,000 a year for the lease; $40,000 of its $50,000 payment is allocated to it.\n\n**$216,474.** This treats the whole $50,000 as a lease payment: $50,000 × 4.329477. That would be right only if Bear had elected the practical expedient to combine lease and non-lease components. Without it, the $10,000 for maintenance stays out of the lease liability and is expensed as Bear receives the service.",
+      "followups": [
+        "What if Bear had elected the practical expedient?",
+        "Are property taxes paid to the lessor a separate component?",
+        "How is the $10,000 of maintenance recorded each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00547.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a lessee handles a contract that bundles the use of an asset with a service. The right to use the equipment is a lease component. Maintenance is a non-lease component, a service the lessor provides. Only lease components go into the lease liability.\n\nThe rule: a lessee separates each lease component and allocates the contract's consideration among the components based on their relative standalone prices. As a practical expedient, a lessee may elect, by class of underlying asset, to combine lease and non-lease components into a single lease component, so the whole payment becomes a lease payment. (Lessor costs such as property taxes and insurance are not separate components; payments for them are allocated to the components.)\n\n| Bear's policy | Lease payment per year | Lease liability |\n|---|--:|--:|\n| No expedient (Bear's case) | $50,000 × 48/60 = $40,000 | $40,000 × 4.329477 = $173,179 |\n| Expedient elected | $50,000 | $50,000 × 4.329477 = $216,474 |\n\nBear has not elected the expedient, so it discounts $40,000 a year at its 5% incremental borrowing rate (the implicit rate is not readily determinable), using the ordinary annuity factor because it pays at year-end. The other $10,000 a year is maintenance expense as the service is received. That is why the lease liability is $173,179. See [Lease and Non-Lease Components](/far/special-topics-and-transactions/lease-accounting#lease-and-non-lease-components).",
+      "followups": [
+        "Can Bear elect the expedient for just one lease?",
+        "How does common area maintenance fit into this split?",
+        "Would the ROU asset equal the lease liability here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00547.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether to separate.** Bear has not elected the practical expedient, so it separates the maintenance from the lease.\n2. **Find the lease's share.** Total standalone prices are $48,000 + $12,000 = $60,000. The lease's share is $48,000 ÷ $60,000 = 80%.\n3. **Allocate the actual payment.** $50,000 × 80% = $40,000 a year to the lease, and $50,000 - $40,000 = $10,000 a year to maintenance.\n4. **Pick the rate.** The implicit rate is not readily determinable, so Bear uses its 5% incremental borrowing rate.\n5. **Pick the factor.** Payments come at the end of each year, so use the ordinary annuity factor, 4.329477.\n6. **Discount.** $40,000 × 4.329477 = $173,179.\n\nThe lease liability is $173,179. The $10,000 a year for maintenance is expensed as the service is received.\n\nOn the exam, allocate the amount actually paid, not the standalone price. The standalone prices only set the split.",
+      "followups": [
+        "What if the payments were due at the start of each year?",
+        "When would Bear use the rate implicit in the lease?",
+        "Does Bear's lease cost include the maintenance payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00547.mcq-explain-choices": 1,
+    "MCQ-FAR-00547.mcq-concept": 1,
+    "MCQ-FAR-00547.mcq-steps": 1
+  }
+}

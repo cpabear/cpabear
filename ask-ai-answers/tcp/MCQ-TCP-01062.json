@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01062",
+  "hash": "84e603c37121",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01062.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000. When a sponsor receives a substantial return benefit, such as advertising, only the part of its payment above the benefit's fair market value is a qualified sponsorship payment.\n\n**$0.** This treats any advertising as disqualifying the whole payment. The rule splits the payment instead: the part that buys the advertisement is not a qualified sponsorship payment, but the rest still is.\n\n**$8,000.** This reverses the split. The $8,000 fair market value of the advertisement is the part of the payment that is not a qualified sponsorship payment, because it pays for a substantial return benefit.\n\n**$42,000.** This is the answer: $50,000 - $8,000. The banners with the bank's name and logo are only an acknowledgment, and the part of the payment above the advertisement's value is a qualified sponsorship payment.\n\n**$50,000.** This treats the whole payment as buying an acknowledgment. A full-page advertisement listing the bank's loan rates gives prices, which makes it advertising rather than an acknowledgment, so it is a substantial return benefit.\n\nTwo other points help. First, the program is published only for the festival, not on a regular schedule, so the rule that a payment for an acknowledgment in a periodical is never a qualified sponsorship payment does not apply. Second, the payment does not depend on attendance or other measures of public exposure, which would also disqualify it. The $8,000 that is not a qualified sponsorship payment is then tested under the general rules for unrelated business income.",
+      "followups": [
+        "What if the ad ran in the museum's monthly magazine?",
+        "Can banners name the bank as the exclusive sponsor?",
+        "Would a slogan like \"the best bank in town\" be advertising?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01062.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between a qualified sponsorship payment and advertising, and what happens to a payment that buys both.\n\nThe idea: a business that pays to have its name attached to a charity's event is mostly making a gift with some goodwill attached, and the Code does not tax that. A business that buys an ad is buying a service, and that income can be taxed. When a payment buys both, the Code splits it.\n\nThe rule: a qualified sponsorship payment is excluded from unrelated business income because the sponsor receives no substantial return benefit beyond an acknowledgment. An acknowledgment can include the sponsor's name, logo, location, and web address. Prices, discounts, qualitative or comparative claims, and endorsements are advertising. When a sponsor receives a substantial return benefit, only the part of its payment above the benefit's fair market value is a qualified sponsorship payment. A payment for an acknowledgment in a regularly scheduled periodical, or one that depends on attendance or ratings, is never a qualified sponsorship payment.\n\nApplied to Polar Bank: the banners are an acknowledgment. The program ad lists loan rates, which are prices, so it is advertising worth $8,000. The program is not a periodical, and the payment does not depend on attendance, so the split applies: $50,000 - $8,000 = $42,000 is a qualified sponsorship payment.\n\nThe rules are in [Sponsorship or Advertising](/tcp/entity-tax-compliance/tax-exempt-organizations#sponsorship-or-advertising).",
+      "followups": [
+        "Is the $8,000 automatically unrelated business income?",
+        "What if Polar's payment rose with festival attendance?",
+        "Can a sponsor's web address appear on the banners?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01062.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the banners.** Name and logo only: an acknowledgment, not a return benefit.\n2. **Classify the program ad.** It lists loan rates, which are prices: advertising, a substantial return benefit.\n3. **Check the disqualifiers.** The program is published only for the festival, not on a regular schedule, and the payment does not depend on attendance. Neither rule takes the whole payment out.\n4. **Value the return benefit.** The ad's fair market value is $8,000.\n5. **Subtract.** $50,000 - $8,000 = $42,000 is a qualified sponsorship payment.\n\nThe answer is $42,000. On the exam, check the all-or-nothing disqualifiers first, then split the payment at the benefit's fair market value.",
+      "followups": [
+        "What if the ad were worth $20,000?",
+        "What if the program came out every month?",
+        "Would a discount coupon in the program count as advertising?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01062.mcq-explain-choices": 2,
+    "MCQ-TCP-01062.mcq-concept": 2,
+    "MCQ-TCP-01062.mcq-steps": 2
+  }
+}

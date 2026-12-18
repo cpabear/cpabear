@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00618",
+  "hash": "1e6ef0466f21",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00618.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. After the acquisition date, liability-classified contingent consideration is remeasured to fair value at each reporting date, with the changes in earnings, while equity-classified contingent consideration is not remeasured. Only the cash earn-out is a liability, and it rose from $60,000 to $85,000, a $25,000 loss.\n\n**$0.** This puts the changes in goodwill instead of earnings. Changes in fair value that result from events after the acquisition date, such as progress toward a target, are not measurement period adjustments and never adjust goodwill.\n\n**$15,000.** This remeasures the share earn-out, $55,000 - $40,000, instead of the cash earn-out. An obligation to pay cash is a liability, remeasured through earnings; an obligation to issue a fixed number of shares is equity and is not remeasured.\n\n**$25,000.** This is the answer.\n\n**$40,000.** This remeasures both: $25,000 + $15,000. The share earn-out stays at its $40,000 acquisition-date amount, and its settlement is accounted for within equity.\n\nThe $100,000 maximum on the cash earn-out is there to distract: the liability is carried at fair value, not at the most Bear could pay.",
+      "followups": [
+        "What happens when Bear issues the 5,000 shares?",
+        "What if the cash earn-out's fair value fell instead?",
+        "What if the target were met and Bear paid $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00618.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to contingent consideration after the acquisition date, which depends on how it is classified.\n\nThe idea: contingent consideration enters the consideration transferred at its acquisition-date fair value, whatever the probability of payment. After that, goodwill is settled. Later changes in an earn-out's value come from what happened after the deal, such as the acquiree's performance, so they are not part of the price.\n\n| Classification | Example | After the acquisition date |\n|---|---|---|\n| Liability | Obligation to pay cash | Remeasured to fair value each reporting date, changes in earnings |\n| Equity | Obligation to issue a fixed number of shares | Not remeasured; settlement within equity |\n\nBear has one of each:\n\n- **Cash earn-out (liability):** from $60,000 to $85,000, a $25,000 loss in Year 1 earnings.\n- **Share earn-out (equity):** stays at $40,000; the rise to $55,000 is not recorded.\n\n```journal\nDec 31, Year 1\nDr. Loss on contingent consideration[lo] 25,000\nCr. Contingent consideration liability[l] 25,000\n```\n\nNeither change touches goodwill. Only measurement period adjustments, new information about facts that existed at the acquisition date, adjust goodwill. See [Contingent Consideration](/bar/technical-accounting-combinations-and-reporting/business-combinations#contingent-consideration).",
+      "followups": [
+        "Why is a fixed number of shares classified as equity?",
+        "Is contingent consideration recognized if payment seems unlikely?",
+        "Can contingent consideration ever be an asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00618.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each earn-out.** Cash payment: liability. Fixed 5,000 shares, classified in equity: equity.\n2. **Remeasure only the liability.** $85,000 - $60,000 = $25,000 increase.\n3. **Record the increase in earnings.** A larger liability is a loss: $25,000.\n4. **Leave the equity earn-out alone.** The $15,000 rise in its fair value is not recognized.\n5. **Leave goodwill alone.** The changes come from events after the acquisition date.\n\nThe answer is $25,000.\n\nOn the exam, a rising liability earn-out is a loss and a falling one is a gain. Equity earn-outs are not remeasured.",
+      "followups": [
+        "What was the total consideration for the two earn-outs?",
+        "What if the increase reflected facts at the acquisition date?",
+        "What happens in Year 2 if Cub misses the target?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00618.mcq-explain-choices": 1,
+    "MCQ-BAR-00618.mcq-concept": 1,
+    "MCQ-BAR-00618.mcq-steps": 1
+  }
+}

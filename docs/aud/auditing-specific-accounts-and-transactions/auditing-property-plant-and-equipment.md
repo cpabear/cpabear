@@ -1,0 +1,384 @@
+---
+uid: aud-auditing-property-plant-and-equipment
+---
+
+# Auditing Property, Plant, and Equipment
+
+Property, plant, and equipment (PP&E) changes slowly. Most of the buildings and machines on this year's balance sheet were there last year and were audited then. So instead of re-auditing the whole balance every year, the auditor starts from the prior year's audited balance and concentrates on what changed: **additions**, **disposals**, and **depreciation**. This chapter follows that rollforward, then covers the search for capital items hidden in repair expense, impairment, and disclosure.
+
+---
+
+## Starting with the Rollforward {/* #starting-with-the-rollforward */}
+
+The auditor obtains a schedule from the client that rolls each asset class forward:
+
+$$
+\text{Beginning Balance} + \text{Additions} - \text{Disposals} = \text{Ending Balance}
+$$
+
+The auditor agrees the beginning balances to the prior year's audited figures, agrees the ending balances to the general ledger, and then tests the two moving parts. Accumulated depreciation gets the same treatment, with depreciation expense as the addition and the accumulated depreciation on disposed assets as the reduction.
+
+<MultipleChoice id="MCQ-AUD-00716">
+
+The auditor of Kodiak Partners has agreed the beginning balance of Kodiak's equipment rollforward to the prior year's audited figures and has vouched the year's additions. The rollforward schedule for Year 1 includes the following:
+
+| Item | Amount |
+|---|---:|
+| Equipment, at cost, January 1, Year 1 | \$3,000,000 |
+| Additions | 500,000 |
+| Depreciation expense for Year 1 | 400,000 |
+| Equipment sold during Year 1: cost | 250,000 |
+| Equipment sold during Year 1: accumulated depreciation | 180,000 |
+| Equipment sold during Year 1: sale proceeds | 90,000 |
+
+What ending balance should the auditor expect in the equipment account, at cost, at December 31, Year 1?
+
+- [o] \$3,250,000
+  > Beginning cost of \$3,000,000, plus \$500,000 of additions, less the \$250,000 cost of the equipment sold.
+- \$3,320,000
+  > This removes the accumulated depreciation on the equipment sold (\$180,000) instead of its cost. That amount comes out of the accumulated depreciation rollforward; the equipment account loses the full \$250,000 cost.
+- \$3,410,000
+  > This removes the sale proceeds (\$90,000). The proceeds measure the gain or loss on the sale; the asset account is reduced by the cost of what was sold.
+- \$3,500,000
+  > This ignores the sale. Equipment that has been sold must come off the books at its cost.
+
+The rollforward is beginning balance plus additions minus disposals equals ending balance, all at cost for the asset account: \$3,000,000 + \$500,000 - \$250,000 = \$3,250,000. Accumulated depreciation has its own rollforward, with depreciation expense as the addition and the \$180,000 on the equipment sold as the reduction. The proceeds of \$90,000, compared with the \$70,000 carrying amount, give a \$20,000 gain, which the auditor recalculates separately.
+
+</MultipleChoice>
+
+---
+
+## Vouching Additions {/* #vouching-additions */}
+
+For significant additions, the auditor examines:
+
+- **Authorization**, such as an approved capital expenditure request or board approval for large projects
+- **Vendor invoices, purchase contracts, and payment records**, to confirm the cost (including freight, installation, and other costs needed to get the asset ready for use)
+- **The asset itself**, by physical inspection of significant items, to confirm it exists and is in service
+
+The auditor also checks that each addition was properly capitalized under the entity's policy, assigned to the right asset class, and given a sensible useful life and depreciation method. Errors run both ways: capitalizing an item that should have been expensed overstates assets and income, and expensing an item that should have been capitalized understates them.
+
+**Example.** Sloth Security bought surveillance equipment for \$450,000. The auditor agrees the cost to the vendor invoice and the payment, confirms that the purchase was approved in the capital budget, inspects the equipment at the main facility, and confirms it was recorded as security equipment with a seven-year life consistent with similar assets.
+
+Physical inspection works in two directions, just as test counts do for inventory. Selecting items from the asset register and finding them on the premises tests **existence**. Selecting assets on the premises and finding them in the register tests **completeness**.
+
+<MultipleChoice id="MCQ-AUD-00717">
+
+Polar Inc. bought a machine with a list price of \$425,000 for a negotiated price of \$400,000. Polar also paid \$12,000 of freight to deliver the machine, \$18,000 to install and test it, and \$9,000 for a three-year maintenance contract that began when the machine went into service. In vouching this addition, what amount should the auditor expect Polar to have capitalized as the machine's cost?
+
+- \$400,000
+  > This is the purchase price alone. Freight, installation, and testing are costs needed to get the machine ready for use, so they are part of its cost.
+- [o] \$430,000
+  > The \$400,000 price paid, plus \$12,000 of freight and \$18,000 of installation and testing: all costs needed to get the machine ready for use.
+- \$439,000
+  > This also capitalizes the maintenance contract. The contract pays for service over the next three years, so it is a prepaid expense, not a cost of getting the machine ready for use.
+- \$455,000
+  > This starts from the \$425,000 list price. Cost is the price Polar actually paid after the negotiated discount.
+
+When vouching a significant addition, the auditor agrees the cost to vendor invoices, contracts, and payment records, and checks that it includes the costs needed to get the asset ready for its intended use, such as freight and installation, and nothing else: \$400,000 + \$12,000 + \$18,000 = \$430,000. The maintenance contract is expensed over the three years it covers. The auditor also checks the authorization, inspects the machine, and reviews its asset class, useful life, and depreciation method.
+
+</MultipleChoice>
+
+### Evidence of Ownership {/* #evidence-of-ownership */}
+
+Seeing an asset proves that it exists, not that the entity owns it. A machine on the plant floor may be leased, or on loan from a supplier for a trial, so the auditor tests the **rights** assertion separately, with documents that show title. For land and buildings, the best evidence is the **deed**, which the auditor can compare with the copy recorded in the county's public records, supported by the **title insurance policy** and **property tax bills** addressed to the entity. For vehicles, the auditor examines the **certificates of title**. Equipment has no title document, so paid vendor invoices and purchase contracts in the entity's name serve the same purpose.
+
+The test also runs the other way. Equipment the entity uses under a lease does not belong in its owned PP&E; under ASC 842, a lessee reports it as a right-of-use asset. Reading lease agreements and reviewing rent and lease expense helps the auditor tell the two apart.
+
+**Example.** Panda Industries reports a warehouse it bought during the year for \$2,000,000. Touring the warehouse supports existence. To test rights, the auditor examines the deed, agrees it to the copy recorded with the county, and checks that the property tax bill for the year is addressed to Panda.
+
+<MultipleChoice id="MCQ-AUD-00718">
+
+Bear Co. reports land and a headquarters building that it bought several years ago, with a carrying amount of \$4,800,000. During the Year 2 audit, the auditor wants evidence about the rights and obligations assertion for these assets. Which procedure provides the most persuasive evidence that Bear owns them?
+
+- Touring the building and noting that Bear's staff occupy it
+  > Inspection supports existence: the building is there and Bear uses it. A tenant occupies a building too, so occupancy does not show that Bear holds title.
+- Recalculating the building's depreciation since acquisition
+  > Recalculation tests the accuracy of depreciation on an asset already assumed to be Bear's. It gives no evidence about who holds title.
+- Scanning repairs expense for building costs not capitalized
+  > This search finds capital costs left in expense, which bears on completeness and classification. It does not show whether Bear owns the property.
+- [o] Examining the recorded deed and the property tax bills
+  > A deed recorded in the public records, supported by tax bills addressed to Bear, is evidence of title, which is what the rights assertion asks about.
+
+Physical inspection shows that an asset exists, not who owns it. For real property, the auditor tests rights by examining the deed and comparing it with the copy recorded in the county's public records, supported by the title insurance policy and property tax bills addressed to the entity. Assets the entity uses but does not own, such as equipment under a lease, are identified by reading lease agreements and reviewing rent and lease expense. The carrying amount and the age of the property do not change which evidence addresses ownership.
+
+</MultipleChoice>
+
+---
+
+## Reviewing Disposals {/* #reviewing-disposals */}
+
+When assets are sold, scrapped, or retired, the cost and accumulated depreciation must come off the books and any gain or loss must be measured correctly. The auditor reviews the schedule of disposals and the authorization for each one, recalculates the gain or loss, and makes sure depreciation was recorded up to the date of disposal. Skipping the current year's depreciation before removing the asset overstates the carrying amount and misstates the gain or loss.
+
+The harder problem is the disposal nobody recorded. Assets that were scrapped, abandoned, or idled may still be on the register, overstating PP&E. To find them, the auditor asks plant and operations personnel about retirements, looks for proceeds from scrap sales in miscellaneous income, and notes when new assets clearly replaced old ones that are still listed.
+
+**Example.** Grizzly Industries sold equipment for \$30,000. Its cost was \$120,000 and accumulated depreciation through the sale date was \$100,000, a carrying amount of \$20,000. The auditor recalculates a \$10,000 gain (\$30,000 - \$20,000) and agrees it to the recorded entry:
+
+```journal
+Dr. Cash[a] 30,000
+Dr. Accumulated Depreciation[ca] 100,000
+Cr. Equipment[a] 120,000
+Cr. Gain on Disposal of Equipment[g] 10,000
+```
+
+<MultipleChoice id="MCQ-AUD-00719">
+
+During the audit of Grizzly Industries for Year 1, the auditor learns that the company replaced several production machines during the year. The auditor is concerned that some old machines were scrapped but never removed from the equipment accounts. Which procedure would most likely detect this?
+
+- [o] Reviewing miscellaneous income for proceeds from sales of scrap
+  > Scrapped machines are often sold for their scrap value, and the proceeds tend to land in miscellaneous income. A scrap sale with no recorded disposal points to an asset still on the books.
+- Vouching recorded equipment additions to vendor invoices
+  > This tests the cost and existence of the new machines. It says nothing about whether the old ones were removed.
+- Recalculating depreciation expense for a sample of equipment
+  > Recalculation checks the arithmetic for assets in the register. A scrapped machine still in the register would be depreciated correctly on paper, so the error would not show up.
+- Tracing equipment observed on the plant floor to the asset register
+  > This direction tests completeness: are the assets on hand recorded? A scrapped machine is no longer on the floor, so a test that starts there cannot find it.
+
+An unrecorded disposal overstates PP&E, which is an existence problem. Because the disposal was never recorded, the auditor looks for traces of it outside the PP&E accounts: proceeds from scrap sales in miscellaneous income, inquiries of plant personnel about retirements, and new assets that clearly replaced old ones still listed. Selecting items from the asset register and looking for them on the premises would also work, because that test starts with the recorded assets.
+
+</MultipleChoice>
+
+---
+
+## Testing Depreciation {/* #testing-depreciation */}
+
+The auditor tests depreciation expense by recalculation for a sample of assets, often supplemented by an analytical procedure: dividing each class's depreciation expense by its average depreciable cost gives an implied rate that should be consistent with the useful lives in the entity's policy. The auditor also checks that methods and lives are applied consistently from year to year and still make sense given how the assets are actually used.
+
+**Example.** Polar Inc. depreciates equipment straight-line. For a \$200,000 machine with a 10-year life and \$20,000 salvage value, the auditor recalculates annual depreciation of (\$200,000 - \$20,000) ÷ 10 = \$18,000, which agrees with the client's records.
+
+The auditor can also turn the analysis around and build an expectation of the year's expense for a whole asset class. Two adjustments make the expectation precise. Assets that are fully depreciated but still in use stay in the cost balance, yet they no longer generate depreciation, so the auditor removes them from the base. Assets added or disposed of during the year are depreciated only for the part of the year they were in service, under the entity's policy (often by month). The auditor then compares the expectation with the recorded expense and investigates any difference larger than the threshold set for the procedure. A recorded amount well above the expectation can mean, for example, that the client is still depreciating fully depreciated assets or took a full year on assets bought during the year.
+
+<MultipleChoice id="MCQ-AUD-00720">
+
+Polar Inc. depreciates its equipment straight-line over 10 years with no salvage value, taking depreciation for the months an asset is in service. To develop an expectation of Year 2 depreciation expense, the auditor gathers the following data:
+
+| Item | Amount |
+|---|---:|
+| Equipment cost, January 1, Year 2 | \$5,400,000 |
+| Fully depreciated equipment still in use, included in the cost above | 400,000 |
+| Equipment purchased and placed in service on July 1, Year 2 | 1,200,000 |
+| Depreciation expense recorded by Polar for Year 2 | 610,000 |
+
+There were no disposals. What amount should the auditor expect Polar's Year 2 depreciation expense to be?
+
+- \$500,000
+  > This depreciates the \$5,000,000 of equipment that is not yet fully depreciated but leaves out the July 1 purchase, which was in service for six months: \$1,200,000 ÷ 10 × 6/12 = \$60,000.
+- [o] \$560,000
+  > Depreciation on the equipment held all year is (\$5,400,000 - \$400,000) ÷ 10 = \$500,000, and the July 1 purchase adds \$1,200,000 ÷ 10 × 6/12 = \$60,000.
+- \$600,000
+  > This depreciates the whole \$5,400,000 beginning balance (\$540,000) and adds the \$60,000 for the July 1 purchase. It includes \$400,000 of equipment that is already fully depreciated and generates no more expense.
+- \$620,000
+  > This takes a full year of depreciation on the July 1 purchase (\$120,000) instead of six months.
+
+The expectation starts from the depreciable base: the January 1 cost less the fully depreciated equipment still on the books, \$5,400,000 - \$400,000 = \$5,000,000, which gives \$500,000 for the year. The July 1 purchase adds six months, \$60,000, for an expectation of \$560,000. Polar's recorded \$610,000 is not part of the expectation; it is what the expectation is compared with. The \$50,000 difference goes to the auditor's threshold, and if it is larger, the auditor investigates, starting with whether Polar depreciated fully depreciated equipment or took a full year on the additions.
+
+</MultipleChoice>
+
+### What Disposal Gains Say About Useful Lives {/* #what-disposal-gains-say-about-useful-lives */}
+
+Useful lives and salvage values are accounting estimates, and the entity's own disposals are a ready test of them. The gain or loss on a sale is the difference between what the asset fetched and its carrying amount, so a steady pattern of gains means carrying amounts have been running below what the assets are worth: depreciation has been too fast, because the lives are too short or the salvage values too low. A steady pattern of losses points the other way, to lives that are too long. Many fully depreciated assets still in service send the same signal as recurring gains.
+
+When the evidence shows that an estimate no longer fits how the assets are actually used, management revises it, and the auditor checks the accounting. A change in useful life or salvage value is a **change in accounting estimate**, applied **prospectively** under ASC 250: the carrying amount at the date of the change, less the new salvage value, is spread over the remaining life. Prior years are not restated.
+
+**Example.** Grizzly Industries depreciates forklifts over five years with no salvage value, but it keeps them about eight years and records a gain on nearly every sale. A forklift that cost \$40,000 has a carrying amount of \$16,000 after three years. If Grizzly revises the total life to eight years, leaving five, and the salvage value to \$4,000, depreciation becomes (\$16,000 - \$4,000) ÷ 5 = \$2,400 a year, starting with the year of the change.
+
+<MultipleChoice id="MCQ-AUD-00721">
+
+Kodiak Partners depreciates its delivery trucks straight-line over four years with no salvage value. Over the past three years, it sold 24 trucks, most after five or six years of use, for about 20% of their original cost, and it recorded a gain on 22 of the sales. None of Kodiak's trucks is idle. What does this pattern most likely indicate?
+
+- [o] The useful lives are too short, so depreciation has been too fast
+  > Steady gains mean carrying amounts have run below what the trucks are worth. Trucks kept five or six years and sold for 20% of cost outlast a four-year life with no salvage value.
+- The useful lives are too long, so depreciation has been too slow
+  > Lives that are too long leave carrying amounts too high, which produces recurring losses on disposal, not gains.
+- The trucks may be impaired and need a recoverability test this year
+  > Impairment indicators point to a decline in value. Gains on sale show that the trucks are worth more than their carrying amounts, not less.
+- Some truck disposals have likely gone unrecorded in the asset accounts
+  > Unrecorded disposals leave assets on the register and are found through scrap proceeds or inquiries of plant personnel. These sales were recorded, with gains.
+
+The gain or loss on a sale compares the proceeds with the carrying amount. When nearly every sale produces a gain, the carrying amounts have been running below the assets' value, which means depreciation has been too fast: the useful lives are too short, the salvage values too low, or both. Kodiak keeps its trucks five or six years and recovers about 20% of their cost, yet depreciates them to zero over four years. The auditor discusses the estimates with management; a revision is a change in accounting estimate, applied prospectively.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00722">
+
+On January 1, Year 1, Kodiak Partners bought a delivery truck for \$60,000 and began depreciating it straight-line over four years with no salvage value. After discussing the auditor's findings, Kodiak revises its estimates effective January 1, Year 3: the truck's total useful life is now six years, and its salvage value is \$12,000. A comparable new truck costs \$66,000 at that date. What depreciation expense should the auditor expect Kodiak to record on this truck for Year 3?
+
+- \$3,000
+  > This spreads the remaining depreciable amount of \$18,000 over the full six-year life. Only four years of the revised life remain after Year 2.
+- [o] \$4,500
+  > The carrying amount at January 1, Year 3, is \$30,000. Less the \$12,000 salvage value, \$18,000 is spread over the four remaining years.
+- \$7,500
+  > This ignores the new salvage value and depreciates the whole \$30,000 carrying amount over the four remaining years.
+- \$8,000
+  > This applies the new estimates from the date of purchase: (\$60,000 - \$12,000) ÷ 6. A change in estimate does not reach back to the purchase date; it starts from the carrying amount at the date of the change.
+
+After two years at \$15,000 a year, the truck's carrying amount at January 1, Year 3, is \$60,000 - \$30,000 = \$30,000. With a six-year total life, four years remain. A change in useful life or salvage value is a change in accounting estimate, applied prospectively: (\$30,000 - \$12,000) ÷ 4 = \$4,500 a year for Years 3 through 6. Years 1 and 2 are not restated, and the price of a new truck does not enter the calculation.
+
+</MultipleChoice>
+
+---
+
+## Searching Repairs Expense for Capital Items {/* #searching-repairs-expense-for-capital-items */}
+
+One of the most productive PP&E procedures looks outside PP&E entirely. The auditor scans **repairs and maintenance expense** for large or unusual charges and examines the invoices for any that extend an asset's life, increase its capacity, or improve its efficiency, since those costs should be capitalized. Data analytics makes it easy to list every repair invoice over a threshold for review.
+
+**Example.** In Bear Co.'s repairs and maintenance account, the auditor finds a \$75,000 charge for replacing the building's HVAC system. Replacing a major component that extends the building's life is a capital expenditure, so the auditor proposes an adjustment:
+
+```journal
+December 31
+Dr. Building Improvements[a] 75,000
+Cr. Repairs and Maintenance Expense[x] 75,000
+```
+
+The auditor would also consider the depreciation on the improvement from the date it was placed in service.
+
+<MultipleChoice id="MCQ-AUD-00723">
+
+In auditing Bear Co.'s Year 1 financial statements, the auditor uses data analytics to list every charge to repairs and maintenance expense over \$20,000 and examines the related invoices. Which of the following charges should the auditor propose to reclassify to property, plant, and equipment?
+
+- Annual servicing of delivery trucks under a maintenance contract
+  > Routine servicing keeps the trucks running at their existing level. It does not extend their lives or add capacity, so it stays in expense.
+- Repainting the interior walls of the headquarters offices
+  > Repainting is ordinary maintenance that preserves the building's condition. It is expensed.
+- Repairing a broken conveyor belt to restore its normal operation
+  > Fixing a breakdown returns the asset to its previous working order without improving it, so the cost is a repair.
+- [o] Installing a new motor that raises a machine's output by 30%
+  > A cost that increases an asset's capacity or efficiency is a capital expenditure. Leaving it in repairs understates equipment and net income, so the auditor proposes reclassifying it.
+
+Scanning repairs and maintenance expense finds capital expenditures that never reached the asset accounts, which is why it is one of the most productive PP&E procedures. A cost is capitalized when it extends an asset's useful life, increases its capacity, or improves its efficiency. Costs that maintain an asset or restore it to its previous condition are expensed. Of the four charges, only the new motor makes the machine produce more. Along with the reclassification, the auditor considers depreciation on the motor from the date it was placed in service.
+
+</MultipleChoice>
+
+---
+
+## Impairment, Cutoff, and Disclosure {/* #impairment-cutoff-and-disclosure */}
+
+The auditor considers whether **impairment indicators** exist, such as idle plants, a significant drop in an asset's market value, or operating losses tied to a group of assets. If they do, the auditor evaluates management's impairment test as an accounting estimate. **Cutoff** for PP&E follows the same idea as for inventory: assets received and disposals completed before year-end belong in the current year.
+
+Finally, the auditor reviews the notes for the depreciation methods and useful lives used, the balances of each major asset class and accumulated depreciation, assets **pledged as collateral**, impairment losses, and significant commitments to buy assets. Kodiak Partners, for example, has pledged \$3.2 million of buildings under its mortgage. The auditor agrees the pledge to the loan agreement and the bank confirmation and checks that the note discloses it.
+
+<MultipleChoice id="MCQ-AUD-00724">
+
+During the audit of Panda Industries' Year 1 financial statements, the auditor notes the following facts about Panda's property, plant, and equipment. Which of them is an impairment indicator that would lead the auditor to evaluate management's impairment test?
+
+- Fully depreciated equipment that is still in regular use
+  > Fully depreciated equipment has no carrying amount left to impair. Its continued use may suggest that useful lives were too short, a depreciation question rather than an impairment one.
+- A rise in the market value of land held for a future plant
+  > Impairment indicators point to a decline in value. A higher market value gives no reason to doubt that the land's carrying amount can be recovered.
+- [o] A production line idle since March because demand collapsed
+  > An idle asset group, and the drop in demand behind it, suggests that the assets may not recover their carrying amount. The auditor evaluates management's impairment test as an accounting estimate.
+- A new warehouse built during the year within its approved budget
+  > A new asset completed within budget shows no sign of a decline in value. The auditor vouches the addition, but nothing calls for an impairment test.
+
+The auditor considers whether impairment indicators exist, such as idle plants, a significant drop in an asset's market value, or operating losses tied to a group of assets. When they do, the auditor evaluates management's impairment test as an accounting estimate, including its forecasts and other significant assumptions. Of the four facts, only the idle production line suggests the assets' carrying amount may not be recoverable.
+
+</MultipleChoice>
+
+### Evaluating Management's Impairment Test {/* #evaluating-managements-impairment-test */}
+
+When an indicator is present, the auditor checks that management ran the right test and fed it reasonable numbers. For assets held and used, ASC 360 tests impairment in two steps. First, **recoverability**: management compares the carrying amount of the asset group with the **undiscounted** cash flows it expects from using the assets and eventually disposing of them. If those cash flows equal or exceed the carrying amount, no impairment loss is recognized, even if fair value is lower. Second, if the carrying amount is not recoverable, the loss is the amount by which the carrying amount exceeds the group's **fair value**.
+
+The auditor tests both steps. It compares the cash flow forecasts with budgets the board has approved, with the group's recent results, and with management's plans; a forecast that assumes an idle line will restart at full capacity is not credible if management has decided to close it. It evaluates the support for fair value, often an appraisal by a valuation specialist. And it checks the mechanics, because two errors are common: measuring the loss against the undiscounted cash flows instead of fair value, which usually understates it, and using discounted cash flows in the recoverability step, which can report a loss on assets that are recoverable.
+
+**Example.** Panda Industries' idle production line has a carrying amount of \$900,000. Management forecasts undiscounted cash flows of \$700,000, and an appraiser values the line at \$550,000. The line fails the recoverability test, so the loss is \$900,000 - \$550,000 = \$350,000. Panda recorded \$200,000, the shortfall against the undiscounted cash flows, so the auditor proposes an adjustment of \$150,000.
+
+<MultipleChoice id="MCQ-AUD-00725">
+
+Sales of the products made by one of Grizzly Industries' asset groups have fallen sharply, and Grizzly plans to keep using the group. At December 31, Year 2, the auditor gathers the following about the group:
+
+| Item | Amount |
+|---|---:|
+| Carrying amount | \$2,400,000 |
+| Undiscounted future cash flows from use and eventual disposal | 2,100,000 |
+| Present value of those cash flows at Grizzly's borrowing rate | 1,900,000 |
+| Fair value, per an independent appraisal | 1,800,000 |
+| Costs to sell, per the same appraisal | 40,000 |
+
+What impairment loss should the auditor expect Grizzly to recognize for Year 2?
+
+- \$300,000
+  > This measures the loss against the undiscounted cash flows. Those cash flows only decide whether the carrying amount is recoverable; the loss is measured against fair value.
+- \$500,000
+  > This measures the loss against the present value of Grizzly's own forecasts. The loss is the excess of the carrying amount over fair value, which the appraisal supports at \$1,800,000.
+- [o] \$600,000
+  > The undiscounted cash flows of \$2,100,000 fall short of the \$2,400,000 carrying amount, so the group is not recoverable, and the loss is \$2,400,000 - \$1,800,000.
+- \$640,000
+  > This subtracts the costs to sell, the measure for assets held for sale. Grizzly plans to keep using the group, so it is held and used, and the loss is measured against fair value alone.
+
+The impairment test for assets held and used has two steps. Recoverability: the \$2,100,000 of undiscounted cash flows is less than the \$2,400,000 carrying amount, so the carrying amount is not recoverable. Measurement: the loss is the excess of the carrying amount over fair value, \$2,400,000 - \$1,800,000 = \$600,000. The present value of Grizzly's forecasts and the costs to sell are not used. The auditor would also test the forecasts against approved budgets and recent results, and evaluate the support for the appraisal.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice id="MCQ-AUD-00726">
+
+Kodiak Partners' accumulated depreciation on equipment was \$1,200,000 at January 1, Year 2. Depreciation expense recorded for Year 2 was \$300,000, which includes depreciation through the sale date on a machine Kodiak sold on July 1, Year 2. The machine had cost \$100,000, had accumulated depreciation of \$60,000 at January 1, Year 2, and was depreciated \$5,000 more in Year 2 before the sale. Kodiak sold it for \$45,000. What ending balance should the auditor expect in accumulated depreciation on equipment at December 31, Year 2?
+
+- \$1,400,000
+  > This removes the machine's \$100,000 cost from accumulated depreciation. The cost comes out of the equipment account; accumulated depreciation loses only the depreciation recorded on the machine.
+- [o] \$1,435,000
+  > The beginning balance of \$1,200,000, plus \$300,000 of expense, less the \$65,000 recorded on the machine through its sale date.
+- \$1,440,000
+  > This removes only the \$60,000 of accumulated depreciation at the start of the year. The \$5,000 recorded on the machine in Year 2, before the sale, comes off too.
+- \$1,500,000
+  > This ignores the sale. When an asset is disposed of, its accumulated depreciation comes off the books along with its cost.
+
+The accumulated depreciation rollforward adds the year's depreciation expense and removes the accumulated depreciation on assets disposed of, measured through the disposal date: \$60,000 at the start of the year plus \$5,000 for the first half of Year 2, or \$65,000. So \$1,200,000 + \$300,000 - \$65,000 = \$1,435,000. The \$45,000 of proceeds is used to recalculate the gain on the sale (\$45,000 less the \$35,000 carrying amount, or \$10,000), not the rollforward.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00727">
+
+On January 1, Year 1, a contractor finished replacing the roof of Bear Co.'s warehouse, at a price of \$80,000. The new roof extends the warehouse's useful life, but Bear charged the cost to repairs and maintenance expense. Bear depreciates building improvements straight-line over 10 years with no salvage value. Bear paid the contractor on February 10, Year 1. Ignore income taxes. By what amount is Bear's Year 1 pretax income understated?
+
+- \$0
+  > This treats the error as a matter of classification only. Expensing the cost puts the whole \$80,000 into Year 1 expense, instead of the \$8,000 of depreciation that capitalizing it would have produced.
+- \$8,000
+  > This is the depreciation Bear should have recorded on the roof, not the misstatement. The overstated expense is the \$80,000 charged to repairs less that \$8,000.
+- [o] \$72,000
+  > Bear expensed \$80,000 but should have recorded only \$8,000 of depreciation on the roof for Year 1, so expense is overstated and income understated by \$72,000.
+- \$80,000
+  > This leaves out the depreciation Bear would have recorded had it capitalized the roof. Capitalizing it adds \$8,000 of depreciation expense for Year 1.
+
+A cost that extends an asset's useful life is a capital expenditure, and scanning repairs and maintenance expense is how the auditor finds one left in expense. Had Bear capitalized the roof, Year 1 would carry depreciation of \$80,000 ÷ 10 = \$8,000. Instead it carries \$80,000 of repairs expense, so expense is overstated and pretax income understated by \$80,000 - \$8,000 = \$72,000. The proposed adjustment capitalizes the roof and records the year's depreciation; the payment date does not affect the amount.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00728">
+
+Polar Inc. received and installed a \$90,000 machine on December 28, Year 1, and began using it that day. The vendor's invoice, dated December 27, Year 1, did not reach Polar until January 6, Year 2, and Polar recorded the purchase then. Polar pays its vendors within 30 days. Which of the following describes the misstatement in Polar's December 31, Year 1, balance sheet?
+
+- Equipment and accounts payable are both correctly stated
+  > This treats the date the invoice arrived as controlling. Polar received the machine in Year 1, so the asset and the obligation to pay for it both belong in Year 1.
+- Equipment is understated, but accounts payable is correct
+  > This treats the liability as arising only when the invoice arrives. Polar owed the vendor from the moment it received the machine, so accounts payable is understated as well.
+- Equipment and accounts payable are both overstated
+  > This reverses the direction of the error. Nothing was recorded in Year 1, so both balances are too low, not too high.
+- [o] Equipment and accounts payable are both understated
+  > The machine was received and in use before year-end, but neither it nor the liability was recorded until January, so both balances are too low.
+
+Cutoff for PP&E follows the same idea as for inventory: assets received before year-end belong in the current year. Polar received the machine on December 28, so at December 31, Year 1, it should have reported \$90,000 more equipment and \$90,000 more accounts payable. Recording the purchase when the invoice arrived in January understates both. The auditor would also consider depreciation from the date the machine was placed in service, which is small here.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00729">
+
+During the audit of Grizzly Industries' Year 2 financial statements, the auditor examines the deed to Grizzly's main plant, which is recorded in Grizzly's name. A confirmation from Grizzly's bank reports a \$1,500,000 mortgage loan secured by the plant. The plant's carrying amount is \$4,000,000, and Grizzly reports the loan as debt. How should Grizzly report the plant?
+
+- [o] As Grizzly's asset at \$4,000,000, with the pledge disclosed
+  > The recorded deed shows that Grizzly holds title, so the plant is its asset at its carrying amount. Assets pledged as collateral are disclosed in the notes.
+- As Grizzly's asset at \$2,500,000, net of the mortgage on it
+  > The mortgage is a liability, reported as debt. It is not deducted from the asset that secures it.
+- As Grizzly's asset at \$4,000,000, with no note about the mortgage
+  > Grizzly does own the plant, but the notes must disclose assets pledged as collateral.
+- As the bank's asset until the mortgage loan has been fully repaid
+  > A lender's lien does not transfer ownership. Grizzly holds title, as the recorded deed shows, and the bank holds a claim against the plant.
+
+The recorded deed is evidence that Grizzly owns the plant, which addresses the rights assertion, and the mortgage does not change that. The plant stays on Grizzly's balance sheet at its \$4,000,000 carrying amount, the loan is reported as debt, and the notes disclose that the plant is pledged as collateral. The auditor agrees the pledge to the loan agreement and the bank confirmation and checks that the note discloses it.
+
+</MultipleChoice>

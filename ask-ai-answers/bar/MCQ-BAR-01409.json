@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01409",
+  "hash": "f2763bf61c3a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01409.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $222,000. With insurance, Grizzly's total expected cost is the premium plus the expected loss it still bears, which is the likelihood times the deductible.\n\n**$180,000.** This is the expected loss of accepting the risk: 6% × $3,000,000 = $180,000. It describes doing nothing, not buying insurance. Once insured, Grizzly keeps only the first $200,000 of any loss.\n\n**$210,000.** This is the premium alone. It forgets that the deductible leaves part of the loss with Grizzly: 6% × $200,000 = $12,000 a year of expected loss still sits with the company.\n\n**$222,000.** This is the answer: the $210,000 premium plus the $12,000 expected retained loss.\n\n**$390,000.** This adds the premium to the full $180,000 expected loss, as if the policy paid nothing. The insurer pays everything above the $200,000 deductible, so only $12,000 of expected loss stays with Grizzly.\n\n| Response | Total expected cost | Largest possible loss |\n|---|---:|---:|\n| Accept | $180,000 | $3,000,000 |\n| Reduce (upgrades) | $170,000 | $3,000,000 |\n| Share (insurance) | $222,000 | $200,000 |\n\nThe insurance has the highest expected cost, which is normal: the premium must cover the insurer's expected payouts, 6% × $2,800,000 = $168,000, plus its own costs and profit. But it is the only response that keeps the largest possible loss within Grizzly's $500,000 tolerance.",
+      "followups": [
+        "Why do the upgrades fail the tolerance test here?",
+        "What does the insurer expect to pay each year?",
+        "How would a higher deductible change the expected cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01409.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to compare risk responses with expected loss, and why expected cost is not the whole test.\n\nThe idea: a response costs money, and it changes the loss the entity still bears. To compare responses in numbers, the chapter uses the expected loss, likelihood × impact. Add each response's annual cost to the expected loss that remains after it, then compare the totals. COSO also asks that a response bring the residual risk within the entity's appetite and tolerance, at a cost in proportion to the risk.\n\nThe rule for insurance with a deductible: the entity pays the premium every year and keeps every loss up to the deductible. When any loss would exceed the deductible, its expected retained loss is the likelihood × the deductible.\n\nApplied to Grizzly:\n\n- Accept: 6% × $3,000,000 = $180,000.\n- Upgrades: $80,000 + 3% × $3,000,000 = $170,000.\n- Insurance: $210,000 + 6% × $200,000 = $222,000.\n\nThe insurance is the costliest on average, but it caps any single loss at $200,000, inside the $500,000 tolerance. The other two leave a possible $3,000,000 loss. Expected cost ranks the responses; tolerance rules some of them out.\n\nThe chapter works the same comparison for Bear Co.'s data breach in [Weighing the Costs and Benefits of a Response](/bar/business-analysis-prospective/risk-management#weighing-the-costs-and-benefits-of-a-response).",
+      "followups": [
+        "Why does insurance usually cost more than the expected loss?",
+        "Which COSO response type is buying the insurance?",
+        "Could Grizzly combine the upgrades with insurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01409.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the loss Grizzly keeps.** The policy pays any loss above the $200,000 deductible, so Grizzly bears $200,000 of a $3,000,000 attack.\n2. **Compute the expected retained loss.** 6% × $200,000 = $12,000 a year.\n3. **Add the premium.** $210,000 + $12,000 = $222,000.\n4. **Set aside what the question does not ask.** The upgrades ($80,000 + 3% × $3,000,000 = $170,000) and the $500,000 tolerance matter for choosing a response, not for the insurance's cost.\n5. **Compare with accepting.** Accepting costs 6% × $3,000,000 = $180,000, so the insurance costs $42,000 more on average but caps the loss at $200,000.\n\nThe total expected annual cost with insurance is $222,000. On the exam, write each response as its annual cost plus the expected loss it retains before comparing anything.",
+      "followups": [
+        "Which response has the lowest total expected cost?",
+        "Why is the insurance worth more than its expected cost?",
+        "What would the total be with a $100,000 deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01409.mcq-explain-choices": 1,
+    "MCQ-BAR-01409.mcq-concept": 1,
+    "MCQ-BAR-01409.mcq-steps": 1
+  }
+}

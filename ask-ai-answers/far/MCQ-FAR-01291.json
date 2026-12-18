@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01291",
+  "hash": "9920d1b981d2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01291.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $563,000. Taxable income equals pretax financial income plus or minus the permanent and temporary differences, so to get back to book income you undo each difference, moving it the opposite way.\n\n**$477,000.** This runs every adjustment in the wrong direction: $520,000 - $24,000 + $6,000 - $40,000 + $15,000. Those are the moves that take book income to taxable income. Starting from taxable income, each one has to be reversed.\n\n**$515,000.** This subtracts the $24,000 of municipal bond interest instead of adding it. The interest is in book income but never in taxable income, so book income is the higher of the two by that amount.\n\n**$545,000.** This leaves out both permanent differences and adjusts only for the temporary ones: $520,000 + $40,000 - $15,000. Permanent differences never reverse, but in the year they arise they still separate book income from taxable income.\n\n**$563,000.** This is the answer. Add the municipal bond interest (book income, never taxed), subtract the fine (book expense, never deducted), add the extra tax depreciation (a larger deduction on the return than in the books), and subtract the rent collected in advance (taxed now, not yet earned): $520,000 + $24,000 - $6,000 + $40,000 - $15,000 = $563,000.\n\n| Item | Taxable income compared with book income | Going back to book income |\n|---|---|--:|\n| Municipal bond interest | Lower | +$24,000 |\n| Nondeductible fine | Higher | -$6,000 |\n| Excess tax depreciation | Lower | +$40,000 |\n| Rent collected in advance | Higher | -$15,000 |\n\nThe 21% rate plays no part: the question asks for income, not tax.",
+      "followups": [
+        "Which of these differences create deferred taxes?",
+        "What is Kodiak's current tax expense for Year 1?",
+        "Why does the fine never create a deferred tax asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01291.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the bridge between the two measures of income. Pretax financial income follows GAAP; taxable income follows the Internal Revenue Code. They differ for two reasons: permanent differences, which affect only one of the two and never reverse, and temporary differences, which affect both but in different years.\n\nThe rule is the bridge itself: taxable income equals pretax financial income plus or minus the permanent differences, plus or minus the temporary differences.\n\nEach difference has a direction. Book income that is never taxed (municipal bond interest) and tax deductions larger than book expense (accelerated tax depreciation) make taxable income lower. Book expenses that are never deductible (fines) and income taxed before it is earned (rent collected in advance) make taxable income higher.\n\nThis question runs the bridge backward. Kodiak's taxable income of $520,000 is lower than book income by the $24,000 of interest and the $40,000 of extra depreciation, and higher by the $6,000 fine and the $15,000 of unearned rent. Undoing each one: $520,000 + $24,000 - $6,000 + $40,000 - $15,000 = $563,000 of pretax financial income.\n\nSorting the differences into permanent and temporary is the first job in any income tax question, because only temporary differences create deferred taxes. See [Why Book Income and Taxable Income Differ](/far/special-topics-and-transactions/accounting-for-income-taxes#why-book-income-and-taxable-income-differ).",
+      "followups": [
+        "Which of these four differences are temporary?",
+        "Is rent collected in advance a deferred tax asset?",
+        "How do permanent differences affect the effective tax rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01291.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from taxable income.** The return shows $520,000.\n2. **Add back nontaxable book income.** Municipal bond interest is in book income only: $520,000 + $24,000 = $544,000.\n3. **Subtract nondeductible book expense.** The fine reduced book income only: $544,000 - $6,000 = $538,000.\n4. **Add back the extra tax depreciation.** The return deducted $40,000 more than the books: $538,000 + $40,000 = $578,000.\n5. **Subtract income taxed before it is earned.** The rent is in taxable income but not yet in book income: $578,000 - $15,000 = $563,000.\n6. **Check by working forward.** $563,000 - $24,000 + $6,000 - $40,000 + $15,000 = $520,000.\n\nPretax financial income is $563,000. On the exam, ask of each item which income it makes higher, then move the other way when you work backward.",
+      "followups": [
+        "What deferred tax liability does the depreciation create?",
+        "How would officer life insurance premiums change the bridge?",
+        "What is Kodiak's effective tax rate for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01291.mcq-explain-choices": 1,
+    "MCQ-FAR-01291.mcq-concept": 1,
+    "MCQ-FAR-01291.mcq-steps": 1
+  }
+}

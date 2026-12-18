@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00880",
+  "hash": "4613bf6e7ea9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00880.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 160; 1. A star schema repeats the category name on every product row, while a snowflake schema stores it once in a category table of its own.\n\n**1; 1.** This treats the star schema as if it, too, kept categories in a separate table. In a star schema, each dimension is a single denormalized table, so the product dimension carries the category name on all 160 Camping product rows.\n\n**1; 160.** This reverses the two designs. It is the star schema that repeats the name on product rows and the snowflake schema that stores it once.\n\n**160; 1.** This is the answer. In the star schema, renaming Camping to Outdoor means changing the category name on each of the category's 160 product rows. In the snowflake schema, the product dimension is normalized into a product table and a category table: the name sits in one category row, and the 160 product rows hold only a category_id, which does not change.\n\n**160; 160.** This assumes the snowflake schema still repeats the name on the product rows. Normalizing the dimension is exactly what removes that repetition.\n\nThe other figures do not enter the count. The 30 million sales lines in the fact table hold a product_id, not the category name, so neither design touches them, and the 4,000 products and 25 categories only describe the tables' sizes. The rename shows the trade-off in the chapter's comparison: the star schema has more redundancy but fewer joins and faster queries, and the snowflake schema has less redundancy but more joins.",
+      "followups": [
+        "How many joins does a category report need in each design?",
+        "Why is redundancy acceptable in a warehouse's star schema?",
+        "What belongs in a fact table rather than a dimension?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00880.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a star schema and a snowflake schema, the two common designs for a data warehouse.\n\nBoth are built around a fact table that holds the measurements, such as sales amounts and quantities, and dimension tables that describe them, such as date, product, customer, and store. They differ in how the dimensions are stored:\n\n- In a **star schema**, each dimension is a single table joined directly to the fact table. Dimensions are denormalized, so some data is repeated: the product dimension repeats each product's category name.\n- In a **snowflake schema**, dimensions are normalized into sub-tables. The product table holds a category_id that links to a separate category table, which stores each category's name once.\n\nThe trade-off: the star schema is simpler and queries faster because it needs fewer joins, but it stores more redundant data. The snowflake schema stores less redundant data but needs more joins.\n\nApplied to Polar: renaming the Camping category shows the redundancy directly. In the star schema, the name appears on all 160 Camping product rows, so 160 rows change. In the snowflake schema, it appears once, in the category table, so one row changes. The fact table is untouched in both, because its rows hold a product_id, not the category name. A warehouse can live with the star schema's repetition because a controlled ETL process loads the table and users do not edit it.\n\nSee [Database Schemas](/isc/data-management#database-schemas).",
+      "followups": [
+        "Which schema would run a sales-by-category query faster?",
+        "Why are operational databases normalized but warehouses often not?",
+        "What is the grain of a fact table?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00880.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find where the category name is stored in each design.** Star schema: on every product row of the single product dimension. Snowflake schema: once, in a separate category table.\n2. **Count the rows in the star schema.** Camping has 160 products, and each product row repeats the name, so 160 rows change.\n3. **Count the rows in the snowflake schema.** The name sits in one category row, and the 160 product rows hold only a category_id, which stays the same: 1 row changes.\n4. **Check the fact table.** Its 30 million rows hold a product_id, not the category name, so it changes in neither design.\n5. **Set aside the unused figures.** The 4,000 products and 25 categories do not affect this count.\n\nThe answer is 160; 1. Exam habit: before counting, sketch which table holds the attribute in each design.",
+      "followups": [
+        "How many rows would renaming one product change?",
+        "Would the rename change the snowflake's product rows at all?",
+        "Why does the star schema query faster?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00880.mcq-explain-choices": 1,
+    "MCQ-ISC-00880.mcq-concept": 1,
+    "MCQ-ISC-00880.mcq-steps": 1
+  }
+}

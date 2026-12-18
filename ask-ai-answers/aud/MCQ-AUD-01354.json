@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01354",
+  "hash": "85d5c4f2cde8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01354.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0.5; inelastic. Price elasticity of demand is the percentage change in quantity demanded divided by the percentage change in price, and demand is inelastic when the absolute value is less than 1. Here the price rose $4 on $40, or 10%, and units sold fell 10,000 on 200,000, or 5%.\n\n**0.5; elastic.** The number is right, 5% ÷ 10% = 0.5, but the classification is reversed. Elastic demand means buyers respond strongly, with an absolute value above 1. A value of 0.5 means they responded weakly.\n\n**0.5; inelastic.** This is the answer. The quantity change is half the price change, so buyers barely responded. Revenue confirms it: it rose from $8,000,000 (200,000 × $40) to $8,360,000 (190,000 × $44), which is what a price increase does when demand is inelastic.\n\n**2.0; elastic.** This inverts the formula, dividing the price change by the quantity change (10% ÷ 5%). Quantity goes on top. The classification would follow from 2.0, but the 2.0 itself is wrong.\n\n**2.0; inelastic.** This makes both mistakes: it inverts the ratio, then also reverses the test. Even if 2.0 were right, a value above 1 would mean elastic demand.\n\nThe variable cost, which rose from $25 to $26, does not enter the computation.",
+      "followups": [
+        "What revenue would Grizzly earn if demand were elastic?",
+        "Why does inelastic demand let a price increase raise revenue?",
+        "How should the auditor test the Year 3 price forecast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01354.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests price elasticity of demand: how strongly buyers respond to a change in price.\n\n**The idea.** Some products lose many buyers when their price goes up; others barely lose any. Elasticity puts a number on that response, and it tells the auditor whether a forecast built on price changes is plausible.\n\n**The rule.** Price elasticity of demand = % change in quantity demanded ÷ % change in price. Demand is elastic when the absolute value is greater than 1 (buyers respond strongly) and inelastic when it is less than 1. With elastic demand, a price increase lowers revenue; with inelastic demand, it raises revenue.\n\n**Applied here.** Grizzly's price went from $40 to $44, a 10% increase. Units fell from 200,000 to 190,000, a 5% drop. Elasticity is 5% ÷ 10% = 0.5, so demand is inelastic, and revenue rose from $8,000,000 to $8,360,000. For the Year 3 forecast, that history makes another price increase more plausible than it would be for an elastic product, although the auditor still tests the assumption against current evidence. The variable cost plays no part.\n\nSee [Economic Concepts the Exam Tests](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#economic-concepts-the-exam-tests).",
+      "followups": [
+        "How does the auditor use elasticity to test forecasts?",
+        "What happens to revenue when demand is elastic?",
+        "How do income and cross-price elasticity differ from this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01354.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the percentage change in price.** ($44 - $40) ÷ $40 = $4 ÷ $40 = a 10% increase.\n2. **Find the percentage change in quantity.** (190,000 - 200,000) ÷ 200,000 = -10,000 ÷ 200,000 = a 5% decrease.\n3. **Divide quantity by price.** 5% ÷ 10% = 0.5 in absolute value.\n4. **Classify.** 0.5 is less than 1, so demand is inelastic.\n5. **Check with revenue.** Year 1: 200,000 × $40 = $8,000,000. Year 2: 190,000 × $44 = $8,360,000. Revenue rose after a price increase, which fits inelastic demand.\n6. **Ignore the variable cost.** It does not enter the formula.\n\nThe answer is 0.5; inelastic. Exam habit: write the formula with quantity on top before plugging in any numbers.",
+      "followups": [
+        "What if units had fallen to 160,000 instead?",
+        "How would elastic demand change the revenue check?",
+        "How does the auditor use this when testing forecasts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01354.mcq-explain-choices": 1,
+    "MCQ-AUD-01354.mcq-concept": 1,
+    "MCQ-AUD-01354.mcq-steps": 1
+  }
+}

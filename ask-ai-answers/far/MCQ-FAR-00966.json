@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00966",
+  "hash": "1db920f86be6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00966.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $676,000. The purchases journal records every purchase on account, but only the merchandise is an inventory purchase. The office supplies and the delivery van belong in the payables rollforward, not the inventory rollforward.\n\n**$676,000.** This is the answer. The inventory rollforward is $95,000 + $700,000 - $9,000 - cost of goods sold = $110,000, so cost of goods sold is $95,000 + $700,000 - $9,000 - $110,000 = $676,000.\n\n**$685,000.** This leaves out the $9,000 of returns to vendors: $95,000 + $700,000 - $110,000. Goods sent back under debit memos leave inventory without being sold, so they are a separate decrease, not part of cost of goods sold.\n\n**$688,000.** This counts the $12,000 of office supplies as merchandise: $95,000 + $712,000 - $9,000 - $110,000. Supplies are recorded as supplies or as expense, not as inventory, so they never reach cost of goods sold.\n\n**$718,000.** This uses the purchases journal's $742,000 total: $95,000 + $742,000 - $9,000 - $110,000. The supplies and the van were bought on account, so they belong in the payables rollforward, but they are not inventory; the van is equipment.\n\nBecause the perpetual records agree with a well-controlled count and Kodiak recorded no shrinkage or write-downs, nothing else enters cost of goods sold.",
+      "followups": [
+        "Where does the $30,000 van go in the rollforwards?",
+        "How would the payables rollforward use the $742,000?",
+        "Would freight-in on the merchandise change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00966.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a point from the review checklist: a journal total is not always a rollforward line. Each line of a rollforward comes from its own source, and when a journal mixes transactions, its total is split into the parts that affect the account.\n\nKodiak's purchases journal records every purchase on account, $742,000. That total feeds the accounts payable rollforward in full, because every item in it created a payable. But only part of it is inventory:\n\n| Purchase | Payables rollforward | Inventory rollforward |\n|---|---:|---:|\n| Merchandise | $700,000 | $700,000 |\n| Office supplies | 12,000 | |\n| Delivery van | 30,000 | |\n| **Total** | **$742,000** | **$700,000** |\n\nThe supplies go to supplies or expense, and the van to equipment, where it would show up in the PP&E rollforward as an addition.\n\nThe inventory rollforward then runs:\n\n| Inventory | Amount |\n|---|---:|\n| Balance, January 1 | $95,000 |\n| Add: merchandise purchases | 700,000 |\n| Less: returns to vendors | (9,000) |\n| Less: cost of goods sold | (676,000) |\n| Balance, December 31 | $110,000 |\n\nCost of goods sold is the only unknown, and the ending balance is supported by the records and a well-controlled count, so it comes to $676,000. See [Review Checklist](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-checklist).",
+      "followups": [
+        "Why must every rollforward line come from a source?",
+        "How would the van appear in the PP&E rollforward?",
+        "What if the count had been $2,000 below the records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00966.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the purchases journal.** Of the $742,000, only the $700,000 of merchandise is inventory. The $12,000 of supplies and the $30,000 van are not.\n2. **Set up the inventory rollforward.** Beginning inventory + purchases - returns - cost of goods sold = ending inventory.\n3. **Fill in the known lines.** $95,000 + $700,000 - $9,000 - cost of goods sold = $110,000.\n4. **Find goods available, net of returns.** $95,000 + $700,000 - $9,000 = $786,000.\n5. **Solve for cost of goods sold.** $786,000 - $110,000 = $676,000.\n\nThe answer is $676,000.\n\nOn the exam, when a question gives a journal total with a breakdown, use only the parts that affect the account you are rolling forward.",
+      "followups": [
+        "What if the supplies had been merchandise for resale?",
+        "How would a $1,000 shrinkage change cost of goods sold?",
+        "What is the payables rollforward's purchases line here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00966.mcq-explain-choices": 1,
+    "MCQ-FAR-00966.mcq-concept": 1,
+    "MCQ-FAR-00966.mcq-steps": 1
+  }
+}

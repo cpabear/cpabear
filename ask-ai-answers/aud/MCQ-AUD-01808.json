@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01808",
+  "hash": "8017e695f997",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01808.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Making its records and personnel available to the auditor.\" The engagement letter for a review sets out management's responsibilities and the auditor's, and access to records and people is on management's side.\n\n**Determining whether material modifications are needed.** This is the auditor's judgment. The point of the review is to give the auditor a basis for reporting whether it is aware of any material modifications that should be made. Management is responsible for the interim information itself, not for the auditor's conclusion on it.\n\n**Communicating significant deficiencies to the board.** This is the auditor's responsibility too. A review is not designed to find significant deficiencies or material weaknesses, but the auditor communicates any that come to its attention to management and those charged with governance. The mistake is confusing management's responsibility for internal control with the auditor's duty to report deficiencies it notices.\n\n**Designing the analytical procedures and inquiries.** The auditor chooses the procedures, using its understanding of Panda and its internal control. Management answers the inquiries; it does not design them.\n\n**Making records and personnel available.** This is the answer. Management's responsibilities in the understanding are the interim information, internal control over financial reporting, making its records and personnel available, and providing written representations.\n\nPanda's $12 million of quarterly revenue and the CFO's signature do not change any of this.",
+      "followups": [
+        "What limitations should the engagement letter describe?",
+        "Must the understanding with management be in writing?",
+        "Can a review find material weaknesses in internal control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01808.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the understanding the auditor establishes before a review. The idea: a review is so much narrower than an audit that management and users can easily expect more than it delivers, so the auditor agrees the terms in advance and puts them in writing.\n\nThe rule: the auditor establishes an understanding with management, and with those charged with governance when appropriate, and documents it, usually in an engagement letter. It covers:\n\n- the objective of the engagement;\n- management's responsibilities: the interim information, internal control over financial reporting, making its records and personnel available, and providing written representations;\n- the auditor's responsibilities; and\n- the limitations of the engagement: the review does not provide a basis for an opinion and is not designed to give assurance on internal control or to identify significant deficiencies or material weaknesses, though the auditor communicates any that come to its attention.\n\nApplied to Panda: of the four choices, only making records and personnel available sits with management. Deciding whether material modifications are needed, designing the procedures, and communicating deficiencies all belong to the auditor's side of the letter.\n\nSee [Agreeing on the Terms of the Review](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#agreeing-on-the-terms-of-the-review).",
+      "followups": [
+        "Who should sign the engagement letter for a review?",
+        "Why does the letter mention control deficiencies at all?",
+        "What written representations does management give in a review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01808.mcq-explain-choices": 1,
+    "MCQ-AUD-01808.mcq-concept": 1
+  }
+}

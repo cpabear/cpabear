@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00834",
+  "hash": "8b6537175de6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00834.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300. A health FSA forfeits whatever is not used by the end of the plan year, but a plan with a grace period of up to two and a half months can pay expenses incurred during that period from the prior year's balance.\n\n**$0.** This treats the unspent balance as carrying over, the way an HSA balance does. HSA money carries over indefinitely; health FSA money is generally forfeited, apart from a limited carryover or a grace period, and this plan has only the grace period.\n\n**$100.** This counts the $200 of April expenses against the 2026 election: $3,000 - $2,200 - $500 - $200 = $100. The grace period ends March 15, 2027, two and a half months after the plan year, so April expenses are too late for 2026 money.\n\n**$300.** This is the answer. The $2,200 of 2026 expenses and the $500 incurred during the grace period use $2,700 of the $3,000 election. The remaining $300 is forfeited.\n\n**$800.** This ignores the grace period and stops counting at December 31: $3,000 - $2,200 = $800. Because the plan has a grace period and pays grace-period expenses from 2026 amounts first, the $500 incurred by March 15 reduces the forfeiture.\n\nThe $3,400 salary reduction limit plays no part here. It only caps how much Logan could have elected; the forfeiture depends on the $3,000 actually elected and the expenses incurred in time.",
+      "followups": [
+        "What if the plan had no grace period?",
+        "How does an HSA treat an unspent balance at year end?",
+        "Is the full election available early in the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00834.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the use-it-or-lose-it rule for a health FSA. An employee elects an amount before the year starts, has it withheld from pay before tax, and uses it to pay medical costs. What is not spent in time is lost, which is why the election should match expected expenses.\n\nThe rule: unspent health FSA amounts are generally forfeited at the end of the plan year. A plan may soften this in one of two ways: a limited carryover to the next year, or a grace period of up to two and a half months after the year ends, during which new expenses can still be paid from the old year's balance. The salary reduction itself is capped by an indexed limit, $3,400 for 2026.\n\nFor Logan, the plan's grace period runs through March 15, 2027. The 2026 election of $3,000 pays the $2,200 of 2026 expenses and the $500 incurred by March 15, a total of $2,700. The $200 incurred in April falls outside the grace period. So $300 is forfeited. The $3,400 limit does not matter, since Logan elected only $3,000.\n\nThis is a key difference from an HSA, whose unspent balance carries over indefinitely and can be invested. See [Flexible Spending Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#flexible-spending-accounts) and the planning comparison in [Health Savings Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#health-savings-accounts).",
+      "followups": [
+        "How should Logan size next year's FSA election?",
+        "What are the health FSA's advantages over an HSA?",
+        "Does an FSA contribution save FICA as well?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00834.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the election.** Logan elected $3,000 for 2026.\n2. **Subtract 2026 expenses.** $3,000 - $2,200 = $800 left at December 31.\n3. **Apply the grace period.** Expenses incurred through March 15, 2027, are paid from the 2026 balance first: $800 - $500 = $300.\n4. **Check the April expenses.** The $200 incurred in April comes after the grace period ends, so it cannot use 2026 money.\n5. **Find the forfeiture.** The $300 left after March 15 is forfeited.\n\nLogan forfeits $300. On the exam, put each expense on a timeline against the plan year and any grace period before subtracting.",
+      "followups": [
+        "What if the April expenses had been incurred in March?",
+        "Would a larger election have saved Logan more tax?",
+        "What is the 2027 limit on health FSA salary reductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00834.mcq-explain-choices": 1,
+    "MCQ-TCP-00834.mcq-concept": 1,
+    "MCQ-TCP-00834.mcq-steps": 1
+  }
+}

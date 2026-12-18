@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01187",
+  "hash": "da36f3c37610",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01187.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to debit loss from fine and credit estimated liability for fine, $75,000. A loss contingency that is probable and reasonably estimable is accrued through income, even when the final amount has not been set.\n\n**No entry; disclose the citation.** This waits for the agency to fix the fine. Accrual needs a reasonable estimate, not a final amount. Counsel's $75,000 is a reasonable estimate, and the violations happened in Year 1, so the liability existed at year-end. Disclosure alone is for losses that are only reasonably possible, or probable but not estimable.\n\n**Debit retained earnings, credit estimated liability.** This skips the income statement. Charging retained earnings directly is for items such as the correction of an error in prior-year statements. An accrual for a Year 1 violation is a Year 1 loss and belongs in Year 1 income.\n\n**Debit retained earnings, credit retained earnings appropriated.** An appropriation only moves part of retained earnings into a separate equity account. It records no loss and no liability, so it cannot stand in for the accrual. Appropriations are a way to signal general risks, not to account for a probable loss.\n\n**Debit loss from fine, credit estimated liability for fine.** Both conditions are met: a loss is probable, and the amount can be reasonably estimated. Kodiak records:\n\n```journal\nDec 31, Year 1\nDr. Loss from fine[lo] 75,000\n    Cr. Estimated liability for fine[l] 75,000\n```\n\nIf the agency sets a different amount after the statements are issued, Kodiak records the difference then, as a change in estimate.",
+      "followups": [
+        "What if counsel could not estimate the fine at all?",
+        "What if the hearing set the fine before issuance?",
+        "How should Kodiak describe the liability in its notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01187.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two conditions for accruing a loss contingency and the entry that records it. The idea: when a past event has probably cost the company money and the company can put a reasonable number on it, the loss belongs in the period of the event, not the period when the bill arrives.\n\nThe rule (ASC 450) accrues a loss contingency, as a liability and an expense or loss, when both conditions are met:\n\n1. It is **probable** that a liability has been incurred, or an asset impaired, as of the balance sheet date.\n2. The amount can be **reasonably estimated**.\n\nIf either condition fails but a loss is at least reasonably possible, the contingency is disclosed instead.\n\nApplied to Kodiak: the safety violations happened in Year 1, so the obligation arises from a Year 1 event. Counsel considers a fine probable, which meets the first condition. Counsel's $75,000 estimate meets the second; the agency's hearing in Year 2 will fix the amount, but an estimate does not need to be exact. So Kodiak debits a loss and credits an estimated liability for $75,000 at December 31, Year 1. The loss goes through income, not directly to retained earnings, and an appropriation of retained earnings is no substitute for the accrual.\n\nThe chapter states the two conditions in [Loss Contingencies](/far/liabilities/contingencies-and-commitments#loss-contingencies).",
+      "followups": [
+        "How can an asset impairment be a loss contingency?",
+        "What if the fine were only reasonably possible?",
+        "Does a reasonable estimate have to be a single amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01187.mcq-explain-choices": 1,
+    "MCQ-FAR-01187.mcq-concept": 1,
+    "MCQ-FAR-01187.mcq-remember": 1
+  }
+}

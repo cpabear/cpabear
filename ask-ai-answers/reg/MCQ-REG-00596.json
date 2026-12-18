@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00596",
+  "hash": "11b33376431e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00596.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $54,050: the $52,000 of wages, the $1,800 of cash tips, and the $250 of staking rewards. The $3,000 birthday gift is excluded.\n\n**$52,000.** This is the draft's figure: only the income an information return reports. Income is taxable whether or not anyone reports it, so a missing form is never a reason to leave income off.\n\n**$53,800.** This adds the cash tips ($52,000 + $1,800) but leaves out the staking rewards, as if a digital asset produced income only when it is sold. Staking rewards are ordinary income at their fair market value when received, even though no Form 1099-DA reports them.\n\n**$54,050.** This is the answer: $52,000 + $1,800 + $250 = $54,050. The tips are compensation whether or not Nico reported them to his employer, and the staking rewards are income when received.\n\n**$57,050.** This also counts the gift from his grandmother: $54,050 + $3,000. Gifts are excluded from gross income under §102, so the gift does not appear on the return at all.\n\nThe gift is in the stem to test the line between unreported income, which still counts, and an excluded item, which never does.",
+      "followups": [
+        "Are hobby sales taxable without a Form 1099?",
+        "How are staking rewards valued when received?",
+        "Does Nico's grandmother have to file anything for the gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00596.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the third kind of mismatch the chapter names: income with no information return. Form 1040 is built mostly from information returns, so a draft tends to hold exactly what the forms report and nothing else. The rule is that income is taxable whether or not anyone reports it. The chapter's common examples are cash tips, payments below a reporting threshold, digital assets received for services or as staking rewards, and hobby sales.\n\nThe review also runs the other way: an excluded item stays off the return, even when it shows up in the client's records.\n\n| Item | Form? | Gross income |\n|---|---|---:|\n| Wages | Form W-2 | $52,000 |\n| Cash tips not reported to the employer | None | 1,800 |\n| Staking rewards | None | 250 |\n| Birthday gift | None | Excluded |\n| Total | | $54,050 |\n\nThe tips are pay for services, whether or not Nico told his employer about them. Staking rewards are ordinary income at their fair market value when received; they do not wait for a sale. The gift is excluded from gross income, so it is not reported at all.\n\nThat makes gross income $52,000 + $1,800 + $250 = $54,050. See [Information Returns That Do Not Match](/reg/taxation-of-individuals/how-to-review-form-1040#information-returns-that-do-not-match).",
+      "followups": [
+        "Are payments below a reporting threshold still taxable?",
+        "What if a Form 1099 shows the wrong amount?",
+        "Is an inheritance treated like the gift here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00596.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with what the forms report.** The Form W-2 shows $52,000 of wages. That is all the draft has.\n2. **Add income that has no form.** Income is taxable whether or not anyone reports it. The cash tips are compensation: + $1,800. The staking rewards are ordinary income at fair market value when received: + $250.\n3. **Screen out exclusions.** The $3,000 birthday gift is excluded from gross income, so it adds nothing and stays off the return.\n4. **Add it up.** $52,000 + $1,800 + $250 = $54,050.\n5. **Compare with the draft.** The draft's $52,000 understates gross income by $1,800 + $250 = $2,050.\n\nOn the exam, a review question that lists a client's records beside the forms usually tests both directions at once: income with no form still goes in, and an excluded item stays out even though it is real money.",
+      "followups": [
+        "What if Nico had reported the tips to his employer?",
+        "Would a Form 1099-DA for the rewards change anything?",
+        "Why does the draft miss these items so often?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00596.mcq-explain-choices": 1,
+    "MCQ-REG-00596.mcq-concept": 1,
+    "MCQ-REG-00596.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01503",
+  "hash": "61ce0fbb87a8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01503.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $216,000. A bundle discount is spread over all the performance obligations in proportion to their standalone selling prices, unless observable evidence ties it to particular ones, and each product's revenue follows its delivery.\n\n**$180,000.** This divides the $270,000 equally, $90,000 per product, and recognizes two of the three shares. The allocation is by relative standalone selling price, not by the number of products, and X's $150,000 standalone selling price is far above Z's $60,000.\n\n**$210,000.** This takes the whole $30,000 discount out of X and Y ($240,000 - $30,000), leaving Z at its full $60,000. A discount can be pinned to particular products only when observable evidence shows it belongs to them, such as Panda regularly selling those products as a discounted bundle. Panda does not, so all three products share the discount.\n\n**$216,000.** The contract price is $270,000 ÷ $300,000 = 90% of the total standalone selling prices. X is allocated $150,000 × 90% = $135,000 and Y $90,000 × 90% = $81,000. Both are delivered in Year 1, so Year 1 revenue is $216,000. Z's $54,000 waits for its delivery in February, Year 2.\n\n**$240,000.** This recognizes X and Y at their full standalone selling prices, as if the discount did not exist or belonged entirely to Z. The discount reduces every product's allocation.\n\n| Product | SSP | Allocated (90%) | Delivered |\n|---|---:|---:|---|\n| X | $150,000 | $135,000 | Year 1 |\n| Y | 90,000 | 81,000 | Year 1 |\n| Z | 60,000 | 54,000 | Year 2 |\n| Total | $300,000 | $270,000 | |\n\nGrizzly's payment in March, Year 2, does not affect the allocation or the timing.",
+      "followups": [
+        "What if Panda regularly sold X and Y together for $210,000?",
+        "How should Panda allocate a later change in the price?",
+        "What is a standalone selling price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01503.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a bundle discount is allocated among performance obligations.\n\nThe idea: when a customer buys several products together for less than their separate prices, the discount is a feature of the whole deal, so each product should bear a fair share of it. Otherwise a seller could move revenue into an earlier period by loading the discount onto the products it delivers later.\n\nThe rule: the transaction price is allocated to the performance obligations in proportion to their standalone selling prices, the prices at which the entity sells each one separately. Absent evidence otherwise, the discount is spread across all of them. It may be allocated to only some of the obligations when observable evidence shows it belongs to them, for example because the entity regularly sells those items as a discounted bundle on their own. Revenue for each obligation is then recognized when that obligation is satisfied.\n\nApplied to Panda: the standalone selling prices total $300,000, so the $270,000 price carries a $30,000 discount, 10%. Panda does not regularly sell any combination at a discount, so nothing ties the discount to particular products, and each product is allocated 90% of its standalone selling price: X $135,000, Y $81,000, and Z $54,000. X and Y are delivered in Year 1, so Year 1 revenue is $216,000, and Z's $54,000 is recognized when it is delivered in Year 2.\n\nThe chapter works a similar bundle in [Allocating a Bundle Discount](/bar/technical-accounting-assets-and-revenue/revenue-recognition#allocating-a-bundle-discount).",
+      "followups": [
+        "What if Panda regularly discounted Y and Z together?",
+        "How are later changes in standalone selling prices handled?",
+        "Would a bonus tied only to product X be allocated differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01503.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the standalone selling prices.** $150,000 + $90,000 + $60,000 = $300,000.\n2. **Find the discount.** $300,000 - $270,000 = $30,000, or 10% of the total.\n3. **Check for evidence that the discount belongs to some products.** Panda does not sell any combination at a discount, so the discount goes to all three.\n4. **Allocate the price.** Each product gets 90% of its standalone selling price: X $150,000 × 90% = $135,000, Y $90,000 × 90% = $81,000, Z $60,000 × 90% = $54,000.\n5. **Recognize what was delivered in Year 1.** X and Y: $135,000 + $81,000 = $216,000.\n\nYear 1 revenue is $216,000. On the exam, compute the ratio of the price to the total standalone selling prices once, then apply it to each delivered product.",
+      "followups": [
+        "What happens to Z's $54,000 in Year 2?",
+        "What if the discount belonged only to X and Y?",
+        "What if Panda delivered only product X in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01503.mcq-explain-choices": 1,
+    "MCQ-BAR-01503.mcq-concept": 1,
+    "MCQ-BAR-01503.mcq-steps": 1
+  }
+}

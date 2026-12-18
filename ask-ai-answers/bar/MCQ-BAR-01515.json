@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01515",
+  "hash": "348bdc8f6761",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01515.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $207,000. On exercise, the shares are recorded at the cash received plus the grant-date value already credited to APIC (stock options) for the options exercised. Common stock takes par, and the rest goes to APIC.\n\n**$153,000.** This credits APIC for the cash less par, $162,000 - $9,000, and forgets the option account. The $54,000 credited to APIC (stock options) for these 9,000 options over the vesting period is part of what the shares were issued for, so it moves to common stock and APIC on exercise.\n\n**$207,000.** This is the answer: $162,000 of cash (9,000 × $18) plus $54,000 from APIC (stock options) (9,000 × $6), less $9,000 of par (9,000 × $1).\n\n**$225,000.** This closes the whole $72,000 option balance: $162,000 + $72,000 - $9,000. Only the part belonging to the exercised options moves. The $18,000 for the 3,000 options still outstanding stays in APIC (stock options) until they are exercised or expire.\n\n**$261,000.** This records the shares at the $30 market price: 9,000 × $30 - $9,000. An equity award is measured once, at the grant date, so the shares are recorded at the cash paid plus the option value already recognized, not at market.\n\nThe entry:\n\n```journal\nDr. Cash[a] 162,000\nDr. Additional Paid-In Capital (Stock Options)[e] 54,000\nCr. Common Stock[e] 9,000\nCr. Additional Paid-In Capital[e] 207,000\n```",
+      "followups": [
+        "What entry closes the 3,000 options if they expire?",
+        "How does the exercise affect total stockholders' equity?",
+        "Does the exercise reverse any compensation expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01515.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the journal entries for an equity-classified stock option, from grant through exercise.\n\nThe idea: the company pays employees with options, and as they earn them, it builds up a credit in a paid-in capital account for the options. When an employee exercises, the company issues shares for two things it has received: the exercise price in cash, and the employee's service, already recorded in that option account.\n\nThe rules:\n\n- During the vesting period, each year's cost is debited to compensation expense and credited to APIC (stock options), at grant-date fair value.\n- On exercise, debit cash for the exercise price and debit APIC (stock options) for the options exercised. Credit common stock for par and APIC for the rest.\n- The share price on the exercise date does not enter the entry, and if options expire, their balance moves to ordinary APIC with no reversal.\n\nFor Panda, the vesting entries built APIC (stock options) to 12,000 × $6 = $72,000, or $6 an option. On exercise of 9,000 options, Panda receives 9,000 × $18 = $162,000 and closes 9,000 × $6 = $54,000 of the option account. The total, $216,000, is split between common stock at par, 9,000 × $1 = $9,000, and APIC of $207,000. The remaining $18,000 stays for the 3,000 options still outstanding.\n\nSee [Example: Bear Co. Stock Options](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-stock-options) for the full set of entries.",
+      "followups": [
+        "What entry would Panda make if the 3,000 options expired?",
+        "Why doesn't the $30 share price affect the entry?",
+        "How is the vesting of RSUs recorded instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01515.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the value per option.** Grant-date fair value: $6. Total in APIC (stock options) after vesting: 12,000 × $6 = $72,000.\n2. **Compute the cash received.** 9,000 × $18 = $162,000.\n3. **Close the option account for the exercised options only.** 9,000 × $6 = $54,000.\n4. **Total amount for the shares.** $162,000 + $54,000 = $216,000.\n5. **Credit common stock for par.** 9,000 × $1 = $9,000.\n6. **Credit APIC for the rest.** $216,000 - $9,000 = $207,000.\n\nThe credit to APIC is $207,000. On exercise questions, build the whole entry and make the debits equal the credits; the market price on the exercise date never appears in it.",
+      "followups": [
+        "What is left in APIC (stock options) after the exercise?",
+        "What if the par value were $2 instead?",
+        "How would expiration of the other 3,000 options be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01515.mcq-explain-choices": 1,
+    "MCQ-BAR-01515.mcq-concept": 1,
+    "MCQ-BAR-01515.mcq-steps": 1
+  }
+}

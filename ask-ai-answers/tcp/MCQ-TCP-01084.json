@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01084",
+  "hash": "27a4be1685a2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01084.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $0. An S corporation's asset sale is taxed once, but the gain passes through with its character, so depreciation recapture comes through as ordinary income. A sale of the stock is generally all capital gain.\n\n**$0; $0.** This assumes an S corporation's gains reach its shareholder as capital gain, like gain on the stock. Pass-through items keep the character they have at the corporate level, and the equipment's gain is §1245 recapture.\n\n**$300,000; $0.** This is the answer. The equipment sells for $450,000 against a $150,000 basis, a $300,000 gain. Depreciation of $600,000 - $150,000 = $450,000 exceeds the gain, so all $300,000 is ordinary recapture, and it passes through to Riley. The land's $500,000 gain is capital gain. Riley's basis rises to $1,200,000, so the liquidation adds nothing. A sale of the stock instead gives $800,000 of capital gain and no ordinary income.\n\n**$300,000; $300,000.** The asset-sale half is right, but this carries the recapture into the stock sale. Riley sells stock, a capital asset, and the depreciation taken inside the corporation does not make any of his gain ordinary.\n\n**$800,000; $0.** This treats all of the asset-sale gain as ordinary. Recapture is limited to the equipment's gain, up to the depreciation taken; the land is an investment asset and produces capital gain.\n\nThe total gain is $800,000 either way. What changes is character: the asset sale turns $300,000 of it into ordinary income.",
+      "followups": [
+        "How would the answer change for a C corporation?",
+        "Why would a buyer prefer to buy the assets?",
+        "What if Spirit Bear had converted from C status recently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01084.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why the choice between selling stock and selling assets matters less for an S corporation than for a C corporation, but still matters. A buyer prefers assets for the fresh cost basis. For a C corporation, an asset sale adds a second level of tax. For an S corporation, there is one level of tax either way, so the difference is mainly in character.\n\nThe rules: an S corporation's gain on an asset sale passes through to its shareholders and raises their stock basis, so distributing the proceeds in liquidation produces little or no further gain, apart from any built-in gains tax. The gain keeps its character, so depreciation recapture is ordinary income. A sale of the stock instead produces capital gain equal to the price less stock basis.\n\nApplied here: an asset sale gives Spirit Bear $300,000 of gain on the equipment, all §1245 recapture because $450,000 of depreciation was taken, and $500,000 of capital gain on the investment land. Both pass through to Riley and raise his basis from $400,000 to $1,200,000, so the $1,200,000 liquidation adds nothing. A sale of the stock gives $1,200,000 - $400,000 = $800,000 of capital gain. The total is the same, but the asset sale makes $300,000 of it ordinary. Spirit Bear has always been an S corporation, so no built-in gains tax applies.\n\nSee [Selling the Business: Stock or Assets](/tcp/entity-tax-planning/formation-and-liquidation#selling-the-business-stock-or-assets).",
+      "followups": [
+        "How much more would a C corporation's asset sale cost?",
+        "Would a partnership's asset sale be taxed differently?",
+        "Why do buyers often pay less for stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01084.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Asset sale, equipment.** $450,000 - $150,000 = $300,000 of gain. Depreciation taken: $600,000 - $150,000 = $450,000. The gain is less, so all $300,000 is §1245 recapture, ordinary income.\n2. **Asset sale, land.** $750,000 - $250,000 = $500,000 of capital gain on investment land.\n3. **Pass-through and basis.** Riley reports both gains, and his basis becomes $400,000 + $300,000 + $500,000 = $1,200,000.\n4. **Liquidation.** $1,200,000 received - $1,200,000 basis = $0 of further gain.\n5. **Stock sale.** $1,200,000 - $400,000 = $800,000, all capital gain, so $0 of ordinary income.\n\nThe answer is $300,000; $0. On the exam, for an S corporation compare the character of the gain, not the levels of tax.",
+      "followups": [
+        "What would Riley's tax be at 37% and 23.8%?",
+        "What if the equipment sold for more than its cost?",
+        "How would a built-in gains tax change the comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01084.mcq-explain-choices": 1,
+    "MCQ-TCP-01084.mcq-concept": 1,
+    "MCQ-TCP-01084.mcq-steps": 1
+  }
+}

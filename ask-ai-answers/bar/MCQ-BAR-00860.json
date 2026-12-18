@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00860",
+  "hash": "99685bf316c1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00860.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $950,000: the $800,000 pension contribution paid or due for Year 2 plus the $150,000 of the judgment that was due and payable at year-end.\n\n**$850,000.** This counts only the $700,000 of pension contributions paid in cash: $700,000 + $150,000. The other $100,000 was due to the plan on December 31, so it had matured. It is a Year 2 expenditure and a fund liability, even though it was paid January 10.\n\n**$950,000.** This is the answer: $800,000 + $150,000. Under modified accrual, long-term obligations become expenditures only as they mature, and both amounts were paid or due by year-end.\n\n**$1,075,000.** This adds the $125,000 of bond interest accrued through December 31: $950,000 + $125,000. Interest on general long-term debt is an expenditure when due, February 1, Year 3. The only way to recognize it early needs resources already provided to the debt service fund for debt service due no more than a month after year-end, and the county set aside nothing.\n\n**$1,250,000.** This uses the $1,100,000 of pension expense: $1,100,000 + $150,000. That is the accrual-basis amount the government-wide statements report. A governmental fund's pension expenditure is what was paid or due to the plan for the period.\n\nThe $350,000 of the judgment due in Year 4 is a long-term liability reported only government-wide.",
+      "followups": [
+        "How do the government-wide statements report the judgment?",
+        "What if resources for the interest had been transferred in December?",
+        "Where does the unpaid $150,000 appear in the fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00860.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how modified accrual recognizes expenditures for long-term obligations.\n\nOrdinary costs are expenditures when the fund liability is incurred. Long-term obligations are different: a governmental fund reports them only as they come due for payment from current resources, because only then do they draw on this year's spendable resources. Everything not yet due stays in the government-wide statements.\n\n| Item | Governmental fund expenditure | Government-wide |\n|---|---|---|\n| Pensions | Amount paid or due to the plan: $800,000 | Pension expense: $1,100,000 |\n| Claims and judgments | Matured amount: $150,000 | Expense and liability for the full $500,000 |\n| Interest on general long-term debt | When due: $0 for Year 2 | Accrued interest: $125,000 |\n\nTwo details decide this question. First, \"due\" means due, not paid: the $100,000 pension contribution due December 31 is a Year 2 expenditure and a fund liability even though the cash went out January 10, and so is the $150,000 of the judgment that was due December 15 and still unpaid. Second, interest has only a narrow exception: a government may recognize debt service due no more than a month after year-end if resources for it were already provided to the debt service fund. Interest due February 1 with nothing set aside fails both conditions.\n\nTotal Year 2 expenditures: $800,000 + $150,000 = $950,000. See [Expenditure Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#expenditure-recognition).",
+      "followups": [
+        "What are matured compensated absences?",
+        "Why is the pension expenditure lower than pension expense?",
+        "When does the rest of the judgment become an expenditure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00860.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pension.** The fund reports the contribution paid or due for the period: $700,000 paid + $100,000 due December 31 = $800,000. The $1,100,000 of pension expense is a government-wide amount.\n2. **Judgment.** Only the matured part counts: the $150,000 due December 15. The $500,000 - $150,000 = $350,000 due in Year 4 is reported only government-wide.\n3. **Bond interest.** Due February 1, Year 3, and no resources set aside, so $0 for Year 2. Even with resources set aside, February 1 is more than a month after year-end.\n4. **Add.** $800,000 + $150,000 + $0 = $950,000.\n\nThe answer is $950,000.\n\nOn the exam, ask one question of each long-term item: was this amount due by year-end? Paid or unpaid, if it was due, it is an expenditure.",
+      "followups": [
+        "What fund liabilities does the county report at year-end?",
+        "What if the whole judgment were due in Year 4?",
+        "How is the $125,000 handled in the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00860.mcq-explain-choices": 1,
+    "MCQ-BAR-00860.mcq-concept": 1,
+    "MCQ-BAR-00860.mcq-steps": 1
+  }
+}

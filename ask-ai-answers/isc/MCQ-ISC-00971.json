@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00971",
+  "hash": "c3e5cc30e485",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00971.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a deviation. A deviation is a well-designed control that is not performed, or not performed as designed, and the treasurer's review would address the risk if she did it.\n\n**A control gap.** A control gap is a problem of design: no control addresses the risk, the documented one was never put in place, or it would fail even if performed perfectly. None of those fits. The review exists, it is in place, and comparing each reconciling item with its support would catch errors. Three missed months are a failure of operation, not design.\n\n**A documentation update.** This fits a process that changed for an acceptable reason with the risk still covered. Being busy with a refinancing is not a change to the process, and in the three months without a review nothing covered the risk.\n\n**An inefficiency.** An inefficiency is a step that adds cost or delay but no control. The review is the control over the reconciliation. Preparing the reconciliation does not make reviewing it redundant, because the preparer cannot independently check her own work.\n\n**A deviation.** The review is well designed and was skipped in three of six months. The response is to enforce it and find out why and how often it was skipped. Here the cause, one busy reviewer, suggests naming a backup reviewer for months when the treasurer cannot do it.",
+      "followups": [
+        "What if the review never compared reconciling items with support?",
+        "When can one difference be both a deviation and a gap?",
+        "Could a compensating control lower this deviation's severity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00971.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to classify a difference between the documented and the observed process. Not every difference is a problem, and problems differ in kind, so the team sorts each one with two questions. Does the difference affect a control, a step that prevents or detects an error or fraud? If it does, would the control as documented address the risk if people performed it?\n\nThe answers lead to four classifications:\n\n| Classification | Test |\n|---|---|\n| Documentation update | The process changed for an acceptable reason, and the risk is still covered |\n| Inefficiency | The step adds cost or delay but no control |\n| Control gap | No control addresses the risk by design |\n| Deviation | A well-designed control is not performed, or not as designed |\n\nA control gap is a deficiency in design; a deviation is a failure in operation.\n\nAt Panda, the treasurer's review is a control: it is how errors in the bank reconciliation get caught. As documented, it compares each reconciling item with its support, which would address the risk. So the design is sound, and the problem is that the review was not performed in three of six months. That makes it a deviation, and the response is to enforce the review and find out why and how often it was skipped.\n\nSee [Deciding What Each Difference Means](/isc/data-management/reconciling-and-improving-processes#deciding-what-each-difference-means).",
+      "followups": [
+        "What is the response to a control gap?",
+        "How do I tell an inefficiency from a control?",
+        "Why does the cause of a deviation matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00971.mcq-explain-choices": 1,
+    "MCQ-ISC-00971.mcq-concept": 1
+  }
+}

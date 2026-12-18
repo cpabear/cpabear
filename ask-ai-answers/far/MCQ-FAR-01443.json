@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01443",
+  "hash": "d5c067e98ef0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01443.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an increase in times interest earned. Each ratio has a direction that generally signals strength, and for times interest earned that direction is up.\n\n**An increase in days sales outstanding.** DSO is the average number of days it takes to collect a credit sale. More days means customers are paying more slowly and cash is tied up longer, so a lower DSO is better.\n\n**A decrease in inventory turnover.** Inventory turnover is cost of goods sold ÷ average inventory. A lower turnover means goods sit longer before they sell, which ties up cash and raises the risk of obsolete inventory. Higher turnover is generally better.\n\n**An increase in the equity multiplier.** The equity multiplier is average assets ÷ average equity, so a higher multiplier means more of the assets are financed with debt. It can raise ROE, but it adds financial risk, which is why the chapter's summary table lists lower as the better direction.\n\n**An increase in times interest earned.** TIE is EBIT ÷ interest expense. A higher ratio means operating profit covers interest more times over, leaving more cushion if earnings fall. Lenders read a rising TIE as a stronger ability to pay.\n\nOne caution: \"better\" is a general direction, not a rule without limits. The summary table marks a higher DPO as better only within reason, and the chapter notes that an excessively high current ratio may signal assets that are not being used efficiently.",
+      "followups": [
+        "Is a higher DPO always better?",
+        "Why can a very high current ratio be a concern?",
+        "What direction is good for the P/E ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01443.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the \"good direction\" of the main ratios, which the chapter's summary table lists. Each ratio measures something a company wants more of, such as profit, coverage, or speed, or less of, such as time and leverage, and that decides whether a rise is good news.\n\nA useful way to sort them:\n\n- **Coverage, liquidity, profitability, and turnover ratios: higher is better.** Times interest earned, the current and quick ratios, margins, ROA, ROE, and the turnover ratios.\n- **Days of time tied up: lower is better.** Days sales outstanding, days in inventory, and the cash conversion cycle. DPO is the exception: higher is better, within reason.\n- **Leverage ratios: lower is safer.** Debt-to-assets, debt-to-equity, and the equity multiplier.\n\nApplied to the choices: a rising TIE means EBIT covers interest with more room to spare, an improvement. A rising DSO means slower collection, a falling inventory turnover means slower sales, and a rising equity multiplier means more leverage, all generally signs of weakness.\n\nThe full list is in the chapter's [Summary Reference Table](/far/specialized-reporting/financial-ratio-analysis#summary-reference-table), and [Times Interest Earned (TIE) Ratio](/far/specialized-reporting/financial-ratio-analysis#times-interest-earned-tie-ratio) explains the coverage ratio.",
+      "followups": [
+        "Why does the operating cash flow ratio use ending balances?",
+        "Can higher leverage ever raise ROE?",
+        "What is a good direction for the dividend payout ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01443.mcq-explain-choices": 1,
+    "MCQ-FAR-01443.mcq-concept": 1,
+    "MCQ-FAR-01443.mcq-remember": 1
+  }
+}

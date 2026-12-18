@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00659",
+  "hash": "06466c7196fb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00659.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is not supported, because $140,000 exceeds tolerable misstatement. The sample's misstatement rate is $14,000 ÷ $400,000 = 3.5%, the projection is 3.5% × $4,000,000 = $140,000, and that is above the $120,000 tolerable misstatement set for payables.\n\n**Supported, because the $14,000 found is below tolerable misstatement.** This compares only the misstatement found with tolerable misstatement. The sample covered $400,000 of $4,000,000, so its $14,000 must first be projected to the whole population.\n\n**Supported, because $140,000 is below overall materiality.** The projection is right, but the yardstick is wrong. Overall materiality, $250,000, applies to the financial statements as a whole. A test of one account is evaluated against the tolerable misstatement set for it, which is lower to leave room for misstatements in other accounts and misstatements nobody found.\n\n**Not supported, because $140,000 exceeds tolerable misstatement.** This is the answer. The projection exceeds $120,000, so the sample does not support the recorded amount. The auditor would ask Grizzly to investigate and correct the population, perform more testing, or propose an adjustment.\n\n**Supported, because $140,000 is below performance materiality.** Again the right projection against the wrong yardstick. Tolerable misstatement is set at or below performance materiality, and here it is $120,000. Comparing the projection with the higher $180,000 overstates how much misstatement the account can absorb.",
+      "followups": [
+        "Why is tolerable misstatement set below performance materiality?",
+        "What if the projection had been $115,000?",
+        "Does the $140,000 go on the summary of misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00659.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which yardstick the auditor uses to evaluate a sample. The audit sets three amounts in a descending chain, each with its own job:\n\n| Amount | Grizzly's figure | Used for |\n|---|---:|---|\n| Overall materiality | $250,000 | The financial statements as a whole |\n| Performance materiality | $180,000 | A lower amount used across the audit |\n| Tolerable misstatement for payables | $120,000 | Evaluating this test of this account |\n\nTolerable misstatement is set at or below performance materiality so that misstatements found in different accounts, plus misstatements nobody found, do not add up to a material amount. A sample from one account is therefore judged against that account's tolerable misstatement, not the higher amounts above it.\n\nThe evaluation has two steps. First, project: $14,000 ÷ $400,000 = 3.5%, and 3.5% × $4,000,000 = $140,000. Second, compare the projection, not the misstatement found, with tolerable misstatement. A projection above tolerable misstatement does not support the recorded amount.\n\nGrizzly's $140,000 is below both overall materiality and performance materiality, which is what makes those choices tempting, but it is above the $120,000 set for payables. So the sample does not support the recorded amount. See [Tolerable Misstatement and Sample Size](/aud/audit-sampling/sampling-for-substantive-tests#tolerable-misstatement-and-sample-size).",
+      "followups": [
+        "What should Grizzly's auditor do next?",
+        "Can tolerable misstatement equal performance materiality?",
+        "Would a PPS sample be judged against the same amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00659.mcq-explain-choices": 1,
+    "MCQ-AUD-00659.mcq-concept": 1,
+    "MCQ-AUD-00659.mcq-remember": 1
+  }
+}

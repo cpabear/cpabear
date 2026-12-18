@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00236",
+  "hash": "afbfb1c5ec06",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00236.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $113,800. Avoidable interest applies the specific construction loan's rate to the expenditures it covers and the weighted-average rate on other debt to the excess, both on weighted-average accumulated expenditures (WAAE).\n\nTwo figures sit behind every choice:\n\n- WAAE: $600,000 × 12/12 + $900,000 × 8/12 + $480,000 × 4/12 = $600,000 + $600,000 + $160,000 = $1,360,000.\n- Weighted-average rate on other debt: ($2,000,000 × 7% + $1,000,000 × 10%) / $3,000,000 = ($140,000 + $100,000) / $3,000,000 = 8%.\n\n**$113,800.** This is the answer. The specific loan covers the first $500,000 of WAAE at 9%: $45,000. The excess, $1,360,000 - $500,000 = $860,000, bears 8%: $68,800. Avoidable interest is $45,000 + $68,800 = $113,800. Actual interest is $45,000 + $140,000 + $100,000 = $285,000, so the cap does not bind, and all $113,800 is capitalized.\n\n**$118,100.** This applies a simple average of 7% and 10%, 8.5%, to the excess: $45,000 + $860,000 × 8.5% = $118,100. The rate on other debt is weighted by each borrowing's principal, and the larger $2,000,000 note at 7% pulls it down to 8%.\n\n**$122,400.** This applies the 9% construction loan rate to all of WAAE: $1,360,000 × 9%. The specific rate covers only the $500,000 actually borrowed for the plant. Expenditures beyond that are treated as financed by other debt, at its rate.\n\n**$163,400.** This uses total expenditures of $1,980,000 instead of WAAE: $45,000 + ($1,980,000 - $500,000) × 8% = $163,400. The May and September expenditures were outstanding for only 8 and 4 months of the year, so they are weighted for that part of the year.",
+      "followups": [
+        "What if avoidable interest exceeded actual interest?",
+        "How much interest expense does Grizzly report for Year 2?",
+        "How would a July 1 completion date change WAAE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00236.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **capitalized interest** on a constructed asset. When Grizzly builds its own plant, the interest it incurs while building is part of the plant's cost, like the materials and labor. But only **avoidable interest** is capitalized: the interest Grizzly would not have incurred if it had not built the plant.\n\nThe chapter's three steps:\n\n1. **Compute WAAE.** Weight each expenditure by the fraction of the year it was outstanding: $600,000 × 12/12 + $900,000 × 8/12 + $480,000 × 4/12 = $1,360,000.\n2. **Apply the rates.** The rate on specific construction borrowing applies first, up to the amount borrowed: $500,000 × 9% = $45,000. The excess, $860,000, bears the weighted-average rate on other debt, ($140,000 + $100,000) / $3,000,000 = 8%: $68,800.\n3. **Apply the cap.** Capitalized interest can never exceed the interest actually incurred, $285,000 here.\n\nAvoidable interest is $45,000 + $68,800 = $113,800, below the cap, so all of it is capitalized and the rest of the year's interest is expensed:\n\n```journal\nDec 31, Year 2\nDr. Plant under construction[a] 113,800\nDr. Interest expense[x] 171,200\nCr. Interest payable[l] 285,000\n```\n\nWAAE is the heart of it: a payment made on September 1 has tied up money for only four months, so it has caused only four months of interest. See [Constructed Assets and Capitalized Interest](/far/assets/property-plant-and-equipment#constructed-assets-and-capitalized-interest).",
+      "followups": [
+        "Why is the specific loan's rate applied first?",
+        "What if the specific loan exceeded WAAE?",
+        "When does interest capitalization stop?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00236.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute WAAE.** January 1: $600,000 × 12/12 = $600,000. May 1: $900,000 × 8/12 = $600,000. September 1: $480,000 × 4/12 = $160,000. Total: $1,360,000.\n2. **Interest on the specific loan.** $500,000 × 9% = $45,000.\n3. **Find the excess.** $1,360,000 - $500,000 = $860,000.\n4. **Weighted-average rate on other debt.** $2,000,000 × 7% = $140,000, and $1,000,000 × 10% = $100,000. ($140,000 + $100,000) / $3,000,000 = 8%.\n5. **Interest on the excess.** $860,000 × 8% = $68,800.\n6. **Avoidable interest.** $45,000 + $68,800 = $113,800.\n7. **Apply the cap.** Actual interest is $45,000 + $140,000 + $100,000 = $285,000. Avoidable interest is lower, so capitalize $113,800.\n\nThe answer is $113,800.\n\nCount each expenditure's months from its date to the end of construction or the year, whichever comes first: May 1 to December 31 is 8 months.",
+      "followups": [
+        "What journal entry records Grizzly's Year 2 interest?",
+        "What if construction had ended on September 30?",
+        "What if Grizzly had no specific construction loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00236.mcq-explain-choices": 1,
+    "MCQ-FAR-00236.mcq-concept": 1,
+    "MCQ-FAR-00236.mcq-steps": 1
+  }
+}

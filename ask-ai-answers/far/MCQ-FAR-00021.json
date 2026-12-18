@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00021",
+  "hash": "cc7f9f85f9b7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00021.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A present right of an entity to an economic benefit.\" That is the definition in Chapter 4 of SFAC No. 8, which replaced SFAC No. 6 in December 2021.\n\n**Probable future economic benefits obtained or controlled as a result of past events.** This is the older SFAC No. 6 wording, which still appears in some study materials. Chapter 4 replaced it, and the current definition drops the word \"probable.\"\n\n**A present right of an entity to an economic benefit.** This is the answer. The definition looks at a right that exists now. How likely the benefit is affects whether the asset is recognized and at what amount, which are questions for the recognition and measurement chapters, not for the definition.\n\n**The residual interest in an entity's assets after deducting its liabilities.** This defines equity (net assets), the element that remains after liabilities are subtracted from assets.\n\n**A resource to which the entity holds legal title.** Legal title is neither required nor enough. A lessee has an asset in its right to use leased property without owning it, and title to something with no economic benefit is not an asset.",
+      "followups": [
+        "Why does a lessee have an asset without legal title?",
+        "Where does probability matter if not in the definition?",
+        "What is the current definition of a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00021.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the current definition of an asset, from Chapter 4 of SFAC No. 8 (December 2021). The three balance sheet elements now read:\n\n| Element | Definition |\n|---|---|\n| Assets | A present right of an entity to an economic benefit |\n| Liabilities | A present obligation of an entity to transfer an economic benefit |\n| Equity (net assets) | The residual interest in the assets of an entity after deducting its liabilities |\n\nThree parts of the asset definition do the work:\n\n- **Present:** the right exists at the balance sheet date. Hoping that a new advertising campaign will bring in sales is not a present right to an economic benefit.\n- **Right:** what matters is the entity's right to the benefit, not ownership. A lessee's right to use leased property is an asset even though the lessor holds title.\n- **Economic benefit:** the right has to give the entity access to something of economic benefit. Title to something with no benefit is not an asset.\n\nWhat the definition no longer says is \"probable.\" SFAC No. 6 described assets as probable future economic benefits obtained or controlled as a result of past events, and that wording still circulates. Under Chapter 4, how likely the benefit is affects recognition and measurement, not whether the item is an asset. That is why the answer is \"a present right of an entity to an economic benefit.\" See [Balance Sheet Elements](/far/introduction-and-conceptual-framework/conceptual-framework#balance-sheet-elements).",
+      "followups": [
+        "Can a planned advertising campaign ever be an asset?",
+        "How does equity relate to assets and liabilities?",
+        "When was SFAC No. 6 replaced?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00021.mcq-explain-choices": 1,
+    "MCQ-FAR-00021.mcq-concept": 1,
+    "MCQ-FAR-00021.mcq-remember": 1
+  }
+}

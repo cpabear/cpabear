@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01243",
+  "hash": "f9adfa87fc98",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01243.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. A property dividend is recorded in two steps on the declaration date: the asset is remeasured to fair value, with the gain or loss in income, and the dividend is recorded at that fair value. The loss and the dividend together reduce retained earnings by the land's old carrying amount.\n\n**$60,000.** This counts the $60,000 loss ($250,000 - $190,000) but waits for the January 20, Year 3, distribution to record the dividend. A dividend becomes a liability, and reduces retained earnings, when it is declared, so the $190,000 belongs in Year 2.\n\n**$190,000.** This records the dividend at fair value but leaves the loss out of Year 2, as if it waited until the land changed hands. Remeasurement happens on the declaration date, and the loss reduces Year 2 net income, which closes to retained earnings.\n\n**$250,000.** This is the answer: the $60,000 loss plus the $190,000 dividend.\n\n**$310,000.** This recognizes the loss and then records the dividend at the old $250,000 carrying amount, counting the $60,000 decline twice. Once the land is written down, the dividend is recorded at its $190,000 fair value.\n\n```journal\nDec 1, Year 2\nDr. Loss on Remeasurement of Land[lo] 60,000\n    Cr. Land[a] 60,000\n```\n\n```journal\nDec 1, Year 2\nDr. Retained Earnings[e] 190,000\n    Cr. Property Dividends Payable[l] 190,000\n```\n\nThe year-old $230,000 appraisal is not used; fair value is measured on the declaration date.",
+      "followups": [
+        "How is the dividend payable settled on January 20?",
+        "What if the land's fair value exceeded its carrying amount?",
+        "Where does the loss appear in the financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01243.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a company accounts for paying a dividend with something other than cash. Handing over property is treated as if the company sold the asset at fair value and paid out the proceeds, so any change in the asset's value is recognized before the dividend is recorded.\n\nThe rule: on the declaration date, the asset is **remeasured to fair value**, with the gain or loss recognized in income, and the dividend is then recorded at that fair value: debit retained earnings, credit property dividends payable. On the distribution date, the payable is debited and the asset credited.\n\nApplied to Polar: the land's carrying amount is $250,000 and its fair value on December 1, Year 2, is $190,000. Polar writes the land down and reports a $60,000 loss in Year 2 income. It then debits retained earnings and credits property dividends payable for $190,000. Net income closes to retained earnings, so retained earnings falls by $60,000 + $190,000 = $250,000 in Year 2, the land's carrying amount. The loss and the dividend are still reported separately: one in the income statement, the other as a distribution to stockholders.\n\nThe chapter's example is in [Property Dividends](/far/equity/stockholders-equity#property-dividends).",
+      "followups": [
+        "What entry does Polar make on January 20, Year 3?",
+        "How would a gain on remeasurement be reported?",
+        "How does a property dividend differ from a stock dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01243.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remeasure the land on the declaration date.** Loss: $250,000 carrying amount - $190,000 fair value = $60,000, reported in Year 2 income.\n2. **Record the dividend at fair value.** Debit retained earnings and credit property dividends payable for $190,000.\n3. **Add the two effects on retained earnings.** The loss reaches retained earnings through net income: $60,000 + $190,000 = $250,000.\n4. **Check.** The total equals the land's carrying amount before remeasurement, $250,000.\n\nRetained earnings falls by $250,000 in Year 2. On the exam, remeasure first, then record the dividend at fair value, and ignore older appraisals.",
+      "followups": [
+        "What if the land's fair value had been $280,000?",
+        "How is the property dividends payable reported at year-end?",
+        "What entry records the distribution in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01243.mcq-explain-choices": 1,
+    "MCQ-FAR-01243.mcq-concept": 1,
+    "MCQ-FAR-01243.mcq-steps": 1
+  }
+}

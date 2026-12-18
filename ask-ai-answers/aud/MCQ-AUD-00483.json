@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00483",
+  "hash": "a1b045acc495",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00483.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is accuracy and authenticity. Agreeing records from the extract to original source documents tests accuracy, by comparing the key fields, and authenticity, by showing that each record has legitimate, approved support.\n\n**Accuracy and authenticity.** This is the answer. Comparing each record's date, amount, and description with the vendor invoice tests whether the data match the underlying events, which is accuracy. Finding a real invoice and a signed purchase approval behind each record shows the record is genuine, not fabricated, which is authenticity.\n\n**Completeness and accuracy.** Accuracy is right, but completeness is not. The 40 records were selected from the extract, so the test can only examine additions that are already in it. An equipment addition left out of the extract can never be selected.\n\n**Completeness and authenticity.** Authenticity is right, but completeness is not, for the same reason. And the comparison of dates, amounts, and descriptions is the core of the procedure, which makes accuracy one of the two attributes it mainly tests.\n\n**Accuracy and susceptibility to management bias.** Bias concerns how management selected, filtered, or adjusted the data. Agreeing records to invoices does not show whether anything was left out or shaped.\n\nTo test completeness, the auditor would work in the other direction, for example by reconciling the extract to the ledger or tracing purchase invoices for equipment to the extract.",
+      "followups": [
+        "How would the auditor test the extract's completeness?",
+        "What if an addition had no signed approval?",
+        "How is management bias in an extract addressed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00483.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: the **four attributes** of reliable data and the procedure of **agreeing information to original sources**.\n\nEach attribute calls for its own procedure:\n\n| Attribute | Question | A procedure that addresses it |\n|---|---|---|\n| Completeness | Are records missing? | Reconcile to the ledger; trace from source documents to the extract |\n| Accuracy | Do the details match the underlying events? | Compare key fields with original documents |\n| Authenticity | Is the record genuine and unaltered? | Find legitimate support for the record |\n| Susceptibility to management bias | Could management have shaped the data? | Ask who selected or filtered it; review adjustments |\n\nAgreeing information to original sources is the most direct validation procedure. The chapter says comparing the key fields (date, amount, customer or vendor, description) tests **accuracy**, and finding legitimate support tests **authenticity**.\n\nBear Co.'s auditor selects 40 records from the extract and, for each, examines the vendor invoice and the signed purchase approval, comparing the date, amount, and description. That is both halves: the field comparison tests accuracy, and the invoice and approval show each addition is real.\n\nDirection matters too. Because the selection starts from records already in the extract, it says nothing about additions missing from it, so completeness needs a test that starts elsewhere. See [Agreeing Information to Original Sources](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#agreeing-information-to-original-sources).",
+      "followups": [
+        "How should the auditor choose which records to agree?",
+        "Why does the starting point decide the attribute tested?",
+        "What would a signed approval add beyond the invoice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00483.mcq-explain-choices": 1,
+    "MCQ-AUD-00483.mcq-concept": 1,
+    "MCQ-AUD-00483.mcq-remember": 1
+  }
+}

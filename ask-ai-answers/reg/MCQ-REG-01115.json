@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01115",
+  "hash": "7bd02e7178f3",
+  "answers": [
+    {
+      "id": "MCQ-REG-01115.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,650. A head of household's child tax credit begins to phase out at $200,000 of modified AGI, the threshold for every filer other than a joint return, and each $1,000 or fraction of $1,000 over it costs $50.\n\n**$2,900.** This takes the $750 reduction once for each child: $4,400 - (2 × $750) = $2,900. The phase-out reduces the total credit once, not each child's share.\n\n**$3,650.** This is the answer. The credit before the phase-out is 2 × $2,200 = $4,400. Modified AGI exceeds $200,000 by $14,400, which counts as 15 thousands because the $400 fraction rounds up. The reduction is 15 × $50 = $750, leaving $4,400 - $750 = $3,650.\n\n**$3,700.** This counts only 14 thousands, dropping the $400 fraction, for a $700 reduction. The rule reduces the credit for each $1,000 or fraction of $1,000, so any part of a thousand counts as a full one.\n\n**$4,400.** This uses the $400,000 threshold, which belongs only to a joint return. Opal's $214,400 is under $400,000, so this choice shows no reduction at all. A head of household uses the $200,000 threshold.\n\n| Filing status | Phase-out threshold |\n|---|---|\n| Married filing jointly | $400,000 |\n| Every other status, including head of household | $200,000 |",
+      "followups": [
+        "What threshold applies to a qualifying surviving spouse?",
+        "How does the net investment income tax threshold differ by status?",
+        "What if Opal's modified AGI were exactly $214,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01115.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how filing status sets the child tax credit's phase-out threshold.\n\nThe idea: filing status shapes much more than the rate brackets. Many credits and deductions shrink as income rises, and the point where they start to shrink depends on filing status. For the child tax credit, the law draws only one line: a joint return gets a $400,000 threshold, and everyone else, including a head of household and a qualifying surviving spouse, gets $200,000.\n\nThe rule, as the question gives it: the credit is $2,200 per qualifying child, reduced by $50 for each $1,000, or fraction of $1,000, by which modified AGI exceeds the threshold. The reduction applies to the total credit, not to each child separately, and any fraction of $1,000 counts as a full $1,000.\n\nApplied to Opal: as a head of household, her threshold is $200,000. Her modified AGI of $214,400 is $14,400 over, which counts as 15 thousands. The reduction is 15 × $50 = $750. Her credit before the phase-out is 2 × $2,200 = $4,400, so her credit is $4,400 - $750 = $3,650. Had she been able to file jointly, the $400,000 threshold would have left the full $4,400.\n\nSee [How Filing Status Affects the Rest of the Return](/reg/taxation-of-individuals/filing-status#how-filing-status-affects-the-rest-of-the-return) for the other provisions that turn on filing status.",
+      "followups": [
+        "Which filing statuses share the largest standard deduction?",
+        "How does filing separately change the SALT cap?",
+        "What is the capital loss limit for each status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01115.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the threshold for the filing status.** Head of household: $200,000 (only a joint return gets $400,000).\n2. **Compute the excess.** $214,400 - $200,000 = $14,400.\n3. **Count the thousands, rounding up.** $14,400 is 14 full thousands plus a $400 fraction, so 15.\n4. **Compute the reduction.** 15 × $50 = $750.\n5. **Compute the credit before the phase-out.** 2 children × $2,200 = $4,400.\n6. **Subtract the reduction once.** $4,400 - $750 = $3,650.\n\nOpal's child tax credit is $3,650. On the exam, pick the threshold from the filing status before doing any arithmetic, and round any fraction of $1,000 up.",
+      "followups": [
+        "What if Opal had three qualifying children?",
+        "What would Opal's credit be with modified AGI of $230,000?",
+        "Does a separate filer use the $200,000 threshold too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01115.mcq-explain-choices": 1,
+    "MCQ-REG-01115.mcq-concept": 1,
+    "MCQ-REG-01115.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01843",
+  "hash": "3bb2a13adc80",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01843.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. Applying Year 1's 35% gross margin to Year 2 sales of $8,000,000 gives expected cost of goods sold of $5,200,000, and recorded cost of goods sold of $5,600,000 exceeds it by $400,000.\n\n**$350,000.** This applies the drop in gross margin to the wrong year's sales. Recorded gross profit is $8,000,000 - $5,600,000 = $2,400,000, a 30% margin, five points below the expected 35%. Five points of Year 1 sales is 5% × $7,000,000 = $350,000. But the expectation is for Year 2, so the five points apply to Year 2 sales: 5% × $8,000,000 = $400,000.\n\n**$400,000.** This is the answer: $8,000,000 × 65% = $5,200,000 expected, and $5,600,000 - $5,200,000 = $400,000.\n\n**$1,050,000.** This builds the expectation from Year 1 sales: $7,000,000 × 65% = $4,550,000, and $5,600,000 - $4,550,000 = $1,050,000. That compares a current-year amount with an expectation for the prior year. The prior year supplies the relationship (the gross margin), and the current year supplies the activity (sales).\n\n**$2,800,000.** This treats the 35% gross margin as the ratio of cost of goods sold to sales: $8,000,000 × 35% = $2,800,000, and $5,600,000 - $2,800,000 = $2,800,000. Gross margin is what is left of sales after cost of goods sold, so cost of goods sold is 100% - 35% = 65% of sales.\n\nThe $400,000 difference is more than the $150,000 threshold, so the accountant investigates it, usually by asking management why the margin fell, and considers whether the answer fits the other evidence.",
+      "followups": [
+        "What if management cannot explain the lower margin?",
+        "Would the accountant confirm balances to resolve the difference?",
+        "What other expectations could the accountant use for cost of sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01843.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests analytical procedures in a review: building an expectation and comparing the recorded amount with it.\n\nThe idea: a review gives limited assurance, built mainly on inquiry and analytical procedures. An analytical procedure starts with what the accountant expects an amount to be, based on a relationship it trusts, and then asks whether the recorded amount fits. A difference larger than the accountant can accept is something to explain.\n\nThe rule: analytical procedures compare recorded amounts with expectations the accountant develops, for example current-year amounts against the prior year or budget, or gross margin trends against the industry. Unexpected differences are investigated, usually through further inquiry of management.\n\nApplied to Grizzly: the accountant expects Year 2 to keep Year 1's 35% gross margin, so cost of goods sold should be 65% of Year 2 sales: $8,000,000 × 65% = $5,200,000. Recorded cost of goods sold is $5,600,000, which is $400,000 higher and means the gross margin fell to 30%. That exceeds the $150,000 the accountant set for investigation, so the accountant asks management for the reasons and considers whether the explanation fits the other evidence. A review does not reach for confirmations or tests of controls to resolve it; those belong to an audit.\n\nSee [Review Procedures](/aud/attestation-and-review-engagements/accounting-and-review-services#review-procedures).",
+      "followups": [
+        "What topics do review inquiries usually cover?",
+        "Does a review require an understanding of internal control?",
+        "How does materiality shape the review procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01843.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the expected cost of goods sold ratio.** A 35% gross margin means cost of goods sold is 100% - 35% = 65% of sales.\n2. **Build the expectation on current-year activity.** Year 2 sales are $8,000,000, so expected cost of goods sold is $8,000,000 × 65% = $5,200,000.\n3. **Compare with the recorded amount.** $5,600,000 - $5,200,000 = $400,000.\n4. **Check it another way.** Recorded gross margin is ($8,000,000 - $5,600,000) / $8,000,000 = 30%, five points below 35%, and 5% × $8,000,000 = $400,000.\n5. **Decide whether to investigate.** $400,000 exceeds the $150,000 threshold, so the accountant asks management to explain the difference.\n\nThe difference is $400,000. On the exam, take the relationship from the prior year and the activity from the current year, and set aside facts, such as Year 1 sales, that the expectation does not use.",
+      "followups": [
+        "What if Year 2 sales were $9,000,000 instead?",
+        "How would a budget-based expectation work here?",
+        "What would the difference be if recorded cost were $5,300,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01843.mcq-explain-choices": 1,
+    "MCQ-AUD-01843.mcq-concept": 1,
+    "MCQ-AUD-01843.mcq-steps": 1
+  }
+}

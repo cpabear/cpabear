@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00365",
+  "hash": "d89b0a1774ac",
+  "answers": [
+    {
+      "id": "MCQ-REG-00365.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500. The 40% test measures basis after any personal-use portion, so the car counts at $80,000 × 60% = $48,000. The fourth quarter then holds $60,000 of $138,000, about 43%, so the mid-quarter convention applies, and the office equipment, placed in service in May, gets the second-quarter rate: $30,000 × 25% = $7,500.\n\n**$1,500.** This applies the fourth-quarter rate to the office equipment: $30,000 × 5%. Under the mid-quarter convention, each asset uses the rate for its own quarter, and May is in the second.\n\n**$6,000.** This applies the half-year convention: $30,000 × 20%. That follows from counting the car at its full $80,000 cost, which puts only $60,000 of $170,000, about 35%, in the fourth quarter. The test counts only the car's business-use basis.\n\n**$7,500.** This is the answer. Total basis in the test is $48,000 + $30,000 + $60,000 = $138,000, and $60,000 ÷ $138,000 = 43.5%, more than 40%.\n\n**$12,000.** This takes a full year of 200% declining balance depreciation, 2 ÷ 5 = 40%, with no convention: $30,000 × 40%. Every MACRS asset uses a convention in its first year.\n\nThe passenger automobile caps limit the car's own deduction, but they do not change its basis for the test.",
+      "followups": [
+        "Which quarter's rate does the car get?",
+        "Does a Section 179 election also reduce basis for the test?",
+        "What would the machinery's 2026 depreciation be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00365.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure basis in the 40% test for the mid-quarter convention.\n\nThe test asks whether more than 40% of the depreciable basis of property placed in service during the year, other than buildings, went into service in the last quarter. If so, the mid-quarter convention applies to all of that property, and each asset takes the first-year rate for its own quarter. How basis is measured can flip the result. Measure it:\n\n- **after** any Section 179 deduction and any personal-use portion,\n- **before** bonus depreciation, and\n- **leaving out** buildings, land, intangibles, and assets from earlier years.\n\n| Chen's asset | Quarter | Basis in the test |\n|---|---|---:|\n| Car: $80,000 × 60% business use | First | $48,000 |\n| Office equipment | Second | 30,000 |\n| Machinery | Fourth | 60,000 |\n| Total | | $138,000 |\n\n$60,000 ÷ $138,000 = 43.5%, more than 40%, so the mid-quarter convention applies. The office equipment went into service in May, the second quarter: $30,000 × 25% = $7,500. Counting the car at its full $80,000 would give $60,000 ÷ $170,000 = 35% and the half-year convention, which is the trap in this question.",
+      "followups": [
+        "Do the passenger automobile caps change the car's test basis?",
+        "Would bonus depreciation change the test's result?",
+        "What if Chen's car had been used 75% for business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00365.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Adjust the car for personal use.** Business-use basis: $80,000 × 60% = $48,000.\n2. **Total the basis in the test.** $48,000 + $30,000 + $60,000 = $138,000.\n3. **Find the fourth-quarter basis.** The machinery, placed in service in November: $60,000.\n4. **Run the test.** $60,000 ÷ $138,000 = 43.5%, more than 40%, so the mid-quarter convention applies to all three assets.\n5. **Find the office equipment's quarter.** May is in the second quarter, so its rate is 25%.\n6. **Compute.** $30,000 × 25% = $7,500.\n\nThe answer is $7,500. On the exam, adjust every asset's basis for personal use and Section 179 before you divide. A close test like this one can land on either side of 40% depending on how basis is measured.",
+      "followups": [
+        "What rate does the machinery get under the mid-quarter convention?",
+        "How would expensing part of the machinery change this?",
+        "Is the car's 60% business use enough for MACRS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00365.mcq-explain-choices": 1,
+    "MCQ-REG-00365.mcq-concept": 1,
+    "MCQ-REG-00365.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01112",
+  "hash": "cca840aebe5a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01112.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is capitalizing equipment and depreciating it over its useful life. That is the classic modification of the cash basis, one with substantial support in practice.\n\n**Capitalizing equipment and depreciating it over its useful life.** This is the answer. A modified cash basis starts from cash receipts and disbursements and adds a few accrual-basis items with substantial support, such as capitalizing and depreciating property and equipment or recording long-term debt. Spreading the cost of equipment over the years it is used is that kind of modest change.\n\n**Recording revenue when earned, with receivables for unpaid invoices.** This is accrual accounting for the revenue cycle. Once Panda records revenue when earned and receivables for unpaid invoices, it has left the modified cash basis for the accrual basis, and its statements would have to be judged against GAAP.\n\n**Recording an allowance for expected credit losses on receivables.** An allowance is GAAP's measurement of accrual-basis receivables under its expected-loss model (ASC 326). Statements built on cash receipts have no receivables for an allowance to reduce.\n\n**Accruing a liability for estimated future warranty claims.** An estimated warranty liability is a GAAP accrual for costs not yet paid. It is not a modification with substantial support in cash-basis practice, and adding estimates like it is what turns modified cash statements into accrual statements.\n\nThe 30-day collection period is there to distract. Quick collection might make receivables seem small and harmless, but recording them is still accrual accounting, and it does not make receivables, an allowance, or a warranty accrual acceptable.",
+      "followups": [
+        "Can a modified cash basis record long-term debt?",
+        "What happens if statements cross into the accrual basis?",
+        "Would accruing payables be an acceptable modification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01112.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how far a modified cash basis can move from the cash basis and still be a special-purpose framework.\n\nUnder the pure cash basis, the statements show cash received and cash paid, with no receivables, payables, accruals, or deferrals. Many entities modify that a little, because a few accrual items make the statements more useful. The rule is that a modification must have substantial support in practice and must stay modest. The chapter's examples are capitalizing and depreciating property and recording long-term debt.\n\nThe limit is the line between cash and accrual accounting:\n\n| Change | Result |\n|---|---|\n| Capitalize and depreciate equipment; record long-term debt | Still a modified cash basis |\n| Record revenue when earned, receivables, payables, allowances, or estimated liabilities | The accrual basis, which must then be judged against GAAP |\n\nAn entity that starts recording revenue when earned, receivables, payables, and allowances is no longer using a modified cash basis at all.\n\nPanda's choices sort cleanly. Revenue when earned with receivables, an allowance for expected credit losses, and an accrued warranty liability are each accrual accounting. Capitalizing equipment and depreciating it over its useful life is the classic modification with substantial support, so it is the one that would most likely be acceptable. The 30-day collection period does not change the analysis. See [Cash Basis](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#cash-basis).",
+      "followups": [
+        "What titles should modified cash-basis statements use?",
+        "Does a modified cash-basis report need a Basis of Accounting paragraph?",
+        "How does the tax basis treat bad debts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01112.mcq-explain-choices": 1,
+    "MCQ-AUD-01112.mcq-concept": 1,
+    "MCQ-AUD-01112.mcq-remember": 1
+  }
+}

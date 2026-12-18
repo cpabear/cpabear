@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01202",
+  "hash": "31ebd91462aa",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01202.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. A company that self-insures accrues losses from events that have already happened, like any other loss contingency, but it may not accrue a reserve for losses that have not happened yet.\n\n**$0.** This treats self-insurance as if it removed the liability. It does the opposite: without insurance, Panda bears the loss itself. The December accident happened before year-end, a loss is probable, and $35,000 is a reasonable estimate, so the loss is accrued.\n\n**$35,000.** Only the December accident is a condition that existed at the balance sheet date. Its probable, estimable loss is accrued: a $35,000 loss and a $35,000 liability.\n\n**$60,000.** This books a reserve equal to an average year's accident losses. Accidents that have not happened create no present obligation, so there is nothing to accrue, however reliable Panda's experience is. A reserve for future risks is exactly what ASC 450 does not allow.\n\n**$95,000.** This accrues the actual claim and adds a reserve for expected future accidents. The claim is right; the reserve is not.\n\nThe $60,000 average is useful for budgeting, not for the balance sheet. If Panda's board wants to signal the risk of future accidents, it can appropriate retained earnings, which stays in equity and is never charged with losses.",
+      "followups": [
+        "What if a second accident happened but no claim was filed?",
+        "Must Panda disclose that it self-insures?",
+        "How would an appropriation for future accidents be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01202.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of the chapter's common traps: booking reserves for future risks, including self-insurance.\n\nThe idea: a contingency needs a condition that already exists at the balance sheet date. A company that decides not to buy insurance has not suffered any loss by making that decision. Its future accidents, fires, or floods have not happened, so they create no obligation today.\n\nThe rule:\n\n- General business risks, such as recessions, tariffs, and future fires, are not contingencies. Neither is self-insurance against losses that have not happened. None is accrued.\n- A loss from an event that **has** happened is a loss contingency like any other. It is accrued when probable and reasonably estimable, whether or not the company has insurance.\n- A board that wants to signal future risk may appropriate retained earnings, but no loss is ever charged against the appropriation.\n\nApplied to Panda: its experience says accident losses average $60,000 a year, but no accident other than the December one occurred in Year 1. That expected amount is a future risk and is not accrued. The December accident is an existing condition: a pedestrian was injured, a claim has been filed, a loss is probable, and counsel estimates $35,000. Panda accrues $35,000.\n\nThe chapter lists this trap in [Common Traps](/far/liabilities/contingencies-and-commitments#common-traps), and the underlying rule is in [What the Notes Disclose](/far/liabilities/contingencies-and-commitments#what-the-notes-disclose).",
+      "followups": [
+        "How would Panda record the $35,000 accrual?",
+        "What if counsel gave a range for the pedestrian's claim?",
+        "Is an unreported December accident ever accrued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01202.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what happened before year-end.** One accident in December, with a claim filed. No other accidents.\n2. **Test the December accident.** A loss is probable, and counsel estimates $35,000: accrue it.\n3. **Test the expected average.** The $60,000 is for accidents that have not happened, a future risk with no existing condition: do not accrue it.\n4. **Ignore the insurance decision.** Self-insuring neither creates a reserve nor removes the liability for an actual accident.\n5. **Total.** $35,000 + $0 = $35,000.\n\nThe answer is $35,000. On the exam, ask whether the event has already happened; an average, a budget, or an expected loss rate is never a liability by itself.",
+      "followups": [
+        "What if the pedestrian had not yet filed a claim?",
+        "How does an appropriation of retained earnings work here?",
+        "Would an accident in January, Year 2, be accrued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01202.mcq-explain-choices": 1,
+    "MCQ-FAR-01202.mcq-concept": 1,
+    "MCQ-FAR-01202.mcq-steps": 1
+  }
+}

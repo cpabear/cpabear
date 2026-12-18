@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00959",
+  "hash": "5e8e4eb3070f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00959.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. Bonus depreciation is 100% for property acquired after January 19, 2025, new or used, but used property bought from another member of the same controlled group does not qualify.\n\n**$40,000.** This applies 20% to the qualifying $200,000, the rate the pre-OBBBA phase-down set for 2026. OBBBA made 100% bonus depreciation permanent for property acquired after January 19, 2025. The 20% rate now applies only to property acquired earlier, such as under a binding contract signed before January 20, 2025, and placed in service in 2026. These contracts were signed in 2026.\n\n**$120,000.** This allows only the new equipment. Used property qualifies too, as long as the taxpayer had not used it before and did not acquire it from a related party. The $80,000 of used equipment from the unrelated dealer meets both tests.\n\n**$200,000.** This is the answer: $120,000 of new equipment plus $80,000 of used equipment from the unrelated dealer, each at 100%.\n\n**$500,000.** This includes the $300,000 of used equipment bought from Bear Co. Property acquired from a member of the same controlled group does not qualify, and a parent and its wholly owned subsidiary are in the same controlled group. Filing a consolidated return does not change that.\n\n| Equipment | Cost | Qualifies? | Bonus depreciation |\n|---|---|---|---|\n| New, from manufacturer | $120,000 | Yes | $120,000 |\n| Used, from Bear Co. | $300,000 | No, related party | $0 |\n| Used, from unrelated dealer | $80,000 | Yes | $80,000 |\n| Total | $500,000 | | $200,000 |",
+      "followups": [
+        "What happens to Bear Co.'s gain on the equipment sale?",
+        "Does ATI add back this bonus depreciation?",
+        "Would new equipment bought from Bear Co. qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00959.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the OBBBA changes that reaches a consolidated computation: bonus depreciation on property one member buys from another.\n\nThe idea: 100% bonus depreciation lets a business deduct the full cost of most equipment at once. Allowing it on used property bought within the same corporate family would let a group create new deductions by selling assets back and forth, so property bought from a related party is left out.\n\nThe rule: OBBBA made 100% bonus depreciation permanent for property acquired after January 19, 2025. Used property qualifies if the taxpayer had not used it before and did not acquire it from a related party. Property acquired from a member of the same controlled group does not qualify, so a member that buys used property from another member cannot claim bonus depreciation on it.\n\nApplied here: the new equipment from the manufacturer qualifies, $120,000. The used equipment from the unrelated dealer qualifies, $80,000, because Cub Supply had never used it and the dealer is not related. The used equipment from Bear Co. fails the related-party test. Cub Supply claims $200,000.\n\nSee [Items Computed for the Group as a Whole](/tcp/entity-tax-compliance/consolidated-returns#items-computed-for-the-group-as-a-whole), which also covers the §163(j) changes.",
+      "followups": [
+        "Is Bear Co.'s gain on the equipment sale deferred?",
+        "Why does depreciation matter for the §163(j) limit?",
+        "What was the 2026 bonus rate before OBBBA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00959.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the acquisition date.** All three were bought under 2026 contracts, after January 19, 2025, so the rate is 100%.\n2. **New equipment from the manufacturer.** Qualifies: $120,000.\n3. **Used equipment from Bear Co.** Bear Co. is in Cub Supply's controlled group, so this is a related-party purchase: $0.\n4. **Used equipment from the unrelated dealer.** Cub Supply had not used it, and the dealer is unrelated: $80,000.\n5. **Add.** $120,000 + $0 + $80,000 = $200,000.\n\nThe answer is $200,000. On the exam, test each used asset twice: did the buyer use it before, and did it come from a related party?",
+      "followups": [
+        "What if the contracts were signed in December 2024?",
+        "Is Bear Co.'s gain on the sale taxed now?",
+        "Would new equipment bought from Bear Co. qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00959.mcq-explain-choices": 1,
+    "MCQ-TCP-00959.mcq-concept": 1,
+    "MCQ-TCP-00959.mcq-steps": 1
+  }
+}

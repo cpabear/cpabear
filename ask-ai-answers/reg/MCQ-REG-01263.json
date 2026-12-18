@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01263",
+  "hash": "53d296ebd13e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01263.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is January 15, 2027. A C corporation files Form 1120 by the 15th day of the 4th month after its tax year ends, and the count starts from the corporation's own year end, whatever month that is.\n\n**December 15, 2026.** This is the 15th day of the 3rd month after Grizzly's year end. That is the due date for S corporation and partnership returns, not for a C corporation. A C corporation gets one more month.\n\n**January 15, 2027.** This is the answer. Grizzly's year ends September 30, 2026. Counting forward, October is the 1st month, November the 2nd, December the 3rd, and January the 4th, so the return is due January 15, 2027.\n\n**March 15, 2027.** This is the due date for a calendar-year S corporation or partnership: the 15th day of the 3rd month after a December 31 year end. It combines two mistakes, the wrong kind of entity and the wrong year end.\n\n**April 15, 2027.** This is the familiar due date for a calendar-year C corporation, because April is the 4th month after a December year end. Grizzly's fiscal year ends in September, so the same rule lands in January.\n\n| Year end | C corporation (4th month) | S corporation or partnership (3rd month) |\n|---|---|---|\n| December 31 | April 15 | March 15 |\n| September 30 | January 15 | December 15 |\n\nGrizzly's 40 shareholders and its $850,000 of taxable income do not affect the due date.",
+      "followups": [
+        "When are Grizzly's estimated tax installments due?",
+        "What tax does Grizzly owe on $850,000 of income?",
+        "Why are C corporation profits taxed twice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01263.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the filing deadline for a C corporation's federal return, Form 1120, and how to apply it when the corporation does not use the calendar year.\n\nThe idea is simple: a corporation gets a fixed amount of time after its year closes to finish its books and file. The deadline is measured from the end of the corporation's own tax year, so a fiscal-year corporation's due date moves with its year end.\n\nThe rule: Form 1120 is due on the 15th day of the 4th month after the end of the tax year. For a calendar-year corporation, that is April 15. S corporations and partnerships file a month sooner, on the 15th day of the 3rd month, which is why December 15 and March 15 are tempting wrong answers.\n\nApplied to Grizzly: its tax year runs from October 1, 2025, through September 30, 2026. Counting the months after year end, October is the 1st, November the 2nd, December the 3rd, and January the 4th, so the return is due January 15, 2027. The number of shareholders and the amount of taxable income do not change the deadline: a C corporation may have any number of shareholders, and every C corporation files the same form.\n\nThe chapter's [Core legal and tax profile](/reg/taxation-of-entities/c-corporation#core-legal-and-tax-profile) lists the return and its due date with the corporation's other basic features.",
+      "followups": [
+        "Who can own stock in a C corporation?",
+        "How are a C corporation's dividends taxed to shareholders?",
+        "When are a fiscal-year corporation's estimated payments due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01263.mcq-explain-choices": 1,
+    "MCQ-REG-01263.mcq-concept": 1
+  }
+}

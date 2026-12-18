@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01185",
+  "hash": "c2ed219832db",
+  "answers": [
+    {
+      "id": "MCQ-REG-01185.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,407. A child's unearned income falls into three layers: the first $1,350 is offset by the standard deduction, the next $1,350 is taxed at the child's rate, and everything above $2,700 is taxed at the parents' rate.\n\n**$665.** This taxes all $6,650 of taxable income at Lily's 10% rate, as if there were no kiddie tax. Lily is under 18 with unearned income above $2,700, so the kiddie tax applies.\n\n**$1,218.** This subtracts $2,700 from taxable income instead of from unearned income: $6,650 - $2,700 = $3,950 at 24% ($948), plus $2,700 at 10% ($270). The standard deduction is already the first layer of the $2,700, so subtracting it first counts it twice. Net unearned income is $8,000 - $2,700 = $5,300.\n\n**$1,272.** This is the tax at the parents' rate alone: $5,300 × 24%. It treats the whole first $2,700 as tax free, but only the first $1,350 is sheltered by the standard deduction. The second $1,350 is taxed at Lily's own 10% rate, which adds $135.\n\n**$1,407.** This is the answer: $1,350 × 10% = $135, plus $5,300 × 24% = $1,272.\n\n| Layer | Amount | Rate | Tax |\n|---|---:|---:|---:|\n| Standard deduction | $1,350 | None | $0 |\n| Child's rate | $1,350 | 10% | $135 |\n| Parents' rate | $5,300 | 24% | $1,272 |\n| Total | $8,000 | | $1,407 |\n\nThe $5,000 gift from her grandparents is not income at all, so it stays out of every layer.",
+      "followups": [
+        "What if Lily also earned $2,000 of wages?",
+        "Would the kiddie tax apply if Lily were 19?",
+        "What if Lily's interest were only $2,500?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01185.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the kiddie tax, which keeps parents from shifting investment income to a child in a lower bracket. The idea: a child's unearned income above a threshold is taxed as if the parents had earned it, at the parents' marginal rate.\n\nThe kiddie tax applies to a child who has unearned income above the threshold, does not file a joint return, has at least one living parent, and at year-end is under 18 (or is 18, or a full-time student age 19 through 23, with earned income not more than half of his or her own support). For 2026 the base amount is $1,350, and unearned income falls into layers:\n\n- First $1,350: offset by the child's standard deduction.\n- Next $1,350: taxed at the child's own rate.\n- Above $2,700: taxed at the parents' rate.\n\nLily is 12 and has $8,000 of interest, so the rule applies. Her taxable income is $8,000 - $1,350 = $6,650. Her net unearned income is $8,000 - $2,700 = $5,300, taxed at 24%, or $1,272. The remaining $1,350 of taxable income is taxed at her 10% rate, or $135. Her tax is $1,407. The cash gift is not income.\n\nThe chapter's [Kiddie Tax](/reg/taxation-of-individuals/other-individual-taxes#kiddie-tax) section shows how earned income changes the standard deduction without moving the $2,700 line.",
+      "followups": [
+        "Does a summer job change the $2,700 line?",
+        "Which children age 19 are subject to the kiddie tax?",
+        "What base amount applies for 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01185.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the kiddie tax applies.** Lily is under 18, and her unearned income exceeds $2,700.\n2. **Leave out the gift.** The $5,000 from her grandparents is not income.\n3. **Find taxable income.** $8,000 - $1,350 standard deduction = $6,650.\n4. **Find net unearned income.** $8,000 - (2 × $1,350) = $5,300.\n5. **Tax it at the parents' rate.** $5,300 × 24% = $1,272.\n6. **Tax the rest at Lily's rate.** $6,650 - $5,300 = $1,350, and $1,350 × 10% = $135.\n7. **Add.** $1,272 + $135 = $1,407.\n\nLily's tax is $1,407. On the exam, subtract $2,700 from unearned income, not from taxable income.",
+      "followups": [
+        "How would $3,000 of wages change Lily's tax?",
+        "What if Lily's parents were in the 32% bracket?",
+        "What if Lily turned 18 during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01185.mcq-explain-choices": 1,
+    "MCQ-REG-01185.mcq-concept": 1,
+    "MCQ-REG-01185.mcq-steps": 1
+  }
+}

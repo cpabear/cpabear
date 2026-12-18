@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00348",
+  "hash": "73d70f67f069",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00348.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $273,000. A nonresident alien is not an eligible shareholder, so Polar's election ends on October 1, and with only 10% of the stock sold, the year's income is split by days.\n\n**$273,000.** This is the answer. The S short year runs from January 1 through September 30, 273 days. No one elected to close the books, and less than 50% of the stock changed hands, so the daily method applies: $365,000 × 273/365 = $273,000 passes through on Form 1120-S.\n\n**$274,000.** This includes October 1 in the S short year. The S short year ends the day before the termination date, and the termination date is the day of the sale. October 1 begins the C short year.\n\n**$300,000.** This closes the books, reporting the $300,000 actually earned through September 30. Closing the books takes an election, or a sale or exchange of 50% or more of the stock during the year. Only 10% was sold, and no one elected, so the year is split by days.\n\n**$365,000.** This treats the sale as leaving the election in place. A nonresident alien cannot hold S corporation stock, so the election ends on the day the alien acquires it, and the last 92 days are a C short year.\n\nThe C short year's $365,000 - $273,000 = $92,000 is taxed to Polar on Form 1120. The 40 shareholders, all U.S. citizens, show only that Polar was eligible until the sale.",
+      "followups": [
+        "What if the shareholder had sold 60% to the nonresident alien?",
+        "How is the C short year's tax figured?",
+        "Who must consent to closing the books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00348.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: what ends an S election, and how a terminated year's income is split.\n\n**What ends the election.** An S corporation may have only eligible shareholders: individuals who are U.S. citizens or residents, estates, certain trusts, and certain tax-exempt organizations. A nonresident alien is not one, so Polar's election ends on the day the alien acquires stock, October 1.\n\n**How the year splits.** The year becomes two short years:\n\n| Short year | Period | Days | Return |\n|---|---|---:|---|\n| S short year | January 1 through September 30 | 273 | Form 1120-S |\n| C short year | October 1 through December 31 | 92 | Form 1120 |\n\nBy default, items are split between them pro rata by days. The corporation can elect instead to close its books, with the consent of the shareholders, and closing is required if 50% or more of the stock is sold or exchanged during the year.\n\nPolar made no election, and only 10% of the stock was sold, so the daily method applies: $365,000 × 273/365 = $273,000 for the S short year, and $92,000 for the C short year, taxed to Polar. The $300,000 actually earned through September 30 would matter only if the books were closed. See [The S and C Short Years](/tcp/entity-tax-compliance/s-corporations#the-s-and-c-short-years).",
+      "followups": [
+        "What if 50% of the stock had been sold that year?",
+        "When are the two short-year returns due?",
+        "Could a resident alien have bought the shares instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00348.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the termination date.** A nonresident alien is not an eligible shareholder, so the election ends on October 1, the day of the sale.\n2. **Set the short years.** October 1 is the 274th day, so the S short year, January 1 through September 30, has 274 - 1 = 273 days. The C short year has 365 - 273 = 92 days.\n3. **Choose the method.** No election to close the books, and 10% is less than the 50% that would force a closing, so the year is split by days.\n4. **Allocate the income.** $365,000 × 273/365 = $273,000 to the S short year, and $365,000 - $273,000 = $92,000 to the C short year.\n5. **Answer.** Form 1120-S reports $273,000 of ordinary business income.\n\nThe $300,000 earned through September 30 is a closing-of-the-books figure; with no election and less than 50% sold, it is a distractor. Count the S short year as the termination date's day number minus one.",
+      "followups": [
+        "How would closing the books change the answer?",
+        "How is the $273,000 split among Polar's shareholders?",
+        "What if the sale had been on July 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00348.mcq-explain-choices": 1,
+    "MCQ-TCP-00348.mcq-concept": 1,
+    "MCQ-TCP-00348.mcq-steps": 1
+  }
+}

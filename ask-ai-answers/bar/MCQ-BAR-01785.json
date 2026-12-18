@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01785",
+  "hash": "a1d320640dc4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01785.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $650,000. Committed fund balance is constrained by formal action of the highest level of decision-making authority, and only that body, through the same type of action, can change or remove a commitment.\n\n**$650,000.** This is the answer. The October ordinance reduced the animal shelter commitment to $350,000 - $100,000 = $250,000, and the December 18 ordinance committed $400,000 for the fire engine before year-end: $250,000 + $400,000 = $650,000.\n\n**$750,000.** This keeps the full $350,000 for the animal shelter. The council released $100,000 by ordinance, the same type of action that created the commitment, so that $100,000 is no longer committed. It moved back to unassigned fund balance.\n\n**$770,000.** This adds the finance committee's $120,000. The committee is part of the council, and it acted by resolution, which can look like formal action. But the council delegated to it only the authority to assign, and a commitment requires formal action of the highest level of decision-making authority itself. The committee's set-aside is assigned.\n\n**$830,000.** This adds the $180,000 state grant. The grant is set aside for a purpose, but the constraint comes from the grantor, an outside party. That makes it restricted, a stronger classification than committed.\n\n| Item | Classification | Amount |\n|---|---|---:|\n| Animal shelter, after the release | Committed | $250,000 |\n| Fire engine ordinance | Committed | 400,000 |\n| Released shelter amount | Unassigned | 100,000 |\n| Finance committee set-aside | Assigned | 120,000 |\n| State grant | Restricted | 180,000 |",
+      "followups": [
+        "What if the fire engine ordinance came in January, Year 3?",
+        "Can the finance director cancel a commitment?",
+        "What journal entry records the October release?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01785.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests committed fund balance. The idea: a commitment is the government binding itself through its most formal decision. It is stronger than an earmark, because only the same body acting the same formal way can undo it, but weaker than a restriction, because the government can undo it.\n\nThe rule:\n\n- A commitment requires **formal action** (an ordinance or resolution) of the **highest level of decision-making authority**, typically the council or board.\n- Only the same body, through the same type of action, can remove or change it.\n- The action must come **before year-end**, although the exact amount may be determined later.\n\nApplied to Bear City: the Year 1 ordinance committed $350,000 to the animal shelter, and the October ordinance, the same type of action, released $100,000 of it, leaving $250,000. The December 18 ordinance came before year-end, so the $400,000 for the fire engine is committed. The finance committee holds only delegated authority to assign, so its $120,000 is assigned, and the grantor's constraint makes the grant restricted. Committed fund balance is $650,000.\n\nSee [Committed](/bar/governmental-transactions-and-items/fund-balances-and-components#committed) in the chapter.",
+      "followups": [
+        "Where does the released $100,000 go?",
+        "Must the committed amount be known at year-end?",
+        "How are commitments described in the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01785.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the highest level of decision-making authority.** It is the council, so only council ordinances commit.\n2. **Adjust each existing commitment for later formal action.** The animal shelter started at $350,000, and the October ordinance released $100,000: $350,000 - $100,000 = $250,000.\n3. **Check the timing of new commitments.** The fire engine ordinance was adopted December 18, before year-end: $400,000 committed.\n4. **Exclude everything else.** The finance committee's $120,000 is assigned (delegated authority to assign), and the $180,000 grant is restricted (an outside party).\n5. **Add the commitments.** $250,000 + $400,000 = $650,000.\n\nCommitted fund balance is $650,000. On the exam, ask two questions of every set-aside: who acted, and was it formal action of the highest authority before year-end?",
+      "followups": [
+        "What is assigned fund balance in this question?",
+        "Would a council resolution commit as well as an ordinance?",
+        "Does the October release change total fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01785.mcq-explain-choices": 1,
+    "MCQ-BAR-01785.mcq-concept": 1,
+    "MCQ-BAR-01785.mcq-steps": 1
+  }
+}

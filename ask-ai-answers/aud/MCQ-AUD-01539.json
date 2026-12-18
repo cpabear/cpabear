@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01539",
+  "hash": "7e6197e2abed",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01539.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to send blank positive requests that ask for each balance owed. A blank form is the most reliable kind of request, because the customer has to supply the balance from its own records, which suits large, high-risk balances.\n\n**Sending negative requests that ask for a reply only on disagreement.** A negative request treats silence as agreement, so the auditor cannot tell whether a customer checked the balance or never opened the request. It is the least reliable form, meant for large populations of small, low-risk balances. Ten customers owing $4,200,000 with a high risk of overstatement are the opposite.\n\n**Sending formatted positive requests that show the recorded balances.** A formatted request draws more replies, but a busy respondent may sign next to the amount shown without checking it. Two of these customers did exactly that last year, agreeing to wrong balances, so repeating the form repeats the weakness.\n\n**Sending blank positive requests that ask for each balance owed.** This is the answer. The customer cannot simply agree with Grizzly's figure; it has to look up what it owes. If Grizzly's balance is overstated, the reply will show it. The cost is a lower response rate, so the auditor plans to follow up and to perform alternative procedures for nonresponses.\n\n**Examining Grizzly's sales invoices instead of sending any requests.** Invoices are Grizzly's own documents, weaker than evidence from customers. Grizzly is a nonissuer with material receivables and a high assessed risk, so none of the AICPA exceptions to the presumption to confirm applies.\n\n| Form | Reliability | Response rate |\n|---|---|---|\n| Positive, blank | Highest | Lower |\n| Positive, formatted | High | Higher |\n| Negative | Lowest | Not applicable: silence counts as agreement |",
+      "followups": [
+        "How should the auditor handle blank requests that go unanswered?",
+        "When is a formatted request the better choice?",
+        "Which form suits confirming accounts payable for completeness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01539.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two forms of positive confirmation and how the auditor chooses between them.\n\nThe idea: a positive request asks the customer to reply no matter what. The auditor can either show the customer the recorded balance and ask it to agree, or leave the amount out and ask the customer to fill it in. Showing the number makes replying easy, but it also makes agreeing without checking easy.\n\nThe rule:\n\n- A blank (open) form gives no amount and asks the respondent to fill in the balance. It is more reliable, because the respondent cannot simply sign next to the auditor's number, but it usually gets fewer responses.\n- A formatted (closed) form shows the recorded balance and asks the respondent to agree or describe any difference. It gets more responses, but a busy respondent may sign without checking.\n- Blank forms suit high-risk, material balances, formatted forms suit most balances, and negative requests suit large populations of small, low-risk balances.\n\nApplied to Grizzly: the ten largest customers owe $4,200,000 of the $5,000,000 balance, the risk of overstatement is high, and two of them agreed to wrong formatted balances last year. Reliability matters more than the response rate here, so blank positive requests fit. The auditor accepts that fewer customers will reply and plans follow-up and alternative procedures, such as examining cash received after year-end.\n\nSee [Positive Confirmations](/aud/audit-evidence-and-procedures/external-confirmations#positive-confirmations).",
+      "followups": [
+        "Why do blank forms get fewer responses than formatted ones?",
+        "Could the auditor confirm individual invoices instead of balances?",
+        "What alternative procedures cover a positive request with no reply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01539.mcq-explain-choices": 1,
+    "MCQ-AUD-01539.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01231",
+  "hash": "23b84985d635",
+  "answers": [
+    {
+      "id": "MCQ-REG-01231.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is none of it; excluded from their gross income. Starting in 2026, meals an employer provides on its premises for its own convenience are not deductible at all, but the employees may still exclude them from income.\n\n**Half of it; excluded.** This applies the rule through 2025, when meals provided on the premises for the employer's convenience were 50% deductible, like a meal with a client. The 2026 change took that 50% away. The employee side of this choice is right; only the deduction is wrong.\n\n**All of it; included.** This treats the lunches as part of the employees' pay, deductible in full like wages and taxable to the employees. Meals furnished on the business premises for the employer's convenience are excluded from the employees' income, so they are not taxable pay, and from 2026 the business deducts none of their cost. A fully deductible meal is a different case, such as a holiday party for all employees.\n\n**None of it; included.** This gets the deduction right but assumes the lost deduction makes the lunches taxable to the employees. The two sides are separate rules. The employer's deduction ended in 2026, but the employees' exclusion did not change, so the employees still receive the lunches tax free.\n\n**None of it; excluded.** This is the answer. Jamie deducts none of the $6,000 on Schedule C, and the employees exclude the value of the lunches from gross income.\n\n| Year | Bear Co.'s deduction | Employees |\n|---|---|---|\n| Through 2025 | 50% | Excluded |\n| 2026 and later | 0% | Excluded |",
+      "followups": [
+        "What if Bear Co. sold the meals to customers?",
+        "Is a holiday party for all employees deductible?",
+        "How much of a client lunch can Jamie deduct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01231.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the 2026 change for meals an employer provides on its own premises. The idea: the tax law can treat the same meal differently for the business that pays for it and the employee who eats it. Since 2026, these meals cost the business its deduction, but they remain tax free to the employees.\n\nThe rule: business meals are generally 50% deductible when they have a clear business purpose, are not lavish, and the owner or an employee is present. Starting in 2026, meals an employer provides for its own convenience, or through an on-site eating facility, are not deductible at all, even though employees may still exclude them from income. Meals sold to customers are an exception. Through 2025, the same on-premises meals were 50% deductible.\n\nApplied to Bear Co.: the lunches are served on the premises so that employees can take customer calls, which makes them furnished for the employer's convenience. For 2026, Jamie deducts none of the $6,000 on Schedule C. The employees exclude the value of the lunches from their gross income, just as they did before 2026.\n\nThe chapter's table of meal percentages is in [Business meals and entertainment](/reg/taxation-of-entities/sole-proprietorship#business-meals-and-entertainment).",
+      "followups": [
+        "Are meals on an out-of-town business trip deductible?",
+        "Can Jamie deduct concert tickets for a client?",
+        "Must Jamie be present for a client meal to count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01231.mcq-explain-choices": 1,
+    "MCQ-REG-01231.mcq-concept": 1
+  }
+}

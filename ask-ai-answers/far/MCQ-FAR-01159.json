@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01159",
+  "hash": "585cb501822a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01159.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is with prepaid hosting fees on the balance sheet and in hosting fee expense on the income statement. In a cloud computing arrangement that is a service contract, capitalized implementation costs are not an intangible asset, and the presentation keeps them with the hosting fees they relate to.\n\n**With prepaid hosting fees; in hosting fee expense.** This is the answer. Grizzly cannot take possession of the software, so it has bought a service, not software. Its configuration and integration costs are application development stage costs, so they are capitalized, but they are presented in the same balance sheet line as prepaid hosting fees, and their amortization, $80,000 ÷ 4 = $20,000 a year, goes in the same income statement line as the hosting fees.\n\n**With intangible assets; in amortization expense.** This is how purchased internal-use software would be presented. It would fit only if the arrangement included a software license, which requires the right to take possession of the software without significant penalty and the ability to run it on other hardware. Grizzly has no right to take possession.\n\n**With property and equipment; in depreciation expense.** Nothing physical changed hands. The vendor owns the servers, and Grizzly's costs paid for configuration and integration work, not equipment.\n\n**With prepaid hosting fees; in amortization expense.** This gets the balance sheet right but splits the income statement. The rules keep everything about the arrangement together, so the amortization appears in the same line as the hosting fees, not in a separate amortization line.\n\nThe same logic carries to the statement of cash flows: cash paid for the implementation costs is classified like the hosting fees, as an operating cash flow.",
+      "followups": [
+        "Over what period are the implementation costs amortized?",
+        "Which implementation costs are expensed instead of capitalized?",
+        "How would a software license change the cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01159.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a customer presents the capitalized implementation costs of a cloud computing arrangement that is a service contract.\n\nThe idea: when a company subscribes to software running on a vendor's servers, with no right to take it, it has bought a service. It may still spend heavily to configure and integrate the software, and those costs benefit the whole hosting term, so they are capitalized. But they belong to a service arrangement, so they are presented with the service, not as software.\n\nThe rule, under ASU 2018-15: implementation costs follow the internal-use software stage model, so application development stage costs such as configuration, integration, and testing are capitalized. The capitalized costs are not an intangible asset. They are presented in the same balance sheet line as prepaid hosting fees, amortized on a straight-line basis over the term of the hosting arrangement, including renewals the customer is reasonably certain to exercise, and the amortization appears in the same income statement line as the hosting fees.\n\nFor Grizzly, the $80,000 of configuration and integration is capitalized and presented with its prepaid hosting fees. The software was ready on January 1, Year 2, so Grizzly amortizes $20,000 a year over the four-year term and reports it with its hosting fee expense.\n\nThe chapter covers this under [Cloud Computing Arrangements](/far/assets/intangible-assets#cloud-computing-arrangements).",
+      "followups": [
+        "What if Grizzly could take possession of the software?",
+        "When does amortization of implementation costs begin?",
+        "Are training costs in a hosting arrangement capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01159.mcq-explain-choices": 1,
+    "MCQ-FAR-01159.mcq-concept": 1,
+    "MCQ-FAR-01159.mcq-remember": 1
+  }
+}

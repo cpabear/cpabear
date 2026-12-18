@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00227",
+  "hash": "e961c585dade",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00227.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. Each asset is treated as exchanged separately: the $60,000 of cash is spread over all three assets by FMV, and each asset recognizes the lesser of its share of the cash and its own realized gain.\n\nThe total FMV is $150,000 + $50,000 + $100,000 = $300,000, so the cash goes one-half to the land ($30,000), one-sixth to Equipment A ($10,000), and one-third to Equipment B ($20,000).\n\n**$35,000.** This is the answer. The land's realized gain is $150,000 - $60,000 = $90,000, so Casey recognizes its $30,000 of boot. Equipment A's realized gain is only $50,000 - $45,000 = $5,000, so Casey recognizes $5,000. Equipment B has a $100,000 - $130,000 = $30,000 realized loss, which is not recognized, and its $20,000 of boot produces no gain. Total: $30,000 + $5,000 = $35,000.\n\n**$40,000.** This recognizes all $10,000 of cash allocated to Equipment A: $30,000 + $10,000. The gain on each asset cannot exceed its realized gain, and Equipment A's is only $5,000.\n\n**$50,000.** This allocates the cash only to the two gain assets, $45,000 to the land and $15,000 to Equipment A, for $45,000 + $5,000 of gain. Boot is allocated to every asset by FMV, and the $20,000 that belongs to Equipment B, a loss asset, produces no gain.\n\n**$60,000.** This nets the three assets, so the whole $60,000 of cash is taxed against a net realized gain of $90,000 + $5,000 - $30,000 = $65,000. Each asset is exchanged separately, and the loss on Equipment B shelters nothing.",
+      "followups": [
+        "What is Panda's basis in each asset?",
+        "What is Casey's basis in the Panda stock?",
+        "Why can't Casey recognize the Equipment B loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00227.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how boot is taxed in a §351 exchange when the shareholder transfers several assets at once.\n\nIn plain English, the transfer is not one big exchange. Each asset is treated as traded separately for its own slice of the stock and the cash, so the gain on one asset and the loss on another never meet.\n\nThe rule (Rev. Rul. 68-55):\n\n1. Allocate the stock and the boot among the assets in proportion to their FMVs.\n2. On each asset, recognize the lesser of its realized gain and the boot allocated to it.\n3. A loss asset recognizes nothing, and the boot allocated to it produces no gain.\n\n| Asset | Share of FMV | Cash allocated | Realized gain (loss) | Gain recognized |\n|---|---:|---:|---:|---:|\n| Land | 1/2 | $30,000 | $90,000 | $30,000 |\n| Equipment A | 1/6 | 10,000 | 5,000 | 5,000 |\n| Equipment B | 1/3 | 20,000 | (30,000) | 0 |\n| Total | | $60,000 | $65,000 | $35,000 |\n\nCasey owns 85% afterward, so §351 applies. The land's gain is limited by its cash, Equipment A's by its small realized gain, and Equipment B, a loss asset, recognizes nothing. Netting the three would have taxed all $60,000 of cash. Casey recognizes $35,000. See [Several Assets and Boot](/tcp/entity-tax-compliance/c-corporations#several-assets-and-boot).",
+      "followups": [
+        "Does §362(e)(2) limit Panda's basis here?",
+        "How does Panda's basis follow the asset-by-asset gain?",
+        "What if Casey had received only stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00227.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm §351 applies.** Casey owns 85% afterward, at least 80%, so gain is recognized only to the extent of boot.\n2. **Total the FMVs.** $150,000 + $50,000 + $100,000 = $300,000.\n3. **Allocate the cash by FMV.** Land: $60,000 × $150,000 / $300,000 = $30,000. Equipment A: $60,000 × $50,000 / $300,000 = $10,000. Equipment B: $60,000 × $100,000 / $300,000 = $20,000.\n4. **Find each asset's realized gain or loss.** Land: $150,000 - $60,000 = $90,000 gain. Equipment A: $50,000 - $45,000 = $5,000 gain. Equipment B: $100,000 - $130,000 = $30,000 loss.\n5. **Recognize the lesser of boot and realized gain, asset by asset.** Land: $30,000. Equipment A: $5,000. Equipment B: $0, because it has a loss.\n6. **Add.** $30,000 + $5,000 + $0 = $35,000.\n\nAnswer: $35,000.\n\nBuild a small table with one row per asset. It keeps the boot on the right asset and keeps losses out of the sum.",
+      "followups": [
+        "What would Panda's basis in the land be?",
+        "What if the cash had been $90,000?",
+        "How is Casey's total stock basis computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00227.mcq-explain-choices": 1,
+    "MCQ-TCP-00227.mcq-concept": 1,
+    "MCQ-TCP-00227.mcq-steps": 1
+  }
+}

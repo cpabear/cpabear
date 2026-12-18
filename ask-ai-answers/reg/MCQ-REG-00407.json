@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00407",
+  "hash": "c891dcb5cef3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00407.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $575: the $500 of cash and the $75 gift card are compensation. The ham is a de minimis fringe, and his aunt's $2,000 is an excluded gift.\n\n**$0.** This treats Grizzly's \"holiday gifts\" as gifts. Transfers from an employer to an employee are compensation, whatever the employer calls them, unless another section excludes them.\n\n**$500.** This includes the cash but treats the $75 gift card as a de minimis fringe, like the ham. A gift card is a cash equivalent, and cash equivalents never qualify, however small.\n\n**$575.** This is the answer. $500 + $75 = $575.\n\n**$615.** This also taxes the $40 ham: $500 + $75 + $40. A holiday ham or turkey is property so small in value that accounting for it would be unreasonable, a classic de minimis fringe.\n\nThe aunt's $2,000 appears in no choice, but it is excluded for a different reason than the ham: it comes from detached generosity, not employment, so it is a gift under §102.",
+      "followups": [
+        "What if Grizzly gave a $75 turkey instead of the gift card?",
+        "Why are gift cards never de minimis?",
+        "Could a watch for long service be excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00407.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a gift from an employer is usually not a gift for tax purposes.\n\nThe gift exclusion (§102) does not reach transfers from an employer to an employee (§102(c)). Whatever the employer calls them, they come because of the job, so they are compensation unless another section excludes them. For small holiday items, that section is the de minimis fringe (§132(e)): property or a service so small in value that accounting for it would be unreasonable. Cash and cash equivalents, such as gift cards, never qualify, however small.\n\n| Item | From | Rule | Included |\n|---|---|---|---:|\n| $500 cash | Employer | Compensation; cash is never de minimis | $500 |\n| $75 gift card | Employer | Compensation; a cash equivalent | 75 |\n| $40 ham | Employer | De minimis fringe | 0 |\n| $2,000 cash | Aunt | Gift, excluded under §102 | 0 |\n| Total | | | $575 |\n\nThe two cash payments make the point. The aunt's $2,000 is excluded because it comes from detached generosity; Grizzly's $500 is taxable because it comes from an employer. Who gives matters more than what the giver calls it. See [Gifts and Awards From an Employer](/reg/taxation-of-individuals/gross-income#gifts-and-awards-from-an-employer).",
+      "followups": [
+        "What else counts as a de minimis fringe?",
+        "When is an employee achievement award excluded?",
+        "Are occasional sports tickets from an employer taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00407.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Grizzly's $500 of cash.** The gift exclusion does not reach transfers from an employer to an employee (§102(c)), and cash is never a de minimis fringe. Include $500.\n2. **Grizzly's $75 gift card.** A cash equivalent, so it cannot be a de minimis fringe, however small. Include $75.\n3. **Grizzly's $40 ham.** Property so small in value that accounting for it would be unreasonable: a de minimis fringe under §132(e), excluded.\n4. **The aunt's $2,000.** A gift from a relative, made from detached generosity rather than because of employment: excluded under §102.\n5. **Add.** $500 + $75 = $575.\n\nOn the exam, sort each item first by who gave it (an employer or not), then by its form (cash, a cash equivalent, or property).",
+      "followups": [
+        "What if the gift card were worth only $10?",
+        "What if Grizzly also gave each employee theater tickets?",
+        "What if the aunt gave Ty a bond instead of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00407.mcq-explain-choices": 1,
+    "MCQ-REG-00407.mcq-concept": 1,
+    "MCQ-REG-00407.mcq-steps": 1
+  }
+}

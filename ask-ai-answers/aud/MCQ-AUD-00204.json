@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00204",
+  "hash": "40af1ab4c3b9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00204.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is appointing, compensating, and overseeing the work of the external auditor. Section 301 of the Sarbanes-Oxley Act makes the audit committee, made up of independent directors, directly responsible for appointing, compensating, and overseeing the auditor, and for setting up procedures to handle complaints, including confidential reports from employees.\n\n**Certifying that each quarterly report fairly presents the company's financial position.** Section 302 places the certification of annual and quarterly reports on the CEO and CFO. They certify that the report contains no material misstatement, that the statements fairly present the company's position, and that they are responsible for disclosure controls and internal control. The audit committee does not sign these certifications.\n\n**Reporting annually on the effectiveness of internal control over financial reporting.** Section 404(a) requires management to assess and report on internal control over financial reporting. The audit committee oversees financial reporting but does not issue that report.\n\n**Attesting to the effectiveness of internal control over financial reporting.** Under Section 404(b), the external auditor attests to internal control for larger public companies. That is the auditor's report, not the audit committee's.\n\n**Appointing, compensating, and overseeing the work of the external auditor.** This is the answer. Putting the auditor relationship in the hands of independent directors, rather than management, is meant to keep the auditor answerable to a body that is independent of the people whose statements it audits.\n\nEach wrong choice is a real SOX responsibility, assigned to a different party. The question turns on who holds each one.",
+      "followups": [
+        "What does the audit committee do with whistleblower complaints?",
+        "Which companies need the auditor's 404(b) attestation?",
+        "Must audit committee members be independent directors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00204.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the Sarbanes-Oxley Act divides governance responsibilities at an issuer. For issuers, part of the auditor's understanding of the entity is how the company meets its responsibilities under SOX's corporate governance provisions.\n\nThe Act spreads the duties among several parties:\n\n| Party | Responsibility | Section |\n|---|---|---|\n| Audit committee of independent directors | Appoints, compensates, and oversees the auditor; sets up complaint procedures, including for whistleblowers | 301 |\n| CEO and CFO | Certify each annual and quarterly report | 302 |\n| Management | Reports annually on internal control over financial reporting | 404(a) |\n| External auditor | Attests to internal control, for larger public companies | 404(b) |\n\nThe logic behind Section 301 is independence. If management hired and paid the auditor, the auditor would answer to the people whose numbers it examines. Placing that relationship with a committee of independent directors gives the auditor a client inside the company that is separate from management.\n\nAt Grizzly, the auditor asks who does what. The quarterly certifications belong to the CEO and CFO, the internal control report to management, and the attestation to the auditor itself. Of the four choices, only appointing, compensating, and overseeing the external auditor belongs to the audit committee. See [Corporate Governance Under the Sarbanes-Oxley Act](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#corporate-governance-under-the-sarbanes-oxley-act).",
+      "followups": [
+        "What do the CEO and CFO certify under Section 302?",
+        "What does Section 407 require about financial experts?",
+        "Does SOX allow loans to executive officers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00204.mcq-explain-choices": 1,
+    "MCQ-AUD-00204.mcq-concept": 1,
+    "MCQ-AUD-00204.mcq-remember": 1
+  }
+}

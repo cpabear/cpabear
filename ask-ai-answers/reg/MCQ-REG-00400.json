@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00400",
+  "hash": "42c53da91428",
+  "answers": [
+    {
+      "id": "MCQ-REG-00400.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500. Only the $15,000 IRA withdrawal used to buy a car has no exception: 10% × $15,000 = $1,500.\n\n**$1,500.** This is the answer. The 401(k) distribution and the IRA withdrawal for tuition each fit an exception that applies to that kind of account, so only the car withdrawal bears the additional tax.\n\n**$2,500.** This also taxes the $10,000 IRA withdrawal for her daughter's tuition: 10% × ($10,000 + $15,000). Qualified higher education expenses are an exception for IRA distributions.\n\n**$5,500.** This also taxes the $40,000 401(k) distribution: 10% × ($40,000 + $15,000). Kim left Polar in 2026, a year in which she was 55 or older, and separation from service in or after the year the employee turns 55 is an exception for distributions from that employer's plan.\n\n**$6,500.** This taxes all three distributions, 10% × ($40,000 + $10,000 + $15,000), simply because Kim is under 59½. Being under 59½ only raises the question; the exceptions decide the answer.\n\nAll $65,000 is still ordinary income. The exceptions remove only the 10% additional tax, not the income tax.",
+      "followups": [
+        "What if Kim had paid the tuition from her 401(k)?",
+        "What if Kim had left Polar at age 53?",
+        "Does a rollover avoid the 10% additional tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00400.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exceptions to the 10% additional tax on early distributions (§72(t)).\n\nIn plain English, money taken from a traditional IRA or an employer plan before age 59½ generally bears an extra 10% tax on top of the income tax, unless an exception applies. Some exceptions, such as death, disability, a series of substantially equal periodic payments, and medical expenses above 7.5% of AGI, apply to both kinds of account. Others apply to only one kind, and that is what this question tests:\n\n| Exception | IRA | Employer plan |\n|---|---|---|\n| Separation from service in or after the year the employee turns 55 | No | Yes |\n| Qualified higher education expenses | Yes | No |\n| First-time home purchase, up to $10,000 lifetime | Yes | No |\n\nFor Kim:\n\n- **401(k), $40,000:** an employer plan, and she left Polar in a year she was 55 or older. Excepted.\n- **IRA for tuition, $10,000:** an IRA, and the education exception applies. Excepted.\n- **IRA for a car, $15,000:** no exception. 10% × $15,000 = $1,500.\n\nThe exceptions remove only the 10% additional tax. All three distributions are still ordinary income. See [Exceptions to the 10% Additional Tax](/reg/taxation-of-individuals/gross-income#exceptions-to-the-10-additional-tax).",
+      "followups": [
+        "Which exceptions apply to both IRAs and employer plans?",
+        "Can an IRA pay for a first home without the 10% tax?",
+        "Does the 10% tax apply to a return of after-tax basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00400.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the tax can apply.** Kim is 56, under 59½, and every distribution is fully included in income, with no basis and no rollover.\n2. **401(k) distribution, $40,000.** An employer plan, after separation from service in a year she was 55 or older: the exception applies. $0.\n3. **IRA withdrawal for tuition, $10,000.** Higher education is an IRA exception: $0.\n4. **IRA withdrawal for a car, $15,000.** No exception: subject to the tax.\n5. **Compute.** 10% × $15,000 = $1,500.\n\nOn the exam, match each exception to its account: separation at 55 belongs to employer plans, education and a first home to IRAs.",
+      "followups": [
+        "What if Kim had been 60 when she took these?",
+        "What if the car money had come from her 401(k)?",
+        "Is the $40,000 401(k) distribution still ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00400.mcq-explain-choices": 1,
+    "MCQ-REG-00400.mcq-concept": 1,
+    "MCQ-REG-00400.mcq-steps": 1
+  }
+}

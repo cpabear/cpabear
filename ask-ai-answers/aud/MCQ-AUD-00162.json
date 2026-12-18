@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00162",
+  "hash": "894d73f86682",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00162.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a component auditor from another firm who audits a subsidiary for the group. SAS 146 defines the engagement team as all partners and staff performing the engagement and anyone else who performs audit procedures on it, wherever they work, and under SAS 149 component auditors are members of the group's engagement team.\n\n**An external valuation specialist the firm engages to help evaluate goodwill.** The auditor uses the specialist's work, but SAS 146 expressly excludes the auditor's external specialists from the engagement team.\n\n**A component auditor from another firm who audits a subsidiary for the group.** This is the answer. The component auditor performs audit procedures on the group engagement, and working for another firm does not matter, since the definition reaches people wherever they work. As a member of the team, the component auditor works under the group engagement partner's direction, supervision, and review.\n\n**A Grizzly internal auditor who provides direct assistance under supervision.** Internal auditors providing direct assistance do perform procedures under the auditor's direction, which makes this choice tempting. But SAS 146 expressly excludes them from the engagement team.\n\n**The partner who performs the engagement quality review of the audit.** The engagement quality reviewer evaluates the team's significant judgments and is, by design, not a member of the engagement team. Standing outside it is what keeps the review objective.\n\nThe phrase \"as revised for quality management and for group audits\" points to SAS 146 and SAS 149, the two standards that settle the question.",
+      "followups": [
+        "Who directs and supervises a component auditor's work?",
+        "When is SAS 149 eligible for testing on the exam?",
+        "What does the engagement partner confirm about team resources?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00162.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who belongs to the engagement team under GAAS as revised by SAS 146 and SAS 149.\n\nThe idea: the engagement team is the group the engagement partner directs, supervises, and takes responsibility for. SAS 146, which rewrote AU-C 220, draws the line by what people do rather than where they work.\n\nThe rule: the engagement team is all partners and staff performing the engagement and anyone else who performs audit procedures on it, wherever they work, but not:\n\n- the auditor's external specialists; or\n- internal auditors who provide direct assistance.\n\nThe engagement quality reviewer is outside the team as well, because the review is an objective evaluation of the team's judgments.\n\n| Person | On the engagement team? |\n|---|---|\n| Firm partners and staff performing the engagement | Yes |\n| Component auditor from another firm, performing audit procedures for the group | Yes, under SAS 149 |\n| External specialist, such as a valuation specialist | No |\n| Internal auditor providing direct assistance | No |\n| Engagement quality reviewer | No |\n\nThe definition matters most in group audits. Under SAS 149, eligible for testing January 1, 2027, component auditors are members of the engagement team and work under the group engagement partner's direction, supervision, and review.\n\nFor Grizzly's group audit, the component auditor from another firm performs audit procedures on a subsidiary for the group, so that person is a member of the team. See [Quality Management on the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#quality-management-on-the-engagement).",
+      "followups": [
+        "What responsibilities does the group engagement partner have?",
+        "When did the revised AU-C 220 take effect?",
+        "Which PCAOB standards cover the issuer engagement team?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00162.mcq-explain-choices": 1,
+    "MCQ-AUD-00162.mcq-concept": 1,
+    "MCQ-AUD-00162.mcq-remember": 1
+  }
+}

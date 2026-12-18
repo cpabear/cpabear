@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01049",
+  "hash": "a4d204f1c83c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01049.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $15,000. A loss on a sale between related parties is disallowed, and the buyer may use it later only to reduce a gain when it sells to an unrelated party.\n\n**$0; $15,000.** This is the answer. Owen owns 80% of Kodiak, more than 50%, so Owen and Kodiak are related parties under §267. Owen's $20,000 loss ($70,000 - $90,000) is disallowed. Kodiak takes a cost basis of $70,000 and later sells for $105,000, a $35,000 realized gain. It reduces that gain by Owen's $20,000 disallowed loss and recognizes $15,000.\n\n**$0; $35,000.** This disallows Owen's loss but then forgets it. When the related buyer later sells to an unrelated party at a gain, it may use the seller's disallowed loss to reduce that gain, though not below zero.\n\n**$20,000; $15,000.** This uses the loss twice: Owen deducts it, and Kodiak also uses it to reduce its gain. The loss is disallowed to Owen, and the only relief is the buyer's use of it against a later gain.\n\n**$20,000; $35,000.** This treats Owen and Kodiak as unrelated because a corporation is a separate taxpayer. Section 267 treats an individual and a corporation in which the individual owns, directly or indirectly, more than 50% of the stock as related parties.\n\n| Step | Amount |\n|---|---:|\n| Owen's realized loss ($70,000 - $90,000) | ($20,000) |\n| Owen's deductible loss | $0 |\n| Kodiak's realized gain ($105,000 - $70,000) | $35,000 |\n| Less Owen's disallowed loss | (20,000) |\n| Kodiak's recognized gain | $15,000 |",
+      "followups": [
+        "What if Kodiak had sold the land for $80,000?",
+        "What if Owen owned exactly 50% of Kodiak?",
+        "Is a sale to Owen's brother-in-law a related party sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01049.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests §267, which disallows losses on sales between related parties. The idea is that a loss on a sale within a family, or to one's own controlled corporation, may not be a real economic loss, since the property stays in the group. So the seller cannot deduct it, but the buyer gets a limited benefit when the property later leaves the group.\n\nThe rule: a loss on a sale or exchange between related parties is disallowed. Related parties include family members (a spouse, siblings, ancestors, and lineal descendants) and an individual and a corporation in which the individual owns, directly or indirectly, more than 50% of the stock. The buyer takes a cost basis. If the buyer later sells to an unrelated party at a gain, it may use the seller's disallowed loss to reduce that gain, but not below zero. The disallowed loss never creates or increases a loss for the buyer.\n\nOwen owns 80% of Kodiak, so his $20,000 loss on the sale to Kodiak is disallowed. Kodiak's basis is its $70,000 cost, and its sale for $105,000 produces a $35,000 gain. Kodiak reduces that gain by the $20,000 disallowed loss and recognizes $15,000. Because Kodiak's gain is larger than the disallowed loss, the whole loss is used.\n\nSee [Related Party Losses (§267)](/reg/property-transactions/gains-and-losses#related-party-losses-267).",
+      "followups": [
+        "Which family members are related parties under §267?",
+        "What happens if the buyer later sells at a loss?",
+        "How does this differ from the wash sale rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01049.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the relationship.** Owen owns 80% of Kodiak, more than 50%, so they are related parties.\n2. **Compute and disallow Owen's loss.** $70,000 - $90,000 = ($20,000), which is disallowed, so Owen deducts $0.\n3. **Set Kodiak's basis.** Its cost, $70,000.\n4. **Compute Kodiak's realized gain.** $105,000 - $70,000 = $35,000.\n5. **Apply the disallowed loss.** $35,000 - $20,000 = $15,000 recognized gain.\n\nThe answer is $0; $15,000. On the exam, track the disallowed loss as a separate number until the related buyer sells to an outsider.",
+      "followups": [
+        "What if Kodiak had sold the land for $75,000?",
+        "What if Owen had sold the land to his daughter?",
+        "What if Kodiak later sold the land for $60,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01049.mcq-explain-choices": 1,
+    "MCQ-REG-01049.mcq-concept": 1,
+    "MCQ-REG-01049.mcq-steps": 1
+  }
+}

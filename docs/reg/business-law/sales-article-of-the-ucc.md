@@ -1,0 +1,1018 @@
+---
+uid: reg-sales-article-of-the-ucc
+---
+
+# Sales Article of the UCC
+
+## Overview {/* #overview */}
+
+**Article 2 of the Uniform Commercial Code (UCC)**, the Sales Article, governs contracts for the sale of **goods**: tangible, movable personal property. It does not cover services, real estate, or intangibles such as stocks, which remain under common law or other statutes. Article 2 was written to make trade easier, so it fills gaps and relaxes several strict common law rules, especially for **merchants**. This chapter follows a sale from formation through performance: forming the contract, the defenses that can block enforcement, delivery and risk of loss, warranties, remedies for breach, and the rule that protects buyers from merchants. The general contract rules it modifies are in [Contracts](./contracts.md).
+
+When a contract mixes goods and services, courts apply the **predominant purpose test**. If the main purpose is to buy goods, Article 2 governs the whole contract; if it is to buy services, common law governs.
+
+> **Example:** Panda Industries hires a contractor to supply and install a custom HVAC system. If the unit is the main thing Panda is paying for and installation is incidental, the UCC applies. If the job is mostly skilled labor with a modest amount of equipment, common law applies.
+
+The **2022 amendments** to the UCC, now adopted by most states, soften the all-or-nothing result for these **hybrid transactions**. If the goods predominate, Article 2 still governs the whole contract. If the services predominate, the Article 2 rules that relate mainly to the goods still apply to the goods part of the deal. In the HVAC example, the UCC warranties would cover the unit itself even if the installation work predominates.
+
+<MultipleChoice id="MCQ-REG-00225">
+
+Bear Co. contracts with Cub Systems for a security system for its warehouse. Cub will supply cameras and control equipment priced at \$42,000 and install them in one day for \$8,000. Before installation, the parties disagree about whether Bear may reject equipment that has a minor defect. Which law governs the contract?
+
+- [o] The UCC governs the entire contract.
+  > The equipment is the main thing Bear is paying for, and installation is incidental, so under the predominant purpose test Article 2 governs the whole contract.
+- Common law governs the entire contract.
+  > Common law governs a mixed contract only when its main purpose is services. Here the goods account for most of the price, and the installation takes one day.
+- The UCC governs the equipment, and common law governs the installation.
+  > The 2022 amendments split a hybrid contract only when the services predominate. When the goods predominate, Article 2 governs the entire contract.
+- The UCC governs the entire contract only if Cub is a merchant.
+  > Article 2 applies to every sale of goods, by merchants and non-merchants alike. Merchant status triggers only certain special rules within it.
+
+When a contract mixes goods and services, courts apply the predominant purpose test. Cub's cameras and control equipment make up \$42,000 of the \$50,000 price, and installation is a one-day job, so the main purpose is to buy goods and Article 2 governs the whole contract, including the perfect tender rule that will decide whether Bear may reject the equipment. The 2022 amendments change the result only for a hybrid contract in which the services predominate.
+
+</MultipleChoice>
+
+### Merchants {/* #merchants */}
+
+A **merchant** is a party who deals in goods of the kind sold or who holds itself out as having special knowledge or skill about them. Several Article 2 rules apply only to merchants:
+
+| Rule | Merchant | Non-Merchant |
+|---|---|---|
+| **Firm offer** | A signed written offer can be irrevocable without consideration | Does not apply |
+| **Additional terms in an acceptance** | Become part of the contract between merchants, unless an exception applies | Are only proposals |
+| **Written confirmation** | Can satisfy the Statute of Frauds against a merchant who receives it and does not object | Does not apply |
+| **Implied warranty of merchantability** | Given by a merchant seller | Not given |
+
+Bear Co., a dealer in office furniture, is a merchant when it sells desks. When it sells its old delivery van, it is likely not a merchant for that sale, because it does not deal in vehicles.
+
+Every party to a sales contract, merchant or not, must act in **good faith**, which the current UCC defines as honesty in fact and the observance of reasonable commercial standards of fair dealing. (Older versions applied the fair-dealing part only to merchants, and a few states still do.)
+
+---
+
+## Forming the Contract {/* #forming-the-contract */}
+
+The UCC lets a contract form whenever the parties show they intended one, even if some terms are missing.
+
+### Open Terms {/* #open-terms */}
+
+A contract for the sale of goods does not fail for indefiniteness if the parties intended to contract and there is a reasonably certain basis for a remedy. The UCC supplies missing terms:
+
+- An open **price** becomes a reasonable price at the time of delivery.
+- Open **delivery**, **place**, and **payment** terms are filled by UCC gap-fillers (for example, payment is due at the time and place the buyer receives the goods).
+- **Quantity** is the one term that generally must be stated. **Output** and **requirements** contracts are the exception: the quantity is whatever the seller produces or the buyer needs, in good faith.
+
+<MultipleChoice id="MCQ-REG-00226">
+
+Kodiak Inc. and Grizzly Inc., both merchants, sign a written agreement under which Grizzly will buy from Kodiak all the packing foam it requires for its shipping operations over the next 12 months. The agreement says nothing about price, the place of delivery, or the time of payment. Before the first delivery, the market price of packing foam rises, and Kodiak claims that no contract exists. Which of the following is correct?
+
+- No contract was formed, because the agreement states no quantity.
+  > Quantity is generally required, but a requirements contract is the exception: the quantity is whatever Grizzly needs in good faith.
+- No contract was formed, because the parties never agreed on a price.
+  > Under the UCC, a sales contract does not fail for an open price when the parties intended to contract. The UCC supplies a reasonable price.
+- A contract was formed, at the market price on the day the agreement was signed.
+  > The UCC fills an open price with a reasonable price at the time of delivery, not at the time the contract was made.
+- [o] A contract was formed, at a reasonable price at the time of each delivery.
+  > The parties intended to contract, and the requirements term supplies the quantity. The UCC fills the open price with a reasonable price at the time of delivery.
+
+A contract for the sale of goods does not fail for indefiniteness if the parties intended to contract and there is a reasonably certain basis for a remedy. Quantity is the one term that generally must be stated, but in a requirements contract the quantity is whatever the buyer needs in good faith. The UCC supplies the missing terms: a reasonable price at the time of delivery, and gap-fillers for the place of delivery and the time of payment. A rise in the market price does not let Kodiak escape the contract.
+
+</MultipleChoice>
+
+### Merchant's Firm Offer {/* #merchants-firm-offer */}
+
+At common law, an offer can be revoked at any time before acceptance unless the offeree paid to keep it open. Under the UCC, an offer is **irrevocable without consideration** if it is made by a **merchant**, in a **signed writing**, that **assures** the offer will be held open. It stays open for the time stated, or a reasonable time if none is stated, but never more than **3 months**.
+
+> **Example:** Polar Co., a merchant, sends Bear Co. a signed letter promising to hold its offer open for 6 months. The offer is firm for only **3 months**. After that, Polar Co. may revoke it at any time before Bear Co. accepts.
+
+<MultipleChoice id="MCQ-REG-00227">
+
+On February 1, Polar Co., an office furniture dealer, sent Bear Co. a signed letter offering to sell 500 desks at \$300 each and promising to keep the offer open until September 1. Bear gave nothing in exchange for the promise. On June 10, Polar notified Bear that it was revoking the offer, and on June 20, Bear tried to accept it. Which of the following is correct?
+
+- [o] No contract was formed, because the offer was firm for only 3 months.
+  > A merchant's signed firm offer cannot stay irrevocable for more than 3 months, so Polar was free to revoke after May 1. The June 10 revocation ended the offer before Bear accepted.
+- No contract was formed, because Bear paid nothing to keep the offer open.
+  > A merchant's firm offer needs no consideration. Had Polar tried to revoke on April 10, the offer would still have been open, so the lack of payment is not why the contract failed.
+- A contract was formed, because the offer was firm until September 1.
+  > The UCC caps the irrevocable period at 3 months, whatever period the offer states. After May 1, the offer could be revoked like any other.
+- A contract was formed, because a merchant's signed offer cannot be revoked.
+  > A firm offer is irrevocable only for the time stated or a reasonable time, and never for more than 3 months. After that it can be revoked.
+
+Polar is a merchant, its offer was a signed writing, and it gave assurance that the offer would be held open, so it was a firm offer that needed no consideration. But the irrevocable period cannot exceed 3 months, so the offer was firm only through May 1. After that, it remained open but could be revoked at any time before acceptance. Polar's June 10 revocation was effective when Bear received it, so Bear's June 20 acceptance came too late.
+
+</MultipleChoice>
+
+### Acceptance and the Battle of the Forms {/* #acceptance-and-the-battle-of-the-forms */}
+
+The UCC rejects the common law mirror image rule. Under **UCC §2-207**, a definite and timely expression of acceptance is an acceptance **even if it adds or changes terms**, unless it is expressly conditioned on the offeror's agreement to those terms. What happens to the additional terms depends on who the parties are:
+
+- **Between merchants**, additional terms automatically become part of the contract **unless** (1) the offer expressly limits acceptance to its terms, (2) the new terms **materially alter** the contract, or (3) the offeror objects within a reasonable time.
+- **If either party is not a merchant**, additional terms are only **proposals** and become part of the contract only if the offeror agrees.
+
+> **Example:** Kodiak Inc. offers to sell 500 units of inventory to Salmon Entertainment at \$20 each. Salmon replies, "We accept; delivery to our loading dock by 8 a.m." Both are merchants, and the delivery-time term does not materially alter the deal, so it becomes part of the contract unless Kodiak objects within a reasonable time. A new term requiring arbitration of all disputes is more likely to be a material alteration that does not become part of the contract without Kodiak's agreement.
+
+<MultipleChoice id="MCQ-REG-00228">
+
+Polar Co., an appliance dealer, sends Ann a signed written offer to sell her a refrigerator for her home for \$1,800. Ann replies in writing: "I accept your offer. Delivery and installation are to be free." Polar does not respond to the new term. Which of the following is correct?
+
+- No contract was formed, because Ann's reply did not match the offer.
+  > This is the common law mirror image rule. Under the UCC, a definite expression of acceptance forms a contract even though it adds terms.
+- A contract was formed, and it includes free installation unless Polar objects.
+  > Only between merchants does an additional term become part of the contract unless the offeror objects. Ann is buying for her home, so she is not a merchant.
+- A contract was formed, and it includes free installation because Polar is a merchant.
+  > The rule that adds new terms to the contract applies only between merchants. One merchant party is not enough.
+- [o] A contract was formed, and free installation is part of it only if Polar agrees.
+  > Because Ann is not a merchant, her additional term is only a proposal. The contract is on Polar's terms unless Polar accepts the proposal.
+
+Under UCC §2-207, Ann's definite and timely acceptance formed a contract even though it added a term, because it was not expressly conditioned on Polar's agreement to that term. What happens to the added term depends on the parties. Between merchants, it would become part of the contract unless an exception applied. Because Ann is a consumer, the free delivery and installation term is only a proposal for an addition to the contract, and it becomes part of the deal only if Polar agrees. Polar's silence is not agreement.
+
+</MultipleChoice>
+
+### Acceptance by Shipment {/* #acceptance-by-shipment */}
+
+Unless the offer requires a particular method, a seller may accept an offer to buy goods for prompt shipment by **promising to ship** or by **promptly shipping**. Shipping **nonconforming goods** is both an acceptance and a breach, unless the seller notifies the buyer that the shipment is only an **accommodation**. In that case the shipment is a counteroffer, which the buyer may accept or reject.
+
+<MultipleChoice id="MCQ-REG-00229">
+
+Kodiak Inc. sends Polar Co. a purchase order for 500 blue storage bins at \$12 each, for prompt shipment. Polar is out of blue bins and promptly ships 500 green bins without any explanation. Which of the following is correct?
+
+- Polar's shipment was a counteroffer that Kodiak may accept or reject.
+  > A shipment of nonconforming goods is a counteroffer only if the seller notifies the buyer that it is offered as an accommodation. Polar sent no such notice.
+- [o] Polar's shipment was an acceptance and also a breach of the contract.
+  > Prompt shipment accepts an offer to buy goods for prompt shipment. Because the bins do not conform and Polar gave no accommodation notice, the same shipment breaches the contract.
+- No contract was formed, because Polar never promised to ship blue bins.
+  > A seller may accept an order for prompt shipment by shipping, without any promise. Shipping formed the contract.
+- A contract was formed, and Kodiak must keep the green bins at a fair price.
+  > Under the perfect tender rule, Kodiak may reject goods that fail to conform in any respect and may also recover damages for the breach.
+
+An offer to buy goods for prompt shipment may be accepted either by a prompt promise to ship or by prompt shipment. A shipment of nonconforming goods is both an acceptance and a breach unless the seller seasonably notifies the buyer that it is offered only as an accommodation, in which case it is a counteroffer. Polar shipped green bins without explanation, so a contract was formed and breached at once. Kodiak may reject the bins and pursue its remedies for breach.
+
+</MultipleChoice>
+
+### Modifications {/* #modifications */}
+
+A good-faith agreement to **modify** a contract for the sale of goods needs **no new consideration**, unlike at common law.
+
+> **Example:** Grizzly Inc. agrees to buy 1,000 widgets from Panda Industries at \$10 each. A shortage of raw materials raises Panda's costs, and the parties agree to raise the price to \$12. The modification is enforceable without new consideration because it was made in good faith. (If the modified contract is for \$500 or more, it must also satisfy the Statute of Frauds.)
+
+### Auctions {/* #auctions */}
+
+An auction is **with reserve** unless announced otherwise, meaning the auctioneer may withdraw the goods at any time before the hammer falls. In an auction **without reserve**, the goods cannot be withdrawn once bidding starts. Each bid is an offer, the fall of the hammer is the acceptance, and a bidder may retract a bid before the hammer falls.
+
+<MultipleChoice id="MCQ-REG-00230">
+
+At an auction announced as "without reserve," the auctioneer calls for bids on a used forklift owned by Polar Co. Bear Co. bids \$5,000, and no one bids higher. Unhappy with the price, the auctioneer withdraws the forklift before the hammer falls. Which of the following is correct?
+
+- [o] Bear can buy the forklift for \$5,000, because there was no reserve.
+  > In an auction without reserve, goods cannot be withdrawn once a bid has been made after the call for bids, so Bear, the highest bidder, can enforce the sale.
+- No sale occurred, because the hammer never fell to accept Bear's bid.
+  > The hammer normally completes a sale, but in an auction without reserve the auctioneer cannot avoid a sale by withdrawing the goods after a bid is made.
+- No sale occurred, because goods may be withdrawn until the hammer falls.
+  > That is the rule for an auction with reserve, which is the default only when the auction is not announced as without reserve.
+- Bear can buy the forklift for \$5,000 only if Polar is a merchant.
+  > The auction rules apply to every seller. Whether Polar is a merchant does not matter.
+
+An auction is with reserve unless it is announced otherwise. In an auction with reserve, the auctioneer may withdraw the goods at any time before the hammer falls. In an auction without reserve, once the auctioneer calls for bids and a bid is made, the goods cannot be withdrawn. This auction was announced as without reserve and Bear made the only bid, so Bear can buy the forklift for \$5,000. Bear itself could have retracted its bid before the hammer fell, but the auctioneer could not withdraw the goods.
+
+</MultipleChoice>
+
+---
+
+## Defenses to Enforcement {/* #defenses-to-enforcement */}
+
+### Statute of Frauds {/* #statute-of-frauds */}
+
+A contract for the sale of goods for **\$500 or more** is enforceable only if there is a **writing** sufficient to show that a contract was made, **signed** by the party against whom enforcement is sought. The writing must state the **quantity**, and the contract is enforceable only up to that quantity. Other terms may be missing.
+
+Four exceptions, remembered as **SWAP**, make an oral contract enforceable:
+
+| Exception | Rule |
+|---|---|
+| **S**pecially manufactured goods | Goods made for the buyer that are not suitable for sale to others, once the seller has substantially begun making them or committed to buy them |
+| **W**ritten confirmation between merchants | A confirmation sent within a reasonable time that is sufficient against the sender binds a merchant recipient who has reason to know its contents, unless the recipient objects in writing within **10 days** |
+| **A**dmission | The party against whom enforcement is sought admits in court (in pleadings or testimony) that a contract was made, up to the quantity admitted |
+| **P**erformance | Goods that have been **received and accepted**, or for which **payment** has been made and accepted, but only for that quantity |
+
+> **Example:** Honey Security, a merchant, orally agrees to buy \$5,000 of surveillance cameras from Polar Co., also a merchant. Polar Co. sends a signed written confirmation. If Honey Security does not object in writing within **10 days**, the contract is enforceable against it, even though Honey Security signed nothing.
+
+<MultipleChoice id="MCQ-REG-00231">
+
+Polar Co. and Bear Co., both merchants, orally agree that Polar will sell Bear 1,000 standard storage bins at \$10 each. Later that day, Bear's purchasing manager sends Polar a signed email: "Confirming our order of 600 storage bins at \$10 each." Polar signs nothing. Polar delivers 400 bins, which Bear accepts, and Bear then refuses to take any more, arguing that the Statute of Frauds bars enforcement. What is the largest amount of the contract that Polar can enforce against Bear?
+
+- \$0
+  > The writing must be signed by the party against whom enforcement is sought. That is Bear, which signed the email, so Polar's own lack of a signature does not matter.
+- \$4,000
+  > This enforces the contract only for the 400 bins Bear received and accepted. Bear's signed email is also a writing, and it supports enforcement up to 600 bins.
+- [o] \$6,000
+  > Bear's signed email is a writing sufficient against Bear, and it makes the contract enforceable up to the quantity it states: 600 bins × \$10.
+- \$10,000
+  > This is the full oral deal. A writing makes a contract enforceable only up to the quantity shown in it, which is 600 bins, not 1,000.
+
+A contract for the sale of goods for \$500 or more is enforceable only if a writing signed by the party against whom enforcement is sought shows that a contract was made, and only up to the quantity the writing states. Bear's signed email confirms an order of 600 bins, so the contract is enforceable against Bear up to 600 × \$10 = \$6,000. The 400 bins Bear received and accepted are within that amount; the performance exception alone would have covered only \$4,000.
+
+</MultipleChoice>
+
+#### The Parol Evidence Rule Under the UCC {/* #the-parol-evidence-rule-under-the-ucc */}
+
+Once the parties put their deal in a final writing, the **parol evidence rule** limits what else they can prove about it. Article 2 has its own version, which lets in more outside evidence than the common law rule described in [Contracts](./contracts.md#the-parol-evidence-rule).
+
+A writing the parties intended as the final expression of the terms it covers **cannot be contradicted** by evidence of an earlier agreement or of an oral agreement made at the same time. It **can be explained or supplemented**, though, in two ways:
+
+- By **course of performance** (how the parties have performed this contract), **course of dealing** (how they dealt with each other under earlier contracts), and **usage of trade** (a practice regularly observed in the trade). This evidence is admitted even when the writing is meant to be complete, because the parties are assumed to have written against that background.
+- By evidence of **consistent additional terms**, unless the court finds that the writing was intended as a complete and exclusive statement of all the terms.
+
+When these sources conflict, express terms control over course of performance, course of performance over course of dealing, and course of dealing over usage of trade.
+
+> **Example:** Polar Co. signs a contract to sell Bear Co. 1,000 crates of apples at \$25 a crate. The writing says nothing about the size of the apples. Polar may prove that in the apple trade, a crate of this grade means apples at least 2.5 inches across. Bear may not prove an oral agreement, made the day before signing, that the price would be \$20 a crate.
+
+<MultipleChoice id="MCQ-REG-00232">
+
+Kodiak Inc. and Grizzly Inc., both lumber dealers, sign a written contract for Kodiak to sell Grizzly 10,000 board feet of pine at \$4 per board foot. The writing states that it is the parties' complete and exclusive agreement, and it says nothing about how dry the lumber must be. In a later dispute, Grizzly offers four kinds of evidence. Which of them is admissible?
+
+- [o] Proof that in the lumber trade, pine sold this way is kiln-dried
+  > Usage of trade can explain or supplement even a complete and exclusive writing, because the parties are assumed to have contracted against it.
+- Proof of an oral agreement, made before signing, to a price of \$3.50
+  > An earlier agreement cannot contradict a final writing, and a different price contradicts the \$4 price in the writing.
+- Proof of an oral agreement, made at signing, that delivery would be free
+  > A consistent additional term may supplement a writing only if the writing was not intended as a complete and exclusive statement. This one was.
+- Proof of an earlier email agreement to a quantity of 12,000 board feet
+  > An earlier agreement, written or oral, cannot contradict the quantity in the final writing.
+
+Under Article 2's parol evidence rule, a final writing cannot be contradicted by an earlier agreement or an oral agreement made at the same time, so the lower price and larger quantity are out. Evidence of consistent additional terms may supplement a writing, but not one intended as complete and exclusive, so the free-delivery term is out too. Course of dealing and usage of trade, however, can explain or supplement even a complete writing, so proof that pine sold this way in the lumber trade is kiln-dried is admissible.
+
+</MultipleChoice>
+
+### Other Defenses {/* #other-defenses */}
+
+The general contract defenses, such as **fraud**, **duress**, and **mistake**, apply to sales of goods as well. Two rules are specific to Article 2:
+
+- **Unconscionability.** A court may refuse to enforce a contract or clause that was grossly unfair when the contract was made.
+- **Statute of limitations.** A suit for breach of a sales contract must be brought within **4 years** after the breach occurs, which for a breach of warranty is usually when the goods are delivered, whether or not the buyer knows of the breach. The parties may shorten the period to as little as **1 year** but may not lengthen it.
+
+<MultipleChoice id="MCQ-REG-00233">
+
+On January 15, Year 1, Kodiak Inc. contracts to buy a packaging machine from Polar Co. The contract shortens the statute of limitations for any breach to 2 years. Polar delivers the machine on March 1, Year 1. On August 1, Year 1, Kodiak discovers that the machine did not meet the contract's specifications when it was delivered, which breaches Polar's express warranty. What is the last day on which Kodiak can sue Polar for the breach of warranty?
+
+- January 15, Year 3
+  > This measures the period from the day the contract was made. A breach of warranty occurs when the seller tenders delivery, March 1, Year 1.
+- [o] March 1, Year 3
+  > The parties validly shortened the period to 2 years, and a breach of warranty occurs on delivery, so the period runs from March 1, Year 1.
+- August 1, Year 3
+  > This starts the period when Kodiak discovered the defect. Under the UCC, a breach of warranty occurs on delivery whether or not the buyer knows of it.
+- March 1, Year 5
+  > This applies the usual 4-year period. The parties may shorten it to as little as 1 year, so their 2-year term controls.
+
+A suit for breach of a sales contract must be brought within 4 years after the breach, and the parties may shorten the period to no less than 1 year. Kodiak and Polar agreed on 2 years, which is valid. A breach of warranty occurs when delivery is tendered, regardless of when the buyer discovers it, unless the warranty explicitly extends to future performance. Polar delivered the nonconforming machine on March 1, Year 1, so Kodiak must sue by March 1, Year 3.
+
+</MultipleChoice>
+
+### Commercial Impracticability {/* #commercial-impracticability */}
+
+A seller is excused from delivering if performance becomes **commercially impracticable** because of an event whose nonoccurrence was a basic assumption of the contract. The defense is narrow. An increase in cost alone, even a large one, is usually not enough, because sellers are expected to bear ordinary market risk.
+
+> **Example:** A government embargo cuts off the raw materials Panda Industries needs to fill an order. Panda may be excused under impracticability. If the price of those materials merely doubles, Panda generally is **not** excused.
+
+If an agreed method of delivery becomes unavailable, a **commercially reasonable substitute** must be offered and accepted if one exists.
+
+<MultipleChoice id="MCQ-REG-00234">
+
+Panda Industries, an ore dealer, contracts to deliver 5,000 tons of copper ore to Bear Co. over the next year at a fixed price. The contract states that Panda will obtain the ore only from the Ridge Mine, which Panda does not own, and will ship it by rail. Which of the following events is most likely to excuse Panda's performance as commercially impracticable?
+
+- [o] The Ridge Mine, the contract's sole source of the ore, floods and closes for good
+  > Both parties assumed the Ridge Mine would keep operating, because the contract names it as the only source. Its permanent closing is the kind of event the defense covers.
+- The price the Ridge Mine charges for the ore triples because of a worldwide shortage
+  > An increase in cost, even a large one, is a market risk a fixed-price seller is expected to bear. It is usually not enough to excuse performance.
+- The rail line named for delivery closes, but trucks can deliver at slightly higher cost
+  > When an agreed method of delivery becomes unavailable, a commercially reasonable substitute must be used if one exists. Trucks are such a substitute.
+- Panda runs short of cash and cannot pay the Ridge Mine for the ore
+  > A seller's own financial trouble is not an event whose nonoccurrence was a basic assumption of the contract. Panda bears that risk.
+
+A seller is excused when performance becomes commercially impracticable because of an event whose nonoccurrence was a basic assumption of the contract. The parties named the Ridge Mine as the only source of the ore, so its continued operation was such an assumption, and its permanent closing excuses Panda. A sharp rise in cost and the seller's own financial problems are risks the seller bears, and the loss of the agreed rail route requires Panda to use a reasonable substitute such as trucks, not stop performing.
+
+</MultipleChoice>
+
+---
+
+## Delivery, Risk of Loss, and Title {/* #delivery-risk-of-loss-and-title */}
+
+### Delivery Terms {/* #delivery-terms */}
+
+Unless the parties agree otherwise, the seller's basic duty is to make the goods available at the **seller's place of business** and notify the buyer. When a carrier is involved, the contract is either a shipment contract or a destination contract, and a **shipment contract is presumed**.
+
+| Term | Meaning |
+|---|---|
+| **Shipment contract** | The seller must deliver the goods to a carrier and arrange reasonable transportation |
+| **Destination contract** | The seller must deliver the goods to a specified destination |
+| **FOB shipping point** | A shipment contract |
+| **FOB destination** | A destination contract |
+| **FAS (free alongside ship)** | A shipment contract: the seller delivers the goods alongside the named vessel |
+| **CIF (cost, insurance, and freight)** | A shipment contract, even though the seller pays the freight and insurance to the destination |
+
+### Identification {/* #identification */}
+
+**Identification** occurs when specific goods are designated as the goods the contract covers. It gives the buyer an **insurable interest** in them. Existing goods are identified when the contract is made, unless the parties agree otherwise. Future goods are identified when the seller ships, marks, or otherwise designates them, and crops and unborn animals when they are planted or conceived.
+
+<MultipleChoice id="MCQ-REG-00235">
+
+On May 1, Bear Co. contracts to buy 500 standard display racks from Kodiak Inc., which has not yet made them. On June 1, Kodiak finishes a production run of 2,000 racks of that model for many customers. On June 5, Kodiak tags 500 of the finished racks with Bear's name and sets them aside. Kodiak ships those racks to Bear on June 10. On what date did Bear first have an insurable interest in the racks?
+
+- May 1
+  > Goods are identified when the contract is made only if they already exist. The racks had not been made on May 1, so they were future goods.
+- June 1
+  > Making the racks did not identify any of them as Bear's. The run of 2,000 racks was for many customers, and none was yet designated for Bear.
+- [o] June 5
+  > Future goods are identified when the seller ships, marks, or otherwise designates them, and tagging 500 racks with Bear's name came first.
+- June 10
+  > Shipment is one way to identify future goods, but Kodiak had already identified the racks by marking them for Bear five days earlier.
+
+Identification occurs when specific goods are designated as the goods the contract covers, and it gives the buyer an insurable interest in them. Existing goods are identified when the contract is made. Future goods, such as racks not yet built, are identified when the seller ships, marks, or otherwise designates them. Kodiak first designated specific racks for Bear when it tagged them with Bear's name on June 5, so Bear's insurable interest arose that day.
+
+</MultipleChoice>
+
+### Risk of Loss {/* #risk-of-loss */}
+
+**Risk of loss** is the question of who bears the loss if the goods are damaged or destroyed without anyone's fault. The parties can allocate it by agreement. If they do not, these rules apply:
+
+| Situation | Risk Passes to the Buyer When |
+|---|---|
+| **Shipment contract** | The seller delivers the goods to the **carrier** |
+| **Destination contract** | The goods are **tendered at the destination** |
+| **Goods held by a bailee**, such as a warehouse, to be picked up without being moved | The buyer receives a **negotiable document of title** covering the goods, or the bailee **acknowledges** the buyer's right to them |
+| **No carrier, merchant seller** | The buyer **receives** the goods |
+| **No carrier, non-merchant seller** | The seller **tenders** delivery (makes the goods available) |
+
+> **Example:** Bear Co., a merchant, sells office furniture to a customer who will pick it up. Bear Co. calls to say the furniture is ready, but a fire destroys it overnight before the customer arrives. Bear Co. bears the loss, because a merchant seller keeps the risk until the buyer actually receives the goods.
+
+A party that **breaches** may bear the risk of loss even when it would otherwise have passed:
+
+- If the seller ships **nonconforming goods** that the buyer may reject, the risk stays with the seller until the seller cures the defect or the buyer accepts the goods.
+- If the **buyer** breaches (for example, by repudiating) after conforming goods have been identified, the buyer bears the risk for a commercially reasonable time, to the extent the seller's insurance does not cover the loss.
+
+> **Example:** Kodiak Inc. ships nonconforming goods to Grizzly Inc. under a shipment contract, and the goods are damaged in transit. Risk would normally pass to Grizzly at the carrier, but because Kodiak's shipment was nonconforming, Kodiak bears the loss.
+
+<MultipleChoice id="MCQ-REG-00236">
+
+Kodiak Inc. contracts to sell 200 security cameras to Bear Co. for \$40,000, "CIF Bear's city." As the term requires, Kodiak pays the freight and buys insurance for the shipment. Kodiak delivers conforming cameras to a carrier, and they are destroyed in a highway accident on the way, through no fault of either party. Who bears the risk of loss?
+
+- Kodiak, because it paid the freight and insurance to Bear's city
+  > CIF means the price includes cost, insurance, and freight, but it is still a shipment contract. The insurance Kodiak bought protects Bear, which bears the risk in transit.
+- [o] Bear, because risk passed when the goods went to the carrier
+  > A CIF contract is a shipment contract, so the risk of loss passed to Bear when Kodiak delivered conforming goods to the carrier.
+- Kodiak, because Bear never received the goods
+  > Receipt decides the question only when no carrier is involved and the seller is a merchant. Here the goods were shipped by carrier.
+- Kodiak, because title had not yet passed to Bear
+  > In a shipment contract, title also passes when the goods are delivered to the carrier. In any case, risk of loss under the UCC does not depend on who holds title.
+
+Unless the parties agree otherwise, a contract that requires the seller to ship goods by carrier is a shipment contract, and FOB shipping point, FAS, and CIF terms all create one. In a shipment contract, risk passes to the buyer when the seller delivers conforming goods to the carrier. The goods were lost after that point, so Bear bears the loss and must still pay the \$40,000; it can claim on the insurance Kodiak bought for the shipment.
+
+</MultipleChoice>
+
+### Sale on Approval and Sale or Return {/* #sale-on-approval-and-sale-or-return */}
+
+| Feature | Sale on Approval | Sale or Return |
+|---|---|---|
+| **Purpose** | The buyer takes the goods to **try them**, usually as a consumer | The buyer takes the goods to **resell** them, usually as a merchant |
+| **Title and risk** | Stay with the **seller** until the buyer approves | Pass to the **buyer** on delivery |
+| **Buyer's creditors** | Cannot reach the goods before approval | Can reach the goods while the buyer holds them |
+| **Return** | At the seller's risk and expense | At the buyer's risk and expense |
+
+<MultipleChoice id="MCQ-REG-00237">
+
+Polar Co., a jacket maker, delivers 200 jackets to Grizzly Inc., a clothing retailer, on "sale or return" terms: Grizzly may resell them and return any unsold jackets within 90 days. Before Grizzly sells any of them, one of its creditors obtains a court judgment against Grizzly and has the sheriff seize the jackets. Polar claims the jackets are still its property. Who has the better claim to the jackets?
+
+- Polar, because title stays with the seller until the buyer approves the goods
+  > Title stays with the seller in a sale on approval, where a buyer takes goods to try them. Here a merchant took the goods to resell them, which is a sale or return.
+- Polar, because Grizzly still had the right to return the unsold jackets
+  > The right to return does not keep the goods from Grizzly's creditors. In a sale or return, title passes to the buyer on delivery and returns to the seller only if the goods are returned.
+- Polar, because Grizzly has not yet paid for any of the jackets
+  > Payment does not decide who holds title. Unless the parties agree otherwise, title passes on delivery, paid for or not.
+- [o] Grizzly's creditor, because the jackets are in Grizzly's possession
+  > Goods held on sale or return are subject to the claims of the buyer's creditors while they are in the buyer's possession.
+
+A sale or return is a sale to a buyer who takes the goods mainly to resell them, with the right to return those not sold. Title and risk pass to the buyer on delivery, and while the buyer has the goods, its creditors can reach them. A sale on approval, where the buyer takes the goods mainly to use or try them, works the other way. Grizzly, a retailer, took the jackets to resell them, so its creditor prevails over Polar.
+
+</MultipleChoice>
+
+### Passage of Title {/* #passage-of-title */}
+
+Unless the parties agree otherwise, title passes when the seller **completes physical delivery**: at the carrier in a shipment contract, and at the destination in a destination contract. If the goods are not to be moved, title passes when the seller delivers a document of title or, if there is none, when the contract is made, provided the goods are identified.
+
+<MultipleChoice id="MCQ-REG-00238">
+
+On March 1, Bear Co., a dealer in used machine tools, contracts to sell Polar Co. a specific used lathe on display in Bear's showroom, for \$18,000. Polar will pick up the lathe itself, and no document of title is involved. On March 5, Bear tells Polar the lathe is ready, and Polar picks it up on March 10. Unless the parties agreed otherwise, on what dates did title and the risk of loss pass to Polar, respectively?
+
+- March 1; March 1
+  > Title did pass on March 1, but under the UCC risk of loss does not follow title. A merchant seller keeps the risk until the buyer receives the goods.
+- March 1; March 5
+  > Risk passes on tender only when the seller is not a merchant. Bear deals in machine tools, so it kept the risk until Polar received the lathe.
+- [o] March 1; March 10
+  > The lathe was identified and was not to be moved by Bear, so title passed when the contract was made. Risk passed when Polar, buying from a merchant, received the lathe.
+- March 10; March 10
+  > Title passes on physical delivery only when the seller is to move the goods. For identified goods delivered without being moved and with no document of title, title passes when the contract is made.
+
+Title and risk of loss follow separate rules. When the goods are not to be moved and no document of title is involved, title passes when the contract is made, provided the goods are identified. The lathe was a specific machine in Bear's showroom, so title passed on March 1. Risk of loss, when no carrier is involved, passes on the buyer's receipt if the seller is a merchant and on tender if it is not. Bear is a merchant, so the risk passed when Polar picked up the lathe on March 10.
+
+</MultipleChoice>
+
+---
+
+## Warranties {/* #warranties */}
+
+### Express Warranties {/* #express-warranties */}
+
+An **express warranty** arises from an **affirmation of fact or promise** about the goods, a **description** of them, or a **sample or model**, if it is part of the **basis of the bargain**. The buyer does not have to prove reliance, and the seller need not use the words "warrant" or "guarantee." Statements of opinion or sales talk (**puffery**), such as "the best product on the market," do not create a warranty.
+
+> **Example:** Salmon Entertainment's sales brochure says a sound system "produces 500 watts of power." That is an express warranty, and fine print stating "no warranties, express or implied" does not remove it.
+
+<MultipleChoice id="MCQ-REG-00239">
+
+Bear Co., a used-equipment dealer, sells Kodiak Inc. a forklift under a written contract that describes the forklift as having "a new battery installed this year" and states that it is sold "as is." Before the sale, Bear's salesperson told Kodiak, "This is the best forklift on our lot." After delivery, Kodiak learns that the battery is five years old, and the forklift's hydraulic pump wears out within a week. Which of the following is correct?
+
+- Bear gave no warranties, because the forklift was sold "as is."
+  > "As is" disclaims the implied warranties of quality, but it does not remove an express warranty or the warranty of title.
+- Bear breached an express warranty that the forklift was the best on its lot.
+  > Calling a product the best is sales talk, or puffery, which states an opinion rather than a fact and creates no warranty.
+- [o] Bear breached an express warranty about the age of the battery.
+  > The contract's description of a new battery installed this year is an affirmation of fact that became part of the basis of the bargain.
+- Bear breached the implied warranty of merchantability, because the pump failed.
+  > A dealer's sale would normally carry this warranty, but the "as is" clause disclaimed it, so the pump failure gives Kodiak no warranty claim.
+
+An affirmation of fact or a description of the goods that is part of the basis of the bargain creates an express warranty, and an "as is" clause does not disclaim it. The statement that the forklift had a new battery installed this year was a factual description, and it was false, so Bear breached an express warranty. "The best forklift on our lot" is puffery. "As is" disclaims the implied warranties of merchantability and fitness, so Kodiak has no warranty claim for the worn-out pump.
+
+</MultipleChoice>
+
+### Implied Warranty of Title {/* #implied-warranty-of-title */}
+
+In every sale, the seller warrants that it has **good title**, that the transfer is **rightful**, and that the goods are free of **liens or claims** the buyer does not know about. A **merchant** seller also warrants that the goods do not **infringe** a third party's patent, trademark, or copyright. This warranty can be disclaimed only by **specific language** or by circumstances that tell the buyer the seller does not claim full title, such as a sheriff's sale.
+
+> **Example:** Bear Co. buys equipment from Polar Co. and later learns that a bank holds a security interest in it that Polar Co. never disclosed. Polar Co. has breached the warranty of title.
+
+<MultipleChoice id="MCQ-REG-00240">
+
+Grizzly Inc., a software company, sells a used generator from its offices to Kodiak Inc. for \$6,000 under a written contract stating that the generator is sold "as is." Neither party knows that the generator had been stolen from Polar Co. before Grizzly bought it, in good faith, from a stranger. Polar later finds the generator and reclaims it from Kodiak. Which of the following is correct?
+
+- Grizzly made no warranty of title, because the sale was "as is."
+  > "As is" disclaims the implied warranties of quality, merchantability and fitness. The warranty of title can be disclaimed only by specific language or circumstances that show the seller does not claim full title.
+- [o] Grizzly breached the implied warranty of title.
+  > Every seller warrants that it has good title and that the transfer is rightful. Grizzly bought from a thief, so it had no title to pass to Kodiak.
+- Grizzly made no warranty of title, because it did not know of the theft.
+  > The warranty of title does not depend on what the seller knew. A seller who sells in good faith without title still breaches it.
+- Grizzly made no warranty of title, because it does not deal in generators.
+  > Only the warranty against infringement is limited to merchants. The warranty of title arises in every sale, by merchants and non-merchants alike.
+
+In every sale, the seller warrants that it has good title, that the transfer is rightful, and that the goods are free of undisclosed liens or claims. A thief has no title, so Grizzly received none and could pass none to Kodiak, which is why Polar could reclaim the generator. Grizzly breached the warranty of title even though it acted in good faith and is not a merchant in generators, and the "as is" clause does not disclaim this warranty. Kodiak's remedy is against Grizzly.
+
+</MultipleChoice>
+
+### Implied Warranty of Merchantability {/* #implied-warranty-of-merchantability */}
+
+Every sale by a **merchant** who deals in goods of the kind includes a warranty that the goods are **merchantable**. Merchantable goods are fit for the **ordinary purposes** for which such goods are used, are of **fair average quality** for goods of that description, would **pass without objection in the trade**, are adequately **packaged and labeled**, and conform to any statements on the label.
+
+> **Example:** Panda Industries, a pump manufacturer, sells a pump that fails in normal use within weeks of delivery. Panda has breached the implied warranty of merchantability.
+
+### Implied Warranty of Fitness for a Particular Purpose {/* #implied-warranty-of-fitness-for-a-particular-purpose */}
+
+This warranty arises when the seller has reason to know the buyer's **particular purpose**, the seller has reason to know the buyer is **relying on the seller's skill or judgment** to choose suitable goods, and the buyer does rely on it. **Any seller**, merchant or not, can give this warranty.
+
+> **Example:** Honey Security tells Kodiak Inc., a chemical supplier, that it needs a solution that removes adhesive residue from camera lenses without harming their coatings, and Kodiak recommends Product X. If Product X damages the coatings, Kodiak has breached the warranty of fitness for a particular purpose, even if Product X works well for ordinary cleaning.
+
+<MultipleChoice id="MCQ-REG-00241">
+
+Grizzly Inc., a software company, is selling three used pickup trucks from its fleet. Panda Industries tells Grizzly's office manager that it needs a truck able to tow its 9,000-pound equipment trailer and asks him to pick the right one. The manager picks a truck, saying nothing about its towing capacity, and Panda buys it. The truck can safely tow only 6,000 pounds, though it is otherwise in good working order. Which warranty, if any, did Grizzly breach?
+
+- Merchantability, because the truck cannot tow Panda's trailer
+  > Grizzly does not deal in trucks, so it gave no warranty of merchantability. In any case, the truck is fit for the ordinary purposes of a pickup truck.
+- [o] Fitness for a particular purpose
+  > Grizzly knew Panda's particular purpose and that Panda was relying on its manager to choose a suitable truck, and Panda did rely on him. Any seller can give this warranty.
+- None, because Grizzly is not a dealer in trucks
+  > Being a non-merchant rules out only the warranty of merchantability. The warranty of fitness for a particular purpose can arise from any seller.
+- An express warranty created by the manager's choice of truck
+  > An express warranty needs an affirmation of fact, a promise, a description, or a sample. The manager made no statement about the truck.
+
+The warranty of fitness for a particular purpose arises when the seller has reason to know the buyer's particular purpose and that the buyer is relying on the seller's skill or judgment to select suitable goods, and the buyer does rely. It applies to any seller, merchant or not. Grizzly's manager knew exactly what Panda needed and picked the truck, so Grizzly breached that warranty. Grizzly is not a merchant in trucks, so no warranty of merchantability arose, and the manager made no statement that could be an express warranty.
+
+</MultipleChoice>
+
+### Disclaimers {/* #disclaimers */}
+
+| Warranty | How to Disclaim It |
+|---|---|
+| **Express** | It effectively cannot be disclaimed; a disclaimer that contradicts an express warranty is ignored |
+| **Title** | Only by specific language or circumstances showing the seller does not claim full title |
+| **Merchantability** | The disclaimer must mention **"merchantability"** and, if written, must be **conspicuous** |
+| **Fitness for a particular purpose** | The disclaimer must be **in writing** and **conspicuous** |
+| **All implied warranties of quality** | Phrases such as **"as is"** or **"with all faults"** disclaim both merchantability and fitness |
+
+An "as is" sale does **not** disclaim express warranties or the warranty of title. Because only a written disclaimer of merchantability must be conspicuous, an oral disclaimer that mentions merchantability can also be effective; a disclaimer of fitness, by contrast, must be in writing.
+
+<MultipleChoice id="MCQ-REG-00242">
+
+Polar Co., a dealer in restaurant equipment, sells an oven to Bear Co. Which of the following, made part of the parties' agreement, would most likely exclude the implied warranty of merchantability?
+
+- A conspicuous written clause: "There are no warranties that extend beyond the description on the face of this contract"
+  > This language is enough to disclaim the warranty of fitness for a particular purpose, but it does not mention merchantability.
+- A clause mentioning merchantability, printed in small, light type on the back of the invoice
+  > A written disclaimer of merchantability must be conspicuous. Small, light print on the back of an invoice is not.
+- A conspicuous written clause stating that Polar makes no express warranties about the oven
+  > A disclaimer of express warranties says nothing about the implied warranties, which arise by law.
+- [o] An oral statement in negotiating the sale that it excludes the warranty of merchantability
+  > A disclaimer of merchantability must mention merchantability, and only a written one must also be conspicuous. An oral disclaimer that names it can be effective.
+
+To exclude the implied warranty of merchantability, the language must mention merchantability and, if it is in writing, must be conspicuous. An oral statement that names merchantability meets that test. A written disclaimer that does not mention merchantability fails, even if it effectively disclaims fitness for a particular purpose, and one that mentions merchantability fails if it is buried in fine print. A disclaimer of express warranties does not touch the implied ones. (Phrases such as "as is" would also work, but none of the choices uses one.)
+
+</MultipleChoice>
+
+### Who Can Sue for Breach of Warranty {/* #who-can-sue-for-breach-of-warranty */}
+
+A warranty is a term of the contract, so the traditional rule let only a party to the contract, someone in **privity** with the seller, sue for its breach. That left out the people most often hurt by defective consumer goods: the buyer's family and guests. **UCC §2-318** extends warranties beyond the buyer, and it comes in three alternatives that states choose among.
+
+Under **Alternative A**, the version most states use, a seller's express or implied warranty extends to any **natural person** who is in the buyer's **family or household** or is a **guest in the buyer's home**, if it is reasonable to expect that person to use, consume, or be affected by the goods and the person is **injured in person** by the breach. The seller cannot exclude or limit this extension. Alternative B reaches any natural person reasonably expected to use or be affected by the goods, and Alternative C reaches any person, including a business, and covers damage to property as well as injury to the person. A person outside the statute's reach may still have a claim in negligence or strict product liability, which are tort claims rather than warranty claims.
+
+> **Example:** Ava buys a space heater from Polar Co., an appliance dealer, and it overheats and burns Ben, a friend staying in her home. In a state that uses Alternative A, Ben can sue Polar for breach of the implied warranty of merchantability, even though he made no contract with Polar. A passerby burned through Ava's window could not, because he is neither in her household nor a guest in her home.
+
+<MultipleChoice id="MCQ-REG-00243">
+
+Ava buys a pressure cooker for her kitchen from Grizzly Inc., an appliance dealer, for \$180. The cooker has a defect that makes it unfit for ordinary use. Grizzly's state has adopted the version of the UCC rule extending warranties to people other than the buyer that most states use. In which of the following situations can the person described most likely recover from Grizzly for breach of the implied warranty of merchantability?
+
+- Ava's neighbor, burned while walking past the open kitchen window
+  > A neighbor outside the home is neither in Ava's family or household nor a guest in her home, so the warranty does not extend to him under the version most states use.
+- [o] Ava's son, burned while cooking dinner for the family
+  > The warranty extends to members of the buyer's family or household who can reasonably be expected to use the goods and are injured in person, which describes Ava's son.
+- Ava's houseguest, whose laptop was destroyed but who was not hurt
+  > A guest in the buyer's home is covered, but under the version most states use, only for injury to the person. A destroyed laptop is damage to property.
+- Ava's friend, burned while using the borrowed cooker in the friend's own home
+  > The statute covers guests in the buyer's home, not people who borrow the goods and use them elsewhere.
+
+Under the version of UCC §2-318 that most states use, a seller's warranty extends to any natural person in the buyer's family or household, or a guest in the buyer's home, who can reasonably be expected to use, consume, or be affected by the goods and who is injured in person by the breach. Grizzly, an appliance dealer, gave Ava the implied warranty of merchantability, and the defect breached it. Ava's son is in her household and was injured using the cooker, so he can recover. The neighbor and the friend who borrowed the cooker fall outside the listed groups, and the houseguest suffered only property damage.
+
+</MultipleChoice>
+
+---
+
+## Remedies {/* #remedies */}
+
+### Anticipatory Repudiation and Adequate Assurance {/* #anticipatory-repudiation-and-adequate-assurance */}
+
+If a party clearly indicates **before performance is due** that it will not perform, the other party may wait a commercially reasonable time for performance, or treat the contract as breached and pursue any remedy, and in either case may suspend its own performance. The repudiating party may **retract** the repudiation until its performance is due, unless the other party has canceled, materially changed its position, or said it considers the repudiation final.
+
+When **reasonable grounds for insecurity** arise about the other party's performance, a party may **demand adequate assurance in writing** and suspend its own performance until it receives it. Failure to provide adequate assurance within a reasonable time, not more than **30 days**, is a repudiation.
+
+> **Example:** Grizzly Inc. has contracted to buy \$100,000 of inventory from Polar Co., then learns that Polar Co. has defaulted on payments to several suppliers. Grizzly may demand written assurance that Polar Co. will perform. If Polar Co. gives none within 30 days, Grizzly may treat the contract as repudiated.
+
+<MultipleChoice id="MCQ-REG-00244">
+
+On March 1, Polar Co. contracts to deliver 800 cases of paper to Kodiak Inc. on June 1 at \$30 a case. On April 1, Polar tells Kodiak that it will not deliver. Kodiak does not reply, makes no other arrangements, and does not cancel. On April 10, Polar notifies Kodiak that it retracts the repudiation and will deliver on June 1 as agreed. The market price has since fallen to \$25 a case, and Kodiak now wants out of the contract. Which of the following is correct?
+
+- Kodiak may cancel, because Polar's repudiation was a breach of the contract.
+  > A repudiation lets the other party treat the contract as breached, but until that party acts on it, the repudiating party may retract it.
+- Kodiak may cancel, because a repudiation cannot be retracted without its consent.
+  > A repudiation can be retracted without the other party's consent until performance is due, unless that party has canceled, materially changed its position, or said it considers the repudiation final.
+- Kodiak may cancel only after demanding adequate assurance and waiting 30 days.
+  > This applies the rule for reasonable grounds for insecurity. Failing to give assurance is a repudiation, but nothing here lets Kodiak cancel after an effective retraction.
+- [o] Kodiak is bound, because Polar retracted before Kodiak acted on the repudiation.
+  > Polar retracted before performance was due, and Kodiak had not canceled, changed its position, or said it considered the repudiation final, so the contract stands.
+
+A party that repudiates may retract the repudiation until its performance is due, unless the other party has canceled, materially changed its position, or indicated that it considers the repudiation final. Kodiak did none of these between April 1 and April 10, so Polar's retraction restored the contract. Kodiak must buy the paper at \$30 a case on June 1, even though the market price has fallen to \$25.
+
+</MultipleChoice>
+
+### Seller's Remedies {/* #sellers-remedies */}
+
+When the **buyer** breaches or repudiates, the seller may:
+
+| Remedy | Description |
+|---|---|
+| **Cancel** | End the contract and its unperformed obligations |
+| **Withhold delivery** | Refuse to deliver goods not yet shipped |
+| **Stop delivery in transit** | Stop goods in a carrier's possession if the buyer is **insolvent** (any size shipment), or, for any other breach, only for a carload, truckload, planeload, or larger shipment |
+| **Resell and recover the difference** | Resell in a commercially reasonable manner and recover the contract price minus the resale price, plus incidental damages, minus expenses saved because of the breach |
+| **Recover damages for nonacceptance** | The contract price minus the market price at the time and place of tender, plus incidental damages, minus expenses saved |
+| **Recover the price** | Available only if the buyer accepted the goods, if conforming goods were lost or damaged after the risk passed to the buyer, or if the seller cannot resell identified goods at a reasonable price |
+
+<MultipleChoice id="MCQ-REG-00245">
+
+Kodiak Inc. contracts to sell 1,000 units of a part to Bear Co. for \$50 each, for delivery in 30 days. Before delivery, Bear repudiates. After notifying Bear, Kodiak promptly resells the 1,000 units in a commercially reasonable private sale for \$42 each. It spends \$1,500 on storage and a sales commission for the resale, and it saves \$800 of delivery costs it would have paid under Bear's contract. The market price at the time and place for tender was \$44 a unit. What amount of damages can Kodiak recover from Bear?
+
+- \$6,700
+  > This uses the \$44 market price, the measure for a seller that does not resell. Kodiak resold in a commercially reasonable way, so its damages are measured by the \$42 resale price.
+- \$7,200
+  > This leaves out the \$1,500 of storage and commission costs, which are incidental damages that the seller recovers in addition to the price difference.
+- [o] \$8,700
+  > Kodiak recovers the contract price minus the resale price, (\$50 - \$42) × 1,000 = \$8,000, plus \$1,500 of incidental damages, minus the \$800 of expenses it saved.
+- \$9,500
+  > This adds the incidental damages but does not subtract the \$800 of delivery costs Kodiak saved because Bear breached.
+
+A seller that resells in good faith and in a commercially reasonable manner after the buyer's breach recovers the contract price minus the resale price, plus incidental damages, minus expenses saved because of the breach. The contract price was \$50,000 and the resale brought \$42,000, a difference of \$8,000. Adding \$1,500 of incidental damages and subtracting the \$800 of delivery costs Kodiak no longer had to pay gives \$8,700. The market price measure is the alternative for a seller that does not resell.
+
+</MultipleChoice>
+
+#### Reclaiming Goods from an Insolvent Buyer {/* #reclaiming-goods-from-an-insolvent-buyer */}
+
+A seller that learns the buyer is insolvent **before delivery** is protected by the remedies above: it may refuse to deliver except for cash, and it may stop goods in transit. The harder case is a credit sale in which the goods have already reached the buyer. Normally the seller is then just an unsecured creditor for the price, but **UCC §2-702** gives it a narrow right to take the goods back.
+
+A seller that discovers the buyer **received goods on credit while insolvent** may **reclaim** them by demanding their return **within 10 days after the buyer received them**. The 10-day limit does not apply if the buyer made a **misrepresentation of solvency in writing** to that seller within **3 months before delivery**. An oral assurance, or a false statement made to someone else, does not extend the period. The right to reclaim does not reach goods the buyer has already resold to a buyer in the ordinary course of business or another good-faith purchaser, and a seller that reclaims goods gives up its other remedies for those goods.
+
+> **Example:** Kodiak Inc. sells 100 chairs to Bear Co. on 30-day credit and delivers them on March 1. On March 6, Kodiak learns that Bear has not been paying its debts as they come due, and on March 8 it demands the chairs back. The demand came within 10 days of receipt, so Kodiak may reclaim the chairs Bear still holds. Had Kodiak waited until March 15, it could reclaim them only if Bear had given Kodiak a false written statement of its solvency in the 3 months before March 1.
+
+<MultipleChoice id="MCQ-REG-00246">
+
+On June 1, Polar Co. delivers 300 printers to Kodiak Inc. under a contract that gives Kodiak 60 days to pay \$90,000. Kodiak was insolvent when it received them but made no statements about its finances to Polar. On June 15, Polar learns of Kodiak's insolvency and demands the printers back. By then, Kodiak has sold 50 of them to customers in the ordinary course of business. Kodiak has not filed for bankruptcy. Which of the following is correct?
+
+- Polar may reclaim the 250 printers Kodiak still holds, because Kodiak was insolvent
+  > This leaves out the time limit. Without a written misrepresentation of solvency, the seller must demand the goods within 10 days after the buyer received them.
+- Polar may reclaim the 250 printers, because the 60-day credit period has not ended
+  > The period for reclaiming runs from the buyer's receipt of the goods, not from the end of the credit term.
+- Polar may reclaim the 250 printers, but only after demanding adequate assurance
+  > Adequate assurance is the remedy for reasonable grounds for insecurity about future performance. It does not create or extend a right to reclaim goods already delivered.
+- [o] Polar may not reclaim any of the printers, because its demand came too late
+  > Kodiak received the printers on June 1 and made no written misrepresentation of solvency, so Polar had until June 11 to demand them. Its June 15 demand was too late.
+
+A seller that discovers the buyer received goods on credit while insolvent may reclaim them by demanding them within 10 days after receipt. The 10-day limit is lifted only if the buyer misrepresented its solvency to the seller in writing within 3 months before delivery. Kodiak made no such statement, so Polar had to demand the printers by June 11. Its June 15 demand was late, so Polar is left with a claim for the \$90,000 price as an unsecured creditor. Even a timely demand would not have reached the 50 printers sold to buyers in the ordinary course.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00247">
+
+On June 1, Panda Industries delivers 400 lamps to Grizzly Inc. on 30-day credit. Grizzly was insolvent when it received them. On July 10, Panda learns of the insolvency and demands the lamps back, and Grizzly still holds all of them. Which of the following facts, if true, would allow Panda to reclaim the lamps?
+
+- Grizzly's CFO told Panda by phone on May 15 that Grizzly was solvent
+  > The exception to the 10-day limit requires a misrepresentation of solvency in writing. An oral assurance, however recent, does not qualify.
+- Grizzly gave its bank a false written statement of solvency on May 1
+  > The written misrepresentation must be made to the seller. A false statement to Grizzly's bank does not extend Panda's time to reclaim.
+- [o] Grizzly gave Panda a false written statement of solvency on May 1
+  > A written misrepresentation of solvency made to the seller within 3 months before delivery lifts the 10-day limit. May 1 is within 3 months before June 1.
+- Grizzly gave Panda a false written statement of solvency on January 15
+  > The misrepresentation must come within 3 months before delivery, which reaches back only to March 1. January 15 is too early.
+
+Panda's July 10 demand came 39 days after Grizzly received the lamps, well past the usual 10-day limit. The limit does not apply if the buyer misrepresented its solvency in writing to the seller within 3 months before delivery. Only the false written statement Grizzly gave Panda on May 1 meets all three requirements: it was in writing, it was made to Panda, and it came within the 3 months before the June 1 delivery.
+
+</MultipleChoice>
+
+### Buyer's Remedies {/* #buyers-remedies */}
+
+When the **seller** breaches or repudiates, the buyer may:
+
+| Remedy | Description |
+|---|---|
+| **Reject nonconforming goods** | Under the **perfect tender rule**, if the goods fail to conform in **any** respect, the buyer may reject all of them, accept all of them, or accept any commercial units and reject the rest |
+| **Revoke acceptance** | Possible only if the defect **substantially impairs** the goods' value and the buyer accepted either expecting a cure that never came or without discovering a defect that was hard to find or concealed by the seller's assurances |
+| **Cover** | Buy substitute goods in good faith and without unreasonable delay, and recover the cover price minus the contract price, plus incidental and consequential damages |
+| **Recover damages for nondelivery** | The market price when the buyer learned of the breach minus the contract price, plus incidental and consequential damages |
+| **Recover damages for accepted goods** | For accepted goods that are defective, the loss resulting in the ordinary course from the breach, such as the difference in value |
+| **Specific performance or replevin** | Specific performance when the goods are **unique**; replevin of identified goods when the buyer cannot cover |
+
+> **Example:** Grizzly Inc. contracts to buy 1,000 units from Panda Industries at \$10 each (\$10,000). Panda fails to deliver, and Grizzly promptly buys the same units elsewhere for \$12 each (\$12,000), paying \$300 in extra shipping. Grizzly's cover damages are \$2,000 (\$12,000 minus \$10,000) plus \$300 of incidental damages, or \$2,300. Grizzly can also recover consequential damages, such as profits lost on resales, that Panda had reason to know about and that Grizzly could not reasonably have avoided.
+
+The perfect tender rule is softened by the seller's **right to cure**. If the buyer rejects nonconforming goods before the time for performance has expired, the seller may notify the buyer and deliver conforming goods within the contract period.
+
+:::note[Perfect Tender Versus Substantial Performance]
+
+Under common law, substantial performance satisfies a contract. Under the UCC, a buyer may reject goods that fail to conform in **any** respect, subject to the seller's right to cure. This contrast is a favorite exam question.
+
+:::
+
+<MultipleChoice id="MCQ-REG-00248">
+
+Bear Co. contracts to buy 2,000 units of a part from Kodiak Inc. at \$15 each. Before delivery, Kodiak repudiates. Bear promptly buys 2,000 similar units elsewhere, in good faith, at \$17.50 each and pays \$400 of extra shipping charges to get them. The market price when Bear learned of the repudiation was \$16.50 a unit. Bear also lost \$1,500 of profit on a resale contract that Kodiak had no reason to know about when the contract was made. What amount of damages can Bear recover from Kodiak?
+
+- \$3,400
+  > This uses the \$16.50 market price, the measure for a buyer that does not cover. Bear did cover, so its damages are based on the \$17.50 it actually paid.
+- \$5,000
+  > This is the cover price less the contract price but leaves out the \$400 of extra shipping, which is recoverable as incidental damages.
+- [o] \$5,400
+  > Bear recovers the cover price less the contract price, (\$17.50 - \$15.00) × 2,000 = \$5,000, plus \$400 of incidental damages.
+- \$6,900
+  > This adds the \$1,500 of lost resale profit. Consequential damages are recoverable only if the seller had reason to know of them when the contract was made.
+
+A buyer that covers in good faith and without unreasonable delay recovers the cover price minus the contract price, plus incidental damages and any consequential damages the seller had reason to know about. Cover cost \$35,000 against a contract price of \$30,000, a \$5,000 difference, and the extra shipping adds \$400 of incidental damages, for \$5,400. The market price is used only when the buyer does not cover, and the lost resale profit fails the foreseeability test.
+
+</MultipleChoice>
+
+#### Installment Contracts {/* #installment-contracts */}
+
+The perfect tender rule has an important exception. An **installment contract** calls for the goods to be delivered in separate lots, each to be separately accepted, such as monthly shipments over a year. Rejecting a whole shipment for a small flaw would disrupt an ongoing relationship, so **UCC §2-612** replaces perfect tender with a substantial impairment test.
+
+The buyer may **reject an installment** only if its nonconformity **substantially impairs the value of that installment** and cannot be cured. If the seller gives **adequate assurance that it will cure** the defect, the buyer must accept the installment. The buyer may treat the **whole contract** as breached only if the nonconformity in one or more installments **substantially impairs the value of the whole contract**. A buyer that has that right but accepts a nonconforming installment without promptly notifying the seller of cancellation, or demands performance of future installments, reinstates the contract.
+
+> **Example:** Grizzly Inc. contracts to buy 12,000 cartons from Panda Industries, delivered in 12 monthly lots of 1,000. The March lot includes 40 cartons with smudged printing, and Panda promptly promises to replace them within the week. Under the perfect tender rule, Grizzly could reject the whole March lot. Because this is an installment contract and Panda has given adequate assurance of cure, Grizzly must accept the lot, and the rest of the contract continues. If every lot so far had been unusable and Grizzly's production depended on them, the defects might impair the whole contract, and Grizzly could cancel it.
+
+<MultipleChoice id="MCQ-REG-00249">
+
+Bear Co. contracts to buy 6,000 office chairs from Kodiak Inc. at \$50 each, delivered in six monthly lots of 1,000 chairs. In the second lot, 30 chairs are the wrong color. Kodiak promptly gives Bear adequate assurance that it will replace the 30 chairs within a week, and the defect does not affect the value of the later lots. Which of the following is correct?
+
+- Bear may reject the second lot, because it does not conform to the contract
+  > This applies the perfect tender rule. In an installment contract, the buyer may reject an installment only for a substantial impairment that cannot be cured.
+- Bear may cancel the whole contract, because Kodiak delivered nonconforming goods
+  > The whole contract is breached only if the nonconformity substantially impairs the value of the whole contract. Thirty chairs in one lot do not.
+- Bear may withhold payment for every later lot until the chairs are replaced
+  > A party may suspend its performance while it waits for adequate assurance, but Kodiak has already given it. Bear has no ground to stop paying for later lots.
+- [o] Bear must accept the second lot, and the contract continues
+  > When the seller gives adequate assurance of cure and the whole contract is not impaired, the buyer must accept the nonconforming installment.
+
+Under UCC §2-612, the buyer in an installment contract may reject an installment only if its nonconformity substantially impairs the value of that installment and cannot be cured, and it must accept the installment if the seller gives adequate assurance of cure. The buyer may cancel the whole contract only if the defect substantially impairs the value of the whole. Kodiak has given adequate assurance that it will replace the 30 chairs, and the later lots are unaffected, so Bear must accept the second lot and the contract continues. Bear keeps its right to damages if the replacement chairs do not arrive.
+
+</MultipleChoice>
+
+### Limits on Damages {/* #limits-on-damages */}
+
+Both parties must take reasonable steps to **mitigate** their losses. The parties may agree in advance to **liquidated damages** in an amount that is reasonable in light of the anticipated or actual harm; an unreasonably large amount is void as a penalty. The UCC remedies are **compensatory**: they aim to put the injured party in the position it would have been in had the contract been performed, and **punitive damages** are not available for breach alone.
+
+#### Limiting Remedies by Agreement {/* #limiting-remedies-by-agreement */}
+
+Sellers often replace the UCC's remedies with a narrower one of their own, most commonly a promise to repair or replace defective parts. **UCC §2-719** allows this. A limited remedy is in addition to the UCC remedies unless the contract expressly makes it **exclusive**, in which case it is the buyer's only remedy.
+
+An exclusive remedy has two limits. First, if it **fails of its essential purpose**, as when the seller tries to repair the goods but cannot make them work within a reasonable time, the buyer may use the general UCC remedies instead. Second, the contract may limit or exclude **consequential damages** unless doing so is **unconscionable**. Excluding damages for **injury to the person** from **consumer goods** is presumed unconscionable, while excluding damages for commercial loss, such as lost profits, is not.
+
+> **Example:** Panda Industries sells Grizzly Inc. a packaging machine under a contract that makes repair or replacement of defective parts Grizzly's exclusive remedy. The machine keeps jamming, and after Panda's technicians try for three months without fixing it, the repair remedy has failed of its essential purpose. Grizzly may now pursue its general UCC remedies, such as revoking acceptance or recovering damages for the defective machine.
+
+<MultipleChoice id="MCQ-REG-00250">
+
+Polar Co. sells Bear Co. a commercial freezer for \$40,000. The written contract states that Bear's exclusive remedy for any defect is repair or replacement of defective parts by Polar, and it says nothing else about damages. The freezer begins failing within a month. Over the next three months, Polar's technicians make five repair visits, and the freezer still shuts down every few days. Which of the following is correct?
+
+- Bear must keep accepting repairs, because the remedy is exclusive
+  > An exclusive remedy binds the buyer only while it works. One that fails of its essential purpose no longer limits the buyer.
+- Bear may recover punitive damages for Polar's repeated failures
+  > UCC remedies are compensatory. Punitive damages are not available for breach alone, however many repairs fail.
+- [o] Bear may use its general UCC remedies, because the repair remedy failed
+  > Five failed repair visits over three months show that the remedy has failed of its essential purpose, so Bear may turn to the general UCC remedies.
+- Bear could have ignored the limitation from the start, because it is unenforceable
+  > The parties may make repair or replacement the buyer's exclusive remedy. The clause was enforceable until it failed of its essential purpose.
+
+Under UCC §2-719, the parties may make a limited remedy, such as repair or replacement, the buyer's exclusive remedy. If that remedy fails of its essential purpose, the buyer may use the general UCC remedies instead. Polar has tried five times over three months and has not made the freezer work, so the repair remedy has failed, and Bear may seek damages or revoke acceptance under the general rules. Punitive damages remain unavailable for breach of contract.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00251">
+
+Each of the following clauses appears in a contract for the sale of goods. Which clause is most likely unenforceable?
+
+- A manufacturer's sale to a retailer that excludes damages for lost profits
+  > Lost profits are commercial loss, and a clause excluding consequential damages for commercial loss is not presumed unconscionable.
+- [o] A consumer's purchase of a blender that excludes damages for personal injury
+  > Excluding consequential damages for injury to the person in the case of consumer goods is presumed unconscionable.
+- A sale of a machine that limits the remedy to repairs, which fix every defect
+  > A repair remedy is enforceable as long as it works. Repairs that fix every defect have not failed of their essential purpose.
+- A sale that fixes damages for late delivery at a reasonable estimate of the harm
+  > Liquidated damages are enforceable when the amount is reasonable in light of the anticipated or actual harm. Only an unreasonably large amount is a penalty.
+
+The UCC lets the parties limit remedies and exclude consequential damages, unless the limit is unconscionable or an exclusive remedy fails of its essential purpose. Excluding consequential damages for personal injury caused by consumer goods is presumed unconscionable, so the blender clause is the one a court would most likely refuse to enforce. An exclusion of lost profits between businesses, a repair remedy that works, and a reasonable liquidated damages clause are all enforceable.
+
+</MultipleChoice>
+
+---
+
+## Entrusting {/* #entrusting */}
+
+**Entrusting** means handing goods to a **merchant who deals in goods of that kind**, for any reason, such as repair. Under **UCC §2-403**, the merchant then has the power to transfer **all of the entruster's rights** to a **buyer in the ordinary course of business**, even though the merchant had no right to sell.
+
+| Element | Requirement |
+|---|---|
+| **Entruster** | The owner delivers goods to a merchant |
+| **Merchant** | Deals in goods of that kind |
+| **Buyer in the ordinary course** | Buys in good faith, without knowing the sale violates the owner's rights, from the merchant's regular stock |
+| **Effect** | The buyer takes the entruster's title; the owner's remedy is against the merchant |
+
+> **Example:** Salmon Entertainment leaves a vintage guitar at a music store that both repairs and sells guitars. The store mistakenly sells the guitar to a customer who buys it in good faith. The customer gets good title, and Salmon Entertainment's remedy is a claim against the store.
+
+The rule protects only a buyer in the ordinary course. A buyer who knows the merchant has no right to sell does not qualify. Neither does a buyer from a merchant who does not deal in goods of that kind, such as a customer who buys a car from a repair shop that does not sell cars.
+
+Entrusting also differs from theft. A thief has no title at all and cannot pass any, even to a good-faith buyer from a dealer, so the owner can recover stolen goods from whoever holds them. Entrusting protects the buyer because the owner chose to hand the goods to a merchant who sells goods of that kind.
+
+<MultipleChoice id="MCQ-REG-00252">
+
+Each of the following describes a sale of Bear Co.'s property made without Bear's permission. In which situation does the buyer most likely acquire good title?
+
+- [o] A store that repairs and sells laptops sells Bear's laptop to an unsuspecting customer
+  > Bear entrusted the laptop to a merchant that deals in laptops, and the customer bought in good faith in the ordinary course, so the customer takes Bear's title.
+- A repair shop that does not sell vehicles sells Bear's truck to an unsuspecting buyer
+  > Entrusting protects only buyers from a merchant that deals in goods of that kind. A repair shop that does not sell vehicles cannot pass Bear's title.
+- A store that repairs and sells laptops sells Bear's laptop to a customer who knows it is Bear's
+  > A buyer who knows the sale violates the owner's rights is not a buyer in the ordinary course of business, so entrusting does not protect the customer.
+- A thief steals Bear's laptop and sells it to a dealer who buys it in good faith
+  > A thief has no title to pass, so even a good-faith buyer gets none. Bear never entrusted the laptop to anyone.
+
+Under the entrusting rule, a merchant who deals in goods of the kind can transfer all of the entruster's rights to a buyer in the ordinary course of business, one who buys in good faith without knowing the sale violates the owner's rights. Only the customer who bought Bear's laptop from a store that sells laptops, without knowing it was Bear's, meets every element. The repair shop does not deal in vehicles, the other laptop customer knew the truth, and a thief cannot pass title at all.
+
+</MultipleChoice>
+
+### Voidable Title {/* #voidable-title */}
+
+Entrusting is one way a buyer can get better title than its seller had. **Voidable title** is the other. A person who buys goods from the owner by fraud, or with a check that later bounces, gets title the owner can undo, or avoid. Until the owner does, the buyer holds **voidable title**, and under **UCC §2-403** it has the power to pass **good title** to a **good-faith purchaser for value**. The rule applies even if the owner was deceived about who the buyer was, the buyer paid with a check that was later dishonored, or the sale was agreed to be for cash.
+
+The purchaser must act in good faith and must give **value**, which means any consideration that would support a contract, not necessarily the full price. Someone who receives the goods as a **gift** gives no value, so takes only what the giver had: voidable title, which the owner can still avoid. The comparison with theft and entrusting:
+
+| How the seller got the goods | What the seller has | A good-faith buyer from the seller |
+|---|---|---|
+| **Theft** | No title (void) | Gets no title; the owner can recover the goods |
+| **Purchase by fraud or a bad check** | Voidable title | Takes good title if it gives value |
+| **Entrusting** to a merchant who deals in goods of that kind | No title, but the power to transfer the owner's rights | Takes good title if a buyer in the ordinary course |
+
+> **Example:** Ben buys a tractor from Grizzly Inc. with a check that bounces, and before Grizzly learns of it, Ben sells the tractor to Cara, who pays a fair price and knows nothing of the bad check. Cara keeps the tractor. Grizzly's remedy is a claim against Ben.
+
+<MultipleChoice id="MCQ-REG-00253">
+
+Ava sells her piano to Ben for \$5,000 and takes his personal check. Ben's bank dishonors the check for insufficient funds. Before Ava can act, Ben sells the piano for \$4,800 to Cara, who knows nothing about the bad check. Ava discovers where the piano is and demands it from Cara. Who is entitled to the piano?
+
+- Ava, because title never passed to Ben when his check bounced
+  > A buyer who pays with a check that is later dishonored still gets voidable title, which he can pass to a good-faith purchaser for value.
+- Ava, because Ben is not a merchant who deals in pianos
+  > Merchant status matters under the entrusting rule. Voidable title lets any buyer, merchant or not, pass good title to a good-faith purchaser for value.
+- [o] Cara, because she bought in good faith and paid value
+  > Ben had voidable title, and Cara bought without knowing of the bad check and paid \$4,800, so she took good title.
+- Ava, because Cara paid less than the price Ben had agreed to pay
+  > Value means any consideration that would support a contract, not the full price. Cara's \$4,800 is value.
+
+Ben received the piano in a sale, paid with a check that was later dishonored, and so had voidable title. Under UCC §2-403, a person with voidable title can pass good title to a good-faith purchaser for value. Cara paid \$4,800 and knew nothing of the bad check, so she owns the piano. Ava's remedy is to sue Ben for the \$5,000 price.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00254">
+
+Ben buys a used forklift from Grizzly Inc., a dealer in used equipment, and pays with a cashier's check that turns out to be forged. Ben then gives the forklift to his brother Dan as a birthday present. Dan knows nothing about the forged check. When Grizzly learns of the forgery, it demands the forklift from Dan. Which of the following is correct?
+
+- [o] Grizzly may recover the forklift, because Dan gave no value for it
+  > Only a good-faith purchaser for value takes good title from someone with voidable title. Dan received a gift, so he took only Ben's voidable title, which Grizzly may avoid.
+- Dan may keep the forklift, because he did not know of Ben's fraud
+  > Good faith alone is not enough. The purchaser must also give value, and Dan gave none.
+- Dan may keep the forklift, because Ben had title when he gave it away
+  > Ben had only voidable title, and a transferee takes no more than the transferor had unless it is a good-faith purchaser for value.
+- Dan may keep the forklift, because Grizzly is a dealer in forklifts
+  > Grizzly's status as a dealer matters only under the entrusting rule, which protects buyers from a merchant to whom goods were entrusted. Grizzly sold the forklift to Ben; it did not entrust it to anyone.
+
+Ben obtained the forklift by fraud, so he had voidable title. Under UCC §2-403, a person with voidable title can pass good title only to a good-faith purchaser for value. Dan acted in good faith, but he received the forklift as a gift and gave no value, so he took only Ben's voidable title. Grizzly may avoid that title and recover the forklift from Dan.
+
+</MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Topic | Key Rule |
+|---|---|
+| Scope | Sales of goods; predominant purpose test for mixed contracts, with goods-related rules still applying to the goods part under the 2022 amendments |
+| Merchant rules | Firm offers, additional terms, written confirmations, merchantability |
+| Open terms | Contract can form without price or delivery terms; quantity is generally required |
+| Firm offer | Merchant, signed writing, assurance; at most 3 months |
+| Battle of the forms | Additional terms become part of a contract between merchants unless an exception applies |
+| Modification | No new consideration needed if made in good faith |
+| Statute of Frauds | \$500 or more; SWAP exceptions |
+| Statute of limitations | 4 years from breach; may be shortened to 1 year |
+| Risk of loss | Shipment: at carrier; destination: on tender there; bailee: on the document or acknowledgment; no carrier: merchant on receipt, non-merchant on tender |
+| Warranties | Express, title, merchantability (merchants), fitness (any seller) |
+| Perfect tender | Buyer may reject for any nonconformity, subject to the seller's right to cure |
+| Entrusting | Buyer in the ordinary course takes the entruster's title |
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice id="MCQ-REG-00255">
+
+Cub Remodeling sells kitchen cabinets and installs them. It contracts to remodel Bear Co.'s office kitchen for \$36,000: \$30,000 for design and six weeks of labor, and \$6,000 for cabinets from Cub's stock. Cub's state has adopted the 2022 amendments to the UCC, and the contract says nothing about warranties. Soon after the job is finished, the cabinet doors warp in normal use. Which of the following is correct?
+
+- [o] The UCC's implied warranty of merchantability covers the cabinets
+  > Services predominate, so this is a hybrid transaction in which the Article 2 rules that relate mainly to the goods still apply to the goods. Cub deals in cabinets, so it gave the warranty of merchantability.
+- Common law governs the contract, so no implied warranty covers the cabinets
+  > This is the all-or-nothing result of the predominant purpose test before the 2022 amendments. Under the amendments, the goods-related rules still reach the cabinets.
+- The UCC governs the whole contract, including the design and labor
+  > Article 2 governs an entire mixed contract only when the goods predominate. Here the design and labor make up \$30,000 of the \$36,000 price.
+- No warranty of merchantability arises, because Cub is mainly a contractor
+  > A merchant is a party that deals in goods of the kind sold. Cub regularly sells cabinets, so it is a merchant for this sale even though most of its price is for labor.
+
+Under the predominant purpose test, the \$30,000 of design and labor outweighs the \$6,000 of cabinets, so services predominate. Before the 2022 amendments, common law would have governed the whole contract. Under the amendments, the Article 2 rules that relate mainly to the goods, such as the implied warranties, still apply to the goods part of a hybrid transaction. Cub deals in cabinets, so it is a merchant for them and gave the implied warranty of merchantability, and cabinet doors that warp in normal use are not fit for their ordinary purpose. The design and labor remain under common law.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00256">
+
+Kodiak Inc. sends Polar Co. a purchase order for 400 steel shelving units at \$150 each. Both companies deal in shelving. Polar replies with its acknowledgment form, which states "We accept your order" and adds two terms the order did not mention: interest of 1% a month on overdue invoices, a rate common in the shelving trade, and a conspicuous clause stating that Polar disclaims the implied warranty of merchantability. Kodiak does not respond to the form. Which of the added terms became part of the contract?
+
+- Neither term
+  > This treats both terms as mere proposals, the rule when either party is not a merchant. Between merchants, an added term becomes part of the contract unless an exception applies.
+- [o] The interest term only
+  > Interest on overdue invoices at a rate common in the trade does not materially alter the contract, so it became part of the contract between these merchants.
+- The warranty disclaimer only
+  > This reverses the two terms. A disclaimer of merchantability materially alters the contract, while customary interest on overdue invoices does not.
+- Both terms
+  > The disclaimer meets the form rules, since it is conspicuous and mentions merchantability, but it still materially alters the contract, so it does not become part of it without Kodiak's agreement.
+
+Under UCC §2-207, Polar's definite acceptance formed a contract even though it added terms. Between merchants, an added term becomes part of the contract unless the offer limited acceptance to its terms, the term materially alters the contract, or the offeror objects. A term that would cause surprise or hardship if added without the other party's express agreement, such as a disclaimer of the implied warranty of merchantability, is a material alteration, so it drops out even though its wording would satisfy the disclaimer rules. Interest on overdue invoices within the range of trade practice is not a material alteration, so that term became part of the contract.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00257">
+
+Ava, a teacher, visits the showroom of Polar Co., a furniture dealer, and orally agrees to buy a dining set from its stock for \$4,000, to be delivered the next week. The next day, Polar mails Ava a signed confirmation stating the item, the quantity, and the price. Ava receives it and does not respond. A week later, she tells Polar she has changed her mind. Ava has signed nothing and has paid nothing. Can Polar enforce the contract against Ava?
+
+- Yes, because Ava did not object to the confirmation within 10 days
+  > The 10-day objection rule binds only a merchant who receives a confirmation from another merchant. Ava is buying furniture for her home and is not a merchant.
+- [o] No, because the confirmation rule applies only between merchants
+  > The sale is for \$500 or more, Ava signed no writing, and the written confirmation exception applies only between merchants, so the contract cannot be enforced against her.
+- No, because a contract for goods must be signed by both parties
+  > Polar cannot enforce the contract, but not for this reason. A writing need be signed only by the party against whom enforcement is sought.
+- Yes, because Polar signed a written confirmation of the sale
+  > The writing must be signed by the party against whom enforcement is sought. Polar's own signature lets Ava enforce the contract against Polar, not the reverse.
+
+A contract for the sale of goods for \$500 or more must be evidenced by a writing signed by the party against whom enforcement is sought. Ava signed nothing, so Polar needs an exception. The written confirmation exception applies only between merchants: a merchant who receives a confirmation and fails to object in writing within 10 days is bound. Ava is not a merchant, so her silence does not bind her. The dining set is a standard item from stock, Ava has not admitted the contract in court, and she has neither received the goods nor paid, so no other exception applies.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00258">
+
+Bear Co. orally orders 2,000 shipping boxes printed with Bear's logo from Kodiak Inc. for \$8,000. Kodiak finishes making the boxes, and Bear then refuses to take them, pointing out that it never signed anything. No one else would buy boxes printed with Bear's logo, so Kodiak holds them for Bear. After Bear's refusal, Kodiak pays \$300 to store the boxes, and a recycler has offered \$500 for them as scrap. What is the largest amount Kodiak can recover from Bear?
+
+- \$0
+  > This treats the oral contract as unenforceable under the Statute of Frauds. Goods specially made for the buyer and not suitable for sale to others are an exception once the seller has substantially begun making them.
+- \$7,800
+  > This subtracts the recycler's \$500 offer. A seller suing for the price holds the goods for the buyer and credits the buyer only with the proceeds of a resale it actually makes.
+- \$8,000
+  > This is the price alone. A seller that recovers the price may also recover incidental damages, such as the cost of storing the goods after the buyer's breach.
+- [o] \$8,300
+  > Kodiak cannot resell the boxes at a reasonable price, so it may recover the \$8,000 price plus \$300 of incidental damages for storing them after Bear's breach.
+
+The contract is for \$500 or more and Bear signed nothing, but the boxes were specially made for Bear, are not suitable for sale to others, and were finished before Bear repudiated, so the oral contract is enforceable. Because the boxes are identified to the contract and Kodiak cannot resell them at a reasonable price, Kodiak may recover the price rather than settle for the difference between the price and a scrap sale. It adds incidental damages for the storage it paid after the breach: \$8,000 + \$300 = \$8,300. If Kodiak later sold the boxes before collecting a judgment, it would credit Bear with the net proceeds.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00259">
+
+Bear Co. owns 5,000 cases of canned soup stored at Cub Storage, a warehouse. On May 1, Bear sells all of them to Polar Co. for \$60,000, and the cases are to stay in the warehouse until Polar resells them. On May 3, Bear delivers to Polar a negotiable warehouse receipt covering the cases. On May 5, before Polar has presented the receipt or told the warehouse of the sale, a fire destroys the warehouse through no fault of Cub Storage. Who bears the risk of loss?
+
+- Bear, because the warehouse had not acknowledged Polar's right to the goods
+  > A bailee's acknowledgment passes the risk when the buyer does not receive a negotiable document of title. Polar received one, which passed the risk on its own.
+- Bear, because Polar had not received the goods from the warehouse
+  > Receipt of the goods decides the question when a merchant seller delivers goods without a carrier or a bailee. Here a bailee held the goods, and they were not to be moved.
+- Cub Storage, because the goods were in its custody when they burned
+  > A warehouse is liable for goods lost through its own lack of care, but the fire was not its fault. The question is whether Bear or Polar bears the loss.
+- [o] Polar, because it received a negotiable document of title on May 3
+  > For goods held by a bailee and delivered without being moved, risk passes to the buyer when it receives a negotiable document of title covering them.
+
+When goods held by a bailee are sold without being moved, the risk of loss passes to the buyer when it receives a negotiable document of title, or, if there is none, when the bailee acknowledges the buyer's right to the goods. Polar received a negotiable warehouse receipt on May 3, so the risk passed then, and Polar bears the loss from the May 5 fire and must still pay the \$60,000. Title passed on May 3 as well, because for goods not to be moved, title passes when the seller delivers a document of title.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00260">
+
+Polar Co., an office equipment dealer, ships a \$6,000 copier to Ava, an accountant, for use in her practice. Under the contract, Ava may use the copier for 30 days and return it if she is not satisfied, and it is shipped "FOB Polar's warehouse." On the tenth day of the trial, before Ava has decided whether to keep the copier, lightning starts a fire that destroys her office and the copier. Who bears the loss of the copier?
+
+- Ava, because the copier was shipped FOB Polar's warehouse
+  > An FOB shipping point term would normally pass the risk at the carrier, but the rules for a sale on approval override it: the risk stays with the seller until the buyer accepts.
+- [o] Polar, because the risk stays with the seller until Ava approves
+  > Ava took the copier to try it, so this is a sale on approval. Title and risk stay with the seller until the buyer accepts, and Ava had not.
+- Ava, because the copier was in her possession when it was destroyed
+  > Possession does not decide the risk in a sale on approval. Using the goods during the trial is not acceptance.
+- Ava, because a buyer bears the risk until goods are returned
+  > That is the rule for a sale or return, in which a merchant takes goods to resell them. Ava took the copier to use it, which makes this a sale on approval.
+
+A sale on approval is one in which the buyer takes goods to try them for its own use, with the right to return them. Title and risk of loss stay with the seller until the buyer approves, and this rule controls over a delivery term such as FOB shipping point, which would otherwise pass the risk to the buyer at the carrier. Ava was still trying the copier when it was destroyed, so Polar bears the \$6,000 loss.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00261">
+
+Each of the following buyers bought goods that later proved unsatisfactory, and none of the contracts mentions warranties. Which buyer most likely has a claim for breach of the implied warranty of merchantability?
+
+- [o] Grizzly, whose new dishwasher from an appliance dealer leaks in normal use
+  > An appliance dealer is a merchant in dishwashers, and a dishwasher that leaks in normal use is not fit for the ordinary purpose of dishwashers.
+- Kodiak, whose used van from Bear, a furniture dealer, breaks down within a month
+  > Only a merchant who deals in goods of the kind gives the warranty of merchantability. A furniture dealer selling its old van is not a merchant in vans.
+- Panda, whose interior paint from a paint store peels on its outdoor fence
+  > Merchantable goods must be fit for their ordinary purposes. Outdoor fences are not an ordinary purpose of interior paint.
+- Ava, whose drill from a tool dealer is of fair average quality but not the best
+  > The warranty requires fair average quality for goods of that description, not the best on the market.
+
+The implied warranty of merchantability arises only in a sale by a merchant who deals in goods of the kind, and it promises that the goods are fit for their ordinary purposes, of fair average quality, and would pass without objection in the trade. The dishwasher meets every element of a breach: the dealer is a merchant in appliances, and leaking in normal use makes it unfit for its ordinary purpose. The furniture dealer is not a merchant in vans, the paint was used for a purpose it was not made for, and a drill of fair average quality is merchantable.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00262">
+
+Polar Co. sells 20 cartons of tools to Grizzly Inc. for \$12,000 on 30-day credit, "FOB Polar's warehouse." Polar delivers the cartons to a carrier on May 1. On May 3, while the cartons are still with the carrier, Polar learns that Grizzly is insolvent. May Polar stop the carrier from delivering the cartons to Grizzly?
+
+- [o] Yes, because Grizzly is insolvent and the goods are in transit
+  > A seller that learns the buyer is insolvent may stop goods in a carrier's possession, whatever the size of the shipment.
+- Yes, but only after demanding adequate assurance from Grizzly
+  > A demand for adequate assurance is the remedy for reasonable grounds for insecurity. A seller that learns the buyer is insolvent may stop goods in transit at once.
+- No, because title and risk passed to Grizzly when Polar shipped
+  > Title and risk did pass at the carrier under the FOB shipping point term, but the right to stop goods in transit does not depend on either. It lasts until the buyer receives the goods.
+- No, because 20 cartons are less than a carload or truckload
+  > The size limit applies when the seller stops delivery for a breach other than insolvency. When the buyer is insolvent, the seller may stop a shipment of any size.
+
+"FOB Polar's warehouse" makes this a shipment contract, so title and risk passed to Grizzly when Polar delivered the cartons to the carrier on May 1. That does not end Polar's right to stop delivery. A seller that discovers the buyer is insolvent may stop goods in a carrier's possession, whatever the size of the shipment, and may then refuse to deliver them except for cash. For other breaches, only a carload, truckload, planeload, or larger shipment can be stopped.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00263">
+
+Polar Co. sells Bear Co. 100 desks for \$20,000 under a contract that describes them as solid oak. Bear accepts and pays for the desks, then discovers that their tops are oak veneer over particleboard. Bear promptly notifies Polar of the breach and decides to keep the desks. Solid oak desks would have been worth \$22,000, and the desks as delivered are worth \$19,000. What amount of damages can Bear recover from Polar?
+
+- \$0
+  > Accepting goods does not end the buyer's remedies. A buyer that accepts goods and notifies the seller of the breach within a reasonable time can still recover damages.
+- \$1,000
+  > This measures the loss from the \$20,000 price. Damages for accepted goods compare their value as warranted, \$22,000, with their value as delivered.
+- [o] \$3,000
+  > Bear recovers the value the desks would have had as warranted, \$22,000, minus their value as delivered, \$19,000.
+- \$20,000
+  > This refunds the whole price, as if Bear had rejected the desks or revoked its acceptance. Bear chose to keep them.
+
+The contract's description of the desks as solid oak is part of the basis of the bargain, so it created an express warranty, and veneer over particleboard breaches it. Bear accepted the desks and notified Polar promptly, so it may keep them and recover damages for accepted goods, measured as the difference between their value as warranted and their value as delivered: \$22,000 - \$19,000 = \$3,000. The \$20,000 price does not enter the calculation.
+
+</MultipleChoice>

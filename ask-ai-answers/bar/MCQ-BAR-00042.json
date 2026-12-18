@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00042",
+  "hash": "a18c26a84976",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00042.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 15.0%. Turnover is separations divided by average headcount: 30 ÷ 200.\n\n**13.6%.** This divides the 30 separations by ending headcount: 30 ÷ 220 = 13.6%. Polar measures turnover against average headcount for the period, not the count on the last day.\n\n**15.0%.** This is the answer. Average headcount is (180 + 220) ÷ 2 = 200, and 30 separations ÷ 200 = 15.0%.\n\n**16.7%.** This divides by starting headcount: 30 ÷ 180 = 16.7%. The starting count misses the employees hired during the year, who were also at risk of leaving.\n\n**35.0%.** This divides the 70 hires by average headcount: 70 ÷ 200 = 35.0%. Turnover counts the employees who left, not those hired.\n\nThe 70 hires explain the change in headcount, 180 + 70 - 30 = 220, but they do not enter the turnover formula.",
+      "followups": [
+        "Why use average headcount rather than ending headcount?",
+        "What would a quarterly rate imply for the full year?",
+        "Why can a growing workforce hide high turnover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00042.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The employee turnover rate measures how often a workforce has to be replaced. It is a leading indicator: high turnover means a less experienced workforce and higher hiring costs, which tend to show up later in quality, customer results, and financial results.\n\nThe rule:\n\n$$\n\\text{Employee Turnover Rate} = \\frac{\\text{Separations}}{\\text{Average Headcount}} \\times 100\n$$\n\nTwo features matter. The numerator counts only people who left, because turnover is about losing employees, not adding them. The denominator is the average for the period, because headcount changed during the year and the employees who left came from that changing pool.\n\n| Item | Polar's distribution center |\n|---|---:|\n| Headcount, January 1, Year 2 | 180 |\n| Headcount, December 31, Year 2 | 220 |\n| Average headcount | 200 |\n| Separations | 30 |\n| Turnover rate | 15.0% |\n\nHeadcount grew by 40, which could suggest a stable workforce. But 30 people left and had to be replaced, so 70 hires were needed to grow by 40. Counting separations rather than the net change is what makes that visible, and it is why the answer is 15.0%. See [Worked Example: Grizzly Industries](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#worked-example-grizzly-industries).",
+      "followups": [
+        "Which scorecard perspective tracks employee turnover?",
+        "How would a benchmark help judge 15% turnover?",
+        "Can turnover explain a rising defect rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00042.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find average headcount.** (180 + 220) ÷ 2 = 400 ÷ 2 = 200.\n2. **Identify separations.** 30 employees left. The 70 hires are not separations.\n3. **Divide.** 30 ÷ 200 = 0.15.\n4. **Express as a percentage.** 0.15 × 100 = 15.0%.\n5. **Check the headcount.** 180 + 70 - 30 = 220, which matches the year-end count, so the facts are consistent.\n\nThe answer is 15.0%.\n\nOn the exam, when a question says turnover is measured against average headcount, average the opening and closing counts before dividing. Choices built on the opening or closing count alone are the usual distractors.",
+      "followups": [
+        "What if 30 left but no one was hired?",
+        "How would this compare with Grizzly's quarterly turnover?",
+        "What turnover rate would a 15% annual target allow per quarter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00042.mcq-explain-choices": 1,
+    "MCQ-BAR-00042.mcq-concept": 1,
+    "MCQ-BAR-00042.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00666",
+  "hash": "0e88f80f28b6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00666.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,190,000. Consolidated statements include 100% of the subsidiary, so consolidated comprehensive income includes all of Cub's net income and all of its translation gain. The NCI's share is split off only in the attribution lines below.\n\n**$1,132,000.** This is comprehensive income attributable to Bear Co.: net income of $900,000 + 80% × $250,000 = $1,100,000, plus 80% × $40,000 = $32,000. Consolidated comprehensive income is the total before that split, so it also includes the NCI's 20% of Cub's net income and translation gain: 20% × ($250,000 + $40,000) = $58,000.\n\n**$1,150,000.** This is consolidated net income: $900,000 + $250,000 = $1,150,000. Comprehensive income adds other comprehensive income, which includes the $40,000 translation gain.\n\n**$1,182,000.** This adds only Bear's 80% of the translation gain to consolidated net income: $1,150,000 + $32,000 = $1,182,000. It treats net income at 100% but OCI at 80%. The full $40,000 appears in consolidated OCI; the NCI's $8,000 share is split off only in the attribution lines.\n\n**$1,190,000.** This is the answer: consolidated net income of $1,150,000 plus the full $40,000 translation gain in OCI.",
+      "followups": [
+        "How much comprehensive income is attributable to the NCI?",
+        "Where does the NCI's $8,000 share go on the balance sheet?",
+        "What if Bear owned 100% of Cub instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00666.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a noncontrolling interest shares in the translation adjustment.\n\nThe idea: consolidation combines 100% of the subsidiary, whoever owns it. The NCI owns 20% of Cub, so it bears 20% of the exchange rate effect, just as it gets 20% of Cub's net income. But that sharing is shown as an attribution of the totals, not by leaving part of the gain out.\n\nThe rule: the consolidated statement of comprehensive income shows, on its face, net income and comprehensive income, each split between the parent and the NCI. The full translation adjustment appears in consolidated OCI.\n\n| Bear Co. consolidated, Year 3 | Amount |\n|---|--:|\n| Net income ($900,000 + $250,000) | $1,150,000 |\n| Other comprehensive income: foreign currency translation adjustment | 40,000 |\n| **Comprehensive income** | **$1,190,000** |\n| Comprehensive income attributable to the NCI: 20% × ($250,000 + $40,000) | $58,000 |\n| Comprehensive income attributable to Bear Co. | $1,132,000 |\n\nThe question asks for consolidated comprehensive income, the total line, so the answer is $1,190,000. The $1,132,000 is the right answer to a different question, the amount attributable to Bear Co. See [When the Subsidiary Is Not Wholly Owned](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#when-the-subsidiary-is-not-wholly-owned).",
+      "followups": [
+        "How is net income split between Bear and the NCI?",
+        "Does Bear's AOCI include the NCI's share of the gain?",
+        "What if the translation adjustment were a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00666.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute consolidated net income.** Combine 100% of Cub: $900,000 + $250,000 = $1,150,000.\n2. **Compute consolidated OCI.** Include the full translation gain: $40,000.\n3. **Add them.** $1,150,000 + $40,000 = $1,190,000.\n4. **Check the attribution.** NCI: 20% × $250,000 = $50,000 of net income plus 20% × $40,000 = $8,000 of OCI, or $58,000. Bear Co.: $1,190,000 - $58,000 = $1,132,000.\n\nThe answer is $1,190,000.\n\nOn the exam, read which line the question asks for. \"Consolidated comprehensive income\" is the total, before attribution; \"comprehensive income attributable to Bear Co.\" is after the NCI's share comes out.",
+      "followups": [
+        "What is net income attributable to Bear Co. here?",
+        "Why isn't the NCI's share left out of consolidated OCI?",
+        "How does the NCI's share affect the NCI balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00666.mcq-explain-choices": 1,
+    "MCQ-BAR-00666.mcq-concept": 1,
+    "MCQ-BAR-00666.mcq-steps": 1
+  }
+}

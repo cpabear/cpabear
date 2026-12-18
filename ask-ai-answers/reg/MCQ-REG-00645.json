@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00645",
+  "hash": "8237cf8dc916",
+  "answers": [
+    {
+      "id": "MCQ-REG-00645.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,500. The $30,000 of punitive damages raises AGI to $530,000, past the $505,000 point where the SALT cap begins to shrink, and that cuts the couple's SALT deduction by $7,500. Taxable income rises by both: $30,000 + $7,500.\n\n**$22,500.** This finds the $7,500 SALT change but subtracts it: $30,000 - $7,500. A smaller deduction raises taxable income, so the $7,500 adds to the $30,000.\n\n**$30,000.** This stops at gross income. Adding the damages moves AGI from $500,000 to $530,000, and the SALT cap depends on MAGI, so the reviewer must recompute the deduction.\n\n**$37,500.** This is the answer. The cap falls by 30% × ($530,000 - $505,000) = $7,500, from $40,400 to $32,900, still above the $10,000 floor and below the $45,000 the couple paid. Itemized deductions fall from $80,400 to $72,900, still more than the $32,200 standard deduction. Taxable income rises by $30,000 + $7,500 = $37,500.\n\n**$60,400.** This drops the SALT deduction all the way to the $10,000 floor, adding $40,400 - $10,000 = $30,400 to the $30,000. The floor applies only when the phase-down would take the cap below $10,000. Here the cap shrinks only to $32,900.\n\nAt $500,000 of AGI, the draft was right to claim the full $40,400. The phase-down begins only above $505,000, which is why the omitted income changes the deduction.",
+      "followups": [
+        "At what MAGI would the $10,000 floor take over?",
+        "What if AGI had risen only to $505,000?",
+        "Are compensatory damages from a lawsuit taxable too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00645.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the reviewer finishes AGI before checking any deduction that depends on it.\n\nIn plain English, some deductions shrink as income rises. When a correction adds income, it can also cut one of those deductions, so taxable income rises by more than the income added.\n\nThe rule here is the 2026 SALT cap: $40,400, reduced by 30% of MAGI over $505,000, but never below $10,000. The deduction is the lesser of the taxes paid or the reduced cap.\n\n| | Draft | Corrected |\n|---|---:|---:|\n| AGI (and MAGI) | $500,000 | $530,000 |\n| Cap reduction, 30% of MAGI over $505,000 | $0 | $7,500 |\n| SALT deduction (lesser of $45,000 or the cap) | $40,400 | $32,900 |\n| Mortgage interest | 40,000 | 40,000 |\n| Itemized deductions | $80,400 | $72,900 |\n\nItemized deductions still beat the $32,200 standard deduction, so the couple keeps itemizing. Taxable income rises by the $30,000 of income plus the $7,500 of lost deduction: $37,500.\n\nPunitive damages are taxable, which is why they came on a Form 1099-MISC. The chapter's Exercise 1 shows the same chain at a larger scale: Nina and Owen's corrected AGI of $638,437 took their SALT deduction all the way down to the $10,000 floor. See Message 6 of the [Solution](/reg/taxation-of-individuals/reviewing-form-1040#solution).",
+      "followups": [
+        "Which other deductions depend on AGI?",
+        "What if the couple had paid only $30,000 of SALT?",
+        "Does the overall limit for the 37% bracket apply here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00645.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the omitted income.** Punitive damages are taxable: AGI = $500,000 + $30,000 = $530,000. MAGI is the same.\n2. **Recompute the SALT cap.** MAGI over the threshold: $530,000 - $505,000 = $25,000. Reduction: 30% × $25,000 = $7,500. Cap: $40,400 - $7,500 = $32,900.\n3. **Check the floor and the taxes paid.** $32,900 is above the $10,000 floor and below the $45,000 paid, so the deduction is $32,900, down $7,500.\n4. **Recompute itemized deductions.** $32,900 + $40,000 = $72,900, down from $80,400.\n5. **Compare with the standard deduction.** $72,900 > $32,200, so the couple still itemizes.\n6. **Add up the effect.** Taxable income rises by $30,000 of income plus $7,500 of lost deduction: $37,500.\n\nThe answer is $37,500.\n\nOn the exam, when a correction moves AGI past a threshold, recompute every limit that depends on AGI before answering. The choice that stops at the income change is the most common trap.",
+      "followups": [
+        "What if the damages had been $120,000?",
+        "Where do punitive damages go on Form 1040?",
+        "Does the SALT cap cover real estate taxes too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00645.mcq-explain-choices": 1,
+    "MCQ-REG-00645.mcq-concept": 1,
+    "MCQ-REG-00645.mcq-steps": 1
+  }
+}

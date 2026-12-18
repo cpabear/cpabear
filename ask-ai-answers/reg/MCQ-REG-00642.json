@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00642",
+  "hash": "00dc1c2c91cd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00642.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000: the $8,000 of punitive damages and the $3,000 of wedding fees. The inheritance and the compensatory damages for the back injury are excluded.\n\nThe four items sort this way. The $25,000 inheritance is excluded under §102. The $40,000 of compensatory damages for a physical injury is excluded under §104(a)(2). The $8,000 of punitive damages is taxable even though it comes from the same physical injury case, which is why Kim received a Form 1099-MISC. The $3,000 of fees from an activity not engaged in for profit is taxable in full, and its $4,500 of expenses is not deductible.\n\n**$3,000.** This keeps the wedding fees but excludes the punitive damages along with the compensatory damages. The physical injury exclusion covers the compensatory damages only. Punitive damages are taxable even in a physical injury case.\n\n**$6,500.** This includes both taxable items but nets the $4,500 of hobby expenses against them: $8,000 + $3,000 - $4,500 = $6,500. Hobby income is taxable in full, and hobby expenses are not deductible at all.\n\n**$8,000.** This includes the punitive damages but leaves out the wedding fees because the activity lost $4,500 - $3,000 = $1,500. Income from an activity not engaged in for profit is included in full, whatever its expenses.\n\n**$11,000.** This is the answer: $8,000 + $3,000 = $11,000. The punitive damages stay on Schedule 1, line 8z, and the hobby income moves to its own line, Schedule 1, line 8j.",
+      "followups": [
+        "Why are punitive damages taxable in an injury case?",
+        "Where does hobby income go on Schedule 1?",
+        "Would interest earned on the inheritance be taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00642.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which \"other income\" items belong in gross income, the second check on the chapter's Review Checklist: read the \"other\" lines against the source documents.\n\nIn plain English, an increase in wealth is taxable unless a specific provision excludes it. Several common receipts are excluded, and a few that sit right next to them are not.\n\n| Item | Treatment | Why |\n|---|---|---|\n| Inheritance from her aunt, $25,000 | Excluded | §102 excludes gifts and inheritances |\n| Compensatory damages for a back injury, $40,000 | Excluded | §104(a)(2) excludes damages for a physical injury |\n| Punitive damages in the same case, $8,000 | Taxable | Punitive damages are taxable even in a physical injury case |\n| Wedding fees from a hobby, $3,000 | Taxable | Hobby income is included in full; hobby expenses are not deductible |\n\nThe two taxable items total $8,000 + $3,000 = $11,000. The $4,500 of expenses does nothing, so the hobby's overall loss does not reduce income.\n\nThe pairs are the trap. A physical injury case produces both excluded and taxable damages, so the reviewer splits the settlement rather than treating it as one item. A hobby produces taxable income and nondeductible expenses, so the reviewer reports the gross fees and drops the costs. The chapter's Exercise 1 has the same split on Owen's settlement: $50,000 of compensatory damages excluded and $20,000 of punitive damages, reported on a Form 1099-MISC, taxable.",
+      "followups": [
+        "What facts would make the wedding gigs a business?",
+        "Is hobby income subject to self-employment tax?",
+        "Are life insurance proceeds excluded like an inheritance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00642.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Rule on each item.**\n   - Inheritance, $25,000: excluded under §102.\n   - Compensatory damages for a back injury, $40,000: excluded under §104(a)(2) as damages for a physical injury.\n   - Punitive damages, $8,000: taxable, even in a physical injury case.\n   - Wedding fees, $3,000: taxable, because income from an activity not engaged in for profit is included in full.\n2. **Handle the hobby expenses.** The $4,500 is not deductible and does not reduce the $3,000 of income.\n3. **Add the taxable items.** $8,000 + $3,000 = $11,000.\n4. **Fix the return.** The draft reported $25,000 + $40,000 + $8,000 + $3,000 = $76,000 as other income. Remove the inheritance and the compensatory damages, keep the $8,000 on line 8z, and move the $3,000 to line 8j. Gross income from these items falls to $11,000.\n\nThe answer is $11,000.\n\nOn the exam, split a physical injury settlement before you decide anything: compensatory damages are excluded, punitive damages are not.",
+      "followups": [
+        "What if Kim's music expenses had been only $2,000?",
+        "Where do the punitive damages go on Form 1040?",
+        "How would a profit motive change the $4,500 of expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00642.mcq-explain-choices": 1,
+    "MCQ-REG-00642.mcq-concept": 1,
+    "MCQ-REG-00642.mcq-steps": 1
+  }
+}

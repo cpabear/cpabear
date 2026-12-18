@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00385",
+  "hash": "8cd2bcbbe4f4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00385.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Identify; Respond. CSF 2.0 gathers improvement into one Category under Identify, and disconnecting the infected servers to stop the spread is incident mitigation, a Respond activity.\n\n**Govern; Respond.** The second half is right. But the review's improvements are not strategy, policy, or oversight. CSF 2.0 places the Improvement Category in Identify, where improvements to risk management processes, procedures, and activities are identified across all six Functions. Assigning an owner and a deadline to each change does not make it governance.\n\n**Identify; Respond.** This is the answer. The lessons-learned review identifies improvements to asset tracking, access, and incident handling, which is the Improvement Category in Identify, alongside asset management and risk assessment. Disconnecting the servers contains the ransomware so it cannot spread, which is incident mitigation under Respond.\n\n**Identify; Recover.** The first half is right, but containment is not recovery. Recover covers executing the recovery plan and communicating during recovery, such as Bear's restore from backups. Cutting the servers off the network happens while the incident is being handled, which is Respond.\n\n**Respond; Respond.** Containment is Respond, but improvement is not. This choice reflects CSF 1.1, which listed improvements separately under Respond and under Recover. CSF 2.0 moved them into a single Category in Identify, which suits Bear's review: its lessons reach well beyond incident handling, into asset tracking and access control.\n\nThe restore from backups is in the stem to tempt a candidate toward Recover. It is a Recover activity, but the question asks about the disconnection.",
+      "followups": [
+        "Where do improvements come from besides lessons learned?",
+        "What Categories make up the Respond Function?",
+        "What would the restore from backups fall under?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00385.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two placements in the CSF 2.0 Core: where improvement sits, and what Respond covers.\n\n**Improvement.** CSF 2.0 gathered improvement into one place. Identify now includes an Improvement Category: improvements to the organization's cybersecurity risk management processes, procedures, and activities are identified across all six Functions. They come from evaluations, from security tests and exercises, and from lessons learned after incidents. CSF 1.1 had listed improvements separately under Respond and under Recover. Putting them in Identify fits the idea that lessons from one incident often change how the organization understands its risks everywhere.\n\n**Respond and Recover.** Respond covers actions taken regarding a detected incident: incident management, analysis, reporting and communication, and mitigation. Containing an incident so it cannot spread is mitigation. Recover restores the assets and operations the incident affected, through recovery plan execution and recovery communication.\n\n| Bear's action | Function | Category |\n|---|---|---|\n| Disconnects infected servers | Respond | Mitigation |\n| Restores from backups | Recover | Recovery plan execution |\n| Lessons-learned review identifies changes | Identify | Improvement |\n\nThe question asks about the improvements first and the disconnection second, so the answer is Identify; Respond. See [The Core: Six Functions](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#the-core-six-functions).",
+      "followups": [
+        "Do the six Functions happen in sequence?",
+        "What does the Detect Function cover?",
+        "Which CIS Control covers incident response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00385.mcq-explain-choices": 1,
+    "MCQ-ISC-00385.mcq-concept": 1,
+    "MCQ-ISC-00385.mcq-remember": 1
+  }
+}

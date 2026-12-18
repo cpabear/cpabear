@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01855",
+  "hash": "55ce2cd5d4b2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01855.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $201,200. When encumbered goods arrive, the encumbrance comes off at its estimate and the expenditure goes on at the invoice amount, and the available appropriation reflects both.\n\n**$141,200.** This records the $58,800 expenditure but leaves the $60,000 encumbrance open: $900,000 - $578,800 - $180,000. The salt then uses the appropriation twice, once as an expenditure and once as a commitment. The encumbrance is reversed when the goods arrive.\n\n**$200,000.** This reverses the encumbrance at the $58,800 invoice amount, leaving $1,200 still encumbered: $900,000 - $578,800 - $121,200. The encumbrance is reversed at the $60,000 estimate it was recorded at, and the difference between estimate and invoice needs no entry of its own.\n\n**$201,200.** This is the answer: $900,000 - $578,800 - $120,000. Expenditures are $520,000 + $58,800, and outstanding encumbrances are $180,000 - $60,000.\n\n**$260,000.** This reverses the encumbrance but records no expenditure because the invoice is unpaid: $900,000 - $520,000 - $120,000. The expenditure and the voucher payable are recorded when the salt is received, whether or not it has been paid.\n\n| | Before the salt | After the salt |\n|---|---:|---:|\n| Appropriation | $900,000 | $900,000 |\n| Expenditures | (520,000) | (578,800) |\n| Outstanding encumbrances | (180,000) | (120,000) |\n| Available | $200,000 | $201,200 |\n\nThe salt cost $1,200 less than was set aside for it, so $1,200 of authority comes back.",
+      "followups": [
+        "What if the invoice had been $61,500 instead?",
+        "What entries record the salt's arrival?",
+        "Does paying the invoice change the available appropriation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01855.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an encumbrance is cleared when the goods cost a different amount than estimated.\n\n**The idea.** A purchase order is recorded at an estimate, because the final bill is not known yet. When the goods arrive, the estimate has done its job and comes off the books, and the real cost takes its place. Any difference simply shows up in how much authority is left.\n\n**The rule.** The encumbrance is reversed at the estimated amount, because that is the amount it was recorded at. The expenditure is recorded at the actual amount. No other entry is needed for the difference. The available appropriation is appropriations minus expenditures minus outstanding encumbrances.\n\n**Applied here.** When the salt arrives, Polar Township records:\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 60,000\nCr. Encumbrances[bud] 60,000\n```\n\n```journal\nDr. Expenditures[xp] 58,800\nCr. Vouchers Payable[l] 58,800\n```\n\nExpenditures become $578,800 and outstanding encumbrances $120,000, leaving $900,000 - $578,800 - $120,000 = $201,200 available. That is $1,200 more than before the salt arrived, because the salt cost $1,200 less than the $60,000 set aside. That the invoice is unpaid does not matter: the expenditure is recorded when the salt is received.\n\nSee [Example: Goods Received at a Different Cost](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#example-goods-received-at-a-different-cost).",
+      "followups": [
+        "What if only half the salt had arrived?",
+        "How are open orders handled at year-end?",
+        "What if the order were canceled instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01855.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find expenditures after the salt.** $520,000 + $58,800 invoice = $578,800.\n2. **Find outstanding encumbrances after the salt.** Reverse the salt order at its estimate: $180,000 - $60,000 = $120,000.\n3. **Ignore payment status.** The unpaid invoice is still an expenditure, recorded when the salt is received.\n4. **Apply the formula.** $900,000 - $578,800 - $120,000 = $201,200.\n5. **Check it.** Before the salt, $900,000 - $520,000 - $180,000 = $200,000 was available. The salt cost $1,200 less than estimated, so $1,200 more is now available.\n\nThe available appropriation is $201,200. On the exam, remember the pairing: encumbrances come off at the estimate, expenditures go on at the invoice.",
+      "followups": [
+        "What if the salt had cost $61,000 instead?",
+        "What if the department issued another order in November?",
+        "When does the voucher payable come off the books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01855.mcq-explain-choices": 1,
+    "MCQ-BAR-01855.mcq-concept": 1,
+    "MCQ-BAR-01855.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00441",
+  "hash": "6c5417a70444",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00441.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a remainderman. Pat receives the trust property when the trust ends at Dana's death, and nothing before then.\n\n**The grantor.** The grantor creates the trust and funds it with property. That is Alex, who transferred the stock to the Bear Family Trust. Pat neither created nor funded anything.\n\n**An income beneficiary.** This describes Dana. The instrument pays the trust's income to Dana for her life, so she is the income beneficiary. Pat receives no current income.\n\n**A remainderman.** This is the answer. A remainderman receives the corpus when the trust ends. Pat takes the trust property at Dana's death, so she holds the remainder interest.\n\n**The trustee.** The trustee holds and manages the assets and makes the distributions the instrument requires. That is First Polar Bank.\n\nThe $30,000 gain does not decide Pat's role, but it shows why her role matters. The instrument adds the gain to principal, so it increases the corpus Pat will receive, not Dana's income. That is why an income beneficiary and a remainderman can disagree about where the line between income and corpus falls.",
+      "followups": [
+        "What if the instrument were silent about capital gains?",
+        "Who pays tax on the $30,000 gain?",
+        "Is the Bear Family Trust a simple or a complex trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00441.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the roles of the parties to a trust. A trust has a grantor who creates and funds it, a trustee who manages it, and beneficiaries who benefit from it. The beneficiaries split further by what they receive and when.\n\n| Role | Who it is here | What they do or receive |\n|---|---|---|\n| Grantor | Alex | Created the trust and funded it with stock |\n| Trustee | First Polar Bank | Manages the stock and makes the distributions |\n| Income beneficiary | Dana | Receives the current income for her life |\n| Remainderman | Pat | Receives the corpus when the trust ends |\n\nThe corpus is the trust's principal: the property transferred to it, plus items such as capital gains that the instrument or state law adds to principal. Income beneficiaries and remaindermen have interests that can conflict, because a dollar labeled income goes to one and a dollar labeled corpus goes to the other. Here the instrument adds the $30,000 gain to principal, so it grows what Pat will someday receive and does nothing for Dana.\n\nPat receives nothing until Dana dies and then takes the trust property, so she is a remainderman. See [The Parties and the Corpus](/tcp/entity-tax-compliance/trusts#the-parties-and-the-corpus).",
+      "followups": [
+        "How are trustee fees split between income and corpus?",
+        "Would Alex be taxed on the trust's income?",
+        "What happens to the trust when Dana dies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00441.mcq-explain-choices": 1,
+    "MCQ-TCP-00441.mcq-concept": 1,
+    "MCQ-TCP-00441.mcq-remember": 1
+  }
+}

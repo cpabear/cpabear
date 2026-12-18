@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00133",
+  "hash": "a8260785fe1d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00133.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Decrease; no effect.\" A stock dividend moves an amount out of retained earnings and into contributed capital, so retained earnings falls while total stockholders' equity does not change.\n\n**No effect; no effect.** This treats the stock dividend like a stock split. A split changes only the par value per share and the number of shares, with no dollar entry. A stock dividend moves an amount out of retained earnings.\n\n**No effect; decrease.** This is the pattern for a purchase of treasury stock under the cost method, which reduces total equity without touching retained earnings. A stock dividend distributes no assets, so total equity cannot fall.\n\n**Decrease; decrease.** This treats the stock dividend like a cash dividend. A cash dividend reduces total equity because assets leave the company, or a liability arises when it is declared. A stock dividend distributes only additional shares.\n\n**Decrease; no effect.** This is the answer. A 5% stock dividend is a small stock dividend, recorded at fair value: 100,000 × 5% = 5,000 new shares, and 5,000 × $25 = $125,000 out of retained earnings, with $5,000 to common stock at par and $120,000 to additional paid-in capital.\n\n```journal\nJun 1, Year 2\nDr. Retained earnings[e] 125,000\nCr. Common stock[e] 5,000\nCr. Additional paid-in capital[e] 120,000\n```\n\nEvery line is equity, so the total does not move.",
+      "followups": [
+        "What if the stock dividend had been 30%?",
+        "How does a stock split show in the equity statement?",
+        "How many shares are outstanding after the dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00133.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a stock dividend moves through the columns of the statement of changes in stockholders' equity. A stock dividend gives shareholders more shares but no assets. The company is no poorer, so total equity cannot change; part of retained earnings is simply relabeled as contributed capital.\n\nHow it is recorded depends on its size:\n\n| Stock dividend | Recorded at | Columns affected | Total equity |\n|---|---|---|---|\n| Small, such as Bear's 5% | Fair value of the new shares | Retained earnings down; common stock and APIC up | No effect |\n| Large | Par value | Retained earnings down; common stock up | No effect |\n\nCompare the transactions behind the wrong choices:\n\n- A **stock split** changes only par value per share and the number of shares; no column changes.\n- A **cash dividend** reduces retained earnings and total equity, because assets leave or a liability arises.\n- A **treasury stock purchase** reduces total equity through the treasury stock column and leaves retained earnings alone.\n\nFor Bear, 5,000 new shares × $25 = $125,000 leaves retained earnings, with $5,000 going to common stock and $120,000 to APIC. That is why the answer is \"Decrease; no effect.\" See [What Changes Each Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#what-changes-each-column).",
+      "followups": [
+        "How does a stock dividend change shares outstanding?",
+        "Does a stock dividend affect comprehensive income?",
+        "What if Bear's stock dividend were 40%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00133.mcq-explain-choices": 1,
+    "MCQ-FAR-00133.mcq-concept": 1,
+    "MCQ-FAR-00133.mcq-remember": 1
+  }
+}

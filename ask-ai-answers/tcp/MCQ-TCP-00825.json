@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00825",
+  "hash": "eccedd9c2907",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00825.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $105,338. AMTI is regular taxable income plus the standard deduction and the ISO bargain element; above $1,000,000 for joint filers, the exemption shrinks by 50 cents per dollar; and the AMT base is taxed at 26% and then 28%.\n\n**$90,566.** This taxes the whole $983,100 AMT base at 26%: 26% × $983,100 = $255,606, less $165,040. Only the first $244,500 of the base is taxed at 26%; the rest is taxed at 28%.\n\n**$93,830.** This gives Ari and Noor the full $140,200 exemption, so the base is $942,000 and the tentative minimum tax $258,870. Their AMTI of $1,082,200 is $82,200 over the $1,000,000 joint threshold, so the exemption must be reduced.\n\n**$99,584.** This reduces the exemption by 25% of the excess, $20,550, the rule before 2026. OBBBA doubled the rate to 50% starting in 2026, so the reduction is $41,100.\n\n**$105,338.** This is the answer. The exemption is $140,200 - $41,100 = $99,100, the base is $983,100, and the tentative minimum tax is $63,570 + $206,808 = $270,378, which exceeds the $165,040 regular tax by $105,338.\n\n| Step | Amount |\n|---|---|\n| Regular taxable income | $650,000 |\n| Add: standard deduction | 32,200 |\n| Add: ISO bargain element | 400,000 |\n| AMTI | $1,082,200 |\n| Less: exemption ($140,200 - $41,100) | (99,100) |\n| AMT base | $983,100 |\n| Tentative minimum tax | $270,378 |\n| Less: regular tax | (165,040) |\n| AMT | $105,338 |",
+      "followups": [
+        "What if their AMTI had been below $1,000,000?",
+        "How much of this AMT becomes a minimum tax credit?",
+        "Are long-term capital gains taxed at 28% for AMT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00825.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the AMT computation for a married couple with a large ISO exercise.\n\nThe idea: the AMT is a parallel tax with a broader base and flatter rates. It adds back items the regular tax allows, subtracts a large exemption, and taxes the rest at 26% and 28%. If that tentative minimum tax is higher than the regular tax, the difference is owed. The exemption keeps most taxpayers out, but OBBBA made it disappear faster at high incomes.\n\nThe rule: start with regular taxable income, add or subtract adjustments, and add preferences to get AMTI. Subtract the exemption ($140,200 for joint filers in 2026), reduced by 50% of AMTI above $1,000,000. Tax the first $244,500 of the base at 26% and the rest at 28%. The AMT is the excess over regular tax.\n\nApplied to Ari and Noor: the standard deduction is not allowed for AMT, and the ISO bargain element is an adjustment, so AMTI is $1,082,200. The $82,200 over the threshold cuts the exemption by $41,100, to $99,100, leaving a $983,100 base. The tax is $63,570 + $206,808 = $270,378, and the AMT is $105,338. The exercise both raised AMTI and shrank the exemption.\n\nSee [The Computation](/tcp/individual-compliance-and-tax-planning#the-computation).",
+      "followups": [
+        "At what AMTI does the joint exemption disappear completely?",
+        "How does a single filer's threshold differ?",
+        "Could they have spread the exercise over two years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00825.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute AMTI.** $650,000 + $32,200 + $400,000 = $1,082,200.\n2. **Find the excess over the threshold.** $1,082,200 - $1,000,000 = $82,200.\n3. **Reduce the exemption.** 50% × $82,200 = $41,100; $140,200 - $41,100 = $99,100.\n4. **Compute the AMT base.** $1,082,200 - $99,100 = $983,100.\n5. **Tax the first $244,500 at 26%.** 26% × $244,500 = $63,570.\n6. **Tax the rest at 28%.** $983,100 - $244,500 = $738,600; 28% × $738,600 = $206,808.\n7. **Total the tentative minimum tax.** $63,570 + $206,808 = $270,378.\n8. **Subtract the regular tax.** $270,378 - $165,040 = $105,338.\n\nThe answer is $105,338. On the exam, check the phase-out before you subtract the exemption, using 50 cents per dollar from 2026 on.",
+      "followups": [
+        "How would the answer change for a single filer?",
+        "What if part of their income were long-term capital gain?",
+        "When will they be able to use the credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00825.mcq-explain-choices": 1,
+    "MCQ-TCP-00825.mcq-concept": 1,
+    "MCQ-TCP-00825.mcq-steps": 1
+  }
+}

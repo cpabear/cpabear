@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00092",
+  "hash": "b263e2fc6303",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00092.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,300. Under the pro rata rule, all of Cameron's traditional, SEP, and SIMPLE IRAs count as one account. The basis share is $7,000 ÷ ($63,000 + $7,000) = 10%, so 90% of the $7,000 conversion is taxable.\n\n**$0.** This treats the converted IRA as a separate account, as if the conversion could carry all $7,000 of basis. The SEP-IRA is aggregated with Cameron's traditional IRAs, so each converted dollar carries only a 10% share of basis.\n\n**$6,300.** This is the answer. The denominator is the December 31 balance of Cameron's own IRAs ($63,000 in the SEP-IRA) plus the $7,000 converted during the year: $70,000. Nontaxable: 10% × $7,000 = $700. Taxable: $7,000 - $700 = $6,300. The $6,300 of unused basis carries forward on Form 8606.\n\n**$6,650.** This adds the 401(k) to the calculation: $7,000 ÷ ($63,000 + $70,000 + $7,000) = 5%, leaving 95% × $7,000 = $6,650 taxable. Balances in employer plans are not part of the pro rata rule.\n\n**$7,000.** This ignores the $7,000 of basis. A nondeductible contribution is not taxed again when converted; the pro rata rule only limits how much of the basis each conversion recovers.\n\nThe spouse's $50,000 traditional IRA is there to distract: the rule counts only Cameron's own IRAs.",
+      "followups": [
+        "What happens to the $6,300 of unused basis?",
+        "How could Cameron have made the conversion nontaxable?",
+        "Why does the year-end balance matter, not February's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00092.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the pro rata rule for a backdoor Roth, a nondeductible traditional IRA contribution converted to a Roth IRA.\n\nThe idea: a nondeductible contribution creates basis, which is not taxed again when converted. But the client cannot choose to convert only the basis dollars. All of the client's traditional, SEP, and SIMPLE IRAs are treated as one account, so every dollar converted carries the same share of basis.\n\nThe rule: the basis share is the basis divided by the December 31 balance of all those IRAs plus the year's distributions and conversions.\n\n| Counts in the rule | Does not count |\n|---|---|\n| The client's traditional IRAs | 401(k) and other employer plans |\n| The client's SEP-IRAs | Roth IRAs |\n| The client's SIMPLE IRAs | A spouse's IRAs |\n\nFor Cameron, the denominator is the $63,000 SEP-IRA plus the $7,000 converted, $70,000. The share is $7,000 ÷ $70,000 = 10%, so $700 of the conversion is nontaxable and $6,300 is taxable. The 401(k) and the spouse's IRA stay out, and the $6,300 of unused basis carries forward on Form 8606. A client with a large pretax IRA balance pays tax on most of a backdoor conversion, which is why the answer is $6,300 rather than $0. See [Converting Nondeductible IRA Contributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#converting-nondeductible-ira-contributions).",
+      "followups": [
+        "Could Cameron move the SEP-IRA money into the 401(k)?",
+        "Why is the test measured at December 31?",
+        "Would a SIMPLE IRA count in the denominator?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00092.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the basis.** The $7,000 nondeductible contribution; Cameron has no other basis.\n2. **Pick the IRAs to aggregate.** Cameron's own traditional, SEP, and SIMPLE IRAs: the $63,000 SEP-IRA. Leave out the 401(k) and the spouse's IRA.\n3. **Build the denominator.** December 31 balance $63,000 + the $7,000 converted during the year = $70,000. The converted IRA is empty at year end, so it enters only through the conversion.\n4. **Compute the basis share.** $7,000 ÷ $70,000 = 10%.\n5. **Split the conversion.** Nontaxable: 10% × $7,000 = $700. Taxable: $7,000 - $700 = $6,300.\n6. **Carry the rest.** Unused basis of $7,000 - $700 = $6,300 carries forward on Form 8606.\n\nAnswer: $6,300.\n\nOn pro rata questions, sort every account in the stem into \"counts\" or \"does not count\" before you divide.",
+      "followups": [
+        "What if the SEP-IRA were worth $28,000?",
+        "How is the carried-forward basis used later?",
+        "Does it matter that the conversion came in February?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00092.mcq-explain-choices": 1,
+    "MCQ-TCP-00092.mcq-concept": 1,
+    "MCQ-TCP-00092.mcq-steps": 1
+  }
+}

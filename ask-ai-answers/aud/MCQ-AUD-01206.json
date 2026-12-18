@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01206",
+  "hash": "d8fcabf5d0f9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01206.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to have the officials verify a summary, then include it. Written comments are preferred, but oral comments are acceptable: the auditors prepare a summary, give it to the officials to verify that it represents their comments accurately, and include it in the report.\n\n**Issue the report stating that no comments were received.** Oral comments are comments. Stating that the entity did not provide comments is for an entity that refuses to comment or cannot comment within a reasonable time. Bear City's finance director did comment, including on the corrective steps the city plans.\n\n**Delay the report until the officials submit written comments.** Written comments are preferred, but GAGAS does not require the auditors to wait for them. Oral comments, properly summarized and verified, are enough.\n\n**Have the officials verify a summary, then include it.** This is the answer. The auditors write up the director's oral comments, including the planned corrective actions, give the summary to the officials to confirm it is accurate, and put it in the report. If the comments conflicted with the finding, the auditors would also evaluate them and either modify the report or explain why they disagree.\n\n**Include a summary without asking the officials to verify it.** The summary does belong in the report, but the officials first verify that it represents their comments accurately. Without that step, the report could put words in the officials' mouths.",
+      "followups": [
+        "What if the director's comments disputed the finding?",
+        "What if the city refused to comment at all?",
+        "Are written comments included as a copy or a summary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01206.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a GAGAS report presents the audited entity's side. GAGAS wants readers to see the entity's response next to the auditor's findings, so the auditor obtains and reports the **views of responsible officials** on the findings, conclusions, and recommendations, and on any **planned corrective actions**, usually by giving them a draft of the report.\n\nHow the views get into the report depends on how they come in:\n\n| Officials' response | What the auditor does |\n|---|---|\n| Written comments (preferred) | Includes a copy or a summary |\n| Oral comments | Prepares a summary, has the officials verify it, and includes it |\n| Comments that conflict with the findings | Evaluates them; modifies the report if they are valid and supported, or explains the reasons for disagreeing |\n| Refusal, or no comments within a reasonable time | Issues the report without comments and states that the entity did not provide them |\n\nBear City's finance director commented orally on the finding about vendors paid without competitive bids and described the city's planned corrective steps, but will not put them in writing before the report is due. That is the oral-comments row: the auditors summarize the comments, have the officials verify the summary, and include it. They do not wait for written comments, and they cannot say no comments were received. See [Views of Responsible Officials](/aud/attestation-and-review-engagements/governmental-auditing#views-of-responsible-officials).",
+      "followups": [
+        "How does the auditor get the officials' views?",
+        "What happens if the auditor disagrees with the comments?",
+        "Do the views go in the internal control and compliance report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01206.mcq-explain-choices": 1,
+    "MCQ-AUD-01206.mcq-concept": 1,
+    "MCQ-AUD-01206.mcq-remember": 1
+  }
+}

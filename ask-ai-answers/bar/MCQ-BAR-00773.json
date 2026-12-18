@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00773",
+  "hash": "71133755b016",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00773.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Two; two.\" Kodiak presents balance sheets at December 31, Year 3 and Year 2, and statements of cash flows for Years 2 and 3.\n\n**One; one.** This assumes a smaller reporting company presents only the current year. Its relief trims the income, comprehensive income, cash flow, and equity statements from three years to two, but every statement still has a prior year for comparison.\n\n**One; two.** This gets the cash flows right but cuts the balance sheets to one year-end as well. Every registrant, smaller reporting company or not, presents balance sheets at the two most recent year-ends. The relief touches only the statements that cover a period.\n\n**Two; two.** This is the answer. The balance sheets follow the rule for every registrant, two year-ends. The statements of cash flows get the relief Article 8 allows a smaller reporting company: two years, Years 2 and 3, instead of three.\n\n**Two; three.** This is the requirement for a registrant that is not a smaller reporting company. Kodiak may present two years of the income, comprehensive income, cash flow, and equity statements instead of three.",
+      "followups": [
+        "Which balance sheet dates would Kodiak present exactly?",
+        "Does Article 8 also shorten the statement of changes in equity?",
+        "Would a large accelerated filer present three years of cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00773.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the relief Regulation S-X gives a smaller reporting company.\n\nRegulation S-X sets the form, content, and periods of the financial statements in SEC filings. Its general rule gives balance sheets two year-ends and the other statements three years. Article 8, which covers the financial statements of smaller reporting companies, shortens only the second part:\n\n| Statement | Most registrants | Smaller reporting company |\n|---|---|---|\n| Balance sheets | Two most recent year-ends | Two most recent year-ends |\n| Income, comprehensive income, cash flows, and changes in stockholders' equity | Three most recent years | Two most recent years |\n\nThe relief reduces the burden on smaller companies by dropping the oldest year of the statements that cover a period. It does not drop comparatives altogether: every statement still shows the prior year beside the current one, so readers can see what changed.\n\nKodiak is a smaller reporting company, so its Year 3 Form 10-K presents balance sheets at December 31, Year 3 and Year 2, and statements of cash flows for Years 3 and 2. That is two and two, which is why the answer is \"Two; two.\"",
+      "followups": [
+        "What does Regulation S-X Article 3 require?",
+        "How does Regulation S-X differ from Regulation S-K?",
+        "What periods does a Form 10-Q present?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00773.mcq-explain-choices": 1,
+    "MCQ-BAR-00773.mcq-concept": 1,
+    "MCQ-BAR-00773.mcq-remember": 1
+  }
+}

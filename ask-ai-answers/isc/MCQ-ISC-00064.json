@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00064",
+  "hash": "0b804dbc52a0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00064.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 8 TB; 2. RAID 6 keeps two sets of parity, which take two disks' worth of space and let the array survive any two failures.\n\n**6 TB; 1.** This treats RAID 6 as mirrored pairs, as in RAID 10, which give up half the space, 12 TB ÷ 2 = 6 TB, and are sure to survive only one failure. RAID 6 protects with parity, not mirroring.\n\n**8 TB; 2.** This is the answer. Raw space is 6 × 2 TB = 12 TB. Two disks' worth goes to parity, so usable space is (6 - 2) × 2 TB = 8 TB, and the two sets of parity let the array rebuild any two failed disks.\n\n**10 TB; 1.** This is RAID 5: one disk's worth of parity, (6 - 1) × 2 TB = 10 TB, and protection against one failure. RAID 6 adds a second set of parity, which costs one more disk and covers one more failure.\n\n**12 TB; 0.** This is RAID 0, striping with no parity. All 6 × 2 TB = 12 TB holds data, and any single disk failure loses everything.\n\nEach step up in protection gives up space: 12 TB with no protection, 10 TB with one set of parity, 8 TB with two.",
+      "followups": [
+        "Why do large arrays often use RAID 6?",
+        "Does RAID 6 remove the need for backups?",
+        "What would RAID 10 give with these six disks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00064.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how RAID levels trade usable space for protection.\n\nA redundant array of independent disks (RAID) spreads data across several disks so that the failure of one disk does not stop the system or lose data. The levels differ in how much space they set aside for that protection:\n\n| Level | Method | Failures it survives | Space given up |\n|---|---|---|---|\n| RAID 0 | Striping, no redundant copy | None | None |\n| RAID 1 | Mirroring to two disks | One of the pair | Half |\n| RAID 5 | Striping with parity | Any one | One disk's worth |\n| RAID 6 | Striping with two sets of parity | Any two | Two disks' worth |\n| RAID 10 | Mirrored pairs, striped together | One in each mirrored pair | Half |\n\nParity is extra information that lets the array rebuild a failed disk from the others. Each set costs one disk's worth of space and covers one failed disk.\n\nPanda's six 2 TB disks give 12 TB of raw space. RAID 6 sets aside two disks' worth, 4 TB, for its two sets of parity, leaving (6 - 2) × 2 TB = 8 TB usable, and any two disks can fail without losing data. The second set of parity matters most during a rebuild: after one failure, a RAID 5 array has no protection left, while RAID 6 still covers another failure.\n\nRAID is still a form of mirroring, not a backup: a deleted table is deleted on every disk at once. See [Redundant Disks: RAID](/isc/information-systems/availability#redundant-disks-raid).",
+      "followups": [
+        "What happens to a RAID 5 array during a rebuild?",
+        "Which level would give Panda the most space?",
+        "Why isn't RAID a substitute for backups?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00064.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the raw space.** 6 disks × 2 TB = 12 TB.\n2. **Recall what RAID 6 gives up.** It keeps two sets of parity, which take two disks' worth of space.\n3. **Compute the usable space.** (6 - 2) × 2 TB = 4 × 2 TB = 8 TB. Checked another way: 12 TB - 4 TB of parity = 8 TB.\n4. **Count the failures it survives.** Each set of parity can rebuild one disk, so two sets survive any two failures at the same time.\n5. **Answer in the order asked.** Space first, then failures: 8 TB; 2.\n\nA quick check against the other levels: RAID 5 would give (6 - 1) × 2 TB = 10 TB and survive one failure, RAID 0 would give all 12 TB and survive none, and mirrored pairs would give half, 6 TB.\n\nOn the exam, use one formula for the parity levels: (number of disks - parity disks) × disk size, with 1 parity disk for RAID 5 and 2 for RAID 6.",
+      "followups": [
+        "How does the space work out for RAID 10?",
+        "What if Panda used eight disks instead?",
+        "What happens if a third disk fails?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00064.mcq-explain-choices": 1,
+    "MCQ-ISC-00064.mcq-concept": 1,
+    "MCQ-ISC-00064.mcq-steps": 1
+  }
+}

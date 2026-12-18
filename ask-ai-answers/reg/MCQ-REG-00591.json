@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00591",
+  "hash": "364e71432ade",
+  "answers": [
+    {
+      "id": "MCQ-REG-00591.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $19,000. Iris must pay the lesser of 90% of her 2026 tax or 100% of her 2025 tax, and for a self-employed person the tax in both years includes self-employment tax: 90% × $23,000 = $20,700, against 100% × $19,000 = $19,000.\n\n**$12,600.** This applies the 90% safe harbor to the income tax alone: 90% × $14,000. The tax that estimated payments must cover includes self-employment tax, because none of it is withheld.\n\n**$19,000.** This is the answer. Her 2026 tax is $14,000 + $9,000 = $23,000, and 90% of it is $20,700. Her 2025 AGI of $95,000 was not over $150,000, so the prior-year safe harbor is 100% of $19,000. The lesser is $19,000, or $4,750 by each due date.\n\n**$20,700.** This is 90% of the current year's tax, including SE tax. The prior-year safe harbor, $19,000, is lower, and Iris needs to meet only the lower one.\n\n**$20,900.** This applies the 110% rule for high-income taxpayers: 110% × $19,000. That rule applies only when the prior year's AGI exceeded $150,000, and Iris's was $95,000.",
+      "followups": [
+        "What if Iris's 2025 AGI had been $160,000?",
+        "What if Iris paid it all on January 15?",
+        "Is the additional Medicare tax counted the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00591.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two points about estimated tax for a self-employed person: what \"tax\" means for the safe harbors, and which prior-year percentage applies.\n\n**What the payments must cover.** For the estimated tax rules, a self-employed person's tax includes SE tax, and the additional Medicare and net investment income taxes if any, because none of it is withheld. So Iris's 2026 tax is $14,000 + $9,000 = $23,000, and her 2025 tax of $19,000 already includes SE tax.\n\n**The safe harbors.** She avoids the penalty by paying the lesser of:\n\n| Safe harbor | Iris |\n|---|---:|\n| 90% of the 2026 tax: 90% × $23,000 | $20,700 |\n| 100% of the 2025 tax (2025 AGI not over $150,000) | $19,000 |\n\nThe 110% rule would apply only if her 2025 AGI had exceeded $150,000. Her 2025 return covered a full 12-month year, so the prior-year safe harbor is available. The lesser is $19,000, paid as $4,750 by each due date. See [When the Penalty Applies](/reg/taxation-of-individuals/other-individual-taxes#when-the-penalty-applies).",
+      "followups": [
+        "How is the underpayment penalty figured?",
+        "What if her 2025 return covered a short year?",
+        "What if Iris had no tax liability in 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00591.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the 2026 tax.** Income tax of $14,000 + SE tax of $9,000 = $23,000. The $19,000 for 2025 already includes SE tax, so both years are measured the same way.\n2. **Current-year safe harbor.** 90% × $23,000 = $20,700.\n3. **Prior-year safe harbor.** Her 2025 AGI of $95,000 was not over $150,000, so 100% × $19,000 = $19,000. Her 2025 return covered a full year, so this harbor is available.\n4. **Take the lesser.** $19,000.\n5. **Spread it.** $19,000 ÷ 4 = $4,750 by each due date.\n\nOn the exam, always fold self-employment tax into \"tax\" for estimated payments. A choice built on income tax alone is a trap.",
+      "followups": [
+        "What if Iris's 2026 SE tax were $5,000?",
+        "When are Iris's four installments due?",
+        "What if Iris owed less than $1,000 after payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00591.mcq-explain-choices": 1,
+    "MCQ-REG-00591.mcq-concept": 1,
+    "MCQ-REG-00591.mcq-steps": 1
+  }
+}

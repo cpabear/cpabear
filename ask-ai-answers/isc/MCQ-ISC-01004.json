@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01004",
+  "hash": "f99960757b99",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01004.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Panda may use different approaches for different requirements. PCI DSS v4.0.1 lets an entity choose the defined or the customized approach requirement by requirement.\n\n**Panda may use different approaches for different requirements.** This is the answer. Panda meets almost every requirement under the defined approach and one under the customized approach. The standard expressly allows that mix, as long as each customized requirement has documented controls and a targeted risk analysis, as Panda's does.\n\n**Panda must use a single approach for every requirement.** PCI DSS does not make an entity commit to one approach for its whole assessment. The choice is made for each requirement.\n\n**Panda must also document its control on a compensating controls worksheet.** This mixes the two approaches. Compensating controls belong to the defined approach and are for an entity that cannot meet a requirement as stated because of a legitimate, documented constraint. They are not an option under the customized approach, which already lets the entity design its own controls. Panda has no constraint anyway.\n\n**Panda's assessor must test its control with the standard's procedures.** The standard's testing procedures fit the defined approach, where the entity puts in place the controls the requirement states. Under the customized approach, the assessor develops testing procedures to fit the entity's own controls.\n\n| | Defined approach | Customized approach |\n|---|---|---|\n| Controls | As the requirement states | Designed by the entity to meet the objective |\n| Testing | The standard's procedures | Procedures the assessor develops |\n| Extra support | Compensating controls if constrained | Documentation and a targeted risk analysis |",
+      "followups": [
+        "Who is the customized approach meant for?",
+        "When can an entity use a compensating control?",
+        "What must a compensating control go above and beyond?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01004.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two ways PCI DSS v4.0.1 lets an entity meet a requirement.\n\nThe idea: some entities want a checklist, and others have strong security teams that can reach the same goal by a different route. PCI DSS v4.0.1 offers both, and an entity does not have to pick just one.\n\nThe rule:\n\n- Under the **defined approach**, the traditional one, the entity puts in place the controls the requirement states, and the assessor follows the testing procedures the standard gives. A **compensating control** is part of this approach, for an entity that cannot meet a requirement as stated because of a legitimate, documented constraint.\n- Under the **customized approach**, the entity meets the requirement's stated customized approach objective with controls it designs itself. It is meant for entities with mature, robust risk management. For each requirement met this way, the entity documents its controls and performs a targeted risk analysis, and the assessor develops testing procedures to fit.\n- An entity may use the defined approach for some requirements and the customized approach for others.\n\nApplied to Panda: it has a mature risk management program, uses a QSA for a Report on Compliance, and has documented its own control and performed a targeted risk analysis for one requirement. That requirement is met under the customized approach, and the rest stay under the defined approach. No compensating controls worksheet is involved, and the assessor writes tests for Panda's own control.\n\nSee [Defined and Customized Approaches](/isc/regulations-standards-and-frameworks#defined-and-customized-approaches) in the chapter.",
+      "followups": [
+        "What are the four criteria for a compensating control?",
+        "Can a compensating control be used under the customized approach?",
+        "What is a targeted risk analysis for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01004.mcq-explain-choices": 1,
+    "MCQ-ISC-01004.mcq-concept": 1
+  }
+}

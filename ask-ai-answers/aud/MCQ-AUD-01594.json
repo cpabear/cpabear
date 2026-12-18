@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01594",
+  "hash": "b24ec9d0ee2d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01594.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Bear sold held-to-maturity bonds last year to meet cash needs. Held-to-maturity classification requires the positive intent and ability to hold a debt security to maturity, and selling such bonds to raise cash is evidence against both.\n\n**Fair value $80,000 below amortized cost.** A decline in fair value raises a different question: whether there is a credit loss to recognize. Held-to-maturity bonds are carried at amortized cost whatever their fair value, and a decline does not show that Bear lacks the intent or ability to hold them.\n\n**Broker holds the bonds in its own name.** This is ordinary custody: a broker often holds securities in its own name for a customer's account. The broker's confirmation already supports existence and rights, and who holds the bonds says nothing about Bear's plans for them.\n\n**Bonds bought at a premium.** A premium is amortized over the bonds' remaining life as part of amortized cost. What Bear paid has no bearing on whether it will hold the bonds to maturity.\n\n**Bear sold held-to-maturity bonds to meet cash needs.** The auditor looks for support for intent in investment committee minutes, the entity's history of holding or selling such securities, and management's written representation. A recent sale before maturity to raise cash shows that Bear did not hold such bonds when it needed money, so the auditor would question whether the classification still fits and look closely at Bear's cash needs.",
+      "followups": [
+        "What evidence supports management's intent to hold to maturity?",
+        "Why inspect client-held securities while counting cash?",
+        "How are pledged securities confirmed and reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01594.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the evidence the auditor gathers for the classification of investments in debt securities.\n\nThe idea: how a debt security is classified decides how it is measured. Held-to-maturity bonds are carried at amortized cost, so changes in their fair value do not reach the balance sheet. That treatment rests on what management intends and is able to do, which the auditor cannot observe directly, so it looks for evidence of both.\n\nThe rule: a debt security can be carried at amortized cost as held-to-maturity only if the entity has the positive intent and ability to hold it to maturity. The auditor looks for support in investment committee minutes and the entity's history of holding, or selling, such securities, and obtains a written representation about intent. Separately, it confirms holdings with the custodian, including whether any are pledged or restricted, to address existence and rights.\n\nApplied to Bear: the broker's confirmation settles existence and rights, and neither the fair value decline nor the premium bears on intent. Last year's sale of held-to-maturity bonds to meet cash needs is history that contradicts both intent and ability, so it would lead the auditor to question the classification.\n\nSee [Existence, Rights, and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#existence-rights-and-classification).",
+      "followups": [
+        "What does the custodian's confirmation ask about the securities?",
+        "What written representation about intent should management give?",
+        "How does the auditor evaluate credit losses on these bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01594.mcq-explain-choices": 1,
+    "MCQ-AUD-01594.mcq-concept": 1
+  }
+}

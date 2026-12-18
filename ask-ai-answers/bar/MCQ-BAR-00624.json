@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00624",
+  "hash": "59f0f6459539",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00624.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $765,000. The set is not a business, so Polar accounts for an asset acquisition: its cost of $1,000,000 + $20,000 = $1,020,000 is allocated by relative fair value. The project is $900,000 of the $1,200,000 combined fair value, or 75%, so it gets 75% × $1,020,000 = $765,000. In-process research and development acquired in an asset acquisition is expensed unless it has an alternative future use, and this project has none.\n\n**$0.** This capitalizes the project, as a business combination would. In an asset acquisition, in-process research and development with no alternative future use is expensed.\n\n**$20,000.** This expenses the legal costs and capitalizes the project, both business combination rules. In an asset acquisition, the legal costs are part of the cost of the assets, and the project's share of that cost is expensed.\n\n**$765,000.** This is the answer. The equipment is capitalized at the other 25%: 25% × $1,020,000 = $255,000.\n\n**$900,000.** This expenses the project at its fair value. An asset acquisition allocates cost, not fair value, so the amount expensed is the project's share of the $1,020,000 cost.",
+      "followups": [
+        "What if the project had an alternative future use?",
+        "Why is there no gain when the price is below fair value?",
+        "What if Polar paid $1,300,000 for the set?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00624.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two asset acquisition rules: cost allocated by relative fair value, and in-process research and development expensed.\n\n**The allocation.** An asset acquisition records assets at cost, not fair value. The cost, the price plus the transaction costs, is spread over the assets in proportion to their fair values. Here the cost is below fair value ($1,020,000 against $1,200,000), but no gain arises: the allocation simply uses up the cost.\n\n**IPR&D.** In a business combination, acquired in-process research and development is recognized at fair value as an indefinite-lived intangible until the project is completed or abandoned. In an asset acquisition, it is expensed unless it has an alternative future use.\n\n| | Business combination | Asset acquisition |\n|---|---|---|\n| Legal costs | Expensed | Part of the cost |\n| IPR&D with no alternative future use | Capitalized at fair value | Expensed at its share of cost |\n| Price below fair value | Bargain purchase gain | No gain; cost is allocated |\n\n| Asset | Fair value | Share | Allocated cost | Treatment |\n|---|---:|---:|---:|---|\n| Equipment | $300,000 | 25% | $255,000 | Capitalized |\n| IPR&D project | 900,000 | 75% | 765,000 | Expensed |\n| Total | $1,200,000 | 100% | $1,020,000 | |\n\nSo Polar expenses $765,000 on April 1, Year 1. See [Business or Asset Acquisition?](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-or-asset-acquisition).",
+      "followups": [
+        "What happens to IPR&D after a business combination?",
+        "How would a business combination record this purchase?",
+        "Why is the equipment recorded below its fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00624.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the accounting.** The set is not a business, so this is an asset acquisition.\n2. **Compute the total cost.** $1,000,000 + $20,000 = $1,020,000.\n3. **Add the fair values.** $300,000 + $900,000 = $1,200,000.\n4. **Find the project's share.** $900,000 / $1,200,000 = 75%.\n5. **Allocate cost to the project.** 75% × $1,020,000 = $765,000.\n6. **Apply the IPR&D rule.** No alternative future use, so the $765,000 is expensed. The equipment's $255,000 is capitalized.\n\nThe answer is $765,000.\n\nOn the exam, in an asset acquisition allocate first, then decide what to expense. The expense is the project's share of cost, never its fair value.",
+      "followups": [
+        "What journal entry records this purchase?",
+        "What if the legal costs were $80,000?",
+        "Would contingent consideration change the cost here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00624.mcq-explain-choices": 1,
+    "MCQ-BAR-00624.mcq-concept": 1,
+    "MCQ-BAR-00624.mcq-steps": 1
+  }
+}

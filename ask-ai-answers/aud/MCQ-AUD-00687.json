@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00687",
+  "hash": "0bacf0b1d60e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00687.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. Shipment 1 is an outright sale under FOB shipping point, so it is Year 1 revenue. Shipments 2 and 3 are consignments, so Polar recognizes revenue only as the dealers sell the goods to their customers. Of Shipment 2, $50,000 - $20,000 = $30,000 was unsold at year-end, and none of Shipment 3 was sold: $30,000 + $40,000 = $70,000 is overstated.\n\n**$0.** This treats a consignment shipment as a sale once the goods leave Polar. Under consignment, Polar keeps control until the dealer sells the goods to an end customer, so shipping is not the trigger.\n\n**$40,000.** This removes only Shipment 3, as if all of Shipment 2 became a sale once the dealer began selling it. Only the $20,000 the dealer actually sold is Year 1 revenue, so $30,000 of Shipment 2 is still overstated.\n\n**$70,000.** This is the answer, computed above.\n\n**$90,000.** This removes both consignment shipments in full: $50,000 + $40,000 = $90,000. But the dealer sold $20,000 of Shipment 2 to its customers before year-end, and that part is Year 1 revenue.\n\nReceivables are overstated by the same $70,000, and inventory is understated by the cost of the unsold goods, which the stem does not give.",
+      "followups": [
+        "What happens to inventory for the unsold consigned goods?",
+        "How does the auditor find consignment terms?",
+        "Why can a cutoff test miss a consignment shipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00687.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Not every shipment is a sale. When goods are shipped on consignment, the consignee, such as a dealer, holds them and sells them for the consignor, but the consignor keeps control: the dealer can usually return unsold goods and does not pay for them until it sells them. Under ASC 606, the consignor recognizes no revenue when it ships. It recognizes revenue when the dealer sells to an end customer, and until then the goods stay in the consignor's inventory.\n\nConsignment shipments look like sales in the shipping records, so a cutoff test that compares only shipping dates and terms can pass one recorded as a sale. The auditor reads distribution agreements for consignment terms, confirms with major dealers both the goods they hold and the terms they hold them on, and watches for large year-end shipments to dealers followed by January returns.\n\nFor Polar:\n\n| Shipment | Recorded | Year 1 revenue | Overstated |\n|---|---:|---:|---:|\n| 1, sale, FOB shipping point | $80,000 | $80,000 | $0 |\n| 2, consignment, $20,000 sold | 50,000 | 20,000 | 30,000 |\n| 3, consignment, none sold | 40,000 | 0 | 40,000 |\n| Total | $170,000 | $100,000 | $70,000 |\n\nRevenue and receivables are overstated by $70,000, and the cost of the unsold goods belongs back in inventory. See [Consignment Shipments](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#consignment-shipments).",
+      "followups": [
+        "What does the auditor confirm with major dealers?",
+        "Who holds title to goods on consignment?",
+        "How did the Bear Co. consignment example work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00687.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the shipments by type.** Shipment 1 is a sale; Shipments 2 and 3 are consignments.\n2. **Shipment 1.** FOB shipping point, shipped December 22, so control passed in Year 1. The $80,000 is properly recorded.\n3. **Shipment 2.** On consignment, revenue is what the dealer sold by year-end: $20,000. Recorded $50,000, so overstated by $50,000 - $20,000 = $30,000.\n4. **Shipment 3.** On consignment with nothing sold, so no revenue. Overstated by the full $40,000.\n5. **Add the overstatements.** $30,000 + $40,000 = $70,000.\n\nPolar's Year 1 revenue is overstated by $70,000.\n\nOn the exam, a consignment is revenue only to the extent the consignee has sold the goods to its own customers. Read the dealer's sales, not the ship date.",
+      "followups": [
+        "What if the dealer had sold all of Shipment 2?",
+        "How would Polar correct cost of goods sold?",
+        "Would a January return of Shipment 3 change anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00687.mcq-explain-choices": 1,
+    "MCQ-AUD-00687.mcq-concept": 1,
+    "MCQ-AUD-00687.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01111",
+  "hash": "865bf2292370",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01111.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to send no notices and keep the risk assessment on file. An impermissible disclosure of unsecured information is presumed to be a breach, but a documented risk assessment showing a low probability of compromise overcomes the presumption.\n\n**Notify the 40 patients within 60 days, since the file was unencrypted.** The first half of the reasoning is right: the file was unencrypted, so the information was unsecured, and the disclosure is presumed to be a breach. But the presumption can be overcome, and Polar's documented assessment overcomes it.\n\n**Notify the 40 patients and HHS at the same time.** Even for a real breach, HHS is told at the same time as individuals only when 500 or more people are affected. Here there is no breach at all.\n\n**Log the disclosure and report it to HHS after the year ends.** The year-end log is for breaches affecting fewer than 500 people. Once the risk assessment shows a low probability of compromise, the disclosure is not a breach, so it does not go in that log.\n\n**Send no notices, and keep the risk assessment on file.** This is the answer. No notices are due to the patients, HHS, or the media. The documented assessment, supported by Kodiak's written confirmation that the file was deleted unopened, is what supports that conclusion, so Polar keeps it.\n\n| Question | Polar's file |\n|---|---|\n| Secured by encryption? | No, so the information is unsecured |\n| Presumed a breach? | Yes |\n| Presumption overcome? | Yes, by the documented risk assessment |\n| Notices due? | None |",
+      "followups": [
+        "What if the file had been encrypted as HHS specifies?",
+        "Does a compromised encryption key change the answer?",
+        "What are HIPAA's three exceptions to the definition of breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01111.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how HIPAA decides whether an improper disclosure requires notice: whether the information was secured, and if not, whether the presumption of a breach is overcome.\n\nThe idea: notification duties attach to data an outsider could read and misuse. HIPAA builds that idea into two steps.\n\n1. **Secured or unsecured?** HIPAA requires notice only for a breach of unsecured protected health information. Information encrypted as HHS guidance specifies is secured, as long as the key was not compromised too.\n2. **Presumed a breach, unless shown otherwise.** An impermissible use or disclosure of unsecured information is presumed to be a breach unless a documented risk assessment shows a low probability that the information was compromised.\n\nApplied to Polar: the file was not encrypted, so the information was unsecured, and sending it to the wrong address is an impermissible disclosure. The presumption therefore applies. But Polar's documented risk assessment, supported by Kodiak's written confirmation that the file was deleted without being opened, shows a low probability of compromise. The disclosure is not a breach, and no notices are due. Had the file been encrypted as HHS specifies, with the key kept apart, the information would have been secured and outside the notice rule from the first step.\n\nThe plan should have the team settle these questions early, because the answer can start, or stop, every notice clock. See [Encrypted Data and the Duty to Notify](/isc/confidentiality-privacy-and-incident-response/incident-response#encrypted-data-and-the-duty-to-notify).",
+      "followups": [
+        "How does the GDPR treat a breach of encrypted data?",
+        "Why should encryption keys be kept apart from the data?",
+        "What if Polar could not show a low probability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01111.mcq-explain-choices": 1,
+    "MCQ-ISC-01111.mcq-concept": 1
+  }
+}

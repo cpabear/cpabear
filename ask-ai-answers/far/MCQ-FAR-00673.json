@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00673",
+  "hash": "aa9c7b987aa1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00673.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $40,000 gain. The gain on the pound receivable is a foreign currency transaction gain, reported in net income. The $25,000 translation adjustment goes to other comprehensive income, so it stays out of net income.\n\n**$0.** This reports both items in other comprehensive income. Only the translation adjustment goes there; a transaction gain on a receivable is reported in net income.\n\n**$15,000 gain.** This nets the translation adjustment against the transaction gain in net income: $40,000 - $25,000. The translation adjustment goes to other comprehensive income, as part of the cumulative translation adjustment.\n\n**$25,000 loss.** This swaps the two items, reporting the translation adjustment in net income and the transaction gain in other comprehensive income.\n\n**$40,000 gain.** This is the answer: only the transaction gain reaches consolidated net income.\n\nThe two items come from different places. The gain arises on Bear's own receivable, fixed in pounds. The adjustment arises from restating a whole set of financial statements, those of a subsidiary whose functional currency is the Canadian dollar, into U.S. dollars for consolidation.",
+      "followups": [
+        "What is the cumulative translation adjustment?",
+        "How is total comprehensive income affected here?",
+        "What does a subsidiary's functional currency determine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00673.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where two different kinds of foreign currency adjustments are reported.\n\n**Transaction gains and losses** come from the entity's own receivables, payables, and other monetary items denominated in a foreign currency. They are reported in **net income**, typically in other income and expense. The $40,000 increase in Bear's pound receivable is one.\n\n**Translation adjustments** come from restating a foreign subsidiary's whole set of statements in dollars for consolidation. When the subsidiary's functional currency is its local currency, as with this Canadian subsidiary, it is translated with the current rate method, and the adjustment goes to **other comprehensive income** as part of the cumulative translation adjustment (CTA). This is a BAR topic, previewed at the end of the chapter.\n\n| Item | Kind | Where reported | Year 2 amount |\n|---|---|---|---|\n| Gain on the pound receivable | Transaction | Net income | $40,000 gain |\n| Canadian subsidiary's adjustment | Translation | Other comprehensive income | $25,000 negative |\n\nSo consolidated net income includes only the $40,000 gain, and the $25,000 reduces other comprehensive income instead.\n\nOne contrast to keep in mind: if a subsidiary's functional currency were the U.S. dollar, its statements would be remeasured instead, and that adjustment would go to net income. See [Looking Ahead to BAR: Hedging and Translation](/far/special-topics-and-transactions/foreign-currency-issues#looking-ahead-to-bar-hedging-and-translation).",
+      "followups": [
+        "How does a highly inflationary economy change the method?",
+        "Would a hedge of the receivable change net income?",
+        "How does translation differ from remeasurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00673.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the receivable gain.** A $40,000 increase in a pound receivable is a foreign currency transaction gain: net income.\n2. **Classify the subsidiary's adjustment.** The Canadian subsidiary's functional currency is the Canadian dollar, so its statements are translated, and the $25,000 adjustment goes to other comprehensive income.\n3. **Total the net income items.** Only the $40,000 gain qualifies.\n4. **Answer.** A $40,000 gain in consolidated net income; the $25,000 goes to other comprehensive income.\n\nOn the exam, \"translated\" with a local functional currency points to other comprehensive income, while a receivable or payable in a foreign currency points to net income.",
+      "followups": [
+        "What if the subsidiary's functional currency were the dollar?",
+        "What if the pound receivable had lost $40,000?",
+        "How would a payable in euros be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00673.mcq-explain-choices": 1,
+    "MCQ-FAR-00673.mcq-concept": 1,
+    "MCQ-FAR-00673.mcq-steps": 1
+  }
+}

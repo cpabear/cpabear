@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00205",
+  "hash": "8cd8244b4308",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00205.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $160,000. Inventory carries each unit's materials, labor, and variable overhead, plus fixed overhead at the normal-capacity rate. The abnormal waste, the fixed overhead left unallocated, and the selling and administrative costs are expensed.\n\n**$120,000.** This is variable costing: 2,000 units × $60 = $120,000, with no fixed overhead. GAAP requires absorption costing, so fixed production overhead is part of inventory cost, allocated at normal capacity.\n\n**$160,000.** This is the answer. Variable cost per unit is ($240,000 of materials without the waste + $160,000 + $80,000) ÷ 8,000 = $60. Fixed overhead is $200,000 ÷ 10,000 units of normal capacity = $20 a unit. Each unit costs $80, and the 8,000 - 6,000 = 2,000 units on hand cost 2,000 × $80 = $160,000.\n\n**$163,000.** This leaves the $12,000 of wasted materials in the cost of the good units, adding $12,000 ÷ 8,000 = $1.50 a unit: 2,000 × $81.50 = $163,000. Abnormal waste is a loss of the period, not a cost of the units produced.\n\n**$170,000.** This spreads all $200,000 of fixed overhead over the 8,000 units actually produced, $25 a unit: 2,000 × $85 = $170,000. A strike makes production abnormally low, so the rate stays at the normal-capacity $20, and the $40,000 not allocated is expensed in Year 2.\n\nThe $90,000 of selling and administrative expenses is there to distract: those are period costs and never enter inventory.",
+      "followups": [
+        "What if production had been abnormally high instead?",
+        "Where does the $40,000 of unallocated overhead go?",
+        "Is normal spoilage treated differently from abnormal waste?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00205.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into the cost of manufactured inventory. Inventory carries the costs of making the goods and bringing them to a saleable condition, at a normal level of activity. Costs caused by something abnormal, and the costs of selling, are expensed as incurred.\n\nThe rules the chapter gives:\n\n- Direct materials, direct labor, and variable overhead go into each unit produced.\n- Fixed production overhead is allocated on the plant's normal capacity. When production is abnormally low, the rate per unit is not raised; the overhead left unallocated is expensed in the period.\n- Abnormal waste, such as materials ruined in a machine malfunction, is expensed.\n- Selling and administrative costs are period costs.\n\nSorting Panda's Year 2 costs:\n\n| Cost | Product cost | Expensed as incurred |\n|---|---:|---:|\n| Direct materials | $240,000 | $12,000 |\n| Direct labor | 160,000 | |\n| Variable overhead | 80,000 | |\n| Fixed overhead | 160,000 | 40,000 |\n| Selling and administrative | | 90,000 |\n| Total | $640,000 | $142,000 |\n\nProduct cost of $640,000 ÷ 8,000 units = $80 a unit. The 6,000 units sold go to cost of goods sold at $480,000, and the 2,000 on hand stay in inventory at $160,000.\n\nThe normal capacity rule keeps the cost of the strike out of inventory. Dividing fixed overhead by the 8,000 units actually made would raise each unit to $85 and carry part of the idle time forward as an asset. See [What Counts as Inventory](/far/assets/inventory#what-counts-as-inventory).",
+      "followups": [
+        "Why does GAAP require absorption costing for inventory?",
+        "How is fixed overhead allocated when production is unusually high?",
+        "Does freight-in belong in inventory cost too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00205.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the units on hand.** There was no beginning inventory: 8,000 produced - 6,000 sold = 2,000 units.\n2. **Take out the abnormal waste.** Materials in product cost are $252,000 - $12,000 = $240,000. The $12,000 is a Year 2 loss.\n3. **Compute variable cost per unit.** ($240,000 + $160,000 + $80,000) ÷ 8,000 = $480,000 ÷ 8,000 = $60.\n4. **Compute the fixed overhead rate at normal capacity.** $200,000 ÷ 10,000 = $20 a unit. The 8,000 units produced absorb 8,000 × $20 = $160,000, and the other $40,000 is expensed because the strike made production abnormally low.\n5. **Add the pieces.** $60 + $20 = $80 a unit.\n6. **Price the ending inventory.** 2,000 × $80 = $160,000.\n\nThe $90,000 of selling and administrative expenses never enters the computation.\n\nOn the exam, when actual production falls below normal capacity, divide fixed overhead by normal capacity, not by the units actually produced.",
+      "followups": [
+        "What is Panda's Year 2 cost of goods sold?",
+        "How much total expense hits Year 2 from these costs?",
+        "What would variable costing report as inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00205.mcq-explain-choices": 1,
+    "MCQ-FAR-00205.mcq-concept": 1,
+    "MCQ-FAR-00205.mcq-steps": 1
+  }
+}

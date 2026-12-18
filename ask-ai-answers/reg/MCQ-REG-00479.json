@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00479",
+  "hash": "b26fe92007fa",
+  "answers": [
+    {
+      "id": "MCQ-REG-00479.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,900. Only the hurricane loss is deductible, because it occurred in a federally declared disaster area. The car's $15,000 decline in value, less $4,000 of insurance and the $100 floor, is $10,900, and subtracting 10% of AGI, $6,000, leaves $4,900. The burglary produces no deduction.\n\n**$4,900.** This is the answer. The loss is the lesser of the $15,000 decline ($25,000 - $10,000) or the $30,000 basis, so $15,000. Then $15,000 - $4,000 - $100 = $10,900, and $10,900 - $6,000 = $4,900.\n\n**$9,800.** This includes the jewelry: $10,900 + ($5,000 - $100) - $6,000 = $9,800. A personal theft loss is deductible only if it results from a federally declared disaster, except to the extent of personal casualty gains. The burglary was unrelated to any disaster, and Victor has no gains, so it gives him nothing.\n\n**$10,900.** This stops one step short. After the $100 floor for each event, the year's total personal casualty losses are deductible only above 10% of AGI, here $60,000 × 10% = $6,000.\n\n**$19,900.** This measures the loss by the car's $30,000 basis: $30,000 - $4,000 - $100 - $6,000 = $19,900. The loss is the lesser of the decline in value or the adjusted basis, and the $15,000 decline is lower.",
+      "followups": [
+        "What if Victor had a $3,000 personal casualty gain?",
+        "Would a state-declared disaster qualify too?",
+        "What if the car were used in Victor's business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00479.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Personal casualty and theft losses are deductible only in narrow cases. The loss must result from a federally declared disaster (and, starting in 2026, certain state-declared disasters), except to the extent of personal casualty gains. A personal loss outside a disaster can only offset such gains.\n\nA qualifying loss goes through four steps:\n\n1. The loss is the lesser of the decline in the property's FMV or its adjusted basis.\n2. Subtract insurance and other reimbursements.\n3. Subtract $100 for each casualty event.\n4. Subtract 10% of AGI from the total of the year's personal casualty losses.\n\n| Step | Car (hurricane) |\n|---|---:|\n| Lesser of $15,000 decline or $30,000 basis | $15,000 |\n| Less: insurance | (4,000) |\n| Less: $100 floor | (100) |\n| Less: 10% × $60,000 AGI | (6,000) |\n| Deductible loss | $4,900 |\n\nThe jewelry theft never enters the table. It was not part of a disaster, and Victor has no personal casualty gains for it to offset. So the deduction is $4,900. Because the hurricane struck in 2027, the more generous rules for a qualified disaster loss, which cover only disasters whose incident period began by December 31, 2026, do not apply. See [Casualty and Theft Losses](/reg/taxation-of-individuals/adjustments-and-deductions#casualty-and-theft-losses).",
+      "followups": [
+        "Can Victor deduct the loss on his 2026 return instead?",
+        "What if the hurricane had struck in 2026?",
+        "Why does the $100 floor apply per event?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00479.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Screen each loss.** The car was damaged by a hurricane in a federally declared disaster area, so it qualifies. The jewelry was stolen in an ordinary burglary, and Victor has no personal casualty gains, so it does not.\n2. **Measure the car's loss.** Decline in value: $25,000 - $10,000 = $15,000. Basis: $30,000. Take the lesser, $15,000.\n3. **Subtract the insurance.** $15,000 - $4,000 = $11,000.\n4. **Subtract the $100 floor for the event.** $11,000 - $100 = $10,900.\n5. **Subtract 10% of AGI.** $60,000 × 10% = $6,000, and $10,900 - $6,000 = $4,900.\n\nThe answer is $4,900. On the exam, sort the events before doing any arithmetic: only disaster losses, or losses up to personal casualty gains, enter the computation, and the 10% floor comes off the total once.",
+      "followups": [
+        "What if the insurance had paid $12,000?",
+        "What if Victor's AGI were $120,000?",
+        "What if the car's basis were only $12,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00479.mcq-explain-choices": 1,
+    "MCQ-REG-00479.mcq-concept": 1,
+    "MCQ-REG-00479.mcq-steps": 1
+  }
+}

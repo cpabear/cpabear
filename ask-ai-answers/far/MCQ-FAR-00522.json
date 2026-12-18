@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00522",
+  "hash": "d69908745afe",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00522.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $82,125. The $90,000 price is 90% of the $100,000 total of standalone selling prices, so each obligation is allocated 90% of its price. The machine and the installation are satisfied on October 1, and the maintenance is earned evenly over 24 months.\n\n**$81,000.** This recognizes the machine ($72,000) and the installation ($9,000) but none of the maintenance. Maintenance is satisfied over time, and Panda provided 3 of the 24 months by December 31: $9,000 × 3/24 = $1,125.\n\n**$81,250.** This gives the whole $10,000 discount to the machine: $70,000 for the machine, $10,000 for the installation, and $10,000 × 3/24 = $1,250 of maintenance. Without evidence that the discount relates to one obligation, it is spread over all three in proportion to standalone selling prices.\n\n**$82,125.** This is the answer. Machine: $80,000 × 90% = $72,000. Installation: $10,000 × 90% = $9,000. Maintenance: $10,000 × 90% = $9,000, earned at $9,000 ÷ 24 = $375 a month, so $1,125 for October through December. $72,000 + $9,000 + $1,125 = $82,125.\n\n**$91,250.** This uses the standalone selling prices without allocating the discount: $80,000 + $10,000 + $1,250. Total revenue from the contract can never exceed its $90,000 transaction price, and this would pass it with 21 months of maintenance still to go.\n\nThe customer paid in full on October 1, so the $9,000 - $1,125 = $7,875 of maintenance not yet provided is a contract liability at December 31, Year 1.",
+      "followups": [
+        "How much maintenance revenue falls in Year 2?",
+        "What if the discount related only to the machine?",
+        "Why is the installation recognized on October 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00522.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines Step 4 and Step 5: allocate the price, then recognize each part when its obligation is satisfied.\n\n**Allocate.** The transaction price is allocated in proportion to standalone selling prices. When the total of the standalone prices exceeds the price, the discount is spread over all obligations unless observable evidence ties it to some of them. Panda has no such evidence, so each obligation gets $90,000 ÷ $100,000 = 90% of its standalone selling price.\n\n**Recognize.** Each obligation follows its own pattern:\n\n| Obligation | Allocated | Satisfied | Year 1 revenue |\n|---|---:|---|---:|\n| Machine | $72,000 | Point in time, October 1 | $72,000 |\n| Installation | $9,000 | Point in time, October 1 | $9,000 |\n| Maintenance | $9,000 | Over time, 24 months | $1,125 |\n| Total | $90,000 | | $82,125 |\n\nMaintenance is earned at $9,000 ÷ 24 = $375 a month, and October through December is 3 months. The customer paid all $90,000 on October 1, so the $7,875 of maintenance not yet provided is a contract liability at December 31. See [Satisfaction at a Point in Time](/far/special-topics-and-transactions/revenue-recognition#satisfaction-at-a-point-in-time).",
+      "followups": [
+        "What journal entry records the October 1 sale?",
+        "What indicators show control of the machine transferred?",
+        "Would a service-type warranty be allocated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00522.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the standalone selling prices.** $80,000 + $10,000 + $10,000 = $100,000.\n2. **Find the allocation ratio.** $90,000 ÷ $100,000 = 90%. No evidence ties the discount to one obligation, so all three share it.\n3. **Allocate.** Machine $72,000, installation $9,000, maintenance $9,000.\n4. **Recognize the point-in-time obligations.** The machine and the installation were delivered on October 1, Year 1: $72,000 + $9,000 = $81,000.\n5. **Recognize the maintenance earned.** $9,000 ÷ 24 months = $375 a month. October through December is 3 months: 3 × $375 = $1,125.\n6. **Add.** $81,000 + $1,125 = $82,125.\n\nThe other $7,875 of maintenance is a contract liability at December 31, Year 1.\n\nOn the exam, allocate first and only then apply timing. Prorating a standalone selling price before allocating the discount is a quick way to land on a wrong choice.",
+      "followups": [
+        "How much revenue does Panda recognize in Year 2?",
+        "What if maintenance began January 1, Year 2?",
+        "What entry records the maintenance earned each month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00522.mcq-explain-choices": 1,
+    "MCQ-FAR-00522.mcq-concept": 1,
+    "MCQ-FAR-00522.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00336",
+  "hash": "edcb54446220",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00336.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is which option removes the root cause, the keying. With the numbers tied, the chapter's test decides: the best change removes the root cause and keeps the control in the system of record.\n\n**Which option recovers its one-time cost sooner.** Both options pay back within six months, so a difference of a few weeks says little. Payback also ignores everything that happens after the cost is recovered, which is most of the three years.\n\n**Which option requires the smaller one-time outlay.** The one-time cost is already in the 3-year net benefit, which is three years of savings less the one-time cost. With that figure equal for both, a lower outlay has already been traded off against the savings.\n\n**Which option charges the lower fee each year.** Annual fees are in the 3-year net benefit too, as part of each option's annual cost. Counting them again would weigh the same money twice.\n\n**Which option removes the root cause, the keying.** This is the answer. The invoices already exist electronically, so keying them is the root cause of the cost and of keying errors. The invoice-capture module captures each invoice's data once and keeps the match, with its evidence, in the ERP system of record. The bot leaves the keying in place, merely done by software reading screens, which breaks when the screens change, and it adds a bot account and rules that need their own controls.\n\nThe chapter makes the same point with its own options: exam questions rarely turn on arithmetic alone, and the best answer usually removes the root cause and keeps the control in the system of record, with the new controls the change requires.",
+      "followups": [
+        "What controls would the invoice-capture module need?",
+        "Why does a bot break when screens change?",
+        "When would RPA be the better choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00336.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to choose between improvements once the numbers stop deciding.\n\nThe idea in plain English: cost comparisons are necessary but rarely the whole story. Payback, one-time cost, and annual fees are all summarized in the multi-year net benefit, and when two options tie on that and both pay back quickly, the remaining differences are qualitative. The chapter names the qualitative test: prefer the change that removes the root cause and keeps the control in the system of record.\n\nThe measures work like this: annual cost is clerk hours plus fees, the 3-year net benefit is three years of savings less the one-time cost, and payback is the one-time cost over the annual saving. Bear's options have equal net benefits and both pay back within six months, so those measures are exhausted. What is left is the design:\n\n| Question | RPA bot | ERP invoice-capture module |\n|---|---|---|\n| Removes the keying? | No, software does the keying | Yes, data is captured once |\n| Where is the match? | Run through the ERP's screens by a bot | Inside the ERP, with its evidence |\n| New things to control | A bot account, its rules, its output; breaks when screens change | Change management over the configuration, tests of the automated match |\n\nIn the chapter's own comparison, the ERP configuration option is preferred partly because it alone captures each invoice once and keeps the match, the approval, and their evidence in the ERP, while the RPA option leaves the keying and adds a bot that does what the ERP can do itself. Bear's choice turns on the same point. See [Comparing Costs and Benefits](/isc/data-management/reconciling-and-improving-processes#comparing-costs-and-benefits).",
+      "followups": [
+        "Why does keeping the control in the system of record matter?",
+        "What does RPA do well that the ERP can't?",
+        "How did the chapter's three options compare on payback?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00336.mcq-explain-choices": 1,
+    "MCQ-ISC-00336.mcq-concept": 1,
+    "MCQ-ISC-00336.mcq-remember": 1
+  }
+}

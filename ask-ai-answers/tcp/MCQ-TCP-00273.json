@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00273",
+  "hash": "a71cc8d446e0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00273.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $318,000. The ordinary income is spread at $1,000 a day, and the group gets the 245 days from May 1 through December 31, or $245,000. The capital gain is an extraordinary item, so it is not spread; it falls on November 15, after Salmon Logistics joined, so all $73,000 goes on the group's return: $245,000 + $73,000 = $318,000.\n\n**$120,000.** This gives the group the 120 days from January 1 through April 30, at $1,000 a day, and leaves out the November gain. That is the part of the year before Salmon Logistics joined, which goes on its own separate return. The group's part starts May 1.\n\n**$245,000.** This spreads the ordinary income correctly but leaves out the capital gain. An extraordinary item is not spread, but it still goes on the return that covers the day it occurs, and November 15 is in the group's period.\n\n**$294,000.** This spreads the capital gain over the year with the ordinary income: ($365,000 + $73,000) / 365 = $1,200 a day, and 245 × $1,200 = $294,000. A gain from selling a capital asset is an extraordinary item, assigned to the day it occurs.\n\n**$318,000.** This is the answer: 245 × $1,000 = $245,000, plus the $73,000 gain.\n\nSalmon Logistics' separate return for January through April includes the other $120,000 of ordinary income and none of the gain.",
+      "followups": [
+        "What if the stock had been sold on March 15?",
+        "Would a §1231 gain also be an extraordinary item?",
+        "What does the group include without the ratable election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00273.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the ratable election together with its exception for extraordinary items.\n\nThe idea: the ratable election spreads a member's items evenly over the year, so neither return depends on when during the year the income was earned. A one-time event like a sale of investment stock is different. It happens on a particular day, so it goes on whichever return covers that day.\n\nThe rules:\n\n- With the election, the member's items for its whole tax year are spread evenly by day, and each return gets its days.\n- Extraordinary items are never spread. They include gains and losses from selling capital assets and §1231 property, income from the discharge of debt, items from settling a tort claim, and compensation deductions connected with the change in membership.\n- Each extraordinary item goes to the day it occurs.\n\n| Item | Treatment | Group's return | Salmon Logistics' return |\n|---|---|---:|---:|\n| Ordinary income, $365,000 | Spread at $1,000 a day | $245,000 (245 days) | $120,000 (120 days) |\n| Capital gain, November 15 | Day it occurs | 73,000 | 0 |\n| Total | | $318,000 | $120,000 |\n\nSalmon Logistics joins at the end of the day on April 30, so the group's period runs May 1 through December 31, 245 days, and the November 15 sale falls inside it. See [Allocating the Year Ratably](/tcp/entity-tax-compliance/consolidated-returns#allocating-the-year-ratably).",
+      "followups": [
+        "Why are extraordinary items kept out of the daily spread?",
+        "Is the ratable election available to a member leaving the group?",
+        "Who decides whether to make the ratable election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00273.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the day Salmon Logistics joins.** At the end of the day on April 30, 2026, so the group's period runs May 1 through December 31.\n2. **Count the group's days.** January through April has 31 + 28 + 31 + 30 = 120 days, so the group has 365 - 120 = 245 days.\n3. **Pull out the extraordinary item.** The $73,000 gain on investment stock is a capital gain, so it is not spread.\n4. **Spread the ordinary income.** $365,000 / 365 = $1,000 a day, and 245 × $1,000 = $245,000.\n5. **Place the gain by date.** The sale was on November 15, inside the group's period, so all $73,000 goes on the group's return.\n6. **Add.** $245,000 + $73,000 = $318,000.\n\nThe answer is $318,000.\n\nOn the exam, pull out capital and §1231 gains and losses before you divide by 365, then place each one by its date.",
+      "followups": [
+        "How much goes on Salmon Logistics' separate return?",
+        "What if the gain had been a capital loss instead?",
+        "Does discharge of debt income get spread by day?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00273.mcq-explain-choices": 1,
+    "MCQ-TCP-00273.mcq-concept": 1,
+    "MCQ-TCP-00273.mcq-steps": 1
+  }
+}

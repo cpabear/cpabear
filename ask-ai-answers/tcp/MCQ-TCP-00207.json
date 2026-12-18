@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00207",
+  "hash": "93e0c4fb55ac",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00207.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000; $0. Once a surviving spouse rolls an inherited IRA into her own IRA, it is hers, and withdrawals before 59½ bear the additional tax. Kept as an inherited IRA, its distributions are made after the owner's death and are exempt.\n\n**$0; $0.** This lets the rollover keep the exception for distributions after the owner's death. After the rollover, the money is in Jamie's own IRA, and a withdrawal at 45 bears the 10% additional tax.\n\n**$0; $3,000.** This reverses the two results. Distributions from an inherited IRA are exempt from the additional tax whatever the beneficiary's age; withdrawals from Jamie's own IRA before 59½ are not.\n\n**$3,000; $0.** This is the answer. From her own IRA, $30,000 × 10% = $3,000 of additional tax, since Jamie is 45. From the inherited IRA, $0, because the distribution is made after Taylor's death.\n\n**$3,000; $3,000.** This charges the additional tax on the inherited IRA because Jamie is under 59½. Distributions made after the owner's death are exempt whatever the beneficiary's age.\n\nEither way, the $30,000 is ordinary income, since the IRA holds no basis. Because Jamie needs money before 59½, keeping the inherited IRA is the better choice for now.",
+      "followups": [
+        "What does a spouse gain by rolling the IRA over?",
+        "When would Jamie's RMDs start after a rollover?",
+        "What if Jamie were 62 instead of 45?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00207.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a surviving spouse's choice between rolling an inherited IRA into her own IRA and keeping it as an inherited IRA, and how the 10% additional tax differs between the two.\n\nIn plain English, a surviving spouse has an option no other beneficiary has: she can make the IRA her own. That postpones RMDs until she reaches her own applicable age, which helps later in life. But it also makes the money hers in every respect, including the rule that withdrawals before 59½ bear the additional tax. An inherited IRA, by contrast, pays out because the owner died, and distributions after the owner's death are exempt from the additional tax at any age.\n\nThe rules from the chapter, for a $30,000 withdrawal at 45:\n\n| | Roll into her own IRA | Keep as an inherited IRA |\n|---|---|---|\n| RMDs | Postponed to Jamie's own applicable age | Under the inherited IRA rules |\n| Ordinary income | $30,000 | $30,000 |\n| 10% additional tax | $3,000 | $0 |\n\nThe income tax is the same either way, since the IRA holds no basis. Only the additional tax differs, so the answer is $3,000; $0. A younger spouse who will need the money soon often keeps the inherited IRA. See [Inherited IRAs](/tcp/personal-financial-planning/#inherited-iras).",
+      "followups": [
+        "Is a surviving spouse an eligible designated beneficiary?",
+        "Do other beneficiaries also escape the additional tax?",
+        "Which beneficiaries must empty an inherited IRA in 10 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00207.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the income on the withdrawal.** The IRA holds no basis, so the $30,000 is ordinary income either way.\n2. **Rollover case: whose IRA is it?** After the rollover it is Jamie's own IRA, and she is 45, under 59½.\n3. **Rollover case: compute the additional tax.** Paying off a loan is not an exception: $30,000 × 10% = $3,000.\n4. **Inherited IRA case: check the exception.** Distributions from an inherited IRA are made after the owner's death and never bear the additional tax.\n5. **Inherited IRA case: additional tax.** $0.\n6. **Answer in the order asked.** Rollover first, then inherited: $3,000; $0.\n\nAnswer: $3,000; $0.\n\nExam tip: the death-of-owner exception belongs to the inherited account, not to the beneficiary. Move the money into the beneficiary's own IRA and the exception is gone.",
+      "followups": [
+        "What if Jamie needed the money at age 60?",
+        "How long can Jamie stretch an inherited IRA?",
+        "Is the $30,000 income the same either way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00207.mcq-explain-choices": 1,
+    "MCQ-TCP-00207.mcq-concept": 1,
+    "MCQ-TCP-00207.mcq-steps": 1
+  }
+}

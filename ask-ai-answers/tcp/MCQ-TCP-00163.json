@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00163",
+  "hash": "c5f352d250be",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00163.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. For figuring a loss, Kim's basis is the lower $50,000 FMV at the date of the gift.\n\n**$0.** This assumes a donee can never deduct a loss on gifted loss property. Only the decline that occurred before the gift is lost. Kim can deduct the drop from $50,000 to $40,000, which happened while she owned the stock.\n\n**$10,000.** This is the answer. The stock was worth $50,000 at the gift date, less than her father's $80,000 basis, so Kim's basis for loss is $50,000. Selling for $40,000 gives $50,000 - $40,000 = $10,000 of loss.\n\n**$30,000.** This is the decline before the gift: $80,000 - $50,000. That loss belonged to Kim's father, and neither he nor Kim can deduct it, because he gave the stock away instead of selling it.\n\n**$40,000.** This uses the father's $80,000 basis to figure a loss: $80,000 - $40,000. The donor's basis applies only for figuring a gain. For a loss, the basis is the lower FMV at the date of the gift.\n\nHad her father sold the stock for $50,000 and given Kim the cash, he could have deducted the $30,000 loss himself.",
+      "followups": [
+        "What if Kim had sold the stock for $90,000?",
+        "What if Kim had sold it for $65,000?",
+        "Why can't the father deduct the $30,000 decline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00163.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the donee's basis in property worth less than the donor's basis on the date of the gift.\n\nThe rule keeps a donor from passing a built-in loss to someone else. The donee has two bases:\n\n- **For gain:** the donor's basis.\n- **For loss:** the FMV at the date of the gift, when it is lower.\n\nA sale at a price between the two produces neither gain nor loss.\n\n| Kim's sale price | Basis used | Result |\n|---|---|---|\n| Above $80,000 | $80,000, the donor's basis | Gain |\n| From $50,000 to $80,000 | Neither | No gain or loss |\n| Below $50,000 | $50,000, the FMV at the gift | Loss |\n\nKim sells for $40,000, below both figures, so she uses the $50,000 loss basis and recognizes a $10,000 loss. The other $30,000 of decline, which occurred while her father owned the stock, is never deductible by anyone.\n\nThe planning rule follows: a donor holding loss property should sell it, deduct the loss, and give the cash. See [Giving Property With a Loss](/tcp/gift-taxation/#giving-property-with-a-loss).",
+      "followups": [
+        "Does inherited property also have two bases?",
+        "What if the father had paid gift tax on the stock?",
+        "What if the father had sold the stock first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00163.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare FMV at the gift date with the donor's basis.** The $50,000 FMV is less than the $80,000 basis, so the dual-basis rule applies.\n2. **Set the two bases.** For gain: $80,000. For loss: $50,000.\n3. **Test for gain.** $40,000 is below the $80,000 gain basis, so there is no gain.\n4. **Test for loss.** $40,000 is also below the $50,000 loss basis, so there is a loss.\n5. **Compute the loss.** $50,000 - $40,000 = $10,000.\n\nAnswer: $10,000.\n\nOn the exam, test for gain with the donor's basis first, then for loss with the FMV. If neither test produces a result, the answer is no gain or loss.",
+      "followups": [
+        "What if Kim had sold the stock for $55,000?",
+        "How much loss would her father have deducted by selling?",
+        "What if the stock had been worth $90,000 at the gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00163.mcq-explain-choices": 1,
+    "MCQ-TCP-00163.mcq-concept": 1,
+    "MCQ-TCP-00163.mcq-steps": 1
+  }
+}

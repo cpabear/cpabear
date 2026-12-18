@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00409",
+  "hash": "480c5bf79834",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00409.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that commercial paper is unsecured and usually matures in 270 days or less. It consists of short-term notes sold to investors by large companies with strong credit ratings.\n\n**It is secured by the issuer's receivables and inventory.** Commercial paper is unsecured. Loans that use receivables or inventory as collateral, such as pledging receivables or a warehouse receipt loan, are different sources of funds.\n\n**It is open to any company that has a bank line of credit.** Issuers usually back their paper with a bank line, but the line does not make a company eligible. Only large companies with strong credit ratings can sell commercial paper, and Sun Bear, a mid-size company with no credit rating, does not qualify.\n\n**It normally costs more than bank borrowing of similar term.** It is often cheaper than bank borrowing, which is why large, highly rated companies use it. Sun Bear's observation that paper rates are below its bank line's rate is typical.\n\n**It is unsecured and usually matures in 270 days or less.** This is the answer. Without a credit rating, Sun Bear cannot sell commercial paper and should compare its other sources by their effective annual rates.",
+      "followups": [
+        "Why is commercial paper often cheaper than a bank loan?",
+        "How is the effective cost of commercial paper computed?",
+        "Which sources should Sun Bear compare instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00409.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what commercial paper is and who can use it.\n\nCommercial paper lets a large, well-known company borrow directly from investors instead of from a bank. Investors rely only on the issuer's credit, with no collateral, so the market is open only to companies whose credit is strong and rated. For those companies, borrowing this way is often cheaper than a bank loan.\n\n| Feature | Commercial paper |\n|---|---|\n| Security | Unsecured |\n| Maturity | Usually 270 days or less |\n| Cost | Often below bank borrowing |\n| Who can issue it | Large companies with strong credit ratings |\n| Backing | Usually a bank line |\n\nThe backing line is easy to misread. Issuers usually keep a bank line behind their paper, but having a line does not open the market to a company; the credit rating does. Sun Bear has no credit rating, so the lower paper rates it sees are not available to it. Like Panda in the chapter, it should compare the sources it can use by their effective annual rates. See [Comparing Short-Term Financing Sources](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#comparing-short-term-financing-sources).",
+      "followups": [
+        "How does a backup line fee affect the cost?",
+        "Which short-term source is cheapest for Panda?",
+        "How does pledging receivables work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00409.mcq-explain-choices": 1,
+    "MCQ-BAR-00409.mcq-concept": 1,
+    "MCQ-BAR-00409.mcq-remember": 1
+  }
+}

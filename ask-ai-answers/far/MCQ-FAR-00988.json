@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00988",
+  "hash": "6b8cac49d1fe",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00988.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $900,000. The fees total 20,000 × $60 = $1,200,000, and Polar earns them evenly over the one-year membership. By December 31, Year 2, three of the twelve months have passed.\n\n**$0; $1,200,000.** This waits until the memberships end to recognize any revenue. Polar provides access to its warehouses every day of the year, so it earns the fee as time passes, and three months' worth is earned by December 31.\n\n**$300,000; $900,000.** This is the answer. Revenue is $1,200,000 × 3/12 = $300,000 for October through December. The other $1,200,000 - $300,000 = $900,000 is still owed to members as nine months of access, so it is a liability, deferred membership fees.\n\n**$900,000; $300,000.** This reverses the two amounts, treating the nine months still to come as earned and the three months that have passed as deferred. Only the months already provided are earned.\n\n**$1,200,000; $0.** This recognizes the whole fee when it is collected. Collecting cash in advance does not earn it; the fee pays for a year of access, so it is earned over that year.\n\nThe entries:\n\n```journal\nOct 1, Year 2\nDr. Cash[a] 1,200,000\nCr. Deferred membership fees[l] 1,200,000\n```\n\n```journal\nDec 31, Year 2\nDr. Deferred membership fees[l] 300,000\nCr. Membership fee revenue[r] 300,000\n```",
+      "followups": [
+        "Is the deferred fee a current liability?",
+        "How much membership revenue will Polar earn in Year 3?",
+        "How does Costco present membership fees on its income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00988.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests revenue recognized over time for a fee collected in advance, the way Costco reports its membership fees.\n\nA membership fee buys a year of access to the warehouses. Polar collects the cash on day one, but it has not yet done anything to earn it: it owes members a year of shopping. So the cash comes in with a liability, and the liability turns into revenue as Polar provides the access, month by month. Costco calls the liability **deferred membership fees** and recognizes the fees ratably over the one-year membership period.\n\nThe rule: when a customer pays in advance for a service provided evenly over a period, revenue is recognized ratably over that period, and the unearned part is a liability until it is earned.\n\nFor Polar:\n\n| Item | Amount |\n|---|---:|\n| Fees collected October 1, Year 2: 20,000 × $60 | $1,200,000 |\n| Earned in Year 2: 3/12, October through December | 300,000 |\n| Deferred membership fees at December 31, Year 2: 9/12 | 900,000 |\n\nSo Polar reports $300,000 of membership fee revenue for Year 2 and $900,000 of deferred membership fees. Because the remaining access will all be provided within a year, the $900,000 is a current liability, which is where Costco reports its deferred membership fees. See [Costco](/far/financial-statement-presentation/sample-financial-statements#costco).",
+      "followups": [
+        "Where do the fees appear in the statement of cash flows?",
+        "Why does Costco show membership fees as a separate line?",
+        "What happens to the $900,000 in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00988.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the fees collected.** 20,000 members × $60 = $1,200,000.\n2. **Find the amount earned each month.** The fee covers 12 months: $1,200,000 / 12 = $100,000 a month.\n3. **Count the months provided in Year 2.** October, November, and December: 3 months.\n4. **Compute revenue.** 3 × $100,000 = $300,000.\n5. **Compute the liability.** $1,200,000 - $300,000 = $900,000 of deferred membership fees, for the nine months of Year 3 still owed.\n6. **Answer in the order asked.** Revenue first, then the liability: $300,000; $900,000.\n\nOn a \"respectively\" question, the reversed pair is often among the choices. Write your two amounts in the order the question names them before you look.",
+      "followups": [
+        "What if the members had paid on July 1 instead?",
+        "What entry does Polar make on December 31?",
+        "How much operating cash flow do the fees create in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00988.mcq-explain-choices": 1,
+    "MCQ-FAR-00988.mcq-concept": 1,
+    "MCQ-FAR-00988.mcq-steps": 1
+  }
+}

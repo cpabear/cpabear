@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00466",
+  "hash": "5b8c0f2175ec",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00466.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Dana's required $40,000 is a first-tier distribution, and it is larger than the trust's $36,000 of DNI, so it carries out all of it. No DNI is left for Sam's second-tier distribution.\n\n**$0.** This is the answer. When distributions exceed DNI, DNI goes first to income required to be distributed currently. Dana's $40,000 absorbs the whole $36,000, so Sam's $20,000 is a tax-free distribution of corpus.\n\n**$9,000.** This shares DNI pro rata between the two distributions: $36,000 × $20,000 / $60,000 = $12,000 for Sam, three-quarters of it dividends ($27,000 / $36,000), so $9,000. Pro rata sharing applies only within a tier. Required income carries out DNI first.\n\n**$12,000.** This makes the same pro rata split and then treats Sam's whole $12,000 share as dividends, which also ignores the tax-exempt interest's share of DNI. Required income carries out DNI first, and here it takes all of it.\n\n**$20,000.** This taxes Sam's whole distribution as dividends. A beneficiary reports no more than the DNI assigned to him, and none is assigned to Sam.\n\nDana reports $27,000 of qualified dividends and excludes $9,000 of tax-exempt interest; the other $4,000 she receives is tax-free. DNI is below Dana's $40,000 because the trustee fees, though charged to corpus, still reduce DNI.",
+      "followups": [
+        "What if Dana's required amount were $30,000?",
+        "What is the trust's distribution deduction for 2026?",
+        "What if the fees had been charged to income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00466.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the tier rules when a required distribution is larger than DNI.\n\nDNI caps what the beneficiaries report in total. When distributions exceed it, DNI is assigned in order:\n\n- **First tier:** income required to be distributed currently.\n- **Second tier:** all other distributions, such as discretionary payments and distributions of corpus, which share any DNI left pro rata.\n\nThe trustee fees here are charged to corpus. They do not reduce what Dana must receive, but deductible expenses reduce DNI however they are charged, so DNI of $36,000 ends up below the $40,000 of accounting income. Dana's required $40,000 is enough to use up all of DNI by itself.\n\n| Beneficiary | Tier | Received | DNI carried out | Qualified dividends |\n|---|---|---:|---:|---:|\n| Dana | First | $40,000 | $36,000 | $27,000 |\n| Sam | Second | 20,000 | 0 | 0 |\n\nWithin Dana's share, the character rule still applies: she reports $27,000 of qualified dividends and excludes $9,000 of tax-exempt interest. The last $4,000 she receives, and all of Sam's $20,000, are tax-free distributions of corpus.\n\nSam reports no qualified dividends. See [Character of Distributions](/tcp/entity-tax-compliance/trusts#character-of-distributions).",
+      "followups": [
+        "What if Sam's payment were required income too?",
+        "Who reports the $9,000 of tax-exempt interest?",
+        "Would a charitable gift change Dana's share of DNI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00466.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare distributions with DNI.** $40,000 + $20,000 = $60,000, more than the $36,000 of DNI, so the tier rules apply.\n2. **Fill the first tier.** Dana's $40,000 must be paid each year, so it is first tier. It would carry out $40,000 of DNI, but only $36,000 exists, so it carries out all $36,000.\n3. **Find the DNI left.** $36,000 - $36,000 = $0.\n4. **Allocate to the second tier.** Sam's $20,000 discretionary distribution shares the $0 left, so it carries out no DNI.\n5. **Find Sam's dividends.** With no DNI carried out, Sam reports $0 of qualified dividends; his $20,000 is tax-free corpus.\n\nThe answer is $0.\n\nFor completeness, Dana's $36,000 splits by character into $27,000 of qualified dividends and $9,000 of tax-exempt interest.\n\nWhen a first-tier amount is at least as large as DNI, stop there: the second tier gets nothing, whatever its size.",
+      "followups": [
+        "What if DNI had been $50,000?",
+        "How much does Dana receive tax-free?",
+        "Does Sam's distribution make this a complex trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00466.mcq-explain-choices": 1,
+    "MCQ-TCP-00466.mcq-concept": 1,
+    "MCQ-TCP-00466.mcq-steps": 1
+  }
+}

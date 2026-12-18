@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00327",
+  "hash": "261fbbbbe1e4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00327.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $128,580. Section 179 expenses $100,000, bonus depreciation is zero because Kodiak elected out for 7-year property, and MACRS on the remaining $200,000 is $200,000 × 14.29% = $28,580: $100,000 + $28,580 = $128,580.\n\n**$28,580.** This is only the MACRS on the $200,000 left after Section 179. The $100,000 expensed under Section 179 is part of the 2026 deduction too, and the question asks for the total.\n\n**$42,870.** This applies 14.29% to the full $300,000 and ignores the Section 179 election: $300,000 × 14.29%. The $100,000 expensed comes first and reduces the basis left for MACRS to $200,000.\n\n**$100,000.** This stops after Section 179. Expensing part of the cost does not end the first year's recovery: the remaining $200,000 is still depreciated under MACRS in 2026.\n\n**$128,580.** This is the answer. The provisions apply in order: Section 179 first, then bonus depreciation on what remains (none here), then MACRS on whatever basis is left.\n\nHad Kodiak not elected out of bonus depreciation, 100% bonus would have deducted the remaining $200,000, for a total of $300,000.",
+      "followups": [
+        "How much basis is left to recover after 2026?",
+        "What if the machinery went into service in November?",
+        "Could Kodiak expense the whole $300,000 under Section 179?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00327.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how Section 179, bonus depreciation, and regular MACRS fit together on one asset. Each provision takes a bite of the cost, and each later one works only on what the earlier ones left.\n\nThe order is fixed:\n\n1. **Section 179** first, on the amount elected\n2. **Bonus depreciation** on the remaining basis\n3. **Regular MACRS** on whatever basis is left\n\nFor Kodiak's $300,000 of machinery:\n\n| Step | Basis before | Deduction | Basis after |\n|---|---:|---:|---:|\n| Section 179 | $300,000 | $100,000 | $200,000 |\n| Bonus depreciation (elected out) | 200,000 | 0 | 200,000 |\n| MACRS, 14.29% | 200,000 | 28,580 | 171,420 |\n| Total 2026 deduction | | $128,580 | |\n\nElecting out of bonus depreciation is what keeps MACRS in the picture. Without the election, bonus depreciation would have taken the entire $200,000 left after Section 179, and the total would have been the full $300,000 cost. The remaining $171,420 is recovered through MACRS in later years. See [Combining Section 179, Bonus, and MACRS](/reg/property-transactions/cost-recovery-depreciation-and-amortization#combining-section-179-bonus-and-macrs).",
+      "followups": [
+        "Is Section 179 chosen asset by asset?",
+        "Does the election out apply to only one asset?",
+        "Does Section 179 reduce the basis for MACRS tables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00327.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take Section 179 first.** Kodiak elects $100,000, and its business income is far above that, so the full $100,000 is deductible.\n2. **Find the basis left.** $300,000 - $100,000 = $200,000.\n3. **Apply bonus depreciation.** Kodiak elected out for all 7-year property, so bonus depreciation is $0, and $200,000 remains.\n4. **Apply MACRS.** The machinery is the only property placed in service, in May, so the half-year rate of 14.29% applies: $200,000 × 14.29% = $28,580.\n5. **Add the deductions.** $100,000 + $0 + $28,580 = $128,580.\n\nThe answer is $128,580. On the exam, write the three steps in order every time, even when one of them is zero. It keeps you from applying a MACRS rate to the full cost.",
+      "followups": [
+        "What if Kodiak had expensed $150,000 instead?",
+        "What if the machinery were 5-year property at 20%?",
+        "What would Kodiak deduct for the machinery in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00327.mcq-explain-choices": 1,
+    "MCQ-REG-00327.mcq-concept": 1,
+    "MCQ-REG-00327.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01148",
+  "hash": "e98e99d85899",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01148.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is how the system calculates and posts monthly depreciation. The minimum criteria for a SOC 1® description cover transactions under one element and significant events and conditions other than transactions under another, and the draft covers only the first.\n\n**How each manufacturer selects useful lives for its assets.** Choosing a useful life is each manufacturer's own accounting judgment, made outside Polar's system. The description covers what Polar's system does with the lives the manufacturers give it, not how they pick them.\n\n**How the system calculates and posts monthly depreciation.** This is the answer. No manufacturer initiates a depreciation entry: the system generates it each month from the assets on file, and it changes amounts in every manufacturer's financial statements. That makes it a significant event or condition other than a transaction, and AT-C 320.15 asks the description to explain how the system captures it.\n\n**How Polar depreciates its own office equipment and servers.** Polar's own accounting is not part of the service it provides. A SOC 1® description covers the system that processes the user entities' records.\n\n**How Polar invoices the manufacturers for its monthly fees.** Invoicing users does not matter to them in relying on the system, so it is the usual example of a process a description can leave out.\n\nThe draft already handles the transactions: purchases and disposals are entered and approved, failed entries are returned for correction, and the results reach the monthly reports. The number of manufacturers does not affect the answer.",
+      "followups": [
+        "What does \"corrected as necessary\" require the description to explain?",
+        "Is a daily interest accrual an event other than a transaction?",
+        "What if the criteria left out the other-events element?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01148.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between transactions and events or conditions other than transactions in a SOC 1® description.\n\nThe idea: most of what a service organization processes for its users starts with a transaction someone initiates, such as a purchase a client enters. But some amounts in user entities' financial statements come from the system itself, with no transaction behind them: interest that accrues each day, a rate that resets when an index moves, or depreciation calculated each month. If the description followed only transactions, user auditors would never learn how those amounts arise.\n\nThe rule: AT-C 320.15 lists, among the minimum elements, the procedures by which transactions are initiated, authorized, recorded, processed, corrected as necessary, and transferred to the reports for user entities (item 2), and how the system captures and addresses significant events and conditions other than transactions (item 4).\n\nApplied to Polar Inc.: the purchases and disposals are transactions, and the draft covers them under item 2, including how rejected entries are returned for correction. Monthly depreciation is an item 4 matter: the system calculates it and posts it to each manufacturer's ledger without anyone initiating it. Polar should add how that calculation and posting work.\n\nSee [Transactions, Errors, and Other Events](/isc/soc-engagements/the-system-description#transactions-errors-and-other-events).",
+      "followups": [
+        "Are changes in market prices events other than transactions?",
+        "What should the description say about rejected inputs?",
+        "Which reports must a SOC 1® description describe?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01148.mcq-explain-choices": 1,
+    "MCQ-ISC-01148.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00113",
+  "hash": "4bf3276b671f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00113.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,500. Because Kit's 2025 FICA wages from Bear Co. exceeded $150,000, the $8,000 catch-up must be a Roth contribution, which does not reduce income. The $15,000 of regular deferrals is pretax, and it also lowers MAGI enough to restore $1,500 of the tips deduction: $15,000 + $1,500 = $16,500.\n\n**$1,500.** This counts only the tips deduction the deferral restores. The $15,000 pretax deferral is itself excluded from income.\n\n**$15,000.** This counts the pretax deferral but not its effect on the tips deduction. MAGI falls from $170,000 to $155,000, so the reduction falls from 20 × $100 = $2,000 to 5 × $100 = $500, and the deduction rises by $1,500.\n\n**$16,500.** This is the answer. The tips deduction is $20,000 - $2,000 = $18,000 before and $20,000 - $500 = $19,500 after, $1,500 more. Add the $15,000 excluded: $16,500.\n\n**$25,000.** This treats the $8,000 catch-up as pretax: $23,000 of deferrals would drop MAGI to $147,000, below $150,000, restoring the full $2,000, for $23,000 + $2,000 = $25,000. Kit's 2025 FICA wages from Bear Co. exceeded $150,000, so the catch-up must be a Roth contribution.",
+      "followups": [
+        "What if Kit's 2025 FICA wages had been $140,000?",
+        "Does the 401(k) deferral reduce Kit's FICA wages?",
+        "Does a Roth catch-up lower Kit's MAGI at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00113.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two 2026 rules that meet in a December 401(k) deferral.\n\nThe idea: a pretax deferral does more than exclude its own amount. Lowering AGI can restore deductions that phase out with MAGI, so the deferral shelters more than the dollars put in. But starting in 2026, not every deferral is pretax: an employee whose prior-year FICA wages from the employer exceeded $150,000 must make catch-up contributions as Roth contributions, which do not reduce taxable income.\n\nApplied to Kit:\n\n- The $15,000 left under the $24,500 limit can go in pretax.\n- The $8,000 age-50 catch-up must be Roth, because Kit's 2025 FICA wages from Bear Co. were $160,000.\n- The tips deduction is reduced by $100 for each $1,000 of MAGI over $150,000.\n\n| | Before the deferral | After $15,000 pretax |\n|---|---:|---:|\n| MAGI | $170,000 | $155,000 |\n| Reduction of the tips deduction | $2,000 | $500 |\n| Tips deduction on $20,000 of tips | 18,000 | 19,500 |\n\nTaxable income falls by the $15,000 excluded plus the $1,500 of deduction restored: $16,500. The chapter's example of Jamie and the overtime deduction works the same way, where a $10,000 contribution shelters $11,000 of income in all. See [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
+      "followups": [
+        "Does the overtime deduction phase out the same way?",
+        "What if Kit's MAGI were $200,000 before deferring?",
+        "Would a Roth catch-up ever lower taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00113.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide which deferrals are pretax.** Kit's 2025 FICA wages from Bear Co. were $160,000, over $150,000, so the $8,000 catch-up must be Roth. Only the $15,000 of regular deferrals is pretax.\n2. **Compute MAGI after the deferral.** $170,000 - $15,000 = $155,000.\n3. **Compute the tips deduction before.** MAGI over $150,000 is $20,000, so the reduction is 20 × $100 = $2,000. Deduction: $20,000 - $2,000 = $18,000.\n4. **Compute it after.** MAGI over $150,000 is $5,000, so the reduction is 5 × $100 = $500. Deduction: $20,000 - $500 = $19,500.\n5. **Add the two effects.** $15,000 excluded + $1,500 more deduction = $16,500.\n\nAnswer: $16,500.\n\nWhen a deferral lowers MAGI inside a phase-out range, add the deduction it restores to the deferral itself.",
+      "followups": [
+        "What if Kit deferred only $10,000 more?",
+        "What if Kit's MAGI were $145,000 before deferring?",
+        "How much tax would the $16,500 save at 24%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00113.mcq-explain-choices": 1,
+    "MCQ-TCP-00113.mcq-concept": 1,
+    "MCQ-TCP-00113.mcq-steps": 1
+  }
+}

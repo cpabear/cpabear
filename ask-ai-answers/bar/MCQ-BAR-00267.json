@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00267",
+  "hash": "75349cc57741",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00267.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,500. Count only what changes with the decision: the fraud the model stops, less the cost of the reviews and of running the model.\n\n**$1,500.** This also subtracts the $2,000 of fraud the model misses (5 × $400). Cub loses that fraud with or without the model, so it is not a cost of using it.\n\n**$3,500.** This is the answer. The model stops 20 × $400 = $8,000 of fraud a month. Reviews cost 30 × $50 = $1,500 and the model $3,000, so the net benefit is $8,000 - $1,500 - $3,000 = $3,500.\n\n**$5,000.** This subtracts the model's $3,000 cost but leaves out the $1,500 of reviews: $8,000 - $3,000. Every flagged request must be reviewed, including the 10 false alarms.\n\n**$6,500.** This subtracts the cost of the reviews but leaves out the $3,000 a month it costs to run the model: $8,000 - $1,500.\n\nThe 98.5% accuracy is there to distract. Paying every refund without review would already be right 975 times in 1,000, or 97.5%, and accuracy says nothing about what each error costs. Comparing totals gives the same answer: without the model Cub loses 25 × $400 = $10,000 a month; with it, Cub loses $2,000 and pays $4,500, $6,500 in all, and $10,000 - $6,500 = $3,500.",
+      "followups": [
+        "At what monthly running cost would the model not pay?",
+        "What are the model's precision and recall?",
+        "How would a lower cutoff change the net benefit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00267.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: cost-benefit analysis that counts only the costs and benefits that differ, and judging a classification model by what its errors cost rather than by accuracy.\n\nThe idea: the decision is whether to use the model, so the analysis counts only what differs between using it and not using it. Fraud the model catches is a benefit. Reviews and the model's running cost are costs. Fraud the model misses is lost either way, so it drops out.\n\n| | Without the model | With the model |\n|---|---:|---:|\n| Fraud lost | $10,000 | $2,000 |\n| Reviews | 0 | 1,500 |\n| Running the model | 0 | 3,000 |\n| Total monthly cost | $10,000 | $6,500 |\n\nFraud lost is 25 × $400 without the model and 5 × $400 with it; reviews are 30 × $50. The net benefit is $10,000 - $6,500 = $3,500 a month, the same as the $8,000 of fraud stopped less the $4,500 of added costs.\n\nThe 98.5% accuracy does not decide anything. Only 25 of 1,000 requests are fraudulent, so paying every refund without review is already 97.5% accurate. Accuracy hides what each error costs. The chapter's total cost approach charges every flag the cost of acting on it ($50) and every miss its cost ($400), which is what the decision turns on. The answer is $3,500. See [Choosing a Cutoff: The Cost of Each Error](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#choosing-a-cutoff-the-cost-of-each-error).",
+      "followups": [
+        "Why does the missed fraud drop out of the comparison?",
+        "What if each fraud averaged only $200?",
+        "Why is accuracy a poor guide when fraud is rare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00267.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the fraud stopped.** The model catches 20 frauds a month at $400 each: 20 × $400 = $8,000.\n2. **Cost the reviews.** Every flagged request is reviewed, fraudulent or not: 30 × $50 = $1,500.\n3. **Add the cost of running the model.** $3,000 a month.\n4. **Net them.** $8,000 - $1,500 - $3,000 = $3,500.\n5. **Check with totals.** Without the model: 25 × $400 = $10,000 lost. With it: 5 × $400 = $2,000 lost, plus $1,500 + $3,000 = $6,500 in all. Difference: $10,000 - $6,500 = $3,500.\n\nThe answer is $3,500.\n\nOn the exam, leave out anything that is the same under both choices. Here the 5 missed frauds cost $2,000 whether or not Cub uses the model.",
+      "followups": [
+        "What is the model's recall on fraudulent requests?",
+        "What if each review cost $100?",
+        "Why are the 10 false alarms still reviewed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00267.mcq-explain-choices": 1,
+    "MCQ-BAR-00267.mcq-concept": 1,
+    "MCQ-BAR-00267.mcq-steps": 1
+  }
+}

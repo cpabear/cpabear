@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01552",
+  "hash": "3d35cb94426d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01552.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. When control is obtained in stages, the acquirer remeasures its previously held interest to fair value, recognizes the difference from carrying amount in earnings, and reclassifies to earnings any amounts it had recognized in OCI for that interest.\n\n**$0.** This leaves the old 40% interest at its $500,000 carrying amount, as if nothing had happened to it. On the date control is obtained, the acquirer treats the old interest as if it had sold it and bought it back, so it is remeasured to fair value.\n\n**$100,000.** This remeasures the interest, $600,000 - $500,000, but leaves Bear's $20,000 share of Panda's translation gains in accumulated other comprehensive income. Amounts recognized in OCI for the previously held interest are reclassified to earnings at the same time.\n\n**$120,000.** This is the answer: $100,000 from the remeasurement plus $20,000 reclassified from OCI.\n\n**$180,000.** This measures the gain from the $420,000 Bear originally paid: $600,000 - $420,000. Under the equity method, the investment's carrying amount has moved with Bear's share of Panda's income and OCI. The gain is measured from the $500,000 carrying amount on July 1, plus the OCI reclassification.\n\nThe remeasured $600,000 then enters goodwill alongside the $900,000 paid: goodwill is $1,500,000 less the fair value of Panda's identifiable net assets.",
+      "followups": [
+        "What goodwill results if Panda's net assets are $1,300,000?",
+        "What if the 40% interest were worth only $450,000?",
+        "How is the remeasured investment eliminated in consolidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01552.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests business combinations achieved in stages (step acquisitions), where the acquirer owned part of the acquiree before it gained control.\n\nThe idea: gaining control is a major economic event. The standard treats it as if Bear sold its old 40% interest at fair value and bought it back as part of acquiring the whole business. Like any sale, that closes out the old interest's history: its gain or loss goes to earnings, and so do the amounts held in OCI.\n\nThe rules:\n\n- **Remeasure.** On the date control is obtained, the acquirer remeasures its previously held interest to fair value and recognizes the difference from its carrying amount as a gain or loss in earnings.\n- **Reclassify OCI.** Any amounts recognized in OCI for that interest are reclassified the same way.\n- **Goodwill.** The previously held interest enters the goodwill calculation at fair value, with the consideration transferred and any NCI.\n\nApplied to Bear: the carrying amount on July 1 is $500,000 and the fair value is $600,000, a $100,000 gain. Bear's $20,000 share of Panda's translation gains sits in OCI, so it is reclassified to earnings too, for a total of $120,000. The original $420,000 cost does not matter; the equity method has already moved the carrying amount. Goodwill then uses $900,000 + $600,000.\n\nThe chapter's Sun Bear Sporting example in [Business Combinations Achieved in Stages](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-combinations-achieved-in-stages) shows the entries.",
+      "followups": [
+        "What journal entry records the remeasurement?",
+        "What if Bear had bought only another 20%?",
+        "How would a loss on remeasurement be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01552.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount.** $500,000 on July 1, which already includes Bear's $20,000 share of Panda's OCI.\n2. **Remeasure to fair value.** $600,000 - $500,000 = $100,000 gain in earnings.\n3. **Reclassify OCI.** The $20,000 of translation gains in accumulated OCI moves to earnings.\n4. **Total the gains.** $100,000 + $20,000 = $120,000.\n5. **Ignore the original cost.** The $420,000 Bear paid years ago is history; the equity method has moved the carrying amount since.\n\nBear recognizes $120,000 in Year 2 earnings. On the exam, measure the remeasurement gain from the carrying amount on the date of control, then look for anything sitting in OCI for the old interest.",
+      "followups": [
+        "How would the gain change if the fair value were $480,000?",
+        "What amount for the old interest enters goodwill?",
+        "How are these entries made in consolidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01552.mcq-explain-choices": 1,
+    "MCQ-BAR-01552.mcq-concept": 1,
+    "MCQ-BAR-01552.mcq-steps": 1
+  }
+}

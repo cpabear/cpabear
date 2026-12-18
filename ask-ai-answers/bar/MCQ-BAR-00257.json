@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00257",
+  "hash": "4b59e7287c8f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00257.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 60.0%. Precision is the share of flagged dealers that actually left: 36 ÷ 60 = 60.0%.\n\n**60.0%.** This is the answer. The model flagged 60 dealers, and 36 of them left, so 36 ÷ 60 = 60.0% of the flags were right. If the sales team visits every flagged dealer, 60% of the visits go to dealers who really are at risk.\n\n**75.0%.** This is recall, the share of departing dealers the model caught: 36 ÷ 48 = 75.0%. Recall starts from the dealers who left; precision starts from the dealers the model flagged.\n\n**90.4%.** This is the accuracy of a rule that predicts no dealer will leave: the 500 - 48 = 452 dealers who stayed, divided by 500. It is a benchmark for judging accuracy, not a measure of this model.\n\n**92.8%.** This is the model's accuracy: the 36 departing dealers it flagged plus the 428 staying dealers it did not flag, (36 + 428) ÷ 500 = 92.8%. Accuracy counts every correct prediction, not just the flags.\n\nThe model's 92.8% accuracy is only a little better than the 90.4% of predicting that nobody leaves, which is why precision and recall show what the model is really worth.",
+      "followups": [
+        "How do I fill in the full table of results?",
+        "Why is accuracy misleading when few dealers leave?",
+        "Should Moon Bear favor precision or recall here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00257.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the measures used to judge a classification model, and what each one counts.\n\nThe idea: a classification model can be right or wrong in two directions, so no single number describes it. Lay the results out in a table first, then read each measure from it.\n\n| Prediction | Actually left | Actually stayed | Total |\n|---|---:|---:|---:|\n| Flagged | 36 | 24 | 60 |\n| Not flagged | 12 | 428 | 440 |\n| Total | 48 | 452 | 500 |\n\nThe three measures:\n\n- **Precision** reads across the flagged row: of the dealers flagged, how many left? 36 ÷ 60 = 60.0%.\n- **Recall** reads down the \"actually left\" column: of the dealers who left, how many were flagged? 36 ÷ 48 = 75.0%.\n- **Accuracy** counts every correct prediction: (36 + 428) ÷ 500 = 92.8%.\n\nThe question asks for precision, so the answer is 60.0%. Precision matters when acting on a flag costs something: here, 60% of the sales team's visits would reach dealers who really are at risk. Accuracy flatters the model because most dealers stay: a rule that predicts nobody leaves scores 452 ÷ 500 = 90.4% and catches no one. Bear Co.'s dealer model in the chapter has the same profile, 60% precision and 75% recall. See [Classification Models](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#classification-models).",
+      "followups": [
+        "What do the 24 flagged dealers who stayed cost Moon Bear?",
+        "How would a lower cutoff change these numbers?",
+        "When should recall matter more than precision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00257.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fill in the flagged row.** 60 flagged and 36 left, so 60 - 36 = 24 flagged dealers stayed.\n2. **Fill in the rest.** 48 left in all, so 48 - 36 = 12 left without a flag. 500 - 60 = 440 were not flagged, so 440 - 12 = 428 stayed and were not flagged.\n3. **Identify the measure asked.** Precision is the share of flagged dealers that actually left.\n4. **Compute it.** 36 ÷ 60 = 60.0%.\n5. **Compute the others, to see the traps.** Recall: 36 ÷ 48 = 75.0%. Accuracy: (36 + 428) ÷ 500 = 92.8%. Predicting that nobody leaves: 452 ÷ 500 = 90.4%.\n\nThe answer is 60.0%.\n\nOn the exam, tie each measure to what it divides by: precision divides by the flags, recall by the actual cases, and accuracy by everyone.",
+      "followups": [
+        "What does the model's 75% recall mean for the sales team?",
+        "How much better is the model than predicting no one leaves?",
+        "What if the model flagged 80 dealers, 40 of whom left?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00257.mcq-explain-choices": 1,
+    "MCQ-BAR-00257.mcq-concept": 1,
+    "MCQ-BAR-00257.mcq-steps": 1
+  }
+}

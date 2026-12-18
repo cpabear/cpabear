@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00273",
+  "hash": "53f68d13fa72",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00273.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is assigning staff with more experience and providing closer supervision. That responds to fraud risk across the whole audit, not to any one account or assertion, so it is an overall response.\n\n**Assigning staff with more experience and providing closer supervision.** This is the answer. AU-C 240's overall responses are assigning more experienced staff and closer supervision, evaluating whether management's choice of accounting policies suggests fraudulent reporting, and building unpredictability into the audit. None is tied to a particular account.\n\n**Confirming the terms of film licensing contracts directly with the licensees.** Confirming contract terms with the other parties changes the nature of the procedures on licensing revenue. It targets one class of transactions, so it is an assertion-level response.\n\n**Testing merchandise sales recorded on either side of year-end.** This targets the cutoff of merchandise revenue, one assertion for one revenue stream. It is an assertion-level response.\n\n**Counting merchandise inventory at year-end at locations chosen without notice.** This changes the timing and nature of the procedures for one account. It also adds unpredictability, but it does so through one account's procedures, which is why the chapter lists it among the assertion-level responses.",
+      "followups": [
+        "What does building unpredictability into the audit involve?",
+        "Why review management's choice of accounting policies?",
+        "How do assertion-level responses change the procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00273.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two levels at which the auditor responds to assessed fraud risks.\n\n| Level | What it does | AU-C 240's examples |\n|---|---|---|\n| Overall | Affects how the whole audit is conducted | More experienced staff and closer supervision; evaluating whether management's choice of accounting policies, especially for subjective measurements and complex transactions, suggests fraudulent reporting; building unpredictability into the audit |\n| Assertion level | Changes the nature, timing, and extent of procedures for particular accounts and assertions | Confirming contract terms with customers in addition to balances; counting inventory at year-end at locations chosen without notice |\n\nA quick way to tell them apart: an assertion-level response is aimed at an account, a stream of transactions, or an assertion. An overall response is not; it changes who does the work, how closely it is directed, or how the audit as a whole is approached.\n\nAt Cub Entertainment, confirming film licensing terms targets licensing revenue, testing sales on either side of year-end targets merchandise cutoff, and counting merchandise at locations chosen without notice targets inventory. Each is aimed at its own account. Assigning staff with more experience and providing closer supervision is aimed at none of them; it strengthens the whole engagement. That is the overall response. See [5. Respond to the Assessed Risks](/aud/audit-planning-and-risk-assessment/fraud-risk#5-respond-to-the-assessed-risks).",
+      "followups": [
+        "Is unpredictability an overall or an assertion-level response?",
+        "What responses fit a risk of misappropriation?",
+        "Why confirm contract terms as well as balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00273.mcq-explain-choices": 1,
+    "MCQ-AUD-00273.mcq-concept": 1,
+    "MCQ-AUD-00273.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00290",
+  "hash": "d04b15919441",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00290.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 13.00%. CAPM adds beta times the market risk premium to the risk-free rate, and the question gives the premium directly: 4% + 1.5 × 6% = 4% + 9% = 13%.\n\n**7.00%.** This subtracts the risk-free rate from the 6% as if it were the market return: 4% + 1.5 × (6% - 4%) = 4% + 3% = 7%. A premium is already the excess over the risk-free rate, so nothing is subtracted.\n\n**9.00%.** This is beta times the market risk premium alone, 1.5 × 6%. CAPM adds that premium for risk to the risk-free rate.\n\n**10.00%.** This is the expected market return, 4% + 6% = 10%, which is the cost of equity for a stock with a beta of 1.0. Panda's beta of 1.5 calls for a higher return.\n\n**13.00%.** This is the answer: 4% + 9% = 13%.\n\nThe 6.5% bond yield is there to distract. It belongs in the cost of debt, not in the cost of equity.",
+      "followups": [
+        "What if 6% were the expected market return instead?",
+        "What would Panda's after-tax cost of debt be?",
+        "Why does a higher beta raise the cost of equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00290.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests CAPM, and in particular the difference between the market return and the market risk premium.\n\nShareholders demand the risk-free rate plus a premium for the stock's systematic risk. Beta scales the premium: a stock with a beta of 1.5 carries 50% more market risk than the market as a whole, so it earns 50% more premium.\n\n$$k_e = R_f + \\beta \\times (R_m - R_f)$$\n\nThe term in parentheses, the market return less the risk-free rate, is the market risk premium. What gets multiplied by beta depends on which figure the question gives:\n\n| If the question gives | Multiply beta by | With these numbers |\n|---|---|---|\n| A 6% market risk premium | 6%, as given | 4% + 1.5 × 6% = 13% |\n| A 6% expected market return | 6% - 4% = 2% | 4% + 1.5 × 2% = 7% |\n\nPanda's 6% is labeled a premium, so the first row applies, and the cost of equity is 13%. This trap runs the other way from the usual one: the common mistake is forgetting to subtract the risk-free rate from a market return, and here the mistake is subtracting it from a premium. Panda's 6.5% bond yield is for the cost of debt. See [Cost of Common Equity](/bar/business-analysis-prospective/capital-structure#cost-of-common-equity).",
+      "followups": [
+        "What is the expected market return in this question?",
+        "When should I use the dividend growth model instead?",
+        "How would a beta of 1.0 change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00290.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the inputs.** Risk-free rate 4%, beta 1.5, market risk premium 6%.\n2. **Check whether the 6% is a premium or a return.** It is labeled the market risk premium, so use it as given.\n3. **Scale the premium by beta.** 1.5 × 6% = 9%.\n4. **Add the risk-free rate.** 4% + 9% = 13%.\n5. **Set aside the bond yield.** The 6.5% is for the cost of debt.\n\nThe answer is 13.00%.\n\nOn the exam, look at the words next to the market figure. Subtract the risk-free rate only from a market return, never from a premium.",
+      "followups": [
+        "What if the risk-free rate rose to 5%?",
+        "Would the answer change at a 25% tax rate?",
+        "How would 13% enter Panda's WACC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00290.mcq-explain-choices": 1,
+    "MCQ-BAR-00290.mcq-concept": 1,
+    "MCQ-BAR-00290.mcq-steps": 1
+  }
+}

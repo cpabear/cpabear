@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01383",
+  "hash": "3bffefe92701",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01383.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.00. Borrowing to repurchase shares raises debt and lowers equity by the same amount, so the debt-to-equity ratio moves from both sides at once.\n\n**0.33.** This is the ratio before the recapitalization, $2,000,000 ÷ $6,000,000. The question asks about the ratio immediately afterward, when debt has doubled and equity has shrunk.\n\n**0.50.** This divides debt by total capital, $4,000,000 ÷ ($4,000,000 + $4,000,000). That is the debt-to-total capital ratio, the share of capital supplied by lenders. Debt-to-equity divides by equity alone.\n\n**0.67.** This adds the new debt but leaves equity at $6,000,000: $4,000,000 ÷ $6,000,000. The cash Panda spends buying back its own shares reduces stockholders' equity by $2,000,000, so equity falls to $4,000,000.\n\n**1.00.** This is the answer. Debt is $2,000,000 + $2,000,000 = $4,000,000, and equity is $6,000,000 - $2,000,000 = $4,000,000, so the ratio is $4,000,000 ÷ $4,000,000 = 1.00.\n\n| Measure | Before | After |\n|---|--:|--:|\n| Debt-to-equity | 0.33 | 1.00 |\n| Debt-to-total capital | 0.25 | 0.50 |\n| Times interest earned | 6.25 | 3.13 |\n\nTimes interest earned falls because interest doubles, from $160,000 to $320,000 (8% × $2,000,000 = $160,000 more), while EBIT stays at $1,000,000.",
+      "followups": [
+        "What is Panda's equity multiplier after the recapitalization?",
+        "How would a debt-to-equity covenant of 0.8 apply here?",
+        "Would issuing stock to repay debt do the reverse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01383.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the solvency ratios that describe a capital structure, and how a change in the mix of debt and equity moves them.\n\nThe idea: lenders and analysts judge the financial risk in a capital structure by comparing what the company owes with what its owners have invested, and by asking whether earnings cover interest. A recapitalization, borrowing money to buy back shares, changes the mix without changing the business: the operations and EBIT stay the same, but debt replaces equity.\n\nThe rule: debt-to-equity = total debt ÷ total equity; debt-to-total capital = total debt ÷ (total debt + total equity); times interest earned = EBIT ÷ interest expense. A share repurchase reduces equity by the cash paid.\n\nApplied to Panda: debt rises to $4,000,000 and equity falls to $4,000,000, so debt-to-equity triples, from 0.33 to 1.00. Debt-to-total capital doubles, from 0.25 to 0.50, because total capital stays at $8,000,000. Interest rises to $320,000, so times interest earned falls from 6.25 to 3.13. A leveraged recapitalization moves every solvency measure toward more risk at once, which is why loan covenants often limit it.\n\nSee [Solvency and Liquidity Measures](/bar/business-analysis-prospective/capital-structure#solvency-and-liquidity-measures) and [Loan Covenants](/bar/business-analysis-prospective/capital-structure#loan-covenants).",
+      "followups": [
+        "How does the equity multiplier relate to debt-to-equity?",
+        "How does new long-term debt affect the current ratio?",
+        "Why might Panda's return on equity rise after this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01383.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **New debt.** $2,000,000 existing + $2,000,000 borrowed = $4,000,000.\n2. **New equity.** The repurchase pays $2,000,000 of cash to shareholders and reduces equity: $6,000,000 - $2,000,000 = $4,000,000.\n3. **Divide.** $4,000,000 ÷ $4,000,000 = 1.00.\n4. **Compare with the start.** Before the recapitalization, debt-to-equity was $2,000,000 ÷ $6,000,000 = 0.33, so it has tripled.\n5. **Set aside the rest.** EBIT and interest matter for times interest earned, which falls from $1,000,000 ÷ $160,000 = 6.25 to $1,000,000 ÷ $320,000 = 3.13, not for debt-to-equity.\n\nDebt-to-equity is 1.00. On the exam, when borrowed money is used to buy back stock, change both the numerator and the denominator.",
+      "followups": [
+        "What if Panda issued stock to repay $1,000,000 of debt?",
+        "What if Panda spent the cash on equipment instead?",
+        "What is debt-to-total capital after the buyback?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01383.mcq-explain-choices": 1,
+    "MCQ-BAR-01383.mcq-concept": 1,
+    "MCQ-BAR-01383.mcq-steps": 1
+  }
+}

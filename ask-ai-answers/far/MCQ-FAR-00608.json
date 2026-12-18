@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00608",
+  "hash": "d92983dc4136",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00608.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $453,000. Each of the four errors changes Year 2 income, and correcting them gives $400,000 + $30,000 + $20,000 - $15,000 + $18,000 = $453,000.\n\n**$393,000.** This subtracts the Year 1 inventory error instead of adding it: $400,000 - $30,000 + $20,000 - $15,000 + $18,000. The overstated December 31, Year 1, inventory is Year 2's beginning inventory. A beginning inventory that is too high overstates cost of goods sold, so it understated Year 2 income, and correcting it raises Year 2 income.\n\n**$435,000.** This corrects the inventory and the wages but leaves the insurance alone: $400,000 + $30,000 + $20,000 - $15,000. Polar charged the whole $24,000 two-year premium to Year 2, but only 6 of the 24 months, $6,000, belong to Year 2. The other $18,000 is prepaid insurance at year-end.\n\n**$453,000.** This is the answer. Beginning inventory overstated by $30,000 overstated cost of goods sold: add $30,000. Ending inventory understated by $20,000 also overstated cost of goods sold: add $20,000. The unaccrued wages understated expense: subtract $15,000. The prepaid part of the premium, $24,000 × 18/24 = $18,000, was expensed too early: add $18,000.\n\n**$459,000.** This removes the whole $24,000 premium from Year 2 expense. Coverage from July 1 through December 31, Year 2, was used up in Year 2, so $24,000 × 6/24 = $6,000 is Year 2 expense.",
+      "followups": [
+        "How is the Year 1 inventory error's effect on Year 1 corrected?",
+        "What entries correct these errors before closing?",
+        "What if the insurance premium covered only one year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00608.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to work out the effect of several errors on one year's income, found before that year's books are closed.\n\nFor the inventory errors, the key is the cost of goods sold formula: beginning inventory + purchases - ending inventory. Beginning inventory moves cost of goods sold in the same direction, ending inventory in the opposite direction, and income moves opposite to cost of goods sold. The other two errors are missed adjustments: an accrual left out and a prepayment expensed too soon.\n\n| Error | Effect on Year 2 expense | Correction to Year 2 income |\n|---|---|---|\n| Beginning inventory overstated $30,000 | Cost of goods sold overstated | +$30,000 |\n| Ending inventory understated $20,000 | Cost of goods sold overstated | +$20,000 |\n| Wages earned but not accrued | Wages expense understated | -$15,000 |\n| Two-year premium all expensed | Insurance expense overstated by 18 months | +$18,000 |\n\n$400,000 + $30,000 + $20,000 - $15,000 + $18,000 = $453,000.\n\nOne of these errors reaches outside Year 2. The overstated Year 1 ending inventory also overstated Year 1 income, and that half is corrected through retained earnings at January 1, Year 2, not through Year 2 income. Because Polar found the errors before closing Year 2, correcting entries can move the Year 2 amounts to the right accounts. See [Correcting Entries](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#correcting-entries).",
+      "followups": [
+        "Why does beginning inventory raise cost of goods sold?",
+        "What correcting entry fixes the insurance error?",
+        "Would these errors counterbalance if never corrected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00608.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with reported income.** $400,000.\n2. **Beginning inventory overstated by $30,000.** The December 31, Year 1, inventory is Year 2's beginning inventory. Too high a beginning inventory overstates cost of goods sold, so income is understated: add $30,000. Running total: $430,000.\n3. **Ending inventory understated by $20,000.** Too low an ending inventory also overstates cost of goods sold: add $20,000. Running total: $450,000.\n4. **Wages not accrued.** The employees earned $15,000 in Year 2, so expense is understated: subtract $15,000. Running total: $435,000.\n5. **Insurance premium.** The $24,000 covers 24 months from July 1, Year 2. Six months were used in Year 2: $24,000 × 6/24 = $6,000 of expense. The other 18 months, $24,000 × 18/24 = $18,000, are prepaid insurance. Polar expensed all $24,000, so add back $18,000. Running total: $453,000.\n\nCorrected Year 2 net income is $453,000.\n\nOn the exam, write a plus or minus beside each error before adding anything. Beginning inventory and income move in opposite directions; ending inventory and income move together.",
+      "followups": [
+        "What if Year 1 ending inventory had been understated?",
+        "How do these errors change Year 2 ending retained earnings?",
+        "What adjusting entry should Polar make for the wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00608.mcq-explain-choices": 1,
+    "MCQ-FAR-00608.mcq-concept": 1,
+    "MCQ-FAR-00608.mcq-steps": 1
+  }
+}

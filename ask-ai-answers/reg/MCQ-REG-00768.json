@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00768",
+  "hash": "37de694d8450",
+  "answers": [
+    {
+      "id": "MCQ-REG-00768.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. When business property is completely destroyed, the loss before insurance is its adjusted basis, $30,000, even though its value just before the fire was only $25,000. The $10,000 of insurance reduces the loss to $20,000.\n\n**$15,000.** This measures the loss by the decline in value: $25,000 - $0 = $25,000, less $10,000 of insurance. The lesser-of-value-or-basis test is for business property that is only damaged. For business property that is completely destroyed, the loss before insurance is the adjusted basis, even when the value was lower.\n\n**$19,900.** This subtracts the $100 floor from $20,000. The floor applies only to an individual's personal casualty losses. A corporation's business casualty losses have no floor and no 10%-of-AGI limit.\n\n**$20,000.** This is the answer. $30,000 adjusted basis - $10,000 insurance = $20,000, an ordinary deduction.\n\n**$30,000.** This ignores the insurance. A casualty loss is deductible only to the extent it is not compensated by insurance or other reimbursement.",
+      "followups": [
+        "What if the machine had only been damaged?",
+        "What if the insurer had paid $35,000?",
+        "Is the $20,000 an ordinary or a capital loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00768.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the loss is measured when business property is completely destroyed, and how that differs from property that is only damaged.\n\n| Situation | Loss before insurance |\n|---|---|\n| Business property completely destroyed | Adjusted basis, even if fair market value was lower |\n| Business property only damaged | Lesser of the decline in fair market value and adjusted basis |\n\nInsurance or other reimbursement then reduces the loss, and a corporation deducts what is left as an ordinary loss, without the $100 floor or the 10%-of-AGI limit that apply to an individual's personal casualty losses.\n\nThe destroyed-property rule makes sense once basis is seen as unrecovered cost: when the machine is gone, all of the $30,000 that Kodiak has not yet recovered through depreciation is gone with it. The machine's $25,000 value does not cap the loss.\n\n| Step | Kodiak |\n|---|---:|\n| Adjusted basis of the destroyed machine | $30,000 |\n| Less: insurance | (10,000) |\n| Deductible loss | $20,000 |\n\nHad the machine only been damaged, the loss would have been the lesser of the decline in value and the $30,000 basis, less insurance. See [Business casualty losses](/reg/taxation-of-entities/c-corporation#business-casualty-losses).",
+      "followups": [
+        "Why doesn't the $25,000 value cap the loss here?",
+        "Does depreciation lower the loss on a destroyed machine?",
+        "How would an individual's personal loss be limited?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00768.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether the machine was destroyed or damaged.** The fire completely destroyed it.\n2. **Measure the loss before insurance.** For destroyed business property, use adjusted basis: $30,000. The $25,000 value does not matter.\n3. **Subtract the insurance.** $30,000 - $10,000 = $20,000.\n4. **Apply any floor.** None. A corporation's business casualty loss has no $100 floor and no 10%-of-AGI limit.\n\nKodiak deducts $20,000 as an ordinary loss. Between the $10,000 of insurance and the $20,000 deduction, the machine's whole $30,000 basis is recovered. Had the machine only been damaged, step 2 would instead use the lesser of the decline in value and the adjusted basis.\n\nOn the exam, the word \"completely\" (or \"destroyed\") is the signal. It switches the measure to adjusted basis and makes the value just before the casualty a distractor.",
+      "followups": [
+        "What if the machine's adjusted basis were $20,000?",
+        "What if the insurer paid nothing?",
+        "What if the machine was only damaged, falling to $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00768.mcq-explain-choices": 1,
+    "MCQ-REG-00768.mcq-concept": 1,
+    "MCQ-REG-00768.mcq-steps": 1
+  }
+}

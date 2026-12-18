@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00194",
+  "hash": "19852fbd8a35",
+  "answers": [
+    {
+      "id": "MCQ-REG-00194.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $167,000. Panda offered coverage to fewer than 95% of its full-time employees, so it owes the no-offer payment for each full-time employee minus the first 30: (80 - 30) × $3,340 = $167,000.\n\n**$0.** This treats an offer to most employees as enough. To avoid the no-offer payment, an applicable large employer must offer minimum essential coverage to at least 95% of its full-time employees and their dependents. Panda offered it to 70 of 80, or 87.5%, and four employees received a premium tax credit, so a payment is triggered.\n\n**$20,040.** This charges the unaffordable-coverage amount for the 4 employees who received a credit: 4 × $5,010 = $20,040. That payment applies only to an employer that offers coverage to at least 95% of its full-time employees. Panda failed that test, so the no-offer payment applies instead.\n\n**$167,000.** This is the answer. The no-offer payment is figured on all of Panda's full-time employees, not just the 10 without an offer or the 4 who received credits, minus the first 30: (80 - 30) × $3,340 = 50 × $3,340 = $167,000.\n\n**$267,200.** This charges $3,340 for all 80 full-time employees: 80 × $3,340 = $267,200. The no-offer payment excludes the first 30.\n\nThe $5,010 amount is there to distract. It belongs to the unaffordable-coverage payment, which never applies to an employer that fails the 95% test.",
+      "followups": [
+        "What if no employee had received a premium tax credit?",
+        "Do part-time employees count in the 95% test?",
+        "How many employees would Panda need to cover to pass 95%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00194.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the no-offer version of the employer mandate and how much it costs.\n\nAn applicable large employer that fails to offer minimum essential coverage to at least 95% of its full-time employees and their dependents owes the §4980H(a) payment, as long as at least one full-time employee buys exchange coverage and receives a premium tax credit. The 95% test is a cliff: falling short exposes the employer to a payment based on its whole full-time workforce.\n\n| Step | Rule | Panda |\n|---|---|---|\n| Was coverage offered to at least 95%? | If not, the no-offer payment applies | 70 of 80 is 87.5%, so no |\n| Is the payment triggered? | At least one full-time employee receives a premium tax credit | 4 did, so yes |\n| How is it figured? | (All full-time employees - 30) × the (a) amount | (80 - 30) × $3,340 = $167,000 |\n\nTwo things make this payment large. It counts every full-time employee, including the 70 who were offered coverage. And how many employees received a credit does not matter once the payment is triggered: one employee or four gives the same $167,000.\n\nHad Panda offered coverage to at least 95%, it could have owed only the unaffordable-coverage payment, for the employees who received a credit. See [The Employer Mandate](/reg/business-law/government-regulation-of-business#the-employer-mandate).",
+      "followups": [
+        "How does the unaffordable-coverage payment differ from this one?",
+        "Can the two payments ever be added together?",
+        "How does Panda report its offers of coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00194.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Run the 95% test.** 70 ÷ 80 = 87.5%, below 95%. (95% of 80 is 76 employees.) So the no-offer payment, §4980H(a), applies.\n2. **Check the trigger.** At least one full-time employee must receive a premium tax credit. Four did, so the payment is owed.\n3. **Count the employees it is figured on.** All full-time employees, not only those without an offer: 80. Subtract the first 30: 80 - 30 = 50.\n4. **Compute.** 50 × $3,340 = $167,000.\n\nThe answer is $167,000.\n\nOn the exam, once an employer fails the 95% test, the number of employees who received a credit drops out of the computation; it only has to be at least one. Watch for choices that multiply by that number.",
+      "followups": [
+        "What if Panda had 100 full-time employees instead?",
+        "How long does the IRS have to assess the payment?",
+        "Does the (a) amount change from year to year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00194.mcq-explain-choices": 2,
+    "MCQ-REG-00194.mcq-concept": 2,
+    "MCQ-REG-00194.mcq-steps": 2
+  }
+}

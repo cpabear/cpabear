@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00080",
+  "hash": "067bea3bf5a7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00080.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000, the penalties. Contract damages put Grizzly where it would have been had the firm done what it promised, and the only cost that on-time filing would have spared Grizzly is the $12,000 of late-filing and late-payment penalties.\n\n**$6,000.** This refunds the fee. Grizzly would have paid the $6,000 even if the firm had filed on time, so the fee is not a loss the breach caused. The firm also did part of its job well: it prepared the return on time, and the return was correct. Contract damages make up for the loss caused by the breach; they do not undo the bargain.\n\n**$12,000.** This is the answer. Grizzly can prove each element: a contract (the engagement to prepare the return and file it by the due date), a breach (the firm filed and paid three months late), and damages the breach caused. The IRS assessed the penalties only because the return and payment were late, and Grizzly had handed the firm its payment to send, so the late payment is the firm's doing too.\n\n**$80,000.** This is the tax itself. The return correctly showed $80,000, and Grizzly owed it whether the firm filed on time or not. The breach changed when the tax was paid, not whether it was owed, so the tax is not damages.\n\n**$92,000.** This adds the $80,000 of tax to the $12,000 of penalties. Only the penalties resulted from the breach; the tax was owed anyway.\n\nThe chapter's own example has the same shape: a client whose CPA misses a filing deadline recovers the late-filing penalties, but generally not the tax, which it owed anyway.",
+      "followups": [
+        "Could Grizzly also sue the firm for negligence?",
+        "What must Grizzly prove to win in negligence instead?",
+        "What if Grizzly had never given the firm the payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00080.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests breach of contract as a basis for a client's claim against its CPA, and in particular how damages are measured.\n\nThe engagement letter defines what the CPA promised to do. If the CPA fails to do it, by missing a filing deadline or failing to perform agreed services, the client may sue. To win, the client must prove three things: the contract, the CPA's breach, and resulting damages.\n\nDamages are the loss the breach caused. A good way to find them is to compare where the client ended up with where it would have been if the CPA had performed. Anything the client would have paid in either case is not caused by the breach.\n\n| Amount | Would Grizzly have paid it if the firm had filed on time? | Recoverable? |\n|---|---|---|\n| $6,000 fee | Yes | No |\n| $80,000 tax | Yes | No |\n| $12,000 penalties | No | Yes |\n\nThe firm promised to prepare the return and file it, with the $80,000 payment Grizzly gave it, by the due date. It filed and paid three months late, which is the breach. The penalties exist only because of that delay, so they are Grizzly's damages. The tax and the fee would have been paid anyway.\n\nThat is why Grizzly can most likely recover $12,000. See [Breach of Contract](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#breach-of-contract).",
+      "followups": [
+        "How is a negligence claim different from breach of contract?",
+        "Can an engagement letter limit the firm's liability here?",
+        "What defenses could the firm raise against Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00080.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the promise.** The engagement required the firm to prepare Grizzly's return and file it, with the payment, by the due date.\n2. **Confirm the breach.** The firm filed the return and sent the payment three months after the due date.\n3. **Picture full performance.** Had the firm filed on time, Grizzly would have paid the $6,000 fee and the $80,000 of tax: $6,000 + $80,000 = $86,000.\n4. **Total what actually happened.** Grizzly paid the fee, the tax, and the IRS penalties: $6,000 + $80,000 + $12,000 = $98,000.\n5. **Take the difference.** $98,000 - $86,000 = $12,000. That is the loss the breach caused.\n6. **Answer.** Grizzly can most likely recover $12,000.\n\nOn the exam, test each amount in a damages question with one question: would the client have paid it if the CPA had done the job right? Whatever passes that test, such as the tax or the fee, stays out of damages.",
+      "followups": [
+        "What if the penalties had been only for late filing?",
+        "Would fraud by the firm change what Grizzly recovers?",
+        "What if Grizzly's own delay caused part of the lateness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00080.mcq-explain-choices": 2,
+    "MCQ-REG-00080.mcq-concept": 2,
+    "MCQ-REG-00080.mcq-steps": 2
+  }
+}

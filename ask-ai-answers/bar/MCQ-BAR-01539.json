@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01539",
+  "hash": "fc0904242e5f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01539.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. The set is a business, so Grizzly applies the acquisition method, and goodwill is the price less the fair value of the identifiable net assets, liabilities included.\n\n**$0.** This treats the purchase as an asset acquisition, which recognizes no goodwill. But the screen test is not met: the plant, the largest asset, holds well under substantially all of the fair value, and the assets are not similar. With inputs and a substantive process carried out by the workforce, the set is a business.\n\n**$280,000.** This recognizes the $120,000 assembled workforce as a separate asset: $2,400,000 - ($2,000,000 + $120,000). A workforce arises from no contract and cannot be sold or transferred apart from the business, so it meets neither the contractual-legal nor the separability criterion. Its value stays in goodwill.\n\n**$300,000.** This counts the plant, equipment, and customer contracts ($2,100,000) but leaves out the $100,000 of warranty obligations Grizzly assumes. Liabilities assumed reduce the identifiable net assets, which increases goodwill.\n\n**$400,000.** This is the answer. Identifiable net assets are $1,000,000 + $600,000 + $500,000 - $100,000 = $2,000,000, and goodwill is $2,400,000 - $2,000,000 = $400,000.\n\nThe $50,000 of legal fees appears in none of the choices because it is expensed in a business combination. Had the set been an asset acquisition, the fees would have been capitalized as part of the assets' cost instead.",
+      "followups": [
+        "What if the plant held 95% of the fair value?",
+        "How are the legal fees treated in an asset acquisition?",
+        "Why are customer contracts recognized apart from goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01539.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the threshold of ASC 805: whether the acquired set is a business. Only a business is accounted for with the acquisition method, which can produce goodwill.\n\nThe idea is that a business is more than a pile of assets. It has inputs plus the processes that turn them into outputs. If the buyer is really buying one asset, or a group of similar ones, it is an asset acquisition.\n\nThe rule has two steps:\n\n1. **Screen test.** If substantially all of the fair value of the gross assets acquired is concentrated in a single identifiable asset or a group of similar identifiable assets, the set is not a business.\n2. **Input and substantive process.** If the screen is not met, the set is a business only if it includes, at a minimum, an input and a substantive process that together significantly contribute to the ability to create outputs.\n\nApplied here: the fair value is spread over a plant, equipment, and customer contracts, so the screen is not met. The workforce carries out the production process, a substantive process applied to the plant and equipment. The set is a business, so Grizzly recognizes the identifiable assets and liabilities at fair value and goodwill as the residual: $2,400,000 - ($2,100,000 - $100,000) = $400,000. The assembled workforce is not recognized separately; its value is part of goodwill. The $50,000 of legal fees is expensed.\n\nThe chapter's decision chart and comparison table are in [Business or Asset Acquisition?](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-or-asset-acquisition).",
+      "followups": [
+        "What counts as a group of similar identifiable assets?",
+        "How is cost allocated in an asset acquisition?",
+        "Is in-process R&D treated differently in an asset acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01539.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the screen test.** The fair value is spread over a plant ($1,000,000), equipment ($600,000), and customer contracts ($500,000). No single asset or group of similar assets holds substantially all of it, so the screen is not met.\n2. **Test for a business.** The set has inputs (the plant and equipment) and a substantive process (the workforce's production process). It is a business, so use the acquisition method.\n3. **Total the identifiable assets.** $1,000,000 + $600,000 + $500,000 = $2,100,000. The workforce is not identifiable, so leave its $120,000 out.\n4. **Subtract the liabilities assumed.** $2,100,000 - $100,000 = $2,000,000 of identifiable net assets.\n5. **Compute goodwill.** $2,400,000 - $2,000,000 = $400,000.\n6. **Set aside the fees.** The $50,000 of legal fees is expensed and does not affect goodwill.\n\nGoodwill is $400,000. On the exam, settle whether the set is a business before you compute anything, because that decides whether goodwill can exist at all.",
+      "followups": [
+        "Would goodwill change if Grizzly paid $2,000,000 instead?",
+        "Where does the assembled workforce's value end up?",
+        "How would the warranty obligations be measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01539.mcq-explain-choices": 1,
+    "MCQ-BAR-01539.mcq-concept": 1,
+    "MCQ-BAR-01539.mcq-steps": 1
+  }
+}

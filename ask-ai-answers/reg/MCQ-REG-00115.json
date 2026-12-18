@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00115",
+  "hash": "d9258c6ca23a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00115.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,800. When no fee was agreed, the principal owes the reasonable value of the agent's services, here the customary 6% commission of $12,000, plus reimbursement of the $800 Dana spent on authorized advertising: $12,000 + $800 = $12,800.\n\n**$800.** This reimburses the ads but treats Dana as a volunteer because no fee was set. An agency needs no agreed fee, and an agent can work for free, but Dana is a professional broker who earns her living on commissions. When no compensation was agreed for such an agent, the principal owes the reasonable value of her services.\n\n**$12,000.** This is the reasonable commission, 6% × $200,000 = $12,000, but it leaves out the $800 of advertising. Bear authorized the ads, so its duty of reimbursement covers them.\n\n**$12,800.** This is the answer. The reasonable value of Dana's services is what brokers in the area customarily charge: 6% × $200,000 = $12,000. Add the $800 of authorized advertising, which Bear must reimburse: $12,000 + $800 = $12,800.\n\n**$20,800.** This uses the 10% Dana asked for after the sale: 10% × $200,000 = $20,000, plus $800. Bear never agreed to 10%, and a fee named only after the work is done is not agreed compensation. Without an agreement, the measure is reasonable value, which the 6% custom shows.",
+      "followups": [
+        "What if Bear and Dana had agreed on a 4% fee?",
+        "Would Bear owe for ads it never authorized?",
+        "What other duties does Bear owe Dana as principal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00115.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the principal's duties to compensate and reimburse an agent.\n\nAn agency needs no consideration, so an agent can work for free, as a friend running an errand does. But that does not mean every agent with no agreed fee is a volunteer. A principal must pay the agreed compensation or, when none was agreed, the reasonable value of the agent's services. It must also reimburse authorized expenses the agent pays while acting for it.\n\n| Duty | Rule | Dana |\n|---|---|---|\n| Compensation | Agreed amount, or the reasonable value of the services if none was agreed | No fee agreed; the customary 6% commission measures reasonable value: $12,000 |\n| Reimbursement | Repay authorized expenses | $800 of authorized advertising |\n\nDana is a professional broker who earns her living on commissions, so she did not act for free, and the local custom of a 6% commission on such sales shows what her services were worth. Her after-the-fact request for 10% is not an agreement, so it does not set the fee. Bear owes 6% × $200,000 = $12,000 for her services and $800 for the ads, $12,800 in all. See [The Principal's Duties](/reg/business-law/agency#the-principals-duties).",
+      "followups": [
+        "When does a principal have to indemnify an agent?",
+        "What does the duty of cooperation mean for Bear?",
+        "Could Dana have been an agent with no fee at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00115.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for an agreed fee.** Bear and Dana never discussed one. Dana's request for 10% came after the sale, and Bear never agreed to it, so there is no agreed compensation.\n2. **Decide whether Dana worked for free.** She is a professional broker who earns her living on commissions, so she expected to be paid.\n3. **Measure the reasonable value of her services.** Brokers in the area customarily charge 6% on such sales: 6% × $200,000 = $12,000.\n4. **Add authorized expenses.** Bear authorized the advertising, so it must reimburse the $800.\n5. **Total.** $12,000 + $800 = $12,800.\n\nThe answer is $12,800.\n\nOn the exam, when a question gives both a customary rate and a rate one party asks for later, the customary rate usually measures reasonable value. Then check for expenses the principal authorized, which are owed on top.",
+      "followups": [
+        "What if the customary commission had been 5%?",
+        "What if the press had sold for $250,000?",
+        "What if Bear had agreed to 10% before the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00115.mcq-explain-choices": 1,
+    "MCQ-REG-00115.mcq-concept": 1,
+    "MCQ-REG-00115.mcq-steps": 1
+  }
+}

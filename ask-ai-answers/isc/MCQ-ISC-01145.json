@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01145",
+  "hash": "ecd0031d676f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01145.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to understand the part of Grizzly's information system that Bear Co. runs. A user auditor reads a SOC 1® description because AU-C section 402 requires it to understand how its client uses a service organization.\n\n**To decide whether Grizzly should keep using Bear Co.'s service.** That is a business decision for Grizzly's management. Judging the risks of dealing with a service organization is how other specified parties, such as prospective customers, use a SOC 2® report. Grizzly's auditor reads the description for its audit.\n\n**To evaluate whether Bear Co.'s own financial statements are fairly presented.** The SOC 1® report is about Bear Co.'s payroll system as it affects user entities' financial reporting. Bear Co.'s own financial statements are a matter for Bear Co.'s own auditor, and the report does not address them.\n\n**To test whether Bear Co.'s controls operated effectively during the period.** The description is management's account of the system, not evidence that the controls worked. In a Type 2 report, that evidence comes from the service auditor's opinion on operating effectiveness and its tests of controls.\n\n**To understand the part of Grizzly's information system that Bear Co. runs.** This is the answer. Grizzly's payroll is processed outside Grizzly, so part of Grizzly's information system runs at Bear Co. The description tells the user auditor what the service is, the classes of transactions, how they are processed and reported, the controls, and the CUECs Grizzly must perform itself. That understanding is what AU-C section 402 requires.\n\nThe 2,300 employees do not affect the answer.",
+      "followups": [
+        "Which CUECs might Grizzly's auditor need to consider?",
+        "How do other specified parties use a SOC 2® description?",
+        "Why does the description set the scope of the opinions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01145.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who relies on the description and why. Service organization management writes the description, but it writes it for readers outside the service organization, and each reads it for a different purpose.\n\n- **User entities** read it to understand the service, the risks it creates for them, and the CUECs they must perform.\n- **User auditors** read a SOC 1® description to understand the part of their client's information system that runs at the service organization, as AU-C section 402 requires.\n- **Other specified parties** of a SOC 2® report, such as business partners, prospective customers, and regulators, use it to judge the risks of dealing with the service organization.\n\nFor all of them the description also sets the scope, because the opinions on design and operating effectiveness cover the controls it states.\n\nHere, Grizzly Inc. is a user entity and its external auditor is a user auditor. Grizzly's payroll runs through Bear Co.'s system, so part of Grizzly's information system, the part that calculates pay and produces payroll records, sits at Bear Co. The auditor must understand that part to audit Grizzly's payroll amounts, and the description is where it gets that understanding. Whether Bear Co.'s controls operated effectively is answered by the service auditor's Type 2 opinion and tests, not by the description.\n\nThe chapter covers these readers in [What the Description Is and Who Relies on It](/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it).",
+      "followups": [
+        "Can a prospective customer use a SOC 1® report?",
+        "What does the description tell user entities they must do?",
+        "Why should the service auditor not draft the description?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01145.mcq-explain-choices": 1,
+    "MCQ-ISC-01145.mcq-concept": 1
+  }
+}

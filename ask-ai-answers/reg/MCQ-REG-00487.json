@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00487",
+  "hash": "13b70f14727d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00487.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,600. Only the premium the FLSA requires counts as qualified overtime: the \"half\" in time and a half. Leo's regular rate is $24, so the premium is $12 an hour, and 300 × $12 = $3,600. His MAGI of $80,000 is below the $150,000 phase-out threshold.\n\n**$3,600.** This is the answer. Leo's $36 overtime rate is $24 of regular pay plus a $12 premium, and the premium is what the deduction covers.\n\n**$7,200.** This deducts the regular-rate part of the overtime pay: 300 × $24 = $7,200. That part is ordinary pay for the hours worked, the same rate Leo earns for any hour. Only the half-time premium is qualified overtime.\n\n**$10,800.** This deducts all of the overtime pay: 300 × $36 = $10,800. The deduction covers only the FLSA premium, which is one third of time-and-a-half pay.\n\n**$12,500.** This is the annual cap for a single filer, not the deduction. The cap limits qualified overtime but does not replace it, and Leo's $3,600 is well under it.\n\nThe $2,000 year-end bonus is there to distract: it is ordinary wages. The $3,600 also stays in gross income and is still subject to Social Security and Medicare taxes; the deduction affects only income tax.",
+      "followups": [
+        "What if the overtime were required only by Leo's union contract?",
+        "What if Leo were exempt from the FLSA overtime rules?",
+        "Can a married employee claim this on a separate return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00487.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "For 2025 through 2028, an employee may deduct qualified overtime compensation, up to $12,500 ($25,000 MFJ). The deduction does not cover all overtime pay. It covers only the premium the Fair Labor Standards Act requires: in time and a half, the \"half.\"\n\nEach of Leo's overtime hours has two pieces:\n\n| Piece of the $36 overtime rate | Amount | Qualified overtime? |\n|---|---:|---|\n| Regular rate | $24 | No |\n| FLSA premium, half the regular rate | $12 | Yes |\n\nThe regular-rate piece is what Leo earns for any hour, so it is ordinary pay. Overtime paid only because of state law, a union contract, or employer policy does not count, nor does any premium above the FLSA half-time amount, and an employee exempt from the FLSA overtime rules gets no deduction.\n\nThe deduction is reduced by $100 for every $1,000 of MAGI over $150,000 ($300,000 MFJ), and married taxpayers must file jointly. It is subtracted from AGI, in addition to the standard or itemized deduction. The pay itself stays in gross income and is still subject to Social Security and Medicare taxes.\n\nLeo's premium is 300 × $12 = $3,600, under the cap, and his $80,000 of MAGI is below $150,000, so he deducts $3,600. See [Qualified Tips and Qualified Overtime (2025-2028)](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-tips-and-qualified-overtime-2025-2028).",
+      "followups": [
+        "How does the exam treat a stated salary?",
+        "Does this deduction reduce Leo's AGI?",
+        "What if Leo's employer paid double time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00487.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the overtime is FLSA overtime.** Leo is covered by the FLSA, and the hours are ones it requires to be paid at time and a half.\n2. **Split the overtime rate.** $36 = $24 regular rate + $12 premium. Check: $24 × 1.5 = $36.\n3. **Compute the premium.** 300 hours × $12 = $3,600.\n4. **Apply the cap.** $3,600 is under the $12,500 single cap.\n5. **Apply the phase-out.** MAGI of $80,000 is below $150,000, so there is no reduction.\n6. **Leave out the bonus.** It is ordinary wages.\n\nThe answer is $3,600. On the exam, a quick check: qualified overtime is one third of time-and-a-half pay. Here $10,800 ÷ 3 = $3,600.",
+      "followups": [
+        "What if Leo worked 500 overtime hours?",
+        "What if Leo's MAGI were $175,000?",
+        "What if Leo's regular rate were $40 an hour?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00487.mcq-explain-choices": 1,
+    "MCQ-REG-00487.mcq-concept": 1,
+    "MCQ-REG-00487.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00290",
+  "hash": "5ab7a477ea0b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00290.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is obtaining legal advice on how to proceed. When the auditor suspects that management or those charged with governance are involved in noncompliance, it goes to the next higher level of authority, and when there is none, it considers obtaining legal advice. Sloth's founder is both management and the whole board, so no one sits above him.\n\n**Reporting the matter directly to the state's taxing authority.** The state is the party harmed, but the auditor's duty of confidentiality ordinarily prevents reporting to outside parties. No law, regulation, or type of engagement described here creates an exception.\n\n**Communicating the matter to Sloth's CFO instead of the founder.** The CFO reports to the founder, so this goes down the chain, not up. The rule sends the matter to a level of authority above the people involved, and the CFO has no power over the founder's conduct.\n\n**Obtaining legal advice on how to proceed.** This is the answer. With the person involved at the top and no audit committee or other body above him, legal advice helps the auditor decide what to do next.\n\n**Holding the matter for the written communications after the audit.** Noncompliance the auditor believes is intentional and material is communicated as soon as practicable, not held for routine end-of-audit communications.\n\nThe auditor also reconsiders the founder's integrity and the reliability of every representation he has made, and considers whether to withdraw from the engagement.",
+      "followups": [
+        "Would an audit committee change the auditor's next step?",
+        "How does this affect the founder's written representations?",
+        "When could the auditor report this to the state?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00290.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where the auditor takes noncompliance when the people it would normally tell are the ones involved.\n\nThe rule climbs a ladder. The auditor communicates noncompliance, other than clearly inconsequential matters, to those charged with governance, and does so as soon as practicable when it believes the noncompliance is intentional and material. If it suspects that management or those charged with governance are involved, it goes to the next higher level of authority, such as the audit committee. If there is no higher level, the auditor considers obtaining legal advice.\n\n| Who appears involved | Where the auditor goes |\n|---|---|\n| No one in management or governance | Those charged with governance |\n| Management, with an audit committee above it | The audit committee, as soon as practicable if intentional and material |\n| The top of the entity, with no higher level | Consider obtaining legal advice |\n\nThroughout, confidentiality ordinarily keeps the matter inside the entity. The exceptions come from law, regulation, or the type of engagement, not from the lack of anyone inside to tell.\n\nSloth Security sits on the last row. Its founder is both management and its only director, and he intentionally underreported sales tax collections for two years. There is no audit committee to go to, and the CFO reports to the founder. So the auditor considers obtaining legal advice, and it reconsiders the founder's integrity and his representations. See [Inside the Entity](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#inside-the-entity).",
+      "followups": [
+        "Is sales tax law a direct-effect law for Sloth?",
+        "How would Section 10A apply if Sloth were an issuer?",
+        "How does the founder's conduct affect the rest of the audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00290.mcq-explain-choices": 1,
+    "MCQ-AUD-00290.mcq-concept": 1,
+    "MCQ-AUD-00290.mcq-remember": 1
+  }
+}

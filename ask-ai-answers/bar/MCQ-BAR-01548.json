@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01548",
+  "hash": "85d3de6a9e87",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01548.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. Goodwill is the residual: the consideration transferred less the fair value of the identifiable net assets. Goodwill the acquiree recorded from its own earlier purchases is not an identifiable asset, so it is neither counted nor carried over.\n\n**$150,000.** This counts Polar's $150,000 of recorded goodwill as an identifiable asset: identifiable net assets of $1,600,000 - $400,000 + $150,000 = $1,350,000, and $1,500,000 - $1,350,000 = $150,000. Goodwill cannot be separated and sold, and it arises from no contractual or legal right, so Bear measures new goodwill instead.\n\n**$300,000.** This is the answer. Identifiable net assets at fair value are $1,600,000 - $400,000 = $1,200,000, and goodwill is $1,500,000 - $1,200,000 = $300,000.\n\n**$450,000.** This keeps Polar's $150,000 of goodwill and adds the $300,000 residual on top. The new goodwill already captures everything Bear paid for beyond the identifiable net assets, including whatever Polar's old goodwill represented. Carrying both would count the same value twice.\n\n**$500,000.** This measures goodwill against the carrying amounts of Polar's net assets: $1,500,000 - ($1,400,000 - $400,000). Goodwill is the excess over the fair value of the identifiable net assets, so the $200,000 write-up of the assets reduces it.\n\nBear records the $1,600,000 of identifiable assets, the $400,000 of liabilities, and $300,000 of goodwill; Polar's old goodwill does not appear in Bear's consolidated statements.",
+      "followups": [
+        "Is goodwill amortized after the acquisition?",
+        "What if Bear bought only 80% of Polar?",
+        "Can Bear ever record its own internally generated goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01548.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what goodwill is and how it is measured.\n\nThe idea: goodwill is what the acquirer pays for the business as a whole beyond the assets and liabilities it can identify one by one, such as expected synergies and the assembled workforce. Because it is a leftover, it is measured fresh in each acquisition.\n\nThe rule:\n\nGoodwill = consideration transferred + fair value of any NCI + fair value of any previously held interest - fair value of identifiable net assets.\n\nTwo consequences follow. First, only identifiable assets and liabilities enter the calculation, at fair value; the acquiree's book values do not matter. Second, goodwill the acquiree recorded in an earlier acquisition is not identifiable, so it is not recognized: the acquirer's new goodwill takes its place. Goodwill arises only in a business combination, is not amortized by a public business entity, and is tested for impairment at least annually.\n\nApplied to Bear: there is no NCI or previously held interest. Polar's identifiable net assets at fair value are $1,600,000 - $400,000 = $1,200,000, so goodwill is $1,500,000 - $1,200,000 = $300,000. Polar's $150,000 of old goodwill and the $1,000,000 book value of its net assets play no part.\n\nThe chapter gives the formula and the rules for goodwill in [Goodwill](/bar/technical-accounting-combinations-and-reporting/business-combinations#goodwill).",
+      "followups": [
+        "How do private companies account for goodwill afterward?",
+        "How does an NCI change the goodwill formula?",
+        "What is a bargain purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01548.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the consideration.** $1,500,000 in cash, with no NCI and no previously held interest.\n2. **Use fair values, not carrying amounts.** Identifiable assets $1,600,000; liabilities $400,000.\n3. **Drop Polar's recorded goodwill.** It is not an identifiable asset, so the $150,000 stays out.\n4. **Compute identifiable net assets.** $1,600,000 - $400,000 = $1,200,000.\n5. **Compute goodwill.** $1,500,000 - $1,200,000 = $300,000.\n\nGoodwill is $300,000. On the exam, cross out any goodwill on the acquiree's balance sheet before you total its net assets.",
+      "followups": [
+        "What if Polar's assets were worth only $1,400,000?",
+        "How would a private company report this goodwill later?",
+        "Would an unrecorded customer list change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01548.mcq-explain-choices": 1,
+    "MCQ-BAR-01548.mcq-concept": 1,
+    "MCQ-BAR-01548.mcq-steps": 1
+  }
+}

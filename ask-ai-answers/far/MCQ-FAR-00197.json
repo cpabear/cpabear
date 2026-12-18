@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00197",
+  "hash": "dbd494799461",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00197.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,400: the $2,400 factor's fee plus the $1,000 recourse liability. The holdback is not a cost, because the factor will pay it back.\n\n**$0.** This treats the transfer as a secured borrowing because Grizzly gave recourse, with the fee recorded as interest. Recourse alone does not make a transfer a borrowing. This transfer meets all three conditions for a sale, so Grizzly removes the receivables and recognizes a loss.\n\n**$2,400.** This is the factor's fee alone: $80,000 × 3% = $2,400. Because Grizzly sold with recourse, it must also record its recourse obligation as a liability at fair value. That adds $1,000 to the loss.\n\n**$3,400.** This is the answer: $2,400 + $1,000 = $3,400. Grizzly gives up $80,000 of receivables and receives $69,600 of cash ($80,000 - $2,400 - $8,000) and an $8,000 receivable from the factor, while taking on a $1,000 liability. Net, it receives $69,600 + $8,000 - $1,000 = $76,600, which is $3,400 short of $80,000.\n\n**$11,400.** This treats the $8,000 holdback as part of the loss: $2,400 + $8,000 + $1,000 = $11,400. The holdback, 10% of $80,000, covers returns and allowances, and the factor will pay it once the accounts are settled. Grizzly records it as an amount due from the factor, an asset.\n\n```journal\nOct 1, Year 2\nDr. Cash[a] 69,600\nDr. Due from factor[a] 8,000\nDr. Loss on sale of receivables[lo] 3,400\nCr. Accounts receivable[a] 80,000\nCr. Recourse liability[l] 1,000\n```",
+      "followups": [
+        "What if the factoring were without recourse?",
+        "What happens to the holdback when returns come in?",
+        "How would a secured borrowing be recorded instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00197.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests factoring receivables with recourse when the transfer qualifies as a sale.\n\nIn **factoring**, a company sells receivables to a finance company, the factor. **Without recourse**, the factor bears the credit risk. **With recourse**, the seller must reimburse the factor for accounts that prove uncollectible. A transfer with recourse is still a sale if the seller gives up control: the receivables are legally isolated, the factor can pledge or exchange them, and the seller keeps no effective control.\n\nWhen a factoring is a sale, the seller:\n\n- removes the receivables at their carrying amount;\n- records the cash received, net of the factor's fee and any holdback;\n- records the holdback as an amount **due from the factor**, since it will be paid once the accounts are settled;\n- records any **recourse obligation as a liability at fair value**, which increases the loss.\n\nThe loss is what the seller gave up less what it got:\n\n| Item | Amount |\n|---|---:|\n| Receivables given up | $80,000 |\n| Cash received ($80,000 - $2,400 fee - $8,000 holdback) | (69,600) |\n| Due from factor | (8,000) |\n| Recourse liability taken on | 1,000 |\n| **Loss on sale** | **$3,400** |\n\nIn short, the loss is the fee plus the recourse liability: $2,400 + $1,000 = $3,400. See [Transfers of Receivables](/far/assets/cash-and-receivables#transfers-of-receivables).",
+      "followups": [
+        "When would recourse make the transfer a borrowing?",
+        "How does factoring differ from assigning receivables?",
+        "Why isn't the holdback part of the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00197.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide sale or borrowing.** The transfer meets all three conditions, so it is a sale, despite the recourse.\n2. **Compute the fee.** $80,000 × 3% = $2,400.\n3. **Compute the holdback.** $80,000 × 10% = $8,000, recorded as due from the factor. It is not a cost.\n4. **Compute the cash received.** $80,000 - $2,400 - $8,000 = $69,600.\n5. **Record the recourse obligation.** A $1,000 liability at fair value.\n6. **Compute the loss.** Receivables given up less net value received: $80,000 - ($69,600 + $8,000 - $1,000) = $80,000 - $76,600 = $3,400.\n\nOn the exam, a factoring loss is the fee plus the recourse liability, if any. A holdback is only a timing difference in when the cash arrives.",
+      "followups": [
+        "What if the recourse liability's fair value were $2,500?",
+        "What if the factor held back 5% instead?",
+        "Is the factor's fee ever recorded as interest expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00197.mcq-explain-choices": 1,
+    "MCQ-FAR-00197.mcq-concept": 1,
+    "MCQ-FAR-00197.mcq-steps": 1
+  }
+}

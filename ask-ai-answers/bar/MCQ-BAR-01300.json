@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01300",
+  "hash": "931eb812970d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01300.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000; $84,000. The two methods differ only in fixed manufacturing overhead: absorption costing puts it in inventory, and variable costing expenses it as incurred.\n\n**$48,000; $84,000.** The absorption amount is right, but the variable costing amount leaves out the $4 of variable manufacturing overhead: 3,000 × ($10 + $6) = $48,000. Variable overhead is a product cost under both methods; only fixed overhead is a period cost under variable costing.\n\n**$60,000; $84,000.** This is the answer. Ending inventory is 20,000 - 17,000 = 3,000 units. Under variable costing each costs $10 + $6 + $4 = $20, or $60,000 in all. Under absorption costing each also carries $160,000 ÷ 20,000 = $8 of fixed overhead, for $28, or $84,000.\n\n**$66,000; $90,000.** This adds the $2 variable selling cost to each unit under both methods: 3,000 × $22 and 3,000 × $30. Selling costs, fixed or variable, are period costs under both methods.\n\n**$84,000; $60,000.** This swaps the two. Absorption costing carries more costs in inventory, so its amount is the higher one.\n\nThe $24,000 difference between the two inventories, 3,000 × $8, is the fixed overhead that absorption costing defers to a later year. It is also how much higher absorption income is than variable costing income in Year 1.",
+      "followups": [
+        "What is Sun Bear's Year 1 income under each method?",
+        "Why does GAAP require absorption costing?",
+        "How do the two income statement formats differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01300.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the one difference between absorption costing and variable costing: the treatment of fixed manufacturing overhead.\n\nThe idea: both methods put direct materials, direct labor, and variable manufacturing overhead into inventory, and both expense all selling and administrative costs. Absorption costing also treats fixed manufacturing overhead as a product cost, spread over the units produced, so part of it sits in ending inventory until the goods are sold. Variable costing treats fixed overhead as a period cost and expenses all of it in the year incurred.\n\nThe rule: variable product cost = direct materials + direct labor + variable overhead. Absorption product cost = variable product cost + fixed overhead per unit. GAAP requires absorption costing for external reports; variable costing is for internal use.\n\nApplied to Sun Bear: the variable product cost is $10 + $6 + $4 = $20. Fixed overhead is $160,000 ÷ 20,000 = $8 a unit, so the absorption cost is $28. The 3,000 units left at year-end are carried at $60,000 under variable costing and $84,000 under absorption costing. The $24,000 difference is fixed overhead that absorption costing defers to Year 2. The $2 variable selling cost and the $100,000 of fixed selling and administrative cost stay out of inventory under both.\n\nThe chapter's section [Absorption Costing and Variable Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing) compares the two methods.",
+      "followups": [
+        "What happens to the deferred $24,000 when the units sell?",
+        "Is variable overhead ever a period cost?",
+        "Which method do managers use for CVP analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01300.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ending inventory in units.** 20,000 produced - 17,000 sold = 3,000 units, with no beginning inventory.\n2. **Variable costing unit cost.** $10 + $6 + $4 = $20. Leave out fixed overhead and all selling costs.\n3. **Variable costing inventory.** 3,000 × $20 = $60,000.\n4. **Fixed overhead per unit.** $160,000 ÷ 20,000 units produced = $8.\n5. **Absorption costing unit cost.** $20 + $8 = $28.\n6. **Absorption costing inventory.** 3,000 × $28 = $84,000.\n7. **Check the order.** The question asks for variable costing first: $60,000; $84,000.\n\nThe answer is $60,000; $84,000. On the exam, divide fixed overhead by units produced, not units sold, and keep every selling cost out of inventory.",
+      "followups": [
+        "What is absorption income minus variable income here?",
+        "What if Sun Bear had sold all 20,000 units?",
+        "Why divide fixed overhead by units produced?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01300.mcq-explain-choices": 1,
+    "MCQ-BAR-01300.mcq-concept": 1,
+    "MCQ-BAR-01300.mcq-steps": 1
+  }
+}

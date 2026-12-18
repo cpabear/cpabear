@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00642",
+  "hash": "85f825b616c4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00642.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. To the group, the land was bought for $100,000 and sold to an outsider for $150,000, so the consolidated gain in Year 3 is $150,000 - $100,000 = $50,000.\n\n**$20,000.** This is the gain Polar recorded in its own books: $150,000 - $130,000. Polar's $130,000 cost includes Bear's $30,000 intercompany gain, which the group never recognized. To the group, the land still cost the original $100,000.\n\n**$30,000.** This is only the intercompany gain deferred since Year 1. It is realized now that the land has left the group, but the group also earns the $20,000 by which the land rose in value after Polar bought it.\n\n**$44,000.** This realizes only 80% of the deferred gain: $20,000 + 80% × $30,000 = $20,000 + $24,000. Intercompany profit is eliminated in full and realized in full. The sale was downstream, so all of the deferred $30,000 belongs to Bear, and all of it is realized when the land is sold outside the group.\n\n**$50,000.** This is the answer. The worksheet keeps Polar's $20,000 gain and adds the $30,000 deferred since Year 1: $20,000 + $30,000 = $50,000, which equals $150,000 - $100,000.\n\nThe 80% ownership is there to distract. It never changes how much intercompany gain is eliminated or later realized.",
+      "followups": [
+        "How is the $30,000 handled in the Year 2 worksheet?",
+        "Where is the land reported in the Year 2 consolidated balance sheet?",
+        "What if Polar had sold the land for $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00642.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A sale between affiliates does not change who owns the asset from the group's point of view, so the group cannot record a gain on it. The gain waits until the asset leaves the group.\n\nThe rule for intercompany land: eliminate the unrealized gain in the year of the sale, and keep the land at its original cost to the group. Each later year's worksheet repeats the elimination, charging the gain to the seller's beginning retained earnings (or, if the parent uses the equity method, to its investment account). When the buyer sells the land to an outside party, the deferred gain is realized, and the consolidated gain is the outside price less the group's original cost.\n\nThe two views of this land over its life:\n\n| Year | Gain in the companies' books | Gain in the consolidated statements |\n|---|---:|---:|\n| Year 1: Bear sells to Polar for $130,000 | $30,000 (Bear) | $0 |\n| Year 3: Polar sells to an outsider for $150,000 | $20,000 (Polar) | $50,000 |\n| Total | $50,000 | $50,000 |\n\nOver the whole life of the land, the totals match: the group earns $50,000 either way. Consolidation only moves Bear's $30,000 from Year 1, when nothing happened from the group's point of view, to Year 3, when the land was actually sold. The answer is $150,000 - $100,000 = $50,000. See [Intercompany Land and Depreciable Assets](/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-land-and-depreciable-assets).",
+      "followups": [
+        "What journal entry eliminates the gain in Year 1?",
+        "Why does the elimination hit retained earnings in later years?",
+        "Would an upstream land sale change the Year 3 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00642.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the group's cost.** The land cost Bear $100,000 when the group first bought it. The Year 1 sale to Polar was within the group, so that cost does not change.\n2. **Find the outside price.** Polar sold the land to an unrelated buyer for $150,000 in Year 3.\n3. **Compute the consolidated gain.** $150,000 - $100,000 = $50,000.\n4. **Check it from the companies' books.** Polar's gain: $150,000 - $130,000 = $20,000. Bear's Year 1 gain, eliminated until now: $130,000 - $100,000 = $30,000. Together: $20,000 + $30,000 = $50,000.\n\nThe consolidated gain is $50,000.\n\nOn the exam, for any asset that moved within the group, measure the consolidated gain from the group's original cost to the outside price. The intercompany price in between drops out, and so does the ownership percentage.",
+      "followups": [
+        "What if Polar had not sold the land in Year 3?",
+        "How does an intercompany sale of equipment differ from land?",
+        "Does the Year 3 gain affect the noncontrolling interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00642.mcq-explain-choices": 1,
+    "MCQ-FAR-00642.mcq-concept": 1,
+    "MCQ-FAR-00642.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00308",
+  "hash": "455d603ab3c8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00308.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Once Bear's plan limits the trademark's life, the trademark is finite-lived. It passes the impairment test, so its $120,000 carrying amount is amortized over the 8 years Bear will use it.\n\n**$0.** This keeps treating the trademark as indefinite-lived. Each period Bear reassesses whether the life is still indefinite, and its plan to stop using the trademark at the end of Year 10 now limits the life. The trademark is finite-lived and is amortized.\n\n**$12,000.** This amortizes over the 10 years left on the registration: $120,000 ÷ 10. Bear will use the trademark for only 8 years, and an intangible is amortized over the shorter of its legal life and its useful life.\n\n**$15,000.** This is the answer. The impairment test finds fair value of $140,000 above the $120,000 carrying amount, so there is no loss. Amortization is $120,000 ÷ 8 = $15,000 a year, starting in Year 3.\n\n**$17,500.** This writes the trademark up to its $140,000 fair value before amortizing it: $140,000 ÷ 8. An impairment test can only reduce the carrying amount. A fair value above it is ignored.",
+      "followups": [
+        "What if fair value on January 1, Year 3, were $100,000?",
+        "Why is the trademark tested for impairment first?",
+        "What other factors can make an intangible's life finite?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00308.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when an indefinite-lived intangible's life becomes finite.\n\nThe idea: an indefinite-lived intangible is not amortized because nothing limits how long it will produce cash flows. Bear reassesses that every period. When something does limit the life, here Bear's own decision to phase out the product line, the asset becomes finite-lived and starts being amortized.\n\nThe rule has two steps, applied when the life becomes finite:\n\n1. **Test for impairment.** As an indefinite-lived intangible, the trademark is tested by comparing its carrying amount with its fair value. A fair value of $140,000 exceeds the $120,000 carrying amount, so there is no loss. The test never writes an asset up.\n2. **Amortize prospectively.** Spread the carrying amount over the remaining useful life, the shorter of the useful life and the legal life. Bear will use the trademark for 8 years, and the registration has 10 years left, so the period is 8 years.\n\nYear 3 amortization is $120,000 ÷ 8 = $15,000. The years Bear did not amortize are not restated, because the change is applied prospectively. See [Indefinite-Lived Intangibles and Goodwill](/far/assets/intangible-assets#indefinite-lived-intangibles-and-goodwill).",
+      "followups": [
+        "How is an indefinite-lived intangible's impairment loss measured?",
+        "What happens if the trademark's value later drops?",
+        "How does this differ from goodwill at a public company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00308.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether the life is still indefinite.** Bear's plan to stop using the trademark at the end of Year 10 limits its life, so it is now finite-lived.\n2. **Test for impairment first.** Compare the carrying amount, $120,000, with fair value, $140,000. Fair value is higher, so there is no loss, and the trademark stays at $120,000. It is not written up.\n3. **Find the amortization period.** Shorter of the 8 years Bear will use the trademark (Years 3 through 10) and the 10 years left on the registration: 8 years.\n4. **Compute Year 3 amortization.** $120,000 ÷ 8 = $15,000.\n\nOn the exam, when a life turns finite, the order is always the same: an impairment test, then prospective amortization of whatever carrying amount survives the test.",
+      "followups": [
+        "What is the carrying amount at December 31, Year 4?",
+        "Would Bear restate the years it did not amortize?",
+        "How does Bear record Year 3 amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00308.mcq-explain-choices": 1,
+    "MCQ-FAR-00308.mcq-concept": 1,
+    "MCQ-FAR-00308.mcq-steps": 1
+  }
+}

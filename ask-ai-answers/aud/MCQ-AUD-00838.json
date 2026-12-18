@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00838",
+  "hash": "dc47a281d666",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00838.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Polar's major suppliers now require it to pay cash on delivery. Denial of usual trade credit by suppliers is one of the recognized signs of financial difficulty that may raise substantial doubt.\n\n**Polar paid its annual dividend in stock rather than in cash.** A stock dividend creates no obligation that Polar must pay, and companies issue them for many reasons. On its own it does not signal that Polar cannot meet its obligations. Compare dividends in arrears, cumulative preferred dividends that have been passed over, which are on the list of warning signs.\n\n**Polar has significant related party sales that are properly disclosed.** Related party transactions call for identification and disclosure, and these have been disclosed. Nothing about them suggests Polar cannot pay its debts as they come due.\n\n**Polar postponed a research project until next year to save cash.** Postponing a discretionary project changes the timing of spending. It is not among the conditions that indicate financial difficulty, and cutting or delaying spending can even be part of management's plan to mitigate such conditions. \"To save cash\" makes it sound like trouble, which is the trap.\n\n**Polar's major suppliers now require it to pay cash on delivery.** This is the answer. Suppliers who stop extending the usual credit doubt that Polar can pay later. Paying cash on delivery also drains Polar's liquidity further, since it can no longer use supplier credit to finance its inventory.",
+      "followups": [
+        "What other signs of financial difficulty should I know?",
+        "Does one condition like this create substantial doubt?",
+        "How would the auditor learn about the supplier terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00838.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the conditions and events that may raise substantial doubt about an entity's ability to continue as a going concern. The blueprint asks candidates to identify them, and they fall into four groups:\n\n| Group | Examples |\n|---|---|\n| Negative trends | Recurring operating losses, working capital deficiencies, negative cash flows from operations, adverse key financial ratios |\n| Other signs of financial difficulty | Default on loans, dividends in arrears, denial of usual trade credit by suppliers, the need to restructure debt or sell substantial assets to raise cash |\n| Internal matters | Work stoppages or other labor difficulties, dependence on one project, uneconomic long-term commitments, the need to significantly revise operations |\n| External matters | Legal proceedings or new legislation that could threaten operations, loss of a key franchise, license, or patent, loss of a principal customer or supplier, an uninsured catastrophe |\n\nThe common thread is a threat to the entity's ability to meet its obligations as they come due. No single condition automatically means substantial doubt exists; the auditor considers them in the aggregate, and then management's plans.\n\nPolar's suppliers demanding cash on delivery is a denial of usual trade credit, in the second group. The stock dividend, the disclosed related party sales, and the postponed research project do not threaten Polar's ability to pay; delaying discretionary spending can even be part of a plan to mitigate trouble. So the supplier terms are the condition most likely to raise a question. See [Conditions and Events That May Raise Substantial Doubt](/aud/completing-the-audit-and-reporting/going-concern#conditions-and-events-that-may-raise-substantial-doubt).",
+      "followups": [
+        "How is a stock dividend different from dividends in arrears?",
+        "What happens after conditions like this are identified?",
+        "Can cutting spending help alleviate substantial doubt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00838.mcq-explain-choices": 1,
+    "MCQ-AUD-00838.mcq-concept": 1,
+    "MCQ-AUD-00838.mcq-remember": 1
+  }
+}

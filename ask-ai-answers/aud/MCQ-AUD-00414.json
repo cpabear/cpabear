@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00414",
+  "hash": "20dcb2776d4b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00414.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a batch of invoices posted to the subledger but not to the ledger. A subledger-to-ledger reconciliation compares two records of the same balance, so it finds errors that make them disagree.\n\n**A shipment that the interface never sent to the ERP for invoicing.** A shipment that was never invoiced is in neither the subledger nor the ledger, so the two still agree. Catching it takes a control that starts from shipments, such as a review of shipments with no matching invoice.\n\n**An invoice billed to a customer at an outdated price.** The wrong price flows into both the subledger and the ledger, so the reconciliation shows no difference. Pricing controls address it.\n\n**A batch of invoices posted to the subledger but not to the ledger.** This is the answer. The subledger now shows more receivables than the general ledger control account, and the reconciliation exposes that difference. A manual entry to the control account with no subledger detail would show up the same way.\n\n**A sale approved for a customer that had exceeded its credit limit.** The sale is recorded in both records at the same amount. Whether the customer can pay is a valuation question that credit controls address.",
+      "followups": [
+        "What would catch a shipment that was never invoiced?",
+        "Is the reconciliation preventive or detective?",
+        "What does the controller's review add to the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00414.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a reconciliation can and cannot detect.\n\nA reconciliation compares two records of the same thing and investigates the differences. So it can find only errors that make the two records disagree. Errors that reach both records the same way, or that reach neither, leave them in agreement and pass unnoticed.\n\n| Error | Subledger | Ledger | Reconciliation finds it? |\n|---|---|---|---|\n| Batch posted to the subledger only | In | Not in | Yes |\n| Manual entry to the control account with no subledger detail | Not in | In | Yes |\n| Invoice at an outdated price | Wrong amount | Same wrong amount | No |\n| Sale to an over-limit customer | In | In | No |\n| Shipment never invoiced | Not in | Not in | No |\n\nThat is why a sound order-to-cash process pairs the reconciliation with other controls: pricing controls for accuracy, credit controls for valuation, and a review of shipments with no matching invoice for completeness. In the Bear Co. case, the receivables reconciliation (C6) is effectively designed and implemented, yet it could not catch the unbilled shipments that the lapsed review (C5) was meant to find.\n\nAt Panda, a batch of invoices that reached the subledger but not the ledger makes the two balances differ, so the monthly reconciliation, reviewed by the controller, would detect it. See [Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#risk-and-control-matrix).",
+      "followups": [
+        "Which control covers shipments that were never invoiced?",
+        "How did C5 and C6 work together in the case?",
+        "What makes a reconciliation's review effective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00414.mcq-explain-choices": 1,
+    "MCQ-AUD-00414.mcq-concept": 1,
+    "MCQ-AUD-00414.mcq-remember": 1
+  }
+}

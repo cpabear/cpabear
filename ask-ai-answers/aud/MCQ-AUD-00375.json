@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00375",
+  "hash": "ca63021a6c8d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00375.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is having a clerk enter an order over a customer's limit to see whether it is held. For an automated control, the auditor can reperform it during the walkthrough: try the transaction the control should stop and see whether the system stops it.\n\n**Having a clerk enter an order over a customer's limit to see whether it is held.** This is the answer. The credit manager has described what the ERP does. Watching the ERP hold an order that would take a customer over its limit shows the auditor directly that the system enforces the control, which corroborates her description.\n\n**Asking the credit manager's assistant how the credit limit check works.** This is more inquiry. A second person's description of the same control tells the auditor what another employee believes, not what the system does, so it does not corroborate the first.\n\n**Reading Kodiak's credit policy, which describes the credit limit check.** A policy shows how the control was meant to work. It does not show that the ERP is actually set up to hold orders over the limit.\n\n**Agreeing a sample of customers' credit limits to the credit manager's written approvals.** This is real evidence, but about a different control: whether the limits in the customer master file were authorized. It says nothing about whether the ERP holds orders that exceed those limits.",
+      "followups": [
+        "How would the auditor corroborate a manual control instead?",
+        "Who should be able to change customers' credit limits?",
+        "Could this procedure also test operating effectiveness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00375.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a walkthrough corroborates what people say about a control.\n\nA walkthrough starts with inquiry, since the people who do the work describe what they do. But inquiry shows only what people believe or intend. So at each control point, the auditor asks what the control requires and then corroborates the answer in one of three ways:\n\n- **Inspect** the evidence that the control was performed for the transaction being walked through\n- **Observe** the control being performed\n- **Reperform** it\n\nFor an automated control, reperformance can mean trying to enter a transaction the control should stop, such as an order over a credit limit or an unauthorized price change, and seeing whether the system stops it. That is direct evidence that the configured control exists and works as described, which is what the auditor needs to conclude on design and implementation.\n\nAt Kodiak, the ERP should hold any order that would take a customer over its credit limit until the credit manager releases it. Entering such an order and seeing it held corroborates her description. A second inquiry, a policy document, and a test of how the limits were approved all leave the system's behavior unproven. See [Steps and Probing Questions](/aud/internal-control/business-processes-and-walkthroughs#steps-and-probing-questions).",
+      "followups": [
+        "What probing questions fit the credit limit control?",
+        "What does a walkthrough record about each control?",
+        "Why start a walkthrough at the source document?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00375.mcq-explain-choices": 1,
+    "MCQ-AUD-00375.mcq-concept": 1,
+    "MCQ-AUD-00375.mcq-remember": 1
+  }
+}

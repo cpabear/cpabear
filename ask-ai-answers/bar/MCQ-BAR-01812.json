@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01812",
+  "hash": "bf19eb0c0357",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01812.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000; $3,000,000. Each kind of fund reports the pension liability its measurement focus allows: matured amounts in a governmental fund, the full share of the net pension liability in a proprietary fund.\n\n**$0; $0.** This reports the pension liability only in the government-wide statements. Two things are missing. The general fund's $100,000 of contributions due and unpaid has matured, so it is a fund liability. And a proprietary fund that participates in the plan reports its share of the net pension liability in its own statement of net position.\n\n**$0; $3,000,000.** This gets the water utility right but leaves out the general fund's $100,000. Contributions that were due on December 15 and are still unpaid at December 31 have matured and will be paid with current financial resources, so the fund reports them.\n\n**$100,000; $3,000,000.** This is the answer. The general fund reports the matured contributions. The water utility reports 15% of the $20,000,000 net pension liability ($90,000,000 - $70,000,000).\n\n**$17,000,000; $3,000,000.** This puts governmental activities' 85% share of the net pension liability in the general fund. A governmental fund reports only the portion that has matured. The $17,000,000 appears only in the government-wide statement of net position, under governmental activities.\n\nThe water utility's $3,000,000 appears twice: in its own statement of net position and in business-type activities government-wide.",
+      "followups": [
+        "How are pension expenditures measured in the general fund?",
+        "What would a cost-sharing employer report instead?",
+        "What if plan assets exceeded the total pension liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01812.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where a net pension liability is recognized. Under GASB 68, an employer whose defined benefit plan is administered through a qualifying trust reports a net pension liability: the total pension liability less the plan's fiduciary net position. The liability appears in the government-wide statements and in any proprietary fund that participates.\n\nGovernmental funds are different. Their current financial resources measurement focus means they report only the portion that has matured, such as contributions due to the plan but unpaid at year-end. Pension expenditures equal the amounts paid plus the change in matured, unpaid amounts.\n\nApplied to Polar: the net pension liability is $90,000,000 - $70,000,000 = $20,000,000. The water utility is a proprietary fund, so it reports its 15% share, $3,000,000, in its own statement of net position. Governmental activities' 85% share, $17,000,000, appears only government-wide. The general fund reports the $100,000 of contributions that were due on December 15 and remain unpaid.\n\nSee [Recognition](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition) under Net Pension Liability (GASB 68).",
+      "followups": [
+        "What if the plan had no qualifying trust?",
+        "How does a cost-sharing employer measure its share?",
+        "Would the water utility report pension expense too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01812.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the net pension liability.** $90,000,000 - $70,000,000 = $20,000,000.\n2. **Find the water utility's share.** $20,000,000 × 15% = $3,000,000, reported in its statement of net position.\n3. **Find the general fund's matured amount.** Contributions due December 15 and unpaid at year-end: $100,000.\n4. **Keep governmental activities' share out of the fund.** $20,000,000 × 85% = $17,000,000 goes only to the government-wide statement.\n\nThe answer is $100,000; $3,000,000. On the exam, ask which measurement focus each statement uses before placing a long-term liability.",
+      "followups": [
+        "How much do governmental activities report government-wide?",
+        "What are the fund's pension expenditures if it paid $900,000?",
+        "What if the utility also owed unpaid contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01812.mcq-explain-choices": 1,
+    "MCQ-BAR-01812.mcq-concept": 1,
+    "MCQ-BAR-01812.mcq-steps": 1
+  }
+}

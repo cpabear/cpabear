@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00573",
+  "hash": "9ad70876ffb9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00573.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,130. The child tax credit is $2,200, and the care credit is $3,000 × 31% = $930, because Nell's AGI is $8,000 above $75,000 and, on a return that is not joint, the rate drops 1 point for each $2,000 of that excess.\n\n**$3,130.** This is the answer. Child tax credit: $2,200, with no phase-out at MAGI of $83,000. Care credit: eligible expenses are capped at $3,000 for one child; $8,000 ÷ $2,000 = 4 points off 35%, for 31%; $3,000 × 31% = $930. Total: $2,200 + $930 = $3,130.\n\n**$3,190.** This uses the joint-return step of $4,000: $8,000 ÷ $4,000 = 2 points, so 33%, and $3,000 × 33% = $990. Nell files as head of household, so the step is $2,000.\n\n**$3,250.** This keeps the 35% rate: $3,000 × 35% = $1,050. The 35% plateau ends at $75,000 of AGI on a return that is not joint ($150,000 on a joint return), and Nell is past it.\n\n**$3,440.** This applies the 31% rate to all $4,000 paid: $1,240. Eligible expenses are capped at $3,000 for one qualifying individual.",
+      "followups": [
+        "What if Nell's AGI were $70,000?",
+        "Is either credit refundable for Nell?",
+        "What if Nell filed jointly with the same AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00573.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two credits that the same child can bring: the child tax credit and the child and dependent care credit. Their rules differ, so compute each one separately and add.\n\n**Child tax credit.** $2,200 per qualifying child under 17, phased out only above $200,000 of MAGI ($400,000 joint). Nell's son is 4 and her MAGI is $83,000, so she gets the full $2,200.\n\n**Child and dependent care credit.** Eligible expenses are capped at $3,000 for one qualifying individual. The 2026 rate starts at 50% and falls to a 35% plateau, which lasts until AGI reaches $75,000 on a return that is not joint ($150,000 joint). Above that, it falls 1 point for each $2,000 of additional AGI ($4,000 joint), to a floor of 20%.\n\n| Item | Nell |\n|---|---:|\n| AGI above $75,000: $83,000 - $75,000 | $8,000 |\n| Points off: $8,000 ÷ $2,000 | 4 |\n| Rate: 35% - 4% | 31% |\n| Care credit: $3,000 × 31% | $930 |\n| Child tax credit | 2,200 |\n| Total | $3,130 |\n\nSee [Child and Dependent Care Credit](/reg/taxation-of-individuals/tax-computation-and-credits#child-and-dependent-care-credit).",
+      "followups": [
+        "At what AGI would Nell's rate reach 20%?",
+        "What if Nell's son were 13 years old?",
+        "Does the earned income limit matter for Nell?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00573.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Child tax credit.** Her son is under 17 with an SSN: $2,200. MAGI of $83,000 is far below the $200,000 threshold, so there is no phase-out.\n2. **Eligible care expenses.** She paid $4,000, but the limit for one qualifying individual is $3,000, and her earned income is far higher. Eligible expenses: $3,000.\n3. **AGI above the plateau.** $83,000 - $75,000 = $8,000.\n4. **Rate reduction.** A head of household uses $2,000 steps: $8,000 ÷ $2,000 = 4 points.\n5. **Rate.** 35% - 4% = 31%.\n6. **Care credit.** $3,000 × 31% = $930.\n7. **Total.** $2,200 + $930 = $3,130.\n\nOn the exam, check the filing status before you count steps. Above the plateau, this credit's rate falls 1 point per $2,000 on a single or head of household return and per $4,000 on a joint one.",
+      "followups": [
+        "What if Nell paid only $2,500 for day care?",
+        "How would excluded employer assistance change the care credit?",
+        "What if Nell had two children in day care?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00573.mcq-explain-choices": 1,
+    "MCQ-REG-00573.mcq-concept": 1,
+    "MCQ-REG-00573.mcq-steps": 1
+  }
+}

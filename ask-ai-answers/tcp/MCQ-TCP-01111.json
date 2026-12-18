@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01111",
+  "hash": "ff55c7752291",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01111.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0 of gain and a $40,000 basis. A contribution after formation qualifies under §351 when the shareholders who transfer property in the same exchange own at least 80% of the stock afterward, counted together.\n\n**$0; $40,000.** This is the answer. Kim and Dana both transfer property at the same time and own 75 + 45 = 120 of the 140 shares afterward, about 86%. Kim's $60,000 gain is deferred, and Panda takes her $40,000 basis in the land.\n\n**$0; $100,000.** This defers Kim's gain but gives Panda the land's FMV as its basis. In a tax-free exchange, the corporation takes the shareholder's basis, which keeps the $60,000 of deferred gain inside Panda.\n\n**$60,000; $40,000.** This taxes Kim but gives Panda her old basis. If the exchange were taxable, Panda would take an FMV basis of $100,000, because the gain would already have been taxed.\n\n**$60,000; $100,000.** This is the result if Kim were the only transferor: she would own 75 of 140 shares, about 54%, short of 80%. But Dana's equipment, worth $60,000, is not of relatively small value compared with the $120,000 of stock she already owns (30 shares at $4,000), so she counts as a transferor too.\n\n| Shareholder | Shares before | New shares | Shares after | Transferor? |\n|---|---:|---:|---:|---|\n| Kim | 50 | 25 | 75 | Yes |\n| Dana | 30 | 15 | 45 | Yes |\n| Morgan | 20 | 0 | 20 | No |\n| Total | 100 | 40 | 140 | 120 of 140, about 86% |\n\nBecause the exchange is tax-free, the land's built-in gain stays in Panda. When Panda sells the land, the gain will pass through to Kim, Dana, and Morgan by ownership.",
+      "followups": [
+        "What if Dana had contributed only $1,000 of cash?",
+        "What is Dana's basis in her new shares?",
+        "What if Morgan had also contributed property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01111.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests §351 control for a contribution to a corporation that already exists. The idea: §351 is not only for forming a corporation. It protects any transfer of property for stock, as long as the people transferring property in the exchange end up in control.\n\nThe rules:\n\n- **Control** means at least 80% of the voting stock and 80% of each other class, owned by the transferors, counted together, immediately after the exchange.\n- **Several shareholders** who contribute property at the same time count together, so a minority shareholder can qualify by contributing alongside others.\n- **Token contributions** do not count: stock issued for property of relatively small value, compared with the stock a shareholder already owns, is ignored when the main purpose is to qualify the exchange.\n\nApplied to Panda: Kim alone would own 75 of 140 shares, about 54%, not enough. But Dana contributes equipment worth $60,000, half the value of her existing 30 shares, at the same time. That is not a token amount, so the two count together: 120 of 140 shares, about 86%. Kim's $60,000 gain is deferred, her new shares take her $40,000 basis, and Panda takes the land at $40,000. In an S corporation, that also decides who is taxed on the gain later: all three shareholders, by ownership, when Panda sells.\n\nThe chapter works an example in [Contributions After Formation](/tcp/entity-tax-planning/tax-planning-for-s-corporations#contributions-after-formation).",
+      "followups": [
+        "Would a taxable exchange shift the gain to Kim alone?",
+        "When does §267 disallow a loss on a contribution?",
+        "Does Dana recognize anything on her equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01111.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the transferors.** Kim and Dana both transfer property in the same exchange. Morgan does not.\n2. **Check Dana's contribution.** $60,000 of equipment against $120,000 of existing stock (30 × $4,000) is not relatively small, so she counts.\n3. **Count shares afterward.** Kim 75, Dana 45, Morgan 20: 140 in total.\n4. **Test control.** Transferors own 120 ÷ 140 = 85.7%, at least 80%, so §351 applies.\n5. **Find Kim's gain.** $100,000 - $40,000 = $60,000 realized, all deferred: $0 recognized.\n6. **Find Panda's basis.** Carryover: $40,000.\n\nThe answer is $0 and $40,000. On the exam, add up every shareholder who transfers property in the exchange before testing for 80%.",
+      "followups": [
+        "What if Dana's equipment were worth only $5,000?",
+        "What is Kim's basis in her 25 new shares?",
+        "How is Morgan affected when Panda sells the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01111.mcq-explain-choices": 1,
+    "MCQ-TCP-01111.mcq-concept": 1,
+    "MCQ-TCP-01111.mcq-steps": 1
+  }
+}

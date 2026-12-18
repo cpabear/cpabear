@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01247",
+  "hash": "97a70b3c17c8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01247.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. A change in accounting principle is applied retrospectively. With comparative statements, the cumulative effect on all periods before the earliest period presented, net of tax, adjusts that period's beginning retained earnings.\n\n**$15,000.** This is the answer. The earliest period presented is Year 2, so the adjustment at January 1, Year 2, uses the difference at December 31, Year 1: $20,000 × (1 - 0.25) = $15,000.\n\n**$20,000.** This uses the right date but leaves out the tax. Higher inventory means higher past income and higher income taxes on it, so the adjustment to retained earnings is net of the $5,000 tax effect.\n\n**$24,000.** This uses the December 31, Year 2, difference net of tax: $32,000 × 75%. That would be the adjustment if Polar presented Year 3 alone, when January 1, Year 3, would be the earliest date. Because Year 2 is presented too, the adjustment moves back to January 1, Year 2, and Year 2 itself is restated.\n\n**$30,000.** This uses the December 31, Year 3, difference net of tax: $40,000 × 75%, as if the cumulative effect ran through the year of change. The effects for Year 2 and Year 3 show up in each year's restated or reported income, not in beginning retained earnings.\n\n| Piece of the $40,000 difference | Where it goes |\n|---|---|\n| $20,000 through Year 1 | Beginning retained earnings of Year 2 ($15,000 net of tax) |\n| $12,000 during Year 2 | Restated Year 2 income |\n| $8,000 during Year 3 | Year 3 income under FIFO |",
+      "followups": [
+        "How would a change in depreciation method be handled?",
+        "What if Polar presented only Year 3?",
+        "Is a change from FIFO to weighted-average treated the same?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01247.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests retrospective application of a change in accounting principle when more than one year is presented. The goal is comparability: the reader should see every year presented as if the new method had always been used. Anything that belongs to years before those shown is gathered into one adjustment at the start of the earliest year.\n\nThe rule: a **change in accounting principle**, such as weighted-average to FIFO, is applied retrospectively. The statements for every period presented are restated, and the cumulative effect on all earlier periods, net of tax, adjusts the beginning retained earnings of the **earliest period presented**. It never passes through the current year's net income.\n\nApplied to Polar: it presents Year 2 and Year 3, so the earliest period is Year 2, and the adjustment is at January 1, Year 2. The cumulative effect on all years before that is the $20,000 difference in inventory at December 31, Year 1. Net of 25% tax, it is $20,000 × 75% = $15,000, an increase in retained earnings. The $12,000 the difference grew during Year 2 goes into restated Year 2 income, and Year 3 is simply reported under FIFO.\n\nThe chapter covers this in [Changes in Accounting Principle](/far/equity/stockholders-equity#changes-in-accounting-principle).",
+      "followups": [
+        "How does a change in estimate differ from this?",
+        "What would the adjustment be with single-year statements?",
+        "How is the tax effect on the adjustment computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01247.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the change.** Weighted-average to FIFO is a change in accounting principle, applied retrospectively.\n2. **Find the earliest period presented.** Comparative Year 2 and Year 3 statements: Year 2.\n3. **Pick the cumulative effect at that date.** The difference at December 31, Year 1: $20,000.\n4. **Net it of tax.** $20,000 × (1 - 0.25) = $15,000.\n5. **Place the later differences.** The $12,000 added in Year 2 goes into restated Year 2 income; Year 3 is reported under FIFO.\n\nPolar increases retained earnings at January 1, Year 2, by $15,000. On the exam, find the earliest period presented first, then use the cumulative difference at the end of the year before it.",
+      "followups": [
+        "What is the restated Year 2 income effect, net of tax?",
+        "How would a single-year presentation change the answer?",
+        "Does a change in useful life adjust retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01247.mcq-explain-choices": 1,
+    "MCQ-FAR-01247.mcq-concept": 1,
+    "MCQ-FAR-01247.mcq-steps": 1
+  }
+}

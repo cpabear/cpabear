@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00924",
+  "hash": "28530f67f4ba",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00924.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,950,000. Total additions are contributions plus net investment income, and net investment income is reported after investment expense: $4,000,000 + $1,500,000 + ($1,200,000 + $2,600,000 - $350,000) = $8,950,000.\n\n**$4,750,000.** This is the net increase in fiduciary net position: additions of $8,950,000 less benefit payments of $3,800,000 and administrative expense of $400,000. The question asks for total additions, before deductions.\n\n**$8,550,000.** This also subtracts the $400,000 of actuarial, audit, and staff costs from investment income: $8,950,000 - $400,000 = $8,550,000. Only the costs of earning investment income are investment expense. The costs of running the plan are administrative expense, a deduction.\n\n**$8,950,000.** This is the answer: contributions of $4,000,000 + $1,500,000 = $5,500,000, plus net investment income of $1,200,000 + $2,600,000 - $350,000 = $3,450,000.\n\n**$9,300,000.** This reports investment income gross, treating the $350,000 of manager and custodial fees as a deduction: $8,950,000 + $350,000 = $9,300,000. Investment expense is netted against investment income within additions.",
+      "followups": [
+        "What would total deductions be here?",
+        "Why are audit fees administrative rather than investment expense?",
+        "Does misclassifying the fees change the net increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00924.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where a pension plan reports its two kinds of costs.\n\nThe idea: some costs are the price of earning investment income, and some are the price of running the plan. GASB treats them differently. Investment returns are reported net of what it cost to earn them, while the cost of administering the plan is an outflow like benefits.\n\n| Cost | Examples | Where reported |\n|---|---|---|\n| Investment expense | Investment manager and custodial fees, other separable investment costs | Within additions, as a separately displayed reduction of investment income |\n| Administrative expense | Staff salaries, actuarial and audit fees, office costs | Among deductions, with benefit payments and refunds |\n\nSo net investment income = change in fair value + interest, dividends, and other investment income - investment expense.\n\nFor Bear City's police and fire pension trust fund:\n\n| Additions | Amount |\n|---|--:|\n| Employer contributions | $4,000,000 |\n| Member contributions | 1,500,000 |\n| Net increase in fair value of investments | 2,600,000 |\n| Interest and dividends | 1,200,000 |\n| Less: investment expense | (350,000) |\n| Total additions | $8,950,000 |\n\nThe $400,000 of actuarial, audit, and staff costs goes with the $3,800,000 of benefit payments among deductions. Classifying either cost the wrong way would not change the net increase, but it would misstate both total additions and total deductions. See [Investment Expense and Administrative Expense](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#investment-expense-and-administrative-expense).",
+      "followups": [
+        "What is the net increase in fiduciary net position here?",
+        "What else counts as investment expense?",
+        "What items make up the plan's deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00924.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the contributions.** Employer $4,000,000 + member $1,500,000 = $5,500,000.\n2. **Sort the costs.** Investment management and custodial fees of $350,000 are investment expense, netted within additions. Actuarial, audit, and staff costs of $400,000 are administrative expense, a deduction.\n3. **Compute net investment income.** $1,200,000 + $2,600,000 - $350,000 = $3,450,000.\n4. **Total the additions.** $5,500,000 + $3,450,000 = $8,950,000.\n5. **Check with the net increase.** Deductions are $3,800,000 + $400,000 = $4,200,000, so the net increase is $8,950,000 - $4,200,000 = $4,750,000.\n\nThe answer is $8,950,000.\n\nOn the exam, ask of each cost whether it earns investment income or runs the plan. Only the first is netted within additions.",
+      "followups": [
+        "What if the fees had been $500,000?",
+        "Where do refunds to terminated members go?",
+        "Would a fair value decline reduce total additions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00924.mcq-explain-choices": 1,
+    "MCQ-BAR-00924.mcq-concept": 1,
+    "MCQ-BAR-00924.mcq-steps": 1
+  }
+}

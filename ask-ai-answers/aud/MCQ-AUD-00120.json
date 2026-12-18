@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00120",
+  "hash": "b98fb2d52c41",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00120.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the alternatives the team considered and its consultations. For each significant finding or issue, the auditor documents the basis for the conclusion, the alternatives considered, and any consultation with others. Ursa's allowance qualifies: it involves a significant risk, and the work led to a $900,000 increase in the allowance.\n\n**Only the team's conclusion and the final allowance balance.** A significant matter calls for more than the outcome. The hard calls are the most important part of the file, and an outside reader needs to see how the team got from Ursa's low loss rate to the $900,000 adjustment, not just where it ended up.\n\n**Every draft of the allowance memo prepared during the audit.** Superseded drafts are not part of the required record. The final file need not include them, and the team may discard them when it assembles the file. The file documents the final judgment and how it was reached, not each version of the write-up.\n\n**Management's written agreement with the team's conclusion.** Documentation records the auditor's own judgment and its support. Ursa recorded the adjustment, but nothing in the documentation requirement for a significant matter calls for management to sign off on the auditor's conclusion.\n\n**The alternatives the team considered and its consultations.** This is the answer. Here, the alternatives are the loss-rate scenarios the team ran, and the consultation is with the firm's credit risk specialists. Together with the basis for the conclusion, they let an experienced auditor with no connection to the engagement understand the significant professional judgment the team made.",
+      "followups": [
+        "What other matters count as significant findings or issues?",
+        "Must discussions with Ursa's management be documented too?",
+        "Can the team discard its draft allowance memos?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00120.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the file documents the hard calls. In plain English, when an audit issue is difficult, the file has to show not only what the auditor decided, but why, what else it weighed, and whom it asked.\n\n**Significant findings or issues** include:\n\n- matters involving significant risks;\n- results indicating that the financial statements could be materially misstated, or that the risk assessment needs revision;\n- circumstances that caused significant difficulty in applying procedures; and\n- findings that could lead to a modified report.\n\nFor each one, the auditor documents three things: the **basis for the conclusion**, the **alternatives considered**, and any **consultation with others**. This is the part of the file that matters most, because it carries the significant professional judgments that an experienced outside auditor must be able to understand.\n\nUrsa's allowance for credit losses uses a loss rate well below its recent experience, and the auditor has identified it as a significant risk. The team's work led to a $900,000 increase in the allowance. So the matter is a significant finding, and the file shows the basis for requiring the increase, the alternative loss-rate scenarios the team ran, and its consultation with the firm's credit risk specialists.\n\nDrafts of the memo and management's agreement are not part of that record. So, besides the basis for the conclusion, the file documents the alternatives the team considered and its consultations. See [Significant Matters and Judgments](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#significant-matters-and-judgments).",
+      "followups": [
+        "Why does a significant risk make this a significant matter?",
+        "Would an issuer's file need an engagement completion document here?",
+        "How does the file show inconsistent information was addressed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00120.mcq-explain-choices": 1,
+    "MCQ-AUD-00120.mcq-concept": 1,
+    "MCQ-AUD-00120.mcq-remember": 1
+  }
+}

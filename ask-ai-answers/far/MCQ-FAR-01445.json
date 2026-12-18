@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01445",
+  "hash": "dd3597013f24",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01445.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the offsetting variances still need investigation. A total variance of zero does not mean results matched the plan, and \"favorable\" describes the effect on income, not whether the result is good.\n\n**Results matched the plan.** Only the total matched. Sales fell $120,000 short, and costs came in $120,000 under budget ($70,000 + $50,000). Netting favorable against unfavorable variances can hide problems, so a zero total is not a reason to stop looking.\n\n**The cost variances show strong cost control.** The cost variances are favorable, because lower costs raise income. But \"favorable\" says nothing about why. Cost of goods sold may have fallen simply because Panda sold less than it planned, and operating expenses well below plan could reflect spending cuts that cost sales.\n\n**All three variances are unfavorable.** Only the sales variance is. A cost below budget raises income, so the cost of goods sold and operating expense variances are favorable, even if the reasons behind them are worrying.\n\n**The offsetting variances still need investigation.** Each variance points to a question. Why did sales fall $120,000 short? Did costs fall because of efficiency, lower volume, or underinvestment? Was the budget realistic to begin with? A variance tells Panda where to look; it does not explain why results differed from plan.",
+      "followups": [
+        "Can an unrealistic budget produce misleading variances?",
+        "Why might lower advertising spending be a warning sign?",
+        "Does one period's variance reveal a trend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01445.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to read variances with care. A variance labels the effect of a difference on income: favorable if income is higher than planned, unfavorable if lower. It does not say whether the result was good, and it does not say why it happened.\n\nThe chapter gives several cautions:\n\n- \"Favorable\" is not the same as good. A cost below budget may reflect lower volume or underinvestment rather than better cost control.\n- Netting favorable against unfavorable variances can hide problems.\n- Variances are only as good as the budget behind them, and one period does not reveal a trend.\n- A variance tells you where to look, not what went wrong.\n\nApplied to Panda: sales were $120,000 below budget (unfavorable), while cost of goods sold was $70,000 below budget and operating expenses $50,000 below budget (both favorable). They net to zero, so operating income matched the plan. But a $120,000 revenue shortfall needs explaining, and the cost savings may simply be the other side of selling less. Each variance needs a look, which is why the most appropriate conclusion is that the offsetting variances still need investigation.\n\nSee [Reading Variances with Care](/far/specialized-reporting/financial-ratio-analysis#reading-variances-with-care) in the chapter.",
+      "followups": [
+        "How are revenue and cost variances labeled differently?",
+        "Why might cost of goods sold fall along with sales?",
+        "What makes a budget produce misleading variances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01445.mcq-explain-choices": 1,
+    "MCQ-FAR-01445.mcq-concept": 1,
+    "MCQ-FAR-01445.mcq-remember": 1
+  }
+}

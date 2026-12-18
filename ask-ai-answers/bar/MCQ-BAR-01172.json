@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01172",
+  "hash": "f6a24f5aff8a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01172.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($150,000). Only transfers between governmental and business-type activities appear on the transfers line: the $250,000 subsidy sent to the transit fund and the $100,000 received from the water utility, for a net of $100,000 - $250,000 = ($150,000).\n\n**($1,030,000).** This nets every transfer the general fund made and received. It sent $500,000 + $250,000 + $300,000 + $80,000 = $1,130,000 and received $100,000: $100,000 - $1,130,000 = ($1,030,000). The debt service, capital projects, and motor pool funds are all in governmental activities, so the general fund's transfers to them are eliminated.\n\n**($230,000).** This treats the motor pool as part of business-type activities: $100,000 - $250,000 - $80,000 = ($230,000). The motor pool is an internal service fund that serves mainly governmental departments, so it is part of governmental activities, and the $80,000 transfer to it is eliminated.\n\n**($150,000).** This is the answer: ($150,000) for governmental activities, and $150,000 for business-type activities.\n\n**$0.** This eliminates every transfer. Only transfers within a column are eliminated. Those between the two columns stay on the transfers line, and they offset in the total column, not within each column.",
+      "followups": [
+        "What transfers line do business-type activities report?",
+        "What entry eliminates the transfer to the debt service fund?",
+        "How would a motor pool serving enterprise funds change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01172.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how interfund transfers are carried into the government-wide statement of activities.\n\nThe idea: a transfer moves resources from one of the city's funds to another. The city as a whole is no richer or poorer, but one column of the government-wide statements can gain at the other's expense. So the treatment depends on where the two funds sit. A transfer between two funds in the same column is eliminated. A transfer between governmental and business-type activities goes on the **transfers** line, equal and opposite in the two columns and zero in the total.\n\nGovernmental funds, and an internal service fund that serves mainly governmental departments, are governmental activities. Enterprise funds are business-type activities.\n\n| Transfer | Crosses columns? | Governmental activities |\n|---|---|---|\n| General fund to debt service fund, $500,000 | No | Eliminated |\n| General fund to transit fund, $250,000 | Yes | ($250,000) |\n| General fund to capital projects fund, $300,000 | No | Eliminated |\n| General fund to motor pool fund, $80,000 | No | Eliminated |\n| Water utility fund to general fund, $100,000 | Yes | $100,000 |\n\nThe transfers line for governmental activities is $100,000 - $250,000 = ($150,000), and $150,000 for business-type activities. See [Step 3: The Result](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#step-3-the-result).",
+      "followups": [
+        "Do transfers change the primary government's total net position?",
+        "How are loans between the columns reported instead?",
+        "Why is the motor pool part of governmental activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01172.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Place each fund.** Governmental activities: the general, debt service, and capital projects funds, and the motor pool (it serves mainly governmental departments). Business-type activities: the water utility and transit funds, both enterprise funds.\n2. **Eliminate transfers within governmental activities.** The transfers to the debt service fund ($500,000), the capital projects fund ($300,000), and the motor pool ($80,000) drop out.\n3. **Keep the transfers that cross.** Out to the transit fund, $250,000; in from the water utility, $100,000.\n4. **Net them for governmental activities.** $100,000 - $250,000 = ($150,000).\n\nThe answer is ($150,000), with $150,000 for business-type activities.\n\nOn the exam, let the direction set the sign. Resources leaving governmental activities are negative on its transfers line and positive in business-type activities.",
+      "followups": [
+        "How do the general fund's statements report these transfers?",
+        "What if the water utility's transfer had been $300,000?",
+        "How does the transit fund report its transfer under GASB 103?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01172.mcq-explain-choices": 1,
+    "MCQ-BAR-01172.mcq-concept": 1,
+    "MCQ-BAR-01172.mcq-steps": 1
+  }
+}

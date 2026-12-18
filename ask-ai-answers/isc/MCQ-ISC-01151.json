@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01151",
+  "hash": "4c52ccb43d07",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01151.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether Polar is a data processor, a data controller, or both. DC1 asks for the types of services, and when privacy is in scope it adds this disclosure.\n\n**Whether Polar is a data processor, data controller, or both.** This is the answer. Once the examination covers privacy, readers need to know Polar's role with personal information: whether it decides how the information is used, handles it on its customers' behalf, or does both. DC1 asks the description of the services to say so.\n\n**The principal service commitments and system requirements for Polar Ledger.** These are DC2, and every SOC 2® description presents them, whatever categories are in scope. Polar's security-only descriptions already needed them. Adding privacy may add privacy commitments to the list, but the disclosure itself is not new, and it is not DC1.\n\n**The system's infrastructure, software, people, procedures, and data.** The five components are DC3, required in every SOC 2® description. They were in Polar's earlier descriptions too.\n\n**The complementary user entity controls the system's design assumes.** CUECs are DC6, required whenever the design depends on controls at user entities, with or without privacy in scope.\n\n| Disclosure | Criterion | Needed only with privacy? |\n|---|---|---|\n| Data processor, data controller, or both | DC1 | Yes |\n| Principal commitments and requirements | DC2 | No |\n| System components | DC3 | No |\n| CUECs | DC6 | No |\n\nThe number of customers and the three years of earlier examinations do not affect the answer.",
+      "followups": [
+        "Which commitments count as principal under DC2?",
+        "Can the description just refer readers to customer contracts?",
+        "How do the boundaries change when privacy is in scope?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01151.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what DC1 asks for, and the one item it adds when privacy is in scope.\n\nThe idea: the description opens by telling readers what services the examination covers. A reader cannot judge the rest of the report without knowing which services are in it.\n\nThe rule: **DC1** asks for the types of services provided, clearly enough that a reader knows which services the examination covers. When privacy is in scope, it includes whether the service organization acts as a data processor, a data controller, or both. **DC2**, its neighbor, asks for the principal service commitments and system requirements, those that help a broad range of users understand the service and the controls, stated in the description rather than left to the contracts.\n\nApplied to Polar Inc.: for three years the examination covered security only, and the description already presented the services, the principal commitments and requirements, the components, and the CUECs. Adding privacy brings in the DC1 disclosure of Polar's role with personal information: whether it is a data processor, a data controller, or both. The other items were required all along, because DC2, DC3, and DC6 apply in a security-only examination too.\n\nSee [DC1 and DC2: Services, Commitments, and Requirements](/isc/soc-engagements/the-system-description#dc1-and-dc2-services-commitments-and-requirements).",
+      "followups": [
+        "Is a promise made to one customer a principal commitment?",
+        "Does referring readers to contracts meet DC2?",
+        "What does DC2 mean by system requirements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01151.mcq-explain-choices": 1,
+    "MCQ-ISC-01151.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00914",
+  "hash": "e1608a6bb307",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00914.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is qualified; unmodified. A report on comparative statements gives an opinion on each period, and only the Year 2 statements are misstated.\n\n**Qualified; qualified.** This treats the two years as one. The opinion covers each period separately, and the Year 1 statements contain no misstatements: the product line and its warranties did not exist yet. Qualifying Year 1 would tell users something false about that year.\n\n**Qualified; unmodified.** This is the answer. The missing warranty liability arises from Year 2 sales, so it misstates only the Year 2 statements: liabilities at December 31, Year 2, and warranty expense and net income for Year 2. The misstatement is material but not pervasive, so the Year 2 opinion is qualified. The Year 1 statements are fairly presented, so that opinion is unmodified. The Basis for Qualified Opinion section quantifies the effects for Year 2 alone.\n\n**Adverse; unmodified.** The Year 1 half is right, but an adverse opinion requires a misstatement that is material and pervasive. The stem says this one is material but not pervasive, which calls for \"except for,\" not \"do not present fairly.\"\n\n**Unmodified; qualified.** This attaches the qualification to the wrong year. The warranty obligation comes from a product line launched in Year 2, so Year 2 is the misstated period and Year 1 is clean.",
+      "followups": [
+        "What would the Basis for Qualified Opinion section quantify?",
+        "Could the auditor give an adverse opinion on one year only?",
+        "What if the warranty misstatement were pervasive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00914.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a point the sample reports could hide: in comparative statements, the opinion on each year stands on its own.\n\nThe chapter's qualified sample qualifies both years because Bear's inventories needed write-downs at both year-ends. That is not automatic. Both the AICPA's and the PCAOB's standards let the auditor express a qualified or adverse opinion, disclaim an opinion, or add an emphasis or explanatory paragraph for one or more statements or periods while expressing a different opinion on the rest.\n\nThe test for each period is simple: are that period's statements misstated?\n\n| Period | Polar's facts | Opinion |\n|---|---|---|\n| Year 2 | No warranty liability for the new line; material, not pervasive | Qualified |\n| Year 1 | No misstatements; the product line did not exist yet | Unmodified |\n\nPolar's misstatement begins with Year 2 sales, so it reaches the Year 2 balance sheet (the missing liability) and the Year 2 income statement (the missing expense) and nothing in Year 1. The auditor qualifies the opinion on the Year 2 statements, expresses an unmodified opinion on the Year 1 statements, and describes and quantifies the effects for Year 2 alone.\n\nThat is why the answer is qualified; unmodified. See [Different Opinions for Different Years](/aud/completing-the-audit-and-reporting/sample-audit-reports#different-opinions-for-different-years).",
+      "followups": [
+        "Why did the chapter's sample qualify both years?",
+        "Does this rule apply to issuer reports as well?",
+        "What does the qualified Year 2 opinion sentence say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00914.mcq-explain-choices": 1,
+    "MCQ-AUD-00914.mcq-concept": 1,
+    "MCQ-AUD-00914.mcq-remember": 1
+  }
+}

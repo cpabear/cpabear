@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00180",
+  "hash": "28417c139380",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00180.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. A 401(k) plan may lend up to the lesser of $50,000 or the greater of half the vested balance or $10,000, and only the vested balance in the plan counts.\n\n**$35,000.** This is the answer. Morgan's vested balance is $90,000 - $20,000 = $70,000. Half of it is $35,000, which is more than the $10,000 floor and less than the $50,000 cap, so $35,000 is the limit.\n\n**$45,000.** This halves the whole $90,000 balance. The $20,000 of employer matching contributions is not yet vested, so it does not count toward the limit; only the $70,000 vested balance does.\n\n**$50,000.** This takes the $50,000 cap as the limit. The cap is only a ceiling. The limit is the lesser of $50,000 or the greater of half the vested balance or $10,000, and half the vested balance, $35,000, is lower.\n\n**$65,000.** This adds the $60,000 traditional IRA to the $70,000 vested plan balance and halves the total: $130,000 / 2 = $65,000. An IRA cannot make loans, and its balance does not raise the plan's limit. Even if it did, $65,000 would be over the $50,000 cap.\n\nThe IRA is in the stem to distract. The fact that Morgan has never borrowed from the plan only confirms that no earlier loan affects the limit.",
+      "followups": [
+        "What if Morgan's vested balance were only $16,000?",
+        "When does the $50,000 cap become the limit?",
+        "How does a direct rollover differ from a 60-day rollover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00180.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the limit on loans from a 401(k) plan.\n\nIn plain English, a plan may let participants borrow from their own accounts, but only against money they already own outright, and only up to a point. The limit has a floor, so that a small account can still borrow something, and a cap, so that a large one cannot borrow without limit.\n\nThe rule: a plan may lend up to the **lesser** of\n\n- $50,000, or\n- the **greater** of half the vested balance or $10,000.\n\nIRAs cannot make loans at all.\n\n| Step | Morgan |\n|---|---:|\n| Plan balance | $90,000 |\n| Less: unvested matching contributions | (20,000) |\n| Vested balance | $70,000 |\n| Half of the vested balance | $35,000 |\n| Greater of that or $10,000 | $35,000 |\n| Lesser of that or $50,000 | $35,000 |\n\nEmployer matching contributions are often subject to a vesting schedule, and the part not yet vested is not Morgan's to borrow against. The $60,000 traditional IRA plays no part: it is a separate account that cannot lend, and it does not raise the plan's limit. That leaves $35,000 as the most Morgan can borrow. See [401(k) Plans](/tcp/personal-financial-planning/#401k-plans).",
+      "followups": [
+        "How much could Morgan borrow with a $150,000 vested balance?",
+        "Are Roth 401(k) accounts subject to RMDs?",
+        "Could Morgan borrow from the traditional IRA instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00180.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the vested balance.** $90,000 - $20,000 of unvested matching contributions = $70,000.\n2. **Take half of it.** $70,000 / 2 = $35,000.\n3. **Apply the floor.** The greater of $35,000 or $10,000 is $35,000.\n4. **Apply the cap.** The lesser of $35,000 or $50,000 is $35,000.\n5. **Leave out the IRA.** The $60,000 traditional IRA cannot make loans and does not count toward the plan's limit.\n\nAnswer: $35,000.\n\nWork the formula from the inside out: vested balance, half of it, the $10,000 floor, then the $50,000 cap. Each wrong choice skips or distorts one of those steps.",
+      "followups": [
+        "What if the unvested match were $70,000 instead?",
+        "When does the $10,000 floor change the answer?",
+        "What is the most anyone can borrow from a 401(k)?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00180.mcq-explain-choices": 2,
+    "MCQ-TCP-00180.mcq-concept": 2,
+    "MCQ-TCP-00180.mcq-steps": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00915",
+  "hash": "39a6c57afcf0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00915.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39,900. Both sides of the reconciliation reach it: the bank side is $41,200 + $3,600 - $5,300 + $400 = $39,900, and the book side is $38,950 + $2,000 - $1,015 - $35 = $39,900.\n\n**$38,800.** This subtracts check 501 as if it were still outstanding: $39,900 - $1,100. It cleared in December, so the bank balance already reflects it, and subtracting it again counts it twice.\n\n**$39,500.** This ignores the bank's error: $41,200 + $3,600 - $5,300. The $400 charge belongs to another customer, so it is added back to the balance per bank, and Panda asks the bank to reverse it.\n\n**$39,900.** This is the answer. On the bank side, add the deposit in transit and the bank's error and subtract the checks that have not cleared. On the book side, add the note the bank collected and subtract the NSF check and the service charge.\n\n**$40,915.** This leaves out the returned check: $38,950 + $2,000 - $35. The customer's payment was never collected, so the $1,015 comes out of cash and goes back to accounts receivable.\n\nOnly the book-side items are recorded. The deposit in transit and the outstanding checks clear on their own, and the bank's error is fixed by the bank.\n\n```journal\nDec 31, Year 1\nDr. Cash[a] 950\nDr. Accounts receivable[a] 1,015\nDr. Bank service charge expense[x] 35\nCr. Note receivable[a] 2,000\n```",
+      "followups": [
+        "Why does the NSF check go back to accounts receivable?",
+        "What if check 501 had not cleared until January?",
+        "Should the bank error ever be recorded on Panda's books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00915.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A bank reconciliation brings two balances to the same true figure, the cash the company actually has. Each side starts with its own balance and is corrected only for the items that side does not yet reflect:\n\n| Bank side (no entry) | Book side (entry needed) |\n|---|---|\n| Add deposits in transit | Add collections and interest the bank credited |\n| Subtract outstanding checks | Subtract service charges and NSF checks |\n| Correct bank errors | Correct the company's own errors |\n\nApplied to Panda:\n\n- **Bank side.** $41,200 + $3,600 deposit in transit - $5,300 of checks that have not cleared + $400 for the other customer's check charged in error = $39,900. Check 501 is not on the list: it cleared in December, so the bank balance already reflects it.\n- **Book side.** $38,950 + $2,000 note collected - $1,015 NSF check - $35 service charge = $39,900.\n\nThe adjusted balance, $39,900, is the cash reported in the balance sheet. Only the book-side items are recorded, because only those are missing from Panda's ledger. The NSF check goes back to accounts receivable, since the customer still owes the money, and the note comes off the books because the bank has collected it. The single entry debits cash $950, accounts receivable $1,015, and bank service charge expense $35, and credits note receivable $2,000. See [Corrected Reconciliation and Entry](/far/accounting-basics/reconciliations-and-rollforwards#corrected-reconciliation-and-entry).",
+      "followups": [
+        "Why does the note receivable leave the books?",
+        "How should a stale outstanding check be handled?",
+        "What if the bank also credited $60 of interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00915.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items.** Bank side: the $3,600 deposit in transit, the $5,300 of uncleared checks, and the $400 bank error. Book side: the $2,000 note collected, the $1,015 NSF check, and the $35 service charge. Check 501 cleared in December, so it is not a reconciling item at all.\n2. **Adjust the bank balance.** $41,200 + $3,600 = $44,800; $44,800 - $5,300 = $39,500; $39,500 + $400 = $39,900.\n3. **Adjust the book balance.** $38,950 + $2,000 = $40,950; $40,950 - $1,015 = $39,935; $39,935 - $35 = $39,900.\n4. **Confirm agreement.** Both sides reach $39,900, the cash Panda reports at December 31, Year 1.\n\nOn the exam, adjust both sides even when the question asks for only one figure. If they do not meet, an item is on the wrong side or has the wrong sign.",
+      "followups": [
+        "What journal entry does Panda record from this reconciliation?",
+        "What if the $400 had been a deposit credited in error?",
+        "Why does check 501 not belong on the outstanding list?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00915.mcq-explain-choices": 1,
+    "MCQ-FAR-00915.mcq-concept": 1,
+    "MCQ-FAR-00915.mcq-steps": 1
+  }
+}

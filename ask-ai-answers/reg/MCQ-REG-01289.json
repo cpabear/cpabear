@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01289",
+  "hash": "50707b6a9b9b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01289.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. Stock basis is adjusted in a fixed order: income items (including tax-exempt income) first, then distributions, then nondeductible expenses, and losses last. Whatever basis is left limits the loss.\n\n**$0.** This subtracts the loss before the distribution: $10,000 + $2,000 - $9,000 = $3,000, which seems to leave room for the whole loss. Distributions come off before losses, so the $4,000 distribution uses up basis that the loss would otherwise absorb.\n\n**$1,000.** This subtracts the loss before the penalties: $10,000 + $2,000 - $4,000 = $8,000, so $8,000 of the loss is deductible and $1,000 is suspended. Nondeductible, noncapital expenses such as penalties reduce basis before losses and deductions do.\n\n**$4,000.** This is the answer. Basis is $12,000 after the income, $8,000 after the distribution, and $5,000 after the penalties. The loss uses that $5,000, and the other $4,000 is suspended.\n\n**$6,000.** This leaves out the $2,000 of tax-exempt interest, so basis before the loss is only $3,000. Tax-exempt income increases stock basis, which keeps it from being taxed later when the shareholder receives it or sells the stock.\n\n| Step | Basis after the step |\n|---|---:|\n| January 1 | $10,000 |\n| + Tax-exempt interest | 12,000 |\n| - Distribution | 8,000 |\n| - Nondeductible penalties | 5,000 |\n| - Loss allowed ($5,000 of $9,000) | 0 |\n\nLee has never lent Grizzly money, so there is no debt basis to absorb the rest. His $50,000 of wages is taxed as compensation and has no effect on stock basis.",
+      "followups": [
+        "When can Lee deduct the $4,000 suspended loss?",
+        "What if Lee had lent Grizzly $4,000?",
+        "Is the $4,000 distribution taxable to Lee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01289.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order of stock basis adjustments and why it matters for losses. Stock basis measures the shareholder's investment in the corporation. Each year it rises for income and falls for distributions and losses, and the order of the steps decides how much basis is left for the loss.\n\nThe rule, in order:\n\n1. **Increase** for capital contributions and all income items: ordinary, separately stated, and tax-exempt.\n2. **Decrease** for distributions, not below zero.\n3. **Decrease** for nondeductible, noncapital expenses, such as penalties and the disallowed 50% of meals, not below zero.\n4. **Decrease** for losses and deductions, not below zero. Any loss that does not fit is suspended and carries forward.\n\nBecause distributions and nondeductible expenses come before losses, a shareholder who takes cash out in a loss year can lose part of the current deduction.\n\nApplied to Lee: $10,000 + $2,000 of tax-exempt interest = $12,000. The $4,000 distribution brings basis to $8,000 and the $3,000 of penalties to $5,000. Only then does the $9,000 loss come off: $5,000 is deductible, and $4,000 is suspended, since Lee has no debt basis. The wages are compensation reported on his W-2 and do not touch his stock basis.\n\nThe chapter lays out the steps in [Stock basis ordering](/reg/taxation-of-entities/s-corporation#stock-basis-ordering).",
+      "followups": [
+        "Why do distributions come before losses in the order?",
+        "How does a suspended loss come back in a later year?",
+        "What if the distribution had been $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01289.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $10,000.\n2. **Add income items.** The $2,000 of tax-exempt interest: $10,000 + $2,000 = $12,000. The wages are compensation, not a basis item.\n3. **Subtract the distribution.** $12,000 - $4,000 = $8,000.\n4. **Subtract nondeductible expenses.** $8,000 - $3,000 = $5,000.\n5. **Apply the loss.** The $9,000 loss is deductible up to $5,000, and basis falls to zero.\n6. **Check for debt basis.** Lee has never lent Grizzly money, so nothing else absorbs the loss.\n7. **Find the suspended amount.** $9,000 - $5,000 = $4,000.\n\nThe suspended loss is $4,000. On the exam, write the four steps in order (income, distributions, nondeductible expenses, losses) before you plug in any numbers.",
+      "followups": [
+        "How much of the loss can Lee deduct for 2026?",
+        "What would restore Lee's basis next year?",
+        "Would a capital loss come off in the same step?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01289.mcq-explain-choices": 1,
+    "MCQ-REG-01289.mcq-concept": 1,
+    "MCQ-REG-01289.mcq-steps": 1
+  }
+}

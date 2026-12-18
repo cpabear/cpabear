@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00133",
+  "hash": "33dea7baa306",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00133.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is accuracy. $80,000 does not match the $8,000 the credit manager approved, so the recorded value does not match the real world, even though it passed the system's check.\n\n**Accuracy.** This is the answer. Accuracy asks whether a value matches the real world, here the approved credit limit of $8,000. The clerk added a zero, and the system recorded $80,000. An input check cannot catch this, because it knows only the rules for a credit limit, not what was approved. Catching it needs a comparison with the source, such as a review of new and changed credit limits against the approved credit applications by someone other than the clerk.\n\n**Completeness.** Completeness asks whether all required records and values are present. The credit limit is there, so nothing is missing; the value recorded is wrong.\n\n**Uniqueness.** Uniqueness asks whether each real-world item is recorded only once. The customer and its limit are recorded once.\n\n**Validity.** Validity asks whether a value fits its required format, type, and range. $80,000 is a whole-dollar amount from $1,000 to $100,000, so it is valid. That is exactly why the system accepted it, and why validity is the trap here: it is the dimension that passed, not the one that failed.",
+      "followups": [
+        "Who should review new credit limits against the approvals?",
+        "How is consistency different from accuracy?",
+        "What would a validity failure look like for a credit limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00133.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between two data quality dimensions that are easy to confuse: validity and accuracy.\n\nThe idea: a value can look right and be wrong. **Validity** asks whether a value fits its required format, type, and range, which an input check can test. **Accuracy** asks whether the value matches the real world, which no format rule can know.\n\n| Dimension | Question it asks | Can an input check test it? |\n|---|---|---|\n| Validity | Does the value fit its format, type, and range? | Yes |\n| Accuracy | Does the value match the real world? | No; it needs a comparison with a source |\n\nThe chapter's rule: validity is not accuracy. A value can pass every format and range rule and still be wrong, so input validation alone cannot ensure accuracy, which needs a comparison with a source document or another independent check.\n\nBear's credit limit shows the gap. The system requires a whole-dollar amount from $1,000 to $100,000, and $80,000 meets that rule, so the value is valid and the check accepts it. But the credit manager approved $8,000, so the value is inaccurate. Completeness and uniqueness are not in question: the limit is present and recorded once. So the dimension that failed is accuracy, and the control that catches it is a review of new and changed limits against the approved credit applications, by someone other than the clerk. See [Data Quality Dimensions](/isc/data-management/#data-quality-dimensions).",
+      "followups": [
+        "What are the six data quality dimensions?",
+        "Why should someone other than the clerk do the review?",
+        "Can two systems agree and both be inaccurate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00133.mcq-explain-choices": 1,
+    "MCQ-ISC-00133.mcq-concept": 1,
+    "MCQ-ISC-00133.mcq-remember": 1
+  }
+}

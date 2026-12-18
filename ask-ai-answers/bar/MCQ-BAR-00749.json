@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00749",
+  "hash": "6b18d4f8177a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00749.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $311,860: the present value of the four year-end payments at Polar's 6% incremental borrowing rate, $90,000 × 3.465106.\n\n**$311,860.** This is the answer. The leaseback is an operating lease (40% of the remaining life, 78% of fair value), title passes, and there is no repurchase option, so the transfer is a sale. Polar then accounts for the leaseback like any other lease, discounting at its incremental borrowing rate because the implicit rate is not readily determinable.\n\n**$330,571.** This uses the annuity due factor: $90,000 × 3.673012. That would fit payments at the start of each year. Polar pays at the end of each year, so the ordinary annuity factor applies.\n\n**$360,000.** This is the undiscounted total of the four payments, 4 × $90,000. The lease liability is measured at present value.\n\n**$400,000.** This records the sale proceeds as a liability, as in a failed sale. The leaseback is an operating lease and Polar has no repurchase option, so the transfer is a sale, and the liability covers only the leaseback payments.\n\nThe $260,000 carrying amount is there to distract. It sets the gain on the sale, $400,000 - $260,000 = $140,000, not the lease liability.",
+      "followups": [
+        "What right-of-use asset does Polar record?",
+        "What expense does Polar report on the leaseback in Year 1?",
+        "What if the leaseback covered eight of the ten years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00749.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the seller-lessee's accounting when a sale and leaseback qualifies as a sale.\n\nThe idea: once the transfer counts as a sale, the two halves of the deal are accounted for separately. The sale half is an ordinary sale of equipment, with a gain or loss. The lease half is an ordinary lease, measured the way any lessee measures one.\n\nThe rule: the seller-lessee first classifies the leaseback with the lessee criteria. If the leaseback is operating and nothing else blocks a sale, the seller-lessee derecognizes the asset, recognizes the full gain or loss, and records a right-of-use asset and a lease liability at the present value of the lease payments, using the implicit rate if readily determinable or otherwise its incremental borrowing rate.\n\n| Test | Polar's leaseback | Met? |\n|---|---|---|\n| Lease term | 4 ÷ 10 = 40% of remaining life | No |\n| Present value | $90,000 × 3.465106 = $311,860, 78% of $400,000 | No |\n| Ownership, purchase option, specialized | None | No |\n\nThe leaseback is operating, so the transfer is a sale:\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 400,000\nCr. Equipment[a] 260,000\nCr. Gain on Sale of Equipment[g] 140,000\n```\n\n```journal\nJan 1, Year 1\nDr. Right-of-Use Asset[a] 311,860\nCr. Lease Liability[l] 311,860\n```\n\nThe lease liability is $311,860. See [When the Transfer Is a Sale](/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-a-sale).",
+      "followups": [
+        "Why does the gain go entirely to Year 1?",
+        "How would a repurchase option change these entries?",
+        "What if the sale price were $450,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00749.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the leaseback.** Term: 4 ÷ 10 = 40%, below 75%. Present value: $90,000 × 3.465106 = $311,860, which is $311,860 ÷ $400,000 = 78%, below 90%. No ownership transfer, purchase option, or specialized asset. The leaseback is operating.\n2. **Decide whether it is a sale.** Operating leaseback, title passes, no repurchase option: a sale.\n3. **Pick the rate.** The implicit rate is not readily determinable, so use Polar's 6% incremental borrowing rate.\n4. **Pick the factor.** Payments come at the end of each year: ordinary annuity, 3.465106.\n5. **Measure the liability.** $90,000 × 3.465106 = $311,860.\n\nThe answer is $311,860.\n\nOn the exam, a sale and leaseback question often lists both annuity factors. Read the payment timing before you multiply.",
+      "followups": [
+        "What gain does Polar recognize on the sale?",
+        "How much interest accrues on the liability in Year 1?",
+        "Would Kodiak record this as an operating lease too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00749.mcq-explain-choices": 1,
+    "MCQ-BAR-00749.mcq-concept": 1,
+    "MCQ-BAR-00749.mcq-steps": 1
+  }
+}

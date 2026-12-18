@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00758",
+  "hash": "1c2ca904bc5c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00758.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000. Part I, line 2 takes §1231 property held more than one year that does not go through Part III: here, the land's gain and the truck's loss.\n\n**$38,000.** This adds the computer's $4,000 loss: $60,000 - $18,000 - $4,000. The computer was held seven months, so it is not §1231 property, and its loss is ordinary, entered directly in Part II.\n\n**$42,000.** This is the answer. The land, held seven years, is §1231 property: $60,000. The delivery truck, held four years and sold at a loss, is depreciable property sold at a loss, which goes in Part I: ($18,000). $60,000 - $18,000 = $42,000.\n\n**$60,000.** This leaves out the truck. Depreciable property held more than one year and sold at a loss goes in Part I; only gains on depreciable property go through Part III, since a loss has no recapture to compute.\n\n**$67,000.** This puts the machine's $25,000 gain in Part I: $60,000 - $18,000 + $25,000. A gain on depreciable property goes through Part III, where, because it is less than the machine's depreciation, all of it is recapture and goes to Part II.",
+      "followups": [
+        "What if the machine's gain had exceeded its depreciation?",
+        "What if the truck had been sold at a gain?",
+        "Would a casualty loss on the truck go on line 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00758.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the routing rules for Form 4797, Part I.\n\nPart I is where §1231 property is netted, but not every §1231 asset is entered on line 2. Line 2 takes §1231 property held more than one year that does not go through Part III: land, and depreciable property sold at a loss. Depreciable property sold at a gain goes to Part III first, so its recapture can be computed, and any gain above the recapture returns to Part I on a later line, not line 2.\n\n| Cub's disposition | Held | Where it goes |\n|---|---|---|\n| Land, $60,000 gain | 7 years | Part I, line 2 |\n| Delivery truck, ($18,000) loss | 4 years | Part I, line 2 |\n| Machine, $25,000 gain, less than its depreciation | 4 years | Part III; all recapture, carried to Part II |\n| Computer, ($4,000) loss | 7 months | Part II, directly |\n\nLine 2 is $60,000 - $18,000 = $42,000.\n\nThe holding period comes first: the computer fails it, so its loss is ordinary. Then gain or loss on depreciable property decides the part: a loss has no recapture to compute, so the truck goes straight to Part I, while the machine's gain must pass through Part III. See [Reference: Where Each Disposition Goes](/tcp/property-transactions/how-to-review-asset-disposition-schedules#reference-where-each-disposition-goes).",
+      "followups": [
+        "Where does Part III's leftover §1231 gain enter Part I?",
+        "Where does Part II's total go for a corporation?",
+        "What if the land had been held only ten months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00758.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Screen the holding periods.** The land (7 years), truck (4 years), and machine (4 years) were held more than one year. The computer (7 months) was not, so its $4,000 loss goes to Part II.\n2. **Route the depreciable gain.** The machine is depreciable property sold at a gain, so it goes to Part III. Its gain is less than its depreciation, so all $25,000 is recapture, carried to Part II.\n3. **Collect what is left for line 2.** The land's $60,000 gain and the truck's ($18,000) loss on depreciable property.\n4. **Net them.** $60,000 - $18,000 = $42,000.\n\nAnswer: $42,000.\n\nOn the exam, cross off anything held one year or less first, then pull out depreciable property sold at a gain for Part III. Whatever remains goes on line 2.",
+      "followups": [
+        "How much net ordinary income does Cub show in Part II?",
+        "What if the machine had been sold at a $5,000 loss?",
+        "Does the lookback apply to Cub's net §1231 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00758.mcq-explain-choices": 1,
+    "MCQ-TCP-00758.mcq-concept": 1,
+    "MCQ-TCP-00758.mcq-steps": 1
+  }
+}

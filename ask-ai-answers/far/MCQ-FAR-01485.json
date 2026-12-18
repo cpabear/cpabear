@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01485",
+  "hash": "386be270797e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01485.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $495,000. Cash paid for property, plant, and equipment is the additions line, less acquisitions that used no cash, adjusted for the change in what is owed for purchases on account.\n\n**$445,000.** This subtracts the $25,000 decrease in the amount owed to the dealers instead of adding it. A balance owed that falls during the year means Polar paid more than it bought: it paid off the $60,000 owed at January 1 as well as most of this year's purchases. $470,000 - $25,000 runs the adjustment backward.\n\n**$470,000.** This removes the warehouse correctly but treats the additions bought on account as the cash paid. Polar's payments also covered the $60,000 owed at the start of the year, while $35,000 of this year's purchases is still owed. Net, Polar paid $25,000 more than it bought.\n\n**$495,000.** This is the answer: $620,000 - $150,000 + $60,000 - $35,000. The $470,000 bought on account, plus the $25,000 by which the amount owed fell, is the cash that went to the dealers.\n\n**$645,000.** This leaves the $150,000 warehouse in the additions and adds the $25,000. A building acquired by issuing stock uses no cash. It is disclosed as a noncash investing and financing activity, not reported as an investing outflow.\n\n| Step | Amount |\n|---|---:|\n| Additions per rollforward | $620,000 |\n| Less: warehouse acquired for stock | (150,000) |\n| Add: owed to dealers, January 1 | 60,000 |\n| Less: owed to dealers, December 31 | (35,000) |\n| Cash paid for property, plant, and equipment | $495,000 |\n\nThe $84,000 of depreciation is a noncash expense and does not enter the computation.",
+      "followups": [
+        "How should Polar disclose the warehouse acquired for stock?",
+        "What if the dealers' balance had risen instead?",
+        "Where do later payments on a seller note appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01485.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the gap between a rollforward's additions line and the cash a company paid for property, plant, and equipment. The rollforward records what was acquired; the statement of cash flows reports what was paid.\n\nTwo adjustments close the gap:\n\n- **Noncash acquisitions come out.** Assets acquired by signing a note to the seller, issuing stock, or trading other assets are additions in the rollforward but use no cash. They are disclosed as noncash investing and financing activities.\n- **Purchases on account are adjusted for the change in payables.** Amounts owed for PP&E at year-end were not paid this year, and amounts owed at the start of the year were. Subtract an increase in those payables, or add a decrease.\n\nPolar's $620,000 of additions includes a $150,000 warehouse paid for with stock, so $470,000 was bought on account. During the year Polar paid the $60,000 it owed at January 1 and left $35,000 of this year's purchases unpaid. The amount owed fell by $25,000, so cash paid exceeded purchases by that amount: $470,000 + $25,000 = $495,000. Depreciation plays no part; it reduces the carrying amount without using cash.\n\nSee [Cash Flows From the Rollforward](/far/accounting-basics/reconciling-inventory-ppe-and-payables#cash-flows-from-the-rollforward).",
+      "followups": [
+        "How are disposal proceeds found from the rollforward?",
+        "Why are purchases and proceeds never netted?",
+        "What if Polar had traded old equipment for the warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01485.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the additions line.** $620,000.\n2. **Remove noncash acquisitions.** The warehouse was paid for in stock: $620,000 - $150,000 = $470,000 bought on account.\n3. **Find the change in payables for PP&E.** $35,000 - $60,000 = a $25,000 decrease.\n4. **Adjust for it.** A decrease means Polar paid more than it bought, so add it: $470,000 + $25,000 = $495,000.\n5. **Leave out depreciation.** The $84,000 uses no cash.\n\nThe answer is $495,000. Exam habit: write the formula once, additions less noncash acquisitions plus beginning payables less ending payables, and check the sign of the payables change before you add or subtract.",
+      "followups": [
+        "What if Polar owed the dealers $80,000 at year-end?",
+        "Is depreciation added back in operating activities?",
+        "How would a note to the seller change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01485.mcq-explain-choices": 1,
+    "MCQ-FAR-01485.mcq-concept": 1,
+    "MCQ-FAR-01485.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00997",
+  "hash": "36427159d7bd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00997.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $535,000. Inventory includes the goods Bear holds title to, wherever they are: $500,000 - $35,000 + $40,000 + $18,000 + $12,000 = $535,000.\n\n**$495,000.** This leaves out the $40,000 of goods bought FOB shipping point: $535,000 - $40,000. Title passed to Bear when the supplier shipped them on December 29, so they are Bear's inventory while in transit, even though they arrive in January.\n\n**$517,000.** This leaves out the $18,000 of goods shipped to a customer FOB destination: $535,000 - $18,000. Title does not pass until the customer receives them on January 2, so they are still Bear's at year-end, and Bear records no sale for them in Year 2.\n\n**$523,000.** This leaves out the $12,000 of goods on consignment at the retailer: $535,000 - $12,000. A consignor keeps title until the consignee sells the goods, so they stay in Bear's inventory even on the retailer's shelves.\n\n**$535,000.** This is the answer. Start with the $500,000 count, subtract the $35,000 of goods Bear holds on consignment for another company (they belong to the consignor), then add the $40,000 in transit to Bear FOB shipping point, the $18,000 in transit to a customer FOB destination, and the $12,000 out on consignment.\n\nThe $25,000 bought FOB destination is rightly left out: it belongs to the supplier until Bear receives it on January 3.",
+      "followups": [
+        "What if the $40,000 had been shipped FOB destination?",
+        "Does the consignee ever report consigned goods as inventory?",
+        "Should Bear record a sale for the $18,000 shipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00997.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests ownership of goods at year-end. Goods belong in the inventory of whoever holds title, wherever the goods happen to be. A count shows what is in the warehouse, so it must be adjusted for goods that are there but not owned, and for goods that are owned but somewhere else.\n\nTwo rules decide who holds title:\n\n- **Goods in transit:** under FOB shipping point, title passes when the seller hands the goods to the carrier, so goods in transit belong to the buyer. Under FOB destination, title passes when the buyer receives them, so they belong to the seller.\n- **Consignment:** the consignor keeps title until the consignee sells the goods to a third party. The consignee never includes them in its inventory.\n\nApplied to Bear's items:\n\n| Item | Title holder at December 31 | Adjustment to the count |\n|---|---|---:|\n| Goods Bear holds on consignment for another company | The consignor | -$35,000 |\n| Bought FOB shipping point, in transit | Bear | +40,000 |\n| Bought FOB destination, in transit | The supplier | 0 |\n| Sold FOB destination, in transit | Bear | +18,000 |\n| Bear's goods on consignment at a retailer | Bear | +12,000 |\n\nSo inventory is $500,000 - $35,000 + $40,000 + $18,000 + $12,000 = $535,000. See [Ownership of Goods](/far/assets/inventory#ownership-of-goods).",
+      "followups": [
+        "When does a consignor record revenue on consigned goods?",
+        "What if the consigned goods at the retailer had sold?",
+        "How do FOB terms affect the seller's revenue cutoff?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00997.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the count.** $500,000.\n2. **Remove goods Bear does not own.** The $35,000 Bear holds on consignment belongs to the consignor: $500,000 - $35,000 = $465,000.\n3. **Add purchases in transit that Bear owns.** FOB shipping point means title passed on shipment, December 29: $465,000 + $40,000 = $505,000. The $25,000 shipped FOB destination is the supplier's until January 3, so it stays out.\n4. **Add sales in transit that Bear still owns.** FOB destination means title passes on delivery, January 2: $505,000 + $18,000 = $523,000.\n5. **Add Bear's goods out on consignment.** The retailer has not sold them, so Bear keeps title: $523,000 + $12,000 = $535,000.\n\nThe answer is $535,000.\n\nOn the exam, take each item in turn and ask who held title at year-end, then compare that with whether the count included the goods. Each wrong choice here is the answer less one item, so one skipped line costs the question.",
+      "followups": [
+        "What if the customer shipment were FOB shipping point?",
+        "How would a cutoff error here affect net income?",
+        "Which year-end items most often cause cutoff errors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00997.mcq-explain-choices": 1,
+    "MCQ-FAR-00997.mcq-concept": 1,
+    "MCQ-FAR-00997.mcq-steps": 1
+  }
+}

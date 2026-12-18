@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01328",
+  "hash": "3b07074f1f82",
+  "answers": [
+    {
+      "id": "MCQ-REG-01328.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 50.0%. Under the throwback rule, State A's numerator includes sales shipped from State A to a state where Grizzly is not taxable, and sales shipped from State A to the U.S. government.\n\n**25.0%.** This uses only the sales delivered to State A customers, $1,500,000 ÷ $6,000,000, as if State A had no throwback rule. The facts say State A follows UDITPA's throwback rule, so the untaxed State C sales and the government sales come back to State A.\n\n**33.3%.** This throws back the government sales but treats Grizzly as taxable in State C: ($1,500,000 + $500,000) ÷ $6,000,000. Grizzly's only activity in State C is soliciting orders for goods, so P.L. 86-272 bars State C's income tax, and Grizzly is not taxable there.\n\n**41.7%.** This throws back the State C sales but leaves out the government sales: ($1,500,000 + $1,000,000) ÷ $6,000,000. UDITPA also throws back sales shipped from the state to the U.S. government, wherever the agencies are.\n\n**50.0%.** This is the answer: ($1,500,000 + $1,000,000 + $500,000) ÷ $6,000,000 = $3,000,000 ÷ $6,000,000. The State B customer sales stay with State B, because Grizzly has an office there and files returns, and the denominator stays at total sales everywhere.\n\n| Sales | In State A's numerator? |\n|---|---|\n| State A customers, $1,500,000 | Yes, delivered there |\n| State B customers, $3,000,000 | No, Grizzly is taxable in State B |\n| State C customers, $1,000,000 | Yes, thrown back |\n| U.S. government agencies, $500,000 | Yes, thrown back |",
+      "followups": [
+        "What if State A had no throwback rule?",
+        "Why doesn't the throwback change the denominator?",
+        "What if the State C orders shipped from another state's warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01328.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the throwback rule for the sales factor.\n\nThe idea: the sales factor assigns a sale of goods to the state where the customer receives them. That works when the seller is taxable in that state. When it is not, because it has no nexus there or because P.L. 86-272 protects it, the income from those sales would be taxed nowhere. The throwback rule sends that income back to the state the goods were shipped from.\n\nThe rule: under UDITPA, a sale shipped from an office, warehouse, or factory in the state to a customer in a state where the seller is not taxable is thrown back into the numerator of the state of shipment. Sales shipped from the state to the U.S. government are thrown back too. The denominator does not change, because those sales are part of total sales everywhere either way. Apply the rule only when the facts say the state has one.\n\nApplied to Grizzly: all goods ship from State A. The $1,500,000 delivered in State A is in the numerator. Grizzly only solicits orders in State C, so P.L. 86-272 protects it, and the $1,000,000 of State C sales are thrown back. The $500,000 sold to U.S. government agencies is thrown back as well. Grizzly is taxable in State B, so its sales to customers there stay out. The factor is $3,000,000 ÷ $6,000,000 = 50.0%.\n\nSee [Throwback sales](/reg/taxation-of-entities/state-and-local-taxation#throwback-sales).",
+      "followups": [
+        "Would Grizzly be taxable in State C with an office there?",
+        "How is the sales factor used in the apportionment formula?",
+        "Does every state have a throwback rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01328.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with sales delivered in State A.** $1,500,000.\n2. **Check each other state for taxability.** Grizzly has an office and files in State B, so it is taxable there. In State C it only solicits orders, so P.L. 86-272 protects it, and it is not taxable there.\n3. **Throw back the untaxed sales.** Add the $1,000,000 shipped to State C.\n4. **Throw back sales to the U.S. government.** Add the $500,000 shipped from State A to federal agencies.\n5. **Total the numerator.** $1,500,000 + $1,000,000 + $500,000 = $3,000,000.\n6. **Divide by total sales, unchanged.** $1,500,000 + $3,000,000 + $1,000,000 + $500,000 = $6,000,000, and $3,000,000 ÷ $6,000,000 = 50.0%.\n\nThe sales factor is 50.0%. On the exam, mark each destination state taxable or not before adding anything to the numerator.",
+      "followups": [
+        "What if property and payroll factors were each 60%?",
+        "What if the State C orders shipped from State D?",
+        "Does every state use a throwback rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01328.mcq-explain-choices": 1,
+    "MCQ-REG-01328.mcq-concept": 1,
+    "MCQ-REG-01328.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01408",
+  "hash": "3714f410b972",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01408.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $113,000. Equity under the modified cash basis rolls forward as it does on any basis: beginning equity, plus the excess of revenues over expenses that Bear's basis measures, less dividends.\n\n**$103,000.** This deducts the $10,000 loan principal repayment. Bear records borrowings as liabilities, so repaying principal reduces the loan and cash. It is not an expense and does not touch equity.\n\n**$109,000.** This deducts a full year of depreciation, $40,000 ÷ 5 = $8,000. The equipment was bought on July 1, so Year 2 bears only half a year: $8,000 × 6/12 = $4,000. The extra $4,000 understates equity.\n\n**$113,000.** This is the answer. The excess of revenues over expenses is $300,000 - $210,000 - $4,000 - $3,000 = $83,000, and equity is $50,000 + $83,000 - $20,000 = $113,000.\n\n**$133,000.** This leaves out the $20,000 of dividends. Dividends are not expenses, so they do not reduce the excess of revenues over expenses, but they are distributions to the owners and reduce equity.\n\nSeveral items in the question never reach equity:\n\n| Item | Effect on Year 2 equity |\n|---|---|\n| $40,000 equipment purchase | None; capitalized, with only $4,000 of depreciation expensed |\n| $60,000 loan proceeds | None; recorded as a liability |\n| $10,000 principal repayment | None; reduces the liability |\n| $3,000 interest paid | Reduces it; expensed when paid |\n| $5,000 unpaid wages | None; Bear does not accrue wages |",
+      "followups": [
+        "What would Bear report as the loan balance at year-end?",
+        "What would Bear report as equipment, net, at year-end?",
+        "How would accruing the unpaid wages change equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01408.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how modified cash basis statements are prepared and how they tie together.\n\nThe idea: the modified cash basis begins with cash receipts and payments, then adds the accrual treatments the entity has chosen. The statement of revenues and expenses reports only what those choices count as revenue and expense, and equity rolls forward from it just as retained earnings does under GAAP.\n\nThe rule, as Bear applies it: capitalize equipment and depreciate it, so the purchase is an asset and only depreciation is an expense; record borrowings as liabilities, so loan proceeds are not revenue and principal payments are not expenses; and record wages and interest only when paid. Ending equity is beginning equity plus the excess of revenues over expenses, less distributions to owners.\n\nApplied to Bear: revenues collected are $300,000. Expenses are the $210,000 of operating expenses paid, half a year of depreciation ($40,000 ÷ 5 × 6/12 = $4,000), and the $3,000 of interest paid, for an excess of $83,000. The loan proceeds and the principal repayment change cash and the liability, not income, and the unpaid wages are not accrued. Equity is $50,000 + $83,000 - $20,000 of dividends = $113,000.\n\nThe chapter walks through a full set of these statements in [Example: Preparing Modified Cash Basis Statements](/far/specialized-reporting/modified-cash-basis#example-preparing-modified-cash-basis-statements).",
+      "followups": [
+        "How would Bear's year-end cash balance be computed?",
+        "What if Bear also accrued interest on the loan?",
+        "Where does Bear explain the change in equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01408.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with revenue.** Cash collected from customers: $300,000.\n2. **Deduct operating expenses paid.** $300,000 - $210,000 = $90,000.\n3. **Deduct half a year of depreciation.** $40,000 ÷ 5 = $8,000 a year; $8,000 × 6/12 = $4,000. $90,000 - $4,000 = $86,000.\n4. **Deduct interest paid.** $86,000 - $3,000 = $83,000 excess of revenues over expenses.\n5. **Skip items that are not income.** The equipment purchase is capitalized, the loan proceeds and the $10,000 principal repayment change the liability, and the $5,000 of unpaid wages is not accrued.\n6. **Roll equity forward.** $50,000 + $83,000 - $20,000 of dividends = $113,000.\n\nThe answer is $113,000. On the exam, read the entity's stated policies first, then sort each item into income, balance sheet only, or ignored.",
+      "followups": [
+        "What if the equipment was bought on January 1?",
+        "What if Bear's policy accrued the unpaid wages?",
+        "How would Bear report the loan at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01408.mcq-explain-choices": 1,
+    "MCQ-FAR-01408.mcq-concept": 1,
+    "MCQ-FAR-01408.mcq-steps": 1
+  }
+}

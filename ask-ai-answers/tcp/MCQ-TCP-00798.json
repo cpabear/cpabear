@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00798",
+  "hash": "e90b4eefee39",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00798.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000; $12,000. On an interest-free loan from a shareholder to her corporation, Riley is treated as contributing the forgone interest to Grizzly's capital, which adds to her stock basis, and Grizzly as paying it back to her as interest.\n\n**$0; $0.** This treats §7872 as reaching only loans to shareholders, employees, and family members. A below-market loan from a shareholder to her corporation is recast too.\n\n**$0; $12,000.** This records the contribution to capital but not the interest. The recast has two legs, and the second one, Grizzly paying the forgone interest back to Riley, is interest income to her.\n\n**$12,000; $0.** This reports the interest but treats the deemed transfer as a gift or an expense. On a loan from a shareholder to the corporation, the deemed transfer is a contribution to capital, which increases her stock basis.\n\n**$12,000; $12,000.** This is the answer. The forgone interest on a demand loan is computed at the short-term AFR: $300,000 × 4% = $12,000. Riley contributes $12,000 to Grizzly's capital, raising her basis, and receives $12,000 back as interest income. Grizzly deducts $12,000 of interest expense.\n\nThe purpose of the loan, buying equipment, and the mid-term and long-term rates are there to distract. None of them changes the computation.",
+      "followups": [
+        "Can Grizzly deduct the $12,000 of interest?",
+        "What if Riley charged 2% interest on the loan?",
+        "How does this differ from Grizzly lending to Riley?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00798.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a below-market loan running the other way: the shareholder lends to her corporation.\n\nIn plain English, §7872 recasts every below-market loan in two legs: the lender is treated as giving the borrower the forgone interest, and the borrower as paying it back as interest. When a shareholder lends to her own corporation, the first leg looks like the shareholder putting more money into the company, so it is a contribution to capital.\n\n| Leg | Riley (lender) | Grizzly (borrower) |\n|---|---|---|\n| Riley transfers $12,000 to Grizzly | Contribution to capital: stock basis up $12,000 | Receives a contribution to capital |\n| Grizzly pays $12,000 back as interest | Interest income, $12,000 | Interest expense, $12,000 |\n\nThe forgone interest on a demand loan is computed each year at the short-term AFR: $300,000 × 4% = $12,000.\n\nSo Riley reports $12,000 of interest income, and her basis in her Grizzly stock rises by $12,000. The recast does not leave her even for the year: she has taxable interest now, matched only by extra basis that matters when she sells the stock. See [Below-Market Loans (IRC §7872)](/tcp/property-transactions/related-party-transactions#below-market-loans-irc-7872).",
+      "followups": [
+        "Would a $10,000 loan from Riley be recast?",
+        "Which AFR applies if the loan runs for 4 years?",
+        "When does Riley benefit from the higher stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00798.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the loan.** A shareholder lending to her corporation: a shareholder-to-corporation loan of $300,000, above the $10,000 de minimis limit.\n2. **Pick the rate.** Demand loan: short-term AFR, 4%.\n3. **Compute the forgone interest.** $300,000 × 4% = $12,000.\n4. **Recast the first leg.** Riley is treated as transferring $12,000 to Grizzly as a contribution to capital. Her stock basis rises by $12,000.\n5. **Recast the second leg.** Grizzly is treated as paying $12,000 back to Riley as interest. Riley reports $12,000 of interest income; Grizzly deducts $12,000 of interest expense.\n6. **Answer in the order asked.** Interest income $12,000; basis increase $12,000.\n\nName the lender and the borrower before you recast anything. The deemed transfer always runs from lender to borrower, and its label comes from their relationship.",
+      "followups": [
+        "How does the loan change Grizzly's taxable income?",
+        "What if the loan charged 4% interest?",
+        "What if this were a 5-year term loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00798.mcq-explain-choices": 1,
+    "MCQ-TCP-00798.mcq-concept": 1,
+    "MCQ-TCP-00798.mcq-steps": 1
+  }
+}

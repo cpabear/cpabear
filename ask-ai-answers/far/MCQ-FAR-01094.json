@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01094",
+  "hash": "f2da12d64192",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01094.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to report it as a separate item in reconciling the change in cash. A change in exchange rates changes the dollar amount of cash held in foreign currencies without any cash coming in or going out, so it is not an operating, investing, or financing flow, but the statement must still explain it.\n\n**As a separate item in reconciling the change in cash.** This is the answer. The effect of exchange rate changes on cash gets a line of its own after the three activities, so that operating, investing, and financing activities plus the effect equal the change in cash on the balance sheet. Costco's statement shows this line, a $38 million decrease in its latest year.\n\n**As an adjustment to net income in operating activities.** No cash was received or paid in Polar's operations. The decline is a change in the dollar measure of cash already held, so putting it in operating activities would misstate operating cash flow.\n\n**As an outflow in investing activities.** Polar did not buy an investment or a long-term asset. The cash held abroad is still cash; only its value in dollars fell.\n\n**In other comprehensive income only.** For a foreign subsidiary, translation adjustments do go to other comprehensive income. But the statement of cash flows must account for the whole change in cash, and $25,000 of that change came from exchange rates, so the statement reports it.",
+      "followups": [
+        "Where does the $25,000 sit in the cash reconciliation?",
+        "How would a $25,000 increase be reported?",
+        "Why does Costco report membership fees separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01094.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one line of the statement of cash flows that Costco's statement has and Bear's lacks: the effect of exchange rate changes on cash.\n\nWhen a company holds cash in foreign currencies, it reports that cash in dollars. If the exchange rate moves, the dollar amount of the cash changes even though nothing was received or paid. The statement of cash flows has to explain the full change in cash from the beginning of the year to the end, so it needs a place for this change.\n\nThe rule: the effect of exchange rate changes on cash balances held in foreign currencies is reported as a separate part of the reconciliation of the change in cash, not as an operating, investing, or financing activity.\n\nApplied to Polar: the $25,000 decline appears on its own line, after the three activities. Operating, investing, and financing cash flows, less the $25,000, equal the net change in cash, which ties to the cash on the balance sheet.\n\nCostco's statement follows this layout: after net cash used in financing activities comes the effect of exchange rate changes on cash and cash equivalents, and then the net change in cash. See [Costco](/far/financial-statement-presentation/sample-financial-statements#costco).",
+      "followups": [
+        "Why does Costco defer its membership fees?",
+        "How does this line help the statement tie to the balance sheet?",
+        "What else on Costco's balance sheet differs from Bear's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01094.mcq-explain-choices": 1,
+    "MCQ-FAR-01094.mcq-concept": 1,
+    "MCQ-FAR-01094.mcq-remember": 1
+  }
+}

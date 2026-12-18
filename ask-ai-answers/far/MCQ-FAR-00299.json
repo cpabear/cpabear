@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00299",
+  "hash": "07881ae04ab6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00299.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $78,000. In a hosting arrangement that is a service contract, Polar capitalizes only the implementation costs of the application development stage: configuration, integration, and testing.\n\n**$78,000.** This is the answer. Configuring and integrating the software ($60,000) and testing it before go-live ($18,000) are application development stage activities: $60,000 + $18,000 = $78,000.\n\n**$87,000.** This also capitalizes the $9,000 of training. Training is a post-implementation and operation stage cost, expensed as incurred.\n\n**$93,000.** This also capitalizes the consultant's $15,000 evaluation of competing vendors. Evaluating alternatives and selecting a vendor are preliminary project stage activities, which are expensed.\n\n**$114,000.** This also capitalizes the $36,000 of hosting fees. The fees pay for the hosting service itself and are expensed as the service is received. Only implementation costs follow the stage model.\n\nPolar presents the $78,000 in the same balance sheet line as prepaid hosting fees, not as an intangible asset, and amortizes it over the three-year term at $26,000 a year, in the same income statement line as the hosting fees.",
+      "followups": [
+        "Why aren't the capitalized costs an intangible asset?",
+        "How does ASU 2025-06 change this?",
+        "What if Polar could take possession of the software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00299.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the implementation costs of a cloud computing arrangement that is a service contract.\n\nThe idea: Polar has not bought software. It pays a vendor to use software the vendor hosts, so there is no software asset, and the hosting fees are a service expense. But getting the hosted software to work for Polar takes real setup work, which benefits the whole term of the arrangement. Under ASU 2018-15, Polar treats those implementation costs the way it would treat the costs of internal-use software, stage by stage:\n\n| Stage | Polar's cost | Treatment |\n|---|---|---|\n| Preliminary project (evaluating vendors) | $15,000 | Expense |\n| Application development (configuration, integration, testing) | $60,000 + $18,000 | Capitalize |\n| Post-implementation and operation (training) | $9,000 | Expense |\n\nThe $36,000 of hosting fees is outside the stage model: it is the service itself, expensed as received.\n\nSo Polar capitalizes $78,000. The capitalized costs are not an intangible asset. They go in the same balance sheet line as prepaid hosting fees and are amortized on a straight-line basis over the term, $78,000 ÷ 3 = $26,000 a year, in the same income statement line as the hosting fees. See [Cloud Computing Arrangements](/far/assets/intangible-assets#cloud-computing-arrangements).",
+      "followups": [
+        "When does amortization of the $78,000 start?",
+        "How are these payments classified for cash flows?",
+        "Would maintenance costs be capitalized here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00299.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the arrangement.** Polar cannot take possession of the software, so this is a service contract. There is no software asset, but implementation costs follow the stage model.\n2. **Set aside the hosting fees.** The $36,000 of monthly fees is the service itself, expensed as received.\n3. **Classify each implementation cost by stage.**\n   - Evaluating vendors, $15,000: preliminary project stage, expense.\n   - Configuring and integrating, $60,000: application development stage, capitalize.\n   - Testing before go-live, $18,000: application development stage, capitalize.\n   - Training, $9,000: post-implementation stage, expense.\n4. **Add the capitalized costs.** $60,000 + $18,000 = $78,000.\n\nOn the exam, a quick sort works: costs before the vendor is chosen and costs after go-live are expensed, and the build in between is capitalized.",
+      "followups": [
+        "What is the annual amortization of the $78,000?",
+        "Where does the $78,000 appear on the balance sheet?",
+        "How would a renewal option affect the amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00299.mcq-explain-choices": 1,
+    "MCQ-FAR-00299.mcq-concept": 1,
+    "MCQ-FAR-00299.mcq-steps": 1
+  }
+}

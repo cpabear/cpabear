@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01414",
+  "hash": "c0db8f0abfca",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01414.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an option to buy francs at a set rate in six months. Polar owes francs, so it needs protection against a stronger franc, and an option, unlike a forward contract, lets it keep the benefit if the franc weakens, for a premium.\n\n**A forward contract to buy francs.** This protects against a stronger franc, which is half of what Polar wants. But a forward locks in the rate in both directions: if the franc weakens, Polar must still buy at the forward rate and gives up the savings. Polar specifically wants to benefit from a weaker franc and is willing to pay for that.\n\n**A forward contract to sell francs.** This is the wrong direction. Selling francs forward suits a company that will receive francs. Polar will pay francs, so a forward sale would leave it needing even more francs at the future spot rate, adding to its exposure.\n\n**An option to sell francs.** This is also the wrong direction. An option to sell protects a company that will receive francs, such as an exporter with a franc receivable, against a weaker franc. Polar's risk is a stronger franc.\n\n**An option to buy francs.** This is the answer. It gives Polar the right, but not the obligation, to buy francs at the set rate. If the franc strengthens, Polar exercises the option and caps its cost. If the franc weakens, Polar lets the option lapse and buys at the cheaper market rate. The premium is the price of that flexibility.\n\nPolar's euro sales are a distractor: a natural hedge works only when inflows and outflows are in the same currency, and euros do not offset francs.",
+      "followups": [
+        "When would a forward be better than the option?",
+        "How could Polar create a natural hedge in francs?",
+        "How does the premium affect Polar's total cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01414.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to choose a hedge for currency risk on a foreign-currency payable.\n\nThe idea: currency risk arises when an entity has assets, liabilities, or expected cash flows in a foreign currency. A company that owes a foreign currency loses when that currency strengthens, because buying it costs more dollars. A company that will receive a foreign currency loses when that currency weakens.\n\nThe rule, from the chapter's three strategies:\n\n- A **forward contract** locks in an exchange rate for a future date, removing the uncertainty in both directions.\n- A **currency option** gives the right, but not the obligation, to exchange at a set rate. It protects against loss while keeping the upside, for a premium.\n- A **natural hedge** matches revenues and expenses, or assets and liabilities, in the same foreign currency.\n\nTwo choices decide the hedge: the instrument (lock in the rate, or protect and keep the upside) and the direction (buy the currency you will pay, sell the currency you will receive).\n\nApplied to Polar: it will pay francs, so it needs the right to buy francs. It wants to benefit if the franc weakens and will pay a premium, so it needs an option rather than a forward. That gives an option to buy francs at a set rate. The euro sales cannot help, because they are in a different currency.\n\nThe chapter's [Currency Risk](/bar/business-analysis-prospective/risk-management#currency-risk) section works both a forward and an option for Polar's euro receivable.",
+      "followups": [
+        "How does a natural hedge differ from an option?",
+        "When does a company buy an option to sell currency?",
+        "Is a currency option sharing risk under COSO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01414.mcq-explain-choices": 1,
+    "MCQ-BAR-01414.mcq-concept": 1
+  }
+}

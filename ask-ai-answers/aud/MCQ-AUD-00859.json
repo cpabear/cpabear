@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00859",
+  "hash": "e5d3f2bc4457",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00859.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a compilation of Panda's monthly financial statements. Written representations go with assurance, and a compilation provides none.\n\n**A review of the annual statements under the SSARSs.** A review provides limited assurance, and the accountant obtains a representation letter from management, just as an auditor does.\n\n**A compilation of the monthly statements.** This is the answer. A compilation provides no assurance, so the SSARSs do not require a representation letter. The same is true of a preparation engagement. Giving the report to a bank does not change that.\n\n**An examination of the greenhouse gas statement.** An examination is an attestation engagement that provides reasonable assurance. The practitioner obtains written representations from the responsible party, here Panda's management, which takes responsibility for the subject matter and confirms that it has provided all relevant information.\n\n**A review of the loan covenant compliance statement.** An attestation review provides limited assurance, and the practitioner obtains written representations from the responsible party, as in an examination.\n\nThe bank is there to distract. Who receives the report does not decide whether representations are required; the level of assurance does.",
+      "followups": [
+        "What do representations in an attestation engagement cover?",
+        "Does a review of interim information need a letter?",
+        "Is a preparation engagement treated like a compilation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00859.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which engagements other than audits require written representations.\n\nThe logic carries over from the audit. When a CPA expresses assurance, it relies on management taking responsibility for the subject matter and confirming that it provided everything relevant. So written representations follow assurance:\n\n| Engagement | Assurance | Written representations? |\n|---|---|---|\n| Audit | Reasonable | Yes |\n| Attestation examination | Reasonable | Yes, from the responsible party |\n| Review of financial statements (SSARSs) or of interim financial information | Limited | Yes |\n| Attestation review | Limited | Yes, from the responsible party |\n| Compilation or preparation engagement | None | Not required |\n\nIn each assurance engagement the content follows the same pattern: management takes responsibility for the subject matter and confirms that it has provided all relevant information.\n\nPanda's four engagements line up against that table. The annual review, the greenhouse gas examination, and the covenant compliance review all provide assurance, so each needs written representations. The compilation of the monthly statements provides no assurance, so the firm may issue its report without them. The bank's use of the reports does not move any engagement from one row to another. See [Other Engagements](/aud/completing-the-audit-and-reporting/written-representations#other-engagements).",
+      "followups": [
+        "Who is the responsible party in an attestation engagement?",
+        "Is a review letter dated like an audit letter?",
+        "Why does assurance call for written representations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00859.mcq-explain-choices": 1,
+    "MCQ-AUD-00859.mcq-concept": 1,
+    "MCQ-AUD-00859.mcq-remember": 1
+  }
+}

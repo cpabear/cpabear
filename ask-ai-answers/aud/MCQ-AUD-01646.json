@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01646",
+  "hash": "c30a1312fd3f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01646.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700,000; $800,000. A probable loss estimated as a range, with no amount in the range a better estimate than any other, is accrued at the minimum, and the rest of the range is disclosed as a possible additional loss.\n\n**$700,000; $800,000.** This is the answer. Panda accrues the low end of the range, $700,000, because no amount in the range is a better estimate. The possible additional loss is the rest of the range: $1,500,000 - $700,000 = $800,000. Panda discloses the nature of the suit and that additional exposure in the notes.\n\n**$700,000; $3,300,000.** The accrual is right, but the additional loss is measured against the $4,000,000 the plaintiffs seek: $4,000,000 - $700,000 = $3,300,000. The amount claimed is not the measure of the loss. Plaintiffs often ask for far more than they expect to get, and the top of the reasonably estimated range is $1,500,000.\n\n**$1,100,000; $400,000.** This accrues the midpoint, ($700,000 + $1,500,000) / 2 = $1,100,000, and discloses the $400,000 above it. U.S. GAAP does not average the range. When no amount is a better estimate than any other, the accrual is the minimum.\n\n**$1,500,000; $0.** This accrues the top of the range, perhaps out of conservatism, which leaves nothing to disclose. The amount above the minimum is a possible loss, not a probable one, so it is disclosed rather than accrued.\n\nThe $250,000 materiality figure plays no part in the measurement. It only tells you that the suit matters to the audit.",
+      "followups": [
+        "What if $1,000,000 were the best estimate in the range?",
+        "What if the loss were only reasonably possible?",
+        "What evidence does the auditor need about each legal matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01646.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a probable loss contingency is measured when the estimate is a range, and what the auditor expects to see accrued and disclosed.\n\nThe idea: an accrual should not overstate a loss that no one can pin down, but readers should still learn how large it could get. So the entity books the part of the loss it can reasonably support and tells readers about the rest.\n\nThe rule, from ASC 450-20: a loss that is probable and can be reasonably estimated is accrued. If the estimate is a range and one amount in it is a better estimate than the others, that amount is accrued. If no amount is better than any other, the entity accrues the minimum of the range and discloses the possible additional loss. A loss that is only reasonably possible is disclosed but not accrued, and a remote one generally needs no disclosure.\n\nApplied to Panda: the lawyer and management agree that a loss is probable, and the range is $700,000 to $1,500,000 with no better estimate. Panda accrues $700,000 and discloses the suit with the possible additional loss of $800,000. The $4,000,000 the plaintiffs seek is not the measure of the loss. The auditor checks each element against the evidence: the cause arose in Year 1, the lawyer's evaluation supports probable, and the range supports the amount.\n\nSee [What the Auditor Is Evaluating](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#what-the-auditor-is-evaluating).",
+      "followups": [
+        "How does an unasserted claim change this analysis?",
+        "What if the contamination began after year-end?",
+        "What if the lawyer's range differed from management's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01646.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the likelihood.** The lawyer and management agree that a loss is probable, so it is accrued if it can be reasonably estimated.\n2. **Check the estimate.** The range is $700,000 to $1,500,000, with no amount better than another, so the accrual is the minimum: $700,000.\n3. **Compute the possible additional loss.** Top of the range less the accrual: $1,500,000 - $700,000 = $800,000.\n4. **Set aside the extra facts.** The $4,000,000 the plaintiffs seek is not the measure of the loss, and the $250,000 materiality only confirms that the suit matters.\n5. **Match the pair.** Accrue $700,000; disclose $800,000.\n\nThe answer is $700,000; $800,000. Exam habit: for any range, ask first whether one amount is a better estimate, and accrue the minimum only if none is.",
+      "followups": [
+        "What if $1,200,000 were the most likely amount?",
+        "What if the loss could not be estimated at all?",
+        "Why isn't the amount the plaintiffs seek the measure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01646.mcq-explain-choices": 1,
+    "MCQ-AUD-01646.mcq-concept": 1,
+    "MCQ-AUD-01646.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01269",
+  "hash": "fb24cb720d1c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01269.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200,000 for Grizzly and $860,000 for Panda. Under ASC 842, a finance lease's costs are amortization and interest, which EBITDA adds back, while an operating lease's single lease cost stays in operating expenses and reduces EBITDA.\n\n**$850,000; $860,000.** Panda's figure is right, but Grizzly's deducts both the $250,000 of right-of-use amortization and the $100,000 of lease interest, as if they were rent: $1,200,000 - $350,000 = $850,000. Those costs are amortization and interest, two of the items EBITDA adds back.\n\n**$950,000; $860,000.** This deducts the $250,000 of right-of-use amortization as an operating expense while leaving the interest out: $1,200,000 - $250,000 = $950,000. Amortization of a right-of-use asset is amortization like any other, so EBITDA adds it back.\n\n**$1,200,000; $860,000.** This is the answer. Grizzly: $5,000,000 - $3,800,000 = $1,200,000, with fixture depreciation, lease amortization, and lease interest all excluded. Panda: $5,000,000 - $3,800,000 - $340,000 = $860,000, with fixture depreciation excluded but the operating lease cost deducted.\n\n**$1,200,000; $1,200,000.** Grizzly's figure is right, but Panda's adds back its $340,000 of operating lease cost. That turns EBITDA into EBITDAR, which also adds back rent. EBITDA leaves operating lease cost in.\n\nThe $340,000 gap between the two companies' EBITDA comes entirely from lease classification. On an EBITDAR basis both are $1,200,000, which is why analysts in lease-heavy industries compare EBITDAR.",
+      "followups": [
+        "What are the two companies' EBITDAR margins?",
+        "Why is operating lease cost not added back in EBITDA?",
+        "How would owning the stores change Grizzly's EBITDA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01269.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how lease accounting under ASC 842 changes EBITDA. Two retailers with identical stores and identical cash costs can report very different EBITDA depending on how their leases are classified.\n\nThe rules for a lessee:\n\n- An **operating lease** is reported as a single lease cost, generally straight-line, within operating expenses. All of it reduces EBITDA.\n- A **finance lease** is reported as amortization of the right-of-use asset and interest on the lease liability. EBITDA adds both back.\n- A company that owns its assets reports depreciation, and interest on any borrowing, which EBITDA also excludes.\n\nFor Grizzly and Panda, start with the same operating result: $5,000,000 of revenue less $3,800,000 of other operating expenses is $1,200,000. Fixture depreciation is excluded for both. Grizzly's finance lease costs are amortization and interest, so they are excluded too, and its EBITDA is $1,200,000. Panda's operating lease cost of $340,000 stays in, so its EBITDA is $860,000.\n\nTo compare them fairly, analysts add operating lease cost back to EBITDA, giving EBITDAR. Panda's EBITDAR is $860,000 + $340,000 = $1,200,000, and Grizzly's equals its EBITDA, so the two match. The gap was lease accounting, not performance. The chapter's Bear and Polar example in [Normalizing for Lease Accounting](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#normalizing-for-lease-accounting) makes the same point.",
+      "followups": [
+        "Which industries rely most on EBITDAR?",
+        "What is each company's EBITDA margin?",
+        "Why might Grizzly look stronger than Panda on EBITDA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01269.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the shared operating result.** $5,000,000 - $3,800,000 = $1,200,000 before lease costs, depreciation, and amortization.\n2. **Treat fixture depreciation alike.** The $150,000 is depreciation, so EBITDA excludes it for both companies.\n3. **Grizzly's finance leases.** The $250,000 of amortization and $100,000 of interest are both excluded, so Grizzly's EBITDA is $1,200,000.\n4. **Panda's operating leases.** The $340,000 lease cost is an operating expense, so Panda's EBITDA is $1,200,000 - $340,000 = $860,000.\n5. **Check with EBITDAR.** Adding Panda's $340,000 back gives $1,200,000, equal to Grizzly's.\n\nEBITDA is $1,200,000 for Grizzly and $860,000 for Panda. On the exam, sort each lease cost into rent, amortization, or interest before deciding what EBITDA adds back.",
+      "followups": [
+        "What is Grizzly's income before taxes?",
+        "What is the EBITDAR margin for each company?",
+        "Would EBITDAR change for Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01269.mcq-explain-choices": 1,
+    "MCQ-BAR-01269.mcq-concept": 1,
+    "MCQ-BAR-01269.mcq-steps": 1
+  }
+}

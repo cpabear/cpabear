@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01429",
+  "hash": "742e353aa823",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01429.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is periodically restoring data from a backup and checking it. Backup and recovery procedures work only if they are tested, and Ursa has never tested its recovery.\n\n**Storing a second copy at the headquarters.** Ursa already stores its backups in another city, so it has off-site copies. Another copy does nothing to show that any copy can actually be restored. This choice mistakes more backups for tested backups.\n\n**Periodically restoring data from a backup and checking it.** This is the answer. IT operations controls include backup and recovery procedures that are periodically tested. Restoring data and checking it shows whether the backup files are usable and whether the recovery steps work, before Ursa needs them after a real failure.\n\n**Requiring IT management to approve changes to the backup job.** This is a change management control. It keeps the backup job from being altered without approval, but the job could run exactly as designed and still produce files that cannot be restored.\n\n**Restricting access to the backup files.** This is an access control. It protects the backups from misuse or tampering, but it does not show that they can be used to recover data.\n\nThe other facts (automatic scheduling, failure alerts, and storage in another city) show that most of Ursa's operations controls are sound. They narrow the gap to the one step that has never been done.",
+      "followups": [
+        "What does incident management cover?",
+        "How does job monitoring protect the completeness of the ledger?",
+        "Are backups a general IT control or an application control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01429.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests IT operations controls, the third IT process that general IT controls address. The idea: systems must keep running as intended day to day, and when something fails, the entity must find out and be able to recover.\n\nThe rule: IT operations controls include:\n\n- **Job scheduling**, so batch processes run on time and in the right order;\n- **Monitoring** that alerts staff to failures;\n- **Backup and recovery** procedures that are periodically tested; and\n- **Incident management** for identifying and resolving problems.\n\nThe words \"periodically tested\" matter. A backup proves its worth only when data is restored from it. A backup file can be corrupted or incomplete, and the recovery steps themselves can have gaps that no one notices until they are needed.\n\nApplied to Ursa: the nightly backups are scheduled, monitored for failure, and stored in another city, so scheduling, monitoring, and off-site storage are in place. What is missing is any test of recovery: in three years no one has tried a restore. If a system failure came, Ursa would learn only then whether its backups work. Periodic restoration tests close that gap.\n\nSee [Managing IT Operations](/aud/internal-control/information-technology-controls#managing-it-operations).",
+      "followups": [
+        "How would a failed nightly posting job be caught?",
+        "How do IT operations controls support application controls?",
+        "What does the auditor do if recovery controls are weak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01429.mcq-explain-choices": 1,
+    "MCQ-AUD-01429.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00304",
+  "hash": "a9b555fc1d15",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00304.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that process 3 is a miracle, a process with no inputs. It produces a payment register out of nothing, which a process that transforms data cannot do.\n\n**Process 3 is a black hole, a process with no output.** This reverses the two terms. A black hole takes data in and sends nothing out. Process 3 does the opposite: it has an output, the register sent to the treasurer, and no inputs.\n\n**Process 3 is a miracle, a process with no inputs.** This is the answer. A DFD process transforms inputs into outputs, so it needs both. A payment register must be built from payment data, so the diagram probably leaves out a flow into process 3, such as one from a data store of payments made. Either the diagram is incomplete or the process cannot work as drawn, and the reviewer should correct it, and confirm where the register's data actually comes from, before relying on it.\n\n**The diagram does not balance with its context diagram.** Balancing compares the flows that cross the boundary at each level with those on the context diagram. Nothing in the facts suggests a boundary flow is missing or added; the problem is one process's own inputs.\n\n**A process cannot send data to an external entity.** It can. The rule is that every data flow starts or ends at a process, and this flow starts at process 3 and ends at the treasurer, so it is allowed.",
+      "followups": [
+        "What would a black hole look like in cash disbursements?",
+        "Which data store should feed the payment register?",
+        "Which flows does a DFD never allow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00304.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two errors a single DFD process can show: black holes and miracles.\n\nThe idea: a process in a DFD is work that transforms data. Transforming needs something to transform and something to produce. A process missing either side is suspect: it is an error in the diagram, or a sign of a pointless or impossible step.\n\n| Error | Inputs | Outputs | What it suggests |\n|---|---|---|---|\n| Black hole | Yes | None | A missing output, or a step that produces nothing anyone uses |\n| Miracle | None | Yes | A missing input, or a step that cannot work as drawn |\n\nApplied to Kodiak, process 3 sends a payment register to the treasurer but receives no data from any process, data store, or entity. Output with no input is a miracle. A payment register has to be built from payment data, so the likely fix is a flow into process 3 from a data store of payments made.\n\nThe other choices describe different rules. Balancing compares a level's boundary flows with the context diagram's, and nothing suggests a boundary flow is missing. And a process may send data to an external entity, since the flow starts at a process. See [Data Flow Diagrams](/isc/data-management/business-process-models#data-flow-diagrams).",
+      "followups": [
+        "Can a data store be a black hole?",
+        "What would a commission report with no output suggest?",
+        "How should a reviewer confirm the register's data source?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00304.mcq-explain-choices": 1,
+    "MCQ-ISC-00304.mcq-concept": 1,
+    "MCQ-ISC-00304.mcq-remember": 1
+  }
+}

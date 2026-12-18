@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01177",
+  "hash": "4455f17cc4c4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01177.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask for objectives over logical access and program changes. When a SOC 1® description relies on automated processing, a reasonable set of control objectives includes the IT general controls that keep the programs reliable.\n\n**Accept the draft, since reperformed calculations show the program works.** Reperforming 40 calculations shows that the program worked for those items when they were tested. It says nothing about whether someone changed the program without authorization, or reached the programs and data without permission, at other times during the period. User auditors would have nothing in the report on whether the programs stayed as they were when tested.\n\n**Accept the draft if clients reconcile payroll registers to their ledgers.** A reconciliation by clients is a CUEC, a control user entities perform. It complements Panda's controls but does not replace Panda's own objectives over its programs and data.\n\n**Ask for objectives over logical access and program changes.** This is the answer. Panda's application checks uploads, calculates pay, and builds the direct deposit file. Those automated controls keep working the same way only if no one can change the program without authorization and no one can reach the programs and data without permission. If either fails, the business process objectives cannot be relied on.\n\n**Ask for objectives over availability and processing integrity.** These are Trust Services categories for a SOC 2® report. A SOC 1® objective addresses controls likely to be relevant to user entities' internal control over financial reporting.\n\nComputer operations, such as job scheduling, monitoring of processing, and backups, are often added as a further IT general control objective.",
+      "followups": [
+        "What would a program change objective say?",
+        "What does a computer operations objective cover?",
+        "How does this compare with leaving out a payroll tax objective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01177.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why a SOC 1® description of an automated service needs control objectives for IT general controls.\n\nThe idea: an automated control does the same thing every time, which is its strength, but only as long as the program stays the same. If someone can change the calculation engine without authorization, or reach the programs and data without permission, a calculation that was right when tested may be wrong next month.\n\nThe rule: when a SOC 1® description relies on automated processing or automated controls, a set of control objectives that is reasonable in the circumstances usually includes objectives for the IT general controls that support them: logical access to programs and data, changes to application programs and the infrastructure they run on, and often computer operations, such as job scheduling, monitoring of processing, and backups. A draft with only business process objectives for a heavily automated service is incomplete.\n\nApplied here: Panda's four objectives follow the payroll itself, from client input to output reports, but the processing behind them is automated. Reperforming 40 calculations tests the calculation at those moments; it does not tell user auditors whether the program was protected throughout the period. Panda should add objectives over logical access and program changes, such as \"Controls provide reasonable assurance that changes to application programs are authorized, tested, approved, and implemented,\" and the service auditor tests the related controls over the period.\n\nSee [Control Objectives for IT General Controls](/isc/soc-engagements/evaluating-the-system-description#control-objectives-for-it-general-controls).",
+      "followups": [
+        "Can a CUEC ever substitute for an IT general control objective?",
+        "Why isn't availability a SOC 1® control objective?",
+        "What happens to the opinion if Panda refuses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01177.mcq-explain-choices": 1,
+    "MCQ-ISC-01177.mcq-concept": 1
+  }
+}

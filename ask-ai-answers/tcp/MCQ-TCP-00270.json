@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00270",
+  "hash": "d2eab68bfe5a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00270.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000: Cub Supply's $90,000 of income through September 30, plus Bear Co.'s $40,000 deferred gain, which comes due because Cub Supply is leaving the group.\n\n**$40,000.** This leaves out all of Cub Supply's 2026 income. Cub Supply was a member through the end of the day on September 30, so its income for January 1 through September 30 belongs on the group's return.\n\n**$90,000.** This leaves out the deferred gain. Bear Co.'s $40,000 gain was deferred while the land stayed inside the group. When the member holding the land leaves, gain deferred on transactions between it and the rest of the group is taken into account immediately before it leaves, on the group's return.\n\n**$130,000.** This is the answer: $90,000 + $40,000 = $130,000.\n\n**$160,000.** This includes Cub Supply's income for the whole year: $90,000 + $30,000 + $40,000 = $160,000. Cub Supply stops being a member at the end of the day on September 30, so its $30,000 for October 1 through December 31 goes on its own separate return.\n\nNo election was made to allocate items ratably, so the year is split on Cub Supply's actual results, $90,000 and $30,000.",
+      "followups": [
+        "Which return reports Cub Supply's $30,000?",
+        "How would the ratable election change Cub Supply's split?",
+        "Does Cub Supply take any group losses with it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00270.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens on the group's return when a member leaves during the year.\n\nThe idea: a corporation is in the group only while it is a member, so its year is split at the day it leaves. And because the group is losing the member that holds the land, it can no longer wait for that member to sell the land to an outsider, so the deferred gain is brought in now.\n\nThe rules:\n\n1. A corporation stops being a member at the end of the day its ownership changes, and its tax year ends then. Without a ratable election, each part of the year uses its actual results.\n2. Leaving triggers the acceleration rule: gain or loss deferred on transactions between the departing member and the rest of the group is taken into account immediately before the member leaves, on the group's return.\n3. The departing member also takes its share of unused consolidated losses, and it generally cannot rejoin for about five years.\n\n| Item | Return | Amount |\n|---|---|---:|\n| Cub Supply's income, January 1 to September 30 | Group's 2026 return | $90,000 |\n| Bear Co.'s deferred gain on the land | Group's 2026 return | 40,000 |\n| Total on the group's return | | $130,000 |\n| Cub Supply's income, October 1 to December 31 | Cub Supply's separate return | $30,000 |\n\nSee [Members Joining and Leaving](/tcp/entity-tax-compliance/consolidated-returns#members-joining-and-leaving).",
+      "followups": [
+        "Why is the gain accelerated immediately before Cub Supply leaves?",
+        "Would an intercompany loss be accelerated the same way?",
+        "Can Bear Co. buy Cub Supply back next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00270.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the day Cub Supply leaves.** At the end of the day on September 30, 2026. Its tax year ends then.\n2. **Split its income on actual results.** No ratable election was made, so the group takes the $90,000 earned January 1 through September 30, and Cub Supply's separate return takes the $30,000 for October 1 through December 31.\n3. **Look for deferred intercompany items.** Bear Co.'s $40,000 gain on the 2025 land sale is still deferred because Cub Supply holds the land.\n4. **Apply the acceleration rule.** Cub Supply is leaving the group with the land, so Bear Co. takes the $40,000 into account immediately before Cub Supply leaves, on the group's return.\n5. **Add the group's items.** $90,000 + $40,000 = $130,000.\n\nThe answer is $130,000.\n\nOn the exam, when a member leaves, ask two questions: where does its year split, and is any intercompany item still deferred? The second is the one that is easy to miss.",
+      "followups": [
+        "What would have triggered the gain if Cub Supply stayed?",
+        "Is the accelerated gain reported by Bear Co. or Cub Supply?",
+        "What if Cub Supply had left on December 31 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00270.mcq-explain-choices": 1,
+    "MCQ-TCP-00270.mcq-concept": 1,
+    "MCQ-TCP-00270.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00394",
+  "hash": "73f3c572b37f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00394.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500: the $1,200 of Polar dividends and the $300 from the foreign corporation. The Grizzly dividend fails the holding period, and the credit union \"dividends\" are interest.\n\n**$1,200.** This counts only the Polar dividends and leaves out the foreign corporation's $300. A dividend from a foreign corporation can be qualified, and one whose stock trades on an established U.S. securities market, such as the New York Stock Exchange, counts. Rosa held it for two years, well past the holding period.\n\n**$1,500.** This is the answer. $1,200 + $300 = $1,500, taxed at the 0%, 15%, or 20% rates.\n\n**$2,000.** This adds the $500 credited to the credit union share account: $1,500 + $500. The \"dividends\" a credit union credits on a share account are interest, taxed at ordinary rates.\n\n**$2,300.** This adds the $800 Grizzly dividend: $1,500 + $800. Rosa bought the stock 10 days before the ex-dividend date and sold it 20 days after, so she held it for about 30 days. A dividend qualifies only if the stock is held for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date.\n\nThe Grizzly dividend is still taxable, as an ordinary dividend. It simply does not get the lower rates.",
+      "followups": [
+        "How is the Grizzly dividend taxed instead?",
+        "Which foreign corporations can pay qualified dividends?",
+        "Are savings and loan \"dividends\" interest too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00394.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes a dividend \"qualified,\" and therefore taxed at the long-term capital gain rates of 0%, 15%, or 20% instead of ordinary rates.\n\nA dividend must pass two tests:\n\n1. **Source.** It comes from a U.S. corporation or a qualifying foreign corporation, which includes one whose stock trades on an established U.S. securities market.\n2. **Holding period.** The shareholder held the stock for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date. A shareholder who buys just before a dividend and sells just after does not get the lower rate.\n\nAnd the payment must be a dividend at all. The amounts that a credit union, a cooperative bank, or a savings and loan association credits on a deposit or share account are called dividends, but they are interest.\n\n| Rosa's payment | Source | Holding period | Qualified |\n|---|---|---|---:|\n| Polar, owned 3 years | U.S. corporation | Met | $1,200 |\n| Grizzly, held about 30 days | U.S. corporation | Not met | 0 |\n| Credit union \"dividends\" | Interest, not a dividend | Not relevant | 0 |\n| Foreign corporation on the NYSE, owned 2 years | Qualifying foreign corporation | Met | 300 |\n\nQualified dividends total $1,200 + $300 = $1,500. See [Dividends](/reg/taxation-of-individuals/gross-income#dividends).",
+      "followups": [
+        "What rates apply to qualified dividends?",
+        "How long must Rosa hold Grizzly stock to qualify?",
+        "Do dividends keep their character through a partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00394.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Screen out payments that are not dividends.** The $500 credited to the credit union share account is interest. Drop it.\n2. **Check each source.** Polar and Grizzly are U.S. corporations. The foreign corporation's stock trades on the New York Stock Exchange, so it qualifies as a source.\n3. **Check each holding period.** The test is more than 60 days during the 121 days that begin 60 days before the ex-dividend date. Polar (3 years) and the foreign stock (2 years) pass. Grizzly, held 10 + 20 = 30 days, fails.\n4. **Add the dividends that pass both tests.** $1,200 + $300 = $1,500.\n\nOn the exam, a short holding around the ex-dividend date signals a dividend that fails to qualify. It is still taxable, at ordinary rates.",
+      "followups": [
+        "What if Rosa bought Grizzly 50 days before the ex-dividend date?",
+        "When does the 121-day window begin?",
+        "Is the $500 of credit union interest taxed in full?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00394.mcq-explain-choices": 1,
+    "MCQ-REG-00394.mcq-concept": 1,
+    "MCQ-REG-00394.mcq-steps": 1
+  }
+}

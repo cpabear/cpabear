@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00058",
+  "hash": "b31df483119a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00058.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. A receivable denominated in Canadian dollars is a monetary item, so Panda remeasures it at the spot rate at December 31, Year 1, and reports the change in Year 1 net income.\n\n**$0.** This defers the exchange effect until the customer pays. A receivable denominated in a foreign currency is remeasured at the spot rate at each balance sheet date, and the change goes into net income for that period.\n\n**$2,000.** This is the net loss over the whole transaction: $148,000 recorded less $146,000 collected. Year 1 reports the change through December 31; the recovery after that is a Year 2 gain.\n\n**$4,000.** This is the change from December 31 to February 1: CAD 200,000 × ($0.73 - $0.71). It is a Year 2 gain, not a Year 1 loss, because the Canadian dollar strengthened while Panda was still owed it.\n\n**$6,000.** This is the answer. Panda recorded the receivable at CAD 200,000 × $0.74 = $148,000 and remeasured it at CAD 200,000 × $0.71 = $142,000 at December 31. The Canadian dollar weakened while Panda was owed it, a $6,000 loss.\n\n```journal\nDec 31, Year 1\nDr. Foreign currency transaction loss[lo] 6,000\nCr. Accounts receivable[a] 6,000\n```",
+      "followups": [
+        "What entry does Panda make on February 1, Year 2?",
+        "Does the sales revenue change when the rate moves?",
+        "What if the sale were payable in U.S. dollars?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00058.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a receivable in a foreign currency is measured over time.\n\nWhen Panda sells for Canadian dollars, it records the sale at the spot rate on that date. From then on, the number of U.S. dollars the receivable will bring in moves with the exchange rate. GAAP recognizes that movement period by period:\n\n- Record the transaction at the spot rate on the transaction date.\n- At each balance sheet date, remeasure monetary items denominated in a foreign currency, such as receivables and payables, at the current spot rate. The change is a foreign currency transaction gain or loss in net income.\n- At settlement, recognize any further change since the last balance sheet date.\n\nThe direction follows the currency: a receivable in a currency that weakens is worth fewer dollars, a loss; one in a currency that strengthens is worth more, a gain.\n\n| Date | Rate | Receivable in U.S. dollars | Gain (loss) |\n|---|---:|---:|---:|\n| November 1, Year 1 | $0.74 | $148,000 | |\n| December 31, Year 1 | 0.71 | 142,000 | ($6,000) in Year 1 |\n| February 1, Year 2 | 0.73 | 146,000 | $4,000 in Year 2 |\n\nThe Year 1 loss is $6,000, and sales revenue stays at $148,000 throughout. See [Foreign Currency Transactions](/far/financial-statement-presentation/income-statement#foreign-currency-transactions).",
+      "followups": [
+        "How does this differ for a foreign-currency payable?",
+        "Why isn't the receivable left at the original rate?",
+        "Where do transaction gains and losses appear on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00058.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the receivable at the transaction date.** CAD 200,000 × $0.74 = $148,000.\n2. **Remeasure it at year-end.** CAD 200,000 × $0.71 = $142,000.\n3. **Find the change.** $148,000 - $142,000 = $6,000 decrease.\n4. **Decide the sign.** The receivable will bring in fewer dollars, so it is a loss: $6,000 in Year 1.\n5. **Stop at December 31.** The rise to $0.73 in Year 2 is a separate gain of CAD 200,000 × $0.02 = $4,000, reported in Year 2. It does not reduce the Year 1 loss.\n\nYear 1 foreign currency transaction loss: $6,000.\n\nOn the exam, draw a short timeline with each date's rate, and assign each change to the year in which it happened.",
+      "followups": [
+        "What is the net effect over both years?",
+        "What if the year-end rate had been $0.76?",
+        "What would the entry be on November 1, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00058.mcq-explain-choices": 1,
+    "MCQ-FAR-00058.mcq-concept": 1,
+    "MCQ-FAR-00058.mcq-steps": 1
+  }
+}

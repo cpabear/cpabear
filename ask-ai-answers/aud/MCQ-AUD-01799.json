@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01799",
+  "hash": "e2a6df824482",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01799.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to obtain a written representation that management will provide the summary. When part of the annual report will not be ready until after the report date, the auditor gets management's written representation that it will provide the final version when it is ready.\n\n**Delay dating its report.** This ties the report date to the other information. The report is dated when the auditor has obtained sufficient appropriate evidence for its opinion on the financial statements. The sustainability summary is not evidence for that opinion, so waiting for it would not change the proper date.\n\n**Obtain a written representation.** This is the answer. The auditor discusses with management which documents make up the annual report and when they will be issued, and arranges to obtain the final versions, before the report date if possible. For anything that will come later, the written representation makes sure the auditor receives it and can read and consider it.\n\n**Ask management to drop the summary.** Management decides what goes in the annual report. The auditor's job is to read what is there, not to shape the report's contents, so a late document calls for arrangements to obtain it, not for its removal.\n\n**Treat the summary as outside its duties.** Whether something is other information depends on whether it is part of the annual report, not on when it is ready. The summary is part of Panda's annual report, so the auditor reads it when it arrives and responds if it finds a material misstatement.\n\nOne more point: if the auditor has the letter to shareholders by the report date, the report's Other Information section identifies the letter. The summary, obtained later, is not identified there, but the auditor still reads it. How Panda distributes the annual report plays no part in the answer.",
+      "followups": [
+        "What if no other information is ready by the report date?",
+        "What does the auditor do if the late summary is misstated?",
+        "Who decides which documents make up the annual report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01799.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor gets hold of the other information, especially when part of it comes late.\n\nThe idea is simple: the auditor cannot read what it does not have. Other information is whatever the entity's annual report contains besides the financial statements and the auditor's report, so the auditor first needs to know what the annual report will contain and when it will be ready.\n\nThe rule has three parts. The auditor:\n\n1. Discusses with management which documents will make up the annual report and when they will be issued.\n2. Arranges to obtain the final versions, before the report date if possible.\n3. If some of the other information will not be available until after the report date, obtains a written representation that management will provide it when it is ready.\n\nLate information is still other information. Its timing does not move the report date, which depends on the evidence for the opinion on the financial statements, and it does not take the information outside the auditor's duty to read and consider it.\n\nApplied to Panda: the sustainability summary is part of the annual report but will be final about three weeks after the report date. The auditor obtains management's written representation that it will provide the summary, then reads and considers it when it arrives. Whether Panda posts the annual report online or mails it does not matter.\n\nThe chapter covers this in [What Counts as Other Information](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#what-counts-as-other-information).",
+      "followups": [
+        "Is a standalone press release ever other information?",
+        "Which items in an annual report are not other information?",
+        "How does late other information affect the auditor's report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01799.mcq-explain-choices": 1,
+    "MCQ-AUD-01799.mcq-concept": 1
+  }
+}

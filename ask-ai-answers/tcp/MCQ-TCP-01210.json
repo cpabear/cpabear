@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01210",
+  "hash": "1cb4bb69296a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01210.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 50%; $40,000. Stock owned by a corporation is attributed to its shareholders in proportion to their stock, and an individual is related to a corporation only when he owns more than 50% of it, so exactly 50% is not enough.\n\n**20%; $40,000.** The loss is right, but the percentage counts only Kai's own 200 shares. Kai owns 60% of Cub, so he is also treated as owning 60% of Cub's 500 Sloth shares, another 300 shares.\n\n**50%; $0.** The percentage is right, but this treats 50% as making Kai related. The test is more than 50%, and 50% is not more than 50%, so the loss is not disallowed.\n\n**50%; $40,000.** This is the answer. Kai owns 200 shares directly and 60% × 500 = 300 through Cub, 500 shares or 50%. He is not related to Sloth, so he recognizes his $40,000 loss ($150,000 - $190,000).\n\n**70%; $0.** This attributes all of Cub's 500 shares to Kai because he controls Cub. Entity attribution is proportionate even for a controlling shareholder, so Kai picks up only his 60% share, 300 shares.\n\nThe close call is the point of the question: one more share owned directly would have put Kai over 50%, and the loss would have been disallowed.",
+      "followups": [
+        "What if Kai's wife owned 10 shares of Sloth?",
+        "Are Cub and Sloth related as a controlled group?",
+        "What if Kai owned 80% of Cub instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01210.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests entity attribution under §267(c). The idea: a person who owns part of a corporation that holds stock in a second corporation indirectly owns part of the second corporation, so the related party tests count that indirect stake.\n\nThe rule: stock owned by a corporation, partnership, estate, or trust is treated as owned proportionately by its shareholders, partners, or beneficiaries. Proportionately means a shareholder picks up his percentage of the entity's holdings, even when he controls the entity. The total is then compared with the related party line, which for an individual and a corporation is more than 50% of the value of the stock.\n\nKai owns 200 Sloth shares himself. Cub owns 500, and Kai owns 60% of Cub, so he is treated as owning 60% × 500 = 300 more. His total is 500 of 1,000 shares, exactly 50%. That is not more than 50%, so Kai and Sloth are not related, and his $40,000 loss on the land ($150,000 - $190,000) is recognized rather than disallowed. Had Kai owned even one more share, the loss would have been disallowed.\n\nThe chapter's worked example is in [Entity Attribution](/tcp/property-transactions/related-party-transactions#entity-attribution).",
+      "followups": [
+        "How does the partner rule change entity attribution results?",
+        "Can stock attributed from Cub pass to Kai's spouse?",
+        "Does entity attribution work through several layers of corporations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01210.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with direct ownership.** Kai owns 200 of 1,000 Sloth shares, or 20%.\n2. **Attribute Cub's shares proportionately.** Cub owns 500 shares, and Kai owns 60% of Cub: 60% × 500 = 300 shares.\n3. **Total Kai's shares.** 200 + 300 = 500 shares, and 500 ÷ 1,000 = 50%.\n4. **Apply the test.** Related requires more than 50%. Exactly 50% is not more than 50%, so Kai and Sloth are not related.\n5. **Compute the loss.** $150,000 - $190,000 = ($40,000), recognized in full.\n\nThe answer is 50%; $40,000. On the exam, read the threshold literally: more than 50% means exactly 50% fails.",
+      "followups": [
+        "What if Kai held the land for only six months?",
+        "How would the answer change if Cub were a partnership?",
+        "What is Sloth's basis in the land here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01210.mcq-explain-choices": 2,
+    "MCQ-TCP-01210.mcq-concept": 2,
+    "MCQ-TCP-01210.mcq-steps": 2
+  }
+}

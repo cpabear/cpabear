@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01720",
+  "hash": "c9dd6f308ca8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01720.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000; unmodified. A report on comparative statements expresses an opinion on each period, and only Year 2 is misstated, so the Year 2 effects are quantified after tax and the Year 1 opinion stays unmodified.\n\n**$120,000; unmodified.** The opinion half is right, but $120,000 is the reduction in Year 2 income taxes: $480,000 × 25%. Net income falls by the other 75% of the write-down.\n\n**$360,000; qualified.** The amount is right, but this qualifies the Year 1 statements too. No write-down was needed at December 31, Year 1, so the Year 1 balance sheet and income statement are correct. Qualifying them because they appear beside a qualified year would misdescribe Year 1.\n\n**$360,000; unmodified.** This is the answer. The $480,000 write-down increases Year 2 cost of sales by $480,000, reduces income taxes by $120,000, and reduces net income by $360,000. The firm qualifies the Year 2 opinion and expresses an unmodified opinion on Year 1.\n\n**$480,000; unmodified.** The opinion half is right, but $480,000 is the pretax increase in cost of sales. Net income falls by only $480,000 × 75% = $360,000.\n\n| Year 2 effect | Amount |\n|---|---|\n| Inventories at December 31, Year 2 | $480,000 decrease |\n| Cost of sales | $480,000 increase |\n| Income taxes | $120,000 decrease |\n| Net income and stockholders' equity | $360,000 decrease |\n\nThe 1,000,000 shares would matter only for earnings per share, which this question does not ask about.",
+      "followups": [
+        "What if Year 1 had needed a $200,000 write-down?",
+        "What would Year 2 earnings per share decrease by?",
+        "Could the auditor disclaim on one year and not the other?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01720.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule that each period in comparative financial statements gets its own opinion. The idea is simple: users need to know which years they can rely on. If only one year is wrong, the report says so for that year and leaves the others alone.\n\nThe rule: a report on comparative statements expresses an opinion on each period presented, and both AICPA and PCAOB standards let the auditor modify the opinion on one or more periods while expressing a different opinion on the rest. The test for each period is whether that period's statements are misstated, and the report describes and quantifies the effects only for the periods affected.\n\nApplied to Bear: no write-down was needed at December 31, Year 1, so the Year 1 statements are correct and get an unmodified opinion. The $480,000 write-down at December 31, Year 2, belongs entirely to Year 2. It would increase Year 2 cost of sales by $480,000 and reduce income taxes by $120,000, so Year 2 net income would fall by $360,000. The misstatement is material but not pervasive, so the Year 2 opinion is qualified, and the basis section quantifies the effects for Year 2 alone.\n\nSee [Different Opinions for Different Years](/aud/completing-the-audit-and-reporting/sample-audit-reports#different-opinions-for-different-years).",
+      "followups": [
+        "What if write-downs were needed at both year-ends?",
+        "Would the Year 2 balance sheet also be misstated?",
+        "Can one statement get a different opinion from the others?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01720.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide which years are misstated.** No write-down was needed at December 31, Year 1, so the Year 1 statements are correct. Only Year 2 is misstated.\n2. **Find the Year 2 pretax effect.** The whole write-down arises in Year 2: cost of sales increases by $480,000.\n3. **Apply the tax rate.** Income taxes fall by $480,000 × 25% = $120,000.\n4. **Compute the net income effect.** $480,000 - $120,000 = $360,000, the same as $480,000 × 75%.\n5. **Assign the opinions.** The Year 2 misstatement is material but not pervasive, so Year 2 is qualified. Year 1 is unmodified.\n\nThe answer is $360,000; unmodified. On the exam, settle which periods are misstated before computing anything, because a two-part answer can pair the right amount with the wrong opinion.",
+      "followups": [
+        "How would the Year 2 opinion sentence be worded?",
+        "What if the Year 2 misstatement were pervasive?",
+        "Why don't the 1,000,000 shares matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01720.mcq-explain-choices": 1,
+    "MCQ-AUD-01720.mcq-concept": 1,
+    "MCQ-AUD-01720.mcq-steps": 1
+  }
+}

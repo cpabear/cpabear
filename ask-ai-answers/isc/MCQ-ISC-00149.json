@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00149",
+  "hash": "d5c951f31243",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00149.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500. A view stores no data of its own; each time it is read, the database runs its query against the current Invoices table. Today `WHERE Status = 'Open'` keeps invoices 701 and 704: $5,000 + $2,500 = $7,500.\n\n**$5,000.** This treats the view as a snapshot of the data saved when Kodiak created it, when invoice 701 was the only open invoice. A view is a saved query, not a saved result, so it picks up invoice 704, which is open now. The view's age is there to distract.\n\n**$7,500.** This is the answer. Reading the rows: 701 is Open ($5,000), 702 is Paid, 703 is Disputed, and 704 is Open ($2,500). Only the two Open rows pass the `WHERE` clause.\n\n**$11,500.** This is every unpaid invoice: $5,000 + $4,000 + $2,500 = $11,500. Invoice 703 is still owed, but its status is Disputed, and the view's `WHERE` clause keeps only the exact value Open.\n\n**$14,500.** This totals every row, $5,000 + $3,000 + $4,000 + $2,500 = $14,500, as if the view had no `WHERE` clause. The paid and disputed invoices are filtered out.\n\nThe $7,500 is a correct reading of the view, but it is not all that customers owe. The $4,000 disputed invoice is still a receivable, so a receivables report built on this view understates it. An auditor would read the view's definition and reconcile the report to the Invoices table itself.",
+      "followups": [
+        "How should the view be written to include disputed invoices?",
+        "Why would a confirmation sample from this view be incomplete?",
+        "Does a view need updating when new invoices are added?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00149.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a view is, and why its definition, not its age, decides what a report shows.\n\nA view is a saved query that users and programs can read as though it were a table. It stores no rows. Each time someone reads it, the database runs the query against the base tables, so a view always shows their current contents. That makes views a convenient way to package logic: reports and data extractions often read a view rather than the base table, and the view's definition then decides which rows they see.\n\nSo reading a view is the same as running its query today:\n\n| InvoiceID | Amount | Status | Kept by `WHERE Status = 'Open'`? |\n|---:|---:|---|---|\n| 701 | 5000 | Open | Yes |\n| 702 | 3000 | Paid | No |\n| 703 | 4000 | Disputed | No |\n| 704 | 2500 | Open | Yes |\n\nThe view returns 701 and 704, and the report totals $5,000 + $2,500 = $7,500. That the view was created when 701 was the only open invoice makes no difference: invoice 704 is open now, so it is in.\n\nThe chapter's own OpenInvoices view shows the audit point: it leaves out invoice 5004 because its status is Disputed, though Bear Co. has not been paid for it. Kodiak's view does the same to invoice 703. So the report shows $7,500, and the auditor's next step is to read the view's `WHERE` clause and ask what it leaves out.",
+      "followups": [
+        "Can a clerk read a view without access to Invoices?",
+        "Should changes to a view's definition be controlled?",
+        "What else in a view's definition can leave rows out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00149.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recognize what a view returns.** A view stores no data. Reading it runs its query against the Invoices table as it stands now, so ignore when the view was created.\n\n2. **Apply the `WHERE` clause row by row.** `WHERE Status = 'Open'` keeps only rows whose status is exactly Open:\n   - 701, Open: kept\n   - 702, Paid: dropped\n   - 703, Disputed: dropped\n   - 704, Open: kept\n\n3. **Total the rows kept.** $5,000 + $2,500 = $7,500.\n\n4. **Check the result against the alternatives.** Leaving out 704 gives $5,000, the view treated as a snapshot. Adding the disputed invoice gives $7,500 + $4,000 = $11,500. Ignoring the filter gives $11,500 + $3,000 = $14,500.\n\nThe answer is $7,500.\n\nExam tip: when a stem tells you how old a view is, it is testing whether you know a view is a stored query, not stored data. Go straight to the `WHERE` clause and run it against the rows given.",
+      "followups": [
+        "What if invoice 703's status changed back to Open?",
+        "Why might the auditor reconcile the report to Invoices?",
+        "How does a view restrict access to sensitive fields?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00149.mcq-explain-choices": 1,
+    "MCQ-ISC-00149.mcq-concept": 1,
+    "MCQ-ISC-00149.mcq-steps": 1
+  }
+}

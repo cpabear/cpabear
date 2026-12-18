@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00911",
+  "hash": "5fba1908aa20",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00911.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $225,000. Year 2 cost of sales rises only by the growth in the write-down during Year 2, and net income falls by that amount after tax: ($800,000 - $500,000) × 75% = $225,000.\n\n**$225,000.** This is the answer. The $800,000 write-down needed at December 31, Year 2, includes $500,000 that was already needed at December 31, Year 1. Had Bear followed GAAP, that $500,000 would have been charged to Year 1. Only the $300,000 increase belongs in Year 2 cost of sales, and with income taxes 25% × $300,000 = $75,000 lower, net income falls by $300,000 - $75,000 = $225,000.\n\n**$300,000.** This is the increase in Year 2 cost of sales, before income taxes. A bigger cost of sales also means lower taxable income, so income taxes would fall by $75,000 and absorb part of the hit. The Basis for Qualified Opinion section reports the net income effect after that tax effect.\n\n**$375,000.** This is the Year 1 reduction in net income: the whole $500,000 write-down arose in Year 1, since none was needed a year earlier, and $500,000 × 75% = $375,000. It is a real amount the section would report, but for the wrong period.\n\n**$600,000.** This is the cumulative after-tax effect at December 31, Year 2, $800,000 × 75% = $600,000, which is the reduction in stockholders' equity at that date. Equity carries both years' effects, $375,000 from Year 1 plus $225,000 from Year 2, so it overstates the Year 2 income effect.\n\nThe 1,000,000 shares are there to distract. They would matter only for a per-share effect, and the question asks for net income.",
+      "followups": [
+        "What would the section say about Year 2 income taxes?",
+        "How would the issuer version present these effects?",
+        "Why is equity reduced by the cumulative amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00911.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a qualified report quantifies a departure from GAAP for each period presented, and how a balance-sheet error flows into the income of each year.\n\nThe idea in plain English: a write-down to net realizable value is charged to cost of sales in the year the loss arises. If Bear had followed GAAP, it would have charged $500,000 in Year 1, when the first write-down became necessary, and only the additional $300,000 in Year 2. The balance sheet at the end of Year 2 shows the cumulative $800,000, but each income statement shows only that year's change.\n\nThe rule: when the auditor qualifies the opinion for a departure from GAAP, the Basis for Qualified Opinion section describes the departure and quantifies its effects for each period, as the chapter's sample does for cost of sales, net income, income taxes, and stockholders' equity.\n\n| Effect | Year 2 | Year 1 |\n|---|---:|---:|\n| Write-down needed at year-end | $800,000 | $500,000 |\n| Increase in cost of sales | $300,000 | $500,000 |\n| Decrease in income taxes (25%) | $75,000 | $125,000 |\n| Decrease in net income | $225,000 | $375,000 |\n| Decrease in stockholders' equity | $600,000 | $375,000 |\n\nApplied to Bear, the Year 2 net income reduction is the after-tax effect of the Year 2 increase only: $300,000 × 75% = $225,000. See [Qualified Opinion: Material Misstatement](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-material-misstatement).",
+      "followups": [
+        "Why is this misstatement material but not pervasive?",
+        "Would the auditor qualify Year 1 if no write-down were needed then?",
+        "What does the GAAS paragraph say in this qualified report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00911.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the write-down that arose in Year 2.** The write-down needed grew from $500,000 at December 31, Year 1, to $800,000 at December 31, Year 2: $800,000 - $500,000 = $300,000. That is the increase in Year 2 cost of sales.\n2. **Compute the tax effect.** Higher cost of sales lowers income taxes: $300,000 × 25% = $75,000.\n3. **Compute the net income effect.** $300,000 - $75,000 = $225,000, or $300,000 × 75% = $225,000.\n4. **Check the neighbors.** Year 1 net income would fall by $500,000 × 75% = $375,000, since no write-down was needed a year earlier. Stockholders' equity at December 31, Year 2, would fall by $800,000 × 75% = $600,000, which is $375,000 + $225,000. Neither is the Year 2 income effect.\n5. **Ignore the shares.** The 1,000,000 shares matter only for a per-share effect, which the question does not ask for.\n\nThe section should say Year 2 net income would have been reduced by $225,000.\n\nOn the exam, when a write-down appears at two year-ends, the income effect for the later year is the change between them, after tax. The cumulative amount belongs to equity.",
+      "followups": [
+        "How would earnings per share be affected?",
+        "What would the section report for Year 1?",
+        "Would the auditor's opinion cover both years here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00911.mcq-explain-choices": 1,
+    "MCQ-AUD-00911.mcq-concept": 1,
+    "MCQ-AUD-00911.mcq-steps": 1
+  }
+}

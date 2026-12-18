@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00791",
+  "hash": "2596193bdc16",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00791.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Custodial fund.\" The fund that reports special assessment debt service depends on whether the government is obligated in some manner for the debt. State law bars Grizzly County from paying the bonds, and it is not obligated in any manner, so its only role is to collect the assessments and pass them to the bondholders, as an agent for others.\n\n**Capital projects fund.** This fund reports the other phase of the project: building the $1,000,000 of sidewalks. Collecting the assessments and paying the bondholders is the debt service phase, which is reported elsewhere.\n\n**Debt service fund.** A debt service fund reports special assessment debt service only when the government is obligated in some manner for the debt, for example when it must cover delinquent assessments from its own resources. Grizzly County has no obligation at all, so the payments are not its debt service.\n\n**Custodial fund.** This is the answer. A custodial fund holds resources for others outside a qualifying trust. The assessments pass through the county from the property owners to the bondholders. The bonds are not a liability of the county; it only discloses them in the notes.\n\n**Special revenue fund.** A special revenue fund reports the government's own revenue restricted to a purpose. The assessments are not the county's revenue; they go to the bondholders, not to the county's programs.",
+      "followups": [
+        "What if the county had to cover delinquent assessments?",
+        "Which fund reported building the sidewalks?",
+        "How are the bonds reported in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00791.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a special assessment project is split between funds. A special assessment charges the cost of an improvement that benefits one neighborhood, such as sidewalks, streetlights, or sewer lines, to the owners of the property that benefits. The project has two phases, and they can land in different funds.\n\n**Construction** is reported like any other capital improvement, usually in a capital projects fund.\n\n**Debt service** depends on whether the government is **obligated in some manner** for the special assessment bonds:\n\n| Government's obligation for the debt | Debt service reported in | The debt in the government-wide statements |\n|---|---|---|\n| Obligated in some manner | Debt service fund | Reported as a liability |\n| Not obligated in any manner | Custodial fund | Not reported; disclosed in the notes |\n\n\"Obligated in some manner\" is read broadly. Almost any promise to step in if the assessments fall short counts, so most special assessment debt is serviced through a debt service fund and reported as general long-term debt. Only when the government has no obligation at all is it merely an agent for the property owners and the bondholders.\n\nGrizzly County is that rare case. State law bars it from paying the bonds, and it is not obligated in any manner. So it collects the assessments and pays the bondholders through a custodial fund, which holds resources for others, and it only discloses the bonds. See [Special Assessment Projects](/far/specialized-reporting/governmental-accounting#special-assessment-projects).",
+      "followups": [
+        "What kinds of promises count as obligated in some manner?",
+        "Why is most special assessment debt reported as a liability?",
+        "Is a custodial fund included in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00791.mcq-explain-choices": 1,
+    "MCQ-FAR-00791.mcq-concept": 1,
+    "MCQ-FAR-00791.mcq-remember": 1
+  }
+}

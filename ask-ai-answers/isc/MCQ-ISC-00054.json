@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00054",
+  "hash": "f290d78b6396",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00054.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a design deficiency, because the limit is too high to catch likely errors. The control did exactly what it was set to do, but a $5,000 ceiling cannot catch the errors it exists to catch when real rates run from $15 to $90.\n\n**No finding, because the control rejected every rate above its limit.** The tests show the control operated as described, but that is only half the question. A control must also be suitably designed to meet the criterion. A $650 rate, more than seven times the highest real rate of $90, went straight through, so the control is not doing its job.\n\n**An operating deviation, because rates of $650 were processed.** An operating deviation is a suitably designed control that was not performed as designed. This control performed exactly as designed: it rejected every rate above $5,000. The $650 rates got through because of where the limit sits, not because the control failed to run.\n\n**A design deficiency, because the limit is too high to catch likely errors.** This is the answer. A range (limit) check is only as good as its bounds. Even performed perfectly all period, a $5,000 ceiling lets through rates many times the highest real rate, so the control would not provide reasonable assurance of accurate inputs (PI1.2). Setting the ceiling near the highest real rate would have rejected the $650 entries.\n\n**A design deficiency, because the check should be manual rather than automated.** This choice gets the classification right for the wrong reason. An automated range check is a sound design. The problem is where its limit is set, not that a system performs it.",
+      "followups": [
+        "Where should the rate ceiling sit to catch these errors?",
+        "What would make this an operating deviation instead?",
+        "Which PI criterion does an input range check support?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00054.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a subtle kind of design deficiency: a control that exists and runs perfectly, but is set so that it cannot meet its criterion.\n\nThe chapter defines a **design deficiency** as a needed control that is missing, or one that would not meet the criterion even if performed perfectly. An **operating deviation** is a suitably designed control that was not performed as designed. So the question is not only \"Did the control run?\" but \"If it ran perfectly, would it catch the errors it is meant to catch?\"\n\nA range (limit) check confirms that a value falls within set bounds, so its usefulness depends entirely on the bounds.\n\n| Fact | Kingfisher |\n|---|---|\n| Real hourly rates | $15 to $90 |\n| Control's ceiling | $5,000 |\n| Keying error | $650 instead of $65 |\n| Did the control operate as described? | Yes, it rejected every rate above $5,000 |\n| Would it catch the likely error if run perfectly? | No |\n\nAn extra zero is exactly the error an hourly-rate check exists to catch, and a $5,000 ceiling stops almost none of them. The control would not provide reasonable assurance of accurate inputs under PI1.2 even with flawless operation, so the finding is a design deficiency. It is not a deviation, since the system did exactly what the control says, and the problem is the limit, not automation. See [Processing Integrity in a SOC 2® Engagement](/isc/information-systems/enterprise-and-accounting-information-systems#processing-integrity-in-a-soc-2-engagement).",
+      "followups": [
+        "Would a missing rate check be classified the same way?",
+        "Is a limit check the same as a range check?",
+        "What other findings count as design deficiencies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00054.mcq-explain-choices": 1,
+    "MCQ-ISC-00054.mcq-concept": 1,
+    "MCQ-ISC-00054.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00141",
+  "hash": "e79c6f5d92b9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00141.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is `UPPER` and `TRIM`. These are string functions, which change how a text value is written so that values can be compared. `TRIM` removes the leading space, `UPPER` converts the letters to capitals, and both names become 'POLAR INC.'.\n\n**`UPPER` and `TRIM`.** This is the answer. Applied to each side of the comparison:\n\n```sql\nUPPER(TRIM(' POLAR INC.'))  -- gives 'POLAR INC.'\nUPPER(TRIM('Polar Inc.'))   -- gives 'POLAR INC.'\n```\n\nWith both sides cleaned the same way, an exact comparison finds the match. Cleaning both names matters: cleaning only the subsidiary's would still compare 'POLAR INC.' with 'Polar Inc.', which an exact comparison treats as different.\n\n**`SUM` and `COUNT`.** These are aggregate functions: they total and count rows in a grouped query. They do not change how a text value is written.\n\n**`GROUP BY` and `HAVING`.** These clauses form groups of rows and filter the groups. They do not clean text for comparison.\n\n**`WHERE` and `ORDER BY`.** `WHERE` filters rows and `ORDER BY` sorts them. Neither changes the names being compared.\n\nCleaning case and spaces is one step in resolving duplicate records when integrating data. Names that differ in other ways, such as \"Inc.\" and \"Incorporated\", still need a mapping table or a review, and the combined vendor list should be reconciled to both sources.",
+      "followups": [
+        "What if one system wrote \"Inc.\" and the other \"Incorporated\"?",
+        "Does TRIM remove spaces inside a name?",
+        "Which integration challenge does this name cleaning address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00141.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what SQL's string functions are for, and how they fit into data integration.\n\nThe idea: an exact comparison of two text values checks them character for character. ' POLAR INC.' and 'Polar Inc.' name the same vendor, but to an exact comparison the leading space and the capital letters make them different values. Before names from two systems are compared, both have to be cleaned the same way.\n\nSQL's building blocks fall into families, and only one of them changes how a value is written:\n\n| Family | Examples | What it does |\n|---|---|---|\n| String functions | `UPPER`, `TRIM` | Clean text so values can be compared |\n| Aggregate functions | `SUM`, `COUNT` | Total or count rows |\n| Grouping clauses | `GROUP BY`, `HAVING` | Form groups and filter them |\n| Filtering and sorting clauses | `WHERE`, `ORDER BY` | Keep rows and sort the result |\n\n`TRIM` removes leading and trailing spaces, and `UPPER` converts letters to capitals, so `UPPER(TRIM(name))` turns both ' POLAR INC.' and 'Polar Inc.' into 'POLAR INC.'.\n\nIn the chapter's terms, this resolves a **duplicate records** challenge: the same vendor held in two systems under different spellings. It is one step, not the whole job. Names that differ in other ways, such as \"Inc.\" and \"Incorporated\", still need a mapping table or a review, and the combined vendor list is reconciled to both sources. For Bear's analyst, the functions that make the names comparable are `UPPER` and `TRIM`. See [Data Integration](/isc/data-management/#data-integration).",
+      "followups": [
+        "Why must both names be cleaned, not just one?",
+        "How would a mapping table handle \"Incorporated\"?",
+        "How should the combined vendor list be reconciled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00141.mcq-explain-choices": 1,
+    "MCQ-ISC-00141.mcq-concept": 1,
+    "MCQ-ISC-00141.mcq-remember": 1
+  }
+}

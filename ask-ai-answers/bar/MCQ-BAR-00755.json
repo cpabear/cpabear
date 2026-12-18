@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00755",
+  "hash": "e0aaaa238925",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00755.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $850,000; $100,000. The transfer is a sale, so Bear records the building, but because it paid $100,000 more than fair value, it records the building at its $850,000 fair value and the excess as a loan receivable from Polar.\n\n**$0; $950,000.** This treats the transfer as a failed sale, in which the buyer-lessor records only a receivable. But Bear obtains title, Polar has no repurchase option, and the leaseback is an operating lease, so control passes and the transfer is a sale. Bear records the building.\n\n**$850,000; $0.** This records the building at fair value but treats the $100,000 Bear paid above fair value as a loss or expense. The excess is additional financing Bear has provided to Polar, so it is a loan receivable, not a loss.\n\n**$850,000; $100,000.** This is the answer. The building goes on the books at its $850,000 fair value, and the $950,000 - $850,000 = $100,000 excess is a loan to Polar.\n\n**$950,000; $0.** This records the building at the price paid. When the price exceeds fair value, the buyer-lessor adjusts on the same basis as the seller-lessee: the asset at fair value, and the excess as financing.\n\nPolar's $600,000 carrying amount is there to distract. It sets Polar's gain, not Bear's cost.",
+      "followups": [
+        "How does Polar record the extra $100,000 it received?",
+        "What if Bear had paid only $800,000?",
+        "How does Bear account for the leaseback as lessor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00755.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the buyer-lessor's accounting when a sale and leaseback qualifies as a sale but the price is off-market.\n\nThe idea: whatever one party records, the other mirrors. If the price is above fair value, part of the cash that changed hands was not for the building; it was financing Bear provided to Polar. Bear records what it actually bought, a building worth $850,000, and what it actually lent, $100,000.\n\nThe rule: if the transfer is a sale, the buyer-lessor records the purchase under the rules that normally apply to the asset and accounts for the leaseback as a lessor, usually as an operating lease. Off-market terms are adjusted on the same basis as for the seller-lessee:\n\n| Buyer-lessor pays | Adjustment |\n|---|---|\n| More than fair value | Asset at fair value; the excess is a loan receivable, financing provided to the seller-lessee |\n| Less than fair value | The shortfall is treated as rent the seller-lessee has paid in advance |\n\nBear's entry:\n\n```journal\nJan 1, Year 1\nDr. Building[a] 850,000\nDr. Loan Receivable from Polar[a] 100,000\nCr. Cash[a] 950,000\n```\n\nPolar mirrors it with a $100,000 financial liability and a gain of $850,000 - $600,000 = $250,000. See [The Buyer-Lessor's Side](/bar/technical-accounting-combinations-and-reporting/leases#the-buyer-lessors-side).",
+      "followups": [
+        "Why is the leaseback usually operating for the buyer-lessor?",
+        "What would Bear record in a failed sale?",
+        "What if Polar could repurchase at a fixed price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00755.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether it is a sale.** Bear obtains title, Polar has no repurchase option, and the leaseback is operating: a sale. Bear records a purchase.\n2. **Compare the price with fair value.** $950,000 - $850,000 = $100,000 above fair value.\n3. **Record the building at fair value.** $850,000.\n4. **Record the excess as financing.** The $100,000 is a loan receivable from Polar.\n5. **Check the total.** $850,000 + $100,000 = $950,000, the cash Bear paid.\n\nThe answer is $850,000; $100,000.\n\nOn the exam, the buyer-lessor's off-market adjustment mirrors the seller-lessee's: Bear's loan receivable is Polar's financial liability.",
+      "followups": [
+        "What gain does Polar recognize on the sale?",
+        "What if the leaseback were for 28 of the 30 years?",
+        "What if Bear paid exactly $850,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00755.mcq-explain-choices": 1,
+    "MCQ-BAR-00755.mcq-concept": 1,
+    "MCQ-BAR-00755.mcq-steps": 1
+  }
+}

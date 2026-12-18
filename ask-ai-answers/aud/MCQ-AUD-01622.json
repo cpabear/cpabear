@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01622",
+  "hash": "e2dfee2fdf37",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01622.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to disclose the commitment in the notes without recording it. Polar has not received the line, so there is nothing to record at year-end, but a significant commitment to buy assets is one of the PP&E disclosures the auditor checks.\n\n**Record the line and a $6,000,000 liability.** This is a cutoff error. Assets received before year-end belong in the current year, and the line will not arrive until April, Year 3. Signing the contract gives Polar neither the asset nor a liability to pay for goods it has received.\n\n**Disclose the commitment without recording it.** This is the answer. The contract is a commitment: Polar has promised to buy the line, but neither side has performed yet. The auditor reviews the notes for significant commitments to buy assets and checks that this one is described.\n\n**Disclose it only if the price exceeds fair value.** This borrows the test for recognizing a loss on a commitment to buy inventory. Disclosure of a significant commitment to buy plant assets does not depend on whether the price is favorable, and here the $6,200,000 fair value is above the price anyway.\n\n**Neither record nor disclose it until delivery.** Delivery decides when the line is recorded, not whether the contract is disclosed. Leaving it out would hide a significant commitment that will use $6,000,000 of cash soon after year-end.\n\nThe PP&E disclosures the auditor reviews include the depreciation methods and useful lives used, the balances of each major asset class and accumulated depreciation, assets pledged as collateral, impairment losses, and significant commitments to buy assets.",
+      "followups": [
+        "What if the line had arrived on December 28, Year 2?",
+        "What other PP&E items must the notes disclose?",
+        "How does the auditor check a pledge of assets as collateral?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01622.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two ideas from the end of the PP&E audit: cutoff and disclosure.\n\n**Cutoff.** PP&E cutoff follows the same idea as inventory cutoff: assets received, and disposals completed, before year-end belong in the current year. A contract signed before year-end for an asset delivered after it does not put the asset on this year's balance sheet. Until delivery, Polar has a promise to buy, not an asset or a liability for goods received.\n\n**Disclosure.** The auditor reviews the notes for the PP&E information readers need: the depreciation methods and useful lives used, the balances of each major asset class and accumulated depreciation, assets pledged as collateral, impairment losses, and significant commitments to buy assets. A commitment matters to readers because it will use cash after year-end, even though nothing is recorded yet.\n\nApplied to Polar: the contract was signed in November, Year 2, and the line arrives in April, Year 3, so at December 31, Year 2, Polar records nothing. The contract is noncancelable and the auditor considers it significant, so the notes should describe it. The fair value of comparable lines does not matter: disclosure does not depend on whether the price is a good one.\n\nSee [Impairment, Cutoff, and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#impairment-cutoff-and-disclosure).",
+      "followups": [
+        "Does a disposal completed after year-end belong in Year 2?",
+        "How should pledged buildings be reported in the notes?",
+        "What impairment indicators should the auditor watch for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01622.mcq-explain-choices": 1,
+    "MCQ-AUD-01622.mcq-concept": 1
+  }
+}

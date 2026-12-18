@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00277",
+  "hash": "d612c289e36a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00277.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200; $4,500. Sarah's loss is $7,000 - $4,000 = $3,000, or $30 a share. Buying substantially identical stock on January 8, 2027, 19 days after the December 20 sale, makes it a wash sale, even though the purchase falls in the next year. She bought back only 60 of the 100 shares, so only the loss on those 60, 60 × $30 = $1,800, is disallowed and added to their basis: $2,700 + $1,800 = $4,500. The loss on the other 40 shares, 40 × $30 = $1,200, is recognized in 2026.\n\n**$0; $5,700.** This disallows the whole $3,000 loss and adds it all to the new shares: $2,700 + $3,000. When fewer shares are bought back than were sold, only the loss on the number bought back is disallowed.\n\n**$1,200; $4,500.** This is the answer, as computed above. The holding period of the old shares tacks on to the 60 new ones.\n\n**$1,800; $3,900.** This reverses the two parts: it recognizes the $1,800 loss on the 60 shares replaced and adds the $1,200 loss on the 40 shares not replaced to basis, $2,700 + $1,200. The loss on the replaced shares is the part that is disallowed.\n\n**$3,000; $2,700.** This treats the January purchase as outside the wash sale rule because it falls in the next year. The rule looks at the 30 days before and after the sale, a window that runs across year-end.",
+      "followups": [
+        "What if Sarah had bought the 60 shares on January 25?",
+        "What is the holding period of the 60 new shares?",
+        "Would a purchase before the sale also count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00277.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis of stock acquired in a wash sale, when only part of the position is replaced.\n\nA wash sale occurs when a taxpayer sells stock at a loss and buys substantially identical stock within 30 days before or after the sale. The loss is disallowed, but it is not lost: it is added to the basis of the replacement shares, and the old shares' holding period tacks on to them. The loss comes back when the replacement shares are sold.\n\n$$\\text{Basis of Replacement Shares} = \\text{Cost of Replacement Shares} + \\text{Disallowed Loss}$$\n\nTwo details decide this question:\n\n- **Fewer shares bought back.** Only the loss on the number of shares bought back is disallowed. The loss on the rest is recognized.\n- **Year-end.** The 61-day window runs across December 31, so a December sale and a January purchase can be a wash sale.\n\nSarah's loss is $30 a share. She replaced 60 shares within 30 days, so 60 × $30 = $1,800 is disallowed and added to their $2,700 cost, for a basis of $4,500. The other 40 shares were not replaced, so their 40 × $30 = $1,200 loss is recognized in 2026. See [Stock Acquired in a Wash Sale](/reg/property-transactions/determination-of-basis#stock-acquired-in-a-wash-sale).",
+      "followups": [
+        "Why is the window 61 days?",
+        "When will Sarah finally deduct the $1,800?",
+        "Does the wash sale rule ever apply to a gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00277.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the loss on the sale.** $4,000 - $7,000 = ($3,000), or $3,000 ÷ 100 = $30 a share.\n2. **Test the window.** January 8, 2027, is 19 days after December 20, 2026, within 30 days, so the sale is a wash sale despite the new year.\n3. **Split the shares.** 60 were bought back; 40 were not.\n4. **Disallow the loss on the 60.** 60 × $30 = $1,800, added to their cost: $2,700 + $1,800 = $4,500.\n5. **Recognize the loss on the 40.** 40 × $30 = $1,200 in 2026.\n6. **Answer in the order asked.** Recognized loss, then basis: $1,200; $4,500.\n\nOn the exam, work a partial wash sale per share first. The loss splits between the shares replaced and the shares not replaced.",
+      "followups": [
+        "What if Sarah later sells the 60 shares for $3,000?",
+        "What if she had bought back all 100 shares?",
+        "What if her IRA had bought the 60 shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00277.mcq-explain-choices": 1,
+    "MCQ-REG-00277.mcq-concept": 1,
+    "MCQ-REG-00277.mcq-steps": 1
+  }
+}

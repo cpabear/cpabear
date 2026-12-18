@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00179",
+  "hash": "19a44a96ec26",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00179.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is purchasing, because its choice of resin caused the rework. Responsibility follows control, and the extra hours trace back to a purchasing decision.\n\n**The molding supervisors, because they direct the crews' hours.** Production usually answers for labor efficiency, and the variance appears in its report. But the extra hours came from reworking parts made with resin that purchasing chose without consulting production. The supervisors did not control the resin, so they could not have avoided the rework.\n\n**The personnel department, because it sets the crews' wage rates.** Wage rates affect the labor rate variance, not the number of hours worked. This variance came from rework, not from pay.\n\n**No one, because the variance offsets the favorable price variance.** The linked variances should be judged together, but that is a reason to charge the whole decision to the manager who made it, not to excuse it. Whether the price saving covers the $8,000 is a separate question, and the cost does not disappear either way.\n\n**Purchasing, because its choice of resin caused the rework.** This is the answer. The cheaper resin cracked more often, and the crews spent extra hours reworking parts. The manager who chose it, and who was rewarded for the favorable price variance, should answer for the efficiency variance it caused.\n\nThis is the classic chain of interrelated variances: a favorable materials price variance followed by unfavorable quantity and labor efficiency variances. A bonus tied only to price variances is what invited the switch.",
+      "followups": [
+        "Should the purchasing bonus depend on price variances alone?",
+        "Who answers for the extra resin scrapped in molding?",
+        "How should management judge the switch overall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00179.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter.\n\n**Responsibility follows control.** A variance is charged to the manager who could have influenced its cause, which is not always the department where it is recorded. Production usually answers for labor efficiency, because it directs the crews. But when the extra hours come from a decision made elsewhere, the variance follows the decision.\n\n**Interrelated variances.** Cheaper, lower-grade material starts a classic chain, and its costs land in other managers' reports:\n\n| Variance | Direction | Recorded in |\n|---|---|---|\n| Materials price | Favorable | Purchasing |\n| Materials quantity | Unfavorable, from more scrap | Production |\n| Labor efficiency | Unfavorable, from rework | Production |\n\nA purchasing manager judged only on the price variance is rewarded for a decision whose costs show up in someone else's report. Here the bonus did exactly that: it encouraged a switch to cheaper resin, made without consulting production, and the rework cost $8,000 of labor efficiency. Charging that variance to purchasing makes the manager weigh the whole cost of the decision. So the answer is purchasing, because its choice of resin caused the rework. See [Interrelated Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#interrelated-variances).",
+      "followups": [
+        "How would a rush order shift responsibility instead?",
+        "Who should answer for the materials quantity variance here?",
+        "Why is a price-only bonus a weak incentive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00179.mcq-explain-choices": 1,
+    "MCQ-BAR-00179.mcq-concept": 1,
+    "MCQ-BAR-00179.mcq-remember": 1
+  }
+}

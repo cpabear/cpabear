@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01309",
+  "hash": "829f6b96fca6",
+  "answers": [
+    {
+      "id": "MCQ-REG-01309.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. Schedule K, line 18, subtracts every deduction wherever it is reported, so only nondeductible expenses deducted on page 1 open a gap with a correct Schedule M-1.\n\n**$14,000.** This leaves out the $4,000 penalty, as though a failure-to-deposit penalty were part of the payroll taxes it relates to. A penalty paid to a government is never deductible (§162(f)), so the workpaper adds it back, and the draft's deduction of it pulls line 18 down by $4,000.\n\n**$15,000.** This treats the $6,000 of on-premises meals as 50% deductible, the rule before 2026. Starting in 2026, meals an employer provides on its premises for its own convenience are not deductible at all, so all $6,000 is part of the gap, not $3,000.\n\n**$18,000.** This is the answer: the $4,000 penalty, the nondeductible half of the $16,000 of customer meals ($8,000), and the $6,000 of on-premises meals. Each was deducted on page 1 but added back on Schedule M-1.\n\n**$28,000.** This adds the $10,000 charitable contribution. Deducting a contribution on page 1 is an error, but line 18 subtracts contributions whether they sit on page 1 or on Schedule K, line 12a. The misclassification changes ordinary business income, not line 18, so it is not part of the gap. The same is true of the $30,000 of §179 expense.\n\n| Item | In the gap? | Why |\n|---|---|---|\n| Penalty | Yes, $4,000 | Nondeductible |\n| Customer meals | Yes, $8,000 | Half nondeductible |\n| On-premises meals | Yes, $6,000 | Nondeductible from 2026 |\n| Charitable contribution | No | Separately stated, still in line 18 |\n| §179 expense | No | Separately stated, still in line 18 |",
+      "followups": [
+        "How much does ordinary business income rise after all corrections?",
+        "Where does the $18,000 go on Schedule K?",
+        "Why should a reviewer never plug Schedule M-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01309.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a Schedule M-1 difference on Form 1120-S can and cannot reveal.\n\nThe idea: Schedule K, line 18, is the S corporation's total of income less deductions, and it includes ordinary business income and the separately stated items alike. Moving an item between page 1 and Schedule K shuffles it within that total. Only treating a nondeductible expense as a deduction lowers the total, because the expense should not be in it at all.\n\nThe rule: Schedule M-1 reconciles book income to line 18, adding back nondeductible expenses such as penalties (§162(f)) and the disallowed half of business meals. In 2026, meals with customers are 50% deductible, and meals provided on the premises for the employer's convenience are not deductible. If page 1 deducts a nondeductible expense, line 18 falls short of a correctly built M-1 by exactly that amount.\n\nApplied to Grizzly: the penalty ($4,000), half of the customer meals ($8,000), and the on-premises meals ($6,000) were deducted but are nondeductible, so the M-1 exceeds line 18 by $18,000. The contribution and the §179 expense are misclassified too, but they stay inside line 18 either way, so they explain none of the gap. The size of the difference is the clue to what went wrong.\n\nThe chapter works the same kind of difference in the Cub Supply [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution).",
+      "followups": [
+        "Does moving the contribution change the accumulated adjustments account?",
+        "Which errors can the M-1 check never catch?",
+        "Why does a clean reconciliation not prove the classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01309.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Know what line 18 includes.** It adds ordinary business income and the separately stated items, so moves between page 1 and Schedule K do not change it.\n2. **Find the nondeductible items deducted on page 1.** Penalty: $4,000. Customer meals: 50% × $16,000 = $8,000. On-premises meals in 2026: $6,000.\n3. **Add them.** $4,000 + $8,000 + $6,000 = $18,000.\n4. **Set aside the separately stated items.** The $10,000 contribution and the $30,000 of §179 expense are in line 18 wherever they are reported, so they add nothing to the gap.\n\nSchedule M-1 exceeds line 18 by $18,000. On the exam, build a reconciliation difference from nondeductible items only.",
+      "followups": [
+        "How much does ordinary business income rise in total?",
+        "Which Schedule K line reports the $18,000 after correction?",
+        "What if the meals had all been with customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01309.mcq-explain-choices": 1,
+    "MCQ-REG-01309.mcq-concept": 1,
+    "MCQ-REG-01309.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01486",
+  "hash": "7ac42795960d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01486.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $23,000. A disposal's investing inflow is its cash proceeds, which equal the book value removed in the rollforwards less any loss, or plus any gain.\n\n**$23,000.** This is the answer. The disposal lines remove $90,000 of cost and $62,000 of accumulated depreciation, so the machine's book value was $28,000. A $5,000 loss means Grizzly received $5,000 less than that: $28,000 - $5,000 = $23,000.\n\n**$28,000.** This is the book value that left the rollforwards. Proceeds equal book value only when a sale produces no gain or loss. The $5,000 loss on the income statement says the cash received fell short of book value.\n\n**$33,000.** This adds the loss to the book value instead of subtracting it. A gain is added to book value to reach the proceeds, and a loss is subtracted. Proceeds of $33,000 against a $28,000 book value would have produced a $5,000 gain.\n\n**$90,000.** This is the disposal line of the cost rollforward alone. The machine carried $62,000 of accumulated depreciation out with it, so what Grizzly gave up was a $28,000 book value, and it sold for less than that.\n\nThe sale entry shows the same result, with cash as the amount received:\n\n```journal\nDr. Cash[a] 23,000\nDr. Accumulated depreciation[ca] 62,000\nDr. Loss on sale of equipment[lo] 5,000\n    Cr. Equipment[a] 90,000\n```\n\nUnder the indirect method, the $5,000 loss is added back to net income in operating activities, which leaves the full $23,000 to be reported in investing activities. Any cash paid for the $180,000 of additions goes on its own line, never netted against the proceeds.",
+      "followups": [
+        "What if Grizzly had reported a $4,000 gain instead?",
+        "How is cash paid for the additions found?",
+        "Why are purchases and proceeds reported separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01486.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the investing section of the statement of cash flows draws on the rollforwards for disposals. The rollforwards show what left the books; the cash flow statement reports what came in.\n\nWhen an asset is sold, the rollforwards remove its cost and its accumulated depreciation, and the difference is the book value given up. The sale's gain or loss compares the cash received with that book value, so the proceeds can be rebuilt from the two: book value removed plus any gain, or less any loss.\n\nThe proceeds are an investing inflow, reported on their own line, separate from purchases. Under the indirect method, the gain or loss is taken out of net income in operating activities (a loss added back, a gain subtracted), so the cash from the sale is counted once, in investing.\n\nFor Grizzly, the disposal lines remove $90,000 of cost and $62,000 of accumulated depreciation, a $28,000 book value. The income statement reports a $5,000 loss, so the machine sold for $28,000 - $5,000 = $23,000. The $5,000 is added back in operating activities, and the $23,000 is the investing inflow.\n\nSee [Cash Flows From the Rollforward](/far/accounting-basics/reconciling-inventory-ppe-and-payables#cash-flows-from-the-rollforward).",
+      "followups": [
+        "Why is the loss added back in operating activities?",
+        "What if the machine had been scrapped for nothing?",
+        "How are equipment purchases reported beside the proceeds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01486.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the disposal lines.** Cost removed: $90,000. Accumulated depreciation removed: $62,000.\n2. **Compute the book value removed.** $90,000 - $62,000 = $28,000.\n3. **Apply the loss.** A loss means proceeds were below book value: $28,000 - $5,000 = $23,000.\n4. **Check it.** $23,000 received for a $28,000 book value gives a $5,000 loss, as reported.\n5. **Place it.** The $23,000 is an investing inflow; the $5,000 loss is added back in operating activities under the indirect method.\n\nThe answer is $23,000. Exam habit: book value plus a gain or minus a loss equals the proceeds, and confirm the sign by recomputing the gain or loss.",
+      "followups": [
+        "What if the sale had produced a $3,000 gain?",
+        "Do the January 1 balances matter for the proceeds?",
+        "Where does depreciation appear in the cash flow statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01486.mcq-explain-choices": 1,
+    "MCQ-FAR-01486.mcq-concept": 1,
+    "MCQ-FAR-01486.mcq-steps": 1
+  }
+}

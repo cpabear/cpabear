@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01135",
+  "hash": "6db355e92a5d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01135.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,192,000. Only the city hall bonds belong to governmental activities, and government-wide they are reported at face plus the premium not yet amortized.\n\n**$6,000,000.** This is the face amount alone. Government-wide, bonds are reported at their carrying amount, face plus unamortized premium, and $192,000 of the premium remains at December 31, Year 2.\n\n**$6,192,000.** This is the answer. The premium is $6,000,000 × 4% = $240,000, amortized at $240,000 ÷ 10 = $24,000 a year. Two years (Year 1 and Year 2) have used $48,000, leaving $240,000 - $48,000 = $192,000. The carrying amount is $6,000,000 + $192,000 = $6,192,000.\n\n**$6,240,000.** This leaves the premium unamortized, as if it stayed at its issue amount until the bonds mature. Each year's $24,000 of amortization reduces interest expense and the premium together, so two years have already taken $48,000 off it.\n\n**$8,192,000.** This adds the $2,000,000 of general obligation bonds issued for the water utility, because they carry the general obligation label: $6,192,000 + $2,000,000. Debt to be repaid from an enterprise fund's revenues is a liability of that fund and of business-type activities, however it is secured. Water charges will repay these bonds.\n\nThe $3,000,000 of water revenue bonds is business-type on every count, and none of the choices includes it.",
+      "followups": [
+        "How would the water utility report its $2,000,000 of bonds?",
+        "What would the carrying amount be at December 31, Year 5?",
+        "How much does the premium reduce Year 2 interest expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01135.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: which bonds belong to governmental activities, and the amount at which they are reported.\n\n**Which bonds.** The activity that will repay a debt decides its category, not its security. General obligation bonds that water charges will repay are a liability of the water enterprise fund and of business-type activities, even though the city's full faith and credit backs them. Revenue bonds of the utility are business-type too.\n\n| Bonds | Repaid from | Reported in |\n|---|---|---|\n| City hall general obligation bonds | General resources | Governmental activities |\n| Water expansion general obligation bonds | Water charges | Business-type activities and the enterprise fund |\n| Water utility revenue bonds | Water revenues | Business-type activities and the enterprise fund |\n\n**At what amount.** Government-wide, bonds are reported at their carrying amount: face plus unamortized premium, or less unamortized discount. The premium is amortized over the bonds' term as a reduction of interest expense, so it shrinks every year. The city hall bonds' $240,000 premium has been amortized for two years at $24,000 a year, leaving $192,000.\n\nGovernmental activities therefore report $6,000,000 + $192,000 = $6,192,000. This is also the **net general long-term debt** for the issue, in the sense the chapter's worked example uses. See [Governmental Fund Entries](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#governmental-fund-entries).",
+      "followups": [
+        "Does the capital projects fund ever report this premium?",
+        "How would effective interest amortization change the carrying amount?",
+        "What other meaning of \"net\" debt might a question use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01135.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the bonds.** Only the city hall bonds will be repaid by governmental activities. The two water issues go to business-type activities.\n2. **Find the premium.** At 104, the premium is $6,000,000 × 4% = $240,000.\n3. **Amortize it straight-line.** $240,000 ÷ 10 years = $24,000 a year.\n4. **Count the years.** January 1, Year 1, to December 31, Year 2, is two years: 2 × $24,000 = $48,000.\n5. **Unamortized premium.** $240,000 - $48,000 = $192,000.\n6. **Carrying amount.** $6,000,000 + $192,000 = $6,192,000.\n\nThe answer is $6,192,000.\n\nOn the exam, count the years of amortization from the issue date to the statement date carefully. An issue on January 1, Year 1, has two full years of amortization by December 31, Year 2.",
+      "followups": [
+        "What would the carrying amount be if the bonds sold at 96?",
+        "How much of the city hall bonds is due within one year?",
+        "Do the water utility's bonds count toward total indebtedness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01135.mcq-explain-choices": 1,
+    "MCQ-BAR-01135.mcq-concept": 1,
+    "MCQ-BAR-01135.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01495",
+  "hash": "5589b54ee075",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01495.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $133,000. The auditor cannot rely on the spreadsheet's total just because it agrees with the ledger, since the ledger entry was made from the spreadsheet, so the auditor recomputes the allowance from the tested inputs.\n\n**$62,000.** This is the spreadsheet's total as shown. It agrees with the general ledger only because the ledger was posted from it, and it carries both errors: the typed-in $18,000 and a total that stops after the third row.\n\n**$69,000.** This fixes the typed-in value, replacing $18,000 with $250,000 × 10% = $25,000, but keeps the short sum range. $62,000 + $7,000 = $69,000 still leaves out the over-90 allowance of $64,000.\n\n**$126,000.** This fixes the sum range by adding the over-90 allowance, but keeps the typed-in $18,000. $62,000 + $64,000 = $126,000, which is still $7,000 short.\n\n**$133,000.** This is the answer. Each row is recomputed from its tested balance and loss rate, and all four rows are summed.\n\n| Aging category | Receivables | Loss rate | Recomputed allowance |\n|---|---:|---:|---:|\n| Current | $2,000,000 | 1% | $20,000 |\n| 31-60 days | 600,000 | 4% | 24,000 |\n| 61-90 days | 250,000 | 10% | 25,000 |\n| Over 90 days | 160,000 | 40% | 64,000 |\n| Total | $3,010,000 | | $133,000 |\n\nThe recorded allowance of $62,000 is understated by $133,000 - $62,000 = $71,000. Last year's allowance of $58,000 plays no part in the computation; it only made the $62,000 look reasonable.",
+      "followups": [
+        "How should I look for typed-in values in a spreadsheet?",
+        "Would a stale loss rate be caught the same way?",
+        "Why does agreement with the ledger prove so little here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01495.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor validates a schedule built in a spreadsheet.\n\nIn plain English, spreadsheets are flexible, and that is the problem. Unlike a system module, a spreadsheet rarely has controls over who can change it or testing of its changes, and its errors are hard to see. A total can look right, and even agree with the ledger, while the cells behind it are wrong.\n\nThe rule: the auditor does not rely on a spreadsheet's output just because its total agrees with the ledger, since the ledger entry may have been made from the spreadsheet. The auditor agrees the inputs to their sources, tests the key formulas or recomputes the result independently, and looks for typed-in values in cells that should hold formulas. The common errors are hard-coded values, formula errors such as a sum range that stops short of the last rows, stale inputs, and broken or outdated links.\n\nApplied to Cub: the inputs are tested, since the balances agree with the subledger and the loss rates with Cub's loss analysis. Recomputing reveals two of the common errors. The 61-90 days cell holds a typed-in $18,000 where the formula would give $250,000 × 10% = $25,000, and the total sums only the first three rows, leaving out the over-90 allowance of $64,000. The correct allowance is $20,000 + $24,000 + $25,000 + $64,000 = $133,000, so the $62,000 recorded is understated by $71,000.\n\nSee [Spreadsheets and Other User-Developed Tools](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#spreadsheets-and-other-user-developed-tools) for the list of common errors and a bonus accrual example.",
+      "followups": [
+        "How does management's review of a spreadsheet affect my testing?",
+        "What makes a stale input hard to spot?",
+        "Should I recompute every cell or only the key formulas?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01495.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set aside the ledger agreement.** The ledger shows $62,000 because it was posted from the spreadsheet, so agreement proves nothing about the calculation.\n2. **Confirm the inputs are tested.** The balances agree with the subledger and the loss rates with the loss analysis, so recompute from them.\n3. **Recompute each row.**\n   - Current: $2,000,000 × 1% = $20,000\n   - 31-60 days: $600,000 × 4% = $24,000\n   - 61-90 days: $250,000 × 10% = $25,000 (the spreadsheet shows a typed-in $18,000)\n   - Over 90 days: $160,000 × 40% = $64,000\n4. **Sum all four rows.** $20,000 + $24,000 + $25,000 + $64,000 = $133,000. The spreadsheet's total stopped after the third row: $20,000 + $24,000 + $18,000 = $62,000.\n5. **Measure the misstatement.** $133,000 - $62,000 = $71,000 understated.\n\nThe allowance is $133,000. On the exam, recompute every row and the total yourself rather than trusting any figure the spreadsheet shows.",
+      "followups": [
+        "What would the allowance be with a 30% over-90 rate?",
+        "Would agreeing the loss rates to last year be enough?",
+        "How do I spot a sum range that stops short?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01495.mcq-explain-choices": 1,
+    "MCQ-AUD-01495.mcq-concept": 1,
+    "MCQ-AUD-01495.mcq-steps": 1
+  }
+}

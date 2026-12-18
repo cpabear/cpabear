@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01060",
+  "hash": "d800068025e9",
+  "answers": [
+    {
+      "id": "MCQ-REG-01060.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,200. A passenger automobile's depreciation is the smaller of the depreciation on the business portion of its cost and the annual cap multiplied by the business-use percentage. Here the depreciation is the smaller figure, so the cap does not bind.\n\n**$7,200.** This is the answer. The business portion is $45,000 × 80% = $36,000, and first-year MACRS on it is $36,000 × 20% = $7,200. The reduced cap, $9,840, is higher, so Lena deducts $7,200.\n\n**$9,000.** This depreciates the whole $45,000: $45,000 × 20%. Only the business-use portion of the cost is depreciated, so the 20% applies to $36,000.\n\n**$9,840.** This deducts the cap reduced for personal use, $12,300 × 80%. The cap is a ceiling on depreciation, not an allowance; when the depreciation figured on the business portion is lower, the deduction is that lower amount.\n\n**$12,300.** This deducts the full cap for a car without bonus depreciation. The cap is only a ceiling, it must be multiplied by the 80% business use, and Lena's depreciation is below it anyway.\n\n| Figure | Computation | Amount |\n|---|---|---:|\n| Depreciation on the business portion | $45,000 × 80% × 20% | $7,200 |\n| Cap reduced for personal use | $12,300 × 80% | $9,840 |\n| Deduction (the smaller) | | $7,200 |\n\nThe $20,300 cap is for a car on which bonus depreciation is claimed. Lena elected out, so the $12,300 cap is the one to compare.",
+      "followups": [
+        "What if Lena had not elected out of bonus?",
+        "What happens if business use later falls to 40%?",
+        "Do the caps apply to a 6,500-pound SUV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01060.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the passenger automobile caps for a car used partly for personal purposes. Congress limits how fast a business can write off a car, and when the car is also used personally, both the depreciation and the cap shrink to the business share.\n\nThe rules from the chapter:\n\n- Only the business-use percentage of the cost is depreciated.\n- Passenger automobiles are subject to annual dollar caps on depreciation, with a higher first-year cap when bonus depreciation is claimed.\n- The caps are set for a car used 100% for business, so each year's cap is multiplied by the business-use percentage.\n- The deduction is the smaller of the depreciation figured on the business portion and the reduced cap.\n\nApplied to Lena: she uses the car 80% for business, more than 50%, so regular MACRS is available. She elected out of bonus depreciation, so the lower cap, $12,300, applies. The depreciation on the business portion is $45,000 × 80% × 20% = $7,200. The reduced cap is $12,300 × 80% = $9,840. The deduction is the smaller, $7,200. The cap matters only when it is the lower figure, as it usually is when bonus depreciation is claimed.\n\nSee [Partial Business Use and Recapture](/reg/property-transactions/cost-recovery-depreciation-and-amortization#partial-business-use-and-recapture) in the chapter.",
+      "followups": [
+        "When must a car use ADS instead of regular MACRS?",
+        "What is recaptured if business use drops below 50%?",
+        "Is a heavy SUV subject to these caps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01060.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the business portion.** $45,000 × 80% = $36,000.\n2. **Compute MACRS on it.** $36,000 × 20% = $7,200.\n3. **Pick the cap.** Lena elected out of bonus depreciation, so the first-year cap is $12,300.\n4. **Reduce the cap for personal use.** $12,300 × 80% = $9,840.\n5. **Take the smaller.** $7,200 is less than $9,840, so the deduction is $7,200.\n\nThe answer is $7,200. On the exam, compute both figures every time and take the smaller; never assume the cap is the deduction.",
+      "followups": [
+        "What would the deduction be with bonus depreciation?",
+        "How is the car's unrecovered cost deducted later?",
+        "Would 50% business use change the method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01060.mcq-explain-choices": 1,
+    "MCQ-REG-01060.mcq-concept": 1,
+    "MCQ-REG-01060.mcq-steps": 1
+  }
+}

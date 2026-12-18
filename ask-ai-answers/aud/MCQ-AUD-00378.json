@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00378",
+  "hash": "42cfb2304456",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00378.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that general IT controls provide for its consistent operation. Under AU-C 315, design and implementation procedures on an automated control can also serve as a test of its operating effectiveness, but only if they meet the requirements of a test of controls and general IT controls keep the control working the same way all period.\n\n**General IT controls provide for its consistent operation.** This is the answer. The stem already gives the first condition: the procedures meet the requirements of a test of controls. The second is about time. Watching the ERP reject one underpriced order shows the control works today. Effective general IT controls, such as those over program changes and access, give assurance that no one changed the price check or its settings earlier in the year, so today's result speaks for the whole period.\n\n**The control addresses a risk that the auditor has assessed as lower.** This borrows the PCAOB's view, under which a walkthrough might be enough for a lower-risk control. Kodiak is a nonissuer, and AICPA standards tie the exception to automated controls backed by effective general IT controls, not to the level of risk.\n\n**The walkthrough was performed during the last month of the year.** Timing near year-end does not show that the control worked the same way earlier in the year. If the program had been changed in, say, the spring, a December test would not reveal how it worked before then. Consistent operation comes from effective general IT controls, not from the date of the test.\n\n**Internal audit has also tested the control during the same year.** Internal audit's work can add to the auditor's evidence, but it is not the condition that lets a walkthrough stand as the test of an automated control.",
+      "followups": [
+        "Which general IT controls matter most for this exception?",
+        "Would this work for a manual control?",
+        "What if the price check's settings changed in March?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00378.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one case in which AICPA standards let a walkthrough double as a test of operating effectiveness.\n\nOrdinarily, a walkthrough supports conclusions on design and implementation, but it does not show that a control operated throughout the period. A test of operating effectiveness has to cover the period, which for a manual control usually means looking at many instances.\n\nAutomated controls are different. A program applies the same logic to every transaction, so if it works once, it works every time, as long as nothing about it changes. That \"as long as\" is what general IT controls address: controls over program changes and over access keep anyone from altering the price check or its settings without authorization.\n\nSo AU-C 315 makes an exception with two conditions. Design and implementation procedures on an automated control can serve as the test of operating effectiveness if:\n\n1. The procedures meet the requirements of a test of controls, and\n2. General IT controls provide for the control's consistent operation.\n\nAt Kodiak, the auditor inspected the configuration and watched the ERP reject an order below the approved price, and the stem says these procedures meet the requirements of a test of controls. The remaining condition is effective general IT controls. Without them, no one could be sure the price check worked the same way all year.",
+      "followups": [
+        "What does the PCAOB allow for lower-risk controls?",
+        "Can a walkthrough show design and implementation together?",
+        "Why is a manual review tested over several months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00378.mcq-explain-choices": 1,
+    "MCQ-AUD-00378.mcq-concept": 1,
+    "MCQ-AUD-00378.mcq-remember": 1
+  }
+}

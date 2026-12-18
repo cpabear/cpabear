@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00606",
+  "hash": "48670df5ec89",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00606.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,500. Both errors overstated income in earlier years, and neither has reversed by January 1, Year 3, so Polar reduces opening retained earnings by their combined after-tax effect.\n\n**$22,500.** This adds the inventory error's $15,000 after-tax effect back instead of subtracting it: $37,500 - $15,000. Overstated ending inventory understates cost of goods sold, so it overstated Year 2 income, the same direction as the missing depreciation.\n\n**$37,500.** This corrects only the missing depreciation, $50,000 × 75%, as if the inventory error had already counterbalanced. The overstated December 31, Year 2, inventory is Year 3's beginning inventory. It reverses through Year 3 cost of goods sold only when the Year 3 books are closed, so at January 1, Year 3, retained earnings still carries it.\n\n**$52,500.** This is the answer. The missing Year 1 depreciation overstated retained earnings by $50,000 × 75% = $37,500 after tax: the tax return deducted it correctly, so the books also carry a deferred tax liability overstated by $12,500. The overstated Year 2 ending inventory overstated retained earnings by $20,000 × 75% = $15,000, after the $5,000 of tax Polar overpaid. $37,500 + $15,000 = $52,500.\n\n**$70,000.** This combines the errors before tax: $50,000 + $20,000. A prior period adjustment is reported net of its tax effect, which is $12,500 + $5,000 = $17,500 here.",
+      "followups": [
+        "Why doesn't unrecorded depreciation ever counterbalance?",
+        "Where does the $5,000 tax refund come from?",
+        "What entry does Polar record to correct both errors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00606.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two ideas together: which errors counterbalance, and when.\n\nA **counterbalancing error** reverses itself over two periods. An inventory error is the classic one: an overstated ending inventory understates that year's cost of goods sold and overstates its income, then, as the next year's beginning inventory, overstates the next year's cost of goods sold by the same amount. Retained earnings is right again only once the second year's books are closed. A **non-counterbalancing error**, such as unrecorded depreciation, does not reverse until the asset is disposed of, so it always needs a correcting entry.\n\n| Error | Overstates income of | Reversed by January 1, Year 3? | After-tax effect |\n|---|---|---|---|\n| Missing Year 1 depreciation | Year 1 | No, not until disposal | $50,000 × 75% = $37,500 |\n| Overstated December 31, Year 2, inventory | Year 2 | No, not until Year 3 closes | $20,000 × 75% = $15,000 |\n\nBoth overstate retained earnings at January 1, Year 3, so the prior period adjustment reduces it by $37,500 + $15,000 = $52,500. The tax effects go where the errors put them: the missing book depreciation overstated the deferred tax liability by $12,500, and the inventory error made Polar overpay $5,000 of Year 2 tax, which it recovers by amending that return.\n\n```journal\nJan 1, Year 3\nDr. Retained earnings[e] 52,500\nDr. Deferred tax liability[l] 12,500\nDr. Income tax refund receivable[a] 5,000\nCr. Accumulated depreciation[ca] 50,000\nCr. Inventory[a] 20,000\n```\n\nSee [Counterbalancing Errors](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#counterbalancing-errors).",
+      "followups": [
+        "What if Polar found the errors after closing Year 3?",
+        "Why does the depreciation error affect deferred taxes?",
+        "Which other errors counterbalance on their own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00606.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the direction of the depreciation error.** Missing depreciation understated Year 1 expense, so it overstated Year 1 income and retained earnings.\n2. **Compute its after-tax effect.** $50,000 × (1 - 25%) = $37,500. The tax return deducted the depreciation correctly, so the $12,500 tax effect sits in an overstated deferred tax liability.\n3. **Find the direction of the inventory error.** Overstated ending inventory understates cost of goods sold, so it overstated Year 2 income.\n4. **Check whether it has reversed.** December 31, Year 2, inventory is Year 3's beginning inventory. It counterbalances only through Year 3 cost of goods sold, and the Year 3 books are not closed, so it still overstates retained earnings at January 1, Year 3.\n5. **Compute its after-tax effect.** $20,000 × (1 - 25%) = $15,000. The tax return carried the same error, so Polar recovers the $5,000 of tax by amending its Year 2 return.\n6. **Add them.** $37,500 + $15,000 = $52,500 reduction in retained earnings at January 1, Year 3.\n\nOn the exam, check each error's direction and whether it has counterbalanced by the date asked about. An inventory error has reversed only after the following year's books are closed.",
+      "followups": [
+        "Does correcting the inventory change Year 3 net income?",
+        "How would comparative statements change the answer?",
+        "What if the Year 2 inventory had been understated instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00606.mcq-explain-choices": 1,
+    "MCQ-FAR-00606.mcq-concept": 1,
+    "MCQ-FAR-00606.mcq-steps": 1
+  }
+}

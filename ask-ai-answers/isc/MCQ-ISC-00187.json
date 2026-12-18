@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00187",
+  "hash": "d41dfaa4d818",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00187.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that dates compare character by character, so they sort by month first. Stored as text in month/day/year form, a January date of the new year sorts before a December date of the old one.\n\n**Dates compare character by character, so they sort by month first.** This is the answer. Text is compared one character at a time from the left, and in month/day/year form the first characters are the month. So 01/04/2026 sorts before 12/31/2025, because \"0\" comes before \"1\", whatever the years. A cutoff query that selects shipments after the year-end date leaves out the January shipments, putting them on the wrong side of year-end without any error.\n\n**Dates are stored only approximately, so some shift by a day or two.** Approximation is a property of floating-point numbers such as `FLOAT`, which store many fractions only approximately. Text stores exactly the characters entered.\n\n**Dates cannot be compared at all, so the cutoff query returns an error.** The database compares text without complaint. That is the danger: the query runs and returns the wrong rows, so nothing signals a problem.\n\n**Dates sort correctly but cannot be shown in any other format.** Text dates in month/day/year form do not sort correctly. They sort by month, then day, then year, so December of one year comes after January of the next.\n\nShipDate should be declared `DATE`, which compares dates in time order and also refuses impossible values such as 02/30.",
+      "followups": [
+        "How would the cutoff test's results be wrong?",
+        "What other fields belong in a DATE type?",
+        "How do amounts stored as text cause a similar problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00187.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests data types as the first integrity rule: a value of the wrong type behaves wrongly, even when every character in it is right.\n\nA database compares values by their type. Numbers compare by size, dates by time, and text letter by letter from the left, the way a dictionary orders words. Put a date in a text field and the database orders it like a word.\n\nIn month/day/year form, the first characters are the month, so text comparison sorts by month, then day, then year:\n\n| Values | Compared as `DATE` | Compared as text |\n|---|---|---|\n| 12/31/2025 and 01/04/2026 | December 31 comes first | January 4 comes first |\n\nThat is the chapter's example: dates stored as text in the form 12/31/2025 sort by month, which puts December 2025 after January 2026.\n\nKodiak's auditor selects shipments by comparing ShipDate with the year-end date. As text, a January shipment of the new year compares as earlier than December 31 and lands on the wrong side of year-end. The query raises no error; it simply returns the wrong rows, which is what makes the problem easy to miss.\n\nSo the problem is that dates compare character by character and sort by month first. The fix is to declare ShipDate as `DATE`, which compares in time order and refuses impossible values such as 02/30. See [Data Types](/isc/data-management/relational-databases#data-types).",
+      "followups": [
+        "Why is FLOAT the wrong type for money?",
+        "Why do ZIP codes belong in a text type?",
+        "What does DATE refuse that text accepts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00187.mcq-explain-choices": 1,
+    "MCQ-ISC-00187.mcq-concept": 1,
+    "MCQ-ISC-00187.mcq-remember": 1
+  }
+}

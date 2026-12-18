@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00882",
+  "hash": "aff6af871b14",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00882.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is grouping a warehouse with the business that leases it, when the taxpayer wholly owns both. Under Reg. §1.469-4, activities that form an appropriate economic unit may be grouped, but a rental can join a trade or business only in limited cases, real property and personal property rentals stay apart, and a grouping, once made, must be kept.\n\n**Warehouse and the business that leases it.** This is the answer. A rental activity may be grouped with a trade or business if each owner of the business owns the same share of the rental. The taxpayer owns all of the business and all of the warehouse, so the shares match.\n\n**Apartment building and rented trucks.** Both are rentals, but rentals of real property generally cannot be grouped with rentals of personal property, such as trucks.\n\n**Large rental building and large bakery.** A rental can be grouped with a business only if one is insubstantial in relation to the other, or each owner of the business owns the same share of the rental. Both are large, and the unrelated partner owns half the bakery but none of the building, so neither condition holds.\n\n**Splitting two bakeries grouped last year.** A grouping must be kept in later years unless it was clearly inappropriate or a material change in the facts makes it so. A tax saving with no change in the facts is neither, so the bakeries stay one activity.",
+      "followups": [
+        "Why does grouping matter for material participation?",
+        "Does a new grouping have to be disclosed?",
+        "When is a rental insubstantial compared with a business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00882.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the limits on grouping activities.\n\nThe idea: the passive rules apply activity by activity, so what counts as one activity decides how hours are counted and which losses are passive. Grouping lets related businesses that really work as one be tested as one, but the rules stop taxpayers from mixing in rentals freely or reshuffling groupings to suit the year.\n\nThe rule, Reg. §1.469-4: two or more trade or business activities, or two or more rental activities, may be treated as one if together they form an appropriate economic unit, judged by the types of business, common control and ownership, location, and interdependencies. A rental generally cannot be grouped with a trade or business unless one is insubstantial in relation to the other, or each owner of the business owns the same share of the rental. Rentals of real property generally cannot be grouped with rentals of personal property. A new grouping must be disclosed, and it must be kept in later years unless it was clearly inappropriate or a material change in the facts makes it so.\n\nApplied here: the warehouse and the business that leases it have the same owner in the same proportion, 100% of each, so they may be grouped. The building and the bakery fail both rental conditions, the apartments and trucks mix real and personal property, and splitting the bakeries breaks the consistency rule.\n\nSee [Grouping Activities](/tcp/passive-activity-and-at-risk-loss-limitations#grouping-activities).",
+      "followups": [
+        "Could grouping help an owner reach 500 hours?",
+        "Can two rental properties be grouped as one activity?",
+        "What counts as a material change in the facts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00882.mcq-explain-choices": 1,
+    "MCQ-TCP-00882.mcq-concept": 1
+  }
+}

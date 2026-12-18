@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00712",
+  "hash": "a8f5345683ef",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00712.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion on the description, explaining the omission. The misstatement is in the description, it is material but confined to backups, and management will not correct it.\n\n**An unmodified opinion, since both backup tools operated effectively.** This mixes up two subjects. The opinion on the description is separate from the opinions on design and operating effectiveness. Controls that worked before and after June 1 do not cure a description that leaves out a significant change DC9 requires it to present.\n\n**A qualified opinion on operating effectiveness for backups.** This modifies the wrong opinion. The service auditor tested the backup controls on both sides of the change and found that both operated effectively. Nothing is wrong with the controls; the misstatement is in the description, so the description opinion is the one to modify.\n\n**A qualified opinion on the description, explaining the omission.** This is the answer. DC9 requires a Type 2 description to give the relevant details of significant changes during the period, including the date and how the system worked before and after. Bear Co.'s description presents only the new software, so it omits necessary information. Management refuses to add it, the service auditor judges the omission material, and it is confined to one part of the description, so the opinion on the description is qualified, with a paragraph before the opinion that explains the matter.\n\n**An adverse opinion on the description and on the controls.** An adverse opinion requires effects that are material and pervasive. This omission is confined to the description of backups, and the controls themselves met the criteria, so neither the description opinion nor the controls opinions warrant an adverse opinion.",
+      "followups": [
+        "What should Bear Co.'s description say about the June 1 change?",
+        "When would an omitted change make the opinion adverse?",
+        "Does a SOC 1 report handle an omitted change differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00712.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests that the opinion on the description stands apart from the opinions on the controls, and how an uncorrected misstatement changes it.\n\nThe idea: a Type 2 SOC 2® report answers three questions, each with its own opinion. Is the description presented in accordance with the description criteria? Were the controls suitably designed? Did they operate effectively? A problem in one does not automatically spill into the others. So one can be qualified while the others are not.\n\nThe rule: most description misstatements end with an amended description. If management refuses to amend a material misstatement, the service auditor modifies the opinion on the description and describes the matter in a paragraph before the opinion:\n\n| Situation | Likely effect on the description opinion |\n|---|---|\n| Material, confined to a specific part | Qualified (\"except for\") |\n| Material and pervasive | Adverse |\n\nApplied to Bear Co.: replacing the backup software on June 1 is a significant change, and DC9 requires a Type 2 description to give its date and how the system worked before and after. The draft presents only the new software, management refuses to add the change, and the service auditor judges the omission material but confined to backups. So the opinion on the description is qualified. The backup controls operated effectively before and after June 1, so the opinions on design and operating effectiveness are not affected. See [Materiality and the Effect on the Report](/isc/soc-engagements/evaluating-the-system-description#materiality-and-the-effect-on-the-report).",
+      "followups": [
+        "Why must the old backup software be described at all?",
+        "Can the controls opinions be adverse while the description's is qualified?",
+        "What makes a description misstatement pervasive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00712.mcq-explain-choices": 1,
+    "MCQ-ISC-00712.mcq-concept": 1,
+    "MCQ-ISC-00712.mcq-remember": 1
+  }
+}

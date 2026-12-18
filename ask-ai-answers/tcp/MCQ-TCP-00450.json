@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00450",
+  "hash": "e2f2befde713",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00450.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. The instrument allocates capital gains to income, so the gain is part of accounting income and stays in DNI. Nothing is subtracted for it.\n\n**$45,000.** This subtracts the $25,000 gain: $70,000 - $25,000. That is the usual step for gains allocated to corpus. This instrument allocates gains to income, which is the first of the situations in which gains belong in DNI.\n\n**$69,700.** This is taxable income before the distribution deduction: $40,000 + $10,000 + $25,000 - $5,000 - $300 = $69,700. It is the starting point, and DNI adds back the $300 exemption.\n\n**$70,000.** This is the answer: $69,700 + $300 = $70,000, with nothing subtracted for the gain. Put another way, $75,000 of income less $5,000 of fees.\n\n**$75,000.** This leaves out the $5,000 of trustee fees. They are deductible, and deductible expenses reduce DNI.\n\nThe trust must distribute all of its accounting income, and paying out a gain that is income distributes no corpus, so it is a simple trust with a $300 exemption. It deducts the $70,000 it distributes and has no taxable income, and Pat is taxed on all of it, including the long-term capital gain, which keeps its character on her return.",
+      "followups": [
+        "What is the trust's taxable income for 2026?",
+        "How does Pat report the trust's capital gain?",
+        "Would the trust be simple if gains went to corpus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00450.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when capital gains belong in DNI. Ordinarily they do not: gains allocated to corpus never reach the income beneficiaries, so the trust pays the tax on them, and DNI subtracts them. When the beneficiaries do receive the gains, the gains belong in DNI, carry out to the beneficiaries, and keep their character. That happens in three situations:\n\n1. The instrument, or state law where it is silent, allocates capital gains to **income**.\n2. The gains are allocated to corpus, but the trustee actually **distributes** them or consistently treats them as part of a distribution.\n3. The trust **terminates** and distributes everything it holds.\n\nThe Sloth Income Trust is in the first situation. Its gain is accounting income that Pat must receive, so the gain stays in DNI:\n\n| Step | Amount |\n|---|---:|\n| Taxable income before the distribution deduction: $75,000 - $5,000 - $300 | $69,700 |\n| Add: exemption | 300 |\n| Subtract: capital gain allocated to corpus | 0 |\n| DNI | $70,000 |\n\nBecause the gain is income, a trust that pays it out is still a simple trust. The trust deducts all $70,000, has no taxable income, and Pat reports the gain as long-term capital gain. See [When Capital Gains Are Part of DNI](/tcp/entity-tax-compliance/trusts#when-capital-gains-are-part-of-dni).",
+      "followups": [
+        "What if the trustee distributed a corpus gain just once?",
+        "When does a terminating trust carry out its gains?",
+        "Would DNI change if the fees were charged to corpus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00450.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the trust.** It must distribute all of its accounting income, and the gain is income under the instrument, so paying it out distributes no corpus. It is a simple trust with a $300 exemption.\n2. **Compute gross income.** $40,000 + $10,000 + $25,000 = $75,000.\n3. **Subtract deductions and the exemption.** $75,000 - $5,000 - $300 = $69,700, taxable income before the distribution deduction.\n4. **Add back the exemption.** $69,700 + $300 = $70,000.\n5. **Check for tax-exempt interest.** There is none to add.\n6. **Decide whether to subtract the gain.** Only gains allocated to corpus come out. This gain is allocated to income, so nothing is subtracted.\n\nDNI is $70,000.\n\nWhen a question says where the instrument puts capital gains, it is telling you whether the last step applies. Find that sentence before computing.",
+      "followups": [
+        "What is the trust's distribution deduction here?",
+        "What if the instrument allocated gains to corpus?",
+        "Does Pat's gain stay long-term on her return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00450.mcq-explain-choices": 1,
+    "MCQ-TCP-00450.mcq-concept": 1,
+    "MCQ-TCP-00450.mcq-steps": 1
+  }
+}

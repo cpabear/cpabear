@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01137",
+  "hash": "94f60f58d628",
+  "answers": [
+    {
+      "id": "MCQ-REG-01137.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,432. The overall limit reduces itemized deductions by 2/37 of the lesser of (1) the itemized deductions or (2) the amount by which taxable income before the limit, plus itemized deductions, exceeds the start of the 37% bracket.\n\n**$900.** This takes 2% of the $45,000 of deductions, reading the limit as a 2-point cut from 37% to 35%. The fraction is 2/37, about 5.4%, which leaves each dollar of deductions worth about 35 cents of tax instead of 37.\n\n**$1,049.** This compares only taxable income with the bracket start: $660,000 - $640,600 = $19,400, then 2/37 × $19,400. The test adds the itemized deductions back first, because those deductions are what keep income out of the 37% bracket. The correct excess is $64,400.\n\n**$2,432.** This is the answer. $660,000 + $45,000 - $640,600 = $64,400. The lesser of $45,000 or $64,400 is $45,000, and 2/37 × $45,000 = $2,432.\n\n**$3,481.** This applies 2/37 to the $64,400 excess without comparing it with the deductions. The base is the smaller amount, and here the deductions are smaller, so the reduction can never exceed 2/37 of the deductions themselves.\n\n| Step | Amount |\n|---|--:|\n| Taxable income before the limit | $660,000 |\n| Plus itemized deductions | $45,000 |\n| Less start of the 37% bracket | ($640,600) |\n| Excess | $64,400 |\n| Base: lesser of $45,000 or $64,400 | $45,000 |\n| Reduction: 2/37 × $45,000 | $2,432 |",
+      "followups": [
+        "What are Iris's itemized deductions after the reduction?",
+        "What if her taxable income were $620,000 instead?",
+        "Is this limit applied before or after the SALT cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01137.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the overall limit on itemized deductions for taxpayers in the top bracket. The idea: a dollar of deductions normally saves a top-bracket taxpayer 37 cents. Starting in 2026, the law trims that to about 35 cents, but only for deductions that actually offset income that would otherwise be taxed at 37%.\n\nThe rule: itemized deductions are reduced by **2/37** of the lesser of:\n\n1. the itemized deductions, or\n2. the amount by which taxable income (computed before this limit) plus itemized deductions exceeds the start of the 37% bracket.\n\nThe limit is applied after every other limit, such as the SALT cap and the charitable floor.\n\nApplied to Iris: adding her deductions back to taxable income gives $705,000, which is $64,400 above the $640,600 start of the single 37% bracket. All $45,000 of her deductions offset income in that bracket, since $45,000 is less than $64,400. So the base is $45,000, and the reduction is 2/37 × $45,000 = $2,432. She keeps $42,568 of itemized deductions, which is 35/37 of $45,000, so each dollar now saves her about 35 cents.\n\nSee [Overall Limit for the 37% Bracket](/reg/taxation-of-individuals/adjustments-and-deductions#overall-limit-for-the-37-bracket).",
+      "followups": [
+        "When is the excess, not the deductions, the base?",
+        "Does this limit also reduce the QBI deduction?",
+        "Which limits are applied before this one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01137.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the deductions back.** $660,000 + $45,000 = $705,000.\n2. **Find the excess over the bracket start.** $705,000 - $640,600 = $64,400.\n3. **Take the lesser.** The lesser of $45,000 (deductions) or $64,400 (excess) is $45,000.\n4. **Apply 2/37.** 2/37 × $45,000 = $90,000 ÷ 37 = $2,432.\n5. **Check the result.** Deductions after the limit: $45,000 - $2,432 = $42,568.\n\nThe reduction is $2,432. On the exam, always add the deductions back before comparing with the bracket start.",
+      "followups": [
+        "What if her deductions were $80,000 instead?",
+        "Where does the 37% bracket start on a joint return?",
+        "Is the reduction figured before the charitable floor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01137.mcq-explain-choices": 1,
+    "MCQ-REG-01137.mcq-concept": 1,
+    "MCQ-REG-01137.mcq-steps": 1
+  }
+}

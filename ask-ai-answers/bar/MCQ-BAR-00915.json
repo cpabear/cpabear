@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00915",
+  "hash": "abdec48a7c93",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00915.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. Operating activities hold cash received from other funds for services and cash paid to employees and suppliers: $1,600,000 - $1,150,000 = $450,000.\n\n**($1,150,000).** This treats the $1,600,000 received from other funds as if it were transfers, leaving only the payments to employees and suppliers in operating. Cash an internal service fund receives from other funds for the services it provides is its operating revenue in cash, the same as cash from customers. Only transfers, which buy nothing, are noncapital financing.\n\n**($250,000).** This subtracts the $700,000 of vehicle purchases: $450,000 - $700,000 = -$250,000. Buying capital assets is a capital and related financing activity in a proprietary fund.\n\n**$350,000.** This subtracts the $100,000 repayment of the short-term loan: $450,000 - $100,000 = $350,000. The loan was used for operations, not for capital assets, so repaying it is a noncapital financing outflow.\n\n**$450,000.** This is the answer: $1,600,000 received from other funds for vehicle services, less $1,150,000 paid to employees and suppliers.\n\nThe other flows go elsewhere: the $200,000 transfer in and the $100,000 loan repayment are noncapital financing, a net inflow of $100,000, and the $700,000 of vehicles is a capital and related financing outflow.",
+      "followups": [
+        "How does the motor pool record a bill to police?",
+        "What if the transfer in were for buying vehicles?",
+        "Where would interest on the General Fund loan go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00915.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an internal service fund sorts its cash flows into GASB's four categories, starting with what counts as **operating**.\n\nThe idea: an internal service fund's customers are other funds and departments. When the police department pays the motor pool for vehicle maintenance, that is a sale of services, just as a water bill paid by a household is for a utility. A transfer is different: one fund simply moves resources to another without buying anything.\n\nThe rule: operating activities include cash received from customers and from other funds for services, and cash paid to employees and suppliers. Noncapital financing includes transfers not for capital and borrowing and repayment of debt not related to capital assets. Capital and related financing includes buying capital assets.\n\n| Cash flow | Amount | Category |\n|---|--:|---|\n| Received from other funds for vehicle services | $1,600,000 | Operating |\n| Paid to employees and suppliers | (1,150,000) | Operating |\n| Transfer in from the General Fund, not for capital | 200,000 | Noncapital financing |\n| Repayment of a short-term operating loan | (100,000) | Noncapital financing |\n| Purchase of vehicles | (700,000) | Capital and related financing |\n\nNet cash provided by operating activities is $1,600,000 - $1,150,000 = $450,000. See [Statement of Cash Flows](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-cash-flows).",
+      "followups": [
+        "Is the transfer in a noncapital subsidy in the operating statement?",
+        "Why are interfund service charges operating, not transfers?",
+        "Which government-wide column gets this motor pool?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00915.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find cash from services.** Cash received from other funds for vehicle services: $1,600,000. This is operating, because the other funds paid for services.\n2. **Find cash paid for operations.** Paid to employees and suppliers: $1,150,000.\n3. **Net them.** $1,600,000 - $1,150,000 = $450,000.\n4. **Place the rest.** Transfer in, $200,000, and the operating loan repayment, ($100,000), are noncapital financing, a net inflow of $200,000 - $100,000 = $100,000. The vehicle purchases, ($700,000), are capital and related financing.\n5. **Check the total.** $450,000 + $100,000 - $700,000 = ($150,000), the motor pool's net change in cash for the year.\n\nThe answer is $450,000.\n\nOn the exam, separate interfund flows by whether something was bought. Payments for services are operating; transfers and interfund loans are noncapital financing unless they are for capital.",
+      "followups": [
+        "Where would interest the motor pool earns on investments go?",
+        "What if the loan had financed the vehicles?",
+        "Where would sale proceeds from old vehicles go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00915.mcq-explain-choices": 1,
+    "MCQ-BAR-00915.mcq-concept": 1,
+    "MCQ-BAR-00915.mcq-steps": 1
+  }
+}

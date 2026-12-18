@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00091",
+  "hash": "822c2cd64ac5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00091.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,000. Materials go in when units are 60% converted, so the May 31 units, only 40% converted, have no materials yet. They carry only their conversion.\n\n**$16,000.** This is the answer. The department completed 2,000 + 18,000 - 5,000 = 15,000 units. Weighted average equivalent units are 15,000 + 0 = 15,000 for materials and 15,000 + (5,000 × 40%) = 17,000 for conversion. Conversion cost per equivalent unit is ($8,400 + $127,600) ÷ 17,000 = $8.00, so ending work in process is 2,000 × $8.00 = $16,000.\n\n**$34,750.** This treats materials as added at the start and counts 5,000 equivalent units of materials in ending work in process. Materials equivalent units then become 20,000, the cost per unit $75,000 ÷ 20,000 = $3.75, and ending work in process (5,000 × $3.75) + $16,000 = $34,750. Units that have not reached the 60% point have received no materials.\n\n**$52,750.** This spreads all $211,000 of cost over the 20,000 physical units, $10.55 each, and charges 5,000 × $10.55 = $52,750. Partly finished units carry only the work done on them, which is what equivalent units measure.\n\n**$65,000.** This costs the 5,000 ending units at the full $13.00 a unit ($5.00 of materials and $8.00 of conversion), as if they were finished. They have no materials yet and only 40% of their conversion.",
+      "followups": [
+        "Why do the beginning units already have their materials?",
+        "How do I check that all $211,000 is assigned?",
+        "What if materials were added at the end instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00091.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the point at which an input is added drives equivalent units. A unit in process holds an input only if it has passed the point where that input goes in.\n\nMost questions add materials at the start, so every unit in process has all of them. Grizzly's Molding Department adds materials when units are 60% converted. That splits the units into two groups:\n\n- **Past the 60% point:** the 2,000 beginning units (70% converted) and all 15,000 completed units have their materials.\n- **Short of it:** the 5,000 ending units (40% converted) have none.\n\nConversion is added evenly, so each unit holds conversion in proportion to how far along it is.\n\nUnder weighted average, equivalent units are the units completed plus the work in ending inventory, and the costs per unit divide all the costs, beginning plus current:\n\n| | Materials | Conversion |\n|---|---:|---:|\n| Completed, 15,000 units | 15,000 | 15,000 |\n| Ending work in process, 5,000 units | 0 | 2,000 |\n| **Equivalent units** | **15,000** | **17,000** |\n| Costs: beginning + May | $75,000 | $136,000 |\n| **Cost per equivalent unit** | **$5.00** | **$8.00** |\n\nEnding work in process is (0 × $5.00) + (2,000 × $8.00) = $16,000, and the units transferred out carry 15,000 × $13.00 = $195,000, which accounts for all $211,000. See [Weighted Average](/bar/business-analysis-historical/costing-methods#weighted-average).",
+      "followups": [
+        "What if materials were added at the start instead?",
+        "How does FIFO treat the beginning units' materials?",
+        "What cost is transferred out for May?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00091.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note where materials go in.** At 60% conversion. Ending units at 40% have none; beginning units at 70% already have theirs.\n2. **Count units completed.** 2,000 + 18,000 - 5,000 = 15,000.\n3. **Compute weighted average equivalent units.** Materials: 15,000 + 0 = 15,000. Conversion: 15,000 + (5,000 × 40%) = 17,000.\n4. **Compute costs per equivalent unit.** Materials: ($9,000 + $66,000) ÷ 15,000 = $5.00. Conversion: ($8,400 + $127,600) ÷ 17,000 = $8.00.\n5. **Cost ending work in process.** Materials: 0 × $5.00 = $0. Conversion: 2,000 × $8.00 = $16,000.\n6. **Check.** Transferred out: 15,000 × $13.00 = $195,000, and $195,000 + $16,000 = $211,000, the total of $9,000 + $8,400 + $66,000 + $127,600.\n\nThe answer is $16,000.\n\nOn the exam, before you count any equivalent units, draw a line for the process, mark where each input goes in, and place the beginning and ending units on it.",
+      "followups": [
+        "Why does the beginning inventory's 70% not matter here?",
+        "Would FIFO give the ending units any materials?",
+        "How is May's transferred-out cost recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00091.mcq-explain-choices": 1,
+    "MCQ-BAR-00091.mcq-concept": 1,
+    "MCQ-BAR-00091.mcq-steps": 1
+  }
+}

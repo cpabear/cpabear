@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00871",
+  "hash": "ee901bf965bd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00871.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Favorable, but possibly a sign of underinvestment.\" Two separate judgments are at work: the label, which follows the effect on income, and the interpretation, which asks why the variance happened.\n\n**Favorable, and evidence of better cost control.** The label is right: actual advertising of $60,000 against a budget of $100,000 is a $40,000 favorable variance. But \"favorable\" describes only the effect on income. Spending 40% less than planned may reflect cuts that cost sales rather than efficiency, and sales did fall 15% short of budget.\n\n**Unfavorable, because spending fell short of the plan.** This reads falling short of the plan as bad. For a cost, spending less than budgeted makes income higher than planned, so the variance is favorable, whatever the reason for it.\n\n**Favorable, but possibly a sign of underinvestment.** This is the answer. The $40,000 variance raises income, so it is favorable. With sales also below budget, the cut may have cost Bear sales, so the variance shows where to look rather than proving good management.\n\n**Unfavorable, because sales fell short of the budget.** The sales shortfall is a separate, unfavorable revenue variance. The advertising variance compares actual advertising cost with budgeted advertising cost, and spending less is favorable.\n\nThe stem asks for the \"most appropriate\" statement, a cue that more than one choice has the right label and the interpretation decides between them.",
+      "followups": [
+        "What other limits of variance analysis should I know?",
+        "How would Bear's sales variance be labeled?",
+        "Can an unfavorable variance ever be a good sign?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00871.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A variance is favorable when it makes income higher than planned and unfavorable when it makes income lower. For a cost such as advertising, spending less than budgeted is therefore always favorable: Bear's $100,000 - $60,000 = $40,000 is a favorable variance.\n\nWhat this question tests is what that label does not mean. \"Favorable\" describes the effect on income, not whether the result is good. The chapter uses advertising as its example: spending well below plan is a favorable cost variance that could signal underinvestment. Cutting advertising raises this year's income, but it may also cost sales, and Bear's sales came in 15% below budget. Together the two facts suggest the savings may not have been savings at all.\n\nThe chapter lists other limits on reading variances:\n\n- An unrealistic budget produces misleading variances.\n- A single period does not reveal trends.\n- Netting favorable against unfavorable variances can hide problems.\n\nThe rule that ties them together is that a variance tells you where to look; it does not explain why results differed from plan. So the best description of Bear's advertising variance keeps the correct label and adds the caution: favorable, but possibly a sign of underinvestment. See [Reading Variances with Care](/far/specialized-reporting/financial-ratio-analysis#reading-variances-with-care).",
+      "followups": [
+        "Could a favorable cost of goods sold variance also mislead?",
+        "Why does the quality of the budget matter for variances?",
+        "How do revenue and cost variances read differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00871.mcq-explain-choices": 1,
+    "MCQ-FAR-00871.mcq-concept": 1,
+    "MCQ-FAR-00871.mcq-remember": 1
+  }
+}

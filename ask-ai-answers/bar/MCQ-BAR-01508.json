@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01508",
+  "hash": "3f9928339373",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01508.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,000. A nonrefundable joining fee for an activity that transfers nothing to the customer is an advance payment for the membership, recognized over the period the fee pays for, which here is the one-year membership.\n\n**$15,000.** This recognizes three months of dues, 100 × $50 × 3, and none of the joining fees, as if the fees belonged only to later periods or were never revenue. The fee is an advance payment for the membership services, so part of it is earned each month the club provides them.\n\n**$17,000.** This spreads the $24,000 of joining fees over 36 months, the three years members stay on average: $24,000 × 3/36 = $2,000, plus $15,000 of dues. A fee is spread past the contract term only when the customer can renew without paying it again and that option is a material right. Polar's members pay the fee again when they renew, so each fee pays only for its own year.\n\n**$21,000.** Dues for October through December are $15,000. The joining fees are recognized over the 12-month membership: $24,000 ÷ 12 × 3 = $6,000. Together, $21,000.\n\n**$39,000.** This recognizes all $24,000 of joining fees on October 1 because they are nonrefundable. Being nonrefundable does not make a fee revenue. Processing an enrollment is an administrative task that transfers no service, so the fee pays for nothing except the membership itself.\n\n| Item | Year 1 |\n|---|---:|\n| Dues: 100 × $50 × 3 | $15,000 |\n| Joining fees: $24,000 × 3/12 | 6,000 |\n| Total | $21,000 |",
+      "followups": [
+        "What if renewing members did not pay the fee again?",
+        "When would a joining fee be a separate performance obligation?",
+        "How is the unearned part of the fee reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01508.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the accounting for nonrefundable upfront fees.\n\nThe idea: a joining fee feels like income the moment it is collected, especially when it cannot be refunded. But revenue is earned by transferring goods or services, and signing a member up gives the member nothing. The fee is really an extra payment for the membership that follows.\n\nThe rule: when a fee charged at or near inception covers an administrative activity that transfers nothing to the customer, it is not revenue when charged, even though it is nonrefundable. It is an advance payment for the future goods or services in the contract and is recognized as those are provided. If the customer can renew without paying the fee again and that option is a material right, the fee also pays in part for the renewals and is recognized over the period the customer is expected to keep buying. If the activity does transfer a distinct good or service, it is a separate performance obligation.\n\nApplied to Polar: enrollment processing transfers no service, so the $240 fee is an advance payment. Members who renew pay the fee again, so there is no material right, and the fee pays only for the one-year membership: $20 a month per member. For October through December, Year 1, Polar recognizes 100 × 3 × ($50 + $20) = $21,000. The average of two renewals would matter only if members could renew without a new fee.\n\nSee [Nonrefundable Upfront Fees](/bar/technical-accounting-assets-and-revenue/revenue-recognition#nonrefundable-upfront-fees).",
+      "followups": [
+        "How would a material right change the recognition period?",
+        "Is the unearned fee a contract liability?",
+        "What if the fee paid for a distinct training session?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01508.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide what the fee pays for.** Enrollment processing transfers nothing, so the fee is an advance payment for the membership.\n2. **Check for a material right.** Members who renew pay the fee again, so the fee covers only the one-year membership.\n3. **Compute the monthly fee revenue.** $240 ÷ 12 = $20 per member per month.\n4. **Count the months in Year 1.** October through December: 3 months.\n5. **Compute dues.** 100 × $50 × 3 = $15,000.\n6. **Compute fee revenue.** 100 × $20 × 3 = $6,000.\n7. **Add them.** $15,000 + $6,000 = $21,000.\n\nYear 1 revenue is $21,000. On the exam, settle the material right question first, because it sets the period over which the fee is spread.",
+      "followups": [
+        "What if members could renew without paying the fee again?",
+        "How much of the fees remains deferred at December 31?",
+        "What if the memberships were for two years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01508.mcq-explain-choices": 1,
+    "MCQ-BAR-01508.mcq-concept": 1,
+    "MCQ-BAR-01508.mcq-steps": 1
+  }
+}

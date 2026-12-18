@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00877",
+  "hash": "0f64fdbbd2c5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00877.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that misstatements at Sloth and other components could add up to a material amount. That is aggregation risk, and setting component performance materiality below group performance materiality is how SAS 149 addresses it.\n\n**Sloth's auditors are outside the engagement team, so their work is less reliable.** Under SAS 149, a component auditor that the group auditor involves in the group audit is a member of the engagement team, directed, supervised, and reviewed like the firm's own staff. The lower amount has nothing to do with doubts about their work.\n\n**The group report must disclose Sloth's portion.** The report states the portion audited by others only when the group auditor makes reference to a referred-to auditor. Here it involves Sloth's auditors instead, and the report does not mention them.\n\n**Misstatements at Sloth and other components could add up.** This is the answer. If work at each component were designed only around the $400,000 group amount, misstatements just under it at Sloth and at other components could together be material to Bear's group statements. Setting Sloth's component performance materiality at $150,000 designs the work there to catch smaller misstatements, which reduces that risk.\n\n**Sloth's own statements must receive a separate unmodified opinion.** The component work serves the group audit. Nothing in the group audit calls for a separate opinion on Sloth's own statements.\n\nThe idea mirrors the reason any audit sets performance materiality below overall materiality: a cushion, so that small misstatements do not add up to a material one.",
+      "followups": [
+        "Who communicates the $150,000 amount to Sloth's auditors?",
+        "Would the report mention Sloth's auditors if Honeycomb made reference?",
+        "How does the group auditor evaluate Sloth's auditors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00877.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests aggregation risk in a group audit and how the group auditor responds to it.\n\nGroup financial statements combine many components. A misstatement that is small at each component can add up, across several components, to an amount that is material to the group. That is aggregation risk. SAS 149 addresses it by having the group auditor set component performance materiality lower than group performance materiality, so the work at each component is designed to catch smaller misstatements.\n\nThe rule sits inside SAS 149's risk-based approach. The group engagement partner is responsible for the group audit. The group auditor assesses the risks of material misstatement of the group statements and decides where work is needed to respond to them. Component auditors it involves are members of the engagement team, and the group auditor communicates the work to be done and the materiality to use.\n\nFor Bear, group performance materiality is $400,000, and component performance materiality for Sloth is $150,000. The lower amount is not a judgment that Sloth's auditors are less reliable, since they are on the engagement team. It is not about disclosure, which applies only when the group auditor makes reference. And it does not lead to a separate opinion on Sloth. It exists because misstatements at Sloth and other components could add up to a material amount for the group. See [Nonissuers Under SAS 149](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149).",
+      "followups": [
+        "What does the group auditor communicate to component auditors?",
+        "How does SAS 149 decide where component work is needed?",
+        "How did the old AU-C 600 scope component work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00877.mcq-explain-choices": 1,
+    "MCQ-AUD-00877.mcq-concept": 1,
+    "MCQ-AUD-00877.mcq-remember": 1
+  }
+}

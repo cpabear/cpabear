@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01250",
+  "hash": "a044ed8d2851",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01250.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Under the bonus method, total capital is the fair value of the identifiable net assets contributed, and each partner's capital is its agreed share of that total.\n\n**$90,000.** This values the land at Bear's $60,000 cost, so total capital is $70,000 + $60,000 + $20,000 = $150,000, and 60% of that is $90,000. Contributions are recorded at fair value on the date contributed, so the land goes in at $110,000 and total capital is $200,000.\n\n**$100,000.** This divides the $200,000 equally, using the profit-and-loss ratio. The partners agreed on capital interests of 60% and 40%; the equal ratio governs only how future profits and losses are shared. The two ratios do not have to match.\n\n**$120,000.** This is the answer: 60% × $200,000. Bear contributed $180,000 of assets but is credited with $120,000, so Bear in effect gives Polar a $60,000 bonus.\n\n**$180,000.** This credits Bear with everything it contributed. That is what the goodwill method would do: it would record Polar's experience as $100,000 of goodwill, making total capital $300,000, of which Bear's $180,000 is 60%. The partners use the bonus method, which records no asset for skill, so total capital stays at the $200,000 of identifiable net assets.\n\n| Partner | Fair value contributed | Agreed share of $200,000 | Bonus |\n|---|---:|---:|---:|\n| Bear | $180,000 | $120,000 | ($60,000) |\n| Polar | 20,000 | 80,000 | 60,000 |\n| Total | $200,000 | $200,000 | $0 |",
+      "followups": [
+        "How would the goodwill method record Polar's experience?",
+        "What if the partnership assumed a mortgage on the land?",
+        "Why can't Polar's experience be recorded as an asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01250.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the bonus method at formation. Partners do not always bring assets of equal value. One may bring cash and land, the other experience or the work of running the business, and they may still agree on capital interests that do not match what each put in. Experience is not an asset the partnership can record, so the capital accounts have to absorb the difference.\n\nUnder the bonus method, total capital equals the fair value of the identifiable net assets contributed, and that total is divided in the agreed capital ratio. A partner whose agreed share exceeds the net assets it contributed receives a bonus from the others. Contributed assets are recorded at fair value, not the contributing partner's cost.\n\nHere the identifiable assets are Bear's $70,000 of cash and $110,000 of land at fair value, plus Polar's $20,000 of cash, for total capital of $200,000. Bear's agreed 60% interest is $120,000 and Polar's 40% is $80,000. Bear put in $180,000, so $60,000 of Bear's contribution shifts to Polar as a bonus for the experience Polar brings. The equal profit-and-loss ratio is a separate term of the agreement; it matters for dividing income later, not for dividing capital at formation.\n\nThe chapter walks through this in [Bonus at Formation](/far/equity/partnerships#bonus-at-formation).",
+      "followups": [
+        "Can capital interests differ from the profit-sharing ratio?",
+        "What if Polar contributed equipment instead of experience?",
+        "How is formation recorded when no bonus is needed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01250.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value each contribution at fair value.** Bear: $70,000 cash + $110,000 land = $180,000. Polar: $20,000 cash. The land's $60,000 cost is irrelevant.\n2. **Leave out what cannot be recorded.** Polar's experience is not an identifiable asset under the bonus method.\n3. **Total capital.** $180,000 + $20,000 = $200,000.\n4. **Apply the agreed capital interests.** Bear: 60% × $200,000 = $120,000. Polar: 40% × $200,000 = $80,000.\n5. **Find the bonus.** Bear contributed $180,000 and is credited with $120,000, a $60,000 bonus to Polar.\n6. **Set aside the profit ratio.** The equal split governs later income, not capital at formation.\n\nBear's capital is $120,000. Exam habit: under the bonus method, compute total capital first from fair values, then split it by the capital ratio the question gives.",
+      "followups": [
+        "What would Bear's capital be under the goodwill method?",
+        "How is the formation entry written here?",
+        "What if Bear had 50% of capital instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01250.mcq-explain-choices": 1,
+    "MCQ-FAR-01250.mcq-concept": 1,
+    "MCQ-FAR-01250.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01248",
+  "hash": "c893733727e7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01248.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0.20. Debt-to-assets is total liabilities ÷ total assets, and because assets equal liabilities plus equity, it can be worked out from debt-to-equity.\n\n**0.20.** This is the answer. A debt-to-equity ratio of 0.25 means liabilities are 0.25 of equity, so total assets are 1.25 of equity. Equity is $2,000,000 ÷ 1.25 = $1,600,000, liabilities are $400,000, and $400,000 ÷ $2,000,000 = 0.20.\n\n**0.25.** This is the debt-to-equity ratio itself. The two ratios share a numerator but not a denominator: total assets are larger than equity, so debt-to-assets is always lower than debt-to-equity when a company has any liabilities.\n\n**0.80.** This is equity ÷ total assets, $1,600,000 ÷ $2,000,000, the share of assets financed by the owners. Debt-to-assets is the rest, the share financed by creditors: 1 - 0.80 = 0.20.\n\n**1.25.** This is total assets ÷ equity, the equity multiplier from the DuPont model, which equals 1 + debt-to-equity. It puts assets, not liabilities, in the numerator.\n\n| Ratio | Computation | Bear |\n|---|---|---:|\n| Debt-to-equity | $400,000 ÷ $1,600,000 | 0.25 |\n| Debt-to-assets | $400,000 ÷ $2,000,000 | 0.20 |\n| Equity to assets | $1,600,000 ÷ $2,000,000 | 0.80 |\n| Equity multiplier | $2,000,000 ÷ $1,600,000 | 1.25 |\n\nEarnings before interest and taxes and interest expense give times interest earned of 8.0x, a separate solvency measure that the question does not ask for.",
+      "followups": [
+        "What would debt-to-assets be if debt-to-equity were 1.0?",
+        "How does times interest earned differ from these ratios?",
+        "Why do lenders put coverage ratios in loan covenants?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01248.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the solvency ratios that describe how a company is financed. Every dollar of assets is financed either by creditors or by owners, so these ratios are different views of the same split:\n\n- **Debt-to-equity:** total liabilities ÷ total stockholders' equity. Higher means more leverage.\n- **Debt-to-assets:** total liabilities ÷ total assets, the portion of assets financed by creditors.\n\nBecause total assets = liabilities + equity, either ratio gives the other. If debt-to-equity is D, assets are (1 + D) times equity, and debt-to-assets = D ÷ (1 + D). Going the other way, debt-to-equity = debt-to-assets ÷ (1 - debt-to-assets).\n\nFor Bear, D = 0.25, so debt-to-assets = 0.25 ÷ 1.25 = 0.20. In dollars, equity is $2,000,000 ÷ 1.25 = $1,600,000 and liabilities are $400,000. Creditors finance 20% of the assets and owners 80%, a lightly leveraged balance sheet. The chapter's Grizzly example shows a heavier one: debt-to-equity of 1.50 and debt-to-assets of 0.60, and 1.50 ÷ 2.50 = 0.60.\n\nTimes interest earned, the third solvency ratio, looks at the income statement instead: Bear's EBIT of $240,000 covers its $30,000 of interest 8.0 times.\n\nSee [Solvency Ratios](/bar/business-analysis-historical/financial-statement-analysis#solvency-ratios).",
+      "followups": [
+        "How does the equity multiplier relate to debt-to-equity?",
+        "What debt-to-equity ratio gives debt-to-assets of 0.60?",
+        "Why does a higher debt-to-equity ratio mean more risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01248.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the balance sheet equation.** Total assets = liabilities + equity.\n2. **Express liabilities in terms of equity.** Debt-to-equity of 0.25 means liabilities = 0.25 × equity, so total assets = 1.25 × equity.\n3. **Solve for equity.** $2,000,000 ÷ 1.25 = $1,600,000.\n4. **Find liabilities.** $2,000,000 - $1,600,000 = $400,000.\n5. **Compute debt-to-assets.** $400,000 ÷ $2,000,000 = 0.20.\n6. **Check with the shortcut.** 0.25 ÷ (1 + 0.25) = 0.20.\n\nThe answer is 0.20. On the exam, convert between leverage ratios through the balance sheet equation rather than memorizing separate formulas.",
+      "followups": [
+        "What is Bear's times interest earned ratio?",
+        "What is Bear's equity multiplier?",
+        "How would a $400,000 loan change debt-to-assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01248.mcq-explain-choices": 1,
+    "MCQ-BAR-01248.mcq-concept": 1,
+    "MCQ-BAR-01248.mcq-steps": 1
+  }
+}

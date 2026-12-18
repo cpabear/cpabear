@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01184",
+  "hash": "a38429b76cdb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01184.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,940,000. Under GASB 36, Panda City recognizes its share of the state sales tax in the period the underlying sales occur, estimating it when the state has not yet reported it. In the general fund, the share must also be available.\n\n**$1,600,000.** This leaves out the share of tax on November and December, Year 2, sales. Those sales happened in Year 2, so the share is Year 2 revenue, estimated at $340,000 because the state had not reported it. It arrived on January 25 and February 25, within the 60-day availability period, so it is available too.\n\n**$1,900,000.** This counts the cash the state remitted during Year 2, which includes $300,000 for November and December, Year 1, sales. Panda accrued that $300,000 as Year 1 revenue, so it is not Year 2 revenue.\n\n**$1,940,000.** This is the answer: the share of tax on all Year 2 sales, $1,600,000 remitted during the year + $340,000 estimated at year-end and received within 60 days.\n\n**$2,240,000.** This adds the year-end share to all the cash remitted in Year 2: $1,900,000 + $340,000. The $300,000 for Year 1 sales was already Year 1 revenue, so counting it again double counts it.",
+      "followups": [
+        "What if the state remitted the $340,000 in April?",
+        "How does the state classify the same sales tax?",
+        "What entry does Panda record at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01184.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a government recognizes its share of a tax that another government imposes.\n\nTo the state, a sales tax is derived tax revenue. To Panda City, its share is a government-mandated or voluntary nonexchange transaction, which would normally follow the eligibility requirements. **GASB 36** makes the timing match the state's instead: the city recognizes its share in the period the underlying sales occur, estimating the amount if the state has not yet reported it. In the general fund, the share must also be available.\n\n| Remittance | Underlying sales | General fund |\n|---|---|---|\n| $300,000 received in Year 2 | November and December, Year 1 | Year 1 revenue, already accrued |\n| $1,600,000 received in Year 2 | January to October, Year 2 | Year 2 revenue |\n| $340,000 received January 25 and February 25, Year 3 | November and December, Year 2 | Year 2 revenue (within 60 days) |\n\nAt year-end, Panda accrues its estimate:\n\n```journal\nDec 31, Year 2\nDr. Due From State[a] 340,000\nCr. Shared Sales Tax Revenue[r] 340,000\n```\n\nGeneral fund revenue is $1,600,000 + $340,000 = $1,940,000. The $1,900,000 of cash remitted during the year is the wrong starting point: the timing follows the sales, not the checks. See [Shared Revenues](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#shared-revenues).",
+      "followups": [
+        "What if part of the $340,000 arrived in April?",
+        "Would government-wide revenue differ from $1,940,000 here?",
+        "How did Panda record the $300,000 when it arrived?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01184.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the rule.** Panda recognizes its share in the period of the underlying sales, and in the general fund the share must also be available.\n2. **Sort the Year 2 remittances.** Of the $1,900,000, $300,000 was for Year 1 sales and was Year 1 revenue. That leaves $1,900,000 - $300,000 = $1,600,000 for Year 2 sales.\n3. **Add the share of late Year 2 sales.** The $340,000 for November and December, Year 2, sales is Year 2 revenue, estimated at year-end.\n4. **Test availability.** It arrived on January 25 and February 25, Year 3, both within 60 days after December 31: available.\n5. **Total.** $1,600,000 + $340,000 = $1,940,000.\n\nThe answer is $1,940,000.\n\nOn the exam, when the stem lists cash remitted, sort every remittance by the period of its underlying sales before you add.",
+      "followups": [
+        "How does GASB 36 change the city's timing?",
+        "What if the state had paid the share on March 15?",
+        "How is the state's own sales tax revenue timed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01184.mcq-explain-choices": 1,
+    "MCQ-BAR-01184.mcq-concept": 1,
+    "MCQ-BAR-01184.mcq-steps": 1
+  }
+}

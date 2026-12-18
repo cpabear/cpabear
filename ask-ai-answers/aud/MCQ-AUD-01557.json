@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01557",
+  "hash": "2364df2df78d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01557.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to decline, because the opinion is Honeycomb's sole responsibility. Using the internal audit function's work, or internal auditors providing direct assistance, never reduces the auditor's responsibility, and the report does not mention either.\n\n**Decline, the opinion is Honeycomb's sole responsibility.** This is the answer. Honeycomb evaluated internal audit's work, directed, supervised, and reviewed the direct assistance, and made all significant judgments. A sentence crediting the internal auditors would suggest a sharing of responsibility that the standards do not allow.\n\n**Add it, stating it does not reduce responsibility.** That statement belongs to a different rule: a modified report may refer to an auditor's specialist when the reference helps explain the modification, and it must then say the reference does not reduce the auditor's responsibility. This opinion is unmodified, and internal auditors are not specialists.\n\n**Add it in an other-matter paragraph if the audit committee approves.** The audit committee does not decide what the auditor's report says, and moving the sentence to a separate paragraph does not change what it implies.\n\n**Add it, naming the internal audit director with his permission.** Naming with permission comes from group audits: a referred-to auditor is named only with its permission and when its report is presented with the group auditor's report. That rule has nothing to do with internal auditors.\n\nThe only report wording that divides responsibility is a reference to another auditor's audit of a component in a group audit. Everything else the auditor uses stays within its own responsibility.",
+      "followups": [
+        "Can the report ever mention a specialist?",
+        "How does making reference divide responsibility?",
+        "Who makes significant judgments when internal audit helps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01557.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the principle that ties the chapter together: whatever work the auditor uses, the responsibility for the opinion stays with the auditor.\n\nThe idea: the auditor may draw on internal auditors, specialists, IT auditors, and component auditors, but it is the auditor who issues the report. Using others' work is a way to gather evidence, not a way to hand off responsibility.\n\n| Principle | What it means |\n|---|---|\n| Sole responsibility | Using others' work does not reduce the auditor's responsibility |\n| Evaluation and supervision | The auditor evaluates the work used and, where applicable, directs, supervises, and reviews it |\n| Significant judgments | All significant judgments are made by the auditor |\n| The one exception | In a group audit, making reference to a referred-to auditor (AICPA) or another accounting firm (PCAOB) divides responsibility |\n\nApplied to Bear: Honeycomb used the internal audit function's tests and two internal auditors' direct assistance. Neither falls under the exception, so Honeycomb keeps sole responsibility, and its unmodified report says nothing about internal audit's work, whatever the audit committee would like. A sentence crediting internal audit would suggest a division of responsibility that the standards permit only through making reference.\n\nSee [The Auditor's Responsibility Cannot Be Delegated](/aud/audit-evidence-and-procedures/using-the-work-of-others#the-auditors-responsibility-cannot-be-delegated).",
+      "followups": [
+        "When may a modified report refer to a specialist?",
+        "Does a component auditor on the team divide responsibility?",
+        "What must Honeycomb do before using internal audit's work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01557.mcq-explain-choices": 2,
+    "MCQ-AUD-01557.mcq-concept": 2
+  }
+}

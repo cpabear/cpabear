@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00408",
+  "hash": "9c4178c11c0f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00408.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,000. When Grizzly repays Sarah's loan, the loan stops being a partnership liability, and the $30,000 decrease in her share of liabilities is a deemed distribution of money that exceeds her basis.\n\n**$0.** This treats the repayment only as the return of a loan. As a lender, Sarah does get her $30,000 back tax-free. But as a partner she carried the whole loan in her outside basis, and when it leaves, the $30,000 decrease in her share of liabilities is a deemed distribution of money under §752(b).\n\n**$14,000.** This is the answer. Basis rises by her share of the year's income first: $10,000 + $6,000 = $16,000. The $30,000 deemed distribution exceeds it by $30,000 - $16,000 = $14,000, which is gain under §731(a). Her basis ends at zero.\n\n**$20,000.** This tests the deemed distribution against the $10,000 basis at the start of the year: $30,000 - $10,000. Her $6,000 share of the year's income increases basis first, and the repayment came on December 31.\n\n**$44,000.** This counts the repayment twice: the $30,000 of cash as a distribution plus the $30,000 deemed distribution, $60,000 - $16,000 = $44,000. The cash is the repayment of a debt. Only the decrease in liabilities reduces outside basis.\n\nThe $2,400 of interest is there to distract. It is ordinary income to Sarah as a lender and does not change her outside basis.",
+      "followups": [
+        "Why does Sarah have a gain on her own money?",
+        "What if Grizzly repaid only $10,000 of the loan?",
+        "What is the character of Sarah's $14,000 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00408.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to a partner's outside basis when the partnership repays the partner's own loan.\n\nA partner who lends to her partnership wears two hats:\n\n- **As a lender**, she gets her money back tax-free, and the interest is ordinary income to her.\n- **As a partner**, she carried the whole loan in her outside basis, because a loan from a partner on which no other partner is liable is allocated entirely to her.\n\nRepayment changes the second hat. The loan stops being a partnership liability, so her share of liabilities falls by the amount repaid. That decrease is a deemed distribution of money under §752(b). It reduces outside basis, and any excess over basis is gain under §731(a). The repayment cash itself is not a distribution, so it is not counted a second time.\n\n| Sarah's 2027 outside basis | Amount |\n|---|---:|\n| Beginning, including the $30,000 loan | $10,000 |\n| Share of ordinary income | 6,000 |\n| Basis before the repayment | $16,000 |\n| Deemed distribution from the loan leaving | (30,000) |\n| Gain under §731(a) | $14,000 |\n\nSarah's basis was only $10,000 even with the loan in it, which means earlier losses used the basis the loan provided. Getting her own money back now produces a gain for that reason.\n\nSo Sarah recognizes $14,000. See [Repaying a Partner's Loan](/tcp/entity-tax-compliance/how-to-review-basis-schedules#repaying-a-partners-loan).",
+      "followups": [
+        "How would a reviewer spot this on item K1?",
+        "What if the loan had been from a bank instead?",
+        "How is a partner's guarantee different from her loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00408.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $10,000, which already includes the $30,000 loan.\n2. **Add the year's increases.** $10,000 + $6,000 share of income = $16,000.\n3. **Find the decrease in liabilities.** The repaid loan leaves Sarah's share of liabilities: $30,000. Her other shares do not change.\n4. **Treat the decrease as money distributed.** It is a deemed distribution under §752(b).\n5. **Compare with basis.** $30,000 - $16,000 = $14,000 of gain under §731(a). Basis falls to zero.\n6. **Set aside the cash and the interest.** The $30,000 repaid is a tax-free return of the loan, and the $2,400 of interest is ordinary income. Neither changes outside basis.\n\nAnswer: $14,000.\n\nOn the exam, when a partner's loan is repaid, count the decrease in liabilities once. The repayment cash and the deemed distribution are the same $30,000.",
+      "followups": [
+        "What if Sarah's share of income were $20,000?",
+        "What if Sarah had a $40,000 basis before repayment?",
+        "Where does the deemed distribution show on Sarah's K-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00408.mcq-explain-choices": 2,
+    "MCQ-TCP-00408.mcq-concept": 2,
+    "MCQ-TCP-00408.mcq-steps": 2
+  }
+}

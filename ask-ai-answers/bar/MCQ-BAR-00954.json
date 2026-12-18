@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00954",
+  "hash": "18ef789e4c64",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00954.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. GASB 77 requires a government to disclose the gross dollar amount, on an accrual basis, by which its tax revenues were reduced during the period by its tax abatement agreements: $1,000,000 × 40% = $400,000.\n\n**$300,000.** This nets the state's reimbursement against the abated taxes: $400,000 - ($400,000 × 25%) = $400,000 - $100,000 = $300,000. The reduction is disclosed gross, and the $100,000 from the state is disclosed separately, as an amount received or receivable from another government.\n\n**$400,000.** This is the answer. The city forgoes 40% of Polar's $1,000,000 of Year 2 property taxes, and that gross reduction is disclosed whatever the state repays.\n\n**$1,000,000.** This is Polar's full property tax before the abatement. The city still collects $1,000,000 - $400,000 = $600,000 of it; only the $400,000 it forgoes reduces its tax revenues.\n\n**$1,900,000.** This adds the $1,500,000 access road to the abated taxes: $400,000 + $1,500,000 = $1,900,000. The road is another commitment the city made as part of the agreement, which the notes describe separately; it is not a reduction in tax revenues.",
+      "followups": [
+        "What else must the notes say about the abatement agreement?",
+        "Is a citywide tax rate cut an abatement?",
+        "Does the abatement show anywhere in the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00954.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the GASB 77 disclosure of **tax abatements**.\n\nThe idea: an abatement leaves no line of its own in the statements. The government simply reports less tax revenue, so a reader cannot see what it gave up to attract jobs or investment. The notes fill that gap, and they show the full amount given up, before any help from other governments.\n\nThe rule: a tax abatement is a reduction in tax revenues from an agreement in which a government promises to forgo taxes it would otherwise be entitled to, and an individual or entity promises to take a specific action that benefits the government or its citizens. For its abatement agreements, a government discloses:\n\n- the tax, the authority for the abatements, the eligibility criteria, how the tax is reduced, any recapture provisions, and the types of commitments recipients make,\n- the **gross dollar amount**, on an accrual basis, by which its tax revenues were reduced during the period,\n- any amounts received or receivable from other governments in association with the forgone taxes, and\n- other commitments it made as part of the agreements, such as building infrastructure.\n\n| Item | Amount | How it is disclosed |\n|---|--:|---|\n| Gross reduction in Year 2 tax revenues: $1,000,000 × 40% | $400,000 | As the gross reduction |\n| State reimbursement: $400,000 × 25% | 100,000 | Separately, as received or receivable from another government |\n| Access road | 1,500,000 | Separately, as another commitment |\n\nThe Polar agreement fits the definition: Bear City forgoes taxes, and Polar promises to create 400 jobs. See [Tax Abatements](/bar/governmental-financial-statements/notes-to-financial-statements#tax-abatements).",
+      "followups": [
+        "What if Polar failed to create the 400 jobs?",
+        "Does Bear City disclose abatements other governments grant?",
+        "How would Year 3's gross reduction be computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00954.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the tax the city would have collected.** Polar's Year 2 property taxes without the abatement: $1,000,000.\n2. **Compute the gross reduction.** $1,000,000 × 40% = $400,000.\n3. **Do not net the state reimbursement.** The state repays $400,000 × 25% = $100,000, which is disclosed separately, as an amount received or receivable from another government.\n4. **Leave out the road.** The $1,500,000 access road is another commitment under the agreement, described separately, not a reduction in tax revenues.\n\nThe answer is $400,000.\n\nOn the exam, \"gross\" in a tax abatement question means before reimbursements and without other commitments: just the taxes forgone.",
+      "followups": [
+        "What if the abatement were 50% for Year 2?",
+        "How much tax does the city actually collect from Polar?",
+        "Is Polar's job promise needed for an abatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00954.mcq-explain-choices": 1,
+    "MCQ-BAR-00954.mcq-concept": 1,
+    "MCQ-BAR-00954.mcq-steps": 1
+  }
+}

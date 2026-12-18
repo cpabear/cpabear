@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00609",
+  "hash": "beb90c60cda5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00609.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. By January 1, Year 3, the books are missing the equipment's $60,000 carrying amount, and the after-tax effect of restoring it is $60,000 × 75% = $45,000.\n\n**$45,000.** This is the answer. The equipment should carry $90,000 - 2 × $15,000 = $60,000 at January 1, Year 3, and the books show nothing, so retained earnings is understated by $60,000 before tax. The tax returns deducted the correct $15,000 a year, so the tax basis is also $60,000. Having expensed everything, the books show $60,000 of tax deductions still to come with no book cost left to match them, so they carry a deferred tax asset of $60,000 × 25% = $15,000. The correction removes it: $60,000 - $15,000 = $45,000.\n\n**$56,250.** This deducts only one year of depreciation: ($90,000 - $15,000) × 75%. The equipment was in use for Years 1 and 2, so two years, $30,000, have passed by January 1, Year 3.\n\n**$60,000.** This is the correction before tax. The deferred tax asset in the books goes away once the equipment is restored, so retained earnings rises by only the after-tax amount.\n\n**$67,500.** This restores the full $90,000 cost, net of tax, $90,000 × 75%, and ignores the $30,000 of depreciation that Years 1 and 2 should have borne.\n\n```journal\nJan 1, Year 3\nDr. Equipment[a] 90,000\nCr. Accumulated depreciation[ca] 30,000\nCr. Deferred tax asset[a] 15,000\nCr. Retained earnings[e] 45,000\n```\n\nKodiak then records $15,000 of depreciation for Year 3.",
+      "followups": [
+        "Why do the books carry a deferred tax asset here?",
+        "What if Kodiak presented Year 2 for comparison?",
+        "What is the equipment's carrying amount at December 31, Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00609.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the correction of a non-counterbalancing error: a long-lived asset charged to expense.\n\nExpensing an asset overstates expense in the year of purchase and then works in the other direction, because every later year misses the depreciation it should have had. The error does not fully reverse until the useful life is over, so it needs a correcting entry whenever it is found. The correction restores the asset at cost, records the accumulated depreciation that should exist at the start of the current year, and puts the difference, net of tax, into opening retained earnings. The current year then records its normal depreciation.\n\nFor Kodiak at January 1, Year 3:\n\n| Item | Amount |\n|---|--:|\n| Cost restored | $90,000 |\n| Accumulated depreciation, Years 1 and 2 (2 × $15,000) | (30,000) |\n| Carrying amount missing from the books | 60,000 |\n| Deferred tax asset removed ($60,000 × 25%) | (15,000) |\n| Increase in retained earnings | $45,000 |\n\nThe tax piece follows from the facts. The tax returns were right all along, so no tax is owed or refunded. The books, though, showed a $0 carrying amount against a $60,000 tax basis, and so carried a $15,000 deferred tax asset for deductions still to come. Once the equipment is restored, book and tax bases agree at $60,000, and that asset goes away. See [Correcting an Asset Charged to Expense](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#correcting-an-asset-charged-to-expense).",
+      "followups": [
+        "What if the tax returns had also expensed the equipment?",
+        "When would this error finally reverse without correction?",
+        "Why is this called a non-counterbalancing error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00609.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Annual depreciation.** $90,000 ÷ 6 = $15,000, the amount the tax returns deducted.\n2. **Years used by the date of correction.** The correction is made at January 1, Year 3, after Years 1 and 2: 2 years.\n3. **Correct carrying amount.** $90,000 - 2 × $15,000 = $60,000. The books show $0, so retained earnings is understated by $60,000 before tax.\n4. **Tax effect.** The tax returns were right, so the tax basis is also $60,000, and no amended return is needed. The books, with a $0 carrying amount, carry a deferred tax asset of $60,000 × 25% = $15,000 that the correction removes.\n5. **After-tax correction.** $60,000 - $15,000 = $45,000, or $60,000 × 75%.\n\nRetained earnings at January 1, Year 3, increases by $45,000.\n\nOn the exam, count the years of depreciation up to the start of the year of discovery, not through it. The current year's depreciation is recorded separately, as a normal expense.",
+      "followups": [
+        "What journal entry records this correction?",
+        "How much depreciation does Kodiak record for Year 3?",
+        "What if the error were found in Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00609.mcq-explain-choices": 1,
+    "MCQ-FAR-00609.mcq-concept": 1,
+    "MCQ-FAR-00609.mcq-steps": 1
+  }
+}

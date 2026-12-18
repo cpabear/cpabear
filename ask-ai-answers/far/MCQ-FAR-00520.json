@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00520",
+  "hash": "608f23330b61",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00520.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $400,000 loss. Once a contract is expected to lose money, the entire expected loss is recognized at once. By the end of Year 2, cumulative results must equal the expected $200,000 loss, and Year 1 already reported $200,000 of profit.\n\nFirst the facts. Year 1 progress was $1,800,000 ÷ ($1,800,000 + $2,700,000) = 40%, so Year 1 revenue was $2,000,000 and gross profit $2,000,000 - $1,800,000 = $200,000. By the end of Year 2, total estimated costs are $1,800,000 + $2,100,000 + $1,300,000 = $5,200,000, an expected loss of $200,000 on the $5,000,000 price.\n\n**$200,000 loss.** This records the expected loss on the whole contract but does not reverse Year 1's $200,000 profit. Cumulative results through Year 2 would then be $0, not the $200,000 loss now expected.\n\n**$350,000 loss.** This is cost-to-cost accounting alone. Progress is $3,900,000 ÷ $5,200,000 = 75%, cumulative revenue $3,750,000, Year 2 revenue $3,750,000 - $2,000,000 = $1,750,000, and Year 2 costs $2,100,000. That recognizes only 75% of the expected loss, but the entire expected loss must be recognized as soon as it is expected.\n\n**$400,000 loss.** This is the answer: $200,000 to reverse Year 1's profit plus the $200,000 expected loss. In cost-to-cost terms, it is the $350,000 loss plus a $50,000 provision for the loss on the remaining 25% of the work (25% × $200,000).\n\n**$550,000 loss.** This adds the full $200,000 expected loss to the $350,000 cost-to-cost loss. The $350,000 already contains 75% of the expected loss, $150,000, so only the remaining $50,000 is added.",
+      "followups": [
+        "What if the revised estimate still left a small profit?",
+        "What happens in Year 3 if the estimates hold?",
+        "Does this loss rule apply to point-in-time contracts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00520.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Over-time revenue normally spreads a contract's profit across the years of work. A loss is treated differently: for construction-type and production-type contracts, the **entire estimated loss** is recognized **as soon as it is expected**, whether revenue is recognized over time or at a point in time. Profit can be spread; an expected loss cannot.\n\nSo in the year a contract turns unprofitable, cumulative gross profit through that year must equal the full expected loss. That year's result is the profit recognized in earlier years, reversed, plus the whole expected loss.\n\nFor Kodiak:\n\n| | Amount |\n|---|---:|\n| Year 1 progress ($1,800,000 ÷ $4,500,000) | 40% |\n| Year 1 revenue (40% × $5,000,000) | $2,000,000 |\n| Year 1 gross profit ($2,000,000 - $1,800,000) | $200,000 |\n| Revised total costs ($3,900,000 + $1,300,000) | $5,200,000 |\n| Expected loss ($5,200,000 - $5,000,000) | $200,000 |\n\nYear 2 must take the cumulative result from a $200,000 profit to a $200,000 loss, so it reports a $400,000 loss. Cost-to-cost alone would give a $350,000 loss, since 75% of the work is done; the extra $50,000 provides for the loss on the remaining 25%. This follows the Kodiak Partners example in [Satisfaction Over Time](/far/special-topics-and-transactions/revenue-recognition#satisfaction-over-time).",
+      "followups": [
+        "Why isn't the expected loss spread over the contract?",
+        "How is a loss year different from a lower-profit year?",
+        "What does Year 3 report if costs come in as estimated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00520.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 progress.** Total estimated costs: $1,800,000 + $2,700,000 = $4,500,000. Progress: $1,800,000 ÷ $4,500,000 = 40%.\n2. **Year 1 gross profit.** Revenue: 40% × $5,000,000 = $2,000,000. Gross profit: $2,000,000 - $1,800,000 = $200,000.\n3. **Revised total costs at the end of Year 2.** Costs to date: $1,800,000 + $2,100,000 = $3,900,000. Plus costs to complete: $3,900,000 + $1,300,000 = $5,200,000.\n4. **Test for a loss.** $5,000,000 - $5,200,000 = a $200,000 expected loss on the contract.\n5. **Set cumulative results.** Through Year 2, cumulative gross profit must equal the full $200,000 loss.\n6. **Find Year 2's result.** From $200,000 of profit to a $200,000 loss: $200,000 + $200,000 = a $400,000 loss.\n\nCheck with cost-to-cost: progress is $3,900,000 ÷ $5,200,000 = 75%, cumulative revenue $3,750,000, and Year 2 revenue $1,750,000 less Year 2 costs of $2,100,000 is a $350,000 loss. Adding a $50,000 provision for the remaining 25% of the expected loss gives $400,000.\n\nOn the exam, test the revised total costs against the price before anything else. If costs exceed the price, the year's loss is the earlier profit plus the total expected loss.",
+      "followups": [
+        "What if total costs had risen to only $4,800,000?",
+        "What is Year 2 revenue under cost-to-cost?",
+        "How would the loss differ with no Year 1 profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00520.mcq-explain-choices": 1,
+    "MCQ-FAR-00520.mcq-concept": 1,
+    "MCQ-FAR-00520.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01481",
+  "hash": "be8d66488e74",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01481.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the proposal is ineffective, since more unreliable documents are still unreliable. Sufficiency, the quantity of evidence, cannot make up for poor quality.\n\n**Effective, since a larger selection makes up for the weak controls.** Weak controls do raise the risk, and so the amount of evidence needed, which is the half-truth behind this choice. But the weakness here is in the evidence itself. Shipping documents that clerks can create or change without approval are no more trustworthy in a stack of 120 than in a stack of 60.\n\n**Effective, since vouching from recorded sales tests their occurrence.** The direction is right: starting from recorded sales and going back to support tests occurrence. The problem is not the direction but the source. If a clerk can create a shipping document for a fictitious sale, vouching that sale to it proves nothing.\n\n**Ineffective, since vouching tests completeness rather than occurrence.** This reverses the directions. Vouching from the records to support tests existence or occurrence; tracing from source documents forward to the records tests completeness.\n\n**Ineffective, since more unreliable documents are still unreliable.** This is the answer. Quantity cannot rescue quality. The auditor needs evidence the clerks cannot shape, such as confirmations sent directly to customers or customers' payments received after year-end.\n\n| Problem | Fix |\n|---|---|\n| Too little evidence of good quality | More of the same evidence |\n| Evidence of poor quality | Better evidence from another source |",
+      "followups": [
+        "What evidence of occurrence comes from outside Kodiak?",
+        "How do weak controls change the evidence needed?",
+        "When does obtaining more evidence actually help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01481.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the link between the two halves of sufficient appropriate evidence: how much evidence there is (sufficiency) and how good it is (appropriateness).\n\nIn plain English: you cannot fix an untrustworthy source by asking it more questions. If a source cannot be trusted, more evidence from that source adds bulk, not assurance.\n\nThe rule: sufficiency is the quantity of evidence, and more is needed when the assessed risk of material misstatement is higher and when the quality of the evidence is lower. But quantity cannot rescue poor quality: a stack of unreliable or irrelevant documents is still unreliable or irrelevant. Reliability depends partly on controls: internally generated evidence is more reliable when the related controls are effective and less reliable when they are weak.\n\nApplied to Kodiak: the shipping clerks can create and change shipping documents without approval, so the documents are internally generated evidence under weak controls. A fictitious sale could come with a fictitious shipping document. Vouching 120 sales to those documents instead of 60 doubles the work without improving the evidence. The auditor keeps the right direction for occurrence, starting from recorded sales, but changes the support to something the clerks cannot touch, such as confirmations sent directly to the auditor by customers or cash received from customers after year-end.\n\nSee [Sufficiency: How Much Evidence](/aud/audit-evidence-and-procedures/audit-evidence#sufficiency-how-much-evidence) and [Appropriateness: Relevance and Reliability](/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability).",
+      "followups": [
+        "What two factors drive the quantity of evidence needed?",
+        "Why is evidence from outside the entity more reliable?",
+        "Can more evidence fix evidence that tests the wrong assertion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01481.mcq-explain-choices": 1,
+    "MCQ-AUD-01481.mcq-concept": 1
+  }
+}

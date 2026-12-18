@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00206",
+  "hash": "499a0096ff94",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00206.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $82,600. Inventory cost is the price paid, net of the discount taken, plus the costs of getting the goods to Kodiak's warehouse: $80,000 × 98% + $3,000 + $1,200 = $82,600.\n\n**$82,600.** This is the answer. Kodiak paid within 10 days, so the goods cost $80,000 - $1,600 discount = $78,400. Under FOB shipping point, Kodiak owned the goods from the moment they were shipped, so the $3,000 of freight and $1,200 of insurance in transit are costs of bringing its own goods to a saleable location: $78,400 + $3,000 + $1,200 = $82,600.\n\n**$84,200.** This ignores the purchase discount: $80,000 + $3,000 + $1,200 = $84,200. A discount taken reduces the cost of the goods by $80,000 × 2% = $1,600.\n\n**$84,600.** This adds the $2,000 of sales commissions to the correct cost: $82,600 + $2,000. Commissions are a selling cost, expensed as incurred.\n\n**$87,100.** This adds the $4,500 of freight to customers: $82,600 + $4,500. Freight-out delivers goods already sold; it is a selling cost, not a cost of bringing the goods to a saleable location.\n\nA simple way to sort freight is by direction: freight-in, which brings goods to where they will be sold, is inventory cost, and freight-out, which delivers sold goods, is selling expense.",
+      "followups": [
+        "What if the goods had been shipped FOB destination?",
+        "What if Kodiak had paid after the discount period?",
+        "Is transit insurance always part of inventory cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00206.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cost of purchased inventory. Inventory carries what it took to get the goods into position to sell: the purchase price, net of purchase discounts, plus the costs of bringing them to a saleable condition and location. Anything spent to sell the goods is an expense of the period.\n\n| Cost | Treatment |\n|---|---|\n| Invoice price, net of a discount taken | Inventory |\n| Freight and insurance in transit, when the buyer owns the goods in transit | Inventory |\n| Freight-out to customers | Selling expense |\n| Sales commissions | Selling expense |\n\nTwo details decide this question. First, the shipping term: under FOB shipping point, title passes to Kodiak when the supplier hands the goods to the carrier, so the freight and insurance in transit are costs Kodiak pays on its own goods to bring them to its warehouse. Second, the discount: Kodiak paid within the 10-day period, so the goods really cost 98% of the invoice price.\n\nCost is $80,000 × 98% + $3,000 + $1,200 = $82,600. The $4,500 of delivery freight and the $2,000 of commissions arise only when Kodiak sells the goods, so they are expensed then and never touch inventory. See [What Counts as Inventory](/far/assets/inventory#what-counts-as-inventory).",
+      "followups": [
+        "How do the gross and net methods record this discount?",
+        "Who pays freight under FOB destination terms?",
+        "Are storage costs after arrival part of inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00206.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the invoice price, net of the discount.** Kodiak paid within the discount period: $80,000 × 2% = $1,600, so $80,000 - $1,600 = $78,400.\n2. **Add the costs of getting the goods to the warehouse.** Under FOB shipping point, Kodiak owned the goods in transit, so the $3,000 of freight and the $1,200 of insurance are part of cost: $78,400 + $3,000 + $1,200 = $82,600.\n3. **Leave out the selling costs.** The $4,500 of freight to customers and the $2,000 of sales commissions arise when Kodiak sells the goods. Both are selling expenses.\n4. **Answer.** Inventory cost is $82,600.\n\nOn the exam, sort each cost by asking whether it was spent before the goods were ready to sell (inventory) or to sell them (expense).",
+      "followups": [
+        "What journal entry records the payment within the discount period?",
+        "What would the cost be if the discount were missed?",
+        "Where does freight-out appear on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00206.mcq-explain-choices": 1,
+    "MCQ-FAR-00206.mcq-concept": 1,
+    "MCQ-FAR-00206.mcq-steps": 1
+  }
+}

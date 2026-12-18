@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00507",
+  "hash": "b88fa3769713",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00507.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 30. With control risk at the maximum, the test of details needs 90 vouchers. The 60 already tested for details count toward that, so the auditor examines 90 - 60 = 30 more.\n\n**0.** This keeps the original plan. The 60 vouchers are more than the 40 the test of details needed at low control risk, but that plan assumed the control worked. The control test found too many deviations, control risk is now at the maximum, and the test of details needs 90.\n\n**30.** This is the answer. The dual-purpose sample was 60 vouchers, the size the control test needed, and the auditor performed the test of details on all 60. Those results are still valid evidence for the test of details. Only the shortfall remains: 90 - 60 = 30 more vouchers, selected from the same population.\n\n**50.** This subtracts the 40 originally planned for the test of details: 90 - 40 = 50. It forgets that the test of details was performed on all 60 vouchers in the dual-purpose sample, not just 40 of them.\n\n**90.** This ignores the 60 vouchers already tested for details and starts over. Nothing about the control deviations makes the details work on those 60 invalid. They count toward the 90 needed.",
+      "followups": [
+        "Why was the dual-purpose sample 60 rather than 40?",
+        "Must the 30 extra vouchers come from the same population?",
+        "Are the control deviations also a possible control deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00507.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two rules for a dual-purpose test and what happens when its control test fails.\n\nA dual-purpose test uses one sample for a test of controls and a substantive test of details. Two rules apply. The sample must be large enough for **both** objectives, so the auditor takes the larger of the two sizes. And the results are **evaluated separately**: control deviations go to the control test, monetary misstatements to the test of details. The chapter adds a third point: if the control test reveals deviations, the auditor reconsiders whether the planned substantive testing is still enough.\n\n| Step | Polar's test |\n|---|---|\n| Sample size for both objectives | The larger of 60 (control test) and 40 (details at low control risk): 60 |\n| Control test result | Deviation rate well above tolerable; control risk at the maximum |\n| Details needed now | 90 vouchers at maximum control risk |\n| Details already done | 60 vouchers |\n| More needed | 90 - 60 = 30 |\n\nThe failed control test does not erase the details work. Each of the 60 vouchers was agreed to its invoice and receiving report, and that evidence stands on its own. What changes is how much of it the auditor needs, because the control it planned to lean on did not work. So the auditor examines 30 more vouchers. See [Dual-Purpose Tests](/aud/audit-evidence-and-procedures/tests-of-controls#dual-purpose-tests).",
+      "followups": [
+        "Would misstatements in the 60 vouchers change the extra sample?",
+        "How does maximum control risk raise the details sample?",
+        "What if the control test had passed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00507.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the dual-purpose sample size.** It must serve both tests: the larger of 60 for the control test and 40 for the details at low control risk is 60. The auditor tested all 60 both ways.\n2. **Read the control result.** The deviation rate is well above the tolerable rate, so control risk is at the maximum.\n3. **Reset the details requirement.** At maximum control risk, the test of details needs 90 vouchers.\n4. **Credit the work done.** The test of details was already performed on all 60 vouchers, and those results remain valid.\n5. **Compute the shortfall.** 90 - 60 = 30 more vouchers, from the same population.\n\nThe auditor must examine 30 more vouchers.\n\nOn the exam, when a failed control test raises a details sample, subtract the items already tested for details, not the number originally planned for them.",
+      "followups": [
+        "What if the auditor had selected only 40 vouchers at first?",
+        "Does the auditor also expand other substantive procedures?",
+        "How would 120 vouchers at maximum risk change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00507.mcq-explain-choices": 1,
+    "MCQ-AUD-00507.mcq-concept": 1,
+    "MCQ-AUD-00507.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00652",
+  "hash": "c06081d76976",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00652.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is December 31, 2029. For condemned real property held for business or investment, the replacement period ends 3 years after the close of the first tax year in which gain is realized, here 2026.\n\n**February 10, 2027.** This is 180 days after the August 14 condemnation, the deadline for receiving property in a deferred §1031 exchange. Section 1033 has its own, much longer replacement periods.\n\n**December 31, 2028.** This applies the general 2-year period for property that is destroyed, stolen, or condemned. Grizzly's office building was real property held for rental, which is business or investment use, so the condemnation gets 3 years.\n\n**August 14, 2029.** This counts 3 years from the condemnation itself. The period runs from the close of the tax year in which gain is first realized, not from the date of the event.\n\n**December 31, 2029.** This is the answer. Grizzly received the award and realized its gain in 2026, and 3 years after December 31, 2026, is December 31, 2029. The planned rental warehouse also qualifies as replacement property, because condemned business or investment real property needs only a like-kind replacement, the broader §1031 standard.",
+      "followups": [
+        "What if a fire had destroyed the office building instead?",
+        "Why does a rental warehouse qualify as the replacement?",
+        "What if Grizzly had received the award in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00652.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the replacement periods under §1033, and the special rule for condemned real property.\n\nSection 1033 gives an owner time to reinvest, but how much time, and how close the replacement must be to the old property, depend on what happened and what was lost. When the government takes business or investment real estate, the owner gets the most generous treatment: an extra year and the broad like-kind standard.\n\n| Situation | Replacement standard | Period after the close of the year gain is first realized |\n|---|---|---|\n| General rule (destroyed, stolen, or condemned property) | Similar or related in service or use | 2 years |\n| Condemned real property held for business or investment | Like kind | 3 years |\n| Principal residence in a federally declared disaster area | Similar or related in service or use | 4 years |\n\nGrizzly's office building was real property held for rental to tenants, and the state condemned it, so the second row applies. Grizzly realized its gain in 2026, when it received the award, so the period ends 3 years after December 31, 2026: December 31, 2029. Any real property held for business or investment is like kind to the office building, so a warehouse leased to tenants qualifies. See [Replacement Property Requirements](/tcp/property-transactions/nontaxable-disposition-of-assets#replacement-property-requirements).",
+      "followups": [
+        "When does Grizzly's replacement period begin?",
+        "Would vacant land held for investment also qualify?",
+        "What if Grizzly used the building for its own offices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00652.mcq-explain-choices": 2,
+    "MCQ-TCP-00652.mcq-concept": 2,
+    "MCQ-TCP-00652.mcq-remember": 1
+  }
+}

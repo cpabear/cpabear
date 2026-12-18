@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00505",
+  "hash": "599e287de5cc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00505.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $125,000. Grizzly accepts $8,000 less than its capital balance, so the difference is a bonus to the remaining partners, shared in their relative profit-and-loss ratio, 50:30, or 5:3.\n\n**$115,000.** This charges Bear with five-eighths of the $8,000, $5,000, as if Grizzly had been paid more than its capital: $120,000 - $5,000. Grizzly accepted $52,000 for a $60,000 balance, so Bear and Polar gain, and Bear's capital rises.\n\n**$124,000.** This gives Bear 50% of the $8,000, its share in the original three-way ratio: $120,000 + $4,000. Once Grizzly leaves, the bonus is shared between Bear and Polar only, in their relative ratio, 50:30, so Bear's share is 5/8.\n\n**$124,800.** This shares the bonus in the ratio of the remaining capital balances: Bear's $120,000 is 60% of $200,000, so $120,000 + 60% × $8,000 = $124,800. A bonus is shared in the profit-and-loss ratio, here 5:3.\n\n**$125,000.** This is the answer. The bonus is $60,000 - $52,000 = $8,000, and Bear's 5/8 share is $5,000: $120,000 + $5,000 = $125,000.\n\nThe entry:\n\n```journal\nDr. Grizzly, Capital[e] 60,000\nCr. Cash[a] 52,000\nCr. Bear, Capital[e] 5,000\nCr. Polar, Capital[e] 3,000\n```",
+      "followups": [
+        "What is Polar's capital after Grizzly retires?",
+        "Why does the ratio become 5:3?",
+        "What happens to Kodiak's total capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00505.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests the bonus method on a partner's withdrawal, when the departing partner takes less than its capital balance.\n\nWhen a partnership pays a withdrawing partner from its own assets, the payment rarely equals the partner's capital balance. Under the bonus method, the departing partner's account is closed out, the cash is paid, and the difference goes to or comes from the remaining partners:\n\n- Paid **more** than capital: the excess is a bonus to the departing partner, charged to the remaining partners.\n- Paid **less** than capital: the shortfall is a bonus to the remaining partners.\n\nEither way, the remaining partners share it in their **relative** profit-and-loss ratio, their shares compared only with each other. Bear's 50 and Polar's 30 become 5:3, so Bear takes 5/8 and Polar 3/8.\n\nGrizzly gives up a $60,000 balance for $52,000 of cash, leaving an $8,000 bonus to Bear and Polar:\n\n```journal\nDr. Grizzly, Capital[e] 60,000\nCr. Cash[a] 52,000\nCr. Bear, Capital[e] 5,000\nCr. Polar, Capital[e] 3,000\n```\n\nBear's capital becomes $120,000 + $5,000 = $125,000, and Polar's $80,000 + $3,000 = $83,000. See [Withdrawal of a Partner](/far/equity/partnerships#withdrawal-of-a-partner).",
+      "followups": [
+        "How would the goodwill method record a $70,000 payment?",
+        "What if the partners shared profits equally?",
+        "What if Bear bought Grizzly's interest personally instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00505.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare the payment with Grizzly's capital.** $60,000 - $52,000 = $8,000. Grizzly is paid less, so the $8,000 is a bonus to Bear and Polar.\n2. **Find the remaining partners' relative ratio.** 50:30, or 5:3. Bear's share is 5/8 and Polar's 3/8.\n3. **Allocate the bonus.** Bear $8,000 × 5/8 = $5,000. Polar $8,000 × 3/8 = $3,000.\n4. **Compute Bear's capital.** $120,000 + $5,000 = $125,000.\n\nCheck: total capital falls from $260,000 to $125,000 + $83,000 = $208,000, a drop of $52,000, the cash paid out.\n\nOn the exam, once a partner leaves, rescale the remaining partners' shares so they add up to 100%: 50 and 30 become 62.5% and 37.5%.",
+      "followups": [
+        "What if Grizzly had been paid $68,000?",
+        "What journal entry records the withdrawal?",
+        "Why isn't the bonus shared by capital balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00505.mcq-explain-choices": 1,
+    "MCQ-FAR-00505.mcq-concept": 1,
+    "MCQ-FAR-00505.mcq-steps": 1
+  }
+}

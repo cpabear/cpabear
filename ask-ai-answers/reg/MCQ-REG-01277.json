@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01277",
+  "hash": "1dee43282260",
+  "answers": [
+    {
+      "id": "MCQ-REG-01277.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000; $120,000. Section 351 defers gain only when the transferors of property together own at least 80% of the corporation immediately after the exchange. Without that control, the exchange is taxable, and the stock takes a cost basis equal to its value.\n\n**$0; $50,000.** This treats the exchange as a Section 351 transfer, with no gain and a carryover basis. Jordan is the only transferor and owns 25% afterward. The existing shareholders transferred nothing, so their stock does not count toward control, and 25% is far short of 80%.\n\n**$0; $120,000.** This recognizes no gain yet gives the stock a full fair market value basis. Gain and basis move together: if the $70,000 gain were deferred, the stock would carry the land's $50,000 basis so the gain could be taxed later. A basis of $120,000 is possible only because the gain is taxed now.\n\n**$70,000; $50,000.** The gain is right, but the basis keeps the land's old basis. After a taxable exchange, Jordan's basis in the stock is its cost, the $120,000 value of the land given for it. Keeping a $50,000 basis would tax the same $70,000 again when Jordan sells the stock.\n\n**$70,000; $120,000.** This is the answer. Jordan recognizes $120,000 - $50,000 = $70,000 of gain, a long-term capital gain because the land was an investment held six years, and takes a $120,000 basis in the Bruin stock.\n\n| Treatment | Gain recognized | Stock basis |\n|---|---:|---:|\n| Section 351 applies (80% control) | $0 | $50,000 |\n| Taxable exchange (Jordan's case) | $70,000 | $120,000 |",
+      "followups": [
+        "What if Jordan received 80% of Bruin's stock?",
+        "What is Bruin's basis in the land?",
+        "Is Jordan's $70,000 gain capital or ordinary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01277.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the control requirement of Section 351, the rule that lets property be transferred to a corporation for stock without tax.\n\nThe idea: when people move property into a corporation they control, they have only changed the form of their ownership, so the law defers the gain. When someone buys into a corporation that others control, the exchange is more like a sale, and the gain is taxed.\n\nThe rule, from the chapter: when one or more persons transfer property to a corporation for its stock and together **control** it, owning at least 80%, immediately afterward, no gain or loss is generally recognized. The shareholders take a stock basis equal to the basis of the property transferred, adjusted for any boot, and the corporation takes a carryover basis in the property. If the transferors do not have control, the exchange is taxable.\n\nApplied to Jordan: Jordan is the only person transferring property and ends up with 25% of Bruin. The three existing shareholders did not transfer anything, so their 75% does not count toward control. The 80% test fails, and the exchange is taxable. Jordan recognizes $120,000 - $50,000 = $70,000 of long-term capital gain and, having paid for the stock with land worth $120,000, takes a $120,000 basis.\n\nSee [Formation](/reg/taxation-of-entities/c-corporation#formation) for the rule and an example.",
+      "followups": [
+        "What basis does a corporation take under Section 351?",
+        "What if Jordan received 80% of Bruin's stock?",
+        "Is Jordan's $70,000 gain capital or ordinary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01277.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the transferors.** Only Jordan transfers property. The existing shareholders transfer nothing.\n2. **Test control.** Jordan owns 25% of Bruin afterward, below the 80% required, so Section 351 does not apply.\n3. **Compute the gain.** The amount realized is the $120,000 value of the stock: $120,000 - $50,000 basis = $70,000 gain.\n4. **Classify the gain.** The land was an investment held six years, so the gain is long-term capital gain.\n5. **Set the stock basis.** In a taxable exchange, basis is cost: $120,000.\n\nThe answer is $70,000; $120,000. On the exam, test the 80% control requirement first, counting only the stock held by those who transferred property.",
+      "followups": [
+        "What would Jordan's basis be under Section 351?",
+        "What basis does Bruin take in the land?",
+        "What if two investors transferred property together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01277.mcq-explain-choices": 1,
+    "MCQ-REG-01277.mcq-concept": 1,
+    "MCQ-REG-01277.mcq-steps": 1
+  }
+}

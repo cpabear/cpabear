@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00442",
+  "hash": "88655deda455",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00442.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($3,000,000). Using the analysts' realistic synergies, the competitor is worth $72,000,000 + $15,000,000 = $87,000,000 to Grizzly, which is $3,000,000 less than the $90,000,000 price.\n\n**($18,000,000).** This is $72,000,000 - $90,000,000, the premium over standalone value with no credit for synergies. Synergies are what must earn the premium back, so the realistic $15,000,000 belongs in the competitor's value to Grizzly.\n\n**($3,000,000).** This is the answer. The $18,000,000 premium is earned back only in part by $15,000,000 of realistic synergies, leaving a $3,000,000 shortfall.\n\n**$7,000,000.** This uses the managers' estimate: $72,000,000 + $25,000,000 - $90,000,000 = $7,000,000. Synergies are often overestimated, so the comparison uses the realistic estimate, and the question says to use the analysts'. The gap between $7,000,000 and ($3,000,000) shows how an optimistic synergy estimate can make an overpayment look like a good deal.\n\n**$15,000,000.** This counts the realistic synergies as a pure gain, as if the price equaled the standalone value. The price already includes an $18,000,000 premium over standalone value, which the synergies must first earn back.\n\nThe $60,000,000 of annual revenue is there to distract. The comparison uses values, not revenue.",
+      "followups": [
+        "What maximum price would the analysts' estimate support?",
+        "What kinds of synergies do acquirers look for?",
+        "What risks besides overpayment come with an acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00442.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to judge an acquisition price: standalone value, synergies, and the premium.\n\nThe idea: a target is worth its standalone value to any buyer. It may be worth more to one particular buyer because combining the two creates synergies, cost savings or added revenue. A buyer who pays more than standalone value is paying a premium, and only the synergies can earn that premium back.\n\nThe rule, from the chapter's caution: acquisition synergies are often overestimated. When comparing opportunities, check whether the price exceeds the target's standalone value plus a realistic estimate of synergies.\n\n| | Amount |\n|---|---:|\n| Standalone value | $72,000,000 |\n| Realistic synergies (analysts) | 15,000,000 |\n| Value to Grizzly | $87,000,000 |\n| Price | (90,000,000) |\n| Shortfall | ($3,000,000) |\n\nThe same result, seen through the premium: Grizzly pays $90,000,000 - $72,000,000 = $18,000,000 over standalone value, and the realistic synergies of $15,000,000 cover only part of it, leaving $3,000,000 uncovered. That is why the answer is ($3,000,000).\n\nThe managers' $25,000,000 estimate would make the deal look $7,000,000 better than the price, which is exactly the overpayment risk the chapter warns about. See [Divestitures](/bar/business-analysis-prospective/economic-and-market-influences#divestitures).",
+      "followups": [
+        "How does a divestiture's valuation focus differ from an acquisition's?",
+        "When does a divestiture make sense?",
+        "How would I value the competitor's standalone business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00442.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the premium.** $90,000,000 - $72,000,000 = $18,000,000 over standalone value.\n2. **Pick the synergy estimate the question names.** The analysts' realistic $15,000,000, not the managers' $25,000,000.\n3. **Find the value to Grizzly.** $72,000,000 + $15,000,000 = $87,000,000.\n4. **Compare with the price.** $87,000,000 - $90,000,000 = -$3,000,000.\n5. **Check through the premium.** $18,000,000 - $15,000,000 = $3,000,000 not earned back.\n6. **Set aside revenue.** The $60,000,000 does not enter.\n\nThe answer is ($3,000,000).\n\nOn the exam, a stem with two synergy estimates is testing whether you use the realistic one. Read which one the question asks for before you add.",
+      "followups": [
+        "What if realistic synergies were $20,000,000?",
+        "What if the standalone value were $80,000,000?",
+        "Should Grizzly walk away from this deal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00442.mcq-explain-choices": 1,
+    "MCQ-BAR-00442.mcq-concept": 1,
+    "MCQ-BAR-00442.mcq-steps": 1
+  }
+}

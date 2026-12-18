@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00472",
+  "hash": "9d0d2bef94c2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00472.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,400. The stock, held only 8 months, is ordinary income property, so it counts at the lesser of its $14,000 basis or $20,000 fair market value. With the $8,000 of cash, contributions total $22,000, and the 0.5%-of-AGI floor, $120,000 × 0.5% = $600, leaves $21,400.\n\n**$21,400.** This is the answer. Neither AGI limit binds: cash to a public charity is limited to 60% of AGI ($72,000), and ordinary income property to 50% ($60,000). Only the floor reduces the deduction: $22,000 - $600 = $21,400.\n\n**$22,000.** This omits the floor. Starting in 2026, itemized charitable deductions are allowed only to the extent the year's total exceeds 0.5% of AGI, here $600.\n\n**$22,400.** This adds the $1,000 deduction for cash gifts by non-itemizers to the itemized amount: $21,400 + $1,000. That deduction is for taxpayers who take the standard deduction. Vera itemizes, so she cannot claim it on top.\n\n**$27,400.** This values the stock at its $20,000 fair market value: $8,000 + $20,000 - $600. Fair market value applies to long-term capital gain property, held more than a year. Stock held one year or less is ordinary income property, deductible at the lesser of basis or fair market value.",
+      "followups": [
+        "What if Vera had held the stock for two years?",
+        "What if the stock had fallen to $10,000 in value?",
+        "What records does Vera's $8,000 cash gift need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00472.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a gift of property is valued for the charitable deduction, and the 0.5% floor that starts in 2026.\n\n**What the gift counts for.** Cash counts at the amount given. Property depends on its character:\n\n| Gift to a public charity | Amount deductible | AGI limit |\n|---|---|---|\n| Cash | Amount given | 60% |\n| Ordinary income property (inventory, property held 1 year or less) | Lesser of basis or FMV | 50% |\n| Long-term capital gain property | FMV | 30% |\n\n**The 0.5% floor.** Starting in 2026, itemized charitable deductions are allowed only to the extent the year's total exceeds 0.5% of AGI.\n\nFor Vera, the stock was held 8 months, so it is ordinary income property and counts at its $14,000 basis, not its $20,000 value. Cash adds $8,000, for $22,000, well within both the 60% limit ($72,000) and the 50% limit ($60,000). The floor is $120,000 × 0.5% = $600, so she deducts $22,000 - $600 = $21,400. Had she held the stock more than a year, it would have counted at $20,000. See [Charitable Contributions](/reg/taxation-of-individuals/adjustments-and-deductions#charitable-contributions).",
+      "followups": [
+        "What are the limits for gifts to private foundations?",
+        "How long do excess charitable contributions carry forward?",
+        "Can a non-itemizer deduct a gift of stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00472.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each gift.** Cash to her church. Stock held 8 months, one year or less, so ordinary income property.\n2. **Value the stock.** The lesser of basis ($14,000) or FMV ($20,000): $14,000.\n3. **Total the contributions.** $8,000 + $14,000 = $22,000.\n4. **Check the AGI limits.** Cash: 60% × $120,000 = $72,000. Ordinary income property: 50% × $120,000 = $60,000. Neither binds.\n5. **Apply the 0.5% floor.** $120,000 × 0.5% = $600, and $22,000 - $600 = $21,400.\n\nThe answer is $21,400. On the exam, check the holding period of donated property first: holding it more than a year switches the measure from basis to fair market value.",
+      "followups": [
+        "What if Vera gave the stock to a private foundation?",
+        "What if Vera's AGI were $200,000?",
+        "What if Vera gave inventory instead of stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00472.mcq-explain-choices": 1,
+    "MCQ-REG-00472.mcq-concept": 1,
+    "MCQ-REG-00472.mcq-steps": 1
+  }
+}

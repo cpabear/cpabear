@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00464",
+  "hash": "8f379ab081a8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00464.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $62,500. Accounting income is what the instrument makes available to the income beneficiaries: rents net of operating expenses and the required depreciation reserve, all of the interest, and half of the trustee fees.\n\n**$52,500.** This leaves out the $10,000 of tax-exempt interest. Accounting income is not taxable income, and tax-exempt interest is available to the income beneficiaries like any other interest.\n\n**$60,000.** This charges all $5,000 of trustee fees to income: $62,500 - $2,500. The instrument charges only half, $2,500, to income; the other half falls on corpus.\n\n**$62,500.** This is the answer: $90,000 - $30,000 - $15,000 + $10,000 + $10,000 - $2,500 = $62,500.\n\n**$77,500.** This ignores the depreciation reserve: $62,500 + $15,000. The instrument requires the trustee to set aside income equal to each year's depreciation, so that $15,000 is not available to the income beneficiaries.\n\nThe $25,000 long-term capital gain is allocated to corpus, so it stays out of accounting income entirely.",
+      "followups": [
+        "How is the depreciation deduction allocated when a reserve is required?",
+        "What if the instrument were silent about trustee fees?",
+        "Who pays tax on the $25,000 capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00464.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the trust instrument shapes accounting income, the amount available to the income beneficiaries. The instrument comes first, and state law fills the gaps. Here the instrument makes three choices that move the number:\n\n- **Capital gains go to corpus**, so the $25,000 gain is out.\n- **Trustee fees are split half and half**, so only $2,500 is charged to income.\n- **A depreciation reserve is required**, so $15,000 of income is set aside and is not available to the income beneficiaries.\n\nTax-exempt interest, meanwhile, counts in full, because accounting income measures what the income beneficiaries receive, not what is taxed.\n\n| Item | Amount |\n|---|---:|\n| Rents | $90,000 |\n| Repairs, property taxes, and insurance | (30,000) |\n| Depreciation reserve | (15,000) |\n| Taxable interest | 10,000 |\n| Tax-exempt interest | 10,000 |\n| Trustee fees charged to income, half of $5,000 | (2,500) |\n| Accounting income | $62,500 |\n\nThe reserve matters again later: when the instrument requires one, the depreciation deduction goes first to the trust, up to the amount of the reserve, instead of being split with the beneficiaries by accounting income. See [Trust Accounting Income](/tcp/entity-tax-compliance/trusts#trust-accounting-income).",
+      "followups": [
+        "How does accounting income differ from DNI here?",
+        "Would a stock dividend count in accounting income?",
+        "Must a simple trust distribute the $15,000 reserve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00464.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the instrument.** Capital gains go to corpus, trustee fees are split half and half, and income equal to each year's depreciation must be set aside as a reserve.\n2. **Net the rents.** $90,000 - $30,000 of repairs, property taxes, and insurance = $60,000.\n3. **Subtract the reserve.** $60,000 - $15,000 = $45,000.\n4. **Add the interest, both kinds.** $45,000 + $10,000 + $10,000 = $65,000.\n5. **Charge the income share of the fees.** $5,000 × 1/2 = $2,500, and $65,000 - $2,500 = $62,500.\n6. **Leave out the capital gain.** The $25,000 belongs to corpus.\n\nThe answer is $62,500.\n\nCheck whether a reserve is required before subtracting depreciation. Here the instrument requires one, so depreciation reduces accounting income; when no reserve is required, depreciation is instead divided between the trust and the beneficiaries in proportion to accounting income.",
+      "followups": [
+        "What if all of the trustee fees were charged to corpus?",
+        "What if the instrument allocated capital gains to income?",
+        "Are rents always part of accounting income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00464.mcq-explain-choices": 1,
+    "MCQ-TCP-00464.mcq-concept": 1,
+    "MCQ-TCP-00464.mcq-steps": 1
+  }
+}

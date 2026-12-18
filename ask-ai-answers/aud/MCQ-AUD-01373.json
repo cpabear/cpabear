@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01373",
+  "hash": "085c7f8e6e20",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01373.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the results point to a risk of misstatement in inventory or cost of sales for further procedures to address. Analytical procedures in planning are risk assessment procedures: they tell the auditor where to look, not whether a balance is right.\n\n**They support cost of sales and inventory.** This treats a risk assessment procedure as evidence for the opinion. Risk assessment procedures do not, on their own, provide sufficient appropriate evidence. And these results support nothing: a gross margin that rises from 31% to 39% while the industry holds near 30% is a warning sign.\n\n**They point to a risk in inventory or cost of sales.** Spotting unusual amounts and relationships is exactly what preliminary analytical procedures are for. Inventory that grows 35% on only 4% more sales, together with a jump in margin, fits a pattern in which costs that belong in cost of sales were left in inventory, overstating both inventory and gross profit. The auditor identifies the risk and designs further audit procedures to respond.\n\n**They show a control deficiency.** An unusual relationship has many possible causes, including a change in product mix or prices, as well as a misstatement. It tells the auditor where to look; it does not by itself show that any control failed.\n\n**They are substantive tests.** High-level analytics in planning are risk assessment procedures, and they are not precise enough to measure a misstatement. A difference from expectations is a sign to investigate, not a misstatement to accumulate.\n\nThe unchanged headcount does not bear on the conclusion.",
+      "followups": [
+        "What other procedures count as risk assessment procedures?",
+        "How do audit data analytics help in risk assessment?",
+        "Why aren't risk assessment procedures enough evidence alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01373.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what risk assessment procedures are for. They are the procedures the auditor performs to understand the entity and to identify and assess the risks of material misstatement. They tell the auditor where to look. They do not, on their own, provide sufficient appropriate evidence for the opinion.\n\nThe rule: risk assessment procedures are required in every audit and consist of inquiries of management and others, analytical procedures, and observation and inspection, together with the engagement team's discussion. Analytical procedures at this stage usually run on high-level data, and their job is to spot unusual amounts and relationships. Increasingly they are audit data analytics run over whole populations.\n\nApplied to Grizzly: sales rose 4%, yet gross margin climbed from 31% to 39% against an industry steady near 30%, and inventory grew 35%. Those relationships are unexpected. One explanation is that costs belonging in cost of sales stayed in inventory, overstating both inventory and gross profit. The auditor cannot tell from the ratios which explanation is right, and it does not need to at this stage. It records a risk of material misstatement in inventory and cost of sales, and the further audit procedures it designs will gather the evidence.\n\nThe chapter's section on [The Procedures](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-procedures) lists each procedure and explains what risk assessment can and cannot do.",
+      "followups": [
+        "Which risk assessment procedure happens among team members only?",
+        "Why ask people other than management during planning?",
+        "Does a higher assessed risk change the substantive work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01373.mcq-explain-choices": 1,
+    "MCQ-AUD-01373.mcq-concept": 1
+  }
+}

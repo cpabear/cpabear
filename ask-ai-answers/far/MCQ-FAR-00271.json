@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00271",
+  "hash": "e2e2e1d75bc0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00271.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Unrealized gains and losses reach net income only for trading debt securities and for equity securities with readily determinable fair values.\n\n**$8,000.** This includes only the trading bonds, $108,000 - $100,000. The listed stock is also measured at fair value through net income, since there is no available-for-sale category for equity securities, so its $92,000 - $80,000 = $12,000 gain belongs in net income too.\n\n**$11,000.** This adds the $150,000 - $141,000 = $9,000 decline on the held-to-maturity bonds: $8,000 + $12,000 - $9,000. Held-to-maturity bonds are carried at amortized cost, so changes in their fair value are not recognized at all.\n\n**$12,000.** This includes only the stock and treats the trading bonds like available-for-sale bonds. Every change in a trading security's fair value goes to net income.\n\n**$20,000.** This is the answer: the $8,000 gain on the trading bonds plus the $12,000 gain on the stock.\n\nThe other two lines are there to be sorted out, not added. The available-for-sale bonds' $215,000 - $200,000 = $15,000 gain goes to other comprehensive income, and the held-to-maturity bonds stay at their $150,000 amortized cost.",
+      "followups": [
+        "What amount goes to OCI for Year 2?",
+        "What if Bear had significant influence over the stock's issuer?",
+        "How would a credit loss on the AFS bonds change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00271.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the idea that runs through the whole chapter: classification drives measurement. The category an investment falls into decides whether changes in its fair value hit net income, OCI, or nothing.\n\n| Investment | Category | Measured at | Fair value change goes to | Bear's Year 2 change |\n|---|---|---|---|---:|\n| Corporate bonds | Trading | Fair value | Net income | $8,000 gain |\n| Corporate bonds | Available-for-sale | Fair value | OCI | $15,000 gain |\n| Government bonds | Held-to-maturity | Amortized cost | Not recognized | $9,000 decline, not recorded |\n| Listed stock, 3% | Equity, no significant influence | Fair value | Net income | $12,000 gain |\n\nTwo rules do most of the work. Debt securities follow ASC 320's three categories, and only trading sends unrealized gains and losses to net income. Equity securities without significant influence follow ASC 321: they are measured at fair value through net income, and there is no available-for-sale category for stock.\n\nSo net income picks up $8,000 + $12,000 = $20,000. See [Equity Securities](/far/assets/investments#equity-securities).",
+      "followups": [
+        "What if the stock had no readily determinable fair value?",
+        "At what amount are the held-to-maturity bonds reported?",
+        "How are dividends on the stock reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00271.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each investment by category.** Trading bonds, available-for-sale bonds, held-to-maturity bonds, and an equity security without significant influence.\n2. **Keep those whose changes go to net income.** Trading debt securities and equity securities with readily determinable fair values. The listed stock qualifies, since it has a market price.\n3. **Compute the trading gain.** The bonds were bought at par during Year 2, so cost is the starting carrying amount: $108,000 - $100,000 = $8,000.\n4. **Compute the stock gain.** $92,000 - $80,000 = $12,000.\n5. **Add them.** $8,000 + $12,000 = $20,000.\n6. **Set aside the rest.** The $15,000 available-for-sale gain goes to OCI, and the $9,000 held-to-maturity decline is not recognized.\n\nNet unrealized holding gains in Year 2 net income are $20,000.\n\nOn the exam, sort first and compute second. Most wrong answers in mixed-portfolio questions come from adding a line that belongs in OCI or nowhere.",
+      "followups": [
+        "What total does Bear report for these investments on its balance sheet?",
+        "How would the stock be measured with 25% ownership?",
+        "Is the held-to-maturity bonds' decline a credit loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00271.mcq-explain-choices": 1,
+    "MCQ-FAR-00271.mcq-concept": 1,
+    "MCQ-FAR-00271.mcq-steps": 1
+  }
+}

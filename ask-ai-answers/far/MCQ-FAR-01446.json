@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01446",
+  "hash": "2a00568a95f1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01446.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $320,000. Common stock records only the par value of the shares issued, and additional paid-in capital records everything received above par.\n\n**$40,000; $320,000.** Bear received 20,000 × $18 = $360,000. Common stock gets the par value, 20,000 × $2 = $40,000, and additional paid-in capital gets the remaining $320,000. The two credits add up to the cash received, so the entry balances.\n\n**$40,000; $380,000.** This uses the $21 market price at December 31 instead of the $18 a share Bear received: 20,000 × $21 = $420,000, less $40,000 of par. The entry records what Bear got for the shares on the day it issued them. Later changes in the stock's price are not recorded in Bear's equity accounts, and these credits would not even match the $360,000 of cash.\n\n**$320,000; $40,000.** The amounts are right, but the accounts are swapped. Common stock is the par value piece, $2 a share; the $16 a share above par is additional paid-in capital.\n\n**$360,000; $0.** This credits all of the proceeds to common stock. Bear's stock has a $2 par value, so only $40,000 goes to common stock, and the rest belongs in additional paid-in capital.\n\nThe entry:\n\n```journal\nDr. Cash[a] 360,000\n    Cr. Common Stock[e] 40,000\n    Cr. Additional Paid-in Capital[e] 320,000\n```\n\nThe 500,000 authorized shares and the $21 year-end price are extra facts. Authorization only limits how many shares Bear may issue, and the market price does not change the amounts recorded.",
+      "followups": [
+        "What if Bear issued the shares for exactly par?",
+        "Is the $360,000 part of Bear's Year 2 income?",
+        "How is retained earnings different from paid-in capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01446.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the two paid-in capital accounts hold. When a corporation issues stock, the cash it receives is an investment by its owners, so it goes to equity, not income. The accounts split that investment in two: the par (or stated) value of the shares, and everything received above it.\n\nThe rule: **Common Stock** records the par value of the shares issued, and **Additional Paid-in Capital** records amounts received above par. Both have credit balances and are part of equity, the owners' residual claim on the company's assets after its liabilities. Because issuing stock is a transaction with owners, it raises equity without passing through the income statement.\n\nApplied to Bear: 20,000 shares at $18 brought in $360,000. Par value is 20,000 × $2 = $40,000, which goes to common stock. The remaining $360,000 - $40,000 = $320,000, or $16 a share, goes to additional paid-in capital. The number of authorized shares and the stock's market price at year-end change neither amount: the entry records what Bear received on the date it issued the shares.\n\nThe chapter's section on [Equity](/far/accounting-basics/types-of-accounts#equity) defines both accounts, along with retained earnings.",
+      "followups": [
+        "What is the normal balance of additional paid-in capital?",
+        "How would buying back these shares affect total equity?",
+        "How does this issuance change the accounting equation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01446.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cash received.** 20,000 shares × $18 = $360,000.\n2. **Compute par value.** 20,000 shares × $2 = $40,000. This is the credit to common stock.\n3. **Put the rest in additional paid-in capital.** $360,000 - $40,000 = $320,000, which is also $16 above par × 20,000 shares.\n4. **Check that the entry balances.** Debit Cash $360,000; credit Common Stock $40,000 and Additional Paid-in Capital $320,000. The credits total $360,000.\n5. **Set aside the extra facts.** The 500,000 authorized shares and the $21 year-end price do not affect the entry.\n\nThe answer is $40,000; $320,000. On the exam, compute par value first, then put the difference between the cash received and par into additional paid-in capital.",
+      "followups": [
+        "What if Bear's stock had a $5 par value?",
+        "Which side of the entry is Cash on, and why?",
+        "Does the issuance change Bear's retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01446.mcq-explain-choices": 1,
+    "MCQ-FAR-01446.mcq-concept": 1,
+    "MCQ-FAR-01446.mcq-steps": 1
+  }
+}

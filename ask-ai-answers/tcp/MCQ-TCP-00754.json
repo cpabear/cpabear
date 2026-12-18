@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00754",
+  "hash": "610afb606366",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00754.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. A §1231 loss from a K-1 enters the owner's netting only to the extent her basis allows, and Avery's stock basis is $12,000.\n\n**$0.** This is the draft's treatment, which uses the whole $30,000 K-1 loss. An S corporation loss passes through only to the extent of the shareholder's basis, and Avery has $12,000 of stock basis and, with no loans, no debt basis.\n\n**$10,000.** This lets the K-1 loss offset the $20,000 land gain in full and suspends only the $30,000 - $20,000 excess, as if her other §1231 gains were the limit. The limit is her stock basis, not the gains the loss would offset.\n\n**$12,000.** This is the part of the loss that Avery can use in 2026, the amount her stock basis allows, not the part that is suspended.\n\n**$18,000.** This is the answer. Avery's $12,000 stock basis allows $12,000 of the $30,000 loss, and the other $30,000 - $12,000 = $18,000 is suspended and carried forward until she has more basis. She materially participates, so the passive activity rules do not limit the loss further.\n\nWith $12,000 of the loss allowed, Avery's netting gives $20,000 - $12,000 = $8,000 of net §1231 gain, not the draft's $10,000 ordinary loss. That gain is long-term capital gain unless the lookback applies.",
+      "followups": [
+        "What if Avery had lent the corporation $10,000?",
+        "How would passive status change the result?",
+        "When can Avery use the suspended $18,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00754.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of limits for a pass-through loss: the loss must clear the owner's limits before it enters the owner's §1231 netting.\n\nAn S corporation's net §1231 loss passes through to the shareholder as a separately stated item. But a shareholder can deduct losses only up to her basis in the corporation. So a §1231 loss from a K-1 enters the owner's netting only to the extent the owner's basis, at-risk, and passive activity limits allow it. The rest is suspended and carried forward.\n\n| Avery's K-1 loss | Amount |\n|---|---:|\n| Net §1231 loss passed through | $30,000 |\n| Allowed by stock basis (no loans, so no debt basis) | (12,000) |\n| Suspended, carried to 2027 | $18,000 |\n\nShe materially participates, so the passive activity rules do not cut the allowed $12,000 further. Then the netting:\n\n| Avery's Form 4797, Part I | Amount |\n|---|---:|\n| Gain on her business land | $20,000 |\n| Allowed K-1 loss | (12,000) |\n| Net §1231 gain | $8,000 |\n\nThe draft netted the whole $30,000 and reported a $10,000 ordinary loss. The correct result is an $8,000 net §1231 gain and an $18,000 suspended loss. The answer is $18,000. See [Gains and Losses from Pass-Through Entities](/tcp/property-transactions/how-to-review-asset-disposition-schedules#gains-and-losses-from-pass-through-entities).",
+      "followups": [
+        "What is Avery's stock basis after the allowed loss?",
+        "Is the $8,000 net gain subject to the lookback?",
+        "Would a partner's §1231 loss face the same limits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00754.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the loss limit.** Stock basis before the loss: $12,000. Avery made no loans, so there is no debt basis.\n2. **Check the other limits.** She materially participates, so the passive activity rules do not limit the loss.\n3. **Split the loss.** Allowed: $12,000. Suspended: $30,000 - $12,000 = $18,000.\n4. **Net the allowed part.** $20,000 land gain - $12,000 = $8,000 net §1231 gain.\n5. **Answer.** $18,000 is suspended and carried forward to 2027.\n\nOn the exam, apply the basis limit to a pass-through loss before any netting. The size of the owner's other gains never raises the limit.",
+      "followups": [
+        "What if Avery's stock basis had been $40,000?",
+        "Where does the $8,000 net gain end up?",
+        "What if the land had been held only six months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00754.mcq-explain-choices": 2,
+    "MCQ-TCP-00754.mcq-concept": 2,
+    "MCQ-TCP-00754.mcq-steps": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00423",
+  "hash": "2c28b23240d8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00423.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,500; $1,500. When basis cannot absorb every loss item, the allowed amount is spread over the items in proportion to their size, and each keeps its character.\n\n**$3,000; $3,000.** This applies basis to the capital loss first, so the whole $3,000 capital loss clears and the ordinary loss gets the remaining $6,000 - $3,000 = $3,000. No item goes first. The allowed amount is spread pro rata over all the loss items.\n\n**$4,500; $1,500.** This is the answer. The carried losses are treated as incurred in 2026 and go through the schedule after Cub's $6,000 of income, which gives Kim $6,000 of stock basis. That covers $6,000 / $12,000 = half of the carried losses: $9,000 × 50% = $4,500 of the ordinary loss and $3,000 × 50% = $1,500 of the capital loss.\n\n**$6,000; $0.** This applies basis to the ordinary loss first. The allowed amount is spread pro rata over all the loss items, keeping each one's character, so the capital loss gets its share too.\n\n**$9,000; $3,000.** This releases both carryforwards in full. A suspended loss is allowed only to the extent of basis in the year it is carried to, here $6,000.\n\nThe other $4,500 of ordinary loss and $1,500 of capital loss carry to 2027 with their character, and stock basis ends at zero.",
+      "followups": [
+        "What if Cub's 2026 income were $12,000?",
+        "What if Cub also had a 2026 ordinary loss?",
+        "How does Form 7203 show the carryforward by character?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00423.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a shareholder's basis is shared among several loss items when it cannot cover all of them.\n\nIn plain English, basis is not handed out item by item in a chosen order. When the year's losses and deductions exceed the stock and debt basis available, every item gets the same fraction of what is allowed, so no one kind of loss is favored. Whatever is not allowed carries forward with its own character.\n\nTwo rules combine here:\n\n1. A loss suspended under §1366(d) is treated as a loss of the next year. It goes through that year's schedule in the usual order, after the year's income and distributions.\n2. When basis cannot absorb all of the loss items, the allowed amount is spread pro rata over them, and the rest carries forward with its character (Form 7203, Part III).\n\n| Kim's carried losses | Amount | Share | Allowed in 2026 | Carried to 2027 |\n|---|---:|---:|---:|---:|\n| Ordinary loss | $9,000 | 9/12 | $4,500 | $4,500 |\n| Capital loss | 3,000 | 3/12 | 1,500 | 1,500 |\n| Total | $12,000 | | $6,000 | $6,000 |\n\nCub's $6,000 of income is the only increase, and there are no distributions, so Kim has $6,000 of stock basis for $12,000 of carried losses. Each item gets its share.\n\nSo $4,500 of the ordinary loss and $1,500 of the capital loss clear the basis limit. See [S Corporation Stock Basis](/tcp/entity-tax-compliance/how-to-review-basis-schedules#s-corporation-stock-basis).",
+      "followups": [
+        "How are the $6,000 of remaining losses used in 2027?",
+        "Would a distribution in 2026 change the allowed amounts?",
+        "How do the cleared losses face the at-risk limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00423.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Treat the carried losses as 2026 losses.** $9,000 ordinary and $3,000 capital, $12,000 in all.\n2. **Build stock basis before the losses.** $0 + $6,000 of income = $6,000. No distributions or nondeductible expenses.\n3. **Compare basis with the losses.** $6,000 of basis against $12,000 of losses: half can be allowed.\n4. **Spread the allowed amount pro rata.** Ordinary: $6,000 × 9/12 = $4,500. Capital: $6,000 × 3/12 = $1,500.\n5. **Carry the rest by character.** Ordinary $9,000 - $4,500 = $4,500; capital $3,000 - $1,500 = $1,500. Stock basis ends at zero.\n\nAnswer: $4,500; $1,500.\n\nWhen two or more loss items exceed basis, compute one ratio, basis over total losses, and apply it to each item. Any choice that gives one item all of its loss first is wrong.",
+      "followups": [
+        "What if Kim also had $2,000 of debt basis?",
+        "What if the capital loss were $6,000?",
+        "What if Cub's 2026 income were $9,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00423.mcq-explain-choices": 1,
+    "MCQ-TCP-00423.mcq-concept": 1,
+    "MCQ-TCP-00423.mcq-steps": 1
+  }
+}

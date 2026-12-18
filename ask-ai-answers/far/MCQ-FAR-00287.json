@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00287",
+  "hash": "034844a5e2c5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00287.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The concentration and the maximum loss it could cause.\" Entities disclose significant concentrations of credit risk, including the maximum exposure to loss, even when no loss has occurred.\n\n**The concentration and the maximum loss it could cause.** This is the answer. One issuer's bonds make up about 40% of Panda's portfolio, a significant concentration of credit risk. Panda describes it and the $3,000,000 it could lose if the issuer failed to pay.\n\n**No information, because no loss on the bonds has occurred.** The potential for loss is enough to require the disclosure. A concentration is disclosed even when every payment has been made.\n\n**A loss contingency equal to the bonds' carrying amount.** Panda expects no credit losses, so there is nothing to accrue or to describe as a probable loss. The disclosure describes an exposure, not an expected loss.\n\n**The concentration, but only after the issuer misses a payment.** The disclosure does not wait for a default. It tells readers about a risk that exists now, so they can weigh it before anything goes wrong.\n\nThe issuer's perfect payment record is there to tempt you toward no disclosure. It makes a loss unlikely, but it does not remove the concentration.",
+      "followups": [
+        "What else do investment notes disclose?",
+        "When would Panda record a credit loss on the bonds?",
+        "Would a smaller holding still need this disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00287.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the disclosure of concentrations of credit risk.\n\nCredit risk is the risk that a counterparty fails to pay. Spread across many issuers, a single failure does limited damage; concentrated in one, it could do serious harm. The balance sheet does not show that, since it reports the bonds at one amount with no expected loss. So the notes must disclose **significant concentrations of credit risk**, including the **maximum exposure to loss**, even if no loss has occurred. The potential for loss is enough.\n\nThis is different from recognizing a loss:\n\n| | Concentration of credit risk | Credit loss |\n|---|---|---|\n| What it is | Exposure to one counterparty | Cash the investor does not expect to collect |\n| How it is reported | A note, with the maximum loss | A loss in the financial statements |\n| Present for Panda? | Yes, about 40% of the portfolio | No, Panda expects none |\n\nPanda holds $3,000,000 of one company's bonds, about 40% of its portfolio. That is a significant concentration, so Panda discloses it and the $3,000,000 it could lose if the issuer failed to pay, even though the issuer has never missed a payment. That is why the answer is the concentration and the maximum loss it could cause. See [Disclosures](/far/assets/investments#disclosures).",
+      "followups": [
+        "Does the bonds' category affect this disclosure?",
+        "What do investment notes say about fair value methods?",
+        "Would the disclosure change if the issuer missed a payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00287.mcq-explain-choices": 1,
+    "MCQ-FAR-00287.mcq-concept": 1,
+    "MCQ-FAR-00287.mcq-remember": 1
+  }
+}

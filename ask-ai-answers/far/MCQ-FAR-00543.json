@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00543",
+  "hash": "5263c1276831",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00543.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,250. The extended warranty covers accidental damage and is sold separately, so it is a service-type warranty and a separate performance obligation. The $95,000 price is 95% of the $100,000 total of standalone selling prices, so the machine gets $85,500 and the warranty $9,500, half of which is earned in Year 1.\n\n**$90,000.** This gives the whole $5,000 discount to the machine: $85,000 for the machine plus half of a $10,000 warranty allocation, $5,000. Without evidence about the discount, it is shared in proportion to standalone selling prices.\n\n**$90,250.** This is the answer. Machine: $90,000 × 95% = $85,500, revenue at the sale. Warranty: $10,000 × 95% = $9,500, earned evenly over two years, so $4,750 in Year 1. $85,500 + $4,750 = $90,250.\n\n**$92,500.** This gives the whole $5,000 discount to the warranty: $90,000 for the machine plus half of a $5,000 warranty allocation, $2,500. The discount is shared in proportion to standalone selling prices.\n\n**$95,000.** This treats the extended warranty like the standard warranty and recognizes the whole price at the sale. Coverage of accidental damage goes beyond assuring the machine works, so it is a service-type warranty earned over two years.\n\nThe standard one-year warranty is an assurance-type warranty: its $1,200 expected cost is accrued as an expense and a liability at the sale and does not affect revenue. The $4,750 of the warranty not yet earned is a contract liability at December 31, Year 1.",
+      "followups": [
+        "How is the $1,200 standard warranty cost recorded?",
+        "What if Kodiak sold the extended warranty only with machines?",
+        "How much warranty revenue falls in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00543.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines warranty classification with allocating a discount.\n\n**Classify the warranties.** An **assurance-type** warranty only assures the product works as agreed. It is not a performance obligation, and its expected cost is accrued. A **service-type** warranty is sold separately or provides a service beyond assurance. It is a separate performance obligation that receives part of the price, recognized over the coverage period. Kodiak's standard warranty against defects is assurance-type. The two-year extended warranty covers accidental damage and is sold separately, so it is service-type.\n\n**Allocate the price.** The $95,000 price is allocated by relative standalone selling price, and the discount is shared because nothing ties it to either item:\n\n| Obligation | Standalone selling price | Allocated (95%) | Year 1 revenue |\n|---|---:|---:|---:|\n| Machine | $90,000 | $85,500 | $85,500 |\n| Extended warranty | $10,000 | $9,500 | $4,750 |\n| Total | $100,000 | $95,000 | $90,250 |\n\nThe machine's share is revenue at the sale on January 1, Year 1. The warranty is earned evenly over 24 months, so half falls in Year 1. The $1,200 standard warranty cost is an expense, not a reduction of revenue. See [Warranties](/far/special-topics-and-transactions/revenue-recognition#warranties).",
+      "followups": [
+        "What makes a warranty more likely to be service-type?",
+        "How would evidence about the discount change the allocation?",
+        "What is the contract liability at December 31, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00543.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the warranties.** The standard one-year warranty against defects is assurance-type: its cost is accrued. The extended warranty covering accidental damage, sold separately, is service-type: a separate obligation.\n2. **Total the standalone selling prices.** $90,000 + $10,000 = $100,000.\n3. **Find the allocation ratio.** $95,000 ÷ $100,000 = 95%.\n4. **Allocate.** Machine: $90,000 × 95% = $85,500. Warranty: $10,000 × 95% = $9,500.\n5. **Recognize the machine.** $85,500 at the sale on January 1, Year 1.\n6. **Earn the warranty.** Two years, evenly: $9,500 ÷ 2 = $4,750 in Year 1.\n7. **Add.** $85,500 + $4,750 = $90,250.\n\nThe $1,200 cost of the standard warranty is warranty expense, not part of revenue.\n\nOn the exam, a bundled service-type warranty gets its share of the discount first; only then is its allocation spread over the coverage period.",
+      "followups": [
+        "What journal entry records the sale on January 1?",
+        "What if the extended warranty lasted four years?",
+        "What revenue does Kodiak recognize in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00543.mcq-explain-choices": 1,
+    "MCQ-FAR-00543.mcq-concept": 1,
+    "MCQ-FAR-00543.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01023",
+  "hash": "cdd34f2ede74",
+  "answers": [
+    {
+      "id": "MCQ-REG-01023.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Kodiak may sue for damages, because the repair remedy is not exclusive. A limited remedy adds to the UCC remedies unless the contract expressly makes it the only one.\n\n**May sue, the repair remedy is not exclusive.** This is the answer. Polar's contract promises to repair or replace defective parts, but it never says that repair is the exclusive or sole remedy. So Kodiak keeps its general UCC remedies, including damages for the $12,000 loss in the press's value.\n\n**Only repair or replacement, because the contract names it.** Naming a remedy does not make it exclusive. Under UCC §2-719, a limited remedy is the buyer's only remedy only if the contract expressly says so.\n\n**Damages only after the repair remedy fails of its essential purpose.** Failure of essential purpose is the way out of an exclusive remedy that does not work. Because this remedy was never exclusive, Kodiak needs no way out and may sue from the start.\n\n**Damages only if the clause is unconscionable.** Unconscionability is the limit on clauses that exclude consequential damages, such as an exclusion of damages for personal injury from consumer goods. It does not decide whether a repair remedy is exclusive.\n\n| Contract language | Effect on the buyer's remedies |\n|---|---|\n| Repair promised, not called exclusive | Added to the UCC remedies |\n| Repair expressly the exclusive remedy | The only remedy, unless it fails of its essential purpose |",
+      "followups": [
+        "What wording would make the repair remedy exclusive?",
+        "When does a repair remedy fail of its essential purpose?",
+        "Can a contract exclude damages for lost profits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01023.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests limited remedies under UCC §2-719, and the difference between an added remedy and an exclusive one.\n\n**The idea.** Sellers often promise to fix what breaks. Whether that promise replaces the buyer's normal rights or simply adds to them depends on what the contract says, and the UCC treats it as an addition unless the contract clearly says otherwise.\n\n**The rule.** The parties may provide a narrower remedy, most commonly repair or replacement of defective parts. A limited remedy is in addition to the UCC remedies unless the contract expressly makes it exclusive, in which case it is the buyer's only remedy. An exclusive remedy has two limits: if it fails of its essential purpose, the buyer may use the general UCC remedies, and an exclusion of consequential damages is unenforceable if it is unconscionable.\n\n**Applied here.** Polar's contract promises repair or replacement within one year and says nothing else about remedies. It never calls repair exclusive, so the promise sits on top of Kodiak's general UCC remedies. Kodiak may skip the repair and sue for the $12,000 loss in value of the press, the kind of damages a buyer recovers for accepted goods that are defective. Failure of essential purpose and unconscionability never come into play.\n\nSee [Limiting Remedies by Agreement](/reg/business-law/sales-article-of-the-ucc#limiting-remedies-by-agreement).",
+      "followups": [
+        "Are punitive damages available for a breach of warranty?",
+        "When is a liquidated damages clause enforceable?",
+        "What if repairs kept failing after many attempts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01023.mcq-explain-choices": 1,
+    "MCQ-REG-01023.mcq-concept": 1
+  }
+}

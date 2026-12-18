@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00956",
+  "hash": "e649f45099f4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00956.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500. `ORDER BY` sorts ascending unless `DESC` is stated, and `TOP 3` keeps the first three rows of the sorted result, so the query returns the three smallest payments.\n\n**$7,500.** This is the answer. Sorted ascending, the amounts run $900, $2,600, $4,000, $7,200, $12,500, $15,000. The top three are $900 + $2,600 + $4,000 = $7,500.\n\n**$17,400.** This is the first three rows as stored, $4,000 + $12,500 + $900, as if `TOP` picked its rows before the sort. The database sorts first and then keeps the first three rows of the sorted result. Without any `ORDER BY`, which three rows came back would not be defined at all.\n\n**$34,700.** This is what the analyst wanted, $15,000 + $12,500 + $7,200. It assumes the sort runs from largest to smallest. That takes `ORDER BY Amount DESC`; with no direction, `ORDER BY` sorts ascending.\n\n**An error, because `TOP` is not standard SQL.** `TOP` is Microsoft SQL Server's form, and other databases write `LIMIT 3` or `FETCH FIRST 3 ROWS ONLY`. In SQL Server the query runs. Dialect differences change the wording, not the logic.\n\n| Payment | Amount | Ascending rank |\n|---|---:|---:|\n| 703 | $900 | 1 |\n| 706 | $2,600 | 2 |\n| 701 | $4,000 | 3 |\n| 704 | $7,200 | 4 |\n| 702 | $12,500 | 5 |\n| 705 | $15,000 | 6 |\n\nA reviewer who tests these as the three largest payments is testing the three smallest, which is why a query that keeps only the first rows needs its `ORDER BY`, direction included, read as carefully as its `WHERE`.",
+      "followups": [
+        "How would I write this with LIMIT instead of TOP?",
+        "What happens with TOP 3 and no ORDER BY?",
+        "Does sorting ever change which rows a query returns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00956.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the one place where sorting decides which rows a data set holds: queries that keep only the first rows.\n\nNormally `ORDER BY` changes only the order of the rows, never which rows come back, so on its own it never affects completeness. `LIMIT`, `FETCH FIRST`, and SQL Server's `TOP` are the exception. They keep only the first rows of the result, so the sort decides which rows those are. Without `ORDER BY`, the database may return whichever rows it reads first. With `ORDER BY`, the direction matters: the sort is ascending unless `DESC` is stated.\n\nThese keywords are one of the dialect differences the chapter lists. Exam questions use standard forms such as `FETCH FIRST 10 ROWS ONLY` or `LIMIT 10`, while SQL Server writes `SELECT TOP 10`. The spelling differs, but the logic is the same.\n\nApplied to Panda's query, `ORDER BY Amount` sorts from smallest to largest, and `TOP 3` keeps payments 703 ($900), 706 ($2,600), and 701 ($4,000), $7,500 in all. The analyst meant to test the three largest, $34,700, and would instead test the three smallest without any warning. Adding `DESC` fixes it. See [Dialect Differences](/isc/data-management/sql-joins-and-query-review#dialect-differences).",
+      "followups": [
+        "What are other common SQL dialect differences?",
+        "Which string functions have different names across databases?",
+        "Why does LIMIT without ORDER BY return unpredictable rows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00956.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that the query runs.** `TOP` is SQL Server's way of keeping the first rows, so there is no error.\n2. **Note the sort direction.** `ORDER BY Amount` with no `DESC` sorts ascending, smallest first.\n3. **Sort the amounts.** $900, $2,600, $4,000, $7,200, $12,500, $15,000.\n4. **Keep the first three of the sorted result.** `TOP 3` takes $900, $2,600, and $4,000.\n5. **Add.** $900 + $2,600 + $4,000 = $7,500.\n\nThe answer is $7,500. On the exam, whenever a query keeps only the first rows, check the `ORDER BY` and its direction before anything else.",
+      "followups": [
+        "What would ORDER BY Amount DESC return?",
+        "What would TOP 3 return with no ORDER BY?",
+        "How is TOP written in standard SQL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00956.mcq-explain-choices": 1,
+    "MCQ-ISC-00956.mcq-concept": 1,
+    "MCQ-ISC-00956.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01082",
+  "hash": "4788462fd845",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01082.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is CC6.3. The service auditor maps each finding to the specific criterion it affects, and the key distinction here is between CC6.2, whether a user should have credentials at all, and CC6.3, what a user's access allows.\n\n**CC6.1.** CC6.1 covers logical access security software, infrastructure, and architecture, such as individual accounts that let the system tell who signed in. The clerk signs in with her own account, so the architecture is not the problem; what her account allows is.\n\n**CC6.2.** CC6.2 covers registering and authorizing users before issuing credentials, and removing credentials when access is no longer authorized. The clerk is a current employee who should have an account, and Grizzly's procedures for creating accounts on approved requests and disabling the accounts of people who leave work as described. Whether she should have credentials is not in question.\n\n**CC6.3.** CC6.3 covers authorizing, changing, and removing access based on roles and responsibilities, with least privilege and segregation of duties. When the clerk changed jobs, her old purchasing access should have been removed. Keeping it gives her more access than her new job needs and lets her both order goods and pay for them, a segregation of duties conflict. The chapter's own example for CC6.3 is a transferred employee who keeps the access of her old job.\n\n**CC6.6.** CC6.6 covers protection against threats from outside the system's boundaries, such as firewall rules. The risk here comes from an insider's excess access.",
+      "followups": [
+        "Which criterion covers accounts created without an approved request?",
+        "How would a quarterly access review have caught this?",
+        "What should Grizzly's process for job changes include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01082.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to match an access finding to the right CC6 criterion.\n\nThe idea: the service auditor concludes criterion by criterion, so each finding must land on the specific criterion it affects, not just the CC6 series. Most security findings fall in CC6, which has eight criteria, and neighbors are easy to confuse.\n\nThe rule, for the criteria most often mixed up:\n\n| Criterion | Question it asks | Typical finding |\n|---|---|---|\n| CC6.1 | Is the access architecture sound? | Staff share one account |\n| CC6.2 | Should this user have credentials at all? | Account created without an approved request |\n| CC6.3 | Does this user's access fit the role? | Transferred employee keeps old access |\n| CC6.6 | Is the boundary with the outside world protected? | Firewall lets anyone reach a database |\n\nCC6.3 covers authorizing, changing, and removing access based on roles and responsibilities, with least privilege and segregation of duties.\n\nApplied to Grizzly: the clerk should have an account, and the procedures for new users and for people who leave work, which rules out CC6.2. Her problem is that her access did not change when her role did. After her move to accounts payable, she kept the ability to create and approve purchase orders, so she can now order goods and pay vendors. That breaks least privilege and segregation of duties, which CC6.3 addresses.\n\nSee [Matching Findings to the CC6 Criteria](/isc/security/security-testing#matching-findings-to-the-cc6-criteria).",
+      "followups": [
+        "Which criterion covers unencrypted files sent over the internet?",
+        "Which criterion covers laptops without anti-malware software?",
+        "How does CC6.1 differ from CC6.6?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01082.mcq-explain-choices": 1,
+    "MCQ-ISC-01082.mcq-concept": 1
+  }
+}

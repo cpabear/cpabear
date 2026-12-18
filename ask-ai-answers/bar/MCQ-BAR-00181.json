@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00181",
+  "hash": "32b863a445d3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00181.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Investigate it, since the standard may need updating to the new method.\" Management by exception looks at large variances in either direction, and a steady favorable variance after a change in method usually points to a standard that no longer fits.\n\n**Ignore it, since only unfavorable variances call for investigation.** Management by exception is about size and pattern, not direction. A large favorable variance can reveal a standard that is out of date, or a saving that other departments could copy.\n\n**Investigate it, since the standard may need updating to the new method.** This is the answer. The variance has been about 15% favorable every month since the new fixture was installed, with quality unchanged. That pattern suggests the labor standard describes the old method, not the one in use. Confirming the cause and updating the standard makes future variances meaningful again, and the fixture may be worth using elsewhere.\n\n**Pay the crews a bonus, since the favorable variance proves their effort.** The steady gain began with the fixture, not with extra effort, so the variance mostly reflects a standard that no longer fits the work. Paying for it would reward an out-of-date standard.\n\n**Reverse it, since a variance this large must be a recording error.** Nothing suggests an error. The variance is steady and has a likely cause in the new fixture. An investigation, not a reversal, is the way to confirm the cause.\n\nLeaving the old standard in place would let future inefficiency hide behind a built-in favorable variance.",
+      "followups": [
+        "How would an out-of-date standard hide future inefficiency?",
+        "What makes a variance worth investigating besides its size?",
+        "Can a favorable labor efficiency variance ever be bad news?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00181.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests management by exception applied to a favorable variance, and what a variance means once the standard itself is out of date.\n\nManagement by exception directs attention to variances that are material, that recur or trend, that someone can control, and that are worth the cost of a look. None of those tests depends on direction. A large favorable variance is a signal like any other: it may reveal a standard that no longer fits how the work is done, or a saving other departments could copy.\n\nA standard is useful only while it describes the method in use. Once the method improves, the old standard produces a favorable variance every month, which is not news about performance at all. Worse, it can hide new problems: if the crews later slipped back toward their old pace, the variance would still read favorable against the stale standard.\n\nPanda's facts fit this pattern: about 15% favorable every month, starting when the fixture was installed, with quality unchanged. The right response is to investigate, confirm that the fixture is the cause, update the standard so future variances signal real departures, and consider the fixture for other departments.",
+      "followups": [
+        "What other favorable variances deserve a closer look?",
+        "Why investigate if quality has not changed?",
+        "What happens to future variances once the standard is updated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00181.mcq-explain-choices": 1,
+    "MCQ-BAR-00181.mcq-concept": 1,
+    "MCQ-BAR-00181.mcq-remember": 1
+  }
+}

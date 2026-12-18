@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01155",
+  "hash": "e34496135600",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01155.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the Panda shares, sold on March 10, 2027. Long-term treatment needs a holding period of more than one year, counted from the day after acquisition through the day of sale, and some property brings a holding period with it.\n\n**The Grizzly shares.** Avery inherited these from her aunt in April 2027 and sold them in June. Property acquired from a decedent is treated as held more than one year, however soon the heir sells it, so the gain is long-term even though Avery owned the shares for about two months.\n\n**The Polar shares.** Avery received these as a gift in May 2027 and sold them in July. Because the shares were worth more than her father's basis, she takes his basis, and when a donee takes the donor's basis, the donor's holding period is added to hers. Her holding period runs back to 2015, so the gain is long-term.\n\n**The Bear Co. shares.** Avery bought these on March 9, 2026. Her holding period began the next day, March 10, 2026, and the sale on March 10, 2027, comes more than one year later. The gain is long-term, by a single day.\n\n**The Panda shares.** This is the answer. Avery bought these on March 10, 2026, so her holding period began March 11, 2026. A sale on March 10, 2027, ends it exactly one year later, which is not more than one year, so the gain is short-term.\n\n| Shares | Holding period counts from | Gain |\n|---|---|---|\n| Grizzly (inherited) | Treated as more than one year | Long-term |\n| Polar (gift, donor's basis) | Her father's purchase in 2015 | Long-term |\n| Bear Co. | March 10, 2026 | Long-term |\n| Panda | March 11, 2026 | Short-term |",
+      "followups": [
+        "Does a like-kind exchange carry over the holding period?",
+        "Why does one day matter more for business equipment?",
+        "When does the holding period start for a staking reward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01155.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to count a holding period and when property brings one with it.\n\nThe idea: long-term capital gain treatment, and §1231 treatment for business property, both require holding property for more than one year. Exactly one year is not enough, so the count must be exact. Some property arrives with a holding period already running, because the new owner steps into an earlier owner's place.\n\nThe rules:\n\n- The holding period starts the day after acquisition and includes the day of sale.\n- When a donee takes the donor's basis, the donor's holding period is added to the donee's.\n- Property received in a like-kind exchange includes the holding period of the property given up.\n- Property acquired from a decedent is treated as held more than one year, however soon the heir sells it.\n\nApplied to Avery: the Panda shares, bought March 10, 2026, start their holding period on March 11, 2026, so a sale on March 10, 2027, is exactly one year later: short-term. The Bear Co. shares, bought a day earlier, are held more than one year. The Polar shares take her father's basis, so his holding period since 2015 is added to hers, and the Grizzly shares were inherited, so they are long-term however soon she sells them.\n\nThe chapter's [Holding Period](/tcp/property-transactions/gains-and-losses-on-asset-disposition#holding-period) section shows why the one-day line matters even more for depreciable business property.",
+      "followups": [
+        "What if Avery had sold the Panda shares on March 11, 2027?",
+        "How is business equipment held exactly one year taxed?",
+        "Does inherited business property qualify for §1231 right away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01155.mcq-explain-choices": 1,
+    "MCQ-TCP-01155.mcq-concept": 1
+  }
+}

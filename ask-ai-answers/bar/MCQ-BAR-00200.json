@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00200",
+  "hash": "c40c7a597cad",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00200.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.29; breaches. Debt-to-equity divides total liabilities by equity, and equity is total assets less total liabilities: $4,800,000 - $2,700,000 = $2,100,000. So $2,700,000 ÷ $2,100,000 = 1.29, above the covenant's maximum of 1.2.\n\n**0.56; complies.** This divides total liabilities by total assets, $2,700,000 ÷ $4,800,000, which is the debt ratio. Debt-to-equity divides by equity, not by total assets.\n\n**0.78; complies.** This inverts the ratio, dividing equity of $2,100,000 by liabilities of $2,700,000. Debt-to-equity puts the debt on top.\n\n**1.29; breaches.** This is the answer. A ratio of 1.29 exceeds the 1.2 limit, so the plan as projected would put Polar in breach of its loan agreement.\n\n**2.29; breaches.** This divides total assets by equity, $4,800,000 ÷ $2,100,000, which is the equity multiplier. Debt-to-equity puts total liabilities, not total assets, on top.\n\nThe current ratio covenant is there to distract from the one the question asks about. Polar's projected current ratio is $1,200,000 ÷ $600,000 = 2.0, which meets its 1.5 minimum, so the debt covenant is the problem.",
+      "followups": [
+        "What could Polar change to meet the covenant?",
+        "What does the equity multiplier measure?",
+        "Why test covenants on projected statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00200.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first reasonableness test for a projection: computing the same ratios used in historical analysis on the projected statements. Compare them with the entity's history, with industry benchmarks, and with debt covenant thresholds. A projection that breaches a covenant describes a plan the lender has not agreed to.\n\nPolar's two covenants, tested on the pro forma balance sheet:\n\n| Covenant | Computation | Projected | Limit | Result |\n|---|---|--:|---|---|\n| Current ratio | $1,200,000 ÷ $600,000 | 2.0 | At least 1.5 | Complies |\n| Debt-to-equity | $2,700,000 ÷ $2,100,000 | 1.29 | No more than 1.2 | Breaches |\n\nEquity is not given, so it comes from the accounting equation: $4,800,000 - $2,700,000 = $2,100,000.\n\nThe analyst should flag the breach before the plan is adopted. Polar would need to change how the plan is financed, for example with more equity and less borrowing, or reach an agreement with its lender. The answer is 1.29; breaches. See [Analyzing Forecasts and Projections](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#analyzing-forecasts-and-projections).",
+      "followups": [
+        "How would issuing stock affect both covenants?",
+        "What other ratios belong in this review?",
+        "What if total liabilities were $2,500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00200.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find projected equity.** $4,800,000 - $2,700,000 = $2,100,000.\n2. **Compute debt-to-equity.** $2,700,000 ÷ $2,100,000 = 1.2857, or 1.29.\n3. **Compare with the covenant.** 1.29 is more than the 1.2 maximum, so the projection breaches it.\n4. **Check the other covenant for context.** Current ratio: $1,200,000 ÷ $600,000 = 2.0, above the 1.5 minimum.\n\nThe answer is 1.29; breaches.\n\nOn the exam, write each ratio as a named fraction before plugging in numbers. Every wrong choice here is a different fraction built from the same three totals: debt over assets, equity over debt, or assets over equity.",
+      "followups": [
+        "How is the debt ratio different from debt-to-equity?",
+        "What equity would bring the ratio down to 1.2?",
+        "Does the current ratio covenant matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00200.mcq-explain-choices": 1,
+    "MCQ-BAR-00200.mcq-concept": 1,
+    "MCQ-BAR-00200.mcq-steps": 1
+  }
+}

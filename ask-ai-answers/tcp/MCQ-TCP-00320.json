@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00320",
+  "hash": "c63abaec2c9b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00320.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Panda Industries reports its own $20,000 gain on the 40 acres, and Panda Retail takes into account the 40% of its $100,000 deferred gain that matches the acres now sold outside the group.\n\n**$20,000.** This is only Panda Industries' own gain: $140,000 less its cost for the 40 acres, 40% × $300,000 = $120,000. Panda Retail also takes in its gain on those acres, because they have left the group.\n\n**$40,000.** This is only Panda Retail's part: 40% × $100,000. Panda Industries also reports its own $20,000 gain on the sale to the outside buyer.\n\n**$60,000.** This is the answer: $20,000 + $40,000. It equals what a single corporation would have had on the 40 acres: $140,000 less 40% of the original $200,000 basis, $80,000.\n\n**$120,000.** This takes all of Panda Retail's $100,000 gain into account, plus Panda Industries' $20,000. Only the part for the land that left the group is matched now. The other $60,000 of Panda Retail's gain stays deferred until Panda Industries sells the remaining 60 acres.\n\nThe stem says the 40 acres are 40% of the land by both value and cost, so 40% can be applied to the price, to the basis, and to the deferred gain without any further allocation.",
+      "followups": [
+        "When does the other $60,000 come in?",
+        "What if the 40 acres had sold for $110,000?",
+        "What if Panda Retail left the group in 2028?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00320.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the matching rule when only **part** of the property leaves the group.\n\nIn plain English, the deferred gain belongs to the land, acre by acre. When some acres leave the group, the gain on those acres comes in; the gain on the acres still held keeps waiting. The matching rule brings in exactly enough of S's gain to make the group's result on the acres sold equal what a single corporation would have reported.\n\nThe rule from the chapter: each year, S takes into account enough of its intercompany item to make up the difference between B's corresponding item and the recomputed corresponding item, the amount B would have reported with S's basis.\n\n| 40 acres sold in 2027 | Amount |\n|---|---:|\n| Panda Industries' gain: $140,000 - 40% × $300,000 | $20,000 |\n| Recomputed with Panda Retail's basis: $140,000 - 40% × $200,000 | $60,000 |\n| Panda Retail takes into account the difference | $40,000 |\n| Group total for 2027 | $60,000 |\n\nPanda Retail's other $60,000 (60% × $100,000) stays deferred while Panda Industries holds the other 60 acres. See [The Matching Rule](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-matching-rule).",
+      "followups": [
+        "How is this like partial inventory resales?",
+        "What if Panda Industries were a dealer in land?",
+        "How is the holding period of the acres sold determined?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00320.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Panda Retail's intercompany gain.** $300,000 - $200,000 = $100,000, deferred in 2026.\n2. **Compute Panda Industries' cost of the acres sold.** 40% × $300,000 = $120,000.\n3. **Compute Panda Industries' own gain.** $140,000 - $120,000 = $20,000.\n4. **Compute Panda Retail's gain taken in.** 40% × $100,000 = $40,000. The other $60,000 stays deferred.\n5. **Add.** $20,000 + $40,000 = $60,000.\n6. **Check against one corporation.** $140,000 - 40% × $200,000 = $140,000 - $80,000 = $60,000.\n\nAnswer: $60,000.\n\nFor a partial sale, apply the same percentage to the buyer's basis and to the seller's deferred gain. If the percentages by value and cost differed, the question would have to tell you which to use.",
+      "followups": [
+        "What if Panda Industries sold all the land for $350,000?",
+        "What if Panda Retail had sold the land at a loss?",
+        "Does 2026 CTI include any of the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00320.mcq-explain-choices": 1,
+    "MCQ-TCP-00320.mcq-concept": 1,
+    "MCQ-TCP-00320.mcq-steps": 1
+  }
+}

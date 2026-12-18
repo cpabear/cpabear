@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00335",
+  "hash": "1ca6d84a92e5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00335.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Accepting the risk has a total expected cost of $200,000 a year, and the barriers bring it to $140,000.\n\n**$60,000.** This is the answer. Accepting: 5% × $4,000,000 = $200,000 expected loss. With the barriers: $60,000 annual cost + 2% × $4,000,000 = $60,000 + $80,000 = $140,000. Saving: $200,000 - $140,000 = $60,000.\n\n**$80,000.** This is the expected loss that remains with the barriers, 2% × $4,000,000. It is one piece of the total cost with the barriers, not the saving.\n\n**$120,000.** This is the drop in the expected loss, $200,000 - $80,000 = $120,000. It leaves out the $60,000 a year the barriers cost, which has to come off the benefit.\n\n**$140,000.** This is the total expected cost with the barriers, $60,000 + $80,000. The question asks how much lower that is than accepting the risk, so it has to be compared with $200,000.\n\nThe $6,000,000 of inventory and the $40,000,000 risk capacity are there to distract: the flood's loss is given as $4,000,000, and neither figure enters the calculation. Polar should still check that a $4,000,000 loss, still possible at 2%, is within its tolerance.",
+      "followups": [
+        "Why don't the inventory value and risk capacity matter?",
+        "What if the barriers cost $130,000 a year?",
+        "How should Polar check the remaining risk against tolerance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00335.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the simplest way to compare risk responses in numbers: total expected cost.\n\nThe idea: a risk with a 5% chance each year of a $4,000,000 loss costs Polar $200,000 a year on average, even though most years nothing happens. A response is worth its price if what it costs plus the loss it leaves behind is less than that.\n\nThe rule:\n\n- **Expected loss** = likelihood × impact.\n- **Total expected cost of a response** = the response's annual cost + the expected loss that remains after it.\n- Compare that total with the expected loss of accepting the risk.\n\n| Response | Annual cost | Expected loss retained | Total expected cost |\n|---|---:|---:|---:|\n| Accept | $0 | $200,000 | $200,000 |\n| Reduce (barriers) | 60,000 | 80,000 | 140,000 |\n\nThe barriers save $200,000 - $140,000 = $60,000 a year, so they pass the cost-benefit test.\n\nExpected cost is not the whole test, though. The barriers lower the likelihood but not the impact, so a $4,000,000 loss is still possible. COSO's aim is a residual risk within the entity's appetite at a sensible cost, so Polar should check that a single loss of that size is within its tolerance. See [Weighing the Costs and Benefits of a Response](/bar/business-analysis-prospective/risk-management#weighing-the-costs-and-benefits-of-a-response).",
+      "followups": [
+        "Why does insurance usually cost more than the expected loss?",
+        "When would a response with higher expected cost be better?",
+        "Could Polar combine the barriers with insurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00335.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the expected loss of accepting the risk.** 5% × $4,000,000 = $200,000 a year.\n2. **Compute the expected loss that remains with the barriers.** 2% × $4,000,000 = $80,000 a year.\n3. **Add the barriers' cost.** $60,000 + $80,000 = $140,000 total expected cost.\n4. **Compare the two totals.** $200,000 - $140,000 = $60,000.\n5. **Set aside the extra facts.** The $6,000,000 of inventory and the $40,000,000 risk capacity do not enter the calculation; the loss is given as $4,000,000.\n\nThe answer is $60,000.\n\nOn the exam, check whether the question asks for the drop in expected loss ($120,000 here) or the drop in total expected cost, which also counts what the response costs.",
+      "followups": [
+        "What would the barriers save if they cut likelihood to 3%?",
+        "Are the flood barriers a reduce or a share response?",
+        "What is the largest possible loss with the barriers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00335.mcq-explain-choices": 1,
+    "MCQ-BAR-00335.mcq-concept": 1,
+    "MCQ-BAR-00335.mcq-steps": 1
+  }
+}

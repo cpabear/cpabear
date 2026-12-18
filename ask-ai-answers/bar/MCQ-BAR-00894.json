@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00894",
+  "hash": "f022d8ba8d3d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00894.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,350,000. A proprietary fund's statement of net position must be classified, so current liabilities are everything due within one year: $520,000 + $80,000 + $150,000 + $600,000 = $1,350,000.\n\n**$750,000.** This adds accounts payable, accrued salaries, and accrued interest ($520,000 + $80,000 + $150,000) but leaves out the $600,000 of revenue bonds due June 30, Year 3. A classified statement reports the current portion of long-term debt as a current liability, just as the chapter's water utility shows a current portion of revenue bonds.\n\n**$1,200,000.** This leaves out the $150,000 of accrued interest ($520,000 + $80,000 + $600,000). That is what a governmental fund would do, since it does not report interest on long-term debt before it is due. A proprietary fund uses the accrual basis, so interest owed at year-end is a liability, and because it is payable February 1, Year 3, it is current.\n\n**$1,350,000.** This is the answer: accounts payable $520,000, accrued salaries $80,000, accrued interest $150,000, and the current portion of the revenue bonds $600,000.\n\n**$2,750,000.** This adds the $1,400,000 net pension liability: $1,350,000 + $1,400,000 = $2,750,000. The net pension liability is long-term, with no portion due within one year, so it is noncurrent.\n\nThe rest of the revenue bonds, $9,000,000 - $600,000 = $8,400,000, and the net pension liability are reported as noncurrent liabilities.",
+      "followups": [
+        "Can a proprietary fund list liabilities in order of liquidity?",
+        "What are the airport fund's total noncurrent liabilities?",
+        "Would a governmental fund report the revenue bonds at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00894.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the classified statement of net position that every proprietary fund must present.\n\nThe idea: a proprietary fund uses the economic resources measurement focus and the accrual basis, like a business. So it reports all of its liabilities, short and long term, and it must sort them so readers can see what comes due within the next year.\n\nThe rule: the statement of net position must use a **classified** format, separating current from noncurrent assets and liabilities. The government-wide statement of net position may instead list items in order of liquidity, but proprietary funds do not have that choice. Current liabilities are those due within one year, including the current portion of long-term debt and interest accrued at year-end.\n\nSorting the airport fund's liabilities:\n\n| Liability | Current | Noncurrent |\n|---|--:|--:|\n| Accounts payable | $520,000 | |\n| Accrued salaries | 80,000 | |\n| Accrued interest, payable February 1, Year 3 | 150,000 | |\n| Revenue bonds, $600,000 due June 30, Year 3 | 600,000 | $8,400,000 |\n| Net pension liability | | 1,400,000 |\n| Total | $1,350,000 | $9,800,000 |\n\nTotal current liabilities are $1,350,000. See [Statement of Net Position](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-net-position).",
+      "followups": [
+        "Why must proprietary funds use a classified format?",
+        "How do these liabilities affect net investment in capital assets?",
+        "Where would deferred inflows appear on this statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00894.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the short-term items.** Accounts payable $520,000 and accrued salaries $80,000 are due within a year.\n2. **Add the accrued interest.** A proprietary fund accrues interest, and this $150,000 is payable February 1, Year 3, within a year: current.\n3. **Split the revenue bonds.** $600,000 is due June 30, Year 3, so it is current. The other $9,000,000 - $600,000 = $8,400,000 is noncurrent.\n4. **Classify the net pension liability.** No portion is due within one year, so the $1,400,000 is noncurrent.\n5. **Add the current items.** $520,000 + $80,000 + $150,000 + $600,000 = $1,350,000.\n\nThe answer is $1,350,000.\n\nOn the exam, scan each long-term liability for a piece due within a year. A phrase like \"including $600,000 due\" is a signal to split the item between current and noncurrent.",
+      "followups": [
+        "What if $200,000 of the pension liability were due next year?",
+        "How does the chapter's water utility present its revenue bonds?",
+        "Does the classified format apply to assets too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00894.mcq-explain-choices": 1,
+    "MCQ-BAR-00894.mcq-concept": 1,
+    "MCQ-BAR-00894.mcq-steps": 1
+  }
+}

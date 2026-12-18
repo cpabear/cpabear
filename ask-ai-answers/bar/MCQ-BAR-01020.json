@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01020",
+  "hash": "2cfe04c36fe1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01020.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000,000; $14,000,000. The pension plan has a qualifying trust, so its assets are subtracted: $80,000,000 - $62,000,000 = $18,000,000. The OPEB plan has no trust, so its schedule ends with the total OPEB liability of $14,000,000.\n\n**$18,000,000; $0.** The pension amount is right, but a plan without a trust still has a liability. A pay-as-you-go OPEB plan reports its total OPEB liability, and its RSI shows the changes in that liability.\n\n**$18,000,000; $11,000,000.** This subtracts the $3,000,000 set aside in the general fund: $14,000,000 - $3,000,000 = $11,000,000. Money the board may spend for any purpose is not held in a qualifying trust, so it is not a plan asset and does not reduce the liability.\n\n**$18,000,000; $14,000,000.** This is the answer. The pension schedule is a schedule of changes in the net pension liability, ending at $18,000,000. The OPEB schedule is a schedule of changes in the total OPEB liability, ending at $14,000,000, with a note that no assets are accumulated in a qualifying trust.\n\n**$80,000,000; $14,000,000.** This reports the total pension liability. For a plan administered through a qualifying trust, plan fiduciary net position is subtracted, leaving a net pension liability.",
+      "followups": [
+        "What would qualify the $3,000,000 as plan assets?",
+        "What is the pension plan's funded ratio here?",
+        "Does the OPEB plan need a contribution schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01020.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one rule applied to two plans: only assets in a qualifying trust reduce the liability.\n\nThe idea: a pension or OPEB liability is reduced only by assets committed to paying it for good. A qualifying trust has three features: contributions are irrevocable, the assets are dedicated to paying benefits, and the assets are legally protected from creditors. Assets that meet them are plan fiduciary net position and are subtracted. Anything else, including money the government sets aside on its own, is not.\n\n| Plan | Trust? | Liability in the RSI schedule | Grizzly's amount |\n|---|---|---|---|\n| Pension | Qualifying trust | Net pension liability: total pension liability less plan fiduciary net position | $80,000,000 - $62,000,000 = $18,000,000 |\n| OPEB | None (pay-as-you-go) | Total OPEB liability | $14,000,000 |\n\nThe general fund's $3,000,000 can be spent for any purpose, so it fails the trust test and is not netted. The OPEB RSI is the schedule of changes in the total OPEB liability and related ratios, with a note that no assets are accumulated in a qualifying trust.\n\nSo the pension schedule ends at $18,000,000 and the OPEB schedule at $14,000,000. See [OPEB Schedules (GASB 74 and 75)](/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75).",
+      "followups": [
+        "Would the pension plan also present a contribution schedule?",
+        "What ratio appears in the total OPEB liability schedule?",
+        "What if the OPEB plan moved into a qualifying trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01020.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each plan.** The pension plan is administered through a qualifying trust. The OPEB plan pays premiums as they come due, with no trust.\n2. **Compute the pension liability.** With a trust, subtract plan fiduciary net position: $80,000,000 - $62,000,000 = $18,000,000.\n3. **Test the general fund set-aside.** The board may spend the $3,000,000 for any purpose, so it is neither irrevocable nor dedicated to benefits. It is not a plan asset.\n4. **Report the OPEB liability.** With no trust, there is nothing to subtract: the total OPEB liability, $14,000,000.\n\nThe answer is $18,000,000; $14,000,000.\n\nOn the exam, run the trust test on every pot of money in the stem. Words like \"may spend for any purpose\" keep the money out of the calculation.",
+      "followups": [
+        "What other ratios does the pension schedule show?",
+        "Where does the OPEB sensitivity analysis go?",
+        "Are both schedules built up prospectively?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01020.mcq-explain-choices": 1,
+    "MCQ-BAR-01020.mcq-concept": 1,
+    "MCQ-BAR-01020.mcq-steps": 1
+  }
+}

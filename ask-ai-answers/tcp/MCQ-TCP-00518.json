@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00518",
+  "hash": "c0c9e1180c6f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00518.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. In a liquidating distribution, cash reduces the partner's outside basis first, and the land takes whatever basis is left, whether that is more or less than the partnership's basis in it.\n\n**$30,000.** This is the answer. The $70,000 of cash reduces Riley's $100,000 outside basis to $30,000. The cash does not exceed his basis, so he has no gain, and he received land, so he has no loss. The land takes the remaining $30,000.\n\n**$45,000.** This carries over Bruin's inside basis, the rule for a nonliquidating distribution when enough outside basis remains. In a liquidation, the partner's interest ends, so the land takes all the outside basis left after the cash, here $15,000 less than Bruin's basis.\n\n**$60,000.** This gives the land its FMV as basis, the rule for a corporate liquidation, where the shareholder is taxed on the value received. A partnership liquidation taxes nothing here, so the land takes Riley's remaining outside basis instead.\n\n**$100,000.** This ignores the cash, giving the land all of Riley's outside basis. Cash is applied against outside basis first, so only $30,000 is left for the land.\n\nThe land's $60,000 value is there to tempt the FMV answer. Riley's basis of $30,000 is $30,000 below that value, and the gap is deferred until he sells the land. Because Riley contributed only cash and Bruin has no liabilities, nothing else adjusts the computation.",
+      "followups": [
+        "What if the cash had been $110,000?",
+        "What if Riley had received inventory instead of land?",
+        "Does Bruin recognize gain on distributing the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00518.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partner's basis moves into property received in a partnership liquidation.\n\nThe idea: a partnership liquidation is built for deferral. The partnership recognizes no gain or loss, and the partner usually recognizes none either. Instead, the partner's outside basis follows the assets out: cash uses it up first, dollar for dollar, and the property takes whatever is left. Any appreciation stays locked in the property's basis until the partner sells it.\n\nThe rules:\n\n1. The partner recognizes gain only if cash received exceeds outside basis.\n2. The partner recognizes loss only if he receives nothing but cash, unrealized receivables, and inventory with a total basis below outside basis.\n3. Otherwise, the remaining outside basis becomes the basis of the property received.\n\n| Riley's liquidation | Amount |\n|---|---:|\n| Outside basis | $100,000 |\n| Less: cash | (70,000) |\n| Basis for the land | $30,000 |\n| Bruin's inside basis in the land | $45,000 |\n| Land's FMV | $60,000 |\n\nThe cash is less than Riley's basis, so no gain, and he received land, so no loss. The land takes the remaining $30,000, which is $15,000 below Bruin's basis and $30,000 below the land's value. Compare a corporate liquidation, where the shareholder is taxed on the value received and takes an FMV basis. See [Partnership](/tcp/entity-tax-planning/formation-and-liquidation#partnership).",
+      "followups": [
+        "Why don't the 7-year rules apply to Riley?",
+        "How would liabilities change Riley's computation?",
+        "What if Riley's outside basis were $150,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00518.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for gain.** Cash of $70,000 does not exceed Riley's $100,000 outside basis, so no gain.\n2. **Check for loss.** He received land, not only cash, receivables, and inventory, so no loss.\n3. **Apply the cash to outside basis.** $100,000 - $70,000 = $30,000.\n4. **Give the land the rest.** In a liquidation, the land takes all of the remaining basis: $30,000.\n\nAnswer: $30,000.\n\nOn the exam, when a liquidating distribution is cash plus a single asset such as land, and the cash does not exceed outside basis, the land's inside basis and FMV do not matter. Its basis is simply outside basis minus cash.",
+      "followups": [
+        "What if Riley also got inventory with a $20,000 basis?",
+        "What happens if Riley sells the land for $60,000?",
+        "How would an S corporation liquidation differ for Riley?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00518.mcq-explain-choices": 1,
+    "MCQ-TCP-00518.mcq-concept": 1,
+    "MCQ-TCP-00518.mcq-steps": 1
+  }
+}

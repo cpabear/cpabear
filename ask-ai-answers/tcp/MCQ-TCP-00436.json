@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00436",
+  "hash": "942c98cc9a90",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00436.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,200. Distributions still come before losses, but Dana's election moves losses and deductions ahead of nondeductible expenses, so the losses meet $38,000 of basis.\n\n**$7,200.** This stops at stock basis: $8,000 / $80,000 = 10%, and 10% × $72,000 = $7,200. Losses and deductions in excess of stock basis reduce debt basis, so $8,000 + $30,000 = $38,000 is available.\n\n**$31,500.** This is the result without the election, Exercise 1's answer. The $3,000 of nondeductible expenses would reduce stock basis to $5,000 first, leaving $5,000 + $30,000 = $35,000 for the losses: $35,000 / $80,000 = 43.75%, and 43.75% × $72,000 = $31,500. The election lets the losses come before the nondeductible expenses.\n\n**$34,200.** This is the answer. Stock basis after distributions is $63,000 - $55,000 = $8,000. With the election, the $80,000 of losses and deductions ($72,000 + $8,000) meets $8,000 of stock basis and $30,000 of debt basis, $38,000 in all. $38,000 / $80,000 = 47.5%, and 47.5% × $72,000 = $34,200. The charitable contributions get 47.5% × $8,000 = $3,800.\n\n**$38,000.** This applies all of the basis to the ordinary loss. When basis falls short, it is spread pro rata over every loss and deduction item, including the charitable contributions.\n\nThe $3,000 of nondeductible expenses finds no basis left and carries over to 2027. In effect, the election moves $3,000 of basis from the nondeductible expenses, which can never be deducted, to the loss items.",
+      "followups": [
+        "Why would Dana make this election?",
+        "What happens to the $3,000 carried to 2027?",
+        "Can the election put losses ahead of distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00436.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the ordering rule for S corporation stock basis and the election that changes it.\n\nIn plain English, stock basis is a running balance, and the order of the adjustments decides how much basis is left for losses. Nondeductible expenses, such as penalties and the disallowed half of business meals, can never be deducted, but they still use up basis, and under the default order they use it before losses do. The election swaps those two steps, so more basis goes to items Dana can actually deduct.\n\n| Step | Default order (Reg. §1.1367-1(f)) | With the §1.1367-1(g) election |\n|---|---|---|\n| 1 | Increases | Increases |\n| 2 | Distributions | Distributions |\n| 3 | Nondeductible expenses | Losses and deductions |\n| 4 | Losses and deductions | Nondeductible expenses |\n\nDistributions stay ahead of losses either way.\n\nApplying it: $63,000 - $55,000 = $8,000 of stock basis after distributions. With the election, the $80,000 of losses and deductions meets that $8,000 and the $30,000 of debt basis, $38,000 in all, so $38,000 / $80,000 = 47.5% of each item is allowed: $34,200 of the ordinary loss and $3,800 of the contributions. The $3,000 of nondeductible expenses finds no basis and carries over. Without the election, the answer is the $31,500 in [Exercise 1's solution](/tcp/entity-tax-compliance/reviewing-basis-schedules#solution).",
+      "followups": [
+        "Does the election change whether the distribution is taxed?",
+        "What is Dana's ending debt basis with the election?",
+        "How do the suspended losses come back in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00436.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with stock basis before distributions.** $63,000, after the year's income items.\n2. **Subtract distributions.** $63,000 - $55,000 = $8,000. The distribution is fully tax-free.\n3. **Apply the election.** Losses and deductions come next, ahead of the $3,000 of nondeductible expenses.\n4. **Total the losses and deductions.** $72,000 + $8,000 = $80,000.\n5. **Total the basis available.** Stock $8,000 + debt $30,000 = $38,000.\n6. **Compute the allowed fraction.** $38,000 / $80,000 = 47.5%.\n7. **Apply it to the ordinary loss.** 47.5% × $72,000 = $34,200. (Charitable contributions: 47.5% × $8,000 = $3,800.)\n8. **Finish the order.** Stock and debt basis are both at zero, so the $3,000 of nondeductible expenses carries over to 2027.\n\nAnswer: $34,200.\n\nWrite the four steps of the order down, swap the last two when the stem mentions the election, and the rest is the usual pro rata computation.",
+      "followups": [
+        "How much of the ordinary loss carries forward to 2027?",
+        "What if Dana had no debt basis?",
+        "What if the distribution had been $65,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00436.mcq-explain-choices": 1,
+    "MCQ-TCP-00436.mcq-concept": 1,
+    "MCQ-TCP-00436.mcq-steps": 1
+  }
+}

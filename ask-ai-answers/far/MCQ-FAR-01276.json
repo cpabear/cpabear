@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01276",
+  "hash": "f770a1142235",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01276.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the warranty includes an annual cleaning and inspection of the oven. A warranty that adds a service beyond assuring the product works is a service-type warranty, a separate performance obligation.\n\n**Annual cleaning and inspection.** This is the answer. Cleaning and inspecting the oven are specified tasks beyond fixing defects, a service the customer receives in addition to the assurance that the oven works as agreed. That points to a service-type warranty.\n\n**Required by law.** A warranty the law requires exists to protect customers from defective products, which is assurance. A warranty is more likely service-type when it is not required by law.\n\n**Covers defects at delivery.** Fixing defects that existed when the oven was delivered is exactly what an assurance-type warranty does: it promises the oven works as agreed.\n\n**Lasts 90 days, the industry norm.** A short, customary coverage period suggests assurance. A long coverage period points toward a service-type warranty.\n\n| Feature | Points to |\n|---|---|\n| Specified tasks beyond fixing defects | Service-type |\n| Not required by law | Service-type |\n| Long coverage period | Service-type |\n| Required by law, short, defects only | Assurance-type |\n\nThe difference matters because a service-type warranty takes part of the transaction price and recognizes it over the coverage period, while an assurance-type warranty is a cost accrued at the sale.",
+      "followups": [
+        "How is revenue allocated to a service-type warranty?",
+        "What journal entry accrues an assurance-type warranty?",
+        "Is an extended warranty sold separately always service-type?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01276.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two kinds of warranty under the revenue guidance. Every warranty promises something about the product, but some promise only that it works as agreed, while others add a service on top.\n\nThe rule: an assurance-type warranty assures that the product works as agreed. It is not a separate performance obligation, and its expected cost is accrued as a liability when the product is sold. A service-type warranty is sold separately or provides a service beyond that assurance. It is a separate performance obligation: part of the transaction price is allocated to it and recognized over the coverage period. A warranty is more likely to be service-type if it is not required by law, its coverage period is long, or it promises specified tasks beyond fixing defects.\n\nPolar's ovens come with a warranty included in the price. If it includes an annual cleaning and inspection, it promises specified tasks beyond fixing defects, the clearest sign of a service-type warranty. The other features, coverage required by law, coverage limited to defects at delivery, and a short, customary period, all describe assurance.\n\nSee [Warranties](/far/special-topics-and-transactions/revenue-recognition#warranties).",
+      "followups": [
+        "How much revenue goes to a two-year extended warranty?",
+        "Can one warranty have both assurance and service parts?",
+        "Where are the warranty journal entries shown in the book?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01276.mcq-explain-choices": 1,
+    "MCQ-FAR-01276.mcq-concept": 1,
+    "MCQ-FAR-01276.mcq-remember": 1
+  }
+}

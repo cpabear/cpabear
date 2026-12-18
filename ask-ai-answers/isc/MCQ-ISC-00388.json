@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00388",
+  "hash": "6bfc01424b5d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00388.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Tier 4, Adaptive. Grizzly uses near real-time information to act on its suppliers' risks and shares cybersecurity information constantly, inside the company and with an authorized outside group. Those are the marks CSF 2.0 gives Tier 4 on these two lines.\n\n**Tier 1, Partial.** At Tier 1, an organization is generally unaware of the risks its suppliers bring and may have no process for sharing cybersecurity information. Grizzly tracks 40 key suppliers and acts on every alert, so it is far past this.\n\n**Tier 2, Risk Informed.** At Tier 2, an organization is aware of supplier risks but does not act on them consistently or formally, and it shares information informally. Grizzly acts formally, through written agreements, and its sharing is constant, not informal.\n\n**Tier 3, Repeatable.** This is the strongest distractor. Written agreements that set baseline requirements are a Tier 3 practice, and Grizzly has them. But Tier 3 describes acting through agreements, risk councils, and monitored policies, and sharing information routinely within the organization. Grizzly goes further on both lines: near real-time supplier information and sharing with authorized third parties.\n\n**Tier 4, Adaptive.** This is the answer. At Tier 4, the organization uses real-time or near real-time information to understand and act on supplier risks consistently, and shares cybersecurity information constantly throughout the organization and with authorized third parties. The subscription service, the response to every alert, and the flow to the industry group all fit.\n\nThe gaps in the Recover Function are there to distract. They describe which outcomes Grizzly achieves, which is the job of its Profile, not its Tier.",
+      "followups": [
+        "Why don't the Recover gaps lower Grizzly's Tier?",
+        "What would a Tier 3 company's information sharing look like?",
+        "What is the difference between risk governance and risk management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00388.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how CSF 2.0 describes each Tier in more detail than the one-line summary, using two practices that are easy to observe: how the organization shares cybersecurity information, and how it handles supplier risk.\n\nCSF 2.0 describes each Tier along two lines: cybersecurity risk governance (how the organization sets and applies its risk strategy) and cybersecurity risk management (how it carries out the other five Functions). Within risk management, these two parts change clearly from Tier to Tier:\n\n| Tier | Sharing information | Supplier risk |\n|---|---|---|\n| 1 Partial | May have no process | Generally unaware |\n| 2 Risk Informed | Shared informally | Aware but does not act consistently or formally |\n| 3 Repeatable | Routinely shared throughout the organization | Acts formally: written agreements, risk councils, monitored policies |\n| 4 Adaptive | Constantly shared, inside and with authorized third parties | Uses real-time or near real-time information to act consistently |\n\nGrizzly has the Tier 3 practice of written agreements with baseline requirements, but its near real-time supplier reporting, response to every alert, and constant sharing with an authorized industry group put it in the Tier 4 row on both lines.\n\nTiers and Profiles answer different questions. The Recover gaps in Grizzly's Current Profile are about outcomes, so they do not pull its Tier down. The answer is Tier 4, Adaptive. See [Supplier Risk and Information Sharing Across the Tiers](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#supplier-risk-and-information-sharing-across-the-tiers).",
+      "followups": [
+        "Which CSF Function covers supply chain risk management?",
+        "How would Grizzly close its Recover gaps?",
+        "Can a Tier 4 company still have Profile gaps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00388.mcq-explain-choices": 1,
+    "MCQ-ISC-00388.mcq-concept": 1,
+    "MCQ-ISC-00388.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00728",
+  "hash": "a0b2d0eb92dc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00728.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that equipment and accounts payable are both understated. Polar received the machine and began using it on December 28, Year 1, but recorded nothing until January 6, Year 2, so both the asset and the obligation to pay for it are missing from the December 31 balance sheet.\n\n**Equipment and accounts payable are both correctly stated.** This treats the date the invoice arrived as controlling. Polar received the machine in Year 1, so the asset and the liability both belong in Year 1.\n\n**Equipment is understated, but accounts payable is correct.** This treats the liability as arising only when the invoice arrives. Polar owed the vendor from the moment it received the machine, so accounts payable is understated too.\n\n**Equipment and accounts payable are both overstated.** This reverses the direction. Nothing was recorded in Year 1, so both balances are too low, not too high.\n\n**Equipment and accounts payable are both understated.** This is the answer. Each balance is $90,000 too low. The auditor would also consider depreciation from December 28, the date the machine went into service, which is small here.\n\nPolar's 30-day payment terms are there to distract. When Polar will pay does not change when it became obligated to pay.",
+      "followups": [
+        "How is PP&E cutoff like inventory cutoff?",
+        "Should Polar record any depreciation for Year 1?",
+        "What if the machine had arrived on January 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00728.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests cutoff for PP&E. It follows the same idea as inventory cutoff: assets received before year-end belong in the current year, and the obligation to pay for them goes with them.\n\nWhat decides the period is the event that gives Polar the asset and the obligation, not the paperwork. Polar received and installed the machine on December 28, Year 1, and began using it that day. From then on, Polar had an asset and owed the vendor $90,000. The invoice's late arrival on January 6, Year 2, changed when Polar recorded the purchase, not when the purchase happened.\n\nSo at December 31, Year 1, Polar should have reported $90,000 more equipment and $90,000 more accounts payable. Because both sides of the entry were left out, both balances are understated by the same amount. The balance sheet still balances, which is part of why a cutoff error like this is easy to miss.\n\nPolar's payment terms do not matter. The auditor would also consider a few days of depreciation from the date the machine went into service, which is small here. See [Impairment, Cutoff, and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#impairment-cutoff-and-disclosure).",
+      "followups": [
+        "How would a disposal near year-end be tested for cutoff?",
+        "Does this error change Polar's Year 1 net income?",
+        "What if the invoice arrived before the machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00728.mcq-explain-choices": 1,
+    "MCQ-AUD-00728.mcq-concept": 1,
+    "MCQ-AUD-00728.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00275",
+  "hash": "36508e2dfc1e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00275.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700,000. A consolidated return includes each member's taxable income in full, whatever share outsiders own, and intercompany interest cancels out by itself: $500,000 + $200,000 = $700,000.\n\n**$670,000.** This includes only 85% of Den Builders' income: $500,000 + 85% × $200,000 = $670,000. That is how consolidated financial statements would split income with a noncontrolling interest. A consolidated return has no noncontrolling interest, so an 85%-owned member is included in full.\n\n**$675,000.** This removes Grizzly's $25,000 of interest income but keeps Den Builders' $25,000 deduction: $700,000 - $25,000 = $675,000. Intercompany interest needs no adjustment, because the income and the deduction offset in the same year.\n\n**$700,000.** This is the answer: both members' taxable incomes, in full, with no adjustment for the intercompany interest.\n\n**$725,000.** This adds back Den Builders' $25,000 deduction but keeps Grizzly's interest income: $700,000 + $25,000 = $725,000. Removing only one side of an intercompany payment misstates CTI.\n\nThe 15% held by unrelated individuals matters only for whether Den Builders is a member. Grizzly's 85% passes the 80% test, so Den Builders is in, and it is in fully.",
+      "followups": [
+        "What if Grizzly owned only 75% of Den Builders?",
+        "Does intercompany rent work the same way as interest?",
+        "What tax does the group pay on $700,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00275.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two features of the consolidated computation that differ from consolidated financial statements.\n\nThe idea: CTI starts with the members' separate taxable incomes, added up. A payment from one member to another is income to one and a deduction to the other, so the two simply cancel in the total. And because the 80% test decides who is in, a member that passes it is in all the way: there is no carve-out for outside owners.\n\nThe rules:\n\n1. Each member's separate taxable income is included in full. There is no noncontrolling interest: a subsidiary that is 85% owned is included in full.\n2. Intercompany interest, rent, and service fees need no adjustment, because the income and deduction offset. The adjustments in this step are for intercompany gains and losses on property and for intercompany dividends.\n\n| | Amount |\n|---|---:|\n| Grizzly's taxable income (includes $25,000 of interest from Den Builders) | $500,000 |\n| Den Builders' taxable income (after deducting the $25,000) | 200,000 |\n| Adjustment for the intercompany interest | 0 |\n| CTI | $700,000 |\n\nThe interest raised Grizzly's income by $25,000 and lowered Den Builders' by $25,000, so the total is the same as if the loan never existed. See [The Order of the Computation](/tcp/entity-tax-compliance/consolidated-returns#the-order-of-the-computation).",
+      "followups": [
+        "How would an intercompany land sale be adjusted?",
+        "Why does the tax return have no noncontrolling interest?",
+        "Are intercompany dividends included in CTI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00275.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm Den Builders is a member.** Grizzly owns 85% of the vote and value, above 80%.\n2. **Start with each member's separate taxable income.** Grizzly $500,000; Den Builders $200,000.\n3. **Include each in full.** A consolidated return has no noncontrolling interest, so the 15% held by individuals does not reduce Den Builders' $200,000.\n4. **Look for intercompany adjustments.** The $25,000 of interest is in Grizzly's income and in Den Builders' deductions. The two offset, so no adjustment is needed.\n5. **Add.** $500,000 + $200,000 = $700,000.\n\nThe answer is $700,000.\n\nOn the exam, adjust for intercompany interest, rent, or fees only if a figure includes one side without the other. When both members' figures already reflect the payment, leave them alone.",
+      "followups": [
+        "Is the intercompany interest ignored for the §163(j) limit?",
+        "What are the four steps in computing CTI?",
+        "How do the tax rules defer an intercompany gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00275.mcq-explain-choices": 1,
+    "MCQ-TCP-00275.mcq-concept": 1,
+    "MCQ-TCP-00275.mcq-steps": 1
+  }
+}

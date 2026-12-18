@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00287",
+  "hash": "997ad2cd4f46",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00287.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0.78. A conversion under the original terms moves the bonds' $1,500,000 carrying amount from debt to equity. Debt becomes $5,000,000 - $1,500,000 = $3,500,000, equity becomes $3,000,000 + $1,500,000 = $4,500,000, and $3,500,000 ÷ $4,500,000 = 0.78.\n\n**0.44.** This divides the remaining debt by total capital: $3,500,000 ÷ ($3,500,000 + $4,500,000) = $3,500,000 ÷ $8,000,000. That is the debt-to-total-capital ratio. Debt-to-equity divides by equity alone.\n\n**0.78.** This is the answer.\n\n**1.17.** This removes the bonds from debt but does not add them to equity: $3,500,000 ÷ $3,000,000. Conversion credits common stock and additional paid-in capital for the bonds' carrying amount, so equity rises by the same $1,500,000 that debt falls.\n\n**1.67.** This is the ratio before conversion, $5,000,000 ÷ $3,000,000. Converting the bonds moves $1,500,000 from debt to equity.\n\nThe share price is there to distract. The 60,000 shares are worth 60,000 × $30 = $1,800,000, but a conversion under the original terms is recorded at the bonds' carrying amount, so the market value enters neither the entry nor the ratio.",
+      "followups": [
+        "What journal entry records the conversion?",
+        "How does conversion affect times interest earned?",
+        "What is the conversion price per share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00287.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how converting debt to equity changes the capital structure.\n\nWhen bondholders convert, part of the company's financing changes from debt to equity at once, with no cash changing hands. Debt falls and equity rises by the same amount, so the debt-to-equity ratio drops on both counts.\n\nThe rule under U.S. GAAP: a conversion under the bonds' original terms is recorded at the bonds' carrying amount. The debt is removed, and the same amount is credited to common stock and additional paid-in capital, with no gain or loss. The market value of the shares issued does not enter the entry. The question gives no par value, so one equity line shows the effect:\n\n```journal\nDr. Convertible bonds payable[l] 1,500,000\nCr. Common stock and additional paid-in capital[e] 1,500,000\n```\n\n| | Before | After |\n|---|--:|--:|\n| Debt | $5,000,000 | $3,500,000 |\n| Equity | $3,000,000 | $4,500,000 |\n| Debt-to-equity | 1.67 | 0.78 |\n\nThe shares' $1,800,000 market value (60,000 × $30) plays no part. Other measures move too: interest on the bonds stops, so times interest earned and net income rise, while EPS can move either way, because earnings are now spread over 60,000 more shares. See [Converting Debt to Equity](/bar/business-analysis-prospective/capital-structure#converting-debt-to-equity).",
+      "followups": [
+        "When does conversion dilute EPS?",
+        "Why is there no gain or loss on conversion?",
+        "What would debt-to-total capital be after conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00287.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount that moves.** A conversion under the original terms is recorded at the bonds' carrying amount, here their $1,500,000 face value.\n2. **Reduce debt.** $5,000,000 - $1,500,000 = $3,500,000.\n3. **Increase equity.** $3,000,000 + $1,500,000 = $4,500,000.\n4. **Compute the ratio.** $3,500,000 ÷ $4,500,000 = 0.78.\n5. **Leave out the market value.** 60,000 shares × $30 = $1,800,000, but market value does not enter the entry.\n\nThe answer is 0.78, down from $5,000,000 ÷ $3,000,000 = 1.67.\n\nOn the exam, remember that a conversion changes both the numerator and the denominator of debt-to-equity: move the carrying amount out of one and into the other.",
+      "followups": [
+        "What if only half the bonds converted?",
+        "What if the bonds were carried at a discount?",
+        "What if Grizzly's equity were $5,000,000 before conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00287.mcq-explain-choices": 1,
+    "MCQ-BAR-00287.mcq-concept": 1,
+    "MCQ-BAR-00287.mcq-steps": 1
+  }
+}

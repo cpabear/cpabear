@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00976",
+  "hash": "d464c2392b9c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00976.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. Consolidation lowers 2026 taxable income in two ways here: it defers Bear Co.'s profit on goods still in Cub Supply's inventory, and it lets Cub Supply's capital gain absorb part of Bear Co.'s capital loss.\n\n**$20,000.** This counts only the capital loss absorbed. Filed separately, Bear Co. cannot use its capital loss, and Cub Supply pays tax on its $20,000 gain. Consolidated, the gain and $20,000 of the loss offset. But the $50,000 inventory profit is also deferred, because all those goods are still in the group.\n\n**$50,000.** This counts only the inventory deferral and misses the capital netting. Capital gains and losses are netted on group totals, so Cub Supply's gain absorbs $20,000 of Bear Co.'s loss.\n\n**$70,000.** This is the answer. Separate returns: Bear Co. $400,000 and Cub Supply $100,000 + $20,000 = $120,000, a total of $520,000. Consolidated: ordinary income $400,000 + $100,000 - $50,000 = $450,000, and capital items $20,000 - $30,000 = a $10,000 net loss, which is not deductible. CTI is $450,000, $70,000 lower.\n\n**$80,000.** This deducts all $30,000 of Bear Co.'s capital loss. Even in a consolidated group, capital losses offset only capital gains. The group has $20,000 of capital gain, so $10,000 of the loss is still carried to other years.\n\n| Piece | Reduction |\n|---|---:|\n| Deferred inventory profit | $50,000 |\n| Capital loss absorbed by Cub Supply's gain | $20,000 |\n| Total | $70,000 |\n\nMost of this is timing: the $50,000 comes back when Cub Supply sells the goods, and on separate returns Bear Co. could have carried its capital loss to other years.",
+      "followups": [
+        "What tax saving does the $70,000 represent?",
+        "What if Cub Supply had an operating loss instead?",
+        "Would the intercompany sale profit ever be taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00976.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what consolidation changes compared with separate returns.\n\n**The idea.** On separate returns, each corporation lives with its own results: a capital loss with no capital gains of its own sits unused, and a profit on a sale to an affiliate is taxed at once. A consolidated return looks at the group as one corporation, so the members' items offset each other and sales inside the group are deferred.\n\n**The rule.** In the consolidated computation, intercompany gains are deferred until the property leaves the group, and items such as capital gains and losses are netted on group totals. Capital losses still offset only capital gains. The chapter's worked case shows the same pieces: deferred intercompany gains, a member's loss used now, a capital loss absorbed by the group's gains, and a different charitable deduction. Most of the difference is timing.\n\n**Applied here.** Separately, Bear Co. reports $400,000 (its $30,000 capital loss is unusable) and Cub Supply $120,000, for $520,000. Consolidated, the $50,000 profit on goods still in Cub Supply's inventory is deferred, leaving $450,000 of ordinary income, and Cub Supply's $20,000 capital gain absorbs $20,000 of Bear Co.'s capital loss, leaving a $10,000 net capital loss that carries over. CTI is $450,000, a reduction of $70,000.\n\nSee [What Consolidation Changed](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#what-consolidation-changed).",
+      "followups": [
+        "Why is most of the difference only timing?",
+        "How would a dividend from Cub Supply compare?",
+        "What happens to the remaining $10,000 capital loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00976.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate returns.** Bear Co.: $400,000 (net capital loss not deductible). Cub Supply: $100,000 + $20,000 = $120,000. Total: $520,000.\n2. **Consolidated ordinary income.** $400,000 + $100,000 - $50,000 deferred profit = $450,000.\n3. **Consolidated capital items.** $20,000 - $30,000 = ($10,000), a net capital loss, not deductible.\n4. **CTI.** $450,000 + $0 = $450,000.\n5. **Difference.** $520,000 - $450,000 = $70,000.\n\nConsolidation lowers taxable income by $70,000. On the exam, compute both sides in full rather than guessing which pieces change.",
+      "followups": [
+        "What is the tax saving at 21%?",
+        "What if Cub Supply had sold half the goods?",
+        "How would a larger capital gain change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00976.mcq-explain-choices": 1,
+    "MCQ-TCP-00976.mcq-concept": 1,
+    "MCQ-TCP-00976.mcq-steps": 1
+  }
+}

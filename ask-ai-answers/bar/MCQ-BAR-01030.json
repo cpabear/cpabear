@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01030",
+  "hash": "d72f0213b351",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01030.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A column for each major component unit and one column for the nonmajor units.\" Under GASB 103, each major component unit gets its own column in the government-wide statements unless that would reduce readability, and nonmajor component units are aggregated in a single column. Grizzly's statement of net position therefore shows three component unit columns: the hospital authority, the airport authority, and the library foundation and parking authority together.\n\n**A column for each major component unit and one column for the nonmajor units.** This is the answer. Both authorities are major, and Grizzly has determined that separate columns would not hurt readability, so each gets its own column. The two nonmajor units share one.\n\n**A column for each of the four component units, whether major or not.** Separate presentation is required only for major component units. The library foundation and the parking authority are nonmajor, so they are combined in one column rather than shown one by one.\n\n**One column for all four units, with condensed statements of the major units in the notes.** This was one of the options under GASB 34, which let a government present major component unit information in the government-wide statements, in combining statements, or in condensed form in the notes. GASB 103 removed the notes option, so it is no longer available.\n\n**One column for all four units, with combining statements after the fund statements.** Combining statements of the major component units are the fallback when separate columns would reduce the readability of the government-wide statements. Grizzly has determined that they would not, so the major units get their own columns instead.\n\nWhatever the layout, discretely presented component units appear only in the government-wide statements, never in the fund financial statements.",
+      "followups": [
+        "How does the statement of activities show these component units?",
+        "What makes a component unit major?",
+        "Do the component units appear in the county's fund statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01030.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 103 changed the presentation of discretely presented component units.\n\nThe idea: a discretely presented component unit is part of the reporting entity, but it is not the primary government, so the government-wide statements show it apart from the primary government, in columns to the right of the primary government total. The question is how much detail readers get. GASB 103 answers: the units that matter most, the major ones, are shown individually on the face of the statements, and the rest are summed.\n\nThe rule:\n\n- Each **major** component unit gets its own column in the government-wide statement of net position and statement of activities, unless that would reduce readability.\n- If separate columns would reduce readability, **combining statements** of the major component units follow the fund financial statements instead.\n- **Nonmajor** component units are aggregated in a single column.\n- Condensed statements in the notes, an option under GASB 34, are no longer allowed.\n\n| Grizzly's component unit | Major? | Presentation |\n|---|---|---|\n| Hospital authority | Yes | Its own column |\n| Airport authority | Yes | Its own column |\n| Library foundation | No | Shared nonmajor column |\n| Parking authority | No | Shared nonmajor column |\n\nBecause Grizzly has determined that separate columns would not reduce readability, the fallback to combining statements does not apply, and the statement of net position shows three component unit columns. That is why the answer is a column for each major unit and one for the nonmajor units. See [Discretely Presented Component Units](/bar/governmental-financial-statements/financial-reporting-entity#discretely-presented-component-units).",
+      "followups": [
+        "When would Grizzly use combining statements instead?",
+        "How is a blended component unit presented differently?",
+        "Where is a fiduciary component unit reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01030.mcq-explain-choices": 2,
+    "MCQ-BAR-01030.mcq-concept": 2,
+    "MCQ-BAR-01030.mcq-remember": 2
+  }
+}

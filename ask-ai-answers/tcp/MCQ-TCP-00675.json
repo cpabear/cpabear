@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00675",
+  "hash": "a24898ce72a3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00675.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Polar recognizes the $40,000 of cash boot in the exchange and the $20,000 of insurance proceeds it did not reinvest.\n\n**$20,000.** This taxes only the insurance proceeds not reinvested and overlooks the $40,000 of cash Polar received in the exchange. Cash received in a like-kind exchange is boot, and it triggers gain up to the realized gain.\n\n**$60,000.** This is the answer. In the exchange, Polar realizes $260,000 + $40,000 - $100,000 = $200,000 and recognizes the lesser of the $40,000 of boot or that gain: $40,000. In the fire, it realizes $400,000 - $150,000 = $250,000 and recognizes the lesser of that gain or the $400,000 - $380,000 = $20,000 not reinvested: $20,000. The total is $40,000 + $20,000 = $60,000.\n\n**$220,000.** This treats the exchange as fully taxable because Polar received cash, $200,000, and adds the $20,000 from the fire. Boot triggers gain only to the extent of the boot.\n\n**$450,000.** This is the total realized gain on both transactions, $200,000 + $250,000, as if neither deferral applied.\n\nPolar defers $160,000 on the exchange and $230,000 on the fire, $390,000 in all.",
+      "followups": [
+        "What if Polar had not elected §1033 for the fire?",
+        "What if the new warehouse had cost $420,000?",
+        "Which of the two deferrals needed an election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00675.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This review question puts the two main nonrecognition rules side by side. Both defer gain, but each has its own test for how much is taxed now.\n\nIn a like-kind exchange, gain is recognized to the extent of net boot received: the cash or other non-like-kind property the taxpayer takes out of the deal. In an involuntary conversion, gain is recognized to the extent the proceeds are not reinvested in replacement property. Either way, recognized gain can never exceed the realized gain, and the deferred gain stays in the replacement's basis.\n\n| | Like-kind exchange | Fire (§1033 elected) |\n|---|---|---|\n| Realized gain | $260,000 + $40,000 - $100,000 = $200,000 | $400,000 - $150,000 = $250,000 |\n| Taxed now to the extent of | Net boot received: $40,000 | Proceeds not reinvested: $20,000 |\n| Recognized gain | $40,000 | $20,000 |\n| Deferred gain | $160,000 | $230,000 |\n| Basis of replacement | $100,000 - $40,000 + $40,000 = $100,000 | $380,000 - $230,000 = $150,000 |\n\nPolar's total recognized gain is $40,000 + $20,000 = $60,000. See [Comparing the Three Outcomes](/tcp/property-transactions/nontaxable-disposition-of-assets#comparing-the-three-outcomes).",
+      "followups": [
+        "What if Polar had received land worth $300,000 and no cash?",
+        "When does Polar's warehouse replacement period end?",
+        "Why is the new land's basis the same as the old?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00675.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Exchange, realized gain.** $260,000 + $40,000 - $100,000 = $200,000.\n2. **Exchange, recognized gain.** The lesser of $40,000 of cash boot or $200,000 = $40,000.\n3. **Fire, realized gain.** $400,000 - $150,000 = $250,000.\n4. **Fire, proceeds not reinvested.** $400,000 - $380,000 = $20,000.\n5. **Fire, recognized gain.** The lesser of $250,000 or $20,000 = $20,000.\n6. **Add them.** $40,000 + $20,000 = $60,000.\n7. **Check what is deferred.** Exchange: $200,000 - $40,000 = $160,000. Fire: $250,000 - $20,000 = $230,000. Recognized plus deferred, $60,000 + $390,000, equals the $450,000 realized in all.\n\nAnswer: $60,000.\n\nKeep each transaction in its own column. The exchange's test is boot; the fire's test is proceeds not reinvested, and mixing them up produces the wrong totals.",
+      "followups": [
+        "What if the insurance had been only $140,000?",
+        "What is Polar's basis in the replacement warehouse?",
+        "What if Polar had paid $40,000 in the exchange instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00675.mcq-explain-choices": 2,
+    "MCQ-TCP-00675.mcq-concept": 2,
+    "MCQ-TCP-00675.mcq-steps": 2
+  }
+}

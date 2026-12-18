@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00621",
+  "hash": "8057603cd35e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00621.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 93. When one sample serves several attributes, each attribute's required size is determined separately, and one sample serves them all only if it is as large as the largest requirement. The price check needs 93 invoices.\n\n**29.** This is enough for credit approval only. The shipping document needs 59 invoices and the price check 93, so a sample of 29 would give those attributes less assurance than planned.\n\n**61.** This averages the three sizes: (29 + 59 + 93) ÷ 3 = 181 ÷ 3 = 60.3, rounded up to 61. The price check would then be tested with 93 - 61 = 32 fewer items than it requires.\n\n**93.** This is the answer. Each invoice in the sample is examined for all three attributes, so 93 invoices meet the price check's requirement and give credit approval and the shipping document more items than they need. The extra coverage costs little, because the invoices are already pulled.\n\n**181.** This adds the three sizes, 29 + 59 + 93 = 181, as if each attribute needed its own invoices. One sample serves all three, because every invoice is examined for every attribute.\n\nThe 24,000 invoices are in the stem to distract: for a population this large, population size has little effect on the sample size.",
+      "followups": [
+        "Why do the three attributes need different sample sizes?",
+        "What happens if the price check finds deviations?",
+        "When would population size affect the sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00621.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to size one sample that serves several attributes. Because pulling documents is the costly part of a test of controls, the auditor examines each selected document for every attribute at once. But each attribute has its own tolerable and expected deviation rates, so each calls for its own sample size.\n\nThe rule: one sample can serve all the attributes only if it is as large as the largest size any attribute requires. A smaller sample shortchanges the most demanding attribute; adding the sizes double counts, since every document is examined for every attribute anyway.\n\n| Attribute | Required size at 95% confidence | Covered by a sample of 93? |\n|---|---:|---|\n| Credit approval | 29 | Yes, with room to spare |\n| Shipping document | 59 | Yes, with room to spare |\n| Price check | 93 | Yes, exactly |\n\nThe chapter's figures show how such differences arise. At 95% confidence with no deviations expected, a 10% tolerable rate needs 29 items and a 5% tolerable rate needs 59; keeping the 5% tolerable rate and expecting a 1% deviation rate raises the size to 93.\n\nPopulation size barely matters for a population as large as Grizzly's 24,000 invoices. So the smallest sample that lets the auditor evaluate all three attributes as planned is 93, and each attribute is then evaluated on its own. See [Testing Several Attributes With One Sample](/aud/audit-sampling/sampling-for-tests-of-controls#testing-several-attributes-with-one-sample).",
+      "followups": [
+        "How is each attribute evaluated after testing?",
+        "Why does expecting deviations raise the sample size?",
+        "Can one invoice be a deviation for two attributes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00621.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each attribute's required size.** Credit approval 29, shipping document 59, price check 93.\n2. **Recall how one sample covers several attributes.** Each selected invoice is examined for all three, so the sample must meet every attribute's requirement at once.\n3. **Take the largest requirement.** The largest of 29, 59, and 93 is 93.\n4. **Rule out the shortcuts.** Averaging gives 181 ÷ 3 = 60.3, rounded up to 61, which is short of the 93 the price check needs. Adding gives 29 + 59 + 93 = 181, which double counts invoices that are examined for every attribute anyway.\n5. **Set aside the population size.** For 24,000 invoices, population size has little effect.\n\nThe auditor examines 93 invoices.\n\nOn the exam, when one sample serves several attributes, the answer is the largest single requirement, never a sum or an average.",
+      "followups": [
+        "What if the auditor tested only 59 invoices?",
+        "How would 90% confidence change these sizes?",
+        "Why does the 24,000-invoice population barely matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00621.mcq-explain-choices": 1,
+    "MCQ-AUD-00621.mcq-concept": 1,
+    "MCQ-AUD-00621.mcq-steps": 1
+  }
+}

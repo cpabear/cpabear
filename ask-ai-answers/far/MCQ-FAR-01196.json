@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01196",
+  "hash": "d39d8be48253",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01196.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. When a claim has been asserted and the company is associated with the site, an unfavorable outcome is presumed probable, and a range with no best estimate is accrued at its minimum.\n\n**$0.** This waits for the state's bill or the start of the cleanup. Neither is needed. The state has asserted a claim, and Grizzly sent waste to the site, so a loss is presumed probable at December 31, Year 1. The engineering studies give a reasonable estimate as a range, so both conditions for accrual are met now, years before any payment.\n\n**$200,000.** The loss is presumed probable, and no amount in $200,000 to $500,000 is a better estimate than any other, so Grizzly accrues the minimum. The note discloses a reasonably possible additional loss of up to $500,000 - $200,000 = $300,000.\n\n**$350,000.** This is the midpoint of the range. A midpoint is never accrued just because it is in the middle. With no best estimate, the accrual is the minimum.\n\n**$500,000.** This accrues the top of the range, the most Grizzly could owe. The top is accrued only if it is the best estimate. Here it marks the end of the reasonably possible additional loss that Grizzly discloses.\n\nThe timing of the cleanup does not delay the accrual, and because the payment schedule is not fixed, the $200,000 is not discounted.",
+      "followups": [
+        "What does being associated with the site mean?",
+        "What if another responsible party were insolvent?",
+        "What if studies later named $300,000 as the best estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01196.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an environmental remediation liability is recognized, and how a range is measured.\n\nThe idea: a company that sent waste to a contaminated site rarely escapes the cleanup bill once the government names it. So the rules presume an unfavorable outcome rather than let the company wait for a final bill.\n\nThe rule (ASC 410-30, applying ASC 450):\n\n- A remediation liability is accrued when a loss is probable and can be reasonably estimated.\n- When a claim has been asserted, or is probable of assertion, and the company is **associated with the site** (it owned or operated the site, or sent or carried hazardous waste there), an unfavorable outcome is **presumed probable**. Being named a potentially responsible party usually settles the question.\n- The estimate often starts as a range. The best estimate is accrued, or the minimum when no amount is better than any other.\n\nApplied to Grizzly: the state has named Grizzly a potentially responsible party and asserted a claim, and Grizzly sent waste to the site, so the loss is presumed probable. The engineering studies give a range of $200,000 to $500,000 with no best estimate, so Grizzly accrues $200,000 and discloses up to $300,000 more. That the state has not billed Grizzly, and that the cleanup starts in Year 3, does not delay the accrual.\n\nThe chapter covers this in [Environmental Remediation Liabilities](/far/liabilities/contingencies-and-commitments#environmental-remediation-liabilities).",
+      "followups": [
+        "Are responsible parties jointly and severally liable?",
+        "Is a remediation liability ever discounted?",
+        "How does Grizzly record the accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01196.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the presumption.** A claim has been asserted, and Grizzly sent waste to the site, so an unfavorable outcome is presumed probable.\n2. **Check estimability.** The studies give a range, $200,000 to $500,000, which is a reasonable estimate.\n3. **Pick the amount.** No best estimate, so accrue the minimum: $200,000.\n4. **Ignore the timing facts.** No bill yet and a Year 3 start do not delay a probable, estimable loss.\n5. **Set up the disclosure.** Possible additional loss: $500,000 - $200,000 = $300,000.\n\nThe answer is $200,000. On the exam, the words \"named a potentially responsible party\" should trigger the presumption right away; then it is an ordinary range problem.",
+      "followups": [
+        "What if the studies named $350,000 as most likely?",
+        "Would an insurer's acceptance change the liability?",
+        "What costs go into the remediation estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01196.mcq-explain-choices": 1,
+    "MCQ-FAR-01196.mcq-concept": 1,
+    "MCQ-FAR-01196.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00204",
+  "hash": "a66abbaca539",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00204.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $69,000. Ending cash is beginning cash plus collections less cash payments: $40,000 + $329,000 - $240,000 - $60,000 = $69,000.\n\n**$59,000.** This deducts the full $70,000 of operating expenses: $40,000 + $329,000 - $240,000 - $70,000. Depreciation is an expense but not a cash payment, so only $60,000 leaves the bank.\n\n**$69,000.** This is the answer. Collections are 70% × $350,000 = $245,000 from August sales plus 28% × $300,000 = $84,000 from July sales, $329,000 in all. Purchases are 60% of September sales, 60% × $400,000 = $240,000, paid in August. Cash operating expenses are $70,000 - $10,000 = $60,000.\n\n**$75,000.** This collects 30% of July's sales, $90,000, by including the 2% that is never collected: $40,000 + $335,000 - $240,000 - $60,000. Uncollectible sales never appear as receipts.\n\n**$99,000.** This bases August's purchases on August's sales: 60% × $350,000 = $210,000, so $40,000 + $329,000 - $210,000 - $60,000. Panda buys in August for September's sales, so August purchases are $240,000.",
+      "followups": [
+        "What would September's collections be?",
+        "Where does the uncollectible 2% appear in the budgets?",
+        "What if Panda paid for purchases the following month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00204.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests three timing rules of the cash budget at once: the collection lag, purchases made for next month's sales, and noncash expenses.\n\nThe idea is that a cash budget tracks money moving through the bank, not revenue and expense. Each line answers a timing question:\n\n| Line | Rule | August amount |\n|---|---|--:|\n| Collections, August sales | 70% in the month of sale | $245,000 |\n| Collections, July sales | 28% in the following month | 84,000 |\n| Purchases | 60% of next month's (September's) sales, paid when bought | (240,000) |\n| Cash operating expenses | $70,000 less $10,000 of depreciation | (60,000) |\n\nThe 2% of sales never collected appears in the budgeted income statement as bad debt expense, but never as a receipt. Depreciation reduces income but is not a cash payment, so it is left out of disbursements. And because Panda buys a month ahead, August's payment is for the goods it will sell in September.\n\nEnding cash is $40,000 + $245,000 + $84,000 - $240,000 - $60,000 = $69,000. See [Worked Example: Bear Co. Cash Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#worked-example-bear-co-cash-budget).",
+      "followups": [
+        "Why is depreciation left out of disbursements?",
+        "What did Panda pay for purchases in July?",
+        "How does bad debt expense differ from collections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00204.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Collect from August sales.** 70% × $350,000 = $245,000.\n2. **Collect from July sales.** 28% × $300,000 = $84,000. Total collections: $245,000 + $84,000 = $329,000.\n3. **Find purchases paid in August.** August buys for September: 60% × $400,000 = $240,000.\n4. **Find cash operating expenses.** $70,000 - $10,000 of depreciation = $60,000.\n5. **Compute ending cash.** $40,000 + $329,000 - $240,000 - $60,000 = $69,000.\n\nThe answer is $69,000.\n\nOn the exam, label each percentage with the month it comes from before multiplying. \"Next month's sales\" for purchases and \"the following month\" for collections point in opposite directions.",
+      "followups": [
+        "What if depreciation were $15,000 of the $70,000?",
+        "Would a $75,000 minimum balance require borrowing?",
+        "How would August look in a cash budget summary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00204.mcq-explain-choices": 1,
+    "MCQ-BAR-00204.mcq-concept": 1,
+    "MCQ-BAR-00204.mcq-steps": 1
+  }
+}

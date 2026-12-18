@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01370",
+  "hash": "24a7c7b70480",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01370.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is forecasting sales for a 20,000-square-foot store staffed as usual. Under multicollinearity, a model's individual coefficients are unreliable, but its predictions remain reasonable as long as the drivers keep moving together as they did in the data.\n\n**Adding staff without enlarging the store.** This asks for the separate effect of staffing, which is exactly what the model cannot measure. In the data, staff and floor space rise together at about one employee per 1,000 square feet, so the model has almost no cases where one changed and the other did not. The negative employee coefficient is a symptom of that, not evidence that staff lower sales.\n\n**Floor space has no reliable effect.** The low t statistic does not mean floor space is unimportant. Taken together, the two drivers explain 88% of the variation in sales; the model just cannot split that effect between them, so each one looks insignificant on its own.\n\n**Which matters more, floor space or staffing.** Ranking the drivers requires comparing their separate coefficients, and those are what multicollinearity makes unreliable. They can even swing sharply if a few stores are added or dropped.\n\n**Forecasting a 20,000-square-foot store staffed as usual.** A store staffed at the usual ratio, with about 20 employees, looks like the stores in the data: its drivers move together the same way, and its size is within the range of 8,000 to 30,000 square feet. The model's overall fit applies, so the forecast is reasonable.\n\nTo learn what staffing alone does, Sun Bear would need data in which staff and space vary independently, such as a test in a few stores; otherwise it can drop one driver or combine the two.",
+      "followups": [
+        "How would combining the two drivers into one help?",
+        "What are the symptoms of multicollinearity in an output?",
+        "Would dropping the employee driver lower R Square much?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01370.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests multicollinearity: what happens to a regression when two drivers move together, and which uses of the model survive it.\n\nThe idea: a regression works out each driver's coefficient from the times that driver changes while the others do not. When two drivers almost always rise and fall together, the data give it almost nothing to go on, so it cannot tell their effects apart.\n\nThe rules:\n\n- **Symptoms.** R Square is high and the model fits well, yet the correlated drivers have large standard errors and low t statistics, and their coefficients can take signs that make no business sense or swing when a few observations change.\n- **What survives.** Predictions remain reasonable as long as the drivers keep moving together as they did in the data.\n- **What does not.** Any one coefficient, such as the effect of changing one driver alone.\n- **Remedies.** Drop one driver, combine them into a single measure, or gather data in which they move independently.\n\nSun Bear's output shows every symptom: R Square of 0.88, t statistics below 1.5, and a negative coefficient on employees. The cause is its staffing rule of about one employee per 1,000 square feet. So the model can forecast a 20,000-square-foot store staffed the usual way, but it cannot say what adding staff alone would do or which driver matters more.\n\nSee [Drivers That Move Together: Multicollinearity](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#drivers-that-move-together-multicollinearity).",
+      "followups": [
+        "How is multicollinearity different from extrapolation?",
+        "Why did Bear Co.'s model avoid this problem?",
+        "Could Sun Bear test staffing in a few stores?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01370.mcq-explain-choices": 1,
+    "MCQ-BAR-01370.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00445",
+  "hash": "5bc2ef6c0455",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00445.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is maintaining access. A new administrator account with an ordinary-looking name and a hidden remote-access program exist to keep the attacker's way in after the original door is closed, and they did: the password reset did not lock the attacker out.\n\n**Gaining access.** The attacker gained access earlier, by signing in with the phished employee's password. The new account and the hidden program came afterward and serve a different purpose.\n\n**Escalation of privileges.** The attacker escalated privileges when the unpatched flaw gave the account administrator rights. Creating a second administrator account and installing a backdoor uses those rights, but its purpose is to keep access, not to gain more rights.\n\n**Maintaining access.** This is the answer. The chapter describes maintaining access as installing backdoors, rootkits, or new accounts so the access survives reboots and password changes. The help desk's password reset the next day closed the original way in, but the attacker could still get in through the new account and the hidden program.\n\n**Network exploitation.** Network exploitation is moving through the network to reach other systems and the data the attacker wants, then taking or damaging it. The new account and program reach nothing new; they preserve the foothold the attacker already has.\n\nThe sequence in the stem maps onto the blueprint's stages: the phished password is gaining access, the unpatched flaw is escalation of privileges, and the account and program are maintaining access. That is why resetting a compromised password is not enough after an intrusion: responders must also look for new accounts and other ways the attacker kept a way in.",
+      "followups": [
+        "Which Kill Chain steps match maintaining access?",
+        "Why isn't a password reset enough after an intrusion?",
+        "What happens in the covering tracks stage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00445.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the blueprint's stages of a cyber-attack. A serious attack is not one event; it unfolds in stages, and each stage is a chance for the defender to detect and stop it.\n\n| Stage | What the attacker does |\n|---|---|\n| Reconnaissance | Gathers information about the target |\n| Gaining access | Gets into a system through a vulnerability, stolen credentials, or a tricked user |\n| Escalation of privileges | Moves from an ordinary account to administrator-level access |\n| Maintaining access | Installs backdoors, rootkits, or new accounts so access survives reboots and password changes |\n| Network exploitation | Moves through the network to reach other systems and data, then takes or damages it |\n| Covering tracks | Deletes or alters logs and other evidence |\n\nThe way to place an action in a stage is to ask what it is for. An action that gets the attacker in is gaining access; one that raises the attacker's rights is escalation; one that makes sure the attacker can come back, whatever the defender does, is maintaining access.\n\nAt Panda, the phished password got the attacker in (gaining access), and the unpatched flaw gave administrator rights (escalation of privileges). The new administrator account with an ordinary-looking name and the hidden remote-access program exist so the attacker can return, and the next day's password reset showed that they work. That makes them the maintaining access stage.\n\nThe lesson for responders follows: resetting the compromised password closes only the first door. After an intrusion, they must also look for new accounts and other ways the attacker kept a way in. See [Stages of a Cyber-Attack](/isc/security/threats-and-attacks#stages-of-a-cyber-attack).",
+      "followups": [
+        "Why is detection at earlier stages more valuable?",
+        "How does the Kill Chain describe the same progression?",
+        "What would network exploitation look like at Panda?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00445.mcq-explain-choices": 1,
+    "MCQ-ISC-00445.mcq-concept": 1,
+    "MCQ-ISC-00445.mcq-remember": 1
+  }
+}

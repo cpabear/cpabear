@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01079",
+  "hash": "b308f45f6868",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01079.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. ASC 850 requires disclosure of amounts due to or from related parties at the balance sheet date, and Kodiak's related parties here are an affiliate, an officer, and an officer's spouse.\n\n**$85,000.** This leaves out the $25,000 loan to the chief financial officer: $70,000 + $15,000. The exclusion for officers covers compensation arrangements, expense allowances, and similar items in the ordinary course of business, such as salaries and bonuses. A loan is none of these, so it is a related party transaction to disclose.\n\n**$95,000.** This leaves out the $15,000 due from the chief executive officer's spouse: $70,000 + $25,000. Immediate family members of management are related parties. Buying at Kodiak's normal prices does not remove the need to disclose; it only bears on whether Kodiak could say the terms were equivalent to arm's length.\n\n**$110,000.** This is the answer: $70,000 from Polar, which Kodiak's majority shareholder controls, making it an affiliate under common control; $25,000 from the chief financial officer; and $15,000 from the chief executive officer's spouse.\n\n**$200,000.** This adds the $90,000 due from the customer that provides 30% of revenue. A large customer is not a related party just because Kodiak depends on it. That dependence is a concentration, weighed under ASC 275.\n\n| Receivable | Related party? | Amount |\n|---|---|---:|\n| Polar Co. | Yes, an affiliate | $70,000 |\n| Loan to the CFO | Yes, management | 25,000 |\n| CEO's spouse | Yes, immediate family | 15,000 |\n| Large customer | No, a concentration | 0 |\n| Total | | $110,000 |",
+      "followups": [
+        "What else must Kodiak disclose about the loan to its CFO?",
+        "Can Kodiak say the spouse's purchases were at arm's length?",
+        "Would officers' salaries be disclosed as related party transactions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01079.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what ASC 850 requires about amounts due from related parties. The idea: dealings with insiders and affiliates may not be at arm's length, so readers need to see who the related parties are, what was done with them, and what is still owed at year-end.\n\nThe rule: related parties include affiliates, principal owners, management, and their immediate families. The notes disclose the nature of each relationship, a description of the transactions, their dollar amounts, and the amounts due to or from related parties at the balance sheet date. Compensation arrangements, expense allowances, and similar items in the ordinary course of business are excluded, and a company does not become a related party just because the entity does a lot of business with it.\n\nApplied to Kodiak: Polar is wholly owned by Kodiak's majority shareholder, so the two are affiliates under common control, and the $70,000 counts. The $25,000 loan to the chief financial officer is a transaction with management that is not compensation. The chief executive officer's spouse is immediate family of management, so the $15,000 counts even at normal prices. The customer is not a related party. The total is $110,000.\n\nSee [Related Parties](/far/financial-statement-presentation/notes-to-financial-statements#related-parties) and [Exclusions and Common Control](/far/financial-statement-presentation/notes-to-financial-statements#exclusions-and-common-control).",
+      "followups": [
+        "Must Kodiak describe each relationship, or only the amounts?",
+        "How should Kodiak disclose its dependence on the large customer?",
+        "Is the majority shareholder itself a related party?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01079.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each counterparty and its link to Kodiak.**\n   - Polar Co.: wholly owned by Kodiak's majority shareholder, so an affiliate under common control.\n   - Chief financial officer: management.\n   - Chief executive officer's spouse: immediate family of management.\n   - Large customer: no ownership or management link.\n2. **Apply the exclusions.** The loan is not compensation or an expense allowance, so it stays in. Normal prices do not exclude the spouse. A 30% customer is a concentration, not a related party, so its $90,000 drops out.\n3. **Add the related party balances.** $70,000 + $25,000 + $15,000 = $110,000.\n\nThe answer is $110,000. On the exam, decide related party status from the relationship, not from the size of the balance or the terms.",
+      "followups": [
+        "What if the CFO received a bonus instead of a loan?",
+        "Would the customer's balance appear in a concentration note?",
+        "Does Kodiak disclose the dollar amounts of the transactions too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01079.mcq-explain-choices": 1,
+    "MCQ-FAR-01079.mcq-concept": 1,
+    "MCQ-FAR-01079.mcq-steps": 1
+  }
+}

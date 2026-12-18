@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00031",
+  "hash": "72eddea3c440",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00031.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,700. Enrolling in Medicare ends HSA eligibility, so Robin is eligible for 6 months, and the annual limit, catch-up included, is prorated by month.\n\n**$2,700.** This is the answer. Eligibility is tested on the first day of each month, and Robin was eligible on the first day of January through June, 6 months. The annual limit with the catch-up is $4,400 + $1,000 = $5,400, and 6/12 × $5,400 = $2,700.\n\n**$3,150.** This counts July as a seventh month: 7/12 × $5,400 = $3,150. Robin's Medicare coverage began on July 1, so Robin was not eligible on the first day of July.\n\n**$3,200.** This prorates the $4,400 base limit but adds the full catch-up: 6/12 × $4,400 + $1,000 = $2,200 + $1,000 = $3,200. The catch-up is prorated by month like the rest of the limit, here 6/12 × $1,000 = $500.\n\n**$5,400.** This allows the full annual amount, as if the last-month rule applied. That rule covers a person eligible on December 1, and Robin's eligibility ended in July.\n\nKeeping the HDHP does not help Robin. Medicare is other coverage that ends eligibility, whatever plan Robin keeps. Robin can still use the account tax-free for qualified medical expenses; only new contributions stop.",
+      "followups": [
+        "What if Robin's Medicare had started on December 1?",
+        "What if Robin had switched to a non-HDHP plan instead?",
+        "Does the 20% additional tax still apply to Robin after 65?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00031.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the HSA limit is prorated when a person is eligible for only part of the year.\n\nThe annual limits assume eligibility all year. Eligibility is tested month by month, on the first day of each month, and a person eligible for only part of the year can contribute 1/12 of the annual limit, including any catch-up amount, for each eligible month.\n\nEligibility needs HDHP coverage and no other coverage, and Medicare counts as other coverage. So enrolling in Medicare ends eligibility even if the person keeps the HDHP.\n\n| Robin's 2026 limit | Amount |\n|---|---:|\n| Self-only limit | $4,400 |\n| Catch-up, age 55 or older | 1,000 |\n| Annual limit | $5,400 |\n| Eligible months, January through June | 6 of 12 |\n| Limit for 2026: 6/12 × $5,400 | $2,700 |\n\nThe last-month rule, which treats anyone eligible on December 1 as eligible for the whole year, helps people who gain eligibility late in the year. It cannot help someone who loses eligibility midyear, like Robin, who is not eligible on December 1. See [Partial-Year Eligibility and the Last-Month Rule](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#partial-year-eligibility-and-the-last-month-rule).",
+      "followups": [
+        "What other coverage besides Medicare ends HSA eligibility?",
+        "How does the limit work for someone starting coverage midyear?",
+        "When is the deadline for Robin's 2026 contribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00031.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find when eligibility ended.** Medicare coverage began July 1, 2026, which ends HSA eligibility even though Robin keeps the HDHP.\n2. **Count the eligible months.** Eligibility is tested on the first day of each month: January 1 through June 1, 6 months. Robin is not eligible on July 1.\n3. **Find the annual limit.** Robin turns 65 in 2026, so the catch-up applies: $4,400 + $1,000 = $5,400.\n4. **Prorate the whole limit.** 6/12 × $5,400 = $2,700. The catch-up is prorated with the rest: 6/12 × $4,400 = $2,200 plus 6/12 × $1,000 = $500.\n5. **Check the last-month rule.** It needs eligibility on December 1. Robin is not eligible then, so the monthly limit stands.\n\nAnswer: $2,700.\n\nOn the exam, treat a Medicare start date as an eligibility cutoff. Count the months by their first day, and prorate the catch-up along with the base limit.",
+      "followups": [
+        "What if Robin's Medicare had begun on June 15?",
+        "What if Robin were 50, with the same dates?",
+        "Can Robin still make the 2026 contribution in March 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00031.mcq-explain-choices": 1,
+    "MCQ-TCP-00031.mcq-concept": 1,
+    "MCQ-TCP-00031.mcq-steps": 1
+  }
+}

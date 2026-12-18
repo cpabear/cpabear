@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00752",
+  "hash": "464e75dd1f96",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00752.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,000. An NFP carries these securities at fair value whatever it intends to do with them, and with no other comprehensive income, every unrealized gain and loss goes to investment return.\n\n**$14,000.** This reports only the interest and dividends, as if the securities were carried at cost. Bruin must also report the change in fair value: an $18,000 gain on the equity securities and a $10,000 loss on the debt securities.\n\n**$22,000.** This is the answer. Interest and dividends of $14,000, plus the equity gain of $218,000 - $200,000 = $18,000, less the debt loss of $300,000 - $290,000 = $10,000: $14,000 + $18,000 - $10,000 = $22,000. All of it is without donor restrictions, because no donor restricted these investments.\n\n**$32,000.** This leaves out the $10,000 loss on the debt securities: $14,000 + $18,000. A business could keep debt held to maturity at amortized cost, or send the change on available-for-sale debt to other comprehensive income. An NFP does neither: all its debt securities are at fair value, and the loss runs through the statement of activities. Bruin's intent to hold the debt to maturity is there to lead you to the business rule.\n\n**$47,000.** This adds the endowment's $25,000 of appreciation: $22,000 + $25,000. Return on a donor-restricted endowment stays in net assets with donor restrictions until the board appropriates it for spending, and none has been appropriated. It is investment return with donor restrictions.",
+      "followups": [
+        "Why doesn't an NFP have other comprehensive income?",
+        "When does endowment appreciation move to without donor restrictions?",
+        "What entry adjusts Grizzly's investments to fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00752.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP measures its investments and where the changes in their value go.\n\nIn plain English, an NFP has no other comprehensive income and no held-to-maturity shelter. Its debt securities, and its equity securities with readily determinable fair values, are reported at fair value, and every change in value is part of investment return in the statement of activities. The class of that return follows the class of the investments: return on investments no donor restricted is without donor restrictions, and return on a donor's endowment is with donor restrictions until appropriated.\n\nThe contrast with a business is what the question tests:\n\n| Securities | Business | NFP |\n|---|---|---|\n| Debt held to maturity | Amortized cost | Fair value, change in investment return |\n| Debt available for sale | Fair value, change in OCI | Fair value, change in investment return |\n| Equity with readily determinable fair value | Fair value, change in net income | Fair value, change in investment return |\n\nFor Bruin's unrestricted investments, the return is the $14,000 of interest and dividends, plus the $18,000 equity gain, less the $10,000 debt loss: $22,000. The endowment's $25,000 is investment return with donor restrictions, so it stays out of this amount. This is the same rule that sends Grizzly's $60,000 unrealized gain to investment return in [Investments at Fair Value](/far/specialized-reporting/nfp-statement-of-financial-position#2-investments-at-fair-value).",
+      "followups": [
+        "How would the endowment's return be reported once appropriated?",
+        "Does the intent to hold debt ever matter for an NFP?",
+        "Where does investment return appear in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00752.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with interest and dividends.** $14,000, earned on investments no donor restricted.\n2. **Adjust the debt securities to fair value.** $290,000 - $300,000 = a $10,000 unrealized loss. Bruin's intent to hold them to maturity does not matter for an NFP.\n3. **Adjust the equity securities to fair value.** $218,000 - $200,000 = an $18,000 unrealized gain.\n4. **Set aside the endowment.** Its $25,000 of appreciation has not been appropriated, so it is investment return with donor restrictions.\n5. **Total the return without donor restrictions.** $14,000 + $18,000 - $10,000 = $22,000.\n\nInvestment return without donor restrictions is $22,000.\n\nOn the exam, labels like \"held to maturity\" and \"available for sale\" in an NFP question are business vocabulary. Carry the securities at fair value and run every change through investment return.",
+      "followups": [
+        "What if the debt securities had a gain instead?",
+        "How would the $25,000 be reported in the statement of activities?",
+        "What if a donor had restricted these investments' return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00752.mcq-explain-choices": 1,
+    "MCQ-FAR-00752.mcq-concept": 1,
+    "MCQ-FAR-00752.mcq-steps": 1
+  }
+}

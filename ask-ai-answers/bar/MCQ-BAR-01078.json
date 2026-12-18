@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01078",
+  "hash": "bca3d03e9830",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01078.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($5,500,000). Total net position of $11,000,000, less net investment in capital assets of $14,500,000 and restricted net position of $2,000,000, leaves a deficit: $11,000,000 - $14,500,000 - $2,000,000 = ($5,500,000).\n\n**($7,000,000).** This leaves the $1,500,000 of deferred outflows related to pensions out of total net position, which drops it to $9,500,000: $9,500,000 - $14,500,000 - $2,000,000 = ($7,000,000). Deferred outflows of resources increase net position, as assets do, even though they do not belong to any named component.\n\n**($5,500,000).** This is the answer. Total net position is $30,000,000 + $9,000,000 + $500,000 + $1,500,000 - $16,000,000 - $12,000,000 - $1,000,000 - $1,000,000 = $11,000,000. Net investment in capital assets is $30,000,000 - $16,000,000 + $500,000 = $14,500,000, and restricted net position is the $2,000,000 of grant cash, with no liabilities payable from it.\n\n**($5,000,000).** This leaves the $500,000 deferred loss on refunding out of net investment in capital assets ($14,000,000 instead of $14,500,000), so it lands in the residual: $11,000,000 - $14,000,000 - $2,000,000 = ($5,000,000). A deferral attributable to capital-related debt belongs in net investment in capital assets.\n\n**($3,500,000).** This does not subtract the restricted grant cash: $11,000,000 - $14,500,000 = ($3,500,000). Unrestricted net position is what remains after both net investment in capital assets and restricted net position.\n\nThe $12,000,000 net pension liability, with no related asset, is what drives unrestricted net position below zero.",
+      "followups": [
+        "Does a negative unrestricted balance mean Polar is in trouble?",
+        "Why do the pension deferrals fall into unrestricted?",
+        "What if $3,000,000 of the bond proceeds were unspent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01078.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the full calculation of the three components, and why the residual is often negative.\n\nThe idea: the two named components, net investment in capital assets and restricted, are each defined by what goes in them. Everything else, including large long-term liabilities with no related asset, ends up in the residual. When those liabilities are big enough, the residual is a deficit even though total net position is positive.\n\nThe rule: compute total net position first, then net investment in capital assets, then restricted, then unrestricted as the residual, and the three always sum to the total.\n\n| Component | Computation | Amount |\n|---|---|--:|\n| Total net position | $41,000,000 of assets and deferred outflows - $30,000,000 of liabilities and deferred inflows | $11,000,000 |\n| Net investment in capital assets | $30,000,000 - $16,000,000 + $500,000 deferred loss on refunding | 14,500,000 |\n| Restricted | Grant cash, nothing payable from it | 2,000,000 |\n| Unrestricted | The residual | (5,500,000) |\n\nTwo deferred outflows sit in this question, and they go to different places. The loss on refunding is attributable to capital-related debt, so it joins net investment in capital assets. The pension deferrals have no capital asset or restricted asset behind them, so they stay in the residual along with the $12,000,000 net pension liability. That liability is the main cause of the deficit, a common result under GASB 68, and it does not by itself mean the county is in trouble. See [Complete Worked Example](/bar/governmental-transactions-and-items/net-position-and-components#complete-worked-example).",
+      "followups": [
+        "Why would the general fund still show a healthy balance?",
+        "How would OPEB liabilities affect these components?",
+        "What if the grant had $500,000 of payables against it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01078.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute total net position.** Assets plus deferred outflows: $30,000,000 + $9,000,000 + $500,000 + $1,500,000 = $41,000,000. Liabilities plus deferred inflows: $16,000,000 + $12,000,000 + $1,000,000 + $1,000,000 = $30,000,000. Total: $41,000,000 - $30,000,000 = $11,000,000.\n2. **Compute net investment in capital assets.** All bond proceeds are spent, and the deferred loss on refunding capital-related bonds adds: $30,000,000 - $16,000,000 + $500,000 = $14,500,000.\n3. **Compute restricted net position.** The $2,000,000 of grant cash, with no liabilities payable from it: $2,000,000.\n4. **Take the residual.** $11,000,000 - $14,500,000 - $2,000,000 = ($5,500,000).\n5. **Check.** $14,500,000 + $2,000,000 - $5,500,000 = $11,000,000.\n\nThe answer is ($5,500,000).\n\nOn the exam, a negative answer is not a sign of a mistake. Unrestricted net position is often negative when a large pension liability is present.",
+      "followups": [
+        "Which items end up in unrestricted net position here?",
+        "What if the refunding had produced a deferred gain?",
+        "Why compute the total before the components?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01078.mcq-explain-choices": 1,
+    "MCQ-BAR-01078.mcq-concept": 1,
+    "MCQ-BAR-01078.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01665",
+  "hash": "a89e1dd9175c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01665.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $860,000. A balance measured at a price or rate on the balance sheet date uses that date's price or rate, and a move after year-end is a new condition that is at most disclosed.\n\n**$800,000.** This writes the inventory down to the $240,000 February sale price: $560,000 + $240,000. A sale below cost after year-end is a recognized event only when the low price reflects a condition that existed at year-end, such as obsolescence or damage. Here the price fell because a competitor launched a product in January, a new condition, so the inventory stays at its $300,000 cost.\n\n**$825,000.** This measures the receivable at the February 10 rate: 500,000 × $1.05 = $525,000, plus $300,000. An exchange rate change after year-end does not change the year-end measurement. It is a nonrecognized event, disclosed if material.\n\n**$840,000.** This keeps the receivable at the November 1 rate from the date of the sale: 500,000 × $1.08 = $540,000, plus $300,000. A receivable in a foreign currency is measured at the exchange rate on the balance sheet date, not the rate when it arose.\n\n**$860,000.** This is the answer. The receivable is 500,000 × $1.12 = $560,000 at the December 31 rate. The inventory's year-end net realizable value of $380,000 was above its $300,000 cost, and the later drop came from a new condition, so it stays at $300,000. $560,000 + $300,000 = $860,000.\n\n| Item | Rate or value used | Amount |\n|---|---|---|\n| Euro receivable | December 31 rate, $1.12 | $560,000 |\n| Inventory | Cost, below year-end net realizable value | $300,000 |\n| Total | | $860,000 |",
+      "followups": [
+        "What if the product line was already obsolete at year-end?",
+        "How is a tax rate enacted in February treated?",
+        "Should Bear disclose the later drop in the euro?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01665.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how prices and rates that change after year-end are treated. The idea: some balances are measured at a price or rate on the balance sheet date, so a later move is a new condition, not better evidence about the old one. Inventory is the case to watch, because its year-end measurement is an estimate that a later sale can confirm or correct.\n\nThe rules from the chapter:\n\n- Receivables and payables in a foreign currency use the exchange rate on the balance sheet date. A later rate change is a nonrecognized event, disclosed if material.\n- Inventory carried at the lower of cost and net realizable value is written down after a sale below cost only when the low price reflects a condition that existed at year-end, such as obsolescence or damage. If the price fell because of something new, the event is nonrecognized.\n\nApplied to Bear: the 500,000-euro receivable is measured at the December 31 rate of $1.12, giving $560,000. The November 1 rate is history, and the February 10 rate reflects a new condition. The product line cost $300,000 and was expected at year-end to sell for $380,000 net, so cost was the lower amount. The February sale for $240,000 followed a competitor's January launch, a condition that arose after year-end, so the inventory stays at $300,000. The total is $860,000.\n\nSee [Prices and Rates That Change After Year-End](/aud/completing-the-audit-and-reporting/subsequent-events#prices-and-rates-that-change-after-year-end).",
+      "followups": [
+        "How are equity securities treated after a February market decline?",
+        "What if the goods had been damaged before year-end?",
+        "Must Bear disclose the competitor's product launch?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01665.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the receivable at the year-end rate.** 500,000 euros × $1.12 = $560,000. Set aside the November 1 rate ($1.08) and the February 10 rate ($1.05).\n2. **Find the inventory's year-end amount.** Cost is $300,000 and year-end net realizable value was $380,000, so the lower of the two is $300,000.\n3. **Test the February sale.** It sold for $240,000 because a competitor launched a product in January, Year 2. That condition arose after year-end, so the sale does not change the year-end amount.\n4. **Add the two balances.** $560,000 + $300,000 = $860,000.\n\nBear reports $860,000. On the exam, ask of each price after year-end whether it reveals a condition that existed at year-end or reflects a new one.",
+      "followups": [
+        "What if the sale price reflected damage that existed at year-end?",
+        "Does a February tax rate change affect Year 1 deferred taxes?",
+        "How would Bear disclose the drop in the exchange rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01665.mcq-explain-choices": 1,
+    "MCQ-AUD-01665.mcq-concept": 1,
+    "MCQ-AUD-01665.mcq-steps": 1
+  }
+}

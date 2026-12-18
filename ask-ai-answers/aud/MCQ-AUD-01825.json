@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01825",
+  "hash": "4499a25b5fbe",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01825.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is No; no. When regulatory-basis statements are intended for general use, the report drops both the Basis of Accounting paragraph and the restricted-use alert, and instead gives an opinion on GAAP and a separate opinion on the regulatory basis.\n\n**Yes; yes.** This is the report for regulatory-basis statements filed only with the regulator: an opinion on the regulatory basis, a Basis of Accounting paragraph, and an alert restricting use to the regulator and the company. Kodiak publishes its statements for investors and the public, so they are intended for general use, and the report takes the other form.\n\n**Yes; no.** This drops the alert but keeps the Basis of Accounting paragraph. For general-use statements, the section explaining the adverse opinion on GAAP already describes the regulatory basis and how it differs from GAAP, so the emphasis-of-matter paragraph is left out.\n\n**No; yes.** This drops the Basis of Accounting paragraph but keeps the alert. A restricted-use alert is not appropriate for statements intended for general use, such as statements published for investors and the public.\n\n**No; no.** This is the answer. The report gives an opinion on whether the statements are presented fairly in accordance with GAAP, adverse here because the differences are material and pervasive, and a separate opinion on whether they are presented in accordance with the commission's rules. It has neither the Basis of Accounting paragraph nor the alert.\n\n| Regulatory-basis statements | Opinion | Basis of Accounting paragraph | Alert |\n|---|---|---|---|\n| Filed only with the regulator | Regulatory basis | Yes | Yes |\n| Intended for general use | GAAP (usually adverse) and regulatory basis | No | No |",
+      "followups": [
+        "Why is the opinion on GAAP usually adverse here?",
+        "What if Kodiak cannot measure its differences from GAAP?",
+        "How are the two opinions headed in the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01825.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the report changes when regulatory-basis statements are meant for everyone, not just the regulator.\n\nThe idea: a regulatory basis serves the regulator who wrote the rules. Once the statements are published as general-purpose statements, ordinary readers will treat them like GAAP statements, so the report has to tell those readers how they measure up against GAAP.\n\nThe rule: regulatory-basis statements are usually reported on with an opinion on the regulatory basis, a Basis of Accounting paragraph, and an alert restricting use. When they are intended for general use, for example filed publicly and distributed beyond the regulator, the alert is not appropriate. The report instead includes an opinion on whether the statements are presented fairly in accordance with GAAP, usually adverse because the regulatory basis differs from GAAP, and a separate opinion on whether they are presented in accordance with the regulatory basis. The Basis of Accounting paragraph is left out, because the paragraph explaining the GAAP opinion already describes the regulatory basis and how it differs from GAAP.\n\nKodiak Power files with the public utility commission and also publishes the statements for investors and the public, so they are intended for general use. The material and pervasive differences give an adverse opinion on GAAP, and fair presentation under the commission's rules gives an unmodified opinion on that basis. The report has no Basis of Accounting paragraph and no alert.\n\nThe chapter's section on [Regulatory-Basis Statements Intended for General Use](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#regulatory-basis-statements-intended-for-general-use) contrasts the two reports for Grizzly Mutual Insurance.",
+      "followups": [
+        "Must the auditor restate the statements under GAAP?",
+        "What if Kodiak filed the statements only with the commission?",
+        "What does the matter giving rise section explain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01825.mcq-explain-choices": 1,
+    "MCQ-AUD-01825.mcq-concept": 1
+  }
+}

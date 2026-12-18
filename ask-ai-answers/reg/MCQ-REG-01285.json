@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01285",
+  "hash": "283be53a9688",
+  "answers": [
+    {
+      "id": "MCQ-REG-01285.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. Each shareholder's share of an S corporation's items is based on both the percentage of stock owned and the number of days it was held during the year.\n\n**$36,000.** This applies Ben's 40% to the wrong period: the 90 days from January 1 through March 31, when Ana still held the shares. 40% × 90 × $1,000 = $36,000. Income for those days belongs to Ana.\n\n**$110,000.** This is the answer. Bear earned $365,000 ÷ 365 = $1,000 a day. Ben held 400 of the 1,000 shares, 40%, for 275 days: 40% × 275 × $1,000 = $110,000.\n\n**$146,000.** This gives Ben 40% of the full year's income, $365,000 × 40%, as if he had owned the shares since January 1. It ignores the days half of the rule.\n\n**$275,000.** This takes all of Bear's income for the 275 days Ben held stock, $1,000 × 275, without applying his 40% ownership. The other 60% of the income for those days belongs to Ana.\n\n| Shareholder | Period | Ownership | Days | Ordinary income |\n|---|---|---:|---:|---:|\n| Ana | January 1 to March 31 | 100% | 90 | $90,000 |\n| Ana | April 1 to December 31 | 60% | 275 | 165,000 |\n| Ben | April 1 to December 31 | 40% | 275 | 110,000 |\n| Total | | | | $365,000 |\n\nThe $100-a-share distribution in December does not affect anyone's share of income. Distributions reduce stock basis; they do not decide who is taxed on the income.",
+      "followups": [
+        "What would change if Bear elected to close its books?",
+        "How does the December distribution affect Ben's stock basis?",
+        "Would a capital gain be split between them the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01285.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an S corporation's items are divided among shareholders when stock changes hands during the year. The idea is simple: a shareholder is taxed on the income earned while he or she owned the stock, in proportion to how much of it he or she owned.\n\nThe rule: each shareholder reports a pro rata share of each item, based on the percentage of stock owned and the number of days it was held during the year. In practice, the year's income is spread evenly over its days, and each day's income is split among that day's shareholders by their percentages. Each item, ordinary or separately stated, is divided the same way.\n\nApplied to Bear: the year's $365,000 is $1,000 a day. Ana owned all 1,000 shares for the first 90 days and 600 shares for the last 275 days. Ben owned 400 shares, 40%, for the last 275 days. Ben's share is 40% × 275 × $1,000 = $110,000, and Ana's is $90,000 + $165,000 = $255,000. Together they report the full $365,000. Bear did not elect to close its books, so the daily method applies, and the December distribution does not change who is taxed on the income.\n\nThe chapter states this rule in [Ordinary business income and separately stated items](/reg/taxation-of-entities/s-corporation#ordinary-business-income-and-separately-stated-items).",
+      "followups": [
+        "How would a $10,000 capital gain be split between them?",
+        "How does Ben's share of income affect his stock basis?",
+        "What if Ana had sold all 1,000 shares on March 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01285.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the daily income.** $365,000 ÷ 365 days = $1,000 a day.\n2. **Find Ben's ownership percentage.** 400 ÷ 1,000 shares = 40%.\n3. **Find Ben's holding period.** April 1 through December 31: 275 days.\n4. **Multiply.** 40% × 275 × $1,000 = $110,000.\n5. **Check against Ana's share.** First 90 days: 100% × 90 × $1,000 = $90,000. Last 275 days: 60% × 275 × $1,000 = $165,000. $90,000 + $165,000 + $110,000 = $365,000, the whole year.\n6. **Ignore the distribution.** The $100 a share paid in December reduces basis but does not change anyone's share of income.\n\nBen's K-1 shows $110,000. On the exam, turn the year's income into a daily figure first, then apply each shareholder's percentage and days.",
+      "followups": [
+        "What would Ana report if she sold on June 30 instead?",
+        "How would Ben's share change if the books were closed?",
+        "Is Ben's share of income added to his stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01285.mcq-explain-choices": 1,
+    "MCQ-REG-01285.mcq-concept": 1,
+    "MCQ-REG-01285.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01315",
+  "hash": "05d51c080cb9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01315.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $280,000. Under the acquisition method, the acquiree's identifiable net assets are measured at fair value on the acquisition date, the date the acquirer obtains control, and goodwill is the residual against that measure.\n\n**$280,000.** Bear obtained control on January 2, Year 2, when it paid the cash and received the shares. Polar's identifiable net assets were worth $1,720,000 on that date, so goodwill is $2,000,000 - $1,720,000 = $280,000.\n\n**$300,000.** This uses the $1,700,000 fair value on December 15, Year 1, when Polar's shareholders approved the sale. Approval is a step toward the deal, but Bear did not control Polar until closing, so that date's values are not the ones measured.\n\n**$350,000.** This uses the $1,650,000 fair value on October 1, Year 1, when the agreement was signed. Signing fixes the price, not the measurement date. The net assets are measured when control passes, and their values changed between signing and closing.\n\n**$600,000.** This compares the price with the $1,400,000 carrying amount of Polar's net assets. The acquiree's book values do not carry over; goodwill is the excess over the fair value of the identifiable net assets.\n\n| Date | Event | Fair value of net assets | Goodwill if used |\n|---|---|---:|---:|\n| October 1, Year 1 | Agreement signed | $1,650,000 | $350,000 |\n| December 15, Year 1 | Shareholders approve | $1,700,000 | $300,000 |\n| January 2, Year 2 | Control obtained | $1,720,000 | $280,000 |",
+      "followups": [
+        "What if Bear paid partly in its own shares?",
+        "Why are Polar's book values ignored in consolidation?",
+        "Does goodwill change if fair values rise after closing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01315.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first steps of the acquisition method: identifying the acquisition date and measuring what was acquired on that date.\n\nThe idea is that a business combination is a purchase at current prices. Bear has bought Polar's assets and assumed its liabilities, and the purchase happens when Bear gains control, not when it agrees to buy or when Polar's owners agree to sell. Until control passes, Polar's assets are not Bear's to measure.\n\nThe rule: under ASC 805, the acquirer determines the acquisition date, the date it obtains control, and measures the identifiable assets acquired and liabilities assumed at their fair values on that date. Goodwill is the residual: the consideration transferred plus any noncontrolling interest, less the fair value of the identifiable net assets.\n\nApplied here, the agreement on October 1, Year 1, and the shareholder approval on December 15, Year 1, are steps toward the deal. Control passed on January 2, Year 2, when Bear paid the cash and received the shares. Polar's identifiable net assets were worth $1,720,000 then, and Bear acquired 100%, so goodwill is $2,000,000 - $1,720,000 = $280,000. The $1,400,000 carrying amount plays no part, because the acquiree's book values do not carry over.\n\nThe chapter lays out the four steps in [The Acquisition Method](/far/special-topics-and-transactions/business-combinations#the-acquisition-method).",
+      "followups": [
+        "Is goodwill amortized after the acquisition date?",
+        "Which acquired items are not measured at fair value?",
+        "What happens to goodwill already on Polar's books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01315.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the acquisition date.** Control passed on January 2, Year 2, when Bear paid the cash and received the shares. The signing date and the approval date come earlier and do not count.\n2. **Take the fair value on that date.** Polar's identifiable net assets were worth $1,720,000 on January 2, Year 2.\n3. **Find the consideration and any noncontrolling interest.** Bear paid $2,000,000 in cash for 100%, so there is no noncontrolling interest.\n4. **Compute goodwill.** $2,000,000 - $1,720,000 = $280,000.\n5. **Ignore the carrying amount.** The $1,400,000 book value would give $600,000, but book values do not carry over.\n\nGoodwill is $280,000. On the exam, when a question gives values at several dates, circle the date control passes and use only that one.",
+      "followups": [
+        "What if Bear had acquired only 80% of Polar?",
+        "How would a bargain purchase change the computation?",
+        "Where does the $320,000 excess over book value go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01315.mcq-explain-choices": 1,
+    "MCQ-FAR-01315.mcq-concept": 1,
+    "MCQ-FAR-01315.mcq-steps": 1
+  }
+}

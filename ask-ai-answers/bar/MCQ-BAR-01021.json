@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01021",
+  "hash": "c007ffc9b326",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01021.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"No RSI about the road network's condition or costs.\" Infrastructure RSI exists only to support the modified approach, and Polar depreciates its roads.\n\n**The results of its three most recent condition assessments.** Condition assessment results are RSI only for a network reported under the modified approach. Polar's Year 4 survey is its own management information; it does not create an RSI requirement.\n\n**Estimated and actual preservation costs for five years.** This comparison is also required only under the modified approach, where it shows that the government is spending enough to keep the network at the condition level it set.\n\n**A ten-year schedule of depreciation on the road network.** There is no RSI schedule of depreciation. Depreciation of infrastructure is reported in the statements and in the capital asset note.\n\n**No RSI about the road network's condition or costs.** This is the answer. A government that does not depreciate a network must show through RSI that it is preserving the network. Polar depreciates its roads, so none of this RSI is required, whatever condition surveys it performs.\n\nThe Year 4 survey and the $2,000,000 of maintenance spending are there to distract. They sound like the inputs to the modified approach schedules, but those schedules apply only when the approach is elected.",
+      "followups": [
+        "What RSI would Polar present under the modified approach?",
+        "Where is depreciation on the roads disclosed?",
+        "How often must modified approach assessments be done?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01021.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why infrastructure RSI exists and when it applies.\n\nThe idea: depreciation is how most governments show the cost of using up roads and bridges. The modified approach lets a government skip depreciation on a network, but only if it shows that it is preserving the network at a condition level it set. That evidence is the infrastructure RSI. A government that depreciates has nothing to prove, so it presents none.\n\n| | Modified approach elected | Network depreciated |\n|---|---|---|\n| Depreciation | None | In the statements and the capital asset note |\n| Condition assessments in RSI | Three most recent, with dates | None |\n| Estimated vs. actual preservation costs in RSI | Each of the past five reporting periods | None |\n\nPolar County has never elected the modified approach and depreciates all of its infrastructure. Its Year 4 condition survey and its $2,000,000 of Year 5 maintenance do not trigger the schedules, which are required only when the approach is used. So Polar presents no RSI about its roads' condition or costs. This affects only the infrastructure schedules; the rest of Polar's RSI is unchanged. See [Modified Approach Schedules for Infrastructure](/bar/governmental-financial-statements/required-supplementary-information#modified-approach-schedules-for-infrastructure).",
+      "followups": [
+        "What disclosures accompany the modified approach schedules?",
+        "What happens when a modified approach network falls below standard?",
+        "Which RSI schedules cover ten years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01021.mcq-explain-choices": 1,
+    "MCQ-BAR-01021.mcq-concept": 1,
+    "MCQ-BAR-01021.mcq-remember": 1
+  }
+}

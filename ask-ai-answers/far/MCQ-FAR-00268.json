@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00268",
+  "hash": "5299084a25f7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00268.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,326. An available-for-sale bond's unrealized holding gain is fair value minus amortized cost, and amortized cost comes from the effective interest method, just as for a held-to-maturity bond.\n\n**$6,062.** This applies the 6% yield to the $500,000 face amount: $500,000 × 6% = $30,000 of interest income, $30,000 - $25,000 = $5,000 of amortization, and amortized cost of $478,938 + $5,000 = $483,938. Then $490,000 - $483,938 = $6,062. The yield applies to the carrying amount, $478,938, not to face.\n\n**$6,850.** This amortizes the $500,000 - $478,938 = $21,062 discount straight-line over five years, $4,212 a year, for an amortized cost of $483,150 and a gain of $490,000 - $483,150 = $6,850. Panda uses the effective interest method, which amortizes $3,736 in Year 1.\n\n**$7,326.** This is the answer. Interest income is $478,938 × 6% = $28,736, and cash interest is $500,000 × 5% = $25,000, so $3,736 of discount is amortized. Amortized cost is $478,938 + $3,736 = $482,674, and the unrealized gain is $490,000 - $482,674 = $7,326.\n\n**$11,062.** This measures the gain from the $478,938 purchase price: $490,000 - $478,938. But $3,736 of that rise is discount amortization, already reported as interest income. Counting it in OCI too would count it twice.",
+      "followups": [
+        "Where does the $3,736 of amortization show up?",
+        "At what amount are the bonds reported on the balance sheet?",
+        "How would held-to-maturity bonds report this rise in value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00268.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an available-for-sale bond bought at a discount is tracked at two amounts at once.\n\n- **Amortized cost, for interest income.** Interest income is measured exactly as for a held-to-maturity bond: the effective interest method applied to amortized cost, never to fair value. Amortizing the discount raises amortized cost toward face.\n- **Fair value, for the balance sheet.** At each reporting date, the unrealized holding gain or loss is fair value minus amortized cost, and the change in that gap goes to OCI.\n\nKeeping the layers apart stops the same increase from being counted twice. Part of the bonds' rise in value since purchase is simply the discount being earned as interest; only the rest is a holding gain.\n\nFor Panda:\n\n| Item | Amount |\n|---|---:|\n| Price, January 1, Year 1 | $478,938 |\n| Discount amortization ($28,736 interest income - $25,000 cash) | 3,736 |\n| Amortized cost, December 31, Year 1 | $482,674 |\n| Fair value, December 31, Year 1 | 490,000 |\n| Unrealized holding gain in OCI | $7,326 |\n\n```journal\nDec 31, Year 1\nDr. Investment in AFS securities[a] 7,326\nCr. Unrealized gain on AFS (OCI)[oci] 7,326\n```\n\nThe bonds are reported at their $490,000 fair value. That is why the gain in OCI is $7,326. See [Available-for-Sale Bonds Bought at a Discount or Premium](/far/assets/investments#available-for-sale-bonds-bought-at-a-discount-or-premium).",
+      "followups": [
+        "How is Year 2's unrealized gain or loss measured?",
+        "What would Year 2 interest income be?",
+        "What if fair value had been $480,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00268.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Interest income.** $478,938 × 6% = $28,736 (rounded).\n2. **Cash interest.** $500,000 × 5% = $25,000.\n3. **Discount amortization.** $28,736 - $25,000 = $3,736.\n4. **Amortized cost.** $478,938 + $3,736 = $482,674.\n5. **Unrealized holding gain.** Fair value minus amortized cost: $490,000 - $482,674 = $7,326, recorded in OCI.\n6. **Check the split.** The whole rise from the purchase price, $490,000 - $478,938 = $11,062, is $3,736 of discount amortization in interest income plus $7,326 of holding gain in OCI: $3,736 + $7,326 = $11,062.\n\nThe unrealized holding gain in OCI for Year 1 is $7,326.\n\nOn the exam, never measure an AFS gain from the purchase price when the bond was bought at a discount or premium. Amortize first, then compare with fair value.",
+      "followups": [
+        "What entry records the unrealized gain?",
+        "Why not amortize the discount straight-line here?",
+        "How would a credit loss change the AFS entries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00268.mcq-explain-choices": 1,
+    "MCQ-FAR-00268.mcq-concept": 1,
+    "MCQ-FAR-00268.mcq-steps": 1
+  }
+}

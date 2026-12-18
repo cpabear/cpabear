@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00961",
+  "hash": "dd86564bbeb0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00961.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is start event; end event. In BPMN, events are circles, and the border tells you the kind: a thin border starts the process, and a thick border ends it.\n\n**End event; start event.** This reverses the borders. The first circle has a thin border and comes before the first activity, \"Enter order,\" so it starts the process. The second has a thick border, so it ends the process.\n\n**Intermediate event; end event.** The mistake is thinking that because the first circle is triggered by a message from another pool, it must sit in the middle of the process. An intermediate event has a double thin border and sits on the sequence flow between two activities. This circle has a single thin border and opens the process; the customer's order, arriving by message flow, is what starts it.\n\n**Start event; intermediate event.** The second circle has a thick border, which marks an end event. An intermediate event, such as a timer or a message event, has a double thin border.\n\n**Start event; end event.** This is the answer. The customer's order crosses from the customer's pool to Bear's by message flow, the dashed arrow, and triggers the start event in the sales lane. Sequence flows carry the work through the warehouse and billing lanes to \"Send invoice,\" and the end event closes the process.\n\n| Event | Border | Where it sits |\n|---|---|---|\n| Start | Thin | Before the first activity |\n| Intermediate | Double thin | On the flow between activities |\n| End | Thick | After the last activity |",
+      "followups": [
+        "What is the difference between a pool and a lane?",
+        "How does a message flow differ from a sequence flow?",
+        "What does an envelope inside an intermediate event mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00961.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basic elements of a BPMN diagram, and events in particular. BPMN, Business Process Model and Notation, is a standard for drawing processes, maintained by the Object Management Group and also published as an ISO standard. Each element has a fixed meaning:\n\n- A **pool** is a participant, such as a company or a customer, and a **lane** is a role or system within a pool.\n- An **event** is something that happens, drawn as a circle: a thin border for a start event, a thick border for an end event.\n- An **activity** is work performed, drawn as a rounded rectangle.\n- A **gateway** is a point where the flow splits or merges, drawn as a diamond.\n- A **sequence flow** (a solid arrow) orders the activities within a pool, and a **message flow** (a dashed arrow starting from a small circle) carries communication between pools.\n\nApplied to Bear: the customer is a separate pool, so its order reaches Bear by message flow, which triggers the thin-bordered start event in the sales lane. The work then moves by sequence flows through the lanes to \"Send invoice,\" after which the thick-bordered end event closes the process. Reading the borders correctly tells a reviewer where the process begins and ends, and so what the model covers.\n\nSee [BPMN Diagrams](/isc/data-management/business-process-models#bpmn-diagrams), and for events in the middle of a process, [Intermediate and Boundary Events](/isc/data-management/business-process-models#intermediate-and-boundary-events).",
+      "followups": [
+        "Why are BPMN lanes useful to an auditor?",
+        "How would an ERP system appear in a BPMN diagram?",
+        "What does a gateway marked X mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00961.mcq-explain-choices": 1,
+    "MCQ-ISC-00961.mcq-concept": 1
+  }
+}

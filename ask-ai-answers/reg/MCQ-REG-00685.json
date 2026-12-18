@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00685",
+  "hash": "51c8dfa1f2ce",
+  "answers": [
+    {
+      "id": "MCQ-REG-00685.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $55,000: the $15,000 gain on the inventory and the $40,000 gain on the equipment, all of which is depreciation recapture. The goodwill's gain is capital gain.\n\n**$0.** This treats the sale as the sale of one capital asset, like a share of stock. A sole proprietor has no ownership interest apart from the business's assets, so the sale is treated as a sale of each asset, and each gain takes its own character.\n\n**$15,000.** This counts only the inventory gain, $60,000 - $45,000, and treats the equipment's gain as §1231 gain. Gain on equipment is ordinary income to the extent of the depreciation taken.\n\n**$40,000.** This counts only the depreciation recapture on the equipment. Inventory is neither a capital asset nor a §1231 asset, so its $15,000 gain is ordinary income too.\n\n**$55,000.** This is the answer. Inventory: $60,000 - $45,000 = $15,000 ordinary. Equipment: the gain is $90,000 - $50,000 = $40,000, and Marcus took $120,000 - $50,000 = $70,000 of depreciation, so the whole $40,000 is recaptured as ordinary income under §1245. $15,000 + $40,000 = $55,000.\n\nThe goodwill Marcus built himself has a basis of $0, and it is a capital asset he has held for years, so its $150,000 gain is long-term capital gain, not ordinary income.",
+      "followups": [
+        "What if the equipment had sold for $130,000?",
+        "How is the goodwill's $150,000 gain taxed?",
+        "What if the inventory had sold below its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00685.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a sole proprietor sells the business.\n\nThere is no ownership interest separate from the business's assets, so the owner tracks the basis of each asset, and a sale of the business is treated as a sale of each asset in turn. Each gain then takes the character of its asset: ordinary income for inventory and for depreciation recapture, §1231 gain for business property held more than a year, and capital gain for capital assets.\n\n| Asset | Gain | Character |\n|---|---:|---|\n| Inventory: $60,000 - $45,000 | $15,000 | Ordinary |\n| Equipment: $90,000 - $50,000 | 40,000 | Ordinary (§1245 recapture) |\n| Self-created goodwill: $150,000 - $0 | 150,000 | Long-term capital gain |\n| Total | $205,000 | |\n\nThe equipment is the step that needs care. Under §1245, gain on depreciated equipment is ordinary income up to the depreciation taken; only gain above that is §1231 gain. Marcus took $120,000 - $50,000 = $70,000 of depreciation, more than his $40,000 gain, so all of the gain is recaptured.\n\nOrdinary income is $15,000 + $40,000 = $55,000. See [Basis and Sale of the Business](/reg/taxation-of-entities/sole-proprietorship#basis-and-sale-of-the-business).",
+      "followups": [
+        "Why can't Marcus sell an ownership interest instead?",
+        "How much of the gain is §1231 gain here?",
+        "What if Marcus had taken only $30,000 of depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00685.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Treat the sale as a sale of each asset.** Inventory, equipment, and goodwill, each with its own gain.\n2. **Inventory.** $60,000 - $45,000 = $15,000 of ordinary income.\n3. **Equipment gain.** $90,000 - $50,000 = $40,000.\n4. **Equipment depreciation taken.** $120,000 - $50,000 = $70,000.\n5. **Recapture.** Ordinary income is the lesser of the gain and the depreciation: the lesser of $40,000 and $70,000 is $40,000. Nothing is left as §1231 gain.\n6. **Goodwill.** $150,000 - $0 = $150,000 of long-term capital gain, not ordinary.\n7. **Total ordinary income.** $15,000 + $40,000 = $55,000.\n\nOn the exam, compare each depreciable asset's gain with its depreciation taken. Recapture is the smaller of the two, and any gain above the original cost is §1231 gain.",
+      "followups": [
+        "What if the equipment had sold for $40,000?",
+        "What is Marcus's total gain on the sale?",
+        "Which part of the gain gets capital gain rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00685.mcq-explain-choices": 1,
+    "MCQ-REG-00685.mcq-concept": 1,
+    "MCQ-REG-00685.mcq-steps": 1
+  }
+}

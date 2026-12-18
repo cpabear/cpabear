@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00933",
+  "hash": "6094b3d9c9fd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00933.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Enter the $1,850 charge in Panda's subledger account.\" The ledger entry was right, but it never reached Panda's account. The subledger is the record that is wrong, so it is corrected there, with no ledger entry.\n\n**Reverse the ledger entry so that the ledger agrees with the subledger.** The ledger is right: Panda's check bounced, so Panda owes the $1,850 again. Reversing the entry would understate receivables and overstate cash, making both records wrong.\n\n**Write the $1,850 off to credit loss expense as unreconciled.** The difference is explained, and Panda still owes the money. Writing it off would charge credit loss expense for a receivable that may well be collected, and Panda's account would still be wrong.\n\n**Ask the bank to correct its December statement.** The bank handled the returned check correctly, and Bear has already recorded it. The error is in Bear's subledger, not in an outside record.\n\n**Enter the $1,850 charge in Panda's subledger account.** This is the answer. Once the charge is in Panda's account, the subledger agrees with the control account, and Panda's account shows the $1,850 it still owes, where collection efforts and the aging will pick it up.\n\nThe chapter's bank reconciliation exercise warns about exactly this: the debit to receivables from an NSF check must post to the customer's account in the subledger too, or the next receivables reconciliation will be off by its amount.",
+      "followups": [
+        "Why does an NSF check go back to receivables?",
+        "How would this error affect the allowance computation?",
+        "What if the NSF charge had reached neither record?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00933.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A returned NSF check means the customer's payment was never collected. On the bank reconciliation it is a book-side item, so the company records it: debit accounts receivable, credit cash, because the customer owes the money again. But receivables live in two places, the control account and the customer's account in the subledger, and the entry has to reach both.\n\nHere it reached only the ledger. The result is a classic subledger difference, and the chapter's method decides the response: trace the item, find which record matches the source, and correct the one that does not.\n\n| Record | Shows the $1,850? | Right? |\n|---|---|---|\n| General ledger control account | Yes | Yes: the check bounced, and Panda owes the money |\n| Panda's subledger account | No | No |\n| Bank statement | Yes, as a returned check | Yes |\n\nThe subledger is wrong, so the subledger is corrected, and the ledger gets no entry. After the correction, both records show the receivable, and Panda's account carries the $1,850 into the aging, where the allowance for credit losses and collection efforts can account for it.\n\nThe tempting alternatives fix the wrong thing: reversing the correct ledger entry makes both records wrong, writing the balance off treats an explained difference as unexplained and expenses a receivable that may be collected, and the bank made no error at all. See [Corrected Reconciliation and Entry](/far/accounting-basics/reconciliations-and-rollforwards#corrected-reconciliation-and-entry).",
+      "followups": [
+        "What other bank items reach the receivables subledger?",
+        "How do I decide which record is wrong?",
+        "What if the subledger had the charge but the ledger did not?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00933.mcq-explain-choices": 1,
+    "MCQ-FAR-00933.mcq-concept": 1,
+    "MCQ-FAR-00933.mcq-remember": 1
+  }
+}

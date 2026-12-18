@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01362",
+  "hash": "7bbc934a1d9f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01362.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate the design and implementation of the related IT general controls. For the IT general controls that address risks arising from IT, the auditor's understanding includes evaluating design and implementation, whether or not it plans to rely on controls.\n\n**Nothing further, since automated controls perform the same way every time.** An automated control is consistent only as long as its program and data stay as intended. If someone could change the matching logic without control, the match might not work the way the auditor understood. That protection comes from IT general controls, so the auditor cannot skip them.\n\n**Evaluate the design and implementation of the related IT general controls.** This is the answer. From its understanding of the IT environment, the auditor identifies the risks arising from the use of IT, such as unauthorized program changes, and the IT general controls that address them, such as controls over access and program changes. It then evaluates whether those controls are designed to work and are actually in place.\n\n**Test the operating effectiveness of the related IT general controls.** Testing operating effectiveness is a separate step. It is required only when the auditor plans to rely on controls or when substantive procedures alone cannot provide sufficient appropriate evidence. Kodiak's auditor plans a fully substantive approach.\n\n**Leave out the hosted systems.** The IT environment includes the supporting infrastructure, including cloud and hosted systems. That a vendor maintains them does not take them out of the understanding.\n\nThe $80 million of purchases does not change the requirement.",
+      "followups": [
+        "What IT processes does the auditor need to understand?",
+        "When must the auditor test operating effectiveness of controls?",
+        "Which controls must the auditor identify at the assertion level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01362.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the auditor's understanding of the IT environment and the IT general controls behind automated controls.\n\n**The idea.** An automated control is only as good as the system it runs in. If programs can be changed without approval or data can be altered by anyone, a control that worked when it was set up may not work today. IT general controls protect the system, so they protect every automated control that depends on it.\n\n**The rule.** The auditor understands the IT environment: the IT applications that produce financial information, the supporting infrastructure (including cloud and hosted systems), and the IT processes for managing access, program changes, and operations. From that, it identifies the risks arising from the use of IT and the IT general controls that address them, and evaluates their design and implementation. Testing operating effectiveness is required only when the auditor plans to rely on controls or when substantive procedures alone cannot provide sufficient appropriate evidence.\n\n**Applied here.** The auditor identified Kodiak's automated three-way match as a control that addresses an assertion-level risk. It must evaluate the design and implementation of the IT general controls over the purchasing application, including its hosted infrastructure, even though it plans a fully substantive approach. It does not have to test their operating effectiveness.\n\nSee [Internal Control and the IT Environment](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#internal-control-and-the-it-environment).",
+      "followups": [
+        "How does evaluating design differ from testing operating effectiveness?",
+        "What are some examples of entity-level controls?",
+        "Which COSO components does the auditor evaluate for appropriateness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01362.mcq-explain-choices": 1,
+    "MCQ-AUD-01362.mcq-concept": 1
+  }
+}

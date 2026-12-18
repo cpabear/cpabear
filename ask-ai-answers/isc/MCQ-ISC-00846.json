@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00846",
+  "hash": "d8eed42badb0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00846.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 228 hours. Measure the clerk time without the bot, measure it with the bot, and take the difference, using the time each exception will really take.\n\n**72 hours.** This is the clerk time left with the bot, not the time saved. The 540 exceptions (15% of 3,600) at 8 minutes each take 4,320 minutes, or 72 hours. Subtract it from the current 300 hours to get the saving.\n\n**228 hours.** This is the answer. By hand, 3,600 invoices × 5 minutes = 18,000 minutes, or 300 hours a month. With the bot, 540 exceptions × 8 minutes = 4,320 minutes, or 72 hours. The bot saves 300 - 72 = 228 hours.\n\n**255 hours.** This takes 85% of the 300 hours, which assumes each exception still takes 5 minutes (540 × 5 = 2,700 minutes, or 45 hours, and 300 - 45 = 255). The facts say exceptions take 8 minutes, because only the harder cases are left for the clerks.\n\n**300 hours.** This is all the clerk time spent now, as if the bot matched every invoice. Clerks still resolve the 15% that do not match.\n\nThe $9,000 license matters when Panda weighs the saving against the cost, but it does not change the hours. Panda would also need the bot's own controls: approved and tested matching rules, a daily review of the exception queue, and a bot account limited to the matching task.",
+      "followups": [
+        "What controls does an RPA bot need?",
+        "Which tasks are poor candidates for RPA?",
+        "Is turning on an ERP feature cheaper than a bot?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00846.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to judge an RPA improvement to an AIS. Robotic process automation uses software bots to do repetitive, rule-based tasks that people used to do by hand, such as matching invoices to purchase orders and receiving reports. A bot handles the cases that follow the rules and routes the rest, the exceptions, to a person. So the benefit is not all of the manual time: it is the manual time now, less the time people will still spend on exceptions.\n\nThe chapter's Grizzly example works this way: 2,000 invoices at 6 minutes is 200 hours, and if 90% match automatically, clerks review 200 exceptions, about 20 hours. Panda's question adds a realistic twist: exceptions take longer than an average invoice, because only the harder cases remain.\n\nApplied to Panda: by hand, 3,600 × 5 minutes = 18,000 minutes, or 300 hours. With the bot, 15% of 3,600 = 540 exceptions at 8 minutes = 4,320 minutes, or 72 hours. The saving is 300 - 72 = 228 hours a month.\n\nThe bot also brings its own control needs: change management over its matching rules, monitoring of its output and exception queue, and credentials with only the access the task requires.\n\nSee [Improving the Performance of an AIS](/isc/information-systems/enterprise-and-accounting-information-systems#improving-the-performance-of-an-ais).",
+      "followups": [
+        "What happens when a system a bot reads from changes?",
+        "How does outsourcing affect responsibility for a process?",
+        "Why should a bot have its own credentials?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00846.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the current clerk time.** 3,600 invoices × 5 minutes = 18,000 minutes, and 18,000 ÷ 60 = 300 hours a month.\n2. **Find the number of exceptions.** 100% - 85% = 15%, and 3,600 × 15% = 540 invoices.\n3. **Find the clerk time with the bot.** 540 × 8 minutes = 4,320 minutes, and 4,320 ÷ 60 = 72 hours.\n4. **Take the difference.** 300 - 72 = 228 hours saved each month.\n5. **Set aside what the question does not use.** The $9,000 license cost matters for a cost-benefit decision, not for hours.\n\nThe bot saves 228 hours a month. On the exam, cost the exceptions at their own time per item, not the old average.",
+      "followups": [
+        "What if only 70% of invoices matched automatically?",
+        "How much would the bot save at 6 minutes per exception?",
+        "Should Panda compare the saving with the license cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00846.mcq-explain-choices": 1,
+    "MCQ-ISC-00846.mcq-concept": 1,
+    "MCQ-ISC-00846.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01163",
+  "hash": "9d705280e5ef",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01163.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to inspect the network diagrams and the asset inventory. Before judging a description, the service auditor builds its own understanding of the system, and each procedure shows a different part of it.\n\n**Inspect the subscription agreements and service level agreements.** Contracts show the services and the commitments, the matters of DC1 and DC2. They tell the service auditor what Polar promised, not which servers, databases, networks, and interfaces deliver the service.\n\n**Inspect the network diagrams and the asset inventory.** This is the answer. Network diagrams show how the system's parts connect to each other and to other systems, and the asset inventory lists the infrastructure and software. Together they give the service auditor its own expectation of the components and interfaces, which it then compares with the DC3 disclosures.\n\n**Inquire of the sales staff.** Inquiry is a useful start but never enough alone, and sales staff are the wrong people to ask, since they do not operate the system. Their account would reflect how the service is sold.\n\n**Read the SOC 2® reports of Polar's subservice organizations.** These reports show whether the CSOCs Polar assumes actually operate at its providers, and which CUECs in the providers' reports fall on Polar. They describe the providers' systems, not Polar's own components.\n\n| Procedure | What it shows |\n|---|---|\n| Inspection of contracts and service level agreements | Services and commitments (DC1, DC2) |\n| Inspection of network diagrams, asset inventories, the vendor list, and the incident and change logs | Components, interfaces, possible subservice organizations, incidents (DC4), and changes (DC9) |\n| Reading subservice organizations' SOC reports | Whether the CSOCs operate there, and CUECs that fall on Polar |\n| Observation and walkthroughs | Whether what the description presents has been implemented |\n\nThe numbers of customers and employees do not affect the answer.",
+      "followups": [
+        "Which procedure shows whether the described controls were implemented?",
+        "Why is inquiry never enough on its own?",
+        "What does a walkthrough not show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01163.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the service auditor builds its own understanding of the system before judging the description.\n\nThe service auditor cannot tell whether management's description is complete by reading only the description. It needs its own picture of the system to measure the description against. If its picture has a database or an interface the description leaves out, the description has a gap.\n\nThe rule: before judging a description, the service auditor obtains an understanding of the services, the components that provide them, how the system connects to other systems, where its boundaries lie, and how management prepared the description. Different procedures supply different parts. Inspection of contracts and service level agreements shows the services and commitments. Inspection of network diagrams, asset inventories, the vendor list, and the incident and change logs shows components, interfaces, possible subservice organizations, incidents, and changes. Reading subservice organizations' SOC reports shows whether the assumed CSOCs operate there. Observation and walkthroughs show whether the system and controls have been implemented. Inquiry is part of the work but is never enough alone.\n\nApplied to Polar: DC3 asks for the system's components (infrastructure, software, people, procedures, and data) and its boundaries, including the other systems Polar Ledger connects to. The procedure that maps those parts and connections is inspection of the network diagrams and the asset inventory. That expectation is the yardstick the draft's DC3 disclosures are compared with.\n\nSee [Understanding the System and Its Boundaries](/isc/soc-engagements/the-system-description#understanding-the-system-and-its-boundaries).",
+      "followups": [
+        "What does the vendor list help the service auditor expect?",
+        "Which records point to incidents the description should disclose?",
+        "How do a provider's own CUECs affect Polar's controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01163.mcq-explain-choices": 1,
+    "MCQ-ISC-01163.mcq-concept": 1
+  }
+}

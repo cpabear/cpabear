@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00127",
+  "hash": "7881a6050e61",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00127.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $172,000: net income of $150,000, plus $30,000 of depreciation and the $8,000 increase in the deferred tax liability, less the $12,000 decrease in unearned revenue and the $4,000 increase in prepaid insurance.\n\n**$152,000.** This subtracts the $20,000 dividend: $172,000 - $20,000. Dividends are a financing activity, never operating, and this one was not even paid in Year 2. It will be a financing outflow in Year 3, when Kodiak pays it.\n\n**$156,000.** This subtracts the increase in the deferred tax liability: $150,000 + $30,000 - $12,000 - $8,000 - $4,000. Deferred tax expense reduced net income without using cash, so the increase is added back.\n\n**$172,000.** This is the answer: $150,000 + $30,000 - $12,000 + $8,000 - $4,000 = $172,000.\n\n**$196,000.** This adds the decrease in unearned revenue: $150,000 + $30,000 + $12,000 + $8,000 - $4,000. A decrease means revenue was earned from cash collected in an earlier year, so it is subtracted.\n\nThe deferred items follow the same logic as current assets and liabilities: a growing liability conserved cash, a shrinking one used it, and a growing asset such as prepaid insurance tied up cash.",
+      "followups": [
+        "What if unearned revenue had increased by $12,000?",
+        "How would a deferred tax asset increase be adjusted?",
+        "When will the $20,000 dividend appear in the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00127.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the indirect method's adjustments for deferred items and prepaids. The chapter's CLAD memory aid lists them: **C**urrent asset and liability changes, **L**osses added back and gains subtracted, **A**mortization and depreciation added back, and **D**eferred items, such as deferred taxes and unearned revenue, adjusted for their change.\n\nDeferred items work just like current assets and liabilities. A growing liability means income included an expense not yet paid, or cash came in before it was earned, so it is added. A shrinking liability, or a growing asset, means more cash went out or less came in than income shows, so it is subtracted.\n\n| Kodiak's item | Why | Adjustment |\n|---|---|---:|\n| Depreciation | Noncash expense | 30,000 |\n| Unearned revenue decreased | Revenue earned from cash collected earlier | (12,000) |\n| Deferred tax liability increased | Tax expense not yet paid | 8,000 |\n| Prepaid insurance increased | Cash paid ahead of the expense | (4,000) |\n\n$150,000 + $30,000 - $12,000 + $8,000 - $4,000 = $172,000.\n\nThe $20,000 dividend stays out. Dividends are financing, and this one, declared in December and payable in January, used no cash in Year 2 at all. See [The Indirect Method](/far/financial-statement-presentation/statement-of-cash-flows#the-indirect-method).",
+      "followups": [
+        "Why does a growing deferred tax liability add to cash?",
+        "Is unearned revenue treated like a current liability here?",
+        "How would a decrease in prepaid insurance be adjusted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00127.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $150,000.\n2. **Add back depreciation.** $150,000 + $30,000 = $180,000.\n3. **Subtract the decrease in unearned revenue.** Revenue was earned from cash collected in an earlier year: $180,000 - $12,000 = $168,000.\n4. **Add the increase in the deferred tax liability.** Deferred tax expense used no cash: $168,000 + $8,000 = $176,000.\n5. **Subtract the increase in prepaid insurance.** Cash was paid ahead of the expense: $176,000 - $4,000 = $172,000.\n6. **Leave out the dividend.** It is financing, and it was not paid until Year 3.\n\nNet cash provided by operating activities is $172,000.\n\nOn the exam, classify each deferred item as an asset or a liability first, then apply the same rule as for current items: liability up, add; asset up, subtract.",
+      "followups": [
+        "What if the deferred tax liability had decreased by $8,000?",
+        "Where is the declared dividend reported at year-end?",
+        "How would amortization of a patent be adjusted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00127.mcq-explain-choices": 1,
+    "MCQ-FAR-00127.mcq-concept": 1,
+    "MCQ-FAR-00127.mcq-steps": 1
+  }
+}

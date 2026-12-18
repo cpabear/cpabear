@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01051",
+  "hash": "64c5db8a9f82",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01051.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is May 14, Year 2. Under AU-C 265, the written communication of significant deficiencies and material weaknesses is best made by the report release date but must be made no later than 60 days after it. The report release date is March 15, Year 2, when Honeycomb & Hollow granted Polar permission to use the report.\n\n**March 1, Year 2.** This is the report date. The deadline is measured from the report release date, not the report date, and for a nonissuer the written communication may follow the report.\n\n**March 15, Year 2.** This is the report release date, by which the communication is best made. It is not the latest date for a nonissuer. A deadline of \"before the report is issued\" belongs to the auditor of an issuer under PCAOB standards.\n\n**April 30, Year 2.** This counts 60 days from the report date of March 1: 30 days to March 31 and 30 more to April 30. The 60 days run from the report release date instead.\n\n**May 14, Year 2.** This is the answer. Counting 60 days from March 15: 16 days to the end of March, 30 in April, and 14 in May, 16 + 30 + 14 = 60.",
+      "followups": [
+        "What must the written communication of deficiencies include?",
+        "Must the material weakness also go to management?",
+        "What is the deadline if Polar were an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01051.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the auditor of a nonissuer must communicate significant deficiencies and material weaknesses.\n\nUnder AU-C 265, the auditor communicates significant deficiencies and material weaknesses **in writing** to those charged with governance, including matters from earlier years that remain uncorrected, and generally to management as well. The timing has a preferred date and a deadline:\n\n- It is **best made by the report release date**, the date the auditor grants the entity permission to use the report, which is often a few days after the report date.\n- It **must be made no later than 60 days after** the report release date.\n\nIssuers are different. Under PCAOB standards, the auditor communicates significant deficiencies and material weaknesses in writing to management and the audit committee **before the auditor's report is issued**.\n\n| | Nonissuer (AU-C 265) | Issuer (PCAOB) |\n|---|---|---|\n| Form | In writing | In writing |\n| Latest date | 60 days after the report release date | Before the auditor's report is issued |\n\nFor Polar, a nonissuer, three dates are easy to confuse. The report date is March 1, Year 2. The report release date is March 15, Year 2. The deadline is 60 days after the release date: 16 days left in March, 30 in April, and 14 in May bring it to May 14, Year 2. See [Communicating Deficiencies](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#communicating-deficiencies).",
+      "followups": [
+        "When would the auditor not communicate to management?",
+        "Can other deficiencies be communicated orally?",
+        "Must uncorrected deficiencies from earlier years be repeated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01051.mcq-explain-choices": 1,
+    "MCQ-AUD-01051.mcq-concept": 1,
+    "MCQ-AUD-01051.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01386",
+  "hash": "6d656b3fa586",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01386.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000. At the indifference point, the two plans give the same EPS: (EBIT - $300,000) ÷ 800,000 = EBIT ÷ 1,000,000.\n\n**$300,000.** This is the debt plan's interest, 6% × $5,000,000. At that EBIT, the debt plan's EPS is zero, while the stock plan's is positive, so the plans are far from equal. It is a step in the computation, not the answer.\n\n**$1,125,000.** This subtracts after-tax interest, $300,000 × 0.75 = $225,000, from EBIT in the debt plan and then ignores tax. Interest is deducted in full before tax. If you keep taxes in, both sides are multiplied by 0.75 and that factor cancels; it never belongs on the interest alone.\n\n**$1,500,000.** This is the answer. The stock plan sells $5,000,000 ÷ $25 = 200,000 shares, for 1,000,000 in all. Solving (EBIT - $300,000) ÷ 800,000 = EBIT ÷ 1,000,000 gives 5 × (EBIT - $300,000) = 4 × EBIT, so EBIT = $1,500,000. Check: under debt, ($1,500,000 - $300,000) × 0.75 ÷ 800,000 = $1.125; under stock, $1,500,000 × 0.75 ÷ 1,000,000 = $1.125.\n\n**$2,000,000.** This divides $1,500,000 by 0.75, treating the indifference point as an after-tax amount that needs grossing up. The equation already solves for EBIT, a pretax figure, and the tax rate is the same under both plans, so it drops out.\n\nPanda expects $1,800,000 of EBIT, above the indifference point, so borrowing gives the higher EPS: ($1,800,000 - $300,000) × 0.75 ÷ 800,000 = $1.41, against $1,800,000 × 0.75 ÷ 1,000,000 = $1.35. Below $1,500,000, the stock plan would win.",
+      "followups": [
+        "What if Panda already had $1,000,000 of debt?",
+        "Why does debt win above the indifference point?",
+        "How could covenants affect choosing the debt plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01386.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests EPS analysis of a financing choice, and the indifference point between debt and equity.\n\nThe idea: borrowing adds fixed interest but no new shares; issuing stock adds shares but no interest. At low EBIT, the interest burden makes debt worse for EPS. At high EBIT, spreading earnings over fewer shares makes debt better. Somewhere between, the two plans give the same EPS, and that level of EBIT is the indifference point.\n\nThe rule: set the plans' EPS equal and solve for EBIT: (EBIT - interest under the debt plan) × (1 - T) ÷ shares under the debt plan = (EBIT - interest under the stock plan) × (1 - T) ÷ shares under the stock plan. The tax factor appears on both sides and cancels. If the company already has debt, its interest is subtracted on both sides.\n\nApplied to Panda: the debt plan pays 6% × $5,000,000 = $300,000 of interest and keeps 800,000 shares. The stock plan sells $5,000,000 ÷ $25 = 200,000 shares, for 1,000,000, with no interest. (EBIT - $300,000) ÷ 800,000 = EBIT ÷ 1,000,000 gives EBIT = $1,500,000, with EPS of $1.125 under either plan. Panda's expected $1,800,000 is above it, so debt gives the higher EPS, but management still has to weigh that against the added risk, the lower interest coverage, and any covenant limits.\n\nSee [Comparing Debt and Equity: EPS Analysis](/bar/business-analysis-prospective/capital-structure#comparing-debt-and-equity-eps-analysis).",
+      "followups": [
+        "What happens to each plan's EPS if EBIT is $1,200,000?",
+        "How does existing debt change the equation?",
+        "Why does the tax rate cancel out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01386.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the shares under each plan.** Debt: 800,000. Stock: $5,000,000 ÷ $25 = 200,000 new shares, for 1,000,000.\n2. **Find the interest under each plan.** Debt: 6% × $5,000,000 = $300,000. Stock: $0.\n3. **Set EPS equal.** (EBIT - $300,000) × 0.75 ÷ 800,000 = EBIT × 0.75 ÷ 1,000,000. Cancel the 0.75.\n4. **Simplify.** Divide both share counts by 200,000: (EBIT - $300,000) ÷ 4 = EBIT ÷ 5.\n5. **Solve.** 5 EBIT - $1,500,000 = 4 EBIT, so EBIT = $1,500,000.\n6. **Check.** ($1,500,000 - $300,000) × 0.75 ÷ 800,000 = $1.125, and $1,500,000 × 0.75 ÷ 1,000,000 = $1.125.\n\nThe indifference point is $1,500,000. On the exam, plug the answer back into both plans; equal EPS proves it.",
+      "followups": [
+        "What is EPS under each plan at $1,800,000?",
+        "How would a $30 share price change the answer?",
+        "What if the debt rate were 8%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01386.mcq-explain-choices": 1,
+    "MCQ-BAR-01386.mcq-concept": 1,
+    "MCQ-BAR-01386.mcq-steps": 1
+  }
+}

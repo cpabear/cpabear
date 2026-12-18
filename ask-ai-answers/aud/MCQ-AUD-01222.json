@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01222",
+  "hash": "d9b5e8887896",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01222.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,700,000. A low-risk auditee's major programs must cover at least 20% of total federal awards expended: 20% × $24,000,000 = $4,800,000. The two major programs already cover $2,500,000 + $600,000 = $3,100,000, so the auditor must add at least $4,800,000 - $3,100,000 = $1,700,000.\n\n**$1,700,000.** This is the answer: the gap between the 20% coverage requirement and the coverage the two existing major programs already provide.\n\n**$4,800,000.** This is the whole 20% requirement, with nothing subtracted. The $3,100,000 already covered by the new Type A program and the high-risk Type B program counts toward it.\n\n**$6,500,000.** This applies 40% instead of 20%: 40% × $24,000,000 = $9,600,000, and $9,600,000 - $3,100,000 = $6,500,000. The 40% rate is for an auditee that is not low risk.\n\n**$9,600,000.** This makes both mistakes: it uses 40% and subtracts nothing. Bear County is a low-risk auditee, and its existing major programs count toward coverage.\n\nThe 15 programs are there to distract; the number of programs does not affect the computation. To close the $1,700,000 gap, the auditor usually adds low-risk Type A programs.",
+      "followups": [
+        "Why is the new Type A program automatically a major program?",
+        "What makes an auditee low risk?",
+        "Which programs does the auditor add to meet coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01222.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests Step 4 of major program determination: the percentage-of-coverage rule. The risk-based steps pick out the riskiest programs, but if those happen to be small, the audit would test too little of the federal money. The coverage rule sets a floor.\n\nAt a minimum, the major programs are:\n\n1. All Type A programs that are **not** low risk\n2. The high-risk Type B programs from Step 3\n3. Any additional programs needed so that major programs cover at least **40%** of total federal awards expended, or **20%** for a **low-risk auditee**\n\nThe programs from the first two groups count toward the percentage, and the auditor adds programs only to close any gap.\n\n| Item | Amount |\n|---|---:|\n| Required coverage: 20% × $24,000,000 | $4,800,000 |\n| New Type A program, not low risk | $2,500,000 |\n| High-risk Type B program | $600,000 |\n| Covered so far | $3,100,000 |\n| Additional coverage needed | $1,700,000 |\n\nThe new Type A program is a major program because it has never been audited as one, so it cannot be low risk. Together with the high-risk Type B program, it covers $3,100,000, which is $1,700,000 short of $4,800,000. The auditor adds programs, usually low-risk Type A programs, totaling at least $1,700,000. See [Step 4: Determine the Major Programs and Check Coverage](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-4-determine-the-major-programs-and-check-coverage).",
+      "followups": [
+        "What if Bear County were not a low-risk auditee?",
+        "How did the worked example reach 42.5% coverage?",
+        "Can the auditor add a Type B program to meet coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01222.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the coverage percentage.** Bear County is a low-risk auditee, so major programs must cover at least 20% of total federal awards expended (40% otherwise).\n2. **Compute the required coverage.** 20% × $24,000,000 = $4,800,000.\n3. **Add up the major programs already identified.** The new Type A program that is not low risk, $2,500,000, and the high-risk Type B program, $600,000: $2,500,000 + $600,000 = $3,100,000.\n4. **Find the shortfall.** $4,800,000 - $3,100,000 = $1,700,000.\n\nThe auditor must include at least $1,700,000 of additional federal expenditures in major programs, usually by adding low-risk Type A programs. The 15 programs do not enter the computation.\n\nOn the exam, treat coverage as a two-step check: compute the required amount, then subtract what the risk-based steps already cover. Subtracting nothing, or using 40% for a low-risk auditee, produces the distractors.",
+      "followups": [
+        "What if the auditor added one $2,000,000 program?",
+        "Would a late filing change the coverage percentage?",
+        "Does coverage count dollars or the number of programs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01222.mcq-explain-choices": 1,
+    "MCQ-AUD-01222.mcq-concept": 1,
+    "MCQ-AUD-01222.mcq-steps": 1
+  }
+}

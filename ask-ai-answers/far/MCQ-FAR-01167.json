@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01167",
+  "hash": "8874e17449e2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01167.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the fact that Grizzly's current ratio fell to 1.3 in February with no waiver. A financing agreement shows the ability to refinance only if no provision is violated at the balance sheet date or afterward, before the statements are issued, unless the lender waives the violation.\n\n**Signed after the balance sheet date.** This does not matter. The ability to refinance must be shown before the statements are issued, not before year-end. An agreement signed in January or February, Year 3, qualifies, just as an actual refinancing in that period would.\n\n**A different lender.** This does not matter either. Refinancing replaces the short-term obligation with long-term financing, and that financing can come from any lender. What the rule asks of the lender is that it be expected to be financially capable of honoring the agreement, and Grizzly's bank is.\n\n**No borrowing until maturity.** A qualifying agreement shows the ability to refinance by itself. Grizzly does not need to draw on it before issuing its statements; it will borrow to pay the note when the note comes due on March 15.\n\n**Current ratio of 1.3 in February, with no waiver.** This is the answer. The agreement lets the bank cancel if the current ratio falls below 1.5, an objectively measurable provision. A breach after the balance sheet date but before the statements are issued disqualifies the agreement unless the bank waives it. With no waiver, the agreement no longer shows that Grizzly can refinance, and Grizzly has not refinanced in any other way, so the entire $500,000 is current.\n\nHad the bank waived the violation, Grizzly could exclude the whole $500,000, since the $600,000 available under the agreement covers it.",
+      "followups": [
+        "What if the bank had waived the violation?",
+        "What if the agreement allowed only $400,000 of borrowing?",
+        "Does a clause based on the lender's judgment disqualify an agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01167.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a financing agreement, rather than an actual refinancing, shows that a company can refinance short-term debt. The idea: an agreement counts only if the lender cannot easily walk away from it, so the company can really count on the money.\n\nUnder ASC 470-10, the agreement must clearly permit refinancing on a long-term basis on terms that are readily determinable, and three conditions must hold:\n\n1. It does not expire within one year of the balance sheet date (or the operating cycle, if longer), and in that period the lender cannot cancel it or call the borrowings except for a violation of a provision whose compliance is objectively determinable or measurable.\n2. No provision was violated at the balance sheet date or afterward, before the statements are issued, unless the lender has waived the violation.\n3. The lender is expected to be financially capable of honoring it.\n\nApplied to Grizzly: the agreement runs five years, its only cancellation clause is a current ratio test, which is objectively measurable, the bank is financially sound, and the $600,000 available covers the $500,000 note. As described, it qualifies. But if the current ratio fell to 1.3 in February, the second condition fails: a violation occurred after year-end and before the statements were issued, and the bank has not waived it. The agreement then shows nothing, and the whole note is current.\n\nThe chapter's section on [Refinancing Under a Financing Agreement](/far/liabilities/current-liabilities-and-contingencies#refinancing-under-a-financing-agreement) lists the conditions and shows how to limit the exclusion when the amount available fluctuates.",
+      "followups": [
+        "How is the exclusion limited when borrowing depends on inventory?",
+        "What if the agreement expired in ten months?",
+        "Does a material adverse change clause disqualify the agreement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01167.mcq-explain-choices": 1,
+    "MCQ-FAR-01167.mcq-concept": 1,
+    "MCQ-FAR-01167.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00985",
+  "hash": "f44230f7d9cc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00985.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the manual input symbol, because invoice data is captured once. The documented flowchart shows the AP clerk keying each invoice into the ERP, and the improved process replaces that keying with the ERP's invoice capture.\n\n**The manual input symbol.** Keying data is drawn as manual input, a shape with a sloped top. In the improved process the ERP's capture module reads the e-invoice or PDF, so no one keys it and the symbol disappears. That removes the keying cost and the keying errors that come with it.\n\n**The document symbol.** Invoices still arrive as documents. The improved flowchart opens the ERP lane with an e-invoice or PDF drawn as a document; what changed is that the system reads it instead of a clerk.\n\n**The decision symbol.** The improved flowchart has two decisions, whether the invoice matches and whether it is over $10,000. Automation moves decisions into the system; it does not remove them from the chart.\n\n**The database symbol.** The vendor master and the PO and receipt data still appear as databases, drawn as cylinders, in Purchasing's box, just as in the documented flowchart. The vendor master stays in Purchasing by design; what changed is that the ERP roles now enforce it.",
+      "followups": [
+        "Why did the match move into the ERP lane?",
+        "How much clerk time does the improved process save?",
+        "What new controls does the improved process need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00985.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to read an improvement from a before-and-after flowchart. Each flowchart symbol has one meaning, so a change in symbols tells you what changed in the process. A manual input, drawn as a shape with a sloped top, is data keyed in by a person, and every manual input is a point where data can be keyed wrong. Keying data that already exists electronically is a common root cause of cost and errors, and capturing the data once is the usual fix.\n\nPolar Inc.'s documented flowchart shows the AP clerk keying each vendor invoice into the ERP, then matching it by hand. The improved flowchart changes three things:\n\n- The manual input symbol is gone, because the ERP's invoice-capture module reads each e-invoice or PDF.\n- The match has moved from the clerk's lane to the ERP lane and covers every invoice, leaving the clerk only the exceptions.\n- The check has become an ACH file that a second person approves in the bank portal.\n\nWhat stays is just as telling: the invoice is still a document, the system still makes decisions (whether the invoice matches, and whether it is over $10,000), and the vendor master still sits in Purchasing, now enforced by ERP roles.\n\nSee [The Improved Process](/isc/data-management/reconciling-and-improving-processes#the-improved-process).",
+      "followups": [
+        "What other differences did the walkthrough find?",
+        "Why does the improved process cost less than today's?",
+        "What controls does the automated match need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00985.mcq-explain-choices": 1,
+    "MCQ-ISC-00985.mcq-concept": 1
+  }
+}

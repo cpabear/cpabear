@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01389",
+  "hash": "7bfcde0f3235",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01389.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $94,753. Each later payment is a single sum, so it is discounted with the present value of $1 factor for its own number of years, and the two present values are added.\n\n**$94,753.** This is the answer. The $60,000 arrives in three years: $60,000 × 0.751315 = $45,079. The $80,000 arrives in five years: $80,000 × 0.620921 = $49,674. Together they are worth $45,079 + $49,674 = $94,753 today, so any single payment of at least that amount leaves Panda as well off.\n\n**$99,487.** This discounts with simple interest: $60,000 ÷ 1.30 + $80,000 ÷ 1.50. Interest compounds, so each payment is divided by 1.10 raised to its number of years, 1.331 for three years and 1.611 for five, not by 1 plus 10% times the years. The present value factors already do this division.\n\n**$105,184.** This discounts the whole $140,000 for three years, as if both payments arrived together at the end of Year 3. The $80,000 comes two years later, so it loses more value and takes the five-period factor.\n\n**$140,000.** This adds the payments without discounting them. A dollar received in three or five years is worth less than a dollar today, because today's dollar can be invested to earn 10% in the meantime.\n\nThe future value factors in the table are not needed. They grow an amount today forward, which answers the opposite question.",
+      "followups": [
+        "How much would $94,753 grow to in five years?",
+        "What if Panda's discount rate were 12% instead?",
+        "Why is simple interest the wrong way to discount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01389.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests present value: what an amount received later is worth today. A dollar today is worth more than a dollar in three years, because today's dollar can be invested to earn a return in the meantime. So before Panda can compare a payment today with payments later, it must discount the later ones back to today.\n\nThe rule for a single sum is present value = future amount ÷ (1 + r)^n, where r is the discount rate per period and n is the number of periods. The present value of $1 factor does that division for you: multiply the amount by the factor for its own number of periods. When there are several single sums at different dates, discount each one separately and add the results.\n\nHere the $60,000 is three periods away and the $80,000 five periods away, at 10%:\n\n- $60,000 × 0.751315 = $45,079\n- $80,000 × 0.620921 = $49,674\n\nThe total, $94,753, is what the two payments are worth today, so it is the smallest single payment Panda should accept instead. The future value factors work the other way, growing an amount today forward: future value = present value × (1 + r)^n.\n\nThe chapter's section on [Present Value and Future Value](/bar/business-analysis-prospective/investment-alternatives#present-value-and-future-value) gives both formulas with an example.",
+      "followups": [
+        "What is the difference between present value and future value?",
+        "How do I discount a payment due in four years?",
+        "Why does a higher discount rate lower present value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01389.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify each cash flow and its timing.** $60,000 in three years and $80,000 in five years. They are single sums, not an annuity.\n2. **Pick the present value of $1 factor for each.** Three periods at 10%: 0.751315. Five periods at 10%: 0.620921.\n3. **Discount the first payment.** $60,000 × 0.751315 = $45,079.\n4. **Discount the second payment.** $80,000 × 0.620921 = $49,674.\n5. **Add the present values.** $45,079 + $49,674 = $94,753.\n6. **Compare with the offer.** Any single payment today of $94,753 or more leaves Panda at least as well off.\n\nThe answer is $94,753. On the exam, sketch a timeline first, so each amount gets the factor for its own date and the future value factors stay out of the way.",
+      "followups": [
+        "What if both payments came at the end of Year 5?",
+        "How would I check this answer with future value factors?",
+        "When would an annuity factor apply instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01389.mcq-explain-choices": 1,
+    "MCQ-BAR-01389.mcq-concept": 1,
+    "MCQ-BAR-01389.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01813",
+  "hash": "7620cb22fb59",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01813.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000; $450,000. The missing write-down overstates inventory by its full amount and net income by that amount net of tax.\n\n**$450,000; $450,000.** This applies the tax rate to the inventory effect too. Inventory would fall by the whole $600,000 if the write-down were recorded. Income tax reduces the effect on net income, not the inventory balance.\n\n**$600,000; $150,000.** The inventory effect is right, but $150,000 is the tax effect of the write-down, $600,000 × 25%, not its effect on net income. The mistake is stopping at the tax instead of subtracting it.\n\n**$600,000; $450,000.** This is the answer. Inventory is overstated by $600,000. Recording the write-down would add $600,000 of expense and reduce income tax expense by $150,000, so net income is overstated by $600,000 - $150,000 = $450,000.\n\n**$600,000; $600,000.** This ignores the tax effect on net income. A pretax charge of $600,000 at a 25% rate lowers net income by only $450,000.\n\nThe $7.5 million inventory balance is not needed. Because Panda will not record the write-down, the auditor's report describes it and these effects in a separate paragraph, and the conclusion begins \"with the exception of the matter described in the following paragraph.\"",
+      "followups": [
+        "How would the effects change at a 30% tax rate?",
+        "When would the auditor consider withdrawing from the review?",
+        "Would the write-down affect planning for the year-end audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01813.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a review report is modified for a departure from the applicable framework. The idea: when the interim information contains a material error that management will not fix, the auditor cannot say it is unaware of needed modifications. So it says what the problem is and puts a number on it where it can.\n\nThe rule: if the interim information is materially affected by a departure from the applicable framework, including inadequate disclosure, and management will not correct it, the auditor modifies the report. A separate paragraph describes the departure and its effects, if practicable, and the conclusion begins \"Based on our review, with the exception of the matter described in the following paragraph, we are not aware of any material modifications...\" If the problems are so significant that a modified report would not be enough, the auditor considers withdrawing from the review.\n\nApplied to Panda: the unrecorded $600,000 write-down is material and management declines to record it, so the report is modified. The paragraph reports that inventory is overstated by $600,000 and net income by $600,000 × (1 - 0.25) = $450,000. A review report never contains a qualified opinion: the exception sits in the conclusion.\n\nSee [Departures From the Framework](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#departures-from-the-framework).",
+      "followups": [
+        "How does the conclusion wording change in a modified report?",
+        "Is inadequate disclosure also a departure from the framework?",
+        "What if the effects were not practicable to determine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01813.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Effect on inventory.** The write-down reduces inventory directly, so leaving it out overstates inventory by $600,000.\n2. **Pretax effect on income.** Recording the write-down would add $600,000 of expense.\n3. **Tax effect.** That expense would lower income tax expense by $600,000 × 25% = $150,000.\n4. **Effect on net income.** $600,000 - $150,000 = $450,000, the same as $600,000 × (1 - 0.25).\n5. **Set aside the balance.** The $7.5 million of inventory does not enter the effects.\n\nInventory is overstated by $600,000 and net income by $450,000. On the exam, an asset moves by the full pretax amount, while net income moves by the amount net of tax.",
+      "followups": [
+        "What if the write-down were not deductible for taxes?",
+        "What does the separate paragraph in the report say?",
+        "Would an omitted disclosure be handled the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01813.mcq-explain-choices": 1,
+    "MCQ-AUD-01813.mcq-concept": 1,
+    "MCQ-AUD-01813.mcq-steps": 1
+  }
+}

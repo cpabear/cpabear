@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00622",
+  "hash": "37a9ff089b3d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00622.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $280,000. Goodwill is the consideration transferred plus the fair value of the NCI, less the identifiable net assets at fair value. The consideration is $1,000,000 of cash plus the $50,000 earn-out, or $1,050,000. The identifiable net assets are $400,000 + $240,000 + $600,000 + $80,000 - $300,000 = $1,020,000. Goodwill is ($1,050,000 + $250,000) - $1,020,000 = $280,000.\n\n**$230,000.** This leaves out the earn-out: ($1,000,000 + $250,000) - $1,020,000. Contingent consideration is part of the consideration transferred, at its acquisition-date fair value.\n\n**$280,000.** This is the answer.\n\n**$310,000.** This adds the $30,000 of advisory fees to the consideration. Acquisition-related costs are expensed and do not affect goodwill.\n\n**$500,000.** This uses Sun Bear's book values: $400,000 + $200,000 + $500,000 - $300,000 = $800,000 of net assets, with no customer relationships, and ($1,050,000 + $250,000) - $800,000 = $500,000. Goodwill is measured against fair values, including identifiable intangibles Sun Bear never recorded.",
+      "followups": [
+        "How much of the goodwill belongs to the NCI?",
+        "What if the earn-out's fair value rose to $70,000 later?",
+        "Why are the customer relationships recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00622.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question puts the whole acquisition method together for an 80% acquisition.\n\nThe idea: Polar controls Sun Bear, so it records 100% of Sun Bear's identifiable assets and liabilities at fair value, including intangibles Sun Bear never recorded, and records the 20% it does not own as an NCI at fair value. Goodwill is what is left over:\n\nGoodwill = consideration transferred + fair value of NCI - fair value of identifiable net assets\n\n- **Consideration transferred:** $1,000,000 of cash + $50,000 earn-out = $1,050,000. The $30,000 of advisory fees is expensed.\n- **NCI at fair value:** $250,000.\n- **Identifiable net assets at fair value:** $400,000 + $240,000 + $600,000 + $80,000 - $300,000 = $1,020,000.\n- **Goodwill:** $1,050,000 + $250,000 - $1,020,000 = $280,000.\n\nThe acquisition entry puts every piece in place:\n\n```journal\nApr 1, Year 1\nDr. Cash and receivables[a] 400,000\nDr. Inventory[a] 240,000\nDr. Property, plant, and equipment[a] 600,000\nDr. Customer relationships[a] 80,000\nDr. Goodwill[a] 280,000\nCr. Liabilities assumed[l] 300,000\nCr. Cash[a] 1,000,000\nCr. Contingent consideration liability[l] 50,000\nCr. Noncontrolling interest[e] 250,000\n```\n\nSee [Comprehensive Example: Bear Co. Acquires 75% of Polar Inc.](/bar/technical-accounting-combinations-and-reporting/business-combinations#comprehensive-example-bear-co-acquires-75-of-polar-inc).",
+      "followups": [
+        "What entry records the $30,000 of advisory fees?",
+        "What if an appraisal later raised the PP&E by $20,000?",
+        "Where does the NCI appear in Polar's balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00622.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the consideration transferred.** $1,000,000 cash + $50,000 earn-out = $1,050,000. The $30,000 of advisory fees is expensed.\n2. **Add the NCI at fair value.** $1,050,000 + $250,000 = $1,300,000.\n3. **Compute identifiable net assets at fair value.** $400,000 + $240,000 + $600,000 + $80,000 - $300,000 = $1,020,000.\n4. **Compute goodwill.** $1,300,000 - $1,020,000 = $280,000.\n\nThe answer is $280,000.\n\nOn the exam, set the book value column aside before you start, and scan the stem for unrecorded intangibles to add.",
+      "followups": [
+        "What if Sun Bear's liabilities were $350,000?",
+        "What if the NCI's fair value were $200,000?",
+        "Would a private company recognize the customer relationships?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00622.mcq-explain-choices": 1,
+    "MCQ-BAR-00622.mcq-concept": 1,
+    "MCQ-BAR-00622.mcq-steps": 1
+  }
+}

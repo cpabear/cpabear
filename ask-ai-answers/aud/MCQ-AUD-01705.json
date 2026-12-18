@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01705",
+  "hash": "ab1988559a60",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01705.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is March 6, Year 2, the report date. The report date marks the end of the auditor's responsibility for searching out subsequent events.\n\n**December 31, Year 1.** This is the balance sheet date, where the subsequent events period begins. Events between it and the report date may require adjustment or disclosure, so the auditor's search cannot stop here.\n\n**March 6, Year 2.** This is the answer. The report is dated no earlier than the day the auditor has sufficient appropriate evidence for the opinion, including management's assertion that it takes responsibility for the statements. Honeycomb & Hollow had that evidence on March 6 and dated the report that day, so its search for subsequent events runs through March 6.\n\n**March 15, Year 2.** This confuses the report date with the delivery date. The report is not dated when it reaches Kodiak's partners, and delivering it does not extend the auditor's responsibility.\n\n**March 20, Year 2.** This ties the auditor's responsibility to the day Kodiak distributes its statements. What the entity does with the report afterward does not move the report date or the end of the auditor's search.\n\nOne related rule: if an event requiring disclosure came to light after March 6 but before the report was released on March 15, the auditor could dual date the report, keeping March 6 for everything except the note on the new event, which would carry its own later date.",
+      "followups": [
+        "When can the auditor dual date its report?",
+        "What evidence must the auditor have before dating the report?",
+        "What if the auditor dated the whole report later instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01705.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the report date means. In plain English, the date on the report tells readers how far forward the auditor looked. The auditor stands behind the statements as of that day, not as of the day the report is mailed or used.\n\nThe rule: the report is dated no earlier than the date on which the auditor has obtained sufficient appropriate audit evidence to support the opinion. Under AICPA standards, that evidence includes evidence that the audit documentation has been reviewed, that all the statements, including disclosures, have been prepared, and that management has asserted that it takes responsibility for them. The report date is not the delivery date. It marks the end of the auditor's responsibility for searching out subsequent events.\n\nApplied to Kodiak: the auditor obtained sufficient appropriate evidence, including management's assertion of responsibility, on March 6, Year 2, and dated the report that day. Its search for subsequent events therefore covers the period from December 31, Year 1, through March 6, Year 2. Delivering the report on March 15 and Kodiak's sending the statements to lenders on March 20 do not extend it. An event that came to light after March 6 but before release could be handled by dual dating.\n\nThe chapter's section [Dating the Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#dating-the-report) explains the date and dual dating.",
+      "followups": [
+        "Does a delay in delivering the report change its date?",
+        "How does dual dating limit the auditor's responsibility?",
+        "Can the report be dated before management approves the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01705.mcq-explain-choices": 1,
+    "MCQ-AUD-01705.mcq-concept": 1
+  }
+}

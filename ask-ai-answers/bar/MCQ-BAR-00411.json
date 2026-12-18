@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00411",
+  "hash": "29d5022a925c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00411.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000. Grizzly never owes less than $1,500,000, so that amount is a permanent need. Refinancing it with long-term funds lets the line fall to zero at the seasonal low.\n\n**$1,500,000.** This is the answer. A clean-up requirement means the line must reach zero for 30 days, which can happen only at the low point of borrowing. At that low Grizzly owes $1,500,000, so that is the least it must move to long-term debt or equity. The line then carries only the seasonal part, which rises to $4,000,000 - $1,500,000 = $2,500,000 at the third-quarter peak and falls to zero in the first quarter.\n\n**$2,500,000.** This refinances the seasonal swing, $4,000,000 - $1,500,000. That part turns back into cash each year and is what the line is meant to finance. The part that never turns back is the $1,500,000 still owed at the low.\n\n**$2,750,000.** This is the average of the four quarter-end balances: ($1,500,000 + $3,000,000 + $4,000,000 + $2,500,000) ÷ 4. The clean-up requires the line to reach zero only at the seasonal low, so the average does not matter.\n\n**$4,000,000.** This refinances the peak. It would meet the requirement, but it is not the least amount: it would leave the line unused and Grizzly holding idle cash for most of the year, the conservative strategy.\n\nThe two rates, 6.5% for the line and 8% for long-term debt, show the price of the change, $1,500,000 × 1.5% = $22,500 a year, but they do not change the amount.",
+      "followups": [
+        "Why does a bank want a clean-up period?",
+        "What if the lowest balance were $500,000?",
+        "Which strategy finances the peak with long-term funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00411.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the clean-up period and what it reveals about permanent and seasonal financing needs.\n\nA bank that adds a clean-up period to a seasonal line wants proof that the line finances needs that turn back into cash, such as goods built up for the busy season, rather than permanent ones. Requiring the balance to reach zero for 30 to 60 days each year enforces that. Any borrowing that never falls away is a permanent need, and under the matching strategy a permanent need belongs with a permanent source: long-term debt or equity.\n\n| Grizzly's borrowing | Amount | Financed by |\n|---|---:|---|\n| Permanent: the lowest balance all year | $1,500,000 | Long-term funds |\n| Seasonal: the peak less the low ($4,000,000 - $1,500,000) | 2,500,000 | The bank line |\n| Peak | $4,000,000 | |\n\nBecause the balance never falls below $1,500,000, that much would still be owed when the line must be at zero, so moving it to long-term funds is the least Grizzly can do to comply. Long-term debt costs 8% - 6.5% = 1.5 percentage points more, or $22,500 a year, the price of no longer financing a permanent need with short-term money that must keep being refinanced. See [Lines of Credit and Revolving Credit Agreements](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#lines-of-credit-and-revolving-credit-agreements).",
+      "followups": [
+        "Could Grizzly use equity instead of long-term debt?",
+        "What is refinancing risk under the aggressive strategy?",
+        "How does the matching strategy treat seasonal needs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00411.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the low point.** The balance never falls below $1,500,000, and the first-quarter balance is $1,500,000.\n2. **Identify the permanent need.** Whatever is owed at the low is never repaid from seasonal cash: $1,500,000.\n3. **Apply the clean-up.** For the line to reach zero, that $1,500,000 must come from long-term funds.\n4. **Check the seasonal part.** At the peak the line carries $4,000,000 - $1,500,000 = $2,500,000, and it falls to zero at the low.\n5. **Price the change.** $1,500,000 × (8% - 6.5%) = $22,500 a year more in interest, a cost that does not change the amount.\n\nThe answer is $1,500,000.\n\nOn the exam, the least amount to refinance is the low point of borrowing, not the peak, the average, or the swing.",
+      "followups": [
+        "What if borrowing never fell below $2,000,000?",
+        "Why isn't the average balance the answer?",
+        "How does refinancing change Grizzly's current ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00411.mcq-explain-choices": 1,
+    "MCQ-BAR-00411.mcq-concept": 1,
+    "MCQ-BAR-00411.mcq-steps": 1
+  }
+}

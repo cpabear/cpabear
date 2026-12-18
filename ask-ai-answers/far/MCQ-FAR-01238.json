@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01238",
+  "hash": "fc95a95e48b8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01238.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is liability for the 4,000 shares and stockholders' equity for the other 16,000. Stock redeemable at the holder's option is not a liability until redemption becomes certain, and a company that is not an SEC registrant keeps it in stockholders' equity until then.\n\n**Liability; liability.** This treats the whole class as mandatorily redeemable because every holder has the right to redeem. A right is not an obligation certain to be exercised: the holders of the 16,000 shares may never use it, so Panda has no unconditional obligation for those shares.\n\n**Liability; temporary equity.** This gets the 4,000 shares right but applies the SEC's rule to the rest. Only SEC registrants present stock redeemable at the holder's option as temporary equity, between liabilities and stockholders' equity. Panda is not a registrant.\n\n**Stockholders' equity; stockholders' equity.** This ignores the notices. Once holders exercise their right, redemption of their shares is no longer conditional, and those shares are reclassified as a liability.\n\n**Liability; stockholders' equity.** This is the answer. The 4,000 shares are certain to be redeemed on January 15, Year 3, so they are a liability. The 16,000 shares remain equity, with their redemption terms disclosed.\n\n| Redemption feature | Not an SEC registrant | SEC registrant |\n|---|---|---|\n| Required on a fixed date, or right exercised | Liability | Liability |\n| At the holder's option, not exercised | Stockholders' equity | Temporary equity |\n| At the issuer's option | Stockholders' equity | Stockholders' equity |",
+      "followups": [
+        "How would an SEC registrant present the 16,000 shares?",
+        "Are dividends on temporary equity reported as interest expense?",
+        "How is callable preferred stock classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01238.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where preferred stock goes when the holder, not the issuer, decides whether it is redeemed. The key idea is certainty: a liability exists when the issuer cannot avoid paying. A holder's right to demand cash makes payment possible, but not certain, until the holder actually exercises it.\n\nThe rule: under ASC 480, preferred stock is a liability only when redemption is mandatory, on a fixed date or an event certain to occur. Stock redeemable at the holder's option, or on an event outside the issuer's control, falls short of that test. A company that is not an SEC registrant reports it in stockholders' equity and discloses the redemption terms; an SEC registrant presents it as temporary equity. Either way, once a holder exercises the right, redemption of those shares becomes certain, and they are reclassified as a liability.\n\nApplied to Panda: it is not an SEC registrant, so its puttable preferred stock is in stockholders' equity. On December 20, Year 2, holders of 4,000 shares gave notice, so those shares must be redeemed on January 15, Year 3, and become a liability. The other 16,000 shares, whose holders have not acted, stay in stockholders' equity.\n\nThe chapter compares the treatments in [Preferred Stock Redeemable at the Holder's Option](/far/equity/stockholders-equity#preferred-stock-redeemable-at-the-holders-option).",
+      "followups": [
+        "What is temporary equity, and who must use it?",
+        "What makes preferred stock mandatorily redeemable?",
+        "Are dividends on the 16,000 shares interest expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01238.mcq-explain-choices": 1,
+    "MCQ-FAR-01238.mcq-concept": 1,
+    "MCQ-FAR-01238.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00893",
+  "hash": "1c6428e6db6e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00893.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Riley must file Form 709, due October 15, 2027. A donor files a gift tax return for any year in which gifts to one donee exceed the annual exclusion, and an extension of the donor's income tax return also extends Form 709.\n\n**Niece must file, due April 15, 2027.** This puts the return on the wrong person. The donor, not the donee, is liable for the gift tax, so the donor files Form 709. Riley's niece has nothing to report.\n\n**Need not file, because his credit covers the gift.** This ties the filing requirement to tax owed. The test is whether gifts to any one donee, other than a U.S. citizen spouse, exceed the annual exclusion. Riley's $45,000 gift exceeds the $19,000 exclusion by $26,000, so he has a taxable gift and must file, even though his unified credit leaves no tax to pay. The return records that $26,000 against his lifetime exclusion.\n\n**Must file, due April 15, 2027, despite his extension.** April 15 of the following year is the normal due date, but this treats the extension as reaching only the income tax return. An extension of the donor's income tax return also extends Form 709.\n\n**Must file, due October 15, 2027.** This is the answer. Riley must file because the gift exceeds the exclusion, and his 6-month extension of his 2026 income tax return moves the Form 709 due date from April 15, 2027, to October 15, 2027.\n\n| Question | Rule | Riley |\n|---|---|---|\n| Who files? | The donor | Riley |\n| Must he file? | Gifts to one donee exceed the annual exclusion | Yes: $45,000 exceeds $19,000 |\n| When? | April 15, extended with the income tax return | October 15, 2027 |",
+      "followups": [
+        "Would Riley file if he gave his wife $45,000 instead?",
+        "Would a gift in trust for his niece change this?",
+        "What if Riley and his wife elected to split gifts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00893.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the compliance side of the gift tax: who files the return, when one is required, and when it is due.\n\nThe idea is simple. The gift tax is the donor's tax, so the donor files Form 709 and pays any tax, not the person who receives the gift. A return is needed even when no tax is due, because each taxable gift uses part of the donor's lifetime exclusion, and the return keeps the record of it.\n\nThe rules:\n\n- **Who:** the donor.\n- **When required:** for any year in which gifts to any one donee (other than a U.S. citizen spouse) exceed the annual exclusion, the donor gives any future interest, or the donor and spouse elect to split gifts.\n- **Due date:** April 15 of the year after the gift. An extension of the donor's income tax return also extends Form 709.\n\nApplied to Riley: his $45,000 cash gift to his niece exceeds the $19,000 annual exclusion for 2026, so he has a $26,000 taxable gift and must file, although his unified credit means he owes nothing. The normal due date is April 15, 2027, but his automatic 6-month extension of his 2026 income tax return carries Form 709 with it, to October 15, 2027.\n\nThe chapter's section [What Is a Gift](/tcp/gift-taxation#what-is-a-gift) sets out these elements in its table, along with the filing triggers.",
+      "followups": [
+        "Must Riley file if the gift were exactly $19,000?",
+        "When is a gift to a revocable trust complete?",
+        "Does paying tuition directly to a school require a return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00893.mcq-explain-choices": 1,
+    "MCQ-TCP-00893.mcq-concept": 1
+  }
+}

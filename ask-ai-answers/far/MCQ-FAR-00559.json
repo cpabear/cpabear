@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00559",
+  "hash": "40875e1a66cd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00559.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Lower; higher.\" Compared with a finance lease, an operating lease gives lower expense in Year 1 and higher operating cash outflows.\n\n**Higher; higher.** This gets the expense backward. A finance lease's expense is interest plus amortization, and interest is highest in Year 1, when the liability is largest. So the finance lease's Year 1 expense is above the payment, and the operating lease's straight-line expense is lower.\n\n**Lower; no effect.** The expense is right, but classification also changes the statement of cash flows. An operating lease puts the whole payment in operating activities. A finance lease puts only the interest there and the principal in financing activities.\n\n**Lower; higher.** This is the answer. With equal payments and no other costs, the operating lease's straight-line expense equals the payment, which is below the finance lease's interest plus amortization in Year 1. And the whole payment is an operating outflow, more than the interest alone.\n\n**No effect; higher.** Total expense over the life of the lease is the same either way, equal to the total payments, but each year's expense is not. Year 1 is where the finance lease's front-loading shows.",
+      "followups": [
+        "In which year does finance lease expense fall below the payment?",
+        "Is the balance sheet different under the two classifications?",
+        "Where does a finance lease's principal payment go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00559.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how lease classification changes the financial statements. Both an operating lease and a finance lease put the same ROU asset and lease liability on the balance sheet at commencement. Classification changes the income statement and the statement of cash flows.\n\n| | Operating lease | Finance lease |\n|---|---|---|\n| Expense | Single straight-line lease cost | Interest plus amortization, front-loaded |\n| Cash flows | Whole payment in operating | Interest in operating, principal in financing |\n| Total expense over the life | Equals total payments | Equals total payments |\n\nAn example with round numbers shows the gap. Say Bear Co. leases equipment for five years at $24,000 a year, paid at year-end, at 6%, so the liability and ROU asset start at $101,097.\n\n| Year 1 | Operating lease | Finance lease |\n|---|--:|--:|\n| Expense | $24,000 | $6,066 interest + $20,219 amortization = $26,285 |\n| Operating cash outflow | $24,000 | $6,066 |\n\nSo, compared with a finance lease, the operating lease gives lower Year 1 expense and higher Year 1 operating cash outflows: \"Lower; higher.\" In the later years the finance lease's interest falls and its expense drops below the payment, so the totals match over the five years. See [Comparison: Operating vs. Finance Lease](/far/special-topics-and-transactions/lease-accounting#comparison-operating-vs-finance-lease).",
+      "followups": [
+        "Does classification change the ROU asset at commencement?",
+        "What makes a lease a finance lease in the first place?",
+        "How are ROU assets obtained shown as noncash activity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00559.mcq-explain-choices": 1,
+    "MCQ-FAR-00559.mcq-concept": 1,
+    "MCQ-FAR-00559.mcq-remember": 1
+  }
+}

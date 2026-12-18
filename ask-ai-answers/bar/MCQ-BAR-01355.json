@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01355",
+  "hash": "2e1d5e1057af",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01355.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,400,000; salary plan. Two cost structures tie where the difference in fixed costs equals the difference in contribution margin, and above that point the structure with the higher margin earns more.\n\n**$1,600,000; salary plan.** This divides the $240,000 of salaries by the full 15% commission rate. The salary plan also pays a 5% commission, so each sales dollar under it keeps only 10 cents more than under the commission plan. The second part is right for $3,000,000 of sales, but the indifference point is wrong.\n\n**$2,400,000; commission plan.** The indifference point is right, but the plan is not. Expected sales of $3,000,000 are above $2,400,000, and above the indifference point the plan with the higher contribution margin ratio, the salary plan at 35%, earns more.\n\n**$2,400,000; salary plan.** This is the answer. The salary plan's CM ratio is 40% - 5% = 35% and the commission plan's 40% - 15% = 25%. The plans tie at $240,000 ÷ 10% = $2,400,000. At $3,000,000, the salary plan earns $3,000,000 × 35% - $740,000 = $310,000, against $3,000,000 × 25% - $500,000 = $250,000 for the commission plan.\n\n**$4,800,000; commission plan.** This divides the salaries by the salary plan's 5% commission rate. The salaries are made up by the 10-point gap between the two rates, not by the 5% rate alone. With the indifference point wrongly placed above expected sales, it then picks the wrong plan as well.\n\nThe $500,000 of other fixed costs is the same under both plans, so it cancels out of the comparison.",
+      "followups": [
+        "Which plan has the higher degree of operating leverage?",
+        "What is each plan's breakeven sales level?",
+        "What if Panda expected sales of only $2,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01355.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the indifference point between two cost structures. The idea: one alternative has higher fixed costs but keeps more of each sale; the other has lower fixed costs but keeps less. At low volume the lower fixed costs win, at high volume the higher margin wins, and somewhere between they earn the same.\n\nThe rule: set the two profit equations equal and solve for volume. The shortcut is the difference in fixed costs ÷ the difference in contribution margin, per unit for an answer in units or as a ratio for an answer in sales dollars. Below the indifference point, the alternative with lower fixed costs earns more; above it, the one with the higher contribution margin does.\n\nApplied to Panda: commissions are variable costs, so they lower the CM ratio. The salary plan keeps 40% - 5% = 35% of each sales dollar and the commission plan 25%. The $240,000 of salaries is the only difference in fixed costs, so the plans tie at $240,000 ÷ 10% = $2,400,000 of sales. Expected sales of $3,000,000 are above that, so the salary plan earns more: $310,000 against $250,000. The extra $60,000 is the 10-point margin advantage on the $600,000 of sales above the indifference point.\n\nSee [Comparing Cost Structures: The Indifference Point](/bar/business-analysis-prospective/planning-techniques#comparing-cost-structures-the-indifference-point), where Bear Co.'s two plants tie at 7,000 coolers.",
+      "followups": [
+        "Which plan carries more risk if sales fall short?",
+        "Why is Bear Co.'s indifference point not where automation stops paying?",
+        "How do I find an indifference point in units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01355.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Adjust each plan's CM ratio.** Salary plan: 40% - 5% = 35%. Commission plan: 40% - 15% = 25%.\n2. **Find the differences.** Fixed costs differ by $240,000, the salaries; CM ratios differ by 10 points.\n3. **Solve for the indifference point.** $240,000 ÷ 10% = $2,400,000 of sales.\n4. **Compare with expected sales.** $3,000,000 is above $2,400,000, so the higher-margin salary plan wins.\n5. **Confirm.** Salary plan: $3,000,000 × 35% - ($500,000 + $240,000) = $310,000. Commission plan: $3,000,000 × 25% - $500,000 = $250,000.\n\nThe answer is $2,400,000; salary plan. On the exam, ignore fixed costs common to both choices and divide only the difference.",
+      "followups": [
+        "Do both plans earn $100,000 at $2,400,000 of sales?",
+        "What if the salary plan paid a 7% commission?",
+        "Would a 45% ratio before commissions change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01355.mcq-explain-choices": 1,
+    "MCQ-BAR-01355.mcq-concept": 1,
+    "MCQ-BAR-01355.mcq-steps": 1
+  }
+}

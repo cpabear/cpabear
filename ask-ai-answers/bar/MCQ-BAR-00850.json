@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00850",
+  "hash": "710f0fde0320",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00850.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,100,000. Long-term liabilities due within one year are the parts of the long-term liabilities to be paid in Year 3: $800,000 of bonds + $300,000 of compensated absences = $1,100,000.\n\n**$1,100,000.** This is the answer. The bonds and the compensated absences are long-term liabilities, and each is split between the amount due within one year and the amount due in more than one year.\n\n**$1,250,000.** This adds the $150,000 of accrued interest: $1,100,000 + $150,000. Accrued interest payable is a current liability reported on its own line with the other current liabilities, not part of the long-term liabilities.\n\n**$1,800,000.** This treats all $1,000,000 of compensated absences as due within one year: $800,000 + $1,000,000. Only the $300,000 expected to be paid in Year 3 is; the other $700,000 is due later.\n\n**$9,900,000.** This is the other half of the split, the amount due in more than one year: ($10,000,000 - $800,000) + ($1,000,000 - $300,000) = $9,200,000 + $700,000 = $9,900,000.",
+      "followups": [
+        "Must every statement of net position split long-term liabilities?",
+        "Where does the accrued interest appear on the statement?",
+        "What if no bond principal were due in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00850.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a required feature of the statement of net position: long-term liabilities are reported in two parts.\n\nThe idea: readers want to know how much of the government's long-term debt will draw on resources in the coming year. GASB lets a government list assets and liabilities in order of liquidity or classify them as current and noncurrent, but either way, long-term liabilities show separately the amounts due within one year and the amounts due in more than one year.\n\n| Liability | Due within one year | Due in more than one year |\n|---|---:|---:|\n| General obligation bonds | $800,000 | $9,200,000 |\n| Compensated absences | 300,000 | 700,000 |\n| Total long-term liabilities | $1,100,000 | $9,900,000 |\n\nAccrued interest payable is not a long-term liability. It is interest already owed on the bonds and is reported with the other current liabilities, outside this split.\n\nSo Grizzly County reports $1,100,000 of long-term liabilities due within one year and $9,900,000 due in more than one year. See [Format](/bar/governmental-financial-statements/government-wide-financial-statements#format).",
+      "followups": [
+        "Is a classified statement of net position required?",
+        "Do the governmental funds report compensated absences?",
+        "What formats does GASB allow for this statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00850.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the long-term liabilities.** The bonds ($10,000,000) and the compensated absences ($1,000,000). The accrued interest is a current liability on its own line.\n2. **Take the current part of each.** Bonds due in Year 3: $800,000. Compensated absences expected to be paid in Year 3: $300,000.\n3. **Add.** $800,000 + $300,000 = $1,100,000.\n4. **Check the other half.** Due in more than one year: $9,200,000 + $700,000 = $9,900,000. The two halves total $11,000,000, the long-term liabilities in full.\n\nThe answer is $1,100,000.\n\nOn the exam, read whether the question asks for long-term liabilities due within one year or for all current liabilities. Only the second would include the accrued interest.",
+      "followups": [
+        "What if half the compensated absences were due in Year 3?",
+        "Would the governmental funds report the accrued interest?",
+        "Which net position component do compensated absences reduce?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00850.mcq-explain-choices": 1,
+    "MCQ-BAR-00850.mcq-concept": 1,
+    "MCQ-BAR-00850.mcq-steps": 1
+  }
+}

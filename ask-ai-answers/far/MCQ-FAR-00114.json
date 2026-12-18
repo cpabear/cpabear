@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00114",
+  "hash": "501b3bd6f64f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00114.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($90,000). Grizzly subtracts its $120,000 equity in Polar's earnings, which brought in no cash, and adds the $30,000 of dividends it received, a return on the investment.\n\n**($300,000).** This uses all of Polar's net income and dividends: -$400,000 + $100,000. Grizzly's net income includes only its 30% share of Polar's earnings, $400,000 × 30% = $120,000, and it received only 30% of the dividends, $100,000 × 30% = $30,000.\n\n**($150,000).** This subtracts the dividends as well as the equity in earnings: -$120,000 - $30,000. The dividends are cash Grizzly received, and under the equity method they reduce the investment account rather than appearing in net income, so they are added.\n\n**($120,000).** This removes the equity in earnings but leaves the dividends out of operating activities. Because Grizzly's cumulative equity in Polar's earnings exceeds the cumulative distributions it has received, the $30,000 is a return on the investment, an operating inflow.\n\n**($90,000).** This is the answer: -$120,000 + $30,000 = -$90,000. The net adjustment is the amount by which Grizzly's share of Polar's earnings exceeded the cash it received.\n\nGrizzly's own net income of $900,000 is there to distract. It is the starting point of the operating section, but the adjustment for Polar does not depend on it.",
+      "followups": [
+        "What if Polar's dividends had exceeded Grizzly's share of earnings?",
+        "Would a return of investment change the adjustment?",
+        "How does the investment account change during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00114.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the indirect method handles an equity method investment. Under the equity method, the investor records its share of the investee's earnings as income, but no cash arrives until the investee pays a distribution. Distributions, in turn, reduce the investment account instead of increasing income. So net income and cash part ways twice:\n\n- The **equity in earnings** is in net income but brought in no cash, so it is **subtracted**.\n- **Distributions received** that are returns **on** the investment are cash that net income does not include, so they are **added**.\n\nThe entries show why. Grizzly records its 30% share of Polar's $400,000 of income and its 30% share of the $100,000 of dividends:\n\n```journal\nDr. Investment in Polar[a] 120,000\nCr. Equity in earnings of investee[r] 120,000\n```\n\n```journal\nDr. Cash[a] 30,000\nCr. Investment in Polar[a] 30,000\n```\n\nOnly the second entry touches cash. Because Grizzly's cumulative equity in Polar's earnings exceeds the cumulative distributions it has received, the $30,000 is a return on the investment and belongs in operating activities. The net adjustment is -$120,000 + $30,000 = -$90,000, which is also how much the investment account grew during the year. See [Distributions From Equity Method Investees](/far/financial-statement-presentation/statement-of-cash-flows#distributions-from-equity-method-investees).",
+      "followups": [
+        "What is the difference between a return on and of investment?",
+        "How would the direct method show the dividends received?",
+        "Which accounting policies can Grizzly elect for distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00114.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Grizzly's equity in earnings.** $400,000 × 30% = $120,000. It is in net income but brought in no cash, so subtract it.\n2. **Compute the dividends Grizzly received.** $100,000 × 30% = $30,000.\n3. **Classify the dividends.** Grizzly's cumulative equity in Polar's earnings exceeds its cumulative distributions, so the whole $30,000 is a return on the investment, an operating inflow. Net income does not include it, so add it.\n4. **Net the two.** -$120,000 + $30,000 = -$90,000, shown as ($90,000).\n\nGrizzly's $900,000 of net income is where the operating section starts, but the question asks only for the adjustment, so it does not enter the computation.\n\nOn the exam, apply the ownership percentage to both the investee's income and its dividends before you adjust anything.",
+      "followups": [
+        "What if Polar had reported a net loss instead?",
+        "What is Grizzly's total operating cash flow from Polar?",
+        "Where would a return of investment be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00114.mcq-explain-choices": 1,
+    "MCQ-FAR-00114.mcq-concept": 1,
+    "MCQ-FAR-00114.mcq-steps": 1
+  }
+}

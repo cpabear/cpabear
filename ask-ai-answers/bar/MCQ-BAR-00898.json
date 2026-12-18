@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00898",
+  "hash": "771a0ac115a5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00898.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $550,000. Lending is the housing loan fund's principal ongoing operation, so interest on its home loans is operating revenue: $900,000 + $100,000 - $400,000 - $50,000 = $550,000.\n\n**($350,000).** This treats the $900,000 of loan interest as nonoperating investment income, leaving $100,000 - $400,000 - $50,000 = ($350,000). Interest usually falls in GASB 103's nonoperating categories, but an item that would normally be nonoperating is operating when it is part of the fund's principal ongoing operations. Making home loans is this fund's business.\n\n**$550,000.** This is the answer. Operating revenues are loan interest of $900,000 and servicing fees of $100,000. Operating expenses are salaries and administration of $400,000 and depreciation of $50,000. $1,000,000 - $450,000 = $550,000.\n\n**$570,000.** This adds the $20,000 gain on the vehicle. Resources from the disposal of capital assets are one of GASB 103's five nonoperating categories, and selling a vehicle is not part of a lending business.\n\n**$610,000.** This adds the $60,000 of investment income on idle cash. The principal-operations exception covers only the fund's lending program. Investing idle cash in Treasury securities is ordinary investment income, so it stays nonoperating.",
+      "followups": [
+        "Where do the gain and investment income appear instead?",
+        "Would loan interest be operating in a water utility fund?",
+        "How does GASB 9 classify the cash from these loans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00898.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests GASB 103's definition of operating and nonoperating items, and its one exception.\n\nThe idea: GASB 103 stopped letting each government pick its own definition of \"operating.\" Instead it lists what is nonoperating, and everything else is operating. The list is built for typical funds, where interest and investment income are side activities. When an item on the list is the fund's actual business, treating it as nonoperating would hide the business, so the exception moves it back up.\n\nThe rule: nonoperating revenues and expenses are a closed list of five categories: subsidies; contributions to permanent and term endowments; financing revenues and expenses, such as interest expense; resources from the disposal of capital assets and inventory; and investment income and expenses. An item in one of those categories is operating if it is part of the fund's **principal ongoing operations**.\n\nFor the housing loan fund:\n\n| Item | Amount | Classification |\n|---|--:|---|\n| Interest on home loans | $900,000 | Operating: lending is the business |\n| Loan servicing fees | 100,000 | Operating |\n| Salaries and administration | (400,000) | Operating |\n| Depreciation | (50,000) | Operating |\n| Investment income on idle cash | 60,000 | Nonoperating: ordinary investment income |\n| Gain on sale of a vehicle | 20,000 | Nonoperating: disposal of capital assets |\n\nOperating income is $900,000 + $100,000 - $400,000 - $50,000 = $550,000. See [Operating and Nonoperating Items Under GASB 103](/bar/governmental-financial-statements/proprietary-funds-financial-statements#operating-and-nonoperating-items-under-gasb-103).",
+      "followups": [
+        "What are GASB 103's five nonoperating categories again?",
+        "Is depreciation ever nonoperating under GASB 103?",
+        "What other funds might report interest as operating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00898.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the fund's business.** The fund makes home loans, so lending is its principal ongoing operation.\n2. **Sort the revenues.** Loan interest $900,000 and servicing fees $100,000 are operating. Interest on idle cash, $60,000, is investment income, which is nonoperating. The $20,000 gain on the vehicle is a disposal of a capital asset, also nonoperating.\n3. **Sort the expenses.** Salaries and administration, $400,000, and depreciation, $50,000, are operating.\n4. **Compute operating revenues.** $900,000 + $100,000 = $1,000,000.\n5. **Compute operating expenses.** $400,000 + $50,000 = $450,000.\n6. **Subtract.** $1,000,000 - $450,000 = $550,000.\n\nThe answer is $550,000.\n\nOn the exam, check every interest or investment line against the fund's purpose. The same kind of income can be operating in one fund and nonoperating in another, and even within one fund, as this question shows.",
+      "followups": [
+        "What is the fund's increase in net position?",
+        "Which subtotal comes right after operating income?",
+        "Would the vehicle sale proceeds be operating cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00898.mcq-explain-choices": 1,
+    "MCQ-BAR-00898.mcq-concept": 1,
+    "MCQ-BAR-00898.mcq-steps": 1
+  }
+}

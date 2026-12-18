@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00706",
+  "hash": "bb86ed4baebd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00706.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. Jamie's basis is raised by the $8,000 increase in her share of liabilities and reduced by the $5,000 distribution before the loss is applied: $12,000 + $8,000 - $5,000 = $15,000.\n\n**$7,000.** This leaves out the $8,000 increase in Jamie's share of partnership liabilities: $12,000 - $5,000. An increase in a partner's share of liabilities is treated as a cash contribution, which increases basis.\n\n**$12,000.** This limits the loss to beginning basis, ignoring both the $8,000 increase in liabilities and the $5,000 distribution. Basis is adjusted for the year's other items first, and the loss is tested against what remains.\n\n**$15,000.** This is the answer. Basis available for the loss is $12,000 + $8,000 - $5,000 = $15,000. Jamie deducts $15,000 of the $30,000 loss, her basis falls to zero, and the other $30,000 - $15,000 = $15,000 is suspended until she has more basis. The distribution is tax free, because it did not exceed the $20,000 of basis she had before it.\n\n**$20,000.** This deducts the loss before reducing basis for the distribution: $12,000 + $8,000. Distributions come first, and losses are allowed only against the basis that remains. Taking the $5,000 distribution in a loss year pushed $5,000 more of the loss into the carryforward.\n\nThe at-risk, passive activity, and excess business loss limits come after the basis test, and the question sets them aside.",
+      "followups": [
+        "What happens to the suspended $15,000 next year?",
+        "What if Jamie sold her interest before restoring basis?",
+        "Which loss limit applies right after the basis limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00706.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis limit on partnership losses and the order of the basis adjustments within a year.\n\nIn plain English, a partner can deduct losses only up to her investment in the partnership, measured by outside basis. Losses beyond that are not gone: they are suspended and carry forward indefinitely until she has more basis. They are lost for good only if she disposes of the interest first.\n\nThe order matters. Within the year, outside basis is:\n\n1. Increased by income items and any increase in the partner's share of liabilities\n2. Reduced by distributions, including deemed distributions from a decrease in liabilities\n3. Then reduced by losses, but only to the extent of the basis left\n\nSo a distribution taken in a loss year uses up basis that would otherwise have absorbed loss.\n\nFor Jamie:\n\n| Step | Amount |\n|---|---:|\n| Beginning basis | $12,000 |\n| Increase in share of liabilities | 8,000 |\n| Cash distribution | (5,000) |\n| Basis available for the loss | $15,000 |\n| Loss deducted, of $30,000 | (15,000) |\n| Ending basis | $0 |\n\nThe other $15,000 of loss is suspended. That is why the answer is $15,000. The allowed loss must still clear the at-risk, passive activity, and excess business loss limits. See [Limits on deducting partnership losses](/reg/taxation-of-entities/general-partnership#limits-on-deducting-partnership-losses).",
+      "followups": [
+        "How can Jamie get the basis to use the suspended loss?",
+        "What if her share of liabilities had fallen $8,000?",
+        "What if Jamie had taken no distribution this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00706.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $12,000.\n2. **Add the increase in her share of liabilities.** It is treated as a cash contribution: $12,000 + $8,000 = $20,000.\n3. **Subtract the distribution.** Distributions come before losses: $20,000 - $5,000 = $15,000. The distribution does not exceed $20,000, so it is tax free.\n4. **Apply the loss against what remains.** Jamie may deduct $15,000 of the $30,000 loss, which brings her basis to zero.\n5. **Suspend the rest.** $30,000 - $15,000 = $15,000 carries forward until she has more basis.\n\nBefore the other limits, Jamie may deduct $15,000.\n\nOn the exam, adjust basis in the order \"up, then out, then loss\": income and liability increases, then distributions, then losses.",
+      "followups": [
+        "What if her liability share had risen $20,000?",
+        "What if her K-1 also showed $4,000 of tax-exempt interest?",
+        "When would the $5,000 distribution have been taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00706.mcq-explain-choices": 1,
+    "MCQ-REG-00706.mcq-concept": 1,
+    "MCQ-REG-00706.mcq-steps": 1
+  }
+}

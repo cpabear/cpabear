@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00359",
+  "hash": "7da7e9bccff6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00359.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reviewing the estimates against loss history before they are recorded. Bear's risk is that the tool's outputs are wrong while looking authoritative, and the only control that checks the outputs themselves is a review of them.\n\n**Encrypting the customer data.** Encryption protects the confidentiality of data, so outsiders cannot read it. It does nothing to show that the estimates are right. An encrypted input can still produce a wrong allowance.\n\n**Backing up the model and its data nightly.** Backups are an IT operations control that lets Bear recover the tool if it is lost. They preserve a model that produces wrong estimates just as faithfully as one that produces right ones, and they do not test whether its outputs are accurate.\n\n**Limiting access to two data scientists.** Restricting access to models and data is part of the general IT control pattern for AI tools, and it reduces the risk of unauthorized changes. But the risk here is not tampering. A model used exactly as intended, by exactly the right people, can still produce wrong estimates.\n\n**Reviewing the estimates against loss history before they are recorded.** This is the answer. Management review of the tool's outputs before they are recorded is the control the chapter adds to the general IT control pattern for AI. Comparing the estimates with Bear's actual loss experience, and checking how the tool's past estimates turned out against the losses that followed, is the most direct check on whether its numbers are right, even when no one can explain how a particular estimate was produced.\n\nThe phrase \"look precise\" in the stem is the warning: precision is not accuracy.",
+      "followups": [
+        "How would the auditor evaluate information the tool produces?",
+        "Could bias in the training data affect the allowance?",
+        "What if Bear retrains the model each quarter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00359.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the controls over an AI tool's outputs. For the auditor, an AI tool is another IT application, and the same questions apply: what does it do in financial reporting, what could go wrong, and which controls address it?\n\nThe chapter lists the risks that set AI tools apart:\n\n- Outputs depend on the **quality and completeness of the data** the tool uses.\n- A model can be **changed or retrained** without formal change management.\n- Some outputs are **hard to explain**, and some are simply **wrong** while looking authoritative.\n- A model can carry **bias** from the data it learned from.\n\nThe controls follow the general IT control pattern (restricted access to models and data, change management over models, and monitoring of performance), **plus management review of the tool's outputs before they are recorded**. The first three protect the tool. The last checks what the tool produces, so it is the one that addresses outputs that are wrong.\n\nBear's situation is the third risk: the estimates look precise, but no one can explain how any of them was produced. When the reasoning cannot be inspected, the results have to be. Management can compare the estimates with Bear's actual loss experience and compare the tool's past estimates with the losses that actually followed. If the tool has been consistently off, that shows up before a wrong allowance is recorded.\n\nEncryption, backups, and limited access each protect something real, but none tells Bear whether the allowance is right. See [Artificial Intelligence and Other Emerging Technologies](/aud/internal-control/information-technology-controls#artificial-intelligence-and-other-emerging-technologies).",
+      "followups": [
+        "Why does data quality matter so much for AI outputs?",
+        "How does change management apply to an AI model?",
+        "Does using AI raise the risk of material misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00359.mcq-explain-choices": 1,
+    "MCQ-AUD-00359.mcq-concept": 1,
+    "MCQ-AUD-00359.mcq-remember": 1
+  }
+}

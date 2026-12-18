@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01598",
+  "hash": "11f62ba45422",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01598.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. When the entity does not intend to sell and will not need to, only the credit loss goes to earnings, and the credit loss can never exceed the amount by which amortized cost exceeds fair value.\n\n**$0.** This treats the whole decline as belonging in other comprehensive income because Kodiak will hold the bond. Intent decides whether the entire decline goes to earnings, not whether a credit loss does. Here the expected cash flows of $710,000 fall short of the $800,000 amortized cost, so there is a credit loss.\n\n**$60,000.** The shortfall in expected cash flows is $800,000 - $710,000 = $90,000. The decline to fair value is $800,000 - $740,000 = $60,000. The credit loss is limited to the smaller amount, $60,000, recognized through an allowance. That is the entire decline, so nothing goes to other comprehensive income.\n\n**$90,000.** This is the shortfall in expected cash flows without the limit. Recognizing $90,000 would reduce the bond's amortized cost, net of the allowance, to $710,000, below its $740,000 fair value, which the limit prevents.\n\n**$140,000.** This measures the shortfall from the $850,000 face amount: $850,000 - $710,000. The credit loss starts from amortized cost, not face, and this amount also ignores the fair value limit.\n\n| Measure | Amount |\n|---|---:|\n| Amortized cost less present value of expected cash flows | $90,000 |\n| Amortized cost less fair value | $60,000 |\n| Credit loss (the smaller) | $60,000 |",
+      "followups": [
+        "What if Kodiak intended to sell the bond?",
+        "Where does the noncredit part of the decline go?",
+        "What evidence supports management's expected cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01598.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how much of a decline in an available-for-sale debt security's fair value goes to earnings.\n\nThe idea: when a bond's fair value falls below its amortized cost, part of the drop may come from the issuer's credit and part from other factors, such as interest rates. If the entity holds the bond, only the credit part is a loss it expects to bear. If it plans to sell, or will be forced to, the whole decline is a loss it will realize.\n\nThe rule: if the entity intends to sell the security, or more likely than not will be required to sell it before it recovers its amortized cost, the entire decline to fair value goes to earnings. Otherwise only the credit loss goes to earnings, through an allowance. The credit loss is the amount by which amortized cost exceeds the present value of the expected cash flows, discounted at the effective interest rate, but never more than the amount by which amortized cost exceeds fair value. The rest of the decline goes to other comprehensive income. The auditor tests intent and the likelihood of a forced sale, and tests the expected cash flows as an accounting estimate.\n\nApplied to Kodiak: no intent to sell and no forced sale, so only the credit loss goes to earnings. The shortfall is $90,000, but the limit is the $60,000 decline to fair value, so the credit loss is $60,000.\n\nSee [Credit Losses on Debt Securities](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#credit-losses-on-debt-securities).",
+      "followups": [
+        "How does the auditor test management's intent to hold the bond?",
+        "What if the fair value were $680,000 instead?",
+        "Which findings suggest a forced sale is likely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01598.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check intent and a forced sale.** Kodiak does not intend to sell and will not need to, so only the credit loss goes to earnings.\n2. **Measure the shortfall.** Amortized cost less the present value of expected cash flows: $800,000 - $710,000 = $90,000.\n3. **Measure the decline to fair value.** Amortized cost less fair value: $800,000 - $740,000 = $60,000.\n4. **Apply the limit.** The credit loss is the smaller amount: $60,000.\n5. **Split the decline.** Earnings get $60,000, and other comprehensive income gets $60,000 - $60,000 = $0.\n6. **Set aside the face amount.** The $850,000 face amount plays no part in the calculation.\n\nThe credit loss is $60,000. On the exam, compute both the shortfall and the decline to fair value every time, and take the smaller.",
+      "followups": [
+        "What if the present value were $770,000 instead?",
+        "How would the answer change if Kodiak planned to sell?",
+        "Why is the credit loss capped at the fair value decline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01598.mcq-explain-choices": 1,
+    "MCQ-AUD-01598.mcq-concept": 1,
+    "MCQ-AUD-01598.mcq-steps": 1
+  }
+}

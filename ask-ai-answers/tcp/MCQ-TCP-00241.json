@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00241",
+  "hash": "a8da0e10da12",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00241.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $195,000. Kodiak AG pays three separate U.S. taxes: 21% on its effectively connected income, the 30% branch profits tax on branch earnings it did not reinvest, and 30% withholding on its unconnected dividends.\n\n**$135,000.** This is $105,000 of regular tax + $30,000 on the dividends, leaving out the branch profits tax. The branch did not reinvest $395,000 - $195,000 = $200,000 of its earnings, and with no treaty that amount is taxed at 30%, adding $60,000.\n\n**$165,000.** This is $105,000 + $60,000, leaving out the tax on the dividends. Dividends not connected with the branch are FDAP income, taxed at 30% of the gross amount through withholding: $30,000.\n\n**$195,000.** This is the answer: $105,000 of regular tax (21% × $500,000) + $60,000 of branch profits tax (30% × $200,000) + $30,000 withheld on the dividends (30% × $100,000) = $195,000.\n\n**$253,500.** This applies the branch profits tax to all $395,000 of effectively connected E&P: 30% × $395,000 = $118,500, and $105,000 + $118,500 + $30,000 = $253,500. Earnings reinvested in the branch's U.S. net equity are not part of the dividend equivalent amount, so the $195,000 increase comes out of the base.",
+      "followups": [
+        "What if a treaty cut the branch profits tax rate?",
+        "Why does the branch profits tax exist?",
+        "What if the dividends were connected with the branch?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00241.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the United States taxes a foreign corporation with U.S. income. The method depends on how the income is connected to the United States.\n\n| Income | Base | Rate |\n|---|---|---|\n| Effectively connected income (ECI) from a U.S. trade or business | Net taxable income | 21% |\n| Branch profits tax | Dividend equivalent amount: effectively connected E&P after U.S. tax, minus any increase in U.S. net equity | 30%, unless a treaty reduces it |\n| FDAP income not connected with the business, such as dividends, interest, rents, and royalties | Gross amount, withheld by the U.S. payer | 30%, unless a treaty reduces it |\n\nThe branch profits tax is the idea worth understanding. A foreign parent with a U.S. subsidiary pays 30% withholding when the subsidiary pays it a dividend. A branch pays no dividends, so the branch profits tax treats the earnings the branch does not keep invested in the United States as if they had been sent home. Earnings it reinvests, shown as an increase in U.S. net equity, are not taxed yet.\n\nFor Kodiak AG:\n\n- ECI: 21% × $500,000 = $105,000.\n- Branch profits tax: 30% × ($395,000 - $195,000) = $60,000.\n- Dividends: 30% × $100,000 = $30,000.\n\nNo treaty reduces either 30% rate, so the total is $195,000. See [A Foreign Corporation With U.S. Operations](/tcp/entity-tax-compliance/c-corporations#a-foreign-corporation-with-us-operations).",
+      "followups": [
+        "How would a U.S. subsidiary's dividend be taxed instead?",
+        "What makes income effectively connected?",
+        "Can a treaty keep business profits from U.S. tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00241.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Tax the effectively connected income.** Net basis at 21%: 21% × $500,000 = $105,000.\n2. **Find the dividend equivalent amount.** Effectively connected E&P after U.S. tax, minus the increase in U.S. net equity: $395,000 - $195,000 = $200,000.\n3. **Apply the branch profits tax.** No treaty, so 30%: 30% × $200,000 = $60,000.\n4. **Tax the unconnected dividends.** FDAP income at 30% of the gross amount, withheld by the payer: 30% × $100,000 = $30,000.\n5. **Add the three taxes.** $105,000 + $60,000 + $30,000 = $195,000.\n\nAnswer: $195,000.\n\nThe $395,000 of E&P is the $500,000 of ECI less the $105,000 of tax. When a question gives a U.S. branch and unconnected U.S. income, expect three taxes, and check whether a treaty changes either 30% rate.",
+      "followups": [
+        "What if the branch had reinvested nothing?",
+        "What if U.S. net equity had fallen by $50,000?",
+        "Is the dividend tax figured on gross or net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00241.mcq-explain-choices": 1,
+    "MCQ-TCP-00241.mcq-concept": 1,
+    "MCQ-TCP-00241.mcq-steps": 1
+  }
+}

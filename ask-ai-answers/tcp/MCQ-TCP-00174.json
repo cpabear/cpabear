@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00174",
+  "hash": "4f7db5dde189",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00174.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. The gift keeps $1,000,000 of growth out of the estate tax base, saving $400,000, but the son's carryover basis costs $280,000 of capital gains tax.\n\n**$0.** This assumes the gift is pulled back into Lee's estate at its value at death. The gift is added back only as an adjusted taxable gift, at its $500,000 value on the date of the gift, so the $1,000,000 of growth after the gift escapes estate tax.\n\n**$100,000.** This taxes the son's whole $1,500,000 of sale proceeds: $1,500,000 × 20% = $300,000, and $400,000 - $300,000 = $100,000. His gain is the proceeds less his $100,000 carryover basis.\n\n**$120,000.** This is the answer. Estate tax saved: ($1,500,000 - $500,000) × 40% = $400,000. Income tax cost: the son's gain is $1,500,000 - $100,000 = $1,400,000, and $1,400,000 × 20% = $280,000, where a step-up would have left no gain. Net saving: $400,000 - $280,000 = $120,000.\n\n**$400,000.** This counts the estate tax saved on the growth but leaves out the income tax. The son takes Lee's $100,000 basis instead of a stepped-up basis, so he is taxed on a $1,400,000 gain.\n\nThe gift pays here because the growth is large. With little growth, the lost step-up could make a gift a net cost.",
+      "followups": [
+        "What if the stock were worth only $600,000 at death?",
+        "Why is the gift added back at its gift-date value?",
+        "Would the answer change if Lee had paid gift tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00174.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the full planning trade-off of giving appreciated property: estate tax saved on future growth against income tax lost on the step-up.\n\n- **Estate side.** A gift is valued when it is made. At death it enters the estate tax base as an adjusted taxable gift at that date-of-gift value, so growth after the gift escapes estate tax.\n- **Income side.** The donee takes the donor's carryover basis, so both the built-in gain and the later growth are taxed when the donee sells. Property kept until death gets a basis equal to FMV at death, and that gain is never taxed.\n\n| Lee's stock | Gift in 2026 | Kept until death |\n|---|---:|---:|\n| Amount in the estate tax base | $500,000 | $1,500,000 |\n| Son's basis | 100,000 | 1,500,000 |\n| Son's gain on a $1,500,000 sale | 1,400,000 | 0 |\n\nThe gift lowers the estate tax base by $1,000,000, saving 40% × $1,000,000 = $400,000. It raises the son's gain by $1,400,000, costing 20% × $1,400,000 = $280,000. The family comes out $400,000 - $280,000 = $120,000 ahead.\n\nThe comparison turns on growth. A large expected rise makes the gift pay; with little growth, the lost step-up can outweigh the estate tax saved. See [Giving Appreciated Property](/tcp/gift-taxation/#giving-appreciated-property).",
+      "followups": [
+        "Would the gift still help if Lee's estate were small?",
+        "Does it matter that Lee lived more than 3 years?",
+        "How would a high-basis asset change the comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00174.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Estate tax base with the gift.** The stock enters as a $500,000 adjusted taxable gift.\n2. **Estate tax base without the gift.** The stock is in the estate at $1,500,000.\n3. **Estate tax saved.** ($1,500,000 - $500,000) × 40% = $400,000.\n4. **Son's gain with the gift.** Carryover basis $100,000: $1,500,000 - $100,000 = $1,400,000.\n5. **Son's gain without the gift.** Stepped-up basis $1,500,000: $0.\n6. **Income tax cost.** $1,400,000 × 20% = $280,000.\n7. **Net.** $400,000 - $280,000 = $120,000 saved.\n\nAnswer: $120,000.\n\nA question about what the family saves needs both sides. Compute the estate tax saved on the growth, then subtract the income tax on the gain a step-up would have erased.",
+      "followups": [
+        "How much growth would make the gift break even?",
+        "How would a 15% capital gains rate change the saving?",
+        "What if Lee's basis had been $500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00174.mcq-explain-choices": 1,
+    "MCQ-TCP-00174.mcq-concept": 1,
+    "MCQ-TCP-00174.mcq-steps": 1
+  }
+}

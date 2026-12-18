@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00036",
+  "hash": "b68c4851d618",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00036.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is excluding the charge without calling it non-recurring. Item 10(e) restricts how Panda may describe the charge, not whether it may adjust for it.\n\n**Excluding the charge without calling it non-recurring.** This is the answer. Panda may remove the Year 3 restructuring charge from adjusted operating income, as long as the measure has the reconciliation, the statement of purpose, and GAAP operating income at equal or greater prominence, and is not otherwise misleading. What Panda may not do is label the charge non-recurring, infrequent, or unusual.\n\n**Excluding the charge and calling it non-recurring.** A similar charge occurred in Year 1, within the two years before Year 3. Item 10(e) bars a performance measure from removing an item described as non-recurring, infrequent, or unusual when a similar item occurred within the prior two years or is reasonably likely to recur within two years. Panda's history makes the label inaccurate.\n\n**Showing the adjusted measure ahead of GAAP operating income.** In a filing, the GAAP measure must be presented with equal or greater prominence than the non-GAAP measure. Leading with the adjusted figure gives it more prominence.\n\n**Showing the adjusted measure on the face of the income statement.** Non-GAAP measures may not appear on the face of the financial statements or in the notes. They belong in MD&A and similar disclosures outside the statements.\n\nThe reconciliation and statement of purpose in the stem show that the basic requirements are met. The question turns on what the two-year look-back limits.",
+      "followups": [
+        "What if Panda's earlier charge had come four years before?",
+        "Could excluding recurring charges still make the measure misleading?",
+        "Does the two-year rule apply to liquidity measures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00036.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of Item 10(e)'s prohibited adjustments, and what exactly it prohibits.\n\nThe idea: a company should not call a charge a one-time event when its own history says otherwise. So for a non-GAAP performance measure in a filing, Item 10(e) bars removing an item **described as** non-recurring, infrequent, or unusual if a similar item is reasonably likely to recur within two years or occurred within the prior two years.\n\nThe rule works on the description. It does not forbid the adjustment itself:\n\n| Panda's presentation | Permitted? |\n|---|---|\n| Exclude the Year 3 charge, with no label calling it non-recurring | Yes |\n| Exclude the Year 3 charge and call it non-recurring | No: a similar charge occurred in Year 1, within the prior two years |\n\nThe other requirements for a filing still apply. GAAP operating income must have equal or greater prominence, so it cannot follow the adjusted measure, and non-GAAP measures cannot appear on the face of the income statement or in the notes. And under both Regulation G and Item 10(e), the measure may not be misleading.\n\nPanda's restructuring charges in Year 1 and Year 3 rule out the label, but not the exclusion. That is why the permitted choice is excluding the charge without calling it non-recurring. See [SEC Rules on Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#sec-rules-on-non-gaap-measures).",
+      "followups": [
+        "What counts as a similar charge for the two-year rule?",
+        "How should Panda describe the charge instead?",
+        "Does Regulation G have the same two-year rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00036.mcq-explain-choices": 1,
+    "MCQ-BAR-00036.mcq-concept": 1,
+    "MCQ-BAR-00036.mcq-remember": 1
+  }
+}

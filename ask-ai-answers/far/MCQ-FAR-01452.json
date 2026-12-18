@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01452",
+  "hash": "f2b3fea649e4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01452.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. A lender accrues interest receivable for the time since interest was last paid, at the note's stated rate.\n\n**$5,400.** This counts nine months, April through December: $80,000 × 9% × 9/12. The customer last paid on March 1, Year 2, so interest starts building again that day. March through December is ten months, not nine.\n\n**$6,000.** This is the answer: $80,000 × 9% × 10/12. The customer paid the first year's interest on March 1, Year 2, and by December 31 Polar has earned ten more months of interest that it has not received.\n\n**$7,200.** This is a full year's interest, $80,000 × 9%, the amount Polar will collect on March 1, Year 3. That payment covers March, Year 2, through February, Year 3. The two months in Year 3 have not been earned at December 31, Year 2, so they are not a receivable yet.\n\n**$13,200.** This counts 22 months from March 1, Year 1, when Polar accepted the note: $80,000 × 9% × 22/12. It ignores the payment on March 1, Year 2, which settled the first year's interest. Count from the last interest payment, not from the date of the note.\n\nThe 7% market rate does not enter the computation. Interest on a note accrues at its stated rate, here 9%.\n\n```journal\nDec 31, Year 2\nDr. Interest receivable[a] 6,000\n    Cr. Interest income[r] 6,000\n```",
+      "followups": [
+        "What interest income should Polar report for Year 2?",
+        "How would the customer record this interest at year-end?",
+        "What if interest were paid every six months instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01452.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests accrued interest from the lender's side. Interest builds up with the passage of time, whether or not a payment is due, so at year-end a lender records the interest it has earned but not yet received.\n\nThe rule: accrued interest is the principal times the annual rate times the fraction of a year that has passed since the note was signed or since interest was last paid, whichever is later. The rate on a note is an annual rate, and the note's stated rate is the one that counts, not the market rate. The borrower records interest expense and interest payable; the lender records the mirror image, interest receivable and interest income.\n\nHere, Polar is the lender. The customer paid the first year's interest on March 1, Year 2, so the count starts again that day. From March 1 to December 31, Year 2, ten months have passed:\n\n$80,000 × 9% × 10/12 = $6,000\n\nPolar debits interest receivable and credits interest income for $6,000. The interest for January and February, Year 3, is earned in Year 3, even though it arrives in the same payment.\n\nThe chapter's section on [Interest on a Note](/far/accounting-basics/adjusting-journal-entries#interest-on-a-note) works the borrower's side of the same kind of entry.",
+      "followups": [
+        "Why doesn't the 7% market rate change the accrual?",
+        "What would the customer's December 31 entry be?",
+        "What happens to the receivable on March 1, Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01452.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the annual interest.** $80,000 × 9% = $7,200. Use the note's stated rate, not the 7% market rate.\n2. **Find the start date.** Interest was last paid on March 1, Year 2, so count from then, not from the date of the note.\n3. **Count the months to the balance sheet date.** March 1 to December 31 is ten months.\n4. **Prorate.** $7,200 × 10/12 = $6,000.\n5. **Record the accrual.** Debit interest receivable and credit interest income for $6,000.\n\nInterest receivable is $6,000. On the exam, write down the last payment date and the balance sheet date before you count months, so you neither drop March nor count from the wrong date.",
+      "followups": [
+        "How much will Polar collect on March 1, Year 3?",
+        "Does Polar's Year 2 interest income equal the receivable?",
+        "How would this accrual look if Polar were the borrower?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01452.mcq-explain-choices": 1,
+    "MCQ-FAR-01452.mcq-concept": 1,
+    "MCQ-FAR-01452.mcq-steps": 1
+  }
+}

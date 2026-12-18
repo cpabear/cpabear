@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00553",
+  "hash": "247d30d06f68",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00553.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $46,000. An operating lease's single lease cost spreads the total fixed cost of the lease, including initial direct costs, evenly over the term, and variable rent that is not in the lease liability is added when incurred.\n\n**$42,500.** This is the cash Polar paid for Year 1: the $40,000 fixed payment plus $2,500 of sales-based rent. An operating lease's fixed cost is recognized on a straight-line basis, not as paid, and the commission is part of that cost.\n\n**$43,500.** This is the straight-line cost of the fixed payments and the commission, ($172,000 + $2,000) ÷ 4, but it leaves out the $2,500 of sales-based rent. Rent based on sales is excluded from the lease liability, but it is still lease cost in the period it is incurred.\n\n**$45,500.** This spreads only the fixed payments, $172,000 ÷ 4 = $43,000, and adds the $2,500 of variable rent. It misses the $2,000 commission, an initial direct cost that is part of the total cost spread over the term: $2,000 ÷ 4 = $500 a year.\n\n**$46,000.** This is the answer. Fixed payments total $40,000 + $42,000 + $44,000 + $46,000 = $172,000. Adding the $2,000 commission gives $174,000, or $174,000 ÷ 4 = $43,500 a year. Sales-based rent is 1% × ($1,250,000 - $1,000,000) = $2,500. $43,500 + $2,500 = $46,000.\n\nThe 6% incremental borrowing rate is there to distract. It measures the liability and the ROU asset, but it does not change the straight-line cost.",
+      "followups": [
+        "How would a CPI-based rent increase be treated?",
+        "What if Polar's Year 1 sales were below $1,000,000?",
+        "Why do the ROU asset and liability differ with rising payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00553.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an operating lease's single lease cost is built. Under an operating lease, the lessee reports one lease cost each period, and its fixed part is the same every year, whatever the payment schedule.\n\nThe rule has two parts:\n\n- **Straight-line fixed cost.** Spread the total cost of the lease evenly over the term: total lease payments, plus initial direct costs, less lease incentives.\n- **Variable payments outside the liability.** Payments based on usage or performance, such as a percentage of sales, are excluded from the lease liability and added to lease cost in the period they are incurred.\n\nFor Polar:\n\n| Part | Computation | Amount |\n|---|---|--:|\n| Fixed payments | $40,000 + $42,000 + $44,000 + $46,000 | $172,000 |\n| Add: commission | | 2,000 |\n| Total fixed cost | | $174,000 |\n| Straight-line cost per year | $174,000 ÷ 4 | $43,500 |\n| Sales-based rent | 1% × ($1,250,000 - $1,000,000) | 2,500 |\n| Year 1 lease cost | | $46,000 |\n\nThe rising payments do not change the straight-line amount; they only make the ROU asset and the lease liability drift apart. The discount rate affects those balances but not the cost. That is why Year 1 lease cost is $46,000. See [Year 1: Payment and Expense](/far/special-topics-and-transactions/lease-accounting#year-1-payment-and-expense).",
+      "followups": [
+        "How would a lease incentive change the straight-line cost?",
+        "When is a variable payment included in the lease liability?",
+        "Does a finance lease spread the commission the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00553.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the fixed payments.** $40,000 + $42,000 + $44,000 + $46,000 = $172,000.\n2. **Add initial direct costs.** $172,000 + $2,000 commission = $174,000.\n3. **Spread it straight-line.** $174,000 ÷ 4 years = $43,500 a year.\n4. **Compute the variable rent.** Sales above the threshold: $1,250,000 - $1,000,000 = $250,000. Rent: 1% × $250,000 = $2,500.\n5. **Add.** $43,500 + $2,500 = $46,000.\n\nYear 1 lease cost is $46,000.\n\nOn the exam, the discount rate does not enter an operating lease's straight-line cost. That cost needs only the total payments, the initial direct costs, and any incentives; the rate matters for the liability and ROU asset balances.",
+      "followups": [
+        "What would Year 2 lease cost be with $1,400,000 of sales?",
+        "Why isn't the commission expensed in Year 1?",
+        "How is the straight-line cost split into interest and amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00553.mcq-explain-choices": 1,
+    "MCQ-FAR-00553.mcq-concept": 1,
+    "MCQ-FAR-00553.mcq-steps": 1
+  }
+}

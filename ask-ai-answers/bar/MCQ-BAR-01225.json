@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01225",
+  "hash": "3d2a9e447919",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01225.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Debit Budgetary Fund Balance $350,000; credit Estimated Revenues $100,000 and Appropriations $250,000.\" Both changes are credits, and together they cut the planned surplus by $350,000.\n\n**Debit Budgetary Fund Balance $250,000; credit Appropriations $250,000.** This records only the higher appropriations. The board also lowered estimated revenues by $100,000, which must be recorded too, and it reduces the planned surplus further.\n\n**Debit Estimated Revenues $100,000 and Budgetary Fund Balance $150,000; credit Appropriations $250,000.** This records the revenue decrease as an increase. Estimated Revenues normally has a debit balance, so lowering it requires a credit, not a debit.\n\n**Debit Estimated Revenues $7,900,000 and Budgetary Fund Balance $50,000; credit Appropriations $7,950,000.** This records the whole final budget: $8,000,000 - $100,000 = $7,900,000 of estimated revenues and $7,700,000 + $250,000 = $7,950,000 of appropriations. The original budget is already in the ledger, so the amendment entry records only the changes. Recording the final budget again would double the amounts.\n\n**Debit Budgetary Fund Balance $350,000; credit Estimated Revenues $100,000 and Appropriations $250,000.** This is the answer. The $100,000 decrease in a debit-balance account is a credit, and the $250,000 increase in a credit-balance account is also a credit. The debit to Budgetary Fund Balance balances them: $100,000 + $250,000 = $350,000. The planned surplus falls from $8,000,000 - $7,700,000 = $300,000 to a planned deficit of $50,000.\n\n```journal\nDr. Budgetary Fund Balance[bud] 350,000\nCr. Estimated Revenues[bud] 100,000\nCr. Appropriations[bud] 250,000\n```",
+      "followups": [
+        "What is the balance in Budgetary Fund Balance after this?",
+        "How would a combined final budget entry look?",
+        "Where are the original and final budgets reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01225.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a budget amendment is recorded: as its own entry for the net change only.\n\nThe idea: the original budget is already in the ledger. An amendment changes some of those amounts, so the entry adjusts each account by the change, the way any correction to a balance works. Whether each change is a debit or a credit depends on the account's normal balance, and Budgetary Fund Balance absorbs the change in the planned surplus or deficit.\n\nThe rule: record each amendment for the net change. Raising a debit-balance account (Estimated Revenues) is a debit and lowering it is a credit. Raising a credit-balance account (Appropriations) is a credit and lowering it is a debit. Budgetary Fund Balance takes the difference.\n\n| Change | Account's normal balance | Entry |\n|---|---|---|\n| Estimated revenues down $100,000 | Debit | Credit $100,000 |\n| Appropriations up $250,000 | Credit | Credit $250,000 |\n| Planned surplus down $350,000 | Budgetary Fund Balance | Debit $350,000 |\n\nThe final budget is the original plus the amendment: estimated revenues of $7,900,000 and appropriations of $7,950,000, a planned deficit of $50,000. Before the amendment, Budgetary Fund Balance had a $300,000 credit balance; after the $350,000 debit, it has a $50,000 debit balance. Both the original and final budgets appear in the budgetary comparison schedule. See [Budget Amendments and the Final Budget](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budget-amendments-and-the-final-budget).",
+      "followups": [
+        "What if the board raised both revenues and appropriations?",
+        "How are the budgetary accounts closed after this amendment?",
+        "What two variances does the budgetary comparison schedule show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01225.mcq-explain-choices": 1,
+    "MCQ-BAR-01225.mcq-concept": 1,
+    "MCQ-BAR-01225.mcq-remember": 1
+  }
+}

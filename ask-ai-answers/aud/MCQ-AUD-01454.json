@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01454",
+  "hash": "0e897cfb1c65",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01454.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tracing equipment on the floor to the fixed asset register. Equipment charged to expense is on the floor but not on the register, so only a test that starts from the floor can find it.\n\n**Tracing register items to the floor.** This direction starts from what is recorded and asks whether it is still there. It finds assets scrapped or stolen without a disposal notice, a problem of existence. Expensed equipment was never recorded, so a test that starts from the register never reaches it.\n\n**Reconciling the register to the general ledger.** A reconciliation finds differences between two records. Expensed equipment is in neither the register nor the property accounts, so the two still agree. The error is shared by both records, and the reconciliation cannot see it.\n\n**Recalculating depreciation on register entries.** This tests the accuracy of amounts already on the register. It says nothing about equipment that never got there.\n\n**Tracing equipment on the floor to the register.** This is the answer. Starting from what is physically on hand and looking for each item on the register finds assets that were bought but never recorded. That is the completeness problem the managers' practice creates.\n\n| Procedure | Starts from | Finds |\n|---|---|---|\n| Register to floor | Records | Assets recorded but gone (existence) |\n| Floor to register | Assets on hand | Assets on hand but unrecorded (completeness) |\n| Register to ledger | Records | Differences between two records only |\n\nThe number of locations visited does not change which direction to test.",
+      "followups": [
+        "How would the capitalization policy address this risk?",
+        "What does a disposal notice prevent?",
+        "Why does the register-to-ledger reconciliation miss scrapped assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01454.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the controls over property and equipment, and why physical verification must run in both directions.\n\nThe idea: property transactions are few but large, so the process relies on authorization and periodic checks rather than automated transaction controls. Physical verification, comparing the register with the assets on hand, catches what the other controls miss. Which problems it catches depends on where it starts.\n\nThe rule: tracing from the register to the floor finds assets recorded but no longer there, a problem of existence, such as equipment scrapped without a disposal notice. Tracing from the floor to the register finds assets on hand but never recorded, often because their cost was expensed, a problem of completeness. The reconciliation of the register to the general ledger finds neither, because the register and the ledger agree with each other.\n\nApplied to Sloth: managers charge new equipment to repairs and maintenance to stay within their capital budgets. That equipment is in the plant but never reaches the register, so property is understated and expenses overstated. Internal audit's verification must start from the equipment on the floor and look for each item on the register. Accounting's review of how large repair and maintenance invoices are coded, under the capitalization policy, addresses the same risk earlier.\n\nSee [Controls Over Property and Equipment](/aud/internal-control/controls-in-business-processes#controls-over-property-and-equipment).",
+      "followups": [
+        "What does the capital budget approval control address?",
+        "How should disposals be authorized and recorded?",
+        "Who should perform the physical verification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01454.mcq-explain-choices": 1,
+    "MCQ-AUD-01454.mcq-concept": 1
+  }
+}

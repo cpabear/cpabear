@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01689",
+  "hash": "a2ca1cd036d3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01689.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to obtain updated representations as of March 4, Year 2. The representation letter is dated as of the date of the auditor's report, the date through which the auditor performs subsequent events procedures, so management's representations cover the same period.\n\n**Accept the February 18 letter.** Being signed after year-end is not enough. The auditor's subsequent events procedures ran to March 4, and the February 18 letter says nothing about the period from February 18 to March 4. A letter dated earlier than the report leaves exactly that gap, and the auditor needs an updated letter to close it.\n\n**Obtain updated representations as of March 4, Year 2.** This is the answer. March 4 is the date of the auditor's report, so management's representations, including the one that all subsequent events requiring adjustment or disclosure have been reflected, now run to the same date as the auditor's work.\n\n**Date the report February 18, Year 2.** This gets the relationship backwards. The report is dated no earlier than the date the auditor obtained sufficient appropriate audit evidence, and the inventory work was not finished until March 4. The letter is dated to match the report; the report is not dated to match the letter.\n\n**Obtain updated representations as of March 15, Year 2.** March 15 is when Panda plans to issue its statements. Subsequent events procedures run to the report date, not the issuance date, so the representations do too.\n\n| Date | What it is | Letter dated then? |\n|---|---|---|\n| December 31, Year 1 | Balance sheet date | No |\n| February 18, Year 2 | Original letter | No, too early |\n| March 4, Year 2 | Auditor's report | Yes |\n| March 15, Year 2 | Planned issuance | No |",
+      "followups": [
+        "What periods must the updated letter cover?",
+        "What if the report were dual dated for a later event?",
+        "Who should sign the updated representations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01689.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the date of the representation letter.\n\nThe idea: the auditor keeps performing subsequent events procedures until the date of its report. Management's representations, including the one about subsequent events, have to reach the same date, or there is a stretch the auditor examined that management never vouched for.\n\nThe rule: the representation letter is dated as of the date of the auditor's report, not the balance sheet date. A letter dated earlier leaves a gap, and the auditor needs an updated letter. The representations cover all the financial statements and periods referred to in the report. When the auditor dual dates the report for a later event, it may need an additional representation about that event as of the later date.\n\nApplied to Panda: the CEO and CFO signed a letter dated February 18, but the auditor's work ran until March 4, when it obtained sufficient appropriate audit evidence and dated its report. The February letter leaves the period from February 18 to March 4 uncovered, so the auditor obtains updated representations as of March 4, Year 2. Panda's planned issuance on March 15 plays no part in dating the letter.\n\nSee [Date and Periods Covered](/aud/completing-the-audit-and-reporting/written-representations#date-and-periods-covered).",
+      "followups": [
+        "Must new management represent for earlier periods too?",
+        "How does dual dating affect the representations needed?",
+        "Why is the letter not dated at the balance sheet date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01689.mcq-explain-choices": 1,
+    "MCQ-AUD-01689.mcq-concept": 1
+  }
+}

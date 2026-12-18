@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01140",
+  "hash": "558bce012055",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01140.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a bank negotiating directly with Grizzly for a loan. Prospective statements built on a hypothetical assumption, such as building a second plant, are a projection, and a projection is for limited use: the responsible party and third parties negotiating directly with it.\n\n**A bank negotiating directly with Grizzly for a loan.** This is the answer. The bank is negotiating directly with Grizzly and can ask about the hypothetical assumption behind the numbers, which is the kind of user a projection is meant for. The examination report includes an alert restricting its use to such parties.\n\n**Investors buying Grizzly's bonds in a public offering.** Public investors are not negotiating directly with Grizzly. An offering is general use, which suits a forecast, built on the conditions Grizzly expects, but not a projection.\n\n**Any shareholder who asks for a copy at the annual meeting.** A shareholder who simply asks for a copy is not negotiating directly with Grizzly, so a projection is not appropriate for that reader.\n\n**Trade creditors who download it from Grizzly's website.** Posting statements on a website is general distribution. Creditors who download them are not negotiating with Grizzly, so a projection does not belong there.\n\nGrizzly's audited historical statements and the CPA's finding that the assumptions are reasonable are there to distract. Neither turns a projection into a forecast; the hypothetical assumption decides who may use it.",
+      "followups": [
+        "What would make these statements a forecast instead?",
+        "What does the examination report on a projection say about use?",
+        "Can a projection be compiled instead of examined?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01140.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between the two kinds of prospective financial statements and who may use each.\n\nA **forecast** shows the financial position, results, and cash flows the responsible party expects, based on the conditions it expects to exist and the course of action it expects to take. A **projection** shows expected results given one or more hypothetical assumptions, a \"what if\" such as \"what if we build the new plant?\"\n\n| Type | Built on | Use |\n|---|---|---|\n| Forecast | Expected conditions and expected course of action | General use: may go to any third party |\n| Projection | One or more hypothetical assumptions | Limited use: the responsible party and third parties negotiating directly with it |\n\nThe difference in use follows from the difference in assumptions. A party negotiating directly with the responsible party can ask about the hypothetical assumption and weigh it; a reader in the general public cannot. So the examination report on a projection includes an alert restricting its use to those parties.\n\nGrizzly's statements assume it builds a second plant, a hypothetical assumption, so they are a projection. Only the bank negotiating directly with Grizzly for a loan is an appropriate recipient; a public offering, shareholders asking for copies, and website downloads are all general distribution. See [Prospective Financial Statements](/aud/attestation-and-review-engagements/attestation-engagements#prospective-financial-statements).",
+      "followups": [
+        "What does an examination of prospective statements report on?",
+        "Can prospective financial statements ever be reviewed?",
+        "What must a compiled projection include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01140.mcq-explain-choices": 1,
+    "MCQ-AUD-01140.mcq-concept": 1,
+    "MCQ-AUD-01140.mcq-remember": 1
+  }
+}

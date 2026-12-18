@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01441",
+  "hash": "4fc6c546236c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01441.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate the review's design and determine its implementation with procedures beyond inquiry. Under AU-C 315, a control that addresses a significant risk is an identified control, whether or not the auditor plans to rely on it.\n\n**Nothing, because the auditor plans no reliance.** Reliance decides whether the auditor tests operating effectiveness, not whether it evaluates design and implementation. Controls over significant risks are always among the identified controls, and evaluating them informs the risk assessment even in a fully substantive audit.\n\n**Ask the controller to describe the review and record her answer.** Inquiry is a start, but inquiry alone never establishes that a control is implemented, under AICPA or PCAOB standards. The auditor must corroborate it, for example by inspecting the controller's review of an actual bill-and-hold arrangement.\n\n**Evaluate its design and determine its implementation beyond inquiry.** This is the answer. For each identified control, AU-C 315 requires the auditor to evaluate whether it is designed effectively and to determine whether it has been implemented by performing procedures in addition to inquiry. A walkthrough that goes beyond inquiry, such as inspecting the controller's review of a real arrangement and its terms, ordinarily is sufficient for both.\n\n**Test its operating effectiveness.** A significant risk requires the auditor to identify and evaluate the controls over it, not to test them. Tests of operating effectiveness are needed when the auditor plans to rely on a control or when substantive procedures alone cannot provide enough evidence. Bear's auditor plans neither, so this goes too far.\n\nThe identified controls under AU-C 315 are those over significant risks, those over journal entries, those whose operating effectiveness the auditor plans to test, and others it judges appropriate. Each gets the same design and implementation work.",
+      "followups": [
+        "What procedures go beyond inquiry for a manual review?",
+        "Could the walkthrough also test operating effectiveness here?",
+        "Which controls must be identified in every audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01441.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which controls the auditor must identify under AU-C 315 and what it must do with each.\n\nIn plain English, even when the auditor plans to get all its evidence from substantive procedures, it still has to know whether the controls that matter most exist and make sense. That knowledge shapes the risk assessment.\n\nThe rule: within the control activities component, the auditor identifies the controls that address risks of material misstatement at the assertion level:\n\n1. Controls over **significant risks**\n2. Controls over **journal entries** and other adjustments\n3. Controls whose **operating effectiveness the auditor plans to test**, including controls over risks that substantive procedures alone cannot address\n4. **Others** the auditor judges appropriate\n\nFor each identified control, the auditor must evaluate whether it is designed effectively and determine whether it has been implemented, by performing procedures in addition to inquiry. A walkthrough is not required, but one that goes beyond inquiry ordinarily is sufficient for both.\n\nApplied to Bear: the auditor identified a significant risk that bill-and-hold revenue is recognized before control passes. The controller's review of each arrangement's terms addresses that risk, so it is an identified control under the first category. The auditor's substantive plan means it will not test the review's operating effectiveness, but it must still evaluate the review's design and confirm, by inspection or observation, that the controller actually performs it.\n\nSee [What the Standards Require](/aud/internal-control/business-processes-and-walkthroughs#what-the-standards-require).",
+      "followups": [
+        "How do PCAOB standards describe the same requirement?",
+        "Does \"implemented\" mean the same as \"placed in operation\"?",
+        "When must controls be tested even in a substantive audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01441.mcq-explain-choices": 1,
+    "MCQ-AUD-01441.mcq-concept": 1
+  }
+}

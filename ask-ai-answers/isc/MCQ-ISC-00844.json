@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00844",
+  "hash": "0b3328cfec55",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00844.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is scanning the register for unexpected amounts. Output controls cover accuracy as well as distribution, and a reasonableness review catches errors that agree with every control total.\n\n**Scanning the register for unexpected amounts.** This is the answer. The employee usually earns about $2,800 a period, and the register shows $28,000, ten times as much. Anyone reviewing the register for reasonableness would notice the figure and hold the payment, even though the register agrees with the calculation run in count and total.\n\n**Agreeing the register's count and total gross pay with the run.** Grizzly already does this, and the figures agree. Reconciling output to the run shows that nothing was lost or changed between processing and output. The $350 rate was wrong before processing began, so the calculation run produced $28,000 too, and the register matches it exactly.\n\n**Posting the register to an access-controlled folder.** This is a distribution control. It makes sure only the payroll manager and the controller see the register, which protects confidentiality, but it does not test any figure.\n\n**Keeping an output log of who opens the register.** An output log records what was delivered to whom. It supports distribution and later review, but it does not check an amount.\n\nThe chapter's point: a register that matches its control totals can still contain a figure no one would expect, so someone also scans output for reasonableness before it is released.",
+      "followups": [
+        "How should sensitive output be distributed?",
+        "What should happen to payroll reports no longer needed?",
+        "Which input control could have stopped the $350 rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00844.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests output controls. Output is where processing reaches people: reports, payroll registers, checks, invoices, and files sent to banks and customers. Output controls make sure it is complete and accurate, and that it reaches only the people entitled to it.\n\nFor completeness and accuracy, the chapter names two procedures. Output is reconciled to input and to control totals before release, such as agreeing the payroll register's total gross pay with the pay calculation run. And someone scans the output for reasonableness, because a register that matches its control totals can still contain a figure no one would expect. For distribution, sensitive output goes through access-controlled folders or portals, to a distribution list, with an output log.\n\nGrizzly's facts separate the two accuracy procedures. The wrong rate, $350 instead of $35, was keyed before processing, so the calculation run and the register both show $28,000 for the employee and agree with each other. A reconciliation only proves that output matches what processing produced. The reasonableness scan asks a different question, whether the amount makes sense, and $28,000 against a usual $2,800 plainly does not. The folder and the log protect who sees the register, not whether it is right.\n\nSee [Output Controls](/isc/information-systems/enterprise-and-accounting-information-systems#output-controls).",
+      "followups": [
+        "How should a direct deposit file be checked before release?",
+        "Why are exception reports considered output?",
+        "How should output be destroyed when no longer needed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00844.mcq-explain-choices": 1,
+    "MCQ-ISC-00844.mcq-concept": 1
+  }
+}

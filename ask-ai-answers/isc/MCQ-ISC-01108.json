@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01108",
+  "hash": "6278d7acdd5c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01108.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is with the patient notices; State A only. HIPAA uses one threshold for HHS, 500 or more people in total, and a different one for the media, more than 500 residents of a state.\n\n**Within 60 days after year-end; State A only.** The media half is right, but the HHS half applies the rule for small breaches. Only a breach affecting fewer than 500 people goes in the log reported to HHS within 60 days after the end of the calendar year. With 1,400 affected, HHS is notified at the same time as the patients.\n\n**With the patient notices; State A only.** This is the answer. The breach affects 1,400 people, so HHS is notified at the same time as the individuals. Media notice is needed in each state with more than 500 affected residents, and only State A, with 700, qualifies.\n\n**With the patient notices; States A and B.** The HHS half is right, but this treats State B's 500 residents as enough for media notice. The media test is more than 500, and 500 is not more than 500. The 500-or-more test belongs to HHS.\n\n**With the patient notices; all three states.** This applies the media rule to the breach's total of 1,400. The test counts the residents of each state separately, and States B and C fall short.\n\n| Notice | Test | Polar |\n|---|---|---|\n| Individuals | Every breach | All 1,400, within 60 days of discovery |\n| HHS at the same time | 500 or more in total | Yes |\n| Media in a state | More than 500 residents of that state | State A only |",
+      "followups": [
+        "What if every state had fewer than 500 affected patients?",
+        "When does HIPAA's 60-day clock start?",
+        "Would encrypted records change Polar's duties here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01108.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the HIPAA Breach Notification Rule's three audiences and the size tests that decide when each is told.\n\nThe idea: every breach of unsecured protected health information goes to the affected people, and larger breaches widen the circle, first to the regulator and then to the public.\n\nThe rules, from the chapter's table of deadlines:\n\n- **Individuals** are notified without unreasonable delay and within 60 days of discovery, whatever the breach's size.\n- **HHS** is notified at the same time as the individuals when 500 or more people are affected in total. Smaller breaches are logged and reported within 60 days after the end of the calendar year.\n- **Prominent media outlets** in a state are notified, on the same timeline as individuals, when more than 500 residents of that state are affected.\n\nTwo details trip candidates. The HHS test counts the whole breach, while the media test counts each state separately. And the HHS test is 500 or more, while the media test is more than 500.\n\nApplied to Polar: 1,400 people are affected, so HHS is notified with the patient notices. By state, only State A's 700 exceeds 500; State B has exactly 500, and State C has 200. Polar notifies the media in State A only. Mailing within 30 days also meets the deadline for individuals, and the 60 days remain an outer limit, not a target.\n\nSee [Notification Deadlines the Plan Must Track](/isc/confidentiality-privacy-and-incident-response/incident-response#notification-deadlines-the-plan-must-track) in the chapter.",
+      "followups": [
+        "How do the GDPR's deadlines compare with HIPAA's?",
+        "What if the breach had affected 450 patients?",
+        "Whose knowledge counts as discovering a breach under HIPAA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01108.mcq-explain-choices": 1,
+    "MCQ-ISC-01108.mcq-concept": 1
+  }
+}

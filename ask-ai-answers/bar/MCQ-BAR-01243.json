@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01243",
+  "hash": "53d0769761b1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01243.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 12.5%. Horizontal analysis measures the change in a line item against the same item in the prior period, and gross profit is a line item of its own: revenue less cost of goods sold.\n\n**11.1%.** This divides the $30,000 increase by Year 2 gross profit of $270,000. A percentage change always uses the earlier period as its base, so the denominator is Year 1 gross profit.\n\n**12.5%.** This is the answer. Gross profit was $600,000 - $360,000 = $240,000 in Year 1 and $690,000 - $420,000 = $270,000 in Year 2. The $30,000 increase divided by $240,000 is 12.5%.\n\n**15.0%.** This is the growth in net revenue, $90,000 ÷ $600,000. Gross profit would grow at the same rate only if cost of goods sold grew at the same rate as revenue, and it did not.\n\n**16.7%.** This is the growth in cost of goods sold, $60,000 ÷ $360,000. It is one of the inputs to gross profit, not gross profit itself.\n\n| Line item | Year 1 | Year 2 | Change | % change |\n|---|---:|---:|---:|---:|\n| Net revenue | $600,000 | $690,000 | $90,000 | 15.0% |\n| Cost of goods sold | 360,000 | 420,000 | 60,000 | 16.7% |\n| Gross profit | 240,000 | 270,000 | 30,000 | 12.5% |\n\nBecause cost of goods sold grew faster than revenue, gross profit grew more slowly than revenue, and the gross margin fell from 40.0% to 39.1%. Operating expenses play no part in gross profit.",
+      "followups": [
+        "What was the percentage change in operating income?",
+        "How would vertical analysis show the same squeeze?",
+        "How would trend indexes show this pattern over more years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01243.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests horizontal analysis, which lines up the same item across periods to show how it changed. The idea is simple: take the dollar change and express it as a share of where the item started.\n\nThe rule is: percentage change = (current period - prior period) ÷ prior period × 100. The base is always the prior period. The rule applies to each line item on its own, including subtotals such as gross profit. A subtotal does not grow at the rate of any one of its parts, so compute it for each year first and then compare.\n\nApplied to Bear: gross profit was $240,000 in Year 1 and $270,000 in Year 2, so it rose $30,000, or $30,000 ÷ $240,000 = 12.5%. Revenue grew 15.0% and cost of goods sold 16.7%. When costs grow faster than revenue, the profit between them grows more slowly than revenue, which is why the gross margin fell from 40.0% to 39.1%.\n\nHorizontal analysis shows that the squeeze happened, not why. The analyst still has to look for a cause, such as higher supplier prices or discounts given to win sales.\n\nThe chapter's example of Bear's revenue trend is in [Horizontal Analysis (Trend Analysis)](/bar/business-analysis-historical/financial-statement-analysis#horizontal-analysis-trend-analysis).",
+      "followups": [
+        "How is a dollar change different from a percentage change?",
+        "What could make cost of goods sold outgrow revenue?",
+        "How do trend indexes differ from year-to-year changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01243.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute gross profit for each year.** Year 1: $600,000 - $360,000 = $240,000. Year 2: $690,000 - $420,000 = $270,000.\n2. **Find the dollar change.** $270,000 - $240,000 = $30,000.\n3. **Divide by the prior period.** $30,000 ÷ $240,000 = 0.125.\n4. **Express it as a percentage.** 0.125 × 100 = 12.5%.\n5. **Check the result against its parts.** Revenue grew 15.0% and cost of goods sold 16.7%, so gross profit should grow more slowly than revenue. 12.5% fits.\n\nThe answer is 12.5%. On the exam, compute a subtotal for each year before comparing, and always divide by the earlier year.",
+      "followups": [
+        "What was the gross margin in each year?",
+        "Did operating income grow faster than gross profit?",
+        "What percentage change did operating expenses show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01243.mcq-explain-choices": 1,
+    "MCQ-BAR-01243.mcq-concept": 1,
+    "MCQ-BAR-01243.mcq-steps": 1
+  }
+}

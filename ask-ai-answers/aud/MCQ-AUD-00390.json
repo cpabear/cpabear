@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00390",
+  "hash": "058ba6139f3c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00390.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is employees diverting customer checks before they are recorded. A lockbox changes who receives the checks: customers mail payments to a post office box the bank controls, the bank deposits them, and Polar gets only a file of the remittances. Polar's employees never handle the checks.\n\n**Payments applied to the wrong customer invoices.** Polar's ERP still applies payments to open invoices from the bank's file, and an application error can happen with or without a lockbox. Controls over applying payments are still needed.\n\n**Employees diverting customer checks before they are recorded.** This is the answer. Checks are most easily stolen when they first arrive, before anything records them. A lockbox takes custody of incoming cash out of the entity's hands, so that risk drops sharply.\n\n**Customers failing to pay balances that are past due.** How customers pay does not make them pay on time. Collection risk is addressed by credit approval and follow-up on past-due accounts.\n\n**Receivables being reported at more than their collectible amount.** Collectibility is a valuation matter, addressed by credit controls and the allowance. A lockbox speeds and protects collections, but it does not make the balances any more collectible.",
+      "followups": [
+        "Which cash receipts controls are still needed with a lockbox?",
+        "How are checks handled when they arrive at the entity?",
+        "Which controls address the valuation of receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00390.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the cash receipts process separates custody of cash from the records, and how a lockbox takes that idea further.\n\nCash is the asset most easily stolen, and the riskiest moment is when a customer's check first arrives, before anything records it. So the process leans on segregation of duties: the people who handle payments do not post them to customer accounts or reconcile the bank account. Where checks still arrive at the entity, someone lists and endorses them at once, so a stolen check is visible before it is recorded anywhere.\n\nA lockbox removes the problem at its source. Customers mail payments to a post office box the bank controls; the bank deposits the checks and sends the entity a file of the remittances to apply. No employee handles the checks, so the risk of diversion before recording drops sharply.\n\nWhat the lockbox does not do matters as much:\n\n| Risk | Reduced by the lockbox? | What addresses it |\n|---|---|---|\n| Checks diverted before they are recorded | Yes | Custody moves to the bank |\n| Payments applied to the wrong invoices | No | Controls over applying the bank's file |\n| Customers not paying on time, or balances not collectible | No | Credit approval, follow-up on past-due accounts, the allowance |\n\nFor Polar, the bank receives and deposits every check, so the lockbox most directly reduces the risk of employees diverting customer checks before they are recorded. See [Controls in the Cash Receipts Process](/aud/internal-control/controls-in-business-processes#controls-in-the-cash-receipts-process).",
+      "followups": [
+        "Who should reconcile the bank account?",
+        "What does a remittance list do when checks arrive?",
+        "Why is depositing intact each day a control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00390.mcq-explain-choices": 1,
+    "MCQ-AUD-00390.mcq-concept": 1,
+    "MCQ-AUD-00390.mcq-remember": 1
+  }
+}

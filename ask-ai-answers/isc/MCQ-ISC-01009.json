@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01009",
+  "hash": "73ea56e01fcd",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01009.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Tier 2. Practices that management has approved but that are not set as organization-wide policy are the mark of Tier 2, Risk Informed.\n\n**Tier 1.** Tier 1, Partial, describes ad hoc, reactive practices and limited awareness of cybersecurity risk. Bear's practices are written down and approved by management, so they are more than ad hoc. The mistake is to see that other departments ignore them and conclude that nothing is in place.\n\n**Tier 2.** This is the answer. At Tier 2, Risk Informed, management approves the practices, but they may not be established as organization-wide policy. That is Bear exactly: approved practices that govern the IT department, followed elsewhere only when the IT manager asks.\n\n**Tier 3.** Tier 3, Repeatable, requires practices that are formally approved, expressed as policy, and updated regularly. Management approval alone does not get Bear there; the missing step is organization-wide policy. Reading \"approved\" as enough for Tier 3 skips that requirement.\n\n**Tier 4.** Tier 4, Adaptive, calls for practices that adapt based on lessons learned and predictive indicators, with continuous improvement. Bear has not yet reached Tier 3.\n\n| Tier | Name and mark | Bear? |\n|---|---|---|\n| 1 | Partial: ad hoc, reactive | No, practices are approved |\n| 2 | Risk Informed: approved, not organization-wide policy | Yes |\n| 3 | Repeatable: formal policy, updated regularly | No, not policy yet |\n| 4 | Adaptive: lessons learned, predictive indicators | No |\n\nBear's 300 employees and its plan to hire a CISO do not decide the Tier. The Tier describes how rigorous the practices are now.",
+      "followups": [
+        "What would Bear need to do to reach Tier 3?",
+        "Must every organization aim for Tier 4?",
+        "How do Tiers differ from Organizational Profiles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01009.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the CSF Tiers, and in particular the line between Tier 2 and Tier 3.\n\n**The idea.** Tiers measure how seriously and consistently an organization manages cybersecurity risk, not which security outcomes it achieves. Think of them as a maturity scale for the organization's approach, from improvised to continuously improving.\n\n**The rule.** CSF 2.0 has four Tiers:\n\n1. **Partial:** ad hoc and reactive, with limited awareness of cybersecurity risk.\n2. **Risk Informed:** practices are approved by management but may not be set as organization-wide policy.\n3. **Repeatable:** practices are formally approved, expressed as policy, and updated regularly.\n4. **Adaptive:** practices adapt based on lessons learned and predictive indicators, with continuous improvement.\n\nTiers are not a score to maximize; each organization picks the Tier that fits its risks and resources.\n\n**Applied here.** Bear's practices are written and approved by management, which lifts them above Tier 1. But they govern only the IT department, and other departments follow them only on request, so they are not organization-wide policy. That places Bear at Tier 2. Adopting the practices as policy across the company, and updating them regularly, would move it to Tier 3. Bear's size and its plan to hire a CISO are background; they do not change the Tier.\n\nSee [Tiers](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#tiers) for the full table.",
+      "followups": [
+        "How do the Tiers describe supplier risk practices?",
+        "What is the difference between Tier 3 and Tier 4?",
+        "Does the Privacy Framework use the same Tier names?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01009.mcq-explain-choices": 1,
+    "MCQ-ISC-01009.mcq-concept": 1
+  }
+}

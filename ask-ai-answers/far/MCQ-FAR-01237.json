@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01237",
+  "hash": "2c66bd718f89",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01237.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $330,000. Participating preferred stock shares in dividends beyond its stated rate, but this issue participates only up to a total of 7% of its par. It is also noncumulative, so the dividend skipped in Year 1 is lost.\n\n**$280,000.** This treats the preferred stock as cumulative, paying it $50,000 for Year 1 on top of $70,000 for Year 2: $400,000 - $120,000. Noncumulative stock loses any dividend that is not declared, so there are no arrears.\n\n**$300,000.** This lets the preferred stock participate fully, ignoring its limit. Fully participating, it would share the $200,000 remainder 25% and 75% with the common stock and end with $100,000, 10% of its par. Its participation stops at 7%, or $70,000.\n\n**$330,000.** This is the answer. The preferred stock receives its 5% ($50,000), the common stock a matching 5% ($150,000), and the preferred stock then takes $20,000 more of the remainder, reaching its 7% limit. The common stockholders receive $400,000 - $70,000 = $330,000.\n\n**$350,000.** This treats the preferred stock as nonparticipating, paying it only its $50,000 stated dividend. This issue keeps sharing until it has received 7% of par.\n\n| Allocation | Preferred | Common |\n|---|---:|---:|\n| Stated 5% on $1,000,000 | $50,000 | $0 |\n| Matching 5% on $3,000,000 | 0 | 150,000 |\n| Remaining $200,000, preferred capped at 7% | 20,000 | 180,000 |\n| Total | $70,000 | $330,000 |\n\nThe $25 market price of the common stock plays no part.",
+      "followups": [
+        "What if the preferred stock were fully participating?",
+        "How would cumulative stock change the Year 2 allocation?",
+        "What rate does the common stock end up receiving?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01237.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how dividends are divided when preferred stock participates with common stock, but only up to a limit. Ordinary preferred stock gets its stated dividend and nothing more. Participating preferred stock keeps sharing after both classes have received the stated rate, which makes it partly like common stock.\n\nThe rule: the preferred stock first receives its stated dividend (plus arrears if it is cumulative). The common stock then receives the same rate on its own par value. Whatever is left is shared between the two classes in proportion to their total par values. Fully participating stock shares without limit; a partially participating issue shares the same way, but only up to a stated maximum rate. Noncumulative stock gets no arrears.\n\nApplied to Kodiak: the preferred par is $1,000,000 and the common par $3,000,000. The preferred receives 5%, $50,000, and the common a matching $150,000. That leaves $200,000. Shared 25% to preferred, it would give the preferred another $50,000, a total of 10%, but the limit is 7%, or $70,000. So the preferred gets only $20,000 more, and the common stockholders receive $400,000 - $70,000 = $330,000. The Year 1 dividend is lost, because the stock is noncumulative.\n\nThe chapter's worked example is in [Participating Preferred Stock](/far/equity/stockholders-equity#participating-preferred-stock).",
+      "followups": [
+        "How is the remainder shared for fully participating stock?",
+        "Why does noncumulative stock lose the Year 1 dividend?",
+        "How would a $300,000 dividend be allocated here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01237.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find each class's par.** Preferred: 10,000 × $100 = $1,000,000. Common: 300,000 × $10 = $3,000,000.\n2. **Skip arrears.** The stock is noncumulative, so the Year 1 dividend is lost.\n3. **Pay the stated dividend.** Preferred: 5% × $1,000,000 = $50,000.\n4. **Pay common a matching rate.** 5% × $3,000,000 = $150,000.\n5. **Share the remainder by par, up to the cap.** Remaining: $400,000 - $200,000 = $200,000. The preferred's 25% share would be $50,000, but its cap is 7% × $1,000,000 = $70,000 in total, so it gets only $20,000 more.\n6. **Give common the rest.** $400,000 - $70,000 = $330,000.\n\nThe common stockholders receive $330,000. On the exam, check three features first: cumulative or not, participating or not, and any cap.",
+      "followups": [
+        "What would the preferred receive if fully participating?",
+        "How does a cap work with cumulative participating stock?",
+        "What if the board declared only $150,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01237.mcq-explain-choices": 1,
+    "MCQ-FAR-01237.mcq-concept": 1,
+    "MCQ-FAR-01237.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00606",
+  "hash": "598e8821ee7d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00606.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. Because the tax bases carry over, marking Kodiak's assets up to fair value creates an $800,000 taxable temporary difference ($2,600,000 - $1,800,000), and Polar recognizes a deferred tax liability of 25% × $800,000 = $200,000 as part of the identifiable net assets. Identifiable net assets are $2,600,000 - $600,000 - $200,000 = $1,800,000, and goodwill is $2,400,000 - $1,800,000 = $600,000.\n\n**$200,000.** This subtracts the $200,000 deferred tax liability from goodwill: $400,000 - $200,000. A liability assumed reduces the identifiable net assets, and goodwill, the residual, rises by the same amount.\n\n**$400,000.** This leaves out the deferred tax liability: $2,400,000 - ($2,600,000 - $600,000) = $400,000. The acquirer recognizes deferred taxes on the differences between the new fair values and the carryover tax bases at the acquisition date.\n\n**$600,000.** This is the answer.\n\n**$650,000.** This adds the $50,000 of legal fees to the price. Acquisition-related costs are expensed as incurred, so they never reach goodwill.\n\nNo deferred tax is recognized on the goodwill itself, because it is not deductible. The liabilities' fair value equals their tax basis, so they create no temporary difference.",
+      "followups": [
+        "Why is no deferred tax recognized on the goodwill?",
+        "What if Polar's tax rate were 21%?",
+        "When would the tax bases not carry over?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00606.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests deferred taxes in a business combination, one of the items measured under its own standard rather than at fair value.\n\nThe idea: when an acquirer buys the acquiree's shares, the tax bases of the acquiree's assets and liabilities usually carry over unchanged. The acquisition method, though, marks the assets up to fair value. Book amounts above tax bases mean more taxable income later, so the acquirer has taken on a deferred tax liability along with the assets.\n\nThe rule (ASC 805-740): at the acquisition date, the acquirer recognizes deferred tax liabilities and assets for these differences, measured at the enacted tax rate, as part of the identifiable net assets. A deferred tax liability lowers the identifiable net assets, so goodwill rises by the same amount. The one exception: no deferred tax liability is recognized for goodwill whose amortization is not deductible. Goodwill is a residual, so a liability on it would raise goodwill, which would raise the liability, and so on.\n\n| | Amount |\n|---|---:|\n| Identifiable assets at fair value | $2,600,000 |\n| Liabilities at fair value | (600,000) |\n| Deferred tax liability: 25% × ($2,600,000 - $1,800,000) | (200,000) |\n| Identifiable net assets | $1,800,000 |\n| Price paid | $2,400,000 |\n| Goodwill: $2,400,000 - $1,800,000 | $600,000 |\n\nThe $50,000 of legal fees is expensed and stays out of the computation. See [Deferred Income Taxes](/bar/technical-accounting-combinations-and-reporting/business-combinations#deferred-income-taxes).",
+      "followups": [
+        "What if the assets' tax bases exceeded fair value?",
+        "Would deductible goodwill change the computation?",
+        "How does the deferred tax liability reverse later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00606.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the temporary difference.** Assets' fair value $2,600,000 - tax bases $1,800,000 = $800,000, taxable. The liabilities' fair value equals their tax basis, so there is no difference there.\n2. **Compute the deferred tax liability.** 25% × $800,000 = $200,000.\n3. **Compute identifiable net assets.** $2,600,000 - $600,000 - $200,000 = $1,800,000.\n4. **Compute goodwill.** $2,400,000 - $1,800,000 = $600,000.\n5. **Leave out the rest.** No deferred tax on the nondeductible goodwill, and the $50,000 of legal fees is expensed.\n\nThe answer is $600,000.\n\nOn the exam, treat a deferred tax liability like any other liability assumed: it reduces the identifiable net assets and adds dollar for dollar to goodwill.",
+      "followups": [
+        "What entry records the acquisition with the deferred tax?",
+        "What tax rate is used for the deferred tax liability?",
+        "How would a deferred tax asset affect goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00606.mcq-explain-choices": 1,
+    "MCQ-BAR-00606.mcq-concept": 1,
+    "MCQ-BAR-00606.mcq-steps": 1
+  }
+}

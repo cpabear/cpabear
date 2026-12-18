@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01750",
+  "hash": "154a2f7a457a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01750.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the condition level the county intends to maintain. The modified approach schedules are accompanied by disclosures about how condition is measured and what level the government has committed to.\n\n**The condition level the county intends to maintain.** This is the answer. The disclosures that accompany the schedules are the basis for the condition measurement and the measurement scale used, the condition level the government intends to maintain, and factors that significantly affect the trends. The established condition level is the yardstick for both schedules: the assessments show whether the roads meet it, and the cost comparison shows whether the county is spending what it estimated it needs to keep them there.\n\n**The depreciation the network would otherwise have recorded.** Under the modified approach the roads are not depreciated at all, and no hypothetical depreciation is presented. The condition and preservation information takes depreciation's place.\n\n**The results of every assessment since it elected the approach.** The assessed condition schedule shows only the three most recent complete condition assessments, with their dates. Assessments must be performed at least every three years, and the schedule presents the latest three, not the full history.\n\n**The estimated remaining useful life of the road network.** Useful lives drive depreciation. A network reported under the modified approach is preserved rather than depreciated, so the reporting is built around condition, not remaining life.\n\nThe numbers to remember with these disclosures are three and five: three condition assessments and five years of estimated and actual preservation costs.",
+      "followups": [
+        "How often must condition assessments be performed?",
+        "What happens if the roads fall below the established level?",
+        "Is modified approach RSI required for depreciated networks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01750.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the RSI and disclosures required when a government uses the modified approach for infrastructure.\n\nThe idea: a government that elects the modified approach does not depreciate a network such as roads or bridges. In exchange, it must show readers that it is keeping the network at the condition it promised. That evidence is RSI, required only when the approach is used.\n\nThe rule: for each network or subsystem, the government presents two schedules:\n\n1. **Assessed condition**: the results of the three most recent complete condition assessments, with their dates. Assessments are performed at least every three years.\n2. **Estimated versus actual preservation costs**: the estimated amount needed to maintain and preserve the assets at the established condition level, compared with the amount actually expensed, for each of the past five reporting periods.\n\nThe schedules are accompanied by disclosures of the basis for the condition measurement and the measurement scale used, the condition level the government intends to maintain, and factors that significantly affect the trends.\n\nApplied to Grizzly County: alongside its two schedules for the road network, the county discloses the condition level it intends to maintain. It does not disclose depreciation or useful lives, because the roads are not depreciated, and it shows only the three most recent assessments.\n\nSee [Modified Approach Schedules for Infrastructure](/bar/governmental-financial-statements/required-supplementary-information#modified-approach-schedules-for-infrastructure).",
+      "followups": [
+        "How many years of preservation costs does the schedule show?",
+        "What if the county stops meeting the approach's requirements?",
+        "Does a county that depreciates its roads present these schedules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01750.mcq-explain-choices": 1,
+    "MCQ-BAR-01750.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00861",
+  "hash": "a33244101299",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00861.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,665. Qualified dividends and long-term gains stack on top of ordinary income, and only the part of the stack below $98,900 of taxable income is taxed at 0%.\n\nBefore the sale, ordinary taxable income is $75,000, and the $5,000 of dividends sits from $75,000 to $80,000. The $30,000 gain runs from $80,000 to $110,000.\n\n**$0.** This reasons that because taxable income before the sale is under $98,900, the gain is tax-free. The test applies to where each dollar of gain lands, not to where income started, and the top $11,100 of the gain lands above $98,900.\n\n**$915.** This leaves the dividends out of the stack, so it measures the room from $75,000: $98,900 - $75,000 = $23,900 at 0%, leaving $6,100 at 15%. The dividends use $5,000 of the band first.\n\n**$1,380.** This measures the room to $100,800, the end of the 12% bracket: $20,800 at 0% and $9,200 at 15%. The 0% capital gain band ends a little lower, at $98,900.\n\n**$1,665.** This is the answer. Room in the 0% band is $98,900 - $80,000 = $18,900, and the rest of the gain, $11,100, is taxed at 15%: $1,665.\n\nTwo facts in the question do not change the answer. Buying the shares back the next day is not a wash sale, because the wash sale rule applies only to losses. And their MAGI is far below the $250,000 NIIT threshold.",
+      "followups": [
+        "How much gain could they harvest with no tax at all?",
+        "Why doesn't the wash sale rule apply to gains?",
+        "What if they were 66 and took the senior deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00861.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests gain harvesting: realizing long-term gains in a year when they fall in the 0% capital gain band.\n\n**The idea.** In a low-income year, long-term gains can be taxed at 0%. A client can sell appreciated shares and buy them right back, paying no tax and raising the basis for a later sale. The catch is that the 0% band is a slice of taxable income, and the gain has to fit in it.\n\n**The rule.** Ordinary income fills the brackets first, and qualified dividends and long-term gains stack on top of it. For 2026 joint returns, the 0% rate applies up to $98,900 of taxable income, a little below the end of the 12% bracket at $100,800. The room left for gains is $98,900 minus taxable income from everything else, qualified dividends included. Gain beyond that is taxed at 15%.\n\n**Applied here.** Casey and Quinn's taxable income before the sale is $80,000, dividends included, so $18,900 of room remains. Their $30,000 gain fills it and spills $11,100 into the 15% rate, adding $1,665 of tax. Had they sold only enough shares to realize $18,900 of gain, the harvest would have cost nothing. The repurchase does not matter, since the wash sale rule reaches only losses.\n\nSee [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
+      "followups": [
+        "Does harvesting gains raise AGI for phase-outs?",
+        "What is the 0% band for a single filer in 2026?",
+        "When is harvesting losses better than harvesting gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00861.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split taxable income into ordinary income and the stack.** Ordinary taxable income is $80,000 - $5,000 = $75,000. The dividends occupy $75,000 to $80,000.\n2. **Place the gain on top.** The $30,000 gain runs from $80,000 to $110,000.\n3. **Find the room in the 0% band.** $98,900 - $80,000 = $18,900 of gain is taxed at 0%.\n4. **Tax the rest at 15%.** $30,000 - $18,900 = $11,100, and 15% × $11,100 = $1,665.\n5. **Check the NIIT and the repurchase.** MAGI is far below $250,000, so there is no NIIT, and buying back after a gain is not a wash sale.\n\nThe sale adds $1,665 of tax. On the exam, measure the 0% band by taxable income with dividends included, and stop at $98,900, not at the end of the 12% bracket.",
+      "followups": [
+        "How would $10,000 of dividends change the answer?",
+        "Should they spread the sale over two years instead?",
+        "How does the higher basis help them later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00861.mcq-explain-choices": 1,
+    "MCQ-TCP-00861.mcq-concept": 1,
+    "MCQ-TCP-00861.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00457",
+  "hash": "b98fe32b4d13",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00457.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000: the reporting unit's $5,000,000 carrying amount less its $4,400,000 fair value, which is less than the $1,000,000 of goodwill.\n\n**$600,000.** This is the answer. The single-step test compares the unit's fair value with its carrying amount, including goodwill: $5,000,000 - $4,400,000 = $600,000. Goodwill caps the loss at $1,000,000, and $600,000 is below the cap, so all of it is recognized and goodwill falls to $1,000,000 - $600,000 = $400,000.\n\n**$700,000.** This applies the old Step 2, which computed an implied fair value of goodwill: $4,400,000 - $4,100,000 = $300,000, and $1,000,000 - $300,000 = $700,000. ASU 2017-04 eliminated Step 2, so the implied fair value is no longer computed.\n\n**$900,000.** This compares the unit's carrying amount with the fair value of its identifiable net assets: $5,000,000 - $4,100,000 = $900,000. The test uses the fair value of the reporting unit as a whole, which includes the value goodwill represents.\n\n**$1,000,000.** This writes off all the goodwill because the unit failed the test. The loss is the shortfall, with goodwill only as a cap; a failed test is not all-or-nothing.\n\nThe $4,100,000 fair value of the identifiable net assets is there to distract: the current test never uses it.",
+      "followups": [
+        "What if the unit's fair value were $3,800,000?",
+        "What entry records the $600,000 loss?",
+        "Can the remaining $400,000 be written back up later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00457.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the quantitative goodwill impairment test under current U.S. GAAP.\n\nGoodwill cannot be sold or valued on its own, so it is tested through the reporting unit it was assigned to. If the whole unit is worth less than its carrying amount, the shortfall is charged to goodwill, up to the amount of goodwill there is:\n\nGoodwill impairment loss = the lesser of (carrying amount of the unit - fair value of the unit) and the unit's goodwill\n\nThe carrying amount includes goodwill. Since ASU 2017-04 the test has one step. The old Step 2, which computed an \"implied fair value\" of goodwill from the fair value of the unit's identifiable net assets, no longer exists, so that fair value plays no part.\n\n| | Amount |\n|---|---:|\n| Carrying amount of the unit, including goodwill | $5,000,000 |\n| Fair value of the unit | 4,400,000 |\n| Shortfall | $600,000 |\n| Goodwill, the cap | $1,000,000 |\n| Loss: the lesser of the two | $600,000 |\n\n```journal\nDr. Goodwill Impairment Loss[lo] 600,000\nCr. Goodwill[a] 600,000\n```\n\nGoodwill falls to $400,000. Because Kodiak skipped the optional qualitative assessment, it went straight to this comparison. See [Impairment of Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill).",
+      "followups": [
+        "What is a reporting unit, exactly?",
+        "Where is the goodwill impairment loss reported?",
+        "How would the qualitative assessment have worked here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00457.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the test.** Kodiak skips the qualitative assessment and goes to the quantitative test.\n2. **Compute the shortfall.** Carrying amount including goodwill $5,000,000 - fair value $4,400,000 = $600,000.\n3. **Compare with the cap.** Goodwill is $1,000,000. The shortfall is smaller, so the loss is the full $600,000.\n4. **Ignore the identifiable net assets.** Their $4,100,000 fair value fed the old Step 2, which no longer exists.\n5. **Check the result.** Goodwill after the test: $1,000,000 - $600,000 = $400,000.\n\nThe answer is $600,000.\n\nOn the exam, take the lesser of the shortfall and the goodwill balance, and distrust any choice built on the fair value of the unit's identifiable net assets.",
+      "followups": [
+        "How would a private company electing the alternative test this?",
+        "What if the unit's carrying amount were $6,500,000?",
+        "Does the test change if Kodiak's other assets are impaired?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00457.mcq-explain-choices": 1,
+    "MCQ-BAR-00457.mcq-concept": 1,
+    "MCQ-BAR-00457.mcq-steps": 1
+  }
+}

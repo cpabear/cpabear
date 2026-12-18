@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00729",
+  "hash": "e561bd3dba1a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00729.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000,000. Only the building came with no donor stipulations, so only it is a contribution without donor restrictions.\n\n**$0.** This implies a time restriction on the building over its useful life, as if a gift used for many years must be restricted. An NFP may not imply such a restriction. Restrictions come only from donors, and a long-lived asset given without donor stipulations is a contribution without donor restrictions.\n\n**$2,000,000.** This is the answer. The building had no donor stipulations. The other two gifts carry donor restrictions.\n\n**$2,300,000.** This also includes the $300,000 of laboratory equipment. The donor explicitly required Polar to use it in its chemistry program for at least five years, so it is a contribution with donor restrictions, released over the five-year period.\n\n**$2,500,000.** This also includes the $500,000 of cash for a telescope. Cash restricted to buying a long-lived asset stays with donor restrictions until the asset is bought and placed in service, and Polar had not bought the telescope by December 31, Year 1.\n\nContributions with donor restrictions for Year 1 are $300,000 + $500,000 = $800,000.",
+      "followups": [
+        "When is the telescope gift released?",
+        "How is the equipment gift released over the five years?",
+        "How is the donated building shown in the cash flow statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00729.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how gifts tied to long-lived assets are classified when received. The principle is that restrictions come only from donors.\n\n| Gift | Donor stipulation? | Class when received | When the restriction ends |\n|---|---|---|---|\n| Asset with no stipulations | None | Without donor restrictions | Never restricted |\n| Asset with an explicit use period | Yes | With donor restrictions | Over the stipulated period |\n| Cash to buy an asset | Yes, a purpose | With donor restrictions | When the asset is placed in service |\n\nThe first row is the one candidates miss. A building will serve Polar for decades, and it is tempting to imply a time restriction over that life. The NFP may not do so. Without a donor's stipulation, a donated long-lived asset is a contribution without donor restrictions, and its depreciation is an expense in that column like any other.\n\nThe second row turns on an explicit stipulation. The equipment donor required at least five years of use in the chemistry program, so that gift is with donor restrictions and is released over the five years.\n\nThe third row covers cash for an asset not yet bought. The telescope gift stays restricted until Polar places the telescope in service.\n\nContributions without donor restrictions: $2,000,000, the building alone. See [Gifts of Long-Lived Assets](/far/specialized-reporting/not-for-profit-accounting#gifts-of-long-lived-assets).",
+      "followups": [
+        "Why can't an NFP imply a time restriction on a building?",
+        "What if the telescope were placed in service in Year 2?",
+        "Where does depreciation of the donated building go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00729.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask of each gift: did the donor stipulate anything?** Restrictions come only from donors.\n2. **Building, $2,000,000.** No stipulations, and the NFP may not imply a time restriction over the useful life: without donor restrictions.\n3. **Laboratory equipment, $300,000.** The donor explicitly required five years of use: with donor restrictions.\n4. **Telescope cash, $500,000.** Restricted to buying an asset not yet bought or placed in service: with donor restrictions.\n5. **Add the unrestricted items.** $2,000,000.\n\nContributions with donor restrictions are $300,000 + $500,000 = $800,000, and total contributions are $2,000,000 + $800,000 = $2,800,000.\n\nOn the exam, \"used for many years\" is not a restriction. Look for the donor's words: a stated use period or a stated purpose.",
+      "followups": [
+        "What is released in Year 2 if the telescope arrives then?",
+        "How is the equipment's depreciation classified?",
+        "What if the building came with a ten-year use requirement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00729.mcq-explain-choices": 1,
+    "MCQ-FAR-00729.mcq-concept": 1,
+    "MCQ-FAR-00729.mcq-steps": 1
+  }
+}

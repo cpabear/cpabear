@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00747",
+  "hash": "b4d2042d0a2b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00747.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $105,000: straight-line fixed rent of $75,000 plus $30,000 of hourly charges for the crane's use in Year 1.\n\n**$75,000.** This is the straight-line share of the fixed rent alone: ($90,000 + $75,000 + $60,000) ÷ 3 = $225,000 ÷ 3 = $75,000. It leaves out the hourly charges. Sloth used the crane for 1,500 hours in Year 1, so 1,500 × $20 = $30,000 is also Year 1 lease income.\n\n**$105,000.** This is the answer. The fixed rent is recognized straight-line, $75,000, and the hourly charge, which depends on usage, is recognized when the use occurs: $30,000. $75,000 + $30,000 = $105,000.\n\n**$109,000.** This folds the expected hourly charges for all three years into the straight-line calculation. Expected hours are 1,500 + 1,800 + 1,800 = 5,100, and 5,100 × $20 = $102,000, so ($225,000 + $102,000) ÷ 3 = $109,000. Payments based on usage are not lease payments; they stay out of the straight-line calculation and are income in the period the crane is used.\n\n**$120,000.** This recognizes the fixed rent as billed, $90,000, plus the $30,000 of hourly charges. In an operating lease, fixed rent is recognized straight-line over the lease term, even when the payments decline.\n\nTwo facts are there to distract. The $40,000 of depreciation is a separate expense, not a reduction of lease income. Grizzly's expectation of 1,800 hours in later years affects only those years, when the use occurs.",
+      "followups": [
+        "What if the hourly charge rose with the CPI instead?",
+        "What lease income does Grizzly report in Year 3?",
+        "Does the hourly charge affect a sales-type lease's receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00747.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an operating lessor handles variable payments.\n\nThe idea: the fixed rent is known at the start, so it can be spread evenly over the lease. A charge for each hour of use is not known until the crane is used, so it is earned when the use happens. The lessor does not guess at future usage and spread the guess.\n\nThe rule: variable payments that depend on an **index or rate**, such as the consumer price index, are lease payments, measured at the index or rate at commencement. Variable payments that depend on the lessee's **performance or usage** are not lease payments: they stay out of the straight-line calculation in an operating lease and are recognized as income in the period when the triggering sales or use occurs.\n\n| Payment | Type | Year 1 lease income |\n|---|---|--:|\n| Fixed rent: $90,000, $75,000, $60,000 | Lease payment, straight-line | $225,000 ÷ 3 = $75,000 |\n| $20 an hour | Usage-based, not a lease payment | 1,500 × $20 = $30,000 |\n| Total | | $105,000 |\n\nThe crane stays on Grizzly's books, so the $40,000 of depreciation is reported separately. Lease income for Year 1 is $105,000. See [Variable Lease Payments for a Lessor](/bar/technical-accounting-combinations-and-reporting/leases#variable-lease-payments-for-a-lessor).",
+      "followups": [
+        "Could usage-based charges ever change a lease's classification?",
+        "Would a sales-based rent be handled the same way?",
+        "How does a lessee treat the hourly charge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00747.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the payments.** Fixed rent is a lease payment. The $20 an hour depends on usage, so it is not.\n2. **Straight-line the fixed rent.** $90,000 + $75,000 + $60,000 = $225,000; $225,000 ÷ 3 = $75,000.\n3. **Add Year 1's usage charge.** 1,500 hours × $20 = $30,000. Ignore the 1,800 hours expected later; those charges belong to Years 2 and 3.\n4. **Total the lease income.** $75,000 + $30,000 = $105,000.\n5. **Keep depreciation out.** The $40,000 is a separate expense.\n\nThe answer is $105,000.\n\nOn the exam, sort every variable payment first: index or rate goes into the lease payments; usage or performance goes into income as it happens.",
+      "followups": [
+        "What would Year 2 lease income be at 1,800 hours?",
+        "Why is Year 1 straight-line income below the billed $90,000?",
+        "What net amount does Grizzly report from the crane in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00747.mcq-explain-choices": 1,
+    "MCQ-BAR-00747.mcq-concept": 1,
+    "MCQ-BAR-00747.mcq-steps": 1
+  }
+}

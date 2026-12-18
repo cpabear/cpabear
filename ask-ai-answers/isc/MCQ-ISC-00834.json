@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00834",
+  "hash": "8722fbe54f35",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00834.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Sales. Each AIS business process has its own activities, and credit approval before shipment is one of the activities of the sales process, along with order entry, shipping, and billing.\n\n**Sales.** This is the answer. The credit analyst decides whether an order may be released to the warehouse, which is part of selling to the customer. The review looks at the customer's unpaid balance, but its purpose is to approve this order, so it sits in sales.\n\n**Cash collections.** Cash collections covers receiving and depositing payments and applying them to receivables, with remittance advices, deposit records, and bank statements as its records. It begins when the customer pays. The lockbox in the facts belongs here, but the credit review happens before anything ships or is billed.\n\n**Treasury.** Treasury covers cash forecasting, investments, and borrowing, such as investing the cash Grizzly will not need next week. It manages the company's own cash, not the credit granted on individual customer orders.\n\n**General ledger and reporting.** This process records journal entries and prepares the trial balance and financial statements. An order waiting for credit approval has created no receivable or revenue yet, so there is nothing for the ledger to record.\n\nA quick way to sort these questions is to ask when the activity happens and what it is for. Before shipment, to decide whether to sell, it is sales. After the customer pays, it is cash collections. If it concerns the company's own cash or borrowing, it is treasury.",
+      "followups": [
+        "Which documents belong to the cash collections process?",
+        "Where does applying a customer payment belong?",
+        "Which process does billing a customer belong to?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00834.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the business processes an AIS supports and the activities that belong to each. An AIS collects, records, stores, and processes financial data, and the blueprint lists the processes it supports: sales, cash collections, purchasing, disbursements, human resources and payroll, production, treasury, fixed assets, and general ledger and reporting. Exam questions describe an activity and ask which process it belongs to.\n\nThe rule is to match the activity to each process's key activities:\n\n- **Sales:** order entry, credit approval, shipping, billing.\n- **Cash collections:** receiving and depositing payments, applying cash to receivables.\n- **Treasury:** cash forecasting, investments, borrowing.\n- **General ledger and reporting:** journal entries, trial balance, financial statements.\n\nGrizzly's credit analyst compares an order with the customer's credit limit less its unpaid balance before the warehouse releases the goods. That is credit approval, a sales activity. The facts also mention a lockbox (cash collections) and investing idle cash (treasury), which tempt you toward those processes, but neither is the analyst's review. Looking at a receivable balance does not make an activity part of cash collections; its purpose, approving an order, puts it in sales.\n\nThe full table of processes, activities, and documents is in [Accounting Information Systems (AIS)](/isc/information-systems/enterprise-and-accounting-information-systems#accounting-information-systems-ais).",
+      "followups": [
+        "What records does the sales process produce?",
+        "Is the three-way match purchasing or disbursements?",
+        "Which process covers depreciation schedules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00834.mcq-explain-choices": 1,
+    "MCQ-ISC-00834.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01546",
+  "hash": "18aa2a8654aa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01546.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to determine the implications for the audit and the opinion. When the auditor has decided that a response to a positive request is necessary, alternative procedures cannot replace it.\n\n**Examine the January payment and shipping documents instead.** This is the usual response to a nonresponse, which is why it is tempting. But the auditor decided a response was necessary because the risk lies in the terms. A $600,000 payment and Kodiak's shipping documents show that goods went out and some cash came in. They cannot show that no side agreement lets the distributor return unsold goods or delay payment.\n\n**Treat the distributor's silence as agreement with the terms.** Silence counts as agreement only for a negative request. A positive request asks for a reply in every case, so silence is a nonresponse, and here the missing reply was the very evidence the auditor needed.\n\n**Determine the implications for the audit and the opinion.** This is the answer. Without a response it judged necessary, the auditor considers how the missing evidence affects the audit and the opinion. If the auditor cannot obtain sufficient appropriate evidence about the terms of a $2,400,000 sale, the result can be a modified opinion because of a scope limitation.\n\n**Obtain the sales director's written denial of side agreements.** The sales director negotiated the contract and works for Kodiak, so the statement is internal evidence from an interested party. It cannot replace evidence from the distributor.\n\nThe follow-up steps, a second request and a phone call, were right; they just did not produce the reply.",
+      "followups": [
+        "When should the auditor decide a positive response is necessary?",
+        "Which alternative procedures work for an ordinary nonresponse?",
+        "Who at the distributor should receive a request about terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01546.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor handles a nonresponse to a positive confirmation, and the one case where alternative procedures are not enough.\n\nThe idea: most of the time a missing reply is a nuisance, not a crisis. The auditor follows up and, if the customer still does not answer, finds other evidence, such as a payment after year-end. But sometimes the information only the customer can give is the whole point, and then nothing else will do.\n\nThe rule: when a positive confirmation is not returned, the auditor sends a second request and may contact the respondent. If there is still no response, the auditor performs alternative procedures, which for receivables include examining subsequent cash receipts, shipping documents and other records, and correspondence. But if the auditor has decided that a response is necessary to obtain sufficient evidence, for example to confirm the terms of a large, unusual sale, alternative procedures will not provide that evidence. Without the response, the auditor must consider the effect on the audit and the opinion.\n\nApplied to Kodiak: the $2,400,000 sale to a new distributor in the last week of the year carries a risk in its terms, such as a side agreement. Only the distributor can confirm that no such agreement exists, which is why the auditor judged its response necessary. The distributor did not reply after follow-up, and the $600,000 January payment says nothing about the terms, so the auditor determines the implications for the audit and the opinion.\n\nSee [Nonresponses](/aud/audit-evidence-and-procedures/external-confirmations#nonresponses).",
+      "followups": [
+        "Why is a subsequent payment usually the best alternative procedure?",
+        "How should the auditor treat a request returned undelivered?",
+        "How can a side agreement make recorded revenue premature?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01546.mcq-explain-choices": 1,
+    "MCQ-AUD-01546.mcq-concept": 1
+  }
+}

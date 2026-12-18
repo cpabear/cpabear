@@ -1,0 +1,341 @@
+---
+uid: isc-reporting-on-soc-engagements-practice
+chapter: isc-reporting-on-soc-engagements
+title: Reporting on SOC Engagements Practice Set
+sidebar_label: Reporting on SOC Engagements
+description: Practice questions on reporting on SOC engagements for the ISC section of the CPA exam, grouped by the sections of the Reporting on SOC Engagements chapter.
+---
+
+These questions practice the [Reporting on SOC Engagements](/isc/soc-engagements/reporting-on-soc-engagements) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## The Effect of CUECs on the Report {/* #the-effect-of-cuecs-on-the-report */}
+
+These questions test [The Effect of CUECs on the Report](/isc/soc-engagements/reporting-on-soc-engagements#the-effect-of-cuecs-on-the-report).
+
+<MultipleChoice id="MCQ-ISC-01207">
+
+Bear Co. processes payroll for about 900 employers on servers hosted by Kingfisher Industries, which Bear Co. presents by the carve-out method. Bear Co. is preparing the description of the system for its SOC 1® Type 2 examination for the year ended September 30, Year 2. Which of the following belongs in the description's list of complementary user entity controls (CUECs)?
+
+- Bear Co. reconciles each payroll run's totals to the input files it received
+  > Bear Co. performs this control itself, so it is one of the service organization's own controls, which the service auditor tests. A CUEC is a control the system assumes the user entities perform.
+- [o] User entities approve payroll changes before sending them to Bear Co.
+  > Bear Co.'s system assumes that the changes employers submit are authorized, and only the employers can authorize them. That makes the approval a CUEC, listed in the description so employers know what is expected of them.
+- Kingfisher restricts physical access to the data center hosting Bear Co.'s servers
+  > This is a control Bear Co. assumes its subservice organization performs, a complementary subservice organization control (CSOC). It is listed with Kingfisher's services, not among the CUECs.
+- User auditors test payroll expense in their clients' financial statements
+  > A user auditor's substantive tests are audit procedures, not controls that Bear Co.'s system assumes. They are not listed in the description at all.
+
+Complementary user entity controls are controls that the service organization's system assumes user entities will perform, such as approving the input they send, reconciling output reports, or removing access for their own departed employees. The description lists them so users know what is expected of them, the service auditor's report explains that they were not evaluated, and the opinion is conditioned on user entities applying them. Bear Co.'s reconciliation is its own control, Kingfisher's physical access restriction is a CSOC under the carve-out method, and a user auditor's tests are not controls at all. Only the employers' approval of payroll changes is a CUEC.
+
+</MultipleChoice>
+
+## Reporting Under the Carve-Out and Inclusive Methods {/* #reporting-under-the-carve-out-and-inclusive-methods */}
+
+These questions test [Reporting Under the Carve-Out and Inclusive Methods](/isc/soc-engagements/reporting-on-soc-engagements#reporting-under-the-carve-out-and-inclusive-methods).
+
+<MultipleChoice id="MCQ-ISC-01208">
+
+Polar Inc. presents Kingfisher Industries, which hosts Polar Ledger's servers in its data centers, by the carve-out method in Polar's SOC 2® Type 2 report for Year 2. Kingfisher issues its own SOC 2® report each year, and Polar's description lists the complementary subservice organization controls (CSOCs) it assumes Kingfisher performs. Which of the following tests relating to Kingfisher would appear in the service auditor's description of tests and results?
+
+- Inspected Kingfisher's badge access logs for a sample of 25 days
+  > Inspecting Kingfisher's own records tests Kingfisher's controls, which happens only under the inclusive method. Under the carve-out method, those controls are excluded from the examination.
+- Observed Kingfisher's guards checking badges at the data center entrance
+  > Watching Kingfisher's guards is a test of Kingfisher's controls. A carved-out subservice organization's controls are not tested, whatever kind of test is used.
+- [o] Inspected evidence of Polar's annual review of Kingfisher's SOC 2® report
+  > Under the carve-out method, the service auditor does not test the subservice organization's controls, but it does test the service organization's monitoring of them, which is one of Polar's own controls.
+- Reperformed Kingfisher's quarterly review of user access to its data centers
+  > Reperforming a Kingfisher control is still a test of Kingfisher's controls, which the carve-out method excludes. Only Polar's own controls, including its monitoring of Kingfisher, are tested.
+
+Under the carve-out method, the subservice organization's controls are excluded from the examination: the description identifies Kingfisher, describes its services, and lists the CSOCs; the scope section states that Kingfisher's controls were not evaluated; and the opinion is conditioned on the CSOCs operating as assumed. The tests and results therefore include no tests of Kingfisher's controls, whether by inspection, observation, or reperformance. They do include Polar's own monitoring of Kingfisher, such as its annual review of Kingfisher's SOC 2® report, because that monitoring is one of Polar's controls. Users look to Kingfisher's own report for assurance about Kingfisher's controls.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-ISC-01209">
+
+Bear Co. uses Sun Bear Co. to print and mail paychecks for the employers it serves, and Sun Bear's controls are needed, with Bear Co.'s, to achieve the control objectives in Bear Co.'s SOC 1® report. Both companies are subsidiaries of the same parent. Sun Bear has agreed to let Bear Co.'s service auditor test its controls and to provide its own written assertion, and Bear Co.'s customers have asked for a single report covering the whole process. Which method of presenting Sun Bear fits these facts best?
+
+- Carve-out, since it is the more common method in practice
+  > The carve-out method is more common because many subservice organizations, especially large cloud providers, will not take part in their customers' examinations. Sun Bear has agreed to take part, and users want one report.
+- Carve-out, since Sun Bear and Bear Co. share a parent
+  > Common ownership points the other way. The inclusive method is most practical when the two organizations are closely related and the subservice organization agrees to participate.
+- Neither, since a fellow subsidiary cannot be a subservice organization
+  > Ownership does not decide whether a vendor is a subservice organization. Sun Bear performs part of Bear Co.'s system, and its controls are needed to achieve the control objectives.
+- [o] Inclusive, since Sun Bear will be tested and users want one report
+  > The inclusive method needs the subservice organization's cooperation: its controls are tested and its management asserts. Sun Bear agrees to both, and users of an inclusive report rely on one report for the whole chain.
+
+Under the inclusive method, the description covers Sun Bear's relevant services, components, and controls; Sun Bear's management provides its own assertion; the service auditor tests Sun Bear's controls; and the opinion covers them directly, so users rely on one report. That requires the subservice organization's cooperation, which is why the method is most practical when the two organizations are closely related, such as members of the same corporate group, and the subservice organization agrees to participate. The carve-out method is the more common only because many subservice organizations will not take part. Sun Bear will, and users want one report, so the inclusive method fits.
+
+</MultipleChoice>
+
+## Types of Opinions and Report Modifications {/* #types-of-opinions-and-report-modifications */}
+
+These questions test [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).
+
+<MultipleChoice id="MCQ-ISC-01210">
+
+In Bear Co.'s SOC 1® Type 2 examination for the year ended September 30, Year 2, which addresses eight control objectives, the service auditor finds that the controls for one objective, the accurate and timely deposit of payroll taxes, are not suitably designed to achieve it: no control compares the amounts deposited with the taxes computed. The effect is material but confined to that objective. The description is fairly presented, and the controls for the other seven objectives are suitably designed. What opinion on suitability of design should the service auditor express?
+
+- [o] Qualified, for a deficiency confined to one objective
+  > Controls that are not suitably designed to achieve a control objective, with an effect that is material but confined to that objective, lead to a qualified opinion: except for that matter, the controls were suitably designed.
+- Unmodified, with the deficiency described in Section IV
+  > A material design deficiency that leaves a control objective unachievable modifies the opinion. Describing it only in Section IV would let users read the opinion as covering every objective.
+- Adverse, since the tax deposit objective was not achieved
+  > An adverse opinion is for problems that are material and pervasive. One objective out of eight, with the rest suitably designed, is a confined problem.
+- Disclaimer, since a missing control cannot be tested
+  > A disclaimer is for a pervasive inability to obtain evidence. The service auditor obtained the evidence, and it shows a design deficiency, which calls for a qualified or adverse opinion.
+
+The type of modified opinion depends on the cause and on pervasiveness. Controls that are not suitably designed to achieve a control objective lead to a qualified opinion when the problem is material but confined to a specific part of the report, such as one control objective, and to an adverse opinion when it is material and pervasive. A disclaimer is for a scope limitation with pervasive possible effects. Bear Co.'s design deficiency affects one of eight objectives, so the opinion on suitability of design is qualified, with a paragraph before the opinion describing the matter. In a Type 2 report, the service auditor also considers what the deficiency means for the opinion on operating effectiveness for that objective.
+
+</MultipleChoice>
+
+## Emphasis-of-Matter Paragraphs {/* #emphasis-of-matter-paragraphs */}
+
+These questions test [Emphasis-of-Matter Paragraphs](/isc/soc-engagements/reporting-on-soc-engagements#emphasis-of-matter-paragraphs).
+
+<MultipleChoice id="MCQ-ISC-01211">
+
+Honeycomb & Hollow LLP's report on Polar Inc.'s SOC 2® Type 2 examination for Year 2 will contain an unmodified opinion. The engagement partner plans to add an emphasis-of-matter paragraph and an other-matter paragraph. Which of the following describes what the other-matter paragraph does?
+
+- It points to a disclosed matter that is fundamental to users' understanding
+  > This describes an emphasis-of-matter paragraph, which refers only to a matter appropriately presented or disclosed in the description or the assertion.
+- It describes the reasons for a modification before the opinion paragraph
+  > A paragraph before the opinion describes the reasons for a modified opinion. Polar's opinion is unmodified, and an other-matter paragraph does not modify the opinion.
+- [o] It addresses a matter not in the description that bears on the engagement or report
+  > An other-matter paragraph points to something that is not in the description or the assertion but is relevant to users' understanding of the engagement, the service auditor's responsibilities, or the report.
+- It supplies information the description criteria required but the description omitted
+  > A description that omits what the criteria require is misstated, and the remedy is a modified opinion. Neither kind of added paragraph can supply what the description should have said.
+
+Two kinds of paragraphs can be added to a service auditor's report without modifying the opinion. An emphasis-of-matter paragraph draws users' attention to a matter that is appropriately presented or disclosed in the description or the assertion and that the service auditor judges fundamental to users' understanding. An other-matter paragraph points to something that is not in the description or the assertion but is relevant to users' understanding of the engagement, the service auditor's responsibilities, or the report. Neither can fix a description that omits or misstates what the criteria require: that is a misstatement, and the remedy is a qualified or adverse opinion, with the reasons described in a paragraph before the opinion.
+
+</MultipleChoice>
+
+## What Each Entry Contains {/* #what-each-entry-contains */}
+
+These questions test [What Each Entry Contains](/isc/soc-engagements/reporting-on-soc-engagements#what-each-entry-contains).
+
+<MultipleChoice id="MCQ-ISC-01212">
+
+Polar Inc.'s description states that the change manager approves each change to Polar Ledger before it is deployed to production, a control that addresses criterion CC8.1. Polar made 410 changes during Year 2. Honeycomb & Hollow LLP is drafting the entry for this control in the description of tests and results in Polar's SOC 2® Type 2 report. Which of the following belongs in the test performed column?
+
+- The change manager approves each change before it is deployed to production
+  > This is the control as stated in Polar's description, which goes in the control column.
+- [o] Inspected approvals for a sample of 25 changes deployed during the period
+  > The test performed column states what the service auditor did: the nature of the test, here inspection, and the sample tested.
+- No exceptions noted for the approvals inspected
+  > "No exceptions noted" is a result. It goes in the results column, beside the test that produced it.
+- CC8.1, the Trust Services criterion for managing changes
+  > The Trust Services criterion that the control addresses goes in the criterion column.
+
+Each entry in the description of tests of controls and results has four parts: the criterion (here CC8.1), the control as stated in the description (the change manager's approval before deployment), the test performed, and the results. The test performed column describes what the service auditor did, including the nature of the test (inquiry, observation, inspection, or reperformance) and the sample tested, such as 25 of the 410 changes. The results column then reads "No exceptions noted" or gives a factual description of each exception.
+
+</MultipleChoice>
+
+## Results With and Without Exceptions {/* #results-with-and-without-exceptions */}
+
+These questions test [Results With and Without Exceptions](/isc/soc-engagements/reporting-on-soc-engagements#results-with-and-without-exceptions).
+
+<MultipleChoice id="MCQ-ISC-01213">
+
+Kodiak Corp.'s control requires access to be removed within 24 hours of an employee's termination (CC6.2). In Kodiak's SOC 2® Type 2 examination for Year 2, the service auditor inspects access removal records for a sample of 40 of the 130 employees terminated during the year and finds that 3 had access removed 2 to 4 days after termination. Kodiak's management says that all three terminations occurred in April, while its HR system was being upgraded. What should the service auditor do next?
+
+- [o] Investigate the cause and evaluate whether CC6.2 was still met
+  > The service auditor investigates the cause of each deviation, such as whether the April upgrade explains all three, and considers its effect on whether the criterion was met. That evaluation shapes the opinion.
+- Qualify the opinion on operating effectiveness for CC6.2
+  > A deviation does not automatically modify the opinion. The service auditor first evaluates, considering all the evidence, whether CC6.2 was still met.
+- Omit the exceptions from the results, since management explained them
+  > Every deviation is reported in the results, with the number of items tested and the number and nature of the deviations. An explanation does not remove it.
+- Ask management to write the results entry for the three exceptions
+  > The results are the service auditor's own factual findings. Management's statements, such as its explanation or a response, do not belong in them.
+
+When a test finds exceptions, the results state how many items were tested and the number and nature of the deviations: here, for 3 of the 40 terminations sampled, access was removed 2 to 4 days after termination. The service auditor also investigates the cause of each deviation, for example by checking whether all three really fell during the April upgrade, and considers its effect on whether CC6.2 was met, taking into account other controls that address the same criterion. That evaluation decides whether the opinion is modified; the deviations alone do not. Management's explanation and any response are management's statements and, if included in the report, usually go in a separate section of other information.
+
+</MultipleChoice>
+
+## SOC 1® Report {/* #soc-1-report */}
+
+These questions test [SOC 1® Report](/isc/soc-engagements/reporting-on-soc-engagements#soc-1-report).
+
+<MultipleChoice id="MCQ-ISC-01214">
+
+Honeycomb & Hollow LLP is issuing its report on Bear Co.'s SOC 1® Type 2 examination of its payroll system for the year ended September 30, Year 2. Which of the following is among the specified parties to whom the report restricts its use?
+
+- An employer that signed on as a Bear Co. client in November, Year 2
+  > An employer that became a client after September 30, Year 2, was not a user entity of the system during the period, so it is not a specified party.
+- A payroll software vendor whose product exchanges data with Bear Co.'s system
+  > Business partners subject to risks from interactions with the system can be specified parties of a SOC 2® report, but not of a SOC 1® report.
+- A bank evaluating a loan application from Bear Co.
+  > A lender is interested in Bear Co.'s own finances. It is not a user entity, a user auditor, or Bear Co.'s management.
+- [o] The auditor of an employer that used the system until March, Year 2
+  > The specified parties include user entities of the system during some or all of the period and their auditors. An employer that used the system for part of the period qualifies, and so does its auditor.
+
+A SOC 1® report restricts its use to management of the service organization, user entities of the system during some or all of the period (or as of the date, in a Type 1 report), and the auditors who audit those user entities' financial statements. These parties understand the system well enough to consider the report, with information about the user entities' own controls, in assessing the risks of material misstatement. An employer that used Bear Co.'s system until March, Year 2, was a user entity for part of the period, so its auditor is a specified party. An employer that signed on after the period, a software vendor, and a lender are not; business partners and prospective user entities appear only among a SOC 2® report's specified parties.
+
+</MultipleChoice>
+
+## SOC 2® Report {/* #soc-2-report */}
+
+These questions test [SOC 2® Report](/isc/soc-engagements/reporting-on-soc-engagements#soc-2-report).
+
+<MultipleChoice id="MCQ-ISC-01215">
+
+In April, Year 2, a failed software update took Polar Ledger offline for 14 hours, a significant failure to meet Polar Inc.'s commitment of 99.95% monthly uptime. Polar's SOC 2® Type 2 examination for Year 2 covers security and availability. Polar's management would prefer to leave the outage out of the description of the system and mention it only in the section of other information. Where in the report should the outage be disclosed?
+
+- Only in the section of other information, as management prefers
+  > Other information is not part of the description and is not covered by the opinion. A system incident belongs in the description, where the opinion on the description covers it.
+- [o] In the description of the system, as a system incident
+  > The SOC 2® description includes relevant system incidents, and a significant failure to meet a commitment is one. The opinion on the description covers whether it is disclosed.
+- Nowhere, since only security breaches are system incidents
+  > An outage that causes a significant failure to meet an availability commitment is a system incident too, not only a breach.
+- In an emphasis-of-matter paragraph in the service auditor's report
+  > An emphasis paragraph can only point to a matter already appropriately disclosed in the description or the assertion. It cannot take the place of the disclosure.
+
+A SOC 2® report's description of the system (Section III) covers the services, the principal service commitments and system requirements, the system components, relevant system incidents, the criteria and related controls, CUECs, subservice organizations and CSOCs, and, in a Type 2 report, significant changes. A 14-hour outage that breaks a 99.95% uptime commitment is a significant failure to meet a commitment, a system incident the description must disclose, and the opinion on the description covers whether it does. Section V holds management's additional information, such as responses to exceptions or plans, which the opinion does not cover, so it cannot stand in for the description. If management refused to disclose the incident in the description, the opinion on the description would be modified.
+
+</MultipleChoice>
+
+## When Other Information Is Inconsistent {/* #when-other-information-is-inconsistent */}
+
+These questions test [When Other Information Is Inconsistent](/isc/soc-engagements/reporting-on-soc-engagements#when-other-information-is-inconsistent).
+
+<MultipleChoice id="MCQ-ISC-01216">
+
+In the section of other information in Bear Co.'s SOC 2® Type 2 report, Bear Co.'s management describes a payroll tax module it plans to launch next year and states: "Honeycomb & Hollow LLP has examined the controls over this module and found them effective." Honeycomb & Hollow, Bear Co.'s service auditor, has performed no procedures on the module, which is outside the system described. What should the service auditor do first?
+
+- [o] Ask Bear Co.'s management to correct the statement
+  > The statement is a material misstatement of fact in the other information. The first step is to ask management to correct it or remove it.
+- Qualify its opinion on the description for the statement
+  > The opinion does not cover the other information, so a misstatement there does not modify it, even if management refuses to correct it.
+- Extend its examination to the controls over the new module
+  > The module is a plan for next year, outside the system described. The problem is the false statement, not the scope of the examination.
+- Issue the report, since the opinion does not cover the section
+  > The service auditor reads the other information for material inconsistencies and misstatements of fact, and a false claim about its own work cannot go out uncorrected.
+
+The service auditor reads the other information for material inconsistencies with the description and the test results, and for material misstatements of fact. A statement that the service auditor examined controls it never looked at is a material misstatement of fact, and it would lead users to think the examination covered the module. The service auditor first asks management to correct it. If management refuses, the opinion is still not modified, because it does not cover the other information. Instead the service auditor considers other action: describing the matter in its own report, withholding the report until the statement is corrected or removed, or withdrawing from the engagement, usually after consulting legal counsel.
+
+</MultipleChoice>
+
+## Additional Subject Matter and Criteria {/* #additional-subject-matter-and-criteria */}
+
+These questions test [Additional Subject Matter and Criteria](/isc/soc-engagements/reporting-on-soc-engagements#additional-subject-matter-and-criteria).
+
+<MultipleChoice id="MCQ-ISC-01217">
+
+At the request of a health care customer, Polar Inc. engages Honeycomb & Hollow LLP for a SOC 2® Type 2 examination of security and confidentiality that also addresses the requirements of the HIPAA Security Rule as additional criteria. To shorten the report, Polar's management proposes to drop the common criteria that it believes the HIPAA requirements already cover. How should the service auditor respond?
+
+- Agree, since additional criteria replace the criteria they overlap
+  > Additional criteria are added to the Trust Services Criteria. They never replace them, however much the two overlap.
+- Agree, provided the health care customer consents in writing
+  > A user's consent does not change the criteria of a SOC 2® examination. The common criteria apply in every SOC 2® examination.
+- Decline, and move the HIPAA requirements to Section V
+  > The HIPAA requirements can stay in the examination as additional criteria, covered by the opinion. What cannot happen is dropping common criteria.
+- [o] Decline, since the common criteria still apply in full
+  > Adding subject matter or criteria leaves the Trust Services Criteria unchanged: the common criteria and the criteria for each category in scope, here confidentiality, still apply in full.
+
+A service organization can expand its SOC 2® examination to address additional subject matter or additional criteria, a report often called SOC 2+. The expansion runs through the whole report: the description shows how the controls relate to the additional criteria, management's assertion addresses them, and the service auditor's procedures, tests and results, and opinion extend to them. The additional criteria must be suitable and available to users. The Trust Services Criteria themselves do not change: the common criteria and the confidentiality criteria still apply in full, so Polar's controls are mapped to both sets of criteria rather than to the HIPAA requirements alone where the two overlap.
+
+</MultipleChoice>
+
+## The Service Auditor's Report {/* #the-service-auditors-report */}
+
+These questions test [The Service Auditor's Report](/isc/soc-engagements/reporting-on-soc-engagements#the-service-auditors-report).
+
+<MultipleChoice id="MCQ-ISC-01218">
+
+A senior at Honeycomb & Hollow LLP drafts the service auditor's report on Polar Inc.'s SOC 2® Type 2 examination for Year 2. The draft is titled "Service Auditor's Report" and addressed to Polar's board of directors. It contains the scope, both parties' responsibilities, the inherent limitations, a reference to the description of tests and results, an unmodified opinion, and a restricted use paragraph, and it ends with the firm's signature, its city and state, and the report date. Which revision does the draft need?
+
+- Address it to Polar's user entities rather than its board
+  > The addressee is usually the service organization's management or board, so the board is appropriate. User entities are specified parties, not the addressee.
+- Remove the restricted use paragraph, since the opinion is unmodified
+  > A SOC 2® report is restricted whatever the opinion, so the paragraph naming the specified parties stays.
+- [o] Add the word "independent" to the report's title
+  > The title must include the word "independent," as in "Independent Service Auditor's Report." Every other element the draft lists is in place.
+- Remove the firm's city and state from the signature block
+  > The report ends with the firm's signature, its city and state, and the report date. All three belong.
+
+A SOC 2® Type 2 service auditor's report typically contains a title that includes the word "independent"; an addressee, usually the service organization's management or board; the scope; the service organization's responsibilities; the service auditor's responsibilities; the inherent limitations of controls; a reference to the description of tests of controls and results; the opinion; a restricted use paragraph naming the specified parties; and the firm's signature, city and state, and report date. The draft has every element but one: its title, "Service Auditor's Report," should read "Independent Service Auditor's Report."
+
+</MultipleChoice>
+
+## Restricted Use of a SOC 2® Report {/* #restricted-use-of-a-soc-2-report */}
+
+These questions test [Restricted Use of a SOC 2® Report](/isc/soc-engagements/reporting-on-soc-engagements#restricted-use-of-a-soc-2-report).
+
+<MultipleChoice id="MCQ-ISC-01219">
+
+Bear Co. receives both a SOC 1® Type 2 report and a SOC 2® Type 2 report on its payroll system for Year 2. Which of the following parties could be a specified party of the SOC 2® report but not of the SOC 1® report?
+
+- An employer that used Bear Co.'s payroll system during Year 2
+  > User entities of the system during the period are specified parties of both reports.
+- [o] A state agency that regulates payroll service providers
+  > Regulators are among the specified parties of a SOC 2® report. A SOC 1® report is limited to the service organization's management, user entities, and their auditors.
+- A fund that is deciding whether to buy Bear Co.'s shares
+  > Investors are specified parties of neither report. A general-use SOC 3® report is the one meant for readers like them.
+- The auditor of an employer that used the system during Year 2
+  > User auditors are specified parties of a SOC 1® report, and a SOC 2® report names practitioners providing services to user entities, so this auditor fits both.
+
+A SOC 1® report is restricted to management of the service organization, user entities during some or all of the period, and their auditors. A SOC 2® report's restricted use paragraph also names business partners subject to risks arising from interactions with the system, practitioners providing services to user entities and business partners, prospective user entities and business partners, and regulators, all of whom must have sufficient knowledge and understanding to use the report. The state agency is a regulator, so it fits only the SOC 2® report. An investor fits neither, and Bear Co. could give readers like it a SOC 3® report instead.
+
+</MultipleChoice>
+
+## Dating the Report {/* #dating-the-report */}
+
+These questions test [Dating the Report](/isc/soc-engagements/reporting-on-soc-engagements#dating-the-report).
+
+<MultipleChoice id="MCQ-ISC-01220">
+
+Kodiak Corp.'s SOC 2® Type 2 examination covers the year ended June 30, Year 2. Honeycomb & Hollow LLP finished its tests of controls on August 28, Year 2, and dates its report September 9, Year 2, the day Kodiak's management delivered its final description and signed written assertion. Kodiak will begin sending the report to customers on October 1. Through what date does the service auditor consider subsequent events, and what date should management's written representations bear, respectively?
+
+- [o] The report date; the report date
+  > The report date marks how far the service auditor's responsibility for events runs, and management's written representations carry the same date, so both reach September 9, Year 2.
+- The end of the period; the report date
+  > The end of the period sets what the report covers, not how far the service auditor's responsibility for events runs. Subsequent events are considered up to the report date.
+- The end of the period; the end of the period
+  > Both dates run past the end of the period. Subsequent events are considered, and the representations dated, through the report date, September 9, Year 2.
+- The date the tests ended; the report date
+  > Finishing the tests does not end the service auditor's responsibility. Events between August 28 and September 9 are considered too.
+
+The date of the service auditor's report marks how far its responsibility for events runs. The service auditor considers subsequent events up to that date, and management's written representations carry the same date, so they cover events through the end of the service auditor's work. Kodiak's report is dated September 9, Year 2, the day the final description and assertion arrived, the earliest date on which the service auditor had sufficient appropriate evidence. The end of the period, June 30, sets what the report covers, and the completion of tests on August 28 is too early, since evidence was still arriving. The date Kodiak starts sending out the report plays no part.
+
+</MultipleChoice>
+
+## What a Type 1 Report Leaves Out {/* #what-a-type-1-report-leaves-out */}
+
+These questions test [What a Type 1 Report Leaves Out](/isc/soc-engagements/reporting-on-soc-engagements#what-a-type-1-report-leaves-out).
+
+<MultipleChoice id="MCQ-ISC-01221">
+
+Kodiak Corp.'s first SOC 2® report on its claims processing system is a Type 1 report as of November 30, Year 2, covering security. Kodiak put most of its current controls in place in February, Year 2. Honeycomb & Hollow LLP's opinion is unmodified. On which matters does the opinion speak?
+
+- The description, design, and operating effectiveness as of November 30
+  > A Type 1 report never addresses operating effectiveness. The service auditor states that it performed no procedures on it and expresses no opinion on it.
+- The description and design from February through November 30
+  > A Type 1 opinion speaks as of a date, not throughout a period, even if the controls were in place for months before it.
+- Operating effectiveness throughout the year ended November 30
+  > An opinion on operating effectiveness throughout a period is what a Type 2 report adds. A Type 1 report contains no tests of operating effectiveness.
+- [o] The description and suitability of design as of November 30
+  > A Type 1 opinion addresses the description and the suitability of design of the controls, as of a specified date.
+
+A Type 1 report is built from the same elements as a Type 2 report, but its scope and opinion speak as of a date, not throughout a period, and they stop at the description and the suitability of design. The service auditor states that it did not perform any procedures regarding the operating effectiveness of the controls and, accordingly, does not express an opinion on it, and the section that would hold tests and results lists only the criteria and related controls. That Kodiak's controls were in place from February does not turn the report into one covering a period. Users who want evidence that the controls operated need a Type 2 report.
+
+</MultipleChoice>
+
+## SOC 1® and SOC 2® Compared {/* #soc-1-and-soc-2-compared */}
+
+These questions test [SOC 1® and SOC 2® Compared](/isc/soc-engagements/reporting-on-soc-engagements#soc-1-and-soc-2-compared).
+
+<MultipleChoice id="MCQ-ISC-01222">
+
+Grizzly Inc. records its sales in Polar Ledger, Polar Inc.'s cloud accounting platform, which calculates Grizzly's revenue automatically. Grizzly's external auditor plans to rely on Polar's controls over those calculations to reduce control risk in its audit of Grizzly's Year 2 financial statements. Polar currently provides its customers a SOC 2® Type 2 report on security and availability for Year 2. Which report is designed to support the auditor's plan?
+
+- The SOC 2® Type 2 report on security and availability Polar offers
+  > A SOC 2® report addresses operational and compliance concerns against the Trust Services Criteria. It is not designed to support a financial statement audit.
+- A SOC 3® report on the platform for Year 2
+  > A SOC 3® report is a short general-use report with no detailed description or test results, so it cannot support reliance on specific controls.
+- [o] A SOC 1® Type 2 report for a period overlapping Year 2
+  > A SOC 1® Type 2 report addresses controls relevant to user entities' financial reporting and tests their operating effectiveness over a period, which a user auditor needs to reduce control risk.
+- A SOC 1® Type 1 report as of December 31, Year 2
+  > A Type 1 report addresses design as of a date, with no procedures on operating effectiveness, so it cannot support reducing control risk.
+
+SOC 1® and SOC 2® reports serve different users. A SOC 1® report evaluates controls against control objectives relevant to user entities' internal control over financial reporting, and it supports a financial statement audit directly: user auditors are among its primary users. A SOC 2® report evaluates controls against the Trust Services Criteria and addresses operational and compliance concerns; it is not designed to support a financial statement audit. To reduce control risk, Grizzly's auditor also needs evidence that the controls operated effectively during the year, which a Type 2 report covering a period that overlaps Year 2 provides and a Type 1 report does not.
+
+</MultipleChoice>

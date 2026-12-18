@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01566",
+  "hash": "bac477cb0627",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01566.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. When a parent loses control, it deconsolidates the subsidiary and recognizes a gain or loss in net income: the fair value of the consideration, plus the fair value of any retained investment, plus the carrying amount of the NCI, minus the carrying amount of the subsidiary's net assets.\n\n**$0.** This treats the sale as an equity transaction, with the difference in additional paid-in capital. That treatment applies only while the parent keeps control. Bear's remaining 30% gives it significant influence, not control, so the sale is treated as a sale of the subsidiary, with the result in net income.\n\n**$150,000.** This is only the loss on the shares sold: $1,350,000 - (50% × $3,000,000) = a $150,000 loss. On a loss of control, the retained 30% is remeasured to fair value as well: $810,000 - (30% × $3,000,000) = a $90,000 loss. Both parts belong in the result.\n\n**$240,000.** This is the answer: ($1,350,000 + $810,000 + $600,000) - $3,000,000 = -$240,000, a $240,000 loss, which is the $150,000 on the shares sold plus the $90,000 on the retained interest.\n\n**$840,000.** This leaves the $600,000 NCI out: ($1,350,000 + $810,000) - $3,000,000 = -$840,000. The NCI's carrying amount is removed from equity along with Polar's net assets, so it offsets $600,000 of the net assets that leave the balance sheet.\n\n```journal\nDr. Cash[a] 1,350,000\nDr. Investment in Polar Co.[a] 810,000\nDr. Noncontrolling Interest[e] 600,000\nDr. Loss on Deconsolidation[lo] 240,000\nCr. Net Assets of Polar Co.[a] 3,000,000\n```",
+      "followups": [
+        "What is the starting carrying amount of Bear's equity method investment?",
+        "How would AOCI related to Polar affect the loss?",
+        "What if Bear had kept 55% instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01566.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests deconsolidation, the accounting when a parent loses control of a subsidiary.\n\nThe idea: losing control is a major economic event. Bear has given up the subsidiary as a whole and now holds only an investment in it. The accounting treats that as a sale of the whole subsidiary, with the retained interest taken back at fair value. That is why the result goes to net income and why the retained interest is remeasured.\n\nThe rule: on a loss of control, the parent removes the subsidiary's assets and liabilities, including goodwill, and the NCI, and recognizes a gain or loss in net income equal to the fair value of the consideration received, plus the fair value of any retained investment, plus the carrying amount of the NCI, minus the carrying amount of the subsidiary's net assets. The retained investment's fair value becomes its starting carrying amount, and amounts in AOCI that relate to the subsidiary are reclassified into the gain or loss.\n\nApplied to Polar: Bear drops from 80% to 30%, which leaves significant influence but not control. The loss is $3,000,000 - ($1,350,000 + $810,000 + $600,000) = $240,000. Of it, $150,000 arises on the 50% sold, $1,350,000 against a $1,500,000 carrying amount, and $90,000 from measuring the retained 30% at its $810,000 fair value rather than its $900,000 carrying amount. Polar has no AOCI, so nothing is reclassified, and Bear starts the equity method at $810,000.\n\nSee [Control Is Lost: Deconsolidation](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#control-is-lost-deconsolidation).",
+      "followups": [
+        "Why is the retained 30% remeasured to fair value?",
+        "How would a cumulative translation adjustment change the result?",
+        "How does this differ from selling shares while keeping control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01566.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for control.** Bear goes from 80% to 30%, which gives significant influence but not control, so it deconsolidates Polar.\n2. **Add what Bear receives and keeps.** Cash of $1,350,000 + the retained 30% at its $810,000 fair value = $2,160,000.\n3. **Add the NCI removed.** $2,160,000 + $600,000 = $2,760,000.\n4. **Subtract the net assets removed.** $2,760,000 - $3,000,000 = -$240,000, a loss.\n5. **Check by parts.** Shares sold: $1,350,000 - $1,500,000 = -$150,000. Retained: $810,000 - $900,000 = -$90,000. Total: -$240,000.\n6. **Reclassify AOCI.** Polar has none, so the loss stays $240,000.\n\nThe loss is $240,000. On the exam, write out the four-part formula and fill it in, so neither the NCI nor the retained interest is left out.",
+      "followups": [
+        "What if the retained 30% were worth $1,000,000?",
+        "Where does the loss appear in Bear's income statement?",
+        "What would the answer be if Polar had no NCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01566.mcq-explain-choices": 1,
+    "MCQ-BAR-01566.mcq-concept": 1,
+    "MCQ-BAR-01566.mcq-steps": 1
+  }
+}

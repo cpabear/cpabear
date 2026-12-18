@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00517",
+  "hash": "9f79597ed4cb",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00517.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $55,000. Taylor receives only cash and inventory, and inventory never takes more basis than the partnership had in it, so the outside basis left over has nowhere to go and becomes a capital loss.\n\n**$0.** This carries the leftover basis over to the inventory, as would happen with land or other property, giving it a $70,000 basis. Inventory takes no more than the partnership's $15,000 basis, so the remaining $55,000 of Taylor's basis is a loss.\n\n**$45,000.** This subtracts the inventory's $25,000 value: $90,000 - $20,000 - $25,000 = $45,000. In a partnership distribution, an asset is measured at its basis, not its value, and inventory takes the partnership's $15,000 basis.\n\n**$55,000.** This is the answer. The $20,000 of cash reduces Taylor's $90,000 outside basis to $70,000. The inventory takes Cub Partners' $15,000 basis and no more. That leaves $70,000 - $15,000 = $55,000 of basis that no asset can absorb, which is a capital loss.\n\n**$70,000.** This ignores the inventory, as if only the cash were distributed: $90,000 - $20,000 = $70,000. The inventory takes a $15,000 basis, which reduces the loss.\n\nTaylor's basis in the inventory is $15,000, so if she sells it for its $25,000 value within 5 years, the $10,000 gain is ordinary income.",
+      "followups": [
+        "What if Taylor had received land instead of inventory?",
+        "Does Cub Partners recognize anything on the distribution?",
+        "What if Taylor's outside basis were $30,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00517.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one case in which a partner recognizes a loss on a liquidating distribution.\n\nThe general idea in a partnership liquidation is deferral: the partnership recognizes nothing, and the partner's remaining outside basis simply moves into the property received, so gain or loss waits until the partner sells it. That works because ordinary property, such as land, can take whatever basis is left, high or low.\n\nUnrealized receivables and inventory are different. They never take a higher basis than the partnership had in them, so they cannot soak up extra basis. If a partner receives nothing but cash, unrealized receivables, and inventory, and their total basis is below outside basis, the leftover basis would vanish. The law lets the partner deduct it instead, as a capital loss.\n\n| Taylor's liquidation | Amount |\n|---|---:|\n| Outside basis | $90,000 |\n| Less: cash | (20,000) |\n| Basis left for property | 70,000 |\n| Less: inventory, at Cub's basis | (15,000) |\n| Capital loss | $55,000 |\n\nBecause Taylor received only cash and inventory, the loss rule applies, and she recognizes $55,000. Had any other property been in the distribution, it would have absorbed the $55,000 and she would have recognized nothing. See [Partnership](/tcp/entity-tax-planning/formation-and-liquidation#partnership).",
+      "followups": [
+        "What if Cub Partners had liabilities?",
+        "When does a partner recognize gain in a liquidation?",
+        "How would a C corporation liquidation treat Taylor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00517.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the assets.** Only cash and inventory, so the loss rule can apply.\n2. **Apply the cash first.** $90,000 - $20,000 = $70,000. The cash does not exceed basis, so there is no gain.\n3. **Give the inventory its basis.** Cub Partners' $15,000 inside basis, and no more.\n4. **Find the basis left over.** $70,000 - $15,000 = $55,000.\n5. **Recognize it.** No other property can absorb it, so it is a $55,000 capital loss.\n\nAnswer: $55,000.\n\nOn the exam, check what the partner receives before you assign basis. If it is only cash, receivables, and inventory, leftover basis is a loss; add one piece of land and the land takes it all.",
+      "followups": [
+        "What if the inventory's inside basis were $25,000?",
+        "What if the cash had been $95,000?",
+        "What if Taylor received only the $20,000 of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00517.mcq-explain-choices": 1,
+    "MCQ-TCP-00517.mcq-concept": 1,
+    "MCQ-TCP-00517.mcq-steps": 1
+  }
+}

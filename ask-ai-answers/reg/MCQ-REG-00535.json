@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00535",
+  "hash": "936d35defe52",
+  "answers": [
+    {
+      "id": "MCQ-REG-00535.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,500. Casey's sale produced a $3,000 loss ($11,000 basis - $8,000 proceeds), and Casey bought substantially identical stock 21 days later, within the 30 days after the sale. That makes a wash sale: the loss is disallowed and added to the basis of the replacement shares, $8,500 + $3,000 = $11,500.\n\n**$8,000.** This is what Casey received for the shares sold, not the cost of the new shares. Replacement shares start from their own cost, here $8,500.\n\n**$8,500.** This is the cost of the new shares alone, as if the wash sale rule did not reach a purchase in the next tax year. The window counts calendar days and ignores the year-end: December 20 to January 10 is 21 days. The disallowed $3,000 is added to basis.\n\n**$11,000.** This carries over the old shares' basis. Replacement shares do not take the old basis; they take their own cost plus the disallowed loss. The two differ here by $500, because Casey paid $500 more for the new shares than the old ones sold for.\n\n**$11,500.** This is the answer: $8,500 + $3,000.\n\nThe disallowed loss is not lost forever. It is built into the new basis, so it reduces the gain or increases the loss when Casey sells the replacement shares. Their holding period also includes the time Casey held the shares sold, since 2024, so they are already long-term.",
+      "followups": [
+        "What is the holding period of the January shares?",
+        "What if Casey had waited until January 25 to buy?",
+        "Would the rule apply if Casey had sold at a gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00535.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the wash sale rule and what it does to the replacement shares' basis.\n\nIn plain English, the rule stops a taxpayer from selling stock to claim a loss while keeping essentially the same investment. If the taxpayer sells stock or securities at a loss and acquires substantially identical stock or securities within 30 days before or after the sale, the loss is disallowed. The window is 61 days long, including the sale date, and it counts calendar days, ignoring the end of the tax year.\n\nA wash sale postpones the loss rather than destroying it:\n\n| Rule | Effect for Casey |\n|---|---|\n| Loss disallowed | The $3,000 loss is not deducted for 2026 |\n| Basis | $8,500 cost + $3,000 disallowed loss = $11,500 |\n| Holding period | The time Casey held the old shares, since 2024, tacks on |\n\nCasey sold on December 20, 2026, and bought identical Grizzly shares on January 10, 2027, 21 days later. The new year does not break the window, so the loss is disallowed on the 2026 return and the new shares' basis is $11,500. When Casey sells them, the extra $3,000 of basis gives back the loss. See [Wash Sales (§1091)](/reg/taxation-of-individuals/loss-limitations#wash-sales-1091).",
+      "followups": [
+        "Does the wash sale rule reach purchases in an IRA?",
+        "What if Casey bought only 50 replacement shares?",
+        "Does the wash sale rule apply to bitcoin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00535.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the loss on the sale.** $8,000 proceeds - $11,000 basis = a $3,000 loss.\n2. **Check the window.** The sale was December 20, 2026, and the purchase January 10, 2027: 11 days to the end of December plus 10 in January = 21 days. That is within 30 days after the sale, and the year-end does not matter.\n3. **Confirm the shares are substantially identical.** Same company's stock, same number of shares: yes.\n4. **Disallow the loss.** The $3,000 is not deductible for 2026.\n5. **Add it to the replacement basis.** $8,500 cost + $3,000 = $11,500.\n\nThe answer is $11,500.\n\nOn the exam, a December sale with a January purchase is the classic setup. Count the days across the year-end; if they come to 30 or fewer, it is a wash sale.",
+      "followups": [
+        "What if Casey later sold the new shares for $12,000?",
+        "Does a purchase before the sale also count?",
+        "What if Casey's spouse made the January purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00535.mcq-explain-choices": 1,
+    "MCQ-REG-00535.mcq-concept": 1,
+    "MCQ-REG-00535.mcq-steps": 1
+  }
+}

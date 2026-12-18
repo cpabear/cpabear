@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01061",
+  "hash": "d6ec0954de1c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01061.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,500,000. Net position is assets plus deferred outflows of resources, less liabilities and deferred inflows of resources: $90,000,000 + $4,000,000 - $60,000,000 - $2,000,000 - $1,500,000 = $30,500,000.\n\n**$22,500,000.** This subtracts the $4,000,000 of deferred outflows as if they were obligations: $90,000,000 - $4,000,000 - $60,000,000 - $3,500,000 = $22,500,000. A deferred outflow is a consumption of resources that applies to a future period. It sits on the same side as assets and increases net position.\n\n**$26,500,000.** This leaves out the deferred outflows because they are not assets: $90,000,000 - $60,000,000 - $3,500,000 = $26,500,000. That is true, they are not assets, but the equation still adds them.\n\n**$30,500,000.** This is the answer. The $4,000,000 of deferred outflows related to pensions is added, and both deferred inflows are subtracted: the $2,000,000 of property taxes levied for Year 3 and the $1,500,000 related to pensions.\n\n**$34,000,000.** This leaves out the $3,500,000 of deferred inflows because they are not liabilities: $90,000,000 + $4,000,000 - $60,000,000 = $34,000,000. They are not liabilities, but they still decrease net position.\n\nThe $15,000,000 of fund balances is there to distract. Fund balance is measured on the current financial resources focus and the modified accrual basis, without capital assets or long-term debt, so it plays no part in the government-wide statement of net position.",
+      "followups": [
+        "Why are property taxes for Year 3 a deferred inflow?",
+        "Where would the fund balances appear instead?",
+        "What makes a pension item a deferred outflow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01061.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the equation behind net position, the bottom line of the government-wide statement of net position.\n\nThe idea: net position is what is left of a government's resources after its obligations, measured on the economic resources focus and the accrual basis. GASB adds two elements beside assets and liabilities. A **deferred outflow of resources** is a consumption of resources that applies to a future period, such as certain pension amounts. A **deferred inflow of resources** is an acquisition of resources that applies to a future period, such as property taxes levied for next year. Neither is an asset or a liability, but each still moves net position.\n\nThe rule:\n\n$$\\text{Net Position} = \\text{Assets} + \\text{Deferred Outflows} - \\text{Liabilities} - \\text{Deferred Inflows}$$\n\n| Element | Polar's amount | Effect on net position |\n|---|--:|---|\n| Assets | $90,000,000 | Increases |\n| Deferred outflows | 4,000,000 | Increases |\n| Liabilities | 60,000,000 | Decreases |\n| Deferred inflows | 3,500,000 | Decreases |\n\nSo net position is $94,000,000 - $63,500,000 = $30,500,000. The $15,000,000 of fund balances belongs to a different measure: the governmental funds use the current financial resources focus and leave out capital assets and long-term debt, so their total says nothing about government-wide net position. See [Net Position vs. Fund Balance](/bar/governmental-transactions-and-items/net-position-and-components#net-position-vs-fund-balance).",
+      "followups": [
+        "How do the three components of net position split this total?",
+        "Why do the funds leave out long-term debt?",
+        "Is a deferred inflow ever turned into revenue later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01061.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Choose the right measure.** The question asks for net position in the government-wide statement, which uses the economic resources focus and accrual basis. Set aside the $15,000,000 of fund balances: they are measured on a different basis.\n2. **Add the resources side.** Assets plus deferred outflows: $90,000,000 + $4,000,000 = $94,000,000.\n3. **Add the obligations side.** Liabilities plus both deferred inflows: $60,000,000 + $2,000,000 + $1,500,000 = $63,500,000.\n4. **Subtract.** $94,000,000 - $63,500,000 = $30,500,000.\n\nThe answer is $30,500,000.\n\nOn the exam, place each deferral by its side: deferred outflows go with assets and add, deferred inflows go with liabilities and subtract. The fact that they are not assets or liabilities does not take them out of the equation.",
+      "followups": [
+        "What if the pension deferrals were both inflows?",
+        "Does a proprietary fund use the same equation?",
+        "Do the governmental fund statements report net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01061.mcq-explain-choices": 1,
+    "MCQ-BAR-01061.mcq-concept": 1,
+    "MCQ-BAR-01061.mcq-steps": 1
+  }
+}

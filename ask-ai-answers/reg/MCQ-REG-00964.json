@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00964",
+  "hash": "4495a98694bc",
+  "answers": [
+    {
+      "id": "MCQ-REG-00964.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $26,000. An assignee takes the right subject to defenses arising from the contract itself, but not to unrelated claims that arose after the obligor received notice.\n\n**$24,000.** This subtracts both the $4,000 for the defective painting and the $2,000 for the gate: $30,000 - $4,000 - $2,000. The gate damage is a claim against Cub from an unrelated event on June 15, after Polar Bank's June 5 notice. Bear cannot raise it against the bank; it must collect the $2,000 from Cub.\n\n**$26,000.** This is the answer: $30,000 - $4,000. The defective painting is a defense arising from the painting contract itself, so Bear can raise it against the bank, even though Bear discovered the defect after notice. The gate claim does not reduce the amount.\n\n**$27,000.** This is what Polar Bank paid Cub for the right. The price of an assignment is a deal between the assignor and the assignee; it does not limit what the assignee may collect, which is what Bear owes under the contract, less Bear's defenses.\n\n**$30,000.** This treats the bank as taking the right free of Bear's defenses. An assignee takes the right subject to the obligor's defenses, and Cub itself could not have collected the full price for defective work.\n\n| Claim by Bear | Source | Timing | Good against the bank? |\n|---|---|---|---|\n| Defective painting, $4,000 | The contract itself | Found after notice | Yes |\n| Damaged gate, $2,000 | Unrelated event | Arose after notice | No |",
+      "followups": [
+        "What if Bear had paid Cub before receiving the notice?",
+        "Does Bear need to consent to Cub's assignment?",
+        "What if the gate damage happened before June 5?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00964.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an assignee can collect from the obligor once defenses and notice are taken into account.\n\nThe idea: assigning a right to payment moves the right, but it does not improve it. The obligor should be no worse off because the assignor sold the right to someone else. At the same time, once the obligor knows of the assignment, unrelated claims it later gains against the assignor cannot cut what it owes the assignee.\n\nThe rule: an assignee takes the right subject to the obligor's defenses. The obligor can raise against the assignee **any defense arising from the contract itself**, such as the assignor's defective performance, as well as **other defenses and claims** against the assignor that **arose before the obligor received notice**.\n\nApplied here: Cub's defective painting is a defense arising from the contract itself, so Bear may subtract the $4,000 cost of fixing it, even though it discovered the defect after the June 5 notice. The $2,000 gate damage is an unrelated claim that arose on June 15, after notice, so it does not reduce what Bear owes the bank; Bear must pursue Cub for it. The $27,000 the bank paid Cub does not matter. Polar Bank recovers $30,000 - $4,000 = $26,000.\n\nSee [Notice of an Assignment](/reg/business-law/contracts#notice-of-an-assignment) for how notice also decides whether a payment to the assignor counts.",
+      "followups": [
+        "Can an obligor pay the assignor before receiving notice?",
+        "Which contract rights cannot be assigned?",
+        "How is a delegation different from an assignment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00964.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the amount owed under the contract.** Bear owes $30,000 for the painting.\n2. **Sort Bear's claims against Cub.** The defective work, $4,000, arises from the painting contract itself. The gate damage, $2,000, arises from an unrelated event.\n3. **Apply the defense from the contract.** A defense arising from the contract can be raised against the assignee, even though Bear found the defect after notice: $30,000 - $4,000 = $26,000.\n4. **Check the date of the unrelated claim.** It arose on June 15, after the June 5 notice, so Bear cannot raise it against the bank. No further reduction.\n5. **Ignore the assignment price.** The $27,000 the bank paid Cub does not limit its recovery.\n\nPolar Bank recovers $26,000. On the exam, put the notice date on a timeline first, then place each claim before or after it.",
+      "followups": [
+        "Would the answer change if the gate damage came first?",
+        "Can Bear still recover the $2,000 from Cub?",
+        "Why does the bank's $27,000 price not matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00964.mcq-explain-choices": 1,
+    "MCQ-REG-00964.mcq-concept": 1,
+    "MCQ-REG-00964.mcq-steps": 1
+  }
+}

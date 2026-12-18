@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00111",
+  "hash": "5f95048e27c4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00111.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2. A difference from the baseline becomes an unauthorized change when no approved change request explains it. The duplicate invoice check and the lockout threshold were changed with no request; the tolerance change was approved, and only the baseline is out of date.\n\n**0.** This treats every difference as harmless drift, which defeats the purpose of comparing live settings with the baseline. The comparison exists to surface changes, and a difference with no approved change request is an unauthorized change. Two of the three have none.\n\n**1.** This counts only the duplicate invoice check, perhaps because switching off a check looks more serious than changing a number. But password and lockout rules are configuration parameters too, and raising failed sign-ins before lockout from 5 to 10 weakens an access control. It has no approved request, so it is also unauthorized.\n\n**2.** This is the answer. Tracing each difference to a change request gives:\n\n- Three-way match tolerance, 2% to 5%: approved request. Authorized; the baseline just was not updated.\n- Duplicate invoice check, on to off: no request. Unauthorized.\n- Failed sign-ins before lockout, 5 to 10: no request. Unauthorized.\n\nThat is 2 unauthorized changes.\n\n**3.** This counts every difference as an exception. The tolerance change has an approved request, so it was authorized. The baseline should have been updated when the approved change was made, or the comparison will keep flagging it, but the change itself is not an exception.\n\nThe approved tolerance change still points to a smaller process problem: updating the baseline should be part of closing an approved parameter change.",
+      "followups": [
+        "Who should update the baseline after an approved change?",
+        "What should Panda do about the duplicate invoice check?",
+        "Why do lockout rules count as configuration parameters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00111.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how monitoring of configuration parameters works: the comparison with the baseline finds differences, and the change requests decide which differences are unauthorized.\n\nThe idea in plain English: configuration parameters switch controls on and off, or set how strict they are, for every transaction. The chapter's examples include match tolerances, approval thresholds, password and lockout rules, and which checks are turned on. Every change to them should go through change management. A comparison with the approved baseline is the detective control that catches changes that did not.\n\nThe rule has two steps:\n\n1. Compare the live settings with the baseline. Every difference is flagged.\n2. Trace each difference to an approved change request. A difference with a request is authorized (and the baseline should be updated). A difference without one is unauthorized.\n\n| Setting | Change | Approved request? | Result |\n|---|---|---|---|\n| Three-way match tolerance | 2% to 5% | Yes | Authorized; update the baseline |\n| Duplicate invoice check | On to off | No | Unauthorized |\n| Failed sign-ins before lockout | 5 to 10 | No | Unauthorized |\n\nApplied to Panda Industries, the weekly comparison flags three differences, but only two lack an approved request. So 2 are unauthorized changes. Both weaken controls: one lets duplicate invoices through, and the other gives an attacker twice as many password guesses. The approved tolerance change is not an exception, but the baseline should be updated so the comparison stops flagging it. See [Configuration Parameters](/isc/information-systems/change-management#configuration-parameters).",
+      "followups": [
+        "Who should be able to change ERP parameters at Panda?",
+        "How did Bear Co.'s 20% tolerance go unnoticed?",
+        "Why compare settings with the baseline after an upgrade?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00111.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the differences.** The monitoring tool reports three settings where the live value differs from the baseline: the three-way match tolerance (2% to 5%), the duplicate invoice check (on to off), and failed sign-ins before lockout (5 to 10).\n\n2. **Trace each difference to a change request.** This is the step that separates authorized changes from unauthorized ones:\n   - Tolerance: approved request. Authorized.\n   - Duplicate invoice check: no request. Unauthorized.\n   - Lockout threshold: no request. Unauthorized.\n\n3. **Do not drop a setting because of its kind.** The lockout rule is an access setting, not an accounting one, but password and lockout rules are configuration parameters too, and they go through change management like any other.\n\n4. **Do not count an approved change because the baseline is stale.** The tolerance change shows up only because the baseline was not updated after the approved change. That is a housekeeping problem, not an unauthorized change.\n\n5. **Count.** 3 differences - 1 authorized = 2 unauthorized changes.\n\nThe answer is 2.\n\nExam tip: a difference from the baseline is a lead, not a conclusion. The change request decides whether it is an exception.",
+      "followups": [
+        "What should happen to the two unauthorized changes?",
+        "How often should Panda compare settings with the baseline?",
+        "What if the tolerance request had been approved after the change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00111.mcq-explain-choices": 1,
+    "MCQ-ISC-00111.mcq-concept": 1,
+    "MCQ-ISC-00111.mcq-steps": 1
+  }
+}

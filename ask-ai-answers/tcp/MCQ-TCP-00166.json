@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00166",
+  "hash": "1696f95600ab",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00166.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. The gift tax is figured on the gift alone, so the gift plus 40% of the gift must equal $700,000.\n\n**$280,000.** This is the tax on the whole $700,000: $700,000 × 40%. It answers the wrong question. The gift is what goes to the daughter, after a tax figured on the gift alone.\n\n**$420,000.** This takes 40% out of the whole $700,000, as the estate tax would: $700,000 - $280,000. The estate tax is tax-inclusive, figured on the dollars that will pay it. The gift tax is tax-exclusive: the dollars Dana uses to pay it are not taxed themselves.\n\n**$500,000.** This is the answer. Gift + 40% × gift = $700,000, so the gift is $700,000 ÷ 1.40 = $500,000. Check: 40% × $500,000 = $200,000 of tax, and $500,000 + $200,000 = $700,000.\n\n**$700,000.** This ignores the gift tax. Dana pays the tax out of the same $700,000, so the gift must be smaller.\n\nThe comparison is the lesson. Left in her estate, the $700,000 would pass only $420,000 to the daughter. The gift passes $500,000, $80,000 more, provided Dana lives at least 3 years after making it.",
+      "followups": [
+        "What happens if Dana dies within 3 years?",
+        "Why is the estate tax called tax-inclusive?",
+        "Does the annual exclusion change this computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00166.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between how the gift tax and the estate tax measure their base. Both use the same rate schedule, but:\n\n- The **estate tax is tax-inclusive.** It is figured on the whole estate, including the dollars that will go to pay the tax.\n- The **gift tax is tax-exclusive.** It is figured only on what the donee receives. The dollars the donor uses to pay it are never taxed themselves.\n\nSo for a donor who has used up the basic exclusion amount, a taxable gift costs less transfer tax than leaving the same property at death, even at the same 40% rate.\n\n| Dana's $700,000 | Gift now | Kept until death |\n|---|---:|---:|\n| Tax base | $500,000 | $700,000 |\n| Tax at 40% | (200,000) | (280,000) |\n| Daughter receives | $500,000 | $420,000 |\n\nWith the gift, the gift and its tax together must fit in the $700,000: gift × 1.40 = $700,000, so the gift is $500,000. At death, the tax base is the whole $700,000.\n\nThere is a backstop: gift tax paid on a gift made within 3 years of death is added to the gross estate, which takes the saving away. See [Paying Gift Tax Instead of Estate Tax](/tcp/gift-taxation/#paying-gift-tax-instead-of-estate-tax).",
+      "followups": [
+        "Is the gift itself added back if Dana dies soon?",
+        "How much does the chapter's $1,400,000 example save?",
+        "Why does the 3-year rule exist?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00166.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the relationship.** Gift + tax = $700,000, and tax = 40% × gift.\n2. **Combine.** Gift × 1.40 = $700,000.\n3. **Solve.** $700,000 ÷ 1.40 = $500,000.\n4. **Check.** Tax: $500,000 × 40% = $200,000. $500,000 + $200,000 = $700,000.\n\nAnswer: $500,000.\n\nWhen a donor pays the gift tax out of a fixed fund, divide the fund by 1 plus the rate. Subtracting 40% of the fund gives the estate tax result instead.",
+      "followups": [
+        "How much does the daughter get if Dana keeps the cash?",
+        "What if Dana had $1,000,000 to spend instead?",
+        "Would Dana file Form 709 for this gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00166.mcq-explain-choices": 1,
+    "MCQ-TCP-00166.mcq-concept": 1,
+    "MCQ-TCP-00166.mcq-steps": 1
+  }
+}

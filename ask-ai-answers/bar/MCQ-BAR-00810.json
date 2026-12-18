@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00810",
+  "hash": "57893aec899b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00810.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,230,000. The statement of net assets available for benefits lists the plan's assets and subtracts its liabilities, and the benefit obligation is not one of those liabilities.\n\n**$730,000.** This also subtracts the $11,500,000 actuarial present value of accumulated plan benefits: $12,230,000 - $11,500,000 = $730,000. The obligation is reported separately, not as a liability on this statement. The $730,000 is the plan's funded status, the amount by which net assets exceed accumulated plan benefits.\n\n**$12,150,000.** This leaves out the $80,000 of accrued interest and dividends: $12,230,000 - $80,000. Investment income earned but not yet received is an asset of the plan, like the contributions receivable.\n\n**$12,230,000.** This is the answer. Assets: $12,000,000 + $300,000 + $80,000 + $50,000 = $12,430,000. Liabilities: $60,000 + $140,000 = $200,000. Net assets: $12,430,000 - $200,000 = $12,230,000.\n\n**$12,370,000.** This subtracts only the accrued administrative expenses and leaves out the $140,000 due to the broker: $12,430,000 - $60,000. Securities bought but not yet paid for are already in investments, so the price still owed for them is a liability.",
+      "followups": [
+        "How does the plan report the $11,500,000 obligation?",
+        "Why are securities not yet paid for already in investments?",
+        "Is the plan overfunded or underfunded here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00810.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the statement of net assets available for benefits includes and, just as important, what it leaves out.\n\nThe statement works like a balance sheet with no equity section: assets minus liabilities equal **net assets available for benefits**, the resources the plan has to pay benefits.\n\n- **Assets:** investments at fair value, receivables (contributions owed, accrued interest and dividends), and cash.\n- **Liabilities:** amounts the plan owes others, such as accrued administrative expenses and amounts due to brokers for securities purchased.\n- **Not a liability:** the benefit obligation. In a defined benefit plan, the actuarial present value of accumulated plan benefits is reported separately, and comparing it with net assets shows the funded status.\n\n| Kodiak Corp. Pension Plan, December 31, Year 2 | Amount |\n|---|---:|\n| Investments at fair value | $12,000,000 |\n| Employer contributions receivable | 300,000 |\n| Accrued interest and dividends | 80,000 |\n| Cash | 50,000 |\n| Total assets | 12,430,000 |\n| Accrued administrative expenses | (60,000) |\n| Due to broker for securities purchased | (140,000) |\n| Net assets available for benefits | $12,230,000 |\n\nSet beside the $11,500,000 of accumulated plan benefits, net assets show that the plan is overfunded by $730,000. That comparison is a separate step, not a line on this statement. See [Statement of Net Assets Available for Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#statement-of-net-assets-available-for-benefits).",
+      "followups": [
+        "What does the statement of changes in net assets show?",
+        "How are investments shown by type on this statement?",
+        "Where may the accumulated plan benefits be presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00810.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the assets.** Investments $12,000,000, employer contributions receivable $300,000, accrued interest and dividends $80,000, and cash $50,000.\n2. **Total the assets.** $12,000,000 + $300,000 + $80,000 + $50,000 = $12,430,000.\n3. **Total the liabilities.** Accrued administrative expenses $60,000 + due to broker $140,000 = $200,000.\n4. **Set aside the benefit obligation.** The $11,500,000 actuarial present value of accumulated plan benefits is not a liability on this statement.\n5. **Subtract.** $12,430,000 - $200,000 = $12,230,000.\n\nThe answer is $12,230,000.\n\nOn the exam, the benefit obligation often appears in the list of balances to see whether you will subtract it. It belongs in the funded status comparison, not in net assets available for benefits.",
+      "followups": [
+        "How would a receivable for securities sold be shown?",
+        "What if the broker had been paid before year-end?",
+        "Do contributions receivable need a formal commitment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00810.mcq-explain-choices": 1,
+    "MCQ-BAR-00810.mcq-concept": 1,
+    "MCQ-BAR-00810.mcq-steps": 1
+  }
+}

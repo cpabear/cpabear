@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01169",
+  "hash": "ed1d011a2cfb",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01169.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $355,000. When the subledger and the control account disagree, each difference is traced to its source and corrected in the record that is wrong. Once both are corrected, they agree on the right balance.\n\n**$355,000.** This is the answer. The control account has two errors: a $6,000 invoice posted twice and a $4,000 credit memo never posted. Correcting them gives $365,000 - $6,000 - $4,000 = $355,000. The subledger has one error, the missing $7,000 supplies invoice, and correcting it gives $348,000 + $7,000 = $355,000. Both records now agree.\n\n**$359,000.** This removes the duplicate invoice from the control account but leaves out the credit memo: $365,000 - $6,000. Returning the goods reduced what Panda owes the vendor. The subledger already reflects the memo, so the control account must record it too.\n\n**$362,000.** This applies all three items to the control account: $365,000 - $6,000 - $4,000 + $7,000. But the supplies invoice is already in the control account. It is missing only from the subledger, so it is corrected there, and adding it to the control account counts it twice.\n\n**$365,000.** This takes the control account as correct. It counts one invoice twice and is missing a credit memo, so it overstates payables by $10,000.\n\n| Item | Control account | Subledger |\n|---|---:|---:|\n| Balance as recorded | $365,000 | $348,000 |\n| Invoice posted twice | (6,000) | |\n| Credit memo not posted | (4,000) | |\n| Supplies invoice not posted | | 7,000 |\n| Corrected balance | $355,000 | $355,000 |",
+      "followups": [
+        "What entry corrects the control account here?",
+        "Does agreement between the records prove payables are complete?",
+        "How is a check held past year-end treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01169.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests reconciling the accounts payable subledger to the general ledger. The subledger lists what the company owes each vendor, and its total should equal the accounts payable control account. When they differ, the job is not to pick one total and force the other to match, but to find each difference and fix the record that has the error.\n\nThe rule: trace each difference to its source and correct the record that is wrong. Common causes are invoices or credit memos posted to one record but not the other, invoices posted twice, and payments recorded in the wrong period.\n\nApplied to Panda: the $17,000 difference ($365,000 - $348,000) comes from three errors.\n\n- The $6,000 inventory invoice was posted twice to the control account, so the ledger is $6,000 too high.\n- The $4,000 credit memo was posted to the subledger only, so the ledger is $4,000 too high.\n- The $7,000 supplies invoice was posted to the ledger only, so the subledger is $7,000 too low.\n\nThe ledger falls to $355,000 and the subledger rises to $355,000. Panda's search for unrecorded liabilities found nothing, so $355,000 is the balance to report. Agreement alone would not prove completeness, because an invoice that never arrived is in neither record.\n\nSee [Reconciling Payables to the General Ledger](/far/liabilities/current-liabilities-and-contingencies#reconciling-payables-to-the-general-ledger) for the chapter's example and its correcting entry.",
+      "followups": [
+        "What journal entry fixes the duplicate posting?",
+        "What is an unrecorded liability?",
+        "Is a purchase order for January goods a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01169.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the difference.** $365,000 - $348,000 = $17,000.\n2. **Assign each error to its record.** Duplicate invoice: control account. Unposted credit memo: control account. Missing supplies invoice: subledger.\n3. **Correct the control account.** $365,000 - $6,000 - $4,000 = $355,000.\n4. **Correct the subledger.** $348,000 + $7,000 = $355,000.\n5. **Confirm they agree.** Both are $355,000, and the errors explain the full difference: $6,000 + $4,000 + $7,000 = $17,000.\n6. **Check for anything missing from both.** The search for unrecorded liabilities found none, so no further adjustment is needed.\n\nAccounts payable is $355,000. On the exam, label each error with the record it sits in before adding or subtracting anything.",
+      "followups": [
+        "What if the credit memo were missing from both records?",
+        "How would goods received but not invoiced change this?",
+        "Which accounts does the correcting entry credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01169.mcq-explain-choices": 1,
+    "MCQ-FAR-01169.mcq-concept": 1,
+    "MCQ-FAR-01169.mcq-steps": 1
+  }
+}

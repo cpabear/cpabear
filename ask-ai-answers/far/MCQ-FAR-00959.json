@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00959",
+  "hash": "49607979601a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00959.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $84,000. Panda's own cost of health insurance is its share of the premium, $7,000 a month. The employees' $3,000 a month is part of their gross wages, already in wages expense, and Panda only passes it on to the insurer.\n\n**$36,000.** This is the employees' share, $3,000 × 12. Panda withheld it from their pay, so it is part of the wages expense already recorded, not a cost of Panda's own.\n\n**$84,000.** This is the answer. Panda's share is $10,000 - $3,000 = $7,000 a month, and $7,000 × 12 = $84,000.\n\n**$120,000.** This is the expense as recorded, $10,000 × 12. Each payment also remitted the $3,000 withheld that month, so $36,000 of the payments settled the liability rather than adding expense.\n\n**$156,000.** This also charges the $36,000 balance in the withholding account to expense, $120,000 + $36,000, as if those premiums were still owed. The insurer has been paid in full, including December's premium on December 28, so the balance is an error, not an unpaid cost.\n\nThe withholding account should hold only amounts withheld and not yet remitted. Every premium was remitted, so its correct balance is $0, yet it shows $36,000 because the remittances were charged to expense. Reclassifying clears it:\n\n```journal\nDec 31, Year 2\nDr. Health insurance premiums withheld[l] 36,000\nCr. Employee benefits expense[x] 36,000\n```\n\nThe $2,400,000 of gross wages is there to distract; it already includes the employees' share and plays no part in the computation.",
+      "followups": [
+        "What if the December premium were paid in January?",
+        "How would the withholding account look if posted correctly?",
+        "Why isn't the employees' share a benefits expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00959.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a payroll withholding account works and what a misposted remittance does to it.\n\n**The idea.** When Panda withholds part of an employee's pay for health insurance, that money is still the employee's wages: it is in gross wages and wages expense. Panda holds it briefly as a liability and then passes it to the insurer. Only Panda's own share of the premium is a benefits expense.\n\n**The rule.** A withholding account should equal the amounts withheld for periods not yet remitted. A balance that keeps growing means remittances are being posted somewhere else, often to expense. Because the remittance settled the liability, the fix is a reclassification from that expense to the liability.\n\nFor Panda, each month should look like this:\n\n| Each month | Withholding liability | Benefits expense |\n|---|---:|---:|\n| Withhold from employees | +3,000 | |\n| Pay the insurer $10,000 | (3,000) | 7,000 |\n\nInstead, Panda debited the full $10,000 to expense, so the liability never came down. After twelve months it holds $36,000 that has already been paid, and expense is $120,000 instead of $84,000. The reclassification of $36,000 fixes both, leaving expense at $7,000 × 12 = $84,000.\n\nThe chapter's Sloth Security example is the same error at $2,000 a month. See [Payroll Liabilities](/far/accounting-basics/reconciling-inventory-ppe-and-payables#payroll-liabilities).",
+      "followups": [
+        "What should the withholding account balance be at year-end?",
+        "How are payroll liabilities reconciled without a subledger?",
+        "What does a debit balance in a withholding account mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00959.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Panda's share of each premium.** $10,000 - $3,000 withheld = $7,000 a month.\n2. **Annualize it.** $7,000 × 12 = $84,000. This is the correct expense.\n3. **Check the records.** Expense as recorded is $10,000 × 12 = $120,000, and the withholding account shows $3,000 × 12 = $36,000.\n4. **Find the correct withholding balance.** Every premium, including December's, was paid, so nothing withheld is still owed: $0.\n5. **Reclassify the difference.** Move $36,000 from expense to the liability: $120,000 - $36,000 = $84,000.\n\nThe answer is $84,000.\n\nOn the exam, when an employer pays a premium that includes amounts withheld from employees, split the payment: the withheld part settles a liability, and only the rest is the employer's expense.",
+      "followups": [
+        "What if Panda withheld $4,000 a month instead?",
+        "What if the December premium were still unpaid?",
+        "How do employer payroll taxes differ from withholdings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00959.mcq-explain-choices": 1,
+    "MCQ-FAR-00959.mcq-concept": 1,
+    "MCQ-FAR-00959.mcq-steps": 1
+  }
+}

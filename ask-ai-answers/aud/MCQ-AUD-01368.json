@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01368",
+  "hash": "b7fba26831c7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01368.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. When a one-time event makes the current year's earnings exceptionally low, the auditor may use a normalized figure, here the average of the years before that event, as the benchmark.\n\n**$20,000.** This applies 5% to Year 4's estimated pretax income of $400,000. That figure is low only because of the one-time $3,800,000 settlement loss, so it understates what users normally focus on. Replacing it is the reason to normalize.\n\n**$155,000.** This averages all four years: ($3,600,000 + $4,000,000 + $4,400,000 + $400,000) ÷ 4 = $3,100,000, and 5% of that is $155,000. Including Year 4 lets the one-time loss drag the benchmark down. The auditor's average covers only the years before Year 4.\n\n**$200,000.** This is the answer. The average for Years 1 through 3 is ($3,600,000 + $4,000,000 + $4,400,000) ÷ 3 = $12,000,000 ÷ 3 = $4,000,000, and 5% × $4,000,000 = $200,000.\n\n**$220,000.** This applies 5% to Year 3's $4,400,000 alone. The most recent normal year is not the same as an average, and averaging smooths out the year-to-year swings in Kodiak's earnings.\n\nRevenue of $90,000,000 is not part of the computation, because the auditor chose pretax income as the benchmark.",
+      "followups": [
+        "When should the auditor annualize interim results instead?",
+        "Could the auditor exclude the loss from Year 4 instead?",
+        "Why not switch to a revenue benchmark this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01368.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests normalized benchmarks: adjusting the figure a materiality percentage is applied to when the current year is unusual.\n\nIn plain English, materiality should reflect the size of error that would matter to users in a normal year. If a one-time event wipes out most of this year's earnings, 5% of what is left gives a tiny materiality, and an audit aimed at errors far smaller than anything users care about.\n\nThe rule: materiality is set from the relevant financial data available at planning, such as prior years' results, year-to-date results, and budgets, adjusted for significant changes in circumstances. When the current year's earnings are exceptionally high or low because of an unusual event, the auditor may conclude that a normalized figure, such as pretax income excluding a one-time item or an average of recent years, better reflects what users focus on.\n\nApplied to Kodiak: Year 4's estimate of $400,000 reflects a one-time $3,800,000 settlement loss. Kodiak's earnings before that were steady, between $3,600,000 and $4,400,000. The auditor averages Years 1 through 3: $12,000,000 ÷ 3 = $4,000,000. Overall materiality is 5% × $4,000,000 = $200,000, close to what a normal year would give.\n\nSee [Normalized and Annualized Benchmarks](/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks) for the chapter's annualizing example.",
+      "followups": [
+        "How do you annualize nine months of pretax income?",
+        "What if the one-time item were a large gain?",
+        "Should materiality be revised once Year 4's actual results are known?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01368.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the unusual year.** Year 4's estimated pretax income of $400,000 reflects a one-time $3,800,000 settlement loss, so it is not a fair benchmark.\n2. **Pick the years to average.** The auditor uses the years before Year 4: Years 1, 2, and 3.\n3. **Average them.** ($3,600,000 + $4,000,000 + $4,400,000) ÷ 3 = $12,000,000 ÷ 3 = $4,000,000.\n4. **Apply the percentage.** 5% × $4,000,000 = $200,000.\n5. **Ignore what the auditor did not choose.** Revenue of $90,000,000 is not the benchmark, so it plays no part.\n\nOverall materiality is $200,000. On the exam, read exactly which years the normalized figure covers before you add anything up.",
+      "followups": [
+        "What would materiality be using Year 4 without the loss?",
+        "When is annualizing interim results appropriate?",
+        "How would a seasonal business change the annualizing approach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01368.mcq-explain-choices": 1,
+    "MCQ-AUD-01368.mcq-concept": 1,
+    "MCQ-AUD-01368.mcq-steps": 1
+  }
+}

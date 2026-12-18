@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01295",
+  "hash": "eda8e8a3bdb1",
+  "answers": [
+    {
+      "id": "MCQ-REG-01295.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $223,000. Items that can affect owners differently come off page 1 and go to Schedule K; items every owner treats the same way stay in ordinary business income.\n\n**$223,000.** This is the answer: $200,000 - $5,000 of dividends + $8,000 of charitable contributions + $20,000 of §179 deduction. Taking the dividends out lowers income, and taking the two deductions out raises it.\n\n**$228,000.** This removes the charitable contributions and the §179 deduction but leaves the $5,000 of dividends in other income. Dividends are portfolio income, separately stated on Schedule K, even when they are earned on the business's own investments.\n\n**$235,000.** This also removes the $12,000 of health insurance premiums for Lin. An S corporation that pays premiums for a more-than-2% shareholder includes them in her W-2 wages, and they stay in ordinary business income as compensation. What a reviewer checks is that they are reported as her wages, not that they leave page 1.\n\n**$248,000.** This also separately states the $25,000 of bonus depreciation, treating it like §179. Bonus depreciation has no owner-level limit, so it stays on page 1 with regular depreciation. Section 179 is separately stated because its dollar limit and business income limit apply again at the shareholder level.\n\n| Item | Treatment | Effect on ordinary business income |\n|---|---|---|\n| Dividends | Separately stated | -$5,000 |\n| Charitable contributions | Separately stated | +$8,000 |\n| Section 179 deduction | Separately stated | +$20,000 |\n| Bonus depreciation | Stays on page 1 | None |\n| Lin's health insurance | Stays on page 1 | None |",
+      "followups": [
+        "Where do the dividends go on Schedule K?",
+        "How would a partnership report health insurance for a partner?",
+        "Why doesn't an S corporation deduct charitable contributions itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01295.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what ordinary business income is, and what has to come out of it.\n\nOrdinary business income is the net of items every owner treats the same way. An item that can affect owners differently, because an owner-level rule or limit applies to it, is separately stated on Schedule K so each owner can apply that rule on his or her own return. Nondeductible expenses are reported separately too, so the owners can reduce basis.\n\nThe rules for the items here:\n\n- **Dividends**, like interest and royalties, are portfolio income and are separately stated.\n- **Charitable contributions** are separately stated. An S corporation takes no charitable deduction of its own; each shareholder applies his or her own limits.\n- **Section 179** is separately stated because its dollar limit and business income limit apply again at the shareholder level.\n- **Bonus depreciation** has no owner-level limit, so it stays in ordinary business income.\n- **Health insurance premiums** for a more-than-2% shareholder are part of her W-2 wages, so they stay in ordinary business income as compensation.\n\nApplied to Panda: $200,000 - $5,000 + $8,000 + $20,000 = $223,000. The bonus depreciation and Lin's premiums need no change.\n\nThe chapter's [Classification reference](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#classification-reference) table lists each item with its Schedule K line on both forms.",
+      "followups": [
+        "Why is §179 separately stated but bonus depreciation is not?",
+        "Which expenses are reported as nondeductible on line 16c?",
+        "What is the 2026 dollar limit for §179?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01295.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the draft.** Ordinary business income as prepared is $200,000.\n2. **Remove separately stated income.** Dividends go to Schedule K: $200,000 - $5,000 = $195,000.\n3. **Add back separately stated deductions.** Charitable contributions and the §179 deduction go to Schedule K: $195,000 + $8,000 + $20,000 = $223,000.\n4. **Check the items that stay.** Bonus depreciation ($25,000) has no owner-level limit, and Lin's premiums ($12,000) are her W-2 wages. Neither moves.\n5. **Answer.** Corrected ordinary business income is $223,000.\n\nExam habit: for each item, ask whether any owner-level rule applies to it; if none does, it stays on page 1.",
+      "followups": [
+        "What if a penalty had also been deducted on page 1?",
+        "Does this correction change the total Schedule M-1 reconciles to?",
+        "Where would rent from a tenant go instead of other income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01295.mcq-explain-choices": 1,
+    "MCQ-REG-01295.mcq-concept": 1,
+    "MCQ-REG-01295.mcq-steps": 1
+  }
+}

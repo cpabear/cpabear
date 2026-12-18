@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01186",
+  "hash": "ae681b0ef35c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01186.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,900,000. On the accrual basis, property taxes are revenue of the period for which they are levied, net of estimated uncollectible amounts, whenever the levy is adopted or the cash is collected: $5,000,000 - 2% × $5,000,000 = $4,900,000.\n\n**$0.** This recognizes the levy in Year 1, when it was adopted. Property tax revenue belongs to the period for which the taxes are levied, here Year 2, so all of it is Year 2 revenue.\n\n**$4,300,000.** This treats the $600,000 paid in Year 1 as Year 1 revenue: $4,900,000 - $600,000. Taxes received before the period for which they are levied are a deferred inflow of resources until that period arrives, so they become revenue in Year 2.\n\n**$4,700,000.** This applies the availability test, leaving out the $200,000 to be collected after 60 days: $4,900,000 - $200,000. That is the general fund's amount. The government-wide statements use the accrual basis, with no availability test.\n\n**$4,900,000.** This is the answer: the Year 2 levy net of the $5,000,000 × 2% = $100,000 estimated to be uncollectible. The collections confirm it: $600,000 + $3,900,000 + $200,000 + $200,000 = $4,900,000.",
+      "followups": [
+        "How was the $600,000 reported at December 31, Year 1?",
+        "What would the general fund report for Year 2?",
+        "What if the lien attached on December 1, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01186.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the time requirement built into property tax recognition.\n\nProperty taxes are imposed nonexchange revenues, but unlike fines, they do not become revenue when the claim arises. The revenue belongs to the period **for which the taxes are levied**, the year the levy is meant to finance, net of estimated uncollectible amounts. On the accrual basis nothing else matters: not the date the levy is adopted, and not when the cash comes in. Taxes received before that period are a deferred inflow of resources until it arrives.\n\n| Event | Year 1 | Year 2 |\n|---|---|---|\n| Levy adopted November 1, Year 1, for Year 2 | No revenue | Revenue |\n| $600,000 paid in Year 1 | Deferred inflow | Revenue |\n| $3,900,000 paid in Year 2 | Not applicable | Revenue |\n| $400,000 to be collected in Year 3 | Not applicable | Revenue, with a receivable at year-end |\n| $100,000 estimated uncollectible | Not applicable | Allowance, not revenue |\n\nYear 2 revenue is $5,000,000 - $100,000 = $4,900,000. In the general fund, the availability test would also apply: the $200,000 expected after the 60-day period would be a deferred inflow, so fund revenue would be $4,700,000. See [Imposed Nonexchange Revenue: Property Taxes](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#imposed-nonexchange-revenue-property-taxes).",
+      "followups": [
+        "What entry moves the $600,000 into revenue in Year 2?",
+        "How do fines differ in timing from property taxes?",
+        "What happens to the $200,000 collected after 60 days?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01186.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the period.** The levy finances Year 2, so all of its revenue belongs to Year 2, though it was adopted in Year 1.\n2. **Compute the allowance.** $5,000,000 × 2% = $100,000.\n3. **Compute net revenue.** $5,000,000 - $100,000 = $4,900,000.\n4. **Check against the collections.** $600,000 + $3,900,000 + $200,000 + $200,000 = $4,900,000, which matches the net levy.\n5. **Skip the availability test.** The government-wide statements use the accrual basis, so the $200,000 expected after 60 days still counts.\n\nThe answer is $4,900,000.\n\nOn the exam, on the accrual basis the levy year decides everything: the net levy for that year is the revenue, whatever the dates of adoption and collection.",
+      "followups": [
+        "What if the levy had been for Year 1's operations?",
+        "What if all $400,000 were collected within 60 days?",
+        "When does Bear City record the property tax receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01186.mcq-explain-choices": 1,
+    "MCQ-BAR-01186.mcq-concept": 1,
+    "MCQ-BAR-01186.mcq-steps": 1
+  }
+}

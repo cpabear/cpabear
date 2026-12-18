@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01147",
+  "hash": "9b289620f86f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01147.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is qualified opinion; disclaimer of opinion. The licensee's refusal is a scope limitation: the CPA cannot obtain sufficient appropriate evidence, so it cannot tell whether the schedule is misstated. A scope limitation leads to a qualified opinion when the possible effects are material but not pervasive, and to a disclaimer of opinion when they are pervasive.\n\n**Qualified opinion; disclaimer of opinion.** This is the answer. Both halves follow the scope-limitation path, the same logic as an audit.\n\n**Qualified opinion; adverse opinion.** The first half is right, but an adverse opinion answers a material and pervasive misstatement that the practitioner has found. Here evidence is missing, so the CPA cannot tell whether the schedule is misstated at all, and a pervasive limitation leads to a disclaimer.\n\n**Adverse opinion; disclaimer of opinion.** The second half is right, but an adverse opinion requires a known misstatement. A scope limitation whose possible effects are material but not pervasive leads to a qualified opinion.\n\n**Unmodified opinion with emphasis; qualified opinion.** An emphasis paragraph cannot make up for missing evidence, and each half is one step too lenient. A material limitation needs at least a qualified opinion, and a pervasive one needs a disclaimer.\n\nManagement's written assertion and the records of the other seven licensees do not change the answer. The stem says no other procedures can provide the evidence for the one licensee, and that is what makes this a scope limitation.",
+      "followups": [
+        "What if the CPA had found a misstatement at that licensee?",
+        "How does this match the modified opinions in an audit?",
+        "What does an examination report include besides the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01147.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an examination opinion is modified, and the key is to sort the problem before grading it. An examination follows the same logic as an audit, with two kinds of problem and two levels of severity:\n\n| Problem | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| A misstatement the practitioner found | Qualified opinion | Adverse opinion |\n| A scope limitation: evidence cannot be obtained | Qualified opinion | Disclaimer of opinion |\n\nThe difference in the right-hand column comes from what the practitioner knows. With a known misstatement, the practitioner can say the subject matter is wrong, so a pervasive problem leads to an adverse opinion. With a scope limitation, the practitioner does not know whether the subject matter is wrong. When the possible effects are pervasive, it cannot say anything about the subject matter as a whole, so it disclaims an opinion.\n\nOne of Grizzly's eight licensees will not let the CPA see the sales records its royalties are based on, and no other procedures can provide the evidence. That is a scope limitation, not a misstatement. If the possible effects are material but not pervasive, the CPA gives a qualified opinion; if they are material and pervasive, a disclaimer of opinion. See [Examination Engagements](/aud/attestation-and-review-engagements/attestation-engagements#examination-engagements).",
+      "followups": [
+        "Is a misstatement opinion stated on the schedule or the assertion?",
+        "What level of assurance does an examination aim for?",
+        "Could the licensee's refusal ever lead to an adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01147.mcq-explain-choices": 1,
+    "MCQ-AUD-01147.mcq-concept": 1,
+    "MCQ-AUD-01147.mcq-remember": 1
+  }
+}

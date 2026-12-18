@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01492",
+  "hash": "f33ae2f8d439",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01492.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the termination of the contract with the $20,000 still nonrefundable. When an arrangement fails Step 1, cash the seller receives is a liability until one of three events occurs, and termination with nonrefundable consideration is one of them.\n\n**The contract is terminated, and the $20,000 is nonrefundable.** This is the second of the three events. Once the contract ends and Polar keeps the cash, Polar owes no more support and cannot be asked to give the money back, so the $20,000 becomes revenue.\n\n**Kodiak pays one more monthly invoice.** This would bring Polar's collections to $28,000 of the $192,000 promised (24 months × $8,000). The first event needs all, or substantially all, of the consideration received and no remaining obligation to transfer services. Polar has neither, so the cash stays a liability.\n\n**Polar suspends support but must resume it.** The third event requires that Polar has stopped transferring services and has no obligation to transfer more. An obligation to resume once Kodiak pays means Polar still owes services, so this event has not occurred.\n\n**Polar's support to date is worth far more than the cash.** Ten months of support at $8,000 is $80,000 of work, but the amount of work done is not one of the three events. When an arrangement fails Step 1, performance does not turn cash into revenue; only one of the three events does.\n\n| Event | What it requires | Met by |\n|---|---|---|\n| First | No remaining obligation, substantially all received, nonrefundable | None of the choices |\n| Second | Contract terminated, consideration nonrefundable | Termination |\n| Third | Control transferred, transfers stopped with no obligation to transfer more, nonrefundable | None of the choices |",
+      "followups": [
+        "What if collection became probable during Year 2?",
+        "How should Polar report the $20,000 at year-end?",
+        "Which Step 1 criterion did this arrangement fail?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01492.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when an arrangement never becomes a contract under Step 1. The idea is that cash in hand is not revenue by itself. If the seller cannot expect to collect substantially all of what it is owed, the five-step model does not apply, and the seller waits for an event that makes the cash clearly its own.\n\nThe rule: when an arrangement fails a Step 1 criterion, most often because collection is not probable, consideration received is recognized as revenue only when one of three events has occurred:\n\n1. The seller has no remaining obligation to transfer goods or services, and all, or substantially all, of the consideration has been received and is nonrefundable.\n2. The contract has been terminated, and the consideration received is nonrefundable.\n3. The seller has transferred control of the goods or services the consideration relates to, has stopped transferring and has no obligation to transfer more, and the consideration received is nonrefundable.\n\nUntil then, the consideration is a liability, and the seller keeps reassessing whether the criteria are met.\n\nPolar has collected $20,000 of $192,000 and still owes 14 months of support, so the first event has not occurred. It is still obligated to perform, so the third has not either. Termination of the contract, with the $20,000 kept, is the only choice that meets one of the events. See [Arrangements That Fail Step 1](/bar/technical-accounting-assets-and-revenue/revenue-recognition#arrangements-that-fail-step-1).",
+      "followups": [
+        "What if a valid contract's collectibility later deteriorates?",
+        "Does a refundable deposit ever become revenue here?",
+        "How does Polar record the $20,000 when it is received?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01492.mcq-explain-choices": 1,
+    "MCQ-BAR-01492.mcq-concept": 1
+  }
+}

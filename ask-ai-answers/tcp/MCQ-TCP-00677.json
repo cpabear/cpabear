@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00677",
+  "hash": "e2028ae9ee99",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00677.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,200. Spending bitcoin on a car is a sale of the bitcoin for the car's value, measured against the basis of the half given up.\n\n**$0.** This treats bitcoin as currency, as if Morgan simply paid for the car. Digital assets are property, not currency, and using one to buy goods is a taxable disposition.\n\n**$17,200.** This is the answer. Morgan's basis in the whole bitcoin is $60,000 + $600 = $60,600, so the half given up has a basis of $60,600 / 2 = $30,300. The amount realized is the car's $47,500 value, and the gain is $47,500 - $30,300 = $17,200. Morgan held the bitcoin from March 2025 to August 2027, more than one year, so it is a long-term capital gain.\n\n**$17,500.** This leaves the $600 fee out of basis: $47,500 - $30,000 = $17,500. Basis in a digital asset is the cost in dollars plus fees.\n\n**$34,400.** This is the gain on the whole bitcoin: $95,000 - $60,600 = $34,400. Morgan gave up only half, so only half the value and half the basis count. The half Morgan keeps has a $30,300 basis and no gain until it, too, is disposed of.\n\nThat Morgan will drive the car for personal purposes is there to distract. What Morgan does with the car does not change the gain on the bitcoin given up for it.",
+      "followups": [
+        "What is Morgan's basis in the half still held?",
+        "Would trading the bitcoin for ether also be taxable?",
+        "What if Morgan had held the bitcoin only ten months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00677.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the tax law treats digital assets: as property, not money.\n\nIn plain English, when Morgan hands over bitcoin for a car, the law sees two steps: a sale of the bitcoin for what it is worth, then a purchase of the car. The first step is where the gain comes from, just as if Morgan had sold stock and used the cash.\n\nThe rules the chapter gives:\n\n1. Digital assets such as cryptocurrency are property, and held for investment, they are capital assets.\n2. Basis is the cost in dollars **plus fees**.\n3. Trading one digital asset for another, or using one to buy goods, is a taxable disposition.\n4. A holding period of more than one year gives long-term treatment.\n\nApplied to Morgan:\n\n| Item | Amount |\n|---|---:|\n| Amount realized (value of the car) | $47,500 |\n| Basis of half the bitcoin ($60,600 / 2) | 30,300 |\n| Long-term capital gain | $17,200 |\n\nBecause Morgan gave up only half the bitcoin, only half the basis comes off, and the kept half keeps a $30,300 basis and its March 2025 holding period. That is why the answer is $17,200. See [Three Kinds of Property](/tcp/property-transactions/gains-and-losses-on-asset-disposition#three-kinds-of-property).",
+      "followups": [
+        "Is a bitcoin gain ever taxed at the 28% rate?",
+        "How do brokers report digital asset sales?",
+        "Why must basis be tracked wallet by wallet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00677.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the disposition.** Morgan used bitcoin to buy a car. Using a digital asset to buy goods is a taxable disposition, so there is a gain or loss to measure.\n2. **Find the basis of the whole bitcoin.** Cost plus fees: $60,000 + $600 = $60,600.\n3. **Allocate basis to the part given up.** Morgan transferred half: $60,600 / 2 = $30,300.\n4. **Find the amount realized.** The fair market value of what Morgan received, the car: $47,500. (It matches half the bitcoin's $95,000 value.)\n5. **Compute the gain.** $47,500 - $30,300 = $17,200.\n6. **Set the character.** Held from March 2025 to August 2027, more than one year, so the gain is long-term capital gain.\n\nAnswer: $17,200.\n\nWhen a question disposes of part of a holding, cut the basis in the same proportion before you subtract, and check whether the fee belongs in basis.",
+      "followups": [
+        "What if the dealer's car were worth $45,000 instead?",
+        "Does the half Morgan keeps start a new holding period?",
+        "What if Morgan had sold the bitcoin at a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00677.mcq-explain-choices": 1,
+    "MCQ-TCP-00677.mcq-concept": 1,
+    "MCQ-TCP-00677.mcq-steps": 1
+  }
+}

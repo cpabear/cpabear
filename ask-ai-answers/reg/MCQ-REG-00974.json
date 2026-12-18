@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00974",
+  "hash": "2181816e6f57",
+  "answers": [
+    {
+      "id": "MCQ-REG-00974.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Polar Bank, because Kodiak did not notify it of the PMSI. Polar Bank filed first, and Kodiak's purchase money security interest in inventory did not meet both conditions of the exception that would let it move ahead.\n\n**Polar Bank, because Kodiak did not notify it.** This is the answer. A PMSI in inventory beats an earlier perfected interest only if it is perfected when the debtor receives the goods and the PMSI holder notifies the earlier secured party. Kodiak met the first condition by filing on May 28, but it never sent notice, so the ordinary first-to-file rule decides the case for Polar Bank.\n\n**Polar Bank, because its interest attached first.** The creditor is right but the reason is wrong. Polar Bank's interest in these refrigerators attached under its after-acquired property clause when Panda received them, at the same time as Kodiak's. And the first to attach wins only between two unperfected interests; both of these are perfected.\n\n**Kodiak, because it perfected before Panda received the goods.** Timely perfection is only one of the two conditions for a PMSI in inventory. Without notice to Polar Bank, Kodiak does not get priority.\n\n**Kodiak, because Polar Bank's filing did not describe the refrigerators.** A financing statement covering inventory reaches inventory the debtor acquires later, and Polar Bank's security agreement covered after-acquired inventory. Its interest in the refrigerators was perfected as soon as it attached.\n\nContrast equipment: a PMSI in equipment needs no notice and wins if it is perfected within 20 days after the debtor receives the goods.",
+      "followups": [
+        "What if the refrigerators had been Panda's equipment instead?",
+        "What does Polar Bank get when Panda sells a refrigerator?",
+        "Would notice alone have saved Kodiak without a timely filing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00974.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the priority rules for competing security interests in the same collateral, and the purchase money exception for inventory.\n\nThe idea: when two creditors claim the same goods, Article 9 generally rewards the one that gave public notice first. A seller or lender that finances the very goods in question gets a chance to jump the line, but for inventory it must also warn the earlier lender.\n\nThe rules:\n\n1. Perfected beats unperfected.\n2. Between two perfected interests, the first to file or perfect wins.\n3. Between two unperfected interests, the first to attach wins.\n4. A PMSI in inventory beats an earlier perfected interest if it is perfected when the debtor receives the goods and the PMSI holder notifies the earlier secured party. A PMSI in other goods, such as equipment, wins if it is perfected within 20 days after the debtor receives them.\n\nApplied here: Polar Bank's interest covers after-acquired inventory and was perfected by its January 10 filing, so it reached the refrigerators the moment Panda received them. Kodiak's interest secures the price of the refrigerators, so it is a PMSI, and its May 28 filing perfected it by the time Panda received them on June 1. But Kodiak never notified Polar Bank, so the exception fails, and rule 2 gives Polar Bank priority.\n\nThe full list is in [Priority](/reg/business-law/debtor-creditor-relationships#priority).",
+      "followups": [
+        "Would the result change if Kodiak had notified Polar Bank?",
+        "Can Panda's customers take the refrigerators free of both interests?",
+        "Who wins between two unperfected security interests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00974.mcq-explain-choices": 1,
+    "MCQ-REG-00974.mcq-concept": 1
+  }
+}

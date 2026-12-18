@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00245",
+  "hash": "500b00d71fc9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00245.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,700. A seller that resells in a commercially reasonable manner after the buyer's breach recovers the contract price minus the resale price, plus incidental damages, minus expenses saved because of the breach.\n\n**$6,700.** This uses the $44 market price: ($50 - $44) × 1,000 = $6,000, plus $1,500, minus $800 = $6,700. The market price measure is for a seller that does not resell. Kodiak resold in a commercially reasonable private sale, so the $42 it actually got measures its loss.\n\n**$7,200.** This leaves out the incidental damages: $8,000 - $800 = $7,200. The $1,500 Kodiak spent on storage and a sales commission for the resale are incidental damages, which the seller recovers on top of the price difference.\n\n**$8,700.** This is the answer. Contract price minus resale price: ($50 - $42) × 1,000 = $8,000. Add $1,500 of incidental damages and subtract the $800 of delivery costs Kodiak saved: $8,000 + $1,500 - $800 = $8,700.\n\n**$9,500.** This adds the incidental damages but does not subtract the expenses saved: $8,000 + $1,500 = $9,500. Kodiak no longer had to pay $800 to deliver to Bear. UCC damages are compensatory, so keeping that saving on top of full damages would leave Kodiak better off than if Bear had performed.",
+      "followups": [
+        "What if the resale was not commercially reasonable?",
+        "What if Kodiak had not resold the parts at all?",
+        "When can a seller recover the full contract price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00245.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a seller measures its damages when the buyer repudiates and the seller resells the goods.\n\nThe goal of every UCC remedy is compensation: put the injured party where it would have been had the contract been performed. For a seller left holding goods, that means making up the gap between what the buyer promised to pay and what the goods are worth, adjusting for costs the breach added or removed.\n\nA seller has two ways to measure that gap:\n\n| Measure | When it is used | Formula |\n|---|---|---|\n| Resale | The seller resells in a commercially reasonable manner | Contract price - resale price + incidental damages - expenses saved |\n| Market price | The seller does not resell | Contract price - market price at the time and place of tender + incidental damages - expenses saved |\n\nIncidental damages are the costs the breach caused, such as storing goods and paying a commission to resell them. Expenses saved are costs the seller would have paid to perform but no longer has to, such as delivery to the buyer.\n\nKodiak notified Bear and promptly resold all 1,000 units in a commercially reasonable private sale, so the resale measure applies, and the $44 market price drops out. Contract price $50,000 minus resale price $42,000 is $8,000. The $1,500 of storage and commission is added, and the $800 of delivery costs saved is subtracted, for $8,700. See [Seller's Remedies](/reg/business-law/sales-article-of-the-ucc#sellers-remedies).",
+      "followups": [
+        "Which costs count as incidental damages?",
+        "When may a seller stop goods in transit?",
+        "Must the seller always resell after a buyer's breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00245.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the measure.** Kodiak notified Bear and promptly resold the units in a commercially reasonable private sale, so use the resale price, not the market price.\n2. **Subtract the resale price from the contract price.** ($50 - $42) × 1,000 = $8,000. Or in totals: $50,000 - $42,000 = $8,000.\n3. **Add incidental damages.** The storage and sales commission came from the breach: $8,000 + $1,500 = $9,500.\n4. **Subtract expenses saved.** Kodiak no longer pays $800 to deliver to Bear: $9,500 - $800 = $8,700.\n5. **Answer.** Kodiak recovers $8,700.\n\nOn the exam, when a question gives both a resale price and a market price, check whether the seller actually resold in a commercially reasonable way. If it did, the market price is there to distract.",
+      "followups": [
+        "What if the resale had brought $45 a unit?",
+        "What if Kodiak saved no delivery costs?",
+        "How would the answer change using the market price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00245.mcq-explain-choices": 1,
+    "MCQ-REG-00245.mcq-concept": 1,
+    "MCQ-REG-00245.mcq-steps": 1
+  }
+}

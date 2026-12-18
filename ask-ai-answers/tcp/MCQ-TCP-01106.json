@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01106",
+  "hash": "9114643ea845",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01106.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is July 1, 2026. A revocation needs the consent of shareholders owning more than half the shares, and when it specifies a date on or after the day it is made, it takes effect on that date.\n\n**January 1, 2026.** A revocation can reach back to the first day of the current tax year only if it is made by the 15th day of the third month, March 15 for a calendar-year corporation. Bear filed on April 20, too late for that, and it named a later date in any case.\n\n**April 20, 2026.** This treats the filing like an event that disqualifies the corporation, such as a 101st shareholder or a transfer to an ineligible shareholder, which ends the election the day it happens. A revocation does not take effect on the day it is filed unless it names that day.\n\n**July 1, 2026.** This is the answer. Alex owns 55 of the 100 shares, more than 50%, so his consent alone is enough, and Dana's refusal does not stop the revocation. The revocation names July 1, 2026, a date after the filing, so the election ends then.\n\n**January 1, 2027.** This is the default for a revocation made after March 15 that names no date: it takes effect on the first day of the next tax year. Bear's revocation names a date, and the specified date controls.\n\nBecause the election ends partway through 2026, Bear has an S short year from January 1 through June 30 and a C short year from July 1 through December 31, each with its own return. Choosing January 1, 2027, would have avoided the split year.",
+      "followups": [
+        "How is 2026 income split between the two short years?",
+        "When could Bear elect S status again?",
+        "What if Bear had filed the revocation on March 10?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01106.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a voluntary revocation of an S election takes effect. The idea: shareholders can choose to give up S status, but the Code controls who must agree and from what date, so a revocation cannot be timed after the fact.\n\nThe rules:\n\n- **Consent.** Shareholders owning more than 50% of the shares must consent. Unanimous consent is needed to make an S election, not to revoke one.\n- **Timing.** A revocation made by the 15th day of the third month of the tax year takes effect on the first day of that year. One made later takes effect on the first day of the next year.\n- **A specified date.** Either way, the revocation can instead name a date on or after the day it is made, and it then takes effect on that date.\n\nApplied to Bear: Alex's 55% is enough. The revocation was filed on April 20, after March 15, so without a date it would have taken effect on January 1, 2027. It names July 1, 2026, so the election ends then, splitting 2026 into an S short year and a C short year with a return for each. Ceasing to qualify works differently: it ends the election on the day of the disqualifying event, whether anyone intends it or not.\n\nThe chapter's table of termination events is in [How an Election Ends](/tcp/entity-tax-planning/tax-planning-for-s-corporations#how-an-election-ends).",
+      "followups": [
+        "Why would a corporation choose a mid-year revocation date?",
+        "What if Alex owned exactly 50% of the shares?",
+        "How does excess passive income end an election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01106.mcq-explain-choices": 1,
+    "MCQ-TCP-01106.mcq-concept": 1
+  }
+}

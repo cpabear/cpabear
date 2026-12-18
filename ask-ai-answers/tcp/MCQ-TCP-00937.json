@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00937",
+  "hash": "b70947df8232",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00937.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $90,000. In a complete liquidation, a shareholder treats the distribution as payment for the stock under §331, recognizing capital gain or loss, and takes the property at FMV.\n\n**$0; $90,000.** This disallows Casey's loss. The loss limits in a liquidation (no loss on certain distributions to a related shareholder, and no loss on property contributed to create one) apply to the corporation's losses on the property it distributes. They do not limit a shareholder's loss on her stock.\n\n**$0; $120,000.** This applies §332, under which a parent recognizes no gain or loss and takes the subsidiary's basis in the assets. Section 332 applies only to a corporate shareholder that owns at least 80% of the liquidating corporation's voting power and value. Casey is an individual with 30%.\n\n**$20,000; $90,000.** This is the answer. Casey's amount realized is $40,000 + $90,000 = $130,000, and her stock basis is $150,000, so she has a $20,000 capital loss, long-term because she held the stock for 6 years. Her basis in the equipment is its $90,000 FMV.\n\n**$20,000; $120,000.** This gets the loss right but carries over Grizzly's $120,000 basis in the equipment. A shareholder in a taxable liquidation takes the property at its FMV, as if she had bought it.\n\nGrizzly's $120,000 basis matters only for Grizzly's own loss on distributing the equipment.",
+      "followups": [
+        "Does Grizzly recognize its loss on the equipment?",
+        "What if Casey's stock basis were $100,000?",
+        "How would a mortgage on the equipment change Casey's result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00937.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the shareholder's side of a complete liquidation. The idea: when a corporation liquidates, the shareholder gives up her stock and gets the corporation's assets in return. Tax law treats that as a sale of the stock for whatever she receives.\n\nThe rule (§331): the shareholder recognizes capital gain or loss equal to the FMV of what she receives (cash plus property) minus her stock basis. Her basis in each property received is its FMV. On the other side, the corporation (§336) recognizes gain and loss as if it sold each asset at FMV, with loss limits for related shareholders and for property contributed to create a loss. The one big exception is §332: a corporate parent owning at least 80% of a subsidiary recognizes nothing and takes a carryover basis.\n\nApplied to Casey: she receives $40,000 of cash and equipment worth $90,000, $130,000 in all, for stock with a $150,000 basis. She recognizes a $20,000 capital loss, long-term because she held the stock for 6 years, and takes the equipment at a $90,000 basis. Grizzly's $120,000 basis does not carry over to her, because §332 does not apply to an individual 30% shareholder.\n\nThe chapter's table for both sides of a liquidation is in [Liquidating Distributions](/tcp/entity-tax-compliance/c-corporations#liquidating-distributions).",
+      "followups": [
+        "When is a corporation's liquidation loss disallowed?",
+        "How does a §332 liquidation treat the subsidiary's NOLs?",
+        "What if Casey were a corporation owning 85%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00937.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule.** Casey is an individual, so §331 applies, not §332: the distribution is payment for her stock.\n2. **Compute the amount realized.** $40,000 of cash + $90,000 FMV of the equipment = $130,000.\n3. **Compute gain or loss.** $130,000 - $150,000 stock basis = a $20,000 loss.\n4. **Classify it.** The stock is a capital asset held for 6 years, so the loss is a long-term capital loss.\n5. **Find the equipment's basis.** Its FMV, $90,000. Grizzly's $120,000 basis does not carry over.\n\nThe answer is $20,000; $90,000. On the exam, use FMV everywhere on the shareholder's side, and save the corporation's bases for its own gain or loss.",
+      "followups": [
+        "What if the equipment were worth $130,000?",
+        "When would a parent corporation take a carryover basis?",
+        "Is Casey's loss deductible against her salary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00937.mcq-explain-choices": 1,
+    "MCQ-TCP-00937.mcq-concept": 1,
+    "MCQ-TCP-00937.mcq-steps": 1
+  }
+}

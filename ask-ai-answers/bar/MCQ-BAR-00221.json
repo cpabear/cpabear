@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00221",
+  "hash": "de95538a294c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00221.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 20,000 lamps. A target stated as a percentage of sales behaves like a variable cost, so it comes out of each lamp's contribution margin. Net income of 8% of sales requires pretax income of 8% ÷ (1 - 20%) = 10% of sales, or 10% × $50 = $5 a lamp. That leaves $20 - $5 = $15 of each lamp's $20 contribution margin to cover fixed costs: $300,000 ÷ $15 = 20,000 lamps.\n\n**15,000 lamps.** This is the breakeven volume, $300,000 ÷ $20. It covers fixed costs but earns no profit.\n\n**16,667 lamps.** This applies the 10% pretax target to the $20 contribution margin instead of the $50 price: 10% × $20 = $2, and $300,000 ÷ $18 = 16,667. The target is a percentage of sales, so each lamp must keep 10% of its $50 price, $5.\n\n**18,750 lamps.** This treats the 8% after-tax target as pretax: 8% × $50 = $4, and $300,000 ÷ $16 = 18,750. Tax takes 20% of pretax income, so the pretax target is 8% ÷ 0.80 = 10%.\n\n**20,000 lamps.** This is the answer. To check: sales of 20,000 × $50 = $1,000,000 produce contribution margin of $400,000 and pretax income of $100,000; tax of $20,000 leaves $80,000, which is 8% of sales.\n\nLast year's 17,000 lamps is there to distract. The volume needed depends on price, costs, and the target, not on past sales.",
+      "followups": [
+        "What would the answer be in sales dollars?",
+        "Why subtract the target from the margin instead of adding it?",
+        "What if the target were 10% of sales after tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00221.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests targets stated as a percentage of sales, which the chapter handles differently from fixed-dollar targets.\n\nThe idea: a target such as net income of 8% of sales grows with every unit sold. So it behaves like a variable cost: each lamp must earn its share of profit first, and only what is left over helps cover fixed costs. That is why the target is subtracted from the contribution margin per unit instead of added to fixed costs.\n\nThe rule:\n\nRequired units = Fixed costs ÷ (Contribution margin per unit - Pretax target % × Price)\n\nAn after-tax target is grossed up first: pretax target % = after-tax target % ÷ (1 - tax rate).\n\n| Step | Computation | Result |\n|---|---|---:|\n| Contribution margin per lamp | $50 - $30 | $20 |\n| Pretax target | 8% ÷ 0.80 | 10% of sales |\n| Profit each lamp must keep | 10% × $50 | $5 |\n| Left to cover fixed costs | $20 - $5 | $15 |\n| Required lamps | $300,000 ÷ $15 | 20,000 |\n\nIn sales dollars, the same answer is $300,000 ÷ (40% CM ratio - 10%) = $1,000,000, which is 20,000 lamps at $50. See [Targets Stated as a Percentage of Sales](/bar/business-analysis-prospective/planning-techniques#targets-stated-as-a-percentage-of-sales).",
+      "followups": [
+        "How does this differ from a fixed-dollar profit target?",
+        "What if the target were operating income of 10% of sales?",
+        "Why is the target applied to price, not margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00221.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the contribution margin.** $50 - $30 = $20 a lamp.\n2. **Gross up the target.** 8% ÷ (1 - 20%) = 10% of sales before tax.\n3. **Turn the target into dollars per lamp.** 10% × $50 price = $5 a lamp.\n4. **Find what is left for fixed costs.** $20 - $5 = $15 a lamp.\n5. **Divide fixed costs by it.** $300,000 ÷ $15 = 20,000 lamps.\n6. **Check.** Sales $1,000,000; contribution margin $400,000; pretax income $400,000 - $300,000 = $100,000; tax $20,000; net income $80,000, which is 8% of $1,000,000.\n\nThe answer is 20,000 lamps. Last year's 17,000 lamps does not enter.\n\nOn the exam, apply a percentage-of-sales target to the price, never to the contribution margin, and gross it up for tax first when it is stated after tax.",
+      "followups": [
+        "What if the tax rate were 25%?",
+        "How would I solve this in sales dollars?",
+        "Can a percentage target ever be impossible to reach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00221.mcq-explain-choices": 1,
+    "MCQ-BAR-00221.mcq-concept": 1,
+    "MCQ-BAR-00221.mcq-steps": 1
+  }
+}

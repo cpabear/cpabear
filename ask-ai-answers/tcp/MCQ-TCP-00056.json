@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00056",
+  "hash": "000fbbc19856",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00056.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000: wages of $96,000, the $12,000 bonus, $68,000 of business profit, and the $4,000 estimated fund distribution.\n\n**$160,000.** This annualizes the business profit: $44,000 × 12 ÷ 11 = $48,000. Annualizing suits income that arrives evenly, like a salary. Hayden's business expects $30,000 of December receipts and $6,000 of December expenses, so its December looks nothing like an average month, and the projection uses the actual pattern: $44,000 + $30,000 - $6,000 = $68,000.\n\n**$172,000.** This takes wages from the November pay stub, $88,000, and stops there. The December 31 paycheck of $8,000 is a known event before year end, so wages are $96,000.\n\n**$176,000.** This leaves out the $4,000 capital gain distribution because it is only an estimate. A fund's estimated distribution is exactly the kind of judgment item a projection includes and flags, rather than drops.\n\n**$180,000.** This is the answer: $96,000 + $12,000 + $68,000 + $4,000 = $180,000.\n\nHayden's 2025 total income of $165,000 is there to distract. Last year's figure matters for the estimated tax safe harbor, but a projection of this year is built from this year's data and events.",
+      "followups": [
+        "Why can a salary be annualized but not business income?",
+        "How should a projection handle a K-1 that arrives late?",
+        "Should the December bonus be flagged as a judgment item?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00056.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a year-end projection is built. A projection is a draft of this year's return prepared while there is still time to act, and each line comes from three layers:\n\n1. **Year-to-date data**: pay stubs, statements, and the business books through the latest month.\n2. **Known events** through December 31: remaining paychecks, a scheduled bonus, expected receipts and payments.\n3. **Judgment items**: amounts not yet fixed, such as a fund's estimated capital gain distribution, included and flagged as estimates.\n\nItems that arrive evenly can be annualized; lumpy items need their actual pattern.\n\n| Line | Year to date | Through December 31 | Projection |\n|---|---:|---|---:|\n| Wages | $88,000 | December paycheck, $8,000 | $96,000 |\n| Bonus | 0 | Paid December 20 | 12,000 |\n| Business profit | 44,000 | $30,000 receipts less $6,000 expenses | 68,000 |\n| Fund distribution | 0 | Estimate, flagged | 4,000 |\n| Total income | | | $180,000 |\n\nHayden's salary is even, but the business is not: a December with $30,000 coming in is far from an average month, so annualizing the $44,000 would understate it. The 2025 total income is not an input to this year's projection. See [Building the Projection](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#building-the-projection).",
+      "followups": [
+        "What makes a projection fragile?",
+        "How far should a projection look into next year?",
+        "Where does pass-through income come from before the K-1 arrives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00056.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Wages.** Year-to-date $88,000 plus the December 31 paycheck of $8,000 = $96,000.\n2. **Bonus.** Scheduled for December 20, a known event: $12,000.\n3. **Business profit.** The business is lumpy, so build December from what Hayden expects rather than annualizing: $44,000 + $30,000 - $6,000 = $68,000.\n4. **Fund distribution.** Include the announced $4,000 estimate and flag it as a judgment item.\n5. **Set aside last year.** The $165,000 for 2025 is not part of the 2026 projection.\n6. **Add.** $96,000 + $12,000 + $68,000 + $4,000 = $180,000.\n\nAnswer: $180,000.\n\nOn the exam, check each line for what is still to come between the data's cutoff date and December 31. Each distractor here drops one of those pieces.",
+      "followups": [
+        "What if the fund later cut its estimate to $1,000?",
+        "Would annualizing ever suit business income?",
+        "How should a projection treat a bonus not yet set?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00056.mcq-explain-choices": 1,
+    "MCQ-TCP-00056.mcq-concept": 1,
+    "MCQ-TCP-00056.mcq-steps": 1
+  }
+}

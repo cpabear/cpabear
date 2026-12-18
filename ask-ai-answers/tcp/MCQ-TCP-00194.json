@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00194",
+  "hash": "84005c9cb708",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00194.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. The expenses that support a tax-free 529 distribution are the student's qualified expenses, less tax-free scholarships and less the expenses used to figure an education credit.\n\n**$9,000.** This is the answer. Qualified expenses are $12,000 of tuition and fees plus $6,000 of room and board for a full-time student, $18,000. Subtract the $5,000 scholarship and the $4,000 of tuition that supports the full AOTC: $18,000 - $5,000 - $4,000 = $9,000.\n\n**$13,000.** This subtracts the scholarship but not the $4,000 of tuition behind the AOTC: $18,000 - $5,000 = $13,000. The same expenses cannot support both the credit and a tax-free 529 distribution.\n\n**$14,000.** This subtracts the AOTC expenses but not the $5,000 tax-free scholarship: $18,000 - $4,000 = $14,000. A tax-free scholarship also reduces the expenses available for a tax-free 529 distribution.\n\n**$18,000.** This counts all of the costs and subtracts neither the scholarship nor the credit expenses.\n\nThe $9,000 is the last $3,000 of tuition ($12,000 - $5,000 - $4,000) plus the $6,000 of room and board, which never counts for the AOTC and is usually the first thing to pay from a 529.",
+      "followups": [
+        "Why does the full AOTC need $4,000 of expenses?",
+        "What if Morgan's son were enrolled less than half-time?",
+        "Can room and board ever count toward the AOTC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00194.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to coordinate a 529 plan with the American opportunity tax credit: the same dollars of expense cannot be used twice.\n\nIn plain English, a tax-free 529 distribution and an education credit are two tax benefits for the same college bill, and each dollar of expense can earn only one of them. A tax-free scholarship has already paid its share tax-free, so those dollars cannot back either. The planning move is to pay enough tuition from other money to earn the full credit, and pay the rest, especially room and board, from the 529.\n\nThe rule from the chapter: expenses that support a tax-free 529 distribution are the student's qualified expenses (including room and board for a student enrolled at least half-time), less tax-free scholarships, less the expenses used to figure an education credit. The full $2,500 AOTC takes $4,000 of expenses (100% of the first $2,000 and 25% of the next $2,000), and room and board never counts for the AOTC.\n\n| Morgan's son, 2026 | Amount |\n|---|---:|\n| Tuition and required fees | $12,000 |\n| Room and board (within cost of attendance) | 6,000 |\n| Qualified expenses for the 529 | $18,000 |\n| Less tax-free scholarship | (5,000) |\n| Less tuition used for the full AOTC | (4,000) |\n| Largest tax-free 529 distribution | $9,000 |\n\nSo the answer is $9,000. See [Coordinating 529 Plans with Education Credits](/tcp/personal-financial-planning/#coordinating-529-plans-with-education-credits).",
+      "followups": [
+        "How is the AOTC's $2,500 maximum computed?",
+        "What identification does the AOTC require starting in 2026?",
+        "How much of the AOTC is refundable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00194.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the 529-qualified expenses.** Tuition and fees $12,000 plus room and board $6,000 for a full-time student: $18,000.\n2. **Subtract the tax-free scholarship.** $18,000 - $5,000 = $13,000.\n3. **Find the expenses the full AOTC needs.** $4,000: 100% of the first $2,000 plus 25% of the next $2,000 gives $2,000 + $500 = $2,500.\n4. **Check that enough tuition is left for the credit.** Tuition after the scholarship is $12,000 - $5,000 = $7,000, more than $4,000. Room and board cannot be used for the AOTC.\n5. **Subtract the credit expenses.** $13,000 - $4,000 = $9,000.\n6. **See what the 529 pays.** $3,000 of remaining tuition and the $6,000 of room and board.\n\nAnswer: $9,000.\n\nExam tip: make two subtractions every time. Scholarships and the expenses behind a credit both come out before the 529 gets its share.",
+      "followups": [
+        "What if the scholarship had been $10,000?",
+        "Why pay room and board from the 529 first?",
+        "What if Morgan claimed no education credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00194.mcq-explain-choices": 1,
+    "MCQ-TCP-00194.mcq-concept": 1,
+    "MCQ-TCP-00194.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00223",
+  "hash": "34cb48c8f402",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00223.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $160,000. Remove the one-time gain, annualize the nine months, then apply 5%: ($3,000,000 - $600,000) ÷ 9 × 12 = $3,200,000, and 5% × $3,200,000 = $160,000.\n\n**$120,000.** This removes the gain but stops there: 5% × $2,400,000 = $120,000. That figure covers only nine months, and materiality should reflect a full year.\n\n**$150,000.** This applies 5% to the reported $3,000,000 for nine months, skipping both adjustments. It keeps a gain the auditor decided to exclude and leaves out three months of income.\n\n**$160,000.** This is the answer. Pretax income without the gain is $3,000,000 - $600,000 = $2,400,000 for nine months. Polar's business is not seasonal, so the remaining three months should look like the first nine: $2,400,000 ÷ 9 × 12 = $3,200,000 for a full year, and 5% of that is $160,000.\n\n**$200,000.** This annualizes the reported $3,000,000 with the gain still in it: $3,000,000 ÷ 9 × 12 = $4,000,000, and 5% is $200,000. Scaling the gain by 12/9 assumes another $200,000 of gain in the last three months, when the building was sold once, in March.\n\nThe $45,000,000 of revenue is there to distract. The auditor chose pretax income as the benchmark, so revenue is not used.",
+      "followups": [
+        "What if Polar's business were seasonal?",
+        "Could the auditor use the budget instead of annualizing?",
+        "Would the gain stay in if Polar sold buildings every year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00223.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second half of setting materiality: choosing the figure the percentage is applied to. Materiality is set during planning, before the year's results are final, so the auditor works from the relevant data it has (prior years, the year to date, budgets), adjusted so the figure reflects what users will focus on.\n\nTwo adjustments come up often:\n\n- **Annualizing.** When results cover only part of the year, the auditor scales them to a full year, or uses the budget, because materiality is for the full-year statements. For a business that is not seasonal, nine months × 12/9 gives a fair estimate.\n- **Normalizing.** When an unusual event makes earnings exceptionally high or low, the auditor may use a figure that leaves it out, such as pretax income excluding a one-time item, or an average of recent years.\n\nPolar needs both. The $600,000 gain on the building sale is a one-time item, so it comes out first: $3,000,000 - $600,000 = $2,400,000. Then the nine months are annualized: $2,400,000 ÷ 9 × 12 = $3,200,000. The order matters, because annualizing first would scale up the one-time gain as if more of it were coming.\n\nOverall materiality is 5% × $3,200,000 = $160,000, the answer. See [Normalized and Annualized Benchmarks](/aud/audit-planning-and-risk-assessment/materiality#normalized-and-annualized-benchmarks).",
+      "followups": [
+        "When would an average of recent years work better?",
+        "What if a one-time loss had cut income instead?",
+        "Does materiality change once full-year results arrive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00223.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the benchmark the auditor chose.** Pretax income for the nine months ended September 30: $3,000,000.\n2. **Remove the one-time item.** The $600,000 gain on the building sale will not recur: $3,000,000 - $600,000 = $2,400,000 for nine months.\n3. **Annualize.** Polar's business is not seasonal, so scale nine months to twelve: $2,400,000 ÷ 9 × 12 = $3,200,000.\n4. **Apply the percentage.** 5% × $3,200,000 = $160,000.\n\nThe revenue of $45,000,000 plays no part, since the benchmark is pretax income.\n\nOn the exam, take out the one-time item before you annualize. Annualizing $3,000,000 first gives $4,000,000, which carries a third more of the gain into the full-year figure ($600,000 × 12/9 = $800,000) and leads to the $200,000 distractor.",
+      "followups": [
+        "How would seasonal sales change the annualizing step?",
+        "When does revenue replace pretax income as the benchmark?",
+        "What happens if actual income later differs from $3,200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00223.mcq-explain-choices": 1,
+    "MCQ-AUD-00223.mcq-concept": 1,
+    "MCQ-AUD-00223.mcq-steps": 1
+  }
+}

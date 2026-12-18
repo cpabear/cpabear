@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01216",
+  "hash": "226b5ee1d97e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01216.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $159,708. A note is recorded at the present value of its payments at the market rate, and five equal payments at the end of each year are an ordinary annuity.\n\n**$136,117.** This treats the five payments as a single $200,000 sum due at the end of Year 5: $200,000 × 0.680583. Only the last payment waits five years. The first comes after one year, so it is worth more today. The ordinary annuity factor discounts each payment for its own period in one step.\n\n**$159,708.** This is the answer: $40,000 × 3.992710 = $159,708. The payments are equal, the rate is constant, and each falls on December 31, at the end of its year, so the ordinary annuity factor fits exactly. This is the cash Bear receives and the note's starting carrying amount.\n\n**$172,485.** This uses the annuity due factor: $40,000 × 4.312127. An annuity due has each payment at the start of a period, so the first one would be paid on January 1, Year 1, the day of the loan. Bear's first payment is December 31, Year 1, so the annuity due factor overstates the value by a year of interest (4.312127 is 3.992710 × 1.08).\n\n**$200,000.** This is the sum of the payments, with no discounting. Each payment includes interest for the time the bank waits for it, so the total overstates the debt by the $40,292 of interest Bear will recognize over the five years.\n\nThe equipment's eight-year useful life is extra information: it drives depreciation, not the note.",
+      "followups": [
+        "How much of the Year 1 payment is interest?",
+        "What if the payments were due each January 1?",
+        "How would Bear split the note between current and noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01216.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the idea the whole chapter rests on: debt is recorded at the present value of the cash it requires, not at the sum of the payments.\n\nA dollar paid in the future costs less today than a dollar paid now, because the lender could earn a return in the meantime. So a bank that gives Bear cash today for five future payments will lend only the present value of those payments at the market rate. The chapter gives two building blocks:\n\n- **Single sum:** one payment, such as a bond's face amount, discounted with the present value of $1 factor.\n- **Ordinary annuity:** a series of equal payments at the end of each period, discounted with the annuity factor.\n\nBear's payments are equal, $40,000 each, and fall at the end of each year for five years, so they are an ordinary annuity. At 8%, the factor is 3.992710, and $40,000 × 3.992710 = $159,708. That is the cash Bear receives and the amount it records as notes payable. The rest of the $200,000 Bear will pay, $40,292, is interest, recognized over the five years as the balance is paid down.\n\nThe annuity due factor would apply only if each payment came at the start of a period, and the single-sum factor only to one payment. The chapter's [Time Value of Money Review](/far/liabilities/long-term-liabilities-and-bonds#time-value-of-money-review) sets out both formulas, and [Installment Notes](/far/liabilities/long-term-liabilities-and-bonds#installment-notes) shows how each payment then splits into interest and principal.",
+      "followups": [
+        "When would the annuity due factor be the right one?",
+        "How is a bond's price built from these two factors?",
+        "What interest expense does Bear report for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01216.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the cash flows.** Five payments of $40,000, each on December 31, Year 1 through Year 5.\n2. **Classify them.** Equal payments at the end of each period are an ordinary annuity.\n3. **Pick the rate and periods.** The market rate is 8%, and there are five annual periods, so use the 8%, five-period ordinary annuity factor, 3.992710.\n4. **Discount.** $40,000 × 3.992710 = $159,708.\n5. **Record the note.** Bear debits cash and credits notes payable for $159,708. The other $40,292 of the $200,000 total is future interest.\n\nThe note is recorded at $159,708. On the exam, check when the first payment falls before choosing between the ordinary annuity and annuity due factors.",
+      "followups": [
+        "What is the note's carrying amount after the first payment?",
+        "How would the answer change at a 10% market rate?",
+        "Why does the equipment's useful life not matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01216.mcq-explain-choices": 1,
+    "MCQ-FAR-01216.mcq-concept": 1,
+    "MCQ-FAR-01216.mcq-steps": 1
+  }
+}

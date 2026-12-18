@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00495",
+  "hash": "4f1833dba0e2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00495.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $84,000. Payroll of employees who work directly on internal-use software is capitalized during the application development stage, April 1 to October 1, to the extent of the time they spend on the project: the programmer's coding, $60,000, plus the half of the systems analyst's salary spent testing, $48,000 × 50% = $24,000.\n\n**$84,000.** This is the answer: only direct work on the system, inside the application development stage.\n\n**$89,000.** This adds the trainer's $5,000. Training is always expensed, and this training also came in October, after the system was ready for its intended use.\n\n**$108,000.** This capitalizes all of the analyst's $48,000: $60,000 + $48,000 = $108,000. Payroll is capitalized only to the extent of the time an employee spends directly on the project, and she spent half her time on unrelated work.\n\n**$114,000.** This adds the programmer's $30,000 for January through March: $84,000 + $30,000 = $114,000. Evaluating alternative technologies is preliminary project stage work, expensed even though the same programmer later codes the system.\n\nThe IT director's $150,000 is in no choice. Managing all of Polar's IT operations is general oversight, not direct work on the project, so it is expensed.",
+      "followups": [
+        "Would payroll-related costs like benefits be capitalized too?",
+        "When does Polar start amortizing the system?",
+        "How would interest during development be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00495.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how payroll is capitalized for internal-use software. Payroll is one of the three qualifying kinds of cost, but two limits apply: the work must fall in the application development stage, and only the time spent directly on the project counts.\n\nThe rule: during the application development stage, payroll and payroll-related costs of employees who work directly on the project are capitalized, to the extent of the time they spend on it. The stage runs from the funding commitment, once the preliminary stage is complete, until the software is ready for its intended use. Training is always expensed, and so are general and administrative costs.\n\n| Employee | Work and timing | Capitalized |\n|---|---|--:|\n| Programmer, January through March | Evaluating technologies, preliminary stage | $0 |\n| Programmer, April through September | Coding, application development | $60,000 |\n| Systems analyst, April through September | Half testing the system, half unrelated | $24,000 |\n| Trainer, October | Training, after the system was ready | $0 |\n| IT director | General management of all IT operations | $0 |\n| Total | | $84,000 |\n\nPolar's window runs from April 1, when management committed to funding, to October 1, when the system was ready for its intended use. See [Which Costs Are Capitalized](/bar/technical-accounting-assets-and-revenue/internally-developed-software#which-costs-are-capitalized).",
+      "followups": [
+        "Is outside consultants' work capitalized the same way?",
+        "What if management had committed to funding on March 1?",
+        "Why is the IT director's salary expensed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00495.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the window.** The application development stage runs from April 1, when management committed to funding, to October 1, when the system was ready for its intended use.\n2. **Programmer, January through March.** Evaluating technologies is preliminary stage work: $0.\n3. **Programmer, April through September.** Coding inside the window: $60,000.\n4. **Systems analyst.** Only her time on the system counts: $48,000 × 50% = $24,000.\n5. **Trainer.** Training is always expensed, and it came after October 1: $0.\n6. **IT director.** General oversight of all IT operations, not direct work on the project: $0.\n7. **Add.** $60,000 + $24,000 = $84,000.\n\nThe answer is $84,000.\n\nOn the exam, split each person's pay by both period and task before you add anything.",
+      "followups": [
+        "How much of the payroll does Polar expense?",
+        "What entry records the capitalized payroll?",
+        "What if the trainer had worked in September?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00495.mcq-explain-choices": 1,
+    "MCQ-BAR-00495.mcq-concept": 1,
+    "MCQ-BAR-00495.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01010",
+  "hash": "7535751bbf65",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01010.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Tier 2, Risk Informed; Tier 3, Repeatable.\" CSF 2.0 describes how each Tier handles supplier risk and shares cybersecurity information, and Kodiak's two practices match different Tier descriptions.\n\n**Tier 1, Partial; Tier 3, Repeatable.** The second half is right: threat reports go to every department on a regular schedule, which is routine sharing throughout the organization. The first half is wrong. At Tier 1 an organization is generally unaware of the risks its suppliers bring. Kodiak knows its payroll processor could expose it to attack and discusses the risk, so it is aware. The mistake is to equate inaction with unawareness.\n\n**Tier 2, Risk Informed; Tier 2, Risk Informed.** The first half is right, but at Tier 2 information is shared informally. Reports sent to every department on a schedule are routine, organization-wide sharing, which is Tier 3. The mistake is to place both practices at one Tier because one of them is at Tier 2.\n\n**Tier 2, Risk Informed; Tier 3, Repeatable.** This is the answer. Kodiak is aware of the supplier risk but does not act on it consistently or formally, the Tier 2 description. Its sharing is routine throughout the organization, the Tier 3 description.\n\n**Tier 3, Repeatable; Tier 4, Adaptive.** Both halves are too high. Tier 3 supplier practices act on the risk formally, through written agreements that set baseline requirements, governance bodies such as risk councils, and policies the organization monitors; Kodiak has no written requirements. Tier 4 sharing is constant and reaches authorized third parties; Kodiak shares nothing outside the company.\n\nThe 150 employees are background. Size does not set a Tier.",
+      "followups": [
+        "What supplier practices would move Kodiak to Tier 3?",
+        "What does Tier 4 information sharing look like?",
+        "Which CSF Function covers supply chain risk management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01010.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the fuller Tier descriptions in CSF 2.0, using two practices that are easy to observe: how an organization handles supplier risk and how it shares cybersecurity information.\n\n**The idea.** The one-phrase Tier summaries can be hard to apply. CSF 2.0 describes each Tier along two lines, cybersecurity risk governance and cybersecurity risk management, and two parts of the management description give concrete clues: whether the organization does anything formal about its suppliers' risks, and how widely it passes cybersecurity information around.\n\n**The rule.**\n\n| Tier | Sharing information | Supplier risk |\n|---|---|---|\n| 1 Partial | May have no internal process | Generally unaware |\n| 2 Risk Informed | Shared informally | Aware, but no consistent or formal action |\n| 3 Repeatable | Routinely shared throughout the organization | Formal action: written agreements, risk councils, monitored policies |\n| 4 Adaptive | Constantly shared, including with authorized third parties | Real-time or near real-time information, acted on consistently |\n\n**Applied here.** Kodiak knows its payroll processor is a risk and talks about it, but it has no written requirements and acts inconsistently: aware without formal action, Tier 2. Its scheduled threat reports to every department are routine internal sharing, Tier 3; nothing goes to outside parties, so it is not Tier 4. Written security requirements in the processor's contract and a body that reviews key suppliers would bring its supplier practices to Tier 3.\n\nSee [Supplier Risk and Information Sharing Across the Tiers](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#supplier-risk-and-information-sharing-across-the-tiers) for a worked example.",
+      "followups": [
+        "What is the difference between risk governance and risk management?",
+        "How might an organization at Tier 1 share information?",
+        "Why does CSF 2.0 put supply chain risk in Govern?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01010.mcq-explain-choices": 1,
+    "MCQ-ISC-01010.mcq-concept": 1
+  }
+}

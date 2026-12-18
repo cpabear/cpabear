@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01353",
+  "hash": "80c5a1f3049a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01353.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $841,680. The fair value of a liability is the price to transfer it, and that price reflects the entity's own nonperformance risk, which is assumed to be the same before and after the transfer.\n\n**$841,680.** This is the answer. With no quoted price, Bear measures the note from the view of a market participant that holds it as an asset. That holder would discount the $1,000,000 payment at 9%, the rate that reflects Bear's credit standing: $1,000,000 × 0.841680 = $841,680.\n\n**$889,996.** This discounts at 6%, the rate of the stronger company that would take on the note. The transfer assumes nonperformance risk does not change, so the transferee's better credit is ignored and Bear's own credit risk is used.\n\n**$924,556.** This discounts at the 4% risk-free rate. That leaves out nonperformance risk, the risk that the note will not be paid, which includes Bear's own credit risk and is part of the fair value of every liability.\n\n**$1,000,000.** This is the amount due at maturity, a settlement amount. Fair value is a transfer price at the measurement date, so the future payment must be discounted to a present value.\n\n| Rate | What it reflects | Use it? |\n|---|---|---|\n| 4% | Time value only | No |\n| 6% | The transferee's credit | No |\n| 9% | Bear's own credit | Yes |",
+      "followups": [
+        "What if investors actively traded the note at a quoted price?",
+        "Why does own credit risk stay the same after transfer?",
+        "How does a call price affect a liability's fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01353.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to measure the fair value of a liability.\n\nThe idea: a liability's fair value is not what it would cost to pay the creditor off. It is what Bear would pay a market participant to take the liability over, with the liability staying outstanding and the new obligor having to pay it. Because the payment might not be made, that price reflects nonperformance risk, the risk that the obligation will not be paid, including Bear's own credit risk.\n\nThe rule has two parts. First, nonperformance risk is assumed to be the same before and after the transfer, so the credit standing of whoever takes on the liability is irrelevant. Second, because liabilities are rarely transferred, Bear measures the note from the perspective of a market participant that holds the identical item as an asset. It uses a quoted price for the identical item in an active market if one exists, other observable inputs next, and otherwise a valuation technique such as present value.\n\nApplied here: no quoted price exists, so Bear uses present value. The holder would discount the $1,000,000 payment at 9%, the rate that reflects Bear's credit, giving $1,000,000 × 0.841680 = $841,680. Polar's 6% rate and the 4% risk-free rate do not reflect Bear's nonperformance risk.\n\nSee [The Fair Value of a Liability](/far/special-topics-and-transactions/fair-value-measurement#the-fair-value-of-a-liability).",
+      "followups": [
+        "Does highest and best use apply to liabilities?",
+        "How are own-credit changes reported under the fair value option?",
+        "When is a liability's fair value a Level 1 measurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01353.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify what is measured.** A note payable: fair value is the price to transfer it, not the $1,000,000 paid at maturity.\n2. **Look for a quoted price.** None exists for the note or a similar item, so use a present value technique from the holder's perspective.\n3. **Pick the rate.** Use 9%, which reflects Bear's own credit risk. Drop 6% (the transferee's credit) and 4% (no nonperformance risk).\n4. **Pick the factor.** Two years remain, from December 31, Year 2, to December 31, Year 4: 0.841680.\n5. **Compute.** $1,000,000 × 0.841680 = $841,680.\n\nFair value is $841,680. On the exam, ask whose credit risk a rate reflects before you use it: for a liability, it is always the entity's own.",
+      "followups": [
+        "What if Bear's credit rating fell during Year 3?",
+        "How would a quoted price of 96 change the answer?",
+        "Why isn't the 4% risk-free rate used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01353.mcq-explain-choices": 1,
+    "MCQ-FAR-01353.mcq-concept": 1,
+    "MCQ-FAR-01353.mcq-steps": 1
+  }
+}

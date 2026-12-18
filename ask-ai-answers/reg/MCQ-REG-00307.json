@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00307",
+  "hash": "f8ba9caf027c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00307.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000. The car loss is not deductible, the boat gain is a taxable capital gain, and after netting, $3,000 of the net capital loss is deducted this year.\n\n**$2,000.** This is the answer. The capital items that count: the $4,000 boat gain and the $9,000 stock loss, all long-term, net to $4,000 - $9,000 = a $5,000 net capital loss. Taylor deducts $3,000 against ordinary income and carries $5,000 - $3,000 = $2,000 forward as a long-term capital loss, with no expiration.\n\n**$5,000.** This is the full net capital loss, carried forward with nothing deducted this year. Taylor first deducts $3,000 of it against ordinary income, so only $2,000 is left to carry.\n\n**$6,000.** This leaves out the boat's gain: $9,000 - $3,000 = $6,000. A gain on personal-use property is a taxable capital gain, and it offsets the stock loss.\n\n**$14,000.** This brings the $12,000 car loss into the netting: $12,000 + $9,000 - $4,000 = $17,000, and $17,000 - $3,000 = $14,000. A loss on personal-use property is not deductible and never enters the netting.\n\nThe car and the boat look alike, both personal-use property held more than a year, which is exactly why the question pairs them: one has a gain and one a loss, and the two are treated differently.",
+      "followups": [
+        "Is the $2,000 carryforward short-term or long-term?",
+        "What if Taylor had sold the car at a gain?",
+        "Would the boat gain be taxed at 28% as a collectible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00307.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Personal-use property gets one-way treatment. A car, boat, home, furniture, or jewelry that a taxpayer uses personally is a capital asset, so a **gain** on selling it is a taxable capital gain. A **loss** on selling it is not deductible, because the decline in value comes from personal use rather than from an investment. The chapter notes that this asymmetry appears often on the exam.\n\nIt decides which of Taylor's items enter the netting:\n\n| Item | Treatment | In the netting? |\n|---|---|---|\n| Personal car, $12,000 loss | Nondeductible | No |\n| Personal boat, $4,000 gain | Taxable capital gain | Yes |\n| Investment stock, $9,000 loss | Capital loss | Yes |\n\nAll three were held more than a year, so the two items that count are long-term: $4,000 - $9,000 = a $5,000 net capital loss. An individual deducts up to $3,000 of a net capital loss against ordinary income each year, and the remaining $2,000 carries forward as a long-term capital loss, with no expiration.\n\nSo the car never touches the computation, while the boat's gain shrinks the stock loss. That leaves the $2,000 carryforward. See [Personal-Use Property](/reg/property-transactions/gains-and-losses#personal-use-property).",
+      "followups": [
+        "Is a loss on selling a personal residence deductible?",
+        "What are the other losses in the WRaP mnemonic?",
+        "What if the stock had been held only six months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00307.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Drop the nondeductible loss.** The car is personal-use property, so its $12,000 loss is out.\n2. **Keep the personal-use gain.** The boat's $4,000 gain is a taxable capital gain.\n3. **Net the capital items.** All were held more than a year, so both are long-term: $4,000 - $9,000 = a $5,000 net capital loss.\n4. **Apply the $3,000 limit.** Taylor, who is single, deducts $3,000 against ordinary income.\n5. **Carry forward the rest.** $5,000 - $3,000 = $2,000, as a long-term capital loss.\n\nThe answer is $2,000. Before netting, sort personal-use items by sign: their gains go in, and their losses come out.",
+      "followups": [
+        "How much does Taylor deduct against ordinary income this year?",
+        "What if the boat had sold at a $10,000 gain?",
+        "Does the carryforward expire if unused?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00307.mcq-explain-choices": 1,
+    "MCQ-REG-00307.mcq-concept": 1,
+    "MCQ-REG-00307.mcq-steps": 1
+  }
+}

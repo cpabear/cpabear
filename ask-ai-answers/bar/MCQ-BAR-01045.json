@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01045",
+  "hash": "016267061a03",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01045.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800,000. The funds recorded nothing for the donated land, because no current financial resources changed hands, but government-wide Polar records the land at its $400,000 acquisition value and reports the same amount as revenue, so the donation is added.\n\n**$1,000,000.** This subtracts the donation: $1,200,000 + $500,000 - $300,000 - $400,000. That is how bond proceeds are handled, because borrowed money brings a liability with it. A donated asset brings no liability, so it increases net position.\n\n**$1,400,000.** This makes only the capital outlay and depreciation adjustments: $1,200,000 + $500,000 - $300,000. It leaves the land out because the funds recorded nothing, but that is exactly why it is a reconciling item: government-wide, Polar reports the land as a capital asset and $400,000 of capital grants and contributions.\n\n**$1,650,000.** This adds the land at the developer's cost: $1,400,000 + $250,000. A donated capital asset is measured at its acquisition value on the date the government receives it, $400,000. What the donor paid does not matter, so the $250,000 is there to distract.\n\n**$1,800,000.** This is the answer: $1,200,000 + $500,000 capital outlay - $300,000 depreciation + $400,000 donated land = $1,800,000. Land is not depreciated, so the donation needs no depreciation adjustment.",
+      "followups": [
+        "What if the developer had donated streets instead of land?",
+        "Does the donated land appear in the balance sheet reconciliation too?",
+        "Which function reports the capital grants and contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01045.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a donated capital asset reaches the government-wide statements when the funds never see it.\n\nGovernmental funds track current financial resources. When a developer deeds land to Polar County, no cash or other spendable resource comes in or goes out, so the funds record nothing. The government-wide statements track all economic resources, and the county now controls land it will use to provide services, so it records the asset.\n\nThe rule: a donated capital asset is measured at its **acquisition value**, the price that would be paid to acquire an asset with equivalent service potential in an orderly market transaction on the date the government receives it. The donor's cost does not matter. The same amount is reported as revenue in the statement of activities, normally as capital grants and contributions of the function that will use the asset. The asset is then depreciated like any other, unless it is land.\n\nThe conversion worksheet records:\n\n```journal\nDr. Capital Assets (Land)[a] 400,000\nCr. Capital Grants and Contributions[r] 400,000\n```\n\nBecause the revenue never appeared in the funds, it is added to the net change in fund balances. With the usual adjustments, adding back $500,000 of capital outlay and subtracting $300,000 of depreciation, the change in net position is $1,200,000 + $500,000 - $300,000 + $400,000 = $1,800,000. See [Donated Capital Assets](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#donated-capital-assets).",
+      "followups": [
+        "What if the land were worth less than the developer paid?",
+        "How would a donated building be depreciated afterward?",
+        "Why does a donation increase net position but bond proceeds don't?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01045.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the funds.** Net change in fund balances: $1,200,000.\n2. **Add back capital outlay.** $1,200,000 + $500,000 = $1,700,000.\n3. **Subtract depreciation.** $1,700,000 - $300,000 = $1,400,000.\n4. **Measure the donation.** Use the acquisition value when the county accepted the land, $400,000, not the developer's $250,000 cost.\n5. **Add the donation.** The funds recorded nothing, but government-wide it is revenue: $1,400,000 + $400,000 = $1,800,000.\n6. **Check for depreciation on the donation.** Land is not depreciated, so nothing more is needed.\n\nThe answer is $1,800,000.\n\nOn the exam, watch for items the funds never record because no cash moved. A donated asset adds its acquisition value to the change in net position, while a scrapped or demolished asset subtracts its book value.",
+      "followups": [
+        "What if the donation were a building with a 40-year life?",
+        "How does the worksheet record the donated land?",
+        "Is the land added at acquisition value in later years too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01045.mcq-explain-choices": 1,
+    "MCQ-BAR-01045.mcq-concept": 1,
+    "MCQ-BAR-01045.mcq-steps": 1
+  }
+}

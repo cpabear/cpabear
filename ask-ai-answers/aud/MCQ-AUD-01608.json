@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01608",
+  "hash": "a22fc5267c15",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01608.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask Polar to recount the raw materials area before relying on its count. Management takes the count and the auditor observes it, and frequent disagreements between test counts and tags mean the count in that area cannot be relied on as it stands.\n\n**Ask Polar to recount the area.** This is the answer. Nine of 25 test counts disagreeing, in both directions, is not an isolated slip. It suggests the count teams in the raw materials area made errors in items the auditor never tested. The auditor asks management to recount the area, observes the recount, and makes new test counts before concluding that the final records reflect the count.\n\n**Have the nine items recounted and accept the rest.** This is the right response to a single disagreement: recount the item and correct the tag. With this many differences, though, the untested items in the area are likely wrong too, so fixing only the tested ones leaves errors in the final listing.\n\n**Take over the area's count.** The auditor observes the count; the auditor does not take the inventory. Responsibility for the count and the inventory records belongs to management, and taking over the count would put the auditor in management's place.\n\n**Qualify the opinion.** A qualified opinion for a scope limitation comes only when the auditor cannot obtain sufficient appropriate evidence. Polar can simply recount the area, so there is no scope limitation.\n\nThe two small differences elsewhere in the warehouse are handled the usual way: recount those items and correct the tags. Polar's perpetual records and prenumbered tags are good controls, but they do not repair an unreliable count.",
+      "followups": [
+        "What if only one test count had disagreed?",
+        "Why do test counts run in two directions?",
+        "What does the auditor do after the count ends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01608.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor does when test counts show that the client's count is unreliable.\n\nThe idea: the physical count is management's work, and the auditor's test counts are a sample that checks it. One disagreement is a slip to correct. Many disagreements say the sample has found a problem with the whole area, not just with the items tested.\n\nThe rule: when a test count does not agree with the count team's figure, the auditor has the item recounted and the tag corrected. Frequent disagreements suggest that the count itself is unreliable, and the auditor may ask management to recount the affected area before concluding that the final records reflect the count. Throughout, management takes the count and the auditor observes it.\n\nApplied to Polar: 9 of 25 test counts in the raw materials area disagree, some high and some low, while the rest of the warehouse is clean apart from two small differences. The raw materials area needs a recount by Polar's teams, which the auditor observes and checks with new test counts. The two small differences elsewhere are handled item by item. Nothing stops the auditor from getting evidence, so there is no reason to modify the opinion.\n\nSee [Observing the Physical Count](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#observing-the-physical-count).",
+      "followups": [
+        "What makes attending the count impracticable?",
+        "How does the auditor use the last receiving report?",
+        "When does missing the count cause a scope limitation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01608.mcq-explain-choices": 1,
+    "MCQ-AUD-01608.mcq-concept": 1
+  }
+}

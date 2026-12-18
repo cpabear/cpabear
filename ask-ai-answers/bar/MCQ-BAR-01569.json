@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01569",
+  "hash": "995bfba8e107",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01569.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Remeasure into pounds, then translate into dollars. When the books are kept in a currency other than the functional currency, they are first remeasured into the functional currency, and the functional currency statements are then translated into the reporting currency.\n\n**Translate the euro amounts directly into U.S. dollars.** This treats the euro, the currency of the books, as the functional currency. The local and functional currencies are usually the same, but not always. Emerald Bear sells to British customers at pound prices and buys and borrows in Britain, so management concluded that the pound is the functional currency.\n\n**Remeasure the euro amounts directly into U.S. dollars.** This treats the U.S. dollar as the functional currency. Remeasuring straight into dollars is right only when the functional currency is the parent's currency or the economy is highly inflationary. Here the dollar is only the reporting currency.\n\n**Translate into pounds, then remeasure into dollars.** This uses both methods but in the wrong order. Remeasurement comes first, because it restates the books into the functional currency. Translation comes last, because it carries functional currency amounts into the reporting currency.\n\n**Remeasure into pounds, then translate into dollars.** This is the answer. The euro books are remeasured into pounds under the temporal method, with the remeasurement gain or loss in net income. The pound statements are then translated into dollars under the current rate method, with the translation adjustment in OCI.",
+      "followups": [
+        "Where does each step's exchange effect get reported?",
+        "What if Emerald Bear's functional currency were the euro?",
+        "Which indicators point to the pound as functional currency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01569.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the case in which three different currencies are involved.\n\nEvery foreign subsidiary has a local currency (the one it keeps its books in), a functional currency (the currency of the primary economic environment in which it operates, where it mainly generates and spends cash), and a reporting currency (the currency of the consolidated statements, here the U.S. dollar). Usually the local and functional currencies are the same, and the statements are simply translated. Sometimes they differ.\n\nThe rule: books kept in a currency other than the functional currency are first remeasured into the functional currency under the temporal method, and any remeasurement gain or loss goes to net income. If the functional currency is not the reporting currency, the remeasured statements are then translated into the reporting currency under the current rate method, and the translation adjustment goes to OCI. Remeasurement fixes the measuring unit; translation changes the presentation currency.\n\nApplied here: Emerald Bear's books are in euros, but its customers, prices, suppliers, and lenders are British, so its functional currency is the pound. Its euro books are remeasured into pounds, as if they had been kept in pounds all along. Then the pound statements are translated into dollars for Bear's consolidated statements.\n\nThe flowchart in [Functional Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#functional-currency) shows all three paths, including this third-currency case.",
+      "followups": [
+        "Why does remeasurement have to come before translation?",
+        "How would this change if Emerald Bear's functional currency were dollars?",
+        "Can a subsidiary's functional currency change later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01569.mcq-explain-choices": 1,
+    "MCQ-BAR-01569.mcq-concept": 1
+  }
+}

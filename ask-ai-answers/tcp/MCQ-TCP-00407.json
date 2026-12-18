@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00407",
+  "hash": "884eee85b875",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00407.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. Recourse debt follows the economic risk of loss, which a constructive liquidation measures, and here that tracks the 70% loss share. Nonrecourse debt is shared by profits.\n\n**$70,000.** This gives Kim her 70% of the recourse loan, $70,000, but leaves out her half of the nonrecourse mortgage. Nonrecourse debt is also part of outside basis, shared by the profit ratio.\n\n**$80,000.** This shares both loans by the profit ratio: 50% × $100,000 = $50,000 and 50% × $60,000 = $30,000. A partner's share of recourse debt is what she would have to pay if the partnership could not, and Kim's 70% loss share and capital accounts put that at 70%.\n\n**$92,000.** This reverses the two rules: the recourse loan by profits, 50% × $100,000 = $50,000, and the nonrecourse mortgage by losses, 70% × $60,000 = $42,000. Recourse debt follows losses here; nonrecourse debt, which no partner has to pay, follows profits.\n\n**$100,000.** This is the answer. In a constructive liquidation, Kim would have to contribute 70% of the $100,000 recourse loan, $70,000, to make up her capital deficit. She shares the $60,000 nonrecourse mortgage by profits, 50% × $60,000 = $30,000. $70,000 + $30,000 = $100,000.\n\nDana's share is $30,000 + $30,000 = $60,000, so the two shares add up to the $160,000 Kodiak owes. When the profit and loss ratios differ, using one ratio for both kinds of debt is the error a reviewer looks for.",
+      "followups": [
+        "How does Kim's share of debt enter her outside basis?",
+        "What if Kim guaranteed the nonrecourse mortgage?",
+        "How would a reviewer spot the wrong ratio on item K1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00407.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how recourse debt is shared when partners split profits and losses in different ratios.\n\nA partner's share of a recourse liability is the part she would have to pay if the partnership could not. The regulations find it with a **constructive liquidation**:\n\n1. Every asset, cash included, is treated as worthless, except property securing a nonrecourse loan, which goes to that lender in payment.\n2. Every liability comes due, and the partnership is treated as selling its assets for nothing.\n3. The resulting loss is allocated under the agreement, and each partner bears the recourse debt to the extent she would have to contribute to make up a deficit in her capital account.\n\nWhen capital accounts are in proportion to loss shares, the answer is simply the loss ratio. Nonrecourse debt, which no partner has to pay, is still shared by profits.\n\n| Kodiak's debt | Sharing rule | Kim | Dana |\n|---|---|---:|---:|\n| $100,000 recourse loan | Loss ratio, 70/30 | $70,000 | $30,000 |\n| $60,000 nonrecourse mortgage | Profit ratio, 50/50 | 30,000 | 30,000 |\n| Total | | $100,000 | $60,000 |\n\nIn the constructive liquidation, the building goes to the mortgage lender, and the rest of the assets are worthless. The loss leaves Kim and Dana with deficits in their 70:30 proportion, exactly what they would have to contribute to repay the bank.\n\nSo Kim's share is $100,000. See [Recourse Debt When Loss and Profit Shares Differ](/tcp/entity-tax-compliance/how-to-review-basis-schedules#recourse-debt-when-loss-and-profit-shares-differ).",
+      "followups": [
+        "Why does the building go to the mortgage lender?",
+        "What if only Kim had to restore a deficit?",
+        "Why is nonrecourse debt shared by profits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00407.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the debt.** $100,000 recourse bank loan; $60,000 nonrecourse mortgage. Neither is guaranteed.\n2. **Share the recourse loan by risk of loss.** Losses are 70/30, capital accounts are in the same proportion, and both partners must restore deficits, so the constructive liquidation gives Kim 70%: $100,000 × 70% = $70,000.\n3. **Share the nonrecourse mortgage by profits.** $60,000 × 50% = $30,000.\n4. **Add Kim's shares.** $70,000 + $30,000 = $100,000.\n5. **Check with Dana's shares.** $30,000 + $30,000 = $60,000, and $100,000 + $60,000 = $160,000, the total debt.\n\nAnswer: $100,000.\n\nOn the exam, when a stem gives two ratios, attach each to its kind of debt before you multiply: losses for recourse, profits for nonrecourse.",
+      "followups": [
+        "What if the recourse loan were $50,000?",
+        "What if Kodiak shared losses 60/40 instead?",
+        "What is Dana's share of the liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00407.mcq-explain-choices": 1,
+    "MCQ-TCP-00407.mcq-concept": 1,
+    "MCQ-TCP-00407.mcq-steps": 1
+  }
+}

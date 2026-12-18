@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01760",
+  "hash": "8b06a7ee0f1a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01760.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,120,000. An equity interest in a joint venture is carried like an equity-method investment: cost, plus or minus the city's share of each year's change in net position, less distributions.\n\n**$3,000,000.** This leaves the investment at its original cost. The investment is not frozen at cost: it moves each year with the city's 25% share of the change in the authority's net position and goes down by distributions.\n\n**$3,120,000.** This is the answer. Year 1: $3,000,000 - (25% × $400,000) = $2,900,000. Year 2: $2,900,000 + (25% × $1,200,000) - $80,000 = $3,120,000.\n\n**$3,200,000.** This picks up both years' shares of the change in net position, $3,000,000 - $100,000 + $300,000, but does not subtract the $80,000 distribution. A distribution returns part of the investment to the city, so it reduces the carrying amount.\n\n**$3,220,000.** This ignores the Year 1 decrease: $3,000,000 + $300,000 - $80,000. A decrease in net position reduces the investment by the city's share, just as an increase raises it.\n\nThe $150,000 Bear City paid for recycling services is a purchase of services, an expense of the city. It does not change the city's share of the authority's net position or its investment.\n\n| Item | Amount |\n|---|---:|\n| Cost, January 1, Year 1 | $3,000,000 |\n| 25% of the Year 1 decrease | (100,000) |\n| 25% of the Year 2 increase | 300,000 |\n| Year 2 distribution | (80,000) |\n| Investment, December 31, Year 2 | $3,120,000 |",
+      "followups": [
+        "What if the authority also distributed $80,000 in Year 1?",
+        "Is the investment ever remeasured to fair value?",
+        "Where would a proprietary fund report this investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01760.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a government measures an **equity interest in a joint venture**.\n\nThe idea: a participant's stake in a joint venture rises and falls with the joint venture's results, so the investment should track the participant's share of those results rather than stay at its purchase price. Cash the joint venture pays out to the participant comes out of that stake.\n\nThe rule: a participating government reports its equity interest as an investment, an asset, in its government-wide statement of net position, and in a proprietary fund if one holds the interest. The measurement works like the equity method in business accounting:\n\n- Record the initial investment at cost.\n- Each year, increase it by the government's share of the joint venture's increase in net position, or decrease it by its share of a decrease, whether or not that share is distributed.\n- Reduce it by the distributions received.\n- Do not remeasure it to fair value.\n\nApplied to Bear City: the cost is $3,000,000. In Year 1 the authority's net position fell by $400,000, so the investment falls by 25% of that, $100,000, to $2,900,000. In Year 2 net position rose by $1,200,000, adding $300,000, and the $80,000 distribution comes off: $2,900,000 + $300,000 - $80,000 = $3,120,000. The $150,000 paid for recycling services is an ordinary expense and leaves the investment alone.\n\nSee [Reporting an Equity Interest in a Joint Venture](/bar/governmental-financial-statements/financial-reporting-entity#reporting-an-equity-interest-in-a-joint-venture).",
+      "followups": [
+        "What does Bear City disclose about the joint venture?",
+        "How is this like the equity method for businesses?",
+        "What makes an equity interest explicit and measurable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01760.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start at cost.** Bear City paid $3,000,000 on January 1, Year 1.\n2. **Apply Year 1.** Net position fell by $400,000. The city's share: 25% × $400,000 = $100,000. No distributions. $3,000,000 - $100,000 = $2,900,000.\n3. **Apply Year 2's results.** Net position rose by $1,200,000. The city's share: 25% × $1,200,000 = $300,000. $2,900,000 + $300,000 = $3,200,000.\n4. **Subtract the distribution.** $3,200,000 - $80,000 = $3,120,000.\n5. **Ignore the service payment.** The $150,000 for recycling services is an expense, not a change in the investment.\n\nThe investment is $3,120,000. On the exam, roll the investment forward year by year: add the share of each increase in net position, subtract the share of each decrease and every distribution, and never use fair value.",
+      "followups": [
+        "What if Bear City owned 40% instead of 25%?",
+        "Would an appraisal of the interest change the amount?",
+        "What must the notes say about the joint venture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01760.mcq-explain-choices": 1,
+    "MCQ-BAR-01760.mcq-concept": 1,
+    "MCQ-BAR-01760.mcq-steps": 1
+  }
+}

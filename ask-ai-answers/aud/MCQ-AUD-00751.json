@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00751",
+  "hash": "0a3e297a0671",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00751.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $225,000. The dividend is the rate per share times the shares outstanding on the record date: 480,000 issued - 30,000 in treasury = 450,000 shares, and 450,000 × $0.50 = $225,000.\n\n**$0.** This treats the dividend as a Year 2 item because it is paid on January 10. But a cash dividend becomes a legal obligation when the board declares it, and Grizzly's board declared it on November 20, Year 1. It is a liability at December 31 even though it is paid in January.\n\n**$225,000.** This is the answer. On the December 15 record date, 450,000 shares were outstanding, and each receives $0.50.\n\n**$235,000.** This uses the 470,000 shares outstanding at year-end: 480,000 + 20,000 - 30,000 = 470,000, and 470,000 × $0.50 = $235,000. The 20,000 shares issued on December 20 came after the record date, so they do not share in this dividend.\n\n**$240,000.** This pays the dividend on all 480,000 issued shares: 480,000 × $0.50 = $240,000. Treasury shares are issued but not outstanding, so they receive no dividends.\n\nThe 1,000,000 authorized shares are there to distract. Authorized shares are the most the articles allow Grizzly to issue; they do not enter the calculation.",
+      "followups": [
+        "What if the board had declared the dividend on January 5?",
+        "Why don't treasury shares receive dividends?",
+        "What if a transfer agent paid the dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00751.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor recalculates a dividend and when it becomes a liability.\n\n**Which shares receive it.** For each declaration, the auditor reads the board minutes for the rate per share, the record date, and the payment date, and recalculates the total as the rate times the shares outstanding on the record date. The record date is the cutoff for who gets paid, so:\n\n| Shares | Count | Receive the dividend? |\n|---|---|---|\n| Issued at the record date | 480,000 | |\n| Less treasury shares, issued but not outstanding | (30,000) | No |\n| Outstanding at the record date | 450,000 | Yes |\n| Issued December 20, after the record date | 20,000 | No |\n\nSo the dividend is 450,000 × $0.50 = $225,000.\n\n**When it is a liability.** A cash dividend becomes a legal obligation when the board declares it. A dividend declared before year-end and paid after it is a liability at year-end. A dividend declared after year-end is not, though it may need to be disclosed as a subsequent event. Grizzly's board declared on November 20, Year 1, and pays on January 10, Year 2, so the full $225,000 is dividends payable at December 31, Year 1.\n\nThe auditor would also agree the shares outstanding to the transfer agent's records and check the declaration against any restriction on dividends, such as a loan covenant. See [Testing Dividends](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#testing-dividends).",
+      "followups": [
+        "How does the auditor verify the record date and rate?",
+        "What restrictions on dividends should the auditor look for?",
+        "Do the shares issued December 20 get the next dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00751.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the record date.** December 15, Year 1. Only shares outstanding on that date receive the dividend.\n2. **Count shares outstanding on the record date.** 480,000 issued - 30,000 in treasury = 450,000.\n3. **Ignore shares issued later.** The 20,000 issued December 20 came after the record date.\n4. **Ignore authorized shares.** The 1,000,000 authorized is a ceiling, not a count of holders.\n5. **Compute the dividend.** 450,000 × $0.50 = $225,000.\n6. **Check the timing of the liability.** Declared November 20, Year 1, paid January 10, Year 2, so it is payable at December 31, Year 1.\n\nGrizzly reports dividends payable of $225,000.\n\nOn the exam, use the shares outstanding on the record date, which is neither the declaration date nor year-end. Subtract treasury shares every time.",
+      "followups": [
+        "What if the record date had been December 31?",
+        "What if Grizzly had resold treasury shares on December 10?",
+        "How does the auditor test the January payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00751.mcq-explain-choices": 1,
+    "MCQ-AUD-00751.mcq-concept": 1,
+    "MCQ-AUD-00751.mcq-steps": 1
+  }
+}

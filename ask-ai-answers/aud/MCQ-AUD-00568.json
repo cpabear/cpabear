@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00568",
+  "hash": "7dcc40df8c09",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00568.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is confirming the sale terms, including that no side agreements exist. The distributor's balance confirmation already shows that it agrees it owed $3,000,000. The remaining risk is different: that something outside the written contract, such as a right to return unsold goods, makes the revenue premature.\n\n**Confirming the sale terms and the absence of side agreements.** This is the answer. A request that states the contract terms and asks the distributor to confirm them, and to say whether any other agreement allows returns, price reductions, or delayed payment, goes straight at the risk. It should go to someone who knows the arrangement, such as the person who negotiated it, not the accounts payable department.\n\n**A second balance confirmation to a different employee.** This repeats evidence the auditor already has. The amount owed is not in question; the terms are.\n\n**Kodiak's sales invoices and shipping documents.** These are Kodiak's own documents. They show that goods were billed and shipped, but an agreement made outside the written contract would not appear in them.\n\n**A written statement from the sales director.** The sales director earns a bonus tied to annual revenue, so this is the person with the most reason to say the sales are final. The statement is weak evidence and cannot replace evidence from the distributor.\n\nThe facts in the stem fit together: a new distributor, year-end sales about four times its usual monthly orders, and a bonus tied to revenue all point to the presumed fraud risk in revenue recognition.",
+      "followups": [
+        "Who at the distributor should receive the terms request?",
+        "Could a balance confirmation ever reveal a side agreement?",
+        "Why is revenue recognition a presumed fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00568.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between confirming an amount and confirming terms.\n\nA balance confirmation answers one question: does the customer agree it owes this amount? It can come back in full agreement even when the sale should not have been recorded as revenue. A side agreement is the classic case: an understanding outside the written contract that lets the customer return unsold goods or delay payment until it resells them. On paper the customer still owes the invoice, so it agrees with the balance, but the side terms can make the revenue premature.\n\nSo confirmations are not limited to balances. A request can ask about the terms of a contract or transaction, such as delivery terms, rights of return, payment terms, or a bill-and-hold arrangement, and about the absence of conditions that would change the accounting. When the risk lies in the terms, as it often does with the presumed fraud risk in revenue recognition, the auditor confirms the terms, including that no side agreements exist. The request goes to someone at the customer who knows the terms, usually the person who negotiated or approved them.\n\nApplied to Kodiak: $3,000,000 of sales to a new distributor in the last two weeks of the year, about four times its usual monthly orders, with a sales director paid on revenue, is a classic setup for a side agreement. The balance confirmation already in hand does not address that risk. Confirming the sale terms, including that no side agreements exist, does. See [Confirming Terms and Side Agreements](/aud/audit-evidence-and-procedures/external-confirmations#confirming-terms-and-side-agreements).",
+      "followups": [
+        "What terms besides returns can a confirmation cover?",
+        "Why can't Kodiak's own documents reveal a side agreement?",
+        "What if the distributor never answers the terms request?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00568.mcq-explain-choices": 1,
+    "MCQ-AUD-00568.mcq-concept": 1,
+    "MCQ-AUD-00568.mcq-remember": 1
+  }
+}

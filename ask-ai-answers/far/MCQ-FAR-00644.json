@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00644",
+  "hash": "14a07d390fb8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00644.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $68,750. Polar, the subsidiary, recorded the gain, so the noncontrolling interest's 25% share is based on Polar's income adjusted for the unrealized gain and the part of it realized in Year 2: 25% × ($300,000 - $30,000 + $5,000) = 25% × $275,000 = $68,750.\n\n**$66,250.** This subtracts the $5,000 of excess depreciation instead of adding it: 25% × ($300,000 - $30,000 - $5,000) = 25% × $265,000. Eliminating Bear's extra depreciation raises the group's income. That $5,000 is the part of Polar's gain realized in Year 2 as the group uses the equipment.\n\n**$67,500.** This removes the whole $30,000 gain but stops there: 25% × $270,000. It misses the $5,000 realized in Year 2 through the lower consolidated depreciation.\n\n**$68,750.** This is the answer. Polar's gain was $90,000 - ($100,000 - $40,000) = $30,000. Bear depreciates its $90,000 cost at $90,000 ÷ 6 = $15,000 a year, but the group's $60,000 book value supports only $60,000 ÷ 6 = $10,000. The $5,000 difference is realized in Year 2. Polar's adjusted income is $300,000 - $30,000 + $5,000 = $275,000, and 25% of it is $68,750.\n\n**$75,000.** This is 25% of Polar's reported $300,000, as if the sale were downstream. Because Polar recorded the gain, the noncontrolling interest shares in eliminating it.\n\nPolar's $100,000 of dividends is there to distract. Dividends reduce the noncontrolling interest's balance in equity, not its share of net income.",
+      "followups": [
+        "How would this differ if Bear had sold the equipment?",
+        "What if Polar's Year 3 income were also $300,000?",
+        "How do the dividends affect the noncontrolling interest's balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00644.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The noncontrolling interest owns 25% of Polar, so it gets 25% of Polar's income, but only the income the group has actually earned. When Polar sells an asset to Bear at a gain, the group has earned nothing yet, so Polar's income has to be adjusted before the split.\n\nThe worksheet entries are the same whichever way the asset moves: eliminate the gain, restore the original cost and accumulated depreciation, and eliminate the excess depreciation each year. What changes in an upstream sale is the income the noncontrolling interest's share is based on. In the year of the sale, Polar's net income is reduced by the unrealized gain and increased by that year's excess depreciation. In each later year, it is increased by that year's excess depreciation, as more of the gain is realized through use.\n\n| Item | Amount |\n|---|---:|\n| Polar's reported net income | $300,000 |\n| Less: unrealized gain on the sale to Bear | (30,000) |\n| Add: excess depreciation eliminated, $30,000 ÷ 6 | 5,000 |\n| Polar's adjusted net income | $275,000 |\n| Noncontrolling interest's share (25%) | $68,750 |\n\nIn a downstream sale, the parent records the gain, so its elimination falls only on the parent's share. Treating this sale that way gives the noncontrolling interest 25% × $300,000 = $75,000, which overstates its share. See [Upstream Sales of Depreciable Assets](/far/special-topics-and-transactions/consolidated-financial-statements#upstream-sales-of-depreciable-assets).",
+      "followups": [
+        "Why does excess depreciation increase Polar's adjusted income?",
+        "What is consolidated depreciation on this equipment each year?",
+        "How would a fair value write-up change the calculation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00644.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Polar's gain.** Book value at the sale: $100,000 - $40,000 = $60,000. Gain: $90,000 - $60,000 = $30,000.\n2. **Find the excess depreciation.** Bear: $90,000 ÷ 6 = $15,000 a year. Group: $60,000 ÷ 6 = $10,000 a year. Excess: $15,000 - $10,000 = $5,000.\n3. **Decide whether the noncontrolling interest shares.** Polar sold the equipment and recorded the gain, so this is upstream, and the adjustments go into Polar's income.\n4. **Adjust Polar's net income.** $300,000 - $30,000 + $5,000 = $275,000.\n5. **Take the noncontrolling interest's share.** 25% × $275,000 = $68,750.\n\nNet income attributable to the noncontrolling interest is $68,750.\n\nOn the exam, ask first who recorded the gain or profit. If the subsidiary did, adjust its income before taking the noncontrolling interest's percentage; if the parent did, the noncontrolling interest's share uses the subsidiary's income without that adjustment. Skip the dividends either way.",
+      "followups": [
+        "What if the sale had happened on January 1, Year 1?",
+        "How much of the gain remains unrealized at year-end?",
+        "Where are the dividends to noncontrolling shareholders reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00644.mcq-explain-choices": 1,
+    "MCQ-FAR-00644.mcq-concept": 1,
+    "MCQ-FAR-00644.mcq-steps": 1
+  }
+}

@@ -1,0 +1,8 @@
+# Let the test bank, or any other site, fetch refs.json (see plugins/book-refs.ts).
+/refs.json
+  Access-Control-Allow-Origin: *
+
+# The book's text for Ask AI, read by the Worker (plugins/ask-ai-context.ts).
+# Search engines should index the chapters, not these copies.
+/ask-ai-context/*
+  X-Robots-Tag: noindex

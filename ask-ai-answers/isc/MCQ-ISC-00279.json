@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00279",
+  "hash": "28fc84609281",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00279.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is `GRANT SELECT ON Invoices TO internal_audit`. `SELECT` is the right to read, and with no other right granted, the auditors cannot add, change, or delete an invoice.\n\n**`GRANT UPDATE ON Invoices TO internal_audit`.** `UPDATE` is the right to change existing rows, the one right the auditors must not have. On its own it does not even let them read the table.\n\n**`GRANT ALL ON Invoices TO internal_audit`.** `ALL` includes reading, but also inserting, changing, and deleting rows, far more than the auditors' work needs.\n\n**`GRANT SELECT ON Invoices TO internal_audit`.** This is the answer. Every query the auditors need to run reads data, so `SELECT` is all they need. The chapter uses this same statement as its example: granting `SELECT` lets the audit team read invoices without changing them.\n\n**`REVOKE SELECT ON Invoices FROM internal_audit`.** `REVOKE` removes a right. Taking away `SELECT` would stop the auditors from reading the invoices at all.\n\nGiving each user only the rights the job needs is the logical access control that `GRANT` and `REVOKE` exist to support.",
+      "followups": [
+        "How would I take away a right granted by mistake?",
+        "Can the auditors run UPDATE statements with SELECT only?",
+        "Who should be allowed to grant rights on Invoices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00279.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how `GRANT` and `REVOKE` set logical access, one right at a time.\n\nData control commands give or remove access rights on a table. Each right covers one kind of action:\n\n| Right | Lets the user |\n|---|---|\n| `SELECT` | Read rows |\n| `INSERT` | Add rows |\n| `UPDATE` | Change rows |\n| `DELETE` | Remove rows |\n| `ALL` | Every right on the table, including the four above |\n\n`GRANT` gives a right and `REVOKE` takes one away. The aim is to give each user what the job needs and nothing more, which is the logical access control these commands support.\n\nThe internal auditors need to run queries, which only read data, and must not be able to change any invoice. So they need `SELECT` and nothing else: `GRANT SELECT ON Invoices TO internal_audit`. `UPDATE` would hand them exactly the right they must not have, `ALL` would hand them every right, and `REVOKE SELECT` would take away the one right they need. See [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).",
+      "followups": [
+        "Which rights should a sales clerk have on Customers?",
+        "Why does segregation of duties depend on these rights?",
+        "What could go wrong if auditors had UPDATE rights?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00279.mcq-explain-choices": 1,
+    "MCQ-ISC-00279.mcq-concept": 1,
+    "MCQ-ISC-00279.mcq-remember": 1
+  }
+}

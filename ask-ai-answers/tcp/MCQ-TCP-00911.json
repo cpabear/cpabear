@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00911",
+  "hash": "a39a7e7fa173",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00911.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,200. Each payment is partly tax-free under the exclusion ratio until Sky recovers the full investment, and every payment after that is fully taxable. This year, the recovery is completed halfway through.\n\n**$1,800.** This is the tax-free part of this year's payments, not the taxable part. Sky had $1,800 of investment left to recover, which the first six payments return at $300 each.\n\n**$2,400.** This applies the 40% taxable share to all 12 payments: 12 × $200. It forgets that the exclusion stops once the investment is recovered. After the 180th payment, nothing is left to exclude.\n\n**$3,000.** This counts only the six payments after the recovery, at $500 each, and treats the first six as wholly tax-free. Those first six are still split by the exclusion ratio: $300 tax-free and $200 taxable each.\n\n**$4,200.** This is the answer: 6 × $200 + 6 × $500 = $1,200 + $3,000. Put another way, it is the $6,000 received less the $1,800 of investment still unrecovered at the start of the year.\n\n| Payments this year | Tax-free | Taxable |\n|---|---:|---:|\n| First six (175th to 180th) | $1,800 | $1,200 |\n| Last six (181st to 186th) | $0 | $3,000 |\n| Total | $1,800 | $4,200 |",
+      "followups": [
+        "How much of next year's payments will be taxable?",
+        "Why did the exclusion ratio come out to 60%?",
+        "How is a withdrawal taxed before annuitization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00911.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how annuity payments are taxed, and what happens once the investment has been recovered.\n\nThe idea: a nonqualified annuity is bought with after-tax money. Each payment returns part of that money, which is not taxed again, and pays out part of the earnings, which is ordinary income. The exclusion ratio splits each payment between the two.\n\nThe rule: the exclusion ratio is the investment in the contract ÷ the expected return. That share of each payment is tax-free, and the rest is ordinary income. Once the annuitant has recovered the full investment, every later payment is fully taxable.\n\nApplied to Sky: the ratio is $54,000 ÷ $90,000 = 60%, so each $500 payment is $300 tax-free and $200 taxable. The expected return assumed 180 payments, and Sky has outlived it. After 174 payments, Sky had recovered $52,200, leaving $1,800. The first six payments this year recover that $1,800, and the last six are fully taxable: $1,200 + $3,000 = $4,200.\n\nLiving past the expected return is when the full-recovery rule matters. From then on, the annuity is taxed like any other stream of ordinary income. The chapter explains the exclusion ratio in [Annuities](/tcp/personal-financial-planning#annuities).",
+      "followups": [
+        "How would Sky's payments be taxed next year?",
+        "What if Sky had bought the annuity inside an IRA?",
+        "Why do annuities usually cost more than mutual funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00911.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the exclusion ratio.** $54,000 ÷ $90,000 = 60%.\n2. **Split each payment.** 60% × $500 = $300 tax-free, so $200 is taxable.\n3. **Find the investment already recovered.** 174 × $300 = $52,200.\n4. **Find what is left to recover.** $54,000 - $52,200 = $1,800, which is 6 payments × $300.\n5. **First six payments this year.** 6 × $200 = $1,200 taxable.\n6. **Last six payments.** Fully taxable: 6 × $500 = $3,000.\n7. **Total taxable.** $1,200 + $3,000 = $4,200.\n\nThe answer is $4,200. On the exam, check whether the investment is fully recovered before applying the ratio.",
+      "followups": [
+        "What if Sky had received only 150 payments before?",
+        "What if the expected return were $108,000?",
+        "How are payments taxed before the investment is recovered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00911.mcq-explain-choices": 1,
+    "MCQ-TCP-00911.mcq-concept": 1,
+    "MCQ-TCP-00911.mcq-steps": 1
+  }
+}

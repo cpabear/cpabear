@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00989",
+  "hash": "d1dad3bcc013",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00989.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000; $15,000. Bear Co. recognizes gain on the machine as if it sold it at FMV, the gain is ordinary §1245 recapture that passes through and raises Jordan's basis, and the distribution at FMV then exceeds that basis by $15,000.\n\n**$0; $50,000.** This treats Bear Co.'s $35,000 gain as capital, so it adds the passed-through gain and the $15,000 excess distribution together as capital gain. The machine's adjusted basis fell from $70,000 to $25,000 through depreciation, and gain on depreciable equipment is ordinary §1245 recapture up to the depreciation taken. The $45,000 of depreciation covers the whole $35,000 gain.\n\n**$35,000; $0.** This passes the gain through correctly but then measures the distribution at Bear Co.'s $25,000 basis, leaving $20,000 of stock basis. An S corporation's property distribution reduces stock basis by the property's FMV, $60,000, and Jordan's basis in the machine is that FMV.\n\n**$35,000; $15,000.** This is the answer. The gain raises Jordan's stock basis from $10,000 to $45,000, and the $60,000 distribution exceeds it by $15,000, which is capital gain.\n\n**$35,000; $50,000.** This compares the $60,000 distribution with Jordan's $10,000 beginning basis. The pass-through gain increases stock basis before the distribution reduces it, so only $15,000 of the distribution exceeds basis.\n\n| Step | Stock basis |\n|---|---:|\n| Beginning | $10,000 |\n| Pass-through §1245 gain | +$35,000 |\n| Distribution at FMV of $60,000, up to basis | -$45,000 |\n| Ending, with $15,000 of capital gain | $0 |",
+      "followups": [
+        "What is Jordan's basis in the machine?",
+        "What if the machine's FMV were below $25,000?",
+        "How would AE&P change the treatment of the distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00989.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when an S corporation distributes appreciated property. A corporation cannot hand out appreciated property to escape tax on the appreciation, so it is treated as if it sold the property. Because an S corporation passes its income through, the shareholder ends up taxed once.\n\nThe rule: an S corporation that distributes appreciated property recognizes gain as if it sold the property at FMV, just as a C corporation would. The gain keeps its character (ordinary §1245 recapture, to the extent of depreciation, on equipment) and passes through to the shareholders, increasing stock basis before the distribution reduces it. The distribution then reduces stock basis by the property's FMV, any excess over basis is capital gain, and the shareholder's basis in the property is its FMV. A loss on depreciated property is not recognized.\n\nApplied to Jordan: Bear Co.'s gain is $60,000 - $25,000 = $35,000, all ordinary because the $45,000 of depreciation exceeds it. The gain raises Jordan's stock basis from $10,000 to $45,000. The $60,000 distribution uses that $45,000 tax-free, and the $15,000 excess is capital gain. Jordan takes the machine at $60,000, and his stock basis ends at zero.\n\nSee [Distributions of Noncash Property](/tcp/entity-tax-compliance/s-corporations#distributions-of-noncash-property).",
+      "followups": [
+        "Why isn't a loss recognized on depreciated property?",
+        "How does this differ from a partnership distribution?",
+        "What if the machine were distributed in a liquidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00989.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Bear Co.'s gain.** FMV $60,000 - adjusted basis $25,000 = $35,000.\n2. **Characterize it.** Depreciation taken: $70,000 - $25,000 = $45,000. Recapture is the lesser of the gain and the depreciation, so all $35,000 is ordinary §1245 income.\n3. **Pass it through to basis.** $10,000 + $35,000 = $45,000.\n4. **Apply the distribution at FMV.** $60,000 - $45,000 = $15,000 in excess of basis, which is capital gain. Stock basis is now $0.\n5. **Set Jordan's basis in the machine.** FMV, $60,000.\n\nThe answer is $35,000 of ordinary income and $15,000 of capital gain. On the exam, run the corporate gain through basis before you touch the distribution.",
+      "followups": [
+        "What if Jordan's stock basis were $50,000?",
+        "How would AE&P change the result?",
+        "What if Bear Co. had distributed cash of $60,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00989.mcq-explain-choices": 1,
+    "MCQ-TCP-00989.mcq-concept": 1,
+    "MCQ-TCP-00989.mcq-steps": 1
+  }
+}

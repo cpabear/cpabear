@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00549",
+  "hash": "6bed75f33a1d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00549.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,854. The lease liability is the present value of the five fixed payments plus the amount Grizzly expects to owe under its residual value guarantee.\n\n**$126,371.** This is the five payments alone: $30,000 × 4.212364. It leaves out the residual value guarantee. Grizzly guarantees $20,000 but expects the machine to be worth $14,000, so it expects to pay the $6,000 shortfall, and that amount is a lease payment.\n\n**$130,854.** This is the answer. The payments are worth $126,371, and the expected $6,000 shortfall, paid at the end of Year 5, is worth $6,000 × 0.747258 = $4,484. $126,371 + $4,484 = $130,854.\n\n**$132,371.** This adds the $6,000 without discounting it: $126,371 + $6,000. The shortfall is paid at the end of the fifth year, so it is a single future amount, discounted with the present value of $1 factor.\n\n**$141,316.** This includes the full $20,000 guarantee: $126,371 + $20,000 × 0.747258 = $126,371 + $14,945. To measure the liability, a lessee includes only the amount probable of being owed under the guarantee. The full guaranteed amount is used in the 90% classification test, not here.\n\nThe machine's 10-year economic life is there to distract: it matters for classification, not for measuring the liability.",
+      "followups": [
+        "What if Grizzly expected the machine to be worth $22,000?",
+        "How does the full guarantee enter the 90% test?",
+        "Would the ROU asset equal this liability at commencement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00549.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into the lease payments when the lessee guarantees the asset's residual value. In a residual value guarantee, the lessee promises the lessor that the asset will be worth at least a stated amount at the end of the lease and agrees to make up any shortfall. That promise may cost Grizzly cash at the end of the lease, so it belongs in the liability, but only to the extent Grizzly expects to pay.\n\nThe rule: lease payments include amounts probable of being owed under residual value guarantees. The lessee includes the expected shortfall, the guaranteed amount less the expected residual value, and discounts it from the end of the lease. The full guaranteed amount is used only in the 90% classification test.\n\n| Use | Amount of the guarantee included |\n|---|--:|\n| Measuring the lease liability | Expected shortfall: $20,000 - $14,000 = $6,000 |\n| 90% classification test | Full guarantee: $20,000 |\n\nFor Grizzly, the liability is the five payments, $30,000 × 4.212364 = $126,371, plus the discounted shortfall, $6,000 × 0.747258 = $4,484, for $130,854. The economic life plays no part in the measurement. That is why the lease liability is $130,854. See [Lease Payments](/far/special-topics-and-transactions/lease-accounting#lease-payments).",
+      "followups": [
+        "Why is the present value of $1 factor used for the shortfall?",
+        "How are payments tied to the consumer price index treated?",
+        "Are sales-based payments part of the lease liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00549.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the lease payments.** Five fixed payments of $30,000 at the end of each year, plus the amount Grizzly expects to owe under the guarantee.\n2. **Measure the guarantee.** Guaranteed $20,000 less expected $14,000 = $6,000 shortfall, paid at the end of Year 5.\n3. **Pick the rate.** The implicit rate is not readily determinable, so use the 6% incremental borrowing rate.\n4. **Discount the fixed payments.** End-of-year payments are an ordinary annuity: $30,000 × 4.212364 = $126,371.\n5. **Discount the shortfall.** It is a single amount in five years: $6,000 × 0.747258 = $4,484.\n6. **Add.** $126,371 + $4,484 = $130,854.\n\nThe lease liability is $130,854.\n\nOn the exam, a residual value guarantee enters the liability at the expected shortfall, never at the guaranteed amount. If the asset is expected to be worth at least the guaranteed amount, nothing is included.",
+      "followups": [
+        "Is a purchase option price discounted the same way?",
+        "Which rate applies if the implicit rate were known?",
+        "What is Grizzly's Year 1 interest on this liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00549.mcq-explain-choices": 1,
+    "MCQ-FAR-00549.mcq-concept": 1,
+    "MCQ-FAR-00549.mcq-steps": 1
+  }
+}

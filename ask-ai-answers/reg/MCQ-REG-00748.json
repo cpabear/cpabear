@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00748",
+  "hash": "32f659914abb",
+  "answers": [
+    {
+      "id": "MCQ-REG-00748.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $85,000. A property contribution is measured by what a sale would have produced. The inventory and the stock held eight months are ordinary income property and count at basis, $20,000 + $15,000, and the stock held three years is long-term capital gain property and counts at its $50,000 fair market value.\n\n**$85,000.** This is the answer. $20,000 for the furniture, $50,000 for the long-term stock, and $15,000 for the short-term stock: $20,000 + $50,000 + $15,000 = $85,000. That total is then subject to the 1% floor and the 10% cap.\n\n**$92,500.** This gives the furniture the enhanced amount for inventory: $20,000 + ½ × ($35,000 - $20,000) = $27,500, and $27,500 + $50,000 + $15,000 = $92,500. The enhanced amount applies only to inventory a public charity uses solely for the care of the ill, the needy, or infants. Furniture for a library's reading rooms does not qualify.\n\n**$95,000.** This counts the stock held eight months at its $25,000 fair market value: $20,000 + $50,000 + $25,000. Stock held one year or less would have produced short-term gain if sold, so it is ordinary income property and counts at basis.\n\n**$110,000.** This counts every gift at fair market value: $35,000 + $50,000 + $25,000. Only long-term capital gain property counts at fair market value; inventory and short-term stock count at basis.\n\nThe type of charity for each stock gift (a university and a hospital) does not change the answer here. What matters for the stock is its holding period, and for the inventory, how the charity uses it.",
+      "followups": [
+        "What if the library gave the furniture to people in need?",
+        "What if the eight-month stock had fallen below its basis?",
+        "Why can't Polar deduct the furniture at fair market value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00748.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a corporation measures a contribution of property, before the floor and the cap apply.\n\nThe idea: the deduction should not include gain that a sale would have taxed as ordinary income, but it can include long-term capital gain that is never taxed. So the measure depends on what a sale of the property would have produced.\n\n| Property | Counts at | Polar's gift |\n|---|---|---:|\n| Ordinary income property: inventory, or a capital asset held one year or less | Basis (or fair market value, if lower) | Furniture $20,000; 8-month stock $15,000 |\n| Long-term capital gain property: such as stock held more than a year | Full fair market value | 3-year stock $50,000 |\n\nTwo refinements narrow the rule. Tangible personal property that a charity puts to a use unrelated to its exempt purpose counts only at basis. And a C corporation that gives inventory to a public charity that uses it solely for the care of the ill, the needy, or infants may count basis plus half the appreciation, never more than twice basis.\n\nPolar's furniture is inventory used in a library's reading rooms, so the enhanced amount does not apply and it counts at its $20,000 basis. The three-year stock counts at $50,000, and the eight-month stock at its $15,000 basis. The total is $85,000, which then faces the 1% floor and the 10% cap. See [Contributions of property](/reg/taxation-of-entities/c-corporation#contributions-of-property).",
+      "followups": [
+        "Why does long-term stock count at full value?",
+        "How is the enhanced amount for inventory computed?",
+        "When does donated tangible property count only at basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00748.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each gift by what a sale would have produced.** Furniture from inventory: ordinary income. Stock held eight months: short-term gain. Stock held three years: long-term capital gain.\n2. **Check the furniture for the enhanced amount.** A library's reading rooms are not care of the ill, the needy, or infants, so the furniture counts at basis: $20,000.\n3. **Value the long-term stock.** Long-term capital gain property counts at fair market value: $50,000.\n4. **Value the short-term stock.** Ordinary income property counts at basis: $15,000.\n5. **Add.** $20,000 + $50,000 + $15,000 = $85,000.\n\nThat $85,000 is the contribution before the 1% floor and the 10% cap, which the question does not ask about.\n\nOn the exam, check the holding period of every capital asset given away. One year or less sends it to basis, whatever its value.",
+      "followups": [
+        "What if the furniture's value had been $18,000?",
+        "What if the eight-month stock were held 13 months?",
+        "How would the 1% floor apply to the $85,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00748.mcq-explain-choices": 1,
+    "MCQ-REG-00748.mcq-concept": 1,
+    "MCQ-REG-00748.mcq-steps": 1
+  }
+}

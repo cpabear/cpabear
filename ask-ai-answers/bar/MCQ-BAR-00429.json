@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00429",
+  "hash": "83361fee6f33",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00429.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $432,640. The contract's price compounds at 4% a year for two years: $400,000 × 1.04 × 1.04 = $432,640.\n\n**$400,000.** This keeps the contract at its Year 1 price, a budget in today's dollars. The price rises with inflation, and a budget that ignores it leads to cost overruns.\n\n**$416,000.** This applies one year of inflation: $400,000 × 1.04 = $416,000. That is the Year 2 price. Year 3 is two years after Year 1, so the price rises twice.\n\n**$432,000.** This adds 4% of the Year 1 price twice: $400,000 + 2 × $16,000 = $432,000. That is simple growth. Each year's increase applies to the prior year's higher price, so the Year 3 increase is $416,000 × 4% = $16,640, not $16,000.\n\n**$432,640.** This is the answer. Year 2 costs $400,000 × 1.04 = $416,000, and Year 3 costs $416,000 × 1.04 = $432,640.\n\nThe 6% loan rate is there to distract. It has nothing to do with what the cleaning contract will cost. Set beside 4% inflation, it shows only that the loan's real cost is about 6% - 4% = 2%.",
+      "followups": [
+        "What will the contract cost in Year 4?",
+        "Why does inflation benefit Cub as a borrower?",
+        "What if inflation turned out to be 2% instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00429.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how inflation affects the budget for a future expense.\n\nThe idea: a cost that rises with inflation is higher every year, and each year's increase is figured on the previous year's already higher price. A budget that carries today's price forward, or adds the same flat increase each year, comes up short, and understating inflation leads to cost overruns.\n\nThe rule: grow today's cost at the expected inflation rate once for each year until the cost is paid. For Cub's contract:\n\n| Year | Computation | Budget |\n|---|---|---:|\n| 1 | Given | $400,000 |\n| 2 | $400,000 × 1.04 | $416,000 |\n| 3 | $416,000 × 1.04 | $432,640 |\n\nCount the years of growth carefully. Year 3 is two years after Year 1, so it takes two factors of 1.04, not three. The chapter's own example works the same way: a $200,000 maintenance contract rising with 3% inflation costs about $200,000 × 1.03 × 1.03 × 1.03 = $218,545 three years later.\n\nThat is why the answer is $432,640. The same section explains the other fact in the stem: inflation benefits borrowers with fixed-rate debt, so Cub's 6% loan has a real cost of only about 2%. That helps Cub, but it does not change the contract's budget. See [Effects on Investments, Debt, and Future Expenses](/bar/business-analysis-prospective/economic-and-market-influences#effects-on-investments-debt-and-future-expenses).",
+      "followups": [
+        "How does inflation affect bondholders?",
+        "Why does FIFO report higher profit during inflation?",
+        "What does deflation do to the real burden of debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00429.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the years of growth.** From Year 1 to Year 3 is two years, so the price rises twice.\n2. **Grow to Year 2.** $400,000 × 1.04 = $416,000.\n3. **Grow to Year 3.** $416,000 × 1.04 = $432,640.\n4. **Check in one step.** 1.04 × 1.04 = 1.0816, and $400,000 × 1.0816 = $432,640.\n5. **Set aside the loan rate.** The 6% interest on Cub's loan does not enter the projection.\n\nThe answer is $432,640.\n\nOn the exam, two choices often differ only by the compounding, here $432,000 and $432,640. If each year's increase is a percentage of the price, the price compounds, so multiply by the growth factor once a year.",
+      "followups": [
+        "What would Year 3 cost with 5% inflation?",
+        "How do I budget a cost paid three years out?",
+        "What is the loan's exact real cost at 4% inflation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00429.mcq-explain-choices": 1,
+    "MCQ-BAR-00429.mcq-concept": 1,
+    "MCQ-BAR-00429.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00526",
+  "hash": "995b4fe73a4e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00526.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000: the license at $270,000, recognized when Kodiak can first use the software, plus one year of updates, $90,000 ÷ 3 = $30,000.\n\n**$120,000.** This spreads the whole $360,000 evenly over three years, as for symbolic IP: $360,000 ÷ 3. Software has standalone functionality, so it is functional IP: a right to use, recognized at the point in time Kodiak can first use it.\n\n**$270,000.** This recognizes the license but nothing for the updates. The updates are a separate performance obligation provided evenly over the term, so a third of their $90,000 is earned in Year 1.\n\n**$300,000.** This is the answer. The $360,000 price equals the two standalone selling prices, $270,000 + $90,000, so each obligation is allocated its own. License: $270,000 on January 1, Year 1. Updates: $30,000 a year.\n\n**$360,000.** This recognizes everything at signing, because the cash came in then. The updates have not been provided yet, so their $90,000 is recognized as Grizzly provides them over the three years. At December 31, Year 1, $60,000 is still a contract liability.",
+      "followups": [
+        "What if the price were $300,000 instead of $360,000?",
+        "What if Kodiak had to use each updated version?",
+        "When would a software license renewal be recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00526.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests licenses of functional IP and how promised updates are handled.\n\nThe idea: software works on its own the day the customer gets it. What the customer buys with the license is the software as it exists then, so license revenue is earned at that point. Future updates are something else the customer has been promised, delivered over time, and they earn revenue as they are delivered.\n\nThe rules:\n\n- **Functional IP** (software, a drug formula, a completed film or song) gives a right to use the IP as it exists when the license is granted, recognized at the point in time the customer can first use it.\n- **Symbolic IP** (a brand name, a logo, franchise rights) gives a right to access, recognized over time.\n- Updates the licensor has promised to deliver are usually a separate performance obligation.\n\n| Obligation | Allocated | Pattern | Year 1 revenue |\n|---|--:|---|--:|\n| Software license | $270,000 | Point in time, January 1 | $270,000 |\n| Updates over three years | $90,000 | Evenly over time | $30,000 |\n| Total | $360,000 | | $300,000 |\n\nFunctional IP is recognized over time only in a narrow case: the licensor's ongoing activities are expected to substantively change the software's functionality, and the customer must use the updated version. Grizzly's updates are instead a distinct promise, so the license stays at a point in time and the updates carry their own over-time pattern. That is why Year 1 revenue is $300,000. See [Licenses of Intellectual Property](/bar/technical-accounting-assets-and-revenue/revenue-recognition#licenses-of-intellectual-property).",
+      "followups": [
+        "What makes IP functional rather than symbolic?",
+        "How is a license treated if it is not distinct?",
+        "How much revenue does Grizzly recognize in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00526.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the obligations.** The license and the updates are distinct: two performance obligations.\n2. **Allocate the price.** $270,000 + $90,000 = $360,000, equal to the price, so the license gets $270,000 and the updates $90,000.\n3. **Time the license.** Software is functional IP, recognized when Kodiak can first use it, January 1, Year 1: $270,000.\n4. **Time the updates.** Provided evenly over three years: $90,000 ÷ 3 = $30,000 for Year 1.\n5. **Add.** $270,000 + $30,000 = $300,000.\n\nThe answer is $300,000.\n\nOn the exam, a software license with promised updates usually means a point-in-time license plus an over-time service, not one license recognized over time. Allocate first, then time each obligation.",
+      "followups": [
+        "What contract liability does Grizzly report at the end of Year 1?",
+        "What entry records the $360,000 received at signing?",
+        "What if Kodiak could use the software only from April 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00526.mcq-explain-choices": 1,
+    "MCQ-BAR-00526.mcq-concept": 1,
+    "MCQ-BAR-00526.mcq-steps": 1
+  }
+}

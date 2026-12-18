@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00361",
+  "hash": "156f5f835297",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00361.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the future-dated requirements are now effective and must be met. Version 4.0 marked them as best practices only until their effective date, March 31, 2025, and that date has passed.\n\n**The future-dated requirements are now effective and must be met.** This is the answer. When PCI DSS v4.0 came out, some of its requirements were future-dated, giving entities time to prepare; until the effective date they were best practices. They became effective on March 31, 2025, and now apply in full. The IT manager's plan to wait until Kodiak next revises its program has no basis in the standard.\n\n**Version 4.0 remains active, so Kodiak may keep following it as written.** Version 4.0 was retired at the end of 2024. PCI DSS v4.0.1, published in June 2024, is now the only active version.\n\n**Version 4.0.1 dropped the future-dated requirements from the standard.** Version 4.0.1 was a limited revision of v4.0 that clarified wording and added no new requirements. It did not remove the future-dated ones; they carried over and are now in effect.\n\n**PCI DSS is not a law, so Kodiak need not meet any of its requirements.** PCI DSS is indeed not a law. But the card brands and the banks that process card payments make compliance a condition of accepting cards, so it binds Kodiak by contract.\n\nKodiak's annual Self-Assessment Questionnaire is there to distract. How Kodiak validates its compliance does not change what it must comply with.",
+      "followups": [
+        "Who publishes PCI DSS, and who enforces it?",
+        "What did version 4.0.1 change from version 4.0?",
+        "Does the exam test v4.0 or v4.0.1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00361.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the current status of PCI DSS: which version is active, what happened to the requirements v4.0 phased in, and why the standard binds a merchant that is not subject to any law requiring it.\n\nPCI DSS is a set of security requirements published by the PCI Security Standards Council, which the major card brands founded. It is not a law. The card brands and the banks that process card payments make compliance a condition of accepting or processing cards, so it is enforced by contract.\n\nThe timeline the chapter gives:\n\n| Date | Event |\n|---|---|\n| June 2024 | PCI DSS v4.0.1 published: a limited revision of v4.0, with clarifications and no new requirements |\n| End of 2024 | Version 4.0 retired; v4.0.1 is the only active version |\n| March 31, 2025 | The requirements v4.0 marked as future-dated become effective |\n\nThe future-dated requirements were best practices only until March 31, 2025. They were not dropped in v4.0.1, and nothing lets an entity defer them until it next revises its program.\n\nKodiak still treats them as best practices and has not put them in place, so it is not compliant today. Whether it validates with a Self-Assessment Questionnaire or a Report on Compliance, the same requirements apply, and its acquiring bank requires compliance by contract. So the future-dated requirements are now effective and must be met. See [PCI DSS](/isc/regulations-standards-and-frameworks/#pci-dss).",
+      "followups": [
+        "Who decides whether Kodiak uses an SAQ or a Report on Compliance?",
+        "What does PCI DSS protect?",
+        "What are the six goals of PCI DSS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00361.mcq-explain-choices": 1,
+    "MCQ-ISC-00361.mcq-concept": 1,
+    "MCQ-ISC-00361.mcq-remember": 1
+  }
+}

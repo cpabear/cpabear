@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00460",
+  "hash": "9ab49ceaac76",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00460.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000. When a trust terminates, its unused capital loss carryover and its final-year excess deductions pass to the beneficiaries who receive its property, in proportion to their shares. Sam receives half.\n\n**$8,000.** This passes only Sam's half of the capital loss carryover: $16,000 / 2. The excess of final-year deductions over gross income passes to the beneficiaries too, so Sam also takes $6,000 / 2 = $3,000.\n\n**$11,000.** This is the answer: $8,000 of long-term capital loss carryover + $3,000 of excess deductions = $11,000.\n\n**$11,050.** This counts the $100 exemption as an excess deduction: ($6,000 + $100) / 2 = $3,050, plus $8,000. The exemption does not count toward the excess.\n\n**$22,000.** This gives Sam both items in full: $16,000 + $6,000. They are divided among the beneficiaries who receive the property, in proportion to their shares, and Sam and Pat share equally.\n\nThe two items differ in how long Sam can use them. The capital loss carryover keeps its character and can be used on his 2026 return and in later years. The excess deductions can be used only on his 2026 return, the year the trust ends, and trustee fees of a kind incurred only because property is held in trust are deducted in arriving at adjusted gross income.",
+      "followups": [
+        "How does Sam use the $8,000 capital loss carryover?",
+        "What if Sam received 75% of the property?",
+        "Would an unused net operating loss pass to Sam too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00460.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to a trust's unused tax benefits when it terminates. A trust that ends can no longer use its losses or deductions, so §642(h) passes them to the beneficiaries who receive its property, in proportion to their shares.\n\n| Item | Passes to beneficiaries? | When they can use it |\n|---|---|---|\n| Unused capital loss carryover | Yes, keeping its character | The year the trust ends and later years |\n| Unused net operating loss carryover | Yes, keeping its character | The year the trust ends and later years |\n| Final-year deductions in excess of gross income | Yes, each keeping its character | Only the year the trust ends |\n| Exemption | No | Not counted in the excess |\n| Charitable deduction | No | Not counted in the excess |\n\nThe Sun Bear Family Trust has a $16,000 long-term capital loss carryover and $6,000 of excess deductions. Its $100 exemption is left out. Sam and Pat each receive half the property, so each takes half:\n\n- Capital loss carryover: $16,000 / 2 = $8,000, long-term, usable in 2026 and carried forward after that.\n- Excess deductions: $6,000 / 2 = $3,000, usable only on the 2026 return. Trustee fees of a kind incurred only because property is held in trust are deducted in arriving at adjusted gross income.\n\nIn total, $8,000 + $3,000 = $11,000 passes to Sam. See [Terminating a Trust](/tcp/entity-tax-compliance/trusts#terminating-a-trust).",
+      "followups": [
+        "What if Pat had received all of the property?",
+        "How are final-year capital gains taxed on termination?",
+        "Where does Sam deduct his share of the trustee fees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00460.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify what passes.** The unused $16,000 capital loss carryover and the $6,000 by which final-year deductions exceed gross income.\n2. **Leave out the exemption.** The $100 exemption does not count toward the excess deductions.\n3. **Find Sam's share.** The property is distributed equally, so Sam's share is 50%.\n4. **Allocate the carryover.** $16,000 × 50% = $8,000 of long-term capital loss carryover.\n5. **Allocate the excess deductions.** $6,000 × 50% = $3,000.\n6. **Add.** $8,000 + $3,000 = $11,000.\n\nThe answer is $11,000.\n\nKeep the two items separate in your notes even when the question asks for a total. Exams also test the difference: Sam can carry the capital loss forward, but the excess deductions are usable only in 2026.",
+      "followups": [
+        "How much of the carryover can offset Sam's ordinary income?",
+        "What if final-year income had exceeded the deductions?",
+        "What if the trust also had a net operating loss carryover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00460.mcq-explain-choices": 1,
+    "MCQ-TCP-00460.mcq-concept": 1,
+    "MCQ-TCP-00460.mcq-steps": 1
+  }
+}

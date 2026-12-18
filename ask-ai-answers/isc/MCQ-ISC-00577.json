@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00577",
+  "hash": "d049745cfa08",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00577.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $378,000. The policy covers lost income only after the 8-hour waiting period, so it pays for 50 - 8 = 42 hours: 42 × $9,000 = $378,000, which is within the $600,000 sub-limit.\n\n**$72,000.** This is 8 × $9,000, the income lost during the waiting period. That is exactly the part the policy does not cover, so it is what Bear bears, not what the insurer pays.\n\n**$303,000.** This takes the correct $378,000 and also subtracts the $75,000 retention: $378,000 - $75,000 = $303,000. The stem says the retention applies only to costs, such as forensic work. Lost income has the waiting period instead, so deducting both counts Bear's share twice.\n\n**$378,000.** This is the answer. The store was down for 50 hours, the first 8 fall in the waiting period, and the remaining 42 hours at $9,000 an hour come to $378,000. That is below the $600,000 sub-limit, so the cap does not reduce it.\n\n**$450,000.** This covers all 50 hours: 50 × $9,000 = $450,000. It ignores the waiting period. Business interruption coverage begins only after the outage has lasted the stated number of hours, so the first 8 hours are not covered.\n\nThe $600,000 sub-limit is a fact the answer checks but does not use: it would matter only if the covered loss were larger. Bear bears the $72,000 lost in the first 8 hours, plus the $75,000 retention on any covered costs.",
+      "followups": [
+        "What if the outage had lasted 80 hours?",
+        "How would the retention apply to $200,000 of forensic costs?",
+        "Why might a retailer prefer a shorter waiting period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00577.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a cyber policy's terms decide how much of a covered loss the insurer actually pays.\n\nA policy's limit is only the ceiling. Three other terms come first:\n\n| Term | What it does | Applies here to |\n|---|---|---|\n| Retention | The part of a claim the insured pays before coverage begins, like a deductible | Costs only, such as forensic work ($75,000) |\n| Waiting period | The number of hours an outage must last before business interruption coverage begins; income lost in those hours is not covered | Lost income (8 hours) |\n| Sub-limit | A cap on what the policy pays for one kind of loss, inside the overall limit | Lost income ($600,000) |\n\nThe rule: the insurer pays the covered loss above the retention, or after the waiting period, up to the applicable sub-limit or limit, and the insured bears the rest. Each term applies only to the kind of loss it is written for, so the first task is to match each term to the loss in question.\n\nFor Bear's lost income, the retention drops out because it applies only to costs. The waiting period removes the first 8 hours, leaving 42 hours × $9,000 = $378,000. The sub-limit then caps that amount at $600,000, and $378,000 is under the cap. So the insurer pays $378,000, and Bear bears the $72,000 lost in the first 8 hours.\n\nThe chapter's Polar Inc. example works the same way: a 12-hour waiting period on a 40-hour outage leaves 28 covered hours. See [Retentions, Sub-limits, and Waiting Periods](/isc/confidentiality-privacy-and-incident-response/incident-response#retentions-sub-limits-and-waiting-periods).",
+      "followups": [
+        "Does a sub-limit add to the overall policy limit?",
+        "How should a business impact analysis shape these terms?",
+        "What would Bear bear if forensic costs were $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00577.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find which terms apply to lost income.** The waiting period (8 hours) and the sub-limit ($600,000) apply. The $75,000 retention applies only to costs, so set it aside.\n2. **Subtract the waiting period.** The store was down 50 hours: 50 - 8 = 42 covered hours.\n3. **Compute the covered loss.** 42 × $9,000 = $378,000.\n4. **Compare with the sub-limit.** $378,000 is less than $600,000, so the sub-limit does not reduce it.\n5. **Check what Bear bears.** 8 × $9,000 = $72,000 of lost income, and $378,000 + $72,000 = $450,000, the full 50 hours of lost income.\n\nThe answer is $378,000.\n\nOn the exam, read the stem for which loss each term applies to before you compute. A retention that applies only to costs is a common distractor in a lost income question.",
+      "followups": [
+        "What if lost income were $15,000 an hour?",
+        "How does the chapter's Polar Inc. example total its payout?",
+        "Would a 24-hour waiting period change the answer much?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00577.mcq-explain-choices": 1,
+    "MCQ-ISC-00577.mcq-concept": 1,
+    "MCQ-ISC-00577.mcq-steps": 1
+  }
+}

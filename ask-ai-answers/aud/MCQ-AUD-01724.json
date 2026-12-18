@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01724",
+  "hash": "474d027f826b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01724.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Panda Industries carrying all assets at liquidation values though it is not liquidating. An adverse opinion requires a known misstatement that is material and pervasive, and only Panda's departure reaches nearly every element of the statements.\n\n**Bear's obsolete goods in one product line.** This is a known misstatement, but it is confined to one product line's inventory and the cost of sales, tax, and equity amounts that follow from it. Like the inventory write-downs in the chapter's first modified sample, it is material but not pervasive, so it calls for a qualified opinion.\n\n**Polar's lost sales records.** This is an inability to obtain evidence, not a known misstatement. Its possible effects, on revenue, receivables, and the amounts that flow from them, are likely pervasive, which leads to a disclaimer of opinion. An adverse opinion is never the answer to missing evidence.\n\n**Panda's liquidation values.** This is the answer. GAAP does not measure the assets of an entity that is not liquidating at liquidation values. Measuring all of them that way misstates nearly every asset and, through them, income and equity, so the misstatement is material and pervasive, like Bear's failure to consolidate Cub Credit Corp. in the adverse sample.\n\n**Grizzly's omitted related party note.** An omitted disclosure is a departure from GAAP, but one material note is not pervasive. The opinion is qualified, and the report supplies the information if practicable.\n\n| Client | Problem | Pervasive? | Opinion |\n|---|---|---|---|\n| Bear | Misstatement | No | Qualified |\n| Polar | Missing evidence | Likely yes | Disclaimer |\n| Panda | Misstatement | Yes | Adverse |\n| Grizzly | Omitted disclosure | No | Qualified |",
+      "followups": [
+        "How does the adverse opinion sentence differ from a qualified one?",
+        "Could Polar's lost records ever lead to a qualified opinion?",
+        "What does the adverse report say about evidence obtained?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01724.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an adverse opinion is the right response. The idea: an adverse opinion is the strongest thing an auditor can say about financial statements that are wrong. It is reserved for statements that are not just misstated, but misstated so broadly that they do not present fairly as a whole.\n\nThe rule turns on two questions. First, is the problem a misstatement or a lack of evidence? Second, are its effects, or possible effects, pervasive?\n\n| Problem | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Misstatement | Qualified | Adverse |\n| Lack of evidence | Qualified | Disclaimer |\n\nAn adverse opinion appears in only one cell: a misstatement that is material and pervasive. In the sample, Bear's failure to consolidate Cub Credit Corp. changes receivables, debt, revenue, interest expense, and cash flows, so the auditor says the statements \"do not present fairly.\"\n\nApplied to the four clients: Bear's and Grizzly's departures are confined to one area each, so they lead to qualified opinions. Polar's problem is missing evidence, which can never produce an adverse opinion. Panda's use of liquidation values while it continues to operate misstates nearly every asset and, through them, income and equity. That is the only material and pervasive misstatement, so it is the only adverse opinion.\n\nSee [Adverse Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#adverse-opinion).",
+      "followups": [
+        "Does an adverse report still say \"We have audited\"?",
+        "Are key audit matters allowed with an adverse opinion?",
+        "What if management cannot determine the effects?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01724.mcq-explain-choices": 1,
+    "MCQ-AUD-01724.mcq-concept": 1
+  }
+}

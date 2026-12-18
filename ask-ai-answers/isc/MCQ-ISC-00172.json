@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00172",
+  "hash": "73a33bb6618a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00172.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that it saves the invoice dated January 4, Year 2, in Year 2 sales. The default fills the omitted date with the date the invoice was keyed, and `NOT NULL` is then satisfied.\n\n**It refuses the invoice, because InvoiceDate is required.** This is what `NOT NULL` alone would do. But the field also has `DEFAULT CURRENT_DATE`, and a default fills an omitted field before the constraint is checked. By the time `NOT NULL` looks, the field holds a date, so nothing is missing.\n\n**It saves the invoice dated December 29, Year 1, the shipping date.** This assumes the database follows the dictionary's meaning of the field. It cannot: the dictionary says InvoiceDate is the shipping date, but the schema's default is `CURRENT_DATE`, the day the row is inserted, January 4, Year 2. The database has no way to know when the goods shipped.\n\n**It saves the invoice dated January 4, Year 2, but flags the date as missing.** A default leaves no trace. The stored date looks exactly like a date the clerk typed, so a search for missing dates, `WHERE InvoiceDate IS NULL`, finds nothing.\n\n**It saves the invoice dated January 4, Year 2, in Year 2 sales.** This is the answer. Grizzly reports sales by InvoiceDate and its year ends December 31, so goods shipped on December 29, Year 1, are reported as a Year 2 sale: a cutoff error that no test for missing data will catch.\n\nWithout the default, `NOT NULL` would have refused the invoice until the clerk supplied the shipping date. The examiner reports the default as a design finding and tests cutoff against shipping records.",
+      "followups": [
+        "Which defaults state a true business rule?",
+        "What happens if an insert supplies NULL on purpose?",
+        "How would an auditor catch invoices dated by the default?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00172.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a default value does, and how a default can turn missing data into wrong data.\n\nA **default** is the value the database stores when an insert leaves a field out. Paired with `NOT NULL`, it keeps a required field from ever being empty: the default fills the field first, and the constraint then sees a value. In most databases a default fills only an omitted field; an insert that supplies NULL on purpose gets NULL, or is refused if the field is `NOT NULL`.\n\nThat is useful when the default states a true business rule, and harmful when it fills in a fact that someone should have supplied:\n\n| Default | What it does |\n|---|---|\n| `Status ... DEFAULT 'Open'` | States a true rule: new invoices are open |\n| `InvoiceDate ... DEFAULT CURRENT_DATE`, where the dictionary means the shipping date | Fills in a fact nobody entered: the keying date |\n\nGrizzly's dictionary defines InvoiceDate as the date the goods shipped, but the default supplies the date the invoice was keyed. When the clerk leaves the date out on January 4, Year 2, the field gets January 4, Year 2, `NOT NULL` is satisfied, and the invoice is saved. Because Grizzly reports sales by InvoiceDate, a December 29, Year 1, shipment becomes a Year 2 sale, and because the date looks real, no search for missing dates finds it.\n\nSo the database saves the invoice dated January 4, Year 2, in Year 2 sales. See [Default Values](/isc/data-management/relational-databases#default-values).",
+      "followups": [
+        "Would NOT NULL alone have caught the clerk's omission?",
+        "How should an examiner review each default in a schema?",
+        "Why is a wrong date worse than a missing one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00172.mcq-explain-choices": 1,
+    "MCQ-ISC-00172.mcq-concept": 1,
+    "MCQ-ISC-00172.mcq-remember": 1
+  }
+}

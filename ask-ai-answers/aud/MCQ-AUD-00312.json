@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00312",
+  "hash": "8ba1cc98d8a4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00312.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is control activities. Principle 11 calls for selecting and developing general control activities over technology, alongside Principle 10 (control activities in general) and Principle 12 (deploying them through policies and procedures).\n\n**Control environment.** The control environment covers integrity, board oversight, structure, competence, and accountability: the foundation on which controls rest. Restricting and testing program changes are actions that mitigate specific risks, which is the job of control activities.\n\n**Information and communication.** This component covers obtaining, generating, and using quality information and communicating it. General controls protect the systems that produce information, so they can sound like part of it, but COSO places them in control activities.\n\n**Monitoring activities.** Monitoring evaluates whether the components are present and functioning. Limiting who can change programs and testing changes before they go live are controls in their own right, not evaluations of other controls.\n\n**Control activities.** This is the answer. Polar's IT department limits access to change programs and tests each change, actions that mitigate the risk of unauthorized or faulty changes to the accounting system. COSO gives these their own principle, Principle 11, inside control activities.\n\nWhat a control protects, here a system, does not decide its component. What the activity does, mitigating a risk, does.",
+      "followups": [
+        "What other general controls over technology are there?",
+        "How does Principle 12 use policies and procedures?",
+        "Are logical access controls also general controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00312.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three principles of the control activities component, and specifically where COSO puts controls over technology.\n\nControl activities are the actions, established through policies and procedures, that help ensure management's directives to mitigate risks are carried out. They are what most people picture when they hear the words \"internal control.\" The component has three principles:\n\n| # | Principle |\n|---|---|\n| 10 | Select and develop control activities that mitigate risks to acceptable levels |\n| 11 | Select and develop general control activities over technology |\n| 12 | Deploy control activities through policies that establish what is expected and procedures that put the policies into action |\n\nGeneral controls over technology, such as controls over program changes, access, and IT operations, keep the systems doing what they are supposed to do, so the transactions and controls that run through those systems can be trusted.\n\nThe classification can feel odd. General controls protect the systems that produce information, so information and communication seems a natural home. But COSO sorts by what an activity does, and restricting and testing program changes are actions that mitigate risks. That makes them control activities, even though what they protect is an information system.\n\nPolar's IT department limits who can change programs and tests each change before it goes live. Both are general controls over technology, so selecting and developing them is Principle 11, in control activities. See [Control Activities](/aud/internal-control/coso-framework#control-activities).",
+      "followups": [
+        "Is testing a program change preventive or detective?",
+        "Which control activity types does the blueprint list?",
+        "How is information and communication different from IT controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00312.mcq-explain-choices": 1,
+    "MCQ-AUD-00312.mcq-concept": 1,
+    "MCQ-AUD-00312.mcq-remember": 1
+  }
+}

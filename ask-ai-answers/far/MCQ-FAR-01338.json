@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01338",
+  "hash": "3c3ae756b77d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01338.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $20,000 loss. A foreign currency purchase is recorded on its transaction date, when title and control pass to the buyer. Under FOB destination, that is when the machine arrives, December 1.\n\n**$5,000 gain.** This starts from the order date, October 20, recording the payable at €500,000 × $1.12 = $560,000 and remeasuring it to $555,000. But an order creates only an unrecognized firm commitment. Nothing is recorded, so there is no payable to remeasure until the transaction date.\n\n**$5,000 loss.** This starts from the shipment date, November 10: €500,000 × $1.10 = $550,000, rising to $555,000. Shipment is usually the transaction date for goods shipped FOB shipping point. This machine was shipped FOB destination, so Grizzly records it on arrival.\n\n**$20,000 gain.** The amount is right, but the direction is not. The euro rose from $1.07 to $1.11, so Grizzly needs more dollars to settle the same euro debt. A stronger foreign currency is a loss on a payable.\n\n**$20,000 loss.** This is the answer. The payable is recorded at €500,000 × $1.07 = $535,000 on December 1 and remeasured to €500,000 × $1.11 = $555,000 at December 31, a $20,000 loss in Year 1 net income.\n\nThe machine itself stays at $535,000. It is nonmonetary, so later rate changes do not affect its cost or its depreciation; only the payable moves.",
+      "followups": [
+        "What if the machine had been shipped FOB shipping point?",
+        "How does Grizzly compute Year 1 depreciation on the machine?",
+        "How could Grizzly have locked in the rate when it ordered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01338.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the transaction date: the date the transaction is recorded under GAAP, which is not always the date the deal is struck.\n\nThe idea: until a purchase is recorded, there is no payable, and the payable is what exposes the buyer to exchange rate changes. Placing an order or signing a contract creates only an unrecognized firm commitment. A rate change before the transaction date simply changes the dollar amount eventually recorded; it is not a gain or loss.\n\nThe rule: a purchase of goods is recorded when title and control pass to the buyer. For goods shipped FOB shipping point, that is usually at shipment; for goods shipped FOB destination, it is when they arrive. The asset and the payable are both recorded at the spot rate on that date. From then on, the payable is remeasured at each balance sheet date, and the asset stays at its dollar cost.\n\nApplied to Grizzly: the machine was shipped FOB destination and arrived on December 1, so Grizzly records the machine and the payable at €500,000 × $1.07 = $535,000. At December 31, the payable becomes €500,000 × $1.11 = $555,000, a $20,000 transaction loss. The October 20 and November 10 rates never enter the books.\n\nSee [When the Transaction Is Recorded](/far/special-topics-and-transactions/foreign-currency-issues#when-the-transaction-is-recorded) in the chapter.",
+      "followups": [
+        "What is an unrecognized firm commitment?",
+        "How would Grizzly record paying the supplier in Year 2?",
+        "Does the machine's cost change if the euro keeps rising?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01338.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the transaction date.** FOB destination means title passes on arrival: December 1. The order and the shipment are not recorded.\n2. **Record the payable.** €500,000 × $1.07 = $535,000.\n3. **Remeasure at year-end.** €500,000 × $1.11 = $555,000.\n4. **Compute the change.** $555,000 - $535,000 = $20,000.\n5. **Sign it.** The payable rose because the euro strengthened, so Grizzly needs more dollars to pay: a loss.\n\nGrizzly reports a $20,000 transaction loss in Year 1. On the exam, settle the transaction date from the shipping terms before you touch the rate table, since the table lists rates for dates that do not matter.",
+      "followups": [
+        "At what amount should Grizzly record the machine?",
+        "How would FOB shipping point change the loss?",
+        "What if the euro had weakened after December 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01338.mcq-explain-choices": 1,
+    "MCQ-FAR-01338.mcq-concept": 1,
+    "MCQ-FAR-01338.mcq-steps": 1
+  }
+}

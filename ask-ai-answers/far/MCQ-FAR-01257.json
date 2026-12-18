@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01257",
+  "hash": "f20229808ef3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01257.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $195,000. In a liquidation, the gain or loss on realization is allocated in the profit-and-loss ratio, and each partner then receives exactly its final capital balance, so Bear's cash reveals Bear's share of the loss.\n\n**$155,000.** This assumes the cash was divided in the 50:30:20 ratio, so that Bear's $65,000 is half of $130,000 of cash. Proceeds would then be $130,000 + $50,000 - $25,000 = $155,000. But cash is distributed according to the capital balances after the loss is allocated, not the profit-and-loss ratio.\n\n**$187,500.** This treats Bear's $15,000 decrease as 40% of the loss, because Bear's $80,000 is 40% of the $200,000 of capital. That gives a $37,500 loss. Realization losses are shared in the profit-and-loss ratio, 50% to Bear, not in the ratio of capital.\n\n**$195,000.** This is the answer. Bear's capital fell from $80,000 to $65,000, a $15,000 share of the loss. At 50%, the total loss is $30,000, so the assets sold for $225,000 - $30,000.\n\n**$210,000.** This treats Bear's $15,000 decrease as the entire loss. Bear absorbs only half of it, so the total loss is twice as large.\n\n| Partner | Capital | Loss (50:30:20) | Cash received |\n|---|---:|---:|---:|\n| Bear | $80,000 | ($15,000) | $65,000 |\n| Polar | 60,000 | (9,000) | 51,000 |\n| Panda | 60,000 | (6,000) | 54,000 |\n| Total | $200,000 | ($30,000) | $170,000 |\n\nThe total checks: $25,000 + $195,000 - $50,000 = $170,000 of cash, equal to the final capital balances.",
+      "followups": [
+        "What if Bear had received $45,000 instead?",
+        "Why are the liabilities paid before any partner?",
+        "What happens if a partner's capital turns negative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01257.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the mechanics of a simple liquidation, run in reverse. A liquidation always follows the same order: sell the noncash assets, allocate the gain or loss to the partners in their profit-and-loss ratio, pay the creditors, and distribute what is left according to the capital balances.\n\nThe key rule is the last step. Once gains and losses have been allocated, each partner's capital balance is exactly what that partner is owed in cash. The profit-and-loss ratio has already done its work and plays no further part in the distribution.\n\nThat rule lets you work backward here. Bear received $65,000, so Bear's final capital was $65,000. It started at $80,000, so Bear absorbed $15,000 of loss. Bear's profit-and-loss share is 50%, so the whole loss was $15,000 ÷ 50% = $30,000. Noncash assets carried at $225,000 that produced a $30,000 loss must have sold for $195,000. A quick check confirms it: Polar and Panda absorb $9,000 and $6,000 and keep $51,000 and $54,000, and the cash after paying creditors, $25,000 + $195,000 - $50,000 = $170,000, matches the three balances.\n\nThe chapter lays out the steps in [Liquidation](/far/equity/partnerships#liquidation) and works an example in [A Simple Liquidation](/far/equity/partnerships#a-simple-liquidation).",
+      "followups": [
+        "How is a gain on realization allocated?",
+        "What if Panda had ended with a debit balance?",
+        "Do the capital balances affect what creditors receive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01257.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read Bear's final capital from its cash.** Each partner receives its final balance, so Bear's ending capital is $65,000.\n2. **Find Bear's share of the loss.** $80,000 - $65,000 = $15,000.\n3. **Gross up to the total loss.** Bear's share is 50%: $15,000 ÷ 50% = $30,000.\n4. **Find the sale price.** $225,000 carrying amount - $30,000 loss = $195,000.\n5. **Check the cash.** $25,000 + $195,000 - $50,000 = $170,000, which equals $65,000 + $51,000 + $54,000.\n\nThe noncash assets sold for $195,000. Exam habit: in a liquidation, a partner's cash equals its final capital, so any one partner's payout pins down the whole gain or loss.",
+      "followups": [
+        "What if the assets had sold for $255,000?",
+        "How much cash would Panda receive here?",
+        "What if the loss created a capital deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01257.mcq-explain-choices": 1,
+    "MCQ-FAR-01257.mcq-concept": 1,
+    "MCQ-FAR-01257.mcq-steps": 1
+  }
+}

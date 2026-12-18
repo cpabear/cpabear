@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01473",
+  "hash": "81fbc1351b03",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01473.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is missed trade reviews for every trade tested from one month. An unmodified opinion does not end the user auditor's work: it considers the nature and cause of deviations in each control it relies on, and a control skipped for a month is more serious than an isolated lapse.\n\n**One missed review among 40.** A single deviation, isolated and with no pattern, says little about how the review worked the rest of the period. After considering its cause, the auditor is unlikely to change its plan because of it.\n\n**Missed reviews for a whole month.** This is the answer. When every trade tested from one month lacks the review, the control did not operate for part of the period, whatever the opinion says. Kodiak's auditor relies on that review, so it would most likely reduce its reliance and extend its procedures at Kodiak for that month, such as tests of Kodiak's reconciliations of its holdings.\n\n**Deviations in a service Kodiak does not use.** The user auditor's question is narrower than the service auditor's: whether the specific controls it relies on for Kodiak's assertions operated well enough. A control over a service Kodiak does not use is outside that question. The mistake is reacting to every deviation in the report.\n\n**Two misses caught by a second review.** Another control supporting the same objective worked and caught both lapses the same day. That limits the effect of the deviations, and it is also one reason a service auditor can conclude that an objective was achieved despite them.\n\n| Result | Pattern? | Likely effect on reliance |\n|---|---|---|\n| One isolated miss | No | Little |\n| A month with no reviews | Yes | Reduce it, more work at Kodiak |\n| Control Kodiak does not use | Not relevant | None |\n| Misses caught by a second review | No | Little |",
+      "followups": [
+        "Why can the opinion be unmodified despite these deviations?",
+        "How would a qualified opinion on the objective change things?",
+        "What work at Kodiak would cover the missed month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01473.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the user auditor treats deviations in a Type 2 report whose opinion is unmodified. In plain English: a clean opinion tells you the service auditor was satisfied with each control objective overall. It does not tell you that every control you rely on worked every time.\n\n**The rule.** A Type 2 report describes every test of controls and its results, including deviations: items in the sample for which a control did not operate as described. The service auditor's opinion is on whether the controls operated effectively to achieve the stated control objectives, so it may be unmodified despite a few deviations, for example because they were isolated or because other controls supporting the same objective worked. The user auditor's question is narrower: whether the specific controls it plans to rely on operated well enough to support its own risk assessment. For each relevant control, it reads the results and considers the nature and cause of any deviations. An isolated lapse differs from a control that was skipped for a month, and deviations in a control it relies on may lead it to reduce reliance and obtain more evidence at the user entity.\n\n**Applied here.** Of the four results, only the month without trade reviews shows a relied-on control failing to operate for a stretch of the period. That is the one most likely to make Kodiak's auditor cut back its reliance and do more work at Kodiak.\n\nSee [Deviations in an Unmodified Report](/aud/internal-control/soc-reports#deviations-in-an-unmodified-report).",
+      "followups": [
+        "Where in a Type 2 report are deviations described?",
+        "Can the auditor still rely on a control with deviations?",
+        "What if the service auditor had qualified that objective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01473.mcq-explain-choices": 1,
+    "MCQ-AUD-01473.mcq-concept": 1
+  }
+}

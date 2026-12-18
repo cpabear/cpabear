@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01829",
+  "hash": "d86aa81f5f47",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01829.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to agree, since the opinion may be expressed on the assertion. In an assertion-based examination under AT-C 205, the practitioner may report on either the subject matter or the responsible party's assertion, and the choice narrows only when the subject matter is materially misstated.\n\n**Agree, since the opinion may be expressed on the assertion.** This is the answer. Panda's management measured the energy use and gave a written assertion, so this is an assertion-based examination. The CPA found no material misstatement, so the opinion can address either the schedule or management's assertion about it, and management's preference can be honored.\n\n**Agree, but only if the report restricts its use.** This attaches a condition the standards do not impose. A restricted-use alert is needed when the criteria suit only a limited group of users or are available only to specified parties. Panda's criteria are suitable and publicly available, so no alert is needed, whichever way the opinion is worded.\n\n**Refuse, since an unmodified opinion must address the schedule.** This takes the rule for a misstated subject matter and applies it to one that is not misstated. The requirement to report directly on the subject matter arises only when the practitioner finds a material misstatement and modifies the opinion.\n\n**Refuse, since assertions are addressed only in modified opinions.** This turns the rule upside down. A qualified or adverse opinion for a material misstatement is the one that must be stated directly on the subject matter, not on the assertion, because the assertion itself is wrong.\n\n| Outcome | The opinion may be expressed on |\n|---|---|\n| No material misstatement | The subject matter or the assertion |\n| Material misstatement (qualified or adverse opinion) | The subject matter only |",
+      "followups": [
+        "Why must a modified opinion address the subject matter directly?",
+        "When would the CPA issue an adverse opinion instead?",
+        "What elements must an examination report include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01829.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the opinion in an assertion-based examination may be framed.\n\nThe idea: in an assertion-based examination, management measures the subject matter and then states in writing that it measures up to the criteria. The practitioner's opinion can speak either to the subject matter itself or to management's statement about it. When nothing is wrong, the two say the same thing.\n\nThe rule, under AT-C 205: the responsible party measures the subject matter against the criteria and provides a written assertion, and the practitioner requests that assertion and may report on either the subject matter or the assertion. When the subject matter is materially misstated, the practitioner expresses a qualified or adverse opinion, and that opinion is stated directly on the subject matter rather than on the assertion. That makes sense: once the CPA has found a material misstatement, management's assertion that the subject matter follows the criteria is simply wrong, so the report speaks to the subject matter itself.\n\nApplied to Panda: management measured the energy use and gave a written assertion, so the engagement is assertion-based. The CPA found no material misstatement, so the opinion may be expressed on management's assertion, as management asked. The criteria are publicly available, so the report needs no restricted-use alert either.\n\nSee [Examination Engagements](/aud/attestation-and-review-engagements/attestation-engagements#examination-engagements) for the two kinds of examination and the report's elements.",
+      "followups": [
+        "How is a direct examination different from this one?",
+        "What if the misstatement were material and pervasive?",
+        "Is a SOC 2 engagement assertion-based?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01829.mcq-explain-choices": 1,
+    "MCQ-AUD-01829.mcq-concept": 1
+  }
+}

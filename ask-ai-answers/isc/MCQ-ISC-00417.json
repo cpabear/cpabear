@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00417",
+  "hash": "33734260a0f5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00417.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Identify-P. Inventorying the systems that process employees' personal data, mapping each system's data actions from collection through disposal, and assessing which data actions are problematic all build an understanding of the privacy risks to individuals that arise from data processing. That is Identify-P's purpose.\n\n**Identify-P.** This is the answer. Identify-P is about understanding privacy risk, and that starts with knowing what processing takes place: which systems hold personal data and what they do with it. The privacy risk assessment then finds the problematic data actions and estimates the likelihood and impact of the problems they could cause for employees.\n\n**Govern-P.** Govern-P builds the governance structure for ongoing privacy risk management, such as policies, roles, and the risk strategy. It sets the framework within which the officer works, but finding and assessing the specific risks is Identify-P.\n\n**Control-P.** Control-P manages data with enough granularity to manage privacy risk, such as honoring individuals' preferences, letting them view or delete their data, and destroying data under policy. It acts on risks that Identify-P has found; it does not find them.\n\n**Communicate-P.** Communicate-P covers the notice that explains Panda's data practices to employees, which is why the notice appears in the stem. The question asks about the inventory, mapping, and assessment, not the notice.",
+      "followups": [
+        "What counts as a data action?",
+        "What makes a data action problematic?",
+        "How does Identify-P feed the other four Functions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00417.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the Identify-P Function of the NIST Privacy Framework Core, and how the privacy risk assessment fits into it.\n\nThe idea: an organization cannot manage privacy risks it has not found. Before deciding what to control, what to tell people, or what safeguards to add, it needs to know what personal data it processes, how, and which of those operations could cause problems for the people involved.\n\nThe rule: the Privacy Framework Core has five Functions. **Identify-P** develops the understanding needed to manage privacy risk to individuals arising from data processing. The chapter's privacy risk assessment section describes the work in detail. Processing is broken into **data actions**, the operations in the data life cycle, such as collection, retention, logging, use, disclosure, sharing, transmission, and disposal. A data action that could cause an adverse effect for individuals is a **problematic data action**, and the assessment estimates how likely and serious the resulting problems would be.\n\n| Panda's activity | Function |\n|---|---|\n| Inventory systems that process employees' personal data | Identify-P |\n| Map each system's data actions from collection through disposal | Identify-P |\n| Assess problematic data actions and their likelihood and severity | Identify-P |\n| Post a notice explaining data practices | Communicate-P |\n\nThe inventory, mapping, and assessment all serve one purpose, understanding the privacy risks employees face, so they fall in Identify-P. Their results then inform Govern-P, Control-P, Communicate-P, and Protect-P. See [NIST Privacy Framework](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-privacy-framework).",
+      "followups": [
+        "What responses can follow a privacy risk assessment?",
+        "What does Protect-P cover?",
+        "How is privacy risk defined?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00417.mcq-explain-choices": 1,
+    "MCQ-ISC-00417.mcq-concept": 1,
+    "MCQ-ISC-00417.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00226",
+  "hash": "7d1042218e76",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00226.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,340. A consignor keeps title until the consignee sells the goods, so the 60 unsold tents are still Panda's inventory, at their cost plus their share of the freight to Grizzly.\n\n**$0.** This leaves the tents out because they sit in Grizzly's store. Panda, the consignor, keeps title until Grizzly sells them to customers, so the 60 unsold tents are Panda's inventory.\n\n**$7,560.** This keeps the 40 tents Grizzly sold, 40 × $189. Those tents now belong to Grizzly's customers, and their cost goes to Panda's cost of goods sold. The 60 still unsold are what remain in inventory.\n\n**$10,800.** This leaves out the freight: 60 × $180. Shipping the tents to Grizzly brings them to the place where they will be sold, so the freight is part of their cost: $900 ÷ 100 = $9 a tent, or $540 for the 60 on hand.\n\n**$11,340.** This is the answer: 60 × ($180 + $9) = 60 × $189 = $11,340.\n\nThe $300 selling price and the 15% commission are there to distract. They set Panda's revenue and selling expense on the 40 tents sold, not the cost of the tents still on hand.",
+      "followups": [
+        "How much revenue does Panda recognize on the 40 tents?",
+        "Does Grizzly record the 60 tents in its inventory?",
+        "Where does the freight on the sold tents go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00226.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two rules from the chapter: who owns consigned goods, and what goes into the cost of inventory.\n\n**Ownership.** In a consignment, the consignor ships goods to a consignee, who sells them on the consignor's behalf. The consignor keeps title until the consignee sells the goods to a third party. So Panda records no sale when it ships the tents and keeps the unsold ones in its inventory, even though they are on Grizzly's shelves. Grizzly never includes them in its own inventory.\n\n**Cost.** Inventory cost includes the cost of the goods plus the costs of bringing them to a saleable condition and location. Shipping consigned goods to the consignee moves them to where they will be sold, so that freight is part of their cost, spread over the tents shipped: $900 ÷ 100 = $9 a tent.\n\n| Tents | Units | Cost per tent | Amount | Where reported |\n|---|---:|---:|---:|---|\n| Sold by Grizzly | 40 | $189 | $7,560 | Cost of goods sold |\n| Unsold at Grizzly | 60 | 189 | 11,340 | Inventory on consignment |\n| Total shipped | 100 | | $18,900 | |\n\nThe commission Grizzly keeps is Panda's selling expense when the tents sell, not a cost of the tents. See [Ownership of Goods](/far/assets/inventory#ownership-of-goods).",
+      "followups": [
+        "When does Panda recognize revenue on consigned goods?",
+        "Why is freight to the consignee an inventory cost?",
+        "How is the 15% commission recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00226.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the tents still at Grizzly.** 100 shipped - 40 sold = 60 tents.\n2. **Find the freight per tent.** $900 ÷ 100 = $9.\n3. **Find the cost per tent.** $180 + $9 = $189.\n4. **Price the unsold tents.** 60 × $189 = $11,340.\n5. **Set aside the selling terms.** The $300 price and 15% commission affect revenue and selling expense on the 40 tents sold.\n\nOn the exam, freight that ships goods to a consignee is part of inventory cost, because it brings them to where they will be sold. Freight that delivers goods to the final customer is a selling cost.",
+      "followups": [
+        "What if Panda had paid $1,200 of freight?",
+        "What if Grizzly had sold 70 tents by year-end?",
+        "What is Panda's gross profit on the 40 tents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00226.mcq-explain-choices": 1,
+    "MCQ-FAR-00226.mcq-concept": 1,
+    "MCQ-FAR-00226.mcq-steps": 1
+  }
+}

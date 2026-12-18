@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00249",
+  "hash": "2a42b5fd79ed",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00249.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a classification model that flags dealers likely to leave. Moon Bear wants a prediction for each dealer, and the prediction is a category: leaves or stays.\n\n**A descriptive report of last year's departures.** Descriptive analytics reports what happened. It can list the dealers that left last year, but it does not predict which ones will leave next year.\n\n**A regression model of each dealer's unit purchases.** Regression is predictive, but it predicts a number, such as how many units each dealer will buy. Moon Bear's question has a leave-or-stay answer for each dealer, not an amount.\n\n**A prescriptive model that chooses which dealers to visit.** Prescriptive analytics comes after prediction: it recommends what to do once the risk is known. Moon Bear first needs to know which dealers are at risk.\n\n**A classification model that flags dealers likely to leave.** This is the answer. Whether a dealer will leave is a category, and predicting a category for each case is what a classification model does. The sales team can then visit the dealers it flags.",
+      "followups": [
+        "How would Moon Bear judge the model's flags?",
+        "How does diagnostic analytics differ from predictive analytics?",
+        "What would a prescriptive step add after the flags?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00249.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two choices an analyst makes before building any model: which stage of analytics the question belongs to, and what kind of answer it needs.\n\nThe idea: the chapter lays out four stages.\n\n| Stage | Question it answers |\n|---|---|\n| Descriptive | What happened? |\n| Diagnostic | Why did it happen? |\n| Predictive | What will happen? |\n| Prescriptive | What should we do about it? |\n\nMoon Bear's question, which dealers will stop carrying its products next year, looks forward, so it is predictive. Within predictive analytics, the chapter's two main models differ by the kind of answer: **regression** predicts a number, such as next year's unit sales, and **classification** predicts a category, such as whether a dealer will leave.\n\nEach dealer's answer here is a category, leave or stay, so a classification model fits. It would score each of the 500 dealers and flag those most at risk, and the sales team could visit them, as Bear Co.'s team does with the 45 dealers its model flags. A prescriptive model could come later, to choose which visits are worth making, but it needs the predictions first. See [Predictive Analytics](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#predictive-analytics).",
+      "followups": [
+        "How are precision and recall used to judge the model?",
+        "What would a regression model predict for the dealers?",
+        "Where does diagnostic analytics fit before prediction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00249.mcq-explain-choices": 1,
+    "MCQ-BAR-00249.mcq-concept": 1,
+    "MCQ-BAR-00249.mcq-remember": 1
+  }
+}

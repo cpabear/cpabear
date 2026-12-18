@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01061",
+  "hash": "883041133aad",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01061.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is deposits and withdrawals in customers' brokerage accounts. Cash flows are generally reported gross, but an entity may report net the cash flows of items for which it is substantively holding or disbursing cash on behalf of its customers, such as a broker's customer accounts.\n\n**Loans to employees with a two-year term.** Loans receivable can be reported net under the other exception only when turnover is quick, amounts are large, and the original maturity is three months or less. Two-year loans fail the maturity test, so loans made and principal collected are separate investing lines.\n\n**Six-month Treasury bills.** The same maturity test applies to investments. Six months is more than three, so purchases and sales are reported gross in investing activities.\n\n**Buildings used as branch offices.** Property, plant, and equipment never qualifies for net reporting, however large the volume. Purchases and sale proceeds always appear on separate lines.\n\n**Customers' brokerage accounts.** This is the answer. The cash in those accounts belongs to the customers, and the broker only holds and pays it out for them. Gross deposits and withdrawals would tell readers little about Grizzly's own activities, so a single net line is allowed.\n\n| Exception | What qualifies |\n|---|---|\n| Quick turnover, large amounts, short maturities | Investments, loans receivable, and debt with original maturities of three months or less, including amounts due on demand |\n| Holding cash for customers | A broker's customer accounts, a bank's demand deposits |",
+      "followups": [
+        "May a company report its 60-day note borrowings net?",
+        "Does net reporting change net cash from financing activities?",
+        "Are amounts due on demand treated as short maturities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01061.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two exceptions to gross reporting. The idea: the statement normally shows inflows and outflows separately, because the gross amounts tell readers how much the entity raised and spent. For a few kinds of items, the gross amounts are so large and routine that they tell readers little, so ASC 230 lets the entity show one net line.\n\nThe rule:\n\n1. Receipts and payments for investments (other than cash equivalents), loans receivable, and debt may be reported net when their turnover is quick, their amounts are large, and their original maturities are three months or less. Amounts due on demand count as three months or less.\n2. An entity may report net the cash flows of items for which it is substantively holding or disbursing cash on behalf of its customers, such as a bank's demand deposits or a broker's customer accounts.\n\nEquipment, longer-term investments, and longer-term debt never qualify.\n\nApplied to Grizzly Securities: the deposits and withdrawals in its customers' brokerage accounts are cash it holds and pays out for its customers, so they fit the second exception. The two-year employee loans and the six-month Treasury bills have maturities over three months, so they fail the first exception. The branch office buildings are property, plant, and equipment and never qualify.\n\nThe chapter explains both exceptions in [When Cash Flows May Be Reported Net](/far/financial-statement-presentation/statement-of-cash-flows#when-cash-flows-may-be-reported-net).",
+      "followups": [
+        "Why does the three-month cutoff match the cash equivalent definition?",
+        "How would Polar report borrowings on six-month notes?",
+        "Does net reporting change any section's total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01061.mcq-explain-choices": 1,
+    "MCQ-FAR-01061.mcq-concept": 1,
+    "MCQ-FAR-01061.mcq-remember": 1
+  }
+}

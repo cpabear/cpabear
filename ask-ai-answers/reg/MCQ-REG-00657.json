@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00657",
+  "hash": "30901cfa1360",
+  "answers": [
+    {
+      "id": "MCQ-REG-00657.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $427,000. For tax, Grizzly's income from Salmon is the $20,000 of dividends, not its $80,000 share of Salmon's earnings, and the dividends then qualify for a 65% dividends-received deduction.\n\n**$427,000.** This is the answer. $500,000 - $80,000 + $20,000 = $440,000 before special deductions. Grizzly owns 25% of Salmon, so its dividends-received deduction is 65% × $20,000 = $13,000, and $440,000 - $13,000 = $427,000.\n\n**$430,000.** This takes a 50% deduction: $440,000 - (50% × $20,000). A corporation that owns at least 20% but less than 80% of a domestic payer deducts 65%, and Grizzly owns 25%.\n\n**$440,000.** This stops after the Schedule M-1 adjustments. The question asks for taxable income, so the dividends-received deduction, a special deduction taken after Schedule M-1 ends, still comes off.\n\n**$487,000.** This takes the $13,000 deduction from $500,000 without correcting the equity method amounts: $500,000 - $13,000. Salmon's earnings are not Grizzly's taxable income, so the $80,000 comes out, and the $20,000 of dividends, which the books treated as a return of investment, goes in.\n\nThe starting point is income before federal income tax, so there is no tax expense to add back. The $60,000 net subtraction on Schedule M-1 is a temporary difference; the $13,000 deduction is permanent.",
+      "followups": [
+        "Why is the dividends-received deduction a permanent difference?",
+        "What if Grizzly owned only 15% of Salmon?",
+        "When does the equity method difference reverse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00657.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the equity method and the tax law treat the same investment in opposite ways.\n\nA corporation with significant influence over another, generally 20% to 50% ownership, uses the equity method on its books. The tax return reverses both pieces:\n\n| Item | Books (equity method) | Tax return |\n|---|---|---|\n| Investor's share of investee's earnings | Income | Not income |\n| Dividends received | Return of investment, not income | Income |\n\nSo on Schedule M-1, the investor subtracts its equity in the investee's earnings and adds the dividends received. This is a temporary difference: it is the growth of the investment's book carrying amount over its tax basis, and it reverses as the investee pays out those earnings or the investor sells the stock.\n\nThe dividends then qualify for the dividends-received deduction, a permanent difference taken as a special deduction after Schedule M-1 ends: 65% when the corporation owns at least 20% but less than 80% of a domestic payer.\n\nFor Grizzly: $500,000 - $80,000 + $20,000 = $440,000, less 65% × $20,000 = $13,000, gives taxable income of $427,000. See [Equity Method Investments](/reg/taxation-of-entities/book-tax-differences#equity-method-investments).",
+      "followups": [
+        "Why isn't the investee's income taxable to Grizzly?",
+        "Does the equity method difference create deferred tax?",
+        "What if Salmon paid no dividends in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00657.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the starting point.** $500,000 is income before federal income tax, so there is no tax expense to add back.\n2. **Subtract the equity income.** Salmon's earnings are not Grizzly's taxable income: $500,000 - $80,000 = $420,000.\n3. **Add the dividends.** The books recorded them as a reduction of the investment, but they are taxable: $420,000 + $20,000 = $440,000. This is taxable income before special deductions.\n4. **Take the dividends-received deduction.** Grizzly owns 25% of a domestic corporation, so the rate is 65%: 65% × $20,000 = $13,000.\n5. **Compute taxable income.** $440,000 - $13,000 = $427,000.\n\nOn the exam, check how far the question wants you to go. \"Taxable income\" includes the dividends-received deduction; \"before special deductions\" stops at the Schedule M-1 total, $440,000 here.",
+      "followups": [
+        "What if Salmon paid Grizzly $100,000 of dividends?",
+        "What if the equity income were only $10,000?",
+        "Does the dividends-received deduction appear on Schedule M-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00657.mcq-explain-choices": 1,
+    "MCQ-REG-00657.mcq-concept": 1,
+    "MCQ-REG-00657.mcq-steps": 1
+  }
+}

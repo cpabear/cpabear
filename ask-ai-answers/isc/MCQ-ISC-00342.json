@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00342",
+  "hash": "a2137230f157",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00342.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the cloud service that stores Panda's encrypted ePHI and holds no key to read it. It maintains ePHI on Panda's behalf, and that makes it a business associate even though it cannot read the records.\n\n**A courier service that delivers sealed envelopes of patient records.** HHS treats a courier that only transports PHI, with no access beyond what delivery requires, as a conduit rather than a business associate. It carries the records and lets them go.\n\n**A hospital that receives patient records from Panda in order to treat the patients.** Disclosures to a health care provider for treatment are excluded from the definition of a business associate. A practice sending records to another provider to treat a patient needs no business associate agreement.\n\n**A cloud service that stores Panda's encrypted ePHI and holds no key.** This is the answer. A business associate creates, receives, maintains, or transmits PHI on behalf of a covered entity, and storing records is maintaining them. The conduit idea is narrow, and storage does not fit it. HHS's reasoning is that encryption protects the records' confidentiality but not their integrity and availability, which the host still controls through its backups and its defenses against malware. Panda needs a business associate agreement with it.\n\n**A nursing student who volunteers at Panda's front desk under Panda's supervision.** People whose work is under the covered entity's direct control are its workforce, whether or not they are paid. Panda trains and supervises them itself, with no business associate agreement.",
+      "followups": [
+        "Why doesn't encryption make the cloud service a conduit?",
+        "Is an internet service provider a business associate?",
+        "Does Panda need an agreement with the treating hospital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00342.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the edges of the business associate definition: who handles PHI for a covered entity and still needs no business associate agreement.\n\nA **business associate** creates, receives, maintains, or transmits PHI on behalf of a covered entity, or provides it a service that involves PHI. Three kinds of parties handle PHI but fall outside the definition:\n\n| Party | Why it is not a business associate |\n|---|---|\n| Workforce members (employees, volunteers, trainees) | Their work is under the covered entity's direct control, paid or not |\n| Providers receiving PHI for treatment | Disclosures for treatment are excluded |\n| Mere conduits (a courier, an internet service provider that only carries data) | They transport PHI and keep it no longer than the transmission requires |\n\nThe conduit exception does not stretch to storage. A company that **maintains** ePHI is a business associate even if the records are encrypted and it holds no key, because it still controls the records' integrity and availability.\n\nPanda's four parties line up neatly: the courier is a conduit, the hospital receives records for treatment, and the supervised volunteer is workforce. Only the cloud service maintains ePHI for Panda, so it is the business associate. See [Who Is Not a Business Associate](/isc/regulations-standards-and-frameworks/#who-is-not-a-business-associate).",
+      "followups": [
+        "What if the courier opened and copied the records?",
+        "Are unpaid trainees part of Panda's workforce?",
+        "Must the cloud service tell Panda about a breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00342.mcq-explain-choices": 1,
+    "MCQ-ISC-00342.mcq-concept": 1,
+    "MCQ-ISC-00342.mcq-remember": 1
+  }
+}

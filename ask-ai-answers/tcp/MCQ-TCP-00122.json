@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00122",
+  "hash": "9de3694cc4d3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00122.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The house loss is covered by the $25,000 allowance for active participation, but the cottage is not a rental activity, so the allowance does not reach it, and Robin does not materially participate in it.\n\n**$0.** This denies the allowance on the house as well. Approving tenants, setting the rent, and approving repairs are bona fide management decisions, which is active participation even when a property manager runs the house day to day.\n\n**$10,000.** This is the answer. The house's $10,000 loss fits within the $25,000 allowance, which Robin's $95,000 of MAGI does not reduce, because the phase-out starts above $100,000. The cottage's $30,000 loss is passive and, with no passive income, all suspended.\n\n**$25,000.** This treats the cottage as rental real estate, so the allowance covers $25,000 of the $40,000 of combined losses. A property whose average customer use is 7 days or less, here 4 days, is not a rental activity at all, and the allowance applies only to rental real estate activities.\n\n**$40,000.** This treats the cottage loss as nonpassive because the cottage is not a rental activity. Leaving the rental rules only sends the cottage to the material participation tests, and Robin meets none: her 80 hours are not more than 100, and the management company's staff work more than she does.",
+      "followups": [
+        "What if Robin had worked 600 hours on the cottage?",
+        "Why does a short average stay change the rules?",
+        "Does Robin's MAGI ever limit the house loss here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00122.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules that look alike but work differently: the allowance for rental real estate, and the short-stay exception to the rental definition.\n\nRental activities are passive by definition, whatever the owner does. The $25,000 allowance softens that for rental real estate: an owner who actively participates, a low standard met by making management decisions, may deduct up to $25,000 of rental losses against nonpassive income, reduced by 50% of MAGI above $100,000.\n\nSome arrangements that look like rentals are not \"rental activities\" under the regulations, most often property whose average customer use is 7 days or less. For those, the ordinary material participation tests decide whether the activity is passive.\n\n| Property | Rental activity? | Test that applies | Result |\n|---|---|---|---|\n| House, one-year lease | Yes | Active participation, for the allowance | $10,000 deductible |\n| Cottage, 4-day average stay | No | Material participation | Passive; $30,000 suspended |\n\nRobin approves tenants, sets the rent, and approves repairs, so she actively participates in the house, and at $95,000 of MAGI the full allowance is open. The cottage escapes the rental definition but lands in the material participation tests, and with 80 hours and staff who work more, she meets none of them. Its loss is passive, with no passive income to offset. So $10,000 is deductible. See [Passive Activity Loss Rules (IRC §469)](/tcp/passive-activity-and-at-risk-loss-limitations/#passive-activity-loss-rules-irc-469).",
+      "followups": [
+        "Which material participation test could Robin realistically meet?",
+        "Why is active participation easier than material participation?",
+        "What happens to the cottage loss in later years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00122.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the house.** A one-year lease makes it a rental activity, so it is passive by definition.\n2. **Check active participation in the house.** Robin approves tenants, sets the rent, and approves repairs: active participation, even with a property manager.\n3. **Compute the allowance.** MAGI of $95,000 is below $100,000, so the full $25,000 is available. The house loss, $10,000, fits within it.\n4. **Classify the cottage.** The average stay is 4 days, 7 or fewer, so it is not a rental activity. The allowance cannot reach it.\n5. **Apply the material participation tests to the cottage.** 80 hours fails the 500-hour test and every test that needs more than 100 hours, and the staff work more than Robin, so her work is not substantially all of it either. The cottage is passive.\n6. **Net the passive results.** With no passive income, the cottage's $30,000 is suspended.\n\nAnswer: $10,000.\n\nOn the exam, a short average stay is a signal to switch tests, not a way out of the passive rules.",
+      "followups": [
+        "What if Robin's MAGI were $130,000?",
+        "Could future income from the house absorb the cottage loss?",
+        "Does the 7-day rule use the average stay or the longest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00122.mcq-explain-choices": 1,
+    "MCQ-TCP-00122.mcq-concept": 1,
+    "MCQ-TCP-00122.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00976",
+  "hash": "6aa18a877b71",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00976.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.69. Each unrecorded liability has its own other side. The inventory adds $50,000 to both current assets and current liabilities. The legal fees add $25,000 to current liabilities and to expense, but nothing to current assets.\n\n**1.54.** This adds both liabilities but not the inventory: $500,000 ÷ $325,000. Goods Grizzly received and owns are an asset as well as a liability.\n\n**1.69.** This is the answer. Current assets rise by the $50,000 of inventory to $550,000, and current liabilities by $50,000 + $25,000 = $75,000 to $325,000. $550,000 ÷ $325,000 = 1.69.\n\n**1.83.** This records the inventory and its liability but not the legal fees: $550,000 ÷ $300,000. Services received in December are a Year 2 expense and liability, whenever the bill arrives.\n\n**2.00.** This is the ratio as drafted, $500,000 ÷ $250,000, before the unrecorded liabilities are added.\n\nThe ratio falls from 2.00 to 1.69 for two reasons: equal additions to both sides lower a ratio above 1, and the fees add only to liabilities. The corrections:\n\n```journal\nDec 31, Year 2\nDr. Inventory[a] 50,000\nCr. Accrued liabilities[l] 50,000\n```\n\n```journal\nDec 31, Year 2\nDr. Legal fees expense[x] 25,000\nCr. Accrued liabilities[l] 25,000\n```",
+      "followups": [
+        "How would the corrections change working capital?",
+        "What if the inventory had been in the records already?",
+        "Why do equal additions lower a ratio above 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00976.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an unrecorded liability does to the balance sheet, which depends on what the liability was for.\n\n**Each liability has an other side.** Recording a liability always takes a debit somewhere, and that debit decides the effect on current assets:\n\n| Unrecorded item | Debit | Current assets | Current liabilities |\n|---|---|---:|---:|\n| Inventory received December 30 | Inventory | +50,000 | +50,000 |\n| Legal fees for December services | Legal fees expense | | +25,000 |\n| **Total** | | **+50,000** | **+75,000** |\n\nBoth are Year 2 liabilities, because Grizzly received the goods and the services by December 31, whenever the invoices arrive. That is the rule behind the search for unrecorded liabilities.\n\n**The ratio effect.** The corrected ratio is $550,000 ÷ $325,000 = 1.69, down from $500,000 ÷ $250,000 = 2.00. Part of the drop comes from the inventory: adding the same amount to both sides pulls a ratio above 1 toward 1, even though working capital does not change. The rest comes from the legal fees, which add to liabilities alone and reduce working capital by $25,000.\n\nSo unrecorded liabilities flatter a company's liquidity in the draft, and finding them matters even when, like the inventory, they change working capital not at all. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
+      "followups": [
+        "Why does adding equally to both sides lower the ratio?",
+        "What procedures would find these two items?",
+        "How do held checks affect the current ratio instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00976.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the other side of each item.** Inventory received: an asset and a liability. Legal fees for December services: an expense and a liability.\n2. **Correct current assets.** $500,000 + $50,000 = $550,000.\n3. **Correct current liabilities.** $250,000 + $50,000 + $25,000 = $325,000.\n4. **Compute the ratio.** $550,000 ÷ $325,000 = 1.69.\n5. **Check it against the draft.** The draft ratio was $500,000 ÷ $250,000 = 2.00. Working capital falls from $250,000 to $550,000 - $325,000 = $225,000, the $25,000 of legal fees; the inventory adds equally to both sides and leaves working capital alone, though it still pulls the ratio toward 1.\n\nThe answer is 1.69.\n\nOn the exam, before adding an unrecorded liability, ask what was debited. Goods received add to both current assets and current liabilities; services received add only to liabilities.",
+      "followups": [
+        "What entries record the two corrections?",
+        "What if the legal services were performed in January?",
+        "How would the inventory affect the count reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00976.mcq-explain-choices": 1,
+    "MCQ-FAR-00976.mcq-concept": 1,
+    "MCQ-FAR-00976.mcq-steps": 1
+  }
+}

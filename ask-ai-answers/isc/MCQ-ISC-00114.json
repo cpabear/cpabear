@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00114",
+  "hash": "04f97cc5c49b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00114.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no deviation, because the policy grants emergency access this way. A walkthrough compares what happened with the documented policy, and every step of this emergency change matched Bear's emergency change policy.\n\n**No deviation, because the policy grants emergency access this way.** This is the answer. For normal changes, deployment by someone other than the developer is the rule. The emergency process is the designed exception: it grants temporary, logged access through an emergency account and requires documentation, testing, and formal approval after the fact. Here the on-call manager approved by phone, the developer used the temporary emergency account, and the next morning the ticket was completed with test results and formal approval. Each step matched the policy.\n\n**A deviation, because developers may never deploy changes to production.** Developers should not have standing access to production, but \"never\" is too strong. A sound emergency policy grants temporary, logged access for genuine emergencies, which is what happened here. The rule the choice describes applies to normal changes.\n\n**A deviation, because the emergency account was used on a weekend.** Emergencies do not keep business hours. An interface that failed during month-end close is the kind of problem the emergency process exists for, whatever the day. The account's use was approved and logged.\n\n**A design deficiency, because approval must be written before deployment.** A sound emergency policy allows approval by phone, followed by formal approval after the fact, because an emergency cannot wait for written sign-offs. Requiring written approval first would defeat the purpose of the emergency route.\n\nThe auditor's work is not quite finished: the auditor would still confirm that the failure was a genuine emergency and that the emergency account's activity log matches the ticket.",
+      "followups": [
+        "How would the auditor confirm it was a genuine emergency?",
+        "Why compare the emergency account's log with the ticket?",
+        "What would make this walkthrough show a deviation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00114.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two ideas together: what a walkthrough compares against, and how an emergency change policy is designed.\n\nThe idea in plain English: a walkthrough does not judge a change against general best practice in the abstract. It follows one change through the process and compares what happened with the organization's documented policy. If the policy is sound and the change followed it, there is no deviation, even when what happened would be wrong for a normal change.\n\nThe rules:\n\n- **Walkthrough.** Select a change, follow it through each step, and compare what you observed with the documented policy. Any difference is a deviation to report.\n- **Emergency changes.** A sound policy defines what qualifies, names who may authorize one (often by phone), grants access through a temporary, logged emergency account rather than standing developer access, and requires documentation, testing, and formal approval after the fact within a set period, with a review of whether it was a genuine emergency.\n\n| Step in Bear's change | Policy requirement | Match? |\n|---|---|---|\n| On-call manager approved by phone | Designated manager may approve by phone | Yes |\n| Developer deployed with the emergency account | Temporary, logged emergency access | Yes |\n| Ticket completed next morning with tests and formal approval | Documentation, testing, approval after the fact | Yes |\n\nApplied to Bear Co., the Sunday fix to a failed month-end interface followed every step, so the walkthrough shows no deviation. The policy's design is also sound, so there is no design deficiency. The auditor would still confirm the emergency was genuine and match the account's activity log to the ticket. See [Emergency Changes](/isc/information-systems/change-management#emergency-changes).",
+      "followups": [
+        "How would the auditor test emergency changes across the year?",
+        "What makes \"emergency\" a possible back door?",
+        "Why use a temporary account rather than standing access?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00114.mcq-explain-choices": 1,
+    "MCQ-ISC-00114.mcq-concept": 1,
+    "MCQ-ISC-00114.mcq-remember": 1
+  }
+}

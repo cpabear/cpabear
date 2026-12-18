@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00621",
+  "hash": "058448091b42",
+  "answers": [
+    {
+      "id": "MCQ-REG-00621.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,837. The fees are business income, so they move to Schedule C, where the $4,000 of expenses reduces them to $26,000 of net profit, $4,000 less than the $30,000 the draft reported. Self-employment tax on that profit is $26,000 × 92.35% × 15.3% = $3,674, and half of it, $1,837, is an adjustment to income. AGI falls by $4,000 + $1,837 = $5,837.\n\n**$0.** This assumes moving the fees to another line leaves AGI unchanged. On Schedule C, the expenses become deductible, and half of the new self-employment tax is an adjustment to income, so AGI drops.\n\n**$1,837.** This counts only the deduction for half of self-employment tax. The $4,000 of business expenses also reduces AGI once the fees are reported on Schedule C.\n\n**$4,000.** This deducts the business expenses but leaves out the adjustment for half of the $3,674 of self-employment tax.\n\n**$5,837.** This is the answer: $4,000 of expenses plus the $1,837 adjustment.\n\nSky's $50,000 of wages leave plenty of room under the Social Security wage base, so the full 15.3% rate applies. Lower AGI does not mean lower tax, though: with $3,674 of self-employment tax now due, Sky's total tax still rises, even if the business brings a QBI deduction below AGI.",
+      "followups": [
+        "Does Sky get a QBI deduction for the consulting?",
+        "When do fees belong on line 8z instead?",
+        "Where does the self-employment tax itself go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00621.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where fees reported on Form 1099-NEC belong, and what the move to Schedule C does to AGI.\n\nForm 1099-NEC tells the reviewer only that someone who is not an employee was paid. When the work is a trade or business, carried on regularly for profit, the fees belong on Schedule C, with the expenses of earning them. The net profit is subject to self-employment tax on Schedule SE, and half of that tax is an adjustment to income on Schedule 1. Schedule 1, line 8z is for income with no line of its own that does not come from a business.\n\nA draft that puts business fees on line 8z skips the expenses, the self-employment tax, and the deduction for half of it:\n\n| Sky's consulting | Draft | Corrected |\n|---|---:|---:|\n| Income in total income | $30,000 | $26,000 |\n| Adjustment for half of self-employment tax | 0 | (1,837) |\n| Net addition to AGI | $30,000 | $24,163 |\n\nAGI falls by $30,000 - $24,163 = $5,837. The self-employment tax behind the adjustment is $26,000 × 92.35% × 15.3% = $3,674, at the full rate because Sky's $50,000 of wages leave plenty of room under the Social Security wage base.\n\nSo the correction usually lowers AGI while it raises total tax. Here AGI falls by $5,837, but $3,674 of self-employment tax is now due. See [Nonemployee Compensation on Form 1099-NEC](/reg/taxation-of-individuals/how-to-review-form-1040#nonemployee-compensation-on-form-1099-nec).",
+      "followups": [
+        "What makes the consulting a trade or business?",
+        "Would a one-time fee also go on Schedule C?",
+        "Does the QBI deduction reduce AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00621.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the fees.** Consulting that Sky does regularly as a side business is a trade or business, so the $30,000 moves from line 8z to Schedule C.\n2. **Compute net profit.** $30,000 - $4,000 of expenses = $26,000.\n3. **Compute net earnings from self-employment.** $26,000 × 92.35% = $24,011.\n4. **Compute self-employment tax.** $24,011 × 15.3% = $3,674. Her wages leave plenty of room under the Social Security wage base, so the full rate applies.\n5. **Compute the adjustment.** Half of $3,674 = $1,837, on Schedule 1.\n6. **Compare AGI.** The draft added $30,000. The correction adds $26,000 - $1,837 = $24,163. AGI falls by $30,000 - $24,163 = $5,837, which is $4,000 + $1,837.\n\nOn the exam, moving income to Schedule C changes AGI in two pieces: the expenses and half of the self-employment tax. Missing either one leads to a distractor.",
+      "followups": [
+        "What if Sky's expenses had been $10,000?",
+        "What if the consulting had been a one-time job?",
+        "Does Sky's total tax go up or down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00621.mcq-explain-choices": 1,
+    "MCQ-REG-00621.mcq-concept": 1,
+    "MCQ-REG-00621.mcq-steps": 1
+  }
+}

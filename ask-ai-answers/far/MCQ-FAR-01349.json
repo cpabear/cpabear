@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01349",
+  "hash": "781970865f6e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01349.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Bear is the plaintiff, so its suit is a gain contingency, and a gain contingency is recognized only when it is realized, which here happened in Year 2.\n\n**$0.** This is the answer. At December 31, Year 1, the trial court's award was under appeal, so nothing had been realized. The settlement on February 12, Year 2, realized the gain in Year 2. Bear reports no receivable at year-end, discloses the settlement in its Year 1 statements, and recognizes a $320,000 gain in Year 2.\n\n**$280,000.** This accrues counsel's probable estimate, as Bear would for a loss contingency that is probable and can be estimated. Gain contingencies follow a stricter rule: they are not recognized before they are realized, however probable they are.\n\n**$320,000.** This treats the February settlement as a recognized subsequent event because the suit existed at year-end. That reasoning works when the company is the defendant and the settlement measures a year-end obligation. For a plaintiff, the settlement is the realization of the gain, and it happened after the balance sheet date.\n\n**$400,000.** This recognizes the trial court's November award. The supplier appealed, so the award could still be reduced or overturned, and it was not realized at year-end. The case later settled for less.\n\n| Amount | Source | Why it is not reported at year-end |\n|---|---|---|\n| $280,000 | Counsel's estimate | Gains are not accrued on probability |\n| $320,000 | Settlement in February, Year 2 | Realized after year-end |\n| $400,000 | Trial award under appeal | Not realized |",
+      "followups": [
+        "What if Bear had been the defendant instead?",
+        "What if the supplier had paid in December, Year 1?",
+        "What should Bear's subsequent event note say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01349.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the one-sided limit on recognized subsequent events. A settlement after year-end usually reaches back into the year-end statements when the suit existed at the balance sheet date. That works for losses, but not for gains.\n\nThe rule from ASC 450: a lawsuit in which the company is the defendant is a loss contingency, and a settlement after year-end is evidence about an obligation that existed at year-end, so the accrual is adjusted. A lawsuit in which the company is the plaintiff is a gain contingency, and gain contingencies are not recognized until they are realized, because recognizing them sooner might record income before it is realized. A settlement after year-end is realized after year-end, so it is disclosed as a subsequent event and recognized in the period of the settlement.\n\nApplied to Bear: at December 31, Year 1, the trial award was under appeal and counsel's $280,000 estimate was only a probability, so nothing was realized. The supplier agreed to settle for $320,000 on February 12, Year 2. Bear reports no receivable and no gain at year-end, discloses the settlement in its Year 1 statements, and recognizes the $320,000 gain in Year 2.\n\nThe chapter's section on [Gain Contingencies Resolved After Year-End](/far/special-topics-and-transactions/subsequent-events#gain-contingencies-resolved-after-year-end) works the same rule for a patent suit.",
+      "followups": [
+        "Why are losses and gains treated so differently?",
+        "What if the supplier had paid before year-end?",
+        "How would a counterclaim against Bear be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01349.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify Bear's role.** Bear is the plaintiff, so the suit is a gain contingency, not a loss contingency.\n2. **Apply the realization test at year-end.** The $400,000 award was under appeal, and counsel's $280,000 is only a probable estimate. Nothing was realized at December 31, Year 1.\n3. **Date the settlement.** The supplier agreed to pay $320,000 on February 12, Year 2, after the balance sheet date, so the gain was realized in Year 2.\n4. **Report the result.** Receivable at December 31, Year 1: $0. The Year 1 statements disclose the settlement, and Year 2 income includes the $320,000 gain.\n\nThe receivable is $0. Exam habit: before applying the recognized-event rule to a lawsuit, check which side of the suit the company is on.",
+      "followups": [
+        "How would the answer change if Bear were the defendant?",
+        "In which period does Bear record the $320,000 gain?",
+        "Does Bear disclose anything about the suit in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01349.mcq-explain-choices": 1,
+    "MCQ-FAR-01349.mcq-concept": 1,
+    "MCQ-FAR-01349.mcq-steps": 1
+  }
+}

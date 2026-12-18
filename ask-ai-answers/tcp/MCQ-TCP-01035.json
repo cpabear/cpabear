@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01035",
+  "hash": "7ca421f4a6b4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01035.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the adjustment increases the basis of Grizzly's capital and §1231 property. With a §754 election, a distribution that gives the distributee gain, or leaves the distributee with less basis in distributed property than the partnership had, increases the basis of the partnership's remaining property.\n\n**Decreases the basis by Jamie's gain.** This has the direction backward. A distributee's gain increases the basis of the partnership's remaining property. A decrease comes from the opposite events, a loss the distributee recognizes or the distributee taking more basis in property than the partnership had, and only a liquidating distribution can produce either.\n\n**Adjusts only Jamie's share.** This describes a §743(b) adjustment, which belongs only to a partner who bought or inherited an interest. A §734(b) adjustment belongs to the partnership as a whole, so it benefits the other partner as well as Jamie.\n\n**Required only above $250,000.** With a §754 election in effect, Grizzly makes the adjustment whatever its size. The $250,000 test applies only when there is no election, and only to decreases: without the election, a decrease of more than $250,000 is required anyway.\n\n**Increases the basis of capital and §1231 property.** This is the answer. The increase is Jamie's §731 gain plus the $12,000 by which Grizzly's basis in the stock exceeds his zero basis. Under §755, an increase from the distributee's gain, or from basis lost on a capital asset, goes to the partnership's remaining capital assets and §1231 property, so the gym building's basis rises.\n\nIn Exercise 2, where Jamie's gain is $10,000, the adjustment would be $10,000 + $12,000 = $22,000.",
+      "followups": [
+        "How would Grizzly compute the adjustment amount here?",
+        "What happens to the lost $12,000 without a §754 election?",
+        "When is a §743(b) adjustment made instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01035.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the §734(b) adjustment: how a partnership with a §754 election repairs the gap a distribution opens between its inside basis and the partners' outside basis.\n\nThe idea: when a distributee recognizes gain, or takes distributed property at less than the partnership's basis, the partnership's remaining assets end up with more built-in gain than the partners' outside bases reflect. Without a fix, that gain could be taxed again later. The §754 election lets the partnership raise the basis of what it still owns by the same amount.\n\nThe rules:\n\n- With a §754 election, after a distribution the partnership increases the basis of its remaining property by the distributee's §731(a)(1) gain plus any excess of the partnership's basis in the distributed property over the distributee's basis in it.\n- A liquidating distribution can call for a decrease instead. Without the election, no adjustment is made, except that a decrease of more than $250,000 is required anyway.\n- Under §755, an increase from gain, or from basis lost on a capital asset, goes to the remaining capital assets and §1231 property.\n- The adjustment belongs to the partnership, so every partner benefits, unlike a §743(b) adjustment.\n\nApplied here: Jamie's gain and the $12,000 of basis the stock lost both increase basis, and the increase goes to the gym building and Grizzly's other capital assets and §1231 property.\n\nThe chapter works the numbers in [The §734(b) Adjustment](/tcp/entity-tax-compliance/reviewing-basis-schedules#the-734b-adjustment).",
+      "followups": [
+        "Who benefits from the gym building's higher basis?",
+        "How does a §743(b) adjustment differ in who benefits?",
+        "What triggers a required decrease without a §754 election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01035.mcq-explain-choices": 2,
+    "MCQ-TCP-01035.mcq-concept": 2
+  }
+}

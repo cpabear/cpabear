@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00502",
+  "hash": "bc7c1060822d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00502.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an LLC with two members that files no election. A domestic LLC is an eligible entity, and an eligible entity with two or more owners is a partnership by default.\n\n**An LLC with two members that files no election.** This is the answer. Every domestic LLC can choose its classification, and when it chooses nothing, the default applies: with two or more owners, it is taxed as a partnership.\n\n**An LLC whose only member, Kodiak Corp., files no election.** An eligible entity with one owner is disregarded by default, so this LLC's business is reported as a branch or division of Kodiak Corp. A partnership needs at least two owners, and one member cannot make one.\n\n**An LLC with two members that files a timely Form 2553.** A timely S election is also treated as an election to be taxed as a corporation, so the LLC needs no Form 8832. It is taxed as an S corporation, not a partnership.\n\n**A state-law corporation with two shareholders that files Form 8832.** A business organized as a corporation under state law is a per se corporation. It is always taxed as a corporation and cannot elect partnership status, whatever form it files.",
+      "followups": [
+        "Can the two-member LLC later elect to be a corporation?",
+        "How long must an entity wait to change classification again?",
+        "When does a Form 8832 election take effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00502.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the check-the-box regulations: state law decides what an entity is, and these rules decide how it is taxed.\n\nThe first split is between two kinds of entity:\n\n- A **per se corporation**, such as a business organized as a corporation under state law (and a few others, such as insurance companies and certain banks), is always taxed as a corporation. It has no choice.\n- Any other business entity, including every domestic LLC, is an **eligible entity**. It has a default classification and can elect a different one.\n\n| Eligible entity | Default | Can elect to be |\n|---|---|---|\n| Two or more owners | Partnership | Taxed as a corporation |\n| One owner | Disregarded | Taxed as a corporation |\n\nAn eligible entity elects on Form 8832, or it can go straight to S corporation status with a timely Form 2553, which also counts as an election to be taxed as a corporation.\n\nApply this to the four entities. The two-member LLC that files nothing takes the default for two owners, a partnership. Kodiak's one-member LLC takes the default for one owner and is disregarded. The two-member LLC that files Form 2553 is an S corporation. The state-law corporation is a per se corporation, so its Form 8832 cannot make it a partnership. Only the first is taxed as a partnership for 2026. See [Default Classification and the Check-the-Box Election](/tcp/entity-tax-planning/formation-and-liquidation#default-classification-and-the-check-the-box-election).",
+      "followups": [
+        "What happens when a disregarded entity elects corporate status?",
+        "Is a change in classification ever taxable?",
+        "Can a corporation elect to be taxed as a partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00502.mcq-explain-choices": 1,
+    "MCQ-TCP-00502.mcq-concept": 1,
+    "MCQ-TCP-00502.mcq-remember": 1
+  }
+}

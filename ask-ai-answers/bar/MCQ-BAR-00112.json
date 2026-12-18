@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00112",
+  "hash": "b23e0ca9e930",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00112.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. Customer profitability analysis starts with Summit's gross margin and subtracts the cost of the activities Summit causes, charged at each pool's rate: $30,000 ÷ 600 = $50 per order and $42,000 ÷ 350 = $120 per delivery.\n\n**$35,000.** This is the answer. Summit's 500 orders cost 500 × $50 = $25,000 and its 250 deliveries cost 250 × $120 = $30,000, $55,000 in all, so its customer profit is $90,000 - $55,000 = $35,000.\n\n**$54,000.** This splits the $72,000 of customer costs in proportion to sales, $36,000 to each retailer, and $90,000 - $36,000 = $54,000. Activity-based costing assigns them by orders and deliveries, and Summit caused most of both.\n\n**$65,000.** This charges Summit only for order processing, $90,000 - $25,000, and leaves out its $30,000 of deliveries. Each activity the customer causes is charged at its own rate.\n\n**$90,000.** This is Summit's gross margin, before the costs of serving it. Customer profitability analysis subtracts the activity costs the customer causes.\n\nThe $60,000 of office rent is there to distract: neither customer causes it, so it is left unassigned.",
+      "followups": [
+        "What is Trailhead's customer profit for Year 2?",
+        "How could Moon Bear make Summit more profitable?",
+        "Should Moon Bear drop Summit as a customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00112.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests customer profitability analysis, which is activity-based costing applied to customers instead of products.\n\nThe idea: two customers that buy the same amount can cost very different amounts to serve. One orders in large, planned lots; the other places many small orders that each need processing and a delivery. A sales-based allocation hides that difference, and activity rates reveal it.\n\nThe method: start with the gross margin on the customer's purchases, then subtract the cost of each activity the customer causes, at that activity's rate. The rates are $30,000 ÷ 600 = $50 per order and $42,000 ÷ 350 = $120 per delivery.\n\n| Year 2 | Trailhead | Summit |\n|---|---:|---:|\n| Gross margin | $90,000 | $90,000 |\n| Orders at $50 (100 and 500) | (5,000) | (25,000) |\n| Deliveries at $120 (100 and 250) | (12,000) | (30,000) |\n| Customer profit | $73,000 | $35,000 |\n\nOn the same $300,000 of purchases, Summit earns Moon Bear $38,000 less than Trailhead, because of its frequent orders and deliveries. The office rent is caused by neither customer, so it stays out of the analysis.\n\nThese are selling and administrative costs, so they never enter inventory. The analysis serves internal decisions such as minimum order sizes, delivery fees, or discounts for larger orders. See [Activity-Based Costing for Customers](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-for-customers).",
+      "followups": [
+        "Why not spread customer costs in proportion to sales?",
+        "Are customer activity costs ever included in inventory?",
+        "Would dropping Summit save all $55,000 of its costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00112.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the activity rates.** Orders: $30,000 ÷ 600 = $50. Deliveries: $42,000 ÷ 350 = $120.\n2. **Charge Summit for its orders.** 500 × $50 = $25,000.\n3. **Charge Summit for its deliveries.** 250 × $120 = $30,000.\n4. **Total Summit's activity costs.** $25,000 + $30,000 = $55,000.\n5. **Subtract from gross margin.** $90,000 - $55,000 = $35,000.\n\nThe answer is $35,000.\n\nLeave out the $60,000 of office rent: no customer causes it. On the exam, check the driver totals against the customers: 100 + 500 = 600 orders and 100 + 250 = 350 deliveries, so the two retailers use all of each pool.",
+      "followups": [
+        "What is Trailhead's customer profit?",
+        "What if Summit cut its deliveries to 150?",
+        "How would a sales-based split change Summit's profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00112.mcq-explain-choices": 1,
+    "MCQ-BAR-00112.mcq-concept": 1,
+    "MCQ-BAR-00112.mcq-steps": 1
+  }
+}

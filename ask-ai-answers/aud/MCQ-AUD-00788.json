@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00788",
+  "hash": "719359bf41c3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00788.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. The product liability loss is probable and has a best estimate within its range, so Panda accrues that estimate. The other two suits are disclosed, not accrued.\n\n**$200,000.** This accrues the minimum of the range. The minimum applies only when no amount in the range is a better estimate than any other; here $350,000 is the best estimate.\n\n**$350,000.** This is the answer. Only the product liability suit is both probable and reasonably estimable, and $350,000 is its best estimate. Any reasonably possible loss above $350,000, up to the $600,000 top of the range, is disclosed.\n\n**$500,000.** This also accrues the reasonably possible supplier suit: $350,000 + $150,000 = $500,000. A reasonably possible loss is disclosed, with its estimate, but not accrued.\n\n**$600,000.** This accrues the top of the range. The accrual is the best estimate when one exists, and any reasonably possible additional loss is disclosed.\n\nThe employment suit is the quiet trap. Its loss is probable, but it cannot be reasonably estimated, so nothing is accrued for it. Panda discloses the suit and states that an estimate cannot be made.",
+      "followups": [
+        "What if no amount in the range were a better estimate?",
+        "What does Panda disclose about the employment suit?",
+        "Would a remote suit need any disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00788.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests both conditions for accruing a loss contingency, and how to measure a loss estimated as a range.\n\nUnder ASC 450-20, a loss is accrued only when it is probable and the amount can be reasonably estimated. Each condition can fail on its own:\n\n| Lawsuit | Probable? | Estimable? | Treatment |\n|---|---|---|---|\n| Product liability | Yes | Yes: $350,000 best estimate within $200,000 to $600,000 | Accrue $350,000 |\n| Employment | Yes | No | Disclose the suit and state that an estimate cannot be made |\n| Supplier contract | No, reasonably possible | $150,000 | Disclose with the estimate; no accrual |\n\nFor a range, the measurement rule has two branches. If an amount in the range is a better estimate than any other, accrue that amount. Only when no amount is better than another does the entity accrue the minimum and disclose the possible additional loss. Panda's lawyer gives $350,000 as the best estimate, so the minimum rule does not apply.\n\nThe auditor's job is to check that Panda followed these rules, using the lawyer's response and management's agreement with it. The total accrual is $350,000. See [What the Auditor Is Evaluating](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#what-the-auditor-is-evaluating).",
+      "followups": [
+        "Why is an unestimable probable loss not accrued?",
+        "What if the supplier suit were remote instead?",
+        "Where does the auditor get the lawyer's assessments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00788.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each suit.** Product liability: probable. Employment: probable. Supplier contract: reasonably possible.\n2. **Check estimability for the probable suits.** Product liability has a range with a best estimate, $350,000. The employment suit cannot be reasonably estimated, so it is disclosed, not accrued.\n3. **Measure the product liability accrual.** A best estimate exists within the range, so accrue it: $350,000. The $200,000 minimum is used only when no amount is better than another.\n4. **Exclude the reasonably possible suit.** The supplier suit is disclosed with its $150,000 estimate, not accrued.\n5. **Total the accruals.** $350,000 + $0 + $0 = $350,000.\n\nPanda should accrue $350,000.\n\nOn the exam, test both conditions for every probable item. \"Cannot be reasonably estimated\" turns a probable loss into a disclosure only.",
+      "followups": [
+        "What if the employment loss became estimable before issuance?",
+        "Is the $600,000 top of the range disclosed anywhere?",
+        "What if management's estimate differed from the lawyer's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00788.mcq-explain-choices": 1,
+    "MCQ-AUD-00788.mcq-concept": 1,
+    "MCQ-AUD-00788.mcq-steps": 1
+  }
+}

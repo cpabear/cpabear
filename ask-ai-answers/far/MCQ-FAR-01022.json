@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01022",
+  "hash": "f2c234e4e853",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01022.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. Income tax expense in continuing operations is the tax on pretax income from continuing operations only. Discontinued operations carry their own tax effect, and unusual or infrequent items stay inside continuing operations, before tax.\n\n**$70,000.** This applies 25% to all pretax income, $280,000 ($400,000 - $120,000), including the discontinued component's loss. Discontinued operations are reported net of their own tax, so their $30,000 tax benefit stays with them, below income from continuing operations. The mistake is taxing the whole year on one line.\n\n**$87,500.** This deducts the $50,000 of dividends before applying the rate: ($400,000 - $50,000) × 25%. Dividends are a distribution to owners. They reduce retained earnings, not income, so they do not reduce income tax expense.\n\n**$100,000.** This is the answer. Pretax income from continuing operations is $1,500,000 - $1,000,000 - $100,000 = $400,000, and 25% of it is $100,000.\n\n**$125,000.** This leaves the flood loss out of continuing operations: ($1,500,000 - $1,000,000) × 25%. That treats the loss like an old extraordinary item, net of tax below income from continuing operations. GAAP no longer has that category. An item that is unusual, infrequent, or both is reported in continuing operations before tax, and its tax effect is part of income tax expense.\n\n| Line | Amount |\n|---|---:|\n| Pretax income from continuing operations | $400,000 |\n| Income tax expense (25%) | (100,000) |\n| Income from continuing operations | 300,000 |\n| Loss from discontinued operations, net of $30,000 tax benefit | (90,000) |\n| Net income | $210,000 |",
+      "followups": [
+        "Can the flood loss be shown as its own line?",
+        "Why are discontinued operations the only section net of tax?",
+        "How would a gain on discontinued operations change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01022.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what belongs in income from continuing operations and how income tax is split between continuing and discontinued operations.\n\nThe idea: income from continuing operations is what the ongoing business earned after tax. It includes operating revenues and expenses, nonoperating items, unusual or infrequent items, and the income tax expense on all of them. Discontinued operations come after it, shown net of their own tax, so readers can see the continuing business on its own.\n\nThe rules:\n\n- An item that is unusual in nature or infrequent in occurrence stays in income from continuing operations. It may be shown as a separate line or described in the notes, but it is reported before tax.\n- GAAP no longer has an extraordinary items category, so discontinued operations are the only section reported net of tax.\n- Dividends are distributions to owners, not expenses.\n\nApplied to Panda: pretax income from continuing operations is $1,500,000 - $1,000,000 - $100,000 = $400,000, including the flood loss. Income tax expense on it is 25%, or $100,000, leaving $300,000. The discontinued component's $120,000 loss carries its own $30,000 tax benefit and is reported at $90,000 below that line. The dividends affect retained earnings only.\n\nSee [Income from Continuing Operations](/far/financial-statement-presentation/income-statement#income-from-continuing-operations).",
+      "followups": [
+        "What happened to extraordinary items under current GAAP?",
+        "How is the $30,000 tax benefit presented?",
+        "Where do the dividends appear in the financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01022.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find pretax income from continuing operations.** Revenues less ordinary expenses less the flood loss: $1,500,000 - $1,000,000 - $100,000 = $400,000. The flood loss stays in, before tax.\n2. **Set aside the discontinued component.** Its $120,000 loss is reported below income from continuing operations with its own tax effect: $120,000 × 25% = $30,000 benefit, for a net loss of $90,000.\n3. **Ignore the dividends.** They reduce retained earnings, not income.\n4. **Apply the rate to continuing operations only.** $400,000 × 25% = $100,000.\n\nIncome tax expense in continuing operations is $100,000, and income from continuing operations is $300,000. On the exam, separate the discontinued items first, then tax what is left.",
+      "followups": [
+        "What is Panda's net income for Year 2?",
+        "What if the flood loss were only unusual, not infrequent?",
+        "Would an unrealized gain on AFS securities change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01022.mcq-explain-choices": 1,
+    "MCQ-FAR-01022.mcq-concept": 1,
+    "MCQ-FAR-01022.mcq-steps": 1
+  }
+}

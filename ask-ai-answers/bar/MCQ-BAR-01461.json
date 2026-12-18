@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01461",
+  "hash": "2b79b8b16035",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01461.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,100,000. Opportunity cost is the benefit of the best alternative given up. Using the land for the warehouse means not selling it, so the cost of the land to the project is what Panda could get for it today.\n\n**$0.** This treats land Panda already owns as free. Using it takes no cash outlay, but it does have a cost: building on it gives up the chance to sell it for $1,100,000.\n\n**$300,000.** This is what Panda paid years ago, the land's book value. That money is spent whatever Panda decides now, so it is a sunk cost and is irrelevant to the decision.\n\n**$800,000.** This is the gain Panda would record on a sale, $1,100,000 - $300,000. But by keeping the land, Panda gives up the whole $1,100,000 of proceeds, not just the part above book value.\n\n**$1,100,000.** This is the answer. The best alternative to building is selling, which would bring in $1,100,000 net of selling costs. That amount never appears in Panda's accounting records, but it is a real cost of the warehouse.\n\n| Amount | What it is | Relevant? |\n|---|---|---|\n| $300,000 | Historical cost (sunk) | No |\n| $800,000 | Accounting gain on a sale | No |\n| $1,100,000 | Net proceeds given up | Yes |\n| $2,400,000 | Construction cost | Yes, as a separate cost of the project |\n\nSo the warehouse has to be worth more than $2,400,000 + $1,100,000 = $3,500,000 to Panda to beat selling the land.",
+      "followups": [
+        "What if another buyer offered $1,250,000?",
+        "Why is book value irrelevant to the decision?",
+        "How does opportunity cost apply to a make-or-buy choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01461.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests opportunity cost: the benefit given up by choosing one alternative over the next best one.\n\nIn plain English, an asset a company already owns is not free to use. If it could be sold or put to another use, using it for one project means giving up that other benefit. That forgone benefit never appears in the accounting records, but it is as real a cost of the decision as any check the company writes.\n\nThe rule: opportunity cost = the benefit of the best alternative not chosen. Past costs, such as what was paid for an asset, are sunk and do not affect the choice. The chapter lists keeping an asset versus selling it as a classic case, where the opportunity cost is the forgone sale proceeds.\n\nApplied to Panda: the alternative to building on the land is selling it to the developer for $1,100,000, net of selling costs. So the land costs the warehouse project $1,100,000. The $300,000 Panda paid years ago is a sunk cost; nothing Panda decides now can change it. The $800,000 accounting gain is not the right measure either, because keeping the land gives up all of the proceeds. The $2,400,000 construction cost is a separate cost, so the warehouse must justify $3,500,000 in total.\n\nSee [Opportunity Cost](/bar/business-analysis-prospective/economic-and-market-influences#opportunity-cost).",
+      "followups": [
+        "What if Panda had two possible buyers for the land?",
+        "How does opportunity cost apply to a special order?",
+        "Why do accounting records leave out opportunity costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01461.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the decision.** Panda can build on the land or sell it, but not both.\n2. **Find the best alternative.** Selling brings $1,100,000, net of selling costs.\n3. **Set aside the sunk cost.** The $300,000 paid for the land is spent either way.\n4. **Set aside the gain.** $1,100,000 - $300,000 = $800,000 is an accounting gain, not what Panda gives up.\n5. **State the opportunity cost.** Using the land gives up $1,100,000.\n6. **Put it in context.** The project's total cost is $2,400,000 + $1,100,000 = $3,500,000.\n\nThe opportunity cost is $1,100,000. On the exam, ask what the company would get from the best alternative, and ignore what it paid in the past.",
+      "followups": [
+        "What if the offer were before selling costs?",
+        "Would the answer change if the land had cost $1,500,000?",
+        "How should Panda compare the project with selling?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01461.mcq-explain-choices": 1,
+    "MCQ-BAR-01461.mcq-concept": 1,
+    "MCQ-BAR-01461.mcq-steps": 1
+  }
+}

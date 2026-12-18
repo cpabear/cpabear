@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01375",
+  "hash": "76b121252f29",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01375.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Its dividends can be skipped without putting Polar in default.\" Preferred stock pays a fixed dividend, like interest, but Polar has no legal obligation to pay it, and the dividend is not tax-deductible.\n\n**Dividends can be skipped without default.** This is the answer. Interest on bonds is a mandatory payment: missing one is a default. Preferred dividends are expected by investors and come ahead of anything paid to common shareholders, but the board can skip them without breaking a contract. That is why the chapter describes preferred stock's risk to the firm as no legal obligation, but expected.\n\n**Dividends reduce taxable income.** This confuses preferred dividends with interest. Interest is deductible, so the government in effect pays part of it. Preferred dividends are paid out of after-tax income, so they give Polar no tax saving.\n\n**Holders paid ahead of bondholders.** The order runs the other way. In a liquidation, lenders are paid first, then preferred shareholders, then common shareholders. Preferred stock is preferred only over common stock.\n\n**Lower after-tax cost than the bonds.** At the same 7% rate, the bonds cost 7% × (1 - 25%) = 5.25% after tax, while the preferred stock costs the full 7%. Without a tax deduction, and with more risk for its holders than lenders take, preferred stock is usually the more expensive of the two.\n\n| Feature | Bonds | Preferred stock |\n|---|---|---|\n| Payment | Interest, mandatory | Dividend, expected but not required |\n| Tax-deductible | Yes | No |\n| Cost at a 7% rate and 25% tax | 5.25% | 7% |\n| Rank in liquidation | First | After lenders, before common |",
+      "followups": [
+        "Why is common equity the most expensive source?",
+        "Does preferred stock add financial leverage?",
+        "How do flotation costs change the cost of preferred stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01375.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the sources of capital differ in cost and in risk to the company.\n\nThe idea: a company raises money from lenders and from owners, and each asks for something different. Lenders get a contract: fixed interest on fixed dates, and missing a payment is a default. Owners get no contract. Preferred shareholders expect a fixed dividend, and common shareholders expect a return that grows with the company, but neither can force a payment.\n\nThe rule, from the chapter's table:\n\n- **Debt.** The cost is interest expense, which is tax-deductible. The risk to the firm is mandatory payments and default.\n- **Preferred equity.** The cost is preferred dividends, which are not tax-deductible. There is no legal obligation to pay them, but they are expected.\n- **Common equity.** The cost is the return shareholders require. There is no fixed obligation, but new shares dilute existing owners.\n\nApplied to Polar: the bonds and the preferred stock both carry a 7% rate, but they are not the same deal. The bond interest is deductible, so it costs 7% × 75% = 5.25% after tax, and it must be paid. The preferred dividend costs the full 7%, but Polar can skip it without defaulting. Preferred stock trades a higher cost for more flexibility, and lenders still rank ahead of preferred shareholders in a liquidation.\n\nSee [Sources of Capital](/bar/business-analysis-prospective/capital-structure#sources-of-capital) and [Cost of Preferred Stock](/bar/business-analysis-prospective/capital-structure#cost-of-preferred-stock).",
+      "followups": [
+        "Why do lenders accept a lower return than owners?",
+        "How do preferred dividends affect the degree of financial leverage?",
+        "Why is debt cheap only up to a point?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01375.mcq-explain-choices": 1,
+    "MCQ-BAR-01375.mcq-concept": 1
+  }
+}

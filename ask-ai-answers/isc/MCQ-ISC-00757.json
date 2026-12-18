@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00757",
+  "hash": "d83b877f34a8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00757.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in the description of tests, with the service auditor's procedures. The description of tests and results describes internal audit's work and the service auditor's procedures with respect to it, so readers can see whose testing supports each result.\n\n**In the description of tests, with the service auditor's procedures.** This is the answer. Honeycomb & Hollow used internal audit's testing of the quarterly access review as evidence. The test description for that control should say what internal audit did and what Honeycomb & Hollow did with respect to that work, such as reperforming some of internal audit's tests.\n\n**In the opinion paragraph, dividing responsibility for the conclusion.** The opinion makes no reference to internal audit. Internal auditors are employees of the service organization, not independent of it, and the service auditor alone is responsible for the opinion, whatever work it used.\n\n**In management's assertion, since internal audit is part of management.** The assertion is management's statement about the description and the controls. How the service auditor gathered its evidence is described in the service auditor's own tests and results, not in management's assertion.\n\n**Nowhere, since the service auditor evaluated and tested the work.** Evaluating and testing the work is what allows the service auditor to use it at all. Readers are still told, in the description of tests, that internal audit performed it, because they need to know whose testing a result rests on.\n\nThe stem's details that the function reports to the audit committee and has six staff bear on whether the work could be used, and the service auditor has already settled that. They do not affect where the use is described.",
+      "followups": [
+        "How did the service auditor decide it could use the work?",
+        "What would the test description say about reperformance?",
+        "Why doesn't the opinion mention internal audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00757.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the use of internal audit's work shows up in a SOC 2 report.\n\nThe idea: when part of the evidence behind a result came from the service organization's own internal auditors, readers deserve to know that. But the service auditor cannot share responsibility for its opinion with people who work for the company being examined. So the report is transparent about the evidence and silent about internal audit in the opinion.\n\nThe rule: the service auditor may use internal audit's work as evidence about operating effectiveness after evaluating the function's objectivity, its competence, and whether it applies a systematic and disciplined approach, and after testing the work, for example by reperforming some of its items. In the report:\n\n| Part of the report | Mentions internal audit? |\n|---|---|\n| Description of tests and results | Yes: internal audit's work and the service auditor's procedures with respect to it |\n| Opinion | No: the service auditor alone is responsible for it |\n\nThe chapter's example reads: \"Internal audit inspected evidence of the review for each of the 52 weeks in the period. The service auditor reperformed internal audit's inspection for 5 of the 52 weeks and noted no differences.\"\n\nApplied to Polar: Honeycomb & Hollow evaluated the function's objectivity and competence, reperformed some of its tests, and used its testing of the quarterly access review. The use goes in the test description for that control, along with Honeycomb & Hollow's own procedures.\n\nSo the use of internal audit's work is described in the description of tests, with the service auditor's procedures. See [Using Internal Audit's Work](/isc/soc-engagements/evaluating-soc-2-controls#using-internal-audits-work).",
+      "followups": [
+        "What makes an internal audit function objective?",
+        "When should the auditor rely less on internal audit?",
+        "Does using internal audit's work reduce the auditor's responsibility?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00757.mcq-explain-choices": 1,
+    "MCQ-ISC-00757.mcq-concept": 1,
+    "MCQ-ISC-00757.mcq-remember": 1
+  }
+}

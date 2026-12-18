@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01219",
+  "hash": "f51436eb59b4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01219.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3. With $12,000,000 of total federal awards expended, the Type A threshold is $1,000,000, and each cluster counts as one program: the R&D cluster ($5,800,000), the SFA cluster ($1,600,000), and the teacher training grant ($1,900,000) each exceed it.\n\n**1.** This treats every award in both clusters as a separate program. No R&D award is over $600,000, and the largest SFA program is $700,000, so only the $1,900,000 teacher training grant would exceed $1,000,000. But a cluster counts as one program, and its expenditures are added together.\n\n**2.** This counts the SFA cluster as one program ($700,000 + $500,000 + $400,000 = $1,600,000) but treats each R&D award separately. R&D awards form a single cluster even when they come from several federal agencies, so the $5,800,000 R&D cluster is Type A too.\n\n**3.** This is the answer. The R&D cluster, the SFA cluster, and the teacher training grant are Type A. The $900,000 library services grant and the twelve programs of $300,000 or less are Type B.\n\n**4.** This also counts the $900,000 library services grant, as if the threshold were the former $750,000. Under the current table, total expenditures of $12,000,000 fall in the $1,000,000 to $34 million tier, so the threshold is $1,000,000, and $900,000 does not exceed it.",
+      "followups": [
+        "What kinds of clusters does the Uniform Guidance recognize?",
+        "Is a Type A cluster audited as one major program?",
+        "Which of these Type B programs would be risk-assessed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01219.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how clusters of programs are classified in Step 1. Some federal programs are so closely related that they share common compliance requirements, so the Uniform Guidance groups them into a cluster that counts as **one program** when the auditor determines major programs.\n\nThere are three kinds of cluster:\n\n- **Research and development (R&D)**, which forms a single cluster even when the awards come from several federal agencies\n- **Student financial assistance (SFA)**\n- **Other clusters** that OMB defines in the Compliance Supplement or that a state designates for awards it passes through to subrecipients\n\nThe auditor adds up the expenditures of all the programs in a cluster to classify it as Type A or Type B, and a cluster selected as a major program is audited as one major program.\n\nFor Kodiak College, total federal awards expended are $12,000,000, in the $1,000,000 to $34 million tier, so the Type A threshold is $1,000,000.\n\n| Program | Expenditures | Type |\n|---|---:|---|\n| R&D cluster, 18 awards from four agencies | $5,800,000 | A |\n| SFA cluster, three programs | $1,600,000 | A |\n| Teacher training grant | $1,900,000 | A |\n| Library services grant | $900,000 | B |\n| Twelve other programs, none over $300,000 | $1,800,000 in total | B |\n\nTaken one award at a time, both clusters would sink into Type B; added up, each is Type A. Kodiak has three Type A programs. See [Clusters of Programs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#clusters-of-programs).",
+      "followups": [
+        "Who defines the other clusters besides R&D and SFA?",
+        "Would the R&D cluster be tested as one major program?",
+        "What threshold would Kodiak use with $40 million expended?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01219.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find total federal awards expended.** $5,800,000 + $1,600,000 + $1,900,000 + $900,000 + $1,800,000 = $12,000,000.\n2. **Set the Type A threshold.** $12,000,000 falls in the $1,000,000 to $34 million tier, so the threshold is $1,000,000.\n3. **Treat each cluster as one program.** The R&D cluster totals $5,800,000, even though its 18 awards come from four agencies. The SFA cluster totals $700,000 + $500,000 + $400,000 = $1,600,000.\n4. **Compare each program with $1,000,000.** R&D cluster, $5,800,000: Type A. SFA cluster, $1,600,000: Type A. Teacher training, $1,900,000: Type A. Library services, $900,000: Type B. Each of the twelve others, $300,000 or less: Type B.\n5. **Count.** Three Type A programs.\n\nThe answer is 3.\n\nOn the exam, add up every cluster before comparing anything with the threshold, and use the current $1,000,000 floor, not the former $750,000.",
+      "followups": [
+        "How many Type B programs does Kodiak have?",
+        "What if the SFA cluster had totaled $950,000?",
+        "Must every R&D award come from the same agency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01219.mcq-explain-choices": 1,
+    "MCQ-AUD-01219.mcq-concept": 1,
+    "MCQ-AUD-01219.mcq-steps": 1
+  }
+}

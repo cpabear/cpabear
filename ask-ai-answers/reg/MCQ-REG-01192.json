@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01192",
+  "hash": "1103140bdf2a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01192.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000. A distribution before age 59½ bears a 10% additional tax unless an exception applies, and the exception for leaving an employer at 55 or older covers distributions from that employer's plan, not from an IRA.\n\n**$0.** This applies the separation-from-service exception to both distributions. Nell's 401(k) distribution qualifies, but the exception does not extend to an IRA, so her $10,000 IRA withdrawal still bears the tax.\n\n**$1,000.** This is the answer. Nell left Polar Inc. in 2026, the year she turned 56, so the $30,000 from Polar's 401(k) plan is exempt. The IRA withdrawal has no exception: 10% × $10,000 = $1,000.\n\n**$3,000.** This reverses the exception, taxing the 401(k) distribution (10% × $30,000) and exempting the IRA. The exception belongs to the plan of the employer she separated from.\n\n**$4,000.** This is the draft's figure, 10% × $40,000, with no exception at all. It ignores that Nell left Polar in the year she turned 56.\n\nBoth distributions are still taxable income, $40,000 in all, because she rolled over neither and has no basis. The 401(k) distribution is reported at its gross $30,000, not the $24,000 Nell received, and the $6,000 withheld is a payment credited against her 2026 tax.",
+      "followups": [
+        "What if Nell had left Polar the year she turned 54?",
+        "Could Nell avoid tax by rolling over within 60 days?",
+        "Which other exceptions apply to IRA withdrawals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01192.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the 10% additional tax on early distributions and one of its best-known exceptions.\n\nA distribution from an IRA or an employer plan before age 59½ is taxable like any other, and the taxable amount not rolled over also bears a 10% additional tax unless an exception applies. The exceptions include disability, a series of substantially equal periodic payments, and separation from an employer's service in or after the year the employee turns 55. That last one is narrow: it applies to the plan of the employer the employee left, and never to an IRA.\n\nThe reviewer checks each distribution against the exceptions rather than accepting a draft's computation. Form 1099-R helps, since code 1 means the payer knows of no exception, but the facts decide.\n\nApplied to Nell: she turned 56 in 2026 and retired from Polar Inc. the same year, so her $30,000 401(k) distribution meets the separation exception. Her $10,000 IRA withdrawal does not, and no other exception covers it, so it bears 10% × $10,000 = $1,000. Both distributions remain fully taxable, $40,000 in all, and the $6,000 withheld from the 401(k) distribution is credited as a payment.\n\nSee [Retirement Distributions and Social Security Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#retirement-distributions-and-social-security-benefits).",
+      "followups": [
+        "How does the 20% withholding on plan distributions work?",
+        "What does code 1 in box 7 mean?",
+        "Would a direct rollover of the 401(k) balance be taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01192.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the age.** Nell is 56, under 59½, so the 10% additional tax applies unless an exception does.\n2. **Test the 401(k) distribution.** She separated from Polar Inc. in the year she turned 56, which meets the age-55 exception for the employer's plan: $0 additional tax on the $30,000.\n3. **Test the IRA withdrawal.** The age-55 exception does not apply to IRAs, and no other exception fits: 10% × $10,000 = $1,000.\n4. **Total the additional tax.** $0 + $1,000 = $1,000.\n5. **Keep the income separate.** Both distributions are still taxable: $30,000 gross, not the $24,000 received, + $10,000 = $40,000.\n\nThe additional tax is $1,000. On the exam, test each account against the exceptions on its own.",
+      "followups": [
+        "What if Nell had rolled the 401(k) distribution into an IRA?",
+        "How is the $6,000 withheld reported on the return?",
+        "Does the age-55 exception apply to a SEP IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01192.mcq-explain-choices": 1,
+    "MCQ-REG-01192.mcq-concept": 1,
+    "MCQ-REG-01192.mcq-steps": 1
+  }
+}

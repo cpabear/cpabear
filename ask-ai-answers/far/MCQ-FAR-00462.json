@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00462",
+  "hash": "85f84a0f4166",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00462.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $288,000. Retirement removes the par and the original APIC on the shares, and because they cost less than they were originally issued for, the difference is credited to APIC.\n\n**$256,000.** This debits APIC for the $16,000 difference, as if the shares had cost more than their original issue price: $340,000 - $68,000 - $16,000 = $256,000. They cost $18 against an original $22, so the difference is a credit.\n\n**$272,000.** This removes the original APIC on the retired shares, $340,000 - $68,000 = $272,000, but leaves out the $16,000 credit, as if it went to retained earnings or income. A company cannot profit from dealing in its own shares, so the difference stays in APIC.\n\n**$288,000.** This is the answer. The original APIC is $22 - $5 = $17 a share, so retirement removes 4,000 × $17 = $68,000. The shares were originally issued for 4,000 × $22 = $88,000 and cost 4,000 × $18 = $72,000, so APIC (Retirement of Stock) is credited for $88,000 - $72,000 = $16,000. APIC is $340,000 - $68,000 + $16,000 = $288,000.\n\n**$340,000.** This treats the shares as still held in treasury. The cost method leaves APIC alone at reacquisition, but retirement removes the shares' par and original APIC.\n\nThe $90,000 of net income and the $500,000 of retained earnings are there to distract. Net income goes to retained earnings, and the retirement does not touch either one.\n\n```journal\nDr. Common Stock[e] 20,000\nDr. APIC (Common)[e] 68,000\nCr. Treasury Stock[ce] 72,000\nCr. APIC (Retirement of Stock)[e] 16,000\n```",
+      "followups": [
+        "What if the shares had cost $25 each?",
+        "Does the retirement change total stockholders' equity?",
+        "How do the share counts change on retirement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00462.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the retirement of treasury shares bought back for less than their original issue price.\n\nIn plain English, retiring shares unwinds their original issuance: the par and the APIC recorded when they were first sold come out of the books. Whatever the company paid to get them back is compared with what it originally received. When it paid less, the company has, in effect, kept some of the original investors' money, and that difference stays in contributed capital.\n\nThe rule: retirement debits Common Stock for par and APIC for the original APIC on the shares, and credits Treasury Stock for their cost. When cost is below the original issue price, the difference is credited to APIC, often APIC (Retirement of Stock). It never goes to retained earnings or income.\n\nFor Panda:\n\n| Item | Per share | 4,000 shares |\n|---|---:|---:|\n| Par removed from Common Stock | $5 | $20,000 |\n| Original APIC removed | 17 | 68,000 |\n| Original issue price | $22 | $88,000 |\n| Cost of the treasury shares | 18 | 72,000 |\n| Credit to APIC (Retirement of Stock) | $4 | $16,000 |\n\nAPIC ends at $340,000 - $68,000 + $16,000 = $288,000. Total equity does not change on retirement, because it already fell by the $72,000 cost at reacquisition. See [Retirement Below the Original Issue Price](/far/equity/stockholders-equity#retirement-below-the-original-issue-price).",
+      "followups": [
+        "How is a retirement above the original issue price recorded?",
+        "What if Panda bought and retired the shares at once?",
+        "Why can't the difference go to retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00462.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the original APIC per share.** $22 - $5 = $17. (Check: 20,000 × $17 = $340,000, the APIC balance given.)\n2. **Find the cost of the retired shares.** 4,000 × $18 = $72,000.\n3. **Remove par and original APIC.** Par: 4,000 × $5 = $20,000. APIC: 4,000 × $17 = $68,000. Together, $88,000.\n4. **Compare with cost.** $88,000 - $72,000 = $16,000 more than cost, credited to APIC (Retirement of Stock).\n5. **Compute ending APIC.** $340,000 - $68,000 + $16,000 = $288,000.\n\nPanda reports APIC of $288,000.\n\nOn the exam, compare cost with the original issue price, not with par. When cost is lower, the difference is credited to APIC. When cost is higher, the excess over the original issue price is charged to retained earnings, unless the question says otherwise.",
+      "followups": [
+        "What is Panda's common stock balance after retirement?",
+        "How many shares are issued and outstanding at year-end?",
+        "What is Panda's retained earnings at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00462.mcq-explain-choices": 1,
+    "MCQ-FAR-00462.mcq-concept": 1,
+    "MCQ-FAR-00462.mcq-steps": 1
+  }
+}

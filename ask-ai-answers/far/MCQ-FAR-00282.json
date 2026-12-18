@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00282",
+  "hash": "5c31e4a473b8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00282.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Kodiak intends to sell the bonds before it can recover their amortized cost, so the whole excess of amortized cost over fair value goes to net income, and no allowance is recorded.\n\n**$0.** This sends the whole decline to OCI, as for an ordinary market-driven decline on an available-for-sale bond. Because Kodiak intends to sell the bonds before recovering their amortized cost, the decline goes to net income instead.\n\n**$12,000.** This is the credit loss that would be recorded through an allowance if Kodiak planned to hold the bonds. The allowance approach, which splits the decline into credit and noncredit portions, does not apply when the investor intends to sell before recovery.\n\n**$18,000.** This is the noncredit portion of the decline, $30,000 - $12,000, which would go to OCI if Kodiak planned to hold the bonds. When the investor intends to sell, the decline is not split at all.\n\n**$30,000.** This is the answer. Amortized cost is the $300,000 par amount and fair value is $270,000, so the whole $300,000 - $270,000 = $30,000 is recognized in net income, and the bonds' amortized cost basis is written down to $270,000:\n\n```journal\nDec 31, Year 2\nDr. Impairment loss on AFS securities[lo] 30,000\nCr. Investment in AFS securities[a] 30,000\n```\n\nThe $12,000 credit loss estimate is there to tempt you into the split. It does not change the amount recognized.",
+      "followups": [
+        "Why is no allowance recorded here?",
+        "What is the bonds' amortized cost after the write-down?",
+        "How would the decline be split without the intent to sell?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00282.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one case in which an available-for-sale bond's whole decline in value goes to net income.\n\nOrdinarily, when an AFS bond's fair value falls below amortized cost, the decline is split: the credit loss goes to net income through an allowance, and the rest goes to OCI. That treatment assumes the investor may hold the bond while its value recovers. It changes if the investor **intends to sell** the bond, or **more likely than not will be required to sell** it, before it recovers its amortized cost. Then:\n\n- The entire excess of amortized cost over fair value is recognized in net income.\n- The amortized cost basis is written down to fair value.\n- No allowance is recorded, and nothing goes to OCI.\n\n| Situation | Credit portion | Noncredit portion |\n|---|---|---|\n| No intent or requirement to sell before recovery | Net income, through an allowance | OCI |\n| Intends, or more likely than not required, to sell before recovery | Net income | Net income |\n\nKodiak needs cash for an acquisition and intends to sell early in Year 3, before recovery. So the whole $300,000 - $270,000 = $30,000 goes to net income, whatever share of it is a credit loss, and the bonds' new amortized cost is $270,000. See [Available-for-Sale Securities](/far/assets/investments#available-for-sale-securities).",
+      "followups": [
+        "How would held-to-maturity bonds handle this decline?",
+        "What happens when Kodiak sells the bonds in Year 3?",
+        "What if Kodiak planned to hold the bonds to recovery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00282.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the decline.** Kodiak bought the bonds at par in Year 2, so amortized cost is $300,000: $300,000 - $270,000 = $30,000.\n2. **Check the intent to sell.** Kodiak intends to sell early in Year 3, before recovering amortized cost.\n3. **Apply the rule.** With an intent to sell before recovery, the whole excess of amortized cost over fair value goes to net income. There is no split and no allowance.\n4. **Record it.** A $30,000 loss in net income, with amortized cost written down to $270,000.\n\nThe loss in Year 2 net income is $30,000.\n\nOn the exam, read the intent-to-sell facts before the credit loss figure. If the investor intends to sell, or more likely than not will have to sell, before recovery, the credit loss estimate no longer matters.",
+      "followups": [
+        "What entry records the $30,000 loss?",
+        "At what amount are the bonds reported at year-end?",
+        "What if fair value had been $295,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00282.mcq-explain-choices": 1,
+    "MCQ-FAR-00282.mcq-concept": 1,
+    "MCQ-FAR-00282.mcq-steps": 1
+  }
+}

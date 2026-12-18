@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01464",
+  "hash": "d1af4dd504a9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01464.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $82,000. Intercompany balances must agree before they are eliminated: an item in transit is recorded by the company that has not caught up, and an error is corrected on the side that made it.\n\n**$78,000.** This takes Polar's payable as recorded. Polar's clerk debited the payable to Bear for a payment that went to an outside supplier, so the payable to Bear is $4,000 too low. Polar corrects it by debiting accounts payable and crediting the payable to Bear, which raises it to $82,000.\n\n**$82,000.** This is the answer. Bear: $90,000 - $8,000 of cash in transit = $82,000. Polar: $78,000 + $4,000 misposting corrected = $82,000. The agreed balance is eliminated in full.\n\n**$86,000.** This adds the $8,000 check back to Polar's payable ($78,000 + $8,000) to match Bear's record, and it misses the misposting. Polar paid and recorded the check correctly on December 29; Bear is the company that has not caught up, so Bear records the cash in transit.\n\n**$90,000.** This takes Bear's receivable as recorded. The $8,000 Polar mailed on December 29 is cash in transit at December 31. It belongs in consolidated cash, not in a receivable the group owes itself.\n\n| Item | Kind | Who records it |\n|---|---|---|\n| $8,000 check in the mail | In transit | Bear: debit cash, credit receivable from Polar |\n| $4,000 misposted supplier payment | Error | Polar: debit accounts payable, credit payable to Bear |",
+      "followups": [
+        "Would 80% ownership change the amount eliminated?",
+        "What if Polar had goods in transit from Bear?",
+        "What happens if the difference is left in place?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01464.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests reconciling intercompany balances before consolidation. Companies in a group keep two records of every balance between them: Bear's receivable from Polar is Polar's payable to Bear. Consolidated statements eliminate the pair in full, whatever the ownership percentage, so the two must agree first. A difference left in place would show up as an amount the group owes itself, and one forced out with a plug would hide its cause.\n\nThe rule: the reconciliation works like any other with two halves. Most differences are items in transit, recorded by one company and not yet by the other, and each is recorded as of the balance sheet date by the company that has not caught up. A difference that is not in transit is an error on one side and is corrected there.\n\nBear and Polar's $12,000 difference has one of each:\n\n- The $8,000 check is in transit. Polar recorded it on December 29; Bear received it January 3. Bear records it at December 31 (debit cash, credit receivable from Polar): $90,000 - $8,000 = $82,000.\n- The $4,000 is an error on Polar's side. A payment to an outside supplier was debited to the payable to Bear. Polar moves it to accounts payable: $78,000 + $4,000 = $82,000.\n\nBoth balances are now $82,000, and that amount is eliminated in full.\n\nSee [Reconciling Intercompany Balances](/far/accounting-basics/reconciliations-and-rollforwards#reconciling-intercompany-balances).",
+      "followups": [
+        "How are goods in transit between affiliates handled?",
+        "Why is the agreed balance eliminated in full?",
+        "What if Bear had billed a fee Polar had not recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01464.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the difference.** $90,000 - $78,000 = $12,000, explained by the $8,000 check and the $4,000 misposting.\n2. **Handle the item in transit.** Polar recorded the check; Bear has not. Bear records the cash in transit: $90,000 - $8,000 = $82,000.\n3. **Handle the error.** Polar's payable to Bear was reduced by a payment to someone else. Polar moves it to accounts payable: $78,000 + $4,000 = $82,000.\n4. **Confirm agreement.** $82,000 = $82,000.\n5. **Eliminate in full.** Eliminate the $82,000 receivable and payable.\n\nThe amount eliminated is $82,000. On the exam, decide for each item whether it is in transit or an error, then fix the record that is behind or wrong.",
+      "followups": [
+        "What entry does Bear record for the cash in transit?",
+        "What if Polar had mailed the check on January 2?",
+        "Where does the $8,000 appear in the consolidated balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01464.mcq-explain-choices": 1,
+    "MCQ-FAR-01464.mcq-concept": 1,
+    "MCQ-FAR-01464.mcq-steps": 1
+  }
+}

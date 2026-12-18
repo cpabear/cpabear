@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01255",
+  "hash": "0c9003128f68",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01255.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to allocate it to Bear and Polar in their 60:40 profit-and-loss ratio. A revaluation before admission is a gain or loss that arose while the existing partners owned the business, so it belongs to them alone, shared the way they share gains and losses.\n\n**Equally.** Partners share equally only when their agreement is silent about how profits and losses are divided. Bear and Polar agreed on 60:40, and a revaluation follows that ratio, so splitting $20,000 each would shortchange Bear.\n\n**Ratio of capital balances.** Bear's $150,000 is 75% of the $200,000 of capital, so this would give Bear $30,000. Capital balances measure what each partner has invested; they decide the division of gains only when the agreement says so, for example through interest on capital. The write-up is a gain, and gains follow the profit-and-loss ratio.\n\n**Including Cub.** The land rose in value before Cub joined. The point of revaluing first is to keep that increase out of the new partner's capital. Without the revaluation, Cub's capital would be measured from understated balances, and Cub would later share in a gain it did not help earn.\n\n**Bear and Polar, 60:40.** This is the answer. Bear is credited with $24,000 and Polar with $16,000, bringing their capital to $174,000 and $66,000. Cub's admission is then recorded, by the bonus or goodwill method, from those revised balances.\n\n```journal\nDr. Land[a] 40,000\n    Cr. Bear, Capital[e] 24,000\n    Cr. Polar, Capital[e] 16,000\n```",
+      "followups": [
+        "How does the revaluation change Cub's bonus?",
+        "What if the land were worth less than its carrying amount?",
+        "Must the partners revalue before admitting Cub?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01255.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why and how partners revalue assets before admitting a new partner. Book values drift away from fair values over time. If the partnership's land has risen in value, that increase was earned while the existing partners owned the business. Admitting a new partner at stale book values would hand part of that increase to someone who was not there.\n\nThe rule: when the partners agree to revalue, the adjustment is allocated to the existing partners in their profit-and-loss ratio, just as a gain or loss would be. The admission is then recorded, by the bonus or goodwill method, using the revised capital balances.\n\nHere the land is carried at $50,000 and worth $90,000, a $40,000 increase. Bear and Polar share profits and losses 60:40, so Bear's capital rises by $24,000 to $174,000 and Polar's by $16,000 to $66,000. Their capital balances, 75:25 before the revaluation, play no part in the split, and Cub, who has not joined yet, gets none of it. Total capital becomes $240,000, and Cub's 25% interest is then measured from that larger base.\n\nThe chapter works through an example in [Revaluing Assets Before Admission](/far/equity/partnerships#revaluing-assets-before-admission).",
+      "followups": [
+        "If Cub contributes $80,000 for 25%, is there a bonus?",
+        "How is a write-down allocated before admission?",
+        "How does revaluing assets differ from the goodwill method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01255.mcq-explain-choices": 1,
+    "MCQ-FAR-01255.mcq-concept": 1,
+    "MCQ-FAR-01255.mcq-remember": 1
+  }
+}

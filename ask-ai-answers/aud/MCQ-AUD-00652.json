@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00652",
+  "hash": "f3eda5407365",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00652.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to do more testing, since $92,000 is close to $100,000. The sample's misstatement rate is $11,500 ÷ $500,000 = 2.3%, and 2.3% × $4,000,000 = $92,000 of projected misstatement, just below the $100,000 tolerable misstatement.\n\n**Accept, since $11,500 is far below $100,000.** This compares only the misstatement found with tolerable misstatement. The sample covered $500,000 of a $4,000,000 population, so its $11,500 must first be projected, and the projection is $92,000.\n\n**Do more testing, since $92,000 is close to $100,000.** This is the answer. A projection well below tolerable misstatement usually supports the recorded amount, and one above it does not. When it is close, a nonstatistical sample cannot measure the remaining sampling risk, so the auditor generally performs more testing or asks Polar to investigate and correct the population.\n\n**Accept, since $92,000 is below $100,000.** The projection is right, but being below tolerable misstatement is not enough when the margin is only $8,000. The sampling risk that a nonstatistical sample cannot measure could easily carry the true misstatement past $100,000.\n\n**Reject, since $103,500 exceeds $100,000.** This adds the $11,500 found to the $92,000 projection, counting the sample's misstatement twice. The projection already includes the misstatement found.\n\nWhatever follows, the $92,000 projection, not just the $11,500 found, goes on the summary of misstatements.",
+      "followups": [
+        "Why can't a nonstatistical sample measure sampling risk?",
+        "What if the projection had been $110,000?",
+        "Would a PPS sample handle this close call differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00652.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an auditor evaluates a nonstatistical sample in a test of details. There are two steps: project the misstatement found to the population, then compare the projection with tolerable misstatement.\n\nThe projection, by the ratio approach, is the misstatement found divided by the dollars sampled, times the population. For Polar, $11,500 ÷ $500,000 = 2.3%, and 2.3% × $4,000,000 = $92,000.\n\nThe comparison has three outcomes:\n\n| Projected misstatement | Conclusion |\n|---|---|\n| Well below tolerable misstatement | Usually supports the recorded amount |\n| Close to tolerable misstatement | Perform more testing, or ask the client to investigate and correct the population |\n| Above tolerable misstatement | Does not support the recorded amount |\n\nThe middle row exists because of what a nonstatistical sample cannot do. A statistical sample adds a measured allowance for sampling risk to its projection. A nonstatistical sample has no such measure, so when the projection sits just under the line, the auditor cannot tell whether the true misstatement is safely below it.\n\nPolar's $92,000 is only $8,000 below $100,000, so it falls in the middle row: more testing, not acceptance. And the $92,000, not the $11,500 found, goes on the summary of misstatements. See [Projecting Misstatements from a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#projecting-misstatements-from-a-nonstatistical-sample).",
+      "followups": [
+        "What does investigating and correcting the population involve?",
+        "How would a $30,000 projection change the conclusion?",
+        "Why is the projection, not the $11,500, carried forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00652.mcq-explain-choices": 1,
+    "MCQ-AUD-00652.mcq-concept": 1,
+    "MCQ-AUD-00652.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01054",
+  "hash": "72346e99d780",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01054.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000; $320,000. Insurance proceeds are classified by the nature of the loss they cover, and a single settlement is split by the nature of each loss in it.\n\n**$0; $470,000.** This classifies the whole settlement as investing because most of it relates to the warehouse. A lump-sum settlement is not classified by its largest part. The $150,000 that replaces inventory relates to operations, so it is operating.\n\n**$150,000; $260,000.** This gets the inventory part right but limits the warehouse part to its $260,000 carrying amount. The investing inflow is the full $320,000 of cash received, just as the full proceeds from selling equipment are investing. Under the indirect method, the $60,000 gain is subtracted from net income so it is not counted twice.\n\n**$150,000; $320,000.** This is the answer. Each part follows the asset it replaces: the inventory into operating activities, the warehouse into investing activities.\n\n**$470,000; $0.** This treats the whole settlement as operating, as if every insurance receipt fell into the default category. Operating is the default only for cash flows that are not investing or financing, and proceeds for destroyed property, plant, and equipment are investing inflows.\n\n| Part of the settlement | Nature of the loss | Section |\n|---|---|---|\n| $150,000 for inventory | Operating asset | Operating |\n| $320,000 for the warehouse | Property, plant, and equipment | Investing |",
+      "followups": [
+        "How is the $60,000 gain handled under the indirect method?",
+        "What if the flood had destroyed only delivery trucks?",
+        "Are crypto sale proceeds from customers operating cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01054.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the classifications the chapter flags as easy to get wrong: insurance proceeds. The idea is that an insurance payment stands in for the thing that was lost, so the cash goes where the lost item's own cash flows would go.\n\nThe rule: insurance proceeds are classified based on the nature of the loss. Proceeds for an inventory loss are operating, because inventory is part of the entity's principal revenue-producing activities. Proceeds for destroyed property, plant, and equipment are investing, the same section where the asset's purchase and sale appear. When one settlement covers several kinds of loss, it is split by the nature of each loss.\n\nApplied to Panda: the $470,000 flood settlement covers two losses. The $150,000 for inventory is an operating inflow. The $320,000 for the warehouse is an investing inflow, the full amount received, not the $260,000 carrying amount. Because the indirect method starts with net income, which includes the $60,000 gain on the warehouse ($320,000 - $260,000), Panda subtracts that gain in operating activities so the cash is not counted in both sections.\n\nSo Panda reports $150,000 in operating and $320,000 in investing. The chapter's table in [Classifications That Are Easy to Get Wrong](/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong) lists this rule with the others.",
+      "followups": [
+        "Why is interest paid operating if the debt is financing?",
+        "How are debt prepayment costs classified?",
+        "Are distributions from equity method investees always operating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01054.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the settlement by loss.** $150,000 for inventory + $320,000 for the warehouse = $470,000.\n2. **Classify the inventory part.** Inventory is an operating asset, so $150,000 is an operating inflow.\n3. **Classify the warehouse part.** The warehouse is property, plant, and equipment, so $320,000 is an investing inflow.\n4. **Use the cash, not the carrying amount.** The investing inflow is the $320,000 received. The $60,000 gain ($320,000 - $260,000) is removed from net income under the indirect method.\n\nPanda reports $150,000 in operating activities and $320,000 in investing activities. Exam habit: for any insurance receipt, ask what was lost, and classify the cash where that asset's sale would go.",
+      "followups": [
+        "What if the settlement covered only a destroyed delivery truck?",
+        "How would the warehouse gain appear in the operating section?",
+        "Would the answer change if Panda used the direct method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01054.mcq-explain-choices": 1,
+    "MCQ-FAR-01054.mcq-concept": 1,
+    "MCQ-FAR-01054.mcq-steps": 1
+  }
+}

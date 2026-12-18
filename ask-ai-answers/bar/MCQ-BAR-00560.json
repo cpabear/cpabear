@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00560",
+  "hash": "eb2318b8a4f7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00560.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,000. When an entity estimates forfeitures, a change in the estimate is recognized through a cumulative catch-up. At the end of Year 2, Grizzly expects 80% of 15,000 = 12,000 options to vest, so cumulative cost is 12,000 × $4 × 2/3 = $32,000. Year 1 recognized 13,500 × $4 × 1/3 = $18,000, so Year 2 expense is $32,000 - $18,000 = $14,000.\n\n**$14,000.** This is the answer: the cumulative cost under the new estimate less the cost already recognized.\n\n**$16,000.** This applies the new estimate to Year 2's third of the service only: 12,000 × $4 × 1/3 = $16,000. A change in the estimate also corrects the cost recognized in Year 1, which was based on 13,500 options. That correction is (13,500 - 12,000) × $4 × 1/3 = $2,000, and $16,000 - $2,000 = $14,000.\n\n**$18,000.** This keeps the original 10% estimate: 13,500 × $4 × 2/3 - $18,000 = $36,000 - $18,000 = $18,000. Under the estimate election, the estimate is trued up when expected forfeitures change, so Year 2 reflects the 20% now expected.\n\n**$32,000.** This is the cumulative cost through Year 2. Year 2 expense is that amount less the $18,000 already recognized in Year 1.",
+      "followups": [
+        "What if the estimate fell back to 10% in Year 3?",
+        "How would the as-they-occur election change Year 2?",
+        "What happens if actual forfeitures differ at vesting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00560.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the estimate election for forfeitures and the cumulative catch-up that follows a change in the estimate.\n\nThe idea: under this election, Grizzly recognizes cost only for the options it expects to vest. Its first guess was 90% of the options. When departures show the guess was too high, the cost already recognized was too high as well, and the fix goes through the current period. After the catch-up, cumulative cost always equals the current estimate times the portion of service completed.\n\nThe rule in one line:\n\n$$\\text{Expense for the year} = \\text{Options expected to vest} \\times \\text{FV} \\times \\frac{\\text{Service completed}}{\\text{Total service}} - \\text{Cost recognized before}$$\n\n| | Year 1 | Year 2 |\n|---|--:|--:|\n| Options expected to vest | 13,500 (90%) | 12,000 (80%) |\n| Portion of service completed | 1/3 | 2/3 |\n| Cumulative cost at $4 | $18,000 | $32,000 |\n| Expense for the year | $18,000 | $14,000 |\n\nThe Year 2 expense of $14,000 is a year's cost on the 12,000 options now expected to vest ($16,000), less the $2,000 by which Year 1 overstated the cost on the 1,500 options no longer expected to vest. See [Example: Forfeiture True-Up](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-forfeiture-true-up).",
+      "followups": [
+        "Why is the true-up recognized in the current period?",
+        "Do awards to customers allow the as-they-occur election?",
+        "What is the total cost if 12,000 options vest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00560.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 cost, on the original estimate.** 15,000 × 90% = 13,500 options. 13,500 × $4 × 1/3 = $18,000.\n2. **New estimate at the end of Year 2.** 15,000 × 80% = 12,000 options.\n3. **Cumulative cost through Year 2.** 12,000 × $4 × 2/3 = $32,000.\n4. **Year 2 expense.** $32,000 - $18,000 = $14,000.\n5. **Check by parts.** Year 2's own third on 12,000 options: $16,000. Catch-up for Year 1 on the 1,500 options no longer expected to vest: 1,500 × $4 × 1/3 = $2,000. $16,000 - $2,000 = $14,000.\n\nThe answer is $14,000.\n\nOn the exam, when an estimate changes, always go cumulative: new estimate times service to date, minus what is already booked.",
+      "followups": [
+        "What is Year 3 expense if 12,000 options vest?",
+        "What if the new estimate were 5% forfeitures?",
+        "What entry records the Year 2 expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00560.mcq-explain-choices": 1,
+    "MCQ-BAR-00560.mcq-concept": 1,
+    "MCQ-BAR-00560.mcq-steps": 1
+  }
+}

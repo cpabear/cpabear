@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00596",
+  "hash": "b570a573c61e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00596.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. Deferred tax balances are netted within each tax-paying component and jurisdiction, and a deferred tax asset enters the netting at its amount net of its valuation allowance.\n\n**$90,000.** This nets the federal deferred tax asset at its gross amount: $150,000 - $60,000. The $20,000 valuation allowance reduces the asset to $40,000, and only that net amount offsets the liability.\n\n**$100,000.** This also nets the state deferred tax asset against the federal liability: $150,000 - $40,000 - $10,000. Deferred tax balances of different tax jurisdictions are not offset, so the state asset is reported separately.\n\n**$110,000.** This is the answer. The federal asset, net of its allowance, is $60,000 - $20,000 = $40,000. Netted against the $150,000 federal liability, it leaves a $110,000 noncurrent deferred tax liability. The $10,000 state asset is reported separately, as a noncurrent deferred tax asset.\n\n**$150,000.** This reports the federal liability gross. Within one tax-paying component and jurisdiction, deferred tax assets, net of their valuation allowance, and deferred tax liabilities are offset and shown as a single amount.",
+      "followups": [
+        "Why does the valuation allowance reduce the asset before netting?",
+        "Are both reported amounts classified as noncurrent?",
+        "What if the state balance were a liability instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00596.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two presentation rules: deferred tax assets are shown net of their valuation allowance, and deferred tax balances are netted only within a jurisdiction.\n\nA valuation allowance reduces a deferred tax asset to the amount that is more likely than not to be realized, and the asset is presented net of it. On the balance sheet, all deferred tax balances are classified as noncurrent, and within each tax-paying component and tax jurisdiction they are netted into a single amount. Balances from different jurisdictions stay apart.\n\nSo the order is: apply the allowance, then net within each jurisdiction.\n\n| Jurisdiction | Computation | Reported |\n|---|---|---|\n| Federal | $150,000 DTL - ($60,000 DTA - $20,000 allowance) | $110,000 noncurrent DTL |\n| State | $10,000 DTA | $10,000 noncurrent DTA |\n\nThe federal asset that can actually offset the liability is the $40,000 Polar expects to realize. The state asset belongs to a different jurisdiction, so it cannot reduce a federal liability, and Polar reports both a $110,000 deferred tax liability and a $10,000 deferred tax asset. See [Balance Sheet Presentation](/far/special-topics-and-transactions/accounting-for-income-taxes#balance-sheet-presentation).",
+      "followups": [
+        "What evidence would require a federal valuation allowance?",
+        "What if the federal asset exceeded the federal liability?",
+        "Is income taxes payable netted with these balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00596.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the valuation allowance.** Federal deferred tax asset, net: $60,000 - $20,000 = $40,000.\n2. **Group by jurisdiction.** Federal: a $150,000 liability and a $40,000 net asset. State: a $10,000 asset.\n3. **Net within the federal jurisdiction.** $150,000 - $40,000 = $110,000, a noncurrent deferred tax liability.\n4. **Keep the state balance apart.** The $10,000 state asset is reported separately, as a noncurrent deferred tax asset.\n5. **Answer.** The deferred tax liability is $110,000.\n\nOn the exam, reduce every deferred tax asset by its allowance first, then net only inside each jurisdiction. Each wrong choice skips one of those two steps or nets across jurisdictions.",
+      "followups": [
+        "What if the allowance were the full $60,000?",
+        "How much deferred tax asset does Polar report in total?",
+        "How would a lower future federal rate change these balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00596.mcq-explain-choices": 1,
+    "MCQ-FAR-00596.mcq-concept": 1,
+    "MCQ-FAR-00596.mcq-steps": 1
+  }
+}

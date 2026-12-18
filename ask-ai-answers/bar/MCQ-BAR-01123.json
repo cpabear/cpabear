@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01123",
+  "hash": "f47b093b879d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01123.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000; $300,000. The restoration cost approach gives a Year 2 loss of 12.5% of the $4,000,000 carrying amount, and because the insurer did not agree to pay until Year 3, the recovery is reported separately in Year 3.\n\n**$200,000; $0.** This nets the recovery against the Year 2 loss: $500,000 - $300,000 = $200,000. A recovery is netted only when it is recognized in the same year as the loss. The insurer disputed the claim throughout Year 2, so the recovery was not realized or realizable until Year 3, when it is reported as revenue.\n\n**$500,000; $300,000.** This is the answer. Restoration cost is $1,000,000 ÷ $8,000,000 = 12.5% of replacement cost. The carrying amount is $6,000,000 - $2,000,000 = $4,000,000, so the loss is 12.5% × $4,000,000 = $500,000, all in Year 2. The $300,000 recovery is recognized in Year 3.\n\n**$750,000; $300,000.** This applies the 12.5% to the garage's historical cost: 12.5% × $6,000,000 = $750,000. The ratio of restoration cost to replacement cost is applied to the carrying amount, cost less accumulated depreciation.\n\n**$1,000,000; $300,000.** This treats the current restoration cost as the loss. The restoration cost approach converts restoration cost to historical-cost terms with the ratio of restoration cost to replacement cost, because the garage is carried at historical cost, not at today's prices.",
+      "followups": [
+        "What if the insurer had agreed to pay in December, Year 2?",
+        "What entry records the Year 2 impairment loss?",
+        "Which approach would measure damage from a new building code?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01123.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two impairment rules from GASB 42: measuring a loss from physical damage, and timing an insurance recovery.\n\n**Measuring the loss.** Physical damage is measured with the restoration cost approach. Restoration cost is in today's prices, while the garage is carried at historical cost, so the government converts it: the ratio of restoration cost to current replacement cost is applied to the carrying amount.\n\n**Timing the recovery.** An insurance recovery is netted against the loss if it is recognized in the same year. Otherwise it is reported as revenue when it is realized or realizable.\n\n| | Amount |\n|---|--:|\n| Restoration cost ÷ replacement cost: $1,000,000 ÷ $8,000,000 | 12.5% |\n| Carrying amount: $6,000,000 - $2,000,000 | $4,000,000 |\n| Year 2 impairment loss: 12.5% × $4,000,000 | $500,000 |\n| Year 3 insurance recovery, reported separately | $300,000 |\n\nIn Year 2:\n\n```journal\nDr. Impairment Loss[lo] 500,000\nCr. Accumulated Depreciation (Buildings)[ca] 500,000\n```\n\nThe insurer disputed the claim all through Year 2, so at year-end the recovery was neither realized nor realizable. The full $500,000 loss is reported in Year 2, and the $300,000 recovery in Year 3. See [Impairment](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#impairment).",
+      "followups": [
+        "How do the restoration cost and service units approaches differ?",
+        "Why is the loss not simply the restoration cost?",
+        "What is the garage's carrying amount after the impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01123.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the approach.** Storm damage is physical damage: restoration cost approach.\n2. **Compute the ratio.** $1,000,000 ÷ $8,000,000 = 12.5%.\n3. **Compute the carrying amount.** $6,000,000 - $2,000,000 = $4,000,000.\n4. **Compute the loss.** 12.5% × $4,000,000 = $500,000.\n5. **Time the recovery.** The insurer disputed the claim throughout Year 2 and agreed and paid in Year 3, so the recovery is not netted in Year 2. The Year 2 loss stays at $500,000.\n6. **Report the recovery.** $300,000 in Year 3, when it is realized.\n\nThe answer is $500,000; $300,000.\n\nOn the exam, ask when the recovery became realized or realizable. Same year as the loss: net it. A later year: report the full loss now and the recovery as revenue later.",
+      "followups": [
+        "What if the garage's accumulated depreciation were $3,000,000?",
+        "What if the restoration cost were $2,000,000?",
+        "How is a recovery received in the same year reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01123.mcq-explain-choices": 1,
+    "MCQ-BAR-01123.mcq-concept": 1,
+    "MCQ-BAR-01123.mcq-steps": 1
+  }
+}

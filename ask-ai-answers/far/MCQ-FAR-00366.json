@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00366",
+  "hash": "fccfe601b065",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00366.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000; $350,000. The liability is measured on its own, and the probable recovery is a separate asset for the loss less the deductible.\n\n**$150,000; $0.** This nets the recovery against the liability and reports only the deductible: $500,000 - $350,000 = $150,000. Kodiak owes the plaintiff, and the insurer owes Kodiak. Offsetting requires amounts owed between the same two parties, so the liability and the receivable are reported gross.\n\n**$500,000; $0.** The liability is right, but this leaves out the recovery. A recovery that is probable, as the insurer's written acceptance makes this one, is recognized as a separate asset.\n\n**$500,000; $150,000.** This records the deductible as the receivable. The deductible is the part of the loss Kodiak bears itself; the insurer pays the rest.\n\n**$500,000; $350,000.** This is the answer. Kodiak accrues the $500,000 best estimate and recognizes a receivable for $500,000 - $150,000 = $350,000. That does not exceed the loss recognized, and the $2,000,000 policy limit is not reached.\n\nIn the income statement, the recovery reduces the loss to a net $150,000:\n\n```journal\nDec 31, Year 1\nDr. Litigation loss[lo] 150,000\nDr. Insurance receivable[a] 350,000\nCr. Litigation liability[l] 500,000\n```",
+      "followups": [
+        "What if the insurer had not yet accepted the claim?",
+        "When would the policy limit change the receivable?",
+        "Why can't Kodiak report a net $150,000 liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00366.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Insurance makes a loss less painful, but it does not make the liability smaller. The rules keep the two apart:\n\n- **The liability** is measured on its own, at the best estimate of the loss (or the minimum of a range).\n- **The recovery** is a separate asset, recognized only when it is probable, and only up to the loss recognized.\n- **On the balance sheet,** both are reported gross. Offsetting requires amounts owed between the same two parties, and here Kodiak owes the plaintiff while the insurer owes Kodiak.\n- **In the income statement,** the recovery may reduce the related loss.\n\nApplying this to Kodiak:\n\n| Item | Amount |\n|---|---|\n| Litigation liability (best estimate) | $500,000 |\n| Insurance receivable ($500,000 - $150,000 deductible) | $350,000 |\n| Net litigation loss | $150,000 |\n\nThe insurer's written acceptance makes the recovery probable, and $350,000 is well under both the $500,000 loss and the $2,000,000 limit. Netting the two into a $150,000 liability would leave income unchanged but understate both assets and liabilities by $350,000. So Kodiak reports a $500,000 liability and a $350,000 receivable. See [Insurance and Other Recoveries](/far/liabilities/contingencies-and-commitments#insurance-and-other-recoveries).",
+      "followups": [
+        "What if the expected recovery exceeded the loss?",
+        "Does an indemnity from a supplier work the same way?",
+        "How does netting distort the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00366.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the liability.** The loss is probable with a $500,000 best estimate, so the litigation liability is $500,000.\n2. **Decide whether to recognize a recovery.** The insurer accepted coverage in writing before year-end, so recovery is probable. Recognize it.\n3. **Compute the recovery.** The policy pays the loss above the deductible: $500,000 - $150,000 = $350,000.\n4. **Apply the caps.** The policy limit is $2,000,000, and $350,000 is below it. The receivable also cannot exceed the $500,000 loss recognized, and it does not.\n5. **Report gross.** Liability $500,000 and receivable $350,000, shown separately.\n6. **Answer in the order asked.** $500,000; $350,000.\n\nThe net expense in the income statement is $500,000 - $350,000 = $150,000, the deductible Kodiak bears itself.",
+      "followups": [
+        "What if the best estimate were $2,500,000?",
+        "What if counsel gave a range with no best estimate?",
+        "Where does the deductible show up in the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00366.mcq-explain-choices": 1,
+    "MCQ-FAR-00366.mcq-concept": 1,
+    "MCQ-FAR-00366.mcq-steps": 1
+  }
+}

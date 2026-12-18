@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01465",
+  "hash": "212fbbf7e9f8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01465.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is completeness, because the control can bill only shipments that reach the ERP. The control maps well to occurrence, accuracy, and cutoff, but it cannot notice a shipment the interface never delivers.\n\n**Occurrence.** The objection, that the invoice date can differ from the order date, is beside the point. Occurrence asks whether each recorded sale happened. Because the ERP invoices only shipments the warehouse recorded, every billed sale corresponds to goods that left. The mapping holds.\n\n**Accuracy.** The objection is that a customer's purchase order may show a different price. But the control bills at the price on Polar's sales order and the quantity actually shipped, which is what accuracy requires. A different price on the customer's document does not make Polar's invoice wrong.\n\n**Cutoff.** The objection is that invoices post to the ledger only once a night. But each invoice is dated with the ship date, and under FOB shipping point the sale belongs in the period the goods leave. A shipment on the last day of the year is recorded in that year, even if it posts overnight. The mapping holds.\n\n**Completeness.** This is the answer. If the nightly interface drops a shipment, the ERP never receives it, never invoices it, and has nothing to compare against. The sale goes unrecorded, and nothing in this control would notice. Completeness needs a control that starts from the population that should be recorded, such as a daily review of a report of warehouse shipments with no matching invoice.",
+      "followups": [
+        "Why can't the subledger reconciliation catch unbilled shipments?",
+        "What makes the unbilled-shipments report reliable?",
+        "Which assertion does pricing from the price master address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01465.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a risk and control matrix maps each control to the assertions it actually addresses, and the limit of an automated invoicing control.\n\nThe idea: one control can address several assertions, but only those its design reaches. An invoicing control that works on the shipments it receives can make sure each invoice is real, correctly priced, and correctly dated. It cannot know about a shipment it never receives.\n\nThe rule: each feature of the control maps to an assertion. Invoicing only confirmed shipments addresses occurrence. Billing shipped quantities at sales order prices addresses accuracy. Dating each invoice with the ship date addresses cutoff when control passes at shipment. Completeness needs a control that starts from the population that should be recorded. In the Bear Co. matrix, the invoicing control (C4) is mapped to occurrence, accuracy, and cutoff, and completeness goes to a separate review of shipments not invoiced (C5). The case notes C4's limit directly: it can bill only shipments that reach the ERP.\n\nApplied to Polar: the staff mapped the invoicing control to all four assertions. Three mappings hold. The fourth does not, because a shipment lost in the nightly interface is never invoiced and the control has no way to notice. The senior should map completeness to a control that compares the warehouse system's shipments with the ERP's invoices, or note that no such control exists.\n\nSee [Risk and Control Matrix](/aud/internal-control/controls-in-business-processes#risk-and-control-matrix).",
+      "followups": [
+        "What happens if no control addresses completeness?",
+        "Is the invoicing control preventive or detective?",
+        "What evidence supports an automated invoicing control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01465.mcq-explain-choices": 1,
+    "MCQ-AUD-01465.mcq-concept": 1
+  }
+}

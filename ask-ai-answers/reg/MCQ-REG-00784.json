@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00784",
+  "hash": "076380c95597",
+  "answers": [
+    {
+      "id": "MCQ-REG-00784.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Lin's QBI is Panda's $150,000 of ordinary business income, which already leaves out his wages, and the deduction is the lesser of 20% × $150,000 = $30,000 or 20% × $260,000 = $52,000.\n\n**$12,000.** This subtracts Lin's wages a second time: 20% × ($150,000 - $90,000) = $12,000. The stem says Panda reported $150,000 after deducting the wages, so they are already out of the figure.\n\n**$30,000.** This is the answer. Reasonable compensation paid to a shareholder-employee is wages, not qualified business income, so QBI is the $150,000 of ordinary business income alone. Twenty percent of that is $30,000, which is less than the $52,000 cap based on taxable income.\n\n**$48,000.** This counts Lin's $90,000 of wages as QBI: 20% × ($150,000 + $90,000) = 20% × $240,000 = $48,000. Lin owns the whole business, but his pay for working in it is still wages, reported on his W-2 and kept out of QBI.\n\n**$52,000.** This is 20% of taxable income before the QBI deduction, 20% × $260,000. That amount is only the ceiling. The deduction starts from 20% of QBI and is capped at 20% of taxable income (less net capital gain, which Lin does not have), so the lower $30,000 controls.\n\nThe facts that Panda is not a specified service business and that Lin's taxable income is below the threshold mean neither the SSTB limit nor the W-2 wage limit applies, so the computation is the simple 20% one.",
+      "followups": [
+        "Why isn't reasonable compensation treated as QBI?",
+        "What if Lin and his spouse had net capital gain?",
+        "Who claims the QBI deduction, Panda or Lin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00784.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the §199A QBI deduction works for an S corporation shareholder. The deduction lets owners of pass-through businesses deduct up to 20% of the business income that passes through to them. The S corporation does not take it; each shareholder computes it on his or her own return.\n\nThe key point for an S corporation owner is what counts as QBI. The business pays its working owner reasonable compensation, and that compensation is wages: deducted by the corporation, taxed to the owner on a W-2, and **not** QBI. Only the ordinary business income left after the wages is QBI.\n\nBelow the threshold where the SSTB and W-2 wage limits begin, the deduction is the lesser of:\n\n| Measure | Lin's amount |\n|---|---:|\n| 20% × QBI (20% × $150,000) | $30,000 |\n| 20% × (taxable income before the deduction - net capital gain) (20% × $260,000) | $52,000 |\n\nThe lower figure, $30,000, is Lin's deduction.\n\nThe two common errors run in opposite directions: adding the wages back into QBI overstates it, and subtracting the wages from the $150,000 understates it. Panda already deducted the $90,000 to arrive at $150,000, so $150,000 is QBI as it stands. See [QBI deduction](/reg/taxation-of-entities/s-corporation#qbi-deduction).",
+      "followups": [
+        "How did OBBBA change the QBI deduction?",
+        "Would distributions to Lin change his QBI?",
+        "Does a larger salary to Lin shrink his QBI deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00784.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check which limits apply.** Panda is not a specified service business, and taxable income of $260,000 is below the threshold, so only the basic 20% computation applies.\n2. **Find QBI.** QBI is Panda's ordinary business income, $150,000. Lin's $90,000 of wages is reasonable compensation, which is not QBI, and Panda already deducted it, so make no adjustment for it.\n3. **Compute 20% of QBI.** 20% × $150,000 = $30,000.\n4. **Compute the taxable income cap.** Taxable income before the QBI deduction is $260,000, with no net capital gain: 20% × $260,000 = $52,000.\n5. **Take the lesser.** $30,000 is less than $52,000.\n6. **Answer.** Lin's QBI deduction is $30,000, claimed on his own return.\n\nOn the exam, read whether ordinary business income is stated before or after the owner's wages. If it is after, it is already QBI; if before, subtract the wages once.",
+      "followups": [
+        "What if taxable income were only $120,000?",
+        "What if Panda reported $150,000 before Lin's wages?",
+        "Are Lin's W-2 wages subject to payroll taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00784.mcq-explain-choices": 1,
+    "MCQ-REG-00784.mcq-concept": 1,
+    "MCQ-REG-00784.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00382",
+  "hash": "3e917dd4409c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00382.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is classification. A purchase coded to the wrong account is the posting risk tied to classification: whether transactions are recorded in the proper accounts.\n\n**Classification.** This is the answer. The $90,000 legal invoice is real, the amount is right, and it was recorded in the month the services were received and billed. The only error is the account: legal expense is understated by $90,000 and advertising expense overstated by the same amount, though total expenses are unchanged. With clerks choosing the account and no one reviewing their choice, the same mistake can happen on any invoice.\n\n**Cutoff.** Cutoff is at risk when a purchase is recorded in the wrong period. The services were received, billed, and recorded in November, so the period is right.\n\n**Occurrence.** Occurrence is at risk when recorded purchases did not happen, such as an invoice for services never received. Grizzly did receive the legal services, and the invoice is valid.\n\n**Rights and obligations.** Grizzly does owe the law firm, so the liability is its obligation. Only the expense account the invoice was charged to is wrong.\n\nA sound design would add a control over the coding, such as default account coding by vendor or a review of the coding on invoices over a set amount.",
+      "followups": [
+        "How would default coding by vendor prevent this?",
+        "What if the invoice had been recorded in December?",
+        "Does a misclassification matter if total expenses are unchanged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00382.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a what-could-go-wrong analysis ties a weakness at one step of a process to one assertion.\n\nAt each step where data is created, changed, moved, or summarized, the auditor asks what could go wrong. At the posting step of Grizzly's purchasing process, the chapter lists two things: a purchase can be coded to the wrong account, which threatens **classification**, or to the wrong period, which threatens **cutoff**.\n\nThe way to pin down the assertion is to check each fact in the stem against the assertion it rules in or out:\n\n| Fact in the stem | What it shows | Assertion |\n|---|---|---|\n| Legal services were received and billed | The purchase happened | Occurrence is fine |\n| Recorded in November, when received and billed | The period is right | Cutoff is fine |\n| Grizzly owes the law firm | The liability is Grizzly's | Rights and obligations are fine |\n| Coded to advertising expense | The account is wrong | Classification is at risk |\n\nThe weakness is in the design: clerks choose the account for each invoice and no one reviews the coding. That leaves classification exposed on every invoice, not just this one. A control such as default account coding by vendor, or a review of the coding on invoices over a set amount, would address it. See [What Could Go Wrong](/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong).",
+      "followups": [
+        "Can an automated control prevent coding errors like this?",
+        "How do WCGWs affect the data an entity produces?",
+        "Which assertions are at risk at the month-end step?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00382.mcq-explain-choices": 1,
+    "MCQ-AUD-00382.mcq-concept": 1,
+    "MCQ-AUD-00382.mcq-remember": 1
+  }
+}

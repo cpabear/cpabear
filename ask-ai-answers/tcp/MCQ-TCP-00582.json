@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00582",
+  "hash": "3b5179fb71ec",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00582.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Polar takes Alex's $40,000 carryover basis, so its gain is $120,000 - $40,000 = $80,000, and an S corporation passes every item through by stock ownership, half to each shareholder.\n\n**$10,000.** This gives Alex half of only the $20,000 of appreciation after the contribution ($120,000 - $100,000) and leaves out the $60,000 built-in gain ($100,000 - $40,000). The tax-free contribution deferred that gain by giving Polar a carryover basis; it did not eliminate it.\n\n**$40,000.** This is the answer. Alex and Dana own all of Polar's stock after the transfers, so §351 applies, Alex recognizes nothing on the contribution, and Polar takes his $40,000 basis in the land. On the sale, Polar's $80,000 gain passes through 50/50: $40,000 to Alex and $40,000 to Dana.\n\n**$70,000.** This applies the partnership rule of §704(c): the $60,000 built-in gain back to Alex, plus half of the $20,000 of later appreciation, $10,000. A partnership allocates built-in gain on contributed property to the partner who contributed it. An S corporation has no such rule.\n\n**$80,000.** This allocates the whole gain to Alex because he contributed the land. An S corporation allocates every item pro rata by shares, whoever contributed the property.\n\nThe result shifts $30,000 of gain that arose while Alex owned the land to Dana. To avoid that, the owners could have issued Alex fewer shares to reflect the tax built into the land, or Alex could have sold the land to Polar instead of contributing it.",
+      "followups": [
+        "How would a partnership allocate this gain?",
+        "What is Dana's stock basis after the sale?",
+        "What if Alex had sold the land to Polar instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00582.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an S corporation treats gain on property a shareholder contributed, and the key difference from a partnership.\n\nIn plain English, the contribution itself is tax-free under §351 when the contributors control the corporation, so the land's built-in gain does not disappear. It moves into the corporation through a carryover basis, waiting to be taxed when the corporation sells. The question is who pays the tax then.\n\nThe rules:\n\n- Under §351, a shareholder who contributes property for stock, with the transferors in 80% control, recognizes no gain, and the corporation takes the shareholder's basis.\n- An S corporation passes every item through **in proportion to stock ownership**. There is no equivalent of the partnership rule in §704(c), which sends built-in gain back to the contributing partner.\n\n| Polar's $80,000 gain | S corporation | Partnership |\n|---|---:|---:|\n| Alex | $40,000 | $70,000 |\n| Dana | 40,000 | 10,000 |\n\nIn a partnership, Alex would bear the $60,000 that arose while he held the land, and the two would split the $20,000 that arose afterward. In Polar, the whole $80,000 splits 50/50, so Dana is taxed on $30,000 of gain that was really Alex's. Owners can plan around this by issuing fewer shares for appreciated property or by having the shareholder sell the property to the corporation. See [Contributing Property](/tcp/entity-tax-planning/tax-planning-for-s-corporations#contributing-property).",
+      "followups": [
+        "Why does Polar take Alex's $40,000 basis?",
+        "How would fewer shares for Alex fix the shift?",
+        "What happens when contributed property has a built-in loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00582.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test §351.** Alex and Dana, both transferors, own 100% of Polar afterward, so the contribution is tax-free.\n2. **Find Polar's basis in the land.** Carryover basis from Alex: $40,000.\n3. **Compute Polar's gain on the sale.** $120,000 - $40,000 = $80,000.\n4. **Allocate by stock ownership.** Alex owns 50 of 100 shares, 50%. Alex's share is 50% × $80,000 = $40,000.\n5. **Do not trace the gain to the contributor.** An S corporation has no §704(c) rule, so the $60,000 that arose before the contribution is not assigned to Alex alone.\n\nAnswer: $40,000.\n\nWhen a question asks about contributed property in an S corporation, split every item by shares. Tracing gain to the contributor is the partnership rule.",
+      "followups": [
+        "What if Alex owned 60 of the 100 shares?",
+        "What if Polar sold the land for $90,000?",
+        "How does the gain change Alex's stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00582.mcq-explain-choices": 1,
+    "MCQ-TCP-00582.mcq-concept": 1,
+    "MCQ-TCP-00582.mcq-steps": 1
+  }
+}

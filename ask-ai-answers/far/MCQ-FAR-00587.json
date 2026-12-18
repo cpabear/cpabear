@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00587",
+  "hash": "90f6ef90d88b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00587.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $66,000. All deferred tax balances are noncurrent, and they are netted within each tax-paying component and tax jurisdiction, but never across jurisdictions.\n\n**$55,000.** This also nets the state deferred tax asset against the federal liability: $90,000 - $24,000 - $11,000. The state asset arises under a different tax jurisdiction, so it cannot offset a federal liability. It is reported separately.\n\n**$66,000.** This is the answer. Within the federal jurisdiction, the $90,000 liability and the $24,000 asset are netted into one noncurrent deferred tax liability: $90,000 - $24,000 = $66,000. The $11,000 state asset appears separately as a noncurrent deferred tax asset.\n\n**$81,000.** This nets only the $24,000 - $15,000 = $9,000 of the federal asset expected to reverse after Year 2, as if the $15,000 were current: $90,000 - $9,000. All deferred taxes are classified as noncurrent, whatever their timing, so the whole $24,000 is netted.\n\n**$90,000.** This reports the federal liability gross. Within one tax-paying component and jurisdiction, deferred tax assets and liabilities are offset and shown as a single amount.\n\nThe $15,000 of warranty costs expected to be paid in Year 2 is there to distract. When a temporary difference will reverse does not affect where the deferred tax balance is classified.",
+      "followups": [
+        "Where are income taxes payable classified?",
+        "What counts as a tax-paying component?",
+        "What if Grizzly also had a state deferred tax liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00587.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how deferred taxes are presented on the balance sheet.\n\nTwo rules decide it. First, **all deferred tax assets and liabilities are classified as noncurrent**, no matter when the underlying differences will reverse. Second, deferred tax balances are **netted within each tax-paying component and tax jurisdiction** and shown as a single noncurrent amount there. A tax-paying component is an entity or group of entities that files one tax return. Balances from different components or jurisdictions are not offset, because a tax benefit in one jurisdiction cannot settle tax owed to another.\n\nApplying them to Grizzly:\n\n| Jurisdiction | Balances | Reported |\n|---|---|---|\n| Federal | $90,000 DTL - $24,000 DTA | $66,000 noncurrent DTL |\n| State | $11,000 DTA | $11,000 noncurrent DTA |\n\nSo the balance sheet shows a $66,000 deferred tax liability and, separately, an $11,000 deferred tax asset, both noncurrent. The fact that $15,000 of the federal asset relates to warranty costs to be paid in Year 2 changes nothing: timing affects neither classification nor netting. Only the current year's income taxes payable is a current liability. See [Balance Sheet Presentation](/far/special-topics-and-transactions/accounting-for-income-taxes#balance-sheet-presentation).",
+      "followups": [
+        "How does a valuation allowance affect the netting?",
+        "Why can't federal and state balances be offset?",
+        "Is a deferred tax asset ever shown as current?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00587.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Group the balances by jurisdiction.** Federal: a $90,000 liability and a $24,000 asset. State: an $11,000 asset.\n2. **Classify everything as noncurrent.** The $15,000 expected to reverse in Year 2 is noncurrent like the rest, so it gets no separate treatment.\n3. **Net within the federal jurisdiction.** $90,000 - $24,000 = $66,000, a net deferred tax liability.\n4. **Keep the state balance apart.** The $11,000 state asset is reported separately as a noncurrent deferred tax asset.\n5. **Answer.** The deferred tax liability is $66,000.\n\nOn the exam, sort the balances by jurisdiction before doing any arithmetic. The usual wrong answers come from netting across jurisdictions or from splitting out a \"current\" part.",
+      "followups": [
+        "What if the federal asset were $100,000 instead?",
+        "How would a $5,000 allowance on the federal asset change this?",
+        "What total deferred tax asset does Grizzly report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00587.mcq-explain-choices": 1,
+    "MCQ-FAR-00587.mcq-concept": 1,
+    "MCQ-FAR-00587.mcq-steps": 1
+  }
+}

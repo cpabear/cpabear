@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01248",
+  "hash": "68158b003e13",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01248.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. A partner's capital account moves only with contributions, the partner's share of income or loss, and drawings, so working backward from the ending balance isolates the share of income.\n\n**$15,000.** This is just the change in Polar's capital, $95,000 - $80,000. It treats the whole increase as income, but part of the change came from the $10,000 land contribution, and the $25,000 of drawings pulled capital down. Both have to be backed out before what is left can be called income.\n\n**$30,000.** This is the answer. $95,000 = $80,000 + $10,000 + share of income - $25,000, so the share of income is $30,000.\n\n**$34,000.** This records the land at Polar's $6,000 cost. The partnership credits a contribution at the fair value of what is contributed, $10,000, because that is the value the partner put at risk. Using cost understates the contribution by $4,000, and the amount left for income comes out $4,000 too high.\n\n**$40,000.** This leaves the land out entirely: $95,000 - $80,000 + $25,000 = $40,000. The contribution raised Polar's capital without being income, so it must be subtracted.\n\nThe $7,000 of personal income tax plays no part. A partnership pays no income tax, and Polar paid this tax from its own funds, so it never touched the partnership's books or Polar's capital account.\n\n| Item | Effect on Polar's capital |\n|---|---:|\n| Beginning balance | $80,000 |\n| Land contributed, at fair value | 10,000 |\n| Share of net income | 30,000 |\n| Drawings | (25,000) |\n| Ending balance | $95,000 |",
+      "followups": [
+        "What if Kodiak had paid Polar's income tax?",
+        "Why are contributions recorded at fair value?",
+        "How would a net loss change the capital roll-forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01248.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the capital account roll-forward. In a partnership, each partner's capital account is that partner's slice of equity. It goes up when the partner puts assets in or is allocated income, and it goes down when the partner takes assets out or is allocated a loss:\n\nEnding capital = Beginning capital + Contributions + Share of income - Drawings - Share of losses\n\nTwo details matter. Contributions are credited at the fair value of the assets on the date they are contributed, not the partner's cost. And income tax on a partner's share is the partner's own, because a partnership is not a separate taxable entity: its income passes through to the partners, and the partnership records no income tax expense.\n\nHere the unknown is the share of income, so the roll-forward is solved backward. Polar's capital started at $80,000, rose by the land at its $10,000 fair value, and fell by $25,000 of drawings, which would leave $65,000 with no income at all. It ended at $95,000, so the share of income must be $95,000 - $65,000 = $30,000. The land's $6,000 cost and the $7,000 of personal tax do not enter the computation.\n\nThe chapter sets out the roll-forward and the pass-through rule in [Capital Accounts and Taxation](/far/equity/partnerships#capital-accounts-and-taxation).",
+      "followups": [
+        "Why does a partnership report no income tax expense?",
+        "How are drawings closed to the capital account?",
+        "Is a loan from a partner part of capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01248.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the roll-forward.** Ending capital = beginning capital + contributions + share of income - drawings.\n2. **Value the contribution.** The land goes in at its $10,000 fair value; Polar's $6,000 cost is irrelevant.\n3. **Fill in what you know.** $95,000 = $80,000 + $10,000 + share of income - $25,000.\n4. **Combine the known items.** $80,000 + $10,000 - $25,000 = $65,000.\n5. **Solve for the share of income.** $95,000 - $65,000 = $30,000.\n6. **Drop the noise.** The $7,000 of personal income tax was paid from Polar's own funds and does not touch the capital account.\n\nPolar's share of Year 2 net income is $30,000. Exam habit: when a question gives two balances and asks for one flow, write the roll-forward and solve for the missing piece.",
+      "followups": [
+        "What if Kodiak had assumed a mortgage on the land?",
+        "How would a $5,000 share of loss change this?",
+        "Do drawings reduce Kodiak's net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01248.mcq-explain-choices": 1,
+    "MCQ-FAR-01248.mcq-concept": 1,
+    "MCQ-FAR-01248.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01199",
+  "hash": "a02b629575ce",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01199.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $72,000. The land's gain starts from its share of the gross contract price, not the cash to seller, and the land bears its share of the selling costs.\n\n**($28,000).** This splits the draft's $728,000 cash to seller by the appraisal: 25% × $728,000 = $182,000, less the $210,000 cost. Cash to seller is the price after the commissions and after paying off Emery's $400,000 mortgage. The payoff is Emery's own debt repaid from the proceeds, so it does not reduce what he realized.\n\n**$18,000.** This charges all $72,000 of commissions and closing costs to the land: $300,000 - $72,000 - $210,000. The costs belong to the whole sale, so they are split the same way as the price, and the land bears 25% of them.\n\n**$72,000.** This is the answer. The land's share of the price is $300,000, its share of the costs is 25% × $72,000 = $18,000, and its cost is $210,000: $300,000 - $18,000 - $210,000 = $72,000.\n\n**$90,000.** This leaves out the selling costs: $300,000 - $210,000. Commissions and closing costs are an expense of sale, added to basis on Form 4797, so the land's share of them reduces its gain.\n\n| Item | Building | Land | Total |\n|---|---:|---:|---:|\n| Share of the price | $900,000 | $300,000 | $1,200,000 |\n| Share of selling costs | $54,000 | $18,000 | $72,000 |\n\nThe building's own gain is figured separately in Form 4797, Part III, with its $230,000 of depreciation, and the land's $72,000 goes in Part I.",
+      "followups": [
+        "What gain should Emery report on the building?",
+        "How much of the building's gain is unrecaptured §1250 gain?",
+        "What if the buyer had assumed the mortgage instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01199.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a reviewer turns a closing statement into the amounts Form 4797 needs. Two ideas do the work.\n\nFirst, the amount realized is the gross price. A closing statement shows several totals, and \"cash to seller\" is the easiest to copy, but it is what is left after commissions and after any mortgage paid off from the proceeds. Paying off the seller's own mortgage is a use of the sale proceeds, so it does not reduce the amount realized, just as a mortgage the buyer assumes is included in it. The gross price is what Form 1099-S reports, and selling expenses are added to basis in their own column.\n\nSecond, a building and its land are separate assets. The building, with its depreciation, goes in Form 4797, Part III, and the land in Part I, so the price is split by the contract allocation or an appraisal, and the selling costs are split the same way.\n\nApplied to Emery: the appraisal gives the land $300,000 of the $1,200,000, or 25%, so its share of the $72,000 of costs is $18,000. Against the land's $210,000 cost, the gain is $300,000 - $18,000 - $210,000 = $72,000, a §1231 gain in Part I. The draft's $728,000 sales price was $472,000 short: the $400,000 payoff, which should not have come out at all, and the $72,000 of costs, which belong in the basis column instead.\n\nLogan's sale in the chapter's [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution) works the same split, from the closing statement in the [Source Data](/tcp/property-transactions/reviewing-asset-disposition-schedules#source-data).",
+      "followups": [
+        "Why don't commissions reduce the sales price on Form 4797?",
+        "How is the building's gain reported in Part III?",
+        "What should the reviewer do if Form 1099-S disagrees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01199.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the gross price.** Form 1099-S and the contract show $1,200,000. Cash to seller, $1,200,000 - $72,000 - $400,000 = $728,000, is what Emery took home, not what he realized.\n2. **Find the land's share of the price.** The appraisal puts $300,000 on the land: $300,000 ÷ $1,200,000 = 25%.\n3. **Split the selling costs the same way.** 25% × $72,000 = $18,000 for the land, and $72,000 - $18,000 = $54,000 for the building.\n4. **Compute the land's gain.** $300,000 - $18,000 - $210,000 = $72,000.\n5. **Place it.** Land used in the rental business and held more than a year is §1231 property, so the $72,000 goes in Form 4797, Part I.\n\nThe land's gain is $72,000. On the exam, rebuild the price from the closing statement's top line before you split anything.",
+      "followups": [
+        "How does the building's $54,000 share of costs get reported?",
+        "What if the contract had no allocation between building and land?",
+        "Does the mortgage payoff change the building's gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01199.mcq-explain-choices": 1,
+    "MCQ-TCP-01199.mcq-concept": 1,
+    "MCQ-TCP-01199.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00535",
+  "hash": "3f9201304a86",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00535.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. The trademark is symbolic intellectual property, so the upfront fee is recognized evenly over the five-year license. The royalty follows the rule for sales-based royalties: it is recognized when the chain's sales occur, since the license obligation is being satisfied at the same time.\n\n**$30,000.** This recognizes only the upfront fee, $150,000 ÷ 5, as if the royalties were variable consideration held back by the constraint. Sales-based royalties on a license are not estimated or constrained; they are recognized as the chain's sales occur.\n\n**$86,000.** This recognizes royalties only when paid: $30,000 + 4% × ($2,000,000 - $600,000) = $30,000 + $56,000. The 4% on fourth-quarter sales, $24,000, is due after year-end, but the sales occurred in Year 1, so it is Year 1 revenue and a receivable at December 31.\n\n**$110,000.** This is the answer: $30,000 of upfront fee plus 4% × $2,000,000 = $80,000 of royalties.\n\n**$120,000.** This estimates total royalties as variable consideration and spreads them over the license: $30,000 + $450,000 ÷ 5 = $120,000. The licensor does not estimate future royalties; it recognizes them only as the sales occur.\n\nThe $450,000 estimate of five-year royalties is there to distract.",
+      "followups": [
+        "What if the trademark were functional property instead?",
+        "How does Grizzly record the fourth-quarter royalty?",
+        "What if the chain's sales fell in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00535.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Two rules from the licensing guidance combine here.\n\n**The upfront fee.** A trademark is **symbolic** intellectual property: its value depends on the licensor continuing to advertise and support it. The customer receives a right to access the trademark over the license, so the fee is recognized over time: $150,000 ÷ 5 = $30,000 a year.\n\n**The royalty.** A license fee based on the customer's later sales or usage follows its own rule. The licensor does **not** estimate future royalties as variable consideration. It recognizes royalty revenue when the later of two events occurs:\n\n1. The customer's sale or usage.\n2. The satisfaction, in whole or in part, of the performance obligation the royalty relates to.\n\nFor a symbolic license satisfied evenly over its term, both happen together, so royalties are revenue as the chain's sales occur: 4% × $2,000,000 = $80,000 for Year 1. That includes $24,000 on fourth-quarter sales, due in Year 2 but earned in Year 1, which Grizzly records as a receivable.\n\nYear 1 license revenue is $30,000 + $80,000 = $110,000. The $450,000 estimate of total royalties plays no part. The Bear Co. logo license in [Licenses of Intellectual Property](/far/special-topics-and-transactions/revenue-recognition#licenses-of-intellectual-property) works the same way.",
+      "followups": [
+        "Would a functional license change the royalty timing?",
+        "How would a usage-based royalty on software work?",
+        "What remains of the upfront fee at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00535.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the license.** A trademark that Grizzly keeps advertising and supporting is symbolic, so the upfront fee is recognized over the five-year term.\n2. **Compute the upfront fee revenue.** $150,000 ÷ 5 = $30,000.\n3. **Apply the royalty rule.** Sales-based royalties are not estimated; they are recognized as the chain's sales occur, here throughout Year 1.\n4. **Compute royalties earned.** 4% × $2,000,000 = $80,000. This includes 4% × $600,000 = $24,000 on fourth-quarter sales, due in Year 2 and a receivable at year-end.\n5. **Add.** $30,000 + $80,000 = $110,000.\n\nThe $450,000 estimate of total royalties is not used.\n\nOn the exam, royalties follow the customer's sales, not the due date and not an estimate of total royalties.",
+      "followups": [
+        "What contract liability remains for the upfront fee?",
+        "What if the chain paid royalties monthly?",
+        "How would Year 2 license revenue be computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00535.mcq-explain-choices": 1,
+    "MCQ-FAR-00535.mcq-concept": 1,
+    "MCQ-FAR-00535.mcq-steps": 1
+  }
+}

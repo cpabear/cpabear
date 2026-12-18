@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00151",
+  "hash": "d8c156f4d6dc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00151.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to communicate it in writing again as part of the Year 2 audit. AU-C 265 requires the auditor to communicate in writing to those charged with governance the significant deficiencies and material weaknesses identified during the audit, and that includes deficiencies communicated in a prior year that remain uncorrected.\n\n**Communicate it in writing again as part of the Year 2 audit.** This is the answer. The firm identified the deficiency during the Year 2 audit, because it found that it still exists. So it belongs in the Year 2 written communication, regardless of the Year 1 letter.\n\n**Discuss it orally with the board at the year-end meeting.** An oral discussion does not satisfy the requirement. Significant deficiencies must be communicated in writing, even when they are also discussed orally.\n\n**Omit it, since it was communicated in writing last year.** A prior-year letter does not cover the current audit. Uncorrected significant deficiencies from earlier years are communicated again in writing. The board's awareness and the CFO's view that another letter is unnecessary do not change the requirement.\n\n**Communicate it in writing only if it is now a material weakness.** The written requirement applies to significant deficiencies as well as material weaknesses. The deficiency does not have to become more severe to be reported again.\n\nThe CFO's comment is the stem's pressure point. It sounds practical, and the board may well know about the problem, but the requirement is not about whether the board knows. Each year's written communication reports what that year's audit identified.",
+      "followups": [
+        "What else must the Year 2 letter include?",
+        "Can the partner also discuss it at the meeting?",
+        "What if the deficiency had worsened to a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00151.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether a deficiency reported in a prior year must be reported again. In plain English, each audit produces its own written communication of what that audit found, and a problem that is still there is still a finding.\n\nUnder AU-C 265, the auditor communicates **in writing** to those charged with governance the significant deficiencies and material weaknesses identified during the audit. The chapter spells out that this applies even when the matters:\n\n- were discussed orally;\n- were **reported in a prior year and remain uncorrected**; or\n- were remediated during the audit.\n\nThe written communication also goes to management, in writing, and is due no later than 60 days after the report release date.\n\nWhy repeat it? The written communication is part of each audit, and it reports what that audit identified. A deficiency that survived another year is information in itself: those charged with governance learn that it has not been fixed. A prior-year letter cannot say that, because it was written before the Year 2 audit began.\n\nAt Bear Co., the inventory costing deficiency was in the Year 1 letter and is still uncorrected in Year 2. The CFO says the board already knows, but neither awareness nor management's view changes the rule. The firm includes the deficiency in its Year 2 written communication. See [Communicating Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies).",
+      "followups": [
+        "Does a fixed deficiency also have to be reported?",
+        "Must Bear's management also receive the Year 2 letter?",
+        "What if management is involved in the deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00151.mcq-explain-choices": 1,
+    "MCQ-AUD-00151.mcq-concept": 1,
+    "MCQ-AUD-00151.mcq-remember": 1
+  }
+}

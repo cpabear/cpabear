@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00972",
+  "hash": "b4c155019f97",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00972.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to update the narrative, then assess and test the new approval. The process changed for an acceptable reason and supervisors still approve every employee's hours, so this is a documentation update, and its response covers both the documents and the new control.\n\n**Update the narrative, then assess and test the new approval.** The risk of paying for hours not worked is still covered, now by an approval inside the timekeeping system that holds back unapproved hours. The documentation should describe what really happens. Because no one has evaluated the new control, it is assessed and tested too, for example whether a supervisor can approve her own hours.\n\n**Require signed paper time cards again.** This is the response to a deviation: enforce the documented control. But nothing was skipped. The approval moved into the system, and going back to paper would give up a control that is at least as strong.\n\n**Report a control gap and design a new approval.** A control gap means no control addresses the risk. Here every employee's hours are still approved, and the system stops unapproved hours from reaching payroll, so there is no gap to close.\n\n**Drop the supervisor approval.** This treats the approval as an inefficiency, a step with no control purpose. Recording hours is not approving them. Without the approval, payroll would pay whatever hours employees entered.",
+      "followups": [
+        "What would testing the new timekeeping approval involve?",
+        "Why should the flowchart be updated too?",
+        "When is a process change not acceptable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00972.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the response that goes with each classification of a difference. Documentation drifts as systems change, and sometimes the change is an improvement. The reconciliation's job is to recognize that case and respond correctly, not to force the old process back.\n\nEach classification has its response:\n\n| Classification | Response |\n|---|---|\n| Documentation update | Update the documentation; assess and test any new control |\n| Inefficiency | Eliminate, combine, or automate it |\n| Control gap | Add or redesign a control |\n| Deviation | Enforce it; find out why and how often it was skipped |\n\nA documentation update fits when the process changed for an acceptable reason and the risk is still covered. Its response has two halves, because a control nobody has evaluated cannot be relied on just because it looks stronger.\n\nAt Grizzly, paper time cards gave way to approval in a timekeeping system, and the system sends only approved hours to payroll. The risk of paying for hours not worked is still covered, so the narrative is updated. The new approval is then assessed and tested, for example whether supervisors can approve their own hours. The Polar Inc. case makes the same point about checks replaced by ACH payments approved in a bank portal: a documentation update, with a new control that still needed assessing.\n\nSee [Deciding What Each Difference Means](/isc/data-management/reconciling-and-improving-processes#deciding-what-each-difference-means).",
+      "followups": [
+        "How was Polar's switch to ACH payments classified?",
+        "What weaknesses did Polar's new ACH approval have?",
+        "Does a stronger new control still need testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00972.mcq-explain-choices": 1,
+    "MCQ-ISC-00972.mcq-concept": 1
+  }
+}

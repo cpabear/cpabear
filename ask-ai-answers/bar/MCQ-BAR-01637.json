@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01637",
+  "hash": "fbfe3b395179",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01637.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to disclose Year 3 segment data on both the old and new bases. After a reorganization, earlier periods are recast to the new segments unless that is impracticable; when it is, the company shows the year of the change both ways instead.\n\n**Disclose Year 3 segment data on both bases.** This is the answer. Panda cannot practicably recast Years 1 and 2, but it does have Year 3 data under both structures. Showing Year 3 by the new product segments and by the old regional segments gives readers a bridge between the years. Panda also discloses that it did not recast the earlier periods.\n\n**Present Year 3 on the new basis only.** This leaves readers with Year 3 by product and Years 1 and 2 by region, and no way to compare them. When the earlier periods are not recast, the current year must also be shown on the old basis, unless that too is impracticable, and it is not here.\n\n**Recast Years 1 and 2 anyway.** Recasting is the general rule, but it has an exception for impracticability: information that is not available and whose cost to develop would be excessive. Panda's systems never captured product data before Year 3, and rebuilding it would cost far more than it is worth.\n\n**Keep the old basis for all three years.** Segments follow the way the CODM manages the business, and from Year 3 the CODM reviews product segments. The new basis is the primary presentation; the old basis appears beside it for the year of the change, not in place of it.",
+      "followups": [
+        "What if Year 3 data on the old basis were unavailable?",
+        "How does a newly reportable segment affect prior periods?",
+        "What happens when a segment drops below the thresholds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01637.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how ASC 280 keeps segment information comparable when a company reorganizes. Investors compare years, so when the segments themselves change, the company has to give them some way to line the years up.\n\nThe rule has a default and a fallback:\n\n- **Default:** if a change in internal structure changes the composition of the reportable segments, recast the segment information for earlier periods, including interim periods, unless that is impracticable, and disclose whether it has been done.\n- **Fallback:** if the earlier periods are not recast, disclose the current year's segment information under both the old basis and the new basis in the year of the change, unless that too is impracticable.\n\nImpracticable means the information is not available and the cost to develop it would be excessive.\n\nPanda's CODM now reviews three product segments instead of two regions. Its systems did not track products before Year 3, and rebuilding that data would cost far more than it is worth, so recasting Years 1 and 2 is impracticable. Year 3 data exist on both bases, so the fallback applies: Panda presents Year 3 under the new product segments and under the old regional segments, and discloses that it did not recast.\n\nSee [Changes in Reportable Segments](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#changes-in-reportable-segments).",
+      "followups": [
+        "Do interim periods have to be recast too?",
+        "Is a segment of continuing significance still reported?",
+        "What if recasting the earlier years were practicable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01637.mcq-explain-choices": 1,
+    "MCQ-BAR-01637.mcq-concept": 1
+  }
+}

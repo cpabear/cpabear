@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00135",
+  "hash": "72d592361a14",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00135.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to approve small, in-budget requisitions by rule in the system. Twelve departments' requisitions converging on one approver is a bottleneck, and routing work by rules shortens the queue while keeping the manager's approval for the larger requisitions, where it matters.\n\n**Add a controller's approval of every requisition as well.** This makes the problem worse. A second approval on every requisition adds a second queue. The model shows too much waiting at one step, not too little control.\n\n**Approve small, in-budget requisitions by rule in the system.** This is the answer. Adding capacity, automating, and routing work by rules are the typical fixes for a bottleneck. Letting the system approve small requisitions that are within budget takes much of the volume off the manager's desk, so the six-day wait shrinks, and the manager still approves the larger ones. Shorter waits also remove the reason for urgent orders by phone, which bypass the system and its controls.\n\n**Let the buyers approve the requisitions they will order.** This would end the wait, but it would give the same person authority to approve a purchase and to place it, a segregation of duties conflict. A fix for a bottleneck should not remove the control the step provides.\n\n**Have the buyers log each requisition in a tracking spreadsheet.** A spreadsheet log repeats data already in the system and adds work. It tracks the queue without shortening it.\n\nThe phone orders show the bottleneck's real cost: when the system is too slow, work escapes it and its controls.",
+      "followups": [
+        "What are the other typical fixes for a bottleneck?",
+        "How would a delegate for the manager help here?",
+        "What other problems should a process model review look for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00135.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to investigate a business process model for improvements, here a **bottleneck**.\n\nThe idea: a process model, such as a flowchart, shows the steps, decisions, and people in a process. Investigating it means asking of each step whether it adds value, whether it is controlled, and whether it could be done faster, cheaper, or with less risk. The blueprint names the usual findings: redundant or re-keyed steps, missing controls, bottlenecks, and duties that should be separated.\n\nA bottleneck shows on a model as many flows converging on one person or step, and its cost shows in the facts around it: long waits, and work that escapes the process. The typical improvements are to add capacity, automate, or route work by rules. A good fix relieves the queue without removing the control the step provides.\n\n| Proposed fix | Effect on the queue | Effect on control |\n|---|---|---|\n| Rule-based approval of small, in-budget requisitions | Shorter | Manager still approves the larger ones |\n| A second approval by the controller | Longer: a second queue | More, where it was not needed |\n| Buyers approve their own requisitions | Gone | Lost: approving and ordering combined |\n| A tracking spreadsheet | Unchanged | No better; more manual work |\n\nPanda's flowchart shows all 12 departments' requisitions flowing to one purchasing manager, with six-day waits and urgent orders placed by phone outside the system. Approving small, in-budget requisitions by rule is the only fix that shortens the queue and keeps approval where it matters. See [Business Process Models](/isc/data-management/#business-process-models).",
+      "followups": [
+        "What does a data flow diagram show that a flowchart doesn't?",
+        "How would a BPMN diagram show this bottleneck?",
+        "Why are the phone orders a control problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00135.mcq-explain-choices": 1,
+    "MCQ-ISC-00135.mcq-concept": 1,
+    "MCQ-ISC-00135.mcq-remember": 1
+  }
+}

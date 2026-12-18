@@ -1,0 +1,72 @@
+/* The spotlight (Spotlight.tsx). On desktop, while the panel is open, the
+   chapter's blocks that Ask AI does not read fade back, and the panel's left
+   edge is a bar that lights up beside what it reads. */
+
+:global(html[data-ask-ai-spotlight] article .markdown) > * {
+  transition: opacity 200ms ease;
+}
+
+:global(html[data-ask-ai-spotlight] article .markdown) > :not([data-ask-ai-context]) {
+  opacity: 0.25;
+}
+
+:global(html[data-ask-ai-spotlight] article .markdown) > [data-ask-ai-context="included"] {
+  opacity: 0.6;
+}
+
+/* The bar: the panel's edge, in place of a border. A hairline runs its whole
+   length, so the panel keeps its edge, and beside each part Ask AI reads a
+   2px beam in the link accent straddles it, faint beside the parts read with
+   the focus and full beside the focus, its ends fading out like the edge of
+   a spotlight. Above the panel, below the navbar. */
+.bar {
+  position: fixed;
+  z-index: calc(var(--ifm-z-index-fixed) - 1);
+  width: 0;
+  pointer-events: none;
+}
+
+.bar::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 1px;
+  background: var(--cpab-hairline);
+}
+
+.beam {
+  position: absolute;
+  left: -0.5px;
+  width: 2px;
+  border-radius: 1px;
+  background: var(--cpab-link-accent);
+  opacity: 0.35;
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    #000 16px,
+    #000 calc(100% - 16px),
+    transparent
+  );
+  mask-image: linear-gradient(
+    to bottom,
+    transparent,
+    #000 16px,
+    #000 calc(100% - 16px),
+    transparent
+  );
+  transition: opacity 200ms ease;
+}
+
+.beam[data-role="focus"] {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :global(html[data-ask-ai-spotlight] article .markdown) > *,
+  .beam {
+    transition: none;
+  }
+}

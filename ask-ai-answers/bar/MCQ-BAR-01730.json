@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01730",
+  "hash": "ac7644be0e5a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01730.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the table may appear, because it adds detail about a required topic. GASB 103 limits MD&A to the topics in its five sections, but it does not limit the detail a government gives about those topics.\n\n**It may not appear, because MD&A presents only condensed amounts.** Condensed amounts are what the financial summary presents, drawn from the government-wide statements. That does not cap the rest of MD&A. The detailed analyses can use whatever detail helps explain why amounts changed.\n\n**It may appear, because it adds detail about a required topic.** This is the answer. Why property tax revenue rose is a topic of the detailed analyses, and a two-year table of assessed value by class supports the explanation that new construction added to the tax base.\n\n**It must be moved to the statistical section.** The statistical section presents ten-year trends, including the property tax base, to help readers assess economic condition. That does not stop MD&A from using current and prior year detail to explain this year's change.\n\n**It may appear only in the letter of transmittal.** The letter of transmittal is a home for information that does not relate to MD&A's sections. This table relates to the detailed analyses, so it belongs in MD&A, and GASB encourages governments not to repeat MD&A information in the letter.\n\n| Appropriate in MD&A | Not appropriate in MD&A |\n|---|---|\n| Topics within the five sections, with helpful detail | Information unrelated to the five sections |\n| Objective, fact-based analysis | Promotional content or unsupported opinions |\n| Currently known facts, decisions, or conditions | Speculation or forecasts |\n| A reference to an earlier explanation | Boilerplate and unnecessary duplication |",
+      "followups": [
+        "Where does information unrelated to the five sections go?",
+        "Why is boilerplate discouraged in MD&A?",
+        "Can MD&A repeat an explanation in two sections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-BAR-01730.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the limits on what MD&A may contain. The idea: MD&A is meant to be a focused, readable analysis, so GASB fences in its topics. But the fence is around topics, not detail: inside the five sections, a government may say as much as helps the reader understand.\n\nThe rule, under GASB 103: information in MD&A must relate to the topics in the five sections: the overview of the financial statements, the financial summary, the detailed analyses, significant capital asset and long-term financing activity, and currently known facts, decisions, or conditions. A government may add detail about those topics. Information that does not relate to them belongs elsewhere, such as in the letter of transmittal or other supplementary information. MD&A also avoids promotional content, forecasts, boilerplate repeated each year, and unnecessary duplication.\n\nApplied to Panda City: the detailed analyses explain that property tax revenue rose $500,000 because new construction added to the tax base. A table of taxable assessed value by class for the current and prior years is more detail about that same topic, so it may appear in MD&A. It is objective, factual, and tied to an explanation, not a ten-year trend schedule or promotional material.\n\nThe chapter's section [Limits on MD&A Content](/bar/governmental-financial-statements/managements-discussion-and-analysis#limits-on-mda-content) lists what is and is not appropriate in MD&A.",
+      "followups": [
+        "Does a budget variance analysis belong in MD&A now?",
+        "Can MD&A include the city's list of principal officials?",
+        "How should MD&A handle bad news objectively?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01730.mcq-explain-choices": 2,
+    "MCQ-BAR-01730.mcq-concept": 2
+  }
+}

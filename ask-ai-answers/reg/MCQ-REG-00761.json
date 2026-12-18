@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00761",
+  "hash": "d47ae305e0f8",
+  "answers": [
+    {
+      "id": "MCQ-REG-00761.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000. The foreign tax credit is the lesser of the foreign tax paid and the U.S. tax on the foreign-source income: $210,000 × ($200,000 ÷ $1,000,000) = $42,000. Bear paid $50,000, so the limit sets the credit.\n\n**$8,000.** This is the foreign tax above the limit, $50,000 - $42,000. That excess is not credited this year; it carries back 1 year and forward 10. The credit is the part within the limit.\n\n**$10,500.** This is what Bear would save by deducting the foreign tax instead of crediting it: 21% × $50,000 = $10,500. A credit reduces U.S. tax dollar for dollar, up to the limit, which is why the credit is usually worth more than the deduction.\n\n**$42,000.** This is the answer. Foreign-source income is 20% of worldwide taxable income, so the limit is 20% of the $210,000 U.S. tax. Bear credits $42,000 and carries the other $8,000 back to 2025 and then forward up to 10 years.\n\n**$50,000.** This credits all of the foreign tax. The credit cannot exceed the U.S. tax on the foreign-source income, or the foreign tax would reduce U.S. tax on U.S. income.\n\nThe fact that all the foreign income is in the general category means only one limit applies. With passive income too, each category would get its own limit.",
+      "followups": [
+        "What if the foreign tax had been $30,000?",
+        "Why is the limit figured separately by category?",
+        "When would deducting the foreign tax make sense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00761.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the foreign tax credit limit.\n\nA corporation that pays income tax to another country on income the United States also taxes may claim a credit for the foreign tax. The credit is meant to prevent double taxation of the foreign income, not to reduce U.S. tax on U.S. income. So the credit is limited to the U.S. tax on the foreign income:\n\n$$\\text{FTC limit} = \\text{U.S. tax} \\times \\frac{\\text{Foreign-source taxable income}}{\\text{Worldwide taxable income}}$$\n\nThe limit is figured separately for each category of income, such as passive income and general business income. Foreign tax above the limit carries back 1 year and forward 10.\n\n| Step | Bear |\n|---|---:|\n| Foreign-source share: $200,000 ÷ $1,000,000 | 20% |\n| Limit: 20% × $210,000 | $42,000 |\n| Foreign tax paid | 50,000 |\n| Credit: the lesser | 42,000 |\n| Excess carried back 1 year and forward 10 | $8,000 |\n\nBecause the U.S. corporate rate is a flat 21%, the limit is simply 21% of foreign-source taxable income: 21% × $200,000 = $42,000. Foreign income taxed abroad at more than 21%, as Bear's is at 25%, always leaves an excess credit. See [The foreign tax credit limit](/reg/taxation-of-entities/c-corporation#the-foreign-tax-credit-limit).",
+      "followups": [
+        "How does the general business credit limit compare?",
+        "Does the $8,000 excess ever expire?",
+        "What if Bear's foreign income were taxed at 15%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00761.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the categories.** All of Bear's foreign income is general category income, so one limit covers it.\n2. **Find the foreign share of worldwide income.** $200,000 ÷ $1,000,000 = 20%.\n3. **Compute the limit.** $210,000 × 20% = $42,000.\n4. **Compare with the foreign tax paid.** $50,000 is more than $42,000.\n5. **Take the lesser.** The credit is $42,000, and Bear's U.S. tax after the credit is $210,000 - $42,000 = $168,000.\n6. **Track the excess.** $50,000 - $42,000 = $8,000 carries back to 2025 and then forward up to 10 years.\n\nOn the exam, a shortcut checks the answer: with a flat 21% U.S. rate and no other complications, the limit equals 21% × foreign-source taxable income, here 21% × $200,000 = $42,000.",
+      "followups": [
+        "What if foreign-source income were $300,000?",
+        "What if worldwide taxable income were $800,000?",
+        "How much U.S. tax does Bear owe after the credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00761.mcq-explain-choices": 1,
+    "MCQ-REG-00761.mcq-concept": 1,
+    "MCQ-REG-00761.mcq-steps": 1
+  }
+}

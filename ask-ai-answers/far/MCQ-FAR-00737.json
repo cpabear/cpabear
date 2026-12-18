@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00737",
+  "hash": "9d68452948c3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00737.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,900,000: gross charges of $8,000,000 less $400,000 of charity care, $1,500,000 of contractual adjustments, and $200,000 of implicit price concessions.\n\n**$5,850,000.** This also subtracts the $50,000 write-off: $5,900,000 - $50,000. The patient was expected to pay when treated and could not pay only after losing a job. A decline in a patient's ability to pay after the service is a credit loss, reported as bad debt expense, not a reduction of revenue.\n\n**$5,900,000.** This is the answer. $8,000,000 - $400,000 - $1,500,000 - $200,000 = $5,900,000.\n\n**$6,100,000.** This does not subtract the $200,000 of implicit price concessions. Amounts the hospital did not expect to collect when it provided the service reduce the transaction price, so they never become revenue.\n\n**$6,300,000.** This leaves the $400,000 of charity care in revenue: $5,900,000 + $400,000. Charity care is never recognized as revenue, because the hospital never expected to collect for it.\n\nThe $50,000 write-off is a real cost to the hospital, but it belongs in expenses, which makes it the distractor here.",
+      "followups": [
+        "How is charity care disclosed in the notes?",
+        "What is the difference between a price concession and bad debt?",
+        "How do contractual adjustments differ from implicit price concessions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00737.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP hospital measures patient service revenue under ASC 606. The hospital reports the amount it expects to be entitled to, not its standard charges.\n\nStart from gross charges at standard rates and take out three amounts the hospital never expected to collect:\n\n| Item | Why it comes out |\n|---|---|\n| Charity care | Patients were never expected to pay, so it is never revenue |\n| Contractual adjustments | Insurers pay their negotiated rates |\n| Implicit price concessions | Amounts the hospital does not expect to collect from patients, estimated at the time of service |\n\nWhat remains is net patient service revenue.\n\nThe contrast is with **bad debt expense**. If the hospital expected a patient to pay when it gave the care, and the patient's ability to pay declines afterward, the loss is a credit loss, reported as bad debt expense. It does not reduce revenue. The difference is timing: concessions are expected at the time of service, and bad debts arise from later events.\n\nFor Bear Valley: $8,000,000 - $400,000 - $1,500,000 - $200,000 = $5,900,000. The $50,000 written off after a patient lost a job is bad debt expense. Charity care is disclosed in the notes at the hospital's cost of providing it, not at the $400,000 of standard charges. See [Industry Notes: Colleges and Health Care](/far/specialized-reporting/not-for-profit-accounting#industry-notes-colleges-and-health-care).",
+      "followups": [
+        "Why is charity care disclosed at cost, not charges?",
+        "Are contractual adjustments ever recorded as expenses?",
+        "How do colleges report scholarships against tuition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00737.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with gross charges.** $8,000,000, which includes charity care.\n2. **Remove charity care.** It is never revenue: $8,000,000 - $400,000 = $7,600,000.\n3. **Subtract contractual adjustments.** Insurers pay negotiated rates: $7,600,000 - $1,500,000 = $6,100,000.\n4. **Subtract implicit price concessions.** Amounts not expected to be collected at the time of service reduce the transaction price: $6,100,000 - $200,000 = $5,900,000.\n5. **Leave the write-off out.** The patient lost a job after treatment, so the $50,000 is bad debt expense, not a reduction of revenue.\n\nNet patient service revenue is $5,900,000.\n\nOn the exam, ask when the hospital learned it would not be paid. Known at the time of service: it reduces revenue. Learned later: bad debt expense.",
+      "followups": [
+        "How much bad debt expense does Bear Valley report?",
+        "What if the $200,000 shortfall arose after the service?",
+        "Where is the charity care amount disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00737.mcq-explain-choices": 1,
+    "MCQ-FAR-00737.mcq-concept": 1,
+    "MCQ-FAR-00737.mcq-steps": 1
+  }
+}

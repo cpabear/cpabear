@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01535",
+  "hash": "2210dbe422d7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01535.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $290,000. Each flagged item is investigated first, and only the ones that turn out to be misstatements count.\n\n**$80,000.** This counts only the three sales the customers deny placing. Those are misstatements of occurrence, but the 20 sales shipped in January are misstatements too: revenue recorded in Year 2 for goods that did not ship until Year 3 is a cutoff error, and it overstates Year 2 revenue.\n\n**$210,000.** This counts only the cutoff errors, the misstatements the ADA was designed to find. An analysis can turn up other problems along the way. The three denied orders never happened at all, so they misstate Year 2 revenue too.\n\n**$290,000.** This is the answer: $210,000 of January shipments plus $80,000 of denied orders. These are the only flagged sales that the investigation shows to be wrong.\n\n**$600,000.** This treats every flagged sale as a misstatement. The bill-and-hold sales met every condition for revenue at year-end, so they were unusual but legitimate. The 15 sales shown with January dates actually shipped in December; the data held the date the documents were scanned, which is a data problem, not an error in revenue.\n\n| Finding | Cause | Misstatement |\n|---|---|---:|\n| Shipped in January | Cutoff error | $210,000 |\n| Bill-and-hold | Legitimate | 0 |\n| Scan dates in the data | Data problem | 0 |\n| Customers deny orders | Occurrence error | 80,000 |\n| Total | | $290,000 |\n\nBecause the ADA covered every sale, nothing is projected.",
+      "followups": [
+        "How should the auditor respond to the denied orders?",
+        "Does the scan-date problem affect the ADA's reliability?",
+        "What if the misstatement exceeded tolerable misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01535.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an auditor evaluates the items an ADA flags.\n\nThe idea: a flagged item is a question, not an answer. An analysis flags items that look wrong by its rule, and some of them are wrong, some are unusual but fine, and some are artifacts of bad data. Only investigation tells them apart.\n\nWhen an ADA flags items, the auditor:\n\n1. Investigates the cause: a misstatement, an unusual but legitimate transaction, or a data problem.\n2. Measures the amount and compares it with tolerable misstatement.\n3. Identifies the assertions affected.\n4. Considers the population: whether a systematic error implies a larger misstatement.\n5. Decides whether more procedures are needed or the ADA provides sufficient evidence.\n\nAt Panda, the 50 flagged sales fall into four groups. The bill-and-hold sales are legitimate. The scan-date sales are a data problem. The January shipments are cutoff errors ($210,000), and the denied orders are occurrence errors ($80,000). The misstatement is $290,000, below tolerable misstatement of $500,000, but the evaluation does not stop at the amount: the denied orders raise a question of fraud, and the scan-date problem raises a question about the reliability of the shipping data the analysis used.\n\nSee [Evaluating Exceptions](/aud/audit-evidence-and-procedures/audit-data-analytics#evaluating-exceptions).",
+      "followups": [
+        "Why is nothing projected when the ADA covers every sale?",
+        "What does an ADA with no exceptions prove?",
+        "Which assertions do the January shipments affect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01535.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the flagged sales by cause.** For each group, ask: misstatement, legitimate transaction, or data problem?\n2. **Drop the legitimate items.** Bill-and-hold sales that met every condition for revenue: $150,000, no misstatement.\n3. **Drop the data problems.** Sales that shipped in December but showed scan dates in the data: $160,000, no misstatement.\n4. **Add the misstatements.** Cutoff errors plus occurrence errors: $210,000 + $80,000 = $290,000.\n5. **Check the total.** $150,000 + $160,000 + $290,000 = $600,000, which agrees with the flagged amount.\n6. **Do not project.** The ADA covered the whole population.\n\nThe misstatement is $290,000. Exam habit: never treat a flagged item as a misstatement until its cause is known.",
+      "followups": [
+        "How does $290,000 compare with tolerable misstatement here?",
+        "Should the auditor retest the reliability of the shipping data?",
+        "What further procedures should the denied orders trigger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01535.mcq-explain-choices": 1,
+    "MCQ-AUD-01535.mcq-concept": 1,
+    "MCQ-AUD-01535.mcq-steps": 1
+  }
+}

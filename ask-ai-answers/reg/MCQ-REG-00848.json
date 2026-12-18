@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00848",
+  "hash": "5d037c7a5a45",
+  "answers": [
+    {
+      "id": "MCQ-REG-00848.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $49,250. A gift to a donor-advised fund is a completed gift to the sponsoring organization, a public charity, so Sarah deducts all $50,000 in 2026, within the 60% limit for cash, less the floor of 0.5% of AGI.\n\n**$9,250.** This deducts only the $10,000 the fund granted in 2026, less the $750 floor. The timing of the fund's grants does not matter. Sarah's gift was complete in December 2026, when the sponsoring organization took ownership and legal control of the cash; she kept only the right to advise it.\n\n**$44,250.** This applies the 30% limit for cash given to a private nonoperating foundation: 30% × $150,000 = $45,000, less the $750 floor. Bruin Community Foundation is a public charity, so the 60% limit applies. A donor-advised fund gives a donor some of a foundation's flexibility, but the gift still goes to a public charity.\n\n**$49,250.** This is the answer. The 60% limit is 60% × $150,000 = $90,000, which the $50,000 gift does not reach. The floor is 0.5% × $150,000 = $750, so the deduction is $50,000 - $750 = $49,250.\n\n**$50,000.** This omits the floor. Starting in 2026, itemized charitable deductions are allowed only to the extent they exceed 0.5% of AGI, here $750.\n\nThe split of the grants between the food bank in 2026 and Ursa University in 2027 is there to distract. The sponsoring organization makes the grants, so they change neither the year nor the amount of Sarah's deduction.",
+      "followups": [
+        "What if Sarah had given to a private foundation instead?",
+        "Could Sarah deduct the gift without itemizing?",
+        "What if her gift exceeded 60% of her AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00848.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when, and how much, a donor deducts for a gift to a donor-advised fund (DAF).\n\nIn plain English, a DAF lets a donor give now and recommend grants later. The donor contributes cash or property to a fund held by a sponsoring organization, a public charity, which owns the assets and has legal control over them. The donor keeps only the right to advise on which charities receive grants and when.\n\nBecause the sponsoring organization owns the money as soon as it arrives, the gift is complete when it is made:\n\n| Question | Rule for a gift to a DAF |\n|---|---|\n| Year deducted | The year of the gift, not the years of the grants |\n| AGI limit | The public charity limit: 60% of AGI for cash |\n| Floor, from 2026 | Deductible only to the extent it exceeds 0.5% of AGI |\n| Standard deduction takers | The gift does not count toward their charitable deduction |\n\nApply it to Sarah. She gave $50,000 in December 2026, so the whole gift belongs to 2026, even though $40,000 of the grants go out in 2027. Her 60% limit is $90,000, so nothing is cut back. The floor is 0.5% × $150,000 = $750, leaving $50,000 - $750 = $49,250.\n\nThe trade-off for the public charity limits is control: Sarah can only recommend grants. A donor who wants to direct them needs a private foundation, with its lower limits, excise taxes, and minimum distributions. See [Donor-advised funds](/reg/taxation-of-entities/tax-exempt-organizations#donor-advised-funds).",
+      "followups": [
+        "Who legally controls the assets in a donor-advised fund?",
+        "Why would a donor choose a private foundation instead?",
+        "Does the floor carry forward when a gift is under the limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00848.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the recipient.** Sarah gave to a donor-advised fund held by Bruin Community Foundation, a public charity. Her gift is a gift to Bruin.\n2. **Pick the year.** The gift was complete when made, in December 2026. The fund's $40,000 grant in 2027 does not move any of it to 2027.\n3. **Find the amount.** $50,000 of cash.\n4. **Apply the AGI limit.** Cash to a public charity: 60% × $150,000 = $90,000. The $50,000 gift is under it.\n5. **Compute the floor.** 0.5% × $150,000 = $750.\n6. **Subtract the floor.** $50,000 - $750 = $49,250.\n\nThe answer is $49,250.\n\nOn the exam, any itemized charitable deduction for 2026 or later is reduced by the 0.5%-of-AGI floor, and a choice that leaves it out is a common distractor.",
+      "followups": [
+        "What if Sarah gave long-held stock instead of cash?",
+        "What if the fund delayed every grant until 2028?",
+        "What would the floor be on $200,000 of AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00848.mcq-explain-choices": 1,
+    "MCQ-REG-00848.mcq-concept": 1,
+    "MCQ-REG-00848.mcq-steps": 1
+  }
+}

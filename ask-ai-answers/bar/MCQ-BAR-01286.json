@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01286",
+  "hash": "47ab0f323be0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01286.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $654,000. Over- or underapplied overhead is the difference between actual overhead and the overhead applied to jobs, so actual overhead is applied overhead less an overapplied balance.\n\n**$654,000.** This is the answer. The rate is $640,000 ÷ 40,000 = $16 per direct labor hour, applied overhead is 42,000 × $16 = $672,000, and overapplied means applied exceeded actual by $18,000: $672,000 - $18,000 = $654,000.\n\n**$658,000.** This adds the $18,000 to the $640,000 estimate. Two things go wrong. The balance is measured against applied overhead, which depends on the 42,000 hours actually worked, not against the estimate. And an overapplied balance means actual overhead was below applied overhead, not above it.\n\n**$672,000.** This is applied overhead. It ignores the $18,000 balance, which exists precisely because actual overhead differed from the amount applied.\n\n**$690,000.** This adds the $18,000 to applied overhead, as if the balance were underapplied. In Manufacturing Overhead, actual overhead is on the debit side and applied overhead on the credit side, so a credit (overapplied) balance means the credits, $672,000, exceeded the debits.\n\n| Manufacturing Overhead | Amount |\n|---|---:|\n| Applied overhead (credits), 42,000 × $16 | $672,000 |\n| Less overapplied balance (credit) | $18,000 |\n| Actual overhead (debits) | $654,000 |",
+      "followups": [
+        "How would Panda close the $18,000 overapplied balance?",
+        "What caused the overapplied balance here: hours, spending, or both?",
+        "When would Panda prorate the balance instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01286.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an over- or underapplied overhead balance means.\n\nDuring the year, the Manufacturing Overhead account is debited for actual overhead as it is incurred and credited for overhead applied to jobs at the predetermined rate. Because the rate is an estimate, the two rarely match. A debit balance means overhead was underapplied: jobs were charged less than was spent. A credit balance means it was overapplied: jobs were charged more than was spent.\n\nThe rules: applied overhead = POHR × actual quantity of the base, and over- or underapplied overhead = actual overhead - applied overhead. Knowing any two of applied overhead, actual overhead, and the balance gives the third.\n\nFor Panda Industries:\n\n- POHR: $640,000 ÷ 40,000 = $16 per direct labor hour\n- Applied: 42,000 actual hours × $16 = $672,000\n- Overapplied by $18,000, so actual overhead = $672,000 - $18,000 = $654,000\n\nBoth sides moved here. The 2,000 extra hours raised applied overhead $32,000 above the estimate, while actual overhead ran only $14,000 above it, which leaves $18,000 overapplied.\n\nSee [Overapplied and Underapplied Overhead](/bar/business-analysis-historical/costing-methods#overapplied-and-underapplied-overhead) for how the balance arises and how it is closed.",
+      "followups": [
+        "How does closing overapplied overhead affect net income?",
+        "Why does a debit balance mean underapplied?",
+        "What if Panda's hours had matched the estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01286.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the predetermined rate.** $640,000 ÷ 40,000 = $16 per direct labor hour.\n2. **Compute applied overhead from actual hours.** 42,000 × $16 = $672,000.\n3. **Read the balance.** Overapplied means applied overhead exceeded actual overhead.\n4. **Solve for actual overhead.** $672,000 - $18,000 = $654,000.\n5. **Check.** $672,000 applied - $654,000 actual = $18,000 overapplied.\n\nActual overhead was $654,000. On the exam, compute applied overhead first; the balance always compares actual overhead with applied overhead, never with the estimate.",
+      "followups": [
+        "What if the $18,000 balance had been underapplied?",
+        "What journal entry closes the $18,000 balance?",
+        "How much does closing it change cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01286.mcq-explain-choices": 1,
+    "MCQ-BAR-01286.mcq-concept": 1,
+    "MCQ-BAR-01286.mcq-steps": 1
+  }
+}

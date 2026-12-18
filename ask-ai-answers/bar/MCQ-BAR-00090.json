@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00090",
+  "hash": "e31603f55453",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00090.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 18,500. Units started and completed are the units started this month that did not end up in ending work in process.\n\n**18,500.** This is the answer. Of the 22,000 units started in September, 3,500 are still in process on September 30, so 22,000 - 3,500 = 18,500 were started and finished in September.\n\n**19,500.** This subtracts the 2,500 beginning units from the units started: 22,000 - 2,500. The beginning units were started in August, so they are not among the units started in September at all. The units started in September but not finished are the 3,500 in ending work in process.\n\n**21,000.** This is all the units completed and transferred out: 2,500 + 22,000 - 3,500 = 21,000. It includes the 2,500 beginning units, which were finished in September but started in August.\n\n**24,500.** This is the total units to account for, 2,500 on hand plus 22,000 started. Some of them, 3,500, are still in process.\n\nThe percentages of completion, 60% and 20%, are there to distract. They matter for equivalent units, not for counting physical units.",
+      "followups": [
+        "What are FIFO equivalent units of conversion here?",
+        "Why does FIFO need units started and completed?",
+        "Which units carry August's costs under FIFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00090.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first step of a production cost report: accounting for the physical flow of units before any equivalent units are computed.\n\nThe physical flow balances like any inventory account. What the department had to work with equals where those units went:\n\n| Units to account for | Units | Units accounted for | Units |\n|---|---:|---|---:|\n| Beginning work in process | 2,500 | Completed from beginning work in process | 2,500 |\n| Started in September | 22,000 | Started and completed | 18,500 |\n| | | Ending work in process | 3,500 |\n| **Total** | **24,500** | **Total** | **24,500** |\n\nThe 21,000 units completed come from two sources. The 2,500 beginning units were started in August and finished in September. The rest, 18,500, were both started and completed in September. The quickest route is to start from the units started: 22,000 started - 3,500 still in process = 18,500.\n\nThe split matters for FIFO, which costs the beginning units separately from the units started and completed. Percentages of completion play no part in this step; they enter only when physical units are converted to equivalent units. See [Worked Example: Polar Inc. Mixing Department](/bar/business-analysis-historical/costing-methods#worked-example-polar-inc-mixing-department).",
+      "followups": [
+        "What comes after the physical flow in the report?",
+        "How are the 2,500 beginning units costed under FIFO?",
+        "What are weighted average equivalent units of conversion here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00090.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the units to account for.** 2,500 beginning + 22,000 started = 24,500.\n2. **Find the units completed.** 24,500 - 3,500 in ending work in process = 21,000.\n3. **Remove the beginning units.** The 2,500 beginning units were started in August, so 21,000 - 2,500 = 18,500 were started and completed in September.\n4. **Cross-check from the units started.** 22,000 started - 3,500 still in process = 18,500.\n\nThe answer is 18,500.\n\nOn the exam, ignore the percentages of completion when a question asks about physical units. They are there for equivalent units, and the wrong choices come from mixing up which group a unit belongs to.",
+      "followups": [
+        "What if ending work in process had been 5,000 units?",
+        "Does the costing method change units started and completed?",
+        "How many equivalent units does finishing the beginning units take?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00090.mcq-explain-choices": 1,
+    "MCQ-BAR-00090.mcq-concept": 1,
+    "MCQ-BAR-00090.mcq-steps": 1
+  }
+}

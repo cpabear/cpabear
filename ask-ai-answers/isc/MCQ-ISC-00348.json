@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00348",
+  "hash": "0c5af40a5bc7",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00348.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the records produced in response to a court order in a lawsuit. A disclosure for a judicial proceeding is a public interest and benefit disclosure, and those are what an accounting of disclosures is mostly made of.\n\n**Records sent to her health plan to obtain payment for her stay.** Disclosures for treatment, payment, and health care operations are excluded from the accounting. They are the routine disclosures a patient expects when she is treated and billed.\n\n**Her name and room number listed in the hospital's directory.** Facility directory disclosures, made after she had a chance to agree or object, are excluded too. She was asked, so she already knows.\n\n**Records sent to a life insurer under an authorization she signed.** Disclosures under the individual's own authorization are excluded. She signed the authorization, so she knows about the disclosure without an accounting.\n\n**Records produced in response to a court order in a lawsuit.** This is the answer. Responses to court orders are public interest and benefit disclosures, which the Privacy Rule permits without authorization. A patient has no other way of learning about them, so they must appear in the accounting.\n\nThe accounting covers disclosures in the six years before the request, so all four of these, made during the past year, are within the period. The period does not decide which one is listed; the exceptions do.",
+      "followups": [
+        "How far back does an accounting of disclosures go?",
+        "Would a report to the state health department be listed?",
+        "Do disclosures the rule never permitted belong in the accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00348.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the right to an accounting of disclosures, one of the individual rights in the Privacy Rule.\n\nThe idea: an accounting is not a log of everyone who looked at a patient's file. It is a list, given on the individual's request, of certain disclosures of her PHI that the covered entity made in the six years before the request. Its purpose is to tell her about disclosures she would not otherwise know about.\n\nSo the rule works by exception. It leaves out disclosures she would expect or already knows about:\n\n- disclosures for treatment, payment, and health care operations;\n- disclosures to her, and those under her authorization;\n- incidental disclosures;\n- facility directory disclosures, and those to family members and others involved in her care;\n- disclosures of a limited data set; and\n- a few others, for national security and about inmates.\n\nWhat remains is mostly the public interest and benefit disclosures: public health reports, disclosures required by law, responses to court orders, disclosures to law enforcement, and the like. Disclosures the rule did not permit at all belong in it too.\n\nOf Grizzly Health's four disclosures, payment, the directory listing, and the authorized disclosure all fall under an exception. The records produced under a court order do not, so that is the one the accounting must include. See [The Right to an Accounting of Disclosures](/isc/regulations-standards-and-frameworks/#the-right-to-an-accounting-of-disclosures).",
+      "followups": [
+        "Why isn't treatment listed in the accounting?",
+        "Is a disclosure to law enforcement listed?",
+        "What is a public interest and benefit disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00348.mcq-explain-choices": 1,
+    "MCQ-ISC-00348.mcq-concept": 1,
+    "MCQ-ISC-00348.mcq-remember": 1
+  }
+}

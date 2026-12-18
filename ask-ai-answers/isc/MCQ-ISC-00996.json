@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00996",
+  "hash": "7314b0b3745e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00996.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Accountability.\" Article 5(2) makes the controller responsible for complying with the six principles and requires it to be able to demonstrate that it does. Sun Bear complies in practice but has nothing to show for it.\n\n**Accountability.** This is the answer. When Ireland's Data Protection Commission asked for evidence, Sun Bear had no written policies, no records of its processing, and nothing else to demonstrate compliance. Doing the right things is not enough; the controller must be able to prove it.\n\n**Data minimization.** Sun Bear collects only the customer data its services need, so it meets this principle. The mistake is reading \"keeps no records\" as a sign of minimal data. The missing records are evidence of Sun Bear's own practices, not personal data about customers.\n\n**Integrity and confidentiality.** Sun Bear keeps customer data secure, which is what this principle requires. The failure is a lack of evidence, not a lack of protection.\n\n**Lawfulness, fairness, and transparency.** Sun Bear tells customers clearly how it uses their data, so it is open with them. The mistake is confusing openness toward data subjects with demonstrating compliance to a supervisory authority, which is accountability.\n\nAccountability sits in Article 5(2), outside the list of six in Article 5(1). That is why some sources count seven principles, while the blueprint counts six.",
+      "followups": [
+        "Why does the blueprint count only six principles?",
+        "Which principle requires deleting data that is no longer needed?",
+        "What does integrity and confidentiality require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00996.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Rules on paper mean little if no one can check them. Accountability puts the burden on the controller: it must not only follow the principles of processing but be ready to prove that it does.\n\nThe rule: Article 5(1) of the GDPR sets six principles: lawfulness, fairness, and transparency; purpose limitation; data minimization; accuracy; storage limitation; and integrity and confidentiality. Article 5(2) adds accountability: the controller is responsible for complying with those principles and must be able to demonstrate compliance. Some sources therefore count seven principles, while the blueprint counts the six in Article 5(1).\n\nApplied to Sun Bear: on the facts, it meets each of the six. It collects only what it needs, keeps the data accurate and secure, deletes it on schedule, and tells customers how it uses their data. But it has no policies, records, or other evidence, so when the Data Protection Commission asks it to show its compliance, it cannot. The gap is accountability, not any of the six principles. The fix is to document its practices, so that it can show a supervisory authority what it does and that it does it.\n\nSee [Principles of Processing](/isc/regulations-standards-and-frameworks#principles-of-processing) for the six principles and how accountability relates to them.",
+      "followups": [
+        "Is the controller or the processor responsible for accountability?",
+        "What are the lawful bases for processing under Article 6?",
+        "What does data protection by design mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00996.mcq-explain-choices": 1,
+    "MCQ-ISC-00996.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00841",
+  "hash": "743e6c6dd2f1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00841.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,700. Kim does not itemize, so Kim deducts the $16,100 standard deduction plus up to $1,000 of cash gifts to public charities, a deduction for non-itemizers that starts in 2026.\n\n**$16,100.** This is the standard deduction alone. It misses the charitable deduction for non-itemizers, which lets Kim deduct the $600 cash gift to the church on top of the standard deduction.\n\n**$16,700.** This is the answer. Itemizing would total only $5,000 + ($2,900 - $450 floor) = $7,450, so the standard deduction is better. Only the $600 cash gift to the church qualifies for the non-itemizer deduction: $16,100 + $600 = $16,700.\n\n**$17,000.** This also counts the $300 of clothing. The non-itemizer deduction covers only cash gifts, so donated property does not count, however useful it is to the charity.\n\n**$17,100.** This counts the $2,000 gift to the donor-advised fund, which, with the $600, would reach the $1,000 cap. Gifts to a donor-advised fund do not qualify for the non-itemizer deduction, even though an itemizer can deduct them.\n\n| Gift | Qualifies for the non-itemizer deduction? |\n|---|---|\n| $600 cash to the church | Yes |\n| $2,000 cash to a donor-advised fund | No |\n| $300 of clothing | No (not cash) |\n\nThe cap is $1,000 for a single filer and $2,000 on a joint return.",
+      "followups": [
+        "Would bunching gifts into one year help Kim?",
+        "What if Kim filed a joint return?",
+        "How does the 0.5% floor work when itemizing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00841.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the charitable deduction that non-itemizers can take starting in 2026, and how it fits the choice between itemizing and the standard deduction.\n\nThe idea: most taxpayers take the standard deduction, so before 2026 their gifts to charity brought no tax benefit. OBBBA gives them a small one on top of the standard deduction.\n\nThe rule: a taxpayer who does not itemize can deduct up to $1,000 ($2,000 on a joint return) of cash gifts to public charities, in addition to the standard deduction. Gifts to donor-advised funds do not count, and neither do gifts of property. A taxpayer first compares itemized deductions, with the 0.5% floor on charitable gifts, against the standard deduction.\n\nApplied to Kim: itemized deductions would be $5,000 of taxes plus $2,900 of gifts less the $450 floor, $7,450, far below the $16,100 standard deduction. So Kim takes the standard deduction and adds the qualifying gifts: only the $600 of cash given to the church. The donor-advised fund gift and the clothing do not qualify. Kim deducts $16,700.\n\nThis is also why bunching works: a taxpayer who stays below the standard deduction can concentrate gifts into one year to itemize, and claim the non-itemizer deduction in the other years. See [Standard Deduction or Itemize: Bunching](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#standard-deduction-or-itemize-bunching).",
+      "followups": [
+        "How much would Kim need to give to make itemizing worthwhile?",
+        "Why do donor-advised funds help with bunching?",
+        "What is the 2027 standard deduction for a single filer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00841.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the itemized deductions.** Gifts: $600 + $2,000 + $300 = $2,900. Floor: 0.5% × $90,000 = $450. Itemized: $5,000 + ($2,900 - $450) = $7,450.\n2. **Compare with the standard deduction.** $7,450 is less than $16,100, so Kim takes the standard deduction.\n3. **Find the qualifying gifts.** Only cash to a public charity counts: the $600 to the church. The donor-advised fund gift and the clothing do not.\n4. **Apply the cap.** $600 is under the $1,000 cap for a single filer.\n5. **Add.** $16,100 + $600 = $16,700.\n\nKim deducts $16,700. On the exam, decide first whether the taxpayer itemizes, then screen each gift for cash and a public charity.",
+      "followups": [
+        "What if Kim gave $1,500 in cash to the church?",
+        "Would the result change on a joint return?",
+        "How does the floor affect an itemizer's gifts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00841.mcq-explain-choices": 1,
+    "MCQ-TCP-00841.mcq-concept": 1,
+    "MCQ-TCP-00841.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00422",
+  "hash": "3a4155081dbf",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00422.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Deliver, Service and Support (DSS). Running the daily processing schedule, handling service requests and incidents, finding the root causes of recurring problems, and keeping the data center's continuity plan current are all part of operating I&T services, which is DSS.\n\n**Evaluate, Direct and Monitor (EDM).** EDM is the governance domain, where the board evaluates, directs, and monitors, as when it approved the IT strategy last spring. That approval is in the stem as a contrast. Running daily operations is management's work.\n\n**Align, Plan and Organize (APO).** APO is where management plans and organizes I&T, such as its strategy, architecture, and budgets. The operations team is running services that already exist, not planning them.\n\n**Build, Acquire and Implement (BAI).** BAI covers building or acquiring solutions and putting them in place, including managing projects and changes. The operations team is not building or installing anything; it is operating and supporting existing services.\n\n**Deliver, Service and Support (DSS).** This is the answer. DSS is the management domain for delivering and operating I&T services: running operations, handling service requests and incidents, managing problems, and keeping continuity plans current. Every one of the team's four activities fits.\n\nThe continuity plan is the activity most likely to cause doubt, since a plan sounds like planning. But keeping an operating data center's continuity plan current is part of keeping services running, so it stays in DSS.",
+      "followups": [
+        "How do incidents differ from problems in operations?",
+        "Which domain covers implementing a new system?",
+        "What does management's monitoring domain cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00422.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests COBIT 2019's five domains, and in particular the management domain for running I&T services day to day.\n\nThe idea: COBIT separates governance (the board's job of evaluating, directing, and monitoring) from management, and it divides management's work into a cycle. Every technology service is planned, then built or acquired, then run, then monitored. Each stage has its own domain.\n\n| Stage | Domain | Typical work |\n|---|---|---|\n| Govern | Evaluate, Direct and Monitor (EDM) | The board approves the IT strategy |\n| Plan | Align, Plan and Organize (APO) | Strategy, architecture, budgets |\n| Build | Build, Acquire and Implement (BAI) | Acquiring and implementing solutions, projects, changes |\n| **Run** | **Deliver, Service and Support (DSS)** | **Operations, service requests and incidents, problems, continuity** |\n| Monitor | Monitor, Evaluate and Assess (MEA) | Management's monitoring of performance and compliance |\n\nPolar's operations team runs the daily processing schedule, handles users' service requests and incidents, finds the root causes of recurring problems, and keeps the data center's continuity plan current. None of that is setting direction, planning, or building: it is running services that already exist. All four activities sit in the \"run\" row, so they fall in DSS. The board's approval of the IT strategy, by contrast, is governance in EDM. See [COBIT 2019](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cobit-2019).",
+      "followups": [
+        "Why does COBIT separate governance from management?",
+        "How many objectives does COBIT 2019 have?",
+        "Where would the IT compliance team's work fall?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00422.mcq-explain-choices": 1,
+    "MCQ-ISC-00422.mcq-concept": 1,
+    "MCQ-ISC-00422.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00570",
+  "hash": "4901fa1b28b3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00570.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Under §318, Morgan owns her son's 60 shares, so after the redemption she still owns 100% of Bear. A complete termination would let her waive family attribution, but only if she keeps no interest in Bear, not even as a director. Staying on the board rules that out, and no other §302(b) test is met. The $200,000 is a §301 distribution: a $150,000 dividend to the extent of E&P, then a $50,000 tax-free return of basis, with no capital gain.\n\n**$0.** This is the answer. The $50,000 above E&P is absorbed by Morgan's $80,000 basis, and the $30,000 of basis left over moves to her son's shares.\n\n**$50,000.** This treats the $50,000 paid beyond E&P as capital gain. In a §301 distribution, the amount above E&P is first a tax-free return of basis, and Morgan's $80,000 basis absorbs all of it.\n\n**$120,000.** This treats the redemption as a complete termination with attribution waived: $200,000 - $80,000. Resigning as an officer is not enough. Family attribution can be waived only if Morgan keeps no interest in Bear, including a seat on the board.\n\n**$200,000.** This treats the whole payment as gain. Even in an exchange, Morgan would first recover her $80,000 basis.",
+      "followups": [
+        "What if Morgan had also resigned from the board?",
+        "What else does the waiver require besides leaving?",
+        "What if Riley were Morgan's brother instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00570.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the complete termination test and when family attribution can be waived.\n\nIn plain English, redeeming all of a shareholder's stock is normally a sale. But attribution can make it look as if nothing changed: a parent who sells all her shares back still owns her child's shares under §318. The Code lets her waive family attribution and get sale treatment, but only if she truly walks away from the corporation.\n\nThe rules:\n\n- **Complete termination (§302(b)(3)):** the shareholder's entire interest is redeemed.\n- **Waiver of family attribution:** allowed only if the shareholder keeps no interest in the corporation, not even as an officer, director, or employee, acquires none for 10 years, and files an agreement with the IRS.\n- If no §302(b) test is met, the payment is a §301 distribution: a dividend to the extent of E&P, then a return of basis, then capital gain.\n\n| Morgan's $200,000 | Amount |\n|---|---:|\n| Dividend (to the extent of E&P) | $150,000 |\n| Return of basis (of her $80,000) | 50,000 |\n| Capital gain | 0 |\n\nMorgan resigned as an officer but stayed a director, so she cannot waive attribution. With her son's 60 shares, she owns 100% before and after, so no other test helps, and her capital gain is $0. See [Stock Redemptions](/tcp/entity-tax-planning/tax-planning-for-c-corporations#stock-redemptions).",
+      "followups": [
+        "Where does Morgan's leftover $30,000 of basis go?",
+        "Would the meaningful reduction test help Morgan?",
+        "What if Bear's E&P were $250,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00570.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply attribution.** Morgan's son owns 60 shares, attributed to her: 100 of 100 before.\n2. **Ownership after.** None directly, plus 60 attributed, of the 60 outstanding: still 100%.\n3. **Test complete termination.** All her own shares are redeemed, but attribution keeps her a 100% owner unless she waives it. A waiver requires no interest at all, and she stays a director, so there is no waiver.\n4. **Test the others.** Her ownership does not change, so the redemption is neither substantially disproportionate nor a meaningful reduction.\n5. **Treat the payment as a §301 distribution.** Dividend: $150,000, the E&P. Return of basis: $200,000 - $150,000 = $50,000, within her $80,000 basis.\n6. **Capital gain.** None, since her basis covers the excess.\n\nAnswer: $0.\n\nIn a complete termination question, check every role the shareholder keeps: officer, director, or employee. Any one of them blocks the waiver.",
+      "followups": [
+        "What if Bear's E&P were only $100,000?",
+        "What if Morgan had no basis in her shares?",
+        "Does Bear recognize any gain on a cash redemption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00570.mcq-explain-choices": 1,
+    "MCQ-TCP-00570.mcq-concept": 1,
+    "MCQ-TCP-00570.mcq-steps": 1
+  }
+}

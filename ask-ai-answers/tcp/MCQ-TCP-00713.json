@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00713",
+  "hash": "f281012b7a04",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00713.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $196,000. Giving away an installment note is a disposition, so Avery recognizes the note's fair market value less its basis.\n\n**$196,000.** This is the answer. The gross profit percentage is ($600,000 - $240,000) ÷ $600,000 = 60%. After the 2026 installment, the unpaid balance is $480,000 - $120,000 = $360,000. The note's basis is that balance less the gain still deferred: $360,000 - 60% × $360,000 = $144,000. For a gift, the gain is the note's $340,000 fair market value less its basis: $340,000 - $144,000 = $196,000, a long-term capital gain like the gain on the land.\n\n**$204,000.** This applies the 60% gross profit percentage to the note's value: 60% × $340,000 = $204,000. The gain on a disposition is the value less the note's basis, and the basis is the unpaid balance less the gain still deferred, not the value less 60% of it.\n\n**$216,000.** This is the gain still deferred on the unpaid balance: 60% × $360,000 = $216,000. That would be the gain if the note were worth its face amount. For a gift, the gain is measured by the note's fair market value, $340,000, which is $20,000 below face, so the gain is $20,000 smaller.\n\n**$340,000.** This treats the note's whole value as gain. The note carries $144,000 of Avery's basis in the land, which she recovers without tax.\n\nOnly two transfers would have carried the deferral over instead: a transfer at death, or a transfer to a spouse.",
+      "followups": [
+        "What if Avery had sold the note for $340,000?",
+        "What if Avery had given the note to a spouse?",
+        "What if the daughter were the buyer and Avery canceled the note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00713.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to deferred installment gain when the seller disposes of the note.\n\nIn plain English, the gain an installment sale defers rides on the buyer's note. As long as the seller holds the note, the gain waits for the payments. Once the seller parts with the note, by selling it, giving it away, or canceling it, the deferral ends and the gain comes due.\n\nThe rules:\n\n1. When the holder **sells, exchanges, gives away, or cancels** an installment obligation, the deferred gain is recognized at once.\n2. The gain is the difference between the note's **basis** and the **amount realized** (sale or exchange) or the note's **fair market value** (gift or other disposition).\n3. The note's basis is its **unpaid balance less the gain that would be reported if it were paid in full**.\n4. The gain has the same **character** as the gain on the property originally sold.\n5. A transfer at **death** or to a **spouse** (or former spouse incident to divorce) carries the deferral over instead.\n\nAvery's note:\n\n| Item | Amount |\n|---|---:|\n| Unpaid balance after the 2026 installment | $360,000 |\n| Deferred gain (60% × $360,000) | (216,000) |\n| Note's basis | $144,000 |\n| Fair market value at the gift | $340,000 |\n| Gain ($340,000 - $144,000) | $196,000 |\n\nBecause Avery held the land for 10 years, the $196,000 is long-term capital gain. See [Selling or Giving Away an Installment Note](/tcp/property-transactions/gains-and-losses-on-asset-disposition#selling-or-giving-away-an-installment-note).",
+      "followups": [
+        "Does an heir who receives the note get a step-up?",
+        "Why does canceling a related buyer's note trigger all the gain?",
+        "Why is Avery's gain capital rather than ordinary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00713.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gross profit percentage.** ($600,000 - $240,000) ÷ $600,000 = $360,000 ÷ $600,000 = 60%.\n2. **Find the unpaid balance.** $480,000 note - $120,000 collected in 2026 = $360,000.\n3. **Compute the deferred gain.** 60% × $360,000 = $216,000.\n4. **Compute the note's basis.** $360,000 - $216,000 = $144,000.\n5. **Measure the gift.** A gift is a disposition other than a sale, so use fair market value: $340,000.\n6. **Compute the gain.** $340,000 - $144,000 = $196,000, long-term capital gain.\n\nAnswer: $196,000.\n\nThe note's basis is always the unpaid balance times (1 - gross profit percentage), here 40% × $360,000 = $144,000. Compute it first, then subtract it from whatever the disposition brings in.",
+      "followups": [
+        "What if Avery had given the note away before any payment?",
+        "What if the note were worth its full $360,000 face?",
+        "Is the 2025 payment's gain affected by the gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00713.mcq-explain-choices": 1,
+    "MCQ-TCP-00713.mcq-concept": 1,
+    "MCQ-TCP-00713.mcq-steps": 1
+  }
+}

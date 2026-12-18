@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00918",
+  "hash": "ed8e5eb63751",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00918.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,250. Tuition used to figure the American opportunity tax credit cannot also support a tax-free 529 distribution, so only the $3,000 of tuition the 529 did not pay is left for the credit.\n\n**$600.** This applies the lifetime learning credit's 20% rate to the $3,000 of expenses. The AOTC uses its own formula: 100% of the first $2,000 of expenses and 25% of the next $2,000.\n\n**$750.** This applies the AOTC's 25% rate to all $3,000. The 25% rate applies only to the second $2,000 of expenses; the first $2,000 earns a credit dollar for dollar.\n\n**$2,250.** This is the answer. The daughter's $10,000 of tuition and fees, less the $7,000 the 529 distribution must cover, leaves $3,000 for the credit: 100% of $2,000 plus 25% of $1,000, or $2,000 + $250. Taylor's modified AGI of $120,000 is below the $160,000 to $180,000 joint phase-out range, so none of the credit is lost.\n\n**$2,500.** This is the maximum AOTC, which needs $4,000 of expenses. Using $4,000 for the credit would leave only $6,000 of expenses to support the $7,000 distribution. The other $1,000 of the distribution would then be nonqualified, and its earnings portion would be taxable. Taylor wants the whole distribution tax-free, so the credit stops at $2,250.\n\n| Use of the $10,000 of tuition and fees | Amount |\n|---|---:|\n| Supports the tax-free 529 distribution | $7,000 |\n| Supports the AOTC | $3,000 |",
+      "followups": [
+        "What if the daughter lived on campus with room and board?",
+        "How much of the AOTC is refundable?",
+        "How is the earnings portion of a 529 distribution figured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00918.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The idea is no double benefit. A tax-free 529 distribution and an education credit are both tax breaks for the same college costs, so each dollar of expenses can support only one of them.\n\nThe rule: the expenses that support a tax-free 529 distribution are the student's qualified expenses, less tax-free scholarships and less the expenses used to figure an education credit. The AOTC is 100% of the first $2,000 of expenses and 25% of the next $2,000, up to $2,500 per student, for the first four years of postsecondary education. Families usually plan by paying $4,000 of tuition from other money to earn the full credit and paying the rest of the costs from the 529.\n\nApplied here: Taylor's daughter has $10,000 of tuition and fees, no room and board because she lives at home, and no scholarship. Taylor pays $7,000 from the 529 and wants all of it tax-free, so $7,000 of the expenses are spoken for. Only $3,000 is left to support the credit: $2,000 + 25% of $1,000 = $2,250. Had the daughter lived on campus, the 529 could have paid her room and board, which never counts for the AOTC, and more of the tuition would have been free to support the credit.\n\nSee [Coordinating 529 Plans with Education Credits](/tcp/personal-financial-planning#coordinating-529-plans-with-education-credits).",
+      "followups": [
+        "How does a tax-free scholarship affect the AOTC?",
+        "When would the lifetime learning credit be the better choice?",
+        "What expenses count for a 529 but not the AOTC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00918.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the qualified expenses.** Tuition and required fees are $10,000. She lives at home and has no scholarship, so nothing is added or subtracted.\n2. **Set aside what the 529 needs.** The $7,000 distribution must be covered by $7,000 of expenses to stay tax-free.\n3. **Find what is left for the credit.** $10,000 - $7,000 = $3,000.\n4. **Apply the AOTC formula.** 100% of the first $2,000 = $2,000. 25% of the next $1,000 = $250. Credit = $2,000 + $250 = $2,250.\n5. **Check the phase-out.** Modified AGI of $120,000 is below $160,000 on a joint return, so the full $2,250 is allowed.\n\nThe answer is $2,250. On the exam, subtract the 529 distribution and any tax-free scholarship from qualified expenses before you compute the credit.",
+      "followups": [
+        "What if Taylor's modified AGI were $170,000?",
+        "What if the 529 distribution were only $6,000?",
+        "How would a $1,000 tax-free scholarship change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00918.mcq-explain-choices": 1,
+    "MCQ-TCP-00918.mcq-concept": 1,
+    "MCQ-TCP-00918.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00265",
+  "hash": "ecbb8c82c0ea",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00265.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Form 851, plus Form 1122 for each subsidiary. The first consolidated return needs both: the affiliations schedule, which goes with every consolidated return, and a one-time consent from each subsidiary.\n\n**Form 851 only.** This is the package for a later year. Form 851, the affiliations schedule, is attached every year, but in the group's first consolidated year each subsidiary must also consent, and Form 851 does not supply those consents.\n\n**Form 1122 for each subsidiary only.** This has the consents but leaves out Form 851. The affiliations schedule, which lists each member, its ownership, and its share of the estimated tax payments, goes with every consolidated return, including the first.\n\n**Form 851, plus Form 1122 for each of the three corporations.** This has Bear Co. sign a Form 1122 too. Form 1122 is a subsidiary's authorization and consent. The common parent consents by filing the consolidated return itself, so only Cub Supply and Kodiak Realty sign one.\n\n**Form 851, plus Form 1122 for each subsidiary.** This is the answer: one Form 851 and two Forms 1122, for Cub Supply and Kodiak Realty, attached to the group's 2026 Form 1120.\n\nFor 2027, the group must file a consolidated return again, with Form 851 but no new Forms 1122.",
+      "followups": [
+        "Does a subsidiary bought in 2027 need a Form 1122?",
+        "By when must the 2026 consolidated return be filed?",
+        "What does Form 851 show about estimated tax payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00265.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the forms that make and support the consolidated return election.\n\nThe idea: filing a consolidated return is an election the group makes by filing one. Every corporation that was a member during any part of the first consolidated year must consent, and every return must show who is in the group. Two forms do those two jobs.\n\n| Form | What it does | When it is attached |\n|---|---|---|\n| Form 851, Affiliations Schedule | Lists each member, its ownership, and its share of the estimated tax payments | Every consolidated return |\n| Form 1122, Authorization and Consent of Subsidiary Corporation | A subsidiary's consent to be included | First consolidated year only, one per subsidiary |\n\nThe common parent files one Form 1120 for the group and checks the consolidated return box. It does not sign a Form 1122: filing the return is its consent. A subsidiary that joins in a later year needs no Form 1122, because the group filed a consolidated return for the year before.\n\nBear Co.'s group files its first consolidated return for 2026, so it attaches Form 851 and a Form 1122 from each of its two subsidiaries, Cub Supply and Kodiak Realty. See [The Election and What It Commits the Group To](/tcp/entity-tax-compliance/consolidated-returns#the-election-and-what-it-commits-the-group-to).",
+      "followups": [
+        "Can the group stop filing consolidated returns after 2026?",
+        "When must the group pay estimated tax as one corporation?",
+        "Who deals with the IRS for the group?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00265.mcq-explain-choices": 1,
+    "MCQ-TCP-00265.mcq-concept": 1,
+    "MCQ-TCP-00265.mcq-remember": 1
+  }
+}

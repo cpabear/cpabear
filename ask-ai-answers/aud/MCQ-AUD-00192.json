@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00192",
+  "hash": "c94748f6eb96",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00192.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to investigate the differences, then revise the plan and budget as needed. Comparing actual hours with the time budget is meant to flag problems like this one. The confirmation differences may point to misstatements in receivables, and because planning is iterative, the plan and the budget are updated for what the team learns.\n\n**Investigate the differences, then revise the plan and budget as needed.** This is the answer. The overrun has a cause, and the cause is evidence: many customers report balances that differ from Polar's records. The team finds out why, and if the differences reveal misstatements or a higher risk than planned, it revises the procedures and the hours to match.\n\n**Reduce the remaining confirmation work so the area stays within budget.** The budget serves the audit, not the other way around. Cutting work in an area where exceptions are turning up would leave the evidence short just when more may be needed.\n\n**Treat the differences as timing differences and move on to the next area.** Some confirmation differences are timing differences, such as a customer's payment in transit at year-end. But the team cannot assume that. It has to investigate the differences to find out, because others may be misstatements.\n\n**Record the overrun for next year's budget and leave this year's plan as it is.** Next year's budget will reflect this year's actual hours, since the budget is built from last year's actual hours and adjusted for changes. But this year's plan must also change when new information affects the risks or the procedures needed.\n\nThe 40% figure is not a threshold that triggers any rule. What matters is the reason behind it.",
+      "followups": [
+        "Which assertion does confirming receivables mainly test?",
+        "Whose job is it to make sure the team has enough time?",
+        "Could the differences change the assessed risk for receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00192.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: the time budget as a monitoring tool, and planning as an iterative process.\n\nThe **time budget** sets the hours planned for each area and each staff level, built from last year's actual hours and adjusted for changes, and actual hours are compared with it during the audit. The comparison is not just cost control. A large overrun usually means something is different from what the plan expected, and that difference may be an audit finding.\n\nPlanning is **iterative**: the strategy and the plan are revised whenever new information changes the auditor's view of the risks. A budget overrun caused by new information is exactly that kind of signal.\n\nAt Polar, the receivables work is 40% over budget because many confirmation replies show balances that differ from Polar's records. Those differences may be timing differences, or they may be misstatements, and the team cannot tell without investigating them. Whatever the investigation finds becomes part of the plan: if it uncovers misstatements, the team may need more or different procedures on receivables, and the budget changes with it.\n\nThe wrong choices each put the budget or convenience ahead of the evidence: cutting work to stay on budget, assuming the differences away, or deferring the change to next year. The right response investigates first and updates the plan and budget for what it finds. See [Planning Materials: Starting From Last Year](/aud/audit-planning-and-risk-assessment/planning-the-audit#planning-materials-starting-from-last-year).",
+      "followups": [
+        "How is the time budget built for a recurring client?",
+        "Can a new accounting system change the time budget too?",
+        "What else does the auditor update the prior-year plan for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00192.mcq-explain-choices": 1,
+    "MCQ-AUD-00192.mcq-concept": 1,
+    "MCQ-AUD-00192.mcq-remember": 1
+  }
+}

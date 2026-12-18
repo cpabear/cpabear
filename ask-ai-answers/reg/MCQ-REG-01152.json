@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01152",
+  "hash": "48c232406e97",
+  "answers": [
+    {
+      "id": "MCQ-REG-01152.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $4,000 net short-term capital loss. Gains and losses are netted within the short-term and long-term groups first, and then a net gain in one group is offset against a net loss in the other; what remains takes the character of the larger side.\n\n**$3,000 net short-term capital loss.** This confuses the net capital loss with the amount Mia can deduct. The $3,000 annual limit applies after netting: she deducts $3,000 of her $4,000 net loss against her wages and carries the other $1,000 forward. The net loss itself is $4,000.\n\n**$4,000 net long-term capital loss.** The amount is right, but the character is not. The short-term group ends with a $7,000 net loss and the long-term group with a $3,000 net gain. The long-term gain absorbs $3,000 of the short-term loss, so what is left is part of the short-term loss.\n\n**$4,000 net short-term capital loss.** This is the answer. Short-term: $2,000 - $9,000 = a $7,000 net loss. Long-term: $4,000 - $1,000 = a $3,000 net gain. Offsetting them: $7,000 - $3,000 = $4,000, short-term.\n\n**$7,000 net short-term capital loss.** This stops after the first step. When one group ends with a net gain and the other with a net loss, the third step offsets them, so the $3,000 long-term gain reduces the short-term loss.\n\n| Sale | Held | Group | Gain (loss) |\n|---|---|---|---:|\n| Polar Co. stock | 7 months | Short-term | $2,000 |\n| Grizzly Inc. stock | 10 months | Short-term | (9,000) |\n| Panda Industries stock | 4 years | Long-term | 4,000 |\n| Bear Co. bond | 2 years | Long-term | (1,000) |\n\nThe wages do not enter the netting at all.",
+      "followups": [
+        "Which loss does the $3,000 deduction use up first?",
+        "What if both groups had ended with net losses?",
+        "Does the $1,000 carryforward stay short-term next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01152.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how capital gains and losses are netted. The idea is that the tax law sorts each sale by how long the asset was held and then lets gains and losses cancel, first within each group and then across groups, so that one net figure is left.\n\nThe rule has three steps:\n\n1. Net all short-term gains and losses (assets held one year or less).\n2. Net all long-term gains and losses (assets held more than one year).\n3. If one group shows a net gain and the other a net loss, offset them. The result keeps the character of the larger group.\n\nOnly after netting does the $3,000 annual limit on deducting a net capital loss against ordinary income come in.\n\nApplied to Mia: the Polar and Grizzly stocks were held under a year, so the short-term group is $2,000 - $9,000 = a $7,000 net loss. The Panda stock and the Bear bond were held longer, so the long-term group is $4,000 - $1,000 = a $3,000 net gain. Offsetting leaves a $4,000 net short-term capital loss. Mia then deducts $3,000 of it against her wages, and $1,000 carries forward as a short-term loss. Her wages play no part in the netting.\n\nThe chapter walks through the steps in [Netting Capital Gains and Losses](/reg/taxation-of-individuals/loss-limitations#netting-capital-gains-and-losses).",
+      "followups": [
+        "Can last year's carryforward join this netting?",
+        "What if Mia filed married filing separately?",
+        "Does a net long-term loss offset short-term gains the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01152.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each sale by holding period.** One year or less is short-term; more than one year is long-term. Polar (7 months) and Grizzly (10 months) are short-term; Panda (4 years) and the Bear bond (2 years) are long-term.\n2. **Net the short-term group.** $2,000 - $9,000 = a $7,000 net short-term loss.\n3. **Net the long-term group.** $4,000 - $1,000 = a $3,000 net long-term gain.\n4. **Offset across groups.** One group has a loss and the other a gain: $7,000 - $3,000 = $4,000.\n5. **Assign the character.** The larger side was the short-term loss, so the result is a $4,000 net short-term capital loss.\n\nThe answer is a $4,000 net short-term capital loss. On the exam, net within each group before you apply the $3,000 limit, and leave the wages out.",
+      "followups": [
+        "How much can Mia deduct against her wages this year?",
+        "What character does her $1,000 carryforward have?",
+        "What if the Grizzly stock had been held 14 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01152.mcq-explain-choices": 1,
+    "MCQ-REG-01152.mcq-concept": 1,
+    "MCQ-REG-01152.mcq-steps": 1
+  }
+}

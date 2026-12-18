@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00753",
+  "hash": "33371d1ee76e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00753.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $195,000: interest of $2,000,000 × 6% = $120,000 on the financial liability, plus $75,000 of depreciation on the building Panda keeps. The leaseback runs for the building's entire remaining life, so it is a finance lease and the transfer fails as a sale.\n\n**$120,000.** This is the interest alone, as if the building had left Panda's books. In a failed sale, Panda keeps the building and keeps depreciating it, so the $75,000 of depreciation belongs in Year 1 expense too.\n\n**$174,369.** This records the payment as lease expense, as for an operating leaseback after a sale. A leaseback for the building's whole remaining economic life meets the lease-term criterion, so it is a finance lease, and the transfer is not a sale. There is no lease expense, only interest and depreciation.\n\n**$195,000.** This is the answer. The $2,000,000 Panda received is a financial liability, and the first payment covers $120,000 of interest and repays $174,369 - $120,000 = $54,369 of principal. Add the $75,000 of depreciation: $120,000 + $75,000 = $195,000.\n\n**$249,369.** This expenses the whole payment and adds depreciation: $174,369 + $75,000. Part of each payment repays the financial liability, like a loan payment, and a repayment is not an expense. Only $120,000 of the first payment is interest.\n\nThe $1,500,000 carrying amount does not enter Year 1 expense except through depreciation; with no sale, there is no gain to compute.",
+      "followups": [
+        "What is the financial liability at the end of Year 1?",
+        "What if the leaseback ran only 10 years?",
+        "How does Kodiak account for its $2,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00753.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the seller-lessee's income statement after a failed sale and leaseback.\n\nThe idea: when the transfer is not a sale, Panda has in substance borrowed $2,000,000 against its building. It still owns the building for accounting purposes, so it depreciates it, and it is repaying a loan, so it reports interest.\n\nThe rule: a leaseback that is a finance lease for the seller-lessee means control has not passed, so the transfer is not a sale. The seller-lessee keeps the asset, keeps depreciating it, and records the cash received as a financial liability. Its \"lease\" payments are split between interest expense and repayment of the liability.\n\n| Year 1 expense | Calculation | Amount |\n|---|---|--:|\n| Interest on the financial liability | $2,000,000 × 6% | $120,000 |\n| Depreciation on the building | Given | 75,000 |\n| Total | | $195,000 |\n\nThe Year 1 entries:\n\n```journal\nDec 31, Year 1\nDr. Interest Expense[x] 120,000\nDr. Financial Liability[l] 54,369\nCr. Cash[a] 174,369\n```\n\n```journal\nDec 31, Year 1\nDr. Depreciation Expense[x] 75,000\nCr. Accumulated Depreciation (Building)[ca] 75,000\n```\n\nTotal expense is $195,000. See [When the Transfer Is Not a Sale](/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-not-a-sale).",
+      "followups": [
+        "What would Panda report if the leaseback were operating?",
+        "Why does a finance leaseback block the sale?",
+        "What is Panda's total expense for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00753.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the leaseback.** Twenty years is the building's entire remaining economic life, so the lease-term criterion is met: a finance lease.\n2. **Decide whether it is a sale.** A finance leaseback means control has not passed. The transfer fails as a sale.\n3. **Record the borrowing.** The $2,000,000 received is a financial liability.\n4. **Compute Year 1 interest.** $2,000,000 × 6% = $120,000. The rest of the payment, $174,369 - $120,000 = $54,369, repays the liability.\n5. **Add depreciation.** Panda keeps the building: $75,000.\n6. **Total the expense.** $120,000 + $75,000 = $195,000.\n\nThe answer is $195,000.\n\nOn the exam, a failed sale always leaves two expenses: interest on the liability and depreciation on the asset. Neither the payment itself nor a gain appears.",
+      "followups": [
+        "How would a repurchase option at fair value change this?",
+        "What does Panda's balance sheet show at the end of Year 1?",
+        "How does Panda record the $2,000,000 on January 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00753.mcq-explain-choices": 1,
+    "MCQ-BAR-00753.mcq-concept": 1,
+    "MCQ-BAR-00753.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01255",
+  "hash": "47c785f47c2e",
+  "answers": [
+    {
+      "id": "MCQ-REG-01255.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $64,000; $0. A general partner's distributive share of ordinary business income is self-employment income, guaranteed payments for services are self-employment income for any partner, and a limited partner's distributive share is generally excluded under §1402(a)(13).\n\n**$24,000; $0.** This counts only Lee's guaranteed payment, as if the limited partner exclusion applied to him too. Lee is the general partner, so his $40,000 share of ordinary business income is self-employment income as well.\n\n**$64,000; $0.** This is the answer. Lee has $40,000 + $24,000 = $64,000. Dana's $60,000 share of ordinary business income is a limited partner's distributive share, and she received no guaranteed payment for services, so she has none.\n\n**$64,000; $60,000.** This gets Lee right but treats Dana like a general partner. The size of her share does not matter: §1402(a)(13) excludes a limited partner's distributive share, and on the exam a limited partner who does no work is the plain case for the exclusion.\n\n**$66,000; $0.** This adds Lee's $2,000 share of interest income. Interest earned on investments is not income from the partnership's trade or business, so it is not self-employment income for a general or a limited partner.\n\n| Item | Lee (general) | Dana (limited) |\n|---|---:|---:|\n| Share of ordinary business income | $40,000 | Excluded |\n| Guaranteed payment for services | 24,000 | None received |\n| Share of interest income | Excluded | Excluded |\n| Self-employment income | $64,000 | $0 |",
+      "followups": [
+        "What if Dana received a guaranteed payment for consulting?",
+        "Are a partner's capital gains ever self-employment income?",
+        "Is Dana's share of Polar's income passive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01255.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how self-employment tax treats the two kinds of partners in a limited partnership.\n\nThe idea: self-employment tax is the Social Security and Medicare tax on income people earn by working in their own business. A general partner runs the business, so his share of its earnings is treated like a sole proprietor's. A limited partner who only invests capital is treated more like a shareholder, whose return on investment is not earnings from work.\n\nThe rule:\n\n- A general partner's distributive share of ordinary business income is self-employment income.\n- A limited partner's distributive share of ordinary business income is generally not self-employment income (§1402(a)(13)).\n- Guaranteed payments for services actually performed are self-employment income, for a limited partner as well as a general partner.\n- Investment income such as interest is not self-employment income for anyone.\n\nApplied to Polar: Lee is the general partner, so his $40,000 share and his $24,000 guaranteed payment for services are self-employment income, $64,000 in all, while his $2,000 of interest is not. Dana is a limited partner who does no work and received no guaranteed payment, so none of her $60,000 share or her $3,000 of interest is self-employment income. The answer is $64,000; $0.\n\nSee [Self-employment tax](/reg/taxation-of-entities/limited-partnership#self-employment-tax) in the chapter.",
+      "followups": [
+        "Why are guaranteed payments treated differently from distributive shares?",
+        "Is Lee's share of a Polar loss passive?",
+        "Is Dana's share still taxable income to her?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01255.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify each partner's role.** Lee is the general partner and works full time. Dana is a limited partner and does no work.\n2. **Sort Lee's items.** Share of ordinary business income, $40,000: included, because he is a general partner. Guaranteed payment for services, $24,000: included. Interest, $2,000: excluded as investment income.\n3. **Total Lee's.** $40,000 + $24,000 = $64,000.\n4. **Sort Dana's items.** Share of ordinary business income, $60,000: excluded under §1402(a)(13). Guaranteed payment: none. Interest, $3,000: excluded.\n5. **Total Dana's.** $0.\n6. **Match the pair.** Lee first, Dana second: $64,000; $0.\n\nOn the exam, sort each K-1 line by two questions: is this a general or a limited partner, and is the item business income, a payment for services, or investment income?",
+      "followups": [
+        "What if Lee were a limited partner who did no work?",
+        "Would Polar's dividends be self-employment income?",
+        "How would Dana report her $60,000 share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01255.mcq-explain-choices": 1,
+    "MCQ-REG-01255.mcq-concept": 1,
+    "MCQ-REG-01255.mcq-steps": 1
+  }
+}

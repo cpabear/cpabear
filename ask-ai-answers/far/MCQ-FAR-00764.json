@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00764",
+  "hash": "d65a9c9aaeea",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00764.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Net assets with donor restrictions hold what donors have restricted and not yet released: the unspent part of the literacy gift and the pledge payable in Year 2.\n\n**$80,000.** This is the answer. The literacy gift was $75,000, and $25,000 was spent on the program, which releases that much: $75,000 - $25,000 = $50,000 left. The $30,000 pledge carries an implied time restriction because its cash arrives in Year 2. $50,000 + $30,000 = $80,000.\n\n**$105,000.** This leaves the $25,000 spent on the literacy program in the restricted class: $75,000 + $30,000. Spending a gift for its purpose releases that amount to net assets without donor restrictions.\n\n**$130,000.** This counts the $50,000 matching promise: $80,000 + $50,000. The promise has a barrier (raising $100,000 of matching gifts) and a right of release, so it is conditional. Nothing is recognized until Bruin raises the matching gifts.\n\n**$200,000.** This counts the board's $120,000 quasi-endowment: $80,000 + $120,000. Only a donor can impose a restriction. A board designation stays in net assets without donor restrictions, where Bruin may show it as board-designated.\n\nNote that the pledge belongs in the restricted class even though the donor named no use. The restriction comes from timing alone.",
+      "followups": [
+        "When is the pledge's time restriction released?",
+        "How should Bruin disclose the matching promise?",
+        "Where does the quasi-endowment appear on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00764.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs in net assets with donor restrictions, and what only looks as if it does.\n\nIn plain English, the restricted class holds resources a donor has limited, by purpose or by time, that the NFP has recognized but not yet used as the donor asked. The board cannot add to it, and promises that are still conditional are not recognized at all.\n\nThe rules the question combines:\n\n| Item | Rule | Effect at December 31, Year 1 |\n|---|---|---:|\n| Literacy gift, $75,000 | Released as spent for its purpose | $50,000 restricted |\n| Pledge payable in Year 2, $30,000 | Implied time restriction until collected | 30,000 restricted |\n| Matching promise, $50,000 | Barrier plus right of release: conditional, not recognized | 0 |\n| Quasi-endowment, $120,000 | Board designation: without donor restrictions | 0 |\n| Net assets with donor restrictions | | $80,000 |\n\nThe decisive idea is the chapter's rule for board designations: only a donor, or a law, can impose a restriction. A board's reserve stays in net assets without donor restrictions, and the NFP may show it on the face as board-designated, as Grizzly does with its land reserve. See [Board Designation](/far/specialized-reporting/nfp-statement-of-financial-position#8-board-designation).",
+      "followups": [
+        "What entry fixed Grizzly's board designation error?",
+        "Why does a pledge with no purpose carry a restriction?",
+        "What would make the matching promise revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00764.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Literacy gift.** $75,000 restricted, less $25,000 spent on the program and released: $50,000 remains.\n2. **Pledge payable in Year 2.** Unconditional and expected in full, so $30,000 is recognized. Its cash arrives in a later period, so it is time-restricted.\n3. **Matching promise.** Bruin must raise $100,000 of matching gifts, and the donor is released if it does not. That is a condition, so nothing is recognized.\n4. **Quasi-endowment.** A board designation, so it stays without donor restrictions.\n5. **Add the restricted amounts.** $50,000 + $30,000 = $80,000.\n\nNet assets with donor restrictions at December 31, Year 1, are $80,000.\n\nOn the exam, run every item through three questions: Is it recognized at all? Did a donor restrict it? Has the restriction been met?",
+      "followups": [
+        "What is the entry for the $25,000 release?",
+        "What if the literacy gift had been fully spent?",
+        "How would the pledge be measured if due in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00764.mcq-explain-choices": 1,
+    "MCQ-FAR-00764.mcq-concept": 1,
+    "MCQ-FAR-00764.mcq-steps": 1
+  }
+}

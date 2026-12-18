@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00176",
+  "hash": "d30a64831f34",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00176.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $600. Kim's withdrawal is not qualified, so the ordering rules decide what is taxed: contributions come out first, then earnings.\n\n**$0; $0.** This treats the withdrawal as qualified because Kim's first Roth IRA was opened in 2018, more than five years ago. The five-year test is only half of it. A qualified distribution also requires that the owner be 59½ or older, disabled, or deceased, or use up to $10,000 for a first home. Kim is 45 and is buying a car.\n\n**$6,000; $0.** This taxes the earnings correctly but waives the additional tax, as if passing the five-year test were enough. Before 59½, and with no exception, the taxable part of a nonqualified withdrawal also bears the 10% additional tax.\n\n**$6,000; $600.** This is the answer. The first $30,000 is a return of contributions, always tax-free and penalty-free. The remaining $36,000 - $30,000 = $6,000 comes from earnings: ordinary income, plus $6,000 × 10% = $600 of additional tax.\n\n**$9,000; $900.** This splits the withdrawal pro rata. The account holds $40,000 - $30,000 = $10,000 of earnings, one-quarter of its value, and one-quarter of $36,000 is $9,000. Roth IRA withdrawals are not prorated; contributions come out first.",
+      "followups": [
+        "What if Kim withdrew only $30,000?",
+        "When would Kim's withdrawal become a qualified distribution?",
+        "How does the first-home exception fit with the five-year rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00176.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a nonqualified withdrawal from a Roth IRA is taxed.\n\nThe idea is simple: Roth contributions were made with after-tax dollars, so taking them back costs nothing. Only the earnings have never been taxed, and the law lets them out tax-free only in a qualified distribution.\n\nThe rules from the chapter:\n\n1. **Qualified distribution:** the owner's first Roth IRA was opened at least 5 years earlier, and the owner is 59½ or older, disabled, or deceased, or uses up to $10,000 for a first home. Both parts must be met, and the whole withdrawal is then tax-free.\n2. **Nonqualified withdrawal:** taxed under the ordering rules, not pro rata. Contributions come out first, then conversions, then earnings. Nothing is income until every dollar of contributions and conversions is out.\n3. Earnings in a nonqualified withdrawal are ordinary income, and before 59½, without an exception, they also bear the 10% additional tax.\n\nKim passes the five-year test (her first Roth IRA dates from 2018) but fails the second part: she is 45, and a car is not a qualifying use. So the ordering rules apply:\n\n| Layer | Withdrawn | Income | Additional tax |\n|---|---:|---:|---:|\n| Contributions | $30,000 | $0 | $0 |\n| Earnings | 6,000 | 6,000 | 600 |\n| Total | $36,000 | $6,000 | $600 |\n\nThat is why the answer is $6,000; $600. See [Roth IRA](/tcp/personal-financial-planning/#roth-ira).",
+      "followups": [
+        "Why are Roth withdrawals not prorated like 529 distributions?",
+        "Where would converted money fall in the ordering?",
+        "Do Roth IRAs have required minimum distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00176.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for a qualified distribution.** The first Roth IRA was opened in 2018, so the five-year test is met. But Kim is 45, not disabled, and buying a car, so the withdrawal is not qualified.\n2. **Find the layers in the account.** Contributions $30,000, no conversions, and earnings of $40,000 - $30,000 = $10,000.\n3. **Take contributions out first.** The first $30,000 of the $36,000 is a tax-free return of contributions.\n4. **Take the rest from earnings.** $36,000 - $30,000 = $6,000 of earnings, which is ordinary income.\n5. **Apply the additional tax.** Kim is under 59½ with no exception: $6,000 × 10% = $600.\n\nAnswer: $6,000; $600.\n\nOn the exam, a Roth question that gives the account's value is inviting a pro rata split. Use the value only to find the earnings, and peel the layers off in order.",
+      "followups": [
+        "What if Kim had made a $10,000 conversion in 2024?",
+        "How much could Kim withdraw with no tax at all?",
+        "Would being disabled change both amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00176.mcq-explain-choices": 1,
+    "MCQ-TCP-00176.mcq-concept": 1,
+    "MCQ-TCP-00176.mcq-steps": 1
+  }
+}

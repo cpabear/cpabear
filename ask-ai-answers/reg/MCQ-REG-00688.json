@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00688",
+  "hash": "b1d4b7732852",
+  "answers": [
+    {
+      "id": "MCQ-REG-00688.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,950: the home office ($1,250), half of the client meals ($1,000), the gifts at $25 a client ($300), and the professional association dues ($400).\n\n**$1,950.** This disallows the client meals along with the basketball tickets: $2,950 - $1,000. Entertainment is not deductible, but business meals with clients, with Marcus present, remain 50% deductible: 50% × $2,000 = $1,000.\n\n**$2,550.** This disallows the professional association dues along with the country club dues: $2,950 - $400. Only dues to country clubs and social clubs are specifically disallowed. Dues to a professional or trade association are an ordinary business expense.\n\n**$2,650.** This disallows the gifts entirely: $2,950 - $300. Business gifts are deductible up to $25 per recipient per year, so the 12 baskets support 12 × $25 = $300.\n\n**$2,950.** This is the answer. Home office under the simplified method: 250 × $5 = $1,250. Meals: $1,000. Gifts: $300. Professional dues: $400. The basketball tickets and the country club dues are $0.\n\nThe office is under the 300-square-foot cap, so all 250 square feet count. And because Salmon Entertainment's gross income is far above its expenses, the home office income limit does not cut the deduction.",
+      "followups": [
+        "What if the office were 350 square feet?",
+        "What if each gift basket had cost $20?",
+        "Would the country club dues count if clients ate there?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00688.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question reviews four Schedule C rules from the chapter: the simplified home office method, the meals and entertainment rules, the gift limit, and the list of expenses that are never deductible.\n\n| Item | Rule | Deducted |\n|---|---|---:|\n| Home office, 250 square feet, simplified method | $5 per square foot, up to 300 square feet | $1,250 |\n| Meals with clients, $2,000 | 50% | 1,000 |\n| Basketball tickets for clients, $1,500 | Entertainment: 0% | 0 |\n| Gift baskets, 12 clients at $50 | $25 per recipient per year | 300 |\n| Professional association dues, $400 | Ordinary and necessary | 400 |\n| Country club dues, $1,200 | Specifically disallowed | 0 |\n| Total | | $2,950 |\n\nTwo contrasts carry the question. Meals with clients and tickets to a game both entertain clients, but meals are 50% deductible and entertainment is not deductible at all. And two kinds of dues look alike, but only club dues, country or social, are on the list of expenses disallowed whatever their business use.\n\nThe home office is the simplest item: 250 square feet is under the 300-square-foot cap, so 250 × $5 = $1,250, and the business's income is far above its expenses, so the income limit does not apply. See [Business Meals and Entertainment](/reg/taxation-of-entities/sole-proprietorship#business-meals-and-entertainment).",
+      "followups": [
+        "Do incidental gift costs like shipping count toward $25?",
+        "Are imprinted pens handed to clients treated as gifts?",
+        "Are meals at an employee holiday party fully deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00688.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Home office.** Simplified method, 250 square feet, under the 300 cap: 250 × $5 = $1,250.\n2. **Client meals.** 50% × $2,000 = $1,000.\n3. **Basketball tickets.** Entertainment: $0.\n4. **Gift baskets.** Limited to $25 for each of the 12 clients: 12 × $25 = $300.\n5. **Professional association dues.** Fully deductible: $400.\n6. **Country club dues.** Specifically disallowed: $0.\n7. **Total.** $1,250 + $1,000 + $300 + $400 = $2,950.\n\nOn the exam, put each item into one of three bins before adding: fully deductible, limited (50% or $25), or never deductible. Then apply the limit only to the middle bin.",
+      "followups": [
+        "What if Marcus was not at the client meals?",
+        "What if Marcus gave each client two gift baskets?",
+        "What if the office doubled as a guest bedroom?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00688.mcq-explain-choices": 1,
+    "MCQ-REG-00688.mcq-concept": 1,
+    "MCQ-REG-00688.mcq-steps": 1
+  }
+}

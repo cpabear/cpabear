@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00428",
+  "hash": "9e60154400fc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00428.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000 short-term capital gain. A shareholder takes property a corporation distributes at its FMV, and because that basis is not borrowed from the corporation, the holding period starts fresh the day after the distribution.\n\n**$3,000 short-term capital gain.** This is the answer. Alex's basis in the stock is its $40,000 FMV, so selling it for $43,000 produces $43,000 - $40,000 = $3,000 of gain. His holding period began on November 2, 2026, and he sold on April 1, 2027, less than a year later, so the gain is short-term.\n\n**$3,000 long-term capital gain.** The amount is right, but this adds Polar's holding period since 2020 to Alex's. A holding period carries over when the recipient's basis is determined by reference to the distributor's basis, as it is for property a partnership distributes. Alex's FMV basis is not, so his holding period is new.\n\n**$28,000 long-term capital gain.** This applies the partnership rules on both counts: Polar's $15,000 basis ($43,000 - $15,000 = $28,000) and Polar's holding period. It would also tax the built-in gain twice. Polar already recognized $40,000 - $15,000 = $25,000 under §311(b) when it distributed the stock, and that gain passed through to Alex on his K-1.\n\n**$28,000 short-term capital gain.** This gets the new holding period right but carries over Polar's $15,000 basis. A shareholder takes property distributed by a corporation, S or C, at its FMV (§301(d)).\n\nThat the distribution is tax-free tells you only that Alex's stock basis in Polar covers the $40,000. It does not change his basis in the stock he received.",
+      "followups": [
+        "How does Polar's §311(b) gain affect Alex's stock basis?",
+        "When would Alex's gain have become long-term?",
+        "What would a partner's basis in this stock be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00428.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis and holding period a shareholder takes in property an S corporation distributes, and why they differ from a partner's.\n\nIn plain English, an S corporation is taxed on the appreciation in property it hands out, as if it had sold the property. That gain reaches the shareholder through the K-1, so it has already been taxed by the time the property arrives. The shareholder therefore starts over: a basis equal to the property's value and a new holding period.\n\nThe rules:\n\n- Polar recognizes gain under §311(b): $40,000 - $15,000 = $25,000. The gain passes through to Alex and raises his stock basis before the distribution reduces it by the $40,000 FMV.\n- Alex takes the distributed stock at its FMV, $40,000 (§301(d)).\n- His basis is not determined by reference to Polar's, so his holding period begins the day after the distribution, November 2, 2026.\n\nA partnership works the other way on both counts:\n\n| | S corporation shareholder | Partner |\n|---|---|---|\n| Entity's gain on the distribution | Recognized under §311(b) and passed through | None |\n| Owner's basis in the property | FMV | Partnership's basis, limited to outside basis |\n| Owner's holding period | Starts the day after the distribution | Includes the partnership's |\n\nAlex sells for $43,000 on April 1, 2027, less than a year after November 2, 2026, so he has $43,000 - $40,000 = $3,000 of short-term capital gain. See [Dana's Basis and Holding Period in the Distributed Stock](/tcp/entity-tax-compliance/reviewing-basis-schedules#danas-basis-and-holding-period-in-the-distributed-stock).",
+      "followups": [
+        "Does a C corporation shareholder also take FMV basis?",
+        "Why does a partner's holding period include the partnership's?",
+        "What if Alex had sold the stock for $37,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00428.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Polar's gain on the distribution.** FMV $40,000 - Polar's basis $15,000 = $25,000 under §311(b). It passes through on Alex's K-1 and raises his stock basis in Polar.\n2. **Reduce Alex's stock basis by the FMV.** The distribution takes $40,000 off his Polar stock basis. The stem says his basis covers it, so the distribution itself is tax-free.\n3. **Set Alex's basis in the distributed stock.** Its FMV on the date of the distribution: $40,000.\n4. **Start the holding period.** The day after the distribution: November 2, 2026. Polar's holding period since 2020 does not carry over.\n5. **Compute the gain on the sale.** $43,000 - $40,000 = $3,000.\n6. **Classify it.** November 2, 2026, to April 1, 2027, is less than a year, so the gain is short-term capital gain.\n\nAnswer: $3,000 short-term capital gain.\n\nTwo choices share each amount, so settle the basis and the holding period as two separate questions. Basis depends on who distributed the property, and the holding period follows from the basis.",
+      "followups": [
+        "How does the distribution appear on Alex's Form 7203?",
+        "What if Alex's stock basis in Polar were only $30,000?",
+        "What if Polar had been a partnership instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00428.mcq-explain-choices": 1,
+    "MCQ-TCP-00428.mcq-concept": 1,
+    "MCQ-TCP-00428.mcq-steps": 1
+  }
+}

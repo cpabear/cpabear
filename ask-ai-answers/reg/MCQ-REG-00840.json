@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00840",
+  "hash": "7f6150b91315",
+  "answers": [
+    {
+      "id": "MCQ-REG-00840.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Correcting the return moves the $20,000 of contributions to Schedule K, line 12a, and the $6,000 penalty to Schedule K, line 16c, which raises ordinary business income by $26,000. But AAA also decreases by separately stated deductions and by nondeductible expenses, so the $26,000 increase is offset by the same $26,000, now reported on Schedule K.\n\n**$0.** This is the answer. Both items reduce AAA wherever they are reported: the penalty as a nondeductible expense and the contributions as a separately stated deduction. The corrections change the character of what the shareholders report, not AAA.\n\n**$6,000.** This treats moving the penalty to Schedule K, line 16c, as an increase in AAA. Nondeductible expenses reduce AAA just as deductions do, so the penalty's $6,000 still comes out.\n\n**$20,000.** This treats moving the contributions to Schedule K, line 12a, as an increase in AAA. Separately stated deductions reduce AAA just as page 1 deductions do.\n\n**$26,000.** This is the increase in ordinary business income, $20,000 + $6,000. AAA reflects the separately stated and nondeductible items as well, so the higher ordinary business income is offset in full.\n\nThe $80,000 beginning AAA and the $50,000 of distributions are the same in the draft and the corrected return, so they do not affect the change. They are there to invite a full computation the question does not need.",
+      "followups": [
+        "How does the correction change Schedule K, line 18?",
+        "What if only the penalty had been moved?",
+        "Does tax-exempt interest ever change AAA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00840.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the accumulated adjustments account (AAA) responds to corrections that move items between page 1 and Schedule K.\n\nIn plain English, AAA does not care where on the return an item is reported. It takes in ordinary business income and separately stated income, and it takes out deductions of every kind and nondeductible expenses (other than those related to tax-exempt income). So moving an item from page 1 to Schedule K just moves it from one line AAA counts to another line AAA counts.\n\n| Correction | Ordinary business income | Schedule K item | Net effect on AAA |\n|---|---:|---|---:|\n| Contributions off page 1 | +$20,000 | Separately stated deduction, line 12a: -$20,000 | $0 |\n| Penalty off page 1 | +6,000 | Nondeductible expense, line 16c: -6,000 | 0 |\n| Total | +$26,000 | -$26,000 | $0 |\n\nThe chapter makes the same point in its Cub Supply exercise: AAA rises by the same amount under the draft and the corrected return, because nondeductible expenses reduce AAA just as deductions do. The corrections change the character of what each shareholder reports, not the total.\n\nWhat does change is the shareholders' returns: they now deduct their shares of the contributions under their own limits, and the penalty is deducted by no one. See [Schedule M-2 and the accumulated adjustments account](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#schedule-m-2-and-the-accumulated-adjustments-account).",
+      "followups": [
+        "Which items does AAA leave out entirely?",
+        "What if the draft had deducted distributions as wages?",
+        "How do the shareholders deduct their share of the contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00840.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the change in ordinary business income.** Both items come off page 1: $20,000 + $6,000 = $26,000 more ordinary business income. AAA rises by $26,000 for that.\n2. **Apply the contributions where they now sit.** A separately stated deduction on Schedule K, line 12a, still reduces AAA: -$20,000.\n3. **Apply the penalty where it now sits.** A nondeductible expense on Schedule K, line 16c, still reduces AAA: -$6,000.\n4. **Net the effects.** $26,000 - $20,000 - $6,000 = $0.\n5. **Set aside the other facts.** The $80,000 beginning balance and the $50,000 of distributions are the same before and after the correction, so they drop out of the change.\n\nThe answer is $0. On the exam, when a question asks how a correction changes AAA, compute only the change. A deduction or nondeductible expense reduces AAA the same way whether it sits on page 1 or on Schedule K.",
+      "followups": [
+        "Would moving a capital gain off page 1 change AAA?",
+        "How do the corrections show up on Schedule M-1?",
+        "What if the distributions had exceeded Grizzly's AAA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00840.mcq-explain-choices": 1,
+    "MCQ-REG-00840.mcq-concept": 1,
+    "MCQ-REG-00840.mcq-steps": 1
+  }
+}

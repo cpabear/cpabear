@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00954",
+  "hash": "81b40f1c812b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00954.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Reviewing unpaid invoices received after year-end.\" The Ursa Legal invoice was in neither Grizzly's payables records nor its accrued liabilities schedule, and it had not been paid. Only a procedure that looks at invoices themselves, paid or not, could reach it.\n\n**Reviewing all January payments, not only those over $5,000.** Widening the payment review would catch smaller paid items, but this invoice was still unpaid. No review of payments, however broad, would have reached it.\n\n**Reconciling the payables subledger to the general ledger.** The invoice was in neither record, so the two agree. A reconciliation finds only differences between the records it compares, not items both records missed.\n\n**Recomputing the accrued wages and interest on the schedule.** Recomputing tests the amounts of items already on the schedule, not whether the schedule is complete. The legal fees are not on it.\n\n**Reviewing unpaid invoices received after year-end.** This is the answer. Invoices received after year-end, paid or not, show obligations for goods and services received by December 31. The Ursa Legal invoice is dated January 14, Year 3, but it is for December services, so it is a Year 2 liability.\n\nGrizzly accrues it:\n\n```journal\nDec 31, Year 2\nDr. Legal fees expense[x] 9,500\nCr. Accrued liabilities[l] 9,500\n```",
+      "followups": [
+        "Why does the service date matter more than the invoice date?",
+        "What if the invoice were for January services?",
+        "How long after year-end should the search continue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00954.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests completeness: how to find a liability that no record shows.\n\nA reconciliation compares two records and finds where they differ. It cannot find something both records missed. An unrecorded liability, such as a bill for services that has not arrived or been entered, is in neither the payables subledger nor the ledger, so they agree, and the reconciliation looks clean. The chapter puts it plainly: agreement does not prove completeness.\n\nThe search for unrecorded liabilities looks outside the books, at where a year-end liability shows up next:\n\n| Procedure | What it finds |\n|---|---|\n| Payments made after year-end | Liabilities settled in January that belonged to December |\n| Unpaid invoices received after year-end | Liabilities not yet paid that belonged to December |\n\nBoth are needed, and neither should use a threshold that skips small items. For each invoice, the question is whether Grizzly received the goods or services by December 31, whatever the invoice date. Ursa Legal's invoice is dated January 14 but covers December services, so it is a Year 2 expense and liability.\n\nGrizzly's staff reviewed only January payments over $5,000, which could never find an invoice that was still unpaid. Reviewing unpaid invoices on hand after year-end is the procedure that finds it. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
+      "followups": [
+        "What other sources show goods received but not invoiced?",
+        "How is an invoice for January services handled?",
+        "Why shouldn't the search use a dollar threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00954.mcq-explain-choices": 1,
+    "MCQ-FAR-00954.mcq-concept": 1,
+    "MCQ-FAR-00954.mcq-remember": 1
+  }
+}

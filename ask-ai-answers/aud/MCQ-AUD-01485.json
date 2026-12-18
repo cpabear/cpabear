@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01485",
+  "hash": "426b0a6cfd00",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01485.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is inspection; substantive procedure. The type of procedure is what the auditor does, and the purpose is what the auditor is trying to learn. Here the auditor examined an asset and a document itself, to test whether a recorded asset exists.\n\n**Observation; test of controls.** Both parts are wrong. Observation is watching a process or procedure that others perform, such as staff counting inventory. And the auditor was not testing whether a control operated; it was testing a recorded asset.\n\n**Observation; substantive procedure.** The purpose is right, but not the type. The auditor did not watch anyone do anything. It went to the parking lot and examined the truck and the invoice itself.\n\n**Inspection; test of controls.** The type is right, but not the purpose. A test of controls gives evidence about whether a control operated effectively, such as checking invoices for evidence of approval. The auditor wanted evidence that the truck recorded at $85,000 is real.\n\n**Inspection; substantive procedure.** This is the answer. Inspection covers both examining records or documents and physically examining tangible assets, and the auditor did both. Testing whether a recorded asset exists is a substantive purpose, specifically a test of details.\n\nEach of the seven types can serve any of the three purposes. The same inspection would be a test of controls if the auditor were looking at the invoice for evidence of an approval rather than for evidence that the truck is real.",
+      "followups": [
+        "How does recalculation differ from reperformance?",
+        "When would inspecting a document be a test of controls?",
+        "Is watching an inventory count inspection or observation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01485.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the seven types of audit procedures and the point that a procedure's purpose, not its type, makes it a test of controls or a substantive procedure.\n\nThe idea: the type describes what the auditor actually does, such as looking at something, watching something, asking something, or recomputing something. The purpose describes why: to assess risk, to test a control, or to test an amount.\n\nThe rule: the standards describe seven types of procedures: inspection, observation, external confirmation, recalculation, reperformance, analytical procedures, and inquiry. **Inspection** is examining records or documents, or physically examining tangible assets. **Observation** is watching a process or procedure being performed by others. Each type can be used as a risk assessment procedure, a test of controls, or a substantive procedure, depending on its purpose.\n\nApplied to Bear: the auditor found the truck and compared its vehicle identification number with the purchase invoice. Examining the truck is inspection of a tangible asset, and reading the invoice is inspection of a document. Nobody was performing a process for the auditor to watch, so it is not observation. The goal was evidence that the recorded $85,000 truck exists, which tests a recorded amount: a substantive procedure, not a test of whether a control operated.\n\nThe chapter's table in [Audit Procedures for Obtaining Evidence](/aud/audit-evidence-and-procedures/audit-evidence#audit-procedures-for-obtaining-evidence) gives an example of each type.",
+      "followups": [
+        "What is an example of reperformance?",
+        "Can an analytical procedure be a substantive procedure?",
+        "Why is inquiry alone rarely sufficient evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01485.mcq-explain-choices": 1,
+    "MCQ-AUD-01485.mcq-concept": 1
+  }
+}

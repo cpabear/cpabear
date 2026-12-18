@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00758",
+  "hash": "8626c426b591",
+  "answers": [
+    {
+      "id": "MCQ-REG-00758.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $84,900. Taxable income before the charitable deduction and the DRD is $400,000 - $420,000 + $200,000 = $180,000. The charitable deduction is $12,000 - (1% × $180,000) = $10,200, leaving $169,800. The DRD is limited to 50% × $169,800 = $84,900, so taxable income is $169,800 - $84,900 = $84,900.\n\n**$69,800.** This deducts the full 50% DRD of $100,000: $169,800 - $100,000 = $69,800. The DRD is limited to 50% of taxable income before the DRD, and a full DRD would leave positive taxable income rather than an NOL, so the limit applies.\n\n**$79,800.** This tests the DRD limit against taxable income before the charitable deduction: 50% × $180,000 = $90,000, and $169,800 - $90,000 = $79,800. The limit uses taxable income after the charitable deduction, so the charitable deduction comes first.\n\n**$84,000.** This deducts all $12,000 of contributions: $180,000 - $12,000 = $168,000, then a limited DRD of 50% × $168,000 = $84,000. Starting in 2026, a corporation deducts contributions only above 1% of its taxable income before the charitable deduction and the DRD, here $1,800.\n\n**$84,900.** This is the answer. The floor is $1,800 and the cap is $18,000, so the charitable deduction is $10,200. The DRD is the lesser of the tentative $100,000 and the $84,900 limit.\n\nThe $50,000 of dividends Kodiak paid to its own shareholders is there to distract. Dividends paid are distributions of earnings, not deductions.",
+      "followups": [
+        "What if Kodiak's operating expenses were $460,000?",
+        "Why does the charitable deduction come before the DRD?",
+        "What if Kodiak owned 30% of the payer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00758.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order in which a corporation's special limits apply. The charitable deduction and the DRD are each limited by taxable income, and each limit is measured at a different point:\n\n1. Compute taxable income before the charitable deduction and the DRD.\n2. Apply the charitable floor (1%) and cap (10%) to that amount.\n3. Compute the DRD, testing its limit against taxable income after the charitable deduction.\n4. Deduct any NOL carryforward last.\n\nThe DRD limit is the DRD percentage times taxable income before the DRD. It does not apply if the full DRD would create or increase an NOL.\n\n| Step | Amount |\n|---|---:|\n| Gross profit - operating expenses + dividends received: $400,000 - $420,000 + $200,000 | $180,000 |\n| Charitable deduction: $12,000 - $1,800 floor (under the $18,000 cap) | (10,200) |\n| Taxable income before the DRD | 169,800 |\n| DRD: lesser of 50% × $200,000 = $100,000 and 50% × $169,800 = $84,900 | (84,900) |\n| Taxable income | $84,900 |\n\nA full $100,000 DRD would leave $69,800, still positive, so the limit applies. The $50,000 of dividends Kodiak paid are not deductible. When the 50% limit binds, taxable income always equals the DRD, which is a quick check on the arithmetic. See [Putting it together](/reg/taxation-of-entities/c-corporation#putting-it-together).",
+      "followups": [
+        "When does the DRD limit stop applying?",
+        "Where would an NOL carryforward fit in this order?",
+        "Why is taxable income equal to the DRD here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00758.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute taxable income before the charitable deduction and the DRD.** $400,000 - $420,000 + $200,000 = $180,000. The $50,000 of dividends Kodiak paid are not deductible.\n2. **Apply the charitable floor and cap.** Floor: 1% × $180,000 = $1,800. Cap: 10% × $180,000 = $18,000. Deduction: $12,000 - $1,800 = $10,200, under the cap.\n3. **Find taxable income before the DRD.** $180,000 - $10,200 = $169,800.\n4. **Compute the tentative DRD.** Kodiak owns 10%, so the rate is 50%: 50% × $200,000 = $100,000.\n5. **Compute the limit.** 50% × $169,800 = $84,900.\n6. **Test the NOL exception.** $169,800 - $100,000 = $69,800, still positive, so the limit applies.\n7. **Compute taxable income.** $169,800 - $84,900 = $84,900.\n\nOn the exam, write the steps in this order every time: charitable deduction, then DRD, then NOL. Most wrong choices in these questions come from doing them out of order.",
+      "followups": [
+        "What is Kodiak's tax at 21%?",
+        "What if Kodiak gave $15,000 to charity?",
+        "What if Kodiak's gross profit were $350,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00758.mcq-explain-choices": 1,
+    "MCQ-REG-00758.mcq-concept": 1,
+    "MCQ-REG-00758.mcq-steps": 1
+  }
+}

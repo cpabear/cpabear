@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01038",
+  "hash": "90a8039a7c0f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01038.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,900. A trust that makes charitable contributions is complex for the year, so its exemption is $100, and after its charitable and distribution deductions it is taxed on the capital gain it keeps.\n\n**$11,400.** This uses the $600 exemption of a decedent's estate: $12,000 - $600. A trust deducts $300 if it is simple for the year and $100 if it is complex. The $600 exemption belongs to estates.\n\n**$11,700.** This uses a simple trust's $300 exemption. The instrument requires all of the income to be paid out, but $5,000 of it goes to Polar University. A trust that makes charitable contributions fails the second condition for a simple trust, so it is complex for 2026.\n\n**$11,900.** This is the answer. Taxable income before the distribution deduction is $45,000 + $12,000 - $5,000 - $100 = $51,900. DNI is $51,900 + $100 - $12,000 = $40,000, and the trust deducts the $40,000 paid to Dana: $51,900 - $40,000 = $11,900.\n\n**$16,900.** This leaves out the $5,000 charitable deduction: $57,000 - $40,000 - $100 = $16,900. A complex trust deducts, with no percentage limit, a contribution its instrument provides for that is paid out of gross income. All of this trust's income is taxable interest, so the whole $5,000 is deductible.\n\n| Item | Amount |\n|---|---:|\n| Interest and capital gain | $57,000 |\n| Charitable deduction | (5,000) |\n| Exemption (complex trust) | (100) |\n| Distribution deduction | (40,000) |\n| Taxable income | $11,900 |",
+      "followups": [
+        "Why does the charitable deduction reduce DNI?",
+        "What if part of the income were tax-exempt interest?",
+        "Does the payment to Polar University carry out DNI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01038.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between simple and complex trusts, and why it matters for the exemption.\n\nA simple trust is the plain pass-through case: everything it earns for the beneficiary goes out each year, and nothing else goes out. A trust is simple for a year only if it meets all three conditions: its instrument requires all accounting income to be distributed currently, it makes no charitable contributions, and it distributes no corpus. Any other trust is complex. A simple trust deducts a $300 exemption and a complex trust $100. A complex trust may also deduct a charitable contribution its instrument provides for, if it is paid out of gross income, and that deduction comes before the distribution deduction, so it reduces DNI.\n\nThe Bruin Family Trust pays out all of its income, but $5,000 of it goes to Polar University, so it fails the second condition and is complex for 2026. It deducts the $5,000 gift, its $100 exemption, and the $40,000 it pays Dana, which equals its DNI. What is left is the $12,000 gain kept in corpus, less $100: $11,900.\n\nThe chapter's section on [Simple and Complex Trusts](/tcp/entity-tax-compliance/trusts#simple-and-complex-trusts) lists the three conditions, and [Charitable Contributions From Gross Income](/tcp/entity-tax-compliance/trusts#charitable-contributions-from-gross-income) covers the deduction.",
+      "followups": [
+        "Can a simple trust ever deduct a charitable contribution?",
+        "Is the simple or complex test applied every year?",
+        "What exemption does a decedent's estate get?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01038.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the trust.** It must pay out all of its income, but it pays $5,000 to charity, so it is complex: exemption $100.\n2. **Total gross income.** $45,000 of interest + $12,000 of gain = $57,000.\n3. **Take the charitable deduction.** All of the income is taxable, so the full $5,000 is deductible.\n4. **Taxable income before the distribution deduction.** $57,000 - $5,000 - $100 = $51,900.\n5. **Compute DNI.** $51,900 + $100 exemption - $12,000 gain allocated to corpus = $40,000.\n6. **Distribution deduction.** The lesser of the $40,000 paid to Dana or $40,000 of DNI: $40,000.\n7. **Taxable income.** $51,900 - $40,000 = $11,900.\n\nTaxable income is $11,900. On the exam, classify the trust as simple or complex before anything else, because the exemption depends on it.",
+      "followups": [
+        "How does Dana report the $40,000 she receives?",
+        "What if the trustee had paid Dana $45,000?",
+        "Is the charitable deduction limited to a share of income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01038.mcq-explain-choices": 1,
+    "MCQ-TCP-01038.mcq-concept": 1,
+    "MCQ-TCP-01038.mcq-steps": 1
+  }
+}

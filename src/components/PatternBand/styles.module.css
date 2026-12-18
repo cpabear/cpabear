@@ -1,0 +1,201 @@
+/* Pattern bands (index.tsx): a grid of square tiles the full width of the
+   window, `--rows` tiles of `--cell` tall. Each tile is one shape in one
+   of four palette colors (`--p1` to `--p4`), turned a quarter at a time by
+   an inline transform. The bands are decoration: no pointer events, no
+   selection, and hidden from assistive technology. */
+
+.band {
+  height: calc(var(--rows) * var(--cell));
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.tiles {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(var(--rows), var(--cell));
+  grid-auto-columns: var(--cell);
+}
+
+.tile {
+  --c: var(--p1);
+  transition:
+    background 450ms ease,
+    clip-path 450ms ease,
+    transform 450ms ease;
+}
+
+.tile[data-color="2"] {
+  --c: var(--p2);
+}
+
+.tile[data-color="3"] {
+  --c: var(--p3);
+}
+
+.tile[data-color="4"] {
+  --c: var(--p4);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tile {
+    transition: none;
+  }
+}
+
+/* Palettes. neutral is the footer's four quiet grays, which read on both
+   backgrounds: a mid gray, a paler gray, a slate with a hint of blue, and a
+   stone with a hint of warmth, at 45% (40% in dark mode). The others are
+   tints of the Glacier palette (DESIGN.md), set in OKLCH at a lightness of
+   0.92 to 0.965 in light mode and 0.26 to 0.335 in dark mode, with little
+   chroma, so they sit 1.1 to 1.5:1 from the page: there, but quiet. */
+
+.band[data-palette="neutral"] {
+  --p1: rgb(128 128 128 / 28%);
+  --p2: rgb(128 128 128 / 14%);
+  --p3: rgb(112 122 136 / 24%);
+  --p4: rgb(138 129 118 / 22%);
+  opacity: 0.45;
+}
+
+[data-theme="dark"] .band[data-palette="neutral"] {
+  opacity: 0.4;
+}
+
+/* Ice cyan, azure, teal, and a paler ice cyan */
+.band[data-palette="glacier"] {
+  --p1: #d1f0f9;
+  --p2: #dff1ff;
+  --p3: #c8eee8;
+  --p4: #e5f7fd;
+}
+
+[data-theme="dark"] .band[data-palette="glacier"] {
+  --p1: #16353e;
+  --p2: #1b2c3a;
+  --p3: #173e3a;
+  --p4: #16272c;
+}
+
+/* Green, lemon, teal, and a paler green */
+.band[data-palette="meadow"] {
+  --p1: #daf1dd;
+  --p2: #f7f8c1;
+  --p3: #c8eee8;
+  --p4: #ebf8ec;
+}
+
+/* In dark mode a lemon this dark turns olive, so a green leaning to teal
+   takes its place. */
+[data-theme="dark"] .band[data-palette="meadow"] {
+  --p1: #213625;
+  --p2: #1c3329;
+  --p3: #173e3a;
+  --p4: #1b281e;
+}
+
+/* Purple, azure, red, and a paler purple */
+.band[data-palette="dusk"] {
+  --p1: #f4e3f9;
+  --p2: #dff1ff;
+  --p3: #fedbd6;
+  --p4: #f9f0fc;
+}
+
+[data-theme="dark"] .band[data-palette="dusk"] {
+  --p1: #392a3e;
+  --p2: #1b2c3a;
+  --p3: #4b2d2a;
+  --p4: #29202c;
+}
+
+/* Shapes. Each is drawn in the tile's top left or bottom left; the tile's
+   turn moves it to the other corners. */
+
+.tile[data-shape="quarter"] {
+  background: var(--c);
+  clip-path: circle(100% at 0 0);
+}
+
+.tile[data-shape="disc"] {
+  background: var(--c);
+  clip-path: circle(50% at 50% 50%);
+}
+
+.tile[data-shape="dot"] {
+  background: var(--c);
+  clip-path: circle(25% at 50% 50%);
+}
+
+.tile[data-shape="triangle"] {
+  background: var(--c);
+  clip-path: polygon(0 0, 0 100%, 100% 100%);
+}
+
+/* A half disc standing on the tile's bottom edge */
+.tile[data-shape="half"] {
+  background: var(--c);
+  clip-path: circle(50% at 50% 100%);
+}
+
+/* A leaf: two opposite corners rounded all the way */
+.tile[data-shape="leaf"] {
+  background: var(--c);
+  border-radius: 100% 0;
+}
+
+/* A quarter disc in stripes, for Mixtape */
+.tile[data-shape="hatch45"],
+.tile[data-shape="hatch135"] {
+  background: repeating-linear-gradient(45deg, transparent 0 5%, var(--c) 5% 10%);
+  clip-path: circle(100% at 0 0);
+}
+
+.tile[data-shape="hatch135"] {
+  background: repeating-linear-gradient(135deg, transparent 0 5%, var(--c) 5% 10%);
+}
+
+/* Truchet arcs: quarter rings centered on two opposite corners, each
+   meeting the middle of two edges, so they join the next tile's. */
+.tile[data-shape="arcs"] {
+  --in: calc(var(--cell) * 0.39);
+  --out: calc(var(--cell) * 0.61);
+  background:
+    radial-gradient(
+      circle at 0 0,
+      transparent calc(var(--in) - 0.5px),
+      var(--c) calc(var(--in) + 0.5px) calc(var(--out) - 0.5px),
+      transparent calc(var(--out) + 0.5px)
+    ),
+    radial-gradient(
+      circle at 100% 100%,
+      transparent calc(var(--in) - 0.5px),
+      var(--c) calc(var(--in) + 0.5px) calc(var(--out) - 0.5px),
+      transparent calc(var(--out) + 0.5px)
+    );
+}
+
+/* Rings, sized against the tile's half width */
+.tile[data-shape="ring"] {
+  background: radial-gradient(
+    circle closest-side,
+    transparent 51%,
+    var(--c) 53% 81%,
+    transparent 83%
+  );
+}
+
+.tile[data-shape="target"] {
+  background: radial-gradient(
+    circle closest-side,
+    var(--c) 0 23%,
+    transparent 25% 51%,
+    var(--c) 53% 81%,
+    transparent 83%
+  );
+}
+
+.tile[data-shape="blank"] {
+  background: none;
+}

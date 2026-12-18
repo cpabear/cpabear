@@ -1,0 +1,370 @@
+---
+uid: aud-auditing-payables-and-expenses
+---
+
+# Auditing Payables and Expenses
+
+The expenditure cycle covers everything from a purchase request to the payment that settles it. For receivables, the auditor worries that management has recorded too much. For payables, the worry runs the other way: a company that wants to look healthier simply leaves bills unrecorded, which understates both liabilities and expenses. That is why the audit of payables centers on **completeness**. This chapter covers the controls in the cycle, the search for unrecorded liabilities, confirmations of payables, and the testing of expenses.
+
+---
+
+## Controls in the Expenditure Cycle {/* #controls-in-the-expenditure-cycle */}
+
+The basic control design separates the people who authorize purchases, receive the goods, record the liability, and pay the bill.
+
+| Function | Responsibility |
+|---|---|
+| **Requisitioning department** | Requests goods or services, with approval |
+| **Purchasing** | Selects the vendor and issues a prenumbered **purchase order** |
+| **Receiving** | Counts and inspects goods on arrival and prepares a **receiving report** |
+| **Accounts payable** | Matches documents, records the liability, and prepares the payment voucher |
+| **Treasurer** | Reviews the approved voucher package, signs or releases the payment, and cancels the supporting documents so they cannot be paid twice |
+
+The central control is the **three-way match**. Before an invoice is approved for payment, accounts payable compares the **purchase order** (what was authorized, at what price), the **receiving report** (what actually arrived), and the **vendor invoice** (what the vendor is billing). All three must agree on items, quantities, and prices, and any difference is resolved before payment.
+
+**Example.** Bear Co. orders 500 units at \$10 each. The receiving report shows 480 units, but the vendor bills for 500. The accounts payable clerk catches the 20-unit difference, contacts the vendor, and approves payment of \$4,800 for the units actually received.
+
+Two more controls protect the payments themselves. Adding a vendor to the **vendor master file**, or changing a vendor's address or bank account, requires approval, and the people who process invoices and payments cannot make those changes themselves, so no one in the cycle can set up a fictitious vendor and pay it. And when the treasurer signs or releases a payment, the invoice and its supporting documents are **canceled** (stamped or perforated "paid"), so they cannot support a second payment.
+
+<MultipleChoice id="MCQ-AUD-00730">
+
+Bear Co.'s auditor is evaluating controls in the expenditure cycle. Several of Bear's vendors send a second copy of an invoice when payment is slow, and the auditor is concerned that Bear could pay the same invoice twice. Which control would most likely prevent a duplicate payment?
+
+- Accounting for the sequence of prenumbered purchase orders
+  > Accounting for prenumbered purchase orders shows that every order issued was recorded. It says nothing about whether an invoice has already been paid.
+- Matching each invoice to a purchase order and a receiving report
+  > The three-way match confirms that the goods were ordered and received at the billed price. A second copy of an invoice that was already paid would match the same purchase order and receiving report again.
+- Approving all additions to the vendor master file
+  > Approving new vendors guards against payments to fictitious vendors. A duplicate invoice comes from a real vendor that is already approved.
+- [o] Canceling the supporting documents when the payment is signed
+  > Once the treasurer marks the invoice, purchase order, and receiving report as paid, the same documents cannot support a second payment, so a second copy of the invoice has nothing valid to match.
+
+The risk here is a second payment of a valid invoice. The control that addresses it is the treasurer's cancellation of the voucher package (stamping or perforating the invoice and its supporting documents "paid") when the payment is signed or released, so the documents cannot be presented again. The three-way match is the central control over paying only for goods that were ordered and received, but on its own it does not stop a duplicate copy of an invoice that matches the same documents. As a detective backup, the auditor can use data analytics to scan the year's disbursements for payments with the same vendor, amount, and invoice number.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00731">
+
+Bear Co.'s production department requisitioned 1,200 units of a part, and purchasing issued a purchase order for 1,000 units at \$8.00 each. The receiving report shows that 950 units arrived in good condition. The vendor's invoice bills 1,000 units at \$8.20 each, and purchasing confirms that \$8.00 is the agreed price. If the accounts payable clerk performs the three-way match properly, what amount should be approved for payment?
+
+- [o] \$7,600
+  > The 950 units actually received, at the \$8.00 price the purchase order authorized: 950 × \$8.00 = \$7,600.
+- \$7,790
+  > This pays for the units received but at the invoice price of \$8.20. The invoice price disagrees with the purchase order, and purchasing confirmed that \$8.00 is the agreed price.
+- \$8,000
+  > This pays for the 1,000 units ordered. Only 950 units arrived, so the receiving report limits the payment.
+- \$8,200
+  > This pays the invoice as billed, skipping the match. The invoice overstates both the quantity received and the agreed price.
+
+The three-way match compares the purchase order (what was authorized, at what price), the receiving report (what actually arrived), and the vendor invoice (what the vendor is billing). All three must agree on items, quantities, and prices, and any difference is resolved before payment. Bear should pay for the 950 units received at the agreed \$8.00, or \$7,600. The 1,200-unit requisition is the internal request that led to the order; it does not change what Bear owes.
+
+</MultipleChoice>
+
+---
+
+## The Search for Unrecorded Liabilities {/* #the-search-for-unrecorded-liabilities */}
+
+The most important substantive procedure in the cycle is the **search for unrecorded liabilities**. Its logic is simple: an unrecorded liability is not in the accounting records, so the auditor cannot find it by sampling the records. Instead, the auditor starts with evidence **outside** the payables ledger and works back to see whether the liability was recorded at year-end.
+
+The auditor:
+
+1. **Examines cash disbursements made after year-end** and the related invoices, looking for payments that relate to goods or services received before year-end.
+2. **Reviews unmatched receiving reports** from before year-end that have no recorded invoice or payable.
+3. **Examines unpaid invoices and vendor statements** received after year-end.
+4. **Inquires** of management and the purchasing department about obligations that might not have been recorded.
+
+The search usually runs from year-end up to near the report date, and the larger the payments, the more of them the auditor examines.
+
+**Example.** Reviewing Kodiak Partners' January disbursements, the auditor finds a \$150,000 payment to Sloth Security for consulting work performed in December. Kodiak had not accrued the liability, so the auditor proposes an adjusting entry:
+
+```journal
+December 31
+Dr. Consulting Expense[x] 150,000
+Cr. Accounts Payable[l] 150,000
+```
+
+<MultipleChoice id="MCQ-AUD-00732">
+
+Bear Co.'s December 31, Year 1, accounts payable listing agrees with the general ledger. In its search for unrecorded liabilities, Bear's auditor examines payments made in January, Year 2, together with the related invoices and receiving reports. Except where noted, none of the related invoices appears on the year-end listing. Which payment points to a liability that Bear should have recorded at December 31, Year 1?
+
+- [o] Payment for machine repairs completed on December 28
+  > The repairs were performed before year-end, so Bear owed for them at December 31 even though the invoice came later. The invoice is not on the listing, so the liability was left out.
+- Payment for raw materials shipped FOB shipping point on January 3
+  > Under FOB shipping point, Bear obtained the materials when they were shipped on January 3. The purchase and the liability belong to Year 2.
+- Payment of a December supplies invoice that is on the listing
+  > This liability was recorded at year-end. The January payment supports it but reveals nothing that was left out.
+- Payment of a deposit on equipment to be delivered in March
+  > Bear had received nothing by December 31, so it owed nothing then. The deposit is a prepayment made in Year 2, and the order is at most a purchase commitment.
+
+The search for unrecorded liabilities starts outside the payables records and asks, for each item, when the goods or services were received. A January payment for goods or services received in December is a December 31 liability whatever the invoice date, so if it is not on the year-end listing, it was left out. Payments for goods received in January or for items not yet delivered belong to Year 2, and paying an invoice that is already on the listing confirms a recorded liability rather than revealing a missing one.
+
+</MultipleChoice>
+
+---
+
+## Confirming Accounts Payable {/* #confirming-accounts-payable */}
+
+Confirming payables is not required, and auditors use it less often than receivable confirmations, because the auditor can usually get reliable external evidence from vendor invoices and statements. When the auditor does confirm payables, the design is the mirror image of a receivables confirmation.
+
+| | Accounts receivable confirmations | Accounts payable confirmations |
+|---|---|---|
+| **Main risk** | Overstatement | Understatement |
+| **Assertion** | Existence | Completeness |
+| **Whom to ask** | Customers with large recorded balances | Major vendors, including those with **small or zero recorded balances** |
+| **Form** | Often states the balance | Usually asks the vendor to fill in the amount owed (a blank form) |
+
+A vendor the client buys from every month that shows a zero balance at year-end is exactly where an unrecorded invoice would hide, so the auditor selects vendors from a list of every vendor the client used during the year, such as the vendor master file or the cash disbursement records, not from the year-end payables listing, which leaves out every vendor with no recorded balance. Payables confirmations are most useful when controls are weak, when vendor statements are not available, or when the auditor suspects the client is holding back invoices.
+
+**Example.** Polar Inc. buys raw materials from the same five suppliers every month, but two of them show no balance at December 31. The auditor sends blank confirmation requests to all five. One of the two replies that Polar owes \$62,000 for December shipments, which Polar has not recorded.
+
+<MultipleChoice id="MCQ-AUD-00733">
+
+The auditor of Bear Co. suspects that Bear held back vendor invoices at December 31, Year 1, to make its results look better, and plans to confirm accounts payable. Which vendors should the auditor select for confirmation?
+
+- Vendors with the largest recorded balances at year-end
+  > Selecting the largest recorded balances is the approach for receivables, where the risk is overstatement. Here the risk is understatement, and a held-back invoice can leave a large supplier with a small or zero balance.
+- [o] Regular vendors, including those with small or zero balances
+  > The concern is completeness, so the auditor selects the vendors Bear buys from regularly, whatever their recorded balance. A regular vendor with a zero balance is where an unrecorded invoice would hide.
+- Vendors whose year-end balances were paid in full in January
+  > These balances were recorded, and the January payments already support them. Confirming them adds little evidence about liabilities that were never recorded.
+- Vendors chosen at random from the year-end payables listing
+  > The listing includes only vendors with a recorded balance, so a vendor whose invoices were all held back is not on it. A sample from the recorded population cannot test completeness.
+
+For payables, the main risk is understatement, so confirmations address completeness. The auditor selects from a list of all vendors the client used during the year, such as the vendor master file or the cash disbursement records, and focuses on major and regular suppliers, including those with small or zero year-end balances. The requests usually leave the amount blank and ask the vendor to state what Bear owes. The size of a recorded balance is the selection criterion for receivables, not for payables.
+
+</MultipleChoice>
+
+### Vendor Statements {/* #vendor-statements */}
+
+When the auditor does not confirm payables, the vendors' own monthly statements are the usual outside evidence. A vendor statement lists what the vendor believes it is owed, so reconciling it to the client's balance for that vendor can bring an unrecorded invoice to light. It is weaker evidence than a confirmation, though. The statement is mailed to the client, which could alter it or hold back one that shows an unwelcome balance, while a confirmation goes from the auditor to the vendor and back without passing through the client's hands.
+
+Most differences between a vendor statement and the client's records are timing differences: a payment the client mailed in late December that the vendor recorded in January, or an invoice for goods that were still in transit at year-end. The auditor sorts out each difference by asking which side has it right at year-end. A payment in transit needs no entry, because the client has already recorded it. An invoice the client should have recorded, because it already owned the goods or had received the service, is a misstatement.
+
+**Example.** Panda Industries' records show \$48,000 owed to a supplier at December 31. The supplier's statement shows \$70,000. The difference consists of a \$12,000 check that Panda mailed on December 30 and the supplier recorded on January 4, and a \$10,000 invoice for goods shipped FOB shipping point on December 28 that Panda had not recorded. The payment is a timing difference. The invoice is a liability Panda should have recorded, because it owned the goods once they shipped, so the correct balance is \$58,000.
+
+<MultipleChoice id="MCQ-AUD-00734">
+
+Bear Co.'s accounts payable listing shows \$60,000 owed to Polar Inc., a supplier, at December 31, Year 1. Polar's December statement, which Bear received in early January, shows \$85,000. The auditor finds two differences: Bear mailed a \$15,000 payment to Polar on December 29 that Polar recorded on January 3, and Polar billed Bear \$10,000 on December 30 for goods shipped FOB shipping point on December 28, which Bear received on January 4 and did not record. What amount should Bear report as owed to Polar at December 31, Year 1?
+
+- \$60,000
+  > This accepts Bear's listing. Under FOB shipping point, Bear owned the goods once they shipped on December 28, so the \$10,000 invoice is a year-end liability.
+- [o] \$70,000
+  > Bear's \$60,000 plus the \$10,000 unrecorded invoice. Polar's \$85,000 less the \$15,000 payment in transit gives the same amount.
+- \$85,000
+  > This accepts Polar's statement. Bear mailed and recorded the \$15,000 payment in December, so at year-end Polar's balance is too high by that amount.
+- \$95,000
+  > This adds the unrecorded invoice to Polar's balance, which already includes it. The invoice is missing from Bear's records, not from Polar's.
+
+The auditor reconciles the vendor statement to Bear's records and asks which side is right for each difference. Bear mailed and recorded the \$15,000 payment in December, so it is a timing difference that needs no entry. The \$10,000 invoice is for goods Bear owned at year-end under FOB shipping point terms, so Bear should have recorded it. The correct balance is \$60,000 + \$10,000 = \$70,000, which also equals Polar's \$85,000 less the \$15,000 payment in transit.
+
+</MultipleChoice>
+
+---
+
+## Other Procedures for Payables and Expenses {/* #other-procedures-for-payables-and-expenses */}
+
+| Procedure | Assertion addressed |
+|---|---|
+| Search for unrecorded liabilities; confirm vendors with small or zero balances | Completeness |
+| Vouch recorded payables to purchase orders, receiving reports, and invoices | Existence |
+| Test purchases cutoff using receiving reports near year-end | Cutoff |
+| Recalculate accruals such as wages, interest, and utilities | Accuracy, valuation, and allocation |
+| Review expense accounts for items that belong elsewhere (for example, capital expenditures charged to repairs) | Classification |
+| Review notes for purchase commitments and other obligations | Presentation |
+
+Purchases cutoff works exactly as described in [Auditing Inventory and Cost of Sales](./auditing-inventory-and-cost-of-sales.md): goods received before year-end should be recorded as purchases and payables, and goods received after year-end should not.
+
+<MultipleChoice id="MCQ-AUD-00735">
+
+While reviewing Grizzly Inc.'s repairs and maintenance expense for Year 1, the auditor finds a \$90,000 charge for a new roof on Grizzly's warehouse that extends the building's useful life by ten years. The charge agrees with the contractor's invoice, which Grizzly recorded in November, when the work was completed, and paid in December. Which assertion does this review of the expense account primarily address?
+
+- Occurrence
+  > Occurrence asks whether a recorded transaction really happened. The roof was installed and billed, so the charge is real; the question is which account it belongs in.
+- Completeness
+  > Completeness asks whether all transactions were recorded. The roof was recorded, and reviewing recorded expenses cannot find an omitted one.
+- [o] Classification
+  > Reviewing expense accounts for items that belong elsewhere, such as capital expenditures charged to repairs, tests whether transactions are recorded in the proper accounts.
+- Accuracy, valuation, and allocation
+  > This assertion concerns whether amounts are recorded correctly, tested by recalculating accruals and vouching amounts. The \$90,000 agrees with the invoice; the problem is the account, not the amount.
+
+The auditor reviews expense accounts for items that belong elsewhere, a test of classification. A cost that extends an asset's useful life should be capitalized, so the \$90,000 roof belongs in property, plant, and equipment rather than in repairs and maintenance. The charge is real, agrees with the invoice, and was recorded in the period the work was done, so occurrence, accuracy, and cutoff are not the issue.
+
+</MultipleChoice>
+
+### Testing Expenses {/* #testing-expenses */}
+
+Most expense accounts are tested with a mix of **analytical procedures** and **tests of details**. The auditor compares each expense by month and against the prior year and the budget, and investigates fluctuations that the auditor's understanding of the business does not explain. Expenses that can be predicted, such as rent under a lease or depreciation, are often tested by recalculation. The auditor also examines large or unusual entries, vouching them to invoices and approvals, and tests **prepaid expenses** and **accrued liabilities** together with the expense accounts they affect.
+
+Data analytics makes some expenditure tests far more powerful. The auditor can scan every disbursement for the year to find **duplicate payments** (same vendor, amount, and invoice number) or compare the vendor master file with the employee master file to find vendors that share an address or bank account with an employee, a common sign of fictitious vendor fraud.
+
+:::warning[Common Exam Trap]
+
+For accounts payable, the primary concern is **completeness** (understatement); for accounts receivable, it is **existence** (overstatement). Vouching recorded payables tests existence and will never find an unrecorded liability. To test completeness, the auditor must start outside the payables records.
+
+:::
+
+<MultipleChoice id="MCQ-AUD-00736">
+
+The auditor of Panda Industries is concerned that an employee in accounts payable has set up a fictitious vendor and is paying it for services Panda never received. The auditor has electronic access to Panda's master files and to all of its disbursement records for the year. Which data analytic test would most likely detect this scheme?
+
+- Scanning disbursements for matching vendor, amount, and invoice number
+  > This test finds duplicate payments of the same invoice. A fictitious vendor's invoices are each new, so they would not repeat.
+- Comparing each month's expenses with the prior year and the budget
+  > A monthly comparison can flag an unexplained fluctuation, but steady payments to a fictitious vendor can blend in with normal spending, and the test does not point to a vendor.
+- Recalculating rent expense from the terms of Panda's leases
+  > Recalculation suits predictable expenses such as rent. It does not test payments to other vendors.
+- [o] Matching vendor addresses and bank accounts to employee records
+  > An employee who creates a fictitious vendor often uses his or her own address or bank account, so comparing the vendor master file with the employee master file can flag the vendor.
+
+Data analytics lets the auditor test every disbursement and every vendor rather than a sample. To find fictitious vendors, the auditor compares the vendor master file with the employee master file, looking for vendors that share an address or bank account with an employee. Scanning for the same vendor, amount, and invoice number finds duplicate payments, a different problem, and analytical comparisons and recalculations are not aimed at a particular vendor.
+
+</MultipleChoice>
+
+### Debit Balances in Accounts Payable {/* #debit-balances-in-accounts-payable */}
+
+The accounts payable listing sometimes includes vendors with **debit balances**: the client paid an invoice twice, paid in advance, or returned goods after paying for them. A debit balance is not a reduction of what the client owes its other vendors. It is a claim against that vendor, an asset, and GAAP does not allow it to be offset against amounts owed to different vendors. Netting understates both the liability and the asset, and it can hide an overpayment that was never recovered or a payment to a vendor that does not exist.
+
+The auditor reviews the listing for debit balances, investigates the larger ones by examining the related payments and correspondence, and proposes reclassifying material amounts to a current asset, such as other receivables or prepaid expenses. A debit balance caused by a duplicate payment is also a sign that the controls described earlier in this chapter failed.
+
+**Example.** Grizzly Inc.'s payables listing totals \$455,000, the net of \$480,000 of credit balances and \$25,000 of debit balances. Of the debit balances, \$18,000 is a duplicate payment that the vendor has agreed to refund, and \$7,000 is an advance on goods to be delivered in February. Grizzly should report accounts payable of \$480,000 and \$25,000 of current assets: an \$18,000 receivable and a \$7,000 prepayment.
+
+<MultipleChoice id="MCQ-AUD-00737">
+
+Kodiak Corp.'s accounts payable subsidiary ledger at December 31, Year 1, shows credit balances totaling \$620,000 for 140 vendors and debit balances totaling \$35,000 for 6 other vendors, from duplicate payments and advance payments. The ledger's net total of \$585,000 agrees with the general ledger, and confirmations from two major vendors agreed with Kodiak's records. How should the auditor expect Kodiak to report the \$35,000 of debit balances?
+
+- [o] As a current asset, separate from accounts payable
+  > Debit balances are claims against those vendors, so they are reported as assets, such as other receivables or prepaid expenses, and accounts payable is reported at \$620,000.
+- As a reduction of the credit balances in accounts payable
+  > A debit balance with one vendor cannot be offset against amounts owed to other vendors. Netting understates both the liabilities and the assets.
+- As an addition to the credit balances in accounts payable
+  > The debit balances are amounts the vendors owe Kodiak or goods Kodiak has paid for in advance. They are not amounts Kodiak owes.
+- As an expense of the year in which the payments were made
+  > A duplicate payment is usually recoverable from the vendor, and an advance becomes inventory or an expense when the goods or services arrive. Neither is an expense now.
+
+The accounts payable listing should not net debit balances against credit balances owed to other vendors. Kodiak reports accounts payable of \$620,000 and reclassifies the \$35,000 of debit balances to current assets: a receivable for the duplicate payments and a prepayment for the advances. The auditor also follows up on the duplicate payments, which point to a weakness in the controls over disbursements.
+
+</MultipleChoice>
+
+### Purchase Commitments {/* #purchase-commitments */}
+
+A **purchase commitment** is a contract to buy goods or services in the future at a set price. Because nothing has been delivered or billed, a commitment leaves no trace in the payables records, yet a large one binds the entity to future cash outflows, so significant purchase commitments are disclosed in the notes. A commitment can also require a loss. When an entity has a firm, noncancelable commitment to buy inventory that it has not hedged, and the market price falls below the contract price by year-end, it recognizes the loss in earnings, measured the same way as a write-down of inventory on hand, along with a liability. A rise in price is not recognized.
+
+Since the accounting records will not show them, the auditor looks for commitments elsewhere. It reads significant contracts and the board minutes, inquires of purchasing personnel, reviews open purchase orders for unusually large or long-term orders, and may confirm the terms of significant contracts with the vendors. It then compares the contract prices with year-end market prices.
+
+**Example.** On November 1, Bear Co. signed a noncancelable contract to buy 10,000 units of a raw material in March at \$20 a unit. By December 31 the market price had fallen to \$17. Bear recognizes a loss of 10,000 × \$3 = \$30,000 and a liability for the same amount, and it discloses the commitment.
+
+<MultipleChoice id="MCQ-AUD-00738">
+
+On October 1, Year 1, Panda Industries signed a noncancelable contract, which it did not hedge, to buy 20,000 units of a component in February, Year 2, at \$15 a unit. The component's market price was \$16 a unit when Panda signed, \$12 a unit at December 31, Year 1, and \$13 a unit on February 20, Year 2, before the auditor's report date. What loss on the purchase commitment should the auditor expect Panda to recognize in Year 1?
+
+- \$0
+  > Disclosure alone is not enough when the market price of the goods under a firm, noncancelable commitment has fallen below the contract price by year-end. The loss is recognized.
+- \$40,000
+  > This uses the February price of \$13. The loss is measured at the balance sheet date; the later recovery reflects conditions after year-end.
+- [o] \$60,000
+  > At December 31 the market price was \$3 below the \$15 contract price, so the loss is 20,000 × \$3.
+- \$80,000
+  > This measures the decline from the \$16 price at signing. The loss is the excess of the contract price over the year-end market price, not the change in market price.
+
+A loss on a firm, noncancelable, unhedged commitment to buy inventory is recognized when the market price falls below the contract price, measured as it would be for inventory on hand: (\$15 - \$12) × 20,000 = \$60,000, with a liability for the same amount. The measurement uses the price at the balance sheet date, so the partial recovery in February does not reduce it. Panda also discloses the commitment.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00739">
+
+The auditor of Polar Inc. wants to learn whether Polar has entered into any significant contracts to buy raw materials in future periods at fixed prices. Which procedure would most likely bring such commitments to the auditor's attention?
+
+- Vouching recorded purchases to the related vendor invoices
+  > Vouching starts from purchases already recorded. A commitment for future deliveries has not been recorded, so it cannot be selected.
+- Tracing receiving reports to entries in the purchases journal
+  > Receiving reports cover goods that have arrived. Goods under a commitment for future periods have not arrived yet.
+- Confirming year-end balances owed to Polar's major vendors
+  > A confirmation of balances asks what Polar owes now. Nothing is owed yet under a commitment for future deliveries, unless the request asks about contracts specifically.
+- [o] Inquiring of purchasing staff and reading contracts
+  > Commitments leave no trace in the accounting records, so the auditor asks the people who negotiate them and reads the contracts and the board minutes.
+
+Purchase commitments are not recorded until the goods or services are received, so procedures that start from the accounting records or from goods received cannot find them. The auditor inquires of purchasing personnel, reads significant contracts and the board minutes, reviews open purchase orders, and may confirm the terms of significant contracts with the vendors. It then compares contract prices with year-end market prices to see whether a loss must be recognized, and checks that significant commitments are disclosed.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice id="MCQ-AUD-00740">
+
+Bear Co.'s accounts payable department files each receiving report until the matching vendor invoice arrives, then performs the three-way match and records the liability. At December 31, Year 1, the file of unmatched receiving reports holds reports dated December 18 through December 31. Why should the auditor examine these receiving reports?
+
+- To test that recorded payables are supported by real purchases
+  > That is a test of existence, which starts from recorded payables. These receiving reports have no recorded payable yet.
+- To confirm that the prices billed agree with the purchase orders
+  > Price agreement is checked in the three-way match once the invoice arrives. These goods have not been billed or matched.
+- [o] To find goods received before year-end with no recorded payable
+  > Goods received in December are owed for at December 31, whether or not the invoice has arrived. Unmatched receiving reports point straight to liabilities that are not yet recorded.
+- To check that no vendor invoice has been paid more than once
+  > Duplicate payments involve invoices that have been recorded and paid. These receiving reports have no invoice recorded at all.
+
+Because Bear records a liability only after the invoice arrives and the three-way match is done, goods received late in the year can be owed for at year-end with nothing recorded. Reviewing unmatched receiving reports from before year-end is part of the search for unrecorded liabilities: each December report without a recorded payable is a liability Bear should accrue at December 31.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00741">
+
+Bear Co.'s December 31, Year 1, accounts payable listing agrees with the general ledger. In its search for unrecorded liabilities, the auditor examines these payments made in January, Year 2:
+
+| Payment for | Amount | On the year-end listing? |
+|---|---:|---|
+| Legal services performed in December, billed January 10 | \$22,000 | No |
+| Goods shipped FOB shipping point December 29, received January 4 | 30,000 | No |
+| Goods shipped FOB destination December 30, received January 3 | 16,000 | No |
+| December rent | 9,000 | Yes |
+| Advertising for a campaign that ran in January | 14,000 | No |
+
+What amount of unrecorded liabilities should the auditor propose adding to accounts payable at December 31, Year 1?
+
+- \$22,000
+  > This includes only the legal services. Under FOB shipping point, Bear owned the goods once they shipped on December 29, so it owed for them at year-end.
+- [o] \$52,000
+  > The December legal services, \$22,000, and the goods shipped FOB shipping point before year-end, \$30,000, were owed at December 31 but not recorded.
+- \$61,000
+  > This also adds the December rent, which is already on the listing. Adding it again would count it twice.
+- \$68,000
+  > This also adds the goods shipped FOB destination. The seller owned those goods until they arrived on January 3, so Bear owed nothing for them at year-end.
+
+The search for unrecorded liabilities asks, for each later payment, when the services were received or the goods became Bear's. The legal services were performed in December, and the goods shipped FOB shipping point became Bear's when they shipped on December 29, so both were liabilities at December 31: \$22,000 + \$30,000 = \$52,000. The goods shipped FOB destination and the January advertising belong to Year 2, and the rent was already recorded.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00742">
+
+In which of the following situations would the auditor of Polar Inc. most likely decide to confirm accounts payable?
+
+- [o] Purchasing controls are weak and vendor statements are unavailable
+  > Confirmations are most useful when controls are weak and vendor statements cannot be relied on, because the auditor then needs evidence directly from the vendors about what Polar owes.
+- Purchasing controls are strong and vendor statements all reconcile
+  > Strong controls and vendor statements that reconcile already provide reliable evidence about payables, so confirmation would add little.
+- Most year-end balances were paid in January and agree to invoices
+  > Payments after year-end that agree with invoices already support the recorded balances. Confirmation of payables is aimed at what was not recorded.
+- Polar's accounts receivable have already been confirmed this year
+  > Receivable confirmations address the existence of amounts customers owe Polar. They say nothing about whether Polar's payables are complete.
+
+Confirming payables is not required, because vendor invoices and statements usually provide reliable outside evidence. It is most useful when controls are weak, when vendor statements are not available, or when the auditor suspects that the client is holding back invoices. When the auditor does confirm, it selects regular vendors, including those with small or zero balances, and usually asks them to fill in the amount owed.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00743">
+
+The auditor of Grizzly Inc. wants evidence that the accounts payable recorded at December 31, Year 1, represent goods and services that Grizzly actually received. Which procedure would provide it?
+
+- Examining January disbursements and the invoices behind them
+  > This is the search for unrecorded liabilities. It starts outside the payables records and tests completeness, not whether recorded payables are real.
+- Confirming payables with vendors that show zero balances
+  > Confirming vendors with small or zero balances looks for liabilities that were never recorded, a completeness test.
+- Recalculating accrued liabilities such as wages and interest
+  > Recalculation tests whether accruals are computed correctly, which addresses accuracy and valuation rather than whether purchases occurred.
+- [o] Vouching recorded payables to receiving reports and invoices
+  > Starting from the recorded payables and examining the receiving reports and invoices behind them tests whether each recorded liability is for goods or services actually received.
+
+The direction of a test determines the assertion it addresses. Vouching recorded payables to purchase orders, receiving reports, and vendor invoices starts with what is recorded and looks for support, a test of existence. The search for unrecorded liabilities and confirmations of vendors with small or zero balances run the other way and test completeness, the main concern for payables, and recalculating accruals tests accuracy and valuation.
+
+</MultipleChoice>

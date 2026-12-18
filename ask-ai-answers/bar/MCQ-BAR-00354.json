@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00354",
+  "hash": "2c09578d898b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00354.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is opportunity; pursue. The subsidy is an external development in Polar's favor, and the board is deliberately taking on more risk to achieve better performance.\n\n**Opportunity; pursue.** This is the answer. SWOT classifies a factor by its source and its effect: the subsidy comes from government policy, outside Polar, and it helps Polar, so it is an opportunity. Pursue means accepting more risk to achieve better performance, which describes a quick, large investment in a new market that the board judges to be within its risk appetite.\n\n**Opportunity; accept.** The classification is right, but accepting a risk means taking no action because the risk is already within appetite. Polar is not standing still; it is acting to take on new risk.\n\n**Opportunity; share.** The classification is right, but sharing transfers part of a risk to another party, through insurance, hedging, or outsourcing. Polar is taking on the new market's risk itself.\n\n**Strength; pursue.** The response is right, but strengths are internal: they describe the entity itself, such as a strong brand or low-cost production. A government subsidy comes from Polar's environment, so it is an opportunity.",
+      "followups": [
+        "What would be an example of a threat for Polar?",
+        "How does pursue differ from accept?",
+        "Which TOWS strategy would use this opportunity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00354.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two of the chapter's tools: SWOT classification and COSO's risk responses.\n\n**SWOT.** Each factor is sorted on two dimensions, internal or external and favorable or unfavorable:\n\n| | Favorable | Unfavorable |\n|---|---|---|\n| **Internal** | Strengths | Weaknesses |\n| **External** | Opportunities | Threats |\n\nA government subsidy that raises demand comes from outside Polar and helps it, so it is an opportunity.\n\n**COSO risk response.** COSO's five responses are accept, avoid, pursue, reduce, and share. Four of them deal with a risk the entity already faces. Pursue is different: the entity chooses to take on more risk because it expects better performance, as long as the added risk stays within its appetite. The chapter's own example is Polar expanding aggressively into a fast-growing market.\n\nPolar's board decides to enter the electric snowmobile market quickly with a large investment, judging the added risk to be within its appetite. That is a deliberate step toward more risk in exchange for growth, so it is pursue. The answer is opportunity; pursue.\n\nBoth halves reflect COSO's view that risk has an upside: the same uncertainty that creates a threat can also create an opportunity. See [Risk Responses](/bar/business-analysis-prospective/risk-management#risk-responses).",
+      "followups": [
+        "What does the TOWS matrix add to this analysis?",
+        "Does pursuing a risk mean ignoring the risk appetite?",
+        "Why does COSO define risk to include an upside?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00354.mcq-explain-choices": 1,
+    "MCQ-BAR-00354.mcq-concept": 1,
+    "MCQ-BAR-00354.mcq-remember": 1
+  }
+}

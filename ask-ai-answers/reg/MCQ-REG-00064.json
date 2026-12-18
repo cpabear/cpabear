@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00064",
+  "hash": "78ac01aa41f3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00064.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $53,000. The civil fraud penalty applies to the $60,000 the IRS proved fraudulent: 75% × $60,000 = $45,000. Derek proved the other $40,000 was not fraud, so it leaves the fraud penalty, but it came from negligence, so the 20% accuracy-related penalty applies to it: 20% × $40,000 = $8,000. Total: $45,000 + $8,000 = $53,000.\n\n**$45,000.** This stops at the fraud penalty. Showing that $40,000 was not due to fraud takes that part out of the 75% penalty, but it does not make it penalty-free. That part resulted from negligence, which draws the 20% accuracy-related penalty.\n\n**$53,000.** This is the answer. Each part of the underpayment gets one penalty: 75% on the $60,000 due to fraud, and 20% on the $40,000 due to negligence.\n\n**$65,000.** This adds a 20% penalty on the whole $100,000, $20,000, to the $45,000 fraud penalty. The two penalties cannot apply to the same part of an underpayment. Once fraud is established for the $60,000, the fraud penalty replaces the accuracy-related penalty for those dollars.\n\n**$75,000.** This applies 75% to the entire $100,000. That would be right if Derek had not rebutted the presumption: once the IRS proves any part of an underpayment is due to fraud, the whole underpayment is treated as fraudulent, except any part the taxpayer proves is not. Derek proved $40,000 was not.",
+      "followups": [
+        "What if Derek had not proved anything about the $40,000?",
+        "What standard of proof does criminal tax evasion need?",
+        "How long does the IRS have to assess a fraudulent return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00064.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the civil fraud penalty interacts with the accuracy-related penalty.\n\nIn plain English, fraud is punished much more heavily than carelessness, and once the IRS proves some fraud, the law presumes the rest of the underpayment is fraudulent too, unless the taxpayer proves otherwise. Each dollar of underpayment gets at most one of the two penalties.\n\nThe rules:\n\n| Rule | Detail |\n|---|---|\n| Civil fraud penalty | 75% of the underpayment attributable to fraud; the IRS must prove fraud by clear and convincing evidence |\n| Spillover | If any part is proved fraudulent, the entire underpayment is treated as fraudulent, except any part the taxpayer proves, by a preponderance of the evidence, is not |\n| No stacking | The fraud penalty replaces the accuracy-related penalty for the same dollars |\n| Leftover | The accuracy-related penalty, 20%, can still apply to the part shown not to be fraud |\n\nDerek's $100,000 underpayment splits in two. The IRS proved fraud for $60,000, so the 75% penalty applies there: $45,000. Derek proved the other $40,000 was not fraud, which removes it from the spillover, but it came from negligence, so the 20% penalty applies: $8,000. The total is $53,000. See [Fraud](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#fraud).",
+      "followups": [
+        "How is civil fraud different from criminal evasion?",
+        "Can reasonable cause defeat the fraud penalty?",
+        "What counts as negligence for the 20% penalty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00064.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the underpayment.** The IRS proved fraud for $60,000. Derek proved by a preponderance of the evidence that $40,000 was not fraud, so the spillover rule does not reach it.\n2. **Apply the fraud penalty to the fraudulent part.** 75% × $60,000 = $45,000.\n3. **Apply the accuracy-related penalty to the rest, if a ground applies.** The $40,000 resulted from negligence: 20% × $40,000 = $8,000.\n4. **Make sure no dollar is penalized twice.** The 20% penalty applies only to the $40,000, never to the $60,000 already under the fraud penalty.\n5. **Add.** $45,000 + $8,000 = $53,000.\n\nThe answer is $53,000.\n\nOn the exam, draw a line through the underpayment: fraud dollars on one side at 75%, everything else on the other at 20% if negligence or a substantial understatement applies, and 0% if nothing does.",
+      "followups": [
+        "What if the $40,000 involved no negligence at all?",
+        "What if the IRS proved fraud for only $30,000?",
+        "How long is the prison term for tax evasion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00064.mcq-explain-choices": 1,
+    "MCQ-REG-00064.mcq-concept": 1,
+    "MCQ-REG-00064.mcq-steps": 1
+  }
+}

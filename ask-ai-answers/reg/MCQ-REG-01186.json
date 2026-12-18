@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01186",
+  "hash": "46f08f8d4e61",
+  "answers": [
+    {
+      "id": "MCQ-REG-01186.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. A U.S. citizen or resident who had no tax liability for a full 12-month prior year owes no underpayment penalty at all, so Ula needs no estimated payments for 2026.\n\n**$0.** This is the answer. Ula's 2025 return covered a full 12-month year and showed no tax, and she is a U.S. citizen. The exception removes the penalty entirely, however much tax she owes for 2026. The prior-year safe harbor points the same way: 100% of $0 is $0.\n\n**$18,600.** This applies the 90% current-year safe harbor, 90% × $24,000 = $21,600, and subtracts the $3,000 withheld. That would be the right approach for a taxpayer whose prior-year tax was higher, but Ula needs no safe harbor.\n\n**$21,000.** This pays all of the 2026 tax not covered by withholding, $24,000 - $3,000. Even a taxpayer who needs a safe harbor never has to pay more than 90% of the current year's tax, and Ula needs none.\n\n**$21,600.** This is 90% of the 2026 tax, with no credit for the $3,000 withheld. It makes two mistakes: withholding counts toward any safe harbor, and Ula had no 2025 liability, so no penalty applies in any case.\n\nUla will owe $21,000 with her 2026 return, but no penalty. The exception lasts only as long as the prior year shows no tax: for 2027, her 2026 tax becomes the prior-year figure, and she will need estimates or more withholding.",
+      "followups": [
+        "What if Ula's 2025 return had shown $500 of tax?",
+        "Does the $1,000 rule also protect Ula here?",
+        "What safe harbors apply to Ula for 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01186.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the exceptions to the underpayment penalty. The idea is that the penalty punishes paying too little during the year compared with a benchmark, and a taxpayer who owed nothing last year has a benchmark of zero.\n\nThe rules from the chapter:\n\n- No penalty applies if the tax owed after withholding and refundable credits is less than $1,000.\n- Otherwise, the taxpayer avoids the penalty by paying, through withholding and timely estimates, at least the lesser of 90% of this year's tax or 100% of last year's tax (110% if last year's AGI exceeded $150,000, or $75,000 for married filing separately).\n- A taxpayer who had no tax liability for a full 12-month prior year, and was a U.S. citizen or resident, owes no penalty at all.\n\nUla owes $24,000 - $3,000 = $21,000 after withholding, so the $1,000 rule does not help. But her 2025 return covered a full year and showed no tax, and she is a U.S. citizen. That exception applies, so she owes no penalty even with no estimated payments. She still owes the $21,000 with her return; the exception removes only the penalty.\n\nSee [When the Penalty Applies](/reg/taxation-of-individuals/other-individual-taxes#when-the-penalty-applies).",
+      "followups": [
+        "How is the underpayment penalty computed?",
+        "Is the underpayment penalty deductible?",
+        "Why does late-year withholding help more than late estimates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01186.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the $1,000 rule.** Tax after withholding is $24,000 - $3,000 = $21,000, which is not less than $1,000, so it does not apply.\n2. **Check the prior year.** Ula's 2025 return covered a full 12-month year and showed no tax liability.\n3. **Check citizenship.** She is a U.S. citizen, so the no-liability exception applies.\n4. **Conclude.** No penalty can apply for 2026, so the required estimated payments are $0.\n5. **Confirm with the safe harbor.** The lesser of 90% × $24,000 = $21,600 or 100% × $0 = $0 is $0.\n\nThe answer is $0. On the exam, check the exceptions before computing any safe harbor.",
+      "followups": [
+        "What if her 2025 return covered only six months?",
+        "Would a $25,000 tax for 2026 change the answer?",
+        "How much will Ula pay with her 2026 return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01186.mcq-explain-choices": 1,
+    "MCQ-REG-01186.mcq-concept": 1,
+    "MCQ-REG-01186.mcq-steps": 1
+  }
+}

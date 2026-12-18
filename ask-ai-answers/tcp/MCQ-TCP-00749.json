@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00749",
+  "hash": "0a0a7e7af36c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00749.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000; $300,000. Furniture and appliances are personal property, not like-kind to land, so they are boot that triggers gain and takes its own basis.\n\n**$0; $300,000.** This is the draft's treatment, which reads the exchange as all real property. Since 2018, only real property qualifies for §1031, so the $80,000 of furniture and appliances is treated as if received for cash.\n\n**$80,000; $300,000.** This is the answer. Bear realizes $900,000 - $300,000 = $600,000 of gain and recognizes it to the extent of the $80,000 of boot. The furniture and appliances take their $80,000 FMV as basis. The apartment building and land take $300,000 - $80,000 boot + $80,000 gain = $300,000, which is also their $820,000 FMV less the $600,000 - $80,000 = $520,000 deferred gain.\n\n**$80,000; $380,000.** This adds the recognized gain to the land's basis but does not subtract the boot. The furniture and appliances get their own $80,000 basis, so that amount comes out of the real property's basis.\n\n**$600,000; $820,000.** This treats the whole exchange as taxable because part of what Bear received is personal property. Only the boot triggers gain; the rest of the exchange still qualifies.\n\nThe $80,000 recognized gain is a long-term capital gain, because the land was held as an investment for ten years. The furniture and appliances go on the depreciation schedule as personal property.",
+      "followups": [
+        "What if Bear had given up furniture as well?",
+        "Where would the reviewer find the personal property's value?",
+        "How is the $300,000 split between building and land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00749.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the personal property that comes along in most real estate exchanges.\n\nSince 2018, only real property qualifies for §1031, and an apartment building is rarely exchanged bare: it comes with appliances and furniture. That personal property is not like-kind to anything in the exchange, so it is treated as if bought or sold for cash, whatever the contract calls it.\n\n- Personal property the client **receives** is boot. It triggers gain up to its FMV and takes its FMV as its basis, as a new asset on the depreciation schedule.\n- Personal property the client **gives up** is sold, with its own gain or loss and its own recapture.\n\n| Bear receives | FMV | Treatment | Basis |\n|---|---:|---|---:|\n| Apartment building and land | $820,000 | Like-kind | $820,000 - $520,000 deferred = $300,000 |\n| Furniture and appliances | 80,000 | Boot | 80,000 |\n| Total | $900,000 | | $380,000 |\n\nBear realizes $600,000 of gain and recognizes $80,000, the boot. Total basis rises from $300,000 to $380,000, exactly the gain recognized, and the boot's own $80,000 basis comes out of what is left for the real property.\n\nThe personal property usually shows up on a bill of sale signed at closing, and a Form 8824 prepared from the deed alone misses it. The answer is $80,000; $300,000. See [Personal Property in a Real Estate Exchange](/tcp/property-transactions/how-to-review-asset-disposition-schedules#personal-property-in-a-real-estate-exchange).",
+      "followups": [
+        "What if Bear had received $80,000 of cash instead?",
+        "Does the 15% rule make furniture like-kind?",
+        "Why does the boot keep its full FMV as basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00749.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the realized gain.** $900,000 received - $300,000 basis = $600,000.\n2. **Identify the boot.** The $80,000 of furniture and appliances is personal property, not like-kind to land.\n3. **Recognize the gain.** Lesser of the $600,000 realized or the $80,000 of boot: $80,000.\n4. **Set the boot's basis.** Its FMV: $80,000.\n5. **Set the real property's basis.** $300,000 old basis - $80,000 boot + $80,000 gain recognized = $300,000.\n6. **Cross-check.** $820,000 FMV - ($600,000 - $80,000) deferred = $300,000.\n7. **Answer in the order asked.** $80,000; $300,000.\n\nWhen the boot received is property rather than cash, its basis comes out of the real property's basis. The total basis of everything received ($380,000) equals the old basis plus the gain recognized.",
+      "followups": [
+        "What if Bear had also received $20,000 in cash?",
+        "What if the land's basis had been $850,000?",
+        "What if the furniture were worth only $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00749.mcq-explain-choices": 1,
+    "MCQ-TCP-00749.mcq-concept": 1,
+    "MCQ-TCP-00749.mcq-steps": 1
+  }
+}

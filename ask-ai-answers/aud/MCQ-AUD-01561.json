@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01561",
+  "hash": "98823109e42d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01561.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5. Count the vouchers without approval and the checks the auditor cannot test at all; replace the voided check; leave out exceptions that are not failures of the approval control.\n\n**3.** This counts only the vouchers with no evidence of approval. It misses the 2 checks whose vouchers cannot be found. When the auditor cannot perform the designed procedure or a suitable alternative on a selected item, AU-C 530 requires treating the item as a deviation, so those 2 count too.\n\n**5.** This is the answer: 3 vouchers without approval + 2 checks that cannot be tested = 5. The voided check is replaced, and the misclassified expenses are not deviations from the approval control.\n\n**6.** This also counts the properly voided check. The approval procedure does not apply to a check that was voided and never paid, so the auditor tests a replacement item instead. Counting it as a deviation treats \"not applicable\" as \"failed.\"\n\n**7.** This also counts the 2 expenses charged to the wrong account. Those disbursements were approved, so the control being tested worked. The wrong account is a possible misstatement for the auditor to follow up, not a deviation in a test of approval.\n\n| Exception | Checks | Treatment |\n|---|---:|---|\n| No evidence of approval | 3 | Deviation |\n| Properly voided | 1 | Replace with another item |\n| Voucher lost, no alternative | 2 | Deviation |\n| Approved, wrong account | 2 | Not a deviation here |\n\nBecause the voided check is replaced, the sample still has 60 items. The auditor also considers whether the missing vouchers point to a risk of fraud.",
+      "followups": [
+        "What if another document showed the lost vouchers were approved?",
+        "Why is a voided check replaced rather than counted?",
+        "How does a lost document affect fraud risk assessment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01561.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as a deviation in a test of controls, including AU-C 530's rules for items that cannot be tested as planned.\n\nThe idea: before testing, the auditor decides what failure looks like for this particular control. An exception only counts if it is a failure of the control being tested. And an item the auditor cannot test is not quietly dropped: it counts against the control.\n\nThe rules:\n\n- What counts as a deviation depends on the **objective** of the procedure, and the auditor defines it before testing begins.\n- If the procedure **does not apply** to a selected item, such as a properly voided check in a test of whether payments were approved, the auditor performs the procedure on a **replacement** item.\n- If the auditor **cannot perform** the designed procedure or a suitable alternative on a selected item, for example because the documents are lost, the item is treated as a **deviation** in a test of controls (a **misstatement** in a test of details).\n\nApplied to Kodiak: the 3 vouchers without approval are deviations. The 2 lost vouchers, with no other evidence of approval, are treated as deviations. The voided check is replaced. The 2 misclassified expenses were approved, so they are not approval deviations, though the auditor follows them up. That makes 5 deviations in a sample that still has 60 items.\n\nSee [What Counts as a Misstatement or Deviation](/aud/audit-sampling/audit-sampling-concepts#what-counts-as-a-misstatement-or-deviation).",
+      "followups": [
+        "How is an unanswered confirmation treated in a test of details?",
+        "Does a misposting count as a misstatement when testing existence?",
+        "Should the auditor consider fraud when documents are missing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01561.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the control.** The test is whether disbursements were approved before payment, so a deviation is a payment without evidence of approval.\n2. **Count the clear deviations.** 3 vouchers show no approval: 3 deviations.\n3. **Handle items that cannot be tested.** 2 vouchers are lost, with no other evidence of approval. AU-C 530 treats these as deviations: 3 + 2 = 5.\n4. **Handle items the test does not apply to.** The properly voided check was never paid, so the auditor replaces it with another check. It is not a deviation, and the sample stays at 60.\n5. **Drop exceptions outside the objective.** The 2 misclassified expenses were approved. They are not approval deviations, though the auditor follows them up.\n\nDeviations total 5. On the exam, sort each exception by asking: did this control fail, could I test it, and does the test apply to it?",
+      "followups": [
+        "What is the sample deviation rate here?",
+        "Why define a deviation before testing begins?",
+        "How would the answer change in a test of details?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01561.mcq-explain-choices": 1,
+    "MCQ-AUD-01561.mcq-concept": 1,
+    "MCQ-AUD-01561.mcq-steps": 1
+  }
+}

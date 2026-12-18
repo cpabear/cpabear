@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00449",
+  "hash": "1f3e6f0fab3d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00449.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350; $750. Gwen deducts the $350 cap as an adjustment, and starting in 2026 her other $450 and all of Tom's $300 are itemized deductions: $450 + $300 = $750.\n\n**$0; $1,100.** This puts everything on Schedule A because the couple itemizes. The educator adjustment is available whether or not a taxpayer itemizes, so Gwen's first $350 is subtracted above the line. Only what exceeds the cap moves to the itemized layer.\n\n**$350; $0.** This applies the rule before 2026, when educator expenses above the cap were simply lost. OBBBA added a second layer starting in 2026: unreimbursed educator expenses above the cap are an itemized deduction, with no dollar cap and no 2%-of-AGI floor.\n\n**$350; $450.** This gets Gwen right but leaves out Tom. A coach who teaches no classes does not qualify for the adjustment, but the itemized layer covers interscholastic sports coaches and administrators, so his $300 is itemized.\n\n**$350; $750.** This is the answer. Gwen, a high school teacher who works more than 900 hours, is an eligible educator: a $350 adjustment and $800 - $350 = $450 itemized. Tom gets no adjustment, and his $300 is itemized. The itemized total is $450 + $300 = $750.\n\nThe cap is per educator, so two teaching spouses could each claim $350 as an adjustment. Tom cannot claim a second $350 because he does not teach.",
+      "followups": [
+        "What if Tom also taught chemistry classes?",
+        "What if Gwen and Tom took the standard deduction?",
+        "Who counts as an eligible educator for the adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00449.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two layers of the educator expense deduction that apply starting in 2026.\n\nThe first layer is an adjustment to income. An eligible educator, a K-12 teacher, instructor, counselor, principal, or aide who works at least 900 hours during the school year, deducts unreimbursed classroom costs up to an indexed cap, $350 for 2026. The cap applies per educator, and the adjustment is available whether or not the taxpayer itemizes.\n\nThe second layer, added by OBBBA, picks up what the first leaves behind. Unreimbursed educator expenses above the cap are an itemized deduction, with no dollar cap and no 2%-of-AGI floor. This layer also covers interscholastic sports coaches and administrators, who do not qualify for the adjustment.\n\n| Spouse | Adjustment | Itemized |\n|---|---:|---:|\n| Gwen (teacher, spends $800) | $350 | $450 |\n| Tom (coach, spends $300) | 0 | 300 |\n| Total | $350 | $750 |\n\nBecause the couple itemizes, the second layer gives them a benefit. Had they taken the standard deduction, they would still deduct Gwen's $350 above the line, but the $750 would do nothing for them. See [Educator Expenses](/reg/taxation-of-individuals/adjustments-and-deductions#educator-expenses).",
+      "followups": [
+        "Do early childhood educators qualify for the adjustment?",
+        "What kinds of classroom costs count?",
+        "Can two teaching spouses each claim the $350 cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00449.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check who is an eligible educator.** Gwen teaches high school and works more than 900 hours, so she qualifies for the adjustment. Tom coaches but teaches no classes, so he does not, though the itemized layer covers interscholastic sports coaches.\n2. **Compute Gwen's adjustment.** The lesser of her $800 or the $350 cap: $350.\n3. **Find Gwen's excess.** $800 - $350 = $450, an itemized deduction starting in 2026.\n4. **Place Tom's expenses.** He gets no adjustment, so all $300 goes to the itemized layer.\n5. **Add the itemized layer.** $450 + $300 = $750, with no dollar cap and no 2%-of-AGI floor.\n6. **Confirm they itemize.** They do, so the $750 counts.\n7. **Answer in the order asked.** Adjustment first, then itemized: $350; $750.\n\nOn the exam, work each spouse separately: the cap is per educator, and a coach gets only the itemized layer.",
+      "followups": [
+        "What if Gwen had spent only $300 on supplies?",
+        "How much would Tom deduct if he also taught?",
+        "Does the educator adjustment lower AGI for other limits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00449.mcq-explain-choices": 1,
+    "MCQ-REG-00449.mcq-concept": 1,
+    "MCQ-REG-00449.mcq-steps": 1
+  }
+}

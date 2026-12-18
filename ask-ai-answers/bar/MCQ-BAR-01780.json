@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01780",
+  "hash": "6171436bcf4e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01780.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to restate beginning net position, with a tabular reconciliation in the notes. Under GASB 100, error corrections are reported retroactively, and the notes reconcile each restated beginning balance.\n\n**Restate beginning net position, reconciled in a table.** This is the answer. The $400,000 claims liability should have been recognized in Year 1, so Year 1 net position was overstated. Bear City restates beginning net position of governmental activities for the cumulative effect, displays the restatement as an adjustment to beginning net position, and includes in the notes a table showing the beginning balance as previously reported, the adjustment, and the balance as restated.\n\n**Report a Year 2 claims expense.** This reports the correction in the current period, which would overstate Year 2 expenses and leave the wrong beginning balance in place. GASB 100 reports error corrections retroactively, by restating beginning net position, not through current-year activity.\n\n**Restate, with a narrative note only.** The restatement is right, but the disclosure is incomplete. GASB 100 calls for a tabular reconciliation of each affected beginning balance, as previously reported, adjusted, and restated. A description alone is not enough.\n\n**Report it prospectively.** Prospective reporting, in the current and future periods with no restatement, is for changes in accounting estimate. Failing to record a liability that already met the recognition criteria is an error, not a revised estimate.\n\n| Type of change | Reporting |\n|---|---|\n| Change in accounting principle | Retroactive: restate beginning net position |\n| Error correction | Retroactive: restate beginning net position |\n| Change to or within the reporting entity | Adjust beginning balances of the current period |\n| Change in accounting estimate | Prospective, with no restatement |",
+      "followups": [
+        "How would adding a component unit be reported?",
+        "Is the restatement shown for each major fund affected?",
+        "Is a change in useful lives ever restated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01780.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how GASB 100 reports the correction of a prior-period error.\n\nThe idea: an error means last year's statements were wrong. Running the fix through this year's activity would make this year look wrong too, since Year 2 would carry an expense that belongs to Year 1. So GASB 100 fixes the starting point instead: beginning net position is restated as if the error had never happened, and the current year's activity stays clean.\n\nThe rule: under GASB 100, changes in accounting principle and error corrections are reported retroactively, by restating beginning net position (or fund balance) for the cumulative effect. A change to or within the financial reporting entity adjusts beginning balances of the current period. A change in accounting estimate is reported prospectively, with no restatement. The restatement is displayed as an adjustment to beginning net position for each reporting unit affected, and the notes include a tabular reconciliation of each beginning balance as previously reported, the adjustments, and the balance as restated.\n\nApplied to Bear City: the $400,000 claims liability met the recognition criteria at December 31, Year 1, so leaving it out was an error. Bear City restates beginning Year 2 net position of governmental activities downward by $400,000 and reconciles the change in a table in the notes. Year 2 claims expense does not include the $400,000.\n\nSee [Restating Beginning Net Position (GASB 100)](/bar/governmental-transactions-and-items/net-position-and-components#restating-beginning-net-position-gasb-100).",
+      "followups": [
+        "How is a change in accounting principle reported?",
+        "Why is a change in estimate not restated?",
+        "What does the tabular reconciliation show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01780.mcq-explain-choices": 1,
+    "MCQ-BAR-01780.mcq-concept": 1
+  }
+}

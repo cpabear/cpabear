@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00481",
+  "hash": "09f6b2e8dcf0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00481.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15.00. Preferred stock equity here is the call price of the noncumulative preferred, with no arrears, and the mandatorily redeemable stock is already outside equity.\n\n**$12.65.** This also deducts the mandatorily redeemable preferred stock: ($3,100,000 - $550,000 - $400,000) ÷ 170,000 = $12.65. That stock is a liability, so it is already excluded from the $3,100,000 of stockholders' equity. Deducting it again counts it twice.\n\n**$14.76.** This deducts a year of dividends in arrears, $500,000 × 8% = $40,000: ($3,100,000 - $550,000 - $40,000) ÷ 170,000 = $14.76. The stock is noncumulative, so the undeclared Year 2 dividend is lost and is not part of preferred stock equity.\n\n**$15.00.** This is the answer. Preferred stock equity is the call price, 10,000 × $55 = $550,000. Shares outstanding are 180,000 issued - 10,000 in treasury = 170,000. Book value per share is ($3,100,000 - $550,000) ÷ 170,000 = $2,550,000 ÷ 170,000 = $15.00.\n\n**$15.29.** This measures the preferred stock at its $500,000 par: ($3,100,000 - $500,000) ÷ 170,000 = $15.29. Preferred stock equity is what the preferred stockholders would receive, here the $55 call price.",
+      "followups": [
+        "What if the preferred stock were cumulative?",
+        "Why is mandatorily redeemable stock a liability?",
+        "What if the preferred had no call price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00481.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests book value per share when the preferred stock comes in two kinds, one in liabilities and one in equity.\n\nThe idea: book value per share is what each common share would get if the company's net assets were paid out at their book amounts. Everyone with a prior claim comes off first: creditors, and then preferred stockholders.\n\nThe rule:\n\n$$\\text{Book value per share} = \\frac{\\text{Total stockholders' equity} - \\text{Preferred stock equity}}{\\text{Common shares outstanding}}$$\n\nPreferred stock equity is the call price or liquidation value (par if neither applies), plus dividends in arrears on cumulative stock.\n\nKodiak's facts test three parts of that rule:\n\n| Fact | Treatment |\n|---|---|\n| $400,000 of mandatorily redeemable preferred stock | A liability under ASC 480, already outside the $3,100,000 of equity; not deducted again |\n| Callable at $55 | Preferred stock equity uses the call price: 10,000 × $55 = $550,000 |\n| Noncumulative, no Year 2 dividend | No arrears; the skipped dividend is lost |\n\nCommon shares outstanding are 180,000 - 10,000 = 170,000, so book value per share is ($3,100,000 - $550,000) ÷ 170,000 = $15.00. See [Book Value Per Share](/far/equity/stockholders-equity#book-value-per-share).",
+      "followups": [
+        "How are dividends on the redeemable stock reported?",
+        "Would treasury shares ever count in the denominator?",
+        "What if the call price were $60?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00481.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from total stockholders' equity.** $3,100,000. The mandatorily redeemable stock is a liability and is already excluded.\n2. **Measure the preferred stock in equity.** It is callable, so use the call price: 10,000 × $55 = $550,000.\n3. **Check for arrears.** The stock is noncumulative, so the undeclared Year 2 dividend adds nothing.\n4. **Find the common's equity.** $3,100,000 - $550,000 = $2,550,000.\n5. **Count the shares outstanding.** 180,000 issued - 10,000 in treasury = 170,000.\n6. **Divide.** $2,550,000 ÷ 170,000 = $15.00.\n\nBook value per common share is $15.00.\n\nOn the exam, before deducting anything from equity, ask whether it is in equity to begin with. Liabilities, including mandatorily redeemable stock, are already out.",
+      "followups": [
+        "What if Kodiak held no treasury shares?",
+        "How would one year of cumulative arrears change it?",
+        "Does the market price of common affect book value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00481.mcq-explain-choices": 1,
+    "MCQ-FAR-00481.mcq-concept": 1,
+    "MCQ-FAR-00481.mcq-steps": 1
+  }
+}

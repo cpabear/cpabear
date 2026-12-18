@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01483",
+  "hash": "c5bca32f4490",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01483.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $256,000. Internal-use software that fails the recoverability test is written down to fair value, the written-down amount is amortized over the remaining useful life, and the loss is never reversed.\n\n**$256,000.** This is the answer. The carrying amount at December 31, Year 3, is $800,000 - 3 × $100,000 = $500,000. It exceeds the $420,000 of undiscounted cash flows, so the system is impaired and written down to its $320,000 fair value. Year 4 amortization is $320,000 ÷ 5 = $64,000, leaving $256,000.\n\n**$280,000.** This amortizes the new $320,000 basis over the original 8-year life, $40,000 a year. After an impairment, the written-down amount becomes the new cost basis and is spread over the remaining useful life, 5 years.\n\n**$336,000.** This writes the system down to its $420,000 of undiscounted cash flows and then amortizes $84,000 a year. Undiscounted cash flows are only the recoverability screen. Once the system fails it, the loss is measured as carrying amount minus fair value, $180,000.\n\n**$400,000.** This undoes the impairment when fair value rose to $450,000 in Year 4, restoring the carrying amount the system would have had without it: $800,000 - 4 × $100,000. Under ASC 360, an impairment loss on an asset held and used is never reversed, however much its fair value recovers.\n\n| Step | Amount |\n|---|---:|\n| Carrying amount, December 31, Year 3 | $500,000 |\n| Impairment loss ($500,000 - $320,000) | $180,000 |\n| New cost basis | $320,000 |\n| Year 4 amortization ($320,000 ÷ 5) | $64,000 |\n| Carrying amount, December 31, Year 4 | $256,000 |",
+      "followups": [
+        "What if undiscounted cash flows had been $550,000?",
+        "How does this differ from the goodwill impairment test?",
+        "What is Year 5 amortization for the system?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01483.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the impairment model for internal-use software and what happens after a write-down. Internal-use software is a finite-lived asset held and used, so it follows ASC 360, not a special software test.\n\nThe rule has two steps, run only when events suggest the carrying amount may not be recoverable:\n\n1. **Recoverability.** Compare the carrying amount with the undiscounted future cash flows. If the carrying amount is higher, the asset is impaired.\n2. **Measurement.** The loss is the carrying amount minus fair value.\n\nAfter the write-down, fair value becomes the new cost basis, amortized over the remaining useful life. The loss is never reversed.\n\nApplied to Polar: after three years of $100,000 amortization, the carrying amount is $500,000. The undiscounted cash flows of $420,000 do not cover it, so Polar recognizes a $180,000 loss and carries the system at $320,000. Over the 5 remaining years, Year 4 amortization is $64,000, leaving $256,000. The rise in fair value to $450,000 in Year 4 is ignored, because a write-up would reverse the loss.\n\nContrast this with software to be sold, which is tested against net realizable value at every balance sheet date, and with goodwill, which uses a single comparison of a reporting unit's fair value with its carrying amount.\n\nSee [Impairment and Abandonment](/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-and-abandonment).",
+      "followups": [
+        "What happens if a project is abandoned before completion?",
+        "Which events trigger the recoverability test?",
+        "Is the impairment loss reported in operating income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01483.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount before the test.** $800,000 ÷ 8 = $100,000 a year; after three years, $800,000 - $300,000 = $500,000.\n2. **Test recoverability.** $500,000 is more than the $420,000 of undiscounted cash flows, so the system is impaired.\n3. **Measure the loss.** $500,000 - $320,000 fair value = $180,000. The new cost basis is $320,000.\n4. **Amortize the new basis.** $320,000 ÷ 5 remaining years = $64,000 for Year 4.\n5. **Ignore the recovery.** The Year 4 fair value of $450,000 does not reverse the loss.\n6. **Compute the year-end carrying amount.** $320,000 - $64,000 = $256,000.\n\nThe carrying amount at December 31, Year 4, is $256,000. On the exam, use undiscounted cash flows only to decide whether there is a loss, and fair value to measure it.",
+      "followups": [
+        "What would the loss be with a $480,000 fair value?",
+        "How is the Year 3 write-down recorded?",
+        "Does Year 3 amortization come before the impairment test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01483.mcq-explain-choices": 1,
+    "MCQ-BAR-01483.mcq-concept": 1,
+    "MCQ-BAR-01483.mcq-steps": 1
+  }
+}

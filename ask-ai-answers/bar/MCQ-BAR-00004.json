@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00004",
+  "hash": "96f9a95817be",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00004.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.00. The quick ratio counts only cash, short-term investments, and net receivables, and divides them by all current liabilities, including the current portion of long-term debt.\n\n**0.80.** This leaves out the $30,000 of short-term investments: ($45,000 + $75,000) ÷ $150,000 = 0.80. Marketable securities can be sold quickly for cash, so they are quick assets.\n\n**1.00.** This is the answer. Quick assets are $45,000 + $30,000 + $75,000 = $150,000. Current liabilities are $90,000 + $30,000 + $30,000 = $150,000. $150,000 ÷ $150,000 = 1.00.\n\n**1.07.** This adds the $10,000 of prepaid insurance: $160,000 ÷ $150,000 = 1.07. A prepaid item will be used up, not turned into cash, so the quick ratio leaves it out, along with inventory.\n\n**1.25.** This drops the $30,000 current portion of long-term debt from the denominator: $150,000 ÷ $120,000 = 1.25. Principal due within the next year is a current liability.\n\nThe $170,000 of long-term debt, less current portion, is there to distract. It is due after the next year, so it is not a current liability and has no place in a liquidity ratio. The $120,000 of inventory is a current asset, but only the current ratio counts it.",
+      "followups": [
+        "What is Panda's current ratio at December 31, Year 2?",
+        "Why does the quick ratio leave out inventory?",
+        "Which ratios would use the long-term debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00004.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the quick (acid-test) ratio, the middle of the chapter's three liquidity ratios.\n\nThe idea: liquidity is the ability to pay short-term obligations as they come due. The current ratio counts every current asset, but some current assets take time to become cash, and some never will. Inventory must be sold and then collected; prepaid insurance will simply be used up. The quick ratio keeps only the assets that are cash or close to it.\n\nThe rule: Quick ratio = (Cash + Short-term investments + Net receivables) ÷ Current liabilities.\n\n| Ratio | Numerator for Panda | Result |\n|---|---|---:|\n| Current ratio | All current assets, $280,000 | 1.87 |\n| Quick ratio | $45,000 + $30,000 + $75,000 = $150,000 | 1.00 |\n\nThe denominator is the same for both: accounts payable of $90,000, accrued liabilities of $30,000, and the $30,000 current portion of long-term debt, $150,000 in all. The rest of the long-term debt is not current.\n\nSo the quick ratio is $150,000 ÷ $150,000 = 1.00, the answer. The comparison shows why analysts use it: a current ratio of 1.87 looks comfortable, but $130,000 of the current assets behind it is inventory and prepaid insurance. Strip those out, and Panda has just enough quick assets to cover its current liabilities. See [Liquidity Ratios](/bar/business-analysis-historical/financial-statement-analysis#liquidity-ratios).",
+      "followups": [
+        "When is the cash ratio more useful than the quick ratio?",
+        "Why is the current portion of debt a current liability?",
+        "Can a current ratio above 1.0 still signal trouble?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00004.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the quick assets.** Cash $45,000, short-term investments $30,000, and net accounts receivable $75,000.\n2. **Add them.** $45,000 + $30,000 + $75,000 = $150,000.\n3. **Leave out the other current assets.** Inventory ($120,000) and prepaid insurance ($10,000) are not quick.\n4. **Pick out the current liabilities.** Accounts payable $90,000, accrued liabilities $30,000, and the current portion of long-term debt $30,000.\n5. **Add them.** $90,000 + $30,000 + $30,000 = $150,000. The $170,000 of long-term debt, less current portion, is noncurrent and stays out.\n6. **Divide.** $150,000 ÷ $150,000 = 1.00.\n\nThe answer is 1.00.\n\nOn the exam, sort a list like this into four piles before you compute: quick assets, other current assets, current liabilities, and noncurrent items. Each wrong choice moves one item into the wrong pile.",
+      "followups": [
+        "Would a cash equivalent count as a quick asset?",
+        "Why does the quick ratio use net receivables?",
+        "How would paying the accrued liabilities change this ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00004.mcq-explain-choices": 1,
+    "MCQ-BAR-00004.mcq-concept": 1,
+    "MCQ-BAR-00004.mcq-steps": 1
+  }
+}

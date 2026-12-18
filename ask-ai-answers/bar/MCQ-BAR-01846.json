@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01846",
+  "hash": "7165f68aa32a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01846.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200,000; $300,000. The capital outlay expenditure follows the work performed and billed, and the retained percentage is part of the cost and a liability until the county pays it.\n\n**$1,080,000; $180,000.** This treats the 10% retainage as a reduction of the cost, leaving it out of both the expenditure and the liability. But the $120,000 withheld is part of the cost of work already done, and the county still owes it, payable once the station is accepted.\n\n**$1,200,000; $180,000.** The expenditure includes the retainage, but the liability leaves it out. Of the $1,080,000 due, $900,000 was paid, leaving $180,000 of contracts payable, but the $120,000 withheld is also owed, as contracts payable (retained percentage).\n\n**$1,200,000; $300,000.** This is the answer. The full $1,200,000 billed is the expenditure. Contracts payable are $1,080,000 due - $900,000 paid = $180,000, plus the $120,000 retained, for $300,000.\n\n**$2,500,000; $1,600,000.** This treats signing the contract as incurring the liability: $2,500,000 of expenditure and $2,500,000 - $900,000 = $1,600,000 owed. But signing creates only an encumbrance, a budgetary commitment. Work not yet performed is neither an expenditure nor a liability.\n\nThe billing entry:\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 1,200,000\nCr. Contracts Payable[l] 1,080,000\nCr. Contracts Payable (Retained Percentage)[l] 120,000\n```\n\nThe $1,300,000 of the contract not yet performed stays an encumbrance at year-end.",
+      "followups": [
+        "How does the government-wide statement report the $1,200,000?",
+        "What entry records paying the retainage after acceptance?",
+        "What happens to the encumbrance when the contractor bills?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01846.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a construction contract becomes an expenditure, and how a retained percentage is reported.\n\nThe idea: a construction contract commits the government to pay for work that has not been done yet. The fund recognizes the cost as the work happens, because that is when it owes the contractor. Retainage is money the government holds back from each bill until the job is finished and accepted; it delays the payment, not the cost.\n\nThe rule: signing a contract creates no expenditure; the government records an encumbrance for the contract amount. As the contractor performs and bills, the fund records a capital outlay expenditure for the full billing and reverses that much of the encumbrance. The amount withheld is a liability, contracts payable (retained percentage), paid from current resources once the work is accepted.\n\nApplied here: billings of $1,200,000 are the Year 2 expenditure. The county withheld 10%, or $120,000, so $1,080,000 was due, and $900,000 of that was paid. At year-end, Grizzly owes $180,000 of contracts payable and $120,000 of retained percentage, $300,000 in all. The other $1,300,000 of the contract remains an encumbrance. Government-wide, the $1,200,000 is construction in progress, not an expense.\n\nSee [Construction Contracts and Retained Percentages](/bar/governmental-transactions-and-items/expenditures-and-expenses#construction-contracts-and-retained-percentages).",
+      "followups": [
+        "When does the county pay the retained percentage?",
+        "How would a 5% retainage change the answer?",
+        "Why isn't the encumbrance a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01846.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **The expenditure equals the work billed.** $1,200,000, including the retainage.\n2. **Compute the retainage.** $1,200,000 × 10% = $120,000.\n3. **Compute the amount due now.** $1,200,000 - $120,000 = $1,080,000.\n4. **Subtract payments.** $1,080,000 - $900,000 = $180,000 of contracts payable.\n5. **Add the retainage liability.** $180,000 + $120,000 = $300,000 of total contracts payable.\n6. **Leave the rest as an encumbrance.** $2,500,000 - $1,200,000 = $1,300,000 is neither an expenditure nor a liability.\n\nThe answer is $1,200,000; $300,000. On the exam, record the full billing first, then split the credit between the amount due and the amount retained.",
+      "followups": [
+        "What entry records the $900,000 of payments?",
+        "What if the contract withheld 5% instead?",
+        "How is the fire station reported government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01846.mcq-explain-choices": 1,
+    "MCQ-BAR-01846.mcq-concept": 1,
+    "MCQ-BAR-01846.mcq-steps": 1
+  }
+}

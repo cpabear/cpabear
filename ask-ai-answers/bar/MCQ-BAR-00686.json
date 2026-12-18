@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00686",
+  "hash": "0523b54565bf",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00686.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $115,500. The lower of cost and net realizable value test is applied in dollars, Panda's functional currency: cost at the historical rate, $120,000, against NRV at the current rate, $115,500.\n\n**$103,950.** This subtracts the normal profit from NRV first: (MXN 2,100,000 - MXN 210,000) × $0.055 = MXN 1,890,000 × $0.055 = $103,950. That floor belonged to the old lower of cost or market rule. Inventory measured at the lower of cost and NRV is compared with NRV itself, with no margin deducted, so the normal profit is there to distract.\n\n**$110,000.** This remeasures the cost at the current rate, MXN 2,000,000 × $0.055, as if inventory were monetary. Cost is a historical price and keeps the $0.060 rate from when the goods were bought. Only NRV, a current price, takes the current rate.\n\n**$115,500.** This is the answer. Dollar cost: MXN 2,000,000 × $0.060 = $120,000. Dollar NRV: MXN 2,100,000 × $0.055 = $115,500. NRV is lower, so the inventory is written down by $4,500 to $115,500, and the loss goes to remeasured net income.\n\n**$120,000.** This runs the test in pesos, where NRV of MXN 2,100,000 is above cost of MXN 2,000,000 and no write-down is needed, and then remeasures cost at the historical rate. The test belongs in the functional currency, and in dollars NRV is below cost.\n\nThe $0.057 average rate is not used either: it is for revenues and most expenses.",
+      "followups": [
+        "What if NRV were MXN 2,300,000 instead?",
+        "Can a write-down in pesos be reversed in dollars?",
+        "Where does the $4,500 write-down appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00686.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the temporal method treats an asset whose carrying amount can be a current price.\n\nThe idea: the temporal method remeasures each nonmonetary item at the rate on the date of the price it is carried at. Inventory's cost is a historical price, so it takes the rate when the goods were bought. Net realizable value is today's price, so it takes today's rate. And because remeasurement shows what Panda would have reported in dollar books, the lower of cost and NRV test is run on those dollar amounts, in the functional currency, not in pesos.\n\n| Measure | Pesos | Rate | Dollars |\n|---|--:|---|--:|\n| Cost | MXN 2,000,000 | $0.060 historical | $120,000 |\n| Net realizable value | 2,100,000 | $0.055 current | 115,500 |\n\nIn pesos, NRV is above cost and nothing happens. In dollars, the peso has fallen since the goods were bought, and NRV is $4,500 below cost. So Panda writes the inventory down in its remeasured statements:\n\n```journal\nDec 31, Year 3\nDr. Loss on inventory write-down[lo] 4,500\nCr. Inventory[a] 4,500\n```\n\nThe reverse can happen too: a write-down in the peso books may have to be reversed in dollars if dollar NRV still exceeds dollar cost. Here the inventory is reported at $115,500. See [Assets Carried at Current Value](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#assets-carried-at-current-value).",
+      "followups": [
+        "How are equity securities at fair value remeasured?",
+        "Why isn't the normal profit subtracted from NRV?",
+        "What if the peso had strengthened since the purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00686.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the method.** Panda's functional currency is the dollar, so it is remeasured, and the lower of cost and NRV test is applied in dollars.\n2. **Remeasure cost at the historical rate.** MXN 2,000,000 × $0.060 = $120,000.\n3. **Remeasure NRV at the current rate.** NRV is a price at the balance sheet date: MXN 2,100,000 × $0.055 = $115,500.\n4. **Compare.** $115,500 is below $120,000, so write the inventory down by $120,000 - $115,500 = $4,500.\n5. **Report the lower amount.** Inventory is $115,500, and the $4,500 loss goes to remeasured net income.\n\nThe answer is $115,500.\n\nOn the exam, leave out what the test does not use: the normal profit, a leftover from lower of cost or market, and the average rate.",
+      "followups": [
+        "What if the inventory had cost MXN 1,900,000?",
+        "Does the $4,500 loss go to OCI or net income?",
+        "Why does NRV take the current rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00686.mcq-explain-choices": 1,
+    "MCQ-BAR-00686.mcq-concept": 1,
+    "MCQ-BAR-00686.mcq-steps": 1
+  }
+}

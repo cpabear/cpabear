@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01479",
+  "hash": "c4c19384d7c6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01479.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is May 1 to November 1. Internal-use software is capitalized from the point at which the preliminary project stage is complete and management commits to funding a project it judges probable of completion, until the software is ready for its intended use.\n\n**February 28 to November 1.** February 28 ends the preliminary project stage, when Grizzly chose its technology and vendor. That is only one of the two conditions. Capitalization also needs management with the relevant authority to commit to funding the project and to believe completion is probable, which did not happen until May 1. Costs between February 28 and May 1 are expensed.\n\n**May 1 to November 1.** This is the answer. On May 1 both starting conditions were met. On November 1 all substantial testing was complete and the system was ready for its intended use, which is when capitalization stops.\n\n**May 1 to December 1.** This runs capitalization to the date the system was placed in service. The stopping point is readiness for intended use, not the in-service date. Costs in November, such as training or data conversion, are expensed, and amortization begins on November 1 even though the system is not yet in use.\n\n**August 31 to November 1.** A working model is the milestone that establishes technological feasibility for software to be sold under ASC 985-20. Internal-use software does not wait for technological feasibility, so the coding from May through August is capitalized.\n\n| Milestone | Date | Effect |\n|---|---|---|\n| Preliminary stage complete | February 28 | Needed, but not enough |\n| Funding commitment, completion probable | May 1 | Capitalization starts |\n| Ready for intended use | November 1 | Capitalization stops, amortization starts |\n| Placed in service | December 1 | No effect |",
+      "followups": [
+        "When does Grizzly start amortizing the budgeting system?",
+        "Which activities belong to the application development stage?",
+        "How would the dates differ for software to be sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01479.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the timing rule for internal-use software. A project starts as an idea, becomes an asset once the company is committed to building it, and stops adding to the asset once it works.\n\nASC 350-40 divides the project into three stages:\n\n1. **Preliminary project stage:** conceptual formulation, evaluating alternatives, choosing the technology, selecting vendors. Expensed.\n2. **Application development stage:** designing the chosen path, coding, installing hardware, and testing, including parallel processing. Qualifying costs are capitalized.\n3. **Post-implementation and operation stage:** training, maintenance, minor bug fixes. Expensed.\n\nCapitalization begins when two things are true: the preliminary project stage is complete, and management with the relevant authority commits to funding the project and believes it is probable the project will be completed and the software used as intended. It stops when the software is substantially complete and ready for its intended use, meaning all substantial testing is done.\n\nFor Grizzly, the preliminary stage ended February 28, but the funding commitment came on May 1, so that is the start. All substantial testing ended November 1, so that is the end. The working model does not matter, because technological feasibility is the ASC 985-20 milestone, and the December 1 in-service date does not matter, because readiness, not use, ends capitalization.\n\nSee [The Three Stages](/bar/technical-accounting-assets-and-revenue/internally-developed-software#the-three-stages).",
+      "followups": [
+        "Is parallel processing part of application development?",
+        "What happens to costs if management never commits funding?",
+        "Does ASU 2025-06 change when capitalization starts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01479.mcq-explain-choices": 1,
+    "MCQ-BAR-01479.mcq-concept": 1
+  }
+}

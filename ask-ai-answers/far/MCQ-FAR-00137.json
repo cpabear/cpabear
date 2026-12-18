@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00137",
+  "hash": "413af8cd3b5b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00137.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,030,000. Restate beginning retained earnings for the error, then add net income and subtract both dividends.\n\n**$1,030,000.** This is the answer. The Year 1 error correction, net of tax, is $40,000 × (1 - 25%) = $30,000, so restated beginning retained earnings is $900,000 - $30,000 = $870,000. Then $870,000 + $300,000 - $60,000 - $80,000 = $1,030,000.\n\n**$1,042,000.** This adds the $12,000 of OCI: $1,030,000 + $12,000. OCI accumulates in AOCI, a separate component of equity, never in retained earnings.\n\n**$1,060,000.** This leaves out the prior period adjustment: $1,030,000 + $30,000. A material error in Year 1 is corrected by restating beginning retained earnings, net of tax.\n\n**$1,090,000.** This leaves out the cash dividend because it was unpaid at year-end: $1,030,000 + $60,000. Retained earnings decreases when a dividend is declared; paying it in January, Year 3, only settles dividends payable.\n\nThe two-for-one stock split is there to distract. It changes only the par value and the number of shares, so it has no effect on retained earnings.",
+      "followups": [
+        "Why is the error corrected net of tax?",
+        "How is the prior period adjustment shown in the statement?",
+        "What would a large stock dividend take from retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00137.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the retained earnings column, which works as its own mini-statement: ending retained earnings equals beginning retained earnings, plus or minus prior period adjustments, plus net income, less dividends declared. Each piece has a rule:\n\n- **Prior period adjustment.** A material error in an earlier year is corrected by restating the beginning balance, net of tax, not through current net income. The column shows the balance as previously reported, the adjustment, and the restated balance.\n- **Dividends.** Retained earnings falls when a dividend is declared, whether or not it has been paid. A stock dividend also reduces retained earnings, by the amount it is recorded at.\n- **What stays out.** OCI goes to the AOCI column, and a stock split moves no amounts at all.\n\nFor Panda:\n\n| Retained earnings reconciliation | Amount |\n|---|---:|\n| Beginning, as previously reported | $900,000 |\n| Prior period adjustment, net of $10,000 tax | (30,000) |\n| Beginning, as restated | 870,000 |\n| Add: Net income | 300,000 |\n| Less: Cash dividend declared | (60,000) |\n| Less: Stock dividend | (80,000) |\n| Ending retained earnings | $1,030,000 |\n\nThat is why Panda reports $1,030,000. See [The Retained Earnings Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#the-retained-earnings-column).",
+      "followups": [
+        "Which column does the $12,000 of OCI change instead?",
+        "Why does omitted depreciation reduce retained earnings?",
+        "How would the correction look in comparative statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00137.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Correct the beginning balance.** The $40,000 of missed depreciation overstated Year 1 income. Net of tax: $40,000 × (1 - 25%) = $30,000. Restated beginning retained earnings: $900,000 - $30,000 = $870,000.\n2. **Add net income.** $870,000 + $300,000 = $1,170,000.\n3. **Subtract the cash dividend declared.** It was declared in December, so it counts even though it is paid in Year 3: $1,170,000 - $60,000 = $1,110,000.\n4. **Subtract the stock dividend.** It is recorded at fair value: $1,110,000 - $80,000 = $1,030,000.\n5. **Leave out OCI and the split.** The $12,000 of OCI goes to AOCI, and the split moves no amounts.\n\nRetained earnings at December 31, Year 2, is $1,030,000.\n\nOn the exam, remember that a stock dividend changes retained earnings and a stock split does not; questions often include both to test the difference.",
+      "followups": [
+        "What if Year 1 depreciation had been overstated instead?",
+        "Is the unpaid $60,000 dividend a liability at year-end?",
+        "How would a 30% tax rate change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00137.mcq-explain-choices": 1,
+    "MCQ-FAR-00137.mcq-concept": 1,
+    "MCQ-FAR-00137.mcq-steps": 1
+  }
+}

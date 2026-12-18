@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01349",
+  "hash": "31b56176684b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01349.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is fewer warranty claims from more consistent products. A cost-benefit analysis prices what it reasonably can and describes the rest, and only this effect has a history Panda can price.\n\n**Fewer warranty claims.** This is the answer. Panda has ten years of claim records, so it can estimate how often its products fail under warranty and what each claim costs, then estimate how much the line's more consistent products would save. That saving can go into the cash flow table like the labor savings, after tax.\n\n**Lower morale.** Morale is a real effect of job cuts, and it may show up later in turnover or productivity, but there is no reliable way to turn it into a dollar amount now. Panda should describe it rather than invent a number.\n\n**Damage to community standing.** Harm to the company's reputation is real but cannot be priced with any confidence. It belongs in the written discussion of the decision.\n\n**Greater cybersecurity risk.** Connected equipment does add exposure to cyberattacks, but Panda has no loss history to base an estimate on. Like morale and reputation, it is described and weighed.\n\nTo weigh the effects it cannot price, Panda can turn the NPV into an annual amount: the NPV divided by the annuity factor gives the yearly after-tax figure, and dividing that by (1 - tax rate) gives it before tax. If the line has a positive NPV, the unpriced costs would have to exceed that annual amount to reverse the decision, a threshold management can judge even without pricing each one.",
+      "followups": [
+        "How do I turn an NPV into an annual amount?",
+        "What if the project's NPV is negative?",
+        "Why gross up the annual amount for tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01349.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a cost-benefit analysis handles effects that are real but hard to price. The idea: a cash flow table can only hold numbers, but some consequences of a decision, such as morale or reputation, do not come with reliable numbers. Inventing them would make the analysis look precise while hiding guesses.\n\nThe rule from the chapter: quantify what you reasonably can, and describe the rest. An effect can be quantified when there is a sound basis for the estimate, such as a history of costs. The rest is weighed by turning the NPV into an annual amount (NPV ÷ annuity factor, then ÷ (1 - tax rate) for a pretax figure) and asking whether the unpriced effects are plausibly worth more than that each year.\n\nApplied to Panda: its ten years of warranty records give a basis for estimating how many fewer claims the line's more consistent products would bring and what they would save, so that effect moves into the cash flows. Lower morale, damage to community standing, and cybersecurity risk have no such history, so they stay in the written discussion. Management then compares them with the annual threshold rather than trying to price each one.\n\nSee [Intangible and Nonfinancial Factors](/bar/business-analysis-prospective/planning-techniques#intangible-and-nonfinancial-factors) for Bear Co.'s threshold of about $39,000 a year.",
+      "followups": [
+        "How did the chapter get Bear Co.'s $39,000 threshold?",
+        "Which benefits of automation are hard to price?",
+        "Should dependence on one service vendor count as a cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01349.mcq-explain-choices": 1,
+    "MCQ-BAR-01349.mcq-concept": 1
+  }
+}

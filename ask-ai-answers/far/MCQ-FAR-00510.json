@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00510",
+  "hash": "9a0420e58581",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00510.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. The bonus is variable consideration with only two possible outcomes, so Grizzly estimates it at the most likely amount, the full $50,000, and the constraint does not limit it. The sales tax is excluded.\n\n**$400,000.** This leaves the bonus out entirely. Variable consideration is included in the transaction price to the extent it is probable that a significant reversal of revenue will not occur, and Grizzly has concluded that including the bonus passes that constraint.\n\n**$440,000.** This is the expected value: $400,000 + 80% × $50,000 = $440,000. Expected value suits a large number of similar contracts with a range of outcomes. A bonus that is earned in full or not at all has only two outcomes, and $40,000 is an amount Grizzly can never actually receive. The most likely amount, $50,000, predicts the consideration better.\n\n**$450,000.** This is the answer: $400,000 + $50,000. An 80% chance makes earning the bonus the most likely outcome.\n\n**$474,000.** This also includes the $24,000 of sales tax. The transaction price excludes amounts collected for third parties. Grizzly collects the tax for the state, so it is a liability, not revenue.",
+      "followups": [
+        "What if Grizzly estimated only a 40% chance?",
+        "When does the expected value method work better?",
+        "What happens if the bonus estimate changes later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00510.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The **transaction price** is the consideration Grizzly expects to be entitled to, which is not always the price written in the contract. Two adjustments matter here.\n\nFirst, **variable consideration** such as a bonus is estimated with whichever method better predicts the amount:\n\n| Method | Best for |\n|---|---|\n| Expected value (probability-weighted amount) | A large number of contracts with similar characteristics |\n| Most likely amount | Only two possible outcomes, such as a bonus earned or not |\n\nThe estimate is then subject to the **constraint**: it is included only to the extent it is probable that a significant reversal of cumulative revenue will not occur when the uncertainty is resolved.\n\nSecond, the transaction price **excludes amounts collected for third parties**, such as sales taxes, which Grizzly owes to the state.\n\nGrizzly's bonus is all or nothing, so the most likely amount applies. With an 80% chance of earning it, the most likely outcome is the full $50,000, and Grizzly has concluded the constraint does not limit it. The $24,000 of sales tax is left out. The transaction price is $400,000 + $50,000 = $450,000. See [Variable Consideration](/far/special-topics-and-transactions/revenue-recognition#variable-consideration).",
+      "followups": [
+        "Is the constraint reassessed at each reporting date?",
+        "How would a late-delivery penalty be treated?",
+        "Where is the sales tax collected reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00510.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the fixed price.** $400,000.\n2. **Identify the variable consideration.** The $50,000 bonus depends on delivery by June 30, Year 1.\n3. **Pick the estimation method.** The bonus is earned in full or not at all, two outcomes, so use the most likely amount.\n4. **Estimate it.** An 80% chance makes earning it the most likely outcome: $50,000.\n5. **Apply the constraint.** Grizzly concluded that including the bonus will not lead to a significant reversal, so all $50,000 stays in.\n6. **Remove third-party amounts.** The $24,000 of sales tax belongs to the state, so it is excluded.\n7. **Add.** $400,000 + $50,000 = $450,000.\n\nOn the exam, \"earned in full or not at all\" points to the most likely amount. The probability only tells you which outcome is more likely; multiplying the bonus by it gives the expected value, the wrong method here.",
+      "followups": [
+        "What would the price be under the expected value method?",
+        "What if the constraint were not met?",
+        "How is a changed transaction price allocated later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00510.mcq-explain-choices": 1,
+    "MCQ-FAR-00510.mcq-concept": 1,
+    "MCQ-FAR-00510.mcq-steps": 1
+  }
+}

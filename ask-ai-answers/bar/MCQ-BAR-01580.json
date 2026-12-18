@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01580",
+  "hash": "d7bff5a6b4d2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01580.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $63,000 debit. Selling part of a subsidiary while keeping control is an equity transaction: no gain or loss in net income and no release of the CTA, but the NCI's share of the CTA is reattributed to it.\n\n**$0; $63,000 debit.** This is the answer. There is no gain, because Bear keeps control. Of the $90,000 debit CTA, the new noncontrolling interest's 30%, or $27,000, is reattributed from Bear's AOCI to the NCI, with the offset in APIC. Bear's AOCI keeps $90,000 - $27,000 = $63,000.\n\n**$0; $90,000 debit.** The net income part is right, but this leaves the whole CTA in Bear's AOCI. After the sale, outside investors own 30% of Kodiak and bear 30% of its exchange rate effects. Bear's AOCI holds only Bear's share.\n\n**$13,000 gain; $63,000 debit.** This treats the sale like a partial sale of an equity method investment: $400,000 - $360,000 - $27,000 = $13,000, with 30% of the CTA released. That pro rata release applies to equity method investments, not to a subsidiary Bear still controls.\n\n**$40,000 gain; $90,000 debit.** This reports the $40,000 excess of the price over 30% of the carrying amount ($400,000 - $360,000) as a gain. While Bear keeps control, that excess goes to APIC, not to net income.\n\n| Event | Gain or loss in net income | CTA released |\n|---|---|---|\n| Partial sale, control kept | None | None; a pro rata share moves to the NCI |\n| Loss of control | Yes | All of it |\n| Partial sale of an equity method investment | Yes | A pro rata share |",
+      "followups": [
+        "What if Bear had sold 60% and lost control?",
+        "What journal entries record this partial sale?",
+        "Would a dividend from Kodiak release any of the CTA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01580.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens to the cumulative translation adjustment when a parent sells part of a foreign subsidiary but keeps control.\n\nThe idea in plain English: the CTA stays in AOCI until the exchange effect is realized, which happens only when Bear gives up the foreign operation through a sale, a loss of control, or a liquidation. Selling 30% while keeping control only reshuffles ownership among the consolidated group's owners, so nothing is realized. But the new outside owners now bear part of the exchange effect, so part of the CTA becomes theirs.\n\nThe rule: a partial sale of a subsidiary that keeps control is an equity transaction, with no gain or loss in net income, and none of the CTA is released. A pro rata share of the CTA moves from the parent's AOCI to the NCI, with the offset in APIC. By contrast, losing control releases all of the CTA, even if an equity method interest remains.\n\nApplied here: Bear sold 30% and kept control, so net income shows no gain. The NCI is recognized at 30% of the $1,200,000 carrying amount, $360,000, and the $40,000 excess of the $400,000 price goes to APIC. Then 30% of the $90,000 debit CTA, $27,000, is reattributed to the NCI, reducing the APIC increase to a net $13,000 and leaving a $63,000 debit in Bear's AOCI.\n\nSee [Releasing the Cumulative Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#releasing-the-cumulative-translation-adjustment).",
+      "followups": [
+        "What if Bear sold all of Kodiak instead?",
+        "How would a credit CTA change the reattribution entry?",
+        "How is a released CTA shown in OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01580.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check control.** Bear sold 30% and keeps control, so the sale is an equity transaction: no gain in net income.\n2. **Measure the new NCI.** 30% × $1,200,000 = $360,000.\n3. **Send the excess to APIC.** $400,000 - $360,000 = $40,000.\n4. **Reattribute the NCI's share of the CTA.** 30% × $90,000 = $27,000 moves from Bear's AOCI to the NCI, with the offset in APIC.\n5. **Find Bear's remaining CTA.** $90,000 - $27,000 = $63,000 debit.\n6. **Note the net APIC effect.** $40,000 - $27,000 = $13,000 increase.\n\nThe answer is $0; $63,000 debit. On the exam, ask first whether control was kept, lost, or never there; that one question decides how much of the CTA is released.",
+      "followups": [
+        "What journal entry reattributes the $27,000?",
+        "What if Bear kept only 40% after the sale?",
+        "Does the euro rate on July 1 matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01580.mcq-explain-choices": 1,
+    "MCQ-BAR-01580.mcq-concept": 1,
+    "MCQ-BAR-01580.mcq-steps": 1
+  }
+}

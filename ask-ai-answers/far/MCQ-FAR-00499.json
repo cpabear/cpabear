@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00499",
+  "hash": "7ec42148dfb3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00499.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $32,500. After the loss is allocated, Panda has a $4,000 debit balance it cannot pay, so Bear and Polar absorb it in their relative profit-and-loss ratio, 50:30, or 5:3.\n\n**$18,000.** This distributes the cash in Polar's 30% profit-and-loss ratio: 30% × $60,000 = $18,000. After gains and losses are allocated, cash is distributed according to the capital balances.\n\n**$32,000.** This splits Panda's $4,000 deficiency equally, $2,000 each: $34,000 - $2,000 = $32,000. The remaining partners absorb a deficiency in their relative profit-and-loss ratio, 5:3, not equally.\n\n**$32,500.** This is the answer. The $120,000 loss ($200,000 - $80,000) is allocated 50:30:20, and Polar's 30% is $36,000, leaving Polar $70,000 - $36,000 = $34,000. Polar then absorbs three-eighths of Panda's $4,000 deficiency, $1,500: $34,000 - $1,500 = $32,500.\n\n**$34,000.** This ignores Panda's deficiency and pays Polar its balance after the loss. Panda cannot pay its $4,000 debit balance, and the $60,000 of cash is not enough to pay Bear's $30,000 and Polar's $34,000 in full, so Bear and Polar must absorb the shortfall.\n\n| Partner | Capital before | Loss | Balance | Panda's deficiency | Cash received |\n|---|---:|---:|---:|---:|---:|\n| Bear | $90,000 | ($60,000) | $30,000 | ($2,500) | $27,500 |\n| Polar | 70,000 | (36,000) | 34,000 | (1,500) | 32,500 |\n| Panda | 20,000 | (24,000) | (4,000) | 4,000 | 0 |\n| Total | $180,000 | ($120,000) | $60,000 | $0 | $60,000 |",
+      "followups": [
+        "What if Panda could pay its $4,000 deficiency?",
+        "What entry records Bear and Polar absorbing the deficiency?",
+        "Why use 5:3 instead of the 50:30:20 ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00499.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests capital deficiencies in a liquidation.\n\nA **capital deficiency** is a debit balance in a partner's capital account after realization losses are allocated. The partner owes that amount to the partnership, and there are two possible outcomes:\n\n- **The partner pays.** It contributes cash to bring its account to zero, and the extra cash goes to the other partners.\n- **The partner cannot pay.** The other partners absorb the deficiency in their **relative profit-and-loss ratio**, their shares compared only with each other.\n\nPanda is insolvent, so the second rule applies. Bear's 50 and Polar's 30 become 50:30, or 5:3: Bear absorbs 5/8 and Polar 3/8.\n\nFor Kodiak:\n\n1. The loss is $200,000 - $80,000 = $120,000, allocated 50:30:20: Bear $60,000, Polar $36,000, Panda $24,000.\n2. The balances become Bear $30,000, Polar $34,000, and Panda ($4,000).\n3. Bear absorbs $4,000 × 5/8 = $2,500 of Panda's deficiency, and Polar $4,000 × 3/8 = $1,500.\n\n```journal\nDr. Bear, Capital[e] 2,500\nDr. Polar, Capital[e] 1,500\nCr. Panda, Capital[e] 4,000\n```\n\nThe $60,000 of cash ($20,000 + $80,000 - $40,000) is then paid out by the final balances: Bear $27,500 and Polar $32,500. See [Capital Deficiencies](/far/equity/partnerships#capital-deficiencies).",
+      "followups": [
+        "Why isn't the deficiency split by capital balances?",
+        "How do safe payments plan for a possible deficiency?",
+        "What if the partners shared profits 40:40:20?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00499.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the loss on realization.** $200,000 - $80,000 = $120,000.\n2. **Allocate it 50:30:20.** Bear $60,000, Polar $36,000, Panda $24,000.\n3. **Update the balances.** Bear $90,000 - $60,000 = $30,000. Polar $70,000 - $36,000 = $34,000. Panda $20,000 - $24,000 = -$4,000, a deficiency.\n4. **Find the cash available.** $20,000 + $80,000 - $40,000 of liabilities = $60,000.\n5. **Absorb Panda's deficiency in the relative ratio, 5:3.** Bear $4,000 × 5/8 = $2,500. Polar $4,000 × 3/8 = $1,500.\n6. **Compute the final balances.** Bear $30,000 - $2,500 = $27,500. Polar $34,000 - $1,500 = $32,500. Panda $0.\n7. **Check.** $27,500 + $32,500 = $60,000, the cash available.\n\nPolar receives $32,500.\n\nOn the exam, when one partner drops out of the sharing, rebuild the ratio from the remaining partners' numbers: 50 and 30 become 5/8 and 3/8.",
+      "followups": [
+        "What would Bear receive if Panda paid in full?",
+        "What if the assets sold for only $50,000?",
+        "What happens to Panda's capital account afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00499.mcq-explain-choices": 1,
+    "MCQ-FAR-00499.mcq-concept": 1,
+    "MCQ-FAR-00499.mcq-steps": 1
+  }
+}

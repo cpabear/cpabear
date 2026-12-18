@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01128",
+  "hash": "de28bdbfa1b8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01128.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $180,000. Land being developed qualifies for interest capitalization, but the interest on the land expenditures becomes part of the building the development produces, not of the land.\n\n**$0; $108,000.** This computes interest only on the $1,200,000 of plant expenditures: $1,200,000 × 9%. Land qualifies while activities to develop it are in progress, so the $800,000 spent on the land belongs in WAAE.\n\n**$0; $180,000.** This is the answer. Avoidable interest is $2,000,000 × 9% = $180,000, below the $225,000 actually incurred, and all of it goes to the plant.\n\n**$0; $225,000.** This capitalizes all the interest on the $2,500,000 loan. Only avoidable interest, the rate times WAAE, is capitalized. The other $45,000 is interest expense.\n\n**$72,000; $108,000.** This splits the interest between the two assets: $800,000 × 9% to the land and $1,200,000 × 9% to the plant. The total is right, but when land is prepared for a building, the interest on the land expenditures is part of the cost of the building.\n\nTwo other facts do not change the answer. WAAE of $2,000,000 is below the $2,500,000 loan, so the 9% specific rate applies to all of it. And Kodiak's move-in date of February 1, Year 3, is irrelevant, because capitalization ends when the plant is substantially complete and ready for use, on December 31, Year 2.",
+      "followups": [
+        "What if Kodiak held the land for investment instead?",
+        "Why does the interest go to the plant, not the land?",
+        "What if the plant were ready in October instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01128.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where interest on land goes during development. Land sitting idle is not a qualifying asset, because nothing is being done to get it ready. Once a company starts developing land for a particular use, the money tied up in the land is part of the project, so interest on it can be capitalized. Because land is never depreciated, the interest is attached to the asset that will be: the structure being built.\n\nThe rule: land qualifies only while it is being developed. When land is being prepared for a building, the interest on the land expenditures becomes part of the cost of the building, not of the land. Capitalization runs from the time expenditures, development activities, and interest cost are all present until the asset is substantially complete and ready for use.\n\nFor Kodiak, all three conditions were met on January 1, Year 2, and the plant was ready on December 31. WAAE includes both the land ($800,000) and the plant ($1,200,000), so avoidable interest is $2,000,000 × 9% = $180,000. That is below the $225,000 Kodiak incurred, so $180,000 is capitalized, all of it as part of the plant, and $45,000 is expensed. The land stays at its $800,000 cost.\n\nSee [When Capitalization Begins and Ends](/far/assets/property-plant-and-equipment#when-capitalization-begins-and-ends).",
+      "followups": [
+        "Does the later move-in date extend capitalization?",
+        "Would interest on land held for speculation be capitalized?",
+        "How would a deliberate halt in construction affect this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01128.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the capitalization period.** Expenditures, development, and borrowing all began January 1, Year 2, and the plant was ready December 31, Year 2: a full year.\n2. **Include the land in WAAE.** $800,000 + $1,200,000 = $2,000,000.\n3. **Apply the rate.** WAAE is below the $2,500,000 specific loan, so 9% applies to all of it: $2,000,000 × 9% = $180,000.\n4. **Check the cap.** Actual interest is $2,500,000 × 9% = $225,000, so $180,000 is capitalized and $45,000 is expensed.\n5. **Assign the interest.** Interest on land being developed goes to the building, so the land gets $0 and the plant gets $180,000.\n\nThe answer is $0; $180,000. On the exam, after computing avoidable interest, ask which asset receives it.",
+      "followups": [
+        "What if WAAE had exceeded the $2,500,000 loan?",
+        "How does the capitalized interest affect the plant's depreciation?",
+        "What if Kodiak earned interest on unspent loan proceeds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01128.mcq-explain-choices": 1,
+    "MCQ-FAR-01128.mcq-concept": 1,
+    "MCQ-FAR-01128.mcq-steps": 1
+  }
+}

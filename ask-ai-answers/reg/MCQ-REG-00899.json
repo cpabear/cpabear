@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00899",
+  "hash": "6acd49628e76",
+  "answers": [
+    {
+      "id": "MCQ-REG-00899.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no, because she lacks a reasonable belief that she can serve each client competently. A conflict of interest can be overcome only when all three Circular 230 conditions are met, and the first one fails here.\n\n**Yes, because each gave consent in writing.** Consent is necessary but not enough. The practitioner must also reasonably believe she can represent each affected client competently and diligently, and the representation must not be prohibited by law. The mistake is treating informed consent as the whole test.\n\n**Yes, if she keeps the consents for 36 months.** Keeping the written confirmations for at least 36 months after the engagement ends is a recordkeeping duty that follows a valid waiver. It does nothing to satisfy a condition that is missing.\n\n**No, never with adverse interests.** Circular 230 does not ban representing clients whose interests are adverse. It allows it when the three conditions are met. The mistake is turning a conditional rule into an absolute one.\n\n**No, she lacks the reasonable belief.** This is the answer. The CPA herself has concluded that, because the companies' allocations are directly adverse, she cannot represent each competently and diligently. Without that belief, the clients' consent cannot cure the conflict.\n\n| Condition | Met? |\n|---|---|\n| Reasonable belief she can represent each competently and diligently | No |\n| Not prohibited by law | Yes |\n| Informed consent, confirmed in writing within 30 days | Yes (10 days) |\n\nThe $2,000,000 price does not matter. What matters is that one of the three conditions fails.",
+      "followups": [
+        "How long must the CPA keep the written consents?",
+        "What if the written confirmation came 45 days later?",
+        "When does a material limitation create a conflict?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00899.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests conflicts of interest under Circular 230.\n\nThe idea: a practitioner owes each client loyal, effective work. When helping one client means hurting another, or when the practitioner's own interests or duties to someone else could hold back the work, the practitioner has a conflict.\n\nThe rule: a conflict exists when representing one client is directly adverse to another client, or when there is a significant risk that the representation will be materially limited by the practitioner's own interests or duties to someone else. The practitioner may still go ahead only if all three conditions are met:\n\n1. She reasonably believes she can represent each affected client competently and diligently.\n2. The representation is not prohibited by law.\n3. Each affected client gives informed consent, confirmed in writing within a reasonable time and no later than 30 days after the consent.\n\nShe then keeps the written confirmations for at least 36 months after the engagement ends.\n\nApplied here, Grizzly wants more of the price on equipment and Panda more on goodwill, so one company's win in the examination is the other's loss. That is directly adverse. The consents were confirmed in 10 days, and no law prohibits the work, but the CPA has concluded she cannot serve each competently and diligently. Condition 1 fails, so consent does not cure the conflict.\n\nSee [Conflicts of Interest](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#conflicts-of-interest).",
+      "followups": [
+        "Is the Polar and Kodiak example also a conflict?",
+        "What happens if one client refuses to consent?",
+        "Does oral consent work if the CPA documents it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00899.mcq-explain-choices": 1,
+    "MCQ-REG-00899.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00873",
+  "hash": "1fb34bdfe106",
+  "answers": [
+    {
+      "id": "MCQ-REG-00873.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000; $400,000. Under cost of performance, all of the receipts go to the state where the largest share of the costs is incurred, State A. Under market-based sourcing, each receipt goes to the state where the customer receives the benefit, so State A gets only its own customers' $400,000.\n\n**$400,000; $400,000.** This assigns receipts by customer location under both rules. That is right for market-based sourcing, but cost of performance looks to where the work is done, not where the customer is.\n\n**$700,000; $400,000.** This splits the receipts by State A's 70% share of costs: 70% × $1,000,000 = $700,000. Cost of performance is all or nothing. The state with the largest share of the costs gets all of the receipts; it does not split them by the share of costs.\n\n**$1,000,000; $400,000.** This is the answer. State A incurs 70% of the costs, the largest share, so all $1,000,000 is in its numerator under cost of performance. Under market-based sourcing, it gets the $400,000 from customers who receive the benefit in State A, and the $600,000 goes to State B.\n\n**$1,000,000; $1,000,000.** This applies cost of performance under both rules. Market-based sourcing assigns each receipt to the state where the customer receives the benefit, so the $600,000 from State B customers leaves State A's numerator.\n\nThe answer is in the order the question asks: cost of performance first, then market-based sourcing.",
+      "followups": [
+        "Which method do most states use now?",
+        "Would P.L. 86-272 protect Kodiak in either state?",
+        "How are sales of goods assigned instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00873.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a state assigns receipts from services in the sales factor.\n\nIn plain English, sales of goods go to the state where the goods are delivered, but a service has no delivery point. States use one of two rules instead:\n\n| Rule | Receipts go to | How Kodiak's $1,000,000 splits |\n|---|---|---|\n| Cost of performance (UDITPA's original rule) | The state where the income-producing activity is performed; if more than one, all receipts go to the state with the largest share of the costs of performance | All $1,000,000 to State A, which incurs 70% of the costs |\n| Market-based sourcing (used by most states, and in the Multistate Tax Commission's 2014 model) | The state where the customer receives the benefit of the service | $400,000 to State A, $600,000 to State B |\n\nTwo features catch candidates. Cost of performance is all or nothing: State A's 70% share of costs does not give it 70% of the receipts, it gives it all of them. And market-based sourcing ignores where the work is done entirely.\n\nSo State A's numerator includes $1,000,000 under cost of performance and $400,000 under market-based sourcing. Like a single sales factor, market-based sourcing shifts tax toward the states where customers are and away from the states where the work is done. See [Sales of services](/reg/taxation-of-entities/state-and-local-taxation#sales-of-services).",
+      "followups": [
+        "Why does market-based sourcing favor customer states?",
+        "How does the sales factor fit into the formula?",
+        "How is Kodiak's payroll factor measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00873.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cost of performance: find where the costs are.** On every engagement, 70% of the costs are incurred in State A and 30% in State B.\n2. **Give all the receipts to the state with the largest share.** State A has the larger share, so all $1,000,000 goes to State A. There is no 70% split.\n3. **Market-based sourcing: find where each customer receives the benefit.** $400,000 of receipts come from State A customers who benefit in State A, and $600,000 from State B customers who benefit in State B.\n4. **Count State A's share.** $400,000.\n5. **Answer in the order asked.** Cost of performance, then market-based sourcing: $1,000,000; $400,000.\n\nOn the exam, a percentage of costs in a cost of performance question is there to tempt a proportional split. Use it only to find which state has the largest share.",
+      "followups": [
+        "What if 60% of the costs were in State B?",
+        "What if all customers were in State B?",
+        "What would State B's numerator be under each rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00873.mcq-explain-choices": 1,
+    "MCQ-REG-00873.mcq-concept": 1,
+    "MCQ-REG-00873.mcq-steps": 1
+  }
+}

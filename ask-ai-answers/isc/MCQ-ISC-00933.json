@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00933",
+  "hash": "a21225ceccf9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00933.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2. Any comparison with NULL, even `= NULL`, is unknown rather than true, so the first test finds no one, and only the second test returns rows.\n\n**0.** This assumes the unknown `= NULL` test makes the whole condition unknown for every customer. `WHERE` evaluates each row on its own, and a condition joined by `OR` is true when either part is true. For Panda Industries and Kodiak Partners, `CreditLimit <= 30000` is true, so their rows are kept.\n\n**1.** This keeps Kodiak Partners ($20,000) but drops Panda Industries, as if `<=` meant less than. Panda's limit of exactly $30,000 meets `<= 30000`.\n\n**2.** This is the answer. Panda Industries ($30,000) and Kodiak Partners ($20,000) pass the second test. Polar Inc. ($50,000) and Grizzly Inc. ($60,000) fail it, and for Sun Bear Sporting both tests are unknown, so `WHERE` drops the row.\n\n**3.** This treats `= NULL` as if it were `IS NULL`, which would add Sun Bear Sporting. Only `IS NULL` tests for a missing value; `= NULL` is never true, even for a row whose value is missing.\n\nThe result is the opposite of what the credit review needs: it returns the low limits and misses the one customer with no limit at all. Writing `WHERE CreditLimit IS NULL OR CreditLimit <= 30000` returns all three.",
+      "followups": [
+        "Why does WHERE CreditLimit = NULL return no rows?",
+        "What does IS NOT NULL return for this table?",
+        "How would COALESCE change this credit review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00933.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how SQL handles a missing value. NULL means unknown or missing. It is not zero and not blank, and it does not behave like a value.\n\nThe rule has three parts:\n\n- Any comparison with NULL, including `= NULL` and `<>`, is unknown, neither true nor false.\n- `WHERE` keeps only rows whose condition is true, so a row whose condition is unknown is dropped.\n- The correct test for a missing value is `IS NULL`, and its opposite is `IS NOT NULL`.\n\nWith `OR`, each row is judged on its own: if either part is true, the row is kept, even when the other part is unknown.\n\nApplied to Bear's customers, `CreditLimit = NULL` is unknown for every row, Sun Bear Sporting's included, so it never adds anyone. `CreditLimit <= 30000` is true for Panda Industries ($30,000) and Kodiak Partners ($20,000), which are returned. Sun Bear Sporting is unknown on both tests and is dropped. The query returns 2 rows, and the review never sees the one customer with no limit on file. That is how a `= NULL` test hides the very exception it was written to find, with no error to warn anyone.\n\nThe chapter's section [Missing Values: NULL](/isc/data-management/sql-queries#missing-values-null) shows the same trap with `WHERE CreditLimit = NULL` on its own.",
+      "followups": [
+        "Does NOT turn an unknown result into true?",
+        "How do I find customers whose credit limit is missing?",
+        "Would Status <> 'Paid' skip invoices with no status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00933.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Evaluate the first test for each customer.** `CreditLimit = NULL` is unknown for all five, never true.\n2. **Evaluate the second test, `CreditLimit <= 30000`.**\n   - Polar Inc., $50,000: false.\n   - Grizzly Inc., $60,000: false.\n   - Panda Industries, $30,000: true, since 30,000 equals 30,000.\n   - Kodiak Partners, $20,000: true.\n   - Sun Bear Sporting, NULL: unknown.\n3. **Combine with `OR`.** Panda and Kodiak are true on the second test, so the whole condition is true. For Polar and Grizzly, unknown or false gives unknown, and for Sun Bear, unknown or unknown is still unknown, so `WHERE` drops all three.\n4. **Count the rows kept.** Panda Industries and Kodiak Partners: 2.\n\nThe query returns 2 rows. On the exam, mark each row true, false, or unknown for each test, and keep only the trues.",
+      "followups": [
+        "How many rows if the first test used IS NULL?",
+        "Does the order of the two tests matter?",
+        "Would WHERE NOT (CreditLimit > 30000) return Sun Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00933.mcq-explain-choices": 1,
+    "MCQ-ISC-00933.mcq-concept": 1,
+    "MCQ-ISC-00933.mcq-steps": 1
+  }
+}

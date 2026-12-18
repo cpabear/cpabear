@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00133",
+  "hash": "044a1fba1dc8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00133.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $151,200. The standard cost allowed is the standard quantity of each input for the actual output, priced at standard.\n\n**$151,200.** This is the answer. The 3,600 units made allow 3,600 × 2 = 7,200 pounds × $6.00 = $43,200 of materials and 3,600 × 1.5 = 5,400 hours × $20.00 = $108,000 of labor, a total of $151,200 (3,600 × $42.00 a unit).\n\n**$157,000.** This prices the actual inputs at standard: 7,500 × $6.00 + 5,600 × $20.00 = $45,000 + $112,000. That middle figure is the benchmark that separates the price and rate variances from the quantity and efficiency variances, not the cost the output should have taken.\n\n**$164,100.** This is the actual cost of the inputs: 7,500 × $6.20 + 5,600 × $21.00 = $46,500 + $117,600. The standard allowed is what the inputs should have cost for the output, not what they did cost.\n\n**$168,000.** This is the standard cost of the 4,000 units planned, 4,000 × $42.00, a static budget figure. Variances compare actual cost with the standard allowed for the 3,600 units actually made.\n\nThe planned output, the actual pounds and hours, and the actual prices all matter for the variances, but none of them enters the standard cost allowed.",
+      "followups": [
+        "What are the four materials and labor variances here?",
+        "Why isn't the planned output the benchmark?",
+        "How does the $157,000 figure split the variances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00133.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **standard cost allowed for the actual output**, the anchor every quantity and efficiency variance is measured against.\n\nThe idea is the flexible budget applied to inputs: a department is judged against what the units it actually made should have used, not what it planned to make. So the standard cost allowed has three parts, each from a different place:\n\n- **Output:** the actual units made, 3,600.\n- **Quantity per unit:** the standard, 2 pounds and 1.5 hours.\n- **Price:** the standard, $6.00 a pound and $20.00 an hour.\n\nThat gives 7,200 pounds × $6.00 = $43,200 and 5,400 hours × $20.00 = $108,000, or $151,200.\n\nThe three amounts used to compute variances keep each figure in its place:\n\n| Input | Actual cost | Actual input at standard price | Standard cost allowed |\n|---|---:|---:|---:|\n| Materials | $46,500 | $45,000 | $43,200 |\n| Labor | $117,600 | $112,000 | $108,000 |\n| Total | $164,100 | $157,000 | $151,200 |\n\nThe step from the first column to the second is the price or rate variance ($1,500 U and $5,600 U), and from the second to the third the quantity or efficiency variance ($1,800 U and $4,000 U), $12,900 U in all. See [The Standard Cost Card: Panda Industries](/bar/business-analysis-historical/variance-analysis#the-standard-cost-card-panda-industries).",
+      "followups": [
+        "Why are actual inputs priced at standard in the middle column?",
+        "What would change if Cub had made 4,000 units?",
+        "How does Work in Process use the standard cost allowed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00133.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from actual output.** Cub made 3,600 units. The 4,000 planned do not enter the standard allowed.\n2. **Find the standard quantities allowed.** Materials: 3,600 × 2 = 7,200 pounds. Labor: 3,600 × 1.5 = 5,400 hours.\n3. **Price them at standard.** Materials: 7,200 × $6.00 = $43,200. Labor: 5,400 × $20.00 = $108,000.\n4. **Add.** $43,200 + $108,000 = $151,200.\n5. **Check with the unit cost.** Each unit carries 2 × $6.00 + 1.5 × $20.00 = $12.00 + $30.00 = $42.00, and 3,600 × $42.00 = $151,200.\n\nThe answer is $151,200.\n\nOn the exam, \"standard cost allowed\" is always actual output × standard quantity × standard price. Every actual input figure in the stem is there for the variances, not for this total.",
+      "followups": [
+        "What is Cub's total materials and labor variance?",
+        "What is the labor efficiency variance for June?",
+        "What if Cub had used exactly 7,200 pounds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00133.mcq-explain-choices": 1,
+    "MCQ-BAR-00133.mcq-concept": 1,
+    "MCQ-BAR-00133.mcq-steps": 1
+  }
+}

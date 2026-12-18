@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01764",
+  "hash": "51de504c5e66",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01764.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the reasonably possible misstatement as large as $900,000. A material weakness needs two things at once: a reasonable possibility, meaning a chance that is more than remote, that a misstatement goes unprevented and undetected, and a misstatement that could be material, here above $600,000.\n\n**A remote chance of a misstatement as large as $2,000,000.** The size is well above materiality, but the likelihood fails. A reasonable possibility means reasonably possible or probable, as those terms are used in ASC 450. Remote is below that line, so a large but remote misstatement is not a material weakness.\n\n**A probable misstatement no larger than $100,000.** The likelihood easily passes, since probable is part of a reasonable possibility. But the misstatement could be no more than $100,000, far below $600,000. The mistake is treating a high likelihood as enough. This deficiency is at most a significant deficiency.\n\n**A reasonably possible misstatement as large as $900,000.** Both parts are met: reasonably possible is a reasonable possibility, and $900,000 exceeds $600,000. With no compensating control, this deficiency is a material weakness, and if it still exists at year-end, the opinion on ICFR is adverse.\n\n**A reasonably possible misstatement no larger than $150,000.** The likelihood passes, but the magnitude does not: $150,000 cannot be material against $600,000. It could be a significant deficiency if it merits the attention of those who oversee Bear's financial reporting.\n\n| Deficiency | Likelihood | Magnitude | Material weakness? |\n|---|---|---|---|\n| Remote, up to $2,000,000 | Fails | Passes | No |\n| Probable, up to $100,000 | Passes | Fails | No |\n| Reasonably possible, up to $900,000 | Passes | Passes | Yes |\n| Reasonably possible, up to $150,000 | Passes | Fails | No |\n\nBear's $75 million of revenue does not enter the test once materiality is set.",
+      "followups": [
+        "What makes a deficiency a significant deficiency instead?",
+        "What are the indicators of a material weakness?",
+        "Can several smaller deficiencies together be a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01764.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the definition of a material weakness, which combines likelihood and magnitude.\n\nThe idea: a material weakness is about what could go wrong, not what did. The auditor asks how likely it is that a control's failure lets a misstatement through, and how big that misstatement could be. Only a deficiency that is both likely enough and big enough is a material weakness.\n\nThe rule: AS 2201 defines a material weakness as a deficiency, or combination of deficiencies, such that there is a reasonable possibility that a material misstatement of the company's annual or interim financial statements will not be prevented or detected on a timely basis. A reasonable possibility exists when the likelihood is reasonably possible or probable, as those terms are used in ASC 450, so the test is whether the chance is more than remote. A significant deficiency is less severe than a material weakness yet important enough to merit the attention of those responsible for oversight of financial reporting. Anything less severe is a deficiency.\n\nApplied to Bear, with materiality of $600,000: the remote $2,000,000 misstatement fails on likelihood. The probable $100,000 and reasonably possible $150,000 misstatements pass on likelihood but fail on magnitude. Only the reasonably possible $900,000 misstatement passes both, so that deficiency is the material weakness.\n\nThe chapter's section [Classifying Control Deficiencies](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#classifying-control-deficiencies) sets out the three levels of severity.",
+      "followups": [
+        "Must a misstatement actually occur for a material weakness?",
+        "How do compensating controls affect the classification?",
+        "Is fraud by senior management always an indicator?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01764.mcq-explain-choices": 1,
+    "MCQ-AUD-01764.mcq-concept": 1
+  }
+}

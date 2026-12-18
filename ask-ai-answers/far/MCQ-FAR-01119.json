@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01119",
+  "hash": "0ae92adb9463",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01119.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000. LIFO inventory is carried at the lower of cost or market, where market is replacement cost kept between a ceiling (NRV) and a floor (NRV less a normal profit margin).\n\n**$42,000.** This is the answer. The ceiling is $30 - $4 = $26, and the floor is $26 - $6 = $20. Replacement cost of $21 lies between them, so market is $21. Market is below the $28 cost, so the heaters are reported at 2,000 × $21 = $42,000.\n\n**$48,000.** This uses the $30 selling price as the ceiling, without subtracting the $4 of costs to sell. The floor then becomes $30 - $6 = $24, replacement cost of $21 is below it, and market is $24 (2,000 × $24). The ceiling is NRV, the selling price less the costs to sell.\n\n**$52,000.** This writes the heaters down to NRV of $26, as the lower of cost and NRV would (2,000 × $26). That test is for FIFO and average cost. Under lower of cost or market, NRV is only the ceiling on market, and here market is lower still.\n\n**$56,000.** This keeps the heaters at cost, 2,000 × $28. Market of $21 is below cost, so a write-down of $14,000 is required.\n\n| Measure | Per unit |\n|---|---:|\n| Ceiling (NRV) | $26 |\n| Replacement cost | 21 |\n| Floor | 20 |\n| Market (middle value) | 21 |\n| Cost | 28 |",
+      "followups": [
+        "What if replacement cost were $18 a unit?",
+        "What if replacement cost were $27 a unit?",
+        "Does the retail inventory method also use this test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01119.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the lower of cost or market rule, which still applies to inventory measured using LIFO or the retail inventory method.\n\nThe idea: market here starts from replacement cost, what it would cost to buy the goods today, but it may not stray too far from what the goods can be sold for. It is capped by a ceiling, NRV, so inventory is never carried above what the company can recover. It is held up by a floor, NRV less a normal profit margin. Market is the middle value of replacement cost, the ceiling, and the floor, and the inventory is reported at the lower of its cost and that market.\n\nThe rule in three steps: compute the ceiling and the floor; take the middle value of the ceiling, replacement cost, and the floor as market; then compare market with cost.\n\nFor Kodiak's heaters, the ceiling is $30 - $4 = $26, and the floor is $26 - $6 = $20. Replacement cost of $21 falls between them, so market is simply replacement cost, $21. That is below the $28 cost, so the heaters are reported at 2,000 × $21 = $42,000, a write-down of $14,000.\n\nSee [Lower of Cost or Market](/far/assets/inventory#lower-of-cost-or-market).",
+      "followups": [
+        "How is the write-down recorded?",
+        "What if Kodiak used FIFO instead?",
+        "Which methods still use lower of cost or market?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01119.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the rule.** Kodiak uses LIFO, so it applies lower of cost or market.\n2. **Compute the ceiling.** NRV = $30 - $4 = $26.\n3. **Compute the floor.** $26 - $6 = $20.\n4. **Find market.** Replacement cost of $21 is between $20 and $26, so market is $21.\n5. **Compare with cost.** $21 is below the $28 cost, so use $21.\n6. **Multiply by the units.** 2,000 × $21 = $42,000.\n\nThe heaters are reported at $42,000. On the exam, line up the ceiling, replacement cost, and floor, and take the middle value before comparing with cost.",
+      "followups": [
+        "What write-down does Kodiak record for the heaters?",
+        "What if the normal profit margin were $8?",
+        "What if the selling price dropped to $25?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01119.mcq-explain-choices": 1,
+    "MCQ-FAR-01119.mcq-concept": 1,
+    "MCQ-FAR-01119.mcq-steps": 1
+  }
+}

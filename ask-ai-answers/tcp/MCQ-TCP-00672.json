@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00672",
+  "hash": "035366673bc9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00672.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $280,000; $550,000. For proceeds received, §1033 deferral is elective, and without the election Polar's whole gain is taxed in 2026.\n\n**$0; $220,000.** This treats the event as a direct conversion, with automatic deferral and a carryover basis. Polar received cash, so deferral requires an election.\n\n**$0; $270,000.** This defers the gain as if §1033 were automatic, giving the new warehouse a basis of $550,000 - $280,000. That would be the result had Polar elected, because it reinvested more than the proceeds. It did not elect.\n\n**$280,000; $270,000.** This taxes the gain but still subtracts it from the new warehouse's cost. Only deferred gain reduces basis, and none is deferred here.\n\n**$280,000; $550,000.** This is the answer. The realized gain is $500,000 - $220,000 = $280,000. Polar does not elect, so it recognizes all of it in 2026, the year the gain is realized, even though it later reinvests more than the proceeds. The new warehouse is simply a purchase, with a $550,000 cost basis and a new holding period.",
+      "followups": [
+        "What if Polar had made the §1033 election?",
+        "When would Polar have to make the election?",
+        "Does a like-kind exchange let Polar choose like this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00672.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This review question tests which deferral rules are mandatory and which are elective.\n\nThe two main nonrecognition rules differ on choice. Section 1031 applies whenever its requirements are met, whether the taxpayer wants it or not. Section 1033 is mandatory only for a direct conversion, where the owner receives replacement property instead of cash. When the owner receives insurance proceeds or a condemnation award, deferral happens only if the owner elects it.\n\n| Polar's fire | With the election | Without the election |\n|---|---|---|\n| Recognized gain | Lesser of $280,000 or proceeds not reinvested ($0) = $0 | $280,000 |\n| Basis of new warehouse | $550,000 - $280,000 = $270,000 | $550,000 cost |\n| Holding period | Tacks | Starts new |\n\nPolar's realized gain is $500,000 - $220,000 = $280,000. It chose not to elect, so the whole gain is taxed in 2026, and the 2027 purchase is unrelated to it for tax purposes: a purchase at cost. So the answer is $280,000; $550,000. See [The Rule](/tcp/property-transactions/nontaxable-disposition-of-assets#the-rule).",
+      "followups": [
+        "Is a direct conversion ever elective?",
+        "What replacement period would apply if Polar elected?",
+        "Does the replacement have to be another warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00672.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the realized gain.** $500,000 - $220,000 = $280,000.\n2. **Check the election.** Polar received cash proceeds and did not elect §1033, so no gain is deferred.\n3. **Find the recognized gain.** All $280,000, in 2026, the year it is realized.\n4. **Find the new warehouse's basis.** With no deferred gain, basis is cost: $550,000.\n5. **See what the election would have done.** Proceeds not reinvested: $500,000 - $550,000 is below zero, so $0, and all $280,000 would have been deferred, for a basis of $550,000 - $280,000 = $270,000. Those are the numbers in the $0; $270,000 choice, which assumes an election Polar did not make.\n\nAnswer: $280,000; $550,000.\n\nIn a §1033 question with cash proceeds, look for the word \"elect.\" Without it, the replacement is just a purchase.",
+      "followups": [
+        "What if Polar had elected and spent only $450,000?",
+        "When does the new warehouse's holding period begin?",
+        "What if the insurer had paid Polar in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00672.mcq-explain-choices": 2,
+    "MCQ-TCP-00672.mcq-concept": 2,
+    "MCQ-TCP-00672.mcq-steps": 2
+  }
+}

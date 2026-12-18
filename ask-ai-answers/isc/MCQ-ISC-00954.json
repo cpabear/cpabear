@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00954",
+  "hash": "7de7d5b5a2f0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00954.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the two $8,200 payments to vendor 301 for H-2210 and for h-2210 keyed with a trailing space. The improved query treats payments as duplicates only when the vendor, the cleaned invoice number, and the amount all agree, and its cleaning covers capitals and outer spaces only.\n\n**Vendor 301 and vendor 306.** The two payments went to two vendor records for the same supplier. VendorID is a grouping column, so they fall into different groups, and neither group was paid twice. Finding them takes a test across vendor records, such as matching tax IDs or addresses.\n\n**H-2210 and h-2210 with a trailing space.** This is the answer. `TRIM` removes the space, `UPPER` turns h into H, and both payments land in the group for vendor 301, H-2210, and $8,200, with a count of 2. It is the same case as payment 9006 in the chapter's example.\n\n**H-2210 and H2210.** `UPPER` and `TRIM` do not touch characters inside the text, so H2210, keyed without the dash, stays different. Removing the dash with `REPLACE` in the grouping would catch it.\n\n**$8,200 and $8,020.** Amount is a grouping column, so a payment keyed at a different amount forms its own group. Grouping on the vendor and the cleaned invoice number alone would put the two payments together.\n\n| Pair | Grouping column that differs | Reported? |\n|---|---|---|\n| Vendors 301 and 306 | VendorID | No |\n| H-2210 and h-2210 with a space | None, once cleaned | Yes |\n| H-2210 and H2210 | Invoice number | No |\n| $8,200 and $8,020 | Amount | No |\n\nEach miss is a limit worth stating in the workpapers.",
+      "followups": [
+        "How would a self-join find near duplicates?",
+        "What happens if PaymentDate is added to the grouping?",
+        "How do I find suppliers with two vendor records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00954.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the duplicate payments example: what a `GROUP BY` duplicate test can and cannot find.\n\nThe idea is simple. To find an invoice paid twice, group the payments by the fields that identify a payment, here the vendor, the invoice number, and the amount, and keep the groups with `HAVING COUNT(*) > 1`. The rule that follows is that every grouping column must agree for two payments to count as duplicates, and the comparison is exact. That is why the improved query groups on `UPPER(TRIM(InvoiceNumber))` rather than the raw number: clerks key the same number with different capitals and stray spaces, and those variants are how duplicates get past the payables system's own check.\n\nApply that rule to each pair. The H-2210 payment and the h-2210 payment with a trailing space agree once cleaned, so they form a group of two and are reported. H2210 without its dash still differs, because `UPPER` and `TRIM` leave the inside of the text alone. A payment keyed at $8,020 differs on Amount. And two vendor records for one supplier differ on VendorID. Each of those falls into a group of its own, and the test stays silent.\n\nThe chapter's advice is to state these limits in the workpapers and widen the test: remove dashes with `REPLACE`, look for the same vendor and amount under any invoice number, and review the vendor master file for suppliers set up twice. See [Example: Duplicate Payments](/isc/data-management/sql-joins-and-query-review#example-duplicate-payments).",
+      "followups": [
+        "Why does adding PaymentDate to GROUP BY break the test?",
+        "How does HAVING differ from WHERE here?",
+        "What noise does the self-join approach add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00954.mcq-explain-choices": 1,
+    "MCQ-ISC-00954.mcq-concept": 1
+  }
+}

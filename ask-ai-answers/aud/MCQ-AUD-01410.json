@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01410",
+  "hash": "6bdf117a15fa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01410.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Communicating with external parties.\" A phone line and web form that let customers and suppliers report concerns are a channel of communication with parties outside the entity, which is Principle 15.\n\n**Using relevant, quality information.** Principle 13 concerns obtaining or generating the information people need to carry out their control responsibilities, such as a system that produces an accurate daily revenue report. The phone line is not about producing information; it is a channel for receiving reports from outsiders.\n\n**Communicating internally.** Principle 14 covers communication within the entity: posting policies, training staff, and channels such as an anonymous hotline for employees. Panda's employee hotline belongs here. The line and web form in the question serve customers and suppliers, who are outside the entity.\n\n**Communicating with external parties.** Principle 15 covers communication with outsiders about matters affecting internal control, in both directions. Panda's procedures for answering regulators send information out, and the customer and supplier line brings information in.\n\n**Communicating deficiencies for corrective action.** This is Principle 17, part of the monitoring activities component, not information and communication. It concerns reporting control deficiencies found in evaluations to those who must fix them, such as senior management and the board.\n\n| Channel at Panda | Principle |\n|---|---|\n| Customer and supplier line and web form | 15, external |\n| Answering regulators' inquiries | 15, external |\n| Employees' anonymous hotline | 14, internal |\n\nThe trap is the word \"communicating,\" which appears in three of the choices. Ask who is on the other end of the channel.",
+      "followups": [
+        "What makes an activity part of information and communication?",
+        "Is reviewing a daily sales report a control activity?",
+        "Who counts as an external party under Principle 15?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01410.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the three principles of the information and communication component.\n\nThe idea in plain English: people can carry out internal control only if they have the right information and it reaches them. This component is about producing that information and moving it, inside the entity and across its boundary with outsiders.\n\nThe rule: the component covers the systems that capture and process transactions and the channels that share expectations and problems, inside and outside the entity. Its principles are:\n\n- **Principle 13:** obtain or generate and use relevant, quality information to support internal control.\n- **Principle 14:** communicate internally, including objectives and responsibilities for internal control.\n- **Principle 15:** communicate with external parties about matters affecting internal control.\n\nWhat places an activity in this component is that it produces or moves information. Reporting deficiencies to those who must fix them is also communication, but COSO places it in monitoring, as Principle 17.\n\nApplied to Panda: the phone line and web form carry reports from customers and suppliers into the company, so they are communication with external parties under Principle 15. The answers to regulators' inquiries also fall under Principle 15, and the employees' anonymous hotline falls under Principle 14.\n\nThe chapter's example of all three principles is in [Information and Communication](/aud/internal-control/coso-framework#information-and-communication).",
+      "followups": [
+        "How does Principle 13 differ from Principle 14?",
+        "Where does an employee hotline fit in COSO?",
+        "Why is reporting deficiencies part of monitoring instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01410.mcq-explain-choices": 1,
+    "MCQ-AUD-01410.mcq-concept": 1
+  }
+}

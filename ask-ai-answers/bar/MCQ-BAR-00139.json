@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00139",
+  "hash": "6f1823a53a87",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00139.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,500. Work backward: the efficiency variance gives the actual hours, and the rate variance then gives the actual payroll.\n\n**$124,700.** This subtracts the unfavorable rate variance from the actual hours at the standard rate: 5,800 × $22.00 - $2,900. An unfavorable rate variance means Kodiak paid more than standard, so it is added.\n\n**$127,600.** This is the 5,800 actual hours at the $22.00 standard rate. It stops one step short, before the $2,900 unfavorable rate variance.\n\n**$130,500.** This is the answer. The 4,000 units allow 4,000 × 1.5 = 6,000 hours. A $4,400 favorable efficiency variance at $22.00 means $4,400 ÷ $22.00 = 200 hours fewer, or 5,800 hours. Adding the rate variance: 5,800 × $22.00 + $2,900 = $127,600 + $2,900 = $130,500, which is $22.50 an hour.\n\n**$132,000.** This is the standard cost allowed, 6,000 × $22.00. It ignores both variances.\n\nAs a check, $132,000 - $4,400 favorable + $2,900 unfavorable = $130,500.",
+      "followups": [
+        "What actual wage rate did Kodiak pay?",
+        "Why does a favorable variance mean actual cost is lower?",
+        "How would the entry for September's labor look?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00139.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the labor variance formulas run in reverse, a common exam twist.\n\nThe formulas tie three amounts together:\n\n- Actual payroll = AH × AR\n- Actual hours at standard rate = AH × SR\n- Standard cost allowed = SH allowed × SR\n\nThe rate variance is the step from the first amount to the second, and the efficiency variance is the step from the second to the third. Unfavorable variances add cost above standard, and favorable ones take it away, so actual payroll is the standard cost allowed plus the unfavorable variances and less the favorable ones.\n\nFor Kodiak:\n\n| Amount | Computation | Result |\n|---|---|---:|\n| Standard cost allowed | 4,000 × 1.5 × $22.00 | $132,000 |\n| Less favorable efficiency variance | 200 fewer hours × $22.00 | (4,400) |\n| Actual hours at standard rate | 5,800 × $22.00 | $127,600 |\n| Plus unfavorable rate variance | 5,800 × $0.50 | 2,900 |\n| Actual payroll | 5,800 × $22.50 | $130,500 |\n\nKodiak's crews worked faster than standard but were paid $0.50 an hour more, and the two variances partly offset. See [Direct Labor Variances](/bar/business-analysis-historical/variance-analysis#direct-labor-variances).",
+      "followups": [
+        "How do I find actual hours from the efficiency variance?",
+        "What if the rate variance had been favorable?",
+        "Could the higher wage explain the faster work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00139.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Standard hours allowed.** 4,000 units × 1.5 = 6,000 hours.\n2. **Actual hours from the efficiency variance.** (AH - 6,000) × $22.00 = -$4,400, so AH - 6,000 = -200, and AH = 5,800.\n3. **Actual hours at the standard rate.** 5,800 × $22.00 = $127,600.\n4. **Add the rate variance.** It is unfavorable, so Kodiak paid more than standard: $127,600 + $2,900 = $130,500.\n5. **Check the rate.** $130,500 ÷ 5,800 = $22.50, and 5,800 × ($22.50 - $22.00) = $2,900.\n\nThe answer is $130,500.\n\nOn the exam, enter favorable variances as negative numbers in the formulas. The algebra then handles the direction for you, and adding a variance that should be subtracted becomes hard to do.",
+      "followups": [
+        "What if the efficiency variance had been $4,400 unfavorable?",
+        "How would this work for materials variances?",
+        "What is the total labor variance for September?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00139.mcq-explain-choices": 1,
+    "MCQ-BAR-00139.mcq-concept": 1,
+    "MCQ-BAR-00139.mcq-steps": 1
+  }
+}

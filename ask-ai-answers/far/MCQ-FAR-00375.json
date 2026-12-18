@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00375",
+  "hash": "aa307770018a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00375.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39,000; $1,200,000. The $48,000 fee is the liability at inception, reduced for the 9 months that have passed, and the maximum potential payment is the full principal, the only part of the loan Bear guaranteed.\n\n**$0; $1,200,000.** This skips the liability because default is remote. A guarantor recognizes its stand-ready obligation at fair value at inception, however unlikely payment is. The disclosure half is right.\n\n**$36,000; $1,200,000.** This reduces the liability for a full year: $48,000 ÷ 4 = $12,000, and $48,000 - $12,000 = $36,000. The guarantee began on April 1, Year 1, so only 9 of its 48 months have passed by December 31.\n\n**$39,000; $900,000.** The liability is right, but this nets the collateral against the maximum: $1,200,000 - $300,000 = $900,000. The maximum potential amount of future payments is disclosed undiscounted and not reduced by possible recoveries. The $300,000 of collateral is disclosed separately.\n\n**$39,000; $1,200,000.** This is the answer. Bear reduces the liability by $48,000 × 9/48 = $9,000, leaving $48,000 - $9,000 = $39,000. Bear guaranteed the principal but not the interest, so the maximum is the most principal it could have to pay. Polar pays only interest until maturity, so all $1,200,000 of principal is still outstanding at December 31, Year 1. The interest is left out because Bear never promised to pay it.",
+      "followups": [
+        "What if Polar repaid principal in equal installments?",
+        "How is the $300,000 collateral disclosed?",
+        "What entry records the $9,000 reduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00375.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "A guarantee has a stand-ready part, recognized from day one, and a contingent part, the chance of actually paying. This question tests the stand-ready liability and the disclosure.\n\n**Recognition.** At inception, Bear recognizes a liability for the fair value of its obligation to stand ready. An arm's-length fee from an unrelated party is used as that fair value:\n\n```journal\nApr 1, Year 1\nDr. Cash[a] 48,000\nCr. Guarantee liability[l] 48,000\n```\n\n**Release from risk.** The liability is reduced, with a credit to income, as Bear is released from risk, here on a straight-line basis over the 48-month term. By December 31, Year 1, 9 months have passed:\n\n```journal\nDec 31, Year 1\nDr. Guarantee liability[l] 9,000\nCr. Guarantee fee income[r] 9,000\n```\n\nThat leaves $39,000.\n\n**Disclosure.** The note gives the nature and term of the guarantee, the **maximum potential amount of future payments**, undiscounted and not reduced by possible recoveries, the carrying amount of the liability, and any recourse or collateral. The maximum covers only what Bear promised to pay. Bear guaranteed the principal, not the interest, and Polar repays no principal until maturity, so all $1,200,000 is at risk. The $300,000 of equipment is disclosed as collateral, not subtracted.\n\nSo Bear reports a $39,000 guarantee liability and discloses $1,200,000 as the maximum. See [Guarantees](/far/liabilities/contingencies-and-commitments#guarantees).",
+      "followups": [
+        "What happens to the liability if default becomes probable?",
+        "Why isn't the maximum reduced by the collateral?",
+        "What if Bear had guaranteed the interest too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00375.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Record the liability at inception.** The arm's-length fee is the fair value of the stand-ready obligation: $48,000. Remote default does not change this.\n2. **Count the months released.** The term is 4 years, or 48 months. From April 1 to December 31, Year 1, is 9 months.\n3. **Compute the reduction.** $48,000 × 9/48 = $9,000.\n4. **Compute the carrying amount.** $48,000 - $9,000 = $39,000.\n5. **Find the maximum potential payment.** Bear guaranteed the principal but not the interest, so count only principal. Polar pays only interest until maturity, so the full $1,200,000 of principal is still guaranteed at December 31, Year 1.\n6. **Do not net the collateral.** The maximum is not reduced by possible recoveries; the $300,000 of collateral is disclosed separately.\n7. **Answer in the order asked.** $39,000; $1,200,000.\n\nOn the exam, count months from the guarantee's start date, not from January 1, whenever a guarantee begins partway through the year.",
+      "followups": [
+        "What would the liability be at December 31, Year 2?",
+        "What if the fee had been $60,000?",
+        "How would Bear account for the chance of actually paying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00375.mcq-explain-choices": 2,
+    "MCQ-FAR-00375.mcq-concept": 2,
+    "MCQ-FAR-00375.mcq-steps": 2
+  }
+}

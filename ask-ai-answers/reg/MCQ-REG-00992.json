@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00992",
+  "hash": "0416786e55a6",
+  "answers": [
+    {
+      "id": "MCQ-REG-00992.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Grizzly violated the anti-bribery provisions by making the promise. The FCPA bars corruptly paying, offering, or promising anything of value to a foreign official to obtain or keep business, so a corrupt promise is a violation on its own.\n\n**Never paid the money.** The prohibition covers offers and promises, not only payments. Grizzly's vice president promised the minister $50,000 to win a contract, and that promise is enough, whether or not any money changes hands.\n\n**Did not win the contract.** The FCPA looks at the purpose of the promise, not its result. A promise made to obtain business is prohibited even if the official awards the contract to someone else.\n\n**Promise made abroad.** The anti-bribery provisions reach U.S. companies and their officers, employees, and agents wherever they act. Acting in the United States is what brings others, such as foreign companies and individuals, within the law. Grizzly is a U.S. company, so the place of the meeting does not matter.\n\n**Violated by making the promise.** This is the answer. The promise offered something of value to a foreign official, the transport minister, to win a government contract. It was not a facilitating payment, because awarding a contract is not a routine governmental action, and nothing suggests the payment would have been lawful under the country's written laws or a bona fide promotional expense.\n\nBeing privately held does not help Grizzly here. That matters only for the accounting provisions, which apply to issuers.",
+      "followups": [
+        "Would a $50 payment to speed a visa be allowed?",
+        "Does the FCPA cover promises to foreign political parties?",
+        "Would Grizzly also violate the accounting provisions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00992.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reach of the FCPA's anti-bribery provisions: who is covered and what conduct counts.\n\nThe idea: the FCPA is aimed at the corrupt attempt to buy business from a foreign government, not just at completed bribes. A company that promises a bribe has done what the law targets, even if the deal falls through or the money never moves.\n\nThe rule: U.S. companies, their officers, employees, and agents, and anyone acting in the United States may not corruptly pay, offer, or promise anything of value to a foreign official, a foreign political party, or a candidate for foreign office to obtain or keep business or to win preferential treatment. There is one narrow exception, for facilitating payments that speed up routine governmental actions, and two defenses: the payment was lawful under the foreign country's written laws, or it was a reasonable and bona fide expenditure directly related to promoting products or performing a contract.\n\nApplied to Grizzly: as a U.S. company, it is covered wherever its vice president acts. The promise of $50,000 to a minister in exchange for a bridge contract is a corrupt promise to obtain business. Winning a contract is never a routine action, so the exception does not apply, and neither defense fits. The violation is complete when the promise is made, even though Grizzly lost the bid and paid nothing.\n\nSee [Anti-Bribery Provisions](/reg/business-law/government-regulation-of-business#anti-bribery-provisions).",
+      "followups": [
+        "What counts as a facilitating payment?",
+        "What if Grizzly paid through a local consultant?",
+        "Is a clerk in the minister's office also a foreign official?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00992.mcq-explain-choices": 1,
+    "MCQ-REG-00992.mcq-concept": 1
+  }
+}

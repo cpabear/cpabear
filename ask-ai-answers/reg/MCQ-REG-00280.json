@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00280",
+  "hash": "796b89d6cd1c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00280.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. Under the residual method, Bear assigns the price to the assets class by class, each up to its fair market value, and goodwill takes whatever is left. The identifiable assets total $30,000 + $70,000 + $100,000 + $400,000 + $150,000 + $100,000 = $850,000, so goodwill is $1,200,000 - $850,000 = $350,000.\n\n**$0.** This spreads the whole price over the listed assets in proportion to their values, as for land and a building bought together, which leaves nothing for goodwill. A purchase of a business uses the residual method instead: no identifiable asset gets more than its fair market value, and the premium over those values goes to goodwill.\n\n**$350,000.** This is the answer, as computed above. Each listed asset's basis is its fair market value.\n\n**$470,000.** This uses the seller's $280,000 adjusted basis for the equipment instead of its $400,000 value, so the listed assets total $730,000: $1,200,000 - $730,000. The buyer allocates by fair market value, and the seller's basis matters only to the seller.\n\n**$600,000.** This lumps the trade name and the covenant not to compete in with goodwill: $350,000 + $150,000 + $100,000. They are Class VI intangibles with their own basis. All three are amortized over 15 years, but goodwill is only the Class VII residual.",
+      "followups": [
+        "How is the covenant not to compete amortized?",
+        "Which form reports the allocation?",
+        "Does the seller use the same allocation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00280.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the buyer of a business sets the basis of each asset it acquires.\n\nWhen a buyer pays one price for all the assets of a business, it must split that price among them, because each asset's share becomes its basis, and different assets are recovered in different ways. The split follows the residual method of §1060: the price is assigned class by class in a fixed order, no asset receives more than its fair market value, and whatever is left after the first six classes goes to goodwill and going-concern value.\n\n| Class | Bear's assets | Allocated |\n|---|---|---:|\n| I | Cash | $30,000 |\n| III | Accounts receivable | 70,000 |\n| IV | Inventory | 100,000 |\n| V | Equipment | 400,000 |\n| VI | Trade name and covenant not to compete | 250,000 |\n| VII | Goodwill and going-concern value | 350,000 |\n| | Total | $1,200,000 |\n\nIn plain English, goodwill is what a buyer pays beyond the value of everything it can identify, so it is measured last, as the residual. The equipment takes its $400,000 value, not the seller's $280,000 basis. The trade name and covenant are amortized over 15 years like goodwill, but they are Class VI assets with their own basis. See [Allocating the Price of a Business](/reg/property-transactions/determination-of-basis#allocating-the-price-of-a-business).",
+      "followups": [
+        "Why does goodwill come last in the allocation?",
+        "What if Bear had paid only $1,000,000?",
+        "Are customer lists in Class VI too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00280.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Give each identifiable asset its fair market value, class by class.** Cash $30,000 (Class I), receivables $70,000 (Class III), inventory $100,000 (Class IV), equipment $400,000 (Class V), trade name $150,000 and covenant not to compete $100,000 (Class VI).\n2. **Total them.** $30,000 + $70,000 + $100,000 + $400,000 + $150,000 + $100,000 = $850,000.\n3. **Compute the residual.** $1,200,000 - $850,000 = $350,000.\n4. **Assign the residual to goodwill.** Goodwill and going-concern value are Class VII, so Bear's basis in goodwill is $350,000.\n\nOn the exam, use fair market value for every identifiable asset and ignore the seller's basis, which is here only to tempt you, as the equipment's $280,000 is.",
+      "followups": [
+        "What is Bear's basis in the equipment?",
+        "Over how many years is the goodwill amortized?",
+        "What if the trade name were worth $250,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00280.mcq-explain-choices": 1,
+    "MCQ-REG-00280.mcq-concept": 1,
+    "MCQ-REG-00280.mcq-steps": 1
+  }
+}

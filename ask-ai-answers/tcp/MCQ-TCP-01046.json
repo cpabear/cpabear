@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01046",
+  "hash": "558066ccd30e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01046.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,700. A simple trust deducts the income it is required to distribute for the year, limited to DNI, whether or not the trustee has paid it by year-end.\n\n**$9,700.** This is the answer. Accounting income is $36,000 + $14,000 = $50,000, all of it required to be distributed, and DNI is also $50,000, so the trust deducts $50,000. It is taxed on the $10,000 gain kept in corpus less its $300 exemption: $60,000 - $50,000 - $300 = $9,700.\n\n**$9,900.** This uses a complex trust's $100 exemption. Paying $8,000 late does not make the trust complex. The first condition for a simple trust looks at what the instrument requires, and this one requires all income to be distributed currently.\n\n**$17,700.** This deducts only the $42,000 actually paid in 2026: $60,000 - $42,000 - $300. For a simple trust, the deduction is the income required to be distributed for the year, and the unpaid $8,000 is part of it.\n\n**$17,900.** This treats the unpaid $8,000 as income the trust accumulated, which would make it complex, with a $100 exemption and a deduction for only what it paid: $60,000 - $42,000 - $100. But the instrument does not let the trustee accumulate income, so the trust is simple and deducts all $50,000.\n\nSam, in turn, reports the full $50,000 as 2026 income, including the $8,000 he receives in January 2027: $36,000 of interest and $14,000 of qualified dividends.",
+      "followups": [
+        "How does the deduction differ for a complex trust?",
+        "How would tax-exempt interest change the deduction?",
+        "Why is the capital gain taxed to the trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01046.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the income distribution deduction of a simple trust, and the difference between income required to be distributed and income actually paid.\n\nA trust is a partial conduit: it deducts the income that belongs to its beneficiaries, and they report it. For a simple trust, what belongs to the beneficiary is fixed by the instrument, so the deduction follows the income required to be distributed, not the cash that has changed hands. A simple trust deducts the accounting income required to be distributed currently, but not more than DNI, minus any tax-exempt income included in it. A complex trust deducts the lesser of the income required to be distributed plus other amounts properly paid, or DNI.\n\nThe Sloth Income Trust must pay Sam all of its accounting income, $50,000, and its DNI is also $50,000. The trustee pays $42,000 in 2026 and $8,000 in January 2027, but all $50,000 is required for 2026, so the trust deducts $50,000. It stays simple, with a $300 exemption, and its taxable income is $60,000 - $50,000 - $300 = $9,700, the gain less the exemption. Sam reports all $50,000 for 2026.\n\nThe chapter's section on [Income Distribution Deduction](/tcp/entity-tax-compliance/trusts#income-distribution-deduction) compares the rules for simple and complex trusts.",
+      "followups": [
+        "What limits the deduction when DNI is lower?",
+        "When does Sam report the January payment?",
+        "How is the trust's taxable income computed after the deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01046.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the trust.** All income must be distributed currently, there are no charitable gifts, and no corpus is paid: simple, exemption $300.\n2. **Accounting income.** $36,000 + $14,000 = $50,000; the $10,000 gain is corpus.\n3. **Taxable income before the distribution deduction.** $60,000 - $300 = $59,700.\n4. **DNI.** $59,700 + $300 - $10,000 = $50,000.\n5. **Distribution deduction.** The $50,000 required, limited to $50,000 of DNI, with no tax-exempt income to remove: $50,000. The payment date does not matter.\n6. **Taxable income.** $59,700 - $50,000 = $9,700.\n\nTaxable income is $9,700. On the exam, for a simple trust use the amount required to be distributed, not the amount paid.",
+      "followups": [
+        "What if the trust also had $5,000 of tax-exempt interest?",
+        "What would change if the trustee could accumulate income?",
+        "How much of Sam's $50,000 is qualified dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01046.mcq-explain-choices": 1,
+    "MCQ-TCP-01046.mcq-concept": 1,
+    "MCQ-TCP-01046.mcq-steps": 1
+  }
+}

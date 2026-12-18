@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01754",
+  "hash": "d945bc635530",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01754.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is unmodified; expanded. A material departure in RSI is reported in the other-matter paragraph, and it never changes the opinion on the basic financial statements, because RSI is not part of them.\n\n**Qualified; expanded.** The second half is right: the paragraph describes the departure. The first half treats the budgetary comparison schedule as part of the basic financial statements. Since GASB 103, the schedule is always RSI, and a departure in RSI is never a reason to qualify the opinion on the statements.\n\n**Qualified; unchanged.** This gets both halves wrong. It moves the problem into the opinion, where it does not belong, and leaves the RSI paragraph in its standard wording, so readers would never learn that the schedule departs from the GASB's guidelines.\n\n**Unmodified; unchanged.** The first half is right. The mistake is thinking that because the auditor gives no assurance on RSI, it has nothing to report about it. A nonissuer's RSI paragraph is expanded for any of four exceptions, and a material departure from the prescribed guidelines is one of them.\n\n**Unmodified; expanded.** This is the answer. The firm has sufficient appropriate evidence on the basic financial statements, so the opinion stays unmodified. The other-matter paragraph is expanded to describe that the schedule leaves out the original budget the GASB requires.\n\n| Exception in RSI | RSI paragraph | Opinion on the statements |\n|---|---|---|\n| Omitted | Expanded | Unmodified |\n| Material departure from guidelines | Expanded | Unmodified |\n| Limited procedures not completed | Expanded | Unmodified |\n| Unresolved doubts | Expanded | Unmodified |\n\nThe $75,000,000 of general fund expenditures plays no part in the answer.",
+      "followups": [
+        "What does the standard RSI paragraph say when nothing is wrong?",
+        "How would an issuer's report handle the same departure?",
+        "Is the budgetary comparison schedule ever a basic statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01754.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor reports a problem in RSI. In plain English: the auditor does not audit RSI, but it still tells readers when the RSI is missing or wrong, and it does so outside the opinion.\n\n**The rule.** For nonissuers, the auditor's report always includes an other-matter paragraph on RSI. In its standard wording, the paragraph identifies the RSI, states that the framework requires it, states that the auditor applied certain limited procedures, and states that the auditor does not express an opinion or provide any assurance on it. The paragraph is expanded when:\n\n- the RSI is omitted;\n- some of it departs materially from the prescribed guidelines;\n- the auditor was unable to complete the limited procedures; or\n- the auditor has unresolved doubts about whether it follows the guidelines.\n\nNone of these affects the opinion on the basic financial statements, because RSI is not part of them.\n\n**Applied here.** Panda City's budgetary comparison schedule for the general fund is RSI. It leaves out the original budget the GASB requires, management will not add it, and the firm judges the departure material. The firm expands the other-matter paragraph to describe the departure. Its evidence on the basic financial statements is sufficient, so the opinion on them is unmodified.\n\nSee [Reporting on RSI](/aud/completing-the-audit-and-reporting/supplementary-information#reporting-on-rsi).",
+      "followups": [
+        "Would an omitted MD&A be reported the same way?",
+        "When does an issuer's report mention RSI?",
+        "What if the firm only had doubts about the schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01754.mcq-explain-choices": 1,
+    "MCQ-AUD-01754.mcq-concept": 1
+  }
+}

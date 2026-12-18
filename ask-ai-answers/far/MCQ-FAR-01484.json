@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01484",
+  "hash": "1ce036087c59",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01484.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $480,000; $6,000. Interest is capitalized only until an asset is ready for its intended use, and depreciation starts in the month the asset is placed in service, which here is the same date, October 1.\n\n**$462,000; $5,775.** This strips out all $26,000 of capitalized interest, as if interest could never be part of an asset's cost. Interest incurred while the building was under construction, January through September, is capitalized and stays in cost. Only the $8,000 for October through December, after the building was ready, comes out. Depreciating $462,000 for three months gives $5,775.\n\n**$480,000; $6,000.** This is the answer. The cost is $488,000 - $8,000 = $480,000, keeping the $18,000 of interest from the construction period. Depreciation runs from October 1: $480,000 ÷ 20 × 3/12 = $6,000.\n\n**$480,000; $24,000.** The cost is right, but this takes a full year of depreciation. The building was placed in service on October 1, so Year 2 gets three months.\n\n**$488,000; $6,100.** This takes the construction in progress balance as it stands, including the $8,000 of interest Panda kept capitalizing after October 1. Once the building was ready for use, the capitalization period ended, and later interest is an expense. Depreciating $488,000 for three months gives $6,100.\n\nThe correcting entry moves the building out of construction in progress and expenses the late interest:\n\n```journal\nDec 31, Year 2\nDr. Buildings[a] 480,000\nDr. Interest expense[x] 8,000\n    Cr. Construction in progress[a] 488,000\n```\n\nThe November 15 payment of the final invoice plays no part. What matters is when the building was ready and in use.",
+      "followups": [
+        "What if the building had been placed in service in January?",
+        "Why is construction in progress not depreciated?",
+        "How would a reviewer spot a project left in CIP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01484.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two dates that close out a construction project: when interest capitalization ends and when depreciation begins. Here both fall on the day the building was ready and placed in service.\n\nConstruction in progress collects the costs of an asset being built, including interest capitalized during construction. Nothing in it is in use, so it is not depreciated. When the project is placed in service, three things happen together:\n\n- Its cost is transferred from construction in progress to the class it belongs to, here buildings.\n- Interest capitalization has ended, because the asset is ready for its intended use. Interest after that date is an expense.\n- Depreciation begins that month.\n\nPanda left the project in construction in progress until year-end and kept capitalizing interest through December. The $18,000 for January through September stays in the building's cost; the $8,000 for October through December is interest expense. The building's cost is $488,000 - $8,000 = $480,000, depreciated for October, November, and December: $480,000 ÷ 20 × 3/12 = $6,000. When the final invoice was paid has no bearing on either date.\n\nThe chapter covers this in [Construction in Progress](/far/accounting-basics/reconciling-inventory-ppe-and-payables#construction-in-progress).",
+      "followups": [
+        "Does a project's last invoice ever set the in-service date?",
+        "How does the CIP transfer appear in the cost rollforward?",
+        "What evidence shows when a project was placed in service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01484.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the in-service date.** The building was substantially complete and placed in service on October 1, Year 2. That date ends interest capitalization and starts depreciation.\n2. **Remove interest capitalized after that date.** $488,000 - $8,000 = $480,000. The $8,000 for October through December is interest expense; the $18,000 for January through September stays in cost.\n3. **Count the months of depreciation.** October through December is 3 months.\n4. **Compute depreciation.** $480,000 ÷ 20 = $24,000 a year, and $24,000 × 3/12 = $6,000.\n5. **Ignore the payment date.** The November 15 final payment changes neither date.\n\nThe answer is $480,000; $6,000. Exam habit: when a construction question gives an in-service date, use it both to end interest capitalization and to start depreciation.",
+      "followups": [
+        "What if the building had a 40-year life?",
+        "How would leaving the building in CIP affect net income?",
+        "Where does the $8,000 of late interest go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01484.mcq-explain-choices": 1,
+    "MCQ-FAR-01484.mcq-concept": 1,
+    "MCQ-FAR-01484.mcq-steps": 1
+  }
+}

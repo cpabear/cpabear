@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01005",
+  "hash": "c37fbbbe3ec8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01005.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($20,000). With a §754 election in effect, §734(b) adjusts the basis of the partnership's remaining property after a distribution. In a liquidating distribution where the partner takes property at more than the partnership's basis in it, the excess decreases the remaining property's basis.\n\n**($50,000).** This compares Alex's whole $100,000 outside basis with Kodiak's $50,000 basis in the land. Cash comes out of outside basis first, so only $70,000 is left for the land, and the difference to adjust is $70,000 - $50,000 = $20,000.\n\n**($20,000).** This is the answer. Alex takes the land at $70,000, $20,000 more than Kodiak's $50,000 basis, so Kodiak reduces the basis of its remaining property by $20,000. Without that, the partners would hold $20,000 more total basis than before the distribution.\n\n**$0.** This assumes an adjustment arises only from a gain or loss the partner recognizes. Alex recognizes neither, but §734(b) also adjusts for a difference between the partnership's basis in distributed property and the partner's basis in it. With the election in effect, that difference is adjusted.\n\n**$20,000.** This gets the direction backward. An increase in the remaining property's basis comes from a partner's recognized gain or from a partner taking property at less than the partnership's basis. Here Alex took the land at more than Kodiak's basis, so the remaining property goes down.\n\n| Event | Adjustment to remaining property |\n|---|---|\n| Partner recognizes gain | Increase |\n| Partner's basis in property below partnership's | Increase |\n| Partner recognizes loss (liquidation) | Decrease |\n| Partner's basis in property above partnership's (liquidation) | Decrease |",
+      "followups": [
+        "Which of Kodiak's remaining assets absorb the decrease?",
+        "What if Kodiak had no §754 election?",
+        "How does §734(b) differ from §743(b)?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01005.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the partnership's side of a distribution, §734(b). The idea: a distribution can change the total basis the partners hold. When a partner takes property at a basis different from the partnership's, or recognizes gain or loss, the basis in the partnership's hands goes up or down relative to the assets left. Without an adjustment, the same gain could be taxed twice, or the same loss deducted twice. A §754 election lets the partnership correct its remaining property.\n\nThe rule:\n\n- **Increase** the basis of remaining property by gain the distributee recognizes, and by any excess of the partnership's basis in distributed property over the partner's basis in it.\n- **Decrease** it, only in a liquidating distribution, by a loss the partner recognizes, and by any excess of the partner's basis in distributed property over the partnership's.\n- Without an election, no adjustment is made unless the decrease would exceed $250,000, a substantial basis reduction.\n\nHere, Alex's $100,000 basis less the $30,000 of cash leaves $70,000, which all goes to the land in a liquidation. Kodiak's basis in the land was $50,000, so Alex took it at $20,000 more. Kodiak has an election, so it decreases its remaining property by $20,000. The adjustment belongs to Kodiak, so all the remaining partners share it.\n\nSee [The Partnership's Basis After a Distribution (§734(b))](/tcp/entity-tax-compliance/partnerships#the-partnerships-basis-after-a-distribution-734b).",
+      "followups": [
+        "When does §734(b) increase the remaining property's basis?",
+        "How does §755 allocate this decrease?",
+        "What is a substantial basis reduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01005.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Take the cash out of Alex's basis.** $100,000 - $30,000 = $70,000. There is no gain, since the cash is less than basis.\n2. **Assign the rest to the land.** In a liquidation, all $70,000 goes to the land.\n3. **Compare the two bases in the land.** Alex's $70,000 - Kodiak's $50,000 = $20,000.\n4. **Pick the direction.** The partner's basis exceeds the partnership's, so it is a decrease.\n5. **Confirm the election.** Kodiak has a §754 election, so the adjustment is made: ($20,000).\n\nKodiak decreases its remaining property's basis by $20,000. On the exam, settle the partner's basis in the property first, then compare it with the partnership's.",
+      "followups": [
+        "What if Alex had received $110,000 of cash instead?",
+        "Would the land's FMV ever change this adjustment?",
+        "What if Kodiak's basis in the land were $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01005.mcq-explain-choices": 2,
+    "MCQ-TCP-01005.mcq-concept": 2,
+    "MCQ-TCP-01005.mcq-steps": 2
+  }
+}

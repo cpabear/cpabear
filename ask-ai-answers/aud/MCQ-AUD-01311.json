@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01311",
+  "hash": "e67d54106a91",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01311.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Grizzly's acknowledgment that the procedures suit its purpose. Once the change is made, the new engagement follows AT-C 215, which calls for a written agreement on the terms and for the engaging party's acknowledgment that the procedures are appropriate for its purpose.\n\n**Evidence to express an opinion on inventory.** This carries the audit's goal into the new engagement. An agreed-upon procedures report lists the procedures performed and their findings and expresses no opinion, so the firm does not gather evidence to support one.\n\n**Agreement to leave out the audit work already done.** This applies the general rule for changed engagements where it does not fit. Ordinarily the new report does not mention procedures performed under the original engagement, but an agreed-upon procedures report consists of procedures and findings. If work done before the change is among the agreed procedures, the report describes it and its findings like any other.\n\n**Acknowledgment that the procedures suit its purpose.** This is the answer. Grizzly engaged the firm for the new work, so it is the engaging party. Under AT-C 215, it acknowledges that the procedures are appropriate for its purpose, and the terms are agreed in writing.\n\n**Consent for the report to describe the incomplete audit.** The agreed-upon procedures report never refers to the original audit engagement or describes the work as audit procedures, so there is nothing to consent to. The rule that the new report does not mention the original engagement holds here too.\n\n| Report feature | Agreed-upon procedures report |\n|---|---|\n| Lists procedures and findings | Yes, including agreed work done before the change |\n| Refers to the original audit | No |\n| Expresses an opinion | No |",
+      "followups": [
+        "Does the change to agreed-upon procedures need reasonable justification?",
+        "How does the report treat inventory work done before the change?",
+        "Who draws conclusions from an agreed-upon procedures report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01311.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a change from an audit to an agreed-upon procedures engagement. In such an engagement, the practitioner performs specific procedures that the engaging party has agreed to and reports what it found, with no opinion. Because the engaging party chooses the procedures, the standard makes it take responsibility for whether they meet its needs.\n\nThe rule: the change is judged like any other change in terms, so the auditor needs reasonable justification, such as a change in what the users of the report need. The new engagement then follows the attestation standard for agreed-upon procedures, AT-C 215, which calls for a written agreement on the terms and for the engaging party's acknowledgment that the procedures are appropriate for its purpose. The report lists the procedures performed and the findings, which can include work done before the change if it is among the agreed procedures. It does not refer to the original audit engagement or describe the work as audit procedures, and it expresses no opinion.\n\nApplied to Grizzly: the lender now wants only a report on specified procedures, which justifies the change, and Grizzly engages the firm for the new work. The firm needs a written agreement on the terms and Grizzly's acknowledgment that the procedures are appropriate for its purpose. It does not need evidence for an opinion, and the report neither leaves out agreed work nor mentions the audit.\n\nSee [Changing to an Agreed-Upon Procedures Engagement](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#changing-to-an-agreed-upon-procedures-engagement).",
+      "followups": [
+        "Why does an agreed-upon procedures report list earlier work?",
+        "What if the lender had wanted a review instead?",
+        "Does the report say the work began as an audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01311.mcq-explain-choices": 1,
+    "MCQ-AUD-01311.mcq-concept": 1
+  }
+}

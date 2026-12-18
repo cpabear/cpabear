@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00347",
+  "hash": "44e706e9363d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00347.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000: the $8,000 of legal services received in December plus the December half of the electricity bill, $6,000 × 1/2 = $3,000. Accrued liabilities are costs incurred but not yet paid, so only what Polar has already received counts.\n\n**$11,000.** This is the answer: $8,000 + $3,000. Polar received both the legal services and December's electricity in Year 1, so it owes for them at year-end, even though neither bill has arrived.\n\n**$14,000.** This accrues the whole two-month electricity bill: $8,000 + $6,000. Use was equal each month, so only December's half was consumed in Year 1. January's $3,000 is an expense and a liability of Year 2.\n\n**$15,000.** This adds the $4,000 purchase order: $11,000 + $4,000. An order for supplies not yet delivered is a commitment, not a liability, because Polar has received nothing.\n\n**$20,000.** This adds the $9,000 of planned maintenance: $11,000 + $9,000. Board approval of future work is a plan, not a present obligation. The maintenance has not been done, so no past event obligates Polar at year-end.",
+      "followups": [
+        "What entry accrues the legal services?",
+        "How is a purchase order different from goods received?",
+        "When does the maintenance become a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00347.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines the idea of an accrued liability with the definition of a liability.\n\n**Accrued liabilities** are expenses that have been incurred but not yet paid. The work is always the same: find the part of the cost that belongs to the period just ended. A missing bill does not matter. What matters is whether Polar received the goods or services before year-end.\n\n**The definition test.** A liability needs a present obligation created by a past event. A plan, a forecast, or an order for something not yet received has no such event behind it.\n\n| Item | Received by December 31? | Accrue |\n|---|---|---:|\n| Legal services performed in December | Yes | $8,000 |\n| Electricity, December half | Yes | 3,000 |\n| Electricity, January half | No | 0 |\n| Purchase order for supplies | No, a commitment | 0 |\n| Board-approved maintenance | No, a plan | 0 |\n| Total | | $11,000 |\n\n```journal\nDec 31, Year 1\nDr. Legal expense[x] 8,000\nDr. Utilities expense[x] 3,000\nCr. Accrued liabilities[l] 11,000\n```\n\nPolar reports $11,000 of accrued liabilities for these items. See [Accrued Liabilities](/far/liabilities/current-liabilities-and-contingencies#accrued-liabilities).",
+      "followups": [
+        "How are unbilled services found during year-end closing?",
+        "Is an unrecorded invoice for goods received also accrued?",
+        "What happens when the February electricity bill arrives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00347.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Legal services.** Performed in December, Year 1: accrue $8,000.\n2. **Electricity.** The $6,000 bill covers two months of equal use. December's share: $6,000 × 1/2 = $3,000. Accrue $3,000.\n3. **Purchase order.** Supplies not yet delivered: a commitment, not a liability. Accrue $0.\n4. **Maintenance.** Not yet performed: a plan, not an obligation. Accrue $0.\n5. **Add.** $8,000 + $3,000 = $11,000.\n\nThe answer is $11,000. On the exam, ask of each item whether Polar has already received the service or goods. The arrival of a bill, an order, or a board vote does not decide it.",
+      "followups": [
+        "What if the electricity bill covered November and December?",
+        "What if the supplies arrived on December 30?",
+        "What if the maintenance were done in December but unbilled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00347.mcq-explain-choices": 1,
+    "MCQ-FAR-00347.mcq-concept": 1,
+    "MCQ-FAR-00347.mcq-steps": 1
+  }
+}

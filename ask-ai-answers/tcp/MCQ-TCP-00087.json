@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00087",
+  "hash": "56e85f372a44",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00087.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,520. The NIIT is 3.8% of the lesser of net investment income or MAGI over $250,000. Material participation turns Nico's share of Cub Entertainment's income from passive to nonpassive, which shrinks net investment income below the MAGI excess.\n\n**$0.** This assumes the NIIT depends only on MAGI over the threshold, which the hours do not change. The tax is based on the lesser of two amounts, and after the extra hours net investment income, $30,000, is the smaller one, so it sets the tax.\n\n**$1,140.** This is the NIIT that remains after Nico materially participates: 3.8% × $30,000. It is the tax afterward, not the saving.\n\n**$1,520.** This is the answer. Without the extra hours, the $110,000 is passive and net investment income is $110,000 + $30,000 = $140,000. The NIIT is 3.8% of the lesser of $140,000 or $320,000 - $250,000 = $70,000: $2,660. With 460 + 60 = 520 hours, net investment income falls to $30,000, and the NIIT is 3.8% × $30,000 = $1,140. The saving is $2,660 - $1,140 = $1,520.\n\n**$4,180.** This takes 3.8% of the whole $110,000. Before the extra hours, the NIIT was limited to 3.8% of the $70,000 of MAGI over $250,000, or $2,660, so the hours could never save more than that, and $1,140 of it remains on the dividends.\n\nThe facts that the employees work more hours than Nico and that Nico has never materially participated before rule out the other tests, so the 500-hour test decides the question. MAGI does not change, and an S corporation shareholder's share of income is not self-employment income, so no self-employment tax is added.",
+      "followups": [
+        "What kind of work counts toward the 500 hours?",
+        "When might Nico prefer the income to stay passive?",
+        "What if Nico could work only 30 more hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00087.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how material participation affects the NIIT for an owner of an S corporation or partnership.\n\nThe idea: the NIIT taxes investment income, and income from a business the owner does not materially participate in is passive, which counts as net investment income. Once the owner materially participates, the same income is nonpassive business income and leaves the NIIT base, unless the business trades financial instruments or commodities.\n\nThe rules:\n\n- The NIIT is 3.8% of the lesser of net investment income or MAGI above $250,000 on a joint return.\n- Material participation is tested for the whole year, so December hours count. The test most clients meet is more than 500 hours in the activity during the year, recorded at the time. Work done as an investor does not count.\n- An S corporation shareholder's share of income is not self-employment income, so material participation removes the NIIT without adding self-employment tax.\n\n| | Without the hours | With 520 hours |\n|---|---:|---:|\n| Net investment income | $140,000 | $30,000 |\n| MAGI over $250,000 | 70,000 | 70,000 |\n| NIIT base (the lesser) | 70,000 | 30,000 |\n| NIIT at 3.8% | $2,660 | $1,140 |\n\nNico's 460 + 60 = 520 hours clear 500, so the December work saves $2,660 - $1,140 = $1,520. MAGI stays the same, because the income is the same; only its character changes. See [Material Participation and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#material-participation-and-the-niit).",
+      "followups": [
+        "Would reviewing Cub's financial statements count as hours?",
+        "What if Cub traded commodities as its business?",
+        "How should Nico document the December hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00087.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find MAGI over the threshold.** $320,000 - $250,000 = $70,000. The hours do not change MAGI.\n2. **Find net investment income without the hours.** At 460 hours Nico does not materially participate, so the $110,000 share is passive: $110,000 + $30,000 of dividends = $140,000.\n3. **Compute the NIIT without the hours.** 3.8% × the lesser of $140,000 or $70,000 = 3.8% × $70,000 = $2,660.\n4. **Test the hours.** 460 + 60 = 520, more than 500 for the year. The facts rule out the other tests, so this one decides it, and the $110,000 becomes nonpassive.\n5. **Compute the NIIT with the hours.** Net investment income is $30,000, now the lesser amount: 3.8% × $30,000 = $1,140.\n6. **Find the saving.** $2,660 - $1,140 = $1,520.\n\nAnswer: $1,520.\n\nCompute the NIIT before and after, taking the lesser amount each time. The amount that sets the base can switch, as it does here.",
+      "followups": [
+        "What if their MAGI were only $270,000?",
+        "Does the S corporation income raise Nico's self-employment tax?",
+        "What NIIT would Nico owe with no dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00087.mcq-explain-choices": 1,
+    "MCQ-TCP-00087.mcq-concept": 1,
+    "MCQ-TCP-00087.mcq-steps": 1
+  }
+}

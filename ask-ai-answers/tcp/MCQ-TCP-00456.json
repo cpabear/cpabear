@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00456",
+  "hash": "9ca226be34be",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00456.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. A distribution carries out a proportionate share of each class of income in DNI. Sam's $40,000 is half of the $80,000 of DNI, so it carries out half of every class.\n\n**$0.** This assumes the taxable interest comes out first, so the $40,000 of interest absorbs the whole distribution and never reaches the dividends. No class goes first. The instrument says nothing about character, so each class is carried out in proportion to its share of DNI.\n\n**$12,000.** This is the answer: $40,000 / $80,000 = 50%, and $24,000 × 50% = $12,000. Sam also reports $20,000 of taxable interest and excludes $8,000 of tax-exempt interest.\n\n**$15,000.** This shares the distribution among the taxable classes only: $40,000 × $24,000 / $64,000 = $15,000. Tax-exempt interest is part of DNI and takes its own proportionate share of the distribution.\n\n**$24,000.** This carries out the dividends first, the reverse of the mistake behind $0. Neither class gets priority over the other.\n\nThe $20,000 capital gain allocated to corpus is there to distract. It is not part of DNI, so none of it carries out to Sam; the trust pays the tax on it. The trust's distribution deduction is $40,000 - $8,000 = $32,000, matching the $20,000 + $12,000 of taxable income Sam reports.",
+      "followups": [
+        "Why doesn't Sam report any of the capital gain?",
+        "What if Sam had received the full $80,000?",
+        "How does Sam's Schedule K-1 show each class?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00456.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the character rule, the third job DNI does. DNI is a mix of income classes, and each distribution carries out a slice of that mix rather than one class at a time. That is how a beneficiary who receives part of the trust's tax-exempt interest keeps the exemption, and how qualified dividends stay qualified.\n\nThe rule: each distribution carries out each class of income in proportion to that class's share of DNI.\n\n| Class | In DNI | Carried out to Sam (50%) |\n|---|---:|---:|\n| Taxable interest | $40,000 | $20,000 |\n| Qualified dividends | 24,000 | 12,000 |\n| Tax-exempt interest | 16,000 | 8,000 |\n| Total | $80,000 | $40,000 |\n\nSam's $40,000 is $40,000 / $80,000 = 50% of DNI, so each class is cut in half. He reports $20,000 of interest and $12,000 of qualified dividends and excludes $8,000.\n\nThe capital gain allocated to corpus sits outside DNI and stays with the trust. The trust deducts $40,000 - $8,000 = $32,000, which matches the taxable income Sam reports.\n\nSam reports $12,000 of qualified dividends. See [Character of Distributions](/tcp/entity-tax-compliance/trusts#character-of-distributions).",
+      "followups": [
+        "How are expenses allocated to tax-exempt interest?",
+        "What if two beneficiaries shared the $40,000?",
+        "Why is the tax-exempt share left out of the deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00456.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read DNI by class.** Taxable interest $40,000, qualified dividends $24,000, tax-exempt interest $16,000, total $80,000, each already net of its expenses.\n2. **Leave out the corpus gain.** The $20,000 capital gain is allocated to corpus and not distributed, so it is not part of DNI.\n3. **Compare the distribution with DNI.** $40,000 is less than $80,000, so all of Sam's distribution carries out DNI.\n4. **Find Sam's share.** $40,000 / $80,000 = 50%.\n5. **Apply it to the dividends.** $24,000 × 50% = $12,000.\n6. **Check the rest.** Interest $40,000 × 50% = $20,000, and tax-exempt interest $16,000 × 50% = $8,000. $20,000 + $12,000 + $8,000 = $40,000.\n\nThe answer is $12,000.\n\nDivide by total DNI, tax-exempt interest included, not by the taxable classes alone. Leaving it out of the denominator produces the $15,000 distractor.",
+      "followups": [
+        "What if the trust distributed $60,000 instead?",
+        "Do Sam's dividends stay qualified on his return?",
+        "What is the trust's distribution deduction for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00456.mcq-explain-choices": 1,
+    "MCQ-TCP-00456.mcq-concept": 1,
+    "MCQ-TCP-00456.mcq-steps": 1
+  }
+}

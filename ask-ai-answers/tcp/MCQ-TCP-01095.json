@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01095",
+  "hash": "19b4360556d1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01095.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,200. The 1% floor is measured against each year's taxable income, so the same gift loses less to the floor in a low-income year.\n\n**$0.** This assumes the floor takes the same bite in either year. The floor is 1% of the year's taxable income: $5,000 in 2026, when income is $500,000, but $25,000 in 2027, when it is $2,500,000.\n\n**$4,200.** This is the answer. In 2026 Kodiak deducts $40,000 - $5,000 = $35,000; in 2027 it would deduct $40,000 - $25,000 = $15,000. The extra $20,000 of deductions saves 21% × $20,000 = $4,200.\n\n**$5,250.** This is 21% × $25,000, as if a 2026 gift escaped the floor entirely. A 2026 gift still loses $5,000 to that year's floor, so the gain is the $20,000 difference between the two floors.\n\n**$7,350.** This is the tax the 2026 deduction saves, 21% × $35,000. The question asks how much more it saves than a 2027 gift, which saves 21% × $15,000 = $3,150.\n\nA closing note: neither year's 10% cap is reached ($50,000 in 2026 and $250,000 in 2027), so the amount lost to the floor does not carry forward. Contributions lost to the floor carry forward only from a year in which the cap is also exceeded.",
+      "followups": [
+        "Why does bunching gifts into one year help?",
+        "What happens to contributions above the 10% cap?",
+        "How does the floor create a book-tax difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01095.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the 1% floor on corporate charitable deductions. The idea: for tax years beginning after 2025, a corporation loses the first slice of its giving each year, a slice equal to 1% of that year's taxable income. Planning tries to make that slice as small, or as rare, as possible.\n\nThe rule: under OBBBA, a corporation deducts charitable contributions only to the extent they exceed 1% of taxable income, and still not above 10%. Contributions above the cap carry forward 5 years; contributions lost to the floor carry forward only from a year in which the cap was also exceeded.\n\nApplied to Kodiak: the floor is $5,000 in 2026 and $25,000 in 2027, because 2027 income is five times as high. A $40,000 gift in 2026 is deductible to the extent of $35,000; the same gift in 2027 yields only $15,000. Neither year reaches its cap, so nothing lost to the floor carries forward. Giving in 2026 adds $20,000 of deductions, saving $4,200. The chapter's bunching example makes the same point from another angle: the floor costs least when the gift is large compared with the year's income.\n\nSee [The Corporate Charitable Floor](/tcp/entity-tax-planning/tax-planning-for-c-corporations#the-corporate-charitable-floor).",
+      "followups": [
+        "What if Kodiak gave $20,000 in each year?",
+        "What if the rate rose to 28% in 2027?",
+        "How long do contributions above the cap carry forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01095.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **2026 floor and cap.** Floor: 1% × $500,000 = $5,000. Cap: 10% × $500,000 = $50,000.\n2. **2026 deduction.** $40,000 - $5,000 = $35,000, under the cap.\n3. **2027 floor and cap.** Floor: 1% × $2,500,000 = $25,000. Cap: 10% × $2,500,000 = $250,000.\n4. **2027 deduction.** $40,000 - $25,000 = $15,000.\n5. **Difference in deductions.** $35,000 - $15,000 = $20,000.\n6. **Tax saving.** 21% × $20,000 = $4,200.\n\nThe answer is $4,200. On the exam, compute the floor separately for each year, because it moves with that year's income.",
+      "followups": [
+        "What if both years had $2,500,000 of income?",
+        "Does the $5,000 lost in 2026 carry forward?",
+        "What if Kodiak gave $30,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01095.mcq-explain-choices": 1,
+    "MCQ-TCP-01095.mcq-concept": 1,
+    "MCQ-TCP-01095.mcq-steps": 1
+  }
+}

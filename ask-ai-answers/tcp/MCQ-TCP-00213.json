@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00213",
+  "hash": "ba52d23cc9bf",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00213.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,000. A Trump account is a traditional IRA, so a withdrawal is ordinary income except for basis, and only after-tax contributions are basis.\n\n**$0.** This treats the account like a Roth IRA, whose qualified withdrawals are tax-free. A Trump account is a traditional IRA, so withdrawals are taxable except for basis.\n\n**$25,500.** This treats every contribution as basis: $40,000 - ($1,000 + $7,500 + $6,000) = $25,500. The Treasury's pilot contribution and the employer contributions excluded under §128 were never taxed, so they are not basis.\n\n**$26,500.** This treats the employer contributions as basis along with the parents', perhaps because they count toward the annual limit: $40,000 - $7,500 - $6,000 = $26,500. They were excluded from the parents' income, so they are not basis. Counting toward the limit and being basis are separate questions.\n\n**$34,000.** This is the answer. Only the parents' $6,000 of after-tax contributions is basis. Withdrawing the whole $40,000 recovers all of it, so $40,000 - $6,000 = $34,000 is ordinary income.\n\nShe has no other IRA and empties this one, so all $6,000 of basis comes back in this withdrawal.",
+      "followups": [
+        "When can money first come out of a Trump account?",
+        "Why is a 529 usually better for paying for college?",
+        "What may the account invest in before age 18?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00213.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis rules for a Trump account, the children's account that OBBBA created.\n\nIn plain English, a Trump account is a traditional IRA for a child. As with any traditional IRA, money that went in without being taxed comes out taxed, and only money that was already taxed, the basis, comes back tax-free. The account can receive money from several sources, and they differ in whether anyone paid tax on them.\n\nThe rules from the chapter:\n\n| Contribution | Counts toward the $5,000 limit? | Basis? |\n|---|---|---|\n| Parents (after-tax) | Yes | Yes |\n| Employer under §128 (excluded from the employee's income) | Yes | No |\n| Treasury's $1,000 pilot deposit | No | No |\n\nEarnings are never basis. No distributions are allowed before the year the child turns 18; after that, the account generally follows the traditional IRA rules.\n\n| Kai's daughter, 2044 | Amount |\n|---|---:|\n| Withdrawal (entire balance) | $40,000 |\n| Basis: parents' after-tax contributions | (6,000) |\n| Included in gross income | $34,000 |\n\nThe pilot money, the employer money, and the earnings, $34,000 in all, were never taxed, so they are taxed now. That is why the chapter calls a 529 plan the better tool for college: qualified 529 withdrawals are entirely tax-free, while Trump account withdrawals are taxable except for basis. See [Trump Accounts](/tcp/personal-financial-planning/#trump-accounts).",
+      "followups": [
+        "What is the annual limit on Trump account contributions?",
+        "Which children receive the Treasury's pilot deposit?",
+        "Are the employer contributions taxable to the parents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00213.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the account type.** A Trump account is a traditional IRA, so a withdrawal is ordinary income except for basis.\n2. **Sort the contributions.** Treasury pilot $1,000: not basis. Employer contributions under §128 $7,500: excluded from the parents' income, not basis. Parents' contributions $6,000: after-tax, basis.\n3. **Total the basis.** $6,000.\n4. **Apply the basis to the withdrawal.** She withdraws the entire $40,000 and has no other IRA, so all $6,000 of basis is recovered.\n5. **Compute the taxable amount.** $40,000 - $6,000 = $34,000.\n\nAnswer: $34,000.\n\nExam tip: for basis, ask of each dollar whether it was taxed going in. Only those dollars come out tax-free. Whether a contribution counted toward the annual limit is a different question.",
+      "followups": [
+        "What if she had withdrawn only $20,000?",
+        "Could she have taken money out at age 17?",
+        "How much of the $40,000 is earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00213.mcq-explain-choices": 2,
+    "MCQ-TCP-00213.mcq-concept": 2,
+    "MCQ-TCP-00213.mcq-steps": 2
+  }
+}

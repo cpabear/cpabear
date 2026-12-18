@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01766",
+  "hash": "38c1edb36e13",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01766.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to communicate the inventory weakness in writing before issuing the ICFR report. AS 2201 requires written communication at every level of severity, to different audiences, and material weaknesses must reach management and the audit committee before the report on ICFR is issued.\n\n**Communicate the inventory weakness in writing before issuing the ICFR report.** This is required. All material weaknesses go in writing to both management and the audit committee, before the ICFR report is issued.\n\n**Describe the payroll significant deficiency in the auditor's report on ICFR.** Significant deficiencies are not reported publicly. The auditor communicates the payroll deficiency in writing to the audit committee. The ICFR report, adverse here because of the inventory weakness, describes material weaknesses only.\n\n**Communicate the three lesser deficiencies to management orally.** AS 2201 requires every deficiency, of any severity, to be communicated to management in writing, with the audit committee told that the communication was made. The mistake comes from AU-C 265, which lets the auditor in a nonissuer's financial statement audit communicate some lesser deficiencies orally.\n\n**Communicate the payroll significant deficiency in writing to management alone.** Management does receive it, as part of the written communication of all deficiencies, but significant deficiencies must also go in writing to the audit committee, the body that oversees financial reporting. Management alone is not enough.\n\n| Deficiency | Goes in writing to |\n|---|---|\n| Inventory material weakness | Management and the audit committee, before the ICFR report |\n| Payroll significant deficiency | The audit committee |\n| Three lesser deficiencies | Management, with the audit committee told it was done |\n\nThe audit committee's quarterly meetings do not change any of this.",
+      "followups": [
+        "What if the audit committee's oversight is ineffective?",
+        "Can the auditor report that no lesser deficiencies were noted?",
+        "How does AU-C 265 differ in a nonissuer audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01766.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the communication requirements in an integrated audit.\n\nThe idea: every deficiency is reported to someone in writing, and the more severe it is, the higher it goes. Management needs to fix everything; the audit committee, which oversees financial reporting, needs to know about the serious problems.\n\nThe rule: AS 2201 requires the auditor to communicate in writing:\n\n- all material weaknesses to management and the audit committee, before the report on ICFR is issued;\n- all significant deficiencies to the audit committee; and\n- all deficiencies, of any severity, to management, informing the audit committee that this communication was made.\n\nThis goes further than AU-C 265 in a nonissuer's financial statement audit, where deficiencies below a significant deficiency may be communicated orally. Two related rules: a conclusion that the audit committee's oversight is ineffective goes in writing to the board of directors, and the auditor may not issue a report stating that no deficiencies less severe than a material weakness were noted.\n\nApplied to Bear: the inventory weakness goes in writing to management and the audit committee before the ICFR report is issued, the payroll significant deficiency goes in writing to the audit committee, and the three lesser deficiencies go in writing to management. Only the material weakness appears in the adverse ICFR report.\n\nThe chapter's section [Communicating Deficiencies](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#communicating-deficiencies) sets out the requirements.",
+      "followups": [
+        "Who receives a conclusion that the audit committee is ineffective?",
+        "Do significant deficiencies change the ICFR opinion?",
+        "Why can't the auditor say no lesser deficiencies exist?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01766.mcq-explain-choices": 2,
+    "MCQ-AUD-01766.mcq-concept": 2
+  }
+}

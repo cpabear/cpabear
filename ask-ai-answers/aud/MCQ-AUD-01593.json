@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01593",
+  "hash": "d949bd3ce1bf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01593.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no effect on working capital and an overstated current ratio. Recording held checks lowers cash and accounts payable by the same amount, which leaves the difference between current assets and current liabilities unchanged but raises a ratio that is above 1 to 1.\n\n**No effect; no effect.** Working capital is unchanged, but the ratio is not. As reported, it is $750,000 ÷ $500,000 = 1.50 to 1. Corrected, with $50,000 restored to both cash and accounts payable, it is $800,000 ÷ $550,000, or about 1.45 to 1. Taking the same amount from both parts of a ratio changes it.\n\n**No effect; understated.** This gets the direction backward. When current assets exceed current liabilities, taking the same amount from both raises the ratio. It would fall only if the ratio were below 1 to 1.\n\n**No effect; overstated.** Working capital is $250,000 either way: $750,000 - $500,000 as reported and $800,000 - $550,000 corrected. The ratio is 1.50 to 1 as reported against about 1.45 to 1 corrected, so the held checks overstate it. That is why a company close to a current ratio covenant might be tempted to hold checks.\n\n**Understated; overstated.** This counts the lower cash as reducing working capital but forgets that accounts payable fell by the same $50,000. The two reductions cancel in working capital.\n\nThe $120,000 of net income is unaffected, since paying a payable involves no expense.",
+      "followups": [
+        "How does the cutoff bank statement expose held checks?",
+        "What if Grizzly's current ratio were below 1 to 1?",
+        "What correcting entry would the auditor propose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01593.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the effect of holding checks at year-end on working capital and the current ratio.\n\nThe idea: a company can write checks to its vendors in the last days of December, record them as paid, and keep them in a drawer until January. The books show less cash and fewer payables, though the vendors have not been paid. No cash has left, so the entries are wrong, and they make the balance sheet look stronger.\n\nThe rule: because current assets and current liabilities fall by the same amount, working capital, their difference, does not change, but the current ratio rises whenever it is above 1 to 1. A loan covenant requiring a minimum ratio gives management a reason to try it. The correction reverses the December entries, restoring both cash and accounts payable at year-end, and records the payments in January, when the checks were released. The cutoff bank statement exposes the scheme, because held checks clear late.\n\nApplied to Grizzly: the reported $750,000 and $500,000 give 1.50 to 1. Restoring $50,000 to each gives $800,000 and $550,000, or about 1.45 to 1. Working capital is $250,000 in both cases. So the held checks have no effect on working capital and overstate the current ratio.\n\nSee [Holding Checks at Year-End](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#holding-checks-at-year-end).",
+      "followups": [
+        "Why do held checks often clear after the cutoff period?",
+        "What if Grizzly's ratio were exactly 1 to 1?",
+        "How can vendors help confirm when checks were released?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01593.mcq-explain-choices": 1,
+    "MCQ-AUD-01593.mcq-concept": 1
+  }
+}

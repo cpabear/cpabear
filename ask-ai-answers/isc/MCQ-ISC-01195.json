@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01195",
+  "hash": "ee7d6dd7f7a1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01195.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Unmodified; adverse.\" Grizzly's controls were suitably designed but stopped being performed, which affects only the opinion on operating effectiveness, and a pervasive effect makes that opinion adverse.\n\n**Unmodified; adverse.** This is the answer. Operating deviations that leave criteria unmet modify only the opinion on operating effectiveness. The controls worked as designed from January through March, and performed as described they would meet the criteria. Because most of CC6 was unmet for nine months and the effect is pervasive, the opinion on operating effectiveness is adverse rather than qualified.\n\n**Unmodified; qualified.** The design half is right. A qualified opinion, though, is for a problem confined to one or a few criteria. Here the failures reach most of the logical access criteria, and the service auditor judged the effect pervasive.\n\n**Qualified; adverse.** This modifies the design opinion for a failure of operation. A design deficiency exists when a needed control is missing or would fail even if performed perfectly; controls that go unperformed after staff leave have failed to operate.\n\n**Adverse; adverse.** Both opinions are modified when controls are not suitably designed, as with a pervasive design deficiency. Grizzly's design was suitable.\n\n| Problem | Opinion on Design | Opinion on Operating Effectiveness |\n|---|---|---|\n| Design deficiency, criterion unmet | Modified | Modified (Type 2) |\n| Operating deviations, criterion unmet | Unmodified | Modified |\n\nEither way, the modified opinion is qualified when the problem is confined and adverse when it is pervasive.",
+      "followups": [
+        "What if only CC6.2 had been unmet?",
+        "Would a system incident change the opinion on the description?",
+        "How does a Type 1 report handle a design deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01195.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a modified opinion is chosen in a SOC 2® Type 2 report. Two questions decide it: which part of the opinion the problem reaches, and how far it reaches.\n\n**Which part.** The opinion is modified only when, considering all the controls that address it, a criterion is not met. A design deficiency modifies the opinion on suitability of design and, in a Type 2 report, the opinion on operating effectiveness too. Operating deviations that leave a criterion unmet modify only the opinion on operating effectiveness.\n\n**How far.** The opinion is qualified when the problem is confined to one or a few criteria, and adverse when it is pervasive. A paragraph before the opinion explains the modification.\n\nApplied to Grizzly: the logical access controls were suitably designed and did operate from January through March, so the problem is operation, not design, and the design opinion stays unmodified. From April through December, approvals, removals, and reviews all stopped, most of CC6 was not met, and the service auditor judged the effect pervasive. The opinion on operating effectiveness is therefore adverse. The results also report the deviations found in each control.\n\nSee [When the Opinion Is Modified](/isc/soc-engagements/evaluating-soc-2-controls#when-the-opinion-is-modified).",
+      "followups": [
+        "When does a system incident affect the description opinion?",
+        "Can an unmodified Type 2 report list exceptions?",
+        "How could another control keep a criterion met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01195.mcq-explain-choices": 1,
+    "MCQ-ISC-01195.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00738",
+  "hash": "85ee9ba23871",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00738.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,200,000: gross tuition of $12,000,000 less the $1,800,000 scholarship allowance.\n\n**$9,700,000.** This also subtracts the teaching assistants' $500,000 of stipends: $10,200,000 - $500,000. Students who perform services are paid for those services, so the stipends are compensation expense, not a reduction of tuition.\n\n**$10,200,000.** This is the answer. Scholarships that require no service from the student are a scholarship allowance, a reduction of gross tuition: $12,000,000 - $1,800,000 = $10,200,000.\n\n**$11,500,000.** This subtracts the stipends instead of the scholarships: $12,000,000 - $500,000. It reverses the rule: the no-service scholarships reduce tuition, and the stipends are an expense.\n\n**$12,000,000.** This reports tuition gross, as if the scholarships were an expense. Scholarships that require no service are a scholarship allowance, netted against gross tuition.\n\nThe $700,000 of donor-restricted scholarship gifts is there to distract. It is contribution revenue with donor restrictions, released as Polar awards the scholarships, and it does not change net tuition.",
+      "followups": [
+        "Where do the teaching assistants' stipends appear?",
+        "How are the restricted scholarship gifts released?",
+        "Is tuition an exchange transaction or a contribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00738.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a college or university reports tuition revenue.\n\nThe idea: a scholarship that asks nothing of the student is simply a lower price for the education. A stipend for teaching is pay for work. The two can look alike in cash, but one is a price reduction and the other is a cost of running the school.\n\n| Payment to or for students | Requires service? | Reported as |\n|---|---|---|\n| Merit and need-based scholarships | No | Scholarship allowance, a reduction of gross tuition |\n| Teaching assistant stipends | Yes | Compensation expense |\n\nTuition itself is an exchange transaction, so it follows ASC 606, and the scholarship allowance brings gross tuition down to the amount the university actually charges these students.\n\nGifts that donors restrict to scholarships are a separate stream. They are contribution revenue with donor restrictions, released when Polar awards the scholarships, and they do not change net tuition.\n\nFor Polar: gross tuition of $12,000,000 less the $1,800,000 scholarship allowance is net tuition revenue of $10,200,000. The $500,000 of stipends is compensation expense, and the $700,000 of restricted gifts is contribution revenue. See [Industry Notes: Colleges and Health Care](/far/specialized-reporting/not-for-profit-accounting#industry-notes-colleges-and-health-care).",
+      "followups": [
+        "How is net tuition shown in the statement of activities?",
+        "What if a scholarship required campus work?",
+        "How does this compare with hospital price concessions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00738.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with gross tuition.** $12,000,000 at standard rates.\n2. **Subtract scholarships that require no service.** They are a scholarship allowance: $12,000,000 - $1,800,000 = $10,200,000.\n3. **Exclude the stipends.** Teaching assistants perform services, so the $500,000 is compensation expense, not a tuition reduction.\n4. **Exclude the restricted gifts.** The $700,000 is contribution revenue with donor restrictions, a separate line that does not affect tuition.\n5. **Present the result.** Polar shows gross tuition of $12,000,000 less the $1,800,000 scholarship allowance, for net tuition revenue of $10,200,000.\n\nOn the exam, ask whether the student does anything for the money. Nothing: it reduces tuition. Work: it is an expense. A donor's gift for scholarships is a third thing altogether, contribution revenue, so it never enters the tuition computation.",
+      "followups": [
+        "What if half the scholarships required research work?",
+        "When are the $700,000 of gifts released?",
+        "Is net tuition revenue without donor restrictions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00738.mcq-explain-choices": 1,
+    "MCQ-FAR-00738.mcq-concept": 1,
+    "MCQ-FAR-00738.mcq-steps": 1
+  }
+}

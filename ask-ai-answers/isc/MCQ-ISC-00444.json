@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00444",
+  "hash": "b474710afb0b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00444.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is race condition; locking the record during each check and update. All four claims read the $500 balance before any of them saved its deduction, so the fix is to make the check and the update one step.\n\n**Race condition; validation of each claim's amount and format before approval.** The technique is right, but the control is not. Each $500 claim was well formed and within the $1,000 single-claim limit, so validating the input finds nothing wrong. The weakness is in the program's logic, not its input.\n\n**Race condition; locking the record during each check and update.** This is the answer. The system checks the remaining allowance and then acts on it. Four claims sent at the same instant all passed the check before any of them recorded its deduction, so all four were approved: 4 × $500 = $2,000 of claims against $500 of allowance, $1,500 too much. Locking the employee's record makes the second claim wait until the first has finished, and it then sees $0 left.\n\n**Replay attack; a one-time token in each submitted claim.** A replay attack resends a captured message. The employee did not capture and resend anything; each window loaded its own form, so each claim would carry its own valid token, and all four would still pass.\n\n**Buffer overflow; limits on the length of each input field.** A buffer overflow sends more data than a memory buffer can hold. Nothing here was too long; the claims were ordinary.\n\nThe $2,000 monthly allowance and the $1,000 limit on a single claim make input checks look like the answer, but every claim passed them. This is a time-of-check to time-of-use flaw, and the other fix the chapter gives is to have the database deduct the amount in one operation only if the balance still covers it.",
+      "followups": [
+        "How can a race condition give away access instead of money?",
+        "Would a reconciliation detect this kind of loss?",
+        "Why can't input validation catch a race condition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00444.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the race condition, a flaw in a program's logic rather than its input.\n\nMany programs check something and then act on what they found: check the balance, then approve the purchase. Between the check and the action there is a small gap. If two requests arrive at almost the same moment, both can pass the check before either one updates the record. This is a **time-of-check to time-of-use** flaw, and the attacker's trick is to send many requests at once so that they race through the gap.\n\nThe chapter's Panda gift card example shows the effect: five $100 orders against a $100 card, each reads $100 before any deduction is saved, all five are approved, and Panda ships $500 of goods for a $100 card.\n\nTwo points decide the control:\n\n- **Input validation does not help.** Every request is well formed, so there is nothing wrong with the input to catch.\n- **The fix is to make the check and the update one indivisible step**, by locking the record so a second request waits until the first has finished, or by having the database deduct the amount in a single operation only if the balance still covers it.\n\nA reconciliation can detect the loss afterward, but only the locking prevents it.\n\nAt Kodiak, an employee with $500 of allowance left submitted four $500 claims at the same instant from four browser windows. Each read $500, each was approved, and the balance ended at $0 after $2,000 of claims. That is a race condition, and locking the record during each check and update is the control that best prevents it. See [Race Conditions in Practice](/isc/security/threats-and-attacks#race-conditions-in-practice).",
+      "followups": [
+        "What does deducting in a single operation mean here?",
+        "What does time-of-check to time-of-use mean?",
+        "Can a race condition lead to privilege escalation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00444.mcq-explain-choices": 1,
+    "MCQ-ISC-00444.mcq-concept": 1,
+    "MCQ-ISC-00444.mcq-remember": 1
+  }
+}

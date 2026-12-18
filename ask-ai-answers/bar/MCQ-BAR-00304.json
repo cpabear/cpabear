@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00304",
+  "hash": "6467cee23f6a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00304.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is South, because it adds more value. When NPV and IRR rank mutually exclusive projects differently, follow NPV.\n\n**North, because its IRR is higher.** IRR is a percentage, and a percentage says nothing about scale. North earns 25% on $100,000, while South earns 18% on $400,000, four times as much. In dollars, South adds $61,091 of value and North $34,042, so South adds $61,091 - $34,042 = $27,049 more. IRR also assumes each project's cash flows are reinvested at its own IRR, which is less realistic than NPV's assumption of reinvestment at the required return.\n\n**South, because it adds more value.** This is the answer. NPV measures the dollars of value a project adds after earning Bear's 12% required return, and South's is larger.\n\n**North, because it costs less to undertake.** A smaller outlay matters only under capital rationing, when a company has more good projects than money and must rank them. Bear has enough capital for either project, so the cost of each is already reflected in its NPV.\n\n**Both, because each IRR exceeds the required return.** Accepting every project whose IRR beats the required return is the right rule for independent projects. These are mutually exclusive, so Bear can take only one, and it should take the one that adds more value.",
+      "followups": [
+        "Why is reinvestment at the IRR unrealistic?",
+        "What if Bear could fund only $100,000?",
+        "Can NPV and IRR ever disagree for independent projects?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00304.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what to do when NPV and IRR point to different projects.\n\nFor a single, independent project, the two methods agree: a positive NPV at the required return means the IRR is above it. The trouble comes with **mutually exclusive** projects, where choosing one rules out the other. Then the question is not \"is each project acceptable?\" but \"which one is better?\", and the two methods can give different answers.\n\nThey disagree here because of two weaknesses of IRR:\n\n- **Scale.** IRR is a rate, so it ignores the size of the investment. A small project can earn a high rate on a few dollars while a larger one adds more dollars at a lower rate.\n- **Reinvestment.** IRR assumes cash flows are reinvested at the IRR itself. NPV assumes reinvestment at the required return, which is more realistic.\n\n| Project | Investment | IRR | NPV at 12% |\n|---|---:|---:|---:|\n| North | $100,000 | 25% | $34,042 |\n| South | $400,000 | 18% | $61,091 |\n\nBoth clear 12%, so both are acceptable on their own. But the goal is to add as much value as possible, and NPV measures value in dollars. South adds $27,049 more, and Bear has the capital to fund it, so Bear should choose South. See [Internal Rate of Return (IRR)](/bar/business-analysis-prospective/investment-alternatives#internal-rate-of-return-irr).",
+      "followups": [
+        "How does timing of cash flows make IRR and NPV disagree?",
+        "What are the other limitations of IRR?",
+        "How would the profitability index rank these projects?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00304.mcq-explain-choices": 1,
+    "MCQ-BAR-00304.mcq-concept": 1,
+    "MCQ-BAR-00304.mcq-remember": 1
+  }
+}

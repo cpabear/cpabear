@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00699",
+  "hash": "076b1db9c1fc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00699.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $425,000. When the economy stopped being highly inflationary, the land's $450,000 was converted into LCU at the $0.09 rate on that date, $450,000 ÷ $0.09 = LCU 5,000,000, which became its new local currency basis. Translated at the $0.085 year-end rate, it is $425,000.\n\n**$127,500.** This translates the land's original cost, LCU 1,500,000, at the current rate: LCU 1,500,000 × $0.085. When the economy stops being highly inflationary, the land does not return to its original LCU cost. Its new basis is its dollar amount converted at the rate on the date of the change, LCU 5,000,000.\n\n**$425,000.** This is the answer: LCU 5,000,000 × $0.085. The $25,000 decrease from $450,000 is part of the translation adjustment in OCI.\n\n**$440,000.** This translates the new LCU 5,000,000 basis at the $0.088 average rate. Once the subsidiary is translated again, assets take the year-end rate.\n\n**$450,000.** This keeps the land at its remeasured dollar amount, as if the subsidiary were still remeasured. Once the economy stops being highly inflationary, the indicators govern again, the functional currency is the LCU, and the statements are translated with the current rate method.",
+      "followups": [
+        "What happens when an economy becomes highly inflationary instead?",
+        "Why isn't the original LCU 1,500,000 cost used?",
+        "Where does the $25,000 decrease go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00699.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the switch out of highly inflationary status.\n\nThe idea: while the economy was highly inflationary, the subsidiary was remeasured, so the land sat at a historical dollar amount, $450,000, while the LCU fell from $0.30 to $0.09. When the economy stops being highly inflationary, the indicators govern again, and the LCU is the functional currency. Translation needs LCU amounts to work from, and the rule does not go back to the original LCU 1,500,000 cost. It restates the land in LCU at the rate on the date of the change.\n\nThe rule: when an economy stops being highly inflationary, the dollar amounts of nonmonetary items are converted back into the local currency at the current rate on the date of the change, and those amounts become the new local currency basis.\n\n| Step | Calculation | Result |\n|---|---|--:|\n| New LCU basis, January 1, Year 5 | $450,000 ÷ $0.09 | LCU 5,000,000 |\n| Translate at December 31, Year 5 | LCU 5,000,000 × $0.085 | $425,000 |\n| Translation adjustment in OCI | $425,000 - $450,000 | ($25,000) |\n\nFrom January 1, Year 5, the current rate method applies, so the land takes the year-end rate each year. The mirror rule runs the other way: when an economy becomes highly inflationary, the translated dollar amounts at the end of the prior period become the historical basis. Either way, the change is prospective. See [Highly Inflationary Economies](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#highly-inflationary-economies).",
+      "followups": [
+        "Would a building be restated the same way?",
+        "Why isn't the land kept at $450,000 anymore?",
+        "How is the switch into high inflation handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00699.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method for Year 5.** The economy stopped being highly inflationary on January 1, Year 5, and the indicators point to the LCU, so the subsidiary is translated with the current rate method.\n2. **Find the land's new LCU basis.** Convert its dollar amount at the rate on the date of the change: $450,000 ÷ $0.09 = LCU 5,000,000.\n3. **Translate at year-end.** Assets take the current rate: LCU 5,000,000 × $0.085 = $425,000.\n4. **Note the adjustment.** $450,000 - $425,000 = $25,000 decrease, part of the translation adjustment in OCI.\n\nThe answer is $425,000.\n\nOn the exam, two rates matter in this kind of question: the rate on the date of the change sets the new local currency basis, and the year-end rate translates it. The original $0.30 purchase rate and the average rate play no part.",
+      "followups": [
+        "What if the LCU were worth $0.10 at year-end?",
+        "How does the reverse switch set the historical basis?",
+        "Where is the $25,000 decrease reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00699.mcq-explain-choices": 1,
+    "MCQ-BAR-00699.mcq-concept": 1,
+    "MCQ-BAR-00699.mcq-steps": 1
+  }
+}

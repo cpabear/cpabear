@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00466",
+  "hash": "82409971b001",
+  "answers": [
+    {
+      "id": "MCQ-REG-00466.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000. Both airfares count, 2 × $300 = $600, and lodging counts at $50 a night for each person, $100 a night for the two of them, or 4 × $100 = $400. Meals do not count. $600 + $400 = $1,000.\n\n**$600.** This counts only the airfare. Lodging away from home also counts when the care is given by a doctor in a hospital or similar facility and the trip has no significant element of personal pleasure, up to $50 a night for each person.\n\n**$700.** This leaves out Maya's airfare: $300 + $400 = $700. Transportation of a parent who must go with a child receiving care is a medical expense too.\n\n**$800.** This allows $50 a night for Eli only: $600 + (4 × $50) = $800. A person who must go with the patient counts as well, so the limit is $100 a night for the two of them.\n\n**$1,000.** This is the answer. The $150 room counts only up to the $100 limit for two people, 4 × $100 = $400, and the two airfares add $600.\n\nThe $240 of meals is not a medical expense at all, and the other $50 a night of the room is above the limit. The $1,000 then joins Maya's other medical expenses before the 7.5%-of-AGI floor.",
+      "followups": [
+        "What if Maya and Eli had booked separate rooms?",
+        "What if the room had cost only $80 a night?",
+        "Does the 7.5% floor apply to these costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00466.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which travel costs count as medical expenses.\n\nTravel for medical care is a medical expense, but each kind of cost has its own rule:\n\n| Cost | Rule | Maya and Eli |\n|---|---|---:|\n| Transportation to and from care | Counts, including a parent who must go with a child who is the patient | 2 × $300 = $600 |\n| Lodging away from home | Counts for care by a doctor in a hospital or similar facility, on a trip with no significant element of personal pleasure, up to $50 a night for each person, including a person who must go with the patient | 4 × $100 = $400 |\n| Meals on the trip | Do not count | $0 |\n| Total | | $1,000 |\n\nTwo points make this question work. First, Maya is not the patient, but a parent who must go with a child counts for both transportation and lodging. Second, the $50 limit is per person, not per room, so one $150 room shared by two people counts at 2 × $50 = $100 a night, and the other $50 a night is not a medical expense.\n\nThe $1,000 then joins Maya's other medical expenses, and only the total above 7.5% of AGI is deductible. See [Home Improvements and Travel for Medical Care](/reg/taxation-of-individuals/adjustments-and-deductions#home-improvements-and-travel-for-medical-care).",
+      "followups": [
+        "Would the trip qualify if it included a vacation?",
+        "Does a home elevator count as a medical expense?",
+        "What if Eli were an adult traveling alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00466.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the transportation.** Eli's airfare counts, and so does Maya's, because a parent must go with a child who is the patient: 2 × $300 = $600.\n2. **Find the lodging limit.** $50 a night for each person, Eli and Maya: 2 × $50 = $100 a night.\n3. **Compare it with the room.** The room costs $150 a night, so only $100 a night counts.\n4. **Compute the lodging.** 4 nights × $100 = $400.\n5. **Drop the meals.** The $240 does not count.\n6. **Total.** $600 + $400 = $1,000.\n\nThe answer is $1,000, before the 7.5%-of-AGI floor. On the exam, apply the $50 limit per person and per night, then compare it with what was actually paid.",
+      "followups": [
+        "What if they had stayed 6 nights instead?",
+        "Where does this $1,000 go on Maya's return?",
+        "How is the 7.5% floor applied to this total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00466.mcq-explain-choices": 1,
+    "MCQ-REG-00466.mcq-concept": 1,
+    "MCQ-REG-00466.mcq-steps": 1
+  }
+}

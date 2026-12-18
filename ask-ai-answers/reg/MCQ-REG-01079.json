@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01079",
+  "hash": "88f6cb6cd79d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01079.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the new elevator. Qualified improvement property (QIP) covers interior improvements to a nonresidential building made after the building was first placed in service, but the definition names three exclusions: enlargements, elevators and escalators, and the internal structural framework.\n\n**A new elevator.** This is the one to recode. An elevator is excluded from QIP by name, so it is treated as part of the building: 39-year nonresidential real property, straight-line under the mid-month convention, with no bonus depreciation. The draft's 100% bonus depreciation on it is an error.\n\n**Interior walls and doors.** These are interior, nonstructural work inside a building first placed in service in 1995, so they are QIP: 15-year straight-line property that qualifies for 100% bonus depreciation. The draft coded them correctly.\n\n**New ceilings and lighting.** These are also interior improvements with no enlargement, elevator, or structural framework involved. They are QIP, and the draft is right.\n\n**New flooring.** Flooring is an interior improvement too, so it is QIP, like the flooring in Kodiak's office build-out.\n\nThe timing test is met for all four: the improvements were placed in service in 2026, long after the building was first placed in service in 1995. That Bear bought the building only in March 2026 does not matter, because the test looks at when the building was first placed in service by anyone, not when the current owner acquired it.\n\n| Improvement | QIP? | Recovery | Bonus |\n|---|---|---|---|\n| Interior walls and doors | Yes | 15-year, straight-line | 100% |\n| Ceilings and lighting | Yes | 15-year, straight-line | 100% |\n| Flooring | Yes | 15-year, straight-line | 100% |\n| Elevator | No | 39-year, straight-line, mid-month | None |",
+      "followups": [
+        "Why does QIP count in the 40% test?",
+        "How is the elevator depreciated in its first year?",
+        "What recovery period applies to a new roof?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01079.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to classify improvements to a building, which decides both the recovery period and whether bonus depreciation applies.\n\nThe idea: most of a building is 39-year property with no bonus depreciation, but interior improvements made after the building is already in service are carved out. They are qualified improvement property (QIP), recovered over 15 years straight-line and eligible for bonus depreciation, which usually means they are written off at once.\n\nThe rule: QIP is an improvement to the interior of a nonresidential building, placed in service after the building was first placed in service by anyone, other than:\n\n- an enlargement of the building,\n- an elevator or escalator, or\n- the internal structural framework.\n\nAnything excluded stays part of the building: 39-year straight-line property under the mid-month convention, with no bonus depreciation.\n\nApplied to Bear: the building was first placed in service in 1995, and the improvements came in 2026, so the timing test is met. The walls and doors, the ceilings and lighting, and the flooring are interior and nonstructural, so they are QIP, and the draft's 100% bonus depreciation is right. The elevator is one of the named exclusions, so the reviewer recodes it as 39-year property and removes its bonus depreciation.\n\nKodiak's office build-out passes the same test in the exercise: the contractor invoices show interior walls, ceilings, lighting, and flooring, with no enlargement, elevator, or structural work. See note 4 in [Source Data](/reg/property-transactions/reviewing-a-depreciation-schedule#source-data) and the review of the build-out in the [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "Is QIP straight-line or declining balance?",
+        "Does a building itself ever get bonus depreciation?",
+        "Why did Kodiak's build-out qualify as QIP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01079.mcq-explain-choices": 1,
+    "MCQ-REG-01079.mcq-concept": 1
+  }
+}

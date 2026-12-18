@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01872",
+  "hash": "798114509c04",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01872.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3. The auditor risk-assesses only Type B programs that exceed 25% of the Type A threshold, and for Bear County that is 25% of $1,500,000, or $375,000.\n\n**1.** This uses 25% of $3,000,000 = $750,000, so only the $1,100,000 highway planning grant would qualify. $3,000,000 is the flat threshold for total expenditures over $100 million to $1 billion; Bear County's $50 million is in the 3% tier.\n\n**3.** This is the answer. The Type A threshold is 3% × $50,000,000 = $1,500,000, and 25% of it is $375,000. The highway planning ($1,100,000), senior nutrition ($600,000), and emergency shelter ($400,000) grants exceed $375,000.\n\n**4.** This uses 25% of $1,000,000 = $250,000, which adds the $300,000 library services grant. $1,000,000 is the threshold only for totals up to $34 million.\n\n**6.** This risk-assesses every Type B program. The Uniform Guidance spares the auditor from assessing small Type B programs: those at or below 25% of the Type A threshold are not risk-assessed.\n\n| Program | Expenditures | Over $375,000? |\n|---|---|---|\n| Highway planning | $1,100,000 | Yes |\n| Senior nutrition | $600,000 | Yes |\n| Emergency shelter | $400,000 | Yes |\n| Library services | $300,000 | No |\n| Victim assistance | $200,000 | No |\n| Election security | $150,000 | No |\n\nThe $1,100,000 highway planning grant is Type B even though it exceeds $1,000,000, because Bear County's Type A threshold is $1,500,000.",
+      "followups": [
+        "Is there a cap on high-risk Type B programs?",
+        "Would the answer change for a low-risk auditee?",
+        "Do high-risk Type B programs count toward coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01872.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests Step 3 of major program determination: which Type B programs the auditor must risk-assess.\n\nThe idea: Type B programs are the smaller programs. Most are too small to matter much, so the auditor looks only at the larger ones to find any that are high risk and should be audited as major programs.\n\nThe rule: the auditor performs risk assessments only on Type B programs that exceed 25% of the Type A threshold; smaller Type B programs are not risk-assessed. The auditor is also not required to identify more high-risk Type B programs than one-fourth of the number of low-risk Type A programs found in Step 2. The 25% is applied to the Type A threshold from Step 1, so that threshold must be right first.\n\nApplied to Bear County: total federal awards expended are $50 million, in the over $34 million to $100 million tier, so the Type A threshold is 3% × $50,000,000 = $1,500,000. Twenty-five percent of that is $375,000. Three Type B programs exceed it, the $1,100,000, $600,000, and $400,000 grants, so the auditor risk-assesses those three. The $300,000, $200,000, and $150,000 programs are not risk-assessed.\n\nSee [Step 3: Identify High-Risk Type B Programs](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-3-identify-high-risk-type-b-programs).",
+      "followups": [
+        "How many high-risk Type B programs must the auditor identify?",
+        "What happens to a high-risk Type B program in Step 4?",
+        "What happens to Type B programs that are not risk-assessed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01872.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the Type A threshold.** $50 million is over $34 million and not over $100 million, so the threshold is 3% × $50,000,000 = $1,500,000.\n2. **Find the risk-assessment cutoff.** 25% × $1,500,000 = $375,000.\n3. **Compare each Type B program with the cutoff.** $1,100,000: yes. $600,000: yes. $400,000: yes. $300,000: no. $200,000: no. $150,000: no.\n4. **Count.** Three programs exceed $375,000.\n\nThe auditor risk-assesses 3 programs. On the exam, compute the Type A threshold before the 25% cutoff; a wrong tier in Step 1 carries through to every later step.",
+      "followups": [
+        "What if Bear County's total were $30 million?",
+        "Can a Type B program expend more than $1,000,000?",
+        "How does the one-fourth limit on high-risk Type B programs work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01872.mcq-explain-choices": 1,
+    "MCQ-AUD-01872.mcq-concept": 1,
+    "MCQ-AUD-01872.mcq-steps": 1
+  }
+}

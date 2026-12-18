@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00269",
+  "hash": "ab79a391fb75",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00269.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is side agreements allowing customers to return December shipments. A December spike in sales in a business that is not seasonal, followed by unusually heavy January returns of December shipments, is the classic pattern of undisclosed side agreements giving customers a right of return.\n\n**Side agreements allowing customers to return December shipments.** This is the answer. AU-C 240 cites a trend analysis of revenue and sales returns by month, shortly before and after year-end, as a way to reveal such agreements. Rights of return like these, if known, would preclude recognizing the revenue. Goods were pushed to customers who could send them back, and many did.\n\n**Strong seasonal demand for Kodiak's products during the holiday season.** The stem says Kodiak's business is not seasonal, and genuine holiday sales would not come back at five times the normal rate in January.\n\n**Weak credit controls over December sales to new and risky customers.** Weak credit controls would show up as uncollected receivables and write-offs, not as goods coming back.\n\n**Revenue understated by December shipments recorded in January.** Recording December shipments in January would lower December sales, the opposite of the spike the auditor sees.\n\nThe two facts work only together. The December spike alone could be a good month, and the January returns alone could be a quality problem. A spike that comes back is the signature of a side agreement.",
+      "followups": [
+        "How would the auditor confirm a side agreement exists?",
+        "How does channel stuffing relate to this pattern?",
+        "What other analytics point to revenue fraud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00269.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests an analytical procedure that points to revenue fraud: a trend analysis of revenue and sales returns by month, shortly before and after year-end.\n\nRevenue recognition is a presumed fraud risk, and side agreements that change the terms of a sale are one of the ways revenue is manipulated. A side agreement giving a customer the right to return goods would, if known, preclude recognizing the revenue. Because the agreement is undisclosed, the sales look normal in the records. The pattern shows up in the timing:\n\n| Month | What a side agreement produces |\n|---|---|\n| December, the last month of the year | A spike in sales as goods are pushed to customers |\n| January | A wave of returns of December shipments |\n\nAU-C 240 gives this trend analysis as an example of an analytical procedure that can reveal undisclosed side agreements, and the chapter calls a December spike followed by January returns the classic pattern.\n\nKodiak's numbers fit it. December sales were 60% higher than in any other month, in a business that is not seasonal, and returns of December shipments recorded in January were five times normal. Goods were pushed to customers who could send them back, and the revenue should not have been recognized. The pattern most likely indicates side agreements allowing customers to return December shipments, and the auditor responds, for example, by confirming sales terms, including any rights of return, with customers. See [Analytical Procedures That Point to Revenue Fraud](/aud/audit-planning-and-risk-assessment/fraud-risk#analytical-procedures-that-point-to-revenue-fraud).",
+      "followups": [
+        "How does a production capacity test expose fictitious sales?",
+        "What would rising days sales outstanding suggest?",
+        "Which other revenue schemes does the presumption cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00269.mcq-explain-choices": 1,
+    "MCQ-AUD-00269.mcq-concept": 1,
+    "MCQ-AUD-00269.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00199",
+  "hash": "16d3d57062d0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00199.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $3,000. The First Bank payroll overdraft is offset against the First Bank checking account, and the Second Bank overdraft, with nothing at its own bank to offset, is a current liability.\n\n**$47,000; $0.** This nets both overdrafts against the positive balances: $42,000 - $7,000 - $3,000 + $15,000 = $47,000. An overdraft may be offset only against an account at the same bank. Grizzly has no positive balance at Second Bank, so the $3,000 cannot be netted against First Bank or Third Bank.\n\n**$50,000; $3,000.** This is the answer. Cash is $42,000 - $7,000 (both at First Bank) + $15,000 (Third Bank) = $50,000. The $3,000 Second Bank overdraft is reported as a current liability.\n\n**$54,000; $7,000.** This offsets the wrong overdraft: $42,000 - $3,000 + $15,000 = $54,000, leaving the $7,000 First Bank overdraft as a liability. It is the other way around. The $7,000 sits at the same bank as the $42,000 checking account, so it may be offset; the $3,000 at Second Bank may not.\n\n**$57,000; $10,000.** This offsets nothing: $42,000 + $15,000 = $57,000 of cash and $7,000 + $3,000 = $10,000 of overdrafts. Offsetting at the same bank is permitted, and Grizzly offsets wherever GAAP permits, so the First Bank overdraft is netted.\n\nThe Third Bank savings plays no part in the offsetting. It is simply part of cash, and it cannot absorb either overdraft because neither one is at Third Bank.",
+      "followups": [
+        "What if Grizzly had a positive account at Second Bank?",
+        "Why can overdrafts be offset at the same bank?",
+        "Where does a bank overdraft appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00199.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how bank overdrafts are reported, and the one case in which they may be offset.\n\nThe idea in plain English: an overdraft is money Grizzly owes its bank. When Grizzly has another account at the same bank with a positive balance, the bank holds both, and the two can be netted. A different bank has no claim on that money, so an overdraft there stays a debt.\n\nThe rule: **bank overdrafts are generally current liabilities.** A negative balance may be offset against a positive balance **at the same bank**, but never against an account at a different bank.\n\nGrizzly's accounts, bank by bank:\n\n| Bank | Accounts | Net | Reported as |\n|---|---|---:|---|\n| First Bank | $42,000 checking, ($7,000) payroll | $35,000 | Cash |\n| Second Bank | ($3,000) checking | ($3,000) | Current liability |\n| Third Bank | $15,000 savings | $15,000 | Cash |\n\nCash is $35,000 + $15,000 = $50,000, and the current liability for bank overdrafts is $3,000.\n\nGrouping by bank first is the safest way to work these questions: net within each bank, then report each bank's net as cash if positive or as a current liability if negative. See [Restricted Cash and Overdrafts](/far/assets/cash-and-receivables#restricted-cash-and-overdrafts).",
+      "followups": [
+        "How is restricted cash reported on the balance sheet?",
+        "Can a compensating balance be included in cash?",
+        "What if the payroll account were at Second Bank?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00199.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Group the accounts by bank.** First Bank: $42,000 and ($7,000). Second Bank: ($3,000). Third Bank: $15,000.\n2. **Net within First Bank.** Both accounts are at the same bank, so offset: $42,000 - $7,000 = $35,000.\n3. **Check Second Bank.** Its only account is overdrawn, with nothing to offset at that bank, so the $3,000 is a current liability.\n4. **Add Third Bank.** $15,000 of savings, all cash.\n5. **Total cash.** $35,000 + $15,000 = $50,000.\n6. **Answer in the order asked.** Cash first, then the overdraft liability: $50,000; $3,000.\n\nOn the exam, net by bank, never across banks. A choice that nets every overdraft against total cash is almost always offered, and it is always wrong unless every overdraft has a positive account at its own bank.",
+      "followups": [
+        "What if the payroll overdraft were $50,000?",
+        "What if the Third Bank account were overdrawn too?",
+        "Could the Second Bank overdraft ever be offset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00199.mcq-explain-choices": 1,
+    "MCQ-FAR-00199.mcq-concept": 1,
+    "MCQ-FAR-00199.mcq-steps": 1
+  }
+}

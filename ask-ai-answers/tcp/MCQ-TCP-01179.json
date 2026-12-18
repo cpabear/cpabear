@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01179",
+  "hash": "93df46b6703e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01179.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. A theft is a disposition: the insurance proceeds are the amount realized, the gain is measured from the truck's adjusted tax basis, and §1245 recaptures the gain as ordinary income up to the depreciation.\n\n**$0.** This treats the theft as a nonevent, which is how it looks from the book fixed-asset system that still lists the truck. A theft is a disposition, and the gain can be deferred only by electing §1033 and reinvesting in replacement property. Polar used the money to pay down debt, so nothing is deferred.\n\n**$18,000.** The truck's adjusted basis is $60,000 - $44,000 = $16,000, so the $34,000 of proceeds produce an $18,000 gain. The gain is less than the $44,000 of depreciation, so all of it is §1245 ordinary income.\n\n**$34,000.** This treats the whole insurance payment as income. Like the price in a sale, the proceeds are reduced by the truck's adjusted basis, and only the excess is gain.\n\n**$44,000.** This recaptures all of the depreciation. Section 1245 recaptures the lesser of the gain or the depreciation, and the gain is only $18,000.\n\nThe $27,000 book value plays no part. Adjusted basis comes from the tax fixed-asset records, which reflect the tax depreciation, not from the books.",
+      "followups": [
+        "What if Polar had elected §1033 and bought a new truck?",
+        "Where does a theft gain go on Form 4684 and Form 4797?",
+        "Why use tax basis instead of the truck's book value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01179.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests completeness: finding dispositions that never reach the book fixed-asset system's disposal report, and then measuring them correctly.\n\nThe idea is that a casualty or theft takes an asset out of the business just as a sale does. The insurance company, not a buyer, pays for it, but the tax result works the same way: the proceeds are the amount realized, and the gain or loss is measured from the asset's adjusted basis. Because no sale was recorded, the fixed-asset system often keeps listing the asset, so the reviewer finds the disposition in the insurance file.\n\nThe rule: insurance proceeds above adjusted basis are a gain unless the client elects §1033 deferral and reinvests in replacement property. The basis comes from the tax fixed-asset records, and a gain on depreciable equipment is §1245 recapture up to the depreciation.\n\nApplied to Polar: the truck's tax basis is $60,000 - $44,000 = $16,000. The $34,000 of proceeds produce an $18,000 gain. Polar did not replace the truck, so §1033 cannot defer it. The gain is less than the $44,000 of depreciation, so all $18,000 is ordinary income, computed in Form 4797, Part III.\n\nSee [Completeness: Find Every Disposition](/tcp/property-transactions/how-to-review-asset-disposition-schedules#completeness-find-every-disposition) for the documents to check.",
+      "followups": [
+        "Is a casualty loss on business equipment deductible?",
+        "How does a condemnation award differ from an insurance payment?",
+        "Would the answer change if the gain exceeded the depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01179.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm a disposition.** The truck was stolen and the insurer paid for it, so the theft goes on the schedule even though no sale was recorded.\n2. **Check for deferral.** Polar did not reinvest the proceeds, so no §1033 deferral is available.\n3. **Find the adjusted tax basis.** $60,000 cost - $44,000 tax depreciation = $16,000. Ignore the $27,000 book value.\n4. **Compute the gain.** $34,000 proceeds - $16,000 basis = $18,000.\n5. **Split the character.** Recapture is the lesser of the $18,000 gain or the $44,000 of depreciation: $18,000. Nothing is left for §1231.\n\nOrdinary income is $18,000. On the exam, ask whether each event took an asset out of the client's hands before you compute anything.",
+      "followups": [
+        "What if Polar's insurer had paid $70,000 instead?",
+        "How would a §1033 election change Polar's basis in a new truck?",
+        "Does Polar get 2026 depreciation on the truck before the theft?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01179.mcq-explain-choices": 1,
+    "MCQ-TCP-01179.mcq-concept": 1,
+    "MCQ-TCP-01179.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00842",
+  "hash": "2c92f39d1503",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00842.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2.67. The numerator subtracts the current year's cumulative preferred dividend, declared or not, and the denominator is the weighted average restated for the stock split, which came before the statements were issued.\n\n**$2.40.** This divides by the 200,000 shares outstanding at year-end after the split: 100,000 × 2 = 200,000, and $480,000 ÷ 200,000 = $2.40. Basic EPS uses a weighted average, so the July shares count for six months of the year.\n\n**$2.67.** This is the answer. The weighted average before the split is 80,000 + 20,000 × 6/12 = 90,000 shares, and the split doubles it to 180,000. Income available to common shareholders is $520,000 - $40,000 = $480,000. $480,000 ÷ 180,000 = $2.67.\n\n**$2.89.** This leaves out the preferred dividend because the board did not declare it: $520,000 ÷ 180,000 = $2.89. The preferred stock is cumulative, so the current year's dividend reduces income available to common shareholders whether or not it is declared.\n\n**$5.33.** This ignores the stock split because it came after year-end: $480,000 ÷ 90,000 = $5.33. A split that occurs after year-end but before the statements are issued is applied retroactively to all periods presented, as if it had occurred at the beginning of the year.",
+      "followups": [
+        "What if the split happened after the statements were issued?",
+        "Is Year 1 EPS restated for the split too?",
+        "What if the preferred stock were noncumulative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00842.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two basic EPS rules: the cumulative preferred dividend in the numerator, and a stock split in the denominator.\n\n**Numerator.** Basic EPS starts with net income and subtracts the dividends that belong to preferred shareholders for the period. For cumulative preferred stock, that is the current year's dividend whether or not the board declared it, because a skipped cumulative dividend is still owed before common shareholders get anything. Grizzly: $520,000 - $40,000 = $480,000.\n\n**Denominator.** Shares issued for cash are weighted by the months outstanding: 80,000 + 20,000 × 6/12 = 90,000. A stock split, though, changes the number of shares without bringing in resources. So it is treated as if it had occurred at the beginning of the earliest period presented, and every share count is restated. The same treatment applies to a split **after year-end but before the statements are issued**, so EPS matches the share structure readers see when the statements come out.\n\n| Step | Shares |\n|---|---:|\n| Weighted average before the split | 90,000 |\n| Restated for the 2-for-1 split | 180,000 |\n\n**Result.** $480,000 ÷ 180,000 = $2.67. Prior-year EPS presented with it would be restated for the split as well. See [Stock Dividends and Stock Splits](/far/specialized-reporting/public-company-reporting#stock-dividends-and-stock-splits).",
+      "followups": [
+        "How would a 10% stock dividend be handled instead?",
+        "How are treasury share purchases weighted?",
+        "What if the split had happened on July 1, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00842.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the weighted average before the split.** 80,000 shares all year, plus 20,000 from July 1: 80,000 + 20,000 × 6/12 = 90,000.\n2. **Apply the split retroactively.** It came on February 10, Year 3, before the Year 2 statements were issued, so restate: 90,000 × 2 = 180,000.\n3. **Compute the numerator.** Subtract the current year's cumulative dividend, declared or not: $520,000 - $40,000 = $480,000.\n4. **Divide.** $480,000 ÷ 180,000 = $2.667, which rounds to $2.67.\n\nGrizzly reports basic EPS of $2.67 for Year 2.\n\nOn the exam, check the date of any split or stock dividend against two dates: year-end and the date the statements are issued. Anything before issuance is applied to the whole year.",
+      "followups": [
+        "What if the July shares had been issued on April 1?",
+        "What would basic EPS be if the split were 3-for-1?",
+        "What if the board had declared the $40,000 dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00842.mcq-explain-choices": 1,
+    "MCQ-FAR-00842.mcq-concept": 1,
+    "MCQ-FAR-00842.mcq-steps": 1
+  }
+}

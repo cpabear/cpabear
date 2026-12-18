@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01252",
+  "hash": "5e39529d49d6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01252.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $53,250. Interest on weighted-average capital weights each capital balance by the part of the year it was outstanding, and Bear's total share is its own interest plus half of what is left after both partners' interest.\n\n**$51,500.** This uses Polar's $150,000 ending capital, giving Polar $15,000 of interest. Total interest becomes $33,000, the remainder $67,000, and Bear's half $33,500, for $18,000 + $33,500. Polar's capital was $150,000 for only the last four months, so year-end capital overstates the average.\n\n**$52,250.** This takes the simple average of Polar's beginning and ending capital, ($120,000 + $150,000) ÷ 2 = $135,000, for $13,500 of interest. That ignores the six months when Polar's capital was only $90,000. A weighted average uses every balance for the months it lasted.\n\n**$53,000.** This uses Polar's $120,000 beginning capital, $12,000 of interest. Interest on beginning capital ignores contributions and withdrawals during the year, but this agreement asks for weighted-average capital.\n\n**$53,250.** This is the answer. Polar's weighted-average capital is $115,000, so its interest is $11,500. Bear's interest is $18,000. The remainder is $100,000 - $29,500 = $70,500, and Bear's half is $35,250, for $18,000 + $35,250 = $53,250.\n\n| Period | Polar's capital | Months | Weighted |\n|---|---:|---:|---:|\n| Jan 1 to Mar 1 | $120,000 | 2 | $20,000 |\n| Mar 1 to Sep 1 | 90,000 | 6 | 45,000 |\n| Sep 1 to Dec 31 | 150,000 | 4 | 50,000 |\n| Weighted average | | 12 | $115,000 |\n\nA smaller interest allowance for Polar leaves a bigger remainder, so any error in Polar's average shows up in Bear's share.",
+      "followups": [
+        "What is Polar's total share of net income here?",
+        "What if interest were on beginning capital instead?",
+        "How do I compute a bonus measured after the bonus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01252.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests interest on weighted-average capital. An interest allowance rewards partners for the capital they keep in the business. If capital changes during the year, the fairest measure is how much capital was in place and for how long, not the balance on a single date.\n\nThe rule: weight each balance by the fraction of the year it was outstanding and add the results. Interest is the agreed rate times that average. Interest allowances, like salary allowances, are steps in dividing net income, not expenses, and whatever remains after them is shared in the residual ratio.\n\nPolar's capital was $120,000 for two months, $90,000 for six months after the March 1 withdrawal, and $150,000 for four months after the September 1 contribution. The weighted average is $20,000 + $45,000 + $50,000 = $115,000, so Polar's interest is $11,500. Bear's capital never changed, so its interest is 10% of $180,000, or $18,000. That leaves $100,000 - $29,500 = $70,500 to split equally, $35,250 each, and Bear's total share is $53,250. The question asks about Bear, but Bear's answer depends on getting Polar's average right, because Polar's interest sets the size of the remainder.\n\nThe chapter shows the weighting in [Bonuses and Interest on Average Capital](/far/equity/partnerships#bonuses-and-interest-on-average-capital).",
+      "followups": [
+        "What would change if Polar withdrew on June 1?",
+        "Do Bear's and Polar's shares add to net income?",
+        "How would a salary allowance change this division?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01252.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Weight Polar's capital by months.** $120,000 × 2/12 = $20,000; $90,000 × 6/12 = $45,000; $150,000 × 4/12 = $50,000.\n2. **Add for the weighted average.** $20,000 + $45,000 + $50,000 = $115,000.\n3. **Compute interest.** Polar: 10% × $115,000 = $11,500. Bear: 10% × $180,000 = $18,000.\n4. **Find the remainder.** $100,000 - $18,000 - $11,500 = $70,500.\n5. **Split it equally.** $70,500 ÷ 2 = $35,250 each.\n6. **Total Bear's share.** $18,000 + $35,250 = $53,250.\n\nBear's share is $53,250. Exam habit: lay out the balances on a timeline with the months between changes before you multiply, so no period is skipped.",
+      "followups": [
+        "What is Polar's interest if it never withdrew capital?",
+        "How is weighted-average capital different from average capital?",
+        "What if the remainder were shared 60:40?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01252.mcq-explain-choices": 1,
+    "MCQ-FAR-01252.mcq-concept": 1,
+    "MCQ-FAR-01252.mcq-steps": 1
+  }
+}

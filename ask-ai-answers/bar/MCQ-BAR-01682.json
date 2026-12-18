@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01682",
+  "hash": "e6fc91e14c71",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01682.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,070,000. The reconciliation starts with the net change in fund balances and adjusts for each difference between modified accrual and full accrual.\n\n**($730,000).** This leaves out the $1,800,000 of capital outlay. The funds reported it as expenditures, but the government-wide statements capitalize those assets, so it is added back; only depreciation is an expense government-wide.\n\n**($330,000).** This subtracts the $700,000 of principal repaid instead of adding it. Repaying principal was an expenditure in the funds, but government-wide it only reduces the bond liability, so it is added back.\n\n**$830,000.** This subtracts the $120,000 increase in unavailable revenue. When unavailable revenue grows, full accrual recognized revenue this year that the funds deferred, so the change in net position is higher than the change in fund balances. An increase is added.\n\n**$1,070,000.** This is the answer: -$400,000 + $1,800,000 - $1,100,000 + $700,000 + $120,000 - $50,000.\n\n| Reconciling item | Amount |\n|---|--:|\n| Net change in fund balances | ($400,000) |\n| Capital outlay | 1,800,000 |\n| Depreciation | (1,100,000) |\n| Principal repaid | 700,000 |\n| Increase in unavailable revenue | 120,000 |\n| Internal service fund decrease | (50,000) |\n| Change in net position | $1,070,000 |\n\nA decrease in fund balances can sit alongside an increase in net position, as it does here, because the funds expend capital outlay and debt principal that the government-wide statements capitalize or treat as a liability reduction.",
+      "followups": [
+        "How would bond proceeds affect this reconciliation?",
+        "What if unavailable revenue had decreased instead?",
+        "How is pension expense above contributions handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01682.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reconciliation of the net change in governmental fund balances to the change in net position of governmental activities.\n\nThe idea: the funds measure flows of current financial resources, while the government-wide statements measure economic resources on the full accrual basis. The reconciliation walks from one result to the other by undoing each difference.\n\nThe rule, from the chapter's table:\n\n- **Add** capital outlay, which the funds expend but the government-wide statements capitalize; **subtract** depreciation, which the funds never record.\n- **Subtract** bond proceeds, an other financing source in the funds but a liability government-wide; **add** principal repaid.\n- **Add** an increase in unavailable revenue; **subtract** a decrease.\n- **Subtract** an increase in accrued interest.\n- **Add** an increase in internal service fund net position, or **subtract** a decrease.\n- **Subtract** pension and OPEB expense in excess of contributions.\n\nApplied to Grizzly County: start with the $400,000 decrease. Add capital outlay of $1,800,000 and subtract depreciation of $1,100,000. Add the $700,000 of principal repaid. Add the $120,000 increase in unavailable revenue, because full accrual recognized it this year. Subtract the internal service fund's $50,000 decrease, because that fund is part of governmental activities. The change in net position is -$400,000 + $1,800,000 - $1,100,000 + $700,000 + $120,000 - $50,000 = $1,070,000, an increase.\n\nSee [Net Change in Fund Balances to Change in Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#net-change-in-fund-balances-to-change-in-net-position).",
+      "followups": [
+        "Why are transfers between governmental funds not reconciling items?",
+        "How does an increase in accrued interest affect the reconciliation?",
+        "Why is the internal service fund part of governmental activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01682.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the net change in fund balances.** ($400,000).\n2. **Capital assets.** Add capital outlay and subtract depreciation: -$400,000 + $1,800,000 - $1,100,000 = $300,000.\n3. **Debt.** Add principal repaid: $300,000 + $700,000 = $1,000,000.\n4. **Unavailable revenue.** Add the increase: $1,000,000 + $120,000 = $1,120,000.\n5. **Internal service fund.** Subtract its decrease: $1,120,000 - $50,000 = $1,070,000.\n\nThe change in net position is a $1,070,000 increase. On the exam, ask of each item whether full accrual makes net position higher or lower than the funds' result.",
+      "followups": [
+        "What if $2,000,000 of bonds had also been issued?",
+        "How would a decrease in unavailable revenue change the answer?",
+        "What if pension expense exceeded contributions by $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01682.mcq-explain-choices": 1,
+    "MCQ-BAR-01682.mcq-concept": 1,
+    "MCQ-BAR-01682.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00744",
+  "hash": "d2f360ff7bf6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00744.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. A sale of depreciable property to a controlled entity cannot use the installment method, so the whole gain is recognized in 2026, and §1239 makes it ordinary.\n\n**$40,000.** This applies the installment method to the whole $120,000 gain: $120,000 ÷ $150,000 = 80% of the $50,000 first payment. Recapture is never deferred, and here the installment method is not available at all.\n\n**$86,667.** This is the draft's figure: the $70,000 of recapture plus one-third of the $50,000 gain above it, because $50,000 of the $150,000 price arrived in 2026: $70,000 + $16,667. Section 453(g) denies the installment method for this sale, so nothing is deferred.\n\n**$120,000.** This is the answer. Dana owns 100% of Honey Security, so it is her controlled entity, and the equipment is depreciable in its hands. She cannot show that avoiding tax was not a principal purpose, so all payments are treated as received in 2026. The gain is $150,000 - ($100,000 - $70,000) = $120,000: $70,000 of §1245 recapture and $50,000 made ordinary by §1239.\n\n**$150,000.** This reports the whole price as gain. Dana recovers her $30,000 adjusted basis first.\n\nThe interest Dana receives in 2027 and 2028 is interest income in those years; only the price is accelerated.",
+      "followups": [
+        "Could Dana defer gain by proving no tax motive?",
+        "What if the equipment would not be depreciable to the buyer?",
+        "How is the interest in 2027 and 2028 taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00744.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two related-party rules that work together when an owner sells depreciable property to her own corporation.\n\n**Section 1239** makes gain ordinary on a sale of property that is depreciable in the buyer's hands, between a person and a controlled entity, in either direction. Otherwise an owner could sell an asset to her corporation at a capital gain while the corporation depreciated the higher basis against ordinary income.\n\n**Section 453(g)** shuts off the installment method for the same kind of sale, unless the seller shows that avoiding tax was not a principal purpose. All payments are treated as received in the year of sale, so the whole gain is recognized then.\n\n| Dana's sale | Amount |\n|---|---:|\n| Price | $150,000 |\n| Adjusted basis: $100,000 - $70,000 | (30,000) |\n| Gain, all recognized in 2026 | $120,000 |\n| §1245 recapture | 70,000 |\n| Rest of the gain, ordinary under §1239 | 50,000 |\n\nDana owns all of Honey Security, so it is her controlled entity, and the equipment is depreciable to the corporation. She cannot make the showing, so the draft's installment treatment fails. The recapture is computed in Part III of Form 4797, and the §1239 gain goes in Part II, line 11, so none of it reaches the §1231 netting. The answer is $120,000. See [Installment Sales After the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#installment-sales-after-the-year-of-sale).",
+      "followups": [
+        "Why does §1239 make the gain ordinary?",
+        "Does §267 matter if this sale produced a loss?",
+        "How did the draft arrive at $86,667?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00744.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for a controlled entity.** Dana owns 100% of Honey Security, and the equipment is depreciable in its hands, so §1239 and §453(g) both apply.\n2. **Check the escape.** Dana cannot show that avoiding tax was not a principal purpose, so the installment method is not available.\n3. **Treat all payments as received in 2026.** The full $150,000 price is taken into account now.\n4. **Compute the adjusted basis.** $100,000 - $70,000 = $30,000.\n5. **Compute the gain.** $150,000 - $30,000 = $120,000.\n6. **Characterize it.** $70,000 of §1245 recapture, and the other $120,000 - $70,000 = $50,000 ordinary under §1239.\n\nAnswer: $120,000, all ordinary income.\n\nOn the exam, a seller who owns the buying corporation is a signal to check §1239 and §453(g) before computing any installment gain.",
+      "followups": [
+        "Where is §1239 gain reported on Form 4797?",
+        "What if Dana had held the equipment only six months?",
+        "Would a sale to an unrelated buyer allow installment reporting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00744.mcq-explain-choices": 1,
+    "MCQ-TCP-00744.mcq-concept": 1,
+    "MCQ-TCP-00744.mcq-steps": 1
+  }
+}

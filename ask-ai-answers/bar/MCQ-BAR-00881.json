@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00881",
+  "hash": "993b06f05537",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00881.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000,000: the tax on Year 2 sales that arrives during Year 2 or within 60 days after it, $5,500,000 + $500,000.\n\n**$5,500,000.** This counts only the cash received during Year 2. The tax on December, Year 2, sales arrives January 31, Year 3, 31 days after year-end and inside the county's 60-day availability period. It is Year 2 revenue.\n\n**$6,000,000.** This is the answer. Sales taxes are revenue in the period of the underlying sale, if available. Both amounts relate to Year 2 sales and are collected within the year or the 60 days after it.\n\n**$6,100,000.** This adds the $100,000 of audit assessments, as full accrual would: $6,000,000 + $100,000. They relate to Year 2 sales, but they will be remitted in September, Year 3, about nine months after year-end. In the general fund they are a receivable offset by a deferred inflow of resources until they become available.\n\n**$6,450,000.** This adds the $450,000 of tax on January, Year 3, sales because it arrives February 28, within 60 days: $6,000,000 + $450,000. Availability is only the second test. Sales tax belongs to the period of the underlying sale, so that tax is Year 3 revenue, however soon it arrives.",
+      "followups": [
+        "How would the government-wide statements report the audit assessments?",
+        "What if December's tax arrived on March 15?",
+        "Do income taxes follow the same timing rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00881.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests sales tax recognition under modified accrual, which takes two tests applied in order.\n\n**Test 1: which period?** A sales or income tax belongs to the period when the underlying sale or income occurs. The tax on January, Year 3, sales is Year 3 revenue, no matter when it arrives.\n\n**Test 2: available?** For the period's taxes, modified accrual also requires availability: collected during the period or soon enough after it to pay the period's liabilities. Grizzly County uses 60 days.\n\n| Item | Year 2 sales? | Available? | General fund |\n|---|---|---|---|\n| January through November tax, received in Year 2 | Yes | Yes | Year 2 revenue, $5,500,000 |\n| December tax, received January 31, Year 3 | Yes | Yes, within 60 days | Year 2 revenue, $500,000 |\n| Audit assessments, expected September, Year 3 | Yes | No | Deferred inflow, $100,000 |\n| January, Year 3, tax, received February 28 | No | Not tested | Year 3 revenue, $450,000 |\n\nYear 2 revenue is $5,500,000 + $500,000 = $6,000,000. The government-wide statements, on full accrual, drop the availability test and report $6,100,000, every dollar tied to Year 2 sales. See [Revenue Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#revenue-recognition).",
+      "followups": [
+        "Why does the state's one-month lag matter here?",
+        "How are property taxes timed differently?",
+        "When do the audit assessments become revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00881.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Keep only Year 2 sales.** The $450,000 on January, Year 3, sales belongs to Year 3, so drop it.\n2. **Test availability for the rest.** Received during Year 2: $5,500,000, available. Received January 31, Year 3, within 60 days: $500,000, available. Expected September, Year 3: $100,000, not available.\n3. **Add the available amounts.** $5,500,000 + $500,000 = $6,000,000.\n4. **Defer the rest.** The $100,000 of audit assessments is a receivable offset by a deferred inflow of resources.\n\nThe answer is $6,000,000.\n\nOn the exam, check the period of the sale before the date of the cash. A receipt inside the 60-day window can still belong to the next year.",
+      "followups": [
+        "What entry records the $100,000 at year-end?",
+        "What sales tax revenue would governmental activities report?",
+        "What if the county used a 30-day availability period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00881.mcq-explain-choices": 1,
+    "MCQ-BAR-00881.mcq-concept": 1,
+    "MCQ-BAR-00881.mcq-steps": 1
+  }
+}

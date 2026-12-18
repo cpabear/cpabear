@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01101",
+  "hash": "e2527cdd797c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01101.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,400. Outstanding checks roll forward: the checks outstanding at the start of the month, plus the checks recorded during the month, less the checks the bank paid.\n\n**$3,200.** This leaves out the $8,200 of checks outstanding at October 31 ($64,000 - $60,800). The rollforward has to start from them: any the bank paid in November are among its charges, and any it did not pay are still outstanding.\n\n**$10,660.** This treats every bank charge as a paid check ($8,200 + $64,000 - $61,540). The $700 NSF check and the $40 service charge are charges the bank made on its own, book-side items Panda has not recorded, so they come out of the bank's total first.\n\n**$11,360.** This removes the NSF check but leaves the $40 service charge in the bank's total ($8,200 + $64,000 - $60,840). A service charge is no more a check Panda wrote than the NSF check is.\n\n**$11,400.** This is the answer. The bank paid $61,540 - $700 - $40 = $60,800 of checks, so $8,200 + $64,000 - $60,800 = $11,400 remain outstanding.\n\nThe $66,500 of deposits Panda recorded plays no part here. Deposits roll forward the same way, but only to find the deposits in transit.",
+      "followups": [
+        "How would I find the deposits in transit the same way?",
+        "What entry does Panda make for the NSF check?",
+        "Where do outstanding checks go in the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01101.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to find outstanding checks when a problem gives only monthly totals.\n\nThe idea: every check Panda writes eventually reaches the bank. So the checks still outstanding at the end of a month are the ones outstanding at the start, plus the ones written during the month, less the ones the bank paid. It is a rollforward, like any balance.\n\nThe rule: ending outstanding checks = beginning outstanding checks + checks per books - checks paid by the bank. Use checks only. The bank's charges can include items that are not checks Panda wrote, such as NSF checks and service charges. Those are book-side reconciling items, so take them out of the bank's total before using it.\n\nApplied to Panda: the bank's November charges are $61,540, but $700 is an NSF check and $40 a service charge, so the checks it paid are $60,800. Outstanding checks at November 30 are $8,200 + $64,000 - $60,800 = $11,400. In the November 30 reconciliation, that amount is subtracted from the balance per bank, while the NSF check and the service charge are subtracted from the balance per books.\n\nSee [Finding Deposits in Transit and Outstanding Checks](/far/assets/cash-and-receivables#finding-deposits-in-transit-and-outstanding-checks).",
+      "followups": [
+        "What if the bank's charges included a bank error?",
+        "How do deposits in transit roll forward?",
+        "Which of these items need journal entries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01101.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Clean the bank's charges.** Take out the items that are not Panda's checks: $61,540 - $700 NSF check - $40 service charge = $60,800 of checks paid.\n2. **Start from the beginning outstanding checks.** $8,200.\n3. **Add the checks Panda recorded in November.** $8,200 + $64,000 = $72,200.\n4. **Subtract the checks the bank paid.** $72,200 - $60,800 = $11,400.\n5. **Answer.** Outstanding checks at November 30 are $11,400.\n\nExam habit: strip book-side items out of the bank's totals before running either rollforward, and ignore the deposit figures when you are solving for checks.",
+      "followups": [
+        "How would I find November's deposits in transit?",
+        "What if an October check never cleared?",
+        "Where do the NSF check and service charge go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01101.mcq-explain-choices": 1,
+    "MCQ-FAR-01101.mcq-concept": 1,
+    "MCQ-FAR-01101.mcq-steps": 1
+  }
+}

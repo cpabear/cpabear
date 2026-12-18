@@ -1,0 +1,631 @@
+---
+uid: isc-sql-joins-and-query-review-practice
+chapter: isc-sql-joins-and-query-review
+title: SQL Joins and Query Review Practice Set
+sidebar_label: SQL Joins and Query Review
+description: Practice questions on SQL joins and query review for the ISC section of the CPA exam, grouped by the sections of the SQL Joins and Query Review chapter.
+---
+
+These questions practice the [SQL Joins and Query Review](/isc/data-management/sql-joins-and-query-review) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## Inner Joins {/* #inner-joins */}
+
+These questions test [Inner Joins](/isc/data-management/sql-joins-and-query-review#inner-joins).
+
+<MultipleChoice id="MCQ-ISC-00940">
+
+Bear Co. adds a RepID column to its sample Customers table, and a SalesReps table, so that it can pay sales commissions. Kodiak Partners has not been assigned a rep yet.
+
+**Customers**
+
+| CustomerID | CustomerName | RepID |
+|---:|---|---|
+| 101 | Polar Inc. | R1 |
+| 102 | Grizzly Inc. | R2 |
+| 103 | Panda Industries | R1 |
+| 104 | Kodiak Partners | NULL |
+| 105 | Sun Bear Sporting | R2 |
+
+**SalesReps**
+
+| RepID | RepName |
+|---|---|
+| R1 | Ana Cruz |
+| R2 | Ben Okafor |
+| R3 | Cal Ward |
+
+The sample Invoices table holds eight invoices totaling \$131,500. Kodiak Partners has one, invoice 5006 for \$7,000. Invoice 5007, for \$4,000, is billed to customer 199, who has no row in Customers, and the other six belong to Polar, Grizzly, and Panda. An analyst totals the invoices that carry a commission:
+
+```sql
+SELECT SUM(i.Amount) AS CommissionBase
+FROM Invoices AS i
+INNER JOIN Customers AS c ON i.CustomerID = c.CustomerID
+INNER JOIN SalesReps AS r ON c.RepID = r.RepID
+```
+
+What total does the query return?
+
+- [o] \$120,500
+  > The first join drops invoice 5007, whose customer does not exist, and the second drops invoice 5006, because Kodiak's NULL RepID matches no rep: \$131,500 - \$4,000 - \$7,000.
+- \$124,500
+  > This drops Kodiak's invoice but keeps invoice 5007. The first inner join already drops 5007, because customer 199 has no row in Customers.
+- \$127,500
+  > This is the total of the two-table join, which drops only invoice 5007. The second join also drops Kodiak's invoice, because a NULL RepID cannot match any row of SalesReps.
+- \$131,500
+  > This is the total of every invoice, as if an inner join kept rows that have no match. Each inner join keeps only the rows that match in both tables.
+
+Each inner join keeps only the rows that find a match. The join to Customers drops invoice 5007, because customer 199 does not exist, and the join to SalesReps drops invoice 5006, because Kodiak Partners' RepID is NULL, and a comparison with NULL is unknown, never true. The result is \$131,500 - \$4,000 - \$7,000 = \$120,500, and the query reports no warning. Cal Ward, who has no customers, and Sun Bear Sporting, which has no invoices, change nothing. Reconciling the \$120,500 to the \$131,500 in Invoices exposes the \$11,000 gap, and both missing invoices are worth a look: one has no customer, and the other has no rep to answer for it.
+
+</MultipleChoice>
+
+## Missing Join Conditions {/* #missing-join-conditions */}
+
+These questions test [Missing Join Conditions](/isc/data-management/sql-joins-and-query-review#missing-join-conditions).
+
+<MultipleChoice id="MCQ-ISC-00941">
+
+Bear Co.'s sample Invoices table holds 8 invoices and its Customers table 5 customers. Invoice 5007 is billed to customer 199, who has no row in Customers. An analyst wants each invoice listed with its customer's name and the fiscal quarter it falls in, from a Periods table that has one row for each of the year's four quarters. Before reading the list, the analyst counts its rows:
+
+```sql
+SELECT COUNT(*) AS RowsReturned
+FROM Invoices AS i, Customers AS c, Periods AS p
+WHERE i.CustomerID = c.CustomerID
+```
+
+What number does the query return?
+
+- 7
+  > This is the count of the two-table join. Periods is listed in `FROM` but nothing links it to the other tables, so each matched row is repeated once for each of its four rows.
+- [o] 28
+  > Matching Invoices to Customers on CustomerID leaves the 7 invoices that have a customer. Nothing links Periods, so each of those rows is paired with all four quarters: 7 × 4.
+- 32
+  > This is 8 × 4, as if invoice 5007 survived the matching condition. A condition in `WHERE` drops 5007 as an inner join does, because customer 199 has no row in Customers.
+- 160
+  > This is 8 × 5 × 4, the product of all three tables, as if no condition applied. The condition on CustomerID still matches invoices to their customers; only Periods is left unconnected.
+
+Listing tables in `FROM` with commas pairs every row of each table with every row of the others, and the conditions in `WHERE` then keep the combinations that pass. The condition `i.CustomerID = c.CustomerID` connects Invoices and Customers and leaves the 7 invoices that have a customer, but nothing connects Periods, so each of those 7 rows appears once for every quarter: 7 × 4 = 28 rows. Every amount in the result would be counted four times. The fix is a condition that places each invoice in its own quarter, comparing InvoiceDate with the quarter's start and end dates. Reconciling the record count, 28 against 8 in Invoices, exposes the problem at once.
+
+</MultipleChoice>
+
+## Left Joins and Finding Unmatched Records {/* #left-joins-and-finding-unmatched-records */}
+
+These questions test [Left Joins and Finding Unmatched Records](/isc/data-management/sql-joins-and-query-review#left-joins-and-finding-unmatched-records).
+
+<MultipleChoice id="MCQ-ISC-00942">
+
+Bear Co. has billed Sun Bear Sporting, whose CreditLimit in the sample Customers table is NULL, a new invoice, 5009, for \$3,000. Invoice 5007 is still billed to customer 199, who has no row in Customers. An auditor wants only the invoices whose customer does not exist and writes:
+
+```sql
+SELECT i.InvoiceID, i.CustomerID, i.Amount
+FROM Invoices AS i
+LEFT JOIN Customers AS c ON i.CustomerID = c.CustomerID
+```
+
+Which `WHERE` clause, added to the query, returns exactly those invoices?
+
+- [o] `WHERE c.CustomerID IS NULL`
+  > CustomerID is the primary key of Customers, so it is never NULL on a matched row. A NULL there can only mean that the left join found no customer, which is true of invoice 5007 alone.
+- `WHERE i.CustomerID IS NULL`
+  > This tests the invoice's own column. Invoice 5007 carries customer 199, not a NULL, so the test misses it; it would find only an invoice saved with no customer at all.
+- `WHERE c.CreditLimit IS NULL`
+  > This returns invoice 5007 but also invoice 5009, whose customer exists but has no limit on file. A column that can be NULL on a matched row cannot tell a missing customer from a missing value.
+- `WHERE c.CustomerID <> i.CustomerID`
+  > On matched rows the two IDs are equal, and on invoice 5007's row `c.CustomerID` is NULL, which makes the comparison unknown. The query returns no rows.
+
+A left join keeps every invoice and fills the Customers columns with NULLs where no customer matches. The test for unmatched records looks for those NULLs in a column of the right table that cannot be NULL on a matched row, and the primary key is the safest choice. Here `c.CustomerID IS NULL` returns invoice 5007 (customer 199, \$4,000) and nothing else. Testing CreditLimit would also pull in invoice 5009, because Sun Bear Sporting's limit is NULL on its own row, and the invoice's own CustomerID is not NULL at all. Invoice 5009 raises a credit question, billing a customer with no approved limit, but it is not an orphan.
+
+</MultipleChoice>
+
+## Right and Full Outer Joins {/* #right-and-full-outer-joins */}
+
+These questions test [Right and Full Outer Joins](/isc/data-management/sql-joins-and-query-review#right-and-full-outer-joins).
+
+<MultipleChoice id="MCQ-ISC-00943">
+
+Grizzly Inc.'s treasury reconciles its cash receipts to its bank's deposit file. One bank deposit can hold several receipts.
+
+**Receipts**
+
+| ReceiptID | DepositRef | Amount |
+|---:|---|---:|
+| 801 | D-21 | 4000 |
+| 802 | D-22 | 1500 |
+| 803 | D-22 | 2500 |
+| 804 | D-23 | 3000 |
+
+**BankDeposits**
+
+| DepositRef | Amount |
+|---|---:|
+| D-21 | 4000 |
+| D-22 | 4000 |
+| D-24 | 2200 |
+
+```sql
+SELECT COUNT(*) AS RowsReturned
+FROM Receipts AS r
+FULL OUTER JOIN BankDeposits AS d ON r.DepositRef = d.DepositRef
+```
+
+What number does the query return?
+
+- 3
+  > This is the inner join's count: deposit D-21 once and D-22 twice. A full outer join also keeps receipt 804 and deposit D-24, which have no match.
+- 4
+  > This gives each deposit reference one row. Deposit D-22 matches two receipts, and a join pairs it with each of them, so it appears twice.
+- [o] 5
+  > D-21 matches one receipt and D-22 two, which gives three matched rows. Receipt 804 (D-23) and deposit D-24 have no match and come back with NULLs on the other side: 3 + 1 + 1.
+- 7
+  > This adds the rows of the two tables, 4 + 3, as if nothing matched or the tables were stacked with `UNION ALL`. A join sets matched rows side by side in one row.
+
+A full outer join keeps every row from both tables, matched where possible. Deposit D-21 pairs with receipt 801, and deposit D-22 pairs with receipts 802 and 803, so it appears twice, because a join pairs each row with every matching row in the other table. Receipt 804, for deposit D-23, has no bank deposit, and bank deposit D-24 has no receipt, so each adds a row with NULLs on the other side: 5 rows in all. Adding `WHERE r.DepositRef IS NULL OR d.DepositRef IS NULL` would list just the two reconciling items. A sum of the bank amounts over all five rows would count D-22's \$4,000 twice, so the receipts should be totaled by deposit before the two sides are compared.
+
+</MultipleChoice>
+
+## Subqueries {/* #subqueries */}
+
+These questions test [Subqueries](/isc/data-management/sql-joins-and-query-review#subqueries).
+
+<MultipleChoice id="MCQ-ISC-00944">
+
+An analyst wants the total of Bear Co.'s sample invoices billed to customers whose credit limit is below \$40,000. The sample Customers table gives credit limits of \$50,000 for Polar Inc. (101), \$60,000 for Grizzly Inc. (102), \$30,000 for Panda Industries (103), \$20,000 for Kodiak Partners (104), and NULL for Sun Bear Sporting (105). The sample Invoices table holds:
+
+| InvoiceID | CustomerID | Amount |
+|---:|---:|---:|
+| 5001 | 101 | 12000 |
+| 5002 | 102 | 45000 |
+| 5003 | 101 | 18000 |
+| 5004 | 103 | 9500 |
+| 5005 | 102 | 30000 |
+| 5006 | 104 | 7000 |
+| 5007 | 199 | 4000 |
+| 5008 | 103 | 6000 |
+
+The analyst writes:
+
+```sql
+SELECT SUM(Amount) AS Total
+FROM Invoices
+WHERE CustomerID NOT IN (SELECT CustomerID FROM Customers WHERE CreditLimit >= 40000)
+```
+
+What total does the query return?
+
+- \$0
+  > This assumes Sun Bear Sporting's NULL limit puts a NULL in the subquery's list and empties the `NOT IN` result. The subquery returns CustomerID, which is never NULL, and Sun Bear's row fails its `WHERE` test anyway.
+- \$22,500
+  > This is the total the analyst wanted, Panda's and Kodiak's invoices. It misses invoice 5007: customer 199 is not on the list either, so `NOT IN` keeps it.
+- [o] \$26,500
+  > The subquery lists customers 101 and 102. `NOT IN` keeps every invoice billed to anyone else: Panda's \$9,500 and \$6,000, Kodiak's \$7,000, and orphan invoice 5007's \$4,000.
+- \$105,000
+  > This is the result of `IN`, the invoices of Polar and Grizzly, the two customers on the list. `NOT IN` keeps the invoices whose customer is not on it.
+
+The subquery returns the customers whose limit is at least \$40,000: Polar Inc. (101) and Grizzly Inc. (102). Sun Bear Sporting's NULL limit makes its comparison unknown, so it is not on the list, and the list holds no NULL. `NOT IN` then keeps every invoice whose customer is not 101 or 102: \$9,500 + \$6,000 + \$7,000 + \$4,000 = \$26,500. That is not the population the analyst meant. Not being on the high-limit list also takes in orphan invoice 5007, whose customer has no limit at all, and it would take in any invoice billed to Sun Bear Sporting. Writing the test as `IN (SELECT CustomerID FROM Customers WHERE CreditLimit < 40000)` returns the \$22,500 intended, and the orphan and the customer with no limit then need tests of their own.
+
+</MultipleChoice>
+
+## Subqueries That Return One Value {/* #subqueries-that-return-one-value */}
+
+These questions test [Subqueries That Return One Value](/isc/data-management/sql-joins-and-query-review#subqueries-that-return-one-value).
+
+<MultipleChoice id="MCQ-ISC-00945">
+
+An auditor at Bear Co. compares invoices with a benchmark in a query of the form `SELECT InvoiceID FROM Invoices WHERE Amount > (subquery)`, trying several benchmarks against the sample tables. In the sample Customers table, Polar Inc. and Kodiak Partners are in Illinois and Grizzly Inc. is in New York. Which subquery lets the query run without an error?
+
+- `(SELECT Amount FROM Invoices WHERE Status = 'Open')`
+  > Six invoices are open, so this returns six values. A comparison such as `>` needs exactly one value; a list calls for `IN`.
+- [o] `(SELECT CreditLimit FROM Customers WHERE CustomerID = 102)`
+  > CustomerID is the primary key of Customers, so the condition selects one row, and the subquery returns one value, Grizzly Inc.'s \$60,000 limit.
+- `(SELECT AVG(Amount) FROM Invoices GROUP BY CustomerID)`
+  > With `GROUP BY`, the aggregate returns one average per customer, five values in all, counting orphan customer 199. Without `GROUP BY`, `AVG` would return one value.
+- `(SELECT CreditLimit FROM Customers WHERE State IN ('IL', 'NY'))`
+  > Three customers are in Illinois or New York, so this returns three limits. A comparison with `>` fails when the subquery returns more than one value.
+
+A subquery placed where a single value belongs must return exactly one value, and one that returns several rows makes a comparison such as `>` fail with an error. An aggregate with no `GROUP BY`, such as `(SELECT AVG(Amount) FROM Invoices)`, returns one value, and so does a condition on a primary key, which can select no more than one row. The conditions `Status = 'Open'` and `State IN ('IL', 'NY')` select several rows, and `GROUP BY` turns one aggregate into one per group. When the inner query returns a list, the test has to be one written for a list, such as `IN`.
+
+</MultipleChoice>
+
+## EXISTS and NOT EXISTS {/* #exists-and-not-exists */}
+
+These questions test [EXISTS and NOT EXISTS](/isc/data-management/sql-joins-and-query-review#exists-and-not-exists).
+
+<MultipleChoice id="MCQ-ISC-00946">
+
+Panda Industries' auditor looks for payments to vendors that are not on the approved list. One ApprovedVendors row was saved with no VendorID, and one payment has no vendor recorded.
+
+**ApprovedVendors**
+
+| VendorID |
+|---|
+| 401 |
+| 402 |
+| NULL |
+
+**Payments**
+
+| PaymentID | VendorID | Amount |
+|---:|---|---:|
+| 81 | 401 | 4000 |
+| 82 | 403 | 2500 |
+| 83 | 402 | 6000 |
+| 84 | NULL | 1800 |
+| 85 | 404 | 900 |
+| 86 | 403 | 3200 |
+
+```sql
+SELECT COUNT(*) AS Exceptions
+FROM Payments AS p
+WHERE NOT EXISTS (SELECT 1 FROM ApprovedVendors AS a
+                  WHERE a.VendorID = p.VendorID)
+```
+
+What number does the query return?
+
+- 0
+  > This is what `NOT IN` would return with a NULL in the list. `NOT EXISTS` is always true or false, never unknown, so the NULL row in ApprovedVendors can only fail to match.
+- 2
+  > This counts the unapproved vendors, 403 and 404, once each. The query counts payments, and vendor 403 was paid twice.
+- 3
+  > This leaves out payment 84, which has no vendor. No row of the list can match a NULL, so the subquery finds nothing for it and `NOT EXISTS` is true.
+- [o] 4
+  > Payments 82, 85, and 86 go to vendors not on the list, and payment 84 has no vendor, which no row of the list can match. Each of the four is returned once.
+
+For each payment, the subquery looks for a row of ApprovedVendors with the same VendorID. It finds one for payments 81 and 83, so `NOT EXISTS` is false for them. For the payments to vendors 403 and 404 it finds none, and for payment 84 the comparison with a NULL VendorID is unknown on every row, so again it finds none. The NULL row in ApprovedVendors matches nothing and changes nothing. The count is 4: payments 82, 84, 85, and 86. `NOT IN` against the same list would have returned no rows, a test that looks clean. Payment 84, with no vendor recorded at all, deserves follow-up as much as the others.
+
+</MultipleChoice>
+
+## Stacking Results with UNION {/* #stacking-results-with-union */}
+
+These questions test [Stacking Results with UNION](/isc/data-management/sql-joins-and-query-review#stacking-results-with-union).
+
+<MultipleChoice id="MCQ-ISC-00947">
+
+Bear Co.'s two divisions record vendor payments in separate systems, and each numbers its payments from 1.
+
+**NorthPayments**
+
+| PaymentID | VendorID | Amount |
+|---:|---:|---:|
+| 1 | 302 | 15000 |
+| 2 | 301 | 8200 |
+| 3 | 301 | 8200 |
+
+**SouthPayments**
+
+| PaymentID | VendorID | Amount |
+|---:|---:|---:|
+| 1 | 302 | 15000 |
+| 2 | 305 | 4100 |
+
+An analyst stacks the two tables, keeping the payment IDs so that repeated payments stay apart:
+
+```sql
+SELECT PaymentID, VendorID, Amount FROM NorthPayments
+UNION
+SELECT PaymentID, VendorID, Amount FROM SouthPayments
+```
+
+What is the total of the Amount column in the result?
+
+- \$20,500
+  > This removes both copies of the repeated row. `UNION` keeps one copy of each row, so one of the \$15,000 payments to vendor 302 stays.
+- \$27,300
+  > This compares only VendorID and Amount. North's two \$8,200 payments carry PaymentIDs 2 and 3, so they differ in a selected column and both stay.
+- [o] \$35,500
+  > North's payment 1 and South's payment 1 match in every selected column, so `UNION` keeps one of them. The rest differ: \$15,000 + \$8,200 + \$8,200 + \$4,100.
+- \$50,500
+  > This is the `UNION ALL` total. The payment IDs do not keep every row apart, because both divisions number from 1, so the two \$15,000 payments to vendor 302 are identical rows.
+
+`UNION` removes rows that repeat in every selected column. Adding PaymentID keeps North's two \$8,200 payments apart, because their IDs differ, but each division numbers its own payments, so North's payment 1 and South's payment 1, both \$15,000 to Den Builders (vendor 302), are the same row, and one of them disappears. The result has four rows totaling \$35,500, \$15,000 less than the five payments made. An identifier protects a `UNION` only when it is unique across both sources. For a population, use `UNION ALL`, or add a column that names the division, and reconcile the combined record count to the sum of the two sources' counts, 5.
+
+</MultipleChoice>
+
+## String Functions {/* #string-functions */}
+
+These questions test [String Functions](/isc/data-management/sql-joins-and-query-review#string-functions).
+
+<MultipleChoice id="MCQ-ISC-00948">
+
+Polar Inc.'s database compares text with case sensitivity. Each invoice reference is meant to read INV, a dash, the customer's two-letter state code, a dash, and a number, but two were keyed differently:
+
+| InvoiceRef | Amount |
+|---|---:|
+| INV-IL-0041 | 5000 |
+| INV-NY-0042 | 3000 |
+| INVIL-0043 | 4000 |
+| inv-il-0044 | 1000 |
+| INV-IL-0045 | 2500 |
+
+To total its Illinois sales, an analyst runs:
+
+```sql
+SELECT SUM(Amount) AS IllinoisSales
+FROM Sales
+WHERE SUBSTRING(InvoiceRef, 5, 2) = 'IL'
+```
+
+What total does the query return?
+
+- \$0
+  > This counts positions from 0, as many programming languages do, and so reads the sixth and seventh characters. SQL starts at position 1: `SUBSTRING('Panda Industries', 1, 5)` returns Panda.
+- [o] \$7,500
+  > Characters 5 and 6 read IL only in INV-IL-0041 and INV-IL-0045. INVIL-0043 gives L-, and inv-il-0044 gives il, which does not equal IL in a case-sensitive comparison.
+- \$8,500
+  > This adds the \$1,000 invoice keyed in small letters. With case sensitivity, il does not equal IL; wrapping the reference in `UPPER` would have matched it.
+- \$11,500
+  > This treats `SUBSTRING` as a search for IL anywhere in the reference, which adds INVIL-0043. `SUBSTRING` takes characters from a fixed position, and that reference has IL at positions 4 and 5.
+
+`SUBSTRING(InvoiceRef, 5, 2)` takes two characters starting at the fifth, which is the state code when the reference follows the pattern. Two Illinois references pass, for \$5,000 + \$2,500 = \$7,500. INVIL-0043 was keyed without its first dash, so everything after INV shifts left by one place and positions 5 and 6 read L-. The query misses it without any warning, along with inv-il-0044, whose small letters fail the case-sensitive comparison. Both are Illinois sales, so the total is \$5,000 short. `UPPER` fixes the second problem but not the first. A function that reads fixed positions is only as reliable as the format of the data, so a reviewer should look for values that break the pattern: `LENGTH(InvoiceRef) <> 11`, for example, finds INVIL-0043.
+
+</MultipleChoice>
+
+## Searching Descriptions for Keywords {/* #searching-descriptions-for-keywords */}
+
+These questions test [Searching Descriptions for Keywords](/isc/data-management/sql-joins-and-query-review#searching-descriptions-for-keywords).
+
+<MultipleChoice id="MCQ-ISC-00949">
+
+Kodiak Corp.'s database compares text with case sensitivity. Its auditor searches journal entry descriptions for adjustments:
+
+| EntryID | Description | Amount |
+|---:|---|---:|
+| 1201 | Year-end ADJUSTMENT, wages | 5000 |
+| 1202 | Inventory adj. per count | 1200 |
+| 1203 | Reclass to adjacent cost center | 800 |
+| 1204 | Readjust bonus accrual | 3000 |
+| 1205 | NULL | 20000 |
+| 1206 | Plug to clear suspense | 9000 |
+
+```sql
+SELECT SUM(Amount) AS Flagged
+FROM JournalEntries
+WHERE UPPER(Description) LIKE '%ADJ%'
+```
+
+What total does the query return?
+
+- \$0
+  > This reads the pattern as requiring ADJ at the start of the description, which none of these has. The `%` in front lets any characters, or none, come before ADJ.
+- \$5,000
+  > This counts only entry 1201, typed in capitals, as if the comparison were still case sensitive. `UPPER` turns every description into capitals before `LIKE` compares it.
+- \$9,200
+  > This leaves out entry 1203. `LIKE` matches letters, not meanings, so ADJACENT contains ADJ and is returned, though it has nothing to do with an adjustment.
+- [o] \$10,000
+  > Once in capitals, entries 1201 through 1204 all contain ADJ: \$5,000 + \$1,200 + \$800 + \$3,000. The NULL description and the plug are not returned.
+
+`UPPER` removes the differences in capitals, and `%` on both sides finds ADJ anywhere in the text, so the query returns entries 1201 through 1204, \$10,000. The short stem cuts both ways. It catches ADJUSTMENT, adj., and readjust alike, but it also sweeps in entry 1203, where "adjacent" has nothing to do with an adjustment, and someone must clear such noise by hand. And it misses two entries that deserve a look: 1205, \$20,000 with no description at all, whose NULL makes the test unknown, and 1206, a plug to clear suspense. A keyword search supplements, rather than replaces, tests based on amounts, accounts, users, and timing.
+
+</MultipleChoice>
+
+## Commands That Change Data or Structure {/* #commands-that-change-data-or-structure */}
+
+These questions test [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).
+
+<MultipleChoice id="MCQ-ISC-00950">
+
+Bear Co.'s sample database does not enforce referential integrity. Its Invoices table holds 8 invoices. Polar Inc. and Kodiak Partners are the customers in Illinois, with two invoices and one, and invoice 5007 is billed to customer 199, who has no row in Customers. A clerk with access to production runs:
+
+```sql
+DELETE FROM Customers WHERE State = 'IL';
+```
+
+An auditor then runs the test for invoices whose customer does not exist:
+
+```sql
+SELECT i.InvoiceID
+FROM Invoices AS i
+LEFT JOIN Customers AS c ON i.CustomerID = c.CustomerID
+WHERE c.CustomerID IS NULL
+```
+
+How many rows does Invoices hold, and how many invoices does the test return, respectively?
+
+- 5; 1
+  > This assumes the `DELETE` also removed the three invoices of the deleted customers. It acts only on the table it names, Customers, and nothing in this database ties the invoices to it.
+- 8; 1
+  > This assumes the database refuses to delete a customer that has invoices. Only a `REFERENCES` constraint would do that, and this database has none, so both customers are gone.
+- 8; 3
+  > This counts the three invoices orphaned by the `DELETE` but forgets invoice 5007, which had no customer before the clerk ran anything.
+- [o] 8; 4
+  > Invoices still holds all eight rows. Polar's two invoices and Kodiak's one have lost their customer, and with invoice 5007 the test returns four.
+
+`DELETE` removes every row its `WHERE` clause selects from the table it names, here Polar Inc. and Kodiak Partners from Customers. Invoices is untouched, so it still holds 8 rows, but invoices 5001, 5003, and 5006 now point to customers that no longer exist, and the test returns them along with 5007: 4 invoices, \$41,000 of receivables with no customer record. Had Invoices been created with `REFERENCES Customers (CustomerID)`, the database would have refused to delete a customer that still has invoices. The episode also shows why direct data changes in production should be restricted to administrators working under change control, approved, and logged.
+
+</MultipleChoice>
+
+## Transactions: COMMIT and ROLLBACK {/* #transactions-commit-and-rollback */}
+
+These questions test [Transactions: COMMIT and ROLLBACK](/isc/data-management/sql-joins-and-query-review#transactions-commit-and-rollback).
+
+<MultipleChoice id="MCQ-ISC-00951">
+
+Panda Industries' database administrator works in a query tool that runs in autocommit mode. Meaning to remove 42 test records, she runs a `DELETE` against the production Orders table without starting a transaction. The tool reports that 4,200 rows were deleted, and she immediately runs `ROLLBACK`. What is the result?
+
+- [o] The rows stay deleted, since autocommit committed the `DELETE`
+  > In autocommit mode each statement is committed the moment it runs, so the `ROLLBACK` finds nothing to undo. Only another change, or a restore from backup, can bring the rows back.
+- The rows return, since `ROLLBACK` undoes the last statement run
+  > `ROLLBACK` undoes the uncommitted changes made since a transaction began. No transaction was begun, and the `DELETE` was committed when it ran.
+- The rows return when the session ends, since no `COMMIT` was run
+  > The database rolls back changes left uncommitted when a session fails, but autocommit committed this one without any `COMMIT` statement.
+- The rows return, since the database log recorded the deletion
+  > The log lets an administrator recover by restoring a backup and replaying the log, a deliberate recovery. It does not undo a committed change on its own.
+
+A transaction keeps its changes provisional until `COMMIT`, and `ROLLBACK` undoes every change since the transaction began. Many query tools run in autocommit mode by default, committing each statement the moment it runs, so a statement run outside an explicit transaction is permanent before the administrator even sees its row count. The 4,200 rows can come back only through another change, or by restoring a backup and replaying the database log. The safeguard is to run direct data changes inside an explicit transaction, check how many rows each statement changed, and only then `COMMIT`. Here the count of 4,200 against the 42 expected would have prompted a `ROLLBACK` that worked.
+
+</MultipleChoice>
+
+## Examining a Query for Relevance and Completeness {/* #examining-a-query-for-relevance-and-completeness */}
+
+These questions test [Examining a Query for Relevance and Completeness](/isc/data-management/sql-joins-and-query-review#examining-a-query-for-relevance-and-completeness).
+
+<MultipleChoice id="MCQ-ISC-00952">
+
+An auditor will send confirmations for every invoice in Bear Co.'s sample Invoices table whose status is Open, and needs each one with its customer's name and state. The sample table holds six open invoices (5002, 5003, 5005, 5006, 5007, and 5008), one disputed invoice (5004), and one paid invoice (5001). Invoice 5007 is billed to customer 199, who has no row in Customers. The analyst, who believes every invoice is either open or paid, writes:
+
+```sql
+SELECT i.InvoiceID, c.CustomerName, c.State, i.Amount
+FROM Invoices AS i
+INNER JOIN Customers AS c ON i.CustomerID = c.CustomerID
+WHERE i.Status <> 'Paid'
+```
+
+Is the resulting data set relevant to the procedure, and is it complete, respectively?
+
+- Yes; yes
+  > The result has six rows, as many as there are open invoices, but they are not the same six: disputed invoice 5004 is in, and open invoice 5007 is out.
+- Yes; no
+  > The data set is incomplete, since open invoice 5007 is missing, but it is not relevant either: it holds disputed invoice 5004, which is not part of the population of open invoices.
+- No; yes
+  > Disputed invoice 5004 makes the data set not relevant, but it is not complete either: the inner join drops open invoice 5007, whose customer does not exist.
+- [o] No; no
+  > `Status <> 'Paid'` lets in disputed invoice 5004, so the data set is not relevant, and the inner join drops open invoice 5007, so it is not complete.
+
+Start from the objective: the six open invoices. `Status <> 'Paid'` matches it only if Open and Paid are the only statuses, and the table also holds Disputed, so invoice 5004 comes in. The inner join then drops invoice 5007, because customer 199 has no row in Customers. The result has six rows, the same number as the population, which is why a record count alone is not enough: the control total, \$115,500 against \$110,000 of open invoices, shows that the population is wrong. `WHERE i.Status = 'Open'` and a left join from Invoices fix both problems, and invoice 5007 then shows a NULL name, a confirmation that cannot be mailed until the customer is found.
+
+</MultipleChoice>
+
+## Example: Revenue Journal Entries {/* #example-revenue-journal-entries */}
+
+These questions test [Example: Revenue Journal Entries](/isc/data-management/sql-joins-and-query-review#example-revenue-journal-entries).
+
+<MultipleChoice id="MCQ-ISC-00953">
+
+Polar Inc.'s RevenueLines table stores the date and time of each posting in PostDate and the amount of each revenue credit in Credit. To total Year 2 revenue, an auditor runs:
+
+```sql
+SELECT SUM(Credit) AS Revenue
+FROM RevenueLines
+WHERE PostDate BETWEEN @YearStart AND @YearEnd
+```
+
+`@YearStart` is January 1, Year 2, and `@YearEnd` is December 31, Year 2, each entered as a date with no time. The lines posted around the start and end of the year are:
+
+| LineID | Posted | Credit |
+|---:|---|---:|
+| 21 | January 1, Year 2, 12:00 a.m. | 1500 |
+| 22 | December 30, Year 2, 5:05 p.m. | 6000 |
+| 23 | December 31, Year 2, 12:00 a.m. | 3000 |
+| 24 | December 31, Year 2, 4:45 p.m. | 12000 |
+| 25 | December 31, Year 2, 11:10 p.m. | 4000 |
+| 26 | January 1, Year 3, 9:10 a.m. | 2500 |
+
+What do these six lines contribute to the query's total?
+
+- \$6,000
+  > This leaves out both lines posted exactly at midnight, as if `BETWEEN` excluded its endpoints. It includes both, so lines 21 and 23 are counted.
+- \$7,500
+  > This leaves out line 23, as if `BETWEEN` excluded its upper endpoint. A posting at exactly 12:00 a.m. on December 31 equals the upper endpoint, so it is included.
+- [o] \$10,500
+  > A date with no time stands for midnight at the start of the day, so the range ends at 12:00 a.m. on December 31. Lines 21, 22, and 23 fall within it: \$1,500 + \$6,000 + \$3,000.
+- \$26,500
+  > This counts every December 31 posting, as if the upper endpoint covered the whole day. It is the first instant of December 31, so lines 24 and 25 are lost.
+
+When PostDate carries a time, a date entered with no time stands for midnight at the start of that day. `BETWEEN` includes both endpoints, so the range runs from 12:00 a.m. on January 1 to 12:00 a.m. on December 31, Year 2. Lines 21, 22, and 23 fall inside it, for \$10,500. Lines 24 and 25, \$16,000 posted during the last day of the year, are lost, and they are exactly the postings a cutoff test most needs. Line 26 belongs to Year 3 and is rightly left out. The half-open form, `PostDate >= @YearStart AND PostDate < @NextYearStart`, with `@NextYearStart` set to January 1, Year 3, captures the whole last day, and the corrected total should agree with the revenue activity in the general ledger.
+
+</MultipleChoice>
+
+## Example: Duplicate Payments {/* #example-duplicate-payments */}
+
+These questions test [Example: Duplicate Payments](/isc/data-management/sql-joins-and-query-review#example-duplicate-payments).
+
+<MultipleChoice id="MCQ-ISC-00954">
+
+Bear Co.'s internal auditor runs the improved duplicate payments query, which groups payments by VendorID, `UPPER(TRIM(InvoiceNumber))`, and Amount and keeps the groups paid more than once. Honey Supply LLC is vendor 301 and also, through a second vendor record set up by mistake, vendor 306. Which pair of payments does the query report?
+
+- Vendor 301 and vendor 306, the same supplier's two records, each paid \$8,200 for invoice H-2210
+  > The vendor is one of the grouping columns, so payments to two vendor records for the same supplier fall into different groups. Finding them takes a test across vendor records, such as matching tax IDs.
+- [o] Vendor 301 paid \$8,200 twice, for invoice H-2210 and for h-2210 keyed with a trailing space
+  > `TRIM` removes the trailing space and `UPPER` capitalizes the h, so both payments fall in the group for vendor 301, H-2210, and \$8,200, which was paid twice.
+- Vendor 301 paid \$8,200 twice, for invoice H-2210 and for invoice H2210
+  > `UPPER` and `TRIM` change only capitals and outer spaces. H2210, keyed without the dash, still differs from H-2210; removing the dash with `REPLACE` would catch it.
+- Vendor 301 paid twice for invoice H-2210, once \$8,200 and once \$8,020
+  > Amount is a grouping column, so the payment keyed as \$8,020 forms a group of its own. Grouping on the vendor and the cleaned invoice number alone would catch it.
+
+Every column in `GROUP BY` must agree for two payments to count as duplicates. The improved query cleans the invoice number with `UPPER` and `TRIM`, so it catches differences in capitals and in spaces at either end, and nothing else. A number keyed without its dash, a different amount, or a second vendor record for the same supplier each puts the second payment in a group of its own. These are the limits worth stating in the workpapers. A fuller test also removes dashes with `REPLACE`, looks for the same vendor and amount paid under any invoice number, and checks the vendor master file for suppliers set up twice.
+
+</MultipleChoice>
+
+## Near Duplicates with a Self-Join {/* #near-duplicates-with-a-self-join */}
+
+These questions test [Near Duplicates with a Self-Join](/isc/data-management/sql-joins-and-query-review#near-duplicates-with-a-self-join).
+
+<MultipleChoice id="MCQ-ISC-00955">
+
+Grizzly Inc.'s Payments table holds these rows:
+
+| PaymentID | VendorID | Amount |
+|---:|---:|---:|
+| 601 | 50 | 700 |
+| 602 | 51 | 1250 |
+| 603 | 50 | 700 |
+| 604 | 52 | 700 |
+| 605 | 51 | 1250 |
+| 606 | 50 | 700 |
+| 607 | 50 | 700 |
+| 608 | 51 | 1250 |
+
+An analyst lists possible duplicates:
+
+```sql
+SELECT p1.PaymentID AS FirstPayment, p2.PaymentID AS SecondPayment
+FROM Payments AS p1
+INNER JOIN Payments AS p2
+  ON  p1.VendorID = p2.VendorID
+  AND p1.Amount = p2.Amount
+  AND p1.PaymentID < p2.PaymentID
+```
+
+How many rows does the query return?
+
+- 5
+  > This counts the repeat payments, three for vendor 50 and two for vendor 51, as a grouping query would. The self-join returns pairs, and four payments form more pairs than repeats.
+- 7
+  > This lists each payment that has a match once: four for vendor 50 and three for vendor 51. The query returns one row for each pair, not for each payment.
+- [o] 9
+  > Vendor 50's four \$700 payments form six pairs, and vendor 51's three \$1,250 payments form three. Vendor 52's \$700 payment matches no payment to its own vendor.
+- 18
+  > This lists each pair in both orders, as `<>` would. The `<` condition keeps only the order in which the first ID is smaller, so each pair appears once.
+
+The self-join pairs each payment with every other payment that has the same vendor and amount, and `p1.PaymentID < p2.PaymentID` keeps each pair once and stops a payment from matching itself. Vendor 50 has four \$700 payments (601, 603, 606, and 607), which form six pairs: 601 with 603, 606, and 607; 603 with 606 and 607; and 606 with 607. Vendor 51's three \$1,250 payments (602, 605, and 608) form three pairs. Payment 604 has the same amount as vendor 50's but a different vendor, so it matches nothing. The result has 9 rows. Steady amounts like these are often a recurring fee, which is why auditors usually add a condition on the payment dates to keep only the pairs paid close together.
+
+</MultipleChoice>
+
+## Dialect Differences {/* #dialect-differences */}
+
+These questions test [Dialect Differences](/isc/data-management/sql-joins-and-query-review#dialect-differences).
+
+<MultipleChoice id="MCQ-ISC-00956">
+
+An analyst at Panda Industries, working in Microsoft SQL Server, wants the three largest payments in this table:
+
+| PaymentID | Amount |
+|---:|---:|
+| 701 | 4000 |
+| 702 | 12500 |
+| 703 | 900 |
+| 704 | 7200 |
+| 705 | 15000 |
+| 706 | 2600 |
+
+The analyst writes:
+
+```sql
+SELECT TOP 3 PaymentID, Amount
+FROM Payments
+ORDER BY Amount
+```
+
+What is the total of the amounts the query returns?
+
+- [o] \$7,500
+  > `ORDER BY` sorts ascending unless `DESC` is stated, so the three rows at the top of the sort are the smallest: \$900 + \$2,600 + \$4,000.
+- \$17,400
+  > This takes the first three rows as stored, as if `TOP` picked its rows before the sort. The rows are sorted first, and `TOP` keeps the first three of the sorted result.
+- \$34,700
+  > This is the total the analyst wanted, \$15,000 + \$12,500 + \$7,200. Getting it takes `ORDER BY Amount DESC`; with no direction, the sort is ascending.
+- An error, because `TOP` is not standard SQL
+  > `TOP` is SQL Server's way of keeping the first rows, as `LIMIT` and `FETCH FIRST` are in other databases. The query runs; it simply sorts the wrong way.
+
+`TOP 3` keeps the first three rows of the sorted result, and `ORDER BY Amount` with no direction sorts ascending, so the query returns payments 703 (\$900), 706 (\$2,600), and 701 (\$4,000), \$7,500 in all. A reviewer who tests these as the three largest payments is in fact testing the three smallest. The fix is `ORDER BY Amount DESC`, which returns payments 705, 702, and 704, \$34,700. Whenever a query keeps only the first rows, read its `ORDER BY`, direction included, as carefully as its `WHERE`.
+
+</MultipleChoice>

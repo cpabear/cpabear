@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01609",
+  "hash": "a71d7e9edaab",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01609.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Kodiak's perpetual records differed materially from last year's count. An early count reaches year-end only through the records, so the auditor accepts one only when the controls over those records are effective.\n\n**Receiving and shipping documents prenumbered and accounted for.** This is a strength, not a warning sign. Prenumbered documents that are accounted for are a control over receiving and shipping, the very transactions a rollforward depends on. Strong controls support an early count.\n\n**A single warehouse near its offices.** Location affects how the count is planned and staffed. It has nothing to do with whether the purchases and shipments between October 31 and December 31 will be recorded properly.\n\n**Perpetual records differed materially from last year's count.** This is the answer. The rollforward starts with the count and adds and subtracts the transactions in the perpetual records. If those records were materially wrong last year, the auditor has reason to doubt the controls over them, and the weaker those controls, the more the auditor wants the count at or near year-end.\n\n**Two-person teams and prenumbered tags.** These instructions make for an orderly, complete count on whatever date it is taken. They do not test or improve the records that carry the count forward.\n\nThe auditor weighs two things: the strength of the controls over receiving, shipping, and the perpetual records, and the length of the gap between the count and year-end. Kodiak's two-month gap is workable only if its records are reliable.",
+      "followups": [
+        "What does the auditor test in a rollforward?",
+        "What if the auditor cannot attend on the planned date?",
+        "What if Kodiak uses cycle counts instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01609.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when the auditor will accept a physical count taken before year-end.\n\nThe idea: the balance sheet reports inventory at year-end, not at the count date. An early count gets to year-end only through the records of what came in and went out in between, so the count is only as good as those records.\n\nThe rule: an early count suits an entity whose controls over receiving, shipping, and the perpetual records are effective, with a short gap between the count and the balance sheet date. The weaker those controls and the longer the gap, the more the auditor wants the count at or near year-end. Whenever the count is early, AU-C 501 requires the auditor to obtain evidence that the changes in inventory between the count and year-end were properly recorded, usually with a rollforward: the count, plus purchases received, less the cost of goods shipped.\n\nApplied to Kodiak: a two-month gap can work, but a material difference between the perpetual records and last year's count shows the records have not been reliable. A rollforward from October 31 would rest on them, so the auditor asks for a count at or near December 31. Prenumbered documents, good count instructions, and a single warehouse do not change that.\n\nSee [Rolling an Early Count Forward](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#rolling-an-early-count-forward).",
+      "followups": [
+        "How do I compute a rollforward to year-end?",
+        "Why does the auditor test cutoff at both ends?",
+        "What if the rollforward disagrees with the records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01609.mcq-explain-choices": 1,
+    "MCQ-AUD-01609.mcq-concept": 1
+  }
+}

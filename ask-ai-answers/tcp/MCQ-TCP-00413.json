@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00413",
+  "hash": "9286055829f9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00413.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. Each carryforward follows the limit that suspended it. The sale releases the passive losses, but losses suspended for lack of basis are personal to Sam and die with his ownership of the stock.\n\n**$0.** This assumes the sale frees both carryforwards. It frees the $12,000 of passive losses, but a loss suspended under §1366(d) can be used only while Sam holds Grizzly stock whose basis can be restored. Once he owns none, the $8,000 has nowhere to go.\n\n**$8,000.** This is the answer. The $12,000 suspended under the passive activity rules is deductible in full in 2027, because Sam disposed of his entire interest to an unrelated party in a fully taxable sale. The $8,000 suspended under the basis limit does not pass to the buyer and is lost.\n\n**$12,000.** This reverses the two rules. A fully taxable sale of the entire interest to an unrelated party releases passive losses. It is the basis-limited S corporation losses that the sale cuts off.\n\n**$20,000.** This treats both carryforwards as lost: $8,000 + $12,000. A complete, fully taxable disposition to an unrelated buyer releases the suspended passive losses from that activity, so only the basis-limited losses are lost.\n\nSam also reports a $5,000 capital gain on the sale, because his stock basis is zero. Selling for $5,000 does not revive the $8,000: the sale price is not basis, and the loss needed basis while Sam still held the stock.",
+      "followups": [
+        "What if Sam had sold only half of his stock?",
+        "What if the buyer were Sam's brother?",
+        "What if Sam transferred the stock to his wife?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00413.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what a complete sale does to losses suspended under different limits. A suspended loss does not expire on its own, but it comes back only under the rule that stopped it, and a sale treats the rules differently:\n\n| Carryforward | Comes back when | On a sale of all the stock |\n|---|---|---|\n| Basis limit (§1366(d)) | Basis is restored in a later year | Lost; it does not pass to the buyer |\n| Passive (§469) | Passive income arrives, or the entire interest is sold | Released in full if the sale is fully taxable and to an unrelated party |\n\nA loss suspended under §1366(d) is personal to the shareholder. It can be used only while the shareholder holds stock in that corporation whose basis can be restored. The only exception is a transfer to a spouse, or to a former spouse incident to a divorce, who inherits it.\n\nPassive losses work the other way. They already cleared basis and the at-risk limit and were stopped only because Sam had no passive income. Disposing of the entire interest in a fully taxable transaction to an unrelated party ends the activity for Sam, so the losses are released in full.\n\nSam's sale is complete, fully taxable, and to an unrelated buyer: the $12,000 is deductible and the $8,000 is gone. That is why $8,000 is lost permanently. See [Suspended Losses in Later Years](/tcp/entity-tax-compliance/how-to-review-basis-schedules#suspended-losses-in-later-years).",
+      "followups": [
+        "How could Sam have used the $8,000 before selling?",
+        "What happens to suspended passive losses on a gift?",
+        "Does the $12,000 offset nonpassive income too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00413.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the carryforwards by limit.** $8,000 under the basis limit; $12,000 under the passive rules.\n2. **Test the passive losses.** Sam sold his entire interest, for cash, to an unrelated buyer: a fully taxable disposition. All $12,000 is released in 2027.\n3. **Test the basis-limited losses.** They can be used only while Sam holds Grizzly stock whose basis can be restored. Grizzly has no 2027 income before the sale to restore basis, and after January 2 Sam holds no stock. The buyer is not a spouse or former spouse, so the loss does not pass.\n4. **Total what is lost.** $8,000.\n5. **Compute the gain on the sale.** $5,000 price - $0 basis = $5,000 capital gain.\n\nAnswer: $8,000.\n\nOn the exam, when an owner sells out with two kinds of carryforwards, ask of each: \"Does this limit care who owns the stock?\" The basis limit does; the passive limit cares only that the activity is over for the seller.",
+      "followups": [
+        "What if Grizzly had $10,000 of income before the sale?",
+        "What if Sam had died holding the stock?",
+        "What if Sam materially participated in Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00413.mcq-explain-choices": 2,
+    "MCQ-TCP-00413.mcq-concept": 2,
+    "MCQ-TCP-00413.mcq-steps": 2
+  }
+}

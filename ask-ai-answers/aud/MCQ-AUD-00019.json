@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00019",
+  "hash": "f551a60751c8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00019.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a valuation of the customer lists acquired with Polar, which are material. Independence is impaired when a valuation's results would be material to the financial statements and the service involves a significant degree of subjectivity. A business combination valuation meets the subjectivity test, and these results meet the materiality test.\n\n**An actuarial valuation of Grizzly's pension liability, which is material.** It passes the materiality test, but an actuarial valuation of pension liabilities ordinarily does not involve a significant degree of subjectivity, because established actuarial methods applied to the plan's data produce reasonably consistent results. With the general requirements met, it is permitted.\n\n**A valuation of the customer lists acquired with Polar, which are material.** This is the answer. Valuations performed for a business combination, such as the fair values of acquired intangible assets, generally involve a significant degree of subjectivity, and this result is material. Both conditions are met.\n\n**A valuation of the trademarks acquired with Polar, which are immaterial.** The service is just as subjective as the customer list valuation, but its results are immaterial. Both tests must be met, so this one does not impair independence.\n\n**Testing an outside appraiser's value of the customer lists during the audit.** This is audit work, not a nonattest service the firm performs for Grizzly. Evaluating a value that an independent appraiser produced creates no self-review threat.\n\nThe two near misses are mirror images: the pension valuation is material but not significantly subjective, and the trademark valuation is subjective but not material.",
+      "followups": [
+        "Do several small valuations count together toward materiality?",
+        "What general requirements must the pension valuation still meet?",
+        "Which threat is the valuation rule designed to address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00019.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the interpretation on appraisal, valuation, and actuarial services. Valuations get their own interpretation because of the self-review threat: if the firm values an asset, its audit team may later have to audit the very number the firm produced.\n\nThe interpretation draws the line with two tests, and both must be met for independence to be impaired:\n\n- **Material:** the results, individually or in the aggregate, would be material to the financial statements.\n- **Subjective:** the service involves a significant degree of subjectivity.\n\nBusiness combination valuations, such as fair values of acquired intangible assets, and appraisals of assets or liabilities generally involve a significant degree of subjectivity. An actuarial valuation of pension and other postretirement liabilities ordinarily does not, because established actuarial methods applied to the plan's data produce reasonably consistent results. Any valuation the firm may perform must still meet the general requirements for nonattest services.\n\nApplying the tests to Grizzly:\n\n| Service | Material? | Significantly subjective? | Impairs? |\n|---|---|---|---|\n| Pension actuarial valuation | Yes | Ordinarily no | No |\n| Customer lists from Polar | Yes | Yes | Yes |\n| Trademarks from Polar | No | Yes | No |\n\nTesting an outside appraiser's value is not a valuation service at all; it is part of the audit. So the customer list valuation is the one that impairs independence. See [Appraisal, Valuation, and Actuarial Services](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#appraisal-valuation-and-actuarial-services).",
+      "followups": [
+        "Why is an actuarial valuation considered less subjective?",
+        "Is an appraisal of a building treated as subjective?",
+        "What if the customer lists were immaterial?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00019.mcq-explain-choices": 1,
+    "MCQ-AUD-00019.mcq-concept": 1,
+    "MCQ-AUD-00019.mcq-remember": 1
+  }
+}

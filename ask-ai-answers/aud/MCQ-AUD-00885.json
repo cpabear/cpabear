@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00885",
+  "hash": "3f25d5200994",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00885.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Auditor's Responsibilities. The Auditor's Responsibilities for the Audit of the Financial Statements section describes the audit itself, including that the auditor considers internal control relevant to the audit in order to design appropriate procedures, but not to express an opinion on its effectiveness.\n\n**Opinion.** This section comes first and states the conclusion. It identifies Bear and each statement audited, the dates or periods covered, and the opinion under the named framework. It does not describe how the audit was done.\n\n**Basis for Opinion.** This section states that the audit followed GAAS, that the auditor is independent and has met its other ethical responsibilities, and that the evidence is sufficient and appropriate. For a description of the audit, it refers the reader to the auditor's responsibilities section.\n\n**Responsibilities of Management.** Internal control does appear here, which is what makes this choice tempting. But this section describes management's job: designing, implementing, and maintaining internal control relevant to preparing the statements. The auditor's own use of internal control is a different statement in a different section.\n\n**Auditor's Responsibilities.** This is the answer. Along with the auditor's objectives, this section explains that reasonable assurance is not absolute, that the risk of not detecting fraud is higher than for error, and that the auditor exercises professional judgment and skepticism, assesses risks, considers internal control without expressing an opinion on it, evaluates accounting policies, estimates, and overall presentation, concludes on going concern, and communicates with those charged with governance.\n\nInternal control shows up in two sections of the report, so the question turns on whose responsibility the sentence describes. Considering controls to plan the audit is the auditor's.",
+      "followups": [
+        "What else does the auditor's responsibilities section explain?",
+        "Where does the going concern section go in the report?",
+        "Does the issuer report have a separate management section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00885.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the layout of the AICPA's report for a nonissuer under AU-C 700, and in particular the split between management's responsibilities and the auditor's.\n\nEach section of the report answers one question:\n\n| Section | What it says |\n|---|---|\n| Opinion | What the auditor concluded, about which statements and periods, under which framework |\n| Basis for Opinion | Why the auditor can say it: GAAS, independence and ethics, sufficient appropriate evidence |\n| Responsibilities of Management | Management's job: preparing and fairly presenting the statements, internal control over that preparation, and, when the framework requires it, the going concern evaluation |\n| Auditor's Responsibilities | The auditor's job and its limits: reasonable assurance, the higher risk for fraud, judgment and skepticism, risk assessment, internal control, accounting policies and estimates, going concern, communication with those charged with governance |\n\nInternal control appears in the last two sections, from two sides. Management designs, implements, and maintains it. The auditor considers it only as far as it is relevant to the audit, to design procedures that fit the circumstances, and says plainly that it is not expressing an opinion on its effectiveness. That statement keeps a reader from taking a clean opinion on the financial statements as a verdict on Bear's controls.\n\nSo the statement about the auditor's consideration of internal control belongs in the Auditor's Responsibilities for the Audit of the Financial Statements section. See [The Nonissuer Report](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-nonissuer-report).",
+      "followups": [
+        "Why is the risk of missing fraud higher than for error?",
+        "What does management's section say about going concern?",
+        "Where do other-matter paragraphs appear in the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00885.mcq-explain-choices": 1,
+    "MCQ-AUD-00885.mcq-concept": 1,
+    "MCQ-AUD-00885.mcq-remember": 1
+  }
+}

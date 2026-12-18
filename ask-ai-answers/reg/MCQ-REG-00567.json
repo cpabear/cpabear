@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00567",
+  "hash": "a643ebc28145",
+  "answers": [
+    {
+      "id": "MCQ-REG-00567.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. For a U.S. child, expenses paid before the year the adoption becomes final count in the year after they are paid, and expenses paid in the final year count when paid. On the 2027 return, that is the $4,000 paid in 2026 plus the $2,000 paid in 2027.\n\n**$2,000.** This takes each year's expenses into account in the year paid, so only the 2027 payment lands on the 2027 return. The $4,000 paid in 2026 came before the year the adoption became final, so it waits one year and counts in 2027 too.\n\n**$4,000.** This applies the one-year delay to the 2027 expenses as well, so only the 2026 payment shows up. Expenses paid in the year the adoption becomes final count in that year.\n\n**$6,000.** This is the answer. The $3,000 paid in 2025 counted on the 2026 return. The $4,000 paid in 2026 counts on the 2027 return, one year after payment. The $2,000 paid in 2027 counts on the 2027 return, because 2027 is the year the adoption became final. $4,000 + $2,000 = $6,000.\n\n**$9,000.** This applies the rule for a foreign child, whose expenses all wait until the adoption becomes final. For a U.S. child, the $3,000 paid in 2025 was already taken into account on the 2026 return.\n\nThe $9,000 total is within the per-child limit, so the dollar limit does not affect the answer.",
+      "followups": [
+        "What if the adoption had become final in 2026?",
+        "What if the domestic adoption never became final?",
+        "Does the dollar limit apply to each year separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00567.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when adoption expenses are taken into account for the credit. The answer depends on where the child is from and on the year the adoption becomes final.\n\n| Expenses paid | U.S. child | Foreign child |\n|---|---|---|\n| Before the year the adoption becomes final | The year after they are paid | The year the adoption becomes final |\n| In the final year or later | The year paid | The year paid |\n\nThe U.S. rule lets a family start claiming before the adoption is final, and a domestic adoption that never becomes final can still produce a credit. The foreign rule makes everything wait for finalization. Either way, the dollar limit covers the adoption as a whole, across all years.\n\nHana and Joel's child is a U.S. citizen, and the adoption became final in 2027:\n\n| Paid | Amount | Return it counts on |\n|---|---:|---|\n| 2025 | $3,000 | 2026 |\n| 2026 | $4,000 | 2027 |\n| 2027 | $2,000 | 2027 |\n\nThe 2027 return takes $4,000 + $2,000 = $6,000 into account. See [When Adoption Expenses Count](/reg/taxation-of-individuals/tax-computation-and-credits#when-adoption-expenses-count).",
+      "followups": [
+        "How does the special-needs rule change the credit?",
+        "How much of the adoption credit is refundable?",
+        "How long can unused adoption credit carry forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00567.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the rule.** The child is a U.S. citizen, so use the domestic timing rule. The adoption became final in 2027.\n2. **Place the 2025 payment.** Paid before the final year, so it counts the next year, 2026. It is not on the 2027 return.\n3. **Place the 2026 payment.** Also paid before the final year, so it counts the next year, 2027: $4,000.\n4. **Place the 2027 payment.** Paid in the final year, so it counts when paid, 2027: $2,000.\n5. **Add the 2027 amounts.** $4,000 + $2,000 = $6,000.\n\nOn the exam, lay out a short timeline with each year's payment and the return it lands on. The wrong choices come from shifting a payment by a year or from using the foreign-child rule.",
+      "followups": [
+        "What amount counts on their 2026 return?",
+        "What if they paid another $1,000 in 2028?",
+        "What would change for a child from another country?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00567.mcq-explain-choices": 1,
+    "MCQ-REG-00567.mcq-concept": 1,
+    "MCQ-REG-00567.mcq-steps": 1
+  }
+}

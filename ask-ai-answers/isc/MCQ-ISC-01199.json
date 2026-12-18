@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01199",
+  "hash": "0c8a8b169e38",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01199.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Design deficiency; not met.\" A missing control is a design problem, and a fix added late in the period cannot cover the months before it.\n\n**Design deficiency; met.** The classification is right, but the conclusion on PI1.2 is not. A Type 2 opinion covers the whole period. The alert operated effectively from October 1, which covers only the last three months. For the first nine months nothing addressed missing files, and two files actually went missing.\n\n**Operating deviation; met.** This gets both parts wrong. An operating deviation is an instance in which a suitably designed control did not operate as designed. The import job did exactly what it was designed to do: it compared each file that arrived with its trailer. No control existed for files that never arrived, so there was nothing to deviate. And the late alert cannot rescue nine months without a control.\n\n**Design deficiency; not met.** This is the answer. If the trailer comparison worked perfectly every night, a file that never arrived would still go unnoticed, because the check runs only on files that arrive. A control needed for complete inputs was missing, so the design was deficient. With no control for nine months and two actual failures of the next-morning commitment, PI1.2 was not met for the period.\n\n**Operating deviation; not met.** The conclusion is right, but the classification is not. Blaming the import job confuses a control that worked with a control that was missing. The clean tests of the import job fit the finding: they show the existing control worked, and they could never reveal the absent one.\n\nThe import control's result still reads \"No exceptions noted,\" and the two missing files are system incidents the description must disclose.",
+      "followups": [
+        "Which opinions are qualified because of this design deficiency?",
+        "Must the description disclose the two missing files?",
+        "Could customers' monthly reconciliations fix the design gap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01199.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to classify a control that does not exist, and whether fixing it partway through the period saves the criterion.\n\nThe idea is simple: a test can only find failures in a control that is there. When nothing addresses a risk, every sample of the existing controls comes back clean, yet the commitment can still fail. That is a design problem, not an operating one.\n\nThe rule: a design deficiency exists when a control needed to meet a criterion is missing, or would not meet it even if performed perfectly. In a Type 2 examination, the conclusion on each criterion covers the whole period, so a control added late covers only the time it was in place.\n\nApplied to Grizzly: the trailer comparison checks each file against itself, so it cannot notice a file that never arrives. Nothing else did until October 1, and in April two files went missing and customers' ledgers were incomplete for days. The missing control is a design deficiency. The new alert operated effectively, but only for October through December, so for nine months PI1.2 had no control over missing files, and it was not met for the period. In a Type 2 report, the qualification reaches the opinions on design and on operating effectiveness for PI1.2.\n\nThe chapter works through the same facts at Polar Inc. in [Case 1: Processing Integrity](/isc/soc-engagements/soc-2-control-cases#case-1-processing-integrity).",
+      "followups": [
+        "What would make the opinion adverse instead of qualified?",
+        "How should the description cover the new October alert?",
+        "What control would detect a file that arrives twice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01199.mcq-explain-choices": 1,
+    "MCQ-ISC-01199.mcq-concept": 1
+  }
+}

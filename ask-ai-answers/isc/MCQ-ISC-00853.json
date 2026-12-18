@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00853",
+  "hash": "0b9020625164",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00853.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The online store, because its losses begin at once.\" The recovery time objective depends on how soon a disruption starts to hurt and how fast the harm grows, not on what kind of harm it is.\n\n**The online store, because its losses begin at once.** The store loses about $8,000 of sales in the first hour and every hour after. The longest acceptable time to restore it is therefore short, measured in hours. That timing is what gives it the shorter RTO.\n\n**The online store, because its losses are financial.** Right system, wrong reason. A business impact analysis weighs financial, operational, legal, and reputational impact alike, and financial losses do not outrank legal ones. What matters is when the harm arrives: if the store's losses started only after a week, it would not need the shorter RTO.\n\n**Payroll, because a missed payday brings legal penalties.** The penalties are serious, but nothing happens until payday, five days away. Payroll can be down for days without harm, so its RTO can be several days, as long as it is back before payday. The mistake is confusing how severe a harm is with how soon it comes.\n\n**Payroll, because its harm could not be undone.** Harm that cannot be undone marks the maximum tolerable downtime, the point where damage becomes severe or irreversible. For payroll that point is days away, and a far-off deadline calls for a later RTO, not an earlier one.\n\nThe analysis runs in order: identify critical functions, assess the impact of disruption and how it grows over time, then set recovery objectives. Grizzly's case shows why the second step has to come before the third.",
+      "followups": [
+        "What would payroll's maximum tolerable downtime be here?",
+        "How does the analysis decide which function recovers first?",
+        "Can reputational harm shorten a recovery time objective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00853.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Some outages hurt from the first minute; others do no harm until a deadline arrives. A business impact analysis captures that difference, and it drives how fast each function must come back.\n\nThe rule: the BIA assesses the impact of a disruption on each critical function, financial, operational, legal, and reputational, and how that impact grows over time. It then sets recovery objectives from that assessment, including the recovery time objective (RTO), the longest acceptable time to restore the function, and the maximum tolerable downtime (MTD), the point at which damage becomes severe or irreversible. The RTO can be no longer than the MTD. Last, the BIA prioritizes recovery so the most critical functions come back first.\n\nApplied to Grizzly: the online store loses about $8,000 of sales an hour from the start, so every hour of downtime costs money, and its RTO must be short. Payroll does no harm for five days; the legal penalties and the damage to employee relations arrive only if payday is missed. Payroll's harm is severe but distant, so its RTO can run to days, as long as the system is back in time for payday. The kind of harm, financial or legal, does not decide which comes first; the timing does.\n\nSee [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
+      "followups": [
+        "Which BIA step identifies the resources needed for recovery?",
+        "How would the store's RTO affect its recovery site?",
+        "What happens if an RTO is longer than the MTD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00853.mcq-explain-choices": 1,
+    "MCQ-ISC-00853.mcq-concept": 1
+  }
+}

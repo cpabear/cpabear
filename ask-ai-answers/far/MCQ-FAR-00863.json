@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00863",
+  "hash": "0fda81d0a8c6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00863.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $540,000. EBITDA adds back to net income every item its name lists: interest, taxes, depreciation, and amortization. $300,000 + $50,000 + $90,000 + $70,000 + $30,000 = $540,000.\n\n**$440,000.** This adds back only interest and taxes: $300,000 + $50,000 + $90,000. That is EBIT. EBITDA also adds back the $100,000 of depreciation and amortization.\n\n**$450,000.** This adds back interest, depreciation, and amortization but not income tax expense: $300,000 + $50,000 + $70,000 + $30,000. EBITDA is earnings before taxes as well.\n\n**$510,000.** This adds back depreciation but not the amortization of intangible assets: $300,000 + $50,000 + $90,000 + $70,000. EBITDA adds back both noncash charges.\n\n**$540,000.** This is the answer. It also equals EBIT of $440,000 plus $100,000 of depreciation and amortization.\n\nThe $40,000 of dividends paid is there to distract. Dividends are distributions of earnings to owners, not expenses, so they never reduced net income and are not added back.",
+      "followups": [
+        "How does EBITDA differ from EBIT?",
+        "Why do lenders like to use EBITDA?",
+        "How would a finance lease change Grizzly's EBITDA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00863.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "EBITDA, earnings before interest, taxes, depreciation, and amortization, approximates the cash earnings that operations generate before financing costs and taxes. It sets aside two groups of charges:\n\n- **Interest and income taxes**, so the measure shows earnings before financing costs and taxes.\n- **Depreciation and amortization**, noncash charges that spread the cost of long-lived assets, tangible and intangible, over their useful lives.\n\nEBITDA = net income + interest + taxes + depreciation + amortization\n\nEquivalently, EBITDA = EBIT + depreciation and amortization. It is not a GAAP measure, but lenders use it widely, for example in debt-to-EBITDA covenants.\n\nBuilding Grizzly's EBITDA:\n\n| | Amount |\n|---|---:|\n| Net income | $300,000 |\n| Add: interest expense | 50,000 |\n| Add: income tax expense | 90,000 |\n| EBIT | $440,000 |\n| Add: depreciation | 70,000 |\n| Add: amortization of intangible assets | 30,000 |\n| EBITDA | $540,000 |\n\nThe $40,000 of dividends paid stays out: dividends are distributions to owners, not expenses, so net income was never reduced by them. See [EBITDA](/far/specialized-reporting/financial-ratio-analysis#ebitda).",
+      "followups": [
+        "Is EBITDA the same as cash flow from operations?",
+        "Why is EBITDA called an approximation of cash earnings?",
+        "How does EBITDA feed into the debt-to-EBITDA ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00863.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $300,000.\n2. **Add back interest and taxes to reach EBIT.** $300,000 + $50,000 + $90,000 = $440,000.\n3. **Add back depreciation and amortization.** $70,000 + $30,000 = $100,000, so EBITDA is $440,000 + $100,000 = $540,000.\n4. **Skip the dividends.** The $40,000 of dividends paid never reduced net income, so there is nothing to add back.\n\nOn the exam, go through the letters of the name one at a time, interest, taxes, depreciation, amortization, and match a line from the question to each. Anything left over, such as dividends, is a distractor.",
+      "followups": [
+        "What would Grizzly's times interest earned be?",
+        "What if amortization were $60,000 instead?",
+        "Why are dividends never added back to net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00863.mcq-explain-choices": 1,
+    "MCQ-FAR-00863.mcq-concept": 1,
+    "MCQ-FAR-00863.mcq-steps": 1
+  }
+}

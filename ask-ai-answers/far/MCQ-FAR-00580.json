@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00580",
+  "hash": "32424abdee62",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00580.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,500. Deferred tax expense is the change in the deferred tax liability during the year, and the year-end liability is measured at the rate enacted for the years the difference reverses.\n\n**$6,000.** This measures the year-end liability at the old 20% rate: $90,000 × 20% = $18,000, less the opening $12,000. The new law sets 25% for Year 3 and later, when the whole difference reverses, so 25% is the rate to use.\n\n**$7,500.** This applies 25% only to the $30,000 of new difference and leaves the opening liability at 20%. When a new rate is enacted, the whole balance is remeasured. The $60,000 that already existed picks up $60,000 × (25% - 20%) = $3,000 more, and that is part of Year 2 deferred tax expense too.\n\n**$10,500.** This is the answer. The year-end liability is $90,000 × 25% = $22,500, up from $12,000, so deferred tax expense is $22,500 - $12,000 = $10,500. That is $7,500 from the new $30,000 of difference plus $3,000 from remeasuring the opening balance.\n\n**$22,500.** This is the deferred tax liability at year-end. Deferred tax expense is the change in the liability during the year, not its balance.\n\nThe $400,000 of taxable income is there to distract. It gives current tax, $400,000 × 20% = $80,000, at the rate still in effect for Year 2, but it plays no part in deferred tax expense.",
+      "followups": [
+        "What is Bear's total income tax expense for Year 2?",
+        "What if the new law had only been proposed?",
+        "Why does the rate change go to Year 2 expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00580.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an enacted change in tax rates affects deferred taxes.\n\nDeferred taxes are measured at the rate expected to apply when the differences reverse, and only an **enacted** rate counts, never a proposed one. When a new rate is enacted, the company remeasures its existing deferred tax balances at the new rate, and the whole effect goes to income tax expense from continuing operations in the **period of enactment**. Earlier years are not touched.\n\n$$\\text{Adjustment} = \\text{Temporary difference} \\times (\\text{New rate} - \\text{Old rate})$$\n\nFor Bear, the new 25% rate applies to Year 3 and later, when the whole $90,000 difference reverses. The year-end liability is $90,000 × 25% = $22,500. Breaking the $10,500 increase into its two causes:\n\n| Source | Computation | Deferred tax expense |\n|---|---|--:|\n| New difference arising in Year 2 | $30,000 × 25% | $7,500 |\n| Remeasuring the opening difference | $60,000 × (25% - 20%) | 3,000 |\n| Total | | $10,500 |\n\nYear 2's own rate is still 20%, so current tax is $400,000 × 20% = $80,000. Total income tax expense would be $80,000 + $10,500 = $90,500, with the rate change folded into deferred tax expense. See [Enacted Tax Rate Changes](/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes).",
+      "followups": [
+        "How would a rate decrease affect a deferred tax asset?",
+        "What if part of the difference reversed in Year 2?",
+        "What entry records the Year 2 deferred tax expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00580.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the rate for the year-end balance.** The whole $90,000 difference reverses in Year 3 or later, when the enacted rate is 25%.\n2. **Measure the year-end liability.** $90,000 × 25% = $22,500.\n3. **Take the change.** $22,500 - $12,000 = $10,500 of deferred tax expense.\n4. **Check by source.** New difference: ($90,000 - $60,000) × 25% = $7,500. Remeasurement of the old difference: $60,000 × 5% = $3,000. $7,500 + $3,000 = $10,500.\n5. **Keep taxable income separate.** $400,000 × 20% = $80,000 is current tax, not part of this answer.\n\nOn the exam, compute the year-end balance at the new rate and subtract the opening balance. That one step captures both the new difference and the rate change, so there is no need to remeasure separately unless the question asks how much came from the change.",
+      "followups": [
+        "What if the cumulative difference had fallen to $40,000?",
+        "How would this look if the rate had dropped to 15%?",
+        "Does the opening $12,000 get restated for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00580.mcq-explain-choices": 1,
+    "MCQ-FAR-00580.mcq-concept": 1,
+    "MCQ-FAR-00580.mcq-steps": 1
+  }
+}

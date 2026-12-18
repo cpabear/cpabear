@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00253",
+  "hash": "d95419160924",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00253.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 18,700 units. A regression with an intercept reproduces the total of the data it was fitted on, so the Year 2 forecast is the Year 1 total plus the predicted effect of the changes: 18,200 + 20 × 10 + 3 × 100 = 18,200 + 200 + 300 = 18,700.\n\n**13,900 units.** This applies the territory equation once to the company totals: 200 + 20 × 310 + 3 × 2,500 = 200 + 6,200 + 7,500 = 13,900. The equation predicts one territory, so the intercept belongs in each of the 25 territories' predictions: 25 × 200 = 5,000, not 200.\n\n**18,700 units.** This is the answer. The 10 added reps add 20 × 10 = 200 units, and the $100,000 of added advertising, entered as 100 because the model measures advertising in thousands, adds 3 × 100 = 300 units.\n\n**18,900 units.** This adds the intercept to the effect of the changes: 18,200 + 200 + 200 + 300. The intercept is already in each territory's prediction, and adding reps or advertising does not add a territory, so only the changes add units.\n\n**23,700 units.** This adds the intercept for every territory, 25 × 200 = 5,000 units, on top of the Year 1 total: 18,200 + 5,000 + 500. The 18,200 already includes those 5,000 units.\n\nThe R Square of 0.82 says how well the model fits, but it does not enter the forecast.",
+      "followups": [
+        "Why does the model reproduce the Year 1 total?",
+        "What if Sun Bear also opened a 26th territory?",
+        "How confident can Sun Bear be in the 500 added units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00253.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to turn a territory-level regression into a company-wide forecast.\n\nThe idea: the equation predicts one territory's sales. Added up over every territory, the predictions give a company total, and for a regression with an intercept, that sum reproduces the actual total of the data the model was fitted on. So the easiest way to forecast next year's total is to start from this year's actual total and add the predicted effect of whatever changes.\n\nThe rule: forecast total = current total + each coefficient × the change in its driver.\n\nSun Bear's model reproduces Year 1:\n\n| Piece | Computation | Units |\n|---|---|---:|\n| Intercept, once per territory | 25 × 200 | 5,000 |\n| Reps | 20 × 300 | 6,000 |\n| Advertising ($000s) | 3 × 2,400 | 7,200 |\n| Year 1 total | | 18,200 |\n\nFor Year 2, only reps and advertising change: 20 × 10 = 200 and 3 × 100 = 300, so the forecast is 18,200 + 500 = 18,700 units. Summing the equation with the new totals gives the same answer: 5,000 + 6,200 + 7,500 = 18,700.\n\nThe wrong choices all mishandle the intercept: counting it once for the whole company (13,900), adding it to the change (18,900), or adding it again to a total that already holds it (23,700). The chapter forecasts Bear Co.'s 2027 sales the same way: 9,355 + 196.4 + 121.4 = 9,672.8, or 9,673 coolers. See [Using the Model to Predict](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#using-the-model-to-predict).",
+      "followups": [
+        "Why must each territory stay within the range of the data?",
+        "Does a significant coefficient mean advertising causes the sales?",
+        "How did Bear Co.'s forecast compare with its flip point?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00253.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the actual total.** Year 1 sales were 18,200 units. The model reproduces this total: 25 × 200 + 20 × 300 + 3 × 2,400 = 5,000 + 6,000 + 7,200 = 18,200.\n2. **Find the effect of the added reps.** 20 × 10 = 200 units.\n3. **Find the effect of the added advertising.** Advertising is in thousands, so $100,000 enters as 100: 3 × 100 = 300 units.\n4. **Add the changes to the total.** 18,200 + 200 + 300 = 18,700 units.\n5. **Cross-check with the new totals.** 25 × 200 + 20 × 310 + 3 × 2,500 = 5,000 + 6,200 + 7,500 = 18,700.\n\nThe answer is 18,700 units.\n\nOn the exam, a territory or store equation counts its intercept once per territory or store. When the number of territories does not change, the intercept drops out of the forecast change entirely.",
+      "followups": [
+        "What if Sun Bear added only the advertising?",
+        "How many units does each added rep bring?",
+        "Why does advertising enter as 100, not 100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00253.mcq-explain-choices": 1,
+    "MCQ-BAR-00253.mcq-concept": 1,
+    "MCQ-BAR-00253.mcq-steps": 1
+  }
+}

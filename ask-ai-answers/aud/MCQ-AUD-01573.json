@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01573",
+  "hash": "99c33598fbcb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01573.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is do not rely as planned, since 4.9% exceeds the 4% tolerable rate. The decision turns on the upper deviation rate, and even a sample with no deviations has an upper rate above zero.\n\n**Rely, since the sample deviation rate is 0%.** This compares the sample rate with the tolerable rate. The sample rate is only the auditor's best estimate; the true rate could be higher than the sample shows. The upper deviation rate of 4.9% is the rate the auditor must compare with 4%.\n\n**Rely, since no deviations means no sampling risk.** Sampling risk comes from examining only part of the population, not from the deviations found. The 3,500 applications include many the auditor did not examine, and some of them could lack approval. That is why the table gives an upper rate of 4.9% even for zero deviations.\n\n**Rely, since 0% does not exceed the expected rate.** Comparing the sample rate with the expected rate is the yardstick for a nonstatistical sample, which has no upper deviation rate. This is a statistical sample with an upper rate from the table, and that upper rate is compared with the tolerable rate.\n\n**Do not rely as planned, since 4.9% exceeds 4%.** This is the answer. The auditor cannot be 95% confident that the true deviation rate is 4% or less. A sample of 60 was too small for so low a tolerable rate, even with no deviations. The auditor may examine more applications and evaluate them together with the original 60, or assess control risk higher and expand its substantive procedures.",
+      "followups": [
+        "Would the result change with a 5% tolerable rate?",
+        "How is an extended sample evaluated?",
+        "Why does heavy reliance call for a low tolerable rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01573.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the comparison that decides whether a control can be relied on.\n\nThe idea: finding no deviations in 60 items is good news, but it is not proof. Even if the control failed on a few percent of all applications, a sample of 60 could, by chance, miss every failure. The auditor has to ask how high the true rate could be, given what the sample found, and compare that, not the sample rate, with what it can tolerate.\n\nThe rule: the auditor compares the upper deviation rate with the tolerable deviation rate.\n\n| Comparison | Conclusion |\n|---|---|\n| Upper deviation rate ≤ tolerable rate | Rely on the control as planned |\n| Upper deviation rate > tolerable rate | Do not rely as planned; assess control risk higher and expand substantive procedures |\n\nThe upper deviation rate is always higher than the sample rate, and even a sample with zero deviations has an upper limit above zero.\n\nApplied to Kodiak: the sample deviation rate is 0 ÷ 60 = 0%, but the table gives an upper deviation rate of 4.9% at 95% confidence. That exceeds the 4% tolerable rate, so the auditor cannot rely on the credit approval as planned. The low tolerable rate, set because the auditor plans heavy reliance, needed a sample larger than 60 to pass even with no deviations.\n\nSee [Step 3: Compare to the Tolerable Deviation Rate](/aud/audit-sampling/sampling-for-tests-of-controls#step-3-compare-to-the-tolerable-deviation-rate).",
+      "followups": [
+        "How is the upper deviation rate found?",
+        "What does the auditor do when a control fails?",
+        "Can the auditor extend the sample to more applications?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01573.mcq-explain-choices": 1,
+    "MCQ-AUD-01573.mcq-concept": 1
+  }
+}

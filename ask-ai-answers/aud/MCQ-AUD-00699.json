@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00699",
+  "hash": "af4d461abdd1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00699.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to observe a current count and test the transactions back to year-end. An auditor engaged after year-end cannot attend the year-end count, so attendance is impracticable, and the auditor turns to alternative procedures that give evidence about the existence and condition of the inventory.\n\n**Rely on management's written representation.** A representation supports other evidence; it never replaces procedures the auditor can perform. Management saying the quantities were right is not evidence that the goods were there.\n\n**Vouch the cost of the year's purchases.** Vendor invoices support what the inventory cost, a valuation matter. They say nothing about whether the goods on hand at December 31, Year 1, existed in the recorded quantities.\n\n**Express a qualified opinion.** This jumps to the end. Missing the count is not by itself a scope limitation. The auditor modifies the opinion only if no alternative procedure provides sufficient appropriate evidence, and then the opinion is qualified or disclaimed, depending on whether the possible effects are pervasive.\n\n**Observe a current count and test the transactions back to year-end.** This is the answer. Kodiak counts its inventory now while the auditor observes and makes test counts, and the auditor reconciles those quantities back to December 31, Year 1, by testing the receipts and shipments in between. Kodiak's perpetual records make that rollback practical. Another alternative is examining documentation of later sales of specific items purchased before the count.",
+      "followups": [
+        "What makes a count impracticable rather than just inconvenient?",
+        "How does the rollback use Kodiak's perpetual records?",
+        "When would the auditor disclaim rather than qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00699.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor does when it cannot attend the physical count. When inventory is material, AU-C 501 requires the auditor to obtain evidence about its existence and condition by attending the physical count, unless that is impracticable, and by performing procedures on the final inventory records.\n\nThe chapter separates three situations:\n\n| Situation | What the auditor does |\n|---|---|\n| The count is before year-end | Tests the transactions from the count date to year-end (a rollforward) |\n| The auditor cannot attend on the planned date because of unforeseen circumstances | Makes or observes some counts on another date and tests the transactions in between |\n| Attendance is impracticable, such as an unsafe location or an engagement after year-end | Performs alternative procedures, such as observing a current count and reconciling it back to year-end, or examining documentation of later sales of specific items purchased before the count |\n\nGeneral inconvenience, difficulty, or cost does not make attendance impracticable. Only if no alternative procedure provides sufficient appropriate evidence does the auditor have a scope limitation and modify the opinion.\n\nKodiak engaged Honeycomb & Hollow in March, Year 2, so the December 31, Year 1, count was over before the auditor arrived: attendance is impracticable. Kodiak keeps perpetual records, so the auditor can observe a count now and work backward through the receipts and shipments since year-end to the year-end quantities. That is why the answer is to observe a current count and test the transactions back to year-end, not to accept a representation or qualify the opinion. See [Observing the Physical Count](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#observing-the-physical-count).",
+      "followups": [
+        "Why don't cost and difficulty make attendance impracticable?",
+        "How is a rollback different from rolling an early count forward?",
+        "What does examining later sales of specific items involve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00699.mcq-explain-choices": 1,
+    "MCQ-AUD-00699.mcq-concept": 1,
+    "MCQ-AUD-00699.mcq-remember": 1
+  }
+}

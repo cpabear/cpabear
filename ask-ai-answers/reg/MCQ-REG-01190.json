@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01190",
+  "hash": "ad017dc85468",
+  "answers": [
+    {
+      "id": "MCQ-REG-01190.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,600; $500. A Form 1099-INT can report a cost along with the income: the full interest in box 1 and an early withdrawal penalty in box 2. The two go on different lines, the interest on Schedule B and the penalty as an adjustment to income on Schedule 1.\n\n**$2,100; $0.** This is the draft's treatment, with the penalty netted against the interest. It reaches the right AGI, but Schedule B reports $500 less interest than the IRS's copy of the form, and the IRS's automated match compares the two. That mismatch invites a notice.\n\n**$2,100; $500.** This subtracts the penalty twice, once by netting it against the interest and again on Schedule 1. AGI would be understated by $500.\n\n**$2,600; $0.** This fixes Schedule B but drops the penalty, perhaps on the view that Lena cannot deduct it because she takes the standard deduction. The penalty is an adjustment to income, deductible whether or not she itemizes. AGI would be overstated by $500.\n\n**$2,600; $500.** This is the answer. Schedule B matches box 1, Schedule 1 deducts box 2, and AGI includes $2,600 - $500 = $2,100 from the account.\n\n| Treatment | Schedule B | Schedule 1 | Net in AGI |\n|---|---:|---:|---:|\n| Draft | $2,100 | $0 | $2,100 |\n| Corrected | $2,600 | $500 | $2,100 |\n\nBoth reach AGI of $58,000 + $2,100 = $60,100, but only the corrected return agrees with the form.",
+      "followups": [
+        "What if the penalty were larger than the interest?",
+        "Can the penalty be deducted on Schedule A instead?",
+        "Where does tax-exempt interest from box 8 go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01190.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an early withdrawal penalty on a Form 1099-INT is reported.\n\nWhen a depositor cashes in a certificate of deposit before it matures, the bank keeps part of the interest as a penalty. It still reports the full interest in box 1 and the penalty separately in box 2. The return mirrors the form: the whole box 1 amount goes on Schedule B, so the return agrees with the IRS's copy, and the penalty is an adjustment to income on Schedule 1. Because it is an adjustment, it reduces AGI whether or not the taxpayer itemizes, and it is deductible in full even when it exceeds the interest.\n\nA draft that reports only the net interest usually reaches the right AGI, which is why the error is easy to miss. The problem is the match: the IRS compares the interest on the return with the forms it received, and Schedule B shows less.\n\nApplied to Lena: she reports $2,600 on Schedule B and deducts $500 on Schedule 1, although she takes the standard deduction. Her AGI is $58,000 + $2,600 - $500 = $60,100, the same as the draft's, but now the return matches the form.\n\nSee [Early Withdrawal Penalties](/reg/taxation-of-individuals/how-to-review-form-1040#early-withdrawal-penalties).",
+      "followups": [
+        "Why not just report the net interest on Schedule B?",
+        "Does the penalty affect the medical expense floor?",
+        "What happens if a Form 1099-INT is wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01190.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the form box by box.** Box 1 reports $2,600 of interest; box 2 reports a $500 early withdrawal penalty.\n2. **Put box 1 on Schedule B in full.** Schedule B shows $2,600, matching the IRS's copy of the form.\n3. **Put box 2 on Schedule 1.** The $500 penalty is an adjustment to income, allowed even though Lena takes the standard deduction.\n4. **Check AGI.** $58,000 + $2,600 - $500 = $60,100, the same as the draft's $58,000 + $2,100, so the correction changes the lines, not the total.\n\nThe answer is $2,600; $500. On the exam, when a form reports an income box and a cost box, put each on its own line rather than netting them.",
+      "followups": [
+        "What if Lena had itemized deductions instead?",
+        "Is the penalty limited to the interest earned?",
+        "Which other adjustments appear on Schedule 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01190.mcq-explain-choices": 1,
+    "MCQ-REG-01190.mcq-concept": 1,
+    "MCQ-REG-01190.mcq-steps": 1
+  }
+}

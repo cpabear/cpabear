@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00452",
+  "hash": "83597eac6a59",
+  "answers": [
+    {
+      "id": "MCQ-REG-00452.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200; $240. The $1,800 paid to the dentist is a qualified medical expense and comes out tax free. The $1,200 spent on the vacation is included in gross income, and because Owen is under 65 it carries a 20% additional tax: $1,200 × 20% = $240.\n\n**$0; $0.** This treats any HSA withdrawal as a tax-free return of what was put in, the way withdrawals of Roth IRA contributions work. An HSA distribution is tax free only to the extent it pays qualified medical expenses.\n\n**$1,200; $0.** This includes the vacation money in income but stops there. A nonmedical distribution before age 65 also carries a 20% additional tax. The tax is waived at 65 or older, on disability, or at death, and none of those applies to Owen.\n\n**$1,200; $120.** This uses a 10% rate: $1,200 × 10% = $120. Ten percent is the additional tax on early IRA distributions, and on failing the HSA testing period. A nonmedical HSA distribution before 65 carries 20%.\n\n**$1,200; $240.** This is the answer. Only the $1,200 used for the vacation is taxable, and the additional tax is 20% of that amount.\n\nOwen's $12,000 balance before the withdrawal is there to distract. The tax turns on how the money was spent, not on how much was left in the account.",
+      "followups": [
+        "What if Owen were 66 when he took the money?",
+        "Are HSA contributions themselves deductible?",
+        "How does the 10% HSA testing-period tax differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00452.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how HSA distributions are taxed.\n\nAn HSA has tax advantages at both ends: contributions are deductible (or excluded, when the employer makes them), and money that comes out for qualified medical expenses is never taxed. The cost comes when the money is used for something else.\n\n| Use of the distribution | Gross income? | Additional tax |\n|---|---|---|\n| Qualified medical expenses | No | None |\n| Anything else, before age 65 | Yes | 20% of the amount |\n\nThe test looks at what each dollar paid for, so one withdrawal can be partly tax free and partly taxable. Owen withdrew $3,000:\n\n- $1,800 paid a dentist for a filling, a qualified medical expense: tax free.\n- $1,200 went toward a family vacation: included in gross income, plus 20% × $1,200 = $240 of additional tax, because Owen is 50.\n\nThe 20% rate is the HSA's own, double the 10% that applies to early IRA distributions, which is why carrying the IRA rate over gives the wrong tax. Owen includes $1,200 and owes $240. See [Health Savings Accounts (HSAs)](/reg/taxation-of-individuals/adjustments-and-deductions#health-savings-accounts-hsas).",
+      "followups": [
+        "What counts as a qualified medical expense?",
+        "Does the 20% tax still apply after age 65?",
+        "How much can Owen contribute to his HSA for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00452.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the withdrawal by what it paid for.** $1,800 for a filling and $1,200 toward a vacation: $1,800 + $1,200 = $3,000.\n2. **Exclude the medical part.** A filling is a qualified medical expense, so the $1,800 is tax free.\n3. **Include the rest in gross income.** The $1,200 for the vacation is taxable.\n4. **Check Owen's age.** He is 50, under 65, so the nonmedical amount carries the additional tax.\n5. **Compute the additional tax.** 20% × $1,200 = $240.\n6. **Answer in the order asked.** Gross income first, then the additional tax: $1,200; $240.\n\nThe $12,000 balance plays no part. On the exam, remember that the HSA's rate is 20%, not the 10% that applies to early IRA distributions.",
+      "followups": [
+        "What if Owen had spent $2,000 on the vacation?",
+        "Is the $1,200 taxed at ordinary income rates?",
+        "What if Owen were disabled when he withdrew it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00452.mcq-explain-choices": 1,
+    "MCQ-REG-00452.mcq-concept": 1,
+    "MCQ-REG-00452.mcq-steps": 1
+  }
+}

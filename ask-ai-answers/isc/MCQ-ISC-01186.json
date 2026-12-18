@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01186",
+  "hash": "43fa86db3731",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01186.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the unapproved access to clients' tax records that lasted four months. With the deviation rates the same, the qualitative factors decide which deviation weighs most: whether privileged access or sensitive data was involved, how long the failure lasted, whether it was intentional, and whether a commitment actually failed.\n\n**A help text change deployed without the change manager's approval.** It is a real deviation, but a change to help text touches neither sensitive data nor security settings. Beyond the rate, which is within what the methodology tolerates, little weighs against the criterion.\n\n**A day's report of failed sign-ins reviewed one day late.** The review was still performed, only a day late. A failure that brief weighs far less than one that lasted months.\n\n**Unapproved access to clients' tax records that lasted four months.** This is the answer. Clients' tax records are sensitive data, and access that stayed in place for four months is a long failure. Two qualitative factors point the same way, so this deviation could lead the service auditor to conclude that its criterion was not met even though the rate is within the tolerable rate.\n\n**A routine patch installed one day after its scheduled date.** A routine patch one day late is a short lapse with little risk. It weighs little.\n\nThe statement that no harm resulted does not help decide. Whether harm occurred is not the test, so it neither excuses the tax records access nor counts against the others. All four deviations are reported in the results either way.",
+      "followups": [
+        "Why doesn't the lack of harm matter here?",
+        "How would an intentional deviation affect the conclusion?",
+        "Are deviations within the tolerable rate still reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01186.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the service auditor decides whether a criterion is still met after finding deviations.\n\n**The idea.** A deviation rate is only part of the picture. One lapse in 40 can be trivial or serious depending on what was exposed and for how long. The service auditor weighs both the numbers and the nature of what went wrong.\n\n**The rule.** The conclusion that drives the opinion is reached for the criterion as a whole, considering every control that addresses it. The service auditor weighs the deviation rate against the tolerable rate along with qualitative factors: whether privileged access or sensitive data was involved, how long the failure lasted, whether it was intentional, and whether a commitment actually failed. Whether harm occurred is not the test.\n\n**Applied here.** Each of Bear's four tests found 1 deviation in 40, within the tolerable rate, with an isolated cause, so the numbers do not separate them. The qualitative factors do. An unapproved help text change, a review one day late, and a routine patch one day late involve no sensitive data and lasted briefly. Unapproved access to clients' tax records involves sensitive data and lasted four months, so it weighs most toward a conclusion that its criterion was not met. That no harm resulted changes nothing.\n\nSee [Is the Criterion Still Met?](/isc/soc-engagements/evaluating-soc-2-controls#is-the-criterion-still-met).",
+      "followups": [
+        "Can other controls change the conclusion on this criterion?",
+        "What does privileged access add to the evaluation?",
+        "How does a remediated deviation affect the conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01186.mcq-explain-choices": 1,
+    "MCQ-ISC-01186.mcq-concept": 1
+  }
+}

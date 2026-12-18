@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00520",
+  "hash": "e545bf43a9a4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00520.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000, the standard pumps only. Kodiak tested them against the size and pressure specifications before shipping, so the customer's right to reject them was a formality, and control passed on shipment in December.\n\n**$300,000.** This is the answer. When the seller can objectively determine that goods meet the contract's specifications, an acceptance clause does not delay control.\n\n**$500,000.** This adds the $200,000 of pumps shipped for a 30-day trial. The customer is not committed to pay until it decides to keep them, so control passes only when it accepts them or when the trial ends on January 25, Year 2, without a rejection. Either way, that is in Year 2.\n\n**$800,000.** This adds the $500,000 custom filtration system to the standard pumps. Its acceptance depends on output targets in the customer's plant that Kodiak cannot test in advance, so the customer does not obtain control until it accepts, on January 12, Year 2.\n\n**$1,000,000.** This recognizes all three shipments when they leave Kodiak's plant: $300,000 + $500,000 + $200,000. Shipment transfers control only where no acceptance clause delays it, and two of these three have such a clause.\n\nAll three shipments left in late December, so the shipping dates do not separate Year 1 revenue from Year 2. The acceptance terms do.",
+      "followups": [
+        "What if the trial had ended on December 31?",
+        "Is acceptance the only indicator that control has passed?",
+        "What if Kodiak could simulate the customer's plant conditions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00520.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether a customer acceptance clause delays the transfer of control.\n\nThe idea: customer acceptance is one indicator that control has passed. Whether it matters depends on whether the seller can know, without waiting for the customer, that the goods meet the deal. If it can, the customer's acceptance is a formality. If it cannot, the customer's sign-off is the moment control passes.\n\nThe rule:\n\n| Situation | When control passes |\n|---|---|\n| Seller can objectively determine the goods meet the specifications | On the normal terms (here, shipment); acceptance is a formality |\n| Seller cannot objectively determine it | When the customer accepts |\n| Goods delivered for a trial, with no commitment to pay until the customer decides | When the customer accepts, or when the trial ends without a rejection |\n\nKodiak's three shipments fall one in each row:\n\n- **Standard pumps:** size and pressure tested before shipping. Control passed on shipment in December: $300,000 of Year 1 revenue.\n- **Custom filtration system:** output targets in the customer's plant, which Kodiak cannot test in advance. Control passed on acceptance, January 12, Year 2.\n- **Trial pumps:** the customer pays only if it keeps them. Control passes at acceptance or when the trial ends on January 25, Year 2.\n\nSo Year 1 revenue is $300,000. See [Customer Acceptance Clauses](/bar/technical-accounting-assets-and-revenue/revenue-recognition#customer-acceptance-clauses).",
+      "followups": [
+        "Why is a trial shipment not yet a sale?",
+        "What if the customer rejected the standard pumps in January?",
+        "What does objectively determine mean in practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00520.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the default.** Control passes on shipment unless an acceptance clause delays it. All three shipments left in late December, Year 1.\n2. **Standard pumps.** Kodiak tested size and pressure before shipping, so it can objectively determine they meet the specifications. Acceptance is a formality: $300,000 in Year 1.\n3. **Custom filtration system.** The output targets depend on the customer's plant and cannot be tested in advance. Control passes on acceptance, January 12, Year 2: $0 in Year 1.\n4. **Trial pumps.** The customer is not committed to pay until it decides to keep them. Control passes at acceptance or when the trial ends, January 25, Year 2: $0 in Year 1.\n5. **Add.** $300,000 + $0 + $0 = $300,000.\n\nThe answer is $300,000.\n\nOn the exam, ask of each acceptance clause: could the seller have checked this itself before shipping? Only a yes lets revenue go with the shipment.",
+      "followups": [
+        "What if the custom system were accepted on December 31?",
+        "When does Kodiak recognize the $500,000?",
+        "What if the trial customer had already decided to keep the pumps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00520.mcq-explain-choices": 1,
+    "MCQ-BAR-00520.mcq-concept": 1,
+    "MCQ-BAR-00520.mcq-steps": 1
+  }
+}

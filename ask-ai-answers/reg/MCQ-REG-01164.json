@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01164",
+  "hash": "e3fc56083062",
+  "answers": [
+    {
+      "id": "MCQ-REG-01164.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000; $0. Mo used the house as a residence, so his rental expenses are deductible only up to the rental income, in a fixed order that puts depreciation last.\n\n**$5,000; $4,000.** This takes depreciation before the operating expenses: after the $6,000 of interest and taxes, it deducts the $4,000 of depreciation and then $5,000 of operating expenses. The order is interest and taxes first, then operating expenses such as utilities, insurance, and repairs, and depreciation last.\n\n**$9,000; $0.** This is the answer. Rent of $15,000 less $6,000 of interest and taxes leaves $9,000 for operating expenses, which use it all, so none of the depreciation is deductible.\n\n**$11,000; $0.** This applies the rental income limit to depreciation alone and deducts all $11,000 of operating expenses. The limit covers all rental expenses, so after interest and taxes only $9,000 of operating expenses fits under the $15,000 of rent.\n\n**$11,000; $4,000.** This treats the house as a rental that was not used as a residence, which happens if only Mo's own 10 days are counted. Then all expenses would be deductible, and the $6,000 loss would fall under the $25,000 allowance. But days a family member uses the house count as personal use too, so Mo's personal use is 16 days.\n\n| Order | Expense | Deducted | Rent left |\n|---|---|---:|---:|\n| 1 | Interest and taxes | $6,000 | $9,000 |\n| 2 | Utilities, insurance, repairs | 9,000 | 0 |\n| 3 | Depreciation | 0 | 0 |\n\nThe other $2,000 of operating expenses and the $4,000 of depreciation carry forward to 2027.",
+      "followups": [
+        "What if Mo had used the house only 4 days himself?",
+        "What if Mo had rented the house for only 12 days?",
+        "Can Mo itemize the personal share of mortgage interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01164.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the vacation home rules of §280A. The idea is that a home the owner both enjoys and rents out is partly personal property, and the law keeps the personal side from producing a rental loss that shelters other income.\n\nThe rule: the owner used the home as a residence if personal use is more than the greater of 14 days or 10% of the days rented at a fair rental. Personal use includes days the owner or a family member uses the home. If the home was used as a residence and rented 15 days or more, the rent is included, but the expenses allocated to the rental days are deductible only up to the rental income, in a fixed order: mortgage interest and property taxes first, then operating expenses such as utilities, insurance, and repairs, and depreciation last. The excess carries forward, and the passive activity rules, including the $25,000 allowance, do not apply.\n\nApplied to Mo: his personal use is his own 10 days plus his sister's 6, or 16, which is more than the greater of 14 days or 15 days (10% of 150). So the house was a residence. Of the $15,000 of rent, $6,000 goes to interest and taxes and the remaining $9,000 to operating expenses, leaving nothing for depreciation. The other $2,000 of operating expenses and the $4,000 of depreciation carry forward.\n\nThe chapter's table of the three cases is in [Vacation Homes Rented Part of the Year](/reg/taxation-of-individuals/loss-limitations#vacation-homes-rented-part-of-the-year).",
+      "followups": [
+        "What if Mo had rented the house fewer than 15 days?",
+        "Do days spent on repairs count as personal use?",
+        "Why don't Mo's modified AGI and active participation matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01164.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count personal-use days.** Mo's 10 days plus his sister's 6 days: 16.\n2. **Find the residence threshold.** The greater of 14 days or 10% × 150 = 15 days: 15 days.\n3. **Decide whether it is a residence.** 16 days is more than 15, and the house was rented 15 days or more, so expenses are limited to rental income.\n4. **Deduct interest and taxes first.** $15,000 - $6,000 = $9,000 of rent left.\n5. **Deduct operating expenses next.** Only $9,000 of the $11,000 fits: $9,000 - $9,000 = $0 left.\n6. **Deduct depreciation last.** Nothing is left, so $0. Carryforward: $2,000 of operating expenses and $4,000 of depreciation.\n\nThe answer is $9,000; $0. On the exam, settle the residence test first, counting family members' days, then apply the fixed order.",
+      "followups": [
+        "What if the rent had been $22,000?",
+        "What if Mo's sister had stayed only 4 days?",
+        "How is the carryforward used in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01164.mcq-explain-choices": 1,
+    "MCQ-REG-01164.mcq-concept": 1,
+    "MCQ-REG-01164.mcq-steps": 1
+  }
+}

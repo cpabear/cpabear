@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00448",
+  "hash": "3ef5d5231b02",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00448.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Understanding the tool, supervising its use, and reviewing its output.\" When the audit team uses its own technology, the auditor remains fully responsible for the evidence it produces, so the team treats the tool's work like any other work on the engagement.\n\n**None for the tool's errors, since the firm's technology group built it.** Who built the tool does not move responsibility for the evidence. The engagement team signs off on the evidence, so it owns the tool's errors as much as a staff member's.\n\n**Reviewing only the 85 contracts the tool flagged.** Checking the flagged contracts tests whether the tool's hits are real, but not whether it missed anything. An AI tool can produce plausible but wrong results, such as passing over a return right worded in an unusual way. The 1,915 contracts it did not flag (2,000 - 85) cannot simply be treated as cleared, so the team also checks a selection of them.\n\n**Understanding the tool, supervising its use, and reviewing its output.** This is the answer. Understanding the tool means knowing what data went in, what the tool does with it, and who can change it or its settings. Supervising and reviewing its output means checking results, including the risk that the tool invents or overlooks a contract term.\n\n**Disclosing the AI tool's use in the auditor's report.** The auditor's report does not describe the tools used to gather evidence. What matters is whether the evidence the tool produces is reliable.\n\nThe detail that the firm's technology group built the tool is the hook for the first choice. In-house tools still need the same scrutiny as any other source.",
+      "followups": [
+        "What questions should the team ask about the tool's inputs?",
+        "How would the team test the contracts the tool did not flag?",
+        "Does the same apply to the client's own AI tools?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00448.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the auditor's responsibility for evidence that technology, including artificial intelligence, produces.\n\nThe plain idea: information is not reliable just because software produced it, and that includes the audit team's own tools. A tool is a way of doing audit work faster, not a way of handing the work to someone else. So when the audit team uses its own technology, the auditor remains fully responsible for the evidence, and the team must **understand the tool, supervise its use, and review its output** like any other work.\n\nThe chapter frames the review around four questions, which apply whether the tool belongs to the entity or the audit team:\n\n- **Inputs:** What data did the tool use, and is it complete and accurate?\n- **Processing:** What does the tool do with the data, and can its results be explained, recalculated, or agreed to source documents?\n- **Controls:** Who can change the tool or its settings, and are changes tested and approved?\n- **Output risks:** Could it produce plausible but wrong results, or results biased toward a desired answer?\n\nFor Polar, the team needs to know that the tool read all 2,000 contracts, how it recognizes a return right, and whether its settings are controlled. Then it reviews the output both ways: confirming the 85 flagged contracts and checking a selection of the 1,915 unflagged ones for return rights the tool missed.\n\nSo the team's responsibility is understanding the tool, supervising its use, and reviewing its output. See [Information Generated Using Technology and AI](/aud/audit-evidence-and-procedures/audit-evidence#information-generated-using-technology-and-ai).",
+      "followups": [
+        "How do the four reliability attributes apply to AI output?",
+        "What makes an AI summary \"plausible but wrong\"?",
+        "Why did the 2027 blueprint add AI to evidence sources?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00448.mcq-explain-choices": 1,
+    "MCQ-AUD-00448.mcq-concept": 1,
+    "MCQ-AUD-00448.mcq-remember": 1
+  }
+}

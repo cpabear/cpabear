@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01594",
+  "hash": "8dd55d5ede90",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01594.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is electing fair value through earnings for the whole bond. An embedded derivative is bifurcated only if all three conditions hold, and the fair value election removes the second: the hybrid is then remeasured at fair value through earnings.\n\n**Available for sale, at fair value.** This is the common trap. Available-for-sale debt securities are carried at fair value, but their unrealized gains and losses go to OCI, not earnings. The condition asks whether the hybrid is remeasured at fair value through earnings, so the oil feature is still bifurcated.\n\n**Held to maturity, at amortized cost.** Amortized cost does not capture the feature's changes in value at all. All three conditions are still met, so bifurcation is required.\n\n**Normal purchase of oil.** The normal purchases and normal sales exception covers contracts to buy or sell goods the entity will take or make delivery of in its business. Polar will receive interest that varies with oil prices, not oil, and it has already concluded that a separate contract with the same terms would be a derivative.\n\n**Fair value through earnings for the whole bond.** This is right. If the whole hybrid is carried at fair value through earnings, its derivative-like changes are already captured, so there is nothing to separate. An entity may elect fair value for the entire hybrid instead of bifurcating.\n\n| Choice | At fair value through earnings? | Bifurcate? |\n|---|---|---|\n| Available for sale | No, changes go to OCI | Yes |\n| Held to maturity | No | Yes |\n| Normal purchase | Exception does not apply | Yes |\n| Fair value election | Yes | No |",
+      "followups": [
+        "Is a SOFR-based interest feature clearly and closely related?",
+        "How are the proceeds split if the feature is bifurcated?",
+        "What happens to a bifurcated feature at each reporting date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01594.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an embedded derivative must be bifurcated. An embedded derivative is a feature inside a host contract, such as oil-indexed interest on a bond, that makes part of the instrument behave like a derivative. Bifurcating it means separating it from the host and carrying it at fair value as if it stood alone, so its swings show up in earnings.\n\nThe rule: bifurcate only if all three are true.\n\n1. The feature is not clearly and closely related to the host. Commodity-indexed interest on a debt host is not.\n2. The hybrid instrument is not already remeasured at fair value through earnings.\n3. A separate instrument with the same terms would be a derivative.\n\nThe second condition explains the answer. If the whole hybrid is carried at fair value with changes in earnings, the feature's changes are already in earnings, so separating it adds nothing. That is why an entity may elect fair value for the entire hybrid instead of bifurcating.\n\nPolar has concluded that the first and third conditions are met. Classifying the bond as available for sale measures it at fair value, but the changes go to OCI, so the second condition is still met, and bifurcation is required. Held to maturity keeps the bond at amortized cost. Only the fair value election puts every change, including the oil-driven part, in earnings, so Polar does not bifurcate.\n\nSee [Freestanding and Embedded Derivatives](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#freestanding-and-embedded-derivatives) for the decision tree.",
+      "followups": [
+        "What is a freestanding derivative?",
+        "Why does sales-based interest fail the third condition?",
+        "How is a bifurcated host note measured afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01594.mcq-explain-choices": 1,
+    "MCQ-BAR-01594.mcq-concept": 1
+  }
+}

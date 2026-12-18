@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01160",
+  "hash": "2a285336fec7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01160.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. Only the advance to the transit fund is both long-term and free of other constraints on its repayments, so an equal amount of the general fund's fund balance is nonspendable.\n\n**$400,000.** This is the answer. The advance to the transit fund is repayable in Year 6, so it is a long-term receivable: cash the general fund cannot spend now. Nothing restricts, commits, or assigns its repayments, so $400,000 of fund balance is nonspendable.\n\n**$550,000.** This adds the $150,000 due from the water utility fund: $400,000 + $150,000 = $550,000. That loan is repayable in March, Year 3, a few months after the balance sheet date, so it is a short-term amount due from another fund. The cash comes back in time to spend, so it is spendable. Only long-term interfund receivables give rise to nonspendable fund balance.\n\n**$600,000.** This adds the $200,000 advance to the parking fund: $400,000 + $200,000 = $600,000. That advance is long-term, but a council ordinance commits its repayments to a parks program. When the repayments of a long-term receivable are already restricted, committed, or assigned, the amount is reported in that classification instead, so the $200,000 is committed fund balance.\n\n**$750,000.** This treats every interfund receivable as nonspendable: $150,000 + $400,000 + $200,000 = $750,000. It makes both of the mistakes above. The short-term loan to the water utility is spendable, and the parking fund advance is committed.",
+      "followups": [
+        "What entry does the general fund make for the advance?",
+        "How does the transit fund report the $400,000 it borrowed?",
+        "What if the transit repayments were assigned instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01160.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a lending governmental fund reports fund balance when it makes an interfund advance.\n\nThe idea: fund balance in a governmental fund shows what the fund has available to spend. When the general fund lends cash to another fund for several years, that cash is out of reach until it comes back, even though the receivable is still an asset. So part of fund balance is labeled as not available.\n\nThe rule: a long-term interfund loan is an **advance**. In the lending governmental fund, an amount of fund balance equal to the advance is nonspendable, unless the repayments are already restricted, committed, or assigned, in which case the amount goes in that classification. A short-term loan, reported as due from other funds, comes back soon enough to spend.\n\n| Receivable | Term | Fund balance |\n|---|---|---|\n| Due from the water utility fund, $150,000 | Short-term (March, Year 3) | Spendable |\n| Advance to the transit fund, $400,000 | Long-term (Year 6), no other constraint | Nonspendable |\n| Advance to the parking fund, $200,000 | Long-term (Year 5), repayments committed | Committed |\n\nOnly the transit fund advance is nonspendable, so the answer is $400,000. See [Interfund Loans](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#interfund-loans).",
+      "followups": [
+        "Where do advances appear on the governmental funds balance sheet?",
+        "Is an advance ever reported as revenue or expenditure?",
+        "What if the transit fund will never repay the advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01160.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate short-term from long-term.** The water utility loan is repayable in March, Year 3, within the year, so it is a due from other funds. The transit and parking receivables are repayable in Year 6 and Year 5, so they are advances.\n2. **Drop the short-term loan.** A current interfund receivable is collected in time to spend, so the $150,000 creates no nonspendable fund balance.\n3. **Check each advance for other constraints.** The transit advance has none. The parking advance's repayments are committed by council ordinance to a parks program, so its $200,000 is committed fund balance, not nonspendable.\n4. **Add what is left.** Nonspendable fund balance is the transit advance alone: $400,000.\n\nThe answer is $400,000.\n\nOn the exam, ask two questions in order: is the receivable long-term, and are its repayments already restricted, committed, or assigned? Only a long-term receivable with no such constraint is nonspendable.",
+      "followups": [
+        "How much committed fund balance do these receivables create?",
+        "Would a restricted repayment go to restricted fund balance?",
+        "How are these loans shown in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01160.mcq-explain-choices": 1,
+    "MCQ-BAR-01160.mcq-concept": 1,
+    "MCQ-BAR-01160.mcq-steps": 1
+  }
+}

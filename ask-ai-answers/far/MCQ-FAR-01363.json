@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01363",
+  "hash": "93bbf97ed240",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01363.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is rent for the office and the animal hospital. A natural classification describes what kind of cost was incurred, while a functional classification describes what the money was spent for.\n\n**Program services.** This is a function. It groups the costs of carrying out the mission, here rescuing and caring for bears and teaching the public. In the analysis of expenses it is a column, and natural classes such as salaries and rent are split across it.\n\n**Management and general.** This is a supporting service, also a function. The annual audit inside it is a cost Grizzly would classify by nature, as professional fees or a similar class, and then assign to management and general.\n\n**Fundraising.** This is the other supporting service, again a function. The grant writer's salary is a natural cost (salaries) that Grizzly assigns to the fundraising function.\n\n**Rent.** This is the answer. Rent says what kind of cost it is, which is what the natural classification shows. In the analysis, Grizzly reports rent as one row and splits it among the functions that use the office and the animal hospital.\n\n| Classification | Answers the question | Grizzly's examples |\n|---|---|---|\n| Functional | What was the money spent for? | Program services, management and general, fundraising |\n| Natural | What kind of cost was it? | Salaries, rent, depreciation, supplies |",
+      "followups": [
+        "Where may an NFP present the function and nature analysis?",
+        "Is depreciation a functional or a natural expense?",
+        "How do fundraising costs differ from management and general?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01363.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two ways an NFP classifies its expenses.\n\n**The idea.** Donors want to know two things about spending: how much went to the mission, and what the money actually bought. The first is the functional view: program services, which carry out the mission, and the supporting services, management and general and fundraising. The second is the natural view: salaries, rent, depreciation, supplies, and similar kinds of cost.\n\n**The rule.** Every NFP reports expenses by function and also presents an analysis of expenses by both function and nature in one location: on the face of the statement of activities, in a separate statement (often called a statement of functional expenses), or in the notes. The analysis is usually a grid, with natural classes as rows and functions as columns.\n\n**Applied here.** Program services, management and general, and fundraising are the three functions, so they are the columns of Grizzly's grid. Rent is a kind of cost, so it is a row, split among the functions that use the office and the animal hospital. The audit fee and the grant writer's salary are natural costs too, assigned to management and general and to fundraising.\n\nSee [Financial Statements Overview](/far/specialized-reporting/not-for-profit-accounting#financial-statements-overview).",
+      "followups": [
+        "Must the analysis appear on the statement of activities?",
+        "How is shared rent split among functions?",
+        "Which costs count as program services?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01363.mcq-explain-choices": 1,
+    "MCQ-FAR-01363.mcq-concept": 1,
+    "MCQ-FAR-01363.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00835",
+  "hash": "23865d7a18d3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00835.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,700,000. Restricted net position covers constraints imposed from outside the government (by creditors, grantors, contributors, or other governments' laws) or by its constitution or enabling legislation: $1,200,000 + $900,000 + $600,000 = $2,700,000.\n\n**$1,200,000.** This counts only the federal grant. A grantor's restriction is the easiest to spot, but a creditor's requirement counts too, so the debt service reserve the bond indenture requires is restricted. So are the vehicle fees, constrained by enabling legislation.\n\n**$2,100,000.** This counts the grant and the reserve but leaves out the vehicle fees: $1,200,000 + $900,000. Enabling legislation that creates a revenue and legally requires its use for a purpose makes the resulting net position restricted, even though the county itself passed it.\n\n**$2,700,000.** This is the answer: the grant ($1,200,000), restricted by the grantor; the debt service reserve ($900,000), by creditors; and the vehicle fees ($600,000), by enabling legislation.\n\n**$3,100,000.** This adds the $400,000 the board committed to the park: $2,700,000 + $400,000. A board can remove a constraint it placed on its own resources, even one set by ordinance, so the park money stays in unrestricted net position. In the general fund it would be committed fund balance, but internal designations never make net position restricted.",
+      "followups": [
+        "Why does enabling legislation count when an ordinance does not?",
+        "How do liabilities related to these resources change the total?",
+        "Is the park money committed fund balance in the general fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00835.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes net position restricted. The answer turns on who imposed the limit.\n\nThe idea: net position is restricted when a limit on its use comes from outside the government (a grantor, a creditor, a contributor, or another government's laws) or from the government's own constitution or enabling legislation, a law that creates a revenue and legally requires its use for a stated purpose. A limit the governing board places on its own resources does not count, even when set by ordinance, because the board can lift it.\n\n| Resource | Who imposed the limit | Component |\n|---|---|---|\n| Housing grant, $1,200,000 | Grantor (federal government) | Restricted |\n| Debt service reserve, $900,000 | Creditors (bond indenture) | Restricted |\n| Vehicle fees, $600,000 | Enabling legislation | Restricted |\n| Park money, $400,000 | County board's own ordinance | Unrestricted |\n\nRestricted net position is $1,200,000 + $900,000 + $600,000 = $2,700,000. The resources have no related liabilities, so nothing reduces that total.\n\nThe park money shows where net position and fund balance part ways. In the general fund it is committed fund balance, a category for limits the government sets on itself. Government-wide there is no such category: internal limits leave the money in unrestricted net position. See [Components of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#components-of-net-position).",
+      "followups": [
+        "How are liabilities related to restricted assets handled?",
+        "What exactly is enabling legislation?",
+        "Can unspent bond proceeds be restricted net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00835.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask who imposed each limit.** Restricted net position takes limits imposed externally (creditors, grantors, contributors, other governments' laws) or by the constitution or enabling legislation.\n2. **Sort the four resources.**\n   - Federal housing grant: imposed by the grantor. Restricted, $1,200,000.\n   - Debt service reserve: imposed by creditors through the bond indenture. Restricted, $900,000.\n   - Vehicle fees: imposed by enabling legislation. Restricted, $600,000.\n   - Park money: imposed by the county board itself. Unrestricted.\n3. **Check for related liabilities.** There are none, so nothing is subtracted.\n4. **Add the restricted amounts.** $1,200,000 + $900,000 + $600,000 = $2,700,000.\n\nThe answer is $2,700,000.\n\nOn the exam, watch for the word \"committed.\" It names a fund balance category for limits a government sets on itself, and government-wide those amounts are unrestricted.",
+      "followups": [
+        "What if part of the grant cash would pay vendors?",
+        "How would the park money appear in the general fund?",
+        "Would a donor's restriction on a gift count too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00835.mcq-explain-choices": 1,
+    "MCQ-BAR-00835.mcq-concept": 1,
+    "MCQ-BAR-00835.mcq-steps": 1
+  }
+}

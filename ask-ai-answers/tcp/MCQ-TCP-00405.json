@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00405",
+  "hash": "dd1856a16d6a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00405.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. After the refinancing, Sam no longer bears the risk of loss on any bank loan. The two nonrecourse loans are shared by profit shares, and the loan from Pat belongs entirely to Pat.\n\n**$50,000.** This is the answer. Sam's half of the refinanced nonrecourse loan is 50% × $60,000 = $30,000, and his half of the new mortgage is 50% × $40,000 = $20,000: $30,000 + $20,000 = $50,000. He has none of Pat's loan.\n\n**$60,000.** This shares Pat's $20,000 loan by the profit ratio: $50,000 + $10,000. A loan from a partner on which no other partner is personally liable is allocated entirely to the lending partner.\n\n**$80,000.** This leaves the refinanced $60,000 with Sam, as if it were still recourse debt, and adds his half of the new mortgage: $60,000 + $20,000. Once the loan is nonrecourse, no partner bears its risk of loss, and it is shared by the profit ratio.\n\n**$100,000.** This gives Sam all of the bank debt because he is the general partner: $60,000 + $40,000. A general partner bears the risk of loss only on recourse debt; nonrecourse debt is shared by profits.\n\nKodiak's total debt doubled, from $60,000 to $120,000, yet Sam's share fell from $60,000 to $50,000. That $10,000 decrease is a deemed distribution of money (box 19, code D) that reduces his outside basis, and a reviewer should find it on the schedule. Pat's share is $30,000 + $20,000 + $20,000 = $70,000.",
+      "followups": [
+        "Is Sam's $10,000 deemed distribution taxable?",
+        "What if Sam guaranteed the refinanced loan?",
+        "How does the change affect Pat's outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00405.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how partnership liabilities are shared under §752, and how the shares move when the kind of debt changes.\n\nA partner's outside basis includes her share of partnership liabilities, and who gets which share depends on who would pay if the partnership could not:\n\n- **Recourse debt** goes to the partner who bears the economic risk of loss, usually the general partner in a limited partnership.\n- **Nonrecourse debt**, which no partner has to pay, is shared under a three-tier rule whose last tier is usually profit shares.\n- **A loan from a partner**, on which no other partner is liable, is allocated entirely to the lender.\n\n| Kodiak's debt at year-end | Total | Sam | Pat |\n|---|---:|---:|---:|\n| Refinanced nonrecourse loan | $60,000 | $30,000 | $30,000 |\n| Loan from Pat | 20,000 | 0 | 20,000 |\n| New nonrecourse mortgage | 40,000 | 20,000 | 20,000 |\n| Total | $120,000 | $50,000 | $70,000 |\n\nThe refinancing is the trap. At the start of the year, Sam alone bore the risk on the $60,000 recourse loan. Replacing it with nonrecourse debt of the same amount moves half of it to Pat, even though the total stays the same. Increases in a share count as contributions of cash, and decreases as distributions, so Sam has a $10,000 deemed distribution.\n\nSam's share at year-end is $50,000. See [Partnership Liabilities (§752)](/tcp/entity-tax-compliance/how-to-review-basis-schedules#partnership-liabilities-752).",
+      "followups": [
+        "Why does a limited partner share nonrecourse debt?",
+        "What if the new mortgage were recourse debt?",
+        "How would an LLC member's guarantee be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00405.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the debt at year-end.** $60,000 refinanced nonrecourse loan, $20,000 loan from Pat, $40,000 new nonrecourse mortgage. The recourse loan no longer exists.\n2. **Classify each loan.** The two bank loans are nonrecourse. Pat's loan is a partner loan on which no other partner is liable.\n3. **Share the nonrecourse loans by profits.** Sam's 50%: $60,000 × 50% = $30,000 and $40,000 × 50% = $20,000.\n4. **Allocate the partner loan to the lender.** All $20,000 to Pat; none to Sam.\n5. **Add Sam's shares.** $30,000 + $20,000 = $50,000.\n6. **Compare with the start of the year.** $60,000 - $50,000 = $10,000 decrease, a deemed distribution of money.\n\nAnswer: $50,000.\n\nOn the exam, classify each loan as it stands at the date asked, not as it began. A refinancing changes the sharing rule even when the dollar amount does not change.",
+      "followups": [
+        "What is Pat's share of the liabilities?",
+        "What if Kodiak repaid Pat's loan at year-end?",
+        "What if the partners shared profits 70/30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00405.mcq-explain-choices": 1,
+    "MCQ-TCP-00405.mcq-concept": 1,
+    "MCQ-TCP-00405.mcq-steps": 1
+  }
+}

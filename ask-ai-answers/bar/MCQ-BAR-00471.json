@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00471",
+  "hash": "a0b822c9eca4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00471.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700,000. Each reporting unit is tested on its own: retail loses $400,000, wholesale loses $300,000 (its shortfall capped at its goodwill), and online loses nothing.\n\n**$300,000.** This tests goodwill for the company as a whole: $10,000,000 carrying amount - $9,700,000 fair value = $300,000, letting online's $600,000 excess offset the other units' shortfalls. Only a private company that elects the accounting alternative may test at the entity level. Bear is a public business entity, so it tests each reporting unit.\n\n**$700,000.** This is the answer. Retail: $5,000,000 - $4,600,000 = $400,000, less than its $800,000 of goodwill. Wholesale: $3,000,000 - $2,500,000 = $500,000, capped at its $300,000 of goodwill. Online: its $2,600,000 fair value exceeds its $2,000,000 carrying amount, so no loss. Total: $400,000 + $300,000 = $700,000.\n\n**$900,000.** This recognizes wholesale's full $500,000 shortfall: $400,000 + $500,000 = $900,000. The loss in each unit is capped at that unit's goodwill, $300,000 for wholesale.\n\n**$1,100,000.** This writes off all the goodwill in each unit that failed: $800,000 + $300,000 = $1,100,000. The loss is the shortfall, capped at goodwill, so retail keeps $800,000 - $400,000 = $400,000 of its goodwill.",
+      "followups": [
+        "What goodwill remains in each unit after the test?",
+        "What happens to wholesale's other $200,000 of shortfall?",
+        "How is the $700,000 loss presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00471.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the level at which a public business entity tests goodwill.\n\nGoodwill cannot be sold or valued on its own, so it is tested through the reporting unit it was assigned to at acquisition: an operating segment or one level below it. Each unit is a separate test. A unit whose fair value is above its carrying amount has no loss, and its cushion does not shelter any other unit.\n\nWithin each unit, the loss is the shortfall, capped at that unit's goodwill:\n\n| Reporting unit | Shortfall | Goodwill cap | Loss |\n|---|---:|---:|---:|\n| Retail | $400,000 | $800,000 | $400,000 |\n| Wholesale | 500,000 | 300,000 | 300,000 |\n| Online | None | 400,000 | 0 |\n| Total | | | $700,000 |\n\nOnline's fair value is $600,000 above its carrying amount, so it has no shortfall. Wholesale's other $200,000 of shortfall is not recognized by the goodwill test, which never writes down a unit's other assets. Testing the company as a whole would give only $10,000,000 - $9,700,000 = $300,000, but entity-level testing is open only to a private company that elects the accounting alternative. Bear's total loss is $700,000. See [Impairment of Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#impairment-of-goodwill).",
+      "followups": [
+        "How does Bear decide what its reporting units are?",
+        "Could the qualitative assessment have spared the online unit?",
+        "What is wholesale's carrying amount after the test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00471.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test retail.** $5,000,000 - $4,600,000 = $400,000. Goodwill is $800,000, so the loss is $400,000.\n2. **Test wholesale.** $3,000,000 - $2,500,000 = $500,000. Goodwill is $300,000, so the loss is capped at $300,000.\n3. **Test online.** Fair value $2,600,000 exceeds carrying amount $2,000,000, so there is no loss.\n4. **Add the unit losses.** $400,000 + $300,000 + $0 = $700,000.\n\nThe answer is $700,000.\n\nOn the exam, with a table of reporting units, work one row at a time, apply each unit's own cap, and never net the rows.",
+      "followups": [
+        "What if Bear were private and tested at the entity level?",
+        "What if wholesale's fair value were $2,800,000?",
+        "What entry records the $700,000 loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00471.mcq-explain-choices": 1,
+    "MCQ-BAR-00471.mcq-concept": 1,
+    "MCQ-BAR-00471.mcq-steps": 1
+  }
+}

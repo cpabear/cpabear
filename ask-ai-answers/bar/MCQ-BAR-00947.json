@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00947",
+  "hash": "c9341ad3bdc5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00947.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,400,000. The statement of net position may show long-term liabilities on two lines, due within one year and due in more than one year, and the note's due-within-one-year column is how the split is made.\n\n**$44,400,000.** This leaves out the net pension liability: $60,400,000 - $16,000,000 = $44,400,000. The net pension liability is a long-term liability like the others, and none of it is due within one year, so all $16,000,000 is due in more than one year.\n\n**$54,700,000.** This starts from the beginning balances, $40,000,000 + $3,000,000 + $2,500,000 + $15,000,000 = $60,500,000, and subtracts the $5,800,000 due within one year. The statement of net position reports what is owed at the end of the year, so it uses the ending balances.\n\n**$60,400,000.** This is the answer. Ending balances: $44,000,000 + $3,400,000 + $2,800,000 + $16,000,000 = $66,200,000. Due within one year: $4,200,000 + $700,000 + $900,000 + $0 = $5,800,000. Due in more than one year: $66,200,000 - $5,800,000 = $60,400,000.\n\n**$66,200,000.** This is the total of the ending balances. The $5,800,000 due within one year goes on its own line, so it is not part of the amount due in more than one year.",
+      "followups": [
+        "Why may compensated absences show only a net change?",
+        "What other disclosures go in the long-term liabilities note?",
+        "Does the rollforward include short-term debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00947.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the **long-term liabilities note** supports the statement of net position.\n\nThe idea: the statement of net position can keep long-term liabilities to two lines, one for what is due within a year and one for the rest. The note carries the detail: a rollforward of each liability and the amount of each due within one year. A reader uses the note's columns to build the two lines.\n\nThe rule: the long-term liabilities note presents, separately for governmental and business-type activities, the beginning balance, increases, decreases, ending balance, and **amount due within one year** for each type of long-term liability.\n\n| Liability | Ending | Due within one year | Due in more than one year |\n|---|--:|--:|--:|\n| General obligation bonds | $44,000,000 | $4,200,000 | $39,800,000 |\n| Lease liabilities | 3,400,000 | 700,000 | 2,700,000 |\n| Compensated absences | 2,800,000 | 900,000 | 1,900,000 |\n| Net pension liability | 16,000,000 | 0 | 16,000,000 |\n| Total | $66,200,000 | $5,800,000 | $60,400,000 |\n\nApplied here: the ending balances are what Grizzly owes at June 30, Year 2. The $5,800,000 due within one year goes on its own line, and the $60,400,000 goes on the line for amounts due in more than one year. The increases and decreases explain how each balance changed during the year, but they do not enter the split. See [Long-Term Liabilities](/bar/governmental-financial-statements/notes-to-financial-statements#long-term-liabilities).",
+      "followups": [
+        "How does the debt service schedule tie to the rollforward?",
+        "Is a separate rollforward shown for business-type activities?",
+        "What terms of the bonds must the note describe?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00947.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Use the ending balances.** $44,000,000 + $3,400,000 + $2,800,000 + $16,000,000 = $66,200,000.\n2. **Total the amounts due within one year.** $4,200,000 + $700,000 + $900,000 + $0 = $5,800,000.\n3. **Subtract.** $66,200,000 - $5,800,000 = $60,400,000 due in more than one year.\n4. **Check the pension row.** The net pension liability is a long-term liability with nothing due within one year, so all $16,000,000 stays in the amount due in more than one year.\n\nThe answer is $60,400,000.\n\nOn the exam, read across the rollforward to its last two columns. The beginning balances, increases, and decreases are there to explain the change, not to build the split.",
+      "followups": [
+        "What would the due-within-one-year line show?",
+        "Could the county show compensated absences gross instead?",
+        "Does a net OPEB liability work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00947.mcq-explain-choices": 1,
+    "MCQ-BAR-00947.mcq-concept": 1,
+    "MCQ-BAR-00947.mcq-steps": 1
+  }
+}

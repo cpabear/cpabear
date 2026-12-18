@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00277",
+  "hash": "0ab8328bcf5c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00277.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a payables clerk's unintentional late filing of Polar's sales tax returns. AU-C 250 defines noncompliance as acts of omission or commission, intentional or unintentional, that are contrary to laws or regulations, including acts carried out by the entity or on its behalf by those charged with governance, management, or employees.\n\n**The sales director's unreported gambling winnings.** This breaks a tax law, but on her own return, not Polar's. The definition excludes personal misconduct unrelated to the entity's business, so it is not noncompliance by Polar.\n\n**A customer's violation of import rules.** The customer broke the rules, not Polar or anyone acting for it. Selling the goods to the customer does not make the customer's act Polar's.\n\n**A payables clerk's unintentional late filing.** This is the answer. The sales tax returns are Polar's obligation, and the clerk handled them on Polar's behalf. Filing late is an act of omission contrary to a tax law, and the definition covers unintentional acts, so the clerk's lack of intent does not matter.\n\n**Polar's misapplication of GAAP for inventory.** GAAP is the financial reporting framework, not a law or regulation. Misapplying it is an error in the statements, or fraud if it is intentional, and the auditor deals with it as a misstatement rather than as noncompliance.",
+      "followups": [
+        "Who is responsible for making Polar comply with laws?",
+        "Would illegal dumping by a Polar plant manager count?",
+        "Does the auditor treat intentional noncompliance differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00277.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as noncompliance, the term AU-C 250 uses for breaking laws and regulations.\n\nIn plain English, noncompliance is anything the entity does, or fails to do, that breaks a law, whether or not anyone meant to. The definition has three parts worth separating:\n\n- **The act:** omission or commission, intentional or unintentional. Failing to file is as much an act as filing something false.\n- **Contrary to laws or regulations:** a legal requirement, not an accounting standard.\n- **Whose act:** the entity's, or one carried out on its behalf by those charged with governance, management, or employees. Personal misconduct unrelated to the entity's business is excluded. AS 2405 draws the same line for illegal acts in issuer audits.\n\nApplied to Polar's four matters:\n\n| Matter | Polar's act? | Breaks a law? | Noncompliance by Polar? |\n|---|---|---|---|\n| Director's gambling winnings | No, personal | Yes | No |\n| Customer's import violation | No, the customer's | Yes | No |\n| Clerk's late sales tax filing | Yes, on Polar's behalf | Yes | Yes |\n| Misapplied GAAP for inventory | Yes | No | No |\n\nOnly the clerk's late filing passes both tests. The clerk did not mean to file late, but intent is not part of the test. So the answer is the payables clerk's unintentional late filing of Polar's sales tax returns. See [Noncompliance and the Limits of an Audit](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#noncompliance-and-the-limits-of-an-audit).",
+      "followups": [
+        "Why is a GAAP error not noncompliance?",
+        "Is a sales tax law a direct-effect law for Polar?",
+        "What does the auditor do after learning of the late filing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00277.mcq-explain-choices": 1,
+    "MCQ-AUD-00277.mcq-concept": 1,
+    "MCQ-AUD-00277.mcq-remember": 1
+  }
+}

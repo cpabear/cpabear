@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00499",
+  "hash": "45596dae7b9c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00499.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is log analysis in a SIEM. It is built into technology, which makes it a technical control, and it discovers events during or after they happen, which makes it detective. Each of the other three is preventive.\n\n**A locked door on the server room.** A lock is a physical control, a control over the physical environment. It stops entry rather than discovering it, so it is preventive. It fails both halves of the test.\n\n**Background checks before hiring.** Background checks are an administrative control, one of the policy, procedure, and people controls. They are applied before anyone is given access, to keep the wrong people from getting it, so they are preventive. They also fail both halves.\n\n**An intrusion prevention system.** An IPS is a technical control, so it passes the first half. But it blocks attacks automatically, inline in the traffic, so its primary classification is preventive, not detective. An IPS does detect attacks in order to block them, which is what makes this the closest wrong choice.\n\n**Log analysis in a SIEM.** This is the answer. A SIEM is technology: it gathers logs from firewalls, servers, applications, and endpoints and correlates them. Its purpose is to discover that an event is happening or has happened and raise an alert. Technical and detective.\n\nThe question asks for two classifications at once. Sort each choice by type, then by timing, and keep only the one that lands in both boxes.",
+      "followups": [
+        "Is a security camera physical and detective?",
+        "What would be a corrective technical control?",
+        "Why is an intrusion detection system detective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00499.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two different ways of classifying controls, and how one control fits both at once.\n\nThe first classification is by **type**, what the control is made of. The chapter uses it to describe defense in depth:\n\n| Type | What it is | Examples |\n|---|---|---|\n| Physical | Controls over the physical environment | Locked doors, guards, cameras, badge readers |\n| Technical (logical) | Controls built into technology | Firewalls, encryption, access controls, IDS and IPS |\n| Administrative | Policies, procedures, and people controls | Security policies, training, background checks |\n\nThe second is by **timing**, when the control acts relative to a security event: preventive controls stop the event from happening, detective controls discover that it is happening or has happened, and corrective controls limit the damage and restore normal operations.\n\nEvery control has a place on both. Bear's four:\n\n- Locked server room door: physical, preventive.\n- Background checks before hiring: administrative, preventive.\n- Intrusion prevention system: technical, preventive.\n- Log analysis in a SIEM: technical, detective.\n\nThe IPS is the closest call, because it detects attacks in order to block them. But when a question asks for the primary classification, choose the control's main purpose, and an IPS exists to block. A SIEM's purpose is to find events and raise alerts, so log analysis in a SIEM is the one control that is both technical and primarily detective. See [Preventive, Detective, and Corrective Controls](/isc/security/mitigation#preventive-detective-and-corrective-controls).",
+      "followups": [
+        "Is security awareness training preventive or detective?",
+        "Can an administrative control be detective?",
+        "Why is antivirus listed as all three timings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00499.mcq-explain-choices": 1,
+    "MCQ-ISC-00499.mcq-concept": 1,
+    "MCQ-ISC-00499.mcq-remember": 1
+  }
+}

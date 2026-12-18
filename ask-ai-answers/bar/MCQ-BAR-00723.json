@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00723",
+  "hash": "d4a7ed3ea116",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00723.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Amortize it to earnings over the note's remaining life.\" When a fair value hedge ends, the adjustments already made stay in the hedged item's carrying amount and are amortized like any other part of it.\n\n**Recognize it in earnings at once, as a gain or loss.** Ending hedge accounting stops further adjustments to the note; it does not release the ones already made. The $30,000 is part of the note's carrying amount, not a separate balance waiting to be cleared.\n\n**Move it to AOCI and reclassify it when the note is repaid.** AOCI holds the gains and losses of cash flow and net investment hedges. A fair value hedge never uses AOCI: its adjustments go into the hedged item's carrying amount, through earnings.\n\n**Keep it in the carrying amount until the note is repaid.** The adjustment does stay in the carrying amount, but not unchanged. Left alone, it would keep the note's carrying amount $30,000 above the $2,000,000 Grizzly will repay at maturity. Instead, like the rest of the carrying amount, it is amortized over the remaining life.\n\n**Amortize it to earnings over the note's remaining life.** This is the answer. Grizzly amortizes the $30,000 over the three years until maturity, which reduces its interest expense, and the carrying amount returns to $2,000,000 by maturity.",
+      "followups": [
+        "What if the note's carrying amount had fallen to $1,980,000?",
+        "What ends hedge accounting besides terminating the swap?",
+        "How did the note's carrying amount reach $2,030,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00723.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to the hedged item when a fair value hedge is discontinued.\n\nDuring a fair value hedge, the hedged item's carrying amount is adjusted, through earnings, for changes in its fair value caused by the hedged risk. Grizzly's adjustments have raised its note from $2,000,000 to $2,030,000. Hedge accounting stops prospectively when the derivative is terminated, so from December 31, Year 2, the note gets no further adjustments.\n\nThe adjustments already made do not reverse, and they do not move anywhere else. They are now simply part of the note's carrying amount, and like any other part of it, they are amortized to earnings over the note's remaining life. In effect, the $30,000 behaves like a premium on the note: it is amortized over the three years to maturity, reducing interest expense, until the carrying amount returns to the $2,000,000 face amount.\n\nThe contrast with a cash flow hedge is the point most often tested:\n\n| Hedge discontinued | Amounts already recorded | What happens next |\n|---|---|---|\n| Fair value hedge | In the hedged item's carrying amount | Amortized to earnings over the item's remaining life |\n| Cash flow hedge | In AOCI | Stay until the hedged transaction affects earnings, unless it becomes probable it will not occur |\n\nSee [Discontinuing Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#discontinuing-hedge-accounting).",
+      "followups": [
+        "What if Grizzly removed the designation but kept the swap?",
+        "Why does the amortization reduce interest expense?",
+        "Does the same rule apply to a hedged asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00723.mcq-explain-choices": 1,
+    "MCQ-BAR-00723.mcq-concept": 1,
+    "MCQ-BAR-00723.mcq-remember": 1
+  }
+}

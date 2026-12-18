@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00566",
+  "hash": "894c5c7fe00f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00566.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. Encryption removes the $300,000 of notification and credit monitoring costs from each theft, and Polar expects two thefts a year: the ALE falls from $400,000 × 2 = $800,000 to $100,000 × 2 = $200,000, a reduction of $600,000.\n\n**$200,000.** This is the ALE that remains after encryption, two thefts a year at $100,000 each, not the reduction. Polar still investigates and replaces each stolen laptop.\n\n**$300,000.** This is the notification and monitoring cost avoided on one theft. Polar expects two thefts a year, so the annual saving is $300,000 × 2 = $600,000.\n\n**$600,000.** This is the answer. Before encryption, the single loss expectancy is $400,000 and the annualized rate of occurrence is 2, so the ALE is $800,000. With encryption and the keys kept in Polar's key management system, the stolen data is unreadable, no notices are required, and the SLE falls to $100,000, so the ALE is $200,000. The reduction is $800,000 - $200,000 = $600,000 a year.\n\n**$800,000.** This assumes encryption removes every cost of a theft. Encryption protects the data, not the hardware: Polar still investigates each loss and replaces the laptop, at $100,000 per theft.\n\nNotice that encryption lowers the SLE here, not the ARO. Laptops are stolen just as often; each theft simply costs less. Polar would compare the $600,000 with the annual cost of encrypting its laptops.",
+      "followups": [
+        "What if the keys were stored on the laptops themselves?",
+        "How would the value of encryption be calculated, net of cost?",
+        "Can a control lower both the SLE and the ARO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00566.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: how encryption changes the cost of a breach, and how annualized loss expectancy (ALE) measures risk.\n\n**Encryption and breach costs.** Notification duties generally attach to data an outsider can read. If a stolen laptop's drive was encrypted and its key kept elsewhere, the organization still investigates and documents the loss, but it may owe no notices, so it avoids the notification, credit monitoring, and call center costs that grow with every person affected.\n\n**ALE.** The single loss expectancy (SLE) is the loss from one occurrence, the annualized rate of occurrence (ARO) is how many occurrences a year are expected, and ALE = SLE × ARO. A control can lower the ARO, by making the event rarer, or the SLE, by making each event cheaper. Encryption does the second.\n\n| | SLE | ARO | ALE |\n|---|---:|---:|---:|\n| Unencrypted | $400,000 | 2 | $800,000 |\n| Encrypted, keys kept elsewhere | $100,000 | 2 | $200,000 |\n\nPolar's laptops are stolen just as often either way. What changes is the cost of each theft: the $300,000 of notices and credit monitoring falls away, and the $100,000 to investigate and replace the laptop remains. The ALE falls by $800,000 - $200,000 = $600,000 a year, the amount Polar would weigh against the annual cost of encrypting its laptops. See [Putting a Number on Breach Risk](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#putting-a-number-on-breach-risk).",
+      "followups": [
+        "Which breach costs does encryption leave in place?",
+        "What would cutting thefts to one a year save?",
+        "Must Polar still investigate a stolen encrypted laptop?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00566.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the single loss expectancy today.** Each theft costs $300,000 for notices and credit monitoring plus $100,000 to investigate and replace the laptop: $400,000.\n2. **Find the ALE today.** Two thefts a year is an ARO of 2. ALE = $400,000 × 2 = $800,000.\n3. **Find the SLE with encryption.** With the keys kept apart from the laptops, no notices are required, so the $300,000 falls away. The investigation and replacement remain: $100,000.\n4. **Find the ALE with encryption.** Encryption does not stop thefts, so the ARO stays at 2. ALE = $100,000 × 2 = $200,000.\n5. **Find the reduction.** $800,000 - $200,000 = $600,000 a year.\n\nA shortcut gives the same answer: the cost removed per theft times the number of thefts, $300,000 × 2 = $600,000.\n\nThe answer is $600,000.\n\nExam tip: decide first whether a control changes how often the loss happens (the ARO) or how much each one costs (the SLE). Here only the SLE moves.",
+      "followups": [
+        "What ARO would one theft every two years be?",
+        "Would encryption costing $150,000 a year be worth it?",
+        "What if encryption also cut the investigation cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00566.mcq-explain-choices": 1,
+    "MCQ-ISC-00566.mcq-concept": 1,
+    "MCQ-ISC-00566.mcq-steps": 1
+  }
+}

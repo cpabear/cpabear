@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00632",
+  "hash": "6afbc92da810",
+  "answers": [
+    {
+      "id": "MCQ-REG-00632.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,700. The $4,200 of Medicare premiums withheld from Wes's benefits is a medical expense, so his medical expenses are $7,000 + $4,200 = $11,200. The floor is 7.5% of the corrected AGI: 7.5% × $60,000 = $4,500. The deduction is $11,200 - $4,500 = $6,700.\n\n**$2,725.** This is the draft's figure, which leaves out the Medicare premiums: $7,000 - (7.5% × $57,000) = $7,000 - $4,275. Premiums deducted from Social Security benefits are medical insurance premiums, deductible as medical expenses.\n\n**$6,700.** This is the answer.\n\n**$6,925.** This adds the premiums but keeps the floor at 7.5% of the draft's $57,000 AGI: $11,200 - $4,275. The floor is figured on AGI after the correction, $60,000, because AGI must be fixed before any deduction that depends on it.\n\n**$11,200.** This deducts all of the medical expenses. Only the part above 7.5% of AGI is deductible.\n\nOne correction to the Form SSA-1099 moves two lines: it raises AGI by $3,000 through the benefits, and it adds $4,200 to medical expenses. The deduction rises by $6,700 - $2,725 = $3,975.",
+      "followups": [
+        "What else does box 3 of Form SSA-1099 include?",
+        "What if Wes took the standard deduction?",
+        "Does the higher AGI affect any other floor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00632.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two ideas from the chapter: what Form SSA-1099 contains, and the order of a review.\n\nFirst, the form. Box 3 of Form SSA-1099 reports benefits before anything is withheld, including the Medicare premiums deducted from the monthly payments. A draft built from bank deposits misses those premiums twice: it understates the benefits, and it leaves out a medical expense. Medicare premiums are medical insurance premiums, so a retiree who itemizes adds them to medical expenses on Schedule A, subject to the 7.5%-of-AGI floor.\n\nSecond, the order. AGI drives the medical floor, so a reviewer fixes gross income first and then recomputes every deduction that depends on AGI. Correcting Wes's benefits raises AGI from $57,000 to $60,000, and the floor must use $60,000.\n\n| Schedule A, medical | Draft | Corrected |\n|---|---:|---:|\n| Other medical expenses | $7,000 | $7,000 |\n| Medicare premiums | 0 | 4,200 |\n| Total medical expenses | $7,000 | $11,200 |\n| Floor: 7.5% of AGI | (4,275) | (4,500) |\n| Deduction | $2,725 | $6,700 |\n\nThe premiums add $4,200, and the higher floor takes $225 of it back, for a net increase of $3,975. See [Medicare Premiums and Tax Withheld From Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#medicare-premiums-and-tax-withheld-from-benefits).",
+      "followups": [
+        "What if Wes's AGI had risen to $70,000?",
+        "Why must AGI be fixed before Schedule A?",
+        "Does tax withheld from benefits go on Schedule A too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00632.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fix AGI first.** AGI drives the medical floor, so start from the corrected AGI, $60,000, not $57,000.\n2. **Find the missing medical expense.** The $4,200 of Medicare premiums withheld from Wes's benefits is a medical insurance premium, so it belongs on Schedule A.\n3. **Total the medical expenses.** $7,000 + $4,200 = $11,200.\n4. **Compute the floor.** 7.5% × $60,000 = $4,500.\n5. **Compute the deduction.** $11,200 - $4,500 = $6,700.\n6. **Compare with the draft.** $6,700 - $2,725 = $3,975 more: the $4,200 of premiums less the $4,500 - $4,275 = $225 rise in the floor.\n\nOn the exam, when a question gives two AGI figures, the floor uses the corrected one. The old AGI is there to produce a distractor.",
+      "followups": [
+        "What if Wes's other medical expenses were only $1,000?",
+        "Are the premiums also part of Wes's benefits?",
+        "Where on Schedule A do medical expenses go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00632.mcq-explain-choices": 1,
+    "MCQ-REG-00632.mcq-concept": 1,
+    "MCQ-REG-00632.mcq-steps": 1
+  }
+}

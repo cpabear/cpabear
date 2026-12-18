@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01322",
+  "hash": "85f7ccded749",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01322.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A schedule of the misstatements' individual and aggregate effects.\" Supporting schedules for an audit committee meeting usually include a summary of corrected and uncorrected misstatements, showing each one's effect and their combined effect.\n\n**A letter stating that no significant deficiencies were identified.** This is the one written communication about internal control the auditor may not issue. The audit was not designed to find every deficiency, so a letter saying none were found could be misread as assurance on internal control. Finding none simply means there is nothing about deficiencies to put in writing.\n\n**The detailed audit program, with sample sizes.** The audit plan goes to the committee as a short presentation: key risks, approach, team, and timeline. Detailed procedures such as sample sizes stay out, because they would make the procedures predictable and easier to circumvent.\n\n**A schedule of the misstatements' individual and aggregate effects.** This is the answer. Grizzly declined to correct two misstatements, and the committee should see each one and what they add up to.\n\n**No schedule, since each is below materiality.** This judges each misstatement alone. Misstatements that are immaterial one by one can matter together, which is why the schedule shows the aggregate effect as well as the individual ones.\n\nThe 90-minute length of the meeting does not change what goes in the materials.",
+      "followups": [
+        "What else goes in an audit committee meeting packet?",
+        "Should corrected misstatements also appear on the schedule?",
+        "When must significant findings be put in writing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01322.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the blueprint task of preparing the materials for an audit committee meeting.\n\nThe idea: a meeting with the audit committee works best when the committee has a short, organized packet in hand. The materials should help the committee oversee the audit without giving away details that would undermine it.\n\nThe rule: the materials usually include a summary of the engagement terms; a short presentation of the audit plan (key risks, approach, team, and timeline); a packet of the communications the standards require; and supporting schedules, such as a summary of corrected and uncorrected misstatements with their individual and aggregate effects. Significant findings go in writing when, in the auditor's judgment, oral communication would not be adequate, and anything communicated orally is documented: what was said, when, and to whom.\n\nApplied here: Grizzly declined to correct two misstatements, each below materiality but more than clearly trivial. They belong on the schedule, individually and in total. The detailed audit program does not belong, because sample sizes would make the procedures predictable. And because the firm found no significant deficiencies or material weaknesses, there is nothing about deficiencies to put in writing; the firm may not issue a letter saying none were found.\n\nSee [Presentation Materials and Supporting Schedules](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#presentation-materials-and-supporting-schedules).",
+      "followups": [
+        "How does the auditor document an oral communication?",
+        "Why can't the auditor say no significant deficiencies exist?",
+        "What goes in the audit plan presentation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01322.mcq-explain-choices": 1,
+    "MCQ-AUD-01322.mcq-concept": 1
+  }
+}

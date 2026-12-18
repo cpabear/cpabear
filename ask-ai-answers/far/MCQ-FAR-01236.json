@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01236",
+  "hash": "f4e0fb0dccfe",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01236.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Under ASC 480, preferred stock the issuer must redeem on a fixed date is a liability, and the payments on it are reported as interest expense. Callable preferred stock stays in equity, and its dividends reduce retained earnings.\n\n**$0.** This treats both issues as equity because both are called preferred stock. The label does not decide the classification: Panda has an unconditional obligation to redeem the 8% stock for cash on June 30, Year 7, which makes it a liability.\n\n**$24,000.** This is the dividend on the callable stock, 8,000 × $50 × 6%. It picks the wrong issue: a call option lets Panda redeem the stock but does not require it to, so redemption is not certain and the stock stays in equity.\n\n**$40,000.** This is the answer: 5,000 × $100 × 8%. The mandatorily redeemable stock is a liability, so the payments on it are interest expense.\n\n**$64,000.** This treats both issues as liabilities: $40,000 + $24,000. Only the stock that must be redeemed is a liability; the $24,000 on the callable stock is a dividend charged to retained earnings.\n\n| Issue | Classification | Payment reported as |\n|---|---|---|\n| 8%, must be redeemed June 30, Year 7 | Liability | Interest expense, $40,000 |\n| 6% cumulative, callable at $52 | Equity | Dividend, $24,000 |\n\nThe $52 call price affects neither amount.",
+      "followups": [
+        "How would convertible preferred stock be classified?",
+        "What if holders could require Panda to redeem the stock?",
+        "Where are undeclared cumulative dividends reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01236.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when preferred stock is really debt. Preferred stock usually sits in equity, but some issues carry terms that make the issuer's payment unavoidable, and then the stock behaves like a loan.\n\nThe rule, from ASC 480: **mandatorily redeemable** preferred stock, which the issuer must redeem on a specified date or upon an event certain to occur, is a **liability**, because the issuer has an unconditional obligation to pay it off. Dividends on it are reported as **interest expense**. Callable stock (redeemable at the issuer's option) and convertible stock remain equity, because redemption or conversion is not certain, and their dividends reduce retained earnings.\n\nApplied to Panda: the 8% stock must be redeemed for cash at par on June 30, Year 7, so it is a liability, and its annual payment, 5,000 × $100 × 8% = $40,000, is interest expense. The 6% stock is only callable at Panda's option, so it stays in equity, and its $24,000 dividend (8,000 × $50 × 6%) is a distribution charged to retained earnings. Interest expense is $40,000.\n\nThe chapter's table of preferred stock features is in [Preferred Stock](/far/equity/stockholders-equity#preferred-stock).",
+      "followups": [
+        "How is preferred stock redeemable at the holder's option presented?",
+        "Is convertible preferred stock ever a liability?",
+        "How are dividends in arrears disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01236.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each issue.** The 8% stock must be redeemed on a fixed date: liability. The 6% stock is callable at Panda's option: equity.\n2. **Compute the payment on the liability.** 5,000 × $100 × 8% = $40,000, reported as interest expense.\n3. **Compute the payment on the equity issue.** 8,000 × $50 × 6% = $24,000, a dividend charged to retained earnings.\n4. **Answer with the liability's payment only.** Interest expense is $40,000.\n\nPanda reports $40,000 of interest expense. On the exam, classify each preferred issue by who controls redemption before computing anything: a required redemption makes it debt.",
+      "followups": [
+        "Would the callable stock's dividends ever reach net income?",
+        "How does a holder's redemption right change the answer?",
+        "How is preferred stock issued above par recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01236.mcq-explain-choices": 1,
+    "MCQ-FAR-01236.mcq-concept": 1,
+    "MCQ-FAR-01236.mcq-steps": 1
+  }
+}

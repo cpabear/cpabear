@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01251",
+  "hash": "04957d4b2b91",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01251.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 18.0%. The five-component DuPont model multiplies the tax burden, interest burden, operating margin, asset turnover, and financial leverage, and the product is return on equity.\n\n**7.2%.** This multiplies only the first three components: 0.75 × 0.80 × 12% = 7.2%. Together they make up the net profit margin. ROE still needs asset turnover and financial leverage.\n\n**9.0%.** This uses the debt-to-equity ratio of 1.0 as the leverage term: 7.2% × 1.25 × 1.0 = 9.0%, which is return on assets. Financial leverage is average assets ÷ average equity, and assets include the equity itself, so it is 1 + 1.0 = 2.0.\n\n**14.4%.** This multiplies the net profit margin by leverage, 7.2% × 2.0, but skips asset turnover of 1.25. All five terms have to be in the product, or they do not reduce to net income over average equity.\n\n**18.0%.** This is the answer: 0.75 × 0.80 × 12% × 1.25 × 2.0 = 18.0%.\n\n| Component | Panda | Running product |\n|---|---:|---:|\n| Tax burden (net income ÷ EBT) | 0.75 | 0.75 |\n| Interest burden (EBT ÷ EBIT) | 0.80 | 0.60 |\n| Operating margin (EBIT ÷ revenue) | 12% | 7.2% |\n| Asset turnover (revenue ÷ average assets) | 1.25 | 9.0% |\n| Financial leverage (average assets ÷ average equity) | 2.0 | 18.0% |\n\nThe 8% revenue growth plays no part in the model.",
+      "followups": [
+        "What would ROE be if Panda had no debt?",
+        "How do I compute the tax burden from an income statement?",
+        "Why does a lower interest burden offset leverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01251.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the five-component DuPont model, which explains where return on equity comes from. ROE alone says how much the owners earned. The decomposition shows whether it came from operations, efficiency, or leverage, and what taxes and interest took along the way.\n\nThe model is ROE = (net income ÷ EBT) × (EBT ÷ EBIT) × (EBIT ÷ revenue) × (revenue ÷ average assets) × (average assets ÷ average equity). The five terms are the tax burden, the interest burden, the operating margin, asset turnover, and financial leverage. Multiplied together, everything cancels except net income over average equity.\n\nThe first three terms split the net profit margin of the three-component model into taxes, interest, and operations. The leverage term is assets over equity, and since assets equal liabilities plus equity, it equals 1 + debt-to-equity.\n\nFor Panda, liabilities equal equity, so leverage is 1 + 1.0 = 2.0. The product is 0.75 × 0.80 × 12% × 1.25 × 2.0 = 18.0%. Read it in steps: operations earn 12% of revenue, interest and taxes leave 7.2%, turnover makes that a 9.0% return on assets, and leverage doubles it to 18.0% for the owners. The interest burden of 0.80 shows the cost of that leverage: 20% of operating income goes to lenders.\n\nSee [Five-Component DuPont Model](/bar/business-analysis-historical/financial-statement-analysis#five-component-dupont-model).",
+      "followups": [
+        "How does the three-component model relate to this one?",
+        "Which component would a higher tax rate change?",
+        "How can an analyst tell if a higher ROE adds risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01251.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the leverage term.** Average liabilities equal average equity, so average assets are 2 × average equity, and financial leverage is 2.0.\n2. **Multiply the first three components.** 0.75 × 0.80 × 12% = 7.2%, the net profit margin.\n3. **Multiply by asset turnover.** 7.2% × 1.25 = 9.0%, return on assets.\n4. **Multiply by financial leverage.** 9.0% × 2.0 = 18.0%.\n5. **Ignore the extra fact.** Revenue growth is not a DuPont component.\n\nThe answer is 18.0%. On the exam, turn any debt-to-equity figure into an equity multiplier (1 + debt-to-equity) before you multiply.",
+      "followups": [
+        "What would ROE be with financial leverage of 2.5?",
+        "What tax rate does a tax burden of 0.75 imply?",
+        "What ROE would an interest burden of 0.90 give?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01251.mcq-explain-choices": 1,
+    "MCQ-BAR-01251.mcq-concept": 1,
+    "MCQ-BAR-01251.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00160",
+  "hash": "7c93695e8653",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00160.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. The opening contract liability was all for coverage that ended during Year 2, and no plans were canceled or refunded, so the entire $120,000 became Year 2 revenue.\n\n**$120,000.** This is the answer. The disclosure asks how much of this year's revenue was paid for in earlier years, which is the part of the January 1 contract liability that was recognized during the year. All of it was.\n\n**$140,000.** This is the closing contract liability, for coverage Polar will provide after December 31, Year 2. That amount will become revenue in Year 3. The disclosure looks back to the opening balance, not ahead to the closing one.\n\n**$160,000.** This is the revenue earned from plans paid for during Year 2: $300,000 collected - $140,000 still unearned = $160,000. That is the part of the year's revenue that did not come from the opening balance.\n\n**$280,000.** This is total plan revenue for Year 2: $120,000 + $300,000 - $140,000. It mixes revenue from the opening balance with revenue from cash collected during the year, while the disclosure asks only for the first.\n\nThe four amounts fit together: total revenue of $280,000 is $120,000 from the opening balance plus $160,000 from Year 2 collections. Polar also discloses the opening and closing contract liability balances, $120,000 and $140,000.",
+      "followups": [
+        "What does this disclosure tell a reader?",
+        "Where does the $140,000 appear on the balance sheet?",
+        "Would contract assets appear in the same disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00160.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the contract balances disclosure in the revenue note under ASC 606.\n\nA contract liability is the entity's obligation to provide goods or services for which it has already been paid, here support plans sold in advance. Readers want to know how this year's revenue connects to cash: how much of it was paid for in earlier years, and how much came from cash collected this year.\n\nThe rule: the revenue note gives the opening and closing balances of receivables, contract assets, and contract liabilities, and the amount of revenue recognized in the period that was included in the contract liability balance at the beginning of the period.\n\nA rollforward of Polar's contract liability shows where each amount comes from:\n\n| Support plan contract liability | Amount |\n|---|---:|\n| Balance, January 1, Year 2 | $120,000 |\n| Cash collected for new and renewed plans | 300,000 |\n| Revenue recognized from the opening balance | (120,000) |\n| Revenue recognized from Year 2 collections | (160,000) |\n| Balance, December 31, Year 2 | $140,000 |\n\nTotal revenue is $120,000 + $160,000 = $280,000. The disclosure picks out the first piece, $120,000, because all of the opening balance was for coverage that ended in Year 2 and none was canceled or refunded. The $140,000 closing balance is next year's version of this number. See [Revenue From Contracts With Customers](/far/financial-statement-presentation/notes-to-financial-statements#revenue-from-contracts-with-customers).",
+      "followups": [
+        "Is a contract liability the same as unearned revenue?",
+        "What may a private company leave out here?",
+        "How do remaining performance obligations relate to contract liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00160.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the opening contract liability.** $120,000 at January 1, Year 2.\n2. **Ask how much of it was recognized in Year 2.** All of it was for coverage ending during Year 2, and nothing was canceled or refunded, so all $120,000 became revenue.\n3. **Set aside the other figures.** The $300,000 collected and the $140,000 closing balance relate to plans paid for during Year 2.\n4. **Check with total revenue.** $120,000 + $300,000 - $140,000 = $280,000 of plan revenue. Of that, $120,000 came from the opening balance and $280,000 - $120,000 = $160,000 from Year 2 collections.\n\nThe answer is $120,000.\n\nOn the exam, this disclosure always starts from the opening contract liability. When the stem says the opening balance was all for service in the current year, the answer is that balance.",
+      "followups": [
+        "What if $20,000 of opening coverage ran into Year 3?",
+        "What amount will Polar disclose for Year 3?",
+        "What if $10,000 of opening plans had been refunded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00160.mcq-explain-choices": 1,
+    "MCQ-FAR-00160.mcq-concept": 1,
+    "MCQ-FAR-00160.mcq-steps": 1
+  }
+}

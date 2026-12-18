@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00700",
+  "hash": "b0c77da6448d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00700.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $139,000; $9,000. The premiums are a guaranteed payment, so they are gross income, and Sarah then deducts them as self-employed health insurance in computing AGI.\n\n**$130,000; $0.** This treats the premiums as a tax-free employee benefit: $90,000 + $40,000 = $130,000, with nothing to deduct. A partner is not an employee of the partnership, so the exclusion for employer-paid health coverage does not apply to her.\n\n**$130,000; $9,000.** This deducts the premiums without first including them in income, which would give Sarah a $9,000 deduction for an amount never taxed to her. The premiums are a guaranteed payment, gross income first, and the deduction offsets that income.\n\n**$139,000; $0.** The income is right, but this misses the deduction. Sarah has no other health coverage available, so no subsidized employer plan bars the self-employed health insurance deduction, and her earned income from Grizzly is far more than $9,000, so the earned income limit does not cut it back.\n\n**$139,000; $9,000.** This is the answer. Gross income is her 50% share of ordinary business income, 50% × $180,000 = $90,000, plus the $40,000 guaranteed payment, plus the $9,000 of premiums: $139,000. She deducts the $9,000 in computing AGI, so the premiums net to zero for income tax.\n\nGrizzly's $180,000 is already after deducting both payments, so neither comes out of it again. The deduction does not reduce Sarah's self-employment income, which still includes the $9,000.",
+      "followups": [
+        "What if Sarah's spouse had a subsidized employer plan?",
+        "What limits the self-employed health insurance deduction?",
+        "How does Grizzly report the premiums on her K-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00700.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partnership's payment of a partner's health insurance is taxed. It works in two steps, one for income and one for the deduction.\n\n**Step 1: the premiums are income.** A partner is not an employee, so the exclusion for employer-paid health coverage is not available. When the partnership pays the premiums for the partner's services, without regard to its income, they are a guaranteed payment (Rev. Rul. 91-26). The partnership deducts them, and the partner includes them in gross income and in self-employment income.\n\n**Step 2: the partner may deduct them.** The self-employed health insurance deduction (§162(l)) lets the partner deduct the premiums in computing AGI, subject to two limits: the deduction cannot exceed earned income from the partnership, and it is not allowed for any month the partner could join a subsidized plan offered by an employer of the partner or of the partner's spouse. It does not reduce self-employment income.\n\nNeither limit stops Sarah: she has no other coverage available, and her earned income from Grizzly is far more than $9,000. Her gross income from Grizzly is:\n\n| Item | Amount |\n|---|---:|\n| 50% share of ordinary business income of $180,000 | $90,000 |\n| Guaranteed payment for services | 40,000 |\n| Health insurance premiums, also a guaranteed payment | 9,000 |\n| Total | $139,000 |\n\nShe then deducts $9,000 in computing AGI. The income and the deduction cancel for income tax, but the $9,000 still bears self-employment tax. That is why the answer is $139,000; $9,000. See [Health insurance premiums paid for a partner](/reg/taxation-of-entities/general-partnership#health-insurance-premiums-paid-for-a-partner).",
+      "followups": [
+        "Are the premiums also qualified business income?",
+        "Could Sarah deduct the premiums as an itemized deduction instead?",
+        "Does the $9,000 deduction lower Sarah's self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00700.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the premiums.** Grizzly paid them for Sarah's services, without regard to its income, so they are a guaranteed payment, not a tax-free employee benefit. A partner is not an employee.\n2. **Find her share of ordinary business income.** The $180,000 is already after deducting both payments: 50% × $180,000 = $90,000.\n3. **Add the guaranteed payments.** $90,000 + $40,000 + $9,000 = $139,000 of gross income from Grizzly.\n4. **Test the self-employed health insurance deduction.** It is barred for any month she could join a subsidized employer plan, and she has no other coverage available. It cannot exceed her earned income from Grizzly, which is far more than $9,000.\n5. **Deduct the premiums in computing AGI.** $9,000.\n6. **Answer in the order asked.** $139,000; $9,000.\n\nOn the exam, these questions ask for both an inclusion and a deduction. Put the premiums in income first, then decide whether they come back out in computing AGI.",
+      "followups": [
+        "What if Sarah's earned income from Grizzly were only $6,000?",
+        "What is Sarah's self-employment income from Grizzly?",
+        "Where on Sarah's K-1 do the premiums appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00700.mcq-explain-choices": 1,
+    "MCQ-REG-00700.mcq-concept": 1,
+    "MCQ-REG-00700.mcq-steps": 1
+  }
+}

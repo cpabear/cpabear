@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01326",
+  "hash": "16c55a447c2d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01326.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $920,000. The warehouse gain is business income and is apportioned; the apartment gain is nonbusiness income and is allocated to State C, where the building sits.\n\n**$720,000.** This apportions the warehouse gain correctly, 20% × ($3,000,000 + $600,000) = $720,000, but leaves out the apartment gain, as if it went to State A, the commercial domicile. Only nonbusiness interest and dividends go to the domicile. Gains on real property follow the property, so the $200,000 belongs to State C.\n\n**$760,000.** This apportions both gains: 20% × $3,800,000. The apartment building was held only as a rental investment unrelated to the business, so its gain is nonbusiness income. It is allocated, not apportioned.\n\n**$920,000.** This is the answer. Business income of $3,000,000 + $600,000 = $3,600,000 is apportioned at 20%, giving $720,000, and the $200,000 apartment gain is allocated entirely to State C: $720,000 + $200,000 = $920,000.\n\n**$1,400,000.** This treats the warehouse gain as nonbusiness income allocated to State C because the warehouse sits there: 20% × $3,000,000 + $600,000 + $200,000. Selling a warehouse is not a regular transaction for Bear, but the warehouse was used in the business for eight years, so under the functional test its gain is business income and is apportioned.\n\n| Gain | How the property was used | Treatment | Amount in State C |\n|---|---|---|---|\n| Warehouse | Stored inventory | Apportioned | 20% × $600,000 = $120,000 |\n| Apartment building | Investment only | Allocated to State C | $200,000 |",
+      "followups": [
+        "What if Bear had rented the warehouse to an unrelated tenant?",
+        "How does the transactional test differ from the functional test?",
+        "Where would the apartment gain go if the building were in State A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01326.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how UDITPA treats gains on selling property, which turns on how the property was used.\n\nThe idea: a company's income from its operations is earned across many states, so it is divided by formula. A gain on an asset the company used in those operations is part of the same business, even though the sale itself is unusual. An asset that was never part of the business is an investment, and its gain belongs to the one state where it sits.\n\nThe rule: UDITPA's definition of business income has two tests. The transactional test covers income from transactions in the regular course of the business, such as sales to customers. The functional test adds income from property whose acquisition, management, and disposition are integral parts of the business. Under the functional test, a gain on selling property used in the business is generally business income and is apportioned. A gain on property held only as an investment is nonbusiness income, allocated to the state where the property is located.\n\nApplied to Bear: the warehouse stored inventory for eight years, so its $600,000 gain is business income. It joins the $3,000,000 of operating income, and 20% × $3,600,000 = $720,000 goes to State C. The apartment building was a rental investment unrelated to the business, so its $200,000 gain is allocated entirely to State C. State C taxable income is $720,000 + $200,000 = $920,000.\n\nSee [Gains on business property](/reg/taxation-of-entities/state-and-local-taxation#gains-on-business-property).",
+      "followups": [
+        "Is a gain on selling used factory equipment business income?",
+        "Does an unusually large gain change its treatment?",
+        "Does State A tax any of the warehouse gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01326.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each gain.** The warehouse was used in Bear's business, so its $600,000 gain is business income under the functional test. The apartment building was held only as an investment, so its $200,000 gain is nonbusiness income.\n2. **Total the business income.** $3,000,000 + $600,000 = $3,600,000.\n3. **Apportion it.** 20% × $3,600,000 = $720,000.\n4. **Allocate the nonbusiness gain.** A gain on real property goes to the state where the property is located, State C: $200,000.\n5. **Add.** $720,000 + $200,000 = $920,000.\n\nBear's State C taxable income is $920,000. On the exam, sort every gain by how the property was used before you touch the apportionment percentage.",
+      "followups": [
+        "Does State A tax any of the apartment building gain?",
+        "How is nonbusiness interest allocated?",
+        "What if the apartment building were used as Bear's offices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01326.mcq-explain-choices": 1,
+    "MCQ-REG-01326.mcq-concept": 1,
+    "MCQ-REG-01326.mcq-steps": 1
+  }
+}

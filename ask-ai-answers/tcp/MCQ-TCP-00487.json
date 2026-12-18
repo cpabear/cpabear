@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00487",
+  "hash": "3bafa2cab7c9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00487.mcq-explain-choices.v3",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $71,000. Rent from real property is normally excluded from UBTI, but when the property is debt-financed, the debt-financed percentage of its income is taxed, and the same percentage of its deductions is allowed.\n\n**$0.** This applies the exclusion for rent from real property. Panda bought the building partly with a mortgage, so the debt-financed rules override the exclusion and tax the part of the rent that the debt paid for.\n\n**$23,000.** This includes half the rent but deducts all of the expenses: $120,000 - ($50,000 + $46,000) - $1,000 = $23,000. Deductions are allowed in the same 50% proportion as the income: $96,000 × 50% = $48,000.\n\n**$56,600.** This divides the debt by the building's original cost: $800,000 / $2,000,000 = 40%. Then ($240,000 - $96,000) × 40% = $57,600, less the $1,000 specific deduction = $56,600. The debt-financed percentage uses the average adjusted basis for the year, $1,600,000, not cost.\n\n**$71,000.** This is the answer. The debt-financed percentage is $800,000 / $1,600,000 = 50%. Gross UBTI is $240,000 × 50% = $120,000, deductions are ($50,000 + $46,000) × 50% = $48,000, and $120,000 - $48,000 - $1,000 specific deduction = $71,000.\n\nThe building's $2,000,000 original cost is there to distract. Because Panda is formed as a nonprofit corporation, its tax is 21% × $71,000 = $14,910.",
+      "followups": [
+        "How does the percentage change as the mortgage is paid down?",
+        "Is a gain on selling the building taxed too?",
+        "What if Panda were organized as a trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00487.mcq-concept.v3",
+      "preset": "mcq-concept",
+      "text": "This question tests the debt-financed property rules for unrelated business income.\n\nIn plain English, an exempt organization can normally collect rent on real estate free of tax, because passive rent does not compete with taxable businesses. When it borrows to buy the property, though, it is leveraging an investment the way a taxable investor would, so the Code taxes the part of the income that the debt paid for, even if that income would otherwise be excluded rent or capital gain.\n\nThe rule: the taxable share of the property's income is the **debt-financed percentage**, average acquisition indebtedness for the year divided by the property's average adjusted basis. The same percentage of the property's deductions is allowed, and the $1,000 specific deduction comes off the result.\n\n| Panda's building | Total | Debt-financed 50% |\n|---|---:|---:|\n| Rent | $240,000 | $120,000 |\n| Depreciation | (50,000) | (25,000) |\n| Mortgage interest | (46,000) | (23,000) |\n| Net | $144,000 | $72,000 |\n| Less: specific deduction | | (1,000) |\n| UBTI | | $71,000 |\n\nThe percentage is $800,000 / $1,600,000 = 50%; the building's $2,000,000 original cost plays no part. Panda is a nonprofit corporation, so its UBTI is taxed at the 21% corporate rate: $14,910. That is why the answer is $71,000. See [Debt-Financed Property](/tcp/entity-tax-compliance/tax-exempt-organizations#debt-financed-property).",
+      "followups": [
+        "Are dividends on stock bought with a loan taxed this way?",
+        "What expenses count as directly connected deductions?",
+        "What if the building were bought without any debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00487.mcq-steps.v3",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the debt-financed percentage.** Average acquisition indebtedness ÷ average adjusted basis: $800,000 / $1,600,000 = 50%. Ignore the $2,000,000 original cost.\n2. **Find gross UBTI.** $240,000 × 50% = $120,000.\n3. **Find the allowable deductions.** ($50,000 + $46,000) × 50% = $96,000 × 50% = $48,000.\n4. **Net them.** $120,000 - $48,000 = $72,000.\n5. **Take the specific deduction.** $72,000 - $1,000 = $71,000.\n\nAnswer: $71,000. Because Panda is a corporation, its tax would be 21% × $71,000 = $14,910.\n\nApply the debt-financed percentage to both the income and the deductions. Applying it to only one side, or using cost instead of average adjusted basis, produces the wrong choices.",
+      "followups": [
+        "What if average acquisition indebtedness were $400,000?",
+        "Is the specific deduction taken once or per business?",
+        "Why is real property rent normally excluded from UBTI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00487.mcq-explain-choices": 3,
+    "MCQ-TCP-00487.mcq-concept": 3,
+    "MCQ-TCP-00487.mcq-steps": 3
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01766",
+  "hash": "c6153661e78f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01766.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,450,000. The reconciliation adds the assets and deferred outflows the funds leave out and subtracts the liabilities and deferred inflows they leave out. A liability the funds already report is not subtracted again.\n\n**$23,850,000.** This reverses the OPEB deferrals, subtracting the $500,000 of deferred outflows and adding the $200,000 of deferred inflows. A deferred outflow raises net position, like an asset, so it is added; a deferred inflow lowers it, like a liability, so it is subtracted.\n\n**$24,150,000.** This leaves out both deferrals, as if they were not reconciling items. The funds report neither, so both belong in the reconciliation: +$500,000 - $200,000 = +$300,000.\n\n**$24,400,000.** This subtracts the whole $600,000 of compensated absences. The $50,000 owed to employees who retired in December has matured, so the general fund already reports it and fund balance already reflects it. Only the $550,000 that has not matured is subtracted.\n\n**$24,450,000.** This is the answer: $3,200,000 + $28,000,000 + $500,000 - $4,000,000 - $2,500,000 - $200,000 - $550,000.\n\nThe $1,900,000 of depreciation expense is not a reconciling item here. It is already inside the net capital assets, and it belongs in the reconciliation of the change in fund balances.",
+      "followups": [
+        "How would a net pension liability fit into this reconciliation?",
+        "Why does the matured portion already reduce fund balance?",
+        "Where is this reconciliation presented in the financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01766.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reconciliation of total governmental fund balances to net position of governmental activities, which GASB 34 requires on the face of the governmental funds balance sheet or in a schedule right after it.\n\nThe idea: fund balance counts only current financial resources and the liabilities they will pay, while net position counts everything. So the reconciliation adds what makes fund balance smaller than net position (capital assets and deferred outflows the funds leave out) and subtracts what makes it larger (long-term liabilities and deferred inflows the funds leave out). A liability the funds already report is not subtracted, because fund balance already reflects it.\n\nApplied to Bear City:\n\n| Item | Amount |\n|---|--:|\n| Total governmental fund balances | $3,200,000 |\n| Capital assets, net | 28,000,000 |\n| Deferred outflows related to OPEB | 500,000 |\n| Notes payable | (4,000,000) |\n| Net OPEB liability | (2,500,000) |\n| Deferred inflows related to OPEB | (200,000) |\n| Compensated absences not yet matured | (550,000) |\n| Net position of governmental activities | $24,450,000 |\n\nOf the $600,000 of compensated absences, $50,000 has matured and is already a general fund liability, so only $550,000 is a reconciling item. See [Example: Balance Sheet Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-balance-sheet-reconciliation).",
+      "followups": [
+        "How would an internal service fund change this reconciliation?",
+        "Why is unavailable revenue added in this reconciliation?",
+        "How would accrued interest on the notes be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01766.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with total fund balances.** $3,200,000.\n2. **Add capital assets, net.** $3,200,000 + $28,000,000 = $31,200,000.\n3. **Add deferred outflows related to OPEB.** $31,200,000 + $500,000 = $31,700,000.\n4. **Subtract the long-term liabilities the funds leave out.** Notes of $4,000,000 and the net OPEB liability of $2,500,000: $31,700,000 - $6,500,000 = $25,200,000.\n5. **Subtract deferred inflows related to OPEB.** $25,200,000 - $200,000 = $25,000,000.\n6. **Subtract only the compensated absences that have not matured.** $600,000 - $50,000 = $550,000; $25,000,000 - $550,000 = $24,450,000.\n\nNet position is $24,450,000. On the exam, before subtracting a liability, ask whether the funds already report any of it.",
+      "followups": [
+        "What if none of the compensated absences had matured?",
+        "Why is depreciation expense not a reconciling item here?",
+        "What if the OPEB deferred inflows exceeded the outflows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01766.mcq-explain-choices": 1,
+    "MCQ-BAR-01766.mcq-concept": 1,
+    "MCQ-BAR-01766.mcq-steps": 1
+  }
+}

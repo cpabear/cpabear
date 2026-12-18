@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01292",
+  "hash": "ec474d1d7316",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01292.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no effect on deferred taxes and an increase in the effective tax rate. A fine is a permanent difference: it reduces book income but will never be deducted, so nothing reverses and no deferred tax arises, while the tax is higher relative to book income.\n\n**Deferred tax asset; no effect.** This treats the fine as a temporary difference, like a warranty accrual that will be deducted when paid. A fine is never deductible, so there is no future deductible amount and no deferred tax asset. Temporary differences do leave the effective rate unchanged, but the fine is not one.\n\n**No effect; decreases.** The first part is right, but the direction of the rate is backward. Nontaxable income, such as municipal bond interest, lowers the effective rate. A nondeductible expense does the opposite: book income falls while the tax does not.\n\n**No effect; no effect.** This assumes income tax expense is always the statutory rate times book income. That holds when the only differences are temporary, because they just shift tax between years. A permanent difference changes total tax expense relative to book income.\n\n**No effect; increases.** This is the answer. Taxable income is $400,000 + $25,000 = $425,000, and income tax expense, all of it current, is $425,000 × 21% = $89,250. As a share of $400,000 of pretax financial income, that is about 22.3%, above the 21% statutory rate.\n\n| Item | Deferred taxes | Effective rate |\n|---|---|---|\n| Nondeductible fine | None | Increases |\n| Municipal bond interest | None | Decreases |\n| Warranty accrual (temporary) | Deferred tax asset | No effect |",
+      "followups": [
+        "What if the fine were deductible when paid?",
+        "How does municipal bond interest change the effective rate?",
+        "Are officer life insurance premiums treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01292.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests permanent differences. Some items count in book income but never in taxable income, or the other way around. Because they never reverse, they create no future taxable or deductible amounts, and so no deferred taxes. What they do change is the relationship between tax expense and book income: the effective tax rate.\n\nThe rule: permanent differences affect book income or taxable income, but not both. They never create deferred tax assets or liabilities, and they change the effective tax rate. The chapter's examples are municipal bond interest and life insurance proceeds (book income that is never taxed), and fines, penalties, and premiums on life insurance where the company is the beneficiary (book expenses that are never deducted).\n\nGrizzly's $25,000 fine is a book expense that will never be deducted. Taxable income is $400,000 + $25,000 = $425,000, and tax expense is $425,000 × 21% = $89,250, all current. There is no deferred tax balance, because no future deduction exists. The effective rate is $89,250 ÷ $400,000, about 22.3%, higher than 21%, because $25,000 of Grizzly's book expenses earn no tax deduction.\n\nNondeductible expenses push the effective rate up; nontaxable income pulls it down. See [Permanent Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#permanent-differences).",
+      "followups": [
+        "What if Grizzly also earned municipal bond interest?",
+        "How do life insurance proceeds affect taxable income?",
+        "Why do temporary differences leave the effective rate unchanged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01292.mcq-explain-choices": 1,
+    "MCQ-FAR-01292.mcq-concept": 1,
+    "MCQ-FAR-01292.mcq-remember": 1
+  }
+}

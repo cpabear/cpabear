@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00380",
+  "hash": "d0361b3a82be",
+  "answers": [
+    {
+      "id": "MCQ-REG-00380.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $64,000. An election out of bonus depreciation covers every asset in the class it names and nothing else. Polar's election removes the allowance from its 5-year property, the computers and copiers, which get regular MACRS: ($30,000 + $40,000) × 20% = $14,000. The 7-year furniture keeps its 100% allowance: $50,000. Total: $14,000 + $50,000 = $64,000.\n\n**$21,145.** This applies the election out to the furniture too, giving it MACRS of $50,000 × 14.29% = $7,145 on top of the $14,000. An election out covers only the class it names, so the 7-year furniture still gets 100% bonus depreciation.\n\n**$64,000.** This is the answer, with the 5-year class on MACRS and the 7-year class on bonus depreciation.\n\n**$78,000.** This uses the full-year 200% declining balance rate of 40% on the 5-year property: $70,000 × 40% = $28,000, plus $50,000. The half-year convention allows half of that, 20%, in the first year.\n\n**$120,000.** This ignores the election out and takes 100% bonus depreciation on everything. An election out for a class applies to every asset in that class placed in service during the year.",
+      "followups": [
+        "Can Polar elect out for the copiers but not the computers?",
+        "What if Polar had elected out for 7-year property instead?",
+        "Which convention applies to these February additions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00380.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the election out of bonus depreciation works: by class, not asset by asset.\n\nBonus depreciation applies automatically to eligible property unless the taxpayer elects out, and the election is made for an entire class of property, such as 5-year or 7-year property, covering every asset in that class placed in service during the year. It reaches nothing outside the class it names. That is why, in a review, every asset in an elected-out class should show no allowance and every other eligible asset should show one.\n\n| Polar's asset | Class | Elected out? | 2026 deduction |\n|---|---|---|---:|\n| Computers, $30,000 | 5-year | Yes | $30,000 × 20% = $6,000 |\n| Copiers, $40,000 | 5-year | Yes | $40,000 × 20% = $8,000 |\n| Office furniture, $50,000 | 7-year | No | 100% bonus = $50,000 |\n| Total | | | $64,000 |\n\nAll three went into service in February, so nothing falls in the fourth quarter, and the half-year convention gives the 20% first-year MACRS rate for 5-year property. Kodiak's forklift in the exercise shows the same rule from the other side: with no election out on file for 7-year property, the allowance was required. See [Review Checklist](/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist).",
+      "followups": [
+        "What if Polar had made no election out at all?",
+        "How should a reviewer check an elected-out class?",
+        "Does the election out change the 40% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00380.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the assets by class.** 5-year: computers, $30,000, and copiers, $40,000, or $70,000 in all. 7-year: furniture, $50,000.\n2. **Apply the election out.** It covers all 5-year property placed in service in 2026 and nothing else.\n3. **5-year property: regular MACRS.** Everything went into service in February, so the half-year convention applies: $70,000 × 20% = $14,000.\n4. **7-year property: bonus depreciation.** No election out for the class, so 100%: $50,000.\n5. **Add.** $14,000 + $50,000 = $64,000.\n\nThe answer is $64,000. On the exam, group the assets by class before applying any election out; the election never crosses from one class to another.",
+      "followups": [
+        "What if the computers had gone into service in November?",
+        "How would Section 179 on the copiers change the total?",
+        "Could Polar revoke the election out later on its own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00380.mcq-explain-choices": 1,
+    "MCQ-REG-00380.mcq-concept": 1,
+    "MCQ-REG-00380.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00901",
+  "hash": "c515a9bb63f6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00901.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the circumstances that led to it and its proposed wording. Under AU-C 705, when the auditor expects to modify the opinion, it communicates with those charged with governance before the report is issued, describing the circumstances that led to the expected modification and the proposed wording of the modification.\n\n**Nothing, since the report itself will explain the modification.** The point of the rule is that a modification should not take those who oversee financial reporting by surprise. They hear about it before the report is issued, not when they read it.\n\n**The circumstances that led to it and its proposed wording.** This is the answer. The auditor explains why it expects to qualify, Kodiak's refusal to record a $600,000 loss that both the lawyer and the auditor consider probable and reasonably estimable, and shows the proposed wording. That also lets the auditor confirm the facts, or confirm that management disagrees, and gives those charged with governance a chance to provide further information.\n\n**Only the amount of the misstatement, not the proposed wording.** The amount is part of the circumstances, but the communication also covers how the report will word the modification.\n\n**A request that they approve the qualified opinion before issuance.** The opinion is the auditor's. Those charged with governance are informed and may respond, but they do not approve or veto it.\n\nIf Kodiak records the loss after the communication, the qualification is no longer needed; if not, the auditor issues the qualified opinion.",
+      "followups": [
+        "What happens if Kodiak records the $600,000 loss?",
+        "Does an issuer's auditor have to do the same?",
+        "What would the Basis for Qualified Opinion section say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00901.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the auditor's communication with those charged with governance when a modified opinion is coming. The board or audit committee should hear about a modification from the auditor before the report is issued, with time to respond, rather than discover it in the finished report.\n\nThe rule: under AU-C 705, when the auditor expects to modify the opinion, it communicates with those charged with governance before the report is issued, describing:\n\n1. The circumstances that led to the expected modification, and\n2. The proposed wording of the modification.\n\nFor issuers, PCAOB AS 1301 likewise requires the auditor to tell the audit committee the reasons for an expected modification and the wording of the report.\n\nThe communication does three things. It gives notice of what the report will say and why. It lets the auditor confirm that they agree on the facts, or confirm that management disagrees. And it gives those charged with governance a chance to provide further information or explanations. It does not give them a veto: if the matter is resolved, for example because management corrects the misstatement, the modification may no longer be needed; if not, the auditor issues the modified report.\n\nKodiak refuses to record a $600,000 loss that is probable and reasonably estimable, so the auditor expects a qualified opinion. Before issuing it, the auditor tells those charged with governance the circumstances and the proposed wording. See [Communicating an Expected Modification](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#communicating-an-expected-modification).",
+      "followups": [
+        "Why is this loss a misstatement rather than an uncertainty?",
+        "What if those charged with governance disagree with the auditor?",
+        "Could an unrecorded loss ever lead to an adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00901.mcq-explain-choices": 1,
+    "MCQ-AUD-00901.mcq-concept": 1,
+    "MCQ-AUD-00901.mcq-remember": 1
+  }
+}

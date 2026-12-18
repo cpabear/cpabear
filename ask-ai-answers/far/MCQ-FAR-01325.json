@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01325",
+  "hash": "60c670eab500",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01325.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. Intercompany balances are eliminated in full, but only the part of Polar's dividend owed to Bear is intercompany. The part owed to Polar's outside shareholders is a real debt of the group.\n\n**$100,000.** This eliminates all of Polar's $50,000 dividend payable. The $10,000 owed to Polar's noncontrolling shareholders is owed to people outside the group, so it stays in consolidated liabilities.\n\n**$110,000.** This is the answer: Bear's own $100,000 dividend payable, plus the $10,000 Polar owes its noncontrolling shareholders (20% × $50,000). The $40,000 Polar owes Bear is eliminated against Bear's $40,000 dividend receivable.\n\n**$140,000.** This eliminates the wrong part. It keeps the $40,000 owed to Bear and removes the noncontrolling shareholders' $10,000. The part owed to Bear is the one the group owes to itself, so that is what comes out.\n\n**$150,000.** This simply adds the two companies' dividends payable. The $40,000 Polar owes Bear must be eliminated, because a group cannot owe money to itself.\n\n| Dividend payable | Owed to | Consolidated |\n|---|---|---:|\n| Bear's $100,000 | Bear's stockholders | $100,000 |\n| Polar's $40,000 | Bear | Eliminated |\n| Polar's $10,000 | Noncontrolling shareholders | $10,000 |\n\nPolar's $180,000 of net income does not enter the calculation.",
+      "followups": [
+        "How does Polar's dividend affect the noncontrolling interest balance?",
+        "What if Bear used the equity method for Polar?",
+        "Is the dividend to noncontrolling shareholders a financing outflow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01325.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how intercompany balances are eliminated when a subsidiary owes money both inside and outside the group.\n\nThe idea: consolidated statements show the group as one company, and a company cannot owe money to itself. A dividend Polar owes Bear is just cash that will move from one pocket of the group to another. A dividend Polar owes its outside shareholders is different: that cash will leave the group.\n\nThe rule: matching intercompany balances, such as receivables and payables, are eliminated at 100%, whatever the ownership percentage. For a subsidiary's dividends, the parent's share is eliminated (against dividend income under the cost method, or against the investment account under the equity method), and the noncontrolling shareholders' share reduces the noncontrolling interest balance.\n\nApplied here: Polar declared $50,000. Bear's 80% share, $40,000, is owed within the group, so Polar's payable and Bear's receivable for it are eliminated in full. The other $10,000 is owed to outsiders and stays, alongside Bear's own $100,000 dividend payable. Consolidated dividends payable are $110,000.\n\nSee [Intercompany Balances and Transactions](/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-balances-and-transactions).",
+      "followups": [
+        "How does Polar's dividend affect consolidated retained earnings?",
+        "Does eliminating intercompany interest change consolidated net income?",
+        "What if Bear owned 100% of Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01325.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the dividends payable.** Bear owes $100,000 to its own stockholders. Polar owes $50,000 to its stockholders.\n2. **Split Polar's dividend by owner.** Bear's share: 80% × $50,000 = $40,000. The noncontrolling shareholders' share: 20% × $50,000 = $10,000.\n3. **Eliminate the intercompany part in full.**\n\n```journal\nDr. Dividends payable (Polar)[l] 40,000\n    Cr. Dividends receivable (Bear)[a] 40,000\n```\n\n4. **Keep what is owed outside the group.** $100,000 + $10,000 = $110,000.\n5. **Ignore the extra fact.** Polar's $180,000 of net income does not affect the payable.\n\nConsolidated dividends payable are $110,000. On the exam, ask of each balance: is it owed to someone inside the group or outside it?",
+      "followups": [
+        "Would dividends receivable appear in the consolidated balance sheet?",
+        "How would the noncontrolling interest balance change?",
+        "What if Polar had paid the dividend before year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01325.mcq-explain-choices": 1,
+    "MCQ-FAR-01325.mcq-concept": 1,
+    "MCQ-FAR-01325.mcq-steps": 1
+  }
+}

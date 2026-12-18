@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00952",
+  "hash": "f55db4b7c353",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00952.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Cub Supply's tax is computed on a consolidated basis anyway. Once a group files consolidated returns, every member is part of each year's return for the time it is a member, and a member cannot step out by filing its own return.\n\n**Cub Supply's separate return stands, because it was filed on time.** Filing on time does not matter. A member of a group that must file a consolidated return has no right to file separately, so its separate return does not settle its tax.\n\n**Cub Supply is treated as leaving the group on January 1, 2026.** A member leaves only by ceasing to be a member, for example when the group sells enough of its stock that the 80% vote and value test is no longer met. Filing a separate return does not change who owns the stock, so Cub Supply is still a member for all of 2026.\n\n**The group must file separate returns for every member for 2026.** One member's choice cannot end the group's election. The group as a whole can stop filing consolidated returns only with IRS permission, granted for good cause.\n\n**Cub Supply's tax is computed on a consolidated basis anyway.** This is the answer. When a member files its own return, or its income is simply left off the group's return, its tax is still computed on a consolidated basis. Whatever was assessed or paid on the separate return, here the $63,000, is treated as assessed or paid on the consolidated return. Cub Supply's $300,000 of income belongs in the group's 2026 CTI.",
+      "followups": [
+        "Is Cub Supply liable for the whole group's 2026 tax?",
+        "Can a newly bought subsidiary file separately for its first year?",
+        "When can the group stop filing consolidated returns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00952.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule that a consolidated return includes every member, whatever the members would prefer.\n\nThe idea: the consolidated return election is made for the group, not corporation by corporation. If members could pick and choose, a group could keep a loss member out to save its losses for later, or keep a profitable member out so that its income did not use up the others' losses. The rules shut that door.\n\nThe rule: once the group files a consolidated return, every includible corporation that is a member at any time during a later year is part of that year's return for the time it is a member. If a member files its own return instead, or its income is left off the group's return, its tax is still computed on a consolidated basis, and whatever was assessed or paid on its separate return is treated as assessed or paid on the consolidated return. A member gets out only by ceasing to be a member, and the group can stop filing consolidated returns only with IRS permission.\n\nApplied here: Cub Supply was a member all of 2026, so its $300,000 belongs on the group's return, and the $63,000 it paid with its own Form 1120 counts toward the group's tax. Its managers' wish to keep its results separate changes nothing.\n\nSee [Every Member Is Included](/tcp/entity-tax-compliance/consolidated-returns#every-member-is-included).",
+      "followups": [
+        "What if Bear Co. sold Cub Supply in June 2026?",
+        "Who deals with the IRS about the corrected consolidated return?",
+        "Could the group ask the IRS to stop consolidating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00952.mcq-explain-choices": 1,
+    "MCQ-TCP-00952.mcq-concept": 1
+  }
+}

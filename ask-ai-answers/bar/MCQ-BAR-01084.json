@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01084",
+  "hash": "352ac9eab926",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01084.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $420,000: the fire station and the park improvements, both committed by ordinances the council adopted before year-end, $300,000 + $120,000 = $420,000.\n\n**$300,000.** This counts only the fire station and leaves out the park amount because its size was not known until the books were closed in February, Year 3. The rule has two parts with different deadlines: the formal action must come before year-end, but the amount may be determined afterward. The ordinance was adopted December 10, Year 2, so the $120,000 is committed.\n\n**$420,000.** This is the answer. Both ordinances are formal action of the council, the highest level of decision-making authority, and both were adopted in Year 2: $300,000 + $120,000 = $420,000.\n\n**$500,000.** This adds the finance director's $80,000 earmark: $420,000 + $80,000 = $500,000. An official acting under delegated authority expresses intent, which makes the amount assigned. Only formal action of the council itself creates a commitment.\n\n**$620,000.** This adds the $200,000 for the library roof: $420,000 + $200,000 = $620,000. That ordinance was adopted January 20, Year 3, after year-end. At December 31, Year 2, nothing constrains the money yet, so it is part of unassigned fund balance in the general fund.",
+      "followups": [
+        "How does the council undo a commitment?",
+        "Would a council resolution work as well as an ordinance?",
+        "What disclosure does the city make about commitments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01084.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two requirements for committed fund balance: who acts, and when.\n\nThe idea: a commitment is a limit the government places on itself, but a formal one. The council, as the highest level of decision-making authority, must act by ordinance or resolution, and only the same body, through the same type of action, can change or remove the limit. Because a commitment describes the fund balance at the statement date, the action has to exist by that date.\n\nThe rule: committed fund balance is constrained by **formal action** of the highest level of decision-making authority. The action must be taken **before year-end**, although the exact amount may be determined after year-end. An earmark by an official, even one with delegated authority, is intent, and intent is assigned.\n\n| Item | Formal action by the council? | Before year-end? | Classification |\n|---|---|---|---|\n| Fire station, $300,000 | Yes | Yes, November 15 | Committed |\n| Park improvements, $120,000 | Yes | Yes, December 10 (amount set later) | Committed |\n| Software, $80,000 | No, finance director | Not relevant | Assigned |\n| Library roof, $200,000 | Yes | No, January 20, Year 3 | Unassigned at year-end |\n\nCommitted fund balance is $300,000 + $120,000 = $420,000. See [Committed](/bar/governmental-transactions-and-items/fund-balances-and-components#committed).",
+      "followups": [
+        "Is the library roof amount committed in the Year 3 statements?",
+        "Can the finance director rescind the fire station commitment?",
+        "Why can the park amount be measured after year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01084.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check who acted.** The fire station, park, and library roof amounts come from council ordinances. The software amount comes from the finance director, so it is assigned, not committed.\n2. **Check when the council acted.** The fire station ordinance (November 15, Year 2) and the park ordinance (December 10, Year 2) came before year-end. The library roof ordinance (January 20, Year 3) came after, so that $200,000 is not committed at December 31, Year 2.\n3. **Accept the late measurement.** The park amount was determined in February, Year 3, but only the action, not the amount, must come before year-end. The $120,000 counts.\n4. **Add the committed amounts.** $300,000 + $120,000 = $420,000.\n\nThe answer is $420,000.\n\nOn the exam, look at two dates separately: when the body acted and when the amount was measured. Only the first must fall before year-end.",
+      "followups": [
+        "Where does the library roof amount go at December 31, Year 2?",
+        "What if the park ordinance came on January 5, Year 3?",
+        "How is the fire station commitment recorded in the journal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01084.mcq-explain-choices": 1,
+    "MCQ-BAR-01084.mcq-concept": 1,
+    "MCQ-BAR-01084.mcq-steps": 1
+  }
+}

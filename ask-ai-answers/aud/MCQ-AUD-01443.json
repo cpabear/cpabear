@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01443",
+  "hash": "c0fe6f482136",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01443.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Who approves these invoices when you are on vacation?\" It is a probing question: it asks about a case the supervisor's description leaves out, and the answer can reveal a gap in the control's design.\n\n**How long have you worked as the accounts payable supervisor?** Her tenure may say something about her experience, but it does not show whether the review covers every invoice it should. It is background, not a probe of the control.\n\n**When did Polar set the $25,000 approval limit?** The history of the limit does not show how the review works today or where it could fail.\n\n**Who approves these invoices when you are on vacation?** This is the answer. A control described as covering \"every invoice over $25,000\" may in practice stop whenever its one reviewer is away. If no one covers her absence, or the payment run simply goes ahead, invoices over $25,000 are paid unreviewed for those weeks. That is a design gap, and only a question about the exception will find it.\n\n**How many invoices does Polar pay in a typical month?** Volume helps the auditor plan later testing, but it does not reveal whether the control is missing or poorly designed in some cases.\n\nProbing questions of this kind turn a walkthrough from a tour into an evaluation of design. Others from the same family: \"What do you do if the documents do not match?\" \"What happens when the nightly interface fails?\" \"Can anyone change this field after approval?\" Whatever she answers, the auditor then corroborates it, for example by inspecting payment runs from a week she was away.",
+      "followups": [
+        "What other probing questions fit this control?",
+        "How would the auditor corroborate her answer?",
+        "What should the walkthrough record about this control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01443.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests probing questions, the part of a walkthrough that turns it from a tour into an evaluation of design.\n\nIn plain English, people describe a control the way it works on a normal day. Design gaps hide in the days that are not normal: the documents that do not match, the interface that fails, the reviewer who is away. Probing questions ask about those days.\n\nThe rule: at each point where important processing occurs, the standards direct the auditor to ask the people who do the work what the prescribed procedures and controls require. The auditor then probes the exceptions, for example:\n\n- \"What do you do if the documents do not match?\"\n- \"What happens when the nightly interface fails?\"\n- \"Who does this review when you are on vacation?\"\n- \"Can anyone change this field after approval?\"\n- \"What other kinds of orders come through here?\"\n\nThe answers show where a necessary control is missing or poorly designed, and they reveal transaction types that one sample transaction cannot show. The auditor then corroborates what it hears by inspection, observation, or reperformance.\n\nApplied to Polar: the supervisor says she reviews every invoice over $25,000. Asking who does it when she is on vacation tests whether \"every\" is true. If the payment run goes ahead without a substitute reviewer, large invoices are paid unreviewed for weeks at a time, and the control is not effectively designed. Questions about her tenure, the history of the limit, or the volume of invoices do not get at that.\n\nSee [Steps and Probing Questions](/aud/internal-control/business-processes-and-walkthroughs#steps-and-probing-questions).",
+      "followups": [
+        "How should a walkthrough select its transaction?",
+        "What does the auditor record after a walkthrough?",
+        "How is an automated control corroborated in a walkthrough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01443.mcq-explain-choices": 1,
+    "MCQ-AUD-01443.mcq-concept": 1
+  }
+}

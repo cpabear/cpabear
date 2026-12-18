@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01586",
+  "hash": "57bcb391de89",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01586.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Difference projection takes the average misstatement per item in the sample and applies it to every item in the population.\n\n**$1,600.** This is the misstatement actually found in 80 of 4,000 balances. A sample's known misstatements are never the whole answer; the other 3,920 balances are presumed to contain misstatement at the same rate.\n\n**$53,333.** This is the ratio approach: $1,600 ÷ $96,000, about 1.67% of the dollars sampled, times $3,200,000. The question asks for difference projection, which works per item rather than per dollar. The two differ here because the sampled balances average $1,200 each, while the population averages $800.\n\n**$78,400.** This applies the $20 average only to the 3,920 balances outside the sample and forgets the $1,600 found in the sample itself. Multiplying by all 4,000 balances covers both: $78,400 + $1,600 = $80,000.\n\n**$80,000.** This is the answer: $1,600 ÷ 80 = $20 per balance, and $20 × 4,000 = $80,000 of projected understatement.\n\nThe $80,000, not the $1,600, is what the auditor compares with the $120,000 tolerable misstatement and carries to the summary of misstatements.",
+      "followups": [
+        "When is difference projection better than the ratio approach?",
+        "How would balances tested in full change this projection?",
+        "What if the projection came close to tolerable misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01586.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how misstatements found in a nonstatistical sample are projected to the population.\n\nThe idea: the sample stands in for the whole population, so the misstatements in it are a clue to the misstatements in everything not tested. The auditor scales them up.\n\nThe rule: a common approach is the ratio of misstatement to dollars sampled, applied to the population's recorded amount. Difference projection works the same way but uses the average misstatement per item, applied to the number of items. Items tested in full are not part of the sample: their misstatements are added as found, and the sample's projection covers only the part of the population it was drawn from. The projection is then compared with tolerable misstatement, and it, not just the misstatement found, goes on the summary of misstatements.\n\nApplied to Bear: no balances were tested in full, so the sample was drawn from all 4,000 balances. The 80 balances are understated by $1,600, an average of $20 each, and $20 × 4,000 = $80,000 of projected understatement. That amount is compared with the $120,000 tolerable misstatement for payables.\n\nSee [Projecting Misstatements from a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#projecting-misstatements-from-a-nonstatistical-sample).",
+      "followups": [
+        "What does the auditor do if projection exceeds tolerable misstatement?",
+        "Why can't a nonstatistical sample measure sampling risk?",
+        "How would the ratio approach handle this sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01586.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for items tested in full.** There are none, so all 4,000 balances were sampled from.\n2. **Find the average misstatement per item.** $1,600 ÷ 80 balances = $20.\n3. **Project it to the population.** $20 × 4,000 balances = $80,000.\n4. **Note the direction.** The sampled balances are understated, so payables are understated by an estimated $80,000.\n\nProjected misstatement is $80,000. On the exam, match the base to the method: items for difference projection, dollars for the ratio approach.",
+      "followups": [
+        "What would the ratio approach give here?",
+        "What if 10 large balances had been tested in full?",
+        "How does this projection reach the summary of misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01586.mcq-explain-choices": 1,
+    "MCQ-AUD-01586.mcq-concept": 1,
+    "MCQ-AUD-01586.mcq-steps": 1
+  }
+}

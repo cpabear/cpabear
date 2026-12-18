@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00980",
+  "hash": "0d8f63c16e02",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00980.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($30,000) for Cub Supply's basis in Den Builders and $620,000 for Bear Co.'s basis in Cub Supply. Adjustments start at the lowest tier and tier up, and basis can go below zero.\n\n**($30,000); $620,000.** This is the answer. Den Builders' $130,000 loss, all used by the group, reduces Cub Supply's $100,000 basis to ($30,000), an excess loss account. That $130,000 reduction tiers up into Cub Supply's own adjustment together with its $150,000 of income: $600,000 + $150,000 - $130,000 = $620,000.\n\n**($30,000); $750,000.** This adjusts the lower tier correctly but does not carry the reduction up. Bear Co.'s basis in Cub Supply must reflect the results of every member below Cub Supply, including Den Builders' loss.\n\n**$0; $620,000.** This stops Cub Supply's basis at zero. In a consolidated group, negative adjustments can take basis below zero; the negative amount is an excess loss account, taken into income if the stock is sold or Den Builders leaves the group.\n\n**$0; $650,000.** This stops Cub Supply's basis at zero and then tiers up only the $100,000 that brought it there. The adjustment is the whole $130,000 loss the group used, at both levels.\n\n| Stock | Start | Adjustment | End |\n|---|---:|---:|---:|\n| Cub Supply's basis in Den Builders | $100,000 | ($130,000) | ($30,000) |\n| Bear Co.'s basis in Cub Supply | $600,000 | +$150,000 - $130,000 | $620,000 |\n\nBear Co.'s net change, $20,000, is the combined result of the two subsidiaries below it.",
+      "followups": [
+        "What happens to the excess loss account if Cub Supply sells Den Builders?",
+        "How would a dividend from Den Builders to Cub Supply tier up?",
+        "What if only part of Den Builders' loss were used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00980.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests investment adjustments in a chain of subsidiaries.\n\n**The idea.** In a chain, the parent's investment in the middle-tier subsidiary includes everything that subsidiary owns, including the lower-tier subsidiary. So a loss at the bottom of the chain reduces the value of every stock above it, and basis has to follow at each level.\n\n**The rule.** Investment adjustments are made from the lowest tier up. A lower-tier subsidiary's items adjust its owner's basis in its stock first, and that adjustment is carried up into the owner's own adjustment. A subsidiary's loss reduces basis to the extent the group uses it, and if negative adjustments exceed basis, the result is an excess loss account rather than zero.\n\n**Applied here.** Den Builders' $130,000 loss, all used by the group, reduces Cub Supply's $100,000 basis in Den Builders to ($30,000), an excess loss account. That reduction tiers up: Cub Supply's own adjustment is its $150,000 of income less the $130,000, so Bear Co.'s basis in Cub Supply rises by $20,000, from $600,000 to $620,000.\n\nSee [Tiered Subsidiaries](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#tiered-subsidiaries) and [Basis in Subsidiary Stock](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
+      "followups": [
+        "When is an excess loss account taken into income?",
+        "How does a lower-tier dividend affect the parent's basis?",
+        "What if some of Den Builders' loss became a CNOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00980.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start at the lowest tier.** Cub Supply's basis in Den Builders: $100,000 - $130,000 = ($30,000), an excess loss account.\n2. **Carry the adjustment up.** The full $130,000 reduction tiers up into Cub Supply's own adjustment.\n3. **Add Cub Supply's own items.** Its adjustment: $150,000 - $130,000 = $20,000.\n4. **Adjust Bear Co.'s basis.** $600,000 + $20,000 = $620,000.\n\nThe answer is ($30,000) and $620,000. On the exam, work the bottom tier first and never stop a basis at zero.",
+      "followups": [
+        "What if allocated tax reduced Cub Supply's adjustment?",
+        "What if Den Builders had income instead of a loss?",
+        "How would Bear Co.'s basis change if Cub Supply paid a dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00980.mcq-explain-choices": 1,
+    "MCQ-TCP-00980.mcq-concept": 1,
+    "MCQ-TCP-00980.mcq-steps": 1
+  }
+}

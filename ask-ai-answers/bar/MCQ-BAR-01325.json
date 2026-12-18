@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01325",
+  "hash": "d7242d797815",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01325.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,000 unfavorable. The market share variance prices the change in share, applied to the actual market, at the budgeted average contribution margin.\n\n**$16,000 unfavorable.** This is the answer. Grizzly's 18,000 shovels were 18,000 ÷ 200,000 = 9% of the actual market, against a budgeted 10%. The budgeted average CM is (20,000 × $6 + 5,000 × $16) ÷ 25,000 = $8. So the variance is (9% - 10%) × 200,000 × $8 = $16,000 U: Grizzly lost 2,000 shovels of sales to competitors.\n\n**$20,000 unfavorable.** This applies the 1-point loss of share to the budgeted market of 250,000 shovels. The market share variance uses the actual market, so that the shrinking of the market is counted once, in the market size variance.\n\n**$22,000 unfavorable.** This uses a simple average CM, ($6 + $16) ÷ 2 = $11. The budget expected four Standard shovels for every Premium, so the budgeted average, weighted by the budgeted mix, is $8.\n\n**$56,000 unfavorable.** This is the whole sales quantity variance, (18,000 - 25,000) × $8. It combines the market share variance with the market size variance, (200,000 - 250,000) × 10% × $8 = $40,000 U.\n\n| Variance | Computation | Amount |\n|---|---|---:|\n| Market size | (200,000 - 250,000) × 10% × $8 | $40,000 U |\n| Market share | (9% - 10%) × 200,000 × $8 | $16,000 U |\n| Sales quantity | (18,000 - 25,000) × $8 | $56,000 U |\n\nThe actual split between Standard and Premium shovels matters for the sales mix variance, not here.",
+      "followups": [
+        "What was Grizzly's sales mix variance for Year 2?",
+        "How much of the shortfall did the mild winter cause?",
+        "Why use the budgeted average CM, not the actual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01325.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the split of the sales quantity variance into market size and market share.\n\nThe idea: selling fewer units than planned can mean the market shrank, which management largely cannot control, or that the company lost customers to competitors, which it can. Industry data lets you separate the two.\n\nThe rules:\n\n- **Market size variance** = (actual market units - budgeted market units) × budgeted share × budgeted average CM per unit\n- **Market share variance** = (actual share - budgeted share) × actual market units × budgeted average CM per unit\n\nThe budgeted average CM is the one used for the quantity variance, weighted by the budgeted mix, so the two variances add up to the sales quantity variance.\n\nApplied to Grizzly: the budgeted average CM is $200,000 ÷ 25,000 = $8. The market shrank from 250,000 to 200,000 shovels, and at a 10% share that cost 5,000 shovels, a $40,000 unfavorable market size variance. Grizzly's share also slipped to 9% of the actual market, 2,000 shovels short of holding its share, a $16,000 unfavorable market share variance. The total, $56,000 unfavorable, is the sales quantity variance. So the mild winter explains most of the shortfall, but not all of it: Grizzly also lost ground to its competitors, and that part is for its sales and marketing managers to explain.\n\nSee [Market Size and Market Share Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#market-size-and-market-share-variances).",
+      "followups": [
+        "Who should answer for the market size variance?",
+        "What if Grizzly had sold 20,000 shovels?",
+        "How does the sales mix variance fit with these?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01325.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the budgeted average CM.** (20,000 × $6 + 5,000 × $16) ÷ 25,000 = $200,000 ÷ 25,000 = $8.\n2. **Find the actual units.** 13,000 + 5,000 = 18,000 shovels.\n3. **Find the actual share.** 18,000 ÷ 200,000 = 9%.\n4. **Apply the change in share to the actual market.** (9% - 10%) × 200,000 = 2,000 shovels lost.\n5. **Price it.** 2,000 × $8 = $16,000 U.\n6. **Check.** Market size: (200,000 - 250,000) × 10% × $8 = $40,000 U. Quantity: (18,000 - 25,000) × $8 = $56,000 U, which equals $40,000 + $16,000.\n\nThe answer is $16,000 unfavorable. On the exam, use the actual market for share and the budgeted share for size, so each effect is counted once.",
+      "followups": [
+        "What was Grizzly's market size variance?",
+        "What if the market had grown to 300,000 shovels?",
+        "Why is the actual product mix not needed here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01325.mcq-explain-choices": 1,
+    "MCQ-BAR-01325.mcq-concept": 1,
+    "MCQ-BAR-01325.mcq-steps": 1
+  }
+}

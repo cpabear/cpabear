@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00907",
+  "hash": "05ed8d077611",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00907.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,500; $0. Dana's withdrawal is not qualified, because her first Roth IRA is less than 5 years old, so its earnings are taxable. But she is over 59½, so no additional tax applies.\n\n**$0; $0.** This treats the withdrawal as qualified because Dana is 62. A qualified distribution needs two things: the age test (or disability, death, or a first home) and a first Roth IRA opened at least 5 years earlier. Dana opened hers in 2024, so the 5-year test fails and the earnings are taxable.\n\n**$3,500; $0.** This is the answer. The $14,000 of contributions comes out first, tax-free. The remaining $3,500 is earnings, which is ordinary income. The 10% additional tax applies only before 59½, so Dana owes none.\n\n**$3,500; $350.** This gets the income right but adds the 10% additional tax. That tax is for early withdrawals, before 59½. Failing the 5-year test makes the earnings taxable, but it does not bring back the additional tax for someone Dana's age.\n\n**$17,500; $0.** This taxes the whole withdrawal, as if the Roth IRA were a traditional IRA. Roth contributions were made with after-tax dollars, so they always come back tax-free, and under the ordering rules they come out first.\n\n| Part of the withdrawal | Amount | Taxable? | Additional tax? |\n|---|---:|---|---|\n| Contributions | $14,000 | No | No |\n| Earnings | $3,500 | Yes | No (Dana is over 59½) |",
+      "followups": [
+        "When will Dana's Roth IRA pass the 5-year test?",
+        "What if Dana were 50 instead of 62?",
+        "Does opening a second Roth IRA restart the 5 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00907.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes a Roth IRA distribution qualified, and how a withdrawal is taxed when it is not.\n\nThe idea: a Roth IRA is funded with after-tax dollars, so the contributions are never taxed again. The earnings are tax-free only if the owner meets two tests at once, which keeps a Roth IRA from working as a short-term tax shelter.\n\nThe rule:\n\n- A distribution is **qualified**, and fully tax-free, if the owner's first Roth IRA was opened at least 5 years earlier and the owner is 59½ or older, disabled, or deceased, or uses up to $10,000 for a first home.\n- A **nonqualified** withdrawal comes out in order: contributions first (always tax-free and penalty-free), then conversions, then earnings. Earnings are ordinary income, and before 59½, without an exception, they also bear the 10% additional tax.\n\nApplied to Dana: she is 62, so she passes the age test, but her first Roth IRA dates from 2024, so she fails the 5-year test. Her $17,500 withdrawal is $14,000 of contributions, tax-free, and $3,500 of earnings, which is ordinary income. Because she is over 59½, the additional tax does not apply. Had she waited until the 5-year test was met, the whole withdrawal would have been tax-free.\n\nThe chapter's [Roth IRA](/tcp/personal-financial-planning#roth-ira) section sets out these rules.",
+      "followups": [
+        "How would converted money in Dana's Roth IRA be treated?",
+        "Is a first-home withdrawal qualified at any age?",
+        "What if Dana withdrew only $14,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00907.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the withdrawal is qualified.** Dana is 62, so she meets the age test, but her first Roth IRA was opened in 2024, less than 5 years ago. The withdrawal is not qualified.\n2. **Find the contributions.** $7,000 + $7,000 = $14,000. Under the ordering rules they come out first, tax-free.\n3. **Find the earnings withdrawn.** $17,500 - $14,000 = $3,500. This is ordinary income.\n4. **Check the additional tax.** It applies only before 59½. Dana is 62, so it is $0.\n\nThe answer is $3,500; $0. On the exam, test the 5-year rule and the age rule separately: failing either makes earnings taxable, but only being under 59½, with no exception, brings the 10% additional tax.",
+      "followups": [
+        "How would the answer change if Dana were 45?",
+        "What if the account were worth only $13,000?",
+        "Do the contributions ever bear the additional tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00907.mcq-explain-choices": 1,
+    "MCQ-TCP-00907.mcq-concept": 1,
+    "MCQ-TCP-00907.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00808",
+  "hash": "9ad1e4bfc7a7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00808.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $160,000. The lawsuit came from an accident in October, Year 1, so the February settlement is better evidence about a liability that existed at year-end, and Bear adjusts the accrual to the settlement amount.\n\n**$60,000.** This is the increase in the accrual, $160,000 - $100,000 = $60,000, not the liability. Bear records the $60,000 as an added loss for Year 1, which brings the balance of the liability to $160,000.\n\n**$100,000.** This keeps the year-end estimate. The estimate was reasonable when made, but the settlement on February 10 shows what the year-end obligation really was. Because the accident happened before December 31, the condition existed at the balance sheet date, and the accrual is updated, not left as it was.\n\n**$160,000.** This is the answer. Settling a lawsuit over an event before year-end for a different amount from what was accrued is a recognized (Type 1) subsequent event, and it occurred before the March 10 report date, so Bear reports the liability at $160,000.\n\n**$240,000.** This adds the $80,000 fire loss: $160,000 + $80,000 = $240,000. The fire on February 20 is a new condition after year-end, so it is a nonrecognized event that Bear discloses if material. It also destroyed inventory, an asset, so it would never be part of the lawsuit liability anyway.\n\nThe adjustment at year-end:\n\n```journal\nDec 31, Year 1\nDr. Loss from litigation[lo] 60,000\nCr. Litigation liability[l] 60,000\n```",
+      "followups": [
+        "What if the accident had happened in January, Year 2?",
+        "How should Bear disclose the February fire?",
+        "What if the settlement came after the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00808.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a recognized subsequent event changes an estimate. A year-end accrual for a lawsuit is a best guess about an obligation that already exists. When the case settles before the auditor's report date, the settlement is better evidence about that same obligation, so the year-end number is replaced with it.\n\nThe rule from ASC 855 turns on one question: did the condition exist at the balance sheet date?\n\n| Event | Condition at December 31? | Treatment |\n|---|---|---|\n| Settlement of the lawsuit over the October accident | Yes, the accident and the claim existed | Adjust the accrual to $160,000 |\n| Fire destroying uninsured inventory on February 20 | No, the inventory was intact | Disclose if material; do not adjust |\n\nThe chapter lists \"a lawsuit over an event that happened before year-end settles for an amount different from what was accrued\" as a standard recognized event. Bear accrued $100,000, the case settled for $160,000 on February 10, and the report will be dated March 10, so the settlement falls within the subsequent events period. Bear increases the accrual by $160,000 - $100,000 = $60,000 and reports a liability of $160,000.\n\nThe fire is a casualty after year-end, the chapter's classic nonrecognized event. It affects inventory, not the lawsuit liability, and it is disclosed rather than recorded in Year 1.",
+      "followups": [
+        "Is a lawsuit over a post-year-end accident ever adjusted?",
+        "Why doesn't the $80,000 fire loss reduce Year 1 inventory?",
+        "How do auditors find settlements like this one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00808.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the lawsuit.** The accident happened in October, Year 1, so the claim existed at December 31. The February 10 settlement is a recognized subsequent event.\n2. **Check the timing.** The settlement on February 10 comes before the March 10 report date, inside the subsequent events period.\n3. **Measure the liability.** The settlement replaces the estimate: the year-end liability is $160,000.\n4. **Find the adjustment.** $160,000 - $100,000 = $60,000 added to the accrual and to the Year 1 loss.\n5. **Classify the fire.** The inventory was intact at December 31, so the February 20 fire is a nonrecognized event. Bear discloses it if material and does not touch Year 1 amounts. It is an inventory loss in any case, so it never belongs in the liability.\n6. **Answer.** The liability is $160,000.\n\nOn the exam, a question that asks for a balance often lists the adjustment ($60,000) as a choice. Check whether you were asked for the change or the ending amount.",
+      "followups": [
+        "What journal entry records the $60,000 increase?",
+        "What if the lawsuit had settled for $70,000?",
+        "Does the fire belong in Bear's subsequent events note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00808.mcq-explain-choices": 1,
+    "MCQ-AUD-00808.mcq-concept": 1,
+    "MCQ-AUD-00808.mcq-steps": 1
+  }
+}

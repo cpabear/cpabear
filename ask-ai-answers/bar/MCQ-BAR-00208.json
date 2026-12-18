@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00208",
+  "hash": "96f2466b3c85",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00208.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $520,000. Interest on a variable-rate loan should follow the expected path of its benchmark rate. With SOFR expected to average 4.5% in Year 2, the loan's rate is 4.5% + 2% = 6.5%, and 6.5% × $8,000,000 = $520,000.\n\n**$360,000.** This applies the expected SOFR of 4.5% but leaves out the spread: 4.5% × $8,000,000. The loan carries interest at SOFR plus 2%.\n\n**$400,000.** This adds the 2% spread to the 3% expected inflation: 5% × $8,000,000. Inflation tests projected cost increases; interest on a SOFR loan is tested against the expected SOFR.\n\n**$520,000.** This is the answer. The projection's $420,000 understates interest expense by $100,000, so the analyst should find the assumption behind it, such as an outdated rate, and correct it.\n\n**$560,000.** This uses today's SOFR of 5.0%: (5.0% + 2%) × $8,000,000 = 7% × $8,000,000. The projection should reflect the rate expected over Year 2, 4.5%, not the rate today.",
+      "followups": [
+        "What if the loan carried a fixed 6% rate?",
+        "Which index would test projected wage increases?",
+        "What if the balance fell to $6,000,000 at midyear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00208.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the use of outside indices to check a projection. Each index answers one question, and each assumption should be tested against the index that fits it:\n\n| Index or benchmark | Question it answers |\n|---|---|\n| GDP growth rate | Is the projected revenue growth reasonable given expected economic conditions? |\n| Consumer Price Index (CPI) | Are projected cost increases consistent with expected inflation? |\n| Industry revenue growth | Is the company projected to gain or lose market share? |\n| Prime rate or SOFR | Are projected interest costs consistent with expected borrowing rates? |\n\nKodiak's loan is priced at SOFR plus 2%, so its interest expense is tested against SOFR. Two features of the stem matter. The rate is variable, so the expected average for Year 2, 4.5%, is the rate to use, not today's 5.0%. And the spread stays at 2%, so the loan's expected rate is 4.5% + 2% = 6.5%.\n\nInterest = 6.5% × $8,000,000 = $520,000.\n\nThe projection shows $420,000, which is $100,000 too low. A projection that departs from the indices needs an explanation, and here the analyst should find the assumption behind the $420,000, such as an outdated rate, and correct it. The inflation forecast tests cost increases and plays no part. See [Analyzing Forecasts and Projections](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#analyzing-forecasts-and-projections).",
+      "followups": [
+        "How does GDP growth test a revenue projection?",
+        "What if SOFR were expected to average 5.5%?",
+        "Why test a variable rate against expected rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00208.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the right benchmark.** The loan is priced off SOFR, so test interest against SOFR, not inflation.\n2. **Use the expected rate, not today's.** SOFR is expected to average 4.5% in Year 2.\n3. **Add the spread.** 4.5% + 2% = 6.5%.\n4. **Compute interest.** 6.5% × $8,000,000 = $520,000.\n5. **Compare with the projection.** $520,000 - $420,000 = $100,000 understated.\n\nThe answer is $520,000.\n\nOn the exam, a variable-rate loan's projected interest uses the benchmark rate expected over the period plus the loan's spread. Today's rate is a distractor unless the question says rates will stay where they are.",
+      "followups": [
+        "How should the analyst fix the $100,000 difference?",
+        "What if the spread were 3% instead?",
+        "Would the prime rate work for this test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00208.mcq-explain-choices": 1,
+    "MCQ-BAR-00208.mcq-concept": 1,
+    "MCQ-BAR-00208.mcq-steps": 1
+  }
+}

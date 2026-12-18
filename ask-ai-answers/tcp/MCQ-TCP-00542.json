@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00542",
+  "hash": "9def6041978b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00542.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. State X weights sales, property, and payroll equally, so a 30-point drop in the property factor lowers State X's share by 30 ÷ 3 = 10 points. That moves 10% × $3,000,000 = $300,000 of income out of State X, and the tax saved is 8% × $300,000 = $24,000.\n\n**$0.** This applies a single sales factor, under which moving property out of a state does not change its share. State X uses an equally weighted three-factor formula, so property is one-third of the formula.\n\n**$24,000.** This is the answer. State X's share falls from (40% + 70% + 50%) ÷ 3 = 53.33% to (40% + 40% + 50%) ÷ 3 = 43.33%. State Y has no income tax, so the $300,000 that leaves State X is not taxed elsewhere.\n\n**$72,000.** This applies the full 30-point drop in the property factor to all the income: 30% × $3,000,000 × 8% = $72,000. Property is only one of three equal factors, so State X's share falls by a third of that.\n\n**$300,000.** This is the income that moves out of State X's tax base, not the tax on it. The saving is State X's 8% rate times that income.",
+      "followups": [
+        "What if State X used a single sales factor?",
+        "What is Bear's State X tax before and after the move?",
+        "Would moving sales out of State X save more?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00542.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an apportionment formula decides whether moving property or people out of a state saves tax.\n\nIn plain English, a multistate corporation's income is divided among states by a formula, and each state taxes its share. If the formula counts property, moving property out of a state shrinks that state's share. If it counts only sales, where the property sits does not matter.\n\nThe rule: under an equally weighted three-factor formula, a state's share is (sales factor + property factor + payroll factor) ÷ 3. Each factor counts for one-third, so a change in one factor moves the share by one-third as much. Under a single sales factor, only sales count.\n\n| State X | Sales | Property | Payroll | Share |\n|---|---:|---:|---:|---:|\n| Before the move | 40% | 70% | 50% | 53.33% |\n| After the move | 40% | 40% | 50% | 43.33% |\n\nThe 10-point drop moves 10% × $3,000,000 = $300,000 of income out of State X. State Y does not tax it, so Bear saves 8% × $300,000 = $24,000 a year. In a single sales factor state, the same move would save nothing, which is why location planning starts with each state's formula. See [Apportionment](/tcp/entity-tax-planning/tax-planning-for-c-corporations#apportionment).",
+      "followups": [
+        "Which factor matters in a single sales factor state?",
+        "How do throwback rules affect the sales factor?",
+        "What other strategies lower a corporation's state income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00542.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute State X's share before the move.** (40% + 70% + 50%) ÷ 3 = 160% ÷ 3 = 53.33%.\n2. **Compute the share after the move.** (40% + 40% + 50%) ÷ 3 = 130% ÷ 3 = 43.33%.\n3. **Find the drop.** 53.33% - 43.33% = 10 points. As a shortcut, the 30-point property drop ÷ 3.\n4. **Convert the drop to income.** 10% × $3,000,000 = $300,000 leaves State X. State Y has no income tax, so no other state picks it up.\n5. **Apply State X's rate.** 8% × $300,000 = $24,000.\n\nAnswer: $24,000 a year. As a check, State X's tax falls from 8% × $3,000,000 × 160% ÷ 3 = $128,000 to 8% × $3,000,000 × 130% ÷ 3 = $104,000.\n\nIn a three-factor state, divide the change in any one factor by 3 before multiplying by income.",
+      "followups": [
+        "How much would moving all State X payroll save?",
+        "Does the move change anything in State Y?",
+        "What if the move cut the property factor to 10%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00542.mcq-explain-choices": 1,
+    "MCQ-TCP-00542.mcq-concept": 1,
+    "MCQ-TCP-00542.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01850",
+  "hash": "e9da49ddcd97",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01850.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a zero-based budget. Budgets differ in how they organize spending, and the type that makes every program justify all of its funding from zero each cycle is the zero-based budget.\n\n**Line-item (object of expenditure) budget.** A line-item budget appropriates by type of spending: salaries, supplies, equipment. It controls what the money buys. Nothing about it requires a program to justify its whole funding level from zero, so it does not describe Grizzly's new rule.\n\n**Performance budget.** A performance budget ties spending to outputs, such as the cost per inspection. It asks what a program produces for its money, but it does not wipe the slate clean each cycle. The mistake here is confusing \"justify the funding\" with \"measure the results.\"\n\n**Capital budget.** A capital budget authorizes long-term projects such as buildings and roads, often for the life of the project. Grizzly's change is about how departments fund their programs each year, which is the operating budget, not the capital budget.\n\n**Zero-based budget.** This is the answer. Departments may no longer start from their prior-year funding and ask only for increases. Every program starts from zero and must justify all of its funding, as if it were new.\n\nThe legal level of budgetary control, the department, does not point to any type. It sets the level at which spending may not exceed appropriations without legislative approval, and it works the same way under any of these budgets.\n\n| Budget | Organizes spending by |\n|---|---|\n| Line-item | Type of spending (salaries, supplies) |\n| Performance or program | Outputs or goals |\n| Zero-based | Funding justified from zero each cycle |",
+      "followups": [
+        "Which budget does a government record in its ledger?",
+        "When is a flexible budget the better choice?",
+        "What is the legal level of budgetary control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01850.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the types of budgets governments use, sorted by how they organize spending.\n\n**The idea.** A budget can describe spending in different ways. Some list what the money buys, some tie it to what the money produces, and one makes every program argue for its funding from scratch each time. Recognizing a budget type from a short description is a recall skill the blueprint tests.\n\n**The rule.** The chapter describes budgets along several dimensions. By what is covered: operating or capital. By period: annual, biennial, or project-length. By response to activity: fixed or flexible. By how spending is organized:\n\n- A **line-item (object of expenditure)** budget appropriates by type of spending, such as salaries and supplies.\n- **Performance** and **program** budgets tie spending to outputs or goals.\n- A **zero-based** budget makes every program justify its funding from zero each cycle.\n\n**Applied here.** Grizzly's departments can no longer carry forward their prior-year funding and ask only for increases. Every program must justify all of its requested funding each cycle, as if it were new. That is a zero-based budget. The county's legal level of budgetary control is a separate idea: it marks the level at which spending may not exceed appropriations without the board's approval, whatever type of budget the county uses.\n\nThe chapter's table of budget types is in [Types of Budgets](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#types-of-budgets).",
+      "followups": [
+        "What is a project-length budget used for?",
+        "Why do governmental funds use fixed budgets?",
+        "Do proprietary funds record their budgets in the ledger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01850.mcq-explain-choices": 1,
+    "MCQ-BAR-01850.mcq-concept": 1
+  }
+}

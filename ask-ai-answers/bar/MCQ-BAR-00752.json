@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00752",
+  "hash": "b8c5c5ec8b11",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00752.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to keep the building and record a $3,000,000 financial liability. The 25-year leaseback covers 25 ÷ 30 = 83% of the building's remaining economic life, a major part of it, so it is a finance lease, and a finance leaseback means the transfer is not a sale.\n\n**Keep the building and record a $3,000,000 financial liability.** This is the answer. Because Grizzly keeps control through the finance leaseback, Kodiak has not obtained control under ASC 606. Grizzly leaves the building on its books, keeps depreciating it, and records the cash received as a financial liability, like a loan.\n\n**Derecognize the building, recognize a $1,000,000 gain, and record a finance lease.** These pieces contradict each other. A finance leaseback is exactly what prevents a sale, so there is no derecognition and no gain. Grizzly accounts for the cash as a borrowing.\n\n**Derecognize the building, recognize a $1,000,000 gain, and record an operating lease.** This classifies the leaseback by the present value test alone. At 85% of fair value, that test is not met, but the lease-term test is: 83% of the remaining life is a major part of it (75% or more is the benchmark). One criterion is enough to make the leaseback a finance lease.\n\n**Derecognize the building and defer the $1,000,000 gain over the lease term.** Deferring the gain over the leaseback was the treatment under the superseded lease standard. Under ASC 842, a qualifying sale recognizes the full gain at once, and this transfer does not qualify at all.\n\nTitle passing to Kodiak and the absence of a repurchase option do not save the sale. Either a finance leaseback or a disqualifying option is enough to block it.",
+      "followups": [
+        "How does Grizzly account for its payments to Kodiak?",
+        "What if the leaseback ran only 15 years?",
+        "How does Kodiak record the $3,000,000 it paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00752.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a sale and leaseback fails as a sale.\n\nThe idea: a seller that leases the asset back for most of its life has not really let go of it. It still uses the building for nearly all of its remaining life, so the \"sale\" is in substance a loan secured by the building, and the \"rent\" is loan repayment.\n\nThe rule: a sale and leaseback is a sale only if the buyer-lessor obtains control of the asset under ASC 606. A leaseback that is a finance lease for the seller-lessee means control has not passed. In a failed sale and leaseback, the seller-lessee keeps the asset on its books, keeps depreciating it, and records the cash received as a financial liability. Its \"lease\" payments are split between interest expense and repayment, like payments on a loan.\n\n| Leaseback test | Grizzly | Met? |\n|---|---|---|\n| Lease term | 25 ÷ 30 = 83% of remaining life | Yes |\n| Present value | 85% of fair value | No |\n\nOne criterion met makes the leaseback a finance lease, so the transfer fails:\n\n```journal\nJan 1, Year 1\nDr. Cash[a] 3,000,000\nCr. Financial Liability[l] 3,000,000\n```\n\nNo gain is recognized. See [When the Transfer Is Not a Sale](/bar/technical-accounting-combinations-and-reporting/leases#when-the-transfer-is-not-a-sale).",
+      "followups": [
+        "What expense does Grizzly report on the building in Year 1?",
+        "Does Kodiak record the building even though it holds title?",
+        "What if the leaseback were operating but the option price fixed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00752.mcq-explain-choices": 1,
+    "MCQ-BAR-00752.mcq-concept": 1,
+    "MCQ-BAR-00752.mcq-remember": 1
+  }
+}

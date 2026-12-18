@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01110",
+  "hash": "0a128e2ec99e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01110.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000 of gain and a $90,000 stock basis. Under §351, a shareholder who receives cash along with stock recognizes gain up to the cash received, and the stock basis reflects both the gain and the cash.\n\n**$0; $70,000.** This subtracts the cash from Riley's basis but treats the exchange as fully tax-free. Section 351 defers gain only on the stock received; cash or other boot triggers gain, here the lesser of the $60,000 realized or the $20,000 received.\n\n**$0; $90,000.** This ignores the cash altogether, as if Riley had received only stock. It lands on the right basis by coincidence, but Riley does recognize $20,000 of gain.\n\n**$20,000; $70,000.** This recognizes the gain but forgets to add it to basis. Stock basis is the property's basis, plus gain recognized, less boot received: $90,000 + $20,000 - $20,000.\n\n**$20,000; $90,000.** This is the answer. Riley realizes $150,000 - $90,000 = $60,000 of gain and recognizes $20,000, the cash she received. Her stock basis is $90,000 + $20,000 - $20,000 = $90,000.\n\n| Item | Amount |\n|---|---:|\n| Received ($130,000 of stock + $20,000 of cash) | $150,000 |\n| Basis of the land | 90,000 |\n| Gain realized | 60,000 |\n| Gain recognized (the boot) | 20,000 |\n| Stock basis ($90,000 + $20,000 - $20,000) | $90,000 |\n\nGrizzly's basis in the land is $90,000 + $20,000 = $110,000. The other $40,000 of gain stays in the land, and because an S corporation has no rule like §704(c), it will pass through to both shareholders by ownership when Grizzly sells.",
+      "followups": [
+        "What would Grizzly's gain be on selling the land for $150,000?",
+        "What if the land were subject to a $100,000 mortgage?",
+        "How would a partnership allocate the later gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01110.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how §351 treats a contribution of property to an S corporation when the shareholder also receives cash. The idea: §351 lets owners move property into a corporation they control without tax, because they have only changed the form of their investment. Cash taken out at the same time is different: to that extent, the shareholder has cashed in.\n\nThe rules:\n\n- **Control.** The transferors must own at least 80% of the stock immediately after the exchange.\n- **Boot.** Gain is recognized to the extent of cash or other boot received, but never more than the gain realized. No loss is recognized.\n- **Basis.** Stock basis is the basis of the property contributed, plus gain recognized, less boot received. The corporation's basis is the shareholder's basis plus the gain recognized.\n\nApplied to Riley: she and Morgan own all the stock, so §351 applies. She realizes $60,000 of gain and recognizes $20,000, the cash. Her stock basis is $90,000, and Grizzly's basis in the land is $110,000. The S corporation twist is what happens next: the $40,000 of deferred gain stays in the land, and when Grizzly sells it, the gain passes through to Riley and Morgan by ownership, not to Riley alone.\n\nThe chapter explains the planning points in [Contributing Property](/tcp/entity-tax-planning/tax-planning-for-s-corporations#contributing-property).",
+      "followups": [
+        "Why does Morgan share the land's deferred gain?",
+        "What if Riley contributed loss property instead?",
+        "What if Riley received 85% of the stock alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01110.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check control.** Riley and Morgan together own 100% of the stock afterward, so §351 applies.\n2. **Find the gain realized.** $130,000 of stock + $20,000 of cash = $150,000 received, less the land's $90,000 basis = $60,000.\n3. **Find the gain recognized.** The lesser of the $60,000 realized or the $20,000 of boot: $20,000.\n4. **Find Riley's stock basis.** $90,000 + $20,000 of gain - $20,000 of cash = $90,000.\n5. **Note Grizzly's basis.** $90,000 + $20,000 = $110,000.\n\nRiley recognizes $20,000, and her stock basis is $90,000. On the exam, write the basis formula out: property basis, plus gain, minus boot.",
+      "followups": [
+        "How would $10,000 of boot change the answer?",
+        "What is Morgan's basis in her stock?",
+        "What if Riley's realized gain were only $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01110.mcq-explain-choices": 1,
+    "MCQ-TCP-01110.mcq-concept": 1,
+    "MCQ-TCP-01110.mcq-steps": 1
+  }
+}

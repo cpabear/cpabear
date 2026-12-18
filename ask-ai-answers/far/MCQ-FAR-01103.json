@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01103",
+  "hash": "5778ab705870",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01103.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is loss history adjusted for current conditions and forecasts. Under CECL, the allowance covers lifetime expected credit losses, estimated from historical loss experience adjusted for current conditions and reasonable and supportable forecasts.\n\n**Loss history adjusted for current conditions and forecasts.** This is the answer. Bear starts with what it has lost on similar receivables in the past, then adjusts for what is different now and for what it reasonably expects over the receivables' lives. That gives an allowance for expected losses from the day each receivable is recognized.\n\n**Loss history alone.** History is the starting point, not the whole estimate. If customers are weaker today, or the outlook has changed, unadjusted history would misstate the losses Bear expects. Only an entity that elects the practical expedient for current receivables may skip the forecast, and even then it must adjust for current conditions. Bear has not elected it.\n\n**Losses on specific accounts that have become probable.** This is the incurred loss model that CECL replaced. It waits for evidence that a particular account will not be paid, which pushes the expense past the period of the sale.\n\n**Losses expected on accounts already past due.** CECL does not wait for a missed due date. It covers every receivable, including current accounts, from the day it is recognized, because even current accounts carry some expected loss.\n\nThe three wrong choices share a flaw: each either waits for something to go wrong or ignores what Bear knows now. CECL looks ahead.",
+      "followups": [
+        "How does an aging schedule fit into CECL?",
+        "What does the practical expedient for current receivables change?",
+        "Why is the direct write-off method not acceptable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01103.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the inputs to the current expected credit loss (CECL) model.\n\nThe idea: a company that sells on credit knows some customers will not pay. CECL asks it to record that expected loss up front, in the period of the sale, rather than waiting for a specific account to go bad. To estimate a loss that has not happened yet, the company looks at the past, the present, and the near future.\n\nThe rule: under ASC 326, an entity records an allowance for the lifetime expected credit losses on its receivables, starting the day they are recognized. The estimate draws on historical loss experience, adjusted for current conditions and reasonable and supportable forecasts. The direct write-off method, which records expense only when an account proves uncollectible, is not acceptable when credit losses are material. An optional practical expedient for current receivables lets an entity assume that conditions at the balance sheet date do not change, which removes the forecast but not the adjustment for current conditions.\n\nApplied to Bear: it has not elected the expedient, so it starts from its loss history and adjusts it for both current conditions and reasonable and supportable forecasts. Waiting until losses are probable, or looking only at past-due accounts, would delay the expense beyond the period of the sale.\n\nSee [The Allowance for Credit Losses (CECL)](/far/assets/cash-and-receivables#the-allowance-for-credit-losses-cecl).",
+      "followups": [
+        "How do aging schedules use different loss rates?",
+        "When is a receivable evaluated on its own?",
+        "What does the practical expedient change for private companies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01103.mcq-explain-choices": 1,
+    "MCQ-FAR-01103.mcq-concept": 1,
+    "MCQ-FAR-01103.mcq-remember": 1
+  }
+}

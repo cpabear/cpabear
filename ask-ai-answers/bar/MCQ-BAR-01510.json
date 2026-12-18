@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01510",
+  "hash": "9389c80d58f1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01510.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. A January credit memo against a December invoice signals a possible December error, but December revenue changes only if the documents show a condition that existed at year-end.\n\n**$90,000.** Two credit memos reflect year-end conditions. The $40,000 of goods shipped to a customer that had not ordered them never had a contract, so that December revenue is reversed. The $50,000 price reduction was promised when the customer placed its December order, so the transaction price was $50,000 lower all along. $40,000 + $50,000 = $90,000.\n\n**$120,000.** This also adjusts for the $30,000 of standard returns. Grizzly already records revenue net of its estimate of returns under its normal policy, and these returns fell within that estimate. Taking them out again would count them twice.\n\n**$160,000.** This also adjusts for the $70,000 of damaged goods. The damage happened in January in the customer's own warehouse, after the customer had control. A problem that first arose after year-end does not change December revenue.\n\n**$190,000.** This treats every January credit memo as a December error. The report of credit memos is only the starting point; each memo is traced to its documents before deciding whether December revenue was wrong.\n\n| Credit memo | Condition at year-end? | Adjust Year 1? |\n|---|---|---|\n| Unordered goods, $40,000 | Yes, no contract | Yes |\n| Promised price reduction, $50,000 | Yes, the price was lower | Yes |\n| Damaged in January, $70,000 | No | No |\n| Standard returns, $30,000 | Already estimated | No |",
+      "followups": [
+        "What if a side letter allowed returns of unsold goods?",
+        "How does cutoff testing differ from a credit memo review?",
+        "What if the price reduction were first offered in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01510.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to use a report of credit memos issued after year-end to find December revenue errors.\n\nThe idea: some of the best evidence about December sales arrives in January. When customers get credits soon after year-end against late-December invoices, some of that revenue may never have been earned, or may have been recorded at too high a price. But a credit memo is only a signal: what matters is why it was issued.\n\nThe rule: the correction depends on what the documents show about conditions at year-end. If the customer never ordered the goods, there was no contract, and the December revenue is reversed. If a price reduction was promised at the time of sale, the transaction price was lower, so the revenue is reduced. If a side agreement gave a right of return, revenue is recognized only for goods not expected to be returned. Returns under the seller's normal policy that its year-end estimate already covered need no further adjustment, and a credit for a problem that first arose in January does not change December revenue.\n\nApplied to Grizzly: the $40,000 of unordered goods and the $50,000 price reduction promised with the December order both reflect conditions at year-end, so Year 1 revenue is overstated by $90,000. The $70,000 credit for damage in the customer's warehouse in January and the $30,000 of standard returns within the estimate need no adjustment.\n\nSee [Reading Credit Memos After Year-End](/bar/technical-accounting-assets-and-revenue/revenue-recognition#reading-credit-memos-after-year-end).",
+      "followups": [
+        "What if Grizzly could not estimate returns under a side letter?",
+        "How would these errors affect days sales outstanding?",
+        "Why is the January damage not a December error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01510.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Trace each credit memo to its cause.** Ask whether the cause existed on December 31.\n2. **Unordered goods, $40,000.** No order means no contract, so the December revenue is reversed. Adjust.\n3. **Promised price reduction, $50,000.** The lower price was agreed when the order was placed, so the sale was recorded too high. Adjust.\n4. **January damage, $70,000.** The problem arose after delivery and after year-end. No adjustment.\n5. **Standard returns, $30,000.** Already covered by the year-end estimate. No adjustment.\n6. **Add the adjustments.** $40,000 + $50,000 = $90,000.\n\nYear 1 revenue is overstated by $90,000. On the exam, sort each credit memo into \"existed at year-end\" or \"arose later\" before you add anything.",
+      "followups": [
+        "How would Grizzly correct the unordered shipment?",
+        "How does a side letter change the correction?",
+        "Which dashboard ratio might these errors have raised?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01510.mcq-explain-choices": 1,
+    "MCQ-BAR-01510.mcq-concept": 1,
+    "MCQ-BAR-01510.mcq-steps": 1
+  }
+}

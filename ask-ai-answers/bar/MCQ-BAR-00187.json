@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00187",
+  "hash": "cbb877819c68",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00187.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $362,000. May's collections draw on three months of sales: 50% × $400,000 = $200,000 from May, 30% × $360,000 = $108,000 from April, and 18% × $300,000 = $54,000 from March.\n\n**$308,000.** This leaves out the 18% of March sales collected in May, the second month after the sale: $200,000 + $108,000 = $308,000. With a two-month lag, each month's collections come from three months of sales.\n\n**$354,800.** This reverses the lags: 30% × $300,000 = $90,000 from March and 18% × $360,000 = $64,800 from April, plus $200,000 from May. The 30% applies to the month just before May, April, and the 18% to the month two back, March.\n\n**$362,000.** This is the answer: $200,000 + $108,000 + $54,000 = $362,000.\n\n**$368,000.** This collects 20% of March sales, $60,000, by folding in the 2% that is never collected: $200,000 + $108,000 + $60,000. Uncollectible sales never appear as receipts in a cash budget.\n\nJune's $420,000 of sales is there to distract. June has not happened yet, so it contributes nothing to May's collections.",
+      "followups": [
+        "What would June's collections be?",
+        "Where does the uncollectible 2% show up in the budget?",
+        "How do collections feed the cash budget summary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00187.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the collection schedule, the first step of a cash budget. Sales recognized in one month are collected over that month and the next one or two, and the part never collected never becomes cash. So a month's cash receipts are a blend of several months' sales.\n\nThe rule: apply each collection percentage to the sales of the month it lags from, and leave the uncollectible share out entirely.\n\n| Source | Percentage | Sales | May collections |\n|---|--:|--:|--:|\n| May sales (month of sale) | 50% | $400,000 | $200,000 |\n| April sales (one month back) | 30% | 360,000 | 108,000 |\n| March sales (two months back) | 18% | 300,000 | 54,000 |\n| Total | | | $362,000 |\n\nThe 2% that is never collected appears in the budgeted income statement as bad debt expense, but never as a receipt. That is why the percentages that reach the cash budget add to 98%, not 100%. June's sales come later and play no part. The answer is $362,000. See [Worked Example: Bear Co. Cash Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#worked-example-bear-co-cash-budget).",
+      "followups": [
+        "Why don't the collection percentages add to 100%?",
+        "What if all sales were collected the following month?",
+        "How does this differ from the Bear Co. example?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00187.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Match each percentage to a month.** In May: 50% of May sales, 30% of April sales (one month back), and 18% of March sales (two months back).\n2. **Collect from May sales.** 50% × $400,000 = $200,000.\n3. **Collect from April sales.** 30% × $360,000 = $108,000.\n4. **Collect from March sales.** 18% × $300,000 = $54,000.\n5. **Add.** $200,000 + $108,000 + $54,000 = $362,000.\n6. **Leave out the rest.** The 2% never collected is not a receipt, and June's sales come after May.\n\nThe answer is $362,000.\n\nOn the exam, set the sales months across the top of a grid and put each month's collections in the column for the month they arrive. Then add down the column the question asks about.",
+      "followups": [
+        "What would April's collections be?",
+        "What if 5% of sales were never collected?",
+        "What if Kodiak also made some cash sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00187.mcq-explain-choices": 1,
+    "MCQ-BAR-00187.mcq-concept": 1,
+    "MCQ-BAR-00187.mcq-steps": 1
+  }
+}

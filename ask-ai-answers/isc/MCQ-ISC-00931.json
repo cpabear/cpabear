@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00931",
+  "hash": "57c0d101b0d3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00931.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is `WHERE Status <> 'Open' OR Amount <= 10000`. The invoices to leave out meet both tests at once, open and over $10,000, so every other invoice fails at least one of them, and failing either is enough to belong.\n\n**`Status <> 'Open' AND Amount <= 10000`.** This negates each test but keeps the `AND`, so an invoice must fail both tests to be kept. Only disputed invoice 5004 ($9,500) does. Paid invoice 5001 ($12,000) and the small open invoices 5006, 5007, and 5008 are wrongly left out.\n\n**`NOT Status = 'Open' AND Amount > 10000`.** `NOT` applies only to the test right after it, so this means invoices that are not open and are over $10,000. That is paid invoice 5001 alone.\n\n**`NOT (Status = 'Open' OR Amount > 10000)`.** The parentheses are in the right place, but the connector inside is wrong. This leaves out every open invoice and every invoice over $10,000, which again keeps only invoice 5004. The population to exclude is open and large, so the tests inside must be joined by `AND`.\n\n**`Status <> 'Open' OR Amount <= 10000`.** This is the answer. It is the same as `NOT (Status = 'Open' AND Amount > 10000)`, and it keeps invoices 5001, 5004, 5006, 5007, and 5008.\n\n| Invoice | Status | Amount | Kept? |\n|---:|---|---:|---|\n| 5001 | Paid | $12,000 | Yes |\n| 5002 | Open | $45,000 | No |\n| 5003 | Open | $18,000 | No |\n| 5004 | Disputed | $9,500 | Yes |\n| 5005 | Open | $30,000 | No |\n| 5006 | Open | $7,000 | Yes |\n| 5007 | Open | $4,000 | Yes |\n| 5008 | Open | $6,000 | Yes |",
+      "followups": [
+        "What does De Morgan's law say about NOT with OR?",
+        "Would NULL statuses change which invoices are kept?",
+        "Why does a list of <> joined by OR return everything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00931.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to write an exclusion that combines two conditions. The idea: to get \"everything except X\", describe X precisely, negate the whole of it, and let logic distribute the `NOT`.\n\nThe rule is De Morgan's law, which the chapter states as `NOT (A OR B)` means `NOT A AND NOT B`. Its twin works the same way: `NOT (A AND B)` means `NOT A OR NOT B`. Negating a condition flips each test and swaps `AND` for `OR`, or `OR` for `AND`. Two more points from the chapter matter. `NOT` binds more tightly than `AND`, so it applies only to the test right after it unless parentheses widen it. And NULLs would break the reconciliation: an open invoice with a missing amount would fail both tests, so it would land in neither population. The question rules that out.\n\nApplied here, the other team's population is `Status = 'Open' AND Amount > 10000`: invoices 5002, 5003, and 5005. Everything else is:\n\n```sql\nWHERE NOT (Status = 'Open' AND Amount > 10000)\n-- the same rows as\nWHERE Status <> 'Open' OR Amount <= 10000\n```\n\nThat keeps 5001, 5004, 5006, 5007, and 5008. A quick check confirms it: the other team's 3 invoices plus these 5 make all 8, with none in both.\n\nSee [Excluding Several Values](/isc/data-management/sql-queries#excluding-several-values) for the chapter's version with `NOT IN`.",
+      "followups": [
+        "When is NOT IN the simplest way to exclude values?",
+        "What if some invoices had a NULL amount?",
+        "How does NOT without parentheses change this query?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00931.mcq-explain-choices": 1,
+    "MCQ-ISC-00931.mcq-concept": 1
+  }
+}

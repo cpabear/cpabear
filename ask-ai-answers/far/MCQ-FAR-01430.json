@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01430",
+  "hash": "a9b224b6fa9c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01430.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.03. Buying inventory on account adds nothing to quick assets but adds a payable to current liabilities, so the quick ratio falls.\n\n**1.03.** Quick assets are cash, marketable securities, and net receivables: $90,000 + $60,000 + $150,000 = $300,000, unchanged by the purchase. Current liabilities rise from $250,000 to $290,000. $300,000 ÷ $290,000 = 1.03.\n\n**1.17.** This adds the $40,000 of new inventory to quick assets: $340,000 ÷ $290,000. Inventory is never a quick asset, because it must be sold, and often collected on, before it becomes cash.\n\n**1.20.** This is the ratio before the purchase, $300,000 ÷ $250,000. It reasons that inventory is excluded, so the purchase cannot matter. But the other side of the entry, the $40,000 account payable, is a current liability, and it enlarges the denominator.\n\n**1.86.** This is the current ratio after the purchase: current assets of $500,000 + $40,000 = $540,000, divided by $290,000. The current ratio counts inventory and prepaid expenses; the quick ratio keeps only the most liquid assets.\n\n| | Before | After |\n|---|---:|---:|\n| Quick assets | $300,000 | $300,000 |\n| Current assets | $500,000 | $540,000 |\n| Current liabilities | $250,000 | $290,000 |\n| Quick ratio | 1.20 | 1.03 |\n| Current ratio | 2.00 | 1.86 |\n\nBoth ratios fall here, because adding the same amount to both parts of a ratio above 1.0 pulls it toward 1.0.",
+      "followups": [
+        "What if Polar paid cash for the inventory instead?",
+        "Would selling inventory at cost change the quick ratio?",
+        "Why are prepaid expenses left out of quick assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01430.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the quick ratio, also called the acid-test ratio. It asks whether a company could pay its current liabilities from its most liquid assets alone, without selling inventory.\n\nThe rule: quick ratio = (cash + marketable securities + net accounts receivable) ÷ current liabilities. Inventory and prepaid expenses are left out of the numerator, but every current liability stays in the denominator.\n\nThat asymmetry is what this question turns on. When Polar buys $40,000 of inventory on account:\n\n- Inventory rises by $40,000, but inventory is not a quick asset, so quick assets stay at $300,000.\n- Accounts payable rises by $40,000, and payables are current liabilities, so the denominator grows to $290,000.\n\nThe quick ratio falls from $300,000 ÷ $250,000 = 1.20 to $300,000 ÷ $290,000 = 1.03. Polar's quick assets still cover its current liabilities, but with less room to spare. Any transaction that adds a current liability without adding a quick asset works the same way.\n\nThe chapter's section on the [Quick Ratio (Acid-Test Ratio)](/far/specialized-reporting/financial-ratio-analysis#quick-ratio-acid-test-ratio) explains why a ratio below 1.0 is a warning sign.",
+      "followups": [
+        "Which transactions raise the quick ratio but not the current ratio?",
+        "How does the quick ratio differ from the cash ratio?",
+        "What does a quick ratio below 1.0 tell creditors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01430.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find quick assets before the purchase.** $90,000 + $60,000 + $150,000 = $300,000. Inventory and prepaids are excluded.\n2. **Record the purchase.** Inventory rises $40,000, which is not a quick asset; accounts payable rises $40,000.\n3. **Update each part.** Quick assets stay at $300,000. Current liabilities become $250,000 + $40,000 = $290,000.\n4. **Divide.** $300,000 ÷ $290,000 = 1.03.\n\nThe quick ratio is 1.03. On the exam, trace both sides of the entry: ask whether each side touches a quick asset, another current asset, or a current liability.",
+      "followups": [
+        "What if Polar bought $100,000 of inventory on account?",
+        "How would collecting $50,000 of receivables affect it?",
+        "What was Polar's current ratio before the purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01430.mcq-explain-choices": 1,
+    "MCQ-FAR-01430.mcq-concept": 1,
+    "MCQ-FAR-01430.mcq-steps": 1
+  }
+}

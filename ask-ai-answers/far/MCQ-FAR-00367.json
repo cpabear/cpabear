@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00367",
+  "hash": "bb181c767c30",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00367.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. Grizzly accrues the $400,000 minimum of the range, and a probable recovery is recognized only up to the loss recognized.\n\n**$0.** This leaves out the recovery. The insurer's written acceptance makes it probable, so Grizzly recognizes it as a separate asset, neither ignored nor netted against the liability.\n\n**$400,000.** This is the answer. With no best estimate in the $400,000 to $1,000,000 range, Grizzly accrues the $400,000 minimum. The policy has no deductible, so the insurer would cover that whole loss, and the receivable equals the loss recognized: $400,000.\n\n**$700,000.** This is the midpoint of the range: ($400,000 + $1,000,000) / 2 = $700,000. With no best estimate, Grizzly accrues the minimum, not the midpoint, and the receivable cannot exceed the loss recognized.\n\n**$1,000,000.** This is what the insurer would pay if the loss reached the top of the range. Any recovery expected above the $400,000 loss recognized is a gain contingency, not an asset.\n\nThe $2,000,000 policy limit does not bind here; it would matter only if the recognized loss exceeded it. Grizzly reports the $400,000 liability and the $400,000 receivable gross, its net loss is $0, and it discloses a reasonably possible additional loss of up to $1,000,000 - $400,000 = $600,000.",
+      "followups": [
+        "What if counsel named $700,000 as the best estimate?",
+        "Why is a recovery above the loss a gain contingency?",
+        "What if the policy had a $100,000 deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00367.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Two rules combine in this question: how a range of loss is measured, and how much of a recovery can be recognized.\n\n**Measuring the loss.** When a probable loss comes as a range with no amount better than any other, the accrual is the minimum of the range, and the possible excess is disclosed.\n\n**Capping the recovery.** A probable recovery is a separate asset, but only up to the amount of the loss recognized. Anything expected above that amount is a gain contingency, and gain contingencies are not recognized until realized.\n\nThe cap follows the accrual. Because Grizzly accrues only $400,000, the receivable can be no more than $400,000, even though the insurer would pay more if the loss grew:\n\n| Item | Amount |\n|---|---|\n| Litigation liability (minimum of range) | $400,000 |\n| Insurance receivable (capped at loss recognized) | $400,000 |\n| Net loss | $0 |\n\n```journal\nDec 31, Year 1\nDr. Insurance receivable[a] 400,000\nCr. Litigation liability[l] 400,000\n```\n\nThe liability and receivable stay gross on the balance sheet. If the loss recognized later grows, the receivable can grow with it, up to the policy limit, as long as the recovery stays probable. That is why the receivable is $400,000. See [Insurance and Other Recoveries](/far/liabilities/contingencies-and-commitments#insurance-and-other-recoveries).",
+      "followups": [
+        "What if the insurer had not accepted the claim yet?",
+        "Could the net loss ever be negative?",
+        "How would a settlement before issuance change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00367.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the liability.** The loss is probable, and the range is $400,000 to $1,000,000 with no best estimate, so accrue the minimum: $400,000.\n2. **Decide whether to recognize a recovery.** The insurer accepted coverage in writing before year-end, so recovery is probable.\n3. **Compute what the insurer covers.** There is no deductible, so the insurer covers the whole recognized loss: $400,000.\n4. **Apply the caps.** The receivable cannot exceed the $400,000 loss recognized, and $400,000 is well under the $2,000,000 policy limit. Receivable: $400,000.\n5. **Treat the rest as a gain contingency.** If the loss reaches $1,000,000, the insurer would pay more, but any recovery above the loss recognized is not recorded now.\n6. **Answer.** Insurance receivable: $400,000, reported separately from the $400,000 liability.\n\nThe net loss is $400,000 - $400,000 = $0, and Grizzly discloses up to $600,000 of reasonably possible additional loss. On the exam, size the receivable from the liability actually recorded, never from the top of the range.",
+      "followups": [
+        "What if the policy limit were only $300,000?",
+        "What does Grizzly disclose about the possible extra loss?",
+        "What if counsel later raised the estimate to $600,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00367.mcq-explain-choices": 1,
+    "MCQ-FAR-00367.mcq-concept": 1,
+    "MCQ-FAR-00367.mcq-steps": 1
+  }
+}

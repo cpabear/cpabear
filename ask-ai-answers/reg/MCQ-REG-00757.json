@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00757",
+  "hash": "5c715f98fa3f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00757.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. The 2017 NOL is deducted first and in full, $50,000, leaving $350,000. The 2021 NOL is then limited to 80% of that remaining amount: 80% × $350,000 = $280,000. Taxable income is $400,000 - $50,000 - $280,000 = $70,000.\n\n**$0.** This deducts both NOLs without limit. Only NOLs that arose before 2018 are deductible up to 100% of taxable income. The 2021 NOL is limited to 80%.\n\n**$30,000.** This deducts the 2017 NOL in full but figures the 80% limit on the whole $400,000: $400,000 - $50,000 - (80% × $400,000) = $30,000. The limit for newer NOLs is 80% of taxable income after the older NOLs are deducted, not before.\n\n**$70,000.** This is the answer. The NOL deduction is $50,000 + $280,000 = $330,000, and $500,000 - $280,000 = $220,000 of the 2021 NOL carries forward indefinitely.\n\n**$80,000.** This puts both NOLs under one 80% limit: $400,000 - (80% × $400,000) = $80,000. The 2017 NOL is deductible in full, outside the 80% limit, so the total deduction can be larger than 80% of taxable income.",
+      "followups": [
+        "What if the 2017 NOL were $150,000?",
+        "How long can the 2017 NOL still be carried forward?",
+        "What happens to the $220,000 left over?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00757.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a corporation uses NOLs from before 2018 together with NOLs from after 2017.\n\nAn NOL from a tax year beginning before 2018 can be carried forward 20 years and offsets up to 100% of taxable income. An NOL from after 2017 carries forward indefinitely but offsets only 80% of taxable income. A corporation can hold both kinds at once, and the order matters:\n\n1. Deduct the pre-2018 NOLs first, in full, up to taxable income.\n2. Then deduct the post-2017 NOLs, limited to 80% of the taxable income that remains after step 1.\n\nSo the year's NOL deduction is the pre-2018 NOLs plus the lesser of the post-2017 NOLs and 80% of the remaining taxable income.\n\n| Step | Amount |\n|---|---:|\n| Taxable income before NOLs | $400,000 |\n| 2017 NOL, deducted in full | (50,000) |\n| Remaining taxable income | 350,000 |\n| 2021 NOL: 80% × $350,000 (less than the $500,000 available) | (280,000) |\n| Taxable income | $70,000 |\n\nKodiak deducts $330,000 in all, more than 80% of $400,000, because the older NOL sits outside the limit. The remaining $220,000 of the 2021 NOL carries forward indefinitely. See [Using NOLs from before 2018 and after 2017](/reg/taxation-of-entities/c-corporation#using-nols-from-before-2018-and-after-2017).",
+      "followups": [
+        "Why are the older NOLs deducted first?",
+        "Can either NOL be carried back to an earlier year?",
+        "What if Kodiak had only the 2021 NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00757.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the NOLs by era.** The 2017 NOL is pre-2018 (no 80% limit). The 2021 NOL is post-2017 (80% limit).\n2. **Deduct the pre-2018 NOL in full.** $400,000 - $50,000 = $350,000.\n3. **Compute the 80% limit on what remains.** 80% × $350,000 = $280,000.\n4. **Compare with the 2021 NOL available.** $500,000 is more than $280,000, so deduct $280,000.\n5. **Compute taxable income.** $350,000 - $280,000 = $70,000.\n6. **Track the carryforward.** $500,000 - $280,000 = $220,000 of the 2021 NOL carries forward indefinitely. The 2017 NOL is used up.\n\nOn the exam, apply the 80% to taxable income after the older NOLs, never to the starting figure. Applying it to the whole $400,000 is the most common mistake.",
+      "followups": [
+        "What if taxable income before NOLs were $100,000?",
+        "What is Kodiak's tax on $70,000?",
+        "What if the 2021 NOL were only $200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00757.mcq-explain-choices": 1,
+    "MCQ-REG-00757.mcq-concept": 1,
+    "MCQ-REG-00757.mcq-steps": 1
+  }
+}

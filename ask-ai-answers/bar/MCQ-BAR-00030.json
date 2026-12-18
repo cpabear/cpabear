@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00030",
+  "hash": "8b37e617e1e1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00030.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3.00x. A covenant is measured on the loan agreement's definition, and Grizzly's agreement allows only the four add-backs in the name: interest, taxes, depreciation, and amortization.\n\n**2.70x.** This divides by adjusted EBITDA. Adding the restructuring charges and stock-based compensation to EBITDA gives $900,000 + $60,000 + $40,000 = $1,000,000, and $2,700,000 ÷ $1,000,000 = 2.70x. Management may present that figure, but the agreement allows no other adjustments, so both items stay in as expenses.\n\n**3.00x.** This is the answer. EBITDA under the agreement is $500,000 + $80,000 + $160,000 + $120,000 + $40,000 = $900,000, and $2,700,000 ÷ $900,000 = 3.00x. That is inside the 3.25 limit.\n\n**3.65x.** This divides by EBIT: $500,000 + $80,000 + $160,000 = $740,000, and $2,700,000 ÷ $740,000 = 3.65x. It adds back interest and taxes but forgets depreciation and amortization, the \"DA\" in EBITDA.\n\n**5.40x.** This divides debt by net income: $2,700,000 ÷ $500,000 = 5.40x. It makes none of the add-backs.\n\nThe restructuring charges and stock-based compensation are in the table to tempt an adjusted EBITDA computation. They matter only for the 2.70x figure, which would overstate how much room Grizzly has under its covenant: on the agreement's terms, the ratio could rise only from 3.00x to 3.25x before Grizzly breaches it.",
+      "followups": [
+        "How much could debt grow before Grizzly breaches 3.25x?",
+        "What is Grizzly's EBITDA-to-interest coverage ratio?",
+        "Why would a lender refuse to add back stock compensation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00030.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two ideas from the chapter: how EBITDA is built, and why the definition behind a covenant matters more than the figure management presents.\n\nEBITDA starts from net income and adds back interest, income taxes, depreciation, and amortization. Adjusted EBITDA goes further and removes items management considers unrepresentative, such as restructuring charges and stock-based compensation. Neither has a GAAP definition, so each loan agreement writes its own. Lenders use debt-to-EBITDA as a leverage limit, and the ratio is computed on the agreement's terms, whatever the company reports elsewhere.\n\n| Measure | Grizzly's amount | Debt ÷ measure |\n|---|---:|---:|\n| EBITDA (the agreement's definition) | $900,000 | 3.00x |\n| Adjusted EBITDA (adds back restructuring and stock-based compensation) | $1,000,000 | 2.70x |\n\nGrizzly's agreement adds back nothing beyond the four items in the name, so the restructuring charges and stock-based compensation remain expenses. The ratio is $2,700,000 ÷ $900,000 = 3.00x, which meets the 3.25 limit. The adjusted figure would make Grizzly look further from the limit than it is, which is why the chapter says to check which definition the loan agreement uses. See [Adjusted EBITDA](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#adjusted-ebitda).",
+      "followups": [
+        "Is stock-based compensation really a recurring cost?",
+        "How does net leverage differ from this ratio?",
+        "What does an EBITDA-to-interest covenant measure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00030.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the definition.** The agreement defines EBITDA as net income plus interest, income taxes, depreciation, and amortization, with no other adjustments.\n2. **Build EBITDA.** $500,000 + $80,000 + $160,000 + $120,000 + $40,000 = $900,000.\n3. **Leave the other items alone.** Net income is after all of the expenses listed, so the $60,000 of restructuring charges and $40,000 of stock-based compensation are already deducted. The agreement does not add them back, so they stay deducted.\n4. **Compute the ratio.** $2,700,000 ÷ $900,000 = 3.00x.\n5. **Compare with the limit.** 3.00x is below 3.25, so Grizzly meets the covenant.\n\nThe answer is 3.00x.\n\nOn the exam, when a question spells out a definition, use exactly that definition. Extra items in the table, like the restructuring charges here, are often there to lead you to adjusted EBITDA.",
+      "followups": [
+        "What would the ratio be on adjusted EBITDA?",
+        "How much could EBITDA fall before Grizzly breaches the limit?",
+        "Would subtracting cash change the ratio here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00030.mcq-explain-choices": 1,
+    "MCQ-BAR-00030.mcq-concept": 1,
+    "MCQ-BAR-00030.mcq-steps": 1
+  }
+}

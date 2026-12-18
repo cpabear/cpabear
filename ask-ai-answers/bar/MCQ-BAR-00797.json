@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00797",
+  "hash": "b4795162c42b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00797.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Material warranty costs on a new product with no claims history.\" A critical accounting estimate must be an estimate that involves a significant level of uncertainty and that has had, or is reasonably likely to have, a material effect. Only the warranty costs meet both parts.\n\n**Useful lives of office furniture, an immaterial share of its assets.** Useful lives are estimates, but this one is immaterial. A critical accounting estimate must also have had, or be reasonably likely to have, a material effect.\n\n**Fair value of equity securities, taken from quoted market prices.** A fair value read from quoted prices in an active market involves little estimation uncertainty. The amount may be large, but there is little judgment behind it.\n\n**Its choice of the FIFO method, applied consistently for years.** Choosing FIFO is an accounting policy, not an estimate. Critical accounting estimates are estimates that involve a significant level of uncertainty, so a policy choice does not qualify, however consistently it is applied.\n\n**Material warranty costs on a new product with no claims history.** This is the answer. With no claims history, Grizzly has little evidence of how many units will fail or what repairs will cost, so the estimate is highly uncertain, and it is material. Grizzly's MD&A explains why the estimate is uncertain and how sensitive it is to its assumptions.",
+      "followups": [
+        "What must MD&A say about a critical accounting estimate?",
+        "Could the furniture estimate become critical if material?",
+        "What else does MD&A cover besides critical estimates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00797.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes an accounting estimate \"critical\" for MD&A under Regulation S-K Item 303.\n\nThe idea: MD&A shows the company through the eyes of management, with emphasis on uncertainties that could affect the future. Some numbers in the financial statements rest on judgment about things not yet known, and readers need to know where that judgment could swing the results.\n\nThe rule: a critical accounting estimate involves a significant level of estimation uncertainty and has had or is reasonably likely to have a material effect on financial condition or results of operations. MD&A explains why each one is uncertain and how sensitive it is. Both conditions must hold, and the item must be an estimate in the first place.\n\n| Item | Condition it fails | Critical? |\n|---|---|---|\n| Useful lives of immaterial office furniture | Material effect | No |\n| Equity securities at quoted market prices | Significant uncertainty | No |\n| Choice of FIFO | Not an estimate at all | No |\n| Warranty costs on a new product with no claims history | None | Yes |\n\nOnly the warranty estimate passes every condition, which is why it is the critical accounting estimate Grizzly should discuss. See [MD&A (Item 303)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#mda-item-303).",
+      "followups": [
+        "Why don't quoted market prices make an estimate critical?",
+        "What does MD&A emphasize about the future?",
+        "What are the three parts of MD&A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00797.mcq-explain-choices": 1,
+    "MCQ-BAR-00797.mcq-concept": 1,
+    "MCQ-BAR-00797.mcq-remember": 1
+  }
+}

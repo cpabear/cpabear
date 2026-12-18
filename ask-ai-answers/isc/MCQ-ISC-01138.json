@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01138",
+  "hash": "106041f9f5f5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01138.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Inspect customer contracts and Polar's support website.\" CC2.3 expects Polar to tell its external users how to report failures, incidents, concerns, and complaints, and the most direct evidence of what customers are told is the material addressed to them.\n\n**Inspect the employee handbook and training materials.** These tell Polar's personnel how to report, which is internal communication under CC2.2. They say nothing about what customers are told.\n\n**Trace a sample of help desk tickets to resolution.** Tracing is a useful procedure, but it answers a different question: whether reports that arrived reached the right people and were resolved. It does not show how customers learn where and how to report.\n\n**Observe the security team triaging an incident alert.** Triage is part of incident response, which follows once a report or alert arrives. It does not address communication with customers.\n\n**Inspect customer contracts and Polar's support website.** This is the answer. Contracts, with any contractual notification procedures, and the support pages are where Polar tells customers where and how to report, so inspecting them addresses the communication CC2.3 expects.\n\n| Question | Procedure |\n|---|---|\n| Are customers told how to report? | Inspect contracts and the website |\n| Are personnel told how to report? | Inspect policies, the handbook, and training materials |\n| How are reports received and tracked? | Inquire of and observe the staff who receive them |\n| Do reports reach the right people and get resolved? | Trace a sample of reports to resolution |\n\nThe counts of 1,850 customers and 240 employees do not affect the choice of procedure.",
+      "followups": [
+        "What reporting mechanisms might Polar use besides a help desk?",
+        "What does CC2.2 expect for internal communication?",
+        "Why do reporting mechanisms matter for incident response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01138.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the procedures a service auditor performs to understand how a service organization tells people to report system failures, incidents, concerns, and complaints.\n\nThe idea: a service organization learns about many problems only because someone tells it. That works only if personnel and customers know where and how to report, and if reports then reach the right people.\n\nThe rule: the common criteria on communication expect the service organization to tell its personnel (CC2.2) and its external users (CC2.3) how to report system failures, incidents, concerns, and other complaints. Mechanisms include a service desk or support portal, a security incident reporting channel, an ethics or whistleblower hotline, contractual notification procedures, and published policies and notices. To understand them, the service auditor inspects policies, training materials, customer contracts, and the website; asks personnel and examines how reports are received and tracked; and traces a sample of reported issues to see that they reached the right people and were resolved.\n\nApplied here: the matter is how Polar tells customers to report, which is external communication under CC2.3. The documents that speak to customers, their contracts and Polar's support website, answer it most directly. The handbook and training address personnel, while tracing tickets and observing triage address what happens after a report arrives.\n\nSee [Reporting Mechanisms for Failures, Incidents, Concerns, and Complaints](/isc/soc-engagements/planning-and-performing-soc-engagements#reporting-mechanisms-for-failures-incidents-concerns-and-complaints) in the chapter.",
+      "followups": [
+        "What is a separate communication line?",
+        "Which procedure shows reports were actually resolved?",
+        "How do contractual notification procedures work in both directions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01138.mcq-explain-choices": 1,
+    "MCQ-ISC-01138.mcq-concept": 1
+  }
+}

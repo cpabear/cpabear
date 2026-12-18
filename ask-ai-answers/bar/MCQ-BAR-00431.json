@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00431",
+  "hash": "e9ef028e0302",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00431.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,120,000. Modified duration is 6.3 ÷ 1.05 = 6.0, so a 0.5-point fall in rates raises the value by about 6.0 × 0.005 × $4,000,000 = $120,000, and $4,000,000 + $120,000 = $4,120,000.\n\n**$3,880,000.** This moves the value the wrong way: $4,000,000 - $120,000. Bond prices move inversely to interest rates, so a fall in rates raises the portfolio's value.\n\n**$4,020,000.** This raises the value by the rate change alone: 0.005 × $4,000,000 = $20,000. Duration is the multiplier that turns a change in rates into a change in price. A modified duration of 6.0 means about a 6% change in value for each 1-point change in rates.\n\n**$4,120,000.** This is the answer. Half a point times a modified duration of 6.0 is about a 3% rise in value, and $4,000,000 × 3% = $120,000.\n\n**$4,126,000.** This uses the Macaulay duration of 6.3 directly: 6.3 × 0.005 × $4,000,000 = $126,000. The price change formula uses modified duration, which is the Macaulay duration divided by one plus the yield. When a question gives a Macaulay duration and a yield, convert first.\n\nThe $180,000 of annual interest is there to distract. The estimate depends only on the duration, the change in rates, and the portfolio's value.",
+      "followups": [
+        "What if rates rose by 0.5 point instead?",
+        "Why do bond prices move opposite to interest rates?",
+        "How could Kodiak reduce this interest rate risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00431.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests interest rate risk and how duration measures it.\n\nThe idea: a bond's payments are fixed. When market rates fall, new bonds pay less, so existing bonds with their higher fixed payments become worth more; when rates rise, the reverse happens. Bond prices move inversely to interest rates, and duration measures how strongly.\n\nThe rule: approximate price change = -duration × change in interest rate × bond price. Duration is the weighted-average time to receive a bond's cash flows. Strictly, the formula uses **modified duration**, which is that weighted-average time (the Macaulay duration) divided by one plus the bond's yield.\n\nKodiak's portfolio:\n\n| Step | Computation | Result |\n|---|---|---:|\n| Modified duration | 6.3 ÷ (1 + 0.05) | 6.0 |\n| Price change | -6.0 × (-0.005) × $4,000,000 | +$120,000 |\n| New value | $4,000,000 + $120,000 | $4,120,000 |\n\nThe two negative signs matter: rates fell, so the change in rate is negative, and the price change comes out positive. That is why the answer is $4,120,000, above the starting value.\n\nDuration gives an estimate, not an exact price. The longer the duration, the larger the change in value for a given change in rates. An entity can reduce that risk by shifting to shorter-maturity bonds or by hedging with derivatives such as interest rate swaps. See [Interest Rate Risk](/bar/business-analysis-prospective/economic-and-market-influences#interest-rate-risk).",
+      "followups": [
+        "What makes one bond's duration longer than another's?",
+        "Why divide Macaulay duration by one plus the yield?",
+        "Is the duration estimate exact for large rate changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00431.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Convert to modified duration.** 6.3 ÷ (1 + 0.05) = 6.3 ÷ 1.05 = 6.0.\n2. **Write the rate change as a decimal.** A fall of 0.5 percentage point is -0.005.\n3. **Apply the formula.** -6.0 × (-0.005) × $4,000,000 = +$120,000.\n4. **Find the new value.** $4,000,000 + $120,000 = $4,120,000.\n5. **Check the direction.** Rates fell, so the value should rise, and it does.\n6. **Set aside the interest.** The $180,000 a year of coupons does not enter the estimate.\n\nThe answer is $4,120,000.\n\nOn the exam, check the direction before you pick a choice: a distractor often carries the right amount with the wrong sign, here $3,880,000.",
+      "followups": [
+        "What if the duration given were already modified?",
+        "What would a 1-point fall in rates do?",
+        "How does the chapter's $2,000,000 portfolio example compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00431.mcq-explain-choices": 1,
+    "MCQ-BAR-00431.mcq-concept": 1,
+    "MCQ-BAR-00431.mcq-steps": 1
+  }
+}

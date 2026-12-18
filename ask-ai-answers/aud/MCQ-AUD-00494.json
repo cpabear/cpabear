@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00494",
+  "hash": "7fb70066a3bf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00494.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a sample of the monthly reconciliations, from across the year. The population for a test of controls is the set of times the control operates, and the controller's review operates once a month.\n\n**A sample of the monthly reconciliations, from across the year.** This is the answer. The control is periodic, so its population is the twelve monthly reconciliations and their reviews. Drawing the sample from across the year gives evidence that the review operated throughout the period of reliance. For each month selected, the auditor looks past the controller's initials: a sign-off shows the reconciliation was looked at, not that the review worked. So the auditor inspects how the reconciling items were investigated and resolved.\n\n**A sample of the checks and transfers that cleared the bank during the year.** Individual transactions are the population for a control applied to each transaction, such as an approval. This review is applied once a month to the reconciliation as a whole, not to each check. The 3,000 monthly transactions are there to distract: they describe the cash activity, not how often the control operates.\n\n**The December reconciliation only, since it supports the year-end balance.** Testing December gives evidence about one month, and mainly about the year-end cash balance, which is a substantive purpose. The auditor relies on the review for the whole year, so it needs evidence that the control operated throughout that period, not at one point.\n\n**A sample of the reconciling items on the year-end bank reconciliation.** Testing the reconciling items, such as outstanding checks and deposits in transit, is a substantive test of the cash balance. It does not show whether the controller's monthly review operated during the year.",
+      "followups": [
+        "Why aren't the controller's initials enough evidence?",
+        "What if the controller's initials were missing for one month?",
+        "How does the auditor test a review's precision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00494.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor defines the population when it tests a control.\n\nIn plain English, the auditor samples the occasions when the control did its job. To evaluate operating effectiveness, the auditor looks at how the control was applied at relevant times during the period, how consistently, by whom, and by what means. That means matching the sample to how often the control operates:\n\n| How the control operates | What the auditor samples |\n|---|---|\n| On every transaction, such as an approval | Transactions |\n| Periodically, such as a monthly reconciliation and its review | Periods |\n\nTwo more rules shape the test. First, a control relied on over a period must be tested at relevant times throughout that period, so the sample comes from across the year. Second, the controller's review is a review control, and initials alone do not show that a review would catch a misstatement. The auditor inspects how the reviewer followed up and resolved the items the review turned up.\n\nFor Cub Entertainment, the controller reviews one bank reconciliation a month and the auditor relies on that review for the whole year. The population is the twelve monthly reconciliations, not the roughly 3,000 checks and transfers that clear each month. A December-only test covers one month, and testing year-end reconciling items is substantive work on the cash balance. So the auditor selects a sample of monthly reconciliations from across the year and examines how the reconciling items in each were resolved. See [Evaluating Operating Effectiveness and Deviations](/aud/audit-evidence-and-procedures/tests-of-controls#evaluating-operating-effectiveness-and-deviations).",
+      "followups": [
+        "What counts as a deviation in this monthly review?",
+        "Could a dual-purpose test cover the reconciliation and cash?",
+        "How do deviations affect the assessed control risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00494.mcq-explain-choices": 2,
+    "MCQ-AUD-00494.mcq-concept": 2,
+    "MCQ-AUD-00494.mcq-remember": 2
+  }
+}

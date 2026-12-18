@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00785",
+  "hash": "20364b808f22",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00785.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Capital projects fund.\" Each governmental fund type is defined by what its resources may be used for, and this grant may be used only to build a capital facility.\n\n**Capital projects fund.** This is the answer. A capital projects fund reports resources restricted, committed, or assigned to capital outlays, such as acquiring or constructing capital facilities. A state grant that may be spent only to build a new branch library is restricted to exactly that.\n\n**General fund.** The general fund reports all resources that are not required to be reported in another fund. This grant has a specific home, because it is restricted to a capital project, so it does not fall to the general fund.\n\n**Private-purpose trust fund.** A private-purpose trust fund is a fiduciary fund that holds trust arrangements benefiting individuals, private organizations, or other governments. The library will be Bear City's own facility, so the grant is the city's resource, not something held for others. A restriction the grantor imposes does not turn a grant into a trust.\n\n**Special revenue fund.** A special revenue fund reports specific revenue sources restricted or committed to a purpose other than debt service or capital projects. Building a library is a capital project, which the definition carves out. Running the library once it is built is the kind of purpose a special revenue fund could serve.",
+      "followups": [
+        "What if the grant paid for the library's operations?",
+        "Where would the library building appear once finished?",
+        "Does the capital projects fund depreciate the library?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00785.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a government sorts resources among its governmental funds. The governmental fund types, GRaSPP, are defined by what their resources may be spent on:\n\n| Fund | Resources used for |\n|---|---|\n| General Fund | Everything not required to be reported in another fund |\n| Special Revenue Fund | Specific revenue sources restricted or committed to a purpose other than debt service or capital projects |\n| Debt Service Fund | Principal and interest on general long-term debt |\n| Capital Projects Fund | Capital outlays, such as acquiring or constructing capital facilities |\n| Permanent Fund | Programs supported by earnings only, with the principal kept intact |\n\nTo place a resource, ask what it may be spent on. The answer points to one fund, and the General Fund takes only what has no other home. The special revenue fund's definition leaves out debt service and capital projects on purpose, because each of those has a fund of its own.\n\nBear City's $2,000,000 grant may be spent only to build a new branch library, a capital facility for the city's own use. That is a capital outlay, so the grant goes in a capital projects fund. It stays a governmental fund resource, not a fiduciary one, because the library serves the city's own program. The fund reports the construction costs as expenditures; the finished building appears as a capital asset only in the government-wide statements. See [Governmental Funds (GRaSPP)](/far/specialized-reporting/governmental-accounting#governmental-funds-graspp).",
+      "followups": [
+        "How is a permanent fund different from a special revenue fund?",
+        "Which fund reports bonds issued to build the library?",
+        "What if the grant could be spent on any city purpose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00785.mcq-explain-choices": 1,
+    "MCQ-FAR-00785.mcq-concept": 1,
+    "MCQ-FAR-00785.mcq-remember": 1
+  }
+}

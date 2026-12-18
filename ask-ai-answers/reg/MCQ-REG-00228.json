@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00228",
+  "hash": "b5e5cc3edc6f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00228.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a contract was formed, and free installation is part of it only if Polar agrees. Under UCC §2-207, Ann's definite acceptance formed a contract even though it added a term, and because Ann is not a merchant, the added term is only a proposal.\n\n**No contract was formed, because Ann's reply did not match the offer.** This is the common law mirror image rule, which the UCC rejects. A definite and timely expression of acceptance is an acceptance even if it adds terms, unless it is expressly conditioned on the offeror's agreement to them. Ann wrote \"I accept your offer\" and made nothing conditional.\n\n**A contract was formed, and it includes free installation unless Polar objects.** This is the rule between merchants, where an added term becomes part of the contract unless an exception applies, such as the offeror's objection within a reasonable time. Ann is buying a refrigerator for her home, so she is not a merchant, and that rule does not apply.\n\n**A contract was formed, and it includes free installation because Polar is a merchant.** One merchant is not enough. The rule that brings added terms into the contract applies only when both parties are merchants.\n\n**A contract was formed, and free installation is part of it only if Polar agrees.** This is the answer. When either party is not a merchant, additional terms are proposals that become part of the contract only if the offeror agrees. The contract is for the refrigerator at $1,800 on Polar's terms, and Polar's silence is not agreement.",
+      "followups": [
+        "What if Ann were an appliance retailer buying for resale?",
+        "What makes an acceptance expressly conditional on new terms?",
+        "Would free delivery materially alter a contract between merchants?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00228.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the UCC's answer to an acceptance that adds terms, sometimes called the battle of the forms.\n\nAt common law, the mirror image rule says an acceptance must match the offer exactly, and any change makes the reply a counteroffer. Article 2 rejects that rule. Under UCC §2-207, a definite and timely expression of acceptance is an acceptance even if it adds or changes terms, unless it is expressly conditioned on the offeror's agreement to them. So a contract forms. The only question left is what happens to the new term, and that depends on who the parties are:\n\n| Parties | What happens to the additional term |\n|---|---|\n| Both merchants | It becomes part of the contract unless the offer limits acceptance to its terms, it materially alters the contract, or the offeror objects within a reasonable time |\n| Either party not a merchant | It is only a proposal, and it becomes part of the contract only if the offeror agrees |\n\nPolar is an appliance dealer, so it is a merchant. Ann is buying a refrigerator for her home, so she is not. Her reply, \"I accept your offer,\" is a definite acceptance, so a contract for $1,800 was formed. Because one party is not a merchant, her demand for free delivery and installation is a proposal, and Polar has not agreed to it. Silence is not agreement.\n\nThat is why the contract was formed and free installation is part of it only if Polar agrees. See [Acceptance and the Battle of the Forms](/reg/business-law/sales-article-of-the-ucc#acceptance-and-the-battle-of-the-forms).",
+      "followups": [
+        "Which new terms count as material alterations?",
+        "How does the mirror image rule treat Ann's reply?",
+        "What if Polar's offer limited acceptance to its terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00228.mcq-explain-choices": 1,
+    "MCQ-REG-00228.mcq-concept": 1,
+    "MCQ-REG-00228.mcq-remember": 1
+  }
+}

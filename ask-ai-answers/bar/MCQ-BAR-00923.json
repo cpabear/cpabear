@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00923",
+  "hash": "1131d1d99e1a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00923.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,250,000: additions of $11,900,000 less deductions of $4,650,000.\n\n**$4,550,000.** This leaves out the $2,700,000 increase in the fair value of investments: $7,250,000 - $2,700,000 = $4,550,000. Investments are reported at fair value, and the change is part of net investment income, an addition.\n\n**$6,650,000.** This leaves out the $600,000 of employer contributions still receivable: $7,250,000 - $600,000 = $6,650,000. Fiduciary funds use the accrual basis, so contributions legally due by year-end are additions even before they are received.\n\n**$7,250,000.** This is the answer. Additions are contributions of $5,000,000 + $2,400,000 = $7,400,000 plus net investment income of $1,800,000 + $2,700,000 = $4,500,000, for $11,900,000. Deductions are benefits of $4,100,000, refunds of $300,000, and administrative expenses of $250,000, for $4,650,000. The net increase is $11,900,000 - $4,650,000 = $7,250,000.\n\n**$7,500,000.** This leaves out the $250,000 of administrative expenses: $7,250,000 + $250,000 = $7,500,000. Administrative costs paid from the plan are deductions, like benefits and refunds.\n\nThe county's $12,000,000 net pension liability is there to distract. It is Grizzly County's obligation as employer, reported in its own government-wide statements, not in the pension trust fund.",
+      "followups": [
+        "What entry records the $600,000 still receivable?",
+        "Where does the plan report its net pension liability?",
+        "How would investment manager fees change additions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00923.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a pension trust fund builds its statement of changes in fiduciary net position.\n\nThe idea: a fiduciary fund's operating statement uses its own words. Inflows are **additions**, not revenues, and outflows are **deductions**, not expenses, because the resources belong to the beneficiaries. The statement ends with the net increase or decrease in fiduciary net position, which is added to beginning net position to reach ending net position.\n\nTwo rules decide what goes in:\n\n- **Accrual basis.** Contributions legally due by year-end are additions, received or not.\n- **Fair value.** The change in the fair value of investments is part of net investment income, an addition.\n\nFor Grizzly County's pension trust fund:\n\n| | Amount |\n|---|--:|\n| Employer contributions | $5,000,000 |\n| Member contributions | 2,400,000 |\n| Interest and dividends | 1,800,000 |\n| Net increase in fair value of investments | 2,700,000 |\n| Total additions | $11,900,000 |\n| Benefit payments | $4,100,000 |\n| Refunds of contributions | 300,000 |\n| Administrative expenses | 250,000 |\n| Total deductions | $4,650,000 |\n| Net increase in fiduciary net position | $7,250,000 |\n\nThe county's $12,000,000 net pension liability does not appear. The plan's statements show what the plan owns and owes now; the employer reports the net pension liability in its own statements. See [Statement of Changes in Fiduciary Net Position](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#statement-of-changes-in-fiduciary-net-position).",
+      "followups": [
+        "How does this statement tie to fiduciary net position?",
+        "What if investments had fallen in value instead?",
+        "Where does the employer report its pension expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00923.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the contributions.** Employer $5,000,000 (including the $600,000 still receivable, which counts under the accrual basis) + member $2,400,000 = $7,400,000.\n2. **Total net investment income.** Interest and dividends $1,800,000 + net increase in fair value $2,700,000 = $4,500,000.\n3. **Total the additions.** $7,400,000 + $4,500,000 = $11,900,000.\n4. **Total the deductions.** Benefit payments $4,100,000 + refunds $300,000 + administrative expenses $250,000 = $4,650,000.\n5. **Subtract.** $11,900,000 - $4,650,000 = $7,250,000.\n6. **Set aside the employer's figure.** The $12,000,000 net pension liability belongs to Grizzly County as employer, not to the plan's statements.\n\nThe answer is $7,250,000.\n\nOn the exam, sort every line into addition, deduction, or neither before adding anything. Each wrong choice here leaves out one item.",
+      "followups": [
+        "What would ending net position be if it began at $60,000,000?",
+        "Would unpaid June benefits still count as deductions?",
+        "How is the fair value increase recorded in a journal entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00923.mcq-explain-choices": 1,
+    "MCQ-BAR-00923.mcq-concept": 1,
+    "MCQ-BAR-00923.mcq-steps": 1
+  }
+}

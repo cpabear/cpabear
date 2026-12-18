@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00580",
+  "hash": "60650b22bc4a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00580.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. The net-lease rent, the interest, and the dividends are passive, $160,000 in all, while the equipment rents are active but still count in gross receipts. Twenty-five percent of $400,000 is $100,000, and $160,000 exceeds it by $60,000.\n\n**$0.** This treats both kinds of rent as active. The equipment rents are active because Panda's employees deliver, maintain, and repair the equipment, which are significant services. The warehouse is net-leased to a tenant who handles everything, so Panda provides no significant services and bears no substantial costs. Its $100,000 of rent is passive. With it, passive investment income is $160,000, well over $100,000.\n\n**$20,000.** This subtracts the $40,000 of warehouse expenses: ($160,000 - $40,000) - $100,000 = $20,000. The 25% test compares gross passive investment income with gross receipts. Directly connected expenses matter only when the §1375 tax is figured on net passive income.\n\n**$60,000.** This is the answer. Gross receipts are $100,000 + $240,000 + $30,000 + $30,000 = $400,000, and 25% is $100,000. Passive investment income is $100,000 + $30,000 + $30,000 = $160,000, which exceeds the limit by $60,000.\n\n**$120,000.** This removes the equipment rents from gross receipts as well as from passive investment income: gross receipts of $160,000, a limit of $40,000, and an excess of $120,000. Active rents are not passive investment income, but they are still gross receipts, so they help twice: out of the numerator, in the denominator.\n\nThe $40,000 of warehouse expenses is there to distract; it plays no part in the 25% test.",
+      "followups": [
+        "What is Panda's §1375 tax base for 2026?",
+        "What makes rental services significant?",
+        "What if Panda's employees also maintained the warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00580.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts in the 25% passive investment income test, which decides whether an S corporation with accumulated E&P owes the §1375 tax and, after three years, loses its election.\n\nIn plain English, the test compares passive receipts with all receipts. Rent sounds passive, but rent from a real rental business is treated as active. The regulations ask whether the corporation provides **significant services** or incurs **substantial costs** in renting the property. Employees who deliver, maintain, and repair rented equipment meet that test. A net lease, where the tenant runs and maintains the building, does not.\n\nTwo rules shape the test:\n\n- Active rents are left out of passive investment income but **stay in gross receipts**.\n- The test uses **gross** amounts. Expenses enter only later, in computing net passive income for the §1375 tax.\n\n| Panda's receipts | Gross receipts | Passive investment income |\n|---|---:|---:|\n| Warehouse rent, net lease | $100,000 | $100,000 |\n| Equipment rent, active | 240,000 | 0 |\n| Interest | 30,000 | 30,000 |\n| Dividends | 30,000 | 30,000 |\n| Total | $400,000 | $160,000 |\n\nTwenty-five percent of $400,000 is $100,000, so Panda is $60,000 over. Panda owes the §1375 tax for 2026, and three such years in a row with AE&P would end its election. See [What Counts in the Passive Income Test](/tcp/entity-tax-planning/tax-planning-for-s-corporations#what-counts-in-the-passive-income-test).",
+      "followups": [
+        "Does a capital gain count in gross receipts?",
+        "How does the §1375 tax use the warehouse expenses?",
+        "How could Panda stop the test from mattering?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00580.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each rent.** Equipment rent: Panda's employees provide significant services, so it is active. Warehouse rent: a net lease with no significant services or substantial costs, so it is passive.\n2. **Total gross receipts.** Every receipt counts, active rents included: $100,000 + $240,000 + $30,000 + $30,000 = $400,000.\n3. **Compute the 25% limit.** 25% × $400,000 = $100,000.\n4. **Total passive investment income.** Warehouse rent $100,000 + interest $30,000 + dividends $30,000 = $160,000.\n5. **Ignore the expenses.** The 25% test uses gross amounts, so the $40,000 of warehouse expenses does not enter it.\n6. **Compute the excess.** $160,000 - $100,000 = $60,000.\n\nAnswer: $60,000.\n\nTreat active rents as a two-way help: take them out of passive income, and keep them in gross receipts.",
+      "followups": [
+        "What if the warehouse rent were active too?",
+        "What if interest and dividends were only $5,000 each?",
+        "Would net-leased equipment produce passive rent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00580.mcq-explain-choices": 1,
+    "MCQ-TCP-00580.mcq-concept": 1,
+    "MCQ-TCP-00580.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01415",
+  "hash": "4de8ad1d2234",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01415.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a weakness-opportunity (WO) strategy. Bear uses an external opportunity, fast-growing online sales, to overcome an internal weakness, its lack of online selling experience.\n\n**A weakness-opportunity (WO) strategy.** This is the answer. Bear buys the skill it lacks so that it can sell into a growing market. That pairs a weakness with an opportunity, like Sloth Security's plan to partner with an experienced government contractor to gain the procurement know-how it lacks.\n\n**A strength-opportunity (SO) strategy.** This would build on something Bear already does well, such as using its loyal customers to launch an online store. The acquisition fills a gap rather than building on a strength, so the opportunity is paired with a weakness.\n\n**A strength-threat (ST) strategy.** The threat in Bear's analysis is the new import tariffs, and acquiring an online retailer does nothing about them. An ST strategy would use a strength, such as Bear's efficient factories, to absorb the higher material cost.\n\n**A weakness-threat (WT) strategy.** WT strategies are defensive: retrenching, partnering, or exiting where a weakness meets a threat. Growing online sales are external and favorable, an opportunity, so they cannot be the threat in this pairing.\n\n| | Opportunities | Threats |\n|---|---|---|\n| Strengths | SO: use strengths to pursue opportunities | ST: use strengths to counter threats |\n| Weaknesses | WO: use opportunities to overcome weaknesses | WT: limit weaknesses and avoid threats |",
+      "followups": [
+        "What would an SO strategy look like for Bear?",
+        "Why are WT strategies called defensive?",
+        "How do I tell a strength from an opportunity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01415.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a TOWS matrix turns a SWOT analysis into strategy options.\n\nThe idea: a SWOT analysis describes the situation. Strengths and weaknesses are internal, describing the entity itself; opportunities and threats are external, describing its environment. A list alone does not say what to do, so analysts pair internal factors with external ones in a TOWS matrix, which yields four kinds of strategy:\n\n- **SO:** use strengths to pursue opportunities\n- **ST:** use strengths to counter threats\n- **WO:** use opportunities to overcome weaknesses\n- **WT:** limit weaknesses and avoid threats\n\nThe rule for classifying a strategy: identify the internal factor and the external factor it uses. Together they name the cell.\n\nApplied to Bear: the internal factor the acquisition addresses is its lack of experience selling online, a weakness. The external factor it targets is the fast growth of online sales, an opportunity. So the strategy is WO. Bear's loyal customers and efficient factories (strengths) and the import tariffs (a threat) are part of its SWOT, but this strategy does not use them.\n\nThe chapter's [From SWOT to Strategy: The TOWS Matrix](/bar/business-analysis-prospective/risk-management#from-swot-to-strategy-the-tows-matrix) section shows one option in each cell for Sloth Security.",
+      "followups": [
+        "Which TOWS strategies are usually the most attractive?",
+        "Is a new competitor a weakness or a threat?",
+        "What WT option could Bear consider?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01415.mcq-explain-choices": 1,
+    "MCQ-BAR-01415.mcq-concept": 1
+  }
+}

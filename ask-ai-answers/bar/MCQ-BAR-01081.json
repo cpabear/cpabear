@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01081",
+  "hash": "f0403f4de7c8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01081.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,300,000. Under GASB 100, adding a component unit adjusts beginning balances of the current period, the error correction restates beginning net position, and the change in estimate is prospective: $50,000,000 + $2,000,000 + $300,000 = $52,300,000.\n\n**$50,300,000.** This reports the Building Authority's $2,000,000 of net position as an inflow of Year 2 rather than an adjustment: $50,000,000 + $300,000 = $50,300,000. A change to the financial reporting entity, such as a new blended component unit, adjusts beginning balances of the current period.\n\n**$52,000,000.** This corrects the omitted grant revenue in Year 2: $50,000,000 + $2,000,000 = $52,000,000. The revenue belonged to Year 1, when its eligibility requirements were met. Under GASB 100, error corrections are reported retroactively, by restating beginning net position.\n\n**$52,200,000.** This also applies the new estimate of uncollectible fines to prior years: $52,300,000 - $100,000 = $52,200,000. A change in accounting estimate is reported prospectively, in the current and future periods, so it does not touch beginning net position.\n\n**$52,300,000.** This is the answer. The notes reconcile the $50,000,000 previously reported to the $52,300,000 restated and adjusted amount, showing the $2,000,000 entity adjustment and the $300,000 error correction.",
+      "followups": [
+        "What does the notes' reconciliation look like here?",
+        "How will the new fines estimate affect Year 2?",
+        "Is this restatement shown for each reporting unit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01081.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 100 sorts accounting changes and error corrections, and which of them change beginning net position.\n\nThe idea: beginning net position should start Year 2 on the right footing. If last year's number was wrong, or the reporting entity now includes more than it did, the opening balance is fixed. If the government has simply learned something new about the future, the change runs through the current and later years instead.\n\nThe rule:\n\n| Change | How reported | Effect on beginning net position |\n|---|---|---|\n| Change in accounting principle | Retroactively | Restated |\n| Error correction | Retroactively | Restated |\n| Change to or within the financial reporting entity | Adjusts beginning balances of the current period | Adjusted |\n| Change in accounting estimate | Prospectively | None |\n\nThe notes include a tabular reconciliation of each beginning balance as previously reported, the adjustments, and the balance as restated. For Bear City's governmental activities:\n\n| | Amount |\n|---|--:|\n| Net position, December 31, Year 1, as previously reported | $50,000,000 |\n| Change to the financial reporting entity: Building Authority | 2,000,000 |\n| Error correction: omitted Year 1 grant revenue | 300,000 |\n| Net position, January 1, Year 2, as restated and adjusted | $52,300,000 |\n\nThe revised estimate of uncollectible fines is left out; it affects Year 2 and later revenue. See [Restating Beginning Net Position (GASB 100)](/bar/governmental-transactions-and-items/net-position-and-components#restating-beginning-net-position-gasb-100).",
+      "followups": [
+        "How do I tell an error from a change in estimate?",
+        "Would a change in accounting principle be handled like the error?",
+        "Where does the adjustment appear on the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01081.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each item.** The Building Authority joining as a blended component unit: a change to the financial reporting entity. The omitted Year 1 grant revenue: an error correction. The new uncollectible fines estimate: a change in accounting estimate.\n2. **Pick the treatment.** The entity change adjusts beginning balances of the current period. The error correction is retroactive. The estimate change is prospective.\n3. **Set the direction.** The authority brings $2,000,000 of net position. The omitted revenue understated Year 1 net position, so the correction adds $300,000.\n4. **Compute.** $50,000,000 + $2,000,000 + $300,000 = $52,300,000.\n5. **Leave out the estimate.** The $100,000 does not reduce beginning net position; the new estimate applies from Year 2 on.\n\nThe answer is $52,300,000.\n\nOn the exam, the word \"estimate\" is the signal to leave an item out of beginning net position, however the stem frames its effect on prior years.",
+      "followups": [
+        "What if the omitted revenue had been overstated instead?",
+        "Why isn't the estimate change applied to Year 1?",
+        "Does the authority's net position count as Year 2 revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01081.mcq-explain-choices": 1,
+    "MCQ-BAR-01081.mcq-concept": 1,
+    "MCQ-BAR-01081.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00542",
+  "hash": "c43da045afa5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00542.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,125. All four bill-and-hold criteria are met, so the customer controls the generator from December 1, and storage is a separate performance obligation. The $190,000 price is allocated in proportion to standalone selling prices, giving storage $9,500, earned evenly over four months.\n\n**$7,125.** This is the answer. Storage gets $190,000 × $10,000 ÷ $200,000 = $9,500, or $2,375 a month. One month had passed by December 31, so 3 × $2,375 = $7,125 is unearned.\n\n**$7,500.** This uses the storage's $10,000 standalone selling price: $10,000 × 3/4. The $190,000 price is $10,000 less than the $200,000 total of standalone selling prices, so the discount is shared and storage is allocated only $9,500.\n\n**$9,500.** This defers all of the storage revenue. Storage is a service satisfied over time, and December, one of its four months, had passed by year-end.\n\n**$190,000.** This defers the whole payment, as if no revenue could be recognized until the generator leaves Grizzly's warehouse. The customer asked for the arrangement, the generator is tagged and ready to ship, and Grizzly cannot redirect it, so the customer obtained control on December 1.\n\nThe generator's share, $190,000 × $190,000 ÷ $200,000 = $180,500, is revenue on December 1, Year 1.",
+      "followups": [
+        "How much revenue does Grizzly recognize in Year 1?",
+        "What if Grizzly could ship the generator elsewhere?",
+        "Why is storage a separate performance obligation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00542.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question links a bill-and-hold arrangement with the allocation of a discount.\n\n**Bill-and-hold.** A seller that holds goods usually still controls them. Revenue before delivery is allowed only if all four criteria are met: a substantive reason for the arrangement, the product separately identified as the customer's, the product ready for transfer, and the seller unable to use it or direct it elsewhere. Grizzly meets all four, so the customer controls the generator from December 1, Year 1, and Grizzly's promise to store it is a separate service.\n\n**Allocation.** The transaction price is allocated by relative standalone selling price. The standalone prices total $190,000 + $10,000 = $200,000 against a $190,000 price, and with nothing tying the $10,000 discount to one obligation, each gets 95% of its standalone price:\n\n| Obligation | Standalone selling price | Allocated | Pattern |\n|---|---:|---:|---|\n| Generator | $190,000 | $180,500 | Point in time, December 1 |\n| Storage | $10,000 | $9,500 | Over time, four months |\n\nStorage earns $9,500 ÷ 4 = $2,375 a month. The customer paid all $190,000 on December 1, so the three months not yet provided, $7,125, are a contract liability at December 31, Year 1. See [Bill-and-Hold Arrangements](/far/special-topics-and-transactions/revenue-recognition#bill-and-hold-arrangements).",
+      "followups": [
+        "What happens to the liability through March, Year 2?",
+        "Would the answer change if the customer paid later?",
+        "What makes the customer's reason substantive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00542.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the bill-and-hold criteria.** The customer asked for the arrangement (a substantive reason), the generator is tagged as the customer's, it is ready to ship, and Grizzly cannot redirect it. All four are met, so the customer controls the generator on December 1.\n2. **Identify the obligations.** The generator and four months of storage.\n3. **Find the allocation ratio.** Standalone selling prices total $190,000 + $10,000 = $200,000. Price over total: $190,000 ÷ $200,000 = 95%.\n4. **Allocate.** Generator: $190,000 × 95% = $180,500. Storage: $10,000 × 95% = $9,500.\n5. **Earn the storage.** $9,500 ÷ 4 = $2,375 a month. December is one month.\n6. **Compute the contract liability.** $9,500 - $2,375 = $7,125.\n\nYear 1 revenue is $180,500 + $2,375 = $182,875, and the $190,000 received less that revenue equals the $7,125 liability.\n\nOn the exam, a bill-and-hold with storage is two obligations. Allocate before you prorate.",
+      "followups": [
+        "What journal entry records the December 1 payment?",
+        "What if the price had been $200,000?",
+        "How much storage revenue falls in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00542.mcq-explain-choices": 1,
+    "MCQ-FAR-00542.mcq-concept": 1,
+    "MCQ-FAR-00542.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00292",
+  "hash": "8172f4a31802",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00292.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. A revised useful life is a change in estimate, so Bear spreads the carrying amount that remains over the revised remaining life, starting in Year 4.\n\n**$12,000.** This keeps the original amortization, $96,000 ÷ 8. Once Bear revises the life, amortization changes from the date of the revision.\n\n**$20,000.** This is the answer. Years 1 to 3 were amortized at $96,000 ÷ 8 = $12,000 a year, a total of $36,000, leaving $60,000 at January 1, Year 4. Spread over the 3 years that remain: $60,000 ÷ 3 = $20,000.\n\n**$28,000.** This applies the revised total life of 6 years (3 used plus 3 remaining) from the start and catches up in Year 4: $96,000 ÷ 6 = $16,000 for Year 4, plus $16,000 × 3 - $36,000 = $12,000 for the shortfall in Years 1 to 3. A change in estimate is applied prospectively, with no catch-up.\n\n**$32,000.** This spreads the original $96,000 cost over the 3 remaining years, ignoring the $36,000 already amortized. Only the remaining carrying amount is left to amortize.\n\nThe 15-year legal life does not matter here, because the useful life was shorter both before and after the revision. And the statement that the carrying amount is recoverable rules out an impairment loss, so nothing else changes the $60,000.",
+      "followups": [
+        "Why are Years 1 to 3 not restated?",
+        "Why doesn't the 15-year legal life matter?",
+        "What if the patent also failed the recoverability test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00292.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a change in an intangible's useful life is handled: as a change in accounting estimate, applied prospectively.\n\nThe idea: an estimate of useful life is a judgment made with the information available at the time. When new information arrives, such as Bear's decision to replace the process early, the earlier amortization was not wrong. It was the best estimate then. So Bear does not go back and fix it. It spreads what is left over the time that is left.\n\nThe rule: when the useful life changes, amortize the remaining carrying amount over the revised remaining useful life, starting in the period of the change. Earlier years are not restated, and there is no catch-up adjustment.\n\nFor Bear:\n\n- Original period: the shorter of the 15-year legal life and the 8-year useful life, so 8 years.\n- Amortization for Years 1 to 3: $96,000 ÷ 8 × 3 = $36,000.\n- Carrying amount at January 1, Year 4: $96,000 - $36,000 = $60,000.\n- Year 4 amortization: $60,000 ÷ 3 = $20,000.\n\nThe same approach works when a life gets longer: the remaining carrying amount is spread over more years. See [Finite-Lived Intangibles: Amortization](/far/assets/intangible-assets#finite-lived-intangibles-amortization).",
+      "followups": [
+        "What if the revised remaining life were 10 years?",
+        "Does a shorter life mean the patent is impaired?",
+        "How is Year 5 amortization computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00292.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the original amortization period.** Shorter of the 15-year legal life and the 8-year useful life: 8 years.\n2. **Compute the original annual amortization.** $96,000 ÷ 8 = $12,000.\n3. **Amortize to the date of the change.** Years 1, 2, and 3: $12,000 × 3 = $36,000.\n4. **Find the carrying amount at January 1, Year 4.** $96,000 - $36,000 = $60,000. It is recoverable, so there is no impairment to record first.\n5. **Spread it over the revised remaining life.** $60,000 ÷ 3 = $20,000 for Year 4, and the same for Years 5 and 6.\n\nOn the exam, a change in useful life never touches past years. Start from the carrying amount on the date of the change and divide by the years left.",
+      "followups": [
+        "What is the carrying amount at December 31, Year 5?",
+        "What journal entry records Year 4 amortization?",
+        "What if Bear credited the patent account directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00292.mcq-explain-choices": 1,
+    "MCQ-FAR-00292.mcq-concept": 1,
+    "MCQ-FAR-00292.mcq-steps": 1
+  }
+}

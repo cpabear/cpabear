@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01013",
+  "hash": "44c7f81b1970",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01013.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Net OPEB liability; yes.\" The trust qualifies, so its assets are subtracted, and because the contributions are actuarially determined, a schedule of employer contributions is RSI.\n\n**Net OPEB liability; no.** The liability is right, but the contribution schedule is missing. A plan administered through a qualifying trust has a schedule of employer contributions whenever an actuarially determined, statutory, or contractual contribution exists, and Bear City's contributions are actuarially determined.\n\n**Total OPEB liability; no.** This treats the plan as one without a qualifying trust. Bear City's trust has all three features: irrevocable contributions, assets dedicated to benefits, and protection from creditors. So its assets are plan fiduciary net position and are subtracted, and the city's contributions to it are compared with the actuarially determined amount.\n\n**Total OPEB liability; yes.** The contribution schedule is right, but the liability is not. The trust's assets reduce the total OPEB liability to a net OPEB liability.\n\n**Net OPEB liability; yes.** This is the answer. Bear City reports the net OPEB liability, the total OPEB liability less plan fiduciary net position, and presents a schedule of changes in the net OPEB liability and related ratios. Because the contributions are actuarially determined, it also presents a schedule comparing the actuarially determined contribution with what it actually contributed.",
+      "followups": [
+        "What if the council set contributions each year at will?",
+        "What if the trust's assets were open to creditors?",
+        "How does this compare with the pension schedules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01013.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how two facts, the kind of plan and the kind of contribution, decide an OPEB plan's RSI.\n\nThe idea: when an OPEB plan is administered through a qualifying trust, its reporting follows the pension model. Trust assets are set aside for good, so they are subtracted from the promised benefits. And when there is a measure of what the employer should contribute, the RSI shows whether it did.\n\n**First question: is there a qualifying trust?** Contributions are irrevocable, assets are dedicated to paying benefits under the plan's terms, and assets are legally protected from creditors. If yes, the employer reports a **net OPEB liability** (the total OPEB liability less plan fiduciary net position). If no, it reports the total OPEB liability.\n\n**Second question: is there a required contribution?** For a trust plan, a schedule of employer contributions is presented when an actuarially determined, statutory, or contractual contribution exists. A plan with no trust has no contribution schedule at all.\n\n| Bear City's facts | Result |\n|---|---|\n| The trust meets all three criteria | Net OPEB liability; schedule of changes in the net OPEB liability and related ratios |\n| Contributions are actuarially determined | Schedule of employer contributions |\n\nSo the answer is the net OPEB liability, and yes, a schedule of employer contributions. See [OPEB Schedules (GASB 74 and 75)](/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75).",
+      "followups": [
+        "What OPEB disclosures go in the notes, not RSI?",
+        "What does a non-trust plan's note to the schedule say?",
+        "Are OPEB schedules also built up prospectively?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01013.mcq-explain-choices": 1,
+    "MCQ-BAR-01013.mcq-concept": 1,
+    "MCQ-BAR-01013.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01244",
+  "hash": "cf87a9b84680",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01244.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 30.0%. A trend index states each year as a percentage of the base year, so a change between two later years must be divided by the earlier year's index to become a growth rate.\n\n**17.0%.** This is the change from the base year to Year 3, 117.0 - 100.0. Only a change measured from the base year reads directly as a percentage, and the question asks about Year 2 to Year 3.\n\n**23.1%.** This divides the 27-point rise by Year 3's index of 117.0. A percentage change is measured against the earlier period, Year 2.\n\n**27.0%.** This reads the 27-point rise as 27%. The rise is 27 points of the base year, Year 1. Revenue in Year 2 was only 90% of the base, so 27 points is a larger share of Year 2's revenue.\n\n**30.0%.** This is the answer: (117.0 - 90.0) ÷ 90.0 = 30.0%. The dollar figures agree: revenue was $2,000,000 × 0.90 = $1,800,000 in Year 2 and $2,000,000 × 1.17 = $2,340,000 in Year 3, and $540,000 ÷ $1,800,000 = 30.0%.\n\nA quick check: when the earlier index is below 100, the growth rate is larger than the point change, and when it is above 100, the growth rate is smaller. Year 2's index of 90.0 is below 100, so the answer has to be more than 27%.",
+      "followups": [
+        "What was the growth rate for cost of goods sold?",
+        "Why should a base year have a positive amount?",
+        "How do indexes show that gross margin is shrinking?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01244.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to read a trend index. An index restates every year's amount as a percentage of one base year, usually the first, so a long series is easy to scan: 100.0, 90.0, 117.0 says revenue dipped 10% below the base and then ended 17% above it.\n\nThe rule is: trend index = current year amount ÷ base year amount × 100. The catch is that a change between two later years is measured in points of the base year. It reads directly as a percentage only when one of the two years is the base. Otherwise, divide the change in points by the earlier year's index: growth from Year 2 to Year 3 = (117.0 - 90.0) ÷ 90.0 = 30.0%.\n\nThe chapter makes the same point with Bear Co.: its revenue index rose 11.5 points in a year when revenue grew only 10.0%, because the earlier index was 115.0. Here the earlier index is below 100, so the effect runs the other way, and 27 points is a 30% rise.\n\nIndexing every line to the same base also lets an analyst compare items. Grizzly's cost of goods sold stands at 126.0 against revenue's 117.0, so costs have grown faster than sales since Year 1 and the gross margin has narrowed.\n\nSee [Trend Indexes and a Base Year](/bar/business-analysis-historical/financial-statement-analysis#trend-indexes-and-a-base-year).",
+      "followups": [
+        "When is an index easier to read than yearly percentages?",
+        "Can balance sheet items be indexed the same way?",
+        "What did revenue do from Year 1 to Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01244.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the two indexes.** Revenue's index is 90.0 in Year 2 and 117.0 in Year 3.\n2. **Find the change in points.** 117.0 - 90.0 = 27.0 points.\n3. **Divide by the earlier year's index.** 27.0 ÷ 90.0 = 0.30, or 30.0%.\n4. **Check in dollars, if you like.** Year 2 revenue: $2,000,000 × 0.90 = $1,800,000. Year 3 revenue: $2,000,000 × 1.17 = $2,340,000. Change: $540,000 ÷ $1,800,000 = 30.0%.\n\nThe answer is 30.0%. On the exam, never read a point change as a percentage unless one of the two years is the base year.",
+      "followups": [
+        "How much did cost of goods sold grow from Year 2 to Year 3?",
+        "Would the answer change with Year 2 as the base?",
+        "What was revenue in dollars in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01244.mcq-explain-choices": 1,
+    "MCQ-BAR-01244.mcq-concept": 1,
+    "MCQ-BAR-01244.mcq-steps": 1
+  }
+}

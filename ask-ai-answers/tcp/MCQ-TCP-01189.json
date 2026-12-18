@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01189",
+  "hash": "b65dbd9a31cd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01189.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. The gross profit percentage is fixed in the year of sale as gross profit divided by the contract price, and each later year applies that same percentage to the principal received.\n\n**$36,667.** This subtracts the $200,000 mortgage twice: once from the contract price, where it belongs, and again from the gross profit, where it does not. Gross profit is the selling price less basis and selling expenses, $420,000, so the percentage is 70%, not $220,000 ÷ $600,000 = 36.67%.\n\n**$52,500.** This is the draft's figure. It divides the $420,000 gross profit by the $800,000 selling price, for 52.5%. A mortgage the buyer assumes is not a payment unless it exceeds the seller's basis, so it comes out of the contract price, the denominator of the percentage.\n\n**$70,000.** This is the answer. Gross profit is $800,000 - $350,000 - $30,000 = $420,000, the contract price is $800,000 - $200,000 = $600,000, and $420,000 ÷ $600,000 = 70%. Applied to the $100,000 of principal received in 2026, the gain is $70,000.\n\n**$86,800.** This applies 70% to $124,000, the principal plus the $24,000 of interest. Interest on the note is interest income, reported in full on its own. It is not a payment of the price, so the gross profit percentage never applies to it.\n\nThe reviewer's check is to tie the percentage to the year-of-sale Form 6252 rather than accept a converted figure, and to tie the principal to the note's amortization schedule.",
+      "followups": [
+        "What if the mortgage had exceeded Polar's basis?",
+        "How is the interest on the note reported?",
+        "What happens if Polar sells the note next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01189.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an installment sale is reported in the years after the sale. The idea is that the seller's gain rides along with the cash: each dollar of principal is partly a recovery of basis and partly gain, in a fixed proportion set in the year the property is sold.\n\nThe rule: the gross profit percentage is the gross profit (selling price less adjusted basis, selling expenses, and any recapture recognized up front) divided by the contract price (selling price less a mortgage the buyer assumes, unless the mortgage exceeds basis). That percentage does not change. Each later year's Form 6252 applies it to the principal received that year. Interest on the note is not part of the price; it is interest income reported in full.\n\nHere, gross profit is $800,000 - $350,000 - $30,000 = $420,000. The $200,000 mortgage is less than Polar's basis plus selling expenses, so it is not a payment, and the contract price is $600,000. The percentage is 70%, so the $100,000 of 2026 principal brings $70,000 of §1231 gain, and the $24,000 of interest is reported separately. The draft's 52.5% came from dividing by the selling price, the kind of error that creeps in after a software conversion.\n\nThe chapter's section on [Installment Sales After the Year of Sale](/tcp/property-transactions/how-to-review-asset-disposition-schedules#installment-sales-after-the-year-of-sale) lists the other errors to look for in later years.",
+      "followups": [
+        "What later events trigger the deferred gain all at once?",
+        "Can a sale to a controlled entity use the installment method?",
+        "Why is recapture added to basis in the percentage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01189.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute gross profit.** Selling price less adjusted basis and selling expenses: $800,000 - $350,000 - $30,000 = $420,000. Land has no recapture to add.\n2. **Compute the contract price.** The $200,000 mortgage is less than basis plus selling expenses ($380,000), so it is not a payment: $800,000 - $200,000 = $600,000.\n3. **Compute the gross profit percentage.** $420,000 ÷ $600,000 = 70%. It stays fixed for the life of the note.\n4. **Separate principal from interest.** Of the $124,000 received in 2026, $100,000 is principal and $24,000 is interest income.\n5. **Apply the percentage to the principal.** $100,000 × 70% = $70,000 of §1231 gain.\n\nThe answer is $70,000. On the exam, check a later year's percentage against the year-of-sale computation, never a fresh one from this year's figures.",
+      "followups": [
+        "What if the buyer had assumed a $400,000 mortgage?",
+        "How does the 2026 gain flow to Form 4797?",
+        "Would a related buyer's resale change the 2026 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01189.mcq-explain-choices": 1,
+    "MCQ-TCP-01189.mcq-concept": 1,
+    "MCQ-TCP-01189.mcq-steps": 1
+  }
+}

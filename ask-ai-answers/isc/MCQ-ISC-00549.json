@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00549",
+  "hash": "624b970cb0a8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00549.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is endpoint DLP on the laptops, with rules for removable media. The gap is on the device, off the network, so the control has to run on the device.\n\n**Network DLP rules that cover more kinds of sensitive customer data.** Network DLP watches traffic at the points where it leaves the corporate network. A file copied to a USB drive at home never crosses that network, so new rules there would never see it. More rules do not help a tool that sits in the wrong place.\n\n**Endpoint DLP on the laptops, with rules for removable media.** This is the answer. Endpoint DLP runs on laptops and workstations and watches copying to USB drives, printing, and uploads from the device. Because it runs on the laptop itself, it can block or log a copy to a USB drive wherever the laptop is, at home or in the office. Its rules should be built on the same data classes as the network rules.\n\n**Cloud DLP inside the company's file-sharing service.** Cloud DLP watches data in SaaS and cloud platforms, such as sharing links and data moving between cloud services. The copying here happens from the laptop to a USB drive, not in a cloud service.\n\n**Full-disk encryption on each laptop's internal drive.** Full-disk encryption protects the data if a laptop is lost or stolen. It does nothing to stop an authorized user, who has already unlocked the laptop, from copying files to a USB drive.",
+      "followups": [
+        "Can endpoint DLP see files before they are encrypted?",
+        "How does DLP decide whether to block or allow?",
+        "Should the USB rules block copies or only log them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00549.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three types of data loss prevention (DLP) and the principle behind them: DLP can stop only what it can see.\n\n**DLP** is the set of tools, policies, and processes that detect and stop sensitive data from leaving the organization without authorization. The three types differ by where they sit:\n\n| Type | Where it works | What it watches |\n|---|---|---|\n| Network DLP | Where traffic leaves the network | Email, web uploads, file transfers |\n| Endpoint DLP | On laptops and workstations | Copying to USB drives, printing, uploads from the device |\n| Cloud DLP | Inside SaaS and cloud platforms | File sharing links, data moving between cloud services |\n\nTo close a gap, match the tool to the path the data takes.\n\nKingfisher's network DLP already blocks email and web uploads containing account numbers. The leak in the review takes a different path: sales staff copy customer lists from company laptops to USB drives at home, off the corporate network. Nothing on that path passes a network exit point or a cloud platform, so neither network nor cloud DLP can see it, and full-disk encryption guards against a lost laptop, not a user copying files. The control that sits where the copying happens is endpoint DLP on the laptops, with rules for removable media built on the same data classes as the network rules. See [Data Loss Prevention (DLP)](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#data-loss-prevention-dlp).",
+      "followups": [
+        "What three steps does a DLP tool follow?",
+        "Why must DLP rules track data classification?",
+        "What blind spot does encryption create for DLP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00549.mcq-explain-choices": 1,
+    "MCQ-ISC-00549.mcq-concept": 1,
+    "MCQ-ISC-00549.mcq-remember": 1
+  }
+}

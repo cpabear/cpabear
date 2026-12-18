@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00328",
+  "hash": "28c4d61724ee",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00328.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. Kim's sale to Grizzly, a C corporation, ends Cub's election on July 20, and because 60% of the stock changed hands during the year, Cub must close its books and report what it actually earned through July 19.\n\n**$0.** This treats the termination as reaching back to January 1. An election that ends because an ineligible shareholder acquires stock ends on that day. The months before it are still an S short year, January 1 through July 19, reported on Form 1120-S.\n\n**$400,000.** This uses the default daily split. The S short year runs 200 days, January 1 through July 19, and 200/365 × $730,000 = $400,000. But the daily method is unavailable when 50% or more of the stock is sold or exchanged during the year, and Kim sold 600 of 1,000 shares, or 60%.\n\n**$500,000.** This is the answer. With the daily method off the table, actual results decide the split. The $500,000 earned through July 19 passes through on Form 1120-S, and the other $730,000 - $500,000 = $230,000 belongs to the C short year.\n\n**$730,000.** This treats all of 2026 as an S year. The election ended on July 20, so income from that day on is reported on Form 1120 for the C short year and taxed to Cub.\n\nThe statement that the shareholders make no election points toward the daily method, and it is a distractor. Had less than half the stock been sold, it would have meant the $400,000 split; with a 60% sale, closing the books is required anyway.",
+      "followups": [
+        "What if Kim had sold only 300 shares to Grizzly?",
+        "When are the S and C short-year returns due?",
+        "Is Kim allocated any of the $500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00328.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to the year in which an S election ends partway through.\n\nIn plain English, the year is cut in two. The part before the termination stays an S corporation year, and its income passes through to the shareholders. The part from the termination on is a C corporation year, and the corporation pays the tax.\n\nThe rules (§1362(e)):\n\n- The **S short year** runs from the first day of the year through the day before the termination date and is reported on Form 1120-S. The **C short year** begins on the termination date and is reported on Form 1120.\n- By default, the year's items are split between the two **pro rata by days**.\n- The corporation may instead elect, with the shareholders' consent, to **close its books** and assign each item to the period in which it arose.\n- If **50% or more of the stock** is sold or exchanged during the year, the daily method is unavailable, and actual results decide the split (§1362(e)(6)(D)).\n\n| Method | S short year (200 days) | C short year (165 days) |\n|---|---:|---:|\n| Daily (not available here) | $400,000 | $330,000 |\n| Closing of the books (required) | $500,000 | $230,000 |\n\nGrizzly is a C corporation, which is not an eligible shareholder, so Cub's election ends on July 20. Kim sold 600 of 1,000 shares, 60%, so Cub must close its books, and the S short year reports the $500,000 it actually earned through July 19. See [The S and C Short Years](/tcp/entity-tax-compliance/s-corporations#the-s-and-c-short-years).",
+      "followups": [
+        "Who must consent to an election to close the books?",
+        "How is the S short year's income split among shareholders?",
+        "Does the termination date belong to the S short year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00328.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the termination date.** Grizzly, a C corporation, is not an eligible shareholder, so the election ends on July 20, the day it acquires the stock.\n2. **Set the two short years.** The S short year runs January 1 through July 19, which is 200 days. The C short year runs July 20 through December 31, which is 365 - 200 = 165 days.\n3. **Choose the allocation method.** The default is a daily split, but it is unavailable if 50% or more of the stock is sold or exchanged during the year. Kim sold 600 / 1,000 = 60%, so Cub must close its books, whatever the shareholders elect.\n4. **Assign income by actual results.** The S short year gets the $500,000 earned through July 19. The C short year gets $730,000 - $500,000 = $230,000, taxed to Cub on Form 1120.\n5. **Answer.** Form 1120-S reports $500,000 of ordinary business income.\n\nBefore you prorate a terminated year by days, check how much of the stock changed hands during the year. At 50% or more, the daily method is off the table.",
+      "followups": [
+        "What would the daily method have given the S short year?",
+        "How is the $230,000 taxed to Cub?",
+        "What if Grizzly had bought 40% of the stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00328.mcq-explain-choices": 1,
+    "MCQ-TCP-00328.mcq-concept": 1,
+    "MCQ-TCP-00328.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00149",
+  "hash": "e410a3372fcb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00149.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. A material variance is prorated among work in process, finished goods, and cost of goods sold in proportion to the standard materials cost in each.\n\n**$16,000.** This is the part that stays in inventory: $40,000 × 25% = $10,000 in work in process plus $40,000 × 15% = $6,000 in finished goods. Cost of goods sold receives the rest.\n\n**$24,000.** This is the answer. Total standard materials cost is $100,000 + $60,000 + $240,000 = $400,000. Cost of goods sold holds $240,000 ÷ $400,000 = 60% of it, so it receives 60% × $40,000 = $24,000.\n\n**$32,000.** This prorates between finished goods and cost of goods sold only: $240,000 ÷ $300,000 = 80%, and 80% × $40,000 = $32,000. The units still in work in process also carry standard materials cost, so they take their share.\n\n**$40,000.** This closes the whole variance to cost of goods sold, the practice for immaterial variances. A material variance is prorated so that inventory is not left at a standard cost far from actual cost.\n\nA quantity variance arises only when material is used, so Raw Materials takes no share. Black Bear's Year 2 cost of goods sold rises by $24,000, and the $16,000 assigned to inventory will be expensed when those units are sold.",
+      "followups": [
+        "When would Black Bear close the whole variance to COGS?",
+        "Would a price variance at purchase include Raw Materials?",
+        "How does proration change Year 2 operating income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00149.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how variances are disposed of at year-end, and why their size matters.\n\nUnder standard costing, inventory and cost of goods sold carry standard cost all year, and the variance accounts hold the differences. At year-end:\n\n- **Immaterial variances** are closed to cost of goods sold. It is simple, and the distortion is small.\n- **Material variances** are **prorated** among work in process, finished goods, and cost of goods sold, in proportion to the standard cost of the related input in each. GAAP accepts standard costs for inventory only when they reasonably approximate cost under a recognized method such as FIFO, and closing a large variance to cost of goods sold would leave inventory far from actual cost.\n\nBlack Bear's variance is material, so it is prorated on standard materials cost:\n\n| Account | Standard materials cost | Share | Variance assigned |\n|---|---:|---:|---:|\n| Work in process | $100,000 | 25% | $10,000 |\n| Finished goods | $60,000 | 15% | $6,000 |\n| Cost of goods sold | $240,000 | 60% | $24,000 |\n| Total | $400,000 | 100% | $40,000 |\n\nCost of goods sold rises by $24,000. The other $16,000 sits in inventory and reaches expense only when those units are sold, so Year 2 income falls by $24,000 rather than $40,000. See [Disposing of Variances at Period-End](/bar/business-analysis-historical/variance-analysis#disposing-of-variances-at-period-end).",
+      "followups": [
+        "Why prorate on materials cost rather than total cost?",
+        "How is a favorable material variance prorated?",
+        "What entry records this proration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00149.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the standard materials cost.** $100,000 + $60,000 + $240,000 = $400,000.\n2. **Find cost of goods sold's share.** $240,000 ÷ $400,000 = 60%.\n3. **Apply it to the variance.** 60% × $40,000 = $24,000.\n4. **Check the rest.** Work in process: 25% × $40,000 = $10,000. Finished goods: 15% × $40,000 = $6,000. $10,000 + $6,000 + $24,000 = $40,000.\n\nThe answer is $24,000, added to cost of goods sold because the variance is unfavorable.\n\nOn the exam, check first whether the variance is material. Immaterial means closing all of it to cost of goods sold; material means prorating it, work in process included.",
+      "followups": [
+        "What if the variance had been $40,000 favorable?",
+        "How much of the variance stays in finished goods?",
+        "What if the variance had been immaterial?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00149.mcq-explain-choices": 1,
+    "MCQ-BAR-00149.mcq-concept": 1,
+    "MCQ-BAR-00149.mcq-steps": 1
+  }
+}

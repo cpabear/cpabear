@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01772",
+  "hash": "97ae5dd8b69d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01772.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,200,000. Net investment in capital assets subtracts capital-related debt at its carrying amount, so an unamortized discount reduces the debt that is subtracted.\n\n**$10,000,000.** This adds the $600,000 discount to the bonds, as if it were a premium: $33,000,000 - $21,600,000 - $1,400,000. A premium increases the carrying amount of debt, but a discount decreases it, so the bonds are carried at $20,400,000, not $21,600,000.\n\n**$10,600,000.** This subtracts the bonds at their $21,000,000 face amount: $33,000,000 - $21,000,000 - $1,400,000. The rule uses the outstanding balance including unamortized premiums and discounts, which is the carrying amount.\n\n**$11,200,000.** This is the answer. Net capital assets are $48,000,000 - $15,000,000 = $33,000,000. The debt is the bonds' carrying amount of $21,000,000 - $600,000 = $20,400,000, plus the $1,400,000 of lease liabilities. $33,000,000 - $20,400,000 - $1,400,000 = $11,200,000.\n\n**$12,600,000.** This leaves out the lease liabilities: $33,000,000 - $20,400,000. The capital assets include right-to-use lease assets, and the lease liabilities finance them, so they are capital-related debt.\n\nThe $900,000 compensated absences liability is not in any of these. It financed no capital asset, so it reduces unrestricted net position.",
+      "followups": [
+        "How would a bond premium change the answer?",
+        "Why are lease liabilities treated as capital-related debt?",
+        "Where do compensated absences go in net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01772.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to measure the debt in net investment in capital assets. The component shows how much of net position is tied up in capital assets after taking away what the government still owes on them, so the debt is measured the way the statement of net position reports it: at its carrying amount.\n\nThe rule: net investment in capital assets is capital assets net of accumulated depreciation and amortization, less the outstanding balances of bonds, notes, leases, and other borrowings attributable to acquiring, constructing, or improving those assets, including unamortized premiums and discounts, plus or minus related deferred outflows and inflows of resources.\n\nA premium raises the carrying amount of bonds above face, and a discount lowers it below face. So a discount means less debt is subtracted, and net investment in capital assets is higher.\n\nApplied to Kodiak County:\n\n- Net capital assets: $48,000,000 - $15,000,000 = $33,000,000.\n- Library bonds at carrying amount: $21,000,000 - $600,000 = $20,400,000.\n- Lease liabilities, which finance the right-to-use assets: $1,400,000.\n- Net investment in capital assets: $33,000,000 - $20,400,000 - $1,400,000 = $11,200,000.\n\nThe compensated absences liability financed no capital asset and stays in unrestricted net position. See [The Rule](/bar/governmental-transactions-and-items/net-position-and-components#the-rule) for what counts as capital-related debt.",
+      "followups": [
+        "What if the library bonds had unspent proceeds at year-end?",
+        "How does a deferred loss on refunding affect this?",
+        "Are subscription liabilities capital-related debt too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01772.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net the capital assets.** Cost less accumulated depreciation and amortization: $48,000,000 - $15,000,000 = $33,000,000.\n2. **Find the bonds' carrying amount.** Face less the unamortized discount: $21,000,000 - $600,000 = $20,400,000.\n3. **Add other capital-related debt.** The lease liabilities finance right-to-use assets included in capital assets: $20,400,000 + $1,400,000 = $21,800,000.\n4. **Drop debt that financed no capital asset.** The $900,000 compensated absences liability is not capital-related.\n5. **Subtract.** $33,000,000 - $21,800,000 = $11,200,000.\n\nNet investment in capital assets is $11,200,000. On the exam, mark each liability capital-related or not before adding anything, and remember that a discount lowers the debt while a premium raises it.",
+      "followups": [
+        "What if the bonds had a $600,000 premium instead?",
+        "Does amortization of lease assets reduce capital assets?",
+        "How would unspent bond proceeds change step 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01772.mcq-explain-choices": 1,
+    "MCQ-BAR-01772.mcq-concept": 1,
+    "MCQ-BAR-01772.mcq-steps": 1
+  }
+}

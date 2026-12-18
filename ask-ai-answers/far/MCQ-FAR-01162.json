@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01162",
+  "hash": "e52e83e37ca4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01162.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $83,000. Advertising never creates an intangible asset; the only question is when it is expensed. Production costs follow the company's policy, as incurred or the first time the advertising runs, and communication costs are expensed when the advertising runs.\n\n**$33,000.** This defers the $50,000 of production costs until the commercials first air in February, Year 2. That is the other permitted policy. Bear chose to expense production costs as incurred, so the October spending is a Year 1 expense, even though the commercials have not aired.\n\n**$74,000.** This leaves out the $9,000 magazine advertisement because Bear paid the bill in January, Year 2. Communication costs are expensed when the advertising runs, not when they are paid, and the advertisement ran in the December issue.\n\n**$83,000.** This is the answer: $50,000 of production costs, $24,000 of airtime used in December, and $9,000 of magazine space used in December.\n\n**$131,000.** This expenses all $72,000 of airtime in November, when Bear paid for it. The $48,000 for February and March has not been used, so it is prepaid advertising, an asset, at December 31, Year 1.\n\n| Cost | Year 1 expense | December 31, Year 1, balance sheet |\n|---|---:|---|\n| Production | $50,000 | Nothing |\n| Airtime for December | $24,000 | Nothing |\n| Airtime for February and March | $0 | Prepaid advertising, $48,000 |\n| Magazine, December issue | $9,000 | Liability, $9,000 |\n\nThe expected two-year benefit does not matter: advertising is not spread over the years it is expected to raise sales.",
+      "followups": [
+        "What if Bear expensed production when the ads first ran?",
+        "How is the $48,000 of airtime reported at year-end?",
+        "What would Bear's Year 2 advertising expense be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01162.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when advertising costs are expensed.\n\nThe idea: advertising builds brands and customer loyalty, and those benefits can last for years. But a brand built this way is an internally developed intangible, which is never capitalized. So advertising does not create an asset, and what remains is timing: the period in which each cost becomes an expense.\n\nThe rule, under ASC 720-35, depends on the kind of cost. The costs of producing advertising, such as filming a commercial, are expensed either as incurred or the first time the advertising takes place; the company picks one policy and applies it consistently. Under either, the costs are not spread over the months the advertising runs or the years it lifts sales. The costs of communicating advertising, such as airtime or magazine space, are expensed when the advertising runs, so airtime paid in advance is prepaid advertising, and space used before it is paid for is still an expense of the period it was used.\n\nFor Bear, the policy is as incurred, so the $50,000 of production is a Year 1 expense. The $24,000 of December airtime and the $9,000 December magazine advertisement ran in Year 1, so both are Year 1 expenses, even though the magazine bill was paid in Year 2. The $48,000 for February and March is prepaid. Total: $83,000.\n\nThe chapter explains this under [Advertising Costs](/far/assets/intangible-assets#advertising-costs).",
+      "followups": [
+        "Must Bear apply its policy to all similar advertising?",
+        "Can advertising costs ever be capitalized?",
+        "Why isn't a brand built by advertising an asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01162.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the production policy.** Bear expenses production as incurred: $50,000 in Year 1.\n2. **Find the airtime used in Year 1.** Only December's airtime ran: $24,000.\n3. **Defer unused airtime.** The $48,000 for February and March is prepaid advertising.\n4. **Include communication costs that ran.** The December magazine advertisement ran in Year 1: $9,000, though paid in January.\n5. **Add.** $50,000 + $24,000 + $9,000 = $83,000.\n\nAdvertising expense is $83,000. On the exam, sort each cost into production or communication first, then ask when the policy or the run date puts it in expense.",
+      "followups": [
+        "What entry records the November airtime payment?",
+        "What if the new commercials had first aired in December?",
+        "Is the unpaid magazine bill a liability at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01162.mcq-explain-choices": 1,
+    "MCQ-FAR-01162.mcq-concept": 1,
+    "MCQ-FAR-01162.mcq-steps": 1
+  }
+}

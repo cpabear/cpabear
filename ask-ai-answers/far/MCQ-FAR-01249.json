@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01249",
+  "hash": "7844f5d7e15c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01249.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $41,200; $160,000. A loan from a partner is a liability, and the interest on it is an expense that reduces net income before net income is divided.\n\n**$0; $200,600.** This treats the $40,000 as a capital contribution. Then there is no liability and no interest, net income stays $81,200, and Bear's capital becomes $120,000 + $40,000 + $40,600. But Bear lent the money on stated terms, to be repaid on June 30, Year 3, so it is a debt of the partnership, not an ownership stake.\n\n**$40,000; $160,600.** This records the loan but forgets to accrue the interest. Six months have passed, so $40,000 × 6% × 6/12 = $1,200 is owed to Bear at year-end and is an expense of the year. Leaving it out overstates net income by $1,200 and Bear's half by $600.\n\n**$40,000; $161,200.** This treats the interest as an allowance to Bear: Bear gets $1,200 plus half of the $80,000 that remains, and the $1,200 sits in capital rather than in liabilities. That is the treatment of interest on capital balances, which is only a step in dividing net income. Interest on a loan is a real expense, owed to Bear as a lender.\n\n**$41,200; $160,000.** This is the answer. The liability is the $40,000 principal plus $1,200 of interest payable. Net income is $81,200 - $1,200 = $80,000, Bear's half is $40,000, and Bear's capital is $120,000 + $40,000 = $160,000.\n\n| | Loan from a partner | Interest allowance on capital |\n|---|---|---|\n| Nature | Liability | Step in dividing net income |\n| Effect on net income | Interest expense reduces it | None |\n| Where the partner's amount goes | Interest payable, then cash | Partner's capital |",
+      "followups": [
+        "What if Kodiak paid the interest on December 31?",
+        "Does repaying the loan count as a drawing?",
+        "How would interest on capital change Bear's share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01249.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between lending to a partnership and investing in it. A partner who invests gets an ownership stake, recorded in a capital account. A partner who lends becomes a creditor: the partnership owes the money back on stated terms, whatever its profits.\n\nThe rule follows from that. A loan from a partner is a liability, reported with the partnership's other debts, and it does not change the lending partner's capital. Interest on the loan is interest expense, which reduces net income before net income is divided among the partners. That is the opposite of an interest allowance on capital balances, which is not an expense but a step in dividing net income.\n\nApplied here, Bear's $40,000 is a loan, so Kodiak reports it as a liability. By December 31, six months of interest has accrued, $40,000 × 6% × 6/12 = $1,200, which is both interest expense and a further amount owed to Bear. The total liability to Bear is $41,200. Net income is $81,200 - $1,200 = $80,000, split equally, so Bear's capital grows by $40,000 to $160,000. Bear ends the year as both a partner, with $160,000 of capital, and a creditor, owed $41,200.\n\nThe chapter contrasts the two in [Loans From Partners](/far/equity/partnerships#loans-from-partners).",
+      "followups": [
+        "Where does the loan appear on Kodiak's balance sheet?",
+        "Why is an interest allowance not an expense?",
+        "What if Bear had contributed the $40,000 as capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01249.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the $40,000.** It is a loan with stated terms, so it is a liability, not capital.\n2. **Accrue the interest.** July 1 to December 31 is 6 months: $40,000 × 6% × 6/12 = $1,200.\n3. **Total the liability to Bear.** $40,000 + $1,200 = $41,200.\n4. **Compute net income.** $81,200 - $1,200 of interest expense = $80,000.\n5. **Divide net income.** Equal shares: $80,000 ÷ 2 = $40,000 to Bear.\n6. **Roll Bear's capital forward.** $120,000 + $40,000 = $160,000, with no contributions or withdrawals.\n\nThe answer is $41,200; $160,000. Exam habit: decide first whether a partner's money is a loan or capital, because that one call moves both the liabilities and net income.",
+      "followups": [
+        "How would a full year of interest change the answer?",
+        "What entry records the loan on July 1?",
+        "Does the loan affect Polar's capital at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01249.mcq-explain-choices": 1,
+    "MCQ-FAR-01249.mcq-concept": 1,
+    "MCQ-FAR-01249.mcq-steps": 1
+  }
+}

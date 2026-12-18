@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01065",
+  "hash": "0b5209bfebc4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01065.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is declaring a property dividend of land. Total stockholders' equity falls only when net assets fall, such as through a loss or a distribution of assets to the owners, and a dividend counts when it is declared.\n\n**Declaring a 40% stock dividend.** A large stock dividend is recorded at par: retained earnings falls and common stock rises by the par value of the new shares. The two columns offset, so total equity does not change. No assets leave the company.\n\n**Splitting the common stock three for one.** A split changes the number of shares and the par value per share. No dollar amount moves in any column, so total equity is unchanged.\n\n**Paying a cash dividend declared in Year 1.** Retained earnings and total equity fell in Year 1, when the board declared the dividend and Bear recorded dividends payable. The Year 2 payment debits dividends payable and credits cash: a liability and an asset fall together, and equity is untouched. The mistake is tying the equity effect to payment instead of declaration.\n\n**Declaring a property dividend of land.** This is the answer. Bear first remeasures the land to fair value, with any gain in net income, then reduces retained earnings by the fair value and records a liability to distribute the land. Retained earnings falls by more than the gain adds, so total equity decreases by the land's carrying amount.\n\n| Action | Retained earnings | Total equity |\n|---|---|---|\n| 40% stock dividend | Decreases | No effect |\n| Three-for-one split | No effect | No effect |\n| Paying a Year 1 dividend | No effect | No effect |\n| Property dividend declared | Decreases | Decreases |",
+      "followups": [
+        "How would a small stock dividend be recorded instead?",
+        "When does the land leave Bear's balance sheet?",
+        "Which column does a treasury stock purchase change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01065.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which transactions change total equity and which only move amounts between columns.\n\nThe idea: equity is what is left of the assets after the liabilities. It changes in total only when net assets change, which happens through net income, other comprehensive income, or transactions with owners that bring assets in or send them out. Many equity transactions only rearrange the columns.\n\nThe rules, from the chapter's table: cash or property dividends declared reduce retained earnings and total equity. A stock dividend reduces retained earnings and raises common stock (and APIC too for a small one, recorded at fair value), with no effect on the total. A stock split changes no dollar amounts. And retained earnings is reduced when a dividend is declared, not when it is paid; payment only affects cash and dividends payable.\n\nApplied to Bear: the 40% stock dividend and the split leave the total unchanged. The Year 1 dividend reduced equity in Year 1, so paying it in Year 2 does nothing to equity. The property dividend declared in Year 2 commits an asset to the owners, so it is the one action that reduces total equity in Year 2.\n\nSee [What Changes Each Column](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#what-changes-each-column).",
+      "followups": [
+        "Does reissuing treasury stock increase total equity?",
+        "How does a prior period adjustment appear in the statement?",
+        "Which columns does exercising stock options change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01065.mcq-explain-choices": 1,
+    "MCQ-FAR-01065.mcq-concept": 1,
+    "MCQ-FAR-01065.mcq-remember": 1
+  }
+}

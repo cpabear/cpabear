@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00334",
+  "hash": "9a230928e309",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00334.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is sick days earned this year that are paid in cash when an employee leaves. Those days vest, and vested rights for services already rendered must be accrued when payment is probable and estimable, as the stem says it is.\n\n**Sick days earned this year that are paid in cash when an employee leaves.** This is the answer. Kodiak must pay for these days even if the employee never uses them, so the rights vest. They relate to work already done in Year 1. All four conditions are met, and the sick pay exception does not reach vested days, so accrual is required.\n\n**Sick days earned this year that carry forward but are lost when an employee leaves.** These days accumulate but do not vest. ASC 710 permits accruing such sick pay but does not require it, so this is not something Kodiak must accrue.\n\n**Vacation days employees will earn for their services in Year 2.** The first condition is that the obligation relates to services already rendered. Days earned by working in Year 2 relate to future services, so nothing is owed for them at December 31, Year 1.\n\n**Unused vacation days that lapse on December 31 if employees have not taken them.** Days that lapse at year-end neither vest nor accumulate. Once they lapse, Kodiak owes nothing for them, so the second condition fails.",
+      "followups": [
+        "What if the sick days neither vested nor carried forward?",
+        "What if the lapsing vacation days carried forward instead?",
+        "How is the accrual for vested sick days measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00334.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four conditions for accruing compensated absences and the one exception for sick pay.\n\nIn plain English: if employees have already earned paid time off that the employer will have to honor, the employer owes it now. The question is which earned days the employer truly cannot escape.\n\nThe rule (ASC 710-10): accrue a liability when all four conditions are met:\n\n1. The obligation relates to services already rendered.\n2. The rights vest or accumulate.\n3. Payment is probable.\n4. The amount is reasonably estimable.\n\nRights vest when the employer must pay even if the employee leaves, and accumulate when unused days carry forward. The exception: sick pay that accumulates but does not vest need not be accrued, though accrual is permitted.\n\n| Item | Past service? | Vests or accumulates? | Accrual |\n|---|---|---|---|\n| Sick days paid in cash on leaving | Yes | Vests | Required |\n| Sick days that carry forward, lost on leaving | Yes | Accumulates only | Permitted, not required |\n| Vacation for Year 2 services | No | Not yet earned | None |\n| Vacation that lapses at year-end | Yes | Neither | None |\n\nThe stem says payment is probable and estimable, so conditions 3 and 4 hold for every item. Only the vested sick days pass the rest of the test without an exception, so they must be accrued. See [Compensated Absences (Vacation and Sick Pay)](/far/liabilities/current-liabilities-and-contingencies#compensated-absences-vacation-and-sick-pay).",
+      "followups": [
+        "What happens if payment isn't reasonably estimable?",
+        "Does vacation pay that only accumulates need accruing?",
+        "How do these rules apply to a sabbatical?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00334.mcq-explain-choices": 1,
+    "MCQ-FAR-00334.mcq-concept": 1,
+    "MCQ-FAR-00334.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00382",
+  "hash": "8e48a2b5a8b7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00382.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. Two liability facts move in opposite directions, but only one of them touches Sarah: the new recourse loan belongs to Jamie, while the repaid nonrecourse note cuts her share of liabilities.\n\n**$25,000.** This is the answer. The repaid note had been shared by profit ratios, so repaying it reduces Sarah's share of liabilities by 40% × $50,000 = $20,000, a deemed cash distribution. With the $5,000 of cash, her basis falls to $50,000 - $5,000 - $20,000 = $25,000 before the loss. She deducts $25,000 of the $60,000 loss, and $35,000 is suspended.\n\n**$30,000.** This subtracts the $20,000 deemed distribution but forgets the $5,000 of actual cash: $50,000 - $20,000 = $30,000. Cash distributions reduce basis before losses are deducted.\n\n**$45,000.** This subtracts the cash but leaves out the repayment of the nonrecourse note: $50,000 - $5,000 = $45,000. A decrease in Sarah's share of liabilities, here $20,000, is treated as a cash distribution.\n\n**$49,000.** This also gives Sarah 40% of the new recourse loan: $50,000 + $24,000 - $5,000 - $20,000 = $49,000. A recourse liability goes to the partner who bears its economic risk of loss, and that is Jamie alone, so Sarah's basis gets nothing from it.\n\nThe question asks only about the basis limit; the at-risk and passive activity limits, which would apply next for a limited partner, are set aside.",
+      "followups": [
+        "How much does the recourse loan add to Jamie's basis?",
+        "What happens to Sarah's $35,000 suspended loss?",
+        "What if the note Grizzly repaid had been recourse to Jamie?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00382.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from the chapter: how partnership liabilities are shared, and the order in which outside basis is adjusted.\n\n**Sharing liabilities.** A partner's share of partnership debt is part of outside basis, treated as cash she contributed, and a decrease in that share is treated as cash distributed. Recourse debt goes to the partners who bear the economic risk of loss; nonrecourse debt is shared by profit ratios.\n\n**The basis order.** Increases first, then distributions (actual and deemed), then losses. Basis never goes below zero, and a loss beyond it is suspended.\n\n| Sarah's 2026 outside basis | Amount |\n|---|---:|\n| January 1 | $50,000 |\n| New recourse loan (Jamie bears the risk) | 0 |\n| Cash distributed | (5,000) |\n| Repaid nonrecourse note: 40% × $50,000 | (20,000) |\n| Basis available for the loss | $25,000 |\n| Loss deducted (of $60,000) | (25,000) |\n| Year-end basis | $0 |\n\nSarah deducts $25,000, and $60,000 - $25,000 = $35,000 is suspended until she has basis again. The trap is netting the two liability changes as if both were shared; the recourse loan goes to Jamie alone. See [Partnership Liabilities and Partner Loans](/tcp/entity-tax-compliance/partnerships#partnership-liabilities-and-partner-loans).",
+      "followups": [
+        "Why do distributions come before losses?",
+        "What if Grizzly's new loan had been nonrecourse?",
+        "Does repaying the note change Sarah's amount at risk too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00382.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with Sarah's January 1 basis.** $50,000.\n2. **Allocate the new recourse loan.** Jamie alone bears its risk of loss, so it adds $0 to Sarah's basis.\n3. **Find the deemed distribution from the repaid note.** It had been shared by profit ratios: 40% × $50,000 = $20,000 decrease in her share.\n4. **Subtract the distributions.** $50,000 - $5,000 cash - $20,000 deemed = $25,000. That covers both, so no gain.\n5. **Apply the loss.** The $60,000 loss is limited to the $25,000 of basis left. Sarah deducts $25,000.\n6. **Carry the rest forward.** $60,000 - $25,000 = $35,000 suspended.\n\nAnswer: $25,000.\n\nFor each liability change in the stem, decide whose basis it moves before you do any arithmetic. Here one liability change belongs to another partner entirely.",
+      "followups": [
+        "What if the cash distribution had been $30,000?",
+        "What if Sarah's share of the loss were $20,000?",
+        "What if Sarah had also lent Grizzly $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00382.mcq-explain-choices": 1,
+    "MCQ-TCP-00382.mcq-concept": 1,
+    "MCQ-TCP-00382.mcq-steps": 1
+  }
+}

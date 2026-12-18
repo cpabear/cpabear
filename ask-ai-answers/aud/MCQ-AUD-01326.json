@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01326",
+  "hash": "0591bb1bfc91",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01326.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Polar restated its Year 1 statements to correct a material error.\" A restatement of previously issued financial statements to correct a material misstatement, due to fraud or error, is one of the four indicators of a material weakness.\n\n**A change in accounting principle applied retrospectively.** Retrospective application of a new principle is not the correction of a misstatement. Nothing was wrong with the prior statements; Polar changed its policy. The indicator is specifically a restatement to correct a material misstatement.\n\n**Restated its Year 1 statements to correct a material error.** This is the answer. Previously issued statements contained a material misstatement that Polar's controls did not prevent, or detect and correct, in time. That says something about the controls' track record that is hard to explain away.\n\n**Monthly reconciliation found and corrected a $350,000 error.** The amount is above the $200,000 materiality, but Polar's own control caught it. That is a control doing its job: detecting and correcting a misstatement on a timely basis. The related indicator is a material misstatement identified by the **auditor** in circumstances indicating that internal control would not have caught it.\n\n**The auditor found a clerk's $6,000 error.** The auditor found it, but it is far below materiality, and it is an employee's error, not fraud. Fraud by senior management is an indicator whether or not it is material; an immaterial error by a clerk is not.\n\n| Indicator | Polar's matters |\n|---|---|\n| Fraud by senior management, any amount | None |\n| Restatement to correct a material misstatement | The Year 1 restatement |\n| Material misstatement found by the auditor that controls would have missed | None (Polar found the $350,000 error itself) |\n| Ineffective oversight by those charged with governance | None |",
+      "followups": [
+        "Does an indicator automatically mean a material weakness exists?",
+        "Why does immaterial fraud by senior management count?",
+        "What does ineffective oversight by governance look like?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01326.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the indicators of a material weakness: findings that point so strongly toward a material weakness that the standards list them.\n\nThe idea: some events show that internal control has failed, or that the control environment is weak, in a way that is hard to explain away. When the auditor sees one, it treats the finding as strong evidence that a material weakness exists.\n\nThe rule: under AU-C 265, and AS 2201 for issuers, the indicators are fraud, whether or not material, on the part of senior management; a restatement of previously issued financial statements to correct a material misstatement due to fraud or error; a material misstatement of the statements under audit, identified by the auditor, in circumstances indicating that internal control would not have detected and corrected it; and ineffective oversight of financial reporting and internal control by those charged with governance. An indicator does not end the analysis: the auditor still evaluates the severity of the deficiency.\n\nApplied here: Polar restated its Year 1 statements to correct a material error, which is the second indicator. The other matters are not indicators. A retrospective change in principle corrects no misstatement. Polar's own reconciliation caught the $350,000 error, so its control worked. The clerk's $6,000 error is immaterial and is not fraud by senior management.\n\nSee [Indicators of a Material Weakness](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#indicators-of-a-material-weakness).",
+      "followups": [
+        "What if the auditor had found the $350,000 error?",
+        "Does the restatement indicator cover fraud as well as error?",
+        "How does fraud by senior management affect the control environment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01326.mcq-explain-choices": 1,
+    "MCQ-AUD-01326.mcq-concept": 1
+  }
+}

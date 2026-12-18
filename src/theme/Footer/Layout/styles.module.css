@@ -1,0 +1,104 @@
+/* The footer (index.tsx): no fill, so it sits on the page background, with
+   the Mixtape band across its top and three columns below. */
+
+.footer {
+  --ifm-footer-background-color: transparent;
+  --ifm-footer-color: var(--ifm-color-emphasis-700);
+  --ifm-footer-link-color: var(--ifm-color-emphasis-700);
+  --ifm-footer-link-hover-color: var(--ifm-font-color-base);
+  --ifm-footer-title-color: var(--ifm-font-color-base);
+  margin-top: 6rem;
+  padding-top: 0;
+  padding-bottom: 4rem;
+  font-size: 0.875rem;
+}
+
+/* The pattern band (src/components/PatternBand, which draws its tiles and
+   colors): the full width of the window, with open space below it. */
+.band {
+  margin-inline: calc(-1 * var(--ifm-footer-padding-horizontal));
+  margin-bottom: 3rem;
+}
+
+/* Three columns: the logo and the book's name, then the link columns.
+   The link columns' own row (.footer__links) steps aside so they join this
+   grid, so the tops of the three columns line up. */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+}
+
+.grid :global(.footer__links) {
+  display: contents;
+}
+
+.grid :global(.footer__col) {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.grid :global(.footer__title) {
+  margin-bottom: 0;
+  font: 500 0.875rem / 1.5rem var(--ifm-font-family-base);
+}
+
+.grid :global(.footer__items) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.grid :global(.footer__link-item) {
+  display: inline-block;
+  line-height: 2;
+}
+
+.grid :global(.footer__link-item:hover) {
+  text-decoration: none;
+}
+
+/* The logo, with the book's name under it, a link to the home page. Its
+   top lines up with the column titles. */
+.home {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+  color: var(--ifm-font-color-base);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+}
+
+.home:hover {
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+}
+
+.logo {
+  display: block;
+  height: 5.5rem;
+  width: auto;
+}
+
+/* Phones: one column, the logo and name first, then each link column */
+@media (max-width: 996px) {
+  .footer {
+    padding-inline: 1.5rem;
+  }
+
+  .band {
+    margin-inline: -1.5rem;
+  }
+
+  .grid {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0;
+  }
+
+  .logo {
+    height: 3rem;
+  }
+}

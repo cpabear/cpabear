@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00684",
+  "hash": "19708515c41b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00684.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is configuring the firewall rules for Kodiak's virtual network. Under infrastructure as a service (IaaS), the customer is responsible for what it builds on the provider's infrastructure, including its virtual networks and firewall rules, so this is Kodiak's own control under DC5.\n\n**Restricting physical access to the provider's data centers.** Physical security of the data centers is on the provider's side of the shared responsibility line. Because the provider is carved out, Kodiak presents it as a CSOC under DC7. Describing it as Kodiak's own control would describe the provider's physical security as if Kodiak performed it, one of the two common errors the chapter names.\n\n**Patching the hypervisors that host Kodiak's virtual servers.** Under IaaS, the provider secures the virtualization layer, so hypervisor patching is the provider's job and a CSOC, not a Kodiak control.\n\n**Configuring the firewall rules for Kodiak's virtual network.** This is the answer. Under IaaS, Kodiak builds and manages its own virtual network on the provider's infrastructure, and decides which traffic its firewall rules allow. It performs this control in the provider's console, but the control is Kodiak's, so it is described under DC5 and tested by the service auditor.\n\n**Protecting the provider's facilities against fire and power loss.** Environmental protection of the data centers is part of the facilities the provider secures under IaaS, so Kodiak presents it as a CSOC under DC7.\n\nThe $40,000 monthly cloud bill is there to distract. The size of the arrangement does not move the line.",
+      "followups": [
+        "Who patches the operating systems on Kodiak's virtual servers?",
+        "How would PaaS change Kodiak's list of controls?",
+        "What other errors do cloud descriptions commonly make?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00684.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the shared responsibility model and how it decides where each control goes in a SOC 2® description.\n\nThe idea: when a service organization runs its system on a public cloud, some controls are the provider's and some are the service organization's own, even though all of them touch the same servers. Cloud providers call the line between them the shared responsibility model, and it moves with the type of service.\n\nThe rule under IaaS:\n\n| Provider's side | Customer's side |\n|---|---|\n| Data centers, including physical and environmental protection | Operating systems and their patches |\n| Hardware and the provider's network | Virtual networks and firewall rules |\n| The virtualization layer (hypervisors) | Storage settings and encryption keys it manages |\n| | Who has access to all of it |\n\nThe line then decides where each control appears in the description. Controls on the provider's side are presented under DC7, as CSOCs when the provider is carved out. Controls on the service organization's side are its own, described under DC5 and tested by the service auditor, even though they are performed in the provider's console. Two errors are common: treating everything in the cloud as the provider's job, and describing the provider's physical security as if the service organization performed it.\n\nKodiak rents IaaS virtual servers and carves out the provider. Physical access, environmental protection, and hypervisor patching are on the provider's side, so they are CSOCs. Its virtual network's firewall rules are on Kodiak's side, so configuring them belongs among Kodiak's own controls. See [Shared Responsibility With a Cloud Provider](/isc/soc-engagements/the-system-description#shared-responsibility-with-a-cloud-provider).",
+      "followups": [
+        "Is the cloud provider always a subservice organization?",
+        "How does Grizzly's example split its cloud controls?",
+        "Does Kodiak need to monitor the cloud provider too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00684.mcq-explain-choices": 1,
+    "MCQ-ISC-00684.mcq-concept": 1,
+    "MCQ-ISC-00684.mcq-remember": 1
+  }
+}

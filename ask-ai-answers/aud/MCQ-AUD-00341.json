@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00341",
+  "hash": "915afbf89d67",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00341.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is managers review each user's ERP access every quarter. It is the only choice that works across the system rather than inside one application on one class of transactions.\n\n**Quarterly review of each user's ERP access.** This is the answer. Periodic access reviews are part of managing access, one of the three IT processes that general IT controls address, along with managing program and other changes and managing IT operations. The review protects every application on the ERP system: it helps make sure no one holds access that would let them bypass or tamper with the automated controls the auditor wants to rely on. That is why the auditor tests it to support reliance on those controls.\n\n**Rejecting any vendor invoice without a valid vendor number.** This is a validity check, an input control. It works inside one application on one class of transactions, vendor invoices, so it is an application control.\n\n**Matching each invoice to its purchase order and receiving report.** The three-way match operates on purchases in a specific application. It is an application control, and in fact one of the automated controls the general IT controls must support, not one of the supporting controls.\n\n**Calculating the sales tax on each customer invoice.** An automated calculation on each invoice is a processing control within the billing application. It is also an application control.\n\nThe three wrong choices are all the kind of automated control the auditor in the stem plans to rely on. The question asks for the foundation beneath them.",
+      "followups": [
+        "What other general IT controls support automated controls?",
+        "Why can't the auditor rely on the three-way match alone?",
+        "Is a general IT control the same as an ITGC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00341.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between general IT controls and application controls, and why one supports the other.\n\n**Application controls** work within a specific application on a particular business process or class of transactions. They address the completeness, accuracy, validity, and authorization of transactions: edit checks, matches, and automated calculations.\n\n**General IT controls**, also called IT general controls (ITGCs), support the continued proper operation of the whole IT environment, including the effective functioning of application controls and the integrity of data. They apply across many applications and the infrastructure beneath them, and they are organized around three IT processes: managing access, managing program and other changes, and managing IT operations.\n\n| | General IT controls | Application controls |\n|---|---|---|\n| Scope | Many applications and the infrastructure | One process or class of transactions |\n| Examples | Access reviews, change approval, job monitoring | Validity checks, three-way match, tax calculation |\n\nThe two are linked. An automated control can be trusted only if nobody could have changed the program that runs it or bypassed it through unauthorized access. So when the auditor plans to rely on automated controls, it tests the general IT controls that protect them.\n\nKodiak's quarterly access review is part of managing access and covers every user on the ERP system, so it is a general IT control. The vendor number check, the three-way match, and the sales tax calculation each act on one class of transactions, so they are application controls. See [General IT Controls and Application Controls](/aud/internal-control/information-technology-controls#general-it-controls-and-application-controls).",
+      "followups": [
+        "Why does change management matter for a three-way match?",
+        "What does managing IT operations include?",
+        "How are application controls grouped by stage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00341.mcq-explain-choices": 1,
+    "MCQ-AUD-00341.mcq-concept": 1,
+    "MCQ-AUD-00341.mcq-remember": 1
+  }
+}

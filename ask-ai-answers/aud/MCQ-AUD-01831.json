@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01831",
+  "hash": "184a25ffb625",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01831.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to compare the quantities on 30 count tags with the perpetual records. In an agreed-upon procedures engagement, procedures must be specific enough to produce factual findings, because users draw their own conclusions and the practitioner gives none.\n\n**Evaluate whether Bear's reserve for obsolete inventory is reasonable.** Deciding whether an estimate is reasonable is a judgment, and reporting it would amount to a conclusion. The chapter's example of an unacceptable procedure, \"review the receivables for reasonableness\", fails for the same reason.\n\n**Determine whether inventory is fairly stated in all material respects.** This is the question an audit or an examination answers, with an opinion. An agreed-upon procedures report presents procedures and findings only, with no opinion or conclusion.\n\n**Review the inventory listing for any items that seem unusual.** \"Seem unusual\" is vague: two practitioners could look at the same listing and report different findings. A procedure has to say exactly what to do and against what, so that its result is a fact.\n\n**Compare the quantities on 30 count tags with the perpetual records.** This is the answer. It names the items, the two records, and the comparison, so the finding is factual: the quantities agree, or they differ by a stated amount. Kodiak Bank can then decide for itself what the differences mean for the line of credit.\n\nThe size of the line of credit does not change which procedures are acceptable, and Kodiak Bank's acknowledgment confirms only that the procedures suit its purpose. It cannot turn a judgment into a finding.",
+      "followups": [
+        "Can the CPA help Kodiak Bank write the procedures?",
+        "Does Bear need to give a written assertion here?",
+        "Must the CPA be independent of Kodiak Bank?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01831.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes a procedure acceptable in an agreed-upon procedures (AUP) engagement.\n\nThe idea: in an AUP engagement the CPA is a fact-finder. The engaging party agrees to the procedures, the CPA performs them and reports what happened, and the users decide what it means. A procedure that requires the CPA to judge or conclude would slip an opinion into a report that is not supposed to have one.\n\nThe rule, under AT-C 215: the practitioner performs specific procedures and reports the findings, with no opinion or conclusion. The engaging party agrees to the procedures and acknowledges that they are appropriate for its purpose. Because the findings must be factual, procedures have to be specific, such as \"compare the invoice total to the amount recorded in the receivables ledger\", not vague, such as \"review the receivables for reasonableness\".\n\nApplied to Bear: comparing the quantities on 30 count tags with the perpetual records produces a fact for each tag. Evaluating the reasonableness of the obsolescence reserve and determining whether inventory is fairly stated both call for judgments, and reviewing the listing for unusual items is too vague to yield consistent findings. Kodiak Bank's acknowledgment before the report is issued covers whether the procedures suit its purpose, and the CPA's independence of Bear, the responsible party, meets the modified independence rules for AUP engagements.\n\nSee [Agreed-Upon Procedures Engagements](/aud/attestation-and-review-engagements/attestation-engagements#agreed-upon-procedures-engagements) for what the AUP report includes.",
+      "followups": [
+        "What must an agreed-upon procedures report include?",
+        "Is an agreed-upon procedures report always restricted in use?",
+        "Can procedures be added during the engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01831.mcq-explain-choices": 1,
+    "MCQ-AUD-01831.mcq-concept": 1
+  }
+}

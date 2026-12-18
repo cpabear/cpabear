@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00859",
+  "hash": "3221f68dbbdf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00859.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 18.0%. Return on assets is net income divided by average total assets. Average total assets are ($560,000 + $640,000) ÷ 2 = $600,000, and $108,000 ÷ $600,000 = 18.0%.\n\n**16.9%.** This uses ending total assets: $108,000 ÷ $640,000. Net income is earned over the whole year, so it is compared with the average assets used during the year.\n\n**18.0%.** This is the answer.\n\n**19.3%.** This uses beginning total assets: $108,000 ÷ $560,000. The assets Polar added during the year also helped produce its income, so the ratio uses the average of the beginning and ending balances.\n\n**30.0%.** This divides net income by average equity: $108,000 ÷ $360,000, which is return on equity. Return on assets measures income against all the assets the company used, however they were financed.\n\nTwo facts are there to distract. The $20,000 of interest expense has already been deducted in arriving at net income, so it needs no adjustment. The $360,000 of average equity belongs in ROE. Together, the two returns show leverage at work: Polar's average assets are $600,000 ÷ $360,000 = 1.67 times its average equity, so its ROE of 30.0% is about 1.67 times its ROA of 18.0%.",
+      "followups": [
+        "Why is Polar's ROE higher than its ROA?",
+        "How does DuPont analysis split ROA into two parts?",
+        "What would ROA be if net income were $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00859.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Return on assets measures how efficiently management uses all of the company's assets to produce profit, however those assets were financed.\n\nROA = net income ÷ average total assets\n\nTwo features of the formula matter:\n\n- **Average assets.** Net income is earned over the whole year, while total assets are a balance at one date. To match them, the denominator is the average of the beginning and ending balances, the assets actually in use during the year.\n- **All assets.** The denominator includes assets financed by creditors as well as by owners. That separates ROA from ROE, which divides by equity alone.\n\nFor Polar, average total assets are ($560,000 + $640,000) ÷ 2 = $600,000, and ROA is $108,000 ÷ $600,000 = 18.0%. The interest expense needs no adjustment, since it is already deducted in net income.\n\nROA also fits into the DuPont model, where it equals net profit margin × total asset turnover. Multiply it by the equity multiplier, average assets ÷ average equity = $600,000 ÷ $360,000 ≈ 1.67, and you get ROE: 18.0% × 1.67 ≈ 30.0%. Leverage is why Polar's return to shareholders is higher than its return on assets. See [Return on Assets (ROA)](/far/specialized-reporting/financial-ratio-analysis#return-on-assets-roa).",
+      "followups": [
+        "Why does ROA ignore how the assets were financed?",
+        "What does the equity multiplier measure?",
+        "Is a higher ROA always better?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00859.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Average the total assets.** ($560,000 + $640,000) ÷ 2 = $600,000.\n2. **Take net income as reported.** $108,000. The $20,000 of interest is already deducted, so nothing is added back.\n3. **Divide.** $108,000 ÷ $600,000 = 18.0%.\n4. **Set aside the equity.** The $360,000 of average equity is for ROE, $108,000 ÷ $360,000 = 30.0%, not for ROA.\n\nOn the exam, when a question gives beginning and ending balances for a ratio that compares income with a balance sheet figure, average them. The two single-date choices, 16.9% and 19.3%, are there for candidates who do not.",
+      "followups": [
+        "What would Polar's return on equity be?",
+        "What if total assets had been $640,000 all year?",
+        "How would buying more assets affect ROA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00859.mcq-explain-choices": 1,
+    "MCQ-FAR-00859.mcq-concept": 1,
+    "MCQ-FAR-00859.mcq-steps": 1
+  }
+}

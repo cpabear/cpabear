@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01146",
+  "hash": "c22465a04a2d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01146.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $280,000. Under the measurement alternative, the shares are carried at cost, adjusted for observable price changes in orderly transactions for the identical or a similar security of the same issuer, less impairment.\n\n**$190,000.** This uses the $38 December price because it is the most recent. That sale was forced on a founder facing bankruptcy and completed within a week, so it is not an orderly transaction, and its price is not an observable price change. Only the August sale counts.\n\n**$250,000.** This leaves the shares at cost, as if the measurement alternative were a pure cost method. Cost is adjusted when an orderly transaction in identical or similar shares of the same issuer is observed, and the August sale is one.\n\n**$276,000.** This adjusts for the August price correctly but then subtracts the $4,000 dividend, as the equity method would. Grizzly has no significant influence, so the dividend is dividend income and leaves the carrying amount alone.\n\n**$280,000.** This is the answer. The August sale of identical shares at $56 in an orderly transaction is an observable price change, so Grizzly remeasures its 5,000 shares to $280,000 (5,000 × $56) and reports the $30,000 increase in net income. No impairment is recorded, because the qualitative assessment found none.",
+      "followups": [
+        "What if the August shares were a similar class, not identical?",
+        "How would Grizzly measure an impairment under this method?",
+        "What journal entry records the August price change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01146.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the measurement alternative for equity securities without a readily determinable fair value. The idea: shares of a private company have no market price to remeasure to each year. Rather than force an estimate, the investor may carry them at cost and move that cost only when the market gives a real signal, a price from an actual, orderly sale of the same issuer's shares.\n\nThe rule: for an equity security without a readily determinable fair value, an entity may elect, investment by investment, to measure it at cost, plus or minus observable price changes in orderly transactions for the identical or a similar security of the same issuer, less impairment. The changes go to net income. At each reporting date, the entity makes a qualitative assessment of impairment.\n\nApplied to Grizzly: the August sale to a venture fund was orderly and in identical shares, so it is an observable price change, and the 5,000 shares go from $250,000 to $280,000. The December sale was a distress sale, forced on a founder facing bankruptcy and rushed through in a week, so it is not orderly and gives no reliable signal of value. The dividend is income, not a reduction, and no impairment was indicated. The carrying amount is $280,000.\n\nThe chapter's section on [The Measurement Alternative](/far/assets/investments#the-measurement-alternative) gives the formula and the impairment test.",
+      "followups": [
+        "Would a later orderly sale at $50 lower the carrying amount?",
+        "How is impairment measured under the measurement alternative?",
+        "Can a listed company's shares use this alternative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01146.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cost.** 5,000 shares for $250,000, or $50 a share.\n2. **Find the observable price changes.** August: identical shares at $56 in an orderly transaction, which counts. December: a forced sale by a founder facing bankruptcy, which is not orderly and does not count.\n3. **Remeasure.** 5,000 × $56 = $280,000, a $30,000 increase reported in net income.\n4. **Check impairment.** The qualitative assessment found none, so there is no write-down.\n5. **Treat the dividend as income.** The $4,000 is dividend income and does not change the carrying amount.\n\nThe answer is $280,000. On the exam, test each transaction against three conditions: orderly, identical or similar, and same issuer.",
+      "followups": [
+        "What if the December sale had been orderly?",
+        "How is the $30,000 increase reported?",
+        "What happens if impairment is indicated next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01146.mcq-explain-choices": 1,
+    "MCQ-FAR-01146.mcq-concept": 1,
+    "MCQ-FAR-01146.mcq-steps": 1
+  }
+}

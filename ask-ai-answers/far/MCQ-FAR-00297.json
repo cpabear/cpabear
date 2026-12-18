@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00297",
+  "hash": "2c29563424ca",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00297.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $113,400. Polar capitalizes the license and the external costs of getting the software ready for use, then amortizes from July 1, when it is ready.\n\n**$100,800.** This takes a full year of amortization: $126,000 ÷ 5 = $25,200, and $126,000 - $25,200 = $100,800. Amortization begins when the software is ready for its intended use, July 1, so Year 2 has only six months.\n\n**$105,000.** This starts amortization on March 1, when Polar bought the license: $25,200 × 10/12 = $21,000, and $126,000 - $21,000 = $105,000. The four months of installation and testing come before the software is ready for use, so they carry no amortization.\n\n**$113,400.** This is the answer. Cost is $90,000 + $30,000 + $6,000 = $126,000. Six months of amortization is $126,000 ÷ 5 × 6/12 = $12,600, leaving $113,400.\n\n**$124,200.** This also capitalizes the $8,000 of training and $4,000 of data conversion, for a cost of $138,000 and six months of amortization of $13,800. Training and data conversion are expensed as incurred, because they prepare Polar's people and records, not the software.\n\nThe $12,000 of training and data conversion is Year 2 expense on its own, apart from the amortization.",
+      "followups": [
+        "How would Polar record the purchase and the expensed costs?",
+        "Is cash paid for the license an investing outflow?",
+        "What if Polar used a three-year useful life instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00297.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into the cost of purchased internal-use software, and when its amortization starts.\n\nThe idea: software bought to run the business is an intangible asset. Its cost is what it takes to get the software itself working, the way equipment's cost includes installation. Spending that prepares the company's people or records is not part of the software, so it is expensed.\n\nThe rules under ASC 350-40:\n\n| Cost | Treatment |\n|---|---|\n| License price | Capitalize |\n| External installation, configuration, coding, testing | Capitalize |\n| Training employees | Expense as incurred |\n| Converting data | Expense as incurred |\n\nThe capitalized cost is amortized on a straight-line basis over the useful life, starting when the software is **ready for its intended use**, not when it is bought.\n\nFor Polar:\n\n- Capitalized: $90,000 + $30,000 + $6,000 = $126,000.\n- Expensed: $8,000 + $4,000 = $12,000.\n- Annual amortization: $126,000 ÷ 5 = $25,200.\n- Year 2 amortization, July 1 to December 31: $25,200 × 6/12 = $12,600.\n- Carrying amount: $126,000 - $12,600 = $113,400.\n\nSee [Purchased Software](/far/assets/intangible-assets#purchased-software).",
+      "followups": [
+        "How is purchased software tested for impairment?",
+        "Why does amortization wait until the software is ready?",
+        "What if the vendor bundled a year of maintenance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00297.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** Capitalize the license ($90,000), installation and configuration ($30,000), and testing ($6,000). Expense the training ($8,000) and data conversion ($4,000).\n2. **Total the capitalized cost.** $90,000 + $30,000 + $6,000 = $126,000.\n3. **Compute annual amortization.** $126,000 ÷ 5 = $25,200.\n4. **Count the months in Year 2.** Amortization starts when the software is ready for use, July 1, so July through December: 6 months.\n5. **Compute Year 2 amortization.** $25,200 × 6/12 = $12,600.\n6. **Find the carrying amount.** $126,000 - $12,600 = $113,400.\n\nOn the exam, watch for two dates: the purchase date and the ready-for-use date. Amortization runs from the second.",
+      "followups": [
+        "What is Polar's total Year 2 expense for the software?",
+        "What is the carrying amount at December 31, Year 3?",
+        "What if the software was ready on October 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00297.mcq-explain-choices": 1,
+    "MCQ-FAR-00297.mcq-concept": 1,
+    "MCQ-FAR-00297.mcq-steps": 1
+  }
+}

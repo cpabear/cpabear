@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00752",
+  "hash": "1c4b20c3325a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00752.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. The Bruin dividend qualifies at the 50% rate for ownership of less than 20%: 50% × $40,000 = $20,000. The Kodiak dividend fails the holding period test, so it gets no deduction.\n\n**$0.** This denies the deduction because both stakes are less than 20%. Small stakes still qualify: a corporation that owns less than 20% of the payer deducts 50% of the dividends, as long as the other tests are met. Bruin's dividend meets them.\n\n**$20,000.** This is the answer. Polar has owned 15% of Bruin for three years, so the $40,000 dividend qualifies at 50%. Polar held the Kodiak shares for only about 30 days, from 10 days before the ex-dividend date to 20 days after, not more than 45 days, so that $10,000 dividend is fully taxable.\n\n**$25,000.** This includes the Kodiak dividend: 50% × ($40,000 + $10,000) = $25,000. A dividend qualifies only if the stock is held more than 45 days during the 91-day period that begins 45 days before the ex-dividend date. About 30 days falls short.\n\n**$26,000.** This applies the 65% rate to the Bruin dividend: 65% × $40,000 = $26,000. The 65% rate is for ownership of 20% to less than 80%. Polar owns 15% of Bruin, so its rate is 50%.\n\nThe statement that the taxable income limit does not apply removes one step, so the answer depends only on the rate and the holding period.",
+      "followups": [
+        "Why does the holding period test exist?",
+        "What if Polar had held Kodiak shares for 50 days?",
+        "When does the 91-day window begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00752.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two conditions for the dividends-received deduction: the ownership percentage, which sets the rate, and the holding period, which decides whether a dividend qualifies at all.\n\nThe rate follows the recipient's ownership of the paying corporation: 50% for less than 20%, 65% for 20% to less than 80%, and 100% for 80% or more.\n\nThe holding period test stops a corporation from buying stock just before a dividend and selling it just after, collecting a mostly deductible dividend and a capital loss on the sale. The stock must be held more than 45 days during the 91-day period that begins 45 days before the ex-dividend date. A dividend that fails the test gets no deduction.\n\n| Dividend | Ownership | Holding period | DRD |\n|---|---|---|---:|\n| Bruin, $40,000 | 15%, held three years | Met | 50% × $40,000 = $20,000 |\n| Kodiak, $10,000 | Less than 1%, held about 30 days | Not met | $0 |\n\nPolar's Kodiak trade is the pattern the test targets: bought 10 days before the ex-dividend date and sold 20 days after. So only the Bruin dividend qualifies, and Polar's DRD is $20,000. See [Dividends that do not qualify](/reg/taxation-of-entities/c-corporation#dividends-that-do-not-qualify).",
+      "followups": [
+        "Which other dividends never qualify for the DRD?",
+        "Is the holding period longer for preferred stock?",
+        "Does a mutual fund dividend qualify for the DRD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00752.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each dividend's holding period.** Bruin: held three years, so it passes. Kodiak: bought 10 days before the ex-dividend date and sold 20 days after, about 30 days, not more than 45. It fails, so the $10,000 is fully taxable.\n2. **Pick the rate for each qualifying dividend.** Polar owns 15% of Bruin, less than 20%: 50%.\n3. **Compute the DRD.** 50% × $40,000 = $20,000.\n4. **Check the taxable income limit.** The question says it does not apply.\n5. **Answer.** $20,000.\n\nOn the exam, a stem that gives purchase and sale dates around an ex-dividend date is testing the holding period. Count the days held, and compare them with the more-than-45-day requirement.",
+      "followups": [
+        "What if Polar had owned 25% of Bruin?",
+        "What if the Bruin dividend had come from a REIT?",
+        "How much of the $50,000 of dividends is taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00752.mcq-explain-choices": 1,
+    "MCQ-REG-00752.mcq-concept": 1,
+    "MCQ-REG-00752.mcq-steps": 1
+  }
+}

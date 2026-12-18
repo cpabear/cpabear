@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01405",
+  "hash": "d35e7b1c5d5c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01405.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,880,000; $6,000,000. The two views treat the same bond issue differently: the government-wide statements report a liability net of the discount, while the governmental fund reports the face amount as an other financing source and the discount separately.\n\n**$5,790,000; $6,000,000.** The fund amount is right, but this subtracts the $90,000 of issuance costs from the liability, the way a business presents debt issuance costs under FASB standards. In the government-wide statements, issuance costs other than prepaid bond insurance are expensed when incurred. The $5,790,000 is simply the cash the city kept.\n\n**$5,880,000; $5,880,000.** The liability is right, but this nets the $120,000 discount against the fund's other financing sources. In a governmental fund, the face amount of the bonds is an other financing source and the discount is a separate other financing use.\n\n**$5,880,000; $6,000,000.** This is the answer. The discount is $6,000,000 × 2% = $120,000, so the liability at issuance is $6,000,000 - $120,000 = $5,880,000. The capital projects fund reports the $6,000,000 face amount as an other financing source.\n\n**$6,000,000; $6,000,000.** The fund amount is right, but this reports the liability at face. Government-wide, bonds are reported with their unamortized premium or discount, which is then amortized over the 10-year life of the bonds.\n\n| Item | Capital projects fund | Governmental activities |\n|---|---|---|\n| Face amount, $6,000,000 | Other financing source | Liability |\n| Discount, $120,000 | Other financing use | Reduces the liability |\n| Issuance costs, $90,000 | Debt service expenditure | Expense |",
+      "followups": [
+        "How would a premium change both amounts?",
+        "What if part of the costs were for bond insurance?",
+        "How is the discount amortized in governmental activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01405.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a bond issue is reported in a governmental fund and in the government-wide statements.\n\nIn plain English, the capital projects fund cares only about the resources the bond issue brings in and what it spends, so it records inflows and outflows and reports no debt. The government-wide statements report the bonds as debt the government owes, much as a business would, with a different rule for issuance costs.\n\nThe rule: in a governmental fund, the face amount of bonds is an other financing source, a premium is an additional other financing source, a discount is an other financing use, and issuance costs are debt service expenditures, whether the government pays them or the underwriter withholds them. Nothing is deferred or amortized. In the government-wide statements, the bonds are a liability reported with their unamortized premium or discount, amortized over the life of the bonds, and issuance costs other than prepaid bond insurance are expensed when incurred.\n\nApplied to Bear City: the bonds were issued at 98, a $120,000 discount. Governmental activities report a $5,880,000 liability at issuance and a $90,000 expense. The capital projects fund reports a $6,000,000 other financing source, a $120,000 other financing use, and a $90,000 expenditure.\n\nThe chapter works a premium example in [Bond Premiums and Issuance Costs](/far/specialized-reporting/governmental-accounting#bond-premiums-and-issuance-costs).",
+      "followups": [
+        "What cash does the capital projects fund receive?",
+        "Does the interest rate affect either amount?",
+        "What entry records the bonds in the capital projects fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01405.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the discount.** Issued at 98: $6,000,000 × 2% = $120,000.\n2. **Find the government-wide liability.** Face less unamortized discount: $6,000,000 - $120,000 = $5,880,000.\n3. **Keep issuance costs out of the liability.** The $90,000 is an expense government-wide, not a reduction of the bonds.\n4. **Find the fund's other financing sources.** The capital projects fund reports the face amount, $6,000,000.\n5. **Report the rest separately in the fund.** The $120,000 discount is an other financing use and the $90,000 of costs is a debt service expenditure. Cash received is $6,000,000 - $120,000 - $90,000 = $5,790,000.\n\nThe answer is $5,880,000; $6,000,000. Exam habit: in a governmental fund, never net anything against the face amount; report the premium, discount, and costs on their own lines.",
+      "followups": [
+        "What if the bonds were issued at 102?",
+        "How does the 5% interest affect the capital projects fund?",
+        "What expense do governmental activities report at issuance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01405.mcq-explain-choices": 1,
+    "MCQ-FAR-01405.mcq-concept": 1,
+    "MCQ-FAR-01405.mcq-steps": 1
+  }
+}

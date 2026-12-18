@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00938",
+  "hash": "f189b3fbd5d5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00938.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $821,000. In a periodic system, cost of goods sold is beginning inventory plus purchases less ending inventory, so a cutoff error in either purchases or the count flows straight into it. Each item in the cutoff review fixes one side:\n\n- The $12,000 of goods shipped FOB destination were not Panda's until they arrived on January 4, Year 3, so they come out of Year 2 purchases. They were rightly left out of the count.\n- The $7,000 of goods received and counted on December 29 were Panda's at year-end, so their invoice belongs in Year 2 purchases, not Year 3.\n- The $4,000 of goods shipped FOB shipping point were Panda's from December 30 and are correctly in Year 2 purchases, but they were in transit, so they are added to the count.\n\n**$821,000.** This is the answer. Purchases are $860,000 - $12,000 + $7,000 = $855,000, ending inventory is $170,000 + $4,000 = $174,000, and cost of goods sold is $140,000 + $855,000 - $174,000 = $821,000.\n\n**$825,000.** This corrects purchases but leaves ending inventory at the count: $140,000 + $855,000 - $170,000. Panda owned the goods shipped FOB shipping point while they were in transit, so they belong in ending inventory.\n\n**$830,000.** This uses the records as they stand: $140,000 + $860,000 - $170,000. Two of the items are cutoff errors in purchases, and the third is owned inventory missing from the count.\n\n**$833,000.** This leaves the FOB destination goods in purchases: $140,000 + $867,000 - $174,000, where $867,000 is $860,000 + $7,000. Those goods are a Year 3 purchase.",
+      "followups": [
+        "What if the FOB destination goods had been counted?",
+        "Would a perpetual system change the answer?",
+        "Which items need entries in Panda's books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00938.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how cutoff errors reach cost of goods sold in a periodic system. With no perpetual records, the count sets ending inventory, and cost of goods sold is whatever the identity leaves over:\n\n$$\\text{Cost of goods sold} = \\text{Beginning inventory} + \\text{Net purchases} - \\text{Ending inventory}$$\n\nBecause it is a residual, every error in purchases or in the count lands in cost of goods sold. The fix is to put each item where ownership says it belongs. Title passes at shipment under FOB shipping point and on arrival under FOB destination, and goods physically received are owned.\n\n| Item | Purchases | Ending inventory | Cost of goods sold |\n|---|---:|---:|---:|\n| FOB destination, arrived in Year 3 | (12,000) | | (12,000) |\n| Received December 29, invoice in Year 3 | 7,000 | | 7,000 |\n| FOB shipping point, in transit | | 4,000 | (4,000) |\n| **Net correction** | | | **(9,000)** |\n\nThe records give $140,000 + $860,000 - $170,000 = $830,000, and the corrections lower it by $9,000 to $821,000. Note the signs: an addition to purchases raises cost of goods sold, while an addition to ending inventory lowers it. The chapter explains the identity in [Rollforwards Under a Periodic System](/far/accounting-basics/reconciling-inventory-ppe-and-payables#rollforwards-under-a-periodic-system).",
+      "followups": [
+        "Why does cost of goods sold absorb every count error?",
+        "How does freight-in enter the periodic rollforward?",
+        "What is the effect of these errors on gross profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00938.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the identity.** Cost of goods sold = beginning inventory + purchases - ending inventory. Beginning inventory is correct at $140,000.\n2. **Decide who owned each item at December 31.** FOB destination goods arriving January 4 belonged to the seller. Goods received December 29 belonged to Panda. FOB shipping point goods shipped December 30 belonged to Panda.\n3. **Correct purchases.** Remove the FOB destination goods and add the goods received in December: $860,000 - $12,000 + $7,000 = $855,000. The FOB shipping point invoice is already in Year 2.\n4. **Correct ending inventory.** The goods received December 29 were counted. The FOB shipping point goods were not, so add them: $170,000 + $4,000 = $174,000.\n5. **Compute cost of goods sold.** $140,000 + $855,000 - $174,000 = $821,000.\n\nOn the exam, check every cutoff item twice: is it in the right period's purchases, and is it in the count? An item can be right on one side and wrong on the other.",
+      "followups": [
+        "What if the December 29 goods had not been counted?",
+        "How do I tell which side an item corrects?",
+        "What entries would correct Panda's purchases account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00938.mcq-explain-choices": 1,
+    "MCQ-FAR-00938.mcq-concept": 1,
+    "MCQ-FAR-00938.mcq-steps": 1
+  }
+}

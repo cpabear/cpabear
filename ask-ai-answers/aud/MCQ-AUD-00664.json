@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00664",
+  "hash": "97a3c7439041",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00664.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is having another employee post payments to customer accounts. Lapping needs one person who both handles receipts and posts to customer accounts. Take away the posting, and the clerk has no way to credit an earlier customer's account with a later customer's payment.\n\n**Having another employee post payments to customer accounts.** This is the answer. It removes the duty that lapping depends on. The clerk could still pocket a check, but could not move the shortage from one customer's account to another to hide it, which is what lapping is.\n\n**Depositing each day's receipts intact.** Here the clerk both lists the checks and prepares the deposit, so no one else knows what came in. A withheld check simply never appears on the list or the deposit, and the clerk still controls the postings that hide the shortage.\n\n**Having the clerk also prepare the bank reconciliation.** This adds another incompatible duty instead of removing one. The reconciliation would not reveal lapping anyway: the later payments that cover the theft are deposited, so the bank and the books agree, and the misstatement is in which customer got the credit.\n\n**Requiring a two-week vacation.** A required vacation is a detective measure. Lapping needs daily upkeep, so it may come to light while someone else does the clerk's work, but that exposes the scheme after it has started rather than preventing it.\n\nThe supervisor's approval of credit memos is there to distract. It guards against a different cover-up, hiding a theft by writing off a customer's balance, and it is already in place.",
+      "followups": [
+        "How would the auditor detect lapping that has already started?",
+        "Why does a credit memo approval matter for other thefts?",
+        "What other duties should the clerk not combine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00664.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between preventing lapping and detecting it, and which control does the preventing.\n\nLapping works only when one person handles cash receipts and can also post to customer accounts. The employee takes one customer's payment and covers the gap with the next customer's payment, then the next, so the shortage moves from account to account. Every step needs access to the postings.\n\n| Control | Kind | What it does to lapping |\n|---|---|---|\n| Separating posting to customer accounts from handling receipts | Preventive | Removes the ability to shift credits, so the scheme cannot start |\n| Required vacations | Detective | The scheme needs daily upkeep and may surface when someone else steps in |\n| Comparing deposit detail with customer postings; confirming receivables | Detective | Finds misapplied or late credits after the fact |\n\nAt Grizzly, one clerk opens the mail, lists the checks, prepares the deposit, and posts to the subsidiary ledger. The most effective change is to give the posting to another employee, so the person who touches the cash cannot also decide which customer gets the credit. Depositing receipts intact does not help when the same clerk lists them, and adding the bank reconciliation to the clerk's duties concentrates them further. The supervisor's approval of credit memos guards against a different cover-up, writing off a customer's balance. See [Lapping](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#lapping).",
+      "followups": [
+        "How does confirming receivables expose lapping?",
+        "What does a lapping trail look like in the ledger?",
+        "Should the clerk who lists checks also make the deposit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00664.mcq-explain-choices": 1,
+    "MCQ-AUD-00664.mcq-concept": 1,
+    "MCQ-AUD-00664.mcq-remember": 1
+  }
+}

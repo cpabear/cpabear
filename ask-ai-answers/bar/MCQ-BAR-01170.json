@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01170",
+  "hash": "0f553ab42812",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01170.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The water utility's bill to the police department for water.\" It is the only item here that survives into the statement of activities as both a revenue and an expense.\n\n**The water utility's bill to the police department for water.** This is the answer. It is an interfund service provided and used between functions in different columns. Public safety really incurs a water cost, and the utility really earns charges for services, so neither side is eliminated: governmental activities report the expense in the public safety function, and business-type activities report the charges for services.\n\n**The motor pool's bill to the police department for vehicle use.** This is an interfund service too, but internal service funds are the exception. The motor pool serves mainly governmental departments, so its own costs, such as its salaries and depreciation, are already in governmental activities. Keeping its billings would count those costs twice, so the billings are eliminated and any profit or loss is allocated back to the functions billed.\n\n**The General Fund's transfer to the debt service fund for bond payments.** A transfer is not a revenue or an expense; it is a transfer in and a transfer out. Both funds are governmental, so the two sides are eliminated within the governmental activities column.\n\n**The General Fund's operating subsidy to the water utility.** This transfer crosses between governmental and business-type activities, so it is not eliminated. But it goes on the transfers line, negative for governmental activities and positive for business-type activities, not as a revenue and an expense, and it offsets in the total column.",
+      "followups": [
+        "What happens to the motor pool's profit or loss?",
+        "Are services between two governmental functions eliminated?",
+        "What if the motor pool mainly served enterprise funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01170.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which interfund activities survive into the government-wide statement of activities, and in what form.\n\nThe idea: the statement of activities shows what each function costs and what pays for it. An interfund service at real prices reflects a real cost of the buying function, so it stays. Other interfund flows only move the government's own resources around, so they are either eliminated within a column or shown on a separate line that offsets in the total column.\n\n| Item | Government-wide treatment |\n|---|---|\n| Interfund service between functions | Not eliminated: revenue of the seller, expense of the buyer |\n| Internal service fund billing to governmental departments | Eliminated; profit or loss allocated back to the functions billed |\n| Transfer within one column | Eliminated |\n| Transfer between columns | Transfers line, offsetting in the total column |\n\nApplied to the four items: the water utility's bill to the police is an interfund service between functions, so public safety reports a water expense and the utility reports charges for services. The motor pool's bill is eliminated, because the motor pool's own costs are already in governmental activities. The transfer to the debt service fund is eliminated within governmental activities. The subsidy to the water utility goes on the transfers line. Only the water bill appears as both a revenue and an expense. See [Eliminations in the Government-Wide Statements](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#eliminations-in-the-government-wide-statements).",
+      "followups": [
+        "Why would keeping the motor pool's billings double-count costs?",
+        "Where do transfers appear in the statement of activities?",
+        "Does the water bill create an internal balance if unpaid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01170.mcq-explain-choices": 1,
+    "MCQ-BAR-01170.mcq-concept": 1,
+    "MCQ-BAR-01170.mcq-remember": 1
+  }
+}

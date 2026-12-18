@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01688",
+  "hash": "fc2a0ccaf9c8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01688.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"In a classified format, separating current from noncurrent items.\" A proprietary fund's statement of net position must be classified; only the government-wide statement may use an order-of-liquidity format.\n\n**In order of liquidity, to match the government-wide statement.** The order-of-liquidity presentation is an option only for the government-wide statement of net position. The fund statements do not follow the government-wide choice, and proprietary funds have no such option.\n\n**In either format, if applied consistently.** Consistency matters when a choice exists, but here there is none. GASB requires the classified format for proprietary funds, so the airport fund cannot elect the other.\n\n**In a classified format, with the designated cash shown as restricted.** The format is right, but the treatment of the $500,000 is not. A designation by the county board is the government's own decision, which the board can change, not an external restriction. Designated amounts stay in unrestricted net position.\n\n**In a classified format, separating current from noncurrent items.** This is the answer. The airport fund shows current assets (cash and receivables) apart from noncurrent assets (capital assets), and current liabilities (accounts payable and the revenue bonds due within a year) apart from noncurrent liabilities (the rest of the bonds).",
+      "followups": [
+        "How is net investment in capital assets computed?",
+        "Is the current portion of revenue bonds a current liability?",
+        "Why is a debt service reserve restricted but a designation not?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01688.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the format of a proprietary fund's statement of net position.\n\nThe idea is that proprietary funds report like businesses, and a business balance sheet separates what will be collected or paid within a year from what will not. That split lets readers judge the fund's short-term liquidity.\n\nThe rule: a proprietary fund's statement of net position must use a classified format, separating current from noncurrent assets and liabilities. The government-wide statement of net position may instead list assets and liabilities in order of liquidity, but proprietary funds do not have that choice. Net position is the residual, assets plus deferred outflows less liabilities and deferred inflows, split into net investment in capital assets, restricted, and unrestricted. Designations by the governing board are not restrictions, so they stay in unrestricted.\n\nApplied to Grizzly County: the government-wide statement's order-of-liquidity format does not carry over to the airport fund. The fund shows cash and receivables as current assets and capital assets as noncurrent, and splits the revenue bonds into the part due within a year (current) and the rest (noncurrent). The $500,000 the board designated for a runway is still unrestricted.\n\nSee [Statement of Net Position](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-net-position), which shows the water utility's classified statement.",
+      "followups": [
+        "What are the three components of net position?",
+        "How do deferred outflows affect total net position?",
+        "Is accrued interest on revenue bonds a current liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01688.mcq-explain-choices": 1,
+    "MCQ-BAR-01688.mcq-concept": 1
+  }
+}

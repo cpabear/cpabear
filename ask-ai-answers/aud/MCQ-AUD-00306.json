@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00306",
+  "hash": "bfaf6e8a8de7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00306.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear's ERP capturing each sale and reporting daily sales to managers. Producing relevant, quality information and getting it to the people who need it is Principle 13, the first principle of the information and communication component.\n\n**Assessing how a planned ERP upgrade could affect controls.** This involves a system, but the activity is the analysis of a change. Identifying and assessing changes that could significantly affect internal control is Principle 9, in risk assessment.\n\n**Internal audit reporting deficiencies to the audit committee.** This is a communication, which makes it tempting. But evaluating deficiencies and communicating them in a timely manner to those responsible for corrective action, including senior management and the board, is Principle 17, in monitoring activities. The report is how monitoring gets problems fixed.\n\n**The audit committee meeting privately with the external auditor.** This is the board's independence from management and its oversight of internal control, which is Principle 2, in the control environment.\n\n**The ERP capturing each sale and reporting daily sales.** This is the answer. The system captures and processes transactions and delivers accurate, timely information to the managers who use it, which is exactly what this component covers. What places an activity here is that it produces or moves information.\n\nNote where the line falls. If a manager reviewed that daily report to find and correct errors, the review would be a control activity, and a review that used the report to judge whether controls are working would be monitoring. The component covers producing and delivering the report, not the reviews that use it.",
+      "followups": [
+        "What are Principles 14 and 15 about?",
+        "Is an anonymous hotline part of information and communication?",
+        "How do ongoing and separate evaluations differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00306.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs in COSO's information and communication component, and where its edges are.\n\nIn plain terms, internal control runs on information. People can carry out their control responsibilities only if the right information is produced and reaches them. This component covers the systems that capture and process transactions and the channels that share expectations and problems, inside and outside the entity. It has three principles:\n\n| # | Principle |\n|---|---|\n| 13 | Obtain or generate and use relevant, quality information to support internal control |\n| 14 | Communicate internally, including objectives and responsibilities for internal control |\n| 15 | Communicate with external parties about matters affecting internal control |\n\nThe test is whether the activity **produces or moves information**. What someone then does with the information can put an activity in another component:\n\n- A review that uses information to find and correct errors is a **control activity**.\n- A review that uses it to judge whether controls are working is **monitoring**.\n- Reporting deficiencies to those who must correct them is Principle 17, also **monitoring**, even though it is a communication.\n\nApplied to Bear, the ERP that captures each sale and reports daily sales to managers produces quality information and delivers it, so it is Principle 13. The ERP upgrade assessment is risk assessment (Principle 9), internal audit's report of deficiencies is monitoring (Principle 17), and the audit committee's private meetings with the auditor are control environment oversight (Principle 2). See [Information and Communication](/aud/internal-control/coso-framework#information-and-communication).",
+      "followups": [
+        "Which component covers a supervisor's review of reconciliations?",
+        "When is communicating with the auditor Principle 15?",
+        "Why is the control environment called the tone at the top?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00306.mcq-explain-choices": 2,
+    "MCQ-AUD-00306.mcq-concept": 2,
+    "MCQ-AUD-00306.mcq-remember": 2
+  }
+}

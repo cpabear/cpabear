@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01720",
+  "hash": "6c97a10bcf59",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01720.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an unmodified opinion, with the departure described in the RSI section. MD&A is required supplementary information, not part of the basic financial statements, so a problem with it never changes the opinion on those statements.\n\n**A qualified opinion.** This treats the departure as if it were a misstatement of the basic financial statements. It is not. The statements are presented fairly in accordance with GAAP, and MD&A sits outside them as RSI, so there is nothing in the statements to qualify.\n\n**An unmodified opinion, with no mention of the MD&A.** The opinion is right, but the report cannot stay silent. Because GASB requires MD&A, the auditor's report has a section on required supplementary information, and a material departure from GASB's requirements is described there.\n\n**An unmodified opinion, with the departure described in the RSI section.** This is the answer. The opinion on the basic statements stands, and the RSI section of the report says that the MD&A departs materially from GASB's requirements, here by leaving out a required section and adding a forecast. The same section handles an omitted MD&A and an auditor who cannot complete the limited procedures.\n\n**An adverse opinion on the MD&A.** The auditor applies limited procedures to RSI, such as inquiries of management and comparisons with the statements, and expresses no opinion on it at all, favorable or adverse. A problem is described, not given an opinion.\n\n| Problem with MD&A | Opinion on the basic statements | Where it is reported |\n|---|---|---|\n| Omitted | Not affected | RSI section of the report |\n| Departs materially from GASB's requirements | Not affected | RSI section of the report |\n| Limited procedures cannot be completed | Not affected | RSI section of the report |",
+      "followups": [
+        "Who is responsible for preparing MD&A?",
+        "How does the auditor treat the letter of transmittal?",
+        "What if the county had left MD&A out entirely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01720.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a problem with MD&A affects the auditor's report. The idea is that MD&A is required, but it is not part of what the auditor gives an opinion on. It is required supplementary information (RSI), which sits outside the basic financial statements.\n\nThe rule follows from that classification. The auditor applies limited procedures to RSI and expresses no opinion on it. So whatever goes wrong with MD&A, the opinion on the basic financial statements is the one those statements deserve. Instead, the auditor's report has a section on required supplementary information that describes the problem. That section covers three situations:\n\n- Management omits MD&A.\n- MD&A is presented but departs materially from GASB's requirements.\n- The auditor cannot complete the limited procedures.\n\nApplied to Grizzly County: its MD&A drops the section on currently known facts, decisions, or conditions and adds a five-year forecast, which MD&A may not contain. The auditor judges this a material departure. The basic statements are presented fairly, so Honeycomb & Hollow LLP issues an unmodified opinion and describes the departure in the RSI section of its report.\n\nThe chapter's section on [When MD&A Is Omitted](/bar/governmental-financial-statements/managements-discussion-and-analysis#when-mda-is-omitted) walks through the omission case with Grizzly County's Year 2 statements.",
+      "followups": [
+        "Why is a forecast not allowed in MD&A?",
+        "What limited procedures does the auditor apply to MD&A?",
+        "Does the same rule apply to the budgetary comparison schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01720.mcq-explain-choices": 1,
+    "MCQ-BAR-01720.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00914",
+  "hash": "ecfa9b6a90c0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00914.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $550,000. Investing activities in a proprietary fund are buying and selling investments and receiving interest and dividends on them: -$2,500,000 + $1,800,000 + $150,000 = -$550,000, so net cash used is $550,000.\n\n**$550,000.** This is the answer: purchases of investments of $2,500,000, offset by sales proceeds of $1,800,000 and interest received of $150,000.\n\n**$700,000.** This leaves out the $150,000 of interest received: -$2,500,000 + $1,800,000 = -$700,000. FASB would classify interest received as operating, but in a proprietary fund interest and dividends received are investing inflows.\n\n**$970,000.** This also subtracts the $420,000 of interest paid on the revenue bonds: -$550,000 - $420,000 = -$970,000. The bonds built a treatment plant, so the interest is on capital-related debt, a capital and related financing outflow.\n\n**$1,550,000.** This adds the $1,000,000 pump station: -$550,000 - $1,000,000 = -$1,550,000. FASB would put a purchase of property in investing activities, but in a proprietary fund buying capital assets is a capital and related financing activity.\n\nBoth excluded items, the interest paid and the pump station, belong in capital and related financing: -$420,000 - $1,000,000 = -$1,420,000 there.",
+      "followups": [
+        "Why does GASB treat interest received as investing?",
+        "Where would interest on a short-term operating loan go?",
+        "Where would proceeds from selling an old pump go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00914.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a proprietary fund's **investing activities** category is narrower than FASB's.\n\nThe idea: in a FASB statement, investing activities include buying property, plant, and equipment, and interest received is operating. GASB pulls capital assets out into their own category, capital and related financing, and moves interest received into investing. What is left in investing is the fund's handling of financial investments and the return they earn.\n\nThe rule: investing activities are buying and selling investments and receiving interest and dividends. Capital asset purchases and sales, and the interest paid on debt that financed them, are capital and related financing.\n\n| Item | GASB (proprietary fund) | FASB |\n|---|---|---|\n| Purchase and sale of investments | Investing | Investing |\n| Interest and dividends received | Investing | Operating |\n| Interest paid on capital-related debt | Capital and related financing | Operating |\n| Purchase of capital assets | Capital and related financing | Investing |\n\nFor the water utility fund:\n\n| Cash flow | Amount |\n|---|--:|\n| Purchase of investments | ($2,500,000) |\n| Proceeds from sales of investments | 1,800,000 |\n| Interest received on investments | 150,000 |\n| Net cash used by investing activities | ($550,000) |\n\nSee [Statement of Cash Flows](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-cash-flows).",
+      "followups": [
+        "Where does a program loan fund report its loan collections?",
+        "How would the pump station purchase appear under FASB?",
+        "Do purchases of cash equivalents count as investing activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00914.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the investment flows.** Purchase of investments ($2,500,000), sales proceeds $1,800,000, and interest received $150,000.\n2. **Exclude the capital items.** Interest on the treatment plant bonds ($420,000) and the pump station ($1,000,000) are capital and related financing.\n3. **Net the investing flows.** -$2,500,000 + $1,800,000 + $150,000 = -$550,000. The negative result means the fund used cash: it bought more investments than it sold.\n4. **Place the excluded items.** Capital and related financing shows ($420,000) + ($1,000,000) = ($1,420,000) from these two lines.\n\nThe answer is $550,000 of net cash used by investing activities.\n\nOn the exam, list GASB's four categories as headings and drop each cash flow under one. Interest received on investments goes under investing, and anything tied to a capital asset goes under capital and related financing, which is where the FASB habits pull the wrong way.",
+      "followups": [
+        "Where would the bond principal payments go?",
+        "What if the fund also received $30,000 of dividends?",
+        "Would a gain on selling investments change the cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00914.mcq-explain-choices": 1,
+    "MCQ-BAR-00914.mcq-concept": 1,
+    "MCQ-BAR-00914.mcq-steps": 1
+  }
+}

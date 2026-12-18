@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01838",
+  "hash": "d3928c57cf27",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01838.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to perform a compilation and disclose the lack of independence. A compilation gives the bank the report it requires without any assurance, and it is the one engagement with a report that a CPA who is not independent can still perform.\n\n**Decline.** This treats independence as a requirement for every engagement that ends in a report. Among the SSARS engagements, only a review requires independence. A CPA who is not independent may still compile statements and issue a compilation report, as long as the report says so.\n\n**Perform a compilation and disclose the lack of independence.** This is the answer. A compilation ends in a report but expresses no opinion, conclusion, or assurance, which matches what the bank asked for. Because the CPA's sister is Kodiak's chief financial officer, a close relative in a key position, the report must include a statement such as \"We are not independent with respect to Kodiak Corp.\" Giving the reason is optional, but a CPA who gives reasons must describe all of them.\n\n**Perform a preparation engagement with a legend on each page.** A preparation engagement needs no independence, but it ends in no report. The statement on each page that no assurance is provided takes the report's place, so the bank would not get the report it requires.\n\n**Perform a review and disclose the lack of independence.** A review requires independence, and disclosure does not make up for its absence. An accountant who is not independent must decline or withdraw from a review. A review would also give limited assurance, more than the bank asked for.\n\n| Engagement | Report | Independence |\n|---|---|---|\n| Preparation | None | Not required, never disclosed |\n| Compilation | Yes | Not required, lack disclosed |\n| Review | Yes | Required |\n\nKodiak's $9,000,000 of revenue does not affect the choice.",
+      "followups": [
+        "Must the compilation report say why the CPA is not independent?",
+        "Could the CPA prepare the statements without mentioning independence?",
+        "What if the bank later asks for a review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01838.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the ladder of service under the SSARSs and where independence fits on it.\n\nThe idea: a nonissuer can get three levels of service on its financial statements, and each step up the ladder adds something. A preparation engagement produces statements with no report and no assurance. A compilation adds a report but still no assurance. A review adds limited assurance, built on procedures, and requires independence.\n\nThe rule: independence is not required in a preparation engagement, and because there is no report, a lack of it is never disclosed. Independence is not required in a compilation either, but the compilation report must disclose a lack of it. Independence is required in a review, and an accountant who is not independent must decline the review. All three engagements need a written engagement letter signed by the accountant and by management or those charged with governance.\n\nApplied to Kodiak: the bank wants a report from the CPA but no assurance. That rules out a preparation engagement, which has no report, and makes a review more than the bank needs. A review is also impossible here: the CPA's sister is Kodiak's chief financial officer, a close relative in a key position, so the CPA is not independent. A compilation fits both facts. The CPA compiles the statements, and the report states that the CPA is not independent of Kodiak.\n\nSee [Overview of Service Levels](/aud/attestation-and-review-engagements/accounting-and-review-services#overview-of-service-levels).",
+      "followups": [
+        "What does every SSARS engagement require, whatever the level?",
+        "Why does a preparation engagement never disclose independence?",
+        "What does a review add beyond a compilation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01838.mcq-explain-choices": 1,
+    "MCQ-AUD-01838.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01853",
+  "hash": "f01ca7a3a807",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01853.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. A transfer between appropriations changes both departments' final budgets, and with control at the department level, each department is measured against its own final appropriation.\n\n**$0.** This compares total spending, $4,090,000 + $800,000 = $4,890,000, with total appropriations of $4,900,000. That comparison would work only if the legal level of control were the fund. Polar controls spending by department, so the police department's unused appropriation cannot cover the parks department's overrun.\n\n**$20,000.** This is the answer. Parks' final appropriation is $900,000 - $120,000 = $780,000, and it spent $800,000, which is $20,000 over. Police's final appropriation is $4,000,000 + $120,000 = $4,120,000, and it spent $4,090,000, within its limit.\n\n**$90,000.** This measures each department against its original appropriation, so police looks $90,000 over ($4,090,000 against $4,000,000) and parks looks well under. But both final budgets reflect the transfer: police is measured against its higher appropriation, and parks against its lower one.\n\n**$110,000.** This lowers the parks appropriation for the transfer, finding the $20,000 overrun, but measures police against its original $4,000,000 and adds a $90,000 overrun. A transfer is one entry that debits the parks appropriation and credits the police appropriation, so it cannot lower one without raising the other.\n\n| Department | Final appropriation | Actual | Over (under) |\n|---|---:|---:|---:|\n| Police | $4,120,000 | $4,090,000 | ($30,000) |\n| Parks | 780,000 | 800,000 | 20,000 |",
+      "followups": [
+        "What if the legal level of control were the fund?",
+        "Did moving $120,000 between departments need board approval?",
+        "How is the transfer between appropriations recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01853.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests transfers between appropriations and how they work with the legal level of budgetary control.\n\n**The idea.** Sometimes a government does not add money to its budget but moves spending authority from one place to another, say from a parks department with money to spare to a police department facing overtime. The move changes who may spend what, so every later comparison of spending with the budget uses the new amounts.\n\n**The rule.** Appropriations is a control account with a subsidiary ledger by department. A transfer debits one department's appropriation and credits another's, so total appropriations and Budgetary Fund Balance do not change, but both departments' final budgets reflect it. An overexpenditure is spending above an appropriation at the legal level of budgetary control. Moving amounts between departments crosses that level, so it needs the governing body's approval, which Polar's board gave.\n\n**Applied here.** After the transfer, police may spend $4,120,000 and parks $780,000. Police spent $4,090,000, within its limit. Parks spent $800,000, which is $20,000 over. Because each department is its own limit, police's $30,000 of unused authority does not cure the parks overrun, even though the fund as a whole spent less than its total appropriations.\n\nSee [Transfers Between Appropriations](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#transfers-between-appropriations).",
+      "followups": [
+        "Can managers move amounts within one department without the board?",
+        "What entry records the transfer from parks to police?",
+        "What if the transfer had been only $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01853.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find police's final appropriation.** $4,000,000 + $120,000 = $4,120,000.\n2. **Find parks' final appropriation.** $900,000 - $120,000 = $780,000.\n3. **Compare police.** Spent $4,090,000 against $4,120,000: $30,000 under, so no overexpenditure.\n4. **Compare parks.** Spent $800,000 against $780,000: $20,000 over.\n5. **Apply the legal level of control.** Control is at the department level, so police's unused $30,000 cannot offset the parks overrun.\n\nThe overexpenditure is $20,000. On the exam, update each department's appropriation for every transfer first, then compare spending at the legal level of control the question names.",
+      "followups": [
+        "What if the board had moved $150,000 instead?",
+        "How does the transfer affect Budgetary Fund Balance?",
+        "What is the available appropriation for police at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01853.mcq-explain-choices": 1,
+    "MCQ-BAR-01853.mcq-concept": 1,
+    "MCQ-BAR-01853.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01203",
+  "hash": "cbae8661deda",
+  "answers": [
+    {
+      "id": "MCQ-REG-01203.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,900. Each reinvested distribution bought shares with a basis equal to the amount reinvested and a holding period that starts on the reinvestment date, so the shares bought in the last 12 months are short-term and take their own basis with them.\n\n**$12,400.** This sets the long-term proceeds apart correctly, $50,000 - $1,600 = $48,400, but subtracts all $36,000 of basis from them. The $1,500 reinvested in the past year is the basis of the short-term shares, so it belongs against their $1,600 of proceeds, not against the long-term shares.\n\n**$13,900.** This is the answer. The long-term shares sold for $48,400, and their basis is the original $25,000 plus the $11,000 reinvested, less the $1,500 that bought the short-term shares: $34,500. Long-term gain is $48,400 - $34,500 = $13,900.\n\n**$14,000.** This gets the total gain right, $50,000 - $36,000, but calls all of it long-term. When the whole position is sold, shares bought with distributions reinvested within the year before the sale are short-term, so $100 of the gain is short-term.\n\n**$25,000.** This is the draft's figure, $50,000 less the original $25,000 only. It leaves the $11,000 of reinvested distributions out of basis, so each of them is taxed a second time: once when paid and again as part of the gain.\n\n| Shares | Proceeds | Basis | Gain |\n|---|---:|---:|---:|\n| Long-term | $48,400 | $34,500 | $13,900 |\n| Short-term | $1,600 | $1,500 | $100 |\n| Total | $50,000 | $36,000 | $14,000 |",
+      "followups": [
+        "What if Fern had taken the distributions in cash instead?",
+        "Why might Form 1099-B show no basis for these shares?",
+        "How does Fern report the $100 short-term gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01203.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basis and holding period of mutual fund shares bought by reinvesting distributions.\n\nIn plain English: when a fund reinvests a distribution, the investor is taxed on the distribution and then, in effect, uses it to buy more shares. That purchase is like any other. It gives the new shares a basis equal to the amount reinvested and starts their own holding period on the reinvestment date.\n\nThe rule: basis in a fund position is the original investment plus every distribution that was reinvested. Distributions taken in cash are taxed the same way but buy nothing, so they add nothing to basis. When the whole position is sold, any shares bought with distributions reinvested within the year before the sale are short-term. A draft that uses only the first check as basis taxes every reinvested distribution twice.\n\nApplied to Fern: total basis is $25,000 + $11,000 = $36,000, and total gain is $50,000 - $36,000 = $14,000. The shares bought with the $1,500 reinvested in the past 12 months sold for $1,600, a $100 short-term gain. Everything else is long-term: $48,400 of proceeds less $34,500 of basis, or $13,900.\n\nSee [Reinvested Dividends](/reg/taxation-of-individuals/how-to-review-form-1040#reinvested-dividends) for the chapter's example and the review error it describes.",
+      "followups": [
+        "Are fund shares bought before 2012 covered securities?",
+        "How are reinvested capital gain distributions treated?",
+        "By how much did the draft overstate Fern's gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01203.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the basis.** Original investment $25,000 + reinvested distributions $11,000 = $36,000.\n2. **Split off the short-term shares.** Their basis is the $1,500 reinvested in the past 12 months, and their proceeds are $1,600.\n3. **Compute the short-term gain.** $1,600 - $1,500 = $100.\n4. **Find the long-term proceeds.** $50,000 - $1,600 = $48,400.\n5. **Find the long-term basis.** $36,000 - $1,500 = $34,500.\n6. **Compute the long-term gain.** $48,400 - $34,500 = $13,900.\n7. **Check the total.** $13,900 + $100 = $14,000, which equals $50,000 - $36,000.\n\nThe long-term gain is $13,900. On the exam, find the total gain first, then carve out the recent reinvestments.",
+      "followups": [
+        "What if no distributions were reinvested in the last year?",
+        "Would distributions taken in cash add to basis?",
+        "What if Fern sold only half of her shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01203.mcq-explain-choices": 1,
+    "MCQ-REG-01203.mcq-concept": 1,
+    "MCQ-REG-01203.mcq-steps": 1
+  }
+}

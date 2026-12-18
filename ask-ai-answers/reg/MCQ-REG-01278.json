@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01278",
+  "hash": "2afb67dff0cd",
+  "answers": [
+    {
+      "id": "MCQ-REG-01278.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is June 15, 2027. Form 1120-S is due on the 15th day of the 3rd month after the end of the corporation's own tax year, and the automatic extension adds six months.\n\n**December 15, 2026.** This is the original due date: the 15th day of the 3rd month after the September 30 year end. It would be the deadline if Panda had not asked for more time, but it filed a timely extension request, so the deadline moves six months later.\n\n**March 15, 2027.** This is the due date for a calendar-year S corporation, applied to a fiscal-year corporation. The deadline runs from Panda's own year end. That its 12 shareholders use the calendar year does not change it.\n\n**June 15, 2027.** This is the answer. The original due date is December 15, 2026, and the six-month extension moves it to June 15, 2027.\n\n**July 15, 2027.** This starts from the C corporation rule. A C corporation's Form 1120 is due on the 15th day of the 4th month after year end, January 15, 2027 here, and six more months give July 15. An S corporation's return is due a month earlier, on the 15th day of the 3rd month, and the extension runs from that date.\n\n| Form 1120-S for | Original due date | Extended due date |\n|---|---|---|\n| Fiscal year ended September 30, 2026 | December 15, 2026 | June 15, 2027 |\n| Calendar year 2026 | March 15, 2027 | September 15, 2027 |",
+      "followups": [
+        "When is a calendar-year S corporation's return due?",
+        "Does Panda itself usually pay any federal income tax?",
+        "What does a Schedule K-1 report to each shareholder?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01278.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the filing deadline for an S corporation's return, Form 1120-S.\n\nAn S corporation is a pass-through: it usually pays no federal income tax, but it still files an annual return that reports its income and gives each shareholder a Schedule K-1 with his or her share of every item, for use on the shareholder's own return. The return has its own deadline, set by the corporation's tax year.\n\nThe rule: Form 1120-S is due on the 15th day of the 3rd month after the end of the corporation's tax year, which is March 15 for a calendar-year corporation, and a six-month extension is available. The deadline always counts from the corporation's own year end, not from the shareholders' years.\n\nApplied to Panda: its fiscal year ended September 30, 2026. Counting three months forward (October, November, December) gives an original due date of December 15, 2026. Panda requested the extension in time, so six more months move the deadline to June 15, 2027. The shareholders' calendar years do not enter the computation, and neither does the C corporation rule of the 15th day of the 4th month.\n\nThe chapter's [Core legal and tax profile](/reg/taxation-of-entities/s-corporation#core-legal-and-tax-profile) lists the return, its due date, and the extension.",
+      "followups": [
+        "What if Panda used the calendar year instead?",
+        "Why file Form 1120-S if Panda pays no tax?",
+        "Which of Panda's items are reported separately on the K-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01278.mcq-explain-choices": 1,
+    "MCQ-REG-01278.mcq-concept": 1
+  }
+}

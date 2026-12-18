@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01368",
+  "hash": "03459cbfd8c7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01368.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 417 units. A regression prediction substitutes each driver's value into the equation, keeping every coefficient's sign and putting each driver in the units the model uses.\n\n**417 units.** 140 + 22 × 10 + 3.5 × 30 - 12 × 4 = 140 + 220 + 105 - 48 = 417. Advertising is measured in thousands of dollars, so $30,000 enters as 30, and each competing store lowers the prediction by 12 units.\n\n**457 units.** This is the prediction plus two standard errors of the estimate: 417 + 2 × 20 = 457. That is the top of the rough 95% range for an actual result, not the prediction. The prediction is the center of the range.\n\n**465 units.** This leaves out the competing stores: 140 + 220 + 105 = 465. A negative coefficient is part of the equation like any other, and this one is significant, so each competing store is associated with 12 fewer units.\n\n**513 units.** This adds the competing stores' effect instead of subtracting it: 140 + 220 + 105 + 48. The coefficient is -12, so 4 stores take 48 units off the prediction.\n\nEvery value used, 10 dealers, $30,000 of advertising, and 4 competing stores, lies within the range of the data (6 to 14 dealers, $15,000 to $45,000, and 1 to 6 stores), so the prediction is not an extrapolation. With a standard error of 20 units, actual sales should fall roughly between 377 and 457 units about 95% of the time.",
+      "followups": [
+        "What does the intercept of 140 mean on its own?",
+        "Does the negative coefficient prove competitors cause lost sales?",
+        "How would I forecast all 45 territories' total sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01368.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to use a regression equation to predict a single case.\n\nThe idea: once a regression is fitted, its equation turns a set of driver values into a predicted result. Each coefficient is the predicted change in the result for a one-unit change in its driver, holding the others constant, and a negative coefficient lowers the prediction.\n\nThe rules:\n\n- Substitute each driver's value in the units the model uses. A driver measured in thousands of dollars takes its value in thousands.\n- Keep each coefficient's sign.\n- Check that every value lies within the range of the data; outside it, the prediction is an extrapolation.\n- For a rough 95% range, add and subtract two standard errors of the estimate.\n\nFor Panda: 140 + (22 × 10) + (3.5 × 30) - (12 × 4) = 417 units. Each dealer adds 22 units, each $1,000 of advertising adds 3.5, and each competing store takes away 12. The territory's values fall inside the data's ranges, so the prediction is usable, and with a standard error of 20 units, the rough 95% range is 377 to 457 units.\n\nThe chapter predicts a Bear Co. territory the same way, including a negative coefficient for rep experience; there the coefficient was not significant, while Panda's is.\n\nSee [Using the Model to Predict](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#using-the-model-to-predict).",
+      "followups": [
+        "What if the territory had 20 dealers?",
+        "How wide is the range if I use one standard error?",
+        "Can the model say advertising causes the extra sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01368.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the equation.** Units = 140 + 22 × Dealers + 3.5 × Advertising - 12 × Competing stores.\n2. **Convert advertising to the model's units.** $30,000 is 30 thousand.\n3. **Compute each term.** 22 × 10 = 220; 3.5 × 30 = 105; 12 × 4 = 48.\n4. **Combine with the signs.** 140 + 220 + 105 - 48 = 417.\n5. **Check the range of the data.** 10 dealers, $30,000, and 4 stores are all inside it, so this is not an extrapolation.\n\nThe model predicts 417 units. On the exam, check each driver's units and sign before you add.",
+      "followups": [
+        "What is the rough 95% range for this territory?",
+        "How would one more competing store change the forecast?",
+        "What does R Square of 0.84 add here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01368.mcq-explain-choices": 1,
+    "MCQ-BAR-01368.mcq-concept": 1,
+    "MCQ-BAR-01368.mcq-steps": 1
+  }
+}

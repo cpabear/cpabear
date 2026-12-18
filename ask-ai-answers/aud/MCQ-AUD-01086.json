@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01086",
+  "hash": "5f99954fbf45",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01086.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is PCAOB other-information standard; PCAOB securities-filings standard. The Form 10-K is an annual report filed under the Securities Exchange Act of 1934, which AS 2710 covers. The registration statement for the new stock offering is filed under the Securities Act of 1933, where AS 2710 does not apply and AS 4101 governs.\n\n**PCAOB other-information standard; PCAOB other-information standard.** This stretches AS 2710 to the registration statement. AS 2710 does not apply when the financial statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933.\n\n**PCAOB other-information standard; PCAOB securities-filings standard.** This is the answer. For the 10-K, the auditor reads the MD&A and considers whether it is materially inconsistent with the statements under AS 2710. For the registration statement, it follows AS 4101, *Responsibilities Regarding Filings Under Federal Securities Statutes*, which has its own procedures, including extending subsequent events procedures up to, or close to, the registration statement's effective date.\n\n**PCAOB securities-filings standard; PCAOB other-information standard.** This reverses the two. The annual 10-K falls under AS 2710, and the 1933 Act registration statement under AS 4101.\n\n**AICPA other-information standard; PCAOB securities-filings standard.** AU-C 720 applies to audits of nonissuers. Panda is an issuer, so its auditor follows PCAOB standards, and AS 2710 covers the 10-K.\n\nThat the registration statement holds an updated MD&A does not bring it under AS 2710. The kind of filing, not its contents, decides the standard.",
+      "followups": [
+        "What other documents does AS 2710 cover?",
+        "What extra procedures does AS 4101 call for?",
+        "Does AS 2710 require more work than AU-C 720?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01086.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the scope of the PCAOB's other-information standard. The same audited statements can appear in more than one SEC filing, and the auditor's responsibilities depend on the filing.\n\nAS 2710 applies to other information in:\n\n- annual reports to holders of securities or beneficial interests;\n- annual reports of charitable or philanthropic organizations distributed to the public;\n- annual reports filed with regulators under the Securities Exchange Act of 1934, such as Form 10-K; and\n- other documents to which the auditor devotes attention at the company's request.\n\nIt does not apply when the financial statements and the auditor's report appear in a registration statement filed under the Securities Act of 1933. Those filings fall under AS 4101, which has its own procedures, including extending subsequent events procedures up to, or close to, the registration statement's effective date.\n\n| Panda's document | Filed under | Standard |\n|---|---|---|\n| Form 10-K | Securities Exchange Act of 1934 | AS 2710 |\n| Registration statement for a new stock offering | Securities Act of 1933 | AS 4101 |\n\nWithin its scope, AS 2710 asks no more than AU-C 720: the auditor reads the other information and considers whether it is materially inconsistent with the statements, with no duty to corroborate it. So the auditor applies AS 2710 to the 10-K and AS 4101 to the registration statement. See [Documents Covered by AS 2710](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#documents-covered-by-as-2710).",
+      "followups": [
+        "Is a charity's annual report covered by AS 2710?",
+        "Must the auditor corroborate the MD&A in the 10-K?",
+        "What if Panda asked the auditor to read another document?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01086.mcq-explain-choices": 1,
+    "MCQ-AUD-01086.mcq-concept": 1,
+    "MCQ-AUD-01086.mcq-remember": 1
+  }
+}

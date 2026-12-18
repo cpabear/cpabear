@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00702",
+  "hash": "63fb4af3f74f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00702.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,100: the $5,000 first-year deduction for organizational costs plus $100 of amortization on the rest.\n\nThe $5,000 of legal fees to draft the partnership agreement and the $3,000 of accounting fees to set up the books are organizational costs, $8,000 in total. The $48,000 of commissions and fees to sell partnership interests are syndication costs.\n\n**$267.** This amortizes all $8,000 over 180 months with no first-year deduction: $8,000 ÷ 180 × 6 = $267. A partnership deducts up to $5,000 of organizational costs in the year it begins business and amortizes only the rest.\n\n**$1,867.** This treats the $48,000 of syndication costs as organizational costs. The total becomes $56,000, which is $6,000 over $50,000, enough to wipe out the $5,000 deduction, so everything is amortized: $56,000 ÷ 180 × 6 = $1,867. Syndication costs are capitalized and never deductible or amortizable.\n\n**$5,000.** This takes the first-year deduction but forgets to amortize the remaining $3,000. Amortization starts in July, the month Panda began business.\n\n**$5,100.** This is the answer. Organizational costs of $8,000 are under $50,000, so the full $5,000 is deducted. The remaining $8,000 - $5,000 = $3,000 is amortized over 180 months from July: $3,000 ÷ 180 × 6 = $100. The total is $5,000 + $100 = $5,100.",
+      "followups": [
+        "What if Panda also had $2,000 of start-up costs?",
+        "Which costs count as start-up rather than organizational?",
+        "What if Panda had begun business on January 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00702.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the treatment of the three kinds of costs a new partnership pays to get organized, get ready to operate, and raise capital.\n\nOrganizational and start-up costs are capital in nature, but the Code lets a partnership write off a small amount right away and spread the rest over 180 months, starting with the month it begins business. Syndication costs, the costs of selling interests to raise capital, get no write-off at all.\n\n| Cost type | Examples | Treatment |\n|---|---|---|\n| Organizational | Legal fees for the partnership agreement, filing fees, accounting fees to set up the books | Deduct up to $5,000; amortize the rest over 180 months |\n| Start-up | Market research, advertising before operations begin, training employees | The same, as a separate category |\n| Syndication | Commissions and fees for selling partnership interests | Never deductible or amortizable |\n\nEach $5,000 deduction is reduced dollar for dollar once that category's costs exceed $50,000.\n\nPanda's organizational costs are $5,000 + $3,000 = $8,000, under $50,000, so it deducts $5,000. The remaining $3,000 is amortized for July through December: $3,000 ÷ 180 × 6 = $100. The $48,000 of commissions and fees is a syndication cost and gives no deduction. The total is $5,100, which is why it is the answer. See [Organizational and start-up costs](/reg/taxation-of-entities/general-partnership#organizational-and-start-up-costs).",
+      "followups": [
+        "How does the $50,000 threshold reduce the deduction?",
+        "Do organizational and start-up costs share one $5,000 limit?",
+        "What if organizational costs had been $54,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00702.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** Legal fees for the partnership agreement ($5,000) and accounting fees to set up the books ($3,000) are organizational costs: $8,000. The $48,000 of commissions and fees to sell interests are syndication costs.\n2. **Set aside the syndication costs.** They are capitalized and never deductible or amortizable.\n3. **Check the $50,000 threshold.** Organizational costs of $8,000 are under $50,000, so the $5,000 deduction is not reduced.\n4. **Take the first-year deduction.** $5,000.\n5. **Amortize the rest.** $8,000 - $5,000 = $3,000, over 180 months from July: $3,000 ÷ 180 × 6 = $100.\n6. **Add them up.** $5,000 + $100 = $5,100.\n\nOn the exam, count the months of amortization from the month business begins, not from January. July through December is 6 months.",
+      "followups": [
+        "What if the organizational costs had totaled $4,000?",
+        "What if Panda had begun business on October 1?",
+        "Which of Panda's costs would count as start-up costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00702.mcq-explain-choices": 1,
+    "MCQ-REG-00702.mcq-concept": 1,
+    "MCQ-REG-00702.mcq-steps": 1
+  }
+}

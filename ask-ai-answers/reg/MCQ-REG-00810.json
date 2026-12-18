@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00810",
+  "hash": "257e9860a81a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00810.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $214,000. Leasing the warehouse is a rental real estate activity, not part of Polar's kitchen installation business, so its rent and the expenses that belong to it leave page 1 together. Ordinary business income falls by the rental's net income: $60,000 - $15,000 - $9,000 = $36,000.\n\n**$190,000.** This removes the $60,000 of rent but leaves the warehouse's depreciation and property taxes on page 1: $250,000 - $60,000 = $190,000. The rental's expenses move to Form 8825 along with its income, so the change is the net amount, not the gross rent.\n\n**$214,000.** This is the answer. The rental's $36,000 of net income moves to Form 8825 and Schedule K, line 2: $250,000 - $36,000 = $214,000.\n\n**$238,000.** This also moves the $24,000 of rent Polar pays for its own office and shop: $214,000 + $24,000 = $238,000. That rent is an expense of the installation business, so it stays on page 1. Rent appears twice in the facts, once received and once paid, to see whether both get swept out.\n\n**$250,000.** This leaves the rental on page 1. Page 1 is for trade or business income and expenses only. Renting out real estate is a separate activity, separately stated because each partner applies the passive activity rules on his or her own return.\n\nThe correction does not change the Analysis of Net Income (Loss), because that total includes Schedule K, line 2.",
+      "followups": [
+        "Why is rental real estate income separately stated?",
+        "Where would rent from leasing equipment go instead?",
+        "What if the warehouse expenses exceeded the rent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00810.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs on page 1 when a business also rents out real estate.\n\nIn plain English, page 1 of Form 1065 is for the trade or business: here, installing commercial kitchens. A caution printed above line 1 of the form says so. Leasing a warehouse to a tenant is a different activity, and it is generally passive, so each partner has to apply the passive activity rules to it on his or her own return. That is why it is separately stated.\n\nThe rule: the rental's rents and the expenses that belong to it (depreciation, property taxes, insurance, and repairs on the rented property) go on **Form 8825**, and the net income or loss goes to **Schedule K, line 2**. Rentals of other property, such as equipment, are separately stated on line 3.\n\n| Item | Belongs to | Where it goes |\n|---|---|---|\n| $60,000 rent from the warehouse tenant | Rental activity | Form 8825 |\n| $15,000 depreciation on the warehouse | Rental activity | Form 8825 |\n| $9,000 property taxes on the warehouse | Rental activity | Form 8825 |\n| $24,000 rent Polar pays for its office and shop | Installation business | Page 1 |\n\nBecause the income and its expenses move together, ordinary business income changes by the rental's net income, $36,000, not by its gross rent: $250,000 - $36,000 = $214,000. The total that Schedule M-1 reconciles to does not change, because it includes line 2. See [Rental real estate and Form 8825](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#rental-real-estate-and-form-8825).",
+      "followups": [
+        "Does the same rule apply to an S corporation's rental?",
+        "Why doesn't the Analysis of Net Income (Loss) change?",
+        "Where does a reviewer usually find misplaced rental income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00810.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the rental activity's items.** Rent received from the warehouse tenant, $60,000, and the expenses of the warehouse: depreciation, $15,000, and property taxes, $9,000.\n2. **Set aside what belongs to the business.** The $24,000 of rent Polar pays for its own office and shop is an expense of the installation business. It stays on page 1.\n3. **Compute the rental's net income.** $60,000 - $15,000 - $9,000 = $36,000.\n4. **Remove the net amount from ordinary business income.** $250,000 - $36,000 = $214,000.\n5. **Report the rental where it belongs.** The rent and its expenses go on Form 8825, and the $36,000 of net rental real estate income goes on Schedule K, line 2.\n\nThe answer is $214,000. On the exam, when rental income has to come off page 1, look for its expenses among the page 1 deductions too. Moving only the rent overstates the change.",
+      "followups": [
+        "What if the warehouse also had $5,000 of repairs?",
+        "Does moving the rental change Schedule M-1's total?",
+        "How do the partners treat the $36,000 on their returns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00810.mcq-explain-choices": 1,
+    "MCQ-REG-00810.mcq-concept": 1,
+    "MCQ-REG-00810.mcq-steps": 1
+  }
+}

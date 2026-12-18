@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01662",
+  "hash": "3bbbda30f70b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01662.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the representation supports the auditor's related party procedures but cannot replace them. Written representations are necessary evidence, but they do not provide sufficient appropriate evidence on their own, and with related parties the risk is exactly that management leaves something out.\n\n**It replaces the auditor's search.** If management omitted a related party, the same management signs the representation, so the representation cannot catch the omission. The auditor still searches minutes, contracts, confirmations, questionnaires, and other sources throughout the audit. The mistake is treating management's word as a substitute for evidence.\n\n**It supports the procedures but cannot replace them.** This is the answer. The representation records management's statement that it disclosed all related parties, relationships, and transactions of which it is aware, and that they are appropriately accounted for and disclosed. It complements the auditor's inquiries, the search for undisclosed parties, and the tests of the transactions found.\n\n**It establishes arm's-length terms.** The representation says nothing about arm's-length terms. Related party transactions often are not at arm's length, and a disclosure may claim equivalent terms only if management can substantiate the claim with evidence. A representation would not be that evidence.\n\n**It moves responsibility for the opinion to management.** Management is responsible for the financial statements, including the related party disclosures. The opinion on them is always the auditor's, and no representation shifts it. The mistake is confusing management's responsibility for the statements with the auditor's responsibility for the opinion.",
+      "followups": [
+        "What must an issuer's auditor tell the audit committee?",
+        "What else does the related party representation say?",
+        "Which related party matters go to those charged with governance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01662.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what management's written representation about related parties is and what it can do. In plain English: the auditor asks management to put in writing that it has told the auditor everything it knows about its related parties. That statement is useful, but it is only as good as management's honesty and knowledge.\n\nThe rule: management's written representations include a statement that management has disclosed to the auditor the identity of all related parties and all related party relationships and transactions of which it is aware, and that those relationships and transactions have been appropriately accounted for and disclosed. Written representations are necessary evidence but do not provide sufficient appropriate evidence on their own about the matters they cover. The auditor also communicates significant related party matters to those charged with governance, and for issuers, its evaluation of the company's identification of, accounting for, and disclosure of related party relationships and transactions.\n\nApplied to Panda, the representation completes the record: management has committed in writing to having disclosed everything it knows. But the reason related parties are risky is that management may leave something out, and the representation cannot detect its own omissions. So it supports the auditor's other procedures, from inquiry and the search for undisclosed parties to the tests of the transactions found, without replacing any of them. It also does not establish arm's-length terms or shift the opinion to management.\n\nSee [Representations and Communications](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#representations-and-communications) in the chapter.",
+      "followups": [
+        "Who receives the auditor's communications about related parties?",
+        "Does the representation cover related parties management doesn't know about?",
+        "Why isn't inquiry of management enough for related parties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01662.mcq-explain-choices": 1,
+    "MCQ-AUD-01662.mcq-concept": 1
+  }
+}

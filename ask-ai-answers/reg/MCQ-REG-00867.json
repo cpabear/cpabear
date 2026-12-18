@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00867",
+  "hash": "5eff694ac629",
+  "answers": [
+    {
+      "id": "MCQ-REG-00867.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Under UDITPA, nonbusiness interest and dividends are allocated to the state of commercial domicile, State A: $25,000 + $15,000 = $40,000. The rent and the land gain follow the property to States B and C.\n\n**$0.** This treats the interest and dividends as apportionable along with the business income. Nonbusiness income is never apportioned; each item is allocated entirely to a single state, and interest and dividends go to the commercial domicile.\n\n**$40,000.** This is the answer. The $25,000 of interest and $15,000 of dividends go to State A, where Kodiak is commercially domiciled. The $90,000 of rent goes to State B and the $40,000 land gain to State C, where the property sits.\n\n**$80,000.** This also allocates the $40,000 land gain to State A: $40,000 + $40,000 = $80,000. Gains on the sale of real property, like its rents, are allocated to the state where the property is located, here State C.\n\n**$170,000.** This allocates all nonbusiness income to the commercial domicile: $90,000 + $40,000 + $25,000 + $15,000 = $170,000. Rents and gains from real property go to the state where the property sits, not to the domicile.\n\nKodiak's apportionable business income is not part of the answer. It is divided by formula among States A, B, and C, separately from the allocation of these four items.",
+      "followups": [
+        "What does commercial domicile mean?",
+        "How would State B's share of income be computed?",
+        "What if the bonds were part of Kodiak's business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00867.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests UDITPA's allocation of nonbusiness income.\n\nIn plain English, business income is earned through activity in many states, so it is divided among them by formula (apportionment). Nonbusiness income has a single home, so it goes entirely to one state (allocation). The question is which state, and UDITPA answers by the kind of income:\n\n| Nonbusiness income | Allocated to |\n|---|---|\n| Rents and royalties from real property | The state where the property is located |\n| Gains on the sale of real property | The state where the property is located |\n| Interest and dividends | The state of commercial domicile, the principal place from which the business is directed or managed |\n\nApply it to Kodiak:\n\n| Item | Amount | Allocated to |\n|---|---:|---|\n| Rent from an apartment building in State B | $90,000 | State B |\n| Gain on investment land in State C | 40,000 | State C |\n| Interest on investment bonds | 25,000 | State A |\n| Dividends on an investment portfolio | 15,000 | State A |\n\nState A, the commercial domicile, receives only the interest and dividends: $25,000 + $15,000 = $40,000. See [Allocation vs. Apportionment](/reg/taxation-of-entities/state-and-local-taxation#allocation-vs-apportionment).",
+      "followups": [
+        "What makes income business income under UDITPA?",
+        "Is a gain on a factory used in the business allocated?",
+        "How does State A tax Kodiak's business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00867.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm each item is nonbusiness income.** The stem says all four are, so each is allocated to one state rather than apportioned.\n2. **Send real property income to the property's state.** Rent of $90,000 to State B; the $40,000 land gain to State C.\n3. **Send interest and dividends to the commercial domicile.** Kodiak is commercially domiciled in State A, so the $25,000 of interest and $15,000 of dividends go there.\n4. **Add State A's items.** $25,000 + $15,000 = $40,000.\n5. **Check the total.** $90,000 + $40,000 + $40,000 = $170,000, all of the nonbusiness income, with each item in exactly one state.\n\nThe answer is $40,000.\n\nOn the exam, sort nonbusiness income by asking one question: is it tied to a piece of real property? If yes, it goes where the property is; if not, interest and dividends go home to the commercial domicile.",
+      "followups": [
+        "What if the apartment building were in State A?",
+        "Where would royalties from State B real property go?",
+        "What if Kodiak's management moved to State B?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00867.mcq-explain-choices": 1,
+    "MCQ-REG-00867.mcq-concept": 1,
+    "MCQ-REG-00867.mcq-steps": 1
+  }
+}

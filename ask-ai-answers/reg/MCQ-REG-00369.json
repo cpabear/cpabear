@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00369",
+  "hash": "ae8d50f25a52",
+  "answers": [
+    {
+      "id": "MCQ-REG-00369.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,850. Start-up costs and organizational costs are figured separately, each with its own first-year deduction of up to $5,000, reduced dollar for dollar by costs above $50,000, and the rest amortized over 180 months from the month the business begins.\n\n- Start-up: $53,000 is $3,000 over $50,000, so the deduction is $5,000 - $3,000 = $2,000, and the remaining $51,000 is amortized for October through December: $51,000 ÷ 180 × 3 = $850.\n- Organizational: $4,000 is under $5,000, so it is deducted in full.\n\nTotal: $2,000 + $850 + $4,000 = $6,850.\n\n**$950.** This puts both kinds of cost in one pool, $57,000, with one $5,000 deduction and one $50,000 threshold. The $7,000 excess wipes out the deduction, leaving only $57,000 ÷ 180 × 3 = $950. Each kind of cost has its own deduction and threshold.\n\n**$2,850.** This gets the start-up costs right ($2,000 + $850) but treats the $4,000 of organizational costs as capital costs recovered only when the corporation dissolves. Organizational costs have their own first-year deduction of up to $5,000.\n\n**$6,850.** This is the answer, with each kind of cost run through its own deduction and threshold.\n\n**$9,800.** This takes the full $5,000 start-up deduction, amortizes $48,000 ÷ 180 × 3 = $800, and adds the $4,000. The start-up deduction is reduced dollar for dollar by costs above $50,000, here by $3,000.",
+      "followups": [
+        "What counts as an organizational cost?",
+        "At what start-up cost does the deduction disappear?",
+        "What will Sun Bear deduct for these costs in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00369.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first-year deduction and amortization for start-up and organizational costs, and the fact that the two are figured separately.\n\n**Start-up costs** are the costs of getting a business ready to open, such as market surveys, pre-opening advertising, and employee training. **Organizational costs** are the costs of forming the corporation itself, such as legal fees for drafting its charter and state incorporation fees. Each kind follows the same rule on its own:\n\n1. In the year the business begins, deduct up to $5,000, reduced dollar for dollar by that kind's costs above $50,000.\n2. Amortize the rest over 180 months, starting with the month the business begins.\n\n| Sun Bear, opened October 1 | Start-up | Organizational |\n|---|---:|---:|\n| Costs | $53,000 | $4,000 |\n| Excess over $50,000 | 3,000 | 0 |\n| First-year deduction | 2,000 | 4,000 |\n| Left to amortize | 51,000 | 0 |\n| Amortization, October through December: $51,000 ÷ 180 × 3 | 850 | 0 |\n| 2026 deduction | $2,850 | $4,000 |\n\nThe total is $2,850 + $4,000 = $6,850. Pooling the two kinds of cost would give the wrong answer, because a single $50,000 threshold would wipe out the deduction. See [Amortization Periods](/reg/property-transactions/how-to-review-a-depreciation-schedule#amortization-periods).",
+      "followups": [
+        "Is the $50,000 threshold applied to each kind separately?",
+        "What if Sun Bear had opened in January 2026?",
+        "Would start-up costs paid in 2025 be handled the same?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00369.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the costs.** Start-up: $53,000. Organizational: $4,000. Each gets its own deduction and threshold.\n2. **Start-up deduction.** $53,000 - $50,000 = $3,000 over the threshold, so $5,000 - $3,000 = $2,000.\n3. **Start-up amortization.** $53,000 - $2,000 = $51,000 is left. The business began October 1, so 2026 has 3 months: $51,000 ÷ 180 × 3 = $850.\n4. **Organizational costs.** $4,000 is under the $5,000 deduction and far under $50,000, so it is deducted in full.\n5. **Add.** $2,000 + $850 + $4,000 = $6,850.\n\nThe answer is $6,850. On the exam, never pool start-up and organizational costs: run the $5,000 deduction and the $50,000 threshold twice, once for each.",
+      "followups": [
+        "What if Sun Bear had opened on July 1?",
+        "Why does amortization start in October, not when costs were paid?",
+        "How much start-up cost remains to amortize after 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00369.mcq-explain-choices": 1,
+    "MCQ-REG-00369.mcq-concept": 1,
+    "MCQ-REG-00369.mcq-steps": 1
+  }
+}

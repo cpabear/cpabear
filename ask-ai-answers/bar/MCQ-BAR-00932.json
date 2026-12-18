@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00932",
+  "hash": "ed09d6696e44",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00932.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,800,000. The custodial fund takes the property taxes collected for other governments and the state aid for which the county is only a cash conduit: $6,000,000 + $800,000 = $6,800,000.\n\n**$6,000,000.** This leaves out the $800,000 of state aid. The state picked the fire district, and the county has no monitoring duties, no matching requirement, and no liability for disallowed costs, so it is only a cash conduit. That makes the aid a fiduciary activity, reported in the custodial fund.\n\n**$6,500,000.** This swaps the two grants: $6,000,000 + $500,000. The county selects and monitors the nonprofits, so the federal grant is its own. The state aid, for which it is only a conduit, is the one that belongs in the custodial fund.\n\n**$6,800,000.** This is the answer. Taxes collected for independent school districts are a typical custodial activity, and the state aid passes straight through.\n\n**$7,300,000.** This includes the $500,000 federal grant: $6,800,000 + $500,000. Selecting and monitoring recipients is administrative involvement, so the county reports that grant as revenue and expenditures in a governmental fund.",
+      "followups": [
+        "How does the county report the $500,000 federal grant?",
+        "What if the county had to match the state aid?",
+        "What deductions would the custodial fund report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00932.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which pass-through resources belong in a custodial fund.\n\nThe idea: a custodial fund reports fiduciary activity that is not held in a trust: money the government holds for others for a while and then passes on. Taxes collected for other governments are the classic example. A pass-through grant joins them only when the government is a cash conduit, with neither administrative nor direct financial involvement. If the government is involved either way, the grant is its own revenue and expenditures.\n\n| Resource | County's involvement | Reported in |\n|---|---|---|\n| Property taxes collected for school districts, $6,000,000 | Collects for other governments | Custodial fund |\n| State aid for the fire district, $800,000 | None: the state chose the district; no monitoring, matching, or liability | Custodial fund |\n| Federal grant to nonprofits, $500,000 | Selects and monitors recipients: administrative involvement | Governmental fund, as revenue and expenditures |\n\nCustodial fund additions are $6,000,000 + $800,000 = $6,800,000. When the county forwards the money, it reports matching deductions. See [Pass-Through Grants](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#pass-through-grants).",
+      "followups": [
+        "What entry records the state aid when received?",
+        "What counts as direct financial involvement?",
+        "Would any net position remain once everything is forwarded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00932.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the property taxes.** Collected for independent school districts: a custodial activity, $6,000,000.\n2. **Test the state aid.** The state selected the district, and the county has no monitoring duties, matching requirement, or liability for disallowed costs. With no involvement of either kind, it is a cash conduit, so the $800,000 goes in the custodial fund.\n3. **Test the federal grant.** The county selects and monitors the nonprofits: administrative involvement. The $500,000 is the county's own revenue, reported in a governmental fund, so it is left out.\n4. **Add the custodial additions.** $6,000,000 + $800,000 = $6,800,000.\n\nThe answer is $6,800,000.\n\nOn the exam, test each grant for both kinds of involvement. One \"yes\" moves the grant out of the custodial fund.",
+      "followups": [
+        "What if the county monitored the fire district?",
+        "How is the federal grant recorded in the governmental fund?",
+        "Could the custodial fund report additions as one line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00932.mcq-explain-choices": 1,
+    "MCQ-BAR-00932.mcq-concept": 1,
+    "MCQ-BAR-00932.mcq-steps": 1
+  }
+}

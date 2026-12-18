@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01346",
+  "hash": "f319ca272718",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01346.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to disclose the flood and state that its effect cannot be estimated. The flood is a nonrecognized subsequent event: it is disclosed, not recorded, and the note gives an estimate of its effect or says that none can be made.\n\n**Write off the carrying amount.** This treats the flood as evidence about year-end. On December 31, Year 1, the distribution center was intact and carried at $3,000,000. The flood is a new condition that arose on February 3, Year 2, so the Year 1 statements are not adjusted, and the loss belongs in Year 2.\n\n**Omit any mention, because of the insurance.** A possible insurance recovery does not remove the need to disclose. Kodiak lost its main distribution center and considers the flood material, so a reader of the Year 1 statements would be misled without knowing about it.\n\n**Omit any mention until the loss can be estimated.** A missing estimate does not delay the disclosure. The rule covers this case directly: the note describes the nature of the event and states that an estimate of its financial effect cannot be made.\n\n**Disclose the flood and state that its effect cannot be estimated.** This is the answer. The note tells readers what happened after year-end and why no amount is given, while the balance sheet still shows the company as it was on December 31, Year 1.\n\n| Treatment | Fits a nonrecognized event? |\n|---|---|\n| Adjust the Year 1 balance sheet | No, the condition arose after year-end |\n| Say nothing | No, the flood is material |\n| Describe the event with an estimate, or say none can be made | Yes |",
+      "followups": [
+        "What if Kodiak could estimate the loss at $1,000,000?",
+        "What if the flood had happened on December 30?",
+        "When does Kodiak record the flood loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01346.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a nonrecognized (Type II) subsequent event is reported. Such an event gives evidence about a condition that arose after the balance sheet date. The year-end statements describe the company as it was then, so they are not adjusted. But if a reader would be misled without knowing about the event, the company tells them in a note.\n\nThe rule: a nonrecognized event is disclosed when omitting it would make the financial statements misleading. The disclosure describes the nature of the event and an estimate of its financial effect, or states that such an estimate cannot be made. Uncertainty about the amount changes what the note says, not whether there is a note.\n\nApplied to Kodiak: the flood happened on February 3, Year 2, so the December 31, Year 1, balance sheet still reports the distribution center at its $3,000,000 carrying amount. Losing the main distribution center is material, so Kodiak must disclose it. Because the insurer has not decided how much it will pay, Kodiak cannot estimate its net loss before March 2, Year 2, so the note describes the flood and states that its effect cannot yet be estimated. The loss itself is recognized in Year 2.\n\nThe chapter's section on [Type II: Nonrecognized Subsequent Events](/far/special-topics-and-transactions/subsequent-events#type-ii-nonrecognized-subsequent-events) includes a sample disclosure for a warehouse fire.",
+      "followups": [
+        "What does a disclosure with an estimate look like?",
+        "Which other events are nonrecognized like this flood?",
+        "Why are tax law changes after year-end not recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01346.mcq-explain-choices": 1,
+    "MCQ-FAR-01346.mcq-concept": 1,
+    "MCQ-FAR-01346.mcq-remember": 1
+  }
+}

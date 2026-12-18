@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00674",
+  "hash": "ba5cd0b3e473",
+  "answers": [
+    {
+      "id": "MCQ-REG-00674.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500. The simplified method allows $5 per square foot for no more than 300 square feet. Sarah's office is 400 square feet, so she is held to the maximum: 300 × $5 = $1,500.\n\n**$1,500.** This is the answer. The cap on square footage, not the size of the office, decides the deduction here.\n\n**$2,000.** This applies $5 to all 400 square feet: 400 × $5. The simplified method counts no more than 300 square feet, so the deduction cannot exceed $1,500.\n\n**$4,400.** This uses the regular method instead: the business percentage, 400 ÷ 2,000 = 20%, times the home's $12,000 + $6,000 + $4,000 = $22,000 of expenses. The simplified method replaces the actual expenses with a flat rate per square foot.\n\n**$5,100.** This adds the business share of mortgage interest and real estate taxes to the simplified amount: $1,500 + 20% × ($12,000 + $6,000). Under the simplified method, none of those go on Schedule C. If Sarah itemizes, she deducts all of the interest and taxes on Schedule A.\n\nThe home's actual expenses are there to pull a candidate toward the regular method. Once the question says \"simplified method,\" only the square footage matters. The note that Polar Co.'s gross income is far above its expenses rules out the income limit.",
+      "followups": [
+        "Would the regular method give Sarah a larger deduction?",
+        "Can Sarah switch methods next year?",
+        "What makes a home office the principal place of business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00674.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two methods for the home office deduction.\n\nFirst, the office must qualify: used regularly and exclusively for the business, and the owner's principal place of business. That includes a room where the owner does the business's administrative and management work when there is no other fixed location for it. Then the owner picks a method each year:\n\n| | Simplified method | Regular method |\n|---|---|---|\n| Amount | $5 per square foot, up to 300 square feet ($1,500 maximum) | Business percentage of the home's actual expenses, including depreciation |\n| Mortgage interest and real estate taxes | All on Schedule A, if the owner itemizes | Business share on Form 8829, the rest on Schedule A |\n| Income limit | Yes; a disallowed amount is lost | Yes; a disallowed amount carries forward |\n\nSarah chose the simplified method, so her actual expenses do not enter the computation at all. Her office is 400 square feet, more than the 300-square-foot cap, so she deducts $5 × 300 = $1,500. Her business's income is far above its expenses, so the income limit does not cut it down. See [Home Office Deduction](/reg/taxation-of-entities/sole-proprietorship#home-office-deduction).",
+      "followups": [
+        "In what order does the regular method apply the expenses?",
+        "What if Polar Co.'s income were only $1,000?",
+        "Does the simplified method allow depreciation on the home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00674.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the office qualifies.** Used regularly and exclusively as Sarah's principal place of business: yes.\n2. **Note the method.** Simplified: $5 per square foot, ignoring the home's actual expenses.\n3. **Apply the square-foot cap.** The office is 400 square feet, but the method counts no more than 300.\n4. **Compute.** 300 × $5 = $1,500.\n5. **Check the income limit.** Polar Co.'s gross income is far above its expenses, so the full $1,500 is allowed.\n6. **Place the rest.** The mortgage interest and real estate taxes go on Schedule A in full if Sarah itemizes.\n\nOn the exam, the simplified method's answer is never more than $1,500. If a computation under it comes out higher, it has used too much space or brought in actual expenses.",
+      "followups": [
+        "What if the office were 200 square feet?",
+        "What would the regular method deduction be here?",
+        "What if Sarah also used the room for family games?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00674.mcq-explain-choices": 1,
+    "MCQ-REG-00674.mcq-concept": 1,
+    "MCQ-REG-00674.mcq-steps": 1
+  }
+}

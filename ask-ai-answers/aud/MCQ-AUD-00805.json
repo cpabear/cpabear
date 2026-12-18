@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00805",
+  "hash": "bced38de169d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00805.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to find out who owns the buyer and evaluate the sale's business purpose. A large sale in the last week of the year to a newly formed company, with no payments for five years, is a significant unusual transaction and a sign of a possible undisclosed related party. The auditor investigates before accepting the $3,000,000 gain.\n\n**Accept the gain, because the board approved the sale.** Approval shows that the sale was authorized, not that it was made at arm's length. It does not answer who owns the buyer or why the terms are so unusual.\n\n**Confirm the note with the buyer, then accept the gain.** A confirmation would show that the buyer agrees it owes the $5,000,000 note. It would not show who owns the buyer or whether the sale has a business purpose.\n\n**Find out who owns the buyer and evaluate the business purpose.** This is the answer. A transaction with no sensible rationale may involve an undisclosed related party or be designed to misstate the statements. The auditor checks ownership records, asks management about any relationship, and evaluates why Grizzly would sell on these terms.\n\n**Disclaim an opinion, because the owners are not yet known.** A disclaimer is premature. The auditor investigates first; a modified opinion would follow only from a misstatement or from evidence the auditor cannot obtain.\n\nThe gain is $5,000,000 - $2,000,000 = $3,000,000, recorded in the last week of the year on a note with nothing due for five years. Those features together make the sale unusual.",
+      "followups": [
+        "What if the buyer is owned by Grizzly's CEO?",
+        "Should the auditor consider the buyer's ability to pay?",
+        "Why doesn't board approval settle the question?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00805.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor responds to a significant unusual transaction that may hide a related party.\n\nSignificant unusual transactions are those outside the normal course of business or otherwise unusual because of their timing, size, or nature. The auditor evaluates their business purpose, because a transaction with no sensible business rationale may involve an undisclosed related party or be designed to misstate the financial statements.\n\nGrizzly's land sale has the chapter's warning signs stacked up:\n\n| Feature | What it signals |\n|---|---|\n| Last week of the year | Unusual timing |\n| $3,000,000 gain ($5,000,000 - $2,000,000) | Unusual size |\n| No payments for five years | Extended terms, far from ordinary |\n| Newly formed buyer, owner unknown | A counterparty of little apparent substance |\n\nThe response starts with the counterparty and the rationale: find out who owns the buyer, for example from ownership records, ask management about any relationship, and evaluate the business purpose of the sale. Board approval and a confirmation of the note answer other questions, authorization and the existence of the debt, and a disclaimer is premature while the auditor can still investigate. If the buyer proves to be a related party, the auditor follows up as for any related party management did not disclose. See [Identifying Related Parties and Their Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions).",
+      "followups": [
+        "What follow-up applies if the buyer is related?",
+        "How could this sale misstate Grizzly's statements?",
+        "Which records show who owns the buyer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00805.mcq-explain-choices": 1,
+    "MCQ-AUD-00805.mcq-concept": 1,
+    "MCQ-AUD-00805.mcq-remember": 1
+  }
+}

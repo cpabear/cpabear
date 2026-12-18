@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01394",
+  "hash": "87cb09604226",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01394.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Inflows in Years 1 to 4, then a cleanup outlay in Year 5.\" A project can have more than one IRR only when its cash flows change sign more than once.\n\n**Equal inflows each year.** The cash flows run negative today, then positive in every year. They change sign once, so the project has one IRR. With even inflows, it can even be found from the annuity factor, investment ÷ annual inflow.\n\n**Another outlay in Year 1.** The pattern is negative, negative, then positive. Two outlays in a row are still one change of sign, from the outlays to the inflows, so the project has a single IRR.\n\n**Inflows that shrink.** Uneven inflows change the IRR's value, not the number of IRRs. The cash flows still go from negative to positive once.\n\n**Cleanup outlay in Year 5.** This is the answer. The cash flows go negative today, positive in Years 1 to 4, and negative again in Year 5: two changes of sign. With that pattern, NPV can rise and then fall as the discount rate increases, crossing zero at two different rates. Each would be an IRR, and neither tells Kodiak whether the project beats its required return.\n\n| Pattern | Sign changes | IRRs possible |\n|---|---:|---|\n| Outlay, then inflows | 1 | One |\n| Two outlays, then inflows | 1 | One |\n| Outlay, inflows, then outlay | 2 | More than one |\n\nWhen a project has more than one IRR, decide with NPV at the required return.",
+      "followups": [
+        "Which should I trust when IRR and NPV disagree?",
+        "What does IRR assume about reinvesting cash flows?",
+        "How do I estimate IRR when cash flows are even?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01394.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a weakness of the internal rate of return: some projects have more than one. The IRR is the discount rate that makes NPV exactly zero. For a typical project, money goes out first and comes back later, so NPV is positive at low rates, falls as the rate rises, and crosses zero once. That crossing is the IRR.\n\nThe rule: cash flows that change sign more than once can produce more than one IRR. What matters is the number of sign changes, not the number of outlays or whether the inflows are even. A project whose outlays all come before its inflows changes sign once and has one IRR.\n\nApplied to Kodiak's four projects:\n\n- Equal inflows after the outlay: one change of sign, one IRR.\n- Two outlays, then inflows: still one change of sign, one IRR.\n- Shrinking inflows: one change of sign, one IRR.\n- Inflows, then a cleanup outlay in Year 5: two changes of sign, so NPV can be zero at two rates.\n\nProjects that end with a large cleanup or decommissioning cost often show this pattern. When they do, there is no single IRR to compare with the required return. NPV has no such problem: at the required return, it gives one answer.\n\nThe chapter's section on [Internal Rate of Return (IRR)](/bar/business-analysis-prospective/investment-alternatives#internal-rate-of-return-irr) lists this and IRR's other limitations.",
+      "followups": [
+        "Why can IRR rank mutually exclusive projects wrongly?",
+        "What is IRR's reinvestment assumption?",
+        "Does a project with one IRR always agree with NPV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01394.mcq-explain-choices": 1,
+    "MCQ-BAR-01394.mcq-concept": 1
+  }
+}

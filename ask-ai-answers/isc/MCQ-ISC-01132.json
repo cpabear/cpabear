@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01132",
+  "hash": "7b6fe691164e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01132.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"No; yes.\" The service auditor must always be independent of the service organization, but it must be independent of a subservice organization only when the inclusive method brings that organization's controls into the examination.\n\n**No; no.** The first half is right, but the second is not. Under the inclusive method, Kingfisher's relevant controls are described, tested, and covered by an assertion from Kingfisher's management, so the service auditor should be independent of Kingfisher. A material direct financial interest in Kingfisher would stand in the way.\n\n**No; yes.** This is the answer. Under the carve-out method, Kingfisher's controls are excluded: Bear Co.'s description lists them as CSOCs, and the service auditor does not test them, so independence of Kingfisher is not required. Under the inclusive method, independence of Kingfisher is required.\n\n**Yes; no.** This reverses the rule. A carved-out subservice organization sits outside the examination, while an included one is part of it.\n\n**Yes; yes.** This treats every subservice organization as if its controls were always examined. Independence of a subservice organization is required only under the inclusive method.\n\n| | Carve-out | Inclusive |\n|---|---|---|\n| Kingfisher's controls | Excluded, listed as CSOCs | Included and tested |\n| Kingfisher's assertion | None | Required |\n| Independence of Kingfisher | Not required | Required |",
+      "followups": [
+        "When is the inclusive method most practical?",
+        "What does the service auditor test under the carve-out method?",
+        "Who provides written representations under the inclusive method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01132.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the choice between the inclusive and carve-out methods affects the service auditor's independence.\n\nThe idea: the service auditor needs to be independent of the parties whose controls and assertions it reports on. Under the inclusive method, the subservice organization's controls become part of the examination, so the service auditor's relationship with it matters as much as its relationship with the service organization. Under the carve-out method, the subservice organization's controls stay outside.\n\nThe rule: under the inclusive method, the subservice organization's relevant controls are included in the description and tested, its management provides a written assertion, and the service auditor should be independent of it. Under the carve-out method, its controls are excluded and listed as complementary subservice organization controls (CSOCs), only the service organization's management asserts, and independence of the subservice organization is not required.\n\nApplied here: Honeycomb & Hollow is independent of Bear Co. but holds a material direct financial interest in Kingfisher. If Bear Co. carves out Kingfisher, the interest does not keep the firm from performing the examination. If Bear Co. includes Kingfisher, the firm would need to be independent of Kingfisher, so the interest would stand in the way. That makes the answer \"No; yes.\"\n\nThe exam tip under [Inclusive and Carve-Out Methods](/isc/soc-engagements/planning-and-performing-soc-engagements#inclusive-and-carve-out-methods) sums it up: only the inclusive method requires the service auditor to be independent of the subservice organization.",
+      "followups": [
+        "Why is the carve-out method more common in practice?",
+        "What does a carve-out description say about Kingfisher?",
+        "Can one report use both methods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01132.mcq-explain-choices": 1,
+    "MCQ-ISC-01132.mcq-concept": 1
+  }
+}

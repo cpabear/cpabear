@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01082",
+  "hash": "6ffae310f0c8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01082.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $255,000: the supplies inventory, the prepaid insurance, and the long-term loan receivable, $40,000 + $15,000 + $200,000 = $255,000.\n\n**$255,000.** This is the answer. Supplies on the shelf and insurance already paid for are not in spendable form, so the $40,000 and the $15,000 are nonspendable. The loan receivable is not due until Year 6, so it will not turn into cash the county can spend soon. Its collections are not restricted, committed, or assigned, so nothing moves it out of nonspendable.\n\n**$315,000.** This adds the $60,000 of property taxes receivable: $255,000 + $60,000 = $315,000. Only long-term receivables are nonspendable. Taxes expected within 60 days will be cash available to spend now, so they are spendable resources.\n\n**$335,000.** This adds the $80,000 of unspent grant cash: $255,000 + $80,000 = $335,000. Cash is already in spendable form. What limits it is the state's restriction to road maintenance, which makes it restricted fund balance, a question of who imposed the constraint, not of form.\n\n**$375,000.** This adds the $120,000 of land held for resale: $255,000 + $120,000 = $375,000. Property acquired for resale is normally nonspendable, but not when its proceeds are already restricted, committed, or assigned. The county board has committed the sale proceeds to affordable housing by ordinance, so the land is reported in committed fund balance instead.",
+      "followups": [
+        "What if the loan collections were restricted by a grantor?",
+        "When does the inventory stop being nonspendable?",
+        "Which classification would the property taxes receivable fall into?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01082.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs in nonspendable fund balance, the one classification that is about the form of a resource rather than who limits its use.\n\nThe idea: fund balance includes assets that are not cash and will not become cash soon. Supplies on hand or a prepaid policy cannot pay for anything this year, so a reader needs to see that part of the balance set apart.\n\nThe rule: nonspendable fund balance includes amounts **not in spendable form** (inventory, prepaid items, long-term receivables, and property acquired for resale) and amounts **legally or contractually required to be kept intact**, such as a permanent fund's principal. There is one override: a long-term receivable or property held for resale goes in restricted, committed, or assigned fund balance instead when the proceeds are already restricted, committed, or assigned.\n\nPolar's items sort this way:\n\n| Item | Amount | Classification |\n|---|--:|---|\n| Supplies inventory | $40,000 | Nonspendable |\n| Prepaid insurance | 15,000 | Nonspendable |\n| Loan receivable due in Year 6, collections unconstrained | 200,000 | Nonspendable |\n| Land for resale, proceeds committed by ordinance | 120,000 | Committed |\n| Property taxes receivable within 60 days | 60,000 | Spendable |\n| Unspent grant cash restricted to roads | 80,000 | Restricted |\n\nNonspendable fund balance is $40,000 + $15,000 + $200,000 = $255,000. Nonspendable does not mean never spent, only not spendable now: when the supplies are used or the insurance expires, the constraint goes away. See [Nonspendable](/bar/governmental-transactions-and-items/fund-balances-and-components#nonspendable).",
+      "followups": [
+        "Why is a permanent fund's principal nonspendable?",
+        "How is the land reported once the county sells it?",
+        "Does nonspendable fund balance carry over to net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01082.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out what is not in spendable form.** Supplies inventory $40,000 and prepaid insurance $15,000 are nonspendable.\n2. **Test the long-term receivable.** The loan is due in Year 6, and its collections are not restricted, committed, or assigned, so the $200,000 is nonspendable.\n3. **Test the property held for resale.** Land for resale would be nonspendable, but the board has committed its sale proceeds by ordinance, so the $120,000 is committed fund balance.\n4. **Set aside the spendable items.** The property taxes receivable will be collected within 60 days, so they are not long-term. The grant money is cash; its constraint makes it restricted, not nonspendable.\n5. **Add the nonspendable amounts.** $40,000 + $15,000 + $200,000 = $255,000.\n\nThe answer is $255,000.\n\nOn the exam, before you call a long-term receivable or land held for resale nonspendable, check whether its proceeds are already restricted, committed, or assigned.",
+      "followups": [
+        "What if the board had only informally earmarked the land proceeds?",
+        "Is a short-term receivable ever nonspendable?",
+        "How would the restricted grant cash be classified government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01082.mcq-explain-choices": 1,
+    "MCQ-BAR-01082.mcq-concept": 1,
+    "MCQ-BAR-01082.mcq-steps": 1
+  }
+}

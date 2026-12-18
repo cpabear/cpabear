@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00561",
+  "hash": "e00d5572d14a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00561.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Shortening the contractual term is a modification, treated as an exchange of the original options for new ones. The incremental cost is the fair value after the change less the fair value immediately before it: ($5 - $7) × 5,000 = -$10,000. A decrease adds no cost, and because the options were expected to vest, Polar still recognizes the full original grant-date cost: 5,000 × $10 = $50,000.\n\n**$25,000.** This measures the whole award at the $5 fair value of the modified options, 5,000 × $5, as if the modification replaced the original grant. The original grant-date cost is still recognized in full.\n\n**$37,500.** This keeps the $25,000 recognized in Years 1 and 2 and measures the remaining half of the service at the modified fair value: 5,000 × $5 × 2/4 = $12,500, for $37,500 in total. An award expected to vest keeps its full grant-date cost, so Years 3 and 4 still bear $12,500 each.\n\n**$40,000.** This subtracts the $10,000 decline in value, 5,000 × ($7 - $5), as negative incremental cost: $50,000 - $10,000 = $40,000. When the modified award is worth less, the incremental cost is zero, not a reduction.\n\n**$50,000.** This is the answer: the original $50,000, recognized at $12,500 a year, with nothing added by the modification.\n\nThe drop from the $10 grant-date value to $7 just before the change does not reduce cost either. The options are equity-classified, so they are not remeasured, and a modification is measured only against the value immediately before it.",
+      "followups": [
+        "What if the modified options were worth $9 instead?",
+        "What if the options were no longer expected to vest?",
+        "How would a repricing after vesting be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00561.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests modification accounting, and in particular the floor that keeps a modification from reducing cost.\n\nThe idea: when an employer changes an award's terms, ASC 718 treats it as swapping the old award for a new one. If the new award is worth more than the old one was just before the swap, the employer has given extra value, and that extra value is extra compensation:\n\n$$\\text{Incremental cost} = \\text{FV of modified award} - \\text{FV of original award immediately before}$$\n\nThe rule has a one-way floor. If the original award was expected to vest before the modification, its full grant-date cost is still recognized. A modification can add cost but never reduce it. So a negative incremental amount is simply zero.\n\n| Step | Polar's options |\n|---|---|\n| Original grant-date cost | 5,000 × $10 = $50,000 |\n| Incremental cost | ($5 - $7) × 5,000 = -$10,000, so $0 |\n| Total cost | $50,000 + $0 = $50,000 |\n\nPolar shortened the term, which made the options less valuable, worth $5 instead of $7. That gives the employees nothing extra, so nothing is added. And because Polar still expects all the options to vest, nothing is taken away: it keeps recognizing $12,500 in each of Years 3 and 4, for $50,000 over the 4 years. See [Modifications](/bar/technical-accounting-assets-and-revenue/stock-compensation#modifications).",
+      "followups": [
+        "Why can a modification add cost but never reduce it?",
+        "When does a change need no modification accounting?",
+        "How is incremental cost spread for unvested options?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00561.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the event.** Shortening the contractual term changes the award's terms, so it is a modification.\n2. **Compute the incremental cost.** Fair value after less fair value immediately before: ($5 - $7) × 5,000 = -$10,000.\n3. **Apply the floor.** A decrease adds no cost, so incremental cost is $0.\n4. **Keep the original cost.** The options were expected to vest before the change, so the full grant-date cost stays: 5,000 × $10 = $50,000.\n5. **Add them.** $50,000 + $0 = $50,000, still $12,500 in each of the 4 years.\n\nThe answer is $50,000.\n\nOn the exam, a modification never cuts cost for an award expected to vest. Compute the incremental amount, and if it is negative, write zero.",
+      "followups": [
+        "What if the shortened options were worth $8 afterward?",
+        "How much cost does Polar recognize in Year 3?",
+        "Is the $7 compared with the $10 grant-date value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00561.mcq-explain-choices": 1,
+    "MCQ-BAR-00561.mcq-concept": 1,
+    "MCQ-BAR-00561.mcq-steps": 1
+  }
+}

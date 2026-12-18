@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01857",
+  "hash": "afa7b88b4453",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01857.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $720,000. A progress billing is a liability once the work is billed, and retainage stays a liability until the project is accepted.\n\n**$120,000.** This counts only the retainage, 10% of the $1,200,000 of billings already paid. It misses the $600,000 December billing. The contractor has done that work, so the township owes it, paid or not.\n\n**$600,000.** This counts only the unpaid December billing and forgets the retainage. When the township paid the earlier billings, it held back $120,000. Retainage does not reduce what the township owes, it only delays payment, so the $120,000 stays a liability, Contracts Payable (Retained Percentage), until the center is accepted.\n\n**$720,000.** This is the answer: the $600,000 unpaid billing plus the $120,000 of retainage.\n\n**$1,400,000.** This is the part of the contract not yet billed: $3,200,000 - $1,800,000. That amount is still an outstanding encumbrance, a budgetary commitment. The contractor has not done that work, so nothing is owed for it yet.\n\n| Piece of the contract | Amount | Liability? |\n|---|---:|---|\n| Billings paid, net of retainage | $1,080,000 | No, paid |\n| Retainage on paid billings | 120,000 | Yes |\n| December billing, unpaid | 600,000 | Yes |\n| Contract not yet billed | 1,400,000 | No, encumbered |\n| Total contract | $3,200,000 | |",
+      "followups": [
+        "What are the capital projects fund's Year 2 expenditures?",
+        "What entry records paying a billing less retainage?",
+        "When is the retainage paid and removed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01857.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests encumbrances on construction contracts, progress billings, and retainage.\n\n**The idea.** A construction contract commits the government to a large amount up front, but the work, and the debt for it, comes in pieces. The contract is encumbered when signed. Each time the contractor bills for finished work, that piece turns from a commitment into an expenditure and a liability. Governments also hold back part of each payment as protection until the job is finished and accepted.\n\n**The rule.** Encumber the full contract price when the contract is signed. For each progress billing, reverse the encumbrance for the amount billed and record an expenditure and Contracts Payable for the full billing. Retainage, often 5 or 10 percent, does not reduce the expenditure. The amount withheld moves to Contracts Payable (Retained Percentage) and stays a liability until the project is accepted.\n\n**Applied here.** Polar's billings total $1,800,000. Of the $1,200,000 already paid on, the township paid $1,080,000 and still owes $120,000 of retainage. The $600,000 December billing is owed in full. Contracts payable, including retainage, are $600,000 + $120,000 = $720,000. The other $1,400,000 of the contract is an outstanding encumbrance, not a liability.\n\nSee [Encumbrances on Construction Contracts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#encumbrances-on-construction-contracts).",
+      "followups": [
+        "What are outstanding encumbrances at December 31, Year 2?",
+        "Why does retainage not reduce the expenditure?",
+        "What if the contract used 5% retainage instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01857.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the retainage on billings already paid.** $1,200,000 × 10% = $120,000, still owed.\n2. **Add billings not yet paid.** The December billing of $600,000 is owed in full.\n3. **Total the amounts owed.** $120,000 + $600,000 = $720,000.\n4. **Leave out the unbilled contract.** $3,200,000 - $1,800,000 = $1,400,000 is an outstanding encumbrance, not a liability.\n\nContracts payable, including retainage, total $720,000. On the exam, split every construction contract into three pieces: paid, billed but still owed (including retainage), and not yet billed (encumbered).",
+      "followups": [
+        "How much cash has the township paid the contractor?",
+        "What entry records the December billing?",
+        "What are the township's Year 2 capital outlay expenditures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01857.mcq-explain-choices": 1,
+    "MCQ-BAR-01857.mcq-concept": 1,
+    "MCQ-BAR-01857.mcq-steps": 1
+  }
+}

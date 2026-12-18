@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00192",
+  "hash": "b84ffa60613a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00192.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $106,000. Six invoices are Open, and the inner join drops invoice 5007, whose customer 199 does not exist, leaving five.\n\n**$4,000.** This is invoice 5007, the open invoice the view leaves out, not the total it returns.\n\n**$106,000.** This is the answer. The open invoices with a matching customer are 5002 ($45,000), 5003 ($18,000), 5005 ($30,000), 5006 ($7,000), and 5008 ($6,000): $45,000 + $18,000 + $30,000 + $7,000 + $6,000 = $106,000.\n\n**$110,000.** This counts every open invoice, including 5007. But `JOIN` is an inner join: it keeps only invoices whose CustomerID matches a row in Customers, and customer 199 has none. $110,000 - $4,000 = $106,000.\n\n**$115,500.** This adds disputed invoice 5004 ($9,500) to the $106,000. The view's `WHERE i.Status = 'Open'` keeps only the exact value Open, and 5004's status is Disputed.\n\nThe orphan's $4,000 is invisible in every report built on the view, which is why a referential integrity failure is also a completeness problem, and why the report should be reconciled to the Invoices table itself. The view also leaves out the disputed $9,500, which Bear has not been paid either.",
+      "followups": [
+        "Would a LEFT JOIN bring invoice 5007 back?",
+        "How should the receivables report be reconciled?",
+        "Why does the view always show current data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00192.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas: a view runs its query every time it is read, and an inner join silently drops a row with no match, including an orphan.\n\nA **view** is a saved query that users read as though it were a table. It stores no data, so its definition decides what every report built on it sees. Each clause of OpenByCustomer removes some of the eight invoices:\n\n| Clause | What it removes |\n|---|---|\n| `JOIN Customers AS c ON i.CustomerID = c.CustomerID` | Invoice 5007, whose customer 199 does not exist |\n| `WHERE i.Status = 'Open'` | Invoice 5001 (Paid) and invoice 5004 (Disputed) |\n\nThe result is five invoices, 5002, 5003, 5005, 5006, and 5008, totaling $106,000.\n\nThe referential integrity point is the one auditors care about. Invoice 5007 is an orphan: its CustomerID matches no customer. A join to Customers removes it with no error or warning, so a report built on the view understates open receivables by $4,000. A failure of referential integrity therefore becomes a completeness problem in every report that joins the two tables, which is why the auditor reads the view's definition and reconciles the report to the Invoices table itself.\n\nSo the view returns $106,000. See [Views](/isc/data-management/relational-databases#views).",
+      "followups": [
+        "How would an enforced foreign key have changed the result?",
+        "Why is the disputed invoice still a receivable?",
+        "Can a user read a view without reading Invoices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00192.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the invoices with status Open.** 5002 ($45,000), 5003 ($18,000), 5005 ($30,000), 5006 ($7,000), 5007 ($4,000), and 5008 ($6,000). Paid 5001 and disputed 5004 are out.\n2. **Total them as a check.** $45,000 + $18,000 + $30,000 + $7,000 + $4,000 + $6,000 = $110,000.\n3. **Apply the join.** `JOIN` is an inner join, so each invoice needs a matching customer. Customers 101, 102, 103, and 104 exist; customer 199 does not, so invoice 5007 drops out.\n4. **Total what remains.** $110,000 - $4,000 = $106,000.\n5. **Match the choices.** $110,000 is the total before the join removes 5007, $115,500 adds disputed 5004, and $4,000 is the orphan alone.\n\nWhen a query joins tables, check every row for a match before totaling: a plain `JOIN` drops orphans without any error.",
+      "followups": [
+        "Which invoices in the result belong to Grizzly Inc.?",
+        "What query finds orphans like invoice 5007?",
+        "What would the view return if invoice 5004 were reopened?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00192.mcq-explain-choices": 1,
+    "MCQ-ISC-00192.mcq-concept": 1,
+    "MCQ-ISC-00192.mcq-steps": 1
+  }
+}

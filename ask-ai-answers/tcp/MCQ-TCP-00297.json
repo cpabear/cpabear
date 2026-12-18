@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00297",
+  "hash": "296382528045",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00297.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $664,000. Only the profit on goods still in Sun Bear Sporting's inventory is deferred: 30% × $120,000 = $36,000, so CTI is $600,000 + $100,000 - $36,000 = $664,000.\n\n**$580,000.** This eliminates the whole $120,000 profit: $700,000 - $120,000. But Sun Bear Sporting resold 70% of the goods to customers in 2026, so the group has earned the profit on those goods, $84,000, from outsiders. Only the rest is deferred.\n\n**$610,000.** This defers 30% of the $300,000 sale price, $90,000, instead of 30% of the profit. The sale price is not income to the group; the deferred amount is Grizzly's profit on the goods still held, 30% × ($300,000 - $180,000) = $36,000.\n\n**$616,000.** This reverses the percentages, deferring the profit on the 70% that was resold: 70% × $120,000 = $84,000. Profit is deferred only on goods still inside the group, in Sun Bear Sporting's ending inventory.\n\n**$664,000.** This is the answer. Grizzly's intercompany profit is $300,000 - $180,000 = $120,000. The $84,000 on goods resold stays in 2026 income, and the $36,000 on goods still held is deferred until Sun Bear Sporting sells them.\n\nSun Bear Sporting's $100,000 needs no adjustment. Its cost of goods sold already reflects the $300,000 price it paid Grizzly, so once both members' items are counted, the group is taxed on the right total.",
+      "followups": [
+        "When does Grizzly take the $36,000 into account?",
+        "What if Sun Bear Sporting resold all the goods in 2026?",
+        "Would a loss on the goods be deferred the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00297.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the matching rule applies to inventory. In plain English, a sale of goods from one member to another is a transfer between two divisions of one company. The group earns nothing until the goods reach an outside customer, so the selling member's profit is deferred only on goods still sitting in the buying member's inventory.\n\nThe rule from the chapter: when one member sells inventory to another, S's profit is deferred until B sells the goods to an outsider. B's cost of goods sold reflects the price it paid S, so no adjustment is needed on B's side.\n\n| Grizzly's $120,000 profit | Share | Amount | Treatment in 2026 |\n|---|---:|---:|---|\n| Goods resold to customers | 70% | $84,000 | Taken into account |\n| Goods in Sun Bear Sporting's inventory | 30% | $36,000 | Deferred |\n\nGrizzly's $600,000 separate income includes the full $120,000, so the consolidation adjustment removes only the $36,000. CTI is $600,000 + $100,000 - $36,000 = $664,000. When Sun Bear Sporting sells the remaining goods, Grizzly takes the $36,000 into account. See [Inventory](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#inventory).",
+      "followups": [
+        "How does the deferral show up in the next year?",
+        "Does Sun Bear Sporting's cost of goods sold change?",
+        "Is the deferred inventory profit ordinary income when it comes back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00297.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the members' separate incomes.** $600,000 + $100,000 = $700,000. Grizzly's figure includes the full profit.\n2. **Compute the intercompany profit.** $300,000 - $180,000 = $120,000.\n3. **Find the share of goods still in the group.** Sun Bear Sporting resold 70%, so 100% - 70% = 30% remain in its inventory.\n4. **Compute the deferred profit.** 30% × $120,000 = $36,000.\n5. **Subtract the deferral.** $700,000 - $36,000 = $664,000.\n\nAnswer: $664,000.\n\nApply the percentage still held to the profit, not to the sale price, and use the unsold percentage, not the sold one. Writing \"deferred = % still in inventory × profit\" before you compute avoids both traps.",
+      "followups": [
+        "What is Grizzly's deferred profit at the end of 2026?",
+        "What if Grizzly's goods had cost $320,000?",
+        "How would 2027 CTI pick up the $36,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00297.mcq-explain-choices": 1,
+    "MCQ-TCP-00297.mcq-concept": 1,
+    "MCQ-TCP-00297.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01178",
+  "hash": "87d0f3f120e4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01178.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the control is suitably designed. Design asks whether a control, performed as described, would meet the commitment, and a control can do that by detecting and correcting a failure in time, not only by preventing it.\n\n**Suitably designed, since a failed backup is caught and rerun that day.** Grizzly's commitment is a backup every day. The job sometimes fails, but the operator's morning review catches each failure and reruns the backup so it finishes the same day. Performed as described, the control still produces a backup every day, so it meets the commitment.\n\n**A design deficiency, since the backup job fails about twice a month.** This confuses the risk with the control. Network timeouts are the reason the review and rerun exist. The design question is whether the control would deal with those failures in time, and it would.\n\n**A design deficiency, since it detects failures instead of preventing them.** This assumes only preventive controls count. The service auditor asks whether controls would prevent the failure, or detect and correct it, in time. A same-day rerun corrects the failure well within the commitment.\n\n**Undetermined until the control's operation is tested.** Design and operation are separate questions, answered in order. Design is evaluated through inquiry, inspection of policies and settings, and a walkthrough, without waiting for tests across the period. Whether the operator actually reviewed the report every morning is the second question, operating effectiveness.\n\nThe frequent failures may be worth raising with Grizzly's management, but they do not make the control deficient.",
+      "followups": [
+        "What if the rerun happened the next day instead?",
+        "How would the service auditor test this review's operation?",
+        "Does the 35-day retention period matter to the design?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01178.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what it means for a control to be suitably designed.\n\n**The idea.** Imagine the control performed perfectly, by the right person, every time. Would that be enough to meet the commitment? If yes, the design is suitable, even if the process it watches over goes wrong now and then.\n\n**The rule.** A control is suitably designed if, operating as described, it would provide reasonable assurance that the service commitments and system requirements are achieved based on the applicable Trust Services Criteria, assuming the CUECs and CSOCs in the description are performed. The service auditor identifies the risks to each commitment, links them to the controls meant to address them, and asks whether those controls would prevent the failure, or detect and correct it, in time. The evidence is inquiry, inspection of policies and settings, and a walkthrough.\n\n**Applied here.** The risk to Grizzly's commitment of a backup every day is a nightly job that fails. The control does not stop the job from failing; it detects each failure in the morning and reruns the backup so it finishes that day. Detection and correction come in time, so the commitment would be met and the control is suitably designed. How often the job fails does not change that, and whether the operator actually performed the review is tested later, under operating effectiveness.\n\nSee [Suitability of Design](/isc/soc-engagements/evaluating-soc-2-controls#suitability-of-design).",
+      "followups": [
+        "When is a detective control too late to be suitable?",
+        "What evidence does a walkthrough give about design?",
+        "How do CUECs enter the evaluation of design?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01178.mcq-explain-choices": 1,
+    "MCQ-ISC-01178.mcq-concept": 1
+  }
+}

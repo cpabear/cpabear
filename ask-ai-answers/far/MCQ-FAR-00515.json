@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00515",
+  "hash": "40cfe3259d68",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00515.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As credit loss expense in Year 1.\" The shortfall comes from the customer's inability to pay, a credit risk that arose after the sale, not from a price Kodiak agreed to accept. Revenue stays at $80,000.\n\n**As credit loss expense in Year 1.** This is the answer. Kodiak measured revenue at a fixed $80,000, with no expected concession and probable collection. When the customer lost its largest account in May, its ability to pay changed. Kodiak records credit loss expense and an allowance for credit losses of $30,000:\n\n```journal\nDr. Credit loss expense[x] 30,000\nCr. Allowance for credit losses[ca] 30,000\n```\n\n**As a reduction of Year 1 revenue.** Revenue is reduced for a price concession, an amount the seller expects to give up. Kodiak had no practice of granting concessions and granted none here. A shortfall caused by the customer's inability to pay is a credit loss.\n\n**As a loss in other comprehensive income.** Credit losses on receivables are reported in net income. Other comprehensive income holds items such as unrealized gains and losses on available-for-sale debt securities.\n\n**Only in the notes, until the customer defaults.** A receivable is reported at the amount the company expects to collect. Kodiak expects to lose $30,000 now, so it records the loss now rather than waiting for a default.",
+      "followups": [
+        "What if Kodiak cut the price to keep the customer?",
+        "Is an allowance recorded when the receivable is first recognized?",
+        "How is the receivable reported after the allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00515.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question is where a shortfall goes: revenue or expense. The answer depends on why the seller will get less.\n\n| Cause of the shortfall | What it is | Where it goes |\n|---|---|---|\n| The seller decides to accept less | Price concession (stated or implicit) | Reduces revenue |\n| The customer is unable to pay | Credit loss | Credit loss expense |\n\nA **price concession** is part of the price itself: the seller's choice to take less, so the transaction price is lower. A **credit loss** is a credit risk: the seller is owed the full amount but will not collect it. It is measured under the credit loss guidance and reported as credit loss expense, never as a reduction of revenue. That holds from the start, too: the allowance recorded when a receivable is first recognized is also credit loss expense.\n\nKodiak sold the goods for a fixed $80,000, had no practice of granting concessions, and expected to collect, so revenue on March 1 was $80,000. In May, the customer lost its largest account, which hurt its ability to pay. That is credit risk, so Kodiak records $30,000 of credit loss expense and an allowance in Year 1, and leaves revenue at $80,000.\n\nHad Kodiak instead agreed to cut its price to keep the customer's business, the cut would have been a price concession, reducing revenue. See [Implicit Price Concessions](/far/special-topics-and-transactions/revenue-recognition#implicit-price-concessions).",
+      "followups": [
+        "What makes a price concession implicit rather than stated?",
+        "Can a sale have both a price concession and a credit loss?",
+        "Why is the credit loss recorded before any default?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00515.mcq-explain-choices": 1,
+    "MCQ-FAR-00515.mcq-concept": 1,
+    "MCQ-FAR-00515.mcq-remember": 1
+  }
+}

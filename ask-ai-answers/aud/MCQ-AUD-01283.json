@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01283",
+  "hash": "d809912e1bc4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01283.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Year 11. The engagement quality review partner, like the lead engagement partner, serves at most five consecutive years on an issuer audit and then takes a five-year time-out.\n\n**Year 6.** This lets her return at once, as if rotation applied only to the lead engagement partner, or as if no rotation applied at all, as under the AICPA Code for nonissuers. The SEC's rule also covers the engagement quality review partner, which it calls the concurring partner.\n\n**Year 8.** This applies the two-year time-out for other audit partners with significant responsibility, who may serve up to seven years. The engagement quality review partner gets the longer, five-year time-out.\n\n**Year 10.** This adds five to Year 5, the last year she served. That leaves only four audits off: Year 6, Year 7, Year 8, and Year 9. A five-year time-out means five full years off.\n\n**Year 11.** This is the answer. She served Year 1 through Year 5, stays off Year 6 through Year 10, and may return for the Year 11 audit.\n\nHer work as lead partner on Panda's audits does not change the count. Panda is a different client and a nonissuer, and the AICPA has no mandatory rotation.\n\n| Partner role | Years on | Time-out |\n|---|---|---|\n| Lead engagement partner | 5 | 5 |\n| Engagement quality review partner | 5 | 5 |\n| Other audit partners with significant responsibility | 7 | 2 |",
+      "followups": [
+        "When may other audit partners return after rotating off?",
+        "Does the AICPA require rotation for nonissuer audits?",
+        "Why does the SEC require partner rotation at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01283.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests partner rotation on issuer audits. A partner who works on the same client year after year can grow too close to management and too ready to accept its view. That is the familiarity threat, and the SEC's answer for issuers is mandatory rotation: after a set number of consecutive years, a partner must leave the engagement and stay off for a time-out period.\n\nThe rule has two pairs of numbers:\n\n| Partner role | Maximum consecutive years | Time-out before returning |\n|---|---|---|\n| Lead engagement partner | 5 | 5 years |\n| Engagement quality review (concurring) partner | 5 | 5 years |\n| Other audit partners with significant responsibility | 7 | 2 years |\n\nThe AICPA has no mandatory rotation for nonissuer engagements, although a firm's system of quality management must address the familiarity threat that long association creates.\n\nApplied to Kodiak: she was the engagement quality review partner for five consecutive years, Year 1 through Year 5, the maximum. Her five-year time-out covers the Year 6 through Year 10 audits, so the first audit she may return to in that role is Year 11. Her years as lead partner for Panda, a nonissuer, do not enter the count, because the SEC's rule applies to issuer engagements and counts years on each client.\n\nThe chapter's section on [Partner Rotation](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#partner-rotation) sums the rule up as \"5 and 5\" and \"7 and 2\".",
+      "followups": [
+        "How does the employment cooling-off period work?",
+        "Which partners count as other audit partners?",
+        "How does rotation differ from the employment cooling-off rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01283.mcq-explain-choices": 1,
+    "MCQ-AUD-01283.mcq-concept": 1
+  }
+}

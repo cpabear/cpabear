@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00063",
+  "hash": "69184b890cd9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00063.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27,500. The high-low method uses the months with the highest and lowest activity, April (9,000 hours) and February (4,000 hours), to find the variable rate and the fixed cost.\n\n**$17,500.** This is only the variable part, 7,000 × $2.50. The method also gives a fixed cost of $10,000 a month, which belongs in the budget.\n\n**$25,278.** This treats maintenance as entirely variable at April's average cost, $32,500 ÷ 9,000 ≈ $3.61 an hour, times 7,000 hours. A mixed cost's average per hour includes a share of fixed cost, so it changes with volume and cannot be used as a rate.\n\n**$27,500.** This is the answer. The variable rate is ($32,500 - $20,000) ÷ (9,000 - 4,000) = $12,500 ÷ 5,000 = $2.50 an hour. Fixed cost is $32,500 - ($2.50 × 9,000) = $10,000. The budget is $10,000 + ($2.50 × 7,000) = $27,500.\n\n**$29,500.** This uses March and May, the months with the highest and lowest cost: ($33,500 - $19,500) ÷ (8,000 - 4,500) = $4.00 an hour, and fixed cost of $33,500 - ($4.00 × 8,000) = $1,500, so $1,500 + $28,000 = $29,500. The method picks its points by activity, not cost. March's high cost may come from something unusual, such as a repair, which is exactly why the rule exists.",
+      "followups": [
+        "Why does the high-low method choose by activity, not cost?",
+        "How does regression improve on the high-low method?",
+        "Can I check the fixed cost with the low month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00063.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the high-low method, a quick way to split a mixed cost into its fixed and variable parts.\n\nThe idea: between two months, fixed cost does not change, so any difference in total cost must come from the variable part. Divide the change in cost by the change in activity and you have the variable rate. The rest of either month's cost is fixed.\n\nThe rule:\n\n- Variable rate = (Cost at high activity - Cost at low activity) ÷ (High activity - Low activity)\n- Fixed cost = Total cost at either point - (Variable rate × Activity at that point)\n\nThe two points are the months with the highest and lowest **activity**, not cost. Cub's high is April and its low is February. March has the highest cost, $33,500, but not the most hours.\n\n| | Machine hours | Maintenance cost |\n|---|---:|---:|\n| April (high) | 9,000 | $32,500 |\n| February (low) | 4,000 | 20,000 |\n| Difference | 5,000 | $12,500 |\n\nThe rate is $12,500 ÷ 5,000 = $2.50 an hour. Fixed cost is $32,500 - $22,500 = $10,000, and February gives the same: $20,000 - ($2.50 × 4,000) = $10,000. The cost formula is $10,000 + $2.50 per machine hour, so 7,000 hours should cost $10,000 + $17,500 = $27,500. See [Separating Mixed Costs: The High-Low Method](/bar/business-analysis-historical/managerial-and-cost-accounting#separating-mixed-costs-the-high-low-method).",
+      "followups": [
+        "What are the weaknesses of the high-low method?",
+        "How do I use high-low when given average costs?",
+        "Does the cost formula hold outside the relevant range?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00063.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the high and low activity months.** High: April, 9,000 hours and $32,500. Low: February, 4,000 hours and $20,000. Ignore March, even though its $33,500 is the highest cost.\n2. **Find the variable rate.** ($32,500 - $20,000) ÷ (9,000 - 4,000) = $12,500 ÷ 5,000 = $2.50 per machine hour.\n3. **Find the fixed cost.** $32,500 - ($2.50 × 9,000) = $32,500 - $22,500 = $10,000.\n4. **Check it at the low point.** $20,000 - ($2.50 × 4,000) = $20,000 - $10,000 = $10,000.\n5. **Budget 7,000 hours.** $10,000 + ($2.50 × 7,000) = $10,000 + $17,500 = $27,500.\n\nThe answer is $27,500.\n\nOn the exam, find the high and low in the activity column before you look at costs. The check in step 4 takes seconds and catches arithmetic slips.",
+      "followups": [
+        "What would the budget be for 5,000 hours?",
+        "Why might March's cost be so high?",
+        "What would the formula predict for January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00063.mcq-explain-choices": 1,
+    "MCQ-BAR-00063.mcq-concept": 1,
+    "MCQ-BAR-00063.mcq-steps": 1
+  }
+}

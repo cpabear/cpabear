@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01051",
+  "hash": "0c3985d1d0dd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01051.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Cub fails the organizational test but passes the operational test. A §501(c)(3) organization must pass both tests, and they look at different things: the organizational test reads the governing documents, and the operational test looks at what the organization actually does.\n\n**It qualifies, because all of its activities are educational.** This looks only at Cub's conduct, which is what the operational test examines. The organizational test asks whether the articles limit the organization's purposes to exempt purposes, and articles that allow \"any lawful purpose\" do not. Good conduct does not cure articles that fail.\n\n**It fails the organizational test but passes the operational test.** This is the answer. Cub's articles fail to limit its purposes, even though they properly dedicate its assets to another §501(c)(3) organization on dissolution. Its activities, all educational, pass the operational test. Because it must pass both, Cub does not qualify until it amends its articles.\n\n**It passes the organizational test but fails the operational test.** This reverses the two tests. The defect is in the documents, which is the organizational test's territory, and Cub's operations are exactly what an exempt educational organization should be doing.\n\n**It qualifies if it applies for recognition within 27 months.** The 27-month window controls when recognition starts, not whether the organization qualifies. Filing within 27 months from the end of the month of formation makes recognition retroactive to formation, but the IRS recognizes only an organization that passes both tests.\n\n| Test | What it examines | Cub |\n|---|---|---|\n| Organizational | The articles: purposes limited, no power for more than insubstantial nonexempt activity, assets dedicated on dissolution | Fails: \"any lawful purpose\" |\n| Operational | Actual activities: primarily for exempt purposes | Passes: all educational |",
+      "followups": [
+        "What wording in the articles would pass the organizational test?",
+        "Can an organization fail the operational test with perfect articles?",
+        "How much nonexempt activity does the operational test allow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01051.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the two tests every §501(c)(3) organization must pass, and the fact that each looks at something different.\n\nThe idea is simple: the Code wants an exempt organization to be set up for exempt purposes on paper and run for them in practice. Passing one does not make up for failing the other.\n\nThe rule has two parts. The **organizational test** looks only at the governing documents, such as the articles of incorporation. They must limit the organization's purposes to exempt purposes, must not empower it to engage, other than insubstantially, in activities that do not further those purposes, and must dedicate its assets to exempt purposes if it dissolves. The **operational test** looks at conduct: the organization must be operated exclusively for exempt purposes, which means its primary activities further them and no more than an insubstantial part of its activities does not.\n\nApplied to Cub: its dissolution clause is fine, but a statement that it may pursue any lawful purpose permitted under state law does not limit its purposes to exempt ones. So it fails the organizational test, however purely educational its tutoring is. Its activities pass the operational test. Because it must pass both, it does not qualify until it amends its articles to limit its purposes.\n\nThe chapter sets out both tests in [Organizational and Operational Tests](/tcp/entity-tax-compliance/tax-exempt-organizations#organizational-and-operational-tests).",
+      "followups": [
+        "What must happen to a charity's assets when it dissolves?",
+        "Which purposes count as exempt under §501(c)(3)?",
+        "Does running a commercial business as its main activity fail?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01051.mcq-explain-choices": 2,
+    "MCQ-TCP-01051.mcq-concept": 2
+  }
+}

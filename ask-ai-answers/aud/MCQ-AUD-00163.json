@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00163",
+  "hash": "09079c3fc18e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00163.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is determine that the partner's own involvement was sufficient. Under AU-C 220, the engagement partner has overall responsibility for managing and achieving quality on the engagement, and before dating the report takes a step back and determines that his or her involvement throughout the engagement was sufficient and appropriate to take that responsibility.\n\n**Determine that the partner's own involvement was sufficient.** This is the answer. The engagement partner must be sufficiently and appropriately involved throughout the engagement, and this determination before dating the report confirms it.\n\n**Personally perform the audit procedures on each significant risk.** Involvement does not mean doing the work. The engagement partner directs, supervises, and reviews the team's work and must be sufficiently and appropriately involved, but need not perform the procedures personally.\n\n**Obtain an engagement quality reviewer's concurring approval.** Concurring approval of issuance is the PCAOB's AS 1220 requirement for issuer audits. Panda is a nonissuer, and a nonissuer audit has an engagement quality review only when law, regulation, or the firm's policies call for one. Here the firm's policies do not, so there is no reviewer to approve anything.\n\n**Reperform a sample of the procedures the team performed.** Reviewing the team's work does not mean reperforming it. The partner reviews the work and judges whether his or her involvement supports taking overall responsibility.\n\nThe fact that the firm's policies call for no engagement quality review is there to knock out the concurring approval choice. With or without a review, the engagement partner's own determination is required on every GAAS audit.",
+      "followups": [
+        "What areas must the engagement partner be involved in?",
+        "Which standard covers the engagement partner on issuer audits?",
+        "When did the revised AU-C 220 take effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00163.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the engagement partner's overall responsibility under AU-C 220, as rewritten by SAS 146.\n\nThe idea: the firm's system creates the environment for quality, and the engagement partner applies it to one engagement. The partner cannot simply sign at the end; the partner has to be involved enough, all along, to stand behind the work.\n\nThe rule: the engagement partner has overall responsibility for managing and achieving quality on the engagement and must be sufficiently and appropriately involved throughout. That covers:\n\n- **leadership**, setting the expectation that quality comes first;\n- **relevant ethical requirements**, including independence;\n- **acceptance and continuance**, determining that the firm's policies were followed;\n- **engagement resources**, including people, time, and approved technology;\n- **engagement performance**, directing, supervising, and reviewing the work, consultation, and differences of opinion; and\n- **monitoring and remediation**, considering information from the firm's monitoring.\n\nBefore dating the report, the engagement partner takes a step back and determines that the partner's involvement was sufficient and appropriate to take overall responsibility for the engagement.\n\nApplied to Panda, the partner's involvement comes through direction, supervision, and review, not through performing or reperforming procedures. No engagement quality review is required, so there is no concurring approval to obtain, and concurring approval is the PCAOB's step for issuer audits in any case. What remains, and is required on every GAAS audit, is the partner's own determination that the involvement was sufficient. See [Quality Management on the Engagement](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#quality-management-on-the-engagement).",
+      "followups": [
+        "What must the partner confirm about engagement resources?",
+        "How does monitoring information reach the engagement partner?",
+        "Who besides firm staff counts as part of the engagement team?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00163.mcq-explain-choices": 1,
+    "MCQ-AUD-00163.mcq-concept": 1,
+    "MCQ-AUD-00163.mcq-remember": 1
+  }
+}

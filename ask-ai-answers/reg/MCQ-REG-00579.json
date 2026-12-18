@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00579",
+  "hash": "00334a220618",
+  "answers": [
+    {
+      "id": "MCQ-REG-00579.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $270. A self-employed person combines wages and self-employment income in applying the threshold: $150,000 + $80,000 = $230,000, which is $30,000 over the $200,000 single threshold, and $30,000 × 0.9% = $270.\n\n**$0.** This compares the wages and the self-employment income with the $200,000 threshold separately, and neither reaches it. The two are combined.\n\n**$270.** This is the answer. Wages use up $150,000 of the threshold, leaving $50,000. The other $80,000 - $50,000 = $30,000 of self-employment income bears the 0.9% tax: $270. Bear Co. withheld nothing, because her wages are under $200,000, so Kira pays the tax with her return on Form 8959.\n\n**$720.** This applies 0.9% to all $80,000 of self-employment income. Only the combined earnings above $200,000 bear the tax.\n\n**$1,140.** This applies the 3.8% rate of the net investment income tax to the $30,000. The additional Medicare tax on wages and self-employment income is 0.9%.\n\nThe $10,000 of dividends is there to distract: dividends are investment income, which matters for the net investment income tax but not for this one.",
+      "followups": [
+        "What if Kira's side business had a loss instead?",
+        "Is the $270 part of the half-SE-tax deduction?",
+        "What if Kira filed jointly with a nonworking spouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00579.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how wages and self-employment income are combined for the additional Medicare tax.\n\nThe tax is 0.9% of wages and self-employment income above the threshold, $200,000 for a single filer. The order matters: wages fill the threshold first, and self-employment income above whatever is left bears the tax. The self-employment income used is net earnings from self-employment, after the 92.35% factor, which the stem gives as $80,000.\n\n| Item | Kira |\n|---|---:|\n| Single threshold | $200,000 |\n| Less wages | (150,000) |\n| Threshold left for self-employment income | $50,000 |\n| Self-employment income above it: $80,000 - $50,000 | $30,000 |\n| Tax: × 0.9% | $270 |\n\nHer employer withheld nothing, because an employer withholds only on wages it pays above $200,000, so Kira owes the full $270 with her return. Investment income such as her dividends is never part of this tax; it belongs to the 3.8% net investment income tax, which has its own base. See [Additional Medicare Tax](/reg/taxation-of-individuals/other-individual-taxes#additional-medicare-tax).",
+      "followups": [
+        "What if Kira's wages were $210,000?",
+        "Does the employer match the additional Medicare tax?",
+        "Which form reports the additional Medicare tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00579.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the earnings for this tax.** Wages of $150,000 and net earnings from self-employment of $80,000. Leave out the dividends.\n2. **Reduce the threshold by wages.** $200,000 - $150,000 = $50,000 left.\n3. **Measure self-employment income above what is left.** $80,000 - $50,000 = $30,000.\n4. **Apply the rate.** $30,000 × 0.9% = $270.\n5. **Check withholding.** Her wages are under $200,000, so Bear Co. withheld none, and she pays all $270 with her return.\n\nKeep the two surtax rates paired with their income: 0.9% for wages and self-employment income, 3.8% for investment income. A choice built on the other rate is a trap.",
+      "followups": [
+        "What if Kira's SE earnings were $40,000?",
+        "Is the additional Medicare tax deductible?",
+        "Should Kira cover this tax with estimated payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00579.mcq-explain-choices": 1,
+    "MCQ-REG-00579.mcq-concept": 1,
+    "MCQ-REG-00579.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01202",
+  "hash": "8d26ee29b870",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01202.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5 days; 7 days. The warning period is the headroom above the threshold divided by peak growth, and the time needed includes any time the control allows before work begins.\n\n**5 days; 6 days.** The warning period is right: (100% - 80%) / 4 = 5 days. But the time needed leaves out the 1 day the on-call engineer has before starting. The rule counts any time the control allows before work begins, so the time needed is 1 + 6 = 7 days.\n\n**5 days; 7 days.** This is the answer. Headroom of 20 points runs out in 5 days at the peak rate of 4 points a day, and Kodiak needs up to 1 day to begin plus 6 days to finish. Because 5 days is shorter than 7, even an alert answered the moment it arrives leaves storage full 2 days before new storage is ready, a design deficiency for A1.1.\n\n**8 days; 7 days.** This divides the 20 points of headroom by the average growth rate: 20 / 2.5 = 8 days. Capacity runs out at peak, so the design must hold when usage grows fastest. Using the average would wrongly make the design look suitable.\n\n**20 days; 7 days.** This divides the threshold itself by the peak rate, 80 / 4 = 20 days, as if usage started from zero when the alert fired. The alert fires at 80%, so only the 20 points above it are left.\n\nThe clean test of 25 alerts is a fact the design question does not use: operation is tested only once the design is suitable.",
+      "followups": [
+        "How could Kodiak fix this design deficiency?",
+        "What if adding storage took only 3 days?",
+        "How are capacity alerts tested once the design is suitable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01202.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to judge whether a capacity alert is suitably designed, which turns on timing.\n\nThe idea: an alert at a threshold buys a warning period, the time between the alert and full use. The design works only if that warning is longer than the time the team needs to add capacity. If it is shorter, even a perfect response leaves the system full before new capacity is ready.\n\nThe rule, under A1.1: the warning period equals the headroom above the threshold divided by how fast usage grows at peak. The time needed counts any time the control allows before work begins, plus the time to add capacity. If the warning period is shorter, the control is not suitably designed. If it is longer, the remaining question is operation, tested with a sample of alerts.\n\nApplied to Kodiak: headroom is 100% - 80% = 20 points, and at the peak rate of 4 points a day that is 20 / 4 = 5 days of warning. The control allows 1 day before work begins and adding storage takes 6, so Kodiak needs 7 days. Five days of warning against 7 days needed is a design deficiency for A1.1, whatever the clean test of 25 alerts shows. The average growth rate of 2.5 points a day is not the measure, because capacity runs out when usage grows fastest.\n\nSee [Testing Capacity Monitoring](/isc/soc-engagements/soc-2-control-cases#testing-capacity-monitoring).",
+      "followups": [
+        "What threshold would give Kodiak enough warning?",
+        "Would a faster response requirement alone fix the design?",
+        "How is an unanswered alert classified when the design works?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01202.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the headroom above the threshold.** The alert fires at 80%, so 100% - 80% = 20 percentage points remain.\n2. **Pick the right growth rate.** Capacity runs out when usage grows fastest, so use the peak rate of 4 points a day, not the 2.5-point average.\n3. **Compute the warning period.** 20 points / 4 points a day = 5 days.\n4. **Compute the time needed.** Add the time the control allows before work begins to the time to add storage: 1 day + 6 days = 7 days.\n5. **Compare.** 5 days of warning is 2 days short of the 7 days needed, so the design is not suitable for A1.1. The 25 clean alerts do not change that conclusion.\n\nThe answer is 5 days; 7 days. On the exam, write the two times side by side before you read the operating results.",
+      "followups": [
+        "What warning period would a 70% threshold give?",
+        "Does the sample of 25 alerts matter here?",
+        "Which availability criterion covers recovery testing instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01202.mcq-explain-choices": 1,
+    "MCQ-ISC-01202.mcq-concept": 1,
+    "MCQ-ISC-01202.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01062",
+  "hash": "4fbcc427db3d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01062.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Domestic research costs capitalized in 2022 through 2024 could be deducted early in the first tax year beginning after 2024, but foreign research costs keep their 15-year amortization. Bear deducted all its remaining domestic costs in 2025, so only the foreign amortization is left for 2026.\n\n**$0.** This assumes Bear's 2025 election also swept in the foreign costs. The early deduction is only for domestic research costs; the $300,000 spent in Mexico is still amortized over 15 years.\n\n**$20,000.** This is the answer. The foreign costs are amortized at $300,000 ÷ 15 = $20,000 a year. 2024 got half a year, $10,000, because amortization starts at the midpoint of the year, and 2026 is a full year.\n\n**$120,000.** This keeps amortizing the domestic costs over 5 years, $500,000 ÷ 5 = $100,000, and adds the $20,000 of foreign amortization. Bear elected to deduct the whole unamortized domestic balance in 2025, so none is left.\n\n**$245,000.** This spreads the $450,000 unamortized domestic balance over 2025 and 2026, $225,000 a year, and adds the foreign $20,000. Spreading over two years was the other choice the law allowed, but Bear chose to deduct all of it in 2025.\n\n| Costs paid in 2024 | 2024 | 2025 | 2026 |\n|---|---:|---:|---:|\n| Domestic, $500,000 | $50,000 | $450,000 | $0 |\n| Foreign, $300,000 | $10,000 | $20,000 | $20,000 |\n\nThe $200,000 of new domestic costs in 2026 is deducted currently under §174A, but it is not part of the 2024 costs the question asks about.",
+      "followups": [
+        "How are Bear's 2026 domestic research costs treated?",
+        "Could Bear amortize its new domestic costs instead?",
+        "When does amortization of foreign research costs begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01062.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how research and experimental expenditures are recovered under the current rules and the move from the old ones. After several years of required capitalization, the law again lets businesses deduct domestic research right away and gave them a way to catch up on costs they had capitalized, but it kept foreign research on a slow schedule.\n\nThe rules from the chapter:\n\n- For tax years beginning after 2024, domestic research costs can be deducted currently under §174A, or capitalized and amortized over at least 60 months.\n- Foreign research costs must still be amortized over 15 years, starting at the midpoint of the year they are paid or incurred.\n- Domestic research costs capitalized in 2022 through 2024 (over 5 years from the midpoint) may be deducted in full in the first tax year beginning after 2024 or spread over two years.\n\nApplied to Bear: of its 2024 domestic costs, $50,000 was amortized in 2024, and Bear deducted the remaining $450,000 in 2025, leaving nothing for 2026. Its 2024 foreign costs did not qualify for the catch-up. They were amortized $10,000 in 2024 (half a year) and $20,000 in each full year after, so the 2026 deduction for the 2024 costs is $20,000. The new 2026 domestic costs are a separate, current deduction.\n\nSee [Research and Experimental Expenditures](/reg/property-transactions/cost-recovery-depreciation-and-amortization#research-and-experimental-expenditures) in the chapter.",
+      "followups": [
+        "What if Bear had spread the domestic balance over two years?",
+        "Are software development costs treated as research costs?",
+        "What is Bear's total 2026 research deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01062.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the 2024 costs.** $500,000 domestic and $300,000 foreign.\n2. **Track the domestic costs.** 2024 amortization: $500,000 ÷ 5 × 1/2 = $50,000. Bear deducted the remaining $450,000 in 2025, so 2026 gets $0.\n3. **Track the foreign costs.** The catch-up election does not reach them. Annual amortization is $300,000 ÷ 15 = $20,000, with half of it, $10,000, in 2024. 2026 is a full year: $20,000.\n4. **Set aside the 2026 costs.** The $200,000 of new domestic costs is deducted currently, but it was not paid in 2024.\n5. **Add the 2024 costs' 2026 deductions.** $0 + $20,000 = $20,000.\n\nThe answer is $20,000. On the exam, split research costs into domestic and foreign first, since each follows its own schedule.",
+      "followups": [
+        "What was Bear's 2025 deduction for the 2024 costs?",
+        "When will the foreign costs be fully amortized?",
+        "What if Bear had capitalized its 2026 domestic costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01062.mcq-explain-choices": 1,
+    "MCQ-REG-01062.mcq-concept": 1,
+    "MCQ-REG-01062.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00272",
+  "hash": "8db5587ed201",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00272.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $460,000. Under the measurement alternative, the shares are carried at cost, adjusted for observable price changes in orderly transactions for the identical or a similar security of the same issuer, less impairment.\n\n**$400,000.** This keeps the shares at cost. The measurement alternative is not a pure cost method: the June sale of identical Cub shares at $46 is an observable price change, and Kodiak must adjust for it.\n\n**$455,000.** This also subtracts the $5,000 dividend, $460,000 - $5,000, as the equity method would. Kodiak has no significant influence, so the dividend is dividend income and does not change the carrying amount.\n\n**$460,000.** This is the answer. The June transaction is an orderly sale of identical shares of the same issuer, so Kodiak remeasures its 10,000 shares at $46: 10,000 × $46 = $460,000. The $460,000 - $400,000 = $60,000 increase goes to net income. No impairment is recorded, because the qualitative assessment found none.\n\n**$480,000.** This uses Kodiak's own discounted cash flow model. The measurement alternative adjusts cost only for observable transactions and for impairment, and an internal estimate of value is neither.",
+      "followups": [
+        "Is the $60,000 increase reported in net income?",
+        "What counts as a similar security of the same issuer?",
+        "What if Cub later sold identical shares at $40?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00272.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the measurement alternative for equity securities that do not have a readily determinable fair value, such as shares of a private company.\n\nEquity securities without significant influence are normally measured at fair value through net income. A private company's shares, though, have no market price to remeasure to. So an entity may elect, investment by investment, to carry such shares at:\n\nCarrying amount = cost ± observable price changes - impairment\n\nAn observable price change comes from an orderly transaction in the identical or a similar security of the same issuer, and it moves the carrying amount up or down through net income. At each reporting date, the entity also makes a qualitative assessment of impairment and, if the shares are impaired, writes them down to fair value, with the loss in net income.\n\nFor Kodiak:\n\n| Item | Amount |\n|---|---:|\n| Cost | $400,000 |\n| June sale of identical shares at $46 (10,000 × $46 = $460,000) | 60,000 |\n| Impairment (none indicated) | 0 |\n| Carrying amount, December 31, Year 2 | $460,000 |\n\n```journal\nDr. Investment in Cub[a] 60,000\nCr. Unrealized holding gain (net income)[g] 60,000\n```\n\nThe $5,000 dividend is dividend income, and the $480,000 from Kodiak's own model is not an observable price. That is why the answer is $460,000. See [The Measurement Alternative](/far/assets/investments#the-measurement-alternative).",
+      "followups": [
+        "Which investments can use the measurement alternative?",
+        "How would the shares be measured without the election?",
+        "What happens if the shares become impaired?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00272.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start at the carrying amount.** Cost, $400,000, carried unchanged at December 31, Year 1.\n2. **Look for observable price changes.** Cub's June sale of 50,000 identical shares at $46 in an orderly transaction qualifies.\n3. **Remeasure.** 10,000 shares × $46 = $460,000, an increase of $460,000 - $400,000 = $60,000, recognized in net income.\n4. **Check for impairment.** The qualitative assessment found no indication of impairment, so there is no write-down.\n5. **Set aside the rest.** The $5,000 dividend is dividend income and leaves the carrying amount alone. The $480,000 internal valuation is not an observable price.\n\nThe investment is reported at $460,000.\n\nOn the exam, a security under the measurement alternative moves for only two reasons: an observable transaction in the same issuer's securities, or impairment. Anything else in the stem is noise.",
+      "followups": [
+        "Where does the $5,000 dividend appear?",
+        "What if Kodiak had significant influence over Cub?",
+        "How often must Kodiak assess impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00272.mcq-explain-choices": 1,
+    "MCQ-FAR-00272.mcq-concept": 1,
+    "MCQ-FAR-00272.mcq-steps": 1
+  }
+}

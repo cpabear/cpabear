@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01197",
+  "hash": "3951cff9e859",
+  "answers": [
+    {
+      "id": "MCQ-REG-01197.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $23,000; $4,300. Form SSA-1099 reports Social Security benefits before anything is withheld, and the reviewer works from its boxes, not from the bank deposits.\n\n**$19,800; $2,500.** This is the draft's treatment. The bank deposits are what is left after the Medicare premiums and the tax withheld, so they understate the benefits paid by $4,200. The draft also misses the tax withheld from benefits.\n\n**$23,000; $2,500.** This gets the net benefits right but leaves out the $1,800 in box 6. Federal income tax withheld from Social Security at the retiree's request is a payment credited against the year's tax, just like withholding from wages or a pension.\n\n**$23,000; $4,300.** This is the answer. Box 3, $24,000, less the $1,000 Abe repaid in box 4, gives net benefits of $23,000 in box 5. Withholding is $2,500 from the pension plus $1,800 from the benefits, $4,300.\n\n**$24,000; $4,300.** This uses box 3, the total paid, and gets the withholding right. Benefits repaid during the year come off in box 4, and box 5, the net benefits, is the amount that enters the taxable benefits computation.\n\n| Item | Amount |\n|---|---:|\n| Bank deposits | $19,800 |\n| Medicare premiums | $2,400 |\n| Federal income tax withheld (box 6) | $1,800 |\n| Box 3, benefits paid | $24,000 |\n| Box 4, benefits repaid | -$1,000 |\n| Box 5, net benefits | $23,000 |\n\nIf Abe itemizes, the $2,400 of Medicare premiums is also a medical expense on Schedule A, subject to the 7.5%-of-AGI floor.",
+      "followups": [
+        "How do the Medicare premiums affect Abe's itemized deductions?",
+        "How is the taxable part of net benefits computed?",
+        "Where does the box 6 withholding go on Form 1040?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01197.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how Form SSA-1099 reports Social Security benefits, and what a draft built from bank deposits misses.\n\nBox 3 of Form SSA-1099 is the total paid during the year, before anything is taken out: it includes the Medicare premiums deducted from the monthly payments and any federal income tax withheld at the retiree's request, which box 6 also shows. Box 4 subtracts benefits the retiree repaid during the year, and box 5, the net benefits, is the amount that enters the taxable benefits computation.\n\nA draft that uses the retiree's bank deposits goes wrong in three places. It understates the benefits, and with them provisional income and the taxable part. It leaves out the Medicare premiums, which are a medical expense for a retiree who itemizes. And it leaves out the tax withheld, which is a payment credited against the year's tax.\n\nApplied to Abe: the deposits of $19,800 plus $2,400 of premiums and $1,800 of tax withheld equal box 3, $24,000. His $1,000 repayment comes off in box 4, so net benefits are $23,000. Total withholding is the $2,500 from the pension plus the $1,800 in box 6, or $4,300.\n\nSee [Medicare Premiums and Tax Withheld From Benefits](/reg/taxation-of-individuals/how-to-review-form-1040#medicare-premiums-and-tax-withheld-from-benefits).",
+      "followups": [
+        "Are Medicare premiums deductible if Abe takes the standard deduction?",
+        "How does provisional income use the net benefits?",
+        "Why do bank deposits understate taxable benefits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01197.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Reconcile the deposits to box 3.** $19,800 deposited + $2,400 Medicare premiums + $1,800 tax withheld = $24,000 of benefits paid.\n2. **Subtract repayments.** Box 4 shows $1,000 repaid: $24,000 - $1,000 = $23,000, the net benefits in box 5.\n3. **Collect the withholding.** Pension Form 1099-R: $2,500. Form SSA-1099, box 6: $1,800. Total: $2,500 + $1,800 = $4,300.\n4. **Note the premiums.** The $2,400 is a medical expense if Abe itemizes.\n\nThe answer is $23,000; $4,300. On the exam, never take benefits from a bank statement: start from box 3 and work down to box 5.",
+      "followups": [
+        "How does tax-exempt interest affect taxable benefits?",
+        "What if the repayment had been withheld from benefits?",
+        "Where do the Medicare premiums go if Abe itemizes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01197.mcq-explain-choices": 1,
+    "MCQ-REG-01197.mcq-concept": 1,
+    "MCQ-REG-01197.mcq-steps": 1
+  }
+}

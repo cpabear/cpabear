@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01068",
+  "hash": "572c07098d9b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01068.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,572. Property converted from personal use is placed in service on the date of conversion, and its depreciable basis is the lesser of its adjusted basis and its fair market value on that date.\n\n**$1,500.** This multiplies the first-year amount by 7/12 for June through December: $2,572 × 7/12. The 14.29% rate already builds in the half-year convention, which gives half a year no matter which month the asset went into service. Prorating again cuts the deduction twice.\n\n**$1,607.** This treats 2022, when Avery bought the equipment, as the start of its recovery period, making 2026 the fifth year: $18,000 × 8.93%. The equipment was personal until June 1, 2026, so that is its placed-in-service date, and 2026 is its first year.\n\n**$2,572.** The lesser of the $30,000 adjusted basis and the $18,000 value is $18,000, and the first-year rate applies: $18,000 × 14.29% = $2,572.\n\n**$4,287.** This is the draft, which uses the $30,000 cost: $30,000 × 14.29%. Software usually takes cost as the basis, so the reviewer must enter the lower value. Using cost would let Avery depreciate the $12,000 the equipment lost while it sat in her hobby shop, a personal loss that is never deductible.",
+      "followups": [
+        "How does this rule apply to a home office?",
+        "What if Avery used the equipment only 60% for business?",
+        "What if the equipment were worth $35,000 at conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01068.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to set up an asset that the owner used personally before putting it to work in the business.\n\nThe idea: depreciation recovers the cost of using property to earn income. Any drop in value while the property was personal is a personal loss, and the owner cannot turn it into a business deduction by converting the property later. The recovery period also starts only when business use starts.\n\nThe rule: two inputs need checking. The placed-in-service date is the date of conversion, not the date of purchase. The depreciable basis is the lesser of the property's adjusted basis and its fair market value on the date of conversion. Software usually takes cost as the basis, so the reviewer enters the lower value when there is one.\n\nApplied here: Avery bought the equipment in 2022 for $30,000 and used it as a hobby until June 1, 2026. On that date it was worth $18,000, less than its $30,000 adjusted basis, so $18,000 is the depreciable basis, and 2026 is its first recovery year. As the year's only addition, placed in service in the second quarter, it takes the half-year convention: $18,000 × 14.29% = $2,572. The draft's $30,000 basis would overstate the deduction.\n\nSee [Property Converted From Personal Use](/reg/property-transactions/how-to-review-a-depreciation-schedule#property-converted-from-personal-use).",
+      "followups": [
+        "How is land handled when a home is converted?",
+        "Does a converted asset count in the 40% test?",
+        "What if the value at conversion exceeded adjusted basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01068.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the placed-in-service date.** The date of conversion, June 1, 2026, which makes 2026 the first recovery year.\n2. **Find the depreciable basis.** The lesser of adjusted basis ($30,000) and fair market value at conversion ($18,000): $18,000.\n3. **Pick the convention.** The equipment is the year's only addition, placed in service in the second quarter, so the half-year convention applies.\n4. **Apply the first-year rate.** $18,000 × 14.29% = $2,572.\n\nAvery's 2026 deduction is $2,572. On the exam, when property was used personally first, write down the date of conversion and the lower of basis and value before opening the rate table.",
+      "followups": [
+        "What is Avery's 2027 deduction if nothing changes?",
+        "What if she converted the equipment in November?",
+        "How would a car converted to business use be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01068.mcq-explain-choices": 1,
+    "MCQ-REG-01068.mcq-concept": 1,
+    "MCQ-REG-01068.mcq-steps": 1
+  }
+}

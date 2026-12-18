@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01133",
+  "hash": "d941dc6f7f8a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01133.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an opinion on whether it is presented in accordance with the criteria. The highest level of assurance under the SSAEs is reasonable assurance, which comes from an examination, and an examination report expresses an opinion.\n\n**Procedures performed and findings, with no opinion or conclusion.** This is an agreed-upon procedures report. It gives no assurance at all: users draw their own conclusions from the findings, so it is the lowest rung, not the highest.\n\n**An opinion on whether it is presented in accordance with the criteria.** This is the answer. An examination involves extensive procedures, similar to an audit, and gives reasonable (high) assurance. Its report expresses an opinion on whether the statement is presented, in all material respects, in accordance with the criteria.\n\n**A conclusion that the CPA is not aware of needed material modifications.** This negative-form conclusion belongs to a review. A review relies mainly on inquiry and analytical procedures and gives only limited assurance, less than Polar's lenders want.\n\n**A disclaimer, because the SSAEs cover only financial information.** The SSAEs apply to any subject matter that can be measured against suitable criteria, including nonfinancial information such as greenhouse gas emissions. Polar's criteria are suitable and publicly available, so there is nothing to disclaim.\n\nThe CPA's independence, management's written assertion, and the suitable criteria are conditions for the engagement. All of them are met, so the level of assurance the lenders want decides the report.",
+      "followups": [
+        "What if Polar's lenders only wanted findings?",
+        "Does an examination of emissions require a written assertion?",
+        "How is an attestation examination like a financial statement audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01133.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three levels of service under the SSAEs and the kind of report each produces. The idea is an assurance ladder, the same one that runs from an audit to a review of financial statements: the more work the practitioner does, the stronger the statement it can make.\n\n| Engagement | Assurance | Procedures | Report expression |\n|---|---|---|---|\n| Examination | Reasonable (high) | Extensive, similar to an audit | Opinion |\n| Review | Limited | Primarily inquiry and analytical procedures | Negative-form conclusion: not aware of any material modifications |\n| Agreed-upon procedures | None | Specific procedures the engaging party agrees to | Procedures and findings only |\n\nThe SSAEs are not limited to financial information. Any subject matter that can be measured against suitable criteria can be reported on, from a cybersecurity program to compliance with a contract to greenhouse gas emissions.\n\nPolar's statement of emissions is measured against suitable, publicly available criteria, the CPA is independent, and management has given a written assertion, so an engagement can proceed. The lenders want the highest level of assurance available, which is the reasonable assurance of an examination. An examination ends in an opinion on whether the statement is presented, in all material respects, in accordance with the criteria. See [Three Types of Attestation Engagements](/aud/attestation-and-review-engagements/attestation-engagements#three-types-of-attestation-engagements).",
+      "followups": [
+        "Could Polar's emissions be reviewed instead of examined?",
+        "Why does an agreed-upon procedures report give no assurance?",
+        "What must an examination report include besides the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01133.mcq-explain-choices": 1,
+    "MCQ-AUD-01133.mcq-concept": 1,
+    "MCQ-AUD-01133.mcq-remember": 1
+  }
+}

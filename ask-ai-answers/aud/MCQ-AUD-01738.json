@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01738",
+  "hash": "98d51c750d55",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01738.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that management states their effects are immaterial and attaches a list of them. Item 7 of the sample letter is exactly this representation.\n\n**Management states their effects are immaterial and attaches a list.** This is the answer. The AU-C section on evaluating misstatements requires management to represent that the effects of uncorrected misstatements are immaterial, both individually and in the aggregate, to the financial statements as a whole, with a list of them attached. Bear's three items go on the list.\n\n**Management states that all misstatements have been corrected.** Management chose not to correct these three, so the statement would be false. The point of the representation is to have management acknowledge the uncorrected misstatements, not deny them.\n\n**The letter states the auditor's judgment of immateriality.** The representation letter contains management's statements, not the auditor's conclusions. Management states its own belief that the effects are immaterial; the auditor reaches its own judgment separately, as Honeycomb & Hollow already has.\n\n**The letter leaves them out because they are immaterial.** Uncorrected misstatements are usually immaterial, which is why management can leave them uncorrected. That is what makes the representation necessary, not a reason to omit it.\n\nThe amounts, a $42,000 understatement of accrued wages, a $31,000 overstatement of prepaid insurance, and a $25,000 cutoff error, do not change the treatment. All three appear on the attached list.",
+      "followups": [
+        "Which representations does AU-C 580 itself require?",
+        "Who signs the representation letter?",
+        "What if management refuses to sign item 7?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01738.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the representation about uncorrected misstatements.\n\nThe idea: during the audit, the auditor proposes corrections, and management may decline some because they are small. The auditor then wants management on record saying that it knows about them and believes they do not matter, so that responsibility for leaving them in stays with management.\n\nThe rule: the representation letter includes management's statement that the effects of uncorrected misstatements are immaterial, both individually and in the aggregate, to the financial statements as a whole, with a list of the uncorrected misstatements attached. In the sample it is item 7, and it comes from the AU-C section on evaluating misstatements, so it is required, not optional. Like every representation, it records management's belief; the auditor still evaluates the misstatements itself and does not rely on the representation in place of that evaluation.\n\nApplied to Bear: management decided not to correct the $42,000 understatement of accrued wages, the $31,000 overstatement of prepaid insurance, and the $25,000 cutoff error. Honeycomb & Hollow has concluded that they are immaterial, individually and together. The letter therefore states management's belief that their effects are immaterial, and all three appear on the attached list.\n\nSee [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
+      "followups": [
+        "Can representations replace other audit evidence?",
+        "As of what date are the representations made?",
+        "Who must sign the representation letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01738.mcq-explain-choices": 1,
+    "MCQ-AUD-01738.mcq-concept": 1
+  }
+}

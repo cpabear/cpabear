@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00050",
+  "hash": "6a7dfe379a3d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00050.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $440,000. Gross profit is net sales less cost of goods sold, and net sales come after deducting both sales returns and allowances and sales discounts.\n\n**$410,000.** This also deducts the $30,000 of freight-out: $440,000 - $30,000. Freight-out is a selling expense, reported with operating expenses below gross profit.\n\n**$440,000.** This is the answer. Net sales are $1,200,000 - $40,000 - $20,000 = $1,140,000, and gross profit is $1,140,000 - $700,000 = $440,000.\n\n**$460,000.** This deducts the sales returns but treats the $20,000 of sales discounts as an expense below gross profit: $1,200,000 - $40,000 - $700,000. Sales discounts reduce revenue, just as sales returns do.\n\n**$500,000.** This starts from gross sales: $1,200,000 - $700,000. Gross profit is net sales less cost of goods sold, so sales returns and allowances and sales discounts come off first.\n\nThe $5,000 of interest revenue is there to distract. It is a nonoperating item, reported below operating income, and never touches gross profit.",
+      "followups": [
+        "What would Polar's operating income be?",
+        "Is freight-in treated differently from freight-out?",
+        "Why aren't sales discounts an expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00050.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first lines of a multiple-step income statement: net sales and gross profit.\n\nGross profit shows what the company earns on the goods themselves, before the costs of selling them and running the business. Only two things go into it:\n\n- **Net sales:** gross sales less sales returns and allowances and sales discounts. Both are reductions of revenue, not expenses, so they come off the top.\n- **Cost of goods sold:** the cost of the inventory sold.\n\nEverything else comes later. Freight-out is a selling expense, deducted after gross profit with the other operating expenses. Interest revenue is a nonoperating item, added after operating income.\n\n| Polar Co. | Year 2 |\n|---|---:|\n| Sales | $1,200,000 |\n| Less: Sales returns and allowances | (40,000) |\n| Less: Sales discounts | (20,000) |\n| **Net sales** | **1,140,000** |\n| Cost of goods sold | (700,000) |\n| **Gross profit** | **$440,000** |\n\nSo gross profit is $440,000. See [Net Sales and Cost of Goods Sold](/far/financial-statement-presentation/income-statement#net-sales-and-cost-of-goods-sold).",
+      "followups": [
+        "How is cost of goods sold computed under a periodic system?",
+        "Where does interest revenue go in the multiple-step format?",
+        "Does a single-step statement show gross profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00050.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute net sales.** Deduct both sales returns and allowances and sales discounts from sales: $1,200,000 - $40,000 - $20,000 = $1,140,000.\n2. **Subtract cost of goods sold.** $1,140,000 - $700,000 = $440,000.\n3. **Leave out the rest.** Freight-out of $30,000 is a selling expense, deducted after gross profit. Interest revenue of $5,000 is nonoperating, added after operating income.\n\nGross profit: $440,000.\n\nOn the exam, anything that reduces what customers pay (returns, allowances, discounts) comes off sales before gross profit. Anything spent to get goods to customers is a selling expense after it.",
+      "followups": [
+        "What if the sales discounts were $35,000?",
+        "What subtotal comes after gross profit?",
+        "Why are sales returns subtracted before gross profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00050.mcq-explain-choices": 1,
+    "MCQ-FAR-00050.mcq-concept": 1,
+    "MCQ-FAR-00050.mcq-steps": 1
+  }
+}

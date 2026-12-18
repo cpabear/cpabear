@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00410",
+  "hash": "1b503e4e91c7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00410.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000; $6,000. The loss passes the limits in order. The nonrecourse note secured only by the stock counts for basis but not at risk, and what clears the at-risk limit is passive because Taylor does no work for Cub.\n\n**$0; $21,000.** This counts the $30,000 note as at risk, so the whole $25,000 clears the at-risk limit and $25,000 - $4,000 = $21,000 is suspended as passive. Taylor is not personally liable on the note, and it is secured only by the shares, so only his $10,000 of cash is at risk.\n\n**$15,000; $0.** This gets the at-risk limit right but treats the rest of the loss as nonpassive. Taylor does not participate in Cub's business, so the $10,000 that clears the at-risk limit is passive and can offset only passive income.\n\n**$15,000; $6,000.** This is the answer. Basis: Taylor's stock basis is his $40,000 cost, note included, so the whole $25,000 clears. At risk: only the $10,000 of cash, so $25,000 - $10,000 = $15,000 is suspended under §465. Passive: the $10,000 left offsets the $4,000 of passive income from his other activity, and $10,000 - $4,000 = $6,000 is suspended under §469.\n\n**$15,000; $10,000.** This suspends all of the passive loss. Passive losses are allowed to the extent of passive income, and Taylor has $4,000 of it.\n\nTaylor deducts $4,000 this year. His stock basis falls by the $25,000 that cleared it, to $15,000, and his amount at risk falls by the $10,000 that cleared it, to zero, even though the passive rules suspended part of that $10,000.",
+      "followups": [
+        "What if Taylor were personally liable on the note?",
+        "What if Taylor materially participated in Cub?",
+        "How does Taylor use the $15,000 suspended at-risk loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00410.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the loss limits and what counts at each one. A loss passes through the limits in order, and each limit sees only what cleared the one before:\n\n| Order | Limit | What counts for Taylor | Clears | Suspended |\n|---|---|---|---:|---:|\n| 1 | Basis | $40,000 cost, including the note | $25,000 | $0 |\n| 2 | At-risk | $10,000 of cash only | 10,000 | 15,000 |\n| 3 | Passive activity | $4,000 of passive income | 4,000 | 6,000 |\n\nThe basis and at-risk limits diverge because of the note. Stock basis is cost, and Taylor's cost includes the $30,000 he promised to pay. But the amount at risk counts only cash, property basis, recourse debt, and qualified nonrecourse financing. A note on which Taylor is not personally liable, secured only by the stock itself, puts nothing else of his at risk.\n\nThe passive limit then applies to the $10,000 that cleared the at-risk limit. Taylor does no work for Cub, so the loss is passive, and passive losses offset only passive income. His other activity's $4,000 absorbs $4,000, and $6,000 waits.\n\nEach suspended amount comes back only under the rule that stopped it: the $15,000 when Taylor's amount at risk rises, the $6,000 against later passive income or on a fully taxable sale. So the answer is $15,000 under the at-risk rules and $6,000 under the passive rules. See [The Four Loss Limits](/tcp/entity-tax-compliance/how-to-review-basis-schedules#the-four-loss-limits).",
+      "followups": [
+        "Why does basis fall by the full loss here?",
+        "Can Taylor's amount at risk ever go below zero?",
+        "What if Cub were Taylor's only passive activity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00410.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the basis limit.** Stock basis $40,000 ($10,000 cash + $30,000 note). The $25,000 loss clears in full. Basis falls to $15,000.\n2. **Find the amount at risk.** Cash $10,000. The nonrecourse note secured only by the stock does not count.\n3. **Apply the at-risk limit.** $10,000 clears; $25,000 - $10,000 = $15,000 is suspended under §465. Amount at risk falls to zero.\n4. **Decide whether the rest is passive.** Taylor does no work for Cub, so the $10,000 is a passive loss.\n5. **Apply the passive limit.** Passive income from his other activity is $4,000, so $4,000 is allowed and $10,000 - $4,000 = $6,000 is suspended under §469.\n6. **Answer in the order asked.** At-risk first, then passive: $15,000; $6,000.\n\nAnswer: $15,000; $6,000.\n\nOn the exam, build a three-line ladder, basis, at-risk, passive, and pass only the cleared amount down each rung.",
+      "followups": [
+        "What if Taylor's other activity earned $12,000?",
+        "What if Taylor paid $10,000 on the note next year?",
+        "Which forms report each suspended amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00410.mcq-explain-choices": 1,
+    "MCQ-TCP-00410.mcq-concept": 1,
+    "MCQ-TCP-00410.mcq-steps": 1
+  }
+}

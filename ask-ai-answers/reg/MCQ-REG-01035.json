@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01035",
+  "hash": "a148e375a3d5",
+  "answers": [
+    {
+      "id": "MCQ-REG-01035.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Converted property has two bases for a sale, one for a gain and a lower one for a loss, and a price between them produces neither.\n\n**($20,000).** This computes a loss from the basis for a gain: $280,000 - $25,000 = $255,000, and $235,000 - $255,000 = ($20,000). A loss must be measured from the lesser of adjusted basis or fair market value at conversion, so the $40,000 drop in value while Marcus lived in the home is never deductible.\n\n**($5,000).** This starts from the right figure for a loss, the $240,000 value at conversion, but forgets the $25,000 of depreciation: $235,000 - $240,000. Depreciation taken after conversion reduces the basis for a loss as well as the basis for a gain.\n\n**$0.** This is the answer. The basis for a loss is $215,000 and the basis for a gain is $255,000. The $235,000 price falls between them, so there is no gain and no loss.\n\n**$20,000.** This computes a gain from the basis for a loss: $235,000 - $215,000. A gain is measured from the adjusted basis at conversion less depreciation, $255,000, and the price is below that.\n\n| Purpose | Computation | Basis |\n|---|---|---:|\n| Gain | $280,000 - $25,000 | $255,000 |\n| Loss | $240,000 - $25,000 | $215,000 |\n| Sale price | | $235,000 |",
+      "followups": [
+        "What would the result be at a $200,000 price?",
+        "How is the depreciation basis set at conversion?",
+        "Why can't Marcus deduct the decline before conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01035.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basis of **property converted from personal to business use**. The idea: a loss on personal-use property, such as a home, is not deductible. If a taxpayer could convert a home to a rental and then use its full original basis, a decline in value that happened while the taxpayer lived there would become a deductible loss. The basis rules prevent that.\n\nThe rule:\n\n- **Basis for depreciation** is the lesser of adjusted basis or fair market value at conversion.\n- **Basis for a gain** is the adjusted basis at conversion, minus depreciation taken after conversion.\n- **Basis for a loss** is the lesser of adjusted basis or fair market value at conversion, minus depreciation taken after conversion.\n- A price between the two bases produces no gain or loss.\n\nApplied to Marcus, building only: the adjusted basis at conversion was $280,000, and the fair market value was $240,000. After $25,000 of depreciation, the basis for a gain is $255,000 and the basis for a loss is $215,000. His $235,000 price is below the first and above the second, so he has neither a gain nor a loss. The $40,000 the building lost in value while it was his home stays nondeductible.\n\nSee [Property Converted from Personal to Business Use](/reg/property-transactions/determination-of-basis#property-converted-from-personal-to-business-use).",
+      "followups": [
+        "What depreciation basis did Marcus use after converting?",
+        "What if the building were worth $300,000 at conversion?",
+        "Is land part of the depreciation basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01035.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Basis for a gain.** Adjusted basis at conversion less later depreciation: $280,000 - $25,000 = $255,000.\n2. **Basis for a loss.** The lesser of $280,000 or $240,000, less later depreciation: $240,000 - $25,000 = $215,000.\n3. **Test for a gain.** $235,000 - $255,000 is negative, so there is no gain.\n4. **Test for a loss.** $235,000 - $215,000 is positive, so there is no loss.\n5. **Conclude.** The price falls between the two bases: $0.\n\nMarcus recognizes no gain or loss. On the exam, compute both bases first, then place the price: above the basis for a gain, below the basis for a loss, or between them.",
+      "followups": [
+        "What gain would a $270,000 price produce?",
+        "What loss would a $200,000 price produce?",
+        "Why is the building separated from the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01035.mcq-explain-choices": 1,
+    "MCQ-REG-01035.mcq-concept": 1,
+    "MCQ-REG-01035.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00301",
+  "hash": "2bfb1cf1b92e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00301.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. Dana meets the use test but fails the ownership test, and wanting a larger home is not a reason that allows a partial exclusion, so her whole gain is taxed.\n\n**$0.** This counts the 10 months Dana rented the house toward the ownership test. The use test counts all 24 months she lived there as her principal residence, as a tenant or as an owner. The ownership test counts only the 14 months she owned it, so she fails it.\n\n**$34,167.** This allows a partial exclusion: $250,000 × 14/24 = $145,833, and $180,000 - $145,833 = $34,167. A partial exclusion requires a sale because of a change in place of employment, health, or unforeseen circumstances. Wanting a larger home is none of these.\n\n**$180,000.** This is the answer. Amount realized: $500,000 - $20,000 = $480,000. Gain: $480,000 - $300,000 = $180,000. With no exclusion, all of it is recognized, as a long-term capital gain because she owned the house more than a year.\n\n**$200,000.** This ignores the $20,000 of commissions: $500,000 - $300,000. Selling expenses reduce the amount realized, and so the gain.",
+      "followups": [
+        "What if Dana had sold because her employer moved her?",
+        "Why does rented time count toward the use test?",
+        "Would Dana's gain be taxed as long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00301.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The home sale exclusion rests on two separate tests. To exclude up to $250,000 of gain, a single taxpayer must have **owned** the home for at least 2 of the 5 years before the sale and **used** it as a principal residence for at least 2 of those 5 years. The years need not be the same or consecutive, but each test has to be met on its own.\n\n| Test | What counts | Dana |\n|---|---|---|\n| Ownership | Time she held title | 14 months: fails |\n| Use | Time she lived there as her principal residence, as owner or tenant | 24 months: passes |\n\nFailing either test means no full exclusion. The fallback is a partial exclusion, but only for a sale because of a change in place of employment, health, or unforeseen circumstances. A move to a larger home is a choice, not one of these, so nothing is excluded.\n\nDana's amount realized is $500,000 - $20,000 = $480,000, and her gain is $480,000 - $300,000 = $180,000, all recognized as a long-term capital gain.",
+      "followups": [
+        "What if Dana waited 10 more months to sell?",
+        "Do the ownership and use periods have to be the same years?",
+        "What if Dana had sold because of her health?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00301.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the amount realized.** $500,000 - $20,000 of commissions = $480,000.\n2. **Compute the realized gain.** $480,000 - $300,000 = $180,000.\n3. **Apply the use test.** 10 months as a tenant + 14 months as owner = 24 months as her principal residence: met.\n4. **Apply the ownership test.** She owned the house only 14 months, short of 24: failed.\n5. **Look for a partial exclusion.** She sold because she wanted a larger home, which is not a change in place of employment, health, or unforeseen circumstances. None is allowed.\n6. **Recognize the whole gain.** $180,000.\n\nA question that mentions renting a home before buying it is usually testing exactly this: rented time counts toward use, not ownership.",
+      "followups": [
+        "What would the partial exclusion be if she qualified?",
+        "How does the $500,000 joint exclusion work?",
+        "Does the exclusion apply to a vacation home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00301.mcq-explain-choices": 1,
+    "MCQ-REG-00301.mcq-concept": 1,
+    "MCQ-REG-00301.mcq-steps": 1
+  }
+}

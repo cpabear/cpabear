@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01336",
+  "hash": "9ab16b8fc7ea",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01336.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that evidence on revenue, a significant risk, is not sufficient and appropriate. Under AS 1220, the reviewer may provide concurring approval of issuance only if, after a review performed with due professional care, the reviewer is not aware of a significant engagement deficiency.\n\n**Larger samples than the methodology requires.** The team's samples meet the firm's methodology, so this is a difference in preference. The reviewer evaluates whether the team's judgments are appropriate, not whether they match what the reviewer would have done. A preference is not a significant engagement deficiency.\n\n**A missing sign-off date on one workpaper.** This is a minor documentation lapse in a routine area. It does not mean the team lacks sufficient appropriate evidence, reached an inappropriate overall conclusion, has an inappropriate report, or lacks independence.\n\n**Consultation on a lease question.** Consulting on a difficult matter is what the standards expect of a team. The reviewer considers whether the consultation was appropriate, but the fact that it happened is not a deficiency of any kind.\n\n**Insufficient evidence on revenue.** A failure to obtain sufficient appropriate evidence is the first of the four kinds of significant engagement deficiency. As long as the reviewer is aware of it, the reviewer cannot give concurring approval, and the firm cannot let Grizzly use the report.\n\n| Significant engagement deficiencies under AS 1220 |\n|---|\n| The team failed to obtain sufficient appropriate evidence |\n| The team reached an inappropriate overall conclusion |\n| The report is not appropriate in the circumstances |\n| The firm is not independent of the client |",
+      "followups": [
+        "How does SQMS 2 handle a reviewer's unresolved concerns?",
+        "When may Grizzly use the auditor's report?",
+        "What happens once the team obtains more evidence on revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01336.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an engagement quality reviewer on an issuer audit can give concurring approval of issuance.\n\n**The idea.** The reviewer's approval is the last gate before the client may use the report. The reviewer does not hold it up over small matters or differences in style, but must hold it up over a problem serious enough that the audit or the report is not right.\n\n**The rule.** Under AS 1220, the reviewer may provide concurring approval of issuance only if, after performing the review with due professional care, the reviewer is not aware of a significant engagement deficiency. A significant engagement deficiency exists when the team failed to obtain sufficient appropriate evidence, the team reached an inappropriate overall conclusion, the report is not appropriate in the circumstances, or the firm is not independent of the client. The firm may not grant the client permission to use the report until the reviewer provides concurring approval. For nonissuers, SQMS 2 reaches a similar place by having a reviewer with unresolved concerns notify the appropriate individuals in the firm that the review cannot be completed.\n\n**Applied here.** Revenue is a significant risk for Grizzly, and the evidence on it is not sufficient and appropriate. That is a significant engagement deficiency, so concurring approval waits until the team fixes it. A reviewer's preference for larger samples, a missing date on one workpaper, and a consultation on a lease question are not.\n\nSee [When the Reviewer Has Concerns](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#when-the-reviewer-has-concerns).",
+      "followups": [
+        "What does SQMS 2 require when concerns stay unresolved?",
+        "Can the reviewer redo the revenue testing herself?",
+        "Is a disagreement with the reviewer a difference of opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01336.mcq-explain-choices": 1,
+    "MCQ-AUD-01336.mcq-concept": 1
+  }
+}

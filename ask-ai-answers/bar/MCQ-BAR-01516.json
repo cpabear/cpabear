@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01516",
+  "hash": "167f5ca03fff",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01516.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. The election between straight-line and graded attribution is only for graded-vesting awards with service conditions alone. Polar's tranches also depend on revenue targets, which are performance conditions, so Polar must use graded attribution, whatever it would prefer.\n\n**$0.** This waits until a revenue target is actually met. For a performance condition, cost is recognized while meeting the target is probable, and Polar judges every target probable from the start.\n\n**$60,000.** This spreads $180,000 evenly over three years. Straight-line is a policy choice only when the award has service conditions alone. With performance conditions, each tranche must be treated as a separate award.\n\n**$110,000.** This is the answer. Each tranche is worth 3,000 × $20 = $60,000 and is expensed over its own vesting period: all of tranche 1 (1 year), half of tranche 2 (2 years), and a third of tranche 3 (3 years), or $60,000 + $30,000 + $20,000.\n\n**$180,000.** This recognizes the whole award once the targets look probable. Probability decides whether cost is recognized, not when; the cost is still attributed over each tranche's service period.\n\n| Tranche | Vests | Cost | Year 1 share |\n|---|---|--:|--:|\n| 1 | End of Year 1 | $60,000 | $60,000 |\n| 2 | End of Year 2 | $60,000 | $30,000 |\n| 3 | End of Year 3 | $60,000 | $20,000 |\n| Total | | $180,000 | $110,000 |",
+      "followups": [
+        "What is Polar's compensation cost for Year 2?",
+        "What if the Year 3 target became improbable during Year 2?",
+        "How would straight-line work with only service conditions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01516.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests attribution for awards with graded vesting, where parts of the award vest at different dates.\n\nThe idea: an award that vests one-third a year is really three awards, with service periods of one, two, and three years. Graded (accelerated) attribution expenses each of those over its own period, which front-loads the cost. Straight-line spreads the total evenly over the whole period instead.\n\nThe rules:\n\n- For an award with **only service conditions**, the entity elects a policy: straight-line over the total service period, with cumulative cost at least equal to the value already vested, or graded attribution.\n- For a graded-vesting award with **performance or market conditions**, there is no choice: graded attribution is required.\n- A performance condition also means cost is recognized only while meeting the target is probable.\n\nPolar's RSUs vest in thirds, and each tranche needs a revenue target, so they carry performance conditions. Polar's preference for even recognition does not matter; it must use graded attribution. Total cost is 9,000 × $20 = $180,000, or $60,000 a tranche. With every target probable, Year 1 cost is $60,000 + $30,000 + $20,000 = $110,000. Year 2 would then be $30,000 + $20,000 = $50,000, and Year 3 the last $20,000.\n\nSee [Graded Vesting](/bar/technical-accounting-assets-and-revenue/stock-compensation#graded-vesting) for the tranche table.",
+      "followups": [
+        "How does the vested-amount floor work under straight-line?",
+        "What if the Year 2 target becomes improbable?",
+        "Would a share price target also require graded attribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01516.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total cost.** 9,000 × $20 = $180,000. An RSU's grant-date fair value is generally the share price.\n2. **Split it into tranches.** One-third vests each year, so each tranche is $60,000.\n3. **Pick the attribution method.** Each tranche has a revenue target, a performance condition, so graded attribution is required. Polar's preference does not matter.\n4. **Expense each tranche over its own period.** Tranche 1: $60,000 / 1 = $60,000. Tranche 2: $60,000 / 2 = $30,000. Tranche 3: $60,000 / 3 = $20,000.\n5. **Check probability.** All targets are probable, so all three tranches carry cost.\n6. **Add.** $60,000 + $30,000 + $20,000 = $110,000.\n\nYear 1 cost is $110,000. On the exam, check the vesting conditions before choosing a method: only awards with service conditions alone get the straight-line option.",
+      "followups": [
+        "How much would Polar recognize in Year 3?",
+        "What if the RSUs had only a service condition?",
+        "How would an unreachable Year 3 target change Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01516.mcq-explain-choices": 1,
+    "MCQ-BAR-01516.mcq-concept": 1,
+    "MCQ-BAR-01516.mcq-steps": 1
+  }
+}

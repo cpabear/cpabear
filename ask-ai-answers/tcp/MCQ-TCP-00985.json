@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00985",
+  "hash": "3effc4bb4146",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00985.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000; $12,000. Distributions reduce stock basis before losses, and only stock basis can make a distribution tax-free, while losses can use debt basis once stock basis is gone.\n\n**$0; $12,000.** This lets debt basis cover the distribution. A distribution is tax-free only to the extent of stock basis; anything beyond it is capital gain even if the shareholder has debt basis. Debt basis is available for losses, not distributions.\n\n**$5,000; $0.** This gets the distribution right but then stops the loss at zero stock basis. Once stock basis is zero, losses reduce debt basis from loans the shareholder made directly to the corporation, and Alex has $20,000 of it.\n\n**$5,000; $12,000.** This is the answer. The $15,000 distribution uses Alex's $10,000 of stock basis tax-free, and the $5,000 excess is capital gain. The $12,000 loss then reduces debt basis from $20,000 to $8,000, so all of it is deductible under the basis limitation.\n\n**$15,000; $12,000.** This deducts the loss first. The loss would use the $10,000 of stock basis and $2,000 of debt basis, leaving no stock basis for the distribution, so the whole $15,000 would be gain. The ordering puts distributions ahead of losses, which keeps $10,000 of the distribution tax-free.\n\n| Item | Stock basis | Debt basis |\n|---|---:|---:|\n| Beginning | $10,000 | $20,000 |\n| Distribution ($5,000 is capital gain) | -$10,000 | |\n| Loss | | -$12,000 |\n| Ending | $0 | $8,000 |",
+      "followups": [
+        "How would next year's income restore Alex's debt basis?",
+        "What if Polar repaid the note while debt basis is $8,000?",
+        "Would guaranteeing Polar's bank loan add debt basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00985.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how stock basis and debt basis do different jobs. Both measure Alex's investment in Polar, but stock basis alone decides whether a distribution is taxable, while stock basis and debt basis together decide how much loss Alex can deduct.\n\nThe rule: stock basis is adjusted in order: income items, then distributions, then nondeductible expenses, then losses. A distribution is tax-free to the extent of stock basis, and the excess is capital gain. Losses reduce stock basis first; once it reaches zero, they reduce debt basis, which comes only from loans the shareholder makes directly to the corporation. Losses beyond both are suspended until basis is restored. Deductible losses must then also clear the at-risk and passive activity limits.\n\nApplied to Alex: there are no income items, so the $15,000 distribution comes first. It is tax-free up to the $10,000 of stock basis, and the $5,000 excess is capital gain; debt basis does not help with the distribution. The $12,000 loss comes next, and with stock basis at zero it reduces debt basis from $20,000 to $8,000. Alex deducts the full $12,000 under the basis limitation and starts 2027 with zero stock basis and $8,000 of debt basis.\n\nSee [Using Debt Basis to Deduct Losses](/tcp/entity-tax-compliance/s-corporations#using-debt-basis-to-deduct-losses).",
+      "followups": [
+        "Which limits apply after the basis limitation?",
+        "How is reduced debt basis restored in a later year?",
+        "What if Polar's loss had been $35,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00985.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the bases.** Stock basis $10,000; debt basis $20,000 from Alex's direct loan.\n2. **Add income items.** None this year.\n3. **Apply the distribution to stock basis.** $15,000 distribution - $10,000 stock basis = $5,000 excess, which is capital gain. Stock basis is now $0.\n4. **Apply the loss to stock basis.** Stock basis is $0, so nothing is absorbed there.\n5. **Apply the loss to debt basis.** $20,000 - $12,000 = $8,000 of debt basis left, so the whole $12,000 is deductible under the basis limitation.\n\nThe answer is $5,000; $12,000. On the exam, keep two columns, stock and debt, and remember that only the stock column can take a distribution.",
+      "followups": [
+        "What if the distribution had been only $8,000?",
+        "What if Alex had only guaranteed a bank loan instead?",
+        "How would a nondeductible expense change the order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00985.mcq-explain-choices": 1,
+    "MCQ-TCP-00985.mcq-concept": 1,
+    "MCQ-TCP-00985.mcq-steps": 1
+  }
+}

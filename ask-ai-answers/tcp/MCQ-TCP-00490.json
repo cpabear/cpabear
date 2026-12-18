@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00490",
+  "hash": "eba9a3a6ca82",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00490.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Form 990-PF. Cub cannot show public support, so it is a private foundation, and every private foundation files Form 990-PF, whatever its size.\n\n**No annual return.** This treats Cub like a church, which is not required to file the annual information return. Cub is not a church, and a private foundation files every year, whatever its size.\n\n**Form 990-EZ.** Cub's receipts are under $200,000, but Form 990-EZ is for smaller organizations that are not private foundations.\n\n**Form 990-N.** Cub's gross receipts of about $30,000 are under the $50,000 limit for the e-Postcard, but a private foundation cannot use it.\n\n**Form 990-PF.** This is the answer. Every §501(c)(3) organization is presumed to be a private foundation unless it shows that it is a public charity. Cub's support comes almost entirely from one family, and a single donor's gifts count as public support only up to 2% of total support, so Cub fails the public support tests and is a private foundation.\n\nThe fact that Cub has no unrelated business income only settles that no Form 990-T is due, so the question is about the information return alone.",
+      "followups": [
+        "Must Cub have applied for recognition, too?",
+        "What tax does Cub owe on its investment income?",
+        "When would Cub have to file Form 990-T?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00490.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how an organization's classification decides its annual return. Every §501(c)(3) organization is presumed to be a private foundation unless it shows that it is a public charity, and private foundations have stricter rules, including a return of their own.\n\nFirst, classify Cub. A charity that is not a church, school, or hospital usually shows it is a public charity through broad public support: at least one-third of its total support from the general public, governmental units, and other publicly supported charities, with any one donor's gifts counting only up to 2% of total support. Cub's support comes almost entirely from one family gift, and it cannot meet any public support test, so it is a private foundation.\n\nThen pick the return:\n\n| Form | Who files |\n|---|---|\n| Form 990 | Gross receipts of $200,000 or more, or total assets of $500,000 or more |\n| Form 990-EZ | Smaller organizations that are not private foundations |\n| Form 990-N | Gross receipts normally $50,000 or less, not private foundations |\n| Form 990-PF | Private foundations, regardless of size |\n\nCub's $30,000 of receipts would fit the e-Postcard for a public charity, but size never moves a private foundation off Form 990-PF. See [Annual Filing Requirements](/tcp/entity-tax-compliance/tax-exempt-organizations#annual-filing-requirements).",
+      "followups": [
+        "Would 10% public support be enough for Cub?",
+        "What counts toward total support in the test?",
+        "Do churches file any annual return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00490.mcq-explain-choices": 2,
+    "MCQ-TCP-00490.mcq-concept": 2,
+    "MCQ-TCP-00490.mcq-remember": 1
+  }
+}

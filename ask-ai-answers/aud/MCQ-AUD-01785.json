@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01785",
+  "hash": "0508cb42299a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01785.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is The effect of the Year 1 warranty error on the Year 2 statements. The auditor's communication of uncorrected misstatements to those charged with governance must cover the effect of uncorrected misstatements related to prior periods.\n\n**Nothing, because the misstatements are immaterial.** This treats materiality as the cutoff for communication. Uncorrected misstatements are communicated to those charged with governance whether or not they are material, with the effect they may have on the opinion and a request that they be corrected. Only clearly trivial items stay out, because they are never accumulated.\n\n**A separate description of each of the 12 small errors.** This is allowed but not required. When there are a large number of individually immaterial uncorrected misstatements, the auditor may communicate their number and overall monetary effect instead: here, 12 errors that overstate pretax income by $65,000.\n\n**An opinion on whether Grizzly's controls should have caught the errors.** An audit of financial statements gives no opinion on internal control. Any deficiencies the errors reveal are evaluated and communicated under the rules for control deficiencies.\n\n**The effect of the Year 1 warranty error on the Year 2 statements.** This is the answer. The communication covers the effect of uncorrected misstatements related to prior periods on the relevant classes of transactions, account balances, and disclosures, and on the statements as a whole. The warranty liability is still understated by $90,000, so its effect must be included.",
+      "followups": [
+        "How must a material uncorrected misstatement be communicated?",
+        "Why ask governance to correct what management declined?",
+        "Are corrected misstatements also communicated to the audit committee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01785.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor tells those charged with governance about uncorrected misstatements.\n\nThe idea: those charged with governance oversee financial reporting, so they need to know what is still wrong in the statements and what it could mean for the auditor's report, even when management has decided to leave it alone. They can direct management to make the corrections.\n\nThe rule: the auditor communicates the uncorrected misstatements to those charged with governance, with the effect they may have, individually or in the aggregate, on the opinion, and asks that they be corrected. The communication identifies material uncorrected misstatements individually and covers the effect of uncorrected misstatements related to prior periods. When there are a large number of individually immaterial ones, the auditor may communicate their number and overall monetary effect instead of the details of each.\n\nApplied to Grizzly: none of the misstatements is material, so none needs to be singled out. The 12 small errors can be reported as a group, with their count and their $65,000 total. The $90,000 warranty understatement left from Year 1 still misstates the Year 2 balance sheet, so the communication must cover its effect. All of them are communicated with a request that they be corrected.\n\nSee [Communicating Uncorrected Misstatements](/aud/completing-the-audit-and-reporting/misstatements-and-internal-control-deficiencies#communicating-uncorrected-misstatements).",
+      "followups": [
+        "What if one misstatement were material on its own?",
+        "Does management's refusal end the request for correction?",
+        "Who besides governance is told about uncorrected misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01785.mcq-explain-choices": 1,
+    "MCQ-AUD-01785.mcq-concept": 1
+  }
+}

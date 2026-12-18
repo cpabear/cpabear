@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00112",
+  "hash": "cb35cd7e9ed8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00112.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $752. A capital gain distribution is long-term capital gain whatever the shareholder's holding period, and it is net investment income, so the $4,000 is taxed at 15% plus 3.8%: $600 + $152.\n\n**$0.** This assumes a reinvested distribution that leaves the investment's value unchanged is not income. The share price falls by the distribution, so Tristan is no richer, but the distribution is still taxable when paid: the fund passes its realized gains to whoever owns the shares when it distributes them.\n\n**$600.** This leaves out the NIIT: 15% × $4,000. A capital gain distribution is net investment income, and Tristan's MAGI exceeds $200,000 by more than net investment income, so the 3.8% tax reaches all of it.\n\n**$752.** This is the answer. Income tax: 15% × $4,000 = $600. NIIT: 3.8% × $4,000 = $152. Total: $752.\n\n**$1,432.** This treats the distribution as short-term because Tristan held the shares for only ten days: (32% + 3.8%) × $4,000. Capital gain distributions are long-term gain however long the shares were held.\n\nThe reinvested $4,000 adds to Tristan's basis, so part of the tax is recovered on a later sale, but buying after the distribution would have avoided it.",
+      "followups": [
+        "How does the reinvestment change Tristan's basis?",
+        "When should a client buy a fund in December?",
+        "What if Tristan's MAGI were under $200,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00112.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the year-end trap of buying a mutual fund just before its annual capital gain distribution.\n\nThe idea: a mutual fund realizes gains during the year and passes them to whoever owns its shares when it makes the distribution. The share price falls by the amount paid out, so a December buyer gets back part of the purchase price as a taxable distribution, and is taxed on gains the fund earned before the purchase.\n\nThe rules that price it:\n\n- A capital gain distribution is long-term capital gain, regardless of how long the shareholder has held the shares.\n- It is net investment income for the NIIT.\n- Reinvesting it does not change the tax; the reinvested amount adds to basis.\n\n| Tristan's distribution | Amount |\n|---|---:|\n| Capital gain distribution | $4,000 |\n| Income tax at the 15% long-term rate | $600 |\n| NIIT at 3.8% | 152 |\n| Total added for 2026 | $752 |\n\nThe 32% ordinary rate never applies, because the distribution is long-term gain, and the NIIT reaches all of it because Tristan's MAGI exceeds $200,000 by more than net investment income. Tristan's holdings are worth the same right after the distribution as before, yet the 2026 tax rises $752. The basis increase means part of this comes back when Tristan sells, but the simple fix was timing: buy after the distribution. See [Investments: Losses, Gains, and the NIIT](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#investments-losses-gains-and-the-niit).",
+      "followups": [
+        "Is the distribution taxed if Tristan takes cash instead?",
+        "What if Tristan had bought on December 16?",
+        "Could a harvested loss offset this distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00112.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Characterize the distribution.** A capital gain distribution is long-term capital gain, even though Tristan held the shares for ten days.\n2. **Price the income tax.** 15% × $4,000 = $600.\n3. **Check the NIIT.** The distribution is net investment income, and Tristan's MAGI exceeds $200,000 by more than net investment income, so the NIIT reaches all of it: 3.8% × $4,000 = $152.\n4. **Ignore the reinvestment.** Reinvesting does not change the tax; it adds $4,000 to basis.\n5. **Add.** $600 + $152 = $752.\n\nAnswer: $752.\n\nThe holding period in a mutual fund question is often a decoy: capital gain distributions are long-term regardless.",
+      "followups": [
+        "What would the distribution cost without the NIIT?",
+        "How would a $10,000 distribution change the answer?",
+        "What is Tristan's basis in the fund at year end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00112.mcq-explain-choices": 1,
+    "MCQ-TCP-00112.mcq-concept": 1,
+    "MCQ-TCP-00112.mcq-steps": 1
+  }
+}

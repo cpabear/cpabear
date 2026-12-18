@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00034",
+  "hash": "8134e5864174",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00034.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5.0%. Under Polar's definition, only the 40 stores open for all of both years count, and their sales rose from $20.0 million to $21.0 million.\n\n**1.9%.** This keeps the closed store in both years: Year 1 sales of $20.0 million + $1.0 million = $21.0 million and Year 2 sales of $21.0 million + $0.4 million = $21.4 million, so growth is $0.4 million ÷ $21.0 million = 1.9%. The store closed on June 30, Year 2, so it was not open for all of Year 2. Its drop from $1.0 million to $0.4 million reflects the closing, not demand at comparable stores.\n\n**4.8%.** This divides the $1.0 million increase by Year 2 sales: $1.0 million ÷ $21.0 million = 4.8%. Growth is always measured against the earlier period, $20.0 million.\n\n**5.0%.** This is the answer: ($21.0 million - $20.0 million) ÷ $20.0 million = 5.0%.\n\n**7.6%.** This is total sales growth: ($22.6 million - $21.0 million) ÷ $21.0 million = 7.6%. It includes the new store's $1.2 million and the closed store's decline, which same-store sales are designed to leave out.\n\nThe gap between 7.6% and 5.0% is the point of the measure: part of Polar's headline growth came from opening a store, not from selling more at the stores it already had.",
+      "followups": [
+        "Would the new store count in same-store sales in Year 3?",
+        "Is same-store sales a non-GAAP financial measure?",
+        "What if Polar changed its definition of comparable stores?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00034.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Retailers grow in two ways: by selling more at the stores they already have, and by opening new ones. Same-store sales measure only the first, which isolates organic growth.\n\nThe rule is to compare exactly the same set of stores in both periods:\n\n$$\n\\text{Same-Store Sales Growth} = \\frac{\\text{Current Comparable Revenue} - \\text{Prior Comparable Revenue}}{\\text{Prior Comparable Revenue}} \\times 100\n$$\n\nEach company defines which stores are comparable. A common definition, and Polar's, counts a store only if it was open for all of both periods. A store opened partway through the current year would inflate growth, and a store closed partway through would depress it, so both drop out of both years.\n\n| Stores | Counted? | Why |\n|---|---|---|\n| 40 stores open throughout | Yes | Open for all of Years 1 and 2 |\n| Store opened March 1, Year 2 | No | Not open in Year 1 |\n| Store closed June 30, Year 2 | No | Not open for all of Year 2 |\n\nOnly the 40 stores remain: ($21.0 million - $20.0 million) ÷ $20.0 million = 5.0%. Total sales grew 7.6%, so expansion explains part of the headline growth. That is why the answer is 5.0%. See [Same-Store Sales (Comparable-Store Sales)](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#same-store-sales-comparable-store-sales).",
+      "followups": [
+        "Why drop the closed store from Year 1 as well?",
+        "How does the SEC treat same-store sales in MD&A?",
+        "What does a gap between total and same-store growth signal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00034.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the definition.** Count a store only if it was open for all of both Year 1 and Year 2.\n2. **Remove the new store.** It opened March 1, Year 2, so it was not open in Year 1. Drop its $1.2 million.\n3. **Remove the closed store.** It closed June 30, Year 2, so it was not open for all of Year 2. Drop its sales from both years, $1.0 million and $0.4 million.\n4. **Find comparable sales.** The 40 remaining stores: $20.0 million in Year 1 and $21.0 million in Year 2.\n5. **Compute growth.** ($21.0 million - $20.0 million) ÷ $20.0 million = 5.0%.\n\nThe answer is 5.0%.\n\nOn the exam, a store that leaves the comparable set leaves both periods, not just the one it was missing from. And growth always divides by the earlier period.",
+      "followups": [
+        "How much of total growth came from the new store?",
+        "What if the closed store had closed in Year 1?",
+        "Would sales per square foot follow the same rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00034.mcq-explain-choices": 1,
+    "MCQ-BAR-00034.mcq-concept": 1,
+    "MCQ-BAR-00034.mcq-steps": 1
+  }
+}

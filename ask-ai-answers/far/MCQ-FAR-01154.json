@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01154",
+  "hash": "a05eb9327779",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01154.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,500. A change in a patent's useful life is a change in estimate, applied prospectively, and the new amortization period can never run past the legal life that remains.\n\n**$8,400.** This divides the $126,000 carrying amount by 15, the patent's legal life when Bear bought it. By January 1, Year 4, three years of that life have passed, so only 12 years of legal protection remain.\n\n**$9,000.** This spreads the $126,000 over Bear's revised 14-year estimate. That ignores the legal limit: an intangible is amortized over the shorter of its economic life and its legal life, and the patent expires in 12 years, whatever demand does.\n\n**$10,500.** This is the answer. Bear amortized $180,000 ÷ 10 = $18,000 a year for three years, leaving $126,000. The new period is the shorter of 14 years and the 12 years of legal life left, so $126,000 ÷ 12 = $10,500.\n\n**$18,000.** This keeps the original amortization, as if the new estimate changed nothing. A revised useful life changes amortization from the date of the revision; earlier years are not restated, but later years use the new period.\n\nThe $200,000 fair value plays no part. Amortization spreads the carrying amount, not fair value, and a finite-lived intangible is never written up.",
+      "followups": [
+        "What if Bear had shortened the remaining life to 5 years?",
+        "Would the answer change if Bear credited the patent directly?",
+        "Could Bear use a method other than straight-line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01154.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the amortization period of a finite-lived intangible and what happens when the estimate of its useful life changes.\n\nThe idea: an intangible's cost is spread over the years it will help the company earn money. Two clocks limit that period. The economic clock is how long the asset will actually be useful; the legal clock is how long the law protects it. The company uses whichever runs out first. And because useful lives are estimates, they get revised, but a revision looks forward only.\n\nThe rule: a finite-lived intangible is amortized over the shorter of its economic life and its legal life, usually on a straight-line basis. If the company later concludes that the useful life is shorter or longer, it amortizes the remaining carrying amount over the revised remaining life. That is a change in estimate, applied prospectively.\n\nFor Bear, the original period was the 10-year useful life, shorter than the 15-year legal life, so amortization was $18,000 a year and the carrying amount was $126,000 at January 1, Year 4. Bear now expects 14 more years of benefits, but only 12 years of legal life remain, so the remaining period is 12 years. $126,000 ÷ 12 = $10,500 a year from Year 4.\n\nThe chapter covers this under [Finite-Lived Intangibles: Amortization](/far/assets/intangible-assets#finite-lived-intangibles-amortization).",
+      "followups": [
+        "How would a residual value change the amortization?",
+        "What if the revision happened in the middle of Year 4?",
+        "Are prior years' amortization amounts restated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01154.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the original period.** Shorter of the 10-year useful life and the 15-year legal life: 10 years.\n2. **Amortize to the revision date.** $180,000 ÷ 10 = $18,000 a year, × 3 years = $54,000.\n3. **Find the carrying amount.** $180,000 - $54,000 = $126,000 at January 1, Year 4.\n4. **Find the remaining legal life.** 15 - 3 = 12 years.\n5. **Pick the new period.** Shorter of the revised 14 years and the 12 years of legal life: 12 years.\n6. **Compute Year 4 amortization.** $126,000 ÷ 12 = $10,500.\n\nThe answer is $10,500. On the exam, whenever a life is revised, recheck the cap: subtract the years already used from the legal life.",
+      "followups": [
+        "What is the carrying amount at December 31, Year 4?",
+        "What if the revised estimate were 8 more years?",
+        "Does the $200,000 fair value ever matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01154.mcq-explain-choices": 1,
+    "MCQ-FAR-01154.mcq-concept": 1,
+    "MCQ-FAR-01154.mcq-steps": 1
+  }
+}

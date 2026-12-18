@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00828",
+  "hash": "f07800b1a0bc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00828.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,800. The kiddie tax reaches only a child's unearned income above two layers of $1,350 each; earned income is always taxed at the child's own rates.\n\n**$3,800.** This is the answer. The $6,500 of interest is split into layers: $1,350 offset by the standard deduction, $1,350 taxed at the child's rate, and $3,800 of net unearned income taxed at Rowan's rate.\n\n**$5,150.** This subtracts only the first $1,350 layer, $6,500 - $1,350. The second $1,350 of unearned income is also kept at the child's rate, so the parent's rate starts only above $2,700.\n\n**$6,500.** This taxes all of the interest at Rowan's rate, as if the kiddie tax reached every dollar of unearned income. The first $2,700 stays with the child: half offset by the standard deduction, half taxed at the child's rate.\n\n**$7,800.** This applies the layers to all $10,500 of the child's income, the $4,000 of wages included. Wages from a summer job are earned income, which never enters net unearned income, whatever the child's age.\n\n| Income | Amount | Treatment |\n|---|---|---|\n| First $1,350 of interest | $1,350 | Offset by the standard deduction |\n| Next $1,350 of interest | $1,350 | Child's rate |\n| Interest above $2,700 | $3,800 | Rowan's rate |\n| Wages | $4,000 | Child's own rates |",
+      "followups": [
+        "Would the answer change if the child were 19 and in college?",
+        "How is the kiddie tax reported on the child's return?",
+        "What if the interest were only $2,500?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00828.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the kiddie tax splits a child's income between the child's rates and the parent's rate.\n\nThe idea: parents in high brackets could save tax by moving investments to a child. The kiddie tax closes most of that gap by taxing the child's investment income above a small amount at the parent's rate. It does not reach money the child earns by working.\n\nThe rule: the kiddie tax applies to a child who, at year end, is under 18 (or is 18, or a full-time student 19 through 23, with earned income not over half of the child's support), has a living parent, files no joint return, and has unearned income above $2,700 for 2026. Unearned income is split into three layers: the first $1,350 is offset by the standard deduction, the next $1,350 is taxed at the child's rate, and the rest, net unearned income, is taxed at the parent's marginal rate. Earned income is always taxed at the child's rates.\n\nApplied to Rowan's child: at 16, the child is covered whatever the child earns. Only the $6,500 of interest is layered, leaving $6,500 - $2,700 = $3,800 taxed at Rowan's rate. The $4,000 of wages stays at the child's rates.\n\nSee [Tax on a Child's Unearned Income (Kiddie Tax)](/tcp/individual-compliance-and-tax-planning#tax-on-a-childs-unearned-income-kiddie-tax).",
+      "followups": [
+        "Could Rowan report this interest on Rowan's own return?",
+        "Which gifts to a child avoid the kiddie tax?",
+        "Does it matter that the grandparents gave the bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00828.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the kiddie tax applies.** Age 16, living parents, no joint return, and unearned income over $2,700.\n2. **Separate the income.** Unearned: $6,500 of interest. Earned: $4,000 of wages, taxed at the child's rates.\n3. **Take off the first layer.** $1,350, offset by the standard deduction.\n4. **Take off the second layer.** $1,350, taxed at the child's rate.\n5. **Compute net unearned income.** $6,500 - $1,350 - $1,350 = $3,800, taxed at Rowan's rate.\n\nThe answer is $3,800. On the exam, set wages aside first: they never enter the kiddie tax layers.",
+      "followups": [
+        "What tax would the child owe on the $3,800 at 32%?",
+        "What if the child were 18 and self-supporting?",
+        "How would $2,000 more of wages change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00828.mcq-explain-choices": 1,
+    "MCQ-TCP-00828.mcq-concept": 1,
+    "MCQ-TCP-00828.mcq-steps": 1
+  }
+}

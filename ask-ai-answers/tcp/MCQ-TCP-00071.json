@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00071",
+  "hash": "2f7f9dbf155a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00071.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000: the $3,000 check, the $2,000 card charge, and the $10,000 of Polar Inc. shares were all given in 2026.\n\n**$12,000.** This leaves out the check because the charity did not deposit it until January 6. A check that clears in due course counts when it is mailed or delivered, so the check mailed December 31 is a 2026 gift.\n\n**$13,000.** This leaves out the credit card gift because the card bill is paid in January. A gift charged to a credit card counts when charged, here December 30.\n\n**$15,000.** This is the answer: $3,000 + $2,000 + $10,000. The Polar Inc. shares reached the charity's account on December 22 and, having been held five years, are deductible at their $10,000 value. The $5,000 pledge is not a gift until it is paid in February 2027.\n\n**$21,000.** This adds the $6,000 of Grizzly Inc. shares because Ellery requested the transfer on December 30. Shares held by a broker are given when they reach the charity's account, which was January 5, 2027, so that gift and its deduction belong to 2027.\n\nThe two items that miss 2026, the pledge and the late stock transfer, both count in 2027, when they are completed.",
+      "followups": [
+        "What if the Polar shares had been held five months?",
+        "Would a gift to a DAF follow the same timing?",
+        "How early should a stock gift be started?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00071.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a charitable gift is made, which decides the year of the deduction. The regulations fix the moment by how the gift is given:\n\n| How it is given | When it is made |\n|---|---|\n| Check | When mailed or delivered, if it clears in due course |\n| Credit card | When charged, even if the bill is paid next year |\n| Pledge, or a note the donor gives the charity | When paid |\n| Shares held by a broker | When they reach the charity's account |\n\nThe same rules apply to a gift to a donor-advised fund. Applied to Ellery:\n\n- $3,000 check mailed December 31: 2026.\n- $2,000 charged December 30: 2026.\n- Polar Inc. shares in the charity's account December 22: 2026, at their $10,000 value (held over a year).\n- $5,000 pledge paid in February: 2027.\n- Grizzly Inc. shares requested December 30, received January 5: 2027.\n\nThe 2026 total is $3,000 + $2,000 + $10,000 = $15,000.\n\nThe planning point is stock. The donor's instruction does not make the gift; arrival does. Brokers and DAF sponsors post December deadlines, so a client planning a large gift of shares should start the transfer early in December and confirm that it arrived. A check mailed by December 31 is the safer last-minute gift. See [When a Year-End Gift Is Made](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#when-a-year-end-gift-is-made).",
+      "followups": [
+        "Does a pledge ever count in the year it is made?",
+        "What if the check had not cleared in due course?",
+        "Are the Grizzly shares deductible at value in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00071.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **The check.** Mailed December 31, 2026, and it cleared, so it counts in 2026: $3,000.\n2. **The card charge.** Charged December 30, 2026: $2,000 in 2026.\n3. **The Polar Inc. shares.** Reached the charity's account December 22, 2026; held five years, so deductible at value: $10,000.\n4. **The pledge.** Not a gift until paid in February 2027: nothing for 2026.\n5. **The Grizzly Inc. shares.** Reached the charity on January 5, 2027: nothing for 2026, whenever the transfer was requested.\n6. **Add.** $3,000 + $2,000 + $10,000 = $15,000.\n\nAnswer: $15,000.\n\nOn the exam, match each gift to its timing rule rather than to the date the charity deposits it or the card bill is paid: mailing and charging count at once, while pledges and stock transfers wait until paid or received.",
+      "followups": [
+        "What if Ellery had mailed the check on January 2?",
+        "What if the Polar shares had arrived on January 2?",
+        "What if the pledge were charged to a card in December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00071.mcq-explain-choices": 1,
+    "MCQ-TCP-00071.mcq-concept": 1,
+    "MCQ-TCP-00071.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01437",
+  "hash": "a67590fdb40d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01437.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to include the report as an indirect flow, along with the copy into the spreadsheet. The auditor maps the data flows that directly or indirectly affect the statements, and a report that supplies the figures in a significant disclosure is one of them.\n\n**Leave it out, because no journal entry comes from it.** This counts only direct flows, which carry data that becomes an amount, such as an invoice posting to revenue. Indirect flows supply data that other steps rely on, and they are easy to miss precisely because no journal entry comes from them. The report behind a revenue disaggregation note is a standard example of an indirect flow.\n\n**Include it as an indirect flow, along with the copy into the spreadsheet.** This is the answer. The report supplies every figure in a significant disclosure, so it affects the statements indirectly. The controller's copy of its figures into a spreadsheet is a hand-off, where data moves between systems and can be lost, duplicated, or changed, so it belongs on the map too.\n\n**Leave it out, because the note's total agrees with the ledger.** Agreement in total shows only that the four product lines add up to $84,000,000. A sale assigned to the wrong product line, or a figure copied into the wrong row, leaves the total unchanged. The split among product lines is what readers of the note rely on, and it comes from the report.\n\n**Include it only if the auditor plans to test controls over the disclosure.** Identifying the data flows is part of understanding the information system, which the auditor does in every audit. The decision whether to rely on controls comes after that understanding, not before it.",
+      "followups": [
+        "What other indirect flows exist in order to cash?",
+        "How would the auditor validate the sales-by-product report?",
+        "Why are hand-offs a common source of misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01437.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between direct and indirect data flows, and why the auditor maps both.\n\nIn plain English, some data become numbers in the statements, and other data shape those numbers without ever being posted. A **direct flow** carries data that becomes an amount, such as an invoice posting to revenue. An **indirect flow** supplies data that other steps rely on: the price master file that sets every invoice price, the credit limits that drive the credit check, the aging used to estimate the allowance, or the sales-by-product report behind the revenue disaggregation note.\n\nThe rule: the blueprint asks the auditor to identify the data flows that directly or indirectly affect the financial statements. Indirect flows are easy to miss because no journal entry comes from them, yet an error in one can misstate many transactions or a whole disclosure. The auditor also maps the **hand-offs**, where data moves between people or systems, such as a nightly interface, a file upload, or a spreadsheet re-keyed into another system, because that is where transactions get lost, duplicated, or changed.\n\nApplied to Bear: the sales-by-product report produces no entry, but every figure in the significant disaggregation note comes from it, so it is an indirect flow. The controller's copy of the figures into a disclosure spreadsheet is a hand-off. The auditor maps both. The fact that the note's total agrees with net sales does not help with the split among product lines, which is where an error in the report would show.\n\nSee [Direct and Indirect Data Flows](/aud/internal-control/business-processes-and-walkthroughs#direct-and-indirect-data-flows).",
+      "followups": [
+        "Is the customer master file a direct or indirect flow?",
+        "What control would cover the spreadsheet copy?",
+        "How can a stale price file misstate many sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01437.mcq-explain-choices": 1,
+    "MCQ-AUD-01437.mcq-concept": 1
+  }
+}

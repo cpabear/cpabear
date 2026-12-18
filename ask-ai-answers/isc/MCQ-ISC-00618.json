@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00618",
+  "hash": "f9732dd233bf",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00618.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to decline unless the control objectives cover the claims services. A scope this narrow would make the report unlikely to be useful to user entities and their auditors, and a useful scope is a condition of accepting the engagement.\n\n**Decline unless the objectives cover the claims services.** This is the answer. The service auditor accepts only if the scope of the engagement and management's description will not be so limited that the report is unlikely to be useful. Kodiak's claims decisions and payments determine the claims expense the insurers record, so those are the services relevant to the insurers' internal control over financial reporting. Visitor sign-in and statement formatting touch none of it. Broadening the objectives to the claims services would cure the problem.\n\n**Accept, since management specifies the control objectives.** Management does specify the control objectives in a SOC 1® engagement, but they must be reasonable in the circumstances. Management's right to choose does not override the condition that the scope not be so limited that the report is unlikely to be useful.\n\n**Accept, and state the excluded services in the opinion.** Describing what was left out does not make the report useful. The problem is the scope itself, which the service auditor deals with before accepting, not by explaining it in the report afterward.\n\n**Accept, and restrict the report to Kodiak's management.** A SOC 1® report is meant for user entities and their auditors. Restricting it to Kodiak's management would leave out the insurers whose financial reporting the claims services affect, and it would not make a report on visitor sign-in any more useful.",
+      "followups": [
+        "What other conditions must be met before accepting?",
+        "What makes control objectives reasonable in the circumstances?",
+        "How did the chapter's Bear Co. paycheck example come out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00618.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of the conditions for accepting a SOC 1® engagement: the report has to be useful to its users.\n\nA SOC 1® report exists so that user entities and their auditors can learn about the controls at a service organization that affect the user entities' financial reporting. Management specifies the control objectives, which gives it real say over the scope. That say has a limit: the objectives must be reasonable in the circumstances, covering the services likely to be relevant to user entities' internal control over financial reporting.\n\nThe rule: the service auditor accepts only if, among other conditions, the scope of the engagement and the description will not be so limited that the report is unlikely to be useful to users. If a condition is not met, the service auditor explains what is missing and declines unless management fixes it.\n\nKodiak decides medical claims and pays providers on the insurers' behalf, and those decisions and payments determine the claims expense the insurers record. A report whose only objectives are visitor sign-in at headquarters and the formatting of monthly statements leaves out everything that matters to the insurers' financial reporting. It would tell their auditors almost nothing, so Honeycomb & Hollow should decline unless Kodiak broadens the objectives to cover the claims services. See [Accepting the Engagement](/isc/soc-engagements/planning-and-performing-soc-engagements#accepting-the-engagement).",
+      "followups": [
+        "Does the same usefulness condition apply to SOC 2® examinations?",
+        "What responsibilities must Kodiak's management accept?",
+        "What does a SOC 1® Type 2 assertion state?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00618.mcq-explain-choices": 1,
+    "MCQ-ISC-00618.mcq-concept": 1,
+    "MCQ-ISC-00618.mcq-remember": 1
+  }
+}

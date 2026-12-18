@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00849",
+  "hash": "7afc2266f6f3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00849.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a minimum annual charitable distribution. Section 4942 requires a private foundation to distribute about 5% of the value of its investment assets each year for charitable purposes. Public charities have no payout requirement.\n\n**An annual information return filed with the IRS.** Both file one. Most public charities file Form 990, Form 990-EZ, or the Form 990-N e-postcard (churches are excused), and every private foundation files Form 990-PF. The form differs; the duty to file does not.\n\n**A tax on its unrelated business taxable income.** Every exempt organization, public charity or private foundation, owes tax on unrelated business taxable income and reports it on Form 990-T.\n\n**A ban on intervening in political campaigns.** The campaign ban comes with §501(c)(3) status itself, so it binds public charities as much as private foundations.\n\n**A minimum annual charitable distribution.** This is the answer. A private foundation is controlled by a small group, so the Code surrounds it with excise taxes that police how it uses its money, and the payout rule is one of them: about 5% of its investment assets must go out each year. A public charity faces none of these private foundation rules.",
+      "followups": [
+        "Does a private operating foundation have a payout requirement?",
+        "What counts toward a foundation's minimum distribution?",
+        "What tax does a foundation pay on investment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00849.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which rules come with §501(c)(3) status itself and which apply only to private foundations.\n\nIn plain English, every §501(c)(3) organization accepts the same basic terms: stay out of political campaigns, pay tax on unrelated business income, and report to the IRS each year. A private foundation, funded and controlled by one individual, family, or company, gets an extra layer of excise taxes on how it uses its money.\n\n| Applies to every §501(c)(3) organization | Applies only to private foundations |\n|---|---|\n| Ban on political campaign activity | 1.39% excise tax on net investment income (§4940) |\n| Tax on UBTI, reported on Form 990-T | Self-dealing rules (§4941) |\n| Annual information return, with churches excused | Minimum distribution of about 5% of investment assets (§4942) |\n| Lobbying only as an insubstantial part of activities | Excess business holdings (§4943), jeopardizing investments (§4944), and taxable expenditures (§4945) |\n\nApply it to the four choices. Filing an annual return, paying tax on unrelated business income, and staying out of campaigns all sit in the left column: public charities owe them too. Only the minimum distribution sits in the right column, so it is the requirement that applies to a private foundation but not to a public charity. See [Private foundations](/reg/taxation-of-entities/tax-exempt-organizations#private-foundations).",
+      "followups": [
+        "Who counts as a disqualified person for self-dealing?",
+        "What are excess business holdings?",
+        "Which annual return does a private foundation file?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00849.mcq-explain-choices": 1,
+    "MCQ-REG-00849.mcq-concept": 1,
+    "MCQ-REG-00849.mcq-remember": 1
+  }
+}

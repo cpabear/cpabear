@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00231",
+  "hash": "9f2456416850",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00231.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. Panda's earnings are near zero and its owners and lenders follow its sales, so total revenue is the benchmark: 0.5% × $80,000,000 = $400,000.\n\n**$2,000.** This applies 5% to pretax income of $40,000. Pretax income is the usual benchmark for a profit-oriented entity with stable earnings, but a percentage of near-zero earnings gives an amount too small to be meaningful. And because Panda has hovered near break-even for several years, normalizing with an average of recent years would not help either.\n\n**$200,000.** This applies 1% to total equity of $20,000,000. Total equity suits entities whose users focus on net assets, and Panda's users follow its sales.\n\n**$300,000.** This applies 0.5% to total assets of $60,000,000. Total assets suit asset-based entities, such as banks and investment funds.\n\n**$400,000.** This is the answer. Firm guidelines turn to total revenue for entities with volatile or near-zero earnings, and the stem says Panda's owners and lenders follow its sales closely. 0.5% × $80,000,000 = $400,000.\n\nOne more point the auditor keeps in mind: with pretax income of only $40,000, a misstatement far smaller than $400,000 could turn the profit into a loss, which would make it qualitatively material.",
+      "followups": [
+        "How small a misstatement could turn Panda's profit into a loss?",
+        "When does total equity make sense as a benchmark?",
+        "What percentage range applies to a revenue benchmark?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00231.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: choosing the benchmark for overall materiality, and qualitative materiality.\n\n**Choosing the benchmark.** The auditor applies a percentage to the benchmark that reflects what the primary users care about most. Pretax income is the usual choice for a profit-oriented entity with stable earnings. When earnings are volatile or near zero, a percentage of them is too small to mean anything, and firm guidelines turn to total revenue. Normalizing, such as averaging recent years, helps when one year is unusual, but it cannot help when every recent year is near break-even, as Panda's are.\n\n| Benchmark | Panda's figure | Guideline | Result |\n|---|---:|---:|---:|\n| Pretax income | $40,000 | 5% | $2,000 |\n| Total equity | $20,000,000 | 1% | $200,000 |\n| Total assets | $60,000,000 | 0.5% | $300,000 |\n| Total revenue | $80,000,000 | 0.5% | $400,000 |\n\nPanda's owners and lenders follow its sales, which points to revenue as well, so overall materiality is $400,000.\n\n**Qualitative materiality still applies.** A misstatement well below $400,000 can be material because of what it does. Panda's $40,000 profit is so thin that an overstatement of income of more than $40,000 would, once corrected, turn the profit into a loss, one of the chapter's examples of a small misstatement that is material. The chapter's Bear Co. example works the same way: a $50,000 revenue overstatement, against materiality of $250,000, turns a $30,000 profit into a $20,000 pretax loss.\n\nSo the auditor most likely uses $400,000, while watching for misstatements that would flip the profit. See [Materiality for the Financial Statements as a Whole](/aud/audit-planning-and-risk-assessment/materiality#materiality-for-the-financial-statements-as-a-whole).",
+      "followups": [
+        "Why can't averaging recent years fix this?",
+        "How would performance materiality be set from $400,000?",
+        "What other qualitative factors could matter for Panda?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00231.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read who the users are and what they watch.** Panda's owners and lenders follow its sales closely, and its earnings have hovered near break-even for several years.\n2. **Test the usual benchmark.** 5% × $40,000 = $2,000. That is too small to be meaningful, and averaging recent years would not help, since every one of them is near break-even.\n3. **Pick the benchmark the guidelines give for near-zero earnings.** Total revenue, which also matches what Panda's users follow.\n4. **Apply the guideline percentage.** 0.5% × $80,000,000 = $400,000.\n5. **Rule out the others.** 1% × $20,000,000 = $200,000 uses total equity, for entities whose users focus on net assets. 0.5% × $60,000,000 = $300,000 uses total assets, for banks and investment funds.\n\nOverall materiality is $400,000.\n\nOn the exam, when pretax income is tiny, expect revenue as the benchmark, and remember the flip side: a misstatement that would turn the small profit into a loss is material, however far below $400,000 it is.",
+      "followups": [
+        "What if Panda's earnings were stable at $4,000,000?",
+        "Would a bank use total assets instead?",
+        "What would 1% of revenue give here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00231.mcq-explain-choices": 1,
+    "MCQ-AUD-00231.mcq-concept": 1,
+    "MCQ-AUD-00231.mcq-steps": 1
+  }
+}

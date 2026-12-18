@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00026",
+  "hash": "00852d145f39",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00026.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $0. Section 7872 treats Grizzly as paying Quinn $6,000 of compensation, which raises AGI, and Quinn as paying it back as interest. Because Quinn used the loan to buy bonds, that interest is investment interest, an itemized deduction that offsets the compensation in taxable income.\n\n**$0; $0.** This nets the deemed interest against the deemed compensation in AGI. The compensation is in AGI, but investment interest is an itemized deduction, taken after AGI, so it reduces only taxable income.\n\n**$6,000; $0.** This is the answer. Forgone interest is 4% × $150,000 = $6,000. Quinn reports $6,000 of compensation, so AGI rises by $6,000. The $6,000 of deemed interest is investment interest, deductible up to net investment income. Quinn's $7,000 of bond interest exceeds it, and Quinn itemizes, so all $6,000 is deducted and taxable income does not change.\n\n**$6,000; $6,000.** This treats the deemed interest as nondeductible personal interest. That would be right if Quinn had spent the money on something personal, but Quinn bought bonds, so the interest is investment interest.\n\n**$12,000; $6,000.** This also counts the deemed interest as Quinn's income. Quinn is treated as paying that interest to Grizzly, which reports it as interest income. Quinn's only deemed income is the $6,000 of compensation.\n\nOn Grizzly's side, the $6,000 of interest income and the $6,000 deduction for compensation offset, so the loan leaves its taxable income unchanged.",
+      "followups": [
+        "What if Quinn took the standard deduction instead?",
+        "What if Quinn had been a shareholder, not an employee?",
+        "What if Quinn had used the money for a vacation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00026.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests a compensation-related below-market loan, and where each deemed amount lands on the borrower's return.\n\nThe idea: an interest-free loan from an employer is a fringe benefit. Section 7872 recasts it at the applicable federal rate (AFR). The employer is treated as paying the employee the forgone interest as compensation, and the employee as paying it back as interest. The two deemed amounts land in different places on the employee's return.\n\n| Deemed amount | Quinn's treatment | Effect |\n|---|---|---|\n| Compensation, 4% × $150,000 = $6,000 | Income | AGI up $6,000 |\n| Interest paid, $6,000 | Investment interest, an itemized deduction allowed up to net investment income | Taxable income down $6,000 |\n\nDeemed interest is deductible only if it qualifies, as investment or home mortgage interest. Quinn used the money to buy bonds, so it is investment interest. Net investment income is the $7,000 of bond interest, more than $6,000, and Quinn itemizes, so the full $6,000 is deductible. AGI rises by $6,000, and taxable income ends where it started. That is why the answer is $6,000; $0.\n\nGrizzly is the mirror image: $6,000 of interest income and a $6,000 deduction for compensation. See [Imputed Interest on Below-Market Loans](/tcp/individual-compliance-and-tax-planning/#imputed-interest-on-below-market-loans).",
+      "followups": [
+        "What if Grizzly had charged Quinn 2% interest?",
+        "How would a gift loan from a parent differ?",
+        "What if Quinn's investment income were only $2,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00026.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Forgone interest.** 4% × $150,000 = $6,000.\n2. **Classify the loan.** Employer to employee, so the deemed transfer is compensation.\n3. **AGI.** Up by the $6,000 of compensation income.\n4. **Classify the deemed interest.** The loan bought bonds, so it is investment interest, an itemized deduction.\n5. **Apply the limit.** Investment interest is deductible up to net investment income, $7,000. The $6,000 is within it.\n6. **Taxable income.** + $6,000 of compensation - $6,000 of itemized deduction = $0 change.\n\nAnswer: $6,000; $0.\n\nFor any question that asks about AGI and taxable income, sort each item above or below the line. Itemized deductions never change AGI.",
+      "followups": [
+        "How does the loan change Grizzly's taxable income?",
+        "What if the loan were outstanding only half the year?",
+        "Does the deemed compensation count as investment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00026.mcq-explain-choices": 2,
+    "MCQ-TCP-00026.mcq-concept": 2,
+    "MCQ-TCP-00026.mcq-steps": 2
+  }
+}

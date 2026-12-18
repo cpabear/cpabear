@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00401",
+  "hash": "e09e94634cb6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00401.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Control 2, Inventory and Control of Software Assets. Grizzly has two problems, unapproved programs on its workstations and no list of the software it runs, and Control 2 addresses both: know all software, so only authorized software is installed and runs.\n\n**Control 1, Inventory and Control of Enterprise Assets.** Control 1 is the other inventory Control, which is why it is tempting. But it covers the devices connected to the environment, such as laptops and servers, so unmanaged ones can be found and removed. Grizzly's problem is the software on those devices.\n\n**Control 2, Inventory and Control of Software Assets.** This is the answer. Control 2 calls for an inventory of all software so that only authorized software is installed and can run, and unauthorized software is found and removed. That fixes the missing list and the unapproved file-sharing and screen-recording programs. Allowlisting authorized software is one of its safeguards.\n\n**Control 10, Malware Defenses.** Malware defenses prevent or control the installation and execution of malicious software. The stem says none of the programs contains malicious code. They are unapproved, not malicious, and malware defenses would not produce a software inventory either.\n\n**Control 16, Application Software Security.** Control 16 manages the security of software the enterprise develops, hosts, or acquires, through practices such as secure coding and testing. It is about making software secure, not about deciding which programs employees may install.",
+      "followups": [
+        "Why does Control 1 come before Control 2?",
+        "What does allowlisting software mean?",
+        "Which Control finds unknown laptops on the network?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00401.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the overview of CIS Control 2 and how it differs from its neighbors.\n\nThe idea: an organization cannot protect what it does not know it has. The CIS Controls open with two inventories for that reason: first the devices, then the software on them. Unknown software is risky even when it is not malware. A file-sharing program can send data outside the company, and a screen recorder can capture whatever passes across a screen.\n\nThe rule: **Control 2, Inventory and Control of Software Assets**, asks the enterprise to know all its software, so that only authorized software is installed and runs, and unauthorized software is found and removed. Its neighbors do other jobs:\n\n| Control | Its job |\n|---|---|\n| 1, Inventory and Control of Enterprise Assets | Know every device, so unmanaged ones can be found and removed |\n| **2, Inventory and Control of Software Assets** | Know all software, so only authorized software is installed and runs |\n| 10, Malware Defenses | Prevent or control malicious software |\n| 16, Application Software Security | Secure the software the enterprise develops, hosts, or acquires |\n\nGrizzly has no list of its software and has found unapproved programs installed. Both are failures of the software inventory and its control. Because the programs contain no malicious code, Control 10 does not reach them, and Control 16 is about building and buying secure software, not policing installations. The answer is Control 2. See [CIS Controls v8.1](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cis-controls-v81).",
+      "followups": [
+        "What are the CIS Implementation Groups?",
+        "How does Control 3 differ from Control 2?",
+        "Why did CIS Controls v8.1 add a Govern function?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00401.mcq-explain-choices": 1,
+    "MCQ-ISC-00401.mcq-concept": 1,
+    "MCQ-ISC-00401.mcq-remember": 1
+  }
+}

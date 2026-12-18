@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00591",
+  "hash": "481070577fe6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00591.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,000. The year's $10,000 of income restores debt basis to $34,000 before the repayment is measured. Half the note is repaid, so half that basis, $17,000, is recovered, and the other $30,000 - $17,000 = $13,000 is gain.\n\n**$0.** This compares the $30,000 repayment with the whole restored $34,000 of debt basis, as if all of it stood behind the part repaid. A partial repayment is part return of basis and part gain, in the ratio of debt basis to the note's face. Each dollar repaid carries only $34,000 ÷ $60,000 of basis.\n\n**$13,000.** This is the answer. Debt basis is $24,000 + $10,000 = $34,000. Basis recovered is $30,000 × $34,000 ÷ $60,000 = $17,000, so the gain is $30,000 - $17,000 = $13,000. The note was made in 2024 and repaid in 2027, so the gain is long-term capital gain.\n\n**$18,000.** This measures the repayment against the $24,000 of debt basis before the year's income: $30,000 × $24,000 ÷ $60,000 = $12,000 of basis, and $30,000 - $12,000 = $18,000. Net income restores debt basis before stock basis, and income for the year of a repayment counts before the repayment is measured.\n\n**$26,000.** This recognizes all of the note's unrecovered basis, $60,000 - $34,000, though only half the note was repaid. That would be the gain on a full $60,000 repayment. A partial repayment produces gain only in proportion.\n\nThe $30,000 still owed on the note carries the other $34,000 - $17,000 = $17,000 of debt basis. Stock basis stays at zero, because the whole $10,000 of income went to restoring debt basis.",
+      "followups": [
+        "How much gain if the rest is repaid next year?",
+        "What if the loan were an open account advance?",
+        "Why does income restore debt basis before stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00591.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when an S corporation repays a shareholder loan whose debt basis losses have reduced.\n\nIn plain English, losses Jordan deducted against his debt basis were deductions funded by the loan. When Polar pays the loan back, he gets back money he already used for tax purposes, so part of the repayment is income. Two refinements decide how much: income for the year rebuilds debt basis first, and a partial repayment carries only its share of the basis.\n\nThe rules:\n\n1. Net income restores **debt basis** before stock basis, and income for the year of a repayment restores it **before** the repayment is measured.\n2. A partial repayment is a return of basis in the ratio of debt basis to the loan's face; the rest is gain.\n3. The gain is capital if the loan is evidenced by a note, ordinary if it is an open account.\n\n| Jordan's note | Amount |\n|---|---:|\n| Face | $60,000 |\n| Debt basis after the losses | 24,000 |\n| Restored by 2027 income | 10,000 |\n| Debt basis before the repayment | $34,000 |\n| Repayment | 30,000 |\n| Basis recovered: $30,000 × $34,000 ÷ $60,000 | 17,000 |\n| Gain | $13,000 |\n\nThe note is in writing, so the $13,000 is capital gain, long-term because the note was held more than a year. The planning point is timing: a repayment in a year with more income, or after income has fully restored debt basis, produces less gain. See [Repaying a Shareholder Loan](/tcp/entity-tax-planning/tax-planning-for-s-corporations#repaying-a-shareholder-loan).",
+      "followups": [
+        "How much income would make the repayment tax-free?",
+        "Why is the gain capital rather than ordinary?",
+        "What is Jordan's debt basis at the end of 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00591.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Restore debt basis with the year's income.** $24,000 + $10,000 = $34,000. Stock basis is zero, so the income goes to debt basis first, and it counts before the repayment.\n2. **Find the fraction repaid.** $30,000 ÷ $60,000 = 50%.\n3. **Compute the basis recovered.** $30,000 × $34,000 ÷ $60,000 = $17,000.\n4. **Compute the gain.** $30,000 - $17,000 = $13,000.\n5. **Decide the character.** The loan is evidenced by a written note held since 2024, so the gain is long-term capital gain.\n\nAnswer: $13,000.\n\nRestore basis for the year's income first, then prorate. Prorating the old $24,000, or not prorating at all, gives the wrong answers.",
+      "followups": [
+        "What if Polar repaid the whole $60,000 in 2027?",
+        "What if 2027 income had been $20,000?",
+        "How should Jordan time future repayments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00591.mcq-explain-choices": 1,
+    "MCQ-TCP-00591.mcq-concept": 1,
+    "MCQ-TCP-00591.mcq-steps": 1
+  }
+}

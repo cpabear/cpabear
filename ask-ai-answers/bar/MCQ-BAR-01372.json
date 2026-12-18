@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01372",
+  "hash": "7f6f3d549b9b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01372.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000. Compare cutoffs by total cost: the cost of acting on every flag plus the cost of every miss. The break-even cost of a miss is where the two totals are equal.\n\n**$400.** This reasons that a lower cutoff pays whenever a lost customer costs more than a call. But the lower cutoff does not trade one call for one saved customer: it adds 40 calls and saves only 8 more customers, five calls for each one saved. A lost customer must cost more than 5 × $400.\n\n**$1,600.** This charges the $400 only for false alarms: 10 at the current cutoff (50 - 40) and 42 at the lower one (90 - 48), so the lower cutoff adds 32 false alarms, $12,800, and $12,800 ÷ 8 = $1,600. Every flagged customer gets a call, including the ones who would have canceled, so all 40 added calls cost money.\n\n**$2,000.** The current cutoff misses 60 - 40 = 20 customers; the lower one misses 60 - 48 = 12. Setting the totals equal, with M as the cost of a lost customer: 50 × $400 + 20M = 90 × $400 + 12M, so 8M = $16,000 and M = $2,000.\n\n**$4,500.** This charges all 90 calls at the lower cutoff, $36,000, against the 8 customers it adds. The current cutoff already makes 50 of those calls, so only the 40 added calls, $16,000, are a cost of lowering the cutoff.\n\n| Cutoff | Calls | Misses | Total cost at $2,000 a miss |\n|---|---:|---:|---:|\n| Current | 50 | 20 | $60,000 |\n| Lower | 90 | 12 | $60,000 |\n\nAbove $2,000 a lost customer, the lower cutoff is cheaper; below it, the current one is.",
+      "followups": [
+        "What happens to precision at the lower cutoff?",
+        "Which cutoff wins if a lost customer costs $5,000?",
+        "Why does no cutoff work best in general?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01372.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to choose a classification model's cutoff by the cost of each kind of error.\n\nThe idea: a model scores each case, and the user picks the score above which a case is flagged. Lowering the cutoff flags more cases. Recall can only rise, because every case flagged before is still flagged, but the added flags are cases the model is less sure of, so precision usually falls. Whether that trade pays depends on what each error costs.\n\nThe rules: a false positive flags a case that turns out fine and costs the action, here a $400 call. A false negative misses a real case and costs the loss, here a lost customer. Compare cutoffs by total cost: the cases flagged times the cost of acting on a flag, plus the false negatives times the cost of a miss.\n\nFor Kodiak, the lower cutoff makes 40 more calls, costing $16,000, and misses 8 fewer customers (12 instead of 20). The two cutoffs cost the same when 8 lost customers cost $16,000, so the break-even is $2,000 a customer. Above that, the lower cutoff is cheaper, even though its precision falls from 80% to 53% while its recall rises from 67% to 80%. When a miss costs far more than a false alarm, a lower cutoff pays.\n\nSee [Choosing a Cutoff: The Cost of Each Error](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#choosing-a-cutoff-the-cost-of-each-error).",
+      "followups": [
+        "Why can recall never fall when the cutoff is lowered?",
+        "What if a call kept only half the customers?",
+        "How is this like a flip value in sensitivity analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01372.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the misses at each cutoff.** Current: 60 - 40 = 20. Lower: 60 - 48 = 12.\n2. **Write each total cost, with M as the cost of a lost customer.** Current: 50 × $400 + 20M = $20,000 + 20M. Lower: 90 × $400 + 12M = $36,000 + 12M.\n3. **Set them equal.** $20,000 + 20M = $36,000 + 12M.\n4. **Solve.** 8M = $16,000, so M = $2,000.\n5. **Check with the differences.** 40 added calls × $400 = $16,000 buys 8 fewer misses: $16,000 ÷ 8 = $2,000.\n\nThe break-even cost is $2,000. On the exam, charge the call cost to every flag, not only to the false alarms.",
+      "followups": [
+        "Which cutoff is cheaper if a lost customer costs $1,500?",
+        "What are the two cutoffs' recall rates?",
+        "How many false alarms does the lower cutoff add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01372.mcq-explain-choices": 1,
+    "MCQ-BAR-01372.mcq-concept": 1,
+    "MCQ-BAR-01372.mcq-steps": 1
+  }
+}

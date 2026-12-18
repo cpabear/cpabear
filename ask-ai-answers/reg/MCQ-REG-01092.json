@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01092",
+  "hash": "1d91e27d50b0",
+  "answers": [
+    {
+      "id": "MCQ-REG-01092.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $570. Qualified dividends are taxed at the long-term capital gain rates, other income at ordinary rates, and a payment a savings and loan association calls a dividend is really interest.\n\n**$525.** This taxes the savings and loan \"dividends\" at 15% as qualified dividends: 15% × $3,500. Amounts a savings and loan association, credit union, or cooperative bank credits on a deposit or share account are interest, taxed at ordinary rates.\n\n**$570.** This is the answer. The Polar and Grizzly dividends are qualified: 15% × $3,000 = $450. The savings and loan payment is interest: 24% × $500 = $120. The total is $570.\n\n**$660.** This taxes the Grizzly dividend at 24%, as if Fay failed the holding period: 15% × $2,000 + 24% × $1,500 = $660. She held the stock for 70 days, all within the 121-day period that begins 60 days before the ex-dividend date. That is more than 60 days, so the dividend qualifies.\n\n**$840.** This taxes everything at 24%: 24% × $3,500. Qualified dividends get the 0%, 15%, or 20% rates, here 15%.\n\nThe Grizzly holding is the one to check carefully. A short holding still passes, as long as more than 60 of its days fall within the 121-day period around the ex-dividend date.",
+      "followups": [
+        "What if Fay sold the Grizzly stock 20 days after?",
+        "Are credit union dividends treated the same way?",
+        "Can a foreign corporation's dividend be qualified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01092.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which dividends are qualified, and why it matters. Qualified dividends are taxed at the long-term capital gain rates of 0%, 15%, or 20%; ordinary dividends and interest are taxed at ordinary rates.\n\nA dividend is qualified when two tests are met:\n\n1. It comes from a U.S. corporation or a qualifying foreign corporation.\n2. The shareholder held the stock for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date.\n\nSeparately, some payments called dividends are not dividends at all. What a credit union, cooperative bank, or savings and loan association credits on a deposit or share account is interest.\n\nFor Fay, the Polar dividend clearly qualifies. The Grizzly stock was held only 70 days, but she bought it 30 days before and sold it 40 days after the ex-dividend date, so all 70 days fall within the 121-day period: more than 60, so it qualifies too. The savings and loan payment is interest. Tax is 15% × $3,000 + 24% × $500 = $450 + $120 = $570.\n\nSee [Dividends](/reg/taxation-of-individuals/gross-income#dividends).",
+      "followups": [
+        "Why does the 121-day period start before the ex-dividend date?",
+        "Is Treasury note interest taxed at ordinary rates?",
+        "What rate applies to an ordinary dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01092.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the Polar dividend.** U.S. corporation, held three years: qualified, $2,000.\n2. **Test the Grizzly dividend.** 30 days before plus 40 days after the ex-dividend date = 70 days, all inside the 121-day period. 70 is more than 60: qualified, $1,000.\n3. **Reclassify the savings and loan payment.** Interest, $500, at ordinary rates.\n4. **Tax the qualified dividends.** 15% × ($2,000 + $1,000) = $450.\n5. **Tax the interest.** 24% × $500 = $120.\n6. **Add.** $450 + $120 = $570.\n\nThe answer is $570. On the exam, sort every payment into qualified dividends and ordinary income before applying any rate.",
+      "followups": [
+        "What if Fay sold the Grizzly stock 25 days after?",
+        "Would a 20% rate ever apply here?",
+        "Where is the savings and loan interest reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01092.mcq-explain-choices": 1,
+    "MCQ-REG-01092.mcq-concept": 1,
+    "MCQ-REG-01092.mcq-steps": 1
+  }
+}

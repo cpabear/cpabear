@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01556",
+  "hash": "83be5deb9f83",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01556.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $570,000. Consolidation combines 100% of the subsidiary's liabilities with the parent's and eliminates 100% of intercompany balances, whatever the parent's ownership percentage.\n\n**$470,000.** This combines only 60% of Polar's payables: $400,000 + (60% × $250,000) - $80,000 = $470,000. Consolidation is not proportionate. Bear includes all of Polar's liabilities even though it owns 60%, and the outside owners' 40% shows up as a noncontrolling interest in equity, not as a smaller liability total.\n\n**$570,000.** This is the answer: $400,000 + $250,000 - $50,000 - $30,000. Both intercompany payables come out, the $50,000 Bear owes Polar and the $30,000 Polar owes Bear, along with the matching receivables.\n\n**$602,000.** This eliminates only 60% of the $80,000 of intercompany payables, or $48,000: $650,000 - $48,000 = $602,000. Intercompany balances are eliminated in full. The noncontrolling interest does not change how much of a balance within the group is eliminated.\n\n**$650,000.** This simply adds the two balance sheets. A consolidated group cannot owe money to itself, so the $80,000 the two companies owe each other is not a liability of the group.\n\nPolar's $210,000 of net income and the $84,000 of it attributed to the noncontrolling interest affect how income is split, not the payables.",
+      "followups": [
+        "What happens to the matching intercompany receivables?",
+        "How are intercompany sales between Bear and Polar eliminated?",
+        "Where does the noncontrolling interest appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01556.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what consolidating means under the voting interest model. Once Bear owns more than 50% of Polar's voting shares, it presents the two companies as if they were one. When the parent owns less than 100%, that has two consequences that surprise many candidates.\n\nFirst, Bear **combines 100%** of Polar's assets, liabilities, revenues, and expenses with its own, not 60%. The outside owners' 40% is not carved out of the assets and liabilities; it is shown as a noncontrolling interest, a separate component of equity.\n\nSecond, Bear **eliminates 100%** of intercompany balances and transactions, whatever its ownership percentage. A group that owes money to itself owes nothing to anyone, so the consolidated balance sheet shows only amounts owed to outsiders.\n\nApplied here: combined payables are $400,000 + $250,000 = $650,000. Of that, $50,000 is Bear's debt to Polar and $30,000 is Polar's debt to Bear. Both come out in full, against the matching receivables, leaving $570,000 owed to outsiders. The noncontrolling interest affects only how income and equity are attributed.\n\nThe chapter lists the four parts of consolidating in [The Voting Interest Model](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-voting-interest-model).",
+      "followups": [
+        "Does Bear still consolidate Polar if Polar enters bankruptcy?",
+        "Why is a 50% stake not enough to consolidate?",
+        "How is consolidated net income split with the noncontrolling interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01556.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm consolidation.** Bear owns 60% of Polar's votes, more than 50%, so it consolidates Polar in full.\n2. **Combine 100% of both payables.** $400,000 + $250,000 = $650,000.\n3. **Find the intercompany payables.** Bear owes Polar $50,000, and Polar owes Bear $30,000: $50,000 + $30,000 = $80,000.\n4. **Eliminate them in full.** $650,000 - $80,000 = $570,000.\n5. **Set aside what does not matter.** Polar's net income and the noncontrolling interest's share of it do not change the payables.\n\nConsolidated accounts payable are $570,000. On the exam, look for intercompany balances in both directions, and never apply the ownership percentage to a combination or an elimination.",
+      "followups": [
+        "What entry eliminates the $50,000 intercompany payable?",
+        "Would the answer change if Bear owned 90% of Polar?",
+        "How is Polar's noncontrolling interest shown in equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01556.mcq-explain-choices": 1,
+    "MCQ-BAR-01556.mcq-concept": 1,
+    "MCQ-BAR-01556.mcq-steps": 1
+  }
+}

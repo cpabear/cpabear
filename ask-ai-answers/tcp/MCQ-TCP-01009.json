@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01009",
+  "hash": "07165eff4481",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01009.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $230,000. A buyer's outside basis starts at the price paid plus the buyer's share of partnership liabilities, and the buyer's share of income after the purchase increases it. Under the proration method, that share is a daily slice of the full year's income.\n\n**$120,000.** This stops at Pat's starting basis, $100,000 of cash plus his $20,000 share of the liabilities. Pat is a partner for the rest of the year, and his distributive share of income after the purchase increases his outside basis like any partner's.\n\n**$210,000.** This adds Pat's share of income to the $100,000 price but leaves out his $20,000 share of Kodiak's liabilities. A buyer who becomes a partner takes on a share of the partnership's liabilities, which is part of his basis from the start.\n\n**$216,000.** This allocates Pat 40% of the $240,000 Kodiak actually earned from April through December: $120,000 + $96,000. That is the interim closing method, the default. The partners agreed to prorate instead, which spreads the year's $365,000 evenly by day, so Pat's share depends on his days, not on when the income was earned.\n\n**$230,000.** This is the answer: $100,000 + $20,000 + 40% × $275,000.\n\n| Method | Sam (90 days) | Pat (275 days) |\n|---|---|---|\n| Interim closing | 40% × $125,000 = $50,000 | 40% × $240,000 = $96,000 |\n| Proration | 40% × $90,000 = $36,000 | 40% × $275,000 = $110,000 |\n\nEither way, Sam's share increases his basis before his gain on the sale is figured.",
+      "followups": [
+        "Which method applies if the partners do not agree?",
+        "Does Kodiak's tax year close for Pat on March 31?",
+        "How would Sam's share affect his gain on the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01009.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a year's income is split between a seller and a buyer when an interest changes hands, and how the buyer's basis is built. The idea: each partner is taxed only on income for the part of the year he owned the interest. The partnership can split the year by its actual results or, if the partners agree, by days.\n\nThe rules:\n\n- **Interim closing of the books**, the default, allocates the actual results before and after the sale.\n- **Proration**, if the partners agree, spreads the full year's results evenly by day.\n- The buyer's outside basis starts at the **price paid plus the buyer's share of partnership liabilities**, and the buyer's share of income after the sale increases it.\n\nKodiak's partners chose proration. The year's $365,000 is $1,000 a day. Sam owned the interest for the 90 days through March 31 and Pat for the other 275 days, so Pat's share is 40% × $275,000 = $110,000. His basis starts at $100,000 of cash plus 40% of the $50,000 of liabilities, $20,000, and grows by the $110,000 of income to $230,000 at year end. Under the default interim closing, Pat would have been allocated only 40% of the $240,000 actually earned after the sale, $96,000.\n\nSee [Allocating the Year's Income When an Interest Is Sold](/tcp/entity-tax-compliance/partnerships#allocating-the-years-income-when-an-interest-is-sold).",
+      "followups": [
+        "What happens to Kodiak's tax year when Sam sells?",
+        "Can a new partner share in income from before joining?",
+        "Why does proration favor Pat under these facts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01009.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start Pat's basis.** $100,000 of cash + 40% × $50,000 of liabilities = $120,000.\n2. **Count the days.** January 1 through March 31 is 31 + 28 + 31 = 90 days for Sam, so Pat has 365 - 90 = 275.\n3. **Prorate the year's income.** $365,000 / 365 = $1,000 a day, and $1,000 × 275 = $275,000.\n4. **Take Pat's share.** 40% × $275,000 = $110,000.\n5. **Add it to basis.** $120,000 + $110,000 = $230,000.\n\nPat's outside basis at year end is $230,000. On the exam, note which allocation method applies before you look at the income split.",
+      "followups": [
+        "What would Sam's share of income be here?",
+        "How would an interim closing change Pat's basis?",
+        "What if Kodiak had made a cash distribution to Pat?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01009.mcq-explain-choices": 1,
+    "MCQ-TCP-01009.mcq-concept": 1,
+    "MCQ-TCP-01009.mcq-steps": 1
+  }
+}

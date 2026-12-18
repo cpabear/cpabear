@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00958",
+  "hash": "422a6075c971",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00958.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is matching January payments to the invoices in the balance. A positive request that goes unanswered provides no evidence, so the auditor turns to alternative procedures, and cash received after year-end for the specific invoices in the balance is strong evidence that Sun Bear owed them at December 31.\n\n**Treating the balance as confirmed, because Sun Bear did not object.** Silence is not evidence for a positive request. Treating it as agreement applies the logic of a negative request, which the auditor did not send. A positive request asks for a reply in every case, so no reply means no evidence either way.\n\n**Asking Bear's credit manager whether Sun Bear has disputed the balance.** Inquiry of Bear's own staff is weak evidence, and it comes from inside Bear, the very party whose records are being tested. The point of a confirmation was evidence from outside Bear.\n\n**Matching January payments to the invoices in the balance.** This is the answer. If Sun Bear paid the specific invoices that made up its $48,250 balance after year-end, that payment, from the customer itself, shows the receivable existed at December 31. For any invoices still unpaid, the auditor would examine shipping documents and the signed customer orders.\n\n**Recomputing the aging of Bear's accounts receivable listing at year-end.** Recomputing the aging tests the listing's arithmetic and how balances are classified by age. It does not show that Sun Bear actually owed the amount, so it says nothing about existence.\n\nThe second, unanswered request is part of the setup: the auditor tried to get a reply before turning to alternative procedures.",
+      "followups": [
+        "What if Sun Bear had not paid by the end of fieldwork?",
+        "Why is a reply sent to the auditor better than inquiry?",
+        "Would a nonresponse to a negative request be different?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00958.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor does when a positive confirmation request goes unanswered.\n\nA positive request asks the customer to reply whether or not it agrees. A reply that agrees is evidence that the receivable exists. A request that never comes back is not evidence of anything: it does not mean agreement, and it does not mean the balance is wrong. So the auditor has to find the evidence another way.\n\nThe rule: for each nonresponse, the auditor performs **alternative procedures**. For receivables, the chapter names the best ones:\n\n- **Cash received after year-end** for the specific invoices in the balance: the customer's own payment shows it owed the amount.\n- **Shipping documents** for amounts still unpaid: they show the goods actually went to the customer.\n- **The signed customer order**: it shows the customer asked for the goods.\n\nWhat does not fill the gap: treating silence as agreement, which is the logic of a negative request; asking the client's own staff, which is weak evidence from inside the client; and procedures like recomputing the aging, which test the listing's arithmetic but not whether a specific customer owed a specific amount.\n\nSun Bear ignored two requests for its $48,250 balance. Honeycomb & Hollow's best evidence of existence is to match January payments to the invoices that made up the balance, and to look at shipping documents and orders for anything still unpaid. See [Confirmation Request](/aud/completing-the-audit-and-reporting/sample-audit-letters#confirmation-request).",
+      "followups": [
+        "Why does a subsequent payment prove the receivable existed?",
+        "Is a blank form more likely to go unanswered?",
+        "Which assertion do receivable confirmations mainly support?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00958.mcq-explain-choices": 1,
+    "MCQ-AUD-00958.mcq-concept": 1,
+    "MCQ-AUD-00958.mcq-remember": 1
+  }
+}

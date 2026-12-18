@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01318",
+  "hash": "1617f45ebd2b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01318.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000; $2,900,000. The elimination entry removes all of the subsidiary's equity accounts and records the noncontrolling interest at fair value, so consolidated equity is the parent's own equity, including any shares issued for the acquisition, plus the noncontrolling interest.\n\n**$1,000,000; $2,180,000.** This gets retained earnings right but leaves out the shares Bear issued. Bear recorded 30,000 shares at $24, $720,000, as common stock and additional paid-in capital. That equity is Bear's own and stays in the consolidated balance sheet. Leaving it out treats the deal as if Bear had paid cash.\n\n**$1,000,000; $2,900,000.** Retained earnings is Bear's $1,000,000 alone. Total equity is Bear's $2,000,000 + $720,000 of new stock + the $180,000 noncontrolling interest = $2,900,000.\n\n**$1,280,000; $3,180,000.** This adds Bear's 80% share of Polar's $350,000 of retained earnings, $280,000. Polar earned those profits for its former owners before the acquisition, so none of them belong in consolidated retained earnings. The elimination entry debits all of Polar's retained earnings.\n\n**$1,350,000; $3,370,000.** This adds the two companies' equity without eliminating Polar's and records no noncontrolling interest. Bear's investment already stands for its 80% of Polar, so Polar's own equity accounts come out, and only the outside owners' claim, the $180,000 noncontrolling interest, is added.\n\n| Item | Amount |\n|---|---:|\n| Bear's equity before the acquisition | $2,000,000 |\n| Shares issued (30,000 × $24) | 720,000 |\n| Noncontrolling interest at fair value | 180,000 |\n| Consolidated total equity | $2,900,000 |",
+      "followups": [
+        "How would the answer change if Bear paid cash instead?",
+        "How is the $570,000 of additional paid-in capital computed?",
+        "Why does the elimination entry debit a net assets step-up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01318.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what consolidated equity looks like on the acquisition date, after the elimination entry.\n\nThe idea: Bear's investment account and Polar's equity accounts describe the same thing, Bear's ownership of Polar. Consolidation replaces the investment with Polar's assets and liabilities, so Polar's equity has to come out at the same time, or the group would count that ownership twice. What remains is Bear's own equity plus the claim of Polar's outside owners.\n\nThe rule, remembered as CAR IN BIG: the elimination entry debits the subsidiary's common stock, APIC, and retained earnings, credits the parent's investment, and credits the noncontrolling interest at fair value, with the step-ups to fair value, identifiable intangibles, and goodwill completing it. Consolidated retained earnings on the acquisition date is the parent's alone, because the subsidiary's earlier profits were earned for its former owners. Shares the parent issued to pay for the acquisition are part of the parent's equity and stay.\n\nApplied here: Bear issued 30,000 shares at $24, $720,000, raising its equity to $2,720,000. Polar's $650,000 of equity is eliminated, and the noncontrolling interest enters at $180,000. Consolidated retained earnings is $1,000,000, and total equity is $2,720,000 + $180,000 = $2,900,000.\n\nSee [The Elimination Entry](/far/special-topics-and-transactions/business-combinations#the-elimination-entry) for the full entry and the CAR IN BIG table.",
+      "followups": [
+        "What would consolidated equity be if Bear paid cash?",
+        "How do the elimination entry's debits total $900,000?",
+        "Where does the $170,000 step-up go in consolidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01318.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record Bear's share issuance.** 30,000 × $24 = $720,000: $150,000 to common stock (30,000 × $5) and $570,000 to additional paid-in capital.\n2. **Find Bear's equity after the issuance.** $2,000,000 + $720,000 = $2,720,000. Bear's retained earnings is unchanged at $1,000,000.\n3. **Eliminate Polar's equity.** Polar's $100,000 of common stock, $200,000 of additional paid-in capital, and $350,000 of retained earnings all come out against Bear's investment.\n4. **Add the noncontrolling interest.** It enters equity at its $180,000 fair value.\n5. **Total.** Retained earnings: $1,000,000. Total equity: $2,720,000 + $180,000 = $2,900,000.\n6. **Check the elimination entry (optional).** Debits: $650,000 of Polar's equity + $170,000 step-up ($820,000 - $650,000) + $80,000 goodwill = $900,000. Credits: $720,000 + $180,000 = $900,000.\n\nThe answer is $1,000,000; $2,900,000. On the exam, start consolidated equity from the parent's own equity after it records the acquisition, then add only the noncontrolling interest.",
+      "followups": [
+        "How would goodwill change if the shares were worth $25?",
+        "Why is all of Polar's retained earnings removed?",
+        "How would stock issue costs affect consolidated equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01318.mcq-explain-choices": 1,
+    "MCQ-FAR-01318.mcq-concept": 1,
+    "MCQ-FAR-01318.mcq-steps": 1
+  }
+}

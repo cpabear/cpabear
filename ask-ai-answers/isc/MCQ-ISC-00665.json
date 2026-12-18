@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00665",
+  "hash": "369c96c02af8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00665.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether the control objectives are reasonable in the circumstances. That matter exists only because SOC 1® management writes its own control objectives; in SOC 2® the criteria are fixed.\n\n**Whether the controls stated in the description were implemented.** SOC 2® has the same concern. DC5 asks only for controls actually implemented, and a description that states or implies that controls have been implemented when they are not being performed is not presented in accordance with the description criteria.\n\n**Whether complementary user entity controls are adequately described.** SOC 2® has a direct counterpart in DC6, which asks for the CUECs the system's design assumes and is met when they are complete, accurately described, and relevant.\n\n**Whether a subservice organization's services are adequately described.** SOC 2® has this in DC7, which asks for the nature of the subservice organization's services under either the inclusive or the carve-out method.\n\n**Whether the control objectives are reasonable in the circumstances.** This is the answer. In SOC 1® management specifies its own control objectives, so the service auditor must judge whether they cover the services that affect user entities' financial statements. A payroll processor that also files its clients' payroll taxes but states no objective for that service has an incomplete set. In SOC 2® the yardstick is the Trust Services Criteria, which the AICPA sets, so there is nothing comparable for the service auditor to judge.",
+      "followups": [
+        "What makes a set of control objectives reasonable?",
+        "Which criteria does DC5 ask the description to list?",
+        "What are CSOCs, and where are they described?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00665.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one part of the SOC 1® fair-presentation evaluation that comes from management writing its own yardstick.\n\nAT-C 320.25 points the service auditor to four matters in evaluating whether a SOC 1® description is fairly presented. Three of them have direct SOC 2® counterparts in the description criteria:\n\n| AT-C 320.25 matter | SOC 2® counterpart |\n|---|---|\n| The control objectives are reasonable in the circumstances | None: the criteria are fixed |\n| The controls were implemented | DC5 asks for controls actually implemented |\n| CUECs and CSOCs are adequately described | DC6 (CUECs) and DC7 (CSOCs) |\n| A subservice organization's services and the method used are adequately described | DC7 |\n\nThe idea behind the odd one out: in SOC 1®, management decides what its controls are trying to achieve. If it states objectives that skip a service affecting user entities' financial reporting, every control can work perfectly and the report still leaves users exposed. So the service auditor has to check the objectives themselves. In SOC 2®, the controls are measured against the Trust Services Criteria for the categories in scope, which the AICPA issues, so their reasonableness is not in question.\n\nThat is why whether the control objectives are reasonable has no SOC 2® counterpart. See [The SOC 1® Criteria in AT-C Section 320](/isc/soc-engagements/the-system-description#the-soc-1-criteria-in-at-c-section-320).",
+      "followups": [
+        "Who chooses the control objectives in a SOC 1® report?",
+        "What elements must SOC 1® criteria include at minimum?",
+        "How do the SOC 1® and SOC 2® opinions differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00665.mcq-explain-choices": 1,
+    "MCQ-ISC-00665.mcq-concept": 1,
+    "MCQ-ISC-00665.mcq-remember": 1
+  }
+}

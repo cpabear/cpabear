@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01462",
+  "hash": "6c71d1cba520",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01462.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $81,380. In a proof of cash, deposits in transit roll forward like an account: beginning deposits in transit + receipts per books - the company's own deposits credited by the bank = ending deposits in transit. Solve that for receipts per books.\n\n**$74,380.** This reverses the deposits in transit: $77,880 + $6,000 - $9,500. November's $6,000 was in Panda's November receipts and reached the bank in December, so it is in the bank's December credits but not in Panda's December receipts. December's $9,500 is the opposite. Receipts per books are the bank's own-deposit figure, less November's, plus December's.\n\n**$77,880.** This is Panda's own deposits credited in December ($81,000 - $3,000 - $120). It treats the bank's figure as the books' figure and ignores the deposits in transit at both ends of the month.\n\n**$81,380.** This is the answer: $77,880 - $6,000 + $9,500. Check: $6,000 + $81,380 - $77,880 = $9,500.\n\n**$84,500.** This leaves the note and the interest in: $81,000 - $6,000 + $9,500. Both started at the bank, and Panda has not recorded either, so neither is in its cash receipts journal. They are book-side items that Panda now records.\n\nThe $35 service charge is a charge to the account, so it belongs in the disbursements column and plays no part in receipts.",
+      "followups": [
+        "How do outstanding checks roll forward in a proof of cash?",
+        "Where does the note collection go in the proof of cash?",
+        "What if a deposit in transit never appeared in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01462.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the proof of cash, which reconciles a month's activity as well as its balances. It has four columns, each reconciled from bank to books: the beginning balance, receipts, disbursements, and the ending balance. Each column must reconcile on its own, so a difference shows up in the column, and the month, where it arose.\n\nThe idea behind the receipts column is that the bank and the books record the same deposits at different times. A deposit in transit at the start of the month was in the books' receipts last month and reaches the bank this month; one at the end of the month is in the books' receipts this month and reaches the bank next month. So the list rolls forward:\n\nBeginning deposits in transit + receipts per books - the company's own deposits credited by the bank = ending deposits in transit.\n\n\"The company's own\" leaves out items that start at the bank, such as a note the bank collected and interest.\n\nFor Panda:\n\n- Own deposits credited: $81,000 - $3,000 note - $120 interest = $77,880\n- $6,000 + receipts per books - $77,880 = $9,500\n- Receipts per books = $81,380\n\nThe service charge is a charge to the account and belongs in the disbursements column.\n\nSee [Proof of Cash](/far/accounting-basics/reconciliations-and-rollforwards#proof-of-cash).",
+      "followups": [
+        "Which columns show an error in December disbursements?",
+        "Why leave a bank error out of the company's own deposits?",
+        "How can a proof of cash reveal a cash shortage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01462.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the rollforward.** Beginning deposits in transit + receipts per books - own deposits credited = ending deposits in transit.\n2. **Find Panda's own deposits credited.** Remove the items that started at the bank: $81,000 - $3,000 - $120 = $77,880.\n3. **Put in what you know.** $6,000 + receipts - $77,880 = $9,500.\n4. **Solve.** Receipts = $9,500 + $77,880 - $6,000 = $81,380.\n5. **Set aside the rest.** The $35 service charge belongs in the disbursements column.\n\nPanda's December cash receipts journal shows $81,380. On the exam, strip out the credits that started at the bank first, then roll the deposits in transit forward.",
+      "followups": [
+        "What if the cash receipts journal showed $83,000 instead?",
+        "What entry records the note and the interest?",
+        "How do bank errors enter the receipts column?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01462.mcq-explain-choices": 1,
+    "MCQ-FAR-01462.mcq-concept": 1,
+    "MCQ-FAR-01462.mcq-steps": 1
+  }
+}

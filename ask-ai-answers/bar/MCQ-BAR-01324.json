@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01324",
+  "hash": "222b0fef7d7a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01324.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000 unfavorable. The sales mix variance is measured with budgeted contribution margin per unit, so a shift toward a higher-priced product hurts when that product earns less margin.\n\n**$180,000 unfavorable.** This is the answer. The mix moved from 40% Touring and 60% Fishing to 3,000 ÷ 12,000 = 25% and 9,000 ÷ 12,000 = 75%. Touring: (25% - 40%) × 12,000 × $300 = $540,000 U. Fishing: (75% - 60%) × 12,000 × $200 = $360,000 F. Net $180,000 U.\n\n**$300,000 favorable.** This is the whole sales volume variance: (3,000 - 4,000) × $300 = $300,000 U for Touring and (9,000 - 6,000) × $200 = $600,000 F for Fishing. It is the sum of the mix variance and the quantity variance, not the mix variance alone.\n\n**$480,000 favorable.** This is the sales quantity variance: 2,000 extra kayaks × the budgeted average contribution margin of $240 (40% × $300 + 60% × $200). It holds the budgeted mix, so it cannot show the shift.\n\n**$540,000 favorable.** This applies the mix shift to budgeted prices: (25% - 40%) × 12,000 × $900 + (75% - 60%) × 12,000 × $1,200. It reads the shift toward Fishing as good news because Fishing has the higher price. But Fishing earns $200 of contribution margin against $300 for Touring, so the shift lowers profit.\n\nThe sales manager's note is the trap. A favorable mix variance means a shift toward products with higher contribution margins per unit, not higher prices.",
+      "followups": [
+        "What if Polar had sold 10,000 kayaks in total?",
+        "Would actual prices change the mix variance?",
+        "What if both kayaks had the same contribution margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01324.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the sales mix variance, and why it is measured in budgeted contribution margin per unit rather than price.\n\nThe idea: when a company sells several products, selling more of one and less of another changes profit even if total units are unchanged, because the products earn different margins. The mix variance isolates that effect: it asks what the change in proportions did, at the actual total units, with each product's budgeted margin.\n\nThe rule:\n\nSales mix variance = (actual mix % - budgeted mix %) × total actual units × budgeted CM per unit\n\nA favorable mix variance means the mix shifted toward products with higher contribution margins per unit, not higher prices.\n\nApplied to Polar: the budget was 40% Touring and 60% Fishing, and actual sales were 25% and 75% of 12,000 kayaks. Touring loses 15 points × 12,000 × $300 = $540,000, and Fishing gains 15 points × 12,000 × $200 = $360,000, a net $180,000 unfavorable. Fishing sells for more, $1,200 against $900, but it earns $100 less margin per kayak, so trading Touring sales for Fishing sales cost profit. The extra 2,000 kayaks, a $480,000 favorable quantity variance, more than made up for it, and the volume variance was $300,000 favorable.\n\nThe chapter's [Worked Example: Bear Co. Multi-Product Sales](/bar/business-analysis-historical/mix-yield-and-sales-variances#worked-example-bear-co-multi-product-sales) and its exam tip make the same point.",
+      "followups": [
+        "How should Polar set its sales team's targets?",
+        "Why is the mix variance based on actual total units?",
+        "What would the mix variance be in revenue terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01324.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find total actual units.** 3,000 + 9,000 = 12,000 kayaks.\n2. **Find the budgeted mix.** 4,000 ÷ 10,000 = 40% Touring; 6,000 ÷ 10,000 = 60% Fishing.\n3. **Find the actual mix.** 3,000 ÷ 12,000 = 25% Touring; 9,000 ÷ 12,000 = 75% Fishing.\n4. **Touring.** (25% - 40%) × 12,000 × $300 = $540,000 U.\n5. **Fishing.** (75% - 60%) × 12,000 × $200 = $360,000 F.\n6. **Net them.** $360,000 F - $540,000 U = $180,000 U.\n7. **Set aside the prices.** The budgeted prices are not needed, because the mix variance uses contribution margin.\n\nThe answer is $180,000 unfavorable. On the exam, circle the CM column before you start, so the price column cannot pull you in.",
+      "followups": [
+        "What is Polar's sales quantity variance for Year 2?",
+        "How do mix and quantity add up to volume?",
+        "What if Polar had sold 4,000 Touring kayaks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01324.mcq-explain-choices": 1,
+    "MCQ-BAR-01324.mcq-concept": 1,
+    "MCQ-BAR-01324.mcq-steps": 1
+  }
+}

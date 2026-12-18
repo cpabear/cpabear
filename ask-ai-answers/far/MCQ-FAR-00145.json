@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00145",
+  "hash": "31e4c73614a7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00145.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,460,000. Consolidated retained earnings receives only the net income attributable to Grizzly, and only Grizzly's own dividends reduce it.\n\n**$1,340,000.** This adds only Grizzly's own $440,000 of net income ($600,000 - $160,000) and leaves out its 75% share of Cub's: $1,000,000 + $440,000 - $100,000. Consolidated retained earnings include the parent's share of the subsidiary's earnings.\n\n**$1,430,000.** This also subtracts Grizzly's $30,000 share of Cub's dividends (75% × $40,000): $1,460,000 - $30,000. Those dividends are paid to Grizzly itself and are eliminated in consolidation; only the parent's own dividends reduce consolidated retained earnings.\n\n**$1,460,000.** This is the answer. Net income attributable to Grizzly is $600,000 - (25% × $160,000) = $600,000 - $40,000 = $560,000. Retained earnings is $1,000,000 + $560,000 - $100,000 = $1,460,000.\n\n**$1,500,000.** This adds all $600,000 of consolidated net income: $1,000,000 + $600,000 - $100,000. The $40,000 attributable to the noncontrolling interest goes to the NCI column, not to retained earnings.\n\nThe $180,000 beginning NCI is there to distract: it belongs to the NCI column. The $10,000 of Cub's dividends paid to the noncontrolling shareholders (25% × $40,000) also reduces NCI, not retained earnings.",
+      "followups": [
+        "What is the NCI balance at year-end?",
+        "Why are Cub's dividends to Grizzly eliminated?",
+        "How is net income attributable to Grizzly presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00145.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the retained earnings and NCI columns split a consolidated group's results. Consolidated net income includes all of the subsidiary's net income, but the retained earnings column receives only the part attributable to the parent; the noncontrolling interest's share goes to the NCI column.\n\n| Item | Retained earnings | NCI |\n|---|---:|---:|\n| Beginning balance | $1,000,000 | $180,000 |\n| Net income ($600,000 consolidated) | 560,000 | 40,000 |\n| Grizzly's dividends | (100,000) | |\n| Cub's dividends to outside shareholders (25% × $40,000) | | (10,000) |\n| Ending balance | $1,460,000 | $210,000 |\n\nCub's dividends to Grizzly, 75% × $40,000 = $30,000, appear in neither column: they move cash within the consolidated group and are eliminated. The net income in the retained earnings column must equal the net income attributable to the parent on the income statement, which is how the equity statement ties to it.\n\nThat is why consolidated retained earnings is $1,460,000. See [Noncontrolling Interest](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#noncontrolling-interest).",
+      "followups": [
+        "Why does the NCI get none of Grizzly's own income?",
+        "How would Cub's OCI be split between the columns?",
+        "Does the NCI column tie to the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00145.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the NCI's share of net income.** 25% × $160,000 = $40,000.\n2. **Find net income attributable to Grizzly.** $600,000 - $40,000 = $560,000.\n3. **Add it to beginning retained earnings.** $1,000,000 + $560,000 = $1,560,000.\n4. **Subtract Grizzly's own dividends.** $1,560,000 - $100,000 = $1,460,000.\n5. **Leave out Cub's dividends.** The $30,000 paid to Grizzly is eliminated, and the $10,000 paid to outside shareholders reduces NCI.\n\nConsolidated retained earnings at December 31, Year 2, is $1,460,000.\n\nOn the exam, split consolidated net income between the parent and the NCI first, then roll each column forward with its own dividends.",
+      "followups": [
+        "What if Grizzly owned 60% of Cub?",
+        "How would a Cub net loss affect both columns?",
+        "Does Grizzly's dividend reduce the NCI column?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00145.mcq-explain-choices": 1,
+    "MCQ-FAR-00145.mcq-concept": 1,
+    "MCQ-FAR-00145.mcq-steps": 1
+  }
+}

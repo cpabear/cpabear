@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01432",
+  "hash": "253b08d72e1b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01432.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $313,000. A credit policy change is worth its added contribution margin less every cost it adds, and when the terms stay the same, only the new customers' sales, bad debts, and receivables change.\n\n**$115,000.** This subtracts the whole $225,000 added investment in receivables as if it were an expense. The investment is money tied up, not money spent; its cost is the 12% return Grizzly requires on it, $225,000 × 12% = $27,000 a year.\n\n**$304,000.** This charges the 12% return on the full $300,000 of new receivables, $36,000. Grizzly has spent only the variable cost of the goods it sold on credit, 75% of the balance, so its investment is $225,000 and the carrying cost $27,000.\n\n**$313,000.** This is the answer. The new customers add $1,825,000 × 25% = $456,250 of contribution margin. Subtract bad debts of 5% × $1,825,000 = $91,250, the carrying cost of $27,000, and collection costs of $25,000: $456,250 - $91,250 - $27,000 - $25,000 = $313,000.\n\n**$340,000.** This leaves out the carrying cost. The new customers take 60 days to pay, so Grizzly has $225,000 tied up in their balances at all times, and that money has a cost at its 12% required return.\n\n| Item | Amount |\n|---|---:|\n| Incremental contribution margin | $456,250 |\n| Bad debts | (91,250) |\n| Carrying cost of receivables | (27,000) |\n| Collection costs | (25,000) |\n| Change in pretax income | $313,000 |\n\nThe $3,000,000 of fixed costs does not change, so it stays out of the analysis.",
+      "followups": [
+        "What if the new customers paid in 30 days instead?",
+        "Why use variable cost to measure the receivables investment?",
+        "How would longer terms for everyone change the analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01432.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the incremental analysis of a credit policy change. Looser credit wins sales, but those sales bring bad debts, collection costs, and money tied up in receivables. The change pays only if the profit it adds exceeds the costs it adds.\n\nThe chapter's analysis has up to five lines: the incremental contribution margin (the change in sales × the contribution margin ratio, since fixed costs do not change), the change in bad debts, the carrying cost of receivables (the change in the investment in receivables × the required return, where the investment is the receivable balance × the variable cost ratio), the cost of any discounts, and other costs such as collection costs.\n\nHere the terms stay at net 30 and the existing customers keep paying as before, so only the new customers' figures change. They buy $5,000 a day and pay in 60 days, so they owe $300,000, an investment of $225,000 at the 75% variable cost ratio, which costs $27,000 a year at 12%. Their contribution margin is $456,250, their bad debts $91,250, and collecting from them costs $25,000. The change adds $313,000 a year.\n\nCompare Proposal A in the chapter, where longer terms applied to every customer, so the carrying cost fell on all the receivables. See [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
+      "followups": [
+        "Why did Proposal A lose money despite higher sales?",
+        "How do I compute the cost of offering a cash discount?",
+        "Which part of credit policy does this change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01432.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Daily sales from the new customers.** $1,825,000 ÷ 365 = $5,000.\n2. **Their receivables.** They pay in 60 days: 60 × $5,000 = $300,000.\n3. **The investment.** At the 75% variable cost ratio: $300,000 × 75% = $225,000.\n4. **Carrying cost.** $225,000 × 12% = $27,000.\n5. **Contribution margin.** $1,825,000 × (1 - 0.75) = $456,250.\n6. **Bad debts.** $1,825,000 × 5% = $91,250.\n7. **Net it out.** $456,250 - $91,250 - $27,000 - $25,000 = $313,000.\n\nThe answer is $313,000. On the exam, write the five lines of the credit policy analysis and fill in only what changes; fixed costs and unaffected customers stay out.",
+      "followups": [
+        "What if the question applied 12% to the full balance?",
+        "What bad debt rate would make the change break even?",
+        "How would a 360-day year change the receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01432.mcq-explain-choices": 1,
+    "MCQ-BAR-01432.mcq-concept": 1,
+    "MCQ-BAR-01432.mcq-steps": 1
+  }
+}

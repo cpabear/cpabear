@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00345",
+  "hash": "5425a5a23665",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00345.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a strength-threat (ST) strategy. Panda uses an internal strength, its industry-low production costs, to counter an external threat, a large competitor's deep price cuts.\n\n**A strength-opportunity (SO) strategy.** Panda's low costs are a strength, but the competitor's price cuts are not an opportunity. They are an external development that works against Panda, which makes them a threat. Growing online sales would be the opportunity, and this strategy does not use them.\n\n**A weakness-opportunity (WO) strategy.** A WO strategy uses an opportunity to overcome a weakness, such as using online sales to make up for the small Canadian distribution network. Panda is relying on its cost advantage, which is a strength, not fixing a weakness.\n\n**A weakness-threat (WT) strategy.** WT strategies are defensive: retrenching, partnering, or exiting where a weakness meets a threat. Panda is not limiting a weakness; it is meeting the threat head-on with a strength.\n\n**A strength-threat (ST) strategy.** This is the answer. Low production costs (internal, favorable) let Panda match the price cuts (external, unfavorable) and stay profitable.\n\nThe strong brand, the small Canadian network, and growing online sales are real SWOT factors, but this strategy uses none of them. They are there to distract.",
+      "followups": [
+        "What would an SO strategy for Panda look like?",
+        "What would a WO strategy for Panda look like?",
+        "Why are SO strategies usually the most attractive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00345.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a TOWS matrix turns a SWOT analysis into strategy. A SWOT list describes the situation but does not say what to do. A TOWS matrix (SWOT read backward) pairs internal factors with external ones, and each pairing names a kind of strategy:\n\n| | Opportunities | Threats |\n|---|---|---|\n| **Strengths** | SO: use strengths to pursue opportunities | ST: use strengths to counter threats |\n| **Weaknesses** | WO: use opportunities to overcome weaknesses | WT: limit weaknesses and avoid threats |\n\nThe method: identify the internal factor and the external factor the strategy uses. Together they name the cell.\n\nSort Panda's factors first:\n\n- **Strengths:** the lowest production costs in its industry, a strong brand.\n- **Weakness:** a small distribution network in Canada.\n- **Opportunity:** growing online sales of outdoor gear.\n- **Threat:** a large competitor's deep price cuts.\n\nPanda's strategy, matching the price cuts while relying on its cost advantage to stay profitable, uses the low costs (a strength) against the price cuts (a threat). That puts it in the ST cell. See [From SWOT to Strategy: The TOWS Matrix](/bar/business-analysis-prospective/risk-management#from-swot-to-strategy-the-tows-matrix).",
+      "followups": [
+        "What does a WT strategy usually involve?",
+        "Which TOWS cell was Sloth Security's partnership option?",
+        "How does a SWOT list differ from a TOWS matrix?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00345.mcq-explain-choices": 1,
+    "MCQ-BAR-00345.mcq-concept": 1,
+    "MCQ-BAR-00345.mcq-remember": 1
+  }
+}

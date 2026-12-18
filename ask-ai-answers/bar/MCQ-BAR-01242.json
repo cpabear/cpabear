@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01242",
+  "hash": "20b350edf679",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01242.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Receiving encumbered consulting services.\" Only actual revenues, expenditures, and other financing sources and uses change total fund balance, and receiving the services is the only event in the list that creates an expenditure.\n\n**Issuing a purchase order for office furniture.** A purchase order is an encumbrance, recorded only in budgetary accounts: a debit to Encumbrances and a credit to Budgetary Fund Balance Reserved for Encumbrances. Even if it is still open at year-end, it only moves an amount within fund balance to assigned, without changing the total.\n\n**Recording an amendment that raises appropriations.** An amendment changes only budgetary accounts, Appropriations and Budgetary Fund Balance. Authority to spend is not spending.\n\n**Closing the budgetary accounts at year-end.** The closing entry reverses the budget and touches only budgetary accounts, so it has no effect on the fund balance reported in the statements.\n\n**Receiving encumbered consulting services.** This is the answer. When the services are received, two things happen. The encumbrance is reversed at its estimate, a budgetary entry with no effect on fund balance. And an expenditure is recorded at the actual cost, with a liability such as vouchers payable. The expenditure is an actual account, closed to fund balance at year-end, so it reduces total fund balance.",
+      "followups": [
+        "Which event would increase total fund balance?",
+        "Does an open encumbrance at year-end change total fund balance?",
+        "What entry closes the budgetary accounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01242.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests the dividing line in governmental fund accounting between budgetary accounts and actual accounts.\n\nThe idea: a government keeps two sets of accounts side by side. The budgetary accounts record plans and promises: the budget, its amendments, and open orders. The actual accounts record what really happened: revenues earned, goods and services received, transfers made. Plans and promises are taken off the books by reversal, so they never reach reported fund balance. Only what really happened changes it.\n\nThe rule: budgetary accounts (Estimated Revenues, Appropriations, Encumbrances, and Budgetary Fund Balance, including its reserve for encumbrances) are reversed or closed without reaching the fund balance reported in the statements. Only actual revenues, expenditures, and other financing sources and uses change total fund balance.\n\n| Event | Accounts touched | Total fund balance |\n|---|---|---|\n| Issue a purchase order | Budgetary (encumbrance) | No change |\n| Amend appropriations upward | Budgetary | No change |\n| Close the budgetary accounts | Budgetary | No change |\n| Receive encumbered services | Budgetary reversal plus an actual expenditure | Decreases |\n\nReceiving the services is the moment a promise becomes an expenditure. See [Closing the Actual Accounts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#closing-the-actual-accounts).",
+      "followups": [
+        "What if the services cost more than the encumbrance?",
+        "How is the expenditure closed at year-end?",
+        "Does reversing the encumbrance affect fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01242.mcq-explain-choices": 1,
+    "MCQ-BAR-01242.mcq-concept": 1,
+    "MCQ-BAR-01242.mcq-remember": 1
+  }
+}

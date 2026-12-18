@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00229",
+  "hash": "3bd0736eee05",
+  "answers": [
+    {
+      "id": "MCQ-REG-00229.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Polar's shipment was an acceptance and also a breach of the contract. An offer to buy goods for prompt shipment can be accepted by promptly shipping, and a shipment of nonconforming goods, sent without an accommodation notice, accepts and breaches at the same time.\n\n**Polar's shipment was a counteroffer that Kodiak may accept or reject.** A shipment of nonconforming goods is a counteroffer only if the seller notifies the buyer that it is sent as an accommodation. Polar shipped the green bins without any explanation, so it gave no such notice.\n\n**Polar's shipment was an acceptance and also a breach of the contract.** This is the answer. Kodiak's purchase order was an offer to buy for prompt shipment, and Polar's prompt shipment accepted it, forming a contract for 500 blue bins at $12 each. The bins Polar sent are green, so the same shipment breached that contract.\n\n**No contract was formed, because Polar never promised to ship blue bins.** A seller may accept an offer for prompt shipment either by promising to ship or by promptly shipping. No promise is needed: the shipment itself was the acceptance.\n\n**A contract was formed, and Kodiak must keep the green bins at a fair price.** This gets the contract right but takes away the buyer's remedies. Under the perfect tender rule, Kodiak may reject goods that fail to conform in any respect, and it may also recover damages for the breach.\n\nThat Polar was out of blue bins explains why it sent green ones, but it does not change the result. Had Polar told Kodiak the green bins were only an accommodation, the shipment would have been a counteroffer instead.",
+      "followups": [
+        "What should an accommodation notice say?",
+        "Could Polar cure by shipping blue bins later?",
+        "Can Kodiak keep some green bins and reject the rest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00229.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a seller can accept an order by shipping, and what happens when it ships the wrong goods.\n\nUnless the offer requires a particular method, a seller may accept an offer to buy goods for prompt shipment in either of two ways: by promising to ship, or by promptly shipping. Shipping is acceptance by conduct, so the contract forms when the goods go out.\n\nThat creates a puzzle when the goods are wrong. The UCC resolves it with one question: did the seller tell the buyer the shipment was only an accommodation?\n\n| What the seller does | Effect |\n|---|---|\n| Promises to ship, or ships conforming goods | Acceptance |\n| Ships nonconforming goods with no notice | Acceptance and breach at once |\n| Ships nonconforming goods and notifies the buyer they are only an accommodation | Counteroffer, which the buyer may accept or reject |\n\nThe rule protects the buyer from a seller who sends whatever it has and later claims there was never a contract. Without a notice, the seller is held to the order it accepted.\n\nKodiak ordered 500 blue bins for prompt shipment. Polar promptly shipped 500 green bins and said nothing. The shipment formed a contract for blue bins and breached it in the same act. Kodiak may reject the bins under the perfect tender rule and pursue its remedies for breach. See [Acceptance by Shipment](/reg/business-law/sales-article-of-the-ucc#acceptance-by-shipment).",
+      "followups": [
+        "What remedies does Kodiak have after rejecting the bins?",
+        "Could Kodiak accept the green bins as a counteroffer?",
+        "Who bears the risk if the green bins are damaged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00229.mcq-explain-choices": 1,
+    "MCQ-REG-00229.mcq-concept": 1,
+    "MCQ-REG-00229.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00920",
+  "hash": "f16d38bfd483",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00920.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500. When the redemption proceeds exceed the qualified expenses, only a proportional part of the bond interest is excluded, and qualified expenses for savings bonds are tuition and required fees less tax-free scholarships.\n\n**$750.** This uses the full $14,000 of tuition and fees: $6,000 × $14,000 ÷ $16,000 = $5,250 excluded, so $750 taxable. It misses that qualified expenses are reduced by the $2,000 tax-free scholarship.\n\n**$1,500.** This is the answer. Qualified expenses are $14,000 - $2,000 = $12,000. The excluded interest is $6,000 × $12,000 ÷ $16,000 = $4,500, and $6,000 - $4,500 = $1,500 is taxable.\n\n**$4,000.** This subtracts the qualified expenses from the proceeds, $16,000 - $12,000, and calls the whole difference taxable interest. The formula prorates the interest, not the proceeds: of the $4,000 shortfall, only the interest share, $4,000 × $6,000 ÷ $16,000 = $1,500, is taxable.\n\n**$6,000.** This treats the exclusion as all or nothing, so that falling short of the proceeds makes all of the interest taxable. The rule instead excludes the interest in the ratio of qualified expenses to proceeds.\n\nThe $8,000 of room and board plays no part. Unlike a 529 plan, the savings bond exclusion counts only tuition and required fees. Lee meets the other conditions: Lee bought the bonds at 35, in Lee's own name, and has modified AGI below the phase-out range.",
+      "followups": [
+        "What if the bonds were in the daughter's name?",
+        "How would claiming the AOTC change Lee's exclusion?",
+        "Do Series EE bonds qualify the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00920.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the education exclusion for U.S. savings bond interest. The idea: interest on Series EE and Series I bonds escapes tax if the owner cashes them in the same year the owner pays for college, but only to the extent the money goes to qualifying costs.\n\nThe rules:\n\n- The owner must have been at least 24 when the bonds were issued, must hold them in his or her own name (or jointly with a spouse), and must have modified AGI below the phase-out range.\n- Qualified expenses are only tuition and required fees for the owner, a spouse, or a dependent, reduced by tax-free scholarships and by expenses used for an education credit. Room and board and books do not count.\n- If the redemption proceeds (principal plus interest) exceed the qualified expenses, the excluded interest is the interest × qualified expenses ÷ redemption proceeds.\n\nApplied to Lee: the $14,000 of tuition and fees less the $2,000 scholarship gives $12,000 of qualified expenses, and the $8,000 of room and board is ignored. Proceeds of $16,000 exceed that, so Lee excludes $6,000 × $12,000 ÷ $16,000 = $4,500 and includes $1,500. Putting the other $4,000 of proceeds into a 529 plan for the daughter, which also counts as a qualified expense, would have made all of the interest tax-free.\n\nSee [U.S. Savings Bonds for Education](/tcp/personal-financial-planning#us-savings-bonds-for-education).",
+      "followups": [
+        "What if Lee had bought the bonds at age 22?",
+        "Can a married couple filing separately use this exclusion?",
+        "Why don't books count for the savings bond exclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00920.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the qualified expenses.** Tuition and required fees of $14,000, less the $2,000 tax-free scholarship = $12,000. Leave out the $8,000 of room and board.\n2. **Compare with the proceeds.** Proceeds are $16,000, more than $12,000, so only part of the interest is excluded.\n3. **Compute the excluded interest.** $6,000 × $12,000 ÷ $16,000 = $4,500.\n4. **Find the taxable interest.** $6,000 - $4,500 = $1,500.\n5. **Confirm eligibility.** Lee was 35 when the bonds were issued (at least 24), holds them in Lee's own name, and has modified AGI below the phase-out range.\n\nThe answer is $1,500. On the exam, cut expenses down to tuition and fees, subtract scholarships, then prorate the interest over the full proceeds.",
+      "followups": [
+        "What if the scholarship were $6,000 instead?",
+        "What if the proceeds were only $12,000?",
+        "How would a 529 contribution of the extra proceeds help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00920.mcq-explain-choices": 1,
+    "MCQ-TCP-00920.mcq-concept": 1,
+    "MCQ-TCP-00920.mcq-steps": 1
+  }
+}

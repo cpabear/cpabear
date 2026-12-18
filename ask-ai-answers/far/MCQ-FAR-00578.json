@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00578",
+  "hash": "00201534fd70",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00578.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $182,700. Total income tax expense is current tax, plus the deferred tax expense from the new liability, less the deferred tax benefit from the new asset.\n\n**$163,800.** This reverses the signs of the deferred taxes: $173,250 - $14,700 + $5,250. An increase in a deferred tax liability adds to expense, because Polar will pay that tax later. An increase in a deferred tax asset reduces expense, because Polar has paid that tax early.\n\n**$168,000.** This records the $5,250 deferred tax benefit for the unearned rent but leaves out the $14,700 deferred tax expense for the excess depreciation: $173,250 - $5,250.\n\n**$173,250.** This is current tax expense alone: taxable income of $900,000 - $30,000 - $70,000 + $25,000 = $825,000, times 21%. Total expense also includes the deferred taxes on the two temporary differences.\n\n**$182,700.** This is the answer. Current tax is $173,250. The excess tax depreciation creates a deferred tax liability of $70,000 × 21% = $14,700, and the rent taxed before it is earned creates a deferred tax asset of $25,000 × 21% = $5,250. Total expense is $173,250 + $14,700 - $5,250 = $182,700. As a check, only the permanent difference changes total expense: ($900,000 - $30,000) × 21% = $182,700.\n\nThe $100,000 of dividends is there to distract. Dividends are a distribution of earnings, not an expense, so they enter neither book income nor taxable income.",
+      "followups": [
+        "What journal entry records Polar's Year 1 provision?",
+        "What is Polar's effective tax rate for Year 1?",
+        "Why does unearned rent create a deferred tax asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00578.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question pulls the chapter together: sort the differences, compute current tax, add the deferred taxes, and confirm with a shortcut.\n\nTotal income tax expense has two parts. Current tax is the tax on this year's return, taxable income times the enacted rate. Deferred tax expense is the change in the deferred tax balances: an increase in a deferred tax liability adds to expense, and an increase in a deferred tax asset reduces it. Because this is Polar's first year, the year-end balances are the whole change.\n\n| Item | Kind | Taxable income | Deferred tax |\n|---|---|--:|--:|\n| Municipal bond interest | Permanent | - $30,000 | None |\n| Excess tax depreciation | Temporary, future taxable | - $70,000 | DTL $14,700 |\n| Rent collected in advance | Temporary, future deductible | + $25,000 | DTA $5,250 |\n\nTaxable income is $825,000, current tax is $173,250, and total expense is $173,250 + $14,700 - $5,250 = $182,700:\n\n```journal\nDec 31, Year 1\nDr. Income tax expense[x] 182,700\nDr. Deferred tax asset[a] 5,250\nCr. Income taxes payable[l] 173,250\nCr. Deferred tax liability[l] 14,700\n```\n\nThe shortcut works because temporary differences only shift tax between years. With one rate for all years, total expense is the rate times book income after the permanent differences: ($900,000 - $30,000) × 21% = $182,700. See [Comprehensive Example](/far/special-topics-and-transactions/accounting-for-income-taxes#comprehensive-example).",
+      "followups": [
+        "Does the shortcut still work if future rates differ?",
+        "How would a nondeductible fine change total expense?",
+        "Where do the deferred tax balances appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00578.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute taxable income.** Start with book income, subtract the never-taxable municipal interest and the extra tax depreciation, and add the rent already taxed but not yet earned: $900,000 - $30,000 - $70,000 + $25,000 = $825,000.\n2. **Compute current tax.** $825,000 × 21% = $173,250.\n3. **Measure the deferred tax liability.** The excess tax depreciation will be taxed later: $70,000 × 21% = $14,700, an addition to expense.\n4. **Measure the deferred tax asset.** The rent was taxed before it is earned: $25,000 × 21% = $5,250, a reduction in expense.\n5. **Add them up.** $173,250 + $14,700 - $5,250 = $182,700.\n6. **Check with the shortcut.** ($900,000 - $30,000) × 21% = $182,700.\n\nThe shortcut is a fast check when one rate applies to every year: only permanent differences move total expense away from book income times the rate. Ignore the dividends; they never touch income tax expense.",
+      "followups": [
+        "What would income taxes payable be with no estimated payments?",
+        "What if the rent had been earned by year-end?",
+        "How do I know which differences reduce taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00578.mcq-explain-choices": 1,
+    "MCQ-FAR-00578.mcq-concept": 1,
+    "MCQ-FAR-00578.mcq-steps": 1
+  }
+}

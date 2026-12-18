@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00242",
+  "hash": "59d7e882b203",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00242.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. Under sum-of-the-years'-digits (SYD), each year's fraction has the remaining life at the start of the year as its numerator and the sum of the digits as its denominator, and it is applied to cost less salvage value.\n\nThe pieces: the sum of the digits for six years is 6 × 7 / 2 = 21, and the depreciable base is $130,000 - $4,000 = $126,000. At the start of Year 3, four years of the six-year life remain.\n\n**$18,000.** This uses 3/21: $126,000 × 3/21 = $18,000. It counts the digits up, using the year's number, instead of down. Year 1 gets the largest fraction, 6/21, so Year 3 gets 4/21.\n\n**$24,000.** This is the answer: $126,000 × 4/21 = $24,000.\n\n**$24,762.** This applies 4/21 to the $130,000 cost: $130,000 × 4/21 = $24,762. SYD is applied to the depreciable base, cost less salvage value. Only the declining balance method ignores salvage value in each year's charge.\n\n**$36,000.** This is Year 1 depreciation: $126,000 × 6/21. The fraction falls each year as the remaining life shrinks: 6/21, then 5/21, then 4/21 in Year 3.\n\nThe $70,000 fair value at December 31, Year 3, is there to distract. Depreciation allocates cost; it does not track market value.",
+      "followups": [
+        "What is the equipment's book value at the end of Year 3?",
+        "How would double-declining balance compare in Year 3?",
+        "Why does the fair value play no part?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00242.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **sum-of-the-years'-digits (SYD)** method, an accelerated method that charges more depreciation early in an asset's life and less later.\n\nThe idea: list the years of the life as digits, 6, 5, 4, 3, 2, 1 for a six-year asset, and give each year a share equal to its digit over their total. The first year gets the biggest share.\n\nThe rule:\n\n- Sum of the digits = n(n + 1) / 2, where n is the useful life.\n- Depreciation for year k = (n - k + 1) / sum of the digits × (cost - salvage value).\n\nThe numerator is the remaining life at the start of the year. Like straight-line, SYD works from the depreciable base, cost less salvage value.\n\nFor Bear's equipment, the sum is 6 × 7 / 2 = 21, and the base is $126,000:\n\n| Year | Fraction | Depreciation |\n|---|---|---:|\n| 1 | 6/21 | $36,000 |\n| 2 | 5/21 | $30,000 |\n| 3 | 4/21 | $24,000 |\n\nBook value at December 31, Year 3, is $130,000 - $90,000 = $40,000. The $70,000 fair value does not matter, because depreciation is a cost allocation process, not an attempt to track market value. So Year 3 depreciation is $24,000. See [Depreciation](/far/assets/property-plant-and-equipment#depreciation).",
+      "followups": [
+        "How does SYD compare with double-declining balance?",
+        "Does SYD ever depreciate below salvage value?",
+        "When would straight-line be a better fit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00242.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the depreciable base.** $130,000 - $4,000 = $126,000.\n2. **Find the sum of the digits.** For six years: 6 × 7 / 2 = 21, the same as 6 + 5 + 4 + 3 + 2 + 1.\n3. **Find Year 3's numerator.** The remaining life at the start of Year 3: 6 - 3 + 1 = 4.\n4. **Compute.** $126,000 × 4/21 = $24,000.\n5. **Ignore the fair value.** The $70,000 fair value plays no part in depreciation.\n\nThe answer is $24,000. As a check, Years 1 and 2 were $36,000 (6/21) and $30,000 (5/21), and the charge falls by $6,000, or 1/21 of the base, each year.\n\nOn the exam, count the numerator down from the life: Year 1 uses n, Year 2 uses n - 1, and so on.",
+      "followups": [
+        "What is accumulated depreciation at the end of Year 3?",
+        "What would straight-line depreciation be each year?",
+        "What if the useful life were five years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00242.mcq-explain-choices": 1,
+    "MCQ-FAR-00242.mcq-concept": 1,
+    "MCQ-FAR-00242.mcq-steps": 1
+  }
+}

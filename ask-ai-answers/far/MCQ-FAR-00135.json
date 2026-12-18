@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00135",
+  "hash": "b8b787cf1535",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00135.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($10,000). Under the cost method, the treasury stock column carries shares at their $20 cost, and both the retirement and the reissuance take shares out of treasury at that cost.\n\n**($50,000).** This leaves out the retirement: $60,000 - $10,000. Retiring 2,000 treasury shares removes their $40,000 cost (2,000 × $20) from the treasury stock column.\n\n**($48,000).** This removes only the retired shares' $2,000 par value: $60,000 - $2,000 - $10,000. Under the cost method, treasury shares are carried at cost, so retiring them removes their full $40,000 cost from the column. The par value comes out of common stock.\n\n**($20,000).** This leaves out the reissuance: $60,000 - $40,000. The 500 reissued shares are no longer in treasury, so their $10,000 cost (500 × $20) comes out of the column.\n\n**($10,000).** This is the answer. The shares left in treasury are 3,000 - 2,000 - 500 = 500, at $20 each: $10,000. Equivalently, $60,000 - $40,000 - $10,000 = $10,000.\n\nThe $12 original issue price and the $25 reissue price are there to distract. They affect other columns, the retirement's offsetting reductions in common stock and in APIC or retained earnings, and the $2,500 credit to APIC on the reissuance, but not the treasury stock column.",
+      "followups": [
+        "Does retiring treasury shares change total equity?",
+        "Where does the $2,500 excess on reissuance go?",
+        "What if the shares were reissued below cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00135.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the treasury stock column moves under the cost method. Treasury shares are carried at what the company paid for them. Any event that takes shares out of treasury, whether a retirement or a reissuance, removes them at that same cost, and the differences land in other columns.\n\n| Event | Treasury stock column | Other columns | Total equity |\n|---|---|---|---|\n| Retire treasury shares | Cost removed | Common stock at par, and APIC or retained earnings for the rest, reduced by the same amount | No change |\n| Reissue treasury shares | Cost removed | Excess of proceeds over cost to APIC (a shortfall to APIC or retained earnings) | Increases by the proceeds |\n\nFor Polar, every share in treasury cost $20:\n\n- Retirement: 2,000 × $20 = $40,000 out of the column.\n- Reissuance: 500 × $20 = $10,000 out of the column, and the $12,500 of proceeds less the $10,000 cost, $2,500, is credited to APIC.\n- Remaining: 500 shares × $20 = $10,000.\n\nThe column ends at ($10,000), which is why that is the answer. See [Conversions and Retirements](/far/financial-statement-presentation/statement-of-changes-in-stockholders-equity#conversions-and-retirements).",
+      "followups": [
+        "Why is the retirement neutral to total equity?",
+        "How much does the reissuance add to total equity?",
+        "How do retired shares show in the share columns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00135.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cost per share.** $60,000 / 3,000 shares = $20, the buyback price.\n2. **Retirement.** 2,000 × $20 = $40,000 out of the column: $60,000 - $40,000 = $20,000.\n3. **Reissuance.** 500 × $20 = $10,000 out of the column: $20,000 - $10,000 = $10,000.\n4. **Check by shares.** 3,000 - 2,000 - 500 = 500 shares left × $20 = $10,000.\n5. **Set aside the other prices.** The $12 issue price and the $25 reissue price affect common stock, APIC, and retained earnings, not the treasury stock column.\n\nPolar reports ($10,000) in the treasury stock column.\n\nOn the exam, under the cost method, move treasury shares in and out at cost, and send every difference to the other columns.",
+      "followups": [
+        "How much does the reissuance add to APIC?",
+        "What if Polar reissued the 500 shares at $15?",
+        "How does the retirement show in the share columns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00135.mcq-explain-choices": 1,
+    "MCQ-FAR-00135.mcq-concept": 1,
+    "MCQ-FAR-00135.mcq-steps": 1
+  }
+}

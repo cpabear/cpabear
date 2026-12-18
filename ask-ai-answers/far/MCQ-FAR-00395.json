@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00395",
+  "hash": "af22d2a3f4cd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00395.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $32,000. Each firm purchase commitment is looked at on its own: one priced above market produces a loss, and one priced below market produces nothing.\n\n**$0.** This treats both contracts as unexecuted commitments that are only disclosed. A firm, noncancelable purchase commitment whose market price has fallen below the contract price is the exception: Kodiak recognizes the loss on Commitment A now, before delivery.\n\n**$20,000.** This offsets A's $32,000 loss with B's favorable difference of 3,000 × ($44 - $40) = $12,000: $32,000 - $12,000 = $20,000. A commitment priced below market produces no gain, so nothing offsets the loss.\n\n**$32,000.** This is the answer. Commitment A has lost 8,000 × ($25 - $21) = $32,000. Neither commitment is covered by firm sales contracts, so none of A's units is protected.\n\n**$44,000.** This treats B's $12,000 difference as a loss too: $32,000 + $12,000. B's $44 market price is above its $40 contract price, so Kodiak has lost nothing on it. It has a bargain, which it does not record.\n\nKodiak records:\n\n```journal\nDec 31, Year 1\nDr. Loss on purchase commitments[lo] 32,000\nCr. Liability on purchase commitments[l] 32,000\n```",
+      "followups": [
+        "What does Kodiak disclose about Commitment B?",
+        "Why can't B's favorable price offset A's loss?",
+        "How are A's materials recorded at delivery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00395.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how losses on firm purchase commitments are measured when a company has more than one commitment, and the one-sided nature of the rule.\n\nAn unexecuted purchase commitment is normally just disclosed. The exception: when the market price of goods under a firm, noncancelable commitment falls below the contract price, and firm sales contracts do not protect the goods, the buyer has already lost value. It recognizes the expected loss and a liability in the current period, measured the way inventory losses are.\n\nThe rule is conservative, like the inventory rules it mirrors. Losses are recognized before delivery; gains are not. A commitment priced below market produces no gain, so it cannot offset a loss on another commitment.\n\n| Commitment | Contract vs. market | Result |\n|---|---|---:|\n| A: 8,000 units | $25 vs. $21, a $4 loss per unit | $32,000 loss |\n| B: 3,000 units | $40 vs. $44, a $4 advantage per unit | Nothing recorded |\n\nKodiak's Year 1 loss on purchase commitments is therefore $32,000, with a matching liability, which is the answer. B's materials will simply be recorded at their $40 cost when they arrive. See [Losses on Firm Purchase Commitments](/far/liabilities/commitments-and-warranties#losses-on-firm-purchase-commitments).",
+      "followups": [
+        "What if Commitment A were partly covered by a sales contract?",
+        "What is recorded when Commitment A's materials arrive?",
+        "How is this rule like lower of cost and NRV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00395.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check each commitment for a loss.** Both are firm and noncancelable, and neither is covered by firm sales contracts. Compare contract and market prices one commitment at a time.\n2. **Commitment A.** Market is below contract: $25 - $21 = $4 a unit. Loss: 8,000 × $4 = $32,000.\n3. **Commitment B.** Market is above contract: $44 vs. $40. There is no loss, and a commitment priced below market produces no gain. Record nothing.\n4. **Do not net.** B's $12,000 advantage (3,000 × $4) does not reduce A's loss.\n5. **Total.** Loss on purchase commitments: $32,000, with a liability of the same amount.\n\nThe answer is $32,000.\n\nOn the exam, when a table lists several commitments, work each row separately and drop any row where the market price is above the contract price.",
+      "followups": [
+        "What if Commitment B's market price had fallen to $38?",
+        "How would sales contracts change Commitment A's loss?",
+        "When is the liability on Commitment A settled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00395.mcq-explain-choices": 1,
+    "MCQ-FAR-00395.mcq-concept": 1,
+    "MCQ-FAR-00395.mcq-steps": 1
+  }
+}

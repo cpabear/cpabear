@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01223",
+  "hash": "c5cfc66a5b56",
+  "answers": [
+    {
+      "id": "MCQ-REG-01223.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. Schedule M-1 runs from net income per books to taxable income by adding some items and subtracting others, so working backward means reversing every sign.\n\n**$360,000.** This is the answer. Start with taxable income of $420,000, take out the additions (federal income tax of $88,000 and the fine of $7,000, $95,000 in all), and put back the subtractions (tax-exempt interest of $10,000 and excess tax depreciation of $25,000, $35,000 in all): $420,000 - $95,000 + $35,000 = $360,000.\n\n**$374,000.** This treats the $14,000 dividends-received deduction as a subtraction on Schedule M-1 and puts it back as well. The DRD is a special deduction taken after the line where Schedule M-1 ends, so the $420,000 is already before it, and it plays no part in the reconciliation.\n\n**$448,000.** This leaves out the federal income tax. Net income per books is after federal income tax expense, so the $88,000 that Schedule M-1 adds back must come out when you work backward: $420,000 - $7,000 + $10,000 + $25,000 = $448,000.\n\n**$480,000.** This runs the reconciliation forward from taxable income, adding the $95,000 of additions and subtracting the $35,000 of subtractions. That would be right only if $420,000 were book income. Going from taxable income back to book income, each sign flips.\n\nA quick check confirms the answer: $360,000 + $88,000 + $7,000 - $10,000 - $25,000 = $420,000.",
+      "followups": [
+        "Which of these items are permanent and which temporary?",
+        "Where does the NOL deduction come in?",
+        "What if book income were given before federal tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01223.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the structure of Schedule M-1. The idea: the schedule is a bridge from book income to taxable income, and the bridge can be crossed in either direction.\n\nSchedule M-1 starts with net income per books, which is after federal income tax, and ends with taxable income before the NOL deduction and special deductions:\n\nTaxable income = net income per books + additions - subtractions\n\nAdditions are federal income tax expense, expenses on the books that are not deductible, and income taxable but not on the books. Subtractions are income on the books that is not taxable and deductions on the return that are not on the books. Because the schedule ends before special deductions, the dividends-received deduction never appears on it.\n\nRearranged, net income per books = taxable income - additions + subtractions. Kodiak's additions are federal income tax of $88,000 and the nondeductible fine of $7,000, $95,000 in all. Its subtractions are tax-exempt interest of $10,000 and excess tax depreciation of $25,000, $35,000 in all. So net income per books is $420,000 - $95,000 + $35,000 = $360,000. The $14,000 DRD is ignored, because the $420,000 is already before it.\n\nThe chapter's section on [Schedule M-1 Format](/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format) lists the categories of additions and subtractions with examples.",
+      "followups": [
+        "Why does Schedule M-1 start after federal income tax?",
+        "Is excess tax depreciation a permanent difference?",
+        "Which category holds income taxable but not on the books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01223.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the M-1 equation.** Net income per books + additions - subtractions = $420,000.\n2. **Total the additions.** Federal income tax $88,000 + fine $7,000 = $95,000.\n3. **Total the subtractions.** Tax-exempt interest $10,000 + excess tax depreciation $25,000 = $35,000.\n4. **Solve for net income per books.** $420,000 - $95,000 + $35,000 = $360,000.\n5. **Ignore the DRD.** It comes after Schedule M-1, so it is not in the $420,000.\n6. **Check.** $360,000 + $95,000 - $35,000 = $420,000.\n\nNet income per books is $360,000. On the exam, sort each item into addition or subtraction first, then solve the equation for the missing amount.",
+      "followups": [
+        "What if taxable income were given after the DRD?",
+        "How would a net capital loss enter this reconciliation?",
+        "What would advance rent received add to the schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01223.mcq-explain-choices": 1,
+    "MCQ-REG-01223.mcq-concept": 1,
+    "MCQ-REG-01223.mcq-steps": 1
+  }
+}

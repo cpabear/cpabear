@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01854",
+  "hash": "5838786c5800",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01854.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to obtain updated representations dated March 17, the report date. The report is dated when the accountant has sufficient appropriate review evidence, and the representations must be dated as of the report date, so when the evidence date moves, both dates move together.\n\n**Rely on the March 10 letter.** The letter does cover all the periods in the report, which is one requirement. The other is that it be dated as of the report date. A March 10 letter leaves a week, the week spent on the lawsuit, that management's representations do not cover.\n\n**Date the review report March 10.** This reverses the logic. The report cannot be dated before the accountant has sufficient appropriate review evidence for the conclusion, and on March 10 the lawsuit question was still open. The report date sets the letter's date, not the other way around.\n\n**Obtain updated representations dated March 17.** This is the answer. Birch & Burrow had the evidence it needed on March 17, so the report is dated March 17, and management updates its representations to that date.\n\n**Obtain a new letter dated March 24.** March 24 is when the report reaches the bank. Releasing a report later does not change its date, and the representations follow the report date, not the delivery date.\n\n| Event | Date |\n|---|---|\n| Original letter signed | March 10, Year 3 |\n| Lawsuit question resolved; evidence sufficient | March 17, Year 3 |\n| Report date and updated representations | March 17, Year 3 |\n| Report reaches the bank | March 24, Year 3 |",
+      "followups": [
+        "Does the letter cover both years in comparative statements?",
+        "What if management refuses to update its representations?",
+        "Is a compilation report dated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01854.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a review report is dated and how the representation letter's date follows it.\n\nThe idea: the report date tells readers how far the accountant's work reaches, and management's written representations must reach just as far. If the accountant keeps working past the planned date, both dates move later together.\n\nThe rule: the review report is dated no earlier than the date on which the accountant has obtained sufficient appropriate review evidence for the conclusion, including evidence that the statements and notes have been prepared and that management has asserted its responsibility for them. AR-C 90 requires written representations covering all the statements and periods in the report, dated as of the date of the review report. When the work runs past the planned date, the report date moves later and management updates its representations to the new date. Releasing the report later changes nothing.\n\nApplied to Polar: the planned date was March 10, and management signed its letter that day. But the lawsuit question stayed open until March 17, Year 3, when Birch & Burrow had sufficient evidence. The report is dated March 17, so management updates its representations to March 17. The report's arrival at the bank on March 24 does not affect either date.\n\nThe chapter works through a similar timeline for Polar in [Dating the Review Report](/aud/attestation-and-review-engagements/sample-accountant-reports#dating-the-review-report).",
+      "followups": [
+        "Why must the representations match the report date?",
+        "Does the representation letter cover every period reported on?",
+        "What date goes on a compilation report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01854.mcq-explain-choices": 1,
+    "MCQ-AUD-01854.mcq-concept": 1
+  }
+}

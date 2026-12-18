@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01290",
+  "hash": "44a9ffb713bf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01290.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the partner who sat on Bear Co.'s board until April, Year 2. The DOL's rules look at three periods, the engagement, the opinion date, and the period covered by the financial statements, and they reach the plan sponsor as well as the plan.\n\n**Left the board in October, Year 1.** The plan's statements cover Year 2, and the firm's first engagement began in February, Year 3. Board service that ended in Year 1 falls in none of the three periods, so it does not impair independence.\n\n**Sat on the board until April, Year 2.** This is the answer. A member of the firm may not be connected with the plan or the plan sponsor as a promoter, underwriter, investment adviser, voting trustee, director, officer, or employee during any of the periods. Every partner is a member of the firm, and this partner was a director of the sponsor for part of Year 2, the period covered. Leaving the board before the engagement began does not help.\n\n**Immaterial mutual fund holding.** The DOL bars any direct financial interest but only a material indirect financial interest. Stock held through a mutual fund is indirect, and it is immaterial to her, so it does not impair independence.\n\n**The firm also audits Bear Co.** The DOL's rules expressly allow the firm to be engaged by the plan sponsor for other professional services, and an audit of the sponsor is one. The mistake is treating every relationship with the sponsor as a problem.\n\n| Item | Within the DOL's periods or limits? | Impairs? |\n|---|---|---|\n| Director until October, Year 1 | Before all three periods | No |\n| Director until April, Year 2 | During the period covered | Yes |\n| Immaterial indirect interest | Only material indirect interests are barred | No |\n| Audit of the sponsor | Expressly allowed | No |",
+      "followups": [
+        "Does keeping the plan's books impair DOL independence?",
+        "Who counts as a member of the firm under the DOL?",
+        "How does the new auditor exception for sponsor stock work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01290.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the Department of Labor's independence rules for audits of employee benefit plans subject to ERISA. The plan's financial statements are filed with the DOL, and the DOL sets rules stricter than the AICPA Code in three ways: they apply during the period covered by the financial statements, not only during the engagement and at the opinion date; they reach the plan sponsor as well as the plan; and they prohibit maintaining the plan's financial records.\n\nThe rule: an accountant is not independent of a plan if, during the engagement, at the opinion date, or during the period covered by the financial statements, the accountant, the firm, or a member of the firm:\n\n- had or was committed to acquire a direct financial interest, or a material indirect financial interest, in the plan or the plan sponsor;\n- was connected with the plan or sponsor as a promoter, underwriter, investment adviser, voting trustee, director, officer, or employee; or\n- maintained the plan's financial records.\n\nThe firm may still be engaged by the sponsor for other professional services.\n\nApplied to Bear Co.'s plan: the period covered is Year 2. A partner who sat on the sponsor's board until April, Year 2, was a director of the sponsor during that period, so the firm is not independent, even though the partner left before the engagement began. Board service that ended in Year 1, an immaterial indirect holding through a mutual fund, and the firm's audit of Bear Co. itself are all allowed.\n\nThe chapter's section on [Department of Labor (ERISA Plan Audits)](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#department-of-labor-erisa-plan-audits) lists the relationships the DOL expressly allows.",
+      "followups": [
+        "Can an actuary at the firm serve the plan?",
+        "May a former sponsor employee work on the plan audit?",
+        "Is serving as the plan's voting trustee allowed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01290.mcq-explain-choices": 1,
+    "MCQ-AUD-01290.mcq-concept": 1
+  }
+}

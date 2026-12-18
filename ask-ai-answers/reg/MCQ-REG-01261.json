@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01261",
+  "hash": "1ef39691e734",
+  "answers": [
+    {
+      "id": "MCQ-REG-01261.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an LLC with Riley and Pat as its members. It is the only form listed that gives both owners limited liability and pass-through taxation with no election.\n\n**A general partnership.** A general partnership is taxed as a partnership by default, so its income and losses pass through. But its general partners are personally liable for its debts, so it fails the first goal.\n\n**A limited partnership with Riley as its general partner.** Pat, as a limited partner, would be protected, but Riley, as the general partner, would be personally liable for the venture's debts. The goal is protection for both.\n\n**A corporation formed under state law.** A corporation protects both owners, but it is taxed as a C corporation unless it files Form 2553 for S status. That is an election, which Riley and Pat want to avoid, and without it the income is taxed at the entity level.\n\n**An LLC with Riley and Pat as its members.** This is the answer. Members generally are not personally liable for an LLC's debts, and a domestic LLC with two members and no election is taxed as a partnership, so its income and losses pass through to Riley's and Pat's returns. It also keeps the option to elect corporate or S corporation status later.\n\nThat pairing of limited liability with tax flexibility is why LLCs are common for real estate ventures, professional practices, and other closely held businesses.",
+      "followups": [
+        "What if Riley were the LLC's only member?",
+        "Could the LLC elect S corporation status later?",
+        "Why do some investors prefer corporations to LLCs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01261.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why LLCs are so widely used. An LLC is a legal form, created under state law, that takes a strength from each of the older forms.\n\nThe idea: a corporation protects its owners from the business's debts, and a partnership passes its income and losses through to its owners. Owners of the older forms usually had to give up one of these, or make an election, to get the other. An LLC gives both at once.\n\nThe rule: an LLC's members generally are not personally liable for its debts. For tax, a domestic LLC with no election is a partnership if it has two or more members and a disregarded entity if it has one, so pass-through treatment is the default. The LLC can still elect corporate or S corporation status later. General partners, by contrast, are personally liable, and a corporation is a C corporation unless it elects S status.\n\nApplied here: Riley and Pat want protection for both of them and pass-through treatment without any election. A general partnership and a limited partnership leave at least one owner personally liable, and a corporation needs Form 2553 to pass its income through. A two-member LLC meets both goals by default.\n\nSee [Why LLCs are popular](/reg/taxation-of-entities/limited-liability-company#why-llcs-are-popular).",
+      "followups": [
+        "What are the main drawbacks of an LLC?",
+        "Which return would Riley and Pat's LLC file?",
+        "Which LLCs cannot elect S corporation status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01261.mcq-explain-choices": 1,
+    "MCQ-REG-01261.mcq-concept": 1
+  }
+}

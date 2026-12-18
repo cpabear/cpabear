@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01260",
+  "hash": "0169785b2d78",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01260.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. An agreement that fails the five contract criteria produces no revenue while it is open: cash received is a liability until the criteria are met, or until the cash is nonrefundable and the entity's obligations have ended.\n\n**$0.** This keeps the $60,000 deposit as a liability at year-end. That was right on March 1, when collection was not probable. But on December 15 the parties terminated the agreement, Panda keeps the deposit, and it owes the customer nothing more. Nonrefundable consideration plus ended obligations turns the liability into revenue.\n\n**$60,000.** This is the answer. The deposit is the only consideration Panda received, it is nonrefundable, and the termination ended Panda's obligations, so the whole deposit becomes revenue in Year 1.\n\n**$90,000.** This borrows the rule for an obligation satisfied over time whose progress cannot be reasonably measured, where revenue equals the costs incurred. That rule works inside a valid contract. Panda's agreement never met the collectibility criterion, so revenue is limited to the nonrefundable cash it received.\n\n**$400,000.** This recognizes the stated price as if the agreement were a normal contract and Panda had performed. It never was a contract under ASC 606, Panda delivered nothing, and it received only $60,000.\n\n| Date | Event | Effect |\n|---|---|---|\n| March 1 | Deposit received, collection not probable | $60,000 liability |\n| December 15 | Agreement terminated, deposit kept | $60,000 revenue |",
+      "followups": [
+        "What if the customer could still demand the deposit back?",
+        "How should Panda account for the $90,000 of costs?",
+        "What happens if collectibility later becomes probable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01260.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when an agreement fails Step 1. Revenue recognition starts only with a contract that meets all five criteria: approval and commitment, identifiable rights, identifiable payment terms, commercial substance, and probable collection of substantially all of the consideration. When an agreement fails any of them, the seller has no contract to recognize revenue under, so any cash it receives is a liability.\n\nThe rule also says when that liability becomes revenue. Either the criteria are later met, and the seller applies the normal model from then on, or the consideration received is nonrefundable and the seller's obligations have ended, for example because the contract has been terminated, or because the seller has transferred everything it promised and collected substantially all of the consideration.\n\nFor Panda, collection was not probable at inception, so the $60,000 deposit went to a liability on March 1. Nothing changed that until December 15, when the parties terminated the agreement. At that point the deposit was nonrefundable and Panda had no further obligation, so Panda recognizes the $60,000 as revenue in Year 1. The $400,000 stated price never becomes revenue, and the $90,000 of costs does not measure revenue.\n\nThe rule is in [Step 1: Identify the Contract](/far/special-topics-and-transactions/revenue-recognition#step-1-identify-the-contract).",
+      "followups": [
+        "Which of the five contract criteria is most often tested?",
+        "Can an oral agreement meet the contract criteria?",
+        "What does commercial substance mean for a contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01260.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the agreement against Step 1.** Collection of substantially all of the $400,000 is not probable, so the agreement is not a contract under ASC 606.\n2. **Record the cash received.** The $60,000 deposit on March 1 is a liability, not revenue.\n3. **Check whether the liability can become revenue.** On December 15 the agreement was terminated, the deposit is nonrefundable, and Panda has no further obligation. Both conditions are met.\n4. **Recognize the deposit.** Revenue for Year 1 = $60,000, the cash Panda keeps.\n5. **Set aside the distractors.** The $400,000 stated price was never collectible, and the $90,000 of costs does not measure revenue here.\n\nRevenue is $60,000. On the exam, when collectibility fails, track only the cash received and ask whether it is nonrefundable with nothing left to do.",
+      "followups": [
+        "What if Panda had delivered the equipment before the termination?",
+        "Would the deposit be revenue if the agreement were still active?",
+        "How is the deposit shown before the termination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01260.mcq-explain-choices": 1,
+    "MCQ-FAR-01260.mcq-concept": 1,
+    "MCQ-FAR-01260.mcq-steps": 1
+  }
+}

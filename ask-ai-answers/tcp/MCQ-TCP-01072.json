@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01072",
+  "hash": "4152c1540c7c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01072.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $400,000. Section 351 covers a transfer to an existing corporation whenever the transferors own at least 80% of the stock immediately afterward, and Alex alone owns exactly 80%.\n\n**$0; $400,000.** This is the answer. Panda has 100 + 400 = 500 shares afterward, and Alex owns 400 of them, 80%. Exactly 80% is enough, so he recognizes none of his $600,000 realized gain, and his stock takes the land's $400,000 basis.\n\n**$0; $1,000,000.** No gain is right, but stock received in a §351 exchange takes the basis of the property transferred, $400,000. An FMV basis would let the $600,000 deferred gain escape tax when Alex later sells.\n\n**$600,000; $400,000.** This mixes the two treatments. If the exchange were taxable, Alex would take a $1,000,000 FMV basis in the stock; if it qualifies, as it does, he recognizes no gain. Taxed gain and a carried-over basis do not go together.\n\n**$600,000; $1,000,000.** This is the result of a taxable exchange, which follows from assuming a newcomer to an existing corporation needs the old shareholder to join in. Kim's 100 shares do not count toward control because she transfers nothing, but Alex does not need them: his 400 shares are 80% on their own.\n\nThe trap in this area usually runs the other way. Had Alex received 300 shares, 75% of the 400 outstanding, he would have lacked control, and only a transfer by Kim of property worth at least 10% of her existing stock, $25,000 here, would have brought her into the control group.",
+      "followups": [
+        "What if Alex received only 300 shares?",
+        "How does the 10% guideline for existing shareholders work?",
+        "What is Panda's basis in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01072.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how §351 applies when property goes to a corporation that already exists.\n\nThe idea: §351 is not limited to new corporations. It applies whenever property is transferred for stock and the transferors, as a group, control the corporation immediately afterward. The catch is that shareholders who do not transfer property in the same exchange are not in the group, so their shares do not help a newcomer.\n\nThe rule:\n\n- Control is at least 80% of the voting power and 80% of the shares of each other class of stock, held by the transferors immediately after the exchange. Exactly 80% is enough.\n- Existing shares count only if their owner is a transferor in the same exchange, and a token transfer does not count: under the IRS's ruling guidelines, the property must be worth at least 10% of the stock the shareholder already owns.\n- In a qualifying exchange with no boot, no gain is recognized, the stock takes the basis of the property, and the corporation takes the same basis.\n\nApplied to Alex: Kim transfers nothing, so Alex must have control alone. He receives 400 of the 500 shares outstanding afterward, exactly 80%. His $600,000 realized gain is deferred, his stock basis is $400,000, and Panda's basis in the land is $400,000.\n\nSee [Transfers to an Existing Corporation](/tcp/entity-tax-planning/formation-and-liquidation#transfers-to-an-existing-corporation).",
+      "followups": [
+        "Why don't Kim's existing shares count toward control?",
+        "How much would Kim need to transfer to join?",
+        "Does a partnership have a similar control test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01072.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the shares afterward.** 100 old shares + 400 new shares = 500.\n2. **Identify the transferors.** Only Alex transfers property, so Kim's 100 shares do not count.\n3. **Test control.** 400 / 500 = 80%, which meets the 80% test.\n4. **Compute realized gain.** $1,000,000 - $400,000 = $600,000.\n5. **Recognized gain.** No boot, so $0 under §351.\n6. **Stock basis.** Land basis $400,000 - $0 boot + $0 gain = $400,000.\n\nThe answer is $0; $400,000. On the exam, measure control against the shares outstanding after the exchange, and count only shares held by transferors.",
+      "followups": [
+        "What if Panda also paid Alex $50,000 of cash?",
+        "Would 399 shares change the result?",
+        "What is Panda's basis in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01072.mcq-explain-choices": 1,
+    "MCQ-TCP-01072.mcq-concept": 1,
+    "MCQ-TCP-01072.mcq-steps": 1
+  }
+}

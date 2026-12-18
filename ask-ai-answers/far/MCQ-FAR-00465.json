@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00465",
+  "hash": "5dcf3d9ef2d5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00465.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. A dividend is liquidating to the extent it exceeds retained earnings, and that part is charged to paid-in capital, usually APIC.\n\n**$0.** This charges the whole dividend to retained earnings, leaving a $110,000 deficit. Only $250,000 of retained earnings is available to distribute; the rest of the dividend returns the stockholders' own investment.\n\n**$110,000.** This is the answer. Shares outstanding are 330,000 - 30,000 = 300,000, so the dividend is 300,000 × $1.20 = $360,000. Retained earnings absorbs $250,000, and the excess, $360,000 - $250,000 = $110,000, is a liquidating dividend charged to APIC.\n\n**$146,000.** This pays the dividend on all 330,000 issued shares: 330,000 × $1.20 = $396,000, less $250,000 = $146,000. Treasury shares are not outstanding and receive no dividends, so the dividend is $360,000.\n\n**$360,000.** This charges the whole dividend to APIC. A dividend is liquidating only to the extent it exceeds retained earnings (unless the board declares it as a return of capital), so the first $250,000 distributes earnings.\n\nThe $800,000 APIC balance only shows that APIC can absorb the excess; it does not change the amount.\n\n```journal\nDec 20, Year 2\nDr. Retained Earnings[e] 250,000\nDr. Additional Paid-in Capital[e] 110,000\nCr. Dividends Payable[l] 360,000\n```",
+      "followups": [
+        "Does a liquidating dividend reduce total equity by less?",
+        "How do mining companies end up paying liquidating dividends?",
+        "Why must Kodiak tell stockholders the liquidating portion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00465.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests liquidating dividends: dividends that return part of the stockholders' investment instead of distributing earnings.\n\nThe idea: retained earnings is the pool of profits the company has kept. A dividend paid out of that pool is a share of profits. Once the pool is empty, anything more the company pays is the stockholders' own capital coming back to them.\n\nThe rule: most dividends are charged to retained earnings. A dividend is **liquidating** to the extent it exceeds retained earnings, or when the board declares it as a return of capital, and the liquidating part is charged to paid-in capital, usually APIC. Because stockholders could mistake a return of capital for a share of profits, the company tells them how much of each dividend is liquidating.\n\nFor Kodiak:\n\n| Item | Amount |\n|---|---:|\n| Dividend: 300,000 outstanding shares × $1.20 | $360,000 |\n| Charged to retained earnings (all of it) | (250,000) |\n| **Liquidating dividend, charged to APIC** | **$110,000** |\n\nEither way, total stockholders' equity falls by the full $360,000, and dividends payable of $360,000 is a current liability from the declaration date. The split only decides which component of equity absorbs the dividend. See [Liquidating Dividends](/far/equity/stockholders-equity#liquidating-dividends).",
+      "followups": [
+        "Can a board declare a liquidating dividend with retained earnings available?",
+        "How are treasury shares treated when computing dividends?",
+        "What is the depletion part of a mining company's dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00465.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the shares outstanding.** 330,000 issued - 30,000 in treasury = 300,000.\n2. **Compute the dividend.** 300,000 × $1.20 = $360,000.\n3. **Charge retained earnings first.** Its whole $250,000 balance absorbs the first part.\n4. **Charge the excess to APIC.** $360,000 - $250,000 = $110,000, the liquidating dividend.\n5. **Record the liability.** Dividends Payable of $360,000 on December 20, Year 2.\n\nKodiak debits APIC for $110,000.\n\nOn the exam, compute the dividend on shares outstanding before comparing it with retained earnings. Using shares issued inflates both the dividend and the liquidating part.",
+      "followups": [
+        "What if retained earnings had been $400,000?",
+        "How much does total stockholders' equity fall here?",
+        "What entry does Kodiak make on January 15, Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00465.mcq-explain-choices": 1,
+    "MCQ-FAR-00465.mcq-concept": 1,
+    "MCQ-FAR-00465.mcq-steps": 1
+  }
+}

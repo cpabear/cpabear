@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00923",
+  "hash": "6c7c44fc4611",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00923.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Disability benefits are taxable only to the extent they come from premiums the employer paid and excluded from the employee's income. Sam paid tax on every dollar of premium, his own 20% with after-tax dollars and Panda's 80% as taxable wages, so none of the benefits is taxable.\n\n**$0.** This is the answer. Because Panda reported its share of the premiums as Sam's taxable wages, those premiums count as paid by Sam with after-tax dollars. All of the premiums were then after-tax, so all $30,000 of benefits is tax-free.\n\n**$6,000.** This taxes the 20% share Sam paid himself, $30,000 × 20%, and excludes Panda's share. That is the reverse of the rule: after-tax premiums are the ones that make benefits tax-free.\n\n**$24,000.** This taxes the 80% share that comes from Panda's premiums, $30,000 × 80%. That would be right without the election, but Panda reported its premiums as Sam's wages, so they were not excluded from his income.\n\n**$30,000.** This taxes every benefit from an employer's group plan. Who sponsors the plan does not matter; what matters is who paid the premiums and whether they were paid with after-tax dollars.\n\nThe election is the planning choice the chapter describes: Sam paid a little more tax each year on Panda's premiums in exchange for tax-free benefits when he became disabled.",
+      "followups": [
+        "What if Sam paid his 20% through a cafeteria plan?",
+        "Can Sam deduct the premiums he paid himself?",
+        "How do own-occupation and any-occupation policies differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00923.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The idea: the tax law lets disability benefits escape tax only once. If the premiums were paid with money that was already taxed, the benefits come out tax-free. If the premiums were paid with money that was never taxed, such as employer premiums excluded from the employee's income, the benefits are taxed when they arrive.\n\nThe rules:\n\n- Benefits are tax-free to the extent they come from premiums the insured paid with after-tax dollars.\n- Benefits are taxable to the extent they come from premiums the employer paid and excluded from the employee's income.\n- When both paid, the benefits are split in proportion to the premiums each paid. Premiums paid through a cafeteria plan with pretax salary count as paid by the employer.\n- Having the employer report its premiums as taxable wages turns them into after-tax premiums.\n\nApplied to Sam: his 20% was after-tax, and Panda's 80% was reported as his wages every year, so all of the premiums were after-tax. All $30,000 of benefits is tax-free. A coworker who did not make the election would include 80% of the same benefits, or $24,000.\n\nSee [Disability Insurance](/tcp/personal-financial-planning#disability-insurance).",
+      "followups": [
+        "Are premiums on a personal disability policy deductible?",
+        "Why does own-occupation coverage cost more?",
+        "How are life insurance death benefits taxed by comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00923.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List who paid the premiums.** Sam paid 20% with after-tax dollars. Panda paid 80%.\n2. **Check whether Panda's share was excluded.** Sam elected to have it reported as taxable wages, so it was taxed to him and counts as paid with after-tax dollars.\n3. **Find the after-tax share.** 20% + 80% = 100%.\n4. **Find the taxable share.** 100% - 100% = 0%, and $30,000 × 0% = $0.\n5. **Compare without the election.** $30,000 × 80% = $24,000 would have been taxable.\n\nThe answer is $0. On the exam, sort the premiums into after-tax (paid by the employee or taxed to the employee) and excluded (paid by the employer or with pretax salary), then tax the benefits in the excluded share's proportion.",
+      "followups": [
+        "What if Panda paid 100% and Sam made no election?",
+        "What if Sam paid his 20% with pretax salary?",
+        "What if the benefits were $40,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00923.mcq-explain-choices": 1,
+    "MCQ-TCP-00923.mcq-concept": 1,
+    "MCQ-TCP-00923.mcq-steps": 1
+  }
+}

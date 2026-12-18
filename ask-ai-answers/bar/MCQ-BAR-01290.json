@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01290",
+  "hash": "b006cce0f1fd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01290.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. With no beginning work in process, each cost per equivalent unit is that cost divided by the units completed plus the work in ending inventory, and each unit transferred out carries the full cost per equivalent unit.\n\n**$110,400.** This divides all $138,000 by the 10,000 physical units ($13.80 each) and charges each of the 8,000 finished units that amount. It treats the partly converted units in process as if they held as much work as finished units. They have all their materials but only 40% of their conversion, so they carry less cost, and the finished units carry more.\n\n**$120,000.** This is the answer. Materials: $50,000 ÷ 10,000 = $5.00. Conversion: $88,000 ÷ 8,800 = $10.00. Transferred out: 8,000 × $15.00 = $120,000.\n\n**$130,000.** This divides materials cost by only the 8,000 finished units, $50,000 ÷ 8,000 = $6.25, as if materials were added at the end of the process. Dyeing adds materials at the start, so the 2,000 units in process have all of theirs: 10,000 equivalent units of materials. With $6.25 + $10.00 = $16.25, the 8,000 units come to $130,000.\n\n**$138,000.** This transfers out every cost incurred in April. The 2,000 units still in process hold $18,000: (2,000 × $5.00) + (800 × $10.00).\n\n| Equivalent units | Materials | Conversion |\n|---|---:|---:|\n| Completed | 8,000 | 8,000 |\n| Ending work in process | 2,000 | 800 |\n| Total | 10,000 | 8,800 |\n| Cost | $50,000 | $88,000 |\n| Per equivalent unit | $5.00 | $10.00 |",
+      "followups": [
+        "Would FIFO give a different answer in this first month?",
+        "How does the Sewing Department treat this $120,000?",
+        "What if materials were added at the end of the process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01290.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests equivalent units of production, the core of process costing.\n\nIn process costing, costs are gathered by department, not by job, and spread over the units the department worked on. The difficulty is that some units are only partly done at month-end. Equivalent units handle them: the number of whole units the work done would have completed. Because materials and conversion are often added at different points, equivalent units are counted for each separately.\n\nThe rules: equivalent units = units completed + (ending work in process units × percent complete for that input), and cost per equivalent unit = cost ÷ equivalent units. With no beginning inventory, weighted average and FIFO give the same result.\n\nFor Moon Bear's new Dyeing Department:\n\n- Materials go in at the start, so all 10,000 units have them: $50,000 ÷ 10,000 = $5.00\n- Conversion: 8,000 + (2,000 × 40%) = 8,800 equivalent units, and $88,000 ÷ 8,800 = $10.00\n- Transferred out: 8,000 × $15.00 = $120,000\n- Ending work in process: (2,000 × $5.00) + (800 × $10.00) = $18,000\n\nThe $120,000 moves to the Sewing Department's Work in Process account, where it becomes transferred-in cost.\n\nSee [Process Costing](/bar/business-analysis-historical/costing-methods#process-costing) for equivalent units and [The Production Cost Report](/bar/business-analysis-historical/costing-methods#the-production-cost-report) for the five steps.",
+      "followups": [
+        "Why does each department keep its own Work in Process account?",
+        "How are equivalent units counted when beginning inventory exists?",
+        "What kinds of businesses use process costing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01290.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the physical units.** 10,000 started: 8,000 completed and 2,000 in ending work in process.\n2. **Equivalent units of materials.** Added at the start: 8,000 + 2,000 = 10,000.\n3. **Equivalent units of conversion.** 8,000 + (2,000 × 40%) = 8,800.\n4. **Cost per equivalent unit.** Materials: $50,000 ÷ 10,000 = $5.00. Conversion: $88,000 ÷ 8,800 = $10.00. Total: $15.00.\n5. **Cost transferred out.** 8,000 × $15.00 = $120,000.\n6. **Check.** Ending work in process: (2,000 × $5.00) + (800 × $10.00) = $18,000, and $120,000 + $18,000 = $138,000.\n\nDyeing transfers $120,000 to Sewing. On the exam, finish with the check: transferred out plus ending work in process must equal the costs to account for.",
+      "followups": [
+        "What journal entry records the transfer to Sewing?",
+        "What would ending work in process be at 60% complete?",
+        "How would beginning inventory next month change the work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01290.mcq-explain-choices": 1,
+    "MCQ-BAR-01290.mcq-concept": 1,
+    "MCQ-BAR-01290.mcq-steps": 1
+  }
+}

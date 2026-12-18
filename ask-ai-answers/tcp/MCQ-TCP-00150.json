@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00150",
+  "hash": "78fcca0b4083",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00150.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Pat, who puts $5,000 in a trust that pays her niece in 10 years. A gift of a future interest requires Form 709, whatever its size.\n\n**Pat, $5,000 in a trust that pays her niece in 10 years.** This is the answer. The niece cannot use or enjoy the property for 10 years, and no one has a right to withdraw contributions, so the gift is a future interest. A future interest gets no annual exclusion, so the full $5,000 is a taxable gift, and any gift of a future interest requires a return.\n\n**Alex, $18,000 of stock to his nephew.** This treats any sizable gift as reportable. Stock given outright is a present interest, and $18,000 is within the $19,000 annual exclusion, so Alex has no taxable gift and no return to file.\n\n**Dana, $60,000 of tuition paid directly to the college.** This treats the tuition as a gift over the annual exclusion. Tuition paid directly to an educational institution is not a gift at all, so it neither uses the exclusion nor requires a return. Had Dana written the check to her son instead, it would have been an ordinary gift, and $60,000 would have required a return.\n\n**Sam, $300,000 of cash to his wife.** This applies the over-the-exclusion test to a spouse. The test looks at gifts to any one donee other than a U.S. citizen spouse, and the unlimited marital deduction covers Sam's gift, however large.\n\nThe three filing triggers are gifts to any one donee (other than a U.S. citizen spouse) above the annual exclusion, any future interest, and an election to split gifts. Only Pat meets one of them.",
+      "followups": [
+        "What if Pat's trust gave the niece a withdrawal right?",
+        "Would Sam file if his wife were not a citizen?",
+        "Can Pat extend the deadline for her Form 709?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00150.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a donor must file a gift tax return, Form 709. The return tracks gifts that use part of the lifetime exclusion or that need an election, so it is not required for gifts that are fully excluded or are not gifts at all.\n\nA donor files Form 709 for any year in which:\n\n1. gifts to any one donee, other than a U.S. citizen spouse, exceed the annual exclusion ($19,000 for 2026);\n2. the donor gives any future interest, however small; or\n3. the donor and spouse elect to split gifts.\n\n| Donor | Transfer | Filing trigger |\n|---|---|---|\n| Pat | $5,000 to a trust that pays in 10 years | Yes: a future interest |\n| Alex | $18,000 of stock outright | No: a present interest within $19,000 |\n| Dana | $60,000 of tuition paid to the college | No: not a gift at all |\n| Sam | $300,000 to his U.S. citizen wife | No: a citizen spouse is outside the test |\n\nThe future-interest trigger is what makes Pat's small gift reportable. The annual exclusion is available only for a present interest, the right to use, possess, or enjoy the property now. Pat's niece waits 10 years, so none of the $5,000 is excluded, and all of it is a taxable gift. Pat must file, even though her gift is far smaller than the other three. See [What Is a Gift](/tcp/gift-taxation/#what-is-a-gift).",
+      "followups": [
+        "Does Pat owe gift tax on the $5,000 or just report it?",
+        "How does a Crummey power make a trust gift a present interest?",
+        "When is Pat's Form 709 due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00150.mcq-explain-choices": 1,
+    "MCQ-TCP-00150.mcq-concept": 1,
+    "MCQ-TCP-00150.mcq-remember": 1
+  }
+}

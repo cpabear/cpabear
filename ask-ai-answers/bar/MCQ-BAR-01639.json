@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01639",
+  "hash": "7cfbf8b9a343",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01639.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is its status as a major customer, the amount, and the segment, but not its name. When one external customer provides 10% or more of revenue, the company discloses that fact, the revenue from that customer, and the segment or segments reporting it, but it need not identify the customer.\n\nKodiak provides $9,000,000 ÷ $60,000,000 = 15% of Panda's revenue, so it is a major customer.\n\n**Status and segment, but not the amount or name.** This drops the amount. The revenue from each major customer is required, here $9,000,000, so readers can gauge how much depends on that customer. Only the name may be left out.\n\n**Status, amount, and segment, but not the name.** This is the answer. Panda discloses that a single customer provided 15% of revenue, the $9,000,000, and that the Frozen Foods segment reports it. It need not say the customer is Kodiak.\n\n**Status, amount, and name, but not the segment.** This reverses what is required and what is optional. The segment reporting the revenue must be disclosed; the customer's name need not be.\n\n**Status, amount, segment, and name.** This adds the name as a requirement. Panda may name Kodiak if it chooses, but ASC 280 does not require it.\n\n| Item | Required? |\n|---|---|\n| That Kodiak is a major customer | Yes |\n| Revenue from Kodiak, $9,000,000 | Yes |\n| Segment reporting it, Frozen Foods | Yes |\n| Kodiak's name | No |",
+      "followups": [
+        "How are customers under common control counted?",
+        "Is the federal government one customer or many?",
+        "What other entity-wide disclosures are required?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01639.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the major customer disclosure, one of the entity-wide disclosures in ASC 280. A company that depends heavily on one customer carries a concentration risk, so investors are told about it, while the company may keep the customer's name private.\n\nThe rule: if revenue from a single external customer is 10% or more of total revenue, the company discloses:\n\n- that fact,\n- the total revenue from each such customer, and\n- the segment or segments reporting the revenue.\n\nIt does not have to name the customer. A group of entities under common control counts as one customer, and so does each government: the federal government, a state government, a local government, or a foreign government.\n\nPanda's revenue was $60,000,000, so the threshold is $6,000,000. Kodiak provided $9,000,000, or 15%, all through Frozen Foods. No other customer provided more than $2,000,000. Panda therefore discloses that it has one major customer, the $9,000,000 of revenue from it, and that Frozen Foods reports that revenue. It may leave Kodiak's name out.\n\nThe other entity-wide disclosures are revenue by product or service and revenue and long-lived assets by geographic area, domestic and foreign.\n\nSee [The Full Set of Disclosures](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#the-full-set-of-disclosures).",
+      "followups": [
+        "What reconciliations must the segment note include?",
+        "Which items are disclosed when in the CODM's measure?",
+        "Would Kodiak's subsidiaries count as separate customers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01639.mcq-explain-choices": 1,
+    "MCQ-BAR-01639.mcq-concept": 1
+  }
+}

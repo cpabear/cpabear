@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01502",
+  "hash": "8bf18d229449",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01502.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is December 20, Year 1, when Panda accepts the scanner. Goods delivered for a trial, when the customer is not committed to pay until it decides to keep them, transfer control when the customer accepts them or when the trial period ends without a rejection.\n\n**December 1, Year 1, when Bear ships.** Shipment would transfer control in an ordinary sale, but not here. Until Panda decides to keep the scanner, it has no obligation to pay, so it has not bought anything. Recognizing revenue on shipment treats a trial as a sale.\n\n**December 20, Year 1, when Panda accepts.** Panda's written notice that it will keep the scanner is its acceptance. From that day Panda controls the scanner and Bear has a right to the $80,000, so Bear recognizes the revenue on December 20, in Year 1.\n\n**January 15, Year 2, when the trial ends.** The end of the trial is the fallback date for a customer that keeps the goods without saying yes or no: if Panda had never responded, control would have passed when the 45 days ran out. Panda accepted earlier, so the end of the trial no longer matters.\n\n**January 30, Year 2, when Panda pays.** Revenue follows the transfer of control, not the receipt of cash. Once Panda accepted the scanner, Bear's right to payment was established, and the payment only settles the receivable.\n\nThe December 31 invoice is also a distraction. Billing records a receivable, but it does not decide when revenue is earned.",
+      "followups": [
+        "What if Panda never responded before January 15?",
+        "How does an objective acceptance clause differ from a trial?",
+        "What if acceptance depended on tests Bear cannot perform?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01502.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when control passes for goods shipped on a trial or evaluation basis.\n\nThe idea: revenue follows control, and a customer that can send goods back without owing anything has not yet bought them. Having the goods in its building is not enough. The sale happens when the customer commits.\n\nThe rule: goods delivered for a trial or evaluation, when the customer is not committed to pay until it decides to keep them, are not sold on shipment. Control passes when the customer accepts the goods or when the trial period ends without a rejection. This follows the same idea as acceptance clauses generally: when the seller cannot tell, without waiting for the customer, that the sale is complete, the customer does not obtain control until it accepts.\n\nApplied to Bear: Panda received the scanner on December 1 but owed nothing unless it decided to keep it. On December 20, Panda told Bear in writing that it would keep it. That acceptance came before the trial's January 15 end, so control passed on December 20, and Bear recognizes the $80,000 of revenue in Year 1. The invoice on December 31 and the payment on January 30 settle the receivable but do not move the revenue date.\n\nThe chapter covers trials alongside other acceptance terms in [Customer Acceptance Clauses](/bar/technical-accounting-assets-and-revenue/revenue-recognition#customer-acceptance-clauses).",
+      "followups": [
+        "When is customer acceptance only a formality?",
+        "What if the trial ended with no response from Panda?",
+        "Which other indicators show that control has passed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01502.mcq-explain-choices": 1,
+    "MCQ-BAR-01502.mcq-concept": 1
+  }
+}

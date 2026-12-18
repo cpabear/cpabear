@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01075",
+  "hash": "6933597bf2aa",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01075.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. Level 1 is the narrowest level: an unadjusted quoted price, in an active market, for the identical asset. Only the Grizzly shares meet all three parts.\n\n**$150,000.** This is the answer. The Grizzly shares are listed on a national exchange, an active market, and valued at the unadjusted closing price for the identical shares.\n\n**$190,000.** This adds the thinly traded shares: $150,000 + $40,000. The price is a quote for identical shares, but the market is not active, so the input is observable but not Level 1. It belongs in Level 2, among the other observable inputs.\n\n**$280,000.** This adds every investment valued with a quoted price: $150,000 + $40,000 + $90,000. A quoted price for similar bonds is the textbook Level 2 input, because the bonds being valued are not the ones quoted.\n\n**$345,000.** This adds the held-to-maturity Treasury bonds' $195,000 fair value to the Grizzly shares. Their price would qualify as Level 1, but the bonds are carried at amortized cost, so they are not in the table of items measured at fair value on a recurring basis. As a public business entity, Polar discloses their fair value separately.\n\n| Investment | Level | Amount |\n|---|---|---:|\n| Grizzly shares | 1 | $150,000 |\n| Thinly traded shares | 2 | 40,000 |\n| Corporate bonds | 2 | 90,000 |\n| Private company shares | 3 | 60,000 |\n| Total in the table | | $340,000 |",
+      "followups": [
+        "What extra disclosures do the private company shares require?",
+        "Could the thinly traded shares ever move to Level 1?",
+        "How does Polar present the Treasury bonds' fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01075.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the fair value hierarchy in the disclosure table. The idea: readers can trust a fair value more when it comes straight from an active market, so the notes sort each measurement by the quality of its inputs.\n\nThe rule, under ASC 820: Level 1 inputs are unadjusted quoted prices in active markets for identical items. Level 2 inputs are other observable inputs, such as quoted prices for similar items, quotes from markets that are not active, or yield curves. Level 3 inputs are unobservable and rest on the entity's own assumptions. The table covers items measured at fair value; instruments carried at amortized cost are not in it, though a public business entity discloses their fair values separately.\n\nApplied to Polar: the exchange-listed Grizzly shares are Level 1, $150,000. The thinly traded shares fail the active-market test, and the corporate bonds are priced from similar bonds, so both are Level 2, $130,000 in all. The private company shares rest on Polar's own forecasts, so they are Level 3, $60,000. The held-to-maturity Treasury bonds stay out of the table even though their price is a Level 1 input. So the Level 1 column shows $150,000.\n\nSee [Fair Value Measurements](/far/financial-statement-presentation/notes-to-financial-statements#fair-value-measurements) and [Fair Value Disclosed for Instruments at Amortized Cost](/far/financial-statement-presentation/notes-to-financial-statements#fair-value-disclosed-for-instruments-at-amortized-cost).",
+      "followups": [
+        "Must a private company disclose the Treasury bonds' fair value?",
+        "What is a Level 3 rollforward?",
+        "Why do Level 3 measurements need the most disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01075.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Screen for items in the table.** Only items measured at fair value on a recurring basis belong. The held-to-maturity bonds are at amortized cost, so set aside their $195,000.\n2. **Test each remaining item for Level 1.** Ask three questions: quoted price? Identical asset? Active market?\n   - Grizzly shares: yes to all three, so Level 1.\n   - Thinly traded shares: the market is not active, so Level 2.\n   - Corporate bonds: quoted, but for similar bonds, so Level 2.\n   - Private company shares: Polar's own forecasts, so Level 3.\n3. **Add the Level 1 items.** $150,000.\n4. **Cross-check the table.** Level 2 is $40,000 + $90,000 = $130,000, Level 3 is $60,000, and the total is $340,000.\n\nThe answer is $150,000. On the exam, run every item through the three-part Level 1 test before adding.",
+      "followups": [
+        "What if the Grizzly price had to be adjusted?",
+        "Where are transfers between levels disclosed?",
+        "What if Polar were a private company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01075.mcq-explain-choices": 1,
+    "MCQ-FAR-01075.mcq-concept": 1,
+    "MCQ-FAR-01075.mcq-steps": 1
+  }
+}

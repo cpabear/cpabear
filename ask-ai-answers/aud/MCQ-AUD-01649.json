@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01649",
+  "hash": "4c61846fbd84",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01649.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reading Kodiak's contracts and its bank confirmation. A guarantee that no lawyer worked on is a contingent liability that only procedures aimed at the entity's agreements and its bank's records are likely to reach.\n\n**Letters of audit inquiry.** The letters go to lawyers the entity consulted and ask about matters they handled. No lawyer worked on the guarantee, so no response would mention it. The letter is the auditor's primary means of corroborating legal matters, but it cannot find something that never reached a lawyer.\n\n**Legal expense invoices.** Examining invoices is how the auditor finds a law firm that management left off its list, and the invoice descriptions often name the matters. A guarantee arranged without a lawyer produces no invoice, so this procedure would come up empty.\n\n**Inquiring about pending lawsuits.** Inquiry of management is part of the work, but a question framed around lawsuits will not bring out a guarantee, which is not a lawsuit, and the answer still comes from the same management that left the guarantee out. This is why inquiries should be framed broadly.\n\n**Contracts and the bank confirmation.** This is the answer. Reading contracts, loan agreements, and correspondence turns up guarantees, penalties, and indemnifications, and a bank confirmation may report guarantees and other contingent liabilities. Kodiak signed the guarantee with its own bank, so the agreement and the bank's confirmation are both places it may appear.\n\nThe affiliate being current on its payments does not change the search. It bears on how Kodiak accounts for and discloses the guarantee once the auditor finds it.",
+      "followups": [
+        "Which procedure finds a law firm missing from management's list?",
+        "Why should inquiries of management be framed broadly?",
+        "Does a remote guarantee still need disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01649.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why the auditor combines several procedures to detect legal matters and contingent liabilities, and which procedure reaches which kind of matter.\n\nThe idea: management may not volunteer unfavorable matters, and some exposures never pass through a lawyer's office. So the auditor does not rely on one source. It combines procedures that reach the same matters from different directions.\n\nThe procedures:\n\n- Inquire of management, including in-house counsel, framing the questions broadly.\n- Obtain management's description and evaluation of each matter, with a representation that the list is complete.\n- Read minutes of the board and its committees.\n- Examine legal expense accounts and lawyers' invoices.\n- Read contracts, loan agreements, and correspondence with regulators and taxing authorities, and review bank confirmations, which may report guarantees and other contingent liabilities.\n\nApplied to Kodiak: the guarantee involved no lawyer, so the inquiry letter and the legal invoices cannot reach it, and management has not mentioned it. The guarantee lives in the agreement Kodiak signed with its bank, so reading Kodiak's contracts and its bank confirmation is the procedure most likely to bring it out.\n\nSee [Procedures to Detect Litigation](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#procedures-to-detect-litigation).",
+      "followups": [
+        "What should the auditor look for in board minutes?",
+        "What does management's list of legal matters include?",
+        "How would a tax dispute without a lawyer be found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01649.mcq-explain-choices": 1,
+    "MCQ-AUD-01649.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00438",
+  "hash": "d733cae621b3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00438.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36. At full capacity, every unit of the order replaces a regular sale, so the minimum price is the incremental cost per unit plus the contribution margin lost per unit: $20 + $16 = $36.\n\n**$20.** This is the variable cost the order adds, $24 - $4 commission = $20. That would be the right minimum with idle capacity. At full capacity, each unit also gives up a regular sale's contribution margin of $40 - $24 = $16.\n\n**$24.** This makes two mistakes. It includes the $4 commission, which the order does not incur, and it leaves out the contribution margin lost on the displaced regular sales.\n\n**$36.** This is the answer. At $36 the order earns $36 - $20 = $16 a unit, exactly the margin each displaced regular sale would have earned, so operating income is unchanged.\n\n**$40.** This adds the $4 commission back to the order's cost: $20 + $4 + $16 = $40. The commission is paid only on regular sales. It is already deducted in the $16 regular margin, and the order itself does not incur it, so it does not belong in the order's cost.\n\nThe $8 of fixed overhead is there to distract. Grizzly incurs it whether or not it accepts the order, so it is irrelevant.",
+      "followups": [
+        "What if Grizzly had idle capacity for the order?",
+        "Why is the commission subtracted for regular sales only?",
+        "What if only half the order displaced regular sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00438.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests special order pricing when the plant is already full.\n\nThe idea: at full capacity, a special order does not use spare resources. Every unit it takes is a unit that would have gone to a regular customer at the regular price. The margin lost on those regular sales is a real cost of the order, an opportunity cost, even though it never appears in the accounting records.\n\nThe rule: minimum price per unit = incremental cost per unit + contribution margin lost per unit.\n\n| | Idle capacity | Full capacity (this question) |\n|---|---:|---:|\n| Incremental cost per unit ($24 - $4 commission) | $20 | $20 |\n| Contribution margin lost per unit ($40 - $24) | $0 | $16 |\n| Minimum price per unit | $20 | $36 |\n\nThe commission enters in two different ways. The order does not pay it, so it is left out of the order's $20 cost. A regular sale does pay it, so it is deducted in the regular sale's $16 margin.\n\nAt $36, the 8,000-unit order earns 8,000 × ($36 - $20) = $128,000, exactly the 8,000 × $16 = $128,000 lost on the displaced sales. Any lower price would cost Grizzly income, which is why $36 is the answer. The $8 of fixed overhead does not change either way. See [Special Orders and Capacity](/bar/business-analysis-prospective/economic-and-market-influences#special-orders-and-capacity).",
+      "followups": [
+        "How did the chapter's Bear Co. example turn out at capacity?",
+        "Is lost contribution margin an opportunity cost?",
+        "Would the order make sense at $34?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00438.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check capacity.** Grizzly is at full capacity, and each order unit replaces a regular sale.\n2. **Find the order's own variable cost.** $24 - $4 commission = $20.\n3. **Find the margin lost per displaced sale.** $40 - $24 = $16.\n4. **Add them.** $20 + $16 = $36.\n5. **Set aside fixed overhead.** The $8 a unit is incurred either way.\n6. **Check the totals.** The order earns 8,000 × ($36 - $20) = $128,000, and the lost regular sales would have earned 8,000 × $16 = $128,000. Operating income is unchanged.\n\nThe answer is $36.\n\nOn the exam, watch for a cost like the commission that the regular sale carries but the order does not. Leave it out of the order's cost, but keep it in the regular margin.",
+      "followups": [
+        "What if the order still paid the $4 commission?",
+        "What is the total effect at a $38 price?",
+        "How would idle capacity change each step?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00438.mcq-explain-choices": 1,
+    "MCQ-BAR-00438.mcq-concept": 1,
+    "MCQ-BAR-00438.mcq-steps": 1
+  }
+}

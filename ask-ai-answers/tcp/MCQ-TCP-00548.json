@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00548",
+  "hash": "0a54f897cdde",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00548.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $69,300. Gross profit is $800,000 - $200,000 = $600,000, a 75% gross profit percentage. On the installment method, Kodiak recognizes only 75% × $160,000 = $120,000 in 2026, so $330,000 of the expiring carryforward goes unused and the later $480,000 of gain is fully taxed. Electing out puts all $600,000 in 2026, where the carryforward shelters $450,000. The saving is 21% × $330,000 = $69,300.\n\n**$0.** This assumes the total gain, and so the total tax, is the same either way. That would hold if nothing changed between years. Here the carryforward expires after 2026, so gain recognized later has nothing to offset it.\n\n**$69,300.** This is the answer. Installment method: 21% × $480,000 = $100,800 on the later gain. Electing out: 21% × ($600,000 - $450,000) = $31,500. $100,800 - $31,500 = $69,300.\n\n**$94,500.** This values the whole carryforward: 21% × $450,000. Even on the installment method, Kodiak uses $120,000 of it against the 2026 gain, so electing out adds only the $330,000 that would otherwise expire.\n\n**$100,800.** This is the tax on the $480,000 of gain the installment method defers past 2026. Electing out does not shelter all of it: $150,000 of the gain is still taxed in 2026.",
+      "followups": [
+        "How does Kodiak elect out of the installment method?",
+        "What does electing out cost Kodiak in timing?",
+        "Does the installment method apply to sales of inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00548.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a seller should give up the installment method's deferral.\n\nIn plain English, the installment method spreads a gain over the years the cash comes in. That deferral is usually worth keeping, but not when the seller has something in the year of sale that could absorb the gain and will be gone later, such as a capital loss carryforward about to expire, or a tax rate about to rise.\n\nThe rules:\n\n- On the installment method (§453), the gain recognized each year is the payments received times the gross profit percentage (gross profit ÷ contract price).\n- The seller can elect out by reporting the whole gain on a timely filed return for the year of sale.\n- A corporation's capital loss carryforward offsets only capital gains and expires after 5 years.\n\n| Kodiak | Installment method | Elect out |\n|---|---:|---:|\n| 2026 gain | $120,000 | $600,000 |\n| Carryforward used in 2026 | 120,000 | 450,000 |\n| Carryforward expiring | 330,000 | 0 |\n| Gain taxed, 2026 and later | 480,000 | 150,000 |\n| Tax at 21% | $100,800 | $31,500 |\n\nElecting out saves $100,800 - $31,500 = $69,300, the tax on the $330,000 of gain the expiring carryforward can now absorb. Kodiak pays its remaining tax sooner, a cost the question sets aside by ignoring the time value of money. See [Installment Sales](/tcp/entity-tax-planning/tax-planning-for-c-corporations#installment-sales).",
+      "followups": [
+        "When is the installment method unavailable?",
+        "Should a seller elect out when rates will fall?",
+        "What is the deadline to elect out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00548.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute gross profit and the percentage.** $800,000 - $200,000 = $600,000; $600,000 ÷ $800,000 = 75%.\n2. **Installment method, 2026.** 75% × $160,000 = $120,000 of gain, fully offset by the carryforward. $450,000 - $120,000 = $330,000 of the carryforward expires.\n3. **Installment method, later years.** $600,000 - $120,000 = $480,000 of gain with nothing to offset it: 21% × $480,000 = $100,800.\n4. **Elect out.** All $600,000 in 2026; the carryforward offsets $450,000, leaving $150,000: 21% × $150,000 = $31,500.\n5. **Compare.** $100,800 - $31,500 = $69,300.\n\nAnswer: $69,300. As a shortcut, the saving is 21% times the carryforward that would otherwise expire: 21% × $330,000.\n\nWhen an expiring carryforward meets an installment sale, compare the total tax under both plans, not just the tax for the year of sale.",
+      "followups": [
+        "How much gain does Kodiak report each year from 2027?",
+        "What if the carryforward were only $100,000?",
+        "What if the rate rose to 28% in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00548.mcq-explain-choices": 1,
+    "MCQ-TCP-00548.mcq-concept": 1,
+    "MCQ-TCP-00548.mcq-steps": 1
+  }
+}

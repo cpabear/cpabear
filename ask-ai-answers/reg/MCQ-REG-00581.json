@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00581",
+  "hash": "03bccbd9af53",
+  "answers": [
+    {
+      "id": "MCQ-REG-00581.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,064. The NIIT is 3.8% of the lesser of net investment income ($28,000) or MAGI above $200,000 ($53,000), and $28,000 × 3.8% = $1,064.\n\n**$1,064.** This is the answer. Net investment income is the corporate bond interest, the dividends, and the passive rental income: $6,000 + $10,000 + $12,000 = $28,000. MAGI of $253,000 exceeds the $200,000 single threshold by $53,000. The tax applies to the smaller amount: $28,000 × 3.8% = $1,064.\n\n**$1,216.** This adds the $4,000 of municipal bond interest: $32,000 × 3.8%. Tax-exempt interest is not net investment income.\n\n**$1,634.** This adds the $15,000 IRA distribution: $43,000 × 3.8%. Distributions from IRAs and qualified retirement plans are excluded from net investment income, although they count in MAGI.\n\n**$2,014.** This applies 3.8% to the full $53,000 of MAGI above the threshold. The tax applies to the lesser of that excess or net investment income.\n\nSelma's wages are not net investment income either, but because they exceed $200,000 they bring the separate 0.9% additional Medicare tax.",
+      "followups": [
+        "What if she materially participated in the rental?",
+        "How much additional Medicare tax does Selma owe?",
+        "Would gain on selling stock count as investment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00581.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as net investment income and how the NIIT's \"lesser of\" rule works.\n\nThe NIIT is a 3.8% tax on the lesser of (1) net investment income or (2) modified AGI above a threshold, $200,000 for a single filer. Some items push MAGI over the threshold without being taxed by the NIIT themselves.\n\n| Selma's item | Net investment income? | In MAGI? |\n|---|---|---|\n| Wages, $210,000 | No | Yes |\n| Corporate bond interest, $6,000 | Yes | Yes |\n| Dividends, $10,000 | Yes | Yes |\n| Municipal bond interest, $4,000 | No (tax-exempt) | No |\n| Traditional IRA distribution, $15,000 | No | Yes |\n| Passive rental income, $12,000 | Yes | Yes |\n\nNet investment income is $6,000 + $10,000 + $12,000 = $28,000. MAGI above the threshold is $253,000 - $200,000 = $53,000. The lesser is $28,000, so the tax is $28,000 × 3.8% = $1,064.\n\nThe two-part test means the NIIT never taxes more than the investment income, and it reaches investment income only to the extent total income is high. See [Net Investment Income Tax (NIIT)](/reg/taxation-of-individuals/other-individual-taxes#net-investment-income-tax-niit).",
+      "followups": [
+        "Are Social Security benefits net investment income?",
+        "What NIIT threshold does a joint return use?",
+        "Which form reports the net investment income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00581.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out net investment income.** Corporate bond interest $6,000, dividends $10,000, and passive rental income $12,000. Leave out the wages, the municipal bond interest, and the IRA distribution.\n2. **Total it.** $6,000 + $10,000 + $12,000 = $28,000.\n3. **Find MAGI above the threshold.** MAGI includes the wages and the IRA distribution even though neither is investment income, and the stem gives it as $253,000: $253,000 - $200,000 = $53,000.\n4. **Take the lesser.** $28,000 is less than $53,000.\n5. **Apply the rate.** $28,000 × 3.8% = $1,064.\n\nOn NIIT questions, compute both amounts before multiplying. A choice built on the larger one is almost always among the options.",
+      "followups": [
+        "What if Selma's MAGI were $220,000?",
+        "What if she had $40,000 of dividends instead?",
+        "Does the NIIT apply to gain on selling a home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00581.mcq-explain-choices": 1,
+    "MCQ-REG-00581.mcq-concept": 1,
+    "MCQ-REG-00581.mcq-steps": 1
+  }
+}

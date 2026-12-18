@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00806",
+  "hash": "ea067a0f4375",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00806.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is its evaluation of how Polar identified and accounted for related parties. For issuers, PCAOB standards require the auditor to communicate to the audit committee its evaluation of the company's identification of, accounting for, and disclosure of related party relationships and transactions.\n\n**An opinion on whether each transaction was at arm's length.** The auditor generally cannot determine that a related party transaction was on arm's-length terms, and no standard asks for such an opinion.\n\n**A list of every related party transaction.** The communication is the auditor's evaluation of how the company identified, accounted for, and disclosed related party matters, not a schedule of every transaction.\n\n**A statement that management disclosed all related parties.** That is management's written representation to the auditor, not a communication from the auditor to the audit committee.\n\n**Its evaluation of how Polar identified and accounted for related parties.** This is the answer. The evaluation is required even when, as here, the auditor found no undisclosed related parties and concluded that the disclosures are appropriate. When there are other significant matters, such as related parties management did not disclose or significant unusual transactions, the auditor communicates those too.",
+      "followups": [
+        "What else must go to the audit committee about related parties?",
+        "Does a nonissuer's auditor communicate related party matters too?",
+        "Who gives the representation about related parties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00806.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the auditor's required communication about related parties to an issuer's audit committee.\n\nThe idea: the audit committee oversees financial reporting, and related parties are an area where management could leave something out. So PCAOB standards require the auditor to tell the committee what it concluded, not only what it found wrong. For issuers, the auditor communicates:\n\n- its evaluation of the company's identification of, accounting for, and disclosure of related party relationships and transactions, and\n- other significant matters, such as related parties management did not disclose and significant unusual transactions.\n\nThe communication runs from the auditor to the committee, which sets it apart from the related party representation, which runs from management to the auditor:\n\n| Item | From | To |\n|---|---|---|\n| Evaluation of identification, accounting, and disclosure | The auditor | The audit committee |\n| Statement that all known related parties were disclosed | Management | The auditor |\n\nPolar's auditor found nothing wrong, but the evaluation is still required, so the auditor communicates its evaluation of how Polar identified, accounted for, and disclosed its related parties. See [Representations and Communications](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#representations-and-communications).",
+      "followups": [
+        "What counts as a significant unusual transaction?",
+        "What if the auditor had found an undisclosed related party?",
+        "Why can't the auditor opine on arm's-length terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00806.mcq-explain-choices": 1,
+    "MCQ-AUD-00806.mcq-concept": 1,
+    "MCQ-AUD-00806.mcq-remember": 1
+  }
+}

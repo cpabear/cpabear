@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00539",
+  "hash": "b0ab3f82ad8f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00539.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($2,000), a $2,000 net capital loss. The car and the sailboat are personal-use property: a gain on personal-use property is a taxable capital gain, but a loss on it is never deductible. The stock is investment property, so its loss is a capital loss. Netting the $3,000 sailboat gain ($15,000 - $12,000) against the $5,000 stock loss ($9,000 - $4,000) gives a $2,000 net loss, and the $18,000 car loss stays out.\n\n**($20,000).** This includes the $18,000 loss on the car: $3,000 - $18,000 - $5,000. Driving to work does not make a car business property, so the car is personal-use property and its loss is nondeductible.\n\n**($5,000).** This leaves out the sailboat gain as well as the car loss, as if personal-use property produced neither gains nor losses. A gain on personal-use property is taxable, so the $3,000 enters the netting.\n\n**($2,000).** This is the answer: $3,000 gain - $5,000 loss.\n\n**$3,000.** This disallows the stock loss along with the car loss. Only losses on personal-use property are nondeductible; stock held as an investment produces a deductible capital loss.\n\nAll three assets were held more than one year, so every item is long-term. The $2,000 net capital loss is within the $3,000 annual limit for a single filer, so Wes deducts all of it against his other income.",
+      "followups": [
+        "What if Wes had used the car only in his business?",
+        "Is a casualty loss on a personal car ever deductible?",
+        "What if the stock loss had been $8,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00539.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rule that losses on personal-use property are never deductible, while gains on it are taxable.\n\nIn plain English, a decline in the value of a car, boat, or home that the owner uses personally is part of the cost of using it, not an investment loss, so it does not reduce taxable income. A gain on the same kind of property, though, is still income.\n\n| Property type | Gain | Loss |\n|---|---|---|\n| Personal use | Taxable (capital gain) | Not deductible |\n| Investment | Taxable (capital gain) | Deductible (capital loss) |\n| Business | Taxable (§1231 or ordinary) | Deductible (§1231 or ordinary) |\n\nSorting Wes's assets:\n\n- **Car**, driven to work and on vacations: personal use. Driving to work does not make it business property, so the $18,000 loss is nondeductible.\n- **Sailboat**, used for weekend recreation: personal use. The $3,000 gain is a taxable capital gain.\n- **Polar Co. stock**: investment. The $5,000 loss is a capital loss.\n\nNetting the two items that count, $3,000 - $5,000, gives a $2,000 net capital loss, which Wes deducts in full because it is within the $3,000 annual limit. A casualty loss on personal-use property is the narrow exception to the no-loss rule, and none is involved here. See [Personal-Use Property](/reg/taxation-of-individuals/loss-limitations#personal-use-property).",
+      "followups": [
+        "What if Wes had sold the sailboat at a loss?",
+        "How would a loss on business equipment be treated?",
+        "What if Wes's net capital loss had been $7,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00539.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each asset.** Car driven to work and on vacations: personal use. Sailboat for weekend recreation: personal use. Polar Co. stock: investment.\n2. **Compute each result.** Car: $10,000 - $28,000 = an $18,000 loss. Sailboat: $15,000 - $12,000 = a $3,000 gain. Stock: $4,000 - $9,000 = a $5,000 loss.\n3. **Drop the nondeductible loss.** The car loss is on personal-use property, so it never enters the netting.\n4. **Keep the personal-use gain.** The sailboat gain is a taxable capital gain.\n5. **Net the long-term items.** All were held more than one year: $3,000 - $5,000 = a $2,000 net capital loss.\n6. **Apply the annual limit.** $2,000 is within the $3,000 limit for a single filer, so Wes deducts all of it.\n\nThe answer is ($2,000).\n\nOn the exam, personal-use property works one way: gains count and losses do not. Sort the assets by use before computing anything.",
+      "followups": [
+        "What if the stock had been held only six months?",
+        "What if the sailboat had sold for $10,000?",
+        "Which personal-use losses can ever be deducted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00539.mcq-explain-choices": 1,
+    "MCQ-REG-00539.mcq-concept": 1,
+    "MCQ-REG-00539.mcq-steps": 1
+  }
+}

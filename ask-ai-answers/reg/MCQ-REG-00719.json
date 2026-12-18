@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00719",
+  "hash": "2d0c9c512df3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00719.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000: Pat's 90% share of the $200,000 nonrecourse mortgage. The recourse loan goes entirely to Bear Co., the general partner.\n\n**$0.** This treats a limited partner as sharing no partnership debt. Limited partners do not share recourse debt they bear no risk on, but they do share nonrecourse debt, which no partner is personally liable for. Pat's share of the mortgage is part of Pat's basis.\n\n**$90,000.** This takes 90% of the $100,000 recourse loan and none of the mortgage, the reverse of the rules. Recourse debt follows the economic risk of loss, which Pat does not bear; nonrecourse debt is shared by profit shares.\n\n**$180,000.** This is the answer. The nonrecourse mortgage is shared in proportion to profit shares: 90% × $200,000 = $180,000. The recourse loan is allocated to the partner who would bear the loss if Kodiak could not pay. Pat is a limited partner and did not guarantee it, so that partner is Bear Co.\n\n**$270,000.** This takes 90% of both liabilities: 90% × ($100,000 + $200,000) = $270,000. Recourse debt is allocated only to partners who bear the economic risk of loss, and Pat bears none on the bank loan.\n\nPat's $180,000 share adds to outside basis, so it can support loss deductions beyond Pat's cash investment, subject to the at-risk and passive activity limits.",
+      "followups": [
+        "What if Pat had guaranteed the bank loan?",
+        "Is Pat's share of the mortgage also at risk?",
+        "What if the bank loan were also nonrecourse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00719.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how partnership liabilities are allocated between general and limited partners for outside basis.\n\nEvery partner's outside basis includes a share of partnership liabilities, but the two kinds of debt are shared differently:\n\n| Kind of debt | Who shares it | Why |\n|---|---|---|\n| Recourse | The partners who bear the economic risk of loss, usually the general partners | A partner is personally liable, so the debt goes to whoever would pay if the partnership could not |\n| Nonrecourse | All partners, including limited partners, generally in proportion to profit shares | No partner bears the risk of loss, so the debt is shared like profits |\n\nApplied to Kodiak:\n\n- **The $100,000 recourse bank loan.** Pat is a limited partner who did not guarantee it, so Pat bears no risk. All of it goes to Bear Co., the general partner.\n- **The $200,000 nonrecourse mortgage.** Kodiak shares it by profit shares, so Pat's share is 90% × $200,000 = $180,000, and Bear Co.'s is $20,000.\n\nSo $180,000 of Kodiak's liabilities is in Pat's outside basis. That share can let Pat deduct losses beyond the cash Pat invested, subject to the at-risk and passive activity limits. That is why the answer is $180,000. See [Basis and liabilities](/reg/taxation-of-entities/limited-partnership#basis-and-liabilities).",
+      "followups": [
+        "Would a paydown of the mortgage reduce Pat's basis?",
+        "Why does nonrecourse debt follow profit shares?",
+        "How does a limited partner's liability differ from a general partner's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00719.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each liability.** The $100,000 bank loan is recourse; the $200,000 mortgage is nonrecourse.\n2. **Allocate the recourse loan.** It goes to the partners who bear the economic risk of loss. Pat is a limited partner and did not guarantee it, so all $100,000 goes to Bear Co. Pat's share is $0.\n3. **Allocate the nonrecourse mortgage.** It is shared by profit shares: Pat's share is 90% × $200,000 = $180,000.\n4. **Add Pat's shares.** $0 + $180,000 = $180,000.\n\n$180,000 of Kodiak's liabilities is included in Pat's outside basis.\n\nOn the exam, for a limited partner ask of each liability, \"Could Pat be made to pay it?\" If not, and someone else could, Pat gets none of it. If no partner could be made to pay, Pat shares it by profit share.",
+      "followups": [
+        "What if Pat's profit share were 60%?",
+        "What is Bear Co.'s total share of the liabilities?",
+        "How does Pat's share affect Pat's loss deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00719.mcq-explain-choices": 1,
+    "MCQ-REG-00719.mcq-concept": 1,
+    "MCQ-REG-00719.mcq-steps": 1
+  }
+}

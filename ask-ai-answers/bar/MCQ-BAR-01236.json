@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01236",
+  "hash": "e0e0db5c2398",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01236.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $53,500. An open purchase order is never a GAAP expenditure, so Year 2 has none. The expenditure comes in Year 3, when the equipment arrives, at the $53,500 invoice amount.\n\n**$0; $52,000.** This gets Year 2 right but records the Year 3 expenditure at the estimate. The encumbrance is reversed at its $52,000 estimated amount, because that is what it was recorded at, but the expenditure is recorded at the actual invoice, $53,500.\n\n**$0; $53,500.** This is the answer. At the end of Year 2, the county closes the encumbrance and reports the $52,000 within fund balance (assigned, for ordinary general fund resources), not as an expenditure. In Year 3 it re-establishes the encumbrance, then reverses it at $52,000 and records the $53,500 expenditure when the equipment arrives.\n\n**$52,000; $1,500.** This treats the open order as a Year 2 expenditure and records only the price difference, $53,500 - $52,000 = $1,500, in Year 3. In the GAAP statements, an encumbrance is never an expenditure, so nothing is charged to Year 2.\n\n**$52,000; $53,500.** This counts the equipment twice: once as a Year 2 expenditure while the order was open, and again when it arrived. Only the Year 3 receipt is an expenditure, and the total across both years should equal what the equipment cost, $53,500.",
+      "followups": [
+        "How is the $52,000 reported at December 31, Year 2?",
+        "What if appropriations did not lapse?",
+        "Would a budgetary schedule ever show a Year 2 expenditure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01236.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to an encumbrance that is open at year-end when appropriations lapse, and when the expenditure is finally recorded.\n\nThe idea: when appropriations lapse, the year's spending authority expires at year-end, including the part set aside for open orders. If the government still wants the goods, it carries the promise into the next year: it closes the encumbrance, shows the amount within fund balance, and records the encumbrance again against the new year's appropriations. The expenditure itself waits until the goods arrive, whichever year that is.\n\nThe rule: an outstanding encumbrance is never an expenditure or a liability in the GAAP statements. The encumbrance is reversed at its estimated amount, and the expenditure is recorded at the actual cost when the goods or services are received.\n\n| When | Entry | Amount |\n|---|---|--:|\n| December 31, Year 2 | Close the encumbrance; show it as assigned fund balance | $52,000 |\n| Year 3, with the new budget | Re-establish the encumbrance; reverse the assignment | 52,000 |\n| February, Year 3 | Reverse the encumbrance at the estimate | 52,000 |\n| February, Year 3 | Record the expenditure at the invoice | 53,500 |\n\nThe Year 3 entries on receipt:\n\n```journal\nFeb, Year 3\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 52,000\nCr. Encumbrances[bud] 52,000\n```\n\n```journal\nFeb, Year 3\nDr. Expenditures[xp] 53,500\nCr. Vouchers Payable[l] 53,500\n```\n\nGAAP expenditures are $0 for Year 2 and $53,500 for Year 3. See [Complete Worked Example](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#complete-worked-example).",
+      "followups": [
+        "What entries re-establish the encumbrance in Year 3?",
+        "Does the $1,500 overrun need its own entry?",
+        "Why does the county reverse the assignment in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01236.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 2: check for a receipt.** The equipment had not arrived by December 31, Year 2. An open order is not an expenditure, so Year 2 GAAP expenditures are $0.\n2. **Year-end, Year 2: handle the open order.** Appropriations lapse, so the county closes the $52,000 encumbrance and reports $52,000 within fund balance.\n3. **Year 3, with the new budget: re-establish.** The county encumbers $52,000 again against the Year 3 appropriations.\n4. **February, Year 3: receive the equipment.** Reverse the encumbrance at its $52,000 estimate, and record the expenditure at the $53,500 invoice.\n5. **Answer in the order asked.** Year 2, then Year 3: $0; $53,500.\n\nOn the exam, the GAAP expenditure always lands in the year the goods arrive, at the invoice amount. Lapsing and re-establishing affect only the budgetary accounts and fund balance classifications.",
+      "followups": [
+        "What if the invoice had been $50,000?",
+        "How much of the Year 3 appropriation does the equipment use?",
+        "What if the equipment had arrived on December 30, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01236.mcq-explain-choices": 1,
+    "MCQ-BAR-01236.mcq-concept": 1,
+    "MCQ-BAR-01236.mcq-steps": 1
+  }
+}

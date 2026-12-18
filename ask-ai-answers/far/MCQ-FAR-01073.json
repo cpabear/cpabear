@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01073",
+  "hash": "b216bf6fbedc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01073.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $440,000. The LIFO reserve is the excess of FIFO cost over LIFO cost, so FIFO inventory is LIFO inventory plus the reserve at the same date.\n\n**$300,000.** This subtracts the reserve: $370,000 - $70,000. The reserve measures how much higher FIFO cost is than LIFO cost, so going from LIFO to FIFO means adding it. Subtracting moves in the wrong direction.\n\n**$390,000.** This adds only the $20,000 increase in the reserve during Year 2 ($70,000 - $50,000). The change in the reserve is what converts cost of goods sold from LIFO to FIFO. Inventory at a point in time is converted with the balance at that date.\n\n**$420,000.** This adds the $50,000 reserve at December 31, Year 1, the prior year-end. Inventory at December 31, Year 2, must be paired with the reserve at December 31, Year 2.\n\n**$440,000.** This is the answer: $370,000 + $70,000. It is what Grizzly's inventory would have been under FIFO, which lets a reader compare Grizzly with FIFO companies.\n\n| Converting to FIFO | Use |\n|---|---|\n| Ending inventory | Add the ending reserve |\n| Beginning inventory | Add the beginning reserve |\n| Cost of goods sold | Subtract the increase in the reserve |\n\nThe $1,300,000 of cost of goods sold is not needed for inventory. On a FIFO basis it would be $1,300,000 - $20,000 = $1,280,000.",
+      "followups": [
+        "What else does the inventory note disclose besides the LIFO reserve?",
+        "Why does a rising reserve lower FIFO cost of goods sold?",
+        "Does a FIFO company ever disclose a LIFO reserve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01073.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the LIFO reserve in the inventory note tells a reader. The idea: LIFO and FIFO companies report different inventory amounts for the same goods, so a LIFO company discloses the gap, and readers use it to put the company on a FIFO footing.\n\nThe rule: the inventory note shows the composition of inventory, the costing method, any write-downs to net realizable value, and, for an entity using LIFO, the LIFO reserve, the difference between inventory at FIFO (or current cost) and at LIFO. FIFO inventory equals LIFO inventory plus the reserve at the same date. Cost of goods sold on FIFO equals LIFO cost of goods sold less the increase in the reserve during the year.\n\nApplied to Grizzly: it reports $370,000 at LIFO, and its reserve at December 31, Year 2, is $70,000, so FIFO inventory would be $370,000 + $70,000 = $440,000. The $50,000 reserve a year earlier belongs with the Year 1 balance sheet, and the $20,000 increase belongs with cost of goods sold: on FIFO, Grizzly's Year 2 cost of goods sold would have been $1,280,000 rather than $1,300,000.\n\nThe [Inventories](/far/financial-statement-presentation/notes-to-financial-statements#inventories) section lists what the inventory note contains.",
+      "followups": [
+        "Would Grizzly's gross profit be higher or lower under FIFO?",
+        "Where does Grizzly name its cost flow method?",
+        "What if the LIFO reserve had decreased during Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01073.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify what the reserve measures.** The LIFO reserve is FIFO cost minus LIFO cost, so FIFO = LIFO + reserve.\n2. **Match the dates.** The question asks for inventory at December 31, Year 2, so use the reserve at December 31, Year 2: $70,000. Set aside the $50,000 reserve at December 31, Year 1.\n3. **Add.** $370,000 + $70,000 = $440,000.\n4. **Set aside the extra fact.** Cost of goods sold of $1,300,000 is not needed. It would matter only for converting cost of goods sold: $1,300,000 - ($70,000 - $50,000) = $1,280,000.\n\nThe answer is $440,000. On the exam, write \"FIFO = LIFO + reserve\" and check that the reserve's date matches the balance you are converting.",
+      "followups": [
+        "Does the inventory note show raw materials and finished goods separately?",
+        "How is a write-down to net realizable value disclosed?",
+        "How would FIFO cost of goods sold be computed here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01073.mcq-explain-choices": 1,
+    "MCQ-FAR-01073.mcq-concept": 1,
+    "MCQ-FAR-01073.mcq-steps": 1
+  }
+}

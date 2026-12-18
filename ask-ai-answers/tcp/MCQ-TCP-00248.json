@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00248",
+  "hash": "4993495d5b94",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00248.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $136,000. The limitation is computed separately for each category. The general category allows $420,000 × $600,000 / $2,000,000 = $126,000 of its $180,000 of tax, and the passive category allows $420,000 × $100,000 / $2,000,000 = $21,000, more than its $10,000 of tax. The credit is $126,000 + $10,000 = $136,000.\n\n**$126,000.** This is the general category credit alone. The passive category has its own limitation of $21,000, and its $10,000 of tax fits under it, so it is credited in full too.\n\n**$136,000.** This is the answer. Each category's credit is the smaller of the tax paid and that category's limitation: $126,000 for general and $10,000 for passive.\n\n**$147,000.** This uses one limitation for all foreign income: $420,000 × $700,000 / $2,000,000 = $147,000. Pooled that way, the passive category's $11,000 of unused room ($21,000 - $10,000) would absorb part of the general category's excess. Because the limitation is computed category by category, low-taxed passive income cannot shelter high-taxed general income.\n\n**$190,000.** This credits all $180,000 + $10,000 of foreign tax paid. The credit in each category cannot exceed the U.S. tax on that category's foreign-source income, so the general category's $54,000 of excess tax is not credited this year.\n\nThe $54,000 excess in the general category carries back 1 year and forward 10 years.",
+      "followups": [
+        "Where can the $54,000 excess credit be used?",
+        "Can excess NCTI-basket credits be carried over?",
+        "Why are passive and general income kept apart?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00248.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the foreign tax credit limitation and why it is computed by category.\n\nA U.S. corporation can credit foreign income taxes against its U.S. tax, but only up to the U.S. tax on its foreign-source income. Without that cap, a high foreign tax would reduce U.S. tax on U.S. income.\n\n$$\\text{FTC limitation} = \\text{U.S. tax before credit} \\times \\frac{\\text{Foreign-source taxable income}}{\\text{Worldwide taxable income}}$$\n\nThe limitation is applied separately to each category (basket) of income, such as general, passive, and NCTI. The baskets stop a corporation from averaging. Passive income such as interest is often lightly taxed abroad, and if it were pooled with heavily taxed business income, its unused limitation would let the corporation credit the excess foreign tax on the business income.\n\n| Category | Limitation | Tax paid | Credit | Excess |\n|---|---:|---:|---:|---:|\n| General | $126,000 | $180,000 | $126,000 | $54,000 |\n| Passive | $21,000 | $10,000 | $10,000 | $0 |\n| Total | | | $136,000 | |\n\nExcess credits carry back 1 year and forward 10, within their own category; NCTI-basket excess cannot be carried at all. See [The Foreign Tax Credit Limitation](/tcp/entity-tax-compliance/c-corporations#the-foreign-tax-credit-limitation).",
+      "followups": [
+        "What if the passive category tax had been $30,000?",
+        "How is foreign-source taxable income figured?",
+        "Is the credit better than deducting the foreign tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00248.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **General category limitation.** $420,000 × $600,000 / $2,000,000 = $126,000.\n2. **General category credit.** The smaller of $180,000 paid and $126,000: $126,000. Excess: $180,000 - $126,000 = $54,000.\n3. **Passive category limitation.** $420,000 × $100,000 / $2,000,000 = $21,000.\n4. **Passive category credit.** The smaller of $10,000 paid and $21,000: $10,000. The $11,000 of unused room cannot be used for general category tax.\n5. **Total credit.** $126,000 + $10,000 = $136,000.\n\nAnswer: $136,000.\n\nA shortcut for the limitation: with tax at a flat 21%, each category's limitation is 21% of its foreign-source taxable income ($420,000 / $2,000,000 = 21%). So general is 21% × $600,000 and passive is 21% × $100,000. Then credit the smaller of tax paid and limitation, category by category.",
+      "followups": [
+        "What if all the foreign income were general category?",
+        "What is Bear Co.'s U.S. tax after the credit?",
+        "Why does the 21% shortcut work here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00248.mcq-explain-choices": 1,
+    "MCQ-TCP-00248.mcq-concept": 1,
+    "MCQ-TCP-00248.mcq-steps": 1
+  }
+}

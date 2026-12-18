@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01369",
+  "hash": "7e4b6f32b2ef",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01369.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a financing inflow. When an NFP converts donated securities to cash nearly immediately, with no limits of its own on selling them, the proceeds are classified as if the donor had given cash, and cash restricted to a building is a financing inflow.\n\n**An operating inflow.** This takes the right first step, treating the proceeds like a gift of cash, but stops short. A cash gift is operating only when it is unrestricted or restricted to current operations. This donor restricted the gift to a new science hall, a long-term purpose.\n\n**An investing inflow.** Proceeds from selling donated securities are investing inflows when the NFP holds them as investments and sells them later. Polar sold the shares two days after receiving them, with no limits of its own on the sale, so the rule for near-immediate sales applies instead.\n\n**A noncash activity.** The gift of the shares itself brought in no cash, but the sale did. The $200,000 is a cash receipt and is reported in the statement, not only in a disclosure of noncash activities.\n\n**A financing inflow.** This is the answer. Treated like a cash gift, the proceeds are a contribution restricted to acquiring a long-lived asset, which is a financing inflow, just as a cash gift for the building would be. That construction began in Year 2 does not change the classification.",
+      "followups": [
+        "How would Polar classify the proceeds if it held the shares?",
+        "How does the indirect method treat this contribution?",
+        "What if the donor had placed no restriction on the shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01369.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the cash flow classification of donated securities that are sold right away.\n\n**The idea.** A donor who gives shares that the NFP sells within days has, in substance, given cash. The statement of cash flows should show the gift the way it would show cash, rather than as a sale of investments the NFP never meant to hold.\n\n**The rule.** If the NFP had no limitations of its own on selling donated securities and converts them to cash nearly immediately after receiving them, the proceeds are classified as if the donor had given cash: an operating inflow, or a financing inflow if the donor restricted the gift to a long-term purpose. If the NFP instead holds the securities as investments and sells them later, the proceeds are an investing inflow. Contributions restricted to acquiring long-lived assets are financing inflows.\n\n**Applied here.** Polar sold the shares two days after receiving them, with no limits of its own, so the $200,000 is treated like a cash gift. The donor restricted that gift to building a science hall, a long-term purpose, so the proceeds are a financing inflow. In an indirect-method reconciliation, Polar subtracts the $200,000 contribution from the change in net assets.\n\nSee [Noncash Contributions and Investment Gains](/far/specialized-reporting/not-for-profit-accounting#noncash-contributions-and-investment-gains).",
+      "followups": [
+        "How are realized gains handled in the reconciliation?",
+        "How is donated equipment shown with the cash flow statement?",
+        "Is a cash gift for an endowment also financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01369.mcq-explain-choices": 1,
+    "MCQ-FAR-01369.mcq-concept": 1,
+    "MCQ-FAR-01369.mcq-remember": 1
+  }
+}

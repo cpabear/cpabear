@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00955",
+  "hash": "895b89c16bf8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00955.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 9. The self-join returns one row for each pair of payments with the same vendor and amount, and the `<` condition lists each pair once.\n\n**5.** This counts repeat payments, three extra for vendor 50 and two extra for vendor 51, the way a `GROUP BY` would show counts of 4 and 3. The self-join lists pairs, and four payments form six pairs, not three.\n\n**7.** This counts each payment that has a match, four for vendor 50 and three for vendor 51. The query returns one row per pair, so a payment appears in as many rows as it has partners.\n\n**9.** This is the answer. Vendor 50's four $700 payments (601, 603, 606, 607) form 6 pairs, and vendor 51's three $1,250 payments (602, 605, 608) form 3: 6 + 3 = 9.\n\n**18.** This lists each pair in both orders, which `p1.PaymentID <> p2.PaymentID` would do. The `<` condition keeps only the order with the smaller ID first, so (601, 603) appears but (603, 601) does not.\n\n| Vendor | Payments | Pairs |\n|---|---|---:|\n| 50 | 601, 603, 606, 607 | 6 |\n| 51 | 602, 605, 608 | 3 |\n| 52 | 604 | 0 |\n\nPayment 604 shares the $700 amount with vendor 50 but not the vendor, so the join condition rules it out. A quick way to count the pairs among n matching payments is n × (n - 1) ÷ 2: 4 × 3 ÷ 2 = 6, and 3 × 2 ÷ 2 = 3.",
+      "followups": [
+        "Why do auditors add a date condition to the self-join?",
+        "Does the self-join need any string cleaning?",
+        "Why does the less-than condition list each pair once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00955.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the self-join, the way to find payments that are merely alike rather than identical on every grouping column.\n\nThe idea: join the Payments table to itself, give each copy its own alias (p1 and p2), and compare one payment with another. The join condition decides what alike means, here the same vendor and the same amount, under any invoice number. That is why the self-join catches a duplicate keyed with a different invoice number, which grouping would miss.\n\nThe rule sits in the third condition, `p1.PaymentID < p2.PaymentID`. It does two jobs: it stops a payment from matching itself, which every payment otherwise would, and it lists each pair once. Writing `<>` instead does the first job but not the second, so every pair appears twice. Pairs must be counted with care, too: three matching payments make three pairs, not two.\n\nApplied to Grizzly's table, vendor 50 has four $700 payments, which form six pairs: 601 with 603, 606, and 607; 603 with 606 and 607; and 606 with 607. Vendor 51 has three $1,250 payments, which form three pairs. Vendor 52's lone $700 payment matches nothing, since the vendor must agree. The result has 9 rows.\n\nThe price of the self-join is noise: steady amounts are often a recurring fee, so auditors usually add a condition on payment dates to keep only pairs paid close together. See [Near Duplicates with a Self-Join](/isc/data-management/sql-joins-and-query-review#near-duplicates-with-a-self-join).",
+      "followups": [
+        "How does a self-join differ from GROUP BY duplicates?",
+        "Why does a monthly fee create false positives?",
+        "Can a self-join compare payment dates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00955.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Group the payments by vendor and amount.** Vendor 50 at $700: 601, 603, 606, 607. Vendor 51 at $1,250: 602, 605, 608. Vendor 52 at $700: 604.\n2. **Count the pairs in each group.** Four payments: 4 × 3 ÷ 2 = 6. Three payments: 3 × 2 ÷ 2 = 3. One payment: 0.\n3. **Apply the `<` condition.** It lists each pair once and blocks self-matches, so nothing doubles.\n4. **Add.** 6 + 3 + 0 = 9.\n\nThe answer is 9. On the exam, count pairs, not payments, and check whether the condition is `<` (each pair once) or `<>` (each pair twice).",
+      "followups": [
+        "How many rows with a not-equal condition instead?",
+        "What if payment 604 were to vendor 50?",
+        "How many pairs would five matching payments form?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00955.mcq-explain-choices": 1,
+    "MCQ-ISC-00955.mcq-concept": 1,
+    "MCQ-ISC-00955.mcq-steps": 1
+  }
+}

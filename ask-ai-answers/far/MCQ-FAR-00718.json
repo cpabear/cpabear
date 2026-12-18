@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00718",
+  "hash": "02f566e3d232",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00718.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000: $500,000 + $40,000 - $70,000 + $10,000 - $25,000 - $5,000.\n\n**$450,000.** This is the answer. Starting from the $500,000 change in net assets, add depreciation ($40,000) and the realized loss ($10,000), and subtract the unrealized gains ($70,000), the donated equipment ($25,000), and the decrease in payables ($5,000).\n\n**$460,000.** This adds the $5,000 decrease in accounts payable instead of subtracting it: $450,000 + $5,000 + $5,000. Paying down payables means Bruin paid more cash than the expenses it recorded, so a decrease is subtracted.\n\n**$475,000.** This leaves the donated equipment in: $450,000 + $25,000. The gift raised the change in net assets as contribution revenue but brought in no cash, so the reconciliation subtracts it, and the gift is disclosed as a noncash investing and financing activity.\n\n**$520,000.** This leaves the unrealized gains in: $450,000 + $70,000. They raised the change in net assets but brought in no cash, so they are subtracted.\n\nThe realized loss is the item most often missed. Bruin reports the full $150,000 of sale proceeds as an investing inflow. The $10,000 loss reduced the change in net assets but used no operating cash, so it is added back. The $150,000 itself is not part of the operating computation.",
+      "followups": [
+        "Why is a realized loss added back rather than subtracted?",
+        "How is the donated equipment disclosed?",
+        "What if Bruin had sold donated securities right away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00718.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the indirect method removes items that changed net assets without moving operating cash. The change in total net assets includes everything in the statement of activities, but some of it is not operating cash.\n\n| Item | Why it is adjusted | Direction |\n|---|---|---|\n| Depreciation | Noncash expense | Add |\n| Unrealized gains | Value change, no cash | Subtract |\n| Realized loss on sale | Full proceeds go to investing | Add |\n| Donated equipment | Contribution revenue, no cash | Subtract |\n| Decrease in payables | Cash paid exceeds expense | Subtract |\n\nThe realized loss needs the most care. When Bruin sold investments for $150,000, the whole $150,000 went to investing activities. The loss reduced the change in net assets, but no operating cash went out, so it is added back. That keeps the sale's whole effect in investing, just as subtracting a realized gain keeps the gain from being counted twice.\n\nDonated equipment works like an unrealized gain. It is contribution revenue in the statement of activities, but no cash came in, so it is subtracted and disclosed as a noncash investing and financing activity.\n\nFor Bruin: $500,000 + $40,000 - $70,000 + $10,000 - $25,000 - $5,000 = $450,000. No contributions were restricted to long-term purposes, so nothing moves to financing. See [Noncash Contributions and Investment Gains](/far/specialized-reporting/not-for-profit-accounting#noncash-contributions-and-investment-gains).",
+      "followups": [
+        "What if the investments had been sold at a gain?",
+        "Would a cash gift be subtracted the same way?",
+        "Where are gains and losses shown in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00718.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the change in total net assets.** $500,000.\n2. **Add back depreciation.** It used no cash: $500,000 + $40,000 = $540,000.\n3. **Subtract the unrealized gains.** They raised net assets with no cash: $540,000 - $70,000 = $470,000.\n4. **Add back the realized loss.** The full $150,000 of proceeds is an investing inflow, so the loss comes out of operating: $470,000 + $10,000 = $480,000.\n5. **Subtract the donated equipment.** It is contribution revenue with no cash: $480,000 - $25,000 = $455,000.\n6. **Subtract the decrease in payables.** Paying down payables used cash beyond the expenses recorded: $455,000 - $5,000 = $450,000.\n7. **Check for long-term restricted gifts.** There are none, so nothing moves to financing.\n\nNet cash provided by operating activities is $450,000.\n\nOn the exam, treat gains and losses the way you would for a business: subtract gains and add back losses, whether realized or unrealized.",
+      "followups": [
+        "Where does the $150,000 sale appear in the statement?",
+        "What if payables had increased by $5,000 instead?",
+        "What if the equipment had been donated as cash instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00718.mcq-explain-choices": 1,
+    "MCQ-FAR-00718.mcq-concept": 1,
+    "MCQ-FAR-00718.mcq-steps": 1
+  }
+}

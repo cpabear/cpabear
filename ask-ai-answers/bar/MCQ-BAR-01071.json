@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01071",
+  "hash": "1d824f57cf9c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01071.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000. Unrestricted net position is the residual: total net position of $18,000,000, less net investment in capital assets of $15,000,000 and restricted net position of $1,500,000.\n\n**($100,000).** This subtracts the $800,000 of deferred outflows instead of adding them, which makes total net position $18,000,000 - $1,600,000 = $16,400,000, and the residual $16,400,000 - $15,000,000 - $1,500,000 = ($100,000). Deferred outflows of resources increase net position, as assets do.\n\n**$1,500,000.** This is the answer. Total net position is $40,000,000 + $1,500,000 + $6,000,000 + $800,000 - $25,000,000 - $2,000,000 - $3,000,000 - $300,000 = $18,000,000. Net investment in capital assets is $40,000,000 - $25,000,000 = $15,000,000, since all the bond proceeds are spent. The restricted cash, with no liabilities payable from it, is $1,500,000 of restricted net position. Then $18,000,000 - $15,000,000 - $1,500,000 = $1,500,000.\n\n**$1,800,000.** This leaves out the $300,000 of deferred inflows, which makes total net position $18,300,000 and the residual $18,300,000 - $16,500,000 = $1,800,000. Deferred inflows of resources reduce net position, as liabilities do.\n\n**$3,000,000.** This includes the cash the bond covenant restricts: $18,000,000 - $15,000,000 = $3,000,000. A constraint imposed by creditors makes that $1,500,000 restricted net position, so it must come out before the residual.\n\nThe $3,000,000 net pension liability, with no related asset, is what keeps unrestricted net position small.",
+      "followups": [
+        "Why are the pension deferrals not part of net investment?",
+        "What if some current liabilities were payable from the restricted cash?",
+        "Could the utility's unrestricted net position be negative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01071.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how unrestricted net position is computed, here for an enterprise fund, which reports net position the same way as the government-wide statements.\n\nThe idea: unrestricted net position is whatever is left after the two named components take their share. It is not built up from a list of items. Instead, total net position comes first, then the two components with definitions, and the remainder is unrestricted.\n\nThe rule:\n\n$$\\text{Unrestricted Net Position} = \\text{Total Net Position} - \\text{NICA} - \\text{Restricted Net Position}$$\n\nCompute in that order: total, then net investment in capital assets, then restricted, then unrestricted as the residual, and the three always sum to the total.\n\n| Component | Computation | Amount |\n|---|---|--:|\n| Total net position | $48,300,000 of assets and deferred outflows - $30,300,000 of liabilities and deferred inflows | $18,000,000 |\n| Net investment in capital assets | $40,000,000 - $25,000,000 of revenue bonds | 15,000,000 |\n| Restricted | Covenant-restricted cash, nothing payable from it | 1,500,000 |\n| Unrestricted | The residual | 1,500,000 |\n\nThe pension items, the net pension liability and the deferrals related to pensions, have no capital asset or restricted asset to sit against, so they land in unrestricted net position. Those long-term liabilities with no related asset are the usual reason unrestricted net position is small or negative. See [Unrestricted Net Position](/bar/governmental-transactions-and-items/net-position-and-components#unrestricted-net-position).",
+      "followups": [
+        "Why is unrestricted net position often negative for governments?",
+        "Does a negative unrestricted balance mean financial trouble?",
+        "How would unspent bond proceeds change the components?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01071.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute total net position.** Assets plus deferred outflows: $40,000,000 + $1,500,000 + $6,000,000 + $800,000 = $48,300,000. Liabilities plus deferred inflows: $25,000,000 + $2,000,000 + $3,000,000 + $300,000 = $30,300,000. Total: $48,300,000 - $30,300,000 = $18,000,000.\n2. **Compute net investment in capital assets.** All bond proceeds are spent, so the whole $25,000,000 is capital-related: $40,000,000 - $25,000,000 = $15,000,000.\n3. **Compute restricted net position.** The covenant-restricted cash is $1,500,000, and no liabilities are payable from it: $1,500,000.\n4. **Take the residual.** $18,000,000 - $15,000,000 - $1,500,000 = $1,500,000.\n5. **Check.** $15,000,000 + $1,500,000 + $1,500,000 = $18,000,000.\n\nThe answer is $1,500,000.\n\nOn the exam, always find total net position first. Trying to build unrestricted net position directly from the items is where deferrals get missed.",
+      "followups": [
+        "What if accrued interest were payable from the restricted cash?",
+        "How would a deferred loss on refunding change step 2?",
+        "Do the pension deferrals belong in any named component?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01071.mcq-explain-choices": 1,
+    "MCQ-BAR-01071.mcq-concept": 1,
+    "MCQ-BAR-01071.mcq-steps": 1
+  }
+}

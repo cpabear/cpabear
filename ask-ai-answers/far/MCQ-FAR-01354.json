@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01354",
+  "hash": "96b452f0a554",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01354.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $340,000. The fair value of a nonfinancial asset assumes its highest and best use by market participants, and that use may be in combination with other assets.\n\n**$220,000.** This is the carrying amount, which comes from Grizzly's historical cost less its depreciation. Fair value is a current, market-based exit price, so book value plays no part.\n\n**$260,000.** This is what the machine would bring on its own from a used-equipment dealer. Highest and best use can be use on its own or in combination with other assets, and market participants that have or can get the complementary equipment would pay more.\n\n**$340,000.** This is the answer. Using the machine in a production line is physically possible, legally permissible, and financially feasible, and it gives the highest price market participants would pay.\n\n**$400,000.** This is the value to Grizzly alone, from a patented process no one else can use. Fair value is market-based, not entity-specific, so a value that only Grizzly could get is left out.\n\n| Value | Source | Fair value? |\n|---|---|---|\n| $220,000 | Grizzly's books | No |\n| $260,000 | Market participants, on its own | No, a lower use |\n| $340,000 | Market participants, in combination | Yes |\n| $400,000 | Grizzly only | No, entity-specific |",
+      "followups": [
+        "When is an entity's current use presumed to be best?",
+        "Does highest and best use apply to bonds Grizzly holds?",
+        "What makes a use legally permissible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01354.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests highest and best use, the assumption that the fair value of a nonfinancial asset reflects the most valuable use market participants could make of it.\n\nThe idea: a buyer of a machine, a building, or land pays for what it can do with the asset. If market participants could get more from the asset by using it a particular way, the price reflects that use, whatever the current owner plans.\n\nThe rule: for a nonfinancial asset, fair value assumes the use by market participants that is physically possible, legally permissible, and financially feasible and that produces the highest value. That use may be on its own or in combination with other assets. The entity's current use is presumed to be the highest and best use unless market or other factors suggest a different use would be worth more. The concept does not apply to financial assets or liabilities.\n\nApplied here: the machine is worth $260,000 on its own and $340,000 to market participants who would use it with complementary equipment, so use in combination is the highest and best use, and it is also Grizzly's current use. Fair value is $340,000. The $400,000 depends on a process only Grizzly can use, so it is entity-specific, and the $220,000 carrying amount is historical.\n\nSee [Highest and Best Use](/far/special-topics-and-transactions/fair-value-measurement#highest-and-best-use).",
+      "followups": [
+        "How does highest and best use apply to land?",
+        "What if Grizzly planned to scrap the machine?",
+        "Why isn't an entity-specific value fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01354.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the asset.** A machine is a nonfinancial asset, so highest and best use applies.\n2. **List the market participant uses.** On its own: $260,000. In combination with complementary equipment: $340,000.\n3. **Test each use.** Both are physically possible, legally permissible, and financially feasible.\n4. **Pick the highest.** $340,000 is more than $260,000, so use in combination is the highest and best use.\n5. **Drop entity-specific and historical amounts.** The $400,000 relies on Grizzly's own patented process, and the $220,000 is the carrying amount.\n\nFair value is $340,000. On the exam, cross out any value only the entity could get, then pick the highest value among the permitted market participant uses.",
+      "followups": [
+        "What if no complementary equipment were available to buyers?",
+        "Would the answer change if Grizzly planned to sell it?",
+        "How does the cost approach value a specialized machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01354.mcq-explain-choices": 1,
+    "MCQ-FAR-01354.mcq-concept": 1,
+    "MCQ-FAR-01354.mcq-steps": 1
+  }
+}

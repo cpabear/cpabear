@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00839",
+  "hash": "1837904bf045",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00839.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,500. Home mortgage interest is deductible only on up to $750,000 of acquisition debt, and interest on home equity debt not used to buy, build, or improve the home is not deductible at all.\n\n**$18,750.** This uses the $375,000 limit: $50,000 × $375,000 ÷ $1,000,000 = $18,750. That limit is for married taxpayers filing separately. Morgan files as single, so the limit is $750,000.\n\n**$37,500.** This is the answer. Morgan's acquisition debt averages $1,000,000, above the $750,000 limit, so only $750,000 ÷ $1,000,000 = 75% of its interest is deductible: 75% × $50,000 = $37,500.\n\n**$43,500.** This adds the $6,000 of home equity interest to the $37,500. The home equity loan is secured by the home, but Morgan used it to pay off credit cards, not to buy, build, or improve the home, so its interest gives no deduction.\n\n**$50,000.** This deducts all the interest on the main mortgage, ignoring the limit. Because the debt is above $750,000, part of the interest is not deductible.\n\nThe $9,000 of real property taxes is a separate itemized deduction, under the SALT cap. It does not change the mortgage interest answer. The $750,000 limit is now permanent, so it applies to Morgan's 2022 mortgage in every future year too.",
+      "followups": [
+        "What if the home equity loan paid for a kitchen remodel?",
+        "Are mortgage insurance premiums deductible in 2026?",
+        "How would the SALT cap treat Morgan's property taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00839.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limits on deducting home mortgage interest.\n\nThe idea: the law subsidizes borrowing to buy, build, or improve a home, but only up to a point, and not borrowing against a home for other purposes.\n\nThe rule:\n\n- Interest is deductible on up to $750,000 of acquisition debt ($375,000 for married filing separately), and that limit is permanent.\n- Acquisition debt is debt used to buy, build, or improve the home and secured by it.\n- Interest on home equity debt not used to buy, build, or improve the home is not deductible.\n- Starting in 2026, mortgage insurance premiums again count as deductible interest, phased out above $100,000 of AGI.\n\nWhen acquisition debt exceeds the limit, the deductible interest is the interest paid times the limit divided by the debt.\n\nFor Morgan, the 2022 mortgage averages $1,000,000, so the deductible share is $750,000 ÷ $1,000,000 = 75%, and 75% × $50,000 = $37,500. The $100,000 home equity loan paid off credit cards, so its $6,000 of interest is not deductible. The property taxes go under the SALT cap and do not affect this amount.\n\nSee [Itemized Deductions](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#itemized-deductions).",
+      "followups": [
+        "What is the limit for married couples filing separately?",
+        "Does the 2/37 limit affect mortgage interest deductions?",
+        "How is a home equity loan for an addition treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00839.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the loans.** The 2022 mortgage bought the home, so it is acquisition debt. The home equity loan paid off credit cards, so it is not, and its $6,000 of interest is out.\n2. **Compare acquisition debt with the limit.** The average balance of $1,000,000 exceeds the $750,000 limit for a single filer.\n3. **Find the deductible share.** $750,000 ÷ $1,000,000 = 75%.\n4. **Apply it to the interest.** 75% × $50,000 = $37,500.\n5. **Set aside the property taxes.** The $9,000 is a SALT item, not mortgage interest.\n\nMorgan deducts $37,500 of mortgage interest. On the exam, classify each loan by how the money was used before applying the $750,000 limit.",
+      "followups": [
+        "What if the mortgage balance were $700,000?",
+        "Would the answer change if Morgan were married filing separately?",
+        "Does the SALT cap limit Morgan's property taxes here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00839.mcq-explain-choices": 1,
+    "MCQ-TCP-00839.mcq-concept": 1,
+    "MCQ-TCP-00839.mcq-steps": 1
+  }
+}

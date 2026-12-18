@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01021",
+  "hash": "423ed2b598a5",
+  "answers": [
+    {
+      "id": "MCQ-REG-01021.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,500: the contract price minus the market price at the time and place for tender, plus incidental damages, minus expenses saved.\n\n**$7,500.** This uses the $36 market price in Kodiak's home city: ($40 - $36) × 2,000 = $8,000, plus $500, minus $1,000. The measure uses the market price at the place for tender, and the chairs were to be tendered at Bear's warehouse in Denver.\n\n**$11,500.** This is the answer. ($40 - $34) × 2,000 = $12,000, plus $500 of incidental damages for hauling the chairs back, minus $1,000 of assembly costs Kodiak saved: $12,000 + $500 - $1,000 = $11,500.\n\n**$12,000.** This is the price difference alone. It leaves out both adjustments: the $500 Kodiak spent because of the breach and the $1,000 it saved because of it.\n\n**$12,500.** This adds the $500 of incidental damages but does not subtract the $1,000 of assembly costs Kodiak no longer has to pay. Damages put the seller where performance would have put it, so costs it avoided come out.\n\n| Item | Amount |\n|---|---|\n| Contract price, 2,000 × $40 | $80,000 |\n| Less market value in Denver, 2,000 × $34 | (68,000) |\n| Price difference | $12,000 |\n| Plus incidental damages | 500 |\n| Less expenses saved | (1,000) |\n| Damages | $11,500 |",
+      "followups": [
+        "How would damages change if Kodiak resold the chairs?",
+        "When can a seller recover the full contract price?",
+        "What counts as incidental damages for a seller?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01021.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the seller's damages for nonacceptance, the measure a seller uses when the buyer wrongly refuses the goods and the seller does not resell them.\n\n**The idea.** If the buyer will not take the goods, the seller still has them, so its loss is the gap between what the buyer promised to pay and what the goods are worth on the market where they were to be delivered, adjusted for costs the breach caused and costs it spared.\n\n**The rule.** Damages for nonacceptance are the contract price minus the market price at the time and place of tender, plus incidental damages, minus expenses saved because of the breach. A seller that resells in a commercially reasonable manner may use the resale price instead of the market price.\n\n**Applied here.** Tender was at Bear's warehouse in Denver on June 1, so the $34 Denver price is the market price, not the $36 price in Kodiak's home city. The contract price is 2,000 × $40 = $80,000 and the market value 2,000 × $34 = $68,000, a $12,000 difference. Kodiak spent $500 hauling the chairs back, an incidental cost, and saved $1,000 of assembly. Damages are $12,000 + $500 - $1,000 = $11,500.\n\nSee [Seller's Remedies](/reg/business-law/sales-article-of-the-ucc#sellers-remedies).",
+      "followups": [
+        "What if Kodiak had resold the chairs for $35 each?",
+        "Can a seller stop goods in transit to an insolvent buyer?",
+        "Must Kodiak take steps to reduce its losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01021.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the measure.** Kodiak did not resell and sued for damages for nonacceptance: contract price minus market price at the time and place of tender, plus incidental damages, minus expenses saved.\n2. **Find the right market price.** Tender was at Bear's warehouse in Denver on June 1, so use $34, not the $36 in Kodiak's home city.\n3. **Compute the price difference.** ($40 - $34) × 2,000 = $12,000.\n4. **Add incidental damages.** Hauling the chairs back cost $500: $12,000 + $500 = $12,500.\n5. **Subtract expenses saved.** Kodiak saved $1,000 of assembly: $12,500 - $1,000 = $11,500.\n\nThe answer is $11,500. On the exam, find the place of tender before choosing a market price, and always finish by adding incidental damages and subtracting expenses saved.",
+      "followups": [
+        "What if tender had been at Kodiak's plant?",
+        "How would a resale change the computation?",
+        "Could Kodiak recover the full $80,000 price instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01021.mcq-explain-choices": 1,
+    "MCQ-REG-01021.mcq-concept": 1,
+    "MCQ-REG-01021.mcq-steps": 1
+  }
+}

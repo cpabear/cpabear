@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00698",
+  "hash": "cc889c3fab6b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00698.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $115,000: the $90,000 already computed plus $25,000 of §1245 depreciation recapture, which is ordinary income included in ordinary business income.\n\nFirst the gain. The machine's adjusted basis is $40,000 - $25,000 = $15,000, so the gain is $44,000 - $15,000 = $29,000. Gain up to the $25,000 of depreciation taken is §1245 recapture. The rest, $29,000 - $25,000 = $4,000, is the amount by which the price exceeds the original cost, and it is §1231 gain.\n\n**$90,000.** This separately states the whole $29,000 gain as §1231 gain. The recapture is ordinary income, the reversal of ordinary depreciation deductions, and it belongs in ordinary business income.\n\n**$94,000.** This reverses the two parts: it puts the $4,000 of §1231 gain on page 1 and separately states the $25,000 of recapture. The recapture is the ordinary part; the §1231 part is the one each partner nets on his or her own return.\n\n**$115,000.** This is the answer. $90,000 + $25,000 = $115,000. The $4,000 of §1231 gain is separately stated on Schedule K, because each partner nets it with his or her own §1231 gains and losses.\n\n**$119,000.** This includes the whole gain: $90,000 + $29,000. Only the recapture is ordinary income; the $4,000 above the machine's $40,000 cost is §1231 gain.\n\nThe $3,000 of interest on the business savings account is portfolio income, separately stated, so it belongs in none of the totals.",
+      "followups": [
+        "What if the machine had sold for $10,000?",
+        "Why is recapture ordinary rather than §1231 gain?",
+        "What form does Black Bear use to compute recapture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00698.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partnership splits the gain on a sale of business equipment between ordinary business income and separately stated items.\n\nIn plain English, depreciation deductions reduced ordinary income in earlier years. When the equipment sells for more than its depreciated basis, the part of the gain that just gives back those deductions is taxed as ordinary income, the same way the deductions saved tax. Only gain above the original cost is true appreciation, and it gets §1231 treatment.\n\nFor equipment used in the business more than a year:\n\n| Part of the result | Character | Where it goes |\n|---|---|---|\n| Gain up to the depreciation taken | §1245 recapture, ordinary | Included in ordinary business income |\n| Gain from a price above original cost | §1231 gain | Separately stated on Schedule K |\n| A loss | §1231 loss, no recapture | Separately stated |\n\nThe §1231 part is separately stated because each partner nets it with his or her own §1231 gains and losses to learn whether it ends up capital gain or ordinary income.\n\nBlack Bear's machine has an adjusted basis of $40,000 - $25,000 = $15,000, so its gain is $44,000 - $15,000 = $29,000. The first $25,000 is recapture and the remaining $4,000 is §1231 gain. Ordinary business income is $90,000 + $25,000 = $115,000, and the $3,000 of interest is separately stated as portfolio income. See [Sales of business property](/reg/taxation-of-entities/general-partnership#sales-of-business-property).",
+      "followups": [
+        "What if the machine had sold for $38,000?",
+        "How does each partner treat the $4,000 §1231 gain?",
+        "Why is the interest income separately stated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00698.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the adjusted basis.** $40,000 cost - $25,000 depreciation = $15,000.\n2. **Find the gain.** $44,000 price - $15,000 = $29,000.\n3. **Split off the recapture.** Gain up to the depreciation taken is §1245 recapture: the lesser of the $29,000 gain and the $25,000 of depreciation, or $25,000. It is ordinary income.\n4. **The rest is §1231 gain.** $29,000 - $25,000 = $4,000, equal to the $44,000 price less the $40,000 cost. It is separately stated.\n5. **Set aside the interest.** The $3,000 of interest is portfolio income, also separately stated.\n6. **Add the recapture to ordinary business income.** $90,000 + $25,000 = $115,000.\n\nOn the exam, §1231 gain on equipment exists only when the price is more than the original cost. If the price is below cost, the whole gain is recapture.",
+      "followups": [
+        "Is the §1245 recapture self-employment income to a partner?",
+        "What if Black Bear had sold the machine at a loss?",
+        "Does the recapture increase the partners' outside bases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00698.mcq-explain-choices": 1,
+    "MCQ-REG-00698.mcq-concept": 1,
+    "MCQ-REG-00698.mcq-steps": 1
+  }
+}

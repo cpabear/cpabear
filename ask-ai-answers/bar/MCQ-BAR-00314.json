@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00314",
+  "hash": "c45342cf314a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00314.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000. Each year's incremental cash flow is the after-tax savings plus the tax saved on the **increase** in depreciation. The new machine's depreciation is $200,000 ÷ 4 = $50,000 a year, $35,000 more than the old machine's $15,000. So: $45,000 × (1 - 30%) + $35,000 × 30% = $31,500 + $10,500 = $42,000.\n\n**$7,000.** This is the change in net income: ($45,000 - $35,000) × 70% = $7,000. Net income is reduced by the extra $35,000 of depreciation, but depreciation is not a cash outflow. Adding it back gives the cash flow: $7,000 + $35,000 = $42,000.\n\n**$31,500.** This counts the after-tax savings, $45,000 × 70%, but leaves out the depreciation tax shield. The higher depreciation lowers Bear's taxable income by $35,000 a year, saving $10,500 of tax.\n\n**$42,000.** This is the answer: $31,500 of after-tax savings plus $10,500 of tax saved on the added depreciation.\n\n**$46,500.** This takes the tax shield on the new machine's full $50,000 of depreciation: $31,500 + $50,000 × 30% = $31,500 + $15,000. If Bear kept the old machine, it would still deduct $15,000 a year. Replacing it gives up those deductions, so only the $35,000 increase is incremental.\n\nThe old machine's $40,000 sale price is there to distract. It belongs in the initial outlay, not in the annual flows of Years 1 through 4.",
+      "followups": [
+        "How does the $40,000 sale affect the initial outlay?",
+        "What if the old machine were fully depreciated?",
+        "What terminal cash flow would this replacement have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00314.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **annual incremental cash flow** in a replacement decision.\n\nThe idea: a replacement decision measures what changes if the company replaces the old asset instead of keeping it. Two things change each year:\n\n- **Operating costs fall.** The savings are taxable, because lower costs mean higher taxable income, so Bear keeps them net of tax.\n- **Depreciation changes.** The new machine's depreciation replaces the old machine's. Keeping the old machine would have gone on producing $15,000 of deductions a year, so only the increase adds to the tax shield.\n\nThe chapter's formula captures both:\n\n$$\\text{Annual Cash Flow} = \\text{Savings} \\times (1 - T) + (\\text{New Dep.} - \\text{Old Dep.}) \\times T$$\n\n| Piece | Computation | Amount |\n|---|---|---:|\n| After-tax savings | $45,000 × 70% | $31,500 |\n| Added depreciation | $50,000 - $15,000 = $35,000 | |\n| Tax saved on it | $35,000 × 30% | 10,500 |\n| Incremental cash flow | | $42,000 |\n\nCounting the new machine's full $50,000 of depreciation would overstate the flow at $46,500, because it ignores the deductions Bear gives up by selling the old machine. See [Annual and Terminal Cash Flows in a Replacement Decision](/bar/business-analysis-prospective/investment-alternatives#annual-and-terminal-cash-flows-in-a-replacement-decision).",
+      "followups": [
+        "Why are cost savings taxed at all?",
+        "How would accelerated tax depreciation change these flows?",
+        "Does the net income approach give the same $42,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00314.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the new machine's depreciation.** $200,000 ÷ 4 = $50,000 a year.\n2. **Find the increase in depreciation.** $50,000 - $15,000 = $35,000 a year.\n3. **Tax the savings.** $45,000 × (1 - 30%) = $31,500.\n4. **Find the tax shield on the increase.** $35,000 × 30% = $10,500.\n5. **Add them.** $31,500 + $10,500 = $42,000.\n6. **Check with net income.** ($45,000 - $35,000) × 70% = $7,000 of added net income, plus $35,000 of added depreciation = $42,000.\n\nThe answer is $42,000.\n\nOn the exam, a replacement question usually gives two depreciation figures. Use the difference between them, not the new machine's alone.",
+      "followups": [
+        "What is the present value of these four flows at 10%?",
+        "What if Bear's tax rate were 25%?",
+        "How do I treat the old machine's $60,000 book value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00314.mcq-explain-choices": 1,
+    "MCQ-BAR-00314.mcq-concept": 1,
+    "MCQ-BAR-00314.mcq-steps": 1
+  }
+}

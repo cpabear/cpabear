@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00352",
+  "hash": "08ae05ee6c4e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00352.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,880,000. Kodiak sells its oil at the $65 spot price and gains $7 a barrel on the futures it sold at $72, netting $72 a barrel.\n\n**$2,320,000.** This treats the futures as a loss: $2,600,000 - $280,000. Kodiak agreed to sell at $72, so when the price falls to $65, the contracts are worth $7 a barrel to it, a gain.\n\n**$2,600,000.** This is the proceeds at the spot price, 40,000 × $65, without the $280,000 gain on the futures that offsets the lower price.\n\n**$2,720,000.** This locks in the $68 spot price on the day Kodiak sold the futures: 40,000 × $68. The hedge locks in the futures price, $72, not the spot price on that day.\n\n**$2,880,000.** This is the answer. Spot sale: 40,000 × $65 = $2,600,000. Gain on the futures: ($72 - $65) × 40,000 = $280,000. Net: $2,600,000 + $280,000 = $2,880,000, which is 40,000 × $72.\n\nHad prices risen instead, the loss on the futures would have offset the higher sales price, leaving Kodiak with the same $72 a barrel.",
+      "followups": [
+        "What if the spot price had risen to $80?",
+        "How does a buyer's oil hedge differ from Kodiak's?",
+        "What does Kodiak give up by selling futures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00352.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a producer's hedge against market (price) risk, the mirror image of a buyer's hedge. A buyer fears rising prices, so it buys futures. Kodiak produces oil and fears falling prices, so it sells futures, agreeing now to sell at $72 a barrel.\n\nThe idea: if the market price falls, Kodiak gets less for its oil, but the futures it sold gain value by the same amount per barrel, so the two offset. If the price rises, Kodiak gets more for the oil but loses on the futures. Either way, the hedged barrels bring in the futures price.\n\n| Who | Fears | Hedge | Futures gain when |\n|---|---|---|---|\n| Buyer (user) | Rising prices | Buy futures | The price rises above the futures price |\n| Seller (producer) | Falling prices | Sell futures | The price falls below the futures price |\n\nFor Kodiak:\n\n| | Amount |\n|---|---:|\n| Oil sold at spot, 40,000 × $65 | $2,600,000 |\n| Gain on futures, 40,000 × ($72 - $65) | 280,000 |\n| Net proceeds | $2,880,000 |\n\n$2,880,000 ÷ 40,000 = $72 a barrel, the futures price. The $68 spot price on the day the hedge was placed plays no part. See [Market (Price) Risk](/bar/business-analysis-prospective/risk-management#market-price-risk).",
+      "followups": [
+        "Is selling futures a share response under COSO?",
+        "What if Kodiak had hedged only half its oil?",
+        "How does Grizzly's buyer hedge in the chapter work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00352.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify Kodiak's side.** Kodiak sold futures at $72, so it gains when the price falls below $72.\n2. **Compute the spot proceeds.** 40,000 × $65 = $2,600,000.\n3. **Compute the futures gain.** $72 - $65 = $7 a barrel; 40,000 × $7 = $280,000.\n4. **Add the gain to the proceeds.** $2,600,000 + $280,000 = $2,880,000.\n5. **Check.** $2,880,000 ÷ 40,000 = $72 a barrel, the futures price, as a full hedge should give.\n\nThe answer is $2,880,000.\n\nOn the exam, when the futures settle at the same spot price the oil sells for, as here, a fully hedged quantity nets the futures price, so 40,000 × $72 is a one-line check. Ignore the spot price on the day the futures were sold.",
+      "followups": [
+        "What would Kodiak net if the price rose to $78?",
+        "What is the futures loss if the price rises to $78?",
+        "What would Kodiak receive with no hedge at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00352.mcq-explain-choices": 1,
+    "MCQ-BAR-00352.mcq-concept": 1,
+    "MCQ-BAR-00352.mcq-steps": 1
+  }
+}

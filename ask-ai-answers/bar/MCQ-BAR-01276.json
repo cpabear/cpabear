@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01276",
+  "hash": "f470fc4a1ee8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01276.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the sales mix stays constant as volume changes. CVP analysis rests on a few simplifying assumptions: costs are linear and split cleanly into fixed and variable, the selling price does not change with volume, and with several products, the sales mix stays constant.\n\n**The sales mix stays constant.** This is the answer. Polar sells three products, each with its own contribution margin. A single breakeven figure for the company works only if each product keeps its share of sales. If the mix shifts toward lower-margin products, Polar needs more sales to break even, and the analysis has to be redone.\n\n**Fixed cost per unit stays constant.** This mixes up total and per-unit behavior. CVP holds total fixed cost constant within the relevant range. Per unit, fixed cost falls as volume rises, because the same total is spread over more units.\n\n**The selling price falls as volume rises.** CVP assumes the opposite: one selling price at every volume, so revenue rises in a straight line. A price that falls as volume rises breaks that assumption, and a single breakeven formula no longer holds.\n\n**Variable cost per unit falls as volume rises.** CVP assumes variable cost per unit stays the same, so total variable cost rises in proportion to volume. Volume discounts on materials would bend the cost line, which the basic model does not allow.\n\nEach wrong choice describes something changing that CVP holds fixed, or confuses total fixed cost with fixed cost per unit. When an exam question changes one of these facts, recompute the breakeven point rather than reusing the old one.",
+      "followups": [
+        "How do I compute breakeven in sales dollars?",
+        "What happens to breakeven if the mix shifts to lower margins?",
+        "What is the relevant range in CVP analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01276.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the assumptions behind cost-volume-profit analysis.\n\nThe idea: CVP is a simple model. It treats revenue and total cost as straight lines and finds where they cross. The answers it gives (breakeven, the volume for a target profit, the margin of safety) are only as good as the conditions that keep those lines straight.\n\nThe rule: CVP results hold only when\n\n- costs are linear and can be split cleanly into fixed and variable parts, so total fixed cost and variable cost per unit are constant within the relevant range;\n- the selling price does not change with volume; and\n- for a company with several products, the sales mix stays constant.\n\nApplied to Polar: because it sells three products, its breakeven sales depend on the mix. Each product has its own contribution margin, and the company's breakeven point rests on a blend of them, weighted by the mix. If more of next year's sales come from the product with the lowest margin, the blend falls and Polar needs more sales to break even. So the analysis assumes the mix holds. The other choices state the opposite of the model: it does not assume constant fixed cost per unit, a falling price, or a falling variable cost per unit.\n\nThe chapter lists these assumptions right after the [Worked Example: Polar Inc.](/bar/business-analysis-historical/managerial-and-cost-accounting#worked-example-polar-inc).",
+      "followups": [
+        "How is the margin of safety computed?",
+        "How do I find the units needed for a target profit?",
+        "What changes when fixed costs step up at higher volume?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01276.mcq-explain-choices": 1,
+    "MCQ-BAR-01276.mcq-concept": 1
+  }
+}

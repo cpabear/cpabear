@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00786",
+  "hash": "6a5755a93396",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00786.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the opinion is conditioned on user entities applying the CUEC. A CUEC is written into the opinion as a condition; it does not change the type of opinion.\n\n**The opinion is qualified, because the CUEC was not tested.** Not testing a CUEC is expected, not a problem with the examination. The control operates at Polar's customers, outside the system Honeycomb & Hollow examines, so the service auditor is not expected to test it. Nearly every SOC report lists CUECs, and their existence never modifies the opinion. A qualified opinion is for a material problem confined to one part of the report, and there is none here.\n\n**The opinion is conditioned on user entities applying the CUEC.** This is the answer. The report explains that the description includes CUECs, that the service auditor did not evaluate them, and that the criteria can be met only if user entities perform them. The opinion then says, in effect, that Polar's controls were suitably designed and operated effectively if user entities applied the complementary controls assumed in the design.\n\n**The results include tests of the CUEC at a sample of user entities.** The service auditor examines Polar's system, not its customers' offices. Removing access for a customer's own departed employees happens at the customer, outside the scope of the examination, so no test of it appears in the results.\n\n**The CUEC has no effect, since it operates outside Polar Inc.** Operating outside Polar is the reason it is not tested, not a reason to ignore it. The CUEC is listed in the description, referred to in the scope section, and built into the opinion, so it shapes how every user must read the report.\n\nThe practical effect falls on users. A Polar customer that never removes departed employees' access to Polar Ledger has a gap that the report does not cover.",
+      "followups": [
+        "Where in the report are the CUECs actually listed?",
+        "What should a user auditor do about CUECs?",
+        "Could a CUEC ever lead to a modified opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00786.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how complementary user entity controls (CUECs) show up in a SOC report.\n\nThe idea: a service organization's system is designed on the assumption that its customers do certain things themselves. Polar Ledger can control who logs in, but only a customer knows when one of its own employees has left. So Polar's controls work as designed only if customers remove those employees' access. That assumed customer control is a CUEC.\n\nThe report treats a CUEC in three places:\n\n| Where | What it says |\n|---|---|\n| The system description | Lists the CUECs, so users know what is expected of them |\n| The service auditor's report | Explains that the description includes CUECs, that they were not evaluated, and that the criteria can be met only if user entities perform them |\n| The opinion | Is conditioned on user entities applying the complementary controls assumed in the design |\n\nThe rule that follows: the existence of CUECs does not modify the opinion. The service auditor does not test controls that operate at user entities, and that is not a scope limitation. Instead, the burden moves to the users: each customer, and any user auditor relying on the report, must consider whether the customer actually performs the CUECs.\n\nFor Polar's report, the access-removal CUEC becomes a condition in Honeycomb & Hollow's opinion, which is why the answer is that the opinion is conditioned on user entities applying the CUEC. See [The Effect of CUECs on the Report](/isc/soc-engagements/reporting-on-soc-engagements#the-effect-of-cuecs-on-the-report).",
+      "followups": [
+        "How do CSOCs differ from CUECs?",
+        "Why isn't an untested CUEC a scope limitation?",
+        "What happens if a customer skips a CUEC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00786.mcq-explain-choices": 1,
+    "MCQ-ISC-00786.mcq-concept": 1,
+    "MCQ-ISC-00786.mcq-remember": 1
+  }
+}

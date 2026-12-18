@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01084",
+  "hash": "c6a3349af8b7",
+  "answers": [
+    {
+      "id": "MCQ-REG-01084.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to move the machine to 2027, the year it was ready for use. Property is placed in service when it is ready and available for its specific use, and equipment that must be installed is placed in service only when installation and testing are complete.\n\n**Leave it in 2026, the year the contract was signed.** The contract date answers a different question: it fixes when the machine was acquired, which sets its bonus depreciation rate. It does not place the machine in service. A contract signed in March 2026 makes the machine eligible for the 100% rate but says nothing about which year's schedule it belongs on.\n\n**Leave it in 2026, the year it was delivered and paid for.** Delivery and payment are the dates a draft often takes from the invoice, but neither makes the machine ready to run. Until installation and testing were finished on January 12, 2027, Grizzly could not use it for its specific purpose.\n\n**Move it to 2027, with no bonus depreciation.** Moving it is right, but dropping the bonus depreciation is not. The phase-down that ends after 2026 applies only to property acquired before January 20, 2025. Grizzly acquired this machine in 2026, so it keeps the permanent 100% rate when it is placed in service in 2027.\n\n**Move it to 2027, the year it was ready for use.** This is the answer. The machine comes off the 2026 schedule and goes on the 2027 schedule with 100% bonus depreciation, unless Grizzly elects out for its class in 2027.\n\nMoving it has a second effect on 2026: as a December addition, the machine would have counted in the fourth quarter of the 40% test for the mid-quarter convention. With it gone, the reviewer reruns that test for the 2026 additions.",
+      "followups": [
+        "What if installation had finished on December 30, 2026?",
+        "What if the contract had been signed in 2024?",
+        "Which document should show the placed-in-service date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01084.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the placed-in-service date, which the review checklist ties to the installation record for every addition.\n\nThe idea: depreciation starts when an asset is ready to do its job, not when the business commits to it, receives it, or pays for it. A machine that is still being installed is not yet available for use.\n\nThe rule: property is placed in service when it is ready and available for its specifically assigned function. Equipment that must be installed is placed in service when installation and testing are complete. The acquisition date is a separate fact. For property bought under a written binding contract, it is the contract date, and it sets the bonus depreciation rate: 100% for property acquired after January 19, 2025.\n\nApplied to Grizzly: the contract (March 2026), the delivery and payment (December 18, 2026), and the ready date (January 12, 2027) all differ. Only the last places the machine in service, so it belongs on the 2027 schedule, and its 2026 acquisition keeps it at 100% bonus depreciation there. Taking it off the 2026 schedule also removes it from the 2026 40% test.\n\nKodiak's roasting line shows the same two dates at work. Its contract, signed in December 2024, held its bonus rate to 20%, while its installation in November 2026 put it on the 2026 schedule as a fourth-quarter addition. See the [Review Checklist](/reg/property-transactions/reviewing-a-depreciation-schedule#review-checklist) and message 4 in the [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "Would the machine count in the 2027 40% test?",
+        "Why did Kodiak's roasting line get only 20% bonus?",
+        "What convention applies if the machine is 2027's only addition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01084.mcq-explain-choices": 1,
+    "MCQ-REG-01084.mcq-concept": 1
+  }
+}

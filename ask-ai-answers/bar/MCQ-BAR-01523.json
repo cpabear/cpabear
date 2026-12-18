@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01523",
+  "hash": "8af283447730",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01523.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $26,500. Under the estimate election, cumulative cost always equals the current estimate of options that will vest times the portion of service completed. At vesting, the estimate is replaced by the actual count, and the final year absorbs the whole catch-up.\n\n**$22,500.** This keeps the 10% estimate to the end: 18,000 × $5 × 1/4. Estimates are trued up when actual forfeitures differ, and at vesting the actual 18,800 options replace the estimate of 18,000.\n\n**$23,500.** This uses the actual 18,800 options but applies them only to Year 4's quarter of the service: 18,800 × $5 × 1/4. The true-up is a cumulative catch-up, so Year 4 also picks up the cost for Years 1 through 3 on the 800 options that vested beyond the estimate: 800 × $5 × 3/4 = $3,000.\n\n**$25,000.** This ignores forfeitures and gives Year 4 a quarter of the cost of all 20,000 options. Cost is recognized only for options that vest, and 1,200 did not.\n\n**$26,500.** This is the answer. Total cost for the 18,800 options that vest is 18,800 × $5 = $94,000. Through Year 3, Grizzly recognized 18,000 × $5 × 3/4 = $67,500. Year 4 expense is $94,000 - $67,500 = $26,500.\n\n| | Options | Portion of service | Cumulative cost |\n|---|--:|--:|--:|\n| Through Year 3 | 18,000 | 3/4 | $67,500 |\n| Through Year 4 | 18,800 | 4/4 | $94,000 |\n| Year 4 expense | | | $26,500 |",
+      "followups": [
+        "What if only 17,500 options had actually vested?",
+        "How would the as-they-occur election change Year 4?",
+        "What if the estimate had changed in Year 2 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01523.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the true-up of a forfeiture estimate, the cumulative catch-up that keeps cost in line with the awards that actually vest.\n\nThe idea: a company that estimates forfeitures books cost each year on its best guess of how many awards will vest. When the guess changes, or when the real number is known at vesting, the company does not go back and restate earlier years. It catches up the whole difference in the current year.\n\nThe rule: at each reporting date, cumulative cost = expected awards to vest × grant-date fair value × portion of service completed, and the period's expense is the change in cumulative cost. At the vesting date, the expected number becomes the actual number, and the portion of service is 100%.\n\nApplied to Grizzly: through Year 3, it expected 90% of 20,000, or 18,000 options, to vest, and recognized 18,000 × $5 × 3/4 = $67,500. At vesting, 18,800 options vest, so total cost is 18,800 × $5 = $94,000. Year 4 expense is $94,000 - $67,500 = $26,500. That equals a normal year's cost on the actual count, $23,500, plus a $3,000 catch-up for the first three years of the 800 extra options.\n\nSee [Example: Forfeiture True-Up](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-forfeiture-true-up) for the chapter's Year 3 true-up.",
+      "followups": [
+        "Can a true-up ever create a credit to expense?",
+        "How would Grizzly account for forfeitures as they occur?",
+        "What if Grizzly had raised its estimate to 12% in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01523.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cost recognized through Year 3.** Expected options: 90% × 20,000 = 18,000. Cumulative cost: 18,000 × $5 × 3/4 = $67,500.\n2. **Total cost at vesting.** Actual options that vest: 18,800. Total: 18,800 × $5 = $94,000.\n3. **Year 4 expense.** $94,000 - $67,500 = $26,500.\n4. **Check.** A normal year on the actual count is 18,800 × $5 × 1/4 = $23,500, plus a catch-up of 800 × $5 × 3/4 = $3,000, for $26,500.\n\nYear 4 expense is $26,500. On the exam, always compute cumulative cost to date and subtract what was already recognized; that handles any change in the estimate automatically.",
+      "followups": [
+        "What if exactly 18,000 options had vested as expected?",
+        "How would a lower actual count change Year 4 expense?",
+        "What is the journal entry for Year 4 expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01523.mcq-explain-choices": 1,
+    "MCQ-BAR-01523.mcq-concept": 1,
+    "MCQ-BAR-01523.mcq-steps": 1
+  }
+}

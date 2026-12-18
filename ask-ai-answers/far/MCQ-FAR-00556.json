@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00556",
+  "hash": "1c2de014e0ab",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00556.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $44,283. A finance lease reports two expenses, interest on the lease liability and amortization of the ROU asset, and their total is higher than the payment in the early years.\n\nThe liability and the ROU asset both start at $40,000 × 4.100197 = $164,008.\n\n**$31,982.** This amortizes the ROU asset over the machine's 8-year useful life: $164,008 ÷ 8 = $20,501, plus $11,481 of interest. Title does not transfer and there is no purchase option, so Grizzly will give the machine back after five years. It amortizes over the shorter of the lease term and the useful life: 5 years.\n\n**$32,802.** This is amortization alone: $164,008 ÷ 5. A finance lease also produces interest expense on the liability.\n\n**$40,000.** This is the annual payment, the straight-line expense an operating lease would report here. A finance lease reports interest and amortization separately, and their total exceeds the payment in Year 1.\n\n**$44,283.** This is the answer. Interest is $164,008 × 7% = $11,481, and amortization is $164,008 ÷ 5 = $32,802. $11,481 + $32,802 = $44,283.\n\nThe specialized machine is what makes this a finance lease. The 8-year useful life matters only for picking the amortization period, and here the shorter lease term wins.",
+      "followups": [
+        "What would Grizzly's Year 2 interest expense be?",
+        "When would Grizzly amortize over the 8-year useful life?",
+        "How is the payment reported in the cash flow statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00556.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the expense pattern of a finance lease. A finance lease is treated as if Grizzly bought the right to use the machine with borrowed money, so it reports two separate expenses: interest on the lease liability, like interest on a loan, and amortization of the ROU asset, much like depreciation.\n\nThe rules:\n\n- **Interest** is the liability's opening balance times the rate: $164,008 × 7% = $11,481 for Year 1.\n- **Amortization** is usually straight-line over the lease term, or the useful life if that is shorter. If ownership transfers or a purchase option is reasonably certain to be exercised, the lessee expects to keep the asset and amortizes over its useful life instead.\n\nGrizzly's lease has neither, so it amortizes over the 5-year term, not the 8-year life: $164,008 ÷ 5 = $32,802.\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 11,481\nDr. Lease liability[l] 28,519\nCr. Cash[a] 40,000\n```\n\n```journal\nDec 31, Year 1\nDr. Amortization expense[x] 32,802\nCr. Right-of-use asset[a] 32,802\n```\n\nTotal expense is $11,481 + $32,802 = $44,283, more than the $40,000 paid. Interest is highest when the liability is largest, so a finance lease front-loads expense. That is why the answer is $44,283. See [Year 1](/far/special-topics-and-transactions/lease-accounting#year-1).",
+      "followups": [
+        "Does total expense over five years equal the payments?",
+        "What is the lease liability at the end of Year 1?",
+        "How would Year 1 expense differ under an operating lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00556.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the liability and the ROU asset.** End-of-year payments at the known 7% implicit rate: $40,000 × 4.100197 = $164,008.\n2. **Year 1 interest.** $164,008 × 7% = $11,481.\n3. **Pick the amortization period.** No title transfer and no purchase option, so use the shorter of the 5-year term and the 8-year useful life: 5 years.\n4. **Year 1 amortization.** $164,008 ÷ 5 = $32,802.\n5. **Total expense.** $11,481 + $32,802 = $44,283.\n\nTotal Year 1 expense on the lease is $44,283.\n\nOn the exam, \"total expense\" on a finance lease means interest plus amortization. Compare it with the payment as a check: in the early years it should be higher.",
+      "followups": [
+        "What if title transferred to Grizzly at the end?",
+        "What is the ROU asset's carrying amount after Year 1?",
+        "Which OWNES criterion makes this a finance lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00556.mcq-explain-choices": 1,
+    "MCQ-FAR-00556.mcq-concept": 1,
+    "MCQ-FAR-00556.mcq-steps": 1
+  }
+}

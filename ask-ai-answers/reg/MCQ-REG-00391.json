@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00391",
+  "hash": "01ad3b2bd49a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00391.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350. Each discount is excluded only up to its limit: the gross profit percentage of the customer price for merchandise, and 20% of the customer price for services. Rina includes the excess over each limit: $150 + $200 = $350.\n\n**$0.** This excludes both discounts in full. A qualified employee discount is excluded only up to a limit that reflects what the employer gives up, and both of Rina's discounts go past their limits.\n\n**$150.** This includes the excess on the tent but excludes the whole $600 discount on the trip, as if the 35% gross profit limit applied to services too (35% × $2,000 = $700 would cover it). The limit for services is 20% of the customer price, $400.\n\n**$200.** This includes the excess on the trip but excludes the whole $500 tent discount. For merchandise, the limit is 35% × $1,000 = $350, so $150 of the tent discount is income.\n\n**$350.** This is the answer. Tent: $500 discount - $350 limit = $150. Trip: $600 discount - $400 limit = $200. Total: $150 + $200 = $350.\n\nRina works in both lines of business, which is why both discounts can qualify at all. The trip is not a no-additional-cost service, because Kodiak bears real costs, such as a guide's time, to provide it.",
+      "followups": [
+        "What if Rina worked only in the gear business?",
+        "What makes a service a no-additional-cost service?",
+        "Could a discount on company stock qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00391.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limits on the exclusion for qualified employee discounts (§132).\n\nThe idea is that a discount is tax free only to the extent it reflects what the employer gives up in its own business. So the law caps the excluded discount differently for goods and for services:\n\n| Discount on | Excluded up to | Rina's limit | Discount | Included |\n|---|---|---:|---:|---:|\n| Merchandise | Gross profit percentage × customer price | 35% × $1,000 = $350 | $500 | $150 |\n| Services | 20% × customer price | 20% × $2,000 = $400 | $600 | 200 |\n\nFor merchandise, the gross profit limit means the employer can sell to employees at its cost, but not below it. Any discount beyond either limit is taxable wages.\n\nTwo conditions come first. The property or service must be one the employer offers to customers in the line of business in which the employee works, and Rina works in both of Kodiak's lines. And it cannot be real estate or investment property.\n\nA no-additional-cost service, such as a hotel room that would otherwise sit empty, is excluded with no dollar limit. A private guided trip costs Kodiak a guide's time, so the 20% limit applies. Rina includes $150 + $200 = $350. See [Qualified Employee Discounts](/reg/taxation-of-individuals/gross-income#qualified-employee-discounts).",
+      "followups": [
+        "Why can't a merchandise discount go below the employer's cost?",
+        "Is a standby airline seat taxable to an airline employee?",
+        "Is a discount on a house ever excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00391.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each discount.** The tent is merchandise; the guided trip is a service. Rina works in both lines of business, so both can qualify.\n2. **Tent discount.** $1,000 - $500 = $500.\n3. **Tent limit.** 35% gross profit percentage × $1,000 = $350. Included: $500 - $350 = $150.\n4. **Trip discount.** $2,000 - $1,400 = $600.\n5. **Trip limit.** 20% × $2,000 = $400. Included: $600 - $400 = $200.\n6. **Add.** $150 + $200 = $350.\n\nOn the exam, compute each limit on the price charged to customers, not on the price the employee paid.",
+      "followups": [
+        "What if Kodiak's gross profit percentage were 50%?",
+        "What if Rina paid $1,700 for the trip?",
+        "How is the taxable part of a discount reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00391.mcq-explain-choices": 1,
+    "MCQ-REG-00391.mcq-concept": 1,
+    "MCQ-REG-00391.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01092",
+  "hash": "1063a85d8a95",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01092.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. The cash paid for equipment is found by rolling the equipment account forward and then taking out the purchase that used no cash.\n\n**$150,000.** This subtracts the $150,000 note from the $300,000 net change but forgets the equipment sold. The sale removed $250,000 of cost from the account, so the year's additions were $250,000 larger than the net change.\n\n**$300,000.** This is the net change in the account, $2,100,000 - $1,800,000. It ignores both the $250,000 of cost that left on the sale and the $150,000 of equipment that came in with the note.\n\n**$400,000.** This is the answer. Total additions were $2,100,000 - $1,800,000 + $250,000 = $550,000. Of those, $150,000 were acquired with a note, so cash purchases were $550,000 - $150,000 = $400,000.\n\n**$550,000.** This is all of the year's additions, including the equipment bought with the note. No cash changed hands on that purchase, so it is disclosed as a noncash investing and financing activity, the way Bear discloses its $200,000 of equipment acquired by issuing a note.\n\nThe other facts belong elsewhere. The $90,000 of proceeds is a separate investing inflow, the $20,000 gain ($90,000 - $70,000 book value) is subtracted in operating activities, and depreciation and the $180,000 removed on the sale run through accumulated depreciation, not equipment at cost.",
+      "followups": [
+        "How does the $20,000 gain appear in operating activities?",
+        "Where does Kodiak report the $90,000 of sale proceeds?",
+        "How is the equipment bought with a note disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01092.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the roll-forward, one of the three ways the statements tie together. Every balance sheet account moves from its beginning balance to its ending balance through the year's activity, and each piece of that activity shows up somewhere else in the set. When a question gives two balances and some of the activity, the missing piece is whatever makes the account balance.\n\nThe rule: beginning balance + additions - disposals = ending balance. For equipment at cost, additions include equipment bought for cash and equipment bought with a note, and disposals remove the cost of what was sold. Only the cash purchases are investing outflows. Equipment bought with a note is a noncash investing and financing activity, disclosed rather than reported in the body of the statement.\n\nApplied to Kodiak:\n\n- $1,800,000 + additions - $250,000 = $2,100,000, so additions are $550,000.\n- $150,000 of the additions came with a note, so cash purchases are $400,000.\n\nBear's roll-forward of buildings and equipment works the same way: $2,650,000 + $300,000 bought for cash + $200,000 bought with a note - $200,000 sold = $2,950,000, with only the $300,000 in investing activities. See [How the Statements Tie Together](/far/financial-statement-presentation/sample-financial-statements#how-the-statements-tie-together).",
+      "followups": [
+        "How do I roll forward accumulated depreciation?",
+        "What should I check first when a set will not tie?",
+        "How does the gain on the sale tie to operating activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01092.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set up the roll-forward.** Beginning + additions - disposals = ending.\n2. **Fill in what you know.** $1,800,000 + additions - $250,000 = $2,100,000.\n3. **Solve for additions.** $2,100,000 - $1,800,000 + $250,000 = $550,000.\n4. **Remove the noncash addition.** $550,000 - $150,000 bought with the note = $400,000.\n5. **Set aside the other facts.** Accumulated depreciation, depreciation expense, and the $90,000 of proceeds do not change equipment at cost.\n\nCash purchases of equipment are $400,000. On the exam, write the T-account, solve for the missing amount, and then ask whether each piece used cash.",
+      "followups": [
+        "What gain does Kodiak report on the sale?",
+        "Where does the $90,000 of proceeds go?",
+        "How is the note purchase disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01092.mcq-explain-choices": 1,
+    "MCQ-FAR-01092.mcq-concept": 1,
+    "MCQ-FAR-01092.mcq-steps": 1
+  }
+}

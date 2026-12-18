@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00779",
+  "hash": "b8ae234915dd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00779.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Only the plant manager's bonus is deductible for 2026. Harper and her husband are each related to Kodiak, so the matching rule holds their bonuses until 2027, when they report them.\n\n**$0.** This defers every bonus until it is paid. The 2½-month rule still works for an unrelated employee: a bonus fixed by year-end and paid within 2½ months after it is deductible in the year it accrues. The plant manager's bonus was fixed on December 31, 2026, and paid on March 1, 2027, inside that window, so it belongs in 2026.\n\n**$40,000.** This is the answer. Harper owns 45% directly and 10% through her husband, 55% in all, and her husband owns 10% directly and 45% through Harper, also 55%. Both are over 50%, so both are related to Kodiak. Kodiak, an accrual-method payer, cannot deduct their $60,000 + $20,000 = $80,000 of bonuses until they include them in income in 2027. The plant manager is unrelated, so that $40,000 bonus is deductible for 2026.\n\n**$60,000.** This defers Harper's $60,000 but deducts her husband's $20,000 along with the plant manager's $40,000. Looking only at his 10% misses the 45% he owns through his wife. Family attribution runs both ways between spouses.\n\n**$120,000.** This deducts all three bonuses because neither spouse owns more than 50% directly. The test counts constructive ownership, and each spouse is treated as owning all of the other's shares.",
+      "followups": [
+        "What if Harper's brother held the 10% instead?",
+        "When may Kodiak deduct the $80,000 of deferred bonuses?",
+        "Would the answer change if Kodiak were an S corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00779.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the §267 matching rule for amounts owed to a related party, and how constructive ownership decides who is related.\n\nIn plain English, an accrual-method business and a cash-method owner could otherwise create a deduction in one year for income the owner does not report until the next. The matching rule lines the two up: the payer deducts the amount in the year the related payee includes it in income.\n\nThe rules:\n\n1. When an accrual-method payer owes a deductible amount, such as salary or interest, to a related cash-method payee, the payer deducts it only when the payee includes it in income.\n2. An individual and a corporation are related when the individual owns more than 50% of the value of its stock, directly or constructively. A spouse's shares count in full.\n3. For an unrelated employee, a bonus fixed by year-end and paid within 2½ months after it is deductible in the year it accrues.\n\n| Employee | Ownership counted | Related? | 2026 deduction |\n|---|---|---|---:|\n| Harper | 45% + 10% = 55% | Yes | $0 |\n| Harper's husband | 10% + 45% = 55% | Yes | 0 |\n| Plant manager | 0% | No | 40,000 |\n| Total | | | $40,000 |\n\nThe $80,000 to Harper and her husband is deducted in 2027, the year they report it. The deduction is deferred, not lost. See [IRC §267(b)](/tcp/property-transactions/related-party-transactions#irc-267b).",
+      "followups": [
+        "Does the matching rule ever disallow a deduction permanently?",
+        "Does the matching rule also cover accrued interest?",
+        "Which family members count toward the more-than-50% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00779.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find each employee's ownership, direct plus constructive.** Harper: 45% + her husband's 10% = 55%. Her husband: 10% + Harper's 45% = 55%. Plant manager: 0%, and unrelated to the owners.\n2. **Apply the more-than-50% test.** 55% is more than 50%, so Harper and her husband are each related to Kodiak. The plant manager is not.\n3. **Apply the matching rule to the related employees.** Kodiak uses the accrual method and both spouses use the cash method, so Kodiak deducts their bonuses only when they include them in income: $60,000 + $20,000 = $80,000, in 2027.\n4. **Apply the 2½-month rule to the unrelated employee.** The plant manager's bonus was fixed on December 31, 2026, and paid on March 1, 2027, within 2½ months after year-end, so the $40,000 is deductible for 2026.\n5. **Add the 2026 deductions.** $0 + $0 + $40,000 = $40,000.\n\nAnswer: $40,000.\n\nTest each person separately, and remember that spouse attribution runs both ways, so a small stake joined to a spouse's large one can cross 50%.",
+      "followups": [
+        "Would a 10% owner unrelated to Harper be related?",
+        "How does constructive ownership work for siblings?",
+        "Would a 1% stake make the plant manager related?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00779.mcq-explain-choices": 1,
+    "MCQ-TCP-00779.mcq-concept": 1,
+    "MCQ-TCP-00779.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00279",
+  "hash": "d09ceb80a512",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00279.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.38. Preferred dividends are a fixed charge ahead of the common shareholders, but they come out of after-tax income, so convert them to a pretax amount first: $90,000 ÷ (1 - 25%) = $120,000. DFL = $800,000 ÷ ($800,000 - $100,000 - $120,000) = $800,000 ÷ $580,000 = 1.38.\n\n**1.14.** This counts only the interest: $800,000 ÷ $700,000. Preferred dividends must also be paid before the common shareholders earn anything, so they add financial leverage too.\n\n**1.26.** This multiplies the preferred dividends by (1 - 25%), to $67,500, and gets $800,000 ÷ $632,500. That runs the tax adjustment the wrong way. Dividends are paid from after-tax income, so their pretax equivalent is larger, not smaller: $90,000 ÷ 0.75.\n\n**1.31.** This subtracts the $90,000 of preferred dividends as if they were deductible like interest: $800,000 ÷ $610,000. Sloth pays tax on its EBIT first, so it needs $120,000 of EBIT to pay $90,000 of dividends.\n\n**1.38.** This is the answer: $800,000 ÷ $580,000.\n\nThe 200,000 shares are there to distract. DFL compares percentage changes in EPS and EBIT, and the number of shares cancels out of it.",
+      "followups": [
+        "What would DFL be with no preferred stock?",
+        "Why does a dollar of dividends need $1.33 of EBIT?",
+        "How is preferred stock's cost computed for WACC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00279.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests financial leverage when a company has preferred stock as well as debt.\n\nDFL measures how a change in EBIT affects EPS, and fixed charges ahead of the common shareholders create it. Interest is one such charge. Preferred dividends are another, because they must be paid before common shareholders earn anything. The difference is where they fall. Interest is deducted before tax; preferred dividends are paid out of after-tax income, so each dollar of them takes more than a dollar of EBIT to cover. To put them on the same pretax footing as interest, divide them by (1 - T):\n\nDFL = EBIT ÷ [EBIT - Interest - Preferred dividends ÷ (1 - T)]\n\nFor Sloth, $90,000 ÷ 0.75 = $120,000, and DFL = $800,000 ÷ ($800,000 - $100,000 - $120,000) = $800,000 ÷ $580,000 = 1.38.\n\nA check through EPS shows what the 1.38 means:\n\n| | EBIT $800,000 | EBIT $880,000 (+10%) |\n|---|--:|--:|\n| Less interest | (100,000) | (100,000) |\n| Pretax income | $700,000 | $780,000 |\n| After 25% tax | $525,000 | $585,000 |\n| Less preferred dividends | (90,000) | (90,000) |\n| Available to common | $435,000 | $495,000 |\n| EPS (200,000 shares) | $2.175 | $2.475 |\n\nEPS rises 13.8% on a 10% rise in EBIT, which is 1.38 times. See [Financial Leverage with Preferred Stock](/bar/business-analysis-prospective/capital-structure#financial-leverage-with-preferred-stock).",
+      "followups": [
+        "Is preferred stock riskier for the company than debt?",
+        "What if the tax rate were 40% instead?",
+        "What is Sloth's EPS at the expected EBIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00279.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Gross up the preferred dividends.** They come from after-tax income, so their pretax equivalent is $90,000 ÷ (1 - 25%) = $90,000 ÷ 0.75 = $120,000.\n2. **Subtract all fixed financing charges from EBIT.** $800,000 - $100,000 - $120,000 = $580,000.\n3. **Divide.** DFL = $800,000 ÷ $580,000 = 1.38.\n4. **Check through earnings to common.** At EBIT of $800,000: $700,000 × 75% - $90,000 = $435,000. At $880,000, 10% higher: $780,000 × 75% - $90,000 = $495,000. That is 13.8% higher, or 1.38 × 10%.\n\nThe answer is 1.38.\n\nOn the exam, divide preferred dividends by (1 - T); never multiply. At a 25% rate, each $1 of dividends needs $1.33 of pretax earnings.",
+      "followups": [
+        "What would DFL be if EBIT were $1,000,000?",
+        "Why don't the 200,000 shares matter?",
+        "How does DFL combine with DOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00279.mcq-explain-choices": 1,
+    "MCQ-BAR-00279.mcq-concept": 1,
+    "MCQ-BAR-00279.mcq-steps": 1
+  }
+}

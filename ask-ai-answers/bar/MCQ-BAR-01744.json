@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01744",
+  "hash": "70e19d981b75",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01744.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the schedule of changes in its net pension liability and related ratios. An agent employer presents the same pension RSI as a single employer.\n\n**Changes in its net pension liability and related ratios.** This is the answer. In an agent plan, assets are pooled for investment, but each employer has its own account and its own measured total pension liability. So Polar rolls forward its own total pension liability and plan fiduciary net position each year, shows the resulting net pension liability, and presents the related ratios: plan fiduciary net position as a percentage of the total pension liability, covered payroll, and the net pension liability as a percentage of covered payroll.\n\n**Its proportionate share of the collective net pension liability.** This is the first schedule of a cost-sharing employer. In a cost-sharing plan, the liability is collective, and each employer reports a share of it, usually based on its share of contributions. Polar's plan measures Polar's own liability, so there is no collective amount to share out.\n\n**Changes in the net pension liability of the plan as a whole.** This reports the combined figures for every employer in the plan. In an agent plan, each employer's liability and assets are tracked separately, and Polar's RSI covers its own.\n\n**Changes in its total pension liability, with no assets subtracted.** This is the form used when there are no assets in a qualifying trust, as with a pay-as-you-go OPEB plan. The assets in Polar's account are plan fiduciary net position, so they are subtracted to reach the net pension liability.\n\nTogether with the schedule of employer contributions, the net pension liability schedule completes Polar's pension RSI, built up prospectively toward ten years.",
+      "followups": [
+        "How does a cost-sharing employer's first schedule differ?",
+        "What ratios appear in the net pension liability schedule?",
+        "Can Polar restate earlier years for new assumptions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01744.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which pension schedules each kind of employer presents.\n\nThe idea: the pension RSI explains how the net pension liability in the statement of net position came to be. What an employer can roll forward depends on whether it has a liability of its own or only a share of a collective one.\n\nThe rule: a single or agent employer presents two 10-year schedules:\n\n1. A schedule of changes in the net pension liability and related ratios, showing what changed the total pension liability and plan fiduciary net position each year, the resulting net pension liability, the funded ratio, covered payroll, and the net pension liability as a percentage of covered payroll.\n2. A schedule of employer contributions.\n\nA cost-sharing employer reports a proportionate share of the collective net pension liability, so its first schedule shows its proportion and proportionate share instead of the full rollforward. Either way, the schedules are built up prospectively until ten years accumulate.\n\nApplied to Polar Township: an agent plan pools assets for investment but keeps a separate account for each employer and measures each employer's own total pension liability. Polar therefore stands where a single employer does and presents the schedule of changes in its net pension liability and related ratios, alongside its contributions schedule.\n\nSee [Pension Schedules (GASB 67 and 68)](/bar/governmental-financial-statements/required-supplementary-information#pension-schedules-gasb-67-and-68).",
+      "followups": [
+        "What does a cost-sharing employer's proportion usually depend on?",
+        "Why are the schedules built up prospectively?",
+        "What goes in the notes to RSI for pensions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01744.mcq-explain-choices": 1,
+    "MCQ-BAR-01744.mcq-concept": 1
+  }
+}

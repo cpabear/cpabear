@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01067",
+  "hash": "d706d47baf08",
+  "answers": [
+    {
+      "id": "MCQ-REG-01067.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to keep depreciating the machine's remaining basis. A revoked Section 179 election cannot be made again for the same property, and Section 179 is never available in a year after the property was placed in service.\n\n**Amend its 2025 return again to make a new election.** Section 179 is flexible: the election can be made, changed, or revoked on an amended return for the placed-in-service year without the IRS's consent. But a revocation is final. Once Grizzly revoked the election for the machine, it cannot elect Section 179 for that machine again, even though the 2025 year is still open.\n\n**Elect Section 179 on its 2027 return.** The deduction belongs only to the year the property is placed in service, 2025. An asset that was not expensed in that year cannot be expensed later; its remaining basis is simply depreciated.\n\n**File Form 3115.** Form 3115 changes a method of accounting, such as an impermissible depreciation method used on two or more consecutive returns. Grizzly's MACRS is correct given its choices. What it wants back is an election, and a method change cannot restore one that was revoked.\n\n**Keep depreciating the remaining basis.** With the election gone for good and no later year available, Grizzly continues to depreciate the machine under MACRS, with no bonus depreciation, because it elected out for 7-year property in 2025.",
+      "followups": [
+        "Can Grizzly revoke its election out of bonus depreciation?",
+        "What if Grizzly had never elected Section 179 at all?",
+        "Is the IRS's consent needed to revoke Section 179?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01067.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a Section 179 election can be corrected, and the one step that cannot be undone.\n\nThe idea: sometimes a review shows that the problem with an earlier year is the election, not the arithmetic. Section 179 gives the taxpayer a lot of room to change its mind, but only for the placed-in-service year, and not after a revocation.\n\nThe rule: Section 179 is elected asset by asset for the year property is placed in service. The taxpayer may make, change, or revoke the election on an amended return for that year without the IRS's consent, as long as the year is still open. A revocation is final: once revoked, the election for that property cannot be made again. And the deduction belongs only to the placed-in-service year, so an asset not expensed then cannot be expensed on a later return. The election out of bonus depreciation is more rigid still: once made, it generally can be revoked only with the IRS's consent.\n\nApplied here: Grizzly used its flexibility once, by revoking the election on an amended 2025 return. That revocation closed the door for this machine. The 2025 year is still open, but a new election is not allowed, and a 2027 election would be in the wrong year. Grizzly keeps depreciating the machine under MACRS.\n\nSee [Correcting a Section 179 Election](/reg/property-transactions/how-to-review-a-depreciation-schedule#correcting-a-section-179-election).",
+      "followups": [
+        "How is a missed Section 179 election made after filing?",
+        "Why is the bonus election out harder to change?",
+        "Does Form 3115 ever fix a Section 179 problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01067.mcq-explain-choices": 1,
+    "MCQ-REG-01067.mcq-concept": 1
+  }
+}

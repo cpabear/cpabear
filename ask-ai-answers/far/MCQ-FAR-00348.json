@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00348",
+  "hash": "b8557accd8f1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00348.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,300: sales tax of $18,000, income tax withheld of $15,000, employee FICA withheld of $7,650, and Sloth's matching employer FICA of $7,650.\n\n**$30,300.** This counts only the payroll items, $15,000 + $7,650 + $7,650, and leaves out the sales tax. Sloth collects sales tax for the state and holds it until it remits it, so it is a liability from the moment of collection, never revenue.\n\n**$40,650.** This leaves out the employer's matching FICA: $18,000 + $15,000 + $7,650. Sloth owes its own $100,000 × 7.65% = $7,650 of FICA as well as the $7,650 it withheld from employees.\n\n**$48,300.** This is the answer. Sales were $318,000 ÷ 1.06 = $300,000, so the tax is $318,000 - $300,000 = $18,000. Payroll adds $15,000 + $7,650 + $7,650 = $30,300. Total: $18,000 + $30,300 = $48,300.\n\n**$49,380.** This takes 6% of the total receipts, $318,000 × 6% = $19,080, and adds the $30,300 of payroll items. The receipts already include the tax, so the tax is 6/106 of them, $18,000, not 6% of them.\n\nNet wages were paid on December 31, so no wages payable remain, and no unemployment taxes are owed on December wages.",
+      "followups": [
+        "How much of the $48,300 is Sloth's expense?",
+        "What entry records December's sales with the tax?",
+        "What if unemployment taxes were still owed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00348.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two kinds of amounts a business holds for the government with one kind it owes on its own account.\n\n**Sales taxes collected.** Sales tax is collected from customers and held in trust for the state. It is a liability from collection until remitted, never revenue. When receipts include the tax, sales are receipts ÷ (1 + rate).\n\n**Payroll withholdings.** Income tax and employee FICA come out of employees' gross pay. The employer remits them as an agent, so they are liabilities but not extra expense.\n\n**Employer payroll taxes.** Matching FICA (and FUTA and SUTA, where owed) are the employer's own cost, so they are both an expense and a liability.\n\n| Item | Computation | Liability | Sloth's expense? |\n|---|---|---:|---|\n| Sales tax | $318,000 - $318,000 ÷ 1.06 | $18,000 | No |\n| Income tax withheld | Given | 15,000 | No, part of wages |\n| Employee FICA withheld | $100,000 × 7.65% | 7,650 | No, part of wages |\n| Employer FICA | $100,000 × 7.65% | 7,650 | Yes |\n| Total | | $48,300 | |\n\nOnly the employer's $7,650 of FICA is payroll tax expense; everything else is money Sloth holds for the government. See [Payroll Taxes and Deductions](/far/liabilities/current-liabilities-and-contingencies#payroll-taxes-and-deductions).",
+      "followups": [
+        "Why isn't employee FICA an expense for Sloth?",
+        "How would a 2% SUTA on December wages change this?",
+        "When does Sloth remit the December sales tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00348.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Back out sales from the receipts.** $318,000 ÷ 1.06 = $300,000.\n2. **Find the sales tax.** $318,000 - $300,000 = $18,000. Check: $300,000 × 6% = $18,000.\n3. **Income tax withheld.** Given: $15,000.\n4. **Employee FICA withheld.** $100,000 × 7.65% = $7,650.\n5. **Employer FICA.** Sloth matches: $100,000 × 7.65% = $7,650.\n6. **Unemployment taxes and wages.** None owed on December wages, and net wages were paid: $0.\n7. **Add.** $18,000 + $15,000 + $7,650 + $7,650 = $48,300.\n\nThe answer is $48,300. On the exam, list every amount the company owes the government, whoever bears it: the tax it collected, the tax it withheld, and its own taxes.",
+      "followups": [
+        "What if receipts of $318,000 excluded the sales tax?",
+        "What were Sloth's net wages paid on December 31?",
+        "What if Sloth remitted the payroll taxes on December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00348.mcq-explain-choices": 1,
+    "MCQ-FAR-00348.mcq-concept": 1,
+    "MCQ-FAR-00348.mcq-steps": 1
+  }
+}

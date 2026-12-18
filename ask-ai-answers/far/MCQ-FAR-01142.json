@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01142",
+  "hash": "337146a976c6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01142.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a significant decline in the issuer's creditworthiness. Held-to-maturity bonds must be held with the positive intent and ability to keep them until they mature, so a sale before maturity casts doubt on the rest of the portfolio unless it falls under a narrow exception, such as a significant deterioration in the issuer's credit.\n\n**A significant decline in the issuer's creditworthiness.** This is the answer. The sale responds to a change in the bond itself, one Panda did not plan for when it classified the bond. Selling it says nothing about whether Panda really intends to hold its other bonds.\n\n**A need for cash to finance a plant expansion.** A bond that will be sold whenever the company needs cash is not held to maturity. Selling for liquidity shows the intent was not firm, which can taint the portfolio.\n\n**A drop in market interest rates.** Selling to lock in a gain from an interest rate change is how an available-for-sale or trading investor behaves. It contradicts the intent to hold, so the remaining bonds are called into question.\n\n**A better yield on other bonds.** Switching to a higher-yielding bond is a change of mind about the investment, not a change in this bond's credit. It also calls the rest of the portfolio into question.\n\nIf a sale is not an exception, the consequence is serious: the sale can \"taint\" the whole held-to-maturity portfolio and force the remaining bonds into available-for-sale, where they are carried at fair value.",
+      "followups": [
+        "What happens to tainted bonds that move to available-for-sale?",
+        "At what amount are bonds transferred out of held-to-maturity?",
+        "Why are held-to-maturity bonds carried at amortized cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01142.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the intent behind the held-to-maturity category. The idea: held-to-maturity bonds are carried at amortized cost, ignoring changes in fair value, because the investor has committed to not selling. Interim prices do not matter to an investor who will collect the face amount at maturity. A sale breaks that commitment, so the accounting asks whether it was ever real.\n\nThe rule: a debt security is held-to-maturity only if the investor has the positive intent and ability to hold it until it matures. Outside narrow exceptions, such as a significant deterioration in the issuer's credit, selling or transferring a held-to-maturity security before maturity calls into question the intent to hold the others, which can taint the entire portfolio and force it into available-for-sale.\n\nApplied to Panda: needing cash, a fall in interest rates, and a better yield elsewhere are all ordinary reasons an investor might want to sell, and an investor that would sell for them never had a firm intent to hold. A significant decline in the issuer's creditworthiness is different: it changes the bond itself, and selling a bond whose credit has deteriorated does not show that Panda would sell its other bonds. So only that sale leaves the rest of the portfolio intact.\n\nThe chapter covers the category and the taint in [Held-to-Maturity Securities](/far/assets/investments#held-to-maturity-securities).",
+      "followups": [
+        "How is a held-to-maturity bond's interest income computed?",
+        "What credit loss model applies to held-to-maturity bonds?",
+        "Can equity securities ever be held-to-maturity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01142.mcq-explain-choices": 1,
+    "MCQ-FAR-01142.mcq-concept": 1,
+    "MCQ-FAR-01142.mcq-remember": 1
+  }
+}

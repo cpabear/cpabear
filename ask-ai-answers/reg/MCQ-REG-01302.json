@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01302",
+  "hash": "8a11ce08d2b9",
+  "answers": [
+    {
+      "id": "MCQ-REG-01302.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000. The late filing penalty runs from the extended due date, counts each month or part of a month, and is multiplied by everyone who was a shareholder at any time during the year.\n\n**$0.** This assumes that no tax due means no penalty. The penalty for a late Form 1120-S or Form 1065 is a fixed amount per owner per month and applies even though the entity owes no income tax. Only reasonable cause excuses it, and Grizzly has none.\n\n**$1,500.** This counts only the three shareholders at year end: 3 × 2 × $250. The count is every person who was a shareholder at any time during 2026. The shareholder who sold on August 1 and the buyer both count, so there are four.\n\n**$2,000.** This is the answer. The timely Form 7004 moved the due date from March 15 to September 15, 2027. Filed November 2, the return was late for one full month (September 16 to October 15) and part of a second, which counts as a full month: 4 × 2 × $250 = $2,000.\n\n**$8,000.** This measures from the original March 15 due date: seven full months and part of an eighth, or 8 months × 4 × $250. An extension filed on time makes the return due September 15, so the penalty starts only after that date.\n\n| Factor | Amount |\n|---|---:|\n| Persons who were shareholders during 2026 | 4 |\n| Months or parts of months late | 2 |\n| Penalty per person per month (assumed) | $250 |\n| Penalty | $2,000 |",
+      "followups": [
+        "How many months can the late filing penalty run?",
+        "Does the same penalty apply to a late Form 1065?",
+        "When may an S corporation skip Schedules L and M-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01302.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the penalty for filing a pass-through return late.\n\nThe idea: an S corporation or partnership usually owes no income tax, so a penalty based on tax due would not work. Instead, the penalty is a fixed amount for each owner for each month the return is late.\n\nThe rules from the chapter:\n\n- Form 1120-S and Form 1065 are due the 15th day of the 3rd month after the tax year ends, March 15 for a calendar year, and Form 7004 extends the due date by six months.\n- The penalty applies for each month or part of a month the failure continues, up to 12 months.\n- It is multiplied by the number of persons who were shareholders or partners at any time during the year.\n- The base amount, $195 per person per month in the statute, is indexed for inflation, so exam questions usually give an assumed amount.\n- It applies even though the entity owes no tax, and only reasonable cause excuses it.\n\nApplied to Grizzly: the timely Form 7004 made the return due September 15, 2027. Filing on November 2 is one full month late plus part of a second, so 2 months. Four persons were shareholders during 2026: the three at the start of the year plus the buyer. The penalty is 4 × 2 × $250 = $2,000.\n\nSee [Small returns, due dates, and late filing](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#small-returns-due-dates-and-late-filing).",
+      "followups": [
+        "When is a calendar-year Form 1065 due?",
+        "What if Grizzly had not filed an extension?",
+        "Which small partnerships may skip Schedule L?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01302.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the due date.** Calendar year: March 15, 2027. The timely Form 7004 extends it six months, to September 15, 2027.\n2. **Count the months late.** September 16 to October 15 is one month; October 16 to November 2 is part of a second, which counts. Total: 2 months.\n3. **Count the persons.** Three shareholders on January 1, plus the buyer on August 1: 4 persons.\n4. **Multiply.** 4 × 2 × $250 = $2,000.\n5. **Check for exceptions.** Owing no tax does not matter, and there is no reasonable cause.\n6. **Answer.** $2,000.\n\nExam habit: count owners over the whole year and months from the extended due date, rounding any part of a month up.",
+      "followups": [
+        "What would the penalty be without the extension?",
+        "What if the return were filed two years late?",
+        "How are partners admitted midyear counted for Form 1065?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01302.mcq-explain-choices": 1,
+    "MCQ-REG-01302.mcq-concept": 1,
+    "MCQ-REG-01302.mcq-steps": 1
+  }
+}

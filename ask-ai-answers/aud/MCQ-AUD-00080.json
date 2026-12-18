@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00080",
+  "hash": "c9cb3639d69e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00080.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is GAGAS, issued by the GAO, which build on the SASs. The grant requires an audit under Government Auditing Standards, and those standards, issued by the U.S. Government Accountability Office, take the SASs as their base and add requirements of their own.\n\n**PCAOB standards, because the city's bonds are publicly held.** PCAOB standards govern audits of issuers: entities whose securities are registered with the SEC or that must file reports with the SEC. A government is a nonissuer, even when the public holds its bonds. The public bondholders are there to make this choice tempting.\n\n**SSARSs, issued by the ARSC, because the city is a nonissuer.** The city is a nonissuer, but the SSARSs cover only preparation, compilation, and review of a nonissuer's financial statements. They contain no audit standard, and the grant requires an audit.\n\n**GAGAS, issued by the GAO, which build on the SASs.** This is the answer. Audits of governments and of entities receiving government awards, when required, follow Government Auditing Standards. An auditor following GAGAS performs the audit under GAAS and adds the GAGAS requirements on top.\n\n**SSAEs, issued by the ASB, because a grant agreement requires it.** The SSAEs govern attestation engagements on subject matter other than historical financial statements, such as compliance with a contract. An audit of the city's financial statements is not an attestation engagement, and the fact that a grant agreement calls for the work does not turn it into one.",
+      "followups": [
+        "What kinds of engagements does GAGAS cover?",
+        "When does a government grant recipient need a single audit?",
+        "Are most not-for-profits issuers or nonissuers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00080.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the chapter's first rule: the standards depend on what kind of entity the client is and what kind of engagement it wants.\n\nStart with the entity. An issuer is, broadly, an entity whose securities are registered with the SEC or that must file reports with the SEC, and its audit follows PCAOB standards. Every other entity, including private companies, most not-for-profits, and governments, is a nonissuer, and its audit follows GAAS, the SASs issued by the ASB.\n\nThen the engagement, and any requirement that comes with it. When a government, or an entity receiving a government award, must be audited under Government Auditing Standards, GAGAS apply. They are issued by the GAO and build on the SASs (and on the SSAEs for attestation engagements), adding requirements of their own. A GAGAS financial audit is a GAAS audit plus more.\n\n| Fact in the stem | What it decides |\n|---|---|\n| Bear City is a government | A nonissuer, so not PCAOB standards |\n| The engagement is an audit of financial statements | Not the SSARSs, which have no audits, and not the SSAEs, which cover attestation |\n| The grant requires Government Auditing Standards | GAGAS, layered on the SASs |\n\nSo the audit follows GAGAS, issued by the GAO, which build on the SASs. See [Who Sets the Standards](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#who-sets-the-standards).",
+      "followups": [
+        "Does a GAGAS auditor still follow every relevant AU-C section?",
+        "What makes an entity an issuer?",
+        "Would a GAGAS attestation engagement build on the SSAEs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00080.mcq-explain-choices": 1,
+    "MCQ-AUD-00080.mcq-concept": 1,
+    "MCQ-AUD-00080.mcq-remember": 1
+  }
+}

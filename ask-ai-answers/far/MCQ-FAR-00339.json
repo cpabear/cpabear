@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00339",
+  "hash": "8797128de470",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00339.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,594. Under ASC 420, a revision of the estimated cash flows is measured at the credit-adjusted risk-free rate used when the liability was first measured, whether the estimate goes up or down. Two $10,000 increases remain, so: $10,000 × 1.859410 (2 periods at 5%) = $18,594.\n\n**$17,833.** This discounts the increase at the current 8% rate: $10,000 × 1.783265. Using the current rate for an increase is the rule for an asset retirement obligation. ASC 420 remeasures exit cost liabilities at the original rate, here 5%.\n\n**$18,594.** This is the answer: the two remaining $10,000 increases, discounted at the original 5% rate for 2 periods.\n\n**$20,000.** This adds the undiscounted increase, 2 × $10,000. The liability is carried at present value, so the change in it is a present value too.\n\n**$27,232.** This discounts over three periods, $10,000 × 2.723248, the contract's remaining term when the liability was first measured. On January 1, Year 3, the Year 2 payment has been made, and only the Year 3 and Year 4 payments remain.\n\nThe 8% factors are there to distract: the current rate never enters an ASC 420 remeasurement.",
+      "followups": [
+        "How is the $18,594 adjustment reported in the income statement?",
+        "Why doesn't the current 8% rate matter here?",
+        "What entry records the $18,594 increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00339.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an exit cost liability changes after it is first recognized.\n\nIn plain English: Grizzly recorded the contract liability at the present value of the remaining payments. Two things can change that number later. Time passes, so the discount unwinds. And the expected payments can change, as they do here when an escalation clause raises them. ASC 420 handles each in its own way.\n\nThe rules:\n\n- **Passage of time.** The liability grows by accretion expense at the original rate. Accretion is not interest cost, so it is never capitalized.\n- **Revised cash flows.** Remeasure using the credit-adjusted risk-free rate **used when the liability was first measured**, whether the estimate goes up or down. Recognize the cumulative effect as an adjustment to the liability in the period of the change, in the same income statement line item as the original cost.\n\nThe contrast that the exam tests:\n\n| Liability | Increase in estimate | Decrease in estimate |\n|---|---|---|\n| Exit cost (ASC 420) | Original rate | Original rate |\n| Asset retirement obligation | Current rate | Original rate |\n\nApplied to Grizzly on January 1, Year 3: two payments remain, each $10,000 higher. At the original 5%: $10,000 × 1.859410 = $18,594. Grizzly increases the liability by $18,594, and from then on accretion at 5% grows it toward the remaining payments. See [Changes in Exit Cost Liabilities](/far/liabilities/current-liabilities-and-contingencies#changes-in-exit-cost-liabilities).",
+      "followups": [
+        "Why does an ARO use the current rate for increases?",
+        "What if the payments had decreased by $10,000?",
+        "Is accretion on this liability capitalized as interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00339.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the remaining payments.** The Year 2 payment has been made, so two remain: December 31, Year 3, and December 31, Year 4.\n2. **Find the change in each.** Each rises by $10,000, an ordinary annuity of $10,000 for 2 periods.\n3. **Pick the rate.** ASC 420 uses the original credit-adjusted risk-free rate for any revision: 5%, not the current 8%.\n4. **Pick the factor.** Ordinary annuity, 2 periods, 5%: 1.859410.\n5. **Compute.** $10,000 × 1.859410 = $18,594.10, or $18,594.\n\nThe answer is $18,594. On the exam, count the periods from the date of the revision, not from when the liability was first recognized, and match the rate to the standard: ASC 420 always uses the original rate.",
+      "followups": [
+        "What would the increase be if three payments remained?",
+        "How does accretion affect the liability during Year 3?",
+        "When would an annuity due factor apply instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00339.mcq-explain-choices": 1,
+    "MCQ-FAR-00339.mcq-concept": 1,
+    "MCQ-FAR-00339.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00567",
+  "hash": "358afc0e41b1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00567.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. Cash-settled SARs are liabilities, remeasured at fair value at each reporting date until they are settled, including after they vest. Once vested, all the service has been provided, so the liability is the full fair value: 3,000 × $8 = $24,000.\n\n**$18,000.** This measures the SARs at their intrinsic value: ($26 - $20) × 3,000 = $18,000. Only a nonpublic entity may elect intrinsic value for liability awards. Panda is a public company, so it uses fair value.\n\n**$21,000.** This uses the $7 grant-date fair value, 3,000 × $7, as for an equity-classified award. Cash-settled SARs are never frozen at the grant date.\n\n**$24,000.** This is the answer: the full $8 fair value at December 31, Year 3, times 3,000 SARs, with no proration because the service period ended with vesting at December 31, Year 2.\n\n**$33,000.** This stops remeasuring the SARs when they vest, at $11: 3,000 × $11 = $33,000. A liability award is remeasured at each reporting date until it is settled, and these SARs may be exercised through Year 6.\n\nThe liability falls from $33,000 to $24,000 in Year 3, so Panda records a $9,000 reduction of compensation cost:\n\n```journal\nDec 31, Year 3\nDr. SAR Liability[l] 9,000\nCr. Compensation Expense[x] 9,000\n```",
+      "followups": [
+        "What if employees exercised at a $26 share price?",
+        "When does Panda stop remeasuring the liability?",
+        "What if Panda were a nonpublic entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00567.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a liability award is measured after it vests but before it is settled.\n\nThe idea: Panda owes its employees cash equal to the rise in its share price whenever they exercise, and they can wait until Year 6. Until then, the amount Panda will pay keeps changing. So the liability is remeasured at fair value at every reporting date until settlement, not just until vesting.\n\nThe rule: cumulative cost equals the current fair value times the number of awards times the portion of service completed. Before vesting, the portion is a fraction. After vesting, it is 100%, so the liability is simply the full fair value, and every change in it goes to compensation cost, up or down.\n\n| Date | Fair value | Service completed | Liability |\n|---|--:|--:|--:|\n| Dec 31, Year 2 (vesting) | $11 | 2/2 | $33,000 |\n| Dec 31, Year 3 | $8 | Fully vested | $24,000 |\n\nThe drop from $33,000 to $24,000 is a $9,000 reduction of compensation cost in Year 3. For a public company like Panda, the measure is fair value; only a nonpublic entity may elect intrinsic value. And the $7 grant-date fair value never enters the accounting for a cash-settled award. See [Example: Polar Inc. Cash-Settled SARs](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-polar-inc-cash-settled-sars).",
+      "followups": [
+        "Can compensation cost go negative for a liability award?",
+        "What entry records the cash payment at exercise?",
+        "How would equity-settled SARs be measured instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00567.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the SARs.** Cash-settled, so they are a liability, remeasured at each reporting date until settled.\n2. **Pick the measure.** Panda is public, so use fair value, not the $6 intrinsic value ($26 - $20).\n3. **Check the service completed.** The SARs vested on December 31, Year 2, so at December 31, Year 3, all of the service is complete.\n4. **Compute the liability.** $8 × 3,000 × 100% = $24,000.\n5. **Check the Year 3 cost.** $24,000 - $33,000 (the liability at vesting, $11 × 3,000) = -$9,000, a reduction of compensation cost.\n\nThe answer is $24,000.\n\nOn the exam, vesting is not settlement. A cash-settled award keeps being remeasured, at full fair value, until it is exercised or expires.",
+      "followups": [
+        "What if the fair value rose to $12 in Year 4?",
+        "Why isn't the liability prorated after vesting?",
+        "What happens if the SARs expire unexercised?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00567.mcq-explain-choices": 1,
+    "MCQ-BAR-00567.mcq-concept": 1,
+    "MCQ-BAR-00567.mcq-steps": 1
+  }
+}

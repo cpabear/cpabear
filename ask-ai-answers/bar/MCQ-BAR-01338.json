@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01338",
+  "hash": "0f6dc65923f0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01338.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. A flexible budget restates the budget for the actual volume: sales and variable costs change with units, and fixed costs stay where they are.\n\n**$80,000.** This is the static budget's operating income for 10,000 units. Panda sold 12,000, and a static budget stays at the volume originally planned, so it cannot be the flexible budget.\n\n**$96,000.** This raises every line by 20%: sales to $600,000, variable costs to $360,000, and fixed costs to $144,000, for $96,000 (the same as $80,000 × 1.20). Fixed costs do not rise with volume, so they stay at $120,000.\n\n**$120,000.** This is the answer. The price is $500,000 ÷ 10,000 = $50 and the variable cost $300,000 ÷ 10,000 = $30 a unit. At 12,000 units, sales of $600,000, less variable costs of $360,000 and fixed costs of $120,000, leave $120,000.\n\n**$180,000.** This restates sales for 12,000 units but leaves variable costs at the static $300,000: $600,000 - $300,000 - $120,000 = $180,000. Variable costs rise with volume, to $360,000.\n\n| Line | Static (10,000 units) | Flexible (12,000 units) |\n|---|--:|--:|\n| Sales | $500,000 | $600,000 |\n| Variable costs | ($300,000) | ($360,000) |\n| Fixed costs | ($120,000) | ($120,000) |\n| Operating income | $80,000 | $120,000 |\n\nPanda's actual operating income of $105,000 looks $25,000 better than the static budget but is $15,000 worse than the flexible budget, which is the fair benchmark.",
+      "followups": [
+        "What does the $15,000 shortfall from the flexible budget show?",
+        "When is a static budget still useful?",
+        "How does a flexible budget treat a mixed cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01338.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a static budget and a flexible budget, the pair the chapter says is most often confused.\n\nThe idea: if you plan for 10,000 units and sell 12,000, comparing your results with the 10,000-unit plan is misleading. Revenue will look good and variable costs bad simply because volume changed. A flexible budget fixes this by asking what the budget would have been at the volume you actually reached.\n\nThe rule: keep the budget's cost behavior and apply it to actual activity. Sales and variable costs are restated at their per-unit amounts times actual units; fixed costs stay at their budgeted totals, since they do not move with volume. Variance analysis then compares actual results with the flexible budget, which separates the effect of volume from the effect of efficiency.\n\nApplied to Panda: the static budget gives a $50 price and a $30 variable cost per unit, so each unit contributes $20. At 12,000 units, contribution margin is $240,000; less $120,000 of fixed costs, flexible operating income is $120,000. Panda actually earned $105,000. Against the static budget's $80,000, that looks like a $25,000 success; against the flexible budget, it is a $15,000 shortfall that management should investigate.\n\nSee [Budget Approaches](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#budget-approaches).",
+      "followups": [
+        "How does zero-based budgeting differ from incremental budgeting?",
+        "What does a rolling budget add each period?",
+        "Why does variance analysis use the flexible budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01338.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the per-unit amounts.** Price = $500,000 ÷ 10,000 = $50. Variable cost = $300,000 ÷ 10,000 = $30.\n2. **Restate sales for actual units.** 12,000 × $50 = $600,000.\n3. **Restate variable costs.** 12,000 × $30 = $360,000.\n4. **Keep fixed costs at budget.** $120,000.\n5. **Compute operating income.** $600,000 - $360,000 - $120,000 = $120,000.\n\nThe flexible budget shows operating income of $120,000. On the exam, flex only what varies: multiply per-unit amounts by actual units and carry fixed costs over unchanged. The actual $105,000 is not needed to build the flexible budget.",
+      "followups": [
+        "What is Panda's flexible budget variance for operating income?",
+        "What if Panda had sold only 9,000 units?",
+        "How would a $10,000 fixed cost overrun show up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01338.mcq-explain-choices": 1,
+    "MCQ-BAR-01338.mcq-concept": 1,
+    "MCQ-BAR-01338.mcq-steps": 1
+  }
+}

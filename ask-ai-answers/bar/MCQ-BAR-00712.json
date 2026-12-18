@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00712",
+  "hash": "9a83e5346bda",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00712.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The swap was worth $15,000 when Kodiak designated the hedge.\" The shortcut method requires the swap's fair value to be zero at the inception of the hedge.\n\n**The swap was worth $15,000 when Kodiak designated the hedge.** This is the answer. A swap that already has a value at designation, usually because it was entered into earlier and rates have since moved, does not mirror the hedged note from the start. Kodiak can still apply fair value hedge accounting, but it must assess effectiveness rather than assume the hedge is perfectly effective.\n\n**The swap's variable leg resets to SOFR at the start of each quarter.** The shortcut method allows a variable leg that resets every few months, because frequent resets keep it at a market rate. Every net settlement still uses the same formula: the same fixed rate and a variable rate based on the same index.\n\n**The swap's notional amount equals the principal of the note.** This is one of the conditions, not a barrier: the notional amount must match the principal of the hedged liability, here $4,000,000.\n\n**The swap expires on the date the note matures.** Also a condition. In a fair value hedge, the swap must expire when the hedged item matures.\n\nThe stem's other facts, a note that cannot be prepaid and a documented hedge, are requirements Kodiak meets as well. Like any hedge, a shortcut hedge still needs formal designation and documentation at inception.",
+      "followups": [
+        "How does Kodiak assess effectiveness without the shortcut?",
+        "Why can't the hedged note be prepayable?",
+        "What if the swap had been entered into the same day?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00712.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the shortcut method, a way to skip effectiveness testing for some interest rate swap hedges.\n\nNormally a hedge is assessed for effectiveness when it begins and again whenever the entity reports financial statements or earnings, at least every three months: usually quantitatively at first and, if the facts support it, qualitatively after that. The shortcut method skips the testing for an interest rate swap that hedges a recognized interest-bearing asset or liability. If the swap's terms mirror the hedged item, the entity may assume the hedge is perfectly effective. The conditions include these:\n\n- The swap's notional amount matches the principal of the hedged item.\n- The swap's fair value is zero at the inception of the hedge.\n- Every net settlement uses the same formula: the same fixed rate, and a variable rate based on the same index.\n- The hedged item generally cannot be prepaid.\n- In a fair value hedge, the swap expires when the hedged item matures.\n\nThe typical shortcut hedge is a swap entered into on the same day as the debt, with the same notional amount and term. That is why a fair value of zero matters. A swap that is already worth $15,000 was usually entered into before it was designated, and that existing value has no counterpart in the note. Kodiak's swap meets every other condition, so the $15,000 alone rules out the shortcut, and Kodiak must assess effectiveness the long way. See [Assessing Effectiveness and the Shortcut Method](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#assessing-effectiveness-and-the-shortcut-method).",
+      "followups": [
+        "Does a shortcut hedge still need documentation at inception?",
+        "When may effectiveness be assessed qualitatively?",
+        "Can the shortcut method apply to a cash flow hedge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00712.mcq-explain-choices": 1,
+    "MCQ-BAR-00712.mcq-concept": 1,
+    "MCQ-BAR-00712.mcq-remember": 1
+  }
+}

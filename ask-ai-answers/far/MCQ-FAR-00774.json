@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00774",
+  "hash": "24674107220b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00774.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. Only amounts Bruin owes are liabilities: the vendors, the conditional grant advance, and the dues paid for benefits it has yet to provide. A donor restriction changes the class of net assets; it never creates a liability.\n\n**$70,000.** This leaves out the $40,000 grant advance: $45,000 + $25,000. The grant has a barrier, opening a reading center by June 30, Year 2, and the cash must be refunded if Bruin does not. Until Bruin overcomes the barrier, the cash it received is a refundable advance, a liability.\n\n**$110,000.** This is the answer. Accounts payable of $45,000, the $40,000 refundable advance, and $25,000 of dues received in advance, a contract liability for Year 2 benefits: $45,000 + $40,000 + $25,000 = $110,000.\n\n**$140,000.** This adds the $30,000 pledge, as if it were deferred revenue until its cash arrives: $110,000 + $30,000. An unconditional pledge is revenue with donor restrictions when it is made. It is a receivable Bruin holds, not an amount it owes.\n\n**$210,000.** This adds the $100,000 endowment gift: $110,000 + $100,000. A permanent endowment is a contribution with donor restrictions, and Bruin owes the donor nothing. The restriction puts the gift in the restricted class and keeps its cash apart from cash available for current use.",
+      "followups": [
+        "Why are the Year 2 dues a liability, not a restriction?",
+        "When does the grant advance become revenue?",
+        "How should Bruin present the endowment cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00774.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between an obligation and a restriction, the line between liabilities and net assets with donor restrictions.\n\nIn plain English, a liability is something the NFP owes: money back, goods, or services. A restriction is a limit on how the NFP may use resources it keeps. Restricted resources are still the NFP's net assets, so a restriction never makes a liability, and a liability is never \"restricted net assets.\"\n\n| Item | What it is | Liability? |\n|---|---|---|\n| Accounts payable, $45,000 | Owed to vendors | Yes |\n| Grant advance, $40,000 | Refundable advance under a conditional promise (barrier plus right of return) | Yes |\n| Dues for Year 2, $25,000 | Contract liability: exchange revenue not yet earned | Yes |\n| Endowment cash, $100,000 | Contribution with donor restrictions | No |\n| Literacy pledge, $30,000 | Receivable; contribution with donor restrictions | No |\n\nTotal liabilities are $45,000 + $40,000 + $25,000 = $110,000.\n\nThe chapter's traps make the same two points: dues paid in advance are a liability, not a restriction, because no donor has restricted anything and the members are owed a year of benefits; and conditional is not the same as restricted. See [Checks and Common Traps](/far/specialized-reporting/nfp-statement-of-financial-position#checks-and-common-traps).",
+      "followups": [
+        "What makes the grant conditional rather than restricted?",
+        "How did Grizzly's liabilities change after its adjustments?",
+        "What if the dues bought much less than members paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00774.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Accounts payable.** Owed to vendors: $45,000.\n2. **Grant advance.** The grant has a barrier and a right of return, so it is conditional. The $40,000 received is a refundable advance: $40,000.\n3. **Dues for Year 2.** Benefits worth about what members pay make the dues an exchange. None of Year 2 has passed, so the $25,000 is a contract liability: $25,000.\n4. **Endowment cash.** An unconditional gift with a donor restriction is a contribution, not a liability: $0.\n5. **Literacy pledge.** An unconditional pledge is a receivable and revenue with donor restrictions: $0.\n6. **Add the liabilities.** $45,000 + $40,000 + $25,000 = $110,000.\n\nTotal liabilities are $110,000.\n\nOn the exam, for each item ask, \"Does Bruin owe someone cash, goods, or services?\" If the answer is no, a restriction alone cannot make it a liability.",
+      "followups": [
+        "What entry records the grant advance?",
+        "What happens to the dues liability during Year 2?",
+        "What would net assets with donor restrictions include here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00774.mcq-explain-choices": 1,
+    "MCQ-FAR-00774.mcq-concept": 1,
+    "MCQ-FAR-00774.mcq-steps": 1
+  }
+}

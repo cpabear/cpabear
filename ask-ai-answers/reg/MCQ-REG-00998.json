@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00998",
+  "hash": "b42a9651cff0",
+  "answers": [
+    {
+      "id": "MCQ-REG-00998.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the supplier that sold to Grizzly 10 months after Ben left, believing he was still a partner. A departed partner is generally not liable for debts incurred after he leaves, except to an outsider who deals with the partnership within two years, reasonably believes he is still a partner, and has no notice that he left.\n\n**30 months after, believing he was still a partner.** This supplier had no notice, but it dealt with Grizzly too late. The protection for outsiders lasts two years after dissociation, and 30 months is past that. The mistake is forgetting the time limit.\n\n**6 months after a statement of dissociation was filed.** Filing a statement of dissociation with the state cuts the two-year period short: outsiders are treated as having notice 90 days after it is filed. Six months is well past 90 days, so this supplier is treated as knowing Ben left, even if it never saw the filing. The mistake is ignoring the notice the filing gives.\n\n**6 months after Ava told it that Ben had left.** This supplier had actual notice, so it could not reasonably believe Ben was still a partner. The mistake is looking only at the timing.\n\n**10 months after, believing he was still a partner.** This is the answer. The sale came within two years, Grizzly filed no statement of dissociation, and the supplier reasonably believed Ben was still a partner with no notice otherwise. Ben is personally liable to it.\n\n| Supplier | Within 2 years? | Notice? | Ben liable? |\n|---|---|---|---|\n| 30 months, no notice | No | No | No |\n| 6 months after statement filed | Yes | Yes, 90 days after filing | No |\n| 6 months, told by Ava | Yes | Yes, actual | No |\n| 10 months, no notice | Yes | No | Yes |",
+      "followups": [
+        "Is Ben liable for debts Grizzly owed before he left?",
+        "How can Ben be released from Grizzly's existing debts?",
+        "When should Grizzly file a statement of dissociation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00998.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a departed partner's liability for partnership debts incurred after he leaves. The idea: once Ben withdraws, the partnership's new obligations are no longer his. But outsiders who do not know about the departure may still extend credit because they think Ben stands behind the business, so the law protects them for a while.\n\nThe rules under RUPA:\n\n- For obligations incurred **after** dissociation, the departed partner is generally **not** liable.\n- **Exception:** for **two years** after dissociation, he is liable to a party that enters into a transaction with the partnership **reasonably believing** he is still a partner and **without notice** of the dissociation.\n- A **statement of dissociation** filed with the state cuts this short: outsiders are treated as having notice **90 days** after it is filed.\n- Debts incurred **before** dissociation are different: he stays liable for those unless the creditor agrees, with the continuing partners, to release him.\n\nApplied to the four suppliers: the one that sold 30 months later is outside the two-year window; the one that sold six months after the statement was filed is treated as having notice; and the one Ava told had actual notice. Only the supplier that sold 10 months after Ben left, with no notice of any kind, can hold him liable.\n\nThe practical lesson for a departing partner is to see that a statement of dissociation is filed promptly. See [Liability of a Dissociated Partner](/reg/business-law/business-structures#liability-of-a-dissociated-partner).",
+      "followups": [
+        "What if the supplier sold to Grizzly before Ben left?",
+        "How does a creditor release a departed partner?",
+        "Does a buyout agreement protect Ben from Grizzly's creditors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00998.mcq-explain-choices": 1,
+    "MCQ-REG-00998.mcq-concept": 1
+  }
+}

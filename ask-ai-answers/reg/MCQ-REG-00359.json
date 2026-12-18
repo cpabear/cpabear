@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00359",
+  "hash": "3595df36dc91",
+  "answers": [
+    {
+      "id": "MCQ-REG-00359.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,840. Equipment placed in service under the mid-quarter convention keeps that convention in the year it is sold, so it is treated as sold at the midpoint of the quarter of sale. A full third-year amount is $80,000 × 22.80% = $18,240, and a sale in May, the second quarter, gives 4.5 months, or 37.5%: $18,240 × 37.5% = $6,840.\n\n**$0.** This denies depreciation for the year of sale. Depreciation is allowed for the year of disposition; the convention decides how much of that year counts, not whether any of it does.\n\n**$6,840.** This is the answer. The second quarter's midpoint is 4.5 months into the year, and 4.5/12 = 37.5% of $18,240.\n\n**$9,120.** This applies the half-year convention to the sale: $18,240 × 50%. The equipment went into service under the mid-quarter convention, so it keeps that convention when it is sold.\n\n**$18,240.** This is a full year's depreciation. An asset sold during the year gets depreciation only up to the point at which its convention treats it as sold.\n\nThat Panda places no other property in service in 2026 is there to distract: the convention for the year's additions does not change the convention of an asset placed in service in an earlier year.",
+      "followups": [
+        "What if Panda had sold the equipment in November?",
+        "How does the half-year convention treat a disposal?",
+        "Why does 2026 use the third-year rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00359.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests depreciation in the year an asset is disposed of. An asset sold, scrapped, or retired during the year still gets depreciation for that year, but only for the part of the year its convention allows.\n\nThe method: start with a full year's depreciation for the asset's current recovery year, then take the share the convention gives.\n\n| Convention | Treated as disposed of at | Share of the year |\n|---|---|---|\n| Half-year | Midpoint of the year | 50% |\n| Mid-quarter | Midpoint of the quarter of disposition | 12.5%, 37.5%, 62.5%, or 87.5% for the first through fourth quarter |\n| Mid-month | Midpoint of the month of disposition | Full months before, plus half a month, over 12 |\n\nAn asset keeps the convention it was placed in service under, whatever convention that year's additions use.\n\nPanda's equipment went into service in November 2024 under the mid-quarter convention, so 2026 is its third recovery year: $80,000 × 22.80% = $18,240 for a full year. It was sold in May, in the second quarter, so it is treated as sold at that quarter's midpoint, 4.5 months in: $18,240 × 37.5% = $6,840. See [Year of Disposition](/reg/property-transactions/how-to-review-a-depreciation-schedule#year-of-disposition).",
+      "followups": [
+        "What would a building sold in May get?",
+        "How does this depreciation affect the gain on the sale?",
+        "Why did 2024's additions use the mid-quarter convention?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00359.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the convention.** The equipment went into service in November 2024 under the mid-quarter convention, and it keeps that convention in the year of sale.\n2. **Identify the recovery year.** 2024 is year 1, 2025 is year 2, and 2026 is year 3.\n3. **Compute a full year.** $80,000 × 22.80% = $18,240.\n4. **Find the quarter of sale.** May 10 falls in the second quarter, April through June.\n5. **Apply the midpoint.** The second quarter's midpoint is 4.5 months into the year: 4.5/12 = 37.5%.\n6. **Compute 2026 depreciation.** $18,240 × 37.5% = $6,840.\n\nThe answer is $6,840. On the exam, ask which convention the asset was placed in service under, not which one this year's additions use.",
+      "followups": [
+        "What would a third-quarter sale give?",
+        "What if the equipment were on the half-year convention?",
+        "Does the sale date within the quarter matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00359.mcq-explain-choices": 1,
+    "MCQ-REG-00359.mcq-concept": 1,
+    "MCQ-REG-00359.mcq-steps": 1
+  }
+}

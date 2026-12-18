@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00933",
+  "hash": "6bbf43cc7ff4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00933.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. When current E&P is a deficit and accumulated E&P is positive, the two are netted as of the distribution date, with the current deficit prorated through the year unless the actual amount to that date is known.\n\n**$0.** This treats any current deficit as ruling out a dividend. That is true only when accumulated E&P is also a deficit. Here accumulated E&P starts at $100,000, so a distribution can still be a dividend to the extent the netted balance is positive.\n\n**$20,000.** This nets the full-year deficit: $100,000 - $80,000. The deficit arose evenly, and only half of the year had passed by June 30, so only $40,000 of it counts against the distribution.\n\n**$60,000.** This is the answer: $100,000 - ($80,000 × 1/2) = $60,000 of E&P on the distribution date.\n\n**$90,000.** This ignores the current deficit and tests the distribution against the opening $100,000 alone. A current deficit reduces the E&P available as of the distribution date.\n\nThe $30,000 that is not a dividend is a return of capital, which reduces Dana's stock basis from $50,000 to $20,000. No part is capital gain, because the return of capital does not exceed her basis.\n\n| Current E&P | Accumulated E&P | Dividend |\n|---|---|---|\n| Positive | Deficit | Up to current E&P |\n| Deficit | Positive | Net the two at the distribution date |\n| Deficit | Deficit | None |",
+      "followups": [
+        "What if current E&P were positive and accumulated E&P a deficit?",
+        "What if the actual deficit through June 30 were known?",
+        "How would a December 31 distribution be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00933.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a distribution is taxed when one of the corporation's E&P balances is negative. The idea: a distribution is a dividend only to the extent the corporation has earnings to pay it from. When the year is going badly, the earnings available on the day of the distribution are what the corporation had at the start of the year, less the part of this year's loss that has already happened.\n\nThe rule for a current deficit with positive accumulated E&P: net the two as of the distribution date. The current deficit is prorated through the year unless the actual amount to that date is known. The distribution is a dividend up to any positive balance; the rest is a return of capital and then capital gain.\n\nApplied to Bear Co.: accumulated E&P is $100,000. The $80,000 deficit arose evenly, so half of it, $40,000, had arisen by June 30. The E&P available is $60,000, so $60,000 of the $90,000 distribution is a dividend. The other $30,000 reduces Dana's $50,000 stock basis to $20,000.\n\nContrast the opposite case: with positive current E&P and an accumulated deficit, the distribution is a dividend up to current E&P, and the accumulated deficit is ignored.\n\nThe chapter's table of these cases is in [Nonliquidating Distributions](/tcp/entity-tax-compliance/c-corporations#nonliquidating-distributions).",
+      "followups": [
+        "How is current E&P allocated among several distributions?",
+        "What if both E&P balances were deficits?",
+        "When would part of the distribution be capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00933.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the case.** Current E&P is a deficit and accumulated E&P is positive, so net them at the distribution date.\n2. **Prorate the deficit.** The deficit arose evenly and the distribution is at midyear: $80,000 × 1/2 = $40,000.\n3. **Net the balances.** $100,000 - $40,000 = $60,000 available on June 30.\n4. **Measure the dividend.** The $90,000 distribution exceeds $60,000, so the dividend is $60,000.\n5. **Treat the rest.** $90,000 - $60,000 = $30,000 is a return of capital, reducing Dana's basis from $50,000 to $20,000.\n\nThe dividend is $60,000. On the exam, first note the sign of each E&P balance; it tells you which rule applies.",
+      "followups": [
+        "What if the distribution were on December 31?",
+        "What if Dana's stock basis were only $10,000?",
+        "How would positive current E&P change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00933.mcq-explain-choices": 1,
+    "MCQ-TCP-00933.mcq-concept": 1,
+    "MCQ-TCP-00933.mcq-steps": 1
+  }
+}

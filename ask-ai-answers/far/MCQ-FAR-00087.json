@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00087",
+  "hash": "d3c98848901c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00087.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $125,000: the checking account, the money market fund, and the three-month Treasury bill.\n\n**$85,000.** This counts only the checking account and the money market fund, $60,000 + $25,000, and leaves out the three-month Treasury bill. A Treasury bill with an original maturity of three months or less, counted from the day Bear bought it, is a cash equivalent, and Bear bought this one on December 1 with three months to run.\n\n**$100,000.** This leaves out the money market fund: $60,000 + $40,000. Money market funds are highly liquid and are commonly treated as cash equivalents, alongside bank balances.\n\n**$125,000.** This is the answer: $60,000 + $25,000 + $40,000 = $125,000.\n\n**$155,000.** This adds the six-month Treasury bill, $125,000 + $30,000, because it matures less than three months after year-end. The test is the original maturity when the holder buys the investment, not the time left at the balance sheet date. Bear bought this bill on September 1 with six months to run, so it is a short-term investment, a current asset reported on its own line.\n\nThe $50,000 in the sinking fund is in none of the choices, and rightly so: cash set aside to retire bonds due in Year 7 is restricted for a long-term purpose, so it is a noncurrent investment, reported with investments and funds.",
+      "followups": [
+        "Do money market funds always count as cash equivalents?",
+        "Is a bill bought with two months left a cash equivalent?",
+        "Why isn't restricted cash a current asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00087.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs on the first line of current assets, cash and cash equivalents.\n\nCash equivalents are investments so close to cash that the balance sheet reports them with it: short-term, highly liquid, and with an original maturity of three months or less when the holder buys them. The chapter's examples are bank balances, money market funds, and Treasury bills with an original maturity of three months or less.\n\nTwo points trip candidates up:\n\n- **Original maturity, not remaining maturity.** A Treasury bill's maturity is measured from the date the holder bought it. A six-month bill does not turn into a cash equivalent as it nears maturity; it stays a short-term investment.\n- **Restricted cash.** Cash set aside for a long-term purpose, such as a sinking fund to retire bonds, is not a current asset at all, even though it is cash. It goes with investments and funds.\n\nApplied to Bear:\n\n| Item | Amount | Classification |\n|---|---:|---|\n| Checking account | $60,000 | Cash |\n| Money market fund | 25,000 | Cash equivalent |\n| Three-month Treasury bill | 40,000 | Cash equivalent |\n| Six-month Treasury bill | 30,000 | Short-term investment |\n| Sinking fund | 50,000 | Noncurrent investment |\n\nCash and cash equivalents are $60,000 + $25,000 + $40,000 = $125,000. See [Current Assets](/far/financial-statement-presentation/balance-sheet#current-assets).",
+      "followups": [
+        "What other items are short-term investments?",
+        "How are current assets ordered on the balance sheet?",
+        "Is a sinking fund ever a current asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00087.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Keep the bank balance.** The $60,000 in checking is cash.\n2. **Add the money market fund.** It is highly liquid and treated as a cash equivalent: $25,000.\n3. **Test each Treasury bill by its original maturity.** The bill bought December 1 had three months to run when Bear bought it, so it is a cash equivalent: $40,000. The bill bought September 1, maturing February 28, Year 3, had six months to run, so it is a short-term investment, even though only two months remain at December 31.\n4. **Exclude restricted cash.** The $50,000 sinking fund is set aside to retire bonds due in Year 7, a long-term purpose, so it is a noncurrent investment.\n5. **Add.** $60,000 + $25,000 + $40,000 = $125,000.\n\nOn the exam, count a Treasury bill's months from its purchase date, not from the balance sheet date.",
+      "followups": [
+        "What if the six-month bill had been bought on December 1?",
+        "What would Bear's total current assets be from this list?",
+        "Does a bank overdraft reduce cash and cash equivalents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00087.mcq-explain-choices": 1,
+    "MCQ-FAR-00087.mcq-concept": 1,
+    "MCQ-FAR-00087.mcq-steps": 1
+  }
+}

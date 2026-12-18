@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00393",
+  "hash": "c73d5af1c560",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00393.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $95,000. A buyer's outside basis starts at the cost of the interest, including the share of partnership liabilities taken over, and then moves with the year's items.\n\n**$45,000.** This takes the ending capital account in item L as basis. Tax capital leaves out the partner's share of liabilities, and for a purchased interest it carries over from the seller: $40,000 + $10,000 - $5,000 = $45,000. It describes Sam's history, not what Kim paid.\n\n**$65,000.** This adds item K1 to item L: $45,000 + $20,000. That sum is the usual cross-check for a partner who contributed for her interest. Kim bought hers, so her basis exceeds the sum by what she paid above Sam's capital account: $70,000 - $40,000 = $30,000.\n\n**$75,000.** This starts from Kim's $70,000 cash price and adds the income and subtracts the distribution, $70,000 + $10,000 - $5,000, but leaves out the $20,000 share of Kodiak's liabilities. The liabilities a buyer takes over are part of the cost of a partnership interest.\n\n**$95,000.** This is the answer. Kim's beginning basis is $70,000 + $20,000 = $90,000. The $10,000 of income raises it to $100,000, and the $5,000 distribution lowers it to $95,000. Her share of liabilities ends the year where it began, so no deemed contribution or distribution changes it.\n\nThe missing §754 election does not change Kim's outside basis; it only means Kodiak's basis in its own assets stays as it was. Sam's $40,000 capital account is not part of Kim's basis either. It explains item L, and the reviewer ties the $30,000 gap between the schedule and item L plus item K1 to the purchase agreement.",
+      "followups": [
+        "What if Kodiak had a §754 election in effect?",
+        "What other differences between basis and capital are legitimate?",
+        "How is an inherited interest's starting basis figured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00393.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a reviewer cross-checks a partner's basis schedule against the K-1, and why a purchased interest breaks the usual cross-check.\n\nItem L of the K-1 is a tax-basis capital account. Outside basis moves with the same items as tax capital, plus the partner's share of liabilities. So, as a rule:\n\nOutside basis = ending capital in item L + share of liabilities in item K1\n\nA schedule that misses that sum needs an explanation. One legitimate explanation is a purchased or inherited interest. The buyer's basis starts at cost, which includes the liabilities taken over, but the capital account generally carries over from the former partner.\n\n| Kim's 2026 | Outside basis | Item L capital |\n|---|---:|---:|\n| Start | $90,000 (cost $70,000 + liabilities $20,000) | $40,000 (Sam's) |\n| Income | 10,000 | 10,000 |\n| Distribution | (5,000) | (5,000) |\n| End | $95,000 | $45,000 |\n\nItem L plus item K1 is $45,000 + $20,000 = $65,000. The $95,000 schedule misses it by $30,000, exactly what Kim paid above Sam's capital account ($70,000 - $40,000). Once the purchase agreement supports the $70,000 price, the reviewer accepts the difference.\n\nSo $95,000 is Kim's outside basis, and the gap is explained by the purchase rather than an error. See [Cross-Checking a Partner's Basis With the K-1](/tcp/entity-tax-compliance/how-to-review-basis-schedules#cross-checking-a-partners-basis-with-the-k-1).",
+      "followups": [
+        "Why can capital go below zero when basis cannot?",
+        "How would a suspended §704(d) loss affect the cross-check?",
+        "Why does item L leave out liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00393.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find Kim's cost.** Cash paid $70,000 plus the $20,000 share of Kodiak's liabilities she takes over = $90,000. This is her beginning outside basis.\n2. **Add the year's income.** $90,000 + $10,000 = $100,000.\n3. **Subtract the distribution.** $100,000 - $5,000 = $95,000. The distribution is less than basis, so there is no gain.\n4. **Check the liabilities.** Item K1 ends at $20,000, the same share she took over, so there is no deemed contribution or distribution.\n5. **Cross-check with item L.** $45,000 + $20,000 = $65,000, which is $30,000 below the schedule.\n6. **Explain the gap.** Kim's capital carried over from Sam at $40,000, but she paid $70,000. $70,000 - $40,000 = $30,000, which matches the gap.\n\nAnswer: $95,000.\n\nWhen a question gives you both the price paid and the seller's capital account, expect the capital account to be a distractor for the basis figure and a check on the gap.",
+      "followups": [
+        "What if Kim had paid $60,000 instead?",
+        "What if Kim's share of liabilities rose to $30,000?",
+        "What document supports Kim's $70,000 starting cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00393.mcq-explain-choices": 2,
+    "MCQ-TCP-00393.mcq-concept": 2,
+    "MCQ-TCP-00393.mcq-steps": 2
+  }
+}

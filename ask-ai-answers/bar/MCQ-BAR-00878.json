@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00878",
+  "hash": "3dd2305ac3af",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00878.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $730,000: $1,000,000 - $100,000 - $250,000 + $80,000.\n\n**$650,000.** This leaves out the internal service fund: $1,000,000 - $100,000 - $250,000. An internal service fund that mainly serves governmental departments is part of governmental activities, so its $80,000 increase in net position is added.\n\n**$730,000.** This is the answer. The decrease in unavailable revenue and the pension expense above contributions are subtracted, and the internal service fund's increase is added.\n\n**$930,000.** This adds the $100,000 decrease in unavailable revenue instead of subtracting it: $1,000,000 + $100,000 - $250,000 + $80,000. A decrease means the funds recognized $100,000 of revenue this year, as it became available, that full accrual had already recognized in an earlier year. So the change in net position is lower than the change in fund balances.\n\n**$980,000.** This leaves out the pension adjustment: $1,000,000 - $100,000 + $80,000. The funds recorded only the city's contributions as expenditures. Government-wide, the $250,000 of pension expense above those contributions also reduces net position.\n\nThe $150,000 transfer from the general fund to the debt service fund is there to distract. Both are governmental funds, so the transfer out and transfer in offset within governmental activities, and it is not a reconciling item.",
+      "followups": [
+        "What if unavailable revenue had increased by $100,000?",
+        "Where do pension contributions show in the funds?",
+        "How does capital outlay affect this reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00878.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reconciliation of the net change in fund balances to the change in net position of governmental activities.\n\nThe idea: the funds record flows of current financial resources; the government-wide statements record all economic flows on full accrual. Each reconciling item is a flow one side recognized and the other did not, at least not this year.\n\n| Item | Why it differs | Effect |\n|---|---|--:|\n| Net change in fund balances | Starting point | $1,000,000 |\n| Decrease in unavailable revenue | Funds recognized revenue this year that full accrual recognized in an earlier year | (100,000) |\n| Pension expense above contributions | Funds record only contributions; full accrual expenses the rest too | (250,000) |\n| Internal service fund increase | Part of governmental activities but not of the governmental funds | 80,000 |\n| Transfer between two governmental funds | Offsets within governmental activities | 0 |\n| Change in net position | | $730,000 |\n\nUnavailable revenue is the item to slow down on. When it **increases**, the funds have deferred revenue that full accrual already counts this year, so the increase is added. When it **decreases**, as here, the funds are catching up on revenue full accrual counted before, so the decrease is subtracted. See [Net Change in Fund Balances to Change in Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#net-change-in-fund-balances-to-change-in-net-position).",
+      "followups": [
+        "How would capital asset purchases be reconciled?",
+        "Why is depreciation a reconciling item?",
+        "What if contributions had exceeded pension expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00878.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the net change in fund balances.** $1,000,000.\n2. **Adjust for unavailable revenue.** It decreased by $100,000, so the funds recognized revenue that full accrual counted in an earlier year: subtract. $1,000,000 - $100,000 = $900,000.\n3. **Adjust for pensions.** Expense above contributions was never recorded in the funds: subtract. $900,000 - $250,000 = $650,000.\n4. **Add the internal service fund.** Its $80,000 increase belongs to governmental activities: $650,000 + $80,000 = $730,000.\n5. **Skip the transfer.** General fund to debt service fund is governmental to governmental, so it offsets to zero.\n\nThe answer is $730,000.\n\nOn the exam, turn each change in a deferral into a question: which side recognized it first? Then add or subtract.",
+      "followups": [
+        "Would an increase in accrued interest be subtracted here?",
+        "How would bond proceeds be reconciled?",
+        "What if the internal service fund's net position fell?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00878.mcq-explain-choices": 1,
+    "MCQ-BAR-00878.mcq-concept": 1,
+    "MCQ-BAR-00878.mcq-steps": 1
+  }
+}

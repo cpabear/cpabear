@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00895",
+  "hash": "21713bc7e933",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00895.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,800,000. Unrestricted net position is the residual after net investment in capital assets and restricted net position: $20,000,000 - $16,000,000 - $1,200,000 = $2,800,000.\n\n**$1,800,000.** This subtracts only the $13,000,000 of noncurrent revenue bonds in computing net investment in capital assets: $30,000,000 - $13,000,000 = $17,000,000, leaving $20,000,000 - $17,000,000 - $1,200,000 = $1,800,000. The $1,000,000 due within one year financed the terminal too, so all $14,000,000 of the bonds is subtracted, whatever its classification on the statement.\n\n**$2,000,000.** This treats the board's $800,000 designation for a terminal expansion as restricted: $2,800,000 - $800,000 = $2,000,000. A designation by the governing board is not a restriction. The board can undo it, so the cash stays in unrestricted net position.\n\n**$2,800,000.** This is the answer. Net investment in capital assets is $30,000,000 - $14,000,000 = $16,000,000. The debt service reserve required by the bond indenture is restricted, $1,200,000, and no liabilities are payable from it. The residual is $20,000,000 - $16,000,000 - $1,200,000 = $2,800,000.\n\n**$4,000,000.** This leaves the debt service reserve in unrestricted: $2,800,000 + $1,200,000 = $4,000,000. A reserve the bond indenture requires is a constraint imposed by creditors, an external party, so it is restricted net position.",
+      "followups": [
+        "What if some bond proceeds were still unspent at year-end?",
+        "Why don't board designations count as restrictions?",
+        "How would liabilities payable from the reserve change restricted net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00895.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a proprietary fund splits net position into its three components.\n\nThe idea: total net position is one number, but readers want to know how much of it is tied up in capital assets, how much outsiders have limited, and how much is free to use. The components answer those questions in that order, with unrestricted as whatever is left.\n\nThe rule:\n\n- **Net investment in capital assets:** capital assets, net of accumulated depreciation, less the debt that financed them, current and noncurrent portions alike.\n- **Restricted:** resources whose use is constrained by external parties, such as creditors through a bond indenture, or by law. Liabilities payable from those resources reduce the amount.\n- **Unrestricted:** the residual. Designations by the governing board are not restrictions, so they stay here.\n\nFor the airport fund:\n\n| Component | Computation | Amount |\n|---|---|--:|\n| Net investment in capital assets | $30,000,000 - $14,000,000 | $16,000,000 |\n| Restricted for debt service | Indenture reserve | 1,200,000 |\n| Unrestricted | $20,000,000 - $16,000,000 - $1,200,000 | 2,800,000 |\n| Total net position | | $20,000,000 |\n\nThe $800,000 designated for the expansion is inside the $2,800,000. See [Statement of Net Position](/bar/governmental-financial-statements/proprietary-funds-financial-statements#statement-of-net-position).",
+      "followups": [
+        "How does the chapter's water utility compute its net investment?",
+        "What external parties can create a restriction?",
+        "Is a deferred outflow from a refunding part of net investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00895.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute net investment in capital assets.** Subtract all of the debt that financed the terminal, current and noncurrent: $30,000,000 - $14,000,000 = $16,000,000. All proceeds were spent, so there is no unspent portion to adjust for.\n2. **Compute restricted net position.** The debt service reserve is required by the bond indenture, so it is restricted. No liabilities are payable from it: $1,200,000.\n3. **Leave the designation alone.** The board's $800,000 designation is not a restriction and stays in unrestricted.\n4. **Find the residual.** $20,000,000 - $16,000,000 - $1,200,000 = $2,800,000.\n\nThe answer is $2,800,000.\n\nOn the exam, ask who imposed the limit. Creditors, grantors, and laws create restrictions; the government's own board does not.",
+      "followups": [
+        "What if the indenture reserve were $1,500,000?",
+        "Is the current bond portion ever left out?",
+        "Where does the designated $800,000 appear on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00895.mcq-explain-choices": 1,
+    "MCQ-BAR-00895.mcq-concept": 1,
+    "MCQ-BAR-00895.mcq-steps": 1
+  }
+}

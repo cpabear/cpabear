@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01014",
+  "hash": "45cc231a111d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01014.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Framework Profiles. In the NIST Privacy Framework, Profiles are an organization's current or target privacy activities, selected from the Core.\n\n**Framework Core.** The Core is the catalog the privacy officer works from: privacy activities and outcomes organized into Functions, Categories, and Subcategories. She selects from it, but her selections, describing what Polar does now and what it should do, are something else. The mistake is to confuse the source with what is built from it.\n\n**Framework Profiles.** This is the answer. The activities Polar carries out today form a current Profile, and those it should carry out after the loyalty program launches form a target Profile. Comparing the two shows the work to plan, just as with the CSF's Current and Target Profiles.\n\n**Framework Implementation Tiers.** The Tiers (Partial, Risk Informed, Repeatable, Adaptive) describe how mature Polar's privacy risk management is. They do not list which activities Polar performs or plans.\n\n**CSF Organizational Profiles.** These are the Cybersecurity Framework's Profiles, which Polar's security team may use. They describe cybersecurity outcomes from the CSF Core. The privacy officer is selecting from the Privacy Framework's Core, so she is building Privacy Framework Profiles. The fact that Polar's security team uses the CSF is there to tempt this choice.\n\n| Privacy Framework part | What it is |\n|---|---|\n| Framework Core | Privacy activities and outcomes in Functions, Categories, and Subcategories |\n| Framework Profiles | Current or target privacy activities, selected from the Core |\n| Framework Implementation Tiers | Four levels of privacy risk management maturity |",
+      "followups": [
+        "What are the five Functions of the Privacy Framework Core?",
+        "How does privacy risk differ from cybersecurity risk?",
+        "Which Privacy Framework Function covers privacy notices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01014.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three parts of the NIST Privacy Framework.\n\n**The idea.** NIST built the Privacy Framework to mirror the Cybersecurity Framework, so an organization that knows one can find its way around the other. Both have a catalog of outcomes, a way to describe where an organization is and wants to be, and a scale for how mature its risk management is.\n\n**The rule.** The Privacy Framework has three parts:\n\n- **Framework Core:** privacy activities and outcomes organized into Functions, Categories, and Subcategories. Its five Functions are Identify-P, Govern-P, Control-P, Communicate-P, and Protect-P.\n- **Framework Profiles:** an organization's current or target privacy activities, selected from the Core.\n- **Framework Implementation Tiers:** four levels (Partial, Risk Informed, Repeatable, Adaptive) describing how mature the organization's privacy risk management is.\n\n**Applied here.** Polar's privacy officer picks from the Core the activities Polar performs today, and separately the ones it should perform after the loyalty program launches. Those two selections are a current Profile and a target Profile, and comparing them shows what work remains. Polar's security team uses the CSF, which has its own Organizational Profiles, but those describe cybersecurity outcomes; the privacy officer's selections come from the Privacy Framework's Core.\n\nSee [NIST Privacy Framework](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#nist-privacy-framework) for the Functions of the Core.",
+      "followups": [
+        "What does Control-P cover?",
+        "What is a cybersecurity-related privacy event?",
+        "Where does the Privacy Framework point for incident response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01014.mcq-explain-choices": 1,
+    "MCQ-ISC-01014.mcq-concept": 1
+  }
+}

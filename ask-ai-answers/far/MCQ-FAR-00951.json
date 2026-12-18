@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00951",
+  "hash": "f643b073f74a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00951.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $170,000. The investing section reports cash paid, and the additions line of a rollforward is not the cash paid. Start from the additions and remove anything acquired without cash.\n\n**$120,000.** This starts from the $210,000 net increase in the cost balance ($1,010,000 - $800,000) and subtracts the $90,000 machine. The net increase is additions less disposals, and the disposal reduced the balance without any purchase. Cash paid starts from the $260,000 of additions.\n\n**$158,000.** This nets the $12,000 of proceeds from the sale against the purchases: $170,000 - $12,000. Proceeds and purchases are reported separately in investing activities, never netted.\n\n**$170,000.** This is the answer. The $260,000 of additions less the $90,000 machine bought with a note payable to the seller, which used no cash: $260,000 - $90,000 = $170,000.\n\n**$260,000.** This includes the machine bought with a note. An acquisition financed by the seller uses no cash at the time; it is disclosed as a noncash investing and financing activity.\n\nThe rest of the story: the note-financed machine is disclosed as a noncash activity, the principal payments on the note, beginning in Year 3, will be financing outflows, and the $12,000 of proceeds is a separate investing inflow. The $3,000 gain is there to distract; it affects operating activities under the indirect method, not the cash paid for equipment.",
+      "followups": [
+        "How are the note payments reported starting in Year 3?",
+        "Where does the $3,000 gain go under the indirect method?",
+        "What if some additions were still unpaid at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00951.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a property, plant, and equipment rollforward feeds the investing section of the statement of cash flows. The rollforward shows every asset added, but the investing section shows only cash, so the additions line needs adjusting.\n\nThe chapter's rule for cash paid for additions:\n\nCash paid = additions - noncash acquisitions - increase in payables for PP&E (or + a decrease)\n\n**Noncash acquisitions** are assets acquired by signing a note to the seller, issuing stock, or trading other assets. They are additions in the rollforward but are left out of investing activities and disclosed as noncash investing and financing activities. Later principal payments on a note to the seller are financing outflows.\n\n**Disposals** are a separate line. Their investing inflow is the cash proceeds, reported apart from purchases, never netted against them.\n\nFor Kodiak, all other additions were paid in cash when bought, so there is no payables adjustment:\n\n| | Amount |\n|---|---:|\n| Additions | $260,000 |\n| Less: machine bought with a note to the seller | (90,000) |\n| Cash paid for equipment | $170,000 |\n\nThe $12,000 of sale proceeds is reported as its own investing inflow. See [Cash Flows From the Rollforward](/far/accounting-basics/reconciling-inventory-ppe-and-payables#cash-flows-from-the-rollforward).",
+      "followups": [
+        "How would a machine bought with stock be reported?",
+        "Why aren't proceeds netted against purchases?",
+        "What is Kodiak's net cash used in investing activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00951.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the additions line, not the change in the balance.** $260,000. The $210,000 net change mixes in the disposal.\n2. **Remove noncash acquisitions.** The $90,000 machine was bought with a note to the seller: $260,000 - $90,000 = $170,000.\n3. **Adjust for amounts owed for equipment.** Kodiak paid cash for the other additions when it bought them, so there is nothing to adjust.\n4. **Keep the disposal separate.** The $12,000 of proceeds is its own investing inflow and does not reduce cash paid.\n\nThe answer is $170,000.\n\nOn the exam, the words \"signing a note payable to the seller\" or \"issuing stock\" mark a noncash acquisition. Take it out of cash paid, and expect it in the noncash disclosure instead.",
+      "followups": [
+        "What if the note had been paid off in December?",
+        "How would I find the cost of the equipment sold?",
+        "What is the disposal's book value here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00951.mcq-explain-choices": 1,
+    "MCQ-FAR-00951.mcq-concept": 1,
+    "MCQ-FAR-00951.mcq-steps": 1
+  }
+}

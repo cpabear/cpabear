@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01417",
+  "hash": "d7c0d420bd70",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01417.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3.87. A debt-financed buyback lowers net income by the after-tax interest and lowers the share count by the shares bought. Here the debt costs more after tax than the earnings yield on the shares, so EPS falls from $4.00.\n\n**$3.55.** This is $2,130,000 ÷ 600,000. It charges the new interest but forgets that the $4,000,000 buys back 50,000 shares, leaving 550,000.\n\n**$3.71.** This is $2,040,000 ÷ 550,000, subtracting the full $360,000 of interest. Interest is deductible, so it saves $90,000 of tax, and net income falls only $270,000.\n\n**$3.87.** This is the answer. Interest: $4,000,000 × 9% = $360,000, or $270,000 after tax. Net income: $2,400,000 - $270,000 = $2,130,000. Shares: 600,000 - ($4,000,000 ÷ $80) = 550,000. EPS: $2,130,000 ÷ 550,000 = $3.87.\n\n**$4.36.** This is $2,400,000 ÷ 550,000. It counts the smaller share base but leaves out the interest on the bonds that paid for the buyback.\n\nThe direction check: the bonds cost 9% × (1 - 25%) = 6.75% after tax. The earnings yield on the shares bought is EPS ÷ price = $4.00 ÷ $80 = 5%. Because 6.75% is above 5%, the buyback lowers EPS. The 0.50 debt-to-equity ratio will rise, but it plays no part in the computation.",
+      "followups": [
+        "At what share price would EPS stay at $4.00?",
+        "How would a mid-year buyback change reported EPS?",
+        "Does a higher EPS make shareholders better off?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01417.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests whether borrowing to buy back stock raises or lowers earnings per share.\n\nThe idea: a debt-financed buyback changes both parts of EPS. The new interest lowers net income, and the repurchased shares lower the denominator. EPS rises only if the share count falls by proportionally more than net income.\n\nThe rule: EPS rises when the after-tax interest rate on the debt is below the earnings yield on the shares bought (EPS ÷ price paid, the inverse of the price-earnings ratio), and falls when it is above.\n\nApplied to Polar:\n\n- Earnings yield: $4.00 ÷ $80 = 5%.\n- After-tax cost of the bonds: 9% × (1 - 25%) = 6.75%.\n\nThe debt costs more than the shares earn, so EPS should fall. The computation confirms it: the $4,000,000 buys 50,000 shares, leaving 550,000; net income falls by $270,000 to $2,130,000; and EPS is $2,130,000 ÷ 550,000 = $3.87, down from $4.00.\n\nThe figures assume the buyback happens at the start of the year. Reported EPS uses weighted-average shares, so a buyback during the year would count the retired shares for the part of the year they were outstanding.\n\nSee [Earnings per Share After a Debt-Financed Buyback](/bar/business-analysis-prospective/risk-management#earnings-per-share-after-a-debt-financed-buyback).",
+      "followups": [
+        "Would EPS rise if Polar's shares traded at $50?",
+        "How does the buyback change Polar's debt-to-equity?",
+        "Why use earnings yield instead of the P/E ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01417.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the shares bought.** $4,000,000 ÷ $80 = 50,000 shares, so 600,000 - 50,000 = 550,000 remain.\n2. **Compute the interest.** $4,000,000 × 9% = $360,000.\n3. **Take it net of tax.** $360,000 × (1 - 25%) = $270,000.\n4. **Find the new net income.** $2,400,000 - $270,000 = $2,130,000.\n5. **Compute the new EPS.** $2,130,000 ÷ 550,000 = $3.87.\n6. **Check the direction.** The 6.75% after-tax rate is above the 5% earnings yield ($4.00 ÷ $80), so EPS should fall from $4.00, and it does.\n\nEPS after the transaction is $3.87. On the exam, run the yield comparison first so you know which way the answer should move.",
+      "followups": [
+        "What if the bonds paid 6% instead?",
+        "How would a July 1 buyback change weighted shares?",
+        "Why is the debt-to-equity ratio not needed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01417.mcq-explain-choices": 1,
+    "MCQ-BAR-01417.mcq-concept": 1,
+    "MCQ-BAR-01417.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00554",
+  "hash": "94814d0d8d70",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00554.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $69,498. In an operating lease, the ROU asset is amortized by the straight-line lease cost less the interest on the liability.\n\nTwo amounts drive every choice. Straight-line cost is ($40,000 + $30,000 + $20,000 + $10,000) ÷ 4 = $25,000 a year, and Year 1 interest on the liability is $89,149 × 6% = $5,349.\n\n**$39,498.** This subtracts the $15,000 difference between payments and cost from the liability, $54,498 - $15,000, as if it were accrued rent. Bear has paid $40,000 but recognized only $25,000 of cost, so the $15,000 is prepaid rent, which puts the ROU asset above the liability, not below it.\n\n**$54,498.** This is the lease liability: $89,149 + $5,349 - $40,000. With level payments the two balances stay equal, but with uneven payments they differ by the prepaid or accrued rent.\n\n**$64,149.** This amortizes the ROU asset by the full $25,000 straight-line cost: $89,149 - $25,000. Part of that $25,000 is the $5,349 of interest on the liability. Amortization is only what is left: $25,000 - $5,349 = $19,651.\n\n**$69,498.** This is the answer: $89,149 - $19,651 = $69,498. As a check, it equals the $54,498 liability plus the $15,000 of prepaid rent.\n\nThe warehouse's 30-year economic life is there to distract: the lease is already classified as an operating lease, and the life does not enter the computation.",
+      "followups": [
+        "What would the ROU asset be at the end of Year 2?",
+        "What journal entries does Bear record for Year 1?",
+        "How would rising payments change the relationship?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00554.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an operating lease's ROU asset is measured after commencement when payments are uneven. The single lease cost is straight-line, but the cash is not, so the ROU asset and the lease liability drift apart.\n\nThe rule:\n\n- The **lease liability** is accounted for like a loan: interest increases it and payments reduce it.\n- The **ROU asset** is amortized by whatever keeps total cost straight-line: the straight-line lease cost minus the interest on the liability.\n- As a result, the ROU asset equals the liability **plus prepaid rent** (payments in excess of cost) or **minus accrued rent** (cost in excess of payments).\n\n| Year 1 | Lease liability | ROU asset |\n|---|--:|--:|\n| Commencement | $89,149 | $89,149 |\n| Interest ($89,149 × 6%) | 5,349 | |\n| Payment | (40,000) | |\n| Amortization ($25,000 - $5,349) | | (19,651) |\n| December 31, Year 1 | $54,498 | $69,498 |\n\nBear's payments fall over time, so in Year 1 it pays more than the $25,000 of cost it recognizes: $40,000 - $25,000 = $15,000 of prepaid rent, and $54,498 + $15,000 = $69,498. That is why the ROU asset is $69,498. See [Uneven Payments and the ROU Asset](/far/special-topics-and-transactions/lease-accounting#uneven-payments-and-the-rou-asset).",
+      "followups": [
+        "Does Bear record the prepaid rent as a separate asset?",
+        "How would a lease incentive change the ROU asset here?",
+        "Why is the amortization called a plug?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00554.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Straight-line lease cost.** Total payments: $40,000 + $30,000 + $20,000 + $10,000 = $100,000. $100,000 ÷ 4 = $25,000 a year.\n2. **Interest on the liability.** $89,149 × 6% = $5,349.\n3. **ROU asset amortization.** $25,000 - $5,349 = $19,651.\n4. **ROU asset at year-end.** $89,149 - $19,651 = $69,498.\n5. **Check against the liability.** Liability: $89,149 + $5,349 - $40,000 = $54,498. Prepaid rent: $40,000 paid - $25,000 of cost = $15,000. $54,498 + $15,000 = $69,498.\n\nThe ROU asset at December 31, Year 1, is $69,498.\n\nOn the exam, decide whether the payments run ahead of the cost (prepaid rent, asset above the liability) or behind it (accrued rent, asset below the liability) before adding or subtracting.",
+      "followups": [
+        "What is the lease liability at the end of Year 2?",
+        "Is the $5,349 reported as interest expense?",
+        "How does Grizzly's rising-payment example in the chapter differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00554.mcq-explain-choices": 1,
+    "MCQ-FAR-00554.mcq-concept": 1,
+    "MCQ-FAR-00554.mcq-steps": 1
+  }
+}

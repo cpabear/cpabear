@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00195",
+  "hash": "b3be0bee320b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00195.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $750. For 2026, an employer's educational assistance program can pay up to $5,250 of an employee's student loan principal or interest tax-free.\n\n**$0.** This excludes the whole $6,000. The exclusion for educational assistance, student loan payments included, is capped at $5,250 for 2026, so the excess is taxable.\n\n**$600.** This uses $5,400, the limit for 2027: $6,000 - $5,400 = $600. The limit is indexed only after 2026, so it is $5,250 for 2026.\n\n**$750.** This is the answer. $6,000 - $5,250 = $750, which Jordan reports as taxable wages.\n\n**$6,000.** This treats the exclusion for student loan payments as having expired after 2025. OBBBA made it permanent.\n\nThe $1,800 of interest Jordan paid personally does not change the answer. It is a separate benefit: deductible above the line, up to $2,500, subject to the MAGI phase-out. Jordan's being single and nobody's dependent keeps that deduction available.",
+      "followups": [
+        "Who cannot take the student loan interest deduction?",
+        "Is student debt forgiven in 2026 taxable?",
+        "Is a loan discharged at the student's death taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00195.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exclusion for student loan payments made through an employer's educational assistance program under §127.\n\nIn plain English, an employer can help pay off an employee's student loans as a tax-free fringe benefit, but only up to a yearly dollar cap. Anything above the cap is simply more pay.\n\nThe rules from the chapter:\n\n1. An employer's educational assistance program can pay up to **$5,250 a year** of an employee's student loan principal or interest tax-free under §127.\n2. OBBBA made this permanent and indexes the $5,250 **after 2026** ($5,400 for 2027).\n3. Interest the employee pays personally is a separate benefit: deductible above the line, up to $2,500 a year, phased out at higher MAGI, and not available to married taxpayers filing separately or to someone claimed as a dependent.\n\n| Jordan, 2026 | Amount |\n|---|---:|\n| Bear's payment of loan principal | $6,000 |\n| §127 exclusion for 2026 | (5,250) |\n| Taxable wages | $750 |\n\nBear gave Jordan no other educational assistance, so the full $5,250 is available for the loan payment. The year matters: $5,400 applies only from 2027. So Jordan includes $750. The $1,800 of interest Jordan paid personally is a possible above-the-line deduction and does not change the exclusion. See [Student Loans](/tcp/personal-financial-planning/#student-loans).",
+      "followups": [
+        "What if Bear's payment had been made in 2027?",
+        "Can Jordan deduct all $1,800 of interest?",
+        "Does the $5,250 cover loan interest as well as principal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00195.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the exclusion limit for the year.** $5,250 for 2026; indexing starts only after 2026.\n2. **Check for other educational assistance.** None, so the whole $5,250 is available for the loan payment.\n3. **Compare the payment with the limit.** Bear paid $6,000 of principal.\n4. **Compute the excess.** $6,000 - $5,250 = $750 of taxable wages.\n5. **Set aside the interest Jordan paid.** The $1,800 is a separate question: a possible above-the-line deduction up to $2,500, subject to the phase-out. It does not change the amount Jordan includes.\n\nAnswer: $750.\n\nExam tip: OBBBA changed several dollar limits with different start dates. Match the limit to the year in the stem before you compute.",
+      "followups": [
+        "How much would Jordan include for a 2027 payment?",
+        "Could Jordan deduct the interest if claimed as a dependent?",
+        "What if Bear had paid only $5,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00195.mcq-explain-choices": 1,
+    "MCQ-TCP-00195.mcq-concept": 1,
+    "MCQ-TCP-00195.mcq-steps": 1
+  }
+}

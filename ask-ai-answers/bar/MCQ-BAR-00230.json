@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00230",
+  "hash": "11b6fa739d7d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00230.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3.12 years. Payback divides the investment by the annual incremental after-tax cash flow. Depreciation is $320,000 ÷ 4 = $80,000 a year. The cash flow is the after-tax net savings plus the tax depreciation saves: ($140,000 - $30,000) × 75% + $80,000 × 25% = $82,500 + $20,000 = $102,500. Payback is $320,000 ÷ $102,500 = 3.12 years.\n\n**1.97 years.** This adds the full $80,000 of depreciation to the after-tax savings: $82,500 + $80,000 = $162,500, and $320,000 ÷ $162,500 = 1.97. Depreciation was never subtracted from the savings, so there is nothing to add back. It enters the cash flow only through the $20,000 of tax it saves.\n\n**2.91 years.** This ignores income taxes, using the $110,000 of pretax net savings: $320,000 ÷ $110,000 = 2.91. The savings are taxed, and depreciation saves tax, so the annual cash flow is $102,500.\n\n**3.12 years.** This is the answer, as computed above.\n\n**3.82 years.** This charges the $25,000 of allocated plant overhead against the welder: ($110,000 - $25,000) × 75% + $20,000 = $83,750, and $320,000 ÷ $83,750 = 3.82. That overhead exists whether or not Grizzly buys the welder, so it is not incremental.",
+      "followups": [
+        "How do I check the cash flow using net income?",
+        "Why is the allocated overhead not incremental?",
+        "What does payback leave out that NPV captures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00230.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests incremental after-tax cash flows, the base for every cost-benefit measure in the chapter, used here for payback.\n\nThe idea: only amounts that change because of the decision count. The welder changes labor costs and maintenance, and through depreciation it changes taxes. It does not change the plant overhead Grizzly already incurs; the accounting system only reassigns part of that overhead to the welder on paper.\n\nThe rule: build the annual cash flow the way the chapter does for Bear Co.\n\n| Item | Annual amount |\n|---|---:|\n| Labor savings | $140,000 |\n| Added maintenance | (30,000) |\n| Pretax cash savings | $110,000 |\n| Income tax on the savings (25%) | (27,500) |\n| Tax saved by depreciation ($80,000 × 25%) | 20,000 |\n| Net cash flow | $102,500 |\n\nDepreciation is not a cash cost, so it enters only through the tax it saves. The $25,000 of allocated overhead stays out because it exists with or without the welder.\n\nPayback period = Investment ÷ Annual cash flow = $320,000 ÷ $102,500 = 3.12 years.\n\nThe chapter computes payback from the same cash flows as NPV and the benefit-cost ratio; for Bear Co.'s automated line it is $600,000 ÷ $187,500 = 3.2 years. See [Identify and Time the Costs and Benefits](/bar/business-analysis-prospective/planning-techniques#identify-and-time-the-costs-and-benefits).",
+      "followups": [
+        "Would overhead count if the welder created new overhead?",
+        "How does payback differ from NPV?",
+        "Why does depreciation enter only through its tax saving?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00230.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute depreciation.** $320,000 ÷ 4 = $80,000 a year.\n2. **Find the pretax cash savings.** $140,000 of labor savings - $30,000 of maintenance = $110,000. Leave out the $25,000 of allocated overhead, which is not incremental.\n3. **Tax the savings.** $110,000 × (1 - 25%) = $82,500.\n4. **Add the depreciation tax shield.** $80,000 × 25% = $20,000.\n5. **Find the annual cash flow.** $82,500 + $20,000 = $102,500.\n6. **Compute payback.** $320,000 ÷ $102,500 = 3.12 years.\n\nThe answer is 3.12 years.\n\nOn the exam, check the cash flow a second way: net income rises ($110,000 - $80,000) × 75% = $22,500, and adding back the $80,000 of depreciation gives $102,500.",
+      "followups": [
+        "What if the tax rate were 40%?",
+        "What if maintenance cost $50,000 a year?",
+        "How much does the welder add to net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00230.mcq-explain-choices": 1,
+    "MCQ-BAR-00230.mcq-concept": 1,
+    "MCQ-BAR-00230.mcq-steps": 1
+  }
+}

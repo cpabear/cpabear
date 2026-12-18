@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01127",
+  "hash": "977a6de05bf3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01127.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Under §737, a partner who contributed appreciated property and receives other property within 7 years recognizes the lesser of two amounts: the other property's value over his outside basis, or his net precontribution gain.\n\n**$0.** This applies the general rule that a property distribution produces no gain. That rule gives way here: Jordan contributed appreciated land less than 7 years ago, Kodiak still holds it, and he receives other property. Without §737, he would have swapped his appreciated land for equipment tax-free.\n\n**$30,000.** This is Kodiak's own appreciation on the equipment ($130,000 - $100,000). Section 737 does not tax the partnership's appreciation on the distributed property. It measures the gain against Jordan's outside basis and his precontribution gain.\n\n**$40,000.** This is the answer. The first amount is $130,000 - $60,000 = $70,000. The second, his net precontribution gain, is the gain he would recognize if Kodiak distributed the land to another partner: $150,000 - $110,000 = $40,000. The lesser is $40,000.\n\n**$70,000.** This stops after the first amount. Section 737 caps the gain at the net precontribution gain, which is only $40,000. The $20,000 rise in the land's value since the contribution is not part of the cap.\n\nAfter the distribution, Jordan's outside basis rises to $100,000, the equipment takes Kodiak's $100,000 basis, and Kodiak's basis in the land rises to $150,000, so none of Jordan's built-in gain remains.",
+      "followups": [
+        "What if Kodiak distributed the land back to Jordan?",
+        "What if the distribution came in 2029?",
+        "How would $20,000 of cash change the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01127.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests §737, the rule that taxes a contributing partner who receives other property within 7 years.\n\nThe idea: a partner who contributes appreciated land and later takes equipment out has, in substance, swapped the land for the equipment. Without a special rule, the swap would be tax-free, and the precontribution gain could escape.\n\nThe rule: when a partner who contributed appreciated property receives other property within 7 years after the contribution, while the partnership still holds the contributed property, the partner recognizes gain equal to the lesser of (1) the FMV of the other property minus the partner's outside basis just before the distribution, reduced by any money received, or (2) the partner's net precontribution gain, the gain the partner would recognize under §704(c) if the partnership distributed the contributed property to another partner. The gain increases the partner's outside basis before the distributed property's basis is set, and it increases the partnership's basis in the contributed property.\n\nApplied here: Jordan's first amount is $130,000 - $60,000 = $70,000. His net precontribution gain is $150,000 - $110,000 = $40,000. He recognizes $40,000. His outside basis becomes $100,000, the equipment takes Kodiak's $100,000 basis, and Kodiak's basis in the land becomes $150,000.\n\nSee [Receiving Other Property Within 7 Years (§737)](/tcp/entity-tax-planning/tax-planning-for-partnerships#receiving-other-property-within-7-years-737).",
+      "followups": [
+        "How does §737 differ from the rule for distributions to others?",
+        "Why doesn't the later $20,000 of appreciation count?",
+        "What is Jordan's basis in the equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01127.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that §737 applies.** Jordan contributed appreciated land in June 2021, receives other property in March 2026 (within 7 years), and Kodiak still holds the land.\n2. **First amount.** Equipment FMV minus outside basis, with no cash to subtract: $130,000 - $60,000 = $70,000.\n3. **Second amount, net precontribution gain.** Built-in gain at contribution: $150,000 - $110,000 = $40,000.\n4. **Take the lesser.** $40,000.\n5. **Adjust bases.** Outside basis: $60,000 + $40,000 = $100,000. Equipment: lesser of $100,000 inside basis or $100,000 outside basis = $100,000. Kodiak's land: $110,000 + $40,000 = $150,000.\n\nThe answer is $40,000. On the exam, compute both amounts every time; whichever is smaller is the gain.",
+      "followups": [
+        "What if Jordan's outside basis were $100,000?",
+        "What if Kodiak had sold the land before the distribution?",
+        "When does the 7-year window close for Jordan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01127.mcq-explain-choices": 1,
+    "MCQ-TCP-01127.mcq-concept": 1,
+    "MCQ-TCP-01127.mcq-steps": 1
+  }
+}

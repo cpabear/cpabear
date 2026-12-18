@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00658",
+  "hash": "3cd6a65c8b2c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00658.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000, a full year of Section 197 amortization: $1,800,000 ÷ 180 months = $10,000 a month, × 12 months. Grizzly's books record nothing for the goodwill, so the whole deduction is subtracted on Schedule M-1.\n\n**$0.** This follows the books. Grizzly is publicly traded, so it does not amortize goodwill on its books; it only tests it for impairment. But for tax, goodwill acquired in a purchase of a business's assets is a Section 197 intangible, amortized straight-line over 15 years whatever the books do.\n\n**$60,000.** This takes six months: $10,000 × 6. That was the right amount for 2025, when amortization began in July, the month of acquisition. 2026 is a full year.\n\n**$120,000.** This is the answer: $1,800,000 ÷ 15 = $120,000 for the year, with no book amortization or impairment to offset it.\n\n**$180,000.** This amortizes over 10 years: $1,800,000 ÷ 10. Ten years or less is the period a private company may elect for amortizing goodwill on its books. The tax period is always 15 years.\n\nThe difference is temporary: the return and the books recover the same $1,800,000 cost, just on different schedules.",
+      "followups": [
+        "What if Grizzly's books recorded an impairment loss in 2026?",
+        "Can the tax amortization period ever be shorter than 15 years?",
+        "Does this difference create a deferred tax liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00658.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how goodwill bought with a business is recovered on two very different schedules.\n\n| | Books | Tax return |\n|---|---|---|\n| Public company | No amortization; impairment testing, with a write-down only when impaired | Section 197: straight-line over 15 years (180 months) from the month acquired |\n| Private company | May elect to amortize over ten years or less | Same 15-year rule |\n\nBecause the two schedules differ, the corporation adjusts every year on Schedule M-1. It subtracts the tax amortization, a deduction on the return that the books do not take. In a year its books record an impairment loss, it adds that loss back, because the return does not deduct it. Both are temporary differences, since the books and the return recover the same cost over time.\n\nGrizzly is publicly traded and recorded no impairment, so its books show nothing for 2026. Its return deducts $1,800,000 ÷ 15 = $120,000 for a full year, and Grizzly subtracts $120,000. (For 2025, the acquisition year, it subtracted $10,000 × 6 = $60,000 for July through December.) See [Goodwill](/reg/taxation-of-entities/book-tax-differences#goodwill).",
+      "followups": [
+        "How would Schedule M-3 report this amortization?",
+        "What if Grizzly were private and amortized over ten years?",
+        "Why does the tax amortization start in July 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00658.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the tax treatment.** Goodwill acquired in an asset purchase is a Section 197 intangible, amortized over 180 months from the month acquired, July 2025.\n2. **Find the monthly amount.** $1,800,000 ÷ 180 = $10,000.\n3. **Count the months in 2026.** All 12: $10,000 × 12 = $120,000.\n4. **Find the book amount.** Grizzly is public and recorded no amortization or impairment: $0.\n5. **Compute the adjustment.** The return deducts $120,000 and the books $0, so subtract $120,000.\n\nOn the exam, the acquisition month matters only in the first year (6 months here for 2025). Every full year after that is one-fifteenth of the cost.",
+      "followups": [
+        "What will Grizzly subtract for 2027?",
+        "What if the goodwill had been acquired on October 1, 2025?",
+        "How much tax amortization remains after 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00658.mcq-explain-choices": 1,
+    "MCQ-REG-00658.mcq-concept": 1,
+    "MCQ-REG-00658.mcq-steps": 1
+  }
+}

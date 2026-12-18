@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01074",
+  "hash": "e65d3ba52b55",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01074.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $90,000. Both entities take a carryover basis in contributed property, but a corporation adds any gain the shareholder recognizes, and only the corporate formation triggers gain here.\n\n**$5,000; $0.** These are Dana's own bases, not the business's. Her outside basis in the partnership is $50,000 - $90,000 + $45,000 = $5,000, and her stock basis in the corporation is $50,000 - $90,000 + $40,000 = $0. The question asks for the entity's basis in the equipment.\n\n**$50,000; $50,000.** The partnership amount is right, but this leaves out the §357(c) gain in the corporation. Dana's $90,000 liability exceeds her $50,000 basis by $40,000, she recognizes that gain, and the corporation adds it to its carryover basis.\n\n**$50,000; $90,000.** This is the answer. In the partnership, Dana keeps a $45,000 share of the liability, so her net relief of $45,000 is less than her basis, no gain arises, and the partnership's basis is $50,000. In the S corporation, the full $90,000 counts, Dana recognizes $40,000 of gain, and the corporation's basis is $50,000 + $40,000 = $90,000.\n\n**$90,000; $90,000.** This treats the partnership like the corporation, as if Dana recognized $40,000 of gain there too and the partnership added it. A partner keeps her share of partnership debt, so only net relief is compared with basis, and the partnership's basis is simply carried over.\n\n| | Partnership (§721) | S corporation (§351) |\n|---|---|---|\n| Relief that counts | $45,000 | $90,000 |\n| Dana's gain | $0 | $40,000 |\n| Entity's basis in equipment | $50,000 | $90,000 |\n| Dana's own basis | $5,000 | $0 |",
+      "followups": [
+        "Would a C corporation give a different answer?",
+        "What is Kim's basis in each entity?",
+        "Why does S corporation debt never add to shareholder basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01074.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the chapter's comparison of formations, and in particular how liabilities and the entity's basis differ between a corporation and a partnership.\n\nThe idea: an S corporation is formed exactly like a C corporation, under §351, so for formation the comparison is corporation versus partnership. After the control test, the biggest difference is how each treats a liability that comes in with the property. A partner keeps a share of the debt, so only her net relief counts against her basis. A shareholder keeps none, so the whole liability counts.\n\nThe rule, from the comparison table:\n\n- **Corporation (C or S):** gain if liabilities exceed basis (§357(c)); the entity's basis is carryover plus gain recognized; entity debt never adds to a shareholder's basis.\n- **Partnership:** gain only if net liability relief exceeds basis; the entity's basis is carryover; a partner's basis includes a share of entity debt.\n\nApplied to Dana: in the partnership, her net relief is $90,000 - $45,000 = $45,000, less than her $50,000 basis, so there is no gain, and the partnership's basis in the equipment is $50,000. In the S corporation, the $90,000 liability exceeds her $50,000 basis by $40,000, which she recognizes, so the corporation's basis is $90,000. This is why mortgaged property is usually easier to contribute to a partnership.\n\nSee [Comparing Formations](/tcp/entity-tax-planning/formation-and-liquidation#comparing-formations).",
+      "followups": [
+        "How is equity for services treated in each entity?",
+        "What happens if a §351 exchange fails the control test?",
+        "Why does a partnership have no control requirement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01074.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Partnership: Dana's share of the liability.** 50% × $90,000 = $45,000.\n2. **Partnership: net relief.** $90,000 - $45,000 = $45,000, less than her $50,000 basis, so no gain.\n3. **Partnership: basis in equipment.** Carryover, $50,000.\n4. **S corporation: control.** Dana and Kim together own 100%, so §351 applies.\n5. **S corporation: §357(c) gain.** $90,000 liability - $50,000 basis = $40,000.\n6. **S corporation: basis in equipment.** $50,000 + $40,000 = $90,000.\n\nThe answer is $50,000; $90,000. On the exam, run each entity's liability test separately, and keep the entity's basis in the property apart from the owner's basis in her interest.",
+      "followups": [
+        "What is Dana's stock basis in the S corporation?",
+        "What if the liability were only $40,000?",
+        "How would a C corporation formation differ here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01074.mcq-explain-choices": 1,
+    "MCQ-TCP-01074.mcq-concept": 1,
+    "MCQ-TCP-01074.mcq-steps": 1
+  }
+}

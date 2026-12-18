@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01427",
+  "hash": "ea0ae60088ac",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01427.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is least privilege. Users should receive only the access their job requires, and copying the warehouse manager's account gave the receiving clerk far more than recording receipts needs.\n\n**Least privilege.** This is the answer. The clerk's job is to record goods received. Viewing the customer master file, running sales reports, and seeing product costs are not part of it. Building her account by copying someone else's handed her the manager's access instead of access designed for her role.\n\n**Segregation of incompatible access.** Segregation keeps one person from holding access that, combined, would let that person commit an error or fraud and conceal it, such as creating vendors and approving payments. The clerk cannot approve purchases, release payments, or change master data, so her extra read access creates no such combination. Confusing too much access with incompatible access leads to this choice.\n\n**Prompt removal of access.** This principle applies when employees leave or change jobs and their old access should end. The clerk is new and still in the job her account was set up for.\n\n**Control over privileged access.** Privileged access is administrator-level power, such as creating users, changing permissions, or editing data directly in the database. The clerk's extra access is to view ordinary files and reports.\n\nThe facts that she cannot approve, pay, or change master data are there to rule out segregation and privileged access, which leaves least privilege as the principle at stake.",
+      "followups": [
+        "How would a periodic access review catch this?",
+        "What access would be incompatible for a receiving clerk?",
+        "How do role-based permissions support least privilege?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01427.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests least privilege, one of the principles behind managing access. The idea is simple: each person should be able to do their job and nothing more, because every extra permission is one more way for data to be seen, changed, or misused.\n\nThe chapter lists the principles of effective access management:\n\n- **Least privilege**: users receive only the access their job requires.\n- **Segregation of incompatible access**: one user cannot hold access that together allows an error or fraud to be committed and hidden.\n- **Control of privileged access**: administrator access is limited and watched.\n- **Prompt removal**: access ends when people leave or change jobs.\n- **Periodic reviews**: managers confirm that each user's access is still appropriate.\n\nApplied to Kodiak: the receiving clerk's job needs access to record receipts. Because IT copied the warehouse manager's account, she can also view the customer master file, run sales reports, and see product costs. None of that is incompatible with her job, and none of it is administrator power, but all of it goes beyond what she needs. That is a least privilege failure. The fix is to build her access from a role defined for receiving, and periodic reviews should catch other accounts set up this way.\n\nSee [Managing Access](/aud/internal-control/information-technology-controls#managing-access).",
+      "followups": [
+        "What makes two kinds of access incompatible?",
+        "What should happen to access when an employee transfers?",
+        "Who should perform the periodic access reviews?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01427.mcq-explain-choices": 1,
+    "MCQ-AUD-01427.mcq-concept": 1
+  }
+}

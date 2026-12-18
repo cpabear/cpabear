@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00470",
+  "hash": "ddfe7e2cd6f9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00470.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$30,000 decrease in retained earnings at January 1, Year 2.\" An error in previously issued statements is a prior period adjustment: it is corrected, net of tax, in the beginning retained earnings of the earliest period presented, and the prior periods presented are restated.\n\n**$30,000 decrease in retained earnings at January 1, Year 2.** This is the answer. The missing depreciation overstated Year 1 income by $40,000 before tax. The tax return was right, so Bear's books recorded $40,000 × 25% = $10,000 too much deferred tax. Net of tax, the overstatement is $40,000 - $10,000 = $30,000. Bear presents Year 2 and Year 3, so the earliest period is Year 2, and the adjustment goes to January 1, Year 2.\n\n**$30,000 decrease in retained earnings at January 1, Year 3.** This has the right amount on the wrong date. With comparative statements, the adjustment goes to the opening balance of the earliest period presented, Year 2. Once Year 2 is restated, its corrected ending balance becomes January 1, Year 3, so no separate adjustment is needed there.\n\n**$40,000 decrease in retained earnings at January 1, Year 2.** This ignores the tax effect. Because the tax return deducted the depreciation correctly, the books overstated deferred tax by $10,000 along with the income, so retained earnings is overstated by only $30,000.\n\n**$40,000 of additional depreciation expense in Year 3.** This runs the correction through current income. An error in previously issued statements is corrected in retained earnings, not in the current year's net income.\n\n```journal\nDr. Retained Earnings[e] 30,000\nDr. Deferred Tax Liability[l] 10,000\nCr. Accumulated Depreciation[ca] 40,000\n```",
+      "followups": [
+        "What if Bear presented only Year 3 statements?",
+        "What if the tax return had also omitted the depreciation?",
+        "How is the restated Year 2 shown in comparatives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00470.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a company corrects a material error in statements it has already issued.\n\nThe idea: an error belongs to the period in which it happened. Charging it to this year's income would distort two years, the one that was wrong and the current one. So the correction goes back to where it belongs, through retained earnings.\n\nThe rule (ASC 250): a **prior period adjustment** is reported, **net of tax**, as an adjustment to the **beginning balance of retained earnings for the earliest period presented**, and any prior periods presented are restated.\n\nApplied to Bear:\n\n| Item | Amount |\n|---|---:|\n| Year 1 depreciation omitted (income overstated before tax) | $40,000 |\n| Tax effect: deferred tax overstated, $40,000 × 25% | (10,000) |\n| **Overstatement of retained earnings, net of tax** | **$30,000** |\n\nBear presents Year 2 and Year 3, so the earliest period is Year 2. Its beginning retained earnings, at January 1, Year 2, is reduced by $30,000, and the Year 2 statements are restated. The correcting entry debits Retained Earnings $30,000 and Deferred Tax Liability $10,000 and credits Accumulated Depreciation $40,000.\n\nTwo details drive the answer: the tax effect, which depends on whether the tax return had the same error, and the date, which depends on how many years are presented. See [Prior Period Adjustments](/far/equity/stockholders-equity#prior-period-adjustments).",
+      "followups": [
+        "How is a change in accounting principle reported differently?",
+        "Why is the deferred tax liability debited here?",
+        "Does a prior period adjustment ever affect current net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00470.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the item.** A material error in the Year 1 statements, found in Year 3: a prior period adjustment, not Year 3 expense.\n2. **Find the pretax effect.** Omitting $40,000 of depreciation overstated Year 1 income before tax by $40,000.\n3. **Find the tax effect.** The tax return was correct, so the books overstated deferred tax expense by $40,000 × 25% = $10,000.\n4. **Net it.** $40,000 - $10,000 = $30,000 overstatement of retained earnings, so the correction is a $30,000 decrease.\n5. **Pick the date.** The statements present Year 2 and Year 3, so adjust beginning retained earnings of the earliest period: January 1, Year 2.\n\nBear reports a $30,000 decrease in retained earnings at January 1, Year 2.\n\nOn the exam, check how many years are presented before you choose the date. With single-year statements, the same correction would go to January 1, Year 3.",
+      "followups": [
+        "What if the tax rate were 30%?",
+        "What is the correcting entry for this error?",
+        "Would Year 2 net income change in the restated statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00470.mcq-explain-choices": 1,
+    "MCQ-FAR-00470.mcq-concept": 1,
+    "MCQ-FAR-00470.mcq-steps": 1
+  }
+}

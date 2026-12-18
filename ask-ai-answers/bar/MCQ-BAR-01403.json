@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01403",
+  "hash": "728e4df0b499",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01403.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Less time until the option expires.\" Intrinsic value depends only on the stock price and the exercise price; every other input changes an option's value through its time value.\n\n**A higher price for the stock.** The stock price is one of the two inputs to a call's intrinsic value, the stock price less the exercise price. A higher price raises intrinsic value above the current $50 - $45 = $5.00, so this change fails the condition that intrinsic value stay the same.\n\n**A lower exercise price.** The exercise price is the other input to intrinsic value. Lowering it to $42, for example, would raise intrinsic value to $8.00. Like a higher stock price, it changes intrinsic value.\n\n**Higher volatility of the stock price.** Volatility does leave intrinsic value alone and works through time value, but it moves time value the wrong way. Bigger price swings raise the chance of a large payoff before expiration, while the holder's loss is capped, so time value rises.\n\n**Less time until the option expires.** This is the answer. Time to expiration does not enter intrinsic value. Less time leaves less chance for the stock to rise further above $45 before expiration, so buyers pay less for that chance, and time value falls from its current $7.40 - $5.00 = $2.40. At expiration, time value reaches zero, and the call is worth exactly its intrinsic value, $5.00 if the stock is still at $50.",
+      "followups": [
+        "What is a put's intrinsic value at these prices?",
+        "When is an option at the money?",
+        "How does a higher risk-free rate affect a call's value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01403.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the split of an option's price into intrinsic value and time value. Intrinsic value is what the option would be worth if it had to be exercised right now. For a call, that is the stock price less the exercise price, but never less than zero. Time value is the rest of the price: what a buyer pays for the chance that the stock moves further in the holder's favor before expiration.\n\nThe rule: option value = intrinsic value + time value. Only the stock price and the exercise price enter intrinsic value. The other Black-Scholes inputs (volatility, time to expiration, the risk-free rate, and dividends) change the option's value only through its time value. As expiration nears, time value shrinks, and at expiration it is zero.\n\nApplied to Polar's call: intrinsic value is $50 - $45 = $5.00, so the call is in the money, and time value is $7.40 - $5.00 = $2.40. To lower time value without touching intrinsic value, the change must come from an input other than the stock price or the exercise price, and it must shrink the value of the chance the call still has. Less time to expiration does exactly that. Higher volatility would also leave intrinsic value alone, but it would raise time value.\n\nThe chapter's section on [Intrinsic Value and Time Value](/bar/business-analysis-prospective/investment-alternatives#intrinsic-value-and-time-value) works an example with a call and a put.",
+      "followups": [
+        "Can an out-of-the-money option still have value?",
+        "What happens to time value at expiration?",
+        "How would higher dividends affect this call's value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01403.mcq-explain-choices": 1,
+    "MCQ-BAR-01403.mcq-concept": 1
+  }
+}

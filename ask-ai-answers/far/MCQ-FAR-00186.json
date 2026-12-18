@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00186",
+  "hash": "78c5053a50b8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00186.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $43,800. Kodiak's balance comes out of the pool and is measured on its own: the pool needs $13,800 and Kodiak needs $30,000.\n\n**$19,800.** This applies the 15% pool rate to Kodiak's balance as if it were like the rest: 1% of $300,000 ($3,000) + 4% of $120,000 ($4,800) + 15% of $80,000 ($12,000) = $19,800. Kodiak filed for bankruptcy and no longer shares the pool's risk characteristics, so it is evaluated on its own, and Grizzly expects to lose 75% of it, not 15%.\n\n**$23,800.** This takes Kodiak out of the pool but uses 25% as its loss rate: $13,800 + 25% of $40,000 ($10,000) = $23,800. Grizzly expects to collect 25%, so it expects to lose the other 75%: $40,000 × 75% = $30,000.\n\n**$43,800.** This is the answer. The pool without Kodiak requires $3,000 + $4,800 + 15% of the remaining $40,000 over 60 days ($6,000) = $13,800. Kodiak requires $30,000. Together, $13,800 + $30,000 = $43,800.\n\n**$49,800.** This adds Kodiak's $30,000 but leaves its balance in the over-60-day pool too, so 15% of the same $40,000 is counted a second time: $19,800 + $30,000 = $49,800. A receivable taken out for individual evaluation leaves the pool.\n\nThe $6,000 unadjusted credit balance is there to distract. It does not change the allowance reported, only the expense needed to reach it: $43,800 - $6,000 = $37,800 of credit loss expense.",
+      "followups": [
+        "What journal entry records the $37,800 of expense?",
+        "What if the allowance began with a debit balance?",
+        "Why would leaving Kodiak in the pool double count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00186.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the allowance is estimated when one customer no longer looks like the rest.\n\nUnder CECL, receivables are usually measured in **pools** that share risk characteristics, such as customer type, credit rating, or age. An aging schedule is one way to do it: older groups get higher loss rates because they are less likely to be collected. But a receivable that no longer shares the pool's characteristics, such as the balance of a customer that has filed for bankruptcy, is **taken out of the pool and evaluated on its own**. Its allowance is the part of the balance the entity does not expect to collect. Leaving it in the pool as well would count its loss twice.\n\nEither way, the result is the **required ending balance** of the allowance. Credit loss expense is whatever adjustment brings the allowance to that balance.\n\nFor Grizzly:\n\n| Group | Balance | Rate | Allowance |\n|---|---:|---:|---:|\n| Current | $300,000 | 1% | $3,000 |\n| 1-60 days past due | 120,000 | 4% | 4,800 |\n| Over 60 days, excluding Kodiak | 40,000 | 15% | 6,000 |\n| Kodiak, evaluated alone | 40,000 | 75% | 30,000 |\n| **Total** | **$500,000** | | **$43,800** |\n\nThe allowance reported is $43,800. The $6,000 already in the account sets the expense, $37,800, not the balance:\n\n```journal\nDec 31, Year 2\nDr. Credit loss expense[x] 37,800\nCr. Allowance for credit losses[ca] 37,800\n```\n\nSee [Estimating the Allowance](/far/assets/cash-and-receivables#estimating-the-allowance).",
+      "followups": [
+        "How does the percentage of receivables approach differ?",
+        "What practical expedient applies to current receivables?",
+        "When is a receivable evaluated on its own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00186.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pull Kodiak out of the pool.** It no longer shares the pool's risk characteristics. The over-60-day group drops to $80,000 - $40,000 = $40,000.\n2. **Apply the pool rates.** Current: $300,000 × 1% = $3,000. 1-60 days: $120,000 × 4% = $4,800. Over 60 days: $40,000 × 15% = $6,000.\n3. **Total the pool.** $3,000 + $4,800 + $6,000 = $13,800.\n4. **Measure Kodiak alone.** Grizzly expects to collect 25%, so it expects to lose 75%: $40,000 × 75% = $30,000.\n5. **Add for the required allowance.** $13,800 + $30,000 = $43,800.\n6. **Ignore the unadjusted balance for this question.** It sets credit loss expense ($43,800 - $6,000 = $37,800), not the balance reported.\n\nOn the exam, watch whether a rate is given as expected collection or expected loss. \"Expects to collect 25%\" means a 75% loss.",
+      "followups": [
+        "What would net receivables be after the adjustment?",
+        "What if Grizzly expected to collect 40% from Kodiak?",
+        "How would a $3,000 debit balance change the expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00186.mcq-explain-choices": 1,
+    "MCQ-FAR-00186.mcq-concept": 1,
+    "MCQ-FAR-00186.mcq-steps": 1
+  }
+}

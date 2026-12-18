@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01819",
+  "hash": "29369c10024a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01819.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $366,010. Unused leave is measured at each employee's pay rate as of the statement date, plus salary-related payments directly and incrementally tied to paying it.\n\n**$340,000.** This prices the hours at the right rates, 6,000 × $40 + 4,000 × $25, but stops there. GASB 101 adds salary-related payments such as the employer's share of Social Security and Medicare taxes, which the county will owe when it pays the leave.\n\n**$348,786.** This uses the rates in effect when most of the leave was earned: 6,000 × $38 + 4,000 × $24 = $324,000, plus 7.65%. Unused leave is measured at the pay rate as of the statement date, not the rate when it was earned.\n\n**$366,010.** This is the answer: $340,000 × 1.0765. Each group's hours are priced at its own December 31, Year 2, rate, and the employer's 7.65% is added.\n\n**$402,611.** This applies the 10% raise that takes effect on January 1, Year 3: $374,000 plus 7.65%. The raise comes after the statement date, so it is not part of the measurement.\n\n| Group | Hours | Rate | Amount |\n|---|--:|--:|--:|\n| Public safety | 6,000 | $40 | $240,000 |\n| General government | 4,000 | $25 | 100,000 |\n| Salary-related payments, 7.65% | | | 26,010 |\n| **Liability** | | | **$366,010** |",
+      "followups": [
+        "How is leave used but not yet paid measured?",
+        "How would the governmental funds report this liability?",
+        "Is sick leave measured the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01819.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how GASB 101 measures compensated absences. Once leave qualifies as a liability, the question is what it will cost to settle. GASB 101 answers with the pay the government would owe at the statement date, plus the payroll taxes that come with paying it.\n\nThe rule: unused leave is generally measured at each employee's pay rate as of the statement date, and leave used but not yet paid at the amount to be paid. Both include salary-related payments directly and incrementally tied to paying the leave, such as the employer's share of Social Security and Medicare taxes. Neither the rates at which the leave was earned nor raises that take effect after the statement date enter the measurement.\n\nApplied to Kodiak: public safety hours are priced at $40 and general government hours at $25, the rates on December 31, Year 2: $240,000 + $100,000 = $340,000. Adding 7.65% for the employer's Social Security and Medicare taxes gives $340,000 × 1.0765 = $366,010.\n\nSee [Measurement](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#measurement-1) under Compensated Absences (GASB 101).",
+      "followups": [
+        "What does the general fund report for this liability?",
+        "Does used but unpaid leave include salary-related payments?",
+        "Does the note disclosure show gross or net changes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01819.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Price each group at its statement-date rate.** Public safety: 6,000 × $40 = $240,000. General government: 4,000 × $25 = $100,000.\n2. **Add the groups.** $240,000 + $100,000 = $340,000.\n3. **Add salary-related payments.** $340,000 × 7.65% = $26,010.\n4. **Total.** $340,000 + $26,010 = $366,010.\n5. **Ignore the other rates.** The $38 and $24 rates at which most of the leave was earned, and the 10% raise effective January 1, Year 3, are not used.\n\nThe liability is $366,010. On the exam, circle the statement date and use only the pay rates in effect on it.",
+      "followups": [
+        "What if 500 hours were used in December but unpaid?",
+        "Would an enterprise fund measure this liability the same way?",
+        "Which kinds of leave would be left out of this measurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01819.mcq-explain-choices": 1,
+    "MCQ-BAR-01819.mcq-concept": 1,
+    "MCQ-BAR-01819.mcq-steps": 1
+  }
+}

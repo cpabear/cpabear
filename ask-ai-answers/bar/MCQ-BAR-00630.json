@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00630",
+  "hash": "c2727d96477e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00630.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $530,000. The measurement period ends when the acquirer has the information it was seeking, and it can never last more than one year from the acquisition date. The November 30, Year 1, appraisal falls within it and shows the equipment was worth $30,000 less on March 1, so goodwill rises to $500,000 + $30,000 = $530,000. The April 30, Year 2, appraisal comes after the measurement period, and the original amount was not an error, so it changes nothing.\n\n**$470,000.** This moves goodwill the wrong way for the equipment: $500,000 - $30,000. A lower value for an acquired asset decreases the identifiable net assets, which increases goodwill.\n\n**$490,000.** This also lowers goodwill by $40,000 for the customer list appraisal: $530,000 - $40,000. That appraisal came 14 months after the acquisition date, after Panda had completed its acquisition accounting, and the original measurement was not an error. After the measurement period ends, the acquisition accounting is revised only to correct an error under ASC 250.\n\n**$500,000.** This makes no adjustment for the equipment appraisal. It gave new information about March 1 within the measurement period, so it adjusts goodwill.\n\n**$530,000.** This is the answer.",
+      "followups": [
+        "What if the April appraisal revealed an error?",
+        "What entry records the November adjustment?",
+        "What happens to depreciation on the equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00630.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where the measurement period ends and what happens to information that arrives after it.\n\nThe idea: the acquirer gets a limited window to finish valuing what it bought. Inside the window, better information about acquisition-date values refines the provisional amounts and goodwill. Once the window closes, the acquisition accounting is final, short of an error.\n\nThe rules:\n\n- **The measurement period** ends when the acquirer has the information it was seeking (or learns it cannot get it), and it never lasts more than one year from the acquisition date.\n- **Within it,** new information about facts and circumstances that existed at the acquisition date adjusts the provisional amounts and goodwill.\n- **After it,** the acquisition accounting is revised only to correct an error under ASC 250.\n\n| Information | Learned | Within the period? | Effect on goodwill |\n|---|---|---|---|\n| Equipment worth $30,000 less on March 1 | November 30, Year 1 | Yes | Up $30,000 |\n| Customer list worth $40,000 more on March 1 | April 30, Year 2 | No, and no error | None |\n\nBoth appraisals describe March 1 values, so it is the timing that separates them. Goodwill is $500,000 + $30,000 = $530,000 at December 31, Year 2. See [Measurement Period Adjustments](/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments).",
+      "followups": [
+        "Can the measurement period end before one year?",
+        "Is the customer list amortized at its original amount?",
+        "How is an error in acquisition accounting corrected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00630.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Mark the end of the measurement period.** No later than one year after March 1, Year 1, so March 1, Year 2, at the latest. Panda had also completed its acquisition accounting before the second appraisal.\n2. **Test the November appraisal.** November 30, Year 1, is within the period, and it concerns March 1 values: a measurement period adjustment.\n3. **Apply it.** Equipment down $30,000, so goodwill up $30,000: $500,000 + $30,000 = $530,000.\n4. **Test the April appraisal.** April 30, Year 2, is after the period, and the original amount was not an error, so the accounting is not revised.\n5. **Carry goodwill to year-end.** It is not impaired, so it stays at $530,000.\n\nThe answer is $530,000.\n\nOn the exam, count the months from the acquisition date before applying any adjustment. Past one year, only an error correction reopens the acquisition accounting.",
+      "followups": [
+        "What if the second appraisal came on February 1, Year 2?",
+        "Would a lower customer list value be treated the same?",
+        "What if the November appraisal showed a higher value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00630.mcq-explain-choices": 1,
+    "MCQ-BAR-00630.mcq-concept": 1,
+    "MCQ-BAR-00630.mcq-steps": 1
+  }
+}

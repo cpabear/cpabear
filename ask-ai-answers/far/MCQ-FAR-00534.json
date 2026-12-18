@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00534",
+  "hash": "16dcfe235ed3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00534.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $220,000. Each license is recognized according to the kind of intellectual property it covers: the brand is symbolic and recognized over time, and the patented process is functional and recognized at a point in time.\n\n**$100,000.** This spreads both fees over four years: ($240,000 + $160,000) ÷ 4. The patented process is functional intellectual property that Polar will not update, so the customer gets a right to use it as it exists, and its whole fee is revenue when the license begins.\n\n**$220,000.** This is the answer. Brand: $240,000 ÷ 4 = $60,000 in Year 1. Process: $160,000 on January 1, Year 1. $60,000 + $160,000 = $220,000.\n\n**$280,000.** This reverses the two kinds: it recognizes the $240,000 brand fee at once and spreads the process fee ($160,000 ÷ 4 = $40,000). A brand has value because Polar keeps promoting and protecting it, so the customer gets a right to access it over time.\n\n**$400,000.** This recognizes both fees on January 1. Only the functional license is satisfied at a point in time; the brand license is satisfied over its four-year term.\n\nBoth fees were paid on January 1, but payment timing does not decide revenue. The $180,000 of the brand fee not yet earned is a contract liability at December 31, Year 1.",
+      "followups": [
+        "How much brand revenue remains for Years 2 through 4?",
+        "How would a sales-based royalty on the brand be recognized?",
+        "Why is a brand license recognized over time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00534.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A license gives a customer rights to intellectual property. When the license is distinct, its timing depends on **what kind of property** it covers, because that decides what the customer actually receives:\n\n| Kind | Examples | Customer receives | Revenue recognized |\n|---|---|---|---|\n| **Functional** | Software, patented processes, films, drug formulas | A right to **use** the property as it exists when the license begins | At a point in time, when the customer can first use it |\n| **Symbolic** | Brands, logos, trade names, franchise rights | A right to **access** property the licensor keeps supporting | Over time, across the license period |\n\nFunctional property is useful on its own, so handing it over completes the promise. Symbolic property has value mainly because the licensor keeps up the brand's reputation, so the promise runs for the whole license.\n\nPolar's two licenses split this way:\n\n- **Brand name**, symbolic, with Polar continuing to promote and protect it: $240,000 ÷ 4 = $60,000 in Year 1.\n- **Patented process**, functional, used as it exists on January 1: all $160,000 when the license begins.\n\nYear 1 license revenue is $60,000 + $160,000 = $220,000. See [Licenses of Intellectual Property](/far/special-topics-and-transactions/revenue-recognition#licenses-of-intellectual-property).",
+      "followups": [
+        "Is a franchise license recognized over time?",
+        "What journal entry records the brand revenue at year-end?",
+        "Does it matter when the customer paid the fees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00534.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the brand license.** A brand is symbolic, and Polar keeps promoting it, so the customer gets a right to access it: recognize over the four-year term.\n2. **Compute Year 1 brand revenue.** $240,000 ÷ 4 = $60,000.\n3. **Classify the process license.** A patented process used as it exists, with no planned updates, is functional: recognize when the customer can first use it, January 1, Year 1.\n4. **Compute Year 1 process revenue.** The full $160,000.\n5. **Add.** $60,000 + $160,000 = $220,000.\n\nThe unearned brand fee, $240,000 - $60,000 = $180,000, is a contract liability at December 31, Year 1.\n\nOn the exam, sort each license into \"use\" (functional, all at once) or \"access\" (symbolic, spread over the term) before any arithmetic.",
+      "followups": [
+        "What license revenue does Polar recognize in Year 2?",
+        "What if the brand license also carried a royalty?",
+        "Would a longer term change the process revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00534.mcq-explain-choices": 1,
+    "MCQ-FAR-00534.mcq-concept": 1,
+    "MCQ-FAR-00534.mcq-steps": 1
+  }
+}

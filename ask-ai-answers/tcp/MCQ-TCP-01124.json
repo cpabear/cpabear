@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01124",
+  "hash": "dbc9460dffac",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01124.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a §707(a) payment, taxed as if paid to a nonpartner. A payment for services a partner performs in another capacity, as an outsider would, is treated as a transaction with a nonpartner, not as a guaranteed payment.\n\n**A guaranteed payment.** A guaranteed payment under §707(c) is for services performed as a partner, fixed without regard to partnership income, such as a salary for helping to manage the business. Sam's legal work comes from his own law practice, which has many clients, at his usual rates. That is an outsider's fee. The timing rule in this choice, the year in which the partnership's year ends, belongs to guaranteed payments, not to §707(a) payments.\n\n**A distribution that reduces Sam's outside basis.** A distribution is a withdrawal of Sam's capital or his share of profits. The $25,000 is compensation for specific legal work billed like any client's, so it is income to Sam, not a return of his investment.\n\n**An increase in Sam's distributive share of income.** A distributive share rises and falls with Grizzly's income. Sam's fee is owed whatever Grizzly earns, so it is not an allocation of partnership income.\n\n**A §707(a) payment, taxed as if paid to a nonpartner.** This is the answer. Grizzly treats the fee as it would a bill from any outside lawyer, and Sam reports it as a fee of his law practice, when he would report any other client's fee. Whether it is subject to self-employment tax depends on his law practice, not on Grizzly.",
+      "followups": [
+        "How would a guaranteed payment for managing Grizzly be taxed?",
+        "When does Sam report a §707(a) payment?",
+        "Does a guaranteed payment reduce Sam's outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01124.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between a guaranteed payment and a §707(a) payment to a partner.\n\nThe idea: a partner can deal with the partnership in two ways. He can work in the business as a partner, or he can sell it goods or services the way any outsider would. The Code taxes the two differently.\n\nThe rule: a guaranteed payment under §707(c) is a payment to a partner for services or the use of capital, fixed without regard to partnership income, for services performed as a partner. It is ordinary income to the partner and deductible by the partnership unless it must be capitalized, and the partner includes it in the tax year in which the partnership's year ends. A §707(a) payment is for services performed in another capacity, as an outsider would, and it is taxed exactly as if paid to a nonpartner, including when it is reported. Its self-employment tax treatment depends on the partner's own business.\n\nApplied here: Sam is a partner in a restaurant business, but the legal work comes from his separate law practice, which serves many clients, at his usual rates, the same fee Grizzly would pay any lawyer. He is acting as an outsider, so the $25,000 is a §707(a) payment. Sam reports it as a fee of his practice, and Grizzly treats it as it would a fee paid to an outside lawyer.\n\nSee [Guaranteed Payments (§707(c))](/tcp/entity-tax-planning/tax-planning-for-partnerships#guaranteed-payments-707c).",
+      "followups": [
+        "Is a guaranteed payment qualified business income?",
+        "How is a minimum guaranteed amount split?",
+        "Are guaranteed payments subject to self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01124.mcq-explain-choices": 2,
+    "MCQ-TCP-01124.mcq-concept": 2
+  }
+}

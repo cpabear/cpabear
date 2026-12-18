@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01050",
+  "hash": "fc3aea429d33",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01050.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Legitimate orders blocked by false positives.\" An IPS sits inline and blocks what it flags, so a mistaken flag stops real traffic instead of merely producing an alert.\n\n**Legitimate orders blocked by false positives.** This is the main risk of an IPS. Panda's IDS watched a copy of the traffic, so when it flagged a legitimate order by mistake, the order still went through and the team dismissed the alert. The IPS sits directly in the traffic path and drops what it flags. For a store that takes orders around the clock, a false positive now means a lost order.\n\n**Alerts that no one acts on in time.** This is the main risk of an IDS, which only raises alerts and depends on people to respond. Moving to an IPS reduces this risk, because the device blocks attacks itself. The mistake is swapping the two devices' risks.\n\n**More false alarms for the security team to review.** The IPS uses the same signatures as the IDS, so it flags the same traffic. The number of false positives does not change; their consequence does. The mistake is assuming an IPS detects differently from an IDS, when the difference is in the response.\n\n**New attacks that match no known signature.** Signature-based detection misses attacks no one has described yet, but that is true of both devices, since both use the same signatures. The risk is unchanged. Anomaly-based detection, which learns normal behavior and flags departures from it, is what catches some zero-day attacks.\n\n| | IDS | IPS |\n|---|---|---|\n| Placement | Passive, watches a copy | Inline, in the traffic path |\n| Response | Alerts people | Blocks automatically |\n| Main risk | Alerts no one acts on in time | Blocking legitimate traffic |",
+      "followups": [
+        "Is an IPS a preventive or a detective control?",
+        "How does anomaly-based detection catch zero-day attacks?",
+        "Where does an IPS sit in the layers of defense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01050.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Intrusion detection and intrusion prevention look for the same thing, suspicious traffic, often with the same detection methods. What separates them is where they sit and what they do when they find something.\n\nThe rule:\n\n- An **intrusion detection system (IDS)** is passive. It watches a copy of the traffic, detects suspicious activity, and alerts people to investigate. It is a detective control, and its main risk is alerts that no one acts on in time.\n- An **intrusion prevention system (IPS)** is inline. It sits directly in the traffic path, detects suspicious activity, and drops or blocks it automatically. It is a preventive control, and its main risk is blocking legitimate traffic, a false positive.\n\nBoth can use signature-based detection, which compares traffic with known attack patterns, and anomaly-based detection, which flags departures from normal behavior.\n\nApplied to Panda: the new IPS uses the same signatures, so it will flag exactly what the IDS flagged, including the occasional legitimate order. Under the IDS, that false positive was an alert the team looked at within the hour while the order went through. Under the IPS, the order is dropped before anyone looks. Panda gains automatic blocking of attacks and gives up the safety of a human check, so false positives become the risk to manage. The risk of new, unrecognized attacks stays the same, since detection has not changed.\n\nThe chapter's section on [Intrusion Detection and Prevention](/isc/security/mitigation#intrusion-detection-and-prevention) compares the two devices side by side.",
+      "followups": [
+        "Which device stops an attack in progress?",
+        "What is signature-based detection good at?",
+        "Can an IDS and an IPS both use anomaly-based detection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01050.mcq-explain-choices": 1,
+    "MCQ-ISC-01050.mcq-concept": 1
+  }
+}

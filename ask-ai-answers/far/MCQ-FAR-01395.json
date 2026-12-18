@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01395",
+  "hash": "7970bbec4c1e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01395.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. A governmental fund uses the current financial resources measurement focus, so its balance sheet reports only current financial assets and the liabilities they will be used to pay: no capital assets and no long-term debt.\n\n**$420,000.** This counts the cash alone, as the cash basis would. Modified accrual is not the cash basis: property taxes receivable are current financial resources the fund expects to collect, so the General Fund reports them as an asset, net of the allowance for uncollectible taxes.\n\n**$600,000.** This is the answer: $420,000 of cash plus $180,000 of property taxes receivable. Those are the only current financial assets on the list.\n\n**$840,000.** This adds the police vehicles at $240,000, their $300,000 cost less one year of straight-line depreciation ($300,000 ÷ 5 = $60,000). That is the carrying amount governmental activities report in the government-wide statements, which use the economic resources focus. The General Fund never capitalizes or depreciates capital assets.\n\n**$900,000.** This adds the vehicles at their $300,000 cost, as a business would capitalize them. In the General Fund, buying the vehicles was a capital outlay expenditure in Year 1, so they do not appear on the fund's balance sheet at all.\n\nThe liabilities follow the same logic. The $150,000 of vouchers payable is a near-term claim on the fund's resources and is reported. The $2,000,000 of general obligation bonds is not: issuing them was an other financing source, and the debt appears only in the government-wide statements.\n\n| Item | General Fund balance sheet | Governmental activities |\n|---|---|---|\n| Cash and taxes receivable | Reported | Reported |\n| Police vehicles | Not reported | $240,000, net of depreciation |\n| General obligation bonds | Not reported | Liability |",
+      "followups": [
+        "What would the General Fund report as total liabilities?",
+        "How does the fund record the vehicle purchase?",
+        "Where do the bonds appear in the basic statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01395.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the measurement focus of a governmental fund: which resources its statements report.\n\nIn plain English, the General Fund's balance sheet answers a narrow question: what does the fund have available to spend in the near term, and what near-term claims are there against it? Anything that will not turn into spendable resources soon, such as a police car, stays off the balance sheet. Anything that will not be paid from current resources, such as bonds due years from now, stays off too.\n\nThe rule: governmental funds use the current financial resources measurement focus and the modified accrual basis. They report current financial assets and the liabilities those assets will be used to pay. Capital assets are expenditures when acquired, are not reported in the fund, and are not depreciated. Proceeds of long-term debt are an other financing source, and the debt is not reported in the fund. Proprietary funds, fiduciary funds, and the government-wide statements use the economic resources focus instead and report all assets and liabilities.\n\nApplied to Bear City: cash ($420,000) and property taxes receivable ($180,000) are current financial assets, so total assets are $600,000. The police vehicles were an expenditure in Year 1 and do not appear. On the other side, the fund reports the $150,000 of vouchers payable but not the $2,000,000 of bonds.\n\nThe chapter's table of the two combinations is in [Measurement Focus and Basis of Accounting](/far/specialized-reporting/governmental-accounting#measurement-focus-and-basis-of-accounting).",
+      "followups": [
+        "Why doesn't a governmental fund depreciate capital assets?",
+        "Which funds use the economic resources focus?",
+        "When does a governmental fund recognize interest on bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01395.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the fund type.** The General Fund is a governmental fund, so it uses the current financial resources focus and the modified accrual basis.\n2. **Keep the current financial assets.** Cash of $420,000 and property taxes receivable, net, of $180,000 both qualify.\n3. **Drop the capital assets.** The $300,000 of police vehicles was a capital outlay expenditure when bought; the fund reports no vehicles and no depreciation.\n4. **Set the liabilities aside.** The question asks for assets, so the $150,000 of vouchers payable and the $2,000,000 of bonds play no part (and the bonds would not be in the fund anyway).\n5. **Add.** $420,000 + $180,000 = $600,000.\n\nTotal assets are $600,000. Exam habit: before adding anything for a governmental fund, cross out every capital asset and every long-term liability.",
+      "followups": [
+        "What would governmental activities report for the vehicles?",
+        "Are property taxes receivable reported net of the allowance?",
+        "What if an enterprise fund had bought the vehicles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01395.mcq-explain-choices": 1,
+    "MCQ-FAR-01395.mcq-concept": 1,
+    "MCQ-FAR-01395.mcq-steps": 1
+  }
+}

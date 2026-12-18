@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00806",
+  "hash": "3847211ca58a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00806.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is his wife's brother. In-laws are not family under §267, so a sale to a brother-in-law at fair market value lets Morgan deduct his $50,000 capital loss. Each of the other buyers is a related party.\n\n**His younger sister.** Brothers and sisters are family under §267, so a loss on a sale to a sister is disallowed. Her age makes no difference.\n\n**A corporation his son owns entirely.** Morgan owns none of the stock directly, but he is treated as owning all of his son's shares. Owning more than 50% of a corporation, directly or constructively, makes him related to it, so the loss is disallowed.\n\n**A trust of which he is the grantor.** A grantor and the fiduciary of the grantor's trust are related parties under §267, so the loss is disallowed.\n\n**His wife's brother.** This is the answer. The §267 family list covers siblings, a spouse, ancestors, and lineal descendants. A brother-in-law is none of those, so the sale is not between related parties, and Morgan deducts $200,000 - $150,000 = $50,000.",
+      "followups": [
+        "What if Morgan sold the land to his wife?",
+        "Could the son's corporation use the disallowed loss later?",
+        "Is a sale to Morgan's nephew a related party sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00806.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the §267 list of related parties, used here as a planning tool.\n\nIn plain English, the simplest way to protect a loss is to sell to someone the Code does not treat as an insider. Section 267 lists the insiders; anyone off the list is a stranger for this purpose, even a close relative by marriage.\n\n| Buyer | On the §267 list? | Why |\n|---|---|---|\n| Younger sister | Yes | Siblings are family |\n| Corporation his son owns entirely | Yes | Morgan constructively owns his son's 100%, more than 50% |\n| Trust of which he is the grantor | Yes | A grantor and the trust's fiduciary are related |\n| Wife's brother | No | In-laws are not family |\n\nFamily under §267 means brothers and sisters, a spouse, ancestors, and lineal descendants only. Aunts, uncles, nieces, nephews, cousins, and in-laws are left out, a point the exam tests.\n\nSo the sale to his wife's brother at fair market value lets Morgan deduct his $200,000 - $150,000 = $50,000 capital loss. A sale on the open market would work too; the planning point is to avoid every buyer on the list. See [Planning Considerations](/tcp/property-transactions/related-party-transactions#planning-considerations).",
+      "followups": [
+        "What if the family wants to keep the land?",
+        "How does a below-value sale to family work?",
+        "What if the son owned only 40% of the corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00806.mcq-explain-choices": 1,
+    "MCQ-TCP-00806.mcq-concept": 1,
+    "MCQ-TCP-00806.mcq-remember": 1
+  }
+}

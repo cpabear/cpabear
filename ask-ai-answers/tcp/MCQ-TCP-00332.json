@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00332",
+  "hash": "181cb0210c89",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00332.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $0. Jordan controls Bear Co., so §351 applies, but the $120,000 mortgage Bear Co. assumes exceeds his $90,000 basis in the warehouse, and §357(c) taxes the excess.\n\n**$0; $0.** This treats the contribution as wholly tax-free and simply stops the added basis at zero, since $90,000 - $120,000 would be negative. Stock basis cannot go negative, and §357(c) is how the Code keeps it from doing so: the $30,000 by which the liability exceeds the property's basis is recognized as gain.\n\n**$0; $90,000.** This ignores the mortgage. Bear Co.'s assumption of it is treated as money Jordan received. It reduces the basis he adds, and it produces gain to the extent it exceeds his basis in the warehouse.\n\n**$30,000; $0.** This is the answer. The gain is $120,000 - $90,000 = $30,000. The basis Jordan adds is the warehouse's basis, less the liability assumed, plus the gain recognized: $90,000 - $120,000 + $30,000 = $0. His stock basis stays at $40,000.\n\n**$30,000; $120,000.** This adds the gain to the warehouse's basis, $90,000 + $30,000 = $120,000, but never subtracts the liability. That $120,000 is Bear Co.'s basis in the warehouse, not the increase in Jordan's stock basis.\n\nThe warehouse's $200,000 FMV is there to distract. Once §351 applies, neither the gain nor either basis uses it.",
+      "followups": [
+        "Why is Jordan's gain $30,000 and not $110,000?",
+        "What if the mortgage had been $70,000?",
+        "What basis does Bear Co. take in the warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00332.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a contribution of property subject to a liability, when the liability is larger than the property's basis.\n\nThe idea: when a corporation takes over a shareholder's debt, the shareholder is relieved of it, which is like receiving cash. Under §351, cash received reduces the basis of the stock. But stock basis cannot fall below zero, so when the liability exceeds the property's basis, the excess is taxed instead. That is §357(c).\n\nThe §351 rules:\n\n- **Gain:** none, except to the extent of boot or liabilities in excess of basis.\n- **Stock basis added:** basis of the property - boot - liabilities assumed + gain recognized.\n- **Corporation's basis in the property:** the shareholder's basis + gain recognized.\n\n| Jordan's contribution | Amount |\n|---|---:|\n| Warehouse's adjusted basis | $90,000 |\n| Less mortgage assumed | (120,000) |\n| Plus §357(c) gain | 30,000 |\n| Added to stock basis | $0 |\n\nJordan recognizes $120,000 - $90,000 = $30,000 of gain, his stock basis stays at $40,000, and Bear Co. takes the warehouse at $90,000 + $30,000 = $120,000. The rest of the appreciation, $200,000 - $120,000 = $80,000, stays deferred in Bear Co.'s basis. The answer is $30,000; $0. See [Contributions of Noncash Property](/tcp/entity-tax-compliance/s-corporations#contributions-of-noncash-property).",
+      "followups": [
+        "What if the warehouse's basis had been $150,000?",
+        "Does the assumed mortgage give Jordan any debt basis?",
+        "Does Jordan's existing $40,000 basis absorb the excess liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00332.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm §351 applies.** Jordan owns all of Bear Co. before and after the exchange, so he has at least 80% control.\n2. **Compare the liability with the property's basis.** The mortgage Bear Co. assumes, $120,000, exceeds the warehouse's $90,000 basis.\n3. **Compute the §357(c) gain.** $120,000 - $90,000 = $30,000.\n4. **Compute the added stock basis.** Property's basis - liability assumed + gain recognized: $90,000 - $120,000 + $30,000 = $0. Jordan's stock basis stays at $40,000.\n5. **Check Bear Co.'s side.** Its basis in the warehouse is $90,000 + $30,000 = $120,000.\n6. **Answer in the order asked.** Gain first, then the increase in basis: $30,000; $0.\n\nWith a liability on contributed property, ask first whether it exceeds the property's basis. And once §351 applies, set the FMV aside; it is the usual distractor.",
+      "followups": [
+        "What if the mortgage had been $60,000 instead?",
+        "What if Bear Co. had assumed no mortgage at all?",
+        "What if Jordan owned only 50% of Bear Co. afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00332.mcq-explain-choices": 1,
+    "MCQ-TCP-00332.mcq-concept": 1,
+    "MCQ-TCP-00332.mcq-steps": 1
+  }
+}

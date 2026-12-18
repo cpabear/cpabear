@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00441",
+  "hash": "4bd43aaaaa5e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00441.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is rejecting passwords found on lists of common or breached passwords. A spraying attack succeeds only when some users chose the passwords being sprayed, and screening keeps those passwords from ever being accepted.\n\n**Rejecting passwords found on lists of common or breached passwords.** This is the answer. \"Password1!\" and \"Welcome123!\" are just the kind of passwords sprayers try. Refusing them when users set their passwords, as NIST's digital identity guidelines recommend, removes the weak passwords the attack depends on. With multi-factor authentication unavailable on the inventory system, this is the best remaining control.\n\n**Lowering the lockout threshold from five failed attempts to three.** Spraying is designed to stay under the lockout threshold, making only one or two attempts per account between pauses. It stays under three just as easily as under five.\n\n**Requiring all employees to change their passwords every 30 days.** Frequent forced changes push users toward predictable variations of common passwords, which are exactly what a spraying attack tries. It makes the problem worse, not better.\n\n**Encrypting all sign-in traffic between users and the inventory system.** Encryption protects passwords in transit from interception. A sprayer is not intercepting anything; the attacker is guessing at the sign-in page, and encryption does nothing to stop a correct guess.\n\nThe facts about Kodiak's rules make a point: both weak passwords are at least 10 characters and include a number and a symbol, so they meet the complexity rules. Complexity alone does not stop spraying. Only 6 of 2,400 employees, 0.25%, had such passwords, but in a large organization a few is all a sprayer needs.",
+      "followups": [
+        "Why does monitoring across accounts help detect spraying?",
+        "Would multi-factor authentication make screening unnecessary?",
+        "Why do complexity rules fail to stop weak passwords?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00441.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the usual password controls do not stop password spraying, and which control does.\n\nSpraying tries one common password, such as \"Welcome1!\", against hundreds or thousands of accounts, then waits before trying the next. Each account sees only one or two failures, below any lockout threshold, and in a large organization a few users will have chosen the password being tried. So the attack does not depend on guessing fast or on beating lockout. It depends on weak passwords being in use.\n\nThat points to the controls. Because spraying stays under the limit for any one account, the chapter's defenses work across accounts:\n\n- Multi-factor authentication, so a guessed password is not enough on its own.\n- Screening new passwords against lists of common and breached passwords, so the passwords attackers try are never accepted.\n- Monitoring for failed sign-ins spread across many accounts from the same source.\n\nKodiak's inventory system cannot support multi-factor authentication, which leaves screening as the best preventive control. Its existing rules show why the others fall short. Both \"Password1!\" and \"Welcome123!\" meet the 10-character, number-and-symbol rule, so complexity did not stop them. Lockout at five already failed, and three will fail the same way. Forcing changes every 30 days pushes users toward predictable variations of common passwords, and encrypting traffic protects passwords in transit, not against guessing. Rejecting common and breached passwords removes what the attack needs, so it is the control that best reduces the risk. See [Password Attacks](/isc/security/threats-and-attacks#password-attacks).",
+      "followups": [
+        "Why do forced password changes lead to weaker passwords?",
+        "How does monitoring for spread-out failures work?",
+        "Why is MFA the strongest defense against spraying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00441.mcq-explain-choices": 1,
+    "MCQ-ISC-00441.mcq-concept": 1,
+    "MCQ-ISC-00441.mcq-remember": 1
+  }
+}

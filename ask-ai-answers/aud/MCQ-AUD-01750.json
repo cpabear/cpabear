@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01750",
+  "hash": "d60e2c023b8e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01750.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to include the paragraph, because the decision is the auditor's. AU-C 706 requires the auditor to communicate an expected emphasis-of-matter or other-matter paragraph, and its proposed wording, to those charged with governance, but it does not require their agreement.\n\n**Leave the paragraph out, since the committee has not agreed to it.** The mistake is reading the communication requirement as a request for permission. Honeycomb & Hollow met the requirement by telling the committee and sharing the draft wording. The committee's objection is worth hearing, but it is not a veto.\n\n**Include the paragraph, because the decision is the auditor's.** This is the answer. The engagement partner still judges the tornado fundamental to users' understanding, and it is properly disclosed in Note 12. The report includes an Emphasis of Matter section that refers to Note 12 and states that the opinion is not modified with respect to the matter.\n\n**Report the tornado in an other-matter paragraph instead.** The kind of paragraph follows from where the matter lives, not from the client's preference. The tornado is disclosed in Note 12, so a paragraph pointing to it is an emphasis-of-matter paragraph. An other-matter paragraph is for matters the statements do not contain, and it would be communicated in advance just the same.\n\n**Qualify the opinion because of the disagreement with the committee.** A qualified opinion responds to a material misstatement or a lack of sufficient appropriate evidence. Polar's statements are fairly presented, and a difference of view about what to emphasize is neither. Emphasis paragraphs never modify the opinion.\n\nThe lenders' possible reaction explains the committee's concern, but it does not change what GAAS requires of the auditor.",
+      "followups": [
+        "Does the communication requirement also cover other-matter paragraphs?",
+        "What if the discussion leads Polar to revise Note 12?",
+        "Why communicate the paragraph if approval is not needed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01750.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the requirement to communicate an expected emphasis-of-matter or other-matter paragraph to those charged with governance, and the limits of that requirement.\n\nThe idea is that the auditor's report should not surprise the client's governing body. Telling the audit committee in advance lets it understand why the auditor thinks a matter deserves readers' attention, and it lets the auditor hear whether the committee sees things differently, for example whether a note the paragraph cites is about to change.\n\nThe rule under AU-C 706: when the auditor expects to include an emphasis-of-matter or other-matter paragraph, it communicates with those charged with governance about that expectation and the proposed wording. The requirement is to communicate, not to obtain permission. The decision to include the paragraph, and its wording, remain the auditor's, and the committee's agreement is not required.\n\nApplied to Polar: Honeycomb & Hollow told the audit committee about the planned paragraph on the tornado and shared the draft wording, which meets the requirement. The chair's worry that the paragraph might alarm lenders does not change the analysis. The tornado is properly disclosed in Note 12, the engagement partner still considers it fundamental to users' understanding, and the statements are fairly presented. So the report includes the Emphasis of Matter section, which refers to Note 12 and states that the opinion is not modified with respect to the matter.\n\nThe chapter covers this in [Communicating the Paragraph in Advance](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#communicating-the-paragraph-in-advance).",
+      "followups": [
+        "Is a tornado after year-end a required emphasis matter?",
+        "Can an emphasis paragraph replace a disclosure management refuses to make?",
+        "What must the Emphasis of Matter section on Note 12 contain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01750.mcq-explain-choices": 1,
+    "MCQ-AUD-01750.mcq-concept": 1
+  }
+}

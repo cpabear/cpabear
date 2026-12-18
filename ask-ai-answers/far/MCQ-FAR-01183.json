@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01183",
+  "hash": "14838437fbc8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01183.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $112,089. A conditional asset retirement obligation that cannot be reasonably estimated is disclosed, then recognized at fair value in the first period in which a reasonable estimate can be made.\n\n**$0.** This keeps treating the obligation as unmeasurable. The board's plan to demolish the building at the end of Year 8 gives Panda the timing it lacked, so fair value can now be estimated. Uncertainty was a reason to wait only while Panda had no basis for an estimate; once it has one, it recognizes the liability.\n\n**$94,112.** This discounts the removal cost for eight periods, from the January 1, Year 1, purchase: $150,000 × 0.627412. The obligation is first measured on December 31, Year 3, when removal is five years away, so the five-period factor applies. Accreting $94,112 at 6% for the three years to December 31, Year 3, would give the same $112,089, so the eight-period figure is a value as of the wrong date.\n\n**$112,089.** This is the answer: $150,000 × 0.747258, the present value on December 31, Year 3, of the cost due at the end of Year 8.\n\n**$150,000.** This records the undiscounted removal cost. Like any asset retirement obligation, a conditional one is measured at fair value, the present value of the expected cost at the credit-adjusted risk-free rate.\n\nWhatever amount is recognized is also added to the building's carrying amount as an asset retirement cost. The building's $2,400,000 purchase price does not enter the measurement.",
+      "followups": [
+        "What does Panda disclose before it can estimate fair value?",
+        "How is the asset retirement cost depreciated after Year 3?",
+        "What if Panda had two possible demolition dates instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01183.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a conditional asset retirement obligation. Some retirement duties are certain to exist but uncertain in timing or method. Asbestos is the classic case: the law requires special removal whenever the building is demolished or renovated, but the owner may not know when that will be. The legal duty already exists; only when and how it will be settled is uncertain.\n\nThe rule, under ASC 410-20: the liability is recognized at fair value when incurred if fair value can be reasonably estimated, with timing uncertainty built into the measurement, often as a probability-weighted expected present value. When the company lacks the information to estimate fair value, for example because it cannot estimate the range of possible settlement dates, it recognizes no liability yet. It discloses the obligation and the reasons, and it recognizes the liability in the first period in which a reasonable estimate can be made.\n\nApplied to Panda: through Year 2 it had no basis for estimating timing, so disclosure was right. The board's December 31, Year 3, plan sets demolition at the end of Year 8, five years away. Panda now recognizes the obligation at its present value on that date, $150,000 × 0.747258 = $112,089, and adds the same amount to the building as an asset retirement cost.\n\nThe chapter's section on [Conditional Asset Retirement Obligations](/far/liabilities/current-liabilities-and-contingencies#conditional-asset-retirement-obligations) shows an expected present value with two possible dates.",
+      "followups": [
+        "How is a probability-weighted obligation computed?",
+        "What entry records the obligation on December 31, Year 3?",
+        "How does accretion work on this liability from Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01183.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether to recognize.** The board's plan sets a demolition date, so fair value can now be reasonably estimated: recognize on December 31, Year 3.\n2. **Count the periods from the recognition date.** End of Year 3 to end of Year 8: 5 periods.\n3. **Pick the factor.** Present value of $1 at 6% for 5 periods: 0.747258.\n4. **Compute.** $150,000 × 0.747258 = $112,089.\n5. **Set aside what does not matter.** The $2,400,000 purchase price and the 8-period factor are not used.\n\nThe obligation is $112,089. Exam habit: discount from the date the liability is first recognized, not from the date the asset was acquired.",
+      "followups": [
+        "What entry records the $112,089 obligation?",
+        "What would Year 4 accretion be?",
+        "What if the plan set demolition ten years away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01183.mcq-explain-choices": 1,
+    "MCQ-FAR-01183.mcq-concept": 1,
+    "MCQ-FAR-01183.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00908",
+  "hash": "210464e35a2b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00908.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the database accepts the line, because account 1520 is in ChartOfAccounts. A lookup table makes the database refuse a value that is not on the approved list; it cannot judge whether the value is right for the transaction.\n\n**Accepts it, because account 1520 is in ChartOfAccounts.** This is the answer. JournalLines.AccountCode is a foreign key to the chart, so the database asks one question: does a row with code 1520 exist? It does, so the line passes, and it passes `NOT NULL` too, since a code was supplied.\n\n**Accepts it, but flags it for review.** A constraint either accepts a value or refuses it; nothing in the schema flags a row for someone to look at. The lookup table may store each account's type, but the foreign key does not read it.\n\n**Refuses it, because a repair cannot be posted to a vehicle account.** The database has no idea what the transaction was. Telling a repair from a vehicle purchase takes judgment, and that belongs to the person who reviews and approves the entry, not to a constraint.\n\n**Refuses it, because only the controller's staff may add accounts.** That restriction controls who may add rows to ChartOfAccounts, which decides what the database will accept. Posting to an existing account adds no row to the chart, so the restriction does not come into play.\n\nThe misposting matters: capitalizing a $2,400 repair overstates assets and understates expenses. Controls outside the schema, such as review and approval of journal entries, are what catch it.",
+      "followups": [
+        "Why should only the controller add accounts to ChartOfAccounts?",
+        "When is a CHECK better than a lookup table?",
+        "What happens if someone deletes an account that has postings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00908.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a lookup table enforces, and where that stops.\n\nA lookup table, also called a reference or code table, holds one row for each allowed value of a field. The field that uses the values is declared a foreign key to it, so the database refuses any value that is not on the list. The chart of accounts is the classic case: with JournalLines.AccountCode referring to ChartOfAccounts.AccountCode, no journal line can be posted to an account that does not exist. This is domain integrity, applied through a foreign key rather than a `CHECK`, and it suits a long list that changes often.\n\nWhat the constraint proves is that each value is valid, meaning it is on the list. It does not prove the value is correct for the transaction. Kodiak's clerk posted a $2,400 van repair to account 1520, Vehicles. Account 1520 is a real, approved account, so the line passes the foreign key and `NOT NULL`, and the repair is recorded as an asset instead of an expense.\n\nSo a lookup table narrows the errors that can reach the ledger, but it leaves the choice among valid codes to people. Review and approval of journal entries catch the wrong valid code, and limiting who may add rows to the lookup table protects the list itself. See [Lookup Tables](/isc/data-management/relational-databases#lookup-tables).",
+      "followups": [
+        "What are the advantages of a lookup table over a CHECK?",
+        "Who should be allowed to add rows to a lookup table?",
+        "Does RESTRICT stop deleting an account with postings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00908.mcq-explain-choices": 1,
+    "MCQ-ISC-00908.mcq-concept": 1
+  }
+}

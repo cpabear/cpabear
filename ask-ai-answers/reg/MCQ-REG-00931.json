@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00931",
+  "hash": "6458e3c5c6ee",
+  "answers": [
+    {
+      "id": "MCQ-REG-00931.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is clear and convincing evidence for the civil fraud penalty and beyond a reasonable doubt for criminal tax evasion. The more serious the consequence, the higher the burden the government must meet.\n\n**Clear and convincing evidence; beyond a reasonable doubt.** This is the answer. Under §6663, the IRS must prove fraud by clear and convincing evidence before it can impose the 75% civil fraud penalty. Under §7201, tax evasion is a felony punishable by fines and up to 5 years in prison, and the government must prove guilt beyond a reasonable doubt.\n\n**Preponderance of the evidence; clear and convincing evidence.** Preponderance of the evidence does appear in the fraud rules, but on the taxpayer's side. Once the IRS proves that any part of an underpayment is due to fraud, the whole underpayment is treated as fraudulent except any part the taxpayer proves, by a preponderance of the evidence, is not. The government's burden is higher in both proceedings.\n\n**Clear and convincing evidence; clear and convincing evidence.** The first half is right, but a criminal conviction requires the highest standard, proof beyond a reasonable doubt.\n\n**Beyond a reasonable doubt; clear and convincing evidence.** This reverses the two. The criminal case, which can send Derek to prison, carries the higher burden.\n\n| Proceeding | Consequence | Government's burden |\n|---|---|---|\n| Civil fraud (§6663) | 75% of the underpayment due to fraud | Clear and convincing evidence |\n| Criminal evasion (§7201) | Felony: fines and up to 5 years in prison | Beyond a reasonable doubt |",
+      "followups": [
+        "Can the fraud and accuracy-related penalties apply to the same dollars?",
+        "How long does the IRS have to assess a fraudulent return?",
+        "Does reasonable cause defeat the civil fraud penalty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00931.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the burden of proof in fraud cases, civil and criminal.\n\nThe idea: ordinarily the taxpayer must prove that the return is right. Fraud flips that. Because fraud is an accusation of intentional wrongdoing with severe consequences, the government has to prove it, and to a higher standard than usual. The more severe the consequence, the higher the standard.\n\nThe rule: the civil fraud penalty under §6663 is 75% of the underpayment attributable to fraud, and the IRS must prove fraud by clear and convincing evidence. Criminal tax evasion under §7201 is a felony punishable by fines and up to 5 years in prison, and the government must prove guilt beyond a reasonable doubt. If the IRS proves that any part of an underpayment is due to fraud, the entire underpayment is treated as due to fraud, except any part the taxpayer proves, by a preponderance of the evidence, is not. The civil fraud penalty and the accuracy-related penalty never apply to the same dollars.\n\nApplied to Derek: to impose the civil penalty on his 2025 return, the IRS must meet the clear and convincing standard. To convict him of evasion for the same year, the government must prove guilt beyond a reasonable doubt. The two proceedings are separate, and each has its own burden.\n\nThe chapter's section on [Fraud](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#fraud) sets out both penalties.",
+      "followups": [
+        "How is the fraud penalty split when part isn't fraudulent?",
+        "Does the statute of limitations protect a fraudulent return?",
+        "What penalty applies to the non-fraudulent part of an underpayment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00931.mcq-explain-choices": 1,
+    "MCQ-REG-00931.mcq-concept": 1
+  }
+}

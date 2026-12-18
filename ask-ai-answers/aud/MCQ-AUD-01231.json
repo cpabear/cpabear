@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01231",
+  "hash": "e9e246df3fd8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01231.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is March 31, Year 2. The reporting package is due by the earlier of 30 calendar days after the auditee receives the auditor's reports or nine months after the end of the audit period.\n\n**July 30, Year 1.** This counts 30 days from the end of the fiscal year, June 30, Year 1. The 30-day clock starts when the auditee receives the auditor's reports, not at year-end.\n\n**March 31, Year 2.** This is the answer. Nine months after June 30, Year 1, is March 31, Year 2. Thirty days after the county received the reports on March 15, Year 2, is April 14, Year 2. The earlier date controls.\n\n**April 14, Year 2.** This is the 30-day date, but it is only half the rule. The deadline is the earlier of the two dates, and the nine-month date comes first.\n\n**December 15, Year 2.** This measures nine months from the date the reports were received, March 15, Year 2. The nine months run from the end of the audit period.\n\nThe date of the reports, March 10, Year 2, is there to distract: the 30 days run from receipt, not from the report date. Because the reports arrived late in the nine-month window, the nine-month limit, not the 30 days, set the deadline.",
+      "followups": [
+        "What if the county had received the reports in October?",
+        "What happens if the county files after March 31?",
+        "How long must the auditor keep its documentation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01231.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the submission deadline for the single audit reporting package. The rule sets two clocks and uses whichever runs out first. The package is due by the **earlier of**:\n\n- **30 calendar days** after the auditee receives the auditor's reports, or\n- **Nine months** after the end of the audit period.\n\nThe first clock starts on receipt of the reports, not on their date or at year-end. The second starts at year-end, so it caps how long the whole process can take.\n\n| Clock | Starts | Ends |\n|---|---|---|\n| 30 days after receipt | March 15, Year 2 | April 14, Year 2 |\n| Nine months after year-end | June 30, Year 1 | March 31, Year 2 |\n\nMarch 31, Year 2, comes first, so it is the deadline. The chapter's Sloth County example shows the opposite case: with reports received October 15 after a June 30 year-end, the 30-day date, November 14, comes first.\n\nSubmitting late would keep Grizzly County from qualifying as a low-risk auditee and could lead federal agencies to impose sanctions, such as withholding payments. See [Submission Deadline](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#submission-deadline).",
+      "followups": [
+        "Does the report date ever start the 30-day clock?",
+        "What sanctions can follow a late submission?",
+        "Where is the reporting package submitted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01231.mcq-explain-choices": 1,
+    "MCQ-AUD-01231.mcq-concept": 1,
+    "MCQ-AUD-01231.mcq-remember": 1
+  }
+}

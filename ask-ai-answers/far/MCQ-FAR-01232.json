@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01232",
+  "hash": "afb97b1272db",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01232.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $64,000. When two classes are issued together and only one has a known fair value, the incremental method applies: the class with the known value is credited with its fair value, and the other class receives the remainder of the price.\n\n**$0.** This records the preferred stock at its $100,000 par, treating a class with no market price as worth only par, and gives the common stock the other $400,000. Par is a legal amount, not a value. The common stock is the class with a known fair value, so it is the one measured first.\n\n**$64,000.** This is the answer. The common stock is credited with its fair value, 8,000 × $42 = $336,000. The preferred stock receives $500,000 - $336,000 = $164,000, of which $100,000 (2,000 × $50) is par and $64,000 is APIC.\n\n**$164,000.** This is the total allocated to the preferred stock. Only the excess over the $100,000 par goes to APIC; the par goes to the preferred stock account.\n\n**$296,000.** This is the APIC on the common stock: $336,000 less its $40,000 par (8,000 × $5). It is a real number in the entry, but it belongs to the other class.\n\n```journal\nDr. Cash[a] 500,000\n    Cr. Preferred Stock[e] 100,000\n    Cr. APIC (Preferred)[e] 64,000\n    Cr. Common Stock[e] 40,000\n    Cr. APIC (Common)[e] 296,000\n```\n\nThe 6% dividend rate on the preferred stock plays no part in the allocation.",
+      "followups": [
+        "What if both classes had known market prices?",
+        "How would direct issuance costs affect this entry?",
+        "What if the preferred had the market price instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01232.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a single price is split when a corporation issues two classes of stock together. The total proceeds are known, but the accounting needs an amount for each class, because each class has its own stock and APIC accounts.\n\nThe rule depends on what is known:\n\n- **Proportional method.** If both classes have known fair values, the proceeds are allocated in proportion to those fair values.\n- **Incremental method.** If only one class has a known fair value, that class is credited with its fair value, and the other class receives whatever is left.\n\nWithin each class, par value goes to the stock account and the excess to APIC.\n\nHere, Polar's common stock trades actively at $42, but its preferred stock has no established market price, so the incremental method applies. The common stock receives 8,000 × $42 = $336,000. The preferred stock receives the remainder, $500,000 - $336,000 = $164,000. Its par is 2,000 × $50 = $100,000, so APIC on preferred stock is $164,000 - $100,000 = $64,000.\n\nThe chapter works both methods in [Issuing Common Stock](/far/equity/stockholders-equity#issuing-common-stock).",
+      "followups": [
+        "How does the proportional method split the proceeds?",
+        "Where do underwriting fees go when stock is issued?",
+        "How is no-par stock without a stated value recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01232.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Choose the method.** Only the common stock has a market price, so use the incremental method.\n2. **Value the class with the known price.** Common stock: 8,000 × $42 = $336,000.\n3. **Give the other class the remainder.** Preferred stock: $500,000 - $336,000 = $164,000.\n4. **Split the preferred amount into par and APIC.** Par: 2,000 × $50 = $100,000. APIC: $164,000 - $100,000 = $64,000.\n\nAPIC on preferred stock is $64,000. On the exam, check first which classes have a fair value: both means proportional, one means incremental.",
+      "followups": [
+        "What is the credit to APIC on the common stock?",
+        "Would the preferred dividend rate ever affect the allocation?",
+        "How would the entry change under the proportional method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01232.mcq-explain-choices": 1,
+    "MCQ-FAR-01232.mcq-concept": 1,
+    "MCQ-FAR-01232.mcq-steps": 1
+  }
+}

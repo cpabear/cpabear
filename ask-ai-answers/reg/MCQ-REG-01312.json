@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01312",
+  "hash": "85c1d787e7f8",
+  "answers": [
+    {
+      "id": "MCQ-REG-01312.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $205,000. Take out the draws, which are never deductible, and the land gain, which is separately stated; leave the bonus depreciation and the guaranteed payment deduction where they are.\n\n**$205,000.** This is the answer: $150,000 + $80,000 - $25,000. The $80,000 of draws comes out of other deductions, and the $25,000 land gain comes out of other income. The bonus depreciation and the guaranteed payment stay deducted on page 1.\n\n**$230,000.** This adds back the draws but leaves the land gain in other income: $150,000 + $80,000. Land used in the business and held more than a year is §1231 property, and because land is not depreciated there is no recapture, so the whole gain is separately stated on Schedule K, line 10.\n\n**$235,000.** This also moves the $30,000 of bonus depreciation to Schedule K, as though it were §179 expense. Bonus depreciation has no partner-level limit, so it stays on page 1 with regular depreciation.\n\n**$245,000.** This adds the $40,000 guaranteed payment back, as though it were a draw. A guaranteed payment is compensation for services and is deducted on line 10. The draft's error was leaving it off Schedule K, and the fix is to report it on lines 4a and 4c and on Sarah's K-1, which does not change ordinary business income.\n\n| Item | Corrected treatment | Effect on ordinary business income |\n|---|---|---|\n| Land gain | Form 4797, Part I; Schedule K, line 10 | Decreases $25,000 |\n| Draws | Schedule K, line 19a | Increases $80,000 |\n| Bonus depreciation | Stays on page 1 | None |\n| Guaranteed payment | Stays on line 10; added to Schedule K | None |",
+      "followups": [
+        "Why is there no recapture on the land sale?",
+        "Is the land gain self-employment income for the partners?",
+        "Where do the partners' draws appear on their K-1s?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01312.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a reviewer corrects a partnership's ordinary business income by sorting each flagged item: deductible on page 1, separately stated, or not an income item at all.\n\nThe idea: ordinary business income is the net of items every partner treats the same way. A gain that each partner nets with his or her own §1231 items is separately stated. A draw is not an expense at all, just a partner taking out profits already taxed to him or her. A guaranteed payment, by contrast, is real compensation and is deductible, and bonus depreciation is just a depreciation method.\n\nThe rule: draws are distributions, never deductible, reported on Schedule K, line 19a. Gain on land used in the business and held more than a year is §1231 gain, reported on Form 4797, Part I, and Schedule K, line 10; land has no recapture because it is not depreciated. Bonus depreciation stays on page 1. A guaranteed payment is deducted on line 10 and also reported on Schedule K, line 4a, and on the partner's K-1.\n\nApplied to Polar: add back the $80,000 of draws and remove the $25,000 land gain: $150,000 + $80,000 - $25,000 = $205,000. The bonus depreciation stays, and the missing guaranteed payment is added to Schedule K without changing page 1.\n\nThe Grizzly Partners exercise makes the same corrections in its [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution-1).",
+      "followups": [
+        "Does adding the guaranteed payment change the Analysis of Net Income?",
+        "How is the §1231 gain allocated among the partners?",
+        "How does removing the draws affect Schedule M-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01312.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the draft.** Ordinary business income is $150,000.\n2. **Add back the draws.** Distributions are not deductible: $150,000 + $80,000 = $230,000.\n3. **Remove the land gain.** It is §1231 gain for Schedule K, line 10: $230,000 - $25,000 = $205,000.\n4. **Leave the bonus depreciation.** It stays on page 1, so nothing changes.\n5. **Leave the guaranteed payment deduction.** Add the payment to Schedule K, lines 4a and 4c, and Sarah's K-1; page 1 does not change.\n\nCorrected ordinary business income is $205,000. On the exam, list each flagged item with its effect (increase, decrease, or none) before you add.",
+      "followups": [
+        "What if the land had been held less than a year?",
+        "Which of these corrections changes the Analysis of Net Income?",
+        "Why are draws not treated as guaranteed payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01312.mcq-explain-choices": 1,
+    "MCQ-REG-01312.mcq-concept": 1,
+    "MCQ-REG-01312.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00658",
+  "hash": "6e633f4c0e46",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00658.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is December 31, 2029. The replacement period for a fire ends 2 years after the close of the first tax year in which any part of the gain is realized, and Bear realized its gain in 2027, when the insurer paid.\n\n**November 20, 2028.** This counts 2 years from the fire. The replacement period begins on the date of the fire, but it ends by reference to the close of a tax year, not the date of the event.\n\n**December 31, 2028.** This counts from the close of 2026, the year of the fire. But Bear had no gain in 2026. Gain is realized when the owner receives proceeds exceeding the property's adjusted basis, which happened on February 5, 2027.\n\n**February 5, 2029.** This counts 2 years from the day the proceeds arrived. The year is right, 2027, but the period runs from the close of that year, not from the payment date.\n\n**December 31, 2029.** This is the answer. The gain is first realized in 2027, and 2 years after December 31, 2027, is December 31, 2029. Bear makes the election on its 2027 return, the return for the year the gain is realized.",
+      "followups": [
+        "When does Bear's replacement period begin?",
+        "What if the warehouse had been condemned instead?",
+        "What if Bear never buys a replacement warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00658.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests when the §1033 replacement period starts and ends.\n\nThe period has a start and an end, and they are measured from different things:\n\n- **Start:** the date the property is destroyed, stolen, or condemned, or the earlier date when a condemnation was first threatened. Property bought before then does not qualify.\n- **End:** 2 years (3 for condemned business or investment real property) after the close of the **first tax year in which any part of the gain is realized**. That is the year the owner receives proceeds exceeding the property's adjusted basis, which can be a year later than the casualty.\n\n| Date | Event |\n|---|---|\n| November 20, 2026 | Fire; the replacement period begins |\n| February 5, 2027 | Insurance exceeds basis; gain is first realized |\n| December 31, 2027 | Close of the year the gain is realized |\n| December 31, 2029 | Replacement period ends, 2 years later |\n\nSo Bear has until December 31, 2029, to buy a warehouse that is similar or related in service or use. The chapter's own example has the same pattern: a December 2026 fire, payment in March 2027, and a period ending December 31, 2029. See [Timing of the Replacement and the Election](/tcp/property-transactions/nontaxable-disposition-of-assets#timing-of-the-replacement-and-the-election).",
+      "followups": [
+        "On which year's return does Bear make the election?",
+        "Would a warehouse bought in October 2026 qualify?",
+        "What if Bear replaces it for less than the proceeds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00658.mcq-explain-choices": 2,
+    "MCQ-TCP-00658.mcq-concept": 2,
+    "MCQ-TCP-00658.mcq-remember": 1
+  }
+}

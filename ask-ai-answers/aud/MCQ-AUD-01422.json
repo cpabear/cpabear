@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01422",
+  "hash": "dfd753364461",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01422.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reading the board minutes for approval of the purchase. One of the procedures for a significant unusual transaction is determining whether it was authorized and approved in accordance with the entity's established policies, and Polar's policy names the board as the approver.\n\n**Reading the board minutes.** This is the answer. A $3.5 million purchase of an intangible asset exceeds the $2 million threshold, so the policy requires board approval. The minutes are where that approval, or its absence, is recorded. A purchase from an entity the CEO controls makes the board's approval especially important.\n\n**Inspecting the officers' signatures.** The signatures show that the CEO and CFO executed the agreement. They are not the approval the policy calls for, and one of the signers controls the seller. An officer signing off on a transaction that benefits the officer is the opposite of independent authorization.\n\n**Evaluating the seller's ability to meet its obligations.** The auditor evaluates a counterparty's financial capability when the entity depends on it, for example to pay a significant receivable, honor a guarantee, or perform under a supply arrangement. Polar paid cash and is owed nothing, so the seller's finances do not answer whether the purchase followed policy.\n\n**Confirming the amount paid with the seller.** A confirmation shows the seller received $3.5 million. It supports the amount, not the authorization.\n\nThe patent's 12-year remaining legal life matters for amortization, not for this question. The auditor would also compare the agreement's terms with management's explanations and consider whether they are consistent with arm's-length dealing, since the seller is a related party.",
+      "followups": [
+        "What warning signs suggest an unusual transaction lacks substance?",
+        "When does a counterparty's financial capability matter?",
+        "What if the board never approved the purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01422.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the procedures for significant unusual transactions, which support the third procedure required on every audit to respond to management override.\n\nThe idea: management can use transactions outside the normal course of business to reach a reporting result or to move money to insiders. The auditor cannot settle the matter by asking management why it made the deal; it has to test the explanation against evidence.\n\nThe rule: for significant transactions outside the normal course of business or otherwise unusual, the auditor evaluates whether the business rationale, or its absence, suggests fraudulent financial reporting or concealment of misappropriation of assets. The work includes:\n\n1. reading the underlying documentation, such as contracts and board minutes, and evaluating whether the terms are consistent with management's explanations and other evidence;\n2. determining whether the transaction was authorized and approved in accordance with the entity's established policies; and\n3. evaluating the other party's financial capability when the entity depends on it to pay a receivable, honor a guarantee, or perform.\n\nThe auditor also considers whether the terms are consistent with arm's-length dealing and whether related parties are involved.\n\nApplied to Polar: the patent came from an entity the CEO controls, and the $3.5 million price exceeds the $2 million level at which the policy requires board approval. Whether the purchase followed policy is answered by the board minutes. The seller's financial capability is not at issue, because Polar paid cash and depends on the seller for nothing.\n\nSee [Procedures for Significant Unusual Transactions](/aud/internal-control/limitations-of-controls-and-management-override#procedures-for-significant-unusual-transactions).",
+      "followups": [
+        "What should the auditor do if the transaction lacks substance?",
+        "How do related parties raise the risk in unusual transactions?",
+        "Why isn't management's explanation enough evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01422.mcq-explain-choices": 1,
+    "MCQ-AUD-01422.mcq-concept": 1
+  }
+}

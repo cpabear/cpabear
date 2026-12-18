@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00582",
+  "hash": "7755a99f0e56",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00582.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900,000. In a funding arrangement, the question is who bears the risk that the project fails. Polar bears it for Gamma, so Gamma is Polar's own R&D; Delta's investors bear it, so Polar is performing Delta for them.\n\n**$400,000.** This counts only Polar's unfunded project and treats both funded projects as R&D performed for others. That is right for Delta but not for Gamma. Polar must repay Gamma's investors with interest whatever happens, so Polar still bears the risk, the $350,000 is a borrowing, and Gamma's $500,000 of costs are Polar's R&D expense.\n\n**$550,000.** This nets Gamma's funding against its costs: $400,000 + ($500,000 - $350,000) = $550,000. Funding Polar must repay is a liability, not a reduction of R&D expense. Polar records the full $500,000 as R&D expense and the $350,000 as an obligation.\n\n**$700,000.** This reverses the risk test: $400,000 + Delta's $300,000 = $700,000. Delta's investors are repaid only if the project succeeds, so they bear the risk, and Polar accounts for Delta as a contract to perform services, not as R&D expense.\n\n**$900,000.** This is the answer: own project $400,000 + Project Gamma $500,000 = $900,000.\n\nThe words \"with interest\" only confirm that Gamma's funding is a loan Polar must pay back; they do not change R&D expense.",
+      "followups": [
+        "Why does the risk of failure decide the accounting?",
+        "What if Delta's investors were Polar's controlling shareholders?",
+        "What liability does Polar report for Gamma?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00582.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests R&D funding arrangements under ASC 730-20.\n\nThe idea: outside money for a research project is either a loan or a payment for services, and the difference is who loses if the project fails. If Polar must pay the money back anyway, Polar bears the risk, and it has borrowed to fund its own research. If the investors lose their money when the project fails, they bear the risk, and Polar is doing research for them.\n\nThe rule:\n\n| Funding terms | Substance | Polar records |\n|---|---|---|\n| Repay regardless of outcome (Gamma) | Borrowing | A liability for the repayment; project costs are R&D expense |\n| Repay only if the project succeeds (Delta) | R&D performed for others | A contract to perform services; costs are not R&D expense |\n\nThe borrowing does not change the R&D. Polar records the cash and the obligation:\n\n```journal\nDr. Cash[a] 350,000\nCr. Obligation Under R&D Funding Arrangement[l] 350,000\n```\n\nGamma's $500,000 of costs are charged to R&D expense as incurred, with nothing netted against them. Delta's $300,000 are costs of Polar's contract with its investors. R&D expense is $400,000 + $500,000 = $900,000. See [Example: Contract R&D Alongside the Company's Own Projects](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-contract-rd-alongside-the-companys-own-projects).",
+      "followups": [
+        "Can written terms alone keep funding off the balance sheet?",
+        "What if Polar had essentially finished Delta before the funding?",
+        "Why isn't the repayable funding netted against Gamma's costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00582.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Polar's own project.** No outside funding, so its $400,000 of costs are R&D expense.\n2. **Project Gamma: who bears the risk?** Polar must repay the $350,000 with interest whether or not the project succeeds. Polar bears the risk, so the funding is a borrowing, recorded as a liability. Gamma's $500,000 of costs are R&D expense, with nothing netted.\n3. **Project Delta: who bears the risk?** Polar repays the $400,000 only if the project succeeds, so the investors bear the risk. Polar is performing R&D for others and accounts for Delta as a contract to perform services. Its $300,000 of costs are not R&D expense.\n4. **Add the R&D expense.** $400,000 + $500,000 = $900,000.\n\nThe answer is $900,000.\n\nOn the exam, find the repayment terms for each funded project and ask one question: does the company repay even if the project fails? Yes means a liability and R&D expense; no means a contract for others.",
+      "followups": [
+        "What if Gamma's funding exceeded its costs?",
+        "What if Polar had to repay only half of Gamma's funding?",
+        "How would Delta's costs appear in Polar's income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00582.mcq-explain-choices": 1,
+    "MCQ-BAR-00582.mcq-concept": 1,
+    "MCQ-BAR-00582.mcq-steps": 1
+  }
+}

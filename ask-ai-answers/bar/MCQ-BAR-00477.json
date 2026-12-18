@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00477",
+  "hash": "78e0a46d1310",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00477.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. Subscribers cannot take possession of the software, so Kodiak is providing a service, and the software it uses to provide it is internal-use software under ASC 350-40. Capitalization begins at the funding commitment, not at the working model: $300,000 + $100,000 = $400,000.\n\n**$100,000.** This applies ASC 985-20 and capitalizes only the coding and testing after the working model, as if the working model marked technological feasibility. ASC 985-20 covers hosted software only if the customer has a contractual right to take possession of it at any time without significant penalty and could feasibly run it on its own hardware or have an unrelated party host it. Kodiak's subscribers cannot take possession, so the working model does not matter.\n\n**$400,000.** This is the answer. Once the preliminary project stage was complete and management committed to funding a project it judged probable of completion, Kodiak's coding and testing were application development work, before and after the working model alike. Capitalization runs until the service is ready for its intended use.\n\n**$420,000.** This adds the $20,000 of training for customer support staff. Training is expensed under ASC 350-40, even when it happens during development.\n\n**$450,000.** This adds the $50,000 spent evaluating alternative technologies before management approved the project. That is preliminary project stage work, which is expensed as incurred.\n\nKodiak expenses $50,000 + $20,000 = $70,000 in Year 1.",
+      "followups": [
+        "What if subscribers could download and run the software?",
+        "When does Kodiak start amortizing the $400,000?",
+        "Why does ASC 985-20 expense early coding costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00477.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where software that runs a subscription service belongs. Kodiak markets a service, but the software never leaves its servers, so the real question is whether it is software to be sold at all.\n\nThe answer comes from the scope of ASC 985-20. Software in a hosting arrangement falls under ASC 985-20 only if both of these are true:\n\n1. The customer has a contractual right to take possession of the software at any time during the hosting period without significant penalty.\n2. It is feasible for the customer to run the software on its own hardware or to have an unrelated party host it.\n\nIf either fails, the arrangement is a service contract, and the vendor treats the software it uses to provide the service as internal-use software under ASC 350-40. That moves the start of capitalization:\n\n| Model | Capitalization starts at |\n|---|---|\n| ASC 985-20 (software to be sold) | Technological feasibility, such as a tested working model |\n| ASC 350-40 (internal use) | Completion of the preliminary project stage and management's funding commitment, with completion judged probable |\n\nKodiak's subscribers cannot take possession, so the first condition fails and ASC 350-40 applies. The $50,000 of evaluation is preliminary work and the $20,000 of training is always expensed. The coding and testing from the funding commitment until the service was ready are capitalized, $300,000 + $100,000 = $400,000, including the $300,000 that ASC 985-20 would have charged to research and development. See [Software Used to Provide a Hosted Service](/bar/technical-accounting-assets-and-revenue/internally-developed-software#software-used-to-provide-a-hosted-service).",
+      "followups": [
+        "What if subscribers could take the software without penalty?",
+        "How is the $400,000 amortized once the service launches?",
+        "Does a working model ever matter under ASC 350-40?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00477.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the model.** Subscribers cannot take possession of the software, so the hosting arrangement is a service contract. Kodiak's software is internal-use software under ASC 350-40, and the working model does not matter.\n2. **Find when capitalization starts.** Once the preliminary project stage is complete and management commits to funding a project it judges probable of completion.\n3. **Sort each cost.**\n   - Evaluating alternative technologies, before approval: preliminary stage, expense $50,000.\n   - Coding and testing after the commitment, before the working model: application development, capitalize $300,000.\n   - Coding and testing after the working model, before launch: application development, capitalize $100,000.\n   - Training customer support staff: always expensed, $20,000.\n4. **Add the capitalized costs.** $300,000 + $100,000 = $400,000.\n5. **Check the total.** $400,000 capitalized + $70,000 expensed = $470,000, the sum of the four costs.\n\nThe answer is $400,000.\n\nOn the exam, a phrase like \"cannot take possession\" or \"use over the internet\" is the signal to switch to the internal-use model before you sort a single cost.",
+      "followups": [
+        "What entry records Kodiak's Year 1 software costs?",
+        "When does amortization of the $400,000 begin?",
+        "How would the answer change under ASC 985-20?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00477.mcq-explain-choices": 1,
+    "MCQ-BAR-00477.mcq-concept": 1,
+    "MCQ-BAR-00477.mcq-steps": 1
+  }
+}

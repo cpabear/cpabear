@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00627",
+  "hash": "ba29757dccde",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00627.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. In a business combination achieved in stages, Bear first remeasures its 25% interest to its $200,000 fair value. A bargain purchase arises when the identifiable net assets exceed the consideration transferred plus the fair value of the previously held interest (and of any NCI, here none): $800,000 - ($540,000 + $200,000) = $60,000.\n\n**$50,000.** This is the gain on remeasuring the old 25%: $200,000 - $150,000. Bear does recognize it on July 1, but it is a separate gain, not the bargain purchase.\n\n**$60,000.** This is the answer.\n\n**$110,000.** This uses the old interest at its $150,000 carrying amount: $800,000 - ($540,000 + $150,000). Bear remeasures the interest first and uses its fair value. The amount happens to equal Bear's total gains for the day, $50,000 + $60,000, but only $60,000 is the bargain purchase gain.\n\n**$260,000.** This compares the net assets with the cash alone: $800,000 - $540,000. The previously held interest is part of what Bear holds against Panda's net assets, so it is added at fair value before the comparison.",
+      "followups": [
+        "What if Bear's 25% were worth $300,000?",
+        "Why is the old interest remeasured to fair value?",
+        "What if a noncontrolling interest remained after the purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00627.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two sections of the chapter: business combinations achieved in stages and bargain purchases.\n\n**The step acquisition.** Bear held 25% of Panda under the equity method. On the date it obtains control, it remeasures that interest to fair value and recognizes the difference in earnings, as if it had sold the old interest and bought it back:\n\n```journal\nJul 1, Year 2\nDr. Investment in Panda Industries[a] 50,000\nCr. Gain on previously held interest[g] 50,000\n```\n\n**The bargain purchase.** The previously held interest then enters the comparison at fair value, alongside the consideration transferred and any NCI. A bargain purchase occurs when the identifiable net assets exceed that total, and after the required reassessment, the excess is a gain in earnings.\n\n| | Amount |\n|---|---:|\n| Identifiable net assets, after reassessment | $800,000 |\n| Cash paid for 75% | (540,000) |\n| Previously held 25% at fair value | (200,000) |\n| Bargain purchase gain | $60,000 |\n\nBear's earnings on July 1, Year 2, include two gains: $50,000 from the remeasurement and $60,000 from the bargain purchase, $110,000 in total. See [Business Combinations Achieved in Stages](/bar/technical-accounting-combinations-and-reporting/business-combinations#business-combinations-achieved-in-stages).",
+      "followups": [
+        "What entry records the bargain purchase in consolidation?",
+        "What if the old interest had OCI attached?",
+        "Is the bargain purchase gain attributed to Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00627.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remeasure the old interest.** $200,000 - $150,000 = $50,000 gain, a separate gain.\n2. **Add up what stands against Panda's net assets.** $540,000 cash + $200,000 old interest at fair value = $740,000. There is no NCI.\n3. **Compare with the identifiable net assets.** $800,000 - $740,000 = $60,000.\n4. **Confirm the reassessment.** Bear has reassessed and confirmed the $800,000, so the $60,000 is a bargain purchase gain.\n\nThe answer is $60,000.\n\nOn the exam, a step acquisition with a bargain can produce two gains on the same day. Read which one the question asks for.",
+      "followups": [
+        "What would goodwill be if Bear paid $700,000?",
+        "What if the old 25% had a fair value of $120,000?",
+        "Why must Bear reassess before recording the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00627.mcq-explain-choices": 1,
+    "MCQ-BAR-00627.mcq-concept": 1,
+    "MCQ-BAR-00627.mcq-steps": 1
+  }
+}

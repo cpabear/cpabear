@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00222",
+  "hash": "3ddb6432543f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00222.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the situation in which users would be influenced by smaller misstatements of executive pay. A lower materiality level for a particular item comes from what users care about, and only from that.\n\n**Smaller misstatements of executive pay would influence users.** This is the answer. When misstatements smaller than overall materiality could reasonably influence users' decisions about a particular class of transactions, account balance, or disclosure, the auditor sets a lower materiality level for it, with a performance materiality lower still. Executive compensation is one of the chapter's examples, along with related party transactions and a key disclosure in a regulated industry.\n\n**Prepaid insurance is only $90,000.** The size of a balance does not call for its own materiality level. A small balance is simply less likely to be materially misstated; it says nothing about whether users would judge it at a smaller amount.\n\n**Many misstatements in accrued liabilities last year.** A history of misstatements is a reason to set performance materiality lower, leaving a bigger cushion for misstatements the audit does not detect. It does not change what users would consider material.\n\n**Audit sampling of accounts receivable.** Applying performance materiality to a sampling procedure gives tolerable misstatement for that sample. Sampling is a way of testing, and it creates no lower materiality level for the account.\n\nThe same rule applies to issuers: AS 2105 requires a separate, lower materiality level for any account or disclosure where smaller misstatements would influence a reasonable investor.",
+      "followups": [
+        "How is performance materiality set for a particular item?",
+        "What other items might get a lower materiality level?",
+        "Why does a history of misstatements lower performance materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00222.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests materiality for particular items. Overall materiality is one amount for the statements as a whole, but users do not weigh every item on the same scale. Some amounts or disclosures matter to them at a much smaller size, so a misstatement well below overall materiality would still change their decisions about that item.\n\nThe rule: when users care about particular classes of transactions, account balances, or disclosures at a level below overall materiality, the auditor sets a lower materiality level for those items, and a performance materiality for each that is lower still. The chapter's examples are related party transactions, executive compensation, and a key disclosure in a regulated industry. AS 2105 has the same requirement for issuers.\n\nThe chapter's Grizzly example shows the effect. Overall materiality is $500,000, but shareholders watch dealings with officers, so related party transactions get a level of $40,000. An undisclosed $60,000 purchase from the CFO's company is only 12% of overall materiality, yet it is material to that disclosure.\n\nFor Panda, executive pay is the one situation driven by what users care about. The other three are real audit considerations with responses of their own:\n\n| Situation | Response |\n|---|---|\n| A small balance, such as $90,000 of prepaid insurance | No special level |\n| Many misstatements in last year's audit | A lower performance materiality |\n| Audit sampling | Tolerable misstatement for the sample |\n\nSo the auditor sets a lower level only where users would be influenced by smaller misstatements of executive pay. See [Materiality for Particular Items](/aud/audit-planning-and-risk-assessment/materiality#materiality-for-particular-items).",
+      "followups": [
+        "How does tolerable misstatement relate to performance materiality?",
+        "Is a particular-item level documented in the working papers?",
+        "Why was the $60,000 purchase material to the disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00222.mcq-explain-choices": 1,
+    "MCQ-AUD-00222.mcq-concept": 1,
+    "MCQ-AUD-00222.mcq-remember": 1
+  }
+}

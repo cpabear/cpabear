@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00797",
+  "hash": "242dbf62173d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00797.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to obtain an understanding of Polar's financial relationships with the CEO. Under PCAOB standards, the auditor of an issuer obtains an understanding of the company's financial relationships and transactions with its executive officers, such as employment and bonus arrangements, loans, and special perquisites, by reading employment contracts and the proxy statement, for example.\n\n**Determine whether total pay is reasonable compared with peers.** The PCAOB requires the auditor to understand these arrangements, not to judge whether the compensation is reasonable or appropriate.\n\n**Obtain an understanding of the financial relationships with the CEO.** This is the answer. The purpose is to identify risks of material misstatement. A bonus based on reported earnings, for example, gives the CEO an incentive to manage earnings.\n\n**Recalculate the personal income tax on the perquisites.** The CEO's personal tax is not part of the audit of Polar's financial statements. The auditor's concern is the arrangements' effect on the risks of material misstatement.\n\n**Confirm the bonus amount in writing with the CEO.** The CEO has a personal interest in the bonus, so a reply from the CEO is not independent evidence. The auditor reads the contracts and the proxy statement instead.\n\nThese arrangements are compensation, which ASC 850 excludes from related party disclosure, but PCAOB standards still require the issuer's auditor to understand them.",
+      "followups": [
+        "Why does an earnings-based bonus raise misstatement risk?",
+        "Does a nonissuer audit carry the same requirement?",
+        "Is the CEO's salary disclosed as a related party transaction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00797.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a PCAOB requirement for issuer audits: understanding the company's arrangements with its executive officers.\n\nThe idea: executives' pay and perks shape their incentives, and incentives drive the risk that the statements are misstated. So under PCAOB standards (AS 2410), the auditor must obtain an understanding of the company's financial relationships and transactions with its executive officers, such as employment and bonus arrangements, loans, and special perquisites. The usual sources are employment contracts and the proxy statement.\n\nTwo points keep the requirement in focus:\n\n- **It sits alongside ASC 850's exception.** Compensation arrangements in the ordinary course of business need no related party disclosure, but the issuer's auditor still has to understand them.\n- **It is about risk, not fairness.** The auditor does not judge whether the pay is reasonable, recalculate the executive's personal taxes, or treat the executive's own word as independent evidence.\n\nPolar's CEO receives a salary, an annual bonus based on reported earnings, and personal use of the company aircraft: exactly these arrangements. The earnings-based bonus in particular gives the CEO an incentive to manage earnings, a risk the auditor wants to know about. So the auditor obtains an understanding of Polar's financial relationships with the CEO. See [Identifying Related Parties and Their Transactions](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#identifying-related-parties-and-their-transactions).",
+      "followups": [
+        "Which executive arrangements must the auditor understand?",
+        "Does a loan to an executive need disclosure?",
+        "Why isn't the CEO's reply independent evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00797.mcq-explain-choices": 1,
+    "MCQ-AUD-00797.mcq-concept": 1,
+    "MCQ-AUD-00797.mcq-remember": 1
+  }
+}

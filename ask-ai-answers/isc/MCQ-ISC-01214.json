@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01214",
+  "hash": "c685885d2f0c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01214.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The auditor of an employer that used the system until March, Year 2.\" A SOC 1® report is restricted to the service organization's management, user entities of the system during some or all of the period, and their auditors.\n\n**An employer that signed on as a client in November, Year 2.** The report covers the year ended September 30, Year 2. An employer that became a client afterward was not a user entity during the period, so it is not a specified party. Prospective customers are not among a SOC 1® report's specified parties, unlike a SOC 2® report's.\n\n**A payroll software vendor that exchanges data with Bear Co.'s system.** A business partner subject to risks arising from interactions with the system can be a specified party of a SOC 2® report. A SOC 1® report does not name business partners.\n\n**A bank evaluating a loan to Bear Co.** A lender cares about Bear Co.'s own finances. It is not a user entity or a user auditor, and a loan decision does not call for a report on controls relevant to user entities' financial reporting.\n\n**The auditor of an employer that used the system until March, Year 2.** This is the answer. Use during \"some or all of the period\" is enough: the employer was a user entity for part of the year, and its auditor audits financial statements that the payroll processing affected. These parties understand the system well enough to consider the report, with information about the user entities' own controls, in assessing the risks of material misstatement.",
+      "followups": [
+        "Who are the specified parties in a SOC 1® Type 1 report?",
+        "Can prospective customers ever receive a SOC 1® report?",
+        "Why does a SOC 2® report name more parties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01214.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the restricted use paragraph of a SOC 1® report.\n\nThe idea: a SOC 1® report is written for readers who need it for one purpose, assessing the risks of material misstatement in user entities' financial statements, and who understand the system well enough to use it that way. The restricted use paragraph names them, and the report is not meant for anyone else.\n\nThe rule: the service auditor's report in Section I ends by restricting its use to management of the service organization, user entities of the system (as of the date, in a Type 1 report, or during some or all of the period, in a Type 2 report), and the auditors who audit those user entities' financial statements. Prospective customers are not among them, unlike in a SOC 2® report, whose specified parties may also include prospective user entities, business partners, practitioners serving them, and regulators.\n\nApplied here: Bear Co.'s Type 2 report covers the year ended September 30, Year 2. An employer that used the system until March, Year 2, was a user entity during some of the period, so its auditor is a specified party. An employer that signed on in November, Year 2, was not a user entity during the period. A software vendor and a lender are neither user entities nor user auditors.\n\nSee [SOC 1® Report](/isc/soc-engagements/reporting-on-soc-engagements#soc-1-report).",
+      "followups": [
+        "What does Section III of a SOC 1® report contain?",
+        "Which section of a SOC 1® report lists the CUECs?",
+        "Is a SOC 1® report ever general use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01214.mcq-explain-choices": 1,
+    "MCQ-ISC-01214.mcq-concept": 1
+  }
+}

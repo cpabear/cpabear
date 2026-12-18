@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00936",
+  "hash": "bc171588519f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00936.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is negligence. The three claims turn on the CPA's state of mind: fraud needs knowledge of falsity or reckless disregard for the truth, constructive fraud needs gross negligence, and negligence needs only a failure of reasonable competence that causes a loss.\n\n**Fraud.** This rests on Grizzly's reliance and the falsity of the advice, but fraud also requires scienter: the CPA must have known the advice was false or given it with reckless disregard for the truth. She researched the question and honestly believed her answer, so scienter is missing. Reliance on a false statement is only one element.\n\n**Constructive fraud.** Constructive fraud drops the knowledge requirement but replaces it with gross negligence, a reckless disregard of professional duties. Missing one recent regulation through an oversight, after researching the question, is ordinary carelessness, not recklessness. A material misstatement alone does not make a claim constructive fraud.\n\n**Negligence.** This is the answer. The CPA owed Grizzly the care of a reasonably competent practitioner (duty), missed a regulation such a practitioner would have found (breach), Grizzly relied on her advice and the deduction was disallowed (causation), and Grizzly incurred $20,000 of penalties (damages).\n\n**No claim.** Honest belief is a complete answer to fraud, but negligence does not ask what the CPA believed. It asks whether her work met the standard of a reasonably competent practitioner, and it did not.\n\n| Claim | State of mind required | Present here? |\n|---|---|---|\n| Fraud | Knowledge of falsity or reckless disregard for the truth | No |\n| Constructive fraud | Gross negligence | No |\n| Negligence | Failure to use reasonable care | Yes |",
+      "followups": [
+        "What if she knew about the regulation and hid it?",
+        "What facts would make this constructive fraud instead?",
+        "Can Grizzly recover punitive damages for negligence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00936.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how fraud, constructive fraud, and negligence differ. All three can arise from the same bad advice; what separates them is the CPA's state of mind.\n\n- **Fraud** requires a material misrepresentation of fact, made knowing it was false (scienter) or with reckless disregard for the truth, with intent that the client rely on it, justifiable reliance, and damages.\n- **Constructive fraud** replaces knowledge with **gross negligence**: a reckless disregard of professional duties, treated like fraud even without an intent to deceive.\n- **Negligence** requires duty, breach, causation, and damages, where breach means falling short of the skill and care of a reasonably competent tax practitioner.\n\nThe stakes differ too. Fraud can bring punitive damages, and contract terms that limit the CPA's liability generally do not protect against it.\n\nIn Grizzly's case, the CPA researched the question and honestly believed her advice. Missing one recent regulation through an oversight is careless but not reckless, so there is neither scienter nor gross negligence, and both fraud claims fail. It is, however, below the standard of a reasonably competent practitioner, who would have found the regulation. Grizzly relied on the advice and incurred $20,000 of penalties, so all four negligence elements are present.\n\nSee [Fraud and Constructive Fraud](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#fraud-and-constructive-fraud) and [Negligence](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#negligence) in the chapter.",
+      "followups": [
+        "Why does constructive fraud matter to third parties?",
+        "What kind of evidence shows gross negligence?",
+        "How does a client's own fault affect a negligence claim?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00936.mcq-explain-choices": 1,
+    "MCQ-REG-00936.mcq-concept": 1
+  }
+}

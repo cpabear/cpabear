@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01025",
+  "hash": "a2e7a19c7b3a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01025.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Polar, because it bought the car in good faith and for value. Ben had voidable title, and a person with voidable title can pass good title to a good-faith purchaser for value.\n\n**Polar, good faith and value.** This is the answer. Grizzly sold Ben the car, so Ben got voidable title, even though he lied about who he was and paid with a forged check. Before Grizzly avoided that title, Ben sold the car to Polar, which paid $15,000 and knew nothing of the fraud. Polar took good title.\n\n**Grizzly, deceived about the buyer's identity.** Under the UCC, a buyer who deceives the owner about his identity still gets voidable title. The mistake is treating identity fraud as making the sale void.\n\n**Grizzly, a forged check gives no title.** A check that is forged or later bounces makes the buyer's title voidable, not void. Only a thief has no title at all, and Ben did not steal the car: Grizzly chose to sell it to him.\n\n**Grizzly may avoid Ben's title against anyone.** The owner can avoid voidable title only until it reaches a good-faith purchaser for value. Grizzly did not act before Ben sold to Polar, so its power to avoid ended with that sale. Its remedy is a claim against Ben.\n\n| How the seller got the goods | What a good-faith buyer for value gets |\n|---|---|\n| Theft | No title |\n| Purchase by fraud or a bad check | Good title |\n| Entrusting to a merchant in goods of that kind | Good title, if a buyer in the ordinary course |",
+      "followups": [
+        "What if Ben had given the car to his brother?",
+        "What if Polar had known about the forged check?",
+        "Must Polar pay the full price to give value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01025.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests voidable title under UCC §2-403, the second way a buyer can get better title than its seller had.\n\n**The idea.** An owner who is tricked into selling goods still chose to part with them, so the law treats the cheat as having title the owner can undo, not as having nothing. Until the owner undoes it, an innocent buyer who pays for the goods can rely on that title.\n\n**The rule.** A person who buys goods from the owner by fraud, or with a check that later bounces, gets voidable title. Until the owner avoids it, the holder can pass good title to a good-faith purchaser for value. This holds even if the owner was deceived about who the buyer was, the check was dishonored, or the sale was agreed to be for cash. Value means any consideration that would support a contract, not necessarily the full price. Theft is different: a thief gets no title at all.\n\n**Applied here.** Grizzly sold the car to Ben, who posed as Dr. Kim and paid with a forged check, so Ben had voidable title. Before Grizzly learned anything, Ben sold the car to Polar for $15,000, and Polar bought in good faith. Polar is a good-faith purchaser for value and took good title. Grizzly's remedy is against Ben.\n\nSee [Voidable Title](/reg/business-law/sales-article-of-the-ucc#voidable-title).",
+      "followups": [
+        "Why does a thief pass no title at all?",
+        "What if Grizzly had reclaimed the car before Ben sold it?",
+        "How is voidable title different from entrusting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01025.mcq-explain-choices": 1,
+    "MCQ-REG-01025.mcq-concept": 1
+  }
+}

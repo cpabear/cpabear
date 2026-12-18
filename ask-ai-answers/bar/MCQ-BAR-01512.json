@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01512",
+  "hash": "1edaecb14d57",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01512.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is total shareholder return above a peer index. Only a market condition, one that depends on the share price, is built into an award's grant-date fair value. Service and performance conditions stay outside fair value and decide instead whether cost is recognized.\n\n**Three more years of employment.** This is a service condition. It is not part of fair value. Cost is recognized only for the options of managers who stay, and the cost of options forfeited by managers who leave is reversed.\n\n**Earnings per share of at least $4.** This sounds share-related, but earnings per share comes from the income statement, not the stock market, so it is a performance condition. It is not in fair value: cost is recognized only while meeting the target is probable, and it is reversed if the target becomes unreachable.\n\n**Cumulative revenue above $800 million.** A revenue target is the textbook performance condition. Like the earnings target, it affects whether cost is recognized, not the grant-date fair value.\n\n**Total shareholder return above a peer index.** This is the answer. Total shareholder return is driven by the share price, so it is a market condition. The chance of missing the target is priced into the grant-date fair value, usually with a Monte Carlo simulation, so cost is recognized for every manager who provides the service, even if the target is never met.\n\n| Condition | Type | In fair value? | If not met |\n|---|---|---|---|\n| Employment | Service | No | Cost reversed |\n| Earnings per share | Performance | No | Cost reversed |\n| Revenue | Performance | No | Cost reversed |\n| Shareholder return | Market | Yes | Nothing reversed |",
+      "followups": [
+        "Why is a missed market condition not reversed?",
+        "What happens when a performance target becomes probable later?",
+        "Which model values an award with a market condition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01512.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the three kinds of vesting conditions enter the accounting. The key contrast is between market and performance conditions.\n\nThe idea: some conditions are about the stock market, and an option pricing model can price them. Others are about the company's operations or the employee's work, and no market price captures them. ASC 718 builds the first kind into fair value and handles the second kind by deciding whether to recognize cost.\n\nThe rules:\n\n- **Service condition** (stay employed for a period): not in fair value. Cost is recognized for awards whose holders provide the service.\n- **Performance condition** (a revenue or earnings target): not in fair value. Cost is recognized only if meeting the target is probable, and the cumulative cost is adjusted when that assessment changes.\n- **Market condition** (a share price or total shareholder return target): built into the grant-date fair value. Cost is recognized if the employee provides the service, even if the target is never met.\n\nGrizzly's choices sort cleanly. Three years of employment is a service condition. Earnings per share and cumulative revenue are performance conditions, because both come from the financial statements, not the share price. Total shareholder return above a peer index depends on the share price, so it is a market condition and the only one reflected in fair value. That is also why a missed market target reverses nothing: its chance of failure was already priced in.\n\nSee [Vesting Conditions](/bar/technical-accounting-assets-and-revenue/stock-compensation#vesting-conditions) for the comparison table.",
+      "followups": [
+        "Can one award have both a service and a market condition?",
+        "How is cost adjusted when a performance target becomes unreachable?",
+        "Must graded awards with performance conditions use graded attribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01512.mcq-explain-choices": 1,
+    "MCQ-BAR-01512.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00332",
+  "hash": "301ed358e471",
+  "answers": [
+    {
+      "id": "MCQ-REG-00332.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $610,000. Bear deducts the $600,000 of domestic research costs currently under §174A and amortizes the $300,000 of foreign research costs over 15 years from the midpoint of 2026: $300,000 ÷ 15 × 1/2 = $10,000, and $600,000 + $10,000 = $610,000.\n\n**$70,000.** This applies the 2022 through 2024 rule to the domestic costs, amortizing them over 5 years from the midpoint of the year, $600,000 ÷ 5 × 1/2 = $60,000, and adds the $10,000 of foreign amortization. For tax years beginning after 2024, domestic research costs can again be deducted currently, and Bear did not elect to capitalize them.\n\n**$610,000.** This is the answer. The wages for U.S. research are deducted in full, and the German contract research gets half a year of 15-year amortization.\n\n**$620,000.** This takes a full year of amortization on the foreign costs: $300,000 ÷ 15 = $20,000. Foreign research amortization starts at the midpoint of the year the costs are paid or incurred, so 2026 gets only half a year.\n\n**$900,000.** This deducts the foreign research costs currently too: $600,000 + $300,000. Only domestic research costs can be deducted currently. Foreign research costs must still be amortized over 15 years.\n\nBear claims no research credit, so there is no credit to coordinate with the deduction.",
+      "followups": [
+        "What if Bear elected to capitalize its domestic research costs?",
+        "Does software development count as research expenditure?",
+        "What happens to research costs Bear capitalized in 2023?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00332.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how research and experimental expenditures are recovered, which now depends on where the research is done.\n\nIn plain English, research done in the United States can be written off right away again, while research done abroad must be spread over many years.\n\n| Tax years beginning after 2024 | Domestic research | Foreign research |\n|---|---|---|\n| Rule | Deduct currently under §174A | Amortize over 15 years |\n| Choice | May elect to amortize over at least 60 months | None |\n\nForeign amortization starts at the midpoint of the tax year in which the costs are paid or incurred, so the first year gets half a year of amortization, much like the half-year convention for equipment.\n\nFor Bear in 2026:\n\n- Domestic: the $600,000 of wages for research in its U.S. laboratory is deducted in full, because Bear did not elect to capitalize.\n- Foreign: the $300,000 paid for research in Germany is amortized at $300,000 ÷ 15 = $20,000 a year, and half of that, $10,000, in 2026.\n\nThe 2026 deduction is $600,000 + $10,000 = $610,000. The rules for 2022 through 2024 were different: domestic costs then had to be amortized over 5 years from the midpoint of the year. See [Research and Experimental Expenditures](/reg/property-transactions/cost-recovery-depreciation-and-amortization#research-and-experimental-expenditures).",
+      "followups": [
+        "What if the German research had been done in Ohio?",
+        "What if Bear had paid the German contractor in 2025?",
+        "How much of the foreign cost remains after 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00332.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs by where the research was done.** U.S. laboratory wages: $600,000, domestic. German contractor: $300,000, foreign.\n2. **Domestic costs.** Tax years beginning after 2024 allow a current deduction under §174A, and Bear did not elect to capitalize: deduct $600,000.\n3. **Foreign costs: find the annual amortization.** 15 years: $300,000 ÷ 15 = $20,000.\n4. **Foreign costs: apply the midpoint start.** Amortization begins at the midpoint of 2026: $20,000 × 1/2 = $10,000.\n5. **Add.** $600,000 + $10,000 = $610,000.\n\nThe answer is $610,000. On the exam, sort research costs by location first, then by year. The 5-year domestic rule from 2022 through 2024 still shows up in distractors.",
+      "followups": [
+        "What would Bear's 2027 foreign amortization be?",
+        "What if Bear had paid the contractor $450,000?",
+        "Can Bear elect 60-month amortization for the foreign costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00332.mcq-explain-choices": 1,
+    "MCQ-REG-00332.mcq-concept": 1,
+    "MCQ-REG-00332.mcq-steps": 1
+  }
+}

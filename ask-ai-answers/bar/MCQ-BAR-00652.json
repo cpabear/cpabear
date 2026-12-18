@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00652",
+  "hash": "2f578bccb9a7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00652.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,060,000. As primary beneficiary, Bear consolidates all of Kodiak, so consolidated net income is $1,000,000 + $200,000 = $1,200,000. The other equity holders' 70% interest is a noncontrolling interest, and because profits are shared by units, 70% × $200,000 = $140,000 is attributed to it. Net income attributable to Bear is $1,200,000 - $140,000 = $1,060,000.\n\n**$1,000,000.** This leaves out Kodiak's income entirely, as if Bear's 30% earned it nothing. Bear's share of Kodiak's income, 30% × $200,000 = $60,000, is part of the net income attributable to Bear.\n\n**$1,060,000.** This is the answer: Bear's own $1,000,000 plus its 30% share of Kodiak's income, $60,000.\n\n**$1,140,000.** This attributes 70% of Kodiak's income to Bear: $1,000,000 + 70% × $200,000 = $1,140,000. The percentages are reversed. Bear holds 30% of the units, and the other 70% belongs to the noncontrolling interest.\n\n**$1,200,000.** This is consolidated net income. Consolidating all of Kodiak brings all of its revenues and expenses into the consolidated income statement, but it does not give Bear all of Kodiak's income. The other investors' 70% share is attributed to the noncontrolling interest.",
+      "followups": [
+        "Why does Bear consolidate Kodiak with only 30%?",
+        "Where is the NCI shown on Bear's balance sheet?",
+        "Is all of Kodiak's revenue in consolidated revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00652.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: the VIE model, which decides who consolidates, and the attribution of net income to the noncontrolling interest.\n\nThe idea: being the primary beneficiary decides that Bear consolidates Kodiak, but it does not change who owns Kodiak's profits. Consolidation brings in 100% of Kodiak's revenues and expenses, and attribution then gives the outside owners their share.\n\nThe rules:\n\n1. **Consolidate.** The primary beneficiary, the party with power and significant economic exposure, consolidates all of the VIE. Bear directs purchasing and collections and guarantees most of Kodiak's debt, so it consolidates Kodiak despite owning only 30%.\n2. **Present the NCI.** The other parties' equity in the VIE is a noncontrolling interest.\n3. **Attribute net income.** Consolidated net income is split between the parent and the NCI. Kodiak's profits are shared by units, so the NCI gets 70% of them.\n\n| | Amount |\n|---|--:|\n| Bear's own net income | $1,000,000 |\n| Kodiak's net income | 200,000 |\n| Consolidated net income | $1,200,000 |\n| Less: attributable to the NCI (70% × $200,000) | (140,000) |\n| Net income attributable to Bear Co. | $1,060,000 |\n\nThe striking feature is that the NCI's share, 70%, is larger than Bear's. That can happen with a VIE: control comes from power and exposure, while the profit split follows the units. See [Noncontrolling Interest](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#noncontrolling-interest).",
+      "followups": [
+        "Would the NCI absorb 70% of a Kodiak loss too?",
+        "How would Kodiak's OCI be attributed?",
+        "Does Bear's guarantee change how income is split?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00652.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm that Bear consolidates.** Kodiak is a VIE, and Bear has the power (it directs purchasing and collections) and the exposure (it guarantees most of the debt). Bear is the primary beneficiary and consolidates all of Kodiak.\n2. **Compute consolidated net income.** $1,000,000 + $200,000 = $1,200,000.\n3. **Compute the NCI's share.** The other equity holders own 70% of the units, and profits follow the units: 70% × $200,000 = $140,000.\n4. **Attribute the rest to Bear.** $1,200,000 - $140,000 = $1,060,000.\n5. **Check from Bear's side.** $1,000,000 + 30% × $200,000 = $1,000,000 + $60,000 = $1,060,000.\n\nThe answer is $1,060,000.\n\nOn the exam, keep two things apart in VIE questions: power and exposure decide who consolidates, but the profit-sharing terms decide how income is attributed. Here they point in opposite directions.",
+      "followups": [
+        "What if Bear held 60% of the units?",
+        "What if Kodiak earned $500,000 instead?",
+        "How is consolidated net income shown on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00652.mcq-explain-choices": 1,
+    "MCQ-BAR-00652.mcq-concept": 1,
+    "MCQ-BAR-00652.mcq-steps": 1
+  }
+}

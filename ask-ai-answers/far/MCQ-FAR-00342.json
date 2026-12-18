@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00342",
+  "hash": "dd1af9fbacd8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00342.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $71,678. Kodiak must remove the asbestos, and only the timing is uncertain, so it measures the obligation as an expected present value, weighting each possible date by its probability: $200,000 × (0.4 × 0.508349 + 0.6 × 0.258419) = $71,678.\n\n**$0.** This waits until the demolition date is known. The legal duty to remove the asbestos already exists. Uncertainty about when Kodiak will settle it is built into the measurement, not a reason to wait, because Kodiak can estimate the possible dates and their probabilities.\n\n**$51,684.** This discounts the cost from the most likely date only: $200,000 × 0.258419, the 20-year factor. The expected present value uses every possible date, each weighted by its probability, not just the likeliest one.\n\n**$71,678.** This is the answer: $200,000 × 0.508349 × 40% = $40,668 for the 10-year date, plus $200,000 × 0.258419 × 60% = $31,010 for the 20-year date.\n\n**$200,000.** This records the undiscounted removal cost. An asset retirement obligation is measured at fair value, the present value of the expected cost.\n\nThe building's $3,000,000 cost is there to distract. It is not part of the measurement; Kodiak simply adds the $71,678 to it as an asset retirement cost.",
+      "followups": [
+        "What entry records the obligation on January 1?",
+        "What if Kodiak couldn't estimate the possible demolition dates?",
+        "How much accretion does Kodiak record in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00342.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a conditional asset retirement obligation.\n\nIn plain English: the law says Kodiak must remove the asbestos when it demolishes the building. Kodiak does not know when that will be, but it knows the duty is real. The uncertainty is about when and how the duty is settled, not whether it exists.\n\nThe rule (ASC 410-20): a conditional ARO is recognized at fair value when it is incurred, if fair value can be reasonably estimated. Uncertainty about timing goes into the measurement, usually as an expected present value that weights each possible settlement date by its probability. Only if the company cannot reasonably estimate fair value, for example because it cannot estimate the range of settlement dates, does it wait, disclosing the obligation and the reasons instead.\n\nApplied to Kodiak:\n\n| Scenario | Probability | PV factor at 7% | Weighted PV |\n|---|---:|---:|---:|\n| Demolish in 10 years | 40% | 0.508349 | $40,668 |\n| Demolish in 20 years | 60% | 0.258419 | 31,010 |\n| Expected present value | | | $71,678 |\n\nEach row is $200,000 × factor × probability. Kodiak records:\n\n```journal\nJan 1, Year 1\nDr. Building (asset retirement cost)[a] 71,678\nCr. Asset retirement obligation[l] 71,678\n```\n\nThe obligation is $71,678. See [Conditional Asset Retirement Obligations](/far/liabilities/current-liabilities-and-contingencies#conditional-asset-retirement-obligations).",
+      "followups": [
+        "How does a conditional ARO differ from a loss contingency?",
+        "What disclosures apply when fair value can't be estimated?",
+        "Why isn't the most likely date used alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00342.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the obligation exists.** The law requires asbestos removal on demolition, and only the timing is uncertain. Kodiak can estimate the dates and probabilities, so it recognizes the obligation now.\n2. **Value the 10-year scenario.** $200,000 × 0.508349 = $101,670, × 40% = $40,668.\n3. **Value the 20-year scenario.** $200,000 × 0.258419 = $51,684, × 60% = $31,010.\n4. **Add the weighted values.** $40,668 + $31,010 = $71,678.\n5. **Record it.** Credit the ARO and debit the building's asset retirement cost for $71,678.\n\nThe answer is $71,678. On the exam, apply each probability to its own discounted amount, then add. Do not average the dates or pick the most likely one.",
+      "followups": [
+        "What if the probabilities were 50% and 50%?",
+        "What would the obligation be at 6%?",
+        "What if removal would cost $250,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00342.mcq-explain-choices": 1,
+    "MCQ-FAR-00342.mcq-concept": 1,
+    "MCQ-FAR-00342.mcq-steps": 1
+  }
+}

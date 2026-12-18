@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01486",
+  "hash": "337b6f5882c5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01486.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. ASC 985-20 treats purchased software that has no alternative future use the same way it treats internal development: capitalized if technological feasibility exists when it is bought, research and development if it does not.\n\n**$350,000.** This is the answer. The mapping component had been designed, coded, and tested against its specifications when Kodiak bought it, so its $90,000 is capitalized. Kodiak's own coding and testing from the working model to general release, $260,000, is capitalized too.\n\n**$470,000.** This adds the $120,000 routing program because Kodiak paid an outsider for it. A purchase price does not escape the milestone test. The routing program was unfinished, had not reached technological feasibility, and had no other use, so it is research and development expense, just as Kodiak's own early coding would be.\n\n**$550,000.** This adds the $200,000 Kodiak spent finishing the working model. Without a detailed program design, the working model is what establishes technological feasibility, and all costs incurred to establish it are research and development.\n\n**$670,000.** This capitalizes every development cost before general release: $120,000 + $200,000 + $90,000 + $260,000. Capitalization runs only from technological feasibility to general release, so the routing program and the working model are expensed.\n\nCustomer support after release ($35,000) is expensed and appears in none of the choices.\n\n| Cost | Treatment |\n|---|---|\n| Unfinished routing program, $120,000 | Research and development |\n| Kodiak's working model, $200,000 | Research and development |\n| Finished mapping component, $90,000 | Capitalized |\n| Coding after the working model, $260,000 | Capitalized |\n| Customer support, $35,000 | Expensed |",
+      "followups": [
+        "What if the mapping component were only half finished?",
+        "When does Kodiak start amortizing the $350,000?",
+        "How is a purchased testing tool used on all projects treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01486.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how ASC 985-20 treats software that a company buys to build into a product it sells. The idea: paying an outsider does not change the economics. Buying an unfinished prototype is buying research; buying a finished, working component is buying part of a product that can be built.\n\nThe rule: the cost of purchased software that has no alternative future use is accounted for like internal development costs. If technological feasibility has been established when the software is bought, the cost is capitalized. If not, it is research and development expense. If the purchased software does have an alternative future use, in other projects or in operations, it is capitalized when bought and accounted for according to that use. Costs the company incurs afterward follow the usual rule: expensed until technological feasibility, capitalized from then until general release.\n\nApplying it to Kodiak:\n\n- The routing program was unfinished, had not reached feasibility, and had no other use: $120,000 of research and development.\n- Kodiak's work to reach the working model, $200,000, is research and development.\n- The mapping component was finished and tested against its specifications: $90,000 capitalized.\n- Coding and testing from the working model to general release, $260,000, is capitalized.\n\nCapitalized software costs are $90,000 + $260,000 = $350,000.\n\nSee [Purchased Software to Be Sold](/bar/technical-accounting-assets-and-revenue/internally-developed-software#purchased-software-to-be-sold).",
+      "followups": [
+        "Is purchased software for internal use treated differently?",
+        "Why is an unfinished prototype treated as research?",
+        "Are any costs after general release capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01486.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find technological feasibility.** No detailed program design, so feasibility comes with the working model, finished in May.\n2. **Test each purchase at its purchase date.** Routing program: no feasibility and no other use, so research and development. Mapping component: already designed, coded, and tested, so feasibility exists and it is capitalized.\n3. **Place Kodiak's own costs.** Coding to finish the working model, $200,000: research and development. Coding after the working model until general release on October 1, $260,000: capitalized.\n4. **Leave out costs after release.** Customer support, $35,000: expensed.\n5. **Add the capitalized costs.** $90,000 + $260,000 = $350,000.\n\nKodiak capitalizes $350,000. On the exam, run every purchase through the same milestone test as internal costs, then check for an alternative future use.",
+      "followups": [
+        "How much research and development expense does Kodiak report?",
+        "What if the routing program could be used in other products?",
+        "Where are duplication costs for the product reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01486.mcq-explain-choices": 1,
+    "MCQ-BAR-01486.mcq-concept": 1,
+    "MCQ-BAR-01486.mcq-steps": 1
+  }
+}

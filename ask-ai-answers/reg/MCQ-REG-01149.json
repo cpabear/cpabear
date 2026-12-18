@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01149",
+  "hash": "ece40210ae85",
+  "answers": [
+    {
+      "id": "MCQ-REG-01149.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"They own all of it directly and file a joint return.\" A business that spouses own together is generally a partnership, and the qualified joint venture election under §761(f) is open only when every condition is met: a joint return, the spouses as the only owners, both materially participating, and no state law entity.\n\n**Own it directly, joint return.** This is the answer. Eli and Rosa file jointly, are the only owners, both work full time in the business, and hold it directly rather than through an LLC. They may elect out of partnership treatment, and each reports his or her share on a separate Schedule C and Schedule SE.\n\n**Own it directly, separate returns.** The election requires a joint return. Filing separately, Eli and Rosa have a business owned by two people, which is a partnership that files Form 1065 and gives each of them a K-1.\n\n**Own it through an LLC, joint return.** The election is not available for a business held through a state law entity such as an LLC, which files as a partnership. The one way around that is in a community property state, where spouses who own an LLC as community property may treat it as a disregarded entity, but Eli and Rosa do not live in one.\n\n**Own it with Eli's brother, joint return.** The spouses must be the business's only owners. With a third owner, the business is a partnership that files Form 1065, however the spouses file.\n\nMaterial participation is met in every case, since both spouses work full time, so the other three conditions decide the answer.",
+      "followups": [
+        "Why would spouses choose this election?",
+        "What does the business file without the election?",
+        "Does each spouse file a separate Schedule SE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01149.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the qualified joint venture election. A business that a married couple owns and runs together is generally a partnership, with a Form 1065 to file and a K-1 for each spouse. The election lets the couple skip the partnership return and report the business the way two sole proprietors would.\n\nThe rule (§761(f)): spouses may elect qualified joint venture treatment if:\n\n- they file a joint return,\n- they are the business's only owners,\n- both materially participate in it, and\n- the business is not held through a state law entity such as an LLC.\n\nThe business then files no partnership return. Each spouse reports his or her share of its income and expenses, in proportion to ownership, on a separate Schedule C and files a separate Schedule SE, so each earns Social Security credit for his or her share. A business held in an LLC files as a partnership, although in a community property state, spouses who own an LLC as community property may treat it as a disregarded entity.\n\nApplied to Eli and Rosa: both work full time, so they materially participate. They qualify only if they also file jointly, own the business by themselves, and hold it directly. Separate returns, an LLC in their state without community property, or a third owner each leaves them with a partnership.\n\nSee [Spouses Who Own a Business Together](/reg/taxation-of-individuals/pass-through-entity-reporting#spouses-who-own-a-business-together).",
+      "followups": [
+        "How do spouses split income from a business owned 60-40?",
+        "What if they lived in a community property state?",
+        "What if only Rosa worked in the business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01149.mcq-explain-choices": 1,
+    "MCQ-REG-01149.mcq-concept": 1
+  }
+}

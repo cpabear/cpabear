@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00369",
+  "hash": "a2742fe4d87a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00369.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. The injury existed at year-end and the February settlement measures it; the fire happened after year-end and belongs to Year 2.\n\n**$100,000.** This accrues the minimum of counsel's year-end range. That would be right if nothing more were known, but the February 10 settlement came before the March 15, Year 2, issuance date. It is better evidence of the loss that existed at December 31, Year 1, so it replaces the range.\n\n**$200,000.** This is the midpoint of counsel's range: ($100,000 + $300,000) / 2 = $200,000. A midpoint is never accrued just because it is in the middle, and here the settlement gives the actual amount anyway.\n\n**$240,000.** This is the answer. The injury happened in Year 1, so the condition existed at year-end, and the $240,000 settlement measures the loss.\n\n**$740,000.** This adds the fire: $240,000 + $500,000. The fire occurred on January 25, Year 2, after the balance sheet date, so no condition existed at year-end. Panda recognizes the $500,000 loss in Year 2 and discloses the fire in the Year 1 statements if leaving it out would make them misleading.\n\nThe fire is the distractor: it falls inside the issuance window, but timing within the window only matters for conditions that already existed at year-end.",
+      "followups": [
+        "What if the settlement came after March 15, Year 2?",
+        "How would Panda disclose the warehouse fire?",
+        "Would the answer change if the fire were insured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00369.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Two kinds of after-year-end information meet in this question, and they are treated differently.\n\n**Evidence about a condition that existed at year-end.** The likelihood test is applied at the balance sheet date, but information received before the statements are issued is used to decide whether to accrue and how much. A settlement reached in that window is the best evidence of the year-end loss. Panda's injury happened in Year 1, so the February 10 settlement of $240,000 replaces counsel's $100,000 to $300,000 range, and Panda accrues $240,000 rather than the $100,000 minimum.\n\n**A new event after year-end.** A loss from an event after the balance sheet date is never accrued in the year-end statements. It is disclosed if leaving it out would make the statements misleading. The January 25 fire did not exist at December 31, Year 1, so its $500,000 loss belongs to Year 2.\n\n| Matter | When it arose | Year 1 loss |\n|---|---|---|\n| Injury suit | Year 1 | $240,000 |\n| Warehouse fire | January 25, Year 2 | $0 (disclose) |\n\n```journal\nDec 31, Year 1\nDr. Litigation loss[lo] 240,000\nCr. Litigation liability[l] 240,000\n```\n\nSo the total Year 1 loss is $240,000. See [Events After the Balance Sheet Date](/far/liabilities/contingencies-and-commitments#events-after-the-balance-sheet-date).",
+      "followups": [
+        "What if the suit settled for $350,000, above the range?",
+        "Is the fire a recognized or nonrecognized subsequent event?",
+        "When does the window for new evidence close?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00369.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the matters and date the events.** The injury happened in Year 1. The fire happened January 25, Year 2.\n2. **Mark the window.** Statements are issued March 15, Year 2. Evidence before then about a Year 1 condition is used.\n3. **Measure the injury suit.** At year-end, the range was $100,000 to $300,000 with no best estimate, which alone would mean accruing $100,000. The February 10 settlement falls inside the window and is better evidence, so accrue $240,000.\n4. **Handle the fire.** It occurred after year-end, so no condition existed at December 31, Year 1. Year 1 loss: $0; disclose if needed.\n5. **Total.** $240,000 + $0 = $240,000.\n\nOn the exam, sort each item first by when its event happened. Only then ask what the later evidence shows.",
+      "followups": [
+        "What entry records the $240,000 accrual?",
+        "What would Year 2 report for the fire?",
+        "How would a December fire change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00369.mcq-explain-choices": 1,
+    "MCQ-FAR-00369.mcq-concept": 1,
+    "MCQ-FAR-00369.mcq-steps": 1
+  }
+}

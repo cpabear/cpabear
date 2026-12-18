@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00893",
+  "hash": "e020299913f6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00893.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $81,750. Equipment is carried at cost less accumulated depreciation, and Polar has depreciated it for three months: ($84,000 - $12,000) ÷ 8 × 3/12 = $2,250.\n\n**$75,000.** This subtracts a full year of depreciation, $9,000. Polar bought the equipment on October 1, so Year 1 bears only October through December: $9,000 × 3/12 = $2,250.\n\n**$80,000.** This is the equipment's fair value at December 31, which is there to distract. Equipment is reported at cost less accumulated depreciation, its carrying amount, not at fair value.\n\n**$81,375.** This ignores the $12,000 salvage value: $84,000 ÷ 8 × 3/12 = $2,625 of depreciation, and $84,000 - $2,625 = $81,375. Straight-line depreciation spreads cost less salvage value, $72,000, over the eight years.\n\n**$81,750.** This is the answer. Annual depreciation is ($84,000 - $12,000) ÷ 8 = $9,000; three months is $2,250; and the carrying amount is $84,000 - $2,250 = $81,750.\n\n```journal\nDec 31, Year 1\nDr. Depreciation expense[x] 2,250\nCr. Accumulated depreciation[ca] 2,250\n```",
+      "followups": [
+        "Why credit accumulated depreciation instead of equipment?",
+        "What will the carrying amount be at December 31, Year 2?",
+        "How is depreciation like a prepaid expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00893.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests depreciation as a year-end adjustment and the carrying amount it leaves on the balance sheet.\n\nDepreciation is a deferral on a larger scale. Polar paid for the equipment up front and recorded an asset, and each period an adjusting entry moves the part of the cost used up to expense, just as with prepaid insurance. Two things differ. The amount is an estimate, based on cost, salvage value, and useful life. And the credit goes to accumulated depreciation, a contra-asset, so the balance sheet keeps showing original cost beside the depreciation to date. Cost less accumulated depreciation is the carrying amount.\n\nStraight-line depreciation spreads cost less salvage value evenly over the useful life, and a first partial year gets only the months the asset was in use:\n\n| Item | Amount |\n|---|--:|\n| Cost | $84,000 |\n| Salvage value | (12,000) |\n| Depreciable amount | 72,000 |\n| Annual depreciation (÷ 8 years) | 9,000 |\n| Year 1, October through December (× 3/12) | 2,250 |\n| Carrying amount ($84,000 - $2,250) | $81,750 |\n\nThe $80,000 fair value does not enter the carrying amount. Equipment is reported at cost less accumulated depreciation, not at fair value. See [Depreciation](/far/accounting-basics/adjusting-journal-entries#depreciation).",
+      "followups": [
+        "How does a missed depreciation entry affect later years?",
+        "What if Polar had bought the equipment on July 1?",
+        "Why isn't salvage value subtracted from the carrying amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00893.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Depreciable amount.** Cost less salvage value: $84,000 - $12,000 = $72,000.\n2. **Annual depreciation.** $72,000 ÷ 8 = $9,000.\n3. **Months in Year 1.** October, November, and December: 3 months.\n4. **Year 1 depreciation.** $9,000 × 3/12 = $2,250.\n5. **Record the adjustment.** Debit depreciation expense and credit accumulated depreciation for $2,250. The equipment account stays at its $84,000 cost.\n6. **Carrying amount.** Cost less accumulated depreciation: $84,000 - $2,250 = $81,750.\n\nIgnore the $80,000 fair value: equipment is carried at cost less accumulated depreciation.\n\nOn the exam, subtract salvage value before dividing by the useful life, but subtract only depreciation, not salvage value, from cost to get the carrying amount.",
+      "followups": [
+        "Is depreciation an accrual or a deferral?",
+        "What will Year 2 depreciation be?",
+        "How does accumulated depreciation appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00893.mcq-explain-choices": 1,
+    "MCQ-FAR-00893.mcq-concept": 1,
+    "MCQ-FAR-00893.mcq-steps": 1
+  }
+}

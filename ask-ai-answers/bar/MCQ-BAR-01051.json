@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01051",
+  "hash": "684eabc13d90",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01051.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,440,000. Add back the items that reduced fund balance but are not expenses (capital outlay and principal repaid), and subtract the expenses the funds never recorded (depreciation and the increase in accrued interest) and the bond proceeds, which are a liability, not revenue.\n\n**$440,000.** This subtracts depreciation but never adds back the $3,000,000 of capital outlay: $3,440,000 - $3,000,000. The outlay reduced fund balance, but government-wide it bought capital assets and is not an expense.\n\n**$1,640,000.** This subtracts the $900,000 principal repayment instead of adding it back: $3,440,000 - $1,800,000. The funds already charged the repayment as an expenditure; government-wide it only reduces bonds payable, so it is added back.\n\n**$2,540,000.** This leaves out the principal repayment: $3,440,000 - $900,000. The funds charged it as an expenditure, but it is not an expense, so the $900,000 must be added back.\n\n**$3,440,000.** This is the answer: $3,200,000 + $3,000,000 capital outlay - $1,100,000 depreciation - $2,500,000 bond proceeds + $900,000 principal - $60,000 accrued interest = $3,440,000.",
+      "followups": [
+        "What if accrued interest had decreased by $60,000?",
+        "What worksheet entry removes the bond proceeds?",
+        "Why is depreciation never recorded in the funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01051.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reconciliation of the net change in fund balances to the change in net position, the second reconciliation GASB 34 requires.\n\nEach reconciling item corrects something the funds recorded differently from the accrual basis. Ask one question of every item: did it change fund balance or net position more? If the funds recorded a decrease that is not an expense, add it back. If the funds recorded an increase that is not revenue, subtract it. If the government-wide statements have an expense the funds did not record, subtract it.\n\n| Item | Governmental funds | Government-wide | Reconciliation |\n|---|---|---|---|\n| Capital outlay, $3,000,000 | Expenditure | Capital asset | Add |\n| Depreciation, $1,100,000 | Not recorded | Expense | Subtract |\n| Bond proceeds, $2,500,000 | Other financing source | Liability | Subtract |\n| Principal repaid, $900,000 | Expenditure | Reduces the liability | Add |\n| Increase in accrued interest, $60,000 | Not recorded until due | Expense | Subtract |\n\n$3,200,000 + $3,000,000 - $1,100,000 - $2,500,000 + $900,000 - $60,000 = $3,440,000.\n\nKeep the two bond lines apart. The $2,500,000 borrowed raised fund balance and the $900,000 repaid lowered it, while neither changed net position, so one is subtracted and the other added. See [Example: Operating Statement Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation).",
+      "followups": [
+        "How would premium amortization fit into this reconciliation?",
+        "What if Kodiak had scrapped a building this year?",
+        "Where does the accrued interest appear on the worksheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01051.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the funds.** Net change in fund balances: $3,200,000.\n2. **Add back capital outlay.** An expenditure but not an expense: +$3,000,000.\n3. **Subtract depreciation.** An expense the funds never record: -$1,100,000.\n4. **Subtract the bond proceeds.** They raised fund balance but are a liability: -$2,500,000.\n5. **Add back principal repaid.** An expenditure that only reduces a liability: +$900,000.\n6. **Subtract the increase in accrued interest.** Interest owed but not yet due is an expense on the accrual basis: -$60,000.\n7. **Total.** $3,200,000 + $3,000,000 - $1,100,000 - $2,500,000 + $900,000 - $60,000 = $3,440,000.\n\nThe answer is $3,440,000.\n\nOn the exam, write a plus or minus beside every line before you add. Each wrong choice here comes from one flipped sign or one skipped line.",
+      "followups": [
+        "What would the answer be with no bonds issued?",
+        "Why is principal added back but interest not?",
+        "How does the balance sheet reconciliation treat these bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01051.mcq-explain-choices": 1,
+    "MCQ-BAR-01051.mcq-concept": 1,
+    "MCQ-BAR-01051.mcq-steps": 1
+  }
+}

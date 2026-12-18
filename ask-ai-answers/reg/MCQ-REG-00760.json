@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00760",
+  "hash": "fa239a246789",
+  "answers": [
+    {
+      "id": "MCQ-REG-00760.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $44,800. Under the alternative simplified method, the credit is 14% of current qualified research expenses (QREs) above a base equal to 50% of the average QREs for the three preceding years. The average is ($300,000 + $360,000 + $420,000) ÷ 3 = $360,000, the base is $180,000, and the credit is 14% × ($500,000 - $180,000) = $44,800.\n\n**$19,600.** This uses the full three-year average, $360,000, as the base: 14% × ($500,000 - $360,000) = $19,600. The base is only 50% of the average.\n\n**$30,000.** This uses the 6% rate: 6% × $500,000 = $30,000. The 6% rate applies only when the corporation had no QREs in one of the three preceding years. Polar had QREs in all three.\n\n**$40,600.** This builds the base from 2025 alone: 50% × $420,000 = $210,000, and 14% × ($500,000 - $210,000) = $40,600. The base uses the average of all three preceding years.\n\n**$44,800.** This is the answer. 14% × $320,000 = $44,800. That amount joins Polar's other general business credits and is then subject to the general business credit limit, which this question sets aside.",
+      "followups": [
+        "What if Polar had no QREs in 2023?",
+        "How does the general business credit limit apply next?",
+        "What counts as a qualified research expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00760.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the alternative simplified credit (ASC), the usual way corporations compute the research credit.\n\nThe research credit rewards increases in research spending, so it applies only to spending above a base. Under the ASC, the base comes from the corporation's own recent history, and only the last four years of records are needed:\n\n- The credit is 14% of the current year's QREs above a base.\n- The base is 50% of the average QREs for the three preceding tax years.\n- If the corporation had no QREs in any one of those three years, the credit is instead 6% of the current year's QREs.\n\nQREs are mainly wages, supplies, and part of the payments to contractors for research conducted in the United States.\n\n| Step | Amount |\n|---|---:|\n| Average QREs, 2023 to 2025: $1,080,000 ÷ 3 | $360,000 |\n| Base: 50% × $360,000 | 180,000 |\n| 2026 QREs above the base: $500,000 - $180,000 | 320,000 |\n| Credit: 14% × $320,000 | $44,800 |\n\nPolar had QREs in all three prior years, so the 14% method applies. Its credit before the general business credit limit is $44,800. See [The alternative simplified credit](/reg/taxation-of-entities/c-corporation#the-alternative-simplified-credit).",
+      "followups": [
+        "Do payments to contractors count in full as QREs?",
+        "Can unused research credits be carried forward?",
+        "Are foreign research costs counted as QREs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00760.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check which rate applies.** Polar had QREs in each of 2023, 2024, and 2025, so use 14%, not 6%.\n2. **Average the three preceding years.** ($300,000 + $360,000 + $420,000) ÷ 3 = $1,080,000 ÷ 3 = $360,000.\n3. **Compute the base.** 50% × $360,000 = $180,000.\n4. **Find the QREs above the base.** $500,000 - $180,000 = $320,000.\n5. **Apply the rate.** 14% × $320,000 = $44,800.\n\nThe question asks for the credit before the general business credit limit, so stop here: $44,800.\n\nOn the exam, the halving is the step most often missed: the base is half of the average, not the average itself. Write \"average, then half\" before computing.",
+      "followups": [
+        "What if 2026 QREs had been $400,000?",
+        "What would the 6% method give here?",
+        "What if 2025 QREs had been $480,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00760.mcq-explain-choices": 1,
+    "MCQ-REG-00760.mcq-concept": 1,
+    "MCQ-REG-00760.mcq-steps": 1
+  }
+}

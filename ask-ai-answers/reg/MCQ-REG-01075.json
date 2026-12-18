@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01075",
+  "hash": "ce2ec8cbf2ba",
+  "answers": [
+    {
+      "id": "MCQ-REG-01075.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,245; $6,245. In the year an asset is sold, it gets only the share of that year's depreciation its convention allows, and any extra depreciation on the schedule also lowers adjusted basis, so a gain figured from the schedule is overstated by the same amount.\n\n**$6,245; $0.** This finds the extra depreciation but stops there. The schedule's adjusted basis already reflects the full $12,490, so it is $6,245 too low, and a gain figured from it is $6,245 too high.\n\n**$6,245; $6,245.** Under the half-year convention, the machine is treated as sold at the midpoint of the year and gets half of the fourth year's $12,490, or $6,245. The draft claims $6,245 too much, and its basis is $6,245 too low. The correct gain is $40,000 - ($100,000 - $56,270 - $6,245) = $40,000 - $37,485 = $2,515. The draft's gain is $40,000 - $31,240 = $8,760.\n\n**$12,490; $0.** This treats the whole year's depreciation as an overstatement, as if no depreciation were allowed in the year of sale, and overlooks the effect on the gain. The machine gets half a year in 2026.\n\n**$12,490; $12,490.** This sees the link to the gain but still allows no 2026 depreciation. An asset sold during the year is depreciated up to the point its convention treats it as sold, here the middle of the year.\n\n| Item | Draft | Correct | Overstated by |\n|---|---:|---:|---:|\n| 2026 depreciation | $12,490 | $6,245 | $6,245 |\n| Adjusted basis at sale | $31,240 | $37,485 | |\n| Gain on sale | $8,760 | $2,515 | $6,245 |",
+      "followups": [
+        "Does an asset keep its convention in the year of sale?",
+        "What if the machine had been a building sold in August?",
+        "Would a sale in January change the deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01075.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the year-of-disposition rule and its effect on the gain.\n\nThe idea: an asset sold, scrapped, or retired during the year still earns depreciation for the part of the year it was held, and the convention decides how much. Software often keeps computing a full year until someone removes the asset, and because depreciation reduces basis, one input error spreads to two numbers on the return.\n\nThe rule: start with a full year's depreciation for the asset's current recovery year, then take the share its convention gives. Under the half-year convention, the asset is treated as disposed of at the midpoint of the year and gets 50%. An asset keeps the convention it was placed in service under. A schedule that shows a full year for an asset sold during the year overstates the deduction, and if the gain is figured from the schedule's adjusted basis, the gain is overstated by the same amount.\n\nApplied here: Bear's machine went into service under the half-year convention in 2023, so 2026 is its fourth recovery year, and the full-year amount is $12,490. Sold in August, it gets half, $6,245. The draft's extra $6,245 of depreciation reduces basis from $37,485 to $31,240, which raises the gain from $2,515 to $8,760.\n\nSee [Year of Disposition](/reg/property-transactions/how-to-review-a-depreciation-schedule#year-of-disposition).",
+      "followups": [
+        "What share applies to a mid-quarter asset sold in May?",
+        "How does the mid-month convention work on a sale?",
+        "What if the machine had been bought and sold in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01075.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the full year's depreciation.** Fourth recovery year: $100,000 × 12.49% = $12,490, as the draft shows.\n2. **Apply the convention.** Half-year convention: 50% in the year of sale. $12,490 × 50% = $6,245.\n3. **Overstated deduction.** $12,490 - $6,245 = $6,245.\n4. **Correct basis and gain.** $100,000 - $56,270 - $6,245 = $37,485. Gain: $40,000 - $37,485 = $2,515.\n5. **Draft basis and gain.** $100,000 - $56,270 - $12,490 = $31,240. Gain: $40,000 - $31,240 = $8,760.\n6. **Overstated gain.** $8,760 - $2,515 = $6,245.\n\nThe draft overstates both by $6,245. On the exam, remember that any error in depreciation flows straight into basis and gain.",
+      "followups": [
+        "What if the machine used the mid-quarter convention?",
+        "What if Bear had sold the machine for $30,000?",
+        "How would the draft's error affect a loss on the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01075.mcq-explain-choices": 1,
+    "MCQ-REG-01075.mcq-concept": 1,
+    "MCQ-REG-01075.mcq-steps": 1
+  }
+}

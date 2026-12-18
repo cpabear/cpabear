@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00106",
+  "hash": "7b4cdf1ad6b7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00106.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. The required annual payment is $27,000, the lesser of 90% of the 2026 tax and 110% of the 2025 tax, so each installment is $6,750. Jesse overpaid each of the first three by $1,250, and the $3,750 of excess carries forward to the fourth.\n\n**$3,000.** This is the answer. Required: the lesser of 90% × $30,000 = $27,000 or 110% × $38,000 = $41,800, so $27,000, or $6,750 per installment. Excess: ($8,000 - $6,750) × 3 = $3,750. January: $6,750 - $3,750 = $3,000. Total paid: $24,000 + $3,000 = $27,000.\n\n**$6,750.** This pays the full fourth installment and ignores the overpayments. A payment above an installment's required amount carries forward to the next installment, so the extra $1,250 each time counts toward the fourth.\n\n**$14,000.** This aims for 100% of the 2025 tax: $38,000 - $24,000. Jesse's 2025 AGI of $231,000 exceeded $150,000, so that test is 110%, and 90% of the 2026 tax is lower than either.\n\n**$17,800.** This aims for 110% of the 2025 tax: $41,800 - $24,000. The required annual payment is the lesser of that and 90% of the 2026 tax, $27,000.\n\nThe projection proved accurate, which is what makes the 90% test safe to rely on. Jesse still owes $30,000 - $27,000 = $3,000 with the return, without a penalty.",
+      "followups": [
+        "What if Jesse's projection had been too low?",
+        "Would extra withholding have worked instead?",
+        "What if Jesse had paid only $6,000 each quarter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00106.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a lower current-year tax changes the estimated tax requirement, and how overpaid installments carry forward.\n\nThe idea: the required annual payment is the lesser of 90% of this year's tax or 100% of last year's (110% if last year's AGI exceeded $150,000). When this year's tax drops well below last year's, the 90% figure becomes the requirement, and a client who kept paying at last year's pace may already have paid most of what is needed.\n\nThe rules:\n\n- Each installment is a quarter of the required annual payment, and the penalty is figured installment by installment.\n- A payment above an installment's required amount carries forward to the next installment.\n\n| Installment | Required | Paid | Excess carried forward |\n|---|---:|---:|---:|\n| April 15 | $6,750 | $8,000 | $1,250 |\n| June 15 | 6,750 | 8,000 | 2,500 |\n| September 15 | 6,750 | 8,000 | 3,750 |\n| January 15 | 6,750 | 3,000 | 0 |\n\nWith the $3,750 carried in, a $3,000 January payment completes the fourth installment, and total payments reach $27,000. The 90% figure rests on the projection, so it is safe only once the year's figures are firm; here the projection proved accurate. The Bruins' recommended plan works the same way: the excess from their first three installments counts toward the fourth. See [The Fourth-Quarter Estimate](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-fourth-quarter-estimate).",
+      "followups": [
+        "Why lean on the prior-year test when a projection is shaky?",
+        "How much does Jesse owe with the return?",
+        "What if Jesse's 2025 AGI had been $140,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00106.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the current-year test.** 90% × $30,000 = $27,000.\n2. **Compute the prior-year test.** 2025 AGI of $231,000 exceeded $150,000, so 110% × $38,000 = $41,800.\n3. **Take the lesser.** $27,000, or $27,000 ÷ 4 = $6,750 per installment.\n4. **Find the excess paid.** Each $8,000 payment exceeds $6,750 by $1,250: 3 × $1,250 = $3,750, carried forward to January.\n5. **Size the January payment.** $6,750 - $3,750 = $3,000.\n6. **Check the total.** $8,000 × 3 + $3,000 = $27,000, the required annual payment.\n\nAnswer: $3,000.\n\nWhen the current-year tax falls, rerun the safe harbor before writing a fourth-quarter check, and count overpayments from earlier installments.",
+      "followups": [
+        "What if Jesse's 2026 tax were $40,000?",
+        "Could Jesse skip the January payment entirely?",
+        "Why does the 110% test apply to Jesse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00106.mcq-explain-choices": 1,
+    "MCQ-TCP-00106.mcq-concept": 1,
+    "MCQ-TCP-00106.mcq-steps": 1
+  }
+}

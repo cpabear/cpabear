@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00888",
+  "hash": "33b721c3a936",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00888.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $236,000. Assets are reported net of their contra-assets: $25,000 + ($80,000 - $4,000) + $45,000 + ($150,000 - $60,000) = $236,000.\n\n**$236,000.** This is the answer: cash $25,000, receivables net of the allowance $76,000, inventory $45,000, and equipment net of accumulated depreciation $90,000.\n\n**$243,000.** This adds the $7,000 discount on bonds payable because it has a debit balance: $236,000 + $7,000. The discount is a contra-liability that reduces bonds payable; it is not a resource Grizzly controls.\n\n**$248,000.** This adds the $12,000 of treasury stock because it has a debit balance: $236,000 + $12,000. Grizzly's own reacquired shares are a contra-equity account, a reduction of equity, not an asset.\n\n**$300,000.** This reports receivables and equipment at their gross amounts: $25,000 + $80,000 + $45,000 + $150,000. The allowance for credit losses and accumulated depreciation are contra-assets with credit balances, and they reduce the assets they relate to by $4,000 and $60,000.\n\nThe question rests on one idea: a debit balance does not make an account an asset. The debit-balance accounts here are either assets or contra accounts for liabilities and equity, and only the first kind counts.",
+      "followups": [
+        "Where does the discount on bonds payable get reported?",
+        "What is the equipment's book value here?",
+        "Why does the allowance have a credit balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00888.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how contra accounts shape the totals on the balance sheet.\n\nAssets are resources a company controls that will bring it future economic benefits. On the balance sheet, each asset is reported net of its contra-asset, an account with a credit balance that records a reduction separately: accumulated depreciation for equipment, and the allowance for credit losses for receivables. That way the records keep both the original amount and the reduction.\n\nA debit balance, though, is not proof of an asset. Two other kinds of accounts carry debits: contra-liabilities, such as a discount on bonds payable, which reduce liabilities, and contra-equity accounts, such as treasury stock, which reduce equity. Neither is a resource Grizzly controls.\n\n| Account | Type | In total assets |\n|---|---|---:|\n| Cash | Asset | $25,000 |\n| Accounts receivable, less allowance: $80,000 - $4,000 | Asset, net of contra-asset | 76,000 |\n| Inventory | Asset | 45,000 |\n| Equipment, less accumulated depreciation: $150,000 - $60,000 | Asset, net of contra-asset | 90,000 |\n| Discount on bonds payable | Contra-liability | - |\n| Treasury stock | Contra-equity | - |\n| Total assets | | $236,000 |\n\nSo Grizzly reports total assets of $236,000. See [Contra-Assets](/far/accounting-basics/types-of-accounts#contra-assets).",
+      "followups": [
+        "Why is accumulated depreciation kept in its own account?",
+        "Is the discount subtracted from bonds payable on the balance sheet?",
+        "What does the allowance for credit losses estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00888.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the assets.** Cash, accounts receivable, inventory, and equipment.\n2. **Net each against its contra-asset.** Receivables: $80,000 - $4,000 = $76,000. Equipment: $150,000 - $60,000 = $90,000.\n3. **Leave out the other debit balances.** The discount on bonds payable reduces liabilities, and treasury stock reduces equity.\n4. **Add.** $25,000 + $76,000 + $45,000 + $90,000 = $236,000.\n5. **Answer.** Total assets are $236,000.\n\nOn the exam, classify each account in a trial balance by type before you add anything. Sorting by debit or credit alone puts contra-liabilities and contra-equity accounts in with the assets.",
+      "followups": [
+        "What if the allowance were $10,000 instead?",
+        "Which of these accounts carry into next year?",
+        "How does the discount affect reported bonds payable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00888.mcq-explain-choices": 1,
+    "MCQ-FAR-00888.mcq-concept": 1,
+    "MCQ-FAR-00888.mcq-steps": 1
+  }
+}

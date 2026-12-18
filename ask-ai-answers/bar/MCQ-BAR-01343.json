@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01343",
+  "hash": "b677e8db8322",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01343.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $475,000. Accounts payable are projected from purchases, and purchases equal cost of goods sold plus the planned increase in inventory.\n\n**$425,000.** This subtracts the $200,000 inventory build from cost of goods sold: ($3,600,000 - $200,000) ÷ 8 = $425,000. To raise inventory, Kodiak must buy more than it sells, so the increase is added: purchases are cost of goods sold plus ending inventory less beginning inventory.\n\n**$450,000.** This divides cost of goods sold by the payables turnover: $3,600,000 ÷ 8 = $450,000. The turnover is defined on purchases, and purchases exceed cost of goods sold by the $200,000 added to inventory.\n\n**$475,000.** This is the answer. Cost of goods sold is $6,000,000 × 60% = $3,600,000. Purchases are $3,600,000 + $700,000 - $500,000 = $3,800,000, and $3,800,000 ÷ 8 = $475,000.\n\n**$750,000.** This divides sales by the payables turnover: $6,000,000 ÷ 8 = $750,000. Sales are at selling prices, but payables arise from buying goods at cost.\n\n| Account | Driver | Projection |\n|---|---|---|\n| Accounts receivable | Credit sales | $6,000,000 ÷ 10 = $600,000 |\n| Inventory | Cost of goods sold | Planned at $700,000 |\n| Accounts payable | Purchases | $3,800,000 ÷ 8 = $475,000 |\n\nThe receivables turnover of 10 plays no part in this question; it projects receivables, not payables.",
+      "followups": [
+        "How would Kodiak's projection change if payables turned 6 times?",
+        "Why is inventory projected from cost of goods sold?",
+        "How do slower payments to suppliers affect financing needs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01343.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests projecting working capital with turnover ratios, and the driver behind accounts payable.\n\nThe idea: each working capital balance is tied to the flow that creates it. Receivables come from credit sales, inventory is carried at cost and turns over with cost of goods sold, and accounts payable come from purchases. Projecting each balance from its own driver is more precise than treating everything as a fixed percentage of sales.\n\nThe rule: a projected balance is the year's flow divided by the turnover, or the flow per day times the days the balance represents. For payables, the flow is purchases. Purchases are seldom given directly in a projection, so you derive them: purchases = cost of goods sold + ending inventory - beginning inventory. A company building inventory buys more than it sells; one drawing inventory down buys less.\n\nApplied to Kodiak: with a 40% gross margin, cost of goods sold is 60% of $6,000,000, or $3,600,000. Kodiak plans to raise inventory by $200,000, so purchases are $3,800,000. A payables turnover of 8 means purchases run eight times the balance, so projected payables are $3,800,000 ÷ 8 = $475,000. The higher payables partly finance the inventory build, which in turn affects the external financing the plan needs.\n\nSee [Projecting Working Capital with Turnover Ratios](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projecting-working-capital-with-turnover-ratios).",
+      "followups": [
+        "What would days payable outstanding be on a 365-day year?",
+        "How would Kodiak project its receivables in days?",
+        "How does the percentage-of-sales method treat payables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01343.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute cost of goods sold.** The gross margin is 40%, so cost of goods sold is 60% of sales: $6,000,000 × 60% = $3,600,000.\n2. **Compute purchases.** Cost of goods sold + ending inventory - beginning inventory: $3,600,000 + $700,000 - $500,000 = $3,800,000.\n3. **Apply the payables turnover.** $3,800,000 ÷ 8 = $475,000.\n4. **Set aside the receivables turnover.** It projects receivables, not payables.\n\nKodiak should project accounts payable of $475,000. On the exam, match each balance to its driver: receivables to credit sales, inventory to cost of goods sold, and payables to purchases.",
+      "followups": [
+        "What would receivables be at December 31, Year 2?",
+        "What if inventory were planned to fall to $400,000?",
+        "How would a 50% gross margin change purchases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01343.mcq-explain-choices": 1,
+    "MCQ-BAR-01343.mcq-concept": 1,
+    "MCQ-BAR-01343.mcq-steps": 1
+  }
+}

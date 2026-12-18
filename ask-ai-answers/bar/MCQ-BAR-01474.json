@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01474",
+  "hash": "3328462cb651",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01474.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $430,000. Under the private company alternative, the goodwill from each business combination is amortized as its own unit, and a revised life applies prospectively to that unit's remaining carrying amount.\n\n**$330,000.** This applies the new 2-year remaining life to all of Grizzly's goodwill: ($360,000 + $300,000) ÷ 2 = $330,000 of Year 5 amortization, leaving $330,000. Only the Cub Freight goodwill's life was revised. The Cub Logistics goodwill keeps its 8-year life.\n\n**$430,000.** This is the answer. Cub Freight: $600,000 - (4 × $60,000) = $360,000 on January 1, Year 5, amortized at $360,000 ÷ 2 = $180,000, leaving $180,000. Cub Logistics: $400,000 - (3 × $50,000) = $250,000. Total: $430,000.\n\n**$510,000.** This treats the revision as if a 6-year total life had applied from the start, amortizing the original $600,000 at $100,000 a year in Year 5. Cub Freight would then be $360,000 - $100,000 = $260,000, plus $250,000. A revision is a change in estimate: the carrying amount at the date of the revision is spread over the revised remaining life.\n\n**$550,000.** This ignores the revision and keeps amortizing Cub Freight at $60,000: $300,000 + $250,000. When events warrant, a private company may shorten the remaining life, and Grizzly did.\n\nThe revision also stays within the limit: 4 years used plus 2 remaining is 6 years, under the 10-year cap on the cumulative amortization period.",
+      "followups": [
+        "Could Grizzly instead extend the Cub Freight life to 8 years?",
+        "What if a triggering event also occurred in Year 5?",
+        "Is the revision reported as an error correction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01474.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a private company revises the amortization period of goodwill under the accounting alternative.\n\nThe 10-year life chosen at acquisition is an estimate. If the acquired business fades faster than expected, the company can shorten the remaining life; if it holds up, the company can lengthen it, but never past 10 years in total. Each acquisition's goodwill is its own unit with its own clock.\n\nThe rules:\n\n- Goodwill is amortized straight-line over 10 years, or less if a shorter life is more appropriate.\n- When events and circumstances warrant, the **remaining** life may be revised, up or down, but the **cumulative** amortization period for one business combination's goodwill cannot exceed 10 years.\n- A revision is a change in estimate: the remaining carrying amount is amortized prospectively over the revised remaining life. Past amortization is not restated.\n- The goodwill from each business combination is tracked separately.\n\nApplied to Grizzly: the Cub Freight goodwill had 4 years of amortization ($240,000) by January 1, Year 5, leaving $360,000. Spread over the new 2-year remaining life, Year 5 amortization is $180,000, and the cumulative period, 6 years, is within the limit. The Cub Logistics goodwill is unaffected: $50,000 a year for Years 3 through 5 leaves $250,000. Total goodwill at December 31, Year 5, is $180,000 + $250,000 = $430,000.\n\nSee [Revising the Amortization Period](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#revising-the-amortization-period) in the chapter.",
+      "followups": [
+        "What is the longest remaining life Cub Freight could have used?",
+        "What entry records Year 5 amortization of Cub Freight goodwill?",
+        "How is goodwill tested for impairment under this alternative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01474.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cub Freight before the revision.** $600,000 ÷ 10 = $60,000 a year. After Years 1 through 4: $600,000 - $240,000 = $360,000.\n2. **Apply the revised life prospectively.** $360,000 ÷ 2 = $180,000 for Year 5, leaving $360,000 - $180,000 = $180,000.\n3. **Check the 10-year cap.** 4 years used + 2 remaining = 6 years, within the limit.\n4. **Cub Logistics, unchanged.** $400,000 ÷ 8 = $50,000 a year. After Years 3, 4, and 5: $400,000 - $150,000 = $250,000.\n5. **Add the two units.** $180,000 + $250,000 = $430,000.\n\nGoodwill at December 31, Year 5, is $430,000. On the exam, set up a separate line for each acquisition's goodwill and track its own years used and years left.",
+      "followups": [
+        "What is total goodwill amortization for Year 5?",
+        "What if Grizzly lengthened Cub Logistics' life instead?",
+        "When would Cub Freight goodwill be fully amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01474.mcq-explain-choices": 1,
+    "MCQ-BAR-01474.mcq-concept": 1,
+    "MCQ-BAR-01474.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00278",
+  "hash": "55b65b373e51",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00278.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $633,000. When an investment becomes qualified for the equity method, the investor adds the cost of the new shares to the carrying amount of the shares it already holds and applies the equity method from that date forward.\n\n**$593,000.** This starts from the $160,000 Bear paid for its first shares: $160,000 + $400,000 + $45,000 - $12,000. Those shares were carried at fair value through net income, so their carrying amount on July 1 is $200,000, and the $40,000 rise is already in net income.\n\n**$622,000.** This applies the equity method only to the 20% bought on July 1: $600,000 + 20% × $150,000 - 20% × $40,000 = $600,000 + $30,000 - $8,000. From July 1, Bear has significant influence through its whole 30% interest, so it records 30% of Polar's income and dividends.\n\n**$633,000.** This is the answer. Bear's basis on July 1 is $200,000 + $400,000 = $600,000, exactly 30% of Polar's $2,000,000 of net assets, so there is no excess to amortize. Polar earned $300,000 × 6/12 = $150,000 after July 1, and Bear's share is 30% × $150,000 = $45,000. Its share of the December dividend is 30% × $40,000 = $12,000. $600,000 + $45,000 - $12,000 = $633,000.\n\n**$678,000.** This records 30% of Polar's income for the whole year, 30% × $300,000 = $90,000: $600,000 + $90,000 - $12,000. The equity method applies prospectively from July 1, and earlier periods are not restated.",
+      "followups": [
+        "What entry records the switch to the equity method?",
+        "What if Bear's basis exceeded its share of Polar's book value?",
+        "Is the first shares' $40,000 gain ever reversed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00278.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when an investor's stake grows to the point of significant influence.\n\nBefore July 1, Bear's 10% stake was an equity security without significant influence, measured at fair value through net income under ASC 321. Once Bear bought another 20% and gained significant influence, the equity method took over. The rules for the switch:\n\n- **Prospective.** The equity method is applied from the date significant influence is obtained. Prior periods are not restated.\n- **Combined basis.** The investor adds the cost of the new shares to the carrying amount of the shares it already holds.\n- **Nothing reclassified.** The old shares' past fair value changes are already in net income, so nothing needs to be undone.\n- **Fair value adjustments stop.** From then on, the investor records its share of earnings and reduces the investment for dividends.\n\n```journal\nJul 1, Year 2\nDr. Investment in Polar (equity method)[a] 600,000\nCr. Investment in equity securities[a] 200,000\nCr. Cash[a] 400,000\n```\n\nBear's $600,000 basis equals 30% of Polar's $2,000,000 of net assets, so there is no excess to amortize. For the rest of Year 2:\n\n| Item | Amount |\n|---|---:|\n| Basis, July 1 | $600,000 |\n| Share of income after July 1 (30% × $300,000 × 6/12) | 45,000 |\n| Share of the December 1 dividend (30% × $40,000) | (12,000) |\n| Carrying amount, December 31, Year 2 | $633,000 |\n\nSee [Moving to the Equity Method](/far/assets/investments#moving-to-the-equity-method).",
+      "followups": [
+        "What happens if Bear later loses significant influence?",
+        "Why aren't Polar's January to June earnings included?",
+        "What if Polar had earned its income unevenly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00278.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount of the old shares on July 1.** They were measured at fair value through net income: $200,000.\n2. **Add the new shares.** $200,000 + $400,000 = $600,000.\n3. **Check for an excess.** 30% × $2,000,000 = $600,000, equal to the basis, so there is nothing to amortize.\n4. **Record income from July 1 only.** Polar earned evenly, so $300,000 × 6/12 = $150,000 after July 1. Bear's share: 30% × $150,000 = $45,000.\n5. **Subtract dividends.** 30% × $40,000 = $12,000, paid December 1, after the switch.\n6. **Add it up.** $600,000 + $45,000 - $12,000 = $633,000.\n\nThe investment is reported at $633,000.\n\nOn the exam, once the equity method starts, apply the investor's total ownership percentage, not just the newly bought shares, and only to the months after significant influence was obtained.",
+      "followups": [
+        "What is Bear's Year 2 equity in earnings?",
+        "What if the dividend had been paid in May?",
+        "How would an excess of cost be amortized here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00278.mcq-explain-choices": 1,
+    "MCQ-FAR-00278.mcq-concept": 1,
+    "MCQ-FAR-00278.mcq-steps": 1
+  }
+}

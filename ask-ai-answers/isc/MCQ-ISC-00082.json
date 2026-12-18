@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00082",
+  "hash": "298f2afc5d44",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00082.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is replication to a second site plus nightly immutable backups. The two concerns call for different tools: a recovery point objective of 15 minutes needs a copy kept current within minutes, and ransomware needs a copy the attack cannot reach or change. No single technique gives both.\n\n**Real-time mirroring to a second data center.** Mirroring meets the 15-minute objective for an ordinary outage, since every write goes to both copies at once. But it copies everything, including the files ransomware encrypts, so the mirror is encrypted too and offers no clean copy.\n\n**Nightly full backups to immutable cloud storage.** Immutable backups cannot be changed or deleted for a set period, so they survive ransomware. But once a night is far too seldom for the objective: a failure late in the day could lose up to 24 hours of billing data, against a limit of 15 minutes.\n\n**Incremental backups every hour, kept on the production server.** This fails both tests. Hourly backups can lose up to an hour of data, four times the objective, and backups on the production server are within the ransomware's reach.\n\n**Replication to a second site plus nightly immutable backups.** This is the answer. Replication keeps the second site within minutes of production, which meets the 15-minute objective for an ordinary outage, and the immutable backups give a clean copy to go back to after an attack.\n\nThe answer has a limit worth knowing. After an attack, the replica is encrypted along with production, so recovery goes back to the last nightly backup, and up to a day of billing must be entered again. Meeting 15 minutes even then would take immutable copies at least every 15 minutes, which none of these designs offers.",
+      "followups": [
+        "How is synchronous replication different from asynchronous replication?",
+        "Why must backups be kept off the production server?",
+        "What does the 3-2-1 rule add to this design?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00082.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests why mirroring or replication and backups solve different problems, so that a sound design often needs both.\n\nThe idea: an availability design answers two separate questions. How much data can the business afford to lose? That is the **recovery point objective (RPO)**, the largest acceptable data loss measured in time, and it sets how often data must be copied. And can the organization go back to a point before something went wrong? Only a copy taken before the event, and kept out of its reach, can do that.\n\nThe rule: **mirroring and replication** keep a live copy for fast failover, but they are not substitutes for backups, because they copy everything, including mistakes. If ransomware encrypts files, the damage is copied too. **Backups** let the organization go back in time, and keeping one copy offline or **immutable**, unable to be changed or deleted for a set period, protects it from ransomware that hunts for backups it can reach.\n\n| Design | Meets the 15-minute RPO for an outage? | Clean copy after ransomware? |\n|---|---|---|\n| Real-time mirroring | Yes | No |\n| Nightly immutable backups | No | Yes |\n| Hourly incrementals on the production server | No | No |\n| Replication plus nightly immutable backups | Yes | Yes |\n\nOnly the combined design passes both tests, so it best addresses Kodiak's two concerns. It is not perfect: after an attack, recovery goes back to the last nightly backup, so the 15-minute objective is not met for that event. See [Mirroring and Replication](/isc/information-systems/availability#mirroring-and-replication).",
+      "followups": [
+        "How does the RPO differ from the recovery time objective?",
+        "Would immutable backups every 15 minutes fix the gap?",
+        "How would a SOC 2 auditor view backups on the production server?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00082.mcq-explain-choices": 2,
+    "MCQ-ISC-00082.mcq-concept": 2,
+    "MCQ-ISC-00082.mcq-remember": 2
+  }
+}

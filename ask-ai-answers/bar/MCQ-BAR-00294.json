@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00294",
+  "hash": "e32d1c39e77a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00294.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Keep times interest earned at 3.0 or higher every quarter.\" A financial covenant sets a ratio threshold the borrower must maintain, and this provision sets a minimum interest coverage.\n\n**Keep times interest earned at 3.0 or higher every quarter.** This is the answer. It names a ratio and a threshold, which is what makes a covenant financial. Others of the same kind include a maximum debt-to-equity ratio and a minimum current ratio.\n\n**Deliver audited financial statements within 90 days of year-end.** This is an affirmative covenant, an action the borrower must take. It has a deadline, but it sets no ratio threshold.\n\n**Maintain insurance on all plant and equipment.** This is also an affirmative covenant: something the borrower must do, not a ratio it must maintain.\n\n**Pay no dividends without the lender's written consent.** This is a negative covenant, an action the borrower must not take without the lender's consent. It limits what Polar can do, but it does not set a ratio.\n\nBreaking any of the four would be a technical default, even if every payment on the loan were made on time.",
+      "followups": [
+        "What can the lender do after a covenant breach?",
+        "Is a cap on capital spending a financial covenant?",
+        "How do financial covenants limit new borrowing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00294.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three kinds of loan covenants.\n\nCovenants are promises the borrower makes in the loan agreement to protect the lender. They come in three kinds, sorted by what they ask of the borrower:\n\n| Type | What it requires | Examples |\n|---|---|---|\n| Affirmative | Actions the borrower must take | Maintain insurance, provide audited financial statements, comply with laws |\n| Negative | Actions the borrower must not take | Pay dividends above a limit, sell major assets, take on more debt without consent |\n| Financial | Ratio thresholds the borrower must maintain | Maximum debt-to-equity, minimum interest coverage, minimum current ratio |\n\nSorting Polar's four provisions:\n\n- Times interest earned of at least 3.0: a ratio threshold, so **financial**.\n- Audited statements within 90 days: an action it must take, so **affirmative**.\n- Insurance on plant and equipment: an action it must take, so **affirmative**.\n- No dividends without consent: an action it must not take, so **negative**.\n\nFinancial covenants are the ones a capital structure decision runs into most directly, because new debt changes the ratios. Breaking any covenant is a technical default, even if every payment has been made on time, and the lender may then accelerate the loan, charge a penalty rate, or freeze credit lines. See [Loan Covenants](/bar/business-analysis-prospective/capital-structure#loan-covenants).",
+      "followups": [
+        "How does a covenant breach affect debt classification?",
+        "Why would a lender restrict dividends?",
+        "What does accelerating a loan mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00294.mcq-explain-choices": 1,
+    "MCQ-BAR-00294.mcq-concept": 1,
+    "MCQ-BAR-00294.mcq-remember": 1
+  }
+}

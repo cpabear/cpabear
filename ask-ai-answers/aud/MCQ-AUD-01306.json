@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01306",
+  "hash": "3d3b6b7813c0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01306.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the fees the predecessor charged Grizzly for the prior-year audit. The required inquiries cover matters that bear on the acceptance decision, and the price of the last audit is not one of them.\n\n**Disagreements with management.** Disagreements with management about accounting policies, auditing procedures, or other significant matters are on the required list. A history of disputes over accounting policies tells the successor what kind of client it would be taking on, so skipping this inquiry would leave out exactly the information the communication exists to get.\n\n**The fees for the prior-year audit.** This is the answer. Nothing in the required inquiries asks what the predecessor charged. Fees are a commercial matter between Grizzly and its new auditor, commonly set out in the engagement letter, and they say nothing about management's integrity or the risks of the engagement.\n\n**Communications about material weaknesses.** Communications about significant deficiencies and material weaknesses in internal control are on the required list. Treating them as optional overlooks how much they tell the successor about the condition of the entity's controls.\n\n**Related-party transactions.** The predecessor's understanding of the entity's relationships and transactions with related parties, and of significant unusual transactions, is on the required list. These are areas that call for close attention in any audit.\n\nThe full list of required inquiries:\n\n1. Information bearing on the integrity of management\n2. Disagreements with management\n3. Communications to those charged with governance about identified or suspected fraud and noncompliance with laws and regulations\n4. Communications about significant deficiencies and material weaknesses\n5. Related parties and significant unusual transactions\n6. The reasons for the change in auditors\n\nSAS 147 made the fraud and noncompliance inquiries explicit and requires the successor to document the inquiries and the responses.",
+      "followups": [
+        "Who must authorize the predecessor to respond?",
+        "What if the predecessor's response is limited by litigation?",
+        "Must the successor document the predecessor's answers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01306.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the communication between a successor auditor and a predecessor auditor before acceptance. The predecessor has spent at least a year with the client and knows things the successor cannot learn from the outside: how management behaves, where the disputes were, and why the client is leaving. The communication exists to put that knowledge in front of the successor before it commits.\n\nThe rule: the successor must communicate with the predecessor before accepting the engagement. It first asks management to authorize the predecessor to respond fully, then asks about information bearing on management's integrity; disagreements with management about accounting policies, auditing procedures, or other significant matters; communications to those charged with governance about identified or suspected fraud and noncompliance with laws and regulations; communications about significant deficiencies and material weaknesses; the predecessor's understanding of related parties and significant unusual transactions; and its understanding of why the entity is changing auditors. SAS 147 made the fraud and noncompliance inquiries explicit and requires the successor to document the inquiries and the responses.\n\nApplied to Grizzly: disagreements, communications about material weaknesses, and related-party transactions are all on the list. The predecessor's fees are not, because they say nothing about whether Honeycomb should take the client.\n\nSee [Communicating With the Predecessor Auditor](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#communicating-with-the-predecessor-auditor).",
+      "followups": [
+        "What should Honeycomb do if Grizzly limits the predecessor's response?",
+        "Do issuer audits require the same predecessor inquiries?",
+        "Must the predecessor answer every inquiry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01306.mcq-explain-choices": 1,
+    "MCQ-AUD-01306.mcq-concept": 1
+  }
+}

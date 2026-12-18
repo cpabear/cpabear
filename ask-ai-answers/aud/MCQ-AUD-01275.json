@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01275",
+  "hash": "12a69ed41dfe",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01275.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to assess critically whether the evidence supports the explanation. Skepticism and judgment work in a cycle: skepticism identifies the issue, judgment designs the response, skepticism evaluates the results, and judgment forms the conclusion. With the procedures complete, the third step comes next.\n\n**Notice that the drop does not fit expectations.** This is the first step, skepticism identifying the issue. The auditor already did it on noticing that the reserve fell 40% while sales were steady.\n\n**Decide which records to examine and whom to ask.** This is the second step, judgment designing the response. The auditor already chose to examine claim records and inquire of the service department, and both procedures are done.\n\n**Assess critically whether the evidence supports the explanation.** This is the third step, skepticism evaluating the results. Do the claim records actually show fewer failures since the new supplier's parts went in? Is the evidence sufficient, or does the explanation rest on management's word?\n\n**Decide whether the reserve is misstated and whether materially.** This is the fourth step, judgment forming the conclusion. It is tempting to jump here, but a conclusion reached before the evidence is critically assessed skips the step that tests management's explanation.\n\nThe unchanged headcount does not bear on the answer.\n\n| Step | Quality | At Ursa |\n|---|---|---|\n| 1. Identify the issue | Skepticism | Reserve down 40%, sales steady |\n| 2. Design the response | Judgment | Claim records, service department |\n| 3. Evaluate the results | Skepticism | Does the supplier explanation hold up? |\n| 4. Form the conclusion | Judgment | Misstated? Material? |",
+      "followups": [
+        "What happens when skepticism works without good judgment?",
+        "What evidence would support the new supplier explanation?",
+        "Is deciding materiality skepticism or judgment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01275.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how professional skepticism and professional judgment work together.\n\nSkepticism is the mindset; judgment is the decision-making. One without the other fails: a skeptical auditor with poor judgment raises questions but cannot resolve them, and an auditor with good judgment but no skepticism resolves the wrong questions efficiently. On an engagement they alternate in a cycle:\n\n1. **Skepticism identifies the issue.**\n2. **Judgment designs the response.**\n3. **Skepticism evaluates the results.**\n4. **Judgment forms the conclusion.**\n\nAt Ursa, skepticism flagged the issue when the warranty reserve fell 40% while sales held steady. Judgment designed the response: examine claim records and inquire of the service department. Those procedures are complete, and management has offered an explanation, so skepticism takes over again. The auditor critically assesses whether the claim records and the service department's answers really support the claim that the new supplier's parts fail less often, and whether the evidence is sufficient. Only after that does judgment decide whether the reserve is misstated and, if so, whether the misstatement is material.\n\nSee [How Skepticism and Judgment Work Together](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#how-skepticism-and-judgment-work-together).",
+      "followups": [
+        "What if the claim records contradict management's explanation?",
+        "What does good judgment without skepticism look like?",
+        "Can the cycle run more than once on one account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01275.mcq-explain-choices": 1,
+    "MCQ-AUD-01275.mcq-concept": 1,
+    "MCQ-AUD-01275.mcq-remember": 1
+  }
+}

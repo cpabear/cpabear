@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00849",
+  "hash": "9ad87ca170bf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00849.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0.40. The cash ratio is the strictest liquidity test: (cash and cash equivalents + marketable securities) ÷ current liabilities = ($90,000 + $30,000) ÷ $300,000 = $120,000 ÷ $300,000 = 0.40.\n\n**0.30.** This leaves out the marketable securities: $90,000 ÷ $300,000. The cash ratio counts them, because they can be sold for cash almost at once.\n\n**0.40.** This is the answer. Bear could pay 40% of its current liabilities today from cash and securities on hand.\n\n**0.43.** This divides by average current liabilities: $120,000 ÷ (($260,000 + $300,000) ÷ 2) = $120,000 ÷ $280,000. Like the current and quick ratios, the cash ratio compares balances at the same date, so it uses ending current liabilities.\n\n**0.90.** This adds the $150,000 of net receivables: $270,000 ÷ $300,000, which is the quick ratio. The cash ratio leaves receivables out, because they become cash only when customers pay.\n\nThe $210,000 of inventory and $20,000 of prepaid expenses appear in none of the choices; they count only in the current ratio, $500,000 ÷ $300,000 = 1.67. Seen together, 0.40, 0.90, and 1.67 show that most of Bear's liquidity depends on collecting receivables and selling inventory.",
+      "followups": [
+        "Why can the cash ratio never exceed the quick ratio?",
+        "Why do healthy companies rarely have a cash ratio near 1.0?",
+        "When do lenders watch the cash ratio most closely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00849.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The cash ratio is the last rung of a ladder of liquidity ratios, each stricter than the one before. The current ratio counts all current assets. The quick ratio drops inventory and prepaid expenses. The cash ratio also drops receivables, which turn into cash only when customers pay, and keeps only what Bear could use to pay its bills today.\n\nCash ratio = (cash and cash equivalents + marketable securities) ÷ current liabilities\n\nBecause it compares balances at the same date, it uses **ending** current liabilities, as the current and quick ratios do. And because its numerator is part of the quick ratio's, it can never be higher than the quick ratio.\n\n| Ratio | Bear's numerator | Result |\n|---|---|---:|\n| Cash ratio | $90,000 + $30,000 = $120,000 | 0.40 |\n| Quick ratio | $120,000 + $150,000 of receivables = $270,000 | 0.90 |\n| Current ratio | $270,000 + $210,000 of inventory + $20,000 of prepaids = $500,000 | 1.67 |\n\nEach numerator is divided by the $300,000 of current liabilities at December 31, Year 2, so the cash ratio is 0.40. The chapter notes that few healthy companies have a cash ratio near 1.0, because holding that much cash earns little; lenders watch it most closely for companies with slow or doubtful receivables. See [Cash Ratio](/far/specialized-reporting/financial-ratio-analysis#cash-ratio).",
+      "followups": [
+        "Is a cash ratio of 0.40 a problem for Bear?",
+        "What transactions would raise Bear's cash ratio?",
+        "Why use ending rather than average current liabilities here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00849.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Build the numerator.** Cash and cash equivalents, $90,000, plus marketable securities, $30,000, is $120,000. Receivables, inventory, and prepaid expenses stay out.\n2. **Pick the denominator.** The ratio is measured at December 31, Year 2, so use that date's current liabilities, $300,000. The January 1 balance is not needed.\n3. **Divide.** $120,000 ÷ $300,000 = 0.40.\n4. **Compare, if time allows.** Adding the $150,000 of receivables gives the quick ratio, $270,000 ÷ $300,000 = 0.90, and adding inventory and prepaids gives the current ratio, $500,000 ÷ $300,000 = 1.67. The cash ratio is always the lowest of the three.\n\nOn the exam, when a question lists beginning and ending current liabilities for a ratio measured at one date, the beginning balance is there to tempt you into averaging. Average only when a ratio compares a flow for the year, such as sales or cost of goods sold, with a balance.",
+      "followups": [
+        "What would Bear's quick ratio be?",
+        "How would collecting receivables change the cash ratio?",
+        "What if Bear sold its marketable securities for cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00849.mcq-explain-choices": 1,
+    "MCQ-FAR-00849.mcq-concept": 1,
+    "MCQ-FAR-00849.mcq-steps": 1
+  }
+}

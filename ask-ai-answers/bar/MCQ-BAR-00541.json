@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00541",
+  "hash": "eb82807561a7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00541.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $325,000. The equipment receives its 75% share of the fixed price, $760,000 × 75% = $570,000, plus the whole $80,000 bonus, which depends only on how the equipment performs. At 50% complete: $650,000 × 50% = $325,000.\n\n**$285,000.** This leaves out the bonus: $570,000 × 50% = $285,000. Bear concluded that the constraint does not limit the bonus, so it is part of the transaction price.\n\n**$315,000.** This allocates the bonus by standalone selling price along with the fixed price: ($760,000 + $80,000) × 75% × 50% = $315,000. That gives $20,000 of the bonus to maintenance. A variable payment that relates specifically to one performance obligation is allocated entirely to that obligation when the result is consistent with the allocation objective.\n\n**$325,000.** This is the answer: ($570,000 + $80,000) × 50% = $325,000. Maintenance has not begun and adds nothing.\n\n**$340,000.** This uses the equipment's $600,000 standalone selling price instead of its allocated share of the fixed price: ($600,000 + $80,000) × 50% = $340,000. The standalone selling prices total $800,000 against a $760,000 price, so the $40,000 discount is spread over both obligations, and the equipment gets $570,000 of the fixed price.",
+      "followups": [
+        "What if the bonus depended on both promises?",
+        "How much is allocated to the maintenance?",
+        "What if Bear had no record with similar equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00541.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to allocate a transaction price that has a fixed part and a variable part tied to one obligation.\n\nThe idea: the fixed price is a price for the whole package, so it is split by relative standalone selling price, and any discount goes along in proportion. A bonus that rewards only how the equipment performs, though, is really part of the equipment's price, so all of it goes to the equipment.\n\nThe rule: the transaction price is allocated by relative standalone selling price, except that variable consideration is allocated entirely to one performance obligation when it relates specifically to that obligation and the result is consistent with the allocation objective.\n\n| Obligation | SSP | Share | Fixed price | Bonus | Total |\n|---|--:|--:|--:|--:|--:|\n| Custom equipment | $600,000 | 75% | $570,000 | $80,000 | $650,000 |\n| Maintenance | 200,000 | 25% | 190,000 | | 190,000 |\n| Total | $800,000 | 100% | $760,000 | $80,000 | $840,000 |\n\nBear's record with similar equipment supports including the bonus, so the transaction price is $840,000. The equipment is recognized over time and is 50% complete: $650,000 × 50% = $325,000. Maintenance has not begun. That is why Year 1 revenue is $325,000. See [Putting It Together: A Multi-Element Contract](/bar/technical-accounting-assets-and-revenue/revenue-recognition#putting-it-together-a-multi-element-contract).",
+      "followups": [
+        "When must variable consideration be spread by standalone selling price?",
+        "How would a constrained bonus change the allocation?",
+        "What entry records the $325,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00541.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the bonus.** The constraint does not limit it, so the transaction price is $760,000 + $80,000 = $840,000.\n2. **Allocate the fixed price by standalone selling price.** Total: $600,000 + $200,000 = $800,000. Equipment: $760,000 × ($600,000 ÷ $800,000) = $570,000. Maintenance: $760,000 - $570,000 = $190,000.\n3. **Allocate the bonus.** It depends only on the equipment's performance, so all $80,000 goes to the equipment: $570,000 + $80,000 = $650,000.\n4. **Apply progress.** $650,000 × 50% = $325,000.\n5. **Add maintenance.** Not begun: $0.\n6. **Total.** $325,000.\n\nThe answer is $325,000.\n\nOn the exam, allocate the fixed price and the variable price separately. If the variable part rewards one obligation alone, it skips the standalone selling price split and goes straight to that obligation.",
+      "followups": [
+        "What if the equipment were 80% complete?",
+        "How much revenue does maintenance add per year later?",
+        "What if the bonus were $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00541.mcq-explain-choices": 1,
+    "MCQ-BAR-00541.mcq-concept": 1,
+    "MCQ-BAR-00541.mcq-steps": 1
+  }
+}

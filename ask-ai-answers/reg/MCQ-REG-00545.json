@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00545",
+  "hash": "3606aa8c16ac",
+  "answers": [
+    {
+      "id": "MCQ-REG-00545.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. An S corporation shareholder's basis is his stock basis plus debt basis from loans he makes directly to the corporation, but not the corporation's own borrowing, even if he guarantees it. Rex's stock basis is $0, and his $20,000 direct loan gives him $20,000 of debt basis. The $30,000 loss suspended in 2025 carries forward, so $30,000 + $10,000 = $40,000 of losses compete for $20,000 of basis. Rex deducts $20,000, and the other $20,000 stays suspended.\n\n**$0.** This ignores the direct loan. A shareholder's loan to the S corporation gives him debt basis, which absorbs losses once stock basis is used up.\n\n**$10,000.** This applies the new basis only to the 2026 loss. A loss suspended under the basis limit carries forward and is deductible as soon as there is new basis, so the 2025 loss also draws on the $20,000.\n\n**$20,000.** This is the answer: $40,000 of losses, limited to $20,000 of debt basis.\n\n**$40,000.** This counts the $50,000 guarantee as basis, giving $70,000, enough for every loss. A shareholder's guarantee of the corporation's bank loan gives no basis; only loans he makes directly to the corporation do.\n\nRex materially participates, so the passive rules do not limit the loss, and the stem rules out the at-risk and excess business loss limits. In a partnership the answer would differ: a partner's share of the entity's bank loan adds to basis.",
+      "followups": [
+        "What if Kodiak were a partnership with the same bank loan?",
+        "How does Kodiak's future income restore Rex's basis?",
+        "What if Rex had lent Kodiak $45,000 directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00545.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis hurdle for an S corporation shareholder, and how a suspended loss comes back.\n\nTwo rules combine. First, what counts as basis: an S corporation shareholder has stock basis plus debt basis from loans he made directly to the corporation. The corporation's own borrowing gives him nothing, even if he personally guarantees it. That is the opposite of a partnership, where a partner's basis includes his share of all partnership liabilities.\n\n| Rex's item | Adds to basis? | Amount |\n|---|---|---:|\n| Stock basis at the start of 2026 | Yes | $0 |\n| Direct loan to Kodiak | Yes, as debt basis | 20,000 |\n| Guarantee of Kodiak's bank loan | No | 0 |\n| Basis available | | $20,000 |\n\nSecond, what happens to a loss the basis limit stops: it is suspended and carries forward indefinitely until the shareholder has new basis. When new basis arrives, the old suspended loss and the current year's loss both draw on it.\n\nSo Rex has $30,000 from 2025 + $10,000 for 2026 = $40,000 of losses and $20,000 of basis. He deducts $20,000 in 2026, and the other $20,000 stays suspended until he has more basis, for example from another direct loan or from Kodiak's future income, which increases stock basis. See [Hurdle 1: Basis](/reg/taxation-of-individuals/loss-limitations#hurdle-1-basis).",
+      "followups": [
+        "How long can Rex's suspended losses carry forward?",
+        "What if Rex did not materially participate in Kodiak?",
+        "How does a partner's basis treat entity debt differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00545.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with stock basis.** $0 at the start of 2026.\n2. **Add debt basis.** Rex lent Kodiak $20,000 directly, so he has $20,000 of debt basis.\n3. **Leave out the guarantee.** Guaranteeing Kodiak's $50,000 bank loan gives no basis. Basis available: $0 + $20,000 = $20,000.\n4. **Gather the losses waiting for basis.** $30,000 suspended from 2025 + $10,000 for 2026 = $40,000.\n5. **Apply the basis limit.** The lesser of $40,000 and $20,000 is $20,000.\n6. **Check the other hurdles.** The at-risk and excess business loss limits do not reduce it, and Rex materially participates, so the passive rules do not apply.\n\nThe answer is $20,000, and $40,000 - $20,000 = $20,000 stays suspended.\n\nOn the exam, \"guarantees\" is the word to catch in an S corporation question. It adds nothing to basis; only money the shareholder lends directly does.",
+      "followups": [
+        "What if the 2026 loss had been $25,000?",
+        "What if Rex had also contributed $5,000 of cash?",
+        "When does the remaining $20,000 become deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00545.mcq-explain-choices": 1,
+    "MCQ-REG-00545.mcq-concept": 1,
+    "MCQ-REG-00545.mcq-steps": 1
+  }
+}

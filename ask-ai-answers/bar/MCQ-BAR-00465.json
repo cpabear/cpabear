@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00465",
+  "hash": "2d6ab2fad5d2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00465.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $230,000. The business sold is 30% of the reporting unit's fair value, so 30% of the $900,000 of goodwill, $270,000, goes with it: $1,800,000 - $1,300,000 - $270,000 = $230,000.\n\n**($400,000).** This writes off all of the unit's goodwill against the sale: $1,800,000 - $1,300,000 - $900,000 = ($400,000). Only the share of goodwill that relates to the business sold goes with it, based on relative fair values.\n\n**$207,500.** This allocates goodwill using relative carrying amounts: $1,300,000 ÷ ($1,300,000 + $2,700,000) = 32.5%, and 32.5% × $900,000 = $292,500, so $1,800,000 - $1,300,000 - $292,500 = $207,500. Goodwill follows relative fair values, not carrying amounts, so the $2,700,000 carrying amount of the part kept is there to distract.\n\n**$230,000.** This is the answer. Relative fair value: $1,800,000 ÷ ($1,800,000 + $4,200,000) = 30%. Goodwill allocated: 30% × $900,000 = $270,000. Carrying amount disposed of: $1,300,000 + $270,000 = $1,570,000. Gain: $1,800,000 - $1,570,000 = $230,000.\n\n**$500,000.** This leaves goodwill out of the carrying amount disposed of: $1,800,000 - $1,300,000 = $500,000. When a business within a reporting unit is sold, part of the unit's goodwill goes with it.\n\n```journal\nDr. Cash[a] 1,800,000\nCr. Net Assets of Business Sold[a] 1,300,000\nCr. Goodwill[a] 270,000\nCr. Gain on Disposal[g] 230,000\n```",
+      "followups": [
+        "What happens to the $630,000 of goodwill left behind?",
+        "What if the business had never been integrated?",
+        "What if Polar sold a single building instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00465.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how goodwill follows a business sold out of a reporting unit.\n\nGoodwill is assigned to a reporting unit and is assumed to benefit the whole unit. So when a business within the unit is sold, part of that goodwill leaves with it, in proportion to the relative fair values of the business sold and the part of the unit that is kept.\n\n| | Fair value | Share | Goodwill |\n|---|---:|---:|---:|\n| Business sold | $1,800,000 | 30% | $270,000 |\n| Part kept | 4,200,000 | 70% | 630,000 |\n| Reporting unit | $6,000,000 | 100% | $900,000 |\n\nThe gain or loss on the sale is the price less the carrying amount disposed of, and that carrying amount includes the allocated goodwill: $1,800,000 - ($1,300,000 + $270,000) = $230,000.\n\nThe $630,000 of goodwill left with the reporting unit is then tested for impairment. The rule has two limits: goodwill goes only with a business, not with assets that are not a business, and a business that was never integrated into the unit takes the goodwill acquired with it instead of a fair value share. See [Disposal of Part of a Reporting Unit](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#disposal-of-part-of-a-reporting-unit).",
+      "followups": [
+        "Why use fair values rather than carrying amounts?",
+        "Must Polar test the remaining goodwill right away?",
+        "Which disposals take no goodwill at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00465.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the business's share of fair value.** $1,800,000 ÷ ($1,800,000 + $4,200,000) = $1,800,000 ÷ $6,000,000 = 30%.\n2. **Allocate goodwill.** 30% × $900,000 = $270,000.\n3. **Find the carrying amount disposed of.** $1,300,000 + $270,000 = $1,570,000.\n4. **Compute the gain.** $1,800,000 - $1,570,000 = $230,000.\n5. **Note what remains.** $900,000 - $270,000 = $630,000 of goodwill stays with the unit and is tested for impairment.\n\nThe answer is $230,000.\n\nOn the exam, when a disposal question gives both fair values and carrying amounts for the part kept, use the fair values for the goodwill allocation.",
+      "followups": [
+        "What if the business were half the unit's fair value?",
+        "How is the remaining $630,000 tested for impairment?",
+        "What entry records the sale of the business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00465.mcq-explain-choices": 1,
+    "MCQ-BAR-00465.mcq-concept": 1,
+    "MCQ-BAR-00465.mcq-steps": 1
+  }
+}

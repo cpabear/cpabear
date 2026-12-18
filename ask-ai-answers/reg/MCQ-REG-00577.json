@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00577",
+  "hash": "f9b8ae20bd3a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00577.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,478. SE tax is figured separately for each spouse, even on a joint return, and only Nate has self-employment income: $60,000 × 92.35% = $55,410, and $55,410 × 15.3% = $8,478.\n\n**$4,239.** This is half of Nate's SE tax, the amount the couple deducts as an adjustment to income. The tax itself is twice that.\n\n**$6,782.** This nets Lia's $12,000 loss against Nate's profit: $48,000 × 92.35% × 15.3%. Each spouse files his or her own Schedule SE, so her loss does not reduce his self-employment income.\n\n**$8,478.** This is the answer. Nate's net earnings are $55,410, all under the Social Security wage base, so the full 15.3% applies. Lia's loss gives her no SE tax, and her $30,000 of wages do not use up any of Nate's wage base.\n\n**$9,180.** This skips the 92.35% factor: $60,000 × 15.3%. SE tax is computed on 92.35% of net earnings from self-employment.\n\nLia's wages are there to distract: they are not self-employment income and have no effect on Nate's computation. For income tax, her $12,000 loss still reduces the couple's AGI.",
+      "followups": [
+        "What if Lia's studio had a $12,000 profit?",
+        "Does Lia's loss help the couple anywhere?",
+        "What if Nate and Lia filed separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00577.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how self-employment tax works for a married couple.\n\nSE tax pays for each worker's own Social Security and Medicare coverage. So even on a joint return, each spouse with self-employment income files his or her own Schedule SE, and the $400 minimum applies to each spouse separately. A joint return combines the couple's income tax, not their SE tax.\n\n| Item | Income tax (joint return) | SE tax |\n|---|---|---|\n| Nate's $60,000 profit | Included | On Nate's Schedule SE |\n| Lia's $12,000 loss | Reduces joint AGI | Lia owes none, and it does not reduce Nate's |\n| Lia's $30,000 of wages | Included | Not SE income, and does not use Nate's wage base |\n\nCompare one person who owns two businesses: that person combines the profits and losses, so a loss in one business does offset the other. Between spouses, it does not.\n\nNate's SE tax is $60,000 × 92.35% = $55,410, and $55,410 × 15.3% = $8,478, the total on the return. See [Several Businesses and Self-Employed Spouses](/reg/taxation-of-individuals/other-individual-taxes#several-businesses-and-self-employed-spouses).",
+      "followups": [
+        "What if Nate owned both businesses himself?",
+        "What if Lia's net earnings were only $300?",
+        "Does a joint return combine the additional Medicare tax threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00577.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the spouses.** Each figures SE tax on his or her own Schedule SE.\n2. **Nate's net earnings.** $60,000 × 92.35% = $55,410.\n3. **Check Nate's wage base.** He has no wages, and Lia's wages do not count against his base, so all $55,410 is under $184,500.\n4. **Nate's SE tax.** $55,410 × 15.3% = $8,478.\n5. **Lia's SE tax.** She has a net loss, so she owes none, and the loss stays with her.\n6. **Total on the return.** $8,478 + $0 = $8,478.\n\nOn the exam, a joint return with two self-employed spouses is a cue to run two separate SE computations.",
+      "followups": [
+        "How much can the couple deduct for half of SE tax?",
+        "What if Nate also earned $150,000 of wages?",
+        "Is Lia's loss deductible for income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00577.mcq-explain-choices": 1,
+    "MCQ-REG-00577.mcq-concept": 1,
+    "MCQ-REG-00577.mcq-steps": 1
+  }
+}

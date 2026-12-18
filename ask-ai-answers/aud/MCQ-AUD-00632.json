@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00632",
+  "hash": "a8db7906c1d3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00632.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 99. A discovery sample is sized from two judgments, the confidence level and the critical rate. A 5% risk of failing to find such a payment means 95% confidence, and the auditor set the critical rate at 3%, so the table calls for 99 payments.\n\n**59.** This treats the 5% risk as the critical rate and reads the 5% row of the 95% column. The 5% risk sets the confidence level; the critical rate is 3%.\n\n**76.** This is the 3% row in the 90% confidence column. A 5% risk of failing to find a deviation means 100% - 5% = 95% confidence, not 90%.\n\n**99.** This is the answer: a 3% critical rate at 95% confidence. If payments to unapproved vendors made up 3% or more of the population, a random sample of 99 would contain at least one with 95% probability.\n\n**149.** This uses management's belief, well under 2%, as the critical rate and reads the 2% row. The critical rate is the auditor's own judgment, the lowest rate it wants to be nearly sure of catching, and it chose 3%.\n\nTwo facts in the stem are there to distract: management's estimate, which does not set the critical rate, and the 9,000 payments, since population size has little effect on the sample size.",
+      "followups": [
+        "What if the sample finds one unapproved vendor payment?",
+        "Why doesn't management's estimate set the critical rate?",
+        "What does a 3% critical rate mean in practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00632.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a discovery sample is sized. Because discovery sampling expects no deviations, its size is simply the attribute sample size for zero expected deviations, with the **critical rate** in the place of the tolerable rate. Two judgments set it:\n\n- **The confidence level:** 100% minus the risk the auditor will accept of failing to find deviations that occur at or above the critical rate.\n- **The critical rate:** the lowest rate of deviation the auditor wants to be nearly sure of catching.\n\nThe lower the critical rate and the higher the confidence, the larger the sample. As with other attribute samples, the size of a large population has little effect.\n\nAt Panda, the auditor will accept a 5% risk of missing such payments, so it works at 95% confidence, and it set the critical rate at 3%. The 95% column and the 3% row meet at 99. The logic behind the number: if 3% or more of the 9,000 payments went to unapproved vendors, a random sample of 99 would contain at least one with 95% probability. If the sample finds none, the auditor concludes, with 95% confidence, that the rate is below 3%.\n\nManagement's belief that such payments are well under 2% plays no part. The critical rate is the auditor's judgment, not management's estimate. See [Sizing a Discovery Sample](/aud/audit-sampling/sampling-for-tests-of-controls#sizing-a-discovery-sample).",
+      "followups": [
+        "Why does a lower critical rate need a larger sample?",
+        "What if the auditor wanted only 90% confidence?",
+        "How does a critical rate compare with a tolerable rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00632.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the confidence level.** The auditor accepts a 5% risk of failing to find such payments if they occur at or above the critical rate, so confidence is 100% - 5% = 95%.\n2. **Find the critical rate.** The auditor set it at 3%. Management's belief that such payments are under 2% does not change the auditor's judgment.\n3. **Read the table.** The 3% row in the 95% confidence column gives 99.\n4. **Set aside the population size.** For 9,000 payments, population size has little effect.\n\nThe auditor examines 99 payments.\n\nEach wrong choice misreads one input: 59 treats the 5% risk as the critical rate, 76 reads the 90% column, and 149 uses management's 2% as the critical rate.\n\nOn the exam, turn \"risk of failing to find\" into a confidence level first (100% minus the risk), then find the critical rate the auditor chose, and only then go to the table.",
+      "followups": [
+        "What would a 2% critical rate at 95% need?",
+        "What can the auditor conclude if none are found?",
+        "Why does a population of 9,000 barely matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00632.mcq-explain-choices": 1,
+    "MCQ-AUD-00632.mcq-concept": 1,
+    "MCQ-AUD-00632.mcq-steps": 1
+  }
+}

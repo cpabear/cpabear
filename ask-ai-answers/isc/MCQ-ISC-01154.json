@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01154",
+  "hash": "c0d508b5c9a9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01154.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the common criteria and the additional criteria for availability. DC5 asks for the applicable Trust Services Criteria, which are the common criteria plus the criteria for any other category in scope.\n\n**The common criteria only, since security is always in scope.** The common criteria do make up the security category, and they apply in every SOC 2® examination. But Grizzly's examination also covers availability, whose additional criteria must be presented as well.\n\n**The availability criteria only, since the commitments concern uptime.** Availability adds its own criteria to the common criteria; it does not replace them. The common criteria apply in every SOC 2® examination, whatever else is in scope.\n\n**The criteria of all five categories, with those out of scope not relevant.** This confuses scope with relevance. Categories outside the examination are not presented at all. DC8, the disclosure of criteria that are not relevant, applies only to criteria within the categories in scope.\n\n**The common criteria and the additional criteria for availability.** This is the answer. The examination covers security and availability, so the applicable criteria are the common criteria and the availability criteria. Each is presented with the controls designed to meet it, and each control is described well enough to show who performs it, what it is applied to, how it works, and when.\n\nThe 120 employees and the 99.9% commitment do not affect the answer.",
+      "followups": [
+        "How specifically must each control be described under DC5?",
+        "Can the description include controls not yet implemented?",
+        "When may a criterion be disclosed as not relevant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01154.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which Trust Services Criteria a SOC 2® description presents under DC5.\n\nThe idea: the description shows, criterion by criterion, how the service organization's controls meet the criteria the examination uses. So it presents exactly the criteria that apply to this examination, no fewer and no more.\n\nThe rule: DC5 asks for the applicable Trust Services Criteria and the controls designed to meet them. The applicable criteria are the common criteria, which apply in every SOC 2® examination and make up the security category, plus the criteria for any other category in scope: availability, processing integrity, confidentiality, or privacy. Only controls actually implemented belong in the description, each described well enough to show who performs it, what it is applied to, how it works, and when.\n\nApplied to Grizzly Inc.: the examination covers security and availability. Security brings the common criteria, and availability adds its own criteria. The description presents both sets with the related controls. Processing integrity, confidentiality, and privacy are outside the examination, so their criteria do not appear at all, not even as \"not relevant,\" which is a DC8 disclosure for criteria within the categories in scope.\n\nSee [DC5 and DC6: Controls and CUECs](/isc/soc-engagements/the-system-description#dc5-and-dc6-controls-and-cuecs).",
+      "followups": [
+        "What makes a control description testable under DC5?",
+        "What are CUECs, and when does DC6 require them?",
+        "Is a carved-out criterion disclosed as not relevant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01154.mcq-explain-choices": 1,
+    "MCQ-ISC-01154.mcq-concept": 1
+  }
+}

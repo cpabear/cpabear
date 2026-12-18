@@ -1,0 +1,257 @@
+---
+uid: aud-audit-data-analytics-practice
+chapter: aud-audit-data-analytics
+title: Audit Data Analytics Practice Set
+sidebar_label: Audit Data Analytics
+description: Practice questions on audit data analytics for the AUD section of the CPA exam, grouped by the sections of the Audit Data Analytics chapter.
+---
+
+These questions practice the [Audit Data Analytics](/aud/audit-evidence-and-procedures/audit-data-analytics) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## The ADA Process {/* #the-ada-process */}
+
+These questions test [The ADA Process](/aud/audit-evidence-and-procedures/audit-data-analytics#the-ada-process).
+
+<MultipleChoice id="MCQ-AUD-01526">
+
+Kodiak Corp.'s audit staff loaded Kodiak's entire Year 2 general ledger, 210,000 entries, into an analytics tool after agreeing the record count and dollar total to Kodiak's system. Without first deciding which risk or assertion the work would address, the staff ran every test the tool offers. The result is a list of 3,400 flagged entries that the engagement team cannot tie to any account or assertion. Under the AICPA's ADA process, which step was performed poorly?
+
+- [o] Plan the ADA
+  > Planning defines the objective, the population, the technique, and what will count as a notable item. The staff skipped it, so the analysis produced a list of oddities rather than audit evidence.
+- Access and prepare the data
+  > The staff obtained the full ledger and loaded it into the tool. Nothing in the facts points to a problem with extracting or transforming the data.
+- Consider relevance and reliability
+  > Agreeing the record count and dollar total to Kodiak's system addresses the data's completeness. The flaw lies earlier, in what the analysis was meant to do.
+- Evaluate the results and conclude
+  > The team is stuck at this step, but only because no objective or definition of a notable item was set at the start. The cause lies in planning, not evaluation.
+
+The AICPA's ADA process has five steps: plan the ADA; access and prepare the data; consider the relevance and reliability of the data; perform the ADA; and evaluate the results and conclude. Planning is where the auditor decides which risk or assertion the analysis addresses, which population and technique to use, and what will count as a notable item. Kodiak's staff skipped that step and ran every available test, so the 3,400 flagged entries cannot be linked to a risk or an assertion, and the team has no basis for deciding which to investigate. An analysis without a clear objective produces a list of oddities, not audit evidence. The fix is to go back to planning, not to work through all 3,400 items.
+
+</MultipleChoice>
+
+## Relational Databases {/* #relational-databases */}
+
+These questions test [Relational Databases](/aud/audit-evidence-and-procedures/audit-data-analytics#relational-databases).
+
+<MultipleChoice id="MCQ-AUD-01527">
+
+Polar Inc.'s sales database is normalized. The customers table holds each customer's number (the table's primary key), name, state, and credit limit. The invoices table holds each invoice's number (the table's primary key), date, amount, and the number of the customer billed. Polar issued 48,000 invoices in Year 2 to customers in 14 states. The auditor wants to total Year 2 invoices by the state of the customer billed. What must the auditor's query do?
+
+- Group the invoices by the state field in the invoices table
+  > In a normalized design, each customer's state is stored once, in the customers table, not repeated on every invoice. The invoices table has no state field to group by.
+- [o] Join the invoices to the customers table on customer number
+  > The customer number on each invoice is a foreign key pointing to the customers table's primary key. Joining on it brings each customer's state to that customer's invoices, which can then be totaled by state.
+- Join the invoices to the customers table on invoice number
+  > The invoice number is the invoices table's primary key and does not appear in the customers table, so it cannot link the two tables.
+- Ask Polar to copy each customer's state onto every invoice record
+  > That would store the same fact many times, the redundancy normalization is designed to avoid, and it is unnecessary, because a join gives the auditor the same information.
+
+A relational database links its tables through keys. A primary key uniquely identifies each record in its own table, and a foreign key is a field in one table that refers to the primary key of another. Normalization stores each fact only once, so a customer's state lives in the customers table alone. The practical consequence for the auditor is that answering most questions requires joining tables through their keys. Here the customer number in the invoices table is a foreign key, so the query joins the 48,000 invoices to the customers table on customer number and then totals the amounts by state.
+
+</MultipleChoice>
+
+## Measurement Scales {/* #measurement-scales */}
+
+These questions test [Measurement Scales](/aud/audit-evidence-and-procedures/audit-data-analytics#measurement-scales).
+
+<MultipleChoice id="MCQ-AUD-01528">
+
+The auditor of Sloth Security analyzes a file of Sloth's 26,000 Year 2 alarm installation work orders. For each work order, the file records the technician's employee number, the customer's satisfaction rating (poor, fair, good, or excellent), the number of devices installed, and the hours the technician spent on site. Which field holds discrete data measured on a ratio scale?
+
+- The technician's employee number
+  > An employee number is a label. It is nominal data, useful for counting and grouping work orders but not for arithmetic.
+- The customer's satisfaction rating
+  > The ratings have a meaningful order, but the gaps between them are not equal, which makes them ordinal, not ratio.
+- [o] The number of devices installed
+  > Devices are counted in whole units, so the data are discrete, and a count has equal gaps and a true zero, so it is measured on a ratio scale.
+- The hours spent on site
+  > Hours have a true zero, so they are ratio data, but elapsed time can take any value in a range, which makes it continuous rather than discrete.
+
+Data are classified two ways. By scale, nominal data are labels, ordinal data are ordered categories with unequal gaps, interval data have equal gaps but no true zero, and ratio data have equal gaps and a true zero. Separately, discrete data take countable values, such as the number of invoices, while continuous data can take any value in a range, such as weight or elapsed time. The number of devices installed is a count (discrete) with a true zero (ratio). Hours on site are also ratio data, but continuous. The classification matters because it decides which analyses make sense: the auditor can average devices or hours per work order, but averaging employee numbers produces a number with no meaning.
+
+</MultipleChoice>
+
+## Requesting Data {/* #requesting-data */}
+
+These questions test [Requesting Data](/aud/audit-evidence-and-procedures/audit-data-analytics#requesting-data).
+
+<MultipleChoice id="MCQ-AUD-01529">
+
+The auditor of Grizzly Inc. receives an extract of Grizzly's Year 2 sales orders. Its record count of 61,500 orders and its dollar total of \$52.8 million agree with the control totals Grizzly's ERP system reported. Before testing whether canceled orders were recorded as revenue, the auditor must learn which value in a field labeled ORD_STS, which holds codes from 1 to 6, marks a canceled order. Which item would best give the auditor this information?
+
+- Record counts and dollar totals for each code
+  > Control totals show whether the extraction is complete. Totals by code would show how many orders carry each code, but not what any code means.
+- A histogram of how often each code appears
+  > A histogram shows how the codes are distributed. Guessing that the rarest code means canceled would be an assumption, not evidence of what the field holds.
+- A second extract in a different file format
+  > The file format affects how the data load into the analysis tool, not how a field's values should be interpreted.
+- [o] A data dictionary describing each field
+  > A data dictionary defines each field and its values, so it tells the auditor which ORD_STS code marks a canceled order.
+
+A specific data request identifies the source system and tables, the fields and their data types, the period, the file format, and the control totals that should accompany the file, and a data dictionary describing each field helps the auditor interpret the data correctly. Grizzly's control totals already agree, so the completeness of the extract is not the issue here. The question is what a coded field means, and that is what a data dictionary answers. Without it, the auditor might filter on the wrong code and miss canceled orders recorded as revenue.
+
+</MultipleChoice>
+
+## Transforming Data {/* #transforming-data */}
+
+These questions test [Transforming Data](/aud/audit-evidence-and-procedures/audit-data-analytics#transforming-data).
+
+<MultipleChoice id="MCQ-AUD-01530">
+
+Panda Industries' ERP system reported 52,300 sales invoices for Year 2, totaling \$18,450,000. While transforming the extract, the auditor removed 140 rows, totaling \$40,000, that the extraction had duplicated, documenting each one, and converted the invoice dates from text to dates. After the prepared file was loaded into the analysis tool, it held 52,100 invoices totaling \$18,290,000. Tolerable misstatement for revenue is \$400,000. What amount of the difference between the source system's total and the loaded file has not yet been explained?
+
+- \$40,000
+  > This is the documented removal of duplicated rows, which is the part of the difference that is already explained.
+- [o] \$120,000
+  > The total difference is \$18,450,000 - \$18,290,000 = \$160,000. The documented duplicates explain \$40,000, leaving \$160,000 - \$40,000 = \$120,000 unexplained.
+- \$160,000
+  > This is the whole difference. It ignores the \$40,000 of duplicated rows that the auditor removed and documented, which are explained.
+- \$200,000
+  > This adds the documented removal to the difference instead of subtracting it. The removal accounts for part of the gap; it does not widen it.
+
+Every transformation should be documented, and the prepared data should still reconcile to the source totals. The source reported \$18,450,000. Removing the documented duplicates should leave \$18,450,000 - \$40,000 = \$18,410,000 in 52,300 - 140 = 52,160 invoices. The loaded file holds \$18,290,000 in 52,100 invoices, so 60 invoices and \$120,000 are missing with no explanation, perhaps rows whose dates failed to convert or records dropped when the file was loaded. The gap is a hole in the population, not a misstatement to compare with tolerable misstatement, so the auditor resolves it before running the analysis.
+
+</MultipleChoice>
+
+## Four Categories of Analytics {/* #four-categories-of-analytics */}
+
+These questions test [Four Categories of Analytics](/aud/audit-evidence-and-procedures/audit-data-analytics#four-categories-of-analytics).
+
+<MultipleChoice id="MCQ-AUD-01531">
+
+Bear Co. runs 40 retail stores, and its auditor has store-level data on Bear's Year 2 sales, inventory count adjustments, and staff turnover. In planning the audit, the auditor considers four uses of the data. Which of them is an example of prescriptive analytics?
+
+- Summarizing Year 2 count adjustments by store and month
+  > A summary of what already happened is descriptive analytics. It is useful in planning, but it recommends nothing.
+- Finding out why one store's count adjustments doubled
+  > Drilling into a change to explain its cause is diagnostic analytics, which answers "Why did it happen?"
+- Estimating each store's likely shrinkage at year-end
+  > Estimating what is likely to happen is predictive analytics. A prediction alone does not say what the auditor should do about it.
+- [o] Using risk scores to pick stores for count observation
+  > Turning risk scores into a decision about where to concentrate audit work answers "What should we do about it?", the question prescriptive analytics address.
+
+Descriptive analytics answer what happened, diagnostic analytics why it happened, predictive analytics what is likely to happen, and prescriptive analytics what to do about it. Using risk scores to decide at which stores the audit team observes the counts turns an analysis into a course of action, like using risk scores by customer segment to decide where revenue testing should concentrate. Estimating each store's likely shrinkage is predictive: it produces the kind of risk score a prescriptive analysis can act on, but by itself it recommends nothing. Most audit analytics in use today are descriptive or diagnostic.
+
+</MultipleChoice>
+
+## When Benford's Law Fits {/* #when-benfords-law-fits */}
+
+These questions test [When Benford's Law Fits](/aud/audit-evidence-and-procedures/audit-data-analytics#when-benfords-law-fits).
+
+<MultipleChoice id="MCQ-AUD-01532">
+
+Planning the audit of Polar Inc., the auditor runs a Benford's Law analysis on all 14,000 of Polar's Year 2 daily allowance claims for field technicians. Polar's policy caps each claim at \$250 a day, and most claims fall between \$200 and \$250. Benford's Law predicts that about 18% of amounts begin with the digit 2; in Polar's claims, 63% do. What should the auditor conclude from this result?
+
+- The claims show signs of fabrication and need expanded testing
+  > This treats every departure from Benford's Law as a red flag. A departure means something only in data that would otherwise follow the law, and capped claims do not.
+- [o] The cap explains the result, so it is not evidence of misstatement
+  > Amounts with a built-in limit pile up at or just under the cap, so their leading digits reflect the policy rather than any misstatement.
+- The population is too small for the analysis to be meaningful
+  > With 14,000 claims, the population is well above the thousand or so records the test usually needs. Size is not what makes the test unsuitable.
+- The claims are incomplete, so the auditor should request a new extract
+  > Benford's Law tests the pattern of leading digits, not whether a population is complete. Completeness is checked against control totals.
+
+Benford's Law describes amounts that arise naturally, so a departure from it means something only in data that would otherwise follow it. Amounts with built-in limits, such as claims capped at a daily allowance, do not fit: Polar's claims bunch between \$200 and \$250, so most begin with 2 whether or not they are accurate. The 63% result is a false alarm, and the test tells the auditor nothing about the claims. Contrast an approval threshold, which leaves amounts free to exceed it: there, a pile-up of amounts just under the threshold is a warning sign. If the claims carry a risk of misstatement, the auditor addresses it with a different procedure.
+
+</MultipleChoice>
+
+## Journal Entry Analytics {/* #journal-entry-analytics */}
+
+These questions test [Journal Entry Analytics](/aud/audit-evidence-and-procedures/audit-data-analytics#journal-entry-analytics).
+
+<MultipleChoice id="MCQ-AUD-01533">
+
+Before selecting journal entries for testing at Grizzly Inc., the auditor rolls forward accounts payable using Grizzly's Year 2 journal entry file. Accounts payable was \$640,000 at the beginning of the year, agreed to the prior year's audited statements. The file shows credits to accounts payable of \$7,300,000 and debits of \$7,180,000. Grizzly closed its books for Year 2 on January 12, Year 3, and the trial balance shows accounts payable of \$720,000 at December 31, Year 2. By what amount does the file fail to reconcile to the trial balance?
+
+- [o] \$40,000
+  > Accounts payable has a credit balance, so credits add: \$640,000 + \$7,300,000 - \$7,180,000 = \$760,000, which is \$40,000 more than the \$720,000 in the trial balance.
+- \$80,000
+  > This is the change in the trial balance for the year (\$720,000 - \$640,000). The roll-forward compares the trial balance with the ending balance the file produces from the beginning balance.
+- \$120,000
+  > This is the file's net activity (\$7,300,000 - \$7,180,000). It leaves out the beginning balance and the trial balance.
+- \$200,000
+  > This rolls payables forward like an asset, adding debits and subtracting credits: \$640,000 + \$7,180,000 - \$7,300,000 = \$520,000, which is \$200,000 below the trial balance.
+
+The roll-forward proves the journal entry file is complete before the auditor selects entries from it. For each account, the beginning balance plus the activity in the file should equal the ending balance in the trial balance. For an account with a credit balance, such as accounts payable, the credits add and the debits subtract: \$640,000 + \$7,300,000 - \$7,180,000 = \$760,000. The trial balance shows \$720,000, so the file holds \$40,000 more net credits than the ledger reflects, whether from credits in the file that never posted or debits missing from the file. The auditor resolves the difference before testing. The close date matters later, when the auditor filters for post-closing entries, not in the roll-forward.
+
+</MultipleChoice>
+
+## Interpretation Techniques {/* #interpretation-techniques */}
+
+These questions test [Interpretation Techniques](/aud/audit-evidence-and-procedures/audit-data-analytics#interpretation-techniques).
+
+<MultipleChoice id="MCQ-AUD-01534">
+
+As part of risk assessment, the auditor of Bear Co. performs a trend analysis of Bear's allowance for credit losses over three years:
+
+| December 31 | Allowance | Gross receivables |
+|---|---:|---:|
+| Year 1 | \$72,000 | \$1,200,000 |
+| Year 2 | \$70,000 | \$1,400,000 |
+| Year 3 | \$64,000 | \$1,600,000 |
+
+Bear's customers and credit terms did not change, and its aging schedules show a growing share of balances more than 90 days past due. What does the trend most directly suggest?
+
+- The allowance is reasonable, since its dollar amount changed little
+  > The dollar amount alone hides the trend. Measured against receivables, the allowance fell from 6.0% to 4.0% while receivables grew by a third.
+- The Year 3 allowance may be overstated
+  > An overstated allowance would show up as a rising ratio or improving collections. Here the ratio fell while more balances aged past 90 days.
+- [o] The Year 3 allowance may be understated
+  > The allowance fell from 6.0% of receivables to 4.0% while more balances aged past 90 days, so it appears too small for the risk in receivables.
+- Bear's customers are paying faster than in Year 1
+  > A growing share of balances more than 90 days past due shows customers paying more slowly, not faster.
+
+Trend analysis looks for unusual changes over time, and a falling allowance-to-receivables ratio is a classic one. The ratio was \$72,000 / \$1,200,000 = 6.0% in Year 1, \$70,000 / \$1,400,000 = 5.0% in Year 2, and \$64,000 / \$1,600,000 = 4.0% in Year 3. With unchanged customers and terms and a worsening aging, the ratio should hold steady or rise, so its decline points to a risk that the Year 3 allowance is understated, a valuation risk. The trend does not prove a misstatement; it tells the auditor where to focus, such as on management's estimate of credit losses and the aging behind it.
+
+</MultipleChoice>
+
+## Evaluating Exceptions {/* #evaluating-exceptions */}
+
+These questions test [Evaluating Exceptions](/aud/audit-evidence-and-procedures/audit-data-analytics#evaluating-exceptions).
+
+<MultipleChoice id="MCQ-AUD-01535">
+
+To test the cutoff of Year 2 revenue at Panda Industries, the auditor's ADA matches all of Panda's recorded sales to shipping records. It flags 50 sales, totaling \$600,000, that were recorded in December, Year 2, with no shipment by December 31. Investigating each flagged sale, the auditor finds:
+
+| Finding | Sales | Amount |
+|---|---:|---:|
+| Shipped in January, Year 3 | 20 | \$210,000 |
+| Bill-and-hold sales that met every condition for revenue at year-end | 12 | \$150,000 |
+| Shipped in December; the shipping data showed the January date the documents were scanned | 15 | \$160,000 |
+| Never shipped; the customers deny placing the orders | 3 | \$80,000 |
+
+Tolerable misstatement for revenue is \$500,000. What amount should the auditor treat as misstatement of Panda's Year 2 revenue?
+
+- \$80,000
+  > This counts only the sales that never happened. Revenue recorded in December for goods shipped in January is also a misstatement of Year 2 revenue, a cutoff error.
+- \$210,000
+  > This counts only the cutoff errors the ADA was designed to find. The three sales the customers deny ordering are misstatements too, of occurrence.
+- [o] \$290,000
+  > The January shipments (\$210,000) were recorded in the wrong period, and the denied orders (\$80,000) never occurred: \$210,000 + \$80,000 = \$290,000.
+- \$600,000
+  > This treats every flagged sale as a misstatement. The bill-and-hold sales were legitimate, and the December shipments were flagged because of a data problem, not an error in revenue.
+
+When an ADA flags items, the auditor first investigates the cause of each: a misstatement, an unusual but legitimate transaction, or a data problem. Here the bill-and-hold sales (\$150,000) are legitimate and the scanned-date sales (\$160,000) are a data problem, so neither is a misstatement. The misstatements are the January shipments, a cutoff error of \$210,000, and the orders the customers deny placing, an occurrence error of \$80,000, for \$290,000 in total. Because the ADA covered every sale, nothing is projected. The auditor compares the \$290,000 with tolerable misstatement, identifies the assertions affected, and considers whether the denied orders point to fraud and whether the scan-date problem affects other shipping records the analysis relied on.
+
+</MultipleChoice>
+
+## Putting It Together: Auditing Revenue at Grizzly Inc. {/* #putting-it-together-auditing-revenue-at-grizzly-inc */}
+
+These questions test [Putting It Together: Auditing Revenue at Grizzly Inc.](/aud/audit-evidence-and-procedures/audit-data-analytics#putting-it-together-auditing-revenue-at-grizzly-inc).
+
+<MultipleChoice id="MCQ-AUD-01536">
+
+The auditor of Kodiak Corp. matches all 41,000 of Kodiak's Year 2 sales to shipping data that the auditor tested and found reliable. The match finds 96 sales, totaling \$1.1 million, that were recorded in the last four days of December but shipped in January, Year 3. Tolerable misstatement for revenue is \$450,000. Management records the auditor's proposed entry to move the sales to Year 3. What should the auditor also do?
+
+- [o] Consider intent and evaluate cutoff controls for a deficiency
+  > Errors that cluster at year-end raise the question of whether they were intentional, and they point to a weakness in cutoff controls that must be evaluated as a possible deficiency.
+- Nothing further, since management has already recorded the correction
+  > Correcting the amount does not answer why the errors happened. A cluster of errors at year-end calls for considering intent and the controls that failed to catch them.
+- Project the 96 errors to the rest of the sales population
+  > Projection is for samples. The match covered every sale, so the 96 errors are all the cutoff errors the analysis found, and there is nothing to project.
+- Reperform the match on a sample of December sales
+  > A sample adds nothing to a full-population match that used reliable data. The open questions are intent and controls, not coverage.
+
+This follows the chapter's Grizzly Inc. case. A full-population match identified the sales recorded before they shipped, and the \$1.1 million error exceeds tolerable misstatement of \$450,000, so the correction was needed. But evaluating results goes beyond the amount. Because the errors cluster in the last days of the year, the auditor considers whether they were intentional, which bears on the assessment of fraud risk, and evaluates the weakness in cutoff controls as a possible deficiency. The workpapers then record the objective, the data source and the reliability testing, the technique, the results, and the conclusion.
+
+</MultipleChoice>

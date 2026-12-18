@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00875",
+  "hash": "862e48ad6cb3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00875.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5.00 times. Inventory turnover is cost of goods sold ÷ average inventory, and the question gives neither directly. A 40% gross profit margin means cost of goods sold is the other 60% of sales: $1,500,000 × 60% = $900,000. Average inventory is ($160,000 + $200,000) ÷ 2 = $180,000, so turnover is $900,000 ÷ $180,000 = 5.00 times.\n\n**3.33 times.** This divides gross profit by average inventory: ($1,500,000 × 40%) ÷ $180,000 = $600,000 ÷ $180,000. The 40% is the profit share of sales; inventory turnover uses cost of goods sold, the other 60%.\n\n**4.50 times.** This uses ending inventory: $900,000 ÷ $200,000. Turnover compares a year's cost of goods sold with the average inventory held during the year.\n\n**5.00 times.** This is the answer.\n\n**8.33 times.** This divides net sales by average inventory: $1,500,000 ÷ $180,000. Inventory is carried at cost, so turnover compares it with cost of goods sold, not with sales.\n\nAt 5.00 times, Kodiak holds its inventory about 365 ÷ 5.00 = 73 days.",
+      "followups": [
+        "Why must turnover use cost rather than sales?",
+        "What if the gross profit margin were 30%?",
+        "How does LIFO change inventory turnover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00875.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two ratios from different sections: the gross profit margin and inventory turnover.\n\n**Inventory turnover** = cost of goods sold ÷ average inventory. It counts how many times a year the company sells and replaces its inventory. Inventory is carried at cost, so the numerator is cost of goods sold rather than sales, and the denominator is an average because cost of goods sold builds up over the whole year.\n\n**Gross profit margin** = (net sales - cost of goods sold) ÷ net sales. Turned around, it gives cost of goods sold: if 40% of each sales dollar is gross profit, the other 60% is cost of goods sold.\n\nPutting them together for Kodiak:\n\n| Step | Calculation | Result |\n|---|---|---:|\n| Cost of goods sold | $1,500,000 × (100% - 40%) | $900,000 |\n| Average inventory | ($160,000 + $200,000) ÷ 2 | $180,000 |\n| Inventory turnover | $900,000 ÷ $180,000 | 5.00 times |\n\nA higher turnover generally indicates strong sales and less risk of obsolete inventory. Kodiak's 5.00 times is about 73 days in inventory (365 ÷ 5.00). See [Inventory Turnover](/far/specialized-reporting/financial-ratio-analysis#inventory-turnover).",
+      "followups": [
+        "Why does a high turnover lower the risk of obsolete inventory?",
+        "Why is average inventory used instead of ending inventory?",
+        "What does a falling inventory turnover suggest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00875.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Convert the margin into cost of goods sold.** A 40% gross profit margin leaves 60% for cost of goods sold: $1,500,000 × 60% = $900,000.\n2. **Average the inventory.** ($160,000 + $200,000) ÷ 2 = $180,000.\n3. **Divide.** $900,000 ÷ $180,000 = 5.00 times.\n4. **Convert to days, if asked.** 365 ÷ 5.00 = 73 days in inventory.\n\nOn the exam, when a turnover question gives sales and a margin instead of cost of goods sold, convert first. Each wrong choice here uses an easier figure, gross profit, sales, or ending inventory, in place of cost of goods sold and the average.",
+      "followups": [
+        "What if net sales were $1,800,000 instead?",
+        "How would I work back to inventory from days in inventory?",
+        "How much would using beginning inventory change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00875.mcq-explain-choices": 1,
+    "MCQ-FAR-00875.mcq-concept": 1,
+    "MCQ-FAR-00875.mcq-steps": 1
+  }
+}

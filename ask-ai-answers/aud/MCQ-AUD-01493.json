@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01493",
+  "hash": "e24f87e5442d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01493.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"At least one invoice number differs between the system and the extract.\" The record count and the dollar total agree, so a different sum of invoice numbers, a hash total, means an invoice number changed.\n\n**Records are missing from the extract.** Dropped records would lower the record count, and the count agrees with the payables system. The hash total shows that the invoice numbers in the two files are not the same, and the auditor finds out why before drawing any conclusion about completeness.\n\n**The difference of 2,246 is below performance materiality.** This treats the hash total as if it were an amount. A sum of invoice numbers has no meaning as a total, so neither does its difference: 38,452,116 - 38,449,870 = 2,246 is not dollars and is never compared with $400,000 of performance materiality. Any difference shows the data changed between the system and the extract.\n\n**At least one invoice number differs.** This is the answer. With the count and the $12.6 million total in agreement, the explanation for different sums of invoice numbers is that at least one invoice number in the extract is not what the system shows. For a duplicate payment test, which often compares invoice numbers, that matters directly: a changed number can hide a duplicate.\n\n**At least one payment amount differs.** A changed amount would move the dollar total, which agrees. And a sum of invoice numbers ignores amounts entirely, so an amount change could not cause this difference.\n\nNext, the auditor compares the two files record by record to find the changed invoice number, and learns why it changed before relying on the extract.",
+      "followups": [
+        "Which other fields work well for a hash total?",
+        "How do an entity's batch controls use hash totals?",
+        "What if the record count had also differed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01493.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests hash totals: a control total that catches changed fields that record counts and dollar totals miss.\n\nIn plain English, a record count tells you whether records were dropped or added, and a dollar total tells you whether amounts changed. But someone could change a field that is not an amount, such as a vendor number or an invoice number, and both checks would still agree. A hash total closes that gap.\n\nThe rule: a hash total is the sum of a field that has no meaning as a total, such as vendor numbers, customer numbers, or invoice numbers, computed both on the source data and on the extract. The sum itself means nothing, but if any value in the field changes, is dropped, or is added, the two hash totals no longer agree. Auditors use hash totals the way the entity's own batch controls do, as a quick check that a file arrived intact. A difference means the data changed somewhere between the system and the extract, and the auditor finds out why before relying on it.\n\nApplied to Sloth Security: the record count and the $12.6 million total agree, but the sum of invoice numbers is 38,452,116 in the extract and 38,449,870 in the payables system. So at least one invoice number differs. Because the sum has no meaning as an amount, comparing its difference with materiality is beside the point. The auditor compares the files record by record to find the change.\n\nSee [Hash Totals](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#hash-totals) for the chapter's vendor number example.",
+      "followups": [
+        "Why can't a record count detect a changed vendor number?",
+        "Would a count of distinct vendors catch the same change?",
+        "How do I find the changed record once the totals differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01493.mcq-explain-choices": 1,
+    "MCQ-AUD-01493.mcq-concept": 1
+  }
+}

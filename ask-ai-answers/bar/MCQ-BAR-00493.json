@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00493",
+  "hash": "f4ef31034d57",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00493.mcq-explain-choices.v3",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. Year 1 amortization of $480,000 leaves unamortized cost of $720,000. Net realizable value is $600,000 - $60,000 - $240,000 = $300,000, and the excess of cost over NRV is written off, so the software is carried at $300,000.\n\n**$300,000.** This is the answer. Year 1 amortization uses the latest revenue estimate, so the revenue-based amount is $1,200,000 × $400,000 ÷ ($400,000 + $600,000) = $1,200,000 × 40% = $480,000. That exceeds the straight-line $1,200,000 ÷ 5 = $240,000, so amortization is $480,000, leaving $720,000. NRV is $300,000, so Polar writes off $720,000 - $300,000 = $420,000, and $300,000 becomes the new cost basis.\n\n**$540,000.** This subtracts only the $60,000 of selling and distribution costs: $600,000 - $60,000. The NRV test subtracts all estimated future costs of completing and disposing of the product, and the chapter's definition expressly includes maintenance and customer support, so the $240,000 comes off too.\n\n**$600,000.** This compares the unamortized cost with gross future revenue. NRV is a net figure: future revenue less the future costs of completing and disposing of the product. Using gross revenue overstates what the product will recover.\n\n**$720,000.** This records Year 1 amortization but stops there. The NRV test is required at each balance sheet date, not only when amortization is booked, and here the $720,000 exceeds NRV by $420,000.\n\nAmortizing with the original $3,000,000 estimate would give a revenue-based amount of only $1,200,000 × $400,000 ÷ $3,000,000 = $160,000, below the $240,000 straight-line floor, and leave $960,000. The write-down would be larger, but the carrying amount would be the same $300,000, because NRV caps it either way.\n\nThe two Year 1 entries:\n\n```journal\nDec 31, Year 1\nDr. Amortization Expense[x] 480,000\nCr. Accumulated Amortization (Software)[ca] 480,000\n```\n\n```journal\nDec 31, Year 1\nDr. Loss on Software Write-Down[lo] 420,000\nCr. Capitalized Software Costs[a] 420,000\n```",
+      "followups": [
+        "Can Polar write the software back up if sales recover?",
+        "What if net realizable value had been $500,000?",
+        "Where is the write-down reported in the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00493.mcq-concept.v3",
+      "preset": "mcq-concept",
+      "text": "This question tests the net realizable value test for capitalized costs of software to be sold, after a cut in the revenue estimate.\n\nThe idea: capitalized software costs are worth keeping on the balance sheet only to the extent the product will earn them back. When a competitor's better product cuts expected sales, two things happen. Amortization speeds up, because the year's revenue is now a larger share of all the revenue the product will bring in. And the cost left after amortization may still be more than the product can recover, in which case the excess has to go.\n\nThe rules:\n\n1. Each year's amortization is the greater of the revenue-based amount and the straight-line amount, both applied to the unamortized cost at the start of the year. The revenue-based ratio is current gross revenue divided by current plus anticipated future gross revenue, under the latest estimate.\n2. At each balance sheet date, compare the unamortized cost with net realizable value: estimated future gross revenue minus the estimated future costs of completing and disposing of the product, including maintenance and customer support. Any excess is written off.\n3. The reduced amount becomes the new cost basis and is not written back up later.\n\n| Step | Polar's Year 1 |\n|---|--:|\n| Capitalized cost | $1,200,000 |\n| Less amortization, greater of $480,000 (revenue-based, 40%) and $240,000 (straight-line) | (480,000) |\n| Unamortized cost | $720,000 |\n| NRV: $600,000 revenue - $60,000 selling and distribution - $240,000 maintenance and support | $300,000 |\n| Write-down, $720,000 - $300,000 | $420,000 |\n| Carrying amount | $300,000 |\n\nA lower revenue estimate does not by itself mean impairment. Here the product's remaining revenue covers its remaining costs with only $300,000 to spare, far less than the $720,000 of cost left after amortization. See [Impairment: The Net Realizable Value Test](/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-the-net-realizable-value-test).",
+      "followups": [
+        "How does internal-use software impairment differ from this test?",
+        "Does a lower revenue estimate always mean an impairment?",
+        "How is Year 2 amortization figured after the write-down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00493.mcq-steps.v3",
+      "preset": "mcq-steps",
+      "text": "1. **Find the revenue-based ratio under the latest estimate.** $400,000 ÷ ($400,000 + $600,000) = 40%.\n2. **Compute the revenue-based amortization.** $1,200,000 × 40% = $480,000.\n3. **Compute the straight-line amortization.** $1,200,000 ÷ 5 years = $240,000.\n4. **Take the greater.** Year 1 amortization is $480,000, leaving unamortized cost of $1,200,000 - $480,000 = $720,000.\n5. **Compute net realizable value.** $600,000 of future revenue - $60,000 to sell and distribute - $240,000 for maintenance and customer support = $300,000.\n6. **Compare.** $720,000 exceeds $300,000, so Polar writes off $720,000 - $300,000 = $420,000.\n7. **Report the new basis.** The carrying amount is $300,000, and it will not be written back up later.\n\nThe answer is $300,000.\n\nOn the exam, run the NRV test every time a stem gives you future revenue and future costs at a balance sheet date, and subtract every future cost it lists, including maintenance and support. When NRV is below the cost left after amortization, the carrying amount is NRV, however the amortization came out.",
+      "followups": [
+        "What entries record the amortization and the write-down?",
+        "What if the maintenance costs had been $20,000?",
+        "Why does the straight-line amount act as a floor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00493.mcq-explain-choices": 3,
+    "MCQ-BAR-00493.mcq-concept": 3,
+    "MCQ-BAR-00493.mcq-steps": 3
+  }
+}

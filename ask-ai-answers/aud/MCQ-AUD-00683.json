@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00683",
+  "hash": "716c96dec8a2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00683.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a company whose only revenue is rent from a single leased building. Under AU-C 240 and AS 2401, the auditor presumes risks of material misstatement due to fraud in revenue recognition. The presumption can be overcome only in limited cases, such as an entity with a single, simple type of revenue like rent from one property, and the auditor must document the reasons.\n\n**A software company with multiyear licenses and bundled support.** Bundled licenses and support require judgments about separate obligations and the timing of revenue, which create room to shift revenue between periods. The presumption stands.\n\n**A manufacturer selling to distributors with broad rights of return.** Rights of return, including those granted in side agreements the contract does not show, are a common way to inflate revenue. The presumption stands.\n\n**A company whose only revenue is rent from a single building.** This is the answer. One type of revenue, one property, and terms fixed by a lease leave little room for manipulation, so the auditor may conclude the presumption is overcome, documenting why.\n\n**A retailer whose sales rose sharply in the last week of the year.** A year-end spike is a warning sign of exactly the fraud the presumption addresses. It calls for more work, such as cutoff tests and a look at January returns, not less.",
+      "followups": [
+        "What must the auditor document when overcoming the presumption?",
+        "What procedures respond to the revenue fraud presumption?",
+        "How do side agreements create a revenue fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00683.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Revenue is usually the largest number on the income statement and the one management is most tempted to inflate. So auditing standards build the risk in from the start: under AU-C 240 (AICPA) and AS 2401 (PCAOB), the auditor presumes that there are risks of material misstatement due to fraud in revenue recognition, and identifies which types of revenue, transactions, or assertions give rise to them.\n\nCommon schemes include fictitious sales, revenue recognized before control transfers, bill-and-hold arrangements that do not meet the criteria, and side agreements that give customers rights of return. The presumption can be overcome, for example when an entity has a single, simple type of revenue such as rent from one property, but the auditor must document the reasons.\n\n| Feature | Effect on the presumption |\n|---|---|\n| Judgment about obligations and timing, such as bundled licenses and support | Keeps it |\n| Rights of return, stated or in side agreements | Keeps it |\n| A revenue spike at year-end | Keeps it, and points to where to look |\n| One simple revenue stream, such as rent from one building | May overcome it, with the reasons documented |\n\nOf the four entities, only the company whose sole revenue is rent from one leased building has revenue simple enough to overcome the presumption. The others show the features the presumption exists for. See [Revenue Is a Presumed Fraud Risk](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#revenue-is-a-presumed-fraud-risk).",
+      "followups": [
+        "Which analytical procedures help with revenue fraud risk?",
+        "Why is a January wave of returns a warning sign?",
+        "Does the presumption apply to issuers and nonissuers alike?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00683.mcq-explain-choices": 1,
+    "MCQ-AUD-00683.mcq-concept": 1,
+    "MCQ-AUD-00683.mcq-remember": 1
+  }
+}

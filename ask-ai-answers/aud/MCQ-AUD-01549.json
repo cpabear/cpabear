@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01549",
+  "hash": "33dfd99e45a4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01549.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the assessed risk of material misstatement for inventory rises. Even when the internal audit function meets every condition in AU-C 610, the external auditor does more of the work directly as risk rises.\n\n**Two more CIAs on staff.** Higher competence lets the external auditor use more of the function's work, not less. Lower competence is what calls for more direct work.\n\n**Gives up its last operating duty.** Fewer operating duties strengthen the support for objectivity, and stronger objectivity points toward using more of internal audit's work.\n\n**Assessed risk for inventory rises.** This is the answer. The higher the assessed risk of material misstatement, the more of the work the external auditor performs itself, so Honeycomb would use less of internal audit's tests on inventory.\n\n**More routine, less judgment.** Work that involves little judgment is where the external auditor can lean most on internal audit. It is more judgment, not less, that calls for more direct work.\n\n| Factor | Points toward more direct work when |\n|---|---|\n| Judgment involved | It is greater |\n| Assessed risk of material misstatement | It is higher |\n| Support for objectivity | It is weaker |\n| Competence | It is lower |\n\nThree of the four changes move a factor in the direction that allows more use. Only the rise in risk moves the other way. The age of the inventory system is not one of the factors.",
+      "followups": [
+        "Does Honeycomb reperform any of internal audit's work?",
+        "Who makes the significant judgments when internal audit helps?",
+        "What must the documentation show about the work used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01549.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between whether the external auditor can use the internal audit function's work and how much of it to use.\n\nThe conditions in AU-C 610 (objectivity, competence, and a systematic and disciplined approach) are a threshold. Once a function clears it, the auditor still decides the extent of use, and even a strong function cannot take over the external auditor's judgments.\n\nThe rule: the external auditor makes all significant judgments and does more of the work directly when:\n\n- the work involves more judgment,\n- the assessed risk of material misstatement is higher,\n- the function's objectivity is less strongly supported, or\n- its competence is lower.\n\nBefore using the work, the auditor also performs procedures on it, including reperforming some of it, and documents its evaluation of the function, the work used, and those procedures.\n\nApplied to Bear: the function already meets every condition, so the question is only about extent. More CIAs, fewer operating duties, and more routine tests each move a factor toward more use. A rise in the assessed risk for inventory moves the other way, so Honeycomb does more of the inventory work itself.\n\nSee [How Much to Use](/aud/audit-evidence-and-procedures/using-the-work-of-others#how-much-to-use).",
+      "followups": [
+        "How much can internal audit help with an accounting estimate?",
+        "What if objectivity is not adequately supported at all?",
+        "Can internal audit's routine tests be used with little reperformance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01549.mcq-explain-choices": 1,
+    "MCQ-AUD-01549.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00509",
+  "hash": "f6c199f4cd7b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00509.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is operating deviation; design deficiency. The training requirement is suitable but was not followed for 9 employees, and the program has no way at all to test whether employees recognize phishing.\n\n**Design deficiency; design deficiency.** The first half is wrong. Kodiak's annual training requirement is suitably designed: if every employee completed it, the requirement would do its job. The 9 employees who skipped it failed to follow the rule; the rule itself is not the problem.\n\n**Design deficiency; operating deviation.** This reverses the two. A requirement that some employees skipped is a failure in operation, and a program with no means of testing employees has a gap in its design.\n\n**Operating deviation; operating deviation.** The first half is right, but the second is not. There is no simulation control that could have failed to operate. When a needed element is missing altogether, there is nothing to deviate from, and the problem is design.\n\n**Operating deviation; design deficiency.** This is the answer. The 9 of 60 sampled employees who missed the Year 2 training, 15% of the sample, are operating deviations from a suitable design. No amount of faithful training, though, tells Kodiak whether employees can actually spot a phishing email. A program without simulations or another test cannot measure behavior, and that missing element is a design weakness the auditor evaluates along with the deviations.",
+      "followups": [
+        "What does the auditor do after finding the 9 deviations?",
+        "Would a 1-in-60 deviation rate change the classification?",
+        "Could interviews replace phishing simulations as the test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00509.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between an operating deviation and a design deficiency, applied to a security awareness program.\n\nThe idea: some problems come from people not doing what the program requires; others come from the program itself, which would fall short even if everyone did everything it asks. The first kind is fixed by getting people to follow the rule. The second needs a change to the program.\n\nThe rule: a **design deficiency** exists when a needed control is missing or would not meet its objective even if performed perfectly. An **operating deviation** exists when a suitably designed control was not performed as designed during the period.\n\nThe test to apply to each finding is: would the program work if everyone did what it requires?\n\n| Finding | Would it work if followed? | Classification |\n|---|---|---|\n| 9 of 60 sampled employees skipped the required annual training | Yes: the requirement is suitable, but it was not followed | Operating deviation |\n| No phishing simulations and no other test of employees | No: faithful training still never shows whether employees can spot phishing | Design deficiency |\n\nThe chapter's Bear Co. example has the same pattern: 15% of employees missed the training cycle, an operating deviation from the entity's own requirement, and the absence of phishing simulations is a weakness in design. Kodiak's 9 of 60 is also 15%. See [Common Deficiencies](/isc/security/security-testing#common-deficiencies).\n\nSo the answer is operating deviation; design deficiency.",
+      "followups": [
+        "Which common criteria series covers security awareness training?",
+        "How would the CPA check the training population is complete?",
+        "What would fix the design deficiency here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00509.mcq-explain-choices": 1,
+    "MCQ-ISC-00509.mcq-concept": 1,
+    "MCQ-ISC-00509.mcq-remember": 1
+  }
+}

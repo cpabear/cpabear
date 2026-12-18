@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00414",
+  "hash": "3fd2bccf8bf7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00414.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. A loss suspended under §704(d) is treated as a loss of 2027, so it goes through the 2027 schedule in the usual order: increases, including the rise in Pat's share of liabilities, then the distribution, then the loss.\n\n**$7,000.** This leaves out the $8,000 increase in Pat's share of liabilities: $10,000 + $1,000 - $4,000 = $7,000. An increase in a partner's share of liabilities is treated as a contribution of money, so it increases outside basis.\n\n**$15,000.** This is the answer. Increases: $10,000 of income + $1,000 of tax-exempt interest + $38,000 - $30,000 = $8,000 increase in liabilities, for $19,000. The $4,000 distribution reduces basis to $15,000. The carried loss uses that $15,000, and $24,000 - $15,000 = $9,000 carries to 2028.\n\n**$19,000.** This applies the carried loss before the distribution. Because the suspended loss is treated as a loss of 2027, it comes after the year's distributions, just as a current loss would.\n\n**$24,000.** This releases the whole carryforward. A suspended loss is deductible only to the extent Pat has basis for it in the year it is carried to, here $15,000.\n\nThe $15,000 that clears the basis limit still faces the at-risk and passive activity limits. Pat also reports the $10,000 of ordinary income for 2027.",
+      "followups": [
+        "Why does the carried loss come after the distribution?",
+        "What if Pat's share of liabilities fell to $25,000?",
+        "How does tax-exempt interest affect the carryforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00414.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a loss suspended under the partner's basis limit comes back in a later year.\n\nA loss suspended under §704(d) does not expire. It is treated as a loss of the next year, so it goes through that year's basis schedule in the usual order, after the year's income and distributions. It is allowed only to the extent the partner has basis left at that point.\n\nThe partner's order is increases first, then distributions, then nondeductible expenses and losses. Increases include the partner's share of income, tax-exempt income, and any increase in her share of partnership liabilities, which counts as a contribution of money.\n\n| Pat's 2027 outside basis | Amount |\n|---|---:|\n| Beginning | $0 |\n| Ordinary business income | 10,000 |\n| Tax-exempt interest | 1,000 |\n| Increase in share of liabilities ($38,000 - $30,000) | 8,000 |\n| Distribution | (4,000) |\n| Basis available for the carried loss | $15,000 |\n\nThe $24,000 carryforward can use $15,000, and $9,000 carries to 2028. Pat's basis ends at zero.\n\nThe point a reviewer checks is that the carryforward sits under the limit that suspended it and comes back in the right place in the order. Placing it ahead of the distribution would overstate the deduction and hide a gain on the distribution. See [Suspended Losses in Later Years](/tcp/entity-tax-compliance/how-to-review-basis-schedules#suspended-losses-in-later-years).",
+      "followups": [
+        "What if Kodiak had allocated Pat a 2027 loss too?",
+        "Where does item K1 show Pat's liability increase?",
+        "Does an S corporation carryforward work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00414.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $0.\n2. **Add the increases.** Ordinary income $10,000, tax-exempt interest $1,000, and the increase in her share of liabilities, $38,000 - $30,000 = $8,000: $10,000 + $1,000 + $8,000 = $19,000.\n3. **Subtract the distribution.** $19,000 - $4,000 = $15,000. No gain, since basis covers it.\n4. **Apply the carried loss.** It is treated as a 2027 loss: $15,000 of the $24,000 is allowed.\n5. **Carry the rest.** $24,000 - $15,000 = $9,000 to 2028. Basis ends at zero.\n\nAnswer: $15,000.\n\nOn the exam, read item K1's beginning and ending shares of liabilities and put the change on the schedule. A rise is a contribution, and a fall is a distribution.",
+      "followups": [
+        "What if the distribution were $20,000?",
+        "What if Pat's share of liabilities had not changed?",
+        "Is the $15,000 deduction subject to the passive rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00414.mcq-explain-choices": 2,
+    "MCQ-TCP-00414.mcq-concept": 2,
+    "MCQ-TCP-00414.mcq-steps": 2
+  }
+}

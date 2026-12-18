@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00620",
+  "hash": "a0354947796b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00620.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. The amount realized is $900,000 - $50,000 = $850,000, the adjusted basis is $250,000 + $60,000 = $310,000, and the gain is $850,000 - $310,000 = $540,000. Ron and Sue exclude $500,000 on their joint return, leaving $40,000 of taxable gain.\n\n**$40,000.** This is the answer, reported as long-term capital gain on Form 8949 and Schedule D.\n\n**$90,000.** This leaves out the selling expenses: $900,000 - $310,000 = $590,000, less $500,000. Commissions and closing costs reduce the amount realized, so the gross proceeds on Form 1099-S are not the amount realized.\n\n**$100,000.** This leaves the kitchen out of basis: $850,000 - $250,000 = $600,000, less $500,000. The cost of an improvement is added to the home's basis.\n\n**$290,000.** This uses the $250,000 exclusion for a single filer: $540,000 - $250,000. On a joint return where both spouses meet the use test, the exclusion is $500,000.\n\nThey have owned and lived in the home since 2014, far more than 2 of the 5 years before the sale, and neither has excluded gain on another home, so the full $500,000 applies. And because they received a Form 1099-S, the sale belongs on the return in any case.",
+      "followups": [
+        "What if Ron and Sue had sold at a loss?",
+        "Does a new roof also add to basis?",
+        "Must they report the sale if all the gain is excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00620.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a reviewer works out the gain on a home sale reported on Form 1099-S. The form shows only the gross proceeds, so the reviewer builds the gain from the closing statement and the taxpayer's records:\n\n| Step | Ron and Sue |\n|---|---:|\n| Gross proceeds (Form 1099-S) | $900,000 |\n| Less selling expenses (commissions and seller's closing costs) | (50,000) |\n| Amount realized | $850,000 |\n| Less adjusted basis: purchase price $250,000 + kitchen $60,000 | (310,000) |\n| Gain | $540,000 |\n| Less exclusion on a joint return | (500,000) |\n| Taxable gain | $40,000 |\n\nThe exclusion is up to $250,000, or $500,000 on a joint return, for gain on a principal residence the taxpayer owned and lived in as a main home for at least 2 of the 5 years before the sale, if the exclusion has not been used in the past 2 years. Ron and Sue have lived there since 2014, and neither has excluded gain on another home, so they get the full $500,000.\n\nGain above the exclusion is long-term capital gain if the home was owned more than a year, so the $40,000 goes on Form 8949 and Schedule D. The draft left the sale off entirely, which is wrong twice over: there is taxable gain, and a taxpayer who received a Form 1099-S reports the sale even when all of the gain is excluded. See [Home Sales on Form 1099-S](/reg/taxation-of-individuals/how-to-review-form-1040#home-sales-on-form-1099-s).",
+      "followups": [
+        "Is a loss on a personal residence deductible?",
+        "Which closing costs add to basis instead?",
+        "Why report a sale whose gain is fully excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00620.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount realized.** Gross proceeds $900,000 - commissions and closing costs $50,000 = $850,000.\n2. **Find the adjusted basis.** Purchase price $250,000 + kitchen $60,000 = $310,000.\n3. **Compute the gain.** $850,000 - $310,000 = $540,000.\n4. **Test for the exclusion.** Owned and used as a main home since 2014, more than 2 of the last 5 years; no exclusion used in the past 2 years; joint return: up to $500,000.\n5. **Subtract the exclusion.** $540,000 - $500,000 = $40,000.\n6. **Classify and report.** Owned more than a year, so long-term capital gain, on Form 8949 and Schedule D.\n\nOn the exam, the Form 1099-S amount is not the amount realized when selling expenses are given. Subtract them first, and add every improvement to basis.",
+      "followups": [
+        "What if the kitchen had cost $100,000?",
+        "What if the home had sold for $800,000?",
+        "Where does the $40,000 go on the return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00620.mcq-explain-choices": 1,
+    "MCQ-REG-00620.mcq-concept": 1,
+    "MCQ-REG-00620.mcq-steps": 1
+  }
+}

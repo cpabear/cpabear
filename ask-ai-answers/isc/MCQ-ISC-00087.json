@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00087",
+  "hash": "cba4336a2571",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00087.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is inadequate segregation of duties. Kodiak's process authorizes, tests, and documents each change, but the programmer who wrote a change is also the one who copies it into production.\n\n**Inadequate authorization of changes.** The IT manager approves every change before it reaches production, so authorization is in place. The weakness is in who moves the change, not in whether it was approved.\n\n**Inadequate segregation of duties.** This is the answer. A controlled process separates writing a change from approving it and from moving it into production. Because programmers promote their own changes, they must have access to production. Nothing then stops a programmer from promoting code other than the version QA tested and the manager approved, or from changing production directly with no ticket at all. The fix is to remove programmers' access to production and have a release manager or operations team, independent of the programmers, promote approved changes.\n\n**Inadequate testing of changes.** Every change is tested by an independent quality assurance team in staging, the environment meant to mirror production. Testing is sound; the risk is that what reaches production may not be what was tested.\n\n**Inadequate change documentation.** Each ticket records the request, the approvals, and the test results, so the change is documented.\n\nThe stem lists three strengths on purpose. Read it for the one step that is missing a separate person: here, the move into production.",
+      "followups": [
+        "Who should promote changes into production at Kodiak?",
+        "Why should developers have no direct access to production?",
+        "How would an auditor test who can reach production?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00087.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests segregation of duties in change management, and how it shows up in the separation of environments.\n\nThe idea in plain English: if the person who writes a change can also put it into production, every other control can be stepped around. The approval and the testing apply to the version in the ticket, but the programmer controls what actually lands in production.\n\nThe rule: changes move from development to staging to production, and promotion into production is performed by someone other than the developer. Each environment has its own people:\n\n| Environment | Who has access |\n|---|---|\n| Development | Developers |\n| Staging (test or QA) | Testers and QA staff |\n| Production | End users and authorized operations staff; developers have no direct access |\n\nThe chapter's exam tip: if a scenario says developers have direct access to production, that is a segregation of duties deficiency, and the fix is to remove that access and have a separate person or team promote approved changes.\n\nApplied to Kodiak, the process looks complete. There is a ticket with the request, approvals, and test results; QA tests in staging; the IT manager approves. But the programmer who wrote each change copies it into production, which means programmers can reach production. A programmer could deploy an untested version, slip in an extra change, or edit production directly. Authorization, testing, and documentation are all present, so the weakness is inadequate segregation of duties. See [Environments](/isc/information-systems/change-management#environments).",
+      "followups": [
+        "What if Kodiak has only two IT employees?",
+        "Does a release manager need access to development?",
+        "How would a CI/CD pipeline handle promotion instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00087.mcq-explain-choices": 1,
+    "MCQ-ISC-00087.mcq-concept": 1,
+    "MCQ-ISC-00087.mcq-remember": 1
+  }
+}

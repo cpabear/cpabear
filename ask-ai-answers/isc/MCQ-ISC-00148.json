@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00148",
+  "hash": "e929c3bbbfe6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00148.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is read access only to a view that selects the fields the clerks need. A view is a saved query that users can read as though it were a table, and a user can be given the right to read a view without any right to read the table underneath. Only that design puts pay rates and SSNs out of the clerks' reach.\n\n**Read access to Employees, with reports that leave out pay and SSNs.** Reports control what is printed, not what can be read. With read access to the table, a clerk can query every field directly and see pay rates and SSNs.\n\n**Read access to Employees, with pay and SSNs marked confidential in the dictionary.** The data dictionary records each field's meaning and can record its sensitivity, but it enforces nothing. A label in the dictionary does not stop a query.\n\n**Read access to every field, with the right to change Employees removed.** Taking away the right to change data protects the table's integrity: the clerks cannot alter pay rates. It does nothing for confidentiality, which is the requirement here. They could still read every field.\n\n**Read access only to a view that selects the fields the clerks need.** This is the answer. A view of Employees that selects only the name, department, and hire date gives the clerks what they need and nothing more. They have no right to the base table, so the other fields are out of reach. And because a view stores no data and reads the base table each time, it is always current.\n\nA copy of the three fields in a separate table would also hide the sensitive fields, but it would go stale and add a second set of data to control, which is why the view is the better design.",
+      "followups": [
+        "Does a view store its own copy of the data?",
+        "Why should changes to a view go through change management?",
+        "What should an auditor check when a report reads a view?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00148.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests one of the two jobs a view does: restricting access.\n\nA view is a saved query that users and programs can read as though it were a table. It stores no data of its own: each time someone reads it, the database runs the query against the base tables underneath, so it always shows their current contents.\n\nAccess rights can be granted on the view itself. A user can be given the right to read a view without any right to read its base tables, and then sees only the rows and fields the view's query selects. The chapter's example is this exact case: a clerk who needs employees' names and departments can read them through a view that leaves out pay rates and Social Security numbers.\n\nHere, Panda would define a view of Employees that selects the name, department, and hire date, and grant the HR clerks read access to the view only. The other designs leave the sensitive fields readable:\n\n| Design | What it controls | Pay and SSNs readable? |\n|---|---|---|\n| Reports that omit the fields | What is printed | Yes |\n| Dictionary labels | Documentation | Yes |\n| No right to change the table | Integrity | Yes |\n| Read access to a view only | What can be read | No |\n\nSo the access that best applies the rule is read access only to a view that selects the fields the clerks need. See [Views](/isc/data-management/relational-databases#views).",
+      "followups": [
+        "What is the other job a view does for auditors?",
+        "Why not copy the three fields into a new table?",
+        "Can a view leave out rows as well as fields?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00148.mcq-explain-choices": 1,
+    "MCQ-ISC-00148.mcq-concept": 1,
+    "MCQ-ISC-00148.mcq-remember": 1
+  }
+}

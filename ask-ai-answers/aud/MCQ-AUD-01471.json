@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01471",
+  "hash": "f6656feaf2ed",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01471.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the report supports reliance for sales but not for inventory costing. A SOC 1 report is evidence only for the controls and control objectives it describes, so the user auditor checks whether they address the assertions that matter to the user entity.\n\n**Reliance for both areas.** This reads the unmodified opinion as covering everything the platform does. The opinion is on whether the described controls achieved the stated control objectives, and no objective addresses the inventory cost calculations. A clean opinion cannot give evidence about controls the report never covers.\n\n**Reliance for neither area.** This overreacts to the gap. A missing objective limits the report's use for that area only. The sales controls are described, tested over Polar's full year, and free of deviations, so the report still supports reliance on them, provided the auditor also considers the related complementary user entity controls.\n\n**Reliance for sales but not for inventory costing.** This is the answer. Checking relevance is a step in using any SOC 1 report: do the controls and objectives described address the assertions that matter? They do for sales and do not for inventory costing, so the auditor needs another source of evidence for inventory.\n\n**Obtain a Type 1 report.** A Type 1 report covers the description and design of controls as of a date, with no tests. It cannot show that the inventory costing controls operated, so it cannot support the reliance the auditor planned. Workable alternatives are procedures at the platform, procedures by another auditor, or more substantive procedures, such as recalculating inventory costs from Polar's records.",
+      "followups": [
+        "What must the auditor conclude about the service auditor first?",
+        "What if Polar's records were too thin to test inventory?",
+        "Does the auditor need to test Polar's complementary controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01471.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a user auditor uses a SOC 1 report, and in particular the step of checking relevance. In plain English: a SOC report helps only with what it covers. Before relying on it, the auditor matches what the report tested against what the audit needs.\n\n**The rule.** The user auditor works through a sequence: understand the services; evaluate the service auditor's competence and independence and the standards used; check relevance and timing, meaning whether the controls and control objectives described address the assertions that matter to the user entity and whether the report's date or period suits the audit; evaluate the tests and results; address any gap period; and consider complementary user entity controls. Where no suitable report is available, the auditor obtains evidence another way: procedures at the service organization, procedures by another auditor, or more substantive procedures on the records the user entity keeps.\n\n**Applied here.** Polar's report passes on the service auditor, the period (the full year), and the results (no deviations). On relevance it passes for sales, because its control objectives cover sales processing, and fails for inventory costing, which no objective addresses. So the auditor can rely on the report for sales and turns to other evidence for inventory, such as recalculating costs from Polar's own records.\n\nSee [Using a SOC 1 Report](/aud/internal-control/soc-reports#using-a-soc-1-report).",
+      "followups": [
+        "How does the report's period affect its relevance?",
+        "What should the auditor ask Polar's management about the platform?",
+        "What if the service auditor had found deviations in sales controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01471.mcq-explain-choices": 1,
+    "MCQ-AUD-01471.mcq-concept": 1
+  }
+}

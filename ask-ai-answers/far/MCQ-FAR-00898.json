@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00898",
+  "hash": "2ecf8340ee55",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00898.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $424,000. Revenue is the cash collected, adjusted for the two accounts that separate earning from collecting: $410,000 + $8,000 increase in fees receivable + $6,000 decrease in unearned fees = $424,000.\n\n**$412,000.** This subtracts the $6,000 decrease in unearned fees: $410,000 + $8,000 - $6,000. A decrease means Kodiak earned $6,000 more from advances than it received in new ones, so it adds to revenue.\n\n**$418,000.** This adjusts for fees receivable but ignores unearned fees: $410,000 + $8,000. Advances collected in earlier years and earned in Year 2 are Year 2 revenue, and new advances still unearned at year-end are not.\n\n**$424,000.** This is the answer. Fees receivable rose from $22,000 to $30,000, so Kodiak earned $8,000 more than it collected for work already done. Unearned fees fell from $15,000 to $9,000, so it earned $6,000 more from advances than it received in new ones. $410,000 + $8,000 + $6,000 = $424,000.\n\n**$433,000.** This counts the whole $15,000 of beginning unearned fees as earned but forgets that $9,000 of the year's collections are still unearned at December 31: $410,000 + $8,000 + $15,000. The adjustment for unearned fees is the net change, $15,000 - $9,000 = $6,000.\n\nThe $140,000 of salaries is there to distract. It is an expense and does not affect revenue.",
+      "followups": [
+        "Why does a drop in unearned fees add to revenue?",
+        "What if fees receivable had decreased during the year?",
+        "Would the same method work for salaries expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00898.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how accruals and deferrals separate revenue from cash collected, working backward from the balance sheet accounts.\n\nCash collected during the year is not the same as revenue earned. Two balance sheet accounts hold the difference:\n\n- **Fees receivable** (accrued revenue) holds revenue earned but not yet collected. When it rises, Kodiak earned more than it collected for work done, so revenue is higher than cash.\n- **Unearned fees** (deferred revenue) holds cash collected before it is earned. When it falls, Kodiak earned more from old advances than it took in as new ones, so revenue is again higher than cash. When it rises, the reverse.\n\nSo revenue is cash collected, plus the increase in receivables, plus the decrease in unearned revenue, with the signs flipped when either account moves the other way.\n\n| Item | Amount |\n|---|--:|\n| Cash collected | $410,000 |\n| Increase in fees receivable ($30,000 - $22,000) | 8,000 |\n| Decrease in unearned fees ($15,000 - $9,000) | 6,000 |\n| Fee revenue | $424,000 |\n\nThe salaries are an expense and play no part. See [Summary of Effects](/far/accounting-basics/adjusting-journal-entries#summary-of-effects).",
+      "followups": [
+        "What does a rising unearned fees balance mean?",
+        "What adjusting entry moves unearned fees to revenue?",
+        "How would revenue differ under the cash basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00898.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash collected.** $410,000.\n2. **Adjust for fees receivable.** The balance rose from $22,000 to $30,000, an increase of $8,000. Kodiak earned $8,000 more than it collected for work done: add $8,000.\n3. **Adjust for unearned fees.** The balance fell from $15,000 to $9,000, a decrease of $6,000. Kodiak earned $6,000 more from advances than it received in new ones: add $6,000.\n4. **Total.** $410,000 + $8,000 + $6,000 = $424,000.\n5. **Ignore the salaries.** The $140,000 is an expense and does not affect revenue.\n\nFee revenue for Year 2 is $424,000.\n\nOn the exam, a quick check: receivables move with revenue (an increase adds), while unearned revenue moves against it (a decrease adds).",
+      "followups": [
+        "What if unearned fees had risen to $20,000?",
+        "How would I find cash collected from revenue instead?",
+        "What if beginning unearned fees were $5,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00898.mcq-explain-choices": 1,
+    "MCQ-FAR-00898.mcq-concept": 1,
+    "MCQ-FAR-00898.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00569",
+  "hash": "40df1f44c661",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00569.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,750. Under the short-term lease exception, Kodiak records no ROU asset or lease liability but still recognizes the payments on a straight-line basis over the lease term, free months included.\n\n**$0.** This expenses rent only as it is paid, and Kodiak paid nothing in Year 1. Straight-line recognition spreads the total payments over all 12 months, so October through December bear their share even though they were free.\n\n**$6,750.** This is the answer. Kodiak pays $3,000 for nine months, January through September, Year 2: 9 × $3,000 = $27,000. Spread over the 12-month term, that is $27,000 ÷ 12 = $2,250 a month. Three months fall in Year 1: 3 × $2,250 = $6,750.\n\n**$9,000.** This uses the stated $3,000 monthly rent for three months. The free months mean the lease costs only $27,000 in total, not 12 × $3,000 = $36,000, so the straight-line amount is $2,250 a month.\n\n**$20,250.** This is the expense for the nine months of Year 2: 9 × $2,250. Only October through December fall in Year 1.\n\nBecause nothing was paid in Year 1, the $6,750 of expense is matched by an accrued liability at December 31, Year 1.",
+      "followups": [
+        "How does Kodiak record each payment in Year 2?",
+        "What if Kodiak were reasonably certain to renew for six months?",
+        "Can Kodiak elect the exception for just this copier?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00569.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a short-term lease is expensed. The short-term lease exception removes the balance sheet entries, the ROU asset and the lease liability, but it does not change the straight-line pattern. The lessee still recognizes the lease payments as expense on a straight-line basis over the lease term.\n\nThe exception applies to a lease with a term of 12 months or less at commencement and no purchase option the lessee is reasonably certain to exercise, when the lessee has elected it for that class of asset. Kodiak's copier lease qualifies: 12 months, with no renewal or purchase option, and Kodiak elected the exception for office equipment.\n\nStraight-line means the total payments spread evenly over the term, not the stated monthly rent:\n\n| Item | Amount |\n|---|--:|\n| Total payments (9 × $3,000) | $27,000 |\n| Monthly expense ($27,000 ÷ 12) | $2,250 |\n| Year 1 expense (3 × $2,250) | $6,750 |\n\nKodiak pays nothing in Year 1, so by year-end it has recorded the expense against an accrued liability:\n\n```journal\nDec 31, Year 1\nDr. Lease expense[x] 6,750\nCr. Accrued rent payable[l] 6,750\n```\n\nIn Year 2, each $3,000 payment covers $2,250 of expense and pays down $750 of the accrual, which clears the $6,750 by September. That is why Year 1 expense is $6,750. See [Short-Term Lease Exception](/far/special-topics-and-transactions/lease-accounting#short-term-lease-exception).",
+      "followups": [
+        "Would a 13-month copier lease qualify?",
+        "How would a purchase option change the accounting?",
+        "What is the accrued liability at the end of June, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00569.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the exception applies.** A 12-month term, no renewal or purchase option, and Kodiak elected the exception for office equipment: no ROU asset or liability.\n2. **Total the payments.** Nine payments, January through September, Year 2: 9 × $3,000 = $27,000.\n3. **Spread them straight-line over the term.** $27,000 ÷ 12 months = $2,250 a month.\n4. **Count the months in Year 1.** October, November, and December: 3 months.\n5. **Year 1 expense.** 3 × $2,250 = $6,750.\n\nLease expense for Year 1 is $6,750, with an accrued liability of the same amount because nothing has been paid.\n\nOn the exam, free rent months are part of the lease term. Spread the total payments over every month of the term, free months included.",
+      "followups": [
+        "What is Kodiak's total lease expense for Year 2?",
+        "Is the accrued rent a current liability?",
+        "How would free months work in a lease on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00569.mcq-explain-choices": 1,
+    "MCQ-FAR-00569.mcq-concept": 1,
+    "MCQ-FAR-00569.mcq-steps": 1
+  }
+}

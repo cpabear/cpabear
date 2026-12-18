@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00584",
+  "hash": "8d6b1deabb91",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00584.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $580,000. Kodiak's project, from a business combination, was not amortized until it was completed, and then for one year. The compound, from an asset acquisition, was capitalized because it has an alternative future use and has been amortized for two years.\n\n**$460,000.** This amortizes Kodiak's project from the acquisition date: $600,000 ÷ 5 = $120,000 a year for two years leaves $360,000, plus the compound's $100,000. While the project was in process, it was an indefinite-lived intangible and was not amortized. Amortization began only when the project was completed on January 1, Year 2.\n\n**$480,000.** This expenses the compound and keeps only Kodiak's project at $480,000. In-process R&D bought in an asset acquisition is expensed at once only when it has no alternative future use. This compound can be used in several other research programs, so it is capitalized and amortized.\n\n**$580,000.** This is the answer. Kodiak's project: $600,000 - $120,000 for Year 2 = $480,000. The compound: $200,000 ÷ 4 = $50,000 a year, so $200,000 - $100,000 = $100,000 after two years. Total: $480,000 + $100,000 = $580,000.\n\n**$700,000.** This leaves Kodiak's project at $600,000 after completion, plus the compound's $100,000. When the project is completed, the asset becomes finite-lived and is amortized over its useful life, $120,000 in Year 2.",
+      "followups": [
+        "What if the compound had no alternative future use?",
+        "What if Kodiak's project had been abandoned in Year 2?",
+        "Is the compound's amortization reported as R&D expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00584.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how acquired in-process R&D is treated, which depends on how it was acquired, and how its amortization starts.\n\nThe idea: an unfinished research project bought as part of a whole business is recognized like any other identifiable asset of that business, at fair value. But until the project is finished, nobody knows how long it will produce benefits, so it is not amortized. An unfinished project bought on its own, outside a business combination, follows the ordinary R&D rule: expensed unless it has an alternative future use.\n\n| How IPR&D is acquired | Treatment |\n|---|---|\n| Business combination | Intangible asset at fair value; indefinite-lived until completed (then amortized) or abandoned (then written off) |\n| Asset acquisition, no alternative future use | Expense immediately as R&D |\n| Asset acquisition, with an alternative future use | Capitalize and amortize |\n\nGrizzly's two assets fall in different rows:\n\n| Asset | Year 1 | Year 2 | December 31, Year 2 |\n|---|--:|--:|--:|\n| Kodiak's project, $600,000 | Not amortized | $600,000 ÷ 5 = $120,000 | $480,000 |\n| Compound, $200,000 | $200,000 ÷ 4 = $50,000 | $50,000 | $100,000 |\n| Total | | | $580,000 |\n\nSee [Acquired In-Process R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#acquired-in-process-rd).",
+      "followups": [
+        "Why is in-process R&D from a combination indefinite-lived?",
+        "How is in-process R&D tested for impairment before completion?",
+        "Would Grizzly's later spending on the project be capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00584.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify how each asset was acquired.** Kodiak's project came in a business combination. The compound came in an asset acquisition and has an alternative future use.\n2. **Kodiak's project, Year 1.** Indefinite-lived while in process, so no amortization: $600,000 at the end of Year 1.\n3. **Kodiak's project, Year 2.** Completed January 1, Year 2, with a 5-year life: $600,000 ÷ 5 = $120,000. Carrying amount: $600,000 - $120,000 = $480,000.\n4. **The compound.** Capitalized because of its alternative future use and amortized from January 1, Year 1: $200,000 ÷ 4 = $50,000 a year. After two years: $200,000 - $50,000 × 2 = $100,000.\n5. **Add.** $480,000 + $100,000 = $580,000.\n\nThe answer is $580,000.\n\nOn the exam, start an amortization clock for each intangible only when it becomes finite-lived. For in-process R&D from a business combination, that is the completion date, not the acquisition date.",
+      "followups": [
+        "What if the project were completed on July 1, Year 2?",
+        "What journal entry records Year 2 amortization on Kodiak's project?",
+        "What if the compound's useful life were 5 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00584.mcq-explain-choices": 1,
+    "MCQ-BAR-00584.mcq-concept": 1,
+    "MCQ-BAR-00584.mcq-steps": 1
+  }
+}

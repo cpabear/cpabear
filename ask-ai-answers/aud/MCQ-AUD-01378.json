@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01378",
+  "hash": "68075fe3f930",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01378.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is assigning more experienced staff and increasing supervision. A financial statement level risk is pervasive, so it calls for overall responses that change how the whole audit is conducted, not procedures aimed at one assertion.\n\n**Testing sales cutoff.** Cutoff testing is a further audit procedure aimed at one assertion, the cutoff of sales. Pressure to show results might well create a risk that year-end sales are recorded early, and cutoff tests could respond to it, but they are not an overall response.\n\n**Assigning more experienced staff and increasing supervision.** These are overall responses. They change who does the work and how closely it is reviewed across every area of the audit, which suits a risk that could affect many assertions at once. Emphasizing professional skepticism and building unpredictability into the procedures are others.\n\n**Testing the controls over purchase orders.** A test of controls is a further audit procedure aimed at the assertions those controls address. It does nothing about a risk that pervades the statements.\n\n**Reducing the planned work.** This reads \"not tied to one account\" as \"no response needed.\" A pervasive risk is more serious, not less, because it could affect many assertions at once. It calls for more care across the audit.\n\n| Level | Example | Response |\n|---|---|---|\n| Financial statement | Going concern problems, pressure on management | Overall responses |\n| Assertion | Cutoff of year-end sales | Further audit procedures |\n\nThe three warehouses do not bear on the answer.",
+      "followups": [
+        "How does a weak control environment change timing?",
+        "Is doubt about management's integrity a financial statement level risk?",
+        "What makes an account a significant account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01378.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between risks at the financial statement level and risks at the assertion level, and how the auditor responds to each.\n\nIn plain English, some risks sit in one spot, and some hang over everything. A risk in the valuation of inventory is about one account. Going concern trouble and a management team under heavy pressure could show up anywhere in the statements.\n\nThe rule: financial statement level risks are pervasive, affecting many assertions at once. Examples are a weak control environment, doubts about management's integrity, and going concern problems. They call for overall responses, such as emphasizing professional skepticism, assigning more experienced staff, increasing supervision, and building unpredictability into the procedures. Assertion level risks relate to specific classes of transactions, account balances, and disclosures, and call for further audit procedures aimed at those assertions.\n\nApplied to Bear: a breached covenant, a lender that may demand repayment, and pressure to show better results add up to going concern problems and pressure on management, which the auditor has concluded is a financial statement level risk. The response must work across the audit, so more experienced staff and more supervision fit. Testing sales cutoff and testing purchase controls are further audit procedures for particular assertions. They may still be needed for assertion-level risks, but they do not answer a pervasive risk, and doing less work answers nothing.\n\nThe chapter's section on [Financial Statement Level and Assertion Level](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#financial-statement-level-and-assertion-level) gives the examples and the responses.",
+      "followups": [
+        "What overall responses suit a weak control environment?",
+        "When does an assertion become a relevant assertion?",
+        "When could a risk make the statements unauditable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01378.mcq-explain-choices": 1,
+    "MCQ-AUD-01378.mcq-concept": 1
+  }
+}

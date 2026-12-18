@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00080",
+  "hash": "5e448a34858e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00080.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27,000. The gift is deductible at its $36,000 value, but a gift of appreciated long-term stock to a public charity is limited to 30% of AGI each year.\n\n**$12,000.** This limits the deduction to basis, the rule for property held one year or less. Shiloh held the shares six years, so the deduction starts from their $36,000 value.\n\n**$18,000.** This applies a 20%-of-AGI limit, 20% × $90,000, the limit for gifts of capital gain property to most private foundations. A donor-advised fund's sponsor is a public charity, so the 30% limit applies.\n\n**$27,000.** This is the answer. The limit is 30% × $90,000 = $27,000, so $27,000 is deductible for 2026, and the other $36,000 - $27,000 = $9,000 carries forward for up to five years.\n\n**$36,000.** This deducts the full value and ignores the percentage-of-AGI limit. A gift of appreciated long-term stock to a public charity is deductible only up to 30% of AGI in any year.\n\nWhatever the year of the deduction, Shiloh never pays tax on the $36,000 - $12,000 = $24,000 of appreciation.",
+      "followups": [
+        "How is the $9,000 carryforward used later?",
+        "What if Shiloh had held the shares ten months?",
+        "Would giving $27,000 of stock avoid the carryforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00080.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the deduction for appreciated long-term stock given to a public charity, which the chapter calls usually the best property to give. Two rules set the amount:\n\n1. **Value.** Stock held more than a year is deductible at fair market value, and the appreciation is never taxed. Stock held a year or less is deductible only at basis.\n2. **Limit.** The deduction for this kind of gift to a public charity is capped at **30% of AGI** each year, with any excess carried forward for five years.\n\nA donor-advised fund's sponsor is a public charity, so a gift to a DAF follows the same rules: the whole contribution counts when made, subject to the 30% limit.\n\n| Shiloh's gift | Amount |\n|---|---:|\n| Value of the shares (held six years) | $36,000 |\n| Limit: 30% × $90,000 | $27,000 |\n| Deduction for 2026 | $27,000 |\n| Carryforward | $9,000 |\n\nShiloh deducts $27,000 now and the remaining $9,000 in later years, and never pays tax on the $24,000 gain. For a gift that is large next to AGI, the limit is worth checking before December: the deduction may spread over several years, which matters if the client was counting on all of it this year. See [Deductions: Itemize or Take the Standard Deduction](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deductions-itemize-or-take-the-standard-deduction).",
+      "followups": [
+        "Why does a DAF get the public charity limit?",
+        "Can Shiloh buy the shares back after giving them?",
+        "What if the fund were a private foundation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00080.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the holding period.** Six years, so the shares are long-term capital gain property, deductible at their $36,000 value rather than their $12,000 basis.\n2. **Identify the recipient.** A donor-advised fund's sponsor is a public charity, so the limit for long-term capital gain property is 30% of AGI.\n3. **Compute the limit.** 30% × $90,000 = $27,000.\n4. **Apply it.** The $36,000 gift exceeds the limit, so the 2026 deduction is $27,000.\n5. **Carry the rest forward.** $36,000 - $27,000 = $9,000, usable for up to five years.\n\nAnswer: $27,000.\n\nOn the exam, after valuing a property gift, check the percentage-of-AGI limit before settling on the deduction. A gift that is large next to AGI usually leaves a carryforward.",
+      "followups": [
+        "What if Shiloh's AGI were $150,000?",
+        "When does the carryforward run out?",
+        "What if Shiloh gave the shares directly to a church?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00080.mcq-explain-choices": 1,
+    "MCQ-TCP-00080.mcq-concept": 1,
+    "MCQ-TCP-00080.mcq-steps": 1
+  }
+}

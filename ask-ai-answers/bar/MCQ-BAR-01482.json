@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01482",
+  "hash": "582491a007eb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01482.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $76,000. ASC 350-40 amortizes each module from the date it is ready for its intended use, unless it depends entirely on another module, in which case it waits until both are ready.\n\n**$36,000.** This treats the system as a single asset and amortizes all $720,000 from October 1, when the last module was ready: $720,000 ÷ 5 × 3/12. The payroll module works on its own and was ready on February 1, so it is amortized from then.\n\n**$67,000.** This amortizes payroll ($55,000) and time tracking ($12,000) but leaves out the benefits module, as if a dependent module waited for the whole system to be placed in service on January 1, Year 2. A dependent module starts once it and the modules it depends on are all ready, here October 1.\n\n**$76,000.** This is the answer. Payroll: $300,000 ÷ 5 × 11/12 = $55,000. Time tracking: $240,000 ÷ 5 × 3/12 = $12,000. Benefits, from October 1: $180,000 ÷ 5 × 3/12 = $9,000.\n\n**$91,000.** This amortizes the benefits module from May 1, its own ready date: $180,000 ÷ 5 × 8/12 = $24,000. The benefits module runs only on data from the time tracking module, so it cannot do anything until October 1, and its amortization waits until then.\n\n| Module | Amortization starts | Months | Year 1 |\n|---|---|---:|---:|\n| Payroll | February 1 | 11 | $55,000 |\n| Time tracking | October 1 | 3 | $12,000 |\n| Benefits | October 1 | 3 | $9,000 |\n| Total | | | $76,000 |\n\nThe planned in-service date of January 1, Year 2, plays no part.",
+      "followups": [
+        "What if the benefits module also worked on its own?",
+        "Does the in-service date ever matter for amortization?",
+        "When does capitalization stop for each module?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01482.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how amortization works when a system is built and switched on in pieces. The idea: a module that can do its job is an asset ready for use, so it starts amortizing; a module that cannot do anything yet is not.\n\nThe rule in ASC 350-40: each module or component of a project is considered separately. A module's amortization begins when it is ready for its intended use, meaning all substantial testing of it is complete, even if the company plans to place the whole system in service later. The exception is a module whose functionality depends entirely on the completion of other modules: it is amortized only once it and the modules it depends on are all ready.\n\nApplying it to Bear:\n\n- The payroll module works on its own and was ready February 1: eleven months, $300,000 ÷ 5 × 11/12 = $55,000.\n- The time tracking module works on its own and was ready October 1: three months, $12,000.\n- The benefits module was ready May 1 but runs only on time tracking data, so it waits for October 1: three months, $9,000.\n\nTotal Year 1 amortization is $76,000. The January 1, Year 2, in-service date does not delay any of it, because amortization follows readiness, not use.\n\nSee [Software Completed in Modules](/bar/technical-accounting-assets-and-revenue/internally-developed-software#software-completed-in-modules).",
+      "followups": [
+        "Why does readiness, not use, start amortization?",
+        "Is internal-use software always amortized on a straight-line basis?",
+        "What if testing of the payroll module ran into March?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01482.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check each module's independence.** Payroll and time tracking work on their own. Benefits depends entirely on time tracking.\n2. **Find each start date.** Payroll: February 1. Time tracking: October 1. Benefits: the later of its own date (May 1) and time tracking's (October 1), so October 1.\n3. **Compute annual amortization.** Payroll $300,000 ÷ 5 = $60,000. Time tracking $240,000 ÷ 5 = $48,000. Benefits $180,000 ÷ 5 = $36,000.\n4. **Prorate for Year 1.** Payroll $60,000 × 11/12 = $55,000. Time tracking $48,000 × 3/12 = $12,000. Benefits $36,000 × 3/12 = $9,000.\n5. **Add them up.** $55,000 + $12,000 + $9,000 = $76,000.\n\nYear 1 amortization is $76,000. On the exam, write a start date beside each module before you compute anything, and ignore the planned in-service date.",
+      "followups": [
+        "What is Year 2 amortization for the whole system?",
+        "What if benefits were ready after time tracking?",
+        "How would the answer change if payroll depended on benefits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01482.mcq-explain-choices": 1,
+    "MCQ-BAR-01482.mcq-concept": 1,
+    "MCQ-BAR-01482.mcq-steps": 1
+  }
+}

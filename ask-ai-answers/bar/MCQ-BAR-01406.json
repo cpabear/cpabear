@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01406",
+  "hash": "0b912bf675c6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01406.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Strategy and Objective-Setting. Analyzing business context, defining risk appetite, evaluating alternative strategies, and formulating business objectives are principles 6-9 of the COSO ERM framework, and Kodiak's management is doing that work.\n\n**Governance and Culture.** This choice comes from the risk committee in the facts. Board risk oversight is principle 1, so the committee's oversight belongs to Governance and Culture. But the question asks about management's work: studying the market, weighing strategies against the appetite, and setting objectives.\n\n**Performance.** This is the next step, not this one. Performance (principles 10-14) identifies, assesses, prioritizes, and responds to the specific risks that could affect objectives once they are set. Kodiak has not yet chosen its strategy.\n\n**Information, Communication, and Reporting.** This component (principles 18-20) covers leveraging information and technology, communicating risk information, and reporting on risk, culture, and performance. Kodiak uses information in its analysis, but the work itself is choosing a strategy and setting objectives, not reporting.\n\n**Strategy and Objective-Setting.** This is the answer. Studying industry trends and customer needs is analyzing business context (principle 6). Comparing each strategy's risk with the board's appetite, which is defined under principle 7, is evaluating alternative strategies (principle 8). Setting measurable targets for the strategy Kodiak adopts is formulating business objectives (principle 9).\n\nA useful order to keep in mind: Governance and Culture sets the tone, Strategy and Objective-Setting sets the appetite and objectives, Performance manages the specific risks, Review and Revision checks whether ERM still works, and Information, Communication, and Reporting carries risk information through all of it.",
+      "followups": [
+        "Which component includes developing a portfolio view?",
+        "What are the five Performance principles?",
+        "When does a substantial change trigger Review and Revision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01406.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the five components of COSO's ERM framework and which principles belong to each.\n\nThe idea is that ERM follows the life of a strategy. Governance and Culture sets responsibility for risk and the values that guide decisions. Strategy and Objective-Setting decides how much risk the entity will take and what it is trying to achieve. Performance deals with the specific risks to those objectives. Review and Revision asks whether the approach is still working. Information, Communication, and Reporting makes sure the right people get the right risk information.\n\nThe rule for this question is the content of the second component, principles 6-9:\n\n- Analyzing business context\n- Defining risk appetite\n- Evaluating alternative strategies\n- Formulating business objectives\n\nApplied to Kodiak: management studies industry trends and customer needs (business context), compares the risk of two growth strategies with the board's appetite (evaluating alternative strategies), and sets measurable objectives for the one it adopts (business objectives). All of that is Strategy and Objective-Setting. The board's risk committee is a separate fact: board risk oversight is principle 1, in Governance and Culture. Identifying and assessing the specific risks to Kodiak's new objectives would come next, in Performance.\n\nThe table in [Five Components and Twenty Principles](/bar/business-analysis-prospective/risk-management#five-components-and-twenty-principles) lists every component with its principles.",
+      "followups": [
+        "Which component includes assessing the severity of risks?",
+        "Where do ESG risks fit among the five components?",
+        "What do the Review and Revision principles cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01406.mcq-explain-choices": 1,
+    "MCQ-BAR-01406.mcq-concept": 1
+  }
+}

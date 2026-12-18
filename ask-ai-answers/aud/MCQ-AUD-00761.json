@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00761",
+  "hash": "8d49b2bd472b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00761.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is comparing the unemployment forecast with outside forecasts. Sloth's forecast of the regional unemployment rate is a significant assumption in its credit loss model, and comparing it with independent forecasts tests whether it is reasonable and supported.\n\n**Comparing the unemployment forecast with outside forecasts.** This is the answer. The forecast drives the adjustment to Sloth's historical loss rates, and it is a judgment about the future. Outside forecasts give the auditor an independent benchmark: if Sloth's forecast is far more optimistic than everyone else's, the allowance may be understated.\n\n**Agreeing the aged receivables listing to the general ledger.** This tests the data: whether the receivables the model uses are complete and accurate. It is part of testing management's process, but it says nothing about whether an assumption is reasonable.\n\n**Checking that the model's approach is acceptable under GAAP.** This evaluates the method, whether it is appropriate for the framework, which is a separate part of testing management's process.\n\n**Recalculating the allowance with management's own inputs.** Recalculation checks that management applied its method correctly. It accepts the inputs, including the unemployment forecast, as given, so a flawed forecast would pass through untouched.\n\nAll four are things an auditor testing management's process might do. The question asks which one targets a significant assumption, and only the comparison with outside forecasts does.",
+      "followups": [
+        "What makes an assumption significant?",
+        "How would the auditor test the historical loss rates?",
+        "What if Sloth's forecast differed sharply from outside forecasts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00761.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second way to respond to an estimate: testing how management made it.\n\nAn estimate is built from three ingredients, and the auditor tests each with its own question:\n\n| Ingredient | The auditor asks | Sloth's model |\n|---|---|---|\n| Method | Is it appropriate for the framework and applied consistently? | Historical loss rates applied to aged receivables, adjusted for a forecast |\n| Significant assumptions | Are they reasonable and supported? | The forecast of regional unemployment |\n| Data | Are they relevant, complete, and accurate? | The aged receivables listing |\n\nIn practice the work also includes recalculating the estimate, reperforming management's model with the same inputs, and tracing the data to source records. Each procedure answers one of the three questions, and none answers all of them.\n\nThe assumption is where the judgment lives. The aging and the loss history are facts that can be traced; the unemployment forecast is a view of the future, and a small change in it can move the allowance. Testing its reasonableness means comparing it with something independent, such as outside economic forecasts. Assumptions that are inconsistent with market data are also one of the indicators of management bias.\n\nSo comparing Sloth's unemployment forecast with outside forecasts is the procedure that addresses a significant assumption. Agreeing the aging to the ledger tests data, checking the approach tests method, and recalculation tests arithmetic. See [Three Ways to Respond](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#three-ways-to-respond).",
+      "followups": [
+        "How does testing the process differ from a point estimate?",
+        "When is consistency of method a concern?",
+        "Could the auditor substitute its own forecast instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00761.mcq-explain-choices": 1,
+    "MCQ-AUD-00761.mcq-concept": 1,
+    "MCQ-AUD-00761.mcq-remember": 1
+  }
+}

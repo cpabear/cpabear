@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01807",
+  "hash": "1fe58d6e8e2c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01807.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The interim information is prepared on the income tax basis.\" AU-C 930 governs a review only when all three of its conditions hold, and a different framework for the interim information breaks the third.\n\n**Year 1 audited by another CPA firm.** This does not take the review outside AU-C 930. The first condition is that the latest annual statements were audited by the auditor or a predecessor, so a predecessor's audit is enough, and Honeycomb & Hollow's engagement to audit Year 2 meets the second condition. The mistake is reading the standard as requiring the reviewer to have audited the prior year itself.\n\n**Income tax basis.** This is the answer. AU-C 930 requires the interim information to be prepared under the same financial reporting framework as the annual statements. Kodiak's annual statements follow U.S. GAAP, so tax-basis interim information fails the condition, and the review would be performed under the SSARSs instead.\n\n**Fieldwork not yet begun.** The condition is that the auditor has been engaged to audit the current year's statements. An engagement accepted before fieldwork starts meets it. The mistake is reading \"engaged\" as \"partway through the audit.\"\n\n**Lender will rely on the report.** Who reads the report does not decide which standard applies. The conditions concern the annual audit, the auditor's engagement, and the framework, not the users.\n\n| Condition for AU-C 930 | Met here? |\n|---|---|\n| Latest annual statements audited, by the auditor or a predecessor | Yes |\n| Auditor engaged to audit the current year | Yes |\n| Interim and annual information under the same framework | No, if the interim information is on the tax basis |",
+      "followups": [
+        "What if the auditor audited Year 1 but not Year 2?",
+        "How does an SSARS review differ from an AU-C 930 review?",
+        "Which standard applies to an issuer's quarterly review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01807.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests when AU-C 930, the interim review standard in the SASs, applies. The idea: a review built mostly on inquiry and analysis means something only because the reviewer already knows the entity, its accounting, and its internal control from auditing it. AU-C 930's conditions make sure that connection exists.\n\nThe rule: AU-C 930 applies to a review of a nonissuer's interim financial information when:\n\n1. The entity's latest annual financial statements were audited, by the auditor or a predecessor.\n2. The auditor has been engaged to audit the current year's statements, or audited the latest ones and no other auditor's appointment for the current year takes effect before the interim period being reviewed begins.\n3. The interim information is prepared under the same financial reporting framework as the annual statements.\n\nWhen a condition fails, AU-C 930 does not apply, and the review falls under the SSARSs.\n\nApplied to Kodiak: Year 1 was audited, and Honeycomb & Hollow has been engaged for Year 2, so the first two conditions hold whoever audited Year 1 and whether or not fieldwork has begun. The lender's role is irrelevant. But if Kodiak prepared its interim information on the income tax basis while its annual statements follow U.S. GAAP, the third condition would fail, and the review would be outside AU-C 930.\n\nSee [The Standards and When They Apply](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#the-standards-and-when-they-apply).",
+      "followups": [
+        "Why does AU-C 930 require the same framework?",
+        "What if another auditor's appointment takes effect midyear?",
+        "Does an issuer's quarterly review follow AU-C 930?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01807.mcq-explain-choices": 2,
+    "MCQ-AUD-01807.mcq-concept": 2
+  }
+}

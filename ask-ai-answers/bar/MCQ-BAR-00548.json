@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00548",
+  "hash": "4d781164d042",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00548.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. Only the cash employees pay on exercise changes total stockholders' equity: 8,000 × $25 = $200,000. Every other entry either moves amounts between equity accounts or raises paid-in capital and lowers retained earnings by the same amount.\n\n**$200,000.** This is the answer. Over Years 1 to 4, Polar debits compensation expense and credits APIC (stock options) for 10,000 × $8 = $80,000. The expense lowers retained earnings by $80,000 while paid-in capital rises by $80,000, so total equity does not change. On exercise, $200,000 of cash comes in, and equity rises by that amount. On expiration, the remaining $16,000 (2,000 × $8) moves to ordinary APIC, again with no change in the total.\n\n**$264,000.** This adds the credits in the exercise entry, $8,000 to common stock and $256,000 to APIC. But $64,000 of those credits (8,000 × $8) come out of APIC (stock options), which is already part of equity:\n\n```journal\nDr. Cash[a] 200,000\nDr. Additional Paid-In Capital (Stock Options)[e] 64,000\nCr. Common Stock[e] 8,000\nCr. Additional Paid-In Capital[e] 256,000\n```\n\n**$280,000.** This adds the $80,000 credited to APIC (stock options) during vesting to the $200,000 of cash. It forgets that the compensation expense reduced retained earnings by the same $80,000.\n\n**$320,000.** This values the 8,000 shares issued at the $40 market price on exercise: 8,000 × $40 = $320,000. Equity rises by what the employees pay. The options' value was already recognized at the grant-date fair value, and the $40 price plays no role.",
+      "followups": [
+        "Why isn't the cost reversed when 2,000 options expire?",
+        "How would cash-settled SARs affect total equity instead?",
+        "What if all 10,000 options had been exercised?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00548.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an equity-classified option award moves through stockholders' equity, and which steps actually change the total.\n\nThe idea: compensation expense for options is paid in equity, not cash. So recognizing it reduces retained earnings (through net income) and adds the same amount to paid-in capital. The two cancel, and total equity is unchanged. Later steps only reclassify that balance, except for the cash employees pay when they exercise.\n\n| Event | Entry in brief | Effect on total equity |\n|---|---|---|\n| Vesting, Years 1 to 4 | Expense $80,000; APIC (stock options) +$80,000 | $0 |\n| Exercise of 8,000 options | Cash +$200,000; APIC (stock options) -$64,000; common stock +$8,000; APIC +$256,000 | +$200,000 |\n| Expiration of 2,000 options | APIC (stock options) -$16,000; APIC +$16,000 | $0 |\n| Total | | +$200,000 |\n\nTwo rules from the chapter drive the table. First, an equity-classified award is measured once at the grant date, so the $40 share price at exercise never enters the entries. Second, when options expire unexercised, the cost already recognized is not reversed; it simply moves to ordinary APIC.\n\nSo the grant, vesting, exercise, and expiration together raise total equity by the $200,000 of cash received. See [Example: Bear Co. Stock Options](/bar/technical-accounting-assets-and-revenue/stock-compensation#example-bear-co-stock-options).",
+      "followups": [
+        "What entry records the expiration of the 2,000 options?",
+        "Does the exercise affect net income?",
+        "How do RSUs differ at settlement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00548.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total cost.** 10,000 × $8 = $80,000, recognized over the 4 years.\n2. **Vesting entries.** Dr. compensation expense, Cr. APIC (stock options), $80,000 in total. Retained earnings falls $80,000 and paid-in capital rises $80,000: net effect $0.\n3. **Exercise entry.** Cash received: 8,000 × $25 = $200,000. APIC (stock options) closed for these options: 8,000 × $8 = $64,000. Credits: common stock 8,000 × $1 = $8,000, and APIC $200,000 + $64,000 - $8,000 = $256,000. Net effect: +$200,000, the cash.\n4. **Expiration entry.** The remaining $80,000 - $64,000 = $16,000 moves from APIC (stock options) to APIC. Net effect $0.\n5. **Add the effects.** $0 + $200,000 + $0 = $200,000.\n\nThe answer is $200,000.\n\nOn the exam, ask which entries bring something in from outside equity. For options, that is only the exercise price paid in cash.",
+      "followups": [
+        "What would change if the options had been cash-settled?",
+        "Where does the $256,000 credit to APIC come from?",
+        "Would income taxes change total equity here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00548.mcq-explain-choices": 1,
+    "MCQ-BAR-00548.mcq-concept": 1,
+    "MCQ-BAR-00548.mcq-steps": 1
+  }
+}

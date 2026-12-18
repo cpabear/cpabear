@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01420",
+  "hash": "4990ac355828",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01420.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the inventory Panda builds up for holiday orders. Under the matching principle, only temporary (seasonal) current assets are financed with short-term borrowing, because they turn back into cash in time to repay it.\n\n**Delivery trucks.** Trucks used for six years are fixed assets, a long-term need. The matching principle finances them with long-term debt and equity. Borrowing short term for them would mean renewing the loan many times over their life.\n\n**Safety stock kept all year.** This is inventory, a current asset, but Panda never drops below it. It is part of permanent current assets, which the matching principle finances with long-term funds. Selling one unit of safety stock just means buying another.\n\n**Inventory built up for holiday orders.** This is the answer. Panda builds it through the summer, sells it in the season, and collects the receivables afterward. Those collections repay the short-term loan, so the loan is self-liquidating and its maturity matches the asset's.\n\n**Receivables in the slowest month.** The receivables Panda carries even at its seasonal low are a permanent current asset too. Like the safety stock, they are replaced as they are collected, so they are financed long term.\n\nThe test is not whether an asset is current but whether the need is temporary. Two of the three wrong choices are current assets that the matching principle still finances with long-term money.",
+      "followups": [
+        "How does an aggressive strategy finance permanent current assets?",
+        "What happens to the seasonal loan after the holidays?",
+        "What does a conservative strategy do with seasonal needs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01420.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the matching (hedging) principle: finance each asset with money of similar maturity.\n\nThe idea in plain English: borrow for as long as you need the money. A loan that comes due before the asset it paid for produces cash leaves the company scrambling to refinance, and long-term money tied up in a need that lasts only a season costs more than it has to.\n\nThe rule divides assets in three:\n\n- **Fixed assets** are financed with long-term debt and equity.\n- **Permanent current assets**, the level of inventory and receivables the business never drops below, are financed with long-term debt and equity too, even though they are current.\n- **Temporary (seasonal) current assets**, the extra build-up before a busy season, are financed with short-term borrowing that is repaid as the season's inventory is sold and collected.\n\nApplied to Panda: the holiday inventory is the seasonal build-up. It sells in the season, the receivables are collected, and the cash repays the bank line, which falls to zero every first quarter. The trucks are fixed assets, and the safety stock and the receivables at the seasonal low are permanent current assets, so all three are financed long term.\n\nSee [Two Decisions: How Much to Hold and How to Finance It](/bar/business-analysis-prospective/working-capital-management#two-decisions-how-much-to-hold-and-how-to-finance-it).",
+      "followups": [
+        "What happens if Panda finances safety stock with 90-day notes?",
+        "How do the conservative and matching strategies differ?",
+        "What is a relaxed investment policy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01420.mcq-explain-choices": 1,
+    "MCQ-BAR-01420.mcq-concept": 1
+  }
+}

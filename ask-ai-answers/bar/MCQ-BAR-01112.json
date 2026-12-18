@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01112",
+  "hash": "f5f362eccaf1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01112.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $440,000: the $300,000 subscription liability, plus the $75,000 paid at commencement and the $80,000 of initial implementation costs, less the $15,000 incentive.\n\n**$440,000.** This is the answer: $300,000 + $75,000 + $80,000 - $15,000 = $440,000. Configuration, coding, and testing are initial implementation stage costs, which GASB 96 capitalizes in the subscription asset.\n\n**$452,000.** This capitalizes the $12,000 of training: $440,000 + $12,000 = $452,000. Training costs are expensed whatever the stage in which they occur.\n\n**$465,000.** This capitalizes the $25,000 spent evaluating alternatives and choosing the vendor: $440,000 + $25,000 = $465,000. Those are preliminary project stage costs, which are expensed, even though they were spent before commencement.\n\n**$470,000.** This adds the vendor incentive instead of subtracting it: $300,000 + $75,000 + $80,000 + $15,000 = $470,000. An incentive received from the vendor at or before commencement reduces the subscription asset.\n\nIn all, $25,000 + $12,000 = $37,000 of the county's spending is expensed in the government-wide statements rather than capitalized.",
+      "followups": [
+        "Over what period is the subscription asset amortized?",
+        "How are maintenance costs after go-live treated?",
+        "What if the subscription term were only 12 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01112.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a government measures a subscription asset for a subscription-based IT arrangement (SBITA) under GASB 96.\n\nThe idea: a SBITA works like a lease of software. The government records a subscription liability for the payments it owes and a subscription asset for its right to use the software. What sets SBITAs apart is implementation: a government often spends a lot before the software is usable, and only some of that spending builds the asset.\n\nThe rule: the subscription asset equals the subscription liability, plus payments made to the vendor at or before commencement, plus capitalizable implementation costs, less vendor incentives received at or before commencement. Implementation costs are sorted by stage:\n\n| Stage | Grizzly's cost | Treatment |\n|---|---|---|\n| Preliminary project | $25,000 evaluating alternatives and choosing the vendor | Expensed |\n| Initial implementation | $80,000 for configuration, coding, and testing | Capitalized |\n| Operation and additional implementation | None here | Generally expensed |\n| Training, any stage | $12,000 | Expensed |\n\nBuilding the asset:\n\n| Component | Amount |\n|---|--:|\n| Subscription liability | $300,000 |\n| Payment to the vendor at commencement | 75,000 |\n| Initial implementation costs | 80,000 |\n| Vendor incentive received | (15,000) |\n| Subscription asset | $440,000 |\n\nThe asset is then amortized over the shorter of the subscription term or the useful life of the underlying IT assets. See [Subscription-Based IT Arrangements](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#subscription-based-it-arrangements).",
+      "followups": [
+        "How is a SBITA like a lease under GASB 87?",
+        "Where are subscription assets shown in the capital asset note?",
+        "Are training costs ever capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01112.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the subscription liability.** $300,000.\n2. **Add the payment to the vendor at commencement.** $300,000 + $75,000 = $375,000.\n3. **Sort the implementation costs.** Configuration, coding, and testing are initial implementation, so capitalize $80,000. Evaluating alternatives and choosing the vendor are preliminary project costs, so expense $25,000. Training is always expensed: $12,000.\n4. **Add the capitalizable costs.** $375,000 + $80,000 = $455,000.\n5. **Subtract the vendor incentive.** $455,000 - $15,000 = $440,000.\n\nThe answer is $440,000.\n\nOn the exam, sort SBITA costs by stage before adding anything. Only the initial implementation stage builds the asset, and training never does.",
+      "followups": [
+        "What is the Year 2 amortization if the term governs?",
+        "What if the county had spent $10,000 on troubleshooting?",
+        "How much of the county's spending is expensed here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01112.mcq-explain-choices": 1,
+    "MCQ-BAR-01112.mcq-concept": 1,
+    "MCQ-BAR-01112.mcq-steps": 1
+  }
+}

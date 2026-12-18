@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00276",
+  "hash": "3c9e746d3e8f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00276.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 10.20%. The break point is $3,000,000 ÷ 0.60 = $5,000,000, so the last $3,000,000, from $5,000,000 to $8,000,000, needs new shares. Its cost is 40% × 6% + 60% × 13% = 2.40% + 7.80% = 10.20%.\n\n**9.60%.** This uses the 12% cost of retained earnings: 40% × 6% + 60% × 12% = 2.40% + 7.20% = 9.60%. That is the right rate for the first $5,000,000. Retained earnings cover the equity only up to $3,000,000 ÷ 0.60 = $5,000,000 of capital, and the last $3,000,000 needs new shares.\n\n**9.83%.** This is the average cost of all $8,000,000: ($5,000,000 × 9.60% + $3,000,000 × 10.20%) ÷ $8,000,000 = ($480,000 + $306,000) ÷ $8,000,000 = 9.83%. The projects funded last must earn the marginal cost of the capital that funds them, not a blend that includes cheaper capital already used for other projects.\n\n**10.20%.** This is the answer: the after-tax cost of debt, 8% × (1 - 25%) = 6%, and new common stock at 13%, at the 40% and 60% target weights.\n\n**11.00%.** This uses the 8% pretax cost of debt: 40% × 8% + 60% × 13% = 3.20% + 7.80% = 11.00%. Interest is deductible, so debt costs 8% × (1 - 25%) = 6%.",
+      "followups": [
+        "Why not judge every project at the 9.83% average?",
+        "What if Grizzly expected $4,800,000 of retained earnings?",
+        "Why does new common stock cost 13% instead of 12%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00276.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the marginal cost of capital: the cost of the next dollar raised, which steps up as cheaper sources run out.\n\nGrizzly raises every dollar 40% debt and 60% equity. The equity part comes first from retained earnings, at 12%. Once the $3,000,000 of retained earnings is used up, the equity part must come from new shares, at 13% after flotation costs, and WACC steps up. A project should be judged against the cost of the capital that will actually fund it, which for the last projects in a large capital budget is the higher rate beyond the break point.\n\nBreak point = Retained earnings available ÷ Equity weight = $3,000,000 ÷ 0.60 = $5,000,000\n\n| New capital | Equity from | WACC |\n|---|---|---|\n| $0 to $5,000,000 | Retained earnings, 12% | 40% × 6% + 60% × 12% = 9.60% |\n| $5,000,000 to $8,000,000 | New common stock, 13% | 40% × 6% + 60% × 13% = 10.20% |\n\nThe after-tax cost of debt, 8% × 0.75 = 6%, is the same on both sides of the break. The last $3,000,000 lies entirely beyond $5,000,000, so the projects it funds must earn at least 10.20%. Judging them at the 9.83% average of all $8,000,000 would let a project earning, say, 10% look acceptable even though the capital that funds it costs 10.20%. See [The Marginal Cost of Capital](/bar/business-analysis-prospective/capital-structure#the-marginal-cost-of-capital).",
+      "followups": [
+        "What would the rate be for the first $5,000,000?",
+        "Could a cheaper layer of debt running out add a break point?",
+        "How is the cost of new common stock computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00276.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the after-tax cost of debt.** 8% × (1 - 25%) = 6%.\n2. **Find the break point.** $3,000,000 ÷ 0.60 = $5,000,000. Up to that amount, retained earnings supply the equity.\n3. **Place the last $3,000,000.** Raising $8,000,000 means the last $3,000,000 runs from $5,000,000 to $8,000,000, all beyond the break point, so its equity comes from new shares at 13%.\n4. **Compute WACC beyond the break.** 40% × 6% + 60% × 13% = 2.40% + 7.80% = 10.20%.\n5. **For comparison, below the break.** 40% × 6% + 60% × 12% = 2.40% + 7.20% = 9.60%, the rate for the first $5,000,000.\n\nThe answer is 10.20%.\n\nOn the exam, when a question asks about the last dollars of a capital budget, find the break point first and see which side of it those dollars fall on.",
+      "followups": [
+        "What if Grizzly planned to raise only $4,000,000?",
+        "How does the 9.83% average figure arise?",
+        "Would a project returning 10% be accepted here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00276.mcq-explain-choices": 1,
+    "MCQ-BAR-00276.mcq-concept": 1,
+    "MCQ-BAR-00276.mcq-steps": 1
+  }
+}

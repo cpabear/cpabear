@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01059",
+  "hash": "0a67c89e6a37",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01059.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. Income is unrelated business income only if it comes from a trade or business that is regularly carried on and not substantially related to the exempt purpose, and no exclusion applies. Only the tree lot meets every part.\n\n**$0.** This follows from either of two mistakes. One treats the tree lot as not regularly carried on because it is open only five weeks a year. But \"regularly\" is measured against similar commercial activities, and commercial tree lots also operate only in the weeks before Christmas, so a lot open every day of the season is regularly carried on. The other treats the lot as related because its profits feed the homeless. Using the profits for exempt purposes is not enough; the activity itself must contribute importantly to the exempt purpose.\n\n**$70,000.** This is the answer: the tree lot's revenue. It is a business, run regularly through its season with paid staff, and selling trees does nothing to serve meals.\n\n**$95,000.** This adds the $25,000 carnival. A carnival on one weekend a year is not carried on with the frequency and continuity of a commercial business, so it is not regularly carried on.\n\n**$135,000.** This adds both the carnival and the $40,000 thrift shop. The thrift shop sells donated merchandise, an activity excluded from unrelated business income.\n\n| Activity | Regularly carried on? | Excluded? | Gross UBI |\n|---|---|---|---:|\n| Tree lot | Yes, through its season | No | $70,000 |\n| Carnival | No, one weekend a year | Not needed | 0 |\n| Thrift shop | Yes | Yes, donated goods | 0 |",
+      "followups": [
+        "Would the tree lot be excluded if volunteers ran it?",
+        "Is an annual gala dinner regularly carried on?",
+        "What deductions reduce the tree lot's income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01059.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the three-part test for unrelated business income, especially what \"regularly carried on\" means.\n\nThe idea: the tax on unrelated business income exists so that an exempt organization does not get a tax advantage when it competes with taxable businesses. An activity that does not really compete, such as a once-a-year fundraiser, is left alone.\n\nThe rule: income is unrelated business income only if all three elements are present:\n\n- **Trade or business:** an activity carried on to produce income from selling goods or performing services.\n- **Regularly carried on:** with frequency and continuity comparable to similar commercial activities.\n- **Not substantially related:** the activity does not contribute importantly to the exempt purpose. Using the profits for exempt purposes is not enough.\n\nEven then, some activities are excluded, including selling donated merchandise.\n\nApplied to Panda: the tree lot sells goods, and since commercial tree lots also run only in the weeks before Christmas, a lot open daily for that whole season is regularly carried on. It does not further the meal program, so its $70,000 is gross unrelated business income. The carnival runs one weekend a year, so it is not regularly carried on. The thrift shop sells donated clothing, which is excluded. Spending the profits on meals changes nothing.\n\nThe test is in [What Makes Income Unrelated](/tcp/entity-tax-compliance/tax-exempt-organizations#what-makes-income-unrelated).",
+      "followups": [
+        "What tax rate applies to Panda's unrelated business income?",
+        "Is a museum gift shop's sale of art books unrelated?",
+        "Can too much unrelated business cost Panda its exemption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01059.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Test the tree lot.** It sells goods, so it is a business. Commercial tree lots also run only in season, so a lot open daily for the whole season is regularly carried on. It does not further the meal program. Unrelated business income: $70,000.\n2. **Test the carnival.** One weekend a year is not regularly carried on. Unrelated business income: $0.\n3. **Test the thrift shop.** It sells donated clothing, an excluded activity. Unrelated business income: $0.\n4. **Ignore how the profits are used.** Funding the meal program does not make an activity related.\n5. **Add the results.** $70,000 + $0 + $0 = $70,000.\n\nGross unrelated business income is $70,000. On the exam, run each activity through all three elements and then the exclusions, one at a time.",
+      "followups": [
+        "What if the tree lot were open only one weekend?",
+        "How would Panda compute UBTI from the tree lot's revenue?",
+        "Would selling donated trees change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01059.mcq-explain-choices": 2,
+    "MCQ-TCP-01059.mcq-concept": 2,
+    "MCQ-TCP-01059.mcq-steps": 2
+  }
+}

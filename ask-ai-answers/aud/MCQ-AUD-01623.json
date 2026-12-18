@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01623",
+  "hash": "071b133a87bf",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01623.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. For assets held and used, the first step compares the carrying amount with undiscounted cash flows, and Panda's group passes it, so no loss is recognized even though fair value is lower.\n\n**$0.** This is the answer. The undiscounted cash flows of $1,620,000 exceed the $1,500,000 carrying amount, so the carrying amount is recoverable, and the test stops there.\n\n**$200,000.** This is the carrying amount less the present value of the cash flows ($1,500,000 - $1,300,000). It makes two mistakes: it uses discounted cash flows, which play no part in recoverability, and it measures a loss against them instead of against fair value.\n\n**$250,000.** This is the loss Panda recorded, carrying amount less fair value ($1,500,000 - $1,250,000). Management reached it by using discounted cash flows in the recoverability step, one of the two common errors the auditor checks for. That error can report a loss on assets that are recoverable, as it did here.\n\n**$300,000.** This measures the loss against fair value less costs to sell ($1,250,000 - $50,000 = $1,200,000), the measure for assets held for sale, and skips recoverability as well. Panda plans to keep using the group, so it is held and used.\n\n| Step | Compare | Panda | Result |\n|---|---|---|---|\n| 1. Recoverability | Carrying amount with undiscounted cash flows | $1,500,000 with $1,620,000 | Recoverable |\n| 2. Measurement | Carrying amount with fair value | Not reached | No loss |\n\nThe auditor proposes an adjustment to remove the $250,000 loss. The forecasts agree with budgets the board approved and with the group's recent results, so the undiscounted cash flows are supported.",
+      "followups": [
+        "What if the undiscounted cash flows were $1,400,000?",
+        "How does the auditor evaluate the appraiser's fair value?",
+        "When are costs to sell subtracted from fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01623.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates management's impairment test for assets held and used, and in particular the recoverability step.\n\nThe idea: an impairment loss is recognized only when the business cannot get its investment back. If the group will bring in at least its carrying amount over its life, counting future cash at face value, there is nothing to write off, even if a buyer today would pay less.\n\nThe rule under ASC 360 has two steps:\n\n1. **Recoverability.** Compare the carrying amount of the asset group with the undiscounted cash flows expected from using it and eventually disposing of it. If those cash flows equal or exceed the carrying amount, no impairment loss is recognized, even if fair value is lower.\n2. **Measurement.** If the carrying amount is not recoverable, the loss is the excess of the carrying amount over fair value.\n\nThe auditor tests the forecasts against approved budgets, recent results, and management's plans, evaluates the support for fair value, and checks the mechanics, because two errors are common: measuring the loss against undiscounted cash flows, and using discounted cash flows in the recoverability step.\n\nApplied to Panda: the undiscounted cash flows of $1,620,000 exceed the $1,500,000 carrying amount, so the group is recoverable and the loss is $0. Management made the second error, comparing the carrying amount with the $1,300,000 present value, and so recorded a $250,000 loss that should be removed.\n\nSee [Evaluating Management's Impairment Test](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#evaluating-managements-impairment-test).",
+      "followups": [
+        "What signs tell the auditor an impairment test is needed?",
+        "Why does measuring against undiscounted cash flows understate the loss?",
+        "What if Panda planned to sell the group instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01623.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the group.** Panda plans to keep using it, so it is held and used: the two-step test applies, and costs to sell are not used.\n2. **Test recoverability with undiscounted cash flows.** Compare $1,620,000 with the $1,500,000 carrying amount: $1,620,000 - $1,500,000 = $120,000 to spare.\n3. **Stop if recoverable.** The cash flows exceed the carrying amount, so no loss is recognized, and the $1,250,000 fair value is not used.\n4. **Set aside the present value.** The $1,300,000 of discounted cash flows has no role in either step.\n5. **Compare with what Panda recorded.** Panda recorded $250,000, so the auditor proposes removing it.\n\nThe expected loss is $0. On the exam, run the undiscounted test first, and measure against fair value only when the group fails it.",
+      "followups": [
+        "What if the undiscounted cash flows were $1,450,000?",
+        "What entry removes Panda's recorded loss?",
+        "How does the auditor test management's cash flow forecasts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01623.mcq-explain-choices": 1,
+    "MCQ-AUD-01623.mcq-concept": 1,
+    "MCQ-AUD-01623.mcq-steps": 1
+  }
+}

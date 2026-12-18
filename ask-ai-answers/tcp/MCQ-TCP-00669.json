@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00669",
+  "hash": "bcc301e37fc4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00669.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. Kodiak has no net boot received, so it recognizes no gain, and its basis is $200,000 - $100,000 + $250,000 + $50,000.\n\n**$250,000.** This adds the $50,000 of cash paid to the $200,000 old basis but ignores both mortgages. The $100,000 Kodiak is relieved of is boot received, and the $250,000 it assumes is boot given; both enter the basis formula.\n\n**$350,000.** This handles both mortgages, $200,000 - $100,000 + $250,000, but leaves out the $50,000 of cash Kodiak paid, which is boot given and adds to basis.\n\n**$400,000.** This is the answer. Kodiak's amount realized is $700,000 + $100,000 - $250,000 - $50,000 = $500,000, so its realized gain is $500,000 - $200,000 = $300,000. It was relieved of $100,000 but assumed $250,000 and paid $50,000, so it has no net boot received and recognizes no gain. Its basis is $200,000 - $100,000 + $250,000 + $50,000 + $0 = $400,000. Check: $700,000 FMV - $300,000 deferred gain = $400,000.\n\n**$500,000.** This adds the mortgage assumed and the cash paid, $200,000 + $250,000 + $50,000, but does not subtract the $100,000 of liability relief, which is boot received.",
+      "followups": [
+        "What if Kodiak had paid no cash at all?",
+        "How much of Kodiak's gain is deferred?",
+        "What if Panda's mortgage had been only $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00669.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests the basis formula when liabilities run both ways and cash is paid.\n\nThink of basis as tracking Kodiak's investment. Start with the old basis. Subtract what Kodiak took out of the deal (boot received, here the debt it was relieved of). Add what it put in (boot given: the debt it took on and the cash it paid). Add any gain it was taxed on.\n\n$$\\text{Basis} = \\text{Old basis} - \\text{Boot received} + \\text{Boot given} + \\text{Gain recognized}$$\n\n| Item | Boot | Effect on basis |\n|---|---|---:|\n| Old basis of office building | | $200,000 |\n| Mortgage relieved | Received | (100,000) |\n| Mortgage assumed | Given | 250,000 |\n| Cash paid | Given | 50,000 |\n| Gain recognized | | 0 |\n| Basis of warehouse | | $400,000 |\n\nGain recognized is $0 because the $100,000 of relief is more than offset by the $250,000 assumed and the $50,000 paid, so there is no net boot received. The check confirms the result: the warehouse's $700,000 FMV less the $300,000 deferred gain is $400,000. See [Example 4: Liabilities on Both Sides](/tcp/property-transactions/nontaxable-disposition-of-assets#example-4-liabilities-on-both-sides).",
+      "followups": [
+        "Why is assuming Panda's mortgage treated as boot given?",
+        "What if Kodiak's mortgage had been $350,000?",
+        "Does Kodiak's holding period tack onto the warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00669.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount realized.** $700,000 + $100,000 relief - $250,000 assumed - $50,000 cash paid = $500,000.\n2. **Find the realized gain.** $500,000 - $200,000 = $300,000.\n3. **Net the boot.** Relieved $100,000, against $250,000 assumed plus $50,000 paid: no net boot received, so recognized gain is $0.\n4. **Apply the basis formula.** $200,000 - $100,000 + $250,000 + $50,000 + $0 = $400,000.\n5. **Check.** $700,000 FMV - $300,000 deferred gain = $400,000. With nothing recognized, the whole $300,000 realized gain is deferred.\n\nAnswer: $400,000.\n\nWhen no gain is recognized, the check is the fastest route: basis is the new property's FMV less the whole realized gain.",
+      "followups": [
+        "What if Panda had paid Kodiak the $50,000 instead?",
+        "Which party in this exchange receives boot?",
+        "What if both mortgages had been $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00669.mcq-explain-choices": 1,
+    "MCQ-TCP-00669.mcq-concept": 1,
+    "MCQ-TCP-00669.mcq-steps": 1
+  }
+}

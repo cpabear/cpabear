@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00965",
+  "hash": "4994f0630717",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00965.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to stop producing the printed listing. On a diagram, a document with no arrow leaving it is a document never used, and the typical improvement is to stop producing it.\n\n**Stop producing the printed listing.** This is the answer. The listing is printed and filed, and nothing happens to it after that. The buyers look up purchase orders on screen, and large orders are approved in the system, so stopping the listing saves paper and the clerk's time and loses nothing.\n\n**Have a supervisor review and initial the listing daily.** The mistake is treating every unused document as a missing control. A review would add cost by inventing a use for a document no one needs. The model shows no gap a review would fill: orders over $25,000 are already approved in the ERP system before they are issued.\n\n**Email the listing to the buyers instead of printing it.** This changes how the listing is delivered but not whether anyone needs it. The buyers already have the same data, live, on screen, so an emailed copy would go unread too.\n\n**Assign an owner who is responsible for the binder.** This is the fix for a different item on the checklist, a data store that several roles use with no one responsible. The trouble here is not that no one is responsible for the binder; it is that no one uses it.\n\nEach item on the chapter's checklist has its own sign on the diagram and its own fix, so name the problem first, then pick the fix that matches it.",
+      "followups": [
+        "How does a step with no output show on a diagram?",
+        "What is the fix for a single point of failure?",
+        "How does duplicate data entry show on a flowchart?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00965.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests reading a process model for improvements, and in particular spotting documents that are never used. The idea: a model shows not just what a process does but where it wastes effort or lacks control. To investigate one, ask of each step whether it adds value, whether it is controlled, and whether it could be done faster, cheaper, or with less risk.\n\nThe chapter's checklist pairs each problem with how it shows on the diagram and its typical fix. Three items matter here:\n\n- **Documents never used** show as a document or report with no arrow leaving it. Fix: stop producing it.\n- **Missing controls** show as no approval before a commitment or payment, no reconciliation between systems, or no input check. Fix: add the control.\n- **Data stores with no owner** show as a file several roles use with no one responsible. Fix: assign a data owner.\n\nApplied to Panda: the ERP prints a 40-page listing every day, a clerk files it, and no arrow leaves the binder. The buyers work from the ERP screens, so the listing is a document never used. Nothing on the model suggests a missing control, because orders over $25,000 are approved in the system, and the binder is not a shared store anyone relies on. The fix is to stop printing it. On the exam, the diagram may be all you have, so read each sign literally: an arrow that goes nowhere points to a step that can go.\n\nSee [Reading a Model for Improvements](/isc/data-management/business-process-models#reading-a-model-for-improvements).",
+      "followups": [
+        "How do loops and rework show on a diagram?",
+        "What does manual re-keying look like on a flowchart?",
+        "Why do data stores with no owner create risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00965.mcq-explain-choices": 1,
+    "MCQ-ISC-00965.mcq-concept": 1
+  }
+}

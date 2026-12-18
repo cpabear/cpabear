@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01658",
+  "hash": "8c264b76c699",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01658.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000,000. Net investment in capital assets subtracts only the debt used to acquire, build, or improve capital assets; other debt reduces unrestricted net position.\n\n**$35,000,000.** This subtracts all $35,000,000 of debt from the $70,000,000 of capital assets. The pension obligation bonds and the operating note did not finance capital assets, so they do not belong in this component.\n\n**$36,000,000.** This subtracts the general obligation bonds and the $6,000,000 of pension obligation bonds. Pension obligation bonds raise money to pay down the pension liability. Their proceeds never became capital assets, so they are not capital-related debt.\n\n**$41,000,000.** This subtracts the general obligation bonds and the $1,000,000 operating note. A loan that covered a general fund deficit paid for operations, not for capital assets, so it reduces unrestricted net position.\n\n**$42,000,000.** This is the answer: $70,000,000 - $28,000,000. The general obligation bonds built the library and the fire stations, and their proceeds are spent, so all $28,000,000 is capital-related debt.\n\nThe $900,000 of compensated absences is a distractor too. Like the pension obligation bonds and the note, it is a liability of governmental activities that reduces unrestricted net position.\n\n| Liability | Capital-related? | Component it reduces |\n|---|---|---|\n| General obligation bonds | Yes | Net investment in capital assets |\n| Pension obligation bonds | No | Unrestricted |\n| Operating note | No | Unrestricted |\n| Compensated absences | No | Unrestricted |",
+      "followups": [
+        "What if $5,000,000 of the bond proceeds were unspent?",
+        "How do capital-related deferred outflows affect this component?",
+        "What makes net position restricted rather than unrestricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01658.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first component of net position, net investment in capital assets.\n\nThe idea: this component shows how much of its capital assets the government owns outright, after the debt that paid for them. Debt that paid for anything else does not belong here.\n\nThe rule: net investment in capital assets is capital assets net of accumulated depreciation, less the outstanding debt used to acquire, build, or improve them (excluding debt whose proceeds are still unspent), adjusted for deferred outflows and inflows of resources related to those assets or that debt. Liabilities that did not finance capital assets, such as compensated absences, a net pension liability, or borrowing for operations, fall in unrestricted net position.\n\nApplied to Bear City: capital assets, net, are $70,000,000. The general obligation bonds financed the library and the fire stations, and their proceeds are spent, so they reduce this component: $70,000,000 - $28,000,000 = $42,000,000. The pension obligation bonds went to the pension plan, the note covered an operating deficit, and the compensated absences are owed to employees. None of them bought capital assets, so together they reduce unrestricted net position.\n\nSee [Components of Net Position](/bar/governmental-financial-statements/government-wide-financial-statements#components-of-net-position) in the chapter.",
+      "followups": [
+        "What counts as restricted net position?",
+        "How is debt with unspent proceeds handled?",
+        "Do internal designations make net position restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01658.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with capital assets, net.** $70,000,000, already net of accumulated depreciation.\n2. **Sort the debt by what it paid for.** The general obligation bonds built capital assets. The pension obligation bonds and the operating note did not.\n3. **Check for unspent proceeds.** All proceeds are spent, so all $28,000,000 of the general obligation bonds counts.\n4. **Subtract capital-related debt.** $70,000,000 - $28,000,000 = $42,000,000.\n5. **Set aside the rest.** The $6,000,000, the $1,000,000, and the $900,000 reduce unrestricted net position.\n\nNet investment in capital assets is $42,000,000. On the exam, ask of every liability: did its proceeds become a capital asset?",
+      "followups": [
+        "What would unrestricted net position include here?",
+        "Would a deferred loss on refunding change the answer?",
+        "How would this component change if depreciation rose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01658.mcq-explain-choices": 1,
+    "MCQ-BAR-01658.mcq-concept": 1,
+    "MCQ-BAR-01658.mcq-steps": 1
+  }
+}

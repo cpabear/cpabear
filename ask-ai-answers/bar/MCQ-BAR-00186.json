@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00186",
+  "hash": "875f5941ef18",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00186.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $132,500. Material purchases rest on production, not sales, and allow for the change in material inventory. Production is 12,000 + 3,000 - 2,000 = 13,000 units, which need 13,000 × 4 = 52,000 pounds. Purchases are 52,000 + 10,000 - 9,000 = 53,000 pounds, and 53,000 × $2.50 = $132,500.\n\n**$122,500.** This bases material needs on the 12,000 units sold: 12,000 × 4 = 48,000 pounds, plus the 1,000-pound increase in material inventory, is 49,000 pounds × $2.50. Production must also build finished goods inventory by 1,000 units, so Panda makes 13,000 units, not 12,000.\n\n**$127,500.** This reverses the material inventory adjustment: 52,000 - 10,000 + 9,000 = 51,000 pounds × $2.50. Panda wants to end the quarter with more material than it starts with, so it must buy more than it uses, not less.\n\n**$130,000.** This is the cost of the material used in production, 52,000 × $2.50. It leaves out the 1,000 pounds Panda plans to add to its material inventory.\n\n**$132,500.** This is the answer: 53,000 pounds × $2.50.\n\nThe $45 selling price is there to distract. It belongs in the sales budget and plays no part in purchases.",
+      "followups": [
+        "Why are purchases larger than production needs here?",
+        "What if Panda wanted only 8,000 pounds at quarter end?",
+        "How would these purchases appear in the cash budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00186.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two inventory adjustments in the master budget. Each budget in the chain asks how much the next stage needs, plus the inventory wanted at the end, less what is already on hand. The same logic applies twice, first to finished goods and then to materials:\n\nRequired production = Budgeted sales + Desired ending inventory - Beginning inventory\n\nMaterials to purchase = Production needs + Desired ending materials - Beginning materials\n\n| Budget | Panda's computation | Result |\n|---|---|--:|\n| Production (units) | 12,000 + 3,000 - 2,000 | 13,000 units |\n| Production needs (pounds) | 13,000 × 4 | 52,000 pounds |\n| Purchases (pounds) | 52,000 + 10,000 - 9,000 | 53,000 pounds |\n| Purchases (dollars) | 53,000 × $2.50 | $132,500 |\n\nPanda is raising both inventories: finished goods by 1,000 units and materials by 1,000 pounds. Each increase must be made or bought on top of current needs, which is why purchases exceed the 48,000 pounds that the 12,000 units sold would use. The answer is $132,500. See [The Master Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#the-master-budget).",
+      "followups": [
+        "Where does the selling price enter the master budget?",
+        "How does the labor budget use the same production figure?",
+        "What if finished goods inventory were falling instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00186.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the units to produce.** 12,000 + 3,000 - 2,000 = 13,000 units.\n2. **Find the pounds needed for production.** 13,000 × 4 = 52,000 pounds.\n3. **Find the pounds to purchase.** 52,000 + 10,000 desired ending - 9,000 on hand = 53,000 pounds.\n4. **Price the purchases.** 53,000 × $2.50 = $132,500.\n5. **Ignore the selling price.** $45 a unit is for the sales budget.\n\nThe answer is $132,500.\n\nOn the exam, work in physical quantities (units, then pounds) until the last step, and price only at the end. That keeps the two inventory adjustments from getting mixed up.",
+      "followups": [
+        "What if each unit used 5 pounds instead?",
+        "What would Panda's sales budget show for the quarter?",
+        "Why subtract beginning materials but add ending materials?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00186.mcq-explain-choices": 1,
+    "MCQ-BAR-00186.mcq-concept": 1,
+    "MCQ-BAR-00186.mcq-steps": 1
+  }
+}

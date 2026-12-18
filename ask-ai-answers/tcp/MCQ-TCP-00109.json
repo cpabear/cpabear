@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00109",
+  "hash": "e0251609213a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00109.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $3,000 net gain. The wash sale rule applies only to losses, so the Fund A gain is recognized despite the repurchase, and the Fund B loss is allowed because Fund C is not substantially identical: $8,000 - $5,000 = $3,000.\n\n**A $3,000 net gain.** This is the answer. The $8,000 long-term gain on Fund A is recognized, and the repurchased shares take a higher basis, which was Finley's goal. The $5,000 long-term loss on Fund B is allowed. Net: a $3,000 net long-term capital gain.\n\n**A $5,000 net loss.** This treats the repurchase of Fund A as erasing the gain. Selling and buying back right away does not undo a gain; the rule that disallows losses on a quick repurchase has no counterpart for gains.\n\n**An $8,000 net gain.** This disallows the Fund B loss. A wash sale requires buying substantially identical securities, and Fund C tracks a different index, so it is not substantially identical to Fund B.\n\n**No net gain or loss.** This treats both sales as wash sales because Finley reinvested right away. The rule never reaches gains, and the Fund B loss was not followed by a substantially identical purchase.\n\nThe facts that Finley's spouse and IRA make no purchases close off the other ways a wash sale could arise.",
+      "followups": [
+        "Why would Finley want a higher basis in Fund A?",
+        "What if Finley had bought Fund B back instead?",
+        "Could the Fund A gain be taxed at 0%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00109.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the scope of the wash sale rule, which disallows a loss when the taxpayer, the taxpayer's spouse, or the taxpayer's IRA buys substantially identical securities within 30 days before or after the sale. Two limits on the rule decide this question.\n\nFirst, it applies only to losses. A sale at a gain followed by a quick repurchase is still a sale: the gain is recognized, and the new shares take a basis equal to what Finley paid for them, higher than before. That is gain harvesting, which the chapter recommends for a low-income year, when the gain fits in the 0% band.\n\nSecond, it applies only to substantially identical securities. Replacing a fund with one that tracks a different index keeps the client invested and keeps the loss.\n\n| Trade | Does the wash sale rule apply? | Result |\n|---|---|---:|\n| Fund A sold at a gain, bought back the next day | No: gains are outside the rule | $8,000 gain |\n| Fund B sold at a loss, Fund C bought the same day | No: Fund C is not substantially identical | ($5,000) loss |\n| Net long-term capital gain | | $3,000 |\n\nSo Finley's trades produce a $3,000 net long-term capital gain. See [Exam Tips and Common Traps](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#exam-tips-and-common-traps).",
+      "followups": [
+        "What if Finley had bought Fund B back within 30 days?",
+        "How long must Finley wait to rebuy Fund B?",
+        "Does a spouse's purchase trigger a wash sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00109.mcq-explain-choices": 1,
+    "MCQ-TCP-00109.mcq-concept": 1,
+    "MCQ-TCP-00109.mcq-remember": 1
+  }
+}

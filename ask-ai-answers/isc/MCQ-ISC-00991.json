@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00991",
+  "hash": "bec4e815cfe6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00991.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2 disclosures. An accounting covers the six years before the request and leaves out disclosures the individual would expect or already knows about, so what remains is mostly public interest disclosures, plus any the rule did not permit.\n\n**1 disclosure.** This lists only the court-ordered records and misses the lab results mailed to another patient. That disclosure was not permitted at all, and disclosures the rule did not permit belong in the accounting, since the patient would otherwise never learn of them.\n\n**2 disclosures.** This is the answer: the records produced under the court order (Year 5) and the misdirected lab results (Year 4). The claim to her health plan is payment, the records to the cardiologist are treatment, and the records to the life insurer went under her own authorization, so all three are excluded.\n\n**3 disclosures.** This adds the Year 1 report to the state health department. A public health report is the kind of disclosure an accounting includes, but the accounting reaches back only six years before the request, to March 1, Year 2, and the report was made on May 10, Year 1.\n\n**5 disclosures.** This lists everything Panda disclosed in the six-year window. The mistake is treating the accounting as a log of every disclosure. It leaves out treatment, payment, and health care operations and disclosures under the individual's authorization.\n\n| Disclosure | Within six years? | Excluded type? | Listed? |\n|---|---|---|---|\n| Health department report, Year 1 | No | No | No |\n| Life insurer, authorization, Year 3 | Yes | Yes | No |\n| Lab results to another patient, Year 4 | Yes | No | Yes |\n| Court order, Year 5 | Yes | No | Yes |\n| Cardiologist, treatment, Year 6 | Yes | Yes | No |\n| Health plan, payment, Year 7 | Yes | Yes | No |",
+      "followups": [
+        "Are facility directory disclosures listed in an accounting?",
+        "Does a limited data set disclosure appear in the accounting?",
+        "Must disclosures to law enforcement be listed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00991.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A patient cannot see most of the places her PHI goes. The right to an accounting of disclosures lets her ask the covered entity for a list, but only of the disclosures she would not otherwise know about. It is not a record of everyone who looked at her file.\n\nThe rule: on request, the covered entity lists certain disclosures of the individual's PHI made in the six years before the request. It leaves out:\n\n- disclosures for treatment, payment, and health care operations;\n- disclosures to the individual and those made under her authorization;\n- incidental disclosures, facility directory disclosures, and disclosures to people involved in her care;\n- limited data sets, and a few others.\n\nWhat remains is mostly public interest and benefit disclosures, such as public health reports, disclosures required by law, responses to court orders, and disclosures to law enforcement, plus any disclosure the rule did not permit.\n\nApplied to Panda: the request came on March 1, Year 8, so the window starts on March 1, Year 2, and the Year 1 health department report falls outside it. Of the five disclosures inside the window, the claim (payment), the records to the cardiologist (treatment), and the records to the life insurer (authorization) are excluded. The court-ordered records are a public interest disclosure, and the lab results mailed to another patient were not permitted at all, so both are listed: 2 disclosures.\n\nSee [The Right to an Accounting of Disclosures](/isc/regulations-standards-and-frameworks#the-right-to-an-accounting-of-disclosures) for the full list of exclusions.",
+      "followups": [
+        "Does the accounting show who viewed her file inside Panda?",
+        "Would a disclosure to her daughter helping with care be listed?",
+        "Is the misdirected lab report also a breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00991.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the window.** The accounting covers the six years before the request. The request came on March 1, Year 8, so the window starts on March 1, Year 2.\n2. **Drop disclosures outside it.** The health department report of May 10, Year 1, came before March 1, Year 2. That leaves 6 - 1 = 5 disclosures.\n3. **Drop the excluded types.** Treatment (the cardiologist), payment (the claim to her health plan), and her authorization (the life insurer) are excluded: 5 - 3 = 2.\n4. **Check what remains.** The court-ordered records are a public interest disclosure, and the lab results mailed to another patient were not permitted at all. Both belong in the accounting.\n\nPanda lists 2 disclosures.\n\nExam habit: apply the six-year window first, then strike treatment, payment, operations, and authorized disclosures; anything impermissible stays in.",
+      "followups": [
+        "What if she had asked on March 1, Year 7?",
+        "Would a hospital directory listing be counted?",
+        "Are claims sent to her health plan ever listed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00991.mcq-explain-choices": 1,
+    "MCQ-ISC-00991.mcq-concept": 1,
+    "MCQ-ISC-00991.mcq-steps": 1
+  }
+}

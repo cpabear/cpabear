@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00113",
+  "hash": "6020c7096402",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00113.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $28. Variable costing inventories every variable manufacturing cost: direct materials of $14, direct labor of $9, and variable manufacturing overhead of $5.\n\n**$23.** This leaves out variable manufacturing overhead: $14 + $9 = $23. Variable costing treats only fixed manufacturing overhead as a period cost; variable overhead is a product cost under both methods.\n\n**$28.** This is the answer: $14 + $9 + $5 = $28.\n\n**$31.** This adds the $3 variable selling cost. Selling costs are period costs under both methods, even those that vary with volume, so they never enter inventory.\n\n**$34.** This is the absorption cost, which adds fixed manufacturing overhead of $300,000 ÷ 50,000 = $6 a unit. Variable costing expenses fixed overhead in the period it is incurred.\n\nThe $200,000 of fixed selling and administrative cost is a distractor: it is a period cost under either method.",
+      "followups": [
+        "Would the unit cost change if Panda made 40,000 units?",
+        "Where does the $3 variable selling cost appear?",
+        "Which unit cost must Panda use in its GAAP statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00113.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one difference between absorption costing and variable costing: the treatment of fixed manufacturing overhead.\n\n| Cost | Absorption costing | Variable costing |\n|---|---|---|\n| Direct materials, direct labor, variable overhead | Product cost | Product cost |\n| Fixed manufacturing overhead | Product cost | Period cost |\n| Selling and administrative, fixed or variable | Period cost | Period cost |\n\nEverything else is treated alike. Both methods inventory the three variable manufacturing costs, and both expense all selling and administrative costs as incurred. So the unit cost under variable costing is $14 + $9 + $5 = $28, and under absorption costing it is $28 + ($300,000 ÷ 50,000) = $28 + $6 = $34.\n\nTwo traps sit on either side of the answer. Variable overhead is easy to drop, because \"overhead\" sounds like a period cost, but under variable costing only the fixed part stays out of inventory. The $3 variable selling cost is easy to add, because \"variable\" sounds like a product cost, but selling costs are never product costs. A useful test: if a cost is incurred in the factory to make the unit and it varies with production, it belongs in variable costing inventory. See [Absorption Costing and Variable Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing).",
+      "followups": [
+        "Which method does GAAP require for external reports?",
+        "How does the inventory difference affect operating income?",
+        "Does the variable selling cost reduce contribution margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00113.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the manufacturing costs.** Direct materials $14, direct labor $9, and variable overhead $5 a unit, plus $300,000 of fixed overhead for the year.\n2. **Keep the variable manufacturing costs.** Variable costing inventories all three: $14 + $9 + $5 = $28.\n3. **Drop the fixed manufacturing overhead.** Variable costing expenses the $300,000 as a period cost.\n4. **Drop the selling and administrative costs.** The $3 variable selling cost and the $200,000 of fixed selling and administrative cost are period costs under both methods.\n\nThe answer is $28.\n\nFor comparison, absorption costing would add $300,000 ÷ 50,000 = $6 of fixed overhead, for $34. On the exam, sort every cost into manufacturing or nonmanufacturing first, then into fixed or variable.",
+      "followups": [
+        "What is the absorption cost per unit here?",
+        "How much fixed overhead would 5,000 unsold units defer?",
+        "Why isn't variable selling cost a product cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00113.mcq-explain-choices": 1,
+    "MCQ-BAR-00113.mcq-concept": 1,
+    "MCQ-BAR-00113.mcq-steps": 1
+  }
+}

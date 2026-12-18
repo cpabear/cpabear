@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00877",
+  "hash": "82374bea6568",
+  "answers": [
+    {
+      "id": "MCQ-REG-00877.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. State M requires combined reporting, so it combines the income of both members of the unitary group, $2,000,000 after eliminating intercompany sales, and apportions it with factors that include both companies: 30% × $2,000,000 = $600,000.\n\n**$60,000.** This applies the group's 30% to Polar Manufacturing's separate income: 30% × $200,000 = $60,000. It mixes the two methods. The group percentage, built from both companies' factors, is applied to the group's combined income.\n\n**$200,000.** This is separate entity reporting, in which Polar Manufacturing reports only its own income. State M requires combined reporting for a unitary business, which is exactly what keeps the group from leaving most of its profit with the subsidiary in State N.\n\n**$600,000.** This is the answer. Combined income is $2,000,000, and State M's share is 30% × $2,000,000 = $600,000.\n\n**$2,000,000.** This taxes all of the combined income in State M. Combined income is apportioned, so State M taxes only its share, measured with factors that include Polar Sales's activity in State N.\n\nThe $200,000 and $1,800,000 split between the two companies reflects the prices Polar Sales pays, which push most of the profit into the no-tax state. Combined reporting looks through that split, which is why the separate amounts do not enter the computation.",
+      "followups": [
+        "What makes two companies a unitary business?",
+        "Why are intercompany sales eliminated?",
+        "Can the reporting method change a group's total state tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00877.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests combined reporting for a unitary group of corporations.\n\nIn plain English, when related companies operate as one integrated business, a state that requires combined reporting treats them as one. It adds up their income, drops the sales between them, and takes its formula share of the total. That way, the group cannot lower its tax by setting intercompany prices that move profit into an affiliate in a low-tax or no-tax state.\n\nThe steps:\n\n1. Identify the unitary group: the commonly owned entities that operate as a unitary business.\n2. Combine their income, eliminating intercompany transactions.\n3. Apportion the combined income to the state, using factors that include every group member.\n4. Each member with nexus reports its share of the apportioned income.\n\n| Method | What State M taxes |\n|---|---:|\n| Separate entity reporting: Polar Manufacturing's own income | $200,000 |\n| Combined reporting: 30% × $2,000,000 combined income | $600,000 |\n\nPolar Manufacturing and Polar Sales form a unitary business, since Polar Sales resells everything Polar Manufacturing makes. State M combines their $2,000,000 and applies the group's 30% to it: $600,000. See [Combined Reporting](/reg/taxation-of-entities/state-and-local-taxation#combined-reporting).",
+      "followups": [
+        "Does State N tax any of the group's income?",
+        "Is the 30% computed with both companies' factors?",
+        "Which member files in State M?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00877.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the group is unitary.** Polar Inc. owns both subsidiaries, and Polar Sales resells everything Polar Manufacturing makes, so their operations are integrated.\n2. **Confirm the method.** State M requires combined reporting for unitary businesses, so the separate incomes of $200,000 and $1,800,000 are not used.\n3. **Combine the income.** After eliminating intercompany sales, combined income is $2,000,000.\n4. **Apply the group's percentage.** The 30% is already computed with both companies' factors: 30% × $2,000,000 = $600,000.\n\nThe answer is $600,000.\n\nOn the exam, check which method the state uses before you choose an income figure. Separate entity reporting uses one company's own income; combined reporting uses the group's combined income with the group's factors.",
+      "followups": [
+        "What if the group percentage were 45%?",
+        "What if combined income were $2,500,000?",
+        "What if the two companies were not commonly owned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00877.mcq-explain-choices": 1,
+    "MCQ-REG-00877.mcq-concept": 1,
+    "MCQ-REG-00877.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00584",
+  "hash": "ee87d364c273",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00584.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. The position passes the recognition step, so Polar measures the benefit at the largest amount with a cumulative probability of more than 50%, and the liability is the benefit claimed on the return less the benefit recognized.\n\n**$20,000.** This is the answer. Work down from the largest outcome: the chance of realizing at least $50,000 is 45%, not enough, and the chance of realizing at least $30,000 is 45% + 15% = 60%, which is more than 50%. Polar recognizes $30,000, and the other $50,000 - $30,000 = $20,000 it claimed is a liability for unrecognized tax benefits.\n\n**$23,000.** This measures the benefit at its probability-weighted expected value: $50,000 × 45% + $30,000 × 15% + $0 × 40% = $27,000, and $50,000 - $27,000 = $23,000. The measurement step does not average. It takes the largest amount with a cumulative probability above 50%.\n\n**$30,000.** This is the benefit Polar recognizes, not the part it does not. The liability is the $50,000 claimed less the $30,000 recognized.\n\n**$50,000.** This recognizes no benefit at all, which would be right only if the position failed the more-likely-than-not recognition test. Polar concluded that it passes, so step 2 applies.\n\n```journal\nDec 31, Year 1\nDr. Income tax expense[x] 20,000\nCr. Liability for unrecognized tax benefits[l] 20,000\n```",
+      "followups": [
+        "What if the position had failed the recognition test?",
+        "How are interest and penalties on this liability classified?",
+        "What happens if the statute of limitations later expires?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00584.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two-step approach for uncertain tax positions.\n\nA company sometimes takes a position on its return that the tax authority might challenge, such as an aggressive deduction. The financial statements may reflect the benefit only to the extent it is likely to survive an examination:\n\n1. **Recognition.** Recognize a benefit only if the position is more likely than not (more than 50%) to be sustained on examination, based on its technical merits, assuming the tax authority examines it with full knowledge of all relevant information.\n2. **Measurement.** Recognize the largest amount of benefit that has a cumulative probability of more than 50% of being realized on settlement.\n\nPolar's position passes step 1. For step 2, add up the probabilities from the largest outcome down:\n\n| Benefit realized | Probability | Cumulative probability |\n|--:|--:|--:|\n| $50,000 | 45% | 45% |\n| 30,000 | 15% | 60% |\n| 0 | 40% | 100% |\n\nThe first amount whose cumulative probability passes 50% is $30,000, so Polar recognizes $30,000. It claimed $50,000 on its return, so the $20,000 it has not recognized is a liability for unrecognized tax benefits, recorded with a charge to income tax expense.\n\nMeasurement is not an expected value. The probability-weighted average, $27,000, would give a different liability, and the chapter's rule does not use it. See [Uncertain Tax Positions](/far/special-topics-and-transactions/accounting-for-income-taxes#uncertain-tax-positions).",
+      "followups": [
+        "Does the chance of an audit affect recognition?",
+        "What if the $50,000 outcome had a 55% probability?",
+        "When is an unrecognized tax benefit later recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00584.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply step 1, recognition.** Polar concludes the position is more likely than not to be sustained on its technical merits, so some benefit is recognized.\n2. **Order the outcomes from largest to smallest.** $50,000, $30,000, $0.\n3. **Accumulate the probabilities.** $50,000: 45%. $30,000: 45% + 15% = 60%. $0: 100%.\n4. **Pick the first amount above 50%.** 45% does not pass, and 60% does, so the benefit recognized is $30,000.\n5. **Compute the liability.** Benefit claimed on the return less benefit recognized: $50,000 - $30,000 = $20,000.\n\nOn the exam, always accumulate from the top. Reading the single largest probability (40%, for $0) or averaging the outcomes leads to a wrong choice that looks reasonable.",
+      "followups": [
+        "Why isn't the $27,000 expected value used?",
+        "What entry records the $20,000 liability?",
+        "How would a later settlement for $40,000 be recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00584.mcq-explain-choices": 1,
+    "MCQ-FAR-00584.mcq-concept": 1,
+    "MCQ-FAR-00584.mcq-steps": 1
+  }
+}

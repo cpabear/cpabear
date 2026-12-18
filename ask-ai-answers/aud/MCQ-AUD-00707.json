@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00707",
+  "hash": "0a35454e27e4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00707.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is overstated ending inventory. Cost of sales equals beginning inventory plus purchases minus ending inventory, so every dollar of overstated ending inventory is a dollar of understated cost of sales, and a higher gross margin.\n\n**Understated ending inventory.** This runs the wrong way. Understating ending inventory overstates cost of sales, which would push December's margin down, not up to 41%.\n\n**Overstated December purchases.** Under a periodic system, purchases recorded too early, without the goods in the count, add to cost of sales. That lowers the margin.\n\n**Overstated ending inventory.** This is the answer. Under a periodic system, the year-end count is recorded in December, so the whole effect of an overstated count lands in that month's cost of sales. A margin that jumps from about 30% to 41% in the last month fits that pattern.\n\n**Understated December sales.** Leaving sales out reduces revenue, while the goods shipped are not in the count and still flow into cost of sales. That lowers the margin.\n\nThe unchanged prices, product mix, and suppliers matter: they rule out the ordinary business reasons for a higher margin, which is why the auditor suspects a misstatement. The follow-up would be tests of the count, the pricing of the inventory, and cutoff.",
+      "followups": [
+        "Why does a periodic system put the effect in December?",
+        "What procedures would follow up this December spike?",
+        "How does inventory turnover point to inventory problems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00707.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how analytical procedures on gross margin can point to an inventory misstatement. The link is the cost of sales formula:\n\n**Cost of sales = beginning inventory + purchases - ending inventory**\n\nEnding inventory enters with a minus sign, so an error in it moves cost of sales the other way, dollar for dollar. That is why much of the evidence for cost of sales comes from the inventory testing, and why the auditor adds analytical procedures: comparing gross margin by product line and by month with the prior year, budgets, and industry data, and computing inventory turnover.\n\nFor an overstated count, the chain runs:\n\n1. Ending inventory is overstated.\n2. Cost of sales is understated by the same amount.\n3. Gross profit and the gross margin are overstated.\n\nUnder Polar's periodic system, the year-end count is recorded in December, so the whole effect lands in that month. A margin steady at 29% to 31% for 11 months and then 41% in December, with prices, product mix, and suppliers unchanged, has no business explanation and fits an overstated count. The other choices would each lower the margin: understated ending inventory and early purchases raise cost of sales, and missing sales cut revenue.\n\nThe auditor would follow up with tests of the count, the pricing of the inventory, and cutoff. See [Cost of Sales](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#cost-of-sales).",
+      "followups": [
+        "Why compare gross margin by month, not just by year?",
+        "How does an opening inventory error affect cost of sales?",
+        "How is inventory turnover computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00707.mcq-explain-choices": 1,
+    "MCQ-AUD-00707.mcq-concept": 1,
+    "MCQ-AUD-00707.mcq-remember": 1
+  }
+}

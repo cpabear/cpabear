@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01398",
+  "hash": "ab5d32606822",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01398.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the Integrity and Objectivity Rule. The AICPA Code's interpretations on responding to noncompliance with laws and regulations (NOCLAR) sit under that rule, for members in public practice and members in business.\n\n**Confidential Client Information Rule.** This is the most tempting wrong choice, because confidentiality shapes what an auditor may do with information about a client's noncompliance: it is why the auditor ordinarily does not report noncompliance outside the entity. But the NOCLAR interpretations, which tell a member how to respond, are placed under integrity and objectivity, not confidentiality.\n\n**Independence Rule.** Independence concerns the member's relationships with and interests in an attest client, such as financial interests or employment ties. Finding that a client's employees paid bribes does not, by itself, raise an independence question.\n\n**Integrity and Objectivity Rule.** This is the answer. Responding to a client's noncompliance, rather than ignoring it, is a matter of the member's integrity. The interpretations require the member to obtain an understanding of the matter, discuss it with the appropriate level of management and, where appropriate, those charged with governance, and then consider whether further action is needed, which can include withdrawing from the engagement.\n\n**Acts Discreditable Rule.** This rule addresses the member's own conduct. The suspected bribery here was committed by Grizzly's employees, not by the partner. The NOCLAR interpretations guide how a member responds to someone else's noncompliance.",
+      "followups": [
+        "What further action might the partner take at Grizzly?",
+        "Must the partner discuss the bribery with Grizzly's audit committee?",
+        "How does NOCLAR affect a successor auditor's inquiries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01398.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the AICPA Code's NOCLAR requirements: what they are, where they sit in the Code, and what they ask of a member.\n\nThe idea: AU-C 250 tells the auditor how to handle noncompliance within the audit. The Code adds an ethical layer: a CPA who comes across a client's noncompliance has a professional duty to respond to it.\n\nThe rule: the AICPA Code of Professional Conduct includes interpretations on Responding to Noncompliance With Laws and Regulations, under the Integrity and Objectivity Rule, for members in public practice and members in business. A member who encounters NOCLAR during an audit must:\n\n1. Obtain an understanding of the matter\n2. Discuss it with the appropriate level of management and, where appropriate, those charged with governance\n3. Consider whether further action is needed, which can include withdrawing from the engagement\n\nNOCLAR also reaches new engagements. Under SAS 147, before accepting an engagement, a successor auditor must ask the predecessor about identified or suspected fraud and noncompliance with laws and regulations, and must document those inquiries.\n\nApplied to Grizzly: the partner who finds signs of bribery follows these steps under the Integrity and Objectivity Rule. Confidentiality still limits disclosure outside Grizzly, and independence is not at issue, but neither rule is where the NOCLAR interpretations sit.\n\nSee [The AICPA Code's NOCLAR Requirements](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#the-aicpa-codes-noclar-requirements).",
+      "followups": [
+        "Do the NOCLAR interpretations apply to CPAs working in industry?",
+        "What must a successor auditor ask the predecessor about?",
+        "When might the partner withdraw from the Grizzly audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01398.mcq-explain-choices": 1,
+    "MCQ-AUD-01398.mcq-concept": 1
+  }
+}

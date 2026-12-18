@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01176",
+  "hash": "57517e0eff46",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01176.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Avery selling the land for cash on December 1, 2027. Under the second disposition rule, if a related buyer resells installment property within 2 years of the first sale, the original seller is treated as receiving, at the time of the resale, the lesser of the resale price or the contract price, less the payments already received.\n\n**Sells on December 1, 2027.** This is the answer. The resale comes 18 months after the June 1, 2026, sale, within the 2-year window, and no exception applies. Rowan is treated as receiving the lesser of Avery's resale price or the $300,000 contract price, minus the payments already received, and he reports gain on that amount at his 66.67% gross profit percentage.\n\n**Sells on December 1, 2028.** This resale comes 30 months after the first sale. For land, the rule reaches only resales within 2 years, so Rowan keeps reporting gain as Avery's installments arrive.\n\n**Rowan dies, then Avery sells.** A resale after the death of either the seller or the related buyer is one of the narrow exceptions. After a death, the resale is not part of a plan to cash out the property while the seller defers tax.\n\n**The state condemns the land.** An involuntary conversion is another exception. Avery did not choose to part with the land, so the rule does not treat the condemnation as a resale.\n\nThe third exception is a showing that neither sale had a principal purpose of avoiding tax.",
+      "followups": [
+        "How much gain would Rowan report if Avery resold for $280,000?",
+        "Who counts as a related buyer for this rule?",
+        "What if Avery had paid Rowan in full before reselling?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01176.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the second disposition rule for related party installment sales. The idea: an installment sale within a family invites a simple abuse. The seller defers gain under the installment method while the related buyer resells the property for cash right away, so the family has the cash but the tax waits.\n\nThe rule: if a related buyer resells the property within 2 years of the first sale, the original seller is treated as receiving, at the time of the resale, the lesser of the resale price or the original contract price, minus the payments already received. The seller reports gain on that deemed payment at the gross profit percentage, and later installments are tax-free until the buyer's payments exceed the amount already treated as received. The exceptions are narrow: a resale after the death of either party, an involuntary conversion, or a showing that neither sale had a principal purpose of avoiding tax.\n\nApplied to Rowan: his daughter Avery is a related buyer. A cash sale on December 1, 2027, 18 months after the June 1, 2026, sale, falls inside the 2-year window with no exception, so Rowan's deferred gain is accelerated. A sale in December 2028 is outside the window. A resale after Rowan's death, or a condemnation by the state, falls within an exception, so Rowan would keep reporting gain only as Avery pays.\n\nSee [Related Party Installment Sales](/tcp/property-transactions/gains-and-losses-on-asset-disposition#related-party-installment-sales).",
+      "followups": [
+        "How is the deemed payment computed after a resale?",
+        "Are Avery's later installments taxed after the deemed payment?",
+        "Can a sale to a controlled entity use the installment method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01176.mcq-explain-choices": 1,
+    "MCQ-TCP-01176.mcq-concept": 1
+  }
+}

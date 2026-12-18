@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00340",
+  "hash": "eddadc2088bd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00340.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $66,699. The obligation and the asset retirement cost both start at the present value of the dismantling cost, $800,000 × 0.463193 = $370,554. In Year 1, accretion is $370,554 × 8% = $29,644, and depreciation of the asset retirement cost is $370,554 ÷ 10 = $37,055. Together: $66,699.\n\n**$29,644.** This is accretion alone. The asset retirement cost added to the facility is also depreciated over its 10-year life, $37,055 a year, and the question asks for both.\n\n**$37,055.** This is depreciation of the asset retirement cost alone. The liability also grows each year through accretion expense, $29,644 in Year 1.\n\n**$66,699.** This is the answer: $29,644 + $37,055.\n\n**$80,000.** This spreads the undiscounted $800,000 evenly over 10 years. The obligation is recognized at present value, and the cost reaches expense in two streams: depreciation of the $370,554 asset retirement cost and accretion of the liability. Over the 10 years they total $800,000, but not evenly.\n\nThe facility's own $4,000,000 cost, and its $400,000 of Year 1 depreciation, are a separate matter. The question asks only about the retirement cost, so the $4,000,000 is there to distract.",
+      "followups": [
+        "What is the ARO balance at December 31, Year 1?",
+        "What happens if dismantling costs more than $800,000?",
+        "Why is accretion not reported as interest expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00340.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an asset retirement obligation (ARO) is recognized and how its cost reaches the income statement.\n\nIn plain English: Kodiak must dismantle the facility in 10 years. That duty exists the day the facility goes into service, so Kodiak records it then, at what it is worth today: the present value of the future cost. The same amount is added to the facility, so the retirement cost is spread over the years the facility is used.\n\nThe rules (ASC 410-20):\n\n- **Initial recognition.** Measure the ARO at fair value, the present value of the estimated cost at the credit-adjusted risk-free rate. Add the same amount to the asset as the asset retirement cost (ARC).\n- **Each year after.** The liability grows by **accretion expense** (the discount unwinding), and the ARC is **depreciated** over the asset's useful life.\n\n```journal\nJan 1, Year 1\nDr. Facility (asset retirement cost)[a] 370,554\nCr. Asset retirement obligation[l] 370,554\n```\n\n```journal\nDec 31, Year 1\nDr. Accretion expense[x] 29,644\nCr. Asset retirement obligation[l] 29,644\n```\n\n```journal\nDec 31, Year 1\nDr. Depreciation expense[x] 37,055\nCr. Accumulated depreciation (facility)[ca] 37,055\n```\n\nYear 1 expense for the ARO is $29,644 + $37,055 = $66,699. Over 10 years, accretion ($429,446) and depreciation of the ARC ($370,554) add up to the $800,000 dismantling cost. See [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20).",
+      "followups": [
+        "What if Kodiak's estimate of the cost rises later?",
+        "What if the timing of dismantling were uncertain?",
+        "What entry settles the ARO in Year 10?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00340.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the ARO.** $800,000 × 0.463193 = $370,554.40, or $370,554. Record it as a liability and add it to the facility.\n2. **Compute Year 1 accretion.** $370,554 × 8% = $29,644.\n3. **Compute Year 1 depreciation of the ARC.** $370,554 ÷ 10 = $37,055.\n4. **Add the two.** $29,644 + $37,055 = $66,699.\n5. **Leave out the facility's own depreciation.** $4,000,000 ÷ 10 = $400,000 is depreciation of the purchase cost, not of the retirement cost.\n\nThe answer is $66,699. On the exam, an ARO creates two annual expenses from one number: accretion on the liability and depreciation on the asset. Questions often ask for only one, or for both, so read which.",
+      "followups": [
+        "What is Year 2 accretion expense?",
+        "What is total Year 1 depreciation on the facility?",
+        "What if the useful life were 20 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00340.mcq-explain-choices": 1,
+    "MCQ-FAR-00340.mcq-concept": 1,
+    "MCQ-FAR-00340.mcq-steps": 1
+  }
+}

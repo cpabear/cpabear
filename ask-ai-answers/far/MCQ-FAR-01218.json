@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01218",
+  "hash": "6c4eeb69b1f0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01218.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,521. A bond's price is the present value of its face amount plus the present value of its interest payments, both at the market rate, and the discount is face less that price.\n\n**$0.** This assumes the bonds sell at par. That happens only when the coupon rate equals the market rate. Here the coupon is 6% and investors demand 8%, so they pay less than face, and the bonds sell at a discount.\n\n**$61,196.** This values the coupons with the annuity due factor: $36,000 × 7.246888 = $260,888, plus $277,916 for the face, a price of $538,804. An annuity due assumes each payment comes at the start of a period. Panda pays interest each December 31, at the end of the year, so the ordinary annuity factor applies.\n\n**$80,521.** This is the answer. The face is worth $600,000 × 0.463193 = $277,916, and the ten $36,000 coupons are worth $36,000 × 6.710081 = $241,563. The price is $519,479, and $600,000 - $519,479 = $80,521.\n\n**$322,084.** This prices the bonds at the present value of the face alone, $277,916, and leaves out the coupons. Investors buy both the repayment of face and the ten interest payments, so both are part of the price.\n\nThe call price of 104 is extra information: it matters only if Panda later calls the bonds.",
+      "followups": [
+        "How much interest expense does Panda report for Year 1?",
+        "What would the bonds sell for at a 6% market rate?",
+        "How does the discount appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01218.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests bond pricing. A bond is two promises: repay the face amount at maturity, and pay a fixed coupon each period until then. Investors pay what those promises are worth today at the return they demand, the market rate.\n\nThe rule: the issue price is the present value of the face amount (a single sum) plus the present value of the coupons (an ordinary annuity), both discounted at the market rate for the number of interest periods. The stated rate sets only the cash coupon. When the coupon is below the market rate, the price is below face, and the difference is a discount; when it is above, the bonds sell at a premium.\n\nFor Panda:\n\n- Coupon: $600,000 × 6% = $36,000 a year, for 10 years.\n- Present value of face: $600,000 × 0.463193 = $277,916.\n- Present value of coupons: $36,000 × 6.710081 = $241,563.\n- Price: $519,479. Discount: $600,000 - $519,479 = $80,521.\n\nPanda debits cash for $519,479 and discount on bonds payable for $80,521, and credits bonds payable for $600,000. The discount is then amortized to interest expense over the 10 years, which makes interest expense larger than the $36,000 of cash interest each year.\n\nThe chapter prices Grizzly's semiannual bonds the same way in [Bond Pricing](/far/liabilities/long-term-liabilities-and-bonds#bond-pricing).",
+      "followups": [
+        "Why does a lower coupon rate mean a lower price?",
+        "How would semiannual interest change the computation?",
+        "What does the discount do to interest expense each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01218.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Coupon.** $600,000 × 6% = $36,000 a year.\n2. **Rate and periods.** Annual payments for 10 years at the 8% market rate: 8%, 10 periods.\n3. **Present value of face.** $600,000 × 0.463193 = $277,916.\n4. **Present value of coupons.** Payments come at year-end, so use the ordinary annuity factor: $36,000 × 6.710081 = $241,563.\n5. **Price.** $277,916 + $241,563 = $519,479.\n6. **Discount.** $600,000 - $519,479 = $80,521.\n\nThe discount is $80,521. On the exam, always discount at the market rate and use the stated rate only for the cash coupon.",
+      "followups": [
+        "What is Panda's Year 1 interest expense under effective interest?",
+        "What if the market rate had been 5%?",
+        "When would Panda use the annuity due factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01218.mcq-explain-choices": 1,
+    "MCQ-FAR-01218.mcq-concept": 1,
+    "MCQ-FAR-01218.mcq-steps": 1
+  }
+}

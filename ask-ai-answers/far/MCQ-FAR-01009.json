@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01009",
+  "hash": "0f2668d46fe1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01009.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to apply FIFO to both years presented, restating Year 1. A change to a preferable accounting principle is generally applied retrospectively, so that every period in the comparative statements uses the same method.\n\n**Apply FIFO to both years presented, restating Year 1.** This is the answer. Polar has the records it needs, so it recasts Year 1 under FIFO. A reader then compares Year 1 and Year 2 on the same basis, which is the point of comparability.\n\n**Apply FIFO to Year 2 only, leaving Year 1 as reported.** This would put weighted average in the Year 1 column and FIFO in the Year 2 column. Any change in cost of goods sold or inventory between the years would mix real changes with the effect of the new method, so the comparison would mislead.\n\n**Apply FIFO only to inventory bought after the change.** This forward-only approach also leaves the two years on different methods. GAAP generally requires retrospective application when an entity changes to a preferable principle.\n\n**Keep weighted average, because consistency bars any change.** This treats consistency as an end in itself. Consistency serves comparability, and GAAP lets an entity change a principle when a new standard requires it or the new principle is preferable. Polar's reason, that FIFO better reflects the flow of its goods, is that kind of reason.\n\nThe relationship to remember: comparability is the goal, and consistency is a means to it. Restating Year 1 keeps both, because the statements are consistent across the periods presented even though Polar changed its method.",
+      "followups": [
+        "Does comparability require every company to use FIFO?",
+        "Why does uniformity not guarantee comparability?",
+        "What does Polar disclose about its inventory method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01009.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Readers compare periods, so the numbers for each period need to be built the same way. When a company switches methods, the comparison breaks unless the earlier periods are redone with the new method.\n\nThe rule: comparability lets users identify similarities and differences between entities or periods, and consistency, using the same methods for the same items, helps achieve it. Comparability is the goal; consistency is the means. Because consistency serves comparability, GAAP does not let an entity switch methods at will. It may change an accounting principle only when a new standard requires it or the new principle is preferable, and it generally applies the change retrospectively, so that every period presented uses the same method.\n\nApplied here: Polar's change from weighted average to FIFO is a change to a preferable method, so it is permitted. Polar presents Year 1 and Year 2 side by side and has the records to apply FIFO to Year 1, so it restates Year 1. Both columns then use FIFO, and the comparative statements stay consistent and comparable even though Polar's method changed.\n\nThe book's chapter on accounting changes covers the mechanics. The framework side is in [Comparability and Consistency](/far/introduction-and-conceptual-framework/conceptual-framework#comparability-and-consistency).",
+      "followups": [
+        "Can a company change methods just to raise income?",
+        "Does consistency apply across entities as well as periods?",
+        "How does comparability help a reader compare two competitors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01009.mcq-explain-choices": 1,
+    "MCQ-FAR-01009.mcq-concept": 1,
+    "MCQ-FAR-01009.mcq-remember": 1
+  }
+}

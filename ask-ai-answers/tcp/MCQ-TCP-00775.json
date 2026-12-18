@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00775",
+  "hash": "5848e00e7ce9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00775.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $108,000. All $100,000 of §1245 recapture is recognized in 2026, and the installment method applies only to the $40,000 of gain above it.\n\nFirst the gain: $200,000 - ($50,000 adjusted basis + $10,000 of selling expenses) = $140,000. The lesser of the gain or the $100,000 of depreciation, $100,000, is recapture.\n\n**$8,000.** This is the installment gain on the down payment alone, 20% × $40,000. It spreads the recapture over the payments. Recapture is recognized in the year of sale, whatever the payment schedule.\n\n**$28,000.** This applies a gross profit percentage that still includes the recapture, $140,000 ÷ $200,000 = 70%, to the $40,000 down payment, and defers the recapture. Recapture is recognized up front and comes out of the gross profit, which leaves $40,000 ÷ $200,000 = 20%.\n\n**$100,000.** This reports the recapture but not the installment gain on the $40,000 received at closing. A payment received in the year of sale brings its share of the gain into that year.\n\n**$108,000.** This is the answer. The $100,000 of recapture goes in Form 4797, Part III, and on Form 6252, line 12. The gross profit left is $140,000 - $100,000 = $40,000, and the contract price is $200,000, so the gross profit percentage is 20%. The $40,000 down payment brings $8,000 of installment gain, and $100,000 + $8,000 = $108,000.\n\nKodiak then reports $8,000 with each of the four $40,000 payments from 2027 through 2030, $140,000 in all. Because the note carries adequate stated interest, none of its principal is treated as interest; the interest Kodiak collects is ordinary income, separate from the gain.",
+      "followups": [
+        "What if the gain were less than the depreciation?",
+        "What if Kodiak were selling a building instead?",
+        "Which software message flags missing installment recapture?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00775.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how recapture and the installment method fit together: recapture is recognized in the year of sale, and only the gain above it is spread over the payments.\n\nIn plain English, the installment method lets a seller pay tax on a gain as the cash comes in. Depreciation recapture is different: it is ordinary income that gives back deductions the seller already took, and it does not wait for the payments. So the seller recognizes all of the recapture at once and spreads only what is left.\n\nThe rules:\n\n1. Gain is the selling price less adjusted basis and selling expenses.\n2. **Recapture**, here §1245 (the lesser of the gain or the depreciation), is recognized in full in the year of sale, in Form 4797, Part III, and on Form 6252, line 12.\n3. **Gross profit** for the installment method is the gain left after recapture, and the **gross profit percentage** is gross profit ÷ contract price.\n4. Each payment of principal, including the down payment, brings gain equal to the payment × the gross profit percentage.\n\n| Kodiak's sale | Amount |\n|---|---:|\n| Total gain ($200,000 - $50,000 - $10,000) | $140,000 |\n| §1245 recapture, recognized in 2026 | 100,000 |\n| Gross profit for the installment method | $40,000 |\n| Gross profit percentage ($40,000 ÷ $200,000) | 20% |\n| Installment gain on the $40,000 down payment | $8,000 |\n\nFor 2026 Kodiak reports $100,000 + $8,000 = $108,000, the answer. Logan's skid steer in Exercise 1's [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution) shows the other case: its gain was less than its depreciation, so all of it was recapture and nothing was left for the installment method.",
+      "followups": [
+        "What would Kodiak report in 2027?",
+        "Does interest on the note change the gain?",
+        "How did Logan's draft get the skid steer wrong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00775.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute adjusted basis.** $150,000 cost - $100,000 depreciation = $50,000.\n2. **Compute the total gain.** $200,000 - ($50,000 + $10,000 of selling expenses) = $140,000.\n3. **Compute §1245 recapture.** Lesser of the $140,000 gain or the $100,000 of depreciation = $100,000, all recognized in 2026.\n4. **Find the gross profit for the installment method.** $140,000 - $100,000 = $40,000.\n5. **Find the contract price.** The buyer assumes no debt, so it is the $200,000 selling price.\n6. **Compute the gross profit percentage.** $40,000 ÷ $200,000 = 20%.\n7. **Apply it to the 2026 payments.** Only the $40,000 down payment: 20% × $40,000 = $8,000.\n8. **Add the pieces for 2026.** $100,000 + $8,000 = $108,000.\n9. **Check the total.** Four later payments × $8,000 = $32,000, and $108,000 + $32,000 = $140,000, the whole gain.\n\nAnswer: $108,000.\n\nOn an installment sale of depreciated property, take the recapture out first, then compute the gross profit percentage. Doing it in the other order gives the 70% that leads to $28,000.",
+      "followups": [
+        "What if the equipment had sold for $140,000?",
+        "Where does the recapture appear on Form 6252?",
+        "What if the selling expenses were $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00775.mcq-explain-choices": 1,
+    "MCQ-TCP-00775.mcq-concept": 1,
+    "MCQ-TCP-00775.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00411",
+  "hash": "54fa9c0b8fe3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00411.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. In Texas, salaries earned during the marriage are community income, half owned by each spouse. Filing separately, Dina reports half of the couple's $90,000 + $30,000 = $120,000, whoever earned it.\n\n**$15,000.** This splits only Dina's own salary: $30,000 ÷ 2. Ray's $90,000 is community income too, so half of it, $45,000, is hers.\n\n**$30,000.** This reports only what Dina earned, as a spouse in a state without community property would. In a community property state, each spouse reports half of the community income.\n\n**$45,000.** This picks up half of Ray's salary but leaves out Dina's half of her own. She reports $45,000 + $15,000.\n\n**$60,000.** This is the answer. ($90,000 + $30,000) ÷ 2 = $60,000. Ray reports the other $60,000.\n\nThe split matters only because Ray and Dina file separately. On a joint return they would report all $120,000 together, so it would make no difference who earned what.",
+      "followups": [
+        "Which states are community property states?",
+        "What would Dina report if they lived in Ohio?",
+        "Does filing jointly change the total the couple reports?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00411.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how community property law changes who reports income.\n\nIn plain English, the community property states treat earnings during the marriage as belonging to both spouses equally, whoever earned them, and the income tax follows that ownership. So when spouses file separate returns, each reports half of the community income. The community property states are Arizona, California, Idaho, Louisiana, Nevada, New Mexico, Texas, Washington, and Wisconsin.\n\n| Spouse | Salary earned | Own half | Half of the other's | Reported |\n|---|---:|---:|---:|---:|\n| Ray | $90,000 | $45,000 | $15,000 | $60,000 |\n| Dina | 30,000 | 15,000 | 45,000 | 60,000 |\n| Total | $120,000 | | | $120,000 |\n\nOn a joint return the split would not matter, because the couple reports all $120,000 together. It matters on separate returns, where Dina, the lower earner, reports $30,000 more than she earned. See [Community Property](/reg/taxation-of-individuals/gross-income#community-property).",
+      "followups": [
+        "Is income earned before the marriage split too?",
+        "Can Ray shift his salary to Dina in a non-community state?",
+        "What filing threshold applies to a married filing separately spouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00411.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the state.** Texas is one of the community property states, and Ray and Dina lived there all year, so their earnings during the marriage are community income.\n2. **Identify the community income.** Both salaries were earned during the marriage: $90,000 + $30,000 = $120,000.\n3. **Split it in half.** Each spouse owns half of the community income, whoever earned it: $120,000 ÷ 2 = $60,000.\n4. **Report on the separate return.** Dina reports $60,000, and so does Ray. Check: $60,000 + $60,000 = $120,000, the couple's total.\n\nOn the exam, a community property state plus separate returns is the signal to add the spouses' earnings and halve them.",
+      "followups": [
+        "What if Dina had earned $50,000 instead?",
+        "How much salary does Ray report on his return?",
+        "Would the answer change if they lived in California?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00411.mcq-explain-choices": 1,
+    "MCQ-REG-00411.mcq-concept": 1,
+    "MCQ-REG-00411.mcq-steps": 1
+  }
+}

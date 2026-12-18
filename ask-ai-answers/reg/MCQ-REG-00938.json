@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00938",
+  "hash": "4b1169ffa608",
+  "answers": [
+    {
+      "id": "MCQ-REG-00938.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a court will decide the scope of the engagement from the evidence. A CPA's duty reaches as far as the work the CPA agreed to do, and without a written letter, what was agreed becomes a question of fact.\n\n**No duty, because nothing was put in writing.** A duty to a client comes from the engagement, written or oral. The CPA clearly agreed to do work for Polar, so she owes reasonable care in doing it. The lack of a letter makes the scope harder to prove; it does not erase the duty.\n\n**Treated as having agreed to an audit.** Nothing presumes that an unwritten engagement is an audit. The missing letter leaves the scope open, and the court must find what the CPA actually undertook.\n\n**Liable, because a CPA must detect any theft.** A CPA has no general duty to detect theft in every record she touches. She must look for it only if she agreed to, and must report it if she notices signs of it during the work. The facts establish neither.\n\n**A court will decide the scope from the evidence.** This is the answer. In *1136 Tenants' Corp. v. Max Rothenberg & Co.*, accountants with no written letter said they had been hired only to write up the books. The court decided the scope from the evidence and held them liable for failing to tell the client about missing invoices they had noted in their working papers. Polar's dispute is the same kind: the court will weigh the evidence of what the CPA agreed to do.\n\nThe practical lesson is the one the case teaches: an engagement letter that states the services, the returns and periods covered, and what the CPA will not do keeps the scope from becoming a fight later.",
+      "followups": [
+        "What should a tax engagement letter include?",
+        "What if she had noticed missing invoices during the work?",
+        "Does an engagement letter stop every negligence claim?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00938.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how far a CPA's duty to a client reaches. In plain English: the CPA is responsible for the work she agreed to do, and the engagement letter is the usual proof of what that was.\n\nThe rule has three parts:\n\n- **The engagement sets the duty.** A CPA engaged only to prepare returns or write up the books has not agreed to an audit and generally has no duty to search for errors or theft beyond what that work involves.\n- **Signs of a problem must be reported.** A CPA who notices signs of a problem during the work, such as missing invoices or unexplained payments, must tell the client, even if investigating them is outside the engagement.\n- **Without a letter, a court decides the scope.** When there is no written engagement letter, the court determines what the CPA agreed to do from the evidence, as in *1136 Tenants' Corp. v. Max Rothenberg & Co.*\n\nPolar hired its CPA by phone to keep its books and do its taxes. Polar says she agreed to check for irregularities; she says she agreed only to write up the books and prepare returns. With no letter, neither account controls, and the court will decide from the evidence. Even if it finds a limited engagement, she would be liable had she noticed signs of the theft and stayed silent.\n\nSee [The Scope of the Engagement](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#the-scope-of-the-engagement) in the chapter.",
+      "followups": [
+        "Why were the accountants liable in 1136 Tenants?",
+        "Must a tax preparer verify the client's information?",
+        "What should a letter say the CPA will not do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00938.mcq-explain-choices": 1,
+    "MCQ-REG-00938.mcq-concept": 1
+  }
+}

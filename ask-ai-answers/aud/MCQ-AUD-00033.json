@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00033",
+  "hash": "4ab69cf1d763",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00033.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is his brother owning Kodiak stock that he knows is material to the brother. The tax partner is a covered member because he is a partner in the office where the lead engagement partner primarily practices, and a close relative's financial interest that is material to the relative and known to such a partner impairs independence.\n\n**His mother owns Kodiak stock material to her, but he does not know of it.** The mother is a close relative and her interest is material to her, but the test also requires that the partner know of it. Without that knowledge, her holding does not impair independence.\n\n**His brother owns Kodiak stock that he knows is material to the brother.** This is the answer. A brother is a close relative, the interest is material to him, and the partner knows it. The close-relative rule for financial interests reaches not only the engagement team but also partners in the lead engagement partner's office, so every condition is met.\n\n**His adult son, not his dependent, owns stock immaterial to the son.** A nondependent son is a close relative, not immediate family. A close relative's interest impairs independence only if it is material to the relative and known, and this one is immaterial. Had the son been a dependent, he would be immediate family, and any direct interest would impair independence.\n\n**A Denver staff accountant with no role on the audit owns 10 Kodiak shares.** Only partners in the lead engagement partner's office are covered members because of where they practice. A staff accountant with no role on the audit is not covered, so the accountant's shares do not matter.\n\nTwo steps solve it: first decide who is a covered member, then apply the close-relative test of material and known.",
+      "followups": [
+        "Would a dependent son's immaterial shares impair independence?",
+        "What if the brother held a key position at Kodiak?",
+        "Who else counts as a covered member besides office partners?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00033.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: who is a covered member, and how a close relative's financial interest is treated.\n\n**Step 1: the covered member.** A partner in the office where the lead attest engagement partner primarily practices is a covered member, even with no role on the engagement. So the Denver tax partner is covered. A Denver staff accountant with no role is not, because the office test reaches only partners.\n\n**Step 2: the relatives.** The Code treats immediate family (spouse, spousal equivalent, dependents) almost like the covered member, and close relatives (parents, siblings, nondependent children) more leniently. A close relative's financial interest impairs independence only when it is:\n\n- material to the relative, and\n- known to a member of the engagement team or to certain other covered members, such as partners in the lead partner's office.\n\n| Relative | Close relative? | Material to the relative? | Known to the partner? | Impairs? |\n|---|---|---|---|---|\n| Mother | Yes | Yes | No | No |\n| Brother | Yes | Yes | Yes | Yes |\n| Nondependent son | Yes | No | Does not matter | No |\n\nOnly the brother's holding meets every condition, so it impairs the firm's independence. See [Employment and Family Relationships](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#employment-and-family-relationships).",
+      "followups": [
+        "Is a dependent child treated as a close relative?",
+        "What if his mother told him about her shares?",
+        "Does the 10-hour test apply to this tax partner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00033.mcq-explain-choices": 1,
+    "MCQ-AUD-00033.mcq-concept": 1,
+    "MCQ-AUD-00033.mcq-remember": 1
+  }
+}

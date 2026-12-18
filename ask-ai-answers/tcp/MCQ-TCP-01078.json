@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01078",
+  "hash": "c71e7a5bb5c6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01078.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $31,500. The built-in gains tax reaches gain recognized during the 5-year recognition period on assets held at conversion, but only to the extent of each asset's built-in gain at conversion. Here the land's whole $150,000 gain qualifies, and it is taxed at 21%.\n\n**$12,600.** This taxes the machinery's $60,000 gain (21% × $60,000). Brown Bear bought the machinery in 2024, after it became an S corporation, so none of its gain existed at conversion. That gain passes through to Taylor with no corporate tax.\n\n**$31,500.** This is the answer. The land had $200,000 of built-in gain on January 1, 2023, but Brown Bear recognizes only $250,000 - $100,000 = $150,000 when it distributes the land. The recognized built-in gain is the smaller amount, $150,000, and 21% × $150,000 = $31,500.\n\n**$42,000.** This taxes the $200,000 of built-in gain measured at conversion. The tax applies to gain actually recognized, limited by the built-in gain at conversion; it never taxes more than the gain recognized. The land lost $50,000 of value after the conversion, so only $150,000 is recognized.\n\n**$44,100.** This taxes both assets: 21% × ($150,000 + $60,000). The land part is right, but the machinery was not held at conversion, so its gain is not built-in gain.\n\nTwo other limits could apply but do not here. Taxable income, figured as if Brown Bear were a C corporation, exceeds its gains, and the $150,000 taxed is less than the $200,000 of net unrealized built-in gain at conversion.",
+      "followups": [
+        "What if the land had risen to $400,000 instead?",
+        "Would a 2028 liquidation owe any built-in gains tax?",
+        "How does the tax affect Taylor's stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01078.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the built-in gains tax when a former C corporation liquidates. The idea: a C corporation that elects S status cannot escape the corporate tax on appreciation it built up as a C corporation just by switching. For 5 years after the conversion, gain on assets it brought into S status is taxed at the corporate level, but only the part that existed at conversion.\n\nThe rule: if an S corporation sells or distributes an asset during the 5-year recognition period that begins on its first S day, it pays tax at 21% on the gain to the extent of that asset's built-in gain at conversion. A liquidating distribution counts. Appreciation after the conversion is not taxed, and an asset acquired after the conversion has no built-in gain. The taxed amount is also capped by taxable income figured as if the corporation were a C corporation and, over the whole period, by its net unrealized built-in gain at conversion. The tax passes through to the shareholders as a loss.\n\nApplied here: the recognition period runs from January 1, 2023, through December 31, 2027, so the 2026 liquidation is inside it. The land's gain is $150,000, less than its $200,000 of built-in gain at conversion, so all $150,000 is taxed: $31,500. The machinery, bought in 2024, carries no built-in gain.\n\nSee [Built-In Gains Tax in a Liquidation](/tcp/entity-tax-planning/formation-and-liquidation#built-in-gains-tax-in-a-liquidation).",
+      "followups": [
+        "What if Brown Bear's taxable income were only $100,000?",
+        "When would a liquidation avoid the tax entirely?",
+        "What net gain from the land passes through to Taylor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01078.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the period.** S status began January 1, 2023, so the recognition period runs through December 31, 2027. The 2026 liquidation is inside it.\n2. **Built-in gain at conversion.** Land: $300,000 - $100,000 = $200,000. The machinery was bought in 2024, so it has none.\n3. **Gain recognized now.** Land: $250,000 - $100,000 = $150,000. Machinery: $100,000 - $40,000 = $60,000.\n4. **Recognized built-in gain.** Land: the smaller of $150,000 and $200,000, or $150,000. Machinery: $0.\n5. **Check the limits.** Taxable income exceeds the gains, and $150,000 is under the $200,000 of net unrealized built-in gain.\n6. **Tax.** 21% × $150,000 = $31,500.\n\nThe answer is $31,500. On the exam, compare each asset's gain now with its gain at conversion and tax the smaller.",
+      "followups": [
+        "How much gain passes through to Taylor after the tax?",
+        "What if the land had been worth $350,000 at liquidation?",
+        "Does the machinery's gain pass through as ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01078.mcq-explain-choices": 1,
+    "MCQ-TCP-01078.mcq-concept": 1,
+    "MCQ-TCP-01078.mcq-steps": 1
+  }
+}

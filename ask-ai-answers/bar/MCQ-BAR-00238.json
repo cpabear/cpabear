@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00238",
+  "hash": "7163d85be46a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00238.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 6,561 units. The NPV is zero when the annual after-tax cash flow just recovers the $400,000 investment in present value: $400,000 ÷ 3.790787 = $105,519 a year.\n\n**5,200 units.** This is the volume at which the machine adds no operating income: $25 × 5,200 = $130,000, which just covers the $50,000 service contract and $80,000 of depreciation. The annual cash flow is then ($130,000 - $50,000) × 75% + $20,000 = $80,000, which gets the $400,000 back over five years with nothing earned on it. At 10%, the NPV is negative, about ($96,737).\n\n**6,221 units.** This ignores income taxes: it sets $25Q - $50,000 = $105,519, so Q = $155,519 ÷ $25 = 6,221. The savings are taxed at 25%, and depreciation saves $20,000 of tax a year; both belong in the cash flow.\n\n**6,561 units.** This is the answer. Depreciation is $400,000 ÷ 5 = $80,000, which saves $80,000 × 25% = $20,000 of tax. The after-tax savings must supply the rest: $105,519 - $20,000 = $85,519, or $85,519 ÷ 75% = $114,025 before tax. Adding back the contract, ($114,025 + $50,000) ÷ $25 = 6,561 units.\n\n**7,628 units.** This leaves out the $20,000 depreciation tax shield, so it asks the after-tax savings, net of the contract, to cover all $105,519: ($105,519 ÷ 75% + $50,000) ÷ $25 = 7,628.\n\nThe 8,000-unit budget does not enter the computation. It shows the cushion: volume could fall about 18% before the machine stops earning its 10% return.",
+      "followups": [
+        "How would the flip volume change at a 30% tax rate?",
+        "Why is 5,200 units lower than the flip volume?",
+        "What is the machine's NPV at the budgeted 8,000 units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00238.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the flip value: the value of one assumption at which the NPV is exactly zero, with every other assumption at its base value.\n\nThe idea: instead of asking \"what is the NPV at 8,000 units?\", ask \"how low can volume go before the machine stops earning its 10% return?\" That turns an abstract NPV into a question management can judge.\n\nThe rule: set the annual after-tax cash flow equal to the investment divided by the annuity factor, then solve for the assumption. Only the savings depend on volume; the depreciation tax shield depends on the investment.\n\n($25 × Q - $50,000) × 75% + $80,000 × 25% = $400,000 ÷ 3.790787 = $105,519\n\nSo ($25 × Q - $50,000) × 75% = $85,519, which makes $25 × Q - $50,000 = $114,025 and Q = 6,561 units. Against the 8,000-unit budget, volume could fall about 18% before the decision flips.\n\nThe flip point sits well above 5,200 units, the volume at which the machine adds no operating income. At 5,200 units the machine only gets its $400,000 back over five years; at 6,561 it also earns the 10% the money could earn elsewhere. The chapter makes the same contrast between Bear Co.'s 8,701-cooler flip point and its 7,000-cooler indifference point. The answer is 6,561 units. See [Where the Decision Flips](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#where-the-decision-flips).",
+      "followups": [
+        "What is the flip value for the discount rate?",
+        "How is a flip point different from accounting breakeven?",
+        "How much NPV does each 1,000 units add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00238.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the annual cash flow needed.** $400,000 ÷ 3.790787 = $105,519 a year after tax.\n2. **Take out the depreciation tax shield.** Depreciation is $400,000 ÷ 5 = $80,000, which saves $80,000 × 25% = $20,000 of tax. The savings must supply $105,519 - $20,000 = $85,519 after tax.\n3. **Gross it up to before tax.** $85,519 ÷ 75% = $114,025 of savings, net of the contract.\n4. **Add back the contract.** $114,025 + $50,000 = $164,025 of labor savings.\n5. **Divide by the saving per unit.** $164,025 ÷ $25 = 6,561 units.\n6. **Compare with the budget.** (8,000 - 6,561) ÷ 8,000 = 18%, so volume can fall about 18% before the NPV turns negative.\n\nThe answer is 6,561 units.\n\nOn the exam, work back from the required cash flow in this order: tax shield out, gross up for tax, contract back in, divide by the saving per unit. The wrong choices each drop one piece: taxes, the tax shield, or the time value of money.",
+      "followups": [
+        "What if the service contract were priced per unit?",
+        "How would I find the flip value for the labor saving?",
+        "Why divide by 75% rather than multiply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00238.mcq-explain-choices": 1,
+    "MCQ-BAR-00238.mcq-concept": 1,
+    "MCQ-BAR-00238.mcq-steps": 1
+  }
+}

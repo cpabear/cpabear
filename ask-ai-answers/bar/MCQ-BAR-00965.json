@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00965",
+  "hash": "8ec5ba97cc30",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00965.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"MD&A as RSI, presented before its enterprise fund statements.\" MD&A is required of special-purpose governments as well as general-purpose governments, and for every government it is RSI that comes before the basic financial statements.\n\n**No MD&A, because only general-purpose governments present it.** GASB requires MD&A of special-purpose governments too. A water authority's readers need the same plain-language guide to its statements that a city's readers do.\n\n**MD&A as RSI, presented after the notes with the other RSI.** The classification is right, but the placement is not. MD&A is the only RSI presented before the basic financial statements, for a special-purpose government just as for a city. Any other RSI follows the notes.\n\n**MD&A as RSI, presented before its enterprise fund statements.** This is the answer. A special-purpose government engaged only in business-type activities presents only the statements required for enterprise funds, with their notes. Its report opens with MD&A, then the statement of net position; the statement of revenues, expenses, and changes in fund net position; the statement of cash flows; the notes; and any other RSI.\n\n**MD&A within its basic financial statements, covered by the opinion.** MD&A is RSI for every government. The auditor applies limited procedures to it and expresses no opinion on it, whatever kind of government issues it.",
+      "followups": [
+        "Which statements does a business-type special-purpose government present?",
+        "Does a city's MD&A discuss a component unit like this?",
+        "What other RSI might the water authority present?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00965.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests whether MD&A applies to special-purpose governments, and where it goes in their reports.\n\nThe idea: MD&A exists to explain a government's statements to readers who are not accountants. A water authority or a transit district has readers like that too, so it presents MD&A just as a city or county does. What changes is the set of statements that follow it, not MD&A's status or position.\n\nThe rule: MD&A is required of special-purpose governments as well as general-purpose governments. A special-purpose government engaged only in business-type activities presents only the statements required for enterprise funds, with notes, preceded by MD&A and followed by any other RSI.\n\n| Order | Panda Regional Water Authority's report | Kind of information |\n|---|---|---|\n| 1 | MD&A | RSI |\n| 2 | Statement of net position | Basic financial statement |\n| 3 | Statement of revenues, expenses, and changes in fund net position | Basic financial statement |\n| 4 | Statement of cash flows | Basic financial statement |\n| 5 | Notes | Part of the basic financial statements |\n| 6 | Any other RSI | RSI |\n\nThe authority issues its own statements, so it presents its own MD&A, as RSI, ahead of them. That is why the answer is MD&A as RSI, presented before its enterprise fund statements. See [Component Units and Special-Purpose Governments](/bar/governmental-financial-statements/managements-discussion-and-analysis#component-units-and-special-purpose-governments).",
+      "followups": [
+        "Does the authority present government-wide statements too?",
+        "What does the auditor do with the authority's MD&A?",
+        "Would a transit district follow the same rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00965.mcq-explain-choices": 1,
+    "MCQ-BAR-00965.mcq-concept": 1,
+    "MCQ-BAR-00965.mcq-remember": 1
+  }
+}

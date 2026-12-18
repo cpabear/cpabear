@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00725",
+  "hash": "e5988adecaa3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00725.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. For assets held and used, the impairment test has two steps. The undiscounted cash flows of $2,100,000 fall short of the $2,400,000 carrying amount, so the group is not recoverable, and the loss is the excess of the carrying amount over fair value: $2,400,000 - $1,800,000 = $600,000.\n\n**$300,000.** This measures the loss against the undiscounted cash flows: $2,400,000 - $2,100,000. Those cash flows decide only whether the carrying amount is recoverable; the loss is measured against fair value. This common error usually understates the loss.\n\n**$500,000.** This measures the loss against the present value of Grizzly's own forecasts: $2,400,000 - $1,900,000. The loss is the excess of the carrying amount over fair value, which the appraisal supports at $1,800,000.\n\n**$600,000.** This is the answer, computed above.\n\n**$640,000.** This subtracts the $40,000 of costs to sell: $2,400,000 - ($1,800,000 - $40,000). Fair value less costs to sell is the measure for assets held for sale. Grizzly plans to keep using the group, so it is held and used, and the loss is measured against fair value alone.\n\nThe auditor would also test the forecasts against approved budgets and recent results, and evaluate the support for the appraisal.",
+      "followups": [
+        "What if the undiscounted cash flows exceeded $2,400,000?",
+        "How does the auditor evaluate the appraiser's fair value?",
+        "When would costs to sell enter the measurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00725.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the impairment test for assets held and used, and the mechanics the auditor checks in management's test.\n\nASC 360 tests impairment in two steps:\n\n1. **Recoverability.** Compare the carrying amount of the asset group with the undiscounted cash flows expected from using the assets and eventually disposing of them. If those cash flows equal or exceed the carrying amount, no loss is recognized, even if fair value is lower.\n2. **Measurement.** If the carrying amount is not recoverable, the loss is the amount by which the carrying amount exceeds the group's fair value.\n\nEach step uses its own number, and the chapter names two common errors: measuring the loss against the undiscounted cash flows instead of fair value, which usually understates it, and using discounted cash flows in the recoverability step, which can report a loss on assets that are recoverable.\n\nFor Grizzly's group:\n\n| Step | Comparison | Result |\n|---|---|---|\n| Recoverability | $2,100,000 of undiscounted cash flows against a $2,400,000 carrying amount | Not recoverable |\n| Measurement | $2,400,000 carrying amount - $1,800,000 fair value | $600,000 loss |\n\nThe $1,900,000 present value is neither number the test uses, and the $40,000 of costs to sell applies to assets held for sale. The auditor also tests the forecasts against approved budgets, recent results, and management's plans, and evaluates the appraisal. See [Evaluating Management's Impairment Test](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#evaluating-managements-impairment-test).",
+      "followups": [
+        "What if Grizzly planned to sell the group instead?",
+        "What does the auditor check about the appraisal?",
+        "How could a forecast for an idle line fail review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00725.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the group.** Grizzly plans to keep using it, so it is held and used, and costs to sell do not apply.\n2. **Test recoverability with undiscounted cash flows.** $2,100,000 is less than the $2,400,000 carrying amount, so the carrying amount is not recoverable and a loss must be measured.\n3. **Measure the loss against fair value.** $2,400,000 - $1,800,000 = $600,000.\n4. **Set aside the other figures.** The $1,900,000 present value is not used in either step, and the $40,000 of costs to sell would matter only for assets held for sale.\n\nGrizzly should recognize an impairment loss of $600,000.\n\nOn the exam, undiscounted cash flows answer \"is there a loss?\" and fair value answers \"how much?\" Never measure the loss with the number that triggered it.",
+      "followups": [
+        "What is the group's carrying amount after the loss?",
+        "What would the loss be if fair value were $2,200,000?",
+        "How would the auditor test Grizzly's cash flow forecast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00725.mcq-explain-choices": 1,
+    "MCQ-AUD-00725.mcq-concept": 1,
+    "MCQ-AUD-00725.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00384",
+  "hash": "824c7b12dc19",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00384.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. The November injury existed at year-end, and counsel's February estimate, received before the statements were issued, supplies the amount: the minimum of a range with no best estimate.\n\n**$80,000.** This is the answer. At December 31, Year 1, the loss was probable but could not yet be estimated. On February 12, Year 2, before the March 5 issuance date, counsel estimated $80,000 to $200,000 with no best estimate. That evidence about a year-end condition is used, so Kodiak accrues the $80,000 minimum.\n\n**$130,000.** This adds the claim for the January injury: $80,000 + $50,000. That injury happened on January 20, Year 2, after year-end, so no condition existed at the balance sheet date. It is not accrued in Year 1, though it is disclosed if leaving it out would make the statements misleading.\n\n**$140,000.** This is the midpoint of the range: ($80,000 + $200,000) / 2 = $140,000. When no amount in a range is a better estimate than any other, the accrual is the minimum.\n\n**$200,000.** This accrues the top of the range. Kodiak accrues the $80,000 minimum and discloses a reasonably possible additional loss of up to $200,000 - $80,000 = $120,000.\n\nThe estimate came after year-end, but that does not delay the accrual. What matters is that the injury happened before year-end and the estimate arrived before issuance.",
+      "followups": [
+        "What if counsel's estimate came after March 5, Year 2?",
+        "How is the January injury disclosed?",
+        "What if counsel had named $150,000 as most likely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00384.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the accrual test with the window for subsequent evidence.\n\n**The accrual test.** A loss is accrued when it is probable that a liability existed at the balance sheet date and its amount can be reasonably estimated.\n\n**The window.** The likelihood test is applied as of the balance sheet date, but information that arrives before the statements are issued, about a condition that existed at year-end, is used to decide whether to accrue and how much. That includes an estimate that was not available at December 31.\n\n**Events after year-end.** A loss from an event after the balance sheet date is never accrued in the year-end statements; it is disclosed if leaving it out would mislead.\n\n| Item | Event date | Evidence | Year 1 accrual |\n|---|---|---|---|\n| November injury | Year 1 | Probable at year-end; February estimate $80,000 to $200,000, no best estimate | $80,000 (minimum) |\n| January injury | January 20, Year 2 | Expected loss $50,000 | $0; disclose if needed |\n\n```journal\nDec 31, Year 1\nDr. Litigation loss[lo] 80,000\nCr. Litigation liability[l] 80,000\n```\n\nSo Kodiak's Year 1 accrued litigation liability is $80,000, with a note disclosing up to $120,000 more. See [Events After the Balance Sheet Date](/far/liabilities/contingencies-and-commitments#events-after-the-balance-sheet-date).",
+      "followups": [
+        "Why does a February estimate change the December 31 balance sheet?",
+        "What would Kodiak have disclosed with no estimate at all?",
+        "Does a claim filed in January over a December event count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00384.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Date the events.** The first injury happened in November, Year 1. The second happened January 20, Year 2.\n2. **Mark the window.** The statements were issued March 5, Year 2. Evidence before then about the November injury is used.\n3. **Test the November injury.** At year-end the loss was probable but not estimable. The February 12 estimate arrived inside the window, so the loss is now estimable.\n4. **Measure it.** The range is $80,000 to $200,000 with no best estimate, so accrue the minimum: $80,000.\n5. **Test the January injury.** It happened after year-end, so no condition existed at December 31, Year 1. Accrue $0; disclose if needed.\n6. **Answer.** $80,000 + $0 = $80,000.\n7. **Note the disclosure.** Reasonably possible additional loss: $200,000 - $80,000 = $120,000.\n\nOn the exam, an estimate that arrives after year-end but before issuance can create an accrual that did not exist on December 31's information alone.",
+      "followups": [
+        "What if the November loss were only reasonably possible?",
+        "What if the November suit settled in February?",
+        "What if the second injury happened on December 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00384.mcq-explain-choices": 1,
+    "MCQ-FAR-00384.mcq-concept": 1,
+    "MCQ-FAR-00384.mcq-steps": 1
+  }
+}

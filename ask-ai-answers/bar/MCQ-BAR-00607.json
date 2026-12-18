@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00607",
+  "hash": "ce22cad72bd6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00607.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $860,000. The consideration transferred is the acquisition-date fair value of what Panda gives Kodiak's owners: $400,000 of cash plus the note at its $460,000 fair value.\n\n**$860,000.** This is the answer: $400,000 + $460,000.\n\n**$875,000.** This adds the $15,000 of costs to issue the note. Debt issue costs reduce the carrying amount of the debt; they are paid to others, not to the sellers, and are not part of the price.\n\n**$895,000.** This adds the $35,000 of legal fees. Acquisition-related costs are expensed as incurred, not added to the price paid for the business.\n\n**$900,000.** This measures the note at its $500,000 face amount: $400,000 + $500,000. A liability incurred to the former owners is measured at its fair value on the acquisition date. The $40,000 difference between face and fair value is a discount on the note, not part of the price.",
+      "followups": [
+        "How does Panda record the note's issue costs?",
+        "Why is the note worth less than its face amount?",
+        "What if Panda gave the sellers land instead of a note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00607.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into the consideration transferred and what stays out.\n\nThe idea: the consideration transferred is the price of the business, everything the acquirer gives the former owners for it, each piece at fair value on the acquisition date. Money paid to lawyers and advisers for doing the deal, or to issue securities, does not go to the owners, so it is not part of the price.\n\nThe rule:\n\n| Component | Measured at |\n|---|---|\n| Cash | Amount paid |\n| Shares issued | Fair value on the acquisition date |\n| Other assets transferred | Fair value (any difference from carrying amount is a gain or loss) |\n| Liabilities to the former owners, such as a note | Fair value on the acquisition date |\n| Contingent consideration | Fair value on the acquisition date |\n\nTransaction costs are never part of the consideration. They are expensed, with one exception: costs to issue shares reduce additional paid-in capital, and costs to issue debt reduce the carrying amount of the debt.\n\nFor Panda:\n\n- Cash: $400,000.\n- Note to the sellers: $460,000 fair value, not the $500,000 face amount.\n- Costs to issue the note: $15,000, which reduce the note's carrying amount to $460,000 - $15,000 = $445,000.\n- Legal fees: $35,000, expensed.\n\nConsideration transferred: $400,000 + $460,000 = $860,000. See [Measuring the Consideration Transferred](/bar/technical-accounting-combinations-and-reporting/business-combinations#measuring-the-consideration-transferred).",
+      "followups": [
+        "How are costs to issue shares treated?",
+        "What if the earn-out were part of the deal?",
+        "Is the legal fee ever capitalized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00607.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what goes to the sellers.** Cash of $400,000 and a 3-year note.\n2. **Measure the note at fair value.** $460,000, not the $500,000 face amount.\n3. **Add them.** $400,000 + $460,000 = $860,000.\n4. **Route the costs elsewhere.** The $35,000 of legal fees is expensed. The $15,000 of issue costs reduces the note's carrying amount.\n\nThe answer is $860,000.\n\nOn the exam, ask of each amount in the stem whether it goes to the former owners. Only what does, at fair value, is consideration.",
+      "followups": [
+        "What carrying amount does the note start with?",
+        "What if the note's fair value equaled its face?",
+        "Would the $35,000 change goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00607.mcq-explain-choices": 1,
+    "MCQ-BAR-00607.mcq-concept": 1,
+    "MCQ-BAR-00607.mcq-steps": 1
+  }
+}

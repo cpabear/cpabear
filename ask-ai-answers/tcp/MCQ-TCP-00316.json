@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00316",
+  "hash": "45f8c33dc2a6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00316.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $658,000. The adjustments start at the bottom of the chain. Salmon Logistics' basis in Sloth Security rises by $120,000 - $25,200 = $94,800, and that adjustment tiers up into Grizzly's basis in Salmon Logistics along with Salmon Logistics' own $80,000 - $16,800 = $63,200.\n\n**$563,200.** This adjusts only for Salmon Logistics' own income and tax: $500,000 + $63,200. It leaves out Sloth Security entirely. Salmon Logistics owns Sloth Security, so the increase in Salmon Logistics' basis in the Sloth Security stock makes Salmon Logistics itself more valuable, and that adjustment carries up to Grizzly.\n\n**$658,000.** This is the answer: $500,000 + $63,200 + $94,800. Grizzly's basis in its middle-tier subsidiary reflects the results of every member below it, each net of the tax allocated to it.\n\n**$683,200.** This leaves out the $25,200 of tax allocated to Sloth Security: $500,000 + $63,200 + $120,000. That tax reduces Salmon Logistics' basis in the Sloth Security stock, and the reduction tiers up just as the income does.\n\n**$700,000.** This adds both subsidiaries' taxable income, $500,000 + $80,000 + $120,000, but subtracts none of the tax. Federal income tax allocated to a member is a noncapital, nondeductible expense that reduces basis, at each level.\n\nSalmon Logistics' $200,000 starting basis in Sloth Security is there to distract. Only the change in that basis tiers up, so the starting figure does not enter Grizzly's computation.",
+      "followups": [
+        "What is Salmon Logistics' ending basis in Sloth Security?",
+        "What if Sloth Security paid Salmon Logistics a dividend?",
+        "Why are adjustments made from the lowest tier up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00316.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests investment adjustments in a chain of subsidiaries.\n\nIn plain English, Grizzly owns Salmon Logistics, and part of what makes Salmon Logistics worth more is the subsidiary it owns. When Sloth Security earns after-tax income, Salmon Logistics' investment in Sloth Security grows, and so does Grizzly's investment in Salmon Logistics. The rules carry each change up the chain so that no member's income is taxed twice when stock is later sold at any level.\n\nThe rule from the chapter: in a chain, the investment adjustments are made from the **lowest tier up**. A lower-tier subsidiary's items adjust its owner's basis in its stock first, and that adjustment is carried up into the owner's own adjustment, so the parent's basis in a middle-tier subsidiary reflects the results of every member below it.\n\n| Level | Taxable income | Allocated tax | Net adjustment |\n|---|---:|---:|---:|\n| Sloth Security, adjusting Salmon Logistics' basis in its stock | $120,000 | ($25,200) | $94,800 |\n| Salmon Logistics' own items | 80,000 | (16,800) | 63,200 |\n| Grizzly's basis in Salmon Logistics rises by | | | $158,000 |\n\nGrizzly's ending basis is $500,000 + $158,000 = $658,000. See [Tiered Subsidiaries](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#tiered-subsidiaries).",
+      "followups": [
+        "How would a dividend from Salmon Logistics change this?",
+        "What if Sloth Security had a loss the group used?",
+        "Does Grizzly ever adjust basis in Sloth Security directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00316.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start at the bottom tier.** Sloth Security's net adjustment: $120,000 - $25,200 = $94,800. Salmon Logistics' basis in the Sloth Security stock rises by that amount.\n2. **Compute the middle tier's own items.** Salmon Logistics: $80,000 - $16,800 = $63,200.\n3. **Tier up.** Grizzly's adjustment is Salmon Logistics' own $63,200 plus the $94,800 carried up: $158,000.\n4. **Compute Grizzly's ending basis.** $500,000 + $158,000 = $658,000.\n\nAnswer: $658,000.\n\nCheck: the group's after-tax income below Grizzly is ($80,000 + $120,000) - ($16,800 + $25,200) = $200,000 - $42,000 = $158,000. With no dividends, that is the whole increase. When a chain question gives a lower-tier member's starting basis, you need it only for that member's own ending basis.",
+      "followups": [
+        "What if Grizzly sold Salmon Logistics for $700,000?",
+        "When does Salmon Logistics' starting basis matter?",
+        "How would a CNOL from Sloth Security tier up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00316.mcq-explain-choices": 1,
+    "MCQ-TCP-00316.mcq-concept": 1,
+    "MCQ-TCP-00316.mcq-steps": 1
+  }
+}

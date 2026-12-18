@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00576",
+  "hash": "3b6e6399706c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00576.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,700. The future deduction is the year-end balance in the allowance: amounts expensed in the books but not yet written off for tax.\n\n**$8,400.** This is the Year 2 increase: the allowance grew by $90,000 - $50,000 = $40,000, and $40,000 × 21% = $8,400. That is the year's deferred tax benefit. The year-end balance also includes the $30,000 × 21% = $6,300 carried in from Year 1.\n\n**$10,500.** This is the tax effect of the write-offs: $50,000 × 21%. Those accounts were deducted for tax in Year 2 when Grizzly wrote them off, so they no longer give a future deduction. They reduce the allowance rather than add to it.\n\n**$14,700.** This is the answer. The allowance ends Year 2 at $30,000 + $90,000 - $50,000 = $70,000. Every dollar of it will be deducted when the accounts are written off, so the deferred tax asset is $70,000 × 21% = $14,700.\n\n**$18,900.** This applies the rate to the year's credit loss expense: $90,000 × 21%. It skips both the opening balance and the write-offs. The deferred tax asset rests on the year-end allowance.\n\nThe $1,200,000 of gross receivables is there to distract. The temporary difference is the allowance, not the receivables.",
+      "followups": [
+        "What entry records the Year 2 deferred tax benefit?",
+        "Does an accrued warranty liability work the same way?",
+        "When would this deferred tax asset need a valuation allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00576.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the deferred tax asset that comes from the allowance for credit losses.\n\nIn the books, a company estimates credit losses and expenses them before any account goes bad. For tax, a bad debt is deductible only when a specific account is written off. So the books take the expense first, and the deduction follows later. Every dollar sitting in the allowance is a future tax deduction, a deductible temporary difference that creates a deferred tax asset.\n\nIn basis terms, the receivables' tax basis is the gross $1,200,000, while their book basis is $1,200,000 - $70,000 = $1,130,000. The $70,000 gap is exactly the allowance, which is why the gross amount does not change the answer.\n\nRoll the allowance forward to find the year-end balance:\n\n| Allowance for credit losses | Amount |\n|---|--:|\n| January 1, Year 2 | $30,000 |\n| Credit loss expense | 90,000 |\n| Accounts written off | (50,000) |\n| December 31, Year 2 | $70,000 |\n\nThe deferred tax asset is $70,000 × 21% = $14,700. It began the year at $6,300, so Grizzly records an $8,400 deferred tax benefit for Year 2:\n\n```journal\nDec 31, Year 2\nDr. Deferred tax asset[a] 8,400\nCr. Income tax expense[x] 8,400\n```\n\nSee [Deferred Tax Asset](/far/special-topics-and-transactions/accounting-for-income-taxes#deferred-tax-asset).",
+      "followups": [
+        "Why are write-offs deductible but credit loss expense isn't?",
+        "How would the asset change if write-offs exceeded the expense?",
+        "Is this deferred tax asset reported as current?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00576.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the opening allowance.** $30,000 at January 1, Year 2.\n2. **Add the year's credit loss expense.** $30,000 + $90,000 = $120,000. This was expensed in the books but not deducted for tax.\n3. **Subtract the write-offs.** $120,000 - $50,000 = $70,000. The written-off accounts were deducted for tax this year, so they leave the temporary difference.\n4. **Apply the rate to the year-end allowance.** $70,000 × 21% = $14,700.\n5. **Check the change, if needed.** The asset was $30,000 × 21% = $6,300 at the start of the year, so the Year 2 deferred tax benefit is $14,700 - $6,300 = $8,400.\n\nFor an allowance or a warranty liability, roll the account forward first. The year-end balance drives the deferred tax asset, and the change in it drives the deferred tax benefit.",
+      "followups": [
+        "What if Grizzly had written off $100,000 instead?",
+        "How does this deferred tax asset affect total tax expense?",
+        "What if a 25% rate were enacted for future years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00576.mcq-explain-choices": 1,
+    "MCQ-FAR-00576.mcq-concept": 1,
+    "MCQ-FAR-00576.mcq-steps": 1
+  }
+}

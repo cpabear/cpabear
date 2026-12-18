@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00379",
+  "hash": "20a8865ab42b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00379.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. The final settlement realized a gain in Year 1, while the probable judgment is still a gain contingency.\n\n**$0.** This waits for the cash. A gain is realized when a settlement is reached or a judgment is final, not when the money arrives. The signed final settlement ended the uncertainty on December 18, Year 1, so Bear records the gain with a receivable for the January payment.\n\n**$150,000.** This is the answer. The settlement resolved the first suit in Year 1. The competitor is creditworthy, so the $150,000 receivable is expected to be collected.\n\n**$400,000.** This recognizes the probable judgment in place of the settlement. A gain contingency is never accrued, however likely, while a settled claim is no longer contingent at all.\n\n**$550,000.** This adds the probable judgment to the settlement: $150,000 + $400,000. Gains are not recognized before they are realized, so the supplier suit, with trial set for May, Year 2, can at most be disclosed.\n\nThe competitor's creditworthiness is there to support collection of the receivable; it does not change when the gain is realized.",
+      "followups": [
+        "What if the settlement agreement were signed in January?",
+        "How should Bear disclose the supplier suit?",
+        "What if the competitor were not creditworthy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00379.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The key word for gains is **realized**. A gain contingency is never accrued, however likely. Once the uncertainty is resolved, typically when a court judgment is final or a settlement is reached, the gain is realized and recognized, whether or not the cash has arrived.\n\nSo the dividing line is not cash, and it is not likelihood. It is whether the outcome is settled.\n\n| Suit | At December 31, Year 1 | Year 1 gain |\n|---|---|---|\n| Competitor | Final settlement signed December 18; payment due January 15 | $150,000 |\n| Supplier | Judgment probable; trial in May, Year 2 | $0; may disclose |\n\nThe settled suit is recorded with a receivable:\n\n```journal\nDec 18, Year 1\nDr. Settlement receivable[a] 150,000\nCr. Gain from litigation[g] 150,000\n```\n\nThe supplier suit, however probable, is still a gain contingency. Bear may disclose it, with care not to mislead readers about the likelihood of collecting, but records nothing. That is why the Year 1 gain is $150,000. See [Gain Contingencies](/far/liabilities/contingencies-and-commitments#gain-contingencies).",
+      "followups": [
+        "Is a jury verdict under appeal realized?",
+        "How is a settlement after year-end treated for a gain?",
+        "Why does likelihood not matter for gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00379.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the competitor suit.** A final settlement agreement was signed December 18, Year 1. The gain is realized: $150,000, with a receivable for the January 15 payment.\n2. **Check collection.** The competitor is creditworthy, so the receivable is expected to be collected in full.\n3. **Test the supplier suit.** Counsel considers a $400,000 judgment probable, but trial is not until May, Year 2. The gain is not realized: $0, disclosure only.\n4. **Add.** $150,000 + $0 = $150,000.\n\nOn the exam, \"settled\" and \"probable\" can sit side by side in a gain question. Count the settled amount, whatever the payment date, and leave the probable amount for the notes.",
+      "followups": [
+        "What if the competitor paid in December instead?",
+        "What if the supplier trial ended in December?",
+        "Where does the $150,000 receivable go on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00379.mcq-explain-choices": 1,
+    "MCQ-FAR-00379.mcq-concept": 1,
+    "MCQ-FAR-00379.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01145",
+  "hash": "99c05f756d16",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01145.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. Equity securities without significant influence are measured at fair value through net income, so each year's net income picks up the change in fair value since the last remeasurement, plus dividends.\n\n**$4,000.** This is the answer. Dividends of $3,000, plus a $3,000 gain on the 1,000 shares sold ($43,000 - $40,000 carrying amount), less a $2,000 unrealized loss on the 1,000 shares kept ($38,000 - $40,000): $3,000 + $3,000 - $2,000 = $4,000.\n\n**$6,000.** This leaves out the $2,000 decline in the shares Kodiak kept, as if unrealized losses on stock went to OCI. There is no available-for-sale category for equity securities, so the decline is in net income.\n\n**$11,000.** This is the old available-for-sale treatment of stock: dividends of $3,000 plus an $8,000 gain on the shares sold measured from their $35,000 cost, with the shares kept left alone. Under current rules, the shares were remeasured to $40 a share at the end of Year 1, and that $5,000 rise on the shares sold was already in Year 1 net income.\n\n**$14,000.** This measures both the gain on the shares sold ($8,000) and the change in the shares kept ($3,000) from the original $35 a share cost, plus dividends. That counts the $10,000 Year 1 increase a second time; it was in Year 1 net income.\n\n| Item | Amount |\n|---|---:|\n| Dividend income | $3,000 |\n| Gain on sale (1,000 × ($43 - $40)) | 3,000 |\n| Unrealized loss on shares kept (1,000 × ($38 - $40)) | (2,000) |\n| Year 2 net income | $4,000 |",
+      "followups": [
+        "What journal entry records the October 1 sale?",
+        "How would the dividends be treated under the equity method?",
+        "What if the shares had no readily determinable fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01145.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the accounting for equity securities that give the investor no significant influence. The idea: a small stake in a listed company is worth whatever the market says, so the balance sheet shows fair value and net income shows every change in it, as it happens. Dividends are simply income.\n\nThe rule: under ASC 321, investments in stock without significant influence or control are measured at fair value through net income. There is no available-for-sale category for equity securities. Dividends received are dividend income. Because the carrying amount already reflects every fair value change, the gain or loss on a later sale is only the change since the last remeasurement.\n\nApplied to Kodiak: the shares were remeasured to $80,000, or $40 a share, at the end of Year 1, and the $10,000 rise over cost went to Year 1 net income. In Year 2:\n\n- The 1,000 shares sold for $43,000 carried $40,000, a $3,000 gain.\n- The 1,000 shares kept fell from $40,000 to $38,000, a $2,000 unrealized loss.\n- The $3,000 of dividends is dividend income.\n\nYear 2 net income from the investment is $3,000 + $3,000 - $2,000 = $4,000. The chapter's section on [Equity Securities](/far/assets/investments#equity-securities) shows the same pattern for a full sale.",
+      "followups": [
+        "How would Kodiak record the loss on the shares kept?",
+        "When would Kodiak use the equity method instead?",
+        "Are the dividends ever a return of investment here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01145.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the starting carrying amount.** At December 31, Year 1, the shares were at fair value: $80,000 ÷ 2,000 = $40 a share.\n2. **Gain on the shares sold.** $43,000 - (1,000 × $40) = $3,000 gain.\n3. **Remeasure the shares kept.** $38,000 - (1,000 × $40) = $2,000 loss.\n4. **Add the dividends.** $3,000 of dividend income.\n5. **Total.** $3,000 + $3,000 - $2,000 = $4,000.\n\nThe answer is $4,000. On the exam, start every equity security computation from the last year-end fair value, not from cost.",
+      "followups": [
+        "What would the answer be if Kodiak sold all 2,000 shares?",
+        "At what amount are the remaining shares reported?",
+        "Could Kodiak use the measurement alternative for these shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01145.mcq-explain-choices": 1,
+    "MCQ-FAR-01145.mcq-concept": 1,
+    "MCQ-FAR-01145.mcq-steps": 1
+  }
+}

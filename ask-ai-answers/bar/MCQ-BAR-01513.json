@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01513",
+  "hash": "6ed054901e18",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01513.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $24,000. A nonemployee award is measured at its grant-date fair value and recognized in the same periods and the same manner as if the grantor had paid cash. Grizzly would have capitalized cash paid for the design, so the cost goes into the building, not to expense.\n\n**$0; $24,000.** This is the answer. Total cost is 6,000 × $8 = $48,000. The design work is performed evenly over two years, so half, $24,000, is recognized in Year 1, and it is capitalized as part of the building's cost. The building is still under construction, so none of it is depreciated yet.\n\n**$0; $33,000.** This capitalizes the right share but remeasures the options at their $11 year-end fair value: 6,000 × $11 × 1/2. An equity-classified award to a nonemployee is measured once, at the grant date, just like an employee award.\n\n**$0; $48,000.** This capitalizes the whole grant-date fair value on the grant date. The cost is recognized as the services are received, as a cash payment would be, so the half of the work done in Year 2 belongs to Year 2.\n\n**$24,000; $0.** This expenses the cost, as if the architects were employees providing service. A nonemployee award follows the accounting for a cash payment: Grizzly would have capitalized cash paid to design its own building, so the cost is an asset.\n\n| Choice | Measurement | Timing | Manner |\n|---|---|---|---|\n| $0; $24,000 | Grant date, $8 | As work is done | Capitalized |\n| $0; $33,000 | Year-end, $11 | As work is done | Capitalized |\n| $0; $48,000 | Grant date, $8 | All at grant | Capitalized |\n| $24,000; $0 | Grant date, $8 | As work is done | Expensed |",
+      "followups": [
+        "What if Grizzly would have expensed cash paid for the work?",
+        "How did Bear Co. record options paid for a machine?",
+        "Is a nonemployee award ever remeasured after the grant date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01513.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how ASC 718 handles awards to nonemployees, such as suppliers and consultants.\n\nThe idea: when a company pays an outside firm with options instead of cash, the options are just another form of payment. So the company values them the way it values employee awards, but it records them the way it would record the cash payment they replace.\n\nThe rules:\n\n- **Measurement.** An equity-classified award to a nonemployee is measured at its grant-date fair value and is not remeasured afterward, the same as an employee award.\n- **Recognition.** There is no requisite service period. The grantor recognizes the cost in the same period and in the same manner as if it had paid cash: as the goods are received or the services are performed, and as an asset if a cash purchase would have been capitalized, or as an expense if it would have been expensed.\n\nApplied to Grizzly: the options are worth 6,000 × $8 = $48,000 at the grant date, and the later $11 value is ignored. The architects do the design work evenly over Years 1 and 2, so $24,000 is recognized in Year 1. Design fees for a building the company is constructing for its own use are part of the building's cost, so Grizzly capitalizes the $24,000 rather than expensing it. Nothing is depreciated while the building is still under construction.\n\nSee [Awards to Nonemployees](/bar/technical-accounting-assets-and-revenue/stock-compensation#awards-to-nonemployees) for the chapter's machine example.",
+      "followups": [
+        "How would options paid for consulting advice be recorded?",
+        "What expected term may Grizzly use to value these options?",
+        "How much is added to the building in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01513.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the award.** Use the grant-date fair value: 6,000 × $8 = $48,000. Ignore the $11 year-end value.\n2. **Find the timing.** Recognize the cost as the design work is performed, as a cash payment would be. The work is even over two years, so Year 1 gets $48,000 × 1/2 = $24,000.\n3. **Find the manner.** Ask what Grizzly would do with a cash payment for the same work. Design fees for its own building would be capitalized, so the $24,000 is added to the building's cost.\n4. **Check for expense.** Nothing is expensed in Year 1, and the building is not yet in service, so there is no depreciation either.\n\n```journal\nDec 31, Year 1\nDr. Construction in Progress[a] 24,000\nCr. Additional Paid-In Capital (Stock Options)[e] 24,000\n```\n\nThe answer is $0 of expense and $24,000 in the building. On the exam, for any nonemployee award, ask when and how you would have recorded cash paid for the same goods or services.",
+      "followups": [
+        "What entry records the Year 2 design work?",
+        "How would the answer change if the design were expensed?",
+        "What total cost ends up in the building?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01513.mcq-explain-choices": 1,
+    "MCQ-BAR-01513.mcq-concept": 1,
+    "MCQ-BAR-01513.mcq-steps": 1
+  }
+}

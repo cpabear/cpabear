@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00762",
+  "hash": "4183663bca07",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00762.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Panda's $620,000 lies above the auditor's range of $520,000 to $580,000, and when management's amount falls outside the range, the misstatement is at least the difference to the nearest end: $620,000 - $580,000 = $40,000.\n\n**$0.** This treats an overstated reserve as acceptable because it is conservative. An estimate outside the auditor's range is misstated whichever way it errs. An overstated reserve also understates income now and can be released later to boost income, which is why a cushion like this is a possible sign of bias, not a virtue.\n\n**$40,000.** This is the answer. Every amount from $520,000 to $580,000 is reasonable, so the auditor can claim a misstatement only down to $580,000, the end nearest Panda's amount. The $40,000 overstates both the reserve and warranty expense, and it goes on the summary of misstatements as a judgmental misstatement.\n\n**$70,000.** This measures from the midpoint of the range: $620,000 - $550,000 = $70,000. But the auditor has no basis for treating the midpoint as more likely than any other amount in the range, so the misstatement runs only to the nearest end.\n\n**$100,000.** This measures from the far end of the range: $620,000 - $520,000 = $100,000. Any amount down to $580,000 is reasonable, so the auditor cannot claim an overstatement larger than the distance to $580,000.\n\nThe $450,000 of claims paid during Year 1 is there to distract. It does not enter the comparison between management's amount and the auditor's range.",
+      "followups": [
+        "What if the auditor's evidence supported a point estimate instead?",
+        "Why is an overstated reserve a possible sign of bias?",
+        "What happens to judgmental misstatements on the summary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00762.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor measures a misstatement when management's estimate falls outside the auditor's range.\n\nA range of reasonable amounts is a statement that every amount inside it is supported by the evidence. The range must include only amounts the evidence supports and that the auditor has evaluated as reasonable. So if management had recorded any figure from $520,000 to $580,000, the auditor would have no basis to call it wrong.\n\nThat fixes how a misstatement is measured. If management's estimate lies outside the range, the misstatement is at least the difference between management's amount and the nearest end of the range. Measuring to the midpoint or the far end would claim more than the evidence supports.\n\n| Measure to | Amount | Valid? |\n|---|---|---|\n| Nearest end, $580,000 | $620,000 - $580,000 = $40,000 | Yes |\n| Midpoint, $550,000 | $620,000 - $550,000 = $70,000 | No |\n| Far end, $520,000 | $620,000 - $520,000 = $100,000 | No |\n\nThe rule works in both directions. The chapter's example is an understated allowance: Grizzly records $400,000 against a range of $450,000 to $520,000, a misstatement of at least $50,000. Panda's reserve is overstated, and it is a misstatement all the same; a reserve set above the range is also a possible indicator of management bias, which the auditor considers along with the entity's other estimates.\n\nSo the auditor records $40,000 on the summary of misstatements as a judgmental misstatement. See [When Management's Amount Falls Outside the Range](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-managements-amount-falls-outside-the-range).",
+      "followups": [
+        "How wide may the auditor's range reasonably be?",
+        "What if Panda had recorded $560,000?",
+        "Would a range from the auditor's specialist work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00762.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Place management's amount against the range.** $620,000 is above the top of the range, $580,000, so it is outside.\n2. **Find the nearest end.** The nearest end to $620,000 is $580,000.\n3. **Compute the misstatement.** $620,000 - $580,000 = $40,000.\n4. **Name its direction.** Panda's reserve, and its warranty expense, are overstated by $40,000.\n5. **Set aside the distractor.** The $450,000 of claims paid during Year 1 does not enter the comparison.\n6. **Record it.** The $40,000 goes on the summary of misstatements as a judgmental misstatement, and the auditor considers the overstatement as a possible indicator of bias.\n\nThe misstatement is $40,000.\n\nOn the exam, \"range\" plus \"no amount more likely than another\" means measure to the nearest end. Never use the midpoint.",
+      "followups": [
+        "What if the range were $520,000 to $640,000?",
+        "What if Panda had recorded $500,000 instead?",
+        "How does the auditor build a range for a warranty reserve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00762.mcq-explain-choices": 1,
+    "MCQ-AUD-00762.mcq-concept": 1,
+    "MCQ-AUD-00762.mcq-steps": 1
+  }
+}

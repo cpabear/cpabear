@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00244",
+  "hash": "0b9531ab1450",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00244.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to do more work at year-end and extend it to more warehouses. A weak control environment undermines confidence in all of Panda's controls, so the auditor leans less on them and gathers more of its own evidence, closer to year-end and across more locations.\n\n**Perform more of the substantive procedures at an interim date.** Work done at an interim date leaves the period from that date to year-end to be covered, and a weak control environment gives little confidence in the controls over that period. More of the work belongs at year-end, not earlier.\n\n**Rely on process-level controls to reduce substantive testing.** The controls within each process rest on the control environment. When it is weak, they are undermined too, so the auditor obtains more evidence from substantive procedures, not less.\n\n**Limit the work to the two largest warehouses as planned.** The plan to visit two of six warehouses assumed controls the auditor could place some confidence in. A weak control environment is a reason to extend the procedures to more locations, not to keep the planned coverage.\n\n**Do more work at year-end and extend it to more warehouses.** This is the answer. When the control environment is weak, the auditor typically performs more procedures at year-end rather than at an interim date, obtains more evidence from substantive procedures, and extends the work to more locations. These sit alongside the other overall responses: emphasizing professional skepticism, assigning more experienced staff, and increasing supervision.",
+      "followups": [
+        "Why is a weak control environment a pervasive risk?",
+        "Could a weak control environment ever stop the audit?",
+        "What other overall responses fit a weak control environment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00244.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the control environment shapes the auditor's overall response.\n\nThe control environment is the foundation of internal control: management's attitude toward control and the board's oversight of financial reporting. Because every other control rests on it, a weak one is a financial statement level risk. It undermines confidence in all of the entity's controls at once.\n\nWhen the control environment is weak, the auditor cannot place much confidence in the entity's own controls, so it relies more on evidence it gathers itself. The chapter says the auditor typically:\n\n| Dimension | Response to a weak control environment |\n|---|---|\n| Timing | More procedures at year-end rather than at an interim date |\n| Source of evidence | More evidence from substantive procedures |\n| Coverage | Work extended to more locations |\n\nThe general overall responses apply as well: emphasizing professional skepticism, assigning more experienced staff, increasing supervision, and building unpredictability into the procedures.\n\nPanda's senior management shows little interest in internal control, and its board does not oversee financial reporting, so its control environment is weak. Visiting only the two largest of six warehouses, or doing more of the work at an interim date, would lean on the very controls that are in doubt. The fitting response is to do more work at year-end and extend it to more warehouses. See [Financial Statement Level and Assertion Level](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#financial-statement-level-and-assertion-level).",
+      "followups": [
+        "How does interim testing depend on the controls?",
+        "Why can't the auditor rely on Panda's process controls?",
+        "Could Panda's weak control environment make it unauditable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00244.mcq-explain-choices": 1,
+    "MCQ-AUD-00244.mcq-concept": 1,
+    "MCQ-AUD-00244.mcq-remember": 1
+  }
+}

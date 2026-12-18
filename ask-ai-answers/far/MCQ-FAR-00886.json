@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00886",
+  "hash": "e6a07257fff8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00886.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $265,000. Closing moves every temporary account into retained earnings. The revenue, contra-revenue, expense, and gain accounts net to $500,000 - $10,000 - $300,000 - $120,000 + $15,000 = $85,000 of net income, and dividends take $30,000 out: $210,000 + $85,000 - $30,000 = $265,000.\n\n**$245,000.** This also closes the $20,000 of treasury stock to retained earnings: $265,000 - $20,000. Treasury stock is a balance sheet account, permanent like the others, so it stays open and carries into Year 3 as a reduction of total equity, not of retained earnings.\n\n**$265,000.** This is the answer: net income of $85,000 added and dividends of $30,000 subtracted.\n\n**$275,000.** This leaves out the $10,000 of sales returns and allowances: $265,000 + $10,000. It is a temporary contra-revenue account, closed along with sales revenue, so it reduces net income.\n\n**$295,000.** This closes the income statement accounts but not dividends: $210,000 + $85,000. Dividends are temporary too and are closed directly to retained earnings at year-end.\n\nThe gain on the sale of land is not revenue, but it is a temporary account like revenue, so it is closed and adds to net income.",
+      "followups": [
+        "Why are dividends not closed through income summary?",
+        "What does the closing entry for revenues look like?",
+        "Which accounts appear in a post-closing trial balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00886.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests closing entries: which accounts are closed and where their balances go.\n\nRevenue, expense, gain, and loss accounts measure one year's performance, so each must start the next year at zero. They are **temporary** accounts. At year-end, closing entries move their balances into retained earnings, where the difference, the year's net income, lands. Contra-revenue accounts such as sales returns and allowances are closed with them. Dividends are temporary too, but because they are distributions to owners, not part of income, they are closed directly to retained earnings, never through income summary.\n\nBalance sheet accounts are **permanent**, including contra accounts such as treasury stock, and their balances carry into the next year.\n\nPanda's closing entries, through income summary:\n\n```journal\nDec 31, Year 2\nDr. Sales Revenue[r] 500,000\nDr. Gain on Sale of Land[g] 15,000\nCr. Sales Returns and Allowances[cr] 10,000\nCr. Cost of Goods Sold[x] 300,000\nCr. Operating Expenses[x] 120,000\nCr. Income Summary[clr] 85,000\n```\n\n```journal\nDec 31, Year 2\nDr. Income Summary[clr] 85,000\nCr. Retained Earnings[e] 85,000\n```\n\n```journal\nDec 31, Year 2\nDr. Retained Earnings[e] 30,000\nCr. Dividends[ce] 30,000\n```\n\nRetained earnings ends at $210,000 + $85,000 - $30,000 = $265,000, and the $20,000 of treasury stock stays in its own account. See [Closing Entries](/far/accounting-basics/types-of-accounts#closing-entries).",
+      "followups": [
+        "Why is treasury stock a permanent account?",
+        "Can a company close accounts without income summary?",
+        "What does income summary's balance equal after closing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00886.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net income from the temporary accounts.** Sales revenue $500,000 - sales returns and allowances $10,000 - cost of goods sold $300,000 - operating expenses $120,000 + gain on sale of land $15,000 = $85,000.\n2. **Close net income to retained earnings.** $210,000 + $85,000 = $295,000.\n3. **Close dividends directly to retained earnings.** $295,000 - $30,000 = $265,000.\n4. **Leave the permanent accounts alone.** Treasury stock is a balance sheet account. It stays open with its $20,000 balance and does not touch retained earnings.\n5. **Answer.** Retained earnings in the post-closing trial balance is $265,000.\n\nOn the exam, remember that a post-closing trial balance holds only permanent accounts. An account that measures one year (revenue, contra-revenue, expense, gain, loss, dividends) is closed; an account on the balance sheet, including a contra account, stays open.",
+      "followups": [
+        "What if Panda also had a $5,000 loss on equipment?",
+        "How are drawings closed in a partnership?",
+        "What balance does income summary have before it is closed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00886.mcq-explain-choices": 1,
+    "MCQ-FAR-00886.mcq-concept": 1,
+    "MCQ-FAR-00886.mcq-steps": 1
+  }
+}

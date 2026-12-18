@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01158",
+  "hash": "603e05343bf5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01158.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $29,000. When a software license comes bundled with maintenance and training, the price is allocated to the elements by relative fair value; only the license is capitalized, maintenance is expensed over the period it covers, and training is expensed when it takes place.\n\n**$12,000.** This capitalizes the whole $120,000 as software and takes six months of amortization: $120,000 ÷ 5 × 6/12. Maintenance and training are separate elements. Only the license's share is internal-use software.\n\n**$29,000.** This is the answer. The fair values total $108,000 + $24,000 + $12,000 = $144,000, so each element gets $120,000 ÷ $144,000, or five-sixths, of its fair value: license $90,000, maintenance $20,000, and training $10,000. Year 1 expense is license amortization of $90,000 ÷ 5 × 6/12 = $9,000, plus half the maintenance, $10,000, plus all the training, $10,000.\n\n**$38,000.** This takes a full year of amortization on the license, $18,000, instead of $9,000. Amortization starts when the software is ready for its intended use, July 1, Year 1, so Year 1 has six months.\n\n**$39,000.** This expenses all $20,000 of maintenance in Year 1. Maintenance is expensed over the year it covers, July 1, Year 1, to June 30, Year 2, so $10,000 of it is a prepaid expense at December 31, Year 1.\n\n| Element | Allocated | Year 1 expense |\n|---|---:|---:|\n| License | $90,000 | $9,000 |\n| Maintenance | $20,000 | $10,000 |\n| Training | $10,000 | $10,000 |\n| Total | $120,000 | $29,000 |",
+      "followups": [
+        "What if the contract listed different prices for each element?",
+        "How is the prepaid maintenance reported at year-end?",
+        "What if the training had taken place in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01158.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the accounting for a software license bought as a package with maintenance and training.\n\nThe idea: one price buys several different things. The license is a long-lived asset; maintenance is a service for a year; training is a service that prepares people. Each must be accounted for on its own terms, so the price has to be split first.\n\nThe rule, under ASC 350-40: the buyer allocates the price among all the elements in proportion to their fair values, based on objective evidence such as the vendor's separate selling prices, not necessarily the prices the contract happens to list. The license's share is capitalized and amortized on a straight-line basis from the date the software is ready for its intended use. Training is expensed as incurred. Maintenance is expensed over the period it covers, so maintenance paid in advance is a prepaid expense until then.\n\nFor Polar, the separate prices total $144,000, and the $120,000 paid is five-sixths of that. The license gets $90,000, maintenance $20,000, and training $10,000. The license is amortized from July 1: $90,000 ÷ 5 × 6/12 = $9,000. Half the maintenance year falls in Year 1, $10,000. Training took place in August, $10,000. Year 1 expense totals $29,000, and $10,000 of maintenance is prepaid at year-end.\n\nThe chapter explains this under [Software Bought with Maintenance and Training](/far/assets/intangible-assets#software-bought-with-maintenance-and-training).",
+      "followups": [
+        "What is the software's carrying amount at December 31, Year 1?",
+        "Would data conversion be capitalized with the license?",
+        "How is the software tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01158.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the fair values.** $108,000 + $24,000 + $12,000 = $144,000.\n2. **Find the allocation ratio.** $120,000 ÷ $144,000 = 5/6.\n3. **Allocate the price.** License $108,000 × 5/6 = $90,000; maintenance $24,000 × 5/6 = $20,000; training $12,000 × 5/6 = $10,000.\n4. **Amortize the license.** $90,000 ÷ 5 × 6/12 = $9,000 from July 1.\n5. **Expense maintenance for the months covered.** $20,000 × 6/12 = $10,000.\n6. **Expense training when given.** $10,000 in August.\n7. **Add.** $9,000 + $10,000 + $10,000 = $29,000.\n\nYear 1 expense is $29,000. On the exam, allocate the bundle before you capitalize anything, then give each element its own timing.",
+      "followups": [
+        "How much maintenance is prepaid at December 31, Year 1?",
+        "What if the software were ready on October 1?",
+        "What would Year 2 expense be for the bundle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01158.mcq-explain-choices": 1,
+    "MCQ-FAR-01158.mcq-concept": 1,
+    "MCQ-FAR-01158.mcq-steps": 1
+  }
+}

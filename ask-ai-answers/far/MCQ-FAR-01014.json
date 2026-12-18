@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01014",
+  "hash": "3c4625364f31",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01014.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the machine's exit price is unique to Bear, which uses it with other assets. The framework's measurement chapter says an entry price system is most relevant when the entity's exit price is unique to it, and an exit price system when entities would realize the same price for the item.\n\n**Any entity holding the machine would realize the same price for it.** This is the reason for an exit price system, which fits commodities and traded securities. It is the opposite of Bear's situation: the machine is worth far more to Bear, which uses it with its own production line, than a dealer would pay for it.\n\n**Entry prices are more relevant than exit prices for every asset.** The framework does not rank one system above the other. Each is more relevant for certain items, which is why GAAP remeasures equity securities with readily determinable fair values to fair value while carrying equipment at depreciated cost.\n\n**GAAP never measures nonfinancial assets such as equipment at fair value.** This overstates the rule. Equipment is generally carried at depreciated cost, but an impaired long-lived asset is written down, and both systems share the premise that an asset should not be reported above what is recoverable through use or sale.\n\n**Its exit price is unique to Bear, which uses it with other assets.** This is the answer. The machine's price on its own does not reflect its value in Bear's operations, so remeasuring it to that price each period would be less useful than recording cost and allocating it through depreciation.\n\nThe $250,000 cost does not change the reasoning; it is the entry price the system starts from.",
+      "followups": [
+        "What is the difference between entry and exit prices?",
+        "Why are trading debt securities remeasured to fair value?",
+        "What happens if the machine's recoverable amount falls below cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01014.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Every measurement starts from a price, but which price is most useful later depends on the item. If anyone could sell the item for the same price, its current selling price tells users a lot. If its value comes from how the entity uses it, its selling price on its own tells users little.\n\nThe rule: the framework anchors measurement in prices. An entry price is the price paid to acquire an asset; an exit price is the price received to sell it. Under an entry price system, an item is recorded at cost and that cost is allocated over the benefit period, through depreciation, amortization, or interest accretion. Under an exit price system, the item is remeasured to its current exit price at each reporting date. The entry price system is most relevant when the entity's exit price is unique to it, as for inventory or equipment used with other assets; the exit price system when entities would realize the same price, as for a commodity or a traded security. Under both, an asset should not be reported above what is recoverable through use or sale.\n\nApplied here: Bear's custom labeling machine works only with Bear's production line, so a dealer would pay far less for it than it contributes to Bear. Its exit price is unique to Bear, so the entry price system, cost less accumulated depreciation, gives the more useful measure.\n\nSee [Measurement](/far/introduction-and-conceptual-framework/conceptual-framework#measurement).",
+      "followups": [
+        "What measurement attributes appear in the Codification?",
+        "What are the three levels of the fair value hierarchy?",
+        "Why is inventory measured under an entry price system?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01014.mcq-explain-choices": 1,
+    "MCQ-FAR-01014.mcq-concept": 1,
+    "MCQ-FAR-01014.mcq-remember": 1
+  }
+}

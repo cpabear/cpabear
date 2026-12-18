@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00486",
+  "hash": "c171d7c037a2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00486.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $87,950. Ruth deducts her $18,150 standard deduction ($16,100 basic plus $2,050 for age) and, separately, a senior deduction of $6,000 reduced by 6% of her MAGI over $75,000: $6,000 - 6% × $35,000 = $3,900. Taxable income is $110,000 - $18,150 - $3,900 = $87,950.\n\n**$85,850.** This takes the full $6,000 senior deduction: $110,000 - $18,150 - $6,000 = $85,850. The $6,000 is reduced by 6% of MAGI over $75,000, here 6% × ($110,000 - $75,000) = $2,100.\n\n**$87,950.** This is the answer. All three amounts are deducted: the basic standard deduction, the additional standard deduction for age, and the reduced senior deduction.\n\n**$90,000.** This leaves out the $2,050 additional standard deduction: $110,000 - $16,100 - $3,900 = $90,000. The senior deduction is allowed on top of the additional standard deduction for age, not instead of it.\n\n**$91,850.** This leaves out the senior deduction: $110,000 - $18,150 = $91,850. For 2025 through 2028 it is allowed in addition to the standard deduction, whether or not the taxpayer itemizes.",
+      "followups": [
+        "At what MAGI does Ruth's senior deduction disappear?",
+        "What if Ruth were also blind?",
+        "Does the senior deduction change how her Social Security is taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00486.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "An older taxpayer can now get two separate age-based breaks, and this question tests stacking them.\n\n- **Additional standard deduction.** A taxpayer who is 65 or older (or blind) adds an amount to the basic standard deduction for each condition, larger for unmarried taxpayers. It is part of the standard deduction, so it is lost if the taxpayer itemizes.\n- **Senior deduction (2025-2028).** Each taxpayer who is 65 or older by year-end may deduct an extra $6,000, on top of the additional standard deduction. It is a deduction from AGI, claimed on Schedule 1-A whether or not the taxpayer itemizes. It is reduced by 6% of MAGI over $75,000 ($150,000 MFJ), so it disappears at $175,000 for a single filer, and married taxpayers must file jointly to claim it.\n\nFor Ruth:\n\n| Deduction | Amount |\n|---|---:|\n| Basic standard deduction | $16,100 |\n| Additional standard deduction, unmarried and 65 or older | 2,050 |\n| Senior deduction: $6,000 - 6% × ($110,000 - $75,000) | 3,900 |\n| Total deductions from AGI | $22,050 |\n\nHer taxable income is $110,000 - $22,050 = $87,950. See [Senior Deduction (2025-2028)](/reg/taxation-of-individuals/adjustments-and-deductions#senior-deduction-2025-2028).",
+      "followups": [
+        "What if Ruth itemized deductions instead?",
+        "How does a joint return change the senior deduction?",
+        "Can a taxpayer who turns 65 in December claim it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00486.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the basic standard deduction.** $16,100 for a single filer.\n2. **Add the additional amount for age.** Ruth is 67 and unmarried: $2,050. Her standard deduction is $16,100 + $2,050 = $18,150.\n3. **Find the senior deduction's reduction.** MAGI over $75,000 is $110,000 - $75,000 = $35,000, and 6% × $35,000 = $2,100.\n4. **Compute the senior deduction.** $6,000 - $2,100 = $3,900.\n5. **Total the deductions.** $18,150 + $3,900 = $22,050.\n6. **Compute taxable income.** $110,000 - $22,050 = $87,950.\n\nThe answer is $87,950. On the exam, a taxpayer who is 65 or older in 2025 through 2028 has three amounts to check: the basic standard deduction, the additional amount for age, and the senior deduction.",
+      "followups": [
+        "What if Ruth's MAGI were $70,000?",
+        "What would her taxable income be at $95,000 of MAGI?",
+        "What if Ruth turned 65 in January 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00486.mcq-explain-choices": 1,
+    "MCQ-REG-00486.mcq-concept": 1,
+    "MCQ-REG-00486.mcq-steps": 1
+  }
+}

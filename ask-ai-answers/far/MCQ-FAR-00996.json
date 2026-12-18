@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00996",
+  "hash": "2e0013d73cb1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00996.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $25,000. An assignment is a secured borrowing, so Panda keeps the assigned receivables, in their own account, and reports the loan as a note payable. Collections from customers reduce the receivables, and the cash Panda pays the bank reduces the note.\n\n**$0; $0.** This treats the assignment as a sale of the receivables. In an assignment, specific receivables serve as collateral for a loan. Panda has not given up control: it still collects the accounts and still owes the bank. Both the receivables and the note stay on its balance sheet.\n\n**$40,000; $25,000.** This is the answer. Customers paid $30,000 of the assigned accounts, so Accounts receivable assigned is $70,000 - $30,000 = $40,000. Panda paid $25,000 of principal, so the note payable is $50,000 - $25,000 = $25,000.\n\n**$40,000; $50,000.** This reduces the receivables for the collections but leaves the note at the amount borrowed. The $25,000 Panda passed to the bank repaid part of the loan's principal, so only $25,000 is still owed.\n\n**$70,000; $25,000.** This leaves the assigned receivables at the amount assigned. Customers paid $30,000 of them, and a collection reduces Accounts receivable assigned just as it would any other receivable.\n\nTwo facts in the stem change neither balance. The monthly interest payments are interest expense, not payments against the note's principal. And the $30,000 - $25,000 = $5,000 of collections Panda did not pass to the bank is simply its own cash. Panda also discloses the assignment in its notes.",
+      "followups": [
+        "How does an assignment differ from a pledge of receivables?",
+        "What would make this transfer a sale instead?",
+        "Where does the monthly interest show up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00996.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the assignment of receivables, one of the simplest ways to borrow against receivables.\n\nWhen a company raises cash on its receivables, the question is always whether it **sold** them or **borrowed** using them as collateral. A sale requires the company to give up control. In an **assignment** it does not: specific receivables are assigned to a lender as collateral for a loan, and the company usually keeps collecting them. So an assignment is a **secured borrowing**, and the company:\n\n- records the loan as a note payable;\n- moves the assigned receivables to a separate account, Accounts receivable assigned;\n- credits that account as customers pay, and debits the note for the cash it passes to the lender;\n- discloses the arrangement.\n\nPanda's entries for the loan and the year's activity:\n\n```journal\nNov 1, Year 2\nDr. Cash[a] 50,000\nCr. Notes payable[l] 50,000\n```\n\n```journal\nNov 1, Year 2\nDr. Accounts receivable assigned[a] 70,000\nCr. Accounts receivable[a] 70,000\n```\n\n```journal\nNov to Dec, Year 2\nDr. Cash[a] 30,000\nCr. Accounts receivable assigned[a] 30,000\n```\n\n```journal\nNov to Dec, Year 2\nDr. Notes payable[l] 25,000\nCr. Cash[a] 25,000\n```\n\nThe two accounts move separately, because customers pay Panda and Panda pays the bank. At December 31, Year 2, Panda reports $40,000 of accounts receivable assigned and a $25,000 note payable, each on its own side of the balance sheet. See [Transfers of Receivables](/far/assets/cash-and-receivables#transfers-of-receivables).",
+      "followups": [
+        "How would factoring without recourse change Panda's balance sheet?",
+        "How is a bank's fee on an assignment recorded?",
+        "Can a transfer with recourse still be a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-00996.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide sale or borrowing.** An assignment uses specific receivables as collateral for a loan, so it is a secured borrowing. The receivables stay on Panda's books, and the loan is a liability.\n2. **Set up the opening balances on November 1.** Accounts receivable assigned: $70,000. Note payable: $50,000.\n3. **Apply the collections.** Customers paid $30,000 of the assigned accounts: $70,000 - $30,000 = $40,000.\n4. **Apply the payments to the bank.** Panda paid $25,000 of principal: $50,000 - $25,000 = $25,000.\n5. **Set aside what does not touch either balance.** The monthly interest is interest expense, and the $30,000 - $25,000 = $5,000 of collections Panda kept is its own cash.\n6. **Answer in the order asked.** Accounts receivable assigned, then the note: $40,000; $25,000.\n\nOn the exam, keep the two accounts apart: what customers pay reduces the receivables, and only what the company pays the lender reduces the note.",
+      "followups": [
+        "What if Panda had passed all $30,000 to the bank?",
+        "What does Panda disclose about the assignment?",
+        "Would a pledge of receivables change these amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00996.mcq-explain-choices": 1,
+    "MCQ-FAR-00996.mcq-concept": 1,
+    "MCQ-FAR-00996.mcq-steps": 1
+  }
+}

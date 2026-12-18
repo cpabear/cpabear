@@ -1,0 +1,282 @@
+---
+uid: isc-it-infrastructure-practice
+chapter: isc-it-infrastructure
+title: IT Infrastructure Practice Set
+sidebar_label: IT Infrastructure
+description: Practice questions on IT infrastructure for the ISC section of the CPA exam, grouped by the sections of the IT Infrastructure chapter.
+---
+
+These questions practice the [IT Infrastructure](/isc/information-systems/it-infrastructure) chapter. They are not in the chapter itself: work them after reading it, or come back to them to review. Each group follows one section of the chapter and links to it.
+
+## Operating Systems {/* #operating-systems */}
+
+These questions test [Operating Systems](/isc/information-systems/it-infrastructure#operating-systems).
+
+<MultipleChoice id="MCQ-ISC-00819">
+
+Kodiak Corp.'s auditor is sorting the controls over Kodiak's general ledger by the layer of the technology stack that enforces them. The general ledger application runs on a Linux server, stores its data in a database management system, and sits behind Kodiak's firewall. Which of the following controls is enforced by the operating system?
+
+- Edit checks that reject journal entries with missing account numbers
+  > Edit checks on entry screens belong to the application. The application, not the operating system, checks the data users key in.
+- [o] Permissions that limit which users can open the server's files
+  > The operating system authenticates the users who sign in to the server and enforces the permissions on the files stored there.
+- Rules that block outside traffic from reaching the server
+  > Allowing or blocking traffic according to predefined rules is the job of a firewall, part of the network infrastructure.
+- Rules in the database that reject entries for accounts not on file
+  > The database management system enforces rules on the data it stores. It is middleware, the layer above the operating system.
+
+The operating system manages a computer's hardware and provides services to the applications running on it, and many controls live there: it authenticates users, enforces file permissions and security settings, and produces the logs that show who did what. Kodiak's other controls sit at other layers. Edit checks on the entry screens belong to the application, rules on the stored data belong to the database management system, and rules on incoming traffic belong to the firewall. Knowing which layer enforces a control tells the auditor where to look when testing it.
+
+</MultipleChoice>
+
+## Servers {/* #servers */}
+
+These questions test [Servers](/isc/information-systems/it-infrastructure#servers).
+
+<MultipleChoice id="MCQ-ISC-00820">
+
+Polar Inc.'s ERP system runs its accounting module on one computer, which processes journal entries as users post them. The general ledger balances that the module reads and updates are stored and managed on a second computer, and Polar's auditor wants to know who can change those balances directly. Customers place orders through a portal delivered from a third computer. Which type of server is the second computer?
+
+- [o] A database server
+  > A database server stores and manages the data that applications use, such as the general ledger balances the accounting module reads and updates.
+- An application server
+  > An application server runs business applications. That is the first computer, which runs the accounting module and processes the entries.
+- A file server
+  > A file server provides central storage for documents such as workpapers and reports, not the balances an application reads and updates.
+- A web server
+  > A web server delivers web pages and web applications to users, like the third computer that delivers the customer portal.
+
+A server provides data or services to other computers over a network, and each type has one main job. Application servers run business applications such as ERP or CRM software, database servers store and manage the data those applications use, web servers deliver web pages and web applications, file servers store documents centrally, and mail servers handle email. Polar's second computer holds the general ledger balances that the accounting module works with, so it is a database server. It is also where the auditor looks for anyone who can change the balances directly, outside the application.
+
+</MultipleChoice>
+
+## Containers {/* #containers */}
+
+These questions test [Containers](/isc/information-systems/it-infrastructure#containers).
+
+<MultipleChoice id="MCQ-ISC-00821">
+
+Grizzly Inc. runs its expense reporting application in 25 containers spread across 3 hosts, managed by orchestration software. A vulnerability is announced in a software library that the application's container image includes. Grizzly's hosts are fully patched, and the vulnerability does not affect the host operating system's kernel. Which response follows the usual practice for patching containers?
+
+- Sign in to each running container and update the library in place
+  > This patches containers the way an administrator patches a server. A running container is normally not patched in place but replaced with a new one built from an updated image.
+- Apply the fix to each container's own operating system
+  > Containers do not each run an operating system. They share the host's operating system, and the vulnerable library is inside the application's image.
+- Patch the hypervisor that the containers run under
+  > Containers run as isolated processes on the host's shared operating system, not each under a hypervisor as virtual machines do. The flaw is in a library inside the image.
+- [o] Rebuild the image with the fixed library, scan it, and redeploy
+  > Containers are patched by building a new image with the fix, scanning it for known vulnerabilities, and replacing the running containers with ones built from it.
+
+A container packages an application with only the libraries and settings it needs and runs it as an isolated process on the host's shared operating system. Because a running container is normally replaced rather than patched in place, the controls focus on the images: they should come from a trusted source, be scanned for known vulnerabilities, and be rebuilt when their components are patched. Grizzly's flaw is in a library inside the image, so it rebuilds the image with the fixed library, scans it, and has the orchestration software replace the 25 running containers with new ones built from that image. The patched hosts do not help, because the vulnerable code travels inside the image.
+
+</MultipleChoice>
+
+## Network Infrastructure {/* #network-infrastructure */}
+
+These questions test [Network Infrastructure](/isc/information-systems/it-infrastructure#network-infrastructure).
+
+<MultipleChoice id="MCQ-ISC-00822">
+
+During a review of Bear Co.'s network, Bear's IT auditor finds a rule that lets any computer on the internet connect directly to the server holding Bear's general ledger database. Traffic between Bear's internal network and the internet passes through a router, and switches connect the devices inside Bear's office. Which network component's configuration is at fault?
+
+- The router that connects Bear's network to the internet
+  > A router directs traffic between networks. Deciding which traffic may pass according to predefined rules is a firewall's job.
+- The switches that connect devices inside the office
+  > Switches connect devices within the same network. They do not decide whether outside traffic may reach an internal server.
+- [o] The firewall that allows or blocks traffic by rule
+  > A firewall allows or blocks traffic according to predefined rules, so a rule letting anyone on the internet reach the database server is a firewall misconfiguration.
+- The load balancer that spreads traffic across servers
+  > A load balancer spreads incoming traffic across several servers so that none is overwhelmed. It does not decide whether outside traffic is permitted.
+
+Each piece of network infrastructure has one main job: routers direct traffic between networks, switches connect devices within a network, firewalls allow or block traffic according to predefined rules, load balancers spread traffic across servers, and wireless access points connect wireless devices. A rule that lets anyone on the internet reach the general ledger database is a firewall rule set too loosely. The firewall is a key preventive control, and when it is misconfigured, outsiders may reach financial systems directly, as they could at Bear.
+
+</MultipleChoice>
+
+## End-User Devices {/* #end-user-devices */}
+
+These questions test [End-User Devices](/isc/information-systems/it-infrastructure#end-user-devices).
+
+<MultipleChoice id="MCQ-ISC-00823">
+
+A Panda Industries accounts payable clerk opens a phishing email on her company laptop, and a malicious program begins copying vendor bank files and sending them to an outside server. The laptop's drive is encrypted, the laptop locks its screen after 5 minutes idle, and Panda's acceptable use policy forbids opening unexpected attachments. Which control is designed to detect this activity on the laptop and respond to it?
+
+- Full-disk encryption of the laptop's drive
+  > Encryption protects the data when someone has the device but not the key, such as after a theft. Malware running in the clerk's signed-in session reads the files just as she can.
+- [o] Endpoint detection and response software
+  > EDR tools detect malicious activity on a running device and respond to it, such as by stopping the program, which is what Panda needs once the malware is running.
+- Automatic screen locking after 5 minutes idle
+  > A screen lock protects an unattended session from someone at the keyboard. It does nothing about a program that is already running.
+- An acceptable use policy on email attachments
+  > A policy tells employees what is allowed but does not detect or respond to anything. The clerk opened the email anyway.
+
+End-user devices are a frequent entry point for attacks, such as a phishing email opened on a laptop, and a frequent exit point for data. Each control covers a different risk: encryption protects the data on a lost or stolen device, screen locking protects an unattended session, mobile device management can wipe a device remotely, and an acceptable use policy tells employees what is allowed. Only endpoint detection and response is designed to spot malicious activity on a running device and respond to it, which is Panda's problem here.
+
+</MultipleChoice>
+
+## Middleware and the Technology Stack {/* #middleware-and-the-technology-stack */}
+
+These questions test [Middleware and the Technology Stack](/isc/information-systems/it-infrastructure#middleware-and-the-technology-stack).
+
+<MultipleChoice id="MCQ-ISC-00824">
+
+Bear Co.'s general ledger application requires a manager's approval of every journal entry over \$10,000 and logs each entry posted through its screens. Bear's database administrator holds full rights in the database management system (DBMS) where the ledger's tables are stored and can update those tables directly. Bear's auditor is looking for a control over the risk that the administrator changes ledger balances. Which control best addresses that risk?
+
+- Lowering the application's approval threshold to \$5,000
+  > Changes made directly in the database management system never pass through the application, so its approval rule does not apply to them at any threshold.
+- Reviewing the application's log of posted entries
+  > The application logs only the entries posted through its screens. A change made directly in the database never appears in that log.
+- Adding edit checks to the application's entry screens
+  > Edit checks screen data entered through the application. Direct changes in the database management system go around them.
+- [o] Restricting and logging direct access to the DBMS
+  > Direct access to the database management system can bypass the application's controls, so that access is restricted and its activity logged.
+
+Each layer of the technology stack has its own controls. The DBMS is middleware: it stores the application's data, enforces rules on it, and controls access to it. A database administrator who can change data directly in the DBMS, outside the application, bypasses the application's approval rule, edit checks, and entry log, just as an operating system administrator could. The control therefore belongs at the DBMS layer: limit who holds administrator rights there and log their activity, so that direct changes leave a trace someone can review.
+
+</MultipleChoice>
+
+## Cloud Computing {/* #cloud-computing */}
+
+These questions test [Cloud Computing](/isc/information-systems/it-infrastructure#cloud-computing).
+
+<MultipleChoice id="MCQ-ISC-00825">
+
+Kodiak Corp. subscribes to a cloud-based expense application. Its employees submit expense reports from company laptops at the office, from tablets on sales calls, and from their phones while traveling, all through a browser or the provider's app over the internet. Kodiak's monthly invoice is based on the number of reports processed. Which NIST essential characteristic does the employees' access from many kinds of devices illustrate?
+
+- [o] Broad network access
+  > Broad network access means the service is reached over the network from many kinds of devices, such as laptops, tablets, and phones.
+- On-demand self-service
+  > On-demand self-service means the customer sets up computing resources itself, as needed, without asking anyone at the provider. The facts are about reaching the service, not setting it up.
+- Measured service
+  > Measured service means use is metered so it can be monitored, reported, and billed. That describes the invoice based on reports processed, which the question does not ask about.
+- Rapid elasticity
+  > Rapid elasticity is capacity scaling out and back in quickly to match demand. Reaching the service from several kinds of devices does not change its capacity.
+
+NIST's definition of cloud computing names five essential characteristics: on-demand self-service, broad network access, resource pooling, rapid elasticity, and measured service. Employees reaching the same service over the network from laptops, tablets, and phones is broad network access. The invoice based on reports processed reflects measured service, a fact the question does not ask about.
+
+</MultipleChoice>
+
+## Choosing a Service Model {/* #choosing-a-service-model */}
+
+These questions test [Choosing a Service Model](/isc/information-systems/it-infrastructure#choosing-a-service-model).
+
+<MultipleChoice id="MCQ-ISC-00826">
+
+Bear Co. runs its general ledger on virtual servers it rents under infrastructure as a service (IaaS), and Bear's IT staff install, patch, and configure the operating system and the database software. Bear is considering a move to a software as a service (SaaS) general ledger product that meets its needs without changes. Which effect of the move should Bear's controller expect?
+
+- Responsibility for protecting the ledger data passes to the provider
+  > Choosing a model shifts operating work, not accountability. Bear stays responsible for its data, its users' access, and its configuration under every model.
+- Bear can tailor the application's code to its own approval workflow
+  > Under SaaS the customer configures the application but cannot change its code or anything beneath it.
+- [o] Less patching work, but less control over the operating system
+  > Moving to SaaS hands the operating system, database software, and application to the provider. Bear has less to patch and staff, but no say over how those layers are set up.
+- Bear must now harden the operating system the application runs on
+  > Hardening the operating system is the customer's job under IaaS. Under SaaS the provider runs the operating system along with the application.
+
+The service models trade control for convenience. Each step from IaaS toward SaaS hands more of the stack to the provider: the customer has less to build, patch, and staff, but also less say over how the layers it no longer runs are set up. Under IaaS, Bear patches and configures the operating system and database software itself; under SaaS, the provider runs them and the application. Accountability does not move: under every model Bear remains responsible for its data, its users' access, and its configuration, and under SaaS it can configure the application but not change its code.
+
+</MultipleChoice>
+
+## Cloud Deployment Models {/* #cloud-deployment-models */}
+
+These questions test [Cloud Deployment Models](/isc/information-systems/it-infrastructure#cloud-deployment-models).
+
+<MultipleChoice id="MCQ-ISC-00827">
+
+Grizzly Inc. keeps its customer payment data and its general ledger in a cloud environment that is dedicated to Grizzly and runs in its own data center, because a regulator requires strict controls over that data. It runs its marketing website and its email in a provider's cloud environment shared with many unrelated customers. Each night, orders taken on the website move into the dedicated environment for billing. Which deployment model describes Grizzly's overall arrangement?
+
+- Public cloud
+  > A public cloud is shared by many unrelated customers. Only Grizzly's website and email run there; its payment data and ledger are in a dedicated environment.
+- Private cloud
+  > A private cloud is dedicated to one organization. Grizzly's sensitive systems run in one, but its website and email run in a shared public cloud.
+- Community cloud
+  > A community cloud is shared by organizations with common requirements. Neither of Grizzly's environments is shared with a group of similar organizations.
+- [o] Hybrid cloud
+  > A hybrid cloud combines public and private clouds, with data and applications moving between them, as Grizzly's orders move from the website into its private environment.
+
+The deployment model describes who shares the cloud environment. A public cloud is shared by many unrelated customers, a private cloud is dedicated to one organization, a community cloud is shared by organizations with common requirements, and a hybrid cloud combines public and private clouds, with data and applications moving between them. Grizzly keeps the data under strict regulatory requirements in a private cloud and runs standard workloads in the public cloud, moving orders between the two, so its arrangement is a hybrid cloud that balances cost against control.
+
+</MultipleChoice>
+
+## The Shared Responsibility Model {/* #the-shared-responsibility-model */}
+
+These questions test [The Shared Responsibility Model](/isc/information-systems/it-infrastructure#the-shared-responsibility-model).
+
+<MultipleChoice id="MCQ-ISC-00828">
+
+Panda Industries records its revenue through a SaaS billing application that bills about 4,000 customers each month, and the application's controls over pricing and invoice calculations are relevant to Panda's financial statements. Panda's controller wants assurance from the provider that those controls operated effectively throughout the year. Which report should Panda request from the provider?
+
+- [o] A SOC 1® report on the provider's controls
+  > A SOC 1® report covers a service organization's controls relevant to its customers' financial reporting, such as the billing application's pricing and invoice controls.
+- A SOC 2® report on the provider's controls
+  > A SOC 2® report addresses security, availability, and the other Trust Services categories, not controls aimed at the customer's financial reporting.
+- A bridge letter from the provider's management
+  > A bridge letter covers the gap between the end of a report's period and a later date. It is management's own statement and supplements a report rather than replacing one.
+- The provider's list of complementary user entity controls
+  > Complementary user entity controls are controls the provider assumes Panda performs. They tell Panda what it must do, not how well the provider's controls work.
+
+Moving to the cloud does not end the customer's need for assurance over the controls the provider runs, and the customer usually gets that assurance from the provider's SOC reports. A SOC 1® report covers controls relevant to financial reporting; a SOC 2® report covers security, availability, and the other Trust Services categories. Panda needs assurance over pricing and invoice calculations that feed its revenue, and over a period rather than at one date, so it requests a SOC 1® Type 2 report. That report will also list complementary user entity controls, which Panda must confirm it performs.
+
+</MultipleChoice>
+
+## Reading a Provider's SOC Report {/* #reading-a-providers-soc-report */}
+
+These questions test [Reading a Provider's SOC Report](/isc/information-systems/it-infrastructure#reading-a-providers-soc-report).
+
+<MultipleChoice id="MCQ-ISC-00829">
+
+Kodiak Corp. uses a SaaS payroll application that runs on a separate IaaS provider's data centers and hardware. The SaaS provider's SOC 1® Type 2 report covers January 1 through December 31, Year 2, which matches Kodiak's fiscal year, and uses the inclusive method for the IaaS provider. Which statement about the report is correct?
+
+- It lists the IaaS provider's controls as assumed, without testing them
+  > That describes the carve-out method, under which the report lists complementary subservice organization controls instead of describing and testing them.
+- Kodiak must also obtain the IaaS provider's own SOC report
+  > The IaaS provider's own report is needed under the carve-out method. Under the inclusive method, its controls are already in this report.
+- [o] It describes and tests the IaaS provider's relevant controls
+  > Under the inclusive method, the subservice organization's controls are described and tested in the service organization's report.
+- Kodiak must also obtain a bridge letter for the IaaS provider
+  > A bridge letter fills a gap in timing after the report period ends. This report's period matches Kodiak's fiscal year, so there is no gap.
+
+A SOC report can treat a subservice organization in one of two ways. Under the inclusive method, the subservice organization's controls are described and tested in the report, so its assurance reaches the IaaS provider's data center and hardware controls. Under the carve-out method, they are left out, the report lists the complementary subservice organization controls the provider assumes, and the customer looks to the IaaS provider's own SOC report. Kodiak's report is inclusive and its period matches Kodiak's fiscal year, so Kodiak needs neither a separate IaaS report nor a bridge letter. It must still perform the complementary user entity controls the report lists.
+
+</MultipleChoice>
+
+## Role and Responsibilities of the Cloud Service Provider {/* #role-and-responsibilities-of-the-cloud-service-provider */}
+
+These questions test [Role and Responsibilities of the Cloud Service Provider](/isc/information-systems/it-infrastructure#role-and-responsibilities-of-the-cloud-service-provider).
+
+<MultipleChoice id="MCQ-ISC-00830">
+
+Polar Inc.'s contract with its SaaS provider requires that Polar's customer data be stored and processed only in data centers in the European Union, a term Polar negotiated as part of its GDPR compliance. To free up storage space, the provider copies Polar's backups to one of its U.S. data centers. The service met every availability target in its service level agreement (SLA), and no outsider reached the data. Which responsibility did the provider fail to meet?
+
+- Keeping the service available as its SLA promises
+  > The service met every availability target. Backups support availability, but where the provider keeps them is a different duty.
+- [o] Storing data only where the contract allows
+  > A provider must store and process customer data only where and how the contract and the law allow, and Polar's contract limits storage to the European Union.
+- Notifying customers promptly of security incidents
+  > Nothing in the facts describes an attack or outage the provider failed to report. The problem is where the provider put Polar's data.
+- Giving customers assurance through SOC reports
+  > SOC reports give customers assurance over the provider's controls. Nothing in the facts concerns the provider's reports.
+
+A cloud provider's responsibilities usually include operating and securing the layers it controls, keeping the service available as the SLA promises, notifying customers promptly of incidents and outages, handling data lawfully, and giving customers assurance over its controls. Handling data lawfully means storing and processing customer data only where and how the contract and the law allow, and returning or deleting it when the contract ends. Copying Polar's backups to a U.S. data center breaks the contract's location terms, even though the service stayed available and no outsider reached the data. Polar's part is to make sure the contract assigns these duties clearly and to monitor that the provider meets them.
+
+</MultipleChoice>
+
+## COSO Guidance on Cloud Computing Governance {/* #coso-guidance-on-cloud-computing-governance */}
+
+These questions test [COSO Guidance on Cloud Computing Governance](/isc/information-systems/it-infrastructure#coso-guidance-on-cloud-computing-governance).
+
+<MultipleChoice id="MCQ-ISC-00831">
+
+Bear Co.'s marketing department signs up for a cloud analytics service with a manager's company credit card and uploads Bear's customer list to it. Bear's IT department, legal counsel, and finance staff learn of the service only when an expense review turns it up three months later. The service stores its data in the United States, where Bear operates. Which cloud governance question does this situation most directly raise?
+
+- Data location and compliance with privacy laws
+  > Data location matters when a law restricts where data may be stored or processed. Nothing in the facts suggests the U.S. storage breaks such a rule.
+- Contract terms such as the right to receive SOC reports
+  > Contract terms matter, but no one in IT, legal, or finance could review them, because no one knew the service existed. That is the more basic problem.
+- Ongoing monitoring of SOC reports and service levels
+  > Monitoring asks whether management reviews the providers it knows about. Here the service was never known, so there was nothing to monitor.
+- [o] Unauthorized use of cloud services by business units
+  > A business unit signing up for a cloud service without IT, legal, or finance knowing is unauthorized use, often called shadow IT.
+
+COSO's *Enterprise Risk Management for Cloud Computing* holds that the board and management remain accountable for the entity's use of the cloud, and cloud governance asks a handful of questions: strategy and risk appetite, provider and concentration risk, data location and compliance, contract terms, unauthorized use, and ongoing monitoring. A department that signs up for a cloud service and loads customer data into it without IT, legal, or finance knowing is unauthorized use, often called shadow IT. Until someone finds the service, none of the other questions can be asked about it: no one has reviewed its contract, its data location, or its SOC reports.
+
+</MultipleChoice>

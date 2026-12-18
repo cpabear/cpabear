@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00124",
+  "hash": "823e0270caf0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00124.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"$768,000; $672,000.\" Sales are 32,000 × $45 = $1,440,000. Contribution margin deducts every variable cost, $18 of manufacturing and $3 of selling, or $21 a unit. Gross margin deducts the absorption cost of $18 + ($240,000 ÷ 40,000) = $18 + $6 = $24 a unit.\n\n**$768,000; $576,000.** The contribution margin is right, but this gross margin also puts the $3 variable selling cost in cost of goods sold: $1,440,000 - (32,000 × $27) = $576,000. Selling costs are period costs, deducted after gross margin.\n\n**$768,000; $672,000.** This is the answer. Contribution margin: $1,440,000 - (32,000 × $21) = $1,440,000 - $672,000 = $768,000. Gross margin: $1,440,000 - (32,000 × $24) = $1,440,000 - $768,000 = $672,000.\n\n**$768,000; $864,000.** This gross margin deducts only variable manufacturing cost, 32,000 × $18 = $576,000, as the variable costing format does. Absorption cost of goods sold also carries $6 a unit of fixed overhead.\n\n**$864,000; $672,000.** This contribution margin leaves out the $3 variable selling cost: $1,440,000 - $576,000 = $864,000. Contribution margin deducts every variable cost, whether manufacturing or selling.\n\nThe $90,000 of fixed selling and administrative cost is a distractor here: it is deducted below both margins.",
+      "followups": [
+        "How much fixed overhead sits in ending inventory?",
+        "Where does fixed manufacturing overhead go in each format?",
+        "What operating income does each method report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00124.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two income statement formats that go with the two costing methods. Each margin deducts a different set of costs, because each format groups costs differently.\n\n- **Contribution margin** (variable costing) groups costs by behavior: sales less every variable cost, manufacturing and selling alike.\n- **Gross margin** (absorption costing) groups costs by function: sales less the absorption cost of the units sold, which includes fixed manufacturing overhead but no selling costs.\n\n| Per unit sold | Contribution margin deducts | Gross margin deducts |\n|---|---:|---:|\n| Variable manufacturing cost | $18 | $18 |\n| Fixed manufacturing overhead, $240,000 ÷ 40,000 | No | 6 |\n| Variable selling and administrative | 3 | No |\n| Total | $21 | $24 |\n\nWith 32,000 units sold at $45, sales are $1,440,000. Contribution margin is $1,440,000 - (32,000 × $21) = $768,000, and gross margin is $1,440,000 - (32,000 × $24) = $672,000.\n\nTwo details matter. The fixed overhead rate is computed on the 40,000 units produced, not the 32,000 sold. And fixed selling and administrative cost appears in neither margin; both formats subtract it further down. See [Absorption Costing and Variable Costing](/bar/business-analysis-historical/activity-based-and-variable-costing#absorption-costing-and-variable-costing).",
+      "followups": [
+        "Why compute the overhead rate on units produced?",
+        "Which operating income is higher here, and by how much?",
+        "Where does fixed selling cost go in each format?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00124.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sales.** 32,000 × $45 = $1,440,000.\n2. **Variable cost per unit.** $18 manufacturing + $3 selling = $21.\n3. **Contribution margin.** $1,440,000 - (32,000 × $21) = $1,440,000 - $672,000 = $768,000.\n4. **Fixed overhead per unit.** $240,000 ÷ 40,000 units produced = $6.\n5. **Absorption cost per unit.** $18 + $6 = $24.\n6. **Gross margin.** $1,440,000 - (32,000 × $24) = $1,440,000 - $768,000 = $672,000.\n\nThe answer is $768,000; $672,000.\n\nOn the exam, keep the order of a \"respectively\" question straight: contribution margin first, then gross margin. And leave the $90,000 of fixed selling and administrative cost out of both margins.",
+      "followups": [
+        "What is operating income under absorption costing?",
+        "What is operating income under variable costing?",
+        "Why does the income gap equal 8,000 units × $6?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00124.mcq-explain-choices": 1,
+    "MCQ-BAR-00124.mcq-concept": 1,
+    "MCQ-BAR-00124.mcq-steps": 1
+  }
+}

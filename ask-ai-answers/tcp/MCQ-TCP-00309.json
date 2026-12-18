@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00309",
+  "hash": "69c90ca9332f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00309.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is taken into account on the group's 2026 return, before Kodiak Realty leaves. The selling member is leaving the group, so the matching rule can no longer work, and the acceleration rule takes the whole $40,000 into account immediately before Kodiak Realty leaves.\n\n**Taken into account on the group's return when Bear Co. later sells the land.** That is when the matching rule would take the gain into account if both members stayed. Once Kodiak Realty leaves, Bear Co.'s later sale will be on the group's return but Kodiak Realty's gain will not be, so the two can no longer be matched. The gain is accelerated instead.\n\n**Taken into account on Kodiak Realty's own return when Bear Co. sells the land.** Kodiak Realty's separate returns cover only the time after it leaves the group. The gain arose while it was a member, and it is taken into account while it is still one, immediately before it leaves.\n\n**Never taken into account, because the selling member has left the group.** Deferral changes when an intercompany gain is reported, never whether it is reported. If leaving the group erased the gain, a group could sell property inside the group at a gain, then sell the seller, and the gain would escape tax.\n\n**Taken into account on the group's 2026 return, before Kodiak Realty leaves.** This is the answer. The acceleration rule applies whenever the matching rule can no longer work, and that includes S leaving, not just B. Because the $40,000 is Kodiak Realty's income in the group, it also increases Bear Co.'s basis in the Kodiak Realty stock, which reduces Bear Co.'s gain on selling that stock.\n\nBear Co. keeps its cost basis in the land. When it later sells the land, it reports only its own gain or loss.",
+      "followups": [
+        "How does the $40,000 change Bear Co.'s gain on the stock?",
+        "What if Bear Co. had sold the land before the stock?",
+        "Can Kodiak Realty rejoin the group later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00309.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the acceleration rule when the **selling** member leaves the group.\n\nIn plain English, the matching rule is a waiting game: S's gain waits until B does something with the property that would produce income for a single corporation. That only works while both S and B are on the same return. If either one leaves, the waiting can never end properly, so the regulations stop waiting and take the gain into account at once, while S is still a member.\n\nThe rule from the chapter: when the matching rule can no longer work, because S or B is leaving the group, or because the property leaves in a way that will never produce a matching item for B, the acceleration rule takes S's remaining deferred item into account immediately before the event.\n\nApplied here, Kodiak Realty (the seller) has a $40,000 deferred gain from 2024. Bear Co. (the buyer) still holds the land, but at the end of the day on December 31, 2026, Bear Co. sells all of the Kodiak Realty stock. Immediately before Kodiak Realty leaves:\n\n- Kodiak Realty takes the $40,000 into account on the group's 2026 return.\n- That income increases Bear Co.'s basis in the Kodiak Realty stock, reducing Bear Co.'s gain on the stock sale, so the $40,000 is not taxed twice.\n- Bear Co. keeps its cost basis in the land and later reports only its own gain or loss.\n\nSee [The Acceleration Rule](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-acceleration-rule).",
+      "followups": [
+        "What other events trigger the acceleration rule?",
+        "How does acceleration work for depreciable property?",
+        "What does Bear Co. report when it later sells the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00309.mcq-explain-choices": 1,
+    "MCQ-TCP-00309.mcq-concept": 1,
+    "MCQ-TCP-00309.mcq-remember": 1
+  }
+}

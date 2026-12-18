@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00267",
+  "hash": "4547c93db7fe",
+  "answers": [
+    {
+      "id": "MCQ-REG-00267.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500. A nontaxable stock dividend brings no new basis: Morgan's $36,000 basis in his common is spread over the common and the new preferred. Because the preferred is a different class, the split follows fair market values on the distribution date: common 300 × $150 = $45,000 and preferred 150 × $100 = $15,000. The preferred takes $15,000 ÷ $60,000 = 25% of $36,000, or $9,000, and $16,500 - $9,000 = $7,500.\n\n**$1,500.** This uses the preferred's $15,000 value on the distribution date as its basis: $16,500 - $15,000. That is the rule for a taxable stock dividend, whose value is included in income. A nontaxable dividend is not income, so it takes part of the old basis instead.\n\n**$4,500.** This spreads $36,000 over all 450 shares at $80 a share, so the 150 preferred shares get $12,000: $16,500 - $12,000. Dividing by the number of shares works only when the new shares are the same class as the old. Preferred paid on common is allocated by fair market value.\n\n**$7,500.** This is the answer, as computed above. The gain is long-term, because the preferred's holding period includes the time Morgan has held the common since 2022.\n\n**$16,500.** This gives the preferred shares no basis, as if a nontaxable dividend came with nothing invested. It is not income, but it takes over part of the basis of the shares it was paid on.\n\nThe common stock's $160 price at the date of the sale is there to distract. The allocation uses values on the distribution date.",
+      "followups": [
+        "What is Morgan's basis per common share now?",
+        "What if the dividend had been paid in common stock?",
+        "When is a stock dividend taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00267.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the basis of shares received in a nontaxable stock dividend.\n\nIn plain English, a stock dividend or a stock split gives a shareholder more shares of the same company without any new investment. Nothing new was invested and nothing is taxed, so there is no new basis. The basis the shareholder already had is spread over the old and new shares together. How it is spread depends on the class of the new shares:\n\n| New shares | How the old basis is spread |\n|---|---|\n| Same class (common paid on common) | Total basis ÷ total shares |\n| Different class (preferred paid on common) | Between the classes in proportion to fair market values on the distribution date |\n\nMorgan received preferred on common, so the second row applies. On the distribution date the common was worth 300 × $150 = $45,000 and the preferred 150 × $100 = $15,000. The preferred takes $15,000 ÷ $60,000 = 25% of the $36,000 basis, or $9,000, and the common keeps $27,000. Selling the preferred for $16,500 gives a $7,500 gain.\n\nThe holding period of the new shares includes the time Morgan held the old ones, so the gain is long-term even though he received the preferred only two months before selling it. See [Stock Dividends and Stock Splits](/reg/property-transactions/determination-of-basis#stock-dividends-and-stock-splits).",
+      "followups": [
+        "How does a 2-for-1 stock split change basis per share?",
+        "What if Morgan could have taken cash instead?",
+        "Why doesn't the common's price at the sale matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00267.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the dividend.** It is nontaxable and paid in a different class (preferred on common), so the old basis is allocated by fair market value on the distribution date.\n2. **Value each class on the distribution date.** Common: 300 × $150 = $45,000. Preferred: 150 × $100 = $15,000. Total: $60,000.\n3. **Allocate the $36,000 basis.** Preferred: $36,000 × $15,000 ÷ $60,000 = $9,000. Common: $36,000 - $9,000 = $27,000.\n4. **Compute the gain.** $16,500 - $9,000 = $7,500.\n5. **Set the holding period.** It runs from 2022, when Morgan bought the common, so the gain is long-term.\n\nOn the exam, use values on the distribution date, not the sale date. The $160 price at the sale is a distractor.",
+      "followups": [
+        "What if Morgan had sold only 50 preferred shares?",
+        "What if the preferred had been worth $150 a share?",
+        "What if Morgan sold 100 common shares at $160?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00267.mcq-explain-choices": 1,
+    "MCQ-REG-00267.mcq-concept": 1,
+    "MCQ-REG-00267.mcq-steps": 1
+  }
+}

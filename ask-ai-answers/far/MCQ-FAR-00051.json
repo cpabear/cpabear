@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00051",
+  "hash": "c03dda2e23cd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00051.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Selling its European business, which provides 35% of revenue.\" A disposal is a discontinued operation only when it involves a component of the entity and represents a strategic shift with a major effect on operations and financial results.\n\n**Selling its headquarters building and leasing it back.** A single building is an asset, not a component with operations and cash flows of its own that can be clearly distinguished from the rest of Polar. Polar also goes on using the building, so nothing about its business changes. The sale is an ordinary transaction within continuing operations.\n\n**Selling its European business, which provides 35% of revenue.** This is the answer. The European business is separate from the North American stores, so its operations and cash flows can be clearly distinguished: it is a component. Leaving a major geographical area that provides more than a third of revenue is a strategic shift with a major effect on Polar's operations and financial results. It was sold or held for sale by year-end, so it is reported in discontinued operations.\n\n**Closing 4 of its 300 stores in markets it will continue to serve.** Closing a few stores in a large chain, in markets Polar stays in, is not a strategic shift with a major effect on its operations. The chapter gives the same example: closing one store in a chain of hundreds is usually not a strategic shift.\n\n**Moving a product line's production to a lower-cost plant.** Nothing is disposed of. Polar keeps making and selling the product; the move changes how a continuing operation is run.",
+      "followups": [
+        "What other disposals count as a strategic shift?",
+        "What if Polar closed all its stores in Canada?",
+        "Must the European business be sold by year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00051.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what qualifies as a discontinued operation.\n\nDiscontinued operations are reported separately so readers can see what the business that remains will earn. That separation only makes sense when the company has truly left part of its business behind. So a disposal must pass two tests:\n\n1. **It is a component:** operations and cash flows that can be clearly distinguished from the rest of the entity.\n2. **It is a strategic shift** that has, or will have, a major effect on the entity's operations and financial results, such as disposing of a major line of business, a major geographical area, or a major equity method investment.\n\nThe component must also have been disposed of or be classified as held for sale.\n\n| Action | Component? | Strategic shift? |\n|---|---|---|\n| Sale and leaseback of headquarters | No, a single asset | No |\n| Sale of the European business, 35% of revenue | Yes | Yes, a major geographical area |\n| Closing 4 of 300 stores | Even if each store is one | No, Polar stays in those markets |\n| Moving production to another plant | No, nothing is disposed of | No |\n\nOnly the European sale passes both tests, so it is the one Polar reports in discontinued operations, net of tax, below income from continuing operations. See [What Qualifies](/far/financial-statement-presentation/income-statement#what-qualifies).",
+      "followups": [
+        "How are the European business's results measured?",
+        "Is selling a major equity method investment a discontinued operation?",
+        "What happens to the four stores' results?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00051.mcq-explain-choices": 1,
+    "MCQ-FAR-00051.mcq-concept": 1,
+    "MCQ-FAR-00051.mcq-remember": 1
+  }
+}

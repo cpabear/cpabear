@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01180",
+  "hash": "bd173914d223",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01180.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. ASC 420 recognizes each exit cost when it is incurred, not when the plan is approved, and each kind of cost has its own recognition point.\n\n**$0.** This waits until the employees are terminated and paid in Year 2. One-time termination benefits are incurred when the plan is communicated to employees. Because these employees will not work beyond the minimum retention period, the whole $360,000 is recognized on December 10, Year 1.\n\n**$360,000.** This is the answer. The termination benefits were communicated in Year 1, and no service beyond the minimum retention period is required, so they are a liability at year-end. Neither of the other costs has been incurred yet.\n\n**$410,000.** This adds the $50,000 for the security contract. Costs that continue with no economic benefit are recognized at the cease-use date. Grizzly keeps using the services until the center closes on January 31, Year 2, so at December 31 the contract still provides a benefit.\n\n**$440,000.** This adds the $80,000 of consolidation costs. Other associated costs, such as relocation and consolidation, are recognized when incurred, and this work happens in March, Year 2.\n\n| Cost | Recognition point | Liability at Dec 31, Year 1 |\n|---|---|---|\n| Termination benefits | Communicated December 10, Year 1 | $360,000 |\n| Security contract | Cease-use date, January 31, Year 2 | $0 |\n| Consolidation | When incurred, March, Year 2 | $0 |\n\nThe board's approval on November 20 creates nothing by itself: a plan is only an intention.",
+      "followups": [
+        "What if employees had to work until April to get benefits?",
+        "How is severance under an established practice different?",
+        "What entry records the termination benefits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01180.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when exit and disposal costs become liabilities. It is tempting to record every expected cost of closing a facility on the day management approves the plan. ASC 420 does not allow that, because a plan is only an intention: no past event has yet obligated the company.\n\nThe rule: each cost is recognized at fair value when it is incurred.\n\n- **One-time termination benefits** are incurred when the plan is communicated to employees, if they are not required to work beyond the minimum retention period (the legal notification period, or 60 days if there is none). If they must work longer, the cost is recognized ratably over the future service period.\n- **Contract termination costs** are recognized when the contract is terminated, or at the cease-use date for costs that continue with no economic benefit.\n- **Other associated costs**, such as relocation and consolidation, are recognized when incurred.\n\nApplied to Grizzly: the benefits were communicated on December 10, and employees leave on January 31, within the minimum retention period, so the full $360,000 is a liability at December 31, Year 1. The security contract still serves the center until January 31, Year 2, its cease-use date, so its $50,000 waits until then. The $80,000 of consolidation costs is incurred in March, Year 2.\n\nThe chapter's section on [Exit or Disposal Activities (ASC 420)](/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420) has a table of the recognition points.",
+      "followups": [
+        "How is the contract liability measured at the cease-use date?",
+        "What changes if the center were under an operating lease?",
+        "What is the minimum retention period when law requires notice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01180.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set aside the approval date.** Board approval on November 20 creates no liability.\n2. **Termination benefits.** Communicated December 10, Year 1, and employees do not work beyond the minimum retention period: recognize all $360,000.\n3. **Security contract.** The cease-use date is January 31, Year 2, after year-end: $0 at December 31, Year 1.\n4. **Consolidation costs.** Incurred in March, Year 2: $0.\n5. **Add.** $360,000 + $0 + $0 = $360,000.\n\nThe liability is $360,000. Exam habit: list each exit cost with its own recognition date, and keep only those on or before the balance sheet date.",
+      "followups": [
+        "When does Grizzly record the $50,000 contract liability?",
+        "What if employees had to stay four months for the benefits?",
+        "How is the consolidation cost recorded in March?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01180.mcq-explain-choices": 1,
+    "MCQ-FAR-01180.mcq-concept": 1,
+    "MCQ-FAR-01180.mcq-steps": 1
+  }
+}

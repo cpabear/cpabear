@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01110",
+  "hash": "315e64ac5d36",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01110.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an engagement quality review of the review engagement. Under PCAOB standards, an engagement quality review is always required for a review of interim financial information. Under AICPA standards, one is required only when the firm's policies call for it, and Honeycomb & Hollow's policies do not call for one on Kodiak's review.\n\n**Independence from the client under the applicable rules.** Both reviews require independence: Grizzly's under SEC and PCAOB rules, and Kodiak's under the AICPA Code. The rules differ, but the requirement applies to both.\n\n**A report title that includes the word independent.** Both titles include it: \"Report of Independent Registered Public Accounting Firm\" for Grizzly and \"Independent Auditor's Review Report\" for Kodiak.\n\n**Inquiries of management and analytical procedures.** These are the core procedures of both kinds of review, built on an understanding of the entity and its internal control.\n\n**An engagement quality review of the review engagement.** This is the answer. The PCAOB requires one for every interim review under its standards, so Grizzly's review needs it. Kodiak's review needs one only if the firm's policies require it, and the stem says they do not.",
+      "followups": [
+        "Whom does the auditor communicate with under PCAOB standards?",
+        "Why do the independence rules differ between the two reviews?",
+        "Must Grizzly file the review report with its 10-Q?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01110.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the AICPA and PCAOB interim review standards line up. They share almost everything about the work itself and differ mostly in the rules around it.\n\n| Feature | AICPA (AU-C 930) | PCAOB (AS 4105) |\n|---|---|---|\n| Applies to | Nonissuers, when the reviewer audits the annual statements | Issuers' quarterly financial information |\n| Procedures | Analytical procedures and inquiries, based on an understanding of the entity and its internal control | The same |\n| Independence rules | AICPA Code | SEC and PCAOB rules |\n| Report title | Independent Auditor's Review Report | Report of Independent Registered Public Accounting Firm |\n| Communications | Management and those charged with governance | Management and the audit committee |\n| Engagement quality review | When the firm's policies require one | Always required |\n\nRead the question as asking which requirement exists only under PCAOB standards. Independence is required under both, though the rules come from different sources. Both titles include the word independent. Inquiries and analytical procedures are the core of both. The engagement quality review is the one requirement that is universal under PCAOB standards and conditional under AICPA standards.\n\nHoneycomb & Hollow's policies do not call for one on Kodiak's review, so it is required for Grizzly's review only. See [Interim Reviews for Issuers](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#interim-reviews-for-issuers).",
+      "followups": [
+        "Could the firm's policies require one for Kodiak?",
+        "Are the procedures really identical under both standards?",
+        "Do both reviews require management's written representations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01110.mcq-explain-choices": 1,
+    "MCQ-AUD-01110.mcq-concept": 1,
+    "MCQ-AUD-01110.mcq-remember": 1
+  }
+}

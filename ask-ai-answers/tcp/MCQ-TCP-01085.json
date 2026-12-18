@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01085",
+  "hash": "b6e711119d1f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01085.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,400. A post-2017 NOL can offset only 80% of taxable income, so each added dollar of income in a year with a large NOL leaves 20 cents taxable.\n\n**$8,400.** This is the answer. Moving $200,000 into 2026 raises income before the NOL from $500,000 to $700,000. The NOL deduction rises from $400,000 to $560,000, so taxable income rises from $100,000 to $140,000, and the tax rises by 21% × $40,000 = $8,400.\n\n**$29,400.** This is Grizzly's whole 2026 tax after the move, 21% × $140,000. Grizzly would owe $21,000 for 2026 even without the move, so the move adds only $29,400 - $21,000 = $8,400.\n\n**$33,600.** This is 21% × $160,000, the tax value of the extra NOL deduction that the added income absorbs. That part of the income is sheltered. The cost of the move comes from the other 20% of the added income, which the NOL cannot reach.\n\n**$42,000.** This taxes the full $200,000 at 21%, as if Grizzly had no NOL. With $2,000,000 of NOL available, the deduction grows by 80% of any added income.\n\nA closing note: Grizzly still has NOL left for 2027, so its 2027 tax falls by the same $8,400. Here the move uses the NOL sooner without changing the two-year total.",
+      "followups": [
+        "How much NOL would Grizzly carry into 2028?",
+        "When does accelerating income into an NOL year pay off?",
+        "How does electing out of bonus depreciation help use NOLs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01085.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the 80% limit shapes NOL planning. An NOL is worth the tax it saves, but a post-2017 NOL can never wipe out a year's income: at least 20% of income before the NOL deduction stays taxable.\n\nThe rule: the NOL deduction is limited to 80% of taxable income computed before the deduction, and the tax saved is the deduction times 21%. So in a year when a large NOL is available, each added dollar of income raises the NOL deduction by 80 cents and taxable income by 20 cents.\n\nApplied to Grizzly: without the move, 2026 income before the NOL is $500,000, the deduction is $400,000, and $100,000 is taxed. Moving $200,000 into 2026 raises income to $700,000 and the deduction to $560,000, so $140,000 is taxed. The extra tax is 21% × $40,000 = $8,400, or 4.2% of the income moved.\n\nAccelerating income into a year with NOLs, and slowing down discretionary deductions such as bonus depreciation, are the chapter's planning ideas for using NOLs sooner. They pay off most when a later year would have no NOL left to shelter the income. See [Net Operating Losses](/tcp/entity-tax-planning/tax-planning-for-c-corporations#net-operating-losses).",
+      "followups": [
+        "How does §382 interact with the 80% limit?",
+        "How many years will Grizzly need to use its NOL?",
+        "What is Grizzly's 2027 tax if it moves the income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01085.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the 2026 tax without the move.** Income before the NOL is $500,000. NOL deduction: 80% × $500,000 = $400,000. Taxable income: $100,000. Tax: 21% × $100,000 = $21,000.\n2. **Find the 2026 tax with the move.** Income before the NOL is $500,000 + $200,000 = $700,000. NOL deduction: 80% × $700,000 = $560,000, well within the $2,000,000 available. Taxable income: $140,000. Tax: 21% × $140,000 = $29,400.\n3. **Take the difference.** $29,400 - $21,000 = $8,400.\n4. **Check with the shortcut.** Only 20% of added income stays taxable: 20% × $200,000 × 21% = $8,400.\n\nThe answer is $8,400. On the exam, confirm the NOL covers 80% of income, then use the 20% shortcut.",
+      "followups": [
+        "What if the NOL carryforward were only $450,000?",
+        "How does Grizzly's 2027 tax change after the move?",
+        "Would the answer change if rates rose in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01085.mcq-explain-choices": 1,
+    "MCQ-TCP-01085.mcq-concept": 1,
+    "MCQ-TCP-01085.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01447",
+  "hash": "5dd17ea80642",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01447.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is cutoff. Because control passes at shipment, a sale belongs in the period the goods ship, and recording it only when the invoice is created, one to three days later, pushes year-end shipments into the next year.\n\n**Occurrence.** Occurrence is at risk when recorded sales did not happen, such as an invoice for goods never shipped. Every sale here was shipped and every invoice is real. The issue is when the sale is recorded, not whether it happened.\n\n**Accuracy.** Accuracy is at risk when a sale is recorded at the wrong amount, such as an invoice priced from a stale price file. The delay leaves the amount unchanged.\n\n**Classification.** Classification is at risk when a sale is recorded in the wrong account. The delay affects the period, not the account.\n\n**Cutoff.** This is the answer. Goods shipped in the last days of the year belong in that year's revenue, because control passed at shipment. If the clerk confirms the shipping documents and the invoice is created after year-end, the sale is recorded in the next year. A transaction recorded in the wrong period is a cutoff error.\n\nThe credit manager's approval is a fact you do not need: it addresses authorization, whether the sale should be made, not when it is recorded. A sound design would record the sale from the shipping record, or add a year-end control that compares the last shipments of the year with the sales recorded.",
+      "followups": [
+        "Which assertion would an unrecorded shipment affect?",
+        "What control would address this cutoff risk?",
+        "How does a WCGW link to the entity's data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01447.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the what-could-go-wrong (WCGW) analysis: tying a step in a process to the assertion it puts at risk.\n\nIn plain English, at each step of a process the auditor asks, \"What could go wrong here that would misstate the statements?\" The answer names a specific failure, and the failure points to an assertion. That is how the auditor bridges from a process to the risks of material misstatement.\n\nThe rule: a misstatement can arise only where data is created, changed, moved, or summarized, so those are the points to examine. Typical links in a purchasing process:\n\n| Step | What could go wrong | Assertion |\n|---|---|---|\n| Requisition | Goods bought without authorization | Occurrence |\n| Receiving | Goods received but never recorded | Completeness |\n| Three-way match | Invoice paid for goods not received, at the wrong price, or twice | Occurrence, accuracy |\n| Posting | Purchase coded to the wrong account or period | Classification, cutoff |\n\nThe same thinking applies to order to cash.\n\nApplied to Bear: the recording step creates the sale in the system, and it happens one to three days after shipment, when the invoice is created. Since control passes at shipment, revenue belongs in the shipping period. Shipments in the last days of the year are recorded in January: the wrong period, so cutoff is at risk. Occurrence, accuracy, and classification are not affected, because the sales are real, correctly priced, and posted to the right account.\n\nSee [What Could Go Wrong](/aud/internal-control/business-processes-and-walkthroughs#what-could-go-wrong).",
+      "followups": [
+        "What WCGW affects completeness in purchasing?",
+        "Why examine only where data is created or changed?",
+        "What WCGWs arise at the three-way match?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01447.mcq-explain-choices": 1,
+    "MCQ-AUD-01447.mcq-concept": 1
+  }
+}

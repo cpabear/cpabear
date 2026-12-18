@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01150",
+  "hash": "784d8f87391c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01150.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $105,000. For gains invested in a qualified opportunity fund after December 31, 2026, the deferred gain is taxed at the earlier of a sale or 5 years after the investment, reduced by the basis increase for holding 5 years: 30% of the deferred gain for a qualified rural opportunity fund.\n\nDrew's gain is $400,000 - $250,000 = $150,000, and he invested all $150,000 within 180 days, so he deferred all of it.\n\n**$0.** This assumes the gain stays deferred until Drew sells. Under the rules for gains invested after 2026, deferral ends at the earlier of a sale or 5 years after the investment. In June 2032, five years have passed, so the gain comes due even though Drew still holds the investment.\n\n**$105,000.** This is the answer. By June 2032, Drew has held the investment 5 years, so his basis rises by 30% of the deferred gain: $150,000 × 30% = $45,000. He includes $150,000 - $45,000 = $105,000.\n\n**$135,000.** This applies the 10% basis increase that an ordinary qualified opportunity fund earns after 5 years: $150,000 - $15,000. Drew invested in a qualified rural opportunity fund, which earns 30%.\n\n**$150,000.** This includes the whole deferred gain and ignores the basis increase. Holding the investment for 5 years is exactly what earns the increase.\n\nThe investment's $190,000 value is more than the $150,000 deferred gain, so it does not limit the amount included. If Drew keeps the investment for 10 years, its appreciation will be tax-free.",
+      "followups": [
+        "What if Drew sold the fund interest in 2030?",
+        "How did the rules work for gains invested before 2027?",
+        "Did Drew have to invest the full $400,000 of proceeds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01150.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the qualified opportunity fund rules for gains invested after December 31, 2026.\n\nThe idea: to steer money into low-income communities, the law lets a taxpayer who sells property at a capital gain put off the tax by investing an amount equal to the gain, not the whole proceeds, in a qualified opportunity fund, generally within 180 days. The deferral does not last forever, but holding the investment earns a partial forgiveness.\n\nThe rule, as OBBBA rewrote it for gains invested after 2026: the deferred gain is taxed at the earlier of a sale of the investment or 5 years after the investment. Holding it for 5 years increases its basis by 10% of the deferred gain, or 30% for a qualified rural opportunity fund, so only the rest of the gain is taxed. Holding it for 10 years makes the investment's own appreciation tax-free.\n\nApplied to Drew: his gain is $400,000 - $250,000 = $150,000, and investing $150,000 in June 2027 defers all of it. The deferral ends in June 2032, five years later. Because the fund is a rural one, his basis increase is 30% × $150,000 = $45,000, so he includes $150,000 - $45,000 = $105,000 in 2032. The investment's $190,000 value is above the deferred gain, so it does not limit the inclusion.\n\nThe chapter compares the old and new rules in [Qualified Opportunity Fund Deferral](/tcp/property-transactions/nontaxable-disposition-of-assets#qualified-opportunity-fund-deferral).",
+      "followups": [
+        "What if Drew had invested only $100,000 in the fund?",
+        "Does the fund need to be like kind to the stock?",
+        "What happens if Drew holds the investment for 10 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01150.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gain on the stock.** $400,000 - $250,000 = $150,000.\n2. **Find the deferred gain.** Drew invested $150,000, an amount equal to the gain, within 180 days, so all $150,000 is deferred.\n3. **Find when it is taxed.** For gains invested after 2026, at the earlier of a sale or 5 years after the investment: June 2032.\n4. **Compute the basis increase.** Held 5 years in a qualified rural opportunity fund: 30% × $150,000 = $45,000.\n5. **Compute the inclusion.** $150,000 - $45,000 = $105,000.\n6. **Check the value.** The $190,000 value exceeds the $150,000 deferred gain, so it does not limit the inclusion.\n\nDrew includes $105,000 in 2032. On the exam, check the investment date first, because it decides which set of rules and which percentages apply.",
+      "followups": [
+        "What if Drew had invested the gain in 2026?",
+        "Would an ordinary fund change the amount included?",
+        "When would Drew's deferred gain be taxed if he sold sooner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01150.mcq-explain-choices": 1,
+    "MCQ-TCP-01150.mcq-concept": 1,
+    "MCQ-TCP-01150.mcq-steps": 1
+  }
+}

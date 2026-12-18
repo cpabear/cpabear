@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00931",
+  "hash": "5765d7ad67c9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00931.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $120,000. Section 351 still applies, but because the liability assumption has no business purpose, §357(b) treats the entire $30,000 loan as boot.\n\n**$0; $90,000.** This treats the loan like any liability a corporation assumes, which is usually not boot. That would give no gain and a stock basis of $120,000 - $30,000 = $90,000. But a personal vacation loan taken out two weeks before the transfer serves no business purpose, so §357(b) makes the whole liability boot.\n\n**$30,000; $90,000.** This recognizes the right gain but forgets to add it to stock basis. The shareholder's stock basis is the basis of the property, minus boot and liabilities, plus gain recognized: $120,000 - $30,000 + $30,000 = $120,000.\n\n**$30,000; $120,000.** This is the answer. Jordan realizes $170,000 + $30,000 - $120,000 = $80,000 of gain and recognizes the lesser of that gain and the $30,000 of boot. The gain recognized restores the basis that the liability took away.\n\n**$80,000; $170,000.** This treats the whole exchange as taxable, with the stock at its FMV. Section 357(b) does not disqualify the exchange. Jordan owns all of Polar's stock afterward, so he has control and §351 applies; §357(b) only changes how the liability is treated.\n\nPolar's basis in the equipment is Jordan's $120,000 basis plus his $30,000 gain, or $150,000.",
+      "followups": [
+        "How would §357(c) apply if the loan exceeded the equipment's basis?",
+        "What if the loan had a business purpose?",
+        "How do services affect the 80% control test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00931.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how liabilities are treated when a shareholder transfers property to a corporation under §351.\n\nThe idea: a §351 exchange defers gain because the shareholder is only changing the form of an investment. Cash or other property received (boot) is not a continuing investment, so gain is recognized up to the boot. A corporation taking over the shareholder's debt is economically like paying cash, but the Code usually ignores it so that ordinary incorporations stay tax-free.\n\nThat general rule has two exceptions:\n\n- **§357(c):** if the total liabilities assumed exceed the total basis of the property transferred, the excess is gain.\n- **§357(b):** if the assumption has no business purpose or is aimed at avoiding tax, the **entire** liability is boot.\n\nEither way, the liabilities reduce the shareholder's stock basis, and any gain recognized increases it.\n\nApplied to Jordan: the loan was personal and taken out just before the transfer, so §357(b) treats all $30,000 as boot. His realized gain is $80,000, so he recognizes $30,000. His stock basis is $120,000 - $30,000 + $30,000 = $120,000, and Polar's basis in the equipment is $120,000 + $30,000 = $150,000.\n\nThe chapter covers liabilities and the basis formulas in [Contributions of Property (§351)](/tcp/entity-tax-compliance/c-corporations#contributions-of-property-351).",
+      "followups": [
+        "How does §357(c) differ from §357(b)?",
+        "When is the corporation's basis limited to FMV?",
+        "Is a person who contributes only services a transferor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00931.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check control.** Jordan owns all of Polar's stock afterward, so §351 applies.\n2. **Compute realized gain.** Amount realized: $170,000 of stock + $30,000 of debt relief = $200,000. Realized gain: $200,000 - $120,000 = $80,000.\n3. **Identify boot.** The loan has no business purpose, so under §357(b) all $30,000 is boot.\n4. **Compute recognized gain.** The lesser of $80,000 and $30,000: $30,000.\n5. **Compute stock basis.** $120,000 basis - $30,000 liability + $30,000 gain = $120,000.\n\nThe answer is $30,000; $120,000. On the exam, read the facts behind any liability: a personal debt taken on just before the transfer is a §357(b) signal.",
+      "followups": [
+        "What is Polar's basis in the equipment?",
+        "What if the loan were $150,000 with a business purpose?",
+        "Does §357(b) disqualify the whole §351 exchange?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00931.mcq-explain-choices": 1,
+    "MCQ-TCP-00931.mcq-concept": 1,
+    "MCQ-TCP-00931.mcq-steps": 1
+  }
+}

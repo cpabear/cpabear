@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01177",
+  "hash": "ff896b486699",
+  "answers": [
+    {
+      "id": "MCQ-REG-01177.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800. Education credits are based on the expenses the family actually bears, so only tax-free educational assistance, such as the excluded scholarship, reduces qualified expenses.\n\n**$800.** This also subtracts the $5,000 Priya paid with her student loan: ($12,000 - $3,000 - $5,000) × 20% = $800. Expenses paid with a loan count in the year they are paid to the school, not as the loan is repaid, so all $5,000 counts in 2026.\n\n**$1,000.** This also subtracts the $4,000 paid with her grandmother's gift: ($12,000 - $3,000 - $4,000) × 20% = $1,000. Gifts, inheritances, and the family's own savings do not reduce qualified expenses. Only tax-free educational assistance does.\n\n**$1,800.** This is the answer. Qualified expenses are $12,000 - $3,000 = $9,000, and the lifetime learning credit is 20% of up to $10,000 of expenses: $9,000 × 20% = $1,800.\n\n**$2,000.** This ignores the scholarship, so the full $12,000 is capped at $10,000, and the credit is $10,000 × 20% = $2,000. The excluded scholarship comes off first, which leaves $9,000, below the cap.\n\n| Source of payment | Reduces qualified expenses? |\n|---|---|\n| Excluded scholarship, $3,000 | Yes |\n| Gift from her grandmother, $4,000 | No |\n| Student loan, $5,000 | No; counts when paid to the school |\n\nPriya's MAGI of $55,000 is below the $80,000 start of the single phase-out range, so the $1,800 is not reduced.",
+      "followups": [
+        "Would a Pell grant reduce her qualified expenses too?",
+        "What if her employer paid part of the tuition?",
+        "Could she also take a tax-free 529 distribution for this tuition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01177.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how tax-free aid affects the education credits.\n\nThe idea: the credits reward what the family spends on education from its own resources, borrowed or not. Money that arrives tax-free to pay for the education would otherwise give a double benefit, an exclusion and a credit, so it comes off the expenses first.\n\nThe rules:\n\n- Qualified expenses are reduced by tax-free educational assistance: the excluded part of a scholarship or fellowship, a Pell grant, excluded employer-provided educational assistance, and veterans' educational benefits.\n- Gifts, inheritances, and the family's own savings do not reduce them.\n- Expenses paid with a student loan count in the year they are paid to the school, not as the loan is repaid.\n- Expenses used to figure a credit cannot also be used to make a 529 plan distribution tax-free.\n\nApplied to Priya: her tuition is $12,000. The $3,000 scholarship is excluded from her income, so it reduces qualified expenses to $9,000. The $4,000 gift is the family's own money, and the $5,000 paid with the loan counts in 2026, when it is paid to the school. As a graduate student, she takes the lifetime learning credit, 20% of up to $10,000 of expenses: $9,000 × 20% = $1,800, with no phase-out at MAGI of $55,000.\n\nThe chapter covers these rules, with an example of employer assistance and a loan, in [Scholarships and Other Tax-Free Aid](/reg/taxation-of-individuals/tax-computation-and-credits#scholarships-and-other-tax-free-aid).",
+      "followups": [
+        "Who claims the credit when the student is someone's dependent?",
+        "Can a dependent student claim an education credit herself?",
+        "Why would Priya not qualify for the AOTC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01177.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with tuition.** $12,000.\n2. **Subtract tax-free assistance.** The excluded scholarship: $12,000 - $3,000 = $9,000.\n3. **Keep the gift and the loan.** The $4,000 paid with the gift and the $5,000 paid with the loan stay in qualified expenses; the loan-funded tuition counts in 2026, when it is paid.\n4. **Apply the $10,000 cap.** $9,000 is below it.\n5. **Compute the credit.** 20% × $9,000 = $1,800.\n6. **Check the phase-out.** MAGI of $55,000 is below $80,000, so there is no reduction.\n\nPriya's lifetime learning credit is $1,800. On the exam, sort each source of payment into tax-free aid, which reduces expenses, and everything else, which does not.",
+      "followups": [
+        "What if the scholarship were $5,000 instead?",
+        "How would MAGI of $85,000 change her credit?",
+        "What if she repaid the loan in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01177.mcq-explain-choices": 1,
+    "MCQ-REG-01177.mcq-concept": 1,
+    "MCQ-REG-01177.mcq-steps": 1
+  }
+}

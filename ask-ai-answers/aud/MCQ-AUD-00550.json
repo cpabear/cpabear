@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00550",
+  "hash": "a06ad7508d14",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00550.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. Receivables are an asset, so they roll forward as beginning balance plus debits minus credits: $820,000 + $5,400,000 - $5,150,000 = $1,070,000. The trial balance shows $1,000,000, so the file is $70,000 off.\n\n**$70,000.** This is the answer. The file holds $70,000 more net debits to receivables than the ledger reflects, whether from entries in the file that never posted or from credits missing from the file. The auditor resolves the difference before selecting any entries.\n\n**$180,000.** This is the change in the trial balance for the year, $1,000,000 - $820,000. The roll-forward compares that change with the file's net activity of $250,000; the difference between the two, $250,000 - $180,000, is the $70,000.\n\n**$250,000.** This is the file's net activity, $5,400,000 - $5,150,000. It leaves out both the beginning balance and the trial balance, so it is one input to the roll-forward, not the difference.\n\n**$430,000.** This treats debits as decreases and credits as increases, the rule for a credit-balance account such as a liability. Reversed, the roll-forward gives $820,000 - $5,400,000 + $5,150,000 = $570,000, which is $430,000 below the trial balance. Receivables are an asset, so debits add.\n\nThe $45,000 allowance for credit losses is there to distract. It is a separate account with its own roll-forward, so it does not enter the roll-forward of receivables.",
+      "followups": [
+        "What could explain $70,000 of extra net debits in the file?",
+        "How would the roll-forward work for accounts payable?",
+        "What should the auditor do before selecting entries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00550.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first of the two steps that make journal entry testing trustworthy: proving the journal entry file is complete.\n\nThe idea: in every audit, AU-C 240 requires the auditor to test the appropriateness of journal entries as a response to the risk of management override. Analytics let the auditor examine every entry in the year, but an analysis of a file that is missing entries could miss exactly the ones that matter. So before selecting anything, the auditor proves the file accounts for the year's activity.\n\nThe usual check is a **roll-forward**, account by account:\n\n- **Debit-balance account, such as an asset:** beginning balance + debits - credits = ending balance\n- **Credit-balance account, such as a liability:** beginning balance + credits - debits = ending balance\n\nThe beginning balance is agreed to the prior year's audited balances, and the result is compared with the ending balance in the trial balance. Any difference means entries are missing from the file or the file holds entries the ledger does not.\n\nFor Polar's receivables, an asset:\n\n| Item | Amount |\n|---|---:|\n| Beginning balance, agreed to prior-year audited statements | $820,000 |\n| Add debits in the file | 5,400,000 |\n| Less credits in the file | (5,150,000) |\n| Rolled-forward balance | $1,070,000 |\n| Trial balance | 1,000,000 |\n| Difference | $70,000 |\n\nThe auditor resolves the $70,000 before relying on the file. See [Journal Entry Analytics](/aud/audit-evidence-and-procedures/audit-data-analytics#journal-entry-analytics).",
+      "followups": [
+        "What is the second step in journal entry analytics?",
+        "Why does an incomplete file matter for management override?",
+        "How did Bear Co.'s cash roll-forward reveal a gap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00550.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the account's normal balance.** Accounts receivable is an asset, so debits increase it and credits decrease it.\n2. **Start from the audited beginning balance.** $820,000, agreed to the prior year's audited statements.\n3. **Add the debits in the file.** $820,000 + $5,400,000 = $6,220,000.\n4. **Subtract the credits in the file.** $6,220,000 - $5,150,000 = $1,070,000.\n5. **Compare with the trial balance.** $1,070,000 - $1,000,000 = $70,000.\n6. **Ignore the allowance.** The $45,000 allowance for credit losses is a separate account and does not enter this roll-forward.\n\nThe file fails to reconcile by $70,000.\n\nAs a quick check, compare the two changes: the file's net activity is $5,400,000 - $5,150,000 = $250,000, while the trial balance moved $1,000,000 - $820,000 = $180,000. The gap between them is the same $70,000.\n\nOn the exam, settle the account's normal balance first. For a liability, the credits add and the debits subtract, and getting that backward produces a wrong choice.",
+      "followups": [
+        "What if the file's credits had been $5,220,000?",
+        "Does a $70,000 difference mean receivables are misstated?",
+        "Should the auditor roll forward every account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00550.mcq-explain-choices": 1,
+    "MCQ-AUD-00550.mcq-concept": 1,
+    "MCQ-AUD-00550.mcq-steps": 1
+  }
+}

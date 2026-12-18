@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01469",
+  "hash": "ff17ce7cb98d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01469.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,200. The allowance for credit losses is computed on the corrected aging as of December 31, and the expense is the amount that brings the allowance from its balance before adjustment to that required balance.\n\n**$7,800.** This uses the aging as run: $9,600 - $1,800. The aging was run on January 5, so $12,000 that customers owed at December 31 had already dropped out, and the December 31 sale was not yet in it. Both must be restored before the rates are applied.\n\n**$9,200.** This is the answer. Corrected requirement: $9,600 + ($12,000 × 10%) + ($20,000 × 1%) = $9,600 + $1,200 + $200 = $11,000. From a $1,800 credit balance, the expense needed is $11,000 - $1,800 = $9,200.\n\n**$11,000.** This is the required ending balance of the allowance, not the expense. The allowance already holds a $1,800 credit, so the adjustment adds only the difference.\n\n**$12,800.** This adds the $1,800 to the requirement, as if the allowance had a debit balance before adjustment. A debit balance, which arises when write-offs exceed what the allowance held, would increase the expense; a credit balance reduces it.\n\n| Correction | Bucket | Rate | Allowance |\n|---|---|---:|---:|\n| January 5 payments restored | 31-90 days past due | 10% | $1,200 |\n| December 31 sale added | Current | 1% | 200 |",
+      "followups": [
+        "What entry records the December 31 sale?",
+        "What if the allowance had a $1,800 debit balance?",
+        "Does the late aging report need a ledger entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01469.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a downstream effect of a reconciliation: the allowance for credit losses must be computed on the corrected aging. Polar measures its allowance with an aging schedule, applying an expected loss rate to each age bucket, so an error in the aging carries straight into the allowance and credit loss expense.\n\nThe rules from the receivables exercise: an aging run after year-end without an as-of date reflects payments received after year-end. That is a report-date difference, not an error in either record, and the fix is to rerun the aging as of December 31, which puts those balances back in their buckets. A sale shipped FOB shipping point on December 31 belongs in Year 2, so its invoice joins the current balances. Only then are the loss rates applied, and the expense is the amount that brings the allowance from its balance before adjustment to the required balance.\n\nFor Polar:\n\n- Required on the aging as run: $9,600\n- January 5 payments restored to 31-90 days: $12,000 × 10% = $1,200\n- December 31 sale added to current: $20,000 × 1% = $200\n- Corrected requirement: $11,000\n- Less the existing credit balance: $1,800\n- Credit loss expense: $9,200\n\nSee [Corrected Schedules and Entries](/far/accounting-basics/reconciliations-and-rollforwards#corrected-schedules-and-entries).",
+      "followups": [
+        "How does a duplicate invoice in the aging affect the allowance?",
+        "How do write-offs and recoveries change the balance before adjustment?",
+        "Why rerun the aging instead of writing off the difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01469.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the aging as run.** The rates give $9,600.\n2. **Restore the January 5 payments.** They were 31-90 days past due at December 31: $12,000 × 10% = $1,200.\n3. **Add the December 31 sale.** It is a current balance: $20,000 × 1% = $200.\n4. **Compute the required allowance.** $9,600 + $1,200 + $200 = $11,000.\n5. **Subtract the existing credit balance.** $11,000 - $1,800 = $9,200.\n\nCredit loss expense is $9,200. On the exam, fix the population first, then apply the rates, then compare with the allowance's current balance.",
+      "followups": [
+        "What is Polar's net receivable after these corrections?",
+        "What if the payments were against current invoices?",
+        "What entry records the $9,200 of expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01469.mcq-explain-choices": 1,
+    "MCQ-FAR-01469.mcq-concept": 1,
+    "MCQ-FAR-01469.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00930",
+  "hash": "d863fb066025",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00930.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"An $850 credit memo posted to the ledger as a debit.\" Work out what each error does to each record. Only a sign error on an $850 item makes the ledger exceed the subledger by $1,700, twice the item.\n\n**A $1,700 credit memo posted to the ledger but not to the subledger.** A credit memo reduces receivables, so posting it only to the ledger would leave the ledger $1,700 lower than the subledger, not higher.\n\n**An $850 invoice entered twice in the subledger.** The extra copy would make the subledger $850 higher than the ledger. The difference runs the other way and is half the size.\n\n**An $850 customer payment posted to the ledger but not to the subledger.** A payment reduces receivables, so the ledger would be $850 lower than the subledger.\n\n**An $850 credit memo posted to the ledger as a debit.** This is the answer. The ledger rose by $850 when it should have fallen by $850, a swing of $850 × 2 = $1,700. The subledger, which recorded the memo correctly, is $1,700 lower than the ledger.\n\nTwo tests settle the question. Size: only a sign error produces a difference of twice an item. Direction: only one error leaves the ledger higher.",
+      "followups": [
+        "What entry corrects the ledger for this sign error?",
+        "What would a difference divisible by 9 suggest?",
+        "How would a $1,700 manual entry to the ledger look?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00930.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When a reconciliation leaves a difference, the chapter treats it as work not yet done and offers clues to narrow the search. The size of the difference suggests what kind of error to look for:\n\n| The difference equals | It suggests |\n|---|---|\n| A single transaction | A posting made in one record and not the other |\n| Twice an item | An item added when it should have been subtracted, or the reverse |\n| An amount evenly divisible by 9 | A transposition |\n\nThen the direction narrows it further. Here the control account exceeds the subledger, so the ledger has too much debit or too little credit.\n\nTesting each choice:\n\n- A $1,700 credit memo only in the ledger would make the ledger lower. Wrong direction.\n- An $850 invoice entered twice in the subledger makes the subledger higher, by $850. Wrong direction and wrong size.\n- An $850 payment only in the ledger makes the ledger lower, by $850. Wrong direction and wrong size.\n- An $850 credit memo posted as a debit raises the ledger by $850 instead of lowering it by $850. That is $1,700, twice the item, with the ledger higher.\n\nSo the answer is the credit memo posted as a debit. The fix is in the ledger, which is the record that is wrong: credit receivables $1,700, reversing the $850 debit and recording the $850 credit the memo called for. See [Investigating an Unexplained Difference](/far/accounting-basics/reconciliations-and-rollforwards#investigating-an-unexplained-difference).",
+      "followups": [
+        "Where should I look first for an unexplained difference?",
+        "Why are manual entries to the control account suspect?",
+        "What if the difference had grown every month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00930.mcq-explain-choices": 1,
+    "MCQ-FAR-00930.mcq-concept": 1,
+    "MCQ-FAR-00930.mcq-remember": 1
+  }
+}

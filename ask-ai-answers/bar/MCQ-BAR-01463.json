@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01463",
+  "hash": "756233f19ec6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01463.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is threat of substitutes. Porter's framework asks which of five forces limits an industry's profits, and a cheaper product that meets the same need caps the prices the industry can charge.\n\n**Bargaining power of buyers.** Buyer power is high when a few customers buy a large share of the output and can switch sellers cheaply. Moviegoers are many, and each buys only a few tickets, so none can bargain Cub's prices down. They are leaving for a different product, which is a different force.\n\n**Competitive rivalry.** Rivalry is the intensity of competition among existing firms in the industry. The number of theater chains in Cub's region has been stable for ten years, so nothing points to a change in rivalry. The pressure comes from outside the theater industry.\n\n**Threat of new entrants.** New entrants are new firms entering the same industry. Opening a theater takes heavy capital investment, a barrier to entry, and no new chains have appeared. Streaming services are not opening theaters; they offer a different way to watch films.\n\n**Threat of substitutes.** This is the answer. A substitute is a different product that meets the same need. Streaming lets viewers watch new films at home, soon after their release in theaters, for less than the price of one ticket. If Cub raises ticket prices, more viewers stay home, so streaming limits what Cub can charge and earn.\n\nThe key question for this force, from the chapter's table, is whether alternative products are available. Here they plainly are, and at a lower price.",
+      "followups": [
+        "How does a substitute differ from a new entrant?",
+        "How could Cub respond to the streaming threat?",
+        "Which industries face a weak threat of substitutes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01463.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests Porter's five forces, and in particular the threat of substitutes.\n\nIn plain English, Porter's framework explains why some industries earn more than others by looking at five pressures on profit: how easily new competitors can enter, how much power suppliers have, how much power buyers have, whether alternative products are available, and how intensely existing firms compete. Industries with high barriers to entry and weak buyer power, such as pharmaceuticals, tend to earn higher margins.\n\nThe rule for this force: the threat of substitutes is high when customers can meet the same need with a different product, especially a cheaper one. Substitutes cap prices, because when the industry raises its prices, customers switch.\n\nApplied to Cub: streaming services meet the same need as a theater, watching a new film, at home, within weeks of release, for less than one ticket. That is a substitute, and it limits what Cub can charge. The other facts rule out the other forces. The heavy capital needed to open a theater is a barrier to entry, and no new chains have opened, so new entrants are not the threat. The stable number of chains points away from rising rivalry. Individual moviegoers buy too little to bargain, so buyer power is weak.\n\nSee [Porter's Five Forces](/bar/business-analysis-prospective/economic-and-market-influences#porters-five-forces).",
+      "followups": [
+        "What makes supplier power high in an industry?",
+        "Why do pharmaceutical companies earn higher margins?",
+        "How do barriers to entry protect profits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01463.mcq-explain-choices": 1,
+    "MCQ-BAR-01463.mcq-concept": 1
+  }
+}

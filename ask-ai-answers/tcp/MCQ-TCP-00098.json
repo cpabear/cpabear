@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00098",
+  "hash": "c0d947e5a09c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00098.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,900. The standard deduction plus the $2,000 non-itemizer charitable deduction beats itemizing, and Pat's $6,000 senior deduction applies either way: $34,900 + $2,000 + $6,000 = $42,900.\n\n**$36,900.** This is the standard deduction plus the non-itemizer deduction, $34,900 + $2,000, but it leaves out Pat's $6,000 senior deduction. That deduction is allowed whether or not the couple itemizes, and their $140,000 of MAGI is below the $150,000 point where it starts to shrink.\n\n**$40,900.** This leaves out the $2,000 non-itemizer deduction: $34,900 + $6,000. A couple who takes the standard deduction can also deduct up to $2,000 of cash gifts to public charities.\n\n**$41,300.** This itemizes because $35,300 beats the $34,900 standard deduction, then adds the senior deduction: $35,300 + $6,000. Itemizing gives up the $2,000 non-itemizer deduction, so the right comparison is $35,300 against $36,900, and not itemizing wins.\n\n**$42,900.** This is the answer. Itemized deductions would be $15,000 + $9,000 + ($12,000 - 0.5% × $140,000) = $15,000 + $9,000 + $11,300 = $35,300. Not itemizing gives $33,200 + $1,700 for Pat + $2,000 = $36,900. Add the $6,000 senior deduction: $42,900.\n\nChris, at 63, gets neither the additional standard deduction nor a senior deduction.",
+      "followups": [
+        "What if Chris were also 65?",
+        "When does the senior deduction start to phase out?",
+        "What if they gave $20,000 to the church instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00098.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the deductions from AGI fit together now that two newer deductions, the senior deduction and the non-itemizer charitable deduction, sit beside the old choice between itemizing and taking the standard deduction.\n\nThe idea: three things can come off AGI here, and they combine differently.\n\n| Deduction | Who gets it | Also allowed to itemizers? |\n|---|---|---|\n| Standard deduction, plus $1,700 for each spouse 65 or older | Non-itemizers | No |\n| Non-itemizer charitable deduction, up to $2,000 of cash to public charities on a joint return | Non-itemizers | No |\n| Senior deduction, $6,000 per spouse 65 or older, shrinking above $150,000 of MAGI on a joint return | Anyone who qualifies | Yes |\n\nThe rule that follows: compare itemized deductions with the standard deduction plus the non-itemizer deduction, and leave the senior deduction out of the comparison, because it is allowed either way.\n\nFor Pat and Chris:\n\n- Itemized: $15,000 + $9,000 + ($12,000 - 0.5% × $140,000) = $35,300.\n- Not itemizing: $33,200 + $1,700 + $2,000 = $36,900.\n\nNot itemizing wins by $1,600, even though itemizing beats the standard deduction alone. Then add Pat's $6,000 senior deduction: $36,900 + $6,000 = $42,900. The Bruins' 2027 projection makes the same choice. See [The Baseline Projection](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#the-baseline-projection).",
+      "followups": [
+        "How does the 0.5% floor shrink the charitable deduction?",
+        "Would bunching gifts into one year help them itemize?",
+        "Does the QBI deduction stack on top of these?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00098.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute itemized deductions.** Charity: $12,000 - 0.5% × $140,000 = $12,000 - $700 = $11,300. Total: $15,000 + $9,000 + $11,300 = $35,300.\n2. **Compute the standard deduction.** $33,200 + $1,700 for Pat, who is 66 = $34,900. Chris, at 63, adds nothing.\n3. **Add the non-itemizer deduction.** Their $12,000 of cash gifts exceeds the $2,000 cap: $34,900 + $2,000 = $36,900.\n4. **Compare.** $36,900 beats $35,300, so they do not itemize.\n5. **Add the senior deduction.** Pat is 65 or older, and MAGI of $140,000 is below $150,000: $6,000 in full.\n6. **Total.** $36,900 + $6,000 = $42,900.\n\nAnswer: $42,900.\n\nWhen a couple is close to the line, compare itemized deductions with the standard deduction plus the $2,000 non-itemizer deduction, not with the standard deduction alone.",
+      "followups": [
+        "What if their mortgage interest were $12,000?",
+        "Why is the senior deduction outside the comparison?",
+        "Is the non-itemizer deduction limited to cash gifts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00098.mcq-explain-choices": 1,
+    "MCQ-TCP-00098.mcq-concept": 1,
+    "MCQ-TCP-00098.mcq-steps": 1
+  }
+}

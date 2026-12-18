@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00886",
+  "hash": "dd9e8a8ae4d4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00886.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5: one column each for the four major funds and one aggregated column for all nonmajor funds, before the total column.\n\n**4.** This puts the cemetery permanent fund in the nonmajor column because it fails the size criteria. Management may report any governmental fund it considers particularly important to users as a major fund, and Bear City's management did, so the permanent fund gets its own column.\n\n**5.** This is the answer. The major funds are the general fund (always major), the debt service fund and the park capital projects fund (both meet the size criteria), and the permanent fund (major by management's choice): four columns. The library capital projects fund and the three special revenue funds share one nonmajor column: 4 + 1 = 5.\n\n**6.** This splits the nonmajor funds by type, one column for the library capital projects fund and one for the three special revenue funds: 4 + 2 = 6. All nonmajor funds share a single aggregated column, whatever their type.\n\n**8.** This gives every fund its own column: 1 + 2 + 1 + 1 + 3 = 8. Only major funds get their own columns; the detail for each nonmajor fund appears in combining statements.",
+      "followups": [
+        "Where do the four nonmajor funds' own statements appear?",
+        "Does the general fund need to meet the size tests?",
+        "Would the operating statement have the same columns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00886.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the governmental fund statements are laid out: by major fund, not by fund type.\n\nThe idea: the statements give their own column to the funds readers most need to see separately, and pool the rest. Each statement has a column for every **major** fund, one aggregated column for all **nonmajor** funds, and a total column.\n\nA governmental fund is major if:\n\n- it is the **general fund**, which is always major;\n- the same element (assets and deferred outflows, liabilities and deferred inflows, revenues, or expenditures) is at least 10% of the total for all governmental funds and at least 5% of the total for all governmental and enterprise funds; or\n- management believes it is particularly important to users and chooses to report it as major.\n\n| Bear City fund | Major? | Column |\n|---|---|---|\n| General fund | Always | Its own |\n| Debt service fund | Meets the size criteria | Its own |\n| Park capital projects fund | Meets the size criteria | Its own |\n| Cemetery permanent fund | Management's choice | Its own |\n| Library capital projects fund | No | Nonmajor |\n| Three special revenue funds | No | Nonmajor |\n\nFour major columns plus one nonmajor column make five, before the total. See [Major Fund Reporting](/bar/governmental-financial-statements/governmental-funds-financial-statements#major-fund-reporting).",
+      "followups": [
+        "What label does the nonmajor column usually carry?",
+        "Why doesn't fund type decide the columns?",
+        "Could a fund be major on one element alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00886.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the general fund.** Always major: 1 column.\n2. **Count the funds that meet the size criteria.** The debt service fund and the park capital projects fund: 2 columns.\n3. **Count the funds management elects as major.** The cemetery permanent fund, reported as major for its importance to readers: 1 column.\n4. **Pool the rest.** The library capital projects fund and the three special revenue funds, four funds in all, share 1 nonmajor column.\n5. **Add, leaving out the total column.** 1 + 2 + 1 + 1 = 5.\n\nThe answer is 5.\n\nOn the exam, the number of nonmajor funds never changes the column count: however many there are, they take one column.",
+      "followups": [
+        "What if management had not elected the permanent fund?",
+        "How many columns are there counting the total?",
+        "Is a permanent fund ever confused with a private-purpose trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00886.mcq-explain-choices": 1,
+    "MCQ-BAR-00886.mcq-concept": 1,
+    "MCQ-BAR-00886.mcq-steps": 1
+  }
+}

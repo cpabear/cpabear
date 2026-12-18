@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00991",
+  "hash": "ff4f3d82bade",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00991.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $80,000. When a shareholder takes liquidated property subject to a liability larger than its FMV, the corporation is treated as selling it for no less than the liability, and that gain passes through to stock basis.\n\n**$0; $30,000.** This treats the liquidation as tax-free to Grizzly. A liquidating S corporation recognizes gain on its assets as if it sold them (§336), and the gain passes through to Sam, so both the gain and his basis change.\n\n**$30,000; $60,000.** This measures the gain at the building's $100,000 FMV: $100,000 - $70,000. That method works when the liability is smaller than FMV. Here the $120,000 mortgage is larger, and under §336(b) the FMV is treated as no less than the liability.\n\n**$50,000; $30,000.** This gets Grizzly's gain right but leaves Sam's stock basis at $30,000. The gain passes through and raises stock basis before Sam measures his gain or loss on the stock.\n\n**$50,000; $80,000.** This is the answer. The building is treated as sold for $120,000, so the gain is $120,000 - $70,000 = $50,000, and it raises Sam's basis from $30,000 to $80,000.\n\n| Measure | Deemed sale price | Gain |\n|---|---:|---:|\n| FMV alone | $100,000 | $30,000 |\n| FMV, but not less than the liability | $120,000 | $50,000 |",
+      "followups": [
+        "What is Sam's basis in the building?",
+        "Does the $90,000 of cash affect Grizzly's gain?",
+        "What if the mortgage were only $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00991.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how liabilities enter a liquidation at the corporate level. A corporation cannot recognize less gain on property than the debt the shareholder takes over with it: had Grizzly sold the building subject to the mortgage, it would have been relieved of the full $120,000.\n\nThe rule: in a liquidation, the corporation recognizes gain or loss as if it sold its property at FMV (§336), and if the shareholder assumes a liability or takes the property subject to it, the FMV is treated as no less than the liability (§336(b)). For an S corporation, the gain passes through and increases each shareholder's stock basis before the shareholder measures gain or loss on the stock under §331, where liabilities the shareholder assumes or takes property subject to reduce the amount realized.\n\nApplied to Grizzly: the building's FMV is $100,000, but Sam takes it subject to a $120,000 nonrecourse mortgage, so it is treated as sold for $120,000. Grizzly's gain is $120,000 - $70,000 = $50,000, and it passes through to Sam, raising his stock basis from $30,000 to $80,000. The $90,000 of cash is part of what Sam receives for his stock, not part of Grizzly's gain.\n\nSee [Liabilities in a Liquidation](/tcp/entity-tax-compliance/s-corporations#liabilities-in-a-liquidation).",
+      "followups": [
+        "How does the mortgage affect Sam's gain or loss on the stock?",
+        "What if the mortgage were less than the building's FMV?",
+        "Why is Sam's basis in the building its full FMV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00991.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare the liability with FMV.** Mortgage $120,000; FMV $100,000. The liability is larger.\n2. **Set the deemed sale price.** Under §336(b), FMV is treated as no less than the liability: $120,000.\n3. **Compute Grizzly's gain.** $120,000 - $70,000 adjusted basis = $50,000.\n4. **Pass the gain through.** Sam's stock basis: $30,000 + $50,000 = $80,000.\n5. **Leave the cash for the shareholder level.** The $90,000 of cash affects Sam's amount realized on the stock, not Grizzly's gain on the building.\n\nThe answer is $50,000; $80,000. On the exam, whenever distributed property carries a mortgage, compare the mortgage with FMV before computing the corporation's gain.",
+      "followups": [
+        "What if the mortgage were $80,000 instead?",
+        "How does Sam measure his gain or loss on the stock?",
+        "What is Sam's basis in the building?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00991.mcq-explain-choices": 1,
+    "MCQ-TCP-00991.mcq-concept": 1,
+    "MCQ-TCP-00991.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00926",
+  "hash": "71b6b4c4de98",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00926.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,400. An inner join pairs each line with every PurchaseOrders row that has its number, and grouping by BuyerName gives Dana Cole PO 7001's $5,000 and one copy of PO 7003's $400.\n\n**$5,000.** This counts only PO 7001 (200 × $25.00). PO 7003 appears twice in PurchaseOrders, because the table has no primary key, and its one line (1,000 × $0.40 = $400) matches both rows. One of those rows is Dana Cole's, so the $400 lands in her total.\n\n**$5,400.** This is the answer: $5,000 + $400. PO 7004 is buyer 31's too, but its row spells the name \"D. Cole\", so grouping by name puts its $12,000 in a separate group.\n\n**$5,800.** This counts PO 7003's $400 twice for Dana Cole. The line does match two rows, so the report counts it twice, but the second row belongs to Sam Ortiz, so the second $400 goes to him.\n\n**$17,400.** This is buyer 31's total by BuyerID: $5,000 + $400 + $12,000. It would be right if the report grouped by BuyerID, but grouping by BuyerName splits buyer 31 into \"Dana Cole\" and \"D. Cole\".\n\n| Name group | Lines picked up | Total |\n|---|---|---:|\n| Dana Cole | 7001, 7003 | $5,400 |\n| D. Cole | 7004 | $12,000 |\n| Sam Ortiz | 7002, 7003, 7005 | $17,000 |\n\nThe groups add to $34,400, $400 more than POLines' $34,000, because PO 7003's line is counted twice. Two planted problems show at once: the missing primary key gives one line to two buyers, and the transitive dependency of BuyerName on BuyerID has already let one buyer's name drift.",
+      "followups": [
+        "What would the review show if grouped by BuyerID?",
+        "How should Polar decide which PO 7003 is genuine?",
+        "Why can't POLines declare a foreign key to PurchaseOrders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00926.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how two of the planted problems in Polar Inc.'s sample rows distort a report: a missing primary key and a transitive dependency.\n\nIn plain English, a report built by joining tables is only as reliable as the tables' structure. If an order number appears twice, every line on that order joins to both copies. If a buyer's name is stored on every order instead of once, the copies can disagree, and grouping by name splits one person in two.\n\nThe rules: entity integrity requires a primary key that identifies each row, and PurchaseOrders declares none, so PO 7003 appears twice. Third normal form forbids a non-key field that depends on another non-key field, and BuyerName depends on BuyerID, so storing it on every PO let buyer 31 appear as both \"Dana Cole\" and \"D. Cole\". An inner join keeps only rows that match and repeats a row for every match.\n\nApplied to the review: Dana Cole's name sits on PO 7001 ($5,000) and on one of the two PO 7003 rows, which picks up the $400 line of labels. PO 7004's $12,000 goes to \"D. Cole\". So the review shows $5,400 for Dana Cole, though buyer 31's orders total $17,400. The fixes are a declared primary key on PONumber and a Buyers table that holds each name once.\n\nSee [Sample Rows](/isc/data-management/normalization-and-database-review#sample-rows) and [Solution](/isc/data-management/normalization-and-database-review#solution).",
+      "followups": [
+        "What query finds buyers stored under more than one name?",
+        "How does the orphan PO 7004 affect a report by vendor?",
+        "What other problems do Polar's sample rows show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00926.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total each PO's lines.** 7001: 200 × $25.00 = $5,000. 7003: 1,000 × $0.40 = $400. 7004: 40 × $300.00 = $12,000.\n2. **Join the lines to the PO rows.** Each line joins to every row with its PO number. PO 7003 has two rows, so its $400 joins twice: once to Dana Cole and once to Sam Ortiz.\n3. **Find the rows named exactly \"Dana Cole\".** PO 7001 and the first PO 7003 row. PO 7004 says \"D. Cole\", a different group.\n4. **Add Dana Cole's lines.** $5,000 + $400 = $5,400.\n5. **Set aside what the report does not use.** VendorID, including the missing vendor 260, does not matter, because the report never joins to Vendors.\n\nThe answer is $5,400. Exam habit: when a join key repeats or a grouping field is free text, trace each row through the join before adding.",
+      "followups": [
+        "What is Sam Ortiz's total in the same review?",
+        "Would an inner join to Vendors change Dana Cole's total?",
+        "By how much does the review overstate total purchases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00926.mcq-explain-choices": 1,
+    "MCQ-ISC-00926.mcq-concept": 1,
+    "MCQ-ISC-00926.mcq-steps": 1
+  }
+}

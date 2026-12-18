@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00881",
+  "hash": "f123e9e0f7e6",
+  "answers": [
+    {
+      "id": "MCQ-REG-00881.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900,000. The payroll factor counts only compensation paid to employees: $500,000 ÷ $2,000,000 = 25%. With equal weights, the apportionment percentage is (40% + 25% + 25%) ÷ 3 = 30%, and 30% × $3,000,000 = $900,000.\n\n**$750,000.** This uses the sales factor alone: 25% × $3,000,000 = $750,000. State A uses an equally weighted three-factor formula, so property and payroll count too.\n\n**$862,500.** This double-weights the sales factor: (40% + 25% + 25% + 25%) ÷ 4 = 28.75%, and 28.75% × $3,000,000 = $862,500. State A weights the three factors equally.\n\n**$900,000.** This is the answer. Fees paid to independent contractors stay out of both the numerator and the denominator of the payroll factor, so it is 25%, and the average of 40%, 25%, and 25% is 30%.\n\n**$1,050,000.** This counts the contractors' fees as payroll: ($500,000 + $500,000) ÷ ($2,000,000 + $500,000) = $1,000,000 ÷ $2,500,000 = 40%. Then (40% + 40% + 25%) ÷ 3 = 35%, and 35% × $3,000,000 = $1,050,000. The payroll factor measures compensation paid to employees, and independent contractors are not employees.\n\nThe contractors' fees are the trap. All $500,000 of them were paid in State A, so counting them would raise the payroll factor from 25% to 40%.",
+      "followups": [
+        "Does payroll count under a single sales factor?",
+        "What if the contractors were reclassified as employees?",
+        "Does pay to remote employees count toward State A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00881.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into the payroll factor of the traditional three-factor formula.\n\nIn plain English, the payroll factor measures how much of the company's workforce is in the state, using what it pays its employees. Payments to independent contractors buy services, but contractors are not the company's employees, so their fees are not payroll.\n\nThe rule: the payroll factor is compensation paid to employees working in the state divided by total compensation paid to employees everywhere. Fees to independent contractors stay out of both the numerator and the denominator.\n\n| | State A | Everywhere |\n|---|---:|---:|\n| Wages and salaries of employees | $500,000 | $2,000,000 |\n| Fees to independent contractors | Excluded | Excluded |\n\nThe payroll factor is $500,000 ÷ $2,000,000 = 25%.\n\nThen the factors are averaged with equal weights:\n\n| Factor | State A |\n|---|---:|\n| Property | 40% |\n| Payroll | 25% |\n| Sales | 25% |\n| Average: 90% ÷ 3 | 30% |\n\nState A's share of business income is 30% × $3,000,000 = $900,000. See [The traditional three-factor formula](/reg/taxation-of-entities/state-and-local-taxation#the-traditional-three-factor-formula).",
+      "followups": [
+        "How is rented property counted in the property factor?",
+        "How are sales of goods assigned in the sales factor?",
+        "Why do many states give the sales factor more weight?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00881.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the payments.** Wages and salaries are compensation to employees: payroll. Fees to independent contractors are not.\n2. **Compute the payroll factor.** $500,000 ÷ $2,000,000 = 25%.\n3. **List the three factors.** Property 40%, payroll 25%, sales 25%.\n4. **Average them with equal weights.** (40% + 25% + 25%) ÷ 3 = 90% ÷ 3 = 30%.\n5. **Apportion the business income.** 30% × $3,000,000 = $900,000.\n\nThe answer is $900,000.\n\nOn the exam, when a payroll table includes contractors, drop their line from both columns before you divide. Leaving them in the numerator only, or in both, gives a wrong factor either way.",
+      "followups": [
+        "What if State A's employee wages were $800,000?",
+        "What if Kodiak's sales factor were 40%?",
+        "What if the property factor were 55%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00881.mcq-explain-choices": 1,
+    "MCQ-REG-00881.mcq-concept": 1,
+    "MCQ-REG-00881.mcq-steps": 1
+  }
+}

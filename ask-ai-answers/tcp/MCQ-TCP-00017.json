@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00017",
+  "hash": "114bd74cacca",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00017.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,260. The child's $6,000 of interest falls into three layers: $1,400 offset by the standard deduction, $1,400 taxed at the child's 10% rate, and the rest taxed at Dana's 35% rate.\n\n**$460.** This taxes all $6,000 - $1,400 = $4,600 of taxable income at the child's 10% rate and ignores the kiddie tax. The child is 15, under 18, with a living parent, so unearned income above $2,800 is taxed at Dana's rate.\n\n**$1,120.** This is only the tax on the $3,200 of net unearned income at Dana's rate: 35% × $3,200 = $1,120. It leaves out the $140 of tax on the middle layer at the child's own rate.\n\n**$1,260.** This is the answer. The first $1,400 is offset by the standard deduction. The next $1,400 is taxed at 10%: $140. The remaining $6,000 - $2,800 = $3,200 is net unearned income taxed at 35%: $1,120. The total is $140 + $1,120 = $1,260.\n\n**$1,610.** This taxes everything above the standard deduction at Dana's rate: 35% × $4,600 = $1,610. Only unearned income above $2,800 is net unearned income; the layer between $1,400 and $2,800 is taxed at the child's rate.\n\nThe grandparents' gift of the bonds is there to distract. The kiddie tax does not care who gave the child the property. It looks at the child's age and support, whether a parent is living, and how much unearned income the child has.",
+      "followups": [
+        "What if the child also had $3,000 of wages?",
+        "Could Dana report this interest on Dana's own return?",
+        "How would growth stock have avoided this tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00017.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the kiddie tax: how a child's unearned income is split into layers, with the top layer taxed at the parent's rate.\n\nThe idea: parents in high brackets could save tax by moving investments to their children, whose income is taxed at low rates. The kiddie tax blocks most of that benefit by taxing the child's net unearned income at the parent's marginal rate.\n\nIt applies to a child who, at year end, is under 18 (or is 18, or a full-time student 19 through 23, whose earned income does not exceed half of the child's own support), has a living parent, does not file a joint return, and has unearned income above the threshold, $2,800 for 2027. The unearned income then splits into three layers:\n\n| Layer, 2027 | Child's interest | Treatment | Tax |\n|---|---:|---|---:|\n| First $1,400 | $1,400 | Standard deduction | $0 |\n| Next $1,400 | 1,400 | Child's 10% rate | 140 |\n| Above $2,800 (net unearned income) | 3,200 | Dana's 35% rate | 1,120 |\n| Total | $6,000 | | $1,260 |\n\nThe child is 15, so the age test is met, and interest is unearned income. That is why the answer is $1,260. See [Tax on a Child's Unearned Income (Kiddie Tax)](/tcp/individual-compliance-and-tax-planning/#tax-on-a-childs-unearned-income-kiddie-tax).",
+      "followups": [
+        "Does the kiddie tax apply to an 18-year-old?",
+        "Are wages from a summer job taxed at Dana's rate?",
+        "Which form does the child file for the kiddie tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00017.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the kiddie tax applies.** The child is 15 (under 18), a parent is living, there is no joint return, and the $6,000 of unearned income is above $2,800. It applies.\n2. **First layer.** $1,400, offset by the standard deduction. Tax: $0.\n3. **Second layer.** The next $1,400 at the child's 10%: $140.\n4. **Net unearned income.** $6,000 - $2,800 = $3,200.\n5. **Tax it at the parent's rate.** 35% × $3,200 = $1,120.\n6. **Add.** $140 + $1,120 = $1,260.\n\nAnswer: $1,260.\n\nThe threshold ($2,800 for 2027) is exactly two layers of $1,400. Subtract it from unearned income to find the amount taxed at the parent's rate.",
+      "followups": [
+        "What if the child's interest were only $2,500?",
+        "How would the 2026 amounts change this computation?",
+        "What if Dana's marginal rate were 24%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00017.mcq-explain-choices": 1,
+    "MCQ-TCP-00017.mcq-concept": 1,
+    "MCQ-TCP-00017.mcq-steps": 1
+  }
+}

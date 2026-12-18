@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01837",
+  "hash": "cac7125587e5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01837.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. Two dates matter for property taxes: revenue belongs to the year for which the taxes are levied, and the receivable arises on the lien date, when the government first has an enforceable legal claim. Here the lien date is January 1, Year 2, so at December 31, Year 1, the only item is the cash collected early.\n\n**$0.** This reports the $500,000 paid early as a liability, the treatment for derived taxes received before the underlying exchange. Property taxes received before the period for which they are levied are a deferred inflow of resources instead.\n\n**$500,000.** This is the answer. Panda has no enforceable claim until January 1, Year 2, so it records no receivable at December 31, Year 1. The $500,000 received toward the Year 2 levy is a deferred inflow that becomes revenue in Year 2.\n\n**$620,000.** This adds the $120,000 of delinquent taxes from the Year 1 levy. Those taxes were levied for Year 1 and were Year 1 revenue; collecting them in December only reduces the Year 1 receivable.\n\n**$8,820,000.** This records the net levy, $9,000,000 - $180,000, as a receivable when the levy was adopted, with an equal deferred inflow. That entry is right only when the lien date comes before year-end. Adopting the levy and mailing the bills do not create an enforceable claim.",
+      "followups": [
+        "What if the lien attached on December 1, Year 1?",
+        "When does the $500,000 become revenue?",
+        "How would the general fund report the early payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01837.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between the lien date and the period for which property taxes are levied. The period decides when the taxes are revenue. The lien date decides when the government first has a receivable.\n\nThe rule: property tax revenue belongs to the period for which the taxes are levied. The receivable is recognized when the government first has an enforceable legal claim, usually the lien date set by law, or when cash is received, if that comes first. If the lien date comes before the levy year, the government records the receivable, net of the allowance, with an equal deferred inflow of resources. If the lien date falls in the levy year itself, there is no receivable at the prior year-end, and only cash collected early appears, as a deferred inflow.\n\nApplied to Panda City: the levy is for Year 2, and the lien attaches January 1, Year 2. At December 31, Year 1, Panda has no claim and so no receivable. The $500,000 paid toward the Year 2 levy is a deferred inflow, and it becomes revenue in Year 2. The $120,000 of delinquent Year 1 taxes simply reduces the Year 1 receivable.\n\nThe chapter explains both cases in [The Lien Date and Next Year's Levy](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#the-lien-date-and-next-years-levy).",
+      "followups": [
+        "What journal entry records the December payments?",
+        "Is the answer the same on the modified accrual basis?",
+        "What happens to the deferred inflow during Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01837.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the levy year.** The taxes finance Year 2 operations, so the revenue belongs to Year 2.\n2. **Find the lien date.** January 1, Year 2, after the December 31, Year 1, year-end, so no receivable is recorded in Year 1.\n3. **Look for cash received early.** Taxpayers paid $500,000 toward the Year 2 levy in December, Year 1. Property taxes received before the levy year are a deferred inflow.\n4. **Exclude other years' taxes.** The $120,000 of delinquent Year 1 taxes reduces the Year 1 receivable and is not deferred.\n5. **Total the deferred inflows.** $500,000.\n\nDeferred inflows are $500,000. On the exam, compare the lien date with the year-end before you record any receivable for next year's levy.",
+      "followups": [
+        "What if the lien date had been November 1, Year 1?",
+        "How is the 2% uncollectible estimate used here?",
+        "What entry does Panda make on January 1, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01837.mcq-explain-choices": 1,
+    "MCQ-BAR-01837.mcq-concept": 1,
+    "MCQ-BAR-01837.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00726",
+  "hash": "1e6f06fd0573",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00726.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Cash flow hedge; OCI.\" Grizzly is fixing the interest it will receive on a variable-rate asset, so it is hedging future cash flows, and a cash flow hedge reports the swap's changes in OCI.\n\n**Fair value hedge; earnings.** Receive-fixed swaps appear in this chapter's fair value hedges, which makes this tempting. But those hedges protect fixed-rate debt, whose fair value is what changes. Grizzly's note pays SOFR, so what varies is the interest it will receive.\n\n**Fair value hedge; OCI.** Both parts are wrong. Grizzly is hedging cash flows, not a fair value, and a fair value hedge would report the swap's changes in earnings, not OCI.\n\n**Cash flow hedge; earnings.** The kind of hedge is right, but a cash flow hedge reports the swap's changes in OCI. They reach earnings later, reclassified into interest income as the hedged interest affects earnings.\n\n**Cash flow hedge; OCI.** This is the answer. The receive-fixed, pay-SOFR swap offsets Grizzly's SOFR income: if SOFR falls, Grizzly earns less on the note but pays less on the swap while still receiving 5%. Together, the note and the swap earn 5% fixed. The swap's changes in fair value go to OCI and are reclassified into interest income when the hedged interest affects earnings.",
+      "followups": [
+        "What swap would hedge a fixed-rate note receivable?",
+        "When is the AOCI amount reclassified into interest income?",
+        "What if SOFR rose to 6% during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00726.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to tell a fair value hedge from a cash flow hedge: look at the hedged item, not at which leg of the swap is fixed.\n\n- A **fair value hedge** protects against changes in the fair value of a recognized asset or liability or a firm commitment. Fixed-rate items have this exposure: their cash flows are set, but their value moves with rates.\n- A **cash flow hedge** protects against variability in future cash flows. Variable-rate items have this exposure: their payments move with rates.\n\nGrizzly holds a variable-rate **asset**, so it is exposed to falling SOFR, which would cut its interest income. A receive-fixed, pay-SOFR swap offsets that: if SOFR falls, Grizzly pays less on the swap while still receiving 5%. Together, the note and the swap give Grizzly fixed interest income of 5% on $3,000,000. Locking in future cash flows is a cash flow hedge.\n\nThe chapter's examples use the mirror image. A borrower with variable-rate debt pays fixed on a swap to fix its interest expense; Grizzly, a lender with a variable-rate asset, receives fixed to fix its interest income. Both are cash flow hedges.\n\nIn a cash flow hedge, the swap is carried at fair value, its changes go to OCI and accumulate in AOCI, and they are reclassified into earnings, here interest income, when the hedged interest affects earnings. See [Comparing the Two Interest Rate Swap Hedges](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#comparing-the-two-interest-rate-swap-hedges).",
+      "followups": [
+        "How would a borrower with variable-rate debt hedge?",
+        "Where does Grizzly report each net swap settlement?",
+        "Could this hedge qualify for the shortcut method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00726.mcq-explain-choices": 1,
+    "MCQ-BAR-00726.mcq-concept": 1,
+    "MCQ-BAR-00726.mcq-remember": 1
+  }
+}

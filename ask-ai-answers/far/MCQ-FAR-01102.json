@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01102",
+  "hash": "b32c27cbba13",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01102.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the customer's installment account due over the next 18 months. Trade receivables are amounts customers owe from sales, nontrade receivables are reported apart from them, and installment accounts on normal trade terms are current.\n\n**A six-month loan to Grizzly Inc.** The loan does not arise from a sale to a customer, so it is a nontrade receivable. It is current, since Bear will collect it within six months, but receivables from affiliated companies are always shown separately rather than under a general heading such as accounts receivable.\n\n**An advance to the sales manager.** An advance against future commissions is a receivable from an employee. Like receivables from officers and affiliates, it is always shown separately, never within trade receivables.\n\n**A customer's installment account.** This is the answer. It comes from a sale to a customer, so it is a trade receivable. Some installments fall due more than a year away, but installment and other deferred accounts from customers are current assets when their terms conform to the normal trade practices of the business, as Bear's 18-month terms do.\n\n**An income tax refund.** A refund owed by the government is a nontrade receivable. It is current, because Bear expects it in March, but it is reported apart from the amounts customers owe.\n\n| Receivable | Trade receivable? | Where reported |\n|---|---|---|\n| Loan to an affiliate | No | Shown separately |\n| Advance to an employee | No | Shown separately |\n| Customer installment account | Yes | Trade receivables, current |\n| Income tax refund | No | Apart from trade receivables |",
+      "followups": [
+        "What if the installment terms were unusual for Bear's industry?",
+        "How are customer credit balances reported?",
+        "When is a nontrade receivable noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01102.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between trade and nontrade receivables, and how customer installment accounts are classified.\n\nThe idea: trade receivables tell readers how much customers owe for what the company sold them. Mixing in loans to insiders or affiliates, or amounts owed by the government, would cloud that figure and could hide dealings with related parties.\n\nThe rules:\n\n- Nontrade receivables, such as advances to officers and employees, loans to affiliated companies, income tax refunds, and notes received on the sale of property, are reported apart from trade receivables. Those from officers, employees, and affiliated companies are always shown separately.\n- Each nontrade receivable is current or noncurrent according to when it will be collected.\n- Installment and other deferred accounts and notes receivable from customers are current assets, even when some installments fall due after a year, as long as their terms conform to the normal trade practices of the business.\n\nApplied to Bear: the loan to Grizzly, the advance to the sales manager, and the tax refund do not come from sales to customers, so none of them belongs in trade receivables. The customer's installment account does, and because 18-month terms are normal in Bear's industry, all of it is a current asset.\n\nSee [Credit Balances and Nontrade Receivables](/far/assets/cash-and-receivables#credit-balances-and-nontrade-receivables).",
+      "followups": [
+        "How are customer accounts with credit balances reported?",
+        "Is a note received on selling a warehouse a trade receivable?",
+        "Why are receivables from officers always shown separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01102.mcq-explain-choices": 1,
+    "MCQ-FAR-01102.mcq-concept": 1,
+    "MCQ-FAR-01102.mcq-remember": 1
+  }
+}

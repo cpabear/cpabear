@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01098",
+  "hash": "c9e5634aa89c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01098.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000; $0. After the nonspendable, restricted, and committed amounts, only $900,000 - $100,000 - $300,000 - $350,000 = $150,000 is left. The earmarks total $250,000, but an assignment cannot push unassigned fund balance below zero, so assigned is capped at $150,000 and nothing is unassigned.\n\n**$0; $150,000.** This drops the earmarks entirely because they exceed what is available. The finance director has authority to assign, and the intent is real; the limit only caps the assignment at what remains. Assigned is $150,000, not zero.\n\n**$150,000; $0.** This is the answer. Assigned fund balance takes everything left after the more constrained classifications, $150,000, and unassigned is the residual, $150,000 - $150,000 = $0.\n\n**$250,000; ($100,000).** This reports the full earmarks and lets unassigned go negative: $150,000 - $250,000 = -$100,000. An assignment can never push unassigned fund balance below zero. Unassigned can turn negative when a fund overspends its resources, never because of an earmark.\n\n**$250,000; $0.** This reports the full earmarks with no unassigned balance, so the classifications add up to $100,000 + $300,000 + $350,000 + $250,000 = $1,000,000, more than the $900,000 of fund balance. The five classifications must add up to total fund balance.",
+      "followups": [
+        "What happens to the extra $100,000 of earmarks?",
+        "How does this cap differ from the budget appropriation limit?",
+        "Why can't an earmark create a negative unassigned balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01098.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests the limit on assigned fund balance: an assignment can never push unassigned fund balance below zero.\n\nThe idea: assigned fund balance labels resources the government intends to use for a purpose. A label cannot create resources. If officials earmark more than what is left after the tighter constraints, the earmarks describe plans the fund cannot cover, so only what is actually there can be assigned.\n\nThe rule: classify in order of constraint, starting from total fund balance. Take out nonspendable, then restricted, then committed. Assigned is limited to what remains, and unassigned is the residual, never negative because of an assignment.\n\n| Step | Amount | Left |\n|---|--:|--:|\n| Total fund balance | | $900,000 |\n| Nonspendable: supplies inventory | $100,000 | 800,000 |\n| Restricted: federal housing grant | 300,000 | 500,000 |\n| Committed: storm drain ordinance | 350,000 | 150,000 |\n| Assigned: earmarks of $250,000, limited | 150,000 | 0 |\n| Unassigned | | $0 |\n\nAssigned fund balance is $150,000 and unassigned is $0. This is why the chapter's method for any fund balance question starts with the total and lets unassigned be the residual: working from the top catches a cap like this one. See [Assigned](/bar/governmental-transactions-and-items/fund-balances-and-components#assigned).",
+      "followups": [
+        "How would the answer change with $1,100,000 of fund balance?",
+        "Why are nonspendable amounts taken out first?",
+        "What if the housing grant had been fully spent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01098.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with total fund balance.** $900,000.\n2. **Remove nonspendable.** Supplies inventory: $900,000 - $100,000 = $800,000.\n3. **Remove restricted.** The federal housing grant: $800,000 - $300,000 = $500,000.\n4. **Remove committed.** The storm drain ordinance: $500,000 - $350,000 = $150,000.\n5. **Compare the earmarks with what is left.** The earmarks total $250,000, but only $150,000 remains, so assigned is limited to $150,000.\n6. **Compute unassigned.** $150,000 - $150,000 = $0.\n7. **Answer in the order asked.** Assigned, then unassigned: $150,000; $0.\n\nOn the exam, check that the five classifications add up to total fund balance. If assigned plus everything else exceeds the total, cap assigned at the remainder.",
+      "followups": [
+        "What if the earmarks totaled only $120,000?",
+        "What if the inventory were $150,000 instead?",
+        "How are the earmarks recorded in the journal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01098.mcq-explain-choices": 1,
+    "MCQ-BAR-01098.mcq-concept": 1,
+    "MCQ-BAR-01098.mcq-steps": 1
+  }
+}

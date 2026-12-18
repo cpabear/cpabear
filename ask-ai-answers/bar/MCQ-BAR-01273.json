@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01273",
+  "hash": "d9d5e63cbf8d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01273.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the salary of Bear's chief financial officer. A common fixed cost supports several segments and would remain if any one of them were dropped; a traceable fixed cost exists because of the segment.\n\n**Chief financial officer's salary.** This is the answer. The chief financial officer works for the whole company: canoes, kayaks, and paddleboards. Drop the canoe line and Bear still pays the same salary. It is common to the lines, so the canoe line's segment margin does not deduct it, and any share Bear assigns to canoes is only an allocation.\n\n**Advertising for canoes only.** This cost exists because of the canoe line and would end with it. It is a traceable fixed cost, deducted in reaching the line's segment margin.\n\n**Canoe product manager's salary.** The mistake here is to confuse fixed with common. The salary is fixed, since it does not change with the number of canoes sold, but the manager works only on canoes, so it is traceable to the line.\n\n**Depreciation on canoe molds.** This is the subtle one. The molds serve only canoes, so the cost is traceable. If the molds have no other use or resale value, the depreciation is sunk and continues even if Bear drops the line, so it is not avoidable. But traceable and avoidable answer different questions: traceability asks which segment the cost serves, and avoidability asks whether it would go away.\n\n| Cost | Classification | Why |\n|---|---|---|\n| Chief financial officer's salary | Common | Serves all three lines |\n| Canoe advertising | Traceable | Exists for canoes |\n| Canoe product manager's salary | Traceable | Works only on canoes |\n| Canoe mold depreciation | Traceable | Molds used only for canoes |",
+      "followups": [
+        "How is segment margin calculated?",
+        "Why can allocated common costs make a segment look unprofitable?",
+        "When is a traceable fixed cost not avoidable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01273.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the split between traceable and common fixed costs, which decides what a segment income statement charges to each segment.\n\nThe idea: when a company reports by product line, some fixed costs belong to one line and some keep the whole company running. Only the first kind tells you what the line itself costs.\n\nThe rule: a traceable fixed cost exists because of the segment and would go away in time if the segment did, such as the line's advertising, its manager's salary, or equipment used only for it. A common fixed cost supports several segments and would remain if any one of them were dropped, such as headquarters rent or the chief executive's salary. A segment income statement in contribution format subtracts only traceable fixed costs:\n\nSegment margin = Contribution margin - Traceable fixed costs\n\nApplied to Bear: the chief financial officer serves canoes, kayaks, and paddleboards alike, so the salary is common and stays out of the canoe line's segment margin. The canoe advertising, the canoe product manager, and the canoe molds exist because of the canoe line, so they are traceable. The molds add one more lesson from the chapter: a traceable cost is not always avoidable. If the molds have no other use or resale value, their depreciation continues whether or not Bear keeps the line. That matters for a keep-or-drop decision, but not for the classification.\n\nSee [Traceable and Common Fixed Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#traceable-and-common-fixed-costs).",
+      "followups": [
+        "Should Bear drop a line that shows an operating loss?",
+        "Which costs are avoidable in a keep-or-drop decision?",
+        "Can one cost be both traceable and common?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01273.mcq-explain-choices": 1,
+    "MCQ-BAR-01273.mcq-concept": 1
+  }
+}

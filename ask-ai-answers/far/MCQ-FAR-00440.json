@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00440",
+  "hash": "aa2b98d79b51",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00440.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $413,000. When convertible bonds are converted under their original terms, the issuer moves the bonds' carrying amount into equity and recognizes no gain or loss. The stock's market price is not used.\n\nCarrying amount: $500,000 - $12,000 = $488,000. Shares issued: 500 bonds × 30 = 15,000 shares, with a par value of 15,000 × $5 = $75,000.\n\n**$413,000.** This is the answer: $488,000 - $75,000 = $413,000 to additional paid-in capital, with $75,000 to common stock.\n\n**$425,000.** This moves the $500,000 face amount into equity and ignores the unamortized discount: $500,000 - $75,000 = $425,000. The discount comes off the books too, so the amount transferred is the carrying amount.\n\n**$488,000.** This credits the whole carrying amount to additional paid-in capital. The $75,000 par value of the 15,000 shares belongs in common stock.\n\n**$525,000.** This records the shares at their market value, 15,000 × $40 = $600,000, and credits $600,000 - $75,000 = $525,000. That would require recognizing a $112,000 loss ($600,000 - $488,000), but a conversion under the original terms is recorded at the bonds' carrying amount, with no gain or loss.\n\nThe $40 stock price is there to distract.\n\n```journal\nJul 1, Year 4\nDr. Bonds payable[l] 500,000\nCr. Discount on bonds payable[cl] 12,000\nCr. Common stock[e] 75,000\nCr. Additional paid-in capital[e] 413,000\n```",
+      "followups": [
+        "What if Polar offered extra shares to induce conversion?",
+        "Why isn't the stock's market price used?",
+        "How would a premium on the bonds change the entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00440.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the conversion of convertible bonds under their original terms. For most convertible debt, the issuer records the entire proceeds as a single liability, like ordinary bonds. When holders convert, nothing new is bought or sold: the holders swap one claim on Polar for another, exactly as the bonds promised. So the issuer just moves the bonds' carrying amount from debt to equity.\n\nThe rule: on conversion under the original terms, remove the bonds' carrying amount, including any unamortized discount or premium, and credit equity for that amount. **No gain or loss** is recognized, and the stock's market price is not used.\n\nFor Polar:\n\n- Carrying amount: $500,000 of face - $12,000 of unamortized discount = $488,000\n- Shares: 500 bonds × 30 = 15,000\n- Common stock at par: 15,000 × $5 = $75,000\n- Additional paid-in capital: $488,000 - $75,000 = $413,000\n\nThe conversion came immediately after an interest payment, so the discount had been amortized to that date and the carrying amount is current.\n\nThe rule changes only when the issuer sweetens the terms to induce conversion. Then the fair value of the extra consideration is recognized as an expense. Polar's holders converted under the original terms, so that does not apply.\n\nThat is why the answer is $413,000. See [Convertible Bonds and Induced Conversions](/far/liabilities/long-term-liabilities-and-bonds#convertible-bonds-and-induced-conversions).",
+      "followups": [
+        "How is induced conversion expense measured?",
+        "Are convertible bonds ever split into debt and equity?",
+        "Why is no loss recognized when the stock is worth $600,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00440.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount of the bonds.** $500,000 - $12,000 = $488,000. The conversion came right after an interest payment, so the amortization is current.\n2. **Count the shares issued.** $500,000 ÷ $1,000 = 500 bonds, × 30 = 15,000 shares.\n3. **Credit common stock at par.** 15,000 × $5 = $75,000.\n4. **Credit the rest to additional paid-in capital.** $488,000 - $75,000 = $413,000.\n5. **Ignore the market price.** A conversion under the original terms uses the carrying amount, so the $40 price plays no part, and no gain or loss arises.\n\nPolar credits $413,000 to additional paid-in capital.\n\nOn the exam, for a conversion under the original terms, the total credited to equity always equals the bonds' carrying amount. Find that first, then subtract par.",
+      "followups": [
+        "What if only half the bonds were converted?",
+        "What if holders were offered 35 shares per bond?",
+        "Does the conversion affect Polar's net income at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00440.mcq-explain-choices": 1,
+    "MCQ-FAR-00440.mcq-concept": 1,
+    "MCQ-FAR-00440.mcq-steps": 1
+  }
+}

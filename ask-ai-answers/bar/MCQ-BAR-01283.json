@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01283",
+  "hash": "1d96932ca749",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01283.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12.00. The predetermined overhead rate is estimated total overhead divided by the estimated allocation base, both set at the start of the year, so actual hours and actual overhead play no part in it.\n\n**$8.00.** This divides only the fixed overhead by the estimated hours: $480,000 ÷ 60,000. The rate must cover all estimated overhead, so the $4 of variable overhead per machine hour is part of it.\n\n**$11.50.** This divides the fixed overhead by the 64,000 hours actually used ($7.50) and adds $4. The rate is set before the year starts, when actual hours are unknown, so its denominator is the estimated 60,000 hours. Using estimates is the point of a predetermined rate: jobs are costed as they are finished, not at year-end.\n\n**$11.75.** This is the actual rate, $752,000 ÷ 64,000, which can be computed only after the year ends. The difference between overhead applied at the predetermined rate and actual overhead becomes the over- or underapplied balance.\n\n**$12.00.** This is the answer. Estimated total overhead is $480,000 + (60,000 × $4) = $720,000, and $720,000 ÷ 60,000 = $12.00: $8.00 of fixed and $4.00 of variable overhead per machine hour.\n\nAt that rate, jobs were charged 64,000 × $12.00 = $768,000 in Year 3. Against actual overhead of $752,000, overhead was overapplied by $16,000.",
+      "followups": [
+        "How is the $16,000 overapplied balance closed?",
+        "Why not use a rate computed each month from actual costs?",
+        "When should a company use machine hours rather than labor hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01283.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a predetermined overhead rate is built.\n\nOverhead cannot be traced to jobs, so it is applied at a rate. The rate is set at the start of the year from estimates, because actual overhead is not known until the year ends and jobs need costs, and prices, before then. One annual rate also keeps identical jobs from costing more in a month with a large bill or a slow month.\n\nThe rule: POHR = estimated total manufacturing overhead ÷ estimated total allocation base. When overhead is given as a fixed amount plus a variable amount per unit of the base, build the estimated total at the estimated level of activity first.\n\nFor Sun Bear Co.:\n\n- Estimated variable overhead: 60,000 machine hours × $4 = $240,000\n- Estimated total overhead: $480,000 + $240,000 = $720,000\n- POHR: $720,000 ÷ 60,000 = $12.00 per machine hour\n\nDuring the year, each job is charged $12.00 for each machine hour it actually uses. The 64,000 actual hours and $752,000 of actual overhead do not change the rate. They show up later, when applied overhead of $768,000 is compared with actual overhead to give the $16,000 overapplied balance.\n\nSee [The Predetermined Overhead Rate](/bar/business-analysis-historical/costing-methods#the-predetermined-overhead-rate) for why the rate uses estimates.",
+      "followups": [
+        "How does an overapplied balance affect cost of goods sold?",
+        "What happens if actual hours run well above the estimate?",
+        "How is applied overhead recorded in the journal entries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01283.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Use only start-of-year estimates.** Set aside the 64,000 actual hours and the $752,000 of actual overhead.\n2. **Estimate variable overhead.** 60,000 estimated machine hours × $4 = $240,000.\n3. **Estimate total overhead.** $480,000 fixed + $240,000 variable = $720,000.\n4. **Divide by the estimated base.** $720,000 ÷ 60,000 = $12.00 per machine hour.\n5. **Check by parts.** Fixed: $480,000 ÷ 60,000 = $8.00. Variable: $4.00. Total: $12.00.\n\nThe predetermined rate is $12.00. On the exam, cross out every actual figure before computing a predetermined rate; actuals belong to the over- or underapplied balance.",
+      "followups": [
+        "How much overhead was applied to jobs in Year 3?",
+        "Was Year 3 overhead over- or underapplied, and by how much?",
+        "What would the rate be with 50,000 estimated hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01283.mcq-explain-choices": 1,
+    "MCQ-BAR-01283.mcq-concept": 1,
+    "MCQ-BAR-01283.mcq-steps": 1
+  }
+}

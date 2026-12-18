@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00740",
+  "hash": "a70dd9b3c479",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00740.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $189,097. The net investment in a sales-type lease is the lease receivable plus the unguaranteed residual asset: $173,255 + $15,842 = $189,097.\n\n**$173,255.** This is only the lease receivable, $50,000 × 3.465106. Grizzly also expects to get the equipment back, worth $20,000, and no one guarantees that amount. Its present value is the unguaranteed residual asset, which is part of the net investment.\n\n**$189,097.** This is the answer. The lease receivable is $50,000 × 3.465106 = $173,255, and the unguaranteed residual asset is $20,000 × 0.792094 = $15,842. Together they equal the equipment's fair value, as they should when both are discounted at the rate implicit in the lease.\n\n**$193,255.** This adds the $20,000 residual at its undiscounted amount: $173,255 + $20,000. Grizzly gets the equipment back in four years, so the residual is included at its present value, $15,842.\n\n**$200,000.** This is the undiscounted total of the four payments, 4 × $50,000. The lease receivable is measured at present value, using the implicit rate.\n\nTwo facts are there to distract. The annuity due factor does not apply, because Polar pays at the end of each year. The $140,000 cost does not touch the net investment; it sets cost of goods sold, $140,000 - $15,842 = $124,158, and the selling profit, $173,255 - $124,158 = $49,097.",
+      "followups": [
+        "Why is revenue $173,255 rather than fair value?",
+        "How does the residual asset grow to $20,000?",
+        "What if Polar guaranteed the $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00740.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes up the net investment in a sales-type lease when the lessor expects the asset back.\n\nThe idea: Grizzly has two claims after commencement. One is on Polar, for the four payments. The other is on the equipment itself, which comes back at the end of the lease with some value left. Both are assets, and both are measured at present value.\n\nThe rule: the net investment has two parts.\n\n- The **lease receivable**: the present value, at the rate implicit in the lease, of the lease payments, including any residual guaranteed by the lessee or a third party.\n- The **unguaranteed residual asset**: the present value of the part of the expected residual that no one guarantees.\n\n| Part | Calculation | Amount |\n|---|---|--:|\n| Lease receivable | $50,000 × 3.465106 | $173,255 |\n| Unguaranteed residual asset | $20,000 × 0.792094 | $15,842 |\n| Net investment | | $189,097 |\n\nAt commencement, Grizzly records both parts and its sale:\n\n```journal\nJan 1, Year 1\nDr. Lease Receivable[a] 173,255\nDr. Unguaranteed Residual Asset[a] 15,842\nDr. Cost of Goods Sold[x] 124,158\nCr. Sales Revenue[r] 173,255\nCr. Equipment Inventory[a] 140,000\n```\n\nThe net investment equals fair value because the implicit rate is, by definition, the rate that discounts the payments and the residual to the asset's fair value. See [Variation: An Unguaranteed Residual](/bar/technical-accounting-combinations-and-reporting/leases#variation-an-unguaranteed-residual).",
+      "followups": [
+        "Why is the residual left out of cost of goods sold?",
+        "How much interest does Grizzly earn in Year 1?",
+        "Would a direct financing lease give a different net investment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00740.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the payment timing.** Polar pays at the end of each year, so use the ordinary annuity factor, not the annuity due factor.\n2. **Compute the lease receivable.** $50,000 × 3.465106 = $173,255.\n3. **Identify the unguaranteed residual.** Grizzly expects $20,000, and no one guarantees it.\n4. **Discount the residual.** $20,000 × 0.792094 = $15,842.\n5. **Add the two parts.** $173,255 + $15,842 = $189,097.\n6. **Check against fair value.** The total equals the $189,097 fair value, which confirms the arithmetic.\n\nThe answer is $189,097.\n\nOn the exam, the fair value is often given to the dollar, as here. If your net investment does not match it, recheck which factor you used.",
+      "followups": [
+        "What is Grizzly's selling profit on this lease?",
+        "What would the net investment be with payments in advance?",
+        "How is the residual asset reclassified when the equipment returns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00740.mcq-explain-choices": 1,
+    "MCQ-BAR-00740.mcq-concept": 1,
+    "MCQ-BAR-00740.mcq-steps": 1
+  }
+}

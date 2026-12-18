@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00905",
+  "hash": "397e28d07b8c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00905.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $431,000. A gift of a business interest is valued as the interest actually given, with discounts for lack of control and lack of marketability, and with gift splitting each spouse reports half and applies his or her own exclusion.\n\n**$431,000.** This is the answer. The 20% interest's pro rata share is 20% × $6,000,000 = $1,200,000, and the 25% discount brings it to $900,000. Split, Alex is treated as giving $450,000, and his $19,000 exclusion leaves $431,000.\n\n**$440,500.** This takes one $19,000 exclusion off the whole $900,000 gift and then splits the rest: $881,000 ÷ 2. The gift is split first, and each spouse then applies his or her own exclusion to his or her half.\n\n**$581,000.** This uses the $1,200,000 pro rata share without the discount: $600,000 - $19,000. A 20% interest cannot control the LLC and has no ready market, so a willing buyer would pay less than its share of the whole. That Alex keeps 80% does not change the value of what he gave.\n\n**$881,000.** This applies the discount but ignores the gift-splitting election: $900,000 - $19,000. With the election, Morgan is treated as giving half.\n\n| Step | Amount |\n|---|---:|\n| Pro rata share (20% × $6,000,000) | $1,200,000 |\n| Less: 25% discount | (300,000) |\n| Value of the gift | $900,000 |\n| Alex's half | $450,000 |\n| Less: Alex's annual exclusion | (19,000) |\n| Alex's taxable gift | $431,000 |",
+      "followups": [
+        "Why is each gift valued on its own?",
+        "What supports the discount if the IRS challenges it?",
+        "How does the discount help shrink Alex's future estate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00905.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how gifts of minority interests in a family business are valued, and why the valuation discount makes them a strong planning tool.\n\nThe idea: a gift is valued at what a willing buyer would pay a willing seller for the interest actually transferred. A buyer of a 20% stake in a closely held LLC cannot set distributions or salaries or force a sale, and could not easily resell the stake. So the stake is worth less than 20% of the whole company.\n\nThe rule: an appraiser applies a discount for lack of control and a discount for lack of marketability to the interest's pro rata share. Each gift is valued on its own, even if the family as a whole keeps control. The discount must be supported by a qualified appraisal. The gift is then treated like any other: gift splitting halves it between the spouses, and each applies an annual exclusion.\n\nApplied to Alex: 20% of $6,000,000 is $1,200,000, and the combined 25% discount values the gift at $900,000. With gift splitting, Alex and Morgan each report $450,000, less a $19,000 exclusion, or $431,000 each. Together they use $862,000 of their exclusions, against $1,162,000 without the discount, and any future growth in the 20% interest stays out of Alex's estate.\n\nSee [Gifts of Minority Interests in a Family Business](/tcp/gift-taxation#gifts-of-minority-interests-in-a-family-business).",
+      "followups": [
+        "Why might the IRS challenge a large discount?",
+        "What would Alex report without the split-gift election?",
+        "How do gifts of growing assets shrink a future estate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00905.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the pro rata share.** 20% × $6,000,000 = $1,200,000.\n2. **Apply the discount.** $1,200,000 × (1 - 25%) = $900,000.\n3. **Split the gift.** $900,000 ÷ 2 = $450,000 for Alex and $450,000 for Morgan.\n4. **Apply Alex's annual exclusion.** $450,000 - $19,000 = $431,000.\n5. **Check Morgan's side.** Morgan reports the same $431,000, so the couple's taxable gifts total $862,000, against $1,162,000 without the discount.\n\nAlex reports a $431,000 taxable gift. On the exam, value the interest actually given with its discount, split it if the couple elected, and only then subtract each spouse's exclusion.",
+      "followups": [
+        "What does Morgan report for the same gift?",
+        "How would gifts to two children be valued?",
+        "How much exclusion does the discount save Alex and Morgan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00905.mcq-explain-choices": 1,
+    "MCQ-TCP-00905.mcq-concept": 1,
+    "MCQ-TCP-00905.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00756",
+  "hash": "2c63403b7a50",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00756.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate how the violation affects the debt's classification. The dividend left retained earnings at $2,400,000 + $300,000 - $800,000 = $1,900,000, below the $2,000,000 floor, so Grizzly violated its loan agreement, and the lender can now demand repayment of the $5,000,000 note.\n\n**Accept the dividend, because the board properly declared it.** Board approval shows the dividend was authorized, but authorization does not make it comply with the loan agreement. The auditor checks each declaration against any restriction on dividends, and this one broke it.\n\n**Require only that the notes disclose the dividend restriction.** The restriction must be disclosed, but disclosure is not enough now that the dividend violated it. Retained earnings of $1,900,000 sit $100,000 below the floor, and the consequence of the violation, the lender's right to demand repayment, has to be dealt with.\n\n**Propose reversing the part of the dividend above the limit.** The dividend was properly declared and paid, so the accounting for it is correct; there is no misstatement in the dividend to reverse. The problem is the covenant violation and what it does to the debt.\n\n**Evaluate how the violation affects the debt's classification.** This is the answer. A violation that lets the lender demand repayment generally requires the $5,000,000 note to be classified as current, unless the lender waives that right for more than a year from the balance sheet date, or a grace period applies and a cure within it is probable. The auditor also checks that the restriction and the violation are disclosed, and considers the effect on the going concern evaluation.",
+      "followups": [
+        "What if the lender waived its right for 18 months?",
+        "How much could Grizzly have paid without a violation?",
+        "Does this violation raise a going concern question?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00756.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question ties together two parts of the chapter: restrictions on retained earnings, and what a covenant violation does to the classification of debt.\n\n**Restrictions.** Loan agreements often limit dividends, for example by forbidding any dividend that would take retained earnings below a floor. The auditor looks for such restrictions, makes sure they are disclosed, and checks each dividend declaration against them.\n\n**The test.** Grizzly's retained earnings rollforward shows the problem:\n\n| | Amount |\n|---|---|\n| Beginning retained earnings | $2,400,000 |\n| Add audited net income | 300,000 |\n| Less dividends declared and paid | (800,000) |\n| Ending retained earnings | $1,900,000 |\n| Floor in the loan agreement | 2,000,000 |\n\nEnding retained earnings are $100,000 below the floor, so the dividend violated the covenant. The most Grizzly could have paid was $2,400,000 + $300,000 - $2,000,000 = $700,000.\n\n**The consequence.** The dividend itself is recorded correctly. What changes is the debt. When a violation lets the lender demand repayment, long-term debt generally must be reclassified as current unless the lender has waived that right for more than a year from the balance sheet date, or a grace period applies and a cure within it is probable. A violation can also signal liquidity problems that bear on the going concern evaluation.\n\nSo the auditor's next step is to evaluate how the violation affects the classification of the $5,000,000 note, along with disclosure and going concern. See [Covenants and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-debt-and-equity#covenants-and-classification).",
+      "followups": [
+        "What other entries to retained earnings need close scrutiny?",
+        "Why isn't the dividend itself a misstatement?",
+        "How does the auditor find restrictions on retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00756.mcq-explain-choices": 1,
+    "MCQ-AUD-00756.mcq-concept": 1,
+    "MCQ-AUD-00756.mcq-remember": 1
+  }
+}

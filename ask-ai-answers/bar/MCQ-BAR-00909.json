@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00909",
+  "hash": "e0fe0f4d9009",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00909.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $130,000. A water utility fund is a proprietary fund, so it uses the economic resources measurement focus and the accrual basis and reports expenses the way a business does: depreciation on the pump and interest on the bonds, but not the pump's cost or the principal repaid.\n\n**$130,000.** This is the answer. The pump is capitalized and depreciated: $500,000 ÷ 10 = $50,000 for Year 2, a full year, since it was bought on January 1. The $80,000 of interest is an expense, and with nothing accrued at the beginning or end of the year, interest expense equals the interest paid. Total: $50,000 + $80,000 = $130,000.\n\n**$330,000.** This adds the $200,000 of bond principal: $130,000 + $200,000. A proprietary fund reports its revenue bonds as a liability in the fund, so paying principal reduces revenue bonds payable. It is not an expense.\n\n**$580,000.** This expenses the pump's full $500,000 cost and adds the $80,000 of interest. A proprietary fund capitalizes the equipment it buys and spreads the cost over the 10-year useful life through depreciation.\n\n**$780,000.** This counts every payment: $500,000 + $200,000 + $80,000. That is what a governmental fund would report, as expenditures for capital outlay and debt service, under the current financial resources focus and modified accrual basis. A proprietary fund reports expenses, not expenditures.",
+      "followups": [
+        "How would a governmental fund record this pump purchase?",
+        "Is the interest an operating or nonoperating expense here?",
+        "Where does the pump appear on the statement of net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00909.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the measurement focus and basis of accounting a proprietary fund uses, and how they decide what counts as a cost of the year.\n\nThe idea: some government activities, such as a water utility, run like businesses, so they keep their books like businesses. A proprietary fund uses the **economic resources measurement focus** and the **accrual basis**, the same as a commercial enterprise. It reports its capital assets and long-term debt in the fund itself, and its operating statement shows **expenses**. A governmental fund uses the current financial resources focus and modified accrual basis, keeps capital assets and long-term debt out of the fund, and records **expenditures** for what it spends.\n\nThe rule: a proprietary fund capitalizes the equipment it buys and depreciates it, reports the bonds it issues as liabilities, and treats a principal payment as a reduction of that liability.\n\n| Item | Proprietary fund | Governmental fund |\n|---|---|---|\n| Pump, $500,000 | Asset; $50,000 of depreciation expense | $500,000 capital outlay expenditure |\n| Bond principal, $200,000 | Reduces revenue bonds payable | $200,000 debt service expenditure |\n| Bond interest, $80,000 | $80,000 of interest expense | $80,000 debt service expenditure |\n| Total | $130,000 of expenses | $780,000 of expenditures |\n\nThe water utility fund records the debt service payment like this:\n\n```journal\nDr. Revenue Bonds Payable[l] 200,000\nDr. Interest Expense[x] 80,000\nCr. Cash[a] 280,000\n```\n\nOn the operating statement, depreciation is an operating expense and the interest is a nonoperating financing expense under GASB 103, but both are expenses. Total expenses are $50,000 + $80,000 = $130,000. See [Measurement Focus and the Three Statements](/bar/governmental-financial-statements/proprietary-funds-financial-statements#measurement-focus-and-the-three-statements).",
+      "followups": [
+        "Why don't proprietary funds report expenditures?",
+        "What if interest had been accrued at year-end?",
+        "How does an internal service fund record depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00909.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the fund type.** A water utility is an enterprise fund, a proprietary fund. It uses the economic resources focus and accrual basis, so it reports expenses, not expenditures.\n2. **Capitalize the pump.** The $500,000 is recorded as an asset, not an expense.\n3. **Depreciate it.** Straight-line, no salvage value, 10 years: $500,000 ÷ 10 = $50,000. The pump was bought on January 1, so Year 2 gets a full year.\n4. **Split the bond payment.** The $200,000 of principal reduces revenue bonds payable, a liability in the fund. Only the $80,000 of interest is an expense.\n5. **Check for accruals.** No interest was accrued at the beginning or end of the year, so interest expense equals the $80,000 paid.\n6. **Add the expenses.** $50,000 + $80,000 = $130,000.\n\nThe answer is $130,000.\n\nOn the exam, check the fund type before you add anything. A proprietary fund depreciates its assets and treats principal as a liability reduction, while a governmental fund would report all $780,000 of payments as expenditures.",
+      "followups": [
+        "What if the pump had been bought on July 1, Year 2?",
+        "What entry records the Year 2 depreciation?",
+        "How would interest accrued at year-end change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00909.mcq-explain-choices": 2,
+    "MCQ-BAR-00909.mcq-concept": 2,
+    "MCQ-BAR-00909.mcq-steps": 2
+  }
+}

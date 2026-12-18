@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00102",
+  "hash": "e9ff03b7403b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00102.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask why and weigh the limitation heavily in deciding whether to accept. When management refuses to authorize the predecessor to respond, or limits the response, the successor inquires about the reasons and considers the implications in its acceptance decision.\n\n**Contact the predecessor anyway, since inquiry before acceptance is required.** The inquiry is required, but the predecessor may not discuss confidential client information without Grizzly's consent. Going around management does not get the answers, and it misses the point: the limitation itself is the warning sign.\n\n**Accept, and review the predecessor's workpapers after acceptance instead.** A workpaper review comes after acceptance and helps with opening balances. It does not replace the inquiries the successor must make, and evaluate, before deciding whether to accept. Accepting first also skips the decision the inquiries are meant to inform.\n\n**Accept, because the inquiry about fraud is required only for issuer audits.** AU-C 210, as amended by SAS 147, requires nonissuer auditors to ask the predecessor about communications to those charged with governance on identified or suspected fraud and on noncompliance with laws and regulations.\n\n**Ask why and weigh the limitation heavily in deciding whether to accept.** This is the answer. Grizzly has limited the response on exactly the subject that matters most to the acceptance decision, a suspected fraud communicated to the board. Honeycomb asks management for its reasons and gives the limitation heavy weight.",
+      "followups": [
+        "What else must the successor ask the predecessor?",
+        "What did SAS 147 add to the predecessor inquiry?",
+        "Does the successor have to document the predecessor's responses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00102.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the communication between a successor auditor and a predecessor auditor. When an entity changes auditors, the successor must communicate with the predecessor before accepting the engagement, because the predecessor may know things that bear directly on whether the new client is one the firm should take.\n\nThe sequence is fixed:\n\n1. The successor asks management to authorize the predecessor to respond fully.\n2. The successor initiates the inquiry, about information bearing on management's integrity; disagreements with management; communications to those charged with governance about identified or suspected fraud and noncompliance; communications about significant deficiencies and material weaknesses; related parties and significant unusual transactions; and the reasons for the change.\n3. The successor documents the inquiries and the predecessor's responses, as SAS 147 requires.\n\nConsent comes first because the predecessor cannot discuss confidential client information without it. So when management refuses permission or limits the response, the successor cannot fill the gap another way. Instead it asks why and weighs the refusal heavily in deciding whether to accept.\n\nGrizzly allows the inquiry on one condition: no discussion of the predecessor's communications to the board about a suspected fraud. That is the inquiry SAS 147 made explicit, and the condition goes to management's integrity. Honeycomb asks why and weighs it heavily. See [Communicating With the Predecessor Auditor](/aud/ethics-professional-responsibilities-and-general-principles/engagement-acceptance-and-terms#communicating-with-the-predecessor-auditor).",
+      "followups": [
+        "Who initiates the communication between auditors?",
+        "How should the predecessor respond to the inquiry?",
+        "Which standard covers predecessor inquiries for issuers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00102.mcq-explain-choices": 1,
+    "MCQ-AUD-00102.mcq-concept": 1,
+    "MCQ-AUD-00102.mcq-remember": 1
+  }
+}

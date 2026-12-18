@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00101",
+  "hash": "8cf5cbb4abfc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00101.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $125,000: the $50,000 net receivable from Kodiak, plus the Cub and Polar receivables at their full amounts. Only the Kodiak balances meet all four conditions for a right of setoff.\n\n**$40,000.** This nets all of the receivables against all of the payables: ($80,000 + $25,000 + $50,000) - ($30,000 + $40,000 + $45,000) = $155,000 - $115,000. Amounts owed to and by different parties are never offset, because neither party owes the other anything. Polar owes Grizzly, but Grizzly owes Panda, not Polar.\n\n**$100,000.** This also offsets the Cub balances, which would leave a $40,000 - $25,000 = $15,000 net payable to Cub and receivables of only $50,000 from Kodiak + $50,000 from Polar. Grizzly has an enforceable right to settle with Cub net, but a right of setoff also requires the intent to set off, and Grizzly plans to collect from and pay Cub separately.\n\n**$125,000.** This is the answer: Kodiak net, $80,000 - $30,000 = $50,000, plus Cub $25,000 and Polar $50,000, gross: $50,000 + $25,000 + $50,000 = $125,000.\n\n**$155,000.** This reports every receivable gross: $80,000 + $25,000 + $50,000. With Kodiak, each party owes the other, Grizzly has the right to set off, it intends to, and the right is enforceable at law, so the balances may be offset, and Grizzly's policy is to offset whenever GAAP permits.\n\nTotal payables are $40,000 to Cub + $45,000 to Panda = $85,000.",
+      "followups": [
+        "What if Grizzly decided to settle net with Cub too?",
+        "Is offsetting required when all four conditions are met?",
+        "Why does intent matter if the right is enforceable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00101.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a receivable and a payable may be offset.\n\nAssets and liabilities are normally reported gross. Netting them hides both the company's resources and its obligations, so a receivable from one party is never subtracted from a payable to another, and even amounts owed to and by the same party stay gross unless a **right of setoff** exists. That right exists only when all four conditions are met:\n\n1. Each of the two parties owes the other determinable amounts.\n2. The reporting entity has the right to set off the amount it owes against the amount owed to it.\n3. The reporting entity intends to set off.\n4. The right of setoff is enforceable at law.\n\n| Counterparty | Owe each other? | Right, enforceable? | Intends to set off? | Receivable reported |\n|---|---|---|---|---:|\n| Kodiak | Yes | Yes | Yes | $50,000 net |\n| Cub | Yes | Yes | No | 25,000 gross |\n| Polar and Panda | No, different parties | Not applicable | Not applicable | 50,000 gross |\n| **Total** | | | | **$125,000** |\n\nKodiak passes every test, so $80,000 - $30,000 = $50,000 is reported as one net receivable. Cub fails only the intent test, and that is enough: both balances stay gross. Polar and Panda are different companies, so the Polar receivable and the Panda payable are never netted. See [Offsetting Assets and Liabilities](/far/financial-statement-presentation/balance-sheet#offsetting-assets-and-liabilities).",
+      "followups": [
+        "How does the bank overdraft rule apply this test?",
+        "What if Grizzly's right with Kodiak were not legally enforceable?",
+        "Why does GAAP prefer reporting assets and liabilities gross?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00101.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Group the balances by counterparty.** Kodiak: $80,000 receivable, $30,000 payable. Cub: $25,000 receivable, $40,000 payable. Polar: $50,000 receivable. Panda: $45,000 payable.\n2. **Rule out different parties.** Polar and Panda are separate companies, so their balances cannot be netted against each other or against anything else.\n3. **Test Kodiak against all four conditions.** Each owes the other, Grizzly has an enforceable right to settle net, and it intends to. All four are met, and Grizzly offsets whenever GAAP permits: $80,000 - $30,000 = $50,000 net receivable.\n4. **Test Cub.** The right is enforceable, but Grizzly plans to collect and pay separately, so the intent condition fails. Report the $25,000 receivable and the $40,000 payable gross.\n5. **Add the receivables.** $50,000 + $25,000 + $50,000 = $125,000.\n\nOn the exam, check intent last and never skip it: an enforceable right without the plan to use it leaves the balances gross.",
+      "followups": [
+        "What would Grizzly report as total payables?",
+        "What if Kodiak owed $30,000 and Grizzly owed $80,000?",
+        "Does an offsetting policy let Grizzly net the Polar receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00101.mcq-explain-choices": 1,
+    "MCQ-FAR-00101.mcq-concept": 1,
+    "MCQ-FAR-00101.mcq-steps": 1
+  }
+}

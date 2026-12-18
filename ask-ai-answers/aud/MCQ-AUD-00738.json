@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00738",
+  "hash": "00f090714b23",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00738.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Panda has a firm, noncancelable, unhedged commitment, and by December 31 the market price of $12 had fallen below the $15 contract price, so it recognizes the loss: ($15 - $12) × 20,000 = $60,000.\n\n**$0.** This treats the commitment as a matter for disclosure only. Disclosure is required for a significant commitment, but it is not enough when the market price of the goods under a firm, noncancelable commitment has fallen below the contract price by year-end. The loss is recognized in earnings, with a liability for the same amount.\n\n**$40,000.** This uses the February price: ($15 - $13) × 20,000 = $40,000. The loss is measured at the balance sheet date. The recovery to $13 on February 20 reflects conditions that arose after year-end, so it does not reduce the Year 1 loss.\n\n**$60,000.** This is the answer. At December 31 the market price was $3 below the contract price, so the loss is 20,000 × $3 = $60,000, measured the same way as a write-down of inventory on hand.\n\n**$80,000.** This measures the decline from the $16 price at signing: ($16 - $12) × 20,000 = $80,000. But the loss is the excess of the contract price over the year-end market price, not the change in market price since signing. Panda agreed to pay $15, so that is its cost; the extra $1 of value at signing was never recognized as a gain.",
+      "followups": [
+        "What if the market price had risen to $18 instead?",
+        "How would the auditor learn of this commitment?",
+        "What does Panda disclose about the commitment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00738.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a purchase commitment requires a loss, and how the loss is measured.\n\nA purchase commitment is a contract to buy goods in the future at a set price. Nothing has been delivered or billed, so it leaves no trace in the payables records, and significant commitments are disclosed in the notes. But a commitment can also require a loss. When an entity has a firm, noncancelable commitment to buy inventory that it has not hedged, and the market price falls below the contract price by year-end, it recognizes the loss in earnings, measured the same way as a write-down of inventory on hand, along with a liability. A rise in price is not recognized.\n\nThe reasoning is that Panda is already bound to pay $15 for goods worth less. Had the goods been delivered, the same decline would require a write-down, so the loss is not deferred just because delivery comes later.\n\n| Fact | Role |\n|---|---|\n| Noncancelable, not hedged | Loss recognition applies |\n| Contract price $15 | Panda's locked-in cost |\n| Market price $12 at December 31 | Measures the loss |\n| $16 at signing, $13 in February | Not used |\n\nSo the loss is ($15 - $12) × 20,000 = $60,000. The February recovery comes after the balance sheet date and does not change it.\n\nFor the auditor, this means finding the commitments first, through contracts, board minutes, inquiry of purchasing, and open purchase orders, then comparing contract prices with year-end market prices. See [Purchase Commitments](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#purchase-commitments).",
+      "followups": [
+        "Why isn't a rise in market price ever recognized?",
+        "What if the contract could be canceled without penalty?",
+        "Where does the $60,000 liability appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00738.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that a loss applies.** The contract is firm and noncancelable, and Panda did not hedge it. A loss is recognized if the market price at year-end is below the contract price.\n2. **Pick the right market price.** Use the price at the balance sheet date, December 31, Year 1: $12. Ignore $16 at signing and $13 in February.\n3. **Compare with the contract price.** $15 - $12 = $3 per unit below contract.\n4. **Multiply by the quantity.** 20,000 × $3 = $60,000.\n5. **Record and disclose.** Panda recognizes a $60,000 loss with a liability for the same amount, and discloses the commitment.\n\nThe answer is $60,000.\n\nOn the exam, a purchase commitment question usually offers three prices. Circle the year-end price and the contract price; the others are distractors.",
+      "followups": [
+        "Why is the loss measured like an inventory write-down?",
+        "Would a hedged commitment be treated the same way?",
+        "Which assertion does reviewing purchase commitments address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00738.mcq-explain-choices": 1,
+    "MCQ-AUD-00738.mcq-concept": 1,
+    "MCQ-AUD-00738.mcq-steps": 1
+  }
+}

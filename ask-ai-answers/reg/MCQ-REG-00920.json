@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00920",
+  "hash": "4d88dac134c4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00920.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is within 150 days after the notice is mailed. A statutory notice of deficiency gives the taxpayer 90 days to petition the Tax Court, or 150 days if the notice is addressed to a taxpayer outside the United States, and Derek's went to London.\n\n**Within 30 days.** Thirty days is the window that comes with the 30-day letter, the administrative notice that offers an Appeals conference after an examination. Derek ignored that letter, which is why the IRS moved on to the statutory notice. The petition period runs from the statutory notice and is much longer.\n\n**Within 90 days.** This is the general period, and the one most questions test. But it applies to a notice addressed to a taxpayer in the United States. Because Derek's notice was addressed to him abroad, he gets 150 days.\n\n**Within 90 days, or later if the IRS agrees.** The IRS cannot extend the period for petitioning the Tax Court. The deadline is fixed by the Code, and only the address on the notice changes it.\n\n**Within 150 days.** This is the answer. Derek's notice was addressed outside the United States, so he has 150 days after it is mailed to file his petition.\n\nIf Derek lets the 150 days pass, the IRS assesses the $28,000 and may collect it. He could still litigate, but only by paying the tax and suing for a refund in a district court or the Court of Federal Claims.",
+      "followups": [
+        "Can Derek litigate in a district court instead?",
+        "What does the 30-day letter tell a taxpayer?",
+        "What happens after the 150 days pass without a petition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00920.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the statutory notice of deficiency and the deadline it sets for going to the Tax Court.\n\nThe idea: before the IRS can assess additional income tax, it must formally tell the taxpayer what it plans to assess and give the taxpayer a chance to go to court first. That formal step is the statutory notice of deficiency, often called the 90-day letter. It is different from the 30-day letter that comes earlier, which is only an administrative offer to take the case to the Independent Office of Appeals.\n\nThe rule: the taxpayer has 90 days after the notice is mailed to petition the U.S. Tax Court, or 150 days if the notice is addressed to a taxpayer outside the United States. The IRS cannot extend this period. If no petition is filed, the deficiency is assessed and the IRS may begin collection. A taxpayer who misses the deadline can still litigate, but only by paying the tax, filing a refund claim, and suing for a refund in a district court or the Court of Federal Claims.\n\nApplied to Derek: he ignored the 30-day letter, so he skipped Appeals, but that does not close the Tax Court. The statutory notice was addressed to him in London, so he has 150 days, not 90, to file his petition and contest the $28,000 without paying it first.\n\nSee the chapter's section on [Appeals](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#appeals) for the full path from the 30-day letter to assessment.",
+      "followups": [
+        "What does an Appeals Officer weigh in settling a case?",
+        "Is the 30-day letter a statutory notice?",
+        "Which court can Derek use if he misses the deadline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00920.mcq-explain-choices": 1,
+    "MCQ-REG-00920.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01420",
+  "hash": "dee5c508ec35",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01420.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is on Form 8-K, within four business days. A conclusion that previously issued financial statements should no longer be relied on is one of the material events that Form 8-K reports between periodic filings.\n\n**10-Q for the quarter ending September 30.** This waits for the next periodic report, which an accelerated filer files within 40 days after September 30. The point of Form 8-K is that investors should not have to wait for the next 10-Q or 10-K to learn of an event like this.\n\n**Year 2 Form 10-K.** Seventy-five days after year-end is Polar's 10-K deadline as an accelerated filer, but the annual report is months away. Holding the news until then would leave investors relying on statements the company has already concluded are wrong.\n\n**Amended Year 1 Form 10-K.** Restated statements may come later, but they take time to prepare. The conclusion that the old statements cannot be relied on is reported first, on Form 8-K, without waiting for the restatement.\n\n**On Form 8-K, within four business days.** This is the answer. Form 8-K must generally be filed within four business days of the triggering event, here the audit committee's conclusion on August 12, Year 2.\n\nOther 8-K triggering events include entering into or terminating a material agreement, a material cybersecurity incident, a change in the certifying accountant, and the departure or appointment of directors or principal officers.",
+      "followups": [
+        "What other events require a Form 8-K?",
+        "When is a cybersecurity incident reported on Form 8-K?",
+        "Does an 8-K ever include financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01420.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the purpose and timing of Form 8-K.\n\nThe idea: periodic reports come on a schedule, quarterly on Form 10-Q and annually on Form 10-K. Some events are too important to wait for the next scheduled report, so the SEC requires a current report on Form 8-K, filed soon after the event.\n\nThe rule: Form 8-K reports material events that occur between periodic filings, and it must generally be filed within four business days of the triggering event. The triggering events include entry into or termination of a material agreement, bankruptcy or receivership, completion of a significant acquisition or disposition of assets, a material cybersecurity incident, changes in the certifying accountant, a conclusion that previously issued financial statements should no longer be relied on, changes in control, departures or appointments of directors or principal officers, and unregistered sales of equity securities.\n\nApplied to Polar: its audit committee concluded on August 12, Year 2, that the Year 1 financial statements should no longer be relied on. That conclusion is a listed triggering event, so Polar reports it on Form 8-K within four business days. It does not wait for the third-quarter 10-Q, the Year 2 10-K, or restated statements.\n\nSee [Form 8-K (Current Report)](/far/specialized-reporting/public-company-reporting#form-8-k-current-report).",
+      "followups": [
+        "When does the four-day clock start for a cyber incident?",
+        "Which 8-K event requires an acquired company's financial statements?",
+        "Does hiring a regional sales manager require an 8-K?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01420.mcq-explain-choices": 1,
+    "MCQ-FAR-01420.mcq-concept": 1,
+    "MCQ-FAR-01420.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00044",
+  "hash": "677736ea145e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00044.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 6.4%. With both years' inputs priced at Year 2 rates, output per $1,000 of input rose from 28.57 to 30.39 stoves.\n\n**-2.8%.** This prices Year 1's inputs at Year 1 rates: 5,000 × $28.00 + 40,000 × $4.50 = $140,000 + $180,000 = $320,000, so Year 1 TFP is 10,000 ÷ $320,000, or 31.25 stoves per $1,000. Against Year 2's 30.39, that is a 2.8% decline. But the decline comes from the higher labor rate and steel price, not from using more input. Pricing both years at Year 2 rates removes the price change so only quantities differ.\n\n**6.4%.** This is the answer. Year 1's inputs at Year 2 prices cost 5,000 × $30 + 40,000 × $5.00 = $350,000, and Year 2's cost 4,400 × $30 + 46,000 × $5.00 = $362,000. TFP rose from 10,000 ÷ $350,000 = 28.57 to 11,000 ÷ $362,000 = 30.39 stoves per $1,000, and 30.39 ÷ 28.57 - 1 = 6.4%.\n\n**10.0%.** This is the growth in output alone: 11,000 ÷ 10,000 - 1 = 10.0%. Productivity compares output with the inputs used, and Year 2 used more steel.\n\n**25.0%.** This is the change in labor productivity, from 10,000 ÷ 5,000 = 2.0 to 11,000 ÷ 4,400 = 2.5 stoves per hour. It is a partial measure. Steel per stove rose from 4.0 to about 4.2 pounds, which gave back much of the labor gain.",
+      "followups": [
+        "Why price both years at Year 2 prices instead of Year 1?",
+        "What drove the gap between labor productivity and TFP here?",
+        "Should TFP also include the cost of equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00044.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Total factor productivity asks whether a company is getting more output from all of its inputs together, not just from one.\n\nInputs come in different units, hours and pounds here, so TFP adds them up at their prices and divides output by the total:\n\n$$\n\\text{TFP} = \\frac{\\text{Units of Output}}{\\text{Cost of All Inputs at Current-Period Prices}}\n$$\n\nTo compare two periods, both periods' inputs are priced at the **same** prices, usually the current period's. Otherwise a rise in wages or material prices would look like a drop in productivity, even if the company used its inputs just as well.\n\n| Moon Bear, at Year 2 prices | Year 1 | Year 2 |\n|---|---:|---:|\n| Labor ($30 an hour) | $150,000 | $132,000 |\n| Steel ($5.00 a pound) | 200,000 | 230,000 |\n| Total input cost | $350,000 | $362,000 |\n| Stoves per $1,000 of input | 28.57 | 30.39 |\n\nTFP rose 30.39 ÷ 28.57 - 1 = 6.4%. Labor productivity, a partial measure, rose 25%, from 2.0 to 2.5 stoves per hour, but Moon Bear used more steel per stove, which offset much of that gain. TFP captures the trade-off, and that is why the answer is 6.4%. See [Partial and Total Factor Productivity](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#partial-and-total-factor-productivity).",
+      "followups": [
+        "How does partial productivity mislead when inputs substitute?",
+        "What would TFP show if steel use had stayed at 4 pounds?",
+        "Can TFP fall while labor productivity rises?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00044.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take Year 2 prices for both years.** Labor $30.00 an hour; steel $5.00 a pound.\n2. **Cost Year 1's inputs.** Labor: 5,000 × $30 = $150,000. Steel: 40,000 × $5.00 = $200,000. Total: $350,000.\n3. **Cost Year 2's inputs.** Labor: 4,400 × $30 = $132,000. Steel: 46,000 × $5.00 = $230,000. Total: $362,000.\n4. **Compute TFP for each year.** Year 1: 10,000 ÷ $350,000 × 1,000 = 28.57 stoves per $1,000. Year 2: 11,000 ÷ $362,000 × 1,000 = 30.39 stoves per $1,000.\n5. **Compute the change.** 30.39 ÷ 28.57 - 1 = 0.064, or 6.4%.\n\nThe answer is 6.4%.\n\nOn the exam, price both years at the prices the question names and set the others aside. Here the Year 1 labor rate and steel price are there to lead to the -2.8% choice.",
+      "followups": [
+        "What was the change in steel per stove?",
+        "What if the question priced both years at Year 1 prices?",
+        "Is TFP a better measure than labor productivity here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00044.mcq-explain-choices": 1,
+    "MCQ-BAR-00044.mcq-concept": 1,
+    "MCQ-BAR-00044.mcq-steps": 1
+  }
+}

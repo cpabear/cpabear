@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00710",
+  "hash": "f25f36c90212",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00710.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask Bear to disclose the pledged inventory in the notes. Inventory pledged as collateral must be disclosed, and Bear's note leaves it out.\n\n**Propose removing the $1,200,000 of pledged goods from inventory.** Pledging goods as collateral does not transfer ownership. Bear still owns them and will sell them in the normal course, so they stay in inventory at the same amount.\n\n**Ask Bear to disclose the pledged inventory in the notes.** This is the answer. The auditor checks that the notes disclose the costing method, the major categories of inventory, significant write-downs, and any inventory pledged as collateral. Bear's note covers the first two but omits the pledge, a restriction on the assets that users need to know about.\n\n**Propose reclassifying the pledged goods as noncurrent.** A pledge does not change when the goods are expected to be sold. Inventory held for sale in the normal operating cycle remains a current asset.\n\n**Accept the note, since the bank confirmation reports the pledge.** The confirmation is the auditor's evidence, and users never see it. The financial statements themselves must tell users about the pledge.\n\nThe FIFO disclosure and the agreed category amounts show the rest of the note is in order; only the pledge is missing. If Bear refused to add a material omitted disclosure, the auditor would consider the effect on the opinion.",
+      "followups": [
+        "What other inventory disclosures does the auditor check?",
+        "What if Bear refused to add the disclosure?",
+        "How else might the auditor learn about a pledge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00710.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the presentation and disclosure side of the inventory audit. After the work on existence, valuation, and cutoff, the auditor checks that the notes tell users what they need to know about inventory:\n\n- The costing method, such as FIFO\n- The major categories: raw materials, work in process, and finished goods\n- Significant write-downs\n- Any inventory pledged as collateral\n\nA pledge is a disclosure matter, not a measurement or classification one. The goods still belong to Bear, are still measured as before, and are still current assets held for sale in the normal operating cycle. What changes is that a lender has a claim on them, a restriction on the assets that users need to know about.\n\nAuditors often learn of a pledge through work in other areas, such as a bank confirmation or the loan agreement. But finding the pledge is not the same as reporting it. The auditor's evidence is not part of the financial statements, so the note itself must disclose the pledge.\n\nBear's note discloses its costing method and its categories but not the $1,200,000 of finished goods pledged under the revolving credit facility, so the auditor asks Bear to add it. See [Presentation and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#presentation-and-disclosure).",
+      "followups": [
+        "What happens to the opinion if Bear won't disclose it?",
+        "Why agree the category amounts to the final listing?",
+        "Would pledged warehouse receipts be confirmed with the lender?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00710.mcq-explain-choices": 1,
+    "MCQ-AUD-00710.mcq-concept": 1,
+    "MCQ-AUD-00710.mcq-remember": 1
+  }
+}

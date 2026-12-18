@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00341",
+  "hash": "944703378981",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00341.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. With SOFR at 2.5%, the loan costs 5%, the cap pays nothing, and the floor Grizzly sold requires it to pay 1%: 6% × $5,000,000 = $300,000.\n\n**$200,000.** This treats Grizzly as receiving the floor payment: $250,000 - $50,000. Grizzly sold the floor, so when SOFR falls below 3.5%, Grizzly pays the floor's buyer the difference.\n\n**$250,000.** This is the interest on the loan alone, (2.5% + 2.5%) × $5,000,000, as if Grizzly held only the cap. The floor it sold obliges it to pay 3.5% - 2.5% = 1%, or $50,000.\n\n**$300,000.** This is the answer. Loan: 5% × $5,000,000 = $250,000. Floor payment: 1% × $5,000,000 = $50,000. Total: $250,000 + $50,000 = $300,000. The collar is zero-cost, so there is no net premium to add.\n\n**$400,000.** This applies the cap rate plus the spread: (5.5% + 2.5%) × $5,000,000 = $400,000. That is the most the collar lets Grizzly pay, reached only when SOFR is above 5.5%. At 2.5%, the cap pays nothing and the floor is the side that matters.\n\nThe collar keeps Grizzly's cost between 6% (floor plus spread) and 8% (cap plus spread) with no premium, but it gives up the savings when SOFR is below 3.5%.",
+      "followups": [
+        "What is Grizzly's cost if SOFR is 6.5%?",
+        "Why is a zero-cost collar free up front?",
+        "How does a collar compare with buying only a cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00341.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an interest rate collar works for a borrower. A collar is two options. The borrower **buys a cap**, which pays it when the reference rate rises above the cap rate, and **sells a floor**, which obliges it to pay the floor's buyer when the rate falls below the floor rate. The premium received for the floor pays for the cap; when the two are equal, it is a zero-cost collar.\n\nThe idea: Grizzly trades away the benefit of very low rates to get protection against very high ones without paying anything up front. Its cost stays inside a band.\n\n| SOFR | Loan (SOFR + 2.5%) | Cap at 5.5% | Floor at 3.5% | Net cost |\n|---|---:|---:|---:|---:|\n| 2.5% | 5.0% | None | Grizzly pays 1.0% | 6.0% |\n| 4.5% | 7.0% | None | None | 7.0% |\n| 6.5% | 9.0% | Grizzly receives 1.0% | None | 8.0% |\n\nThe rule is the same as for swaps and caps: add every rate the borrower pays and subtract every rate it receives. At SOFR of 2.5%, Grizzly pays 5% on the loan and 1% under the floor, 6% in all: 6% × $5,000,000 = $300,000. That is the bottom of the band, the floor rate plus the spread. See [Interest Rate Caps and Collars](/bar/business-analysis-prospective/risk-management#interest-rate-caps-and-collars).",
+      "followups": [
+        "What would Grizzly pay if SOFR were 4%?",
+        "Why would a borrower choose a collar over a swap?",
+        "What does giving up savings below the floor mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00341.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the loan interest.** SOFR 2.5% + 2.5% = 5%; 5% × $5,000,000 = $250,000.\n2. **Check the cap.** SOFR of 2.5% is below the 5.5% cap rate, so the cap pays nothing.\n3. **Check the floor.** SOFR of 2.5% is below the 3.5% floor rate. Grizzly sold the floor, so it pays the buyer 3.5% - 2.5% = 1%: 1% × $5,000,000 = $50,000.\n4. **Check the premiums.** The collar is zero-cost: the premium received for the floor pays for the cap, so nothing is added.\n5. **Add it up.** $250,000 + $50,000 = $300,000, or 6% of $5,000,000.\n\nThe answer is $300,000.\n\nOn the exam, note which side of each option the borrower is on. In a collar, the borrower buys the cap and sells the floor, so when rates fall below the floor, money flows out, not in.",
+      "followups": [
+        "What happens when SOFR is between 3.5% and 5.5%?",
+        "How would the answer change with a 3% floor?",
+        "What if Grizzly had bought only the cap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00341.mcq-explain-choices": 1,
+    "MCQ-BAR-00341.mcq-concept": 1,
+    "MCQ-BAR-00341.mcq-steps": 1
+  }
+}

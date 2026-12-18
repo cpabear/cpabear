@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00982",
+  "hash": "2fb3db2131ed",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00982.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $275,000. Investing activities report the cash actually paid and received for long-term assets and investments: $300,000 + $150,000 = $450,000 paid, less $65,000 + $110,000 = $175,000 received, a net outflow of $275,000.\n\n**$275,000.** This is the answer: -$300,000 for equipment, +$65,000 from the equipment sale, -$150,000 for securities, and +$110,000 from the securities sale.\n\n**$290,000.** This reports the equipment sale at its book value, $200,000 - $150,000 = $50,000, instead of the $65,000 of cash received. Investing activities show the proceeds in full. The $15,000 gain is in net income, so it is subtracted in operating activities to keep the cash from being counted twice.\n\n**$385,000.** This leaves out the $110,000 received from selling the available-for-sale securities: $450,000 - $65,000 = $385,000. Buying and selling available-for-sale securities are both investing activities, so the proceeds are an investing inflow.\n\n**$475,000.** This counts the equipment bought with the $200,000 note as if it were paid in cash: $275,000 + $200,000. No cash changed hands, so the purchase is not in the statement. It is disclosed as a noncash investing and financing activity, as Bear's supplemental disclosures show.\n\nThe accumulated depreciation and the $10,000 gain on the securities are there to distract. Investing activities report cash, so neither the carrying amounts of what was sold nor the gains on it enter the computation.",
+      "followups": [
+        "Why is the equipment gain subtracted in operating activities?",
+        "When Bear repays the note, where does that cash go?",
+        "How did the AFS securities balance roll forward this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00982.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs in investing activities, and the rule that the statement of cash flows reports only cash.\n\nInvesting activities are the cash a company spends on, and gets back from, long-term assets and investments: buying and selling property and equipment, and buying and selling debt and equity securities held as investments. They list the actual cash, gross, so a reader sees how much Bear put into long-term assets and how much it took back out.\n\nTwo things are not investing cash, even though they come from investing transactions:\n\n- **A purchase paid with a note.** The $200,000 of equipment bought with a note to the supplier used no cash. It is disclosed as a noncash investing and financing activity. When Bear later pays the note, those payments are financing outflows.\n- **Gains and book values.** Bear sold equipment with a $50,000 book value for $65,000. Investing activities show the $65,000 received. The $15,000 gain is in net income, so the indirect method subtracts it in operating activities; otherwise the same cash would be counted twice.\n\nBear's investing section:\n\n| Line | Year 2 |\n|---|---:|\n| Purchases of property and equipment | ($300,000) |\n| Proceeds from sale of equipment | 65,000 |\n| Purchases of available-for-sale securities | (150,000) |\n| Proceeds from sale of available-for-sale securities | 110,000 |\n| Net cash used in investing activities | ($275,000) |\n\nThat is why the answer is $275,000. See [Statements of Cash Flows](/far/financial-statement-presentation/sample-financial-statements#statements-of-cash-flows).",
+      "followups": [
+        "Why are AFS securities purchases investing, not operating?",
+        "How does Bear disclose the equipment bought with the note?",
+        "What makes up Bear's financing activities this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00982.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each investing transaction and its cash.**\n   - Equipment bought for cash: -$300,000\n   - Equipment bought with a $200,000 note: no cash\n   - Equipment sold: +$65,000, the cash received\n   - Securities bought: -$150,000\n   - Securities sold: +$110,000\n2. **Total the outflows.** $300,000 + $150,000 = $450,000.\n3. **Total the inflows.** $65,000 + $110,000 = $175,000.\n4. **Net them.** $450,000 - $175,000 = $275,000 net cash used.\n5. **Check what you left out.** The note purchase goes in the noncash disclosure. The equipment's $50,000 book value and $15,000 gain, and the $10,000 gain on the securities, do not change the cash received; the gains are subtracted in operating activities instead.\n\nNet cash used in investing activities is $275,000.\n\nOn the exam, write down only the cash that changed hands in investing and financing, and deal with gains separately in operating activities.",
+      "followups": [
+        "What if Bear had paid $50,000 down on the note equipment?",
+        "How is the $15,000 gain handled in operating activities?",
+        "What is Bear's net cash used in financing activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00982.mcq-explain-choices": 1,
+    "MCQ-FAR-00982.mcq-concept": 1,
+    "MCQ-FAR-00982.mcq-steps": 1
+  }
+}

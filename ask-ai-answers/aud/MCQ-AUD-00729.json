@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00729",
+  "hash": "e952361b7af6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00729.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as Grizzly's asset at $4,000,000, with the pledge disclosed. The recorded deed shows that Grizzly holds title, so the plant is its asset at its carrying amount. The mortgage is reported separately as debt, and the notes disclose that the plant is pledged as collateral.\n\n**As Grizzly's asset at $4,000,000, with the pledge disclosed.** This is the answer. It gets ownership, the amount, and the disclosure of assets pledged as collateral all right.\n\n**As Grizzly's asset at $2,500,000, net of the mortgage.** This deducts the $1,500,000 loan from the plant: $4,000,000 - $1,500,000. The mortgage is a liability, reported as debt. It is not deducted from the asset that secures it.\n\n**As Grizzly's asset at $4,000,000, with no note about the mortgage.** The amount is right, but the notes must disclose assets pledged as collateral. Without the disclosure, users would not know that the bank has a claim on Grizzly's main plant.\n\n**As the bank's asset until the loan is repaid.** A lender's lien does not transfer ownership. Grizzly holds title, as the recorded deed shows, and the bank holds a claim against the plant.\n\nThe auditor agrees the pledge to the loan agreement and the bank confirmation, and checks that the note discloses it.",
+      "followups": [
+        "What other PP&E items must the notes disclose?",
+        "Why is the deed the best evidence of ownership?",
+        "How did the auditor learn about the mortgage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00729.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: evidence of ownership and the disclosure of pledged assets.\n\n**Ownership.** Seeing an asset proves it exists, not that the entity owns it, so the auditor tests the rights assertion with documents that show title. For land and buildings, the best evidence is the deed, compared with the copy recorded in the county's public records. Grizzly's deed is recorded in its own name.\n\n**A mortgage does not change ownership.** The bank lends against the plant and holds a lien, a claim on the plant if Grizzly does not repay. Grizzly still holds title. So the plant stays on Grizzly's balance sheet at its full $4,000,000 carrying amount, and the $1,500,000 loan is reported separately as debt, not netted against the plant.\n\n**Disclosure.** The auditor reviews the notes for the depreciation methods and useful lives, the balances of each major asset class and accumulated depreciation, assets pledged as collateral, impairment losses, and significant commitments to buy assets. The pledge of the plant belongs there. As in the chapter's Kodiak example, the auditor agrees the pledge to the loan agreement and the bank confirmation and checks that the note discloses it.\n\nPut together, Grizzly reports the plant as its own asset at $4,000,000, with the pledge disclosed. See [Impairment, Cutoff, and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#impairment-cutoff-and-disclosure).",
+      "followups": [
+        "What evidence shows ownership of Grizzly's vehicles?",
+        "How would a leased plant be reported instead?",
+        "Which commitments to buy assets need disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00729.mcq-explain-choices": 1,
+    "MCQ-AUD-00729.mcq-concept": 1,
+    "MCQ-AUD-00729.mcq-remember": 1
+  }
+}

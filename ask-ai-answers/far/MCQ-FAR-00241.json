@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00241",
+  "hash": "ad377d1d0f35",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00241.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. Costs that extend useful life or increase capacity or efficiency are capitalized; costs that keep an asset in its normal operating condition are expensed.\n\n| Item | Amount | Treatment |\n|---|---:|---|\n| Routine lubrication and servicing | $18,000 | Expense |\n| Overhaul that extends life by four years | $60,000 | Capitalize |\n| New wing on the factory | $250,000 | Capitalize |\n| Repainting, done every few years | $22,000 | Expense |\n| Faster conveyor that increases capacity | $40,000 | Capitalize |\n| Loading dock repair to prior condition | $15,000 | Expense |\n\n**$290,000.** This expenses the $60,000 overhaul: $250,000 + $40,000. An extraordinary repair that extends useful life is capitalized, either to the asset or as a debit to accumulated depreciation.\n\n**$310,000.** This expenses the $40,000 conveyor as if it were a routine replacement part: $60,000 + $250,000. A replacement with a faster model that increases capacity is an improvement, so it is capitalized.\n\n**$350,000.** This is the answer: $60,000 + $250,000 + $40,000. The overhaul extends the machine's life, the wing adds capacity, and the faster conveyor increases capacity.\n\n**$365,000.** This also capitalizes the $15,000 loading dock repair. Restoring the dock to its prior condition only undoes the forklift damage; it neither extends its life nor adds capacity, so it is an ordinary repair, expensed as incurred.\n\nThe $18,000 of servicing and the $22,000 of repainting are expensed too. Repainting every few years is recurring upkeep, even though it does not happen every year.",
+      "followups": [
+        "Why can an overhaul be debited to accumulated depreciation?",
+        "Where does the $55,000 of expensed costs go?",
+        "What if the dock repair had also extended its life?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00241.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between **ordinary repairs and maintenance** and **improvements and extraordinary repairs**. The idea: once an asset is in service, ask whether a new cost merely keeps it working or makes it better.\n\n- **Keeps it working:** ordinary repairs and maintenance keep the asset in normal operating condition. They are expensed as incurred.\n- **Makes it better:** improvements and extraordinary repairs extend the useful life or increase capacity or efficiency. They are capitalized.\n\n| Keeps it working (expense) | Makes it better (capitalize) |\n|---|---|\n| Routine servicing, $18,000 | Overhaul adding four years of life, $60,000 |\n| Repainting every few years, $22,000 | New wing on the factory, $250,000 |\n| Dock repair back to its prior condition, $15,000 | Faster conveyor with more capacity, $40,000 |\n\nThe capitalized costs total $60,000 + $250,000 + $40,000 = $350,000, and the $55,000 on the left is expense for Year 2.\n\nAn extraordinary repair like the overhaul can be recorded two ways. The chapter debits the asset; many textbooks debit accumulated depreciation instead, on the theory that the overhaul restores past wear. Either way, book value rises by the same amount, so the amount capitalized is $350,000 under both. See [Costs After Acquisition](/far/assets/property-plant-and-equipment#costs-after-acquisition).",
+      "followups": [
+        "Why is repainting expensed even though it isn't annual?",
+        "What journal entry records the new wing?",
+        "Does capitalizing these costs raise future depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00241.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask one question of each item.** Does it extend useful life, or increase capacity or efficiency?\n2. **Routine lubrication and servicing, $18,000.** No. Expense.\n3. **Overhaul extending life by four years, $60,000.** Yes, it extends life. Capitalize.\n4. **New wing, $250,000.** Yes, it adds capacity. Capitalize.\n5. **Repainting, $22,000.** No, it is recurring upkeep. Expense.\n6. **Faster conveyor, $40,000.** Yes, it increases capacity. Capitalize.\n7. **Dock repair, $15,000.** No, it only restores the dock's prior condition. Expense.\n8. **Add the capitalized items.** $60,000 + $250,000 + $40,000 = $350,000.\n\nThe answer is $350,000. As a check, the expensed items total $18,000 + $22,000 + $15,000 = $55,000, and $350,000 + $55,000 = $405,000, the total of all six costs.\n\nOn the exam, phrases like \"restoring it to its prior condition\" or \"as is done every few years\" signal an expense, while \"extends,\" \"adds,\" and \"increases\" signal a capital cost.",
+      "followups": [
+        "How would Grizzly record the overhaul?",
+        "Would replacing worn drive belts be capitalized?",
+        "How does a capitalized overhaul change the machine's depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00241.mcq-explain-choices": 1,
+    "MCQ-FAR-00241.mcq-concept": 1,
+    "MCQ-FAR-00241.mcq-steps": 1
+  }
+}

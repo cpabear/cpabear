@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00503",
+  "hash": "51621db42892",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00503.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $170,000. Bear paid Grizzly with personal funds, so no partnership assets change. Kodiak records only a transfer of Grizzly's capital balance to Bear, at book value.\n\n**$92,500.** This treats the sale as a withdrawal paid from partnership assets under the bonus method: Grizzly would be paid $85,000 - $70,000 = $15,000 more than its capital, and Bear and Polar would each bear half, $7,500, leaving Bear $100,000 - $7,500 = $92,500. Bear paid Grizzly personally, so Kodiak paid nothing.\n\n**$100,000.** This leaves Bear's capital unchanged, as if the purchase happened entirely outside Kodiak's records. The price is private, but the change in ownership is not: Bear now owns Grizzly's interest, so Kodiak moves Grizzly's balance to Bear.\n\n**$170,000.** This is the answer: $100,000 + $70,000 = $170,000.\n\n```journal\nDr. Grizzly, Capital[e] 70,000\nCr. Bear, Capital[e] 70,000\n```\n\n**$185,000.** This credits Bear with the $85,000 price: $100,000 + $85,000. The price is a private matter between Bear and Grizzly. The partnership records only the transfer of Grizzly's $70,000 balance.\n\nTotal capital stays $250,000. Grizzly's $15,000 gain on the sale is Grizzly's own and does not appear on Kodiak's books, and the equal profit-and-loss ratio is not used.",
+      "followups": [
+        "Is Grizzly's $15,000 gain recorded anywhere by Kodiak?",
+        "What is Kodiak's total capital after the sale?",
+        "How does this differ from Kodiak paying Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00503.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question links admission and withdrawal: what happens when an interest changes hands between partners, rather than between a partner and the partnership.\n\nThe deciding fact is who pays. The chapter draws the line for a new partner buying in, and the same line applies to a partner leaving:\n\n| | Paid by another partner, personally | Paid by the partnership |\n|---|---|---|\n| Partnership assets | No change | Decrease by the payment |\n| Total capital | No change | Decreases |\n| Entry | Transfer of the seller's capital at book value | Bonus or goodwill method when the payment differs from capital |\n\nWhen Bear pays Grizzly from personal funds, the deal is between two individuals. Kodiak's books only need to show that Bear now owns what Grizzly owned, so Grizzly's whole $70,000 balance moves to Bear, whatever price Bear paid:\n\n```journal\nDr. Grizzly, Capital[e] 70,000\nCr. Bear, Capital[e] 70,000\n```\n\nBear's capital becomes $170,000, Polar's stays $80,000, and total capital stays $250,000. No bonus or goodwill arises, because nothing left the partnership. Grizzly's $15,000 gain is personal. See [Admitting a New Partner](/far/equity/partnerships#admitting-a-new-partner).",
+      "followups": [
+        "How would a bonus method withdrawal change Bear's capital?",
+        "What if Bear paid only $60,000 for the interest?",
+        "Does Grizzly's sale create goodwill on Kodiak's books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00503.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find who pays.** Bear pays Grizzly \"from Bear's personal funds,\" so the money does not pass through Kodiak.\n2. **Decide what changes.** No partnership assets change, so total capital stays $250,000. No bonus or goodwill is computed.\n3. **Transfer Grizzly's balance at book value.** Debit Grizzly, Capital $70,000; credit Bear, Capital $70,000.\n4. **Compute Bear's capital.** $100,000 + $70,000 = $170,000.\n\nThe $85,000 price and the equal profit-and-loss ratio are not used. Grizzly's $85,000 - $70,000 = $15,000 gain is a personal matter.\n\nOn the exam, \"personal funds\" or \"own money\" signals a transfer at book value; \"the partnership pays\" signals the bonus or goodwill method.",
+      "followups": [
+        "What are Polar's and Grizzly's balances afterward?",
+        "What if Kodiak had paid Grizzly from partnership cash?",
+        "What if Grizzly sold its interest to an outsider?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00503.mcq-explain-choices": 1,
+    "MCQ-FAR-00503.mcq-concept": 1,
+    "MCQ-FAR-00503.mcq-steps": 1
+  }
+}

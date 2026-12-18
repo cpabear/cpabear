@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01263",
+  "hash": "bb0c3c2fbb74",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01263.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2. Each promise must be both capable of being distinct and distinct within the context of the contract, and significant customization fails the second test.\n\n**1.** This treats the whole contract as one combined item. The license and the customization do belong together, but the technical support does not: the software functions without it, and the support is not an input to the customized system, so it is a separate performance obligation.\n\n**2.** This is the answer. The license and the installation that significantly customizes the software are inputs to the single customized system the customer contracted for, so they form one performance obligation. The two years of support are the second. The warranty is not counted.\n\n**3.** This separates the license from the installation. Because other vendors could perform the installation, it is capable of being distinct. But it significantly modifies the software, so it is not separately identifiable from the license within this contract.\n\n**4.** This counts all four promises, including the warranty. A 90-day warranty that the software will work as specified is an assurance-type warranty. Grizzly accrues its expected cost; it is not a performance obligation.\n\n| Promise | Separate obligation? | Why |\n|---|---|---|\n| License and customization | Yes, together | Customization significantly modifies the software |\n| Technical support | Yes | The software works without it |\n| 90-day warranty | No | Assurance-type |",
+      "followups": [
+        "What if the installation did not modify the software?",
+        "When is a warranty a separate performance obligation?",
+        "How is the price allocated between the two obligations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01263.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests Step 2: deciding which promises are separate performance obligations. A performance obligation is a promise to transfer a distinct good or service. Distinct has two parts, and both must be met. The customer must be able to benefit from the item on its own or with readily available resources (capable of being distinct), and the item must be separately identifiable from the other promises in the contract (distinct within the context of the contract). The second part fails when promises are inputs to a combined item the customer contracted for, such as software and a service that significantly customizes it.\n\nHere, the installation is capable of being distinct, since other vendors could do it. But it significantly customizes the software, so the license and the installation together produce the customized system the customer wants. They are one performance obligation. The technical support stands apart: the software functions without it, so it is a second obligation. The 90-day warranty only assures that the software works as specified, so it is an assurance-type warranty, whose cost Grizzly accrues, and not a performance obligation.\n\nThe result is two performance obligations. Compare the chapter's example in [Step 2: Identify Performance Obligations](/far/special-topics-and-transactions/revenue-recognition#step-2-identify-performance-obligations), where a license and support with no customization are also two.",
+      "followups": [
+        "What makes a promise capable of being distinct?",
+        "How is shipping treated when it happens after control transfers?",
+        "Can a series of services count as one performance obligation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01263.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List every promise.** License, customizing installation, two years of support, 90-day warranty.\n2. **Remove what is not a performance obligation.** The warranty only assures the software works as specified, so it is assurance-type. Three promises remain.\n3. **Test each for capable of being distinct.** The license, the installation (other vendors could do it), and the support all pass.\n4. **Test each for distinct within the contract.** The installation significantly customizes the software, so the license and installation combine into one item. The support works apart from them, so it stays separate.\n5. **Count.** Customized software (1) + support (1) = 2.\n\nThe contract has 2 performance obligations. On the exam, strip out assurance warranties first, then look for significant customization or integration that merges promises.",
+      "followups": [
+        "What if the customer could not use the software without support?",
+        "How would Grizzly recognize revenue on each obligation?",
+        "Is the support satisfied over time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01263.mcq-explain-choices": 1,
+    "MCQ-FAR-01263.mcq-concept": 1,
+    "MCQ-FAR-01263.mcq-steps": 1
+  }
+}

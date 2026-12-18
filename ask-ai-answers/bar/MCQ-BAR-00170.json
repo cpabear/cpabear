@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00170",
+  "hash": "3dd9edc8a261",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00170.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is labor efficiency, $4,000 U, the sixth monthly increase in a row. Management by exception investigates a variance when the likely benefit of correcting its cause exceeds the cost of investigating, and a recurring, controllable variance meets that test even when each month is small.\n\n**Materials price, $3,000 U, from a one-time freight surcharge already explained.** The variance is below the $5,000 threshold, it will not recur, and its cause is already known. An investigation would learn nothing new and could not prevent it.\n\n**Property taxes, $9,000 U, from a county rate increase announced last year.** This is the largest variance on the list, but size is only one test. Panda cannot control the county's tax rate, and the cause is already known, so investigating could not lead to action. The fix is to update the budget for the new rate.\n\n**Labor efficiency, $4,000 U, the sixth monthly increase in a row.** This is the answer. Each month falls below the $5,000 threshold, but a variance that trends in one direction for six months points to a lasting cause, such as worn equipment or a training gap. Production can control it, and left alone it will keep costing Panda money.\n\n**Supplies, $1,000 F, within the plant's normal monthly range.** The variance is small and within its normal fluctuation, so it falls inside any reasonable control limits. Nothing suggests the process has changed.\n\nThe materiality threshold, more than both 5% of the standard and $5,000, is a starting point, not the whole rule: the variance that most deserves investigation on this report falls below it.",
+      "followups": [
+        "Should large favorable variances be investigated too?",
+        "How do statistical control limits decide what to investigate?",
+        "How do I weigh investigation cost against expected benefit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00170.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests management by exception: how to decide which variances are worth a manager's time.\n\nInvestigating every variance costs more than it saves, so managers investigate the exceptions. The chapter gives four reasons a variance is worth a look:\n\n1. **It is material:** beyond a threshold set both as a percentage of the standard and as a dollar amount.\n2. **It recurs or trends:** it repeats or moves in one direction, even if each month is small.\n3. **It is controllable:** someone can act on what the investigation finds.\n4. **It is worth the cost:** the likely benefit of correcting the cause exceeds the cost of investigating.\n\n| Variance | Verdict |\n|---|---|\n| Freight surcharge, $3,000 U | Out: small, one-time, and already explained |\n| Property taxes, $9,000 U | Out: large, but uncontrollable and explained; update the budget |\n| Labor efficiency, $4,000 U | In: small each month, but trending for six months and controllable |\n| Supplies, $1,000 F | Out: small and within its normal range |\n\nOnly the labor efficiency variance passes. Its size alone would not flag it, but a steady trend in a controllable cost suggests a lasting problem, and correcting it is likely to repay the cost of looking. See [When to Investigate](/bar/business-analysis-historical/mix-yield-and-sales-variances#when-to-investigate).",
+      "followups": [
+        "How would Panda compute a break-even probability for this?",
+        "What might cause labor efficiency to worsen every month?",
+        "Why is controllability part of the test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00170.mcq-explain-choices": 1,
+    "MCQ-BAR-00170.mcq-concept": 1,
+    "MCQ-BAR-00170.mcq-remember": 1
+  }
+}

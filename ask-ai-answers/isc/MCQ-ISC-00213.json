@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00213",
+  "hash": "1d4c2c2cec0b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00213.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to query the data for customers whose open invoices exceed their limits. A disabled trigger refuses nothing, so invoices saved during the two-day migration were never checked, and only a test of the data shows whether any break the rule.\n\n**Query the data for customers whose open invoices exceed their limits.** This is the answer. The auditor totals each customer's open invoices, compares the total with its credit limit, and follows up every exception, looking first at invoices saved during the migration. The test covers the gap however long the trigger was off.\n\n**Confirm that the trigger is enabled now, which shows the rule held all year.** The trigger's state today says nothing about the two days it was off. Enabling it again protects new invoices but does nothing about those saved while it was disabled.\n\n**Recommend replacing the trigger with a `CHECK` constraint on Invoices.** A `CHECK` sees only the row being saved. It cannot add up a customer's invoices or read the credit limit in Customers, so it cannot apply this rule at all, and a recommendation about the future does nothing for invoices already saved.\n\n**Recommend replacing the trigger with a foreign key from Invoices to Customers.** A foreign key checks only that the customer exists. It looks up one row in another table but adds nothing up, so it cannot compare a total with the credit limit.\n\nThe chapter treats triggers with the same caution as declared constraints: both can be switched off, often for the same bulk loads and migrations. What the design says must be tested against what the data shows.",
+      "followups": [
+        "What would the credit limit query need to join?",
+        "What should the auditor do with exceptions the query finds?",
+        "How is a bypassed application check like a disabled trigger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00213.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an examiner handles business rules that no constraint can apply, and why the data must be tested.\n\nThe idea: some rules span rows or tables. Kodiak's credit rule adds up a customer's open invoices and compares the total with a limit stored in Customers. No `CHECK`, `UNIQUE`, or foreign key can do that, so the rule lives in a trigger, which can query other tables and refuse the change. But a trigger, like an application check or a declared constraint, protects the data only while it is running.\n\nThe rule the chapter gives: for each rule that spans rows or tables, find out where it is applied and test the data with a query. Applications can be bypassed by imports and direct changes, and triggers can be switched off, often for bulk loads and migrations.\n\n| Period | Trigger | New invoices checked? |\n|---|---|---|\n| Before the migration | On | Yes |\n| The two migration days | Off | No |\n| After the migration | On again | Yes, from then on |\n\nTurning the trigger back on does nothing about invoices saved while it was off, so the evidence that matters is in the data: total each customer's open invoices, compare the total with its credit limit, and follow up every exception, starting with invoices saved during the migration. That is why the answer is to query the data for customers whose open invoices exceed their limits. Neither a `CHECK` nor a foreign key could apply the rule in the first place. See [Rules That Span Rows or Tables](/isc/data-management/normalization-and-database-review#rules-that-span-rows-or-tables).",
+      "followups": [
+        "How is a disabled trigger like a disabled foreign key?",
+        "Which other rules in the chapter need a trigger?",
+        "Would an application check have the same weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00213.mcq-explain-choices": 1,
+    "MCQ-ISC-00213.mcq-concept": 1,
+    "MCQ-ISC-00213.mcq-remember": 1
+  }
+}

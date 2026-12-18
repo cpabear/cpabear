@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00501",
+  "hash": "2614e2f00a0e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00501.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A drawing by Bear, closed to Bear's capital account.\" Kodiak owes no income tax of its own, so paying Bear's personal tax distributes partnership cash to Bear, the same as handing Bear $12,000.\n\n**A drawing by Bear, closed to Bear's capital account.** This is the answer. The payment is debited to Bear's drawing account, and at year-end the drawing account is closed to Bear's capital, reducing it by $12,000:\n\n```journal\nDr. Bear, Drawing[ce] 12,000\nCr. Cash[a] 12,000\n```\n\n**Income tax expense, which reduces Kodiak's net income.** A partnership is not a separate taxable entity. Its income passes through to the partners, who report it on their own returns, so Kodiak has no income tax expense. The tax is Bear's own.\n\n**An expense allocated to the partners in the profit ratio.** This spreads one partner's personal tax over every partner. The payment benefits Bear alone, so it reduces only Bear's capital. Treating it as an expense would also lower net income, which a distribution to an owner never does.\n\n**A reduction of Bear's share of Kodiak's net income.** Drawings do not affect net income or its division. Bear's share of income is computed under the agreement as usual, and the $12,000 reduces Bear's capital when the drawing account is closed.",
+      "followups": [
+        "Why don't partnership statements show income tax expense?",
+        "What entry closes Bear's drawing account at year-end?",
+        "What if Kodiak paid tax for every partner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00501.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: how partnerships are taxed, and what a drawing is.\n\n**Partnerships are pass-through entities.** A partnership files an information return but pays no federal income tax. Its income and losses pass through to the partners, who report their shares on their own returns and pay the tax. That is why partnership financial statements show no income tax expense.\n\n**A drawing is a distribution to a partner.** When a partner takes partnership cash for personal use, the amount is debited to that partner's drawing account, a temporary account closed to capital at year-end. Drawings are distributions to owners, not expenses, so they do not affect net income or its division.\n\nPut together, the $12,000 is Bear's personal tax bill, not Kodiak's. When Kodiak pays it at Bear's request, Kodiak spends its cash for Bear's benefit, which is the same in substance as giving Bear $12,000 to pay the tax:\n\n```journal\nDr. Bear, Drawing[ce] 12,000\nCr. Cash[a] 12,000\n```\n\nAt year-end:\n\n```journal\nDec 31, Year 2\nDr. Bear, Capital[e] 12,000\nCr. Bear, Drawing[ce] 12,000\n```\n\nKodiak's net income and the other partners' capital are unaffected. That is why the payment is a drawing by Bear, closed to Bear's capital account. See [Capital Accounts and Taxation](/far/equity/partnerships#capital-accounts-and-taxation).",
+      "followups": [
+        "How does a corporation's income tax differ from this?",
+        "Does the drawing change Bear's share of net income?",
+        "Do LLCs taxed as partnerships follow the same rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00501.mcq-explain-choices": 1,
+    "MCQ-FAR-00501.mcq-concept": 1,
+    "MCQ-FAR-00501.mcq-remember": 1
+  }
+}

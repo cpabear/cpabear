@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00383",
+  "hash": "c34a2762b73a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00383.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a year ending June 30. The first two tests fail, so the least aggregate deferral test decides, and June 30 produces the least deferral: 2.85, against 4.65 for each of the other two years.\n\n**A year ending June 30.** This is the answer. Majority interest fails: no same-year group owns more than 50% (40%, 25%, and 35%). Principal partners fails: the 5% partners, Polar and Panda, use different years. Under least aggregate deferral, June 30 gives Panda 3 months of deferral and the individuals 6: 25% × 3 + 35% × 6 = 0.75 + 2.10 = 2.85, the lowest of the three.\n\n**A year ending September 30.** This is Panda's year. It gives Polar 9 months of deferral (September 30 to June 30) and the individuals 3: 40% × 9 + 35% × 3 = 3.60 + 1.05 = 4.65, more than June 30.\n\n**A year ending December 31.** Most partners by number use the calendar year, but every test looks at interests, not heads. December 31 gives Polar 6 months and Panda 9: 40% × 6 + 25% × 9 = 2.40 + 2.25 = 4.65, more than June 30.\n\n**Any year it chooses, because no test applies.** Least aggregate deferral always produces an answer when the first two tests fail; it is the backstop. Kodiak could use a different year only with a business purpose or a §444 election, and it has neither.\n\nPolar's 40% interest, the largest single stake, does not make June 30 the answer by itself. June 30 wins on the arithmetic, because it leaves the least total income deferred.",
+      "followups": [
+        "How are the months of deferral counted for each partner?",
+        "What if the individuals owned 51% together?",
+        "What would a §444 election allow Kodiak to do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00383.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the third of the required-year tests, least aggregate deferral, and when it is reached.\n\nA partner reports partnership income for the partnership year that ends within the partner's own year. If the partnership's year ends a few months before a partner's, that partner defers the income for those months. The tests pick a year that keeps such deferral small:\n\n| Order | Test | Kodiak |\n|---|---|---|\n| 1 | Majority interest: a same-year group owns more than 50% | Fails: 40%, 25%, 35% |\n| 2 | Principal partners: all 5% partners share a year | Fails: Polar June 30, Panda September 30 |\n| 3 | Least aggregate deferral | Decides |\n\nFor least aggregate deferral, test each partner's year end as a candidate. For each partner, count the months from the candidate year end forward to the partner's own year end, weight by the partner's interest, and add.\n\n| Candidate year end | Computation | Aggregate deferral |\n|---|---|---:|\n| June 30 | Panda 25% × 3 + individuals 35% × 6 | 2.85 |\n| September 30 | Polar 40% × 9 + individuals 35% × 3 | 4.65 |\n| December 31 | Polar 40% × 6 + Panda 25% × 9 | 4.65 |\n\nJune 30 produces the least, so Kodiak must use a year ending June 30. See [Tax Year](/tcp/entity-tax-compliance/partnerships#tax-year).",
+      "followups": [
+        "What counts as a natural business year?",
+        "Why is Panda a principal partner but not the individuals?",
+        "Can a 1% partner ever affect the required year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00383.mcq-explain-choices": 2,
+    "MCQ-TCP-00383.mcq-concept": 2,
+    "MCQ-TCP-00383.mcq-remember": 1
+  }
+}

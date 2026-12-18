@@ -1,0 +1,1059 @@
+/* Flashcards (a prototype): /flashcards and each chapter's deck. One column
+   in Inter, like the practice pages, with no fills and as few rules as will
+   do, and those faint. The card itself is the one surface: the page color
+   lifted by a soft shadow in light mode, and a step lighter than the page in
+   dark mode. Card text is the book's: Source Serif 4 at the reader's text
+   size, through the .markdown class. */
+
+.page {
+  --fc-rule: color-mix(in srgb, var(--ifm-font-color-base) 6%, transparent);
+  --fc-field: color-mix(in srgb, var(--ifm-font-color-base) 12%, transparent);
+  --fc-field-hover: color-mix(in srgb, var(--ifm-font-color-base) 28%, transparent);
+  --fc-surface: var(--cpab-page-background);
+  --fc-shadow: 0 1px 2px rgb(15 23 42 / 4%), 0 6px 24px rgb(15 23 42 / 7%);
+  --fc-ring: #9ca3af;
+  --fc-text: calc(var(--cpab-text-base) * var(--cpab-text-scale));
+
+  width: 100%;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 2.5rem 1.25rem 4rem;
+  font-family: var(--ifm-font-family-base);
+}
+
+:global([data-theme="dark"]) .page {
+  --fc-rule: color-mix(in srgb, var(--ifm-font-color-base) 8%, transparent);
+  --fc-field: color-mix(in srgb, var(--ifm-font-color-base) 15%, transparent);
+  --fc-field-hover: color-mix(in srgb, var(--ifm-font-color-base) 32%, transparent);
+  --fc-surface: color-mix(in srgb, #ffffff 4%, var(--cpab-page-background));
+  --fc-shadow: 0 8px 28px rgb(0 0 0 / 35%);
+  --fc-ring: #6e6e6e;
+}
+
+.deckPage {
+  max-width: 42rem;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* The index: header, the six sections as tabs, and decks by part. */
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.kicker {
+  margin: 0 0 0.5rem;
+  color: var(--ifm-link-color);
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.title {
+  margin: 0 0 0.75rem;
+  font-size: 2rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.lead {
+  margin: 0;
+  color: var(--ifm-color-emphasis-800);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 0 0.45rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--ifm-color-emphasis-700);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.tab:hover {
+  color: var(--ifm-font-color-base);
+}
+
+.tabCurrent,
+.tabCurrent:hover {
+  border-bottom-color: var(--cpab-link-accent);
+  color: var(--ifm-link-color);
+}
+
+.sectionLine {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  margin: 0 0 1.75rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+}
+
+.sectionName {
+  color: var(--ifm-font-color-base);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.due {
+  color: var(--ifm-link-color);
+  font-weight: 500;
+}
+
+.part + .part {
+  margin-top: 2rem;
+}
+
+.partTitle {
+  margin: 0 0 0.25rem;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.decks {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.deck {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0;
+  padding: 0.85rem 0;
+}
+
+.deck + .deck {
+  border-top: 1px solid var(--fc-rule);
+}
+
+.deckText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.deckTitle {
+  color: var(--ifm-font-color-base);
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.deckTitle:hover {
+  color: var(--ifm-link-color);
+  text-decoration: none;
+}
+
+.deckMeta {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+.deckSide {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.deckProgress {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0.1rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.arrowLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--ifm-link-color);
+  font-size: 0.875rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.arrowLink svg {
+  transition: transform 0.15s;
+}
+
+.arrowLink:hover svg {
+  transform: translateX(2px);
+}
+
+/* A deck's start screen. */
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 1.25rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.backLink:hover {
+  color: var(--ifm-font-color-base);
+  text-decoration: none;
+}
+
+.message {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.9375rem;
+}
+
+/* New, due, and learned (or the grades, after a session): big numbers over
+   quiet labels, set apart by space alone. */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2.75rem;
+  margin: 0 0 1.75rem;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column-reverse;
+  margin: 0;
+}
+
+.stat dt {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.stat dd {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.stat[data-due] dd,
+.stat[data-grade="good"] dd {
+  color: var(--ifm-link-color);
+}
+
+.stat[data-grade="again"] dd {
+  color: var(--cpab-wrong);
+}
+
+.startActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.primary,
+.secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 2.5rem;
+  padding: 0.55rem 1.25rem;
+  border-radius: 0.5rem;
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.primary {
+  border: 0;
+  background: var(--cpab-link-accent);
+  color: var(--cpab-on-green);
+}
+
+.primary:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--cpab-link-accent) 88%, #000000);
+}
+
+.secondary {
+  border: 1px solid var(--fc-field);
+  background: transparent;
+  color: var(--ifm-font-color-base);
+}
+
+.secondary:hover:not(:disabled) {
+  border-color: var(--fc-field-hover);
+}
+
+.primary:disabled,
+.secondary:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.textLink {
+  color: var(--ifm-link-color);
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.note {
+  max-width: 34rem;
+  margin: 1.5rem 0 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 26rem;
+  margin-top: 2.5rem;
+}
+
+.option {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.option legend,
+.optionLabel {
+  display: block;
+  margin-bottom: 0.4rem;
+  padding: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.3rem 0;
+  font-size: 0.9375rem;
+  cursor: pointer;
+}
+
+.check input {
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--cpab-link-accent);
+  cursor: inherit;
+}
+
+.check[data-empty] {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.checkIcon {
+  flex-shrink: 0;
+  color: var(--ifm-color-emphasis-600);
+}
+
+.checkLabel {
+  flex: 1;
+}
+
+.checkCount {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* New cards per session: a gray track with the chosen segment raised, like
+   the reader settings' appearance switch. */
+.segments {
+  display: inline-flex;
+  gap: 2px;
+  padding: 3px;
+  border-radius: 0.5rem;
+  background: var(--ifm-color-emphasis-200);
+}
+
+:global([data-theme="dark"]) .segments {
+  background: var(--ifm-color-emphasis-100);
+}
+
+.segment {
+  min-width: 3rem;
+  padding: 0.3rem 0.85rem;
+  border: 0;
+  border-radius: 0.375rem;
+  background: transparent;
+  color: var(--ifm-color-emphasis-800);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.segment:hover {
+  background: rgb(255 255 255 / 50%);
+}
+
+:global([data-theme="dark"]) .segment:hover {
+  background: rgb(255 255 255 / 5%);
+}
+
+.segment[aria-checked="true"] {
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 12%);
+  color: var(--ifm-font-color-base);
+}
+
+:global([data-theme="dark"]) .segment[aria-checked="true"] {
+  background: var(--ifm-color-emphasis-200);
+  box-shadow: none;
+}
+
+/* A session: a bar with the close button, progress, and undo; the card;
+   then the actions, which stick to the bottom of the window while a long
+   card scrolls. */
+
+.study {
+  display: flex;
+  flex-direction: column;
+}
+
+.studyBar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.iconButton {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ifm-color-emphasis-700);
+  cursor: pointer;
+}
+
+.iconButton:hover:not(:disabled) {
+  background: var(--ifm-color-emphasis-200);
+  color: var(--ifm-font-color-base);
+}
+
+.iconButton:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.progress {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.progressText {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.progressTitle {
+  overflow: hidden;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.progressTrack {
+  height: 4px;
+  overflow: hidden;
+  border-radius: 2px;
+  background: var(--ifm-color-emphasis-200);
+}
+
+.progressFill {
+  height: 100%;
+  border-radius: 2px;
+  background: var(--cpab-link-accent);
+  transition: width 0.3s ease-out;
+}
+
+/* The card. Swiping moves the stage; flipping turns the flipper, whose two
+   faces share one grid cell, so the card is as tall as its longer side. */
+.stage {
+  position: relative;
+  outline: none;
+  perspective: 1800px;
+  touch-action: pan-y;
+  transition: transform 0.2s ease-out;
+  animation: fcCardIn 0.22s ease-out;
+}
+
+/* Each card comes in face up, rising a little. */
+@keyframes fcCardIn {
+  from {
+    opacity: 0;
+    translate: 0 8px;
+  }
+}
+
+.stage[data-dragging] {
+  transition: none;
+}
+
+.flipper {
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+
+.flipper[data-flipped="true"] {
+  transform: rotateY(180deg);
+}
+
+.face {
+  display: flex;
+  flex-direction: column;
+  grid-area: 1 / 1;
+  min-height: 18rem;
+  padding: 1.1rem 1.5rem 1.5rem;
+  border-radius: 0.875rem;
+  background: var(--fc-surface);
+  box-shadow: var(--fc-shadow);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.back {
+  transform: rotateY(180deg);
+}
+
+.front {
+  cursor: pointer;
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+}
+
+.cardKind {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 500;
+}
+
+.cardId {
+  color: var(--cpab-question-id);
+  font-variant-numeric: proportional-nums;
+}
+
+.cardStatus {
+  margin-left: auto;
+}
+
+.cardStatus[data-status="new"] {
+  color: var(--ifm-link-color);
+  font-weight: 500;
+}
+
+/* Card text: the book's Markdown (the chapters' .markdown styles) at the
+   reader's text size, or the size of the part of the card it is in. */
+.face {
+  font-size: var(--fc-text);
+}
+
+.text:global(.markdown) {
+  font-size: inherit;
+  line-height: 1.6;
+}
+
+.text p {
+  margin: 0 0 0.75em;
+}
+
+.text > :last-child,
+.text p:last-child {
+  margin-bottom: 0;
+}
+
+.text ul,
+.text ol {
+  margin: 0 0 0.75em;
+  padding-left: 1.25em;
+}
+
+.tableWrap {
+  max-width: 100%;
+  margin: 0.75em 0;
+  overflow-x: auto;
+}
+
+.tableWrap table {
+  margin: 0;
+}
+
+/* The front's text sits in the middle of the card. */
+.frontText {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: 1.75rem;
+}
+
+.frontLarge {
+  font-size: calc(var(--fc-text) * 1.15);
+  line-height: 1.5;
+}
+
+/* On the back, the front again, quietly, over a faint rule. */
+.echo {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--fc-rule);
+  color: var(--ifm-color-emphasis-700);
+  font-size: calc(var(--fc-text) * 0.85);
+}
+
+.answer {
+  flex: 1;
+}
+
+.bookLink {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 0.4rem;
+  margin-top: 1.25rem;
+  color: var(--ifm-link-color);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+/* A multiple-choice card, set like the book's questions: Inter, a little
+   smaller than chapter text, with choices as rows that turn green or red. */
+.question .text:global(.markdown) {
+  font-family: var(--ifm-font-family-base);
+}
+
+.stem {
+  font-size: calc(var(--fc-text) * 0.86);
+}
+
+.choices {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.choiceRow {
+  margin: 0 -0.75rem;
+  border-radius: 0.5rem;
+}
+
+.choiceRow[data-verdict="right"],
+.choiceRow[data-verdict="missed"] {
+  background: color-mix(in srgb, var(--cpab-right-fill) 55%, var(--fc-surface));
+}
+
+.choiceRow[data-verdict="wrong"] {
+  background: color-mix(in srgb, var(--cpab-wrong-fill) 55%, var(--fc-surface));
+}
+
+:global([data-theme="dark"]) .choiceRow[data-verdict="right"],
+:global([data-theme="dark"]) .choiceRow[data-verdict="missed"] {
+  background: color-mix(in srgb, var(--cpab-right-solid) 9%, transparent);
+}
+
+:global([data-theme="dark"]) .choiceRow[data-verdict="wrong"] {
+  background: color-mix(in srgb, var(--cpab-wrong-solid) 9%, transparent);
+}
+
+.choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 0.7rem 0.75rem;
+  border: 0;
+  border-radius: inherit;
+  background: none;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.choice[aria-disabled] {
+  cursor: default;
+}
+
+.choiceText {
+  flex: 1;
+  min-width: 0;
+  font-size: calc(var(--fc-text) * 0.83);
+  line-height: 1.55;
+  transition: color 0.12s;
+}
+
+/* The radio: an empty ring, which becomes a mark once the reader answers. */
+.choiceMark {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  margin-top: 0.2em;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.5px var(--fc-ring);
+  transition: box-shadow 0.12s;
+}
+
+@media (hover: hover) {
+  .choiceRow:not([data-verdict]) .choice:hover .choiceMark {
+    box-shadow: inset 0 0 0 1.5px var(--cpab-link-accent);
+  }
+
+  .choiceRow:not([data-verdict]) .choice:hover .choiceText {
+    color: var(--ifm-link-color);
+  }
+}
+
+.choiceRow[data-verdict="right"] .choiceMark {
+  background: var(--cpab-right-accent);
+  box-shadow: none;
+  color: var(--cpab-on-green);
+}
+
+.choiceRow[data-verdict="wrong"] .choiceMark {
+  background: var(--cpab-wrong-accent);
+  box-shadow: none;
+  color: var(--cpab-on-accent);
+}
+
+.choiceRow[data-verdict="missed"] .choiceMark {
+  background: #c8f6d0;
+  box-shadow: none;
+  color: #006e30;
+}
+
+:global([data-theme="dark"]) .choiceRow[data-verdict="missed"] .choiceMark {
+  background: color-mix(in srgb, var(--cpab-right-solid) 25%, transparent);
+  color: var(--cpab-right);
+}
+
+.choiceRow[data-verdict="other"] .choiceMark {
+  opacity: 0.6;
+}
+
+/* Each choice's explanation, under it, with a 2px bar from the radio's
+   middle: green or red on the picked and right choices, gray otherwise. */
+.choiceNote {
+  --fc-bar: var(--fc-field);
+  position: relative;
+  padding: 0 0.75rem 0.75rem calc(0.75rem + 28px);
+  font-size: calc(var(--fc-text) * 0.78);
+}
+
+.choiceNote::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0.75rem;
+  left: calc(0.75rem + 8px);
+  width: 2px;
+  background: var(--fc-bar);
+}
+
+.choiceRow[data-verdict="right"] .choiceNote,
+.choiceRow[data-verdict="missed"] .choiceNote {
+  --fc-bar: var(--cpab-right-accent);
+}
+
+.choiceRow[data-verdict="wrong"] .choiceNote {
+  --fc-bar: var(--cpab-wrong-accent);
+}
+
+.verdict {
+  margin: 0 0 0.25em;
+  color: var(--cpab-wrong);
+  font-weight: 600;
+}
+
+.verdict[data-right] {
+  color: var(--cpab-right);
+}
+
+.explanation {
+  margin-top: 1.5rem;
+  font-size: calc(var(--fc-text) * 0.83);
+}
+
+.explanationLabel {
+  margin: 0 0 0.35rem;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+/* The label that shows which way a swipe will grade. */
+.swipeLabel {
+  position: absolute;
+  top: 1rem;
+  z-index: 2;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  pointer-events: none;
+}
+
+.swipeLabel[data-side="right"] {
+  left: 1.25rem;
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+}
+
+.swipeLabel[data-side="left"] {
+  right: 1.25rem;
+  background: var(--cpab-wrong-accent);
+  color: var(--cpab-on-accent);
+}
+
+.actions {
+  position: sticky;
+  bottom: 0;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 0.5rem;
+  padding: 1.25rem 0 calc(1rem + env(safe-area-inset-bottom));
+  background: linear-gradient(to bottom, transparent, var(--cpab-page-background) 1.25rem);
+}
+
+.showAnswer {
+  min-width: 14rem;
+}
+
+.hint {
+  margin: 0.6rem 0 0;
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.8125rem;
+  text-align: center;
+}
+
+.grades + .hint {
+  margin-top: 0.6rem;
+}
+
+.grades {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+  width: 100%;
+  max-width: 30rem;
+  margin-top: 0.6rem;
+}
+
+.grade {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.1rem;
+  padding: 0.5rem 0.25rem;
+  border: 1px solid var(--fc-field);
+  border-radius: 0.5rem;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  font: inherit;
+  cursor: pointer;
+}
+
+.grade:hover {
+  border-color: var(--fc-field-hover);
+}
+
+.gradeLabel {
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.grade[data-grade="again"] .gradeLabel {
+  color: var(--cpab-wrong);
+}
+
+.gradeWhen {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* The grade the card suggests (Good, or Again after a wrong pick) is
+   filled, so Space or a quick tap takes it. */
+.grade[data-suggested] {
+  border-color: transparent;
+  background: var(--cpab-link-accent);
+}
+
+.grade[data-suggested] .gradeLabel,
+.grade[data-suggested] .gradeWhen {
+  color: var(--cpab-on-green);
+}
+
+.grade[data-suggested][data-grade="again"] {
+  background: var(--cpab-wrong-accent);
+}
+
+.grade[data-suggested][data-grade="again"] .gradeLabel,
+.grade[data-suggested][data-grade="again"] .gradeWhen {
+  color: var(--cpab-on-accent);
+}
+
+/* Keyboard hints show only where there is a mouse, and the swipe hint only
+   on touch screens. */
+.touchOnly {
+  display: none;
+}
+
+@media (hover: none) {
+  .keys {
+    display: none;
+  }
+
+  .touchOnly {
+    display: inline;
+  }
+}
+
+.done {
+  padding-top: 1rem;
+}
+
+.done .lead {
+  margin-bottom: 2rem;
+}
+
+@media (max-width: 996px) {
+  .page {
+    padding: 1.5rem var(--ifm-spacing-horizontal) 3rem;
+  }
+
+  .deckPage {
+    padding-bottom: 0;
+  }
+
+  .face {
+    min-height: 15rem;
+    padding: 1rem 1.1rem 1.25rem;
+  }
+
+  .choiceRow {
+    margin: 0 -0.5rem;
+  }
+
+  .choice {
+    padding-inline: 0.5rem;
+  }
+
+  .choiceNote {
+    padding-inline: 0.5rem;
+    padding-left: calc(0.5rem + 28px);
+  }
+
+  .choiceNote::before {
+    left: calc(0.5rem + 8px);
+  }
+}
+
+@media (max-width: 600px) {
+  .deck {
+    align-items: flex-start;
+  }
+
+  .deckSide {
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.35rem;
+  }
+
+  .stats {
+    gap: 1rem 2rem;
+  }
+
+  .stat dd {
+    font-size: 1.625rem;
+  }
+
+  .grades {
+    gap: 0.35rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .flipper,
+  .stage,
+  .progressFill,
+  .arrowLink svg {
+    transition: none;
+  }
+
+  .stage {
+    animation: none;
+  }
+}

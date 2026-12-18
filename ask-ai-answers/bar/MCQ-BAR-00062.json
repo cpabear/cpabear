@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00062",
+  "hash": "ff22b68981cc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00062.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($50,000). Dropping the line gives up its contribution margin and saves only the fixed costs that would actually go away.\n\n**($120,000).** This counts the $300,000 - $180,000 = $120,000 of contribution margin lost but no costs saved. The $70,000 of traceable fixed costs other than depreciation would be eliminated with the line.\n\n**($50,000).** This is the answer. Grizzly loses $120,000 of contribution margin and saves $100,000 - $30,000 = $70,000 of avoidable fixed costs: $70,000 - $120,000 = ($50,000). The $30,000 of depreciation and the $45,000 of common costs continue either way.\n\n**($20,000).** This is the line's segment margin, $120,000 - $100,000, which assumes all $100,000 of traceable fixed costs would be saved. The $30,000 of depreciation is traceable but not avoidable: the equipment has no other use and no resale value, so the cost continues whether the line is kept or dropped.\n\n**$25,000.** This assumes the reported $25,000 operating loss disappears with the line. It does not: the $45,000 of allocated common costs would be charged to the other lines, the $30,000 of depreciation would continue, and the line's $50,000 of contribution margin above its avoidable costs would be lost.",
+      "followups": [
+        "When does segment margin equal the effect of dropping a line?",
+        "Why does the reported $25,000 loss mislead here?",
+        "Would the depreciation still be recorded after the line is dropped?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00062.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the keep-or-drop decision and the chapter's warning that a traceable cost is not always avoidable.\n\nThe idea: dropping a segment changes total income by what the company stops earning and what it stops spending. It stops earning the segment's contribution margin. It stops spending only the costs that actually go away. Costs that continue regardless, such as common costs and sunk costs, do not count, wherever the accounting system reports them.\n\nThe rule: compare the contribution margin lost with the fixed costs that would be avoided.\n\n| Cost | Traceable to the line? | Avoidable if dropped? |\n|---|---|---|\n| Traceable fixed costs other than depreciation, $70,000 | Yes | Yes |\n| Depreciation on cooler-only equipment, $30,000 | Yes | No: no other use, no resale value |\n| Allocated common costs, $45,000 | No | No |\n\nFor Grizzly, the contribution margin is $300,000 - $180,000 = $120,000, and the avoidable fixed costs are $70,000, so dropping the line lowers operating income by $120,000 - $70,000 = $50,000.\n\nThe line's reported $25,000 loss is misleading because it includes $30,000 + $45,000 = $75,000 of costs that would remain. Without them, the line earns $50,000 a year above the costs it could save, and that is what Grizzly would give up. See [Traceable and Common Fixed Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#traceable-and-common-fixed-costs).",
+      "followups": [
+        "Is segment margin enough for a keep-or-drop decision?",
+        "What makes the depreciation a sunk cost here?",
+        "Would the answer change if common costs fell too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00062.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the contribution margin the line provides.** $300,000 - $180,000 = $120,000. Grizzly loses this if it drops the line.\n2. **Find the avoidable fixed costs.** Traceable fixed costs of $100,000 less the $30,000 of depreciation on equipment with no other use or resale value: $70,000.\n3. **Leave out the costs that continue.** The $30,000 of depreciation and the $45,000 of common costs stay whatever Grizzly decides.\n4. **Net the two.** Costs saved less contribution margin lost: $70,000 - $120,000 = ($50,000).\n\nThe answer is ($50,000): total operating income would fall by $50,000.\n\nAs a check, start from the reported loss. Dropping the line removes its $25,000 loss, but the $75,000 of continuing costs ($30,000 + $45,000) stays with the company: $25,000 - $75,000 = ($50,000).\n\nOn the exam, sort the line's fixed costs into avoidable and unavoidable before you compute, and do not trust a segment's reported operating income.",
+      "followups": [
+        "What if Grizzly's common costs fell by $10,000 too?",
+        "What contribution margin would make dropping the line break even?",
+        "How is this different from computing segment margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00062.mcq-explain-choices": 1,
+    "MCQ-BAR-00062.mcq-concept": 1,
+    "MCQ-BAR-00062.mcq-steps": 1
+  }
+}

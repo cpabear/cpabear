@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01332",
+  "hash": "6d805b1f90ab",
+  "answers": [
+    {
+      "id": "MCQ-REG-01332.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $0. With the election, Grizzly deducts the state tax in computing ordinary business income, which cuts Ana's share of that income outside her limit on deducting state and local taxes. Without it, Ana's payment is an itemized deduction that her limit already blocks.\n\n**$0; $0.** The second amount is right, but the first treats the entity-level tax as one more state tax under Ana's $10,000 limit. With the election, the tax is Grizzly's deduction, not Ana's itemized deduction, so the limit does not touch it. Her share of ordinary business income falls by $20,000.\n\n**$20,000; $0.** This is the answer. Ana's share of the tax is 40% × 5% × $1,000,000 = $20,000. With the election, her share of ordinary business income drops from $400,000 to $380,000. Without it, she pays $20,000 herself, but her $25,000 of property tax already exceeds her $10,000 limit, so her deduction stays at $10,000.\n\n**$20,000; $20,000.** The first amount is right, but the second ignores the limit. Paying the state income tax herself only adds to state and local taxes she cannot deduct.\n\n**$50,000; $0.** This charges all of Grizzly's $50,000 tax to Ana. The deduction is shared by ownership, so her 40% share is $20,000.\n\n| Item | With election | Without election |\n|---|---:|---:|\n| Ana's share of ordinary business income | $380,000 | $400,000 |\n| Her itemized deduction for state and local taxes | $10,000 | $10,000 |\n| Reduction from the state income tax | $20,000 | $0 |",
+      "followups": [
+        "What if Ana did not itemize her deductions?",
+        "Why does the state give shareholders a credit?",
+        "Does a partnership's PTET election work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01332.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the pass-through entity tax (PTET) and why it gets around the federal limit on deducting state and local taxes.\n\nThe idea: an individual's federal deduction for state and local taxes is capped, and for high-income taxpayers the cap phases down to $10,000. If an owner pays the state income tax on business income personally, it lands under that cap. If the business pays it instead, it is a business deduction, and the cap does not apply.\n\nThe rule: many states let a partnership or S corporation elect to pay the state income tax at the entity level. The entity deducts the tax in computing its federal ordinary business income, so the deduction is not limited by the owners' cap, and the owners usually receive a state credit or exclusion so the income is not taxed twice. IRS Notice 2020-75 allows the entity-level deduction, and OBBBA did not restrict it.\n\nApplied to Ana: Grizzly's tax is 5% × $1,000,000 = $50,000, and her share is 40% × $50,000 = $20,000. With the election, Grizzly deducts the $50,000, and her share of ordinary business income falls by $20,000. Without it, she pays the $20,000 herself as an itemized deduction, but her $25,000 of property tax already exceeds her $10,000 limit, so the payment saves her nothing. The election turns a deduction she cannot use into one she can.\n\nSee [Pass-Through Entity Taxes](/reg/taxation-of-entities/state-and-local-taxation#pass-through-entity-taxes).",
+      "followups": [
+        "Does the election change how much state tax Ana pays?",
+        "Can a partnership make the same election?",
+        "Why is the election most valuable for high-income owners?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01332.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Ana's share of the tax.** 5% × $1,000,000 = $50,000 for Grizzly, and 40% × $50,000 = $20,000 for Ana.\n2. **With the election.** Grizzly deducts the $50,000: $1,000,000 - $50,000 = $950,000, and Ana's share is 40% × $950,000 = $380,000, down $20,000 from $400,000.\n3. **Without the election.** Ana pays the $20,000 herself. Her state and local taxes are $25,000 + $20,000 = $45,000, limited to $10,000, the same $10,000 her property tax alone gives her.\n4. **Compare.** The tax reduces her federal taxable income by $20,000 with the election and $0 without it.\n\nThe answer is $20,000; $0. On the exam, check whether the SALT limit is already used up before giving an owner credit for a personal state tax payment.",
+      "followups": [
+        "What is Ana's share of ordinary business income without the election?",
+        "How much does the other shareholder's income fall?",
+        "What if Ana's property taxes were only $5,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01332.mcq-explain-choices": 1,
+    "MCQ-REG-01332.mcq-concept": 1,
+    "MCQ-REG-01332.mcq-steps": 1
+  }
+}

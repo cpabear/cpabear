@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00696",
+  "hash": "bf8ba0455209",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00696.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $160,000. The building's unrecaptured §1250 gain is $200,000, but the 25% portion cannot exceed the net §1231 gain, which the land loss cuts to $160,000.\n\n**$0.** This confuses §1250 recapture with unrecaptured §1250 gain. Straight-line depreciation means §1250 recapture, the ordinary income layer, is zero. Unrecaptured §1250 gain, the part of the §1231 gain that reflects depreciation, is a separate layer, taxed at up to 25%.\n\n**$50,000.** This is the building's gain above its depreciation, $250,000 - $200,000 = $50,000, the layer that would be taxed at 0%, 15%, or 20%. The 25% layer is the part of the gain that reflects depreciation.\n\n**$110,000.** This subtracts the whole land loss from the depreciation layer: $200,000 - $90,000 = $110,000. The 25% portion is the lesser of the unrecaptured §1250 gain or the net §1231 gain, so the loss cuts into it only to the extent the net gain falls below $200,000. In effect the loss first absorbs the $50,000 regular-rate layer, and only the other $40,000 comes out of the 25% layer.\n\n**$160,000.** This is the answer. Unrecaptured §1250 gain is the lesser of the $250,000 gain or the $200,000 of depreciation: $200,000. The net §1231 gain is $250,000 - $90,000 = $160,000, all long-term capital gain with no lookback. The 25% portion is the lesser of $200,000 or $160,000, so all $160,000 is taxed at up to 25%, and nothing is left for the lower rates.\n\nQuinn's filing status is there to distract. It affects which rates apply within each layer, not how much of the gain falls in the 25% layer.",
+      "followups": [
+        "What if the land loss had been only $30,000?",
+        "Is 25% a flat rate or a maximum rate?",
+        "How would a C corporation treat this building gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00696.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests unrecaptured §1250 gain and its limit: it can never exceed the net §1231 gain.\n\nIn plain English, a building's gain splits into layers. The part that reflects depreciation is taxed at up to 25% for individuals, and the appreciation above cost at the regular 0%, 15%, or 20%. But unrecaptured §1250 gain is still §1231 gain, so it goes through the §1231 netting first. A §1231 loss on other property shrinks the net gain, and the 25% layer cannot be larger than what survives.\n\nThe rules:\n\n1. For a post-1986 building, §1250 recapture is zero, so unrecaptured §1250 gain is the lesser of the gain or the depreciation taken.\n2. All of it enters the §1231 netting with everything else.\n3. If the netting produces a net gain, the **25% portion is limited to the net §1231 gain** (and any lookback recapture comes out of it first).\n\nQuinn's layers:\n\n| Step | Amount |\n|---|---:|\n| Building gain | $250,000 |\n| Unrecaptured §1250 gain (lesser of $250,000 or $200,000) | 200,000 |\n| Land loss | (90,000) |\n| Net §1231 gain | 160,000 |\n| 25% portion (lesser of $200,000 or $160,000) | 160,000 |\n| 0%, 15%, or 20% portion | 0 |\n\nHere the cap leaves the whole net gain in the 25% layer. That is why the answer is $160,000. See [The Rule](/tcp/property-transactions/gains-and-losses-on-asset-disposition#the-rule-2).",
+      "followups": [
+        "Why does the land loss reduce the regular-rate layer first?",
+        "Do S corporation shareholders get unrecaptured §1250 gain too?",
+        "What if Quinn's building gain were only $150,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00696.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check §1250 recapture.** Straight-line depreciation on a post-1986 building: $0.\n2. **Find the unrecaptured §1250 gain.** The lesser of the $250,000 gain or the $200,000 of depreciation: $200,000.\n3. **Net the §1231 items.** Building gain $250,000 - land loss $90,000 = $160,000 net §1231 gain.\n4. **Apply the lookback.** No §1231 losses in the prior five years, so all $160,000 is long-term capital gain.\n5. **Limit the 25% portion.** The lesser of the $200,000 unrecaptured §1250 gain or the $160,000 net §1231 gain: $160,000.\n6. **Find the rest.** $160,000 - $160,000 = $0 at 0%, 15%, or 20%.\n\nAnswer: $160,000.\n\nCompute unrecaptured §1250 gain asset by asset, but cap it at the net §1231 gain only after the netting. A choice that subtracts a loss straight from the 25% layer skips the cap.",
+      "followups": [
+        "What if the land loss were $250,000 instead?",
+        "How much would be taxed at 15% with no land sale?",
+        "Would Quinn's lookback losses come out of the 25% layer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00696.mcq-explain-choices": 2,
+    "MCQ-TCP-00696.mcq-concept": 2,
+    "MCQ-TCP-00696.mcq-steps": 2
+  }
+}

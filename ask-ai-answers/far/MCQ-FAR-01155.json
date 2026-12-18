@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01155",
+  "hash": "ee7757672b69",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01155.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,500. A finite-lived intangible's residual value is zero unless a third party has committed to buy it or an existing market gives its value; when a residual value is allowed, it is the expected fair value at the end of the useful life less disposal costs.\n\n**$21,600.** This uses the right residual value of $96,000 but spreads the remaining $324,000 over the license's 15-year contractual term. Kodiak will use the license for only 8 years, and amortization runs over the shorter of the contractual life and the useful life to the company.\n\n**$40,000.** This deducts the whole $100,000 sale price: ($420,000 - $100,000) ÷ 8. Residual value is measured net of disposal costs, so the $4,000 Kodiak expects to pay to transfer the license comes off first.\n\n**$40,500.** This is the answer. Residual value is $100,000 - $4,000 = $96,000, and ($420,000 - $96,000) ÷ 8 = $324,000 ÷ 8 = $40,500.\n\n**$52,500.** This assumes no residual value: $420,000 ÷ 8. Zero is the default, and with no market for such licenses it might seem to apply, but the other distributor's binding agreement is a third-party commitment to buy the license, which is enough on its own.\n\n| Condition | Met? |\n|---|---|\n| License useful to another entity after Year 8 | Yes, a distributor will use it |\n| Third party committed to buy it | Yes, a binding agreement |\n| Existing market for the license | No, but not needed |",
+      "followups": [
+        "What if the distributor had only expressed interest?",
+        "How would a later change in residual value be handled?",
+        "Does the residual value rule apply to patents too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01155.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a finite-lived intangible can have a residual value, and how much it is.\n\nThe idea is caution. A company could easily lift its income by claiming an intangible will be worth a lot when it is done with it, which lowers amortization. So the standard sets a high bar: management's own estimate of a resale price does not count.\n\nThe rule, under ASC 350-30: the residual value is assumed to be zero unless the asset is expected to have a useful life to another entity at the end of its useful life to the company, and either a third party has committed to buy it at that time or its residual value can be determined from an existing market that is expected to still exist then. When a residual value is allowed, it is the expected fair value at the end of the useful life less any disposal costs, and it is deducted from cost before amortizing.\n\nFor Kodiak, another distributor has signed a binding agreement to buy the license after Year 8, so the commitment condition is met even though no market exists. The residual value is $100,000 less $4,000 of transfer costs, or $96,000. The amortization period is the 8-year useful life, shorter than the 15-year term. ($420,000 - $96,000) ÷ 8 = $40,500 a year.\n\nThe chapter explains this under [Residual Value](/far/assets/intangible-assets#residual-value).",
+      "followups": [
+        "What if licenses like this traded in an active market?",
+        "What if Kodiak's own estimate were the only evidence?",
+        "How is the sale recorded at the end of Year 8?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01155.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the amortization period.** Shorter of the 15-year term and the 8-year useful life: 8 years.\n2. **Test for a residual value.** A third party has signed a binding agreement to buy the license, so a residual value is allowed.\n3. **Measure the residual value.** $100,000 sale price - $4,000 disposal costs = $96,000.\n4. **Find the amortizable amount.** $420,000 - $96,000 = $324,000.\n5. **Compute annual amortization.** $324,000 ÷ 8 = $40,500.\n\nYear 1 amortization is $40,500. On the exam, start residual value at zero; only a committed buyer or an existing market lets you change that, and disposal costs always come off.",
+      "followups": [
+        "What is the carrying amount after Year 8?",
+        "What if the agreement were canceled in Year 3?",
+        "What if Kodiak planned to use the license for 15 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01155.mcq-explain-choices": 1,
+    "MCQ-FAR-01155.mcq-concept": 1,
+    "MCQ-FAR-01155.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00443",
+  "hash": "0e50b6c18dd1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00443.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. Alex kept the power to decide which child receives the trust's income and corpus, which makes the Cub Trust a grantor trust under §674. The Code ignores the trust, and Alex reports its income as if he still held the securities.\n\n**$0.** This treats the trust as a separate taxpayer because it is irrevocable. Irrevocability is not the test. A grantor who keeps the power to control beneficial enjoyment, deciding who gets income or corpus, is taxed on the trust's income.\n\n**$10,000.** This subtracts the $15,000 paid to Dana: $25,000 - $15,000 = $10,000. A grantor trust has no distribution deduction. The payment is treated as Alex's own transfer to his daughter, so it does not reduce his income, and Dana reports nothing.\n\n**$20,000.** This counts only the interest and dividends, $12,000 + $8,000, and leaves out the $5,000 capital gain because the instrument allocates it to corpus. That split would matter for a non-grantor trust's DNI, but Alex's power reaches corpus as well as income, so every item, the gain included, is taxed to him.\n\n**$25,000.** This is the answer: $12,000 of taxable interest + $8,000 of qualified dividends + $5,000 of long-term capital gain. Each item keeps its character on Alex's return.\n\nThe $3,000 of tax-exempt interest is excluded, just as it would be on Alex's own investments, and the trust itself pays no income tax.",
+      "followups": [
+        "Does Dana report any of the $15,000?",
+        "What if Alex's only power were to revoke the trust?",
+        "Does the Cub Trust still file a Form 1041?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00443.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the grantor trust rules. A grantor who keeps enough control over a trust, or enough benefit from it, is treated as still owning its assets. The Code then ignores the trust for income tax purposes, and all of its income, deductions, and credits are taxed to the grantor, not to the trust or the beneficiaries.\n\nThe powers and interests that cause this include a reversion worth more than 5% of the trust (§673), the power to control beneficial enjoyment (§674), certain administrative powers (§675), the power to revoke (§676), and income that may go to the grantor or the grantor's spouse (§677).\n\nAlex kept the power to decide each year which child receives income and corpus. That is control of beneficial enjoyment under §674, even though the trust is irrevocable and Alex receives nothing himself. The results follow from treating Alex as the owner:\n\n| Item | Treatment |\n|---|---|\n| $12,000 of taxable interest | Alex's gross income |\n| $8,000 of qualified dividends | Alex's gross income, still qualified |\n| $5,000 of long-term capital gain | Alex's gross income, still long-term, though allocated to corpus |\n| $3,000 of tax-exempt interest | Excluded, as on his own return |\n| $15,000 paid to Dana | No deduction; Dana reports nothing |\n\nAlex includes $12,000 + $8,000 + $5,000 = $25,000. See [Grantor Trusts](/tcp/entity-tax-compliance/trusts#grantor-trusts).",
+      "followups": [
+        "What if income could be paid to Alex's wife?",
+        "Is a reversion worth 4% enough for grantor status?",
+        "How does a grantor trust report its items to Alex?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00443.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide who is taxed.** Alex can decide each year which child receives income and corpus. That power over beneficial enjoyment makes the Cub Trust a grantor trust under §674, so Alex reports the trust's items as if he owned the securities.\n2. **List the taxable items.** Taxable interest $12,000, qualified dividends $8,000, and long-term capital gain $5,000.\n3. **Keep the capital gain.** Allocation to corpus matters only for a non-grantor trust's DNI. For a grantor trust, every item goes to the grantor.\n4. **Exclude the tax-exempt interest.** The $3,000 stays tax-exempt on Alex's return.\n5. **Ignore the distribution.** A grantor trust has no distribution deduction. The $15,000 paid to Dana is treated as Alex's own transfer to her and does not change his income.\n6. **Add.** $12,000 + $8,000 + $5,000 = $25,000.\n\nThe answer is $25,000.\n\nOn the exam, decide whether a trust is a grantor trust before computing anything. If it is, skip DNI and the distribution deduction entirely.",
+      "followups": [
+        "What would Dana report if the trust were complex?",
+        "Do the dividends stay qualified on Alex's return?",
+        "Which other powers make a trust a grantor trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00443.mcq-explain-choices": 1,
+    "MCQ-TCP-00443.mcq-concept": 1,
+    "MCQ-TCP-00443.mcq-steps": 1
+  }
+}

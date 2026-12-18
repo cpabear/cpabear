@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01338",
+  "hash": "1e77fe8c56ad",
+  "answers": [
+    {
+      "id": "MCQ-REG-01338.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that its operating losses pass through to the founders' returns. An LLC taxed as a partnership is a pass-through entity: it pays no income tax, and its income and losses flow to its owners.\n\n**Losses pass through to the founders.** This is the answer. Cub expects losses for three years. As an LLC taxed as a partnership, it passes each founder's share of the loss through on a Schedule K-1, and the founders, who work in the business full time, can use it against other income on their own returns, within the basis, at-risk, and passive activity limits. That is why an LLC can work at an early stage.\n\n**Losses carry forward inside it.** This describes a C corporation. A C corporation's losses become net operating losses that stay in the corporation and offset only its own future income, which does the founders no good now. An LLC taxed as a partnership has no losses of its own to carry forward.\n\n**Taxed at the flat 21% corporate rate.** This is also the C corporation rule. An LLC taxed as a partnership pays no entity-level income tax at all.\n\n**Exclude gain under §1202.** The qualified small business stock exclusion is for stock of a C corporation. An interest in an LLC taxed as a partnership never qualifies, which is one reason venture-backed companies usually become C corporations.\n\nThe LLC's advantage fades later: once investors want preferred stock and stock options, or tax-exempt and foreign investors join, a C corporation usually fits better.",
+      "followups": [
+        "Why do tax-exempt investors avoid LLCs that run businesses?",
+        "When does an LLC stop being a good fit?",
+        "Could Cub start as an S corporation instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-01338.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests why a startup might use an LLC taxed as a partnership early on, and where a C corporation is better.\n\nIn plain English, an LLC taxed as a partnership is not a taxpayer. Its income and losses flow through to its owners, who report their shares on their own returns. A C corporation is a separate taxpayer: it pays the 21% corporate tax on its income, and its losses stay inside it as net operating losses.\n\nThe rule, as the chapter puts it: an LLC taxed as a partnership can work at an early stage, but it becomes less attractive once investors want preferred equity, standardized exit terms, or corporate-style stock options. Tax-exempt and foreign investors also generally avoid partnerships that run operating businesses, because the business income would flow through to them. And only a C corporation's stock can be qualified small business stock under §1202.\n\nApplied to Cub: in its first three years the founders fund the business themselves and expect losses. As an LLC, those losses pass through to the founders, who can use them on their own returns within the usual loss limits. As a C corporation, the losses would be trapped as net operating losses until Cub earned income. The C corporation's advantages, such as preferred stock, stock options, and the §1202 exclusion, matter once venture investors arrive.\n\nSee [LLC limits](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#llc-limits).",
+      "followups": [
+        "Why is an S corporation a poor fit for venture capital?",
+        "What happens to foreign investors in an operating LLC?",
+        "Which structure do most venture funds use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01338.mcq-explain-choices": 2,
+    "MCQ-REG-01338.mcq-concept": 2
+  }
+}

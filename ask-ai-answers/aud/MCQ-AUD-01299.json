@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01299",
+  "hash": "b9179f879c10",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01299.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a compliance audit under AU-C 935. When a law, regulation, or award requires an opinion on whether an entity complied with the requirements of laws, regulations, or grant agreements, the engagement is a compliance audit.\n\n**A single audit under the Uniform Guidance.** A single audit is a federal requirement. It applies to a nonfederal entity that expends $1,000,000 or more of federal awards in a fiscal year and covers both the financial statements and compliance for major federal programs. Polar Foundation expended no federal awards, and its grant comes from a state agency, so no single audit is required.\n\n**A compliance audit under AU-C 935.** This is the answer. The grant agreement requires an audit that includes an opinion on compliance with the grant's requirements. A compliance audit gives exactly that opinion and is performed under AU-C 935 when a law, regulation, or award requires it.\n\n**An agreed-upon procedures engagement under AT-C 215.** An agreed-upon procedures engagement reports the procedures performed and the findings, with no opinion or conclusion; users draw their own. The grant agreement asks for an opinion, which this engagement cannot give.\n\n**An audit of internal control under AU-C 940.** AU-C 940 covers an audit of internal control over financial reporting integrated with the financial statement audit. Its opinion is on the effectiveness of internal control, not on compliance with a grant's requirements.\n\n| Engagement | Opinion on | Required when |\n|---|---|---|\n| Compliance audit (AU-C 935) | Compliance with laws, regulations, or grants | A law, regulation, or award requires it |\n| Single audit | Financial statements and major federal program compliance | $1,000,000 or more of federal awards expended |\n| Integrated audit (AU-C 940) | Internal control over financial reporting | A nonissuer engages its auditor for one |\n\nPolar Foundation's $4,000,000 of revenue does not affect the answer.",
+      "followups": [
+        "What if Polar Foundation had expended $1,200,000 of federal awards?",
+        "How does a single audit differ from a compliance audit?",
+        "Which standards govern an agreed-upon procedures engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01299.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests telling apart the kinds of audits the blueprint names, here a compliance audit.\n\nThe idea: a financial statement audit asks whether the numbers are fairly presented. Some funders also want to know whether the entity followed the rules attached to their money, such as how it may be spent and what must be reported. An opinion on that is a compliance audit.\n\nThe rule: a **compliance audit** gives an opinion on whether the entity complied with the requirements of laws, regulations, or grant agreements, and is performed under AU-C 935 when a law, regulation, or award requires it. It sits beside other engagements:\n\n- a **single audit** under the Uniform Guidance, required of a nonfederal entity that expends $1,000,000 or more of federal awards in a fiscal year, covering the financial statements and compliance for major federal programs;\n- an **integrated audit**, which adds an opinion on internal control over financial reporting (AU-C 940 for a nonissuer that engages its auditor for one); and\n- **agreed-upon procedures**, an attestation engagement that reports findings without an opinion.\n\nApplied here: Polar Foundation's grant comes from a state agency, and the grant agreement requires an opinion on compliance with the grant's requirements. That is a compliance audit under AU-C 935. A single audit does not apply because Polar Foundation expended no federal awards, and the other two engagements give the wrong kind of report.\n\nSee [Types of Audit Engagements](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#types-of-audit-engagements).",
+      "followups": [
+        "What does a single audit cover beyond the financial statements?",
+        "Which issuers must have an integrated audit?",
+        "Which standard governs audits of ERISA plans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01299.mcq-explain-choices": 2,
+    "MCQ-AUD-01299.mcq-concept": 2
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01052",
+  "hash": "de071dce21fa",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01052.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Hiring skilled testers for a penetration test.\" The committee wants to know what an attacker could actually do, and only a penetration test tries to exploit weaknesses the way an attacker would.\n\n**Scanning every server weekly instead of monthly.** Vulnerability scanning is automated and non-intrusive: it checks systems for known weaknesses and lists them. Scanning more often lists them sooner but still does not try to exploit them, so it cannot say whether an attacker could chain them to reach the database. The mistake is answering \"how often\" when the question is \"what could happen.\"\n\n**Hiring skilled testers for a penetration test.** Penetration testers try to exploit weaknesses as a real attacker would. The test shows what an attacker could actually do, such as move from one compromised system to the next until reaching the customer database. That is the committee's question.\n\n**Looking up each finding's CVE identifier.** CVE gives each publicly known vulnerability a standard identifier, such as CVE-2024-12345. It helps the team look up and track a finding, but a name says nothing about whether the weakness can be exploited in Grizzly's network. The mistake is confusing a cataloging tool with a test.\n\n**Adding credentialed scans of every server.** Credentialed scans sign in, so they find far more vulnerabilities and report fewer false positives. They are still scans: they list weaknesses without exploiting them. The mistake is assuming a deeper scan becomes a test of what an attacker could do.\n\n| Activity | Approach | Shows | Frequency |\n|---|---|---|---|\n| Vulnerability scanning | Automated, non-intrusive | Potential weaknesses | Frequent, such as weekly or monthly |\n| Penetration testing | Skilled testers, intrusive | What an attacker could actually do | Periodic, such as annually |",
+      "followups": [
+        "What are the steps of the vulnerability management cycle?",
+        "How should Grizzly decide which findings to patch first?",
+        "What CVSS score range counts as critical?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01052.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Finding weaknesses and proving they can be exploited are different jobs. This question tests the difference between vulnerability scanning and penetration testing, two activities that are often confused.\n\nThe rule:\n\n- **Vulnerability scanning** uses automated tools to check systems for known weaknesses. It is non-intrusive, it lists potential weaknesses, and it runs frequently, for example weekly or monthly.\n- **Penetration testing** uses skilled testers who try to exploit weaknesses as a real attacker would. It is intrusive, it shows what an attacker could actually do, and it runs periodically, for example annually.\n\nScanning feeds the vulnerability management cycle: discover assets, scan them, assess and prioritize the findings, remediate, and verify. CVE identifiers and CVSS scores help with the prioritizing. A penetration test sits beside that cycle and checks whether the defenses hold up against a real attempt.\n\nApplied to Grizzly: its monthly scans, CVSS ranking, and 7-day patching of critical findings are a sound scanning program. But the committee is not asking which weaknesses exist. It is asking whether an attacker inside the network could exploit them one after another to reach the customer database. Only an exercise that actually tries to do that can answer, and that is a penetration test. Scanning more often or more deeply produces longer lists, not an answer.\n\nThe chapter's section on [Vulnerability Management](/isc/security/mitigation#vulnerability-management) covers the cycle, the two activities, and CVE and CVSS.",
+      "followups": [
+        "What does a CVSS score add to a CVE identifier?",
+        "Why does asset discovery come first in the cycle?",
+        "How quickly should critical patches be applied?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01052.mcq-explain-choices": 1,
+    "MCQ-ISC-01052.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01325",
+  "hash": "c1db28146f4d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01325.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The allowance deficiency is more likely to cause a misstatement.\" When the amounts exposed are the same, likelihood decides which deficiency is more severe, and amounts that need subjectivity, complexity, or judgment are more likely to be misstated.\n\n**Neither can be severe, because the tests found no misstatement.** Severity depends on what could happen, not on what the auditor happened to find. A deficiency can be a material weakness even when testing turns up no misstatement.\n\n**Both are equally severe, since the same amount is exposed.** This looks only at magnitude. The $900,000 exposed to each deficiency makes the magnitude similar, but severity also depends on likelihood, and the two amounts differ sharply in how easy they are to get wrong.\n\n**The depreciation deficiency is more likely to cause a misstatement.** This reverses the factor. Straight-line depreciation is a mechanical calculation: the same inputs give the same amount each year. An unreviewed calculation can still be wrong, but it needs little judgment.\n\n**The allowance deficiency is more likely to cause a misstatement.** This is the answer. The allowance for credit losses is an accounting estimate built on forecasts of economic conditions and customers' ability to pay. The subjectivity, complexity, or judgment needed to determine an amount is a likelihood factor, and an estimate that no one reviews is a clear example.\n\n| Factor | Depreciation | Allowance for credit losses |\n|---|---|---|\n| Magnitude (amount exposed) | $900,000 | $900,000 |\n| Judgment needed | Little | Substantial |\n| Likelihood | Lower | Higher |",
+      "followups": [
+        "What other factors affect the likelihood of a misstatement?",
+        "How does the volume of activity affect magnitude?",
+        "Would a compensating review change the analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01325.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the factors that affect the severity of a control deficiency, and in particular what drives likelihood.\n\nThe idea: two deficiencies can expose the same amount and still differ in severity, because some amounts are much easier to get wrong than others. A calculation anyone can check is less risky than an estimate built on forecasts.\n\nThe rule: severity depends on likelihood and magnitude. Magnitude depends on the amounts or total transactions exposed to the deficiency and the volume of activity. Likelihood factors include the nature of the accounts, classes of transactions, disclosures, and assertions involved; the susceptibility of the asset or liability to loss or fraud; the subjectivity, complexity, or judgment needed to determine the amount, as with an accounting estimate; the cause and frequency of exceptions found in testing; how the control interacts with other controls and deficiencies; and the possible future consequences of the deficiency.\n\nApplied here: both deficiencies expose $900,000, so their magnitude is similar. The difference is judgment. Straight-line depreciation is mechanical, while the allowance for credit losses rests on forecasts of economic conditions and customers' ability to pay. With no one reviewing the controller's estimate, a misstatement is more likely to occur and go undetected. The clean test results do not change this, because severity depends on what could happen.\n\nSee [Factors That Affect Severity](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#factors-that-affect-severity).",
+      "followups": [
+        "Why do related party transactions raise the likelihood?",
+        "What amount measures magnitude for a deficiency?",
+        "How do exceptions found in control testing affect likelihood?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01325.mcq-explain-choices": 1,
+    "MCQ-AUD-01325.mcq-concept": 1
+  }
+}

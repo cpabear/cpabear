@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00191",
+  "hash": "ef9296da271f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00191.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000; $0. A 529 distribution carries the account's mix of contributions and earnings, and the 10% additional tax is waived up to the amount of a tax-free scholarship.\n\n**$0; $0.** This treats a withdrawal up to the scholarship amount as entirely tax-free. The scholarship exception waives only the 10% additional tax. The earnings portion of a nonqualified distribution is still ordinary income.\n\n**$4,000; $0.** This is the answer. Earnings are $20,000 ÷ $60,000 = one-third of the account, so $12,000 × 1/3 = $4,000 of the withdrawal is earnings and $8,000 is a tax-free return of contributions. The money was not used for qualified expenses, so the $4,000 is ordinary income to the parent. The withdrawal does not exceed Avery's $12,000 tax-free scholarship, so no additional tax is due.\n\n**$4,000; $400.** This gets the income right but charges 10% on it: $4,000 × 10% = $400. The additional tax is waived to the extent of tax-free scholarships, and the whole withdrawal is within the $12,000 scholarship.\n\n**$12,000; $0.** This taxes the whole withdrawal. The $8,000 that comes from contributions is a tax-free return of after-tax money; only the earnings portion is taxable.",
+      "followups": [
+        "What if the parent withdrew $15,000 instead?",
+        "Could the parent change the beneficiary instead of withdrawing?",
+        "Why are 529 contributions returned tax-free?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00191.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a nonqualified 529 distribution is taxed, and the scholarship exception to the 10% additional tax.\n\nIn plain English, a 529 account holds two kinds of money: after-tax contributions and untaxed earnings. Spent on qualified education expenses, all of it comes out tax-free. Spent on anything else, the contributions still come back tax-free, but the earnings are taxed and usually penalized. When the student wins a tax-free scholarship, the family should not be penalized for having saved more than it needed, so the penalty, but not the income tax, is waived up to the scholarship.\n\nThe rules from the chapter:\n\n1. Every distribution is part contributions and part earnings, in the same proportion as the whole account.\n2. In a nonqualified distribution, the earnings portion is ordinary income plus a 10% additional tax.\n3. The additional tax is waived to the extent of tax-free scholarships, and on the beneficiary's death or disability.\n\n| Avery's account | Amount |\n|---|---:|\n| Account value | $60,000 |\n| Earnings | $20,000 |\n| Earnings share | 1/3 |\n| Withdrawal | $12,000 |\n| Earnings portion, ordinary income | $4,000 |\n| Contributions portion, tax-free | $8,000 |\n| Additional tax (withdrawal within the $12,000 scholarship) | $0 |\n\nSo the answer is $4,000; $0. See [Qualified Tuition Programs (529 Plans)](/tcp/personal-financial-planning/#qualified-tuition-programs-529-plans).",
+      "followups": [
+        "What are other uses for leftover 529 money?",
+        "Does a scholarship also reduce education credit expenses?",
+        "Which expenses count as qualified for a 529 plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00191.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the earnings share of the account.** $20,000 ÷ $60,000 = 1/3.\n2. **Split the withdrawal.** Earnings: $12,000 × 1/3 = $4,000. Contributions: $12,000 - $4,000 = $8,000.\n3. **Decide whether the withdrawal is qualified.** It was not used for qualified expenses, so the $4,000 of earnings is ordinary income; the $8,000 of contributions comes back tax-free.\n4. **Find the additional tax before exceptions.** $4,000 × 10% = $400.\n5. **Apply the scholarship exception.** The additional tax is waived to the extent of tax-free scholarships. The $12,000 withdrawal does not exceed Avery's $12,000 scholarship, so all $400 is waived.\n\nAnswer: $4,000; $0.\n\nExam tip: the 529 scholarship exception works like the education exception for a traditional IRA. It waives the additional tax only; the income tax stays.",
+      "followups": [
+        "What if the scholarship had been only $6,000?",
+        "What share of the account is earnings afterward?",
+        "Why is only the earnings portion taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00191.mcq-explain-choices": 1,
+    "MCQ-TCP-00191.mcq-concept": 1,
+    "MCQ-TCP-00191.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01200",
+  "hash": "d524643cebbe",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01200.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a design deficiency for PI1.2.\" A sequence check reveals a gap only when a later file arrives, so without a schedule of expected files, nothing catches a sender that stops sending.\n\n**As an operating deviation in the sequence check.** An operating deviation is an instance in which a control did not work as designed. The sequence check did work as designed: when the customer's next file arrived, its number revealed the gap and the job held it. The failure lies in what the check was built to do, not in how it ran.\n\n**As neither, since the check found the gap once files resumed.** Finding the gap is not enough; finding it in time is the point. Panda commits to posting orders by 7:00 a.m. the next day, and the gap surfaced 6 days late. A control that would miss the deadline even when performed perfectly is not suitably designed.\n\n**As neither, since both conditions passed their tests.** Testing one gap and one duplicate, with effective general IT controls, is the right way to test an automated sequence check, and the clean results support its operation. But tests of the control that exists cannot reveal a control that is missing, the same lesson as the clean sample of rejected files in Case 1.\n\n**As a design deficiency for PI1.2.** This is the answer. The sequence check has one blind spot: a sender whose files stop arriving. Panda has no schedule of expected files and no alert when a file has not arrived by its deadline, and no other control addresses the risk, so its controls would miss this failure even if performed perfectly.",
+      "followups": [
+        "How would an expected-file schedule have caught this sooner?",
+        "Why is a sequence check tested only once per condition?",
+        "What does a trailer comparison catch that a sequence check misses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01200.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the blind spot in a sequence check and why it makes the design, not the operation, the problem.\n\nThe idea: each sender numbers its files, and the import job compares each new file with the last one received from that sender. A gap (file 142 after file 140) means a file is missing, and a number already received means a duplicate. But the check can only notice a gap when the next file shows up. If a sender goes silent, nothing ever arrives to reveal the gap.\n\nThe rule: a control is suitably designed only if, performed exactly as described, it would provide reasonable assurance that the commitment is achieved in time. That is why a sequence check is usually paired with a schedule of expected files and an alert when a file has not arrived by its deadline. A control that is missing, or that cannot act in time, is a design deficiency.\n\nApplied to Panda: one customer changed its transfer address, and its files stopped for 6 days. The sequence check worked as designed and revealed the gap when the next file came, but Panda's commitment is next-morning posting. With no expected-file schedule and no other control, nothing could have caught the silence in time, so the matter is a design deficiency for PI1.2. The sequence check's own test result still reads \"No exceptions noted.\"\n\nSee [Sequence Checks for Missing and Duplicate Files](/isc/soc-engagements/soc-2-control-cases#sequence-checks-for-missing-and-duplicate-files).",
+      "followups": [
+        "What happens to a file that arrives after a gap?",
+        "How does the sequence check handle a duplicate file?",
+        "Is a missing-file alert tested like other automated controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01200.mcq-explain-choices": 1,
+    "MCQ-ISC-01200.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01293",
+  "hash": "06614e45d7a7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01293.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,800. Deferred tax expense is the change in deferred tax liabilities less the change in deferred tax assets, and in Bear's first year both start at zero. The key step is classifying each difference by what it will do when it reverses.\n\n**$16,800.** This is the answer. The excess tax depreciation and the installment gross profit will increase future taxable income: $140,000 × 21% = $29,400 of deferred tax liability. The warranty liability and the rent collected in advance will decrease it: $60,000 × 21% = $12,600 of deferred tax asset. $29,400 - $12,600 = $16,800.\n\n**$25,200.** This treats the rent collected in advance as a future taxable amount, giving a liability of $160,000 × 21% = $33,600 and an asset of only $40,000 × 21% = $8,400. The rent was taxed when received, so when Bear earns it, it will be book income that is not taxed again. That is a future deductible amount.\n\n**$29,400.** This counts the deferred tax liability and stops. The $12,600 deferred tax asset also arose in Year 1, and an increase in a deferred tax asset reduces deferred tax expense.\n\n**$42,000.** This treats all four differences as future taxable amounts: $200,000 × 21%. The warranty costs will be deducted when paid and the rent has already been taxed, so both reduce future taxable income.\n\n| Difference | When it reverses | Creates |\n|---|---|---|\n| Excess tax depreciation | Increases taxable income | Liability |\n| Installment gross profit | Increases taxable income | Liability |\n| Warranty liability | Decreases taxable income | Asset |\n| Rent collected in advance | Decreases taxable income | Asset |\n\nThe $600,000 of taxable income gives current tax, which the question does not ask about.",
+      "followups": [
+        "What is Bear's total income tax expense for Year 1?",
+        "Why is unearned rent a deferred tax asset?",
+        "How would a valuation allowance change this answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01293.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how temporary differences are classified. A temporary difference is a gap between the book basis and the tax basis of an asset or liability that will reverse in later years. What matters is its effect on taxable income when it reverses.\n\nThe rule: a difference that will increase future taxable income is a future taxable amount and creates a deferred tax liability. A difference that will decrease future taxable income is a future deductible amount and creates a deferred tax asset. Deferred tax expense is the increase in the liabilities less the increase in the assets.\n\nApplied to Bear's four items:\n\n- Excess tax depreciation: Bear deducted more now, so it will deduct less later, raising future taxable income. Liability.\n- Installment gross profit: in book income now, taxed as the cash is collected. Liability.\n- Warranty liability: expensed now, deducted when paid. Asset.\n- Rent collected in advance: taxed now, book income later when earned, and not taxed again. Asset.\n\nThe liability is $140,000 × 21% = $29,400, the asset is $60,000 × 21% = $12,600, and in Bear's first year each balance is the year's change, so deferred tax expense is $16,800.\n\nThe table in [Temporary Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#temporary-differences) lists these and other common items with what each creates.",
+      "followups": [
+        "How do inventory costs capitalized for tax create a deferred tax asset?",
+        "When does the installment sale liability reverse?",
+        "Are deferred tax assets and liabilities netted on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01293.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each difference.** Depreciation and installment profit will add to future taxable income (taxable). Warranty and unearned rent will reduce it (deductible).\n2. **Total the taxable differences.** $90,000 + $50,000 = $140,000.\n3. **Measure the liability.** $140,000 × 21% = $29,400.\n4. **Total the deductible differences.** $40,000 + $20,000 = $60,000.\n5. **Measure the asset.** $60,000 × 21% = $12,600.\n6. **Take the changes.** Both balances started at zero in Bear's first year, so the changes equal the balances.\n7. **Compute deferred tax expense.** $29,400 - $12,600 = $16,800.\n\nDeferred income tax expense is $16,800. On the exam, mark each difference taxable or deductible before you multiply anything.",
+      "followups": [
+        "What is Bear's current tax expense for Year 1?",
+        "How would the computation change in Year 2?",
+        "What journal entry records Bear's Year 1 income taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01293.mcq-explain-choices": 1,
+    "MCQ-FAR-01293.mcq-concept": 1,
+    "MCQ-FAR-01293.mcq-steps": 1
+  }
+}

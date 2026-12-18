@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00490",
+  "hash": "ea3ed39a3ce9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00490.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. Ava's AGI is $80,000 after three adjustments, so the 7.5% floor is $6,000, and $9,000 - $6,000 = $3,000 is deductible.\n\n**$1,000.** This subtracts 10% of AGI: $9,000 - $8,000 = $1,000. A 10%-of-AGI floor applies to personal casualty losses. The floor for medical expenses is 7.5% of AGI.\n\n**$2,775.** This applies the 7.5% floor to income before adjustments: 7.5% × $83,000 = $6,225, and $9,000 - $6,225 = $2,775. The floor uses AGI, which comes after the early withdrawal penalty, educator expense, and student loan interest adjustments.\n\n**$3,000.** This is the answer. Gross income is $80,000 + $3,000 = $83,000. The adjustments are the $150 penalty on early withdrawal of savings, $350 of educator expenses (the cap), and $2,500 of student loan interest (the maximum), $3,000 in all, so AGI is $80,000. The floor is 7.5% × $80,000 = $6,000.\n\n**$9,000.** This deducts all of the medical expenses. Only the part above 7.5% of AGI is deductible.\n\nThe other $150 of Ava's classroom spending is an itemized deduction starting in 2026, and the $500 of student loan interest above the $2,500 cap is not deductible; neither changes the medical computation.",
+      "followups": [
+        "Would these adjustments still count if Ava didn't itemize?",
+        "How would a $2,000 IRA deduction change the answer?",
+        "What if Ava paid the medical bills from an HSA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00490.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question links adjustments to an itemized deduction through AGI. Adjustments are subtracted from gross income to reach AGI, and AGI then sets the floors on itemized deductions. Every dollar of adjustments lowers the medical floor by 7.5 cents, so the adjustments matter even to a question about medical expenses.\n\n| Step | Amount |\n|---|---:|\n| Wages | $80,000 |\n| CD interest | 3,000 |\n| Gross income | $83,000 |\n| Less: penalty on early withdrawal of savings | (150) |\n| Less: educator expenses, up to the $350 cap | (350) |\n| Less: student loan interest, up to $2,500 | (2,500) |\n| AGI | $80,000 |\n| Medical expenses | $9,000 |\n| Less: 7.5% × $80,000 | (6,000) |\n| Medical deduction | $3,000 |\n\nEach adjustment has its own rule. The CD's $3,000 of interest is gross income, and the $150 forfeited on cashing it early comes back as an adjustment. Ava is a K-12 teacher who works at least 900 hours, so she is an eligible educator, and the cap holds her adjustment to $350. Student loan interest is capped at $2,500, a fixed statutory amount, and her MAGI is below the phase-out range. The medical floor is then applied to the AGI those adjustments produce. See [Medical and Dental Expenses](/reg/taxation-of-individuals/adjustments-and-deductions#medical-and-dental-expenses).",
+      "followups": [
+        "Which other floors depend on AGI?",
+        "What if Ava were married filing separately?",
+        "Does the educator cap apply per spouse on a joint return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00490.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute gross income.** $80,000 of wages + $3,000 of CD interest = $83,000.\n2. **Subtract the early withdrawal penalty.** $150, the interest forfeited.\n3. **Subtract educator expenses.** Ava is an eligible educator; her $500 is limited to the $350 cap.\n4. **Subtract student loan interest.** She paid $3,000, limited to $2,500, and her MAGI is below the phase-out range.\n5. **Compute AGI.** $83,000 - $150 - $350 - $2,500 = $80,000.\n6. **Compute the medical floor.** 7.5% × $80,000 = $6,000.\n7. **Subtract the floor.** $9,000 - $6,000 = $3,000.\n\nThe answer is $3,000. On the exam, a medical question with adjustments in the stem is an AGI question first: finish AGI before touching the floor.",
+      "followups": [
+        "What if Ava's medical expenses were $5,000?",
+        "How much of Ava's classroom spending can she itemize?",
+        "What if Ava's AGI had been $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00490.mcq-explain-choices": 1,
+    "MCQ-REG-00490.mcq-concept": 1,
+    "MCQ-REG-00490.mcq-steps": 1
+  }
+}

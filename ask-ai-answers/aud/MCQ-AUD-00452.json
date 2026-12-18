@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00452",
+  "hash": "3d4ef56ee86b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00452.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Investigate further, such as confirming the terms with the lessor.\" The auditor is not required to authenticate documents, but when conditions suggest a document may not be authentic, or that its terms were modified without disclosure, the auditor must investigate further.\n\n**Accept the page, since auditors are not required to authenticate documents.** The first half is true: the auditor is not expected to be an expert in authenticating documents. But that relief does not cover warning signs. A page in a different font, showing a monthly payment lower than Polar's own payment records, is exactly the kind of condition that triggers further investigation.\n\n**Rely on management's written representation that the lease is genuine.** Management provided the document in question, so its word that the document is genuine adds nothing independent. A representation cannot resolve doubts about evidence management itself supplied.\n\n**Investigate further, such as confirming the terms with the lessor.** This is the answer. The lessor is the other party to the lease, independent of Polar, and its reply comes directly to the auditor. That answers the question of what the real payment is with more reliable evidence than anything Polar can provide.\n\n**Withdraw from the engagement, since the document may be forged.** Withdrawal is premature. The auditor does not yet know whether the page was altered or simply retyped in error, and investigating is how it finds out. Only then can it judge what the finding means for the audit.\n\nThe controller's explanation that the page was retyped from an earlier draft is inquiry. It may be true, but it does not explain why the payment differs from the records, so it needs corroboration rather than acceptance.",
+      "followups": [
+        "Why does the lessor's reply count as more reliable?",
+        "What if the lessor confirms the lower payment?",
+        "Why does a lower lease payment matter for lease liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00452.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the auditor's responsibility for the **authenticity** of documents, one of the attributes of reliable evidence.\n\nThe plain idea: auditors are not forensic document examiners, so they are not asked to prove every document genuine. But they are expected to notice when something looks wrong, and to act on it. The rule has two parts:\n\n- The auditor is **not expected to be an expert** in authenticating documents and is **not required** to authenticate them.\n- If conditions suggest a document **may not be authentic**, or that its terms were **modified without disclosure**, the auditor must **investigate further**.\n\nAt Polar, two conditions point to a problem: one page of the warehouse lease is in a different font, and the monthly payment on that page is lower than the amount in Polar's payment records. A lower payment would understate the lease liability, so the discrepancy bears directly on the account being audited. The controller's explanation is inquiry of the person who supplied the document, which is the least independent evidence available.\n\nThe natural next step is to confirm the terms with the lessor. A confirmation comes from a party outside Polar that knows the real terms, and it reaches the auditor directly, so management has no chance to alter it. Accepting the page, relying on a representation, or withdrawing all skip that step.\n\nSo the auditor investigates further. See [Appropriateness: Relevance and Reliability](/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability).",
+      "followups": [
+        "What are the four reliability attributes in SAS 142?",
+        "Is a scanned copy of a lease less reliable than the original?",
+        "Why isn't the controller's explanation enough on its own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00452.mcq-explain-choices": 1,
+    "MCQ-AUD-00452.mcq-concept": 1,
+    "MCQ-AUD-00452.mcq-remember": 1
+  }
+}

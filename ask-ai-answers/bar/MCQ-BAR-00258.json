@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00258",
+  "hash": "f13ca63fcc5d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00258.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is recall. Missing a customer who later defaults costs Cub about $40,000, while reviewing a flagged customer who would have paid costs about $300, so the model that catches the most defaulters is worth the most.\n\n**Recall.** This is the answer. Recall is the share of actual defaulters the model catches. Each miss costs more than a hundred times as much as a false alarm ($40,000 against $300), so Cub should favor the model that misses the fewest defaulters and accept the extra reviews.\n\n**Accuracy.** With only 5% of customers defaulting, a model that flags no one is 95% accurate and catches no defaulters. Accuracy flatters a model when the event it predicts is rare.\n\n**Adjusted R Square.** Adjusted R Square judges regression models, which predict a number. A default model predicts a category, so it is judged by accuracy, precision, and recall.\n\n**Precision.** Precision is the share of flagged customers who actually default. It matters most when acting on a flag is costly, but here a false alarm costs only $300, so some loss of precision is a cheap price for catching more defaulters.",
+      "followups": [
+        "How would Cub raise its model's recall?",
+        "What does a model with high recall give up?",
+        "How would Cub compare the models by total cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00258.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to choose the measure that matters for a classification model, given what each kind of error costs.\n\nThe idea: a classification model can go wrong in two ways. A **false positive** flags a customer who would have paid, and costs Cub a $300 review. A **false negative** misses a customer who defaults, and costs about $40,000. Each measure is tied to one of these errors:\n\n| Measure | Share of... | Lowered by |\n|---|---|---|\n| Precision | Flagged customers who default | False positives |\n| Recall | Defaulting customers who are flagged | False negatives |\n| Accuracy | All predictions that are right | Both, but a rare event hides the misses |\n\nThe rule: weigh most heavily the measure tied to the costlier error. Here a miss costs more than a hundred times a false alarm, so recall matters most. Precision and recall trade off: flagging more customers catches more defaulters but adds false alarms, and Cub should accept the extra $300 reviews.\n\nAccuracy is a poor guide because only 5% of customers default, so a model that flags nobody is 95% accurate. And adjusted R Square belongs to regression, which predicts numbers, not categories. The answer is recall. See [Classification Models](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#classification-models).",
+      "followups": [
+        "What happens to precision as Cub raises recall?",
+        "When would precision be the better measure?",
+        "How does the chapter's total cost formula settle the choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00258.mcq-explain-choices": 1,
+    "MCQ-BAR-00258.mcq-concept": 1,
+    "MCQ-BAR-00258.mcq-remember": 1
+  }
+}

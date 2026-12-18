@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01195",
+  "hash": "6e7cfde257f3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01195.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $620,000. A remediation liability includes the incremental direct costs of the cleanup and the compensation of employees who will spend a significant amount of time directly on it, but not allocated overhead.\n\n**$550,000.** This leaves out the $70,000 for the two employees who will work full time on the cleanup. The compensation of employees expected to spend a significant amount of time directly on the remediation is part of the estimate, even though they are Panda's own staff rather than outsiders.\n\n**$560,000.** This leaves out the $60,000 of post-remediation monitoring. Monitoring that the cleanup plan requires is part of the remediation effort, even though it happens after the soil and water are cleaned.\n\n**$620,000.** Contractors ($400,000), consultants ($90,000), and required monitoring ($60,000) are incremental direct costs, and the dedicated employees ($70,000) are included too: $400,000 + $90,000 + $60,000 + $70,000 = $620,000. The payment schedule is not fixed, so the liability is not discounted.\n\n**$645,000.** This adds the $25,000 of allocated headquarters overhead. Overhead would be incurred whether or not Panda cleaned up the site, so it is not an incremental direct cost of the remediation.\n\n| Cost | Included? |\n|---|---|\n| Contractors and consultants | Yes, incremental direct |\n| Required monitoring | Yes, incremental direct |\n| Employees working directly on it | Yes |\n| Allocated overhead | No |",
+      "followups": [
+        "What if Panda shared the site with other responsible parties?",
+        "When would Panda discount the remediation liability?",
+        "How does a remediation liability differ from an asset retirement obligation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01195.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into an environmental remediation liability. ASC 410-30 applies the loss contingency rules to cleanups of contaminated sites, with a few refinements for measurement.\n\nThe idea: the liability should capture what the cleanup will cost Panda because of the cleanup, including its own people's time, but not costs Panda would bear anyway.\n\nThe rule: the estimate includes\n\n- the **incremental direct costs** of the remediation: outside engineers and consultants, contractors, government oversight, and the post-remediation monitoring the plan requires, and\n- the **compensation of employees** expected to spend a significant amount of time directly on the remediation.\n\nThe accrual is not discounted unless the amount and timing of the payments are fixed or reliably determinable, and any probable recovery from an insurer or another party is a separate asset.\n\nApplied to Panda: being named the potentially responsible party for its own site makes the loss probable, and its cost estimates are reasonable. The contractors, consultants, and required monitoring ($550,000 together) are incremental direct costs, and the two full-time employees ($70,000) qualify too. Allocated headquarters overhead ($25,000) is not incremental, so it is left out. Because the payment schedule is not fixed, the $620,000 is not discounted.\n\nThe chapter covers these measurement points in [Environmental Remediation Liabilities](/far/liabilities/contingencies-and-commitments#environmental-remediation-liabilities).",
+      "followups": [
+        "Is a remediation cost ever capitalized?",
+        "How are an insolvent party's costs shared?",
+        "What if the payment schedule were fixed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01195.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm recognition.** Panda is the named responsible party for its own site, so the loss is probable and estimable.\n2. **Add the incremental direct costs.** Contractors $400,000 + consultants $90,000 + required monitoring $60,000 = $550,000.\n3. **Add dedicated employee compensation.** Two employees working full time on the cleanup: $550,000 + $70,000 = $620,000.\n4. **Exclude allocated overhead.** The $25,000 would be incurred anyway, so it is not incremental.\n5. **Check discounting.** The schedule is not fixed, so the liability is not discounted.\n\nThe answer is $620,000. On the exam, run each listed cost through one question: would Panda incur it if there were no cleanup? If yes, leave it out.",
+      "followups": [
+        "Would government oversight fees be included too?",
+        "What if an insurer agreed to pay part of the cleanup?",
+        "How would Panda record the $620,000 accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01195.mcq-explain-choices": 1,
+    "MCQ-FAR-01195.mcq-concept": 1,
+    "MCQ-FAR-01195.mcq-steps": 1
+  }
+}

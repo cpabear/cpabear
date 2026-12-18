@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00574",
+  "hash": "5f7c351eb019",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00574.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. Items with an alternative future use are capitalized, and only their depreciation or amortization is R&D expense; items with no other use are expensed in full, and supplies are expensed as they are used.\n\n**$240,000.** This depreciates the testing rig over its 4-year physical life: $160,000 ÷ 4 = $40,000, so $90,000 + $60,000 + $40,000 + $50,000 = $240,000. The rig was built for one project and has no other use, so its whole $160,000 is R&D expense when acquired, however long it will last.\n\n**$270,000.** This leaves out the building: $60,000 + $160,000 + $50,000 = $270,000. A laboratory used for all of Kodiak's research projects has an alternative future use, so it is capitalized, but its depreciation for the year, $1,800,000 ÷ 20 = $90,000, is still R&D expense.\n\n**$360,000.** This is the answer. License amortization is $300,000 ÷ 5 = $60,000, so building depreciation $90,000 + license amortization $60,000 + the testing rig's full $160,000 + supplies used $50,000 = $360,000.\n\n**$600,000.** This expenses the license in full: $90,000 + $300,000 + $160,000 + $50,000 = $600,000. A license used in several current and future research projects has an alternative future use, so it is capitalized, and only its $60,000 of amortization is R&D expense.\n\nThe $30,000 of supplies still on hand stays an asset until a future project uses it.",
+      "followups": [
+        "Where does the building appear on Kodiak's balance sheet?",
+        "What if the testing rig could be reused on later projects?",
+        "How would the supplies on hand be expensed in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00574.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the alternative future use test, the most heavily tested idea in ASC 730.\n\nThe idea: R&D spending is expensed because its benefit is uncertain. But an item that can serve other research projects or regular operations has a benefit beyond the current project, so it is treated like any other long-lived asset. An item that can serve only one project shares that project's uncertainty, so it is expensed at once.\n\nThe rule: an item acquired for R&D with an alternative future use is capitalized, and the depreciation or amortization for the period is R&D expense. An item with no alternative future use is R&D expense in full when acquired, even if it will physically last for years. The same test applies to materials and supplies, which are expensed as they are consumed, and to intangibles bought from others, such as a license.\n\n| Item | Alternative future use? | Year 1 R&D expense |\n|---|---|--:|\n| Laboratory building, all projects | Yes | $1,800,000 ÷ 20 = $90,000 |\n| License, several projects | Yes | $300,000 ÷ 5 = $60,000 |\n| Testing rig, one project | No | $160,000 |\n| Supplies | Used portion only | $50,000 |\n| Total | | $360,000 |\n\nThe building and the license stay on Kodiak's balance sheet, net of a year's depreciation and amortization, and so do the $30,000 of supplies on hand. See [Materials, Equipment, Facilities, and Purchased Intangibles](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#materials-equipment-facilities-and-purchased-intangibles).",
+      "followups": [
+        "Does the license's amortization count as R&D expense or amortization expense?",
+        "What if the building were used only for this one project?",
+        "Does a long physical life ever justify capitalizing single-use equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00574.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item by the alternative future use test.** The building serves all research projects and the license serves several, so both have an alternative future use. The testing rig serves one project only, so it has none. Supplies are expensed as used.\n2. **Building depreciation.** $1,800,000 ÷ 20 = $90,000.\n3. **License amortization.** $300,000 ÷ 5 = $60,000.\n4. **Testing rig.** No alternative future use, so the full $160,000 is expensed now. Ignore its 4-year physical life.\n5. **Supplies.** Only the $50,000 used in Year 1. The other $80,000 - $50,000 = $30,000 stays an asset.\n6. **Add.** $90,000 + $60,000 + $160,000 + $50,000 = $360,000.\n\nThe answer is $360,000.\n\nOn the exam, when an item lists a useful life, decide first whether it has another use. A life given for a single-use item is there to tempt you into depreciating it.",
+      "followups": [
+        "What journal entry records the testing rig's cost?",
+        "What if Kodiak used only $20,000 of the supplies?",
+        "What is the license's carrying amount at the end of Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00574.mcq-explain-choices": 1,
+    "MCQ-BAR-00574.mcq-concept": 1,
+    "MCQ-BAR-00574.mcq-steps": 1
+  }
+}

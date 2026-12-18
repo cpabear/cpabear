@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00162",
+  "hash": "070b666e2fa5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00162.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39,600 favorable. The sales mix variance applies the change in each product's share of sales to the total units actually sold, priced at budgeted contribution margin.\n\n**$18,000 favorable.** This is the sales quantity variance: 1,000 more tents than budgeted (11,000 - 10,000) × the budgeted average contribution margin of $18 (75% × $12 + 25% × $36). It holds the budgeted mix, so it measures the change in total units, not the change in mix.\n\n**$36,000 favorable.** This applies the change in mix percentages to the 10,000 budgeted tents: (60% - 75%) × 10,000 × $12 = $18,000 U, and (40% - 25%) × 10,000 × $36 = $54,000 F. The mix variance uses the 11,000 tents actually sold, which is what lets mix and quantity add up to the volume variance.\n\n**$39,600 favorable.** This is the answer. The actual mix was 6,600 ÷ 11,000 = 60% Basic and 4,400 ÷ 11,000 = 40% Pro, against a budgeted 75% and 25%. Basic: (60% - 75%) × 11,000 × $12 = $19,800 U. Pro: (40% - 25%) × 11,000 × $36 = $59,400 F. Net, $39,600 F.\n\n**$57,600 favorable.** This is the whole sales volume variance: (6,600 - 7,500) × $12 + (4,400 - 2,500) × $36 = $10,800 U + $68,400 F. It includes the $18,000 quantity variance as well as the mix variance.\n\nThe budgeted prices of $30 and $80 are there to distract. The variance is measured in contribution margin, so prices are not needed.",
+      "followups": [
+        "Why apply the mix change to actual units, not budgeted?",
+        "How do I find the budgeted average contribution margin?",
+        "What would the mix variance be in revenue terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00162.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the sales mix variance, the part of the sales volume variance that comes from selling a different proportion of products than planned.\n\nTwo companies can sell the same number of units and earn very different margins, depending on which products those units are. When sales shift toward the product with the higher contribution margin per unit, profit rises even if total units do not. So for a company with several products, the sales volume variance splits into:\n\n- **Sales mix variance** = (Actual mix % - Budgeted mix %) × Total actual units × Budgeted CM per unit\n- **Sales quantity variance** = (Total actual units - Total budgeted units) × Budgeted mix % × Budgeted CM per unit\n\n| Tent | Budgeted mix | Actual mix | Budgeted CM | Mix variance |\n|---|---:|---:|---:|---:|\n| Basic | 75% | 60% | $12 | $19,800 U |\n| Pro | 25% | 40% | $36 | $59,400 F |\n| Total | 100% | 100% | | $39,600 F |\n\nEach line is the change in share × 11,000 tents × budgeted CM. Kodiak's sales moved 15 points toward the Pro tent, which earns three times the Basic's margin, so the shift is favorable. With the $18,000 quantity variance (1,000 extra tents at the $18 budgeted average), it makes up the $57,600 favorable volume variance.\n\nA favorable mix means a shift toward higher margins, not higher prices, which is why the variance uses budgeted CM. See [Worked Example: Bear Co. Multi-Product Sales](/bar/business-analysis-historical/mix-yield-and-sales-variances#worked-example-bear-co-multi-product-sales).",
+      "followups": [
+        "Can the mix variance be favorable while total units fall?",
+        "What does the quantity variance shortcut look like here?",
+        "Who should answer for a sales mix variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00162.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the units.** Budget 7,500 + 2,500 = 10,000; actual 6,600 + 4,400 = 11,000.\n2. **Find the mix percentages.** Budgeted: 7,500 ÷ 10,000 = 75% Basic and 25% Pro. Actual: 6,600 ÷ 11,000 = 60% Basic and 4,400 ÷ 11,000 = 40% Pro.\n3. **Compute the mix variance for Basic.** (60% - 75%) × 11,000 × $12 = -$19,800, unfavorable.\n4. **Compute it for Pro.** (40% - 25%) × 11,000 × $36 = $59,400, favorable.\n5. **Add them.** $59,400 - $19,800 = $39,600 favorable.\n\nThe answer is $39,600 favorable.\n\nOn the exam, check it against the volume variance: (6,600 - 7,500) × $12 + (4,400 - 2,500) × $36 = $57,600 F. Less the quantity variance, 1,000 × $18 = $18,000 F, that leaves $39,600 F for mix.",
+      "followups": [
+        "What is Kodiak's sales quantity variance?",
+        "Why are the budgeted prices not needed here?",
+        "What if the actual mix had matched the budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00162.mcq-explain-choices": 1,
+    "MCQ-BAR-00162.mcq-concept": 1,
+    "MCQ-BAR-00162.mcq-steps": 1
+  }
+}

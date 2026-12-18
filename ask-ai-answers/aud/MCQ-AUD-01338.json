@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01338",
+  "hash": "8ed0291b2bf9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01338.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to inform management and those charged with governance of its reasons. Once a firm decides to withdraw because of information found after acceptance, its policies under SQMS 1 have it tell management and those charged with governance of the decision and the reasons, and consider whether it must report the withdrawal to a regulator.\n\n**An adverse opinion.** An opinion comes from completing an audit, and the firm is withdrawing, so it issues no report at all. An adverse opinion is for misstatements that are material and pervasive, and nothing in the facts shows a misstatement. The mistake is treating a problem with the client's integrity as a problem with its financial statements.\n\n**Notify the lenders.** Kodiak's lenders are outside parties, and the firm owes Kodiak confidentiality. The firm's communication goes to management and those charged with governance, and to outside parties only where a professional, legal, or regulatory requirement calls for it. The firm found no such requirement.\n\n**Inform management and those charged with governance.** This is what the firm's policies call for once it decides to withdraw: tell them of the decision and the reasons for it.\n\n**Report to the state board of accountancy.** The firm considers whether it must report the withdrawal to a regulator, but a report is not automatic. After consultation, the firm concluded that no requirement obliges it to report, so this step does not apply.\n\nThe order of events matters too: the engagement partner told the firm promptly, as AU-C 220 requires, and the firm, not the partner alone, made the decision after consultation.",
+      "followups": [
+        "What must the engagement partner do first in this situation?",
+        "What if a law required the firm to continue?",
+        "Whom might the firm consult before deciding to withdraw?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01338.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when an engagement team learns, after acceptance, something that would have led the firm to decline the engagement.\n\n**The idea.** Acceptance decisions are made with the information available at the time. When new information comes to light, such as an owner under investigation for fraud that the client did not disclose, the firm has to revisit the decision, and the standards set out who acts and how.\n\n**The rule.** Under AU-C 220, if the engagement team becomes aware of information that may have caused the firm to decline the engagement had it known before accepting or continuing, the engagement partner communicates that information promptly to the firm. SQMS 1 requires the firm to have policies for this situation. They may call for consultation within the firm or with legal counsel, considering whether a professional, legal, or regulatory requirement obliges the firm to continue, and discussing the possible action with management and those charged with governance. If the firm decides to withdraw, it informs management and those charged with governance of the decision and the reasons, and considers whether it must report the withdrawal to a regulator.\n\n**Applied here.** The engagement partner told the firm promptly. After consultation, the firm found nothing requiring it to continue or to report, and it decided to withdraw. What remains is to inform Kodiak's management and those charged with governance of the decision and why. The lenders are not told, and no opinion is issued.\n\nSee [Information Found After Acceptance](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#information-found-after-acceptance).",
+      "followups": [
+        "Which component covers client acceptance and continuance?",
+        "Can the engagement partner decide to withdraw alone?",
+        "What kinds of information might start this process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01338.mcq-explain-choices": 1,
+    "MCQ-AUD-01338.mcq-concept": 1
+  }
+}

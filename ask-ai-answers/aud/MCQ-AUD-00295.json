@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00295",
+  "hash": "dbd2c784d422",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00295.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Panda's management, led by the CEO. Management designs, implements, and maintains internal control, and in an audit it acknowledges that responsibility as part of the terms of the engagement.\n\n**Panda's management, led by the CEO.** This is the answer. Management runs the business, so it builds the controls, puts them in place, and keeps them working. The board oversees what management does.\n\n**The audit committee of Panda's board.** The board, often through its audit committee, oversees internal control (Principle 2). Oversight means watching and challenging management's work, not designing and running the system.\n\n**The CPA firm that audits Panda's statements.** The external auditor is not part of Panda's internal control. Designing or maintaining a client's controls is a management responsibility, and a firm that took it on would impair its independence.\n\n**The internal audit department.** Internal audit evaluates whether controls are present and functioning and recommends improvements, which is part of monitoring. It reviews the system; management owns it.\n\nEvery party in the stem has a role in internal control. The question asks only whose role is designing, implementing, and maintaining it.",
+      "followups": [
+        "How does management acknowledge this responsibility in an audit?",
+        "What does the board's oversight of internal control involve?",
+        "Why would designing controls impair the auditor's independence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00295.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how COSO divides responsibility for internal control among the people in and around an entity.\n\nInternal control is a process effected by the board, management, and other personnel, so responsibility is shared, but each group has a different job:\n\n- **Management**, led by the CEO, designs, implements, and maintains internal control. In an audit, management acknowledges that responsibility as part of the terms of the engagement.\n- **The board of directors**, often through its audit committee, oversees internal control (Principle 2) but does not run it.\n- **Internal auditors** evaluate whether controls are present and functioning and recommend improvements, as part of monitoring.\n- **Other personnel** perform controls as part of their daily work, so internal control is, in some measure, everyone's job.\n\nParties outside the entity, including the external auditor and regulators, may supply useful information but are not part of the system and are not responsible for it.\n\nPanda Records has all of these players: a board with an audit committee, an internal audit department, and an outside CPA firm. The question's verbs, designing, implementing, and maintaining, describe ownership of the system, and ownership belongs to management. The audit committee oversees, internal audit evaluates, and the CPA firm is outside the system altogether. So the answer is Panda's management, led by the CEO. See [Who Is Responsible for Internal Control](/aud/internal-control/coso-framework#who-is-responsible-for-internal-control).",
+      "followups": [
+        "Which COSO principle covers the board's oversight?",
+        "Is internal audit part of the monitoring component?",
+        "What internal control duties do other employees have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00295.mcq-explain-choices": 1,
+    "MCQ-AUD-00295.mcq-concept": 1,
+    "MCQ-AUD-00295.mcq-remember": 1
+  }
+}

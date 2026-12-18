@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00652",
+  "hash": "c4ad03bd070c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00652.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000, the expense for the incentive stock options. Bear adds back all $90,000 of stock option expense on its 2026 Schedule M-1, but only the part that will never be deductible is permanent.\n\n**$0.** This treats all of the expense as temporary, as if every option eventually produced a deduction. An incentive stock option gives the corporation no deduction when the employee meets the holding periods, and Bear expects its employees to meet them. Nothing will ever offset that $40,000.\n\n**$40,000.** This is the answer. The incentive stock options will never be deductible, so their book expense is added back and never reverses.\n\n**$50,000.** This swaps the two kinds of options. Nonqualified options do produce a deduction: in the year the employees exercise them, Bear deducts the spread the employees report as wages. Their $50,000 of book expense is added back now and reverses at exercise, so it is temporary.\n\n**$90,000.** This treats all of the expense as permanent because all of it is added back this year. Being added back and being permanent are different questions. The $50,000 for nonqualified options is added back in 2026 but will reverse when they are exercised.\n\nThe fact that no options were exercised in 2026 matters only for the nonqualified options: there is no deduction to subtract yet.",
+      "followups": [
+        "What happens if an employee sells the shares early?",
+        "How is the spread on a nonqualified option measured?",
+        "Does the $40,000 create any deferred tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00652.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how stock-based pay splits into the two kinds of book-tax difference.\n\nOn the books, a corporation expenses the grant-date fair value of employee stock options over the period they vest, whatever kind of option it grants. For tax, the kind of option decides everything:\n\n| | Incentive stock option | Nonqualified stock option |\n|---|---|---|\n| Book expense | Grant-date fair value over vesting | Grant-date fair value over vesting |\n| Corporation's tax deduction | None, if the employee meets the holding periods | The spread, in the year the employee exercises |\n| Kind of difference | Permanent | Temporary |\n\nNeither kind of book expense is deductible as such, so all of it is added back on Schedule M-1 while the options vest. The incentive stock option's add-back is permanent because no deduction ever follows (unless the employee makes a disqualifying disposition, when the corporation deducts the ordinary income the employee recognizes). The nonqualified option's add-back is temporary because the deduction at exercise reverses it.\n\nBear's $40,000 for incentive stock options is therefore permanent, and its $50,000 for nonqualified options is temporary. See [Stock Options](/reg/taxation-of-entities/book-tax-differences#stock-options).",
+      "followups": [
+        "Does the nonqualified option deduction ever equal the book expense?",
+        "What is a disqualifying disposition?",
+        "What does a permanent difference do to the effective tax rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00652.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total book expense.** $50,000 + $40,000 = $90,000. None of it is deductible as such, so all $90,000 is added back on the 2026 Schedule M-1.\n2. **Sort by kind of option.** Incentive stock options: $40,000. Nonqualified options: $50,000.\n3. **Incentive stock options.** Bear expects the employees to meet the holding periods, so Bear will never get a deduction. The $40,000 is permanent.\n4. **Nonqualified options.** Bear will deduct the spread when the employees exercise. None were exercised in 2026, so the $50,000 is a temporary difference waiting to reverse.\n5. **Answer.** The permanent difference is $40,000.\n\nOn the exam, read whether the question asks what is added back ($90,000 here) or what is permanent ($40,000). Both amounts appear among the choices.",
+      "followups": [
+        "What Schedule M-1 entry comes in the year of exercise?",
+        "What if all the options were nonqualified?",
+        "Do the nonqualified options create a deferred tax asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00652.mcq-explain-choices": 1,
+    "MCQ-REG-00652.mcq-concept": 1,
+    "MCQ-REG-00652.mcq-steps": 1
+  }
+}

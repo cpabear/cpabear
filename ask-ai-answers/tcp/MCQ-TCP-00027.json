@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00027",
+  "hash": "c1f1dfcb5728",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00027.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400. Dollars excluded through a dependent care FSA come off the credit's $6,000 expense cap, dollar for dollar, so only $2,000 of expenses is left for the credit.\n\n**$0.** This treats any use of the FSA as ruling out the credit. The exclusion only shrinks the cap: $6,000 - $4,000 = $2,000 of expenses still qualifies, and the couple paid well over that outside the FSA.\n\n**$400.** This is the answer. With two children the cap is $6,000, reduced by the $4,000 excluded to $2,000. The expenses not paid through the FSA, $9,000 - $4,000 = $5,000, are more than that, so the credit base is $2,000 and the credit is 20% × $2,000 = $400.\n\n**$1,000.** This subtracts the $4,000 from the expenses but leaves the cap at $6,000. The $5,000 of expenses left is under $6,000, so it takes 20% × $5,000 = $1,000. The exclusion reduces the cap itself, to $2,000, and the credit base can be no larger than that.\n\n**$1,200.** This ignores the FSA and takes 20% of the full cap: 20% × $6,000 = $1,200. Amounts excluded through a dependent care FSA cannot also count toward the credit, so the same dollars cannot be excluded from wages and credited too.\n\nTogether the two benefits reach $6,000 of expenses: $4,000 excluded from Pat's wages and $2,000 credited at 20%. The $300,000 of AGI matters only because it puts the couple at the 20% floor rate, which the question gives.",
+      "followups": [
+        "Would excluding the full $7,500 save them more?",
+        "When does the credit rate rise above 20%?",
+        "What if they had only one child?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00027.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a dependent care FSA and the child and dependent care credit share one pool of expenses.\n\nBoth benefits help parents pay for child care so they can work, but the law does not let the same dollars count twice. A dependent care FSA lets an employee exclude wages used for child care, up to $7,500 starting in 2026. The credit applies to qualifying expenses up to a cap of $3,000 for one dependent and $6,000 for two or more. Whatever is excluded through the FSA comes off that cap, dollar for dollar.\n\nThe credit base is the lesser of two amounts:\n\n| Test | Sam and Pat |\n|---|---:|\n| Expenses not paid through the FSA: $9,000 - $4,000 | $5,000 |\n| Cap reduced by the FSA exclusion: $6,000 - $4,000 | 2,000 |\n| Credit base, the lesser | $2,000 |\n\nAt the 20% rate, the credit is 20% × $2,000 = $400.\n\nThe planning point follows. An exclusion saves tax at the marginal rate, plus payroll tax, while the credit saves only 20 cents per dollar at this income. Excluding the full $7,500 would cost the $400 credit but exclude $3,500 more of wages, which pays off at any marginal rate above about 11% ($400 ÷ $3,500). See [Flexible Spending Accounts](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#flexible-spending-accounts).",
+      "followups": [
+        "How much would a $7,500 exclusion save at a 24% rate?",
+        "Is the $7,500 dependent care limit indexed for inflation?",
+        "What is the dependent care limit for married filing separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00027.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the expense cap.** Two or more qualifying children: $6,000.\n2. **Reduce the cap by the FSA exclusion.** $6,000 - $4,000 = $2,000.\n3. **Find the expenses not paid through the FSA.** $9,000 - $4,000 = $5,000.\n4. **Take the lesser.** The lesser of $5,000 and $2,000 is $2,000.\n5. **Apply the credit rate.** At $300,000 of AGI the couple is at the 20% floor, the rate the question gives: 20% × $2,000 = $400.\n6. **Check the total.** The FSA covers $4,000 and the credit $2,000, together the full $6,000 cap. The other $9,000 - $6,000 = $3,000 of day care gets no tax benefit.\n\nAnswer: $400.\n\nThe FSA exclusion comes off the cap, not only off the expenses. When a family spends well above the cap, as Sam and Pat do, the reduced cap is the number that binds.",
+      "followups": [
+        "What if their day care had cost only $5,000?",
+        "What if Pat had excluded only $2,000 through the FSA?",
+        "Does the FSA exclusion also save payroll tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00027.mcq-explain-choices": 1,
+    "MCQ-TCP-00027.mcq-concept": 1,
+    "MCQ-TCP-00027.mcq-steps": 1
+  }
+}

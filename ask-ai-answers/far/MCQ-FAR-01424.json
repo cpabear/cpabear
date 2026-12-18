@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01424",
+  "hash": "c9638ccdf361",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01424.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3.00. A stock dividend is treated as if it had occurred at the beginning of the earliest period presented, so prior-year EPS shown for comparison is restated for it.\n\n**$2.67.** This restates Year 1 for the stock dividend and also for the 30,000 shares issued for cash: $720,000 ÷ (240,000 + 30,000). Shares issued for cash brought in resources, so they are weighted from their issue date, October 1, Year 2. Only stock dividends and splits are applied retroactively.\n\n**$2.88.** This reduces Year 1 EPS by 20%: $3.60 × 0.80. A 20% stock dividend increases the shares by 20%, so the restated EPS is $3.60 ÷ 1.20, not $3.60 × 0.80.\n\n**$3.00.** This is the answer: $720,000 ÷ (200,000 × 1.20) = $720,000 ÷ 240,000. The 40,000 dividend shares are treated as outstanding throughout Year 1.\n\n**$3.60.** This is Year 1 EPS as originally reported. A stock dividend changes the number of shares for every period presented, so the Year 1 column in the comparative statements is restated. Without the restatement, Year 1 and Year 2 EPS would not be comparable.\n\n| Year 1 | Shares | Basic EPS |\n|---|---:|---:|\n| As originally reported | 200,000 | $3.60 |\n| Restated for the 20% stock dividend | 240,000 | $3.00 |",
+      "followups": [
+        "How would a stock split after year-end affect Year 2 EPS?",
+        "How are the October 1 shares weighted in Year 2?",
+        "Does a 2-for-1 split work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01424.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how stock dividends and stock splits affect EPS, including EPS for earlier years.\n\nThe idea: a stock dividend or split cuts the same company into more pieces. No resources come in and earnings do not change, so counting the new shares only from their issue date would make EPS drop for no economic reason. Instead, the shares are restated as if the change had always been in place, which keeps EPS comparable from year to year.\n\nThe rule: a stock dividend or split is treated as if it occurred at the beginning of the earliest period presented. The shares are retroactively adjusted for all periods presented, and prior-year EPS is restated. The same applies to a split or stock dividend after year-end but before the statements are issued. Shares issued for cash are different: they bring in resources and are weighted from their issue date.\n\nApplied to Grizzly: the 20% stock dividend in Year 2 restates Year 1's 200,000 shares to 240,000. Year 1 EPS in the comparative statements becomes $720,000 ÷ 240,000 = $3.00. The 30,000 shares issued for cash on October 1, Year 2, affect only Year 2, from October 1.\n\nSee [Stock Dividends and Stock Splits](/far/specialized-reporting/public-company-reporting#stock-dividends-and-stock-splits).",
+      "followups": [
+        "What is Grizzly's weighted average share count for Year 2?",
+        "What if the dividend came after year-end but before issuance?",
+        "How would a 3-for-2 split change Year 1 EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01424.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the share changes in Year 2.** A 20% stock dividend on July 1 and 30,000 shares issued for cash on October 1.\n2. **Decide which ones reach back to Year 1.** The stock dividend brings in no resources, so it is applied retroactively to all periods presented. The cash issue is weighted from October 1, Year 2, and does not touch Year 1.\n3. **Restate Year 1 shares.** 200,000 × 1.20 = 240,000.\n4. **Recompute Year 1 EPS.** $720,000 ÷ 240,000 = $3.00. As a check, $3.60 ÷ 1.20 = $3.00.\n\nRestated Year 1 basic EPS is $3.00. On the exam, sort every share change into two piles: stock dividends and splits reach back to the earliest period presented; issues for cash do not.",
+      "followups": [
+        "How would the October shares be weighted in Year 2?",
+        "What if the stock dividend had been 10%?",
+        "Would a split after December 31 also restate Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01424.mcq-explain-choices": 1,
+    "MCQ-FAR-01424.mcq-concept": 1,
+    "MCQ-FAR-01424.mcq-steps": 1
+  }
+}

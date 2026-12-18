@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01205",
+  "hash": "8a3016b36d95",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01205.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $170,000. A loss on a firm, noncancelable purchase commitment is recognized when the market price falls below the contract price, and the goods then go on the books at their reduced value.\n\n**$0; $170,000.** This records the components at their market value but waits until delivery to do it, putting the loss in Year 2. The price fell in Year 1 and no sales contract protects the components, so the loss belongs in Year 1.\n\n**$0; $200,000.** This treats the contract as an ordinary unexecuted commitment and then carries the components at the contract price. A firm purchase commitment whose goods have lost value is the exception to not recording commitments, and the components are worth only $170,000.\n\n**$30,000; $170,000.** This is the answer. The loss is 5,000 × ($40 - $34) = $30,000 in Year 1. At delivery, Bear pays $200,000, of which $30,000 settles the liability and $170,000 is the cost of the components.\n\n**$30,000; $200,000.** This recognizes the loss but then records the components at the full $200,000 paid. Part of that payment settles the $30,000 liability, so the components' cost is only $170,000. Carrying them at $200,000 would leave the lost value in inventory, to be expensed a second time when the components are used.\n\nThe entry at delivery:\n\n```journal\nFeb, Year 2\nDr. Inventory[a] 170,000\nDr. Liability on purchase commitment[l] 30,000\n    Cr. Cash[a] 200,000\n```",
+      "followups": [
+        "What if a firm sales contract covered 2,000 of the units?",
+        "What if the market price had risen to $44 instead?",
+        "Why is the loss measured like an inventory write-down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01205.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the one exception to not recording commitments. Normally a signed purchase contract is unexecuted and stays off the books. But when the goods under a firm, noncancelable commitment lose value before delivery, the buyer has already lost something it cannot walk away from, so the loss is recognized in the period of the decline, the same way an inventory write-down is.\n\nThe rule: when the market price of goods under a firm, noncancelable purchase commitment falls below the contract price, and firm sales contracts will not recover the cost, the buyer recognizes the expected loss and a liability in the current period. At delivery, the goods are recorded at their market value, and the payment settles the liability. A commitment priced below market produces no gain.\n\nApplied to Bear:\n\n- Year 1: 5,000 × ($40 - $34) = $30,000 of loss and liability. No sales contract protects the components.\n- February, Year 2: Bear pays $200,000. The $30,000 liability is settled, and the components are recorded at $200,000 - $30,000 = $170,000, their market value at delivery.\n\nThe 25% gross margin is a distractor: the loss depends on the contract and market prices of the components, not on what Bear earns on finished goods.\n\nSee [Losses on Firm Purchase Commitments](/far/liabilities/commitments-and-warranties#losses-on-firm-purchase-commitments).",
+      "followups": [
+        "What if the contract were cancelable without a penalty?",
+        "How do firm sales contracts protect a purchase commitment?",
+        "Why is no gain recorded when the market price rises?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01205.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that the exception applies.** The contract is firm and noncancelable, the market price of $34 is below the $40 contract price, and no sales contract protects it.\n2. **Compute the Year 1 loss.** 5,000 × ($40 - $34) = 5,000 × $6 = $30,000, recorded with a liability.\n3. **Record the delivery.** Bear pays 5,000 × $40 = $200,000. The first $30,000 settles the liability.\n4. **Compute the components' cost.** $200,000 - $30,000 = $170,000, which equals 5,000 × $34.\n5. **Set aside the noise.** The 25% gross margin does not enter the computation.\n\nThe answer is $30,000; $170,000. On the exam, check that the loss plus the inventory cost equals the cash paid: $30,000 + $170,000 = $200,000.",
+      "followups": [
+        "What journal entry records the Year 1 loss?",
+        "What if only 3,000 of the units were unprotected?",
+        "Would a $44 market price at year-end change anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01205.mcq-explain-choices": 1,
+    "MCQ-FAR-01205.mcq-concept": 1,
+    "MCQ-FAR-01205.mcq-steps": 1
+  }
+}

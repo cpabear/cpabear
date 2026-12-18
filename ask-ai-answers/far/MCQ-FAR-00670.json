@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00670",
+  "hash": "39dd964d6906",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00670.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $2,000 gain. Only the monetary items, the euro cash and the euro payable, are remeasured. The euro rose $0.04, from $1.08 to $1.12.\n\n**$2,000 gain.** This is the answer. The euro cash gains €200,000 × $0.04 = $8,000, and the payable rises by €150,000 × $0.04 = $6,000, a loss. Net: $8,000 - $6,000 = $2,000 gain.\n\n**$4,000 gain.** This also remeasures the inventory, adding €50,000 × $0.04 = $2,000. Inventory is a nonmonetary item and stays at its historical dollar cost, €50,000 × $1.08 = $54,000.\n\n**$6,000 loss.** This leaves the euro cash at its December 1 amount and counts only the payable's loss. Cash held in a foreign currency is a monetary item, remeasured at the balance sheet date like a receivable.\n\n**$14,000 gain.** This treats the payable's increase as a gain: $8,000 + $6,000. The euro strengthened, so Polar needs more dollars to pay its euro debt, a loss.\n\nThe inventory's net realizable value, well above cost, is there to rule out a write-down; it does not change the measurement.",
+      "followups": [
+        "Why is cash in a euro bank account monetary?",
+        "What if the euro had weakened to $1.05?",
+        "What if Polar paid the supplier from its euro cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00670.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which items are remeasured when a foreign currency moves. The dividing line is monetary versus nonmonetary.\n\n**Monetary items** are cash, receivables, and payables denominated in a foreign currency. Their dollar value depends on the rate, so they are remeasured at each balance sheet date, and the change is a transaction gain or loss in net income. **Nonmonetary items**, such as inventory or equipment, are recorded at the spot rate on the transaction date and stay at that historical dollar cost.\n\nEuro cash behaves like a receivable: it is a fixed number of euros, worth more dollars when the euro strengthens.\n\n| Item | Euros | Type | Effect of the euro rising $0.04 |\n|---|---:|---|---|\n| Euro cash | €200,000 | Monetary asset | $8,000 gain |\n| Inventory | €50,000 | Nonmonetary | None; stays at $54,000 |\n| Accounts payable | €150,000 | Monetary liability | $6,000 loss |\n| Net | | | $2,000 gain |\n\nThe $2,000 net gain goes in Year 2 net income. See [What Counts as a Foreign Currency Transaction](/far/special-topics-and-transactions/foreign-currency-issues#what-counts-as-a-foreign-currency-transaction).",
+      "followups": [
+        "Would equipment bought in euros be remeasured?",
+        "How would a euro receivable change the net result?",
+        "Where in the income statement does the net gain go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00670.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each item.** The euro cash and the euro payable are monetary; the inventory is nonmonetary.\n2. **Find the rate change.** $1.12 - $1.08 = $0.04 per euro.\n3. **Remeasure the cash.** €200,000 × $0.04 = $8,000. An asset worth more dollars is a gain.\n4. **Remeasure the payable.** €150,000 × $0.04 = $6,000. A liability that costs more dollars is a loss.\n5. **Leave the inventory at cost.** €50,000 × $1.08 = $54,000, with no remeasurement.\n6. **Net.** $8,000 gain - $6,000 loss = $2,000 gain.\n\nOn the exam, foreign currency cash is the item most often missed. Treat it exactly like a receivable.",
+      "followups": [
+        "What if the payable were €250,000 instead?",
+        "What entry records the gain on the euro cash?",
+        "Does the inventory ever pick up the rate change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00670.mcq-explain-choices": 1,
+    "MCQ-FAR-00670.mcq-concept": 1,
+    "MCQ-FAR-00670.mcq-steps": 1
+  }
+}

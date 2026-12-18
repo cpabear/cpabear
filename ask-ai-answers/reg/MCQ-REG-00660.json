@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00660",
+  "hash": "ece435befaea",
+  "answers": [
+    {
+      "id": "MCQ-REG-00660.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $377,000: $300,000 + $70,000 + $10,000 + $5,000 - $8,000.\n\n**$307,000.** This leaves out the federal income tax: $300,000 + $10,000 + $5,000 - $8,000. Net income per books is after the $70,000 of federal income tax expense, which is never deductible, so it is added back.\n\n**$357,000.** This subtracts the book depreciation instead of adding it back: $300,000 + $70,000 - $10,000 + $5,000 - $8,000. Bonus depreciation deducted the equipment's whole cost on the 2026 return, so 2027 tax depreciation is $0. The $10,000 of book depreciation is a book expense with no tax deduction this year, so it is added back. This is the 2026 difference reversing.\n\n**$372,000.** This leaves out the advance rent: $377,000 - $5,000. Rent is taxable when received, so the $5,000 received in December 2027 is taxable in 2027, even though the books hold it as unearned rent.\n\n**$377,000.** This is the answer. Add the federal income tax ($70,000), the book depreciation with no tax counterpart ($10,000), and the advance rent ($5,000); subtract the municipal bond interest ($8,000).\n\nThe $15,000 of state income tax is there to distract. The books and the return both deduct it, so it needs no adjustment.",
+      "followups": [
+        "What if the $300,000 were income before federal tax?",
+        "Why does the book depreciation get added back now?",
+        "Is the advance rent a permanent or temporary difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00660.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the Schedule M-1 format: start with net income per books and make every adjustment needed to reach taxable income before the NOL deduction and special deductions.\n\nTaxable income = book income + additions - subtractions. Each of Panda's items falls into one category:\n\n| Direction | Category | Panda's item |\n|---|---|---:|\n| Add | Federal income tax expense | $70,000 |\n| Add | Expense on the books not deductible this year | 10,000 of depreciation |\n| Add | Income taxable but not on the books | 5,000 of advance rent |\n| Subtract | Income on the books not taxable | 8,000 of municipal bond interest |\n\nThe depreciation is the subtle item. Bonus depreciation deducted the equipment's whole cost on the 2026 return, so in 2027 the books still record $10,000 of depreciation and the return has none left to claim. That is the 2026 temporary difference reversing, and it is an addition.\n\nState income tax belongs in no row. The books and the return both deduct it, so it is not a book-tax difference.\n\n$300,000 + $70,000 + $10,000 + $5,000 - $8,000 = $377,000. See [Schedule M-1 Format](/reg/taxation-of-entities/book-tax-differences#schedule-m-1-format).",
+      "followups": [
+        "Where would excess tax depreciation go on Schedule M-1?",
+        "Why does Schedule M-1 stop before special deductions?",
+        "Which of these items are permanent differences?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00660.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the starting point.** $300,000 is net income per books after federal income tax.\n2. **Add back federal income tax.** $300,000 + $70,000 = $370,000.\n3. **Add the book depreciation.** Tax depreciation for 2027 is $0, so the $10,000 of book depreciation has no tax counterpart: $370,000 + $10,000 = $380,000.\n4. **Add the advance rent.** Rent is taxable when received: $380,000 + $5,000 = $385,000.\n5. **Subtract the municipal bond interest.** It is tax-exempt: $385,000 - $8,000 = $377,000.\n6. **Skip the state income tax.** It is deductible on both the books and the return.\n\nOn the exam, list the items under \"add\" and \"subtract\" before you compute. Writing the depreciation in the right column first prevents the most common sign error in this question.",
+      "followups": [
+        "What if 2027 tax depreciation were $4,000?",
+        "What if the rent had been received in January 2028?",
+        "Is the federal income tax add-back a permanent difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00660.mcq-explain-choices": 1,
+    "MCQ-REG-00660.mcq-concept": 1,
+    "MCQ-REG-00660.mcq-steps": 1
+  }
+}

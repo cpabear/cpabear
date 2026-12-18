@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01047",
+  "hash": "d256ea37e542",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01047.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,073,000. Bonds are carried net of their premium or discount and debt issuance costs, the part of a lease liability due within a year is current, and deferred tax liabilities are always noncurrent.\n\n**$1,013,000.** This subtracts the premium, carrying the bonds at $800,000 - $30,000 - $12,000 = $758,000 instead of $818,000. A premium means the bonds were issued for more than face, so it adds to the carrying amount. A discount and debt issuance costs are what reduce it.\n\n**$1,058,000.** This moves the $15,000 of the deferred tax liability that reverses in Year 3 to current liabilities: $1,073,000 - $15,000. Deferred tax liabilities are always classified as noncurrent, whenever the related temporary differences reverse.\n\n**$1,073,000.** This is the answer: the bonds at $818,000 ($800,000 + $30,000 - $12,000), the noncurrent part of the lease liability, $200,000 ($240,000 - $40,000), and the full $55,000 deferred tax liability.\n\n**$1,113,000.** This keeps the whole $240,000 operating lease liability in noncurrent liabilities: $1,073,000 + $40,000. The $40,000 due in Year 3 is the current portion and moves to current liabilities, like the current portion of long-term debt.\n\nThe accrued interest ($20,000) and the accounts payable ($95,000) are current liabilities and appear in no choice.",
+      "followups": [
+        "How would a bond discount change the carrying amount?",
+        "Where do debt issuance costs appear on the balance sheet?",
+        "What is Panda's total of current liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01047.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into noncurrent liabilities and at what amount.\n\n**The idea.** Noncurrent liabilities are obligations that will not be settled within the next year, so they do not press on working capital. Each is reported at its carrying amount, and any slice due within the year moves up to current liabilities.\n\n**The rule.** Noncurrent liabilities include long-term notes and bonds payable, reported net of any discount or premium and debt issuance costs; the noncurrent portion of finance and operating lease liabilities; deferred tax liabilities, which are always noncurrent; and pension and postretirement obligations. The portion of long-term debt or a lease liability due within the next year is reclassified to current liabilities.\n\n**Applied here.**\n\n| Item | Noncurrent amount |\n|---|---:|\n| Bonds: $800,000 + $30,000 premium - $12,000 issuance costs | $818,000 |\n| Lease liability: $240,000 - $40,000 due in Year 3 | 200,000 |\n| Deferred tax liability, all of it | 55,000 |\n| Total noncurrent liabilities | $1,073,000 |\n\nThe $15,000 of the deferred tax liability that reverses in Year 3 does not make any of it current. The accrued interest and accounts payable are current.\n\nSee [Noncurrent Liabilities](/far/financial-statement-presentation/balance-sheet#noncurrent-liabilities).",
+      "followups": [
+        "How is the current portion of long-term debt reported?",
+        "What if Panda planned to refinance current debt long-term?",
+        "Are deferred tax assets also always noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01047.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Carry the bonds at their net amount.** $800,000 face + $30,000 premium - $12,000 issuance costs = $818,000.\n2. **Split the lease liability.** $240,000 - $40,000 due in Year 3 = $200,000 noncurrent.\n3. **Keep the whole deferred tax liability.** $55,000; deferred taxes are always noncurrent.\n4. **Exclude the current items.** Accrued interest ($20,000), accounts payable ($95,000), and the $40,000 lease portion are current.\n5. **Add.** $818,000 + $200,000 + $55,000 = $1,073,000.\n\nTotal noncurrent liabilities are $1,073,000. On the exam, check the sign of every adjustment to a liability: premiums add, while discounts and issuance costs subtract.",
+      "followups": [
+        "What if the premium were a $30,000 discount instead?",
+        "Where does the $40,000 lease portion go?",
+        "Would bonds due in Year 3 change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01047.mcq-explain-choices": 1,
+    "MCQ-FAR-01047.mcq-concept": 1,
+    "MCQ-FAR-01047.mcq-steps": 1
+  }
+}

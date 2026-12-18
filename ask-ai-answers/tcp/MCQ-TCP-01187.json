@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01187",
+  "hash": "c7f53c0012a1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01187.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. The sale of a sole proprietorship is a sale of each of its assets, and each gain takes the character of its asset: receivables and depreciation recapture give ordinary income, and goodwill the seller built gives capital gain.\n\n**$0.** This is the draft's treatment of the firm as one capital asset called \"the business.\" The price must be allocated among the assets, and two of them produce ordinary income.\n\n**$30,000.** This counts the equipment's recapture but leaves out the receivables. A cash-method business has not yet reported its receivables as income, so they have no basis, and the $60,000 allocated to them is ordinary income.\n\n**$60,000.** This counts the receivables but treats the equipment's gain as §1231 gain. The equipment's gain, $40,000 - $10,000 = $30,000, is less than its $50,000 of depreciation, so all of it is §1245 recapture.\n\n**$90,000.** Receivables of $60,000 plus equipment recapture of $30,000. Only the $300,000 gain on the goodwill, which Taylor built, is long-term capital gain.\n\n| Asset | Class | Price | Basis | Gain | Character |\n|---|---|---:|---:|---:|---|\n| Receivables | III | $60,000 | $0 | $60,000 | Ordinary |\n| Equipment | V | $40,000 | $10,000 | $30,000 | §1245 ordinary |\n| Goodwill | VII | $300,000 | $0 | $300,000 | Long-term capital |\n\nThe total gain, $390,000, matches the draft. The error is all in character.",
+      "followups": [
+        "How would a covenant not to compete be taxed?",
+        "What if Taylor had bought the goodwill and amortized it?",
+        "Who files Form 8594, and why?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01187.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to characterize the gain when a sole proprietor sells the whole business.\n\nThe idea: the tax law does not see a single capital asset called \"the business.\" It sees a sale of each asset the business owns, so the price is allocated among them, and each asset's gain takes its own character.\n\nThe rule: §1060 requires the residual method. The price goes to seven classes in order, each up to the FMV of its assets, and whatever is left is goodwill (Class VII). Receivables are Class III, and equipment is Class V. Then character follows the asset: the receivables of a cash-method business have no basis and produce ordinary income, equipment brings §1245 recapture, and goodwill the seller built is a capital asset. Buyer and seller each attach Form 8594 to their returns.\n\nApplied to Taylor: the receivables take $60,000 and the equipment $40,000, leaving $300,000 for goodwill. The receivables' $60,000 is ordinary income. The equipment's basis is $60,000 - $50,000 = $10,000, and its $30,000 gain is all recapture, since it is less than the depreciation. The goodwill's $300,000 gain is long-term capital gain. Ordinary income totals $90,000.\n\nSee [Selling a Whole Business](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-whole-business).",
+      "followups": [
+        "What goes into each of the seven residual method classes?",
+        "Would an accrual-method firm's receivables produce ordinary income?",
+        "Is an agreed allocation binding on the buyer and seller?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01187.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Allocate the price.** Receivables $60,000 (Class III), equipment $40,000 (Class V), goodwill $400,000 - $60,000 - $40,000 = $300,000 (Class VII).\n2. **Receivables.** A cash-method business has no basis in them: $60,000 - $0 = $60,000, ordinary income.\n3. **Equipment.** Basis $60,000 - $50,000 = $10,000. Gain $40,000 - $10,000 = $30,000. It is less than the $50,000 of depreciation, so all $30,000 is §1245 ordinary income.\n4. **Goodwill.** Self-created, so its basis is $0. Gain $300,000, long-term capital gain.\n5. **Add the ordinary items.** $60,000 + $30,000 = $90,000.\n\nOrdinary income is $90,000. On the exam, list each asset with its price, basis, and character before adding anything.",
+      "followups": [
+        "What if the equipment's gain had exceeded its depreciation?",
+        "What if the price had been only $350,000?",
+        "How would a covenant not to compete change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01187.mcq-explain-choices": 1,
+    "MCQ-TCP-01187.mcq-concept": 1,
+    "MCQ-TCP-01187.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00337",
+  "hash": "f12138931474",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00337.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000: $200,000 of the termination benefits, for the two months of required service already rendered, plus the $40,000 penalty on the contract Bear terminated in December.\n\n**$200,000.** This gets the termination benefits right but leaves out the cancellation penalty. A contract termination cost is recognized when the entity terminates the contract under its terms. Bear gave written notice on December 20, Year 1, so the $40,000 is a liability at year-end, even though it is paid January 15, Year 2.\n\n**$240,000.** This is the answer. Employees must work from November 1, Year 1, to April 30, Year 2, six months, which is beyond the 60-day minimum retention period. So the $600,000 is recognized ratably over those six months: $600,000 × 2/6 = $200,000 by December 31. Add the $40,000 penalty: $200,000 + $40,000 = $240,000.\n\n**$290,000.** This adds the $50,000 of relocation costs. Other exit costs, such as moving equipment, are recognized when incurred. The relocation will not happen until May, Year 2.\n\n**$640,000.** This accrues all $600,000 of termination benefits when the plan is communicated, plus the penalty. Immediate recognition applies only when employees need not work beyond the minimum retention period. Here they must stay six months to receive the benefits, so the cost is spread over their service.",
+      "followups": [
+        "What if employees left within 60 days of notice?",
+        "What entry records the December contract termination?",
+        "When does Bear recognize the relocation cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00337.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests ASC 420, which governs the costs of exiting an activity, such as closing a plant.\n\nIn plain English: management's decision to close a plant is only a plan, and a plan is not an obligation. Each exit cost becomes a liability when it is actually incurred, and each kind of cost has its own trigger.\n\n| Cost type | Recognized |\n|---|---|\n| One-time termination benefits, no service required beyond the minimum retention period | In full when the plan is communicated to employees |\n| One-time termination benefits that require future service beyond that period | Measured at the communication date, recognized ratably over the service period |\n| Contract termination costs | When the contract is terminated (or at the cease-use date) |\n| Other associated costs, such as relocation | When incurred |\n\nThe minimum retention period cannot exceed the legal notification period, or 60 days if there is none.\n\nApplied to Bear at December 31, Year 1:\n\n- **Termination benefits.** Employees must stay until April 30, Year 2, six months after the November 1 communication. That exceeds the 60-day minimum, so the $600,000 is spread over six months: $100,000 a month, $200,000 for November and December.\n- **Supply contract.** Terminated by written notice on December 20: $40,000 now.\n- **Relocation.** Not incurred until May, Year 2: nothing now.\n\nThe exit cost liability is $200,000 + $40,000 = $240,000. See [Exit or Disposal Activities (ASC 420)](/far/liabilities/current-liabilities-and-contingencies#exit-or-disposal-activities-asc-420).",
+      "followups": [
+        "How is severance under an established practice handled?",
+        "Why doesn't board approval of the plan create a liability?",
+        "What if Bear had only decided to cancel the contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00337.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the retention requirement.** Employees must work November 1, Year 1, to April 30, Year 2: 6 months. That exceeds the 60-day minimum retention period, so the benefits are recognized ratably.\n2. **Compute the termination benefits to date.** $600,000 ÷ 6 = $100,000 a month. November and December: 2 × $100,000 = $200,000.\n3. **Check the contract.** Bear terminated it by written notice on December 20, Year 1: recognize the $40,000 penalty.\n4. **Check the relocation.** It will be incurred in May, Year 2: recognize nothing.\n5. **Add.** $200,000 + $40,000 = $240,000.\n\nThe answer is $240,000. On the exam, give each exit cost its own trigger date and compare it with the balance sheet date. Anything whose trigger falls after year-end waits.",
+      "followups": [
+        "What would the liability be at March 31, Year 2?",
+        "Would a lease on the plant fall under ASC 420?",
+        "How would discounting change these amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00337.mcq-explain-choices": 1,
+    "MCQ-FAR-00337.mcq-concept": 1,
+    "MCQ-FAR-00337.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01144",
+  "hash": "89a45465b643",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01144.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Bear Co.'s description is fairly presented and Polar Inc.'s is presented in accordance with the description criteria. The wording follows where the criteria come from: management's assertion in SOC 1®, and DC section 200 in SOC 2®.\n\n**Presented in accordance with the description criteria; fairly presented.** This reverses the two. \"Presented in accordance with the description criteria\" is the SOC 2® wording, because a SOC 2® description is measured against the AICPA's description criteria, DC1 through DC9. Bear Co.'s report is the SOC 1® report.\n\n**Fairly presented; presented in accordance with the description criteria.** This is the answer. In SOC 1®, management selects the criteria, within the minimum AT-C section 320 sets, and states them in its assertion; the opinion says the description is fairly presented based on the criteria described in that assertion. In SOC 2®, the opinion says the description is presented in accordance with the description criteria.\n\n**Fairly presented; fairly presented.** This assumes both reports use the same words. They do not: the SOC 2® opinion names the description criteria the description was measured against.\n\n**Suitably designed; presented in accordance with the description criteria.** \"Suitably designed\" belongs to a different opinion in the same report, the one on the design of the controls. The opinion on the description is about the description itself.\n\n| Report | Criteria for the description | Opinion wording |\n|---|---|---|\n| SOC 1® | Management's criteria, stated in its assertion | Fairly presented |\n| SOC 2® | DC section 200 (DC1-DC9) | Presented in accordance with the description criteria |\n\nAn unmodified opinion on the description says nothing about whether the controls work; the opinions on design and operating effectiveness cover that.",
+      "followups": [
+        "Why does SOC 1® let management choose its own criteria?",
+        "What must SOC 1® criteria include at a minimum?",
+        "What content does only a SOC 2® description require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01144.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the opinion on the description says, and why SOC 1® and SOC 2® word it differently.\n\nThe description is management's account of its system, and it is a subject matter of the service auditor's opinion in its own right, separate from the opinions on the controls. Every opinion measures its subject matter against criteria, and the wording reflects which criteria were used.\n\n- **SOC 1®.** Management chooses the criteria for its description and states them in its written assertion. AT-C section 320 sets a floor: the criteria must include at least the elements listed in AT-C 320.15. The opinion says the description is **fairly presented** based on the criteria described in management's assertion.\n- **SOC 2®.** The criteria are fixed: the description criteria in DC section 200, DC1 through DC9. The opinion says the description is **presented in accordance with the description criteria**.\n\nApplied here, Bear Co.'s payroll report is a SOC 1® report, so its opinion says fairly presented, and Polar Inc.'s report on Polar Ledger is a SOC 2® report, so its opinion says presented in accordance with the description criteria. \"Suitably designed\" is the wording of the separate opinion on the design of the controls.\n\nOne more point the exam likes: an unmodified opinion on the description says nothing about whether the controls work. A description can be exactly right while the controls it describes fail.\n\nThe chapter compares the two reports side by side in [What the Description Is and Who Relies on It](/isc/soc-engagements/the-system-description#what-the-description-is-and-who-relies-on-it).",
+      "followups": [
+        "Who prepares the description, management or the service auditor?",
+        "Can the description opinion be unmodified while controls fail?",
+        "How are SOC 1® criteria made available to readers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01144.mcq-explain-choices": 1,
+    "MCQ-ISC-01144.mcq-concept": 1
+  }
+}

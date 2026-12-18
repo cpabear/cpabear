@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00720",
+  "hash": "2cad2e228f44",
+  "answers": [
+    {
+      "id": "MCQ-REG-00720.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $115,000: Dana's $40,000 of cash plus her 25% share of the bank mortgage, $75,000, which is qualified nonrecourse financing.\n\n**$115,000.** This is the answer. Amount at risk counts what Dana could actually lose: her $40,000 of cash, plus debt she is personally liable for (none), plus her share of qualified nonrecourse financing. The bank mortgage is nonrecourse debt borrowed from a commercial lender for holding real property and secured by that property, so it qualifies: 25% × $300,000 = $75,000. $40,000 + $75,000 = $115,000.\n\n**$130,000.** This adds 25% of the recourse loan: $115,000 + (25% × $60,000) = $130,000. Only the general partner is liable for that loan, so it is allocated entirely to the general partner. It is in neither Dana's basis nor her amount at risk.\n\n**$140,000.** This is Dana's basis, not her amount at risk: $40,000 + $75,000 + (25% × $100,000) = $140,000. Her $25,000 share of the note to the seller adds to basis, but nonrecourse financing from the person who sold the property is not qualified, so it is not at risk.\n\n**$340,000.** This adds the whole bank mortgage: $40,000 + $300,000. Dana is at risk only for her 25% share of it, $75,000.\n\nSun Bear has had no income or loss yet, so nothing else adjusts her amount at risk.",
+      "followups": [
+        "What happens to losses beyond Dana's amount at risk?",
+        "What if the bank loan were convertible into equity?",
+        "Would a nonrecourse equipment loan count as at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00720.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a limited partner's basis and her amount at risk, and the exception for qualified nonrecourse financing.\n\nIn plain English, basis counts every share of partnership debt, but the at-risk limit (§465) asks what the partner could actually lose. Ordinary nonrecourse debt is not at risk, because the lender can look only to the property. The exception is real estate: **qualified nonrecourse financing** counts as at risk. It must be borrowed for the activity of holding real property, from a commercial lender or a government, secured by that real property, and not convertible into an equity interest. A loan from the seller of the property does not qualify.\n\n| Dana's item | In basis | At risk |\n|---|---:|---:|\n| Cash contributed | $40,000 | $40,000 |\n| 25% of the bank mortgage, qualified nonrecourse financing | 75,000 | 75,000 |\n| 25% of the note to the seller | 25,000 | 0 |\n| Recourse loan, general partner only | 0 | 0 |\n| Total | $140,000 | $115,000 |\n\nDana's basis is $140,000, but once losses passed $115,000, the at-risk rules would suspend the rest until her amount at risk grew. That is why the answer is $115,000. See [Amount at risk](/reg/taxation-of-entities/limited-partnership#amount-at-risk).",
+      "followups": [
+        "What increases Dana's amount at risk over time?",
+        "What if Dana had guaranteed the recourse loan?",
+        "Which limit comes after the at-risk limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00720.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with Dana's investment.** $40,000 of cash.\n2. **Test the bank mortgage.** Nonrecourse, from a commercial bank, for holding real property, secured by the building: qualified nonrecourse financing. Her share counts: 25% × $300,000 = $75,000.\n3. **Test the seller's note.** Nonrecourse debt owed to the former owner who sold the building is not qualified. Her $25,000 share adds to basis but not to her amount at risk.\n4. **Test the recourse loan.** Only the general partner is liable, so none of it is Dana's.\n5. **Add the amounts at risk.** $40,000 + $75,000 = $115,000.\n\nDana's amount at risk is $115,000.\n\nOn the exam, compute basis and amount at risk side by side. The difference between them is usually nonrecourse debt that does not qualify, here the $25,000 share of the seller's note.",
+      "followups": [
+        "What if Sun Bear allocated Dana a $130,000 loss?",
+        "What if a bank had refinanced the seller's note?",
+        "Would Dana's share of income increase her amount at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00720.mcq-explain-choices": 1,
+    "MCQ-REG-00720.mcq-concept": 1,
+    "MCQ-REG-00720.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00043",
+  "hash": "6578429f9c52",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00043.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. A sale to a charity for less than FMV is a bargain sale, and only the share of basis that belongs to the sale part offsets the price.\n\n**$10,000.** This subtracts the whole $30,000 basis from the $40,000 price. In a bargain sale, basis is split between the part sold and the part given, so only part of it offsets the price.\n\n**$20,000.** This allocates basis by the gift part, $30,000 × $80,000 ÷ $120,000 = $20,000, then subtracts it: $40,000 - $20,000 = $20,000. The sale part takes basis in proportion to the amount realized, $40,000 of $120,000.\n\n**$30,000.** This is the answer. The basis allocated to the sale is $30,000 × $40,000 ÷ $120,000 = $10,000, and $40,000 - $10,000 = $30,000 is long-term capital gain, since Jordan held the stock 5 years.\n\n**$90,000.** This is the stock's whole appreciation: $120,000 - $30,000 = $90,000. Jordan is taxed only on the part sold; the appreciation in the part given away is never taxed.\n\nJordan's $500,000 of AGI does not enter the gain. It matters for the deduction on the gift part, $120,000 - $40,000 = $80,000 of long-term capital gain property, deductible at FMV within the 30% of AGI limit and subject to the 0.5% floor.",
+      "followups": [
+        "What is Jordan's deduction after the 0.5% floor?",
+        "What if the charity took over debt instead of paying cash?",
+        "Would a sale at Jordan's $30,000 basis avoid any gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00043.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the bargain sale to charity: a sale for less than fair market value, which is part sale and part gift.\n\nThe idea: when a charity pays for part of an asset's value, the donor has really done two things at once, sold a slice of the asset and given away the rest. Basis has to be split between the two slices in proportion to their values, so the donor cannot set the whole basis against the price. That is why even a sale at cost produces a gain.\n\nThe rule:\n\n- Gift part = FMV - the amount the charity pays, including any debt it takes over.\n- Basis allocated to the sale = adjusted basis × amount realized ÷ FMV.\n- Gain = amount realized - basis allocated to the sale.\n\n| Jordan's stock | Sale part | Gift part |\n|---|---:|---:|\n| Share of the $120,000 FMV | $40,000 | $80,000 |\n| Share of the $30,000 basis | 10,000 | 20,000 |\n| Result | $30,000 long-term gain | $80,000 deductible at FMV |\n\nThe gift part's $80,000 - $20,000 = $60,000 of appreciation is never taxed, and because it is long-term capital gain property, Jordan deducts its full $80,000 value, within the 30% of AGI limit and subject to the 0.5% floor. See [Bargain Sales to Charity](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#bargain-sales-to-charity).",
+      "followups": [
+        "Why does a sale at cost still produce a gain?",
+        "Which AGI limit applies to the $80,000 gift part?",
+        "How does this compare with giving the whole block?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00043.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the transaction.** Amount realized $40,000; FMV $120,000; gift part $120,000 - $40,000 = $80,000.\n2. **Find the sale's share.** $40,000 ÷ $120,000 = 1/3.\n3. **Allocate basis to the sale.** $30,000 × 1/3 = $10,000.\n4. **Compute the gain.** $40,000 - $10,000 = $30,000.\n5. **Characterize it.** Held 5 years: long-term capital gain.\n6. **Check the split.** The gift part takes the rest of the basis, $30,000 - $10,000 = $20,000, and $10,000 + $20,000 = $30,000, the full basis.\n7. **Keep the deduction separate.** The $80,000 gift part is a charitable contribution; Jordan's AGI matters for its limits, not for the gain.\n\nAnswer: $30,000.\n\nThe fraction is always amount realized over FMV. Applied to the gift part instead, it gives the gift's basis, not the sale's.",
+      "followups": [
+        "What if the charity had paid $60,000?",
+        "What if Jordan's basis were $60,000?",
+        "How would a mortgage on donated property be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00043.mcq-explain-choices": 1,
+    "MCQ-TCP-00043.mcq-concept": 1,
+    "MCQ-TCP-00043.mcq-steps": 1
+  }
+}

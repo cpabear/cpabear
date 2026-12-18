@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00024",
+  "hash": "f5005a71c247",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00024.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $151,506. Drew excludes the full $132,900 of foreign earned income plus a housing amount of $18,606, the most a city without a higher limit allows for 2026.\n\n**$151,506.** This is the answer. The base amount is 16% × $132,900 = $21,264, and housing expenses count only up to 30% × $132,900 = $39,870. Drew's $45,000 is capped at $39,870, so the housing exclusion is $39,870 - $21,264 = $18,606. The FEIE is the lesser of $132,900 or $200,000 - $18,606 = $181,394, so the full $132,900 applies. Total: $132,900 + $18,606 = $151,506.\n\n**$156,636.** This subtracts the base amount from all $45,000 of expenses: $45,000 - $21,264 = $23,736, plus $132,900. The 30% limit caps the expenses taken into account before the base amount comes off.\n\n**$172,770.** This excludes expenses up to the $39,870 limit without subtracting the base amount: $132,900 + $39,870. Only housing expenses above the base amount, 16% of the maximum exclusion, can be excluded.\n\n**$177,900.** This excludes all $45,000 of housing costs: $132,900 + $45,000. Only expenses above the base amount, and only up to the limit, qualify.\n\nDrew's $200,000 salary matters only to confirm that foreign earned income minus the housing exclusion still exceeds $132,900. The other $200,000 - $151,506 = $48,494 is taxed at the rates that would apply if the excluded amounts were still included.",
+      "followups": [
+        "What if Drew's city had a higher IRS limit?",
+        "What if Drew were self-employed instead?",
+        "Which housing costs count toward the housing amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00024.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the foreign housing exclusion and how it fits with the foreign earned income exclusion.\n\nThe idea: housing abroad often costs more than at home, so §911 lets a taxpayer who qualifies for the FEIE also exclude reasonable housing costs, but only the part above a normal amount, and only up to a cap. Both figures are percentages of the maximum foreign earned income exclusion.\n\nThe rules for a full qualifying year:\n\n1. **Base amount:** 16% of the maximum exclusion. Only expenses above it count.\n2. **Limit:** expenses count only up to 30% of the maximum exclusion, unless the IRS has raised the limit for the city.\n3. **Order:** cap the expenses at the limit first, then subtract the base amount. The housing exclusion is figured before the FEIE, and the FEIE is then limited to foreign earned income minus the housing exclusion.\n\n| Drew, 2026 | Amount |\n|---|---:|\n| Housing expenses | $45,000 |\n| Capped at 30% × $132,900 | $39,870 |\n| Less base amount, 16% × $132,900 | (21,264) |\n| Housing exclusion | $18,606 |\n| FEIE, lesser of $132,900 or $200,000 - $18,606 | 132,900 |\n| Total excluded | $151,506 |\n\nThat is why the answer is $151,506. In a city without a higher limit, $18,606 is the most anyone can exclude for housing for 2026. See [The Foreign Housing Exclusion](/tcp/individual-compliance-and-tax-planning/#the-foreign-housing-exclusion).",
+      "followups": [
+        "How are the base amount and limit prorated?",
+        "Does the stacking rule cover the housing exclusion?",
+        "Why is the housing exclusion figured before the FEIE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00024.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Base amount.** 16% × $132,900 = $21,264.\n2. **Limit on expenses.** 30% × $132,900 = $39,870.\n3. **Cap Drew's expenses.** $45,000 is over $39,870, so use $39,870.\n4. **Housing exclusion.** $39,870 - $21,264 = $18,606.\n5. **FEIE.** The lesser of $132,900 or $200,000 - $18,606 = $181,394, so $132,900.\n6. **Total.** $132,900 + $18,606 = $151,506.\n\nAnswer: $151,506.\n\nCap the expenses first, then subtract the base amount. Reversing the order gives $156,636, one of the wrong choices.",
+      "followups": [
+        "What if Drew's housing costs were only $20,000?",
+        "What if Drew's salary were only $140,000?",
+        "Can Drew credit foreign tax on the excluded salary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00024.mcq-explain-choices": 1,
+    "MCQ-TCP-00024.mcq-concept": 1,
+    "MCQ-TCP-00024.mcq-steps": 1
+  }
+}

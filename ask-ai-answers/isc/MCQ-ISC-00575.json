@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00575",
+  "hash": "48faec630a8e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00575.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the policy transfers part of the financial cost of a covered incident to the insurer. Insurance is a risk transfer: it pays for consequences, within limits, and does nothing to stop the incident itself.\n\n**It transfers part of the financial cost to the insurer.** This is the answer. First-party coverage pays Kingfisher's own costs, such as forensics, notification, and business interruption, and third-party coverage pays claims by others, such as customer lawsuits, up to the policy's limits and sub-limits. That mitigates the financial impact of an incident that does occur.\n\n**It lowers the likelihood that an attacker breaches the network.** This gives the policy credit for the control it requires. Multi-factor authentication on remote access does make a breach less likely, but Kingfisher has to put it in place and run it. The policy itself pays for consequences; it does not stop attacks.\n\n**It pays whether or not Kingfisher keeps multi-factor authentication.** Required controls are conditions of coverage. If Kingfisher lets multi-factor authentication lapse, the insurer may deny the claim, as the chapter's Polar Inc. example shows with offline backups. Paying premiums on time does not waive the requirement.\n\n**It satisfies Kingfisher's legal duty to notify people whose data is exposed.** The policy may pay the cost of sending notices, but the legal duty to notify regulators and affected people on time stays with Kingfisher. A policy can fund a duty; it cannot take it over.\n\nThe first-party and third-party detail in the stem describes what the policy pays for, which supports the transfer answer. It does not change the nature of the policy.",
+      "followups": [
+        "What do cyber policies commonly exclude?",
+        "Why should the response plan include the policy's requirements?",
+        "What does a sub-limit do to a covered claim?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00575.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what cyber insurance does, and does not do, as a response to cybersecurity risk.\n\nThe idea in plain English: insurance does not keep the fire from starting; it helps pay for the damage. An organization facing a risk can reduce how likely or how harmful it is with controls, or it can shift some of the cost to someone else. Cyber insurance is the second kind. As a risk response, it **transfers** part of an incident's financial impact to the insurer, which mitigates the cost of an incident that does occur.\n\n| Coverage | Pays for |\n|---|---|\n| First-party (the insured's own losses) | Forensics, legal advice, notification, credit monitoring, data restoration, business interruption, crisis communications |\n| Third-party (claims by others) | Lawsuits, regulatory defense costs and insurable fines, payment card assessments |\n\nThree limits keep insurance from being more than that. Payment is capped by limits and sub-limits. Coverage is conditioned on required controls, such as multi-factor authentication, endpoint protection, and offline backups, and a lapse can lead to a denied claim. And the insured keeps its legal duties, including timely notice to regulators and affected people.\n\nFor Kingfisher, the policy pays part of the cost of a covered incident. The multi-factor authentication requirement reduces likelihood only because Kingfisher operates it, coverage depends on keeping it, and the notification duty remains Kingfisher's. So the policy transfers part of the financial cost to the insurer. See [Cyber Insurance](/isc/confidentiality-privacy-and-incident-response/incident-response#cyber-insurance).",
+      "followups": [
+        "Which costs fall under first-party coverage?",
+        "How should insurer notice fit into the escalation path?",
+        "Why might an insurer require approved forensic firms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00575.mcq-explain-choices": 1,
+    "MCQ-ISC-00575.mcq-concept": 1,
+    "MCQ-ISC-00575.mcq-remember": 1
+  }
+}

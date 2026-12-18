@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00701",
+  "hash": "938f925aa6bc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00701.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,200. The fair value adjustment is Grizzly's asset, kept in pounds. It is depreciated in pounds, £100,000 ÷ 10 = £10,000 a year, and that expense is translated like Grizzly's other expenses, at the $1.22 average rate: $12,200.\n\n**$12,000.** This uses the $1.20 year-end rate: £10,000 × $1.20. The year-end rate is for the balance sheet, where the remaining adjustment of £80,000 is translated at $96,000. Depreciation is an expense, translated at the average rate.\n\n**$12,200.** This is the answer: £10,000 × $1.22.\n\n**$12,500.** This uses the $1.25 rate on January 1, Year 2: £10,000 × $1.25. Expenses are translated at the rates when they are recognized, in practice the average rate for the year.\n\n**$14,000.** This keeps the $1.40 acquisition-date rate, as if the adjustment were Bear's own dollar asset: £10,000 × $1.40. Fair value adjustments from acquiring a foreign entity are that entity's assets and liabilities, in its functional currency, and are translated like its other items.\n\nKeeping depreciation at the historical rate of the asset is a temporal method rule. Grizzly's functional currency is the pound, so it is translated, not remeasured, and its depreciation takes the average rate.",
+      "followups": [
+        "What is the adjustment's carrying amount at December 31, Year 2?",
+        "How is goodwill from the Grizzly acquisition translated?",
+        "What if Grizzly's functional currency were the U.S. dollar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00701.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how acquisition-date fair value adjustments of a foreign subsidiary are translated, on both the income statement and the balance sheet.\n\nThe idea: when Bear bought Grizzly, the step-up in Grizzly's equipment was part of what it paid for a business that runs in pounds. ASC 830 treats fair value adjustments, like goodwill, as assets and liabilities of the foreign entity, in its functional currency. So the step-up is depreciated in pounds and translated along with everything else Grizzly reports.\n\n| Item | Pounds | Rate | Dollars |\n|---|--:|---|--:|\n| Year 2 depreciation of the adjustment | £10,000 | $1.22 average | $12,200 |\n| Remaining adjustment, December 31, Year 2 | £80,000 | $1.20 current | $96,000 |\n\nThe depreciation is £100,000 ÷ 10 years = £10,000 a year, and under the current rate method an expense takes the average rate. The remaining step-up after two years is £100,000 - £20,000 = £80,000, an asset, so it takes the year-end rate. Because the step-up's dollar amount moves with the pound, any change in it other than depreciation goes to the translation adjustment in OCI.\n\nThe trap is the rule that depreciation follows the historical rate of the asset. That belongs to the temporal method, for a subsidiary whose functional currency is the dollar. Grizzly is translated, so the answer is $12,200. See [Translation in the Consolidation Process](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#translation-in-the-consolidation-process).",
+      "followups": [
+        "How is goodwill different from this fair value adjustment?",
+        "Where does the change in the step-up's dollar amount go?",
+        "Would remeasurement give a different depreciation amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00701.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method.** Grizzly's functional currency is the pound, so it is translated with the current rate method.\n2. **Place the fair value adjustment.** It is Grizzly's asset, kept in pounds: £100,000.\n3. **Depreciate in pounds.** £100,000 ÷ 10 years = £10,000 for Year 2.\n4. **Translate the expense.** Expenses take the average rate: £10,000 × $1.22 = $12,200.\n5. **Set aside the other rates.** $1.20 is for the balance sheet (£80,000 × $1.20 = $96,000 of remaining step-up), $1.25 is the opening rate, and $1.40 is the acquisition rate.\n\nThe answer is $12,200.\n\nOn the exam, for a translated subsidiary, the acquisition-date rate matters at the acquisition and for the equity eliminated against the investment. After that, its assets take the current rate and its expenses the average rate.",
+      "followups": [
+        "What is the remaining step-up in dollars at year-end?",
+        "What if Grizzly were remeasured instead?",
+        "How would Year 3 depreciation of the step-up be translated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00701.mcq-explain-choices": 1,
+    "MCQ-BAR-00701.mcq-concept": 1,
+    "MCQ-BAR-00701.mcq-steps": 1
+  }
+}

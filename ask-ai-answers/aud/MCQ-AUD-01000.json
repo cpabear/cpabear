@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01000",
+  "hash": "b0db210d02aa",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01000.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is evaluate whether their form and content follow Rule 17a-5. AS 2701 requires the auditor to evaluate whether the supplemental information, including its form and content, is presented in conformity with the regulatory requirements that apply to it, which for Sun Bear's supporting schedules means Rule 17a-5.\n\n**Evaluate whether their form and content follow Rule 17a-5.** This is the answer. It is one of the AS 2701 procedures, along with understanding how the information was prepared, reconciling it to the records or the financial statements, testing its completeness and accuracy to the extent the audit did not, and obtaining written representations.\n\n**Read them for material inconsistency with the statements.** Reading and considering is the auditor's duty for other information it is not engaged to report on. The firm is engaged to give an opinion on these schedules, which takes more than reading.\n\n**Audit each schedule at a materiality set for it alone.** The opinion is in relation to the financial statements as a whole, so the auditor does not audit each schedule as if it stood alone.\n\n**Rely on the audit procedures already applied to the statements.** The audit of the statements is a starting point, but AS 2701 also calls for reconciling the schedules and testing their completeness and accuracy to the extent the audit did not. Relying on the audit alone would leave untested whatever in the schedules the audit did not cover.",
+      "followups": [
+        "What does AS 2701 require if the statement opinion is adverse?",
+        "How do these procedures compare with AU-C 725's?",
+        "Does this opinion use the audit's materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01000.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the PCAOB's version of reporting on supplemental information. Under AS 2701, when the auditor of an issuer or a broker-dealer is engaged to report on supplemental information that accompanies the audited statements, it gives an opinion on whether the information is fairly stated, in all material respects, in relation to the financial statements as a whole. The most common case is the supporting schedules that SEC-registered brokers and dealers must file under Rule 17a-5.\n\nThe idea is the same as under AU-C 725, with a regulatory twist. The auditor:\n\n- obtains an understanding of how the information was prepared;\n- reconciles it to the records or the financial statements;\n- tests its completeness and accuracy to the extent the audit did not;\n- evaluates whether its form and content follow the regulatory requirements that apply; and\n- obtains written representations.\n\nThe form-and-content step is what ties the work to Rule 17a-5. Schedules such as the computation of net capital exist to meet a regulatory requirement, so the auditor checks that they are presented the way the rule requires.\n\nFor Sun Bear Securities, reading for inconsistency would be too little, auditing each schedule alone would be too much, and relying on the audit alone would skip required steps. Evaluating form and content against Rule 17a-5 is the procedure AS 2701 calls for. See [Issuers and Brokers and Dealers](/aud/completing-the-audit-and-reporting/supplementary-information#issuers-and-brokers-and-dealers).",
+      "followups": [
+        "Do issuers other than broker-dealers report under AS 2701?",
+        "What happens under AS 2701 after a disclaimer on the statements?",
+        "How does an issuer's report handle required supplementary information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01000.mcq-explain-choices": 1,
+    "MCQ-AUD-01000.mcq-concept": 1,
+    "MCQ-AUD-01000.mcq-remember": 1
+  }
+}

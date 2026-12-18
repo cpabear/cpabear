@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00323",
+  "hash": "c917891bf5ee",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00323.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the buyer was formed in December and is controlled by the CFO's brother. A counterparty that is a related party with little substance is one of the warning signs of a significant unusual transaction arranged to achieve a reporting result.\n\n**The land had been held for eight years and was not used in operations.** Selling idle land is an ordinary business reason for a sale. The holding period says nothing about whether the transaction lacks substance.\n\n**The buyer was formed in December and is controlled by the CFO's brother.** This is the answer. The buyer is a related party, through the CFO's brother, and an entity with little substance, formed only weeks before the sale. Put that beside a last-week sale whose gain turns a loss into a small profit, and the transaction produces exactly the result management needed.\n\n**The buyer paid the full price in cash when the sale closed.** Full payment in cash supports the substance of the sale. Seller financing to a buyer with no resources would be more worrying, because the seller would depend on that buyer to pay.\n\n**The board approved the sale after discussing it and reviewing an independent appraisal.** Board discussion and an independent appraisal are signs of a transaction with a business purpose. Little discussion with the board would be the warning sign.\n\nThe timing and the rescued year are the backdrop that makes the sale worth a closer look. Among the four facts, only the buyer's identity points toward a sale arranged for the result, and it calls for the auditor to evaluate the business rationale closely.",
+      "followups": [
+        "What procedures would the auditor perform on this sale?",
+        "What other warning signs suggest a transaction lacks substance?",
+        "Why would seller financing make the sale more worrying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00323.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests significant unusual transactions as a method of management override. Management may enter into transactions outside the normal course of business, or otherwise unusual, to achieve a reporting result or hide the substance of what happened.\n\nThe idea: a real sale has a willing buyer with its own money and its own reasons, and it gets the scrutiny its size deserves. A sale staged for the statements tends to need a cooperative buyer, often someone close to management, and tends to avoid scrutiny.\n\nThe chapter lists four warning signs:\n\n- an overly complex structure;\n- little discussion with the board;\n- more attention to the accounting result than to the economics;\n- counterparties that are related parties or have little substance.\n\nAt Kodiak, the backdrop already invites a closer look: a $6 million sale in the last week of the year, with a gain that turns a loss into a small profit. Then test each fact against the warning signs. Holding idle land for eight years is an ordinary reason to sell. Full payment in cash supports substance. Board discussion with an independent appraisal is the opposite of little discussion with the board. But a buyer formed in December and controlled by the CFO's brother is a related party with little substance, the fourth warning sign.\n\nThat is the fact that most strongly suggests the sale was arranged for a reporting result, and it leads to the third required procedure, evaluating the business rationale. See [Significant Unusual Transactions](/aud/internal-control/limitations-of-controls-and-management-override#significant-unusual-transactions).",
+      "followups": [
+        "How does the auditor evaluate a buyer's financial capability?",
+        "Why does little board discussion signal a problem?",
+        "Is a related-party sale always a sign of override?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00323.mcq-explain-choices": 1,
+    "MCQ-AUD-00323.mcq-concept": 1,
+    "MCQ-AUD-00323.mcq-remember": 1
+  }
+}

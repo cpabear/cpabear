@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00575",
+  "hash": "8a5745ce1828",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00575.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,600. Land A produces $120,000 of recognized built-in gain, Land B produces $60,000 of recognized built-in loss, and the $60,000 net is taxed at 21%.\n\n**$8,400.** This is 21% × ($120,000 - $80,000) = 21% × $40,000. It nets Land B's whole $80,000 loss ($150,000 basis - $70,000 sale price) against Land A's built-in gain. Only the $60,000 by which Land B's basis exceeded its FMV at conversion ($150,000 - $90,000) is a recognized built-in loss. The other $20,000 of decline happened after conversion and offsets nothing.\n\n**$12,600.** This is the answer. Land A's $160,000 gain ($340,000 - $180,000) is built-in gain only up to its $120,000 built-in gain at conversion ($300,000 - $180,000). Land B's $80,000 loss is a built-in loss only up to $60,000. Net recognized built-in gain is $120,000 - $60,000 = $60,000, within the $250,000 of NUBIG and the $400,000 of taxable income, so the tax is 21% × $60,000 = $12,600.\n\n**$16,800.** This is 21% × ($160,000 - $80,000) = 21% × $80,000. It nets the two sales' whole results without limiting either one. Each is capped at its built-in amount on the conversion date: $120,000 of gain on Land A and $60,000 of loss on Land B. Here the two mistakes happen to raise the base, because Land A's post-conversion appreciation ($40,000) is larger than Land B's post-conversion decline ($20,000).\n\n**$25,200.** This is 21% × $120,000. It taxes Land A's built-in gain and ignores Land B. A recognized built-in loss in the same year reduces the net recognized built-in gain that is taxed.\n\nBoth sales fall within the recognition period, 2024 through 2028. Selling Land B in the same year as Land A cut the tax by $25,200 - $12,600 = $12,600.",
+      "followups": [
+        "What if Polar sold Land B in 2029 instead?",
+        "Why must Polar prove Land B's FMV at conversion?",
+        "How much NUBIG remains after these two sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00575.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests recognized built-in losses, the mirror image of recognized built-in gains.\n\nIn plain English, the built-in gains tax falls on the net appreciation a corporation carried over from its C years. If an asset had already lost value by the conversion date, that built-in loss belongs to the C years too, so recognizing it during the recognition period offsets built-in gain recognized in the same year. But only the decline that existed at conversion counts. Value lost after conversion is an S corporation loss that passes through to the shareholders and has nothing to do with the tax.\n\nThe rule is symmetrical:\n\n| Asset | Gain or loss on sale | Built-in amount at conversion | Counts for the tax |\n|---|---:|---:|---:|\n| Land A | $160,000 gain | $120,000 gain | $120,000 gain |\n| Land B | $80,000 loss | $60,000 loss | $60,000 loss |\n| Net recognized built-in gain | | | $60,000 |\n\nEach asset is limited to its own built-in amount, and the year's recognized built-in losses offset its recognized built-in gains. The net, $60,000, is then checked against NUBIG ($250,000) and taxable income ($400,000), and neither binds. The tax is 21% × $60,000 = $12,600.\n\nThe planning point is timing: selling a built-in loss asset in the same year as a built-in gain asset lowers the tax. See [Built-In Losses and Cash-Method Items](/tcp/entity-tax-planning/tax-planning-for-s-corporations#built-in-losses-and-cash-method-items).",
+      "followups": [
+        "Does a loss on an asset bought after conversion help?",
+        "How do cash-method receivables create built-in gain?",
+        "Do the shareholders deduct Land B's full $80,000 loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00575.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the recognition period.** Polar converted January 1, 2024, so the period runs through 2028. Both 2026 sales are inside it.\n2. **Land A's gain.** $340,000 - $180,000 = $160,000.\n3. **Land A's built-in gain at conversion.** $300,000 - $180,000 = $120,000. Recognized built-in gain is the lesser: $120,000.\n4. **Land B's loss.** $150,000 - $70,000 = $80,000.\n5. **Land B's built-in loss at conversion.** $150,000 - $90,000 = $60,000. Recognized built-in loss is the lesser: $60,000.\n6. **Net the two.** $120,000 - $60,000 = $60,000.\n7. **Check the limits.** $60,000 is within the $250,000 of NUBIG and the $400,000 of taxable income, and there are no carryforwards.\n8. **Apply the rate.** 21% × $60,000 = $12,600.\n\nAnswer: $12,600.\n\nCap each asset at its own built-in amount before you net anything. Netting the whole gain and loss first gives the wrong base.",
+      "followups": [
+        "What if Land B had sold for $100,000?",
+        "What if Land A had sold for $280,000?",
+        "What if Polar's taxable income had been $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00575.mcq-explain-choices": 1,
+    "MCQ-TCP-00575.mcq-concept": 1,
+    "MCQ-TCP-00575.mcq-steps": 1
+  }
+}

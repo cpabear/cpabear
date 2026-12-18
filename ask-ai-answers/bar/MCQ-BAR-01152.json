@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01152",
+  "hash": "2a2fde5f40b0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01152.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,850,000. Total indebtedness includes the long-term liabilities of governmental and business-type activities, each measured by its own rule: the bonds at carrying amount, the landfill liability for the capacity used, the probable lawsuit loss, and the net OPEB liability.\n\n**$24,850,000.** This is the answer. Bonds: $20,000,000 - $400,000 = $19,600,000. Landfill: $6,000,000 × 25% = $1,500,000. Lawsuit: $250,000. Net OPEB liability: $7,000,000 - $3,500,000 = $3,500,000. Total: $19,600,000 + $1,500,000 + $250,000 + $3,500,000 = $24,850,000.\n\n**$25,250,000.** This reports the bonds at face: $24,850,000 + $400,000. Government-wide, bonds are carried at face less the unamortized discount.\n\n**$28,350,000.** This reports the total OPEB liability, $7,000,000, instead of the net: $24,850,000 + $3,500,000. The retiree health plan is administered through a qualifying trust, so the plan's fiduciary net position is subtracted and Polar reports a net OPEB liability.\n\n**$29,350,000.** This reports the whole $6,000,000 estimated cost of closure and postclosure care: $24,850,000 + $4,500,000. The landfill liability is recognized as capacity is used, so with 25% used, only $1,500,000 is a liability now.\n\nThe landfill belongs to an enterprise fund, a business-type activity. It still counts, because total indebtedness of the primary government covers both columns.",
+      "followups": [
+        "Where else is the landfill liability reported?",
+        "How does the landfill liability grow in later years?",
+        "Would a reasonably possible lawsuit loss be included?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01152.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question pulls together several measurement rules from the chapter, because total indebtedness is only as right as each line in it.\n\nTotal indebtedness is every long-term liability of the primary government, governmental and business-type activities together, with each liability measured by its own rule:\n\n| Liability | Rule | Polar's amount |\n|---|---|--:|\n| General obligation bonds | Carrying amount: face less unamortized discount | $19,600,000 |\n| Landfill closure and postclosure care | Estimated cost recognized as capacity is used: $6,000,000 × 25% | 1,500,000 |\n| Lawsuit | Probable and reasonably estimable: best estimate | 250,000 |\n| OPEB, qualifying trust | Net OPEB liability: $7,000,000 - $3,500,000 | 3,500,000 |\n| **Total indebtedness** | | **$24,850,000** |\n\nEach wrong choice gets exactly one line wrong: the bonds at face, the total instead of the net OPEB liability, or the landfill's whole estimated cost instead of the share for capacity used. The landfill belongs to the solid waste enterprise fund, so it is a proprietary long-term liability, reported in that fund and in business-type activities, and it still counts in the primary government's total. See [Calculating Total Indebtedness](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#calculating-total-indebtedness).",
+      "followups": [
+        "Which discount rate measures the total OPEB liability here?",
+        "What if the retiree health trust did not qualify?",
+        "How would a bond premium change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01152.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Bonds at carrying amount.** A discount is subtracted from face: $20,000,000 - $400,000 = $19,600,000.\n2. **Landfill for capacity used.** The closure and postclosure liability builds up as the landfill fills. With 25% of capacity used and nothing paid: $6,000,000 × 25% = $1,500,000. It belongs to the enterprise fund, and it counts, because total indebtedness of the primary government includes business-type activities.\n3. **Lawsuit.** The loss is probable and reasonably estimable, so the best estimate is recognized: $250,000.\n4. **Net OPEB liability.** The trust qualifies, so the plan's fiduciary net position is subtracted: $7,000,000 - $3,500,000 = $3,500,000.\n5. **Add.** $19,600,000 + $1,500,000 + $250,000 + $3,500,000 = $24,850,000.\n\nThe answer is $24,850,000.\n\nOn the exam, treat a total indebtedness question as several small questions, one per liability. Here each wrong choice misses exactly one of them.",
+      "followups": [
+        "What would the landfill liability be at 40% capacity used?",
+        "Where does the governmental fund report the lawsuit?",
+        "How does a cost-sharing pension plan affect total indebtedness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01152.mcq-explain-choices": 1,
+    "MCQ-BAR-01152.mcq-concept": 1,
+    "MCQ-BAR-01152.mcq-steps": 1
+  }
+}

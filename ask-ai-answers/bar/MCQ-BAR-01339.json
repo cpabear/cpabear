@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01339",
+  "hash": "06ce46254a31",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01339.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. A three-month moving average forecasts next month as the simple average of the three most recent months.\n\n**$195,000.** This averages January through March: ($175,000 + $200,000 + $210,000) ÷ 3 = $195,000. Those are the three oldest months, not the most recent. A moving average moves: each new month enters and the oldest drops out.\n\n**$215,000.** This averages February through April: ($200,000 + $210,000 + $235,000) ÷ 3 = $215,000. That was the forecast for May, made before May's sales were known. For June, May's $275,000 enters and February drops out.\n\n**$219,000.** This averages all five months: $1,095,000 ÷ 5 = $219,000. A three-month moving average uses only the latest three, which lets it respond to change more quickly than a longer average.\n\n**$240,000.** This is the answer: ($210,000 + $235,000 + $275,000) ÷ 3 = $720,000 ÷ 3 = $240,000.\n\nNotice that even the right answer sits well below May's $275,000. Each month in the average counts equally, so a moving average lags behind a strong upward trend like Kodiak's. That is the technique's main weakness, and the reason exponential smoothing, which weights recent results more heavily, may suit a growing business better.",
+      "followups": [
+        "How would exponential smoothing forecast June instead?",
+        "Why does a moving average lag a strong trend?",
+        "When is trend analysis better than a moving average?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01339.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the moving average, one of the forecasting techniques the chapter describes.\n\nThe idea: monthly results bounce around. Averaging the latest few months smooths out the bounces, so the forecast reflects the underlying level rather than last month's noise. Each new month, the oldest month drops out and the newest one comes in, so the average moves along with the data.\n\nThe rule for a three-period moving average: the forecast for the next period is the sum of the three most recent actual results divided by 3. Each period counts equally. That equal weighting is both the strength and the weakness of the method: it smooths well, but it lags behind a strong trend, because older months pull the average back toward where sales used to be. Exponential smoothing addresses that by giving the most recent result more weight through the smoothing constant.\n\nApplied to Kodiak: the three most recent months are March ($210,000), April ($235,000), and May ($275,000). Their average, $720,000 ÷ 3, is $240,000, the forecast for June. January and February are no longer in the window. Because Kodiak's sales have climbed every month, the forecast trails May's actual sales by $35,000, which is the lag the chapter warns about.\n\nSee [Forecasting Techniques](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#forecasting-techniques).",
+      "followups": [
+        "How does the smoothing constant change an exponential smoothing forecast?",
+        "What does regression add that a moving average lacks?",
+        "How would Kodiak measure which method is more accurate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01339.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the window.** A three-month moving average for June uses the three most recent months: March, April, and May.\n2. **Add them.** $210,000 + $235,000 + $275,000 = $720,000.\n3. **Divide by 3.** $720,000 ÷ 3 = $240,000.\n4. **Ignore the older months.** January ($175,000) and February ($200,000) have dropped out of the window.\n\nKodiak's June forecast is $240,000. On the exam, count back from the period being forecast and use exactly as many periods as the average names.",
+      "followups": [
+        "What would July's forecast be if June sales were $280,000?",
+        "What would a two-month moving average forecast for June?",
+        "Why does the forecast fall below May's actual sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01339.mcq-explain-choices": 1,
+    "MCQ-BAR-01339.mcq-concept": 1,
+    "MCQ-BAR-01339.mcq-steps": 1
+  }
+}

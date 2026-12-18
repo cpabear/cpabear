@@ -1,0 +1,1003 @@
+---
+uid: reg-gross-income
+---
+
+# Gross Income
+
+Gross income is where every individual return begins. IRC §61 defines it as "all income from whatever source derived," so the working rule is simple: an increase in wealth is taxable unless a specific provision excludes it. That is why the exam's gross income questions are mostly about the exceptions.
+
+This chapter starts with who must file, then works through the inclusions the exam tests most, the rules for capital gains (including digital assets), the major exclusions, the doctrines that decide whose income it is and when, and the final return in the year of death. It reflects the One Big Beautiful Bill Act (OBBBA, P.L. 119-21, signed July 4, 2025), whose provisions with 2024 or 2025 effective dates have been eligible for REG testing since July 1, 2026. Filing status and the dependency tests are covered in the next chapter, [Filing Status and Dependency](./filing-status.md). [Review Exercise: Form 1040](./reviewing-form-1040.md) applies these rules to a prepared return and its source documents.
+
+---
+
+## Who Must File {/* #who-must-file */}
+
+An individual generally must file a return when gross income reaches the standard deduction for his or her filing status, including the additional amount for age 65 or older (but not the additional amount for blindness). Because the standard deduction is indexed, so are these thresholds. Three special cases are worth remembering:
+
+- A **married filing separately** taxpayer must file with gross income of just \$5, so nearly every MFS taxpayer files.
+- A taxpayer with **net self-employment earnings of \$400 or more** must file, whatever his or her gross income, because self-employment tax is owed.
+- A **dependent's** filing threshold depends on the mix of earned and unearned income, because it is based on the dependent's limited standard deduction.
+
+A taxpayer below the threshold should still file to recover withheld tax or to claim a refundable credit.
+
+<MultipleChoice id="MCQ-REG-00387">
+
+For 2026, the standard deduction is \$16,100 for a single filer and \$24,150 for a head of household. None of the following taxpayers is 65 or older, blind, or a dependent of another taxpayer. Which of them must file a 2026 federal income tax return?
+
+- [o] Cal, single, with \$900 of net profit from a lawn-mowing business
+  > Net earnings from self-employment are \$900 × 92.35% = \$831, which is \$400 or more, so Cal owes self-employment tax and must file even though his gross income is far below the standard deduction.
+- Avi, single, with \$14,000 of wages and \$1,500 of income tax withheld
+  > Avi's gross income is below the \$16,100 threshold, so he is not required to file. He should file anyway to get the \$1,500 of withholding refunded.
+- Bea, head of household, with \$22,000 of wages
+  > Bea's gross income is below the \$24,150 standard deduction for a head of household, which is her filing threshold.
+- Dee, single, with \$12,000 of interest and a \$20,000 cash gift from her aunt
+  > A gift is excluded from gross income, so Dee's gross income is only the \$12,000 of interest, below the \$16,100 threshold.
+
+The general filing threshold is gross income equal to the standard deduction for the taxpayer's filing status. Avi (\$14,000), Bea (\$22,000 against \$24,150), and Dee (\$12,000, because the gift is excluded) are all below it. Cal's gross income is only \$900, but a separate rule requires a return from anyone with net earnings from self-employment of \$400 or more, because self-employment tax is owed: \$900 × 92.35% = \$831.
+
+</MultipleChoice>
+
+---
+
+## Compensation for Services {/* #compensation-for-services */}
+
+### Wages, Salaries, Bonuses, and Tips {/* #wages-salaries-bonuses-and-tips */}
+
+All compensation for services is gross income, whether it is paid in cash, in property, or in digital assets. Property is valued at its fair market value when the employee receives it, and that value becomes the employee's basis, so only later appreciation is gain when the property is sold. Tips are included, and an employee who receives \$20 or more of cash tips in a month must report them to the employer. Overtime pay is wages like any other pay.
+
+The deductions for qualified tips and qualified overtime that apply for 2025 through 2028 do not exclude anything from gross income. They are subtracted later in computing taxable income (see [Adjustments and Deductions](./adjustments-and-deductions.md)), and the tips and overtime remain subject to Social Security and Medicare taxes.
+
+> **Example:** Polar Co. pays its controller a \$120,000 salary and also pays for a \$5,000 country club membership that the controller uses for personal recreation. The controller's gross income is \$125,000.
+
+<MultipleChoice id="MCQ-REG-00388">
+
+In 2026, Panda Industries pays Lina, its sales director, a salary of \$90,000 and a year-end bonus of 0.5 bitcoin, worth \$30,000 on the day she receives it. Panda also pays \$4,000 of dues for Lina's personal country club membership. In March 2027, Lina sells the bitcoin for \$33,000. What amount should Lina include in gross income for 2026 from her employment with Panda?
+
+- \$94,000
+  > This leaves out the bitcoin bonus, as if digital assets were taxed only when sold. Compensation paid in property, including digital assets, is income at its fair market value when received.
+- \$120,000
+  > This leaves out the club dues. An employer's payment of an employee's personal expense is compensation, and no exclusion covers country club dues.
+- [o] \$124,000
+  > Lina includes the \$90,000 salary, the bitcoin at its \$30,000 value when received, and the \$4,000 of personal club dues Panda paid for her.
+- \$127,000
+  > This values the bonus at the \$33,000 that Lina later received for the bitcoin. Compensation is measured when the property is received; the later increase is a separate capital gain in 2027.
+
+Compensation for services is gross income in whatever form it is paid. The bitcoin is income at its \$30,000 fair market value when Lina receives it, and the dues Panda pays for her personal membership are compensation too: \$90,000 + \$30,000 + \$4,000 = \$124,000. The \$30,000 also becomes Lina's basis in the bitcoin, so her March 2027 sale produces a \$3,000 capital gain (short-term, because she held it for less than a year) on her 2027 return.
+
+</MultipleChoice>
+
+### Fringe Benefits {/* #fringe-benefits */}
+
+A fringe benefit is taxable compensation unless a specific section excludes it. The exclusions the exam uses most are:
+
+| Benefit | Exclusion |
+|---|---|
+| Employer-paid health insurance and medical reimbursements (§§105, 106) | Fully excluded |
+| Group-term life insurance (§79) | Cost of the first \$50,000 of coverage |
+| Dependent care assistance (§129) | \$5,000 a year, rising to \$7,500 (\$3,750 MFS) starting in 2026 |
+| Educational assistance (§127) | \$5,250 a year, indexed for inflation starting in 2027 (\$5,400 for 2027), including employer payments on the employee's student loans (made permanent by OBBBA) |
+| Qualified transportation: transit passes and parking (§132(f)) | Indexed monthly limit (\$340 for 2026, \$350 for 2027) |
+| No-additional-cost services, employee discounts, working condition and de minimis fringes (§132) | Excluded |
+| Meals and lodging on the employer's premises for the employer's convenience (§119) | Excluded |
+| Employer contributions to the Trump account of an employee or the employee's dependent (§128) | Up to \$2,500 a year per employee, starting in 2026 |
+
+OBBBA also permanently ended two exclusions. Bicycle commuting reimbursements are now taxable, and so are moving expense reimbursements, except for members of the Armed Forces and certain intelligence-community employees.
+
+<MultipleChoice id="MCQ-REG-00389">
+
+In 2026, Polar Co. pays its sales manager, Iris, a salary of \$95,000. Polar also provides the following benefits:
+
+| Benefit | Amount |
+|---|---:|
+| Employer-paid premiums for Iris's health insurance | \$14,000 |
+| Group-term life insurance with \$50,000 of coverage (cost) | 300 |
+| Dependent care assistance under a qualified plan | 8,000 |
+| Reimbursement of moving expenses for a transfer to another office | 3,000 |
+
+Iris is not a member of the Armed Forces or the intelligence community. What amount should Iris include in gross income for 2026?
+
+- \$95,500
+  > This treats the moving reimbursement as excluded. OBBBA permanently ended that exclusion except for members of the Armed Forces and certain intelligence-community employees.
+- \$98,000
+  > This excludes all \$8,000 of dependent care assistance. Starting in 2026 the exclusion is \$7,500, so the other \$500 is income.
+- [o] \$98,500
+  > Iris includes her salary (\$95,000), the moving reimbursement (\$3,000), and the \$500 of dependent care assistance above the \$7,500 exclusion.
+- \$101,000
+  > This applies the old \$5,000 limit on dependent care assistance and includes \$3,000 of it. OBBBA raised the exclusion to \$7,500 starting in 2026.
+
+A fringe benefit is income unless a specific section excludes it. Employer-paid health insurance is fully excluded (§106), and so is the cost of the first \$50,000 of group-term life coverage (§79). Dependent care assistance is excluded up to \$7,500 starting in 2026, so \$500 of the \$8,000 is income. Moving expense reimbursements are taxable for anyone outside the Armed Forces and the intelligence community. Gross income is \$95,000 + \$3,000 + \$500 = \$98,500.
+
+</MultipleChoice>
+
+#### Group-Term Life Insurance Above \$50,000 {/* #group-term-life-insurance-above-50000 */}
+
+The §79 exclusion covers only the cost of the first \$50,000 of group-term life coverage. The cost of coverage above \$50,000 is taxable wages, but the amount included is not what the employer actually pays for the policy. It comes from the IRS's uniform premium table (Table I in the regulations), which sets a monthly cost for each \$1,000 of coverage based on the employee's age at the end of the year. The employee includes the Table I rate times each \$1,000 of coverage above \$50,000, times the number of months of coverage, less anything the employee paid for the coverage with after-tax dollars.
+
+The employer includes this amount in box 1 of Form W-2 (and shows it in box 12 with code C), and it is subject to Social Security and Medicare taxes. Coverage on the life of an employee's spouse or dependent works differently: it is excluded only as a de minimis fringe, when the death benefit is \$2,000 or less.
+
+> **Example:** Polar Co. provides Ezra, age 47, with \$200,000 of group-term life coverage all year. The Table I rate for ages 45 to 49 is \$0.15 per \$1,000 per month. Ezra includes 150 × \$0.15 × 12 = **\$270**, whatever Polar pays for the policy. If Ezra paid \$100 toward the coverage through after-tax payroll deductions, he would include \$170.
+
+<MultipleChoice id="MCQ-REG-00390">
+
+Panda Industries provides Mara, age 52, with \$150,000 of group-term life insurance coverage for all of 2026. Panda pays \$900 of premiums for the coverage, and Mara pays \$60 toward it through after-tax payroll deductions. Under the uniform premium table (Table I), the monthly cost for an employee aged 50 to 54 is \$0.23 per \$1,000 of coverage. What amount should Mara include in gross income for 2026 for this coverage?
+
+- [o] \$216
+  > The cost of the \$100,000 of coverage above \$50,000 is 100 × \$0.23 × 12 = \$276, less the \$60 Mara paid.
+- \$276
+  > This leaves out Mara's \$60 of after-tax payments. Amounts the employee pays for the coverage reduce the amount included.
+- \$354
+  > This applies the Table I rate to all \$150,000 of coverage (\$414 less \$60). The cost of the first \$50,000 of coverage is excluded.
+- \$540
+  > This uses the premiums Panda actually pays for the coverage above \$50,000 (\$900 × 100/150 = \$600, less \$60). The amount included is measured with the Table I rates, not the employer's cost.
+
+Only the cost of coverage above \$50,000 is income, and the cost is measured with the IRS's Table I rates rather than the premium the employer pays. Mara has \$100,000 of excess coverage, or 100 units of \$1,000, so the cost is 100 × \$0.23 × 12 = \$276. Her \$60 of after-tax payments reduce the amount included to \$216, which Panda reports as wages subject to Social Security and Medicare taxes.
+
+</MultipleChoice>
+
+#### Qualified Employee Discounts {/* #qualified-employee-discounts */}
+
+An employee discount is excluded under §132 only up to a limit that reflects what the employer gives up. For **merchandise**, the excluded discount cannot exceed the employer's **gross profit percentage** times the price charged to customers, so the employer may sell to employees at its cost but not below it. For **services**, the limit is **20%** of the price charged to customers. Any discount above the limit is taxable wages. The exclusion applies only to property or services the employer offers to customers in the line of business in which the employee works, and never to real estate or to investment property such as stock or gold coins.
+
+A **no-additional-cost service** is a separate exclusion with no dollar limit: a service the employer sells to customers in the employee's line of business that costs the employer nothing substantial to provide to the employee, such as a standby airline seat or a hotel room that would otherwise sit empty.
+
+> **Example:** Grizzly Inc., a furniture retailer, earns a 30% gross profit percentage. It sells an employee a sofa priced at \$2,000 for \$1,200, an \$800 discount. The excluded discount is limited to 30% × \$2,000 = \$600, so the employee includes \$200 in wages.
+
+<MultipleChoice id="MCQ-REG-00391">
+
+Kodiak Outfitters sells outdoor gear and also runs guided canoe trips, and its employee, Rina, works in both lines of business. Kodiak's gross profit percentage on gear is 35%. In 2026, Kodiak sells Rina a tent priced to customers at \$1,000 for \$500, and a private guided trip priced to customers at \$2,000 for \$1,400. What amount of these discounts should Rina include in gross income for 2026?
+
+- \$0
+  > This treats both discounts as fully excluded. A qualified employee discount is excluded only up to the gross profit percentage for goods and 20% of the price for services.
+- \$150
+  > This excludes the whole \$600 discount on the trip, as if the 35% gross profit limit applied to it. A discount on services is excluded only up to 20% of the price.
+- \$200
+  > This excludes the whole \$500 discount on the tent. A discount on merchandise is excluded only up to the gross profit percentage of its price, \$350.
+- [o] \$350
+  > The tent discount exceeds 35% × \$1,000 = \$350 by \$150, and the trip discount exceeds 20% × \$2,000 = \$400 by \$200.
+
+A qualified employee discount on merchandise is excluded up to the employer's gross profit percentage times the customer price: 35% × \$1,000 = \$350, so \$150 of the \$500 tent discount is income. A discount on services is excluded up to 20% of the customer price: 20% × \$2,000 = \$400, so \$200 of the \$600 trip discount is income. Rina includes \$150 + \$200 = \$350. The private trip is not a no-additional-cost service, because Kodiak bears real costs, such as a guide's time, to provide it.
+
+</MultipleChoice>
+
+### Guaranteed Payments From a Partnership {/* #guaranteed-payments-from-a-partnership */}
+
+A **guaranteed payment** is a partnership's payment to a partner for services or for the use of capital, fixed without regard to partnership income. It is ordinary income to the partner, reported on Schedule E, whether or not the partnership has income for the year, and a guaranteed payment for services is subject to self-employment tax. See [Pass-Through Entity Reporting](./pass-through-entity-reporting.md).
+
+---
+
+## Investment Income {/* #investment-income */}
+
+### Interest {/* #interest */}
+
+Interest on bank accounts, certificates of deposit, corporate bonds, and U.S. Treasury obligations is taxable. Interest on **state and local (municipal) bonds** is excluded under §103, although interest on private activity bonds can be an AMT preference. Treasury interest runs the other way at the state level: it is taxable federally but exempt from state income tax.
+
+<MultipleChoice id="MCQ-REG-00392">
+
+In 2026, Omar receives the following interest:
+
+| Source | Amount |
+|---|---:|
+| Certificate of deposit at Kodiak Bank | \$1,500 |
+| U.S. Treasury notes | 2,000 |
+| General obligation bonds issued by his state | 3,000 |
+| Tax-exempt private activity bonds issued by a city | 800 |
+| Panda Industries corporate bonds | 1,000 |
+
+What amount of interest should Omar include in gross income on his 2026 federal return?
+
+- \$2,500
+  > This excludes the Treasury interest. Interest on U.S. Treasury obligations is exempt from state income tax, but it is taxable on the federal return.
+- [o] \$4,500
+  > The bank, Treasury, and corporate bond interest is taxable: \$1,500 + \$2,000 + \$1,000. Interest on state and local bonds, including the city's private activity bonds, is excluded under §103.
+- \$5,300
+  > This includes the private activity bond interest. That interest can be an AMT preference, but it is still excluded from gross income for the regular tax.
+- \$8,300
+  > This includes all of the interest. Interest on bonds issued by a state or a city is excluded from gross income under §103.
+
+Interest on bank deposits, corporate bonds, and U.S. Treasury obligations is taxable on the federal return: \$1,500 + \$2,000 + \$1,000 = \$4,500. Interest on state and local bonds is excluded under §103, and that includes the \$800 on the city's tax-exempt private activity bonds, although that interest may be added back for the AMT. The Treasury interest works the other way: it is exempt from state income tax but fully taxable on the federal return.
+
+</MultipleChoice>
+
+#### Bonds Bought Between Interest Dates {/* #bonds-bought-between-interest-dates */}
+
+Bond interest accrues every day but is paid only on fixed dates, usually twice a year. When a bond changes hands between those dates, the buyer pays the seller the interest accrued since the last payment date on top of the price of the bond, and the tax law splits the interest the same way. The **seller** reports the accrued interest received from the buyer as interest income, not as part of the amount realized on the sale. The **buyer** receives the full payment on the next interest date but reports as income only the part that accrued after the purchase. The accrued interest the buyer paid is a return of the buyer's own money: it reduces the buyer's interest income and is not added to the bond's basis. (On Schedule B, the buyer lists the full payment shown on Form 1099-INT and then subtracts the accrued interest.)
+
+> **Example:** On April 1, Pilar buys a \$100,000 corporate bond at par. It pays 6% interest, \$3,000 each June 30 and December 31. She pays the seller \$100,000 plus \$1,500 of interest accrued since January 1. She receives \$6,000 of interest during the year but reports only \$6,000 - \$1,500 = **\$4,500**, and her basis in the bond is \$100,000. The seller reports the \$1,500 as interest income.
+
+<MultipleChoice id="MCQ-REG-00393">
+
+On April 1, 2026, Quinn buys a \$60,000 Polar Co. bond at par. The bond pays 6% interest, \$1,800 each June 30 and December 31. Quinn pays the seller \$60,000 for the bond plus \$900 of interest accrued since January 1, and he receives both 2026 interest payments. At December 31, 2026, the bond's market value is \$61,500. What amount of interest income should Quinn report for 2026, and what is his basis in the bond, respectively?
+
+- \$1,800; \$60,000
+  > This treats the whole June 30 payment as the seller's. Only the \$900 that accrued before April 1 belonged to the seller; the other \$900 of that payment is Quinn's interest.
+- [o] \$2,700; \$60,000
+  > Quinn reports the \$3,600 he received less the \$900 of accrued interest he paid the seller, and his basis is the \$60,000 he paid for the bond itself.
+- \$3,600; \$60,000
+  > This reports every dollar Quinn received. The \$900 of accrued interest he paid the seller is a return of his own money, not income to him.
+- \$3,600; \$60,900
+  > This adds the accrued interest to the bond's basis. Accrued interest paid at purchase reduces the buyer's interest income instead of increasing basis.
+
+When a bond is bought between interest dates, the interest accrued before the purchase is income to the seller, not the buyer. Quinn receives \$1,800 + \$1,800 = \$3,600 but reports \$3,600 - \$900 = \$2,700, the interest that accrued while he owned the bond (April through December, 9 months at \$300). His basis is the \$60,000 price of the bond. The \$61,500 year-end value does not matter, because the change in value is not realized until he sells.
+
+</MultipleChoice>
+
+### Dividends {/* #dividends */}
+
+**Qualified dividends** are taxed at the long-term capital gain rates of 0%, 15%, or 20%. To qualify, the dividend must come from a U.S. corporation (or a qualifying foreign corporation), and the shareholder must have held the stock for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date. Other dividends are taxed at ordinary rates. Some payments called "dividends" are not dividends at all: the "dividends" a credit union, a cooperative bank, or a savings and loan association credits on a deposit or share account are interest, taxed at ordinary rates.
+
+<MultipleChoice id="MCQ-REG-00394">
+
+In 2026, Rosa receives the following amounts:
+
+| Payment | Amount |
+|---|---:|
+| Dividends on Polar Co. common stock she has owned for three years | \$1,200 |
+| Dividend on Grizzly Inc. common stock she bought 10 days before the ex-dividend date and sold 20 days after it | 800 |
+| "Dividends" credited to her share account at a credit union | 500 |
+| Dividends on stock of a foreign corporation listed on the New York Stock Exchange, owned for two years | 300 |
+
+What amount of Rosa's 2026 income is taxed as qualified dividends?
+
+- \$1,200
+  > This leaves out the foreign corporation's dividend. A dividend from a foreign corporation whose stock trades on an established U.S. securities market can be qualified, and Rosa met the holding period.
+- [o] \$1,500
+  > The Polar dividends (\$1,200) and the foreign corporation's dividend (\$300) qualify. The Grizzly dividend fails the holding period, and the credit union payment is interest.
+- \$2,000
+  > This counts the credit union "dividends." Amounts credited on a credit union share account are interest, taxed at ordinary rates.
+- \$2,300
+  > This counts the Grizzly dividend. Rosa held that stock for only about 30 days, not more than 60 days during the 121-day period around the ex-dividend date.
+
+A dividend is qualified only if it comes from a U.S. corporation or a qualified foreign corporation (including one whose stock trades on an established U.S. market) and the shareholder holds the stock for more than 60 days during the 121-day period that begins 60 days before the ex-dividend date. The Polar and foreign dividends meet both tests, so \$1,200 + \$300 = \$1,500 is taxed at the 0%, 15%, or 20% rates. The Grizzly dividend is an ordinary dividend taxed at ordinary rates, and the credit union payment is interest income.
+
+</MultipleChoice>
+
+### Rents {/* #rents */}
+
+Rental income is included in gross income and reduced by rental expenses such as mortgage interest, property taxes, insurance, repairs, and depreciation. A net rental loss is generally passive.
+
+Gross rental income includes more than the monthly checks. **Advance rent** is income in the year received, whatever period it covers and whatever the landlord's accounting method. A **security deposit** the landlord must return is not income when received; any part the landlord keeps because the tenant broke the lease or damaged the property is income in the year it is kept. An expense the tenant pays on the landlord's behalf, such as a property tax bill deducted from the rent, is rent (and the landlord may deduct the expense as if he or she had paid it).
+
+> **Example:** Kodiak Inc.'s sole shareholder owns a duplex that produces \$18,000 of rent and \$22,000 of deductible expenses, a \$4,000 loss. Because the owner actively participates and has modified AGI under \$100,000, the loss can offset nonpassive income under the \$25,000 rental allowance described in [Loss Limitations](./loss-limitations.md).
+
+<MultipleChoice id="MCQ-REG-00395">
+
+Nadia owns a house that she rents for \$2,000 a month. Her first tenant moved out on June 30, 2026, and Nadia kept \$1,000 of his security deposit to cover damage that cost her \$900 to repair. The new tenant moved in on July 1, paying a \$3,000 security deposit that Nadia must return at the end of the lease. In August, the new tenant paid Nadia's \$600 property tax bill and deducted it from that month's rent. Nadia received the rest of the rent for every month of 2026, and on December 28, 2026, she also received \$2,000 of rent for January 2027. What amount of gross rental income should Nadia report for 2026?
+
+- \$25,000
+  > This leaves out the January 2027 rent received in December. Advance rent is income in the year it is received.
+- \$26,000
+  > This leaves out the \$1,000 of the first tenant's deposit that Nadia kept. A deposit becomes income when the landlord keeps it.
+- \$26,400
+  > This leaves out the property tax the tenant paid in place of rent. An expense a tenant pays for the landlord is rental income, which Nadia can then deduct as property tax.
+- [o] \$27,000
+  > Nadia reports \$23,400 of cash rent, the \$600 tax paid by the tenant, the \$2,000 of advance rent, and the \$1,000 deposit she kept.
+
+Nadia received \$24,000 - \$600 = \$23,400 of cash rent for 2026. The \$600 the tenant paid toward her property tax is also rent, the \$2,000 for January 2027 is advance rent taxed when received, and the \$1,000 she kept from the first deposit is income in the year she kept it: \$23,400 + \$600 + \$2,000 + \$1,000 = \$27,000. The new tenant's \$3,000 deposit is not income, because Nadia must return it. The \$900 repair and the \$600 property tax are rental expenses deducted against that income, not reductions of gross rental income.
+
+</MultipleChoice>
+
+---
+
+## Retirement Income and Social Security {/* #retirement-income-and-social-security */}
+
+Distributions from a traditional IRA, a 401(k), or a pension are ordinary income, except for any part that returns the taxpayer's after-tax contributions (basis). A **qualified Roth distribution** (the account has been open at least 5 years and the owner is 59½ or older, disabled, or deceased, or, for a Roth IRA, uses up to \$10,000 for a first-time home purchase) is entirely tax free. A distribution before age 59½ generally also carries a 10% additional tax, with exceptions for death, disability, and a series of substantially equal periodic payments, among others. A rollover completed within 60 days is not taxable.
+
+**Social Security benefits** are partly taxable once **provisional income** (AGI before the benefits, plus tax-exempt interest, plus half of the benefits) passes a base amount. The base amounts are fixed by statute:
+
+| Provisional Income | Single, HOH | MFJ | Portion of Benefits Taxable |
+|---|---|---|---|
+| Below the first base amount | Under \$25,000 | Under \$32,000 | None |
+| Between the base amounts | \$25,000 to \$34,000 | \$32,000 to \$44,000 | Up to 50% |
+| Above the second base amount | Over \$34,000 | Over \$44,000 | Up to 85% |
+
+An MFS filer who lived with his or her spouse at any time during the year has a base amount of zero, so up to 85% of benefits are taxable. The new senior deduction did not change these rules.
+
+**Computing the taxable amount.** Between the two base amounts, the taxable portion is the **lesser** of 50% of the benefits or 50% of provisional income above the first base amount. Above the second base amount, it is the lesser of 85% of the benefits or the sum of two pieces: 85% of provisional income above the second base amount, plus the smaller of 50% of the benefits or \$4,500 (\$6,000 MFJ). The worksheet in the Form 1040 instructions follows the same steps.
+
+> **Example:** Hector, who is single, has \$22,000 of pension and interest income, \$2,000 of tax-exempt interest, and \$14,000 of Social Security benefits. His provisional income is \$22,000 + \$2,000 + \$7,000 = \$31,000, between \$25,000 and \$34,000. The taxable amount is the lesser of \$7,000 (50% of the benefits) or 50% × (\$31,000 - \$25,000) = \$3,000, so **\$3,000**. If his pension and interest were \$40,000 instead, provisional income would be \$49,000. Then 85% × (\$49,000 - \$34,000) = \$12,750, plus the smaller of \$7,000 or \$4,500, gives \$17,250. That is more than 85% of his benefits (\$11,900), so **\$11,900** would be taxable.
+
+<MultipleChoice id="MCQ-REG-00396">
+
+In 2026, Rita, who is single and 68, receives \$12,000 of Social Security benefits. Her other income is \$20,000 of taxable pension and interest income, and she also receives \$3,000 of interest on municipal bonds. She has no adjustments to income. What amount of Rita's Social Security benefits is taxable for 2026?
+
+- \$500
+  > This leaves the municipal bond interest out of provisional income. Tax-exempt interest is excluded from gross income, but it is added back in measuring provisional income.
+- [o] \$2,000
+  > Provisional income is \$20,000 + \$3,000 + \$6,000 = \$29,000, and 50% of the \$4,000 above the \$25,000 base amount is less than 50% of the benefits.
+- \$4,000
+  > This taxes the full \$4,000 by which provisional income exceeds the \$25,000 base amount. Between the base amounts, only half of that excess is taxable, up to half of the benefits.
+- \$6,000
+  > This is 50% of the benefits, the most that can be taxable between the two base amounts. The taxable amount is the lesser of that or 50% of provisional income above \$25,000.
+
+Provisional income is AGI before the benefits (\$20,000), plus tax-exempt interest (\$3,000), plus half of the benefits (\$6,000), or \$29,000. That falls between the \$25,000 and \$34,000 base amounts for a single filer, so the taxable portion is the lesser of 50% of the benefits (\$6,000) or 50% × (\$29,000 - \$25,000) = \$2,000. The base amounts are fixed by statute, and Rita's senior deduction, which comes later on the return, does not change this computation.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00397">
+
+In 2026, Gail, who is 62 and retired, receives the following distributions. She has never made a nondeductible contribution to a traditional IRA.
+
+| Distribution | Amount |
+|---|---:|
+| Pension from Polar Co., of which \$3,000 is a return of her after-tax contributions | \$18,000 |
+| Withdrawal from a Roth IRA she opened in 2014 | 10,000 |
+| Withdrawal from a traditional IRA at Kodiak Bank, all of which she deposited in another traditional IRA 40 days later | 25,000 |
+| Withdrawal from another traditional IRA, which she kept | 6,000 |
+
+What amount of these distributions should Gail include in gross income for 2026?
+
+- [o] \$21,000
+  > Gail includes the pension less her after-tax contributions (\$15,000) and the traditional IRA withdrawal she kept (\$6,000).
+- \$24,000
+  > This taxes the whole pension. The part of a distribution that returns the taxpayer's after-tax contributions is a tax-free recovery of basis.
+- \$31,000
+  > This taxes the Roth IRA withdrawal. Gail is over 59½ and the account has been open more than 5 years, so it is a qualified distribution and entirely tax free.
+- \$46,000
+  > This taxes the withdrawal that Gail redeposited. Money rolled over to another IRA within 60 days is not taxable.
+
+Retirement distributions are ordinary income except for the part that returns after-tax contributions, so the pension adds \$18,000 - \$3,000 = \$15,000, and the traditional IRA withdrawal she kept adds all \$6,000. The Roth IRA withdrawal is a qualified distribution, because the account has been open at least 5 years and Gail is over 59½, so it is tax free. The \$25,000 she redeposited within 60 days is a rollover and is not taxed. Gross income from the distributions is \$15,000 + \$6,000 = \$21,000, and because Gail is over 59½, none of it bears the 10% additional tax.
+
+</MultipleChoice>
+
+### Annuities and the Exclusion Ratio {/* #annuities-and-the-exclusion-ratio */}
+
+A commercial annuity bought with after-tax dollars pays the buyer's investment back a little at a time. Each payment is split by the **exclusion ratio**, the investment in the contract divided by the expected return. For a life annuity, the expected return is the annual payment times the annuitant's life expectancy from the IRS tables, which a question will give. That fraction of each payment is a tax-free return of capital, and the rest is ordinary income.
+
+The ratio stays fixed, with an adjustment at each end. Once the annuitant has recovered the entire investment tax free, by outliving the life expectancy, every later payment is fully taxable. If the annuitant dies before recovering it and nothing more is payable under the contract, the unrecovered investment is deductible on the annuitant's final return. Payments from a qualified employer plan that include after-tax contributions use a different computation, the simplified method, which divides the investment by a number of expected monthly payments set by the annuitant's age.
+
+> **Example:** Lou, 70, pays \$96,000 for an annuity that pays \$800 a month for life, starting in January. His life expectancy under the IRS tables is 16 years, so the expected return is \$800 × 12 × 16 = \$153,600, and the exclusion ratio is \$96,000 / \$153,600 = 62.5%. Of each year's \$9,600, \$6,000 is excluded and \$3,600 is taxable. After 16 years, when all \$96,000 has been recovered, the full \$9,600 is taxable each year.
+
+<MultipleChoice id="MCQ-REG-00398">
+
+In January 2026, Rhea, age 68, pays \$84,000 for a commercial annuity that pays her \$500 a month for life, starting February 1, 2026. Her life expectancy under the IRS tables is 17.5 years. She receives 11 payments in 2026. What amount of the annuity payments should Rhea include in gross income for 2026?
+
+- [o] \$1,100
+  > The expected return is \$500 × 12 × 17.5 = \$105,000, so 80% of each payment is excluded. Of the \$5,500 received, \$1,100 is taxable.
+- \$1,200
+  > This is the taxable part of 12 payments. Rhea received only 11 payments in 2026, because the annuity started on February 1.
+- \$4,400
+  > This is the excluded part of the payments. The exclusion ratio gives the tax-free part; the taxable part is the remaining 20%.
+- \$5,500
+  > This taxes every payment in full. Part of each payment returns Rhea's \$84,000 investment and is excluded.
+
+The exclusion ratio is the investment divided by the expected return: \$84,000 / (\$500 × 12 × 17.5) = \$84,000 / \$105,000 = 80%. Rhea received 11 × \$500 = \$5,500 in 2026, of which 80%, or \$4,400, is a tax-free return of her investment, and 20%, or \$1,100, is ordinary income. The same ratio applies to each payment until she has recovered the full \$84,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00399">
+
+In 2020, Sol paid \$52,000 for a life annuity with no refund feature that pays \$8,000 each December. His exclusion ratio is 62.5%, so \$5,000 of each payment has been excluded. Sol received six payments, in 2020 through 2025, and died in March 2026 before the next payment. What amount, if any, is deductible on Sol's final return because of the annuity?
+
+- \$0
+  > This treats the unrecovered investment as lost at death. When payments stop at death before the investment has been recovered, the unrecovered amount is deductible on the final return.
+- [o] \$22,000
+  > Sol excluded 6 × \$5,000 = \$30,000 of his \$52,000 investment, so \$22,000 was never recovered and is deductible.
+- \$30,000
+  > This is the part of the investment Sol already recovered tax free. The deduction is for the part he did not recover.
+- \$52,000
+  > This deducts the whole investment, ignoring the \$30,000 already excluded from the six payments he received.
+
+An annuitant who dies before recovering the full investment through the exclusion ratio deducts the unrecovered investment on the final return, as long as nothing more is payable to a beneficiary. Sol's six payments returned 6 × \$5,000 = \$30,000 tax free, leaving \$52,000 - \$30,000 = \$22,000 unrecovered, which is deductible on his 2026 final return.
+
+</MultipleChoice>
+
+### Exceptions to the 10% Additional Tax {/* #exceptions-to-the-10-additional-tax */}
+
+A distribution before age 59½ from a traditional IRA or an employer plan such as a 401(k) is ordinary income, and it also bears a **10% additional tax** on the part included in gross income (§72(t)). A return of after-tax basis and a rollover completed within 60 days therefore escape it. Several exceptions apply to both kinds of account, among them death, disability, a series of substantially equal periodic payments, and medical expenses above 7.5% of AGI. Others apply to only one kind, and the exam likes to mix them up:
+
+| Exception | IRA | Employer Plan |
+|---|---|---|
+| Separation from service in or after the year the employee turns 55 | No | Yes |
+| Payment to a former spouse under a qualified domestic relations order | No | Yes |
+| Qualified higher education expenses | Yes | No |
+| First-time home purchase, up to \$10,000 lifetime | Yes | No |
+| Health insurance premiums paid while unemployed | Yes | No |
+
+> **Example:** Wren, 50, takes \$12,000 from her traditional IRA and \$8,000 from her 401(k) to pay her son's college tuition. Both amounts are ordinary income. The IRA withdrawal escapes the 10% tax under the education exception, but the 401(k) withdrawal does not, so her additional tax is 10% × \$8,000 = \$800.
+
+<MultipleChoice id="MCQ-REG-00400">
+
+In 2026, Kim, age 56, receives the following distributions. She has never made a nondeductible or after-tax contribution to any of the accounts, and she rolls over none of the amounts.
+
+| Distribution | Amount |
+|---|---:|
+| From her 401(k) at Polar Co., after she left her job there in March 2026 | \$40,000 |
+| From her traditional IRA, used to pay her daughter's college tuition | 10,000 |
+| From her traditional IRA, used to buy a car | 15,000 |
+
+What is Kim's 10% additional tax on early distributions for 2026?
+
+- [o] \$1,500
+  > Only the IRA withdrawal used to buy the car is subject to the additional tax: 10% × \$15,000.
+- \$2,500
+  > This taxes the IRA withdrawal for college tuition. Qualified higher education expenses are an exception for IRA distributions.
+- \$5,500
+  > This taxes the 401(k) distribution. Kim left Polar in a year in which she was 55 or older, so the separation-from-service exception covers distributions from that employer's plan.
+- \$6,500
+  > This taxes every distribution because Kim is under 59½. Both the separation-from-service exception and the education exception apply here.
+
+All three distributions are ordinary income, but the 10% additional tax applies only where no exception does. The 401(k) distribution follows a separation from service in a year in which Kim was 55 or older, an exception for employer plans. The IRA distribution for her daughter's tuition falls under the higher education exception for IRAs. The IRA distribution used to buy a car has no exception, so the additional tax is 10% × \$15,000 = \$1,500.
+
+</MultipleChoice>
+
+---
+
+## Other Common Inclusions {/* #other-common-inclusions */}
+
+**Alimony** received under a divorce or separation instrument executed before 2019 is income; under a later instrument it is not. See [Adjustments and Deductions](./adjustments-and-deductions.md) for the full rules.
+
+**Unemployment compensation** is fully taxable.
+
+**Prizes and awards** are taxable at fair market value, unless the winner of certain achievement awards assigns the award directly to a charity.
+
+**Gambling winnings** are included in full. Gambling losses are deductible only as an itemized deduction, limited to winnings, and starting in 2026 only 90% of losses count.
+
+**Damages** depend on what they compensate. Compensatory damages for a **personal physical injury or physical sickness** are excluded under §104(a)(2). Damages for emotional distress not caused by a physical injury, for lost profits, or for back pay are taxable. **Punitive damages** are always taxable, even in a physical injury case.
+
+> **Example:** Dana is injured in a car accident and receives \$300,000 of compensatory damages for her injuries plus \$100,000 of punitive damages. She excludes the \$300,000 and includes the \$100,000 in gross income.
+
+**Discharge of indebtedness.** When a lender forgives debt, the borrower generally has gross income equal to the amount forgiven. The main exclusions apply when the debt is discharged in a Title 11 bankruptcy; when the taxpayer is insolvent (to the extent of the insolvency); for qualified farm debt or qualified real property business debt; and for qualified principal residence debt, but only if it was discharged before 2026 or under a written arrangement entered into before 2026. Student loans discharged because of the student's death or total and permanent disability are permanently excluded starting in 2026, but the broader exclusion for most other student loan discharges ended after 2025. A taxpayer who excludes canceled debt generally reduces tax attributes such as NOLs and basis.
+
+> **Example:** Ivan owes \$200,000 on a business loan, and the lender accepts \$150,000 in full settlement, canceling \$50,000. Just before the discharge, Ivan has assets of \$500,000 and liabilities of \$600,000, so he is insolvent by \$100,000. Because his insolvency exceeds the \$50,000 discharged, he excludes the entire \$50,000.
+
+<MultipleChoice id="MCQ-REG-00401">
+
+In 2026, Kodiak Bank agrees to settle Rosa's \$200,000 business loan for \$120,000, canceling \$80,000. Immediately before the cancellation, Rosa's assets have a fair market value of \$450,000, and her liabilities, including the full loan, total \$500,000. Rosa is not in bankruptcy, and the loan is not qualified farm debt or qualified real property business debt. What amount of the canceled debt must Rosa include in gross income for 2026?
+
+- \$0
+  > This excludes the entire discharge. Outside bankruptcy, the insolvency exclusion is limited to the amount by which liabilities exceed the value of assets, here \$50,000.
+- [o] \$30,000
+  > Rosa is insolvent by \$500,000 - \$450,000 = \$50,000 just before the discharge, so she excludes \$50,000 of the \$80,000 canceled and includes the other \$30,000.
+- \$50,000
+  > This is the amount Rosa excludes, not the amount she includes. The insolvency exclusion covers the discharge up to the \$50,000 of insolvency.
+- \$80,000
+  > This ignores the insolvency exclusion. A taxpayer whose liabilities exceed the fair market value of his or her assets excludes canceled debt to the extent of the insolvency.
+
+Canceled debt is gross income unless an exclusion applies. A discharge in a Title 11 bankruptcy case is excluded in full, but an insolvent taxpayer outside bankruptcy excludes the discharge only to the extent liabilities exceed the fair market value of assets immediately before it: \$500,000 - \$450,000 = \$50,000. Rosa excludes \$50,000 and includes \$80,000 - \$50,000 = \$30,000. She must also reduce tax attributes, such as an NOL or the basis of her property, by the \$50,000 excluded.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00402">
+
+In 2026, Tara receives the following:
+
+| Item | Amount |
+|---|---:|
+| Compensatory damages for a broken arm suffered in a car accident | \$60,000 |
+| Punitive damages awarded in the same lawsuit | 25,000 |
+| Damages for emotional distress caused by a former employer's harassment, with no physical injury or sickness | 15,000 |
+| Unemployment compensation | 4,000 |
+| Alimony under a divorce decree executed in 2020 | 12,000 |
+
+What amount should Tara include in gross income for 2026?
+
+- \$19,000
+  > This excludes the punitive damages because the lawsuit was about a physical injury. Punitive damages are always taxable, even in a physical injury case.
+- \$29,000
+  > This excludes the emotional distress damages. Only damages for a personal physical injury or physical sickness are excluded, and Tara's distress did not come from one.
+- \$40,000
+  > This excludes the unemployment compensation. Unemployment compensation is fully taxable.
+- [o] \$44,000
+  > Tara includes the punitive damages (\$25,000), the emotional distress damages (\$15,000), and the unemployment compensation (\$4,000).
+
+Compensatory damages for a personal physical injury are excluded under §104(a)(2), so the \$60,000 for Tara's broken arm is not income. Punitive damages are taxable even in a physical injury case, damages for emotional distress not caused by a physical injury are taxable, and unemployment compensation is fully taxable. Alimony is income only under an instrument executed before 2019, so the payments under her 2020 decree are excluded. Gross income is \$25,000 + \$15,000 + \$4,000 = \$44,000.
+
+</MultipleChoice>
+
+---
+
+## Digital Assets {/* #digital-assets */}
+
+The 2027 REG blueprint names digital assets in its capital gain task. The IRS treats a **digital asset** (convertible virtual currency such as bitcoin, a stablecoin, or a non-fungible token) as **property**, not currency. That one rule explains most of the results.
+
+**Ordinary income when received.** Digital assets paid as wages are W-2 wages, and digital assets paid to an independent contractor are self-employment income on Schedule C. Staking and mining rewards, and new tokens received in a hard-fork airdrop, are ordinary income equal to their fair market value when the taxpayer gains control of them. That value becomes the taxpayer's basis in the units received.
+
+**Capital gain or loss on disposition.** Selling a digital asset for dollars, exchanging it for a different digital asset, or spending it on goods or services is a taxable disposition. The gain or loss is the amount realized minus basis (generally cost plus fees), and it is long-term if the asset was held more than one year. A like-kind exchange is not available, because §1031 applies only to real property. An NFT that represents a collectible can be taxed at the 28% collectibles rate. Buying a digital asset with dollars, holding it, or moving it between one's own wallets is not a taxable event.
+
+**Reporting.** Brokers report sales on **Form 1099-DA** (gross proceeds since 2025, and basis for assets acquired in the account starting in 2026), the taxpayer reports each sale on Form 8949 and Schedule D, and every Form 1040 asks a yes-or-no question about digital asset transactions. When reviewing a return, compare the Forms 1099-DA and the taxpayer's own records against the gains reported, and remember that income received in digital assets (wages, staking rewards) does not appear on a 1099-DA at all. [Gains and Losses](../property-transactions/gains-and-losses.md) covers basis tracking, reporting, and the wash sale rule in more detail.
+
+> **Example:** In June 2025, Marcus buys 10 units of a digital asset for \$5,000 plus a \$50 fee, a basis of \$5,050. In August 2026 he exchanges all 10 units for a different token worth \$8,000. He has a **long-term capital gain of \$2,950** (\$8,000 - \$5,050), and his basis in the new token is \$8,000. In September 2026 he receives staking rewards worth \$300; he reports **\$300 of ordinary income** and takes a \$300 basis in those units.
+
+<MultipleChoice id="MCQ-REG-00403">
+
+During 2026, Marcus has the following digital asset transactions:
+
+| Transaction | Amount |
+|---|---:|
+| Staking rewards received, fair market value when he gains control of them | \$400 |
+| Units bought in 2024 for \$2,000, spent on a television worth | 5,000 |
+| New units bought with cash | 10,000 |
+| Units moved from an exchange account to his own wallet, fair market value | 7,000 |
+
+What amounts of ordinary income and capital gain should Marcus report for 2026, respectively?
+
+- \$0; \$3,000
+  > This defers the staking rewards until the units are sold. Staking rewards are ordinary income at their fair market value when the taxpayer gains control of them.
+- \$0; \$3,400
+  > This treats the staking rewards as capital gain. Rewards are ordinary income when received; only a later sale or exchange of the units produces capital gain or loss.
+- \$400; \$0
+  > This treats spending the units as a purchase rather than a disposition. Using a digital asset to buy goods is a taxable disposition, just like selling it for dollars.
+- [o] \$400; \$3,000
+  > The staking rewards are \$400 of ordinary income, and spending units with a \$2,000 basis on a \$5,000 television is a \$3,000 long-term capital gain.
+
+Because the IRS treats digital assets as property, each transaction is tested separately. The staking rewards are ordinary income of \$400, which also becomes Marcus's basis in those units. Spending units on a television is a disposition: the amount realized is the television's \$5,000 value, so the gain is \$5,000 - \$2,000 = \$3,000, long-term because he held the units for more than a year. Buying units with cash and moving units between his own accounts are not taxable events.
+
+</MultipleChoice>
+
+---
+
+## Capital Gains, Gifts, and Inherited Property {/* #capital-gains-gifts-and-inherited-property */}
+
+Gains from selling stocks, bonds, digital assets, and other investments are included in gross income. Each gain is classified as **long-term** if the asset was held more than one year and **short-term** otherwise, and the classification drives the netting process and the tax rate. How the taxpayer acquired the asset can change both basis and holding period:
+
+- **Gift:** the recipient generally takes the donor's basis, and the donor's holding period tacks on. If the property was worth less than the donor's basis at the time of the gift, a sale at a loss uses that lower fair market value instead, and the holding period then starts on the date of the gift.
+- **Inheritance:** basis is generally the fair market value at the date of death, and the holding period is automatically long-term.
+
+> **Example:** Lena receives stock as a gift. The donor's basis was \$4,000, the donor held it for three years, and it was worth \$9,000 on the date of the gift. Two months later Lena sells it for \$10,000, a long-term gain of \$6,000. Lena also inherits stock worth \$20,000 at the owner's death (the decedent's basis was \$5,000) and sells it a month later for \$21,000, a long-term gain of \$1,000.
+
+See [Determination of Basis](../property-transactions/determination-of-basis.md) and [Gains and Losses](../property-transactions/gains-and-losses.md) for the full basis rules and the netting of gains and losses.
+
+<MultipleChoice id="MCQ-REG-00404">
+
+On November 1, 2025, Theo's uncle gave him stock that the uncle had bought in 2018 for \$12,000. The stock was worth \$9,000 on the date of the gift, and no gift tax was paid. On May 20, 2026, Theo sold the stock for \$7,000. What is Theo's loss on the sale, and what is its holding period, respectively?
+
+- [o] \$2,000; short-term
+  > Because the stock was worth less than the donor's basis when given, Theo's basis for the loss is its \$9,000 value, and his holding period starts on the date of the gift.
+- \$2,000; long-term
+  > This uses the right basis but adds the uncle's holding period. When the lower fair market value is used for a loss, the holding period starts on the date of the gift.
+- \$5,000; long-term
+  > This uses the uncle's \$12,000 basis and holding period, the general rule for gifts. A sale at a loss uses the lower \$9,000 value at the date of the gift.
+- \$5,000; short-term
+  > This uses the uncle's \$12,000 basis. When property is worth less than the donor's basis at the time of the gift, a sale at a loss uses that lower value.
+
+A gift recipient generally takes the donor's basis and holding period. The exception applies here: the stock was worth \$9,000 at the date of the gift, less than the uncle's \$12,000 basis, and Theo sold it at a loss, so his basis for the loss is \$9,000 and his loss is \$9,000 - \$7,000 = \$2,000. Using the lower value also starts the holding period on November 1, 2025, so the loss is short-term. Had Theo sold for more than \$12,000, he would have used the uncle's basis and holding period and reported a long-term gain.
+
+</MultipleChoice>
+
+---
+
+## Major Exclusions {/* #major-exclusions */}
+
+| Item | Rule |
+|---|---|
+| Municipal bond interest (§103) | Excluded (private activity bond interest may be an AMT preference) |
+| Gifts and inheritances (§102) | The property received is excluded; income it later earns is taxable |
+| Life insurance proceeds paid at death (§101) | Excluded. If the policy was sold for value, proceeds above the buyer's cost and later premiums are taxable. When the proceeds are paid in installments, the amount payable at death is spread evenly over the payments and excluded; the rest of each payment is taxable interest. |
+| Scholarships (§117) | Amounts for tuition, required fees, books, supplies, and equipment are excluded for a degree candidate. Amounts for room and board, or paid for teaching or other services, are taxable. |
+| Damages for physical injury or sickness (§104) | Excluded (punitive damages are not) |
+| Qualified 529 plan distributions (§529) | Excluded when used for qualified education expenses (see below) |
+| HSA distributions for medical expenses (§223) | Excluded |
+| Qualifying fringe benefits | Excluded within the limits shown above |
+
+For **529 plans**, OBBBA broadened what counts as a qualified expense. Since July 4, 2025, K-12 expenses beyond tuition (curriculum and books, tutoring, standardized test fees, and educational therapies for students with disabilities) and recognized postsecondary credential programs qualify. Starting in 2026, the annual limit on K-12 distributions rises from \$10,000 to \$20,000.
+
+<MultipleChoice id="MCQ-REG-00405">
+
+In 2026, Mia, a full-time degree candidate at Polar University, receives a scholarship that pays her tuition of \$18,000, \$1,000 for books required for her courses, and \$9,000 for room and board. She is not required to perform any services for it. Mia is also the beneficiary of her late father's life insurance policy, which had a \$100,000 death benefit. She chose to receive it in five annual installments of \$22,000, and she received the first one in 2026. What amount should Mia include in gross income for 2026?
+
+- \$9,000
+  > This excludes the whole \$22,000 installment. Only the \$20,000 share of the death benefit is excluded; the extra \$2,000 is interest.
+- [o] \$11,000
+  > The \$9,000 for room and board is taxable, and \$2,000 of the installment is interest (\$22,000 less one-fifth of the \$100,000 death benefit).
+- \$12,000
+  > This also taxes the \$1,000 for books. For a degree candidate, scholarship amounts for tuition, fees, and books, supplies, and equipment required for courses are excluded.
+- \$31,000
+  > This taxes the whole life insurance installment. The death benefit is excluded under §101 even when paid over time; only the interest element is taxable.
+
+A scholarship is excluded under §117 only to the extent it pays tuition, required fees, and required books, supplies, and equipment for a degree candidate; the \$9,000 for room and board is income. Life insurance paid because of death is excluded, and when it is paid in installments, the \$100,000 payable at death is spread over the five payments: \$20,000 of each \$22,000 installment is excluded, and \$2,000 is taxable interest. Mia's gross income from these items is \$9,000 + \$2,000 = \$11,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00406">
+
+In 2021, Bruno, an investor, paid Sid, an unrelated individual, \$30,000 for an existing \$200,000 policy on Sid's life. Sid had paid \$20,000 of premiums before the sale, and Bruno paid another \$12,000 of premiums after buying the policy. Sid died in 2026, and Bruno received the \$200,000 death benefit in a lump sum. What amount should Bruno include in gross income for 2026?
+
+- \$0
+  > This applies the general exclusion for life insurance paid at death. When a policy has been sold for value, the exclusion is limited to the buyer's cost and the premiums the buyer paid later.
+- \$138,000
+  > This also subtracts the \$20,000 of premiums Sid paid before the sale. Bruno's exclusion is limited to what Bruno himself paid, for the policy and in later premiums.
+- [o] \$158,000
+  > The policy was sold for value, so Bruno excludes only his \$30,000 cost and the \$12,000 of premiums he paid later, and the rest of the proceeds is income.
+- \$170,000
+  > This subtracts the price Bruno paid but not the \$12,000 of premiums he paid after buying the policy, which are also excluded.
+
+Life insurance proceeds paid at death are normally excluded under §101, but a policy sold for value loses most of that exclusion. The buyer excludes only the amount paid for the policy and the premiums paid after the purchase: \$30,000 + \$12,000 = \$42,000. Bruno includes \$200,000 - \$42,000 = \$158,000. The premiums Sid paid before the sale were Sid's costs, not Bruno's, so they play no part in the computation.
+
+</MultipleChoice>
+
+### Gifts and Awards From an Employer {/* #gifts-and-awards-from-an-employer */}
+
+The §102 exclusion for gifts does not reach transfers from an employer to an employee (§102(c)). Whatever the employer calls them, they are compensation, unless another section excludes them. Two sections do.
+
+A **de minimis fringe** (§132(e)) is property or a service so small in value that accounting for it would be unreasonable: a holiday turkey or ham, flowers for a special occasion, occasional theater or sports tickets, or coffee in the break room. Cash and cash equivalents, such as gift cards, never qualify, however small the amount.
+
+An **employee achievement award** (§74(c)) is excluded if it is tangible personal property given for length of service or for safety achievement as part of a meaningful presentation, such as a dinner or ceremony. The exclusion is limited to \$400 a year per employee, or \$1,600 in total if some of the awards come from a written, nondiscriminatory qualified plan. When the award's value equals its cost, the amount above the limit is income. Cash, gift cards, vacations, meals, lodging, event tickets, and securities are not tangible personal property, so they are always taxable. A length-of-service award does not qualify during the employee's first five years of employment, or if the employee received another one in the same year or any of the four years before. A safety award does not qualify when it goes to a manager, administrator, clerical employee, or professional employee.
+
+> **Example:** At a dinner honoring her 20 years with Polar Co., Juno receives a \$350 watch. Polar has no qualified plan. In December she also receives a \$50 gift card and a holiday ham. The watch is an excluded achievement award and the ham is a de minimis fringe, but the gift card is a cash equivalent, so Juno includes \$50.
+
+<MultipleChoice id="MCQ-REG-00407">
+
+In December 2026, Grizzly Inc. gives each of its employees "holiday gifts" of \$500 in cash, a \$75 grocery store gift card, and a \$40 ham. Ty, a Grizzly employee, receives all three. Ty's aunt also gives him \$2,000 in cash for the holidays. What amount should Ty include in gross income for 2026 from these items?
+
+- \$0
+  > This treats Grizzly's holiday gifts as excluded gifts. Transfers from an employer to an employee are compensation, not gifts, unless another section excludes them.
+- \$500
+  > This treats the gift card as a de minimis fringe like the ham. Gift cards are cash equivalents, which are never de minimis, however small.
+- [o] \$575
+  > The \$500 of cash and the \$75 gift card are compensation; the ham is a de minimis fringe, and the aunt's cash is an excluded gift.
+- \$615
+  > This also taxes the \$40 ham. A holiday ham or turkey of modest value is a classic de minimis fringe and is excluded.
+
+Section 102(c) denies the gift exclusion for transfers from an employer to an employee, so Grizzly's "holiday gifts" are compensation unless a specific exclusion applies. The ham is property of small value and qualifies as a de minimis fringe under §132(e), but cash and the gift card, a cash equivalent, never do. Ty includes \$500 + \$75 = \$575. His aunt's \$2,000 comes from detached generosity, not employment, so it is an excluded gift under §102.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00408">
+
+Kodiak Corp. has no qualified plan for employee achievement awards. In 2026, it presents the following awards at a ceremony for its employees. None of the four employees has received an award from Kodiak in an earlier year. Which employee may exclude the entire award from gross income?
+
+- Ava, a plant manager, who receives a \$300 clock for her safety record
+  > Safety achievement awards do not qualify for the exclusion when they go to a manager, administrator, clerical employee, or professional employee, so Ava's clock is compensation.
+- Ben, in his third year of employment, who receives a \$200 watch for length of service
+  > A length-of-service award does not qualify during the employee's first five years of employment, so Ben's watch is compensation.
+- Cy, after 15 years, who receives a \$600 television for length of service
+  > The award qualifies, but the exclusion is limited to \$400 when there is no qualified plan, so Cy includes the other \$200.
+- [o] Dot, after 10 years, who receives a \$350 watch for length of service
+  > The watch is tangible personal property given for length of service after five years, at a ceremony, and within the \$400 limit.
+
+An employee achievement award is excluded under §74(c) when it is tangible personal property given for length of service or safety achievement as part of a meaningful presentation, up to \$400 a year without a qualified plan. Dot's \$350 watch, given after 10 years, meets every condition. Ava's safety award fails because she is a manager, Ben's length-of-service award comes in his first five years, and Cy's \$600 award is excluded only up to \$400.
+
+</MultipleChoice>
+
+---
+
+## Timing and Attribution Rules {/* #timing-and-attribution-rules */}
+
+### Constructive Receipt {/* #constructive-receipt */}
+
+Income is taxable when it is credited to the taxpayer's account, set apart, or otherwise made available without substantial restriction, even if the taxpayer has not physically received it. A taxpayer cannot defer income by declining to pick it up. A check is income when it is received, even if it arrives too late to deposit until the next year. The doctrine does not reach an amount the payer has not yet made available, such as a bonus that is approved in December but cannot be paid or drawn on until a later year.
+
+:::tip[Exam Tip]
+
+A year-end bonus check that is available for pickup on December 30 is taxable that year even if the employee waits until January 2 to collect it.
+
+:::
+
+<MultipleChoice id="MCQ-REG-00409">
+
+Dana is a cash-method taxpayer who works as a salaried designer and also does freelance design work. In 2026 she receives the following:
+
+| Item | Amount |
+|---|---:|
+| Salary paid during 2026 | \$80,000 |
+| Year-end bonus check, available for pickup on December 30, 2026, which Dana collects on January 3, 2027 | 5,000 |
+| Interest credited to her savings account on December 31, 2026, and withdrawn in February 2027 | 300 |
+| Client's check for freelance work, received on December 31, 2026, after her bank closed, and deposited on January 2, 2027 | 2,000 |
+| Bonus approved by her employer in December 2026, payable and available only in March 2027 | 2,000 |
+
+What amount should Dana include in gross income for 2026?
+
+- \$82,300
+  > This leaves out the bonus check that was available on December 30. Income made available without restriction is constructively received, even if the taxpayer waits to collect it.
+- \$85,300
+  > This leaves out the client's check because Dana could not deposit it until January. A check is income when it is received.
+- [o] \$87,300
+  > Dana includes her salary, the bonus check available in December, the interest credited to her account, and the client's check received on December 31.
+- \$89,300
+  > This also includes the bonus that will not be available until March 2027. Constructive receipt requires that the amount be made available, and this one was not.
+
+A cash-method taxpayer reports income when it is actually or constructively received. The \$5,000 bonus check and the \$300 of interest were made available to Dana in 2026, so she constructively received them then, whenever she collected them. The client's check was actually received on December 31, so it is 2026 income even though she deposited it in January. The bonus payable in March 2027 was not available to her in any form during 2026, so it is 2027 income. Gross income is \$80,000 + \$5,000 + \$300 + \$2,000 = \$87,300.
+
+</MultipleChoice>
+
+### Assignment of Income {/* #assignment-of-income */}
+
+Income is taxed to the person who **earns** it. In *Lucas v. Earl* (1930), the Supreme Court described this as taxing the fruit to the tree that grew it. A taxpayer cannot shift income by directing that it be paid to someone else.
+
+> **Example:** Salmon Entertainment's lead performer directs that \$50,000 of her concert fees be paid directly to her brother. She still includes the \$50,000 in her own gross income.
+
+<MultipleChoice id="MCQ-REG-00410">
+
+Mona, a self-employed consultant, wants some of her income to be taxed to her son, age 30, who is in a lower tax bracket. Which of the following steps shifts income to her son for federal income tax purposes?
+
+- Directing a client to pay her son a \$10,000 fee that Mona earned
+  > Income from services is taxed to the person who earns it. Having the client pay her son does not change who earned the fee.
+- Directing her bank to pay her son the interest on her savings account
+  > Interest is taxed to the owner of the account that earns it. Directing it to someone else is an assignment of income, still taxed to Mona.
+- Giving her son the right to a dividend already declared on stock she keeps
+  > Mona keeps the stock, the tree that grew the dividend, and the dividend was declared while she owned it, so it is still her income.
+- [o] Giving her son shares of stock before any dividend on them is declared
+  > Once the son owns the shares, the dividends later declared on them are income from his own property, taxed to him.
+
+Income is taxed to the person who earns it, or to the owner of the property that produces it. Mona cannot shift income by directing that a fee she earned, interest on her own account, or a dividend on stock she keeps be paid to someone else: in each case the tree is still hers, so the fruit is taxed to her. Giving away the property itself is different. Once her son owns the shares, the dividends they later produce are his income, although a large gift may require Mona to file a gift tax return.
+
+</MultipleChoice>
+
+### Community Property {/* #community-property */}
+
+In the community property states (Arizona, California, Idaho, Louisiana, Nevada, New Mexico, Texas, Washington, and Wisconsin), income earned during the marriage generally belongs half to each spouse. Spouses who file separately each report half of the community income.
+
+<MultipleChoice id="MCQ-REG-00411">
+
+Ray and Dina are married and live all year in Texas, a community property state. For 2026, Ray earns a salary of \$90,000 and Dina a salary of \$30,000, and they have no other income. They file separate returns. What amount of salary should Dina report on her 2026 return?
+
+- \$15,000
+  > This splits only Dina's own salary. Ray's salary is community income too, so half of it is hers.
+- \$30,000
+  > This reports only the salary Dina earned, as a spouse in a state without community property would. In a community property state, each spouse reports half of the community income.
+- \$45,000
+  > This reports half of Ray's salary but leaves out Dina's half of her own salary.
+- [o] \$60,000
+  > Salaries earned during the marriage are community income, so Dina reports half of the couple's \$120,000.
+
+In a community property state, income earned during the marriage generally belongs half to each spouse, and spouses who file separately each report half of it. The couple's salaries total \$90,000 + \$30,000 = \$120,000, so Dina reports \$60,000 and Ray reports \$60,000, whoever actually earned the pay.
+
+</MultipleChoice>
+
+### The Tax Benefit Rule {/* #the-tax-benefit-rule */}
+
+Under §111, recovering an amount that was deducted in an earlier year is income only to the extent the earlier deduction **reduced tax**. The exam usually tests this with a **state income tax refund**.
+
+- If the taxpayer took the standard deduction in the year the tax was paid, the refund is not taxable, because the tax was never deducted.
+- If the taxpayer itemized, the taxable portion is the **lesser** of the refund or the amount by which the prior year's itemized deductions exceeded the standard deduction.
+
+> **Example:** Two taxpayers each receive an \$800 state income tax refund this year. Assume each was entitled to a \$15,000 standard deduction last year. Taxpayer A itemized \$15,500 last year, \$500 more than the standard deduction, so only **\$500** of the refund is taxable. Taxpayer B itemized \$16,500, a \$1,500 benefit, so the entire **\$800** is taxable.
+
+The SALT cap adds one more step. Tax paid above the cap was never deducted, so the part of a refund that merely reverses that excess is not income. Suppose a taxpayer paid \$45,000 of state and local taxes last year but could deduct only the \$40,400 cap. Of a \$6,000 refund, the first \$4,600 reverses tax that was never deducted, so at most \$1,400 is taxable, and then only to the extent it passes the lesser-of test above.
+
+<MultipleChoice id="MCQ-REG-00412">
+
+In 2027, Mark, who files single, receives a \$1,200 refund of state income tax withheld from his wages in 2026. On his 2026 return he itemized deductions of \$17,000, including \$9,000 of state and local taxes, when his standard deduction would have been \$16,100. What amount of the refund must Mark include in gross income for 2027?
+
+- \$0
+  > A refund of a tax that was deducted is income to the extent the deduction reduced tax. Mark itemized, and the deduction gave him a \$900 benefit over the standard deduction.
+- \$300
+  > This is the part of the refund that gave Mark no tax benefit (\$1,200 - \$900). It is the excluded part, not the included part.
+- [o] \$900
+  > The taxable part is the lesser of the \$1,200 refund or the \$900 by which Mark's 2026 itemized deductions exceeded his standard deduction.
+- \$1,200
+  > This includes the whole refund. Without the refunded tax, Mark would still have had a \$16,100 standard deduction, so only \$900 of the deduction reduced his tax.
+
+Under the tax benefit rule, a recovery is income only to the extent the earlier deduction reduced tax. Had Mark not deducted the \$1,200 that was later refunded, his itemized deductions would have been \$15,800, and he would have taken the \$16,100 standard deduction instead. The deduction therefore saved tax on only \$17,000 - \$16,100 = \$900, and the taxable portion is the lesser of the refund or that excess: \$900. The SALT cap does not matter here, because his \$9,000 of taxes was far below it.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00413">
+
+In 2027, Nora, who files single, receives a \$5,000 refund of 2026 state income tax. For 2026, she paid \$43,000 of state and local taxes, but her deduction was limited to the \$40,400 SALT cap, which did not phase down at her income. Her 2026 itemized deductions totaled \$62,000, and her standard deduction would have been \$16,100. What amount of the refund must Nora include in gross income for 2027?
+
+- \$0
+  > This treats the whole refund as a return of tax that Nora never deducted. Only the first \$2,600 of it reverses tax paid above the cap.
+- [o] \$2,400
+  > The first \$2,600 of the refund reverses tax above the cap, which was never deducted. The other \$2,400 reverses a deduction that reduced her tax.
+- \$2,600
+  > This is the part of the refund that reverses tax paid above the cap. That tax was never deducted, so this is the part that is not income.
+- \$5,000
+  > This ignores the SALT cap. Nora deducted only \$40,400 of her \$43,000 of taxes, so part of the refund merely returns tax that was never deducted.
+
+Under the tax benefit rule, a recovery is income only to the extent the earlier deduction reduced tax. Nora paid \$43,000 of state and local taxes but deducted only \$40,400, so \$2,600 of the taxes was never deducted, and the first \$2,600 of the refund simply reverses it. Had she paid \$5,000 less, her taxes would have been \$38,000, below the cap, and her deduction would have been \$2,400 smaller. Her itemized deductions exceeded the standard deduction by far more than that (\$62,000 - \$16,100 = \$45,900), so the lesser-of test does not reduce the taxable amount further: \$2,400 is income in 2027.
+
+</MultipleChoice>
+
+---
+
+## Income in the Year of Death {/* #income-in-the-year-of-death */}
+
+When a taxpayer dies, a **final Form 1040** covers the period from January 1 through the date of death. For a cash-method taxpayer, it includes only income actually or constructively received before death. Income the decedent had earned but not yet received, such as a final paycheck, accrued interest, or an IRA balance, is **income in respect of a decedent (IRD)**. IRD is taxed to whoever receives it (the estate or an heir), keeps the character it would have had to the decedent, and gets no step-up in basis. A surviving spouse may still file a joint return for the year of death.
+
+> **Example:** Walt, a cash-method taxpayer, dies on June 30. Before his death he received \$60,000 of salary and \$1,000 of interest. In July his employer pays his final \$5,000 paycheck to his estate. Walt's final return reports \$61,000. The \$5,000 is IRD, taxable to the estate.
+
+<MultipleChoice id="MCQ-REG-00414">
+
+Ruth, a cash-method taxpayer who was single, died on September 30, 2026. Before her death, she received \$90,000 of salary and \$2,000 of dividends. On October 15, her employer paid her estate her final paycheck, \$6,000 for work she did in September. On December 31, her bank credited the estate with \$500 of interest on a certificate of deposit, all of which had accrued before her death. Her son received \$100,000 from a policy on her life. What amount of income should be reported on Ruth's final Form 1040?
+
+- [o] \$92,000
+  > Ruth's final return includes only the salary and dividends she actually received before she died.
+- \$92,500
+  > This adds the interest that accrued before death. For a cash-method decedent, interest credited after death is income in respect of a decedent, taxed to the estate.
+- \$98,000
+  > This adds the final paycheck. Wages earned but not received before death are income in respect of a decedent, taxed to the estate that receives them.
+- \$98,500
+  > This reports everything Ruth earned before death, as an accrual-method taxpayer would. A cash-method decedent's final return includes only what was received before death.
+
+The final return of a cash-method taxpayer covers January 1 through the date of death and includes only income actually or constructively received in that period: \$90,000 + \$2,000 = \$92,000. The \$6,000 paycheck and the \$500 of interest were earned before death but received afterward, so they are income in respect of a decedent, reported by the estate with the same character they would have had to Ruth. The life insurance proceeds are excluded under §101 and are not income to anyone.
+
+</MultipleChoice>
+
+---
+
+## Income From Pass-Through Entities {/* #income-from-pass-through-entities */}
+
+Owners of S corporations, partnerships, and LLCs taxed as partnerships report their share of the entity's income whether or not any cash is distributed, and each item keeps its character (ordinary income, capital gain, tax-exempt interest) on the owner's return.
+
+> **Example:** Grizzly Partners earns \$300,000 of ordinary business income and \$40,000 of long-term capital gain. A 25% partner reports \$75,000 of ordinary income and \$10,000 of long-term capital gain, regardless of distributions.
+
+See [Pass-Through Entity Reporting](./pass-through-entity-reporting.md) for how Schedule K-1 items flow to Form 1040.
+
+<MultipleChoice id="MCQ-REG-00415">
+
+Ada has a 30% interest in the profits, losses, and capital of Kodiak Partners. For 2026, the partnership earns \$200,000 of ordinary business income, \$20,000 of long-term capital gain, and \$10,000 of interest on municipal bonds. It distributes \$40,000 of cash to Ada during the year. What amounts of ordinary income and long-term capital gain from Kodiak should Ada report for 2026, respectively?
+
+- [o] \$60,000; \$6,000
+  > Ada reports 30% of each item with its own character: \$60,000 of ordinary income and \$6,000 of long-term capital gain.
+- \$63,000; \$6,000
+  > This adds Ada's \$3,000 share of the municipal bond interest to ordinary income. Tax-exempt interest keeps its character when it passes through, so it is not taxed.
+- \$66,000; \$0
+  > This folds the capital gain into ordinary income. Each item keeps its character on the owner's return, so Ada's share of the gain is long-term capital gain.
+- \$100,000; \$6,000
+  > This adds the \$40,000 distribution to Ada's share of ordinary income. A partner is taxed on her share of the partnership's income whether or not cash is distributed, and the distribution itself is not income.
+
+An owner of a partnership reports her share of the entity's income whether or not any cash is distributed, and each item keeps its character. Ada's 30% share is \$60,000 of ordinary business income and \$6,000 of long-term capital gain. Her \$3,000 share of the municipal bond interest is still tax-exempt, and the \$40,000 distribution is not income at all; it reduces her basis in the partnership.
+
+</MultipleChoice>
+
+---
+
+## Summary {/* #summary */}
+
+| Concept | Key Rule |
+|---|---|
+| IRC §61 | Gross income is all income from whatever source derived, unless excluded |
+| Filing threshold | Generally the standard deduction for the filing status; \$5 for MFS; \$400 of net SE earnings |
+| Tips and overtime | Included in gross income; any deduction comes later |
+| Fringe benefits | Taxable unless a specific section excludes them |
+| Qualified dividends | Taxed at 0%, 15%, or 20% |
+| Social Security | Up to 85% taxable, based on provisional income |
+| Punitive damages | Always taxable |
+| Digital assets | Property: income at FMV when received; gain or loss on sale, exchange, or spending |
+| Gifts and inheritances | Excluded from income; carryover basis for gifts, FMV basis for inherited property |
+| Constructive receipt | Income is taxable when made available, not when collected |
+| Assignment of income | Income is taxed to the person who earns it |
+| Tax benefit rule | A recovery is taxable only to the extent the earlier deduction reduced tax |
+| Year of death | Final return through date of death; IRD is taxed to the recipient |
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice id="MCQ-REG-00416">
+
+For 2026, the standard deduction for a single filer is \$16,100. None of the following taxpayers is 65 or older, blind, self-employed, or a dependent of another taxpayer, and each reports all tips to his or her employer. Which of them must file a 2026 federal income tax return?
+
+- Abe, single, with \$15,000 of wages and \$4,000 of interest on municipal bonds
+  > Municipal bond interest is excluded from gross income, so Abe's gross income is \$15,000, below the \$16,100 threshold.
+- Bo, single, a degree candidate with \$11,000 of wages and a \$9,000 tuition scholarship
+  > A scholarship that pays a degree candidate's tuition is excluded, so Bo's gross income is only his \$11,000 of wages.
+- Cleo, single, with \$12,000 of wages and \$10,000 of compensatory damages for a broken leg
+  > Compensatory damages for a personal physical injury are excluded, so Cleo's gross income is \$12,000.
+- [o] Dru, single, whose \$17,000 of wages includes \$8,000 of qualified tips
+  > Tips are included in gross income, so Dru's gross income is \$17,000, above the threshold. The tips deduction comes later and does not reduce gross income.
+
+The filing threshold is measured with gross income, so excluded items do not count toward it, and deductions taken later on the return do not reduce it. Municipal bond interest (§103), a degree candidate's scholarship for tuition (§117), and compensatory damages for a physical injury (§104) are all excluded, leaving Abe, Bo, and Cleo below \$16,100. Dru's qualified tips are wages included in gross income; the deduction for them is subtracted later in computing taxable income. His gross income of \$17,000 exceeds \$16,100, so he must file.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00417">
+
+In 2026, Kodiak Corp. pays Pia a salary of \$70,000 and provides the following benefits:
+
+| Benefit | Amount |
+|---|---:|
+| Payments on Pia's student loans under Kodiak's qualified educational assistance program | \$6,000 |
+| Reimbursement of Pia's bicycle commuting expenses | 300 |
+| Employer-paid premiums for Pia's health insurance | 9,000 |
+| Meals in the company cafeteria on Kodiak's premises, furnished for Kodiak's convenience | 2,000 |
+
+What amount should Pia include in gross income for 2026?
+
+- \$70,300
+  > This excludes all \$6,000 of student loan payments. The educational assistance exclusion is limited to \$5,250 a year, so \$750 is income.
+- \$70,750
+  > This excludes the bicycle commuting reimbursement. OBBBA permanently ended that exclusion, so the \$300 is income.
+- [o] \$71,050
+  > Pia includes her salary, the \$750 of student loan payments above the \$5,250 limit, and the \$300 bicycle commuting reimbursement.
+- \$76,300
+  > This taxes all of the student loan payments. Employer payments on an employee's student loans fall within the §127 exclusion, up to \$5,250 a year.
+
+An educational assistance program may exclude up to \$5,250 a year, and employer payments on the employee's student loans count toward that limit, so \$6,000 - \$5,250 = \$750 is income. Bicycle commuting reimbursements are taxable since OBBBA. Health insurance premiums are excluded under §106, and meals furnished on the employer's premises for its convenience are excluded under §119. Gross income is \$70,000 + \$750 + \$300 = \$71,050.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00418">
+
+Ilsa is a 20% partner in Grizzly Partners. For 2026, the partnership pays her a guaranteed payment of \$50,000 for her services and reports \$100,000 of ordinary business income after deducting all guaranteed payments. It also distributes \$25,000 of cash to Ilsa. What amount of ordinary income from Grizzly should Ilsa report for 2026?
+
+- \$20,000
+  > This is only Ilsa's share of the partnership's income. The guaranteed payment is ordinary income to her as well, whether or not the partnership has income.
+- [o] \$70,000
+  > Ilsa reports the \$50,000 guaranteed payment and her 20% share of the \$100,000 of ordinary business income.
+- \$80,000
+  > This takes 20% of the income before the guaranteed payments are deducted (\$150,000), counting part of Ilsa's own payment twice. The \$100,000 is already net of them.
+- \$95,000
+  > This adds the \$25,000 distribution. A partner is taxed on her share of partnership income whether or not cash is distributed, and the distribution itself is not income.
+
+A guaranteed payment is ordinary income to the partner who receives it, and the partnership deducts it in computing its ordinary business income. Ilsa then reports her share of that income whether or not any of it is distributed: 20% × \$100,000 = \$20,000. Her ordinary income from Grizzly is \$50,000 + \$20,000 = \$70,000. The \$25,000 distribution is not income; it reduces her basis in the partnership.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00419">
+
+In 2026, Otto, who is single and 70, receives \$24,000 of Social Security benefits, \$26,000 of taxable pension income, and \$2,000 of interest on municipal bonds. His son also gives him a \$5,000 cash gift. Otto has no other income and no adjustments to income. What amount of Otto's Social Security benefits is taxable for 2026?
+
+- \$5,100
+  > This is only 85% of the provisional income above \$34,000. Above the second base amount, the taxable portion also includes the smaller of 50% of the benefits or \$4,500.
+- \$7,900
+  > This leaves the municipal bond interest out of provisional income (\$38,000 instead of \$40,000). Tax-exempt interest is added back in measuring provisional income.
+- [o] \$9,600
+  > Provisional income is \$40,000, so the taxable portion is 85% × \$6,000 = \$5,100 plus \$4,500, which is less than 85% of the benefits.
+- \$20,400
+  > This is 85% of the benefits, the most that can be taxable. The taxable portion is the lesser of that cap or the two-piece computation.
+
+Provisional income is AGI before the benefits (\$26,000), plus tax-exempt interest (\$2,000), plus half of the benefits (\$12,000), or \$40,000; the gift is excluded and plays no part. That is above the \$34,000 second base amount for a single filer, so the taxable portion is the lesser of 85% of the benefits (\$20,400) or 85% × (\$40,000 - \$34,000) = \$5,100 plus the smaller of 50% of the benefits (\$12,000) or \$4,500. The computation gives \$5,100 + \$4,500 = \$9,600, which is less than \$20,400, so \$9,600 is taxable.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00420">
+
+Uma was injured in a car accident in 2025. Her 2025 medical expenses were \$11,000, all from the accident, and her AGI was \$80,000, so she deducted \$5,000 of medical expenses after the 7.5% floor. Her 2025 itemized deductions exceeded her standard deduction by more than \$20,000. In 2026, Uma settles her lawsuit and receives \$80,000 of compensatory damages for her injuries, which include reimbursement of the \$11,000 of medical expenses, and \$15,000 of punitive damages. What amount should Uma include in gross income for 2026 from the settlement?
+
+- \$5,000
+  > This leaves out the punitive damages. Punitive damages are taxable even when the lawsuit is about a physical injury.
+- \$15,000
+  > This excludes all of the compensatory damages. The part that reimburses medical expenses deducted in an earlier year is income to the extent the deduction reduced tax.
+- [o] \$20,000
+  > Uma includes the \$15,000 of punitive damages and the \$5,000 of reimbursed medical expenses that she deducted in 2025.
+- \$26,000
+  > This includes the whole \$11,000 medical reimbursement. Only the \$5,000 she deducted reduced her tax; the \$6,000 below the floor was never deducted.
+
+Compensatory damages for a personal physical injury are excluded under §104(a)(2), except to the extent they reimburse medical expenses deducted in an earlier year. Under the tax benefit rule, that recovery is income to the extent the deduction reduced tax: Uma deducted \$5,000, and her itemized deductions exceeded the standard deduction by far more, so all \$5,000 is income. Punitive damages are always taxable. Uma includes \$5,000 + \$15,000 = \$20,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00421">
+
+In 2026, each of the following taxpayers has a debt canceled. None of them is in bankruptcy or insolvent, and none of the debts is qualified farm debt or qualified real property business debt. Whose canceled debt is excluded from gross income?
+
+- [o] Eve's student loan, canceled because she became totally and permanently disabled
+  > Student loans discharged because of the borrower's death or total and permanent disability are permanently excluded starting in 2026.
+- Fay's credit card balance, settled by the bank for less than she owed
+  > Canceled consumer debt is gross income unless an exclusion applies, and Fay is neither bankrupt nor insolvent.
+- Gil's mortgage on his principal residence, reduced in a modification agreed to in May 2026
+  > The exclusion for qualified principal residence debt applies only to discharges before 2026 or under a written arrangement entered into before 2026.
+- Hal's student loan, forgiven after 20 years of payments under an income-driven repayment plan
+  > The broader exclusion for most other student loan discharges ended after 2025, so Hal's forgiveness in 2026 is income.
+
+Canceled debt is gross income unless a specific exclusion applies. Bankruptcy and insolvency are ruled out here, and the exclusion for qualified principal residence debt covers only discharges before 2026 or under a written arrangement made before 2026, so Gil's May 2026 modification does not qualify. The temporary exclusion for most student loan discharges ended after 2025, but discharges because of the student's death or total and permanent disability are permanently excluded starting in 2026. Only Eve's canceled debt is excluded.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00422">
+
+In 2025, Ines's aunt gave her units of a digital asset that the aunt had bought in 2021 for \$4,000. The units were worth \$9,000 on the date of the gift, and no gift tax was paid. In August 2026, Ines exchanges all of the units for a different token worth \$10,000. In 2026 she also receives new tokens in a hard-fork airdrop, worth \$700 when she gains control of them. What amounts of ordinary income and capital gain should Ines report for 2026, respectively?
+
+- \$0; \$6,000
+  > This defers the airdrop until the tokens are sold. Tokens received in a hard-fork airdrop are ordinary income at their fair market value when the taxpayer gains control of them.
+- \$700; \$0
+  > This treats the exchange of one digital asset for another as tax free. An exchange of digital assets is a taxable disposition, and §1031 applies only to real property.
+- \$700; \$1,000
+  > This uses the units' \$9,000 value at the date of the gift as Ines's basis. A gift recipient takes the donor's basis when the property is worth more than that basis at the time of the gift.
+- [o] \$700; \$6,000
+  > The airdrop is \$700 of ordinary income, and the exchange produces a gain of \$10,000 less the aunt's \$4,000 basis, which carries over to Ines.
+
+Because the units were worth more than the aunt's basis when she gave them, Ines takes the aunt's \$4,000 basis, and the aunt's holding period tacks on. Exchanging the units for a different token is a taxable disposition: the gain is \$10,000 - \$4,000 = \$6,000, long-term because the combined holding period is more than one year. The airdropped tokens are ordinary income of \$700, which also becomes Ines's basis in them.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-REG-00423">
+
+Lars's mother, a cash-method taxpayer, died in March 2026. From her estate, Lars inherited stock that she had bought for \$10,000 and that was worth \$40,000 at her death. He sold the stock in May 2026 for \$43,000. Lars also withdrew \$20,000 from a traditional IRA he inherited from her, to which she had made only deductible contributions, and he received \$100,000 as the beneficiary of a policy on her life. What amounts should Lars include in gross income for 2026 as ordinary income and as long-term capital gain, respectively?
+
+- \$0; \$3,000
+  > This treats the IRA withdrawal as part of an excluded inheritance. An IRA balance is income in respect of a decedent, taxed to whoever receives it with the character it would have had to the decedent.
+- [o] \$20,000; \$3,000
+  > The IRA withdrawal is ordinary income to Lars, and the stock's basis is its \$40,000 value at death, so its sale produces a \$3,000 long-term gain.
+- \$20,000; \$33,000
+  > This uses the mother's \$10,000 basis for the stock, the carryover rule for gifts. Inherited property takes a basis equal to its fair market value at the date of death.
+- \$120,000; \$3,000
+  > This includes the life insurance proceeds. Life insurance paid because of the insured's death is excluded under §101.
+
+Inherited property takes a basis equal to its fair market value at the date of death, and its holding period is automatically long-term, so the stock's sale produces a long-term gain of \$43,000 - \$40,000 = \$3,000 even though Lars held it for only two months. The IRA balance is income in respect of a decedent: it gets no step-up, and the \$20,000 withdrawal is ordinary income to Lars, who received it. The life insurance proceeds are excluded. Lars reports \$20,000 of ordinary income and \$3,000 of long-term capital gain.
+
+</MultipleChoice>

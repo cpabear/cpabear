@@ -1,0 +1,7 @@
+/* Same placement as Docusaurus's default home icon, so the crumb row keeps
+   its height and the icon sits on the text line */
+.icon {
+  position: relative;
+  top: 2.5px;
+  vertical-align: top;
+}

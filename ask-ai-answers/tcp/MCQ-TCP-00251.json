@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00251",
+  "hash": "cde443ddb96f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00251.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"It neither credits nor deducts the tax.\" The dividend qualifies for the 100% §245A deduction, so it bears no U.S. tax, and §245A(d) denies both a foreign tax credit and a deduction for foreign taxes paid on it, including withholding taxes.\n\n**It neither credits nor deducts the tax.** This is the answer. Bear Co. includes the $500,000 in gross income and deducts all of it under §245A, so no U.S. tax falls on the dividend. With no U.S. tax to relieve, the $50,000 withheld is simply a cost of the dividend, and Bear Co. nets $450,000.\n\n**It credits the tax, subject to the limitation.** A withholding tax on a dividend is normally creditable, because it is imposed in place of an income tax. But a credit exists to offset U.S. tax on foreign income, and this dividend bears none, so §245A(d) takes the credit away.\n\n**It deducts the tax as a business expense.** This treats the withholding tax like a noncreditable foreign tax, such as a VAT, which a business deducts. Section 245A(d) bars a deduction as well, so the tax cannot reduce Bear Co.'s other income either.\n\n**It chooses either a credit or a deduction.** This is the usual yearly election for foreign income taxes: credit all of them or deduct all of them. Section 245A(d) removes both options for taxes on a dividend that qualifies for §245A, so there is nothing left to choose.",
+      "followups": [
+        "What if Bear Co. owned only 5% of Polar SA?",
+        "Is a dividend withholding tax normally creditable?",
+        "Does Bear Co. still report the $500,000 as income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00251.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how the §245A deduction and the foreign tax credit fit together.\n\nThe foreign tax credit exists to prevent double taxation: when a foreign country and the United States both tax the same income, the credit lets foreign tax reduce the U.S. tax on it. The §245A deduction solves the same problem another way, by taking the dividend out of U.S. tax entirely. If the corporation could also credit or deduct the foreign withholding tax on that dividend, it would get relief twice for income the United States never taxed.\n\nSo §245A(d) allows no credit and no deduction for foreign taxes, including withholding taxes, paid on a dividend that qualifies for the 100% deduction.\n\n| Polar SA dividend | Amount |\n|---|---:|\n| Gross income | $500,000 |\n| §245A deduction | (500,000) |\n| U.S. taxable income from the dividend | $0 |\n| Foreign withholding: credit or deduction | None |\n| Cash Bear Co. keeps | $450,000 |\n\nThe withholding tax is a cost of the dividend, like a fee. Compare a dividend that fails §245A: it is fully taxed, and the withholding tax on it is creditable in the usual way. See [Credit or Deduction for Foreign Taxes](/tcp/entity-tax-compliance/c-corporations#credit-or-deduction-for-foreign-taxes).",
+      "followups": [
+        "Why does §245A(d) bar a deduction too?",
+        "What does §245A require of the U.S. corporation?",
+        "How is a foreign branch's income tax treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00251.mcq-explain-choices": 2,
+    "MCQ-TCP-00251.mcq-concept": 2,
+    "MCQ-TCP-00251.mcq-remember": 1
+  }
+}

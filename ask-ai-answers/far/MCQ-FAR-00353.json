@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00353",
+  "hash": "6fdcf573c075",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00353.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A foreign government's threat to expropriate Bear's plant there.\" A contingency is a condition that already exists at the balance sheet date, with an uncertain gain or loss that a future event will settle. Only the expropriation threat has both parts.\n\n**A foreign government's threat to expropriate Bear's plant there.** This is the answer. The threat exists at December 31, Year 1, and whether Bear actually loses the plant depends on a future event, the government's decision to act. The chapter lists expropriation among the typical loss contingencies, so Bear judges how likely the loss is and accrues, discloses, or does neither.\n\n**The estimated useful life of Bear's new fleet of delivery trucks.** Depreciation uses an estimate, but nothing about the trucks wearing out is uncertain. The useful life only spreads a known cost over the years of use, and an estimate that allocates a known cost is not a contingency.\n\n**December utility costs that Bear estimates from meter readings.** Bear has already used the power, so it owes for it now. That is a present obligation, an ordinary accrued liability, even though the amount is estimated. No future event decides whether Bear owes it.\n\n**A possible increase next year in tariffs on parts that Bear imports.** This is a general business risk. A tariff that has not been imposed creates no condition at year-end that could cause a loss, so it is neither accrued nor disclosed under ASC 450.\n\nTwo of the wrong choices involve estimates. An estimated amount alone does not make something a contingency; what matters is an existing condition whose outcome is still open.",
+      "followups": [
+        "How likely must the expropriation be before Bear accrues a loss?",
+        "Why isn't an estimated utility bill a contingency?",
+        "Would Bear disclose the tariff risk anywhere?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00353.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A contingency has two parts. First, a condition already exists at the balance sheet date: a lawsuit has been filed, a loan has been guaranteed, a government has threatened to seize property. Second, the outcome, a possible gain or loss, is uncertain and will be resolved when a future event occurs or fails to occur.\n\nOnly once an item qualifies does ASC 450 sort the loss by likelihood. A probable, reasonably estimable loss is accrued; a reasonably possible loss, or a probable one that cannot be estimated, is disclosed; a remote one generally gets neither.\n\nThree kinds of items look uncertain but are not contingencies:\n\n| Item | Why it is not a contingency |\n|---|---|\n| Useful life of an asset | An estimate that allocates a known cost; the asset will wear out |\n| Estimated bill for services received | A present obligation; only the amount is estimated |\n| Possible tariff increase or recession | A general business risk; no condition exists yet |\n\nBear's foreign plant is different. The government's threat exists at December 31, Year 1, and whether Bear loses the plant depends on what the government does next. That makes it a loss contingency that Bear must evaluate for accrual or disclosure, which is why it is the answer. See [Contingencies Defined](/far/liabilities/contingencies-and-commitments#contingencies-defined).",
+      "followups": [
+        "What are other typical examples of loss contingencies?",
+        "What disclosure does a reasonably possible loss need?",
+        "Can a board set aside equity for general business risks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00353.mcq-explain-choices": 1,
+    "MCQ-FAR-00353.mcq-concept": 1,
+    "MCQ-FAR-00353.mcq-remember": 1
+  }
+}

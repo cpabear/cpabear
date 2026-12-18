@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01237",
+  "hash": "3ea8fcb78f50",
+  "answers": [
+    {
+      "id": "MCQ-REG-01237.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $256,000. A Schedule C loss can offset other income, but a noncorporate taxpayer's net business loss above the excess business loss threshold is disallowed for the year and becomes an NOL carryforward.\n\n**$0.** This treats the loss as passive, which could offset only passive income. The passive activity rules limit a loss only when the owner does not materially participate. Owen materially participates in Salmon River Guides, so the loss is not passive and can offset his wages, up to the excess business loss limit.\n\n**$34,000.** This reverses the two parts of the loss. $34,000 is the excess business loss: $290,000 - $256,000. That is the part Owen cannot deduct in 2026; it becomes an NOL carryforward. The deductible part is the amount up to the threshold.\n\n**$256,000.** This is the answer. Owen's net business loss is $290,000, and he has no business income to reduce it. He deducts $256,000 against his wages for 2026, and the other $34,000 carries forward as an NOL.\n\n**$290,000.** This deducts the whole loss, as if no limit applied after the at-risk and passive rules. The excess business loss limit, which OBBBA made permanent, caps the net business loss a noncorporate taxpayer can deduct each year. Wages do not count as business income in applying it, so Owen's $400,000 of wages does not raise the amount he can deduct.\n\n| Limit | Result for Owen |\n|---|---|\n| At-risk | The loss clears it |\n| Passive activity | Does not apply; he materially participates |\n| Excess business loss | $256,000 deductible; $34,000 becomes an NOL |",
+      "followups": [
+        "What if Owen did not materially participate?",
+        "What if Salmon River Guides were a hobby?",
+        "What if the loss were $200,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01237.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how far a Schedule C loss can offset an owner's other income. The idea: because the owner and the business are the same taxpayer, a business loss normally reduces the owner's other income, such as wages. Several limits stop losses the owner has not truly borne, losses from activities the owner does not run, and very large losses from sheltering too much of that income in one year.\n\nThe rule: a Schedule C loss can offset the owner's other income, subject to the at-risk limit, the passive activity rules if the owner does not materially participate, and the excess business loss limit, which OBBBA made permanent. A net business loss above the threshold ($256,000 for a single filer in 2026) is an excess business loss, which becomes an NOL carryforward. Wages are not business income for this limit. If the activity is not engaged in for profit at all, it is a hobby, and its expenses are not deductible.\n\nApplied to Owen:\n\n- The loss clears the at-risk limit.\n- He materially participates, so the passive rules do not apply.\n- His net business loss is $290,000. The excess over $256,000 is $34,000, which becomes an NOL carryforward.\n- He deducts $256,000 against his wages for 2026.\n\nThe chapter summarizes these limits in [Losses and hobby activities](/reg/taxation-of-entities/sole-proprietorship#losses-and-hobby-activities).",
+      "followups": [
+        "What creates a presumption that an activity has a profit motive?",
+        "Are hobby expenses deductible against hobby income?",
+        "Is hobby income taxable if the expenses are larger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01237.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check at-risk.** The loss clears it.\n2. **Check passive.** Owen materially participates, so the loss is not passive.\n3. **Find the net business loss.** $290,000, with no other business income to net against it. Wages do not count.\n4. **Compare with the threshold.** $290,000 - $256,000 = $34,000 of excess business loss.\n5. **Split the loss.** Owen deducts $256,000 in 2026; the $34,000 becomes an NOL carryforward.\n\nOwen deducts $256,000. On the exam, run the limits in order and remember that wages never count as business income for the excess business loss limit.",
+      "followups": [
+        "Does the loss reduce Owen's self-employment tax?",
+        "Is the excess business loss limit still temporary?",
+        "What happens to the $34,000 after 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01237.mcq-explain-choices": 1,
+    "MCQ-REG-01237.mcq-concept": 1,
+    "MCQ-REG-01237.mcq-steps": 1
+  }
+}

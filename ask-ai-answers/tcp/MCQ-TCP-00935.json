@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00935",
+  "hash": "de9648d2b220",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00935.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $257,000. A payment to a shareholder is deductible only to the extent it pays for something the business receives; the rest is a constructive dividend, which the corporation cannot deduct.\n\n**$257,000.** This is the answer: the $250,000 of salary that Morgan's services are worth and $7,000 of interest at the 7% market rate on her $100,000 loan.\n\n**$262,000.** This deducts all $12,000 of interest. Interest on a genuine loan from a shareholder is deductible, but only at a market rate. The $5,000 above 7% × $100,000 is a constructive dividend.\n\n**$263,000.** This deducts the $6,000 of divorce legal fees because Grizzly recorded them as legal expense. Paying a shareholder's personal expenses is a constructive dividend whatever account the corporation uses, so it is not deductible.\n\n**$407,000.** This deducts the whole $400,000 salary. Salary to a shareholder-employee is deductible only up to reasonable compensation, and the $150,000 excess is a constructive dividend.\n\n| Payment | Paid | Deductible | Constructive dividend |\n|---|---:|---:|---:|\n| Salary | $400,000 | $250,000 | $150,000 |\n| Interest | 12,000 | 7,000 | 5,000 |\n| Legal fees | 6,000 | 0 | 6,000 |\n| Total | $418,000 | $257,000 | $161,000 |\n\nMorgan reports $250,000 of wages, $7,000 of interest income, and a $161,000 dividend, since Grizzly's E&P covers it.",
+      "followups": [
+        "How would Morgan's personal use of a company car be measured?",
+        "What if Grizzly had no E&P?",
+        "Is excess rent paid to Morgan treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00935.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests constructive dividends: value a corporation transfers to a shareholder without declaring a dividend. The idea: in a closely held corporation, the owners decide what the corporation pays them, and they would rather take deductible salary, interest, or expenses than nondeductible dividends. Tax law looks past the label to what the payment buys.\n\nThe rule: when a payment serves the shareholder rather than the business, the IRS treats it as a constructive dividend. It is taxed to the shareholder under the usual layers (dividend to the extent of E&P, then return of capital, then capital gain), and the corporation cannot deduct it, even if it recorded the payment as an expense. Common cases:\n\n- Salary above reasonable compensation: the excess.\n- Rent or interest above the market rate: the excess.\n- A shareholder's personal expenses: the amount paid.\n\nApplied to Grizzly: the salary is deductible up to $250,000, the interest up to $7,000, and the legal fees not at all. Grizzly's deduction is $257,000, and Morgan has $161,000 of constructive dividends ($150,000 + $5,000 + $6,000).\n\nThe chapter's table of common constructive dividends is in [Constructive Dividends](/tcp/entity-tax-compliance/c-corporations#constructive-dividends).",
+      "followups": [
+        "How is a bargain sale to a shareholder measured?",
+        "What if Morgan were not a shareholder?",
+        "Does a constructive dividend reduce Grizzly's E&P?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00935.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Salary.** Deductible up to reasonable compensation: $250,000. Excess: $400,000 - $250,000 = $150,000, a constructive dividend.\n2. **Interest.** Deductible at the market rate: 7% × $100,000 = $7,000. Excess: $12,000 - $7,000 = $5,000, a constructive dividend.\n3. **Legal fees.** Personal to Morgan: $0 deductible, $6,000 constructive dividend.\n4. **Add the deductible amounts.** $250,000 + $7,000 + $0 = $257,000.\n5. **Check the total.** Payments of $418,000 = $257,000 deductible + $161,000 of constructive dividends.\n\nThe answer is $257,000. On the exam, split every payment to a shareholder into the part the business paid for and the part that benefits the owner.",
+      "followups": [
+        "How much dividend income does Morgan report?",
+        "What if the market interest rate were 12%?",
+        "How would rent above fair rental value be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00935.mcq-explain-choices": 1,
+    "MCQ-TCP-00935.mcq-concept": 1,
+    "MCQ-TCP-00935.mcq-steps": 1
+  }
+}

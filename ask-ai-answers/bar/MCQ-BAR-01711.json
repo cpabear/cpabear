@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01711",
+  "hash": "0ba0f777cadc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01711.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000,000. Under GASB 104, a capital asset is held for sale only if the government has decided to sell it and the sale is probable within one year of the statement date, and the note discloses the historical cost of those assets, with their accumulated depreciation shown separately.\n\n**$1,500,000.** This picks the right asset but nets its accumulated depreciation against its cost: $4,000,000 - $2,500,000 = $1,500,000. That is the carrying amount. GASB 104 requires historical cost and accumulated depreciation to be disclosed separately, by major class.\n\n**$4,000,000.** This is the answer. The council voted to sell the office building, and with a signed contract expected to close in November, Year 2, the sale is probable within one year of June 30, Year 2. Its historical cost of $4,000,000 is disclosed along with its $2,500,000 of accumulated depreciation.\n\n**$5,200,000.** This adds the $1,200,000 parcel of land. The council did decide to sell it, but the city expects the sale to take about two years, so it is not probable within one year. Both conditions must be met.\n\n**$5,800,000.** This adds the land and the $600,000 of snowplows. The snowplows fail the first condition: a recommendation from the public works director is not a decision by the government to sell.\n\n| Asset | Decision to sell? | Sale probable within one year? | Held for sale? |\n|---|---|---|---|\n| Office building | Yes | Yes | Yes |\n| Land | Yes | No | No |\n| Snowplows | No | Not reached | No |",
+      "followups": [
+        "Does a held-for-sale building leave the buildings class?",
+        "What debt disclosure goes with assets held for sale?",
+        "How are lease assets shown in the capital asset note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01711.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the GASB 104 disclosure for capital assets held for sale.\n\nA government sometimes decides to sell an asset it no longer needs. Readers should be able to see which part of the reported capital assets is on its way out, but GASB 104 does not move these assets into a class of their own. They stay in their major class in the rollforward, and the note adds a disclosure about them.\n\nThe rule has two parts. A capital asset is held for sale if:\n\n1. the government has decided to sell it, and\n2. the sale is probable within one year of the statement date.\n\nFor assets that meet both, the note discloses their historical cost and accumulated depreciation by major class, plus the carrying amount of any debt they secure.\n\nApplied to Bear City, the office building meets both conditions: the council voted to sell it, and the signed contract is expected to close in November, Year 2. The city discloses $4,000,000 of historical cost and $2,500,000 of accumulated depreciation for buildings held for sale. The land has a decision but a sale about two years away, and the snowplows have only a recommendation, so neither is held for sale.\n\nGASB 104 also requires lease assets, subscription assets, and other intangible assets to be shown separately. See [Capital Assets and Infrastructure](/bar/governmental-financial-statements/notes-to-financial-statements#capital-assets-and-infrastructure).",
+      "followups": [
+        "What if the land sale becomes probable next year?",
+        "How does the rollforward show a completed construction project?",
+        "Why are lease assets shown apart from owned buildings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01711.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **State the two conditions.** An asset is held for sale if the government has decided to sell it and the sale is probable within one year of June 30, Year 2.\n2. **Test the office building.** The council voted to sell it in May, and the contract should close in November, Year 2, within one year. Held for sale.\n3. **Test the land.** The council voted to sell it, but the sale should take about two years. Not held for sale.\n4. **Test the snowplows.** There is only a recommendation, not a decision. Not held for sale.\n5. **Report historical cost, not carrying amount.** The building's cost is $4,000,000. Its $2,500,000 of accumulated depreciation is disclosed separately, not subtracted.\n\nThe answer is $4,000,000. On the exam, run both conditions on every asset, then check whether the question asks for cost or carrying amount.",
+      "followups": [
+        "What accumulated depreciation would Bear City disclose here?",
+        "What if the building secured a bond issue?",
+        "Would the building still appear in the rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01711.mcq-explain-choices": 1,
+    "MCQ-BAR-01711.mcq-concept": 1,
+    "MCQ-BAR-01711.mcq-steps": 1
+  }
+}

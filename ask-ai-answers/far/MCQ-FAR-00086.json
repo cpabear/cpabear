@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00086",
+  "hash": "e572ec9a173a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00086.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a current asset, because it is sold within the operating cycle.\" The line between current and noncurrent is one year from the balance sheet date or the operating cycle, whichever is longer, and Kodiak's cycle is about four and a half years.\n\n**As a noncurrent asset, because it will not be sold within one year.** This applies the one-year test, which sets the line only when the operating cycle is shorter than a year. Kodiak's cycle is longer, so the cycle is the dividing line, and whiskey that will be sold over the next four years falls inside it.\n\n**As current only for the part expected to be sold within one year.** This splits the inventory by the one-year test. When the operating cycle is longer than a year, inventory expected to be sold within that cycle is current in full, including the barrels that will not be sold for three or four years.\n\n**As a long-term investment, because its value rises as it ages.** Kodiak holds the whiskey for sale in the ordinary course of its business. Aging is part of producing it, so the whiskey is inventory, not an investment. Investments and funds hold items such as equity method investments and sinking funds.\n\n**As a current asset, because it is sold within the operating cycle.** This is the answer. Current assets are those expected to be converted to cash, sold, or consumed within one year or the operating cycle, whichever is longer. Kodiak expects to sell all of the whiskey within its four-and-a-half-year cycle, so all of it is current.\n\nThe four-year aging period is what makes the one-year test look tempting, but it is the very reason Kodiak's cycle is long, not a reason to call the whiskey noncurrent.",
+      "followups": [
+        "What if Kodiak's operating cycle were only ten months?",
+        "Would Kodiak's payables also use the longer operating cycle?",
+        "What exactly makes up an operating cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00086.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where the line between current and noncurrent falls on a classified balance sheet.\n\nA classified balance sheet splits assets and liabilities into current and noncurrent groups so that lenders and investors can judge liquidity: what will turn into cash, and what must be paid, as the business runs its normal course. The current group is meant to hold the assets that move through the company's ordinary operations.\n\nThe rule is that the dividing line is **one year from the balance sheet date or the operating cycle, whichever is longer**. The operating cycle is the time it takes to turn cash into inventory, inventory into receivables, and receivables back into cash.\n\n| Company | Operating cycle | Dividing line |\n|---|---|---|\n| Most companies | Shorter than a year | One year |\n| Kodiak (aged whiskey) | About 4.5 years | The 4.5-year cycle |\n\nFor most companies the cycle is shorter than a year, so the one-year test applies. A business that ages its product, such as a winery or Kodiak's distillery, has a cycle measured in years, and for it the cycle sets the line.\n\nKodiak expects to sell its whiskey over the next four years, all within its four-and-a-half-year cycle. So all of it is a current asset, even the barrels that will not be sold for several years, and the answer is \"As a current asset, because it is sold within the operating cycle.\" See [Classified and Unclassified Balance Sheets](/far/financial-statement-presentation/balance-sheet#classified-and-unclassified-balance-sheets).",
+      "followups": [
+        "Why do banks often skip the current and noncurrent split?",
+        "Does the same dividing line apply to current liabilities?",
+        "Where does inventory fall in the order of current assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00086.mcq-explain-choices": 1,
+    "MCQ-FAR-00086.mcq-concept": 1,
+    "MCQ-FAR-00086.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01238",
+  "hash": "613c84ed252a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01238.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000, a credit balance: the original planned surplus of $200,000 less the $50,000 debit from the amendment.\n\n**$50,000.** This leaves out the $100,000 transfer in added by the amendment, so the amendment looks like $300,000 of new inflows against $450,000 of new appropriations, a $150,000 debit: $200,000 - $150,000 = $50,000. Estimated other financing sources are planned inflows, so the $100,000 offsets part of the higher appropriations.\n\n**$150,000.** This is the answer. The original budget credited Budgetary Fund Balance $9,000,000 - ($8,600,000 + $200,000) = $200,000. The amendment adds $300,000 + $100,000 = $400,000 of planned inflows and $450,000 of appropriations, so Budgetary Fund Balance is debited $450,000 - $400,000 = $50,000. The balance is $200,000 - $50,000 = $150,000.\n\n**$200,000.** This is the original planned surplus. The amendment is also recorded in the ledger, so the balance reflects the final budget.\n\n**$350,000.** This leaves out the original $200,000 transfer out, so the original surplus looks like $9,000,000 - $8,600,000 = $400,000, and $400,000 - $50,000 = $350,000. Estimated other financing uses are planned outflows, so they reduce the planned surplus along with appropriations.\n\nThe amendment entry:\n\n```journal\nDr. Estimated Revenues[bud] 300,000\nDr. Estimated Other Financing Sources[bud] 100,000\nDr. Budgetary Fund Balance[bud] 50,000\nCr. Appropriations[bud] 450,000\n```",
+      "followups": [
+        "What entry recorded the original budget?",
+        "What is the final budget for each account?",
+        "How is Budgetary Fund Balance closed at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01238.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines two rules: how a budget with transfers is recorded, and how an amendment is recorded for its net change.\n\nThe idea: Budgetary Fund Balance always holds the planned surplus or deficit. The original budget sets it, and each amendment adjusts it by the change in the plan. So the balance after the amendment equals the planned surplus of the final budget.\n\nThe rule: expected inflows (estimated revenues and estimated other financing sources) are debits, authorized outflows (appropriations and estimated other financing uses) are credits, and Budgetary Fund Balance is the balancing figure:\n\n$$\\text{Budgetary Fund Balance} = (\\text{Estimated Revenues} + \\text{Estimated OFS}) - (\\text{Appropriations} + \\text{Estimated OFU})$$\n\nEach amendment is recorded for its net change only.\n\n| | Original | Amendment | Final |\n|---|--:|--:|--:|\n| Estimated revenues | $9,000,000 | $300,000 | $9,300,000 |\n| Estimated transfer in | 0 | 100,000 | 100,000 |\n| Appropriations | 8,600,000 | 450,000 | 9,050,000 |\n| Estimated transfer out | 200,000 | 0 | 200,000 |\n| Planned surplus (Budgetary Fund Balance) | $200,000 | ($50,000) | $150,000 |\n\nCheck with the final budget: ($9,300,000 + $100,000) - ($9,050,000 + $200,000) = $150,000. The balance is a $150,000 credit. See [Budget Amendments and the Final Budget](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#budget-amendments-and-the-final-budget).",
+      "followups": [
+        "Where are the original and final budgets reported?",
+        "What if the amendment had cut estimated revenues?",
+        "Does the planned surplus change reported fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01238.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the original planned surplus.** $9,000,000 - ($8,600,000 + $200,000) = $200,000, a credit to Budgetary Fund Balance.\n2. **Total the amendment's inflows.** Estimated revenues up $300,000 plus a new estimated transfer in of $100,000: $300,000 + $100,000 = $400,000.\n3. **Total the amendment's outflows.** Appropriations up $450,000.\n4. **Find the change in Budgetary Fund Balance.** $400,000 - $450,000 = -$50,000, a $50,000 debit.\n5. **Compute the new balance.** $200,000 - $50,000 = $150,000 credit.\n6. **Check with the final budget.** ($9,300,000 + $100,000) - ($9,050,000 + $200,000) = $9,400,000 - $9,250,000 = $150,000.\n\nThe answer is $150,000.\n\nOn the exam, list every inflow and outflow, transfers included, before you net them. Each wrong choice here drops one item or one entry.",
+      "followups": [
+        "What if the amendment had added a $100,000 transfer out?",
+        "Why is the transfer in debited in the budget entry?",
+        "What does a debit balance in Budgetary Fund Balance mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01238.mcq-explain-choices": 1,
+    "MCQ-BAR-01238.mcq-concept": 1,
+    "MCQ-BAR-01238.mcq-steps": 1
+  }
+}

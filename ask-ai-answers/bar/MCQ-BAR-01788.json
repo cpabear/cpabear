@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01788",
+  "hash": "61e5e69e479e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01788.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $87,000. In a special revenue fund, inventory is nonspendable as it is anywhere else, and whatever is not nonspendable, restricted, or committed is assigned, because only the general fund reports a positive unassigned balance.\n\n**$0; $87,000.** This reports the road salt as restricted because restricted fuel taxes paid for it. Classification starts with form: inventory is not in spendable form, so it is nonspendable whatever money bought it. Restricted, committed, and assigned apply only to spendable amounts.\n\n**$30,000; $75,000.** This gets nonspendable right but leaves the $12,000 of investment earnings out of assigned, perhaps treating them as unassigned. A governmental fund other than the general fund reports unassigned fund balance only as a negative amount. Its positive residual is assigned to the fund's purpose.\n\n**$30,000; $87,000.** This is the answer. Nonspendable is the $30,000 of salt inventory. Assigned is the finance director's $75,000 transfer plus the $12,000 of unconstrained earnings: $87,000.\n\n**$30,000; $237,000.** This adds the board's $150,000 transfer to assigned, perhaps because both transfers came from the general fund. But that transfer is committed by board ordinance, and it keeps that classification in the road fund.\n\n| Item | Classification | Amount |\n|---|---|---:|\n| Unspent motor fuel tax | Restricted | $520,000 |\n| Road salt inventory | Nonspendable | 30,000 |\n| Board's transfer | Committed | 150,000 |\n| Finance director's transfer | Assigned | 75,000 |\n| Investment earnings | Assigned | 12,000 |",
+      "followups": [
+        "Can assigned transfers be a special revenue fund's foundation?",
+        "What if the fuel tax stopped being a substantial inflow?",
+        "How would a deficit in the road fund be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01788.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a special revenue fund classifies its fund balance. The idea: a special revenue fund exists because a restricted or committed revenue source is its foundation, but other resources can flow in, and each keeps its own classification.\n\nThe rules that apply:\n\n- The foundation must be one or more revenue sources **restricted or committed** to a purpose other than debt service or capital projects, expected to provide a substantial portion of the fund's inflows. Grizzly's share of the state motor fuel tax qualifies.\n- Other resources, such as investment earnings and general fund transfers, may be reported in the fund if they are restricted, committed, or assigned to its purpose.\n- Nonspendable comes first: inventory is nonspendable in any fund.\n- Assigned is the residual in every governmental fund other than the general fund, which is the only fund with a positive unassigned balance.\n\nApplied to the road fund: the salt inventory is nonspendable ($30,000). The unspent fuel tax is restricted ($520,000), and the board's ordinance commits its transfer ($150,000). The finance director's transfer ($75,000) and the unconstrained earnings ($12,000) are assigned, for $87,000.\n\nSee [Special Revenue Funds](/bar/governmental-transactions-and-items/fund-balances-and-components#special-revenue-funds), and the residual rule in [Assigned](/bar/governmental-transactions-and-items/fund-balances-and-components#assigned).",
+      "followups": [
+        "Which classifications does a capital projects fund use?",
+        "When must a special revenue fund stop being reported?",
+        "Could a hotel tax committed by ordinance be a foundation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01788.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pull out nonspendable first.** The road salt is inventory: $30,000 nonspendable, even though fuel taxes paid for it.\n2. **Classify the restricted amounts.** The unspent fuel tax is restricted by state law: $520,000.\n3. **Classify the committed amounts.** The board's transfer by ordinance: $150,000 committed.\n4. **Classify the assigned amounts.** The finance director's transfer: $75,000.\n5. **Put the residual in assigned.** The road fund is not the general fund, so the unconstrained earnings are assigned, not unassigned: $75,000 + $12,000 = $87,000.\n\nNonspendable and assigned fund balance are $30,000 and $87,000. On the exam, remember that a positive residual outside the general fund is assigned.",
+      "followups": [
+        "What is the road fund's total fund balance?",
+        "What if state law also restricted the earnings?",
+        "Would the salt be nonspendable in the general fund too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01788.mcq-explain-choices": 1,
+    "MCQ-BAR-01788.mcq-concept": 1,
+    "MCQ-BAR-01788.mcq-steps": 1
+  }
+}

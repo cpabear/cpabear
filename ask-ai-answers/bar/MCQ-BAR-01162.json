@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01162",
+  "hash": "2993322b0154",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01162.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $170,000. The General Fund bought two interfund services, vehicle use from the motor pool and water from the utility, and a governmental fund reports what it buys from other funds as expenditures: $120,000 + $50,000 = $170,000.\n\n**$50,000.** This counts only the water bill. The motor pool is an internal service fund, and its vehicle charges to the police are interfund services provided and used as well. The General Fund, as the buyer, reports them as expenditures, just as it would a bill from an outside vehicle-leasing company.\n\n**$170,000.** This is the answer: the motor pool's $120,000 of vehicle charges plus the $50,000 water bill.\n\n**$200,000.** This adds the motor pool's $30,000 billing to the water utility: $170,000 + $30,000 = $200,000. The water utility bought that service, so the utility reports it as its own expense. The General Fund was not a party to it, and the fact is in the stem to test whether you track which fund did the buying.\n\n**$370,000.** This adds the $200,000 payment for new vehicles: $170,000 + $200,000 = $370,000. The General Fund received nothing for that payment and expects no repayment, so it is a transfer out, an other financing use, reported after the excess of revenues over expenditures. The motor pool will own the vehicles; the General Fund did not buy a service.",
+      "followups": [
+        "How does the motor pool report the $120,000 it billed?",
+        "How does the motor pool report the $200,000 it received?",
+        "Is the motor pool's billing eliminated government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01162.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the buying fund reports an interfund service provided and used.\n\nThe idea: when one fund sells goods or services to another, each fund records the sale as if the other were an outsider. The seller reports revenue. The buyer reports the cost the same way it reports any other purchase: an expenditure in a governmental fund, or an expense in a proprietary fund. An internal service fund's billings to the departments it serves are interfund services too.\n\nThe chapter's water example shows the General Fund's side:\n\n```journal\nDr. Expenditures[xp] 50,000\nCr. Due to Water Utility Fund[l] 50,000\n```\n\nWhat separates a service from a transfer is whether the paying fund gets something in return:\n\n| Item | Received in return | General Fund reports |\n|---|---|---|\n| Motor pool vehicle charges, $120,000 | Use of police cars | Expenditure |\n| Water bill, $50,000 | Water | Expenditure |\n| Payment for new vehicles, $200,000 | Nothing, and no repayment | Transfer out (other financing use) |\n\nThe motor pool's $30,000 bill to the water utility is between two other funds, so it appears only in their statements: revenue of the motor pool and an expense of the utility.\n\nThe General Fund's expenditures are $120,000 + $50,000 = $170,000. See [Interfund Services Provided and Used](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#interfund-services-provided-and-used).",
+      "followups": [
+        "Would a proprietary fund buyer report an expense instead?",
+        "What entry does the General Fund make for the vehicle charges?",
+        "How does the water utility record the $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01162.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Keep only the General Fund's own transactions.** The motor pool's $30,000 bill to the water utility is between two other funds, so drop it.\n2. **Classify the rest.** Motor pool vehicle charges, $120,000: an interfund service. Water bill, $50,000: an interfund service. Payment for new vehicles, $200,000, with nothing received and no repayment required: a transfer.\n3. **Report the services as expenditures.** A governmental fund that buys an interfund service reports an expenditure.\n4. **Move the transfer below the line.** The $200,000 is a transfer out, an other financing use, not an expenditure.\n5. **Add the expenditures.** $120,000 + $50,000 = $170,000.\n\nThe answer is $170,000.\n\nOn the exam, ask what the paying fund got back. Goods or services mean an expenditure; nothing, with no repayment, means a transfer.",
+      "followups": [
+        "What is the General Fund's total of other financing uses here?",
+        "What if the vehicle payment had to be repaid?",
+        "How does the utility report the motor pool's $30,000 bill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01162.mcq-explain-choices": 1,
+    "MCQ-BAR-01162.mcq-concept": 1,
+    "MCQ-BAR-01162.mcq-steps": 1
+  }
+}

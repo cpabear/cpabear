@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00331",
+  "hash": "1fb900afe99a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00331.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000; $100,000. Section 351 requires the transferors of property to control at least 80% of the corporation immediately afterward. Pat, the only transferor, ends up with 25%, so the exchange is fully taxable.\n\n**$0; $30,000.** This is the §351 result: no gain and a carryover basis equal to the land's $30,000 basis. It would be right if Pat controlled Kodiak afterward, but 25% is far short of 80%, and no other shareholder transfers property as part of the same plan.\n\n**$0; $100,000.** This takes the FMV basis of a taxable exchange without the gain that goes with it. The shares take a $100,000 basis only because Pat is taxed on the $70,000 of appreciation; a tax-free exchange would leave her with a $30,000 basis.\n\n**$70,000; $30,000.** This taxes the gain but keeps the carryover basis. In a taxable exchange, the shares take their FMV as basis. Leaving basis at $30,000 would tax the same $70,000 again when Pat sells the shares.\n\n**$70,000; $100,000.** This is the answer. Pat recognizes $100,000 - $30,000 = $70,000, a long-term capital gain because she held the land as an investment for six years. Her new shares take a basis equal to their $100,000 FMV, and Kodiak's basis in the land is also its $100,000 FMV.\n\nThe S election changes nothing here: contributions to an S corporation follow the same §351 rules as contributions to a C corporation.",
+      "followups": [
+        "What if another shareholder contributed property in the same plan?",
+        "What would Kodiak's basis in the land be under §351?",
+        "Does the 80% test count shares Pat already owned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00331.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests when a contribution of property to a corporation, including an S corporation, is tax-free under §351.\n\nIn plain English, §351 lets owners move property into a corporation they control without tax, because they have only changed the form of their investment. When the transferors do not control the corporation afterward, the exchange is treated like any other sale: Pat has swapped land for a minority stake in someone else's company, and she is taxed on the gain.\n\nThe rule: §351 applies only if the transferors of property control at least 80% of the corporation immediately after the exchange. Everything else follows from that test:\n\n| Item | §351 applies | §351 does not apply |\n|---|---|---|\n| Shareholder's gain or loss | None, except gain to the extent of boot or liabilities over basis | Full gain or loss |\n| Shareholder's stock basis | Property's basis - boot - liabilities assumed + gain recognized | FMV of the stock received |\n| Corporation's basis in the property | Shareholder's basis + gain recognized | FMV |\n\nThe S election does not change the table: an S corporation follows the same §351 rules as a C corporation.\n\nPat is the only transferor and owns 25% of Kodiak afterward, so §351 does not apply. She recognizes $100,000 - $30,000 = $70,000 of long-term capital gain, her shares take a $100,000 basis, and Kodiak takes the land at $100,000. That is why the answer is $70,000; $100,000. See [Contributions of Noncash Property](/tcp/entity-tax-compliance/s-corporations#contributions-of-noncash-property).",
+      "followups": [
+        "What if Pat had ended up owning 85% of Kodiak?",
+        "How does Pat's $100,000 basis affect a later sale?",
+        "Would the answer differ for a C corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00331.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Test for §351.** The transferors of property must control at least 80% of Kodiak immediately afterward. Pat is the only transferor and owns 25%, so §351 does not apply.\n2. **Compute the realized gain.** Shares received worth $100,000 - land basis $30,000 = $70,000.\n3. **Recognize all of it.** The exchange is taxable, so the whole $70,000 is recognized: long-term capital gain, because Pat held the land as an investment for six years.\n4. **Find Pat's basis in the shares.** In a taxable exchange, it is their FMV: $100,000.\n5. **Check Kodiak's side.** Its basis in the land is also FMV, $100,000.\n6. **Answer in the order asked.** Gain, then basis: $70,000; $100,000.\n\nOn any contribution question, test the 80% control requirement first. Every other number depends on whether §351 applies.",
+      "followups": [
+        "How would $10,000 of cash from Kodiak change this?",
+        "What if Pat had held the land for only six months?",
+        "What if the land were worth less than its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00331.mcq-explain-choices": 2,
+    "MCQ-TCP-00331.mcq-concept": 2,
+    "MCQ-TCP-00331.mcq-steps": 2
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01155",
+  "hash": "a263a432daf8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01155.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is by saying how they are communicated to the employers. User entity responsibilities are broader than CUECs, and the description ordinarily says only how they are communicated, which is usually through contracts and manuals.\n\n**By saying how they are communicated to the employers.** This is the answer. Supplying accurate data, keeping contact information current, and paying on time are user entity responsibilities. Bear Co. communicates them in its client agreement and user manual, so the description says that, without repeating the list.\n\n**By listing each one as a CUEC under DC6.** CUECs are narrower: controls that management, in designing the system, assumed user entities would implement, and that are necessary with Bear Co.'s controls to meet the commitments and requirements. Disabling departed staff's portal accounts is a CUEC. Paying invoices on time is not a control at all. Listing every duty would bury the real CUECs among items the system's design does not depend on.\n\n**By presenting them as service commitments under DC2.** Service commitments run the other way: they are what Bear Co. promises its users, such as availability or breach notification. These are duties the users owe Bear Co.\n\n**By leaving them out, since contracts are outside the system.** The description does not ignore them. It tells users how their responsibilities are communicated, so they know where to look.\n\nDC6 is met if the CUECs are complete, accurately described, and relevant. The 640 employers do not affect the answer.",
+      "followups": [
+        "How do CUECs differ from complementary subservice organization controls?",
+        "When is the CUEC list under DC6 met?",
+        "Where do controls Bear Co. performs itself belong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01155.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between complementary user entity controls (CUECs) and the broader user entity responsibilities.\n\nThe idea: a service organization's system often depends on its customers doing some things themselves. A few of those are controls the system's design rests on; many more are ordinary duties of being a customer. The description singles out the first group, so users can see what they must do for the commitments and requirements to be met.\n\nThe rule: DC6 asks for the CUECs, controls that management assumed, in designing the system, that user entities would implement, and that are necessary with the service organization's controls to meet the commitments and requirements. DC6 is met if they are complete, accurately described, and relevant. User entity responsibilities, such as supplying accurate data, are broader. They are usually communicated in contracts and manuals, and the description ordinarily says only how they are communicated.\n\nApplied to Bear Co.: the design assumes each employer disables the portal accounts of its staff who leave, because Bear Co. cannot know when they go. That is a CUEC, listed under DC6. Supplying accurate data, keeping contact information current, and paying invoices are responsibilities set out in the client agreement and user manual, so the description says they are communicated there.\n\nSee [DC5 and DC6: Controls and CUECs](/isc/soc-engagements/the-system-description#dc5-and-dc6-controls-and-cuecs).",
+      "followups": [
+        "Is a client's own access review a CUEC?",
+        "Are CUECs listed in SOC 1® descriptions too?",
+        "Why is paying fees not a CUEC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01155.mcq-explain-choices": 1,
+    "MCQ-ISC-01155.mcq-concept": 1
+  }
+}

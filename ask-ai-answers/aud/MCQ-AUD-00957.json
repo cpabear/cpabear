@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00957",
+  "hash": "3eaea49e4762",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00957.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a positive request that leaves the balance blank for the customer to fill in. A blank form makes the customer look up the amount in its own records, so it gives the strongest evidence, at the cost of a lower response rate, which the firm has said it accepts.\n\n**A positive request that leaves the balance blank for the customer to fill in.** This is the answer. Because no amount is printed, the customer cannot simply sign without checking. Any reply the auditor receives reflects the customer's own records, which is the strongest evidence that the receivable exists. It tends to get fewer replies, and nonresponses lead to alternative procedures, but the question says the firm accepts that.\n\n**A positive request that states Bear's balance, like the sample in this chapter.** This is useful evidence, and a common form, but it is weaker than the blank form. A customer can sign a request that shows $48,250 without comparing it with its own records.\n\n**A negative request that states Bear's balance and asks for replies only if it is wrong.** This gives the weakest evidence of the three forms. Silence is treated as agreement, but silence may mean only that the customer ignored the request. It does not suit larger balances where the firm wants the strongest evidence.\n\n**A positive request that Bear mails and that customers return to Bear.** The form is positive, but the auditor has lost control of the process. A request the client mails could be changed or never sent, and a reply that goes to the client could be altered or withheld. Whatever the form, the replies lose most of their value as evidence.",
+      "followups": [
+        "What alternative procedures follow a nonresponse to a blank form?",
+        "Why does a blank form get fewer replies?",
+        "When may negative requests be the only procedure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00957.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the form of a confirmation request affects the strength of the evidence.\n\nConfirmation evidence is strongest when two things are true: the auditor controls the process, and the customer actually checks its own records before replying. The forms differ on the second point:\n\n| Form | What the customer does | Strength of evidence |\n|---|---|---|\n| Positive, blank | Looks up and fills in the balance | Strongest, but tends to get fewer replies |\n| Positive, balance stated | Agrees or describes differences, in every case | Strong, but a customer may sign without checking |\n| Negative | Replies only if it disagrees | Weakest: silence may mean the request was ignored |\n\nControl is a separate condition that applies to every form. The client may prepare and sign the requests, but the auditor selects the items, mails or emails the requests, and receives the replies. A request the client mails, or a reply the customer sends to the client, has lost most of its value.\n\nHoneycomb & Hollow wants the strongest possible evidence for Bear's larger balances and accepts a lower response rate. That points to the blank positive form, sent and received under the auditor's control. The positive form with the balance stated is good but weaker, the negative form is weaker still, and a request Bear mails and receives fails the control condition no matter what it says. See [Confirmation Request](/aud/completing-the-audit-and-reporting/sample-audit-letters#confirmation-request).",
+      "followups": [
+        "Is any reply to a positive request good evidence?",
+        "Why may the client sign the confirmation request?",
+        "What should the auditor do with reported differences?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00957.mcq-explain-choices": 1,
+    "MCQ-AUD-00957.mcq-concept": 1,
+    "MCQ-AUD-00957.mcq-remember": 1
+  }
+}

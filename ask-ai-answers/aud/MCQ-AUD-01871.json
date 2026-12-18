@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01871",
+  "hash": "525ce424cc3b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01871.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000,000. Total federal awards expended set the Type A threshold, and totals over $100 million up to $1 billion carry a flat $3 million threshold.\n\n**$1,000,000.** This is the threshold for the first tier, total expenditures of $1,000,000 to $34 million. Grizzly State's $400 million is far above that tier.\n\n**$1,200,000.** This applies 0.3% to $400 million. The 0.3% rate is for totals over $1 billion to $10 billion.\n\n**$3,000,000.** This is the answer. The $400 million total falls in the over $100 million to $1 billion tier, where the threshold is a flat $3 million, not a percentage.\n\n**$12,000,000.** This applies 3% to $400 million. The 3% rate is for totals over $34 million to $100 million.\n\n| Total federal awards expended | Type A threshold |\n|---|---|\n| $1,000,000 to $34 million | $1,000,000 |\n| Over $34 million to $100 million | Total × 3% |\n| Over $100 million to $1 billion | $3 million |\n| Over $1 billion to $10 billion | Total × 0.3% |\n| Over $10 billion to $20 billion | $30 million |\n| Over $20 billion | Total × 0.15% |\n\nThe other facts are distractions. Low-risk auditee status changes only the coverage percentage in Step 4 (20% instead of 40%), and the size of the largest program, here the $140 million student financial assistance cluster, does not enter the threshold. That cluster is simply one Type A program.",
+      "followups": [
+        "Which of Grizzly State's programs would be Type A?",
+        "How much coverage do its major programs need?",
+        "What if total expenditures were $2 billion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01871.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests Step 1 of major program determination: setting the Type A threshold.\n\nThe idea: the auditor does not test every federal program. It first sorts programs by size into Type A (large) and Type B (small), and the dividing line grows with the auditee, so a large university's Type A programs are larger than a small nonprofit's.\n\nThe rule: Type A programs are those whose expenditures exceed the Type A threshold; all others are Type B. The threshold depends on total federal awards expended. It is $1,000,000 for totals of $1,000,000 to $34 million, 3% of the total above that up to $100 million, a flat $3 million over $100 million up to $1 billion, 0.3% of the total over $1 billion up to $10 billion, a flat $30 million over $10 billion up to $20 billion, and 0.15% of the total above $20 billion. A cluster, such as student financial assistance, counts as one program.\n\nApplied to Grizzly State: total federal awards expended are $400 million, which falls in the over $100 million to $1 billion tier, so the threshold is $3,000,000. Each program, or cluster, that expends more than $3,000,000 is Type A; the $140 million student financial assistance cluster is one of them. Low-risk auditee status matters later, in the coverage test.\n\nSee [Step 1: Classify Programs as Type A or Type B](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#step-1-classify-programs-as-type-a-or-type-b).",
+      "followups": [
+        "How do clusters affect Type A classification?",
+        "What did the current revision change in this table?",
+        "Which Type B programs would the auditor risk-assess here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01871.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find total federal awards expended.** $400 million.\n2. **Find the tier.** $400 million is over $100 million and not over $1 billion.\n3. **Apply the tier's rule.** That tier has a flat threshold of $3 million; no percentage is applied. The percentages belong to other tiers: 3% × $400 million = $12,000,000 and 0.3% × $400 million = $1,200,000 are both wrong here.\n4. **Ignore facts that do not enter Step 1.** Low-risk auditee status affects coverage, and the largest program's size does not set the threshold.\n\nThe Type A threshold is $3,000,000. On the exam, place the total in its tier first, then check whether the tier uses a flat amount or a percentage.",
+      "followups": [
+        "What coverage would Grizzly State need as a low-risk auditee?",
+        "Is the student aid cluster one program or several?",
+        "What threshold applies at exactly $34 million?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01871.mcq-explain-choices": 1,
+    "MCQ-AUD-01871.mcq-concept": 1,
+    "MCQ-AUD-01871.mcq-steps": 1
+  }
+}

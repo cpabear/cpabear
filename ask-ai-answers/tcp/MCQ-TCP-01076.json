@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01076",
+  "hash": "f24a1f0a537d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01076.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $350,000. When a parent corporation owns at least 80% of a subsidiary's vote and value, the liquidation falls under §332: the parent recognizes no gain or loss and takes the subsidiary's basis in its assets.\n\n**$0; $350,000.** This is the answer. Kodiak owns 100% of Cub, so §332 applies. Kodiak's $600,000 stock basis drops out, and the land comes over at Cub's $350,000 basis, carrying its $550,000 of appreciation with it.\n\n**$0; $500,000.** This borrows the partnership liquidation rule, under which cash first reduces the owner's basis and the property takes what is left: $600,000 - $100,000 = $500,000. A parent in a §332 liquidation does not use its stock basis at all; it takes the subsidiary's basis in each asset.\n\n**$0; $900,000.** No gain is right, but an FMV basis is the rule for a shareholder taxed under §331. An FMV basis makes sense there because the gain has been taxed. Under §332 nothing is taxed, so the basis carries over to keep the gain in the land.\n\n**$400,000; $900,000.** This is the result of an ordinary liquidation: Kodiak would recognize $1,000,000 received - $600,000 stock basis = $400,000 and take the land at FMV, and Cub would recognize $550,000 on the land. That treatment applies only when the parent owns less than 80%.\n\nThe $40,000 NOL and the nine-year holding period do not change the answer. The NOL is one of the tax attributes Kodiak inherits from Cub.",
+      "followups": [
+        "What if Kodiak owned only 75% of Cub?",
+        "Does Cub recognize gain on the land it distributes to Kodiak?",
+        "How would minority shareholders be taxed in this liquidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01076.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the subsidiary liquidation rule. Normally a C corporation's liquidation is taxed twice: the corporation as if it sold its assets, and the shareholders on what they receive less their stock basis. When the shareholder is a parent corporation that controls the subsidiary, the assets simply move within one corporate group, so the law taxes neither level.\n\nThe rule (§332): when a parent owns at least 80% of a subsidiary's vote and value, neither the parent nor the subsidiary recognizes gain or loss on the distribution to the parent. The parent takes a carryover basis in the assets and inherits the subsidiary's tax attributes, such as an NOL. Minority shareholders get no such treatment: the subsidiary recognizes gain (but not loss) on what it distributes to them, and they are taxed under §331.\n\nApplied here, Kodiak owns all of Cub's stock, so §332 covers the whole liquidation. Kodiak recognizes nothing on receiving $1,000,000 of land and cash for stock with a $600,000 basis. It takes the land at Cub's $350,000 basis, so the $550,000 of appreciation is taxed only when Kodiak sells the land. Cub's $40,000 NOL carries over to Kodiak.\n\nThe chapter covers this rule under [C Corporation](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation).",
+      "followups": [
+        "Why does Kodiak's basis in the Cub stock just disappear?",
+        "What if unrelated shareholders owned 15% of Cub?",
+        "How does this compare with a partnership liquidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01076.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for §332.** Kodiak owns 100% of Cub's vote and value, at least the 80% required.\n2. **Kodiak's gain.** Under §332, the parent recognizes no gain or loss: $0. (Without §332, it would be $900,000 + $100,000 - $600,000 = $400,000.)\n3. **Cub's gain.** Cub recognizes no gain on property distributed to its 80% parent, so the land's $900,000 - $350,000 = $550,000 of appreciation is not taxed now.\n4. **Kodiak's basis in the land.** Carryover from Cub: $350,000. The cash has a basis of $100,000.\n5. **Set aside the extras.** Kodiak's $600,000 stock basis drops out, and the $40,000 NOL carries over to Kodiak without affecting gain or basis.\n\nThe answer is $0; $350,000. On the exam, check the 80% test first: it decides between carryover basis and FMV basis.",
+      "followups": [
+        "What would Kodiak's basis be if §332 did not apply?",
+        "How much gain would Cub recognize without §332?",
+        "Can Kodiak use Cub's $40,000 NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01076.mcq-explain-choices": 1,
+    "MCQ-TCP-01076.mcq-concept": 1,
+    "MCQ-TCP-01076.mcq-steps": 1
+  }
+}

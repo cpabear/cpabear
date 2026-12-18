@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01105",
+  "hash": "73b8210cbe64",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01105.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Timelines. The timelines component sets target response times for each severity level and the legal deadlines for notifications, the two things Kodiak's plan leaves out.\n\n**Communication.** This component covers who must be told, inside and outside the organization, and how. Kodiak's plan already lists every party and how to reach each one. It answers who and how but not when, and when belongs to a different component.\n\n**Classification and escalation.** This component covers how incidents are rated and when they are escalated. Kodiak's severity ratings already do that. Rating an incident critical says how serious it is, but the plan still needs a timeline that says how fast a critical incident must be handled.\n\n**Post-incident review.** This component covers how lessons learned are captured and the plan is updated after an incident. It looks back; it does not set response times or notice deadlines.\n\n**Timelines.** This is the answer. A complete plan states, for example, that a critical incident activates the full team immediately, that the supervisory authority must hear of a GDPR breach within 72 hours of awareness, and that affected individuals must hear of a HIPAA breach within 60 days of discovery.\n\n| Gap in Kodiak's plan | Component |\n|---|---|\n| No target response time for any severity level | Timelines |\n| No record of when legal notices are due | Timelines |\n\nManagement's approval last year gives the plan authority, but it cannot supply a component the plan does not contain.",
+      "followups": [
+        "What does the methods component of a plan cover?",
+        "How often should the incident response plan be updated?",
+        "Which notification deadlines are in the ISC References?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01105.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an incident response plan contains, and in particular the timelines component.\n\nAn incident response plan documents, in advance, how the organization will detect, respond to, contain, and recover from incidents. The blueprint lists roles, responsibilities, methods, steps, and timelines as its typical contents. The chapter breaks these into components: purpose and scope, roles and responsibilities, classification and escalation, methods, response steps, communication, timelines, documentation and evidence, and post-incident review.\n\nEach component answers a different question. Communication answers who must be told and how. Classification and escalation answers how serious an incident is and when to escalate it. Timelines answers by when: the target response time for each severity level and the legal deadline for each notice the organization may owe, such as 72 hours to the supervisory authority under the GDPR and 60 days to individuals under HIPAA.\n\nKodiak's plan answers who, how, and how serious, but never by when. In a real incident that gap shows up as a team that knows whom to call but not how fast, and as a notice sent after its legal deadline. Late notices bring fines and legal exposure, and late notice to the insurer can jeopardize coverage. The fix is a timelines component that covers every regime that applies to Kodiak.\n\nThe full list of components is in [The Incident Response Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#the-incident-response-plan).",
+      "followups": [
+        "Who should approve the incident response plan?",
+        "How does a tabletop exercise test the plan's timelines?",
+        "When does a cyber policy usually require notice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01105.mcq-explain-choices": 1,
+    "MCQ-ISC-01105.mcq-concept": 1
+  }
+}

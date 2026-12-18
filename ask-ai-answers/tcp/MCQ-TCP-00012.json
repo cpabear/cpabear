@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00012",
+  "hash": "027a4ebeb9a9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00012.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,782. AMTI is $400,000, the full $90,100 exemption applies, and the tentative minimum tax on the $309,900 base, taxed at 26% and then 28%, is $81,882, which exceeds the $68,100 regular tax by $13,782.\n\n**$0.** This treats $500,000 as the point where the AMT begins. Robin's AMTI of $400,000 is below it, but $500,000 is only where the exemption starts to phase out. AMT is owed whenever the tentative minimum tax exceeds the regular tax, at any income.\n\n**$9,274.** This leaves out the $16,100 standard deduction. Starting from $283,900 + $100,000 = $383,900 of AMTI, the base is $293,800, the tentative minimum tax is 26% × $244,500 + 28% × $49,300 = $77,374, and $77,374 - $68,100 = $9,274. The standard deduction is not allowed for AMT, so it must be added back.\n\n**$12,474.** This taxes the whole $309,900 base at 26%: $80,574 - $68,100 = $12,474. Only the first $244,500 of the base is taxed at 26%; the $65,400 above it is taxed at 28%.\n\n**$13,782.** This is the answer. AMTI is $283,900 + $16,100 + $100,000 = $400,000, below $500,000, so the exemption is the full $90,100 and the base is $309,900. The tentative minimum tax is 26% × $244,500 = $63,570 plus 28% × $65,400 = $18,312, or $81,882, and $81,882 - $68,100 = $13,782.\n\nAll $13,782 comes from the ISO exercise. Without it, AMTI would be $300,000 and the tentative minimum tax 26% × $209,900 = $54,574, below the regular tax. The bargain element is a deferral item, so the whole $13,782 becomes a minimum tax credit for later years.",
+      "followups": [
+        "What if Robin's AMTI had been $560,000?",
+        "When can Robin use the $13,782 minimum tax credit?",
+        "What happens to AMT when Robin sells the ISO shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00012.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the AMT computation: building AMTI from regular taxable income, subtracting the exemption, and applying the two AMT rates.\n\nThe AMT is a second, parallel tax. It starts from regular taxable income, adds back items the regular tax allows but the AMT does not, and taxes the result at flatter rates after a large exemption. Whichever tax is higher is what the taxpayer pays; the excess of the tentative minimum tax over the regular tax is the AMT.\n\n| Step | Robin |\n|---|---:|\n| Regular taxable income | $283,900 |\n| Add back the standard deduction (not allowed for AMT) | 16,100 |\n| Add the ISO bargain element (an adjustment in the year of exercise) | 100,000 |\n| AMTI | $400,000 |\n| Less exemption (AMTI is below $500,000, so no phase-out) | (90,100) |\n| AMT base | $309,900 |\n| Tentative minimum tax: 26% × $244,500 + 28% × $65,400 | $81,882 |\n| Less regular tax | (68,100) |\n| AMT | $13,782 |\n\nTwo points decide the answer. The $500,000 figure is a phase-out threshold for the exemption, not a floor for the AMT, so Robin owes AMT well below it. And the 28% rate applies to the part of the base above $244,500. The ISO exercise is the whole cause: without it, the tentative minimum tax would be $54,574, below the regular tax. See [The Computation](/tcp/individual-compliance-and-tax-planning/#the-computation).",
+      "followups": [
+        "Why is the standard deduction added back for AMT?",
+        "Which AMT add-backs never reverse?",
+        "How does the exemption phase-out work above $500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00012.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with regular taxable income.** $283,900.\n2. **Add back the standard deduction.** It is not allowed for AMT: $283,900 + $16,100 = $300,000.\n3. **Add the ISO bargain element.** Robin still holds the shares at year end, so the $100,000 is an AMT adjustment: $300,000 + $100,000 = $400,000 of AMTI.\n4. **Figure the exemption.** AMTI is below the $500,000 phase-out threshold, so the full $90,100 applies.\n5. **Find the AMT base.** $400,000 - $90,100 = $309,900.\n6. **Apply the two rates.** 26% × $244,500 = $63,570. The rest, $309,900 - $244,500 = $65,400, at 28% is $18,312. Tentative minimum tax: $63,570 + $18,312 = $81,882.\n7. **Subtract the regular tax.** $81,882 - $68,100 = $13,782.\n\nAnswer: $13,782.\n\nOn the exam, the regular tax is given for a reason: AMT is only the excess of the tentative minimum tax over it. Never stop at the tentative minimum tax, and never assume a taxpayer below the phase-out threshold is safe from AMT.",
+      "followups": [
+        "What would the AMT be without the ISO exercise?",
+        "What if Robin had $40,000 of itemized state taxes instead?",
+        "Do long-term capital gains get the 26% and 28% rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00012.mcq-explain-choices": 2,
+    "MCQ-TCP-00012.mcq-concept": 2,
+    "MCQ-TCP-00012.mcq-steps": 2
+  }
+}

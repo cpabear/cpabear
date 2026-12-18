@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00939",
+  "hash": "5c35364724ea",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00939.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $12,000. Under §7872, a below-market loan is treated as if the lender paid the borrower the forgone interest and the borrower paid it back as interest. When the loan is part of an employee's compensation, the deemed payment to the borrower is compensation, which the corporation deducts.\n\n**($12,000); $12,000.** This gives Grizzly the $12,000 compensation deduction but leaves out the other half of the round trip. Morgan is treated as paying the $12,000 back as interest, so Grizzly also has $12,000 of interest income, and the two offset.\n\n**$0; $0.** This gets Grizzly right but lets Morgan deduct her deemed interest payment against her deemed compensation. The deemed interest is deductible only if it qualifies under the normal rules, and interest on money spent on personal expenses is nondeductible personal interest.\n\n**$0; $12,000.** This is the answer. Grizzly reports $12,000 of interest income and deducts $12,000 of compensation, a net change of zero. Morgan reports $12,000 of compensation income and gets no deduction for the interest.\n\n**$12,000; $12,000.** This is the result for a shareholder who is not an employee. There, the deemed payment is a dividend: the corporation has interest income and no deduction, and the shareholder has dividend income. Morgan owns 30% of the stock, but the loan is part of her compensation package, so the deemed payment is compensation.\n\n| Party | Deemed payment to Morgan | Deemed interest back to Grizzly | Net |\n|---|---|---|---|\n| Grizzly | $12,000 deduction | $12,000 income | $0 |\n| Morgan | $12,000 income | No deduction (personal) | $12,000 |",
+      "followups": [
+        "What if Morgan had used the loan to buy investments?",
+        "Would a $9,000 loan to Morgan trigger §7872?",
+        "Why is Grizzly's ample E&P irrelevant here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00939.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the below-market loan rules of §7872 when the borrower is both a shareholder and an employee.\n\nThe idea: an interest-free loan is worth something to the borrower. Instead of ignoring that benefit, the law pretends the lender charged interest at the applicable federal rate (AFR) and gave the borrower the money to pay it. Two deemed payments follow: the lender pays the forgone interest to the borrower, and the borrower pays it back as interest.\n\nHow the first payment is classified depends on the relationship. For a shareholder, it is a dividend, which the corporation cannot deduct. For a shareholder-employee whose loan is part of her pay, it is compensation, which the corporation deducts as long as total pay is reasonable. The second payment is always interest: income to the lender, and deductible by the borrower only under the normal rules. Loans totaling $10,000 or less are exempt unless tax avoidance is a principal purpose.\n\nHere, the $300,000 loan is part of Morgan's compensation package. Grizzly has $12,000 of interest income and a $12,000 compensation deduction, so its taxable income does not change. Morgan has $12,000 of compensation income, and because she spent the money on personal expenses, her deemed interest is nondeductible personal interest. Her taxable income rises by $12,000.\n\nSee [Loans Between a Corporation and Its Shareholders](/tcp/entity-tax-compliance/c-corporations#loans-between-a-corporation-and-its-shareholders).",
+      "followups": [
+        "How would the answer change if Morgan were not an employee?",
+        "When is the deemed interest deductible by the borrower?",
+        "What makes a shareholder's loan to the corporation real debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00939.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether §7872 applies.** The loan is interest-free and $300,000, far above the $10,000 exemption, so the $12,000 of forgone interest is imputed.\n2. **Classify the deemed payment to Morgan.** The loan is part of her compensation package, so the $12,000 is compensation, not a dividend.\n3. **Work Grizzly's side.** Interest income of $12,000 minus a compensation deduction of $12,000: $12,000 - $12,000 = $0.\n4. **Work Morgan's side.** Compensation income of $12,000. Her deemed $12,000 interest payment is personal interest, because she spent the money on personal expenses, so she deducts nothing: $12,000 - $0 = $12,000.\n\nThe answer is $0; $12,000. On the exam, write both deemed payments for both parties, then decide which of the four entries is taxable or deductible.",
+      "followups": [
+        "What changes if the deemed payment were a dividend?",
+        "How is the forgone interest on a demand loan measured?",
+        "Would a $10,000 loan be covered by §7872?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00939.mcq-explain-choices": 1,
+    "MCQ-TCP-00939.mcq-concept": 1,
+    "MCQ-TCP-00939.mcq-steps": 1
+  }
+}

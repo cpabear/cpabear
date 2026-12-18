@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00875",
+  "hash": "44fd46d1fc14",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00875.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,760. A gift of long-term appreciated shares to a public charity, including a donor-advised fund, is deductible at fair value and the donor recognizes no gain; selling first gives the same $30,000 gift but taxes the gain.\n\n**$0.** This assumes the gain is taxed whether they sell or give. A gift of appreciated shares to charity is not a sale, so the $20,000 gain is never recognized; only selling first realizes it.\n\n**$3,000.** This counts the 15% income tax on the $20,000 gain but leaves out the NIIT. A capital gain is net investment income, and their MAGI exceeds $250,000 by more than their investment income, so the NIIT reaches all of the gain: another $760.\n\n**$3,760.** This is the answer: ($30,000 - $10,000) × (15% + 3.8%) = $3,760.\n\n**$4,800.** This taxes the gain at the 24% ordinary rate. Shares held eight years produce a long-term gain, taxed at 15%.\n\n| | Sell, give cash | Give shares |\n|---|---:|---:|\n| Value of the gift | $30,000 | $30,000 |\n| Gain recognized | $20,000 | $0 |\n| Tax on gain at 18.8% | $3,760 | $0 |\n\nThis is the advantage behind the donor-advised fund in the Bruins' case: giving shares they own costs no cash, and if they want the investment back, the cash they kept can buy it at a new, higher basis.",
+      "followups": [
+        "What are the risks of a donor-advised fund?",
+        "How does a donor-advised fund help with bunching?",
+        "Can they buy Grizzly Inc. back right away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00875.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why a gift of appreciated shares beats a gift of cash, one of the options the Bruins' team compared.\n\n**The idea.** A client who plans to give to charity and also holds appreciated shares should give the shares, not cash. The charity, which pays no tax, can sell them, and the client gets the same deduction without ever reporting the gain.\n\n**The rule.** A gift of long-term capital gain property to a public charity is deductible at fair value, subject to the AGI limits, and the donor recognizes no gain. A donor-advised fund at a public charity qualifies, and it lets the donor take the deduction now and recommend grants later. Selling the shares first and giving the proceeds gives the same deduction but realizes the gain, which is taxed at the long-term rate plus the 3.8% NIIT for a client above the threshold.\n\n**Applied here.** Robin and Sky give $30,000 either way. Selling first would realize a $20,000 gain taxed at 15% plus 3.8%, or $3,760, so giving the shares avoids $3,760 of tax on the gain. In the Bruins' case, the gift of Grizzly Inc. shares works the same way, and the Bruins keep the cash they would have given, which can buy the shares back at a new basis. The risks are that the gift is irrevocable and the fund charges fees.\n\nSee [Comparing the Options](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#comparing-the-options).",
+      "followups": [
+        "How does the fund bunch two years of giving?",
+        "Why do combined savings rarely add up?",
+        "Does the 0.5% floor apply to gifts of shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00875.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Gift either way.** Both choices give the fund $30,000, so the gift drops out of the comparison.\n2. **Gain if sold first.** $30,000 - $10,000 = $20,000, long-term because the shares were held eight years.\n3. **Rate on the gain.** 15% income tax plus 3.8% NIIT = 18.8%; their MAGI over the threshold exceeds their investment income, so the NIIT reaches all of it.\n4. **Tax avoided.** 18.8% × $20,000 = $3,760.\n\nGiving the shares avoids $3,760 of tax on the gain. On the exam, cancel what is the same in both choices and price only the difference.",
+      "followups": [
+        "What if their MAGI were under $250,000?",
+        "What if their long-term gain rate were 20%?",
+        "What if they had planned to keep the shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00875.mcq-explain-choices": 1,
+    "MCQ-TCP-00875.mcq-concept": 1,
+    "MCQ-TCP-00875.mcq-steps": 1
+  }
+}

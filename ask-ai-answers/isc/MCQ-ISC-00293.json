@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00293",
+  "hash": "2d58d57df23f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00293.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 9 hours. The parallel gateway starts both checks at the same time, and the parallel merge waits for both, so the time between the gateways is that of the longer check: 1 + 5 + 3 = 9 hours.\n\n**5 hours.** This is only the longer of the two checks. It leaves out the 1 hour spent entering the order before the split and the 3 hours spent picking and releasing it after the merge.\n\n**6 hours.** This follows the shorter path, 1 + 2 + 3 = 6 hours, as if the order moved on once the inventory check finished. A parallel merge waits until every incoming path arrives, so the 5-hour credit check sets the pace.\n\n**9 hours.** This is the answer. Entering the order takes 1 hour; the two checks run at once, so they take as long as the longer one, 5 hours; picking and releasing takes 3 hours. 1 + 5 + 3 = 9 hours.\n\n**11 hours.** This adds both checks as if they ran one after the other: 1 + 5 + 2 + 3 = 11 hours. That would be the time if the same activities were drawn in sequence. A parallel gateway starts them at the same time, which is why running independent checks in parallel is a common way to shorten a process.\n\nThe 400 orders a week is there to distract. Volume bears on capacity, how many orders the process can handle, not on how long one order takes.",
+      "followups": [
+        "How would exclusive gateways change the elapsed time?",
+        "What if the inventory check took 6 hours instead?",
+        "How is elapsed time different from touch time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00293.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a parallel gateway affects the time a process takes.\n\nThe idea: when two pieces of work are independent, they can run at the same time. BPMN shows that with a parallel gateway, marked +. The split starts every outgoing path at once, and the matching merge waits until all of them arrive. So the work between the two gateways takes as long as its longest path, not the sum of all the paths.\n\nThe rule for elapsed time: add the steps in sequence, and for each parallel section, take only the longest path.\n\n| Segment | Elapsed time |\n|---|---:|\n| Enter order | 1 hour |\n| Credit check (5 hours) and inventory check (2 hours), at the same time | 5 hours |\n| Pick and release order | 3 hours |\n| Total | 9 hours |\n\nDrawn in sequence, the same activities would take 1 + 5 + 2 + 3 = 11 hours, so running the checks in parallel saves 2 hours, the length of the shorter check. That is why parallel paths are a common way to shorten a process. The merge also means the order cannot be picked until both checks are done, so every order gets both checks before release.\n\nThe 400 orders a week does not enter: it would matter to capacity, how many orders the process can handle, not to the time one order takes. See [Gateway Types](/isc/data-management/business-process-models#gateway-types).",
+      "followups": [
+        "How would an inclusive gateway change the timing?",
+        "How would I measure this process's capacity?",
+        "Why does the credit check set the pace here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00293.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lay out the sequence.** Enter order, then a parallel split into the credit check and the inventory check, then a parallel merge, then pick and release order.\n2. **Time the step before the split.** Enter order: 1 hour.\n3. **Time the parallel section.** The two checks start together, and the merge waits for both, so the section takes as long as the longer path: the larger of 5 hours and 2 hours, which is 5 hours.\n4. **Time the step after the merge.** Pick and release order: 3 hours.\n5. **Add the segments.** 1 + 5 + 3 = 9 hours.\n6. **Set aside what the question does not need.** The 400 orders a week affects capacity, not the elapsed time of one order.\n\nThe answer is 9 hours.\n\nOn the exam, check the gateway marker before adding times. A + means take the longest path between the split and the merge; adding every path gives the 11-hour trap, and following the shortest gives the 6-hour one.",
+      "followups": [
+        "What if both checks took 5 hours?",
+        "How long would the process take with no gateways?",
+        "Does an inclusive merge also wait for every path?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00293.mcq-explain-choices": 1,
+    "MCQ-ISC-00293.mcq-concept": 1,
+    "MCQ-ISC-00293.mcq-steps": 1
+  }
+}

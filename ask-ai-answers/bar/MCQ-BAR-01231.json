@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01231",
+  "hash": "984b91e832f4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01231.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,800,000; $2,700,000. The progress billings are expenditures in full, retainage included, and the encumbrance is reversed by the same amount: $4,500,000 - $1,800,000 = $2,700,000 remains encumbered.\n\n**$1,710,000; $2,700,000.** This reports expenditures net of the retainage: $1,800,000 - 5% × $1,800,000 = $1,800,000 - $90,000 = $1,710,000, the cash paid. The county owes the full $1,800,000 for work done. The $90,000 withheld is a liability, Contracts Payable (Retained Percentage), not a reduction of the expenditure.\n\n**$1,710,000; $2,790,000.** This bases both amounts on the cash paid: expenditures of $1,710,000 and encumbrances of $4,500,000 - $1,710,000 = $2,790,000. The encumbrance is reversed, and the expenditure recorded, for the full amount billed, including the retainage. Timing of payment does not matter.\n\n**$1,800,000; $2,700,000.** This is the answer. Each billing is an expenditure because the work has been done and the county owes for it. The county reverses $1,800,000 of the encumbrance, records $1,800,000 of capital outlay expenditures, pays $1,710,000, and holds $90,000 as retainage payable. The $2,700,000 still encumbered is for work not yet billed.\n\n**$1,800,000; $4,500,000.** This gets the expenditures right but leaves the whole contract encumbered. Each progress billing reverses the encumbrance for the amount billed, so the work already billed is no longer an open commitment.",
+      "followups": [
+        "Why do capital projects often use project-length budgets?",
+        "How is the retainage shown on the balance sheet?",
+        "What if the county paid the billings in full?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01231.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a construction contract moves from encumbrance to expenditure, and why retainage does not change the expenditure.\n\nThe idea: when the county signs the contract, it encumbers the full price to hold that much authority for the project. As the contractor finishes work and bills for it, the county owes for that work, so that part moves from \"promised\" to \"spent.\" Retainage is just a payment the county holds back until the library is accepted, to protect itself if the contractor fails to finish or fix defects. The county still owes it, so it is a liability, not a saving.\n\nThe rule: each progress billing reverses the encumbrance for the amount billed and is recorded as an expenditure for the full amount. The amount withheld stays a liability, Contracts Payable (Retained Percentage), until the project is accepted.\n\nFor Grizzly's billings, with retainage of 5% × $1,800,000 = $90,000:\n\n```journal\nDr. Budgetary Fund Balance (Reserve for Encumbrances)[bud] 1,800,000\nCr. Encumbrances[bud] 1,800,000\n```\n\n```journal\nDr. Expenditures (Capital Outlay)[xp] 1,800,000\nCr. Contracts Payable[l] 1,800,000\n```\n\n```journal\nDr. Contracts Payable[l] 1,800,000\nCr. Cash[a] 1,710,000\nCr. Contracts Payable (Retained Percentage)[l] 90,000\n```\n\nExpenditures are $1,800,000, and outstanding encumbrances are $4,500,000 - $1,800,000 = $2,700,000. See [Encumbrances on Construction Contracts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#encumbrances-on-construction-contracts).",
+      "followups": [
+        "Why is the full contract encumbered when it is signed?",
+        "What entry pays the retainage after acceptance?",
+        "How is the $2,700,000 reported in fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01231.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the encumbrance.** The full contract price, $4,500,000, was encumbered when the contract was signed.\n2. **Record the billings as expenditures.** Progress billings of $1,800,000 are expenditures in full.\n3. **Reverse the encumbrance for the amount billed.** $4,500,000 - $1,800,000 = $2,700,000 remains encumbered.\n4. **Separate the retainage.** 5% × $1,800,000 = $90,000 is withheld and stays a liability. Cash paid is $1,800,000 - $90,000 = $1,710,000. Neither number changes the expenditure or the encumbrance.\n5. **Answer in the order asked.** Expenditures, then outstanding encumbrances: $1,800,000; $2,700,000.\n\nOn the exam, when retainage appears, work from the amount billed, not the cash paid. The retainage affects only cash and the liability.",
+      "followups": [
+        "What if retainage were 10% instead?",
+        "What if billings reached $4,500,000 in Year 3?",
+        "What liability does the fund report at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01231.mcq-explain-choices": 1,
+    "MCQ-BAR-01231.mcq-concept": 1,
+    "MCQ-BAR-01231.mcq-steps": 1
+  }
+}

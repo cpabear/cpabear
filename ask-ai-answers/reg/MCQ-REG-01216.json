@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01216",
+  "hash": "c7b1dfb05f54",
+  "answers": [
+    {
+      "id": "MCQ-REG-01216.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the corporation with total receipts of $235,000 and total assets of $190,000 at year end. A corporation may skip Schedule M-1 only when both its total receipts for the year and its total assets at the end of the year are under $250,000.\n\n**Receipts of $240,000 and assets of $255,000.** Receipts pass the test, but assets do not. The exception needs both amounts under $250,000, and $255,000 is over it, so this corporation completes Schedule M-1.\n\n**Receipts of $260,000 and assets of $120,000.** This is the mirror image. Assets are well under $250,000, but receipts are over it. Failing either test is enough to require Schedule M-1.\n\n**Receipts of $12 million and assets of $9 million.** This choice tempts candidates who remember the $10 million line and think it decides whether a corporation files a reconciliation at all. It does not. The $10 million test chooses between Schedule M-3 and Schedule M-1: with $9 million of assets at year end, this corporation is under the Schedule M-3 threshold, so it files Schedule M-1. Its size puts it far above the $250,000 exception.\n\n**Receipts of $235,000 and assets of $190,000.** Both amounts are under $250,000, so this corporation does not have to complete Schedule M-1.\n\n| Situation | Reconciliation |\n|---|---|\n| Total receipts and year-end total assets both under $250,000 | None required |\n| Otherwise, year-end total assets under $10 million | Schedule M-1 |\n| Year-end total assets of $10 million or more | Schedule M-3 |",
+      "followups": [
+        "What does Schedule M-3 show that Schedule M-1 does not?",
+        "Can a small corporation file Schedule M-3 voluntarily?",
+        "Are total assets measured at the start or end of the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01216.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which corporations must reconcile book income to taxable income, and on which schedule. The idea: the IRS wants a reconciliation from every corporation large enough to matter, and more detail from the largest ones.\n\nFor Form 1120, the rules turn on size:\n\n- **Schedule M-3** is required when total assets at the end of the tax year are $10 million or more. It reconciles line by line and splits each difference into temporary and permanent parts.\n- **Schedule M-1** is filed by corporations below that threshold.\n- **No reconciliation** is required when both total receipts for the year and total assets at year end are under $250,000.\n\nThe small-corporation exception has two tests, and both must be met. One corporation has $255,000 of assets, so it fails the asset test. Another has $260,000 of receipts, so it fails the receipts test. The corporation with $12 million of receipts and $9 million of assets is under the $10 million line for Schedule M-3, but that only sends it to Schedule M-1; the $10 million threshold is about assets, not receipts, and it is not an exemption. Only the corporation with $235,000 of receipts and $190,000 of assets passes both tests, so it may leave Schedule M-1 blank.\n\nThe chapter's section [Schedule M-1 or Schedule M-3?](/reg/taxation-of-entities/book-tax-differences#schedule-m-1-or-schedule-m-3) sets out the thresholds and the year-end test.",
+      "followups": [
+        "Why does Schedule M-3 split temporary and permanent differences?",
+        "What if assets topped $10 million only on January 1?",
+        "Does filing Schedule M-3 one year require it the next?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01216.mcq-explain-choices": 1,
+    "MCQ-REG-01216.mcq-concept": 1
+  }
+}

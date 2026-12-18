@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00628",
+  "hash": "c74d7280387f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00628.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000; $0. All $12,000 of winnings is gross income. The losses can be deducted only as an itemized deduction, at 90% and limited to winnings: 90% × $10,000 = $9,000. With them, itemized deductions would be $18,000 + $9,000 = $27,000, less than the $32,200 standard deduction, so the couple takes the standard deduction and the losses produce no deduction.\n\n**$2,000; $0.** This is the draft's treatment, which nets the losses against the winnings: $12,000 - $10,000. Winnings go on Schedule 1 in full, and losses are never netted against them there.\n\n**$12,000; $0.** This is the answer.\n\n**$12,000; $9,000.** This allows 90% of the losses without comparing itemized deductions with the standard deduction. Gambling losses are an itemized deduction, and the couple is better off with the $32,200 standard deduction, which leaves no deduction for the losses.\n\n**$12,000; $10,000.** This deducts all of the losses, the rule before 2026. Starting in 2026, only 90% of losses count, and even at 100%, itemized deductions of $18,000 + $10,000 = $28,000 would fall short of $32,200.\n\nCorrecting the draft raises AGI and taxable income by $12,000 - $2,000 = $10,000.",
+      "followups": [
+        "What if their other itemized deductions were $25,000?",
+        "Can unused gambling losses carry forward to 2027?",
+        "Are gambling winnings taxable without a Form W-2G?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00628.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how gambling winnings and losses are reported, and why losses often do nothing for a taxpayer.\n\nGambling winnings are income whether or not a Form W-2G was issued, and they go on Schedule 1 in full. Losses are never netted against them there. Instead, losses are an itemized deduction on Schedule A, limited to the year's winnings, and starting in 2026 only 90% of losses count. A taxpayer who takes the standard deduction gets no deduction for gambling losses at all.\n\nApply that to Abe and Lin:\n\n| Item | Amount |\n|---|---:|\n| Winnings, on Schedule 1 | $12,000 |\n| Allowable losses: 90% × $10,000, within the $12,000 of winnings | 9,000 |\n| Other itemized deductions | 18,000 |\n| Itemized deductions if they itemize | 27,000 |\n| Standard deduction for a joint return | 32,200 |\n\nItemizing would give $27,000, less than $32,200, so they take the standard deduction, and the losses produce no deduction.\n\nThe draft netted the losses against the winnings and reported $2,000. That understates AGI by $10,000 and in effect gives a couple who does not itemize a deduction the law does not allow. See [Gambling Winnings on Form W-2G](/reg/taxation-of-individuals/how-to-review-form-1040#gambling-winnings-on-form-w-2g).",
+      "followups": [
+        "Why can't losses be netted on Schedule 1?",
+        "What if the losses had exceeded the winnings?",
+        "What changed for gambling losses in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00628.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Report the winnings in full.** $12,000 on Schedule 1.\n2. **Compute the allowable losses.** 90% × $10,000 = $9,000. That is within the $12,000 of winnings, so the winnings limit does not bind.\n3. **Total the itemized deductions.** $18,000 + $9,000 = $27,000.\n4. **Compare with the standard deduction.** $27,000 is less than $32,200, so the couple takes the standard deduction.\n5. **Find the deduction for the losses.** With the standard deduction, $0.\n6. **Answer in the order asked.** $12,000; $0.\n\nThe correction raises AGI and taxable income by $10,000: the draft's $2,000 becomes $12,000, and the standard deduction stays the same.\n\nOn the exam, a gambling loss question that gives a standard deduction is usually asking whether itemizing still pays. Add the allowable losses to the other itemized deductions before you decide.",
+      "followups": [
+        "How large must other deductions be for itemizing to pay?",
+        "What if the losses had been $14,000?",
+        "Does the 90% apply before or after the winnings limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00628.mcq-explain-choices": 1,
+    "MCQ-REG-00628.mcq-concept": 1,
+    "MCQ-REG-00628.mcq-steps": 1
+  }
+}

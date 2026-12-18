@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00624",
+  "hash": "d48915cf2aec",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00624.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tolerable rates of deviation in tests of controls. In a SOC 2® engagement, that is the quantitative factor in materiality; the other matters listed are qualitative or belong to SOC 1®.\n\n**The sensitivity of the data the system processes.** This is a qualitative factor. It bears on how much a deviation would matter to users, and Polar's confidential business data makes it an important one here, but it is not measured in numbers.\n\n**Tolerable rates of deviation in tests of controls.** This is the answer. Tolerable rates of deviation in tests of operating effectiveness are the quantitative factor in a SOC 2® engagement. They express, as a rate, how many deviations the service auditor can tolerate in testing a control.\n\n**The volume and dollar value of the transactions affected.** This is a quantitative factor, but in a SOC 1® engagement, which concerns user entities' financial reporting. Polar's examination is SOC 2®, covering security and confidentiality, where the quantitative factor is tolerable rates of deviation.\n\n**Whether a deviation in a control was intentional.** Whether a deviation was intentional is a qualitative factor, in both SOC 1® and SOC 2® engagements.\n\nThe 1,850 customers and their confidential data point to how much a deviation would matter to users, which is part of the qualitative judgment, not a quantitative factor.",
+      "followups": [
+        "What qualitative factors apply in a SOC 2® engagement?",
+        "Can a single deviation be material in SOC 2®?",
+        "How do tolerable deviations affect how many items are tested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00624.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the quantitative and qualitative factors in materiality for a SOC 2® engagement.\n\nIn a SOC engagement, materiality relates to the description and the controls, not to financial statements. Much of that subject matter cannot be measured in dollars, especially for categories like security and confidentiality, so qualitative factors carry great weight. The chapter splits the factors this way:\n\n| Factor | SOC 1® | SOC 2® |\n|---|---|---|\n| Qualitative | The nature of the control objective, the importance of the transactions to user entities' financial reporting, whether a deviation was intentional | The nature of the criterion, the sensitivity of the data, the effect on users, whether a deviation was intentional, whether an omitted item (such as a system incident) would mislead |\n| Quantitative | Tolerable rates of deviation; the volume and dollar value of transactions affected | Tolerable rates of deviation |\n\nThe one quantitative factor in SOC 2® is the tolerable rate of deviation in tests of operating effectiveness. SOC 1® adds the volume and dollar value of the transactions affected, because its subject is controls relevant to financial reporting.\n\nQualitative judgment can make a small number decisive: a single administrator account left active after its owner left might be material in a SOC 2® engagement even though no dollar amount is involved.\n\nFor Polar's security and confidentiality examination, the sensitivity of the data and whether a deviation was intentional are qualitative, and dollar volume belongs to SOC 1®. Tolerable rates of deviation are the quantitative factor.",
+      "followups": [
+        "What does materiality relate to in a SOC 2® engagement?",
+        "Why do dollar amounts matter in SOC 1® but not SOC 2®?",
+        "When would an omitted system incident be material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00624.mcq-explain-choices": 1,
+    "MCQ-ISC-00624.mcq-concept": 1,
+    "MCQ-ISC-00624.mcq-remember": 1
+  }
+}

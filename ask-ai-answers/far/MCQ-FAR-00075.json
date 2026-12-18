@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00075",
+  "hash": "8b8e4d837914",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00075.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. The aggregate tax line is 25% of OCI before tax, and OCI before tax nets the gain against the two losses.\n\n**$4,000.** This is the answer. OCI before tax is $30,000 - $10,000 - $4,000 = $16,000, and its tax effect is $16,000 × 25% = $4,000, which reduces OCI to $12,000 net of tax.\n\n**$5,000.** This leaves out the net actuarial loss: ($30,000 - $10,000) × 25%. An actuarial loss not yet recognized in pension expense is an OCI item, and its $1,000 tax benefit reduces the aggregate tax.\n\n**$7,500.** This is the tax on the AFS gain alone: $30,000 × 25%. The translation loss and the actuarial loss carry tax benefits of $2,500 and $1,000 that offset part of it, and the aggregate line shows the net.\n\n**$11,000.** This adds the losses to the gain: ($30,000 + $10,000 + $4,000) × 25% = $44,000 × 25%. Losses reduce OCI, so they are subtracted before the tax is computed.\n\nPolar's $250,000 of net income is there to distract: the tax line in OCI covers only the OCI items. Comprehensive income would be $250,000 + $12,000 = $262,000.",
+      "followups": [
+        "Must Polar also show each item's tax effect?",
+        "What if the translation loss had no tax effect?",
+        "How would the net-of-tax format show these items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00075.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the before-tax format for OCI. GAAP lets a company present each OCI component either net of tax, or before tax with a single line for the aggregate tax effect of all of them. Either way, the tax effect of each component must be shown on the face of the statement or disclosed in the notes.\n\nIn the before-tax format, the aggregate line is the tax on the net total, because gains carry tax expense and losses carry tax benefits that offset it:\n\n| Year 2 other comprehensive income | Amount |\n|---|---:|\n| Unrealized gain on AFS debt securities | $30,000 |\n| Foreign currency translation loss | (10,000) |\n| Net actuarial loss | (4,000) |\n| Total OCI before tax | 16,000 |\n| Income tax effect (25%) | (4,000) |\n| Total OCI, net of tax | $12,000 |\n\nItem by item, the gain's $7,500 of tax less the losses' $2,500 and $1,000 of benefits gives the same $4,000. In the net-of-tax format, Polar would instead show $22,500, ($7,500), and ($3,000), which total the same $12,000.\n\nThat is why the aggregate tax line is $4,000. See [Presenting Comprehensive Income](/far/financial-statement-presentation/comprehensive-income#presenting-comprehensive-income).",
+      "followups": [
+        "Why do losses reduce the tax line?",
+        "Where does the $12,000 go on the balance sheet?",
+        "Where are the per-item tax effects disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00075.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the OCI items with their signs.** AFS gain +$30,000, translation loss -$10,000, net actuarial loss -$4,000.\n2. **Total OCI before tax.** $30,000 - $10,000 - $4,000 = $16,000.\n3. **Apply the rate to the net.** $16,000 × 25% = $4,000. The total is a gain, so the tax line is an expense that reduces OCI.\n4. **Check item by item.** $30,000 × 25% = $7,500 of tax, less benefits of $10,000 × 25% = $2,500 and $4,000 × 25% = $1,000: $7,500 - $2,500 - $1,000 = $4,000.\n5. **Finish the statement.** OCI net of tax is $16,000 - $4,000 = $12,000, and comprehensive income is $250,000 + $12,000 = $262,000. Net income is not needed for the tax line.\n\nThe answer is $4,000.\n\nOn the exam, give every OCI item its sign before you multiply by the tax rate.",
+      "followups": [
+        "What if the AFS item had been a loss?",
+        "How does the aggregate line appear in the statement?",
+        "What would comprehensive income be at a 30% rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00075.mcq-explain-choices": 1,
+    "MCQ-FAR-00075.mcq-concept": 1,
+    "MCQ-FAR-00075.mcq-steps": 1
+  }
+}

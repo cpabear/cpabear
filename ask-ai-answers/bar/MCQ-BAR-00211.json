@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00211",
+  "hash": "daf16693acad",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00211.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.18. The benefit-cost ratio divides the present value of the benefits by the cost: $125,000 × 3.790787 = $473,848, and $473,848 ÷ $400,000 = 1.18.\n\n**0.18.** This divides the NPV by the cost: ($473,848 - $400,000) ÷ $400,000 = $73,848 ÷ $400,000 = 0.18. The ratio puts the present value of all the benefits on top, not just the excess over cost, so 0.18 is the ratio less 1.\n\n**0.84.** This inverts the ratio: $400,000 ÷ $473,848 = 0.84. Benefits go on top, so a ratio above 1 means the project pays for itself, and one below 1 means it does not.\n\n**1.18.** This is the answer. Each dollar invested returns about $1.18 in present value.\n\n**1.56.** This divides the undiscounted benefits by the cost: 5 × $125,000 = $625,000, and $625,000 ÷ $400,000 = 1.56. The cash flows arrive over five years, so they must be discounted at the 10% required return before they are compared with a cost paid today.",
+      "followups": [
+        "How does the benefit-cost ratio relate to NPV?",
+        "Is a ratio of exactly 1.0 acceptable?",
+        "What is this project's payback period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00211.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the benefit-cost ratio, also called the profitability index, one of the measures the chapter uses to read a cost-benefit analysis.\n\nThe idea: NPV says how many dollars of value a project creates. The benefit-cost ratio says the same thing per dollar invested. It answers the question \"for every $1 we spend today, how much do we get back in today's dollars?\"\n\nThe rule:\n\nBenefit-cost ratio = Present value of the benefits ÷ Present value of the costs\n\nA ratio above 1 means the same thing as a positive NPV: the project earns more than the required return. A ratio of exactly 1 means NPV is zero, and a ratio below 1 means NPV is negative.\n\nFor Grizzly, the cost is paid today, so its present value is $400,000. The benefits are an ordinary annuity: $125,000 × 3.790787 = $473,848. The ratio is $473,848 ÷ $400,000 = 1.18, and the NPV is $73,848, so both measures say the project is worth doing.\n\nThe chapter's Bear Co. automation project has the same 1.18 ratio ($710,773 ÷ $600,000) with a larger NPV of $110,773, a reminder that the ratio measures value per dollar invested, not the size of the gain. See [Discount the Benefits](/bar/business-analysis-prospective/planning-techniques#discount-the-benefits).",
+      "followups": [
+        "Why must the benefits be discounted first?",
+        "What would make Grizzly's ratio fall below 1?",
+        "How does the ratio treat costs paid in later years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00211.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the present value of the benefits.** The cash flows are equal and arrive at the end of each year, so use the annuity factor: $125,000 × 3.790787 = $473,848.\n2. **Find the present value of the cost.** The $400,000 is paid today, so its present value is $400,000.\n3. **Divide benefits by cost.** $473,848 ÷ $400,000 = 1.18.\n4. **Check against NPV.** $473,848 - $400,000 = $73,848, positive, which agrees with a ratio above 1.\n\nThe answer is 1.18.\n\nOn the exam, watch for choices built from the NPV (0.18), the inverse (0.84), and the undiscounted total (1.56). Benefits in present value go on top, costs in present value on the bottom.",
+      "followups": [
+        "What if the cash flows were $100,000 a year?",
+        "Can two projects with the same ratio differ in NPV?",
+        "What does a ratio below 1 tell management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00211.mcq-explain-choices": 1,
+    "MCQ-BAR-00211.mcq-concept": 1,
+    "MCQ-BAR-00211.mcq-steps": 1
+  }
+}

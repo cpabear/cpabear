@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00978",
+  "hash": "98bd9963a005",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00978.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to keep a stock sale from counting the subsidiary's results twice. The group taxes a subsidiary's income, and uses its losses, on the consolidated return, so the parent's basis in the subsidiary's stock has to move with those results.\n\n**To keep a stock sale from counting the subsidiary's results twice.** This is the answer. Without the adjustments, Bear Co.'s basis would stay at its original cost. If Kodiak Realty earned income that the group has already taxed, selling the stock would tax that income again as a higher gain. If Kodiak Realty had losses that the group has already deducted against the other members' income, selling the stock would deduct them a second time as a loss on the stock.\n\n**To defer intercompany gains until the property leaves the group.** That is the matching rule's job. A deferred intercompany gain does not change stock basis at all until it is taken into account.\n\n**To keep a dividend between members out of the group's income.** A separate rule excludes intercompany dividends. The investment adjustments then reduce Bear Co.'s basis by the amount distributed, but the exclusion itself does not come from them.\n\n**To set the character of intercompany items as for one corporation.** That is also part of the matching rule, which sets character and holding period on a single-corporation basis. The investment adjustments deal only with the parent's basis in the subsidiary's stock.\n\nIn short: basis goes up for the subsidiary's taxable and tax-exempt income, and down for its losses the group uses, its noncapital, nondeductible expenses (including its share of federal income tax), and its distributions.",
+      "followups": [
+        "What is an excess loss account?",
+        "Why does an unused loss not reduce basis yet?",
+        "How do the adjustments work for tiered subsidiaries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00978.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why the parent's basis in a subsidiary's stock is adjusted every year.\n\n**The idea.** In a consolidated group, the subsidiary's income is taxed on the group's return as it is earned. If the parent's basis in the subsidiary's stock stayed at what it paid, the subsidiary's retained earnings would show up again as gain when the parent sold the stock, taxing the same income twice. Losses would work the same way in reverse: deducted once against the other members' income, then again as a loss on the stock.\n\n**The rule.** The investment adjustment rules adjust the parent's basis at the end of every year. Basis increases for the subsidiary's taxable income included in CTI and its tax-exempt income, such as excluded intercompany dividends it receives. It decreases for the subsidiary's taxable loss to the extent the group uses it, its noncapital, nondeductible expenses (including federal income tax allocated to it), and its distributions to the parent. If the decreases exceed basis, the result is an excess loss account.\n\n**Applied here.** Bear Co. raises its basis in Kodiak Realty for Kodiak Realty's income and lowers it for its losses used and its distributions, so a later sale of the stock measures only gain or loss the group has not already counted.\n\nSee [Basis in Subsidiary Stock](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
+      "followups": [
+        "When does a deferred intercompany gain change basis?",
+        "How does allocated federal income tax affect basis?",
+        "What happens to an excess loss account on a sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00978.mcq-explain-choices": 1,
+    "MCQ-TCP-00978.mcq-concept": 1
+  }
+}

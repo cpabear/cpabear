@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00486",
+  "hash": "507e74a1bae8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00486.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. Under the bonus method, total capital is the fair value of the identifiable net assets contributed, and Panda's agreed 50% interest is half of it.\n\n**$40,000.** This credits Panda with only the $40,000 of cash it put in. The partners agreed that each would hold 50% of capital. Panda's management work cannot be recorded as an asset, so Panda reaches 50% through a bonus from Grizzly.\n\n**$82,500.** This records the equipment at Grizzly's $45,000 carrying amount: $100,000 + $45,000 - $20,000 + $40,000 = $165,000, and half of that is $82,500. Contributed assets are recorded at fair value, $60,000.\n\n**$90,000.** This is the answer. Total capital is $100,000 + $60,000 - $20,000 + $40,000 = $180,000, and Panda's 50% is $90,000. Grizzly contributed net assets of $140,000 but is credited with $90,000, so Grizzly gives Panda a $50,000 bonus.\n\n**$100,000.** This leaves out the $20,000 note the partnership assumes: $100,000 + $60,000 + $40,000 = $200,000, and half of that is $100,000. The note is now a partnership liability, so it reduces Grizzly's net contribution and total capital.\n\nThe formation entry:\n\n```journal\nDr. Cash[a] 140,000\nDr. Equipment[a] 60,000\nCr. Notes Payable[l] 20,000\nCr. Grizzly, Capital[e] 90,000\nCr. Panda, Capital[e] 90,000\n```",
+      "followups": [
+        "Why can't Panda's management skill be recorded as an asset?",
+        "What if the partners agreed to 60% for Grizzly?",
+        "How is a bonus at admission different from this one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00486.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the bonus method at formation. Partners do not always bring assets of equal value. One may bring cash and equipment while another brings skill or the work of running the business, and they may still agree on equal capital interests.\n\nSkill is not an asset the partnership can record. So under the bonus method:\n\n1. Total capital equals the fair value of the identifiable net assets contributed: assets at fair value, less liabilities the partnership assumes.\n2. That total is divided in the agreed capital ratio.\n3. A partner whose agreed share exceeds its net contribution receives a bonus from the others.\n\nFor Kodiak:\n\n| Partner | Net assets contributed | Agreed 50% | Bonus |\n|---|---:|---:|---:|\n| Grizzly | $140,000 | $90,000 | ($50,000) |\n| Panda | 40,000 | 90,000 | 50,000 |\n| Total | $180,000 | $180,000 | $0 |\n\nGrizzly's $140,000 is $100,000 of cash plus the equipment at its $60,000 fair value, less the $20,000 note. The $45,000 carrying amount on Grizzly's books is not used. The bonus does not change total capital; it only moves $50,000 of it from Grizzly's account to Panda's.\n\nSo Panda's capital is $90,000. The goodwill method would instead record goodwill for Panda's skill, which raises the same objection as goodwill recorded when a new partner is admitted. See [Bonus at Formation](/far/equity/partnerships#bonus-at-formation).",
+      "followups": [
+        "Why does total capital stay at $180,000?",
+        "What if Panda had contributed $90,000 of cash?",
+        "Why do many accountants avoid the goodwill method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00486.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value Grizzly's contribution at fair value.** Cash $100,000 + equipment $60,000 - note $20,000 = $140,000. The equipment's $45,000 carrying amount is not used.\n2. **Value Panda's contribution.** Cash of $40,000. Panda's management of the business is not an identifiable asset.\n3. **Compute total capital.** $140,000 + $40,000 = $180,000.\n4. **Apply the agreed ratio.** 50% × $180,000 = $90,000 for each partner.\n5. **Check the bonus.** Panda is credited $90,000 - $40,000 = $50,000 more than it contributed, and Grizzly $140,000 - $90,000 = $50,000 less. The bonus moves capital from Grizzly to Panda without changing the total.\n\nPanda's capital balance is $90,000.\n\nOn the exam, remember that under the bonus method total capital always equals the net assets actually contributed. Find that total first, then apply the agreed percentages.",
+      "followups": [
+        "What entry records this formation?",
+        "What if the note payable were $40,000?",
+        "What if the equipment's fair value were $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00486.mcq-explain-choices": 1,
+    "MCQ-FAR-00486.mcq-concept": 1,
+    "MCQ-FAR-00486.mcq-steps": 1
+  }
+}

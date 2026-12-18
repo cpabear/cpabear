@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00138",
+  "hash": "cf5eae537b69",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00138.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2 joins. In a snowflake schema, the category name is not on the product row; it sits in a separate category table reached through category_id. So the query joins the fact table to the product table, and the product table to the category table.\n\n**1 join.** One join, from the fact table to the product table, is what a star schema would need, because there the category name would be repeated on every product row. In Polar's snowflake schema the product row holds only category_id, so the name is one table further away.\n\n**2 joins.** This is the answer. The query needs three tables in a chain: the fact table to the product table on product_id, then the product table to the category table on category_id. It then groups by category name and sums the amount.\n\n**3 joins.** This counts the tables, three, rather than the joins between them. Linking tables in a chain takes one join fewer than the number of tables: 3 - 1 = 2.\n\n**5 joins.** This joins the fact table to every dimension (date, customer, store, and product, four joins) and then adds the category table, 4 + 1 = 5. The date, customer, and store dimensions play no part in totaling sales by category, so the query does not need them.\n\nThe date_id, customer_id, and store_id on the fact table are there to distract; only product_id leads toward the category.",
+      "followups": [
+        "How many joins would the star schema version need?",
+        "What would totaling sales by category and region require?",
+        "Why do snowflake schemas store less redundant data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00138.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a snowflake schema's structure decides the joins a query needs.\n\nThe idea: in a warehouse, the numbers live in the fact table and the descriptions in dimension tables. To total sales by a description, a query has to join its way from the fact table to the table that holds that description, and the more the dimensions are split up, the longer that path.\n\n- A **star schema** keeps each dimension in one denormalized table joined directly to the fact table. The category name would sit on each product row, one join away.\n- A **snowflake schema** normalizes dimensions into sub-tables. The product table holds category_id, which links to a separate category table that holds the name, two joins away.\n\n| Path to the category name | Star | Snowflake |\n|---|---|---|\n| Fact table to product table, on product_id | Join 1 | Join 1 |\n| Product table to category table, on category_id | Not needed | Join 2 |\n\nThat extra join is the trade-off the chapter describes: star schemas query faster, and snowflake schemas store less redundant data.\n\nPolar's warehouse is a snowflake, and the analyst wants sales by category name. The query joins the fact table to the product table and the product table to the category table, two joins, and needs none of the other dimensions. So the answer is 2 joins. See [Database Schemas](/isc/data-management/#database-schemas).",
+      "followups": [
+        "Which joins would totaling sales by customer region need?",
+        "Why would a star schema query run faster here?",
+        "When is a snowflake schema worth its extra joins?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00138.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the table that holds what the query groups by.** The query totals sales by category name. In Polar's snowflake schema, the name is in the separate category table, not on the product row.\n\n2. **Trace the path from the fact table to it.** The amount is in the fact table. The fact table's product_id leads to the product table, and the product table's category_id leads to the category table: fact table, then product table, then category table.\n\n3. **Count the joins.** Tables linked in a chain need one join between each pair: 3 tables - 1 = 2 joins.\n\n4. **Drop the dimensions the question doesn't use.** The fact table also holds date_id, customer_id, and store_id, but nothing is grouped or filtered by date, customer, or store, so those dimensions add no joins.\n\n5. **Check against the query.** With illustrative table names, it has exactly two `JOIN` clauses:\n\n```sql\nSELECT c.category_name, SUM(f.amount)\nFROM sales_fact f\nJOIN product p ON f.product_id = p.product_id\nJOIN category c ON p.category_id = c.category_id\nGROUP BY c.category_name\n```\n\nThe answer is 2 joins.\n\nExam tip: count the links between tables, not the tables. And before counting, ask which tables the result actually needs; a fact table's other keys are often there to tempt a join to everything.",
+      "followups": [
+        "How would the joins change for sales by category and month?",
+        "What if the category name were on the product row?",
+        "Why does the query group by the category name?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00138.mcq-explain-choices": 1,
+    "MCQ-ISC-00138.mcq-concept": 1,
+    "MCQ-ISC-00138.mcq-steps": 1
+  }
+}

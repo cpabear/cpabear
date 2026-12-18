@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01403",
+  "hash": "7566f2de1bac",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01403.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Present but not functioning.\" Under COSO, present means a control exists in the design, and functioning means it operates as designed. Bear's second approval exists on paper but is not actually performed.\n\n**Present and functioning.** This would require the approvers to do what the policy says: review the supporting documents before approving. They sign without looking, so the control is not operating as designed. A signature on a transfer is not evidence that a review happened.\n\n**Present but not functioning.** The written policy requires the second review, and the treasurer explained it to the staff, so the control is part of the design. The approvers skip the review, so it does not operate as designed. That is a deficiency, and management evaluates how severe it is.\n\n**Functioning but not present.** This reverses the two terms. A control that is not part of the design cannot be operating as designed, and here the design is the one thing that is in place.\n\n**Neither present nor functioning.** This would fit an entity with no approval requirement at all. Bear's written, communicated policy shows the control exists in the design; only its operation fails.\n\n| Test | Question | Bear's second approval |\n|---|---|---|\n| Present | Does it exist in the design? | Yes, in the written policy |\n| Functioning | Does it operate as designed? | No, approvers skip the review |\n\nThe $40 million of transfers shows why the gap matters, but it does not change how the control is described. If management judged the deficiency a major deficiency, it could not conclude that internal control is effective.",
+      "followups": [
+        "What makes a deficiency a major deficiency under COSO?",
+        "Do all five components have to operate together?",
+        "What are points of focus, and are they required?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01403.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how COSO judges whether internal control is effective: every component and every relevant principle must be both present and functioning.\n\nThe idea in plain English: a control can fail in two different ways. It can be missing from the design, or it can be in the design but not actually performed. COSO gives each failure its own name so that management can tell them apart.\n\nThe rule: for internal control to be effective, each of the five components and each relevant principle must be **present** (it exists in the design) and **functioning** (it operates as designed), and the five components must operate together as an integrated system. A deficiency that severely reduces the likelihood that the entity can achieve its objectives is a **major deficiency**, and management cannot conclude that internal control is effective while one exists.\n\nApplied to Bear: the second approval is in the written policy, and the staff know about it, so it is present. The approvers sign without reviewing the documents, so it is not functioning. Management then weighs how severe that deficiency is, considering the system as a whole. An approval that is only a signature, on $40 million of wire transfers a year, deserves a careful look.\n\nThe chapter explains the three layers of components, principles, and points of focus in [How the Framework Is Built](/aud/internal-control/coso-framework#how-the-framework-is-built).",
+      "followups": [
+        "Can strong controls elsewhere offset a major deficiency?",
+        "How many principles support the five components?",
+        "What does COSO's cube show about the framework?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01403.mcq-explain-choices": 1,
+    "MCQ-AUD-01403.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00339",
+  "hash": "4c2ea04885b8",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00339.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000; $20,000. Polar recognizes gain on the appreciated land as if it sold it at FMV, the gain passes through and raises Alex's basis, and the distribution then reduces basis by the land's FMV.\n\n**$40,000; $20,000.** This treats the distribution like one from a partnership: no gain to Polar, a carryover $40,000 basis in the land, and stock basis reduced by $40,000, from $60,000 to $20,000. The ending stock basis happens to match, but an S corporation recognizes gain on distributing appreciated property, and the shareholder takes the property at FMV.\n\n**$40,000; $50,000.** This passes the $30,000 gain through, raising basis to $90,000, but then measures the distribution at Polar's $40,000 basis: $90,000 - $40,000 = $50,000. The distribution reduces stock basis by the land's $70,000 FMV, and that is also Alex's basis in the land.\n\n**$70,000; $0.** This skips the pass-through gain. A $70,000 distribution against $60,000 of basis would exhaust it and leave $10,000 of capital gain. The $30,000 gain increases basis to $90,000 before the distribution reduces it.\n\n**$70,000; $20,000.** This is the answer. Polar's gain is $70,000 - $40,000 = $30,000, a long-term capital gain on land held six years, which raises Alex's basis to $90,000. The distribution at FMV reduces it to $90,000 - $70,000 = $20,000, and Alex takes the land at $70,000.\n\nAlex is taxed once, on the $30,000 of appreciation.",
+      "followups": [
+        "What if the land had fallen in value instead?",
+        "How does a partnership distribution of land differ?",
+        "What if Polar had AE&P from C corporation years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00339.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an S corporation's distribution of appreciated property is taxed.\n\nThe idea: a corporation cannot escape tax on appreciation by handing property to its owners instead of selling it. So an S corporation, like a C corporation, recognizes gain as if it sold the property at FMV (§311(b)). The S corporation difference is that the gain does not stop at the entity. It passes through to the shareholders and raises their stock basis, and only then does the distribution reduce basis. Loss on property that has fallen in value is not recognized.\n\nThe rules:\n\n1. The corporation recognizes gain equal to FMV - adjusted basis.\n2. The gain passes through and increases stock basis.\n3. The distribution reduces stock basis by the property's FMV.\n4. The shareholder's basis in the property is its FMV.\n\n| Alex's stock basis | Amount |\n|---|---:|\n| Before the distribution | $60,000 |\n| Plus Polar's gain ($70,000 - $40,000) | 30,000 |\n| Less distribution at FMV | (70,000) |\n| After the distribution | $20,000 |\n\nAlex reports the $30,000 gain, long-term capital gain because Polar held the land six years, and takes the land at its $70,000 FMV. The answer is $70,000; $20,000. A partnership, by contrast, would recognize no gain and give Alex a $40,000 carryover basis. See [Distributions of Noncash Property](/tcp/entity-tax-compliance/s-corporations#distributions-of-noncash-property).",
+      "followups": [
+        "Is the pass-through gain ever ordinary income?",
+        "What if Alex's basis before the distribution were $30,000?",
+        "What if Polar sold the land and distributed the cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00339.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Polar's gain.** It recognizes gain as if it sold the land at FMV: $70,000 - $40,000 = $30,000, long-term capital gain.\n2. **Pass the gain through to Alex.** Stock basis: $60,000 + $30,000 = $90,000.\n3. **Apply the distribution at FMV.** $90,000 - $70,000 = $20,000. Polar has never been a C corporation, so there is no AE&P layer, and basis covers the whole distribution, so it is tax-free.\n4. **Set Alex's basis in the land.** FMV: $70,000.\n5. **Answer in the order asked.** Basis in the land first, then stock basis: $70,000; $20,000.\n\nAs a check, Alex is taxed on $30,000, exactly the land's appreciation, and only once.\n\nOn property distributions, work the gain before the distribution. The pass-through gain is what keeps the distribution tax-free.",
+      "followups": [
+        "Would the gain be ordinary if Polar distributed equipment?",
+        "What if the land's FMV were $100,000?",
+        "Does Alex need to attach Form 7203 this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00339.mcq-explain-choices": 1,
+    "MCQ-TCP-00339.mcq-concept": 1,
+    "MCQ-TCP-00339.mcq-steps": 1
+  }
+}

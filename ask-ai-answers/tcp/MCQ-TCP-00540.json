@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00540",
+  "hash": "6daa8b709a0e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00540.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Selling the Kodiak shares produces a $100,000 - $40,000 = $60,000 capital gain, and the wash sale rule does not defer gains, so the repurchase two days later changes nothing. The carryforward, in its last year, absorbs $60,000, and the other $90,000 - $60,000 = $30,000 expires.\n\n**$0.** This lets the $30,000 left after the gain offset Grizzly's ordinary income. A corporation's capital losses offset only capital gains, so whatever remains of the carryforward in its last year expires. The $2,000,000 of ordinary income is there to tempt this mistake.\n\n**$27,000.** This deducts $3,000 of the remainder against ordinary income, as an individual could: $30,000 - $3,000. A corporation gets no $3,000 allowance.\n\n**$30,000.** This is the answer. Grizzly still owns 1,000 Kodiak shares, now with a $100,000 basis, so the $60,000 of appreciation that the expiring carryforward sheltered will not be taxed on a later sale.\n\n**$90,000.** This applies the wash sale rule to the gain, as if buying the shares back deferred it, so none of the carryforward is used. The wash sale rule (§1091) disallows only losses. The $60,000 gain is recognized.",
+      "followups": [
+        "What is Grizzly's basis in the repurchased Kodiak shares?",
+        "What if Grizzly had sold the shares at a loss?",
+        "Would Grizzly need to wait 30 days to buy back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00540.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a planning move: harvesting a gain to use an expiring capital loss carryforward without giving up the investment.\n\nIn plain English, a corporation with a carryforward about to expire and appreciated stock it wants to keep can sell the stock, recognize the gain, and buy it right back. The carryforward absorbs the gain, and the new shares take a cost basis equal to their price, so the appreciation is not taxed later. It works because the wash sale rule stops only losses.\n\nThe rules:\n\n1. A corporation's capital loss carryforward lasts 5 years and offsets only capital gains; whatever is left at the end expires.\n2. The wash sale rule (§1091) disallows a **loss** when substantially identical stock is bought within 30 days before or after the sale. It does not apply to gains.\n3. Repurchased shares take a cost basis.\n\n| Grizzly | Amount |\n|---|---:|\n| Gain on sale ($100,000 - $40,000) | $60,000 |\n| Carryforward used | 60,000 |\n| Carryforward left ($90,000 - $60,000) | 30,000 |\n| Basis in repurchased shares | 100,000 |\n\nThe $30,000 left cannot touch Grizzly's ordinary income, so it expires after 2026. The answer is $30,000. See [Harvesting Gains Without Giving Up the Investment](/tcp/entity-tax-planning/tax-planning-for-c-corporations#harvesting-gains-without-giving-up-the-investment).",
+      "followups": [
+        "Could Grizzly have used the whole $90,000 carryforward?",
+        "Why doesn't the wash sale rule apply to gains?",
+        "What gain would a later sale at $100,000 produce?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00540.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gain on the sale.** $100,000 - $40,000 = $60,000 of capital gain.\n2. **Check the wash sale rule.** It disallows only losses, so the December 17 repurchase does not defer the gain.\n3. **Apply the carryforward.** It offsets capital gains only: $60,000 of the $90,000 is used.\n4. **Find what is left.** $90,000 - $60,000 = $30,000.\n5. **Look for other uses.** Grizzly has no other capital gains, and a corporation cannot deduct a capital loss against ordinary income. 2026 is the carryforward's last year, so $30,000 expires.\n\nAnswer: $30,000.\n\nA buyback within 30 days should make you think of the wash sale rule, but first ask whether the sale was at a gain or a loss. Only a loss is disallowed.",
+      "followups": [
+        "How much more gain would use the whole carryforward?",
+        "What tax does the harvested gain save later?",
+        "What if Grizzly had bought the shares back on December 10?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00540.mcq-explain-choices": 1,
+    "MCQ-TCP-00540.mcq-concept": 1,
+    "MCQ-TCP-00540.mcq-steps": 1
+  }
+}

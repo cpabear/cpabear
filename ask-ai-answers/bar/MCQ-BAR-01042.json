@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01042",
+  "hash": "ec49cf028e45",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01042.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as a jointly governed organization, with note disclosure. The four governments govern the authority jointly, none appoints a majority, and no participant keeps an ongoing financial interest or an ongoing financial responsibility.\n\n**As a joint venture, with its equity interest reported as an investment.** A joint venture also has joint control, but each participant keeps an ongoing financial interest (such as an equity interest) or an ongoing financial responsibility (such as funding deficits). Here no participant has an equity interest or any obligation, so there is nothing to report as an investment.\n\n**As a related organization, with note disclosure.** A related organization is one whose board majority the primary government appoints without being financially accountable for it. Bear City appoints only two of the eight members.\n\n**As a jointly governed organization, with note disclosure.** This is the answer. Joint control with no ongoing financial interest or responsibility is what defines a jointly governed organization, and Bear City discloses its participation in the notes.\n\n**As a discretely presented component unit.** Bear City appoints only two of the eight board members, the authority is not fiscally dependent on it, and there is no financial benefit or burden, so it is not a component unit.\n\nThe state 911 surcharge explains why the participants have nothing at stake: the authority's money comes from telephone customers, not from the governments that run it.",
+      "followups": [
+        "What if the participants shared the authority's net resources?",
+        "What if Bear City appointed five of the eight members?",
+        "How does a related organization differ from this authority?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01042.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between a **joint venture** and a **jointly governed organization**, two kinds of shared organization that are not component units of any participant.\n\nThe idea: when several governments share control of an organization, none of them can treat it as its component unit. What remains is whether each keeps money riding on it. If so, each reports its stake; if not, each discloses the relationship.\n\nThe rule:\n\n| Category | Control | Ongoing financial interest or responsibility | Reporting |\n|---|---|---|---|\n| Joint venture | Jointly controlled by two or more participants | Each participant keeps one | Equity interest reported as an investment, plus note disclosure |\n| Jointly governed organization | Jointly controlled | None | Note disclosure only |\n\nAn ongoing financial interest is, for example, an equity interest in the organization's net resources. An ongoing financial responsibility is, for example, an obligation to fund its deficits or debt.\n\nApplied here: four governments each appoint two of eight board members, so control is shared and none has a voting majority. The authority is financed entirely by a state 911 surcharge, and the participants have no equity interest, no obligation to fund deficits or debt, and no right to its resources. With nothing at stake, it is a jointly governed organization, and Bear City discloses its participation in the notes. See [Related Organizations, Joint Ventures, and Jointly Governed Organizations](/bar/governmental-financial-statements/financial-reporting-entity#related-organizations-joint-ventures-and-jointly-governed-organizations).",
+      "followups": [
+        "How is a joint venture investment measured?",
+        "Why isn't the authority a related organization of Bear City?",
+        "Is a jointly governed organization part of the reporting entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01042.mcq-explain-choices": 1,
+    "MCQ-BAR-01042.mcq-concept": 1,
+    "MCQ-BAR-01042.mcq-remember": 1
+  }
+}

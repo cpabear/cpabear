@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01671",
+  "hash": "9b5ffcde7d62",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01671.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,165,000. Salaries are expenditures when the fund liability is incurred, while long-term obligations such as compensated absences and claims become expenditures only as they mature.\n\n**$6,120,000.** This counts the salaries paid and the salaries owed at year-end but leaves out the $45,000 of vacation owed to employees who retired in December. Unpaid leave owed to employees who have left has matured: it is due now and will be paid from current resources. So it is a Year 2 expenditure and a fund liability, even though the cash goes out in January.\n\n**$6,165,000.** This is the answer: $6,000,000 + $120,000 + $45,000. The year-end salaries are an ordinary liability incurred in Year 2, and the retirees' vacation pay has matured.\n\n**$6,345,000.** This adds the $180,000 increase in leave that active employees have earned but not taken. That is how the full accrual basis measures compensated absences. In a governmental fund, unmatured leave is a long-term obligation reported only in the government-wide statements.\n\n**$6,465,000.** This adds the $300,000 lawsuit settlement. Claims and judgments are expenditures only to the extent they have matured and are payable. This one is not payable until June, Year 4, so it is a long-term liability reported only government-wide.\n\n| Item | Year 2 expenditure? |\n|---|---|\n| Salaries paid, $6,000,000 | Yes |\n| Salaries owed at year-end, $120,000 | Yes: liability incurred |\n| Vacation owed to retirees, $45,000 | Yes: matured |\n| Leave of active employees, $180,000 | No: not matured |\n| Settlement payable in Year 4, $300,000 | No: not matured |",
+      "followups": [
+        "How would the government-wide statements report the $180,000?",
+        "When does the settlement become a fund expenditure?",
+        "How are pension contributions recognized in a governmental fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01671.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the expenditure recognition rule of modified accrual and its exception for long-term obligations.\n\nThe idea: a governmental fund records the spending that this year's current resources must pay. Ordinary bills, including wages earned by year-end, qualify even if they are paid a few days later. Obligations that will be paid in some later year are left to the government-wide statements until they come due.\n\nThe rule:\n\n- General operating costs are expenditures when the fund liability is incurred.\n- Compensated absences are expenditures only to the extent they have matured, such as unpaid leave owed to employees who have left.\n- Claims and judgments are expenditures only to the extent they have matured and are payable.\n- Debt service is an expenditure when due, and pensions and OPEB at the amount paid or due to the plan.\n\nApplied to Bear City:\n\n- The $6,000,000 of salaries paid and the $120,000 earned in the last week of Year 2 are operating costs incurred in Year 2.\n- The $45,000 owed to December retirees has matured.\n- The $180,000 of unused leave of active employees has not matured.\n- The settlement is payable in Year 4, so it has not matured.\n\nExpenditures are $6,000,000 + $120,000 + $45,000 = $6,165,000. The government-wide statements, on the full accrual basis, also report the leave and the settlement as expenses and liabilities.\n\nSee [Expenditure Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#expenditure-recognition) in the chapter.",
+      "followups": [
+        "When is bond interest a governmental fund expenditure?",
+        "Can debt service due in January be recognized early?",
+        "Is the $45,000 a liability on the fund balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01671.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the operating costs incurred in Year 2.** Salaries paid, $6,000,000, plus salaries earned by December 31 and paid in January, $120,000: $6,120,000.\n2. **Add compensated absences that have matured.** Vacation owed to employees who retired in December: $6,120,000 + $45,000 = $6,165,000.\n3. **Leave out obligations that have not matured.** The $180,000 of leave active employees have not taken and the $300,000 settlement payable in Year 4 are reported only government-wide.\n4. **Total.** $6,165,000.\n\nOn the exam, ask one question of each long-term obligation: is it due and payable now?",
+      "followups": [
+        "What would full accrual report as Year 2 expenses for these items?",
+        "What if the settlement had been due in December, Year 2?",
+        "How are claims shown in the reconciliation to net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01671.mcq-explain-choices": 1,
+    "MCQ-BAR-01671.mcq-concept": 1,
+    "MCQ-BAR-01671.mcq-steps": 1
+  }
+}

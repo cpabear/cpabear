@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01497",
+  "hash": "ac0dc66c9e27",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01497.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Recalculating the model's estimate for a sample of product lines.\" Testing the processing means recalculating or reperforming what the tool does, where that is possible, and recalculation is the only choice that checks the model's own logic.\n\n**Recalculating the estimate for a sample of product lines.** This is the answer. Taking tested inputs for selected product lines, working out what the model should produce, and comparing that with what it did produce tests the processing directly. Polar's own team built the model, so its logic is available to the auditor.\n\n**Agreeing the claims data to warranty claim forms.** This validates the inputs, which the auditor has largely done already. Inputs matter, but complete and accurate inputs do not show that the model processes them correctly.\n\n**Evaluating who can change the model and how changes are approved.** This assesses the controls over the tool: access and change management. Effective controls support relying on the model over the year, but they do not test what the model computes.\n\n**Comparing the estimate with an expectation from past claim rates.** This compares the output with an independent expectation. It is a useful check on the result, and the main fallback when the processing cannot be tested, but it tests the answer rather than how the model reached it.\n\n| Procedure | Step it performs |\n|---|---|\n| Agreeing claims data to claim forms | Validate the inputs |\n| Recalculating the estimate | Test the processing |\n| Evaluating change approval | Assess controls |\n| Comparing with an expectation | Compare outputs |\n\nThe rise from $2.9 million to $3.2 million is something a comparison of outputs would consider; it does not change which procedure tests the processing.",
+      "followups": [
+        "What if the model's logic could not be explained?",
+        "When should I involve an IT audit specialist or data scientist?",
+        "Could management adjust the model's parameters to reach a target?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01497.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the typical procedures for information generated using technology, and which one tests the processing.\n\nIn plain English, output from a model or an AI tool looks authoritative, but it is only as reliable as what goes in, what the tool does with it, and the controls over the tool. Each of those calls for its own procedure.\n\nThe rule: the chapter lists six typical procedures.\n\n1. **Understand the technology:** obtain a description of the system, model, or tool.\n2. **Validate the inputs:** apply the same reliability procedures as for any other data.\n3. **Test the processing:** where possible, recalculate or reperform what the tool does.\n4. **Assess controls:** evaluate ITGCs and application controls over the tool, including access, change management, and monitoring.\n5. **Compare outputs:** agree the output to independent expectations or other sources.\n6. **Involve specialists:** for complex models, consider an IT audit specialist or data scientist.\n\nApplied to Polar: the auditor has done the first two steps, obtaining a description of the model and testing the claims and sales data fed into it. Testing the processing means recalculating what the model does, here its estimate for a sample of product lines. Agreeing claims data to claim forms validates the inputs, evaluating change approval assesses controls, and comparing the estimate with an expectation built from past claim rates compares outputs. If the auditor could not understand or test the logic, the output would be less reliable, and other evidence would have to carry more weight.\n\nSee [Information Generated Using Technology and AI](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#information-generated-using-technology-and-ai) for the factors and procedures.",
+      "followups": [
+        "What makes a black-box tool's output less reliable?",
+        "How should I validate the data fed into the model?",
+        "What new risks does AI-generated output add?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01497.mcq-explain-choices": 1,
+    "MCQ-AUD-01497.mcq-concept": 1
+  }
+}

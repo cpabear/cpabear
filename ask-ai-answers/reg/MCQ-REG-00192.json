@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00192",
+  "hash": "dcf05f75ae8a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00192.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $114. FUTA applies to only the first $7,000 of each employee's wages, so Bear's FUTA wages are $5,000 + $7,000 + $7,000 = $19,000, and the net rate of 0.6% gives 0.6% × $19,000 = $114.\n\n**$114.** This is the answer. The employee paid $5,000 is under the cap, so all $5,000 counts. The employee paid $7,000 is exactly at the cap. The employee paid $40,000 counts only up to $7,000. With the full 5.4% state credit, the rate is 6.0% - 5.4% = 0.6%, and 0.6% × $19,000 = $114.\n\n**$126.** This applies the tax to $7,000 for every employee: 3 × $7,000 × 0.6% = $126. The $7,000 is a cap, not a fixed amount. The employee paid $5,000 has only $5,000 of FUTA wages.\n\n**$312.** This applies 0.6% to all $52,000 of wages: 0.6% × $52,000 = $312. FUTA reaches only the first $7,000 of each employee's wages, so $33,000 of the $40,000 employee's pay is outside it.\n\n**$1,140.** This uses the 6.0% gross rate: 6.0% × $19,000 = $1,140. An employer that pays its state unemployment tax on time receives a credit of up to 5.4%, for a net rate of 0.6%.",
+      "followups": [
+        "Is any FUTA tax withheld from Bear's employees?",
+        "How does Bear report its FUTA tax?",
+        "Why is the usual FUTA cost $42 per employee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00192.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how FUTA tax is computed: an employer-only tax with a small wage base and a large state credit.\n\nThe Federal Unemployment Tax Act tax is paid only by the employer, and nothing is withheld from employees. It applies to an employer that paid $1,500 or more in wages in any calendar quarter or had an employee in at least 20 weeks of the year. Its pieces:\n\n| Piece | Rule |\n|---|---|\n| Wage base | The first $7,000 of each employee's wages each year |\n| Gross rate | 6.0% |\n| Credit for state unemployment tax | Up to 5.4% |\n| Usual net rate | 0.6%, or $42 per employee at the cap |\n\nThe cap works employee by employee. An employee who earns less than $7,000 brings only his or her actual wages into the base; an employee who earns more brings $7,000.\n\nFor Bear:\n\n| Employee's wages | FUTA wages |\n|---:|---:|\n| $5,000 | $5,000 |\n| $7,000 | $7,000 |\n| $40,000 | $7,000 |\n| Total | $19,000 |\n\nAt the net rate, 0.6% × $19,000 = $114. Bear reports it annually on Form 940. See [FUTA](/reg/business-law/government-regulation-of-business#futa).",
+      "followups": [
+        "When must Bear deposit its FUTA tax?",
+        "How does FUTA differ from the employer's share of FICA?",
+        "Does FUTA apply to payments to independent contractors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00192.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cap each employee's wages at $7,000.** $5,000 stays $5,000. $7,000 stays $7,000. $40,000 becomes $7,000.\n2. **Add the FUTA wages.** $5,000 + $7,000 + $7,000 = $19,000.\n3. **Find the net rate.** 6.0% gross, less the full 5.4% credit for state unemployment tax: 6.0% - 5.4% = 0.6%.\n4. **Compute.** 0.6% × $19,000 = $114.\n\nThe answer is $114.\n\nOn the exam, a quick check: the most FUTA can be at the net rate is $42 per employee, so three employees cap out at $126. Any employee paid under $7,000 pulls the total below that, here by 0.6% × $2,000 = $12, to $114.",
+      "followups": [
+        "What if the first employee earned $6,000?",
+        "What would Bear's FUTA be with no state credit?",
+        "How much FICA does Bear owe on the $40,000 employee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00192.mcq-explain-choices": 1,
+    "MCQ-REG-00192.mcq-concept": 1,
+    "MCQ-REG-00192.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01292",
+  "hash": "eb1f1ece2e0a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01292.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no, because the firm did not audit Year 2. The DOL's exception for a new auditor lets a firm disregard holdings of a plan sponsor's publicly traded securities during the period covered by the financial statements if the firm did not audit the plan's immediately preceding fiscal year and its people disposed of the holdings before the earlier of signing the initial engagement letter and beginning any audit, review, or attest procedures, including planning.\n\n**No, because the firm did not audit Year 2.** This is the answer. Year 2 is the year immediately before Year 3, and another firm audited it. Polar's stock trades on a national stock exchange, so it is publicly traded, and the partner sold in January, Year 4, before the letter was signed or planning began. Every condition is met.\n\n**Yes, because the firm audited Year 1.** The exception looks only at the immediately preceding fiscal year. Having audited the plan two years earlier does not make Honeycomb & Hollow a continuing auditor for Year 3.\n\n**Yes, because the partner held stock during Year 3.** That is the general rule: the DOL looks back over the period covered by the financial statements. The exception exists to set that look-back aside for a new auditor whose people sell publicly traded sponsor stock in time.\n\n**Yes, because the partner did not sell before year-end.** The sale deadline is not the end of the period covered. It is the earlier of signing the initial engagement letter and starting any procedures, including planning, and the partner sold before both.\n\nNote what the exception does not cover: a holding during the engagement or at the opinion date, stock that is not publicly traded, or a continuing auditor.",
+      "followups": [
+        "What counts as publicly traded securities under the DOL?",
+        "What if the partner sold after planning began?",
+        "Must a partner's spouse also sell sponsor shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01292.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the DOL's exception for a new auditor whose people held the plan sponsor's publicly traded stock. Because the DOL's rules look back over the whole period covered by the financial statements, a firm whose partners had owned the sponsor's stock during that period could not become the plan's new auditor, even after selling. That would shut many firms out of auditing plans of listed companies, so the DOL's current guidance makes an exception.\n\nThe rule: holding publicly traded securities of the plan sponsor during the period covered by the financial statements does not impair independence if:\n\n1. the firm did not audit the plan's financial statements for the immediately preceding fiscal year; and\n2. the firm, its partners, shareholder employees, and professional employees, and their immediate families disposed of every such holding before the earlier of signing the initial engagement letter and beginning any audit, review, or attest procedures, including planning.\n\nPublicly traded securities include those listed on a registered stock exchange with published daily quotations. The exception covers only the look-back period: a holding during the engagement or at the opinion date still impairs independence, and the exception does not help a continuing auditor or cover stock that is not publicly traded.\n\nApplied to Polar's plan: Polar's stock trades on a national exchange, another firm audited Year 2, and the partner sold before the letter was signed or planning began. The firm's audit of Year 1 does not matter, because only the immediately preceding year counts.\n\nThe chapter's section on [A New Auditor and Publicly Traded Sponsor Stock](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#a-new-auditor-and-publicly-traded-sponsor-stock) works through a similar example.",
+      "followups": [
+        "Does the exception cover stock of a nonissuer sponsor?",
+        "What if the partner still held shares during planning?",
+        "Why does the DOL look back over the period covered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01292.mcq-explain-choices": 1,
+    "MCQ-AUD-01292.mcq-concept": 1
+  }
+}

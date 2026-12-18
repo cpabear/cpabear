@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00299",
+  "hash": "2fae11959f2d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00299.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. A level payment at the end of every year, forever, is a perpetuity, worth the payment divided by the rate: $45,000 ÷ 0.09 = $500,000. Grizzly's plan to sell after 20 years does not change that value.\n\n**$410,785.** This values only the 20 payments Grizzly will collect: $45,000 × 9.128546 = $410,785. It leaves out what Grizzly receives when it sells. A buyer who requires 9% will pay $45,000 ÷ 0.09 = $500,000 for the payments that remain, and that price, received 20 years from now, is worth $89,215 today.\n\n**$500,000.** This is the answer. The perpetuity formula values the whole stream, however long any one owner holds it.\n\n**$545,000.** This adds a $45,000 payment received today, as if the stream were an annuity due: $500,000 + $45,000. The first payment comes at the end of the first year, which is exactly the timing PMT ÷ r assumes, so no adjustment is needed.\n\n**$910,785.** This adds the $500,000 sale price to the 20 payments without discounting it: $410,785 + $500,000. The sale happens at the end of Year 20, so it is worth only $89,215 today, and $410,785 + $89,215 = $500,000.\n\nThe 20-year holding period and the 20-period annuity factor are there to distract. Because the later buyer requires the same 9%, holding the right and selling it is worth exactly as much as holding it forever.",
+      "followups": [
+        "What if the later buyer required a 12% return?",
+        "How would a growing payment change the value?",
+        "Why is an endless stream worth a finite amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00299.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to value a perpetuity, and why a plan to sell it does not change its value.\n\nA perpetuity is the same payment at the end of every period, with no end date. Payments far in the future are worth almost nothing today, so the endless stream has a finite present value:\n\n$$PV = \\frac{PMT}{r}$$\n\nAt 9%, Grizzly's right is worth $45,000 ÷ 0.09 = $500,000.\n\nThe tempting thought is that Grizzly will keep only 20 payments, so only 20 should count. But selling does not end the stream's value: it turns the rest of the stream into cash. A buyer at the end of Year 20 who also requires 9% will pay the value of the payments that remain, which is again a perpetuity worth $500,000.\n\n| Part of Grizzly's return | Value today |\n|---|---:|\n| 20 payments: $45,000 × 9.128546 | $410,785 |\n| Sale price of $500,000 at the end of Year 20 | 89,215 |\n| Total | $500,000 |\n\nThe two parts add up to the value of the whole perpetuity. As long as the next buyer requires the same return, an asset's value does not depend on how long one owner holds it. The most Grizzly should pay is $500,000. See [Perpetuities](/bar/business-analysis-prospective/investment-alternatives#perpetuities).",
+      "followups": [
+        "What kinds of assets are valued as perpetuities?",
+        "How is the $89,215 sale value computed?",
+        "Does the perpetuity formula assume end-of-year payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00299.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the stream.** $45,000 at the end of every year, forever: a perpetuity.\n2. **Apply the formula.** PV = PMT ÷ r = $45,000 ÷ 0.09 = $500,000.\n3. **Check the holding period by parts.** The 20 payments Grizzly collects: $45,000 × 9.128546 = $410,785.\n4. **Value the sale.** At the end of Year 20, a buyer requiring 9% pays $45,000 ÷ 0.09 = $500,000. Discounted 20 years: $500,000 ÷ (1.09)^20 = $500,000 ÷ 5.604411 = $89,215.\n5. **Add the parts.** $410,785 + $89,215 = $500,000, the same as step 2.\n\nThe answer is $500,000.\n\nOn the exam, when a question adds a holding period and a sale to a buyer with the same required return, the value is unchanged. The annuity factor in the stem is a lure, not a required input.",
+      "followups": [
+        "What is the right worth if Grizzly requires 10%?",
+        "How would a preferred dividend be valued this way?",
+        "What if payments started today instead of in a year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00299.mcq-explain-choices": 1,
+    "MCQ-BAR-00299.mcq-concept": 1,
+    "MCQ-BAR-00299.mcq-steps": 1
+  }
+}

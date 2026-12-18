@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00372",
+  "hash": "009630bd478b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00372.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $610,000. Net float is the gap between the bank's available balance and the book balance: disbursement float raises the bank balance above the books, and collection float lowers it.\n\n**$190,000.** This subtracts the net float from the book balance: $400,000 - $210,000 = $190,000. Disbursement float exceeds collection float, so net float is positive and the bank shows more than the books, not less.\n\n**$610,000.** This is the answer. Disbursement float is 5 days × $150,000 = $750,000: checks Grizzly has recorded as paid that are still in its bank account. Collection float is 3 days × $180,000 = $540,000: deposits Grizzly has recorded that the bank has not yet made available. Net float is $750,000 - $540,000 = $210,000, so the bank shows $400,000 + $210,000 = $610,000.\n\n**$1,150,000.** This adds the disbursement float but leaves out the collection float: $400,000 + $750,000 = $1,150,000. Deposits that are in the books but not yet available make the bank balance lower.\n\n**$1,690,000.** This adds the collection float instead of subtracting it: $400,000 + $750,000 + $540,000 = $1,690,000. A deposit recorded in the books but not yet available is in the book balance and missing from the bank's.\n\nThe 4 days of mail time are there to distract. They come before Grizzly records the checks, so they are in neither balance. They matter for a lockbox decision, not for net float.",
+      "followups": [
+        "Why does mail time not count in net float?",
+        "What is check kiting, and why is it fraud?",
+        "How could Grizzly use its positive net float?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00372.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests net float: why a company's bank balance and book balance differ.\n\nThe idea: the books record a payment or a deposit at once, but the bank moves the money later.\n\n- **Disbursement float.** When Grizzly writes a check, its books drop at once, but the money stays in its bank account until the check clears. For those days, the bank shows more than the books.\n- **Collection float, at the bank.** When Grizzly deposits a customer's check, its books rise at once, but the bank does not make the money available for a few days. For those days, the bank shows less than the books.\n\nThe rule:\n\n$$\\text{Net float} = \\text{Disbursement float} - \\text{Collection float} = \\text{Available bank balance} - \\text{Book balance}$$\n\n| Item | Amount |\n|---|---:|\n| Book balance | $400,000 |\n| Add: disbursement float, 5 days × $150,000 | 750,000 |\n| Less: collection float, 3 days × $180,000 | (540,000) |\n| Available bank balance | $610,000 |\n\nMeasured this way, collection float counts only the days from deposit to availability. The 4 days of mail come before the checks reach either balance, so they do not enter net float, though they do matter for a lockbox decision.\n\nA company with steady positive net float, like Grizzly's $210,000, can keep a smaller book balance than it otherwise could. Moving checks between banks to create balances that do not exist is check kiting, a form of bank fraud. That is why the answer is $610,000. See [Disbursement Float and Net Float](/bar/business-analysis-prospective/working-capital-management#disbursement-float-and-net-float).",
+      "followups": [
+        "What if Grizzly's checks cleared in 3 days instead?",
+        "How has faster electronic clearing changed float?",
+        "When would net float be negative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00372.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Disbursement float.** Checks written × days to clear: $150,000 × 5 = $750,000. This raises the bank balance above the books.\n2. **Collection float at the bank.** Deposits × days to availability: $180,000 × 3 = $540,000. This lowers the bank balance below the books.\n3. **Net float.** $750,000 - $540,000 = $210,000, positive, so the bank shows more than the books.\n4. **Available bank balance.** Book balance + net float: $400,000 + $210,000 = $610,000.\n5. **Set aside the mail time.** The 4 days come before Grizzly records the checks, so they are in neither balance.\n\nThe answer is $610,000.\n\nOn the exam, attach a sign to each float before adding: disbursement float pushes the bank balance up, and collection float pushes it down.",
+      "followups": [
+        "What if deposits took 5 days to become available?",
+        "What book balance goes with a $500,000 bank balance?",
+        "Does positive net float mean Grizzly has extra cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00372.mcq-explain-choices": 1,
+    "MCQ-BAR-00372.mcq-concept": 1,
+    "MCQ-BAR-00372.mcq-steps": 1
+  }
+}

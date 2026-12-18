@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00553",
+  "hash": "afd97d8394e5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00553.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $275,000. The memberships give 12 months of access starting March 1, so only one month was earned in March: $300,000 ÷ 12 = $25,000. The rest, $300,000 - $25,000 = $275,000, should have been deferred as a contract liability.\n\n**$200,000.** This is the $350,000 difference between recorded and predicted revenue ($2,750,000 - $2,400,000) less the $150,000 threshold. The threshold decides which differences need investigating; it is never subtracted from a misstatement.\n\n**$275,000.** This is the answer. Cub recognized all $300,000 in March, but March earned only $25,000 of access. The other 11 months, $275,000, overstate March revenue.\n\n**$300,000.** This defers the whole amount, as if no access had been provided yet. Access started March 1, so one month, $25,000, is March revenue.\n\n**$350,000.** This treats the entire gap between the model and the recorded amount as misstatement. A regression gives an expectation, not proof; the misstatement is what the investigation found and corroborated in the contracts.\n\nA useful cross-check: after correcting the $275,000, March revenue is $2,750,000 - $275,000 = $2,475,000, which is $75,000 above the model's $2,400,000. That is inside the $150,000 threshold, so the memberships explain the difference well enough.",
+      "followups": [
+        "What entry corrects the overstated March revenue?",
+        "Could the difference have come from a data problem?",
+        "Why doesn't the remaining $75,000 need investigation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00553.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a regression's prediction is used, and what it can and cannot tell the auditor.\n\n**The idea.** Regression analysis models the amount being audited on one or more drivers, here active subscribers and a seasonal index, and compares the model's prediction with the recorded amount. A difference above the threshold is a signal to investigate, not a measure of the misstatement. The misstatement is whatever the investigation finds and corroborates.\n\n**Applied to Cub.**\n\n| Item | Amount |\n|---|---:|\n| Recorded March revenue | $2,750,000 |\n| Model's prediction | 2,400,000 |\n| Difference (over the $150,000 threshold) | $350,000 |\n\nThe investigation found $300,000 of annual memberships recognized in full when sold. The inspected contracts give 12 months of access starting March 1, so March earned $300,000 ÷ 12 = $25,000, and $275,000 belongs in a contract liability. The correction:\n\n```journal\nMar 31, Year 2\nDr. Membership revenue[r] 275,000\nCr. Contract liability[l] 275,000\n```\n\nAfter it, recorded revenue is $2,475,000, which is $75,000 above the prediction and inside the threshold. The chapter's own example has the same shape: gift card sales recorded as revenue instead of deferred, found by investigating a December gap the model flagged.\n\nSo March revenue is overstated by $275,000 because of the memberships. See [Interpretation Techniques](/aud/audit-evidence-and-procedures/audit-data-analytics#interpretation-techniques).",
+      "followups": [
+        "How does the auditor judge whether the regression is reliable?",
+        "What is the difference between regression and variance analysis?",
+        "Should the auditor check other months for the same error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00553.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare the prediction with the recorded amount.** $2,750,000 - $2,400,000 = $350,000.\n2. **Compare the difference with the threshold.** $350,000 is more than $150,000, so the auditor investigates.\n3. **Find the earned portion of the memberships.** 12 months of access from March 1 means March earned one month: $300,000 ÷ 12 = $25,000.\n4. **Find the overstatement.** $300,000 - $25,000 = $275,000 recorded as March revenue that should be deferred.\n5. **Check what is left.** Corrected revenue is $2,750,000 - $275,000 = $2,475,000, which is $2,475,000 - $2,400,000 = $75,000 above the prediction, inside the $150,000 threshold.\n\nMarch revenue is overstated by $275,000.\n\nOn the exam, keep the roles apart: the model's difference tells you whether to investigate, and the facts the investigation uncovers tell you the misstatement. Neither the full $350,000 gap nor the gap less the threshold is a misstatement.",
+      "followups": [
+        "What if the memberships covered 24 months instead?",
+        "What if Cub had sold $600,000 of memberships?",
+        "How would the April revenue expectation handle the memberships?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00553.mcq-explain-choices": 1,
+    "MCQ-AUD-00553.mcq-concept": 1,
+    "MCQ-AUD-00553.mcq-steps": 1
+  }
+}

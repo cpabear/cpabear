@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01289",
+  "hash": "5162db1a3b55",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01289.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that all service department costs end up in the production departments. Service department costs are product costs, so both the direct and the step-down methods move every dollar of them into production; they differ only in how the total is split.\n\n**Only to the production departments.** This describes the direct method alone. The step-down method allocates the service departments one at a time, and the first one's costs go to the remaining service department as well as to production.\n\n**Costs may come back to a department already allocated.** Neither method allows this. The direct method never allocates between service departments, and under the step-down method, once a department's costs are allocated, nothing comes back to it.\n\n**All service department costs end up in production.** This is the answer. Under the direct method, each service department's costs go straight to production. Under the step-down method, costs pass from one service department to the next, and the last one allocates everything it holds, including what it received, to production alone. In the chapter's Kodiak Corp. example, all $160,000 reaches Machining and Assembly under both methods: $99,000 and $61,000 under the direct method, and $92,000 and $68,000 under the step-down method.\n\n**Services between service departments fully recognized.** This describes the reciprocal method, which solves simultaneous equations. The direct method ignores services between service departments, and the step-down method recognizes them in one direction only.\n\n| Method | Services between service departments |\n|---|---|\n| Direct | Ignored |\n| Step-down | Recognized one way, in sequence |\n| Reciprocal | Recognized both ways |",
+      "followups": [
+        "Which service department goes first under the step-down method?",
+        "Why must service department costs reach the production departments?",
+        "What base should allocate personnel costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01289.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the methods of allocating service department costs share and how they differ.\n\nThe idea: service departments, such as maintenance and personnel, never touch a job, but their costs are still product costs. They have to reach jobs somehow, and the route is through the production departments: service costs are allocated to the production departments first and then included in those departments' overhead rates. Service departments also serve one another, and the methods differ in how they treat that.\n\nThe rules from the chapter:\n\n- **Direct method:** ignores services among service departments and allocates each one's costs only to the production departments, in proportion to their use.\n- **Step-down method:** allocates the service departments one at a time, usually starting with the one that serves the others most. Its costs go to the remaining service departments and to production, and once a department's costs are allocated, nothing comes back to it.\n- **Reciprocal method:** recognizes all services among service departments by solving simultaneous equations.\n\nWhatever the method, the whole cost ends up in production. For Grizzly, either method sends all of Maintenance's and Personnel's costs to the two production departments. The choice changes only how much each production department receives, and so each department's rate and each job's cost.\n\nSee [Allocating Service Department Costs](/bar/business-analysis-historical/costing-methods#allocating-service-department-costs) for the Kodiak Corp. example worked both ways.",
+      "followups": [
+        "How does the step-down method handle costs a department receives?",
+        "What allocation base fits a maintenance department?",
+        "What does the reciprocal method recognize that step-down does not?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01289.mcq-explain-choices": 1,
+    "MCQ-BAR-01289.mcq-concept": 1
+  }
+}

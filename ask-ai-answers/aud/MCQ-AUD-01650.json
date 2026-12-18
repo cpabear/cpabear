@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01650",
+  "hash": "cb07b5ba3a01",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01650.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to identify any pending or threatened matters left off the list. The letter asks the lawyer to evaluate each listed matter and to say whether the list is complete, which gives the auditor independent evidence about completeness.\n\n**Identify matters left off the list.** This is the answer. Along with describing each matter's nature and progress, the likelihood of an unfavorable outcome, and an estimate of the loss or range of loss, the lawyer is asked to identify any pending or threatened litigation, claims, or assessments missing from management's list, or to state that the list is complete.\n\n**State whether the accrual conforms to GAAP.** The lawyer evaluates the legal side: how likely a loss is and how large it might be. Deciding whether Bear's accrual and disclosure follow GAAP is the auditor's job, using the lawyer's evaluation as evidence.\n\n**List every unasserted claim the firm knows of.** The letter does not ask this. Naming a claim no one has made could breach confidentiality and invite the claim. Instead, the letter lists the unasserted claims management considers probable of assertion and asks the lawyer to confirm that it will advise Bear whenever it concludes that an unasserted claim requires disclosure.\n\n**Send the reply to management first.** The response goes directly to the auditor. A reply that passed through management's hands could be altered or withheld, which would defeat its purpose as corroboration.\n\nThe letter also asks the lawyer to explain any limitation on the response and states the date as of which the response is effective, which should be close to the date of the auditor's report.",
+      "followups": [
+        "Why does management, not the auditor, prepare the letter?",
+        "What if the response date is weeks before the report date?",
+        "Which unasserted claims does management list in the letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01650.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a letter of audit inquiry asks the client's lawyer to do.\n\nThe idea: management's own list of legal matters is the starting point, but management may leave things out or view them too hopefully. The letter makes the lawyer an independent check on both the list and management's evaluations, without asking the lawyer to break client confidences.\n\nThe rule: a typical letter includes\n\n- management's list of pending or threatened litigation, claims, and assessments, with management's evaluation of each, and a request that the lawyer describe each matter's nature and progress, the likelihood of an unfavorable outcome, and an estimate of the loss or range, and identify any matters missing from the list (or state that the list is complete);\n- management's list of unasserted claims it considers probable of assertion and at least reasonably possible of loss, with a request that the lawyer comment where its views differ;\n- a request that the lawyer confirm it will advise the client when an unasserted claim requires disclosure;\n- a request to explain any limitation on the response;\n- the date as of which the response is effective.\n\nApplied to Bear: the letter already asks for a description of each suit, so the remaining request about pending matters is to identify any left off the list. The accounting judgment stays with the auditor.\n\nSee [What the Letter Contains](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#what-the-letter-contains).",
+      "followups": [
+        "What counts as a limitation on the lawyer's response?",
+        "Why can't the lawyer list unasserted claims for the auditor?",
+        "What happens if the lawyer refuses to respond?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01650.mcq-explain-choices": 1,
+    "MCQ-AUD-01650.mcq-concept": 1
+  }
+}

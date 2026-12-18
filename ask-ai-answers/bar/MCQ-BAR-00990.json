@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00990",
+  "hash": "01e05189fd8d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00990.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000 favorable. Actual revenues of $9,050,000 exceed the final budget of $8,900,000 by $150,000, and for revenues, collecting more than the budget is favorable.\n\n**$150,000 favorable.** This is the answer: $9,050,000 - $8,900,000 = $150,000. Line by line, property taxes are $180,000 favorable, sales taxes $60,000 unfavorable, and licenses and permits $30,000 favorable, a net of $150,000 favorable.\n\n**$150,000 unfavorable.** The amount is right, but the label applies the expenditure convention to revenues. Spending more than the budget is unfavorable; collecting more than the budget is favorable.\n\n**$210,000 favorable.** This adds only the favorable lines: $180,000 + $30,000 = $210,000. The total variance must also include the $60,000 sales tax shortfall against the revised estimate, which reduces it to $150,000.\n\n**$350,000 favorable.** This compares actual revenues with the original budget. The original estimates total $8,900,000 - $200,000 = $8,700,000, and $9,050,000 - $8,700,000 = $350,000. The final-to-actual column uses the final budget, which includes the $200,000 increase in the sales tax estimate. That increase belongs in the original-to-final column.",
+      "followups": [
+        "What would the original-to-final column show for sales taxes?",
+        "Would the $60,000 sales tax shortfall need an explanation?",
+        "How would the variances read with \"over (under)\" labels?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00990.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the final-to-actual variance works for revenues, which runs the opposite way from expenditures.\n\nThe idea: for revenues, more is better. A government that collects more than it expected has more to spend, so actual revenue above the budget is favorable. For expenditures it is the reverse: spending below the budget is favorable.\n\nThe rule: in the final-to-actual column, a revenue variance is favorable when actual revenue exceeds the final budget, and an expenditure variance is favorable when actual spending is less than the final budget. GASB's own illustrations label the columns \"over (under)\" instead; either labeling works if it is applied consistently. The total variance is the net of the line variances.\n\n| Revenue | Final budget | Actual | Variance |\n|---|---:|---:|---:|\n| Property taxes | $6,000,000 | $6,180,000 | $180,000 |\n| Sales taxes | 2,500,000 | 2,440,000 | (60,000) |\n| Licenses and permits | 400,000 | 430,000 | 30,000 |\n| Total | $8,900,000 | $9,050,000 | $150,000 |\n\nPositive amounts are favorable and the amount in parentheses is unfavorable. The $200,000 increase in the sales tax estimate is a change in the budget, so it belongs in the original-to-final column, not the final-to-actual column. The answer is $150,000 favorable. See [Example Budgetary Comparison Schedule](/bar/governmental-financial-statements/budgetary-comparison-reporting#example-budgetary-comparison-schedule).",
+      "followups": [
+        "How are expenditure variances labeled in the same schedule?",
+        "What if actual sales taxes had been $2,560,000?",
+        "Does the actual revenue column use the GAAP basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00990.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Use the final budget.** The final-to-actual column compares actual revenues with the final budget, $8,900,000, which already includes the $200,000 increase in the sales tax estimate.\n2. **Compute each line, actual less final budget.**\n   - Property taxes: $6,180,000 - $6,000,000 = $180,000 favorable.\n   - Sales taxes: $2,440,000 - $2,500,000 = $60,000 unfavorable.\n   - Licenses and permits: $430,000 - $400,000 = $30,000 favorable.\n3. **Net the lines.** $180,000 - $60,000 + $30,000 = $150,000.\n4. **Check with the totals.** $9,050,000 - $8,900,000 = $150,000.\n5. **Label it.** Actual revenue exceeds the budget, and for revenues that is favorable.\n\nThe answer is $150,000 favorable.\n\nOn the exam, set the label by the type of line before you compute: for revenues, over budget is good; for expenditures, over budget is bad.",
+      "followups": [
+        "What if the commission had never raised the sales tax estimate?",
+        "Why isn't the original budget used for this column?",
+        "How do revenue variances affect the net change in fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00990.mcq-explain-choices": 1,
+    "MCQ-BAR-00990.mcq-concept": 1,
+    "MCQ-BAR-00990.mcq-steps": 1
+  }
+}

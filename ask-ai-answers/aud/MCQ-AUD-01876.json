@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01876",
+  "hash": "13dbf7af6dc8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01876.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to plan and perform tests of the controls to support a low assessed level of control risk. For major programs, the Uniform Guidance requires control testing, and the only exception is controls that are likely to be ineffective.\n\n**Plan and perform tests of the controls.** This is the answer. Grizzly's controls over allowable costs appear well designed and in place, so the exception does not apply. The auditor must test them, whatever it believes about efficiency.\n\n**Test compliance with a larger sample and skip the controls.** In a financial statement audit, testing controls is optional unless the auditor plans to rely on them, so a substantive-only approach is often allowed. The Uniform Guidance is stricter: for each direct and material compliance requirement of a major program, the auditor must plan and perform tests of internal control over compliance.\n\n**Report a significant deficiency and assess control risk at the maximum.** That is the treatment when controls are likely to be ineffective: the auditor skips the tests, reports a significant deficiency or material weakness, assesses control risk at the maximum, and considers more compliance testing. Nothing suggests Grizzly's controls are ineffective.\n\n**Express an opinion on internal control over compliance.** The report on internal control over compliance describes the scope of the testing and any significant deficiencies or material weaknesses, but it gives no opinion. The opinion in that part of the single audit is on compliance itself, for each major program.",
+      "followups": [
+        "What if the controls were likely to be ineffective?",
+        "Is control over compliance the same as over financial reporting?",
+        "Which report describes deficiencies in control over compliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01876.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the Uniform Guidance's requirement to test internal control over compliance for major programs.\n\nThe idea: federal agencies want assurance not only that a program complied this year, but that the entity has working controls to keep it in compliance. So for major programs, control testing is part of the audit, not a strategy the auditor may skip.\n\nThe rule: for each major program, the auditor must (1) obtain an understanding of internal control over compliance for each direct and material compliance requirement, (2) plan the testing of internal control over compliance to support a low assessed level of control risk, (3) perform the tests of controls as planned, and (4) evaluate deficiencies and report significant deficiencies and material weaknesses. This is stricter than a financial statement audit, where control testing is optional unless the auditor plans to rely on the controls. The one exception: if the controls over a requirement are likely to be ineffective, the auditor need not test them, but reports a significant deficiency or material weakness, assesses control risk at the maximum, and considers more compliance testing.\n\nApplied to Grizzly Foundation: the controls over allowable costs appear well designed and in place, so the exception does not apply. The auditor's preference for a large substantive sample does not change the requirement. It must plan and perform tests of those controls to support a low assessed level of control risk.\n\nSee [Internal Control Over Compliance](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#internal-control-over-compliance).",
+      "followups": [
+        "How is control risk assessed when controls are likely ineffective?",
+        "Can strong accounting records offset weak compliance controls?",
+        "What does the report on internal control over compliance say?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01876.mcq-explain-choices": 1,
+    "MCQ-AUD-01876.mcq-concept": 1
+  }
+}

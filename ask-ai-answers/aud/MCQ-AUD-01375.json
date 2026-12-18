@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01375",
+  "hash": "2408b7b84425",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01375.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 50%. Audit risk equals inherent risk times control risk times detection risk, so the highest control risk the plan can absorb is audit risk divided by the product of the other two.\n\n**10%.** This divides audit risk by inherent risk alone: 6% ÷ 60% = 10%. It leaves out the 20% detection risk the planned procedures achieve, as if the procedures did no work.\n\n**12%.** This multiplies inherent risk by detection risk: 60% × 20% = 12%. That product is the denominator in the calculation, not the answer. Control risk is 6% ÷ 12%.\n\n**30%.** This divides audit risk by detection risk: 6% ÷ 20% = 30%. That is the highest risk of material misstatement the procedures allow, and the risk of material misstatement combines inherent risk and control risk. Dividing out inherent risk gives control risk: 30% ÷ 60% = 50%.\n\n**50%.** This is the answer: 6% ÷ (60% × 20%) = 6% ÷ 12% = 50%. Check it by multiplying back: 60% × 50% × 20% = 6%.\n\n| Step | Computation | Result |\n|---|---|---|\n| Highest risk of material misstatement | 6% ÷ 20% | 30% |\n| Highest control risk | 30% ÷ 60% | 50% |\n\nIf the auditor assessed control risk above 50%, the acceptable detection risk would fall below 20%, so the confirmations would need to become more persuasive, for example with a larger sample. The receivables balance of $4,200,000 and performance materiality of $90,000 do not enter the model.",
+      "followups": [
+        "What if Polar's control risk were assessed at the maximum?",
+        "How would the auditor lower detection risk below 20%?",
+        "Why can't the auditor control inherent risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01375.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the audit risk model and which parts of it the auditor controls.\n\nIn plain English, audit risk is the risk of giving a clean opinion on materially misstated statements. Two things drive it: the chance that the statements are misstated before the audit (the risk of material misstatement), and the chance that the auditor's procedures miss the misstatement (detection risk). The auditor assesses the first and sets the second.\n\nThe rule:\n\n$$\\text{Audit Risk} = \\text{RMM} \\times \\text{Detection Risk}$$\n\n$$\\text{RMM} = \\text{Inherent Risk} \\times \\text{Control Risk}$$\n\nBecause the pieces multiply, any one of them can be found when the others are known. Detection risk is the only component the auditor sets, through the nature, timing, and extent of its procedures.\n\nApplied to Polar: the plan holds detection risk at 20%, and audit risk may be no more than 6%. So the risk of material misstatement can be at most 6% ÷ 20% = 30%. Inherent risk is 60%, so control risk can be at most 30% ÷ 60% = 50%. At an assessed control risk of 50% or less, the confirmations as planned are enough. Above 50%, the acceptable detection risk falls below 20%, and the auditor needs more persuasive procedures. The balance and performance materiality play no part in the model.\n\nThe chapter's section on [The Audit Risk Model](/aud/audit-planning-and-risk-assessment/risk-assessment-procedures#the-audit-risk-model) defines each component.",
+      "followups": [
+        "What happens to detection risk if inherent risk rises?",
+        "Can detection risk ever be set at zero?",
+        "Who sets detection risk, the auditor or the entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01375.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the model.** Audit risk = inherent risk × control risk × detection risk.\n2. **Rearrange for control risk.** Control risk = audit risk ÷ (inherent risk × detection risk).\n3. **Multiply the known risks.** 60% × 20% = 12%.\n4. **Divide.** 6% ÷ 12% = 50%.\n5. **Check by multiplying back.** 60% × 50% × 20% = 6%, the target audit risk.\n6. **Set aside the extra facts.** The $4,200,000 balance and the $90,000 performance materiality are not part of the model.\n\nThe highest assessed control risk is 50%. On the exam, write the model first, solve for whichever risk the question asks about, and multiply back to check.",
+      "followups": [
+        "What detection risk is needed if control risk is 100%?",
+        "How do nature, timing, and extent change detection risk?",
+        "What is the RMM if control risk is 50%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01375.mcq-explain-choices": 1,
+    "MCQ-AUD-01375.mcq-concept": 1,
+    "MCQ-AUD-01375.mcq-steps": 1
+  }
+}

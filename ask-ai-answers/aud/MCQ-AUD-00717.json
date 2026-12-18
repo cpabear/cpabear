@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00717",
+  "hash": "c1ab79ac0696",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00717.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $430,000. The cost of a machine is the price actually paid plus the costs needed to get it ready for use: $400,000 + $12,000 of freight + $18,000 of installation and testing = $430,000.\n\n**$400,000.** This is the purchase price alone. Freight, installation, and testing are costs of getting the machine ready for use, so they are part of its cost.\n\n**$430,000.** This is the answer: the negotiated price plus freight, installation, and testing.\n\n**$439,000.** This also capitalizes the $9,000 maintenance contract. The contract pays for service over the three years after the machine went into service, so it is a prepaid expense, recognized over those three years, not a cost of getting the machine ready.\n\n**$455,000.** This starts from the $425,000 list price: $425,000 + $12,000 + $18,000. Cost is the price Polar actually paid after the negotiated discount, $400,000.\n\nThe list price is there to distract. In vouching, the auditor agrees the cost to the vendor invoice, the purchase contract, and the payment records, which show what Polar paid.",
+      "followups": [
+        "What else does the auditor check when vouching an addition?",
+        "How is the maintenance contract recorded and expensed?",
+        "What if Polar had expensed the freight and installation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00717.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor looks for when vouching a significant addition to PP&E. For significant additions, the auditor examines:\n\n- **Authorization**, such as an approved capital expenditure request or board approval for large projects\n- **Vendor invoices, purchase contracts, and payment records**, to confirm the cost, including freight, installation, and other costs needed to get the asset ready for use\n- **The asset itself**, by physical inspection, to confirm it exists and is in service\n\nThe auditor also checks that the addition was properly capitalized, assigned to the right asset class, and given a sensible useful life and depreciation method.\n\nThe cost test has two edges. Costs needed to get the asset ready for its intended use belong in it; costs that pay for something after it is in service do not. Errors run both ways: capitalizing an item that should be expensed overstates assets and income, and expensing an item that should be capitalized understates them.\n\nFor Polar's machine:\n\n| Cost | Capitalize? |\n|---|---|\n| Negotiated price, $400,000 | Yes |\n| Freight, $12,000 | Yes |\n| Installation and testing, $18,000 | Yes |\n| Three-year maintenance contract, $9,000 | No: a prepaid expense, recognized over three years |\n\nSo the auditor expects $400,000 + $12,000 + $18,000 = $430,000. The $425,000 list price never enters, since Polar paid less. See [Vouching Additions](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#vouching-additions).",
+      "followups": [
+        "How does inspecting additions test existence?",
+        "What would capitalizing the maintenance contract misstate?",
+        "Which documents show the price Polar actually paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00717.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the price paid.** The negotiated price, $400,000, not the $425,000 list price.\n2. **Add the costs to get the machine ready for use.** Freight of $12,000 and installation and testing of $18,000.\n3. **Leave out the costs of running it afterward.** The $9,000 maintenance contract covers three years of service after the machine went into use, so it is a prepaid expense.\n4. **Add it up.** $400,000 + $12,000 + $18,000 = $430,000.\n\nThe auditor should expect Polar to have capitalized $430,000.\n\nOn the exam, ask of each cost whether it gets the asset ready for use or pays for running it afterward. Only the first kind is capitalized.",
+      "followups": [
+        "What useful life and method would the auditor check?",
+        "How would the auditor support the $18,000 of installation?",
+        "Would the auditor physically inspect this machine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00717.mcq-explain-choices": 1,
+    "MCQ-AUD-00717.mcq-concept": 1,
+    "MCQ-AUD-00717.mcq-steps": 1
+  }
+}

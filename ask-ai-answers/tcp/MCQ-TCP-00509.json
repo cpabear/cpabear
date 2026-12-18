@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00509",
+  "hash": "25d1c991f64d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00509.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $60,000. A partner keeps a share of the debt he contributes, so only net relief counts against his basis; a shareholder keeps none, so the whole liability does.\n\n**$0; $0.** The partnership half is right, but the corporate half overlooks §357(c). In a §351 exchange, the shareholder recognizes gain to the extent the liabilities the corporation assumes exceed the basis of the property transferred: $210,000 - $150,000 = $60,000.\n\n**$0; $60,000.** This is the answer. In the partnership, Jordan is relieved of the $210,000 mortgage but picks up a one-third share, $70,000, so his net relief is $210,000 - $70,000 = $140,000, less than his $150,000 basis. He recognizes nothing, and his outside basis is $150,000 - $210,000 + $70,000 = $10,000. In the corporation, Jordan, Sam, and Pat together own all the stock, so §351 applies, but the full $210,000 counts against his $150,000 basis, and he recognizes $60,000 under §357(c).\n\n**$0; $210,000.** This treats the whole mortgage as boot under §357(b). That rule applies only when the assumption has a tax-avoidance purpose or no business purpose. This mortgage financed improvements eight years ago, so it is ordinary business debt.\n\n**$60,000; $60,000.** This applies the corporate rule to the partnership too, ignoring Jordan's share of the debt. As a partner, he keeps one-third of the mortgage, so only $140,000 of net relief counts against his basis.",
+      "followups": [
+        "Why does a partner keep a share of the debt?",
+        "What if the mortgage were $240,000?",
+        "Would an S corporation formation differ here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00509.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second big difference between forming a corporation and forming a partnership: how liabilities on contributed property are treated.\n\nThe idea: when the new entity takes over the mortgage, the contributing owner is relieved of a debt. A shareholder walks away from the corporation's debt entirely; a partner does not, because a partner's outside basis includes a share of the partnership's liabilities. So the partnership rule nets the share back in, and the corporate rule does not.\n\n| | Corporation under §351 | Partnership under §721 |\n|---|---|---|\n| Relief that counts | All $210,000 | $210,000 - $70,000 share = $140,000 |\n| Compared with Jordan's $150,000 basis | Exceeds it by $60,000 | Below it |\n| Gain Jordan recognizes | $60,000 under §357(c) | None |\n| Jordan's basis in his stock or interest | $150,000 - $210,000 + $60,000 = $0 | $150,000 - $210,000 + $70,000 = $10,000 |\n| Entity's basis in the building | $150,000 + $60,000 = $210,000 | $150,000 carryover |\n\nBoth formations are otherwise tax-free. In the corporation, all three owners contribute property, so they have control under §351, and the mortgage financed improvements years ago, so §357(b) does not apply. The only gain is the §357(c) excess of the liability over basis. That is why mortgaged property is usually easier to contribute to a partnership. See [Comparing Formations](/tcp/entity-tax-planning/formation-and-liquidation#comparing-formations).",
+      "followups": [
+        "Is the control requirement the same for both entities?",
+        "How is equity for services treated in each formation?",
+        "What if Sam contributed services instead of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00509.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Partnership: find Jordan's share of the mortgage.** One-third of $210,000 = $70,000.\n2. **Partnership: find his net relief.** $210,000 - $70,000 = $140,000.\n3. **Partnership: compare with basis.** $140,000 is less than his $150,000 basis, so his gain is $0 (and his outside basis is $10,000).\n4. **Corporation: check §351.** Jordan, Sam, and Pat all contribute property and own 100% afterward, so §351 applies.\n5. **Corporation: check §357(b).** The mortgage financed improvements eight years ago, so it is not boot.\n6. **Corporation: apply §357(c).** $210,000 - $150,000 = $60,000 of gain.\n7. **Answer in the order asked.** Partnership first, then corporation: $0; $60,000.\n\nOn the exam, a partner's share of the debt is the only thing that changes between the two computations. Subtract it in the partnership and leave it out in the corporation.",
+      "followups": [
+        "What if Jordan's share of the debt were $50,000?",
+        "What would Sam's outside basis be?",
+        "What if the building's basis were $250,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00509.mcq-explain-choices": 1,
+    "MCQ-TCP-00509.mcq-concept": 1,
+    "MCQ-TCP-00509.mcq-steps": 1
+  }
+}

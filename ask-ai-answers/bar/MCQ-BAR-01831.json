@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01831",
+  "hash": "06d62f1ca496",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01831.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000 of grant revenue and $500,000 of restricted net position. A purpose restriction tells the city what it may spend the money on; it is not an eligibility requirement, so it does not delay revenue.\n\n**$300,000; $0.** This recognizes revenue only as the city spends the money, treating the bridge restriction as if it were a reimbursement requirement. The unspent $500,000 would then sit as a liability, and nothing would be restricted. But the state paid the grant up front with no time or reimbursement requirement, so all eligibility requirements were met in March.\n\n**$800,000; $0.** This gets the revenue right but forgets the restriction. The $500,000 still in the bank may be used only for bridge repairs, so the net position it represents is restricted, not unrestricted.\n\n**$800,000; $500,000.** This is the answer. All $800,000 is revenue in Year 2. The $300,000 spent on repairs is an expense, so the grant raises net position by $500,000, and that $500,000, still held for bridges, is restricted.\n\n**$800,000; $800,000.** This restricts the whole grant. Once $300,000 was spent on repairs, the restriction was satisfied for that amount, and the expense already reduced net position. Only what is left to spend stays restricted.\n\n| Item | Amount |\n|---|--:|\n| Grant revenue | $800,000 |\n| Repair expense | (300,000) |\n| Net position from the grant, all restricted | $500,000 |",
+      "followups": [
+        "What if the grant could be used only in Year 3?",
+        "Where does restricted net position appear on the statements?",
+        "How would the general fund report this grant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01831.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between an eligibility requirement and a purpose restriction. An eligibility requirement decides whether the city has earned the grant yet. A purpose restriction only decides what the money can be spent on once it has.\n\nThe rule: government-mandated and voluntary nonexchange transactions are recognized as revenue when all eligibility requirements are met. Those requirements are required characteristics of recipients, time requirements, reimbursements, and (for voluntary transactions) contingencies. Purpose restrictions are not on the list. A grant that must be spent on road or bridge repairs is revenue as soon as the eligibility requirements are met, even before any repair is made, and the restriction shows up as restricted net position (or restricted fund balance).\n\nApplied to Bear City: the grant is voluntary, since the city applied for it. Bear meets the required characteristics, and there is no time, reimbursement, or contingency requirement, so all $800,000 is revenue in Year 2. The bridge requirement is a purpose restriction. The city spent $300,000 on repairs, an expense, so $500,000 of net position from the grant remains, and because it can be spent only on bridges, it is restricted.\n\nSee [Recognition on the Accrual Basis](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#recognition-on-the-accrual-basis), which lists the eligibility requirements and the rule on purpose restrictions.",
+      "followups": [
+        "How would a contingency change the timing here?",
+        "How does the state record its side of this grant?",
+        "What counts as a required characteristic of recipients?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01831.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the grant.** The city applied for it, so it is a voluntary nonexchange transaction, recognized when all eligibility requirements are met.\n2. **Check the eligibility requirements.** Required characteristics: met. Time requirement: none. Reimbursement: none. Contingency: none. All are met in March, Year 2.\n3. **Set aside the purpose restriction.** Spending only on bridges is a purpose restriction, which does not delay revenue. Grant revenue is $800,000.\n4. **Find the net position the grant leaves.** $800,000 revenue - $300,000 repair expense = $500,000.\n5. **Classify that net position.** The remaining $500,000 can be spent only on bridge repairs, so it is restricted.\n\nRevenue is $800,000 and restricted net position is $500,000. On the exam, run down the list of eligibility requirements before letting any condition delay revenue.",
+      "followups": [
+        "What if Bear could spend the money only after Year 2?",
+        "How would an advance under a reimbursement grant differ?",
+        "Would the general fund report the same revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01831.mcq-explain-choices": 1,
+    "MCQ-BAR-01831.mcq-concept": 1,
+    "MCQ-BAR-01831.mcq-steps": 1
+  }
+}

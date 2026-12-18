@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00159",
+  "hash": "f5becb663168",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00159.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,600 unfavorable. The mix variance compares each input's actual quantity with its share of the actual total input at the standard mix, priced at standard.\n\n**$2,400 unfavorable.** This is the yield variance: 10,800 pounds used against the 10,000 pounds allowed (9,000 ÷ 90%), × the $3.00 weighted-average standard price (75% × $2.00 + 25% × $6.00). It measures the total input, not the proportions.\n\n**$3,600 favorable.** The amount is right, but the direction is reversed. Sun Bear used 900 more pounds of almonds than the standard mix allows, at $6.00 each, and 900 fewer pounds of peanuts, at $2.00. Shifting toward the costlier input raises cost, so the variance is unfavorable.\n\n**$3,600 unfavorable.** This is the answer. At the standard mix, the 10,800 pounds used would have been 8,100 pounds of peanuts (75%) and 2,700 pounds of almonds (25%). Peanuts: (7,200 - 8,100) × $2.00 = $1,800 F. Almonds: (3,600 - 2,700) × $6.00 = $5,400 U. Net, $3,600 U.\n\n**$6,000 unfavorable.** This is the whole materials quantity variance, which compares each input with its standard quantity for 9,000 pounds of output (7,500 pounds of peanuts and 2,500 of almonds): (7,200 - 7,500) × $2.00 = $600 F, and (3,600 - 2,500) × $6.00 = $6,600 U. It combines the $3,600 mix variance with the $2,400 yield variance.",
+      "followups": [
+        "What was the actual mix of peanuts and almonds?",
+        "Why use standard prices rather than actual prices here?",
+        "Can the mix variance be unfavorable while yield is favorable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00159.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the materials mix variance: the cost of blending inputs in different proportions than the standard recipe.\n\nPicture the same total pounds poured into the mixer. If more of it is the expensive ingredient than the recipe calls for, the batch costs more, even with no waste at all. The mix variance isolates that effect by holding the total input at its actual amount and asking only how it was divided:\n\nMix variance = Sum over inputs of (AQ - Total AQ × Standard mix %) × SP\n\nEach input is priced at its standard price, so the mix variance does not pick up any change in what the ingredients cost; that stays in the price variance. And because the total is held at actual, it does not pick up using too much input overall; that is the yield variance.\n\n| Input | Actual lbs | 10,800 at standard mix | Standard price | Mix variance |\n|---|---:|---:|---:|---:|\n| Peanuts | 7,200 | 8,100 | $2.00 | $1,800 F |\n| Almonds | 3,600 | 2,700 | $6.00 | $5,400 U |\n| Total | 10,800 | 10,800 | | $3,600 U |\n\nSun Bear's actual blend was two-thirds peanuts and one-third almonds, against a recipe of 75% and 25%. The richer blend cost $3,600 at standard prices, so the mix variance is $3,600 unfavorable.",
+      "followups": [
+        "What would the yield variance be here?",
+        "How do mix and yield add to the quantity variance?",
+        "How does this split apply to staff at different pay grades?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00159.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the actual input.** 7,200 + 3,600 = 10,800 pounds.\n2. **Split that total at the standard mix.** Peanuts 10,800 × 75% = 8,100 pounds; almonds 10,800 × 25% = 2,700 pounds.\n3. **Price each input's difference at its standard price.** Peanuts: (7,200 - 8,100) × $2.00 = -$1,800, favorable. Almonds: (3,600 - 2,700) × $6.00 = $5,400, unfavorable.\n4. **Net the two.** $5,400 U - $1,800 F = $3,600 unfavorable.\n\nThe answer is $3,600 unfavorable.\n\nThe 9,000 pounds of output and the 90% yield are not used in the mix variance; they matter for the yield variance, (10,800 - 10,000) × $3.00 = $2,400 U. On the exam, a sign check helps: if the blend leaned toward the pricier input, the mix variance must be unfavorable.",
+      "followups": [
+        "Why does the mix variance ignore the 9,000 pounds of output?",
+        "How is the $3.00 weighted-average price computed?",
+        "What is the total materials quantity variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00159.mcq-explain-choices": 1,
+    "MCQ-BAR-00159.mcq-concept": 1,
+    "MCQ-BAR-00159.mcq-steps": 1
+  }
+}

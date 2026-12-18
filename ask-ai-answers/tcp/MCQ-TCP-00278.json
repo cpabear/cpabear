@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00278",
+  "hash": "541aa3d2c43c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00278.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $585,000. Capital and §1231 items are netted across all members. The only §1231 item is Kodiak Realty's $15,000 loss, a net §1231 loss, which is ordinary. The capital items net to a $20,000 loss, which cannot reduce ordinary income. CTI is $400,000 + $200,000 + $0 - $15,000 = $585,000.\n\n**$565,000.** This also deducts the $20,000 net capital loss: $585,000 - $20,000. A consolidated net capital loss cannot offset ordinary income. It carries back 3 years and forward 5 as a short-term capital loss.\n\n**$585,000.** This is the answer: $600,000 of ordinary income, less the $15,000 net §1231 loss.\n\n**$595,000.** This nets capital items member by member. Cub Supply's $10,000 gain is taxed, Bear Co.'s $30,000 loss is not deducted, and the §1231 loss is deducted: $600,000 + $10,000 - $15,000 = $595,000. The group nets all members' capital gains and losses together, so Bear Co.'s loss absorbs Cub Supply's gain.\n\n**$600,000.** This treats the §1231 loss as a capital loss, so it disappears into the nondeductible net capital loss. A net §1231 loss is ordinary and reduces ordinary income.\n\nThe group's 2026 capital result is a $20,000 consolidated net capital loss ($10,000 - $30,000), which goes first to the group's three earlier years.",
+      "followups": [
+        "What if Kodiak Realty's §1231 item were a $15,000 gain?",
+        "Where does the $20,000 capital loss go next?",
+        "Does it matter which member had the capital loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00278.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the consolidated netting of capital and §1231 items.\n\nThe idea: these items have limits that only make sense on a net figure, so the group nets them across all members before applying any limit. One member's capital loss offsets another's capital gain, and the character of §1231 results is decided on the group's total.\n\nThe rules:\n\n1. **§1231 first.** All members' §1231 gains and losses are netted. A net gain is treated as long-term capital gain; a net loss is ordinary.\n2. **Capital next.** All members' capital gains and losses, plus any net §1231 gain, are netted. A consolidated net capital loss cannot offset ordinary income; it carries back 3 years and forward 5 as short-term.\n\n| Item | Member | How it nets | Effect on CTI |\n|---|---|---|---:|\n| Ordinary income | All | | $600,000 |\n| §1231 loss on equipment | Kodiak Realty | Net §1231 loss, ordinary | (15,000) |\n| Long-term capital gain | Cub Supply | Capital: $10,000 - $30,000 = a $20,000 net loss | 0 |\n| Long-term capital loss | Bear Co. | Same netting | 0 |\n| CTI | | | $585,000 |\n\nBecause the §1231 net is a loss, it does not join the capital netting; it reduces ordinary income. The capital net is a loss, so it adds nothing to CTI and is carried to other years. See [Items Computed for the Group as a Whole](/tcp/entity-tax-compliance/consolidated-returns#items-computed-for-the-group-as-a-whole).",
+      "followups": [
+        "What is the 5-year lookback for net §1231 gains?",
+        "Does the DRD also wait for the group computation?",
+        "What if Bear Co.'s capital loss were only $5,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00278.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Start with ordinary income.** $400,000 + $200,000 + $0 = $600,000.\n2. **Net the §1231 items across the group.** Only Kodiak Realty's $15,000 loss. A net §1231 loss is ordinary.\n3. **Net the capital items across the group.** $10,000 - $30,000 = a $20,000 consolidated net capital loss. No net §1231 gain joins it, since the §1231 net was a loss.\n4. **Apply the capital loss limit.** A net capital loss cannot reduce ordinary income, so it adds nothing to CTI. It carries back 3 years, then forward 5.\n5. **Compute CTI.** $600,000 - $15,000 = $585,000.\n\nThe answer is $585,000.\n\nOn the exam, net §1231 items before capital items, because the §1231 result decides where it goes. A net §1231 gain joins the capital netting; a net §1231 loss goes straight against ordinary income.",
+      "followups": [
+        "How is CTI taxed once it is computed?",
+        "Are the capital items left out of separate taxable income?",
+        "Is the carried capital loss long-term or short-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00278.mcq-explain-choices": 2,
+    "MCQ-TCP-00278.mcq-concept": 2,
+    "MCQ-TCP-00278.mcq-steps": 2
+  }
+}

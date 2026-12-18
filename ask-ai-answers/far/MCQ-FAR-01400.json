@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01400",
+  "hash": "02b890e2ee76",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01400.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is debt service fund. Each governmental fund type is defined by what its resources may be spent on, and resources restricted, committed, or assigned to paying principal and interest on general long-term debt belong in a debt service fund.\n\n**Debt service fund.** This is the answer. The council's ordinance commits the sales tax to paying the principal and interest on general obligation bonds, and the city accumulates the proceeds until each payment is due. That is exactly what a debt service fund reports.\n\n**Capital projects fund.** A capital projects fund reports resources restricted, committed, or assigned to acquiring or constructing capital assets. It was the right home for the bond proceeds while the arena was being built, but the arena is finished, and this tax pays off the debt, not the construction.\n\n**Special revenue fund.** This is the tempting choice, because a specific revenue source committed to a purpose usually points to a special revenue fund. But that fund covers purposes other than debt service or capital projects, which have fund types of their own. A tax committed to debt service goes to the debt service fund.\n\n**Permanent fund.** A permanent fund holds resources legally restricted so that only their earnings, not the principal, may be spent, such as a cemetery perpetual-care endowment. The sales tax proceeds themselves are spent on bond payments, so nothing is held in perpetuity.\n\n| Purpose of the resources | Fund |\n|---|---|\n| Acquire or build capital assets | Capital projects fund |\n| Pay general long-term debt | Debt service fund |\n| Any other restricted or committed purpose | Special revenue fund |\n| Only earnings spent, for the government's programs | Permanent fund |",
+      "followups": [
+        "Where were the arena's construction costs reported?",
+        "What if the tax were restricted to road maintenance?",
+        "Can the General Fund pay general obligation bonds directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01400.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the five governmental fund types divide the government's general resources.\n\nIn plain English, governmental funds are sorted by what the money may be used for. Money for building things goes in one place, money for paying off general debt in another, money for other special purposes in a third, endowments whose principal must be kept in a fourth, and everything else in the General Fund.\n\nThe rule (GRaSPP): the General Fund reports all resources not required to be reported elsewhere. A special revenue fund reports specific revenue sources restricted or committed to a specified purpose other than debt service or capital projects. A debt service fund reports resources restricted, committed, or assigned to paying principal and interest on general long-term debt. A capital projects fund reports resources restricted, committed, or assigned to capital outlays. A permanent fund reports resources whose principal must be kept intact, with only the earnings supporting the government's own programs.\n\nApplied to Bear City: the council's ordinance commits a specific revenue source, the sales tax, to paying principal and interest on general obligation bonds. Because the purpose is debt service, the special revenue fund is ruled out by its own definition, and the tax goes in a debt service fund. The arena's construction, now finished, was a capital projects fund activity.\n\nThe fund definitions are in [Governmental Funds (GRaSPP)](/far/specialized-reporting/governmental-accounting#governmental-funds-graspp).",
+      "followups": [
+        "Which fund reports a gas tax restricted to roads?",
+        "What makes a fund a permanent fund?",
+        "How many General Funds can a government have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01400.mcq-explain-choices": 1,
+    "MCQ-FAR-01400.mcq-concept": 1,
+    "MCQ-FAR-01400.mcq-remember": 1
+  }
+}

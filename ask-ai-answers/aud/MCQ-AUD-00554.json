@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00554",
+  "hash": "e8408e53d59a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00554.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $230,000. To use a regression model, the auditor applies its intercept and coefficient to the period's actual driver. The model was built on units shipped, and Polar shipped 60,000 units in December, Year 2: $20,000 + ($3.50 × 60,000) = $20,000 + $210,000 = $230,000.\n\n**$195,000.** This applies the model to December, Year 1's 50,000 units: $20,000 + ($3.50 × 50,000) = $195,000. The expectation for December, Year 2, uses that month's own units shipped.\n\n**$210,000.** This multiplies 60,000 units by $3.50 but leaves out the $20,000 intercept, the fixed part of the monthly cost that the model adds before the per-unit amount.\n\n**$230,000.** This is the answer: the intercept plus the coefficient times December, Year 2's 60,000 units shipped.\n\n**$237,000.** This applies the model to the 62,000 units ordered: $20,000 + ($3.50 × 62,000) = $237,000. Freight-out is driven by units shipped, the driver the model was built on, not by orders.\n\nRecorded freight-out expense of $262,000 is $262,000 - $230,000 = $32,000 above the expectation. The auditor compares that difference with the threshold set for the procedure and investigates if it is larger.",
+      "followups": [
+        "What could explain the extra $32,000 of freight-out?",
+        "Why use units shipped instead of units ordered?",
+        "What if the shipping data had not been tested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00554.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a regression model produces an expectation. The idea: a regression finds the relationship between an account and a driver in past data, then uses that relationship to predict the current amount.\n\nPolar's model has two parts:\n\n- **Intercept, $20,000:** the part of monthly freight-out that does not depend on volume\n- **Coefficient, $3.50:** the added cost for each unit shipped\n\nTo use the model, the auditor applies the intercept and coefficient to the period's actual driver. The driver must be the one the model was built on, measured for the period being tested. Here that is units shipped in December, Year 2, 60,000, not units ordered (62,000) and not last December's shipments (50,000).\n\nThe expectation is $20,000 + ($3.50 × 60,000) = $230,000.\n\nOn the facts given, the model meets two of the chapter's three tests for judging a regression. Units shipped come from outside the accounting records, so the driver is independent of the expense, and they come from a shipping system whose controls the auditor tested, so they are reliable. The stem gives no R², so it says nothing about the third test, how well the model fits.\n\nThe auditor compares the $230,000 with recorded expense of $262,000, a $32,000 difference, against the threshold set for the procedure. See [Judging a Regression Model](/aud/audit-evidence-and-procedures/audit-data-analytics#judging-a-regression-model).",
+      "followups": [
+        "What does R² tell the auditor about this model?",
+        "Why must the driver be independent of the expense?",
+        "How does a regression compare with a simple trend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00554.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the model's driver.** Units shipped.\n2. **Find the driver for the period.** December, Year 2: 60,000 units shipped. Units ordered (62,000) and the prior December's shipments (50,000) are not the driver for this month.\n3. **Apply the coefficient.** $3.50 × 60,000 = $210,000.\n4. **Add the intercept.** $20,000 + $210,000 = $230,000.\n5. **Compare, for the rest of the procedure.** $262,000 - $230,000 = $32,000, which the auditor compares with the threshold set for the procedure.\n\nThe expectation is $230,000.\n\nOn the exam, write out the model with the driver's value plugged in before you compute. It catches the two common slips: dropping the intercept and using the wrong period's or the wrong measure's driver.",
+      "followups": [
+        "What if Polar had shipped 70,000 units in December?",
+        "Is the $32,000 difference a misstatement?",
+        "What would the model predict for a month with no shipments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00554.mcq-explain-choices": 1,
+    "MCQ-AUD-00554.mcq-concept": 1,
+    "MCQ-AUD-00554.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00406",
+  "hash": "0cb195edf57e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00406.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $158,000. Bruno bought the policy for value, so he excludes only what he paid for it and the premiums he paid afterward: $30,000 + $12,000 = $42,000. He includes $200,000 - $42,000 = $158,000.\n\n**$0.** This applies the general exclusion for life insurance paid at death. A policy sold for value loses most of that exclusion: the buyer excludes only his cost and the premiums he pays later.\n\n**$138,000.** This also subtracts the $20,000 of premiums Sid paid before the sale: $200,000 - $30,000 - $12,000 - $20,000. Those were Sid's costs. Bruno's exclusion is limited to what Bruno himself paid.\n\n**$158,000.** This is the answer. Bruno's $42,000 of cost comes back tax free, and the other $158,000 of proceeds is income.\n\n**$170,000.** This subtracts the $30,000 price but not the $12,000 of premiums Bruno paid after buying the policy: $200,000 - $30,000. Premiums the buyer pays after the purchase are excluded too.\n\nSid's $20,000 of premiums is there to distract. It plays no part in Bruno's computation.",
+      "followups": [
+        "What if Sid's daughter had received the proceeds instead?",
+        "What if Bruno had paid $20,000 of premiums after buying?",
+        "Are installment payouts of life insurance taxed differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00406.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the transfer-for-value limit on the life insurance exclusion.\n\nLife insurance proceeds paid at death are normally excluded under §101. But when a policy has been sold for value, the buyer loses most of that exclusion. In plain English, the buyer is treated like any investor: he gets his money back tax free, and what he collects beyond it is income.\n\nThe rule: the buyer excludes only the amount he paid for the policy and the premiums he paid after the purchase.\n\n| Item | Amount |\n|---|---:|\n| Death benefit received | $200,000 |\n| Less price Bruno paid for the policy | (30,000) |\n| Less premiums Bruno paid after the purchase | (12,000) |\n| Included in gross income | $158,000 |\n\nOnly the buyer's own payments count. The $20,000 of premiums Sid paid before the sale were Sid's costs, so they do not reduce Bruno's income. See [Major Exclusions](/reg/taxation-of-individuals/gross-income#major-exclusions).",
+      "followups": [
+        "Are gifts and inheritances excluded the same way?",
+        "What if Bruno had received the policy as a gift?",
+        "Is life insurance paid to an heir ever taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00406.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for a transfer for value.** Bruno, an unrelated investor, paid Sid $30,000 for an existing policy, so the policy was sold for value and the general exclusion is limited.\n2. **Add up Bruno's own cost.** Purchase price $30,000 + premiums he paid after buying $12,000 = $42,000.\n3. **Set aside the seller's premiums.** The $20,000 Sid paid before the sale was Sid's cost, not Bruno's.\n4. **Compute the income.** $200,000 - $42,000 = $158,000.\n5. **Check.** Bruno paid $42,000 in all and collected $200,000, so he is taxed on the $158,000 difference, as any investor would be on a profit.\n\nOn the exam, when a life insurance question says the policy was bought from someone, the full exclusion is off the table; count only the buyer's own payments.",
+      "followups": [
+        "What if Bruno had paid $50,000 for the policy?",
+        "Would the answer change if Sid had paid no premiums?",
+        "Would the proceeds be excluded if Sid had kept the policy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00406.mcq-explain-choices": 1,
+    "MCQ-REG-00406.mcq-concept": 1,
+    "MCQ-REG-00406.mcq-steps": 1
+  }
+}

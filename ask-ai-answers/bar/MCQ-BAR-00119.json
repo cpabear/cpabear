@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00119",
+  "hash": "8b4abc15bf69",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00119.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is freight on materials bought from its usual supplier. Inventory includes the costs normally incurred to bring goods to their present condition and location, and ordinary freight on materials is one of them.\n\n**Air freight to rush materials after a purchasing error.** Freight caused by an error is an abnormal amount of freight. GAAP charges it to expense in the current period rather than including it in inventory.\n\n**Materials ruined in an unusual machine breakdown.** Materials wasted in an unusual breakdown are abnormal spoilage, a current-period loss, not part of the cost of the good units.\n\n**Depreciation on a plant idled for months by a strike.** This is idle facility expense. Fixed overhead per unit is not increased because production is abnormally low, so the depreciation that the reduced production does not absorb is expensed as unallocated overhead.\n\n**Freight on materials bought from its usual supplier.** This is the answer. Normal freight is part of the cost of getting the materials to the plant, so it is part of the cost of the materials and of the products made from them.",
+      "followups": [
+        "Is normal spoilage included in inventory cost?",
+        "How is plant depreciation treated in a normal year?",
+        "Why does GAAP expense abnormal costs right away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00119.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which costs belong in inventory under U.S. GAAP. The principle is that inventory carries the costs normally incurred to bring goods to their present condition and location: the materials, the usual freight to receive them, labor, and a share of production overhead based on normal capacity.\n\nCosts that arise from something going wrong are different. Under ASC 330, abnormal amounts of freight, handling costs, spoilage, and idle facility expense are charged to expense in the period they occur. Loading them into inventory would let a mistake or a shutdown sit on the balance sheet and reach the income statement later, as if it were part of the cost of making good products.\n\n| Cost | Normal or abnormal? | Treatment |\n|---|---|---|\n| Freight from the usual supplier | Normal | Inventory |\n| Rush air freight after a purchasing error | Abnormal freight | Expense now |\n| Materials ruined in an unusual breakdown | Abnormal spoilage | Expense now |\n| Depreciation on a plant idled by a strike | Idle facility expense | Expense now, as unallocated overhead |\n\nThe strike case connects to the normal-capacity rule: fixed overhead per unit is not raised when production is abnormally low, so the depreciation that reduced production does not absorb is expensed rather than spread over fewer units. See [Normal Capacity and Abnormal Costs](/bar/business-analysis-historical/activity-based-and-variable-costing#normal-capacity-and-abnormal-costs).",
+      "followups": [
+        "How is fixed overhead allocated in a normal year?",
+        "Would a strike of a few days change the rate?",
+        "Do abnormal handling costs follow the same rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00119.mcq-explain-choices": 1,
+    "MCQ-BAR-00119.mcq-concept": 1,
+    "MCQ-BAR-00119.mcq-remember": 1
+  }
+}

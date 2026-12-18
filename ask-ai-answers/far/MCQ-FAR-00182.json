@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00182",
+  "hash": "6e0584106daf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00182.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $386,000: the $400,000 billed less the $14,000 allowance for credit losses. Expected returns are a separate refund liability and never enter the measurement of receivables.\n\n**$377,000.** This also deducts the $9,000 of expected returns, as if they were part of the allowance: $400,000 - $14,000 - $9,000 = $377,000. Under ASC 606, expected returns reduce revenue at the time of sale and are recorded as a refund liability. The allowance covers only credit losses, the amounts customers are not expected to pay.\n\n**$383,000.** This deducts the expected returns net of the $6,000 asset for the goods Grizzly expects to get back: $386,000 - ($9,000 - $6,000) = $383,000. Netting the liability against that asset does not make either one part of receivables. Both are reported on their own.\n\n**$386,000.** This is the answer. Trade receivables are reported at amortized cost, here the amount billed, less the allowance for credit losses: $400,000 - $14,000 = $386,000.\n\n**$392,000.** This adds the $6,000 asset for the right to recover returned goods: $386,000 + $6,000 = $392,000. That asset is a claim on goods coming back, not on cash from customers, so it is reported separately from receivables.\n\nThe return facts are there to distract. Grizzly dealt with them when it made the sales, and they touch neither the receivable nor the allowance.",
+      "followups": [
+        "Where does the $9,000 refund liability appear?",
+        "Why isn't the right to recover goods a receivable?",
+        "What if the aging called for a $20,000 allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00182.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how trade receivables are measured, and why expected returns are kept out of that measurement.\n\nTrade receivables are reported at their **amortized cost**, which for most trade receivables is the amount billed, less an **allowance for credit losses**. What is left is the net amount the entity expects to collect:\n\nNet receivables = Gross receivables - Allowance for credit losses\n\nThe allowance answers one question: how much of what customers owe will they fail to pay? Expected sales returns deal with a different one: how much of what was sold will come back? Under ASC 606, returns are estimated at the time of sale. The estimate reduces revenue and is recorded as a refund liability, with a separate asset for the right to recover the goods. None of it goes into the credit loss allowance.\n\nGrizzly's balance sheet keeps the items apart:\n\n| Item | Amount | Where reported |\n|---|---:|---|\n| Accounts receivable, billed | $400,000 | Current assets |\n| Less: allowance for credit losses | (14,000) | Deducted from receivables |\n| **Accounts receivable, net** | **$386,000** | |\n| Right to recover returned goods | $6,000 | Separate asset |\n| Refund liability | $9,000 | Liability |\n\nSo net accounts receivable is $386,000. See [Trade Receivables](/far/assets/cash-and-receivables#trade-receivables).",
+      "followups": [
+        "What does amortized cost mean for a trade receivable?",
+        "How is the allowance for credit losses estimated?",
+        "Are interest receivable and tax refunds trade receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00182.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with amortized cost.** For trade receivables, that is the amount billed: $400,000.\n2. **Subtract the allowance for credit losses.** The aging schedule calls for $14,000: $400,000 - $14,000 = $386,000.\n3. **Set aside the expected returns.** The $9,000 is a refund liability, already recorded, and revenue excludes it. It is not part of the allowance.\n4. **Set aside the right to recover goods.** The $6,000 is a separate asset for the goods expected back, not a claim on customers' cash.\n5. **Answer.** Net accounts receivable is $386,000.\n\nOn the exam, the word \"allowance\" in a receivables question means credit losses only. Returns, refunds, and goods expected back sit in their own accounts.",
+      "followups": [
+        "What changes if Grizzly writes off a $2,000 account?",
+        "How would the $14,000 allowance be recorded?",
+        "Why isn't the direct write-off method allowed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00182.mcq-explain-choices": 1,
+    "MCQ-FAR-00182.mcq-concept": 1,
+    "MCQ-FAR-00182.mcq-steps": 1
+  }
+}

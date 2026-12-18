@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00885",
+  "hash": "5e0d45e37ed8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00885.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 414 rows. An inner join returns only rows with a match in both tables, so unmatched rows on either side drop out without warning.\n\n**414 rows.** This is the answer. Of the 420 open invoices, 6 carry a CustomerID with no row in Customers, so the inner join has nothing to match them to: 420 - 6 = 414. The 35 customers with no open invoices have no invoice to match either, so they add nothing.\n\n**420 rows.** This assumes the join keeps every invoice. Only a join that keeps all rows of the Invoices table, such as a left join from Invoices, would return the six unmatched invoices, with no customer name.\n\n**449 rows.** This adds the 35 customers with no open invoices to the matched rows: 414 + 35 = 449. That is what a join keeping every customer would return. An inner join drops customers with no match.\n\n**455 rows.** This keeps the unmatched rows on both sides: 414 + 6 + 35 = 455. An inner join keeps neither the six orphaned invoices nor the 35 customers without invoices.\n\nThe result also understates open invoices: $3,150,000 - $48,000 = $3,102,000. Reconciling the result's count and total to the Invoices table shows the gap at once: 414 rows against 420, and $3,102,000 against $3,150,000. The six missing invoices deserve attention, because they are receivables from customers the system does not know.",
+      "followups": [
+        "How can the auditor list the six orphaned invoices?",
+        "Which integrity rule do the six invoices break?",
+        "Why reconcile a query's result to the source table?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00885.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the traps in the blueprint's task of examining a query for relevance and completeness: an inner join that silently drops unmatched rows.\n\nSQL queries combine tables with joins, matching rows in two tables on a related column, usually a foreign key to a primary key. An inner join keeps only the rows that have a match in both tables. Rows on either side with no match are left out, and the query gives no warning, so the result can look complete while missing records.\n\nThe rule for review: whenever a query joins tables, ask what happens to rows with no match, and reconcile the result's record count and control total to the source table.\n\nApplied to Grizzly: the Invoices table holds 420 open invoices totaling $3,150,000. Six of them, totaling $48,000, point to customers missing from the Customers table, so the inner join drops them, and the 35 customers with no open invoices have nothing to join to. The result has 414 rows totaling $3,102,000. An auditor who used it as the population of open invoices would miss $48,000 of receivables, and the missing ones are among the riskiest: invoices for customers the system does not know, a sign that referential integrity is not enforced. Reconciling 414 rows to 420, or $3,102,000 to $3,150,000, exposes the gap.\n\nSee [Structured Query Language (SQL)](/isc/data-management#structured-query-language-sql).",
+      "followups": [
+        "What other traps make a query's result incomplete?",
+        "How does WHERE treat NULL values?",
+        "When should a condition go in HAVING instead of WHERE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00885.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the join type.** The query uses an INNER JOIN, which returns only rows that match in both tables.\n2. **Start from the invoices.** There are 420 open invoices.\n3. **Remove invoices with no matching customer.** Six invoices carry a CustomerID that is not in Customers: 420 - 6 = 414.\n4. **Check the other side.** The 35 customers with no open invoices have no invoice to match, so an inner join adds no rows for them.\n5. **Reconcile the total.** $3,150,000 - $48,000 = $3,102,000, so the result understates open invoices by $48,000.\n\nThe query returns 414 rows. Exam habit: for every join, ask what happens to unmatched rows on each side before counting.",
+      "followups": [
+        "How should the auditor find the six missing invoices?",
+        "What would have stopped invoices pointing to missing customers?",
+        "Would the result change if the 35 customers were deleted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00885.mcq-explain-choices": 1,
+    "MCQ-ISC-00885.mcq-concept": 1,
+    "MCQ-ISC-00885.mcq-steps": 1
+  }
+}

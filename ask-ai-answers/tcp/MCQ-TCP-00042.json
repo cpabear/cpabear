@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00042",
+  "hash": "f827c4a7b4de",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00042.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,000. The painting is limited to basis because the hospital will sell it rather than use it, the stock is deductible at FMV, and the 0.5% floor comes off the total.\n\n**$24,000.** This deducts the stock at its $5,000 basis: $20,000 + $5,000 - $1,000. Bear Co. stock held 3 years is long-term capital gain property, deductible at its full $15,000 FMV.\n\n**$34,000.** This is the answer. The painting counts at its $20,000 basis, because tangible personal property the charity does not use in its exempt purpose is deductible only at basis (or FMV if lower). The stock counts at $15,000 FMV. The $35,000 total is well within the AGI limits, and the floor is 0.5% × $200,000 = $1,000, so $35,000 - $1,000 = $34,000.\n\n**$35,000.** This measures both gifts correctly but leaves out the 0.5% floor. Starting in 2026, itemized gifts are deductible only to the extent they exceed 0.5% of the contribution base, here $1,000.\n\n**$64,000.** This deducts the painting at its $50,000 FMV: $50,000 + $15,000 - $1,000. A long holding period is not enough for tangible personal property; the charity must also use it in its exempt purpose, and a hospital that plans to sell the painting does not.",
+      "followups": [
+        "What if Taylor gave the painting to a museum instead?",
+        "Which AGI limit applies to the painting at basis?",
+        "Does the painting need a qualified appraisal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00042.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the related-use rule for tangible personal property given to charity.\n\nThe idea: a donor of appreciated long-term property usually deducts its full value. For tangible personal property, such as art, furniture, or collectibles, there is one more condition: the charity must use the item in its exempt purpose. A museum that displays a painting uses it that way; a hospital that sells it to raise money does not. When the use is unrelated, the deduction drops to basis.\n\nThe rules for gifts to public charities:\n\n| Property | Deduction | AGI limit |\n|---|---|---|\n| Long-term capital gain property | FMV | 30% |\n| Tangible personal property the charity does not use in its exempt purpose | Basis (or FMV if lower) | 50% |\n\nStock carries no use test: long-term stock is deductible at FMV whatever the charity does with it.\n\nFor Taylor, the painting counts at its $20,000 basis and the stock at its $15,000 FMV, $35,000 in all. The 0.5% floor, 0.5% × $200,000 = $1,000, leaves $34,000. Given to a museum that would display it, the painting would have been deductible based on its $50,000 value, subject to the 30% of AGI limit for capital gain property. See [Charitable Contributions of Noncash Property](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property).",
+      "followups": [
+        "Does land face the same use test as a painting?",
+        "What if Taylor had owned the painting only 10 months?",
+        "How does the 0.5% floor apply to several gifts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00042.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the stock.** Held 3 years: long-term capital gain property, deductible at FMV, $15,000.\n2. **Classify the painting.** Held 6 years, but it is tangible personal property and the hospital plans to sell it, an unrelated use. Deductible at basis: $20,000.\n3. **Total.** $20,000 + $15,000 = $35,000.\n4. **Check the AGI limits.** 30% × $200,000 = $60,000 for the stock and 50% × $200,000 = $100,000 for the painting; neither binds.\n5. **Apply the 0.5% floor.** 0.5% × $200,000 = $1,000, and $35,000 - $1,000 = $34,000.\n\nAnswer: $34,000.\n\nWhen a question says what the charity will do with an item, it is testing the related-use rule. Selling the item is an unrelated use.",
+      "followups": [
+        "How much could Taylor deduct if a museum took the painting?",
+        "Does the related-use rule apply to gifts of stock?",
+        "What if Taylor's AGI were $300,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00042.mcq-explain-choices": 1,
+    "MCQ-TCP-00042.mcq-concept": 1,
+    "MCQ-TCP-00042.mcq-steps": 1
+  }
+}

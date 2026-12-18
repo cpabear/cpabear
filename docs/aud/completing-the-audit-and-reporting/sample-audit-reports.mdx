@@ -1,0 +1,977 @@
+---
+uid: aud-sample-audit-reports
+---
+
+import Tabs from "@theme/Tabs";
+import TabItem from "@theme/TabItem";
+import AuditReport, { ReportHeading, Changed } from "@site/src/components/AuditReport";
+import NonissuerManagement from "./_sample-audit-reports/_nonissuer-management-responsibilities.mdx";
+import NonissuerAuditor from "./_sample-audit-reports/_nonissuer-auditor-responsibilities.mdx";
+import IssuerBasis from "./_sample-audit-reports/_issuer-basis-for-opinion.mdx";
+import IssuerCams from "./_sample-audit-reports/_issuer-critical-audit-matters.mdx";
+
+# Sample Audit Reports
+
+The [previous chapter](./audit-reports-unmodified-and-modified-opinions.md) took the auditor's report apart one section at a time. This chapter puts it back together. It shows complete sample reports for each kind of opinion: an unmodified opinion, a qualified opinion caused by a misstatement, a qualified opinion caused by a scope limitation, an adverse opinion, and a disclaimer of opinion. Reading them side by side is the fastest way to learn which words change and which stay the same, and that is exactly what report questions on the exam test.
+
+Every sample is for the same company. **Bear Co.**, a manufacturer of outdoor gear, is audited by the fictional firm **Honeycomb & Hollow LLP** for the years ended December 31, 20X2 and 20X1. Only the facts change from one report to the next, so every difference you see is one that the opinion requires.
+
+:::tip[How to read the samples]
+
+Each report opens in its **nonissuer** version, written under the AICPA's AU-C 700 and AU-C 705. Switch the tab above any report to **Issuer (PCAOB)** to see the version written under AS 3101 and AS 3105. Your choice applies to every report on the page.
+
+In the modified reports, highlighting marks the wording that differs from the unmodified report. Select **Highlight changes** to turn it off and read the report the way a user would see it.
+
+:::
+
+The samples share a few simplifying assumptions. The financial statements follow U.S. GAAP, nothing raises substantial doubt about going concern, and the statements are not part of an annual report, so there is no other information to report on. In the nonissuer reports, the auditor has not been engaged to communicate key audit matters and has no other legal or regulatory reporting duties, so the subtitle "Report on the Audit of the Financial Statements" is not needed. In the issuer reports, Bear Co. is a smaller reporting company that is not required to have an audit of its internal control over financial reporting. The wording follows the illustrations in the standards, adapted to Bear Co.'s facts.
+
+---
+
+## Unmodified Opinion {/* #unmodified-opinion */}
+
+Bear Co.'s auditor obtained sufficient appropriate evidence and found no uncorrected misstatements that are material, individually or in the aggregate. The financial statements are fairly presented, so the auditor issues the standard report, which the AICPA calls **unmodified** and the PCAOB calls **unqualified**.
+
+<Tabs groupId="standards" queryString>
+<TabItem value="nonissuer" label="Nonissuer (AICPA)" default>
+
+<AuditReport
+  standard="aicpa"
+  addressee="To the Board of Directors and Shareholders of Bear Co."
+  date="March 6, 20X3"
+  source="Adapted from AU-C 700, Illustration 1"
+>
+
+<ReportHeading>Opinion</ReportHeading>
+
+We have audited the financial statements of Bear Co., which comprise the balance sheets as of December 31, 20X2 and 20X1, and the related statements of income, changes in stockholders' equity, and cash flows for the years then ended, and the related notes to the financial statements.
+
+In our opinion, the accompanying financial statements present fairly, in all material respects, the financial position of Bear Co. as of December 31, 20X2 and 20X1, and the results of its operations and its cash flows for the years then ended in accordance with accounting principles generally accepted in the United States of America.
+
+<ReportHeading>Basis for Opinion</ReportHeading>
+
+We conducted our audits in accordance with auditing standards generally accepted in the United States of America (GAAS). Our responsibilities under those standards are further described in the Auditor's Responsibilities for the Audit of the Financial Statements section of our report. We are required to be independent of Bear Co. and to meet our other ethical responsibilities, in accordance with the relevant ethical requirements relating to our audits. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our audit opinion.
+
+<NonissuerManagement />
+
+<NonissuerAuditor />
+
+</AuditReport>
+
+</TabItem>
+<TabItem value="issuer" label="Issuer (PCAOB)">
+
+<AuditReport
+  standard="pcaob"
+  addressee="To the Shareholders and the Board of Directors of Bear Co."
+  date="March 6, 20X3"
+  tenureSince="20X0"
+  source="Adapted from AS 3101, Appendix B"
+>
+
+<ReportHeading>Opinion on the Financial Statements</ReportHeading>
+
+We have audited the accompanying balance sheets of Bear Co. (the "Company") as of December 31, 20X2 and 20X1, the related statements of income, stockholders' equity, and cash flows for each of the years then ended, and the related notes (collectively referred to as the "financial statements"). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 20X2 and 20X1, and the results of its operations and its cash flows for the years then ended in conformity with accounting principles generally accepted in the United States of America.
+
+<IssuerBasis />
+
+<IssuerCams />
+
+</AuditReport>
+
+</TabItem>
+</Tabs>
+
+The nonissuer report puts the **Opinion** first, followed by **Basis for Opinion**. The two responsibility sections do most of the explaining. Management is responsible for the financial statements, for the internal control over their preparation, and for evaluating going concern. The auditor is responsible for obtaining reasonable assurance, and the bullets list what that involves. The report is signed in the name of the firm, not an individual partner, and gives the city and state where the auditor practices and the report date.
+
+The issuer report is more compact. Management's and the auditor's responsibilities take two sentences at the top of **Basis for Opinion**, which also states that the firm is **registered with the PCAOB**. Three elements appear only in the issuer report: the **critical audit matters** section, the statement of **auditor tenure** below the signature, and, because Bear Co. does not have an integrated audit, the statement that the auditor was not engaged to audit internal control over financial reporting. A larger public company's report would instead refer to the auditor's report on internal control (see [Reporting on Internal Control](./reporting-on-internal-control.md)).
+
+<MultipleChoice id="MCQ-AUD-00908">
+
+Honeycomb & Hollow LLP issues unmodified reports on the Year 2 financial statements of two clients: Bear Co., an issuer that is a smaller reporting company, and Polar Inc., a nonissuer. Which of the following would appear in the report on Bear's statements but not in the report on Polar's?
+
+- A statement that the auditor is required to be independent of the company
+  > Both reports state the independence requirement: the nonissuer report refers to the relevant ethical requirements, and the issuer report to the SEC's and the PCAOB's rules.
+- A description of management's responsibility for the financial statements
+  > Both reports describe it. The nonissuer report gives it a full section, and the issuer report states it in a sentence at the start of Basis for Opinion.
+- [o] A statement of the year the firm began serving as the company's auditor
+  > The statement of auditor tenure is required by AS 3101 and appears below the signature in the issuer report only. AU-C 700 has no such requirement.
+- The firm's name as the signature, rather than an individual partner's
+  > Both standards require the report to be signed in the name of the firm, followed by the city and state and the report date.
+
+The issuer and nonissuer reports share their basic elements: an opinion section, a basis section, statements about management's and the auditor's responsibilities, the independence requirement, and a signature in the firm's name with the city, state, and date. Elements that appear only in the issuer report include the statement that the firm is registered with the PCAOB, the critical audit matters section (for most issuers), and the statement of auditor tenure. The nonissuer report, in turn, gives management's and the auditor's responsibilities their own sections, including their responsibilities for going concern.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00909">
+
+Bear Co. is an issuer and a smaller reporting company that is not required to have an audit of its internal control over financial reporting, and Honeycomb & Hollow LLP was not engaged to perform one. The firm expresses an unqualified opinion on Bear's Year 2 financial statements. What does the report say about Bear's internal control over financial reporting?
+
+- [o] That no audit of it was required or performed
+  > The Basis for Opinion section states that the company is not required to have, nor was the firm engaged to perform, an audit of internal control over financial reporting, and that the firm expresses no opinion on it.
+- That the firm's separate report expresses an opinion on it
+  > A reference to the auditor's report on internal control appears in the report of a larger public company that has an integrated audit. Bear does not.
+- That internal control was effective, based on the audit of the statements
+  > An audit of the financial statements requires an understanding of internal control, but not for the purpose of expressing an opinion on its effectiveness, and the report says so.
+- Nothing, because the report covers only the financial statements
+  > When there is no integrated audit, the issuer report's Basis for Opinion section still includes a paragraph saying that the firm was not engaged to audit internal control and expresses no opinion on it.
+
+Three elements appear only in the issuer report: the critical audit matters section, the statement of auditor tenure, and, when the company does not have an integrated audit, the statement that it is not required to have, nor was the auditor engaged to perform, an audit of internal control over financial reporting. The same paragraph says that the audit included obtaining an understanding of internal control but not for the purpose of expressing an opinion on its effectiveness. A larger public company's report would instead refer to the auditor's report on internal control.
+
+</MultipleChoice>
+
+---
+
+## Qualified Opinion: Material Misstatement {/* #qualified-opinion-material-misstatement */}
+
+Bear Co. measures its inventories using the first-in, first-out method and has stated them at cost, even though the net realizable value of several product lines has fallen below cost. GAAP requires those inventories to be written down to net realizable value. Management declines to record the write-downs, which total \$600,000 at December 31, 20X2 and \$400,000 at December 31, 20X1. No write-down was needed a year earlier, and Bear Co. has 1,000,000 shares of common stock outstanding.
+
+The report quantifies the effects. At a 25% tax rate, cost of sales would increase by \$200,000 in 20X2 (\$600,000 - \$400,000) and by \$400,000 in 20X1, net income would fall by 75% of those amounts (\$150,000 and \$300,000, or \$0.15 and \$0.30 per share), and stockholders' equity would fall by the cumulative after-tax write-down (\$450,000 and \$300,000). The misstatement is material, but it is confined to inventories, cost of sales, and the related tax and equity amounts, so it is not pervasive. The auditor issues a qualified opinion.
+
+<Tabs groupId="standards" queryString>
+<TabItem value="nonissuer" label="Nonissuer (AICPA)" default>
+
+<AuditReport
+  standard="aicpa"
+  addressee="To the Board of Directors and Shareholders of Bear Co."
+  date="March 6, 20X3"
+  source="Adapted from AU-C 705, Illustration 1"
+  highlightable
+>
+
+<ReportHeading><Changed>Qualified Opinion</Changed></ReportHeading>
+
+We have audited the financial statements of Bear Co., which comprise the balance sheets as of December 31, 20X2 and 20X1, and the related statements of income, changes in stockholders' equity, and cash flows for the years then ended, and the related notes to the financial statements.
+
+In our opinion, <Changed>except for the effects of the matter described in the Basis for Qualified Opinion section of our report,</Changed> the accompanying financial statements present fairly, in all material respects, the financial position of Bear Co. as of December 31, 20X2 and 20X1, and the results of its operations and its cash flows for the years then ended in accordance with accounting principles generally accepted in the United States of America.
+
+<ReportHeading><Changed>Basis for Qualified Opinion</Changed></ReportHeading>
+
+<Changed block>
+
+Bear Co. has stated inventories at cost in the accompanying balance sheets. Accounting principles generally accepted in the United States of America require inventories measured using the first-in, first-out method to be stated at the lower of cost and net realizable value. If Bear Co. had stated inventories at the lower of cost and net realizable value, write-downs of \$600,000 and \$400,000 would have been required as of December 31, 20X2 and 20X1, respectively. Accordingly, cost of sales would have been increased by \$200,000 and \$400,000, and net income, income taxes, and stockholders' equity would have been reduced by \$150,000, \$50,000, and \$450,000, and by \$300,000, \$100,000, and \$300,000, as of and for the years ended December 31, 20X2 and 20X1, respectively.
+
+</Changed>
+
+We conducted our audits in accordance with auditing standards generally accepted in the United States of America (GAAS). Our responsibilities under those standards are further described in the Auditor's Responsibilities for the Audit of the Financial Statements section of our report. We are required to be independent of Bear Co. and to meet our other ethical responsibilities, in accordance with the relevant ethical requirements relating to our audits. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our <Changed>qualified</Changed> audit opinion.
+
+<NonissuerManagement />
+
+<NonissuerAuditor />
+
+</AuditReport>
+
+</TabItem>
+<TabItem value="issuer" label="Issuer (PCAOB)">
+
+<AuditReport
+  standard="pcaob"
+  addressee="To the Shareholders and the Board of Directors of Bear Co."
+  date="March 6, 20X3"
+  tenureSince="20X0"
+  source="Adapted from AS 3105.22"
+  highlightable
+>
+
+<ReportHeading>Opinion on the Financial Statements</ReportHeading>
+
+We have audited the accompanying balance sheets of Bear Co. (the "Company") as of December 31, 20X2 and 20X1, the related statements of income, stockholders' equity, and cash flows for each of the years then ended, and the related notes (collectively referred to as the "financial statements"). In our opinion, <Changed>except for the effects of not stating inventories at the lower of cost and net realizable value, as discussed in the following paragraph,</Changed> the financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 20X2 and 20X1, and the results of its operations and its cash flows for the years then ended in conformity with accounting principles generally accepted in the United States of America.
+
+<Changed block>
+
+The Company has stated inventories at cost in the accompanying balance sheets. Accounting principles generally accepted in the United States of America require inventories measured using the first-in, first-out method to be stated at the lower of cost and net realizable value. If inventories were stated at the lower of cost and net realizable value, inventories would be decreased by \$600,000 and \$400,000, and retained earnings by \$450,000 and \$300,000, net of income taxes, as of December 31, 20X2 and 20X1, respectively. Additionally, net income would be decreased by \$150,000 and \$300,000, and earnings per share would be decreased by \$0.15 and \$0.30, respectively, for the years then ended.
+
+</Changed>
+
+<IssuerBasis />
+
+<IssuerCams />
+
+</AuditReport>
+
+</TabItem>
+</Tabs>
+
+In the nonissuer report, the first section is renamed **Qualified Opinion**, and the opinion says the statements are fairly presented **except for the effects of** the matter. The reason gets its own section, **Basis for Qualified Opinion**, which describes the departure from GAAP and quantifies its effects. The usual GAAS paragraph follows, now ending with "our qualified audit opinion." The responsibility sections do not change.
+
+The issuer report keeps the standard section titles. AS 3105 places the explanation in a separate paragraph immediately after the opinion paragraph, and the opinion refers to it ("as discussed in the following paragraph"). The Basis for Opinion and critical audit matters sections are the same as in the unqualified report, because a qualified issuer report must include the same basic elements, critical audit matters included.
+
+<MultipleChoice id="MCQ-AUD-00910">
+
+Suppose Bear Co. were an issuer and its auditor expressed a qualified opinion because Bear stated its inventories at cost when their net realizable value was lower. Under PCAOB standards, where in the report does the auditor explain the departure from GAAP?
+
+- [o] In a paragraph immediately after the opinion paragraph
+  > AS 3105 puts the reasons for a qualified opinion in a separate paragraph right after the opinion paragraph, and the opinion refers to it ("as discussed in the following paragraph").
+- In a section titled Basis for Qualified Opinion
+  > That is the nonissuer format under AU-C 705. The issuer report keeps its standard section titles, including Basis for Opinion.
+- In the critical audit matters section of the report
+  > Reporting a matter as a CAM is not a substitute for a modified opinion. The reason for a qualification is explained next to the opinion itself.
+- In an emphasis paragraph after the Basis for Opinion section
+  > An emphasis paragraph draws attention to a matter that is appropriately presented. A departure from GAAP calls for a modified opinion with its reasons explained, not an emphasis paragraph.
+
+Both standard setters require the report to explain a qualification, but they put the explanation in different places. A nonissuer report renames its first section Qualified Opinion and adds a Basis for Qualified Opinion section that describes and quantifies the departure. An issuer report keeps the heading Opinion on the Financial Statements, adds "except for the effects of..." to the opinion sentence, and explains the departure in a separate paragraph immediately after the opinion paragraph. The Basis for Opinion and critical audit matters sections then follow as in an unqualified report.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00911">
+
+Bear Co., a nonissuer, states its inventories, measured using the first-in, first-out method, at cost even though their net realizable value is lower. Write-downs of \$800,000 at December 31, Year 2, and \$500,000 at December 31, Year 1, would be required; no write-down was needed a year earlier. Honeycomb & Hollow LLP expresses a qualified opinion on Bear's comparative Year 2 and Year 1 financial statements and quantifies the effects in the Basis for Qualified Opinion section. Bear's income tax rate is 25%, and it has 1,000,000 shares of common stock outstanding. By what amount should that section say Bear's Year 2 net income would have been reduced?
+
+- [o] \$225,000
+  > Year 2 cost of sales would rise only by the increase in the write-down, \$800,000 - \$500,000 = \$300,000, and net income would fall by that amount after tax: \$300,000 × 75% = \$225,000.
+- \$300,000
+  > This is the increase in Year 2 cost of sales before income taxes. Net income falls by only 75% of it, because income taxes would also fall by \$75,000.
+- \$375,000
+  > This is the Year 1 reduction in net income, \$500,000 × 75%. It belongs to the wrong period.
+- \$600,000
+  > This is the cumulative after-tax reduction in stockholders' equity at December 31, Year 2, \$800,000 × 75%. Part of it arose in Year 1.
+
+A qualified opinion for a departure from GAAP describes the departure and quantifies its effects for each period presented. The write-down needed at the end of Year 2 includes \$500,000 that was already needed at the end of Year 1, so only the \$300,000 increase affects Year 2 cost of sales. After the 25% tax effect, Year 2 net income would be \$225,000 lower, income taxes \$75,000 lower, and stockholders' equity \$600,000 lower at December 31, Year 2. For Year 1, net income would be \$375,000 lower. The number of shares does not affect the net income amount.
+
+</MultipleChoice>
+
+### Omitted Disclosures and Statements {/* #omitted-disclosures-and-statements */}
+
+Bear Co.'s departure is a set of wrong amounts. A departure from GAAP can also be something missing: a required disclosure, or a whole financial statement. A material omission leads to a qualified opinion, or to an adverse opinion if its effects are pervasive, and the report supplies what management left out when it reasonably can.
+
+Under PCAOB standards, the auditor provides the omitted information in the report if practicable, which means the information is reasonably obtainable from management's accounts and records and providing it does not require the auditor to assume the position of a preparer of financial information. AU-C 705 is similar for nonissuers: the Basis for Qualified Opinion section describes the nature of the omitted information and includes the information itself when that is practicable and the auditor has sufficient appropriate evidence about it. It is not practicable when management has not prepared the disclosures or when they would be unduly voluminous for the report.
+
+A missing statement of cash flows is the classic case of information the auditor does not supply. When an issuer presents its balance sheets and income statements but declines to present statements of cash flows, the auditor normally qualifies the opinion. The explanatory paragraph says that the company declined to present the statement and that GAAP requires it, and the opinion reads "except that the omission of a statement of cash flows results in an incomplete presentation." The auditor is not required to prepare the missing statement and include it in the report.
+
+**Example:** Suppose Bear Co. were an issuer and its notes left out the required disclosure of \$2,000,000 of purchases from a supplier owned by its chief executive. The amounts are in Bear Co.'s purchasing records, so the auditor would qualify the opinion and describe the purchases in the explanatory paragraph.
+
+<MultipleChoice id="MCQ-AUD-00912">
+
+Polar Inc., an issuer, omits from its notes the required maturities of its long-term debt for each of the five years after the balance sheet date, and management refuses to add them. The maturities are set out in Polar's loan agreements, which Honeycomb & Hollow LLP has examined. The omission is material but not pervasive, and the rest of the financial statements are fairly presented. What should the auditor's report include?
+
+- An unqualified opinion, with the maturities in an explanatory paragraph
+  > Supplying the missing information in the report does not cure the departure. A material omission from the statements still calls for a modified opinion.
+- A qualified opinion, with no maturities given in the report
+  > When the auditor modifies the opinion for an omitted disclosure, it provides the information in the report if practicable, and the maturities are reasonably obtainable from Polar's records.
+- [o] A qualified opinion, with the maturities in an explanatory paragraph
+  > The omission is a material but not pervasive departure from GAAP, so the opinion is qualified, and because the maturities are reasonably obtainable from the loan agreements, the report provides them.
+- An adverse opinion, with the maturities in an explanatory paragraph
+  > An adverse opinion fits a departure whose effects are pervasive. One omitted disclosure that is material but not pervasive calls for a qualified opinion.
+
+Omitting a required disclosure is a departure from GAAP. Under PCAOB standards, the auditor expresses a qualified or adverse opinion and provides the information in the report if practicable, meaning it is reasonably obtainable from management's accounts and records and providing it does not put the auditor in the position of a preparer of financial information. Polar's omission is material but not pervasive, so the opinion is qualified, and the debt maturities can be taken directly from the loan agreements, so the explanatory paragraph after the opinion states them.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00913">
+
+Polar Inc., an issuer, presents balance sheets and statements of income and stockholders' equity for Year 2 and Year 1, but management declines to present statements of cash flows. Polar's accounting records contain everything needed to prepare them, and the statements Polar does present are otherwise fairly presented. What should Honeycomb & Hollow LLP's report on these financial statements include?
+
+- [o] A qualified opinion, with no statement of cash flows added
+  > Omitting a required statement is a departure from GAAP, and the auditor normally qualifies the opinion. It does not prepare the missing statement for the report.
+- A qualified opinion, with a statement of cash flows the auditor prepares
+  > The auditor provides omitted information only when that does not make it a preparer of financial information. It is not required to prepare a basic financial statement, even when the records would allow it.
+- An unqualified opinion on the statements that Polar presents
+  > Statements that purport to present financial position and results of operations are incomplete without the statement of cash flows that GAAP requires. The omission is a departure.
+- A disclaimer of opinion, because the presentation is incomplete
+  > A disclaimer is for an inability to obtain evidence. Nothing kept the auditor from evidence; the problem is a missing statement, which is a departure from GAAP.
+
+When a company presents its financial position and results of operations but declines to present a statement of cash flows, the presentation is incomplete under GAAP, and the auditor will normally conclude that the opinion should be qualified. The explanatory paragraph says that Polar declined to present the statements and that GAAP requires them, and the opinion reads "except that the omission of a statement of cash flows results in an incomplete presentation." The auditor is not required to prepare the statements for the report, even though Polar's records would make that possible, because doing so would put it in the position of a preparer.
+
+</MultipleChoice>
+
+### Different Opinions for Different Years {/* #different-opinions-for-different-years */}
+
+The sample qualifies the opinion on both years because Bear Co.'s inventories needed write-downs at both year-ends. That is not automatic. A report on comparative financial statements expresses an opinion on each period presented, and the opinions need not be the same: both the AICPA and the PCAOB standards let the auditor express a qualified or adverse opinion, disclaim an opinion, or add an emphasis or explanatory paragraph for one or more statements or periods while expressing a different opinion on the rest.
+
+The test for each period is whether that period's statements are misstated. Suppose no write-down had been needed at December 31, 20X1, and \$600,000 was needed at December 31, 20X2. The 20X1 statements would then be correct, and only the 20X2 statements would be misstated: inventories and stockholders' equity at year-end, and cost of sales, income taxes, and net income for the year. The auditor would qualify the opinion on the 20X2 statements, express an unmodified opinion on the 20X1 statements, and describe and quantify the effects for 20X2 alone.
+
+<MultipleChoice id="MCQ-AUD-00914">
+
+Polar Inc., a nonissuer, presents comparative financial statements for Year 2 and Year 1, and Honeycomb & Hollow LLP audited both years. In Year 2, Polar launched a new product line with a two-year warranty and recorded no warranty liability, although GAAP requires one. Management refuses to record it. The Year 1 statements contain no misstatements, and the Year 2 misstatement is material but not pervasive. What opinions should the auditor express on the Year 2 and Year 1 financial statements, respectively?
+
+- Qualified; qualified
+  > The opinion covers each period separately. The Year 1 statements are not misstated, so qualifying them would misdescribe that year.
+- [o] Qualified; unmodified
+  > The missing warranty liability misstates only the Year 2 statements, and the misstatement is material but not pervasive, so the Year 2 opinion is qualified and the Year 1 opinion is unmodified.
+- Adverse; unmodified
+  > An adverse opinion requires a misstatement that is material and pervasive. This one is material but not pervasive.
+- Unmodified; qualified
+  > This attaches the qualification to the wrong year. The new product line and its warranty obligation exist only in Year 2.
+
+A report on comparative financial statements expresses an opinion on each period presented, and the auditor may modify the opinion on one period while expressing a different opinion on another. Polar's unrecorded warranty liability arises from Year 2 sales, so it misstates only the Year 2 statements: liabilities at December 31, Year 2, and expenses and net income for Year 2. Because the effect is material but not pervasive, the auditor qualifies the opinion on the Year 2 statements, expresses an unmodified opinion on the Year 1 statements, and quantifies the effects for Year 2 in the Basis for Qualified Opinion section.
+
+</MultipleChoice>
+
+---
+
+## Qualified Opinion: Scope Limitation {/* #qualified-opinion-scope-limitation */}
+
+Bear Co. owns 30% of **Fjord Bear AB**, a Swedish distributor, and accounts for the investment using the equity method. The investment is carried at \$3,000,000 at December 31, 20X2 and \$2,750,000 at December 31, 20X1, and Bear Co.'s share of Fjord Bear AB's net income is \$250,000 in 20X2 and \$200,000 in 20X1. Fjord Bear AB will not give the auditor access to its financial information, its management, or its auditors, and the auditor cannot satisfy itself about these amounts by other procedures.
+
+This time the auditor does not know whether anything is wrong, only that it cannot find out. The possible effects are material but limited to one asset and one line of the income statement, so the auditor qualifies the opinion instead of disclaiming one.
+
+<Tabs groupId="standards" queryString>
+<TabItem value="nonissuer" label="Nonissuer (AICPA)" default>
+
+<AuditReport
+  standard="aicpa"
+  addressee="To the Board of Directors and Shareholders of Bear Co."
+  date="March 6, 20X3"
+  source="Adapted from AU-C 705, Illustration 4"
+  highlightable
+>
+
+<ReportHeading><Changed>Qualified Opinion</Changed></ReportHeading>
+
+We have audited the financial statements of Bear Co., which comprise the balance sheets as of December 31, 20X2 and 20X1, and the related statements of income, changes in stockholders' equity, and cash flows for the years then ended, and the related notes to the financial statements.
+
+In our opinion, <Changed>except for the possible effects of the matter described in the Basis for Qualified Opinion section of our report,</Changed> the accompanying financial statements present fairly, in all material respects, the financial position of Bear Co. as of December 31, 20X2 and 20X1, and the results of its operations and its cash flows for the years then ended in accordance with accounting principles generally accepted in the United States of America.
+
+<ReportHeading><Changed>Basis for Qualified Opinion</Changed></ReportHeading>
+
+<Changed block>
+
+Bear Co.'s investment in Fjord Bear AB, a foreign affiliate accounted for under the equity method, is carried at \$3,000,000 and \$2,750,000 on the balance sheets as of December 31, 20X2 and 20X1, respectively, and Bear Co.'s share of Fjord Bear AB's net income of \$250,000 and \$200,000 is included in Bear Co.'s net income for the years then ended. We were unable to obtain sufficient appropriate audit evidence about the carrying amount of Bear Co.'s investment in Fjord Bear AB as of December 31, 20X2 and 20X1, and Bear Co.'s share of Fjord Bear AB's net income for the years then ended, because we were denied access to the financial information, management, and the auditors of Fjord Bear AB. Consequently, we were unable to determine whether any adjustments to these amounts were necessary.
+
+</Changed>
+
+We conducted our audits in accordance with auditing standards generally accepted in the United States of America (GAAS). Our responsibilities under those standards are further described in the Auditor's Responsibilities for the Audit of the Financial Statements section of our report. We are required to be independent of Bear Co. and to meet our other ethical responsibilities, in accordance with the relevant ethical requirements relating to our audits. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our <Changed>qualified</Changed> audit opinion.
+
+<NonissuerManagement />
+
+<NonissuerAuditor />
+
+</AuditReport>
+
+</TabItem>
+<TabItem value="issuer" label="Issuer (PCAOB)">
+
+<AuditReport
+  standard="pcaob"
+  addressee="To the Shareholders and the Board of Directors of Bear Co."
+  date="March 6, 20X3"
+  tenureSince="20X0"
+  source="Adapted from AS 3105.09"
+  highlightable
+>
+
+<ReportHeading>Opinion on the Financial Statements</ReportHeading>
+
+We have audited the accompanying balance sheets of Bear Co. (the "Company") as of December 31, 20X2 and 20X1, the related statements of income, stockholders' equity, and cash flows for each of the years then ended, and the related notes (collectively referred to as the "financial statements"). In our opinion, <Changed>except for the effects of the adjustments, if any, as might have been determined to be necessary had we been able to examine evidence regarding the foreign affiliate investment and earnings, as described below,</Changed> the financial statements present fairly, in all material respects, the financial position of the Company as of December 31, 20X2 and 20X1, and the results of its operations and its cash flows for the years then ended in conformity with accounting principles generally accepted in the United States of America.
+
+<Changed block>
+
+We were unable to obtain audited financial statements supporting the Company's investment in Fjord Bear AB, a foreign affiliate, stated at \$3,000,000 and \$2,750,000 at December 31, 20X2 and 20X1, respectively, or its equity in earnings of that affiliate of \$250,000 and \$200,000, which is included in net income for the years then ended as described in Note 6 to the financial statements; nor were we able to satisfy ourselves as to the carrying value of the investment in the foreign affiliate or the equity in its earnings by other auditing procedures.
+
+</Changed>
+
+<ReportHeading>Basis for Opinion</ReportHeading>
+
+These financial statements are the responsibility of the Company's management. Our responsibility is to express an opinion on the Company's financial statements based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) ("PCAOB") and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.
+
+<Changed>Except as discussed above,</Changed> we conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. The Company is not required to have, nor were we engaged to perform, an audit of its internal control over financial reporting. As part of our audits we are required to obtain an understanding of internal control over financial reporting but not for the purpose of expressing an opinion on the effectiveness of the Company's internal control over financial reporting. Accordingly, we express no such opinion.
+
+Our audits included performing procedures to assess the risks of material misstatement of the financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included examining, on a test basis, evidence regarding the amounts and disclosures in the financial statements. Our audits also included evaluating the accounting principles used and significant estimates made by management, as well as evaluating the overall presentation of the financial statements. We believe that our audits provide a reasonable basis for our opinion.
+
+<IssuerCams />
+
+</AuditReport>
+
+</TabItem>
+</Tabs>
+
+Compare the opinion with the misstatement case. Because the auditor does not know whether the amounts are wrong, the nonissuer opinion refers to the **possible effects** of the matter, and the basis paragraph ends by saying the auditor was "unable to determine whether any adjustments to these amounts were necessary." The qualification always attaches to the possible effects on the financial statements, never to the limitation itself, so wording such as "except for the above-mentioned limitation on the scope of our audit" is not acceptable. Notice that the nonissuer report still states, without qualification, that the audit was conducted in accordance with GAAS.
+
+The issuer version says the same thing in longer words ("except for the effects of the adjustments, if any, as might have been determined to be necessary") and refers to the limitation in two places, as AS 3105.08 requires: the opinion paragraph and the Basis for Opinion section, where the scope paragraph now begins "**Except as discussed above**, we conducted our audits in accordance with the standards of the PCAOB."
+
+<MultipleChoice id="MCQ-AUD-00915">
+
+Bear Co., a nonissuer, stores part of its inventory at a remote warehouse. A fire there destroyed the count sheets for that location, and the auditor cannot verify the year-end quantities by other means. The possible effects are material but not pervasive, and the auditor's other procedures found no misstatements. Which phrase should appear in the opinion paragraph of the auditor's report?
+
+- "except for the effects of the matter described"
+  > This wording is for a qualified opinion caused by a misstatement, where the auditor knows the statements are wrong and can describe the effects.
+- [o] "except for the possible effects of the matter described"
+  > The auditor does not know whether the inventory is misstated, only that it could not find out, so the qualification refers to the possible effects of the matter.
+- "except for the limitation on the scope of our audit described"
+  > The qualification attaches to the possible effects on the financial statements, never to the limitation itself, so wording that qualifies the opinion for the scope limitation is not acceptable.
+- "we do not express an opinion on the inventory described"
+  > The standards do not provide for disclaiming on a single account while giving an opinion on the rest. A limitation whose possible effects are material but not pervasive calls for a qualified opinion on the statements as a whole.
+
+A scope limitation whose possible effects are material but not pervasive leads to a qualified opinion, and in a nonissuer report the opinion reads "except for the possible effects of the matter described in the Basis for Qualified Opinion section of our report." The basis section describes the matter and ends by saying the auditor was unable to determine whether any adjustments were necessary. The word "possible" is the signal of an evidence problem; without it, the phrase describes a known misstatement. The issuer version says the same thing at greater length: "except for the effects of the adjustments, if any, as might have been determined to be necessary."
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00916">
+
+Honeycomb & Hollow LLP expresses a qualified opinion on the financial statements of Bear Co., a nonissuer, because it was denied access to the information it needed about Bear's equity-method investment in a foreign affiliate. The possible effects are material but not pervasive. In the nonissuer report, how does the Basis for Qualified Opinion section describe the firm's compliance with GAAS?
+
+- It begins "Except as discussed above," to show the audit was incomplete
+  > That wording belongs to the issuer report, where AS 3105 requires the scope limitation to be referred to in the Basis for Opinion section as well as the opinion.
+- It states that the audit was not conducted in accordance with GAAS
+  > The firm did conduct the audit under GAAS. Being unable to obtain evidence about one investment does not mean the standards were not followed.
+- It leaves out any statement about GAAS, as a disclaimer of opinion does
+  > Only a disclaimer drops the usual GAAS paragraph from the basis section. A qualified report keeps it, with the opinion still supported by the evidence obtained.
+- [o] It says, without qualification, that the audit followed GAAS
+  > The nonissuer report still states, without qualification, that the audits were conducted in accordance with GAAS, and that the evidence obtained supports the qualified opinion.
+
+In a nonissuer report qualified for a scope limitation, the qualification attaches to the possible effects of the matter on the financial statements, not to the audit. The Basis for Qualified Opinion section describes the matter, says the auditor was unable to determine whether adjustments were necessary, and then states, without qualification, that the audits were conducted in accordance with GAAS and that the evidence obtained is sufficient and appropriate to provide a basis for the qualified opinion. The issuer version instead begins its scope paragraph "Except as discussed above."
+
+</MultipleChoice>
+
+### Restrictions Imposed by the Client {/* #restrictions-imposed-by-the-client */}
+
+Fjord Bear AB's refusal is a limitation that Bear Co.'s management did not choose. A restriction imposed by the client itself, such as management forbidding the auditor to confirm receivables or to see a subsidiary's records, is treated more severely. A client that limits the audit raises questions about what it does not want the auditor to see, so the limitation may also affect the auditor's assessment of fraud risks and its decision whether to continue the engagement.
+
+For issuers, AS 3105 is direct: when restrictions that significantly limit the scope of the audit are imposed by the client, the auditor generally should disclaim an opinion. For nonissuers, AU-C 705 sets out steps instead. The auditor asks management to remove the limitation, tells those charged with governance if management refuses, and tries alternative procedures. If those fail, the result follows the possible effects: a qualified opinion if they are material but not pervasive, and, if they are pervasive, a disclaimer of opinion or withdrawal from the engagement, where withdrawal is practicable and law or regulation allows it. AU-C 705 leaves that choice to the auditor; an auditor that has substantially completed the audit, for example, may finish what it can and disclaim.
+
+Either way, the limitation is described in the auditor's report. AS 3105 adds that it is not appropriate to explain the scope of the audit in a note to the financial statements, because describing the scope of the audit is the auditor's responsibility, not the client's.
+
+**Example:** Suppose Bear Co.'s own management, rather than Fjord Bear AB, had barred Honeycomb & Hollow LLP from the records supporting the \$3,000,000 investment. If Bear Co. were an issuer, the auditor would generally disclaim an opinion. As a nonissuer, once management refused to lift the restriction and the board had been told, Bear Co. would receive the qualified opinion shown above, because the possible effects are material but not pervasive.
+
+<MultipleChoice id="MCQ-AUD-00917">
+
+Polar Inc., an issuer, reports \$4,000,000 of accounts receivable, about 12% of its total assets. Its chief financial officer forbids Honeycomb & Hollow LLP to send confirmation requests to customers, and the auditor cannot satisfy itself about the balances by other procedures. The rest of the audit found no misstatements. Under PCAOB standards, what should the auditor generally do?
+
+- Express a qualified opinion for the possible effects on receivables
+  > A qualified opinion can fit a limitation caused by circumstances, or a nonissuer's limitation whose possible effects are not pervasive. When an issuer's client imposes a significant restriction, AS 3105 generally calls for a disclaimer.
+- Express an adverse opinion, because management obstructed the audit
+  > An adverse opinion says the statements are misstated. The auditor does not know whether receivables are misstated, only that it was prevented from finding out.
+- Express an unqualified opinion and describe the restriction in a note
+  > Without evidence about a material balance, an unqualified opinion is not supportable, and the scope of the audit is described in the auditor's report, never in a note.
+- [o] Disclaim an opinion on the financial statements
+  > When restrictions that significantly limit the scope of the audit are imposed by the client, AS 3105 says the auditor generally should disclaim an opinion.
+
+Restrictions imposed by the client are treated more severely than limitations caused by circumstances, because the client chose to keep the auditor from evidence. AS 3105 says that when such restrictions significantly limit the scope of the audit, the auditor generally should disclaim an opinion. Polar's chief financial officer has blocked confirmation of a material balance, and no other procedures can substitute, so the auditor generally disclaims and describes the restriction in the report. The 12% share of total assets and the clean results elsewhere would matter for a nonissuer, whose auditor would judge whether the possible effects are pervasive: if not, it would qualify the opinion; if so, it would disclaim an opinion or, where practicable, withdraw. They do not change the general rule for issuers.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00918">
+
+After accepting the audit of Bear Co., a nonissuer, Honeycomb & Hollow LLP learns that Bear's chief financial officer will not let it observe the year-end count at one of Bear's three warehouses, which holds \$2,000,000 of inventory. No other warehouse is restricted, and the auditor believes the limitation is likely to lead to a qualified opinion. What should the auditor do first?
+
+- [o] Ask management to remove the limitation
+  > When management imposes a limitation after the auditor accepts the engagement, AU-C 705 starts with a request that management remove it.
+- Tell the board of directors about the limitation
+  > Those charged with governance are told if management refuses to remove the limitation. That step comes after the request to management.
+- Qualify the opinion for the possible effects
+  > A qualified opinion may be the end result if the limitation stays and alternative procedures fail, but the auditor first asks management to remove it.
+- Disclaim an opinion, because management imposed it
+  > The general rule to disclaim for client-imposed restrictions is a PCAOB rule for issuers. For a nonissuer, the opinion follows the steps and then depends on whether the possible effects are pervasive.
+
+When management imposes a limitation after the engagement is accepted and the auditor considers it likely to lead to a qualified opinion or a disclaimer, AU-C 705 requires the auditor to request that management remove it. If management refuses, the auditor communicates the matter to those charged with governance and determines whether alternative procedures can provide sufficient appropriate evidence. Only if they cannot does the auditor modify the opinion: a qualified opinion when the possible effects are material but not pervasive, as one warehouse's inventory is likely to be, and withdrawal or a disclaimer when they are pervasive.
+
+</MultipleChoice>
+
+---
+
+## Adverse Opinion {/* #adverse-opinion */}
+
+Bear Co. has controlled **Cub Credit Corp.**, a wholly owned subsidiary that finances customer purchases, since 20X0. Management does not consolidate it, reasoning that a finance business is not comparable to a manufacturer, and carries the investment at cost. GAAP has no such exception: a controlled subsidiary must be consolidated. Consolidating Cub Credit Corp. would change many elements of the financial statements, including receivables, debt, revenue, interest expense, and cash flows, so the misstatement is material and pervasive. The auditor issues an adverse opinion. Management has not determined the effects, and the report says so.
+
+<Tabs groupId="standards" queryString>
+<TabItem value="nonissuer" label="Nonissuer (AICPA)" default>
+
+<AuditReport
+  standard="aicpa"
+  addressee="To the Board of Directors and Shareholders of Bear Co."
+  date="March 6, 20X3"
+  source="Adapted from AU-C 705, Illustration 3"
+  highlightable
+>
+
+<ReportHeading><Changed>Adverse Opinion</Changed></ReportHeading>
+
+We have audited the financial statements of Bear Co., which comprise the balance sheets as of December 31, 20X2 and 20X1, and the related statements of income, changes in stockholders' equity, and cash flows for the years then ended, and the related notes to the financial statements.
+
+In our opinion, <Changed>because of the significance of the matter discussed in the Basis for Adverse Opinion section of our report,</Changed> the accompanying financial statements <Changed>do not present fairly</Changed> the financial position of Bear Co. as of December 31, 20X2 and 20X1, <Changed>or the results of its operations or its cash flows</Changed> for the years then ended in accordance with accounting principles generally accepted in the United States of America.
+
+<ReportHeading><Changed>Basis for Adverse Opinion</Changed></ReportHeading>
+
+<Changed block>
+
+As described in Note 3, Bear Co. has not consolidated the financial statements of Cub Credit Corp., a wholly owned subsidiary that it has controlled since 20X0, because management believes that the subsidiary's customer financing business is not comparable to Bear Co.'s manufacturing operations. This investment is therefore accounted for on a cost basis by Bear Co. Under accounting principles generally accepted in the United States of America, the subsidiary should have been consolidated because it is controlled by Bear Co. Had Cub Credit Corp. been consolidated, many elements in the accompanying financial statements would have been materially affected. The effects on the financial statements of the failure to consolidate have not been determined.
+
+</Changed>
+
+We conducted our audits in accordance with auditing standards generally accepted in the United States of America (GAAS). Our responsibilities under those standards are further described in the Auditor's Responsibilities for the Audit of the Financial Statements section of our report. We are required to be independent of Bear Co. and to meet our other ethical responsibilities, in accordance with the relevant ethical requirements relating to our audits. We believe that the audit evidence we have obtained is sufficient and appropriate to provide a basis for our <Changed>adverse</Changed> audit opinion.
+
+<NonissuerManagement />
+
+<NonissuerAuditor />
+
+</AuditReport>
+
+</TabItem>
+<TabItem value="issuer" label="Issuer (PCAOB)">
+
+<AuditReport
+  standard="pcaob"
+  addressee="To the Shareholders and the Board of Directors of Bear Co."
+  date="March 6, 20X3"
+  tenureSince="20X0"
+  source="Adapted from AS 3105.43"
+  highlightable
+>
+
+<ReportHeading>Opinion on the Financial Statements</ReportHeading>
+
+We have audited the accompanying balance sheets of Bear Co. (the "Company") as of December 31, 20X2 and 20X1, the related statements of income, stockholders' equity, and cash flows for each of the years then ended, and the related notes (collectively referred to as the "financial statements"). In our opinion, <Changed>because of the effects of the matter discussed in the following paragraph,</Changed> the financial statements <Changed>do not present fairly</Changed>, in conformity with accounting principles generally accepted in the United States of America, the financial position of the Company as of December 31, 20X2 and 20X1, <Changed>or the results of its operations or its cash flows</Changed> for the years then ended.
+
+<Changed block>
+
+As discussed in Note 3 to the financial statements, the Company has not consolidated the financial statements of Cub Credit Corp., a wholly owned subsidiary that it has controlled since 20X0, and instead carries its investment in the subsidiary at cost. Accounting principles generally accepted in the United States of America require that a subsidiary controlled by the Company be consolidated. Had Cub Credit Corp. been consolidated, many elements in the accompanying financial statements would have been materially affected. The effects on the financial statements of the failure to consolidate have not been determined.
+
+</Changed>
+
+<IssuerBasis />
+
+</AuditReport>
+
+</TabItem>
+</Tabs>
+
+An adverse opinion states that the financial statements **do not present fairly**. Read the opinion sentence closely. The phrase "in all material respects" disappears, and "and the results of its operations and its cash flows" becomes "**or** the results of its operations **or** its cash flows," because the auditor is saying that none of them is fairly presented. Notice also what stays the same. The auditor completed the audit, so the report still says "We have audited" and still says the evidence obtained is sufficient and appropriate (nonissuer) or provides a reasonable basis (issuer).
+
+Reporting on significant matters drops out. AU-C 705 prohibits key audit matters in a nonissuer report that expresses an adverse opinion, unless law or regulation requires them, and under AS 3105.40 the critical audit matter requirements do not apply when the auditor expresses an adverse opinion. That is why the issuer version has no critical audit matters section.
+
+<MultipleChoice id="MCQ-AUD-00919">
+
+Bear Co., a nonissuer, has controlled Cub Credit Corp. for several years but carries its investment at cost instead of consolidating it. Honeycomb & Hollow LLP has obtained sufficient appropriate evidence that Bear controls Cub Credit and concludes that consolidation would materially affect many elements of the financial statements, including receivables, debt, revenue, and cash flows. Management has not determined the amounts of these effects. What opinion should the auditor express?
+
+- A qualified opinion, because the misstatement involves a single investment
+  > The departure starts with one investment, but consolidating Cub Credit would change many elements of the statements. Effects that are material and pervasive call for more than a qualification.
+- [o] An adverse opinion, because the misstatement is material and pervasive
+  > Failing to consolidate a controlled subsidiary is a departure from GAAP whose effects reach many elements of the statements, so the statements as a whole do not present fairly.
+- A disclaimer of opinion, because the effects have not been determined
+  > A disclaimer is for an inability to obtain evidence. The auditor knows the statements are misstated; the report simply states that the effects have not been determined.
+- An unmodified opinion with an emphasis-of-matter paragraph on Cub Credit
+  > An emphasis-of-matter paragraph points to a matter that is properly presented. Failing to consolidate a controlled subsidiary is a departure from GAAP.
+
+The type of modification depends on two questions: is the problem a misstatement or a lack of evidence, and are its effects pervasive? Here the auditor has the evidence it needs and knows that GAAP requires consolidation, so the problem is a misstatement. Because consolidation would affect many elements of the statements, the misstatement is pervasive, and the auditor expresses an adverse opinion. When management has not determined the effects, the Basis for Adverse Opinion section says so; that is not a reason to disclaim.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00920">
+
+Honeycomb & Hollow LLP expresses an adverse opinion on the financial statements of Bear Co., a nonissuer, because Bear did not consolidate a subsidiary it controls. Bear had engaged the firm to communicate key audit matters, and no law or regulation requires them. Which of the following does the auditor's report include?
+
+- A Key Audit Matters section, as the engagement terms called for
+  > AU-C 705 prohibits key audit matters in a report that expresses an adverse opinion, unless law or regulation requires them, whatever the engagement terms say.
+- [o] A statement that the evidence obtained is sufficient and appropriate
+  > The auditor completed the audit, so the basis section still says the evidence obtained is sufficient and appropriate to provide a basis for the adverse opinion.
+- An opening sentence stating that the firm was engaged to audit the statements
+  > "We were engaged to audit" is the opening of a disclaimer. An adverse report keeps "We have audited," because the audit was completed.
+- The phrase "in all material respects" in the opinion sentence
+  > An adverse opinion drops that phrase and says the statements do not present fairly the financial position or the results of operations or cash flows.
+
+An adverse opinion is a conclusion based on a completed audit, so the report keeps "We have audited" and the statement that the evidence obtained is sufficient and appropriate, now supporting "our adverse audit opinion." The opinion sentence drops "in all material respects" and turns "and" into "or," because none of the financial position, results of operations, or cash flows is fairly presented. Key audit matters are not permitted with an adverse opinion unless law or regulation requires them.
+
+</MultipleChoice>
+
+---
+
+## Disclaimer of Opinion {/* #disclaimer-of-opinion */}
+
+Bear Co. did not take physical counts of its inventories at either year-end, and its perpetual records cannot be tested by other means. Inventories are stated at \$9,600,000 at December 31, 20X2 and \$8,800,000 at December 31, 20X1. In addition, a new accounts receivable system installed in September 20X2 produced numerous misstatements, which management was still correcting at the report date, and the auditor could not confirm or otherwise verify the \$7,400,000 receivable balance. The possible effects reach most of the balance sheet and, through cost of sales and revenue, most of the income statement. They are material and pervasive, so the auditor disclaims an opinion.
+
+<Tabs groupId="standards" queryString>
+<TabItem value="nonissuer" label="Nonissuer (AICPA)" default>
+
+<AuditReport
+  standard="aicpa"
+  addressee="To the Board of Directors and Shareholders of Bear Co."
+  date="March 6, 20X3"
+  source="Adapted from AU-C 705, Illustration 6"
+  highlightable
+>
+
+<ReportHeading><Changed>Disclaimer of Opinion</Changed></ReportHeading>
+
+We <Changed>were engaged to audit</Changed> the financial statements of Bear Co., which comprise the balance sheets as of December 31, 20X2 and 20X1, and the related statements of income, changes in stockholders' equity, and cash flows for the years then ended, and the related notes to the financial statements.
+
+<Changed block>
+
+We do not express an opinion on the accompanying financial statements of Bear Co. Because of the significance of the matters described in the Basis for Disclaimer of Opinion section of our report, we have not been able to obtain sufficient appropriate audit evidence to provide a basis for an audit opinion on these financial statements.
+
+</Changed>
+
+<ReportHeading><Changed>Basis for Disclaimer of Opinion</Changed></ReportHeading>
+
+<Changed block>
+
+Bear Co. did not take physical counts of its inventories at December 31, 20X2 or 20X1, which are stated in the balance sheets at \$9,600,000 and \$8,800,000, respectively. We were unable to satisfy ourselves by other auditing procedures concerning the inventory quantities held at those dates. In addition, the introduction of a new computerized accounts receivable system in September 20X2 resulted in numerous misstatements in accounts receivable. As of the date of our audit report, management was still in the process of rectifying the system deficiencies and correcting the misstatements. We were unable to confirm or verify by alternative means accounts receivable included in the balance sheet at a total amount of \$7,400,000 at December 31, 20X2. As a result of these matters, we were unable to determine whether any adjustments might have been found necessary in respect of recorded or unrecorded inventories and accounts receivable, and the elements making up the statements of income, changes in stockholders' equity, and cash flows.
+
+</Changed>
+
+<NonissuerManagement />
+
+<ReportHeading>Auditor's Responsibilities for the Audit of the Financial Statements</ReportHeading>
+
+<Changed block>
+
+Our responsibility is to conduct an audit of Bear Co.'s financial statements in accordance with auditing standards generally accepted in the United States of America and to issue an auditor's report. However, because of the matters described in the Basis for Disclaimer of Opinion section of our report, we were not able to obtain sufficient appropriate audit evidence to provide a basis for an audit opinion on these financial statements.
+
+We are required to be independent of Bear Co. and to meet our other ethical responsibilities, in accordance with the relevant ethical requirements relating to our audit.
+
+</Changed>
+
+</AuditReport>
+
+</TabItem>
+<TabItem value="issuer" label="Issuer (PCAOB)">
+
+<AuditReport
+  standard="pcaob"
+  addressee="To the Shareholders and the Board of Directors of Bear Co."
+  date="March 6, 20X3"
+  tenureSince="20X0"
+  source="Adapted from AS 3105.47"
+  highlightable
+>
+
+<ReportHeading><Changed>Disclaimer of Opinion on the Financial Statements</Changed></ReportHeading>
+
+We <Changed>were engaged to audit</Changed> the accompanying balance sheets of Bear Co. (the "Company") as of December 31, 20X2 and 20X1, the related statements of income, stockholders' equity, and cash flows for each of the years then ended, and the related notes (collectively referred to as the "financial statements"). <Changed>As described in the following paragraph, because the Company did not take physical inventories and we were not able to apply other auditing procedures to satisfy ourselves as to inventory quantities and accounts receivable, we were not able to obtain sufficient appropriate audit evidence to provide a basis for an audit opinion on the financial statements, and we do not express an opinion on these financial statements.</Changed>
+
+<Changed block>
+
+The Company did not make a count of its physical inventory in 20X2 or 20X1, stated in the accompanying financial statements at \$9,600,000 as of December 31, 20X2, and at \$8,800,000 as of December 31, 20X1. Further, the introduction of a new computerized accounts receivable system in September 20X2 resulted in numerous misstatements in accounts receivable, which are stated at \$7,400,000 as of December 31, 20X2, and management had not corrected the misstatements as of the date of this report. The Company's records do not permit the application of other auditing procedures to inventories or accounts receivable.
+
+</Changed>
+
+<ReportHeading><Changed>Basis for Disclaimer of Opinion</Changed></ReportHeading>
+
+These financial statements are the responsibility of the Company's management. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) ("PCAOB") and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.
+
+</AuditReport>
+
+</TabItem>
+</Tabs>
+
+A disclaimer changes the report the most, because the auditor has no basis for saying anything about the financial statements. The first sentence becomes "We **were engaged to audit**," and the opinion is replaced by a statement that the auditor **does not express an opinion**. Both versions drop the statement that the evidence obtained is sufficient and appropriate (or provides a reasonable basis). The nonissuer report may not include key audit matters, and the PCAOB's critical audit matter requirements do not apply to a disclaimer.
+
+The nonissuer report keeps the management section but cuts the auditor's responsibilities down to two paragraphs: what the auditor's responsibility is and why the auditor could not meet it, followed by the independence statement, which moves here because the usual GAAS paragraph is gone. The description of reasonable assurance, the bulleted procedures, and the paragraph about communicating with those charged with governance are all omitted. AU-C 705 also precludes an Other Information section in a report that disclaims an opinion.
+
+The issuer report follows AS 3105.46 and .47. The reasons appear in the first section, right after the disclaimer, and the **Basis for Disclaimer of Opinion** section keeps only management's responsibility and the firm's PCAOB registration and independence. The description of the audit procedures is deliberately left out, because describing the work performed could overshadow the disclaimer.
+
+:::warning[Common Trap]
+
+A disclaimer is for an **evidence** problem. If the auditor believes the financial statements are materially misstated, the answer is a qualified or adverse opinion, never a disclaimer. Saying "we cannot tell" when the auditor knows the statements are wrong would mislead users.
+
+:::
+
+<MultipleChoice id="MCQ-AUD-00921">
+
+Bear Co., a nonissuer, refuses to give its auditor access to the accounting records of its two largest subsidiaries. The possible effects are material and pervasive, withdrawal is not practicable, and the auditor disclaims an opinion. Which of the following does the auditor's report still include?
+
+- A statement that the evidence obtained is sufficient and appropriate
+  > A disclaimer exists because the evidence is not sufficient and appropriate, so this statement is dropped.
+- A description of reasonable assurance and of the audit procedures
+  > The auditor's responsibilities section is cut to what the auditor's responsibility is and why it could not be met. The description of reasonable assurance and the bulleted procedures are omitted.
+- A section describing the key audit matters
+  > Key audit matters are not reported with a disclaimer, unless law or regulation requires them, because describing individual matters could suggest the auditor obtained more evidence than it did.
+- [o] A statement that the auditor is required to be independent
+  > The independence statement stays. Because the usual GAAS paragraph in the basis section is gone, it moves to the auditor's responsibilities section.
+
+A nonissuer disclaimer changes more of the report than any other opinion. The opening says the auditor was engaged to audit the statements, the opinion section says the auditor does not express an opinion, and the Basis for Disclaimer of Opinion section explains why. The report omits the statement that the evidence is sufficient and appropriate, the description of reasonable assurance and the audit procedures, key audit matters, and any Other Information section. It keeps the section on management's responsibilities and the statement that the auditor is required to be independent and to meet its other ethical responsibilities.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00922">
+
+Bear Co., an issuer, did not count its inventories at either year-end, and Honeycomb & Hollow LLP cannot satisfy itself about inventory quantities or about receivables by other procedures. The possible effects are material and pervasive, so the firm disclaims an opinion under PCAOB standards. Which of the following does the auditor's report omit?
+
+- A statement that the financial statements are management's responsibility
+  > The Basis for Disclaimer of Opinion section keeps the sentence stating that the financial statements are the responsibility of the company's management.
+- The firm's statement that it is registered with the PCAOB and independent
+  > The firm's PCAOB registration and its independence requirement remain in the Basis for Disclaimer of Opinion section.
+- A paragraph explaining all the substantive reasons for the disclaimer
+  > The reasons must be stated, in a separate paragraph right after the disclaimer in the first section of the report.
+- [o] A description of the audit procedures the auditor performed
+  > The issuer report leaves out the procedures performed and the usual description of an audit, because describing them could overshadow the disclaimer.
+
+An issuer report that disclaims an opinion because of a scope limitation states that the auditor was engaged to audit the statements and does not express an opinion, gives all the substantive reasons in a separate paragraph, and keeps only management's responsibility and the firm's registration and independence in the Basis for Disclaimer of Opinion section. It does not identify the procedures performed or describe the characteristics of an audit, because that could overshadow the disclaimer. The critical audit matter requirements also do not apply.
+
+</MultipleChoice>
+
+---
+
+## Comparing the Reports {/* #comparing-the-reports */}
+
+The table pulls the differences together. The opinion wording in the second row is the nonissuer wording; the issuer wording follows the same pattern, as the samples show.
+
+| Element | Unmodified | Qualified (misstatement) | Qualified (scope limitation) | Adverse | Disclaimer |
+|---|---|---|---|---|---|
+| Opening words | "We have audited" | "We have audited" | "We have audited" | "We have audited" | "We were engaged to audit" |
+| Key opinion wording | "present fairly, in all material respects" | "except for the effects of" | "except for the possible effects of" | "do not present fairly" | "We do not express an opinion" |
+| Where the reason goes (nonissuer) | Not applicable | Basis for Qualified Opinion | Basis for Qualified Opinion | Basis for Adverse Opinion | Basis for Disclaimer of Opinion |
+| Where the reason goes (issuer) | Not applicable | Paragraph after the opinion | Paragraph after the opinion | Paragraph after the opinion | Paragraph after the disclaimer |
+| States the evidence is sufficient and appropriate (issuer: reasonable basis) | Yes | Yes | Yes | Yes | No |
+| Key audit matters (nonissuer) | If engaged | If engaged | If engaged | Not permitted | Not permitted |
+| Critical audit matters (issuer) | Required for most issuers | Required for most issuers | Required for most issuers | Not required | Not required |
+
+:::note[Modified issuer reports are rare in practice]
+
+The exam tests the issuer versions, and they follow the PCAOB's own illustrations. In practice, though, the SEC staff generally does not accept a qualified opinion, an adverse opinion, or a disclaimer on financial statements included in a filing. A public company that receives one usually has to resolve the problem and obtain an unqualified report before its filing is complete, which is why these reports almost never appear in a 10-K.
+
+:::
+
+:::tip[Exam Tip]
+
+When a question quotes report language and asks what kind of opinion it is, look for four signals: "except for" (qualified), "possible effects" (qualified because of a scope limitation), "do not present fairly" (adverse), and "were engaged to audit" (disclaimer). Then check the details the exam likes to change: whether the reason has its own basis section (nonissuer) or follows the opinion paragraph (issuer), and whether key or critical audit matters may appear.
+
+:::
+
+<MultipleChoice id="MCQ-AUD-00923">
+
+The auditor's report on the financial statements of Polar Inc., an issuer, keeps the heading Opinion on the Financial Statements and follows the opinion paragraph with a paragraph explaining a matter. The second paragraph of its Basis for Opinion section begins: "Except as discussed above, we conducted our audits in accordance with the standards of the PCAOB." What type of opinion does the report express?
+
+- A qualified opinion because of a departure from GAAP
+  > A qualified issuer report for a departure from GAAP also explains the matter after the opinion paragraph, but its scope paragraph is unchanged, because the audit itself was performed as planned.
+- An adverse opinion because of a departure from GAAP
+  > An adverse report also explains the matter after the opinion paragraph, but the auditor completed the audit, so the scope paragraph is not qualified.
+- [o] A qualified opinion because of a scope limitation
+  > AS 3105 requires a scope limitation to be referred to in both the opinion paragraph and the scope paragraph, which begins "Except as discussed above" to show that the audit could not be completed as the standards require.
+- A disclaimer of opinion because of a scope limitation
+  > An issuer disclaimer changes the heading to Disclaimer of Opinion on the Financial Statements and drops the description of the audit, so it has no "we conducted our audits" paragraph to qualify.
+
+Each issuer opinion leaves its own marks. A qualified opinion for a departure from GAAP and an adverse opinion both put an explanatory paragraph after the opinion paragraph but leave the Basis for Opinion section unchanged. A qualified opinion for a scope limitation also changes the scope paragraph to begin "Except as discussed above," because the auditor could not perform every procedure it considered necessary. A disclaimer renames the first section and omits the description of the audit altogether.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00924">
+
+Bear Co. is an issuer that is not exempt from the critical audit matter requirements, and Polar Inc. is a nonissuer. Which of the following auditor's reports must include a critical audit matters section?
+
+- Bear's report with an adverse opinion for failing to consolidate
+  > Under AS 3105, the critical audit matter requirements do not apply when the auditor expresses an adverse opinion.
+- Bear's report disclaiming an opinion for lack of inventory evidence
+  > The critical audit matter requirements do not apply to a disclaimer of opinion either.
+- [o] Bear's report with a qualified opinion for a departure from GAAP
+  > A qualified issuer report must include the same basic elements as an unqualified one, critical audit matters included.
+- Polar's unmodified report, with no engagement to report key matters
+  > Critical audit matters are a PCAOB requirement for issuers. A nonissuer report includes key audit matters only if the auditor is engaged to communicate them.
+
+Critical audit matters are required in issuer reports for most issuers, whether the opinion is unqualified or qualified, because a qualified report keeps the basic elements of the standard report. They are not required with an adverse opinion or a disclaimer. Nonissuer reports have the parallel concept of key audit matters, which appear only when the auditor is engaged to report them and are not permitted with an adverse opinion or a disclaimer unless law or regulation requires them.
+
+</MultipleChoice>
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice id="MCQ-AUD-00925">
+
+Honeycomb & Hollow LLP issues an unmodified report on the financial statements of Bear Co., a nonissuer. Bear did not engage the firm to communicate key audit matters, and there is no going concern or other matter to report. Which section of the report comes immediately after the Opinion section?
+
+- [o] Basis for Opinion
+  > AU-C 700 puts the Opinion section first and the Basis for Opinion section immediately after it.
+- Responsibilities of Management for the Financial Statements
+  > The section on management's responsibilities follows the Basis for Opinion section, not the opinion itself.
+- Auditor's Responsibilities for the Audit of the Financial Statements
+  > The auditor's responsibilities come after the management section, near the end of the report.
+- Key Audit Matters
+  > Bear did not engage the auditor to communicate key audit matters, so the report has no such section.
+
+The nonissuer report opens with the Opinion section, which identifies the statements audited and gives the opinion, and follows it with the Basis for Opinion section, which states that the audit was conducted under GAAS, that the auditor is required to be independent, and that the evidence obtained is sufficient and appropriate. The sections on management's responsibilities and the auditor's responsibilities come next. Bear's report has no Key Audit Matters section, because the firm was not engaged to communicate them.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00926">
+
+Honeycomb & Hollow LLP issues an unmodified report on the financial statements of Bear Co., a nonissuer. Which of the following statements appears in the report's section on the auditor's responsibilities for the audit?
+
+- Reasonable assurance means a GAAS audit will always detect a material misstatement
+  > The report says the opposite: reasonable assurance is a high level of assurance but not absolute, and it is not a guarantee that an audit will always detect a material misstatement.
+- [o] The risk of missing a material misstatement from fraud exceeds that from error
+  > The report states that the risk of not detecting a material misstatement resulting from fraud is higher than for one resulting from error, because fraud may involve collusion, forgery, or the override of internal control.
+- The auditor is responsible for internal control relevant to the statements
+  > Designing, implementing, and maintaining internal control is management's responsibility, described in the management section. The auditor obtains an understanding of internal control relevant to the audit.
+- The audit provides a basis for an opinion on internal control effectiveness
+  > The report says the auditor's understanding of internal control is not for the purpose of expressing an opinion on its effectiveness, and that no such opinion is expressed.
+
+The nonissuer report's section on the auditor's responsibilities states the objectives of the audit, explains that reasonable assurance is a high level of assurance but not absolute assurance or a guarantee, and notes that the risk of not detecting a material misstatement resulting from fraud is higher than for one resulting from error, because fraud may involve collusion, forgery, intentional omissions, misrepresentations, or the override of internal control. Internal control is management's responsibility, and the auditor's understanding of it is not for the purpose of an opinion on its effectiveness.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00927">
+
+Bear Co. is an issuer, and Honeycomb & Hollow LLP expresses an unqualified opinion on its financial statements. Where does the report state that PCAOB standards require the firm to plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement?
+
+- In a separate Auditor's Responsibilities section
+  > A separate section on the auditor's responsibilities is the nonissuer format under AU-C 700. The issuer report is more compact.
+- In the Opinion on the Financial Statements section
+  > The first section identifies the statements audited and gives the opinion. The description of the audit comes in the next section.
+- [o] In the Basis for Opinion section
+  > The issuer report's Basis for Opinion section covers management's and the auditor's responsibilities, the firm's PCAOB registration and independence, and the description of the audit, including reasonable assurance.
+- In the Critical Audit Matters section
+  > The critical audit matters section describes particular matters from the audit. The general description of the audit appears earlier, in Basis for Opinion.
+
+The issuer report is more compact than the nonissuer report. Its Basis for Opinion section states that the statements are management's responsibility and that the auditor's responsibility is to express an opinion on them, that the firm is registered with the PCAOB and independent, that the audit was conducted under PCAOB standards, which require reasonable assurance about whether the statements are free of material misstatement, whether due to error or fraud, and what the audit included. A nonissuer report instead gives the auditor's responsibilities a section of their own.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00928">
+
+Bear Co.'s issuer report includes a Critical Audit Matters section that describes the firm's audit of the goodwill impairment assessment for Bear's Retail reporting unit. The opinion on the financial statements is unqualified. Which of the following does the section state?
+
+- That the firm expresses a separate opinion on the goodwill balance
+  > The section says the opposite: by communicating the critical audit matters, the firm is not providing separate opinions on them or on the accounts to which they relate.
+- That the goodwill assessment contains a material misstatement
+  > A critical audit matter is one that involved especially challenging, subjective, or complex auditor judgment. It does not signal a misstatement, and the opinion here is unqualified.
+- That management selected the matters the section communicates
+  > The auditor determines the critical audit matters from the matters communicated or required to be communicated to the audit committee. Management does not select them.
+- [o] That communicating the matters does not alter the opinion
+  > The section states that communicating critical audit matters does not alter in any way the opinion on the financial statements, taken as a whole.
+
+The Critical Audit Matters section describes critical audit matters as matters arising from the current-period audit that were communicated or required to be communicated to the audit committee and that relate to material accounts or disclosures and involved especially challenging, subjective, or complex judgments. It states that communicating them does not alter the opinion on the financial statements taken as a whole and that the firm is not providing separate opinions on the matters or on the accounts or disclosures to which they relate. Each matter then describes what it is, why it is a critical audit matter, and how the audit addressed it.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00929">
+
+Honeycomb & Hollow LLP expresses a qualified opinion on the financial statements of Bear Co., a nonissuer, because Bear did not write its inventories down to net realizable value. Compared with the firm's unmodified report, which part of the qualified report stays exactly the same?
+
+- The heading of the section that contains the opinion
+  > The heading changes from Opinion to Qualified Opinion.
+- The last sentence of the paragraph stating the audit followed GAAS
+  > That sentence now says the evidence provides a basis for "our qualified audit opinion."
+- The sentence that expresses the opinion
+  > The opinion sentence adds "except for the effects of the matter described in the Basis for Qualified Opinion section of our report."
+- [o] The section on the auditor's responsibilities for the audit
+  > The responsibility sections are the same as in the unmodified report. The changes are confined to the opinion, its heading, and the basis section.
+
+A qualified nonissuer report for a misstatement changes only what the modification requires. The first section is renamed Qualified Opinion, and the opinion sentence adds "except for the effects of the matter described in the Basis for Qualified Opinion section of our report." The Basis for Qualified Opinion section describes and quantifies the departure, and the GAAS paragraph now ends with "our qualified audit opinion." The sections on management's and the auditor's responsibilities do not change.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00930">
+
+Bear Co., a nonissuer, sponsors a defined benefit pension plan, but its financial statements leave out the notes about the plan that GAAP requires. Management has not prepared the disclosures and refuses to, and they would run to several pages. Honeycomb & Hollow LLP concludes that the omission is material but not pervasive and qualifies its opinion. What should the Basis for Qualified Opinion section include about the omitted disclosures?
+
+- The omitted disclosures, prepared by the auditor from Bear's records
+  > Including omitted information is required only when practicable. It is not practicable when management has not prepared the disclosures or they would be unduly voluminous, and the auditor does not prepare them.
+- [o] A description of the nature of the omitted information
+  > The section describes the nature of the omitted information. Because management has not prepared the disclosures and they would be voluminous, including them is not practicable.
+- A statement that the auditor could not obtain evidence about the plan
+  > The problem is a departure from GAAP, a missing disclosure, not an inability to obtain evidence.
+- Nothing, because the opinion paragraph refers to the omission
+  > The basis section must explain the reason for the modification. For omitted information, that means at least describing its nature.
+
+Omitting required disclosures is a departure from GAAP, and here it is material but not pervasive, so the opinion is qualified. Under AU-C 705, the Basis for Qualified Opinion section describes the nature of the omitted information and includes the information itself when that is practicable and the auditor has sufficient appropriate evidence about it. Including it is not practicable when management has not prepared the disclosures or when they would be unduly voluminous in relation to the report, and both are true of Bear's pension notes. So the section describes what is missing without supplying it.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00931">
+
+Suppose that Bear Co., a nonissuer, owned 30% of Fjord Bear AB as in the sample, but that the investment made up most of Bear's total assets and Bear's share of Fjord Bear AB's net income made up most of Bear's net income. Fjord Bear AB still denies the auditor access to its financial information, management, and auditors, and no other procedures are possible. What opinion should the auditor express, and does the report state that the evidence obtained is sufficient and appropriate, respectively?
+
+- Qualified; yes
+  > A qualified opinion fits possible effects that are material but not pervasive, as in the sample. Here the investment and its earnings make up most of the statements, so the possible effects are pervasive.
+- Adverse; yes
+  > An adverse opinion is for statements known to be materially and pervasively misstated. The auditor does not know whether the investment is misstated, only that it cannot find out.
+- [o] Disclaimer; no
+  > Possible effects that are material and pervasive call for a disclaimer, and a disclaimer omits the statement that the evidence obtained is sufficient and appropriate.
+- Disclaimer; yes
+  > A disclaimer exists because the evidence is not sufficient and appropriate, so the report drops the statement that it is.
+
+The sample's limitation is confined to one investment and one line of the income statement, so its possible effects are material but not pervasive, and the opinion is qualified. If the investment and its earnings made up most of Bear's assets and net income, the possible effects would reach a substantial proportion of the statements, which makes them pervasive. An inability to obtain evidence with pervasive possible effects calls for a disclaimer, which states that the auditor was engaged to audit the statements, says that it does not express an opinion, and omits the statement that the evidence obtained is sufficient and appropriate.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-01253">
+
+Honeycomb & Hollow LLP has substantially completed its audit of Panda Industries, a nonissuer, when management forbids the firm to see the records of Panda's two largest subsidiaries, which hold most of its assets. The firm asks management to lift the restriction, management refuses, the board is informed, and no alternative procedures are possible. The possible effects are material and pervasive. Withdrawing would be practicable and is permitted by law, but the firm decides to finish the work it can. What should Honeycomb & Hollow's report express?
+
+- A qualified opinion for the possible effects
+  > A qualified opinion fits possible effects that are material but not pervasive. Restricted records for subsidiaries that hold most of the assets make them pervasive.
+- An adverse opinion on the financial statements
+  > An adverse opinion is for misstatements the auditor has found to be material and pervasive. The firm has not found that the statements are misstated; it has been prevented from finding out.
+- [o] A disclaimer of opinion
+  > The possible effects are material and pervasive, and AU-C 705 lets the firm disclaim rather than withdraw, so its report disclaims an opinion and explains the restriction.
+- None, since withdrawal is required when practicable
+  > This is the international standard's rule. AU-C 705 lets the auditor choose between disclaiming an opinion and withdrawing, even when withdrawal is practicable.
+
+When the auditor cannot obtain sufficient appropriate audit evidence and the possible effects of undetected misstatements could be both material and pervasive, AU-C 705 has the auditor disclaim an opinion or withdraw from the audit, when practicable. The choice is the auditor's: an auditor that has substantially completed the audit when management imposes the limitation may complete the audit to the extent possible, disclaim an opinion, and explain the limitation in the "Basis for Disclaimer of Opinion" section. Panda's restriction covers most of its assets, so a qualified opinion would not be enough, and Honeycomb & Hollow, having chosen not to withdraw, disclaims an opinion.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00933">
+
+Polar Inc., an issuer, refuses to let Honeycomb & Hollow LLP observe its inventory counts or confirm its receivables. The restrictions significantly limit the scope of the audit, and the firm disclaims an opinion. Polar's management asks that the reasons be explained in a note to the financial statements. Where should the reasons for the disclaimer appear?
+
+- In a note to the financial statements, as management asks
+  > Describing the scope of the audit is the auditor's responsibility, so it is not appropriate to explain it in a note to the financial statements.
+- [o] In a paragraph after the disclaimer, in the first section
+  > An issuer disclaimer gives all the substantive reasons in a separate paragraph right after the disclaimer, in the first section of the report.
+- In the Basis for Disclaimer section, with the procedures performed
+  > The issuer report's Basis for Disclaimer of Opinion section keeps only management's responsibility and the firm's registration and independence. Describing the procedures performed could overshadow the disclaimer.
+- In the Critical Audit Matters section, as each matter's description
+  > The critical audit matter requirements do not apply to a disclaimer of opinion, and describing a matter as a critical audit matter never substitutes for explaining a modification.
+
+When restrictions imposed by the client significantly limit the scope of an issuer's audit, the auditor generally disclaims an opinion, and the reasons must be described in the auditor's report. In the issuer disclaimer, the first section states that the auditor was engaged to audit the statements and does not express an opinion, followed by a separate paragraph giving all the substantive reasons. The Basis for Disclaimer of Opinion section keeps only management's responsibility and the firm's PCAOB registration and independence, and the critical audit matter requirements do not apply. Explaining the scope of the audit in a note is not appropriate, because the scope is the auditor's responsibility.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00934">
+
+Honeycomb & Hollow LLP expresses an adverse opinion on the Year 2 and Year 1 financial statements of Bear Co., a nonissuer, because Bear did not consolidate a subsidiary it controls. Which phrase appears in the opinion sentence of the report?
+
+- "do not present fairly, in all material respects"
+  > An adverse opinion drops "in all material respects," because it does not say that the statements are fair in any material respect.
+- [o] "or the results of its operations or its cash flows"
+  > The adverse opinion says the statements do not present fairly the financial position or the results of operations or the cash flows, because none of them is fairly presented.
+- "and the results of its operations and its cash flows"
+  > That is the wording of an unmodified or qualified opinion, which says the statements present all three fairly. The adverse opinion turns "and" into "or."
+- "except for the effects of the matter described"
+  > "Except for" signals a qualified opinion, used when the misstatement is material but not pervasive.
+
+The adverse opinion sentence says that, because of the significance of the matter discussed in the Basis for Adverse Opinion section, the statements "do not present fairly" Bear's financial position "or the results of its operations or its cash flows" in accordance with GAAP. Two changes from the unmodified wording matter: "in all material respects" disappears, and "and" becomes "or," because the auditor is saying that none of the three is fairly presented. "Except for" belongs to qualified opinions.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00935">
+
+Bear Co., a nonissuer, includes its financial statements in an annual report that also contains a letter to shareholders and other financial and nonfinancial information. Honeycomb & Hollow LLP disclaims an opinion because it could not verify Bear's inventories or receivables. What should the auditor's report say about the other information in the annual report?
+
+- [o] Nothing, since a disclaimer precludes an Other Information section
+  > AU-C 705 precludes an Other Information section in a report that disclaims an opinion, so the report says nothing about the other information in the annual report.
+- That the auditor read it and found nothing in it that needs reporting
+  > A conclusion about the other information belongs in an Other Information section, which a report that disclaims an opinion may not include.
+- That management is responsible for it, in an Other Information section
+  > An Other Information section, which would describe management's responsibility for the other information, is precluded when the auditor disclaims an opinion.
+- That the auditor did not read it, because the opinion was disclaimed
+  > The report does not describe the auditor's work on the other information at all. With a disclaimer, it leaves the section out entirely.
+
+A disclaimer strips the report down to what the auditor can say. AU-C 705 precludes an Other Information section in a report that disclaims an opinion, just as it precludes key audit matters, so Bear's report says nothing about the letter to shareholders or the other information in the annual report. The report states that the auditor was engaged to audit the statements and does not express an opinion, explains the reasons in the Basis for Disclaimer of Opinion section, and keeps the management section and the independence statement.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00936">
+
+Bear Co. is an issuer, and Honeycomb & Hollow LLP reports on its financial statements under PCAOB standards. In which of the following modified reports does the heading of the report's first section differ from the heading in an unqualified report?
+
+- A qualified report for an inventory misstatement
+  > The issuer qualified report keeps the heading Opinion on the Financial Statements and explains the departure in a paragraph after the opinion.
+- A qualified report for a scope limitation
+  > This report also keeps the standard heading. Its marks are the "if any" wording of the opinion and "Except as discussed above" in the Basis for Opinion section.
+- An adverse report for an unconsolidated subsidiary
+  > The adverse issuer report keeps the heading Opinion on the Financial Statements, and its opinion sentence says the statements do not present fairly.
+- [o] A disclaimer for uncounted inventories
+  > The issuer disclaimer renames the first section Disclaimer of Opinion on the Financial Statements, and Basis for Opinion becomes Basis for Disclaimer of Opinion.
+
+The issuer reports keep the standard section titles whenever the auditor expresses an opinion: qualified and adverse reports keep the heading Opinion on the Financial Statements and put the explanation in a paragraph after the opinion. Only the disclaimer, which expresses no opinion, renames the first section Disclaimer of Opinion on the Financial Statements and turns Basis for Opinion into Basis for Disclaimer of Opinion. Nonissuer reports, by contrast, rename the first section for every modification: Qualified Opinion, Adverse Opinion, or Disclaimer of Opinion.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-AUD-00937">
+
+Bear Co., an issuer, refuses to write its inventories down to net realizable value, and Honeycomb & Hollow LLP concludes that its report on the financial statements for Bear's Form 10-K would contain a qualified opinion. The misstatement is material but not pervasive. What is the most likely practical consequence?
+
+- The SEC staff accepts the filing with the qualified report included
+  > In practice, the SEC staff generally does not accept a qualified opinion, an adverse opinion, or a disclaimer on financial statements included in a filing.
+- The SEC staff requires an adverse opinion in place of the qualified one
+  > Nothing calls for an adverse opinion, because the misstatement is not pervasive. The issue is that the SEC staff generally will not accept a modified opinion at all.
+- [o] Bear usually must resolve the matter to complete its filing
+  > Because the SEC staff generally does not accept modified opinions in filings, a company facing one usually has to resolve the problem, here by recording the write-down, and obtain an unqualified report.
+- The firm reports the matter as a critical audit matter, not a qualification
+  > Reporting a matter as a critical audit matter is not a substitute for a modified opinion. A material departure from GAAP still requires one.
+
+The exam tests the PCAOB's illustrations of qualified, adverse, and disclaimer reports, but in practice the SEC staff generally does not accept a modified opinion on financial statements included in a filing. A company facing one usually has to resolve the problem, for Bear by writing down its inventories, and obtain an unqualified report before its filing is complete. That is why modified issuer reports almost never appear in a Form 10-K.
+
+</MultipleChoice>

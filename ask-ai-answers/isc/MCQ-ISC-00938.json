@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00938",
+  "hash": "5634b40a6610",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00938.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,700. `WHERE` runs before `GROUP BY`, and for the two sales with no region, `Region <> 'East'` is unknown, so they are dropped before any NULL group can form.\n\n**$4,000.** This is the East sale alone, as if `<>` meant equal. `<>` means not equal, so the query keeps the sales outside East and drops sale 1.\n\n**$6,700.** This is the answer. `WHERE` keeps sales 2, 4, and 6, whose regions are known to differ from East. They group into West ($2,500 + $3,000 = $5,500) and South ($1,200), which add up to $6,700.\n\n**$9,200.** This keeps sales 3 and 5 as a NULL group worth $2,500, which is what `GROUP BY` alone would do. Here the rows meet `WHERE` first, and a comparison with NULL is unknown, not true, so they never reach the grouping.\n\n**$13,200.** This assumes a grouped summary always adds up to the whole table. A `GROUP BY` on its own does reconcile, NULL group included, but `WHERE` removes rows before grouping: the East sale and the two sales with no region are in no group.\n\n| Region | Passes `WHERE`? | In the result |\n|---|---|---:|\n| East ($4,000) | No | None |\n| West ($5,500) | Yes | $5,500 |\n| South ($1,200) | Yes | $1,200 |\n| NULL ($2,500) | No, unknown | None |\n\nThe summary covers $6,700 of the $9,200 of sales outside East, and nothing in it shows that $2,500 is missing.",
+      "followups": [
+        "How do I keep sales with no region in the summary?",
+        "What would COUNT(Region) show for a NULL group?",
+        "Would the result differ with GROUP BY but no WHERE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00938.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how NULLs behave in a grouped query that also filters. The idea: grouping and filtering treat NULL differently, and the order they run in decides which treatment wins.\n\nThe rules:\n\n- **In `GROUP BY`**, all rows with NULL in the grouping column go into one group, labeled NULL. A summary grouped this way keeps the rows with no value and reconciles to the table.\n- **In `WHERE`**, any comparison with NULL is unknown, and `WHERE` keeps only rows whose condition is true, so rows with NULL in the tested column are dropped.\n- **`WHERE` runs first.** It filters rows (step 2) before `GROUP BY` forms groups (step 3).\n\nApplied to Panda's sales, `Region <> 'East'` is false for sale 1 and unknown for sales 3 and 5, so only sales 2, 4, and 6 reach the grouping. The result has West ($5,500) and South ($1,200), $6,700 in all. The NULL group that `GROUP BY` would have formed for $2,500 of sales never appears, because `WHERE` removed its rows first.\n\nFor a reviewer, the check is reconciliation: the sales outside East total $9,200 in the table, and the summary shows $6,700, so something fell out. Adding `OR Region IS NULL` brings the two sales back as a NULL group. See [NULLs in Groups](/isc/data-management/sql-queries#nulls-in-groups).",
+      "followups": [
+        "Where does the NULL group appear in a sorted result?",
+        "Does DISTINCT list NULL as its own value?",
+        "How does COUNT(*) differ from COUNT(Region) here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00938.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply `WHERE` to each sale.** `Region <> 'East'`:\n   - Sale 1, East: false, dropped.\n   - Sales 2 and 4, West: true, kept.\n   - Sale 6, South: true, kept.\n   - Sales 3 and 5, NULL: unknown, dropped.\n2. **Group the kept rows by region.** West: $2,500 + $3,000 = $5,500. South: $1,200.\n3. **Add the Total column.** $5,500 + $1,200 = $6,700.\n4. **Reconcile.** The table's sales outside East are $2,500 + $1,800 + $3,000 + $700 + $1,200 = $9,200, so $2,500 has dropped out.\n\nThe Total column adds up to $6,700. On the exam, apply `WHERE` before you group, and treat a NULL row as dropped by any comparison.",
+      "followups": [
+        "What would COUNT(*) show for the West row?",
+        "How many rows does the result have?",
+        "Would WHERE Region IN ('West', 'South') give the same result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00938.mcq-explain-choices": 1,
+    "MCQ-ISC-00938.mcq-concept": 1,
+    "MCQ-ISC-00938.mcq-steps": 1
+  }
+}

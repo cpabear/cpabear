@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01117",
+  "hash": "385ba8414fb5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01117.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Kingfisher Industries. A subservice organization is a vendor of the service organization whose controls, together with the service organization's own, are needed to achieve the objectives of the engagement.\n\n**Panda Industries.** Panda is one of Bear Co.'s 520 customers, which makes it a user entity. The mistake is reversing the direction of the relationship: user entities buy from the service organization, while a subservice organization sells to it.\n\n**Kingfisher Industries.** This is the answer. Kingfisher hosts the servers that run Bear Co.'s payroll system and backs them up each night. Whether payroll data stays protected and recoverable depends on Kingfisher's data center access and backup controls as well as on Bear Co.'s, so Kingfisher is a subservice organization.\n\n**Honeycomb & Hollow LLP.** Bear Co. engages the firm, but as the service auditor: the CPA that examines and reports on Bear Co.'s system and controls. The mistake is treating every party Bear Co. pays as part of its system.\n\n**The janitorial firm.** The cleaning firm is a vendor, but its work has nothing to do with the payroll system, so its controls are not needed to achieve the control objectives. The mistake is assuming every vendor is a subservice organization.\n\n| Entity | Role in Bear Co.'s examination |\n|---|---|\n| Bear Co. | Service organization |\n| Panda Industries | User entity |\n| Panda's financial statement auditor | User auditor |\n| Honeycomb & Hollow LLP | Service auditor |\n| Kingfisher Industries | Subservice organization |\n| Janitorial firm | A vendor, but no role in the report |",
+      "followups": [
+        "How does the carve-out method treat Kingfisher's controls?",
+        "Must the service auditor be independent of Kingfisher?",
+        "Could Bear Co. be a user entity in another examination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01117.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the roles in a SOC engagement, and in particular what makes a vendor a subservice organization.\n\nCompanies outsource work to service organizations, and service organizations often outsource part of their own work in turn. A SOC report looks at the service organization's system, so the question is which outside parties are part of that system. A vendor counts only when its controls, together with the service organization's, are needed to achieve the objectives the report addresses.\n\nThe rule, from the chapter's table of parties:\n\n- **Service organization:** provides services to other entities; its system and controls are the subject of the report.\n- **User entity:** a customer of the service organization.\n- **User auditor:** the auditor of a user entity's financial statements, who uses a SOC 1® report as audit evidence.\n- **Service auditor:** the CPA who examines and reports on the service organization's system and controls.\n- **Subservice organization:** a vendor of the service organization whose controls are needed, with the service organization's, to achieve the objectives.\n\nApplied here, Bear Co. is the service organization and Honeycomb & Hollow the service auditor. Panda is a user entity. Kingfisher hosts and backs up the payroll servers, so the control objectives over payroll data depend on its controls: it is a subservice organization. The janitorial firm is a vendor whose work never touches the system, so it plays no role in the report.\n\nSee [The Parties](/isc/soc-engagements/planning-and-performing-soc-engagements#the-parties).",
+      "followups": [
+        "What does a user auditor do with a SOC 1® report?",
+        "How is a subservice organization shown in the system description?",
+        "Why do roles depend on the examination, not the company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01117.mcq-explain-choices": 1,
+    "MCQ-ISC-01117.mcq-concept": 1
+  }
+}

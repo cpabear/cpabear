@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00949",
+  "hash": "84dbf7489aec",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00949.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. GASB 38 requires interest on variable-rate debt in the schedule of debt service requirements to be computed at the rate in effect at the statement date, and the full $15,000,000 is outstanding all of fiscal Year 3.\n\n**$300,000.** This uses the 2% rate in effect when the bonds were issued: $15,000,000 × 2% = $300,000. The schedule uses the rate in effect at the statement date, June 30, Year 2, not the original rate.\n\n**$450,000.** This is the answer: $15,000,000 × 3% = $450,000. The principal payment is not due until June 30, Year 3, the last day of the fiscal year, so the whole balance bears interest for the year.\n\n**$600,000.** This uses the advisor's 4% forecast: $15,000,000 × 4% = $600,000. GASB 38 requires the rate in effect at the statement date, not a projected or average rate.\n\n**$1,450,000.** This adds the $1,000,000 principal payment to the interest: $450,000 + $1,000,000 = $1,450,000. The schedule shows principal and interest in separate columns, and the question asks for interest.\n\nThat interest is paid monthly does not change the year's total. The notes also describe the terms by which the rate changes, here a weekly reset with a market index.",
+      "followups": [
+        "What do the notes say about how the rate changes?",
+        "Why isn't the advisor's forecast used?",
+        "How is the schedule laid out after the first five years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00949.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how **variable-rate debt** appears in the schedule of debt service requirements to maturity.\n\nThe idea: the schedule shows the principal and interest a government will pay in each future year. Fixed-rate interest is known in advance; variable-rate interest is not, because the rate resets with a market index. GASB 38 picks one rate so every government does it the same way: the rate at the statement date.\n\nThe rule: interest requirements for variable-rate debt are computed using the **rate in effect at the statement date**, not a forecast, an average, or the rate at issuance, and the notes describe the terms by which the rate changes. The reader sees the debt service the government would pay if today's rate held, and learns what would make it change.\n\n| Rate | Source | Used in the schedule? |\n|---|---|---|\n| 2% | At issuance | No |\n| 3% | At the statement date, June 30, Year 2 | Yes |\n| 4% | Advisor's forecast for fiscal Year 3 | No |\n\nApplied here: the $1,000,000 principal payment is due on June 30, Year 3, the last day of the year, so $15,000,000 is outstanding throughout fiscal Year 3. Interest is $15,000,000 × 3% = $450,000, shown in the interest column, with the $1,000,000 in the principal column. The section's Bear City example works the same way: $20,000,000 × 3% = $600,000. See [Variable-Rate and Short-Term Debt](/bar/governmental-financial-statements/notes-to-financial-statements#variable-rate-and-short-term-debt).",
+      "followups": [
+        "What other debt needs its own schedule under GASB 38?",
+        "How would fixed-rate bonds appear in the same schedule?",
+        "What if the rate were 3.5% at June 30, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00949.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the rate.** GASB 38 uses the rate in effect at the statement date: 3% at June 30, Year 2. Set aside the 2% issuance rate and the 4% forecast.\n2. **Find the balance outstanding during fiscal Year 3.** The $1,000,000 principal payment is due June 30, Year 3, the last day of the year, so the full $15,000,000 is outstanding all year.\n3. **Compute the interest.** $15,000,000 × 3% = $450,000.\n4. **Keep principal separate.** The $1,000,000 goes in the principal column of the schedule, not the interest column.\n\nThe answer is $450,000.\n\nOn the exam, a variable-rate question often offers several rates. Use the one in effect at the statement date, whatever the others say.",
+      "followups": [
+        "What would fiscal Year 4's interest be at 3%?",
+        "Where does the $1,000,000 appear in the rollforward?",
+        "Would a fixed-rate bond use its stated rate instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00949.mcq-explain-choices": 1,
+    "MCQ-BAR-00949.mcq-concept": 1,
+    "MCQ-BAR-00949.mcq-steps": 1
+  }
+}

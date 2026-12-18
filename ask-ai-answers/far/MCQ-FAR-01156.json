@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01156",
+  "hash": "f941c753399a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01156.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $12,000. A finite-lived intangible fails the recoverability test when its undiscounted cash flows are less than its carrying amount; it is then written down to fair value, and that fair value becomes the new basis for amortization.\n\n**$16,000; $16,800.** This writes the patent down to its $84,000 of undiscounted cash flows and amortizes $84,000 over 5 years. The undiscounted cash flows only answer whether the patent is impaired. Once it is, the loss is measured against fair value.\n\n**$40,000; $12,000.** This is the answer. After three years at $20,000, the carrying amount is $100,000. The $84,000 of undiscounted cash flows does not recover it, so the patent is written down to its $60,000 fair value, a $40,000 loss. Year 4 amortization is $60,000 ÷ 5 = $12,000.\n\n**$40,000; $20,000.** This gets the loss right but keeps amortizing the original $160,000 cost at $20,000 a year. After the write-down, the $60,000 fair value is the new cost basis, and it is spread over the 5 years that remain.\n\n**$60,000; $12,000.** This tests the carrying amount before the Year 3 amortization, $120,000, and so finds a $60,000 loss. Grizzly records the year's $20,000 of amortization first, leaving $100,000 to compare with the cash flows and fair value. The total Year 3 charge is the same $60,000, but $20,000 of it is amortization, not impairment.\n\nThe 17-year legal life only confirms that the 8-year useful life is the amortization period. And whatever happens to fair value later, the $40,000 loss is never reversed.",
+      "followups": [
+        "What if undiscounted cash flows had been $105,000?",
+        "Can the loss be reversed if fair value recovers?",
+        "What journal entry records the impairment loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01156.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the impairment of a finite-lived intangible and what follows it.\n\nThe idea: amortization assumes the asset will keep earning enough to recover its cost. When something goes wrong, such as a competitor's new product, the company checks whether that is still true. If not, the asset is written down to what it is worth today, and the smaller amount is spread over the rest of its life.\n\nThe rule follows the same two-step test as property, plant, and equipment under ASC 360. When a triggering event suggests the carrying amount may not be recoverable, compare the carrying amount with the undiscounted future cash flows. If the cash flows are lower, write the asset down to fair value. The fair value becomes the new cost basis, amortized over the remaining useful life, and under U.S. GAAP the loss is never reversed.\n\nFor Grizzly, the patent's carrying amount at December 31, Year 3, after the year's amortization, is $160,000 - (3 × $20,000) = $100,000. The undiscounted cash flows of $84,000 are less, so the test fails. The loss is $100,000 - $60,000 = $40,000. In Year 4, Grizzly amortizes the $60,000 over the 5 remaining years, $12,000 a year.\n\nThe chapter covers this under [Impairment of Finite-Lived Intangibles](/far/assets/intangible-assets#impairment-of-finite-lived-intangibles).",
+      "followups": [
+        "How does the test differ for indefinite-lived intangibles?",
+        "What kinds of events trigger an impairment test?",
+        "What if the remaining useful life were revised to 4 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01156.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute annual amortization.** Shorter of the 8-year useful life and the 17-year legal life: $160,000 ÷ 8 = $20,000.\n2. **Find the carrying amount after Year 3.** $160,000 - (3 × $20,000) = $100,000.\n3. **Apply the recoverability test.** Undiscounted cash flows of $84,000 are less than $100,000, so the patent is impaired.\n4. **Measure the loss.** $100,000 - $60,000 fair value = $40,000.\n5. **Set the new basis.** The patent is carried at $60,000 from December 31, Year 3.\n6. **Compute Year 4 amortization.** $60,000 ÷ 5 remaining years = $12,000.\n\nThe answer is $40,000; $12,000. On the exam, record the current year's amortization before testing, and use undiscounted cash flows only for the yes-or-no step.",
+      "followups": [
+        "What is the carrying amount at December 31, Year 4?",
+        "What entry records the $40,000 loss?",
+        "What if fair value had been $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01156.mcq-explain-choices": 1,
+    "MCQ-FAR-01156.mcq-concept": 1,
+    "MCQ-FAR-01156.mcq-steps": 1
+  }
+}

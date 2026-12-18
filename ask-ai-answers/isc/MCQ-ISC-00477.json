@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00477",
+  "hash": "327be9d91908",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00477.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is encryption of the customer data in the database. Defense in depth calls for a different layer, one that fails in a different way, so that a bypassed firewall does not leave the data exposed.\n\n**A second firewall from the same vendor, with the same rules.** Two identical firewalls fail in the same way. A misconfiguration repeated in both, or an attack that the rules allow, gets through one and then the other. The chapter calls this out directly: repeating the same control adds little.\n\n**Encryption of the customer data in the database.** This is the answer. Encryption protects the data itself, at the center of the layered model, and it fails in a different way from a firewall. An attacker who gets past the perimeter still faces data that is unreadable without the keys.\n\n**Stricter rules on the existing perimeter firewall.** Tightening the rules improves a layer Panda already has. If that layer is misconfigured or bypassed, which is the scenario the stem describes, nothing else stands between the attacker and the data.\n\n**A standby firewall that takes over if the first one fails.** A standby firewall keeps the perimeter running if the first one breaks down. That adds availability to the same layer, not a new layer of protection. If the attacker bypasses the active firewall, the standby never has a reason to take over.\n\nThe question's phrase \"nothing else would stand between an attacker and the data\" names the gap. Only one choice puts something else there.",
+      "followups": [
+        "What other layers could protect the payment data?",
+        "Does encryption help if an attacker steals the keys?",
+        "What are the three types of controls in the layers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00477.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests defense in depth.\n\nThe idea: no single control is trusted to do the job alone. Several layers of different controls protect an asset, so that if one layer fails, the others still protect it. The layers are often pictured from the outside in: policies and procedures, physical security, the perimeter (firewalls and IPS), the network (segmentation), the host (hardening, EDR, antivirus), the application (input validation, WAF), and finally the data itself (encryption, data loss prevention, access controls). The controls in the layers come in three types: physical, technical, and administrative.\n\nThe key word is different. The chapter makes the point directly: two firewalls from the same vendor with the same rules add little, while a firewall plus encryption plus monitoring adds a great deal, because each fails in a different way. A weakness that defeats one firewall defeats its twin.\n\nPanda has one layer, the perimeter firewall, and if it is misconfigured or bypassed, the payment data is exposed. Three of the choices work on that same layer: a twin firewall, stricter rules, and a standby. Each improves the perimeter, but none helps once the perimeter is passed. Encrypting the customer data adds a layer at the center of the model, around the data itself, that does not depend on the firewall at all. That is why encryption best applies defense in depth. See [Layered Security and Defense in Depth](/isc/security/mitigation#layered-security-and-defense-in-depth).",
+      "followups": [
+        "Which layer does a web application firewall belong to?",
+        "Is a security policy part of defense in depth?",
+        "How do physical controls fit into the layers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00477.mcq-explain-choices": 1,
+    "MCQ-ISC-00477.mcq-concept": 1,
+    "MCQ-ISC-00477.mcq-remember": 1
+  }
+}

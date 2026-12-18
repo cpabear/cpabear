@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00626",
+  "hash": "27d86a6a46df",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00626.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. In a service partnership, payments to a retiring general partner for unrealized receivables, and for goodwill the agreement does not provide for, are §736(a) payments: ordinary income.\n\n**$0.** This treats every payment as a §736(b) payment for Morgan's share of partnership property. That is the rule in a partnership where capital is a material income-producing factor. Sun Bear is a service partnership and Morgan is a general partner, so the receivables and the unstated goodwill fall under §736(a) instead.\n\n**$60,000.** This counts the receivables as ordinary but treats the $90,000 goodwill payment as a §736(b) payment. That would be right if the partnership agreement provided for a payment for goodwill. The agreement is silent, so the goodwill payment is §736(a) as well.\n\n**$150,000.** This is the answer. The $60,000 for unrealized receivables and the $90,000 for goodwill are §736(a) payments: $60,000 + $90,000 = $150,000 of ordinary income to Morgan. The $100,000 for her share of the cash is a §736(b) distribution against her $100,000 outside basis, so it produces no gain or loss.\n\n**$250,000.** This treats the whole buyout as a guaranteed payment. The $100,000 for Morgan's share of the cash is a payment for partnership property, a §736(b) distribution, and her outside basis absorbs it.\n\nThe §736(a) payments reduce the remaining partners' income, as a guaranteed payment would, which is why continuing partners prefer them.",
+      "followups": [
+        "What if the agreement had provided for the goodwill payment?",
+        "How do the remaining partners benefit from §736(a)?",
+        "What if Morgan had been a limited partner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00626.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **§736**, which classifies payments a partnership makes to buy out a retiring partner.\n\nIn plain English, when the partnership itself pays off a retiring partner, part of the payment is for her share of the partnership's assets, and part is really a share of future earnings or pay for what she built up. Section 736 splits the two:\n\n| Category | What it covers | Treatment |\n|---|---|---|\n| §736(b) | Payments for the partner's share of partnership property | A distribution: capital gain or loss to the partner, no deduction for the partnership |\n| §736(a) | Everything else | A guaranteed payment or distributive share: ordinary income to the partner, reducing the remaining partners' income |\n\nThere is a special rule for receivables and goodwill. In a partnership where capital is **not** a material income-producing factor, typically a service partnership, and the retiring partner is a **general partner**, payments for unrealized receivables, and for goodwill unless the agreement provides for it, fall under §736(a). Sun Bear meets both conditions, and its agreement is silent on goodwill:\n\n| Morgan's payment | Amount | Category | Result |\n|---|---:|---|---|\n| Share of cash | $100,000 | §736(b) | No gain or loss against $100,000 of basis |\n| Unrealized receivables | 60,000 | §736(a) | Ordinary income |\n| Goodwill, agreement silent | 90,000 | §736(a) | Ordinary income |\n\nMorgan reports $150,000 of ordinary income. See [Payments to a Retiring or Deceased Partner (§736)](/tcp/entity-tax-planning/tax-planning-for-partnerships#payments-to-a-retiring-or-deceased-partner-736).",
+      "followups": [
+        "Why would Morgan prefer §736(b) treatment?",
+        "How does a manufacturer's buyout differ?",
+        "Does §736 also cover a deceased partner's successor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00626.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the partnership and the partner.** Capital is not a material income-producing factor, and Morgan is a general partner, so the special §736(a) rule for receivables and goodwill can apply.\n2. **Sort the receivables.** The $60,000 for unrealized receivables is §736(a): ordinary income.\n3. **Sort the goodwill.** The agreement does not provide for a goodwill payment, so the $90,000 is §736(a): ordinary income.\n4. **Sort the cash.** The $100,000 for her share of the cash is §736(b), a distribution.\n5. **Test the §736(b) payment against basis.** $100,000 - $100,000 outside basis = $0 gain or loss.\n6. **Total the ordinary income.** $60,000 + $90,000 = $150,000.\n\nAnswer: $150,000.\n\nIn a §736 question, ask two things first: is capital a material income-producing factor, and is the retiring partner a general partner? Only a \"no\" and a \"yes\" send receivables and unstated goodwill to §736(a).",
+      "followups": [
+        "What if Morgan's share of cash had been $120,000?",
+        "What if Morgan had sold her interest to Polar Inc.?",
+        "Does Sun Bear deduct the §736(a) payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00626.mcq-explain-choices": 1,
+    "MCQ-TCP-00626.mcq-concept": 1,
+    "MCQ-TCP-00626.mcq-steps": 1
+  }
+}

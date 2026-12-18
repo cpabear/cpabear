@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00872",
+  "hash": "adafdd2e0519",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00872.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is comparing the settings after the upgrade with the baseline. An upgrade can add new parameters with default values or reset existing ones, so testing an upgrade includes checking the settings, not just the functions.\n\n**Vendor certification of its own testing.** Vendor testing shows the software works as the vendor designed it. It says nothing about whether Panda's chosen settings survived, and the vendor's default, which allows duplicates, is exactly what Panda ended up with.\n\n**Controller approval before the upgrade.** Approval authorizes the upgrade to proceed. The controller would be approving the upgrade as described, with no way to see that it would reset the duplicate check.\n\n**Reapproving the baseline before the upgrade.** The baseline already said duplicates are blocked, and it was right. Approving it again before the upgrade changes nothing about what the upgrade did to the live setting afterward.\n\n**Comparing the settings after the upgrade with the baseline.** This is the step that catches a reset. A comparison in staging, right after the upgrade was applied there, would have shown the duplicate check switched off before the upgrade reached production. Repeated in production, it would have confirmed the live setting too.\n\nPanda's regression tests checked invoice entry, approval routing, and payment calculations. None entered a duplicate invoice, so none could notice the change. A settings comparison does not depend on anyone guessing which function to test: it flags every difference from the approved values.",
+      "followups": [
+        "Who should decide the settings during implementation?",
+        "What vendor defaults commonly weaken controls?",
+        "How often should live settings be compared with the baseline?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00872.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests selecting and maintaining parameters in purchased software.\n\nThe idea: bought software arrives with vendor default settings, chosen to make installation easy and to suit as many customers as possible, not to fit any one company's controls. A company that accepts the defaults has let the vendor design its application controls. And the job is not done at go-live, because the vendor keeps changing the software.\n\nThe rule: during implementation, the project team lists the settings that affect controls, the business process owner for each area decides its values, the decisions are approved and documented, and the approved values become the baseline configuration. The setup is tested before go-live. When the vendor releases an upgrade, the settings need attention again, because an upgrade can add new parameters with default values or reset existing ones. Testing an upgrade therefore includes comparing the settings afterward with the baseline.\n\nApplied to Panda: the implementation was done well. The payables manager chose to block duplicates, the controller approved the choice, and the setting went into the baseline. The upgrade reset it to the vendor's default. Panda's regression tests exercised functions but never entered a duplicate invoice, so they could not see the change. A comparison of the post-upgrade settings with the baseline would have shown the duplicate check off before 14 duplicate invoices were paid.\n\nSee [Selecting Parameters for Acquired Software](/isc/information-systems/change-management#selecting-parameters-for-acquired-software).",
+      "followups": [
+        "Who should choose the match tolerance for payables?",
+        "Why is accepting vendor defaults a control risk?",
+        "How should the setup be tested before go-live?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00872.mcq-explain-choices": 1,
+    "MCQ-ISC-00872.mcq-concept": 1
+  }
+}

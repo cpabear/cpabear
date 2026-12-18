@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00872",
+  "hash": "d0b30b03038c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00872.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,110,000: the $9,000,000 already recorded, plus the $150,000 electricity bill, less the $40,000 reimbursement for the road salt.\n\n**$9,110,000.** This is the answer: $9,000,000 + $150,000 - $40,000. The electricity is an interfund service provided and used, so the general fund reports an expenditure as it would for a bill from an outside utility. The road fund's repayment is a reimbursement, which moves the cost of the road salt out of the general fund's expenditures and into the road fund's.\n\n**$9,150,000.** This adds the electricity but leaves the road salt in the general fund's expenditures, treating the $40,000 repayment as revenue: $9,000,000 + $150,000. A reimbursement is not revenue. The paying fund reduces its expenditure, and the fund responsible for the cost reports it.\n\n**$9,310,000.** This also counts the $200,000 loan as an expenditure: $9,110,000 + $200,000. A loan that the internal service fund will repay in Year 3 is a receivable, due from other funds, in the general fund.\n\n**$9,710,000.** This counts the $600,000 payment to the debt service fund as a debt service expenditure: $9,110,000 + $600,000. The general fund gets nothing in exchange and expects no repayment, so the payment is a transfer out, an other financing use. The debt service fund reports the principal and interest as expenditures when it pays them.",
+      "followups": [
+        "How does the road fund record the $40,000?",
+        "What if the loan would never be repaid?",
+        "How does the electric utility report the $150,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00872.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the four kinds of interfund activity reach a governmental fund's operating statement. Only one of them, a transfer, is an other financing source or use. The other three are reported by their substance.\n\n| Kind of activity | Grizzly County item | General fund treatment | Effect on expenditures |\n|---|---|---|--:|\n| Interfund services provided and used | Electricity at the utility's normal rates, $150,000 | Expenditure, as if bought from an outsider | +$150,000 |\n| Reimbursement | Road fund repays the road salt, $40,000 | Reduces the general fund's expenditure | -40,000 |\n| Transfer | Payment to the debt service fund, $600,000 | Other financing use (transfer out) | 0 |\n| Interfund loan | Loan to the internal service fund, $200,000 | Receivable (due from other funds) | 0 |\n\nThe reasoning behind each: a service at normal rates is a real exchange, so each fund reports it as it would with an outside party. A reimbursement puts a cost in the fund responsible for it; the general fund bought the salt for the road fund, so the cost belongs there. A loan changes only the balance sheet. A transfer has no repayment and no exchange, so it is a financing flow, not an expenditure.\n\nTotal expenditures: $9,000,000 + $150,000 - $40,000 = $9,110,000. See [Interfund Activity in the Operating Statement](/bar/governmental-financial-statements/governmental-funds-financial-statements#interfund-activity-in-the-operating-statement).",
+      "followups": [
+        "When does an interfund loan become a transfer?",
+        "How is a subsidy to a discretely presented component unit reported?",
+        "How would the road fund record the salt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00872.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with recorded expenditures.** $9,000,000, which includes the $40,000 of road salt.\n2. **Electricity, $150,000.** An interfund service at normal rates: an expenditure. $9,000,000 + $150,000 = $9,150,000.\n3. **Road fund repayment, $40,000.** A reimbursement: reduce the general fund's expenditures. $9,150,000 - $40,000 = $9,110,000.\n4. **Payment to the debt service fund, $600,000.** A transfer out, an other financing use: no change to expenditures.\n5. **Loan to the internal service fund, $200,000.** To be repaid, so a receivable: no change to expenditures.\n\nThe answer is $9,110,000.\n\nOn the exam, label each interfund item as a loan, a service, a reimbursement, or a transfer before you touch the totals. Only services and reimbursements move expenditures.",
+      "followups": [
+        "What are the general fund's other financing uses here?",
+        "Is the $200,000 loan shown in the operating statement?",
+        "How does the debt service fund report the $600,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00872.mcq-explain-choices": 1,
+    "MCQ-BAR-00872.mcq-concept": 1,
+    "MCQ-BAR-00872.mcq-steps": 1
+  }
+}

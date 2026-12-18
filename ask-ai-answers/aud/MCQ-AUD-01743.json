@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01743",
+  "hash": "4570dcfe6cb5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01743.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The clerk could add fictitious employees and pay them without detection by others.\" An explanation of potential effects describes what the deficiency could let happen: the kind of misstatement and where it could arise.\n\n**\"Because the audit found no improper payments, the deficiency had no effect.\"** This confuses actual effects with potential ones. A deficiency's severity turns on whether there is a reasonable possibility that the controls will fail to prevent, or detect and correct, a misstatement and on how large it could be, not on whether one actually occurred. Finding no improper payments does not remove the exposure.\n\n**\"Polar should assign the master file and the paychecks to different employees.\"** This is a recommendation, and a sensible one, but it says how to fix the problem rather than what the problem could cause.\n\n**\"The clerk could add fictitious employees and pay them without detection by others.\"** This is the answer. It mirrors the sample's significant deficiency, where employees who can both add vendors and approve payments could create a fictitious vendor and pay it. It names the misstatement the deficiency allows and the process it reaches, without a dollar estimate, which AU-C 265 does not require.\n\n**\"Polar's internal control over payroll is not operating effectively as a whole.\"** This is a conclusion about the effectiveness of internal control, which a financial statement audit does not provide. The letter states that the auditor expresses no opinion on internal control and instead describes specific deficiencies.",
+      "followups": [
+        "Must the auditor put a dollar amount on potential effects?",
+        "Why is this a significant deficiency, not a material weakness?",
+        "Who receives the written communication?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01743.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what it means to explain the potential effects of a deficiency in internal control.\n\nThe idea: a control deficiency is a gap that could let something go wrong. Explaining its potential effects means telling management and the board what could go wrong because of the gap, so they understand why it matters. It is a description of exposure, not a report of damage and not a fix.\n\nThe rule: the written communication describes each significant deficiency and material weakness and explains its potential effects: the kinds of misstatements that might occur and not be prevented, or detected and corrected, on a timely basis, and the accounts or processes they could reach. AU-C 265 does not require the auditor to quantify those effects. A deficiency's severity depends on whether there is a reasonable possibility that the controls will fail and on how large the resulting misstatement could be, not on whether a misstatement actually occurred.\n\nApplied to Polar: one payroll clerk can add employees to the master file and also process and distribute paychecks, with no review of changes. The potential effect is that the clerk could add fictitious employees and pay them without anyone noticing, just as the sample's vendor master file deficiency could let an employee create a fictitious vendor and pay it. That no improper payments turned up in Year 1 does not change the explanation.\n\nSee [Explaining Potential Effects](/aud/completing-the-audit-and-reporting/sample-audit-letters#explaining-potential-effects).",
+      "followups": [
+        "Why did the sample letter mention the $1,150,000 of misstatements?",
+        "How does a significant deficiency differ from a material weakness?",
+        "What does the letter say about management's written response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01743.mcq-explain-choices": 1,
+    "MCQ-AUD-01743.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00885",
+  "hash": "77e2d2f8debb",
+  "answers": [
+    {
+      "id": "MCQ-REG-00885.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000; $0. Sarah reports 5% of the $10,000,000 gain as a long-term capital gain, and her $100,000 share of the management fee gives her no deduction.\n\n**$0; $0.** This waits for a distribution. A fund taxed as a partnership pays no tax, and each partner reports her share of its items in the year the fund earns them, whether or not it distributes cash. The fund distributed nothing, but Sarah still reports her share.\n\n**$400,000; $0.** This nets the fee against the gain at the fund level, as if both were part of ordinary business income: 5% × ($10,000,000 - $2,000,000) = $400,000. A venture fund's gain and its investment expenses are separately stated, so the fee cannot reduce the gain.\n\n**$500,000; $0.** This is the answer. The gain keeps its character on Sarah's return: 5% × $10,000,000 = $500,000 of long-term capital gain, since the fund held the stock four years. The fee is an expense of producing investment income (a §212 expense), because a fund that invests is not running a business. For an individual it would be a miscellaneous itemized deduction, which OBBBA permanently eliminated, so Sarah's 5% × $2,000,000 = $100,000 share appears on her K-1 but is not deductible.\n\n**$500,000; $100,000.** This gets the gain right but deducts Sarah's share of the fee as if it were a business expense. A fund that invests is not in a trade or business, and an individual's investment expenses are not deductible.\n\nThe statement that the stock is not qualified small business stock tells you none of the gain is excluded, so the whole $500,000 is taxable.",
+      "followups": [
+        "Where does Sarah see her share of each item?",
+        "Why is a venture fund not running a business?",
+        "What if the fund had held the stock only ten months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00885.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a venture fund's income reaches its investors when the fund is taxed as a partnership.\n\nIn plain English, the fund is a conduit. It pays no income tax; it files Form 1065 and gives each partner a Schedule K-1 showing the partner's share of each item. Two rules follow.\n\n**Timing.** Partners report their shares in the year the fund earns the items, whether or not the fund distributes any cash.\n\n**Character.** A venture fund's income comes almost entirely from investing, so its items are separately stated and keep their character on the partners' returns. A gain on stock held more than a year is a long-term capital gain to every partner.\n\nThe management fee is separately stated too. Because a fund that invests is not running a business, the fee is a §212 expense of producing investment income, not a business expense. For an individual partner it would be a miscellaneous itemized deduction, which OBBBA permanently eliminated, so it gives no deduction and does not reduce the partner's share of the gains.\n\n| Item | Fund total | Sarah's 5% | On Sarah's return |\n|---|---:|---:|---|\n| Long-term capital gain | $10,000,000 | $500,000 | Long-term capital gain |\n| Management fee | 2,000,000 | 100,000 | Not deductible |\n\nSo Sarah reports $500,000 of long-term capital gain and $0 of deductible management fee, even though the fund distributed nothing. See [How fund income reaches the partners](/reg/taxation-of-entities/venture-capital-and-emerging-growth-structures#how-fund-income-reaches-the-partners).",
+      "followups": [
+        "What does \"separately stated\" mean for a partnership item?",
+        "Why does the fee not reduce Sarah's gain?",
+        "What if the gain had qualified as QSBS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00885.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide who pays the tax.** Kodiak Ventures LP is a partnership, so it pays no income tax. Sarah reports her 5% share of each item for the year the fund earns it. The fact that the fund made no distributions does not matter.\n2. **Keep the items separate.** A venture fund's gain and its management fee are separately stated, so do not net them. Work each one on its own.\n3. **Compute Sarah's gain.** 5% × $10,000,000 = $500,000. The fund held the stock four years, and the gain keeps its character, so it is long-term capital gain. The stock is not qualified small business stock, so none of it is excluded.\n4. **Compute Sarah's share of the fee.** 5% × $2,000,000 = $100,000.\n5. **Decide whether the fee is deductible.** An investing fund is not in a trade or business, so the fee is a §212 investment expense. For an individual that would be a miscellaneous itemized deduction, which is permanently eliminated, so her deductible amount is $0.\n6. **Answer in the order asked.** Gain first, then the fee: $500,000; $0.\n\nOn the exam, when a partnership question says the entity made no distributions, read it as a reminder that partners are taxed on their shares anyway, not as a reason to report nothing.",
+      "followups": [
+        "What if Sarah's share were 8% instead?",
+        "Is the fee deducted on the fund's own return?",
+        "What tax rate applies to Sarah's $500,000 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00885.mcq-explain-choices": 1,
+    "MCQ-REG-00885.mcq-concept": 1,
+    "MCQ-REG-00885.mcq-steps": 1
+  }
+}

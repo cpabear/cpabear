@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01212",
+  "hash": "a756c9d40f62",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01212.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,332,000. A cash rebate is variable consideration: expected rebates reduce revenue at the sale, and a later change in the estimate adjusts revenue in the period of the change.\n\n**$2,332,000.** This is the answer. Year 2 sales are 30,000 × $80 = $2,400,000. Expected rebates on them are 30,000 × 20% = 6,000, at $10 each, $60,000. Rebates expected on Year 1 sales rose from 5,000 (25,000 × 20%) to 5,800, and the extra 800 × $10 = $8,000 reduces Year 2 revenue: $2,400,000 - $60,000 - $8,000 = $2,332,000.\n\n**$2,340,000.** This nets the Year 2 rebates correctly but leaves out the $8,000 revision for Year 1 sales, as if it were an expense or a restatement of Year 1. A change in the estimate of a cash rebate adjusts revenue when the estimate changes.\n\n**$2,350,000.** This deducts the rebates paid in Year 2, 5,000 × $10 = $50,000, instead of the rebates expected. Rebates paid reduce the refund liability, and some of these payments were for Year 1 sales, whose revenue was already reduced in Year 1.\n\n**$2,400,000.** This reports gross revenue, as if rebates were an expense. A cash rebate refunds part of the price, so it reduces revenue rather than adding to expense.\n\n| Net sales revenue, Year 2 | Amount |\n|---|---:|\n| Gross sales (30,000 × $80) | $2,400,000 |\n| Rebates expected on Year 2 sales | (60,000) |\n| Increase in rebates expected on Year 1 sales | (8,000) |\n| Net sales revenue | $2,332,000 |",
+      "followups": [
+        "What is Polar's refund liability at December 31, Year 2?",
+        "What if expected Year 1 rebates fell to 4,500?",
+        "How does a cash rebate differ from a premium offer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01212.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests cash rebates as variable consideration. A mail-in rebate gives part of the price back in cash, so Polar never really earns the full $80 on every heater. That makes the rebate a reduction of revenue, not an expense.\n\nThe rule (ASC 606): at the sale, estimate the rebates expected, using an expected value or the most likely amount, recognize revenue net of them, and record a refund liability. Rebates paid reduce the liability. At each reporting date, update the estimate; a change adjusts revenue in the period of the change, not expense.\n\nApplied to Polar's Year 2:\n\n- Gross sales: 30,000 × $80 = $2,400,000.\n- Expected rebates on Year 2 sales: 30,000 × 20% × $10 = $60,000.\n- The Year 1 estimate is revised from 5,000 to 5,800 rebates: 800 × $10 = $8,000 more, which reduces Year 2 revenue.\n- Net sales revenue: $2,400,000 - $60,000 - $8,000 = $2,332,000.\n\nThe 5,000 rebates paid in Year 2 only reduce the refund liability, which ends at (5,800 + 6,000 - 3,000 - 5,000) × $10 = $38,000.\n\nSee [Cash Rebates](/far/liabilities/commitments-and-warranties#cash-rebates).",
+      "followups": [
+        "What entry records the rebates paid in Year 2?",
+        "Would a free gift instead of cash change the accounting?",
+        "What was Polar's net sales revenue for Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01212.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute gross sales.** 30,000 × $80 = $2,400,000.\n2. **Deduct rebates expected on Year 2 sales.** 30,000 × 20% = 6,000 rebates × $10 = $60,000.\n3. **Find the change for Year 1 sales.** Original estimate 25,000 × 20% = 5,000; new estimate 5,800; increase 800 × $10 = $8,000.\n4. **Deduct the change in Year 2.** A revised estimate adjusts revenue in the period of the change.\n5. **Compute net revenue.** $2,400,000 - $60,000 - $8,000 = $2,332,000.\n6. **Leave payments out.** The 5,000 rebates paid reduce the refund liability, not revenue.\n\nThe answer is $2,332,000. On the exam, deduct rebates expected, never rebates paid.",
+      "followups": [
+        "What refund liability remains at December 31, Year 2?",
+        "What if the Year 1 estimate had dropped instead?",
+        "How would Year 1 revenue have been reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01212.mcq-explain-choices": 1,
+    "MCQ-FAR-01212.mcq-concept": 1,
+    "MCQ-FAR-01212.mcq-steps": 1
+  }
+}

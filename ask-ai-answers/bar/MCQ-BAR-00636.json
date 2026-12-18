@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00636",
+  "hash": "12f2796e8342",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00636.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Its equity holders as a group cannot direct its main activities.\" An entity is a VIE if any one of four conditions is true. The stem rules out insufficient equity at risk, and among the choices only the equity holders' lack of power meets another condition.\n\n**Its equity holders as a group cannot direct its main activities.** This is the answer. When the equity holders as a group lack the power to direct the activities that most significantly affect the entity's economic performance, someone other than the owners is really in charge, and the votes no longer show who controls the entity. That makes Kodiak a VIE, whatever the amount of its equity.\n\n**One investor owns 70% of its voting shares and directs it.** This is ordinary control through votes. The equity holders have power, exercised through the 70% investor, which is exactly the situation the voting interest model was built for. Under it, that investor would consolidate Kodiak.\n\n**Its largest equity holder has also made it a subordinated loan.** A subordinated loan is a variable interest, but holding variable interests does not make an entity a VIE. Equity, loans, and guarantees can all be variable interests, and ordinary companies have them too. With sufficient equity at risk and equity holders who have power and economics, Kodiak is not a VIE.\n\n**Its equity holders absorb its losses in proportion to their shares.** This is how equity normally works, and it shows the equity holders have the economics. The VIE condition is the opposite: equity holders as a group that do not absorb the entity's expected losses or do not receive its expected residual returns.",
+      "followups": [
+        "What makes voting rights nonsubstantive?",
+        "Is a guarantee of the entity's debt a variable interest?",
+        "Who would consolidate Kodiak once it is a VIE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00636.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between holding a variable interest and being a variable interest entity, and the four conditions that make an entity a VIE.\n\nA **variable interest** is a contractual, ownership, or other financial interest whose value changes as the entity's net assets change in value: equity, loans and subordinated debt, guarantees, and some fees. Holding one is ordinary. A **VIE** is an entity whose equity holders do not look like ordinary owners, so votes do not show who is in charge, and the VIE model looks past them.\n\nAn entity is a VIE if any one of these is true:\n\n1. **Insufficient equity at risk** to finance its activities without additional subordinated financial support.\n2. **Equity holders lack power:** as a group, they cannot direct the activities that most significantly affect its economic performance.\n3. **Equity holders lack economics:** as a group, they do not absorb its expected losses or receive its expected residual returns.\n4. **Nonsubstantive voting rights:** some investors' votes are out of proportion to their economic interests, and substantially all of the activities involve or are conducted on behalf of an investor with disproportionately few votes.\n\nThe stem rules out the first condition, so the question is which choice meets another one on its own. Equity holders who as a group cannot direct Kodiak's main activities meet the second, whatever the size of their equity. The other choices describe a normal company: one investor in control through a 70% vote, a subordinated loan that is just another variable interest, and equity holders who share losses by their shares. See [Variable Interests and VIEs](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#variable-interests-and-vies).",
+      "followups": [
+        "How is equity at risk measured?",
+        "Can an entity with 20% equity still be a VIE?",
+        "What happens once an entity is found to be a VIE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00636.mcq-explain-choices": 1,
+    "MCQ-BAR-00636.mcq-concept": 1,
+    "MCQ-BAR-00636.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01176",
+  "hash": "44b9de22662d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01176.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether management's control objectives fit the services. In SOC 1®, management states its own control objectives, and the service auditor judges whether they are reasonable in the circumstances; in SOC 2®, the Trust Services Criteria are given.\n\n**Whether system incidents during the period are disclosed.** This runs the wrong way. Disclosing system incidents is a SOC 2® requirement, DC4, with no counterpart in the SOC 1® criteria, so the SOC 1® worksheet drops this row.\n\n**Whether management's control objectives fit the services.** This is the answer. Kodiak's objectives must cover the services likely to be relevant to its clients' internal control over financial reporting, such as claims adjudication and payment and the reports employers use to record plan costs. If a service that feeds clients' financial statements has no objective, the objectives are not reasonable in the circumstances.\n\n**Whether the principal service commitments are presented.** Also SOC 2® only. DC2 asks for the principal service commitments and system requirements; a SOC 1® description has no such criterion, because its control objectives play that role.\n\n**Whether significant changes during the period are described.** Both kinds of Type 2 description must give the relevant details of changes during the period, so this row stays in both worksheets. It is not something SOC 1® adds.\n\n| Row | SOC 1® | SOC 2® |\n|---|---|---|\n| System incidents | No | Yes (DC4) |\n| Principal commitments | No | Yes (DC2) |\n| Criteria not relevant | No | Yes (DC8) |\n| Changes (Type 2) | Yes | Yes (DC9) |\n| Reasonableness of control objectives | Yes | No |\n\nThe number of employers does not affect the answer.",
+      "followups": [
+        "What makes a SOC 1® control objective reasonable?",
+        "Why did Bear Co. need a payroll tax objective?",
+        "What wording does a SOC 1® opinion on the description use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01176.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a SOC 1® comparison differs from a SOC 2® comparison.\n\nThe idea: both comparisons put the draft beside its criteria, row by row, but the criteria come from different places. In SOC 2®, management measures its system against criteria someone else wrote, the Trust Services Criteria, and the description criteria DC1 to DC9 ask about commitments, incidents, and criteria not relevant. In SOC 1®, management writes its own control objectives, so the service auditor has to judge whether they are the right ones.\n\nThe rule: a SOC 1® description is compared with the elements in AT-C section 320, including the services, the control objectives and related controls, CUECs, subservice organizations, and changes during the period in a Type 2 description. The control objectives must be reasonable in the circumstances, which means they cover the services likely to be relevant to user entities' internal control over financial reporting.\n\nApplied here: when the team adapts its SOC 2® worksheet for Kodiak, it drops the rows for incidents (DC4), commitments (DC2), and criteria not relevant (DC8), keeps the rows for services, controls, CUECs, subservice organizations, and changes, and adds the judgment SOC 2® never needed: whether Kodiak's control objectives fit the services that feed its clients' financial statements.\n\nThe chapter's Bear Co. comparison shows that judgment at work: its six objectives left out the payroll tax service it provides to 85.0% of its clients. See [A Shorter SOC 1® Comparison: Bear Co.](/isc/soc-engagements/evaluating-the-system-description#a-shorter-soc-1-comparison-bear-co).",
+      "followups": [
+        "Could a service that affects no financial statements stay out?",
+        "Why are IT general control objectives often needed?",
+        "What happens if management refuses to add an objective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01176.mcq-explain-choices": 1,
+    "MCQ-ISC-01176.mcq-concept": 1
+  }
+}

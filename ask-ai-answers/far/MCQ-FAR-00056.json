@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00056",
+  "hash": "ff5d53fd8a82",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00056.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $160,000. Income from discontinued operations includes the division's operating results, with interest on the debt the buyer assumed, plus the gain on the sale. Head office costs stay in continuing operations.\n\n**$70,000.** This is the income from operations alone: $800,000 - $700,000 - $30,000. The $90,000 gain on the sale is also part of discontinued operations.\n\n**$110,000.** This deducts the $50,000 of head office costs: $160,000 - $50,000. General corporate overhead is not allocated to discontinued operations, even if it used to be charged to the division, because selling the division will not make those costs go away.\n\n**$160,000.** This is the answer. Income from operations is $800,000 - $700,000 - $30,000 = $70,000, and adding the $90,000 gain gives $160,000.\n\n**$190,000.** This leaves out the interest: $800,000 - $700,000 + $90,000. Interest on debt that the buyer assumes is allocated to discontinued operations.",
+      "followups": [
+        "What if the note did not go to the buyer?",
+        "Can Grizzly show the $90,000 gain in the notes?",
+        "Where do the $50,000 of head office costs go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00056.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which costs belong to a discontinued component.\n\nDiscontinued operations show what the company gave up by selling the division, so readers can see what the continuing business will look like without it. A cost goes with the division if it leaves with the division, and stays in continuing operations if it does not.\n\nThe chapter's rules:\n\n- **Interest** on debt that the buyer will assume, or that must be repaid because of the sale, is allocated to discontinued operations. Allocating other interest is permitted but not required.\n- **General corporate overhead** is not allocated to discontinued operations, even if it was charged to the division before. The head office costs the same after the sale.\n- The **gain or loss on disposal** is part of discontinued operations, along with the operating results.\n\n| Grizzly's furniture division, Year 2 | Amount |\n|---|---:|\n| Revenues | $800,000 |\n| Operating expenses | (700,000) |\n| Interest on the note the buyer assumed | (30,000) |\n| Income from operations | 70,000 |\n| Gain on sale | 90,000 |\n| **Income from discontinued operations** | **$160,000** |\n\nThe $50,000 of head office costs stays in income from continuing operations. See [Depreciation, Interest, and Overhead](/far/financial-statement-presentation/income-statement#depreciation-interest-and-overhead).",
+      "followups": [
+        "What if the division had been held for sale since March?",
+        "What if the sale had produced a loss?",
+        "Could Grizzly allocate interest on its other debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00056.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the division's revenues and operating expenses.** $800,000 - $700,000 = $100,000.\n2. **Deduct the interest on the assumed note.** The buyer takes the debt, so its interest goes with the division: $100,000 - $30,000 = $70,000.\n3. **Leave out the head office costs.** General corporate overhead stays in continuing operations, so the $50,000 is not deducted.\n4. **Add the gain on the sale.** $70,000 + $90,000 = $160,000.\n\nIncome from discontinued operations: $160,000 (income taxes are ignored, as the stem says).\n\nOn the exam, ask of each cost whether it goes away with the division. Interest on debt that leaves with it does; head office costs do not.",
+      "followups": [
+        "What if Grizzly's tax rate were 25%?",
+        "Where does the gain fit on the income statement?",
+        "How are the division's Year 1 results presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00056.mcq-explain-choices": 1,
+    "MCQ-FAR-00056.mcq-concept": 1,
+    "MCQ-FAR-00056.mcq-steps": 1
+  }
+}

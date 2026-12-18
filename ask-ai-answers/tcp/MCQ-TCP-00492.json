@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00492",
+  "hash": "15b75b7d73da",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00492.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,600,000. Grizzly meets the size tests, and its $1,500,000 endowment per student falls in the 4% tier: 4% × $40,000,000 = $1,600,000.\n\n**$0.** This requires 3,000 tuition-paying students in the United States. The test is 3,000 tuition-paying students in total, more than half of them in the United States. Grizzly has 3,200 in total, and 1,800 / 3,200 = 56.25%, more than half.\n\n**$560,000.** This applies the single 1.4% rate of the law before 2026: 1.4% × $40,000,000 = $560,000. The rate now depends on the endowment per student, and 1.4% applies only from $500,000 to $750,000 per student.\n\n**$1,600,000.** This is the answer. An endowment of $1,500,000 per student falls between $750,000 and $2,000,000, the 4% tier.\n\n**$3,200,000.** This uses the 8% rate: 8% × $40,000,000 = $3,200,000. The 8% tier applies only when the endowment exceeds $2,000,000 per student.",
+      "followups": [
+        "What if only 1,500 students were in the United States?",
+        "Is a public state university subject to §4968?",
+        "Which other OBBBA change affects exempt employers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00492.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests both parts of §4968, the excise tax on the net investment income of large private colleges and universities, as OBBBA set it for tax years beginning after December 31, 2025: who is subject to it, and at what rate.\n\nFirst, the school must pass every test:\n\n| Test | Requirement | Grizzly |\n|---|---|---|\n| Kind of school | Private college or university | Yes |\n| Size | At least 3,000 tuition-paying students | 3,200 |\n| Location | More than half of them in the United States | 1,800 of 3,200, about 56% |\n| Endowment | At least $500,000 per student | $1,500,000 |\n\nSecond, the rate depends on the endowment per student: 1.4% from $500,000 to $750,000, 4% from $750,000 to $2,000,000, and 8% above $2,000,000.\n\nGrizzly passes all four tests, and $1,500,000 per student falls in the 4% tier. The tax is 4% × $40,000,000 = $1,600,000. The common slip is reading the location test as a second count of 3,000 students in the United States; it is a share, and 1,800 of 3,200 is more than half. Grizzly keeps its exemption: §4968 is one of the excise taxes that apply without revoking it. See [Other Excise Taxes](/tcp/entity-tax-compliance/tax-exempt-organizations#other-excise-taxes).",
+      "followups": [
+        "What if Grizzly had only 2,900 tuition-paying students?",
+        "How did the tax work before OBBBA?",
+        "What is the §4960 tax on pay over $1,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00492.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check the student count.** 3,200 tuition-paying students, at least 3,000. Passes.\n2. **Check the location test.** 1,800 / 3,200 = 56.25%, more than half in the United States. Passes.\n3. **Check the endowment floor.** $1,500,000 per student, at least $500,000. The tax applies.\n4. **Find the tier.** $1,500,000 is between $750,000 and $2,000,000: 4%.\n5. **Compute the tax.** 4% × $40,000,000 = $1,600,000.\n\nAnswer: $1,600,000.\n\nOn the exam, read the U.S. test as a share of the 3,000 or more students, not as a second count of 3,000. The tax needs more than half, and 1,800 of 3,200 clears it.",
+      "followups": [
+        "What if the endowment were $700,000 per student?",
+        "What rate applies at $2,100,000 per student?",
+        "Does owing this tax put Grizzly's exemption at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00492.mcq-explain-choices": 2,
+    "MCQ-TCP-00492.mcq-concept": 2,
+    "MCQ-TCP-00492.mcq-steps": 2
+  }
+}

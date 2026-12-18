@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00689",
+  "hash": "a5650657163e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00689.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Both March 3, Year 2, and August 20, Year 2.\" In revised statements, an entity that is not an SEC filer discloses the evaluation date of the original statements and that of the revised ones.\n\n**Both March 3, Year 2, and August 20, Year 2.** This is the answer. Polar is not an SEC filer, so it must disclose the date through which it evaluated subsequent events. Revised statements are a form of reissued statements, and in them Polar discloses both dates, so readers can tell which events each set reflects.\n\n**Neither date, because Polar is not an SEC filer.** This reverses the disclosure rule. SEC filers need not disclose the date; every other entity must.\n\n**Only March 3, Year 2, the date of the original.** This leaves out the evaluation for the revised statements. Polar evaluated subsequent events for the revision through August 20 and discloses that date as well.\n\n**Only August 20, Year 2, the date of the revision.** This leaves out the date used for the original statements. Without it, readers could not tell which events the original statements reflected.",
+      "followups": [
+        "What counts as revised financial statements?",
+        "Would an SEC filer disclose either date?",
+        "Are events between March 3 and August 20 recognized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00689.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the disclosure rule for evaluation dates with the rule for revised statements.\n\n**The disclosure rule.** An SEC filer evaluates subsequent events through the date its statements are issued and need not disclose that date. Every other entity evaluates them through the date its statements are available to be issued and discloses that date, along with whether it is the issued or the available-to-be-issued date.\n\n**Revised statements.** Statements corrected for an error, or restated for the retrospective application of a new standard, are revised statements, a form of reissued statements. Reissued statements do not recognize events between the original issuance and the reissuance unless GAAP or regulatory requirements call for it. So a reader needs two dates: when the evaluation for the original statements ended, and when the evaluation for the revision ended.\n\n| Statements | Available to be issued | Disclosed in the revised statements? |\n|---|---|---|\n| Original | March 3, Year 2 | Yes |\n| Revised | August 20, Year 2 | Yes |\n\nPolar is not an SEC filer, so it discloses both dates. See [Reissued and Revised Financial Statements](/far/special-topics-and-transactions/subsequent-events#reissued-and-revised-financial-statements).",
+      "followups": [
+        "Does reissuing statements reopen the evaluation window?",
+        "What else besides an error correction makes statements revised?",
+        "What makes statements available to be issued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00689.mcq-explain-choices": 1,
+    "MCQ-FAR-00689.mcq-concept": 1,
+    "MCQ-FAR-00689.mcq-remember": 1
+  }
+}

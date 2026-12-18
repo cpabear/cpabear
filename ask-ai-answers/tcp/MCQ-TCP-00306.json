@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00306",
+  "hash": "ad0ec5c43f6d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00306.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000; $90,000. The dividend is excluded and Cub Supply's $50,000 gain on the distribution is deferred, so CTI is unchanged, and Bear Co. takes the land at its $90,000 fair market value.\n\n**$500,000; $40,000.** The CTI is right, but this gives Bear Co. Cub Supply's $40,000 basis, as if the deferred gain were kept in the land's basis. The receiving member takes distributed property at its fair market value (§301(d)). The group's built-in gain is tracked through Cub Supply's deferred item instead.\n\n**$500,000; $90,000.** This is the answer. Cub Supply's gain, $90,000 - $40,000 = $50,000, is an intercompany item, deferred while the land stays in the group. Bear Co. excludes the $90,000 dividend, so CTI stays at $500,000, and its basis in the land is $90,000.\n\n**$550,000; $90,000.** This recognizes Cub Supply's $50,000 gain now, as §311(b) would for a distribution of appreciated property to an outside shareholder. Between members, the distribution is an intercompany transaction, and the gain is deferred like a gain on an intercompany sale.\n\n**$590,000; $90,000.** This includes the $90,000 dividend in income. A distribution from one member to another is excluded from the recipient's income, and Bear Co. reduces its basis in the Cub Supply stock by $90,000 instead.\n\nCub Supply's $50,000 will be taken into account when Bear Co. sells the land outside the group, or earlier if the acceleration rule applies.",
+      "followups": [
+        "What happens when Bear Co. sells the land for $100,000?",
+        "How much does Bear Co.'s basis in Cub Supply stock fall?",
+        "What if the land were worth less than its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00306.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a distribution of appreciated property from one member to another. It combines the rules for intercompany dividends with the rules for intercompany sales.\n\nIn plain English, handing land to the parent as a dividend is still just moving property between divisions of one company. The group has not dealt with an outsider, so nothing is taxed yet. The built-in gain is not lost, though; it is split between the distributing member's deferred gain and whatever the parent later realizes.\n\nThe rules from the chapter:\n\n| Item | Outside shareholder | Between members |\n|---|---|---|\n| Distributing member's gain | Recognized now (§311(b)) | Intercompany item, deferred |\n| Receiving member's income | Dividend | Excluded |\n| Receiving member's basis in the property | Fair market value (§301(d)) | Fair market value |\n\nApplied here, Cub Supply's $50,000 gain is deferred, Bear Co. excludes the $90,000, and CTI stays at $500,000. Bear Co. takes the land at $90,000 and reduces its basis in the Cub Supply stock by $90,000. When Bear Co. sells the land outside the group, it reports its own gain or loss measured from $90,000, and the matching rule brings in Cub Supply's $50,000 the same year. See [Distributions of Property Between Members](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#distributions-of-property-between-members).",
+      "followups": [
+        "Is a loss on a distribution between members also deferred?",
+        "What if Bear Co. still held the land when Cub Supply left?",
+        "Why does Bear Co. get a fair market value basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00306.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Cub Supply's gain on the distribution.** $90,000 - $40,000 = $50,000.\n2. **Decide whether it is recognized.** The land went to another member and is still in the group, so the gain is an intercompany item and is deferred: $0 in 2026.\n3. **Decide the dividend's treatment.** A distribution from one member to another is excluded from Bear Co.'s income: $0.\n4. **Compute CTI.** $500,000 + $0 + $0 = $500,000.\n5. **Set Bear Co.'s basis in the land.** Fair market value at the distribution: $90,000.\n\nAnswer: $500,000; $90,000.\n\nEvery choice but one has the basis at $90,000, so the real work is on the CTI side. Check two things there: the distributing member's gain (deferred) and the dividend (excluded).",
+      "followups": [
+        "What is Bear Co.'s basis in the Cub Supply stock afterward?",
+        "What would the group report if Bear Co. sold for $120,000?",
+        "How does §311(b) apply outside a consolidated group?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00306.mcq-explain-choices": 1,
+    "MCQ-TCP-00306.mcq-concept": 1,
+    "MCQ-TCP-00306.mcq-steps": 1
+  }
+}

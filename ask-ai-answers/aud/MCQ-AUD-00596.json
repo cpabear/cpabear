@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00596",
+  "hash": "43e5b90af396",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00596.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the report makes reference to a referred-to auditor's audit of a subsidiary. Whatever work the auditor uses, it keeps sole responsibility for the opinion, with one exception: in a group audit, it may divide responsibility by making reference to the audit of a referred-to auditor (AICPA) or another accounting firm (PCAOB).\n\n**Making reference to a referred-to auditor's audit.** This is the answer. The report says that part of the group was audited by another auditor and gives the size of that part, and the opinion on that part rests on the other auditor's report. That is a division of responsibility.\n\n**A qualified opinion's basis paragraph refers to an auditor's specialist.** A modified report may refer to a specialist when that helps explain the modification, but it must then say that the reference does not reduce the auditor's responsibility. The reference explains; it does not divide.\n\n**Using a component auditor on the engagement team.** A component auditor works under the group engagement partner's direction, supervision, and review, and the report does not mention it. Honeycomb takes full responsibility.\n\n**Using Panda's internal auditors for direct assistance.** Direct assistance is performed under Honeycomb's direction, supervision, and review, and Honeycomb keeps sole responsibility for the opinion.\n\nThe specialist choice is the closest trap, because it is the only other choice in which the report mentions someone else.",
+      "followups": [
+        "How does the report describe the referred-to auditor's share?",
+        "What must a report say when it refers to a specialist?",
+        "What is the PCAOB's version of making reference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00596.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the principle that the auditor's responsibility for the opinion cannot be delegated, and its one exception.\n\nThe auditor can use the work of many others: internal auditors, specialists, IT auditors, and component auditors. In each case it evaluates the work and, where applicable, directs, supervises, and reviews it, and it makes all significant judgments. None of that reduces its responsibility.\n\n| Whose work | Mentioned in the report? | Divides responsibility? |\n|---|---|---|\n| Internal auditors, including direct assistance | No | No |\n| IT auditors and component auditors on the engagement team | No | No |\n| Auditor's specialist | Only in a modified report, to explain the modification, with a statement that responsibility is not reduced | No |\n| Referred-to auditor (AICPA) or another accounting firm (PCAOB), by making reference | Yes, with the size of the part it audited | Yes |\n\nMaking reference is the exception because the group auditor does not direct or review the other auditor's work. It relies on that auditor's own report on the component, and the opinion on that part rests on it.\n\nApplied to Honeycomb's audit of Panda: using a component auditor or Panda's internal auditors leaves Honeycomb fully responsible, and a specialist named in a qualified opinion's basis paragraph comes with a statement that the reference does not reduce Honeycomb's responsibility. Only making reference to a referred-to auditor's audit of a subsidiary divides responsibility. See [The Auditor's Responsibility Cannot Be Delegated](/aud/audit-evidence-and-procedures/using-the-work-of-others#the-auditors-responsibility-cannot-be-delegated).",
+      "followups": [
+        "Why can't a specialist be mentioned in an unmodified report?",
+        "Who makes the significant judgments in every audit?",
+        "What conditions must be met to make reference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00596.mcq-explain-choices": 1,
+    "MCQ-AUD-00596.mcq-concept": 1,
+    "MCQ-AUD-00596.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00532",
+  "hash": "a23be5bead97",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00532.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $768,000. With a right of return, Grizzly recognizes revenue only for the consideration it expects to keep: $800,000 less the 4% it expects to refund, $32,000.\n\n**$768,000.** This is the answer: $800,000 - $800,000 × 4% = $768,000. The $32,000 expected refund is a refund liability.\n\n**$777,600.** This reduces revenue by only the cost of the goods expected back: $32,000 × 70% = $22,400, and $800,000 - $22,400 = $777,600. Revenue is reduced by the full $32,000 expected refund. The $22,400 cost is a separate asset for the right to recover the goods, with a matching reduction of cost of goods sold.\n\n**$790,400.** This nets the $32,000 refund liability against the $22,400 asset: $800,000 - ($32,000 - $22,400) = $790,400. The liability and the asset are reported separately, and revenue excludes the whole expected refund.\n\n**$800,000.** This ignores expected returns. When customers can return goods, revenue includes only the consideration the entity expects to be entitled to keep.\n\nThat no goods had been returned by year-end does not change revenue, which rests on the 4% estimate.\n\n```journal\nDr. Accounts receivable[a] 800,000\nCr. Sales revenue[r] 768,000\nCr. Refund liability[l] 32,000\n```",
+      "followups": [
+        "What entry records cost of goods sold and the return asset?",
+        "What if returned goods could not be resold?",
+        "How does an actual return reduce the refund liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00532.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A right of return makes part of the consideration variable: some of the amount billed will be handed back. ASC 606 handles it in three pieces. The seller:\n\n1. Recognizes revenue for the consideration it expects to be **entitled to keep**, excluding estimated returns.\n2. Records a **refund liability** for the amount it expects to refund.\n3. Records an **asset** for its right to recover the products expected back, at their cost, with a matching reduction of cost of sales.\n\nFor Grizzly:\n\n| Item | Computation | Amount |\n|---|---|---:|\n| Expected refunds | $800,000 × 4% | $32,000 |\n| Sales revenue | $800,000 - $32,000 | $768,000 |\n| Right of return asset | $32,000 × 70% | $22,400 |\n| Cost of goods sold | $800,000 × 70% - $22,400 | $537,600 |\n\n```journal\nDr. Cost of goods sold[x] 537,600\nDr. Right of return asset[a] 22,400\nCr. Inventory[a] 560,000\n```\n\nThe refund liability and the return asset are reported separately, not netted. Revenue reflects the full expected refund at selling price, while the cost side moves only the cost of the goods expected back. See [Customer Right of Return](/far/special-topics-and-transactions/revenue-recognition#customer-right-of-return).",
+      "followups": [
+        "How would actual returns in January be recorded?",
+        "What if returns turn out higher than 4%?",
+        "Why isn't the refund liability netted with the return asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00532.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute expected refunds.** $800,000 × 4% = $32,000.\n2. **Compute revenue.** $800,000 - $32,000 = $768,000.\n3. **Record the refund liability.** $32,000, for the cash Grizzly expects to give back.\n4. **Compute the right of return asset.** The cost of the goods expected back: $32,000 × 70% = $22,400.\n5. **Compute cost of goods sold.** Total cost is $800,000 × 70% = $560,000, less $22,400 = $537,600.\n\nGross profit is $768,000 - $537,600 = $230,400, which is 30% of the $768,000 Grizzly expects to keep.\n\nOn the exam, revenue is reduced by the selling price of expected returns, not their cost. Cost enters only the return asset and cost of goods sold.",
+      "followups": [
+        "What entry records the $800,000 of sales?",
+        "How is the return asset used when goods come back?",
+        "What if the expected return rate were 10%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00532.mcq-explain-choices": 1,
+    "MCQ-FAR-00532.mcq-concept": 1,
+    "MCQ-FAR-00532.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01129",
+  "hash": "092c9cb302f0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01129.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Bear halting all work for four months to wait for lower steel prices. Interest is capitalized only while the asset is actively being made ready for use, and a deliberate suspension of substantially all work by the company stops it.\n\n**Halt ordered by a city inspector.** This is an interruption imposed by an outside party. Bear did not choose it, and the project is still under way, so capitalization continues through the three weeks.\n\n**Wait for concrete to cure.** This delay is part of the construction process itself. Curing is one of the activities needed to get the warehouse ready, so capitalization continues.\n\n**Holiday stop.** A one-week break is a brief interruption, and brief interruptions do not stop capitalization.\n\n**Bear halting all work for four months.** This is the answer. Bear chose to stop substantially all activity to wait for better prices, so during those four months no activities to get the warehouse ready are in progress. Capitalization stops until work resumes, and interest for that period is expensed.\n\n| Interruption | Stops capitalization? |\n|---|---|\n| Imposed by an outside party | No |\n| Part of the construction process | No |\n| Brief | No |\n| Deliberate suspension of substantially all work by the company | Yes |",
+      "followups": [
+        "How much interest would Bear expense during the halt?",
+        "What three conditions start interest capitalization?",
+        "What if Bear kept working at a reduced pace instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01129.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when the capitalization period pauses. Interest is capitalized because the money spent on an asset under construction is tied up while the asset is being made ready. If the company itself stops that work, the asset is just sitting there, and the interest is no longer a cost of getting it ready.\n\nThe rule: interest is capitalized only during the capitalization period, which begins when expenditures have been made, activities to get the asset ready are in progress, and interest cost is being incurred. It ends when the asset is substantially complete and ready for its intended use. If the company **deliberately suspends substantially all work**, capitalization stops until work resumes. Three kinds of pauses do **not** stop it: brief interruptions, interruptions imposed by outside parties, and delays that are part of the construction process.\n\nApplied to Bear's warehouse: the inspector's three-week halt is imposed by an outside party, the concrete curing is part of the construction process, and the holiday week is brief, so interest keeps being capitalized through all three. Bear's own four-month halt to wait for lower steel prices is a deliberate suspension, so interest for those four months is expensed.\n\nSee [When Capitalization Begins and Ends](/far/assets/property-plant-and-equipment#when-capitalization-begins-and-ends).",
+      "followups": [
+        "Does capitalization continue once the warehouse is ready but unused?",
+        "What if a supplier's strike halted the work?",
+        "Is interest earned on idle loan proceeds subtracted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01129.mcq-explain-choices": 1,
+    "MCQ-FAR-01129.mcq-concept": 1,
+    "MCQ-FAR-01129.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01327",
+  "hash": "d835f1daa673",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01327.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. From the group's point of view, the goods cost $120,000, and the only sale that counts is Polar's sale of 75% of them to outside customers.\n\n**$30,000.** This is Polar's own profit: $150,000 of outside sales less the $120,000 Polar paid Bear for the goods it sold (75% × $160,000). It ignores Bear's markup on those goods. Once Polar sold them to outsiders, Bear's $30,000 of profit on them (75% × $40,000) was earned by the group too.\n\n**$40,000.** This is Bear's profit on its sale to Polar. That sale is inside the group and is eliminated, so by itself it produces no profit, and this amount ignores Polar's sales to outside customers, which are the group's real sales.\n\n**$60,000.** This is the answer. The group's sales to outsiders are $150,000, and the group's cost of the goods sold is 75% × $120,000 = $90,000. Gross profit is $150,000 - $90,000 = $60,000.\n\n**$70,000.** This adds Bear's $40,000 and Polar's $30,000. But 25% of the goods are still in Polar's inventory, so $10,000 (25% × $40,000) of Bear's profit is unrealized and must be deferred: $70,000 - $10,000 = $60,000.\n\nThe 80% ownership is a distractor. Intercompany profit is eliminated in full, and because this sale is downstream, the whole $10,000 deferral reduces Bear's share of income, not the noncontrolling interest's.",
+      "followups": [
+        "What are consolidated sales and cost of goods sold here?",
+        "When is the deferred $10,000 recognized?",
+        "How would an upstream sale change the noncontrolling interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01327.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a downstream intercompany inventory sale is eliminated in consolidation.\n\nThe idea: a group cannot earn a profit selling to itself. Bear's sale to Polar only moves goods within the group, so the group earns its profit only when the goods are sold to outside customers. Profit on goods still inside the group at year-end is unrealized.\n\nThe rule: consolidation eliminates the intercompany sale and the related cost of goods sold, and eliminates the unrealized profit in ending inventory by increasing cost of goods sold and reducing inventory. In a downstream sale (parent to subsidiary), the parent recorded the profit, so the whole elimination reduces the parent's share of income.\n\nApplied here:\n\n- Eliminate the $160,000 sale and $160,000 of cost of goods sold.\n- Unrealized profit in Polar's ending inventory: 25% × ($160,000 - $120,000) = $10,000.\n- Combined gross profit of $40,000 (Bear) + $30,000 (Polar) = $70,000, less $10,000, is $60,000.\n\nThat matches the group's view: $150,000 of outside sales less the $90,000 the goods cost the group.\n\nSee [Downstream Sale (Parent to Subsidiary)](/far/special-topics-and-transactions/consolidated-financial-statements#downstream-sale-parent-to-subsidiary).",
+      "followups": [
+        "What journal entries eliminate this intercompany sale?",
+        "What amount of this inventory appears on the consolidated balance sheet?",
+        "Does the noncontrolling interest share in this deferral?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01327.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the group's view.** Treat Bear and Polar as one company that bought goods for $120,000 and sold some of them to outsiders.\n2. **Find outside sales.** Polar sold 75% of the goods to customers for $150,000.\n3. **Find the group's cost of those goods.** 75% × $120,000 = $90,000.\n4. **Compute gross profit.** $150,000 - $90,000 = $60,000.\n5. **Check with the worksheet.** Combined gross profit: Bear $160,000 - $120,000 = $40,000; Polar $150,000 - $120,000 = $30,000; total $70,000. Unrealized profit: 25% × $40,000 = $10,000. $70,000 - $10,000 = $60,000.\n\nConsolidated gross profit on these goods is $60,000. On the exam, ignore the ownership percentage when eliminating intercompany profit; it matters only for who bears the elimination.",
+      "followups": [
+        "What is consolidated cost of goods sold for these goods?",
+        "How does next year's worksheet treat the $10,000?",
+        "What if Polar had sold all the goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01327.mcq-explain-choices": 1,
+    "MCQ-FAR-01327.mcq-concept": 1,
+    "MCQ-FAR-01327.mcq-steps": 1
+  }
+}

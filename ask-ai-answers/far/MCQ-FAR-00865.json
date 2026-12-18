@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00865",
+  "hash": "fd59d1df1def",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00865.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 40.0%. The dividend payout ratio is dividends per common share divided by EPS. Basic EPS subtracts the preferred dividends: ($650,000 - $50,000) ÷ 200,000 = $3.00, and the payout ratio is $1.20 ÷ $3.00 = 40.0%.\n\n**2.7%.** This divides the dividend per share by the $45 market price: $1.20 ÷ $45. That is the dividend yield. The payout ratio compares dividends with earnings, not with the price of the stock.\n\n**36.9%.** This uses EPS of $650,000 ÷ 200,000 = $3.25, without subtracting the preferred dividends: $1.20 ÷ $3.25. EPS measures the earnings available to common shareholders, so the $50,000 of preferred dividends comes off first.\n\n**40.0%.** This is the answer. Grizzly paid out 40% of the earnings available to its common shareholders and kept the other 60%.\n\n**44.6%.** This divides all dividends, preferred included, by net income: ($50,000 + $1.20 × 200,000) ÷ $650,000 = $290,000 ÷ $650,000. The payout ratio measures the share of common earnings paid to common shareholders, so the preferred dividends come out of earnings rather than being counted as part of the payout.\n\nThe $45 market price is there to distract. It is used in the price-to-earnings ratio ($45 ÷ $3.00 = 15.0) and in the dividend yield, not in the payout ratio.",
+      "followups": [
+        "How do the payout ratio and dividend yield connect?",
+        "What if Grizzly had issued more shares midyear?",
+        "Can I compute the payout ratio from total dollars instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00865.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The dividend payout ratio shows what share of the earnings available to common shareholders a company pays out as common dividends. The rest is retained in the business.\n\nDividend payout ratio = dividends per common share ÷ EPS\n\nBoth parts belong to the common shareholders. EPS here is basic EPS, (net income - preferred dividends) ÷ weighted average common shares, so the preferred dividends come out of earnings before the comparison. They are a claim that ranks ahead of the common shareholders, not part of the common payout.\n\nFor Grizzly:\n\n| Step | Calculation | Result |\n|---|---|---:|\n| Earnings available to common | $650,000 - $50,000 | $600,000 |\n| Basic EPS | $600,000 ÷ 200,000 shares | $3.00 |\n| Payout ratio | $1.20 ÷ $3.00 | 40.0% |\n\nThe same answer comes from totals: common dividends of $1.20 × 200,000 = $240,000, divided by $600,000 of earnings available to common, is 40.0%. Grizzly paid out 40% and kept 60%.\n\nThe market price belongs to two other ratios: the P/E ratio ($45 ÷ $3.00 = 15.0) and the dividend yield ($1.20 ÷ $45 = 2.7%), which compares the dividend with the price rather than with earnings. Whether a payout ratio is high or low \"enough\" depends on the company's dividend policy. See [Dividend Payout Ratio](/far/specialized-reporting/financial-ratio-analysis#dividend-payout-ratio).",
+      "followups": [
+        "Why does basic EPS use weighted average shares?",
+        "Does a high payout ratio mean a company is healthy?",
+        "How does the payout ratio relate to the P/E ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00865.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find earnings available to common shareholders.** $650,000 - $50,000 = $600,000.\n2. **Compute basic EPS.** The 200,000 shares were outstanding all year, so the weighted average is 200,000: $600,000 ÷ 200,000 = $3.00.\n3. **Divide the dividend per share by EPS.** $1.20 ÷ $3.00 = 40.0%.\n4. **Check with totals.** Common dividends are $1.20 × 200,000 = $240,000, and $240,000 ÷ $600,000 = 40.0%. Grizzly kept the other 60%.\n\nThe $45 market price is not used.\n\nOn the exam, any ratio built on EPS needs the preferred dividends subtracted first, so check the stem for preferred stock before you compute EPS.",
+      "followups": [
+        "What would Grizzly's dividend yield be?",
+        "What would Grizzly's P/E ratio be?",
+        "What if Grizzly had no preferred stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00865.mcq-explain-choices": 1,
+    "MCQ-FAR-00865.mcq-concept": 1,
+    "MCQ-FAR-00865.mcq-steps": 1
+  }
+}

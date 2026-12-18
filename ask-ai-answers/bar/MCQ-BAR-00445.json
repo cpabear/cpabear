@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00445",
+  "hash": "dd335550d21a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00445.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($200,000). With the required real rate unchanged, the Fisher relationship says nominal rates rise by about the 1-point rise in expected inflation, and the portfolio's value changes by about -4.0 × 0.01 × $5,000,000 = -$200,000.\n\n**($200,000).** This is the answer. A modified duration of 4.0 means about a 4% change in value for each 1-point change in rates, and 4% × $5,000,000 = $200,000. Rates rise, so the value falls.\n\n**($50,000).** This applies the 1% change in rates to the portfolio's value without the duration multiplier: 0.01 × $5,000,000 = $50,000. Duration is what turns a change in rates into a change in price.\n\n**$0.** This assumes that an unchanged real rate leaves bond prices unchanged. But bond prices respond to nominal rates. The bonds' payments are fixed in nominal dollars, so when expected inflation rises, investors demand a higher nominal yield to keep the same real return, and the price of existing bonds falls.\n\n**$200,000.** This moves the value the wrong way. Bond prices move inversely to interest rates, so a rise in rates lowers the portfolio's value.",
+      "followups": [
+        "What if expected inflation fell by 1 point instead?",
+        "How does inflation erode a bondholder's real return?",
+        "What if the duration given were Macaulay duration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00445.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question joins two rules from the chapter: the Fisher relationship and duration.\n\nThe idea: a bond's payments are fixed in nominal dollars. If investors come to expect more inflation, those fixed dollars will buy less, so investors want a higher nominal yield to earn the same real return. The only way an existing bond can offer a higher yield is for its price to fall.\n\n**Rule 1, the Fisher relationship.** Real rate ≈ nominal rate - inflation rate, so nominal rate ≈ real rate + inflation rate. If the required real rate stays the same and expected inflation rises 1 point, the nominal rate rises about 1 point.\n\n**Rule 2, duration.** Approximate price change = -duration × change in interest rate × bond price, using modified duration.\n\n| Step | Computation | Result |\n|---|---|---:|\n| Change in nominal rate | Real rate unchanged + 1 point of inflation | +0.01 |\n| Change in value | -4.0 × 0.01 × $5,000,000 | -$200,000 |\n\nThat is why the answer is a $200,000 decrease. It shows how inflation erodes the value of fixed-income investments, as the chapter's table of inflation effects says: it erodes the real return of bondholders. Longer-duration portfolios would lose more for the same rise in expected inflation. See [Interest Rate Risk](/bar/business-analysis-prospective/economic-and-market-influences#interest-rate-risk).",
+      "followups": [
+        "Why does fixed-rate debt benefit borrowers during inflation?",
+        "How would shorter-maturity bonds change the loss?",
+        "What is the exact Fisher relationship?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00445.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Translate the inflation change into a rate change.** Nominal rate ≈ real rate + expected inflation. The real rate is unchanged and inflation rises 1 point, so the nominal rate rises about 1 point, or +0.01.\n2. **Use the duration given.** It is already a modified duration of 4.0, so no conversion is needed.\n3. **Apply the formula.** -4.0 × 0.01 × $5,000,000 = -$200,000.\n4. **Check the direction.** Rates rose, so the value fell.\n\nThe answer is ($200,000).\n\nOn the exam, a duration labeled modified goes straight into the formula. A Macaulay duration given with a yield must first be divided by one plus the yield.",
+      "followups": [
+        "What if expected inflation rose 2 points?",
+        "What would the portfolio be worth after the change?",
+        "What if the real rate also rose 0.5 point?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00445.mcq-explain-choices": 1,
+    "MCQ-BAR-00445.mcq-concept": 1,
+    "MCQ-BAR-00445.mcq-steps": 1
+  }
+}

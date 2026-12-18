@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00460",
+  "hash": "a884f2cf6f12",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00460.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Risk assessment procedure; substantive procedure.\" Both are analytical procedures, but each type of procedure is classified by its purpose, and these two have different purposes.\n\n**Risk assessment procedure; test of controls.** The first half is right. The second is not: comparing recorded interest expense with an expectation built from average debt and average rate evaluates an amount. It gives no evidence about whether a control operated, which is what a test of controls is for.\n\n**Risk assessment procedure; substantive procedure.** This is the answer. The gross margin comparison, done early, was performed to identify where misstatements could occur, a risk assessment purpose. The interest expense comparison develops an expectation of a recorded amount and compares it with what was recorded, which tests whether the amount is misstated, a substantive purpose.\n\n**Substantive procedure; risk assessment procedure.** This reverses the two purposes. The margin comparison was performed to find risks, not to test a balance, and the interest comparison tests a recorded amount rather than looking for where risks lie.\n\n**Substantive procedure; substantive procedure.** The interest comparison is substantive, but the gross margin comparison is not. It was done to identify areas where misstatements could occur, so it is a risk assessment procedure, which produces evidence but not enough on its own to support the opinion.\n\nThe timing in the stem, \"early in the audit\" and \"near year-end,\" hints at the purposes, but purpose, not timing, decides the label.",
+      "followups": [
+        "Can analytical procedures ever serve as tests of controls?",
+        "Is a risk assessment procedure's result still audit evidence?",
+        "Why aren't risk assessment procedures enough for the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00460.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: the flow of evidence through an audit, and the seven types of audit procedures.\n\n**The flow of evidence.** The auditor first performs risk assessment procedures to identify where material misstatements could occur. Those procedures produce evidence, but not enough on their own. The auditor then performs further audit procedures in response to the assessed risks: tests of controls and substantive procedures.\n\n**The types of procedures.** The standards describe seven types: inspection, observation, external confirmation, recalculation, reperformance, analytical procedures, and inquiry. Each can be used as a risk assessment procedure, a test of controls, or a substantive procedure, depending on its purpose. The type says what the auditor does; the purpose says which role it plays.\n\n| Bear Co. procedure | Type | Purpose | Role |\n|---|---|---|---|\n| Monthly gross margin by product line compared with the prior year | Analytical procedure | Identify where misstatements could occur | Risk assessment procedure |\n| Expected interest expense from average debt and rate compared with the recorded amount | Analytical procedure | Test whether a recorded amount is misstated | Substantive procedure |\n\nNeither procedure gives evidence about whether a control operated, so neither is a test of controls.\n\nSo the two are, respectively, a risk assessment procedure and a substantive procedure. See [Audit Procedures for Obtaining Evidence](/aud/audit-evidence-and-procedures/audit-evidence#audit-procedures-for-obtaining-evidence).",
+      "followups": [
+        "Which procedures count as further audit procedures?",
+        "What are the two kinds of substantive procedures?",
+        "Could the margin comparison ever be substantive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00460.mcq-explain-choices": 1,
+    "MCQ-AUD-00460.mcq-concept": 1,
+    "MCQ-AUD-00460.mcq-remember": 1
+  }
+}

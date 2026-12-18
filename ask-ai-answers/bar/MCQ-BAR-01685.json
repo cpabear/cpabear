@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01685",
+  "hash": "4a3e663f781b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01685.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"In the nonmajor column, with condensed statements in the notes.\" The toll bridge is a segment, and because its fund is nonmajor, its own results appear nowhere else in the statements.\n\n**In its own column, because every segment is a major fund.** Being a segment has nothing to do with being major. A fund is major when one element passes both the 10% and the 5% tests, or when the government chooses to present it as major. The toll bridge fund did neither, so it is combined with the other nonmajor enterprise funds.\n\n**In the nonmajor column, with no segment disclosure.** This stretches the exemption too far. Segment disclosure is skipped only when a fund is itself the segment and is reported as a major fund, because its own column then shows bondholders what they need. In the nonmajor column, the bridge's numbers are blended with other funds'.\n\n**In the nonmajor column, with condensed statements in the notes.** This is the answer. The bridge has revenue bonds with a pledged revenue stream (tolls), and an external party, the indenture, requires separate accounts. Those two facts make it a segment, and its nonmajor fund does not qualify for the exemption.\n\n**In the nonmajor column, with a note describing only its services.** The description of goods or services is only part of the disclosure. The notes also present condensed versions of the segment's three statements: a statement of net position, a statement of revenues, expenses, and changes in net position, and a statement of cash flows.",
+      "followups": [
+        "What if the bridge fund were reported as a major fund?",
+        "Does management tracking an activity separately create a segment?",
+        "What makes an enterprise fund major?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01685.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests segment information: when an activity in an enterprise fund must be shown on its own in the notes.\n\nThe idea comes from bondholders. Revenue bonds are repaid from one activity's revenues, so their holders need that activity's results. When those results are blended with others in the fund statements, the notes supply them.\n\nThe rule has two parts. A segment is an identifiable activity, reported as or within an enterprise fund, that:\n\n1. Has revenue bonds or other debt outstanding, with a revenue stream pledged in support of that debt, and\n2. Is required by an external party, such as a bond indenture, to account separately for its revenues, expenses, gains and losses, assets, and liabilities.\n\nFor each segment, the notes describe its goods or services and present a condensed statement of net position, a condensed statement of revenues, expenses, and changes in net position, and a condensed statement of cash flows. The one exemption is a fund that is itself the segment and is reported as a major fund, since its own column already shows the same information.\n\nApplied to Bear City: the toll bridge's bonds are payable solely from tolls, and the indenture requires separate accounts, so it is a segment. Its fund holds nothing else, but the fund is nonmajor, so it sits in the combined nonmajor column. The exemption does not apply, and the notes present the condensed statements.\n\nSee [Segment Information](/bar/governmental-financial-statements/proprietary-funds-financial-statements#segment-information).",
+      "followups": [
+        "Can general obligation bonds ever make an activity a segment?",
+        "Can Bear City simply choose to report the bridge as major?",
+        "What if the bridge shared a fund with a parking garage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01685.mcq-explain-choices": 1,
+    "MCQ-BAR-01685.mcq-concept": 1
+  }
+}

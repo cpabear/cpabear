@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00409",
+  "hash": "19355796f869",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00409.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is cutoff. Under FOB shipping point terms, control passes to the customer when the goods leave the warehouse, so the sale belongs in the period in which they ship. Dating the invoice with the ship date records it in that period.\n\n**Classification.** Classification concerns whether a sale is recorded in the proper account. The invoice date decides the period, not the account.\n\n**Completeness.** Completeness is about whether every shipment is invoiced at all, and it is addressed by controls such as a review of a report of shipments with no matching invoice. Dating an invoice correctly does nothing for a shipment that was never invoiced.\n\n**Cutoff.** This is the answer. A shipment on December 31 must be recorded as a December sale, whenever the invoice reaches the ledger. The ship date ties each sale to the right period.\n\n**Occurrence.** Occurrence is addressed by another feature of the same control: creating invoices only from confirmed shipments, so that every recorded sale happened. The date decides when the sale is recorded, not whether it happened.\n\nThe question shows that one automated control can address several assertions, each through a different feature.",
+      "followups": [
+        "Which feature of the control addresses accuracy?",
+        "What controls make sure every shipment is invoiced?",
+        "What is the limit of an invoicing control like this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00409.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the features of one automated control map to different assertions.\n\nAn automated invoicing control does several things at once, and each addresses its own assertion:\n\n| Feature of the control | What could go wrong | Assertion |\n|---|---|---|\n| Invoices only confirmed shipments | Billing for goods not shipped | Occurrence |\n| Bills shipped quantities at sales order prices | Wrong quantities or prices | Accuracy |\n| Dates each invoice with the ship date | Sale recorded in the wrong period | Cutoff |\n\nThe cutoff feature depends on the sales terms. Under FOB shipping point terms, title and control pass to the customer when the goods leave the warehouse, so the sale belongs in the period in which they ship. A shipment on December 31 is a December sale, whenever the invoice reaches the ledger.\n\nThe control does not address completeness: a shipment that never reaches the ERP is never invoiced, however it would have been dated. That takes a separate control, such as a review of shipments with no matching invoice. Nor does the date affect classification, which is about recording the sale in the right account.\n\nFor Ursa, the feature in question is the ship date on each invoice, so it addresses cutoff. Control C4 in the Bear Co. case has the same design. See [The Client's Process Narrative](/aud/internal-control/controls-in-business-processes#the-clients-process-narrative).",
+      "followups": [
+        "Why can C4 bill only shipments that reach the ERP?",
+        "How does a shipments-not-invoiced review address completeness?",
+        "Which assertion does a credit check address?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00409.mcq-explain-choices": 1,
+    "MCQ-AUD-00409.mcq-concept": 1,
+    "MCQ-AUD-00409.mcq-remember": 1
+  }
+}

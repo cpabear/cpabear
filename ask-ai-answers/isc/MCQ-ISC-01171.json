@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01171",
+  "hash": "fe41b8a61a76",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01171.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as other information, in management's own words. Deviations stay in the results of tests, and management may explain what it did about them in a section the opinion does not cover.\n\n**In the results of tests, in place of the two deviations.** The description of tests of controls and results belongs to the service auditor, and it reports what happened during the period. The scans were missed in two months, and fixing the control in September does not change that. The deviations stay, even though the criteria were judged met.\n\n**As other information, in management's own words.** This is the answer. Management may explain its corrective action, here naming a backup analyst to run the scans during absences, as other information that the service auditor's opinion does not cover. Readers then see both the deviations and the response.\n\n**In the description, as a control that operated all year.** The backup analyst arrangement began in September. Describing it as operating for the whole period would state something untrue, a misstatement of fact in the description.\n\n**In the opinion, as the reason the criteria were met.** The opinion states the service auditor's conclusions. Management's account of its fix is not part of it, and the conclusion that the criteria were met rests on the service auditor's own evaluation of the deviations.\n\nThe contrast to remember: a description misstatement that management corrects before the report is issued leaves no trace in the report, because the opinion addresses the description as finally presented. A deviation always stays in the results.",
+      "followups": [
+        "Why do corrected description misstatements leave no trace?",
+        "What if the deviations meant the criteria were not met?",
+        "Would a corrected CUEC omission appear in the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01171.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how corrections and deviations are treated differently in a Type 2 report.\n\nThe idea: the report tells users two different things. The description says what the system is, and the opinion addresses it as finally presented. The results of tests say what happened when the service auditor tested the controls during the period. A fix changes the system going forward, but it cannot change what already happened.\n\nThe rule: a description misstatement that management corrects before the report is issued is not mentioned anywhere in the service auditor's report. Deviations are different. The service auditor's description of tests of controls and results reports the deviations it found, even when management later fixed the control and even when the service auditor concluded that the criteria were met despite them. Management may explain its corrective action in its own words, as other information that the opinion does not cover, but the deviation stays in the results.\n\nApplied here: Bear Co. missed 2 of its 12 monthly scans before naming a backup analyst in September. The two missed scans are reported in the results of tests. Bear Co. cannot have them replaced by its fix, cannot describe the backup arrangement as operating all year, and cannot place its explanation inside the opinion. It can present its response as other information, in its own words.\n\nSee [When Management Corrects the Description](/isc/soc-engagements/evaluating-the-system-description#when-management-corrects-the-description).",
+      "followups": [
+        "Does the opinion cover management's other information?",
+        "How is a control that was never performed reported?",
+        "What if Bear Co. corrected a description misstatement instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01171.mcq-explain-choices": 1,
+    "MCQ-ISC-01171.mcq-concept": 1
+  }
+}

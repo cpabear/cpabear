@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01192",
+  "hash": "c177401c435b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01192.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,300,000. A pass-through grant is revenue of the government that receives it, unless that government is only a cash conduit. Grizzly is directly involved in the shelter grant but only forwards the school aid.\n\n**$500,000.** This treats the shelter grant as money merely passed through. The county pays 20% of the shelter costs from its own resources and is liable for any costs the grantor disallows. Matching and bearing that risk are direct financial involvement, so the $800,000 is the county's revenue, and its payments to the nonprofits are expenses.\n\n**$1,300,000.** This is the answer: the $800,000 shelter grant plus the $500,000 of unrestricted aid. The $1,200,000 of school aid is excluded.\n\n**$1,500,000.** This adds the county's $200,000 share of the shelter costs: $1,300,000 + $200,000. The federal grant covers 80%, so total costs are $800,000 ÷ 80% = $1,000,000, and the county's 20% is $200,000. The county pays it from its own resources, so it is an expense, not grant revenue.\n\n**$2,500,000.** This adds the $1,200,000 of school aid. The county only forwards checks the state made out, in amounts the state sets, with no administrative or direct financial involvement. It is a cash conduit and reports that money in a custodial fund.",
+      "followups": [
+        "What if the county chose which school districts got the aid?",
+        "How does the county report its payments to the nonprofits?",
+        "What is the school aid's custodial fund used for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01192.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a government that passes grant money along reports it as its own revenue.\n\nA **pass-through grant** is one a government receives and then passes to, or spends on behalf of, a secondary recipient. The general rule: the receiving government reports the grant as its own, revenue when the eligibility requirements are met and expenditures or expenses when it pays the secondary recipients. The exception is a **cash conduit**, a government that only transmits the grantor's money with:\n\n- no administrative involvement, such as choosing the recipients or monitoring their compliance, and\n- no direct financial involvement, such as matching the grant or being liable for disallowed costs.\n\nA cash conduit reports the money in a custodial fund, not as revenue.\n\n| Receipt | Involvement | Revenue |\n|---|---|--:|\n| Shelter grant | Direct financial: matches 20% and is liable for disallowed costs | $800,000 |\n| School aid | None: forwards the state's checks in the state's amounts | 0 |\n| Unrestricted aid | For the county's own operations | 500,000 |\n| Total | | $1,300,000 |\n\nEither kind of involvement is enough to make a pass-through grant the government's revenue, and the shelter grant has direct financial involvement. See [Pass-Through Grants and On-Behalf Payments](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#pass-through-grants-and-on-behalf-payments).",
+      "followups": [
+        "Does monitoring recipients alone make the grant county revenue?",
+        "Where is the school aid reported?",
+        "How are the payments to the shelters classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01192.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the shelter grant.** The county matches 20% and is liable for disallowed costs: direct financial involvement. It is county revenue: $800,000.\n2. **Test the school aid.** The county forwards the state's checks, in the state's amounts, with no other role: a cash conduit. The money goes in a custodial fund and is not revenue.\n3. **Unrestricted aid.** It is for the county's own operations, with all eligibility requirements met: revenue of $500,000.\n4. **Leave out the county's match.** The $200,000 it pays from its own resources is an expense, not grant revenue.\n5. **Total.** $800,000 + $500,000 = $1,300,000.\n\nThe answer is $1,300,000.\n\nOn the exam, look for any sign of involvement: choosing recipients, monitoring them, matching, or bearing disallowed costs. One is enough to make a pass-through grant the government's revenue.",
+      "followups": [
+        "What would the county's expenses for the shelter program be?",
+        "What if the state set amounts but the county monitored compliance?",
+        "Would the school aid ever appear in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01192.mcq-explain-choices": 1,
+    "MCQ-BAR-01192.mcq-concept": 1,
+    "MCQ-BAR-01192.mcq-steps": 1
+  }
+}

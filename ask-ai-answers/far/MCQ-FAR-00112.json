@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00112",
+  "hash": "ba8d6e31b068",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00112.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $750,000. A not-for-profit entity reports cash contributions that donors restrict for long-term purposes, such as acquiring a building or adding to an endowment, as financing inflows. Bruin has two: the $250,000 building gift and the $500,000 endowment gift.\n\n**$500,000.** This counts only the endowment gift. A gift restricted to acquiring a long-lived asset, such as the community center, is also restricted for a long-term purpose, so it is a financing inflow too.\n\n**$750,000.** This is the answer: $250,000 + $500,000.\n\n**$810,000.** This adds the literacy program gift: $750,000 + $60,000. A donor restriction alone does not make a gift financing. This one is restricted to the current year's program, a current operating purpose, so the cash is an operating inflow.\n\n**$1,210,000.** This treats every contribution as financing: $400,000 + $250,000 + $500,000 + $60,000. Gifts with no donor restrictions support current operations, so they are operating inflows.\n\nThe other $460,000 ($400,000 + $60,000) is reported in operating activities.",
+      "followups": [
+        "Why is the literacy gift operating if it is restricted?",
+        "How are payments to build the community center classified?",
+        "Would a donated building appear in the statement of cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00112.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one notable difference in a not-for-profit's statement of cash flows. A nongovernmental not-for-profit uses the same three sections as a business, but cash contributions that donors restrict for long-term purposes are **financing** inflows, not operating.\n\nThe idea is that such gifts build the organization's long-term capital rather than pay for the current year's activities. Two kinds of restriction qualify:\n\n- Gifts restricted to acquiring or building a long-lived asset, such as a building\n- Gifts the donor requires to be held as an endowment\n\nEvery other cash contribution, whether unrestricted or restricted to a current purpose, is an operating inflow.\n\n| Bruin's contribution | Restriction | Section |\n|---|---|---|\n| $400,000 of gifts | None | Operating |\n| $250,000 for the community center | Long-term: a building | Financing |\n| $500,000 permanent endowment | Long-term: an endowment | Financing |\n| $60,000 for this year's literacy program | Current purpose | Operating |\n\nSo financing inflows are $250,000 + $500,000 = $750,000. What decides the section is the purpose of the restriction, not whether a restriction exists. See [Classifications That Are Easy to Get Wrong](/far/financial-statement-presentation/statement-of-cash-flows#classifications-that-are-easy-to-get-wrong).",
+      "followups": [
+        "How would a gift restricted to buying vans be classified?",
+        "Are unrestricted gifts always operating inflows?",
+        "Where is cash invested for the endowment reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00112.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Know the test.** For a not-for-profit, a cash contribution is a financing inflow only when the donor restricts it to a long-term purpose: acquiring a long-lived asset or adding to an endowment.\n2. **Unrestricted gifts, $400,000.** No restriction: operating.\n3. **Community center gift, $250,000.** Restricted to building a long-lived asset: financing.\n4. **Endowment gift, $500,000.** Required to be held as a permanent endowment: financing.\n5. **Literacy program gift, $60,000.** Restricted, but to a current-year program, a current purpose: operating.\n6. **Add the financing inflows.** $250,000 + $500,000 = $750,000.\n\nAs a check, the operating inflows are $400,000 + $60,000 = $460,000, and $750,000 + $460,000 = $1,210,000, so every gift is reported in one section or the other.\n\nOn the exam, \"restricted\" is not the trigger. Ask what the restriction is for: a long-lived asset or an endowment means financing.",
+      "followups": [
+        "Why is the endowment gift financing rather than operating?",
+        "Which sections does a not-for-profit statement of cash flows use?",
+        "How does a business classify cash from issuing stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00112.mcq-explain-choices": 1,
+    "MCQ-FAR-00112.mcq-concept": 1,
+    "MCQ-FAR-00112.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00264",
+  "hash": "a3f8e45e0082",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00264.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a cashier who refuses vacation and guards her duties from others. Refusing vacation and keeping others away from one's work are behaviors of an employee hiding a theft that someone else doing the job would discover.\n\n**A cashier who refuses vacation and guards her duties from others.** This is the answer. These are employee behavior risk factors, and they point to misappropriation. A cashier handles cash, and a substitute doing her job for a week might find a shortage or the false entries covering it.\n\n**Executive bonuses that depend heavily on meeting an aggressive earnings target.** Compensation tied to aggressive targets is a financial pressure on management. It is a risk factor for fraudulent financial reporting, not for theft.\n\n**Significant related party transactions outside the normal course of business.** Complex or unusual transactions such as these are risk factors for fraudulent financial reporting.\n\n**Management's excessive interest in maintaining or increasing the stock price.** Excessive interest in the stock price is an attitude risk factor for fraudulent financial reporting by management.\n\nThree of the four choices are about management making the statements look better. Only the cashier is about someone taking something.",
+      "followups": [
+        "What other employee behaviors suggest misappropriation?",
+        "Does a fraud risk factor mean fraud has occurred?",
+        "Why are mandatory vacations a control against theft?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00264.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests fraud risk factors and the kind of fraud each one points to. Fraud risk factors are events or conditions that indicate an incentive or pressure to commit fraud, an opportunity to commit it, or an attitude or rationalization that justifies it. A risk factor does not mean fraud has occurred, but the auditor must consider each one.\n\nThe chapter groups them, and most groups point to fraudulent financial reporting by management:\n\n| Category | Examples | Points mainly to |\n|---|---|---|\n| Financial pressure | Compensation heavily tied to aggressive targets | Fraudulent financial reporting |\n| Complex or unusual transactions | Significant related party transactions outside the normal course of business | Fraudulent financial reporting |\n| Attitude | Excessive interest in the stock price | Fraudulent financial reporting |\n| Employee behavior | Living beyond one's means, refusing to take vacation, guarding duties from others | Misappropriation of assets |\n\nEmployee behavior points to theft because of what it hides. An employee who is stealing and covering it with false records cannot let anyone else do the job, even for a week, because a substitute might find the shortage.\n\nAt Polar, the executive bonuses, the related party transactions, and management's focus on the stock price all suggest a pressure or attitude to make the statements look better. The cashier who refuses vacation and guards her duties from others is the condition that most likely indicates a risk of misappropriation of assets. See [Fraud Risk Factors](/aud/audit-planning-and-risk-assessment/fraud-risk#fraud-risk-factors).",
+      "followups": [
+        "Which documentation red flags suggest fraud?",
+        "Which assets are most open to theft?",
+        "Why do large period-end journal entries raise fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00264.mcq-explain-choices": 1,
+    "MCQ-AUD-00264.mcq-concept": 1,
+    "MCQ-AUD-00264.mcq-remember": 1
+  }
+}

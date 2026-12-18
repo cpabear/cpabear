@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00369",
+  "hash": "67f6d39e76a7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00369.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is agreeing the aging report's total to the receivables control account. The risk in the question is about the data the estimate uses, and only this control checks that every receivable reached the aging report.\n\n**Agreeing the aging report's total to the receivables control account.** This is the answer. If the aging total agrees to the general ledger's receivables balance, no customer's balance fell out of the report on its way into the spreadsheet. That addresses the completeness of the data the method works on.\n\n**The controller's review of the allowance as a percentage of receivables.** A ratio review looks at the result, not at the inputs. A report missing some customers could still produce an allowance that looks reasonable as a percentage of the receivables it does include, so this review does not address the data directly.\n\n**The CFO's annual approval of the loss rates.** The loss rates rest on management's judgments, so approving them is a control over the assumptions. It says nothing about whether the aging report is complete.\n\n**Locking the spreadsheet's formulas against changes.** Protecting the formulas is a control over the method, the measurement technique. A locked model still produces a wrong answer from incomplete data.",
+      "followups": [
+        "Which control would address the accuracy of the aging?",
+        "Who should review the loss rate assumptions?",
+        "How does a review of past estimates help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00369.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how controls over an accounting estimate line up with the estimate's inputs.\n\nAn estimate has a process too, and AU-C 540 (as revised by SAS 143) requires the auditor to understand it, including the methods, assumptions, and data management uses and the controls over them. Each input has its own way to go wrong, and a well-designed process puts a control on each:\n\n| Input | At Bear | What could go wrong | Control over it |\n|---|---|---|---|\n| Method | The spreadsheet that applies a loss rate to each aging category | Wrong technique or a broken formula | Approval and protection of the model |\n| Data | The ERP's aging report | Incomplete or inaccurate | Agreement of the data to the ledger |\n| Assumptions | The loss rate for each category | Unreasonable or biased | Review and approval by someone able to challenge them |\n\nThe question names a data risk: that the data are incomplete. The control that answers it has to work on the data, and agreeing the aging report's total to the receivables control account does exactly that, showing that every receivable reached the report. Locking formulas works on the method, approving loss rates works on the assumptions, and a ratio review checks only the result.",
+      "followups": [
+        "Does PCAOB AS 2501 have a similar requirement?",
+        "What is an example of a method risk?",
+        "Why do assumptions carry the most risk of bias?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00369.mcq-explain-choices": 1,
+    "MCQ-AUD-00369.mcq-concept": 1,
+    "MCQ-AUD-00369.mcq-remember": 1
+  }
+}

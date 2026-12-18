@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00874",
+  "hash": "3078517bfe3b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00874.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. Under a single sales factor, the apportionment percentage is the sales ratio alone: $2,000,000 ÷ $16,000,000 = 12.5%, and 12.5% × $4,000,000 = $500,000.\n\n**$500,000.** This is the answer. Sales of goods are assigned to the state of delivery, so State M's numerator is the $2,000,000 delivered to customers there. Bear's property and payroll in State M do not enter the formula.\n\n**$1,800,000.** This uses the double-weighted sales formula. The property ratio is $8,000,000 ÷ $10,000,000 = 80% and the payroll ratio $3,000,000 ÷ $4,000,000 = 75%, so (80% + 75% + 12.5% + 12.5%) ÷ 4 = 45%, and 45% × $4,000,000 = $1,800,000. State M uses a single sales factor.\n\n**$2,233,333.** This weights the three factors equally: (80% + 75% + 12.5%) ÷ 3 × $4,000,000 = $2,233,333. Under a single sales factor, property and payroll do not count.\n\n**$4,000,000.** This assigns all sales to State M because the goods are shipped from there, a 100% sales factor. Sales of tangible goods are assigned to the state where they are delivered to the customer. A throwback rule could pull some sales back to State M, but Bear files returns in every state where its customers are, so it is taxable in all of them and nothing is thrown back.\n\nThe large property and payroll figures are there to distract. They show why a single sales factor favors a company like Bear, which makes goods in State M and sells most of them elsewhere: State M taxes only 12.5% of its business income.",
+      "followups": [
+        "Why would State M choose a single sales factor?",
+        "What if Bear had no nexus in some customers' states?",
+        "How is a double-weighted sales formula computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00874.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the single sales factor formula and how it differs from formulas that count property and payroll.\n\nIn plain English, the traditional formula averages three measures of a company's presence in a state: property, payroll, and sales. Most states have moved away from equal weighting. Some double-weight sales, and many use only sales. A sales-heavy formula shifts tax toward the states where a company's customers are and away from the states where its factories and employees are, which is why states use it to attract in-state investment.\n\n| Formula | Bear's State M percentage | Apportioned to State M |\n|---|---|---:|\n| Equally weighted three factors | (80% + 75% + 12.5%) ÷ 3 = 55.83% | $2,233,333 |\n| Double-weighted sales | (80% + 75% + 12.5% + 12.5%) ÷ 4 = 45% | 1,800,000 |\n| Single sales factor | 12.5% | 500,000 |\n\nSales of tangible goods go to the state of delivery, so State M's sales factor is $2,000,000 ÷ $16,000,000 = 12.5%. State M uses a single sales factor, so its share of Bear's $4,000,000 of business income is 12.5% × $4,000,000 = $500,000.\n\nBear keeps 80% of its property and 75% of its payroll in State M, yet State M taxes only 12.5% of its business income. That is the benefit the single sales factor offers a company that builds in the state and sells elsewhere. See [Weighted and single sales factor formulas](/reg/taxation-of-entities/state-and-local-taxation#weighted-and-single-sales-factor-formulas).",
+      "followups": [
+        "Is nonbusiness income apportioned by the sales factor too?",
+        "How does market-based sourcing compare with this?",
+        "What weighting does UDITPA's original formula use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00874.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the formula.** State M uses a single sales factor, so only sales count. Property and payroll drop out.\n2. **Find State M's sales.** Sales of goods are assigned to the state of delivery: $2,000,000 delivered to customers in State M.\n3. **Check for a throwback.** Bear files returns in every state where its customers are, so none of its sales goes to a state where it is not taxable. Nothing is thrown back.\n4. **Compute the sales factor.** $2,000,000 ÷ $16,000,000 = 12.5%.\n5. **Apportion the business income.** 12.5% × $4,000,000 = $500,000.\n\nThe answer is $500,000.\n\nOn the exam, read the formula before you compute any ratio. A question that gives all three factors for a single sales factor state is inviting you to use the ones that do not count.",
+      "followups": [
+        "What if Bear shipped from a warehouse in another state?",
+        "What if State M sales were $4,000,000?",
+        "What if Bear had $6,000,000 of business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00874.mcq-explain-choices": 1,
+    "MCQ-REG-00874.mcq-concept": 1,
+    "MCQ-REG-00874.mcq-steps": 1
+  }
+}

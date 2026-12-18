@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00445",
+  "hash": "ffec7fc70e12",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00445.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.47. The agreement defines debt as total liabilities as reported in the balance sheet, where bonds appear at their net carrying amount: face less the unamortized discount and the unamortized debt issue costs.\n\nBonds: $1,000,000 - $40,000 - $20,000 = $940,000. Total liabilities: $300,000 + $80,000 + $940,000 = $1,320,000.\n\n**1.47.** This is the answer: $1,320,000 ÷ $900,000 = 1.47, within the 1.5 limit.\n\n**1.49.** This deducts the discount but not the issue costs, so the bonds are $960,000 and total liabilities $1,340,000: $1,340,000 ÷ $900,000 = 1.49. Debt issue costs are a direct deduction from the carrying amount of the bonds, not a separate asset.\n\n**1.51.** This adds the issue costs to the bonds instead of deducting them: $1,000,000 - $40,000 + $20,000 = $980,000, so total liabilities are $1,360,000, and $1,360,000 ÷ $900,000 = 1.51. Issue costs reduce the carrying amount, like a discount.\n\n**1.53.** This uses the bonds' $1,000,000 face amount, so total liabilities are $1,380,000, and $1,380,000 ÷ $900,000 = 1.53. The agreement uses balance sheet amounts, and the balance sheet reports bonds net of the discount and issue costs.\n\nThe deferred tax liability counts, because it is a liability in the balance sheet. The $150,000 of net income is there to distract: it does not enter debt-to-equity. Getting the bonds right matters here, because at 1.51 or 1.53 Polar would wrongly appear to violate the covenant.",
+      "followups": [
+        "What happens if Polar's ratio exceeds 1.5?",
+        "Why are issue costs not reported as an asset?",
+        "Would a waiver keep the bonds noncurrent after a violation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00445.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines debt covenants with the carrying amount of bonds. Checking a covenant is a calculation: use the agreement's definitions, which may differ from textbook ones, and compare the result with the required level. Here the agreement defines debt as total liabilities as reported in the balance sheet, so the question turns on how the bonds are reported.\n\nBonds are reported at their net carrying amount: face value less any unamortized discount and less unamortized debt issue costs, which are a direct deduction from the debt rather than a deferred asset.\n\n| Liability | Amount |\n|---|--:|\n| Current liabilities | $300,000 |\n| Deferred tax liability | 80,000 |\n| Bonds payable ($1,000,000 - $40,000 - $20,000) | 940,000 |\n| Total liabilities | $1,320,000 |\n\nDebt-to-equity = $1,320,000 ÷ $900,000 = 1.47, within the 1.5 limit.\n\nThis matters because a covenant violation that makes debt callable forces the entire debt into current liabilities, unless, before the statements are issued, the lender waives its right to demand repayment for more than one year, or a cure within a grace period is probable. Measured at face, the ratio would be 1.53, and Polar would wrongly appear to be in technical default. Net income does not enter this ratio.\n\nThat is why the answer is 1.47. See [Debt Covenants](/far/liabilities/long-term-liabilities-and-bonds#debt-covenants).",
+      "followups": [
+        "What if the agreement defined debt using face amounts?",
+        "How is times interest earned checked under a covenant?",
+        "Why is the deferred tax liability included?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00445.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the definition.** Debt is total liabilities as reported in the balance sheet, and equity is total equity.\n2. **Find the bonds' carrying amount.** $1,000,000 - $40,000 of discount - $20,000 of issue costs = $940,000.\n3. **Add the liabilities.** $300,000 + $80,000 + $940,000 = $1,320,000.\n4. **Divide by equity.** $1,320,000 ÷ $900,000 = 1.4667, or 1.47 rounded.\n5. **Compare with the covenant.** 1.47 is no more than 1.5, so Polar complies.\n\nPolar's debt-to-equity ratio under the agreement is 1.47.\n\nOn the exam, when the choices are close together, each one usually reflects a single misstep in measuring a balance. Get every carrying amount right before you divide, and leave out facts, like net income here, that the ratio does not use.",
+      "followups": [
+        "What if the bonds had a $40,000 premium instead?",
+        "What happens to the bonds if Polar violates the covenant?",
+        "Does net income ever enter a debt covenant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00445.mcq-explain-choices": 1,
+    "MCQ-FAR-00445.mcq-concept": 1,
+    "MCQ-FAR-00445.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01759",
+  "hash": "e657c8d01691",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01759.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an adverse opinion or a disclaimer on the schedules, as appropriate. Under AS 2701, when the opinion on the financial statements is adverse or a disclaimer, the auditor expresses an adverse opinion or a disclaimer on the supplemental information.\n\n**An unmodified opinion, since the schedules agree with the records.** Agreement with the records is part of the procedures, but the opinion is on whether the schedules are fairly stated in relation to the financial statements as a whole. Those statements are materially and pervasively misstated, so the schedules cannot get a clean opinion measured against them.\n\n**A qualified opinion that refers to the adverse opinion.** A qualification carries into the \"in relation to\" opinion when the opinion on the statements is qualified and the qualified matter affects the supplemental information. That rule is for a qualified opinion on the statements. Polar Securities' statements received an adverse opinion, which calls for more.\n\n**A statement that it does not express an opinion.** This is the AU-C 725 rule for nonissuers: an adverse opinion or a disclaimer on the statements precludes an opinion on the supplementary information, and the report says it is inappropriate to express, and the auditor does not express, one. Polar Securities is a broker-dealer audited under PCAOB standards, so AS 2701 applies instead.\n\n**An adverse opinion or a disclaimer, as appropriate.** This is the answer, and it is the one difference between the two standards worth remembering.\n\n| Opinion on the statements | AU-C 725 (nonissuers) | AS 2701 (issuers, brokers and dealers) |\n|---|---|---|\n| Adverse or disclaimer | No opinion on the supplementary information | Adverse opinion or disclaimer on the supplemental information |",
+      "followups": [
+        "What would a nonissuer's auditor report on the schedules instead?",
+        "What if the statements had received a disclaimer instead?",
+        "Does the firm still test the schedules' completeness and accuracy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01759.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how PCAOB standards handle supplemental information when the opinion on the financial statements is adverse. In plain English: an opinion that a schedule is fairly stated \"in relation to\" the statements is only as good as the statements. When the statements fail, neither framework lets the auditor give a clean opinion on the schedule, but they respond in different ways.\n\n**The rule.** AS 2701 applies when the auditor is engaged to report on supplemental information that accompanies audited statements, most often the supporting schedules that SEC-registered brokers and dealers file under Rule 17a-5. The auditor reconciles the information to the records or the statements, tests its completeness and accuracy to the extent the audit did not, evaluates whether its form and content follow any regulatory requirements, obtains written representations, and gives an opinion on whether it is fairly stated, in all material respects, in relation to the financial statements as a whole. When the opinion on the statements is adverse or a disclaimer, AS 2701 calls for an adverse opinion or a disclaimer on the supplemental information, while AU-C 725 precludes any opinion on it.\n\n**Applied here.** Polar Securities is a broker-dealer audited under PCAOB standards, and its statements received an adverse opinion. The firm therefore expresses an adverse opinion or a disclaimer on the supporting schedules. That the schedules agree with the records does not change this, because the opinion measures them against misstated statements.\n\nSee [Issuers and Brokers and Dealers](/aud/completing-the-audit-and-reporting/supplementary-information#issuers-and-brokers-and-dealers).",
+      "followups": [
+        "How does a nonissuer's auditor handle an adverse opinion here?",
+        "Why does the \"in relation to\" opinion depend on the statements?",
+        "Does AS 2701 require evaluating the schedules' form and content?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01759.mcq-explain-choices": 1,
+    "MCQ-AUD-01759.mcq-concept": 1
+  }
+}

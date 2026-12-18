@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01384",
+  "hash": "333b9845c809",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01384.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $495,000. An NFP reports its debt securities, and its equity securities with readily determinable fair values, at fair value, whatever it intends to do with them.\n\n**$470,000.** This takes the lower of cost and fair value for each security: $370,000 for the debt and $100,000 for the equity. Lower-of-cost thinking belongs to inventory. Fair value measurement recognizes gains as well as losses, so the equity securities go up to $125,000.\n\n**$495,000.** This is the answer: $370,000 + $125,000. Both kinds of securities are at fair value.\n\n**$500,000.** This leaves both at cost, as Grizzly's unadjusted trial balance carried its investments before adjustment 2. Cost is not the measure for these investments.\n\n**$525,000.** This carries the debt at its $400,000 amortized cost and the equity at $125,000, as a business could if it classified the debt as held to maturity. An NFP reports all its debt securities at fair value: Bruin's intent to hold them does not change the measure.\n\nThe unrealized amounts go to investment return in the statement of activities, without donor restrictions because no donor restricted these investments:\n\n| Security | Cost | Fair value | Unrealized gain (loss) |\n|---|---:|---:|---:|\n| Debt | $400,000 | $370,000 | ($30,000) |\n| Equity | 100,000 | 125,000 | 25,000 |\n| Total | $500,000 | $495,000 | ($5,000) |\n\nThe $18,000 of interest and dividends is also investment return, but it was received in cash and does not change the carrying amount of the investments.",
+      "followups": [
+        "Where does the $5,000 net loss appear?",
+        "What if a donor had restricted these investments?",
+        "Would the answer change if Bruin planned to sell soon?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01384.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an NFP measures its investments in the statement of financial position.\n\nThe idea: readers of an NFP's statements want to know what its resources are worth now. A business can carry some debt securities at amortized cost and send some gains and losses to other comprehensive income, but an NFP has no other comprehensive income and measures its securities at fair value.\n\nThe rule (ASC 958-320 and ASC 958-321): an NFP reports investments in debt securities, and in equity securities with readily determinable fair values, at fair value. Unrealized gains and losses go to investment return in the statement of activities. The class follows any donor restriction on the investments: here there is none, so the return is without donor restrictions.\n\nApplied to Bruin: the debt securities are reported at $370,000, even though Bruin intends to hold them to maturity and their amortized cost is $400,000. The equity securities are reported at $125,000. Investments total $495,000. The $30,000 loss and the $25,000 gain net to a $5,000 unrealized loss in investment return. The $18,000 of interest and dividends is investment return too, but it does not change the carrying amount.\n\nIn Grizzly's worked example, the same rule produced adjustment 2: investments carried at their $900,000 cost were raised to their $960,000 fair value, with the $60,000 going to investment return.\n\nSee [2. Investments at Fair Value](/far/specialized-reporting/nfp-statement-of-financial-position#2-investments-at-fair-value).",
+      "followups": [
+        "What is Bruin's total investment return for Year 1?",
+        "How is return on a donor-restricted endowment classified?",
+        "Would the answer change if Bruin planned to sell soon?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01384.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the measure.** Both kinds of securities are investments an NFP reports at fair value, so intent and amortized cost do not matter.\n2. **Take the debt securities at fair value.** $370,000.\n3. **Take the equity securities at fair value.** $125,000.\n4. **Add.** $370,000 + $125,000 = $495,000.\n5. **Set aside the extra facts.** Cost totals $500,000, and the $18,000 of interest and dividends is income, not part of the carrying amount.\n6. **Note the return.** The net unrealized loss is $495,000 - $500,000 = ($5,000), reported in investment return without donor restrictions.\n\nInvestments are $495,000. On the exam, when an NFP holds securities, read past any stated intent to hold them: the answer is fair value.",
+      "followups": [
+        "What journal entry records the $5,000 net loss?",
+        "Where would the $18,000 of dividends be reported?",
+        "Would donor-restricted investments be measured differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01384.mcq-explain-choices": 1,
+    "MCQ-FAR-01384.mcq-concept": 1,
+    "MCQ-FAR-01384.mcq-steps": 1
+  }
+}

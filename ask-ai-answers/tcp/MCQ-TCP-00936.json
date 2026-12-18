@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00936",
+  "hash": "f48437334282",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00936.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a deficit of $15,000. Distributions reduce E&P only to the extent of E&P, so they can bring it to zero but never below. Only a current deficit from operations can create or deepen an accumulated deficit.\n\n**($35,000).** This charges the whole $50,000 distribution against the $30,000 of E&P, leaving a $20,000 deficit at the start of 2026, and then adds the $15,000 operating deficit. The $20,000 of the distribution that exceeded E&P was a return of capital, which does not reduce E&P.\n\n**($15,000).** This is the answer. In 2025, E&P was $20,000 + $10,000 = $30,000, the dividend part of the distribution used it all, and accumulated E&P was $0 on January 1, 2026. The 2026 operating deficit then reduces it to a $15,000 deficit.\n\n**($5,000).** This charges the distribution against the opening $20,000 first, brings it to zero, and adds the $10,000 of 2025 current E&P afterward, giving $10,000 at the start of 2026. Current E&P is a source of dividends too, ahead of accumulated E&P, so the $50,000 distribution used up the full $30,000.\n\n**$0.** This treats accumulated E&P as never negative. The floor at zero applies to distributions, not to losses from operations. A current deficit carries into accumulated E&P like any other year's results.\n\n| Step | Accumulated E&P |\n|---|---:|\n| January 1, 2025 | $20,000 |\n| Plus 2025 current E&P | 10,000 |\n| Less dividend part of the distribution | (30,000) |\n| January 1, 2026 | 0 |\n| Less 2026 current deficit | (15,000) |\n| January 1, 2027 | (15,000) |",
+      "followups": [
+        "How much of the 2025 distribution reduced the shareholder's basis?",
+        "What if Sloth Security earned $25,000 of current E&P in 2027?",
+        "Why does an understated E&P balance matter later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00936.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how accumulated E&P rolls forward from year to year. The idea: accumulated E&P is the running total of what the corporation has earned and not yet paid out as dividends. Paying out more than it has earned does not use up more E&P; the excess just returns the shareholder's own capital.\n\nThe rule: ending accumulated E&P equals beginning accumulated E&P, plus current E&P (or minus a current deficit), minus the distributions charged to E&P. A distribution reduces E&P only to the extent of E&P (§312(a)), so only its dividend part is charged. Distributions can bring E&P to zero but never create or deepen a deficit; only a current deficit from operations does that.\n\nApplied to Sloth Security: in 2025 it had $30,000 of E&P, so $30,000 of the $50,000 distribution was a dividend and accumulated E&P fell to $0. The other $20,000 was a return of capital, reducing the shareholder's basis from $60,000 to $40,000 and leaving E&P alone. In 2026, the $15,000 operating deficit carried in, so Sloth Security starts 2027 with a $15,000 deficit.\n\nThe chapter explains why this matters for later distributions in [Rolling Accumulated E&P Forward](/tcp/entity-tax-compliance/c-corporations#rolling-accumulated-ep-forward).",
+      "followups": [
+        "How is a 2027 distribution taxed with positive current E&P?",
+        "What if the 2025 distribution were only $25,000?",
+        "Does a property distribution reduce E&P the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00936.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the E&P available in 2025.** $20,000 accumulated + $10,000 current = $30,000.\n2. **Split the distribution.** Dividend: $30,000. Return of capital: $50,000 - $30,000 = $20,000, which reduces the shareholder's basis from $60,000 to $40,000.\n3. **Charge only the dividend.** $30,000 - $30,000 = $0 of accumulated E&P on January 1, 2026.\n4. **Add 2026's result.** No distributions and a $15,000 operating deficit: $0 - $15,000 = a $15,000 deficit.\n5. **State the balance.** Accumulated E&P on January 1, 2027, is ($15,000).\n\nThe answer is ($15,000). On the exam, roll E&P forward one year at a time, and never let a distribution push it below zero.",
+      "followups": [
+        "What if 2026 had $5,000 of current E&P instead?",
+        "What would the shareholder's basis be after 2025?",
+        "How would a 2026 distribution have been taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00936.mcq-explain-choices": 1,
+    "MCQ-TCP-00936.mcq-concept": 1,
+    "MCQ-TCP-00936.mcq-steps": 1
+  }
+}

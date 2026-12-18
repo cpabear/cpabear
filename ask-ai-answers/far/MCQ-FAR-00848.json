@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00848",
+  "hash": "fccbe8214144",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00848.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0.80. The operating cash flow ratio divides cash flow from operations by ending current liabilities: $240,000 ÷ $300,000 = 0.80.\n\n**0.60.** This divides net income by ending current liabilities: $180,000 ÷ $300,000. Net income includes amounts that have not yet turned into cash. The ratio asks whether the cash operations actually generated covers current liabilities, so it uses the $240,000 of net cash provided by operating activities.\n\n**0.80.** This is the answer: $240,000 of operating cash flow against $300,000 of current liabilities at December 31, Year 2.\n\n**0.86.** This uses average current liabilities: $240,000 ÷ (($260,000 + $300,000) ÷ 2) = $240,000 ÷ $280,000. Most ratios that compare a flow for the year with a balance use the average, but the operating cash flow ratio is an exception. It asks whether operations can cover the obligations that exist now, so it uses the ending balance.\n\n**1.40.** This is the current ratio, $420,000 ÷ $300,000. The operating cash flow ratio replaces current assets with the cash that operations generated.\n\nSloth generated $0.80 of operating cash for every $1.00 of current liabilities, less coverage than its 1.40 current ratio suggests. That gap is why the chapter calls this ratio a useful complement to the current ratio: it relies on cash actually generated, not on current assets such as slow-moving inventory.",
+      "followups": [
+        "Why doesn't this ratio use average current liabilities?",
+        "Which other ratio in the chapter uses an ending balance?",
+        "Is an operating cash flow ratio below 1.0 a warning sign?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00848.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The operating cash flow ratio measures liquidity with cash actually generated rather than with assets on hand. The current ratio counts every current asset, including inventory that may sell slowly and receivables that may be collected late. This ratio asks a sharper question: do the company's operations bring in enough cash to cover what it owes in the near term?\n\nOperating cash flow ratio = cash flow from operations ÷ ending current liabilities\n\nThe chapter's exam tip says that a ratio comparing a flow for the year with a balance at one date usually uses the average balance. This ratio is one of the two exceptions in the chapter (DPO is the other): it uses **ending** current liabilities, because it focuses on the obligations that exist right now.\n\nFor Sloth, the numerator is the $240,000 of net cash provided by operating activities, not the $180,000 of net income, and the denominator is the $300,000 of current liabilities at December 31, Year 2, not the $280,000 average. That gives $240,000 ÷ $300,000 = 0.80: Sloth generated $0.80 of operating cash for each $1.00 of current liabilities. Its current ratio, $420,000 ÷ $300,000 = 1.40, looks stronger, which is why analysts use the two together. See [Operating Cash Flow Ratio](/far/specialized-reporting/financial-ratio-analysis#operating-cash-flow-ratio).",
+      "followups": [
+        "What does an operating cash flow ratio above 1.0 tell a lender?",
+        "Does DPO use ending or average accounts payable?",
+        "How is this ratio different from the cash ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00848.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the numerator.** Use net cash provided by operating activities, $240,000. Net income of $180,000 is an accrual measure, not cash flow.\n2. **Find the denominator.** Use ending current liabilities, $300,000 at December 31, Year 2. The January 1 balance of $260,000 is not used, because this ratio does not average.\n3. **Divide.** $240,000 ÷ $300,000 = 0.80.\n4. **Read the result.** Sloth generated $0.80 of operating cash for every $1.00 of current liabilities. The $420,000 of current assets belongs in the current ratio (1.40), not in this one.\n\nOn the exam, learn the two exceptions to the average-balance rule in this chapter: the operating cash flow ratio and DPO. When a question gives both beginning and ending balances, it is often testing whether you know which one to use.",
+      "followups": [
+        "What if current liabilities were $240,000 at year-end?",
+        "Why do most ratios use average balances?",
+        "Where would I find cash flow from operations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00848.mcq-explain-choices": 1,
+    "MCQ-FAR-00848.mcq-concept": 1,
+    "MCQ-FAR-00848.mcq-steps": 1
+  }
+}

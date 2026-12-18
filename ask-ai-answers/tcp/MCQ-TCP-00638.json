@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00638",
+  "hash": "e3f2ce057898",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00638.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. Polar realizes a $100,000 loss, which a like-kind exchange never recognizes, and the $50,000 of cash it received comes out of basis.\n\n**$350,000.** This is the warehouse's FMV. Polar would have that basis only if it could recognize the $100,000 loss, as in a taxable sale. Losses are never recognized in a like-kind exchange, even when boot is received.\n\n**$400,000.** This subtracts the $100,000 realized loss from the land's $500,000 basis, treating it like a deferred gain. A deferred loss works the other way: it is added to the new property's FMV, so basis is $350,000 + $100,000.\n\n**$450,000.** This is the answer. The realized loss is $350,000 + $50,000 - $500,000 = ($100,000). Receiving boot can trigger gain, but never loss, so Polar recognizes nothing. Its basis is $500,000 - $50,000 (boot received) + $0 (boot given) + $0 (gain recognized) = $450,000, which is the warehouse's $350,000 FMV plus the $100,000 deferred loss.\n\n**$500,000.** This carries over the land's basis and ignores the cash. Boot received reduces the basis of the new property, because Polar has already taken $50,000 of its investment out in cash.",
+      "followups": [
+        "How could Polar have deducted the $100,000 loss?",
+        "Would the basis change if Polar received no cash?",
+        "Does the land's holding period carry over to the warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00638.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two points: a like-kind exchange defers losses as well as gains, and boot received reduces the basis of the new property.\n\nSection 1031 is not elective. When its requirements are met, it applies to a loss just as it does to a gain, and receiving boot can trigger gain but never loss. The loss is not lost, though. It is carried into the new property through a higher basis, so Polar gets the benefit later, as a smaller gain or a larger loss when it disposes of the warehouse.\n\nThe basis rule is the same for gains and losses:\n\n$$\\text{Basis} = \\text{Old basis} - \\text{Boot received} + \\text{Boot given} + \\text{Gain recognized}$$\n\nThe quick check is the new property's FMV less a deferred gain, or plus a deferred loss.\n\n| Polar | Amount |\n|---|---:|\n| Warehouse FMV plus cash received | $400,000 |\n| Adjusted basis of land | (500,000) |\n| Realized loss, all deferred | ($100,000) |\n| Basis: $500,000 - $50,000 + $0 + $0 | $450,000 |\n| Check: $350,000 FMV + $100,000 deferred loss | $450,000 |\n\nSo the warehouse's basis is $450,000. To deduct the loss now, Polar would have had to sell the land for cash in a separate transaction. See [Gain Recognition, Deferral, and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-deferral-and-basis).",
+      "followups": [
+        "Why can't receiving boot ever trigger a loss?",
+        "What if the land's basis had been $300,000?",
+        "Is §1031 optional when a taxpayer has a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00638.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount realized.** Warehouse $350,000 + cash $50,000 = $400,000.\n2. **Find the realized gain or loss.** $400,000 - $500,000 = ($100,000), a loss.\n3. **Decide what is recognized.** Boot can trigger gain only, so no loss is recognized, and the whole $100,000 is deferred.\n4. **Apply the basis formula.** $500,000 - $50,000 (boot received) + $0 (boot given) + $0 (gain recognized) = $450,000.\n5. **Check it.** $350,000 FMV + $100,000 deferred loss = $450,000.\n\nAnswer: $450,000.\n\nWhen the old property's basis is above its value, the result is always no loss recognized, and the check adds the deferred loss to FMV rather than subtracting it.",
+      "followups": [
+        "How would a separate cash sale of the land change this?",
+        "What if Polar had paid $50,000 instead of receiving it?",
+        "Why does the check add the loss instead of subtracting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00638.mcq-explain-choices": 1,
+    "MCQ-TCP-00638.mcq-concept": 1,
+    "MCQ-TCP-00638.mcq-steps": 1
+  }
+}

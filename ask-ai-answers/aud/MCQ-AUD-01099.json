@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01099",
+  "hash": "5ddab2393ae6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01099.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is August 6, Year 2. A review report under AU-C 930 is dated as of the date the review procedures were completed, which includes obtaining management's written representations. Honeycomb & Hollow finished both on August 6.\n\n**June 30, Year 2.** This is the end of the interim period reviewed. The report covers the quarter ended June 30, but its date marks when the auditor finished its work, not the period it looked at.\n\n**August 6, Year 2.** This is the answer. The review procedures, including the written representations, were complete on that day, so that is when the auditor had its basis for the conclusion.\n\n**August 9, Year 2.** This is the date the report was delivered to Panda. Delivery does not determine the report date.\n\n**August 15, Year 2.** This is the date Panda sent the interim information and the report to its lender. What the client does with the report afterward has no bearing on its date.",
+      "followups": [
+        "Why must the written representations come before the report date?",
+        "What other elements does the review report include?",
+        "Is the report's title different for an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01099.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a review report is dated. In plain English, the date tells readers how far the auditor's work runs: up to that day, the auditor knows of no material modifications that should be made. So the date is tied to when the work ended, not to the period covered or to what happens to the report later.\n\nA review report under AU-C 930 includes:\n\n- a title that includes the word independent (\"Independent Auditor's Review Report\");\n- an addressee and an identification of the interim information reviewed;\n- a statement that management is responsible for the interim information;\n- a statement that the review was conducted under the applicable standards, consists principally of analytical procedures and inquiries, is substantially less in scope than an audit, and expresses no opinion;\n- the conclusion that the auditor is not aware of any material modifications that should be made; and\n- the firm's signature and the date, which is the date the review procedures were completed.\n\nPanda's timeline:\n\n| Date | Event |\n|---|---|\n| June 30, Year 2 | End of the quarter reviewed |\n| August 6, Year 2 | Review procedures, including written representations, completed |\n| August 9, Year 2 | Report delivered to Panda |\n| August 15, Year 2 | Panda sends the report to its lender |\n\nOnly August 6 marks the completion of the review procedures, so the report bears that date. See [The Review Report](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#the-review-report).",
+      "followups": [
+        "Must the auditor be independent to issue the report?",
+        "What does the report say about the scope of a review?",
+        "What is the exact wording of the review conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01099.mcq-explain-choices": 1,
+    "MCQ-AUD-01099.mcq-concept": 1,
+    "MCQ-AUD-01099.mcq-remember": 1
+  }
+}

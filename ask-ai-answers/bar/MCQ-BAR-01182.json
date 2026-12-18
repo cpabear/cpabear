@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01182",
+  "hash": "22821f19ce03",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01182.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,450,000. Modified accrual applies the accrual rule first and then the availability test, using the period the county has set for each kind of revenue: 60 days for property taxes and one year for reimbursement grants.\n\n**$4,000,000.** This counts only cash collected during Year 2. Under modified accrual, revenue that meets the accrual criteria and is collected within the availability period after year-end is also revenue of Year 2, so the February 15 taxes and the grant count too.\n\n**$4,150,000.** This includes the February taxes but drops the grant, as if the 60-day property tax period applied to it. The county's availability period for reimbursement grants is one year, so the May, Year 3, payment is available.\n\n**$4,300,000.** This leaves out the $150,000 of taxes collected February 15: $4,000,000 + $300,000. February 15 is 46 days after December 31, within the 60-day period, so those taxes are available and are revenue of Year 2.\n\n**$4,450,000.** This is the answer: property taxes of $4,000,000 + $150,000 = $4,150,000, plus the $300,000 grant, whose eligibility requirement was met when the county incurred the allowable costs in Year 2 and whose payment arrived within the one-year period. The $100,000 collected April 15 is more than 60 days after year-end, so it is a deferred inflow of resources (unavailable revenue) at December 31, Year 2.",
+      "followups": [
+        "When does the $100,000 become general fund revenue?",
+        "What would the government-wide revenue be?",
+        "Could the county use a 90-day period for property taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01182.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the availability test that modified accrual adds to the accrual rules.\n\nGovernmental funds first ask whether revenue meets the accrual criteria: property taxes in the period for which they are levied, and grants when all eligibility requirements are met. Then they ask whether the resources are **available**: collected within the period or soon enough afterward to pay the period's liabilities. Each government sets and discloses its availability period. For property taxes it generally may not exceed 60 days after year-end; for other revenues, such as grants, governments often use longer periods.\n\n| Item | Accrual test | Availability test | General fund |\n|---|---|---|---|\n| Taxes collected in Year 2, $4,000,000 | Year 2 levy | Collected in the year | Revenue |\n| Taxes collected February 15, $150,000 | Year 2 levy | Within 60 days | Revenue |\n| Taxes collected April 15, $100,000 | Year 2 levy | After 60 days | Deferred inflow |\n| Grant paid in May, $300,000 | Costs incurred in Year 2 | Within one year | Revenue |\n\nA receivable that passes the accrual test but not the availability test sits in the fund with an offsetting deferred inflow of resources (unavailable revenue) and becomes revenue when it becomes available. Government-wide, it is revenue now.\n\nGeneral fund revenue is $4,000,000 + $150,000 + $300,000 = $4,450,000. See [Recognition on the Modified Accrual Basis](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#recognition-on-the-modified-accrual-basis).",
+      "followups": [
+        "What entry moves the $100,000 out of revenue?",
+        "How does the grant appear in the government-wide statements?",
+        "Would the grant be revenue if it were paid in Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01182.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the accrual test.** The whole $4,250,000 levy is for Year 2, and the grant's costs were incurred in Year 2, so every item meets the accrual criteria.\n2. **Taxes collected in Year 2.** Available: $4,000,000.\n3. **Taxes collected February 15, Year 3.** That is 46 days after year-end, within 60: available, $150,000.\n4. **Taxes collected April 15, Year 3.** More than 60 days after year-end: not available. The $100,000 is a deferred inflow.\n5. **Grant paid in May, Year 3.** Within the one-year grant period: available, $300,000.\n6. **Total.** $4,000,000 + $150,000 + $300,000 = $4,450,000.\n\nThe answer is $4,450,000.\n\nOn the exam, match each item to its own availability period. A question that gives two periods expects you to use both.",
+      "followups": [
+        "What would the answer be with a 30-day tax period?",
+        "How does the April collection appear on the balance sheet?",
+        "What if the state had paid the grant in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01182.mcq-explain-choices": 1,
+    "MCQ-BAR-01182.mcq-concept": 1,
+    "MCQ-BAR-01182.mcq-steps": 1
+  }
+}

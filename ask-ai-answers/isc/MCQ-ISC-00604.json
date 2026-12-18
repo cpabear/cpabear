@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00604",
+  "hash": "8762f4c21bfe",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00604.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an operating deviation, since HHS had to be told with the patients. The breach affected 800 patients, 500 or more, so HIPAA required notice to HHS at the same time as the individual notices. Polar's plan adopts that rule, and Polar instead put the breach in the year-end log of small breaches.\n\n**No exception, since the patients were notified within 60 days.** The patient notices were on time: discovery was April 10, Year 2, so 60 days ran to June 9, and Polar mailed on May 20. But HIPAA also sets rules for notifying HHS, and Polar's plan adopts them. Meeting one deadline does not clear the other.\n\n**No exception, since HHS received the log within 60 days of year-end.** The February 15, Year 3, log was within 60 days after December 31, Year 2. But the year-end log is for breaches affecting fewer than 500 people. With 800 affected, HHS had to be told at the same time as the patients, around May 20, not nine months later.\n\n**An operating deviation, since HHS had to be told with the patients.** This is the answer. A breach affecting 500 or more people is reported to HHS at the same time as the individual notices. The plan required it, and Polar did not do it, so the response departed from the plan.\n\n**An operating deviation, since the media in each state had to be told.** Media notice is required only when more than 500 residents of one state are affected. The 800 patients are spread over three states, with no more than 400 in any one, so no media notice was due.\n\nThe trap in the stem is the two different counts: 800 in total decides the HHS timing, while the count per state, at most 400, decides the media.",
+      "followups": [
+        "What would the CPA test to find this deviation?",
+        "What if 550 of the patients lived in one state?",
+        "How would a design deficiency differ from this finding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00604.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: HIPAA's notification deadlines and testing whether an entity followed its incident response plan.\n\n**The HIPAA rules.** The number of people affected decides who is told and when:\n\n| Audience | Rule | Polar's breach (800 patients, at most 400 per state) |\n|---|---|---|\n| Affected individuals | Without unreasonable delay and within 60 days of discovery | Due by June 9, Year 2; mailed May 20: on time |\n| HHS | With the individuals if 500 or more are affected; otherwise in a log within 60 days after year-end | Due with the individuals; sent only in the February 15, Year 3, log: late |\n| Prominent media in a state | Only when more than 500 residents of that state are affected | Not required |\n\n**The testing approach.** A CPA testing compliance selects actual incidents, compares the response with what the plan required, and inspects notifications such as letters, regulatory filings, and correspondence. When the plan is sound but the entity did not follow it, the result is an operating deviation. Required notifications that are late or missing are one of the chapter's common findings, and they carry fines, legal exposure, and possible loss of insurance coverage.\n\nPolar's plan adopts HIPAA's rules, so the plan itself required HHS notice with the patient notices. Polar met the patient deadline but treated an 800-patient breach as a small one and reported it only in the year-end log. That is a failure to follow a sound plan, an operating deviation. The media choice fails because no single state had more than 500 affected residents. See [Notification Deadlines the Plan Must Track](/isc/confidentiality-privacy-and-incident-response/incident-response#notification-deadlines-the-plan-must-track).",
+      "followups": [
+        "When is a HIPAA breach treated as discovered?",
+        "What evidence shows when HHS was notified?",
+        "What other common findings come from testing a plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00604.mcq-explain-choices": 1,
+    "MCQ-ISC-00604.mcq-concept": 1,
+    "MCQ-ISC-00604.mcq-remember": 1
+  }
+}

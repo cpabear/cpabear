@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01173",
+  "hash": "ab31e771dd5b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01173.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Reduction of expenditures; insurance expense.\" The parking fund's repayment is an interfund reimbursement: it corrects which fund bears the cost, so the $12,000 ends up only in the parking fund.\n\n**Revenue; insurance expense.** The parking fund's side is right, but the general fund earned nothing. It is getting back money it spent on a cost that was never its own, so it reverses the expenditure it recorded. Reporting revenue would leave a $12,000 expenditure and $12,000 of revenue in the general fund, overstating both.\n\n**Transfer in; noncapital subsidy.** This treats the repayment as a transfer, a flow with nothing in return. Here the parking fund is paying for its own insurance, which covered its own garage. A reimbursement is not reported as interfund activity, so no transfer or subsidy accounts are used on either side.\n\n**Reduction of expenditures; noncapital subsidy.** The general fund's side is right, but the parking fund is not subsidizing anyone. It records the premium as its own insurance expense, the same as if it had paid the insurer directly.\n\n**Reduction of expenditures; insurance expense.** This is the answer. The general fund reduces its expenditures by $12,000, and the parking fund reports $12,000 of insurance expense.\n\nThe two entries for the repayment:\n\nGeneral fund:\n\n```journal\nDr. Cash[a] 12,000\nCr. Expenditures[xp] 12,000\n```\n\nParking fund:\n\n```journal\nDr. Insurance Expense[x] 12,000\nCr. Cash[a] 12,000\n```",
+      "followups": [
+        "What if the parking fund had not yet repaid by year-end?",
+        "How does a reimbursement show in the government-wide statements?",
+        "Why isn't the repayment revenue to the general fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01173.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests interfund reimbursements, the one kind of interfund activity that leaves no interfund trace in the operating statements.\n\nThe idea: sometimes one fund pays a bill that belongs to another. Paying it does not make the cost the paying fund's own. When the responsible fund repays it, the accounting simply moves the cost to where it belongs.\n\nThe rule: a **reimbursement** is a repayment to the fund that paid for an expenditure or expense that belongs to another fund. It is not reported as interfund activity. The paying fund reduces its expenditure, and the responsible fund records the expenditure or expense as its own.\n\n| | Reimbursement | Transfer |\n|---|---|---|\n| What it is | Repays a cost paid on another fund's behalf | Shifts resources, with nothing in return |\n| Fund that sends the cash | Its own expenditure or expense | Transfer out (a subsidy provided, in a proprietary fund) |\n| Fund that receives the cash | Reduction of its expenditure | Transfer in (a subsidy, in a proprietary fund) |\n\nThe parking fund got insurance coverage for its own garage, so this is a reimbursement, not a transfer. The general fund reduces its expenditures by $12,000, and the parking fund, an enterprise fund, reports $12,000 of insurance expense. After the reimbursement, the cost appears only in the fund that should bear it. See [Interfund Reimbursements](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#interfund-reimbursements).",
+      "followups": [
+        "How would the special revenue fund record a reimbursement?",
+        "When would a repayment between funds be a loan instead?",
+        "How is a reimbursement different from an interfund service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01173.mcq-explain-choices": 1,
+    "MCQ-BAR-01173.mcq-concept": 1,
+    "MCQ-BAR-01173.mcq-remember": 1
+  }
+}

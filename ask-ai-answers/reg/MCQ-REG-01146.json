@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01146",
+  "hash": "cbe997208e50",
+  "answers": [
+    {
+      "id": "MCQ-REG-01146.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $46,761. QBI from a business is reduced by the owner's deductions that come from that business, and a deduction figured on income from more than one business is spread over them in proportion to the income from each.\n\n**$43,935.** This charges the full $7,065 deduction for half of SE tax to the bakery: $60,000 - $7,065 - $9,000. But the SE tax was figured on $100,000 of self-employment income, only $60,000 of it from the bakery, so the bakery bears only 60% of the deduction.\n\n**$46,761.** This is the answer. The bakery bears $7,065 × 60% = $4,239 of the deduction for half of SE tax and all $9,000 of the SEP deduction, since the contribution was figured only on bakery earnings: $60,000 - $4,239 - $9,000.\n\n**$51,000.** This subtracts the SEP deduction but leaves out the deduction for half of SE tax: $60,000 - $9,000. That deduction is an adjustment on Schedule 1 that never appears on Schedule C, which makes it easy to miss, but it is attributable to the business and reduces QBI.\n\n**$55,761.** This subtracts the bakery's $4,239 share of the deduction for half of SE tax but not the SEP deduction: $60,000 - $4,239. A retirement plan contribution attributable to the business reduces its QBI too.\n\nThe $2,826 of the SE tax deduction not charged to the bakery ($7,065 - $4,239) reduces Lena's QBI from Grizzly instead. The $3,000 of savings interest is investment income and is not QBI.",
+      "followups": [
+        "What is Lena's QBI from Grizzly Partners?",
+        "Does self-employed health insurance reduce QBI the same way?",
+        "Why is the bakery's share 60% rather than half?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01146.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which deductions reduce qualified business income. The QBI shown on a Schedule C or a K-1 is a starting point, not the final number. Some of the deductions an owner takes on his or her own return exist only because of the business, and they reduce the business's QBI as well.\n\nThe rule: QBI is reduced by the deduction for half of self-employment tax, the self-employed health insurance deduction, and the deduction for contributions to a SEP, SIMPLE, or other qualified retirement plan, each to the extent it is attributable to the business. These are adjustments on Schedule 1, so they never show up on Schedule C or the K-1. An owner with more than one business spreads each one over the businesses in proportion to the income from each that went into figuring it.\n\nApplied to Lena: her SE tax of $14,130 was figured on $100,000 of self-employment income, $60,000 from the bakery and $40,000 from Grizzly. Half of it, $7,065, is split 60% and 40%, so the bakery bears $4,239. The SEP contribution was figured only on bakery earnings, so all $9,000 belongs to the bakery. The bakery's QBI is $60,000 - $4,239 - $9,000 = $46,761.\n\nSee [Deductions That Reduce Qualified Business Income](/reg/taxation-of-individuals/pass-through-entity-reporting#deductions-that-reduce-qualified-business-income).",
+      "followups": [
+        "Why don't these deductions appear on Schedule C?",
+        "Would a guaranteed payment count as QBI for Lena?",
+        "Is the savings account interest ever QBI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01146.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the bakery's profit.** Schedule C net profit: $60,000.\n2. **Find the deduction for half of SE tax.** $14,130 ÷ 2 = $7,065.\n3. **Find the bakery's share of the SE income.** $60,000 ÷ $100,000 = 60%.\n4. **Allocate the deduction.** $7,065 × 60% = $4,239 to the bakery, and $7,065 - $4,239 = $2,826 to Grizzly.\n5. **Assign the SEP deduction.** It was figured only on bakery earnings, so all $9,000 goes to the bakery.\n6. **Compute QBI.** $60,000 - $4,239 - $9,000 = $46,761.\n\nThe bakery's QBI is $46,761. On the exam, check Schedule 1 for adjustments that come from the business before taking QBI from Schedule C.",
+      "followups": [
+        "How would self-employed health insurance be allocated here?",
+        "What is Lena's total QBI from both businesses?",
+        "Does the savings interest change Lena's QBI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01146.mcq-explain-choices": 1,
+    "MCQ-REG-01146.mcq-concept": 1,
+    "MCQ-REG-01146.mcq-steps": 1
+  }
+}

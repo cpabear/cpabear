@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00022",
+  "hash": "6d352b20b5e8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00022.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,000. A liability is a present obligation to transfer an economic benefit, and three of the five items are obligations Polar already has at December 31, Year 2: the accrued interest, the customer's advance, and the declared dividend.\n\n**$16,000.** This leaves out the customer's advance, counting only $6,000 + $10,000. Polar has collected the cash but not yet performed the services, so it owes the customer either the services or a refund. That is unearned revenue, a liability.\n\n**$34,000.** This is the answer: $6,000 + $18,000 + $10,000. The interest has accrued since October 1 on money Polar already borrowed, the advance obliges Polar to perform or refund, and the dividend became an obligation when the board declared it on December 15. None has to be due immediately to be a liability now.\n\n**$64,000.** This adds the expected store losses: $34,000 + $30,000. Future operating losses are not an obligation that exists at the balance sheet date, so they are never accrued.\n\n**$74,000.** This adds the approved roof repairs: $34,000 + $40,000. No work has been done and no contract has been signed, so Polar can still cancel or change the plan. Board approval of future spending is not a present obligation.",
+      "followups": [
+        "When does a declared dividend become a liability?",
+        "Is the customer's advance a current liability?",
+        "How is the accrued interest recorded at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00022.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what \"present\" means in the definition of a liability: a present obligation of an entity to transfer an economic benefit.\n\nIn plain English, a liability exists at the balance sheet date only if the entity is already bound, usually because something has already happened: goods or services received, money borrowed, cash collected in advance, a dividend declared. A plan, a budget, or an expectation of future spending is not enough, because the entity can still change course and avoid the outflow. The obligation does not have to be due immediately, and its amount can be an estimate.\n\nSort Polar's items with that test:\n\n| Item | What has already happened | Liability? |\n|---|---|---|\n| Accrued interest, $6,000 | Polar borrowed the money, and interest has run since October 1 | Yes |\n| Customer's advance, $18,000 | Polar collected cash for services it still owes | Yes |\n| Declared dividend, $10,000 | The board declared it on December 15 | Yes |\n| Roof repairs, $40,000 | Only board approval; no contract and no work | No |\n| Expected store losses, $30,000 | Nothing yet; the losses depend on future operations | No |\n\nTotal liabilities are $6,000 + $18,000 + $10,000 = $34,000. When payment falls does not matter: interest payable next year and a dividend payable on January 10, Year 3, are still obligations at December 31, Year 2. See [When an Obligation Is Present](/far/introduction-and-conceptual-framework/conceptual-framework#when-an-obligation-is-present).",
+      "followups": [
+        "Can a liability's amount be an estimate?",
+        "Why are expected future losses never accrued?",
+        "Does the same present test apply to assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00022.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **State the test.** A liability is a present obligation to transfer an economic benefit. For each item, ask whether Polar is already bound at December 31, Year 2, or could still avoid the outflow.\n2. **Accrued interest, $6,000.** Polar borrowed the money, and interest has accrued since October 1. It is payable next year, but it is owed now. Include it.\n3. **Customer's advance, $18,000.** Polar has the cash and must perform the services in Year 3 or refund it. Include it as unearned revenue.\n4. **Declared dividend, $10,000.** Declaring it on December 15 created the obligation; paying it on January 10, Year 3, only settles it. Include it.\n5. **Roof repairs, $40,000.** The board approved them, but no contract is signed and no work is done, so Polar can still cancel. Exclude it.\n6. **Expected store losses, $30,000.** Future operating losses are not a present obligation. Exclude them.\n7. **Add the liabilities.** $6,000 + $18,000 + $10,000 = $34,000.\n\nOn the exam, look for the event that has already happened. If an item rests only on a plan, a budget, or a forecast, it is not a liability yet.",
+      "followups": [
+        "What entry records the dividend declaration?",
+        "What if the dividend were declared in January, Year 3?",
+        "Where does unearned revenue appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00022.mcq-explain-choices": 1,
+    "MCQ-FAR-00022.mcq-concept": 1,
+    "MCQ-FAR-00022.mcq-steps": 1
+  }
+}

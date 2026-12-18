@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00013",
+  "hash": "326bcaa3e95d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00013.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,100. AMTI is $560,000, which is $60,000 above the $500,000 threshold, and starting in 2026 the exemption falls by 50 cents for each dollar over.\n\n**$60,100.** This is the answer. AMTI is $420,000 + $40,000 of state and local taxes added back + $100,000 ISO bargain element = $560,000. The reduction is 50% × ($560,000 - $500,000) = $30,000, so the exemption is $90,100 - $30,000 = $60,100.\n\n**$75,100.** This reduces the exemption by 25 cents per dollar, the rule before 2026: 25% × $60,000 = $15,000, and $90,100 - $15,000 = $75,100. OBBBA doubled the phase-out rate to 50 cents starting in 2026.\n\n**$80,100.** This leaves out the $40,000 of state and local taxes. AMTI of $520,000 is only $20,000 over the threshold and cuts the exemption by $10,000. State and local taxes deducted as an itemized deduction are not deductible for AMT, so they are added back.\n\n**$90,100.** This leaves out the ISO bargain element. AMTI would be $460,000, below the threshold. But the bargain element is an AMT adjustment in the year of exercise when the shares are held at year end, and here it pushes AMTI over $500,000.\n\nThe $15,000 of charitable contributions is there to distract. Charitable contributions are deductible for AMT too, so they are not added back.",
+      "followups": [
+        "What is Morgan's AMT base after the exemption?",
+        "What if Morgan had exercised only half the options?",
+        "How does the 2027 threshold change this computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00013.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the AMT exemption phase-out after OBBBA, and why a large ISO exercise makes it bite.\n\nThe idea: the AMT exemption is meant to keep moderate incomes out of the AMT, so it shrinks as AMTI rises. Starting in 2026, OBBBA made it shrink twice as fast: 50 cents for each dollar of AMTI above the threshold, instead of 25 cents.\n\nThe rule for a single filer for 2026: exemption = $90,100 - 50% × (AMTI - $500,000), but not below zero.\n\n| Morgan's figures | Amount |\n|---|---:|\n| Regular taxable income | $420,000 |\n| Add back state and local taxes | 40,000 |\n| Add the ISO bargain element | 100,000 |\n| AMTI | $560,000 |\n| Excess over $500,000 | $60,000 |\n| Reduction, 50% × $60,000 | $30,000 |\n| Exemption, $90,100 - $30,000 | $60,100 |\n\nThe $15,000 of charitable contributions stays deducted, because it is allowed for AMT. The ISO exercise does double duty: it adds $100,000 to AMTI and, by pushing AMTI over $500,000, takes $30,000 off the exemption. That is why the answer is $60,100, and why the faster phase-out makes AMT more likely after a big exercise. See [Common Adjustments and Preferences](/tcp/individual-compliance-and-tax-planning/#common-adjustments-and-preferences).",
+      "followups": [
+        "Why are state and local taxes added back for AMT?",
+        "Does the phase-out work the same for joint filers?",
+        "How is the minimum tax credit figured for Morgan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00013.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Regular taxable income.** $420,000.\n2. **Add back state and local taxes.** + $40,000, because they are not deductible for AMT.\n3. **Leave the charitable contributions alone.** They are deductible for AMT, so there is no add-back.\n4. **Add the ISO bargain element.** + $100,000, because the shares are still held at year end.\n5. **AMTI.** $420,000 + $40,000 + $100,000 = $560,000.\n6. **Excess over the threshold.** $560,000 - $500,000 = $60,000.\n7. **Reduction.** 50% × $60,000 = $30,000.\n8. **Exemption.** $90,100 - $30,000 = $60,100.\n\nAnswer: $60,100.\n\nFor 2026 and later, the phase-out is 50 cents per dollar. A choice built on 25 cents is checking whether you know the OBBBA change.",
+      "followups": [
+        "At what AMTI does Morgan's exemption reach zero?",
+        "What if Morgan had sold the shares in December 2026?",
+        "Which AMT items create a minimum tax credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00013.mcq-explain-choices": 1,
+    "MCQ-TCP-00013.mcq-concept": 1,
+    "MCQ-TCP-00013.mcq-steps": 1
+  }
+}

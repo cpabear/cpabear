@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00081",
+  "hash": "ad9b1a40dc68",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00081.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to document how the audit met GAAS in the circumstances the guidance addresses. The auditing guidance in an AICPA Audit and Accounting Guide is an interpretive publication: the auditor should consider it, may decide not to apply it, and documents how GAAS were met when it does not.\n\n**Apply the guidance anyway, since a guide is an auditing standard.** This puts the guide one tier too high. Only the SASs are auditing standards. The auditing guidance in an Audit and Accounting Guide is an interpretive publication, a recommendation on how to apply GAAS in specific circumstances, so the engagement partner may conclude that a procedure does not suit Panda.\n\n**Omit the guidance with no documentation, since the guide has no authoritative status.** This puts the guide one tier too low. It is other auditing publications, such as journal articles and textbooks, that have no authoritative status. Interpretive publications are issued under the authority of the ASB, and not applying one carries a documentation requirement.\n\n**Document how the audit met GAAS in the circumstances the guidance addresses.** This is the answer. The guide's procedure is not binding, but the requirements of GAAS are, so the file must show how the firm complied with GAAS in the situation the skipped guidance was written for.\n\n**Disclose in the auditor's report that the guidance was not applied.** The auditor's report does not list publications the auditor did not follow. The decision is supported in the audit documentation, not in the report.\n\nPanda's 8% revenue growth is there to distract; it has nothing to do with how the firm treats the guide.",
+      "followups": [
+        "What else counts as an interpretive publication?",
+        "Are AICPA Audit Risk Alerts interpretive publications?",
+        "Must the firm consider guides for other industries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00081.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the weight of interpretive publications. AU-C 200 sorts auditing guidance into three tiers, and the tier decides what the auditor must do with it.\n\n| Tier | Examples | What the auditor does |\n|---|---|---|\n| Auditing standards | The SASs (AU-C sections) | Complies with every relevant requirement |\n| Interpretive publications | Auditing interpretations, exhibits to the SASs, auditing guidance in AICPA Audit and Accounting Guides, AICPA auditing Statements of Position | Considers the applicable ones; if one is not applied, documents how GAAS were met |\n| Other auditing publications | Audit Risk Alerts, journal articles, textbooks, audit programs, checklists | Uses them only if judged relevant and appropriate |\n\nInterpretive publications are recommendations on how to apply GAAS in specific circumstances, including audits of entities in specialized industries. They are not standards, so the auditor may conclude that a piece of their guidance does not fit the client. But because they are issued under the authority of the ASB, skipping one is not a silent choice: the auditor documents how it complied with the requirements of GAAS in the circumstances that guidance addresses.\n\nPanda is in an industry covered by an Audit and Accounting Guide, and the partner concluded that one procedure does not suit Panda. The firm may leave it out, and its documentation must show how the audit still met GAAS in that area. See [Interpretive Publications and Other Auditing Publications](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#interpretive-publications-and-other-auditing-publications).",
+      "followups": [
+        "Why are interpretive publications not auditing standards?",
+        "Is skipping guide guidance a departure from GAAS?",
+        "How should the firm treat a journal article it finds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00081.mcq-explain-choices": 1,
+    "MCQ-AUD-00081.mcq-concept": 1,
+    "MCQ-AUD-00081.mcq-remember": 1
+  }
+}

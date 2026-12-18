@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00249",
+  "hash": "db82cec26024",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00249.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $67,200. Worldwide taxable income is $1,000,000, so U.S. tax before credits is $210,000. Foreign-source taxable income is $600,000 - $200,000 of direct expenses - $80,000 of apportioned overhead = $320,000. The limitation is $210,000 × $320,000 / $1,000,000 = $67,200, less than the $90,000 paid.\n\n**$42,000.** This builds the fraction from gross income: $210,000 × $600,000 / $3,000,000. The limitation uses foreign-source taxable income over worldwide taxable income, so expenses come out of both the top and the bottom first.\n\n**$67,200.** This is the answer. Foreign sources earn 20% of gross income ($600,000 / $3,000,000), so they take 20% of the $400,000 overhead, $80,000. That leaves $320,000 of foreign-source taxable income, and $210,000 × 32% = $67,200.\n\n**$84,000.** This subtracts only the directly related expenses: $600,000 - $200,000 = $400,000, and $210,000 × $400,000 / $1,000,000 = $84,000. Overhead that relates to all income must be shared, and the foreign share, $80,000, also reduces foreign-source taxable income.\n\n**$90,000.** This credits all of the foreign tax paid. The credit cannot exceed the U.S. tax on foreign-source income, which is $67,200 here.\n\nGrizzly credits $67,200 and carries the other $90,000 - $67,200 = $22,800 back 1 year or forward 10 years.",
+      "followups": [
+        "What happens to the $22,800 not credited?",
+        "What is Grizzly's U.S. tax after the credit?",
+        "Why use taxable income instead of gross income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00249.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to measure foreign-source taxable income for the foreign tax credit limitation.\n\nThe limitation caps the credit at the U.S. tax on foreign-source income:\n\n$$\\text{FTC limitation} = \\text{U.S. tax before credit} \\times \\frac{\\text{Foreign-source taxable income}}{\\text{Worldwide taxable income}}$$\n\nThe fraction uses taxable income, not gross income. To get foreign-source taxable income, subtract from foreign-source gross income the expenses directly related to it plus a share of the expenses that relate to all income, such as general overhead. Each dollar of overhead apportioned to foreign sources lowers the limitation, so the apportionment step is where a careless answer gains credit it is not entitled to.\n\n| Item | U.S. source | Foreign source | Total |\n|---|---:|---:|---:|\n| Gross income | $2,400,000 | $600,000 | $3,000,000 |\n| Direct expenses | (1,400,000) | (200,000) | (1,600,000) |\n| Overhead, by gross income (80% and 20%) | (320,000) | (80,000) | (400,000) |\n| Taxable income | $680,000 | $320,000 | $1,000,000 |\n\nU.S. tax is 21% × $1,000,000 = $210,000, and the limitation is $210,000 × $320,000 / $1,000,000 = $67,200. After the credit, Grizzly's U.S. tax is $142,800, exactly 21% of its $680,000 of U.S.-source income, which is the limitation doing its job. See [The Foreign Tax Credit Limitation](/tcp/entity-tax-compliance/c-corporations#the-foreign-tax-credit-limitation).",
+      "followups": [
+        "Why does the limitation exist at all?",
+        "How would a second income category change this?",
+        "Could Grizzly deduct the foreign tax instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00249.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Worldwide taxable income.** $3,000,000 - $1,600,000 - $400,000 = $1,000,000.\n2. **U.S. tax before credits.** 21% × $1,000,000 = $210,000.\n3. **Apportion the overhead.** Foreign share of gross income: $600,000 / $3,000,000 = 20%. 20% × $400,000 = $80,000.\n4. **Foreign-source taxable income.** $600,000 - $200,000 - $80,000 = $320,000.\n5. **Limitation.** $210,000 × $320,000 / $1,000,000 = $67,200.\n6. **Credit.** The smaller of $90,000 paid and $67,200: $67,200. The $22,800 excess carries back 1 year or forward 10.\n\nAnswer: $67,200.\n\nCheck: U.S. tax after the credit is $210,000 - $67,200 = $142,800, which equals 21% of U.S.-source taxable income ($1,000,000 - $320,000 = $680,000). On the exam, the overhead allocation is the step most often skipped.",
+      "followups": [
+        "What if the overhead were apportioned 25% to foreign sources?",
+        "What if Grizzly had paid only $50,000 of foreign tax?",
+        "Can the limitation be figured as 21% of foreign income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00249.mcq-explain-choices": 1,
+    "MCQ-TCP-00249.mcq-concept": 1,
+    "MCQ-TCP-00249.mcq-steps": 1
+  }
+}

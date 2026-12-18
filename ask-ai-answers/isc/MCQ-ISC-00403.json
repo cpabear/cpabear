@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00403",
+  "hash": "286d6ffb6c54",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00403.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Control 6, Access Control Management. Grizzly's accounts are in good order; the weaknesses are in what the accounts can do and how users prove who they are. Control 6 covers both: access limited to what each role needs, and strong authentication for sensitive access.\n\n**Control 5, Account Management.** Control 5 manages the accounts themselves: an inventory of user, administrator, and service accounts, and no accounts with weak or shared passwords, dormant accounts, or accounts still active after a user has left. The facts show Grizzly doing this work: its accounts are inventoried, and each has a unique password.\n\n**Control 6, Access Control Management.** This is the answer. Control 6 manages the access accounts have: each user gets only the access the role needs, access rights are defined consistently for each role, and strong authentication, such as multifactor authentication, protects sensitive data and functions. A role that lets one clerk both add vendors and approve payments to them gives more access than the job needs, and signing in from home with a password alone lacks the strong authentication that sensitive access calls for.\n\n**Control 7, Continuous Vulnerability Management.** Grizzly's monthly scans already cover known software flaws in its ERP servers, which is why they are in the stem. Neither weakness is a software vulnerability. Both are about how access is granted and protected.\n\n**Control 16, Application Software Security.** Control 16 manages the security of software Grizzly develops, hosts, or acquires, through practices such as secure coding and testing. It concerns how the ERP software is built and tested, not what rights each clerk receives.",
+      "followups": [
+        "How should Grizzly fix the accounts payable role?",
+        "Why is multifactor authentication part of Control 6?",
+        "What account problems does Control 5 target?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00403.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line CIS draws between Control 5, Account Management, and Control 6, Access Control Management.\n\nThe idea: an account and what it can reach are two different things. CIS explains that it is easier for an attacker to get in with valid credentials than to break in, so it manages accounts carefully. But even a perfectly managed account is dangerous if it can do too much, or if a stolen password alone opens it.\n\n| | Control 5, Account Management | Control 6, Access Control Management |\n|---|---|---|\n| Question | Do the right accounts exist, and are they protected? | What may each account do, and how strongly is access authenticated? |\n| Examples | Inventory of accounts; no weak, shared, or dormant accounts; dedicated administrator accounts | Access limited to the role's needs; rights defined consistently by role; access granted and revoked through set processes; multifactor authentication for sensitive access |\n\nIn CIS's own words, where Control 5 deals with account management, Control 6 focuses on the access the accounts have.\n\nGrizzly passes the Control 5 test: every account is inventoried and has a unique password. It fails the Control 6 test twice. One broad role lets each clerk both add vendors and approve payments to them, far more access than the job needs, and remote sign-in uses a password alone instead of strong authentication. Both are Control 6 problems. See [Controls That Are Easy to Confuse](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#controls-that-are-easy-to-confuse).",
+      "followups": [
+        "Is a dormant account a Control 5 or Control 6 issue?",
+        "What does \"dedicated administrator accounts\" mean?",
+        "How do Controls 12 and 13 split their work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00403.mcq-explain-choices": 1,
+    "MCQ-ISC-00403.mcq-concept": 1,
+    "MCQ-ISC-00403.mcq-remember": 1
+  }
+}

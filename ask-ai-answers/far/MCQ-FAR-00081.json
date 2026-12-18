@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00081",
+  "hash": "720d3558ea1e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00081.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A change in the notes' fair value caused by Kodiak's credit risk.\" Under the fair value option, changes in fair value go to net income, with one exception: for a financial liability, the part caused by a change in the entity's own instrument-specific credit risk goes to OCI.\n\n**A change in the bonds' fair value caused by Polar's credit risk.** The bonds are an asset to Kodiak. The OCI exception for credit risk applies only to liabilities, so every change in an asset's fair value under the fair value option, including one caused by the issuer's credit risk, goes to net income.\n\n**A change in the bonds' fair value caused by market interest rates.** This applies the AFS rule to an asset under the fair value option. Unrealized gains and losses go to OCI for AFS debt securities, but Kodiak elected the fair value option for these bonds, which sends every change in their fair value to net income.\n\n**A change in the notes' fair value caused by market interest rates.** The notes are a liability, but only the part of their change caused by Kodiak's own credit risk goes to OCI. A change from market interest rates goes to net income.\n\n**A change in the notes' fair value caused by Kodiak's credit risk.** This is the answer. It is the \"I\" in PUFI: instrument-specific credit risk on a liability measured under the fair value option.\n\nThe exception exists because, without it, a company whose credit standing worsened would see its liability's fair value fall and report a gain in net income.",
+      "followups": [
+        "Why does a worse credit rating create a gain on liabilities?",
+        "What if Kodiak had classified the bonds as AFS?",
+        "Which other items besides this one go to OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00081.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the instrument-specific credit risk exception under the fair value option. When an entity elects the fair value option for a financial instrument, it measures the instrument at fair value with changes in net income. There is one carve-out, and it applies only to liabilities: the part of a financial liability's change in fair value caused by a change in the entity's own instrument-specific credit risk is reported in OCI.\n\nWhy the carve-out exists: when a company's own credit standing worsens, the fair value of its debt falls. Without the exception, that decline would show up as a gain in net income, rewarding the company for becoming a worse credit. Putting that part in OCI keeps it out of earnings.\n\n| Instrument under the fair value option | Cause of the change | Goes to |\n|---|---|---|\n| Asset (Polar's bonds) | Any cause, including the issuer's credit risk | Net income |\n| Liability (Kodiak's notes) | Market interest rates | Net income |\n| Liability (Kodiak's notes) | Kodiak's own credit risk | OCI |\n\nOnly the last row reaches OCI, which is why the answer is the change in the notes' fair value caused by Kodiak's credit risk. See [What Goes in OCI](/far/financial-statement-presentation/comprehensive-income#what-goes-in-oci).",
+      "followups": [
+        "What if Kodiak's credit standing improved instead?",
+        "Is this exception part of the PUFI list?",
+        "Why doesn't the exception cover assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00081.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember the \"I\" in PUFI as **\"I owe\"**: instrument-specific credit risk goes to OCI only on a liability, something the company owes, and only for the part caused by its own credit.\n\n| Under the fair value option | Change caused by credit risk | Change caused by anything else |\n|---|---|---|\n| Liability (I owe it) | OCI, for the entity's own credit risk | Net income |\n| Asset (I hold it) | Net income | Net income |\n\nThe trap is the change in the bonds' fair value caused by Polar's credit risk. It is credit risk, but it is Polar's, on an asset Kodiak holds, so it goes to net income. The OCI exception protects a company from booking a gain when its own credit gets worse.",
+      "followups": [
+        "Why would worse credit make a liability's fair value fall?",
+        "Does the AFS rule apply to fair value option assets?",
+        "What are the other PUFI items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00081.mcq-explain-choices": 1,
+    "MCQ-FAR-00081.mcq-concept": 1,
+    "MCQ-FAR-00081.mcq-remember": 1
+  }
+}

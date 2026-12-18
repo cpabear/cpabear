@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00901",
+  "hash": "382259573a3e",
+  "answers": [
+    {
+      "id": "MCQ-REG-00901.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a copy of the letter and a list of recipients, for 36 months after March 31. Circular 230 §10.30 requires a practitioner to keep a copy of each direct mail or electronic solicitation, with a list or description of the people it went to, for at least 36 months after it was last sent or used.\n\n**A copy only, for 30 calendar days.** Thirty calendar days is the period for honoring a published fee, not for keeping solicitation records. It also leaves out the list of recipients. The mistake is mixing up the two rules in §10.30.\n\n**Copy and list, 36 months after first sent.** The record and the length are right, but the start date is wrong. The 36 months run from the last time the letter was sent or used, March 31, not from its first mailing in January.\n\n**Copy and list, 36 months after March 31.** This is the answer. Bear keeps the actual letter and a list or description of the 2,000 households it went to until at least 36 months after March 31.\n\n**List of new clients, 3 years after each return.** Three years is the §6695(d) period for keeping a copy or list of the returns a preparer prepared. The solicitation rule covers the letter itself and everyone who received it, not only the households that became clients.\n\nA related point: the $200 fee in the letter is published fee information, so Bear must also honor it for at least 30 calendar days after the letter was last sent.",
+      "followups": [
+        "Until when must Bear charge the $200 fee?",
+        "What must a lawful solicitation say about itself?",
+        "May Bear keep mailing someone who asked to stop?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00901.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rules on soliciting clients in Circular 230 §10.30.\n\nThe idea: practitioners may market themselves, but solicitations must be honest and traceable, so that a complaint can be checked against what was actually sent and to whom.\n\nThe rules:\n\n- A practitioner may not make an uninvited solicitation that federal or state law, or a rule of the practitioner's profession, prohibits.\n- A lawful solicitation must clearly identify itself as a solicitation and, if applicable, name the source of the information used to choose the recipient.\n- A practitioner may not keep contacting a prospective client who has said they do not want to be solicited.\n- For direct mail and electronic communications, the practitioner keeps a copy of the actual communication, with a list or description of the people it went to, for at least 36 months after it was last sent or used.\n\nApplied here, Bear's letter identifies itself as a solicitation and names its mailing list source, so it is lawful. Because it went by mail, Bear keeps a copy and a list of the 2,000 households. Bear last sent it on March 31, so the 36 months run from that date, not from January. Separately, the $200 fee is published fee information, so Bear must honor it for at least 30 calendar days after the last mailing.\n\nSee [Publishing Fees and Soliciting Clients](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#publishing-fees-and-soliciting-clients).",
+      "followups": [
+        "Does the 30-day fee period restart with each mailing?",
+        "What fee information may a practitioner publish?",
+        "What advertising claims may an enrolled agent not make?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00901.mcq-explain-choices": 1,
+    "MCQ-REG-00901.mcq-concept": 1
+  }
+}

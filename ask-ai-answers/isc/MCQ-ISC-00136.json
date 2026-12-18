@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00136",
+  "hash": "aa01915c7b88",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00136.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is API-based extraction through the vendor's interface. It is the only method that works without direct access to the database and without a person running it, which are Polar's two constraints.\n\n**Query-based extraction, with SQL run against the database.** A query retrieves records straight from a database, so it needs direct access to that database. The vendor does not let customers reach it.\n\n**Change data capture, reading the database's change log.** Change data capture identifies changed records from the database's own log of changes, so it too needs direct access to the database, which is not available.\n\n**Manual export through the application's reports.** An export through the application's own features works without database access, but someone must log in and run it each time. Polar wants the load to run every night with no one logging in.\n\n**API-based extraction through the vendor's interface.** This is the answer. An application programming interface lets a program request the records the vendor makes available. A scheduled job can call it each night, pull the day's expense transactions, and load them into the warehouse unattended, often as the extract step of an ETL process.\n\nWhatever the method, Polar should still agree each extract's record count and totals to figures produced by the application.",
+      "followups": [
+        "How would Polar check that each API extract is complete?",
+        "Where does API extraction fit in an ETL process?",
+        "Why does change data capture need database access?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00136.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how data extraction methods differ in the way they reach the data.\n\nThe idea: before choosing a method, ask two questions. Can the extraction reach the database itself, or only the application? And must it run without a person?\n\n| Method | Reaches the data through | Runs without a person? |\n|---|---|---|\n| Manual export | The application's reporting or export features | No |\n| Query-based extraction | The database, usually with SQL | Yes, once scheduled |\n| Change data capture | The database's own log of changes | Yes, once scheduled |\n| API-based extraction | An application programming interface | Yes, once scheduled |\n\nThe chapter's example of API-based extraction is this very situation: pulling transactions from a SaaS application through its API.\n\nPolar's vendor runs the application and does not let customers reach its database, which rules out query-based extraction and change data capture. Polar wants the load every night with no one logging in, which rules out a manual export. The vendor does publish an interface through which a customer's programs can request records, so a scheduled job can use it to pull each day's transactions into the warehouse. That is why the answer is API-based extraction. The usual check still applies: agree each extract's record count and totals to figures produced by the application. See [Data Extraction Methods and Techniques](/isc/data-management/#data-extraction-methods-and-techniques).",
+      "followups": [
+        "How does ETL use an API as its extract step?",
+        "What makes a manual export risky for regular loads?",
+        "What should the nightly job's totals be compared with?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00136.mcq-explain-choices": 1,
+    "MCQ-ISC-00136.mcq-concept": 1,
+    "MCQ-ISC-00136.mcq-remember": 1
+  }
+}

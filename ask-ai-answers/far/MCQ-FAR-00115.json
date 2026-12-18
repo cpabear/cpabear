@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00115",
+  "hash": "fb1a64088bf7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00115.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000; $15,000. Under the cumulative earnings approach, distributions are operating unless cumulative distributions received, less any already classified as returns of investment, exceed cumulative equity in earnings. The current distribution, up to that excess, is investing.\n\nCumulative equity in earnings is $50,000 + $10,000 = $60,000, and cumulative distributions are $35,000 + $40,000 = $75,000. None was classified as a return of investment in Year 1, so the excess is $75,000 - $60,000 = $15,000.\n\n**$0; $40,000.** This treats the whole Year 2 distribution as a return of investment because it exceeds Year 2 earnings of $10,000. The approach looks at cumulative amounts since the investment was acquired, and only the $15,000 cumulative excess is investing.\n\n**$10,000; $30,000.** This compares the distribution with Year 2 earnings alone: $10,000 operating and $40,000 - $10,000 = $30,000 investing. It ignores the $15,000 of Year 1 earnings that Kodiak had not yet received in cash ($50,000 - $35,000), which still supports operating treatment in Year 2.\n\n**$25,000; $15,000.** This is the answer. The $15,000 excess is a return of investment, reported in investing, and the other $40,000 - $15,000 = $25,000 is a return on the investment, reported in operating.\n\n**$40,000; $0.** This treats the whole distribution as a return on the investment. By the end of Year 2, Kodiak has received $15,000 more than its cumulative share of Cub's earnings, and that excess is a return of investment.\n\nThe 40% ownership is not needed: the equity in earnings and the distributions are already stated as Kodiak's amounts.",
+      "followups": [
+        "How was the Year 1 distribution classified?",
+        "What would the nature of the distribution approach do here?",
+        "What if Year 3 distributions were less than Year 3 earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00115.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an equity method investor classifies distributions. A distribution is either a return **on** the investment, which is earnings coming back as cash and is an operating inflow, or a return **of** the investment, which gives back part of what the investor put in and is an investing inflow.\n\nThe investor elects one of two approaches as an accounting policy. Under the **nature of the distribution approach**, it classifies each distribution by the investee activity that generated it, when it has that information, and otherwise falls back on the cumulative earnings approach. Kodiak uses the other one, the **cumulative earnings approach**: distributions are operating unless cumulative distributions received, less those classified as returns of investment in earlier periods, exceed cumulative equity in earnings. The current distribution, up to that excess, is investing.\n\nThink of the earnings Kodiak has recognized but not yet received as a pool. Distributions draw on the pool first, and anything beyond it comes out of the investment itself:\n\n| | Year 1 | Year 2 |\n|---|---:|---:|\n| Cumulative equity in earnings | $50,000 | $60,000 |\n| Cumulative distributions | $35,000 | $75,000 |\n| Excess of distributions over earnings | $0 | $15,000 |\n| Distribution in operating | $35,000 | $25,000 |\n| Distribution in investing | $0 | $15,000 |\n\nIn Year 1, $35,000 did not exceed $50,000, so it was all operating. In Year 2, the excess is $15,000, so $15,000 of the $40,000 distribution is investing and $25,000 is operating. See [Distributions From Equity Method Investees](/far/financial-statement-presentation/statement-of-cash-flows#distributions-from-equity-method-investees).",
+      "followups": [
+        "Why compare cumulative amounts instead of one year's?",
+        "How does the indirect method adjust for Cub's earnings?",
+        "Does a return of investment reduce the investment account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00115.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add up cumulative equity in earnings.** $50,000 + $10,000 = $60,000 since Kodiak acquired the investment.\n2. **Add up cumulative distributions.** $35,000 + $40,000 = $75,000.\n3. **Take out earlier returns of investment.** The Year 1 distribution of $35,000 did not exceed the $50,000 of Year 1 earnings, so it was all operating, and nothing comes out.\n4. **Find the excess.** $75,000 - $0 - $60,000 = $15,000 of distributions beyond cumulative earnings.\n5. **Split the Year 2 distribution.** Up to the excess is investing: $15,000, which is less than the $40,000 distribution. The rest is operating: $40,000 - $15,000 = $25,000.\n6. **Answer in the order asked.** Operating first, then investing: $25,000; $15,000.\n\nOn the exam, always start the count at the date the investment was acquired. Comparing a distribution with one year's earnings is the trap this question sets.",
+      "followups": [
+        "What if the Year 2 distribution had been $20,000?",
+        "How would a $70,000 Year 2 distribution be split?",
+        "Why does the 40% ownership not enter the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00115.mcq-explain-choices": 1,
+    "MCQ-FAR-00115.mcq-concept": 1,
+    "MCQ-FAR-00115.mcq-steps": 1
+  }
+}

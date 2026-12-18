@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00876",
+  "hash": "f949e8265a25",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00876.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 600 rows. Record counts must reconcile through every ETL step: the rows extracted equal the rows loaded plus the rows the transform step removed or rejected.\n\n**600 rows.** This is the answer. Starting from 250,000 rows extracted, the transform step removed 1,800 duplicates and sent 700 rows to the error file, so 250,000 - 1,800 - 700 = 247,500 rows should have been loaded. The load step wrote 246,900, so 247,500 - 246,900 = 600 rows are missing with no explanation.\n\n**1,300 rows.** This counts the 700 rejected rows as lost: 600 + 700 = 1,300. They are not lost. The error file holds them for correction, so they are accounted for, though they still need to be fixed and loaded.\n\n**2,400 rows.** This counts the 1,800 duplicates as lost: 600 + 1,800 = 2,400. Removing duplicates is part of what the transform step is meant to do, and it reported how many it removed.\n\n**3,100 rows.** This compares the load count with the extract count directly, 250,000 - 246,900 = 3,100, and ignores the rows the transform step removed and rejected on purpose. Only part of that difference is unexplained.\n\n| Step | Rows |\n|---|---:|\n| Extracted | 250,000 |\n| Less duplicates removed | (1,800) |\n| Less rows sent to the error file | (700) |\n| Should have been loaded | 247,500 |\n| Loaded | 246,900 |\n| Unaccounted for | 600 |\n\nThe $31,240,000 sales total does not enter the count. It would help only if compared with the same total for the rows that should have been loaded.",
+      "followups": [
+        "How should Grizzly track down the 600 missing rows?",
+        "What should happen to the rows in the error file?",
+        "How would an ELT process reconcile its record counts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00876.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests record count reconciliation through an ETL process. ETL has three steps: extract pulls the data from the sources; transform cleans, validates, standardizes, and deduplicates it; and load writes it to the target. Rows can legitimately leave the stream in the transform step, but every row must be accounted for.\n\nThe rule: rows extracted equal rows loaded plus rows removed plus rows rejected, with each count reported by the step that produced it. A difference that no step explains means rows were lost. As the chapter puts it, a weakness at any step, such as a transform step that never checks record counts against the source, makes the loaded data unreliable.\n\nApplied to Grizzly: the extract of 250,000 rows agrees with the ERP system's own count, so extraction looks complete. The transform step explains 1,800 duplicates and 700 rejected rows, so 247,500 rows should have reached the warehouse. Only 246,900 did, leaving 600 rows that no step accounts for. Until they are found, the warehouse's sales figures are incomplete, and anyone using them is relying on data that is missing part of the night's load.\n\nThe rejected rows need follow-up too: they are accounted for, but they are not yet in the warehouse, so someone must correct and load them.\n\nThe chapter covers the ETL steps in [Data Extraction Methods and Techniques](/isc/data-management#data-extraction-methods-and-techniques).",
+      "followups": [
+        "Which ETL step should remove duplicate rows?",
+        "What control totals besides record counts suit an ETL job?",
+        "How is ETL different from ELT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00876.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the rows extracted.** The extract step pulled 250,000 rows, which agrees with the ERP system's count.\n2. **Subtract the rows removed on purpose.** The transform step removed 1,800 duplicates: 250,000 - 1,800 = 248,200.\n3. **Subtract the rows sent to the error file.** 248,200 - 700 = 247,500 rows should have been loaded.\n4. **Compare with the rows loaded.** The load step wrote 246,900 rows: 247,500 - 246,900 = 600.\n5. **Set aside figures that are not row counts.** The $31,240,000 sales total has nothing to be compared with here.\n\n600 rows are unaccounted for. Exam habit: write the reconciliation as rows extracted, less each explained removal, compared with rows loaded, so every row has a line.",
+      "followups": [
+        "What if the load step had reported 247,500 rows?",
+        "Would a sales total comparison reveal the 600 rows?",
+        "Where do corrected error-file rows go next?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00876.mcq-explain-choices": 1,
+    "MCQ-ISC-00876.mcq-concept": 1,
+    "MCQ-ISC-00876.mcq-steps": 1
+  }
+}

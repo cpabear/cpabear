@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00768",
+  "hash": "1fd1c3a97aea",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00768.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to assess the combined effect on the statements as a whole. Each estimate is within its range, so none is misstated on its own, but three estimates all at the income-increasing end are an indicator of possible bias, and their combined effect may be material.\n\n**Accept all three, since each lies within the auditor's range.** Each estimate can look reasonable on its own while the pattern tells a different story. Choosing assumptions that consistently sit at the end of the range that favors management's goals is one of the chapter's indicators of bias, and the auditor cannot ignore it just because each number passes alone.\n\n**Record each one's distance from its midpoint as a misstatement.** An amount inside the auditor's range is not misstated, and the distance from a midpoint is not a misstatement on its own. The auditor has no basis for treating the midpoint as the right answer.\n\n**Assess the combined effect on the statements as a whole.** This is the answer. Indicators of bias do not make any single estimate misstated, but they affect the auditor's risk assessment and its evaluation of whether the financial statements as a whole are free of material misstatement. Three favorable choices in the same direction can add up to a material misstatement even though no single estimate falls outside its range.\n\n**Conclude that the bias is fraud and withdraw from the audit.** Indicators of bias do not by themselves show fraud. If the bias appears intentional, the auditor considers whether it amounts to fraud, but it does not jump to that conclusion, let alone to withdrawal.",
+      "followups": [
+        "How would the auditor measure the combined effect?",
+        "What if one of the three fell outside its range?",
+        "When would the auditor consider the bias to be fraud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00768.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how management bias can hide inside estimates that are each reasonable.\n\nA range of reasonable amounts means every amount in it is supported, so an estimate inside the range is not misstated. But management chooses where in the range to land, and that choice can lean. Management bias is a lack of neutrality, and it can exist in an estimate that still falls within a reasonable range. That is why the auditor looks for patterns across estimates and across years rather than judging each number alone.\n\nPanda's three estimates show the pattern:\n\n| Estimate | Within the auditor's range? | Where it sits |\n|---|---|---|\n| Warranty reserve | Yes | The end that increases income |\n| Inventory obsolescence reserve | Yes | The end that increases income |\n| Allowance for credit losses | Yes | The end that increases income |\n\nOne estimate at the favorable end could be chance. Three, all in the same direction, is an indicator of possible bias. The rule for what follows has two halves:\n\n- Indicators of bias do not, by themselves, make any estimate misstated, so the auditor does not record a misstatement for any one of them.\n- They do affect the auditor's risk assessment and its evaluation of whether the statements as a whole are free of material misstatement, because the combined effect of several favorable choices may be material.\n\nIf the bias appears intentional, the auditor also considers whether it amounts to fraud. See [Indicators of Management Bias](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#indicators-of-management-bias).",
+      "followups": [
+        "Does this pattern change the auditor's risk assessment?",
+        "How do patterns across years reveal bias?",
+        "What other indicators of bias should the auditor watch?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00768.mcq-explain-choices": 1,
+    "MCQ-AUD-00768.mcq-concept": 1,
+    "MCQ-AUD-00768.mcq-remember": 1
+  }
+}

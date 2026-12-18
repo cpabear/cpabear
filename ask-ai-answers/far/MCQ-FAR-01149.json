@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01149",
+  "hash": "c6a25b4efb3e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01149.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,350,000. Under the equity method, the investment starts at cost, increases by the investor's share of income less amortization of any excess paid for depreciable or amortizable assets, and decreases by dividends.\n\n**$1,280,000.** This amortizes the whole $400,000 patent excess, $50,000 a year. Polar bought only 30% of Kodiak, so it paid for only 30% of the excess, $120,000, and amortizes $15,000 a year. The overstated amortization costs $35,000 a year, $70,000 over two years.\n\n**$1,350,000.** This is the answer. Each year adds $150,000 (30% × $500,000), subtracts $15,000 of patent amortization, and subtracts $60,000 of dividends (30% × $200,000): a net $75,000. Two years: $1,200,000 + $150,000 = $1,350,000.\n\n**$1,380,000.** This leaves out the patent amortization. Kodiak amortizes the patent on its own carrying amount, so the extra amortization on the excess Polar paid is not in Kodiak's net income. Polar records it by reducing its equity method income, $15,000 a year.\n\n**$1,470,000.** This does not subtract the dividends. Under the equity method, dividends are a return of the investment, not income, so Polar's $60,000 a year reduces the carrying amount.\n\nThe $180,000 of goodwill is not amortized and has no effect on the answer.\n\n| Allocation of the $300,000 excess | Amount | Annual amortization |\n|---|---:|---:|\n| Patent (30% × $400,000) | $120,000 | $15,000 |\n| Goodwill | 180,000 | None |",
+      "followups": [
+        "How is the goodwill in the investment tested for impairment?",
+        "What if the excess related to land instead?",
+        "What is Polar's equity in earnings for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01149.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the excess of an investor's cost over its share of the investee's book value. The idea: Polar paid more than 30% of Kodiak's book value because Kodiak's patent is worth more than its carrying amount and because of goodwill. Kodiak's own income charges amortization only on the patent's book value, so Polar must charge itself the extra amortization on the part of the excess it paid for.\n\nThe rule: the excess of cost over the investor's share of book value is allocated first to identifiable assets whose fair value exceeds book value, with any remainder treated as goodwill. The amounts stay inside the single investment account. The excess on depreciable or amortizable assets is amortized over their remaining lives, reducing equity method income; land and goodwill are not amortized.\n\nApplied to Polar: cost $1,200,000, share of book value 30% × $3,000,000 = $900,000, excess $300,000. The patent takes 30% × $400,000 = $120,000, amortized over eight years at $15,000 a year, and goodwill is $180,000. Each year: $150,000 share of income - $15,000 amortization = $135,000 of equity in earnings, less $60,000 of dividends, a $75,000 net increase. After two years, the investment is $1,350,000.\n\nThe chapter's section on [Excess of Cost Over Book Value](/far/assets/investments#excess-of-cost-over-book-value) works the same steps for a building.",
+      "followups": [
+        "What entry records the patent amortization each year?",
+        "How would an inventory excess be treated?",
+        "Why isn't the goodwill amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01149.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Share of book value.** 30% × $3,000,000 = $900,000.\n2. **Total excess.** $1,200,000 - $900,000 = $300,000.\n3. **Allocate it.** Patent: 30% × $400,000 = $120,000. Goodwill: $300,000 - $120,000 = $180,000.\n4. **Annual amortization.** $120,000 ÷ 8 = $15,000; goodwill is not amortized.\n5. **Annual change.** $150,000 share of income - $15,000 - $60,000 share of dividends = $75,000.\n6. **Year-end balance.** $1,200,000 + ($75,000 × 2) = $1,350,000.\n\nThe answer is $1,350,000. On the exam, always take the investor's percentage of a fair value excess before amortizing it.",
+      "followups": [
+        "What would Year 1 equity in earnings be?",
+        "What if the patent had a five-year remaining life?",
+        "How would land in the excess change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01149.mcq-explain-choices": 1,
+    "MCQ-FAR-01149.mcq-concept": 1,
+    "MCQ-FAR-01149.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01360",
+  "hash": "ac38afc9400c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01360.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to treat the Western region's results as unexpected and ask about them. The auditor understands the measures used to assess financial performance to see the pressure they create and to spot unexpected results or trends, and a division that lands exactly on budget every quarter is the chapter's own example of one.\n\n**Reduce testing, since the results are predictable.** This reads a warning sign as a strength. The other four regions miss budget by 3% to 12% each quarter, which is how real results behave. Hitting budget within 0.1% for eight straight quarters, when the manager is paid for meeting budget, suggests the numbers may be managed, not that they are reliable.\n\n**Evaluate whether the bonus plan rewards the right behavior.** Judging how well management designs incentives is not the auditor's job. The purpose of understanding performance measures is to see the pressure they create on the financial statements.\n\n**Disregard them, since budgets are internal.** AU-C 315 covers measures used internally and externally. Budgets, variance analyses, and the targets behind incentive pay are all internal measures the auditor must understand.\n\n**Treat them as unexpected results and ask about them.** This is the answer. The pattern, combined with bonuses tied to the budget, points to a possible risk of material misstatement, including fraud, in the region's sales. The auditor asks about it and may plan more work on the region's sales, such as revenue cutoff at the end of each quarter.\n\nThe region's 18% share of sales and its low staff turnover do not explain the pattern.",
+      "followups": [
+        "What external performance measures create pressure on management?",
+        "How can a debt covenant lead to misstatement?",
+        "How does pressure from targets relate to fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01360.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why the auditor understands the measures used to assess the entity's financial performance.\n\n**The idea.** People manage what they are measured on. A target tied to pay or to a loan can push managers to improve the business, or to improve the numbers. The auditor studies the measures to see where that pressure falls.\n\n**The rule.** AU-C 315 requires the auditor to understand the measures used, internally and externally, to assess the entity's financial performance. Internal measures include key performance indicators, budgets and variance analyses, segment and divisional reports, and the targets behind incentive pay; external ones include analysts' forecasts, credit ratings, debt covenants, and comparisons with competitors. The purpose is not to judge management's performance but to see the pressure the measures create and to spot unexpected results or trends to ask about, such as a division that lands exactly on budget every quarter.\n\n**Applied here.** Bear's regional managers earn bonuses for meeting quarterly sales budgets. Four regions vary from budget by 3% to 12%, as real results do. The Western region hits budget within 0.1% for eight quarters running. That is an unexpected result under pay pressure, so the auditor asks about it and considers a risk of misstatement in the region's sales.\n\nSee [Measures Used to Assess Financial Performance](/aud/audit-planning-and-risk-assessment/understanding-the-entity-and-its-environment#measures-used-to-assess-financial-performance).",
+      "followups": [
+        "How do debt covenants create pressure on the statements?",
+        "Is the Western region's pattern proof of fraud?",
+        "Which internal measures should the auditor ask management for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01360.mcq-explain-choices": 1,
+    "MCQ-AUD-01360.mcq-concept": 1
+  }
+}

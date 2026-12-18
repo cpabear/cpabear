@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01450",
+  "hash": "d515c82eb289",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01450.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.50. Drawing on a bank line with a compensating balance adds the amount borrowed to current liabilities and adds both the new working capital and the compensating balance to current assets.\n\n**1.45.** This leaves the $200,000 compensating balance out of current assets: $5,800,000 ÷ $4,000,000. The balance is still Grizzly's cash, on deposit at the bank, so it counts in current assets, as it did in the chapter's integrated case.\n\n**1.50.** This is the answer. Grizzly borrows $1,800,000 ÷ 0.90 = $2,000,000. Current assets become $4,000,000 + $1,800,000 + $200,000 = $6,000,000, and current liabilities $2,000,000 + $2,000,000 = $4,000,000: $6,000,000 ÷ $4,000,000 = 1.50.\n\n**1.53.** This borrows only the $1,800,000 needed: $5,800,000 ÷ $3,800,000. With a 10% compensating balance and no other money at the bank, Grizzly must borrow $2,000,000 to have $1,800,000 to use.\n\n**2.00.** This assumes that adding the same amount to both sides leaves the ratio unchanged. That is true of working capital, which stays at $2,000,000, but a current ratio above 1.0 falls when equal amounts are added to its numerator and denominator.\n\nLiquidity is one of four tests in choosing a source. A five-year term loan of $1,800,000 would have raised the ratio to $5,800,000 ÷ $2,000,000 = 2.90 and matched the permanent need with a permanent source.",
+      "followups": [
+        "What is the line's effective rate here?",
+        "Why does the matching principle reject the line here?",
+        "How would funding with JIT affect the current ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01450.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the liquidity step of the integrated case: how the way a permanent working capital need is funded changes the current ratio.\n\nThe chapter weighs funding sources by cost, maturity, liquidity, and risk. For liquidity, the key is where the new financing lands on the balance sheet. A draw on a bank line is a current liability, so it raises both current assets and current liabilities. When the bank requires a compensating balance, the company must borrow more than it needs, and the balance it leaves on deposit is part of its current assets. A term loan is long-term debt, so it raises current assets only. When a ratio is above 1.0, adding equal amounts to both sides lowers it.\n\nFor Grizzly, the current ratio starts at $4,000,000 ÷ $2,000,000 = 2.00. To have $1,800,000 to use after a 10% compensating balance, it must borrow $2,000,000. Current assets rise by the $1,800,000 of receivables and inventory and the $200,000 balance, to $6,000,000; current liabilities rise by $2,000,000, to $4,000,000. The ratio falls to 1.50. In the chapter's case, the same steps took Panda's ratio from 2.00 to 1.73. The line also fails the maturity test: financing a permanent need with short-term money is the aggressive strategy.\n\nSee [Integrated Case: Funding Panda's New Product Line](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#integrated-case-funding-pandas-new-product-line).",
+      "followups": [
+        "Which source did the chapter recommend for Panda?",
+        "How does a term loan affect the current ratio?",
+        "What is the matching principle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01450.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Starting ratio.** $4,000,000 ÷ $2,000,000 = 2.00.\n2. **Amount to borrow.** Grizzly keeps no other money at the bank, so it needs $1,800,000 ÷ (1 - 0.10) = $2,000,000.\n3. **Compensating balance.** $2,000,000 × 10% = $200,000, which stays in current assets as cash.\n4. **New current assets.** $4,000,000 + $1,800,000 + $200,000 = $6,000,000.\n5. **New current liabilities.** The draw is a current liability: $2,000,000 + $2,000,000 = $4,000,000.\n6. **Current ratio.** $6,000,000 ÷ $4,000,000 = 1.50.\n\nThe answer is 1.50. On the exam, update the numerator and the denominator separately, and remember that a compensating balance is cash that stays in current assets.",
+      "followups": [
+        "What would the ratio be with a term loan?",
+        "What happens to working capital under each choice?",
+        "How much interest would the line cost a year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01450.mcq-explain-choices": 1,
+    "MCQ-BAR-01450.mcq-concept": 1,
+    "MCQ-BAR-01450.mcq-steps": 1
+  }
+}

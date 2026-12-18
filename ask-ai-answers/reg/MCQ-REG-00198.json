@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00198",
+  "hash": "98b24aab31fd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00198.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. Grizzly's agreement sets a profit ratio but says nothing about losses, so under RUPA the losses are shared in the profit ratio, and Ben bears 50%.\n\n**$27,000.** This divides the loss by capital contributed. Ben put in $90,000 of the $300,000 total, or 30%, and 30% × $90,000 = $27,000. Capital contributions set the sharing ratio only if the agreement says so, and Grizzly's does not.\n\n**$30,000.** This uses the equal-sharing default: $90,000 / 3 = $30,000. Equal shares are the default only when the agreement is silent about both profits and losses. Here it sets a profit ratio, and losses follow it.\n\n**$45,000.** This is the answer. Losses follow Ben's 50% profit share: 50% × $90,000 = $45,000. Ava bears 30% × $90,000 = $27,000 and Cal 20% × $90,000 = $18,000, and the three shares add back to $90,000.\n\n**$90,000.** This confuses two different rules. Joint and several liability lets a partnership creditor collect a whole unpaid debt from any one partner; it is a rule about outsiders. Among themselves, the partners share a loss by their ratio, and Ben's share is half.\n\nThe capital contributions in the table are there to distract. Once the agreement sets a profit ratio, they play no part in sharing the loss.",
+      "followups": [
+        "What if the agreement set a separate loss ratio?",
+        "Do partners get salaries under the default rules?",
+        "How would the loss be shared with no agreement at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00198.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests RUPA's default rules for sharing profits and losses in a general partnership, and how they fill a gap in the partners' agreement.\n\nIn plain English, the partnership agreement controls, and the statute fills in only what the agreement leaves out. RUPA's defaults work like this:\n\n| What the agreement says | Profits shared | Losses shared |\n|---|---|---|\n| Nothing about either | Equally | Equally |\n| A profit ratio only | In that ratio | In the profit ratio |\n| A profit ratio and a loss ratio | In the profit ratio | In the loss ratio |\n\nCapital does not set the ratio unless the agreement says so. A partner who put in half the money still takes an equal share by default.\n\nGrizzly's agreement sets profits at 30%, 50%, and 20% and is silent on losses, so the middle row applies. The $90,000 loss is divided the same way as profits: Ava 30% × $90,000 = $27,000, Ben 50% × $90,000 = $45,000, and Cal 20% × $90,000 = $18,000. Ben's share is $45,000.\n\nKeep this separate from liability to creditors. How partners split a loss among themselves does not limit what a creditor can collect from any one of them. See [Formation and Operation](/reg/business-law/business-structures#formation-and-operation).",
+      "followups": [
+        "Why doesn't capital contributed set the sharing ratio?",
+        "What decisions need every partner's consent?",
+        "Can a partner transfer the right to receive profits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00198.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the agreement first.** It sets profit shares of 30%, 50%, and 20% and says nothing about losses.\n2. **Pick the default that fills the gap.** Under RUPA, when the agreement sets a profit ratio but is silent on losses, losses are shared in the profit ratio. Equal sharing applies only when the agreement is silent on both.\n3. **Set aside the capital column.** Capital contributions do not set the ratio unless the agreement says so.\n4. **Compute Ben's share.** 50% × $90,000 = $45,000.\n5. **Check the total.** Ava 30% × $90,000 = $27,000, Cal 20% × $90,000 = $18,000, and $27,000 + $45,000 + $18,000 = $90,000.\n\nBen's share of the loss is $45,000.\n\nOn the exam, check what the agreement covers before you reach for the equal-sharing default. A profit ratio alone carries over to losses.",
+      "followups": [
+        "What would Cal's share be with equal sharing?",
+        "What if Grizzly had a $90,000 profit instead?",
+        "Could a creditor collect the whole loss from Ben?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00198.mcq-explain-choices": 1,
+    "MCQ-REG-00198.mcq-concept": 1,
+    "MCQ-REG-00198.mcq-steps": 1
+  }
+}

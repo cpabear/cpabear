@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00874",
+  "hash": "e1a264c90264",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00874.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,500,000: interest of $900,000, principal of $1,500,000, and the $2,100,000 paid to the escrow agent from existing resources.\n\n**$2,400,000.** This counts principal and interest, $900,000 + $1,500,000, but treats the escrow payment as an other financing use. That treatment applies only to payments from refunding bond proceeds, where the new debt's other financing source offsets the payment. Grizzly County issued no new debt and paid from cash already in the fund, so the $2,100,000 is a debt service expenditure.\n\n**$3,000,000.** This leaves out the $1,500,000 of principal paid at maturity: $900,000 + $2,100,000. Government-wide, paying principal only reduces a liability, but a governmental fund reports no bond liability, so principal paid is a debt service expenditure.\n\n**$4,400,000.** This uses the $2,000,000 face amount of the defeased bonds instead of the payment: $900,000 + $1,500,000 + $2,000,000. The fund reports the $2,100,000 it actually paid to the escrow agent.\n\n**$4,500,000.** This is the answer: $900,000 + $1,500,000 + $2,100,000.\n\nThe $2,600,000 transfer in from the general fund is an other financing source and does not affect expenditures.",
+      "followups": [
+        "What if half the escrow deposit came from refunding bonds?",
+        "Why does the source of the escrow money matter?",
+        "What is the fund's net change in fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00874.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a governmental fund reports a defeasance paid from resources it already has.\n\nIn a refunding, new bonds bring resources in as an other financing source, and the same resources go out to the escrow agent as an other financing use. The two offset, and no expenditure arises. A government can also defease bonds with money it already holds, by placing it in an irrevocable trust with an escrow agent that will pay the old bonds' principal and interest. No new debt comes in to offset that payment, so it is a **debt service expenditure**, just like paying the bonds directly.\n\n| Escrow deposit funded by | Governmental fund reports |\n|---|---|\n| Refunding bond proceeds | Other financing use |\n| Existing resources | Debt service expenditure |\n\nGrizzly County's debt service fund for Year 2:\n\n| Item | Classification | Amount |\n|---|---|--:|\n| Interest paid | Debt service expenditure | $900,000 |\n| Principal paid at maturity | Debt service expenditure | 1,500,000 |\n| Escrow deposit from cash on hand | Debt service expenditure | 2,100,000 |\n| Transfer in from the general fund | Other financing source | 2,600,000 |\n\nThe expenditure is the cash paid, $2,100,000, not the $2,000,000 face amount of the bonds defeased. Total debt service expenditures are $900,000 + $1,500,000 + $2,100,000 = $4,500,000. See [Refundings Paid from Existing Resources](/bar/governmental-financial-statements/governmental-funds-financial-statements#refundings-paid-from-existing-resources).",
+      "followups": [
+        "What entry records the escrow deposit?",
+        "Why would the deposit exceed the bonds' face amount?",
+        "What happens to the defeased bonds government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00874.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Interest paid, $900,000.** A debt service expenditure.\n2. **Principal paid at maturity, $1,500,000.** A debt service expenditure; the fund carries no bond liability to reduce.\n3. **Escrow deposit, $2,100,000.** Ask where the money came from. It was cash already in the fund, and no new debt was issued, so it is a debt service expenditure, measured at the amount paid, not the $2,000,000 face amount.\n4. **Transfer in, $2,600,000.** An other financing source; leave it out.\n5. **Add.** $900,000 + $1,500,000 + $2,100,000 = $4,500,000.\n\nThe answer is $4,500,000.\n\nOn the exam, an escrow payment is an other financing use only when refunding bond proceeds fund it. No new bonds means no offset, so the payment is an expenditure.",
+      "followups": [
+        "How would a deposit funded partly by new bonds be split?",
+        "Does the transfer in change the expenditures?",
+        "How would the payment look if refunding bonds funded it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00874.mcq-explain-choices": 1,
+    "MCQ-BAR-00874.mcq-concept": 1,
+    "MCQ-BAR-00874.mcq-steps": 1
+  }
+}

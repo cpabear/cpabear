@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01201",
+  "hash": "02c79b8ac2d2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01201.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the suit in which a loss is probable, with a range of $80,000 to $200,000. Accrual needs two things, a probable loss and a reasonable estimate, and a range counts as a reasonable estimate.\n\n**Probable, with a range.** Both conditions are met. The loss is probable, and the range is a reasonable estimate even though it is not a single number. With no best estimate in the range, Bear accrues the $80,000 minimum and discloses a reasonably possible additional loss of up to $120,000.\n\n**Reasonably possible, with a best estimate.** The precise $120,000 estimate does not help, because the first condition fails. A reasonably possible loss is disclosed with its estimate, never accrued.\n\n**Probable, but no estimate.** The first condition is met but the second is not. Bear discloses the suit and states that an estimate of the loss cannot be made. Once an estimate becomes possible, Bear accrues it in that period.\n\n**Remote, with a large demand.** A remote loss is generally neither accrued nor disclosed, whatever the plaintiff demands. The only remote matters disclosed are guarantees of the debts of others, and this is a lawsuit.\n\nThe common mistake is to treat a range as no estimate. The rule is the opposite: when a range is all counsel can give, the minimum is accrued.",
+      "followups": [
+        "What if counsel named $150,000 as the best estimate?",
+        "How does the framework treat a remote guarantee?",
+        "What does Bear disclose for the inestimable suit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01201.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the decision framework for loss contingencies: the order of questions that leads to accrual, disclosure, or nothing.\n\nThe idea: a loss is recorded only when the company knows enough to record it. If it knows a loss is likely but not how big, or knows only that a loss could happen, readers still deserve to hear about it in the notes.\n\nThe framework:\n\n1. **Is a loss probable?** If yes, ask whether the amount can be reasonably estimated. If so, accrue it; if not, disclose it.\n2. **If not probable, is it reasonably possible?** If yes, disclose it.\n3. **If remote, is it a guarantee of another's debt?** If yes, disclose it; otherwise, do nothing.\n\nA range satisfies the estimate test. With a best estimate in the range, accrue that amount; with none, accrue the minimum.\n\nApplied to Bear's four suits:\n\n- Probable with an $80,000 to $200,000 range: accrue $80,000 and disclose up to $120,000 more.\n- Reasonably possible with a $120,000 estimate: disclose only.\n- Probable but inestimable: disclose, stating that no estimate can be made.\n- Remote, seeking $2,000,000: nothing, since it is not a guarantee.\n\nOnly the first suit is accrued. The flowchart is in [Decision Framework for Loss Contingencies](/far/liabilities/contingencies-and-commitments#decision-framework-for-loss-contingencies).",
+      "followups": [
+        "Why are remote guarantees the exception?",
+        "What if the reasonably possible suit became probable later?",
+        "How does an unasserted claim fit the framework?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01201.mcq-explain-choices": 1,
+    "MCQ-FAR-01201.mcq-concept": 1,
+    "MCQ-FAR-01201.mcq-remember": 1
+  }
+}

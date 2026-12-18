@@ -1,0 +1,110 @@
+/* Open-ended practice question with its answer under it. No card, border,
+   or fill: a light rule above each question, a label line in Inter, the
+   question and answer in the chapter serif, and a "Show answer" text button
+   with its chevron on the right. Sizes are in em, so the question follows
+   the reader's text size; each comment gives the size at the default 17px
+   chapter text. */
+
+.question {
+  padding: 0.95em 0 1.05em;
+  border-top: 1px solid var(--ifm-color-emphasis-300);
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+.label {
+  display: flex;
+  /* At a large text size on a narrow phone, "Ask AI" drops to a second row
+     rather than run off the page. */
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3em 0.6em;
+  margin-bottom: 0.45em;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.7941em; /* 13.5px */
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+/* "Ask AI" at the right end of the label line. */
+.askAi {
+  margin-left: auto;
+  font-size: 1em;
+}
+
+.number {
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+}
+
+/* The question's ID: pale text a reader can copy or cite, in the same gray
+   as a multiple-choice question's ID. One click selects all of it. */
+.idText {
+  font-weight: 500;
+  color: var(--cpab-question-id);
+  white-space: nowrap;
+  user-select: all;
+}
+
+.text > :last-child,
+.answerText > :last-child {
+  margin-bottom: 0;
+}
+
+/* "Show answer" and "Hide answer": a text button in the link color, with
+   the chevron after the label. It points down while the answer is closed
+   and up while it is open. */
+.toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  margin: 0.45em 0 0 -0.6em;
+  padding: 0.35em 0.6em;
+  border-radius: 6px;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.8235em; /* 14px */
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0;
+  color: var(--ifm-color-primary);
+  list-style: none;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.12s;
+}
+
+.toggle::-webkit-details-marker {
+  display: none;
+}
+
+.toggle:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+
+.toggle:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+.chevron {
+  width: 1.0714em; /* 15px */
+  height: 1.0714em;
+  transition: transform 0.15s;
+}
+
+.hide,
+.answer[open] .show {
+  display: none;
+}
+
+.answer[open] .hide {
+  display: inline;
+}
+
+.answer[open] .chevron {
+  transform: rotate(180deg);
+}
+
+/* The answer: chapter text right under the button, with no box. */
+.answerText {
+  margin-top: 0.35em;
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00222",
+  "hash": "ff126f5feef6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00222.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. The conventional retail method includes net markups but leaves net markdowns out of the cost-to-retail ratio, then subtracts markdowns and sales to find ending inventory at retail.\n\n**$36,000.** This is the answer. Goods available at cost are $36,000 + $154,000 + $2,000 = $192,000, and at retail before markdowns $60,000 + $240,000 + $20,000 = $320,000, a ratio of 60%. Ending inventory at retail is $320,000 - $12,000 - $248,000 = $60,000, and at cost it is $60,000 × 60% = $36,000.\n\n**$37,403.** This includes the markdowns in the ratio's denominator: $192,000 ÷ $308,000 ≈ 62.3%, times $60,000. That is the average cost version. The conventional method leaves markdowns out, so the lower ratio approximates lower of cost or market.\n\n**$38,400.** This leaves the net markups out of the denominator: $192,000 ÷ $300,000 = 64%, times $60,000. The conventional method includes markups, which enlarges the denominator and lowers the ratio.\n\n**$43,200.** This keeps markdowns out of the ratio, as it should, but also forgets to subtract them from retail: ($320,000 - $248,000) × 60% = $72,000 × 60%. Markdowns stay out of the ratio, but they still reduce the retail value of the goods on hand.",
+      "followups": [
+        "What would the average cost retail method give here?",
+        "Why does freight-in go only in the cost column?",
+        "What is the difference between a markup and a markdown?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00222.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the conventional retail inventory method. A retailer knows the retail price of everything on hand, so it can find ending inventory at retail and convert it to cost with a cost-to-retail ratio that reflects how its goods are priced.\n\nThe rule: ending inventory at cost = ending inventory at retail × (goods available at cost ÷ goods available at retail). The conventional method builds the denominator with net markups but without net markdowns. A larger denominator gives a lower ratio and a lower, more conservative ending inventory, which approximates lower of cost or market. Including the markdowns too would give an average cost result instead. Freight-in goes in the cost column only.\n\n| | Cost | Retail |\n|---|---:|---:|\n| Beginning inventory | $36,000 | $60,000 |\n| Purchases | 154,000 | 240,000 |\n| Freight-in | 2,000 | |\n| Net markups | | 20,000 |\n| Goods available before markdowns | $192,000 | $320,000 |\n| Net markdowns | | (12,000) |\n| Net sales | | (248,000) |\n| Ending inventory at retail | | $60,000 |\n\nThe ratio is $192,000 ÷ $320,000 = 60%, and ending inventory at cost is $60,000 × 60% = $36,000. See [Retail Inventory Method](/far/assets/inventory#retail-inventory-method).",
+      "followups": [
+        "Why does leaving out markdowns approximate lower of cost or market?",
+        "Can the retail method be used in annual statements?",
+        "Which measurement rule applies to retail method inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00222.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total goods available at cost.** $36,000 + $154,000 + $2,000 freight-in = $192,000.\n2. **Total goods available at retail, with markups, before markdowns.** $60,000 + $240,000 + $20,000 = $320,000.\n3. **Compute the conventional ratio.** $192,000 ÷ $320,000 = 60%.\n4. **Find ending inventory at retail.** Subtract markdowns and sales: $320,000 - $12,000 - $248,000 = $60,000.\n5. **Convert to cost.** $60,000 × 60% = $36,000.\n\nOn the exam, compute the ratio before you touch the markdowns. Under the conventional method they stay out of the ratio, which keeps the ratio lower and approximates lower of cost or market, but they are always subtracted to find ending inventory at retail.",
+      "followups": [
+        "What if net markdowns were $20,000 instead?",
+        "How do purchase returns enter the retail method?",
+        "What is Polar's cost of goods sold for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00222.mcq-explain-choices": 1,
+    "MCQ-FAR-00222.mcq-concept": 1,
+    "MCQ-FAR-00222.mcq-steps": 1
+  }
+}

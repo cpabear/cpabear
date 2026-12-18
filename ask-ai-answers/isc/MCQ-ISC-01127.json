@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01127",
+  "hash": "6f85905ccefd",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01127.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the engagement partner's 11 years of close work with Polar's CFO. Long, close relationships between the engagement team and the service organization's management create a familiarity threat.\n\n**Firm staff designed the access review process the team now tests.** This is a self-review threat: the firm would be examining its own work. Designing an attest client's controls is also a management responsibility. It is a real threat, but not familiarity.\n\n**The partner has worked closely with Polar's CFO for 11 years.** This is the answer. After years of close work, a partner can become too sympathetic to management or too ready to accept its explanations, which is the familiarity threat.\n\n**Firm staff review Polar's security alerts each week as a control.** Operating or monitoring a control for the service organization is a management participation threat, and the firm would then be testing a control it performs itself. Again a threat, but of another kind.\n\n**The firm promotes Polar Ledger to prospective customers at trade shows.** Promoting the service organization's services is an advocacy threat, since the firm takes Polar's side with the very people who may come to rely on its report.\n\n| Threat | Example in a SOC engagement |\n|---|---|\n| Self-review | The firm helped design or implement the controls it examines |\n| Management participation | The firm operates or monitors controls |\n| Advocacy | The firm promotes the service organization's services |\n| Familiarity | Long, close relationships with management |\n\nThe $240,000 fee and Polar's 1,850 customers do not point to any of these threats.",
+      "followups": [
+        "Must the firm be independent of Polar's customers?",
+        "Does the inclusive method change the independence rules?",
+        "Can the firm do a readiness assessment and the examination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01127.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the threats to independence in a SOC engagement and how to tell them apart.\n\nUsers rely on a SOC report because an independent CPA examined the controls. Anything that could bias the service auditor toward the service organization weakens that reliance, and the AICPA Code of Professional Conduct names the usual sources of bias as threats.\n\nThe rule: the service auditor must be independent of the service organization, and under the inclusive method of a subservice organization as well, though not of each user entity. The threats that usually arise are:\n\n- **Self-review:** the firm helped design or implement the controls it is examining.\n- **Management participation:** the firm operates or monitors controls for the service organization.\n- **Advocacy:** the firm promotes the service organization's services to prospective customers.\n- **Familiarity:** long, close relationships between the engagement team and the service organization's management.\n\nApplied to Polar: designing the access review process is self-review, reviewing security alerts as a control is management participation, and promoting Polar Ledger at trade shows is advocacy. The engagement partner's 11 years of close work with Polar's CFO is the familiarity threat: the partner may come to trust management's explanations too readily.\n\nSee [Independence](/isc/soc-engagements/planning-and-performing-soc-engagements#independence).",
+      "followups": [
+        "Why is designing controls for a client a problem?",
+        "When must the firm be independent of a subservice organization?",
+        "Does monitoring controls for a client always impair independence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01127.mcq-explain-choices": 1,
+    "MCQ-ISC-01127.mcq-concept": 1
+  }
+}

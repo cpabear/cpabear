@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01563",
+  "hash": "b6be1d80fa1e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01563.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $670,000. The noncontrolling interest is equity, and it takes its share of both the subsidiary's net income and its other comprehensive income.\n\n**$670,000.** This is the answer: $600,000 + (25% × $320,000) - (25% × $40,000) = $600,000 + $80,000 - $10,000.\n\n**$680,000.** This adds the NCI's $80,000 share of Polar's net income but leaves out its share of the other comprehensive loss. Comprehensive income, like net income, is attributed between the parent and the NCI, so the NCI's balance also falls by 25% of the $40,000 loss.\n\n**$810,000.** This applies Bear's 75% instead of the NCI's 25%: $600,000 + (75% × $280,000) = $810,000. The NCI owns 25% of Polar, so it receives 25% of Polar's comprehensive income.\n\n**$895,000.** This gives the NCI 25% of consolidated comprehensive income, $900,000 + $320,000 - $40,000 = $1,180,000, which includes Bear's own $900,000. The NCI has no claim on Bear's own operations; it shares only in Polar's results.",
+      "followups": [
+        "How is the NCI shown on the consolidated income statement?",
+        "What if Polar's loss drove the NCI below zero?",
+        "How much comprehensive income is attributable to Bear Co.?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01563.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the noncontrolling interest is presented and how its balance changes.\n\nThe idea: the NCI is the outside owners' piece of a subsidiary that the parent consolidates in full. Because those outsiders are owners, their piece is equity, and it rises and falls with their share of the subsidiary's results, just as the parent's equity does with its own.\n\nThe rule:\n\n| Statement | NCI presentation |\n|---|---|\n| Balance sheet | A separate line in equity, apart from the parent's equity |\n| Income statement | Consolidated net income, then the amounts attributable to the NCI and to the parent |\n| Statement of comprehensive income | Comprehensive income attributable to the NCI and to the parent |\n\nLosses are attributed to the NCI even if that drives its balance below zero.\n\nApplied to Polar: the NCI's 25% share of Polar's net income is $80,000, and its share of the $40,000 other comprehensive loss is $10,000. Its balance moves from $600,000 to $600,000 + $80,000 - $10,000 = $670,000, reported in equity. Bear's own $900,000 of income is not shared with the NCI at all, because the outside owners hold shares of Polar, not of Bear.\n\nSee [Noncontrolling Interest](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#noncontrolling-interest).",
+      "followups": [
+        "Can the NCI balance ever be negative?",
+        "What is consolidated comprehensive income for Year 2?",
+        "Why isn't the NCI reported as a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01563.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the NCI's percentage.** Bear owns 75%, so the NCI owns 100% - 75% = 25%.\n2. **Attribute Polar's net income.** 25% × $320,000 = $80,000.\n3. **Attribute Polar's other comprehensive loss.** 25% × $40,000 = $10,000, a reduction.\n4. **Roll the balance forward.** $600,000 + $80,000 - $10,000 = $670,000.\n5. **Leave out Bear's own income.** The $900,000 belongs to Bear alone.\n\nThe NCI is $670,000. On the exam, roll the NCI forward with its share of the subsidiary's comprehensive income, not just its net income, and use only the subsidiary's figures.",
+      "followups": [
+        "What is net income attributable to Bear Co. for Year 2?",
+        "How would the NCI appear in Bear's equity section?",
+        "What if Polar had other comprehensive income instead of a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01563.mcq-explain-choices": 1,
+    "MCQ-BAR-01563.mcq-concept": 1,
+    "MCQ-BAR-01563.mcq-steps": 1
+  }
+}

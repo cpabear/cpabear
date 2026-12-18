@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01190",
+  "hash": "7b814821e107",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01190.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. An unasserted claim passes two gates in order: first, is assertion probable? Only then does the usual likelihood test apply to the outcome.\n\n**$90,000.** The defect claims pass both gates: counsel expects owners to assert them and expects Grizzly to lose. The range of $90,000 to $150,000 has no best estimate, so Grizzly accrues the minimum. The injury claim fails the first gate and is left out.\n\n**$150,000.** This accrues the top of the defect range. With no amount better than any other, the accrual is the minimum, $90,000, and the note discloses a reasonably possible additional loss of up to $150,000 - $90,000 = $60,000.\n\n**$300,000.** This flips the analysis: it accrues the injury claim because it would probably succeed, and skips the defect because no one has claimed yet. The first question for an unasserted claim is whether a claim will be asserted. For the injury, counsel says no; for the defect, yes. A claim's chance of success matters only after assertion is probable.\n\n**$390,000.** This accrues both matters. The injury claim is unlikely ever to be asserted, so it is neither accrued nor disclosed, however strong it would be.\n\n| Matter | Assertion probable? | Loss probable? | Accrual |\n|---|---|---|---|\n| Injury | No | Not reached | $0 |\n| Defect | Yes | Yes, $90,000 to $150,000 | $90,000 |",
+      "followups": [
+        "What would Grizzly disclose about the defect?",
+        "What if defect losses were only reasonably possible?",
+        "How does the lawyer's letter treat unasserted claims?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01190.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests unasserted claims: claims no one has made yet, though the event behind them has already happened, such as a defect the company has found before its customers do.\n\nThe idea: a company should not have to publicize a claim that no one is likely to bring, since doing so could invite it. But once a claim is expected, the company cannot ignore it just because no one has filed yet.\n\nThe rule asks two questions in order:\n\n1. Is it **probable that a claim will be asserted**? If not, the matter is neither accrued nor disclosed, even if a claim would probably succeed.\n2. If assertion is probable, apply the **usual test to the outcome**: accrue a probable, estimable loss (the best estimate, or the minimum of a range), and disclose a reasonably possible one.\n\nApplied to Grizzly:\n\n- **The injury.** Counsel believes the customer is unlikely ever to assert a claim, so the analysis stops at the first question. The $300,000 the claim would cost is irrelevant.\n- **The defect.** Counsel expects owners to assert claims, so the second question applies. A loss is probable, and the range is $90,000 to $150,000 with no best estimate, so Grizzly accrues $90,000 and discloses up to $60,000 more.\n\nThe chapter explains the two questions in [Unasserted Claims](/far/liabilities/contingencies-and-commitments#unasserted-claims).",
+      "followups": [
+        "What if the injured customer later contacts a lawyer?",
+        "Is an unasserted claim ever disclosed but not accrued?",
+        "How would Grizzly record the $90,000 accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01190.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Gate 1 for the injury.** Assertion is not probable, so stop: no accrual, no disclosure.\n2. **Gate 1 for the defect.** Counsel expects claims, so assertion is probable. Move on.\n3. **Gate 2 for the defect.** Counsel expects Grizzly to lose, so the loss is probable, and the range is a reasonable estimate.\n4. **Measure the defect.** No amount in $90,000 to $150,000 is better than another, so accrue the minimum: $90,000.\n5. **Note the disclosure.** Possible additional loss: $150,000 - $90,000 = $60,000.\n6. **Total.** $0 + $90,000 = $90,000.\n\nThe answer is $90,000. On the exam, for any claim not yet made, answer the assertion question first and in writing; candidates who jump to the chance of success get these wrong.",
+      "followups": [
+        "What if counsel named $120,000 as the most likely defect loss?",
+        "Would the injury be disclosed if assertion became probable?",
+        "What if Grizzly had already repaired some of the tools?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01190.mcq-explain-choices": 1,
+    "MCQ-FAR-01190.mcq-concept": 1,
+    "MCQ-FAR-01190.mcq-steps": 1
+  }
+}

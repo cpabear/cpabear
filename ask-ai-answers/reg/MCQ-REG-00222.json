@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00222",
+  "hash": "235ea36268cb",
+  "answers": [
+    {
+      "id": "MCQ-REG-00222.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Under the RMBCA, Polar could lawfully pay a dividend only up to the point where its total assets would still equal its total liabilities: $800,000 - $560,000 = $240,000. The $300,000 dividend exceeded that by $300,000 - $240,000 = $60,000, and directors who carelessly vote for an unlawful distribution are personally liable to the corporation for the excess.\n\n**$0.** This assumes the business judgment rule protects the directors. It protects only informed decisions, and these directors voted without reviewing any financial information. Directors who carelessly approve an unlawful distribution are liable for the excess.\n\n**$60,000.** This is the answer. Polar passes the first test, since it can still pay its debts as they come due. Under the second, with no preferred stock, the dividend could be at most $240,000. The $60,000 above that is the unlawful excess, and the three directors who voted for the dividend are liable for it.\n\n**$100,000.** This caps the dividend at the $200,000 of retained earnings, a rule some older statutes used, and charges the directors with $300,000 - $200,000 = $100,000. The RMBCA allows any distribution that passes its two insolvency tests, here up to $240,000.\n\n**$300,000.** Directors are liable only for the amount by which the distribution exceeded what could lawfully be paid, not for the whole dividend. Of the $300,000, $240,000 was lawful.\n\nThe director who voted against the dividend and the absent director are not liable; only the three who voted for it are.",
+      "followups": [
+        "Can the directors recover from shareholders who received the dividend?",
+        "What if Polar had preferred stock with a liquidation preference?",
+        "Would a careful, informed vote change the directors' liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00222.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: the RMBCA's limit on distributions, and the personal liability of directors who approve one that breaks it.\n\n**The limit.** A corporation may not make a distribution if afterward it could not pay its debts as they come due, or its total assets would be less than its total liabilities plus the amount preferred shareholders would receive in a dissolution. Retained earnings and par value do not set the limit.\n\n**Director liability.** Directors who carelessly vote for an unlawful distribution are personally liable to the corporation for the excess over what could lawfully be paid, not for the whole distribution. They can recover from shareholders who accepted it knowing it was unlawful. The business judgment rule does not help them, because it protects only informed decisions.\n\nApply it to Polar:\n\n| Step | Amount |\n|---|---:|\n| Total assets before the dividend | $800,000 |\n| Less total liabilities (no preferred stock) | (560,000) |\n| Largest lawful dividend | $240,000 |\n| Dividend paid | 300,000 |\n| Unlawful excess | $60,000 |\n\nThe three directors who voted for the dividend without reviewing any financial information acted carelessly, so they are liable to Polar for the $60,000. The director who voted against it and the absent director are not. See [Owners and Managers](/reg/business-law/business-structures#owners-and-managers).",
+      "followups": [
+        "Why doesn't the RMBCA limit dividends to retained earnings?",
+        "Is the director who voted no liable at all?",
+        "Who declares dividends in a corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00222.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the first test.** Polar can pay its debts as they come due after the dividend, so this test does not limit it.\n2. **Apply the second test.** With no preferred stock, assets after the dividend must at least equal liabilities. The largest lawful dividend is $800,000 - $560,000 = $240,000.\n3. **Find the excess.** $300,000 paid - $240,000 allowed = $60,000.\n4. **Decide whether the directors are protected.** They voted without reviewing any financial information, so the decision was not informed, and the business judgment rule does not apply. Directors who carelessly vote for an unlawful distribution are liable for the excess.\n5. **Identify who is liable.** The three directors who voted yes. The one who voted no and the absent one are not.\n\nThe directors who voted for the dividend are liable to Polar for $60,000.\n\nOn the exam, measure director liability by the excess over the lawful amount, not by the whole distribution, and do not use retained earnings as the limit under the RMBCA.",
+      "followups": [
+        "What if the dividend had been $240,000?",
+        "What if total liabilities were $600,000?",
+        "Would retained earnings of $400,000 change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00222.mcq-explain-choices": 1,
+    "MCQ-REG-00222.mcq-concept": 1,
+    "MCQ-REG-00222.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01419",
+  "hash": "308133bf57ed",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01419.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Under ASC 270, a recovery of inventory value in a later quarter of the same fiscal year is a gain, but only up to the losses recognized earlier in that year, so the inventory never goes back above cost.\n\n**$0.** This applies the annual rule that inventory written down is not written back up. Within a fiscal year, interim write-downs work differently: a recovery in the same inventory's value in a later quarter is recognized as a gain in that quarter.\n\n**$30,000.** This limits the gain to the $30,000 loss recognized in the second quarter, the quarter just before the recovery. The limit is all the losses recognized earlier in the fiscal year: $50,000 in the first quarter plus $30,000 in the second.\n\n**$80,000.** This is the answer. The $100,000 increase is a gain only up to the $80,000 of losses recognized in the first two quarters. That brings the inventory from $320,000 back to its $400,000 cost.\n\n**$100,000.** This recognizes the whole increase in value, which would carry the inventory at $420,000, $20,000 above cost. The cap on recovery gains keeps a quarter from reporting a profit on inventory that the year as a whole will not have.\n\n| Quarter | Change in value | Reported |\n|---|---:|---:|\n| First | -$50,000 | Loss of $50,000 |\n| Second | -$30,000 | Loss of $30,000 |\n| Third | +$100,000 | Gain of $80,000 |",
+      "followups": [
+        "What if Grizzly expected the first decline to reverse?",
+        "Can an interim recovery ever raise inventory above cost?",
+        "How does a temporary LIFO liquidation affect a quarter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01419.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how interim reports handle a drop in inventory value and its later recovery.\n\nThe idea: ASC 270 treats each quarter as an integral part of the year, so a quarter should not show a loss or a profit that the year as a whole will not have. A decline in value that will last is a real loss and belongs in the quarter it happens. But if the same inventory recovers later in the same year, the earlier loss partly or fully goes away, so the recovery is a gain.\n\nThe rule: a decline in inventory value below cost is recognized as a loss in the quarter it occurs, unless it is temporary, meaning reasonably expected to reverse before year-end. A recovery in a later quarter of the same fiscal year is a gain, but only up to the losses recognized earlier in that year, so the inventory never goes back above cost.\n\nApplied to Grizzly: neither decline was expected to reverse, so the first quarter reports a $50,000 loss and the second a $30,000 loss, leaving the inventory at $320,000. In the third quarter, value rises $100,000, to $420,000. The gain is capped at the $80,000 of losses recognized earlier in Year 2, which restores the $400,000 cost. The other $20,000 is not recognized.\n\nSee [Inventory in Interim Periods](/far/specialized-reporting/public-company-reporting#inventory-in-interim-periods).",
+      "followups": [
+        "What if the June decline had been expected to reverse?",
+        "How is a temporary LIFO liquidation handled in a quarter?",
+        "Does the cap apply quarter by quarter or for the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01419.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the first-quarter decline.** It was not expected to reverse, so it is a loss: $50,000. Carrying amount: $400,000 - $50,000 = $350,000.\n2. **Record the second-quarter decline.** Also not expected to reverse: a loss of $30,000. Carrying amount: $350,000 - $30,000 = $320,000.\n3. **Find the cap on recovery gains.** Losses recognized earlier in Year 2: $50,000 + $30,000 = $80,000.\n4. **Compare the recovery with the cap.** Value rose $100,000, to $320,000 + $100,000 = $420,000, which is $20,000 above cost. The gain is the smaller of $100,000 and $80,000: $80,000.\n5. **Check the result.** $320,000 + $80,000 = $400,000, the original cost.\n\nThe third-quarter gain is $80,000. On the exam, keep a running total of the year's write-downs, because that total, not the latest quarter's loss, caps any recovery.",
+      "followups": [
+        "What if value had risen only $60,000 in the third quarter?",
+        "Would a temporary decline be recognized at all?",
+        "How does a temporary LIFO liquidation affect a quarter's results?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01419.mcq-explain-choices": 1,
+    "MCQ-FAR-01419.mcq-concept": 1,
+    "MCQ-FAR-01419.mcq-steps": 1
+  }
+}

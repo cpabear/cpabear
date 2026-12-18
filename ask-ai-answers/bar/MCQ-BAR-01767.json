@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01767",
+  "hash": "a1da6f8c770a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01767.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is property taxes levied for the next fiscal year and collected in advance. A deferred inflow in a governmental fund is a reconciling item only when the government-wide statements report the item differently, and taxes collected in advance are deferred on both bases.\n\n**Property taxes levied for the next fiscal year.** This is the answer. GASB 33 recognizes property tax revenue in the period for which the taxes are levied. Taxes for the year beginning July 1, Year 2, have not met that time requirement, so they are a deferred inflow in the fund and in the statement of net position alike, and they are not a reconciling item.\n\n**Current-year property taxes to be collected in November.** These were levied for the year ended June 30, Year 2, so the government-wide statements recognize them as revenue. The fund defers them only because November is more than 60 days after year-end. That is unavailable revenue, which the reconciliation adds.\n\n**A state grant reimbursing costs already incurred.** For a reimbursement grant, incurring the allowable costs meets the eligibility requirement, so the grant is revenue government-wide. The fund defers it because payment in March falls outside the availability period.\n\n**The county's June sales taxes.** Sales taxes are earned when the sales take place, so June's taxes are revenue in the statement of activities. The fund defers them only because the state will not remit them until October.\n\n| Deferred inflow in the fund | Why the fund defers it | Government-wide |\n|---|---|---|\n| Next year's taxes collected in advance | Time requirement not met | Deferred inflow |\n| Current-year taxes due in November | Not available | Revenue |\n| Reimbursement grant paid in March | Not available | Revenue |\n| June sales taxes remitted in October | Not available | Revenue |",
+      "followups": [
+        "How is unavailable revenue shown in the balance sheet reconciliation?",
+        "What if unavailable revenue decreased during the year?",
+        "Why does the accrual basis have no availability test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01767.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which deferred inflows in a governmental fund carry over to the government-wide statements. Not every deferred inflow is a reconciling item; the test is whether the government-wide statements report the item differently.\n\nThere are two kinds. **Unavailable revenue** arises because a fund recognizes revenue only when it is measurable and available, so a receivable that will not be collected soon enough after year-end is offset by a deferred inflow. The accrual basis has no availability test, so the statement of activities has already reported the amount as revenue, and the reconciliation adds it. A deferred inflow that arises because a **time requirement** has not been met is deferred on both bases. Property taxes are the usual case: GASB 33 recognizes property tax revenue in the period for which the taxes are levied, so taxes levied for next year and collected in advance stay a deferred inflow in the statement of net position.\n\nApplied to Polar County, the current-year property taxes due in November, the reimbursement grant paid in March, and the June sales taxes remitted in October are all unavailable revenue: earned this year, but not collected within 60 days. Only the taxes collected in advance for the next fiscal year remain a deferred inflow government-wide. See [Deferred Inflows That Are Not Reconciling Items](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#deferred-inflows-that-are-not-reconciling-items).",
+      "followups": [
+        "What worksheet entry recognizes unavailable revenue?",
+        "How does a change in unavailable revenue affect the change reconciliation?",
+        "Are taxes collected in advance a liability or a deferred inflow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01767.mcq-explain-choices": 1,
+    "MCQ-BAR-01767.mcq-concept": 1
+  }
+}

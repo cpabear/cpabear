@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00594",
+  "hash": "b19e0b071c0d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00594.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $135,000. Year 2's current tax uses Year 2's 25% rate, and the deferred tax asset is remeasured at the new 20% rate, with the whole effect of the change in Year 2 expense.\n\n**$110,000.** This applies the new 20% rate to Year 2 taxable income, $500,000 × 20% = $100,000, and adds the $10,000 of deferred tax expense. The lower rate takes effect in Year 3, so Year 2's current tax is still $500,000 × 25% = $125,000.\n\n**$115,000.** This treats the $10,000 decrease in the deferred tax asset as a benefit: $125,000 - $10,000. A smaller deferred tax asset means smaller future tax savings, which adds to tax expense.\n\n**$125,000.** This is current tax expense alone. Remeasuring the deferred tax asset at the new rate adds $10,000 of deferred tax expense in Year 2, the period of enactment.\n\n**$135,000.** This is the answer. Current tax is $500,000 × 25% = $125,000. The $200,000 of deductible differences will reverse in Year 3 or later, at 20%, so the deferred tax asset falls from $50,000 to $200,000 × 20% = $40,000. That $10,000 decrease is deferred tax expense, and total expense is $125,000 + $10,000 = $135,000.\n\n```journal\nDec 31, Year 2\nDr. Income tax expense[x] 135,000\nCr. Income taxes payable[l] 125,000\nCr. Deferred tax asset[a] 10,000\n```",
+      "followups": [
+        "What if the rate had risen to 30% instead?",
+        "Why isn't Year 1 restated for the rate change?",
+        "How would a proposed rate cut be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00594.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests an enacted rate change on a deferred tax asset, which works in the opposite direction from a deferred tax liability.\n\nDeferred taxes are measured at the enacted rate for the years the differences reverse. When a new rate is enacted, the balances are remeasured, and the whole effect goes to income tax expense from continuing operations in the period of enactment. A deferred tax asset is the tax a company expects to save later, so a lower future rate makes it worth less:\n\n| Rate change | Deferred tax liability | Deferred tax asset |\n|---|---|---|\n| Rate goes up | Grows: expense | Grows: benefit |\n| Rate goes down | Shrinks: benefit | Shrinks: expense |\n\nGrizzly's $200,000 of deductible differences will now save tax at 20% instead of 25%: $200,000 × (25% - 20%) = $10,000 less. So the deferred tax asset drops from $50,000 to $40,000, and that $10,000 is deferred tax expense in Year 2. The rate for Year 2 itself is unchanged, so current tax is $500,000 × 25% = $125,000, and total income tax expense is $125,000 + $10,000 = $135,000.\n\nKeep the two rates apart: the current year's rate drives current tax, and the rate for the reversal years drives the deferred balances. See [Enacted Tax Rate Changes](/far/special-topics-and-transactions/accounting-for-income-taxes#enacted-tax-rate-changes).",
+      "followups": [
+        "Does a rate cut ever reduce income tax expense?",
+        "What if the differences reversed partly in Year 2?",
+        "How does a rate change show in the rate reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00594.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute current tax at Year 2's rate.** The cut applies from Year 3, so Year 2 is still 25%: $500,000 × 25% = $125,000.\n2. **Pick the rate for the deferred tax asset.** The $200,000 of differences reverse in Year 3 or later, at the newly enacted 20%.\n3. **Remeasure the asset.** $200,000 × 20% = $40,000.\n4. **Find the change.** $40,000 - $50,000 = a $10,000 decrease, which is deferred tax expense.\n5. **Total the expense.** $125,000 + $10,000 = $135,000.\n\nOn the exam, ask whether the balance is an asset or a liability before deciding which way a rate change cuts. A rate cut is good news for a deferred tax liability and bad news for a deferred tax asset.",
+      "followups": [
+        "What if Grizzly had a $200,000 taxable difference instead?",
+        "What if the law were enacted in Year 3?",
+        "What journal entry records the remeasurement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00594.mcq-explain-choices": 1,
+    "MCQ-FAR-00594.mcq-concept": 1,
+    "MCQ-FAR-00594.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00558",
+  "hash": "93f4ccf9f87b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00558.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 7 years. For a simple at-the-money option with only a service condition, a nonpublic entity may estimate the expected term as the midpoint between the vesting date and the end of the contractual term: (4 + 10) / 2 = 7 years.\n\n**4 years.** This uses the vesting period. Employees cannot exercise before the options vest, and many hold them longer, so the expected term is longer than the vesting period. The expedient's midpoint lies after the vesting date, not at it.\n\n**5 years.** This takes half of the 10-year contractual term, a midpoint measured from the grant date. The expedient's midpoint lies between the vesting date and the end of the contractual term, so it can never fall before vesting.\n\n**7 years.** This is the answer: the options vest 4 years after the grant and expire 10 years after it, and the point halfway between is 7 years.\n\n**10 years.** This uses the full contractual term. Employees often exercise well before an option expires, so the expected term is shorter than the contractual term. (For nonemployee awards, a grantor may elect to use the contractual term, but these are employee options.)\n\nThe industry sector index volatility is there to distract. It is a separate expedient, the calculated value, and it does not affect the expected term.",
+      "followups": [
+        "What if the options vested after 3 years?",
+        "When can a nonpublic entity use calculated value?",
+        "Does a longer expected term raise the option's fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00558.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the expected term input and the shortcut a nonpublic entity may use to estimate it.\n\nThe idea: the expected term is how long the holder is expected to keep the option before exercising it. It cannot be shorter than the vesting period, since the option cannot be exercised before it vests, and it is usually shorter than the contractual term, since employees tend to exercise before expiration. A company with a long exercise history can estimate it from that history. A private company often has none.\n\nSo ASC 718 gives a nonpublic entity a practical expedient: for a simple at-the-money option with a service condition, estimate the expected term as the **midpoint between the vesting date and the end of the contractual term**. The expedient is one of several elections:\n\n| Expedient | What it allows |\n|---|---|\n| Calculated value | An industry sector index's historical volatility in place of the entity's own |\n| Current share price | A valuation under the IRC Section 409A methods, for equity-classified awards |\n| Expected term | Midpoint of the vesting date and the end of the contractual term |\n| Intrinsic value for liabilities | Liability-classified awards measured at intrinsic value |\n\nGrizzly's options qualify: their exercise price equals the current share value, and they have only a service condition. They vest at 4 years and expire at 10, so the expected term is (4 + 10) / 2 = 7 years. Using the industry index for volatility is a separate election and leaves the term unchanged. See [Practical Expedients for Nonpublic Entities](/bar/technical-accounting-assets-and-revenue/stock-compensation#practical-expedients-for-nonpublic-entities).",
+      "followups": [
+        "Why must the expected term exceed the vesting period?",
+        "Can a public company use this expedient?",
+        "What other inputs does the option pricing model need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00558.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that the expedient applies.** Grizzly is nonpublic, the options are at the money (exercise price equals the current share value), and they have only a service condition.\n2. **Find the vesting date.** 4 years after the grant.\n3. **Find the end of the contractual term.** 10 years after the grant.\n4. **Take the midpoint.** (4 + 10) / 2 = 14 / 2 = 7 years.\n5. **Set aside the volatility fact.** Using an industry index is the calculated value expedient, a separate election that does not change the term.\n\nThe answer is 7 years.\n\nOn the exam, the midpoint runs from vesting, not from the grant. Halving the contractual term is the usual slip.",
+      "followups": [
+        "What if the contractual term were 8 years?",
+        "How does a shorter expected term change fair value?",
+        "Must Grizzly use all the expedients together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00558.mcq-explain-choices": 1,
+    "MCQ-BAR-00558.mcq-concept": 1,
+    "MCQ-BAR-00558.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01057",
+  "hash": "9fb359593b46",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01057.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. The reconciliation subtracts only liabilities the governmental funds leave out. The general fund already reports the installment that matured at year-end, so only the installment due in Year 3 is subtracted.\n\n**$0.** This assumes the general fund reports the whole $500,000 settlement as a liability, leaving nothing for the reconciliation. A governmental fund reports claims and judgments only to the extent they have matured. The $400,000 due on March 1, Year 3, had not, so it is left to the government-wide statements.\n\n**$100,000.** This subtracts the installment that was due on December 31, Year 2. That amount matured and was unpaid at year-end, so the general fund already reports it as a liability, and fund balance already reflects it.\n\n**$400,000.** This is the answer. The installment due March 1, Year 3, is a general long-term liability: the statement of net position reports it and the fund does not, so it is subtracted.\n\n**$500,000.** This subtracts the whole settlement, $100,000 + $400,000. The $100,000 already reduced fund balance as a fund liability, so subtracting it again counts it twice.\n\nThe second lawsuit adds nothing on either basis. A loss that is reasonably possible but not probable is disclosed, not recognized, so the $250,000 is there to distract.",
+      "followups": [
+        "What if the second lawsuit's loss were probable?",
+        "How does the December installment appear in the general fund?",
+        "Where does the settlement expense appear government-wide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01057.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how claims and judgments are split between the funds and the government-wide statements.\n\nA governmental fund reports only obligations it will pay from current financial resources. For claims and judgments, as for compensated absences and pensions, that means the amount that has **matured**, or become due. The rest is a general long-term liability, reported only in the government-wide statements, which recognize the full liability and expense on the accrual basis.\n\n| Item | General fund | Government-wide | Reconciliation |\n|---|---|---|---|\n| Installment due December 31, Year 2, unpaid, $100,000 | Liability (matured) | Liability | None |\n| Installment due March 1, Year 3, $400,000 | Not reported | Liability | Subtract |\n| Second lawsuit, $250,000, reasonably possible | Not recognized | Not recognized | None |\n\nThe reconciliation from total fund balances to net position subtracts only what the funds leave out. The $100,000 installment is already among the general fund's liabilities, so fund balance already reflects it. The $400,000 is not, so it is subtracted. The second lawsuit is not recognized on either basis, because a loss is not probable; it is disclosed instead.\n\nSo Bear City subtracts $400,000. See [Why Conversion Is Needed](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#why-conversion-is-needed).",
+      "followups": [
+        "Do compensated absences follow the same matured rule?",
+        "What changes when the March installment comes due?",
+        "How does the change-in-net-position reconciliation treat the settlement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01057.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the obligations.** Settlement installments of $100,000, due December 31, Year 2, and $400,000, due March 1, Year 3, plus a possible $250,000 loss on the second lawsuit.\n2. **Test recognition.** The settlement is a liability. The second lawsuit is only reasonably possible, so it is disclosed and not recognized on either basis.\n3. **Find what the fund reports.** The $100,000 was due at year-end and unpaid, so it has matured, and the general fund reports it as a liability.\n4. **Find what only the government-wide statements report.** $500,000 - $100,000 = $400,000, the installment not yet due.\n5. **Subtract only that.** The reconciliation subtracts $400,000.\n\nThe answer is $400,000.\n\nOn the exam, ask two questions: is the loss probable, so it is recognized at all, and how much of it is due by year-end? Only the part not yet due goes in the reconciliation.",
+      "followups": [
+        "What if the December installment had been paid on time?",
+        "What reconciling item arises when the $400,000 is paid?",
+        "How is the second lawsuit reported in the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01057.mcq-explain-choices": 1,
+    "MCQ-BAR-01057.mcq-concept": 1,
+    "MCQ-BAR-01057.mcq-steps": 1
+  }
+}

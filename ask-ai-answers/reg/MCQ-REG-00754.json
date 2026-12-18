@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00754",
+  "hash": "961448038e65",
+  "answers": [
+    {
+      "id": "MCQ-REG-00754.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,700. Kodiak's organizational expenditures are the legal fees, state fees, and meeting costs: $30,000 + $8,000 + $15,000 = $53,000. Its first-year deduction is $5,000 reduced by the $3,000 excess over $50,000, or $2,000, and the remaining $51,000 is amortized over 180 months starting in July: $51,000 ÷ 180 × 6 = $1,700. $2,000 + $1,700 = $3,700.\n\n**$2,000.** This takes the reduced first-year deduction but no amortization. The rest of the organizational expenditures, $51,000, is amortized over 180 months beginning with July, the month Kodiak began business.\n\n**$3,100.** This counts the $40,000 of underwriting commissions as organizational expenditures, making the total $93,000. That exceeds $50,000 by $43,000, which wipes out the $5,000 first-year deduction, leaving only amortization: $93,000 ÷ 180 × 6 = $3,100. Costs of issuing stock are neither organizational expenditures nor deductible; they reduce paid-in capital.\n\n**$3,700.** This is the answer. The $2,000 first-year deduction plus $1,700 of amortization for July through December.\n\n**$5,400.** This amortizes the $51,000 for a full year: $51,000 ÷ 180 × 12 = $3,400, and $2,000 + $3,400 = $5,400. Amortization begins in the month the business begins, so 2026 has only six months, July through December.",
+      "followups": [
+        "Does the 180-month period start at incorporation?",
+        "What if organizational expenditures were $56,000?",
+        "What happens to the underwriting commissions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00754.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the deduction for organizational expenditures, the costs of creating the corporation itself.\n\nThe idea: these costs benefit the corporation for its whole life, so most are spread out, but a small business gets a modest first-year deduction. The rule:\n\n- A corporation may deduct up to $5,000 of organizational expenditures in the year it begins business.\n- The $5,000 is reduced by the amount by which organizational expenditures exceed $50,000.\n- The rest is amortized over 180 months, starting with the month the business begins.\n- Costs of issuing stock, such as underwriting commissions, are not organizational expenditures. They reduce paid-in capital and are never deductible.\n\n| Item | Amount |\n|---|---:|\n| Legal fees for the charter and bylaws | $30,000 |\n| State incorporation fees | 8,000 |\n| Organizational meetings | 15,000 |\n| Organizational expenditures | $53,000 |\n| First-year deduction: $5,000 - ($53,000 - $50,000) | 2,000 |\n| Amortization: ($53,000 - $2,000) ÷ 180 × 6 months | 1,700 |\n| 2026 deduction | $3,700 |\n\nKodiak began business on July 1, so 2026 has six months of amortization. The $40,000 of underwriting commissions stays out of the computation entirely. See [Organizational and start-up costs](/reg/taxation-of-entities/c-corporation#organizational-and-start-up-costs).",
+      "followups": [
+        "Are start-up costs limited the same way?",
+        "What if Kodiak's organizational costs exceeded $55,000?",
+        "Which costs count as organizational expenditures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00754.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** Legal fees for the charter and bylaws, state incorporation fees, and organizational meetings are organizational expenditures: $30,000 + $8,000 + $15,000 = $53,000. The $40,000 of underwriting commissions is a cost of issuing stock, so leave it out.\n2. **Find the excess over $50,000.** $53,000 - $50,000 = $3,000.\n3. **Reduce the $5,000 first-year deduction.** $5,000 - $3,000 = $2,000.\n4. **Find the amount to amortize.** $53,000 - $2,000 = $51,000.\n5. **Count the months.** Business began July 1, so July through December is 6 months.\n6. **Compute the amortization.** $51,000 ÷ 180 × 6 = $1,700.\n7. **Add.** $2,000 + $1,700 = $3,700.\n\nOn the exam, strip out stock issuance costs first. Leaving them in changes both the phase-out and the amortization.",
+      "followups": [
+        "What will Kodiak's 2027 amortization be?",
+        "What if Kodiak had begun business on October 1?",
+        "What if the meetings had cost $5,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00754.mcq-explain-choices": 1,
+    "MCQ-REG-00754.mcq-concept": 1,
+    "MCQ-REG-00754.mcq-steps": 1
+  }
+}

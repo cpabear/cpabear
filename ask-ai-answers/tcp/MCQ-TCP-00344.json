@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00344",
+  "hash": "58b209f65757",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00344.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $74,000. Marcus's share of Cub's income through the sale date, and the February distribution, adjust his basis immediately before the sale.\n\n**$74,000.** This is the answer. Cub earns $365,000 / 365 = $1,000 a day, and Marcus's 400 of 1,000 shares carry 40%, $400 a day. He owned them for days 1 through 60, so he is allocated $400 × 60 = $24,000. His basis is $90,000 + $24,000 - $8,000 = $106,000, and $180,000 - $106,000 = $74,000 of capital gain.\n\n**$74,400.** This allocates income for only 59 days: $400 × 59 = $23,600, for a basis of $105,600 and a gain of $74,400. The seller is treated as owning the stock on the day of the sale, so Marcus's period runs through March 1.\n\n**$90,000.** This uses Marcus's basis at the start of the year: $180,000 - $90,000. His share of the year's income through the sale and the February distribution both adjust basis before the sale.\n\n**$98,000.** This subtracts the distribution, $90,000 - $8,000 = $82,000, but leaves out the $24,000 of income allocated to Marcus, which raises his basis before the sale.\n\nEvery dollar of income allocated to Marcus raises his basis and lowers his gain by the same dollar. He is taxed once on the value built up during the year: $24,000 as ordinary income on his final K-1 and the rest as gain on the sale. Taylor is allocated the income for the other 305 days.",
+      "followups": [
+        "What if Marcus and Taylor had elected to close the books?",
+        "Why isn't the $8,000 distribution taxable to Marcus?",
+        "How does Taylor's basis change during 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00344.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the per-share, per-day allocation sets a selling shareholder's basis, and through it, the gain on the sale.\n\nIn plain English, before the shares change hands, the seller's basis catches up on the year so far: up for the income allocated to the shares, down for distributions received on them. The gain is the price less that updated basis.\n\nThe rules:\n\n- Items allocated to the shares sold, figured per share, per day through the sale date (or from closed books), adjust their basis **immediately before the sale**.\n- Distributions the seller received on those shares earlier in the year reduce basis too, in the usual order.\n- The seller is treated as owning the stock on the day of the sale.\n\n| Marcus | Amount |\n|---|---:|\n| Beginning basis | $90,000 |\n| Plus income: $400 a day × 60 days | 24,000 |\n| Less February distribution | (8,000) |\n| Basis immediately before the sale | $106,000 |\n| Sale price | 180,000 |\n| Capital gain | $74,000 |\n\nBecause the income raises his basis dollar for dollar, Marcus is not taxed twice on the same $24,000, once on the K-1 and again as gain. Cub has no AE&P, so the $8,000 distribution is a tax-free reduction of basis. The answer is $74,000. See [The Seller's and the Buyer's Basis](/tcp/entity-tax-compliance/s-corporations#the-sellers-and-the-buyers-basis).",
+      "followups": [
+        "What does Taylor's basis start at?",
+        "Does Marcus report the $24,000 on a final K-1?",
+        "What if Cub had a loss for 2026 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00344.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the daily income.** $365,000 / 365 = $1,000 a day.\n2. **Find Marcus's share per day.** 400 / 1,000 = 40%: $400 a day.\n3. **Count his days.** March 1 is the 60th day, and the seller owns the stock on the sale date: 60 days.\n4. **Compute his income.** $400 × 60 = $24,000.\n5. **Adjust basis in order.** Income first, then the distribution: $90,000 + $24,000 = $114,000, less $8,000 = $106,000.\n6. **Compute the gain.** $180,000 - $106,000 = $74,000.\n\nAnswer: $74,000.\n\nSeller questions often hide two adjustments, income through the sale date and an earlier distribution. Find both before you subtract basis from the price.",
+      "followups": [
+        "What would Taylor's basis be at year-end?",
+        "Is Marcus's $74,000 gain capital or ordinary?",
+        "What if the distribution had come after the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00344.mcq-explain-choices": 1,
+    "MCQ-TCP-00344.mcq-concept": 1,
+    "MCQ-TCP-00344.mcq-steps": 1
+  }
+}

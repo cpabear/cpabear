@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01810",
+  "hash": "6b91a6cb5ea8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01810.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Inquire about the matters dealt with at the meeting.\" Reading minutes is a core review procedure, and when a meeting's minutes are not yet available, the auditor asks about the meeting instead.\n\n**Hold the report until December.** The review does not require approved minutes. Waiting two months for them would delay the report for no reason, because inquiry covers a meeting whose minutes are not yet available.\n\n**Skip the meeting because it followed the quarter.** A meeting held after September 30 can deal with subsequent events and other matters that affect the September 30 interim information, and subsequent events are among the matters the auditor asks management about. The date of the meeting is no reason to ignore it.\n\n**Inquire about the matters dealt with.** This is the answer. The core procedures include reading the minutes of meetings of shareholders, the board, and its committees, and inquiring about meetings for which minutes are not yet available. The auditor asks management what was discussed and decided on October 15 and considers whether the answers are reasonable and consistent with the rest of the review.\n\n**Modify the report for a scope limitation.** A review report is never modified for a scope limitation. If the auditor truly could not complete the review, it would issue no report at all. Here there is no limitation: inquiry about the meeting completes the procedure.",
+      "followups": [
+        "What if management refused to discuss the October meeting?",
+        "Which other procedures are core to a review?",
+        "Why are subsequent events part of an interim review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01810.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the core review procedures: reading minutes. The idea: the minutes of shareholder, board, and committee meetings record decisions, such as approving the discontinuance of a product line or an offer to settle a lawsuit, that may need to be reflected or disclosed in the interim information. Reading them catches matters that analysis and inquiry might miss.\n\nThe rule: in a review, the auditor reads the minutes of meetings of shareholders, the board, and its committees, and inquires about meetings for which minutes are not yet available. That sits beside the other core procedures: analytical procedures, inquiries of management, agreeing or reconciling the interim information to the accounting records, obtaining reports from other auditors who reviewed significant components, and obtaining written representations.\n\nApplied to Polar: the auditor has read the July and August minutes. The October 15 meeting took place before the review ends on October 24, but its minutes will not be approved until December. The auditor neither waits nor skips it. It asks management what the board discussed and decided, and weighs the answers against what it knows. A scope limitation would not lead to a modified review report in any case: a review that cannot be completed gets no report.\n\nSee [Procedures](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#procedures).",
+      "followups": [
+        "What does the auditor do if minutes reveal an unrecorded liability?",
+        "Does a review include confirming balances with third parties?",
+        "What happens when a review cannot be completed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01810.mcq-explain-choices": 1,
+    "MCQ-AUD-01810.mcq-concept": 1
+  }
+}

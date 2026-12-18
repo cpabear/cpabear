@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00351",
+  "hash": "f336e1f94150",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00351.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. The year's net increase restores debt basis first, but only up to the note's face. The rest of the income goes to stock basis, and the distribution then reduces it.\n\n**$0.** This lets the whole $20,000 net increase ($30,000 of income less the $10,000 distribution) go to debt basis, which would take it to $32,000, past the note's $20,000 face. Debt basis is restored only up to its original amount, which takes $8,000. The rest goes to stock basis.\n\n**$12,000.** This is the answer. $8,000 of the net increase restores debt basis from $12,000 to $20,000. The other $30,000 - $8,000 = $22,000 of income increases stock basis, and the $10,000 distribution reduces it to $12,000.\n\n**$20,000.** This puts all $30,000 of income in stock basis and leaves debt basis at $12,000: $30,000 - $10,000 = $20,000. A net increase restores reduced debt basis before it increases stock basis.\n\n**$22,000.** This restores debt basis correctly but leaves out the $10,000 distribution, which reduces stock basis.\n\nThe distribution is tax-free, and with debt basis back at the note's face, a repayment of the note now would produce no gain. Dana has no losses carried forward, so no suspended loss uses up any of the restored basis.",
+      "followups": [
+        "What if Bear Co. repaid the note in 2026?",
+        "Why does the distribution reduce the net increase?",
+        "What if 2026 income had been only $15,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00351.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a year of income restores debt basis that earlier losses used, and how much is left for stock basis.\n\nIn plain English, losses that ate into Dana's basis in her loan come back first when Bear Co. earns money again. But the loan can be restored only to what she lent, so income beyond that goes to stock basis.\n\nThe rules, as the book applies them:\n\n- The restoration comes from the year's **net increase**: the year's income items less its distributions and any losses or nondeductible expenses.\n- The net increase restores reduced **debt basis first**, but only up to the loan's original amount, here the note's $20,000 face.\n- Income not needed for debt basis increases **stock basis**, and the year's distribution then reduces stock basis in the usual order.\n\n| Dana | Debt basis | Stock basis |\n|---|---:|---:|\n| Start of 2026 | $12,000 | $0 |\n| Restored by the net increase | 8,000 | |\n| Rest of the income ($30,000 - $8,000) | | 22,000 |\n| Distribution | | (10,000) |\n| End of 2026 | $20,000 | $12,000 |\n\nThe net increase is $30,000 - $10,000 = $20,000. Only $8,000 of it is needed to bring debt basis back to the $20,000 face, so stock basis ends at $12,000. See [Restoring Debt Basis and Repayments](/tcp/entity-tax-compliance/s-corporations#restoring-debt-basis-and-repayments).",
+      "followups": [
+        "What if Bear Co. had distributed $25,000 instead?",
+        "Can debt basis ever be restored past the note's face?",
+        "How would an open account advance change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00351.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the net increase.** Income of $30,000 less the $10,000 distribution = $20,000.\n2. **Find how much debt basis needs.** Note's face of $20,000 - debt basis of $12,000 = $8,000.\n3. **Restore debt basis.** The net increase covers it, so $8,000 goes to debt basis, bringing it to $20,000.\n4. **Send the rest of the income to stock basis.** $30,000 - $8,000 = $22,000, so stock basis rises from zero to $22,000.\n5. **Subtract the distribution.** $22,000 - $10,000 = $12,000. Basis covers it, so it is tax-free.\n\nAnswer: $12,000.\n\nCap the restoration at the loan's original amount. The stem gives the note's face for exactly that reason.",
+      "followups": [
+        "What would Dana's stock basis be with no distribution?",
+        "What if Dana's debt basis had been $5,000 instead?",
+        "How does a nondeductible expense affect the net increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00351.mcq-explain-choices": 1,
+    "MCQ-TCP-00351.mcq-concept": 1,
+    "MCQ-TCP-00351.mcq-steps": 1
+  }
+}

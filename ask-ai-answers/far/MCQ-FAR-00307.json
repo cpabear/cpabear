@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00307",
+  "hash": "118cf82c9d4e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00307.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $99,000. The patent's cost includes the fees to transfer it, and it is amortized over the 9-year useful life for the nine months Panda owned it in Year 2.\n\n**$96,000.** This takes a full year of amortization: $108,000 ÷ 9 = $12,000, and $108,000 - $12,000 = $96,000. Panda bought the patent on April 1 and amortizes from that date, so Year 2 has nine months.\n\n**$99,000.** This is the answer. Cost is $100,000 + $8,000 = $108,000. Annual amortization is $108,000 ÷ 9 = $12,000, and nine months is $12,000 × 9/12 = $9,000, leaving $99,000.\n\n**$101,250.** This amortizes over the 12-year legal life: $108,000 ÷ 12 = $9,000 a year, or $6,750 for nine months. A patent is amortized over the shorter of its legal life and its useful life, here 9 years.\n\n**$102,000.** This takes half a year of amortization, $6,000, as a tax depreciation convention would. Panda amortizes from the date it acquired the patent, April 1, so Year 2 has nine months.",
+      "followups": [
+        "Why aren't the transfer fees expensed?",
+        "What if the useful life were 15 years?",
+        "What if Panda had not paid the transfer fees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00307.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three rules for a purchased finite-lived intangible: what goes into its cost, the period it is amortized over, and when amortization starts.\n\n**Cost.** A purchased intangible is capitalized at cost, including the costs to get it ready for use. The legal and registration fees to transfer the patent into Panda's name are part of that: $100,000 + $8,000 = $108,000.\n\n**Period.** A finite-lived intangible is amortized over the shorter of its economic (useful) life and its legal life, usually on a straight-line basis with no residual value. Panda expects 9 years of benefit from a patent with 12 years of legal life left, so it uses 9 years: $108,000 ÷ 9 = $12,000 a year.\n\n**Start.** Panda amortizes from the date it acquires a patent. April 1 to December 31, Year 2, is nine months: $12,000 × 9/12 = $9,000.\n\n```journal\nDec 31, Year 2\nDr. Amortization expense[x] 9,000\nCr. Accumulated amortization (patent)[ca] 9,000\n```\n\nThe patent, net of accumulated amortization, is $108,000 - $9,000 = $99,000. See [Finite-Lived Intangibles: Amortization](/far/assets/intangible-assets#finite-lived-intangibles-amortization).",
+      "followups": [
+        "Could Panda credit the patent account directly instead?",
+        "What if Panda had developed the patent itself?",
+        "How would a successful patent defense change amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00307.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cost.** Purchase price plus transfer fees: $100,000 + $8,000 = $108,000.\n2. **Find the amortization period.** Shorter of the 12-year legal life and the 9-year useful life: 9 years.\n3. **Compute annual amortization.** $108,000 ÷ 9 = $12,000.\n4. **Count the months in Year 2.** April 1 to December 31: 9 months.\n5. **Compute Year 2 amortization.** $12,000 × 9/12 = $9,000.\n6. **Find the net patent.** $108,000 - $9,000 = $99,000.\n\nOn the exam, check two things: the acquisition date sets the months in the first year, and the shorter life sets the divisor. A half-year convention belongs to tax depreciation, not to this patent's amortization.",
+      "followups": [
+        "What is the net patent at December 31, Year 4?",
+        "What if Panda bought the patent on October 1?",
+        "How would a later impairment change the amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00307.mcq-explain-choices": 1,
+    "MCQ-FAR-00307.mcq-concept": 1,
+    "MCQ-FAR-00307.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01573",
+  "hash": "f1b6f76bf90f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01573.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $280,000; weakened. With an indirect quote (yen per dollar), divide the yen amount by the rate, and read a rising quote as a weaker yen.\n\n**$262,500; weakened.** This divides by the year-end quote: ¥42,000,000 ÷ 160 = $262,500. The direction is right, but the year-end rate is for assets and liabilities. Net income earned evenly through the year is translated at the weighted-average rate.\n\n**$280,000; strengthened.** The amount is right, but the direction is reversed. With a direct quote, a rising number means the foreign currency strengthened. With an indirect quote, it means the opposite: at ¥160 per dollar, each dollar buys more yen than at ¥140, so the yen is worth less.\n\n**$280,000; weakened.** This is the answer. ¥42,000,000 ÷ 150 = $280,000, the same as multiplying by the direct rate of 1 ÷ 150, or about $0.00667 per yen. The quote rose from ¥140 to ¥160 per dollar, so the yen weakened.\n\n**$300,000; weakened.** This divides by the January 1 quote: ¥42,000,000 ÷ 140 = $300,000. The opening rate is not the rule for anything in the income statement. Revenues and expenses take the rates when they were recognized, and the average stands in for those.\n\nThe ¥110 rate when the common stock was issued does not affect net income. It matters only for the common stock line in the translated balance sheet.",
+      "followups": [
+        "How do I convert an indirect quote to a direct one?",
+        "What translation adjustment would a weaker yen produce here?",
+        "How would a gain on one date be translated here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01573.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two traps the chapter flags in reading exchange rates: how a quote is stated, and which rate applies to income.\n\nA direct quote states dollars per unit of foreign currency, such as $1.25 per pound, and you multiply by it. An indirect quote states foreign currency per dollar, such as ¥150 per dollar, and you divide by it. The two are reciprocals: dividing by 150 is the same as multiplying by 1 ÷ 150. The direction of a change flips too. A rising direct quote means the foreign currency strengthened; a rising indirect quote means it weakened, because each dollar buys more of it.\n\nThe second rule is the rate for income. Revenues, expenses, gains, and losses take the rates on the dates they are recognized, and a weighted-average rate is a practical stand-in for items spread evenly over the period.\n\nApplied to Moon Bear: net income was earned evenly, so it takes the ¥150 average: ¥42,000,000 ÷ 150 = $280,000. The quote rose from ¥140 to ¥160 per dollar, so the yen weakened during Year 2. A safe habit is to convert indirect quotes to direct ones before starting, so both the arithmetic and the direction read the usual way.\n\nSee [Reading and Choosing Exchange Rates](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#reading-and-choosing-exchange-rates).",
+      "followups": [
+        "Would Moon Bear's translation adjustment be a gain or loss?",
+        "Which rate applies to Moon Bear's year-end assets?",
+        "How is the ¥110 stock rate used in the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01573.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the quote.** The rates are yen per dollar, an indirect quote, so divide yen by the rate to get dollars.\n2. **Pick the rate for net income.** Income was earned evenly, so use the weighted average of ¥150.\n3. **Translate.** ¥42,000,000 ÷ 150 = $280,000.\n4. **Read the direction.** The quote rose from ¥140 to ¥160 per dollar. Each dollar buys more yen, so the yen weakened.\n5. **Set aside the extras.** The ¥110 stock rate and the year-end rate do not affect net income.\n\nThe answer is $280,000; weakened. On the exam, convert indirect quotes to direct ones (1 ÷ 150 = about $0.00667 per yen) whenever the direction of a change matters.",
+      "followups": [
+        "What is the direct quote for ¥160 per dollar?",
+        "How would the answer change with dollars-per-yen quotes?",
+        "What adjustment results if net assets stayed constant all year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01573.mcq-explain-choices": 1,
+    "MCQ-BAR-01573.mcq-concept": 1,
+    "MCQ-BAR-01573.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01146",
+  "hash": "ad5d34279e20",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01146.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to summarize the detail, so the description explains the risks without aiding an attacker. A description needs enough detail for users to understand the system, and no more than that.\n\n**In full, since DC3 requires every system component.** DC3 does ask for the components: infrastructure, software, people, procedures, and data. But it asks for them to be described so that users understand the system, not as a configuration inventory. Network addresses, firewall rule sets, and version numbers go far past what DC3 needs.\n\n**In full, since more detail lets users judge the risks themselves.** Detail helps users only up to a point. Past it, the description becomes a map an attacker could use, which creates the very risk users are reading about. The report goes to many readers, such as customers, prospective customers, and business partners, not only to security specialists.\n\n**Summarized, to explain the risks without aiding an attacker.** This is the answer. Polar can say how many production servers it runs and of what kinds, where they are hosted, and which kinds of firewalls and network protections it uses. That tells users what they need to know about the infrastructure. The addresses, rule sets, and versions stay out.\n\n**Moved to Section IV, beside the service auditor's tests.** Section IV often holds a table of controls beside the tests. When the description refers to that table, the table is part of the description, so moving sensitive detail there changes nothing.\n\nThe same balance appears in DC4, where an incident disclosure gives the nature, timing, extent, and disposition but not the detail an attacker could use. The number of servers does not affect the answer.",
+      "followups": [
+        "Does the description have to follow a required format?",
+        "Which processes can be left out of a description?",
+        "Is the Section IV controls table part of the description?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01146.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how much detail a description should contain. The idea is a balance: the description is written so that users understand the system and the risks it creates for them, but it goes to many readers, so it must not become a blueprint for attacking the system.\n\nThe rule: no format is prescribed, and management may organize the description however it likes as long as every required disclosure appears somewhere. Its detail must explain the risks without handing an attacker a map, and a process that does not matter to users, such as invoicing them, can be left out. The same thinking runs through DC4, which asks for the nature, timing, extent, and disposition of an incident without detail that would help an attacker.\n\nApplied to Polar Inc.: the draft lists the internal address of each of 48 production servers, every firewall rule, and the exact version of every operating system and database. None of that helps a customer understand Polar's system or its risks, and all of it helps an attacker. A summary does the job: the number and kinds of servers, where they are hosted, and the types of network protections in place. Moving the detail to the Section IV table would not help, since a table the description refers to is part of the description.\n\nThe chapter's section on [Common Sections of a Description](/isc/soc-engagements/the-system-description#common-sections-of-a-description) lists what a description typically contains.",
+      "followups": [
+        "What are the typical sections of a SOC 2® description?",
+        "How much detail should a DC4 incident disclosure give?",
+        "Can management organize the description by system components?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01146.mcq-explain-choices": 1,
+    "MCQ-ISC-01146.mcq-concept": 1
+  }
+}

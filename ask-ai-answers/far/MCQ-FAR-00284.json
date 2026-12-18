@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00284",
+  "hash": "60de16d7585a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00284.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. When the qualitative assessment indicates impairment, a security under the measurement alternative is written down from its carrying amount to fair value, and the loss goes to net income.\n\n**$0.** This leaves the shares at their carrying amount until they are sold, as if the measurement alternative were a pure cost method. Once the qualitative assessment indicates impairment, Kodiak must estimate fair value and write the shares down.\n\n**$40,000.** This measures the loss with the $290,000 of undiscounted cash flows Kodiak expects: $330,000 - $290,000. That borrows the recoverability test used for long-lived assets. Under the measurement alternative, an impaired security is written down to fair value, and undiscounted cash flows play no part.\n\n**$50,000.** This measures the loss from the $300,000 original cost: $300,000 - $250,000. The carrying amount already includes the $30,000 increase for the Year 1 observable price change, so it is $330,000.\n\n**$80,000.** This is the answer. The carrying amount is cost plus observable price changes: $300,000 + $30,000 = $330,000. Written down to the $250,000 fair value, the impairment loss is $330,000 - $250,000 = $80,000, in Year 2 net income.",
+      "followups": [
+        "What entry records the impairment loss?",
+        "Can the shares be written back up later?",
+        "What signs point to impairment in the qualitative assessment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00284.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests impairment under the measurement alternative for equity securities without a readily determinable fair value.\n\nUnder the measurement alternative, the carrying amount is:\n\nCarrying amount = cost ± observable price changes - impairment\n\nObservable price changes come from orderly transactions in the identical or a similar security of the same issuer, and they move the carrying amount up or down through net income. Impairment has its own two-step routine:\n\n- At each reporting date, the entity makes a **qualitative assessment** of whether the security is impaired, as Kodiak's did after Cub lost its largest customer.\n- If it is impaired, the entity estimates **fair value** and writes the security down to it, with the loss in net income.\n\nThere is no undiscounted cash flow test, as there is for long-lived assets. Once impairment is indicated, fair value sets the new carrying amount.\n\nFor Kodiak:\n\n| Item | Amount |\n|---|---:|\n| Cost, Year 1 | $300,000 |\n| Observable price change, Year 1 | 30,000 |\n| Carrying amount before impairment | $330,000 |\n| Fair value, December 31, Year 2 | 250,000 |\n| Impairment loss | $80,000 |\n\n```journal\nDec 31, Year 2\nDr. Impairment loss[lo] 80,000\nCr. Investment in Cub[a] 80,000\n```\n\nThat is why the answer is $80,000. See [The Measurement Alternative](/far/assets/investments#the-measurement-alternative).",
+      "followups": [
+        "What if Cub later sold identical shares at $20?",
+        "How was the Year 1 increase to $330,000 reported?",
+        "Which equity securities can use the measurement alternative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00284.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the carrying amount.** Cost of $300,000, plus the Year 1 observable price increase of $330,000 - $300,000 = $30,000. Carrying amount: $330,000.\n2. **Check the qualitative assessment.** It indicates impairment, so Kodiak must write the shares down.\n3. **Pick the right measure.** Fair value, $250,000. The $290,000 of undiscounted cash flows is not used.\n4. **Compute the loss.** $330,000 - $250,000 = $80,000, in net income.\n5. **Carry on from the new amount.** $250,000 becomes the shares' carrying amount, adjusted from then on for any later observable price changes and impairment.\n\nThe impairment loss is $80,000, and the shares are carried at $250,000.\n\nOn the exam, start an impairment from the current carrying amount, not original cost. Under the measurement alternative, earlier observable price changes are already in it.",
+      "followups": [
+        "What if there had been no Year 1 price change?",
+        "Where is the impairment loss reported?",
+        "Must Kodiak estimate fair value every year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00284.mcq-explain-choices": 1,
+    "MCQ-FAR-00284.mcq-concept": 1,
+    "MCQ-FAR-00284.mcq-steps": 1
+  }
+}

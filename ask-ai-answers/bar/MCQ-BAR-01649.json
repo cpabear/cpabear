@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01649",
+  "hash": "a78ab3f7c7b3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01649.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,020,000. The statement of changes in accumulated plan benefits reconciles the beginning balance to the ending balance, so benefits accumulated is the amount that makes the reconciliation work.\n\n**$1,020,000.** This is the answer: $25,100,000 - $24,000,000 - $1,680,000 - $700,000 + $2,300,000. Every other change is accounted for, with interest and the lower discount rate as increases and benefits paid as a decrease, and the rest is benefits accumulated.\n\n**$1,720,000.** This leaves out the $700,000 effect of the lower discount rate. Changes in actuarial assumptions are one of the factors the statement must show when significant, and with that factor missing, its effect gets folded into benefits accumulated.\n\n**$2,420,000.** This treats the lower discount rate as a $700,000 decrease. A lower rate discounts future benefits less, so their present value rises. Getting the direction wrong moves the result by twice the amount.\n\n**$2,700,000.** This leaves out the $1,680,000 increase for interest. As each year passes, benefits come a year closer to payment, so their present value grows even with no new service. That growth is its own line in the reconciliation.\n\nThe $2,000,000 of employer contributions plays no part: contributions increase net assets available for benefits, not the obligation.\n\n| Reconciliation | Amount |\n|---|---|\n| Beginning balance | $24,000,000 |\n| Benefits accumulated | 1,020,000 |\n| Increase for interest | 1,680,000 |\n| Lower discount rate | 700,000 |\n| Benefits paid | (2,300,000) |\n| Ending balance | $25,100,000 |",
+      "followups": [
+        "What does a higher discount rate do to accumulated benefits?",
+        "Which changes must the statement show separately at a minimum?",
+        "How do benefits paid affect the plan's funded status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01649.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the statement of changes in accumulated plan benefits, which explains how a defined benefit plan's obligation moved during the year.\n\nThe idea: the obligation changes for a few reasons. Employees work another year and earn more benefits. Benefits come a year closer to payment, so their present value grows, like interest on a debt. Changes in assumptions or in the plan itself raise or lower the amount. And paying benefits settles part of the obligation.\n\nThe rule: the statement reconciles the actuarial present value of accumulated plan benefits from the beginning of the year to the end. At a minimum, it shows the effects of plan amendments, changes in the nature of the plan (such as a merger), and changes in actuarial assumptions, when significant. Benefits paid are the same amount shown as a deduction from net assets. A lower discount rate increases the present value; a higher one decreases it.\n\nApplied here: the beginning $24,000,000, plus benefits accumulated, plus $1,680,000 of interest, plus $700,000 from the lower discount rate, less $2,300,000 of benefits paid, must equal the ending $25,100,000. Solving gives benefits accumulated of $1,020,000. The employer contributions belong to the statement of changes in net assets, not here.\n\nThe chapter shows the full statement in [Example: Statement of Changes in Accumulated Plan Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-statement-of-changes-in-accumulated-plan-benefits).",
+      "followups": [
+        "How would a plan amendment appear in this statement?",
+        "Why does interest increase accumulated plan benefits?",
+        "Where do employer contributions appear instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01649.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the reconciliation.** Beginning + benefits accumulated + interest + assumption change - benefits paid = ending.\n2. **Set the sign of the assumption change.** A lower discount rate raises the present value, so the $700,000 is an increase.\n3. **Fill in the known amounts.** $24,000,000 + benefits accumulated + $1,680,000 + $700,000 - $2,300,000 = $25,100,000.\n4. **Combine the knowns.** $24,000,000 + $1,680,000 + $700,000 - $2,300,000 = $24,080,000.\n5. **Solve.** Benefits accumulated = $25,100,000 - $24,080,000 = $1,020,000.\n6. **Ignore the contributions.** The $2,000,000 changes net assets, not the obligation.\n\nBenefits accumulated are $1,020,000. On the exam, decide the direction of each assumption change before plugging in any numbers.",
+      "followups": [
+        "What if the discount rate had been raised instead?",
+        "How would a plan merger change the reconciliation?",
+        "What would the funded status be with $26,000,000 of net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01649.mcq-explain-choices": 1,
+    "MCQ-BAR-01649.mcq-concept": 1,
+    "MCQ-BAR-01649.mcq-steps": 1
+  }
+}

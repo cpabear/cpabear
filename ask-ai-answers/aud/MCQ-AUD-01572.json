@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01572",
+  "hash": "dc8f68cf6e88",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01572.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4.6%. The upper deviation rate is the sample deviation rate plus the allowance for sampling risk, so the allowance is the gap between the two: 7.6% - 3.0% = 4.6%.\n\n**0.4%.** This subtracts the upper deviation rate from the tolerable rate: 8% - 7.6% = 0.4%. That is the room left under the tolerable rate, which tells the auditor the control passed with little to spare. It is not the allowance for sampling risk, which is measured up from the sample rate.\n\n**3.0%.** This is the sample deviation rate: 3 deviations ÷ 100 orders = 3.0%. It is the auditor's best estimate of the population rate, the starting point to which the allowance is added, not the allowance itself.\n\n**4.6%.** This is the answer. The table gives the upper deviation rate of 7.6%, the highest rate the population could have at 95% confidence. Taking away the 3.0% sample rate leaves 4.6%, the allowance for sampling risk.\n\n**6.6%.** This subtracts the 1% expected deviation rate from the upper rate: 7.6% - 1% = 6.6%. The expected rate is a planning input that helped set the sample size. The evaluation works from the deviations actually found, so the allowance is measured from the 3.0% sample rate.\n\n| Rate | Amount |\n|---|---:|\n| Sample deviation rate (3 ÷ 100) | 3.0% |\n| Allowance for sampling risk | 4.6% |\n| Upper deviation rate | 7.6% |\n| Tolerable deviation rate | 8.0% |\n\nBecause the upper rate of 7.6% does not exceed the 8% tolerable rate, the auditor can rely on the control as planned, after considering the nature of the three deviations.",
+      "followups": [
+        "Why is the upper rate always above the sample rate?",
+        "What if the table had given 8.3% instead?",
+        "What should the auditor ask about the three deviations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01572.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the allowance for sampling risk and how it links the sample rate to the upper deviation rate.\n\nThe idea: a sample shows how often the control failed in the items examined, but the population's true rate could be higher, just because of which items happened to be picked. The auditor needs a cushion for that chance, and the cushion is the allowance for sampling risk.\n\nThe rule: the auditor computes the sample deviation rate, the number of deviations found divided by the sample size, then uses statistical tables or software to find the upper deviation rate, the highest rate the population could have at the chosen confidence level. The difference between the two is the allowance for sampling risk:\n\nUpper deviation rate = sample deviation rate + allowance for sampling risk\n\nThe upper rate is always higher than the sample rate, and the decision always turns on the upper rate.\n\nApplied to Sloth: 3 deviations in 100 orders is a sample rate of 3.0%. The table gives an upper deviation rate of 7.6% at 95% confidence. The allowance is 7.6% - 3.0% = 4.6%. The 1% expected rate set the sample size during planning but plays no part here. Since 7.6% does not exceed the 8% tolerable rate, the control can be relied on as planned.\n\nSee [Step 2: Determine the Upper Deviation Rate](/aud/audit-sampling/sampling-for-tests-of-controls#step-2-determine-the-upper-deviation-rate).",
+      "followups": [
+        "Can a sample with no deviations have an allowance?",
+        "How is a nonstatistical sample evaluated without an upper rate?",
+        "What does the auditor compare the upper rate with?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01572.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the sample deviation rate.** 3 deviations ÷ 100 orders = 3.0%.\n2. **Read the upper deviation rate.** The table gives 7.6% at 95% confidence.\n3. **Subtract to find the allowance.** Allowance for sampling risk = upper deviation rate - sample deviation rate = 7.6% - 3.0% = 4.6%.\n4. **Set aside what the formula does not use.** The 1% expected rate was a planning input. The 8% tolerable rate comes in at the next step, the reliance decision: 7.6% does not exceed 8%, so the control passes.\n\nThe allowance for sampling risk is 4.6%. On the exam, write the formula first, upper rate = sample rate + allowance, and solve for whichever piece the question asks for.",
+      "followups": [
+        "Would the auditor rely if the tolerable rate were 7%?",
+        "What if the sample had found no deviations?",
+        "Why doesn't the expected rate enter the evaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01572.mcq-explain-choices": 1,
+    "MCQ-AUD-01572.mcq-concept": 1,
+    "MCQ-AUD-01572.mcq-steps": 1
+  }
+}

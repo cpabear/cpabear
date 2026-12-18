@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00362",
+  "hash": "0958e1af15a7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00362.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is decrease; increase. Replacing $2,000,000 of long-term debt with 90-day notes moves Sun Bear from the matching strategy toward the aggressive one: part of its permanent current assets would now be financed with short-term debt that must be rolled over.\n\n**Decrease; increase.** This is the answer. The notes are current liabilities, so current liabilities rise by $2,000,000 while current assets stay the same, and the current ratio falls. Interest falls by $2,000,000 × (8% - 6%) = $40,000 a year before tax, so net income rises, and with equity unchanged, return on equity rises.\n\n**Increase; decrease.** This reverses both effects, as if the proposal moved Sun Bear toward the conservative strategy. Financing permanent assets with cheaper short-term debt is the aggressive strategy, which lowers liquidity and raises expected return.\n\n**Increase; increase.** This reads paying off $2,000,000 of long-term debt as a gain in liquidity. Long-term debt was never part of the current ratio, but the notes that replace it are current liabilities, and current assets do not change, so the ratio falls.\n\n**No effect; increase.** This sees only the lower interest cost. Total debt is unchanged, but moving $2,000,000 of it from long term to short term adds it to current liabilities, which lowers the current ratio.\n\nThe higher return comes with risks the ratio only hints at. The $2,000,000 funds assets that will not turn into cash, so Sun Bear must renew the notes every 90 days, and their cost moves with short-term rates. If rates rise or the bank declines to renew, Sun Bear must find long-term money in a hurry.",
+      "followups": [
+        "What happens to working capital under the proposal?",
+        "What if the yield curve were inverted?",
+        "How could a loan covenant make this proposal risky?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00362.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the trade-off between the matching and aggressive strategies for financing working capital.\n\nThe idea: the matching (hedging) principle finances each asset with money of similar maturity. Fixed assets and **permanent current assets**, the level the business never drops below, are financed with long-term debt and equity. Only the seasonal build-up is financed short term, with borrowing that the season's sales repay. An **aggressive** strategy finances part of the permanent current assets with short-term debt too, rolled over again and again.\n\nThe rule: with a normal yield curve, short-term debt costs less than long-term debt, so moving toward aggressive financing lowers interest and raises expected return on equity. But short-term notes are current liabilities, so the current ratio and working capital fall, and the company takes on refinancing risk and interest rate risk.\n\n| Effect of the proposal | Direction | Why |\n|---|---|---|\n| Current liabilities | Up $2,000,000 | The 90-day notes are current |\n| Current assets | No change | The proceeds repay long-term debt |\n| Current ratio | Decrease | Same numerator, larger denominator |\n| Interest | Down $40,000 a year | $2,000,000 × (8% - 6%) |\n| Return on equity | Increase | Higher net income, same equity |\n\nSo the answer is decrease; increase. The saving depends on short-term rates staying below long-term rates. If the yield curve inverts, short-term debt costs more, and Sun Bear would carry the extra risk without the saving. See [Reading the Trade-Off](/bar/business-analysis-prospective/working-capital-management#reading-the-trade-off).",
+      "followups": [
+        "How does the conservative strategy finance seasonal needs?",
+        "Why does matching repay its bank line to zero each year?",
+        "How much would net income rise at a 25% tax rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00362.mcq-explain-choices": 2,
+    "MCQ-BAR-00362.mcq-concept": 2,
+    "MCQ-BAR-00362.mcq-remember": 2
+  }
+}

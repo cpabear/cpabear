@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01164",
+  "hash": "9c49bddc4f94",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01164.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that no past event has yet obligated Bear to make the donation. A liability is a present obligation, created by a past event, that the entity has little or no discretion to avoid, and a board vote that no one outside the company knows about and that can be reversed creates no such obligation.\n\n**Paid after the balance sheet date.** This is not the reason. Accounts payable, accrued wages, and interest payable are all paid after year-end, and they are still liabilities at year-end. When an obligation will be settled has nothing to do with whether it exists.\n\n**Paid in cash.** This is not the reason either. A liability requires a transfer of an economic benefit to others, and cash is the most common one. The definition covers settlement in cash, goods, or services alike.\n\n**Nothing received in exchange.** A liability does not have to come from an exchange. If Bear had made an unconditional promise to the university, it would owe the money and would report a liability, even though the university gives Bear nothing in return.\n\n**No past event has obligated Bear.** This is the answer. The board voted, but it told no one outside the company and can reverse the vote at any time. That is an intention, not an obligation: Bear could decide not to give the money, and no one could make it pay. Without a present obligation created by a past event, there is no liability, however likely the payment is.\n\nThe same reasoning explains why an approved exit plan or a decision to self-insure creates no liability by itself. A plan or decision made inside the company does not bind it to anyone outside.",
+      "followups": [
+        "What if Bear had announced the gift to the university?",
+        "Does an approved plan to close a plant create a liability?",
+        "Why did Concepts Statement No. 8 drop the word \"probable\"?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01164.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the definition of a liability. In plain English, a liability is something the company is already bound to give up because of something that has already happened. A plan or a wish to pay someone later is not enough.\n\nFASB Concepts Statement No. 8 defines a liability as a present obligation of an entity to transfer an economic benefit. Both parts must be present:\n\n1. A **present obligation** at the balance sheet date, created by a past transaction or event, that the entity has little or no discretion to avoid.\n2. Settling it requires a **transfer of an economic benefit** to others, such as cash, goods, or services.\n\nThe current definition dropped the word \"probable\" from the older Concepts Statement No. 6 wording. Uncertainty about the outflow affects whether a liability is recognized and how it is measured, not whether one exists.\n\nApplied to Bear: the second part is met, since the donation would be paid in cash. The first part fails. The board's vote was not communicated to the university, so no one outside Bear has a claim, and the board can reverse it at any time. Nothing that has already happened binds Bear, so Bear can still avoid the payment. No present obligation means no liability at December 31, Year 1, even though Bear expects to pay in March.\n\nThe chapter's section on [Liabilities Defined](/far/liabilities/current-liabilities-and-contingencies#liabilities-defined) uses the same idea to explain why self-insurance and an approved exit plan do not create liabilities by themselves.",
+      "followups": [
+        "Is cash received in advance from a customer a liability?",
+        "Why is self-insurance not a liability?",
+        "How does uncertainty affect recognizing a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01164.mcq-explain-choices": 1,
+    "MCQ-FAR-01164.mcq-concept": 1,
+    "MCQ-FAR-01164.mcq-remember": 1
+  }
+}

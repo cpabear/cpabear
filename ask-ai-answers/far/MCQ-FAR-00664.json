@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00664",
+  "hash": "91fbea9c2cef",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00664.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,600. Two pieces of the receivable produced gains in Year 1: the £80,000 collected December 1 and the £120,000 still owed at year-end.\n\n**$7,200.** This remeasures only the £120,000 still owed at year-end: £120,000 × ($1.31 - $1.25). It leaves out the gain on the £80,000 collected December 1, when the pound had risen to $1.28: £80,000 × ($1.28 - $1.25) = $2,400.\n\n**$9,600.** This is the answer: $2,400 on the December 1 collection plus $7,200 on remeasuring the £120,000 balance at $1.31.\n\n**$12,000.** This remeasures the whole £200,000 at the year-end rate, £200,000 × ($1.31 - $1.25), as if nothing had been collected. The £80,000 collected December 1 was settled at $1.28, so its gain stopped there.\n\n**$13,200.** This remeasures the year-end balance at the forward rate, £120,000 × ($1.34 - $1.25) = $10,800, then adds the $2,400 on the December 1 collection. A foreign currency receivable is adjusted to the spot rate at the balance sheet date, not the forward rate.",
+      "followups": [
+        "Why isn't the forward rate used here?",
+        "What if Bear had collected nothing until February?",
+        "What entry records the December 1 collection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00664.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partial collection splits the gain or loss. The sale is recorded once, at £200,000 × $1.25 = $250,000, and from then on only the receivable moves with the rate. But the receivable now has two parts with different end points:\n\n- **The part collected before year-end** stops moving on the day it is collected. Its gain or loss runs from the transaction rate to the settlement rate.\n- **The part still owed at year-end** is remeasured to the spot rate on the balance sheet date. Its gain or loss runs from the transaction rate to the year-end rate, and anything after that belongs to Year 2.\n\n| Portion | From | To | Gain |\n|---|---:|---:|---:|\n| £80,000 collected December 1 | $1.25 | $1.28 | $2,400 |\n| £120,000 owed at December 31 | $1.25 | $1.31 | $7,200 |\n| Total for Year 1 | | | $9,600 |\n\nThe December 1 collection:\n\n```journal\nDec 1, Year 1\nDr. Cash[a] 102,400\nCr. Accounts receivable[a] 100,000\nCr. Foreign currency gain[g] 2,400\n```\n\nAt year-end the remaining receivable rises from £120,000 × $1.25 = $150,000 to £120,000 × $1.31 = $157,200. The pound strengthened throughout, so the receivable gains. See [Settlement Date](/far/special-topics-and-transactions/foreign-currency-issues#settlement-date).",
+      "followups": [
+        "What if the pound had weakened by year-end?",
+        "How does this work for a partially paid payable?",
+        "Is the $250,000 of revenue ever adjusted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00664.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the sale.** £200,000 × $1.25 = $250,000.\n2. **Gain on the December 1 collection.** £80,000 × ($1.28 - $1.25) = £80,000 × $0.03 = $2,400.\n3. **Find the balance still owed.** £200,000 - £80,000 = £120,000.\n4. **Remeasure it at year-end.** £120,000 × ($1.31 - $1.25) = £120,000 × $0.06 = $7,200.\n5. **Add the two.** $2,400 + $7,200 = $9,600, a transaction gain in Year 1 net income.\n\nThe forward rate, $1.34, is not used: receivables are remeasured at the spot rate.\n\nOn the exam, split a receivable into the pieces settled on different dates, and measure each piece only up to the earlier of its settlement date and the balance sheet date.",
+      "followups": [
+        "What if Bear had collected £100,000 on December 1?",
+        "What entry remeasures the balance at year-end?",
+        "Where in the income statement does the gain appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00664.mcq-explain-choices": 1,
+    "MCQ-FAR-00664.mcq-concept": 1,
+    "MCQ-FAR-00664.mcq-steps": 1
+  }
+}

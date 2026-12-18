@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00527",
+  "hash": "7e40a61d26ea",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00527.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $275,000. Cub decides gross or net separately for each line of business by asking whether it controls the tickets before the customer gets them.\n\n**$125,000.** This reports the concert tickets net, as the $200,000 - $150,000 = $50,000 margin, plus the $75,000 commission. Cub bought the concert tickets, could not return them (inventory risk), and set the resale prices, so it controlled them and is the principal. A principal reports the full $200,000 as revenue and the $150,000 as cost of sales.\n\n**$275,000.** This is the answer. Listed tickets: Cub is an agent, so its revenue is its commission, 15% × $500,000 = $75,000. Concert tickets: Cub is the principal, so its revenue is $200,000. $75,000 + $200,000 = $275,000.\n\n**$550,000.** This reverses the two roles: the listed tickets gross ($500,000) and the concert tickets net ($50,000). Cub never controls the listed tickets and the sellers set their prices, so Cub is only arranging those sales.\n\n**$700,000.** This reports everything gross: $500,000 + $200,000. For the listed tickets, Cub's revenue is only the commission it keeps.",
+      "followups": [
+        "What cost does Cub report for the concert tickets?",
+        "What if Cub could return unsold concert tickets?",
+        "Which indicators point to Cub being a principal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00527.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When another party helps provide goods or services to a customer, the entity must decide whether it is the **principal** or an **agent**. The key test is whether the entity **controls** the specified good or service **before** it is transferred to the customer. Indicators of control are that the entity:\n\n- is **primarily responsible** for fulfilling the promise,\n- bears **inventory risk**, and\n- has **discretion to set the price**.\n\n| Role | Controls the good or service first? | Revenue |\n|---|---|---|\n| Principal | Yes | Full consideration from the customer (gross) |\n| Agent | No; it arranges for another party to provide it | Fee or commission (net) |\n\nThe test is applied to each specified good or service, so one company can be an agent in one line of business and a principal in another. Cub has both:\n\n- **Listed tickets.** Other sellers set the prices, and Cub never controls the tickets. Cub is an agent and reports its 15% commission: $75,000.\n- **Concert tickets.** Cub bought them, could not return them, and set the resale prices. Cub is the principal and reports the $200,000 it charged, with $150,000 of cost of sales.\n\nRevenue is $75,000 + $200,000 = $275,000. See [Principal vs. Agent](/far/special-topics-and-transactions/revenue-recognition#principal-vs-agent).",
+      "followups": [
+        "Does gross or net reporting change Cub's gross profit?",
+        "How does an agent record a sale on its platform?",
+        "Is primary responsibility alone enough to make Cub a principal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00527.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the business into its two lines.** Listed tickets and concert tickets.\n2. **Listed tickets: does Cub control them first?** No. The sellers set the prices, and Cub never controls the tickets. Cub is an agent.\n3. **Compute the agent's revenue.** 15% × $500,000 = $75,000.\n4. **Concert tickets: does Cub control them first?** Yes. It bought them, cannot return them, and set the resale prices. Cub is the principal.\n5. **Compute the principal's revenue.** The gross $200,000 charged to customers. The $150,000 paid to the promoter is cost of sales.\n6. **Add.** $75,000 + $200,000 = $275,000.\n\nOn the exam, look for the three indicators in the facts: who fulfills the promise, who bears inventory risk (\"cannot return\"), and who sets the price.",
+      "followups": [
+        "What is Cub's total gross profit for Year 1?",
+        "How would the ticket sellers report the listed sales?",
+        "What if the promoter set the concert ticket prices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00527.mcq-explain-choices": 1,
+    "MCQ-FAR-00527.mcq-concept": 1,
+    "MCQ-FAR-00527.mcq-steps": 1
+  }
+}

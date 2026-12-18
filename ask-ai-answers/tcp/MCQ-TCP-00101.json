@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00101",
+  "hash": "343de5d498af",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00101.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,480. In 2026, Rowan's earnings exceed the Social Security wage base even after the move, so the $20,000 bears only the 2.9% Medicare part. In 2027, Rowan is well below the base, so the same $20,000 bears the full 15.3%.\n\n**$0.** This assumes self-employment tax only moves between years. That holds when earnings stay below the wage base in both years, as Kelly's do in the Bruins' case. Rowan's 2026 earnings are above it, so the rate on the $20,000 changes.\n\n**$1,240.** This uses 6.2%, the employee's share of Social Security tax: 6.2% × $20,000. Self-employment tax includes both halves, 12.4%.\n\n**$2,480.** This is the answer. 2026: $240,000 - $20,000 = $220,000 is still above $184,500, so moving the $20,000 saves only 2.9% × $20,000 = $580. 2027: $80,000 + $20,000 = $100,000 is below $192,300, so it costs 15.3% × $20,000 = $3,060. Net increase: $3,060 - $580 = $2,480, which is 12.4% × $20,000.\n\n**$3,060.** This counts the 2027 tax on the $20,000 but not the $580 of Medicare tax the move saves in 2026.\n\nThe move may still pay if the income tax saved is larger, but the comparison must include the self-employment tax.",
+      "followups": [
+        "What if Rowan's 2026 earnings were $190,000?",
+        "Does the Additional Medicare Tax change the math here?",
+        "Why didn't timing change Kelly's self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00101.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a timing trap for the self-employed: moving income between years usually just moves the self-employment tax, but not when the years sit on opposite sides of the Social Security wage base.\n\nThe idea: self-employment tax has two parts. The 12.4% Social Security part applies only to net earnings up to the wage base ($184,500 for 2026, $192,300 for 2027). The 2.9% Medicare part applies to all net earnings. So a dollar of earnings bears 15.3% below the base and only 2.9% above it.\n\n| Year | Rowan's earnings | Where the $20,000 falls | Rate on it | Tax on the $20,000 |\n|---|---:|---|---:|---:|\n| 2026 | $240,000 | Above the $184,500 base | 2.9% | $580 |\n| 2027 | $80,000 | Below the $192,300 base | 15.3% | $3,060 |\n\nMoving the $20,000 takes it out of a year where it bears only Medicare tax and puts it into a year where it bears both parts. The two-year total rises by $3,060 - $580 = $2,480, exactly the 12.4% Social Security tax on it.\n\nIn the Bruins' case, Kelly stays below the wage base in both years, so a deferral changes only when the self-employment tax is paid, not how much. That is why the chapter warns that the rule does not hold for a client whose earnings cross the wage base in only one of the years. See [Where the Next Dollar Lands](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#where-the-next-dollar-lands).",
+      "followups": [
+        "What if Rowan's 2027 earnings were also above the base?",
+        "Does the deductible half of SE tax change too?",
+        "When would deferring still make sense for Rowan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00101.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test 2026 after the move.** $240,000 - $20,000 = $220,000, still above the $184,500 wage base. The $20,000 removed was all above the base, so it bore only 2.9%.\n2. **Price the 2026 saving.** 2.9% × $20,000 = $580.\n3. **Test 2027 after the move.** $80,000 + $20,000 = $100,000, below the $192,300 wage base. The $20,000 added bears 12.4% + 2.9% = 15.3%.\n4. **Price the 2027 cost.** 15.3% × $20,000 = $3,060.\n5. **Net the two years.** $3,060 - $580 = $2,480.\n6. **Check.** The only difference is the Social Security part: 12.4% × $20,000 = $2,480.\n\nAnswer: $2,480.\n\nFor any timing move by a self-employed client, compare each year's earnings with that year's wage base before assuming the self-employment tax just shifts.",
+      "followups": [
+        "What if Rowan moved income from 2027 into 2026?",
+        "What if Rowan's 2027 earnings were $180,000?",
+        "How does the Additional Medicare Tax fit in here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00101.mcq-explain-choices": 1,
+    "MCQ-TCP-00101.mcq-concept": 1,
+    "MCQ-TCP-00101.mcq-steps": 1
+  }
+}

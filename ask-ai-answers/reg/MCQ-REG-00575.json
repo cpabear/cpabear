@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00575",
+  "hash": "6f3ffdfbc2f7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00575.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,377. Ivy's wages use up most of the Social Security wage base, so only $24,500 of her self-employment earnings bears the 12.4% Social Security tax, while all of them bear the 2.9% Medicare tax.\n\n**$4,377.** This is the answer. Her net earnings from self-employment are $50,000 × 92.35% = $46,175. Her $160,000 of wages leave $184,500 - $160,000 = $24,500 of the wage base, so the Social Security portion is $24,500 × 12.4% = $3,038. The Medicare portion has no cap: $46,175 × 2.9% = $1,339. The total is $3,038 + $1,339 = $4,377.\n\n**$4,433.** This adds the 0.9% additional Medicare tax. Ivy's wages and self-employment earnings together are $160,000 + $46,175 = $206,175, which is $6,175 over the $200,000 threshold for a single filer, and $6,175 × 0.9% = $56. She does owe that tax, but it is a separate tax computed on Form 8959, not part of self-employment tax.\n\n**$4,488.** This skips the 92.35% factor and works from the full $50,000 of net profit. The Social Security portion comes out the same, $24,500 × 12.4% = $3,038, because $50,000 and $46,175 both exceed the $24,500 of wage base left, but the Medicare portion becomes $50,000 × 2.9% = $1,450. Self-employment tax is always computed on 92.35% of net earnings from self-employment.\n\n**$7,065.** This ignores Ivy's wages and applies the full 15.3% to all of her self-employment earnings: $46,175 × 15.3%. Wages use up the Social Security wage base first, so only $24,500 of her self-employment earnings is exposed to the 12.4% portion.\n\nHer filing status matters only for the additional Medicare tax, which is the trap behind $4,433. Separately, half of her self-employment tax, $2,189, is an adjustment to income on Schedule 1.",
+      "followups": [
+        "How much additional Medicare tax does Ivy owe in total?",
+        "Can Ivy deduct half of her self-employment tax?",
+        "What if Ivy's wages were over $184,500?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00575.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how self-employment tax works for someone who also earns wages.\n\nSelf-employment tax is the self-employed person's version of FICA. With no employer to split it with, the self-employed person pays both halves, and the tax has two parts with different ceilings:\n\n| Component | Rate | Applies to | Ivy |\n|---|---|---|---:|\n| Social Security | 12.4% | Earnings up to the wage base ($184,500 for 2026), after wages use their share | $24,500 × 12.4% = $3,038 |\n| Medicare | 2.9% | All earnings, no cap | $46,175 × 2.9% = $1,339 |\n| **Total** | | | **$4,377** |\n\nTwo adjustments drive the numbers. First, the base is 92.35% of net earnings from self-employment, a factor that stands in for the deduction an employer would get for its half of FICA: $50,000 × 92.35% = $46,175. Second, wages count against the Social Security wage base first. Ivy's $160,000 of wages leave only $184,500 - $160,000 = $24,500 of room, so the rest of her self-employment earnings escapes the 12.4% part. The 2.9% part always applies in full.\n\nThat gives $3,038 + $1,339 = $4,377. The 0.9% additional Medicare tax on earnings above $200,000 is a different tax, reported separately, and half of the self-employment tax is deductible on Schedule 1. See [Self-Employment Tax](/reg/taxation-of-individuals/other-individual-taxes#self-employment-tax).",
+      "followups": [
+        "Why does self-employment tax use the 92.35% factor?",
+        "Does the half-SE-tax deduction lower the SE tax itself?",
+        "How does SE tax work with two businesses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00575.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find net earnings from self-employment.** $50,000 × 92.35% = $46,175.\n2. **Find the wage base left after wages.** $184,500 - $160,000 = $24,500.\n3. **Compute the Social Security portion.** Use the smaller of $46,175 and $24,500: $24,500 × 12.4% = $3,038.\n4. **Compute the Medicare portion.** No cap, so use all $46,175: $46,175 × 2.9% = $1,339.08, or $1,339.\n5. **Add them.** $3,038 + $1,339 = $4,377.\n6. **Leave out the additional Medicare tax.** The 0.9% tax on combined earnings over $200,000 is computed separately on Form 8959, so it is not part of the $4,377.\n\nOn the exam, when a self-employed taxpayer also has wages, split the 15.3% into 12.4% and 2.9% before you multiply. One computation at 15.3% is right only when all of the self-employment earnings fit under the wage base that is left.",
+      "followups": [
+        "What if Ivy's Schedule C showed a loss instead?",
+        "Would Polar Co. withhold any additional Medicare tax from Ivy?",
+        "Must Ivy make estimated payments for her SE tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00575.mcq-explain-choices": 2,
+    "MCQ-REG-00575.mcq-concept": 2,
+    "MCQ-REG-00575.mcq-steps": 2
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01541",
+  "hash": "85559eaca714",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01541.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to confirm with each retailer the quantities it holds for Panda. Inventory held by others is confirmed with the party that holds it, and the reply goes directly to the auditor.\n\n**Inspecting Panda's shipping records for goods sent to the retailers.** Shipping records are Panda's own documents. They show that goods left Panda's warehouse at some point, not that the retailers still held them at December 31. Some of the goods could have been sold, damaged, or returned since.\n\n**Confirming with each retailer the quantities it holds for Panda.** This is the answer. A consignee is a knowledgeable outside party: it knows what is on its shelves. Its written reply, sent directly to the auditor, is external evidence that the consigned goods exist.\n\n**Confirming with each retailer the amount it owes Panda for the goods.** This treats the consignment as a sale. A consignee owes nothing for goods until it sells them, and Panda keeps title until then. A receivable confirmation would cover goods already sold, not the unsold goods that belong in Panda's inventory.\n\n**Obtaining the retailers' stock reports from Panda's sales manager.** The reports would pass through Panda's hands, so they are not a direct response to the auditor, and Panda would have a chance to change them. Control of the process requires replies to come straight to the auditor.\n\nThe $1,100,000 of goods in Panda's own warehouse is background: the auditor already observed that count, and it has nothing to do with the goods at the retailers.",
+      "followups": [
+        "Who else holds inventory that auditors commonly confirm?",
+        "What information do auditors usually confirm with lenders?",
+        "Why are payables confirmed with vendors showing zero balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01541.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which parties the auditor confirms with and what each is asked, here for inventory held by others.\n\nThe idea: confirmations are not just for receivables. Whenever an outside party holds information about the entity's assets or obligations, the auditor can ask that party directly. The skill is matching each account to the right outside party and the right question.\n\nThe rule: the common pairings are:\n\n| Account | Confirmed with | Typical information |\n|---|---|---|\n| Cash | Banks | Balances, loans, lines of credit, collateral |\n| Accounts receivable | Customers | Balances, invoices, terms, disputes |\n| Accounts payable | Major vendors | Amounts owed (completeness) |\n| Loans and notes payable | Lenders | Principal, rate, maturity, covenants |\n| Investments | Custodians, brokers | Securities held and quantities |\n| Inventory held by others | Warehouses, consignees | Quantities held for the entity |\n\nApplied to Panda: the retailers sell the goods on consignment, so Panda still owns them and reports them as inventory. The retailers have the goods, so they are the outside parties who can say what is there. The auditor asks each retailer, in a request it sends and receives itself, to confirm the quantities held for Panda at December 31, Year 2. Panda's shipping records are internal, and a receivable confirmation would miss the unsold goods entirely.\n\nSee [What Auditors Commonly Confirm](/aud/audit-evidence-and-procedures/external-confirmations#what-auditors-commonly-confirm).",
+      "followups": [
+        "What does a bank confirmation ask about besides balances?",
+        "Why are payables confirmations often blank forms?",
+        "Are letters to lawyers a form of external confirmation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01541.mcq-explain-choices": 1,
+    "MCQ-AUD-01541.mcq-concept": 1
+  }
+}

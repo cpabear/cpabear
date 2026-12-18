@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00067",
+  "hash": "c7990f949d82",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00067.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a city official with suitable skill or knowledge will oversee it. Before providing any nonaudit service, GAGAS requires the auditor to determine that the audited entity's management will assume all management responsibilities and has designated an individual with suitable skill, knowledge, or experience to oversee the service, and to document that determination.\n\n**That the fee is no more than 5% of the fees the city pays the auditor.** The 5% figure comes from the SEC's de minimis exception to audit committee preapproval for issuers. GAGAS sets no fee test for nonaudit services.\n\n**That the city's audit committee has preapproved the service in writing.** Audit committee preapproval of every service is an SEC requirement for issuer audits. GAGAS looks instead to management: who at the city will take responsibility for the service and oversee it.\n\n**That a city official with suitable skill or knowledge will oversee it.** This is the answer. The auditor must determine that city management will assume all management responsibilities and has designated a suitably skilled person to oversee the financial statement preparation, and must document that conclusion before providing the service.\n\n**That the service is not one that GAGAS treats as a significant threat.** Preparing financial statements in their entirety from the trial balance is a significant threat under GAGAS, but that does not bar the service. The auditor documents the threat and the safeguards that reduce it, which the stem says the auditor has concluded can be done.\n\nTwo of the wrong choices borrow issuer rules (the 5% test and audit committee preapproval). On a GAGAS question, look for management's responsibility and oversight instead.",
+      "followups": [
+        "Does the AICPA Code have a similar oversight requirement?",
+        "What are the GAGAS ethical principles?",
+        "When does the 2024 revision of GAGAS take effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00067.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the GAGAS requirements an auditor must meet before providing a nonaudit service to an audited entity.\n\nGAGAS uses a conceptual framework much like the AICPA's: identify threats, evaluate their significance, and apply safeguards, declining or ending the engagement if threats cannot be reduced to an acceptable level. Its stricter features concern nonaudit services.\n\nBefore agreeing to provide one, the auditor must:\n\n1. **determine** that the audited entity's management will assume all management responsibilities;\n2. **determine** that management has designated an individual with suitable skill, knowledge, or experience to oversee the service; and\n3. **document** that determination.\n\nBeyond that, services fall into tiers:\n\n| Kind of service | Treatment under GAGAS |\n|---|---|\n| Assuming management responsibilities | Impairs independence regardless of safeguards |\n| Services that create significant threats, such as preparing the financial statements in their entirety from the trial balance | Allowed only if the threat is documented and safeguards reduce it to an acceptable level |\n| Other nonaudit services | Evaluated under the conceptual framework |\n\nBear City's request falls in the middle row. The auditor has concluded that safeguards can reduce the threats to an acceptable level, so the service is not barred. But the oversight requirement comes first, whatever the threat level: the auditor must determine and document that the city has a suitably skilled official to oversee the work and that management will take responsibility for it.\n\nThe fee test and audit committee preapproval belong to the SEC's rules for issuers, not to GAGAS. See [Government Auditing Standards (GAO)](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#government-auditing-standards-gao).",
+      "followups": [
+        "What safeguards could reduce the threat from preparing statements?",
+        "How does GAGAS sort threats into categories?",
+        "Does GAGAS require independence during the period covered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00067.mcq-explain-choices": 1,
+    "MCQ-AUD-00067.mcq-concept": 1,
+    "MCQ-AUD-00067.mcq-remember": 1
+  }
+}

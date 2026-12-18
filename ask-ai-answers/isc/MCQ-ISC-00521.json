@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00521",
+  "hash": "5deab1e22d7e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00521.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to select active accounts and match each to a current person with an approved request. To find accounts that should not exist, the CPA starts from the system and works back.\n\n**Select active accounts and match each to a current person with an approved request.** This is the answer. Every account that exists is on the system's list of active accounts, whether or not any other record mentions it. Matching each selected account to a current employee or contractor with an approved request finds accounts with no current owner or no approval: accounts set up outside the normal process, accounts for consultants HR never knew about, and test or vendor accounts no one owns.\n\n**Select departures from HR's list and check that each person's account was disabled.** This follows HR's records forward, so it can reach only people HR knows about. A consultant who was never in the HR system could never be selected, because there is no departure to pick.\n\n**Select approved access requests and check that each account was set up as approved.** This confirms that approved requests were carried out as approved. An account set up without a request has no request to select, so this direction cannot find it.\n\n**Ask the system administrator whether any accounts lack a current owner.** Inquiry tells the CPA what the administrator believes. It does not examine the accounts themselves, and the accounts most worth finding are the ones no one is aware of.",
+      "followups": [
+        "What should happen to an account with no owner?",
+        "Which CC6 criterion covers accounts created without approval?",
+        "Should the CPA also trace forward from HR's list?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00521.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second direction of a trace: working back from the system to find what should not be there.\n\nThe idea: a trace that starts from a record, such as HR's list of departures or the file of approved requests, can only reach things that record mentions. An account created outside the normal process appears in no such record. The one place it must appear is the system itself, so that is where the search starts.\n\nThe rule: to learn whether everything in the system is supported, start from the system and work back. To find access that should not exist, start from the system's list of active accounts and match each to a current employee or contractor with an approved request. This finds what the forward direction cannot: accounts set up outside the normal process, accounts for contractors HR never knew about, and test or vendor accounts that no one owns.\n\nThe chapter's Grizzly Inc. example shows it working. A departure selected from HR's list was handled correctly, but five accounts selected from the general ledger system's list of active users turned up one belonging to a consultant whose engagement had ended four months earlier. The consultant was never in the HR system, so no departure notice was ever sent.\n\nPolar's question is the same: accounts no current, authorized person owns, such as consultants never entered in HR. So the CPA selects active accounts and matches each back to a person and an approval.",
+      "followups": [
+        "Which direction tests whether every departure lost access?",
+        "Which criterion covers a shared account no one can trace?",
+        "What finding would an orphan consultant account produce?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00521.mcq-explain-choices": 1,
+    "MCQ-ISC-00521.mcq-concept": 1,
+    "MCQ-ISC-00521.mcq-remember": 1
+  }
+}

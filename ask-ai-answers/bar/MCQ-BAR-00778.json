@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00778",
+  "hash": "ceab9c10a754",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00778.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is within liquidity and capital resources. Since the SEC amended Item 303, off-balance-sheet arrangements have no section of their own: material ones are discussed in the broader context of MD&A, wherever they affect the company. Guarantees that could require Grizzly to pay material amounts of cash affect its liquidity.\n\n**In a separate off-balance-sheet section.** This was the rule before the SEC amended Item 303. The amendments replaced the separate section with an instruction to discuss material arrangements where they affect the company, so older materials that show such a section are out of date.\n\n**Within liquidity and capital resources.** This is the answer. The liquidity and capital resources discussion covers the company's material cash requirements from known contractual and other obligations, and the capital resources discussion must consider any off-balance-sheet financing arrangements. A guarantee that could call for material cash payments bears directly on Grizzly's cash needs and funding.\n\n**Within critical accounting estimates.** Critical accounting estimates are estimates that involve a significant level of uncertainty and have had or are reasonably likely to have a material effect, discussed with why they are uncertain and how sensitive they are. What makes the guarantees material here is the cash they could require, and cash requirements are discussed with liquidity.\n\n**In a contractual obligations table.** The same amendments eliminated the contractual obligations table. Material cash requirements, including those these guarantees could create, are now discussed in the liquidity and capital resources narrative.\n\nTwo of the wrong choices, the separate section and the table, were real requirements before the amendments, which is why they look familiar.",
+      "followups": [
+        "What other items did the SEC eliminate from Regulation S-K?",
+        "What belongs in the critical accounting estimates discussion?",
+        "How does GASB's MD&A differ from the SEC's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00778.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what MD&A (Regulation S-K Item 303) covers today, and where a company discusses arrangements that never reach its balance sheet.\n\nThe idea: MD&A is management's explanation of the financial statements, written so that investors can see the company \"through the eyes of management.\" It emphasizes known trends, events, and uncertainties that are reasonably likely to affect the future. A guarantee of someone else's loan may not appear on the balance sheet, yet it could take cash, so investors need to hear about it where management discusses cash.\n\nThe rule: MD&A covers three main areas.\n\n| Area | What it discusses |\n|---|---|\n| Liquidity and capital resources | Material cash requirements from known contractual and other obligations, and how they will be funded |\n| Results of operations | Significant components of revenue and expense, unusual events, and reasons for material changes |\n| Critical accounting estimates | Estimates with significant uncertainty that have had or are reasonably likely to have a material effect |\n\nThe SEC's amendments to Item 303 removed both the separate off-balance-sheet section and the contractual obligations table. An instruction to Item 303 now calls for material off-balance-sheet arrangements to be discussed in the broader context of MD&A, wherever they affect the company. Most bear on cash needs and funding, so they are usually discussed with liquidity, and the capital resources discussion must consider any off-balance-sheet financing arrangements.\n\nGrizzly's guarantees of its suppliers' bank loans could require material cash payments, so they belong within liquidity and capital resources. See [MD&A (Item 303)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#mda-item-303).",
+      "followups": [
+        "What does \"through the eyes of management\" mean in practice?",
+        "Which Regulation S-K item covers market risk disclosures?",
+        "Is MD&A part of the financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00778.mcq-explain-choices": 2,
+    "MCQ-BAR-00778.mcq-concept": 2,
+    "MCQ-BAR-00778.mcq-remember": 2
+  }
+}

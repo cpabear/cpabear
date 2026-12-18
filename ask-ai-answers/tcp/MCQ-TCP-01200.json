@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01200",
+  "hash": "95c334706246",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01200.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to report the $60,000 of §1245 recapture in 2026, with no gain left to defer. Depreciation recapture is recognized in the year of sale, even when the price is paid in installments.\n\n**Clear the message with a note.** The installment method defers only gain above the recapture. A note is the right response only when the item is correct as reported, and here it is not: Form 6252, line 12 should show the recapture.\n\n**Spread the recapture over the payments.** This is what the draft's 66.67% gross profit percentage does: $30,000 × 66.67% = $20,000 in each of 2026, 2027, and 2028. Recapture cannot be spread, so all $60,000 belongs in 2026.\n\n**Elect out and report §1231 gain.** Electing out of the installment method would put the whole gain in 2026, but it would not change the character. The machine's $60,000 gain is less than its $70,000 of depreciation, so every dollar of it is §1245 ordinary income, and none is §1231 gain.\n\n**Report $60,000 of recapture in 2026.** This is the answer. The adjusted basis is $100,000 - $70,000 = $30,000, so the gain is $90,000 - $30,000 = $60,000. All of it is recapture, computed in Form 4797, Part III, for 2026 and entered on Form 6252, line 12. That leaves a gross profit of zero for the installment method, so the payments in 2027 and 2028 bring only interest income.\n\nThe message comes from the software comparing Form 6252's recapture line with the depreciation on the asset. It points straight at the error, and the fix is to the input, not an override of a computed amount.",
+      "followups": [
+        "What if the machine had sold for $120,000?",
+        "How is the interest on the note reported?",
+        "Where does the recapture appear on Form 4797?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01200.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule that depreciation recapture is never deferred.\n\nThe idea: the installment method lets a seller report gain as the cash comes in. But depreciation gave the seller ordinary deductions in earlier years, and recapture takes them back as ordinary income. The Code does not let that income wait for the buyer's payments, so it is all recognized in the year of sale, whatever the payment terms.\n\nThe rule: on an installment sale of depreciable property, §1245 recapture (and, for a corporation's building, the §291 amount) is reported in full in the year of sale, in Form 4797, Part III, and entered on Form 6252, line 12. It is then subtracted from the gross profit, so only the gain above the recapture is reported as payments come in. When the gain is no more than the depreciation, nothing is left for the installment method.\n\nApplied to Polar: the machine's basis is $30,000 and its gain is $60,000, less than the $70,000 of depreciation. All $60,000 is ordinary income in 2026, line 12 shows $60,000, and the gross profit percentage is zero. The $30,000 payments in 2027 and 2028 are a return of the price, and only the interest on them is income. The draft's 66.67% percentage, figured from the gain before recapture, would have deferred $40,000 of ordinary income.\n\nLogan's skid steer in the chapter's [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution) is the same case, resolved from the same message.",
+      "followups": [
+        "How is the gross profit percentage figured after recapture?",
+        "What if Polar had claimed only $40,000 of depreciation?",
+        "What if the buyer had paid all $90,000 at closing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01200.mcq-explain-choices": 2,
+    "MCQ-TCP-01200.mcq-concept": 2
+  }
+}

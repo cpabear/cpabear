@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00546",
+  "hash": "ec254d45ba98",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00546.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is diagnostic. The team started from a change it already knew about, the fall in gross margin from 38% to 32%, and drilled into the data to find its cause. That answers \"Why did it happen?\", the question diagnostic analytics address.\n\n**Diagnostic.** This is the answer. Breaking the decline down by product line, region, and month, and tracing it to one region where a large customer began receiving volume rebates, explains why the margin fell.\n\n**Descriptive.** Descriptive analytics summarize what happened, such as reporting that gross margin dropped from 38% to 32%. The team went further and found the cause. Breaking data down can feel descriptive, but here the breakdown was the means of explaining a known change.\n\n**Predictive.** Predictive analytics estimate what is likely to happen, such as forecasting next year's margin. The team analyzed a change that had already occurred.\n\n**Prescriptive.** Prescriptive analytics recommend what to do, such as where to concentrate testing. The team's work identified a cause, not a course of action.\n\nThe finding does shape the audit afterward: the team would test how the rebates were recorded and whether the liability for rebates owed at year-end is complete. Deciding that is the next step, not part of the analysis the question describes.",
+      "followups": [
+        "What would make this analysis prescriptive instead?",
+        "Why test the completeness of the rebate liability?",
+        "Are most audit analytics descriptive or diagnostic?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00546.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four categories of data analytics. The idea is that each category answers a different question, so the way to classify a procedure is to ask which question it answers.\n\n| Category | Question it answers | Chapter's audit example |\n|---|---|---|\n| Descriptive | What happened? | Summarizing all of Polar Inc.'s journal entries by user, date, and amount |\n| Diagnostic | Why did it happen? | Drilling into Bear Co.'s 40% third-quarter jump in warranty expense by product line and return data |\n| Predictive | What is likely to happen? | Modeling expected bad debts from historical collections and the current aging |\n| Prescriptive | What should we do about it? | Using risk scores by customer segment to decide where revenue testing should concentrate |\n\nMost audit analytics in use today are descriptive or diagnostic.\n\nGrizzly's case follows the chapter's warranty example closely. The team knew what happened: gross margin fell from 38% to 32%. It then broke the decline down by product line, region, and month to find the cause, volume rebates to a large customer in one region. Explaining a known change by drilling into it is diagnostic analytics.\n\nThe result feeds the rest of the audit, which is the point of the exercise. The team would now test how the rebates were recorded and whether the year-end liability for rebates owed is complete. See [Four Categories of Analytics](/aud/audit-evidence-and-procedures/audit-data-analytics#four-categories-of-analytics).",
+      "followups": [
+        "How could the team use predictive analytics on the rebates?",
+        "Can one audit procedure use more than one category?",
+        "Which category was the Grizzly revenue planning summary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00546.mcq-explain-choices": 1,
+    "MCQ-AUD-00546.mcq-concept": 1,
+    "MCQ-AUD-00546.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00661",
+  "hash": "a090a75a5328",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00661.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000. The goods were shipped FOB shipping point, so Panda records the purchase when they are shipped, December 5, at that day's spot rate: ¥20,000,000 × $0.0070 = $140,000. Inventory is nonmonetary, so it stays at that cost.\n\n**$134,000.** This uses the rate on the payment date: ¥20,000,000 × $0.0067. Payment settles the payable; the inventory's cost was fixed on the transaction date.\n\n**$136,000.** This uses the rate on the order date: ¥20,000,000 × $0.0068. An order is an unrecognized firm commitment, so nothing is recorded until title and control of the goods pass to Panda.\n\n**$140,000.** This is the answer: ¥20,000,000 × $0.0070, the spot rate on December 5, the shipment date.\n\n**$142,000.** This uses the rate on December 15, when the goods arrived: ¥20,000,000 × $0.0071. Arrival would be the transaction date for goods shipped FOB destination. Under FOB shipping point, the purchase is recorded at shipment.\n\nThe December 31 rate, $0.0073, applies only to the payable, which is remeasured to ¥20,000,000 × $0.0073 = $146,000, a $6,000 transaction loss. Inventory is never remeasured, and its net realizable value, well above cost, rules out a write-down.",
+      "followups": [
+        "What transaction loss does Panda report for Year 1?",
+        "What if the goods were shipped FOB destination?",
+        "Why is nothing recorded on the order date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00661.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a foreign currency purchase is recorded and what happens to each side afterward.\n\n**The transaction date** is the date the transaction is recorded under GAAP, which is not always the date the deal is struck. Placing an order creates only an unrecognized firm commitment, so nothing is recorded on November 10. A purchase of goods is recorded when title and control pass to the buyer: for goods shipped FOB shipping point, usually at shipment, and for FOB destination, at arrival. Both the inventory and the payable are measured at the spot rate on that date.\n\n**After that, the two sides part ways.** The payable is a monetary item, remeasured at each balance sheet date. The inventory is nonmonetary and stays at its historical dollar cost.\n\n| Date | Event | Inventory | Payable |\n|---|---|---:|---:|\n| November 10 | Order placed | Nothing | Nothing |\n| December 5 | Shipped FOB shipping point | $140,000 | $140,000 |\n| December 31 | Balance sheet date | $140,000 | $146,000 |\n\nThe payable's $6,000 increase is a transaction loss in Year 1. The inventory stays at $140,000, and since its net realizable value is well above cost, no write-down applies. See [When the Transaction Is Recorded](/far/special-topics-and-transactions/foreign-currency-issues#when-the-transaction-is-recorded).",
+      "followups": [
+        "How could Panda lock in the rate when ordering?",
+        "What entry does Panda record on December 5?",
+        "What changes when Panda pays on January 14?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00661.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the transaction date.** The order on November 10 is an unrecognized firm commitment. Under FOB shipping point, title and control pass at shipment: December 5.\n2. **Record the inventory at that day's spot rate.** ¥20,000,000 × $0.0070 = $140,000.\n3. **Decide what to remeasure.** Inventory is nonmonetary, so it stays at $140,000. Only the payable is remeasured at December 31: ¥20,000,000 × $0.0073 = $146,000.\n4. **Check for a write-down.** Net realizable value is well above cost, so there is none.\n5. **Answer.** Inventory is $140,000.\n\nOn the exam, a table with five dates is built to test whether you can pick the one that matters. Find the transaction date from the shipping terms, and use the balance sheet rate only for monetary items.",
+      "followups": [
+        "How would equipment bought this way be measured?",
+        "What is Panda's net gain or loss over both years?",
+        "Which rate would apply if title passed on arrival?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00661.mcq-explain-choices": 1,
+    "MCQ-FAR-00661.mcq-concept": 1,
+    "MCQ-FAR-00661.mcq-steps": 1
+  }
+}

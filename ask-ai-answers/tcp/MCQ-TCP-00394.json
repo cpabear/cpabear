@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00394",
+  "hash": "4b447db84503",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00394.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Alex's stock basis goes through the four steps in order, and only $6,000 is left when the loss arrives. He has no debt basis to take the rest.\n\n**$6,000.** This is the answer. Increases come first: $10,000 + $5,000 of interest + $1,000 of tax-exempt interest = $16,000. The $8,000 distribution is tax-free and reduces basis to $8,000. The $2,000 penalty, a nondeductible expense, reduces it to $6,000. The $20,000 loss can use only that $6,000, and $14,000 is suspended and carried forward.\n\n**$8,000.** This leaves out the $2,000 of nondeductible expenses. Without the election to take losses first, nondeductible expenses reduce basis after distributions and before losses, so they use $2,000 of the basis the loss would otherwise get.\n\n**$14,000.** This takes the loss before the distribution, the order that applied before 1997: $16,000 - $2,000 = $14,000 for the loss, with the distribution coming after. Distributions now reduce basis before losses do.\n\n**$16,000.** This counts the $10,000 guarantee as debt basis: $6,000 + $10,000. A guarantee is not an economic outlay. Alex gets debt basis only when, and to the extent, he pays the bank on it, and he has paid nothing.\n\nThe guarantee is the fact planted to tempt a reviewer. Alex has made no loans to Polar, so his debt basis is zero, and the suspended $14,000 waits until he has basis again.",
+      "followups": [
+        "What if Alex had paid $4,000 to the bank?",
+        "What if Alex had made the election for losses first?",
+        "How is the suspended $14,000 used next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00394.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the adjustments to S corporation stock basis and the rule that a guarantee gives no debt basis.\n\nIn plain English, stock basis rises with everything the corporation earns and falls with everything it pays out or loses. Because basis stops at zero, the order matters, and the regulations fix it:\n\n| Step | Adjustment | Alex's 2026 | Basis after |\n|---|---|---:|---:|\n| | Beginning | | $10,000 |\n| 1 | Interest income and tax-exempt interest | 6,000 | 16,000 |\n| 2 | Distribution | (8,000) | 8,000 |\n| 3 | Nondeductible expenses (the penalty) | (2,000) | 6,000 |\n| 4 | Ordinary business loss, limited to basis | (6,000) | 0 |\n\nLosses in excess of stock basis go to debt basis, but only a loan the shareholder makes directly to the corporation creates debt basis. A guarantee of the corporation's bank loan is not an outlay of Alex's money, so it gives him nothing until he pays the bank.\n\nThat leaves $6,000 of the $20,000 loss deductible under the basis limit, and $14,000 suspended. The suspended loss is treated as a loss of the next year and goes through that year's schedule after the year's income and distributions.\n\nTwo features shape the result. Tax-exempt interest counts as an increase just like taxable interest. And without the election to take losses before nondeductible expenses, the penalty comes out first. See [S Corporation Stock Basis](/tcp/entity-tax-compliance/how-to-review-basis-schedules#s-corporation-stock-basis).",
+      "followups": [
+        "When does the election for losses first help?",
+        "Why do distributions come before losses?",
+        "Would the guarantee count for an LLC member?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00394.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning stock basis.** $10,000. Debt basis is zero: Alex has made no loans to Polar, and the guarantee does not count.\n2. **Add the increases.** Interest $5,000 and tax-exempt interest $1,000: $10,000 + $5,000 + $1,000 = $16,000.\n3. **Subtract the distribution.** $16,000 - $8,000 = $8,000. The distribution does not exceed basis, so it is tax-free.\n4. **Subtract the nondeductible expenses.** No election is in effect, so the $2,000 penalty comes before the loss: $8,000 - $2,000 = $6,000.\n5. **Apply the loss.** The $20,000 loss can use $6,000. Stock basis falls to zero.\n6. **Carry the rest forward.** $20,000 - $6,000 = $14,000 is suspended under the basis limit.\n\nAnswer: $6,000.\n\nOn the exam, write the four steps down as a column before reading the choices. Each wrong choice here comes from moving, dropping, or adding one line.",
+      "followups": [
+        "What is Alex's stock basis at year-end?",
+        "How would a $12,000 distribution change the answer?",
+        "Where does Form 7203 show the suspended loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00394.mcq-explain-choices": 1,
+    "MCQ-TCP-00394.mcq-concept": 1,
+    "MCQ-TCP-00394.mcq-steps": 1
+  }
+}

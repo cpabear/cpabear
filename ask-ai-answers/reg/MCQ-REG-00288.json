@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00288",
+  "hash": "3bf182432362",
+  "answers": [
+    {
+      "id": "MCQ-REG-00288.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,340. Organizational costs and start-up costs are separate categories, each with its own $5,000 deduction, its own $50,000 phase-out, and 180-month amortization from April, the month business began, which gives 9 months in 2026. Organizational: $5,000 + ($6,800 - $5,000) ÷ 180 × 9 = $5,000 + $90 = $5,090. Start-up: $5,000 + ($50,000 - $5,000) ÷ 180 × 9 = $5,000 + $2,250 = $7,250. The $20,000 of stock commissions is never deductible. Total: $5,090 + $7,250 = $12,340.\n\n**$2,840.** This combines the two categories into $56,800, which is $6,800 over $50,000, so a single $5,000 deduction disappears and the whole amount is amortized: $56,800 ÷ 180 × 9 = $2,840. Each category gets its own deduction and phase-out, and neither one alone is over $50,000.\n\n**$8,590.** This counts the $20,000 of stock commissions as start-up costs, making them $70,000. That wipes out the start-up deduction and leaves $70,000 ÷ 180 × 9 = $3,500, plus the $5,090 of organizational costs. Costs of selling stock are neither organizational nor start-up costs and are never deductible.\n\n**$10,000.** This takes the two $5,000 deductions but no amortization. The rest of each category, $1,800 and $45,000, is amortized over 180 months beginning in April, adding $90 + $2,250 = $2,340 for 9 months.\n\n**$12,340.** This is the answer, as computed above.",
+      "followups": [
+        "What if start-up costs had been $54,000?",
+        "What will Panda deduct for these costs in 2027?",
+        "What counts as an organizational cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00288.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests organizational and start-up costs, and the costs of forming a business that are neither.\n\nBefore it opens, a new business incurs two kinds of costs. Organizational costs create the legal entity: legal fees for the charter, state filing fees, accounting fees to set it up. Start-up costs get the business ready to operate: market research, training employees before opening, advertising the opening. Each category is treated separately, under the same three steps:\n\n1. Deduct up to $5,000 in the year business begins.\n2. Reduce the $5,000 dollar for dollar by the category's costs above $50,000.\n3. Amortize the rest over 180 months, beginning with the month business begins.\n\nCosts of issuing or selling stock, such as broker commissions, fit neither category and are never deductible.\n\n| Category | Cost | Immediate | Amortization, 9 months | 2026 deduction |\n|---|---:|---:|---:|---:|\n| Organizational | $6,800 | $5,000 | $1,800 ÷ 180 × 9 = $90 | $5,090 |\n| Start-up | $50,000 | $5,000 | $45,000 ÷ 180 × 9 = $2,250 | $7,250 |\n| Stock commissions | $20,000 | $0 | $0 | $0 |\n\nThe total is $12,340. Start-up costs of exactly $50,000 lose nothing, because the reduction applies only to costs above $50,000. See [Organizational and Start-Up Costs](/reg/property-transactions/determination-of-basis#organizational-and-start-up-costs).",
+      "followups": [
+        "What if Panda had begun business on October 1?",
+        "Can the two categories ever share one phase-out?",
+        "Are costs of selling partnership interests deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00288.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** Legal and state filing fees to incorporate, $6,800: organizational. Market research and training, $50,000: start-up. Broker commissions for selling stock, $20,000: neither, never deductible.\n2. **Count the months.** Business began April 1, so 2026 has April through December, 9 months.\n3. **Organizational costs.** $6,800 is not over $50,000, so the full $5,000 is deducted. Amortize $6,800 - $5,000 = $1,800: $1,800 ÷ 180 × 9 = $90. Total $5,090.\n4. **Start-up costs.** $50,000 is not over $50,000, so the full $5,000 is deducted. Amortize $50,000 - $5,000 = $45,000: $45,000 ÷ 180 × 9 = $2,250. Total $7,250.\n5. **Add.** $5,090 + $7,250 = $12,340.\n\nOn the exam, work each category on its own line, and strike stock issuance costs before you start.",
+      "followups": [
+        "What if organizational costs had been $4,000?",
+        "What if Panda had begun business in December?",
+        "How would $56,000 of start-up costs change the deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00288.mcq-explain-choices": 1,
+    "MCQ-REG-00288.mcq-concept": 1,
+    "MCQ-REG-00288.mcq-steps": 1
+  }
+}

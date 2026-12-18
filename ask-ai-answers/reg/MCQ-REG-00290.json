@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00290",
+  "hash": "09e1c542fcb5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00290.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000. Only the Polar Inc. stock and the painting are capital assets: $6,000 + $3,000 = $9,000.\n\n**$9,000.** This is the answer. Every asset is a capital asset unless §1221 excludes it. The stock is an investment and the painting that hung in Ray's home is personal-use property; neither is on the excluded list. The painting is also a collectible, so its long-term gain is taxed at up to 28%, but that changes its rate, not its status as a capital gain.\n\n**$13,000.** This adds the delivery truck's $4,000 gain: $9,000 + $4,000. Depreciable property used in a trade or business is excluded from capital assets. The truck is §1231 property, and a net §1231 gain for the year is taxed as a long-term capital gain, but the truck itself is still not a capital asset.\n\n**$24,000.** This adds the sofas' $15,000 gain because they sat in the store for more than a year: $9,000 + $15,000. Inventory held for sale to customers is never a capital asset, however long it is held. Ray's profit on the sofas is ordinary business income.\n\n**$28,000.** This counts all four gains, $6,000 + $3,000 + $4,000 + $15,000, treating every asset held more than a year as a capital asset. The holding period decides whether a capital gain is short-term or long-term. It does not decide whether the asset is a capital asset in the first place.",
+      "followups": [
+        "How is a net §1231 gain on the truck taxed?",
+        "Why is the painting's gain taxed at up to 28%?",
+        "Are a business's accounts receivable capital assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00290.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A capital asset is defined backward: every asset a taxpayer holds is a capital asset unless §1221 excludes it. So the way to classify an asset is to check it against the excluded list, not to look for a reason it qualifies.\n\nThe exclusions include inventory and property held for sale to customers, receivables from sales or services, depreciable property and real property used in a trade or business, supplies used in a business, and copyrights and similar works held by their creator. Ray's four assets sort out this way:\n\n| Asset | Capital asset? | Why |\n|---|---|---|\n| Polar Inc. stock | Yes | An investment, not excluded |\n| Painting in his home | Yes | Personal-use property, not excluded |\n| Delivery truck | No | Depreciable property used in the business (§1231) |\n| Sofas | No | Inventory held for sale to customers |\n\nTwo points keep this straight. First, the holding period is a separate question. It sorts capital gains into short-term and long-term after you know the asset is capital, so \"held more than one year\" does not make the truck or the sofas capital. Second, §1231 property is not a capital asset, even though a net §1231 gain is taxed like a long-term capital gain. The question asks about capital assets only, so the truck's gain stays out.\n\nThat leaves the stock and the painting: $6,000 + $3,000 = $9,000.",
+      "followups": [
+        "Is personal-use property always a capital asset?",
+        "Can a patent be a capital asset for its inventor?",
+        "What if Ray sold a painting he had painted himself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00290.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the definition.** Every asset is a capital asset unless §1221 excludes it, so test each asset against the excluded list.\n2. **Polar Inc. stock: capital.** It is an investment, which is not excluded. Count its $6,000.\n3. **Painting: capital.** It hung in Ray's home, so it is personal-use property, which is not excluded. Count its $3,000. Being a collectible affects its rate (up to 28%), not whether it is capital.\n4. **Delivery truck: not capital.** It is depreciable property used in the business, a §1231 asset. Leave out its $4,000.\n5. **Sofas: not capital.** They are inventory held for sale to customers. Leave out their $15,000.\n6. **Add the capital gains.** $6,000 + $3,000 = $9,000.\n\nOn the exam, set the holding period aside until you know which assets are capital. This question tells you every asset was held more than a year to tempt you into counting all four.",
+      "followups": [
+        "What if Ray had held the stock for only six months?",
+        "How are office supplies treated when a business sells them?",
+        "What rate applies to the $6,000 gain on the stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00290.mcq-explain-choices": 1,
+    "MCQ-REG-00290.mcq-concept": 1,
+    "MCQ-REG-00290.mcq-steps": 1
+  }
+}

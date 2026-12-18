@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00565",
+  "hash": "8d51d0e7c040",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00565.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,100. A corporation that distributes appreciated property recognizes gain as if it sold it: $200,000 - $120,000 = $80,000. The Kodiak stock is a capital asset held 6 years, so the gain is long-term capital gain, which the 2021 carryforward, in its last year, can offset. $80,000 - $70,000 = $10,000 is taxed: 21% × $10,000 = $2,100.\n\n**$2,100.** This is the answer. The distribution also puts to work a carryforward that would otherwise have expired after 2026.\n\n**$16,800.** This taxes the whole $80,000 gain, 21% × $80,000, and leaves out the carryforward. A gain recognized on a distribution of a capital asset is capital gain, so the carryforward offsets it.\n\n**$27,300.** This subtracts the carryforward from the stock's $200,000 FMV without first subtracting Grizzly's basis: 21% × ($200,000 - $70,000). The corporation's gain is FMV minus basis.\n\n**$42,000.** This taxes the stock's full $200,000 FMV: 21% × $200,000. Grizzly recognizes gain as if it had sold the stock, so its $120,000 basis comes off.\n\nSeparately, Alex has a $200,000 dividend out of Grizzly's ample E&P.",
+      "followups": [
+        "What basis does Alex take in the Kodiak stock?",
+        "What if the stock were worth less than its basis?",
+        "What if Grizzly sold the stock and distributed cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00565.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: a corporation recognizes gain when it distributes appreciated property, and its capital loss carryforward can absorb only capital gains.\n\nIn plain English, handing appreciated property to a shareholder is treated as a sale by the corporation, so the corporation is taxed on the appreciation. That sounds costly, but a corporation with a capital loss carryforward about to expire can use the recognized gain to absorb it. The distribution doubles as a way to harvest a gain.\n\nThe rules:\n\n- A corporation that distributes appreciated property recognizes gain as if it sold the property at FMV. The shareholder has a dividend equal to the FMV, to the extent of E&P.\n- The character follows the property: Kodiak stock held 6 years is a capital asset, so the gain is long-term capital gain.\n- A corporate capital loss carryforward offsets only capital gains and expires after 5 years.\n\n| Grizzly | Amount |\n|---|---:|\n| FMV of the Kodiak stock | $200,000 |\n| Basis | (120,000) |\n| Long-term capital gain recognized | $80,000 |\n| 2021 carryforward, in its last year | (70,000) |\n| Taxable gain | $10,000 |\n| Tax at 21% | $2,100 |\n\nGrizzly owes $2,100, and a carryforward that would have expired unused is used. See [Distributing Property](/tcp/entity-tax-planning/tax-planning-for-c-corporations#distributing-property).",
+      "followups": [
+        "Would distributing loss property have used the carryforward?",
+        "When does a corporate capital loss carryforward expire?",
+        "What if the carryforward were $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00565.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Grizzly's gain.** As if sold at FMV: $200,000 - $120,000 = $80,000.\n2. **Find its character.** Kodiak stock held 6 years is a capital asset: long-term capital gain.\n3. **Apply the carryforward.** The 2021 carryforward can be used through 2026, so it offsets $70,000 of the gain.\n4. **Find the taxable gain.** $80,000 - $70,000 = $10,000.\n5. **Apply the rate.** 21% × $10,000 = $2,100.\n6. **Keep the shareholder side separate.** Alex has a $200,000 dividend out of Grizzly's ample E&P, which does not change Grizzly's tax.\n\nAnswer: $2,100.\n\nIn a property distribution question, compute the corporation's gain from its basis first, then look for anything in the stem, such as an expiring carryforward, that can absorb it.",
+      "followups": [
+        "What is Alex's dividend from the distribution?",
+        "What if Grizzly had no carryforward?",
+        "What if Grizzly had held the stock only 6 months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00565.mcq-explain-choices": 1,
+    "MCQ-TCP-00565.mcq-concept": 1,
+    "MCQ-TCP-00565.mcq-steps": 1
+  }
+}

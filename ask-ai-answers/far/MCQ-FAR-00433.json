@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00433",
+  "hash": "fc19e7166f9b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00433.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $172,000. In a troubled debt restructuring by modification of terms, the debtor compares the total undiscounted future cash payments under the new terms with the carrying amount of the debt, including accrued interest. When the payments are less, the difference is a gain.\n\nCarrying amount: $800,000 + $80,000 = $880,000. Future payments: $600,000 of principal plus three years of interest at $600,000 × 6% = $36,000, so $600,000 + 3 × $36,000 = $708,000.\n\n**$92,000.** This compares the future payments with the principal alone: $800,000 - $708,000 = $92,000. The $80,000 of accrued interest is part of the carrying amount.\n\n**$172,000.** This is the answer: $880,000 - $708,000 = $172,000. Grizzly then carries the restructured note at $708,000.\n\n**$200,000.** This is only the cut in principal, $800,000 - $600,000. The test compares the whole carrying amount, including the forgiven interest, with all the payments still due, including the $108,000 of future interest.\n\n**$280,000.** This compares the carrying amount with the new $600,000 principal alone: $880,000 - $600,000. It leaves out the $108,000 of interest still to be paid, which is part of the future cash payments.\n\nThe 10% market rate is there to distract: the test uses undiscounted payments, so no present value is computed.\n\n```journal\nDec 31, Year 1\nDr. Notes payable[l] 800,000\nDr. Interest payable[l] 80,000\nCr. Restructured note payable[l] 708,000\nCr. Gain on restructuring[g] 172,000\n```",
+      "followups": [
+        "How does Grizzly record each later $36,000 payment?",
+        "What if future payments had exceeded $880,000?",
+        "Why are the payments not discounted at 10%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00433.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a troubled debt restructuring by modification of terms, from the debtor's side. The bank keeps the loan but changes its terms: less principal, forgiven interest, a lower rate. The question is whether Grizzly now owes, in total cash, less than the debt on its books.\n\nThe rule compares two amounts:\n\n- The **carrying amount** of the debt, including accrued interest: $800,000 + $80,000 = $880,000.\n- The **total undiscounted future cash payments** under the new terms: $600,000 + 3 × ($600,000 × 6%) = $600,000 + $108,000 = $708,000.\n\n| If future payments are | The debtor |\n|---|---|\n| More than the carrying amount | Recognizes no gain, keeps the carrying amount, and applies a new effective rate prospectively |\n| Less than the carrying amount | Recognizes a gain for the difference and carries the debt at the total future payments |\n\nGrizzly's $708,000 of payments is less than $880,000, so it recognizes a $172,000 gain and carries the restructured note at $708,000. Because the note now equals every dollar Grizzly will pay, each later payment, interest included, simply reduces the liability, and Grizzly recognizes no interest expense for the rest of the term.\n\nThe test uses undiscounted amounts, so the 10% market rate plays no part. That is why the answer is $172,000. See [Modification of Terms](/far/liabilities/long-term-liabilities-and-bonds#modification-of-terms).",
+      "followups": [
+        "What if the new rate were 12% instead of 6%?",
+        "How do creditors account for this restructuring now?",
+        "What if the bank also took land for part of it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00433.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm it is a troubled debt restructuring.** Grizzly is in financial difficulty, and the bank cuts the principal and the rate, a concession.\n2. **Find the carrying amount of the debt.** $800,000 + $80,000 = $880,000. Accrued interest counts, even though the bank forgives it.\n3. **Find the new annual interest.** $600,000 × 6% = $36,000.\n4. **Total the undiscounted future payments.** $600,000 + 3 × $36,000 = $600,000 + $108,000 = $708,000.\n5. **Compare.** $708,000 is less than $880,000, so there is a gain: $880,000 - $708,000 = $172,000.\n6. **Set the new carrying amount.** The restructured note is carried at $708,000, and later payments reduce it with no interest expense.\n\nGrizzly reports a $172,000 gain on restructuring.\n\nOn the exam, do not discount anything in a troubled debt modification. A market rate in the stem is there to tempt you into a present value.",
+      "followups": [
+        "What entry records the first $36,000 payment?",
+        "What if total future payments were $900,000?",
+        "How does this differ from a non-troubled modification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00433.mcq-explain-choices": 1,
+    "MCQ-FAR-00433.mcq-concept": 1,
+    "MCQ-FAR-00433.mcq-steps": 1
+  }
+}

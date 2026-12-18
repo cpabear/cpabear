@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01089",
+  "hash": "2deab8d6f60f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01089.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $824,000. Additional paid-in capital grows when shares are issued above par; under the cost method, buying treasury stock does not touch it.\n\n**$719,000.** This subtracts the $105,000 cost of the treasury shares (3,000 × $35) from additional paid-in capital. Under the cost method, the cost is debited to a treasury stock account and shown as a separate deduction from equity, the way Bear shows its $225,000 of treasury stock.\n\n**$725,000.** This charges $99,000, the treasury shares' cost above par (3,000 × $33), to additional paid-in capital, the way a retirement of shares could be recorded. Kodiak still holds the shares in the treasury, so their whole cost stays in the treasury stock account.\n\n**$824,000.** This is the answer. The new shares brought in $240,000 (8,000 × $30), of which $16,000 (8,000 × $2) is par value in common stock and $224,000 is additional paid-in capital. $600,000 + $224,000 = $824,000.\n\n**$840,000.** This credits all $240,000 of proceeds to additional paid-in capital. Par value goes to the common stock account, so only the excess over par goes to additional paid-in capital.\n\nNet income of $250,000 and dividends of $90,000 change retained earnings only. In the statement of changes in stockholders' equity, the events land in these columns:\n\n| Event | Common stock | APIC | Retained earnings | Treasury stock |\n|---|---:|---:|---:|---:|\n| Stock issue | +$16,000 | +$224,000 | | |\n| Treasury purchase | | | | -$105,000 |\n| Net income | | | +$250,000 | |\n| Dividends | | | -$90,000 | |",
+      "followups": [
+        "What would common stock be at December 31, Year 2?",
+        "How much did Kodiak's total equity change in Year 2?",
+        "Why does the treasury purchase leave retained earnings unchanged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01089.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the statement of changes in stockholders' equity sorts each event into the components of equity. Equity is not one number but several accounts, and each kind of transaction lands in a specific one. Reading across a row of the statement shows what one event did to each column.\n\nThe rules:\n\n- **Issuing stock** splits the proceeds: par value to common stock, the excess to additional paid-in capital.\n- **Buying treasury stock** under the cost method is recorded at cost in a separate treasury stock account, a deduction from equity. Common stock and additional paid-in capital do not change.\n- **Net income and dividends** go to retained earnings.\n\nApplied to Kodiak:\n\n- Stock issue: 8,000 × $30 = $240,000. Common stock gets 8,000 × $2 = $16,000, and additional paid-in capital gets $224,000.\n- Treasury purchase: $105,000 in the treasury stock column only.\n- Net income and dividends: retained earnings only.\n\nAdditional paid-in capital ends at $600,000 + $224,000 = $824,000.\n\nBear's statement shows the same split: its 10,000 shares issued at $40 added $10,000 to common stock and $390,000 to additional paid-in capital, and its treasury purchase appears only in the treasury stock column. See [Statements of Changes in Stockholders' Equity](/far/financial-statement-presentation/sample-financial-statements#statements-of-changes-in-stockholders-equity).",
+      "followups": [
+        "What would Kodiak's common stock balance be at year-end?",
+        "Why do treasury shares receive no dividends?",
+        "How does OCI appear in the statement of changes in equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01089.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the proceeds of the stock issue.** 8,000 shares × $30 = $240,000.\n2. **Split off par.** 8,000 × $2 = $16,000 goes to common stock.\n3. **Find the excess over par.** $240,000 - $16,000 = $224,000 goes to additional paid-in capital.\n4. **Check the treasury purchase.** Under the cost method, the $105,000 (3,000 × $35) goes to treasury stock. Additional paid-in capital does not change.\n5. **Set aside net income and dividends.** They change retained earnings only.\n6. **Roll forward.** $600,000 + $224,000 = $824,000.\n\nAdditional paid-in capital is $824,000. On the exam, sort each event into its equity column before you add, the way the statement of changes in equity does.",
+      "followups": [
+        "How much did Kodiak's retained earnings change in Year 2?",
+        "How would the treasury shares appear on the balance sheet?",
+        "How much did total equity change in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01089.mcq-explain-choices": 1,
+    "MCQ-FAR-01089.mcq-concept": 1,
+    "MCQ-FAR-01089.mcq-steps": 1
+  }
+}

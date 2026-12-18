@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01222",
+  "hash": "19ddaf05bd33",
+  "answers": [
+    {
+      "id": "MCQ-REG-01222.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $740,000. Goodwill bought in an asset purchase is amortized for tax over 15 years from the month acquired, whatever the books do, so any book amortization or impairment is added back and the tax amortization is subtracted.\n\n**$620,000.** This subtracts the $80,000 of tax amortization but leaves the $120,000 of book amortization in book income: $700,000 - $80,000. The book amortization is not deductible as such; the return has its own deduction. The book amount must be added back before the tax amount is subtracted.\n\n**$660,000.** This nets the two amounts but in the wrong direction: $700,000 - $40,000. The books deduct $120,000 and the return only $80,000, so taxable income is higher than book income, not lower.\n\n**$700,000.** This makes no adjustment, as if the return could follow the books' 10-year schedule. Amortizing over 10 years is an accounting election only. For tax, goodwill is a Section 197 intangible, amortized over 180 months.\n\n**$740,000.** This is the answer: $700,000 + $120,000 - $80,000. Polar acquired the goodwill in January, so 2026 gets a full 12 months of tax amortization, $1,200,000 ÷ 15 = $80,000.\n\n| | Books | Tax return |\n|---|---:|---:|\n| Recovery period | 10 years | 15 years |\n| 2026 amortization | $120,000 | $80,000 |\n| M-1 adjustment | Add $120,000 | Subtract $80,000 |\n\nThe net $40,000 addition is temporary. Once the books finish amortizing after 10 years, the return keeps deducting $80,000 a year for 5 more, and the difference reverses.",
+      "followups": [
+        "What if Polar were a public company that does not amortize?",
+        "How would a goodwill impairment on the books be handled?",
+        "What if the goodwill were acquired in July instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01222.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how goodwill creates a temporary difference. The idea: the books and the return recover the same cost of goodwill, but on different schedules.\n\nFor tax, goodwill acquired in a purchase of a business's assets is a Section 197 intangible, amortized straight-line over 15 years (180 months) beginning with the month it is acquired. On the books, a public company does not amortize goodwill; it tests it for impairment. A private company may elect to amortize goodwill on its books over ten years or less. Each year, the corporation adds back any book amortization or impairment loss and subtracts its tax amortization on Schedule M-1.\n\nPolar is private and has made the election, so its books amortize the $1,200,000 of goodwill over 10 years, $120,000 for 2026. Its tax amortization starts in January, the month of purchase, so 2026 gets a full year: $1,200,000 ÷ 15 = $80,000. Polar adds back $120,000 and subtracts $80,000, a net addition of $40,000, and taxable income is $700,000 + $40,000 = $740,000. Over time the difference reverses: the books finish in 10 years, and the return keeps deducting for 5 more.\n\nThe chapter's section on [Goodwill](/reg/taxation-of-entities/book-tax-differences#goodwill) contrasts public and private companies and shows the impairment case.",
+      "followups": [
+        "How would a public company's Schedule M-1 differ here?",
+        "What deferred tax does Polar record for this difference?",
+        "How is goodwill amortized in the year of acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01222.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the book amortization.** Given: $120,000, already deducted in the $700,000.\n2. **Compute the tax amortization.** $1,200,000 ÷ 15 years = $80,000. The purchase was in January, so 2026 gets all 12 months.\n3. **Add back the book amortization.** $700,000 + $120,000 = $820,000.\n4. **Subtract the tax amortization.** $820,000 - $80,000 = $740,000.\n\nTaxable income is $740,000. On the exam, add back the book amount and subtract the tax amount as two separate steps, so the direction takes care of itself.",
+      "followups": [
+        "What would 2026 tax amortization be for an October purchase?",
+        "What if the books also recorded an impairment loss?",
+        "When does this goodwill difference start to reverse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01222.mcq-explain-choices": 1,
+    "MCQ-REG-01222.mcq-concept": 1,
+    "MCQ-REG-01222.mcq-steps": 1
+  }
+}

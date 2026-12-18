@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00862",
+  "hash": "19f97a4e162a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00862.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that changes are not tested in an environment separate from development. A controlled process keeps development, staging, and production apart, and Grizzly has merged the first two.\n\n**Promoted by a release manager.** This is sound practice. Changes should move into production through a controlled promotion step performed by someone other than the developer, and Grizzly's developers have no production access at all.\n\n**Owner approves after testing.** The normal order is build, test, approve, deploy. The application owner approving a change that has already passed its tests is the right sequence.\n\n**QA rather than developers tests.** Integration and system testing are the QA team's job. Testers who did not write the code are a strength, not a weakness.\n\n**Not tested in a separate environment.** This is the weakness. Staging is where changes are tested in conditions that mirror production as closely as possible, and only testers and QA staff use it. Grizzly's QA team tests on the developers' server while the code is still being edited, and two problems follow. The code copied to production may differ from the code that passed the tests, and a development server gives no assurance that the change will behave the same way in production.\n\nThe fix is a real staging environment: when the code is complete, a fixed version moves from development to staging, QA tests that version, and the release manager promotes that same tested version to production.",
+      "followups": [
+        "Should production data be copied into the staging environment?",
+        "What if developers had direct access to production?",
+        "Why must staging mirror production as closely as possible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00862.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why changes move through separate environments.\n\nThe idea: each environment has one job, and keeping them apart keeps those jobs from interfering with each other.\n\n| Environment | Purpose | Who has access |\n|---|---|---|\n| Development | Where developers write and change code | Developers |\n| Staging (test or QA) | Where changes are tested in conditions that mirror production | Testers and QA staff |\n| Production | The live system the business uses | End users and authorized operations staff, not developers |\n\nThe rule: a change moves from development to staging when the code is complete, and from staging to production once it is tested and approved, through a controlled promotion step performed by someone other than the developer. Keeping the environments separate is a control in its own right.\n\nApplied to Grizzly: the release manager promotes changes and developers cannot touch production, so the last step is sound. But development and testing share one server, and developers keep editing while QA tests. A test result there is a snapshot of code that may already have changed, so a passing test does not prove that the version later copied to production works. Nor does a development server mirror production. Grizzly needs a separate staging environment where a fixed version of the code is tested and from which that same version is promoted.\n\nSee [Environments](/isc/information-systems/change-management#environments).",
+      "followups": [
+        "Who should promote a change into production?",
+        "What fixes a developer's direct access to production?",
+        "How should test data be protected in staging?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00862.mcq-explain-choices": 1,
+    "MCQ-ISC-00862.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01595",
+  "hash": "0c1d582a13ea",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01595.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $90,000 gain. A bifurcated embedded derivative is remeasured at fair value at each reporting date, with changes in earnings, and because Bear's feature is a liability, a fall in its fair value is a gain.\n\n**$0.** This leaves the embedded derivative at its $300,000 initial fair value, as if the split at issuance fixed its amount. After bifurcation, the derivative is accounted for like any derivative not designated as a hedge: at fair value, remeasured at each reporting date.\n\n**$35,000 gain.** This nets the host's $55,000 of discount amortization against the derivative's $90,000 gain. The two parts follow their own rules. The amortization is part of interest expense on the host ($240,000 + $55,000 = $295,000), reported separately from the derivative's change in value.\n\n**$90,000 gain.** This is right. The liability fell from $300,000 to $210,000. Bear has in effect written a call option on silver: it pays holders more if silver rises. When silver falls, Bear expects to pay less, so its liability shrinks, and it records a gain.\n\n**$90,000 loss.** The amount is right, but the sign is wrong. A decrease in a liability is a gain. A loss would follow if the feature's fair value had risen, as in the chapter's Kodiak example, where the gold feature rose from $200,000 to $260,000.\n\n```journal\nDec 31, Year 1\nDr. Embedded Derivative Liability[l] 90,000\nCr. Gain on Embedded Derivative[g] 90,000\n```",
+      "followups": [
+        "What is the host note's carrying amount at year-end?",
+        "How was the $5,700,000 host amount determined?",
+        "When would an embedded feature be an asset instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01595.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a bifurcated embedded derivative is measured after issuance. Once a feature is split off, the hybrid becomes two things for accounting: a derivative and a host contract, each following its own rules.\n\nAt issuance, the embedded derivative is measured first, at fair value, and the host takes the rest of the proceeds. Bear's silver feature was worth $300,000, so the host note was recorded at $6,000,000 - $300,000 = $5,700,000, a $300,000 discount.\n\nAfter that:\n\n- **The embedded derivative** is remeasured at fair value at each reporting date, with changes in earnings, like any derivative not designated as a hedge.\n- **The host** is accounted for as if it stood alone. A debt host is carried at amortized cost, and the discount is amortized to interest expense.\n\nBear's feature pays holders more if silver rises, so it is a liability, much like a written call option. Silver fell, the feature's fair value dropped from $300,000 to $210,000, and Bear records a $90,000 gain. Separately, the host's interest expense for Year 1 is $240,000 + $55,000 = $295,000, and its carrying amount rises to $5,755,000. The two amounts appear in earnings as separate items; the amortization does not reduce the derivative's gain.\n\nSee [Measuring a Bifurcated Embedded Derivative](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#measuring-a-bifurcated-embedded-derivative) for the Kodiak example, where the feature's value rose instead.",
+      "followups": [
+        "How is a non-option embedded feature measured at inception?",
+        "What entry records the note at issuance?",
+        "Why is the silver feature a liability rather than an asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01595.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the derivative.** The feature pays holders more if silver rises, so it is a liability for Bear.\n2. **Find the change in fair value.** $210,000 - $300,000 = -$90,000. The liability decreased.\n3. **Set the sign.** A decrease in a liability is a gain: $90,000.\n4. **Send it to earnings.** The feature is not designated as a hedge, so the whole change is in Year 1 earnings.\n5. **Keep the host separate.** The $240,000 paid and the $55,000 of discount amortization make up the host's $295,000 interest expense. They do not affect the derivative's gain.\n\nThe answer is a $90,000 gain. On the exam, decide first whether the derivative is an asset or a liability; the direction of the gain or loss follows from that.",
+      "followups": [
+        "What is the host's carrying amount at December 31, Year 1?",
+        "What if silver prices had risen instead?",
+        "What total amount does the note add to Year 1 earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01595.mcq-explain-choices": 1,
+    "MCQ-BAR-01595.mcq-concept": 1,
+    "MCQ-BAR-01595.mcq-steps": 1
+  }
+}

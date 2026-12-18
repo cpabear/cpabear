@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00504",
+  "hash": "82598f188ccb",
+  "answers": [
+    {
+      "id": "MCQ-REG-00504.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Of the items on Rene's K-1, only the ordinary business income is qualified business income. Guaranteed payments, investment items, and distributions all stay out.\n\n**$80,000.** This is the answer. QBI is the net income from a qualified trade or business, and for a partner that is the partner's share of the partnership's ordinary business income. Grizzly is a manufacturing business, not a specified service trade or business, so the $80,000 counts as QBI however high Rene's taxable income is, although the W-2 wage and property limit can still cap the deduction at higher incomes.\n\n**$82,000.** This adds the $2,000 of interest income: $80,000 + $2,000. Interest that is not properly allocable to the business is investment income, not QBI. It keeps its character on Rene's return and goes on Schedule B.\n\n**$110,000.** This adds the $30,000 of guaranteed payments: $80,000 + $30,000. Guaranteed payments for services are excluded from QBI by statute, much as an S corporation shareholder's reasonable compensation is. They are pay for Rene's work, not the business's profit. They are still ordinary income to Rene, and self-employment income, but not QBI.\n\n**$120,000.** This adds the $40,000 of cash distributions: $80,000 + $40,000. A distribution is a withdrawal that reduces Rene's basis; it is not income at all, let alone QBI.\n\nThe $5,000 net long-term capital gain is left out too. It is an investment item, reported on Schedule D, and no choice includes it. The question also tells you to ignore Rene's own deductions attributable to the business; on a full return, the deduction for half of Rene's self-employment tax would reduce QBI below $80,000.",
+      "followups": [
+        "How would half of Rene's SE tax reduce QBI?",
+        "What if Grizzly were a specified service trade or business?",
+        "How does a guaranteed payment affect Grizzly's ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00504.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as qualified business income when the business is a partnership.\n\nThe QBI deduction is meant for the profit of a business, not for pay for the owner's services, not for investment income that happens to pass through, and not for cash the owner takes out. It is figured on the owner's return, not the partnership's, and the K-1 supplies the figures the owner needs.\n\nSort Rene's K-1 line by line:\n\n| K-1 item | Amount | QBI? | Why |\n|---|---:|---|---|\n| Ordinary business income | $80,000 | Yes | The partner's share of the business's net income |\n| Guaranteed payments for services | 30,000 | No | Excluded by statute, like an S corporation shareholder's reasonable compensation |\n| Interest income | 2,000 | No | Investment income not allocable to the business |\n| Net long-term capital gain | 5,000 | No | An investment item |\n| Cash distributions | 40,000 | No | Not income at all |\n\nThat leaves $80,000. Because Grizzly is not a specified service trade or business, that amount stays QBI at any level of taxable income. On a full return, deductions taken on Rene's own return that come from the business, such as half of the self-employment tax, would also reduce QBI, but the question sets them aside.\n\nSo Rene uses $80,000 of QBI from Grizzly. See [Where K-1 Items Go on Form 1040](/reg/taxation-of-individuals/pass-through-entity-reporting#where-k-1-items-go-on-form-1040).",
+      "followups": [
+        "Where does Rene report each of these K-1 items?",
+        "Do distributions reduce Rene's basis in Grizzly?",
+        "Which owner-level deductions reduce QBI besides half of SE tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00504.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the business is a specified service trade or business.** Grizzly manufactures, so it is not one, and its QBI counts at any level of Rene's taxable income.\n2. **Start with ordinary business income.** Rene's share is $80,000. This is QBI.\n3. **Remove the guaranteed payments.** The $30,000 paid for Rene's services is excluded from QBI by statute.\n4. **Remove the investment items.** The $2,000 of interest and the $5,000 net long-term capital gain are investment income, not QBI.\n5. **Remove the distributions.** The $40,000 of cash is a withdrawal that reduces basis, not income.\n6. **Set aside owner-level deductions, as the question instructs.** On a full return, half of Rene's self-employment tax would reduce QBI.\n7. **Answer.** QBI = $80,000.\n\nOn the exam, think of QBI as the business's operating profit and nothing else. Anything on the K-1 that is pay to the owner, investment income, or a withdrawal is out, however it is labeled.",
+      "followups": [
+        "What if the interest were properly allocable to the business?",
+        "How is Rene's QBI deduction computed from the $80,000?",
+        "Does tax-exempt interest on a K-1 count as QBI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00504.mcq-explain-choices": 2,
+    "MCQ-REG-00504.mcq-concept": 2,
+    "MCQ-REG-00504.mcq-steps": 2
+  }
+}

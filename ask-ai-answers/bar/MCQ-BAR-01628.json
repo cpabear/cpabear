@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01628",
+  "hash": "a35c98135b9a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01628.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Item 404, related-person transactions. Regulation S-K assigns each disclosure around the financial statements to an item, and transactions with directors, officers, and major shareholders belong to Item 404.\n\n**Item 303, management's discussion and analysis.** MD&A explains the company's financial condition, liquidity, and results of operations through the eyes of management. It is not where a company reports its dealings with its own directors; those have an item of their own.\n\n**Item 402, executive compensation.** Item 402 covers the pay of the named executive officers and directors. The $3,000,000 went to the director's construction company for building a distribution center. That is a business transaction with a company the director owns, not pay for serving on the board.\n\n**Item 404, related-person transactions.** This is the answer. Item 404 requires disclosure of transactions with directors, officers, and major shareholders. A contract with a company that one of Grizzly's directors owns is such a transaction, so Grizzly discloses it.\n\n**Item 407, corporate governance.** Item 407 covers director independence, board committees, and the audit committee financial expert. A large contract with a director's company may well bear on whether the board considers that director independent, but the transaction itself is reported under Item 404.\n\nThe director's six years on the board and the fact that the contract was negotiated directly do not change which item applies.",
+      "followups": [
+        "What does Item 407 require about the audit committee?",
+        "Which Regulation S-K item covers risk factors?",
+        "Where in Regulation S-K is cybersecurity disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01628.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the scope of Regulation S-K. Regulation S-X governs the numbers, the financial statements and their notes, and Regulation S-K governs the words around them: the nonfinancial-statement parts of an SEC filing that give the numbers context. Each topic has its own item.\n\nThe items most worth knowing are Item 101 (description of business), 103 (legal proceedings), 105 (risk factors), 106 (cybersecurity), 201 (market for common equity), 303 (MD&A), 305 (market risk), 402 (executive compensation), 404 (related-person transactions), and 407 (corporate governance).\n\nRelated-person transactions matter to investors because a director, officer, or major shareholder on both sides of a deal could steer company money toward himself or herself. Item 404 brings those transactions into the open.\n\nGrizzly paid $3,000,000 to a construction company owned by one of its directors. The director is a related person with an interest in the transaction, so Item 404 governs the disclosure. Item 402 would apply to the director's pay for board service, and Item 407 to whether the director is independent and which committees the director sits on, but neither replaces the Item 404 disclosure of the contract.\n\nThe chapter's table of items is in [Regulation S-K: Everything Around the Financial Statements](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#regulation-s-k-everything-around-the-financial-statements).",
+      "followups": [
+        "How is a material cybersecurity incident reported?",
+        "Which Regulation S-K item covers market risk?",
+        "Is the five-year selected financial data table still required?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01628.mcq-explain-choices": 1,
+    "MCQ-BAR-01628.mcq-concept": 1
+  }
+}

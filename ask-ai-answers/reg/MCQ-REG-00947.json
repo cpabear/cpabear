@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00947",
+  "hash": "af71f5662564",
+  "answers": [
+    {
+      "id": "MCQ-REG-00947.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Grizzly may rescind the ratification, because it did not know a material fact.\" Ratification binds a principal only when it knew all the material facts, and a principal that ratified without them may rescind.\n\n**Bound to the whole contract, ratified in writing.** A writing does not cure a lack of knowledge. Ratification, express or implied, written or oral, requires that the principal know all the material facts. Grizzly's managing partner knew the price and the delivery date but not the three-year commitment.\n\n**May rescind, did not know a material fact.** This is the answer. A promise to buy all of Grizzly's office furniture from Kodiak for three years is plainly material: it could cost far more than the $24,000 of chairs. The office manager hid it, so Grizzly ratified without the facts it needed and may rescind.\n\n**Bound to the chairs, not the three-year term.** This is partial ratification, which is not allowed. A principal ratifies the entire transaction or none of it. Grizzly can undo its ratification, but it cannot keep the chair purchase and drop the term it dislikes.\n\n**May rescind, office manager lacked authority.** The lack of authority is what made ratification necessary in the first place, and ratification cures it. Had Grizzly known all the material facts, its ratification would have bound it despite the office manager's lack of authority.\n\n| Requirement for ratification | Met here? |\n|---|---|\n| Agent purported to act for Grizzly | Yes, he signed in Grizzly's name |\n| Grizzly knew all the material facts | No, the three-year term was hidden |\n| Grizzly ratified the entire transaction | Yes, as far as it knew |\n| Grizzly had capacity | Yes |",
+      "followups": [
+        "What if Grizzly keeps using the chairs after learning the term?",
+        "Can Kodiak withdraw before Grizzly ratifies?",
+        "Is the office manager liable to Grizzly for exceeding authority?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00947.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the requirements for ratification. In plain English, ratification lets a principal adopt a deal its agent had no authority to make, but only if the principal adopts it knowing what it is getting. Approval given in the dark is not a real choice.\n\nThe rule: a principal can ratify an unauthorized act, which binds it as if the act had been authorized from the start. Ratification requires that (1) the agent purported to act for the principal, (2) the principal knew all the material facts, (3) the principal ratified the entire transaction, and (4) the principal had capacity both when the act was done and when it ratified. Ratification may be express or implied from conduct. A principal that ratified without knowing the material facts may rescind the ratification.\n\nApplied here: the office manager signed in Grizzly's name without authority, so the contract did not bind Grizzly at first. The managing partner ratified in writing, but he knew only the price and the delivery date. The three-year commitment to buy all of Grizzly's office furniture from Kodiak was a material term, and the manager hid it. Grizzly therefore may rescind its ratification. What it may not do is keep only the chairs, because partial ratification is not allowed.\n\nThe chapter lists the requirements in [Ratification](/reg/business-law/agency#ratification).",
+      "followups": [
+        "Can ratification be implied from accepting the benefits?",
+        "When does a third party's withdrawal block ratification?",
+        "Does ratification release the agent from liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00947.mcq-explain-choices": 1,
+    "MCQ-REG-00947.mcq-concept": 1
+  }
+}

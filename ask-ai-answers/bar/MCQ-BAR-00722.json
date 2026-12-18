@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00722",
+  "hash": "4046c5022460",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00722.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. When a cash flow hedge ends, the amount in AOCI generally stays there until the hedged transaction affects earnings. Only a forecasted transaction that is probable not to occur releases it immediately.\n\n**$30,000.** This is the answer. The customer canceled the equipment order, and it is probable the sale will not occur, so its $30,000 gain is reclassified into earnings at once.\n\n**$42,000.** This also reclassifies the natural gas gain: $30,000 + $12,000. A delay alone does not release AOCI. The purchase is now expected one month after the documented period, within the two months that follow it, so the $12,000 stays in AOCI until the gas purchase affects earnings.\n\n**$48,000.** This also reclassifies the copper gain: $30,000 + $18,000. Removing the designation stops hedge accounting prospectively, but the purchase is still probable, so the $18,000 waits in AOCI for the purchase to affect earnings.\n\n**$60,000.** This reclassifies all three: $12,000 + $18,000 + $30,000. Ending hedge accounting leaves the AOCI amount in place; only a transaction that is probable not to occur releases it immediately.\n\nThe $12,000 and $18,000 reach earnings later, for example when the products made with the gas and copper are sold.",
+      "followups": [
+        "What if the gas purchase slipped three months instead?",
+        "When will the copper gain reach earnings?",
+        "Does a terminated derivative release AOCI too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00722.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to amounts in AOCI when a cash flow hedge ends or its hedged transaction changes.\n\nHedge accounting stops prospectively when the derivative expires or is sold or terminated, when the hedge is no longer highly effective, or when the entity removes the designation. For a cash flow hedge, stopping does not undo the past. The gain or loss already in AOCI was deferred to match a transaction that is still coming, so it **stays in AOCI** and is reclassified when that transaction affects earnings.\n\nThe exception: if it becomes **probable that the forecasted transaction will not occur** by the end of the originally specified period or within two months after, there is nothing left to match, so the AOCI amount is reclassified into earnings **immediately**.\n\n| Hedge | What happened | Probable not to occur? | Year 2 reclassification |\n|---|---|---|--:|\n| Natural gas | Delayed one month past the documented period | No: still expected within the two months after | $0 |\n| Copper | Designation removed | No: still probable | 0 |\n| Equipment sale | Order canceled | Yes | 30,000 |\n| Total | | | $30,000 |\n\nTwo of the hedges set traps: a delay sounds like a failure, and a removed designation sounds like the end of the story. Neither releases AOCI while the transaction is still expected. See [Discontinuing Hedge Accounting](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#discontinuing-hedge-accounting).",
+      "followups": [
+        "How does discontinuing a fair value hedge differ?",
+        "What happens to the derivative after the designation is removed?",
+        "Why does a delay alone not release AOCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00722.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask one question of each hedge.** Is it probable that the forecasted transaction will not occur, by the end of the documented period or within two months after?\n2. **Natural gas.** Delayed one month past the documented period, but still expected within the two months after. Not probable not to occur, so the $12,000 stays in AOCI.\n3. **Copper.** Panda removed the designation, but the purchase is still probable. The $18,000 stays in AOCI.\n4. **Equipment sale.** The order was canceled, and the sale is probable not to occur. The $30,000 is reclassified into earnings now.\n5. **Add the reclassifications.** $0 + $0 + $30,000 = $30,000.\n\nThe answer is $30,000.\n\nOn the exam, ignore why hedge accounting stopped. The only fact that releases AOCI early is that the hedged transaction is probable not to occur.",
+      "followups": [
+        "What if the canceled sale were only less likely?",
+        "How is the copper gain reclassified once the copper is bought?",
+        "What entry reclassifies the $30,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00722.mcq-explain-choices": 1,
+    "MCQ-BAR-00722.mcq-concept": 1,
+    "MCQ-BAR-00722.mcq-steps": 1
+  }
+}

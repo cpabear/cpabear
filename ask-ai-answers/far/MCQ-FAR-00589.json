@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00589",
+  "hash": "c4946b3ed972",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00589.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Income taxes paid, net of refunds, split among federal, state, and foreign.\" Under the current income tax disclosure rules from ASU 2023-09, every entity discloses this, public or not.\n\n**A tabular reconciliation of the statutory tax rate to its effective tax rate.** Only public business entities present the tabular rate reconciliation, in percentages and dollar amounts, using the eight specified categories. An entity that is not a public business entity, like Panda, instead describes the nature and effect of its significant reconciling items in words.\n\n**An estimate of how its unrecognized tax benefits may change within 12 months.** ASU 2023-09 removed this disclosure for all entities, so no one presents it now.\n\n**The cumulative temporary differences on subsidiaries with no deferred tax liability.** ASU 2023-09 also removed the cumulative amount of temporary differences for which no deferred tax liability was recognized on investments in subsidiaries and corporate joint ventures. It is gone for all entities.\n\n**Income taxes paid, net of refunds, split among federal, state, and foreign.** This is the answer. It is one of the disclosures every entity makes, along with pretax income from continuing operations split between domestic and foreign, and income tax expense from continuing operations split among federal, state, and foreign. Taxes paid are further split by any individual jurisdiction that accounts for at least 5% of total income taxes paid.",
+      "followups": [
+        "What categories does the public company rate reconciliation use?",
+        "When did these disclosure rules take effect?",
+        "Which reconciling items must a public company show separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00589.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two tiers of income tax disclosures under ASU 2023-09.\n\nASU 2023-09 rewrote the income tax footnote to show investors where a company pays tax and why its effective rate differs from the statutory rate. It took effect for public business entities for annual periods beginning after December 15, 2024, and for all other entities a year later, so these are the disclosures the exam tests.\n\n| Disclosure | Public business entities | All other entities |\n|---|---|---|\n| Income taxes paid, net of refunds, by federal, state, and foreign (and any jurisdiction of 5% or more) | Yes | Yes |\n| Pretax income from continuing operations, domestic and foreign | Yes | Yes |\n| Income tax expense from continuing operations, by federal, state, and foreign | Yes | Yes |\n| Tabular rate reconciliation in percentages and amounts | Yes | No: describe significant reconciling items in words |\n| 12-month estimate of changes in unrecognized tax benefits | No (removed) | No (removed) |\n| Cumulative temporary differences on subsidiaries with no recognized liability | No (removed) | No (removed) |\n\nPanda is not a public business entity, so it makes the three disclosures every entity makes and describes its reconciling items in words. Of the choices, only income taxes paid, split among federal, state, and foreign, is on its list. See [Income Tax Disclosures (ASU 2023-09)](/far/special-topics-and-transactions/accounting-for-income-taxes#income-tax-disclosures-asu-2023-09).",
+      "followups": [
+        "How large must a reconciling item be to show separately?",
+        "What does a public company's rate reconciliation look like?",
+        "Must Panda name any single jurisdiction for taxes paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00589.mcq-explain-choices": 1,
+    "MCQ-FAR-00589.mcq-concept": 1,
+    "MCQ-FAR-00589.mcq-remember": 1
+  }
+}

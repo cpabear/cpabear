@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00095",
+  "hash": "1fdcf3bdd940",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00095.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,900. The tax for the safe harbors includes self-employment tax and the NIIT, so Reese's 2026 tax is $36,000 + $14,000 + $1,000 = $51,000. The required payment is the lesser of 90% of that, $45,900, or 110% of the 2025 tax, $47,300.\n\n**$32,400.** This takes 90% of the regular income tax alone: 90% × $36,000. The tax for the safe harbors also includes self-employment tax and the NIIT.\n\n**$43,000.** This uses 100% of the 2025 tax. Reese's 2025 AGI of $210,000 exceeded $150,000, so the prior-year test is 110% × $43,000 = $47,300.\n\n**$45,000.** This leaves out the NIIT: 90% × ($36,000 + $14,000) = $45,000. The $1,000 of net investment income tax is part of the tax the 90% test measures.\n\n**$45,900.** This is the answer: 90% × $51,000 = $45,900, lower than $47,300. With no withholding, Reese pays it in four estimates of $45,900 ÷ 4 = $11,475.",
+      "followups": [
+        "Would the Additional Medicare Tax count in the test too?",
+        "What if Reese's 2025 AGI were $140,000?",
+        "Can Reese cure a short installment with a later estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00095.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what \"tax\" means for the estimated tax safe harbors.\n\nThe idea: a sole proprietor owes more than income tax on Form 1040. Self-employment tax, the Additional Medicare Tax, and the NIIT are all part of the year's total tax, and the estimated tax rules count them all. Leaving any of them out understates every installment.\n\nThe rule: the required annual payment is the lesser of 90% of this year's tax or 100% of last year's tax, 110% if last year's AGI exceeded $150,000, paid in four equal installments.\n\n| Reese's figures | Amount |\n|---|---:|\n| Regular income tax | $36,000 |\n| Self-employment tax | 14,000 |\n| NIIT | 1,000 |\n| 2026 tax for the safe harbors | $51,000 |\n| 90% of the 2026 tax | $45,900 |\n| 110% of the 2025 tax of $43,000 (2025 AGI $210,000) | $47,300 |\n| Required annual payment (the lesser) | $45,900 |\n\nReese has no withholding, so each quarterly estimate must be $11,475. Leaving self-employment tax out of the 90% test is a common error that would understate every one of them. Paying $45,900 avoids the penalty, but Reese still owes the rest of the $51,000 with the return. See [Paying Enough During the Year](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#paying-enough-during-the-year).",
+      "followups": [
+        "Why use 110% when prior-year AGI tops $150,000?",
+        "How would withholding change Reese's installments?",
+        "When are Reese's quarterly estimates due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00095.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the 2026 tax.** $36,000 + $14,000 + $1,000 = $51,000, including self-employment tax and the NIIT.\n2. **Apply the 90% test.** 90% × $51,000 = $45,900.\n3. **Check last year's AGI.** $210,000 exceeds $150,000, so the prior-year test is 110%.\n4. **Apply the prior-year test.** 110% × $43,000 = $47,300.\n5. **Take the lesser.** $45,900.\n6. **Split it into installments.** $45,900 ÷ 4 = $11,475 each. Reese has no withholding, so all of it comes from quarterly estimates.\n\nAnswer: $45,900.\n\nWhen a stem lists several taxes, the safe harbor uses all of them: income tax, self-employment tax, the Additional Medicare Tax, and the NIIT.",
+      "followups": [
+        "What if Reese's 2026 tax were $55,000?",
+        "How much would Reese owe with the return?",
+        "What if Reese had $20,000 of withholding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00095.mcq-explain-choices": 1,
+    "MCQ-TCP-00095.mcq-concept": 1,
+    "MCQ-TCP-00095.mcq-steps": 1
+  }
+}

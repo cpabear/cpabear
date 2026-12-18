@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00405",
+  "hash": "59fb63a68003",
+  "answers": [
+    {
+      "id": "MCQ-REG-00405.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000: the $9,000 of scholarship for room and board, and $2,000 of interest in the life insurance installment.\n\n**$9,000.** This excludes the whole $22,000 installment. The $100,000 death benefit is spread evenly over the five payments, $100,000 ÷ 5 = $20,000 each, and only that much of each payment is excluded. The other $22,000 - $20,000 = $2,000 is interest.\n\n**$11,000.** This is the answer. $9,000 + $2,000 = $11,000. The scholarship's tuition and required books are excluded, and so is $20,000 of the installment.\n\n**$12,000.** This also taxes the $1,000 for books: $9,000 + $1,000 + $2,000. For a degree candidate, scholarship amounts for tuition, required fees, and books, supplies, and equipment required for courses are excluded.\n\n**$31,000.** This taxes the whole installment: $9,000 + $22,000. Life insurance paid because of death is excluded under §101 even when it is paid over time. Only the interest element is taxable.\n\nMia is not required to perform services for the scholarship. If she were, the part paid for her services would be taxable as well.",
+      "followups": [
+        "What if Mia had to teach to earn the scholarship?",
+        "What if Mia had taken the $100,000 in a lump sum?",
+        "Are 529 plan distributions for tuition excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00405.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two exclusions, each with a taxable piece.\n\n**Scholarships (§117).** A scholarship is excluded only to the extent it pays a degree candidate's tuition, required fees, and books, supplies, and equipment required for courses. Amounts for room and board, or paid for teaching or other services, are taxable. The exclusion covers the cost of the education itself, not living expenses.\n\n**Life insurance paid at death (§101).** The death benefit is excluded. When the beneficiary takes it in installments, the payments include more than the death benefit: the extra is interest earned while the insurer holds the money, and it is taxable. The amount payable at death is spread evenly over the payments and excluded; the rest of each payment is interest.\n\n| Item | Excluded | Included |\n|---|---:|---:|\n| Tuition, $18,000 | $18,000 | $0 |\n| Required books, $1,000 | 1,000 | 0 |\n| Room and board, $9,000 | 0 | 9,000 |\n| Installment, $22,000 ($100,000 ÷ 5 = $20,000 excluded) | 20,000 | 2,000 |\n| Total | | $11,000 |\n\nMia includes $11,000 for 2026. Each later $22,000 installment will also be $20,000 excluded and $2,000 interest. See [Major Exclusions](/reg/taxation-of-individuals/gross-income#major-exclusions).",
+      "followups": [
+        "When are life insurance proceeds paid at death taxable?",
+        "Can 529 plan funds pay K-12 expenses tax free?",
+        "Is a scholarship for a student not seeking a degree excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00405.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the scholarship by use.** Mia is a degree candidate and performs no services, so the tuition ($18,000) and the books required for her courses ($1,000) are excluded.\n2. **Include what pays living costs.** Room and board, $9,000, is income.\n3. **Find the excluded part of each installment.** The $100,000 payable at death is spread evenly over the 5 payments: $100,000 ÷ 5 = $20,000.\n4. **Find the taxable interest.** $22,000 - $20,000 = $2,000.\n5. **Add.** $9,000 + $2,000 = $11,000.\n\nOn the exam, read a scholarship's uses one by one: the same scholarship can be partly excluded (education costs) and partly taxable (living costs or pay for services).",
+      "followups": [
+        "How much will Mia include from the 2027 installment?",
+        "What if the scholarship also paid $500 of required fees?",
+        "What if she took ten installments of $12,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00405.mcq-explain-choices": 1,
+    "MCQ-REG-00405.mcq-concept": 1,
+    "MCQ-REG-00405.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01543",
+  "hash": "b7e516421127",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01543.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. A reacquired right is recognized as an intangible asset apart from goodwill, and it is measured on the basis of the remaining contractual term, without the renewals market participants would expect.\n\n**$100,000.** This values the franchise at $400,000, including the expected renewals: $2,000,000 - ($1,500,000 + $400,000). That is how other intangibles are valued, but a reacquired right is an exception to fair value measurement. Only the three remaining years count.\n\n**$350,000.** This is the answer. The franchise is recorded at $150,000, its value over the three years left on the agreement. Identifiable net assets are $1,500,000 + $150,000 = $1,650,000, and goodwill is $2,000,000 - $1,650,000 = $350,000.\n\n**$440,000.** This records the franchise at Polar's $60,000 carrying amount: $2,000,000 - ($1,500,000 + $60,000). The acquiree's book value plays no role. Bear measures the right on the basis of the remaining contractual term.\n\n**$500,000.** This leaves the franchise in goodwill, perhaps because the right was Bear's to begin with: $2,000,000 - $1,500,000. Once the deal closes, Bear has bought the right back, and a reacquired right is recognized as a separate intangible asset.\n\nBear amortizes the $150,000 over the same three remaining years, $50,000 a year, however likely a renewal is. Because the franchise terms are at market, there is no separate gain or loss on settling the preexisting relationship.",
+      "followups": [
+        "What if the franchise terms were unfavorable to Bear?",
+        "How much amortization does Bear record in Year 1?",
+        "How is a defensive intangible asset measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01543.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests reacquired rights: rights the acquirer had granted to the acquiree before the combination, such as a franchise or a license, which it buys back by acquiring the acquiree.\n\nThe idea is that Bear is not buying something new; it is ending a right it gave away. So the value it recognizes is tied to the contract it is ending, not to the renewals an outside buyer might count on.\n\nThe rules:\n\n- **Measurement.** The reacquired right is recognized separately from goodwill and measured on the basis of the remaining contractual term, without the renewals that market participants would expect. This is an exception to fair value.\n- **Amortization.** It is amortized over that same remaining contractual term.\n- **Off-market terms.** If the contract's terms are favorable or unfavorable compared with current market terms, the acquirer also recognizes a gain or loss on settling that preexisting relationship, separately from the combination.\n\nApplied to Bear: three years remain on Polar's franchise, so the right is recorded at $150,000, not the $400,000 that includes renewals and not Polar's $60,000 carrying amount. Identifiable net assets are $1,650,000, and goodwill is $2,000,000 - $1,650,000 = $350,000. The right is amortized at $50,000 a year. The terms are at market, so there is no settlement gain or loss.\n\nThe chapter works a similar franchise example in [Reacquired Rights](/bar/technical-accounting-combinations-and-reporting/business-combinations#reacquired-rights).",
+      "followups": [
+        "Why are renewals excluded for a reacquired right?",
+        "How are other acquired intangibles measured?",
+        "What carrying amount remains at the end of Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01543.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the reacquired right.** Bear granted Polar the franchise, so buying Polar reacquires it. Recognize it apart from goodwill.\n2. **Measure it on the remaining term.** Use the value over the three remaining years: $150,000. Ignore the $400,000 with renewals and Polar's $60,000 carrying amount.\n3. **Add it to the other identifiable net assets.** $1,500,000 + $150,000 = $1,650,000.\n4. **Compute goodwill.** $2,000,000 - $1,650,000 = $350,000.\n5. **Check for a settlement gain or loss.** The terms are at market, so there is none.\n\nGoodwill is $350,000. On the exam, when the acquirer once granted the acquiree a right, expect a choice built on the renewal value; the remaining contractual term always wins.",
+      "followups": [
+        "What is Bear's Year 1 amortization on the franchise?",
+        "How would off-market terms change the entry?",
+        "Would goodwill change if renewals were unlikely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01543.mcq-explain-choices": 1,
+    "MCQ-BAR-01543.mcq-concept": 1,
+    "MCQ-BAR-01543.mcq-steps": 1
+  }
+}

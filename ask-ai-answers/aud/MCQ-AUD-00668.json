@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00668",
+  "hash": "4a771e28bb35",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00668.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to keep an employee from covering a shortage of one with the other. When cash and securities sit in the same place, counting them at different times would let someone move cash in to replace missing securities, or securities to replace missing cash, between the counts.\n\n**To verify fair value.** Inspecting certificates supports existence and ownership, not valuation. Fair value is tested by agreeing prices to an outside source or evaluating how management measured it, and that work does not depend on when the certificates are inspected.\n\n**To keep an employee from covering a shortage of one with the other.** This is the answer. With both counts at the same time, or with all the liquid assets under the auditor's control at once, nothing can be shuffled from one pile to the other to make both look complete.\n\n**To confirm that none of the securities is pledged.** Pledges and restrictions are confirmed with the custodian or the lender and found in loan agreements and minutes. Counting the cash at the same time reveals nothing about them.\n\n**To limit the number of visits.** Saving a trip may be a side benefit, but the reason for the timing is the quality of the evidence, not the audit team's convenience.\n\nThe securities the broker holds are confirmed with the broker, so the timing concerns only the certificates in Grizzly's safe.",
+      "followups": [
+        "How are the broker-held securities tested instead?",
+        "What does a custodian confirmation ask about the securities?",
+        "Does inspecting certificates prove that Grizzly owns them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00668.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor gathers evidence about the existence of securities, and why the timing of an inspection matters.\n\nMost securities are held by a broker, bank, or trustee, so the auditor confirms the holdings with the custodian: a description and quantity of each security, and whether any are pledged or restricted. Securities the client holds itself are inspected instead. The inspection takes place at the same time as the cash count, or with all the liquid assets under the auditor's control at once.\n\nThe reason is substitution. Cash and securities are both liquid and easy to move. If the auditor inspected the certificates on Monday and counted the cash on Wednesday, an employee who had taken cash could turn some of the already inspected securities into cash and put it in the fund before Wednesday. Run the other way, cash already counted could replace missing securities. Each count would look complete, and the shortage would never show. Counting everything at once leaves nowhere to hide it.\n\nAt Grizzly, the certificates and a large cash fund share the same safe, so the auditor inspects the certificates while counting the cash. The broker's holdings are confirmed with the broker. Fair value and pledges are tested in other ways, and convenience is not the reason. See [Existence, Rights, and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#existence-rights-and-classification).",
+      "followups": [
+        "How does the auditor test whether securities are pledged?",
+        "What evidence supports classifying a debt security as held-to-maturity?",
+        "What if the safe also held other liquid assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00668.mcq-explain-choices": 1,
+    "MCQ-AUD-00668.mcq-concept": 1,
+    "MCQ-AUD-00668.mcq-remember": 1
+  }
+}

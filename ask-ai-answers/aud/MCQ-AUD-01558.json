@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01558",
+  "hash": "5775ba3fd76b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01558.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the auditor can conclude nothing about the other 400 additions from this test. Testing every item over a threshold is selecting specific items, not audit sampling, so its results describe only the items tested.\n\n**Misstated by about $3,000.** This projects the rate found in the large additions to the small ones: $12,000 ÷ $3,600,000 is one-third of 1%, and one-third of 1% of $900,000 is $3,000. Projection belongs to audit sampling, where the items are chosen to be representative. The 30 additions were chosen because they are large, so they represent nothing but themselves.\n\n**No further work, because each is under $40,000.** Each small addition is immaterial on its own, but the 400 together total $900,000, six times overall materiality of $150,000. A misstatement spread across many small items can still add up to a material one.\n\n**Fairly stated, because 80% of the dollars were tested.** Coverage is not evidence about what was left out. The untested $900,000 is far larger than materiality, and nothing in the large additions says how the small ones were recorded.\n\n**Nothing, because the results describe only the 30 tested.** This is the answer. The $12,000 is an actual misstatement in the 30 additions, counted in full. Because the remaining $900,000 could still hold a material misstatement, the auditor may sample those additions separately or apply other procedures to them.\n\nThe total of $4,500,000 and the count of 430 additions are background; they do not change the conclusion.",
+      "followups": [
+        "How would the auditor test the 400 smaller additions?",
+        "Is a data analytic over every entry audit sampling?",
+        "Are misstatements in the 30 large items projected anywhere?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01558.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between audit sampling and selecting specific items.\n\nThe idea: a sample is useful because it stands in for the items nobody looked at. That only works if the items were chosen to be representative. When the auditor picks items for a reason, such as size, the results describe those items and nothing else.\n\nThe rule: audit sampling is applying an audit procedure to less than 100% of the items in a population so that the items selected are expected to be representative, and then using the results to reach a conclusion about the whole population. Testing every item over a threshold, or every item with an unusual feature, is selecting specific items. Its results are not projected to the rest of the population. If the remaining items could still hold a material misstatement, the auditor may sample them separately or apply other procedures.\n\nApplied to Grizzly: the auditor tested every addition over $40,000, so the $12,000 it found is an actual misstatement in those 30 additions. It says nothing about the other 400, which were neither examined nor chosen to represent anything. They total $900,000, six times overall materiality of $150,000, so they need work of their own.\n\nSee [What Counts as Audit Sampling](/aud/audit-sampling/audit-sampling-concepts#what-counts-as-audit-sampling).",
+      "followups": [
+        "Why do representative items allow projection to the whole population?",
+        "Can one test combine specific items and a sample?",
+        "Does testing large items reduce sampling risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01558.mcq-explain-choices": 1,
+    "MCQ-AUD-01558.mcq-concept": 1
+  }
+}

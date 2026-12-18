@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01741",
+  "hash": "06e2bab4a06b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01741.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to read it for material inconsistencies with the statements. The statistical section is other information, which gets the least attention of the three kinds of material outside the basic financial statements.\n\n**Read it for material inconsistencies.** This is the answer. The auditor reads the statistical section and considers whether it is materially inconsistent with the financial statements. No opinion is expressed on it. Bear City's ten years of property tax levies and collections are this kind of information.\n\n**Inquire about its preparation and compare it with the statements.** These are the limited procedures for RSI, such as the budgetary comparison and the pension and OPEB schedules. The statistical section is not RSI. It comes after the financial section and is not required for the statements to follow GAAP.\n\n**Express an opinion in relation to the statements as a whole.** This is the treatment available for other supplementary information, such as combining statements for nonmajor funds, when the auditor is engaged to report on it. That information comes from the same accounting records as the statements, so the auditor can test it against them. The statistical section gets no opinion.\n\n**Perform no procedures.** The statistical section is outside the financial section and is not audited, but the auditor does not ignore it. The auditor still reads it and considers whether it is materially inconsistent with the audited statements.\n\n| Category | Example | Auditor's work |\n|---|---|---|\n| RSI | Pension schedules | Inquiries and comparisons; no opinion |\n| Other supplementary information | Combining statements | In-relation-to opinion, when engaged |\n| Other information | Statistical section | Read for material inconsistencies; no opinion |",
+      "followups": [
+        "Is the letter of transmittal treated the same way?",
+        "Why can combining statements get an in-relation-to opinion?",
+        "Is the budgetary comparison RSI or other supplementary information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01741.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor's responsibility differs across the material in an annual report that sits outside the basic financial statements.\n\nThe idea: the auditor's work depends on what kind of information it is. Information drawn from the same accounting records as the statements can be tested against those records and reported on. Information required by GASB but not part of the statements gets limited procedures. Information in the introductory and statistical sections gets the least attention.\n\nThe rule sorts the material into three categories:\n\n- **RSI** (MD&A, budgetary comparisons, pension and OPEB schedules, modified approach schedules): limited procedures, meaning inquiries and comparisons, and no opinion.\n- **Other supplementary information** (combining statements, individual fund statements, the schedule of expenditures of federal awards): when the auditor is engaged to do so, an opinion on whether it is fairly stated in relation to the financial statements as a whole.\n- **Other information** (the introductory and statistical sections): the auditor reads it and considers whether it is materially inconsistent with the financial statements, with no opinion.\n\nApplied to Bear City: the statistical section, with its ten years of property tax levies and collections, is other information. Honeycomb & Hollow reads it for material inconsistencies with the statements and expresses no opinion on it.\n\nThe chapter compares the three categories in [RSI Versus Other Supplementary Information](/bar/governmental-financial-statements/required-supplementary-information#rsi-versus-other-supplementary-information).",
+      "followups": [
+        "What does the auditor do with the transmittal letter?",
+        "Is leaving out combining statements a departure from GAAP?",
+        "Where does the schedule of expenditures of federal awards fit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01741.mcq-explain-choices": 1,
+    "MCQ-BAR-01741.mcq-concept": 1
+  }
+}

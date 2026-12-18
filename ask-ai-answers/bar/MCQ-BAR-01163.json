@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01163",
+  "hash": "eb1738f0721a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01163.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. Only the parking fund's payment, which is set without regard to any services the parking fund receives, is a transfer.\n\n**$0.** This treats both enterprise fund payments as interfund services. The electric utility's payment qualifies, because it approximates the value of the police, fire, and street services the city provides to the utility. The parking fund's payment is set each year to help balance the general fund's budget, unrelated to any services, so it is a transfer.\n\n**$150,000.** This is the answer. The general fund reports the parking fund's $150,000 as a transfer in, an other financing source.\n\n**$170,000.** This adds the electric utility's $20,000 repayment of the insurance premium: $150,000 + $20,000 = $170,000. The general fund paid a cost that belonged to the utility, so the repayment is a reimbursement. The general fund reduces the expenditure it recorded, and the utility reports the insurance as its own expense. No transfer accounts are used.\n\n**$450,000.** This adds the electric utility's $300,000 payment in lieu of taxes: $150,000 + $300,000 = $450,000. The label \"payment in lieu of taxes\" does not make a payment a transfer. Because this one is reasonably equivalent in value to the services the utility receives, it is an interfund service: revenue of the general fund and an expense of the utility.",
+      "followups": [
+        "How does the parking fund report its $150,000 payment?",
+        "What entry does the general fund make for the $20,000?",
+        "What if the electric payment far exceeded the services' value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01163.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a payment in lieu of taxes (PILOT) is classified, and how to tell it apart from the other flows a general fund receives.\n\nA city-owned utility pays no property tax, but it still gets police and fire protection and street maintenance. A PILOT is meant to pay the general fund for those services. Whether it actually is a payment for services depends on its amount, not its name:\n\n| PILOT | Kind | General fund | Utility |\n|---|---|---|---|\n| Reasonably equivalent in value to the services received | Interfund service provided and used | Revenue | Expense |\n| Set without regard to the services received | Interfund transfer | Transfer in (other financing source) | Noncapital subsidy provided (GASB 103) |\n\nA third kind of flow appears in this question: a **reimbursement**, in which one fund repays another for a cost that was its own. It is neither revenue nor a transfer. The general fund simply reduces the expenditure it recorded.\n\nApplied to Bear City:\n\n- The electric utility's $300,000 approximates the value of its services, so it is general fund revenue.\n- The parking fund's $150,000 is set to balance the budget, unrelated to services, so it is a transfer in.\n- The $20,000 insurance repayment is a reimbursement.\n\nTransfers in are $150,000. See [Payments in Lieu of Taxes](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#payments-in-lieu-of-taxes).",
+      "followups": [
+        "Why does the name of the payment not decide its treatment?",
+        "How does the electric utility record its $300,000 payment?",
+        "Where do transfers in appear in the general fund's statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01163.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the electric utility's PILOT.** The $300,000 approximates the value of the services the utility receives, so it is an interfund service: general fund revenue.\n2. **Test the parking fund's payment.** The $150,000 is set to help balance the budget, unrelated to services, so it is a transfer in.\n3. **Classify the repayment.** The $20,000 repays a premium the general fund paid on the utility's behalf: a reimbursement, which reduces the general fund's expenditures.\n4. **Check that every dollar is placed.** $300,000 revenue + $150,000 transfer + $20,000 reimbursement = $470,000, the total received.\n5. **Collect the transfers in.** Only the parking fund's payment: $150,000.\n\nThe answer is $150,000.\n\nOn the exam, ignore what the payment is called. Look for the phrase that ties it, or fails to tie it, to the value of services received.",
+      "followups": [
+        "What are the general fund's revenues from these payments?",
+        "How is the parking payment reported government-wide?",
+        "Would the answer change if the parking fund were governmental?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01163.mcq-explain-choices": 1,
+    "MCQ-BAR-01163.mcq-concept": 1,
+    "MCQ-BAR-01163.mcq-steps": 1
+  }
+}

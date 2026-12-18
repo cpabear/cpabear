@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01835",
+  "hash": "c457b0243d16",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01835.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,650,000. Income tax is derived tax revenue, recognized in the year the income is earned, net of expected refunds, and in the general fund it must also be available within 60 days.\n\n**$5,650,000.** This is the answer: $5,500,000 withheld and remitted during Year 2, plus $450,000 withheld from December wages and remitted in January, less $300,000 of expected refunds. Both receipts are tax on Year 2 income, and both are available.\n\n**$5,850,000.** This adds the $200,000 of estimated payments toward Year 3 tax. That income has not been earned yet, so the cash is a liability, not revenue, on both bases.\n\n**$5,950,000.** This ignores the expected refunds. The city expects to refund $300,000 of Year 2 overwithholding, and derived tax revenue is recognized net of estimated refunds.\n\n**$6,250,000.** This is the government-wide amount, $5,500,000 + $450,000 + $600,000 - $300,000. In the general fund, the $600,000 paid with returns in April falls outside the 60-day availability period, so it is a deferred inflow of resources (unavailable revenue).\n\n| Item | Government-wide | General fund |\n|---|--:|--:|\n| Withheld and remitted in Year 2 | $5,500,000 | $5,500,000 |\n| December withholding, remitted January | 450,000 | 450,000 |\n| Paid with returns in April | 600,000 | Deferred inflow |\n| Expected refunds | (300,000) | (300,000) |\n| Estimated payments for Year 3 | Liability | Liability |\n| Revenue | $6,250,000 | $5,650,000 |",
+      "followups": [
+        "Why is December withholding remitted in January Year 2 revenue?",
+        "When does the April payment become general fund revenue?",
+        "How is tax on Year 1 wages remitted in Year 2 treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01835.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests income tax as a derived tax revenue. An income tax falls on exchanges between other parties, such as an employer paying wages, so the event that matters is the earning of the income, not the arrival of the cash.\n\nThe rule: on the accrual basis, a government recognizes income tax revenue in the period taxpayers earn the income, net of the refunds it expects to pay on that income. Withholding that exceeds the tax due is not revenue, and cash received before the income is earned, such as an estimated payment toward next year's tax, is a liability. In the general fund, the revenue must also be available, so amounts collected after the availability period are deferred inflows of resources.\n\nApplied to Bear City: tax on Year 2 income is $5,500,000 + $450,000 + $600,000 = $6,550,000, and less the $300,000 of expected refunds, accrual-basis revenue is $6,250,000. In the general fund, the $600,000 paid in April is outside the 60-day period, so fund revenue is $6,250,000 - $600,000 = $5,650,000. The $200,000 of estimated payments for Year 3 is a liability.\n\nThe chapter's Bear City example in [Income Taxes](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#income-taxes) works through the same steps.",
+      "followups": [
+        "Is a sales tax recognized the same way?",
+        "What if the April payments arrived in February instead?",
+        "Why is overwithholding not counted as revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01835.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Keep only tax on Year 2 income.** Withheld in Year 2: $5,500,000. December withholding: $450,000. April balances: $600,000. Drop the $200,000 of estimated payments for Year 3, a liability.\n2. **Subtract expected refunds.** $5,500,000 + $450,000 + $600,000 - $300,000 = $6,250,000, the accrual-basis amount.\n3. **Apply the 60-day test.** The January remittance is available; the April payments are not.\n4. **Remove what is unavailable.** $6,250,000 - $600,000 = $5,650,000.\n\nGeneral fund income tax revenue is $5,650,000. On the exam, find the accrual-basis amount first, then strip out anything collected after the availability period.",
+      "followups": [
+        "What is the deferred inflow at year-end?",
+        "What entry records the estimated payments in December?",
+        "How would a 120-day availability period change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01835.mcq-explain-choices": 1,
+    "MCQ-BAR-01835.mcq-concept": 1,
+    "MCQ-BAR-01835.mcq-steps": 1
+  }
+}

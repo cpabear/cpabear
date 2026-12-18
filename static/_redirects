@@ -1,0 +1,6 @@
+# Redirects for Cloudflare: one rule per line, "from to status", such as
+#   /old-page /new-page 301
+# While the book is in development, moved pages need no redirect, so this
+# file has no rules (see "Development Status" in AGENTS.md). After launch,
+# add a 301 rule here for each page that moves. The build appends the /ref/
+# permanent links to the copy in build/, so do not add those here.

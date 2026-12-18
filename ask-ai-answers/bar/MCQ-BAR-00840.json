@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00840",
+  "hash": "29adecf6ed01",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00840.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,400,000. Charges for services include fees, payments from other governments for services, and fines and forfeitures: $700,000 + $400,000 + $300,000 = $1,400,000.\n\n**$1,100,000.** This leaves out the $300,000 of traffic fines: $700,000 + $400,000. Fines and forfeitures are charges for services because they are charged to those directly affected by a program, even though the people who pay them receive no benefit from it.\n\n**$1,400,000.** This is the answer: ambulance fees ($700,000), Bear City's payments for housing its prisoners ($400,000), and traffic fines ($300,000). Bear City is paying for a service, not making a grant, so its payments are charges for services.\n\n**$1,900,000.** This adds the $500,000 state grant: $1,400,000 + $500,000. The grant, restricted to jail operations, is program revenue of public safety, but it goes in the operating grants and contributions column.\n\n**$3,400,000.** This adds the $2,000,000 property tax levy: $1,400,000 + $2,000,000. All taxes are general revenues, even a levy voters approved for public safety.",
+      "followups": [
+        "What other inflows count as charges for services?",
+        "How does the jail grant change public safety's net expense?",
+        "Would a grant usable for any purpose be program revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00840.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as charges for services, the first of the three program revenue columns.\n\nThe idea: charges for services is broader than its name. It holds revenue from the people and governments a function deals with directly, whether they buy a service from it or are penalized under it.\n\nThe rule: charges for services include fees for specific services, licenses and permits, operating special assessments, fines and forfeitures, and payments from other governments for services. They belong to the function that generates them. Grants restricted to a function are program revenue too, but in their own columns. Taxes are always general revenues.\n\n| Inflow | Amount | Classification |\n|---|---:|---|\n| Ambulance fees | $700,000 | Charges for services |\n| Payments from Bear City for housing prisoners | 400,000 | Charges for services |\n| Traffic fines | 300,000 | Charges for services |\n| State grant restricted to jail operations | 500,000 | Operating grants and contributions |\n| Voter-approved property tax levy | 2,000,000 | General revenues |\n\nCharges for services of public safety total $700,000 + $400,000 + $300,000 = $1,400,000. Fines fit even though those who pay them get nothing in return, because they are charged to those directly affected by the program. See [Classifying Program Revenues](/bar/governmental-financial-statements/government-wide-financial-statements#classifying-program-revenues).",
+      "followups": [
+        "How are multipurpose grants classified?",
+        "What is public safety's total program revenue here?",
+        "Are investment earnings ever program revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00840.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recall what counts as charges for services.** Fees, licenses and permits, operating special assessments, fines and forfeitures, and payments from other governments for services.\n2. **Classify each inflow.**\n   - Ambulance fees, $700,000: a fee. Charges for services.\n   - Bear City's payments for housing prisoners, $400,000: another government paying for a service. Charges for services.\n   - Traffic fines, $300,000: fines. Charges for services.\n   - State jail grant, $500,000: program revenue, but in operating grants and contributions.\n   - Property tax levy, $2,000,000: a tax, so a general revenue.\n3. **Add the charges for services.** $700,000 + $400,000 + $300,000 = $1,400,000.\n\nThe answer is $1,400,000.\n\nOn the exam, ask who paid and why. A customer, a violator, or a government buying a service is a charge; a grantor funding the program goes in a grants column; a taxpayer is general revenue.",
+      "followups": [
+        "What if Bear City's payment were a grant instead?",
+        "Where does the property tax levy appear?",
+        "Which function reports fines from traffic citations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00840.mcq-explain-choices": 1,
+    "MCQ-BAR-00840.mcq-concept": 1,
+    "MCQ-BAR-00840.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00361",
+  "hash": "fb8221427bc5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00361.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,500. The truck was placed in service and sold in 2026, so it gets no depreciation and is left out of the 40% test. Without it, the fourth quarter holds $120,000 of $270,000 of basis, about 44%, so the mid-quarter convention applies, and the machinery, placed in service in March, gets the first-quarter rate: $150,000 × 25.00% = $37,500.\n\n**$5,355.** This applies the fourth-quarter rate to the machinery: $150,000 × 3.57%. Under the mid-quarter convention, each asset uses the rate for the quarter it was placed in service, and March is in the first quarter.\n\n**$21,435.** This counts the truck in the 40% test: $120,000 ÷ ($150,000 + $90,000 + $120,000) = $120,000 ÷ $360,000, a third, which is not more than 40% and leads to the half-year convention, $150,000 × 14.29%. An asset placed in service and disposed of in the same year is left out of the test.\n\n**$37,500.** This is the answer. $120,000 ÷ ($150,000 + $120,000) = 44.4%, more than 40%, so the mid-quarter convention applies to the machinery and the packaging equipment.\n\n**$42,857.** This claims a full year of 200% declining balance depreciation, $150,000 × 2/7, as if no convention applied. Every MACRS asset uses a convention in its first year.\n\nFor completeness, the packaging equipment gets the fourth-quarter rate: $120,000 × 3.57% = $4,284.",
+      "followups": [
+        "How does Bear figure its gain or loss on the truck?",
+        "What if the truck had been sold in January 2027?",
+        "Would bonus depreciation change the 40% test result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00361.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two linked rules: an asset bought and sold in the same year gets no depreciation, and it is left out of the 40% test for the mid-quarter convention.\n\n**The 40% test.** If more than 40% of the depreciable basis of property placed in service during the year (other than buildings) was placed in service in the last quarter, the mid-quarter convention applies to all of that property. Each asset then uses the first-year rate for the quarter it went into service.\n\n**Same-year disposals.** An asset placed in service and disposed of in the same year gets no MACRS and no bonus depreciation. Its basis on the sale is its full cost, so any decline in value shows up as a loss on the sale. It is also left out of the 40% test, which can change the convention for every other addition.\n\n| Counting the truck? | Fourth-quarter share | Convention | Machinery |\n|---|---|---|---:|\n| Yes (wrong) | $120,000 ÷ $360,000 = 33.3% | Half-year | $21,435 |\n| No (right) | $120,000 ÷ $270,000 = 44.4% | Mid-quarter | $37,500 |\n\nThe machinery went into service in March, the first quarter, so under the mid-quarter convention it gets 25.00%: $150,000 × 25.00% = $37,500. See [Assets Bought and Sold in the Same Year](/reg/property-transactions/how-to-review-a-depreciation-schedule#assets-bought-and-sold-in-the-same-year).",
+      "followups": [
+        "Does Section 179 reduce basis for the 40% test?",
+        "Are buildings ever counted in the 40% test?",
+        "What is the truck's basis when Bear sells it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00361.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remove the same-year disposal.** The truck was placed in service in February and sold in October 2026, so it gets no depreciation and is left out of the 40% test.\n2. **Total the basis in the test.** $150,000 + $120,000 = $270,000.\n3. **Find the fourth-quarter basis.** The packaging equipment went into service in November: $120,000.\n4. **Run the test.** $120,000 ÷ $270,000 = 44.4%. That is more than 40%, so the mid-quarter convention applies to all of the year's additions in the test.\n5. **Find the machinery's quarter.** March is in the first quarter, so the rate is 25.00%.\n6. **Compute.** $150,000 × 25.00% = $37,500.\n\nThe answer is $37,500. On the exam, clean the list of additions before you run the 40% test: take out buildings, land, intangibles, earlier years' assets, and anything bought and sold in the same year.",
+      "followups": [
+        "What if Bear had expensed part of the packaging equipment?",
+        "What does the packaging equipment get for 2026?",
+        "What if the packaging equipment had gone in during September?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00361.mcq-explain-choices": 1,
+    "MCQ-REG-00361.mcq-concept": 1,
+    "MCQ-REG-00361.mcq-steps": 1
+  }
+}

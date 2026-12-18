@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01435",
+  "hash": "112ed9b654a7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01435.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is more testing of the report's data before it is used. When general IT controls are ineffective, the auditor cannot simply rely on system reports in the affected application, so it tests the data itself.\n\n**None, since the program change controls are effective.** Effective change controls show that the aging report's program was not altered, so its logic is sound. But 30 users with administrator rights can change any data directly, with no log, and a report is only as reliable as the data it draws on. Assuming one effective general IT control protects everything leads here.\n\n**A disclaimer of opinion, since no ERP data can be trusted.** A control deficiency is not a scope limitation. The auditor can still obtain sufficient appropriate evidence by testing the data more extensively, so there is no reason to disclaim.\n\n**More testing of the report's data before it is used.** This is the answer. Before selecting balances to confirm from the report, the auditor obtains evidence that its data is complete and accurate, for example by tracing items from shipping records and invoices to the report and from the report back to them.\n\n**Confirmation of only the balances those users changed.** No one logged what the 30 users did, so the auditor cannot tell which balances they changed. A weakness in a general IT control is pervasive within the application it covers.\n\nThe auditor also evaluates the access weakness as a control deficiency.",
+      "followups": [
+        "How severe a deficiency is the administrator access?",
+        "How should Grizzly limit administrator rights?",
+        "Would logging the administrators' changes be enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01435.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how weaknesses in general IT controls change the audit. The idea: general IT controls are the foundation that automated controls and system reports stand on. When part of the foundation is weak, everything built on it in that application is in question.\n\nThe rule: when general IT controls and application controls are effective, the auditor may test and rely on automated controls, assess control risk below the maximum, and reduce substantive testing. When general IT controls are ineffective, the auditor cannot simply rely on automated controls or system reports in the affected applications, and more substantive testing, or testing of the data itself, is needed. A weakness in a general IT control is pervasive within the applications it covers: it affects every automated control and every system-generated report there, not just one.\n\nApplied to Grizzly: program change controls are effective, so the aged receivables report's logic has not been altered. Access is another matter. Thirty users in accounting and sales have administrator rights that let them change any data directly, and nothing they do is logged. The report could list balances or ages that someone changed, or leave out balances someone deleted. Before using the report to select receivables to confirm, the auditor obtains evidence that its data is complete and accurate, and it evaluates the access weakness as a control deficiency.\n\nSee [How IT Controls Affect the Audit](/aud/internal-control/information-technology-controls#how-it-controls-affect-the-audit).",
+      "followups": [
+        "What is privileged access, and how should it be controlled?",
+        "When must the auditor test controls instead of going substantive?",
+        "How does the auditor test information produced by the entity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01435.mcq-explain-choices": 1,
+    "MCQ-AUD-01435.mcq-concept": 1
+  }
+}

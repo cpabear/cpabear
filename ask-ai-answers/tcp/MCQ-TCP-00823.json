@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00823",
+  "hash": "0993a023b7ac",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00823.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $4,000. An RSU is only a promise to deliver shares later, so the employee has ordinary income when the shares are delivered, and that income becomes the shares' basis.\n\n**$0; $34,000.** This treats the units like incentive stock options: no income until the sale, and the whole gain capital. RSUs get no such treatment. When Bear delivers the shares, their value is compensation.\n\n**$12,000; $22,000.** This taxes the units at their $12 grant-date value, which is what a §83(b) election would do for restricted stock. The election is available only for restricted stock, which the employee actually receives at grant. An RSU holder receives nothing at grant, so there is nothing to elect on, and income waits for delivery.\n\n**$30,000; $4,000.** This is the answer. The 1,000 shares are worth $30,000 at delivery on February 1, 2028, and Taylor paid nothing, so $30,000 is ordinary income. Basis is $30,000, so the sale for $34,000 produces $4,000 of capital gain, short-term because Taylor held the shares only nine months after delivery.\n\n**$30,000; $34,000.** This reports the compensation but then gives the shares a zero basis, so the $30,000 is taxed again in the gain. Income reported at delivery becomes part of basis.\n\nIn total Taylor reports $34,000, the sale price, of which $30,000 is ordinary income and $4,000 is capital gain.",
+      "followups": [
+        "How would a §83(b) election change things for restricted stock?",
+        "Why is Taylor's gain short-term rather than long-term?",
+        "What if the shares were worth less at sale than at delivery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00823.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when an employee is taxed on restricted stock units and what basis the shares get.\n\nThe idea: restricted stock is real stock the employee holds now but can lose. A restricted stock unit is different: it is only the employer's promise to deliver shares later. Since the employee owns nothing until delivery, there is nothing to tax until then.\n\nThe rule: under §83, restricted stock produces ordinary income at vesting, equal to its value then minus anything paid, unless the holder makes a §83(b) election within 30 days to be taxed at grant. An RSU produces ordinary income when the shares are delivered, and the §83(b) election is not available. Either way, the basis is the amount paid plus the ordinary income, and the capital gain holding period starts when the income is recognized.\n\nApplied to Taylor: nothing happens at the February 1, 2026, grant, whatever the stock is worth then. On delivery, February 1, 2028, the $30,000 value is ordinary income and becomes the basis. The November 1, 2028, sale for $34,000 gives $4,000 of short-term capital gain.\n\nThe chapter compares restricted stock with and without the election in [Restricted Stock and Restricted Stock Units (RSUs)](/tcp/individual-compliance-and-tax-planning#restricted-stock-and-restricted-stock-units-rsus).",
+      "followups": [
+        "What if Taylor had received restricted stock instead?",
+        "When is the §83(b) election worth the risk?",
+        "How long does a holder have to file a §83(b) election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00823.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the award.** Restricted stock units: a promise to deliver shares, so no income at grant and no §83(b) election.\n2. **Find the income date.** The shares are delivered on February 1, 2028.\n3. **Compute ordinary income.** 1,000 × $30 = $30,000, less $0 paid, = $30,000.\n4. **Set the basis.** $0 paid + $30,000 of income = $30,000; the holding period starts February 1, 2028.\n5. **Compute the gain on the sale.** 1,000 × $34 = $34,000, less $30,000 of basis, = $4,000.\n6. **Classify the gain.** Held from February 1 to November 1, 2028, under one year, so it is short-term.\n\nThe answer is $30,000; $4,000. On the exam, ask first whether the employee got stock or only a promise: that decides when income is taxed.",
+      "followups": [
+        "What if Taylor held the shares until March 2029?",
+        "How would restricted stock with a §83(b) election differ?",
+        "What if Taylor left before the units vested?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00823.mcq-explain-choices": 1,
+    "MCQ-TCP-00823.mcq-concept": 1,
+    "MCQ-TCP-00823.mcq-steps": 1
+  }
+}

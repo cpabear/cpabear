@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01021",
+  "hash": "90bc45a405f5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01021.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that controls may become inadequate in future periods as conditions change. The Definition and Limitations of Internal Control over Financial Reporting section defines ICFR and warns that, because of its inherent limitations, ICFR may not prevent or detect misstatements, and that projecting an evaluation of effectiveness to future periods risks controls becoming inadequate as conditions change.\n\n**That the auditor tested every control the company maintains.** The auditor tests the controls that address the risk of misstatement for each relevant assertion, not every control, and the report does not claim otherwise. The Basis for Opinion section describes the audit as obtaining an understanding of ICFR, assessing the risk that a material weakness exists, and testing and evaluating design and operating effectiveness based on that risk.\n\n**That controls may become inadequate in future periods.** This is the answer. Even an unqualified opinion speaks only as of year-end, and the limitations section reminds readers that conditions change, and that compliance with policies and procedures may deteriorate, so an effective system today may not be effective later.\n\n**That the auditor provides limited assurance on internal control.** The auditor expresses an opinion on ICFR based on reasonable assurance. Limited assurance belongs to reviews, not to an audit of ICFR. The word \"limitations\" in the section's title can make this choice look familiar, but the limitations are those of ICFR itself, not of the auditor's assurance.\n\n**That management's corrective actions after year-end are effective.** The auditor does not opine on corrective actions taken after year-end. If management's report describes them, the auditor disclaims an opinion on that information.",
+      "followups": [
+        "What does the Basis for Opinion section say about management?",
+        "Why does an unqualified opinion carry a limitations warning?",
+        "Which criteria does the opinion section name?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01021.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor's report on ICFR contains, section by section.\n\nThe report follows the same plan as the PCAOB report on the financial statements:\n\n| Section | What it says |\n|---|---|\n| Opinion on Internal Control over Financial Reporting | Whether the company maintained, in all material respects, effective ICFR as of year-end, based on the criteria management used, usually COSO 2013 |\n| Basis for Opinion | Identifies management's report on ICFR; states that management is responsible for maintaining effective ICFR and for assessing it; gives the firm's PCAOB registration and independence; describes the audit: understanding ICFR, assessing the risk that a material weakness exists, and testing design and operating effectiveness based on that risk |\n| Definition and Limitations of Internal Control over Financial Reporting | Defines ICFR and warns that, because of inherent limitations, ICFR may not prevent or detect misstatements, and that controls judged effective now may become inadequate as conditions change |\n\nThe limitations section exists so that readers do not mistake an unqualified opinion for a guarantee. Controls can fail despite good design, and an opinion as of one date says nothing certain about the future.\n\nOf the four statements, only the warning that controls may become inadequate in future periods appears in that section. The auditor does not claim to test every control, its assurance is reasonable, not limited, and it gives no opinion on corrective actions after year-end. See [What the Report Contains](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#what-the-report-contains).",
+      "followups": [
+        "Does the ICFR report follow the financial statement report's layout?",
+        "What changes in the report when the opinion is adverse?",
+        "Does the report say who is responsible for ICFR?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01021.mcq-explain-choices": 1,
+    "MCQ-AUD-01021.mcq-concept": 1,
+    "MCQ-AUD-01021.mcq-remember": 1
+  }
+}

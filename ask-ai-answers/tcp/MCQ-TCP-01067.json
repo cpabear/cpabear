@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01067",
+  "hash": "cf816735d68b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01067.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,650. An S corporation must pay a working owner a reasonable salary, and when it pays too little, the IRS can treat enough of the distributions as wages to make up the difference. The added wages bear the full 15.3% of payroll tax.\n\n**$3,825.** This counts only the employee's share: 7.65% × $50,000. Polar also owes the employer's 7.65%, so the total on the added wages is 15.3%.\n\n**$7,650.** This is the answer. A reasonable salary is $70,000, and Polar paid $20,000, so the IRS adds $50,000 of wages. The payroll tax on them is 15.3% × $50,000 = $7,650.\n\n**$10,710.** This is 15.3% × $70,000, the payroll tax on the whole reasonable salary. Polar already paid payroll tax on the $20,000 it called salary, so the adjustment adds tax only on the other $50,000. The $10,710 is the total payroll tax on Dana's wages after the adjustment, not the additional amount.\n\n**$24,480.** This is 15.3% × $160,000, treating all of the distributions as wages. The IRS recharacterizes only enough to bring her pay up to a reasonable salary. The other $110,000 stays a distribution and passes through free of payroll tax.\n\nThe adjustment does not erase the S corporation's payroll tax advantage. Dana still takes $110,000 of profit free of payroll tax, profit that would bear self-employment tax if she ran the business through an LLC with no election.",
+      "followups": [
+        "What would Dana owe through an LLC with no election?",
+        "Is any part of the payroll tax deductible?",
+        "When does the additional 0.9% Medicare tax apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01067.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how payroll taxes enter the choice between an S corporation and a partnership or sole proprietorship, and the reasonable salary rule that limits the S corporation's advantage.\n\nThe idea: an owner who works in a partnership, or runs the business alone through an LLC with no election, pays self-employment tax on her share of the profit. An S corporation's owner pays payroll tax only on her salary; the profit she takes as distributions is free of it. That gap tempts owners to pay themselves a tiny salary.\n\nThe rule: the salary must be reasonable for the work the owner does. Payroll tax is 7.65% withheld from the employee plus 7.65% paid by the corporation, 15.3% in all up to the Social Security wage base. If the corporation pays too little and distributes the profit instead, the IRS can treat the distributions as wages.\n\nApplied to Dana: Polar paid her $20,000, but $70,000 is reasonable. The IRS treats $50,000 of her distributions as wages, which brings 15.3% × $50,000 = $7,650 of added payroll tax. The remaining $110,000 of distributions still escapes payroll tax, so the S corporation keeps much of its advantage, as long as the salary is reasonable.\n\nSee [Payroll Taxes in the Comparison](/tcp/entity-tax-planning/formation-and-liquidation#payroll-taxes-in-the-comparison).",
+      "followups": [
+        "Why is self-employment tax figured on 92.35% of profit?",
+        "What changes above the Social Security wage base?",
+        "Would a C corporation reduce Dana's payroll tax further?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01067.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the shortfall in salary.** Reasonable salary $70,000 - salary paid $20,000 = $50,000.\n2. **Recharacterize that amount.** The IRS treats $50,000 of the $160,000 of distributions as wages.\n3. **Apply both shares of payroll tax.** 7.65% employee + 7.65% employer = 15.3%.\n4. **Compute the added tax.** 15.3% × $50,000 = $7,650.\n5. **Check the rest.** $160,000 - $50,000 = $110,000 stays a distribution, free of payroll tax.\n\nThe answer is $7,650. On the exam, read whether the question asks for the total payroll tax or only the tax added by the adjustment, and count both shares unless it says otherwise.",
+      "followups": [
+        "What is Dana's total payroll tax after the adjustment?",
+        "What if her wages exceeded the Social Security wage base?",
+        "How much does the S corporation still save over an LLC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01067.mcq-explain-choices": 1,
+    "MCQ-TCP-01067.mcq-concept": 1,
+    "MCQ-TCP-01067.mcq-steps": 1
+  }
+}

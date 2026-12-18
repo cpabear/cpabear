@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00163",
+  "hash": "1e72d88aeb72",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00163.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000 favorable. The sales quantity variance prices the change in total units at the budgeted mix, which comes to the change in units × the budgeted average contribution margin.\n\n**$14,000 favorable.** This is the sales mix variance. Grizzly's mix moved from 75% Standard and 25% Heavy-duty to 70% and 30% (9,800 ÷ 14,000 and 4,200 ÷ 14,000): (70% - 75%) × 14,000 × $10 = $7,000 U, and (30% - 25%) × 14,000 × $30 = $21,000 F. The quantity variance holds the mix at budget.\n\n**$30,000 favorable.** This is the answer. Grizzly sold 14,000 units against 12,000 budgeted, 2,000 more. At the budgeted mix, Standard contributes 2,000 × 75% × $10 = $15,000 and Heavy-duty 2,000 × 25% × $30 = $15,000, a total of $30,000 F. Put another way, 2,000 × the $15 budgeted average CM (75% × $10 + 25% × $30).\n\n**$40,000 favorable.** This multiplies the 2,000 extra units by a simple average contribution margin, ($10 + $30) ÷ 2 = $20. The budget expected three Standard units for every Heavy-duty unit, so the average must be weighted by the budgeted mix, which gives $15.\n\n**$44,000 favorable.** This is the whole sales volume variance: (9,800 - 9,000) × $10 + (4,200 - 3,000) × $30 = $8,000 + $36,000. It includes the $14,000 mix variance as well as the quantity variance.",
+      "followups": [
+        "Why weight the average by the budgeted mix, not actual?",
+        "What does the $14,000 favorable mix variance tell management?",
+        "How could the quantity variance split into size and share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00163.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the sales quantity variance: the effect on contribution margin of selling more or fewer units in total, as if they had come in the budgeted mix.\n\nIt answers the question \"what if we had sold this many units, but in the proportions we planned?\" Holding the mix at budget keeps any shift between products in the mix variance, so the two do not overlap.\n\nSales quantity variance = (Total actual units - Total budgeted units) × Budgeted mix % × Budgeted CM per unit\n\nSummed across products, that equals the change in total units × the budgeted average CM per unit, an average weighted by the budgeted mix. For Grizzly:\n\n| Line | Extra units × budgeted mix | Budgeted CM | Quantity variance |\n|---|---:|---:|---:|\n| Standard | 2,000 × 75% = 1,500 | $10 | $15,000 F |\n| Heavy-duty | 2,000 × 25% = 500 | $30 | $15,000 F |\n| Total | 2,000 | $15 average | $30,000 F |\n\nAdd the $14,000 favorable mix variance, from the shift toward Heavy-duty shelving, and the two make up the $44,000 favorable sales volume variance. The quantity variance the question asks for is $30,000 favorable.",
+      "followups": [
+        "Can quantity be favorable while volume is unfavorable?",
+        "What would a market size variance add here?",
+        "How is the budgeted average CM different from actual average CM?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00163.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the units.** Budget 9,000 + 3,000 = 12,000; actual 9,800 + 4,200 = 14,000. The change is 2,000 units.\n2. **Find the budgeted mix.** Standard 9,000 ÷ 12,000 = 75%; Heavy-duty 3,000 ÷ 12,000 = 25%.\n3. **Compute the budgeted average CM.** 75% × $10 + 25% × $30 = $7.50 + $7.50 = $15.\n4. **Multiply.** 2,000 × $15 = $30,000. More units than budget, so favorable.\n\nThe answer is $30,000 favorable.\n\nOn the exam, check it: the volume variance is $8,000 + $36,000 = $44,000 F, and less the mix variance of $14,000 F, it leaves $30,000 F for quantity. The trap is a simple average of $20, which gives $40,000.",
+      "followups": [
+        "What is Grizzly's sales mix variance?",
+        "Why use the budgeted mix rather than the actual mix?",
+        "What if Grizzly had sold exactly 12,000 units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00163.mcq-explain-choices": 1,
+    "MCQ-BAR-00163.mcq-concept": 1,
+    "MCQ-BAR-00163.mcq-steps": 1
+  }
+}

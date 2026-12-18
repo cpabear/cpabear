@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00373",
+  "hash": "9950e52d40b8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00373.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is by performing the procedures itself or supervising those who provide direct assistance. AS 2201 paragraph .35 requires the auditor to achieve the paragraph .34 objectives personally or by supervising the work of others, such as internal auditors, who provide direct assistance.\n\n**By relying on internal audit's walkthroughs after evaluating its competence and objectivity.** This is the tempting choice, because evaluating competence and objectivity is how the auditor decides whether to use the work of others in some tests of controls. But understanding the flow of transactions and identifying where a material misstatement could arise is not among the work the auditor may take over from internal audit. The auditor does it, or directs and supervises it, itself.\n\n**By performing the procedures itself or supervising those who provide direct assistance.** This is the answer. Polar's internal auditors can still help, but only as direct assistance: working under the auditor's direction and supervision on the auditor's own procedures, not handing over walkthroughs they performed on their own. Walkthroughs will frequently be the most effective way to meet these objectives.\n\n**By relying on management's documentation, since management is responsible for controls.** Management's responsibility for internal control does not shift the auditor's responsibility for understanding the flow of transactions. Management's documentation is a starting point for the auditor's work, not evidence that the understanding is right.\n\n**By obtaining the audit committee's approval to use internal audit's walkthroughs.** The audit committee cannot waive a requirement of the auditing standards. Its approval adds nothing to what the standard allows.",
+      "followups": [
+        "What exactly does AS 2201 paragraph .34 require?",
+        "How does direct assistance differ from using others' work?",
+        "Are walkthroughs required for a nonissuer audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00373.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who must do the work of understanding the flow of transactions in an integrated audit.\n\nIn an integrated audit, AS 2201 paragraph .34 sets three objectives. For each relevant assertion, the auditor must:\n\n1. Understand the flow of transactions\n2. Verify that it has identified the points within the process where a material misstatement, including one due to fraud, could arise\n3. Identify the controls management has implemented over those misstatements and over the safeguarding of assets\n\nParagraph .35 adds who does it: the auditor, personally, or others providing direct assistance under the auditor's supervision. Paragraph .37 says walkthroughs will frequently be the most effective way to meet the objectives.\n\nThe distinction that decides the question is between two ways internal auditors can contribute:\n\n| How internal audit contributes | Allowed for the paragraph .34 objectives? |\n|---|---|\n| Direct assistance: working on the auditor's procedures under the auditor's supervision | Yes |\n| The auditor using walkthroughs internal audit performed on its own | No |\n\nPolar's internal audit department has prepared walkthroughs of each significant process. Useful as they may be as background, the auditor cannot simply adopt them. It performs the procedures itself or supervises internal auditors who provide direct assistance. See [What the Standards Require](/aud/internal-control/business-processes-and-walkthroughs#what-the-standards-require).",
+      "followups": [
+        "What do AS 2110's walkthrough paragraphs say?",
+        "Can inquiry alone show a control is implemented?",
+        "What procedures does a walkthrough usually combine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00373.mcq-explain-choices": 1,
+    "MCQ-AUD-00373.mcq-concept": 1,
+    "MCQ-AUD-00373.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01514",
+  "hash": "85ad0459350c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01514.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the misstatement is an indicator of a material weakness in Polar's internal control. Substantive results bear on controls in one direction: a misstatement the controls should have caught is evidence that they did not work.\n\n**As no deficiency, since management corrected the error.** The auditor's cutoff tests found the error, not Polar's controls. Correcting it after the auditor pointed it out fixes the financial statements but says nothing good about the controls, which failed to prevent or detect a material misstatement.\n\n**As an indicator of a material weakness.** This is the answer. In an integrated audit of an issuer, a material misstatement that the auditor finds, in circumstances indicating that the company's controls would not have detected it, is an indicator of a material weakness. The $900,000 overstatement is material, and nothing suggests Polar's controls would have caught it.\n\n**As a deficiency only if control tests found deviations.** Misstatements found by substantive procedures are themselves evidence about controls. A clean test of the cutoff controls does not outweigh a material misstatement that those controls missed; the auditor weighs the misstatement as contrary evidence.\n\n**As evidence that cutoff controls are effective.** This credits the controls with the auditor's work. The auditor detected the error, and a misstatement caught only by the auditor counts against the company's controls, not for them.",
+      "followups": [
+        "What if no misstatements had been found in cutoff testing?",
+        "How does the auditor evaluate the deficiency's severity?",
+        "Would a $20,000 misstatement still count against the controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01514.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what substantive results say about internal control. Substantive procedures test amounts, but their results also bear on the auditor's view of controls, in one direction only.\n\nThe rule has two halves:\n\n- **Misstatements found count against controls.** A misstatement that the auditor's substantive procedures find, and that the entity's controls should have prevented or detected, is evidence that a control is not operating effectively. In an integrated audit of an issuer, a material misstatement the auditor finds in circumstances indicating that the company's controls would not have detected it is an indicator of a material weakness.\n- **No misstatements found proves nothing.** Clean substantive results are not evidence that controls work, because the amounts may be right for other reasons. Only tests of controls show that a control works.\n\nApplied to Polar: the auditor's cutoff tests, not Polar's controls, found $900,000 of January shipments recorded as Year 2 sales. The amount is material, and nothing indicates the controls would have caught it. That is an indicator of a material weakness, and management's correction after the auditor found the error does not change it. The auditor evaluates the deficiency's severity in its audit of internal control over financial reporting.\n\nSee [What Substantive Results Say About Controls](/aud/audit-evidence-and-procedures/substantive-procedures#what-substantive-results-say-about-controls) for the chapter's examples.",
+      "followups": [
+        "Why don't clean substantive results show controls are effective?",
+        "How should control risk change after finding this error?",
+        "What if Polar's controls had caught the error first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01514.mcq-explain-choices": 1,
+    "MCQ-AUD-01514.mcq-concept": 1
+  }
+}

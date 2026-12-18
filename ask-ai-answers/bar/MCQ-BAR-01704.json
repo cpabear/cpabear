@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01704",
+  "hash": "485042b46e65",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01704.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,100,000; $350,000. Investment expense, the cost of earning investment income, is netted against that income within additions, while administrative expense, the cost of running the plan, is a deduction.\n\n**$1,100,000; $350,000.** This is the answer. Net investment income is interest and dividends of $2,400,000, less the $900,000 decrease in fair value, less investment expense of $320,000 + $80,000 = $400,000. Administrative expense is staff salaries of $240,000, actuarial fees of $60,000, and the audit fee of $50,000.\n\n**$1,180,000; $430,000.** This moves the $80,000 of custodial bank fees into administrative expense. Fees paid to custodians for holding the plan's securities are investment costs, like investment managers' fees, so they reduce investment income.\n\n**$1,500,000; $750,000.** This treats all $400,000 of investment fees as administrative expense. Net investment income is then $2,400,000 - $900,000 = $1,500,000, and administrative expense is $350,000 + $400,000 = $750,000. GASB 67 does not report investment expense as a deduction.\n\n**$2,000,000; $350,000.** This leaves out the $900,000 decrease in fair value: $2,400,000 - $400,000. Plan investments are reported at fair value, and the net change in fair value, up or down, is part of net investment income whether or not anything is sold.\n\n| Cost | Where it goes |\n|---|---|\n| Investment management fees | Investment expense, within additions |\n| Custodial bank fees | Investment expense, within additions |\n| Staff salaries, actuarial and audit fees | Administrative expense, a deduction |\n\nThe $3,000,000 of employer contributions is a separate addition.",
+      "followups": [
+        "Does misclassifying the fees change the net increase?",
+        "What other costs count as investment expense?",
+        "How is an increase in fair value reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01704.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a pension plan reports its two kinds of costs. The idea: some costs are the price of earning investment returns, and others are the cost of running the plan. The first belong with the investment income they produce; the second sit with benefits and refunds as uses of the members' resources.\n\nThe rule, under GASB Statement No. 67: **investment expense** includes fees paid to investment managers and custodians and other investment costs that can be separated from the plan's other costs. It is not a deduction; it is reported within additions as a reduction of investment income. Net investment income is the change in the fair value of investments, plus interest, dividends, and other investment income, less investment expense. **Administrative expense** covers staff salaries, actuarial and audit fees, and office costs, and it is a deduction.\n\nApplied here: net investment income is $2,400,000 - $900,000 - $320,000 - $80,000 = $1,100,000. The decline in fair value reduces it even though nothing was sold. Administrative expense is $240,000 + $60,000 + $50,000 = $350,000. Putting the fees in deductions would not change the net increase in fiduciary net position, but it would overstate both total additions and total deductions.\n\nSee [Investment Expense and Administrative Expense](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#investment-expense-and-administrative-expense).",
+      "followups": [
+        "What would total additions be for this plan?",
+        "Which RSI schedule reports the money-weighted rate of return?",
+        "Is a net decrease in fair value ever a deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01704.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** Investment management fees ($320,000) and custodial bank fees ($80,000) are investment expense. Staff salaries, actuarial fees, and the audit fee are administrative expense.\n2. **Start net investment income with interest and dividends.** $2,400,000.\n3. **Subtract the decrease in fair value.** $2,400,000 - $900,000 = $1,500,000.\n4. **Subtract investment expense.** $320,000 + $80,000 = $400,000, so $1,500,000 - $400,000 = $1,100,000.\n5. **Total administrative expense.** $240,000 + $60,000 + $50,000 = $350,000.\n6. **Set aside the contributions.** The $3,000,000 is a separate addition.\n\nThe answer is $1,100,000; $350,000. On the exam, ask of each cost whether it was spent to earn investment income or to run the plan.",
+      "followups": [
+        "What if fair value had increased by $900,000 instead?",
+        "How would total deductions change if fees were deductions?",
+        "Which statement reports administrative expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01704.mcq-explain-choices": 1,
+    "MCQ-BAR-01704.mcq-concept": 1,
+    "MCQ-BAR-01704.mcq-steps": 1
+  }
+}

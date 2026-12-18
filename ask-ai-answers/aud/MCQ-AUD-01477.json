@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01477",
+  "hash": "77b194cb3470",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01477.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the reference does not diminish the auditor's responsibility. A user auditor refers to a service auditor's work only when law or regulation requires it or when the reference helps explain a modified opinion, and in the second case the report must say that the user auditor's responsibility is undiminished.\n\n**Responsibility divided with the service auditor.** A user auditor never divides responsibility with a service auditor. Making reference to another auditor belongs to group audits, where the group auditor may make reference to a referred-to auditor that audited a component. The mistake is carrying that rule over to SOC reports.\n\n**The reference does not diminish responsibility.** This is the answer. When a reference to the service auditor's work is relevant to explaining a modification of the opinion, the report states that the reference does not diminish the user auditor's responsibility for the opinion. Without that statement, a reader could take the reference as dividing responsibility for the opinion.\n\n**Nothing more.** Putting the reference in the basis for qualified opinion paragraph does not make it safe. The concern is the same wherever the reference appears: it could be read as dividing responsibility, so the report must say that it does not.\n\n**An emphasis-of-matter paragraph.** An emphasis-of-matter paragraph draws attention to a matter presented or disclosed in the financial statements. The service organization's controls are not such a matter, and the paragraph cannot explain or soften a modification.\n\nThe qualified opinion itself fits the facts: a Type 1 report gives no evidence that controls operated, the service organization allows no other procedures, and Honey's records cannot be tested substantively, so the scope is limited, with effects that are material but not pervasive.",
+      "followups": [
+        "What opinion fits if the effects were also pervasive?",
+        "Can an unmodified report ever mention the service auditor?",
+        "Could the auditor withdraw instead of qualifying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01477.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a service organization affects the user auditor's report. In plain English: the user auditor alone owns its opinion. Missing evidence can limit that opinion, but the user auditor never shares it with the service auditor.\n\n**The rule.** If the user auditor cannot obtain sufficient appropriate evidence about services significant to the user entity's financial statements, the result is a scope limitation. The auditor issues a qualified opinion when the possible effects are material but not pervasive, and a disclaimer of opinion when they are also pervasive; when they are pervasive, a nonissuer's auditor may instead withdraw, when practicable. The user auditor does not refer to the service auditor's work in a report containing an unmodified opinion unless law or regulation requires it, because a reference could be misread as dividing responsibility or as a qualification. If a reference is relevant to explaining a modification, the report states that the reference does not diminish the user auditor's responsibility for the opinion.\n\n**Applied here.** Honey's service organization gave only a Type 1 report, which provides no evidence that controls operated, and allowed no other procedures, and Honey's records cannot support substantive tests of royalty revenue. That is a scope limitation with material but not pervasive effects, so the opinion is qualified. Because the auditor refers to the service auditor's report to explain the qualification, it must add that the reference does not diminish its responsibility for the opinion.\n\nSee [Effect on the Auditor's Report](/aud/internal-control/soc-reports#effect-on-the-auditors-report).",
+      "followups": [
+        "How does a referred-to auditor in a group audit differ?",
+        "What if Honey's records allowed substantive tests of royalties?",
+        "Would a Type 2 report have avoided the qualification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01477.mcq-explain-choices": 1,
+    "MCQ-AUD-01477.mcq-concept": 1
+  }
+}

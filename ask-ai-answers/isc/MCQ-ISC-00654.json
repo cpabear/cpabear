@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00654",
+  "hash": "7826ac50415d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00654.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1 instance. An automated control performs the same way every time unless its program is changed. Polar's change management controls operated effectively all year and the matching program was never changed, so testing one instance can support the check's operation for the whole year.\n\n**1 instance.** This is the answer. An automated control can often be tested with a single instance, provided the general IT controls over changes to it operated effectively all period. Both parts of that are met: the service auditor tested change management for the whole year and found it effective, and it confirmed that the matching program was not changed. Seeing the program handle one file shows how it handled every file.\n\n**25 instances, spread across the year.** A sample of this size suits a manual control performed daily, where a person could slip on any given day; the chapter's backup review example tests 25 days of a daily manual review. An automated control protected by effective change controls does not vary from day to day.\n\n**60 instances, spread across the year.** A sample this large suits a manual control performed many times a day. Choosing it treats the check's volume, about 9,000 files a year, as the driver of the sample. How often an automated control runs does not drive the extent of testing.\n\n**365 instances, one for each day.** This treats each day's runs as separate evidence. With effective change controls and no change to the program, it behaves the same way on the last day of the year as on the first, so testing every day adds nothing.\n\nThe 9,000 bank feed files are the stem's distractor. Volume matters for manual controls; for an automated control, what matters is whether the program could have changed.",
+      "followups": [
+        "What if Polar's change controls had deviations during the year?",
+        "What if the matching program was changed in June?",
+        "Does a quarterly manual control need a smaller sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00654.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how much testing an automated control needs in a Type 2 engagement.\n\nThe idea: a person performing a control can do it well on Monday and forget on Tuesday, so a manual control is tested on a sample spread across the period. A program does exactly what it was written to do, every time. If nobody could have changed the program without passing through effective change controls, then seeing it work once shows how it worked all year.\n\nThe rule: how many items to test depends mainly on how often the control operates and on how many deviations the service auditor can tolerate, with sample sizes set in firms' own methodologies, so a daily control calls for a much larger sample than a quarterly one. An automated control is different: it can often be tested with a single instance, provided the general IT controls over changes to it operated effectively all period.\n\n| Kind of control | What drives the extent of testing |\n|---|---|\n| Manual | How often it operates, and the deviations the service auditor can tolerate |\n| Automated | Whether general IT controls over changes protected it all period |\n\nApplied to Polar: the record count check is automated. The service auditor tested change management for the whole year and found it effective, and it confirmed that the matching program was not changed. Those facts meet the condition, so 1 instance can support the check's operation for the year, however many files it processed. See [Testing Operating Effectiveness](/isc/soc-engagements/planning-and-performing-soc-engagements#testing-operating-effectiveness).",
+      "followups": [
+        "Which criterion covers change management?",
+        "How is a deviation in a manual control evaluated?",
+        "Why is inquiry alone never enough to test a control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00654.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the control.** Polar Ledger rejects a mismatched file automatically, with no person making each decision. It is an automated control.\n\n2. **Recall the rule for automated controls.** An automated control does the same thing every time unless it is changed, so it can often be tested with a single instance, provided the general IT controls over changes to it operated effectively all period.\n\n3. **Check the condition against the stem.** The service auditor tested Polar's change management controls for the whole year and found them effective, and it confirmed that the matching program was not changed during the year. The condition is met.\n\n4. **Set aside the volume.** About 9,000 files a year is 9,000 ÷ 365 ≈ 25 files a day, but frequency drives sample size only for manual controls. It does not change the answer here.\n\n5. **Answer.** The fewest instances that could support the check's operation for the year is 1.\n\nExam tip: when a stem pairs an automated control with effective change management all period, think \"test of one.\" If change controls failed, or the program changed during the year, one instance no longer covers the whole year.",
+      "followups": [
+        "Does the single-instance approach apply in SOC 1® examinations too?",
+        "Which Trust Services category does a record count check support?",
+        "How did the chapter's backup review example extend its sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00654.mcq-explain-choices": 1,
+    "MCQ-ISC-00654.mcq-concept": 1,
+    "MCQ-ISC-00654.mcq-steps": 1
+  }
+}

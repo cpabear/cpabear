@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00770",
+  "hash": "d028e9f989a0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00770.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000; $0. Counting his daughter's shares, Jordan owns 70% of Grizzly, so §1239 makes the building's whole gain ordinary and §267 disallows the land loss.\n\n**$16,000; $40,000.** This treats Jordan as an unrelated buyer: a §291 amount of 20% of the lesser of the $80,000 gain or the $150,000 of depreciation, 20% × $80,000 = $16,000, and a deductible $40,000 loss on the land. Jordan owns 30% directly and 40% through family attribution from his daughter, 70% in all, so both related party rules apply.\n\n**$40,000; $0.** This nets the land loss against the building's gain: $80,000 - $40,000 = $40,000. Each asset is computed separately, and a loss that §267 disallows cannot reduce the gain on another asset in the same sale.\n\n**$80,000; $0.** This is the answer. The building's gain is $380,000 - $300,000 = $80,000. Jordan will lease the building to tenants, so it is depreciable in his hands, and Grizzly is his controlled entity, so §1239 makes all $80,000 ordinary income, with no §291 slice and no §1231 gain. The land's loss is $120,000 - $160,000 = ($40,000). Land is not depreciable, so §1239 does not reach it, but Grizzly and Jordan are related under §267, so the loss is disallowed.\n\n**$80,000; $40,000.** This applies §1239 to the building but deducts the land loss. Section 267 disallows a loss on a sale between a corporation and a more-than-50% shareholder, and family attribution counts toward the 50%.\n\nThe appraised price is there to distract: the related party rules apply even when the price is fair, as they did to Panda's sale of its headquarters to Kai at appraised value.",
+      "followups": [
+        "What if Jordan's daughter owned only 15%?",
+        "How does Jordan use the $40,000 disallowed loss later?",
+        "Where does Grizzly report the §1239 gain on Form 4797?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00770.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two related party rules that apply when a corporation sells property to its controlling shareholder, and why they are applied asset by asset.\n\nIn plain English, the tax law distrusts deals between a company and the person who controls it. It will not let the company deduct a loss by selling to its owner, and it will not let the company report capital gain on property the owner will then depreciate against ordinary income.\n\nThe rules:\n\n1. **Constructive ownership.** A shareholder is treated as owning the stock his family members own, including his children's. Jordan owns 30% + 40% = 70%.\n2. **§267** disallows a loss on a sale between a corporation and a shareholder who owns more than 50% of its stock.\n3. **§1239** makes all gain on a sale between a person and his controlled entity ordinary income when the property is depreciable in the buyer's hands.\n4. **Asset by asset.** A building and its land are separate assets, and a disallowed loss on one cannot offset the gain on the other.\n\n| Asset | Gain (loss) | Rule | Grizzly reports |\n|---|---:|---|---:|\n| Building | $80,000 | §1239: all ordinary | $80,000 ordinary income |\n| Land | ($40,000) | §267: disallowed | $0 deductible loss |\n\nJordan will rent the building to tenants, so it is depreciable to him, and the whole $80,000 is ordinary, which makes the §291 computation unnecessary. The land loss is disallowed, so the answer is $80,000; $0. Panda's sale of its headquarters to Kai works the same way in Exercise 2's [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution-1).",
+      "followups": [
+        "Why doesn't §1239 apply to the land?",
+        "Would §1239 apply if Jordan lived in the building?",
+        "Does the disallowed land loss ever benefit Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00770.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure ownership with attribution.** Jordan's 30% plus his daughter's 40% = 70%, more than 50%.\n2. **Identify the rules that apply.** More than 50% makes Jordan and Grizzly related under §267 and makes Grizzly his controlled entity under §1239.\n3. **Split the sale by asset.** Building $380,000 + land $120,000 = $500,000.\n4. **Compute the building's gain.** $380,000 - $300,000 = $80,000.\n5. **Set the building's character.** Jordan will lease it to tenants, so it is depreciable in his hands. Section 1239 makes all $80,000 ordinary; no §291 or §1231 split is needed.\n6. **Compute the land's loss.** $120,000 - $160,000 = ($40,000).\n7. **Apply §267.** The loss is on a sale to a more-than-50% shareholder, so it is disallowed: deductible loss $0.\n8. **Keep the two apart.** The disallowed loss does not reduce the building's $80,000 gain.\n9. **Answer in the order asked.** Ordinary income, then deductible loss: $80,000; $0.\n\nRead the buyer's name on every sale and add up family ownership before you accept any character. Both related party rules turn on owning more than 50%.",
+      "followups": [
+        "What is Jordan's basis in the building and the land?",
+        "What if Grizzly had sold to an unrelated buyer instead?",
+        "Would the answer change if Jordan owned exactly 50%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00770.mcq-explain-choices": 1,
+    "MCQ-TCP-00770.mcq-concept": 1,
+    "MCQ-TCP-00770.mcq-steps": 1
+  }
+}

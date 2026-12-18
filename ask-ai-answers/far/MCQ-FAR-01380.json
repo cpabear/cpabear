@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01380",
+  "hash": "d01a935f6577",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01380.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $585,000. NFPs report investments in debt securities and in equity securities with readily determinable fair values at fair value, and both realized and unrealized gains and losses go to the statement of activities.\n\n**$555,000.** This takes the lower of cost and fair value for each investment: $455,000 for the bonds and $100,000 for the shares. Fair value is used whether it is above or below cost, so the shares go up to $130,000.\n\n**$580,000.** This reports both investments at cost or amortized cost: $480,000 + $100,000. Fair value, not cost, measures these investments.\n\n**$585,000.** This is the answer: the bonds at $455,000 and the shares at $130,000, both fair values.\n\n**$610,000.** This carries the bonds at their $480,000 amortized cost, as a business may for held-to-maturity securities, and the shares at fair value. An NFP reports its investments in debt securities at fair value, so Bruin's intent to hold the bonds to maturity does not change the measure.\n\nBecause an NFP has no other comprehensive income, the $25,000 unrealized loss on the bonds and the $30,000 unrealized gain on the shares both go to the statement of activities: a net gain of $5,000 in investment return, without donor restrictions because no donor restricted the investments.",
+      "followups": [
+        "How is investment return reported net of fees?",
+        "Where would a gain on an endowment's investments go?",
+        "What happens when an endowment falls below its original gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01380.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an NFP measures its investments.\n\n**The idea.** Donors and creditors want to know what an NFP's investments are worth now, because that is what the NFP could use for its mission. NFPs also have no other comprehensive income, so every change in value runs through the statement of activities.\n\n**The rule.** NFPs report investments in debt securities and in equity securities with readily determinable fair values at fair value, with limited exceptions such as equity method investments. Both realized and unrealized gains and losses are reported in the statement of activities. Investment return is reported net of external and direct internal investment expenses, and it is without donor restrictions unless a donor or the law restricts it.\n\n**Applied here.** The bonds are debt securities, so they are reported at their $455,000 fair value, even though Bruin intends to hold them to maturity. The exchange-traded shares have a readily determinable fair value of $130,000. Total investments are $585,000. The $25,000 loss and the $30,000 gain net to a $5,000 unrealized gain in the without donor restrictions column.\n\nSee [Investments](/far/specialized-reporting/not-for-profit-accounting#investments).",
+      "followups": [
+        "Are investment management fees subtracted from return?",
+        "How are losses on a donor-restricted endowment classified?",
+        "Which investments are not reported at fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01380.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the measure.** NFPs report debt securities and equity securities with readily determinable fair values at fair value.\n2. **Bonds.** Fair value, $455,000. Intent to hold to maturity does not matter for an NFP.\n3. **Shares.** Traded on a national exchange, so fair value is readily determinable: $130,000.\n4. **Total.** $455,000 + $130,000 = $585,000.\n5. **Gains and losses.** Bonds -$25,000, shares +$30,000: a net $5,000 unrealized gain in the statement of activities, without donor restrictions.\n\nInvestments are reported at $585,000. On the exam, set aside business categories such as held-to-maturity: an NFP's debt securities are at fair value.",
+      "followups": [
+        "How would a realized gain on selling the shares be reported?",
+        "What if a donor had restricted the investments' return?",
+        "Where do investment sale proceeds appear in the cash flow statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01380.mcq-explain-choices": 1,
+    "MCQ-FAR-01380.mcq-concept": 1,
+    "MCQ-FAR-01380.mcq-steps": 1
+  }
+}

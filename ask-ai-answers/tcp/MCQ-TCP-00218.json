@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00218",
+  "hash": "546a1e5e6c9b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00218.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $72,000. In a loss year, the dividends-received deduction is allowed in full and adds to the NOL, while the charitable contributions produce no deduction at all.\n\n**$20,000.** This stops at the loss before the DRD: $300,000 + $80,000 - $400,000 = a $20,000 loss. It applies the DRD's usual taxable income limit, which leaves no room for a DRD once income is already negative. That limit does not apply when the full DRD creates or increases an NOL.\n\n**$60,000.** This uses a 50% DRD: $20,000 + 50% × $80,000 = $60,000. The 50% rate is for dividends from a corporation owned less than 20%. Polar owns 25%, so its rate is 65%.\n\n**$72,000.** This is the answer. Gross income is $300,000 + $80,000 = $380,000, and expenses are $400,000, a $20,000 loss before the DRD. The DRD is 65% × $80,000 = $52,000, allowed in full because it increases an NOL. The NOL is $20,000 + $52,000 = $72,000.\n\n**$82,000.** This also deducts the $10,000 of contributions: $72,000 + $10,000. The corporate charitable limit is a percentage of taxable income, so a loss year leaves no room for a deduction. The contributions carry forward 5 years instead.",
+      "followups": [
+        "What if Polar had owned 15% of the payer?",
+        "When does the DRD taxable income limit apply?",
+        "How long can Polar carry this NOL forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00218.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a corporation computes a net operating loss. An NOL is simply deductions in excess of gross income, but the loss year is computed on its own, and two deductions behave differently when the year is a loss:\n\n- **The DRD is allowed in full.** Normally the DRD can be cut back by a limit based on taxable income. That limit does not apply when the full DRD creates or increases an NOL, so the whole deduction adds to the loss.\n- **Charitable contributions produce no deduction.** The corporate limit is a percentage of taxable income, and a loss year has none. The contributions carry forward 5 years.\n\nNOL carryovers from other years and a net capital loss stay out of the computation too.\n\n| Polar's 2026 | Amount |\n|---|---:|\n| Gross income from operations | $300,000 |\n| Dividends from a 25%-owned domestic corporation | 80,000 |\n| Operating expenses | (400,000) |\n| Loss before the DRD | (20,000) |\n| DRD, 65% × $80,000 | (52,000) |\n| Net operating loss | (72,000) |\n\nPolar owns at least 20% but less than 80% of the payer, so its DRD rate is 65%. The $10,000 of contributions waits for a profitable year. That makes the NOL $72,000. See [Computing the NOL](/tcp/entity-tax-compliance/c-corporations#computing-the-nol).",
+      "followups": [
+        "Why can't Polar deduct the contributions this year?",
+        "How would a net capital loss affect the NOL?",
+        "Can Polar carry this NOL back to earlier years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00218.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add up gross income.** $300,000 from operations + $80,000 of dividends = $380,000.\n2. **Subtract the operating expenses.** $380,000 - $400,000 = a $20,000 loss before the DRD.\n3. **Pick the DRD rate.** Polar owns 25% of the payer, at least 20%, so the rate is 65%.\n4. **Compute the DRD in full.** 65% × $80,000 = $52,000. Income is already a loss, so the full DRD increases the NOL, and the taxable income limit does not apply.\n5. **Leave out the contributions.** The corporate charitable limit is a percentage of taxable income, and Polar has none. The $10,000 carries forward 5 years.\n6. **Add the pieces.** $20,000 + $52,000 = $72,000.\n\nAnswer: $72,000.\n\nOn the exam, list what a loss year leaves out before you start: charitable contributions, NOL carryovers from other years, and a net capital loss. The DRD is the one item that still counts, in full.",
+      "followups": [
+        "What if Polar's expenses were only $350,000?",
+        "Does the DRD limit ever apply in a profitable year?",
+        "What happens to the $10,000 of contributions next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00218.mcq-explain-choices": 1,
+    "MCQ-TCP-00218.mcq-concept": 1,
+    "MCQ-TCP-00218.mcq-steps": 1
+  }
+}

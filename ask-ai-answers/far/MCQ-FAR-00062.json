@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00062",
+  "hash": "6f804240104a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00062.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $715,000. In this single-step statement, total expenses and losses covers every expense and loss of continuing operations before income tax, with the equipment sale shown as a net loss.\n\n**$715,000.** This is the answer. The equipment sold for $40,000 had a carrying amount of $50,000, a $10,000 loss. Total expenses and losses are $520,000 + $90,000 + $70,000 + $25,000 + $10,000 = $715,000.\n\n**$723,000.** This adds the $8,000 unrealized loss on available-for-sale debt securities: $715,000 + $8,000. That loss is other comprehensive income, not part of net income.\n\n**$745,000.** This adds the $30,000 loss from discontinued operations: $715,000 + $30,000. It is reported separately, net of tax, below income from continuing operations.\n\n**$755,000.** This reports the equipment sale gross, with the $50,000 carrying amount as an expense: $520,000 + $90,000 + $70,000 + $25,000 + $50,000. Selling equipment is peripheral to Bear's business, so only the net $10,000 loss is reported.\n\nThe $50,000 of income tax expense is left out as well: the format the stem describes deducts it after income before income taxes. With revenues and gains of $900,000 + $15,000 = $915,000, income before income taxes is $915,000 - $715,000 = $200,000.",
+      "followups": [
+        "What would total revenues and gains be?",
+        "What if the equipment had sold for $65,000?",
+        "How would the multiple-step format show the equipment loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00062.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three rules from the chapter: the single-step format, net reporting of gains and losses, and the items that sit outside income from continuing operations.\n\nA single-step statement groups all revenues and gains, then subtracts all expenses and losses in one step. Here, as the stem describes, that step gives income before income taxes, and income tax expense follows it. Gains and losses enter the totals net, because they come from peripheral transactions: Bear's business is selling goods, not equipment.\n\n| Item | In total expenses and losses? |\n|---|---|\n| Cost of goods sold, $520,000 | Yes |\n| Selling expenses, $90,000 | Yes |\n| Administrative expenses, $70,000 | Yes |\n| Interest expense, $25,000 | Yes |\n| Loss on equipment, $50,000 - $40,000 = $10,000 | Yes, net |\n| Income tax expense, $50,000 | No, follows income before income taxes |\n| Loss from discontinued operations, $30,000 | No, below income from continuing operations, net of tax |\n| Unrealized loss on AFS debt securities, $8,000 | No, other comprehensive income |\n\nTotal expenses and losses are $715,000. Revenues and gains are $900,000 + $15,000 = $915,000, so income before income taxes is $200,000. See [Single-Step and Multiple-Step Formats](/far/financial-statement-presentation/income-statement#single-step-and-multiple-step-formats).",
+      "followups": [
+        "Does net income differ between single-step and multiple-step?",
+        "Why is the AFS loss excluded from net income?",
+        "What is Bear's net income for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00062.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the loss on the equipment.** $50,000 carrying amount - $40,000 proceeds = $10,000 loss.\n2. **List the expenses and losses of continuing operations, before tax.** Cost of goods sold $520,000, selling expenses $90,000, administrative expenses $70,000, interest expense $25,000, and the $10,000 loss.\n3. **Add them.** $520,000 + $90,000 + $70,000 + $25,000 + $10,000 = $715,000.\n4. **Exclude the rest.** Income tax expense follows income before income taxes. The discontinued operations loss is below income from continuing operations. The unrealized loss on available-for-sale debt securities is other comprehensive income.\n\nTotal expenses and losses: $715,000.\n\nOn the exam, with a long list of line items, cross out the ones that never enter the subtotal asked for before doing any arithmetic.",
+      "followups": [
+        "What is income before income taxes here?",
+        "What if the equipment sale had produced a gain?",
+        "Is interest expense treated differently in single-step statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00062.mcq-explain-choices": 1,
+    "MCQ-FAR-00062.mcq-concept": 1,
+    "MCQ-FAR-00062.mcq-steps": 1
+  }
+}

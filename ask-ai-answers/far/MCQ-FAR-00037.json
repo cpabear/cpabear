@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00037",
+  "hash": "1033a2cd080d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00037.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"It has both predictive and confirmatory value.\" The analysts use the same figure two ways: to check their earlier forecast and to project Year 3.\n\n**It has predictive value but not confirmatory value.** This sees only half of the figure's use. Comparing the reported $5,000,000 with the $4,800,000 forecast gives the analysts feedback on their earlier evaluation, which is confirmatory value.\n\n**It has confirmatory value but not predictive value.** This assumes that a report of past results cannot help predict the future. The analysts are using Year 2 sales to project Year 3, so the figure has predictive value too. Information does not have to be a forecast itself to have predictive value.\n\n**It has both predictive and confirmatory value.** This is the answer. The figure confirms or corrects the earlier forecast, and it helps the analysts form expectations for Year 3. The same information often has both.\n\n**It lacks relevance, because it reports only past events.** Information about the past can be relevant. Past results make a difference to decisions by confirming earlier expectations and informing new ones.\n\nThe Year 1 sales of $4,000,000 are not needed to answer; they only show the trend the analysts may extend.",
+      "followups": [
+        "Is materiality also part of relevance?",
+        "Can information be relevant but not faithfully represented?",
+        "What gives information confirmatory value in practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00037.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests relevance and its two components.\n\nInformation is relevant if it can make a difference in a user's decision. It does so through:\n\n- **Predictive value:** it helps users form expectations about future outcomes. The information need not be a forecast itself; it only needs to be useful as an input to one.\n- **Confirmatory value:** it gives feedback on earlier evaluations, confirming or changing them.\n\nA single figure can do both, and reported results are the classic case. They tell users how well their earlier expectations held up, and they are the starting point for new ones.\n\nGrizzly's reported Year 2 sales of $5,000,000 work both ways. Set against the analysts' $4,800,000 forecast, they show the forecast was $200,000 too low, which is confirmatory value. As the base for projecting Year 3 sales, they have predictive value. That is why the answer is that the figure has both predictive and confirmatory value.\n\nRelevance is one of the two fundamental qualitative characteristics, with faithful representation, and materiality is discussed alongside it. See [Relevance](/far/introduction-and-conceptual-framework/conceptual-framework#relevance).",
+      "followups": [
+        "How does relevance differ from materiality?",
+        "Why are both fundamental characteristics required?",
+        "What are the components of faithful representation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00037.mcq-explain-choices": 1,
+    "MCQ-FAR-00037.mcq-concept": 1,
+    "MCQ-FAR-00037.mcq-remember": 1
+  }
+}

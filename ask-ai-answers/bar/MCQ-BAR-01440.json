@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01440",
+  "hash": "8e787b2a3066",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01440.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 100 bicycles. Add safety stock in blocks while each block saves more in expected stockout costs than it costs to hold. When a stockout is a lost sale, running short is costly, and full protection can pay.\n\n**0 bicycles.** This compares one order's expected stockout cost, 20 bicycles × $30 = $600, with a full year's holding cost. Stockouts can happen on every order, and Sun Bear places 15 a year, so with no safety stock the expected cost is 300 bicycles × $30 = $9,000 a year.\n\n**50 bicycles.** This covers lead-time demand up to 450 bicycles and stops there. With 50 bicycles of safety stock, Sun Bear still runs 50 short 10% of the time, 75 bicycles a year, which costs $2,250 of lost contribution margin. The next 50 bicycles cost only $1,000 a year to hold, so they pay.\n\n**100 bicycles.** This is the answer. Sun Bear never runs short, and its only cost is $2,000 a year of holding, against $3,250 at 50 bicycles and $9,000 at none.\n\n**500 bicycles.** This is the reorder point that the best safety stock produces, 400 + 100, not the safety stock itself.\n\n| Safety stock | Expected shortage a year | Stockout cost | Holding cost | Total |\n|---:|---:|---:|---:|---:|\n| 0 | 300 | $9,000 | $0 | $9,000 |\n| 50 | 75 | $2,250 | $1,000 | $3,250 |\n| 100 | 0 | $0 | $2,000 | $2,000 |",
+      "followups": [
+        "What if each stockout cost only $5 in rush shipping?",
+        "What reorder point goes with this safety stock?",
+        "Why does the number of orders a year matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01440.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to choose the level of safety stock, the extra inventory held against uncertain demand during the lead time.\n\nMore safety stock means fewer stockouts but more inventory to hold all year. The rule is marginal: add safety stock until the holding cost of the next block exceeds the stockout cost it saves. The stockout cost of each level is the expected units short per order × the number of orders a year × the cost per unit short. When a stockout means a lost sale rather than a small rush charge, running short costs much more, and more safety stock pays.\n\nSun Bear's normal lead-time demand is 400. With no safety stock, it runs 50 short 20% of the time and 100 short 10% of the time, 20 bicycles per order, or 300 a year over 15 orders: $9,000 of lost contribution margin. The first 50 bicycles of safety stock cost $1,000 to hold and cut expected shortages to 75 a year ($2,250), saving $6,750. The next 50 cost another $1,000 and save the remaining $2,250. Both blocks pay, so the best safety stock is 100 bicycles, for a total cost of $2,000 and a reorder point of 500.\n\nSee [Reorder Point and Safety Stock](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#reorder-point-and-safety-stock).",
+      "followups": [
+        "Why did Panda's example stop at 200 units?",
+        "How is the reorder point computed from safety stock?",
+        "What makes a lost sale costlier than rush shipping?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01440.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Expected shortage per order.** No safety stock: 0.2 × 50 + 0.1 × 100 = 20. 50 bicycles: 0.1 × 50 = 5. 100 bicycles: 0.\n2. **Annual shortage.** × 15 orders: 300, 75, and 0.\n3. **Stockout cost.** × $30: $9,000, $2,250, and $0.\n4. **Holding cost.** × $20: $0, $1,000, and $2,000.\n5. **Totals.** $9,000, $3,250, and $2,000.\n6. **Pick the lowest.** 100 bicycles, at $2,000.\n\nThe answer is 100 bicycles. On the exam, multiply the shortage per order by the orders a year before comparing it with the annual holding cost.",
+      "followups": [
+        "What would the best level be at a $5 stockout cost?",
+        "What if Sun Bear placed only 5 orders a year?",
+        "What is the reorder point with 50 bicycles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01440.mcq-explain-choices": 1,
+    "MCQ-BAR-01440.mcq-concept": 1,
+    "MCQ-BAR-01440.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01405",
+  "hash": "525f453063f7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01405.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the draft that accepts moderate risk to grow revenue 6% to 8% a year. A risk appetite is the board's broad statement of the types and amount of risk the entity will accept in pursuit of value, and it must fit within the entity's risk capacity.\n\n**We accept moderate risk to grow revenue 6% to 8% a year.** This is the answer. It is broad, it applies to the entity as a whole, and it ties the risk Polar will take to the goal the risk serves. Moderate risk does not reach past the $30,000,000 Polar can absorb.\n\n**We accept no risk of loss in any of our operations or markets.** This mistakes risk management for risk elimination. Every strategy carries risk, so a company that accepts none would have to do nothing. The aim of ERM is to keep risk within limits the entity chooses.\n\n**We accept any venture whose largest possible loss is under $45,000,000.** This ignores risk capacity. Polar can absorb only $30,000,000 before it would have to abandon its strategy, so an appetite that allows a $45,000,000 loss puts the limit outside the outer boundary.\n\n**Inventory held abroad shall not exceed 12% of total inventory.** This confuses a tolerance with an appetite. It is a specific, measurable limit for one objective, the kind of limit management sets to put the board's appetite into practice.\n\n| Term | Who sets it | What it is |\n|---|---|---|\n| Risk capacity | Estimated, not chosen | The most risk the entity can absorb |\n| Risk appetite | The board | A broad statement for the entity as a whole |\n| Tolerance | Management | A measurable limit for one objective |",
+      "followups": [
+        "Is risk capacity something the board chooses?",
+        "Who sets tolerances, and how do they relate to appetite?",
+        "What is the difference between inherent and residual risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01405.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how three limits fit together in the COSO ERM framework: risk capacity, risk appetite, and tolerance.\n\nThe idea is a set of nested boundaries. Risk capacity is the outer edge: the maximum amount of risk the entity is able to absorb in pursuing its strategy. Inside it, the board chooses a risk appetite: the types and amount of risk, on a broad level, the entity is willing to accept in pursuit of value. Management then translates the appetite into tolerances: the acceptable range of variation in performance around a specific business objective.\n\nThree rules follow:\n\n1. The appetite is broad and covers the whole entity; a specific, measurable limit for one area is a tolerance.\n2. The appetite must stay within capacity.\n3. The appetite is never zero, because every strategy carries risk.\n\nPolar can absorb losses up to $30,000,000. A draft that accepts moderate risk in pursuit of 6% to 8% revenue growth is broad, ties risk to a goal, and stays inside that capacity, so it is a proper appetite. The draft that accepts ventures with losses up to $45,000,000 breaks the second rule, the draft that accepts no risk breaks the third, and the inventory limit breaks the first: it is a tolerance.\n\nThe chapter's [Basic Risk Concepts](/bar/business-analysis-prospective/risk-management#basic-risk-concepts) section defines each term and shows Bear Co.'s appetite statement beside its CFO's currency tolerance.",
+      "followups": [
+        "Which COSO component covers defining risk appetite?",
+        "What happens when residual risk exceeds tolerance?",
+        "How does the board's appetite guide management's tolerances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01405.mcq-explain-choices": 1,
+    "MCQ-BAR-01405.mcq-concept": 1
+  }
+}

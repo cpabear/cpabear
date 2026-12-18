@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00824",
+  "hash": "dd330b866245",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00824.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is restricting and logging direct access to the DBMS. A database administrator who can update the ledger's tables directly works beneath the application, so only a control at the database layer reaches that risk.\n\n**Lowering the approval threshold to $5,000.** The approval rule runs inside the application. A change made directly in the database management system never passes through the application, so it escapes the rule at any threshold. The mistake is strengthening a control that the risk goes around.\n\n**Reviewing the application's log of posted entries.** The application logs the entries posted through its screens. A direct update to a table is not posted through any screen, so it never appears in that log.\n\n**Adding edit checks to the entry screens.** Edit checks screen data entered through the application. Like the approval rule and the log, they are bypassed by a change made in the DBMS itself.\n\n**Restricting and logging direct access to the DBMS.** This is the answer. Limiting who holds administrator rights in the database management system reduces the chance of an improper change, and logging what those administrators do leaves a trace that someone can review.\n\nThe $10,000 approval threshold is a fact the answer does not use. All three wrong choices strengthen application controls, and the lesson is that application controls cannot reach a person who works beneath the application.",
+      "followups": [
+        "Who else could bypass the application's controls?",
+        "Why list administrators at every layer of the stack?",
+        "What does a database management system do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00824.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the technology stack and the idea that each layer has its own controls. The stack runs from physical hardware and facilities, through virtualization, the operating system, and middleware, up to applications and data, and each layer depends on the ones below it.\n\nMiddleware is the layer between the operating system and the application: software that provides common services so that each application does not have to build them. The most important kind for an accountant is the database management system (DBMS), which stores the application's data, enforces rules on it, and controls access to it.\n\nThe control rule follows from the layers. Controls in the application, such as approvals, edit checks, and an entry log, apply only to activity that goes through the application. A database administrator who can change data directly in the DBMS bypasses all of them, just as an operating system administrator could. So access to the DBMS is restricted and its activity logged, and an auditor reviewing access lists who holds administrator rights at each layer: the application, the DBMS, and the operating system.\n\nApplied to Bear: the approval of entries over $10,000 and the entry log are application controls, and the administrator's direct table updates go around both. The fitting control is at the DBMS layer: restrict who holds administrator rights there and log their activity.\n\nSee [Middleware and the Technology Stack](/isc/information-systems/it-infrastructure#middleware-and-the-technology-stack).",
+      "followups": [
+        "Which layer sits directly below the operating system?",
+        "How do cloud service models relate to the stack?",
+        "Is integration software middleware too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00824.mcq-explain-choices": 1,
+    "MCQ-ISC-00824.mcq-concept": 1
+  }
+}

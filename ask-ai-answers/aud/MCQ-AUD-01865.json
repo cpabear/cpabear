@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01865",
+  "hash": "a3b8dd655d2a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01865.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to obtain evidence, such as a confirmation, that the city reported. When management says it has already made a report the law requires, GAGAS has the auditor corroborate that claim before relying on it, and report directly only if it cannot.\n\n**Obtain evidence, such as a confirmation, that the city reported.** This is the answer. The auditor obtains evidence, such as a confirmation from the outside party, here the state inspector general, that the report was filed. If the evidence confirms it, the city has met its legal duty and the firm has nothing to report outside the city.\n\n**Accept the city manager's statement and take no further action.** The city manager's word is only management's assertion, and GAGAS requires the auditor to corroborate a claim that the matter has already been reported. The mistake is treating the claim as settled without evidence.\n\n**Report management's failure to those charged with governance.** This is the first step when management fails to meet a legal requirement to report. Here the city manager says the city has reported, and the firm has no evidence that it has not. The firm tests the claim first; only an actual failure would go to those charged with governance.\n\n**Report the suspected fraud directly to the state inspector general.** Reporting directly comes at the end of the process, not the start. The auditor reports directly if it cannot corroborate that the city reported, or if the city still does not report as soon as practicable after the auditor tells those charged with governance. The firm has not yet tried to corroborate the claim.\n\nThe $80,000 amount and how far along the audit is do not change the requirement.",
+      "followups": [
+        "What if the inspector general has no record of a report?",
+        "When must an auditor report directly to a funding agency?",
+        "Does the reporting duty end if the firm is dismissed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01865.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a GAGAS auditor must take findings outside the audited entity. The idea: normally an auditor's duty of confidentiality keeps findings inside the client. But public money is at stake in a government audit, so GAGAS makes sure that fraud or noncompliance reaches the outside parties who need to know, even if management drags its feet.\n\nThe rule names two situations. First, management fails to meet a legal or regulatory requirement to report a matter to specified external parties: the auditor tells those charged with governance and, if the entity still does not report as soon as practicable, reports directly to the parties the law specifies. Second, management fails to take timely and appropriate steps on fraud or noncompliance that is likely to have a material effect and involves government funding: the auditor tells those charged with governance and, if the entity still does not act, reports the failure to the funding agency. When management says it has already reported, the auditor obtains evidence, such as a confirmation from the outside party, to corroborate the claim, and reports directly if it cannot.\n\nApplied here: state law requires Bear City to report suspected fraud in state programs to the state inspector general, and the city manager says the city has done so. The firm's next step is to corroborate that claim, for example by confirming with the inspector general's office.\n\nThe chapter covers both situations in [Reporting Findings Directly to Outside Parties](/aud/attestation-and-review-engagements/governmental-auditing#reporting-findings-directly-to-outside-parties).",
+      "followups": [
+        "Why doesn't confidentiality stop the auditor from reporting outside?",
+        "Who receives the report when management ignores grant fraud?",
+        "Must the firm tell the city council before reporting outside?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01865.mcq-explain-choices": 1,
+    "MCQ-AUD-01865.mcq-concept": 1
+  }
+}

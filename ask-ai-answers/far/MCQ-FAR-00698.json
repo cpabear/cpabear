@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00698",
+  "hash": "dbddd93c01fa",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00698.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $137,174. The expected present value technique weights each outcome by its probability, then discounts that expected cash flow with risk reflected once, here in the 8% rate that includes the risk premium: 20% × $50,000 + 60% × $150,000 + 20% × $300,000 = $160,000, and $160,000 × 0.857339 = $137,174.\n\n**$128,601.** This discounts the most likely amount: $150,000 × 0.857339 = $128,601. Discounting a single most likely amount is the discount rate adjustment technique. The expected present value technique discounts the probability-weighted expected cash flow, $160,000.\n\n**$137,174.** This is the answer. The expected cash flow is $10,000 + $90,000 + $60,000 = $160,000, discounted for two years at the 8% risk-adjusted rate.\n\n**$142,890.** This discounts a simple average of the three outcomes: ($50,000 + $150,000 + $300,000) ÷ 3 = $166,667, and $166,667 × 0.857339 = $142,890. The outcomes are not equally likely, so each must be weighted by its probability.\n\n**$147,929.** This discounts the expected cash flow at the 4% risk-free rate: $160,000 × 0.924556 = $147,929. Risk must be reflected once, and the expected cash flows carry no risk adjustment of their own, so the rate must include the risk premium. The risk-free rate would be right only after deducting a risk adjustment from the cash flows.",
+      "followups": [
+        "When would the 4% risk-free rate be the right rate?",
+        "How does the discount rate adjustment technique differ?",
+        "Why isn't the most likely amount used here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00698.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the expected present value technique, used when the amount or timing of cash flows is uncertain.\n\nThe idea: rather than bet on one outcome, average all of them, weighting each by how likely it is. That **expected cash flow** is then discounted, with market participants' risk reflected exactly once, in one of two ways:\n\n| Where the risk goes | Cash flows | Rate |\n|---|---|---|\n| In the rate | Expected cash flows, unadjusted | Risk-free rate plus a risk premium |\n| In the cash flows | Expected cash flows less a risk adjustment | Risk-free rate |\n\nCounting risk twice, or leaving it out, misstates fair value. The other technique in the chapter, the **discount rate adjustment technique**, instead discounts the single most likely set of cash flows at a rate that includes a risk premium.\n\nFor Kodiak's investment:\n\n- Expected cash flow: 20% × $50,000 + 60% × $150,000 + 20% × $300,000 = $10,000 + $90,000 + $60,000 = $160,000\n- The cash flows carry no risk adjustment, so the rate is the 8% that includes the premium: $160,000 × 0.857339 = $137,174\n\nThe most likely amount, $150,000, plays no part in this technique. See [Expected Cash Flows](/far/special-topics-and-transactions/fair-value-measurement#expected-cash-flows).",
+      "followups": [
+        "What does a risk adjustment to the cash flows look like?",
+        "Which technique fits cash flows with uncertain timing?",
+        "How did the chapter's one-year contract example work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00698.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Weight each outcome by its probability.**\n   - 20% × $50,000 = $10,000\n   - 60% × $150,000 = $90,000\n   - 20% × $300,000 = $60,000\n2. **Add them for the expected cash flow.** $10,000 + $90,000 + $60,000 = $160,000.\n3. **Choose the rate.** The expected cash flow has no risk adjustment of its own, so discount at the 8% rate that includes the risk premium, not the 4% risk-free rate.\n4. **Choose the factor.** A single amount in two years calls for the present value of $1 for two periods at 8%: 0.857339.\n5. **Discount.** $160,000 × 0.857339 = $137,174.24, or $137,174 rounded.\n\nThe answer is $137,174.\n\nOn the exam, check that risk is counted once: a risk-adjusted rate with unadjusted cash flows, or the risk-free rate with risk-adjusted cash flows, never both and never neither.",
+      "followups": [
+        "How would I deduct a risk adjustment instead?",
+        "Why is a simple average of the outcomes wrong?",
+        "Does the most likely amount ever matter for fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00698.mcq-explain-choices": 1,
+    "MCQ-FAR-00698.mcq-concept": 1,
+    "MCQ-FAR-00698.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01456",
+  "hash": "2b6a2a1728bf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01456.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is debit accounts payable and credit accounts receivable. A correcting entry compares what was recorded with what should have been recorded and fixes only the difference.\n\n**Debit accounts payable; credit accounts receivable.** This is the answer. The payment should have been recorded as a debit to accounts payable and a credit to cash. The bookkeeper got the credit to cash right but debited accounts receivable. Crediting accounts receivable removes the wrong debit, and debiting accounts payable records the reduction of the debt that was missed. Cash is already right, so the entry leaves it alone.\n\n**Debit accounts payable; credit cash.** This records the payment a second time. Cash was credited on December 18, so another credit would understate cash by $4,500, and accounts receivable would still be overstated.\n\n**Debit accounts receivable; credit accounts payable.** This runs the wrong way. Accounts receivable is already $4,500 too high, and so is accounts payable, so this entry would make both errors twice as large.\n\n**Debit supplies expense; credit accounts receivable.** This fixes the receivable but charges the payment to expense. The supplies were recorded as an asset when Bear bought them, so paying for them settles the payable. Moving the supplies used to expense is a separate adjusting entry, based on the count.\n\nThe correcting entry touches two balance sheet accounts, which an adjusting entry never does. It fixes an error rather than updating timing.",
+      "followups": [
+        "What adjusting entry does the $1,200 supplies count call for?",
+        "How did the error affect total assets before correction?",
+        "Can a correcting entry ever involve cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01456.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a correcting entry and an adjusting entry. An adjusting entry updates timing at period-end, so that revenues and expenses land in the period they belong to. A correcting entry fixes a mistake, such as a transaction posted to the wrong account.\n\nThe two look different. An adjusting entry always pairs one income statement account with one balance sheet account and never involves cash. A correcting entry can take any shape: it may involve cash, and it may touch two balance sheet accounts or two income statement accounts. To build one, compare the entry that was made with the entry that should have been made, and record only the difference.\n\nApplied to Bear: the payment to the supplier should have been\n\n```journal\nDr. Accounts payable[l] 4,500\n    Cr. Cash[a] 4,500\n```\n\nThe bookkeeper debited accounts receivable instead. The credit to cash was right, so the correction moves the debit: debit accounts payable and credit accounts receivable for $4,500. Both are balance sheet accounts, a shape no adjusting entry has.\n\nThe supplies count belongs to a different task. Moving the supplies used to expense is an adjusting entry, because it updates timing rather than fixing a mistake.\n\nSee [Correcting Entries Are Different](/far/accounting-basics/adjusting-journal-entries#correcting-entries-are-different).",
+      "followups": [
+        "Can an adjusting entry ever credit cash?",
+        "How do I tell a correcting entry from an adjustment quickly?",
+        "When is an error corrected under the error correction rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01456.mcq-explain-choices": 1,
+    "MCQ-FAR-01456.mcq-concept": 1,
+    "MCQ-FAR-01456.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01749",
+  "hash": "c89d05dc208e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01749.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the nature of the predecessor's emphasis-of-matter paragraph. When a predecessor audited the prior period and its report is not reissued, the successor describes that report in an other-matter paragraph, including any emphasis-of-matter or other-matter paragraph it contained.\n\n**Honeycomb & Hollow's own opinion on the Year 1 statements.** The mistake is assuming that every year presented must carry the current auditor's opinion. Honeycomb & Hollow did not audit Year 1, so it has no basis for an opinion on it. Its opinion covers Year 2, and the other-matter paragraph reports what the predecessor said about Year 1.\n\n**That Honeycomb & Hollow assumes no responsibility for Year 1.** This borrows the wording for a prior period that no CPA audited, reviewed, or compiled. Cub's Year 1 statements were audited by another firm, so the paragraph describes that audit and its report rather than disclaiming responsibility for unaudited statements.\n\n**The nature of the predecessor's emphasis-of-matter paragraph.** This is the answer. The other-matter paragraph states that other auditors audited Year 1, gives the date of their report (March 8, Year 2) and the type of opinion (unmodified), and describes the nature of the emphasis-of-matter paragraph on the lawsuit. Had the opinion been modified, it would also give the reasons.\n\n**That Honeycomb & Hollow relied in part on the predecessor's work.** Reviewing the predecessor's documentation is part of Honeycomb & Hollow's own work on opening balances. The paragraph describes the predecessor's report, not the successor's procedures.",
+      "followups": [
+        "What if the predecessor had issued a qualified opinion on Year 1?",
+        "How would an issuer's filing handle the predecessor's audit?",
+        "What does the paragraph say if Year 1 was only reviewed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01749.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the other-matter paragraph says when a predecessor audited the prior period and its report is not reissued.\n\nIn plain English, comparative statements show two years, but the current auditor audited only one. Readers need to know who audited the other year and what that auditor concluded, because the predecessor's report is not in front of them. The other-matter paragraph fills that gap.\n\nThe rule: an other-matter paragraph refers to a matter other than those presented or disclosed in the statements that is relevant to users' understanding of the audit, the auditor's responsibilities, or the report. When the prior period was audited by a predecessor whose report is not reissued, the paragraph states that the prior period was audited by other auditors and gives the date of their report, the type of opinion (with the reasons, if it was modified), and the nature of any emphasis-of-matter or other-matter paragraph in that report.\n\nApplied to Cub: another firm audited Year 1, its report dated March 8, Year 2, expressed an unmodified opinion and included an emphasis-of-matter paragraph on an uncertain lawsuit, and the predecessor will not reissue it. Honeycomb & Hollow's other-matter paragraph reports those facts, including the nature of the lawsuit paragraph. Its own opinion covers only Year 2, and its review of the predecessor's documentation is part of its own audit, so the paragraph does not mention it.\n\nThe chapter's table of required other-matter paragraphs, with a predecessor example, is in [When an Other-Matter Paragraph Is Required](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#when-an-other-matter-paragraph-is-required).",
+      "followups": [
+        "When must the report include an alert restricting its use?",
+        "What does the paragraph say about required supplementary information?",
+        "Is other information in the annual report an other-matter paragraph?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01749.mcq-explain-choices": 1,
+    "MCQ-AUD-01749.mcq-concept": 1
+  }
+}

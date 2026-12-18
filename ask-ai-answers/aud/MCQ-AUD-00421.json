@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00421",
+  "hash": "4f70b75bdb19",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00421.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is timing. The review covers every rejected shipment, is performed by an independent supervisor, and resolves every item, but it happens about three weeks after each month's books are closed, and the corrections are recorded in the following month.\n\n**Coverage.** The log captures every rejected shipment, and the supervisor reviews all of them, so the control reaches the whole population.\n\n**Performer.** The billing supervisor is independent of shipping, so she is not checking her own work.\n\n**Timing.** This is the answer. A control is effectively designed only if it operates early and often enough for errors to be corrected before they reach the statements. Shipments rejected in late December would be corrected only after the year's books are closed, so they would be missing from the year-end statements, misstating the completeness and cutoff of revenue and receivables. Even performed perfectly, the review comes too late.\n\n**Follow-up.** Every rejected record is investigated and corrected, so follow-up is sound. The problem is when that happens.\n\nAn interface is a hand-off between systems, where transactions can be lost, so reviewing its error log is a sensible control. It just needs to run before the books close.",
+      "followups": [
+        "How would the auditor respond to the late corrections?",
+        "Is a timing gap a design or an operating deficiency?",
+        "How does this compare with a shipments-not-invoiced review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00421.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines hand-offs between systems with timing, one of the design questions.\n\nWhenever transactions move from one system to another, some can be lost or rejected. An interface error log captures the rejects, and a review of the log that corrects each one is a sensible control over the completeness of what reaches the ledger.\n\nBut a control is effectively designed only if, operated as prescribed, it can prevent, or detect and correct, a material misstatement. Detection that comes after the statements are prepared is too late to correct them. That is the timing question: does the control operate early and often enough for errors to be corrected before they reach the statements?\n\nKodiak's review against the design questions:\n\n| Design question | Kodiak's error-log review |\n|---|---|\n| Coverage | Every rejected shipment |\n| Performer | Billing supervisor, independent of shipping |\n| Follow-up | Every record corrected |\n| Timing | About three weeks after each month's close, corrected in the following month |\n\nThe timing gap matters most at year-end. Shipments rejected in late December would be corrected after the year closes, so they would be missing from the year-end revenue and receivables, a completeness and cutoff misstatement. Because the gap lies in how the control is set up, not in a failure to perform it, it is a design weakness. See [Is the Control Effectively Designed?](/aud/internal-control/controls-in-business-processes#is-the-control-effectively-designed).",
+      "followups": [
+        "What should Kodiak change to fix the timing?",
+        "What substantive work covers late-December shipments?",
+        "Which design question did Sloth's 15% match fail?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00421.mcq-explain-choices": 1,
+    "MCQ-AUD-00421.mcq-concept": 1,
+    "MCQ-AUD-00421.mcq-remember": 1
+  }
+}

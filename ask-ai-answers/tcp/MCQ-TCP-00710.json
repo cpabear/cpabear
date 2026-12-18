@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00710",
+  "hash": "8f2147a3ef7b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00710.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $91,000. Blake resold the land within 2 years, so Riley is treated as receiving the lesser of the resale price or the contract price, less what she had already received, and that amount is taxed at her 70% gross profit percentage.\n\n**$91,000.** This is the answer. Riley's gross profit percentage is ($200,000 - $60,000) ÷ $200,000 = 70%, and she reported 70% × $50,000 = $35,000 in 2026. Blake's $180,000 resale price is less than the $200,000 contract price, so Riley is treated as having received $180,000 - $50,000 = $130,000 in 2027, and recognizes 70% × $130,000 = $91,000.\n\n**$105,000.** This uses the $200,000 contract price: 70% × ($200,000 - $50,000) = $105,000. The amount treated as received is the lesser of the resale price or the contract price, and here the $180,000 resale price is lower.\n\n**$117,250.** This taxes the March 2027 installment on top of the deemed payment: $91,000 + 70% × $37,500 = $117,250. Payments received by the end of the year count toward the amount treated as received, so the $37,500 is already inside the $130,000 and is not taxed twice.\n\n**$126,000.** This applies the 70% to the whole resale price: 70% × $180,000 = $126,000. The $50,000 Riley received and reported in 2026 is subtracted first.\n\nAfter 2027, Blake's remaining installments are not taxed until his total payments exceed $180,000, so only the last $20,000 he pays brings any more gain: 70% × $20,000 = $14,000. In all, Riley recognizes $35,000 + $91,000 + $14,000 = $140,000, her full gross profit.",
+      "followups": [
+        "What if Blake had resold the land in April 2028?",
+        "What if Blake resold for $220,000 instead?",
+        "What exceptions would have protected Riley's deferral?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00710.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second disposition rule for related party installment sales.\n\nIn plain English, a family could use an installment sale to defer tax while still cashing out: the parent sells to the child on a long note, and the child resells to an outsider for cash right away. The family has the cash, but the parent's gain would trickle in over years. The second disposition rule stops this by treating the parent as paid when the child resells.\n\nThe rule: if a related buyer resells the property within **2 years** of the first sale, the original seller is treated as receiving, at the time of the resale, the **lesser of the resale price or the original contract price**, minus the payments already received. Payments received by the end of that year count toward the amount treated as received. The exceptions are narrow: a resale after the death of either party, an involuntary conversion, or a showing that neither sale had a principal purpose of avoiding tax.\n\nApplied to Riley:\n\n| Item | Amount |\n|---|---:|\n| Gross profit percentage ($140,000 ÷ $200,000) | 70% |\n| Lesser of $180,000 resale price or $200,000 contract price | $180,000 |\n| Less payments received in 2026 | (50,000) |\n| Treated as received in 2027 (includes the $37,500 installment) | $130,000 |\n| 2027 gain (70% × $130,000) | $91,000 |\n\nThat is why the answer is $91,000. See [Related Party Installment Sales](/tcp/property-transactions/gains-and-losses-on-asset-disposition#related-party-installment-sales).",
+      "followups": [
+        "Who counts as a related buyer for this rule?",
+        "Why is the resale price capped at the contract price?",
+        "Would a resale after Riley's death accelerate the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00710.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gross profit percentage.** ($200,000 - $60,000) ÷ $200,000 = 70%.\n2. **Record the 2026 gain.** 70% × $50,000 = $35,000, already reported.\n3. **Check the resale.** Blake, Riley's son, resold on January 10, 2027, within 2 years of the March 1, 2026, sale, and no exception applies.\n4. **Find the amount treated as received.** The lesser of the $180,000 resale price or the $200,000 contract price: $180,000.\n5. **Subtract earlier payments.** $180,000 - $50,000 = $130,000 treated as received in 2027. The $37,500 paid on March 1, 2027, is part of this amount, not extra.\n6. **Compute the 2027 gain.** 70% × $130,000 = $91,000.\n\nAnswer: $91,000.\n\nUnder the second disposition rule, total what the seller is treated as having received by year-end, then subtract what was already taxed. An actual installment in the same year is inside that total.",
+      "followups": [
+        "How much gain does Riley recognize in 2028?",
+        "When will Riley's next taxable installment arrive?",
+        "What if Blake had resold for only $90,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00710.mcq-explain-choices": 1,
+    "MCQ-TCP-00710.mcq-concept": 1,
+    "MCQ-TCP-00710.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00134",
+  "hash": "097d39fe5c15",
+  "answers": [
+    {
+      "id": "MCQ-REG-00134.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $88,000. Cub substantially performed in good faith, so it recovers the unpaid contract price less Bear's damages for the defect: $400,000 - $300,000 - $12,000 = $88,000.\n\n**$0.** This treats the carpet as a material breach that excuses Bear from paying anything more. A slightly lower grade of carpet, installed through an honest oversight in a building finished on time, is a minor deviation. Cub substantially performed, so Bear must pay the price less its damages.\n\n**$88,000.** This is the answer. The contract price is $400,000, and Bear has paid $300,000, leaving $100,000 unpaid. Bear's damages are the $12,000 cost of replacing the carpet, so Cub recovers $100,000 - $12,000 = $88,000.\n\n**$100,000.** This is the unpaid price with nothing deducted. Substantial performance lets Cub recover the contract price, but minus damages for minor defects, and the wrong carpet is one.\n\n**$388,000.** This deducts the $12,000 from the full $400,000 price, $400,000 - $12,000, but forgets that Bear has already paid $300,000 in progress payments.\n\nCub's $350,000 cost to build is there to distract. Recovery under substantial performance runs from the contract price, not from Cub's cost; the cost only shows Cub's profit on the job.",
+      "followups": [
+        "What would make the carpet a material breach?",
+        "How does perfect tender differ from substantial performance?",
+        "Can Bear simply withhold the cost of the carpet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00134.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the common law standard of performance, which governs construction contracts like this one.\n\nIn plain English, a builder who finishes the job in good faith, with only minor flaws, has done what it promised. It would be harsh to let the owner keep a nearly perfect building and pay nothing more because the carpet is a grade too low. So the law lets the builder collect the price and gives the owner money for the flaw.\n\nThe rule: under the common law, a party who has substantially performed in good faith has met its obligation and may recover the contract price, minus damages for minor defects. A material breach, by contrast, excuses the other party from performing and gives it a claim for damages. For sales of goods, the UCC applies a perfect tender rule instead.\n\nApply it here. Cub finished on time, and the wrong carpet was an honest oversight that costs $12,000 to fix in a $400,000 building. That is substantial performance, not a material breach, so Bear's duty to pay continues. Cub recovers the $400,000 - $300,000 = $100,000 still unpaid, less the $12,000 cost of replacing the carpet: $88,000. See [Conditions and the Standard of Performance](/reg/business-law/contracts#conditions-and-the-standard-of-performance).",
+      "followups": [
+        "What if Cub had used the cheaper carpet on purpose?",
+        "What is a condition precedent?",
+        "What does anticipatory repudiation let a party do?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00134.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide the standard.** This is a construction contract, so the common law applies. The carpet is a minor deviation, made in good faith, in a building finished on time, so Cub substantially performed and Bear's duty to pay continues.\n2. **Find the unpaid price.** $400,000 contract price - $300,000 of progress payments = $100,000.\n3. **Find Bear's damages.** The cost to replace the carpet with the grade specified: $12,000.\n4. **Compute Cub's recovery.** $100,000 - $12,000 = $88,000.\n5. **Set aside what does not count.** Cub's $350,000 cost does not enter the computation. Recovery is measured from the contract price, not from Cub's cost.\n\nOn the exam, subtract both what the owner has already paid and the cost of fixing the defect. Missing either one leads to a wrong choice.",
+      "followups": [
+        "What if Bear had paid only $200,000 so far?",
+        "What if replacing the carpet cost $20,000?",
+        "Does substantial performance apply to a sale of goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00134.mcq-explain-choices": 1,
+    "MCQ-REG-00134.mcq-concept": 1,
+    "MCQ-REG-00134.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00944",
+  "hash": "2b41085cc942",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00944.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to confirm that it will advise Bear when an unasserted claim may need disclosure. The letter states management's understanding that the lawyer will advise and consult with Bear when the lawyer concludes that an unasserted claim may call for disclosure, and it asks the lawyer to confirm that understanding specifically to the auditor.\n\n**Confirm that it will advise Bear when an unasserted claim may need disclosure.** This is the answer. For unasserted claims, management lists the ones it considers probable of assertion, the lawyer comments only where its views differ, and then the letter asks for this confirmation. The lawyer's confirmation of the understanding is what gives the auditor comfort that unlisted claims would surface.\n\n**List every unasserted claim it knows of, with its evaluation of each one.** The letter does not ask for this. Volunteering claims that no one has made would compromise the lawyer's duty of confidentiality to Bear and could invite claims that might otherwise never be brought. That is the reason unasserted claims are handled differently from pending litigation, where the lawyer is asked whether management's list is complete.\n\n**Estimate the possible loss on each unasserted claim it considers remote.** The letter covers only the unasserted claims management lists: those probable of assertion that, if asserted, would have at least a reasonable possibility of an unfavorable outcome. Remote matters are not part of the request at all.\n\n**Ignore unasserted claims, since only claims already asserted can require disclosure.** Under ASC 450, an unasserted claim may require disclosure when assertion is probable and an unfavorable outcome is reasonably possible, so the letter has a whole section for them. Bear's letter lists one, the tent poles shipped to Polar Inc.",
+      "followups": [
+        "How does the lawyer respond about pending litigation instead?",
+        "Why would listing unasserted claims harm Bear?",
+        "Which unasserted claims does management include in the letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00944.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the audit inquiry letter treats claims that no one has asserted yet.\n\nThe auditor wants comfort that no significant claim is hiding from the financial statements. For lawsuits already filed or threatened, the lawyer can simply say whether management's list is complete. Unasserted claims are different: if a lawyer volunteered claims that no one has made, it would breach the confidentiality owed to the client and could hand a claim to someone who might never have brought it.\n\nSo the letter splits the two:\n\n| Matter | Who lists it | What the lawyer is asked |\n|---|---|---|\n| Pending or threatened litigation | Management, with its evaluation | Comment where its views differ, and say whether the list is complete |\n| Unasserted claims probable of assertion | Management, with its evaluation | Comment where its views differ, and confirm it will advise Bear when an unasserted claim may need disclosure |\n\nThe confirmation in the last cell is the key. Management states its understanding that, whenever the lawyer has formed a professional conclusion that Bear should disclose or consider disclosing a possible claim, the lawyer will advise and consult with Bear. The letter asks the lawyer to confirm that understanding specifically to the auditor. Because a lawyer who has agreed to raise such matters with the client would raise any that call for disclosure, the confirmation gives the auditor comfort without the lawyer breaking confidentiality.\n\nThat is why the lawyer is asked to confirm that it will advise Bear when an unasserted claim may need disclosure, not to list or estimate claims itself. See [Audit Inquiry Letter to Legal Counsel](/aud/completing-the-audit-and-reporting/sample-audit-letters#audit-inquiry-letter-to-legal-counsel).",
+      "followups": [
+        "What makes the tent pole matter an unasserted claim?",
+        "Can management ask the lawyer to prepare the litigation list?",
+        "What if the lawyer refuses to respond at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00944.mcq-explain-choices": 1,
+    "MCQ-AUD-00944.mcq-concept": 1,
+    "MCQ-AUD-00944.mcq-remember": 1
+  }
+}

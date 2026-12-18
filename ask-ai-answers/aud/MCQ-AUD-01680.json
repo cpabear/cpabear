@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01680",
+  "hash": "38d21f962ceb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01680.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a binding sale contract for $4,600,000 closing next month. A plan alleviates substantial doubt only if it is probable that it will be effectively implemented and probable that it will mitigate the conditions within the look-ahead period, and the contract is the only choice that shows both.\n\n**An independent appraisal valuing the center at $5,000,000.** The appraisal suggests the center could raise enough to repay the $4,000,000 loan, which speaks to whether the proceeds will be enough. But with no buyer, it gives little evidence that a sale will actually happen before the loan is due.\n\n**A binding sale contract for $4,600,000 closing next month.** This is the answer. A committed buyer makes it probable that the plan will be implemented, and $4,600,000 arriving next month covers the $4,000,000 loan due in six months, so it is probable that the plan will mitigate the condition in time. The center is free of any lien, so no restriction blocks the sale.\n\n**Board minutes that authorize management to look for a buyer.** Authorization shows intent, not a commitment. The auditor looks for commitments rather than intentions, and with no buyer identified, it is not yet probable that the sale will take place.\n\n**Management's written representation that it intends to sell.** The auditor does obtain written representations about management's plans and their feasibility, but they support other evidence rather than replace it. A statement of intent from management is the weakest evidence of the four.\n\nThe larger sales staff is a fact the rule does not use.",
+      "followups": [
+        "What if the bank held a lien on the distribution center?",
+        "What does the auditor examine for a plan to refinance?",
+        "Would a sale closing after the loan's due date work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01680.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates management's plans once conditions raise substantial doubt.\n\n**The idea.** A plan only helps if it will actually happen and actually fix the problem in time. So the auditor looks for commitments from outside parties, not management's hopes or intentions.\n\n**The rule.** Under ASC 205-40 and AU-C 570, management's plans alleviate substantial doubt only if it is probable that they will be effectively implemented and probable that, once implemented, they will mitigate the conditions within the look-ahead period. For a plan to sell assets, the auditor asks three questions:\n\n1. Are the assets marketable?\n2. Are there restrictions on selling them?\n3. Will the proceeds be enough?\n\nThe auditor also obtains written representations from management about its plans and their feasibility, and communicates the going concern findings to those charged with governance. Representations add to the evidence but do not substitute for it.\n\n**Applied here.** Polar owes $4,000,000 in six months. The distribution center is free of any lien, so nothing restricts a sale. A binding contract for $4,600,000 closing next month shows that the center is marketable, since a buyer has committed, and that the proceeds cover the loan before it is due. An appraisal speaks only to value, board authorization only to intent, and a written representation only to what management says. Only the contract makes both parts of the test probable.\n\nSee [Evaluating Management's Plans](/aud/completing-the-audit-and-reporting/going-concern#evaluating-managements-plans).",
+      "followups": [
+        "Must Polar still disclose the conditions if the plan works?",
+        "How does the auditor evaluate a plan based on a forecast?",
+        "What if the plan were to issue new shares instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01680.mcq-explain-choices": 1,
+    "MCQ-AUD-01680.mcq-concept": 1
+  }
+}

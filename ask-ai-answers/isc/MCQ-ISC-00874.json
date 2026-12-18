@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00874",
+  "hash": "2b847eca56e2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00874.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is documentation of the review and its follow-up. A compensating control in a small IT department has to leave evidence that it happened, and Kodiak's CFO deletes the reports and keeps no notes.\n\n**Documentation of the review.** This is the gap. A sound design has the reviewer follow up on any change without a match and document the review, so there is evidence that it happened. With no signed or annotated report and no record of the questions and answers, Kodiak cannot show that the review was performed, which changes were questioned, or how they were resolved. An auditor has nothing to inspect or reperform, so the control cannot be relied on.\n\n**A reviewer from outside IT.** Kodiak already has this. The CFO works outside IT and has the authority to question the IT staff, which is what the design needs.\n\n**A report from the system's own log.** Also in place. The report comes straight from the system's log, which the IT staff cannot edit or switch off without a trace, and is emailed directly to the CFO. A list prepared by IT itself would be the weakness, because it would show only the changes IT chose to list.\n\n**A review before each deployment.** Not required. When duties cannot be separated, the compensating control is usually detective, performed after the fact. A monthly review of every production change is the usual design.\n\nKodiak has the right source and the right reviewer. The fix is simple: the CFO signs and files each month's report, notes the changes she questioned, and records how each was resolved.",
+      "followups": [
+        "Why can't the IT staff prepare the change list?",
+        "Would peer review between the two IT employees work?",
+        "What should the system's change log include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00874.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests compensating controls when a small IT department cannot segregate duties.\n\nThe idea: segregation of duties assumes there are enough people to split the work. With one or two IT employees, the person who writes or installs a change often also moves it into production. When duties cannot be separated, a compensating control, usually a detective one performed by someone independent of IT, is designed to catch an unauthorized change after the fact.\n\nThe rule: the usual design has three parts.\n\n1. The system records every change to production, including program changes, parameter changes, and new or changed user accounts, in a log the IT staff cannot edit or switch off without that being recorded.\n2. Someone outside IT with enough authority, such as the controller or the CFO, receives a report from that log each month and matches every change to an approved change request.\n3. The reviewer follows up on any change without a match and documents the review, so there is evidence that it happened.\n\nApplied to Kodiak: the first two parts are in place. The report comes straight from the system's log, and the CFO matches each change and asks about any without a request. The third part is only half there: she follows up, but keeps nothing. A control that leaves no evidence cannot be shown to have operated, so neither management nor an auditor can rely on it.\n\nSee [Compensating Controls in Small IT Departments](/isc/information-systems/change-management#compensating-controls-in-small-it-departments).",
+      "followups": [
+        "Which changes should the system log capture?",
+        "Is a compensating control preventive or detective?",
+        "What evidence would an auditor inspect for this review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00874.mcq-explain-choices": 1,
+    "MCQ-ISC-00874.mcq-concept": 1
+  }
+}

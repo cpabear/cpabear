@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01547",
+  "hash": "d32ffbcbd974",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01547.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. The part of a replacement award included in the consideration transferred is the fair-value-based measure of the acquiree's award times the precombination service completed, divided by the greater of the total service period and the original service period.\n\n**$200,000.** This is the answer. The total service period is 2 years before the combination plus 3 after, or 5 years, which is greater than the original 4. The portion is $500,000 × 2/5 = $200,000.\n\n**$220,000.** This applies 2/5 to the $550,000 value of Bear's replacement options. The precombination portion is measured from the acquiree's award. Any excess of the replacement's value over the acquiree award's value is compensation cost after the combination.\n\n**$250,000.** This divides by the original 4-year service period: $500,000 × 2/4. Bear's replacement extends vesting to 5 years in total, and the denominator is the greater of the total and original periods, so it is 5.\n\n**$500,000.** This includes the whole value of Panda's options, as if they were fully vested. The employees still owe 3 years of service, and part of the award pays for that future service.\n\nThe rest of the replacement's value, $550,000 - $200,000 = $350,000, is compensation cost Bear recognizes over the 3 years of postcombination service.",
+      "followups": [
+        "What if the replacement options vested immediately?",
+        "What if Panda's options were already fully vested?",
+        "How does the $200,000 affect goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01547.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests replacement share-based awards, one of the transactions ASC 805 separates from the business combination.\n\nThe idea: when Bear swaps its options for Panda's, it pays for two things. Part of the swap pays Panda's employees for service already given to Panda, which is part of the price for Panda. The rest pays for service they will give Bear after the deal, which is Bear's compensation cost.\n\nThe rule: when the acquirer is obligated to replace the acquiree's awards, the part included in the consideration transferred is the fair-value-based measure of the acquiree's award times the precombination service completed, divided by the greater of the total service period and the original service period. The total service period is the service before and after the combination. Everything else in the replacement award's value, including any excess of its value over the acquiree award's value, is compensation cost after the combination.\n\nApplied to Bear: the employees had served 2 of the original 4 years, and Bear's options require 3 more, so the total is 5 years. The greater of 5 and 4 is 5. The consideration includes $500,000 × 2/5 = $200,000, and the remaining $550,000 - $200,000 = $350,000 is compensation cost over the next 3 years. Because Bear extended vesting, more of the value is attributed to service after the combination.\n\nThe chapter explains the rule in [Transactions Separate from the Business Combination](/bar/technical-accounting-combinations-and-reporting/business-combinations#transactions-separate-from-the-business-combination).",
+      "followups": [
+        "How are payments to sellers who stay on treated?",
+        "What happens to the $50,000 excess value?",
+        "What if employees had completed all 4 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01547.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find precombination service completed.** 2 years.\n2. **Find the total service period.** 2 years before plus 3 years after = 5 years.\n3. **Pick the denominator.** The greater of the 5-year total and the 4-year original period: 5 years.\n4. **Compute the consideration portion.** $500,000 (Panda's award) × 2/5 = $200,000.\n5. **Compute the compensation portion.** $550,000 (Bear's award) - $200,000 = $350,000, recognized over the 3 remaining years.\n\n$200,000 goes in the consideration transferred. On the exam, always start from the acquiree's award value, and compare the total and original service periods before you divide.",
+      "followups": [
+        "How much compensation cost does Bear recognize in Year 1?",
+        "What if the replacement vested after only 1 more year?",
+        "Does this $200,000 increase goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01547.mcq-explain-choices": 1,
+    "MCQ-BAR-01547.mcq-concept": 1,
+    "MCQ-BAR-01547.mcq-steps": 1
+  }
+}

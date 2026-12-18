@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01550",
+  "hash": "9e95c4942e1b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01550.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. A bargain purchase gain is the excess of the fair value of the identifiable net assets over the consideration transferred, and contingent consideration is part of the consideration at its acquisition-date fair value.\n\n**$0.** This counts the earn-out at its $120,000 maximum, making the consideration $820,000, more than the $800,000 of net assets, so the deal seems to produce goodwill instead. Contingent consideration is measured at fair value, which already reflects the chance of paying. Its $50,000 fair value is what enters the comparison.\n\n**$20,000.** This adds the $30,000 of legal fees to the consideration: $800,000 - ($750,000 + $30,000). Acquisition-related costs are expensed as incurred; they are not part of the price paid and play no part in measuring goodwill or a gain.\n\n**$50,000.** This is the answer. The consideration is $700,000 + $50,000 = $750,000, and the gain is $800,000 - $750,000 = $50,000, recognized in earnings on August 1 after the reassessment.\n\n**$100,000.** This leaves out the earn-out: $800,000 - $700,000. Contingent consideration is recognized at its acquisition-date fair value as part of the consideration transferred, whatever the probability of payment.\n\nThe required reassessment matters here: before recognizing any gain, Grizzly must check that it has identified every asset and liability and review how it measured them. The facts say it has, so the $50,000 is a gain in earnings, all attributed to Grizzly.",
+      "followups": [
+        "What if the earn-out's fair value rises to $80,000 later?",
+        "Why must Grizzly reassess before recognizing the gain?",
+        "How would an 80% purchase change the gain calculation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01550.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests bargain purchases, the rare case in which an acquirer pays less than the fair value of what it gets.\n\nThe idea: a forced or distressed sale can leave the acquirer with net assets worth more than the price. Because that can also signal a valuation mistake, the standard makes the acquirer double-check before it records a gain.\n\nThe rules:\n\n- **When it arises.** A bargain purchase occurs when the fair value of the identifiable net assets exceeds the consideration transferred plus the fair value of any NCI and of any previously held interest.\n- **Reassess first.** The acquirer must reassess whether it has identified every asset and liability and review the procedures it used to measure them.\n- **Recognize the rest.** Any excess remaining after that review is a gain in earnings on the acquisition date, attributed to the acquirer.\n- **Consideration at fair value.** Contingent consideration is part of the consideration transferred at its acquisition-date fair value, whatever the probability of payment. Acquisition costs are expensed and stay out.\n\nApplied to Grizzly: the consideration is $700,000 of cash plus the earn-out at its $50,000 fair value, or $750,000, not the $120,000 maximum. After reassessment, the net assets are confirmed at $800,000, so the gain is $800,000 - $750,000 = $50,000. The $30,000 of legal fees is expensed separately.\n\nThe chapter's Sloth Security example in [Bargain Purchase](/bar/technical-accounting-combinations-and-reporting/business-combinations#bargain-purchase) shows the journal entry for a gain.",
+      "followups": [
+        "What journal entry records this bargain purchase?",
+        "How is the earn-out remeasured after August 1?",
+        "What would pushdown accounting do with this gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01550.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the consideration.** Cash of $700,000 plus the earn-out at its acquisition-date fair value, $50,000: $750,000. Ignore the $120,000 maximum.\n2. **Set aside the legal fees.** The $30,000 is expensed and does not enter the calculation.\n3. **Confirm the net assets.** After reassessment, identifiable net assets are $800,000.\n4. **Compare.** $800,000 - $750,000 = $50,000 excess of net assets over consideration.\n5. **Classify.** With no NCI or previously held interest, the excess is a bargain purchase gain, recognized in earnings on August 1, Year 1.\n\nThe gain is $50,000. On the exam, build the consideration first, at fair value and without deal costs, then compare it with the net assets to see whether you have goodwill or a gain.",
+      "followups": [
+        "What if the earn-out's fair value were $110,000?",
+        "How would an NCI enter this comparison?",
+        "Where are the legal fees reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01550.mcq-explain-choices": 1,
+    "MCQ-BAR-01550.mcq-concept": 1,
+    "MCQ-BAR-01550.mcq-steps": 1
+  }
+}

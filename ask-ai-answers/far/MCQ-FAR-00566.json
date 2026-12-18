@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00566",
+  "hash": "1fca79f62c5e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00566.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,000. An operating lease's single lease cost spreads the total net cost of the lease evenly over the term, and a lease incentive reduces that total.\n\n**$28,000.** This subtracts the whole incentive from Year 1: $36,000 - $8,000. The incentive reduces the total cost of the lease, which is spread over all four years, not taken in the year it is received.\n\n**$34,000.** This is the answer. Total payments are 4 × $36,000 = $144,000. Less the $8,000 incentive, the net cost is $136,000, and $136,000 ÷ 4 = $34,000 a year.\n\n**$36,000.** This is the annual payment, which ignores the incentive. With no incentive or initial direct costs, straight-line cost would equal the level payment, but the $8,000 received lowers it.\n\n**$38,000.** This adds the incentive, as if it were an initial direct cost: ($144,000 + $8,000) ÷ 4. Initial direct costs are paid by the lessee and increase the cost of the lease; an incentive is received from the lessor and decreases it.\n\nThe $127,654 present value and the 5% rate are there to distract. They measure the liability and the ROU asset ($127,654 - $8,000 = $119,654), not the straight-line cost.",
+      "followups": [
+        "What if the lessor paid the incentive in Year 2 instead?",
+        "What is Kodiak's Year 1 interest on the liability?",
+        "How much is the ROU asset amortized in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00566.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a lease incentive affects an operating lease's cost. A lease incentive is a payment from the lessor to the lessee, such as cash to sign the lease. It makes the lease cheaper overall, so it lowers the cost recognized over the whole term, not just in the year received.\n\nThe rule: an operating lease's single lease cost is the total cost of the lease spread evenly over its term. Total cost is the lease payments, plus initial direct costs, less lease incentives. On the balance sheet, an incentive received at commencement reduces the ROU asset.\n\n| Item | Amount |\n|---|--:|\n| Lease payments (4 × $36,000) | $144,000 |\n| Less: lease incentive received | (8,000) |\n| Total cost of the lease | $136,000 |\n| Straight-line lease cost ($136,000 ÷ 4) | $34,000 |\n\nThe ROU asset starts at $127,654 - $8,000 = $119,654. Because that smaller asset is amortized against the same liability, the incentive comes back as lower lease cost each year: $8,000 ÷ 4 = $2,000 a year below the $36,000 payment.\n\nThat is why Year 1 lease cost is $34,000. See [Year 1: Payment and Expense](/far/special-topics-and-transactions/lease-accounting#year-1-payment-and-expense).",
+      "followups": [
+        "What is the ROU asset at the end of Year 1?",
+        "How would a $4,000 commission change the lease cost?",
+        "Does a finance lease treat the incentive differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00566.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the lease payments.** 4 × $36,000 = $144,000.\n2. **Subtract the incentive.** $144,000 - $8,000 = $136,000 of total cost.\n3. **Spread it straight-line.** $136,000 ÷ 4 = $34,000 a year.\n4. **Set the present value aside.** The $127,654 liability and the 5% rate measure the balance sheet amounts, not the straight-line cost. The ROU asset starts at $127,654 - $8,000 = $119,654.\n\nYear 1 lease cost is $34,000.\n\nOn the exam, sort each extra cost by who pays it. If the lessee pays it (an initial direct cost), add it to the total; if the lessor pays it (an incentive), subtract it. Then divide by the lease term.",
+      "followups": [
+        "How is the $8,000 incentive recorded at commencement?",
+        "Does the incentive change the lease liability?",
+        "What would lease cost be in Year 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00566.mcq-explain-choices": 1,
+    "MCQ-FAR-00566.mcq-concept": 1,
+    "MCQ-FAR-00566.mcq-steps": 1
+  }
+}

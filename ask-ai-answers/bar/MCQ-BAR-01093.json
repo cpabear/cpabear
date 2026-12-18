@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01093",
+  "hash": "0f4218be3ece",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01093.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,625,000. Total fund balance is $1,500,000 + $400,000 = $1,900,000, and the reclassifications only move amounts within it. At year-end $75,000 is nonspendable and $200,000 is assigned, so unassigned is $1,900,000 - $75,000 - $200,000 = $1,625,000.\n\n**$1,125,000.** This leaves the park commitment in place: $1,625,000 - $500,000 = $1,125,000. The council rescinded the commitment by ordinance in November, the same type of formal action that created it, which moved the $500,000 back to unassigned. Nothing is committed at December 31.\n\n**$1,625,000.** This is the answer. The excess of revenues over expenditures raises total fund balance to $1,900,000. The commitment and its rescission cancel out, the earmark moves $200,000 to assigned, and the inventory moves $75,000 to nonspendable.\n\n**$1,700,000.** This leaves the supplies inventory in unassigned: $1,625,000 + $75,000 = $1,700,000. Inventory is not in spendable form, so $75,000 of fund balance is nonspendable.\n\n**$1,825,000.** This leaves the finance director's earmark in unassigned: $1,625,000 + $200,000 = $1,825,000. An official the council has authorized can assign fund balance; no ordinance is needed.",
+      "followups": [
+        "What if the council had never rescinded the park commitment?",
+        "Why doesn't the rescission count as revenue?",
+        "What if the council had committed $300,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01093.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how reclassification entries work: they move amounts between fund balance classifications without touching total fund balance.\n\nThe idea: a classification describes why part of fund balance is constrained. When the council commits money, or an official earmarks it, or inventory builds up, the government has not spent or earned anything. It has only relabeled part of its existing fund balance. So each entry debits one fund balance account and credits another.\n\nThe rule: a reclassification never involves revenues or expenditures and never changes total fund balance; it changes only the mix. Bear City's four reclassifications:\n\n```journal\nDr. Fund Balance (Unassigned)[e] 500,000\nCr. Fund Balance (Committed)[e] 500,000\n```\n\n```journal\nDr. Fund Balance (Unassigned)[e] 200,000\nCr. Fund Balance (Assigned)[e] 200,000\n```\n\n```journal\nDr. Fund Balance (Committed)[e] 500,000\nCr. Fund Balance (Unassigned)[e] 500,000\n```\n\n```journal\nDr. Fund Balance (Unassigned)[e] 75,000\nCr. Fund Balance (Nonspendable)[e] 75,000\n```\n\nAdding up the changes to unassigned fund balance:\n\n| Event | Change | Unassigned after |\n|---|--:|--:|\n| January 1 balance | | $1,500,000 |\n| Excess of revenues over expenditures | $400,000 | 1,900,000 |\n| Park commitment | (500,000) | 1,400,000 |\n| Technology earmark | (200,000) | 1,200,000 |\n| Park commitment rescinded | 500,000 | 1,700,000 |\n| Supplies inventory | (75,000) | 1,625,000 |\n\nTotal fund balance ends at $1,900,000: $75,000 nonspendable, $200,000 assigned, and $1,625,000 unassigned. See [Journal Entries for Reclassifications](/bar/governmental-transactions-and-items/fund-balances-and-components#journal-entries-for-reclassifications).",
+      "followups": [
+        "How is the $400,000 excess closed to fund balance?",
+        "Why does inventory reduce unassigned under the consumption method?",
+        "What entry would cancel the technology earmark?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01093.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find total fund balance.** $1,500,000 + $400,000 excess of revenues over expenditures = $1,900,000. The reclassifications do not change this total.\n2. **Settle the commitment.** The council committed $500,000 in March and rescinded it in November. Committed at year-end: $0.\n3. **Record the assignment.** The finance director's earmark, under delegated authority, is assigned: $200,000.\n4. **Record the nonspendable amount.** Supplies of $75,000 on hand at December 31 under the consumption method: nonspendable $75,000.\n5. **Compute the residual.** $1,900,000 - $75,000 - $200,000 = $1,625,000.\n\nThe answer is $1,625,000.\n\nOn the exam, when a stem lists both a commitment and its later rescission, cancel them out first, then work only with what is in place at year-end.",
+      "followups": [
+        "What if the rescission had come in January of Year 3?",
+        "What journal entry records the supplies at year-end?",
+        "How would the answer change with $100,000 of supplies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01093.mcq-explain-choices": 1,
+    "MCQ-BAR-01093.mcq-concept": 1,
+    "MCQ-BAR-01093.mcq-steps": 1
+  }
+}

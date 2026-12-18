@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00235",
+  "hash": "332848796871",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00235.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Fair value; contribution revenue.\" A business that receives a donated asset records it at fair value on the date of donation and recognizes the same amount as contribution revenue, or a gain.\n\n**Foundation's carrying amount; contribution revenue.** This carries over the donor's $300,000 book value. What the foundation paid for the building, less its depreciation, says nothing about what Grizzly received. The building is measured at its $500,000 fair value on March 1, Year 2.\n\n**Fair value; additional paid-in capital.** The measurement is right, but the credit treats the gift as an investment by owners. The foundation is not one of Grizzly's owners and receives no shares, so the contribution is reported in income, not equity.\n\n**Fair value; contribution revenue.** This is the answer. Grizzly records the building at $500,000 and recognizes $500,000 of contribution revenue:\n\n```journal\nMar 1, Year 2\nDr. Building[a] 500,000\nCr. Contribution revenue[r] 500,000\n```\n\n**No amount; disclosure in the notes only.** This reads historical cost too literally: Grizzly paid nothing, so the building would seem to have no cost. But the building is a resource Grizzly controls and uses in its operations, so it is recognized as an asset, at fair value.\n\nThe $420,000 assessed value for property taxes is there to distract. A tax assessment is not fair value, and neither it nor the foundation's carrying amount is used.",
+      "followups": [
+        "Why isn't the donation recorded in equity?",
+        "How will Grizzly depreciate the donated building?",
+        "Do government grants to businesses follow this same rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00235.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a business accounts for an asset it receives as a gift. The idea: Grizzly paid nothing, but it now controls a building worth $500,000, and its financial statements should show that resource and the increase in net assets that came with it.\n\nThe rule, which the chapter takes from ASC 958-605 (it covers contributions received by business entities as well as by not-for-profit entities): a business that **receives** a donated asset records it at **fair value** on the date of donation and recognizes **contribution revenue** (or a gain) for the same amount.\n\nThe question has two parts, and the rule answers both:\n\n- **Measurement.** Fair value is the measure of what Grizzly received. The foundation's $300,000 carrying amount reflects the foundation's own history, and the $420,000 assessed value is a property tax figure. Neither is used.\n- **The credit.** The donor is not an owner, so the gift is not a capital contribution. It increases Grizzly's income as contribution revenue.\n\n```journal\nMar 1, Year 2\nDr. Building[a] 500,000\nCr. Contribution revenue[r] 500,000\n```\n\nFrom then on, $500,000 is the building's cost basis, and Grizzly depreciates it over its useful life like any other building. So the answer is fair value; contribution revenue. See [Donated Assets](/far/assets/property-plant-and-equipment#donated-assets).",
+      "followups": [
+        "Why doesn't the assessed value count as fair value?",
+        "When does Grizzly start depreciating the building?",
+        "How would a not-for-profit record the same gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00235.mcq-explain-choices": 1,
+    "MCQ-FAR-00235.mcq-concept": 1,
+    "MCQ-FAR-00235.mcq-remember": 1
+  }
+}

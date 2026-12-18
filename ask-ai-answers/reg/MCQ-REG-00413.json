@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00413",
+  "hash": "0081125960fc",
+  "answers": [
+    {
+      "id": "MCQ-REG-00413.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,400. Nora paid $43,000 of state and local taxes but deducted only the $40,400 cap, so $43,000 - $40,400 = $2,600 was never deducted. The first $2,600 of her $5,000 refund reverses that excess and is not income. The other $5,000 - $2,600 = $2,400 reverses a deduction that reduced her tax.\n\n**$0.** This treats the whole refund as returning tax Nora never deducted. Only the first $2,600 does. Had she paid $5,000 less, her taxes would have been $38,000, below the cap, and her deduction would have been $40,400 - $38,000 = $2,400 smaller.\n\n**$2,400.** This is the answer. Her itemized deductions exceeded the standard deduction by $62,000 - $16,100 = $45,900, far more than $2,400, so the lesser-of test does not reduce it further.\n\n**$2,600.** This is the part of the refund that reverses tax paid above the cap. That tax was never deducted, so this is the part that is not income.\n\n**$5,000.** This ignores the SALT cap and treats the whole refund as a recovery of deducted tax. Nora deducted only $40,400 of her $43,000, so part of the refund merely returns tax that gave her no deduction.\n\nThe order matters because a smaller tax bill would have used up the nondeductible excess first and reached the deduction only after the excess was gone.",
+      "followups": [
+        "What if Nora's refund had been only $2,000?",
+        "What if Nora had paid exactly $40,400 of tax?",
+        "Why doesn't the standard deduction limit the taxable amount here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00413.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the tax benefit rule when the SALT cap limited the deduction.\n\nThe tax benefit rule (§111) makes a recovery income only to the extent the earlier deduction reduced tax. Under the SALT cap, tax paid above the cap was never deducted, so the part of a refund that merely reverses that excess is not income.\n\nThe clearest way to see it is to ask what Nora's deduction would have been if she had paid $5,000 less tax:\n\n| Scenario | Taxes paid | Deduction (cap $40,400) |\n|---|---:|---:|\n| As actually paid | $43,000 | $40,400 |\n| Without the refunded $5,000 | 38,000 | 38,000 |\n| Difference | $5,000 | $2,400 |\n\nOnly $2,400 of the refund changed her deduction. The first $2,600 cut the excess above the cap, which never reduced her tax.\n\nThen the usual lesser-of test applies: the taxable part cannot exceed the amount by which itemized deductions exceeded the standard deduction. Nora's excess was $62,000 - $16,100 = $45,900, so it does not limit the $2,400.\n\nShe includes $2,400 in 2027. See [The Tax Benefit Rule](/reg/taxation-of-individuals/gross-income#the-tax-benefit-rule).",
+      "followups": [
+        "How does the rule work when taxes are under the cap?",
+        "What if Nora had taken the standard deduction?",
+        "What other recoveries does the tax benefit rule cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00413.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the tax never deducted.** $43,000 paid - $40,400 cap = $2,600.\n2. **Apply the refund to that excess first.** $5,000 - $2,600 = $2,400 is left to reverse deducted tax.\n3. **Check by comparing deductions.** Without the refunded $5,000, Nora's taxes would have been $43,000 - $5,000 = $38,000, all deductible because it is under the cap. Her deduction would have been $40,400 - $38,000 = $2,400 smaller, which confirms step 2.\n4. **Run the lesser-of test.** Itemized deductions over the standard deduction: $62,000 - $16,100 = $45,900. Lesser of $2,400 or $45,900 = $2,400.\n5. **Report it in the year received.** $2,400 of income in 2027.\n\nThe SALT step comes before the lesser-of test: first remove the part of the refund that reverses tax above the cap, then test what is left.",
+      "followups": [
+        "What if Nora's refund had been $8,000?",
+        "What if she had paid $41,000 of tax?",
+        "What if she had paid $45,400 of tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00413.mcq-explain-choices": 1,
+    "MCQ-REG-00413.mcq-concept": 1,
+    "MCQ-REG-00413.mcq-steps": 1
+  }
+}

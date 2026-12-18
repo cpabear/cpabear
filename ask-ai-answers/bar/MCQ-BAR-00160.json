@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00160",
+  "hash": "6b3b56560d9f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00160.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,200 unfavorable. The labor mix variance compares each grade's actual hours with its share of the actual total hours at the standard mix, priced at standard rates.\n\n**$3,000 unfavorable.** This is the labor yield variance. The 500 jobs allow 500 × 4 = 2,000 hours, and the department used 700 + 1,400 = 2,100. The extra 100 hours × the $30 weighted-average standard rate (25% × $48 + 75% × $24) = $3,000 U. It measures total hours, not the proportions.\n\n**$4,200 favorable.** The amount is right, but the direction is reversed. The department leaned on the costlier master technicians: 700 of 2,100 hours is a third, against a standard 25%. More of the expensive grade raises cost, so the variance is unfavorable.\n\n**$4,200 unfavorable.** This is the answer. At the standard mix, 2,100 hours would be 525 master technician hours and 1,575 apprentice hours. Masters: (700 - 525) × $48 = $8,400 U. Apprentices: (1,400 - 1,575) × $24 = $4,200 F. Net, $4,200 U.\n\n**$7,200 unfavorable.** This is the whole labor efficiency variance, comparing each grade with its standard hours for 500 jobs (500 master and 1,500 apprentice): (700 - 500) × $48 = $9,600 U, and (1,400 - 1,500) × $24 = $2,400 F. It combines the $4,200 mix variance with the $3,000 yield variance.\n\nThe $50 actual rate for master technicians is there to distract. Mix and yield are priced at standard rates, so the extra $2 an hour belongs in the labor rate variance: 700 × ($50 - $48) = $1,400 U for the master technicians.",
+      "followups": [
+        "Why might a manager staff jobs with more master technicians?",
+        "How does the labor yield variance differ from efficiency?",
+        "What would a favorable labor mix variance suggest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00160.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the labor mix variance, which treats grades of staff the way the materials mix variance treats ingredients.\n\nWhen a job can be done by workers at different pay grades, the standard sets both how many hours a job should take and how those hours should be split among the grades. Staffing with more of the expensive grade costs more even if the total hours are right. So the labor efficiency variance splits in two:\n\n- **Labor mix variance:** sum over grades of (actual hours - total actual hours × standard mix %) × standard rate.\n- **Labor yield variance:** (total actual hours - total standard hours allowed) × weighted-average standard rate.\n\nBoth use standard rates, so what the workers were actually paid stays in the labor rate variance.\n\n| Grade | Actual hours | 2,100 at standard mix | Standard rate | Mix variance |\n|---|---:|---:|---:|---:|\n| Master technician | 700 | 525 | $48 | $8,400 U |\n| Apprentice | 1,400 | 1,575 | $24 | $4,200 F |\n| Total | 2,100 | 2,100 | | $4,200 U |\n\nGrizzly spent a third of its hours on master technicians against a standard 25%, and the richer staffing cost $4,200 at standard rates. It also took 100 hours more than the 2,000 allowed, a $3,000 unfavorable yield variance, so the more senior crew did not even save time. See [Labor Mix and Yield Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#labor-mix-and-yield-variances).",
+      "followups": [
+        "Where does the $50 actual master rate show up?",
+        "How do mix and yield add to labor efficiency?",
+        "Who should answer for an unfavorable labor mix variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00160.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the actual hours.** 700 + 1,400 = 2,100 hours.\n2. **Split them at the standard mix.** Master technicians 2,100 × 25% = 525 hours; apprentices 2,100 × 75% = 1,575 hours.\n3. **Price each grade's difference at its standard rate.** Masters: (700 - 525) × $48 = 175 × $48 = $8,400, unfavorable. Apprentices: (1,400 - 1,575) × $24 = -175 × $24 = $4,200, favorable.\n4. **Net them.** $8,400 U - $4,200 F = $4,200 unfavorable.\n\nThe answer is $4,200 unfavorable.\n\nNeither the 500 jobs nor the 4-hour standard enters the mix variance; they give the 2,000 hours allowed for the yield variance. The $50 actual rate enters neither; it belongs to the rate variance. On the exam, with two grades the hours that move between them always offset (175 more of one, 175 fewer of the other), so a shift toward the higher rate is unfavorable.",
+      "followups": [
+        "What is the department's labor yield variance?",
+        "Why don't the 500 jobs affect the mix variance?",
+        "What if apprentices had worked all 2,100 hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00160.mcq-explain-choices": 1,
+    "MCQ-BAR-00160.mcq-concept": 1,
+    "MCQ-BAR-00160.mcq-steps": 1
+  }
+}

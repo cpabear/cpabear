@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00489",
+  "hash": "dd0f23703a3e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00489.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"One whose main activity is running a public restaurant.\" The operational test requires an organization's primary activities to further its exempt purposes, and a commercial restaurant does not.\n\n**One whose main activity is running a public restaurant.** This is the answer. A restaurant open to the public is a commercial business, and when it is the main activity, the organization is not operated exclusively for exempt purposes. Spending the profits on education would not change that.\n\n**One that sells textbooks to its own students at cost.** Selling textbooks to its students furthers its educational purpose, so it is consistent with the operational test.\n\n**One that pays its teachers what comparable schools pay.** Reasonable pay for services is not private inurement, so it does not cause the organization to fail the test.\n\n**One that lobbies on education bills as a minor part of its work.** Lobbying that is not a substantial part of the organization's activities is allowed.\n\nAll four have articles that limit their purposes to educational purposes and dedicate their assets to other §501(c)(3) organizations, so all four pass the organizational test. That rules out the paper test and leaves the operational test, where only the restaurant fails.",
+      "followups": [
+        "Would a small restaurant on the side still fail the test?",
+        "What if the teachers were paid double the going rate?",
+        "What does the organizational test require of the articles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00489.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the operational test, the second of the two tests for §501(c)(3) status, and how it differs from the organizational test.\n\nThe organizational test reads the documents. The operational test looks at conduct: the organization must be operated exclusively for exempt purposes, which in practice means its primary activities further those purposes and no more than an insubstantial part of its activities does not. \"Exclusively\" does not mean 100%. Some lobbying, some unrelated business, and fair pay are all consistent with it. A commercial business that becomes the main thing the organization does is not.\n\n| Organization | Activity | Operational test |\n|---|---|---|\n| Public restaurant | A commercial business as the main activity | Fails |\n| Textbooks at cost to students | Furthers education | Passes |\n| Teachers paid comparable salaries | Reasonable pay, not inurement | Passes |\n| Minor lobbying on education bills | Insubstantial lobbying | Passes |\n\nAll four pass the organizational test, because their articles limit their purposes and dedicate their assets on dissolution, so the question is entirely about conduct. The restaurant organization fails because its primary activity is commercial, and what it does with the profits does not matter. See [Organizational and Operational Tests](/tcp/entity-tax-compliance/tax-exempt-organizations#organizational-and-operational-tests).",
+      "followups": [
+        "What is private inurement?",
+        "When does lobbying cause an organization to fail this test?",
+        "How would a minor restaurant's profits be taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00489.mcq-explain-choices": 2,
+    "MCQ-TCP-00489.mcq-concept": 2,
+    "MCQ-TCP-00489.mcq-remember": 1
+  }
+}

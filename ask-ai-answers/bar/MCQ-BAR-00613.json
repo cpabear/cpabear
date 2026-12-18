@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00613",
+  "hash": "f73f74e2e457",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00613.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000,000. Pushdown accounting carries Bear's new basis into Panda's separate statements: identifiable net assets at their $1,700,000 fair value plus the goodwill Bear recognized, $2,000,000 - $1,700,000 = $300,000. Net assets, and so total equity, are $1,700,000 + $300,000 = $2,000,000, the price Bear paid. Bear's bank loan stays out.\n\n**$500,000.** This pushes Bear's $1,500,000 bank loan down to Panda: $2,000,000 - $1,500,000. Debt the acquirer takes on to buy the acquiree appears in the acquiree's statements only if the acquiree itself is obligated on it, for example as a joint borrower. Panda is not a party to the loan and does not guarantee it.\n\n**$1,200,000.** This keeps Panda's historical carrying amounts, as if it had not elected pushdown accounting. With the election, Panda reports the new basis Bear established.\n\n**$1,700,000.** This writes the identifiable net assets up to fair value but leaves out goodwill. Under pushdown accounting, the acquiree's statements include the goodwill the acquirer recognized.\n\n**$2,000,000.** This is the answer.",
+      "followups": [
+        "What if Panda had co-signed Bear's bank loan?",
+        "Would a bargain purchase change Panda's equity?",
+        "What if Panda had not elected pushdown accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00613.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what pushdown accounting carries into the acquiree's own statements.\n\nThe idea: the acquisition method gives the acquiree's assets and liabilities new values in the acquirer's consolidated statements. Pushdown accounting, which the acquiree may elect when an acquirer obtains control, puts the same new basis in the acquiree's separate statements.\n\nWhat carries down:\n\n- the identifiable assets and liabilities at the amounts the acquirer recognized, and\n- the goodwill the acquirer recognized.\n\nWhat does not:\n\n- a bargain purchase gain, which the acquiree records in additional paid-in capital instead, and\n- the acquirer's acquisition debt, unless the acquiree itself is obligated on it under other standards.\n\n| Panda's separate balance sheet | Without pushdown | With pushdown |\n|---|---:|---:|\n| Identifiable net assets | $1,200,000 | $1,700,000 |\n| Goodwill | 0 | 300,000 |\n| Total equity | $1,200,000 | $2,000,000 |\n\nHere, with 100% acquired and goodwill rather than a bargain purchase, Panda's equity equals the price Bear paid. Bear's $1,500,000 loan is Bear's obligation; Panda neither borrowed nor guaranteed it, so it does not appear in Panda's statements. See [Pushdown Accounting](/bar/technical-accounting-combinations-and-reporting/business-combinations#pushdown-accounting).",
+      "followups": [
+        "Why would an acquiree choose pushdown accounting?",
+        "Is the pushdown election ever irrevocable?",
+        "How does pushdown treat an earn-out Bear owes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00613.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the new basis for the net assets.** Identifiable net assets at fair value: $1,700,000.\n2. **Compute Bear's goodwill.** $2,000,000 - $1,700,000 = $300,000.\n3. **Push the goodwill down too.** Net assets in Panda's statements: $1,700,000 + $300,000 = $2,000,000.\n4. **Decide on the loan.** Panda is not obligated on Bear's $1,500,000 loan, so it stays out.\n5. **Equity equals net assets.** Total equity: $2,000,000.\n\nThe answer is $2,000,000.\n\nOn the exam, remember that pushdown brings the goodwill along but leaves the acquirer's own debt behind unless the acquiree is obligated on it.",
+      "followups": [
+        "When can Panda make the pushdown election?",
+        "How much goodwill does Bear report in consolidation?",
+        "What if Panda's net assets were worth $2,100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00613.mcq-explain-choices": 1,
+    "MCQ-BAR-00613.mcq-concept": 1,
+    "MCQ-BAR-00613.mcq-steps": 1
+  }
+}

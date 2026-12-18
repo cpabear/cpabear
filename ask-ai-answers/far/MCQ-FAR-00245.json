@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00245",
+  "hash": "36027b17dd10",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00245.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $528,000. The depletion rate spreads the mine's full cost, less the land's residual value, over the estimated tons, and only the depletion on ore sold reaches cost of goods sold.\n\nThe depletion base is $4,800,000 + $600,000 + $400,000 - $300,000 = $5,500,000, and the rate is $5,500,000 / 2,500,000 tons = $2.20 a ton.\n\n**$489,600.** This leaves out the $400,000 asset retirement obligation: ($4,800,000 + $600,000 - $300,000) / 2,500,000 = $2.04 a ton, × 240,000 tons. The present value of the required restoration costs is part of the cost of the mine, so it is depleted with the rest.\n\n**$528,000.** This is the answer: 240,000 tons sold × $2.20 = $528,000.\n\n**$556,800.** This does not subtract the land's $300,000 residual value: ($4,800,000 + $600,000 + $400,000) / 2,500,000 = $2.32 a ton, × 240,000 tons. Only the cost Kodiak will not recover is depleted.\n\n**$660,000.** This is the depletion on all 300,000 tons extracted: 300,000 × $2.20. Depletion is a product cost: it is charged to inventory as ore is extracted and moves to cost of goods sold only as the ore is sold. The $132,000 on the 60,000 unsold tons stays in ending inventory.\n\nThe $1,000,000 undiscounted restoration cost is there to distract. The asset retirement obligation enters the cost at its $400,000 present value.",
+      "followups": [
+        "Where does the depletion on unsold tons appear?",
+        "What journal entry records Year 1 depletion?",
+        "Why is the obligation recorded at present value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00245.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **depletion**, the way the cost of a natural resource is allocated as it is extracted. The idea: a mine is used up ton by ton, so its cost is spread over the tons it holds, using a units-of-production approach.\n\nThe rule:\n\nDepletion per unit = (cost + development costs + restoration costs - residual value) / total estimated units\n\nTwo parts of the formula matter here:\n\n- **Restoration costs** enter at the present value of the asset retirement obligation, $400,000, not the $1,000,000 undiscounted amount.\n- **Residual value**, what the land is worth after restoration, is subtracted, because Kodiak will recover it.\n\nFor Kodiak: ($4,800,000 + $600,000 + $400,000 - $300,000) / 2,500,000 = $5,500,000 / 2,500,000 = $2.20 a ton.\n\nThe second idea is that **depletion is a product cost**. It is charged to inventory as ore is extracted and becomes cost of goods sold when the ore is sold:\n\n| Ore | Tons | At $2.20 a ton |\n|---|---:|---:|\n| Extracted, charged to inventory | 300,000 | $660,000 |\n| Sold, to cost of goods sold | 240,000 | $528,000 |\n| Unsold, in ending inventory | 60,000 | $132,000 |\n\nSo Year 1 cost of goods sold includes $528,000 of depletion. See [Depletion of Natural Resources](/far/assets/property-plant-and-equipment#depletion-of-natural-resources).",
+      "followups": [
+        "What entry records depletion as ore is extracted?",
+        "How does an asset retirement obligation get into the mine's cost?",
+        "What happens to the $132,000 in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00245.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Build the depletion base.** Rights $4,800,000 + development $600,000 + asset retirement obligation at present value $400,000 - residual value $300,000 = $5,500,000.\n2. **Compute the rate.** $5,500,000 / 2,500,000 tons = $2.20 a ton.\n3. **Compute depletion for the year.** 300,000 tons extracted × $2.20 = $660,000, charged to inventory.\n4. **Move the sold part to cost of goods sold.** 240,000 tons sold × $2.20 = $528,000.\n5. **Leave the rest in inventory.** 60,000 unsold tons × $2.20 = $132,000.\n\nThe answer is $528,000.\n\nOn the exam, check whether the question asks for the year's depletion (tons extracted) or the depletion in cost of goods sold (tons sold). Both numbers are usually among the choices.",
+      "followups": [
+        "What if Kodiak had sold all 300,000 tons?",
+        "Why isn't the $1,000,000 undiscounted amount used?",
+        "How is depletion like units-of-production depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00245.mcq-explain-choices": 1,
+    "MCQ-FAR-00245.mcq-concept": 1,
+    "MCQ-FAR-00245.mcq-steps": 1
+  }
+}

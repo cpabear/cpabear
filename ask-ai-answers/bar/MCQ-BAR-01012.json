@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01012",
+  "hash": "71da54599230",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01012.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A schedule of changes in the total OPEB liability and related ratios.\" Grizzly's plan is not administered through a qualifying trust, so there are no plan assets to subtract, and its RSI is built around the total OPEB liability.\n\n**A schedule of changes in the net OPEB liability, net of the reserve.** The $2,000,000 sits in the general fund, and the board may spend it for any purpose. A qualifying trust requires contributions that are irrevocable, assets dedicated to paying benefits, and assets legally protected from creditors. Money the county sets aside on its own meets none of these, so it is not plan assets and does not reduce the liability.\n\n**A schedule comparing employer contributions with a required contribution.** A contribution schedule is presented only for a plan administered through a trust, when an actuarially determined, statutory, or contractual contribution exists. Grizzly pays premiums as they come due and makes no contributions to a trust.\n\n**A schedule of changes in the total OPEB liability and related ratios.** This is the answer. For a pay-as-you-go plan, the 10-year schedule shows the changes in the total OPEB liability, including the total OPEB liability as a percentage of covered-employee payroll, and a note states that no assets are accumulated in a trust that meets GASB 75's criteria.\n\n**A schedule of the liability at discount rates 1 percentage point higher and lower.** This sensitivity analysis, like the one for the health care cost trend rate, is a note disclosure, not RSI.",
+      "followups": [
+        "What would make the $2,000,000 count as plan assets?",
+        "What note accompanies the total OPEB liability schedule?",
+        "Is the health care trend rate sensitivity also a note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01012.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the fork in OPEB reporting: is the plan administered through a qualifying trust?\n\nThe idea: a liability can be reduced only by assets truly committed to paying it. Assets in a qualifying trust are; money the government can spend on anything else is not. So the trust question decides whether the government reports a net or a total OPEB liability, and the RSI follows from that.\n\nA trust qualifies when contributions are irrevocable, the assets are dedicated to paying benefits under the plan's terms, and the assets are legally protected from the creditors of the employer, the plan administrator, and the plan members.\n\n| | Qualifying trust | No qualifying trust |\n|---|---|---|\n| Liability | Net OPEB liability | Total OPEB liability |\n| First 10-year schedule | Changes in the net OPEB liability and related ratios | Changes in the total OPEB liability and related ratios |\n| Contribution schedule | When an actuarially determined, statutory, or contractual contribution exists | Not presented |\n| Note to the schedule | Factors that significantly affect trends | Also states that no assets are accumulated in a qualifying trust |\n\nGrizzly pays premiums from the general fund as they come due, and its $2,000,000 set-aside can be spent on anything, so it is not plan assets. With no qualifying trust, its RSI is a schedule of changes in the total OPEB liability and related ratios. See [OPEB Schedules (GASB 74 and 75)](/bar/governmental-financial-statements/required-supplementary-information#opeb-schedules-gasb-74-and-75).",
+      "followups": [
+        "How does a trust plan's RSI differ from this one?",
+        "Is pay-as-you-go funding common for retiree health?",
+        "Is this schedule built up prospectively like pensions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01012.mcq-explain-choices": 1,
+    "MCQ-BAR-01012.mcq-concept": 1,
+    "MCQ-BAR-01012.mcq-remember": 1
+  }
+}

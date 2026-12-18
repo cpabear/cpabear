@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01824",
+  "hash": "1699173d4e65",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01824.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is none: the auditor does not control who receives the report. The restricted-use alert tells readers who the report was written for; it does not make the auditor responsible for enforcing it.\n\n**Ask Polar to retrieve the copies.** This treats the auditor as the gatekeeper of distribution. The auditor is not responsible for controlling who actually receives a restricted-use report, so it has no duty to chase down copies.\n\n**Withdraw the report.** Distribution beyond the specified parties does not make the report or the statements wrong. The opinion on whether the statements are fairly presented under the loan agreement's provisions still stands, and nothing about the statements has changed.\n\n**Notify First National Bank.** No requirement calls for the auditor to tell the bank about Polar's distribution. The alert already speaks to every reader, the supplier included.\n\n**None, since it does not control who receives the report.** This is the answer. A report on contractual-basis statements must include an alert, in an other-matter paragraph usually headed Restriction on Use, stating that it is intended solely for the information and use of the specified parties and should not be used by anyone else. The supplier who reads it is told plainly that the report was not written for it. That warning is the protection the alert provides.\n\nThe alert exists because contractual-basis statements follow provisions written for the parties to the contract, so they are meaningful mainly to those parties. A supplier may not understand how the agreement's measurements differ from GAAP, which is what the alert warns about.",
+      "followups": [
+        "Which frameworks require a restricted-use alert?",
+        "Is the alert an emphasis-of-matter or other-matter paragraph?",
+        "Who are the specified parties in a regulatory-basis report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01824.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the restricted-use alert: when it is required, what it says, and what it does not do.\n\nThe idea: some special-purpose statements are written for particular readers, such as a lender or a regulator. The alert warns everyone else that the report was not prepared for them.\n\nThe rule: the report must include an alert restricting its use for statements on a contractual basis, and for statements on a regulatory basis unless they are intended for general use. No alert is required for the cash, tax, or other basis. The alert goes in an other-matter paragraph, usually headed Restriction on Use, and states that the report is intended solely for the information and use of the specified parties, such as the parties to the contract and the entity's management, and is not intended to be and should not be used by anyone else. The auditor is not responsible for controlling who actually receives a restricted-use report.\n\nPolar's statements follow the financial reporting provisions of its loan agreement, a contractual basis, so the report restricts use to Polar's board, its management, and First National Bank. When the chief financial officer hands a copy to a supplier, Honeycomb & Hollow has no duty to retrieve it, withdraw the report, or tell the bank. The alert itself tells the supplier that the report was not meant for it.\n\nThe chapter's section [When the Report Restricts Its Use](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#when-the-report-restricts-its-use) gives a sample alert for Polar's loan agreement.",
+      "followups": [
+        "Do tax-basis reports ever need a restricted-use alert?",
+        "What else does a contractual-basis report include?",
+        "When is a regulatory-basis report not restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01824.mcq-explain-choices": 1,
+    "MCQ-AUD-01824.mcq-concept": 1
+  }
+}

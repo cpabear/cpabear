@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00142",
+  "hash": "792e927df775",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00142.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is net rent from a house leased for a year to a tenant the owner chose. A rental activity is passive regardless of participation, unless the owner is a real estate professional who materially participates, and none of these owners is.\n\n**Dividends on Panda Industries stock.** Dividends are portfolio income, which is never passive, even though the owner does nothing to earn them.\n\n**Income from a cottage rented by the night, with 600 owner hours.** A property whose average customer use is 7 days or less is not a rental activity, so the ordinary material participation tests apply. Working 600 hours meets the 500-hour test, so the income is nonpassive.\n\n**Net rent from a building leased to an S corporation where the owner works full time.** Under the self-rental rule, net rental income from property rented to a business in which the owner materially participates is nonpassive, so it cannot absorb passive losses.\n\n**Net rent from a house leased for a year.** This is the answer. A one-year lease is a rental activity, and a rental activity is passive by definition. Choosing the tenant is active participation, which matters for the $25,000 allowance when a rental has a loss, but it does not make rental income nonpassive.",
+      "followups": [
+        "What if the cottage owner worked only 80 hours?",
+        "Would the self-rental rule apply to a rental loss?",
+        "How would real estate professional status change the house rent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00142.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how income is sorted into baskets, and the ways rental-type income can leave the passive basket.\n\nThe starting rules are broad: a rental activity is passive regardless of participation, and portfolio income, such as dividends and interest, is never passive. Between them sit exceptions that can make income from property nonpassive:\n\n| Income | Basket | Why |\n|---|---|---|\n| Dividends on stock | Portfolio | Portfolio income is never passive |\n| Cottage rented by the night, 600 hours | Nonpassive | An average stay of 7 days or less is not a rental; 600 hours meets the 500-hour test |\n| Building leased to the owner's S corporation | Nonpassive | Self-rental rule: net rent from property used in a business the owner materially participates in |\n| House leased for a year | Passive | A true rental activity, and the owner is not a real estate professional |\n\nOnly the last stays in the passive basket. Choosing the tenant is active participation, but active participation only opens the $25,000 allowance for rental losses; it does not change the character of rental income. The house would leave the passive basket only if the owner were a real estate professional who materially participated in it, and the question rules that out. See [Passive Activity Loss Rules (IRC §469)](/tcp/passive-activity-and-at-risk-loss-limitations/#passive-activity-loss-rules-irc-469).",
+      "followups": [
+        "Why does the self-rental rule cut only one way?",
+        "What counts as active participation in a rental?",
+        "Is interest on a savings account ever passive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00142.mcq-explain-choices": 1,
+    "MCQ-TCP-00142.mcq-concept": 1,
+    "MCQ-TCP-00142.mcq-remember": 1
+  }
+}

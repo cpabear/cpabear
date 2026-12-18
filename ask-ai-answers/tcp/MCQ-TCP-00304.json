@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00304",
+  "hash": "089185d34e51",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00304.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,500. The dividend from Cub Supply, a member, is excluded from income, so it gets no DRD. Polar and Panda are outside the group, so their dividends are included and get the regular DRD: 65% × $50,000 = $32,500 for Polar and 50% × $20,000 = $10,000 for Panda.\n\n**$42,500.** This is the answer: $32,500 + $10,000. Polar is owned 20% or more, so its dividend gets the 65% DRD. Panda is owned less than 20%, so its dividend gets 50%. The taxable income limit, measured on the group's $2,000,000 of CTI before the DRD, is far above $42,500, so it does not reduce the deduction.\n\n**$45,500.** This gives Panda's dividend the 65% DRD: $32,500 + 65% × $20,000 = $32,500 + $13,000. Bear Co. owns only 10% of Panda, and a payer owned less than 20% gets the 50% DRD.\n\n**$60,000.** This gives Polar's dividend a 100% DRD, as if Polar were a member: $50,000 + $10,000. Membership requires 80% ownership by vote and value, and 79% falls short. Polar is outside the group, so the regular 65% DRD applies.\n\n**$142,500.** This also claims a 100% DRD on Cub Supply's $100,000: $42,500 + $100,000. A dividend between members never enters CTI at all. It is excluded, and the parent reduces its basis in the paying member's stock instead. There is nothing to deduct.\n\nThe $2,000,000 of CTI is there only to show that the taxable income limit does not bind.",
+      "followups": [
+        "How does the Cub Supply dividend affect Bear Co.'s stock basis?",
+        "What if Bear Co. owned 80% of Polar?",
+        "When would the taxable income limit reduce the DRD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00304.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between an **excluded** intercompany dividend and a dividend that gets the **DRD**.\n\nIn plain English, a dividend from one member to another is like moving cash from one division of a company to another. It is not income at all, so the consolidated return simply leaves it out. A dividend from a corporation outside the group is real income to the group, and the DRD then relieves some or all of the extra layer of corporate tax, at the rate set by how much of the payer the group owns.\n\nThe rules from the chapter:\n\n| Payer | Treatment on the consolidated return |\n|---|---|\n| A member of the group (80% or more) | Excluded from income; no DRD; reduces the parent's basis in the payer's stock |\n| Owned 20% or more, but not a member | Included; 65% DRD |\n| Owned less than 20% | Included; 50% DRD |\n\nApplied here, Cub Supply's $100,000 is excluded. Polar, at 79%, is just short of membership, so its $50,000 is included with a 65% DRD of $32,500. Panda, at 10%, gets 50% × $20,000 = $10,000. The DRD is a consolidated item, measured on group totals, and its limit does not bind at $2,000,000 of CTI. The group's DRD is $42,500. See [Intercompany Dividends](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#intercompany-dividends).",
+      "followups": [
+        "Why doesn't the intercompany dividend count in the DRD limit?",
+        "Would Polar's dividend be different on separate returns?",
+        "What is an excess loss account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00304.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the dividends by payer.** Cub Supply is a member. Polar (79%) and Panda (10%) are outside the group.\n2. **Remove the member's dividend.** Cub Supply's $100,000 is excluded, with no DRD.\n3. **Compute Polar's DRD.** Owned 20% or more: 65% × $50,000 = $32,500.\n4. **Compute Panda's DRD.** Owned less than 20%: 50% × $20,000 = $10,000.\n5. **Add.** $32,500 + $10,000 = $42,500.\n6. **Check the taxable income limit.** It is measured on the group's $2,000,000 of CTI before the DRD, far above $42,500, so it does not apply.\n\nAnswer: $42,500.\n\nWatch for ownership just under a threshold. At 79%, Polar misses membership but clears 20%; at 19%, it would drop to the 50% rate.",
+      "followups": [
+        "What if Bear Co. owned 15% of Polar?",
+        "How would the answer change if CTI were $50,000?",
+        "Is the Polar dividend in adjusted CTI for charitable purposes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00304.mcq-explain-choices": 1,
+    "MCQ-TCP-00304.mcq-concept": 1,
+    "MCQ-TCP-00304.mcq-steps": 1
+  }
+}

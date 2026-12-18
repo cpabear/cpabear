@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00024",
+  "hash": "50577e603707",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00024.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.71. Declaring and paying a cash dividend reduces cash and retained earnings by $50,000 and leaves liabilities where they began, so debt-to-equity is $600,000 ÷ ($400,000 - $50,000) = $600,000 ÷ $350,000 = 1.71.\n\n**1.38.** This lowers liabilities by the $50,000 paid and leaves equity unchanged: $550,000 ÷ $400,000. The payment settles the dividends payable that the declaration created, so liabilities end at $600,000, and the dividend reduces retained earnings, part of equity.\n\n**1.50.** This is the ratio before the dividend: $600,000 ÷ $400,000. A cash dividend is a distribution to owners, so equity falls.\n\n**1.71.** This is the answer: $600,000 ÷ $350,000 = 1.71.\n\n**1.86.** This records the declaration but not the payment: ($600,000 + $50,000) ÷ $350,000. Grizzly has also paid the dividend, which settles the payable.\n\nThe two entries:\n\n```journal\nDr. Retained Earnings[e] 50,000\nCr. Dividends Payable[l] 50,000\n```\n\n```journal\nDr. Dividends Payable[l] 50,000\nCr. Cash[a] 50,000\n```\n\nDebt-to-assets rises as well, from $600,000 ÷ $1,000,000 = 0.60 to $600,000 ÷ $950,000 = 0.63.",
+      "followups": [
+        "How would the dividend affect Grizzly's current ratio?",
+        "How does the dividend change Grizzly's equity multiplier?",
+        "Does the dividend affect times interest earned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00024.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to trace a transaction through the balance sheet to a solvency ratio.\n\nThe idea: use the chapter's routine. Which accounts are affected, in which direction, and with what effect on each statement? A cash dividend has two steps, and each moves different accounts:\n\n| Step | Entry | Effect |\n|---|---|---|\n| Declaration | Retained earnings down, dividends payable up | Equity falls, liabilities rise |\n| Payment | Dividends payable down, cash down | Liabilities fall, assets fall |\n| Both together | Retained earnings and cash down | Equity and assets fall $50,000; liabilities unchanged |\n\nThe rule: debt-to-equity = total liabilities ÷ total stockholders' equity. After both steps, liabilities are still $600,000 and equity is $400,000 - $50,000 = $350,000, so the ratio rises from 1.50 to $600,000 ÷ $350,000 = 1.71, the answer.\n\nThe ratio rises even though Grizzly borrowed nothing. Paying owners shrinks the equity cushion under the same debt, so the company is more leveraged. Debt-to-assets tells the same story, rising from 0.60 to $600,000 ÷ $950,000 = 0.63. Between declaration and payment, the ratio would be higher still, $650,000 ÷ $350,000 = 1.86, while the payable is outstanding. See [Solvency Ratios](/bar/business-analysis-historical/financial-statement-analysis#solvency-ratios).",
+      "followups": [
+        "How does a treasury stock purchase compare in its effect?",
+        "What if the dividend had been declared in the prior year?",
+        "What if Grizzly borrowed the cash to pay the dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00024.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the declaration.** Retained earnings down $50,000; dividends payable up $50,000.\n2. **Record the payment.** Dividends payable down $50,000; cash down $50,000.\n3. **Net the two.** Liabilities: $600,000 + $50,000 - $50,000 = $600,000. Equity: $400,000 - $50,000 = $350,000.\n4. **Compute debt-to-equity.** $600,000 ÷ $350,000 = 1.714, or 1.71.\n5. **Compare with before.** The ratio was $600,000 ÷ $400,000 = 1.50, so it rose although Grizzly borrowed nothing. Debt-to-assets rose too, from 0.60 to $600,000 ÷ $950,000 = 0.63.\n\nThe answer is 1.71.\n\nOn the exam, \"declared and paid\" means both entries, so the payable comes and goes. \"Declared\" alone would leave $50,000 of dividends payable and give $650,000 ÷ $350,000 = 1.86.",
+      "followups": [
+        "What would the ratio be right after the declaration?",
+        "How would the dividend affect Grizzly's return on equity?",
+        "How does a cash dividend affect working capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00024.mcq-explain-choices": 1,
+    "MCQ-BAR-00024.mcq-concept": 1,
+    "MCQ-BAR-00024.mcq-steps": 1
+  }
+}

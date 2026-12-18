@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00106",
+  "hash": "fd2773610b73",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00106.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 9,900. Spoiled units count in equivalent units for the work done on them up to the inspection point, and with inspection at the end, they are complete.\n\n**9,400.** This leaves out the 500 spoiled units: 9,000 + 400. They received all of their conversion before they failed inspection, so they count in equivalent units, whether their cost ends up with the good units or in a loss.\n\n**9,500.** This leaves out ending work in process: 9,000 + 500. The 1,000 units in process are 40% converted, which is 400 equivalent units.\n\n**9,600.** This counts the spoiled units at 40%, the completion of ending work in process: 9,000 + (500 × 40%) + 400 = 9,600. Inspection is at the end of the process, so the spoiled units were complete.\n\n**9,900.** This is the answer. The 9,000 good units and the 500 spoiled units are complete, and ending work in process holds 1,000 × 40% = 400 equivalent units: 9,000 + 500 + 400 = 9,900.\n\nThe 4% normal spoilage rate is there to distract. Splitting the 500 spoiled units into 360 normal and 140 abnormal decides where their cost goes, not how many equivalent units there are.",
+      "followups": [
+        "Where does the cost of the 140 abnormal units go?",
+        "What if inspection happened when units were 50% complete?",
+        "How is the normal spoilage cost assigned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00106.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: equivalent units under weighted average, and how spoiled units are counted.\n\nWeighted average equivalent units are the units completed plus the work in ending work in process. Spoilage adds a third group. A spoiled unit received work before it failed inspection, and that work cost money, so the unit counts in equivalent units for the work done on it up to the inspection point. With inspection at the end of the process, that is all of its conversion.\n\n| Units | Conversion done | Equivalent units |\n|---|---:|---:|\n| Good units, passed inspection | 100% | 9,000 |\n| Spoiled units, failed inspection at the end | 100% | 500 |\n| Ending work in process | 40% | 400 |\n| **Total** | | **9,900** |\n\nThe normal and abnormal split is a separate question. Normal spoilage, 4% × 9,000 = 360 units, has its cost added to the good units. Abnormal spoilage, 500 - 360 = 140 units, has its cost charged to a loss. Both groups were fully worked on, so both count in full. Leaving the spoiled units out would spread the department's conversion costs over too few units and overstate the cost per equivalent unit.\n\nEquivalent units of conversion are 9,900. See [Spoiled Units in Process Costing](/bar/business-analysis-historical/costing-methods#spoiled-units-in-process-costing).",
+      "followups": [
+        "Why don't units in process share the spoilage cost?",
+        "Why is normal spoilage based on good units?",
+        "How is abnormal spoilage shown in the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00106.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find where inspection happens.** At the end of the process, so every unit that reached it, good or spoiled, is fully converted.\n2. **Count the good units.** 9,000 × 100% = 9,000.\n3. **Count the spoiled units.** 500 × 100% = 500. The normal and abnormal split does not change this.\n4. **Count ending work in process.** 1,000 × 40% = 400.\n5. **Add them.** 9,000 + 500 + 400 = 9,900.\n\nThe answer is 9,900.\n\nOn the exam, ask two separate questions about spoiled units: how much work they received, for equivalent units, and whether they are normal or abnormal, for where their cost goes. The 4% rate answers only the second.",
+      "followups": [
+        "How many spoiled units are normal and how many abnormal?",
+        "What if the spoiled units were found at 40% complete?",
+        "How do spoiled units affect the cost per good unit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00106.mcq-explain-choices": 1,
+    "MCQ-BAR-00106.mcq-concept": 1,
+    "MCQ-BAR-00106.mcq-steps": 1
+  }
+}

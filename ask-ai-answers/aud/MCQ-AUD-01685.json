@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01685",
+  "hash": "9a0c2a856580",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01685.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Honeycomb & Hollow LLP; Polar's CEO and CFO. The representation letter is addressed to the auditor and comes from members of management with appropriate responsibilities for the financial statements and knowledge of the matters concerned, normally the chief executive officer and chief financial officer.\n\n**Honeycomb & Hollow LLP; Polar's CEO and CFO.** This is the answer. Management makes the representations to the auditor, so the auditor is the addressee, and the CEO and CFO sign because they are responsible for the financial statements. The controller who drafted the letter may help prepare it, and the CEO and CFO may ask others before signing, but they sign it themselves.\n\n**Honeycomb & Hollow LLP; Polar's outside legal counsel.** The addressee is right, but the signer is wrong. The outside law firm's reply to the auditor's letter of inquiry about litigation is a separate piece of evidence. Lawyers do not make management's representations.\n\n**Polar's board of directors; Polar's CEO and CFO.** The signers are right, but the addressee is wrong. This mixes up the representation letter with the auditor's report, which is often addressed to the board and the owners. The representation letter goes from management to the auditor.\n\n**Polar's audit committee; the audit committee chair.** Both parts are wrong. When appropriate, the auditor may also request representations from those charged with governance, but those add to management's representations and do not replace them. The chair's offer to sign whatever the auditor needs does not change who must sign.\n\n| Part | Rule | Polar |\n|---|---|---|\n| Addressed to | The auditor | Honeycomb & Hollow LLP |\n| Signed by | Management responsible for the statements | CEO and CFO |",
+      "followups": [
+        "Can the CEO and CFO rely on inquiries of others?",
+        "When would the auditor ask the audit committee for representations?",
+        "How does the lawyer's letter differ from the representation letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01685.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who provides written representations and to whom.\n\nThe idea: the representation letter is management's formal statement to the auditor about the financial statements management is responsible for. So it has to come from the people who carry that responsibility, and it goes to the auditor, who uses it as evidence.\n\nThe rule: the auditor requests written representations from members of management with appropriate responsibilities for the financial statements and knowledge of the matters concerned, normally the CEO and CFO or people in equivalent roles. When appropriate, the auditor may also request representations from those charged with governance. The letter is addressed to the auditor. The signers may ask others, such as division controllers or the general counsel, to put themselves in a position to make the representations, but those people support management's representations and do not replace them. The letter from the entity's legal counsel about litigation is a different piece of evidence.\n\nApplied to Polar: the controller can draft the letter, but the CEO and CFO sign it, and it is addressed to Honeycomb & Hollow LLP. The outside law firm's reply covers litigation and stands apart from the representation letter. The audit committee chair's offer is not a substitute for management's signatures.\n\nSee [Who Provides the Representations](/aud/completing-the-audit-and-reporting/written-representations#who-provides-the-representations).",
+      "followups": [
+        "Is \"to the best of our knowledge\" acceptable wording?",
+        "What if the CFO refuses to sign the letter?",
+        "Who signs when the CFO joined during the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01685.mcq-explain-choices": 1,
+    "MCQ-AUD-01685.mcq-concept": 1
+  }
+}

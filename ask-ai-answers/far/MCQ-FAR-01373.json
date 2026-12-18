@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01373",
+  "hash": "7343b4f7d474",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01373.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $400,000. A conditional promise is not recognized until its barrier is overcome. Cash received before then is a refundable advance, and when the barrier is overcome, both the advance and any unpaid part of the promise become revenue.\n\n**$0; $400,000.** This is the answer. In Year 1 the hospital holds $150,000 it would have to return if accreditation failed, so it is a liability. On May 15, Year 2, the barrier is overcome: the advance becomes revenue, and the unpaid $250,000 becomes an unconditional promise to give, recognized as a receivable and revenue. Year 2 revenue is $400,000.\n\n**$150,000; $0.** This recognizes revenue as cash arrives: the advance in Year 1 and the rest when paid in Year 3. The advance was refundable in Year 1, and once the barrier was overcome, the unpaid part was an unconditional promise, recognized in Year 2 even though it was collected later.\n\n**$150,000; $250,000.** This treats the advance as revenue when received and the rest when the barrier is overcome. Until May 15, Year 2, the hospital might have had to return the $150,000, so it was a refundable advance, not revenue.\n\n**$400,000; $0.** This recognizes the whole promise in Year 1, as if accreditation were only a restriction on how the money is used. The promise has a barrier and a right of return and release, so it is conditional and waits for the barrier.\n\nThe Year 1 entry records only the liability:\n\n```journal\nDr. Cash[a] 150,000\n    Cr. Refundable advance[l] 150,000\n```",
+      "followups": [
+        "How is the unpaid $250,000 disclosed in Year 1?",
+        "What if the trauma center were never accredited?",
+        "How does meeting a condition differ from meeting a restriction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01373.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests conditional promises when the donor pays part in advance.\n\n**The idea.** A conditional promise is not yet a gift: the NFP is entitled to nothing until it clears a hurdle. Cash paid early does not change that. The NFP holds the money but owes it back if it fails, so the cash is a liability. Once the hurdle is cleared, the whole promise, paid or not, becomes a gift.\n\n**The rule.** A promise is conditional if it has a barrier and a right of return or release. Before the barrier is overcome, cash received is a refundable advance, a liability, and the unpaid part is not recorded but is disclosed in the notes. When the barrier is overcome, the advance becomes contribution revenue, along with the unpaid part, which is now an unconditional promise to give.\n\n**Applied here.** Year 1: Bear Valley records the $150,000 as a refundable advance and discloses the $250,000 still promised. No revenue. Year 2: accreditation on May 15 overcomes the barrier, and the $150,000 advance and a $250,000 pledge receivable are recognized as $400,000 of contribution revenue. Panda's payment in Year 3 only collects the receivable.\n\nSee [Conditional Gifts Received in Advance](/far/specialized-reporting/not-for-profit-accounting#conditional-gifts-received-in-advance).",
+      "followups": [
+        "What entry records Panda's payment in Year 3?",
+        "How is a matching-gift condition met?",
+        "What if Panda had paid nothing in advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01373.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the promise.** Accreditation is a barrier, and the hospital must return any advance if it fails: conditional.\n2. **Year 1: record the advance as a liability.** Cash $150,000; refundable advance $150,000. Revenue: $0.\n3. **Year 1: disclose the rest.** The unpaid $250,000 goes in the notes as a conditional promise.\n4. **Year 2: the barrier is overcome on May 15.** Move the advance to revenue: $150,000.\n5. **Year 2: record the unpaid part.** It is now an unconditional promise: pledge receivable and revenue of $250,000.\n6. **Total Year 2 revenue.** $150,000 + $250,000 = $400,000.\n7. **Year 3.** The $250,000 payment collects the receivable; no revenue.\n\nThe answer is $0; $400,000. On the exam, date the barrier, not the cash: revenue follows the day the condition is met.",
+      "followups": [
+        "How is the advance shown on the Year 1 balance sheet?",
+        "What would happen if accreditation failed?",
+        "What if Panda had paid nothing in advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01373.mcq-explain-choices": 1,
+    "MCQ-FAR-01373.mcq-concept": 1,
+    "MCQ-FAR-01373.mcq-steps": 1
+  }
+}

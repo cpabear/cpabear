@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01723",
+  "hash": "9a327f6c6457",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01723.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is debt capacity. A pledged-revenue coverage schedule measures how well the revenues pledged to a bond issue cover its debt service, which is a measure of the government's ability to carry debt.\n\n**Financial trends.** These schedules show how the government's financial position changed over ten years: net position, changes in net position, and governmental fund balances. A coverage schedule for one bond issue is not a measure of overall financial position.\n\n**Revenue capacity.** This is the tempting wrong answer, because the schedule is built from the utility's revenues. But revenue capacity describes the government's ability to raise its most significant own-source revenue, such as the property tax base and rates, levies and collections, and principal taxpayers. The coverage schedule uses revenue only to measure the debt it secures.\n\n**Debt capacity.** This is the answer. Debt capacity information includes ratios of outstanding debt, direct and overlapping debt, the legal debt limit and legal debt margin, and pledged-revenue coverage. It helps readers judge the government's debt burden and its ability to issue more.\n\n**Operating information.** This category covers government employees by function, operating indicators, and capital asset statistics. For the water utility, the number of customers or the miles of water mains would go here, but not a comparison of revenues with debt service.\n\nThe five categories, under GASB 44:\n\n| Category | What it shows |\n|---|---|\n| Financial trends | How financial position changed over time |\n| Revenue capacity | The ability to raise the main own-source revenue |\n| Debt capacity | The debt burden and the ability to borrow more |\n| Demographic and economic information | The local economy and population |\n| Operating information | The services provided and the resources used |",
+      "followups": [
+        "Where would the principal employers schedule go?",
+        "Is the statistical section audited?",
+        "How does the statistical section differ from MD&A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01723.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the five categories of the ACFR's statistical section. The idea: the statistical section gives readers the long view, mostly ten-year trends, so they can assess the government's economic condition. MD&A, by contrast, compares only the current year with the prior year. The statistical section is neither RSI nor part of the basic financial statements, and it is not audited.\n\nThe rule, from GASB 44, is that its schedules fall into five categories:\n\n- **Financial trends:** net position, changes in net position, and fund balances.\n- **Revenue capacity:** the property tax base and rates, levies and collections, and principal taxpayers.\n- **Debt capacity:** ratios of outstanding debt, direct and overlapping debt, the legal debt limit and margin, and pledged-revenue coverage.\n- **Demographic and economic information:** population, personal income, unemployment, and principal employers.\n- **Operating information:** employees by function, operating indicators, and capital asset statistics.\n\nApplied to Panda City: the water utility's revenue bonds are repaid from a pledge of its net revenues, and the schedule compares those net revenues with the bonds' principal and interest each year. That comparison tells a bondholder how safely the debt is covered, so it is pledged-revenue coverage, a debt capacity schedule. The word \"revenue\" in the schedule does not make it revenue capacity information.\n\nThe chapter's section on [The Statistical Section](/bar/governmental-financial-statements/managements-discussion-and-analysis#the-statistical-section) lists each category with examples.",
+      "followups": [
+        "Which category holds the legal debt margin?",
+        "Why do some schedules show the year nine years earlier?",
+        "Does MD&A ever present ten-year trends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01723.mcq-explain-choices": 1,
+    "MCQ-BAR-01723.mcq-concept": 1
+  }
+}

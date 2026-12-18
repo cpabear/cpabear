@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00193",
+  "hash": "0a64d2dd0576",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00193.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that invoice 5006 now shows customer 404, and its lines are unchanged. `ON UPDATE CASCADE` carries the new key into every invoice that points to customer 104, and the lines point to the invoice, not to the customer.\n\n**Invoice 5006 now shows customer 404, and its lines are unchanged.** This is the answer. Renumbering Kodiak Partners is an update to the parent's primary key. The foreign key's update rule is `CASCADE`, so Invoices.CustomerID changes from 104 to 404 on invoice 5006. The two lines in InvoiceLines refer to the invoice by InvoiceID, 5006, which has not changed, so they need nothing. And with no CustomerTax row, the only other table that refers to Customers holds nothing for Kodiak.\n\n**Invoice 5006 and both of its lines now show customer 404.** InvoiceLines holds InvoiceID, ProductID, Quantity, and UnitPrice, with no CustomerID field. The lines are children of the invoice, not of the customer, so they have nothing to update.\n\n**The renumbering is refused, because invoice 5006 still refers to customer 104.** That is what `RESTRICT` or `NO ACTION` would do on update. This key applies `RESTRICT` only to deletes and declares `ON UPDATE CASCADE` for updates.\n\n**Invoice 5006 and both of its lines are deleted, with Kodiak's old record.** Renumbering is an update, not a delete, so no row is deleted. And the delete rule here is `RESTRICT` in any case, which would refuse to delete a customer that has invoices.",
+      "followups": [
+        "Why is ON UPDATE CASCADE usual even where deletes are restricted?",
+        "Would a surrogate key ever need renumbering?",
+        "What would ON UPDATE RESTRICT have done here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00193.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests that a foreign key's referential actions cover updates as well as deletes, and that an action reaches only the rows that hold the changed key.\n\nWhen a parent record's key changes, or the record is deleted, the database must decide what to do with child rows still pointing to it. The foreign key declares the answer separately for each:\n\n| Clause | Applies when | Here |\n|---|---|---|\n| `ON DELETE RESTRICT` | A customer is deleted | Not triggered: nothing is deleted |\n| `ON UPDATE CASCADE` | A customer's key changes | Triggered: 104 becomes 404 |\n\n`CASCADE` on update copies the new key into every child row that points to the old one. Kodiak's only children are invoices, since it has no CustomerTax row, and its one invoice is 5006. So 5006's CustomerID becomes 404.\n\nThe cascade stops there. InvoiceLines is a child of Invoices, not of Customers: its foreign key is InvoiceID, and invoice 5006's InvoiceID did not change. Its two lines are untouched.\n\nSo invoice 5006 now shows customer 404, and its lines are unchanged. This is why `ON UPDATE CASCADE` is the usual update rule even where deletes are restricted: a renumbering keeps every invoice tied to its customer, while a delete would erase history. A surrogate key that never changes makes the question rare. See [What Happens When a Parent Record Changes](/isc/data-management/relational-databases#what-happens-when-a-parent-record-changes).",
+      "followups": [
+        "What would ON DELETE CASCADE do if Kodiak were deleted?",
+        "Why is RESTRICT the safe delete rule for customers?",
+        "Which foreign key in the sample cascades on delete?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00193.mcq-explain-choices": 1,
+    "MCQ-ISC-00193.mcq-concept": 1,
+    "MCQ-ISC-00193.mcq-remember": 1
+  }
+}

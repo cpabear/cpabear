@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00570",
+  "hash": "9d67320c92ac",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00570.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $117,180. Both insurance items are permanent differences, and with no temporary differences, all of the expense is current tax on taxable income.\n\n**$17,180.** This is the tax still owed at year-end: $117,180 - $100,000 of estimated payments. That is income taxes payable, not expense. Income tax expense is the full tax on the year's taxable income, however much of it Kodiak has already paid.\n\n**$115,500.** This removes the $50,000 of nontaxable insurance proceeds but leaves the $8,000 of premiums deducted: ($600,000 - $50,000) × 21% = $115,500. Premiums on a policy that names the company as beneficiary are never deductible, so they are added back.\n\n**$117,180.** This is the answer. Taxable income is $600,000 - $50,000 + $8,000 = $558,000, and $558,000 × 21% = $117,180. With no temporary differences there is no deferred tax, so current tax is the whole expense.\n\n**$126,000.** This applies the rate to pretax financial income: $600,000 × 21%. That would work only if the two items were temporary differences, whose deferred taxes would bring total expense back to 21% of book income. Permanent differences never reverse, so no deferred tax offsets them.\n\nThe $100,000 of estimated payments is there to distract: it changes the amount payable, not the expense. Because both differences are permanent, the effective rate is $117,180 ÷ $600,000, about 19.5%, not 21%.",
+      "followups": [
+        "What would income taxes payable be at year-end?",
+        "Why don't permanent differences create deferred taxes?",
+        "Are fines treated the same way as these premiums?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00570.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests permanent differences: items that count in book income or in taxable income, but never in both.\n\nMost differences between book income and taxable income are matters of timing, and they reverse in later years. A permanent difference never reverses. With nothing to reverse, there is no future tax effect to record, so a permanent difference creates no deferred taxes. It changes taxable income, and so current tax, for good.\n\nThe chapter's four common examples:\n\n| Item | Effect |\n|---|---|\n| Municipal bond interest | Book income, never taxable |\n| Life insurance proceeds (company is beneficiary) | Book income, never taxable |\n| Life insurance premiums (company is beneficiary) | Book expense, never deductible |\n| Fines and penalties | Book expense, never deductible |\n\nKodiak has two of them. The $50,000 of proceeds comes out of book income, and the $8,000 of premiums is added back: $600,000 - $50,000 + $8,000 = $558,000 of taxable income. With no temporary differences, total expense equals current tax: $558,000 × 21% = $117,180.\n\nBecause no deferred tax offsets them, permanent differences move the effective rate away from the statutory rate. Kodiak's is $117,180 ÷ $600,000, about 19.5%. The estimated payments reduce what is still owed to $17,180, but never the expense. See [Permanent Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#permanent-differences).",
+      "followups": [
+        "How does municipal bond interest affect the effective rate?",
+        "How would a $10,000 nondeductible fine change the expense?",
+        "How do I tell a permanent difference from a temporary one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00570.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the differences.** Life insurance proceeds and premiums, with the company as beneficiary, are both permanent differences. There are no temporary differences, so there is no deferred tax.\n2. **Remove the nontaxable income.** $600,000 - $50,000 of proceeds = $550,000.\n3. **Add back the nondeductible expense.** $550,000 + $8,000 of premiums = $558,000 of taxable income.\n4. **Compute current tax.** $558,000 × 21% = $117,180.\n5. **Add deferred tax.** There is none, so total income tax expense is $117,180.\n6. **Set the payments aside.** The $100,000 of estimated payments leaves $117,180 - $100,000 = $17,180 payable, but it does not change the expense.\n\nOn the exam, read the last line of the stem closely: \"expense\" and \"payable\" differ by the estimated payments, and both amounts are usually among the choices.",
+      "followups": [
+        "What if Kodiak had paid $130,000 in estimated taxes?",
+        "What is Kodiak's effective tax rate for Year 1?",
+        "How would a $20,000 warranty accrual change the expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00570.mcq-explain-choices": 1,
+    "MCQ-FAR-00570.mcq-concept": 1,
+    "MCQ-FAR-00570.mcq-steps": 1
+  }
+}

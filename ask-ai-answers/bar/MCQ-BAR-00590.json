@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00590",
+  "hash": "1965f3c55838",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00590.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. R&D costs are expensed as incurred: the software coding before technological feasibility, the prototypes, and the single-use equipment. The coding after feasibility is capitalized under the software rules, and the patent legal fees are not R&D at all.\n\n**$200,000.** This capitalizes the coding before technological feasibility along with the later coding, leaving $120,000 + $80,000 = $200,000. For software to be sold, only the costs from technological feasibility to general release are capitalized under ASC 985-20. The $150,000 incurred before feasibility is R&D expense.\n\n**$230,000.** This leaves out the prototypes: $150,000 + $80,000 = $230,000. Designing, building, and testing preproduction prototypes comes before commercial production, so it is a classic R&D activity.\n\n**$290,000.** This depreciates the equipment over its 4-year physical life: $80,000 ÷ 4 = $20,000, so $150,000 + $120,000 + $20,000 = $290,000. Equipment built for the sensor project only has no alternative future use, so its full $80,000 is R&D expense when acquired.\n\n**$350,000.** This is the answer: coding before feasibility $150,000 + prototypes $120,000 + single-use equipment $80,000 = $350,000.\n\nThe other two costs stay out. The $200,000 of coding after technological feasibility is capitalized as software, and the $40,000 of legal fees to defend existing patents is a legal cost; legal work on patent applications or litigation is not R&D.",
+      "followups": [
+        "Why is defending a patent not R&D?",
+        "Would the equipment's cost change if it served other projects?",
+        "Is engineering follow-through on the new sensor R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00590.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question reviews the edges of ASC 730 from several sections at once: the software line, prototypes, the alternative future use test, and costs that are not R&D.\n\nThe idea: R&D is expensed as incurred, and only a few related costs ever reach the balance sheet. Each of Grizzly's costs either falls inside ASC 730 and is expensed, falls under the software standards and is capitalized, or falls outside R&D entirely.\n\n| Cost | Rule | R&D expense |\n|---|---|--:|\n| Coding before technological feasibility | For software to be sold, pre-feasibility costs are R&D | $150,000 |\n| Coding after feasibility, before release | Capitalized under ASC 985-20 | 0 |\n| Preproduction prototypes | Typical R&D activity before commercial production | 120,000 |\n| Equipment for the sensor project only | No alternative future use, so full cost now | 80,000 |\n| Legal fees to defend patents | Legal work on patents is not R&D | 0 |\n| Total | | $350,000 |\n\nTwo of these are traps worth naming. The software is one product, but technological feasibility splits its coding into an R&D piece and a capitalized piece. And the equipment's 4-year physical life is irrelevant, because only an alternative future use earns capitalization. See [The General Rule](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#the-general-rule).",
+      "followups": [
+        "Why does technological feasibility split the software costs?",
+        "How does a pilot plant fit into these rules?",
+        "What other R&D-related items reach the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00590.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Software before technological feasibility.** For software to be sold, coding before feasibility is R&D expense: $150,000.\n2. **Software after feasibility, before release.** Capitalized under ASC 985-20. Not R&D expense.\n3. **Prototypes.** Designing, building, and testing preproduction prototypes is R&D: $120,000.\n4. **Single-use equipment.** No alternative future use, so the full cost is expensed now: $80,000. Ignore the 4-year physical life.\n5. **Patent legal fees.** Legal work on patents is not R&D. Leave out the $40,000.\n6. **Add.** $150,000 + $120,000 + $80,000 = $350,000.\n\nThe answer is $350,000.\n\nOn the exam, for any software cost, find where it falls against technological feasibility before deciding anything else. The same coding work can be expense on one side of that line and an asset on the other.",
+      "followups": [
+        "Which of these costs end up on the balance sheet?",
+        "What if all the coding came after technological feasibility?",
+        "Would market research on the sensor count as R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00590.mcq-explain-choices": 1,
+    "MCQ-BAR-00590.mcq-concept": 1,
+    "MCQ-BAR-00590.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00212",
+  "hash": "33451eabf1cf",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00212.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. The 5-year election spreads a 529 contribution over 5 years only up to 5 times the annual exclusion, and anything above that is a gift in the year of the contribution.\n\n**$0.** This spreads the whole $100,000 over 5 years. The election covers only up to 5 × $19,000 = $95,000, so $5,000 is left over.\n\n**$1,000.** This spreads all $100,000 evenly, $20,000 a year, and taxes the $20,000 - $19,000 = $1,000 above the 2026 exclusion. Only $95,000 can be spread; the excess is a 2026 gift, not part of each year's share.\n\n**$5,000.** This is the answer. Avery spreads $95,000 at $19,000 a year over 2026 through 2030, each year's share covered by the annual exclusion. The other $100,000 - $95,000 = $5,000 is a 2026 gift, and the $19,000 spread to 2026 has already used that year's exclusion, so the $5,000 is a taxable gift.\n\n**$81,000.** This ignores the 5-year election and treats the whole $100,000 as a 2026 gift: $100,000 - $19,000 = $81,000. With the election, only the $5,000 above $95,000 is taxable.\n\nAvery reports the contribution and the election on Form 709.",
+      "followups": [
+        "What if Avery had contributed $100,000 in 2027 instead?",
+        "Is a 529 contribution a completed gift?",
+        "Can Avery deduct the contribution on her federal return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00212.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the gift tax treatment of a 529 plan contribution and the 5-year election.\n\nIn plain English, money put into a 529 plan for someone else is a gift to the beneficiary, and it qualifies for the annual exclusion, the amount anyone can give each person each year free of gift tax. A large lump sum would blow past one year's exclusion, so the donor can elect to treat it as given in five equal parts over five years, using five years of exclusions. The election has a ceiling, though: five times the annual exclusion.\n\nThe rules from the chapter:\n\n- Each 529 contribution is a completed gift that qualifies for the annual exclusion.\n- A donor can elect to spread a large gift over 5 years: 5 × $19,000 = $95,000 for 2026.\n\n| Avery's 2026 contribution | Amount |\n|---|---:|\n| Contribution | $100,000 |\n| Spread over 2026 through 2030 (5 × $19,000) | (95,000) |\n| Excess, a 2026 gift | $5,000 |\n| 2026 gifts: $19,000 spread + $5,000 excess | $24,000 |\n| Less 2026 annual exclusion | (19,000) |\n| Taxable gift for 2026 | $5,000 |\n\nEach of 2027 through 2030 is treated as receiving $19,000 of the gift, which that year's exclusion covers, and Avery makes no other gifts to her grandson in those years. So the answer is $5,000. See [Qualified Tuition Programs (529 Plans)](/tcp/personal-financial-planning/#qualified-tuition-programs-529-plans).",
+      "followups": [
+        "How large a contribution could Avery spread in 2027?",
+        "Are 529 contributions deductible for federal tax?",
+        "Can Avery change the 529's beneficiary later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00212.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the election ceiling.** 5 × $19,000 = $95,000.\n2. **Find the excess.** $100,000 - $95,000 = $5,000, a gift in 2026.\n3. **Spread the rest.** $95,000 ÷ 5 = $19,000 treated as given in each of 2026 through 2030.\n4. **Total the 2026 gifts.** $19,000 + $5,000 = $24,000.\n5. **Subtract the 2026 annual exclusion.** $24,000 - $19,000 = $5,000.\n6. **Check the later years.** Each of 2027 through 2030 has $19,000 and no other gifts, covered by that year's exclusion.\n\nAnswer: $5,000.\n\nExam tip: the election never spreads more than 5 times the exclusion for the year of the contribution. Cap the spread first, then treat the rest as a current-year gift.",
+      "followups": [
+        "What if Avery had contributed exactly $95,000?",
+        "Where does Avery make the 5-year election?",
+        "What if Avery contributed $120,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00212.mcq-explain-choices": 1,
+    "MCQ-TCP-00212.mcq-concept": 1,
+    "MCQ-TCP-00212.mcq-steps": 1
+  }
+}

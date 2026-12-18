@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00670",
+  "hash": "bdad5a38cc1f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00670.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000; $55,000. For tax, warranty costs are deductible when paid, so column (d) is the $55,000 of claims paid. That exceeds the $40,000 book expense by $15,000, a temporary difference reversing earlier years' accruals, so it goes in column (b) as a positive amount.\n\n**($15,000); $25,000.** This gets the direction backward: $40,000 - $15,000 = $25,000. The tax deduction is larger than the book expense, so the difference is positive and increases column (d).\n\n**$0; $40,000.** This deducts the book accrual. For tax, warranty costs are deductible only when paid, so column (d) is the $55,000 paid, not the $40,000 accrued.\n\n**$0; $55,000.** Column (d) is right, but this treats the $15,000 difference as permanent, leaving column (b) empty. The extra payments settle accruals the books expensed in earlier years, when they were added back for tax. Deducting them now reverses those differences, so the $15,000 is temporary.\n\n**$15,000; $55,000.** This is the answer. Column (a) is $40,000, column (b) is $15,000, column (c) is $0, and $40,000 + $15,000 + $0 = $55,000.\n\nThe detail that the payments reduced the warranty liability is the clue: claims paid out of an existing liability are a reversal. A corporation filing Schedule M-1 would subtract the same $15,000.",
+      "followups": [
+        "What if Polar had paid only $30,000 of claims?",
+        "How did the earlier years' warranty accruals show on Schedule M-1?",
+        "Does this reversal reduce a deferred tax asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00670.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a temporary difference in its reversing year, reported on Schedule M-3.\n\nWarranty costs are accrued on the books when products are sold and deducted for tax when paid. In years when accruals exceed payments, the book expense is larger, and the difference is added back. When payments exceed accruals, as here, the return deducts more than the books, and the earlier difference reverses.\n\nSchedule M-3 reports each line in four columns, with (a) + (b) + (c) = (d). Expenses are entered as positive amounts, so a difference that makes the tax deduction larger than the book expense is positive.\n\n| Column | Polar's warranty line |\n|---|---:|\n| (a) Income statement expense | $40,000 |\n| (b) Temporary difference | 15,000 |\n| (c) Permanent difference | 0 |\n| (d) Tax deduction (claims paid) | 55,000 |\n\nThe $15,000 belongs in column (b) because it is a reversal: those payments settled accruals the books had already expensed in earlier years, when the return could not deduct them. Over the life of the warranties, the books and the return deduct the same total cost.\n\nSo column (b) is $15,000 and column (d) is $55,000. See [Schedule M-3 Format](/reg/taxation-of-entities/book-tax-differences#schedule-m-3-format).",
+      "followups": [
+        "How would this reversal appear on Schedule M-1?",
+        "What did Polar's warranty liability do during 2026?",
+        "How is bad debt expense different on Schedule M-3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00670.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Column (a): the book expense.** $40,000, from the income statement.\n2. **Column (d): the tax deduction.** Warranty costs are deductible when paid: $55,000.\n3. **Measure the difference.** $55,000 - $40,000 = $15,000. It is positive because the tax deduction is larger than the book expense.\n4. **Classify it.** The extra payments settle accruals from earlier years, so the difference is a reversing temporary difference: column (b) is $15,000, and column (c) is $0.\n5. **Check the line.** $40,000 + $15,000 + $0 = $55,000.\n6. **Answer in the order asked.** Column (b), then column (d): $15,000; $55,000.\n\nOn the exam, the sign follows the comparison of column (d) with column (a): a deduction larger than the book expense gives a positive difference, a smaller one a negative difference.",
+      "followups": [
+        "What if Polar's book expense had been $70,000?",
+        "What would column (c) hold for a nondeductible fine?",
+        "When must Polar file Schedule M-3 instead of M-1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00670.mcq-explain-choices": 1,
+    "MCQ-REG-00670.mcq-concept": 1,
+    "MCQ-REG-00670.mcq-steps": 1
+  }
+}

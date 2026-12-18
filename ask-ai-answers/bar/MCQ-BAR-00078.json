@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00078",
+  "hash": "ba3c6da1325f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00078.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is actual direct materials, actual direct labor, and applied overhead. That combination is what defines normal costing.\n\n**Actual direct materials, actual direct labor, and applied overhead.** This is the answer. Materials and labor can be traced to each cabinet job at their actual cost, from materials requisitions and time records. Overhead cannot be traced, so it is applied at a predetermined rate times the job's actual use of the allocation base.\n\n**Actual direct materials, actual direct labor, and actual overhead.** This is actual costing. Actual overhead is not known until the year ends, and Grizzly needs job costs, and prices, before then. Normal costing uses the predetermined rate instead and deals with the difference from actual overhead at year-end, as over- or underapplied overhead.\n\n**Standard direct materials, standard direct labor, and applied overhead.** This describes a standard costing system, which goes one step further and charges standard amounts for all three costs. Normal costing charges each job the materials and labor it actually used.\n\n**Actual direct materials and actual direct labor, with no overhead.** This leaves out a product cost. Overhead cannot be traced to a job, but it is still a cost of making the cabinets, so every job carries its share through the predetermined rate.",
+      "followups": [
+        "What happens to the gap between applied and actual overhead?",
+        "How is the predetermined overhead rate computed?",
+        "Where do the direct costs on a job come from?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00078.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what normal costing charges to a job, and why it mixes actual and estimated amounts.\n\nIn job order costing, each job collects three costs on its job cost sheet. Two can be traced: direct materials, from requisitions, and direct labor, from time records. These go on at their actual cost. The third, manufacturing overhead, cannot be traced. No one can say how much of the factory rent or a supervisor's salary one cabinet job caused. So overhead is applied with a predetermined rate, set at the start of the year from estimates, times the job's actual use of the allocation base.\n\n| System | Direct materials and labor | Overhead |\n|---|---|---|\n| Actual costing | Actual | Actual |\n| Normal costing | Actual | Applied at a predetermined rate |\n| Standard costing | Standard | Standard |\n\nNormal costing sits in the middle. Actual overhead is not known until the year ends, so it cannot cost jobs promptly. Standard costing replaces even the direct costs with standard amounts, which goes further than normal costing does.\n\nBecause the rate is an estimate, applied overhead will differ from actual overhead, and the difference is closed at year-end as over- or underapplied overhead. Grizzly's jobs therefore carry actual direct materials, actual direct labor, and applied overhead. See [Job Order Costing](/bar/business-analysis-historical/costing-methods#job-order-costing).",
+      "followups": [
+        "Why can't overhead be traced to a job?",
+        "What does a job cost sheet show?",
+        "Does a service firm use job order costing too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00078.mcq-explain-choices": 1,
+    "MCQ-BAR-00078.mcq-concept": 1,
+    "MCQ-BAR-00078.mcq-remember": 1
+  }
+}

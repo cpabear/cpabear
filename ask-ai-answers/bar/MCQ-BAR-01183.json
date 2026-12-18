@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01183",
+  "hash": "82945a8888bb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01183.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,730,000. Sales tax is a derived tax revenue, recognized on the accrual basis when the underlying sales occur, whenever the tax is remitted: $2,400,000 + $250,000 + $80,000 = $2,730,000.\n\n**$2,400,000.** This counts only cash received during Year 2. The $250,000 and the $80,000 are tax on Year 2 sales, so they are Year 2 revenue even though retailers remit them in Year 3.\n\n**$2,650,000.** This applies the 60-day availability test: $2,400,000 + $250,000. That is the general fund's amount. The government-wide statements use the accrual basis, with no availability test, so the $80,000 remitted April 30 counts too.\n\n**$2,730,000.** This is the answer: the tax on all Year 2 sales, $2,400,000 + $250,000 + $80,000.\n\n**$2,760,000.** This adds the $30,000 received in December for January, Year 3, sales. Derived tax revenue follows the sale, not the cash; tax received before the underlying sale is a liability.\n\nThe 60-day availability period is there to distract: it affects only the general fund.",
+      "followups": [
+        "How would the general fund report the $80,000?",
+        "What entry records the $30,000 received in December?",
+        "What if the city expected to refund some of the tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01183.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when derived tax revenue is recognized on the accrual basis.\n\nA sales tax is levied on an exchange between other parties, a retailer and its customer, so GASB 33 calls it a **derived tax revenue**. The event that creates the revenue is the sale itself. On the accrual basis, the government recognizes revenue when the underlying exchange occurs, net of estimated refunds, regardless of when the tax is remitted. Cash received before the sale is a liability.\n\nModified accrual adds the availability test, which is why the two views differ:\n\n| Item | Government-wide | General fund |\n|---|---|---|\n| Remitted during Year 2, $2,400,000 | Revenue | Revenue |\n| December sales remitted January 20, $250,000 | Revenue | Revenue (within 60 days) |\n| Fourth-quarter sales remitted April 30, $80,000 | Revenue | Deferred inflow (unavailable revenue) |\n| Payment for January, Year 3, sales, $30,000 | Liability | Liability |\n\nGovernment-wide, Bear City accrues the tax on Year 2 sales that retailers have not yet remitted:\n\n```journal\nDec 31, Year 2\nDr. Sales Tax Receivable[a] 330,000\nCr. Sales Tax Revenue[r] 330,000\n```\n\nSo government-wide revenue is $2,400,000 + $250,000 + $80,000 = $2,730,000, while the general fund reports $2,650,000. See [Derived Tax Revenue: Sales Tax](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#derived-tax-revenue-sales-tax).",
+      "followups": [
+        "What is the general fund's year-end entry for the $80,000?",
+        "Why is early sales tax a liability, not a deferred inflow?",
+        "How would a state's shared sales tax differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01183.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the class.** Sales tax is a derived tax revenue: revenue when the sale occurs.\n2. **Choose the basis.** The government-wide statements use the accrual basis, so no availability test applies.\n3. **Add the tax on Year 2 sales.** $2,400,000 + $250,000 + $80,000 = $2,730,000.\n4. **Exclude the tax on Year 3 sales.** The $30,000 for January sales is a liability at year-end.\n\nThe answer is $2,730,000.\n\nOn the exam, read which statement is asked for before you use the availability period. It changes the general fund's answer ($2,650,000 here), not the government-wide one.",
+      "followups": [
+        "What would the general fund report as sales tax revenue?",
+        "When does the $30,000 become revenue?",
+        "What if the quarterly filers remitted in February instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01183.mcq-explain-choices": 1,
+    "MCQ-BAR-01183.mcq-concept": 1,
+    "MCQ-BAR-01183.mcq-steps": 1
+  }
+}

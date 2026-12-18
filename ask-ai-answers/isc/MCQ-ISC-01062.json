@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01062",
+  "hash": "2f9fd097891a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01062.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is synchronizing all clocks to one time source. Logs are evidence only if they can be trusted, and one requirement is that every system's clock follows a common time source, or events from different systems cannot be put in order.\n\n**Keeping the logs for seven years.** Retention keeps logs available for an incident that comes to light months later. Grizzly's two-year retention already kept every entry the investigators need. The trouble is that the entries' times disagree, and keeping them longer does not fix that.\n\n**Synchronizing all clocks to one time source.** This is the answer. With every system's clock following the same source, the firewall, VPN gateway, and file server would record events on one timeline, and the investigators could see whether the download followed the sign-in.\n\n**Correlating the logs in a SIEM.** A SIEM collects logs in one place and applies rules that link events from different sources into one pattern. Those rules depend on the times each system records. With clocks up to 11 minutes apart, the SIEM would inherit the same confusion and could fail to link the events or put them in the wrong order.\n\n**Recording greater detail.** More detail tells the investigators more about each event, such as which files were downloaded. It does not say when an event happened relative to events on the other systems.\n\nGrizzly met the other two requirements for trustworthy logs: it sends them as they are written to a store administrators cannot alter, and it keeps them for two years. Time synchronization is the one it missed.",
+      "followups": [
+        "Why should logs be sent to a central store as written?",
+        "When is log analysis actually a detective control?",
+        "How does a SIEM correlate events from different systems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01062.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes logs trustworthy enough to serve as evidence.\n\nIn plain English: logs tell the story of an incident only if you can believe them and put them in order. A log that can be edited, a log deleted too soon, and a log with the wrong time each break the story in a different way.\n\nThe rule: the chapter names three requirements.\n\n- **Synchronized time.** Every system's clock should follow a common time source, or events from different systems cannot be put in order.\n- **Protection from change.** Logs should be sent as they are written to a central store that the people whose actions they record cannot alter or delete.\n- **Retention.** Logs must be kept long enough to investigate an incident that comes to light months later.\n\nApplied to Grizzly: its logs go to a store administrators cannot alter, so they are protected, and it keeps them for two years, so they were still there. But the clocks on its firewall, VPN gateway, and file server differ by up to 11 minutes, so the investigators cannot tell whether the download came before or after the suspicious sign-in. Only synchronizing the clocks to a common time source fixes that. A SIEM's correlation rules depend on the same times, so synchronized clocks matter for detection as well as investigation.\n\nThe chapter's section on [Log Analysis and SIEM](/isc/security/mitigation#log-analysis-and-siem) explains how correlation turns routine-looking events into one alert.",
+      "followups": [
+        "What does a SIEM do that separate log reviews cannot?",
+        "Why do attackers go after local logs first?",
+        "How long should an organization keep its logs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01062.mcq-explain-choices": 1,
+    "MCQ-ISC-01062.mcq-concept": 1
+  }
+}

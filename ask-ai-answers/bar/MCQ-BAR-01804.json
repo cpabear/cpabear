@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01804",
+  "hash": "badcfbc13be5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01804.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the case where all legal steps to refinance have been taken and the county has shown it can complete the refinancing. Bond anticipation notes are short-term borrowings, reported in the fund, unless both refinancing conditions are met.\n\n**All legal steps taken, and the county has shown it can complete the refinancing.** This meets both conditions, so the notes are a general long-term liability. They are reported only in the government-wide statements, not as a liability of the capital projects fund.\n\n**Backed by the full faith, credit, and taxing power.** Security does not decide where short-term notes are reported. Notes due in May, Year 3, are current borrowings that the fund will repay with current financial resources unless the refinancing conditions are met. The chapter applies the same idea to bonds: what matters is how a debt will be repaid, not how it is secured.\n\n**The board has formally stated its intent.** Intent is where the process starts, not where it ends. Without the legal steps taken and a demonstrated ability to complete the refinancing, the notes stay in the fund.\n\n**All legal steps taken, but no demonstrated ability.** This is the closest wrong answer, because it meets one of the two conditions. A government that has authorized the bonds but has not shown it can complete the refinancing may still end up repaying the notes from current resources, so they remain a fund liability.\n\nCompare tax anticipation notes, which are always fund liabilities: they are repaid from taxes about to be collected, so no refinancing exception applies.",
+      "followups": [
+        "Why are tax anticipation notes always fund liabilities?",
+        "Would qualifying notes count in total indebtedness?",
+        "Where do qualifying notes appear in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01804.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how bond anticipation notes are classified. A government often borrows short-term while it arranges a long-term bond issue, so a project can start before the bonds are sold. The question is whether the notes are really short-term debt, to be repaid with current resources, or a stand-in for the long-term bonds.\n\nThe rule: bond anticipation notes are fund liabilities, like tax anticipation notes, unless all legal steps to refinance them with long-term bonds have been taken and the government has demonstrated the ability to complete the refinancing. When both conditions are met, the notes are general long-term liabilities, reported only in the government-wide statements. When either is missing, they stay a liability of the fund that received the proceeds, here the capital projects fund.\n\nApplied to Grizzly: the notes are due in May, Year 3, so on their own terms they are short-term. Only the circumstance that satisfies both conditions moves them to general long-term liabilities. A plan, a board resolution, or full faith and credit backing is not enough, and taking the legal steps is only half of the test.\n\nSee [Types of Long-Term Liabilities](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#types-of-long-term-liabilities), which covers both kinds of short-term notes.",
+      "followups": [
+        "How are tax anticipation notes reported at year-end?",
+        "Do governmental funds ever report general long-term liabilities?",
+        "Are bond anticipation notes included in total indebtedness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01804.mcq-explain-choices": 1,
+    "MCQ-BAR-01804.mcq-concept": 1
+  }
+}

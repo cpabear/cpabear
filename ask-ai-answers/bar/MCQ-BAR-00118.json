@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00118",
+  "hash": "c92a2830521a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00118.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $368,000. Under U.S. GAAP, fixed overhead is allocated on normal capacity, $400,000 ÷ 50,000 = $8 a unit, and the rate is not raised when production is abnormally low. The 36,000 units sold carry 36,000 × $8 = $288,000 into cost of goods sold, and the $80,000 not allocated to production is expensed as incurred: $288,000 + $80,000 = $368,000.\n\n**$288,000.** This expenses only the fixed overhead in the 36,000 units sold. The 10,000 units Panda did not produce would have absorbed 10,000 × $8 = $80,000; that is unallocated overhead, expensed in Year 2.\n\n**$360,000.** This spreads the $400,000 over the 40,000 units actually produced, $10 each, and expenses 36,000 × $10. When production is abnormally low, the rate stays at the normal-capacity rate of $8, and the shortfall is expensed rather than inventoried.\n\n**$368,000.** This is the answer, as computed above.\n\n**$400,000.** This expenses all of the year's fixed overhead, as variable costing would. Under absorption costing, the 4,000 units in ending inventory carry 4,000 × $8 = $32,000 of it into the next year.\n\nThe $12 variable manufacturing cost is there to distract: it does not affect fixed overhead.",
+      "followups": [
+        "What if production had been abnormally high instead?",
+        "What does normal capacity mean in practice?",
+        "Why not let inventory carry the full $400,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00118.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the GAAP rule for fixed overhead when production is abnormally low.\n\nThe idea: if fixed overhead were simply divided by the units made, a bad year would load each unit with more fixed overhead, and inventory would carry the cost of an idle plant into later years. U.S. GAAP (ASC 330) prevents that.\n\nThe rule: fixed production overhead is allocated to units on the basis of the plant's **normal capacity**. The rate per unit is not increased because production is abnormally low; the **unallocated overhead** is expensed in the period it is incurred.\n\n| Panda, Year 2 | Units | Fixed overhead at $8 |\n|---|---:|---:|\n| Sold (cost of goods sold) | 36,000 | $288,000 |\n| Ending inventory | 4,000 | 32,000 |\n| Produced | 40,000 | $320,000 |\n| Not produced (unallocated, expensed) | 10,000 | 80,000 |\n| Normal capacity | 50,000 | $400,000 |\n\nThe rate is $400,000 ÷ 50,000 = $8. The year's fixed overhead expense is the $288,000 in cost of goods sold plus the $80,000 of unallocated overhead, $368,000. Only the $32,000 in ending inventory waits for a later year. Dividing by actual production instead, $10 a unit, would put 4,000 × $10 = $40,000 in ending inventory, $8,000 of it a cost of the equipment failure. See [Normal Capacity and Abnormal Costs](/bar/business-analysis-historical/activity-based-and-variable-costing#normal-capacity-and-abnormal-costs).",
+      "followups": [
+        "When may actual production be used instead of normal capacity?",
+        "How would variable costing treat the $80,000?",
+        "What other abnormal costs are expensed immediately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00118.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the normal-capacity rate.** $400,000 ÷ 50,000 = $8 a unit.\n2. **Allocate to production.** 40,000 × $8 = $320,000 is absorbed by the units made.\n3. **Find the unallocated overhead.** $400,000 - $320,000 = $80,000, expensed in Year 2.\n4. **Split the absorbed overhead.** Units sold: 36,000 × $8 = $288,000 to cost of goods sold. Ending inventory: 4,000 × $8 = $32,000 stays on the balance sheet.\n5. **Total the Year 2 expense.** $288,000 + $80,000 = $368,000.\n\nThe answer is $368,000.\n\nCheck: $368,000 + $32,000 = $400,000. On the exam, the words \"abnormally low\" signal the normal-capacity rate; never divide by the reduced production.",
+      "followups": [
+        "How much fixed overhead stays in ending inventory?",
+        "What would the expense be if production were normal?",
+        "How does Kodiak's strike example in the chapter compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00118.mcq-explain-choices": 1,
+    "MCQ-BAR-00118.mcq-concept": 1,
+    "MCQ-BAR-00118.mcq-steps": 1
+  }
+}

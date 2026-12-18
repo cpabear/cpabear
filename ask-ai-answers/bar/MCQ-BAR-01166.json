@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01166",
+  "hash": "460819260e5a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01166.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000. The excess of revenues over expenditures compares revenues with expenditures only: $10,000,000 - $9,200,000 = $800,000.\n\n**$350,000.** This subtracts the $450,000 transfer out as if it were an expenditure: $800,000 - $450,000 = $350,000. Transfers are other financing uses, reported in the section that follows the excess of revenues over expenditures.\n\n**$500,000.** This is the net change in fund balances: $800,000 - $450,000 + $150,000 = $500,000. It goes one line too far, bringing in both transfers, which belong in the other financing sources (uses) section below the excess.\n\n**$700,000.** This treats the $100,000 loan to the transit fund as an expenditure: $800,000 - $100,000 = $700,000. A loan to another fund is a receivable, due from the transit fund, reported on the balance sheet. It does not touch the operating statement.\n\n**$800,000.** This is the answer: revenues of $10,000,000 less expenditures of $9,200,000.",
+      "followups": [
+        "Where does the $100,000 loan appear on the balance sheet?",
+        "Would the transfer from the water utility ever be revenue?",
+        "How does the debt service fund report the $450,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01166.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the layout of the governmental funds statement of revenues, expenditures, and changes in fund balances, and where interfund activity falls in it.\n\nThe statement has two layers. The first compares revenues with expenditures, the fund's ordinary inflows and outflows for the year, and ends in the excess (deficiency) of revenues over expenditures. The second, **other financing sources (uses)**, brings in flows that change fund balance without being revenues or expenditures, including transfers in and out. Interfund loans appear in neither layer: they are receivables and payables on the balance sheet.\n\nFor Bear City's General Fund:\n\n| Line | Amount |\n|---|--:|\n| Revenues | $10,000,000 |\n| Expenditures | (9,200,000) |\n| Excess of revenues over expenditures | 800,000 |\n| Transfers in | 150,000 |\n| Transfers out | (450,000) |\n| Net change in fund balances | $500,000 |\n\nThe $100,000 loan to the transit fund is a due from other funds on the balance sheet and appears nowhere in this statement. The question asks for the subtotal in the middle, $800,000. See [Where It Appears in the Fund Statements](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#where-it-appears-in-the-fund-statements).",
+      "followups": [
+        "What if the transit loan were never going to be repaid?",
+        "How would a reimbursement change the excess?",
+        "Where do unusual or infrequent items go in this statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01166.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out revenues and expenditures.** Revenues are $10,000,000 and expenditures are $9,200,000.\n2. **Compute the excess.** $10,000,000 - $9,200,000 = $800,000.\n3. **Place the transfers below the excess.** The $150,000 transfer in and the $450,000 transfer out are other financing sources and uses. They affect only the net change in fund balances: $800,000 + $150,000 - $450,000 = $500,000.\n4. **Place the loan on the balance sheet.** The $100,000 loan is a due from the transit fund, so it affects neither line.\n\nThe answer is $800,000.\n\nOn the exam, know the order of the subtotals: excess of revenues over expenditures, then other financing sources (uses), then net change in fund balances. Several wrong choices are usually the right numbers stopped at the wrong line.",
+      "followups": [
+        "How does the transit fund record the $100,000 it borrowed?",
+        "What net change in fund balances does the General Fund report?",
+        "Is a transfer in from an enterprise fund still a financing source?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01166.mcq-explain-choices": 1,
+    "MCQ-BAR-01166.mcq-concept": 1,
+    "MCQ-BAR-01166.mcq-steps": 1
+  }
+}

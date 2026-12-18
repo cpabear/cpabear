@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00781",
+  "hash": "581edb96150b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00781.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the lawyer declines to give any information about a pending lawsuit on management's list. A lawyer's refusal to furnish the requested information, in writing or orally, is a scope limitation sufficient to preclude an unmodified opinion, and here the auditor cannot get the information any other way.\n\n**The lawyer limits the response to matters above an agreed amount.** A materiality threshold that the lawyer and the auditor have agreed on is a normal feature of a response, not a scope limitation.\n\n**The lawyer comments only on matters given substantive attention.** Lawyers routinely limit their responses this way, and the inquiry letter itself asks only about such matters. It is not a scope limitation.\n\n**The lawyer declines to give any information about a listed suit.** This is the answer. The refusal takes away the corroboration the letter exists to provide. With no other way to get the evidence, the auditor expresses a qualified opinion or disclaims an opinion, depending on how pervasive the possible effects are.\n\n**The lawyer states that a suit is at too early a stage to evaluate.** This is an inherent uncertainty about the case, not a limitation on the audit. The lawyer has answered; the answer is that no one can yet predict the outcome. The auditor evaluates whether the financial statements disclose the uncertainty adequately.",
+      "followups": [
+        "When would the auditor disclaim rather than qualify?",
+        "How should Grizzly disclose a suit too early to evaluate?",
+        "What if management, not the lawyer, blocks the letter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00781.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which limits on a lawyer's response actually restrict the audit.\n\nLawyers limit their responses for legitimate reasons, and the auditor expects some limits. The test is whether a limit takes away evidence the auditor needs, or only describes the case.\n\n| Lawyer's response | Effect |\n|---|---|\n| Covers only matters given substantive attention | Normal; not a scope limitation |\n| Covers only matters above an agreed materiality threshold | Normal; not a scope limitation |\n| Says the outcome is too uncertain to evaluate | Inherent uncertainty; the auditor evaluates the disclosure |\n| Refuses to furnish the requested information, in writing or orally | Scope limitation sufficient to preclude an unmodified opinion |\n\nThe first three leave the auditor with what it needs. The lawyer has answered within agreed bounds, and an unpredictable outcome is a fact about the case to be disclosed, not a gap in the evidence. A refusal is different. The letter of audit inquiry is the auditor's primary means of corroborating management's information, and a refusal removes that corroboration.\n\nFor Grizzly, the auditor cannot obtain the information by other means, so the lawyer's refusal about a listed lawsuit precludes an unmodified opinion: the auditor qualifies or disclaims, depending on how pervasive the possible effects are. See [Limits on the Lawyer's Response](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#limits-on-the-lawyers-response).",
+      "followups": [
+        "Can the auditor meet with the lawyer instead?",
+        "Does a letter to in-house counsel fill the gap?",
+        "How does an inherent uncertainty affect the report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00781.mcq-explain-choices": 1,
+    "MCQ-AUD-00781.mcq-concept": 1,
+    "MCQ-AUD-00781.mcq-remember": 1
+  }
+}

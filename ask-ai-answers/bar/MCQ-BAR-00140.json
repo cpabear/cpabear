@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00140",
+  "hash": "672af2f7a924",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00140.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $108,000. In a standard costing system, Work in Process is charged with the standard cost allowed for the output: standard hours allowed × standard rate.\n\n**$101,200.** This is the actual payroll, 4,400 × $23, which is credited to Wages Payable. Work in Process gets standard cost, and the variance accounts absorb the difference.\n\n**$103,500.** This prices the 4,500 standard hours at the actual $23 rate. Work in Process uses the standard rate, so the rate difference stays in the rate variance.\n\n**$105,600.** This is the 4,400 actual hours at the $24 standard rate. It is the benchmark that separates the rate variance from the efficiency variance, not the standard cost allowed for the output.\n\n**$108,000.** This is the answer. The 3,000 units allow 3,000 × 1.5 = 4,500 hours, and 4,500 × $24 = $108,000.\n\nThe full entry:\n\n```journal\nOctober direct labor\nDr. Work in Process[a] 108,000\nCr. Labor Rate Variance[var] 4,400\nCr. Labor Efficiency Variance[var] 2,400\nCr. Wages Payable[l] 101,200\n```\n\nBoth variances are credits because both are favorable: the rate variance is 4,400 × ($23 - $24) = $4,400 F, and the efficiency variance is (4,400 - 4,500) × $24 = $2,400 F.",
+      "followups": [
+        "Why are both variances credits in this entry?",
+        "What if the crew had worked 4,700 hours?",
+        "Where do the variance balances go at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00140.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a standard costing system records labor, and which amount lands in Work in Process.\n\nThe idea: every unit should carry the same standard labor cost, however much the crew was paid or however long it took. So the labor entry keeps three amounts apart:\n\n- **Work in Process** is debited with the standard cost allowed: standard hours allowed × standard rate.\n- **Wages Payable** is credited with the actual payroll: actual hours × actual rate.\n- **The rate and efficiency variances** absorb the difference. An unfavorable variance is a debit, and a favorable one a credit.\n\nFor Bear, 3,000 units allow 4,500 hours, so Work in Process gets 4,500 × $24 = $108,000. Bear paid less per hour ($23) and used fewer hours (4,400) than standard, so both variances are favorable credits:\n\n| Account | Computation | Debit | Credit |\n|---|---|---:|---:|\n| Work in Process | 4,500 × $24 | $108,000 | |\n| Labor Rate Variance | 4,400 × ($23 - $24) | | $4,400 |\n| Labor Efficiency Variance | (4,400 - 4,500) × $24 | | $2,400 |\n| Wages Payable | 4,400 × $23 | | $101,200 |\n\nLabor cannot be stored, so the rate variance is always measured on the hours actually worked; there is no choice between purchase and use as there is for materials. See [Recording Labor Variances](/bar/business-analysis-historical/variance-analysis#recording-labor-variances).",
+      "followups": [
+        "How does the materials entry differ from this one?",
+        "How much labor does each unit carry in Work in Process?",
+        "What if both labor variances had been unfavorable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00140.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Standard hours allowed.** 3,000 units × 1.5 = 4,500 hours.\n2. **Price them at standard.** 4,500 × $24 = $108,000. This is the debit to Work in Process.\n3. **Check the variances.** Rate: 4,400 × ($23 - $24) = -$4,400, or $4,400 F. Efficiency: (4,400 - 4,500) × $24 = -$2,400, or $2,400 F.\n4. **Check that the entry balances.** Credits: $101,200 payroll + $4,400 + $2,400 = $108,000, equal to the debit.\n\nThe answer is $108,000.\n\nOn the exam, the debit to Work in Process uses neither the actual hours nor the actual rate: only the actual output, the standard hours per unit, and the standard rate.",
+      "followups": [
+        "What would the entry be at a $25 actual rate?",
+        "Is $108,000 the flexible budget for labor?",
+        "What is the total labor variance for October?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00140.mcq-explain-choices": 1,
+    "MCQ-BAR-00140.mcq-concept": 1,
+    "MCQ-BAR-00140.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01121",
+  "hash": "189c640a6b7b",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01121.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $49,000 to Morgan and $21,000 to the other partners. A built-in loss on contributed property can be taken into account only by the contributing partner, and only the decline after the contribution is shared.\n\n**$9,000; $21,000.** This acts as if Grizzly's basis were stepped down to the $90,000 value, so the $40,000 built-in loss disappears. Grizzly keeps Morgan's $130,000 basis. Treating the basis as FMV applies only to allocations to the other partners; Morgan keeps her built-in loss.\n\n**$21,000; $49,000.** This splits the whole $70,000 loss 30/70 under the agreement, giving the other partners $28,000 of loss that arose before the land was theirs to share. The built-in loss rule in §704(c) prevents exactly that shift.\n\n**$40,000; $30,000.** This gives Morgan the built-in loss but then gives the other partners all of the $30,000 decline after the contribution. Morgan is a 30% partner, so she shares in that decline: $9,000 of it is hers.\n\n**$49,000; $21,000.** This is the answer: Morgan's $40,000 built-in loss plus 30% × $30,000 = $9,000, and the other partners' 70% × $30,000 = $21,000.\n\n| Loss | Morgan | Other partners |\n|---|---|---|\n| Built-in loss ($130,000 - $90,000) | $40,000 | $0 |\n| Decline after contribution ($90,000 - $60,000) | $9,000 | $21,000 |\n| Total | $49,000 | $21,000 |",
+      "followups": [
+        "Could Morgan have deducted the loss sooner?",
+        "Is Morgan's loss capital or ordinary?",
+        "How does the loss affect Morgan's outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01121.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests contributions of depreciated property, property worth less than its basis.\n\nThe idea: a contribution is tax-free whether the property has gone up or down in value, and the partnership takes the contributor's basis. Without a special rule, a partner could contribute property with a large built-in loss and let the partnership share that loss with partners who never bore it.\n\nThe rule: under §704(c), a built-in loss can be taken into account only by the contributing partner. For allocations to the other partners, the property's basis is treated as its FMV at contribution, so they share only in any decline after the contribution.\n\nApplied here: Grizzly's basis is Morgan's $130,000, so selling for $60,000 produces a $70,000 tax loss. The $40,000 built-in loss ($130,000 - $90,000) goes to Morgan alone. The other $30,000 arose while Grizzly held the land and is shared 30/70: $9,000 to Morgan and $21,000 to the other partners. Morgan's total is $49,000.\n\nThe planning lesson: Morgan had to wait for Grizzly to sell to use her built-in loss. Selling the land herself and contributing cash would have given her the $40,000 loss at once.\n\nSee [Depreciated Property](/tcp/entity-tax-planning/tax-planning-for-partnerships#depreciated-property).",
+      "followups": [
+        "Why can't the other partners share the built-in loss?",
+        "Does §724 affect the character of Morgan's loss?",
+        "How does this compare with contributing appreciated land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01121.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Grizzly's basis.** Carryover from Morgan: $130,000.\n2. **Tax loss.** $130,000 - $60,000 = $70,000.\n3. **Built-in loss.** $130,000 - $90,000 = $40,000, allocated only to Morgan.\n4. **Decline after contribution.** $90,000 - $60,000 = $30,000.\n5. **Share the decline.** Morgan: 30% × $30,000 = $9,000. Others: 70% × $30,000 = $21,000.\n6. **Totals.** Morgan: $40,000 + $9,000 = $49,000. Others: $21,000. Check: $49,000 + $21,000 = $70,000.\n\nThe answer is $49,000; $21,000. On the exam, carve out the built-in loss first, then apply the percentages only to what is left.",
+      "followups": [
+        "What if Morgan's interest were 50% instead?",
+        "Would the answer change if Grizzly were a land dealer?",
+        "How should Morgan have planned this contribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01121.mcq-explain-choices": 1,
+    "MCQ-TCP-01121.mcq-concept": 1,
+    "MCQ-TCP-01121.mcq-steps": 1
+  }
+}

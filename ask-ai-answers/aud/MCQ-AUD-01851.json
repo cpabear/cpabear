@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01851",
+  "hash": "db86ebc3b833",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01851.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the review report states its conclusion last, after the responsibility sections. An auditor's report on a nonissuer now opens with the opinion, but the review report ends with its conclusion.\n\n**It is not addressed to anyone.** A review report has an addressee, like an auditor's report; the sample is addressed \"To the Board of Directors and Stockholders of Polar Inc.\" The mistake is carrying over a feature of the compilation report, which needs neither a title nor an addressee. Limited assurance has nothing to do with whether a report is addressed.\n\n**It leaves out management's responsibility.** The review report has a section headed Management's Responsibility for the Financial Statements, which says management is responsible for preparing and fairly presenting the statements and for internal control relevant to them. That section is one of the features the two reports share.\n\n**It states its conclusion last.** This is the answer. The review report runs: an opening paragraph describing the review, then Management's Responsibility, then Accountant's Responsibility (including the independence statement), and finally Accountant's Conclusion. An auditor's report leads with its Opinion section.\n\n**It carries no title.** The review report is titled \"Independent Accountant's Review Report.\" Again, it is the compilation report that needs no title.\n\nThe chapter's three differences between a review report and an auditor's report are worth learning together: the review report describes the work as primarily analytical procedures and inquiries, it gives limited assurance in negative form (\"not aware of any material modifications\"), and its conclusion comes last.",
+      "followups": [
+        "What does the review report say about the scope of a review?",
+        "Why is the review conclusion worded in the negative?",
+        "What date does the review report carry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01851.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the form of a review report under AR-C 90 and how it compares with an auditor's report.\n\nThe idea: a review gives limited assurance, built mainly from inquiry and analytical procedures. Its report looks like a shortened audit report, with the same kind of title, addressee, and responsibility sections, but it describes less work, gives less assurance, and puts its conclusion at the end.\n\nThe rule, from the chapter's sample: the report is titled \"Independent Accountant's Review Report\" and addressed to the client's board and stockholders. An opening paragraph identifies the statements reviewed, says a review includes primarily applying analytical procedures and making inquiries, and says a review is substantially less in scope than an audit, so no opinion is expressed. Then come Management's Responsibility and Accountant's Responsibility, which explains that the standards require procedures to obtain limited assurance and states that the accountant must be independent. The Accountant's Conclusion comes last: \"we are not aware of any material modifications that should be made.\" An auditor's report under current standards, by contrast, opens with the opinion.\n\nApplied here: the loan officer will find an addressee, a title, and a section on management's responsibility, just as in the auditor's reports she knows. What differs in form is the order: she has to read to the end for Birch & Burrow's conclusion.\n\nThe sample and its three differences are in [Review Report](/aud/attestation-and-review-engagements/sample-accountant-reports#review-report).",
+      "followups": [
+        "Does a review report describe the specific inquiries made?",
+        "How does a review report differ from a compilation report?",
+        "What happens if management refuses to answer inquiries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01851.mcq-explain-choices": 1,
+    "MCQ-AUD-01851.mcq-concept": 1
+  }
+}

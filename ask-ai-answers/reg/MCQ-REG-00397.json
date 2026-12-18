@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00397",
+  "hash": "bf9d4fbcc156",
+  "answers": [
+    {
+      "id": "MCQ-REG-00397.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,000: $15,000 from the pension after her after-tax contributions, and the $6,000 traditional IRA withdrawal she kept. The Roth IRA withdrawal is a qualified distribution, and the redeposited $25,000 is a rollover.\n\n**$21,000.** This is the answer. Pension: $18,000 - $3,000 = $15,000. Traditional IRA kept: $6,000, fully taxable because Gail never made a nondeductible contribution. $15,000 + $6,000 = $21,000.\n\n**$24,000.** This taxes the whole $18,000 pension: $18,000 + $6,000. The $3,000 that returns Gail's after-tax contributions is a tax-free recovery of basis.\n\n**$31,000.** This adds the $10,000 Roth IRA withdrawal: $21,000 + $10,000. Gail opened the Roth in 2014, so the account has been open at least 5 years, and she is over 59½, so the distribution is qualified and entirely tax free.\n\n**$46,000.** This adds the $25,000 she redeposited into another traditional IRA: $21,000 + $25,000. A rollover completed within 60 days is not taxable, and she redeposited the money in 40.\n\nBecause Gail is 62, none of the $21,000 bears the 10% additional tax on early distributions.",
+      "followups": [
+        "What makes a Roth IRA distribution qualified?",
+        "What if she had redeposited the money after 70 days?",
+        "How does the simplified method split a pension with basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00397.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how retirement distributions are taxed. The starting rule is that distributions from a traditional IRA, a 401(k), or a pension are ordinary income. Three features change that:\n\n| Feature | Effect | Gail |\n|---|---|---|\n| After-tax contributions (basis) | The part that returns basis is tax free | $3,000 of the pension excluded |\n| Qualified Roth distribution | Entirely tax free | $10,000 Roth withdrawal excluded |\n| Rollover completed within 60 days | Not taxable | $25,000 redeposited in 40 days excluded |\n\nA Roth distribution is qualified when the account has been open at least 5 years and the owner is 59½ or older, disabled, or deceased (or, for a Roth IRA, uses up to $10,000 for a first-time home purchase). Gail's Roth, opened in 2014, meets the 5-year test, and she is 62.\n\nWhat is left is ordinary income: the pension less her basis, $18,000 - $3,000 = $15,000, and the $6,000 traditional IRA withdrawal she kept, all taxable because she never made a nondeductible contribution. Total: $15,000 + $6,000 = $21,000. See [Retirement Income and Social Security](/reg/taxation-of-individuals/gross-income#retirement-income-and-social-security).",
+      "followups": [
+        "Can a Roth IRA pay for a first home tax free?",
+        "When does a distribution bear the 10% additional tax?",
+        "How are Social Security benefits taxed for a retiree like Gail?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00397.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pension.** $18,000 less the $3,000 return of after-tax contributions = $15,000 taxable.\n2. **Roth IRA.** Open since 2014 (at least 5 years) and Gail is over 59½: a qualified distribution, $0 taxable.\n3. **Traditional IRA redeposited.** Rolled over within 60 days (in 40): $0 taxable.\n4. **Traditional IRA kept.** No nondeductible contributions, so all $6,000 is taxable.\n5. **Add.** $15,000 + $6,000 = $21,000.\n6. **Check the 10% additional tax.** Gail is 62, over 59½, so it does not apply.\n\nOn the exam, test each distribution on its own: ask whether any of it is basis, a qualified Roth distribution, or a rollover.",
+      "followups": [
+        "What if $5,000 of the pension were after-tax contributions?",
+        "Would a 401(k) rolled over within 60 days be taxed?",
+        "Which exceptions to the 10% tax apply only to IRAs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00397.mcq-explain-choices": 1,
+    "MCQ-REG-00397.mcq-concept": 1,
+    "MCQ-REG-00397.mcq-steps": 1
+  }
+}

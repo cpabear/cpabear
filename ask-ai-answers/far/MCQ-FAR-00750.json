@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00750",
+  "hash": "742550376bf2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00750.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $203,149. A pledge collected over several years is measured at the present value of the cash the NFP expects to receive, so the 5% Grizzly does not expect to collect comes out first, and the rest is discounted with the ordinary annuity factor.\n\n**$201,841.** This discounts the full installments, $80,000 × 2.673012 = $213,841, and then subtracts an undiscounted allowance of 5% of $240,000, or $12,000. That mixes a present value with a face amount. The measure is the present value of the expected collections, so the 5% comes out before discounting.\n\n**$203,149.** This is the answer. Grizzly expects to collect $80,000 × 95% = $76,000 at the end of each of Years 2, 3, and 4. The first installment is due a year after the promise, so the ordinary annuity factor applies: $76,000 × 2.673012 = $203,149.\n\n**$213,841.** This discounts all $240,000 of installments, $80,000 × 2.673012, and ignores the 5% Grizzly does not expect to collect.\n\n**$215,338.** This uses the annuity due factor: $76,000 × 2.833393 = $215,338. An annuity due assumes the first payment arrives at once, on December 31, Year 1. Kodiak's first installment is due December 31, Year 2, at the end of the first period.\n\nOn the face, Grizzly can show the $240,000 face amount less an allowance of $12,000 and a discount of $24,851 ($228,000 of expected collections less their $203,149 present value). The purpose and the later due dates make the revenue with donor restrictions, but the class does not change the amount.",
+      "followups": [
+        "How is the $24,851 discount reported in later years?",
+        "Why does the allowance come out before discounting?",
+        "What if the first installment were due immediately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00750.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP measures an unconditional promise to give that will be collected over several years.\n\nIn plain English, a pledge is worth what the NFP expects to get, in today's dollars. Two things make it worth less than its face amount: some of it may never be collected, and the rest arrives later.\n\nThe rule: an unconditional promise is recognized when it is made, at the present value of the cash the NFP expects to receive. The receivable stays at its face amount, reduced by an **allowance for uncollectible pledges** for the part not expected, and a **discount** for the time value of the part expected. The revenue is contributions with donor restrictions, because the donor named a purpose and the cash arrives in later years.\n\nFor Kodiak's pledge, Grizzly expects $80,000 × 95% = $76,000 a year. Payments come at the end of each year, so the ordinary annuity factor applies: $76,000 × 2.673012 = $203,149. The entry:\n\n```journal\nDec 31, Year 1\nDr. Pledges receivable[a] 240,000\nCr. Allowance for uncollectible pledges[ca] 12,000\nCr. Discount on pledges receivable[ca] 24,851\nCr. Contributions with donor restrictions[r] 203,149\n```\n\nThe allowance is 5% of $240,000, and the discount is $228,000 - $203,149 = $24,851. Pledges receivable, net, is $203,149, the same pattern as Panda's pledge in [Discount and Allowance on the Multi-Year Pledge](/far/specialized-reporting/nfp-statement-of-financial-position#1-discount-and-allowance-on-the-multi-year-pledge).",
+      "followups": [
+        "Why is this pledge with donor restrictions?",
+        "How would a pledge due within one year be measured?",
+        "How does the discount unwind over Years 2 through 4?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00750.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the expected collection on each installment.** $80,000 × 95% = $76,000.\n2. **Pick the factor.** The promise is made December 31, Year 1, and the first installment is due December 31, Year 2, at the end of the first year. Payments at the end of each period are an ordinary annuity, so use 2.673012.\n3. **Discount the expected collections.** $76,000 × 2.673012 = $203,149.\n4. **Check against the face presentation.** Allowance: $240,000 × 5% = $12,000. Discount: $228,000 - $203,149 = $24,851. Net: $240,000 - $12,000 - $24,851 = $203,149.\n\nPledges receivable, net, is $203,149.\n\nOn the exam, compare the first payment date with the measurement date before choosing a factor. When both annuity factors are given, one of them is a trap.",
+      "followups": [
+        "What journal entry records the pledge and its discount?",
+        "How much accretion would Grizzly report in Year 2?",
+        "Would the allowance change if Grizzly expected full collection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00750.mcq-explain-choices": 1,
+    "MCQ-FAR-00750.mcq-concept": 1,
+    "MCQ-FAR-00750.mcq-steps": 1
+  }
+}

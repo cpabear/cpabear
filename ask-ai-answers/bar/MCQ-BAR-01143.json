@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01143",
+  "hash": "4a65260ea7ac",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01143.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500,000. The trust meets all three criteria, so Polar reports a net OPEB liability: the total OPEB liability less the plan's fiduciary net position, both as of the June 30, Year 1, measurement date.\n\n**$6,500,000.** This also subtracts the $1,000,000 general fund reserve: $7,500,000 - $1,000,000. Money the county keeps outside the qualifying trust is not plan assets. It is an ordinary asset of the county and does not reduce the liability.\n\n**$7,200,000.** This subtracts the $300,000 the county contributed during fiscal Year 2: $7,500,000 - $300,000. All of fiscal Year 2 falls after the June 30, Year 1, measurement date, so those contributions are not yet in the fiduciary net position. They are reported as a deferred outflow of resources and will reduce the liability at the next measurement date.\n\n**$7,500,000.** This is the answer: $12,000,000 - $4,500,000 = $7,500,000.\n\n**$12,000,000.** This reports the total OPEB liability, as for a plan not administered through a trust. Polar's trust passes all three tests (irrevocable contributions, assets dedicated to the plan's benefits, and assets legally protected from creditors), so the plan's fiduciary net position is subtracted.",
+      "followups": [
+        "Why can the measurement date be a year before the statements?",
+        "What if the county could withdraw its contributions from the trust?",
+        "How is the general fund reserve reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01143.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 75 measures the OPEB liability of a plan administered through a qualifying trust.\n\nThe idea: when a government puts money into a trust it cannot take back, the money is really the plan's, and it will pay the retirees' benefits. So the government reports only the shortfall: what it owes retirees less what the trust already holds for them. A trust counts only if all three criteria are met: contributions are **irrevocable**, the assets are **dedicated** to providing OPEB, and the assets are **legally protected** from the creditors of the employer, the plan administrator, and the plan members.\n\nThe rule: with a qualifying trust, the employer reports a **net OPEB liability**, the total OPEB liability less the plan's fiduciary net position, both as of the measurement date. The measurement date may be no earlier than the end of the employer's prior fiscal year.\n\n| Item | Effect on the June 30, Year 2, statement of net position |\n|---|---|\n| Total OPEB liability at June 30, Year 1 | $12,000,000 liability |\n| Fiduciary net position at June 30, Year 1 | Subtracted: ($4,500,000) |\n| $300,000 contributed after the measurement date | Deferred outflow of resources |\n| $1,000,000 general fund reserve | An ordinary asset; no effect on the liability |\n\nSo Polar reports a net OPEB liability of $7,500,000. See [OPEB Liabilities (GASB 75)](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#opeb-liabilities-gasb-75).",
+      "followups": [
+        "What discount rate does a trust plan use?",
+        "How do the governmental funds report OPEB?",
+        "What happens to the $300,000 deferred outflow next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01143.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the trust.** Contributions are irrevocable, the assets are dedicated to the plan's benefits, and they are protected from creditors. All three criteria are met, so Polar reports a net OPEB liability.\n2. **Use the measurement-date balances.** $12,000,000 - $4,500,000 = $7,500,000, both at June 30, Year 1.\n3. **Treat the later contributions as a deferral.** The $300,000 was paid after the measurement date, so it is a deferred outflow of resources, not a reduction of the liability.\n4. **Leave out the reserve.** The $1,000,000 is outside the trust, so it is not plan assets.\n\nThe answer is $7,500,000.\n\nOn the exam, note the measurement date before you subtract anything. Contributions after that date wait as deferred outflows, and only money inside a qualifying trust reduces the liability.",
+      "followups": [
+        "What would the liability be without a qualifying trust?",
+        "How would OPEB expense treat a change of benefit terms?",
+        "Could the county's reserve ever become plan assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01143.mcq-explain-choices": 1,
+    "MCQ-BAR-01143.mcq-concept": 1,
+    "MCQ-BAR-01143.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00293",
+  "hash": "a14288c0a56f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00293.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 12.00%. Return on equity equals return on assets times the equity multiplier. A debt-to-equity ratio of 0.60 means $0.60 of debt for each $1.00 of equity, so there are $1.60 of assets per dollar of equity: 7.5% × 1.60 = 12.0%.\n\n**4.50%.** This multiplies return on assets by the debt-to-equity ratio: 7.5% × 0.60. The right multiplier is the equity multiplier, total assets ÷ total equity, which is 1 + debt-to-equity = 1.60.\n\n**7.50%.** This is return on assets. Because debt finances part of the assets, each dollar of equity supports $1.60 of assets, so ROE is higher than ROA.\n\n**12.00%.** This is the answer: 7.5% × 1.60 = 12.0%.\n\n**18.75%.** This treats 0.60 as the share of assets financed with debt, so that equity is 40% of assets and ROE is 7.5% ÷ 0.40. A debt-to-equity ratio of 0.60 compares debt with equity, not with assets: equity is $1.00 ÷ $1.60 = 62.5% of assets.\n\nThe times interest earned of 5.0 is there to distract. ROE needs only ROA and the equity multiplier.",
+      "followups": [
+        "What is Kodiak's debt-to-total capital ratio?",
+        "When does debt raise ROE above ROA?",
+        "Why does it matter that debt is the only liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00293.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how leverage connects return on assets and return on equity.\n\nROA measures what the whole asset base earns; ROE measures what the owners earn on their part of it. When debt finances some of the assets, each dollar of equity controls more than a dollar of assets, so ROE is ROA scaled up by that ratio:\n\nROE = Net income ÷ Equity = (Net income ÷ Assets) × (Assets ÷ Equity) = ROA × Equity multiplier\n\nBecause Kodiak's only liabilities are its debt, assets equal debt plus equity, so the equity multiplier is 1 + debt-to-equity.\n\n| Ratio | Per $1.00 of equity | Value |\n|---|---|---|\n| Debt-to-equity | $0.60 of debt | 0.60 |\n| Debt-to-total capital | $0.60 ÷ $1.60 | 0.375 |\n| Equity multiplier | $1.60 of assets | 1.60 |\n\nThese are the same ratios as in the chapter's Kodiak example. ROE = 7.5% × 1.60 = 12.0%. Debt lifts ROE above ROA when the assets it finances earn more than the debt costs. See [Solvency and Liquidity Measures](/bar/business-analysis-prospective/capital-structure#solvency-and-liquidity-measures).",
+      "followups": [
+        "What would ROE be at a debt-to-equity ratio of 1.0?",
+        "Why isn't times interest earned needed here?",
+        "Does a higher equity multiplier mean more risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00293.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Turn debt-to-equity into the equity multiplier.** Take $1.00 of equity. Debt is $0.60, so assets are $1.00 + $0.60 = $1.60, and the equity multiplier is $1.60 ÷ $1.00 = 1.60. This works because debt is Kodiak's only liability.\n2. **Multiply ROA by it.** 7.5% × 1.60 = 12.0%.\n3. **Set aside times interest earned.** It is not needed.\n\nThe answer is 12.00%.\n\nTo check with numbers, suppose equity is $1,000,000. Debt is $600,000, assets are $1,600,000, net income is 7.5% × $1,600,000 = $120,000, and ROE is $120,000 ÷ $1,000,000 = 12%.\n\nOn the exam, put leverage ratios on one common base, such as $1 of equity, before using them.",
+      "followups": [
+        "What if the debt-to-equity ratio were 0.25?",
+        "How would I find ROA from ROE instead?",
+        "What share of assets does debt finance here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00293.mcq-explain-choices": 1,
+    "MCQ-BAR-00293.mcq-concept": 1,
+    "MCQ-BAR-00293.mcq-steps": 1
+  }
+}

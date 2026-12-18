@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01717",
+  "hash": "729282a2e89d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01717.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,500,000. GASB 91 keeps conduit debt off the issuer's statement of net position, but the notes disclose the aggregate outstanding principal of all conduit debt obligations that share the same type of commitment.\n\n**$0.** This assumes that debt the city does not report needs no disclosure. Bear City reports no liability for the bonds, but they were issued in its name, so its notes describe them and its commitments and disclose their aggregate outstanding principal.\n\n**$12,500,000.** This is the answer. The Panda bonds and the college bonds carry only a limited commitment, to maintain tax-exempt status. Their principal outstanding at year-end is $8,000,000 + $4,500,000 = $12,500,000.\n\n**$15,000,000.** This adds the original principal of the same two issues, $10,000,000 + $5,000,000. The disclosure is of principal outstanding at the end of the year, after the borrowers' repayments.\n\n**$34,500,000.** This adds the hospital's $22,000,000. The moral obligation pledge is an additional commitment, so the hospital bonds form their own group, with more detail about the commitment, such as its legal authority and how long it lasts.\n\n| Bonds | Commitment | Outstanding principal |\n|---|---|--:|\n| Panda Industries factory | Limited | $8,000,000 |\n| College dormitory | Limited | 4,500,000 |\n| Total, limited commitments | | $12,500,000 |\n| Nonprofit hospital | Additional | $22,000,000 |\n\nThe city reports no liability for the hospital bonds either: an issuer with an additional commitment recognizes one only when qualitative factors indicate it is more likely than not to support debt service, and nothing here indicates that.",
+      "followups": [
+        "When would the hospital bonds become a city liability?",
+        "What extra disclosures come with an additional commitment?",
+        "Who is primarily liable for conduit debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01717.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an issuer discloses conduit debt obligations under GASB 91.\n\nState and local governments often lend their names, and their ability to issue tax-exempt debt, to private parties such as businesses, nonprofit hospitals, and colleges. The third party receives the proceeds and is primarily liable for the debt; the government is a pass-through. So the debt is not the government's liability, but because it carries the government's name, readers should know it exists.\n\nThe rule: the issuer does not report a conduit debt obligation as a liability. Most issuers make only a limited commitment, such as maintaining tax-exempt status. Some make an additional commitment, such as a moral obligation pledge, and even then they report a liability only when qualitative factors indicate they are more likely than not to support debt service. The notes give a general description of the obligations and the commitments and the aggregate outstanding principal of all obligations that share the same type of commitment at year-end. Additional commitments bring more detail.\n\nApplied to Bear City, the Panda and college bonds share a limited commitment, so their outstanding principal is aggregated: $8,000,000 + $4,500,000 = $12,500,000. The hospital bonds, with the moral obligation pledge, are reported as a separate group of $22,000,000.\n\nSee [Conduit Debt Obligations](/bar/governmental-financial-statements/notes-to-financial-statements#conduit-debt-obligations).",
+      "followups": [
+        "What counts as a limited commitment?",
+        "Does Bear City report revenue from Panda's payments?",
+        "What details accompany a moral obligation pledge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01717.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each commitment.** The Panda and college bonds carry only the duty to maintain tax-exempt status, a limited commitment. The hospital bonds carry a moral obligation pledge, an additional commitment.\n2. **Use outstanding principal.** The disclosure is principal outstanding at June 30, Year 2, not the original amount issued.\n3. **Add the limited group.** $8,000,000 + $4,500,000 = $12,500,000.\n4. **Keep the hospital bonds apart.** Their $22,000,000 is disclosed as a separate group.\n5. **Confirm there is no liability.** No borrower has missed a payment, and nothing indicates the city will support debt service.\n\nThe answer is $12,500,000. On the exam, group conduit debt by type of commitment first, then add the principal outstanding at year-end.",
+      "followups": [
+        "What would the additional-commitment group total be?",
+        "What if the hospital started missing payments?",
+        "Does the city report any revenue from these bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01717.mcq-explain-choices": 1,
+    "MCQ-BAR-01717.mcq-concept": 1,
+    "MCQ-BAR-01717.mcq-steps": 1
+  }
+}

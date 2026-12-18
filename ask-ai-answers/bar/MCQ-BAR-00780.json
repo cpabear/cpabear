@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00780",
+  "hash": "636c59707031",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00780.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Dimensions.\" A dimension is an axis, such as segment or geographic area, that lets the one Revenues element carry a separate value for each of Polar's three segments.\n\n**Labels.** Labels are the human-readable names of elements, the words a reader sees for a concept. They name a value; they do not break it down.\n\n**References.** References link an element to the authoritative literature, such as the ASC paragraph that requires it. They tell where a concept comes from, not how to split it.\n\n**Calculation relationships.** Calculation relationships show how elements add up, such as current assets summing to total current assets. They connect different elements to a total; they do not split one element by segment.\n\n**Dimensions.** This is the answer. Polar tags each segment's revenue with the standard Revenues element and a segment axis, so it needs no new element for each segment. Using the standard element with a dimension also keeps Polar's data comparable with other filers'.",
+      "followups": [
+        "What do presentation relationships do in the taxonomy?",
+        "What is a context for an XBRL fact?",
+        "Could Polar create a new element for each segment instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00780.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the parts of an XBRL taxonomy, and in particular how one concept is broken down.\n\nThe idea: the U.S. GAAP Financial Reporting Taxonomy, maintained by the FASB, is a dictionary of standardized elements. Each element is one concept, such as Revenues. But a company often reports a concept more than once: in total, by segment, by geographic area. Rather than invent a new element for each slice, the taxonomy provides axes for slicing.\n\n| Component | What it does |\n|---|---|\n| Elements | Individual concepts, such as Revenues or Assets |\n| Labels | Human-readable names for each element |\n| References | Links to the authoritative literature, such as the ASC paragraph |\n| Calculation relationships | How elements add up to totals |\n| Presentation relationships | How elements are ordered and grouped for display |\n| Dimensions | Axes for breaking data down, such as by segment or geographic area |\n\nEach tagged amount carries a context that names the entity, the period, and any dimension members. So Polar's revenue for one segment and its consolidated revenue share the same Revenues element; the segment member in the context is what tells them apart.\n\nPolar wants one element, Revenues, reported for each of three segments. That is a breakdown along a segment axis, which is why the answer is dimensions. See [XBRL](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#xbrl).",
+      "followups": [
+        "What is an XBRL unit, such as U.S. dollars?",
+        "Why should filers avoid extension elements when possible?",
+        "How does software tell Year 1 revenue from Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00780.mcq-explain-choices": 1,
+    "MCQ-BAR-00780.mcq-concept": 1,
+    "MCQ-BAR-00780.mcq-remember": 1
+  }
+}

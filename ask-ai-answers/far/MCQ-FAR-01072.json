@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01072",
+  "hash": "8ba8dd5abd6c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01072.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the table of the cost and accumulated depreciation of each class of plant assets. Note 1 describes the methods behind the numbers, not the numbers themselves, and it should not repeat details presented elsewhere in the notes.\n\n**Definition of cash equivalents.** This stays. The definition an entity uses for cash equivalents is an accounting policy: it tells readers which short-term investments are counted in the cash line, and it is one of the common topics of the policies note.\n\n**Table of plant asset balances by class.** This is the passage to move. Cost and accumulated depreciation by major class are amounts, and the property, plant, and equipment note presents them. Putting them in Note 1 duplicates that note and mixes amounts into a note about methods.\n\n**Lower of cost and net realizable value.** This stays. For FIFO inventory, GAAP allows no choice of measurement rule, but entities often describe such policies anyway, for readers' convenience. The cost flow method beside it is a true choice among alternatives.\n\n**Straight-line method and range of useful lives.** This stays. The depreciation method is a choice GAAP permits, which is exactly what Note 1 exists to disclose, and the policy commonly gives the range of useful lives, such as 5 to 40 years.\n\nA quick test for any passage: does it describe how a number was measured (Note 1) or what the number is (the note for that account)?",
+      "followups": [
+        "Where should the summary of accounting policies appear?",
+        "Does Note 1 show the year's depreciation expense?",
+        "Must Note 1 describe policies when GAAP allows no choice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01072.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what belongs in the summary of significant accounting policies. The idea: Note 1 tells readers how the numbers were prepared, so they can compare the company with others that may have chosen differently. The other notes tell them what the numbers are.\n\nThe rule, from ASC 235: the policies note, preferably the first note, discloses the methods chosen where GAAP permits alternatives, such as the inventory cost flow method and the depreciation method, along with unusual or industry-specific applications of GAAP. Entities often describe policies where GAAP allows no choice too. The note describes methods rather than amounts, and it should not repeat details presented elsewhere, such as the composition of inventories or of plant assets.\n\nApplied to Bear's draft:\n\n| Passage | Method or amount? | Where it belongs |\n|---|---|---|\n| Definition of cash equivalents | Method | Note 1 |\n| Cost and accumulated depreciation by class | Amounts | PP&E note |\n| Lower of cost and net realizable value | Method | Note 1 |\n| Straight-line method, range of useful lives | Method | Note 1 |\n\nSo Bear moves the table to its property, plant, and equipment note and keeps the rest. See [Note 1: Summary of Significant Accounting Policies](/far/financial-statement-presentation/notes-to-financial-statements#note-1-summary-of-significant-accounting-policies).",
+      "followups": [
+        "What lease policies does a lessee usually describe in Note 1?",
+        "Should Note 1 list inventory by raw materials and finished goods?",
+        "How does Note 1 describe revenue recognition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01072.mcq-explain-choices": 1,
+    "MCQ-FAR-01072.mcq-concept": 1,
+    "MCQ-FAR-01072.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00366",
+  "hash": "8207502e2ee5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00366.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. Only the part of Jamie's $50,000 minimum that his 25% share fails to cover is a guaranteed payment, and Grizzly's deduction for it falls entirely on Sarah.\n\n**$82,500.** This treats Jamie's whole $50,000 minimum as a guaranteed payment, leaving $160,000 - $50,000 = $110,000, and gives Sarah 75% of it: $82,500. Jamie's 25% share, $40,000, covers most of the minimum. Only the $10,000 shortfall is a guaranteed payment.\n\n**$110,000.** This is the answer. Jamie's 25% share of the $160,000 is $40,000, which falls $50,000 - $40,000 = $10,000 short of his minimum, so $10,000 is a guaranteed payment. Grizzly deducts it, leaving $150,000 of ordinary income. Jamie's distributive share is his $40,000, and Sarah's is the rest: $150,000 - $40,000 = $110,000.\n\n**$112,500.** This finds the $10,000 guaranteed payment but then splits the remaining $150,000 by 25% and 75%, giving Sarah $112,500. Jamie's 25% was already figured before the payment, as the agreement says, so his share stays $40,000 and Sarah bears the whole $10,000 deduction.\n\n**$120,000.** This ignores the guaranteed payment: 75% × $160,000 = $120,000. Jamie's share falls short of his minimum, and Grizzly deducts the shortfall, which reduces what is left for Sarah.\n\nThe $50,000 of cash Grizzly pays Jamie is there to distract. How much cash a partner draws does not decide the allocation; the agreement does.",
+      "followups": [
+        "What if Grizzly's income were $240,000?",
+        "How much does Jamie report in total for 2026?",
+        "Is Jamie's $10,000 subject to self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00366.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a minimum guaranteed amount: a promise of a share of income, but not less than a fixed amount.\n\nThe idea is that a partner is guaranteed only what his share does not cover. The rule:\n\n1. Figure the partner's share of income before any guaranteed payment.\n2. If the share meets the minimum, the whole amount is a distributive share, and there is no guaranteed payment.\n3. If it falls short, the shortfall is a guaranteed payment. The partnership deducts it, so the other partners bear it, and the partner still reports his share itself as a distributive share.\n\n| Grizzly's 2026 | Jamie | Sarah | Total |\n|---|---:|---:|---:|\n| Income before any payment | | | $160,000 |\n| Jamie's 25% share | $40,000 | | |\n| Guaranteed payment ($50,000 - $40,000) | 10,000 | | (10,000) |\n| Ordinary income after the payment | | | $150,000 |\n| Distributive shares | 40,000 | $110,000 | 150,000 |\n| Jamie's total | $50,000 | | |\n\nJamie gets his $50,000 minimum: $40,000 of distributive share plus a $10,000 guaranteed payment. Sarah's distributive share is $150,000 - $40,000 = $110,000, so she bears the whole cost of topping Jamie up. See [Minimum Guaranteed Amounts](/tcp/entity-tax-compliance/partnerships#minimum-guaranteed-amounts).",
+      "followups": [
+        "What if Jamie's minimum were $40,000?",
+        "How does Grizzly report the $10,000 guaranteed payment?",
+        "Why does Sarah bear the whole guaranteed payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00366.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Figure Jamie's share before any payment.** 25% × $160,000 = $40,000.\n2. **Compare it with the minimum.** $50,000 - $40,000 = $10,000 short, so $10,000 is a guaranteed payment.\n3. **Deduct the guaranteed payment.** $160,000 - $10,000 = $150,000 of ordinary income to allocate.\n4. **Give Jamie his share.** His distributive share stays at the $40,000 figured in step 1.\n5. **Give Sarah the rest.** $150,000 - $40,000 = $110,000.\n6. **Check Jamie's total.** $40,000 + $10,000 = $50,000, his minimum. The $50,000 of cash he drew does not change the allocation.\n\nAnswer: $110,000.\n\nIn a minimum-guarantee question, the guaranteed payment is the shortfall, never the whole minimum. Find the share first and subtract.",
+      "followups": [
+        "What if Grizzly's income were only $100,000?",
+        "Does Jamie's $50,000 of cash reduce his outside basis?",
+        "What if Jamie's share were 40% with the same minimum?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00366.mcq-explain-choices": 1,
+    "MCQ-TCP-00366.mcq-concept": 1,
+    "MCQ-TCP-00366.mcq-steps": 1
+  }
+}

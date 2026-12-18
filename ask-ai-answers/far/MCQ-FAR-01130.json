@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01130",
+  "hash": "d5c97e64c22f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01130.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,514. Under the effective interest method, each year's interest is the market rate times the note's carrying amount at the start of the year, so interest grows as the discount is amortized.\n\n**$15,150.** This is Year 1 interest: the note's $168,336 present value × 9%. By January 1, Year 2, that interest has been added to the note's carrying amount, so Year 2 interest is computed on a larger balance.\n\n**$15,832.** This divides the $31,664 discount evenly between the two years. That is straight-line amortization, which ignores the growing carrying amount. The effective interest method applies a constant rate to the carrying amount instead.\n\n**$16,514.** This is the answer. The carrying amount at January 1, Year 2, is $168,336 + $15,150 = $183,486, and $183,486 × 9% = $16,514 (rounded). That brings the note to exactly $200,000 when it is paid.\n\n**$18,000.** This applies 9% to the $200,000 face amount. The note carries no stated interest; its interest is the discount, which accrues on the present value Bear effectively borrowed, not on the amount due at maturity.\n\n| Year | Beginning carrying amount | Interest at 9% | Ending carrying amount |\n|---|---:|---:|---:|\n| 1 | $168,336 | $15,150 | $183,486 |\n| 2 | 183,486 | 16,514 | 200,000 |\n\nThe two years' interest totals $31,664, the full discount.",
+      "followups": [
+        "What if the equipment had a known cash price?",
+        "How is the discount shown on the balance sheet?",
+        "What cost does Bear depreciate for the equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01130.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a noninterest-bearing note is accounted for after the purchase. A seller who waits two years for payment is lending money, and the $200,000 includes interest. So the equipment and the note go on the books at the present value of the payment, and the difference is interest, recognized over the note's term.\n\nThe rule: when PP&E is bought with a note that bears no interest, or a rate well below market, the asset is recorded at the present value of the payments at the market rate for a similar loan, unless the cash price or the note's market value is more clearly determinable. The difference between the face amount and the present value is a discount on the note, recognized as interest expense by the **effective interest method**: each year, interest is the market rate times the note's carrying amount at the start of the year.\n\nFor Bear, the present value is $200,000 × 0.841680 = $168,336, and the discount is $31,664. Year 1 interest is $168,336 × 9% = $15,150, raising the carrying amount to $183,486. Year 2 interest is $183,486 × 9% = $16,514, which brings the note to its $200,000 face amount when it is due. Depreciation of the equipment is a separate matter, based on its $168,336 cost.\n\nSee [Assets Bought on Deferred Payment Terms](/far/assets/property-plant-and-equipment#assets-bought-on-deferred-payment-terms).",
+      "followups": [
+        "What entry records the purchase on January 1, Year 1?",
+        "What if Bear had also made a cash down payment?",
+        "How much depreciation does Bear record each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01130.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the present value of the note.** $200,000 × 0.841680 = $168,336. This is the equipment's cost and the note's starting carrying amount.\n2. **Compute Year 1 interest.** $168,336 × 9% = $15,150.\n3. **Roll the carrying amount forward.** $168,336 + $15,150 = $183,486 at January 1, Year 2.\n4. **Compute Year 2 interest.** $183,486 × 9% = $16,514 (rounded).\n5. **Check the result.** $183,486 + $16,514 = $200,000, the face amount due December 31, Year 2.\n\nYear 2 interest expense is $16,514. On the exam, check that the final year's interest brings the note exactly to its face amount.",
+      "followups": [
+        "How much of the discount remains at December 31, Year 1?",
+        "What if the note were due in three years?",
+        "Why isn't interest computed on the face amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01130.mcq-explain-choices": 1,
+    "MCQ-FAR-01130.mcq-concept": 1,
+    "MCQ-FAR-01130.mcq-steps": 1
+  }
+}

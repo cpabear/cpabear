@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01307",
+  "hash": "5802de5feba2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01307.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as Year 3 compensation expense, in the period of change. Retrospective application restates only the direct effects of a new principle; indirect effects, such as profit-sharing payments based on reported income, are recognized in the period of change.\n\n**As Year 2 compensation expense, in the restated statements.** This puts an indirect effect into the restatement. Restating Year 2 for FIFO changes inventory, cost of goods sold, and the related income taxes. It does not reach back to change amounts that were computed from reported income, such as profit sharing.\n\n**As a reduction of retained earnings at January 1, Year 2.** This treats the payment as part of the cumulative-effect adjustment. That adjustment covers the direct effects on years before the earliest period presented. Indirect effects stay out of it, and this payment relates to Year 2 in any case, not to earlier years.\n\n**As a reduction of retained earnings at January 1, Year 3.** This treats the payment as a prior period adjustment. Nothing in the earlier statements was wrong; Grizzly agreed in Year 3 to a new payment that the change prompted, so it is a Year 3 cost.\n\n**As Year 3 compensation expense, in the period of change.** Grizzly made the change and agreed to the payment in Year 3, so the $3,000 is Year 3 compensation expense. Year 2 profit sharing stays as reported, though Year 2 cost of goods sold is restated for FIFO.\n\nThe $60,000 increase in Year 2 pretax income and the 25% tax rate explain where the $3,000 came from (5% × $60,000), but they do not change where it is reported.",
+      "followups": [
+        "What are other examples of indirect effects?",
+        "By how much does restated Year 2 net income rise?",
+        "Would a royalty based on reported income be treated alike?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01307.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between the direct and indirect effects of a change in accounting principle.\n\nThe idea: when a company changes principle, it restates earlier periods as if the new principle had always been used. But some amounts were not accounting choices at all. They were real payments computed from the income the company reported at the time, such as profit sharing or royalties. Restating them would pretend the company paid amounts it never paid.\n\nThe rule: retrospective application includes the direct effects of the change, such as inventory, cost of goods sold, and the related income taxes. Indirect effects, changes in amounts like profit-sharing or royalty payments that are based on reported income, are not included in the restatement. If they are incurred, they are recognized in the period in which the change is made.\n\nApplied to Grizzly:\n\n- Year 2 is restated for FIFO: cost of goods sold falls, raising pretax income by $60,000, with the related tax effect.\n- Year 2 profit-sharing expense stays as originally reported.\n- The extra $3,000 Grizzly agreed in Year 3 to pay (5% × $60,000) is an indirect effect, so it is Year 3 compensation expense.\n\nSee [Changes in Accounting Principle](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-principle).",
+      "followups": [
+        "By how much does restated Year 2 net income rise?",
+        "Are indirect effects ever part of the cumulative effect?",
+        "Does the change to FIFO need a preferability disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01307.mcq-explain-choices": 1,
+    "MCQ-FAR-01307.mcq-concept": 1,
+    "MCQ-FAR-01307.mcq-remember": 1
+  }
+}

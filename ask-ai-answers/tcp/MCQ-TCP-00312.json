@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00312",
+  "hash": "f5f19f7d1bcf",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00312.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $65,100. A consolidated return does two things here: it defers Bear Co.'s $60,000 gain on the land sold to Cub Supply, and it lets Cub Supply's $250,000 loss offset Bear Co.'s income in 2026. Together they lower taxable income by $310,000, and 21% × $310,000 = $65,100.\n\n**$12,600.** This counts only the deferral of the land gain: 21% × $60,000. Consolidation also lets Cub Supply's current-year loss offset Bear Co.'s income on the same return.\n\n**$52,500.** This counts only Cub Supply's loss: 21% × $250,000. It leaves Bear Co.'s $60,000 gain in income, but on a consolidated return that gain is an intercompany item, deferred while the land stays in the group.\n\n**$54,600.** This limits the offset to 80% of Cub Supply's loss: 21% × ($60,000 + 80% × $250,000) = 21% × $260,000. The 80% limit applies to NOL carryforwards. A member's current-year loss offsets the other members' income in full on the consolidated return.\n\n**$65,100.** This is the answer. Separately, Bear Co. pays 21% × $700,000 = $147,000, and Cub Supply pays nothing. Consolidated, CTI is $700,000 - $60,000 - $250,000 = $390,000, and the tax is 21% × $390,000 = $81,900. The saving is $147,000 - $81,900 = $65,100.\n\nMost of the saving is timing. The $60,000 gain comes back when the land leaves the group, and on separate returns Cub Supply's NOL, which cannot be carried back, would have reduced its own future income.",
+      "followups": [
+        "When does the $60,000 land gain come back?",
+        "Why can't Cub Supply carry its loss back?",
+        "What if Cub Supply's loss were $800,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00312.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a consolidated return changes compared with separate returns.\n\nIn plain English, separate returns treat each corporation as a stranger to the other. A gain on a sale between them is taxed at once, and one corporation's loss cannot touch the other's income. A consolidated return treats the members as divisions of one corporation, so a sale between them waits until the group deals with an outsider, and one member's loss offsets another's income in the same year.\n\n| | Separate returns | Consolidated return |\n|---|---:|---:|\n| Bear Co.'s income, including the land gain | $700,000 | $700,000 |\n| Deferred intercompany gain on the land | | (60,000) |\n| Cub Supply's operating loss | NOL, carried forward | (250,000) |\n| Taxable income | $700,000 | $390,000 |\n| Tax at 21% | $147,000 | $81,900 |\n\nThe difference in tax is $65,100, or 21% × ($60,000 + $250,000). The full current-year loss is used: the 80% limit applies to NOL carryforwards, not to a member's loss in the year the group files.\n\nThe chapter stresses that most of this is timing, not a permanent saving. The deferred $60,000 is taxed when Cub Supply sells the land outside the group, and the NOL would have reduced Cub Supply's own taxable income in later years had it filed separately. See [What Consolidation Changed](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#what-consolidation-changed).",
+      "followups": [
+        "Which consolidation benefits are permanent rather than timing?",
+        "How does an intercompany dividend compare on separate returns?",
+        "What if Cub Supply had income instead of a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00312.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the separate-return tax.** Bear Co.: 21% × $700,000 = $147,000. Cub Supply: a $250,000 NOL and no tax.\n2. **Defer the intercompany gain.** Cub Supply still holds the land, so on a consolidated return Bear Co.'s $60,000 gain is deferred: $700,000 - $60,000 = $640,000.\n3. **Offset Cub Supply's loss.** The full current-year loss: $640,000 - $250,000 = $390,000.\n4. **Compute the consolidated tax.** 21% × $390,000 = $81,900.\n5. **Find the saving.** $147,000 - $81,900 = $65,100.\n6. **Check with a shortcut.** Taxable income falls by $60,000 + $250,000 = $310,000, and 21% × $310,000 = $65,100.\n\nAnswer: $65,100.\n\nWhen a question asks how much tax falls, step 6 is faster: list each item consolidation removes from taxable income, add them, and multiply by 21%.",
+      "followups": [
+        "What if Cub Supply had sold the land to an outsider?",
+        "Would the 80% limit apply to a CNOL carryforward?",
+        "How does consolidation change Bear Co.'s basis in Cub Supply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00312.mcq-explain-choices": 1,
+    "MCQ-TCP-00312.mcq-concept": 1,
+    "MCQ-TCP-00312.mcq-steps": 1
+  }
+}

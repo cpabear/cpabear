@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01278",
+  "hash": "7806d4fa4434",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01278.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 13,000 chairs. When fixed costs step up above some volume, compute breakeven at each level of fixed costs and keep only a result that falls inside the range where that level applies.\n\n**11,000.** This is $132,000 ÷ $12, breakeven with one shift's fixed costs. But one shift can make at most 10,000 chairs, so 11,000 falls outside the range where $132,000 applies. It is not a breakeven point: at 10,000 chairs, one shift earns 10,000 × $12 = $120,000 of contribution margin, $12,000 short of its fixed costs.\n\n**12,000.** This reasons that one shift gets to 10,000 chairs and 2,000 more chairs cover the second shift's added $24,000 ($24,000 ÷ $12). The flaw is assuming one shift breaks even at 10,000. It is still $12,000 short there, so it takes another 1,000 chairs to cover that as well.\n\n**13,000.** This is the answer. With two shifts, breakeven is $156,000 ÷ $12 = 13,000 chairs. That is above 10,000, inside the range where fixed costs are $156,000, so it is a real breakeven point.\n\n**24,000.** This adds the two levels of fixed costs, ($132,000 + $156,000) ÷ $12. The $156,000 is Sun Bear's total fixed cost with two shifts. It replaces the $132,000 rather than adding to it.\n\n| Range | Fixed costs | Formula result | Inside its range? |\n|---|---:|---:|---|\n| Up to 10,000 chairs | $132,000 | 11,000 | No |\n| Above 10,000 chairs | $156,000 | 13,000 | Yes |\n\nThe expected sales of 14,000 chairs are not needed to find breakeven. At that volume Sun Bear would earn $168,000 - $156,000 = $12,000.",
+      "followups": [
+        "How many chairs must Sun Bear sell to earn $36,000?",
+        "Can a company have two breakeven points?",
+        "Should Sun Bear add the second shift for 11,000 chairs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01278.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests breakeven when a step-fixed cost raises fixed costs above some volume.\n\nThe idea: the breakeven formula assumes one level of fixed costs at every volume. A capacity limit breaks that. Once Sun Bear wants to make more than one shift can produce, it pays a new, higher level of fixed costs. So a breakeven result is valid only if it lands in the range where the fixed costs you used actually apply.\n\nThe rule: compute the answer at each level of fixed costs, and keep only a result that falls inside its own range. A result outside its range is not a solution. A range may have no breakeven point at all, and a company can have more than one breakeven point in total.\n\nApplied to Sun Bear: the contribution margin is $30 - $18 = $12 a chair.\n\n- One shift: $132,000 ÷ $12 = 11,000 chairs. One shift stops at 10,000, so this result is outside its range. At full capacity one shift still loses $12,000.\n- Two shifts: $156,000 ÷ $12 = 13,000 chairs. That is above 10,000, inside the two-shift range, so Sun Bear breaks even at 13,000 chairs.\n\nThe same check applies to target profit questions: the volume needed for a target must also fall inside the range whose fixed costs you used.\n\nSee [Breakeven When Fixed Costs Step Up](/bar/business-analysis-historical/managerial-and-cost-accounting#breakeven-when-fixed-costs-step-up).",
+      "followups": [
+        "What is a step-fixed cost?",
+        "How do I find target-profit units with two shifts?",
+        "When would a company have two breakeven points?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01278.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the contribution margin.** $30 - $18 = $12 a chair.\n2. **Try the first level of fixed costs.** $132,000 ÷ $12 = 11,000 chairs.\n3. **Check its range.** One shift makes at most 10,000 chairs, so 11,000 is outside the range. Reject it. At 10,000 chairs, $120,000 - $132,000 = a $12,000 loss.\n4. **Try the second level.** $156,000 ÷ $12 = 13,000 chairs.\n5. **Check its range.** Two shifts apply above 10,000 chairs, and 13,000 is above 10,000. Keep it.\n6. **Confirm.** 13,000 × $12 = $156,000 of contribution margin, equal to fixed costs.\n\nBreakeven is 13,000 chairs. On the exam, after every breakeven or target profit result, ask whether the volume fits the capacity behind the fixed costs you used.",
+      "followups": [
+        "What if one shift could make 12,000 chairs?",
+        "How much would Sun Bear earn at 14,000 chairs?",
+        "What profit can one shift reach at full capacity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01278.mcq-explain-choices": 1,
+    "MCQ-BAR-01278.mcq-concept": 1,
+    "MCQ-BAR-01278.mcq-steps": 1
+  }
+}

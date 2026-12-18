@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00070",
+  "hash": "9f50e9ec6569",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00070.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. The floor is 7.5% × $80,000 = $6,000, and Emerson paid $9,000 in 2026 for care received in 2026.\n\n**$0.** This treats the hearing aids as paid in January, when the card bill is paid, which leaves only $4,000, below the floor. But a charge to a credit card is a payment when the charge is made, so the $5,000 counts in 2026.\n\n**$3,000.** This is the answer. The $4,000 paid through November and the $5,000 charged on December 12 total $9,000, and $9,000 - $6,000 = $3,000.\n\n**$5,000.** This adds the $2,000 paid to the surgeon for the February 2027 procedure: $11,000 - $6,000 = $5,000. A payment in advance for care to be received in a later year generally does not count when paid.\n\n**$9,000.** This deducts every qualifying dollar and forgets the floor. Medical expenses are deductible only to the extent they exceed 7.5% of AGI.\n\nBecause Emerson is already past the floor, every further dollar of 2026 care is deductible. That makes December a good time for elective care Emerson actually receives, but paying ahead for next year's surgery does not move its deduction into 2026.",
+      "followups": [
+        "Would the surgeon's $2,000 count in 2027?",
+        "What if Emerson paid for the hearing aids from an HSA?",
+        "When should a client push medical costs into January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00070.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the medical expense floor shapes year-end timing. Medical expenses are deductible only by an itemizer and only above **7.5% of AGI**. The floor works like a hurdle each year: costs below it give nothing, and every dollar above it is deductible. So a client already past the floor should pay for care before December 31, while a client far below it may do better to push costs into a bigger year.\n\nTiming follows the cash method:\n\n| Payment | Counts this year? |\n|---|---|\n| Paid by check or cash this year | Yes |\n| Charged to a credit card this year, bill paid in January | Yes, paid when charged |\n| Paid in advance for care received next year | Generally no |\n| Reimbursed by insurance, or paid from an HSA or FSA | Never deductible |\n\nFor Emerson, the floor is 7.5% × $80,000 = $6,000. The $4,000 paid through November and the $5,000 of hearing aids charged in December count, for $9,000. The $2,000 paid for a February 2027 procedure is for future care and does not count for 2026. The deduction is $9,000 - $6,000 = $3,000. See [Bunching Medical Expenses](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#bunching-medical-expenses).",
+      "followups": [
+        "How is bunching medical costs like bunching gifts?",
+        "What if Emerson's AGI were $120,000?",
+        "Does a check mailed December 31 count this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00070.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the floor.** 7.5% × $80,000 = $6,000.\n2. **Count the expenses paid through November.** $4,000.\n3. **Add the hearing aids.** Charged to a credit card on December 12, so paid in 2026: $5,000.\n4. **Leave out the surgeon's advance.** The $2,000 is for a February 2027 procedure, care not yet received, so it does not count for 2026.\n5. **Total qualifying expenses.** $4,000 + $5,000 = $9,000.\n6. **Subtract the floor.** $9,000 - $6,000 = $3,000.\n\nAnswer: $3,000.\n\nOn the exam, test each payment twice: was it paid this year (a card charge counts when made), and was it for care already received?",
+      "followups": [
+        "What if the hearing aids were bought in January?",
+        "What if insurance reimbursed $1,000 of the costs?",
+        "Is any of the surgeon's payment deductible later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00070.mcq-explain-choices": 1,
+    "MCQ-TCP-00070.mcq-concept": 1,
+    "MCQ-TCP-00070.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01726",
+  "hash": "96081144e27e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01726.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a statement that the auditor's duty is to audit under GAAS and report. A nonissuer disclaimer cuts the auditor's responsibilities section down to what the auditor's responsibility is, why it could not meet it, and the independence statement.\n\n**Reasonable assurance is high but not absolute.** This sentence is part of the usual description of reasonable assurance, which the disclaimer omits. The auditor could not obtain reasonable assurance, so describing it would mislead.\n\n**Communicating with those charged with governance.** The paragraph about communicating the planned scope and timing, significant audit findings, and internal control matters is omitted too. The mistake is assuming the responsibilities section is unchanged, as it is in a qualified or adverse report.\n\n**Evidence that supports the disclaimer.** No disclaimer says the evidence obtained is sufficient and appropriate. A qualified or adverse report ends its GAAS paragraph with that statement, but a disclaimer exists precisely because the auditor lacks that evidence, and the GAAS paragraph is gone.\n\n**The auditor's duty to audit under GAAS and report.** This is the answer. The section begins: \"Our responsibility is to conduct an audit of Bear Co.'s financial statements in accordance with auditing standards generally accepted in the United States of America and to issue an auditor's report.\" It continues that, because of the matters described in the Basis for Disclaimer of Opinion section, the firm could not obtain sufficient appropriate evidence for an opinion.\n\nThe independence statement follows in the same section, moved there because the usual GAAS paragraph is gone. The management section stays as it was.",
+      "followups": [
+        "What does the issuer disclaimer keep in its basis section?",
+        "Why does the independence statement move in a disclaimer?",
+        "Can a disclaimer include key audit matters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01726.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a nonissuer disclaimer reshapes the section on the auditor's responsibilities. The idea is that a disclaimer should say nothing that suggests an audit was completed. Every description of work done or assurance obtained comes out; what remains is what the auditor was supposed to do and why it could not.\n\nThe rule, shown in Bear's sample adapted from AU-C 705:\n\n- The first sentence becomes \"We were engaged to audit,\" and the opinion section says the auditor does not express an opinion.\n- The Basis for Disclaimer of Opinion section explains the reasons.\n- The management section is unchanged.\n- The auditor's responsibilities section shrinks to two paragraphs: the auditor's responsibility to conduct a GAAS audit and issue a report, with the reason it could not obtain sufficient appropriate evidence, and then the independence statement.\n- The description of reasonable assurance, the bulleted procedures, and the paragraph on communicating with those charged with governance are omitted, and so are key audit matters and any Other Information section.\n\nApplied to Bear: with no inventory counts and unverifiable receivables, the firm has no basis for an opinion, so its report keeps only the statement of its responsibility and its inability to meet it, followed by independence.\n\nSee [Disclaimer of Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#disclaimer-of-opinion).",
+      "followups": [
+        "Where does the issuer disclaimer put its reasons?",
+        "Why does the issuer disclaimer leave out audit procedures?",
+        "Could the auditor issue an adverse opinion instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01726.mcq-explain-choices": 1,
+    "MCQ-AUD-01726.mcq-concept": 1
+  }
+}

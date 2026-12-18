@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00783",
+  "hash": "713d5e6d9813",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00783.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Northern sells to grocery chains, and Southern to school districts.\" Aggregation requires similar economic characteristics and similarity in each of five qualitative areas, and the type or class of customer is one of them.\n\n**Northern sells to grocery chains, and Southern to school districts.** This is the answer. The stem already gives a match on products (the same frozen foods), production processes (similar plants), distribution (the same independent distributors), regulation (the same food safety rules), and economics (similar long-term gross margins). Grocery chains and school districts are different classes of customer, and a difference in any one of the five areas prevents aggregation.\n\n**Southern's revenue is about three times Northern's revenue.** Size is not one of the aggregation criteria. Segments with similar economic and qualitative characteristics may be aggregated whatever their relative size.\n\n**Each of the two segments has its own segment manager.** Separate operating segments commonly have separate managers, and management structure is not one of the criteria.\n\n**Southern meets one of the 10% tests on its own, but Northern does not.** Aggregation is considered before the quantitative tests. Segments that meet the criteria may be combined even if one of them would be reportable on its own.",
+      "followups": [
+        "Is aggregation ever required, or always optional?",
+        "What counts as similar economic characteristics?",
+        "How is the majority rule for small segments different?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00783.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the criteria for aggregating operating segments under ASC 280.\n\nThe idea: the management approach can produce many operating segments, and some of them are really the same business run in two places. Aggregation lets a company report such segments as one, so readers get a clearer picture without losing anything meaningful. Because combining can also hide real differences, the bar is high.\n\nThe rule: two or more operating segments may be aggregated if aggregation is consistent with the objective of ASC 280, the segments have similar economic characteristics (such as similar long-term gross margins), and they are similar in **each** of five areas:\n\n| Area | Northern and Southern |\n|---|---|\n| Nature of products and services | Same frozen foods |\n| Nature of production processes | Similar plants |\n| Type or class of customer | Grocery chains versus school districts |\n| Distribution methods | Same independent distributors |\n| Regulatory environment | Same food safety regulations |\n\nAggregation is decided before the 10% tests, and size, separate managers, and the results of those tests play no part in it.\n\nNorthern and Southern match on economics and four of the five areas, but \"each\" means all five. Different classes of customer break the match, which is why that fact prevents aggregation. See [Aggregation](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#aggregation).",
+      "followups": [
+        "What would Panda report if it cannot aggregate the two?",
+        "Could Northern and Southern fall into all other instead?",
+        "Do the 10% tests apply to the aggregated segment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00783.mcq-explain-choices": 1,
+    "MCQ-BAR-00783.mcq-concept": 1,
+    "MCQ-BAR-00783.mcq-remember": 1
+  }
+}

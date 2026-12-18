@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00576",
+  "hash": "cb9ef27b293d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00576.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. A nonrefundable advance for future R&D services is capitalized when paid and expensed as the services are performed, so the part not yet performed is prepaid research and development.\n\n**$0.** This expenses the advance when it is paid, because it cannot be refunded. ASC 730-20 does not allow that: an advance for goods or services to be used or rendered in future R&D activities is deferred and capitalized, then expensed as the work is done.\n\n**$300,000.** This is the answer. The organization performed $150,000 of tests by December 31, which is Year 1 R&D expense, and the rest of the advance is still an asset: $450,000 - $150,000 = $300,000.\n\n**$350,000.** This expenses the advance evenly over the 18 months. September through December is 4 months, so $450,000 × 4/18 = $100,000 is expensed and $350,000 remains. The advance is expensed as the services are actually performed, and the organization performed $150,000 of them in Year 1, not $100,000.\n\n**$450,000.** This keeps the whole advance as an asset until the tests are finished. The $150,000 of tests already performed is R&D expense now; only the services still to come are prepaid.\n\nThe $500,000 of staff salaries is there to distract. It is R&D expense for Year 1 and has nothing to do with the prepaid amount.",
+      "followups": [
+        "What if Kodiak canceled the project in Year 2?",
+        "Does this rule apply to advances for research materials too?",
+        "Why doesn't a nonrefundable payment count as expense immediately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00576.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests nonrefundable advance payments for R&D under ASC 730-20.\n\nThe idea: paying a laboratory in advance is buying research that has not happened yet. Until the work is performed, Kodiak holds a right to receive services, which is an asset, even though it cannot get the cash back. The rule changes only the timing: the whole advance becomes R&D expense eventually, as the work is done.\n\nThe rule: a nonrefundable advance payment for goods or services to be used or rendered in future R&D activities is deferred and capitalized, then recognized as R&D expense as the goods are delivered or the services are performed. If the company stops expecting the goods or services, it charges whatever is left to expense at once.\n\nKodiak's entries:\n\n```journal\nSep 1, Year 1\nDr. Prepaid Research and Development[a] 450,000\nCr. Cash[a] 450,000\n```\n\n```journal\nDec 31, Year 1\nDr. Research and Development Expense[x] 150,000\nCr. Prepaid Research and Development[a] 150,000\n```\n\nThat leaves $450,000 - $150,000 = $300,000 of prepaid research and development at December 31, Year 1, to be expensed as the remaining tests are performed through February, Year 3. The measure is the work performed, not the time elapsed. See [Nonrefundable Advance Payments](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#nonrefundable-advance-payments).",
+      "followups": [
+        "How much R&D expense does Kodiak report for Year 1 in total?",
+        "What if the lab finished all the tests in Year 1?",
+        "How does Year 1 R&D expense compare with the cash paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00576.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Capitalize the advance.** The $450,000 is nonrefundable but pays for services in future R&D activities, so it is recorded as prepaid research and development on September 1.\n2. **Expense the work performed.** The organization performed $150,000 of tests by December 31, so $150,000 moves from the asset to R&D expense.\n3. **Compute the remaining asset.** $450,000 - $150,000 = $300,000.\n4. **Set aside the rest.** The $500,000 of staff salaries is R&D expense and does not touch the prepaid account. The 18-month term and the February 28, Year 3, finish date do not set the expense; the work performed does.\n\nThe answer is $300,000.\n\nOn the exam, when a stem gives both a contract period and the amount of work done, use the work done. Spreading the advance over the months is the trap.",
+      "followups": [
+        "How would Kodiak record the Year 2 tests?",
+        "What if only $90,000 of tests were done by year-end?",
+        "Would the answer change if Kodiak paid on December 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00576.mcq-explain-choices": 1,
+    "MCQ-BAR-00576.mcq-concept": 1,
+    "MCQ-BAR-00576.mcq-steps": 1
+  }
+}

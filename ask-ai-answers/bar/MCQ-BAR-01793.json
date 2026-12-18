@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01793",
+  "hash": "53a8d2651b3d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01793.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. When a government capitalizes its collection, additions are recorded as capital assets, and inexhaustible items are never depreciated, so neither addition produces an expense.\n\n**$0.** The painting is recorded as a capital asset at its $120,000 acquisition value, with $120,000 of contribution revenue. The sculpture is recorded as a capital asset at its $30,000 cost. Both are inexhaustible, so there is no depreciation, and Year 2 shows no expense for either item.\n\n**$30,000.** This expenses the purchased sculpture. That is the treatment for an item bought for a noncapitalized collection, where the cost is charged to the function that holds the collection. Kodiak chose to capitalize its collection, so the sculpture is an asset instead.\n\n**$120,000.** This records a program expense equal to the painting's contribution revenue. The offsetting expense exists only when a donated item joins a noncapitalized collection, because the item never reaches the statement of net position. Here it does, so there is revenue but no expense.\n\n**$150,000.** This applies the noncapitalized treatment to both items: a $120,000 program expense for the gift and a $30,000 expense for the purchase. It overlooks that the county chose to capitalize the collection.\n\nThe donor's $45,000 cost plays no part. A donated item is measured at its acquisition value on the date of the gift, and that measure only affects the revenue and the asset, not any expense here.",
+      "followups": [
+        "How is the gift reported for a noncapitalized collection?",
+        "Why is the donor's original cost ignored?",
+        "Would a capitalized exhaustible item be depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01793.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how additions to a collection are reported, and how that depends on whether the government capitalizes the collection.\n\nThe idea: a government that meets the three conditions for a collection (held for public exhibition or research, protected and preserved, and sale proceeds used to buy other collection items) may choose not to capitalize it. That choice decides where additions go. If the collection is off the statement of net position, its additions can only show up in the statement of activities. If it is capitalized, additions are simply new capital assets.\n\nThe rules:\n\n- **Noncapitalized collection:** a purchased item is an expense; a donated item is contribution revenue at acquisition value with an equal program expense.\n- **Capitalized collection:** a purchased item is a capital asset at cost; a donated item is a capital asset at acquisition value with contribution revenue and no expense.\n- **Inexhaustible items** are not depreciated even when capitalized.\n\nKodiak capitalizes its collection, so the painting is a $120,000 capital asset with $120,000 of contribution revenue, and the sculpture is a $30,000 capital asset. Both are inexhaustible, so expense is $0.\n\nThe contrast is spelled out in [Donated Items for Noncapitalized Collections](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#donated-items-for-noncapitalized-collections).",
+      "followups": [
+        "What three conditions let a collection go uncapitalized?",
+        "Which function is charged for a noncapitalized collection purchase?",
+        "How does the museum purchase appear in the governmental fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01793.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether the collection is capitalized.** It is. Kodiak could have left it off the books, but it chose to capitalize it, so additions are capital assets.\n2. **Record the donated painting.** Capital asset at acquisition value, $120,000, with $120,000 of contribution revenue. No offsetting program expense, because that applies only to noncapitalized collections. The donor's $45,000 cost is ignored.\n3. **Record the purchased sculpture.** Capital asset at its $30,000 cost, not an expense.\n4. **Consider depreciation.** Both items are inexhaustible, so depreciation is $0.\n5. **Add up the expense.** $0 + $0 + $0 = $0.\n\nExpense is $0. On the exam, settle first whether the collection is capitalized; every other step follows from that one fact.",
+      "followups": [
+        "What would expense be if the collection were noncapitalized?",
+        "What amount of contribution revenue does Kodiak report?",
+        "How would a donated exhaustible item be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01793.mcq-explain-choices": 1,
+    "MCQ-BAR-01793.mcq-concept": 1,
+    "MCQ-BAR-01793.mcq-steps": 1
+  }
+}

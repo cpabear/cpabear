@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00949",
+  "hash": "a65a0b9f6e2b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00949.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000. Installation and testing are costs of getting the machine ready for use, so they belong in its cost. Capitalizing the $12,000 raises income, and depreciating it from March lowers income a little.\n\n**$11,000.** This is the answer. Moving $12,000 from expense to the machine raises income by $12,000. Depreciation on it from March through December is $12,000 ÷ 10 × 10/12 = $1,000. Net increase: $12,000 - $1,000 = $11,000.\n\n**$11,900.** This depreciates the installation cost only for December, when the error was found: $12,000 ÷ 10 × 1/12 = $100. A capitalized cost is depreciated from the month the machine was placed in service, March, not from the month the error is found.\n\n**$12,000.** This capitalizes the installation but takes no depreciation on it. The added cost is part of the machine and is depreciated from March with the rest.\n\n**$12,375.** This also capitalizes the $1,500 of routine servicing on the other machines: $13,500 less depreciation of $13,500 ÷ 10 × 10/12 = $1,125. Servicing keeps machines in working order, so it stays in repairs and maintenance expense.\n\nThe correction:\n\n```journal\nDec 31, Year 2\nDr. Machinery[a] 12,000\nDr. Depreciation expense[x] 1,000\nCr. Repairs and maintenance expense[x] 12,000\nCr. Accumulated depreciation[ca] 1,000\n```\n\nThe machine's cost becomes $120,000, and its Year 2 depreciation $120,000 ÷ 10 × 10/12 = $10,000.",
+      "followups": [
+        "What other costs of a new machine are capitalized?",
+        "How does scanning repairs expense find this error?",
+        "What if the machine had been placed in service July 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00949.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which costs belong in an asset's cost, and how depreciation is handled when a capital cost was expensed by mistake.\n\n**The rule.** An asset's cost includes everything needed to get it ready for its intended use: the price, plus freight, installation, and testing. Costs that only keep assets in working order, such as routine servicing, are expensed as incurred. So the $12,000 to install and test the new mixing machine is part of the machine, $120,000 in all, while the $1,500 of servicing on other machines stays in expense.\n\n**Depreciation on the corrected cost.** A capitalizable cost that was expensed is added to the asset and depreciated from the month the asset was placed in service, not from the month the error is found. The machine went into service in March, so the $12,000 gets ten months of depreciation in Year 2.\n\n| Effect of the correction | Income before taxes |\n|---|---:|\n| Remove the $12,000 from repairs expense | 12,000 |\n| Depreciate it for March to December ($12,000 ÷ 10 × 10/12) | (1,000) |\n| **Net increase** | **11,000** |\n\nReviewers find this kind of error by scanning repairs and maintenance expense for large items, the reverse of vouching additions. See [Testing Additions](/far/accounting-basics/reconciling-inventory-ppe-and-payables#testing-additions).\n\nSo the correction increases income before taxes by $11,000.",
+      "followups": [
+        "Why is installation part of the machine's cost?",
+        "How would an overhaul that extends life be treated?",
+        "What is the machine's book value at December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00949.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the error.** The $12,000 of installation and testing is a cost of the machine. The $1,500 of routine servicing on other machines is correctly expensed.\n2. **Capitalize the installation.** Moving $12,000 out of repairs expense raises income by $12,000.\n3. **Count the months of depreciation.** The machine was placed in service March 1, and depreciation runs from that month: March through December, 10 months.\n4. **Compute the depreciation on the $12,000.** $12,000 ÷ 10 × 10/12 = $1,000, which lowers income.\n5. **Net the two.** $12,000 - $1,000 = $11,000 increase.\n\nOn the exam, a correction found late in the year is still depreciated from the in-service date. The date the error is found never sets the start of depreciation.",
+      "followups": [
+        "What is the machine's total Year 2 depreciation?",
+        "What if Panda had found the error in March?",
+        "Would freight to deliver the machine be capitalized too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00949.mcq-explain-choices": 1,
+    "MCQ-FAR-00949.mcq-concept": 1,
+    "MCQ-FAR-00949.mcq-steps": 1
+  }
+}

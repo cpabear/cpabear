@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00939",
+  "hash": "b84987d0cd1a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00939.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is No; yes. Ultramares lets a third party sue for negligence only if the CPA knew that party would rely on the work for a particular purpose, while the Restatement covers a limited group the CPA knew would rely, even if their identities were unknown.\n\n**No; no.** This gets Ultramares right but reads the Restatement too narrowly. The Restatement does not require the CPA to know who the users are. Bear told the CPA the return would go to a small group of prospective investors, and Grizzly was one of them, so it is a foreseen user.\n\n**No; yes.** This is the answer. Under Ultramares, the CPA never knew that Grizzly was relying, so Grizzly is not in privity or near privity with the CPA. Under the Restatement, the majority approach, Grizzly belongs to the limited group the CPA knew would receive and rely on the return.\n\n**Yes; no.** This reverses the approaches. Ultramares is the narrowest, so any third party who can sue under it can also sue under the Restatement. Yes under Ultramares and no under the Restatement cannot happen.\n\n**Yes; yes.** This reads Ultramares as broadly as the Restatement. Knowing that some unnamed investors would see the return is not enough under Ultramares, which requires knowing the particular party relying.\n\n| Approach | Who can sue for negligence | Grizzly? |\n|---|---|---|\n| Ultramares | A third party the CPA knew would rely, for a particular purpose | No |\n| Restatement | A person or limited group the CPA knew would rely | Yes |\n| Foreseeable users | Anyone the CPA could reasonably foresee would rely | Yes |\n\nHad the CPA committed fraud or constructive fraud, these limits would fall away under every approach.",
+      "followups": [
+        "What if Bear had named Grizzly to the CPA?",
+        "How does constructive fraud change the third-party analysis?",
+        "Which approach do most states follow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00939.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who, besides the client, can sue a CPA for negligence. A third party has no contract with the CPA, so courts limit the claim to keep the CPA's exposure from being unlimited. The limit depends on the state:\n\n- **Ultramares (privity or near privity):** only a third party the CPA knew would rely on the work, for a particular purpose. The narrowest approach.\n- **Restatement (Second) of Torts (foreseen users):** a person or limited group the CPA knew would receive and rely on the work, even if the CPA did not know their identity. The majority approach.\n- **Foreseeable users:** anyone the CPA could reasonably foresee would rely. The broadest, followed by few states.\n\nFor fraud or constructive fraud, these limits fall away.\n\nThe key fact is what the CPA knew when the work was done. Bear told the CPA the return would be shown to a small group of prospective investors, without naming them. That is a known, limited group, which the Restatement covers, so Grizzly can sue in a Restatement state. Under Ultramares, the CPA must know the particular party relying, and the CPA never knew Grizzly was one of them, so Grizzly cannot sue for negligence there.\n\nSee [Liability to Third Parties](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#liability-to-third-parties) in the chapter.",
+      "followups": [
+        "What if Bear had posted the return for the public?",
+        "Could Grizzly sue for fraud in an Ultramares state?",
+        "Why is the Restatement approach tested most often?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00939.mcq-explain-choices": 1,
+    "MCQ-REG-00939.mcq-concept": 1
+  }
+}

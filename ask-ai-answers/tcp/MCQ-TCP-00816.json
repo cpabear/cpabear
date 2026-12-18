@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00816",
+  "hash": "c13a0bbff629",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00816.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $480. The $10,000 de minimis limit for compensation-related and corporation-shareholder loans applies to the loans between Bear and each borrower separately, and only Quinn's $12,000 loan is over it: $12,000 × 4% = $480.\n\n**$480.** This is the answer. Logan's $8,000 and Jordan's $9,000 are each $10,000 or less, with no other loans from Bear and no tax avoidance purpose, so no interest is imputed on them. Quinn's $12,000 exceeds the limit, so Bear has $12,000 × 4% = $480 of imputed interest income, offset by a $480 compensation deduction.\n\n**$600.** This uses the 5% mid-term rate: $12,000 × 5%. A demand loan uses the short-term AFR.\n\n**$840.** This imputes interest on Jordan's loan too: ($12,000 + $9,000) × 4%. The $10,000 exception covers corporation-shareholder loans as well as employee loans.\n\n**$1,160.** This adds the three loans together, $29,000, and imputes interest on all of it: $29,000 × 4%. The limit applies to the loans outstanding between Bear and each borrower, not to Bear's total lending.",
+      "followups": [
+        "What if Logan borrowed another $3,000 from Bear?",
+        "Does Bear's taxable income rise by the $480?",
+        "What if Jordan's loan had a tax avoidance purpose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00816.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the de minimis exception for compensation-related and corporation-shareholder loans, and how it is measured.\n\nIn plain English, small loans from a business to its employees or owners are left alone. The test is borrower by borrower: if the loans outstanding between the lender and a particular borrower total $10,000 or less, no interest is imputed on them, unless tax avoidance is a principal purpose.\n\n| Borrower | Relationship | Loan | Over $10,000? | Imputed at 4% |\n|---|---|---:|---|---:|\n| Logan | Employee | $8,000 | No | $0 |\n| Quinn | Employee | 12,000 | Yes | 480 |\n| Jordan | 70% shareholder | 9,000 | No | 0 |\n| Total | | | | $480 |\n\nTwo details decide the question. First, the exception covers corporation-shareholder loans as well as employee loans, so Jordan's $9,000 is exempt. Second, the limit is measured borrower by borrower, so Bear's $29,000 of total lending does not matter.\n\nFor Quinn, the recast is compensation: Bear reports $480 of interest income and deducts $480 of compensation. So Bear's imputed interest income is $480. See [De Minimis Exceptions](/tcp/property-transactions/related-party-transactions#de-minimis-exceptions).",
+      "followups": [
+        "How does the gift loan de minimis rule differ?",
+        "What if Jordan had borrowed $12,000 instead?",
+        "How does Quinn report the $480?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00816.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each borrower's total loans from Bear.** Logan $8,000, Quinn $12,000, Jordan $9,000. None owes Bear anything else.\n2. **Apply the $10,000 limit to each.** Logan: $10,000 or less, exempt. Jordan: $10,000 or less, exempt, because the exception covers corporation-shareholder loans too. Quinn: over $10,000, recast.\n3. **Pick the rate.** Demand loans: short-term AFR, 4%.\n4. **Compute Quinn's forgone interest.** $12,000 × 4% = $480.\n5. **Total Bear's imputed interest income.** $0 + $480 + $0 = $480.\n\nAnswer: $480.\n\nNever add loans to different borrowers. The $10,000 test looks at the loans between the lender and one borrower at a time.",
+      "followups": [
+        "What if Logan's loan had been $11,000?",
+        "Would the answer change if Logan owned 5% of Bear?",
+        "Which AFR would apply to 5-year term loans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00816.mcq-explain-choices": 1,
+    "MCQ-TCP-00816.mcq-concept": 1,
+    "MCQ-TCP-00816.mcq-steps": 1
+  }
+}

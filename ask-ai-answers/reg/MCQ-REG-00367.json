@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00367",
+  "hash": "1d0d4f617874",
+  "answers": [
+    {
+      "id": "MCQ-REG-00367.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. Paving, curbs, and fencing are land improvements: 15-year property under the 150% declining balance method. They are not Section 179 property, and Polar elected out of bonus depreciation for 15-year property, so only MACRS applies. The annual rate is 1.5 ÷ 15 = 10%, halved under the half-year convention: $100,000 × 10% × ½ = $5,000.\n\n**$3,333.** This uses straight-line: $100,000 ÷ 15 × ½. Land improvements use the 150% declining balance method; 15-year straight-line is for qualified improvement property.\n\n**$5,000.** This is the answer, the same 5.00% first-year rate the IRS table gives for 15-year property. The lot is Polar's only addition, placed in service in June, so nothing falls in the fourth quarter and the half-year convention applies.\n\n**$6,667.** This uses the 200% declining balance method: $100,000 × 2/15 × ½. That method is for 3- to 10-year property; 15-year property uses 150%.\n\n**$100,000.** This keeps the draft's Section 179 deduction. Land improvements are not Section 179 property, and with the election out, bonus depreciation cannot step in either.",
+      "followups": [
+        "What if Polar had not elected out for 15-year property?",
+        "Which building improvements can take Section 179?",
+        "What method does qualified improvement property use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00367.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the method for 15-year land improvements, and the limits on which first-year deductions they can take.\n\nMACRS matches the method to the class:\n\n| Class | Method |\n|---|---|\n| 3- to 10-year property | 200% declining balance |\n| 15- and 20-year property, including land improvements | 150% declining balance |\n| Buildings and qualified improvement property | Straight-line |\n\nLand improvements (paving, curbs, fences, sidewalks) qualify for bonus depreciation but are not Section 179 property. Among real property improvements, Section 179 reaches qualified improvement property and certain building components, such as roofs and HVAC systems, but not land improvements like a parking lot.\n\nPolar's draft expensed the $100,000 under Section 179, which the lot does not qualify for, and Polar elected out of bonus depreciation for 15-year property, so neither first-year deduction is available. That leaves MACRS: a 150% declining balance rate of 1.5 ÷ 15 = 10% a year. The lot is the year's only addition, placed in service in June, so the half-year convention gives half of that in the first year: $100,000 × 10% × ½ = $5,000, the same 5.00% the IRS table gives. See [Recovery Periods and Eligibility](/reg/property-transactions/how-to-review-a-depreciation-schedule#recovery-periods-and-eligibility).",
+      "followups": [
+        "How would bonus depreciation change the deduction?",
+        "Does the lot count in the 40% test?",
+        "Why is the half-year convention used here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00367.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the asset.** Paving, curbs, and fencing are land improvements: 15-year property, 150% declining balance.\n2. **Rule out Section 179.** Land improvements are not Section 179 property, so the draft's $100,000 deduction must come off.\n3. **Rule out bonus depreciation.** Land improvements would qualify, but Polar elected out for 15-year property.\n4. **Find the convention.** The lot is the only addition and went into service in June, so nothing falls in the fourth quarter: half-year convention.\n5. **Compute the rate.** 150% ÷ 15 = 10% a year, and half of that in the first year: 5%.\n6. **Compute.** $100,000 × 5% = $5,000.\n\nThe answer is $5,000. On the exam, the method follows the class: 200% for 3- to 10-year property, 150% for 15- and 20-year property, and straight-line for buildings and QIP.",
+      "followups": [
+        "What would $100,000 of QIP get instead?",
+        "What if the lot had gone into service in November?",
+        "How should the reviewer correct the draft's Section 179?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00367.mcq-explain-choices": 1,
+    "MCQ-REG-00367.mcq-concept": 1,
+    "MCQ-REG-00367.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00581",
+  "hash": "6a2cb6f88220",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00581.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. Only Grizzly's own research is R&D. Research it performs for Bear, which owns the results, is a contract to provide services, and its costs are matched with the contract revenue.\n\n**$60,000.** This subtracts Bear's $300,000 fee from Grizzly's own R&D: $360,000 - $300,000 = $60,000. The fee pays for the work Grizzly does on Bear's project. It is contract revenue, not a recovery of the costs of Grizzly's own research.\n\n**$360,000.** This is the answer: own-research personnel $260,000 + materials consumed $70,000 + depreciation on shared equipment $30,000 = $360,000.\n\n**$400,000.** This adds the $40,000 of equipment bought for the contract, because it has no alternative future use: $360,000 + $40,000 = $400,000. The alternative future use test sorts the costs of Grizzly's own R&D. Equipment bought only for work Grizzly performs for Bear is a cost of the contract.\n\n**$600,000.** This includes all of the contract costs: $140,000 + $50,000 + $10,000 + $40,000 = $240,000, and $360,000 + $240,000 = $600,000. R&D that a company performs under contract for another party that owns the results is cost of contract services, not R&D expense.\n\nGrizzly reports the $240,000 of contract costs against the $300,000 fee, so the contract adds $60,000 to its margin. None of it touches R&D expense.",
+      "followups": [
+        "What if Grizzly owned the results of the Bear project?",
+        "Where does the contract equipment's cost end up?",
+        "Would Bear report its payment to Grizzly as R&D expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00581.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests R&D performed for others.\n\nThe idea: R&D expense reports what a company spends on its own future. When Grizzly does research for Bear, Bear owns what comes out of it and pays a fee for the work. For Grizzly, that is not an investment in its own uncertain future; it is a service sold to a customer.\n\nThe rule: when a company performs R&D under contract for someone else, and the other party owns the results, the work is not the company's own R&D. Its costs are contract costs, cost of services, matched with the contract revenue under the revenue guidance. They are not reported as R&D expense.\n\n| Cost | Own research: R&D expense | Contract for Bear: cost of contract services |\n|---|--:|--:|\n| Personnel | $260,000 | $140,000 |\n| Materials consumed | 70,000 | 50,000 |\n| Depreciation on shared equipment | 30,000 | 10,000 |\n| Single-use contract equipment | 0 | 40,000 |\n| Total | $360,000 | $240,000 |\n\nThe depreciation on the shared equipment splits the same way, by the work it serves. The contract column is matched against the $300,000 fee, and the own-research column is R&D expense of $360,000. See [R&D Performed for Others and Funded R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#rd-performed-for-others-and-funded-rd).",
+      "followups": [
+        "How does funded R&D differ from contract R&D?",
+        "What journal entry records the contract costs?",
+        "What if investors funded Grizzly's own project instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00581.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the costs by whose research it is.** Bear owns the results of the contract project, so that column is Grizzly's cost of contract services. Only the own-research column can be R&D.\n2. **Add the own-research costs.** Personnel $260,000 + materials consumed $70,000 + depreciation on shared equipment $30,000 = $360,000. The own-research column has no single-use equipment.\n3. **Set aside the contract column.** $140,000 + $50,000 + $10,000 + $40,000 = $240,000, cost of contract services.\n4. **Keep the fee out of R&D.** Bear's $300,000 is contract revenue, matched with the $240,000 of contract costs. It does not reduce R&D expense.\n\nThe answer is $360,000.\n\nOn the exam, ask \"who owns the results?\" before anything else. If another party owns them, the costs leave R&D entirely, and the alternative future use test never comes into play for that work.",
+      "followups": [
+        "What if the contract costs had exceeded the fee?",
+        "How much gross profit does the Bear contract produce?",
+        "What if Grizzly's own research also bought single-use equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00581.mcq-explain-choices": 1,
+    "MCQ-BAR-00581.mcq-concept": 1,
+    "MCQ-BAR-00581.mcq-steps": 1
+  }
+}

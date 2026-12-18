@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00417",
+  "hash": "081d7cd46d7a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00417.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $268,000. Read each document for the condition, its date, the likelihood, and the amount: three items are liabilities, and the guarantee is disclosed only.\n\n**$218,000.** This leaves out the $50,000 customer claim because the letter came after year-end: $200,000 + $18,000. The injury happened in December, Year 1, so the letter, received January 15, Year 2, before the statements are issued, is evidence about a condition that existed at year-end. Counsel considers the $50,000 loss probable, so it is accrued.\n\n**$250,000.** This leaves out the purchase commitment: $200,000 + $50,000. Unexecuted commitments are usually not recorded, but a loss on a firm purchase commitment is recognized when the market price falls below the contract price, before delivery.\n\n**$262,000.** This applies the $3 decline to the 4,000 units covered by the sales contract: $200,000 + (4,000 × $3) + $50,000. Those units are protected, because their sales price recovers their full cost. The loss is on the other 6,000.\n\n**$268,000.** This is the answer:\n\n| Item | Liability |\n|---|---:|\n| Lawsuit: minimum of the range, with no best estimate | $200,000 |\n| Purchase commitment: 6,000 × ($15 - $12) | 18,000 |\n| Customer claim for a December injury | 50,000 |\n| Guarantee of the subsidiary's loan | 0 |\n| Total | $268,000 |\n\nThe guarantee is there to distract. A parent's guarantee of its wholly owned subsidiary's debt is an exception to the recognition rule, so Polar discloses it, with its $1,000,000 maximum potential payment, but records no liability.",
+      "followups": [
+        "What if Polar guaranteed an unrelated company's loan?",
+        "What does Polar disclose about the lawsuit's range?",
+        "What if the injury had happened in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00417.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the Analysis task across contingencies and commitments: each document is classified, then measured. The routine for each one is the same: find the condition and its date, classify it, read the likelihood in the source's own words, measure it, and decide the disclosure.\n\n| Document | Condition and likelihood | Rule | Liability |\n|---|---|---|---:|\n| Lawyer's letter | Probable, $200,000 to $500,000, no best estimate | Accrue the minimum of the range | $200,000 |\n| Supply contract | Firm commitment at $15; market $12; 4,000 units protected | Loss on unprotected units, before delivery | 18,000 |\n| Customer letter | December injury, probable $50,000; letter in January | Condition existed at year-end, so accrue | 50,000 |\n| Board minutes | Guarantee of a wholly owned subsidiary's loan | Disclose, but excepted from recognition | 0 |\n\nThree ideas carry the question. A loss on a firm purchase commitment is the exception to not recording commitments, but it is limited to units that no firm sales contract protects: 6,000 × ($15 - $12) = $18,000. Evidence that arrives after year-end but before the statements are issued is used when the condition, here the December injury, existed at year-end. And guarantees between a parent and its subsidiary are disclosed, with the maximum potential payment, but not recognized.\n\nTotal: $200,000 + $18,000 + $50,000 = $268,000, which is the answer. See [Reviewing Supporting Documentation](/far/liabilities/commitments-and-warranties#reviewing-supporting-documentation).",
+      "followups": [
+        "What if the guarantee were for an unrelated dealer?",
+        "What does Polar disclose about the lawsuit?",
+        "What if the customer was injured in January, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00417.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lawsuit.** Probable, range $200,000 to $500,000, no best estimate. Accrue the minimum: $200,000.\n2. **Purchase commitment.** Firm and noncancelable, contract price $15, market price $12: a $3 loss per unit. Protected units: 4,000. Unprotected: 10,000 - 4,000 = 6,000. Loss and liability: 6,000 × $3 = $18,000.\n3. **Customer claim.** The injury happened in December, Year 1; the letter arrived January 15, Year 2, before the March 10 issue date. The loss is probable at $50,000: accrue $50,000.\n4. **Guarantee.** A parent's guarantee of its wholly owned subsidiary's loan is disclosed but not recognized: $0.\n5. **Total.** $200,000 + $18,000 + $50,000 + $0 = $268,000.\n\nThe answer is $268,000.\n\nOn the exam, a document dated after year-end is not automatically out. Ask when the underlying event happened.",
+      "followups": [
+        "What does Polar disclose about the guarantee?",
+        "How much additional loss on the lawsuit is disclosed?",
+        "What if no units were protected by a sales contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00417.mcq-explain-choices": 1,
+    "MCQ-FAR-00417.mcq-concept": 1,
+    "MCQ-FAR-00417.mcq-steps": 1
+  }
+}

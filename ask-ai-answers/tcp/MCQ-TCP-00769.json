@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00769",
+  "hash": "4b1c67c31edc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00769.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($26,000); $26,000. Since 2018, a trade-in of a vehicle is a sale, so the old truck produces a gain and the new truck is a purchase at its full cost.\n\n**($26,000); $0.** This gets the new truck right but leaves out the gain on the old one. Quinn sold the old truck to the dealer for the $30,000 allowance against a $4,000 basis, a $26,000 gain that is §1245 recapture.\n\n**($26,000); $26,000.** This is the answer. The new truck's basis rises from the draft's $44,000 ($4,000 carried over plus $40,000 of cash) to its $70,000 cost, so 100% bonus depreciation on Schedule C rises by $70,000 - $44,000 = $26,000, and net profit falls by that much. The old truck's gain, $30,000 - $4,000 = $26,000, is less than the $55,000 - $4,000 = $51,000 of depreciation taken, so all of it is §1245 ordinary gain on Form 4797.\n\n**$0; $0.** This reports the gain on Schedule C, where it offsets the extra depreciation. Gain on the sale of business property goes on Form 4797, and from there to Schedule 1, not on Schedule C.\n\n**$0; $26,000.** This records the gain but keeps the draft's $44,000 basis for the new truck. Once the trade-in is a sale, the new truck is a purchase at $70,000: the $40,000 of cash plus the $30,000 allowance.\n\nThe two corrections offset in adjusted gross income, before the deduction for self-employment tax, but they still matter: $26,000 moves out of self-employment income, because gain reported on Form 4797 is not self-employment income.",
+      "followups": [
+        "Is a trade-in of business real property still deferred?",
+        "Which software message would flag this trade-in?",
+        "How did the draft compute the new truck's $44,000 basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00769.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a trade-in of business equipment is reported now that like-kind exchanges are limited to real property.\n\nIn plain English, handing the dealer an old truck as part of the price of a new one is two transactions: a sale of the old truck for the trade-in allowance, and a purchase of the new truck for its full price. Section 1031 once folded the two together and deferred the gain, but since 2018 it has applied only to real property, so a vehicle trade-in is a sale.\n\nThe rules:\n\n1. The old truck is sold for the **trade-in allowance**, and the gain is the allowance less adjusted basis.\n2. Gain up to the depreciation taken is **§1245 recapture**, ordinary gain on Form 4797, which is not self-employment income.\n3. The new truck's basis is its **full cost**, cash plus the allowance. Acquired after January 19, 2025, it qualifies for 100% bonus depreciation, deducted on Schedule C.\n\n| Quinn's return | Draft | Corrected |\n|---|---:|---:|\n| Bonus depreciation on the new truck (Schedule C) | $44,000 | $70,000 |\n| Ordinary gain on the old truck (Form 4797) | $0 | $26,000 |\n\nThe extra $26,000 of depreciation lowers Schedule C net profit by $26,000, and the gain adds $26,000 of ordinary gain on Form 4797. The two offset in adjusted gross income, but self-employment income falls by $26,000. That is why the answer is ($26,000); $26,000. Logan's truck goes through the same correction, for $31,051, in Exercise 1's [Solution](/tcp/property-transactions/reviewing-asset-disposition-schedules#solution).",
+      "followups": [
+        "Does the corrected trade-in change Quinn's taxable income?",
+        "What if the allowance were more than $55,000?",
+        "Is Quinn's gain recognized even though no cash was received?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00769.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Treat the trade-in as a sale.** Section 1031 covers only real property since 2018, so Quinn sold the old truck to the dealer for the $30,000 allowance.\n2. **Compute the gain on the old truck.** $30,000 - $4,000 adjusted basis = $26,000.\n3. **Set its character.** Depreciation taken is $55,000 - $4,000 = $51,000. The gain is less than that, so all $26,000 is §1245 recapture, ordinary gain on Form 4797. The draft reported none, so Form 4797 ordinary gain rises by $26,000.\n4. **Find the new truck's basis.** Its full cost: $40,000 of cash + $30,000 allowance = $70,000. The draft used $4,000 + $40,000 = $44,000.\n5. **Recompute bonus depreciation.** The truck was acquired after January 19, 2025, so 100% of $70,000 is deducted, $70,000 - $44,000 = $26,000 more than the draft.\n6. **Find the change in Schedule C.** $26,000 more depreciation lowers net profit by $26,000.\n7. **Answer in the order asked.** Schedule C first, then Form 4797: ($26,000); $26,000.\n\nThe two changes cancel in adjusted gross income, so it is easy to think nothing changed. Track where each lands: Schedule C net profit is subject to self-employment tax, and gain on Form 4797 is not.",
+      "followups": [
+        "How much does Quinn's self-employment income change?",
+        "Where does the $26,000 gain land on Form 1040?",
+        "What if the old truck had a $0 adjusted basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00769.mcq-explain-choices": 1,
+    "MCQ-TCP-00769.mcq-concept": 1,
+    "MCQ-TCP-00769.mcq-steps": 1
+  }
+}

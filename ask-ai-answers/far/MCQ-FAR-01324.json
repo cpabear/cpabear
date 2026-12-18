@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01324",
+  "hash": "30f50e0868ff",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01324.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is all of Polar's assets, with the other shareholders' interest in equity. A parent that controls a subsidiary consolidates all of it, and the share it does not own is the noncontrolling interest, a separate claim within equity.\n\n**All of Polar's assets, with the interest in equity.** This is the answer. Owning 70% of the voting stock gives Bear control under the voting interest model, so Bear combines all of Polar's assets and liabilities with its own. The 30% of Polar's equity held by outside investors is the noncontrolling interest, shown in consolidated equity separately from Bear's own equity.\n\n**All of Polar's assets, with the interest as a liability.** This gets the assets right but misclassifies the noncontrolling interest. The outside investors own part of Polar; Polar owes them nothing it must pay. An ownership claim is equity, not a liability.\n\n**70% of Polar's assets, with no separate interest.** This is proportionate consolidation: it brings in only Bear's share of each asset. Consolidation includes all of a controlled subsidiary's assets and liabilities, however much of it the parent owns, and reports the other owners' share as the noncontrolling interest rather than leaving it out.\n\n**One investment line under the equity method.** The equity method is for an investee the investor can significantly influence but does not control, usually a 20% to 50% holding. Above 50%, control is presumed, and Bear consolidates.\n\nPolar's finance business is a distractor. A parent consolidates every entity it controls, whatever its line of business.",
+      "followups": [
+        "When would Bear not consolidate a majority-owned subsidiary?",
+        "What if Bear owned only 45% of Polar?",
+        "Does consolidated net income include the noncontrolling interest's share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01324.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what consolidation includes when the parent owns less than all of a subsidiary.\n\nThe idea: consolidated statements present the parent and its subsidiaries as one economic entity. If Bear controls Polar, it controls all of Polar's assets, not 70% of each one, so the group reports all of them. The outside owners' stake is then shown as their own claim on the group.\n\nThe rule: under the voting interest model in ASC 810, owning more than 50% of the voting stock creates a presumption of control, and a parent consolidates every entity it controls. Consolidation includes 100% of the subsidiary's assets, liabilities, revenues, and expenses. The portion of the subsidiary's equity the parent does not own is the noncontrolling interest, presented within equity, separately from the parent's equity. It is not a liability.\n\nApplied here: Bear owns 70% of Polar, nothing limits its control, and Polar's different business does not matter. Bear reports all of Polar's assets and liabilities, and the 30% held by outside investors appears as the noncontrolling interest in consolidated equity. A 20% to 50% holding would instead call for the equity method, a single investment line.\n\nSee [When Consolidation Is Required](/far/special-topics-and-transactions/consolidated-financial-statements#when-consolidation-is-required).",
+      "followups": [
+        "What happens if a subsidiary is in legal reorganization?",
+        "How is the noncontrolling interest shown on the income statement?",
+        "Can a company be consolidated without majority voting ownership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01324.mcq-explain-choices": 1,
+    "MCQ-FAR-01324.mcq-concept": 1,
+    "MCQ-FAR-01324.mcq-remember": 1
+  }
+}

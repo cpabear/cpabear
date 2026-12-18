@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01860",
+  "hash": "211857666fb3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01860.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Assigned fund balance for encumbrances at a year-end is the open orders at that date. Last year's assignment is reversed when its order is re-established.\n\n**$0.** This treats encumbrances as purely budgetary, never reaching fund balance. The encumbrance accounts themselves are budgetary, but when appropriations lapse and the government intends to honor its open orders, it moves their amount from unassigned to assigned fund balance at year-end, so they do show in fund balance.\n\n**$30,000.** This is the answer. The only orders open at the end of Year 3 are the $30,000 issued in Year 3, payable from unconstrained resources, so $30,000 moves to assigned.\n\n**$45,000.** This carries the Year 2 assignment forward. When the county re-established the $45,000 encumbrance in Year 3, it also moved the $45,000 back from assigned to unassigned fund balance. The order was then filled and recorded as a $44,200 Year 3 expenditure.\n\n**$75,000.** This adds the Year 2 order to the Year 3 orders. The Year 2 order is no longer open: it was filled in Year 3, so nothing about it remains assigned.\n\nThe Year 2 order's path through the books:\n\n| When | Budgetary entry | Fund balance entry |\n|---|---|---|\n| End of Year 2 | Close the $45,000 encumbrance | Unassigned to assigned, $45,000 |\n| Year 3, re-established | Record the $45,000 encumbrance again | Assigned to unassigned, $45,000 |\n| Equipment arrives | Reverse the $45,000 encumbrance | None; a $44,200 expenditure |",
+      "followups": [
+        "What entries re-establish the encumbrance in Year 3?",
+        "What is Grizzly's Year 3 expenditure for the equipment?",
+        "What if appropriations did not lapse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01860.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the full cycle of an open order across two years, as in the chapter's complete worked example.\n\n**The idea.** When appropriations lapse, an order still open at year-end has to be carried across the year boundary by hand. At year-end, the government closes the encumbrance and shows its amount as assigned fund balance. Next year, it reopens the encumbrance against the new appropriation and undoes the assignment. From then on the order is handled like any other.\n\n**The rule.** At year-end, close the open encumbrance (debit Reserve for Encumbrances, credit Encumbrances) and move its amount from unassigned to assigned fund balance. Next year, when the new budget includes appropriations for the order, record the encumbrance again and move the amount back from assigned to unassigned. When the goods arrive, reverse the encumbrance at its estimate and record the expenditure at the invoice amount.\n\n**Applied here.** Grizzly's $45,000 Year 2 order was re-established in Year 3, which moved $45,000 back to unassigned. The equipment arrived and became a $44,200 Year 3 expenditure. At the end of Year 3, the only open orders are the $30,000 issued that year, so the county closes those encumbrances and moves $30,000 to assigned:\n\n```journal\nDec 31\nDr. Fund Balance (Unassigned)[e] 30,000\nCr. Fund Balance (Assigned)[e] 30,000\n```\n\nAssigned fund balance for encumbrances at December 31, Year 3, is $30,000.\n\nSee [Complete Worked Example](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#complete-worked-example).",
+      "followups": [
+        "Why is the Year 3 expenditure $44,200, not $45,000?",
+        "What if the Year 2 order were still unfilled at Year 3's end?",
+        "How are the budgetary accounts closed in the worked example?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01860.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Undo the Year 2 assignment.** Re-establishing the $45,000 encumbrance in Year 3 moves $45,000 from assigned back to unassigned, leaving nothing assigned for that order.\n2. **Clear the Year 2 order.** The equipment arrived in Year 3: reverse the $45,000 encumbrance and record a $44,200 expenditure. Nothing about this order is still open.\n3. **Find the orders open at the end of Year 3.** Only the $30,000 issued in Year 3.\n4. **Assign them.** They are payable from unconstrained resources, so $30,000 moves from unassigned to assigned.\n\nAssigned fund balance for encumbrances is $30,000. On the exam, assign only the orders still open at that year-end; last year's assignment was reversed when its order was re-established.",
+      "followups": [
+        "What entry closes the $30,000 of encumbrances?",
+        "What if the Year 3 orders were paid from a restricted grant?",
+        "How would the equipment show in the Year 3 GAAP statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01860.mcq-explain-choices": 1,
+    "MCQ-BAR-01860.mcq-concept": 1,
+    "MCQ-BAR-01860.mcq-steps": 1
+  }
+}

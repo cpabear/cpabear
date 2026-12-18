@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00362",
+  "hash": "579331f4fc68",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00362.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the primary account number. The PAN is cardholder data, which may be stored after authorization if it is protected under Requirement 3. The other three items are sensitive authentication data, which may never be stored after authorization, encrypted or not.\n\n**The card verification code.** The card verification code is sensitive authentication data. Kodiak may use it to authorize a transaction but may not keep it afterward, even with strong cryptography and well-managed keys.\n\n**The full magnetic-stripe or chip data.** Full track data from the stripe or chip is sensitive authentication data as well, so it may not be kept after authorization, however well it is encrypted.\n\n**The primary account number.** This is the answer. The PAN is cardholder data, along with the cardholder's name, the expiration date, and the service code. Kodiak may store it when there is a business need, such as faster checkout for repeat customers, if it protects it as Requirement 3 demands, which includes rendering it unreadable wherever it is stored, for example with strong cryptography.\n\n**The PIN entered at the store's terminal.** A PIN, or the encrypted PIN block, is sensitive authentication data, which may not be stored after authorization, even encrypted.\n\nKodiak's plan to encrypt everything it keeps is there to tempt. Encryption is how Kodiak protects the PAN it may keep. It does not make sensitive authentication data storable.",
+      "followups": [
+        "May Kodiak store the cardholder's name and expiration date?",
+        "Which requirement covers protecting stored account data?",
+        "What if Kodiak sends the PAN over the internet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00362.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two parts of account data under PCI DSS and the different storage rule for each.\n\nThe idea: some card data identifies the account, and some proves that the card or cardholder is genuine at the moment of a transaction. A merchant may have a business reason to keep the first. It never needs to keep the second once the transaction is authorized, and keeping it would let a thief who stole it make fraudulent transactions.\n\n| Part of account data | What it includes | Storage after authorization |\n|---|---|---|\n| Cardholder data | PAN, cardholder name, expiration date, service code | Allowed when there is a business need and it is protected under Requirement 3 (for the PAN, rendered unreadable wherever stored) |\n| Sensitive authentication data | Full magnetic-stripe or chip data, card verification code, PINs | Never, even encrypted |\n\nKodiak wants to keep data so repeat customers can check out faster, and it will encrypt anything it keeps. Of the four items, only the PAN is cardholder data, so it is the only one Kodiak may keep, protected under Requirement 3. The card verification code, the full track data, and the PIN are all sensitive authentication data. Encryption is how Kodiak protects the PAN; it is not a way around the ban on storing sensitive authentication data.\n\nSo the item Kodiak may keep is the primary account number. See [Scope](/isc/regulations-standards-and-frameworks/#scope-1).",
+      "followups": [
+        "Is the service code cardholder data or sensitive authentication data?",
+        "Who must comply with PCI DSS besides merchants?",
+        "What systems fall within PCI DSS scope?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00362.mcq-explain-choices": 1,
+    "MCQ-ISC-00362.mcq-concept": 1,
+    "MCQ-ISC-00362.mcq-remember": 1
+  }
+}

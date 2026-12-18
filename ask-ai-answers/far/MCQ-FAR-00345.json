@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00345",
+  "hash": "5722ff2426f8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00345.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. Under the gross method, payables are recorded at invoice price and stay there until settled: $200,000 of purchases, less the $10,000 return, less the $120,000 of invoices paid = $70,000.\n\n**$70,000.** This is the answer. The payments within the discount period settled $120,000 of invoices for $117,600 in cash, with the $2,400 difference recorded as purchase discounts. The remaining $70,000 stays at invoice price, whatever Polar expects to pay.\n\n**$72,400.** This reduces the payable only by the $117,600 of cash paid: $200,000 - $10,000 - $117,600. Paying within the discount period settles the full $120,000 of invoices. The $2,400 difference is a purchase discount, not an amount still owed.\n\n**$75,000.** This adds the $5,000 of merchandise shipped FOB destination. Title passes when the goods arrive, on January 3, Year 2, so at December 31 they still belong to the seller, and Polar owes nothing for them. Receiving the invoice early does not change that.\n\n**$80,000.** This ignores the $10,000 return: $200,000 - $120,000. Returning goods for credit before paying reduces what Polar owes the supplier.\n\nPolar's expectation of paying the rest within the discount period is there to distract. It would matter under the net method, which records payables at 98% of invoice from the start, but Polar uses the gross method.",
+      "followups": [
+        "What would accounts payable be under the net method?",
+        "What entry records the $120,000 payment?",
+        "What if the $5,000 shipment were FOB shipping point?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00345.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines the gross method of recording purchases with the title rule for goods in transit.\n\n**The gross method.** The payable is recorded at the full invoice price, and a discount is recognized only when payment is made within the discount period. Until then, the payable stays at invoice price, even if the company plans to take the discount.\n\nPolar's December activity under the gross method:\n\n```journal\nDr. Inventory[a] 200,000\nCr. Accounts payable[l] 200,000\n```\n\n```journal\nDr. Accounts payable[l] 10,000\nCr. Inventory[a] 10,000\n```\n\n```journal\nDr. Accounts payable[l] 120,000\nCr. Cash[a] 117,600\nCr. Purchase discounts[ca] 2,400\n```\n\nThat leaves $200,000 - $10,000 - $120,000 = $70,000 in accounts payable.\n\n**Goods in transit.** A buyer owes for goods once title passes. Under FOB destination, title passes when the goods arrive. The $5,000 shipment arrives January 3, Year 2, so it is a Year 2 purchase, and the early invoice does not make it a Year 1 liability.\n\nAccounts payable at December 31, Year 1, are $70,000. See [Trade Accounts Payable](/far/liabilities/current-liabilities-and-contingencies#trade-accounts-payable).",
+      "followups": [
+        "Why is the net method considered better in theory?",
+        "How would a missed discount appear under the gross method?",
+        "When does a received invoice create a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00345.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record purchases at invoice price.** Gross method: $200,000.\n2. **Subtract the return.** $200,000 - $10,000 = $190,000.\n3. **Subtract the invoices paid, at invoice price.** Polar paid $120,000 of invoices (for $117,600 in cash, the $2,400 being purchase discounts): $190,000 - $120,000 = $70,000.\n4. **Ignore the expected discounts.** Under the gross method, the remaining payable stays at invoice price until paid.\n5. **Check goods in transit.** The $5,000 shipment is FOB destination and arrives January 3, Year 2. Add nothing.\n6. **Answer.** Accounts payable at December 31, Year 1: $70,000.\n\nOn the exam, when a payment is given in cash, convert it back to the invoices it settles before reducing a gross-method payable: $117,600 ÷ 98% = $120,000.",
+      "followups": [
+        "What if Polar paid $60,000 of invoices after the discount period?",
+        "How would the return be recorded under the net method?",
+        "What are Polar's net purchases for December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00345.mcq-explain-choices": 1,
+    "MCQ-FAR-00345.mcq-concept": 1,
+    "MCQ-FAR-00345.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01327",
+  "hash": "09158e10ac81",
+  "answers": [
+    {
+      "id": "MCQ-REG-01327.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900,000. The payroll factor assigns compensation to the state where employees work, so all $1,000,000 paid to employees at the State A plant is State A payroll.\n\n**$400,000.** This assigns every employee's pay to State B because payroll is processed and paid there, giving a 0% payroll factor: (20% + 0% + 20%) ÷ 3 = 13.33%, and 13.33% × $3,000,000 = $400,000. Where the checks are written does not matter; the factor follows where the work is done.\n\n**$700,000.** This counts only the plant employees who live in State A, $600,000 ÷ $2,000,000 = 30%: (20% + 30% + 20%) ÷ 3 = 23.33%, and 23.33% × $3,000,000 = $700,000. The employees who live in State B still work in State A, so their $400,000 is State A payroll.\n\n**$900,000.** This is the answer. The payroll factor is ($600,000 + $400,000) ÷ $2,000,000 = 50%. The apportionment percentage is (20% + 50% + 20%) ÷ 3 = 30%, and 30% × $3,000,000 = $900,000. The nonbusiness interest goes to State B.\n\n**$945,000.** This apportions the $150,000 of nonbusiness interest along with the business income: 30% × $3,150,000. Nonbusiness interest is allocated to the commercial domicile, State B, so none of it is in State A's taxable income.",
+      "followups": [
+        "Are fees paid to independent contractors part of the payroll factor?",
+        "How is rented property valued in the property factor?",
+        "What is Polar's State B payroll factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01327.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the payroll factor of UDITPA's three-factor formula, and in particular which state gets an employee's pay.\n\nThe idea: each factor measures how much of the business's activity happens in the state. The payroll factor measures where the company's workforce does its work, because that is where the business uses the state's labor.\n\nThe rule: the payroll factor compares compensation paid to employees working in the state with total compensation everywhere. Under the equally weighted formula, the apportionment percentage is the average of the property, payroll, and sales factors, and the state taxes that percentage of apportionable business income. Nonbusiness income is not apportioned; nonbusiness interest goes to the commercial domicile.\n\nApplied to Polar: everyone at the State A plant works in State A, whether they live in State A or State B, and it does not matter that payroll is processed at headquarters in State B. State A payroll is $600,000 + $400,000 = $1,000,000, half of the $2,000,000 total. The percentage is (20% + 50% + 20%) ÷ 3 = 30%, so State A taxes 30% × $3,000,000 = $900,000. The $150,000 of nonbusiness interest is allocated to State B, Polar's commercial domicile.\n\nThe chapter explains each factor in [The traditional three-factor formula](/reg/taxation-of-entities/state-and-local-taxation#the-traditional-three-factor-formula).",
+      "followups": [
+        "How would double-weighting the sales factor change the answer?",
+        "What property values go into the property factor?",
+        "Which sales go in the numerator of the sales factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01327.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Assign payroll by where employees work.** The plant employees work in State A, wherever they live: $600,000 + $400,000 = $1,000,000.\n2. **Compute the payroll factor.** $1,000,000 ÷ $2,000,000 = 50%.\n3. **Average the three factors.** (20% + 50% + 20%) ÷ 3 = 30%.\n4. **Apportion business income.** 30% × $3,000,000 = $900,000.\n5. **Allocate nonbusiness income.** The $150,000 of interest goes to the commercial domicile, State B, so State A adds nothing.\n\nPolar's State A taxable income is $900,000. On the exam, ignore where employees live and where payroll is processed; ask only where the work is done.",
+      "followups": [
+        "What would State A tax under a single sales factor?",
+        "What if Polar were commercially domiciled in State A?",
+        "Would fees paid to contractors change the payroll factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01327.mcq-explain-choices": 1,
+    "MCQ-REG-01327.mcq-concept": 1,
+    "MCQ-REG-01327.mcq-steps": 1
+  }
+}

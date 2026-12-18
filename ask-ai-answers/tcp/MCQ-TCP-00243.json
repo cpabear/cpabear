@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00243",
+  "hash": "001d02a7300f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00243.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $225,000. Under FIRPTA, a buyer of U.S. real property from a foreign seller withholds 15% of the amount realized, not of the gain: 15% × $1,500,000 = $225,000.\n\n**$0.** This treats the land like stock, whose gain a foreign corporation without a U.S. business does not pay tax on. U.S. real property is the exception: under FIRPTA, gain on U.S. land is taxed as effectively connected income at 21% even though Panda Ltd. has no U.S. business, and the buyer must withhold to collect it. Holding the land 10 years does not change that.\n\n**$90,000.** This withholds 15% of the $600,000 gain. The withholding base is the amount realized, a figure the buyer always knows, even when it does not know the seller's basis.\n\n**$126,000.** This is Panda Ltd.'s actual tax on the gain, 21% × $600,000, which it reports on its own U.S. return. The question asks what Polar withholds, which is a flat 15% of the price, not the seller's tax.\n\n**$225,000.** This is the answer. Polar withholds 15% × $1,500,000 and remits it to the IRS. Panda Ltd. has no withholding certificate from the IRS, so the full amount applies. Panda Ltd. then files a U.S. return, owes $126,000, credits the $225,000 withheld against it, and receives a refund of $225,000 - $126,000 = $99,000.",
+      "followups": [
+        "How does Panda Ltd. get back the extra $99,000?",
+        "What if Panda Ltd. had sold U.S. stock instead?",
+        "Does FIRPTA reach stock of a U.S. real estate company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00243.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests FIRPTA, the rule that reaches a foreign corporation's gain on U.S. real estate.\n\nA foreign corporation with no U.S. business normally pays no U.S. tax on capital gains, because gains are not FDAP income. Real estate is the exception. Under §897, gain on a U.S. real property interest (U.S. land and buildings, and generally stock of a U.S. corporation at least half of whose assets are U.S. real property) is taxed as effectively connected income at 21%, whether or not the seller has a U.S. business.\n\nThe IRS cannot easily collect from a seller abroad, so §1445 makes the buyer withhold 15% of the amount realized. The seller later files a U.S. return, computes its real tax on the gain, and credits the withholding against it.\n\n| Amount | Base | Rate | Result |\n|---|---|---:|---:|\n| Polar's withholding | $1,500,000 price | 15% | $225,000 |\n| Panda Ltd.'s tax | $600,000 gain | 21% | $126,000 |\n| Refund to Panda Ltd. | | | $99,000 |\n\nThe two numbers answer different questions. The buyer withholds on the price because it knows the price, and the seller pays tax on the gain because that is its income. See [What the 30% Tax Does Not Reach](/tcp/entity-tax-compliance/c-corporations#what-the-30-tax-does-not-reach).",
+      "followups": [
+        "Why is the withholding based on the price?",
+        "How does FIRPTA differ from the 30% FDAP tax?",
+        "Is Panda Ltd.'s gain taxed at a capital gains rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00243.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Is the property a U.S. real property interest?** Land in Texas is, so FIRPTA applies even though Panda Ltd. has no U.S. business. The 10-year holding period does not matter.\n2. **Find the withholding base.** The amount realized, not the gain: $1,500,000.\n3. **Apply the 15% rate.** 15% × $1,500,000 = $225,000. Panda Ltd. has no withholding certificate, so nothing reduces it.\n4. **Check the seller's side.** Panda Ltd.'s gain is $1,500,000 - $900,000 = $600,000, taxed as effectively connected income at 21%: $126,000. On its U.S. return it credits the $225,000 withheld and gets back $225,000 - $126,000 = $99,000.\n\nAnswer: $225,000.\n\nRead the question's last line carefully. A FIRPTA question can ask for the buyer's withholding (15% of the price), the seller's tax (21% of the gain), or the refund (the difference), and two of the wrong choices here, $90,000 and $126,000, come from mixing them up.",
+      "followups": [
+        "What if Panda Ltd.'s basis were $1,400,000?",
+        "Who sends the $225,000 to the IRS?",
+        "What would the refund be on a $1,000,000 sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00243.mcq-explain-choices": 1,
+    "MCQ-TCP-00243.mcq-concept": 1,
+    "MCQ-TCP-00243.mcq-steps": 1
+  }
+}

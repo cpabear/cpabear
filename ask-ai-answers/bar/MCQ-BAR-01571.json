@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01571",
+  "hash": "4a517dd086a6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01571.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is The common stock, at the rate when it was issued. Under the current rate method, every asset and liability is translated at the current rate at the balance sheet date, and only the contributed capital accounts in equity stay at historical rates.\n\n**The inventory.** Inventory is an asset, so it is translated at the December 31, Year 2, rate, whatever it cost and whenever it was bought. Carrying inventory at historical rates is what remeasurement under the temporal method does, when the functional currency is the parent's currency.\n\n**The common stock.** This is the answer. Common stock and APIC stay at the historical rate when the stock was issued. Because assets and liabilities move with the current rate while contributed capital does not, the translated balance sheet does not balance on its own, and the translation adjustment is the plug.\n\n**The equipment.** Equipment is translated at the current rate like every other asset. Under translation, the whole net investment is exposed to rate changes, so nothing on the asset side keeps a historical rate.\n\n**The long-term bank loan.** All liabilities, current and long-term, are translated at the current rate. The date the loan was taken out does not matter.\n\n| Item | Rate under the current rate method |\n|---|---|\n| All assets and liabilities | Current rate |\n| Common stock and APIC | Historical rate |\n| Retained earnings | Carried forward in dollars |\n| Revenues and expenses | Rates when recognized (weighted average) |",
+      "followups": [
+        "How are retained earnings translated under the current rate method?",
+        "Why doesn't the translated balance sheet balance on its own?",
+        "What rate applies to dividends Sun Bear declares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01571.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rates the current rate method applies to each balance sheet item.\n\nThe idea in plain English: when a subsidiary's functional currency is its local currency, it is a self-contained foreign business, and the parent's exposure is its whole net investment. Translation expresses that business in dollars while keeping its margins and ratios intact, so nearly everything moves at current or average rates.\n\nThe rule:\n\n- All assets and liabilities are translated at the current rate at the balance sheet date.\n- Common stock and APIC are translated at the historical rate when the stock was issued.\n- Retained earnings are carried forward: the beginning balance in dollars, plus translated net income, minus dividends at the declaration-date rate.\n- Revenues and expenses use the rates when recognized, in practice a weighted-average rate.\n\nBecause net assets move with the current rate while contributed capital does not, the translated balance sheet does not balance by itself, and the difference is the translation adjustment in OCI.\n\nApplied to Sun Bear: the inventory, the equipment, and the bank loan all take the December 31, Year 2, rate, whenever they were bought or borrowed. Only the common stock, issued when Sun Bear was formed, keeps its historical rate. The temporal method, by contrast, would carry inventory and equipment at historical rates.\n\nThe full table is in [Translation: The Current Rate Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#translation-the-current-rate-method).",
+      "followups": [
+        "Is APIC also kept at the historical rate?",
+        "How does a weaker euro affect the translation adjustment?",
+        "Why isn't the translation adjustment reported in net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01571.mcq-explain-choices": 1,
+    "MCQ-BAR-01571.mcq-concept": 1
+  }
+}

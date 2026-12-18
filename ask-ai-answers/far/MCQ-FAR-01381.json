@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01381",
+  "hash": "8c4e218c9f04",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01381.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Bruin may label part of net assets without donor restrictions as board-designated. Only donors restrict net assets, so a reserve the board sets aside stays in the class without donor restrictions, and Bruin may show it on the face or describe it in the notes.\n\n**A third class of net assets.** This is the old three-class model. The statement now has two classes, with and without donor restrictions. A permanent endowment is part of net assets with donor restrictions, and Bruin shows the nature and amount of that restriction on the face or in the notes.\n\n**Endowment cash in cash and cash equivalents.** Cash that a donor has limited to a long-term purpose, such as an endowment gift waiting to be invested, may not be reported with cash available for current use. Grizzly reports its $200,000 on a separate line, cash restricted for endowment.\n\n**Unrealized gains in other comprehensive income.** An NFP has no other comprehensive income. Unrealized gains and losses on investments go to investment return in the statement of activities, in the class that matches any donor restriction on the investments.\n\n**Board-designated label.** This is the true statement. The repair reserve is an internal decision the board can reverse, so it never moves into net assets with donor restrictions. Bruin may split net assets without donor restrictions on the face into undesignated and board-designated amounts, as Grizzly does with its $150,000 land reserve, or disclose the designation in the notes.\n\n| Item | Where it goes |\n|---|---|\n| Permanent endowment | Net assets with donor restrictions |\n| Endowment cash awaiting investment | Its own line, apart from cash for current use |\n| Unrealized gains | Investment return, in the statement of activities |\n| Repair reserve | Net assets without donor restrictions, which may be labeled board-designated |",
+      "followups": [
+        "Must Bruin classify its assets as current and noncurrent?",
+        "Where are the nature and amounts of restrictions disclosed?",
+        "Why can't a board vote create a donor restriction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01381.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an NFP's statement of financial position shows, and in particular how it splits net assets.\n\nIn plain English: a business reports owners' equity, but an NFP has no owners. It reports net assets instead, and what a reader most wants to know is how much of them donors have tied up. So the statement sorts net assets by who limited them.\n\nThe rule (ASC 958-210, as amended by ASU 2016-14): the statement reports total assets, total liabilities, and total net assets, with net assets in two classes:\n\n- **Net assets with donor restrictions**: purpose restrictions, time restrictions, and perpetual endowments.\n- **Net assets without donor restrictions**: everything else, including amounts the board has designated for a purpose, which may be shown on the face or in the notes.\n\nThe statement also carries liquidity information: assets donors have limited to long-term purposes, such as endowment cash, are kept apart from cash available for current use. And an NFP has no other comprehensive income, so unrealized gains run through the statement of activities.\n\nApplied to Bruin: the permanent endowment sits in net assets with donor restrictions, not in a third class. Any endowment cash awaiting investment gets its own line. Unrealized gains on the securities are investment return. The building repair reserve is a board decision, so it stays without donor restrictions, and Bruin may label it board-designated on the face.\n\nSee [What the Statement Must Show](/far/specialized-reporting/nfp-statement-of-financial-position#what-the-statement-must-show).",
+      "followups": [
+        "How does Grizzly show its board-designated land reserve?",
+        "What liquidity information must go in the notes?",
+        "Is a term endowment also with donor restrictions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01381.mcq-explain-choices": 1,
+    "MCQ-FAR-01381.mcq-concept": 1,
+    "MCQ-FAR-01381.mcq-remember": 1
+  }
+}

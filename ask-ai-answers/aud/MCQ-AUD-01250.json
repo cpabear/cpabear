@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01250",
+  "hash": "308b16d0a11f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01250.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is each procedure performed and its findings, with no opinion or conclusion. The agency specifies the procedures and wants to draw its own conclusions, so the CPA performs agreed-upon procedures on compliance under AT-C 315 and reports what it did and what it found.\n\n**An opinion on whether Bruin complied in all material respects.** An opinion comes from an examination of compliance, in which the practitioner obtains reasonable assurance. The agency asked only for specific procedures, comparing the 24 requests with invoices and payroll records, and wants to reach its own conclusions.\n\n**A statement that nothing came to the CPA's attention indicating noncompliance.** That is negative assurance, which comes from an AU-C 806 report by the entity's financial statement auditor. This CPA is not Bruin's auditor, and an AUP engagement gives no assurance.\n\n**Each procedure performed and its findings, with no opinion or conclusion.** This is the answer. In an AUP engagement, the practitioner performs only the procedures the engaging party has agreed to and reports the findings, here every difference between a reimbursement request and its support.\n\n**A conclusion that the CPA is not aware of any needed modifications.** This is the form of a review conclusion, and the SSAEs do not permit a review of compliance.\n\nThe facts that Bruin expends no federal awards and that another firm audits its statements rule out AU-C 935 and AU-C 806, leaving AT-C 315.",
+      "followups": [
+        "What if the agency wanted an opinion instead?",
+        "Would GAGAS change the AUP report much?",
+        "Who decides which procedures the CPA performs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01250.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the chapter's map of compliance engagements with the agreed-upon procedures option under AT-C 315.\n\n**Choose the setting.** Compliance is the principal objective here, so AU-C 806, where compliance is incidental to the financial statement audit, does not apply, and another firm audits Bruin anyway. Bruin expends no federal awards and has no governmental audit requirement that would bring in AU-C 935. That leaves AT-C 315.\n\n**Choose the engagement.** AT-C 315 allows two:\n\n| Engagement | What the CPA does | What the report contains |\n|---|---|---|\n| Examination | Obtains reasonable assurance about whether the entity complied | An opinion |\n| Agreed-upon procedures | Performs only the procedures the engaging party agreed to | The procedures and findings, with no opinion or conclusion |\n\nA review is not permitted.\n\nThe agency has spelled out the procedures (compare each of the 24 monthly requests with invoices and payroll records, and report every difference) and wants to draw its own conclusions. That is an AUP engagement, like the chapter's example of a grantor asking the CPA to compare each reimbursement request with its supporting invoices.\n\nSo the report lists each procedure and its findings, with no opinion or conclusion. See [Agreed-Upon Procedures on Compliance](/aud/attestation-and-review-engagements/reporting-on-compliance#agreed-upon-procedures-on-compliance).",
+      "followups": [
+        "When would AU-C 935 apply to Bruin?",
+        "What must management accept before the engagement starts?",
+        "When would the agency need an examination instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01250.mcq-explain-choices": 1,
+    "MCQ-AUD-01250.mcq-concept": 1,
+    "MCQ-AUD-01250.mcq-remember": 1
+  }
+}

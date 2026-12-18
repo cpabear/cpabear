@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00751",
+  "hash": "189b90088547",
+  "answers": [
+    {
+      "id": "MCQ-REG-00751.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $117,000. Bear owns 40% of Grizzly, so its DRD rate is 65%: a tentative $130,000. That is limited to 65% of taxable income before the DRD, 65% × $180,000 = $117,000, and the limit applies because a full DRD would not create an NOL.\n\n**$90,000.** This uses the 50% rate: 50% × $200,000 = $100,000, limited to 50% × $180,000 = $90,000. The 50% rate is for ownership of less than 20%. Bear owns 40%, in the 20%-to-less-than-80% range, so the rate is 65%.\n\n**$97,500.** This deducts the $30,000 of dividends Bear paid, making the base for the limit $180,000 - $30,000 = $150,000, and 65% × $150,000 = $97,500. Dividends a corporation pays are distributions of its earnings, not deductions, so they do not reduce taxable income.\n\n**$117,000.** This is the answer. Taxable income before the DRD is $500,000 - $520,000 + $200,000 = $180,000. The tentative DRD is $130,000 and the limit is $117,000. Taking the full $130,000 would leave $180,000 - $130,000 = $50,000 of taxable income, not a loss, so the NOL exception does not apply and the lesser amount wins. Bear's taxable income is $63,000.\n\n**$130,000.** This ignores the taxable income limit. Bear's operations lost $20,000, which makes it look as if the limit should not apply, but the test is whether the full DRD creates or increases an NOL. It would leave $50,000 of positive taxable income, so the limit applies.",
+      "followups": [
+        "What if Bear owned 85% of Grizzly?",
+        "What if Bear's operating expenses were $600,000?",
+        "Why are the dividends Bear paid not deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00751.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the dividends-received deduction and its taxable income limit.\n\nThe DRD lets a corporation deduct part of the dividends it receives from a domestic corporation, so that corporate profits are not taxed in full again each time they pass to another corporation. The more of the payer it owns, the larger the deduction:\n\n| Ownership of the payer | DRD |\n|---|---|\n| Less than 20% | 50% |\n| 20% to less than 80% | 65% |\n| 80% or more | 100% |\n\nThe 50% and 65% deductions are also limited to that percentage of taxable income computed without the DRD, the NOL deduction, and any capital loss carryback. The limit does not apply if the full DRD creates or increases a net operating loss.\n\nFor Bear, taxable income before the DRD is $500,000 - $520,000 + $200,000 = $180,000. The $30,000 of dividends Bear paid are not deductible. At 65% for its 40% stake:\n\n| Step | Amount |\n|---|---:|\n| Tentative DRD: 65% × $200,000 | $130,000 |\n| Limit: 65% × $180,000 | 117,000 |\n| Full DRD leaves $180,000 - $130,000 | 50,000 (positive, so the limit applies) |\n| DRD allowed: the lesser | $117,000 |\n\nSo Bear's DRD is $117,000, and its taxable income is $63,000. See [Dividends-received deduction](/reg/taxation-of-entities/c-corporation#dividends-received-deduction).",
+      "followups": [
+        "Why does the DRD exist at all?",
+        "Does the 100% DRD have a taxable income limit?",
+        "How does the charitable deduction affect the DRD limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00751.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute taxable income before the DRD.** $500,000 - $520,000 + $200,000 = $180,000. Leave out the $30,000 of dividends Bear paid; they are not deductible.\n2. **Pick the rate.** Bear owns 40% of Grizzly, in the 20%-to-less-than-80% range: 65%.\n3. **Compute the tentative DRD.** 65% × $200,000 = $130,000.\n4. **Compute the limit.** 65% × $180,000 = $117,000.\n5. **Test the NOL exception.** $180,000 - $130,000 = $50,000. A full DRD leaves positive taxable income, so the limit applies.\n6. **Take the lesser.** $117,000.\n\nBear's taxable income is $180,000 - $117,000 = $63,000.\n\nOn the exam, run the NOL test every time the tentative DRD is larger than the limit. If the full DRD would push taxable income below zero, the limit drops away and the full DRD is allowed.",
+      "followups": [
+        "What if taxable income before the DRD were $120,000?",
+        "What if Bear owned 15% of Grizzly?",
+        "What is Bear's tax at 21% on $63,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00751.mcq-explain-choices": 1,
+    "MCQ-REG-00751.mcq-concept": 1,
+    "MCQ-REG-00751.mcq-steps": 1
+  }
+}

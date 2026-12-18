@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00525",
+  "hash": "177bc8d5ccba",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00525.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $100,000. Each contract compares cumulative revenue with cumulative billings and is presented net on its own, but a contract asset on one contract is not offset against a contract liability on another.\n\nContract 1: $2,400,000 of revenue less $2,100,000 billed = $300,000 of unbilled work, a contract asset. Contract 2: $1,000,000 billed less $900,000 of revenue = $100,000 billed ahead of the work, a contract liability.\n\n**$0; $100,000.** This treats Contract 1's unbilled $300,000 as a receivable. Only billed amounts the customer must now pay are receivables. Grizzly cannot collect the $300,000 until it bills it, so the right is a contract asset.\n\n**$100,000; $300,000.** This reverses the two balances. Revenue above billings, as on Contract 1, is a contract asset; billings above revenue, as on Contract 2, is a contract liability.\n\n**$200,000; $0.** This offsets Contract 2's $100,000 liability against Contract 1's $300,000 asset. Each contract is netted on its own, but balances on different contracts are reported separately.\n\n**$300,000; $100,000.** This is the answer.\n\nGrizzly also reports $2,100,000 - $1,800,000 = $300,000 of accounts receivable for Contract 1's billed but uncollected amounts. That is neither a contract asset nor a contract liability, and the collections are not needed for the two balances the question asks about.",
+      "followups": [
+        "Why are billed amounts receivables regardless of progress?",
+        "Does Contract 2 have any receivable at year-end?",
+        "Can contract assets ever be netted across contracts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00525.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "On a long-term contract recognized over time, revenue follows progress while billings follow the contract's schedule. At each balance sheet date, the company compares the two **contract by contract**:\n\n| Comparison on one contract | Balance |\n|---|---|\n| Cumulative revenue exceeds cumulative billings | Contract asset (work done but not yet billed) |\n| Cumulative billings exceed cumulative revenue | Contract liability (billed ahead of the work) |\n\nSeparately, billed amounts the customer must now pay are **receivables**, whatever the progress on the work, until they are collected.\n\nTwo presentation rules follow. Within one contract, the comparison is net, so a contract shows either a contract asset or a contract liability, not both. Across contracts, there is **no offsetting**: the company reports the total of its contract assets and the total of its contract liabilities separately.\n\nFor Grizzly:\n\n| | Contract 1 | Contract 2 |\n|---|---:|---:|\n| Cumulative revenue less cumulative billings | $300,000 | ($100,000) |\n| Balance | Contract asset | Contract liability |\n| Billed but not collected | $300,000 | $0 |\n\nSo Grizzly reports a $300,000 contract asset, a $100,000 contract liability, and $300,000 of accounts receivable. See [Contract Balances on Long-Term Contracts](/far/special-topics-and-transactions/revenue-recognition#contract-balances-on-long-term-contracts).",
+      "followups": [
+        "Is the receivable part of the contract asset?",
+        "What journal entry records a progress billing?",
+        "How would collecting Contract 1's billings change the balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00525.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Contract 1: compare revenue with billings.** $2,400,000 - $2,100,000 = $300,000. Revenue exceeds billings, so this is a contract asset.\n2. **Contract 2: compare revenue with billings.** $1,000,000 - $900,000 = $100,000. Billings exceed revenue, so this is a contract liability.\n3. **Do not offset across contracts.** Report contract assets of $300,000 and contract liabilities of $100,000, not a net $200,000 asset.\n4. **Handle the receivables separately.** Contract 1: $2,100,000 billed - $1,800,000 collected = $300,000 of accounts receivable. Contract 2: $1,000,000 - $1,000,000 = $0.\n5. **Answer in the order asked.** Contract assets, then contract liabilities: $300,000; $100,000.\n\nOn the exam, compare revenue with billings (never with collections) for the contract balances, and billings with collections for the receivable.",
+      "followups": [
+        "What if Contract 2 had billed only $850,000?",
+        "What if all billings had been collected?",
+        "How much accounts receivable does Grizzly report in total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00525.mcq-explain-choices": 1,
+    "MCQ-FAR-00525.mcq-concept": 1,
+    "MCQ-FAR-00525.mcq-steps": 1
+  }
+}

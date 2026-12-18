@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01108",
+  "hash": "f94dabbba1a6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01108.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,300. The §1375 tax is 21% of excess net passive income, and excess net passive income cannot exceed the corporation's taxable income computed as if it were a C corporation.\n\n**$6,300.** This is the answer. Excess net passive income is $90,000 × ($100,000 - $50,000) ÷ $100,000 = $45,000. Kodiak's taxable income computed as if it were a C corporation is only $30,000, so excess net passive income is capped at $30,000, and 21% × $30,000 = $6,300.\n\n**$9,450.** This computes excess net passive income correctly but skips the taxable income cap: 21% × $45,000. The cap holds the tax base to $30,000.\n\n**$10,500.** This taxes the $50,000 by which passive investment income exceeds 25% of gross receipts. That excess only sets the fraction of net passive income that is taxed; it is not the tax base.\n\n**$18,900.** This taxes all $90,000 of net passive income. Only the share that matches the excess of passive investment income over 25% of gross receipts, half here, is taxed.\n\n| Step | Amount |\n|---|---:|\n| Passive investment income | $100,000 |\n| 25% of gross receipts | 50,000 |\n| Excess | 50,000 |\n| Net passive income ($100,000 - $10,000) | 90,000 |\n| Excess net passive income (half) | 45,000 |\n| Capped at taxable income | 30,000 |\n| Tax at 21% | $6,300 |\n\nThe tax applies in every year passive investment income exceeds 25% of gross receipts while the corporation has AE&P, and 2026 is Kodiak's second such year in a row. A third in 2027, with AE&P still on hand, would end its election on January 1, 2028.",
+      "followups": [
+        "How could Kodiak eliminate its $80,000 of AE&P?",
+        "Does the §1375 tax reduce what passes through?",
+        "Would active rents help Kodiak pass the test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01108.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the §1375 tax on excess net passive income. The idea: an S corporation with earnings and profits left from its C years could otherwise hold investments inside the corporation and pay only one level of tax on the income. The Code discourages that with a corporate-level tax, and with termination after three years.\n\nThe rule: the tax applies in any year the corporation has accumulated E&P at year-end and passive investment income above 25% of gross receipts. It is 21% of excess net passive income:\n\nnet passive income × (passive investment income - 25% of gross receipts) ÷ passive investment income\n\nNet passive income is passive investment income less the expenses directly connected with producing it. Excess net passive income cannot exceed the corporation's taxable income computed as if it were a C corporation.\n\nApplied to Kodiak: 25% of $200,000 of gross receipts is $50,000, so the $100,000 of interest and dividends exceeds it by $50,000, half of the total. Net passive income is $90,000, and half of that is $45,000. Kodiak's operating loss holds its taxable income to $30,000, so only $30,000 is taxed, for a tax of $6,300. The tax reduces the passive income that passes through to the shareholders.\n\nThe chapter explains the tax and how to plan around it in [Planning Around Termination](/tcp/entity-tax-planning/tax-planning-for-s-corporations#planning-around-termination).",
+      "followups": [
+        "Why does the tax apply only with accumulated E&P?",
+        "How does the deemed dividend election stop this tax?",
+        "What if Kodiak's taxable income were $60,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01108.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the tax applies.** Kodiak has AE&P, and its passive investment income ($100,000) exceeds 25% of gross receipts (25% × $200,000 = $50,000).\n2. **Find the excess fraction.** ($100,000 - $50,000) ÷ $100,000 = 50%.\n3. **Find net passive income.** $100,000 - $10,000 of directly connected expenses = $90,000.\n4. **Find excess net passive income.** 50% × $90,000 = $45,000.\n5. **Apply the taxable income cap.** Taxable income as if a C corporation is $30,000, so the base is $30,000.\n6. **Compute the tax.** 21% × $30,000 = $6,300.\n\nThe tax is $6,300. On the exam, use gross amounts for the 25% test and net amounts only for the tax base, then check the taxable income cap.",
+      "followups": [
+        "What if the expenses were $20,000 instead?",
+        "Does the 25% test use net passive income?",
+        "When would Kodiak's election end at this rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01108.mcq-explain-choices": 1,
+    "MCQ-TCP-01108.mcq-concept": 1,
+    "MCQ-TCP-01108.mcq-steps": 1
+  }
+}

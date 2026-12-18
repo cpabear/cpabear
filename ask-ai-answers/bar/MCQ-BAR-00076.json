@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00076",
+  "hash": "51b723bd280d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00076.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $116,000. Conversion cost is direct labor plus manufacturing overhead, the cost of turning materials into a product.\n\n**$60,000.** This is manufacturing overhead alone: indirect materials of $9,000, indirect labor of $21,000, and factory rent and utilities of $30,000. It leaves out direct labor, the other half of conversion cost.\n\n**$116,000.** This is the answer. Direct labor of $56,000 plus overhead of $60,000 = $116,000.\n\n**$130,000.** This treats the $14,000 of sales commissions as overhead: $116,000 + $14,000. Commissions are paid to sell trailers, not to build them. They are a selling cost, a period cost expensed as incurred, so they are not overhead or any other product cost.\n\n**$140,000.** This is prime cost, direct materials plus direct labor: $84,000 + $56,000. Prime cost pairs labor with materials; conversion cost pairs labor with overhead.\n\nKodiak's $84,000 of direct materials is in the stem for the prime cost trap, and the sales commissions belong to neither grouping.",
+      "followups": [
+        "Why does direct labor count in both prime and conversion cost?",
+        "Are indirect materials ever part of prime cost?",
+        "Is a factory supervisor's salary direct labor or overhead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00076.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two groupings of product costs that the exam uses often: prime cost and conversion cost.\n\nA manufacturer's product costs are direct materials, direct labor, and manufacturing overhead. Overhead is every factory cost that is not direct materials or direct labor: indirect materials, indirect labor, factory rent, utilities, and depreciation. The two groupings overlap in direct labor:\n\n| Grouping | Made up of | Kodiak's March amount |\n|---|---|---|\n| Prime cost | Direct materials + direct labor | $84,000 + $56,000 = $140,000 |\n| Conversion cost | Direct labor + manufacturing overhead | $56,000 + $60,000 = $116,000 |\n\nThe name explains the content. Conversion cost is the cost of converting materials into a product, so it is every product cost except the direct materials themselves: the hands that do the work (direct labor) and the factory that supports them (overhead, which includes indirect materials such as glue and screws).\n\nKodiak's overhead is $9,000 + $21,000 + $30,000 = $60,000. Sales commissions are a period cost: they are paid to sell trailers, not to make them, so they stay out of every product cost grouping. Conversion cost is therefore $116,000. See [Product Costs and the Flow of Costs](/bar/business-analysis-historical/costing-methods#product-costs-and-the-flow-of-costs).",
+      "followups": [
+        "Why is indirect labor overhead rather than direct labor?",
+        "Where do sales commissions appear on the income statement?",
+        "How does process costing use conversion cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00076.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each cost.** Direct materials: $84,000. Direct labor: $56,000. Overhead: indirect materials $9,000, indirect labor $21,000, and factory rent and utilities $30,000. Period cost: sales commissions $14,000.\n2. **Total the overhead.** $9,000 + $21,000 + $30,000 = $60,000.\n3. **Add direct labor and overhead.** $56,000 + $60,000 = $116,000.\n4. **Drop what does not belong.** Direct materials go into prime cost, not conversion cost, and the sales commissions belong to neither.\n\nThe answer is $116,000.\n\nDirect labor sits in both groupings. If a question gives prime cost and conversion cost and asks for total manufacturing cost, add them and subtract direct labor once, or you count it twice: $140,000 + $116,000 - $56,000 = $200,000 for Kodiak.",
+      "followups": [
+        "Would factory depreciation be part of conversion cost?",
+        "Is an overtime premium part of direct labor?",
+        "Why is overhead applied rather than traced to jobs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00076.mcq-explain-choices": 1,
+    "MCQ-BAR-00076.mcq-concept": 1,
+    "MCQ-BAR-00076.mcq-steps": 1
+  }
+}

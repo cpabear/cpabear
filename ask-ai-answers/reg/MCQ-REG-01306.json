@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01306",
+  "hash": "8a913af42b41",
+  "answers": [
+    {
+      "id": "MCQ-REG-01306.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Jordan's shares of positive QBI, W-2 wages, and UBIA are presumed to be zero. The partners compute the QBI deduction from the partnership's statement, and when the statement is missing, the unreported items are presumed to be zero.\n\n**Ordinary business income used as QBI.** This assumes a partner can fill the gap with the closest number on his K-1. QBI is not the same as ordinary business income: it subtracts separately stated business deductions such as §179 expense, and it leaves out investment items and the guaranteed payments a partner receives. The rule for missing information does not let Jordan substitute one figure for the other.\n\n**Kodiak takes the deduction instead.** A partnership never takes the QBI deduction. It is an owner-level deduction, and leaving out the statement does not move it to the entity.\n\n**Treated as a specified service business.** Whether the business is a specified service trade or business is one of the items the statement reports, but leaving the statement out does not change what kind of business Kodiak runs. The consequence falls on the unreported amounts.\n\n**Presumed to be zero.** This is the rule. If the entity fails to report an owner's share of QBI items, W-2 wages, and the unadjusted basis of qualified property, the owner's share of positive QBI, W-2 wages, and UBIA is presumed to be zero. With no positive QBI from Kodiak, Jordan loses his deduction from Kodiak's business. That is why a reviewer checks that the statement is attached and ties to the return before it is filed.",
+      "followups": [
+        "What does the QBI statement have to include?",
+        "How does QBI differ from ordinary business income?",
+        "Are guaranteed payments reported as W-2 wages on the statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01306.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who computes the §199A deduction for a pass-through business and what happens when the entity does not supply the information.\n\nThe idea: a partnership or S corporation does not take the QBI deduction. Its owners do, each on his or her own return, so the entity's job is to report what each owner needs. Without the entity's figures, an owner has nothing reliable to compute from, and the law does not let the owner guess.\n\nThe rule: the entity attaches a statement to each K-1 showing the owner's share of QBI items, W-2 wages, and the unadjusted basis of qualified property, and whether the business is a specified service trade or business. If the entity leaves these out, the owner's share of positive QBI, W-2 wages, and the basis of qualified property is presumed to be zero.\n\nApplied here: Kodiak's K-1s show ordinary business income but carry no statement. Jordan cannot treat his share of ordinary business income as QBI, because the two figures differ, and Kodiak cannot take the deduction for him. His shares of the unreported positive QBI, W-2 wages, and UBIA are presumed to be zero, so the reviewer makes sure Kodiak attaches the statement and that it ties to the return before filing.\n\nSee [Section 199A information for the owners](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#section-199a-information-for-the-owners).",
+      "followups": [
+        "Which items does QBI leave out?",
+        "Why are guaranteed payments not W-2 wages?",
+        "Does the §179 deduction reduce a partner's QBI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01306.mcq-explain-choices": 1,
+    "MCQ-REG-01306.mcq-concept": 1
+  }
+}

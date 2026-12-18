@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00371",
+  "hash": "a2c18ac03713",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00371.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. In a liquidating distribution, Alex's whole outside basis is used up in a fixed order: cash first, then inventory at Grizzly's basis, then whatever is left to the land.\n\n**$40,000.** This is the answer. Cash reduces Alex's basis from $90,000 to $90,000 - $20,000 = $70,000. The inventory takes Grizzly's $30,000 basis, leaving $70,000 - $30,000 = $40,000, all of which goes to the land, even though that exceeds Grizzly's $25,000 basis in it.\n\n**$50,000.** This is the land's FMV, the basis a shareholder takes in property received in a corporate liquidation. A partner takes no FMV basis; the partner's remaining outside basis carries over to the property.\n\n**$60,000.** This skips the cash and gives the land everything after the inventory: $90,000 - $30,000 = $60,000. Cash always comes out of outside basis first, before any basis is assigned to property.\n\n**$70,000.** This gives the land all of the basis left after the cash and skips the inventory. Inventory and unrealized receivables are served before other property, and they take the partnership's basis in them, here $30,000, never more.\n\nAlex recognizes no gain, because the $20,000 of cash is less than his basis, and no loss, because he received land, which is property other than cash, unrealized receivables, and inventory, and it absorbs the leftover basis. The inventory's $32,000 FMV is there to distract; inventory takes the partnership's basis, not its value.",
+      "followups": [
+        "What if Alex had received no land?",
+        "What if the cash had been $95,000?",
+        "Is gain on the inventory ordinary if Alex sells it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00371.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partner's outside basis is assigned in a liquidating distribution.\n\nWhen a distribution ends a partner's whole interest, his outside basis has nowhere else to go, so it must all land somewhere: in the property received, or, in narrow cases, as gain or loss. Unrealized receivables and inventory never take more than the partnership's basis in them, so the ordinary income built into them is preserved. Other property absorbs whatever is left, up or down.\n\nThe order:\n\n1. **Cash** reduces outside basis first. Cash beyond basis is gain.\n2. **Unrealized receivables and inventory** take the partnership's basis in them, never more.\n3. **Other property** takes all of the basis that remains, even if that exceeds the partnership's basis.\n\nA loss arises only when the partner receives nothing but cash, unrealized receivables, and inventory.\n\n| Alex's outside basis | Amount |\n|---|---:|\n| Before the distribution | $90,000 |\n| Less cash | (20,000) |\n| Left after cash | $70,000 |\n| To inventory, at Grizzly's basis | (30,000) |\n| To the land | $40,000 |\n\nThe land's basis is $40,000, $15,000 more than Grizzly's $25,000, because in a liquidation the partner's whole basis must be used. See [Liquidating Distributions](/tcp/entity-tax-compliance/partnerships#liquidating-distributions).",
+      "followups": [
+        "Why can't inventory take more than Grizzly's basis?",
+        "When does a liquidating partner recognize a loss?",
+        "How would this differ in a nonliquidating distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00371.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with outside basis.** $90,000; Grizzly has no liabilities, so there is no deemed cash.\n2. **Subtract the cash.** $90,000 - $20,000 = $70,000. The cash is less than basis, so there is no gain.\n3. **Assign basis to the inventory.** Grizzly's basis, $30,000. Its $32,000 FMV does not matter.\n4. **Find what is left.** $70,000 - $30,000 = $40,000.\n5. **Assign the rest to the land.** In a liquidation, other property takes all remaining basis: $40,000, more than Grizzly's $25,000.\n6. **Check for loss.** Alex received land, so no loss is possible; the land absorbs the remainder.\n\nAnswer: $40,000.\n\nWork a liquidating distribution as a waterfall: cash, then receivables and inventory at the partnership's basis, then everything else. Anything left at the bottom becomes the basis of the other property.",
+      "followups": [
+        "What if Grizzly's basis in the inventory were $80,000?",
+        "What if Alex also received a second parcel of land?",
+        "What if Alex's outside basis were $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00371.mcq-explain-choices": 1,
+    "MCQ-TCP-00371.mcq-concept": 1,
+    "MCQ-TCP-00371.mcq-steps": 1
+  }
+}

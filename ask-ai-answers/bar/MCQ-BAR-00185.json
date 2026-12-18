@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00185",
+  "hash": "386946ee03f8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00185.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $258,000. Labor is budgeted for the units Cub will produce, and production is sales plus desired ending inventory less beginning inventory: 20,000 + 4,500 - 3,000 = 21,500 units. Those take 21,500 × 0.5 = 10,750 hours, and 10,750 × $24 = $258,000.\n\n**$240,000.** This budgets labor for the 20,000 units to be sold: 20,000 × 0.5 × $24. Cub must also build finished goods inventory from 3,000 to 4,500 units, so it makes 1,500 more units than it sells.\n\n**$258,000.** This is the answer: 21,500 units × 0.5 hour × $24 = $258,000.\n\n**$294,000.** This adds the 4,500 units of desired ending inventory but does not subtract the 3,000 units already on hand, so it budgets production of 24,500 units: 24,500 × 0.5 × $24 = $294,000.\n\n**$322,500.** This prices each labor hour at $24 + $6 = $30: 10,750 × $30 = $322,500. The $6 is variable manufacturing overhead applied on labor hours, and it belongs in the manufacturing overhead budget, which would show 10,750 × $6 = $64,500.\n\nThe overhead rate is there to distract. It is driven by the same hours, but it is a separate budget.",
+      "followups": [
+        "What would the overhead budget show for these hours?",
+        "Why does inventory change the units produced?",
+        "What if beginning inventory were 5,000 units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00185.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the parts of the master budget link in sequence. Sales drive production, and production drives the materials, labor, and overhead budgets. So the labor budget cannot start from units sold; it starts from units produced.\n\nThe production budget allows for the inventory the company wants on hand at the end of the period:\n\nRequired production = Budgeted sales + Desired ending inventory - Beginning inventory\n\nThe direct labor budget then prices the hours needed:\n\nBudgeted labor cost = Units to produce × Labor hours per unit × Wage rate per hour\n\nFor Cub:\n\n| Budget | Computation | Result |\n|---|---|--:|\n| Production | 20,000 + 4,500 - 3,000 | 21,500 units |\n| Labor hours | 21,500 × 0.5 | 10,750 hours |\n| Direct labor cost | 10,750 × $24 | $258,000 |\n| Variable overhead (its own budget) | 10,750 × $6 | $64,500 |\n\nThe $6 rate is applied to the same 10,750 hours, which is why it appears in the stem, but it belongs to the manufacturing overhead budget, which separates fixed and variable costs so a flexible budget can be prepared later. Direct labor cost is $258,000. See [The Master Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#the-master-budget).",
+      "followups": [
+        "How does the materials budget use the production figure?",
+        "Why separate fixed and variable overhead costs?",
+        "Where does the labor budget feed into the cash budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00185.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the units to produce.** 20,000 to sell + 4,500 desired ending - 3,000 on hand = 21,500 units.\n2. **Find the labor hours.** 21,500 × 0.5 = 10,750 hours.\n3. **Price the hours at the wage rate.** 10,750 × $24 = $258,000.\n4. **Set the overhead rate aside.** The $6 per labor hour goes in the manufacturing overhead budget (10,750 × $6 = $64,500), not the labor budget.\n\nThe answer is $258,000.\n\nOn the exam, any budget for materials, labor, or overhead starts from units produced. Compute production first, even when the question asks only for a cost.",
+      "followups": [
+        "What if each unit took 0.6 direct labor hour?",
+        "What if Cub wanted 2,000 units at quarter end?",
+        "How would a learning curve change this labor budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00185.mcq-explain-choices": 1,
+    "MCQ-BAR-00185.mcq-concept": 1,
+    "MCQ-BAR-00185.mcq-steps": 1
+  }
+}

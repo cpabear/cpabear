@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01150",
+  "hash": "9516fda97c74",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01150.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The assumptions provide a reasonable basis for the forecast.\" An examination of prospective financial information under AT-C 305 ends in an opinion on two things: whether the forecast is presented in conformity with the AICPA's presentation guidelines, and whether the underlying assumptions provide a reasonable basis for it.\n\n**The assumptions provide a reasonable basis for the forecast.** This is the answer. It is half of the examination opinion; the other half addresses conformity with the AICPA guidelines, which Panda's presentation follows.\n\n**The forecast is presented fairly in accordance with GAAP.** GAAP governs historical statements. A forecast is measured against the AICPA's presentation guidelines and the reasonableness of its assumptions.\n\n**The forecasted results will be achieved in all material respects.** No practitioner can promise future results. The report instead warns that actual results will usually differ from the forecast and that the differences may be material.\n\n**Use of this report is restricted to parties negotiating with Panda.** That restriction applies to a projection, which rests on a hypothetical assumption. Panda's forecast assumes 6% growth under current market conditions, the conditions it expects, so it is suitable for general use, including a public offering document.",
+      "followups": [
+        "What if the forecast assumed Panda builds a new plant?",
+        "How would a compilation report on this forecast differ?",
+        "Could Panda get a review of the forecast for less cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01150.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what an examination of prospective financial information reports on. A forecast looks forward, so it cannot be judged the way historical statements are, against GAAP. Instead, an examination under AT-C 305 answers two questions:\n\n1. Is the forecast presented in conformity with the **AICPA presentation guidelines**?\n2. Do the underlying **assumptions provide a reasonable basis** for the forecast? (For a projection, the question is asked given the hypothetical assumptions.)\n\nThe report also warns that actual results will usually differ from the forecast and that the differences may be material, because no one can promise the future.\n\n| Statement | In a forecast examination report? |\n|---|---|\n| The assumptions provide a reasonable basis | Yes |\n| Presented fairly in accordance with GAAP | No: GAAP is for historical statements |\n| The results will be achieved | No: the report warns that actual results usually differ |\n| Restricted to parties negotiating directly | No: that is for a projection |\n\nPanda's forecast assumes 6% sales growth under current market conditions, the conditions it expects, so it is a forecast and is suitable for general use in a public offering. The examination report states that the assumptions provide a reasonable basis for the forecast. See [Prospective Financial Statements](/aud/attestation-and-review-engagements/attestation-engagements#prospective-financial-statements).",
+      "followups": [
+        "How does the opinion change for a projection?",
+        "Who may receive a forecast examination report?",
+        "Must the CPA be independent to examine the forecast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01150.mcq-explain-choices": 1,
+    "MCQ-AUD-01150.mcq-concept": 1,
+    "MCQ-AUD-01150.mcq-remember": 1
+  }
+}

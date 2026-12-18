@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00675",
+  "hash": "6f38735057a1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00675.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Because Grizzly does not intend to sell the bond and will not need to, only the credit loss goes to earnings. The credit loss is amortized cost less the present value of the expected cash flows, $500,000 - $470,000 = $30,000, which is within the $500,000 - $420,000 = $80,000 by which amortized cost exceeds fair value, so all of it is recognized, through an allowance.\n\n**$0.** This sends the whole decline to other comprehensive income because Grizzly will not sell. Not selling keeps only the noncredit part out of earnings. When the expected cash flows fall short of amortized cost, the credit loss goes to earnings whatever the entity's intent.\n\n**$30,000.** This is the answer, computed above.\n\n**$50,000.** This is the part of the decline not caused by credit, $470,000 - $420,000 = $50,000, which goes to other comprehensive income. The two pieces are reversed.\n\n**$80,000.** This puts the entire decline to fair value in earnings. That happens only if Grizzly intends to sell the bond or more likely than not will be required to sell it before it recovers its amortized cost. The minutes, the cash flow forecast, and management's representation all point the other way.\n\nThe 5% interest rate is there to distract. The present value of the expected cash flows is given, so the coupon is not needed.",
+      "followups": [
+        "What if Grizzly's committee had voted to sell the bond?",
+        "How does the auditor test the expected cash flows?",
+        "What would cap the credit loss below $30,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00675.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When an available-for-sale debt security's fair value falls below its amortized cost, management decides how much of the decline belongs in earnings, and the auditor needs evidence for that decision. The answer turns on two things: the entity's intent, and what caused the decline.\n\nThe rule:\n\n- **Intends to sell, or more likely than not will be required to sell before recovery:** the entire decline to fair value goes to earnings.\n- **Otherwise:** only the credit loss goes to earnings, through an allowance. The credit loss is amortized cost less the present value of the cash flows expected to be collected, discounted at the security's effective interest rate, but never more than amortized cost less fair value. The rest of the decline goes to other comprehensive income.\n\nFor Grizzly:\n\n| Piece | Computation | Where it goes |\n|---|---|---|\n| Total decline | $500,000 - $420,000 = $80,000 | Split below |\n| Credit loss | $500,000 - $470,000 = $30,000 | Earnings |\n| Remainder | $80,000 - $30,000 = $50,000 | Other comprehensive income |\n\nThe auditor supports intent with investment committee minutes, inquiry, and a written representation, and checks for a forced sale in cash flow forecasts, debt maturities, and covenants. Here all of them show that Grizzly will hold the bond, and the auditor has tested the $470,000, so the auditor expects $30,000 of credit loss in earnings. See [Credit Losses on Debt Securities](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#credit-losses-on-debt-securities).",
+      "followups": [
+        "What evidence suggests Grizzly may be forced to sell?",
+        "Why is the credit loss capped at the fair value decline?",
+        "How are expected cash flows tested as an estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00675.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the total decline.** Amortized cost less fair value: $500,000 - $420,000 = $80,000.\n2. **Check intent and a forced sale.** The minutes, the cash flow forecast, and management's representation show Grizzly neither intends to sell nor will need to. So only the credit loss goes to earnings.\n3. **Compute the credit loss.** Amortized cost less the present value of expected cash flows: $500,000 - $470,000 = $30,000.\n4. **Apply the limit.** The credit loss cannot exceed the $80,000 decline. $30,000 is less, so all of it is recognized.\n5. **Send the rest to OCI.** $80,000 - $30,000 = $50,000 goes to other comprehensive income.\n\nGrizzly recognizes a $30,000 credit loss in earnings for Year 1.\n\nOn the exam, settle intent first. If the entity intends to sell or likely must sell, stop at step 1: the whole decline goes to earnings. Only otherwise do you split it.",
+      "followups": [
+        "What if the expected cash flows were worth $400,000?",
+        "Why isn't the 5% coupon used in the computation?",
+        "What changes if Grizzly must sell to repay debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00675.mcq-explain-choices": 1,
+    "MCQ-AUD-00675.mcq-concept": 1,
+    "MCQ-AUD-00675.mcq-steps": 1
+  }
+}

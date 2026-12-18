@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00059",
+  "hash": "916215f6f3b4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00059.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the salary of the Mixing Department supervisor. Direct and indirect describe a cost's link to a cost object, so the same cost can be direct to the department and indirect to the flavors it works on.\n\n**Cream added to each batch of a flavor.** Cream can be traced to the batches of each flavor, so it is a direct cost of the flavor as well as of the department. It fails the \"indirect to each flavor\" half.\n\n**Rent on the factory that both departments share.** Rent supports Mixing and Freezing together, so even the Mixing Department cannot claim it outright. It is indirect to both cost objects and has to be allocated, so it fails the \"direct to Mixing\" half.\n\n**Depreciation of the Freezing Department's equipment.** This belongs to the wrong department. It is a direct cost of Freezing, not of Mixing, and it is indirect to each flavor.\n\n**Salary of the Mixing Department supervisor.** This is the answer. The whole salary belongs to the Mixing Department, which makes it direct to that department. But the supervisor oversees every flavor at once, so no single flavor can be charged with the salary except by allocation, which makes it indirect to each flavor.",
+      "followups": [
+        "Can a fixed cost be a direct cost?",
+        "How would Polar allocate the supervisor's salary to flavors?",
+        "Would the salary go away if Polar dropped one flavor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00059.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the idea that \"direct\" and \"indirect\" are not properties of a cost on its own. They describe a cost's relationship to a **cost object**, the product, department, or activity being costed.\n\nA **direct cost** can be traced to the cost object economically and conveniently. An **indirect cost** cannot, so it has to be allocated. The chapter's example is a department manager's salary: direct to the department, indirect to each product the department makes. When a company costs more than one kind of object, as Polar costs both its departments and its flavors, each cost gets a separate classification for each object.\n\n| Cost | Mixing Department | Each flavor |\n|---|---|---|\n| Cream in each batch | Direct | Direct |\n| Shared factory rent | Indirect | Indirect |\n| Freezing equipment depreciation | Not a Mixing cost (direct to Freezing) | Indirect |\n| Mixing supervisor's salary | Direct | Indirect |\n\nOnly the supervisor's salary has the combination the question asks for. It exists entirely because of the Mixing Department, but every flavor passes through Mixing under the same supervisor, so the salary cannot be traced to any one flavor. See [Direct and Indirect Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#direct-and-indirect-costs).",
+      "followups": [
+        "Why is cream direct to both cost objects?",
+        "Is a direct cost always a variable cost?",
+        "What is the cost object in a segment income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00059.mcq-explain-choices": 1,
+    "MCQ-BAR-00059.mcq-concept": 1,
+    "MCQ-BAR-00059.mcq-remember": 1
+  }
+}

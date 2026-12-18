@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01285",
+  "hash": "a208d707f0be",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01285.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $66,000; $90,000. A right-of-use asset is tested for impairment like property and equipment, and the write-down reduces the asset only, never the lease liability.\n\n**$36,000; $90,000.** This writes the asset down to the $60,000 of undiscounted cash flows: $96,000 - $60,000. Undiscounted cash flows only decide whether the asset is recoverable. Once it fails that test, it is written down to fair value.\n\n**$60,000; $90,000.** This measures the loss from the lease liability: $90,000 - $30,000. The loss compares the asset's own carrying amount, $96,000, with its fair value. The asset is above the liability here because the payments fall each year, so Polar has prepaid rent.\n\n**$66,000; $24,000.** The loss is $66,000, but this also takes it off the lease liability. The liability is the present value of the remaining payments, and closing the store does not change what Polar owes.\n\n**$66,000; $90,000.** This is the answer. The $60,000 of undiscounted cash flows is below the $96,000 carrying amount, so the asset is impaired. It is written down to its $30,000 fair value, a loss of $96,000 - $30,000 = $66,000, and the liability stays at $90,000.\n\nAfter the impairment, Polar's lease cost each year is amortization of the $30,000 asset plus interest on the $90,000 liability at 6%, so the cost is front-loaded, like a finance lease's.",
+      "followups": [
+        "What would Polar's lease cost be in Year 4?",
+        "Why is the asset larger than the liability before impairment?",
+        "What if the undiscounted cash flows were $100,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01285.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests impairment of a right-of-use asset. The asset is the lessee's right to use the store; the liability is its promise to pay. Closing the store can make the right worth much less, but it does not reduce what the lessee owes.\n\nThe rule: a right-of-use asset is a long-lived asset, tested for impairment under the same rules as property and equipment. When events suggest its carrying amount may not be recoverable, the lessee compares the undiscounted cash flows of the asset group with its carrying amount. If they fall short, it writes the asset down to fair value. Impairment reduces the right-of-use asset only; the lease liability still equals the present value of the remaining payments. For an operating lease, cost after an impairment is amortization of the remaining asset plus interest on the liability, so it is no longer straight-line.\n\nApplied to Polar: the decision to close the store triggers the test. The $60,000 of undiscounted cash flows is below the $96,000 carrying amount, so the asset is impaired. It is written down to its $30,000 fair value, a $66,000 loss, and the $90,000 lease liability is unchanged.\n\nThe chapter covers this in [Impairment of the ROU Asset](/far/special-topics-and-transactions/lease-accounting#impairment-of-the-rou-asset).",
+      "followups": [
+        "How is lease cost computed after the impairment?",
+        "What journal entry records the impairment?",
+        "Is a finance lease asset tested the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01285.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test recoverability.** Compare the undiscounted cash flows with the carrying amount: $60,000 is less than $96,000, so the asset is not recoverable.\n2. **Measure the loss.** Write the asset down to fair value: $96,000 - $30,000 = $66,000.\n3. **Record it against the asset only.**\n\n   ```journal\n   Dec 31\n   Dr. Impairment loss[lo] 66,000\n   Cr. Right-of-use asset[a] 66,000\n   ```\n\n4. **Leave the liability alone.** It is still the present value of the remaining payments: $90,000.\n\nThe answer is $66,000; $90,000. On the exam, use undiscounted cash flows only to decide whether there is a loss, and fair value to measure it.",
+      "followups": [
+        "What if fair value were above the carrying amount?",
+        "Does the 6% rate matter after the impairment?",
+        "How is lease cost split after the write-down?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01285.mcq-explain-choices": 1,
+    "MCQ-FAR-01285.mcq-concept": 1,
+    "MCQ-FAR-01285.mcq-steps": 1
+  }
+}

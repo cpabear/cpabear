@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00169",
+  "hash": "80fa863531c5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00169.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is system review; at least every three years. Honeycomb & Hollow performs audits, so its AICPA peer review is a system review, and it audits 40 issuers, which is 100 or fewer, so the PCAOB inspects it at least every three years.\n\n**Engagement review; at least every three years.** The inspection half is right, but the peer review type is wrong. An engagement review is for firms whose highest level of service is reviews, compilations, or agreed-upon procedures. The firm's reviews and compilations do not decide the type, because its highest level of service is audits.\n\n**System review; annually.** The peer review type is right, but annual PCAOB inspections apply to firms that audit more than 100 issuers. With 40 issuer audit clients, the firm is inspected at least every three years.\n\n**System review; at least every three years.** This is the answer. A system review covers the firm's whole quality management system and is the type for firms that perform audits or examinations. And because 40 is not more than 100, the PCAOB's minimum is once every three years.\n\n**None, because of PCAOB inspection; at least every three years.** PCAOB inspection does not replace peer review. The firm's partners are AICPA members, and firms that audit issuers are inspected by the PCAOB in addition to undergoing peer review.\n\nThe 200 nonissuer audits are there to distract. The number of nonissuer clients changes neither half: the firm's highest level of service sets the peer review type, and only the count of issuer clients sets the inspection cycle.",
+      "followups": [
+        "What does a system review actually examine?",
+        "How does peer review feed the firm's monitoring?",
+        "Would the answer change with 150 issuer clients?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00169.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two outside checks on a firm's quality management: AICPA peer review and PCAOB inspection.\n\nThe idea: a firm's own inspections are not the only source of information about whether its system works. Outsiders look too, and their findings feed the same monitoring and remediation process.\n\nThe two checks turn on two different facts about the firm:\n\n| Outside check | What decides it | Result |\n|---|---|---|\n| AICPA peer review, for AICPA members' firms that perform accounting and auditing work | The firm's highest level of service | Audits or examinations: a system review of the whole quality management system. Reviews, compilations, or agreed-upon procedures at most: an engagement review |\n| PCAOB inspection, for firms that audit issuers | The number of issuers the firm audits | More than 100: annually. 100 or fewer: at least every three years |\n\nThe two are not alternatives. A firm that audits issuers is inspected by the PCAOB in addition to undergoing peer review.\n\nApplied to Honeycomb & Hollow: its highest level of service is audits, so it has a system review, even though it also does reviews and compilations. It audits 40 issuers, 100 or fewer, so the PCAOB inspects it at least every three years. The answer is system review; at least every three years. See [Monitoring and Remediation](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#monitoring-and-remediation).",
+      "followups": [
+        "What kind of firm gets an engagement review?",
+        "Why doesn't PCAOB inspection replace peer review?",
+        "How does the firm's own inspection program select engagements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00169.mcq-explain-choices": 1,
+    "MCQ-AUD-00169.mcq-concept": 1,
+    "MCQ-AUD-00169.mcq-remember": 1
+  }
+}

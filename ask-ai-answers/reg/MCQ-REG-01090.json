@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01090",
+  "hash": "fdd592282b6c",
+  "answers": [
+    {
+      "id": "MCQ-REG-01090.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $325. An employee discount on merchandise is excluded only up to the employer's gross profit percentage of the customer price, and a discount on investment property is never excluded.\n\n**$0.** This treats both discounts as fully excluded. The merchandise exclusion has a ceiling, and the coins do not qualify at all.\n\n**$125.** This handles the television correctly but treats the gold coins as ordinary merchandise, whose $200 discount would fall within 25% × $2,000 = $500. The §132 discount exclusion never applies to real estate or investment property such as gold coins, even when the employer sells them to customers.\n\n**$200.** This taxes the coins but excludes the whole $500 discount on the television. The excluded discount on merchandise cannot exceed 25% × $1,500 = $375.\n\n**$325.** This is the answer. The television discount of $1,500 - $1,000 = $500 exceeds the $375 limit by $125, and the full $200 discount on the coins is income: $125 + $200 = $325.\n\nA quick check on the television: the limit lets Panda sell to employees at its cost but not below it. Omar paid $1,000 for an item that cost Panda $1,125, so the $125 below cost is exactly the taxable part.",
+      "followups": [
+        "What if Panda's gross profit percentage were 40%?",
+        "How are discounts on services limited?",
+        "Would a discount on Panda's own stock be excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01090.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the qualified employee discount, one of the §132 fringe benefits. The idea is that an employer can pass along what it gives up when it sells to its own workers, but no more.\n\nThe rule sets a ceiling on the excluded discount:\n\n- **Merchandise:** the employer's gross profit percentage times the price charged to customers. In effect, the employer may sell to employees at its cost but not below it.\n- **Services:** 20% of the price charged to customers.\n\nAnything above the ceiling is taxable wages. The exclusion covers only property or services the employer offers to customers in the line of business where the employee works, and never real estate or investment property such as stock or gold coins.\n\nFor Omar, the television's ceiling is 25% × $1,500 = $375. His $500 discount exceeds it by $125, which is also the amount by which he paid less than Panda's $1,125 cost. The gold coins are investment property, so the whole $200 discount is wages, even though Panda sells them to customers. Omar includes $125 + $200 = $325.\n\nSee [Qualified Employee Discounts](/reg/taxation-of-individuals/gross-income#qualified-employee-discounts).",
+      "followups": [
+        "What is a no-additional-cost service?",
+        "What if Omar worked in a different Panda business?",
+        "Would a 15% discount on a service be taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01090.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the television's limit.** 25% × $1,500 = $375.\n2. **Compute the television discount.** $1,500 - $1,000 = $500.\n3. **Find the taxable excess.** $500 - $375 = $125.\n4. **Classify the coins.** Gold bullion coins are investment property, so no exclusion applies.\n5. **Compute the coin discount.** $2,000 - $1,800 = $200, all taxable.\n6. **Add.** $125 + $200 = $325.\n\nThe answer is $325. On the exam, first ask whether the item can qualify at all, then apply the gross profit or 20% ceiling.",
+      "followups": [
+        "What if Omar paid $1,200 for the television?",
+        "Does Panda's $1,125 cost ever matter directly?",
+        "How would a 30% discount on a repair service work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01090.mcq-explain-choices": 1,
+    "MCQ-REG-01090.mcq-concept": 1,
+    "MCQ-REG-01090.mcq-steps": 1
+  }
+}

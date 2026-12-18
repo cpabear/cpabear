@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00844",
+  "hash": "ba97625e3b43",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00844.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to consider the conditions together, then evaluate management's plans. The auditor weighs conditions and events in the aggregate, and if together they raise substantial doubt, it evaluates management's plans before reaching any conclusion about the doubt or the report.\n\n**Add a going concern section, because the conditions raise substantial doubt.** This jumps to the end. A going concern section comes only after the auditor has evaluated management's plans and concluded that substantial doubt remains and is adequately disclosed. That evaluation has not happened yet, and good plans could still alleviate the doubt.\n\n**Consider the conditions together, then evaluate management's plans.** This is the answer. The minutes show the loss of a customer that provided 35% of sales and a supplier's demand for cash on delivery, and analytical procedures show a second year of negative operating cash flows. Each is on the list of conditions that may raise substantial doubt. The auditor weighs them together, and if they raise substantial doubt, it evaluates management's plans to deal with them.\n\n**Conclude that no doubt exists, since no single condition is decisive.** No single condition is decisive, which is exactly why the auditor considers them in the aggregate. Three serious conditions at once may well raise substantial doubt even if none would alone.\n\n**Express a qualified opinion, because the conditions are material.** Conditions that raise doubt are neither misstatements nor scope limitations, so they do not by themselves modify the opinion. Even if substantial doubt remains, an adequately disclosed doubt leads to an unmodified opinion with a going concern section.\n\nBear's twenty years of on-time dividends are there to distract. A past record does not offset current conditions, and dividends in arrears, not dividends paid, are the warning sign.",
+      "followups": [
+        "What should management's plans show to alleviate the doubt?",
+        "Which of these conditions belongs to which group?",
+        "What if management has made no evaluation yet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00844.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of the going concern evaluation, from spotting conditions to reporting.\n\nThe steps run in sequence:\n\n1. **Procedures surface conditions.** Going concern problems usually show up in work the auditor is already doing, such as analytical procedures, reading minutes, the review of subsequent events, and the review of debt agreements.\n2. **Conditions are weighed in the aggregate.** No single condition automatically means substantial doubt exists; the auditor considers them together to decide whether they raise substantial doubt.\n3. **Management's plans are evaluated.** If substantial doubt is raised, the auditor evaluates whether it is probable the plans will be effectively implemented and probable they will mitigate the conditions within the look-ahead period.\n4. **The auditor concludes and reports.** If doubt remains and the disclosure is adequate, the opinion is unmodified with a going concern section (nonissuer). If the plans alleviate it, there is no section, though the disclosures are still evaluated.\n\nBear's auditor is between steps 1 and 2. Reading minutes revealed the loss of a principal customer (35% of sales), an external matter, and a supplier's demand for cash on delivery, a denial of usual trade credit. Analytical procedures showed negative operating cash flows for a second year, a negative trend. The next move is to weigh them together and, if they raise substantial doubt, evaluate management's plans. Adding a section or modifying the opinion skips steps 3 and 4. See [Conditions and Events That May Raise Substantial Doubt](/aud/completing-the-audit-and-reporting/going-concern#conditions-and-events-that-may-raise-substantial-doubt).",
+      "followups": [
+        "What makes a plan alleviate substantial doubt?",
+        "How does the auditor report if doubt remains?",
+        "Which procedures usually surface going concern problems?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00844.mcq-explain-choices": 1,
+    "MCQ-AUD-00844.mcq-concept": 1,
+    "MCQ-AUD-00844.mcq-remember": 1
+  }
+}

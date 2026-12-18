@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01000",
+  "hash": "60aa2538a5bc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01000.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,800. Organization costs get an immediate deduction of up to $5,000, reduced by the amount by which they exceed $50,000, and the rest is amortized over 180 months from the month the partnership begins business. Syndication costs are never deducted.\n\n**$0.** This treats the phase-out as eliminating the whole deduction. At $56,000 of organization costs, the immediate $5,000 deduction is gone, but the costs are still amortized. Only a timely election to capitalize them would stop the amortization, and Bear did not make one.\n\n**$2,800.** This is the answer. The organization costs are $38,000 + $14,000 + $4,000 = $56,000. The immediate deduction is $5,000 - $6,000, which cannot go below zero, so all $56,000 is amortized: $56,000 × 9 / 180 = $2,800 for April through December.\n\n**$3,500.** This amortizes the $9,000 of printing and the $5,000 of registration fees along with the organization costs: $70,000 × 9 / 180. Those are costs of selling interests in the partnership, syndication costs, which are neither deducted nor amortized.\n\n**$7,550.** This takes the full $5,000 immediate deduction and amortizes the other $51,000: $5,000 + $51,000 × 9 / 180 = $5,000 + $2,550. The $5,000 shrinks dollar for dollar once organization costs pass $50,000, and at $56,000 nothing is left.\n\n| Cost | Kind | Treatment |\n|---|---|---|\n| Legal fees for the agreement | Organization | Amortized |\n| Accounting fees for the books | Organization | Amortized |\n| State filing fees | Organization | Amortized |\n| Printing the offering memorandum | Syndication | Never deducted |\n| Registration fees | Syndication | Never deducted |",
+      "followups": [
+        "What if organization costs were $52,000 instead?",
+        "Can a partnership choose to capitalize organization costs?",
+        "When does amortization begin for a new partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01000.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests §709, which sorts a new partnership's start-up spending into two kinds. The idea: costs of creating the partnership, such as drafting its agreement, are a business cost that can be recovered over time. Costs of raising its capital, such as selling interests to investors, are never recovered.\n\nThe rule:\n\n- **Organization costs**, such as legal fees for the partnership agreement, accounting fees to set up the books, and state filing fees, may be deducted up to $5,000 in the year business begins. The $5,000 falls dollar for dollar by the amount by which total organization costs exceed $50,000. The rest is amortized evenly over 180 months, starting with the month business begins. The partnership is treated as electing this unless it chooses on a timely return to capitalize the costs.\n- **Syndication costs**, such as brokers' commissions, registration fees, and printing an offering memorandum, are neither deducted nor amortized.\n\nBear's organization costs are $56,000, $6,000 over $50,000, which wipes out the immediate deduction. All $56,000 is amortized from April: $56,000 × 9 / 180 = $2,800 for 2026. The $14,000 of printing and registration fees is syndication cost and is never deducted.\n\nSee [Organization and Syndication Costs](/tcp/entity-tax-compliance/partnerships#organization-and-syndication-costs).",
+      "followups": [
+        "How much would Bear amortize in a full year?",
+        "Are brokers' commissions for selling interests ever deductible?",
+        "What if Bear had begun business on January 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01000.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the costs.** Organization: $38,000 + $14,000 + $4,000 = $56,000. Syndication: $9,000 + $5,000 = $14,000, never deducted.\n2. **Figure the immediate deduction.** $5,000 - ($56,000 - $50,000) = $5,000 - $6,000, which stops at $0.\n3. **Find the amount to amortize.** $56,000 - $0 = $56,000.\n4. **Count the months.** Business began April 1, so April through December is 9 months.\n5. **Amortize.** $56,000 × 9 / 180 = $2,800.\n6. **Add.** $0 + $2,800 = $2,800.\n\nBear deducts $2,800 for 2026. On the exam, separate organization costs from syndication costs before applying the $50,000 threshold.",
+      "followups": [
+        "How much would Bear deduct in 2027?",
+        "What if the organization costs totaled $45,000?",
+        "Is a fee for drafting the partnership agreement an organization cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01000.mcq-explain-choices": 1,
+    "MCQ-TCP-01000.mcq-concept": 1,
+    "MCQ-TCP-01000.mcq-steps": 1
+  }
+}

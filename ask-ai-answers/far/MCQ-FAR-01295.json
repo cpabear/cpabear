@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01295",
+  "hash": "95b5387aae7e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01295.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39,500. Correcting a material error in prior statements is a prior period adjustment to beginning retained earnings, and under intraperiod tax allocation its tax effect goes to equity with it.\n\n**$0.** This puts the correction through Year 2 income, as for a change in estimate. An error in previously issued statements is corrected through beginning retained earnings, not current income.\n\n**$10,500.** This is the tax effect alone: the missed depreciation made Year 1 tax $50,000 × 21% = $10,500 too high, and Bear will recover it on the amended return. That amount reduces the charge to retained earnings; it is not the charge.\n\n**$39,500.** This is the answer. The $50,000 of depreciation, less its $10,500 tax effect, is charged to January 1, Year 2, retained earnings: $50,000 - $10,500 = $39,500.\n\n**$50,000.** This charges retained earnings with the depreciation before tax and leaves the $10,500 tax benefit to fall into Year 2 income tax expense. Tax follows the item that caused it, so the benefit goes to retained earnings too.\n\n```journal\nJan 1, Year 2\nDr. Retained earnings[e] 39,500\nDr. Income tax refund receivable[a] 10,500\n    Cr. Accumulated depreciation[ca] 50,000\n```\n\nThe $700,000 of Year 2 pretax income bears its own tax in Year 2 income tax expense and has no part in the adjustment.",
+      "followups": [
+        "How is tax on discontinued operations reported?",
+        "Where does the tax on an unrealized AFS gain go?",
+        "Why isn't the tax effect in Year 2 income tax expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01295.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests intraperiod tax allocation. A year's total tax is not reported as one amount: it is assigned to the items that caused it, so each item is reported with its own tax effect.\n\nThe rule: income from continuing operations carries its own tax, shown as income tax expense. Discontinued operations are reported net of tax. Items of other comprehensive income are reported net of tax or with their tax shown within OCI. The tax on items charged or credited directly to equity, such as a prior period adjustment, goes to equity with them.\n\nBear's missed depreciation is a prior period adjustment. It overstated Year 1 income by $50,000 in both the books and the return, so Year 1 tax was $50,000 × 21% = $10,500 too high, and Bear will get that back on its amended return. The adjustment to January 1, Year 2, retained earnings is the error net of its tax: $50,000 - $10,500 = $39,500. The $10,500 goes to retained earnings with the error, not to Year 2 income tax expense, which bears only the tax on Year 2 continuing operations.\n\nSee [Intraperiod Tax Allocation](/far/special-topics-and-transactions/accounting-for-income-taxes#intraperiod-tax-allocation).",
+      "followups": [
+        "How is a discontinued operations loss reported net of tax?",
+        "What tax is charged to OCI for an AFS gain?",
+        "Why is tax on continuing operations computed first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01295.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the item.** A material error in the Year 1 statements, corrected in Year 2, is a prior period adjustment to beginning retained earnings.\n2. **Find its pretax effect.** The missed depreciation overstated Year 1 income by $50,000.\n3. **Find its tax effect.** The return was overstated too, so Year 1 tax was too high by $50,000 × 21% = $10,500, recoverable on the amended return.\n4. **Net them.** $50,000 - $10,500 = $39,500.\n5. **Place it.** Charge $39,500 to January 1, Year 2, retained earnings, with the tax effect allocated to equity, not to Year 2 tax expense.\n\nThe decrease is $39,500. On the exam, report any item outside continuing operations net of its own tax.",
+      "followups": [
+        "What journal entry corrects Bear's error?",
+        "How would the answer change at a 25% tax rate?",
+        "How is Bear's Year 2 income tax expense computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01295.mcq-explain-choices": 1,
+    "MCQ-FAR-01295.mcq-concept": 1,
+    "MCQ-FAR-01295.mcq-steps": 1
+  }
+}

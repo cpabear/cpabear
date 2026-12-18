@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00376",
+  "hash": "220abf6bd80f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00376.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the fingerprint templates that identify staff at the door. Biometric data processed to identify a person uniquely is a special category of personal data, which may be processed only under narrow conditions.\n\n**Bank account numbers used to pay their monthly salaries.** Financial data is sensitive in everyday terms, and a leak would hurt, but the GDPR does not list it as a special category. It is ordinary personal data, protected by the usual principles.\n\n**Fingerprint templates that identify staff at the door.** This is the answer. Sun Bear uses the templates to recognize each employee uniquely at the door, which makes them biometric data processed to identify a person. That puts them among the special categories, alongside health, genetic, and racial or ethnic origin data, which may be processed only under narrow conditions.\n\n**Home addresses and personal mobile phone numbers.** Contact details are personal data: they relate to identified people. But they are not a special category.\n\n**Annual salaries and the ratings from performance reviews.** Pay and performance data are personal data that an employer must protect, and employees may care about them a great deal. Still, they are not among the special categories.\n\nThe 120 employees are there to set the scene; the number does not affect which data is a special category.",
+      "followups": [
+        "Which principle requires securing the fingerprint templates?",
+        "Is genetic data a special category too?",
+        "Is health data from sick leave records a special category?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00376.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the GDPR's special categories of personal data.\n\nThe idea: all personal data is protected, but some kinds of data can do particular harm if misused, because they expose who a person is at the deepest level or invite discrimination. The GDPR singles these out as **special categories** and allows them to be processed only under narrow conditions.\n\nThe special categories are:\n\n- health data;\n- genetic data;\n- biometric data used to identify a person uniquely;\n- racial or ethnic origin;\n- political opinions;\n- religious or philosophical beliefs;\n- trade union membership; and\n- sex life or sexual orientation.\n\nEverything else that relates to an identified or identifiable person is ordinary **personal data**: still protected by the principles and the data subject rights, but without the special category's extra restrictions.\n\n| Sun Bear's employee data | Category |\n|---|---|\n| Bank account numbers | Ordinary personal data |\n| Fingerprint templates used to identify staff at the door | Special category: biometric data |\n| Home addresses and mobile numbers | Ordinary personal data |\n| Salaries and performance ratings | Ordinary personal data |\n\nOnly the fingerprint templates fall in a special category. See [Key Concepts](/isc/regulations-standards-and-frameworks/#key-concepts).",
+      "followups": [
+        "Is pseudonymized data still personal data?",
+        "How does the GDPR define personal data?",
+        "Would a staff member's religion recorded for holidays be special?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00376.mcq-explain-choices": 1,
+    "MCQ-ISC-00376.mcq-concept": 1,
+    "MCQ-ISC-00376.mcq-remember": 1
+  }
+}

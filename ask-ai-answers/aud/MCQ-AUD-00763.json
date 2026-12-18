@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00763",
+  "hash": "771d648fae7b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00763.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a write-down of discontinued goods that sold in January, Year 2. Evidence from events up to the report date is useful when the events happen in that window and reflect conditions that existed at the balance sheet date, and the January sales meet both tests.\n\n**The fair value of listed equity securities at December 31, Year 1.** Fair value reflects market conditions on the measurement date. A price change in Year 2 reflects new conditions, so it says little about the December 31 value, which the auditor tests against year-end prices instead.\n\n**A write-down of discontinued goods that sold in January, Year 2.** This is the answer. The goods were already discontinued at year-end, and the January sale prices show what they could actually be sold for. That is direct evidence of their net realizable value at December 31 and of whether the write-down is large enough.\n\n**The benefit obligation of Panda's defined benefit pension plan.** A pension obligation plays out over decades. Events in the few months before the March report date reveal almost nothing about the outcome.\n\n**A reserve for five-year warranties on products sold in Year 1.** Claims on five-year warranties arrive over five years, and only a sliver of them is known by the report date. A few months of claims cannot confirm the reserve.",
+      "followups": [
+        "What if the goods sold above their carrying amount?",
+        "How does the auditor tell a new condition from a year-end one?",
+        "Which other events after year-end make good evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00763.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the first way to respond to an estimate, obtaining evidence from events up to the date of the auditor's report, actually works.\n\nSometimes the answer to an estimate arrives before the audit ends. If inventory written down at year-end sells in February, or a lawsuit settles before the report date, the event provides direct evidence about the year-end amount. It is often the most efficient approach, but only for some estimates. Events are good evidence when two things are true:\n\n1. They are expected to happen between year-end and the report date.\n2. They reflect conditions that existed at the balance sheet date.\n\n| Estimate | Happens by March? | Reflects a year-end condition? | Useful? |\n|---|---|---|---|\n| Discontinued goods sold in January | Yes | Yes: the goods were already discontinued | Yes |\n| Pension benefit obligation | No: plays out over decades | Not the issue | No |\n| Five-year warranty reserve | Only a sliver | Not the issue | No |\n| Fair value of listed securities | Yes, prices move daily | No: later prices reflect new conditions | No |\n\nThe two failures are different. Long-horizon estimates fail the first test, because too little of the outcome is known in time. Fair value fails the second, because it is defined by market conditions on the measurement date, so a February price is evidence about February.\n\nPanda's discontinued goods pass both tests. Their January selling prices show what they were worth at year-end. See [Using Events After Year-End](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#using-events-after-year-end).",
+      "followups": [
+        "How would the auditor audit the pension obligation instead?",
+        "Do January collections help with the allowance for credit losses?",
+        "What if a customer went bankrupt after a January fire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00763.mcq-explain-choices": 1,
+    "MCQ-AUD-00763.mcq-concept": 1,
+    "MCQ-AUD-00763.mcq-remember": 1
+  }
+}

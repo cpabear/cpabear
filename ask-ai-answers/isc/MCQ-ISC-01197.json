@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01197",
+  "hash": "4dec4125801d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01197.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a design deficiency for January through September. For nine months no control addressed malware in uploaded files, and installing a tool in October does not erase that part of the period.\n\n**As a design deficiency for January through September.** This is the answer. A design deficiency exists when a control needed to meet a criterion is missing. Before October, Polar had no scanning and nothing else addressing the risk, so its controls could not meet CC6.8 however well everything else was performed. Unless another control covered the risk, the opinions on design and operating effectiveness are modified for CC6.8.\n\n**As an operating deviation for January through September.** A deviation is an instance in which a suitably designed control did not operate as designed. Before October there was no control to operate. Calling a missing control a deviation understates the problem.\n\n**As effective, since the tool operated effectively at year-end.** A Type 2 report covers the whole period. Testing the tool from October on can produce \"No exceptions noted,\" but testing the controls that exist cannot reveal a control that was missing for nine months.\n\n**As effective, with the gap described in management's response.** Remediation belongs in management's response, but an explanation there does not change the evaluation. The conclusion on CC6.8 depends on the controls in place throughout the period.\n\nThe description's disclosure of the installation date keeps the description accurate; it does not close the design gap.",
+      "followups": [
+        "How would a Type 1 report as of December 31 differ?",
+        "Would the opinion be qualified or adverse here?",
+        "What if another control had addressed the risk earlier?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01197.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the trap of thinking that fixing a problem erases it. In a Type 2 report, the opinion covers the whole period, so a control added partway through cannot speak for the months before it.\n\nThe rules from the chapter:\n\n- A **design deficiency** exists when a control needed to meet a criterion is missing, or would fail even if performed perfectly.\n- **Fixing a problem does not erase it.** A design gap closed in October still leaves the months before it. Remediation belongs in management's response.\n- **\"No exceptions noted\" does not mean the criterion is met.** Testing the controls that exist cannot reveal one that does not.\n\nApplied to Polar: from January through September, no control addressed malware in uploaded files, so Polar's controls were not suitably designed to meet CC6.8 for that part of the year. The October tool, tested with no exceptions, covers only October through December. Unless another control addressed the risk earlier, the opinions on design and operating effectiveness are modified for CC6.8, qualified if the problem is confined to it. Polar can explain the fix in management's response, and its description, which discloses when the tool was installed, stays accurate.\n\nSee [Common Traps](/isc/soc-engagements/evaluating-soc-2-controls#common-traps).",
+      "followups": [
+        "Why isn't a missing control an operating deviation?",
+        "What if the description claimed scanning all year?",
+        "How does a Type 1 report treat a design deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01197.mcq-explain-choices": 1,
+    "MCQ-ISC-01197.mcq-concept": 1
+  }
+}

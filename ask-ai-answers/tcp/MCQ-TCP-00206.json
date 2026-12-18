@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00206",
+  "hash": "fa30a244e872",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00206.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Kim's brother, 7 years younger than Kim. A beneficiary who is not more than 10 years younger than the owner is an eligible designated beneficiary and can take distributions over his own life expectancy.\n\n**Kim's brother, 7 years younger than Kim.** This is the answer. A 7-year gap is within the 10-year limit, so he is an eligible designated beneficiary.\n\n**Kim's friend, 15 years younger than Kim.** He is more than 10 years younger than Kim, so he is not an eligible designated beneficiary and is subject to the 10-year rule.\n\n**Kim's grandson, age 12.** The minor child exception covers only the owner's own child under 21. A grandchild does not count as a minor child, however young, so he is subject to the 10-year rule.\n\n**Kim's son, age 40.** An adult child is not an eligible designated beneficiary. He must empty his inherited IRA by the end of the tenth year after Kim's death.\n\nThe friend, grandson, and son must each empty their inherited IRAs by December 31, 2036. Because Kim died before her required beginning date, they need not take annual distributions before then. None of them is disabled or chronically ill, so those categories help no one here.",
+      "followups": [
+        "What if Kim had left a share to her husband?",
+        "When does a minor child's 10-year period start?",
+        "What if Kim died after her required beginning date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00206.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who may stretch an inherited IRA over a lifetime, and who must empty it within 10 years.\n\nIn plain English, an inherited IRA can keep growing tax-deferred, and the longer the payout, the bigger that benefit. Most heirs get up to 10 years. A short list of beneficiaries, those close to the owner or in particular need, can instead stretch distributions over their own life expectancies.\n\nThe rules from the chapter:\n\n- **Most individual beneficiaries** must empty the inherited IRA by the end of the tenth year after the year of the owner's death, and take annual distributions in the meantime if the owner had already reached the required beginning date.\n- **Eligible designated beneficiaries** may use their own life expectancies instead:\n\n| Eligible designated beneficiary | Note |\n|---|---|\n| The owner's surviving spouse | |\n| The owner's child under 21 | Until 21, when the 10-year period starts |\n| A disabled beneficiary | |\n| A chronically ill beneficiary | |\n| A beneficiary not more than 10 years younger than the owner | Age gap only; no family tie needed |\n\nA grandchild does not count as a minor child, however young.\n\nKim's brother is 7 years younger, within 10 years, so he qualifies. Her friend is 15 years younger, her grandson is not her child, and her son is 40, so all three fall under the 10-year rule and must empty their accounts by December 31, 2036. See [Inherited IRAs](/tcp/personal-financial-planning/#inherited-iras).",
+      "followups": [
+        "Do inherited IRA distributions bear the 10% additional tax?",
+        "What happens when an estate is the IRA's beneficiary?",
+        "What choices does a surviving spouse have with an inherited IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00206.mcq-explain-choices": 1,
+    "MCQ-TCP-00206.mcq-concept": 1,
+    "MCQ-TCP-00206.mcq-remember": 1
+  }
+}

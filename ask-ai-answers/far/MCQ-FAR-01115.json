@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01115",
+  "hash": "3b8a92ae7d0e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01115.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,850. Under FIFO, the oldest units leave first, so the units on hand are always the most recent purchases, whether the system is perpetual or periodic.\n\n**$3,300.** This is periodic LIFO, which leaves the oldest costs in ending inventory: the 300 beginning units at $8 and 100 of the March 12 units at $9 ($2,400 + $900). Polar uses FIFO.\n\n**$3,750.** This is perpetual LIFO. The March 5 sale takes 200 beginning units at $8, and the March 20 sale takes 350 of the March 12 units at $9, leaving 100 at $8, 50 at $9, and the 250 bought March 28 at $10 ($800 + $450 + $2,500). FIFO sends the beginning units out first instead.\n\n**$3,820.** This is the moving-average method. After the March 12 purchase, 500 units cost $4,400, or $8.80 each; the March 20 sale leaves 150 units at $1,320, and the March 28 purchase adds $2,500. Polar does not average its costs.\n\n**$3,850.** This is the answer. The 400 units on hand are the 250 bought March 28 at $10 ($2,500) and the last 150 of the March 12 units at $9 ($1,350).\n\n| Method | Ending inventory |\n|---|---:|\n| Periodic LIFO | $3,300 |\n| Perpetual LIFO | $3,750 |\n| Moving average | $3,820 |\n| FIFO, either system | $3,850 |",
+      "followups": [
+        "What is Polar's cost of goods sold for March?",
+        "Why do periodic and perpetual LIFO differ here?",
+        "What would the periodic weighted average give?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01115.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how FIFO works in a perpetual inventory system.\n\nThe idea: a cost flow assumption decides which costs go to cost of goods sold and which stay in ending inventory when identical units are bought at different prices. FIFO assumes the oldest units are sold first, so whatever units remain are the most recent purchases. A perpetual system applies the method at each sale, using only the units on hand that day; a periodic system applies it once, at period-end. Under FIFO the two give the same answer, because the oldest units on hand at any sale are also the oldest units of the period. LIFO and the average methods can differ between the two systems.\n\nFor Polar, units on hand at March 31 are 300 - 200 + 400 - 350 + 250 = 400. Under FIFO they are the newest 400: the 250 bought March 28 at $10 and 150 of the units bought March 12 at $9. Tracing each sale gives the same result: the March 5 sale takes beginning units, and the March 20 sale takes the last 100 beginning units and 250 of the March 12 units. Inventory is $2,500 + $1,350 = $3,850.\n\nSee [Cost Flow Assumptions](/far/assets/inventory#cost-flow-assumptions).",
+      "followups": [
+        "How does the moving-average method update its unit cost?",
+        "Which method shows the highest income when prices rise?",
+        "When does a perpetual system change the LIFO answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01115.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the units on hand.** 300 - 200 + 400 - 350 + 250 = 400 units.\n2. **Use the FIFO shortcut.** FIFO gives the same answer under perpetual and periodic systems, so the 400 units are the most recent purchases.\n3. **Take the latest purchase first.** March 28: 250 × $10 = $2,500. That leaves 150 units to price.\n4. **Take the next latest.** March 12: 150 × $9 = $1,350.\n5. **Add them.** $2,500 + $1,350 = $3,850.\n6. **Check by tracing the sales, if time allows.** March 5 takes 200 at $8; March 20 takes 100 at $8 and 250 at $9; left are 150 at $9 and 250 at $10.\n\nInventory is $3,850. On the exam, under FIFO skip the sale-by-sale trace and price the units on hand from the latest purchase backward.",
+      "followups": [
+        "What is Polar's gross profit for March?",
+        "How would periodic LIFO price the 400 units?",
+        "Does FIFO ever differ between periodic and perpetual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01115.mcq-explain-choices": 1,
+    "MCQ-FAR-01115.mcq-concept": 1,
+    "MCQ-FAR-01115.mcq-steps": 1
+  }
+}

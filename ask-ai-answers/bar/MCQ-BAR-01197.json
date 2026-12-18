@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01197",
+  "hash": "31f0476db254",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01197.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is contingencies. A contingency makes the provider's giving depend on an action the recipient takes first, such as raising matching gifts, and GASB lists it as an eligibility requirement for voluntary nonexchange transactions only.\n\n**Time requirements.** These apply to both kinds of transactions. A state that requires and funds a program may specify the fiscal year in which the money is to be used, and a grantor or donor may do the same.\n\n**Contingencies.** This is the answer. A contingency fits a gift or grant given by agreement: a donor can promise $1,000,000 for a library only after the county raises $500,000 from others. Government-mandated transactions are programs the state requires the county to carry out and funds, and contingencies are not among their eligibility requirements.\n\n**Reimbursements.** These apply to both. A state may fund a program it requires by reimbursing the county's allowable costs, just as a federal grant the county applies for may.\n\n**Required characteristics of recipients.** These apply to both. A state may fund a mandated program only for counties of a certain size, for example, and a voluntary grant may set the same kind of test.",
+      "followups": [
+        "What happens when a contingency is met?",
+        "Is a purpose restriction an eligibility requirement?",
+        "Can a mandated program have a time requirement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01197.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four eligibility requirements for government-mandated and voluntary nonexchange transactions, and which one belongs to voluntary transactions alone.\n\nBoth kinds of transactions are recognized when **all eligibility requirements** are met. GASB lists four:\n\n| Requirement | Meaning | Mandated | Voluntary |\n|---|---|---|---|\n| Required characteristics of recipients | The recipient must have the characteristics the provider specifies | Yes | Yes |\n| Time requirements | The resources must be used in, or not before, a specified period | Yes | Yes |\n| Reimbursements | The provider pays only after allowable costs are incurred | Yes | Yes |\n| Contingencies | The provider gives only after the recipient takes a specified action | No | Yes |\n\nGrizzly's state-required programs are government-mandated: state law requires the county to carry them out, and the state provides the money. Its grants and donations it applies for are voluntary: given by agreement, with no legal mandate. A contingency, such as a donor's promise to give only after the county raises matching funds, can attach to the voluntary ones only.\n\nUntil a contingency is met, the recipient has no receivable and no revenue. That sets it apart from a purpose restriction, which never delays revenue and is not an eligibility requirement at all. See [Recognition on the Accrual Basis](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#recognition-on-the-accrual-basis).",
+      "followups": [
+        "How do I tell mandated transactions from voluntary ones?",
+        "What if cash arrives before a contingency is met?",
+        "What does the provider record when a contingency is met?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01197.mcq-explain-choices": 1,
+    "MCQ-BAR-01197.mcq-concept": 1,
+    "MCQ-BAR-01197.mcq-remember": 1
+  }
+}

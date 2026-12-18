@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01145",
+  "hash": "c91a55687071",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01145.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,590,000. With no qualifying trust, Grizzly reports its total OPEB liability, rolled forward for service cost, interest, the experience loss, and the benefits it paid.\n\n**$7,590,000.** This subtracts the $1,000,000 general fund reserve: $8,590,000 - $1,000,000. Money set aside outside a qualifying trust is not plan assets. The board's reserve is an ordinary asset of the county and does not reduce the total OPEB liability.\n\n**$8,350,000.** This leaves out the $240,000 experience loss: $8,000,000 + $400,000 + $300,000 - $350,000. The full loss increases the liability now. Only its recognition in OPEB expense is spread over four years, with the unrecognized part held as a deferred outflow of resources.\n\n**$8,590,000.** This is the answer: $8,000,000 + $400,000 + $300,000 + $240,000 - $350,000 = $8,590,000.\n\n**$8,940,000.** This does not subtract the $350,000 of benefit payments: $8,590,000 + $350,000. In a plan with no trust, the county pays retirees' benefits directly as they come due, and each payment settles part of the liability, so it reduces the total OPEB liability.",
+      "followups": [
+        "What is Grizzly's OPEB expense for Year 2?",
+        "How much is reported as a deferred outflow at year-end?",
+        "What does the general fund report as OPEB expenditures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01145.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a pay-as-you-go OPEB plan, one not administered through a qualifying trust, rolls its liability forward under GASB 75.\n\nThe idea: with no trust, there are no plan assets, so the whole obligation sits on the government's books. The government pays benefits straight to retirees (or their insurers) as they come due, and each payment settles part of what it owes.\n\nThe rule: the employer reports the **total OPEB liability**. It grows by service cost and interest, rises or falls by benefit changes, experience differences, and assumption changes, all in full at once, and falls by the benefits paid. Money the government sets aside in its own reserve is not plan assets and does not reduce it. Separately, experience differences and assumption changes reach OPEB expense over the average remaining service lives of all employees, so their unrecognized part is a deferred outflow or inflow.\n\nFor Grizzly, OPEB expense is $400,000 + $300,000 + ($240,000 ÷ 4) = $760,000, and the year's government-wide entry is:\n\n```journal\nDec 31, Year 2\nDr. OPEB Expense[x] 760,000\nDr. Deferred Outflows of Resources (OPEB)[do] 180,000\nCr. Total OPEB Liability[l] 590,000\nCr. Cash[a] 350,000\n```\n\nThe liability rises by $590,000, from $8,000,000 to $8,590,000, the answer. See [Example: OPEB Plan Not Administered Through a Trust](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#example-opeb-plan-not-administered-through-a-trust).",
+      "followups": [
+        "Why are benefit payments not part of OPEB expense?",
+        "Which discount rate measures this total OPEB liability?",
+        "How would a change of benefit terms be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01145.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** Total OPEB liability, January 1, Year 2: $8,000,000.\n2. **Add service cost and interest.** $8,000,000 + $400,000 + $300,000 = $8,700,000.\n3. **Add the whole experience loss.** $8,700,000 + $240,000 = $8,940,000. The four-year spreading applies to OPEB expense, not to the liability.\n4. **Subtract the benefits paid.** $8,940,000 - $350,000 = $8,590,000.\n5. **Ignore the reserve.** The $1,000,000 is outside any qualifying trust, so nothing is subtracted for it.\n6. **For contrast, the expense.** OPEB expense takes only one-fourth of the experience loss: $400,000 + $300,000 + $60,000 = $760,000, with $180,000 left as a deferred outflow.\n\nThe answer is $8,590,000.\n\nOn the exam, keep the liability and the expense apart. The liability takes every change in full; the expense spreads experience and assumption changes and never includes benefit payments.",
+      "followups": [
+        "What if the county moved the reserve into a qualifying trust?",
+        "How would a decrease from experience be reported?",
+        "Would an assumption change also hit the liability in full?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01145.mcq-explain-choices": 1,
+    "MCQ-BAR-01145.mcq-concept": 1,
+    "MCQ-BAR-01145.mcq-steps": 1
+  }
+}

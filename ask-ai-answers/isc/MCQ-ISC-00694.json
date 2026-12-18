@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00694",
+  "hash": "6b60dc891b9c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00694.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the schedule of service credits Grizzly paid during the period. Grizzly pays a credit only for a month in which availability fell below 99.9%, so every credit points to an outage that the incident log should contain.\n\n**The schedule of service credits Grizzly paid during the period.** This is the answer. To test whether management's own record is complete, the service auditor needs a record kept for another purpose that could contradict it. The credit schedule is kept to pay customers, not to log incidents, and each credit marks a month when Grizzly missed its availability commitment. If the schedule shows credits, the service auditor expects the related outage in the log and considers whether it was a significant failure that DC4 requires the description to disclose.\n\n**The availability commitment in Grizzly's service level agreement.** The agreement shows what Grizzly promised, which the service auditor already knows from the standard contract. It says nothing about what actually happened during the period.\n\n**The list of administrator accounts in Grizzly's cloud console.** Administrator accounts bear on logical access controls under the security category. They do not show whether outages occurred.\n\n**Management's written representation that the log is complete.** A representation repeats management's view, which is the very thing being tested. It cannot reveal an outage that management did not record.\n\nThe 2,400 customers do not change the answer.",
+      "followups": [
+        "What if the credit schedule shows credits for one month?",
+        "Which other records can reveal unlogged incidents?",
+        "Is every missed availability month a DC4 incident?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00694.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the service auditor checks whether the incident log, and so the DC4 disclosures built from it, is complete.\n\nThe idea: a description built from the incident log inherits the log's gaps. An outage nobody logged as an incident will not reach the description. To find such gaps, the service auditor cannot rely on the log or on management's word about it. It reads records kept for other purposes, which capture the same events from a different angle.\n\nThe rule: records kept for other purposes can reveal events the logs miss, and each sets an expectation the description must answer.\n\n| Record | What it can reveal |\n|---|---|\n| Schedule of service credits paid to customers | Missed availability or performance commitments (DC4) |\n| Customer complaints and escalated help desk tickets | Outages, errors, and security concerns never logged as incidents (DC4) |\n| Board, audit committee, and IT steering committee minutes | Decisions on platforms, providers, and reorganizations (DC7, DC9) |\n| Correspondence with regulators and breach notifications | Incidents that triggered legal duties (DC4) |\n| Accounts payable vendor file and new contracts | Providers missing from the vendor list (DC7) |\n\nGrizzly's contract gives a service credit for any month below 99.9%. That makes the credit schedule a direct, independent list of every month in which availability fell short. If it shows credits while the log shows no availability incidents, the log is likely incomplete, and the service auditor considers whether the outage was a significant failure that DC4 requires the description to disclose. See [Records That Reveal Incidents and Changes](/isc/soc-engagements/the-system-description#records-that-reveal-incidents-and-changes).",
+      "followups": [
+        "How did Bear Co.'s August outage show up?",
+        "Why isn't the incident log enough by itself?",
+        "Which record would reveal a reorganization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00694.mcq-explain-choices": 1,
+    "MCQ-ISC-00694.mcq-concept": 1,
+    "MCQ-ISC-00694.mcq-remember": 1
+  }
+}

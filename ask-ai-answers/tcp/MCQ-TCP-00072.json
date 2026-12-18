@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00072",
+  "hash": "aacadc791760",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00072.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the 71-year-old's transfer from the IRA trustee to a university. It meets every test: the owner is past 70½, the trustee pays the charity directly, and a university is a public charity that can receive a QCD.\n\n**A 69-year-old's transfer to a church.** The direct transfer and the recipient are fine, but the owner is too young. A QCD can be made only on or after the date the owner reaches 70½.\n\n**A 71-year-old's transfer to a university.** This is the answer. Every test is met, so the amount is excluded from gross income, and no charitable deduction is allowed for the same dollars.\n\n**A 72-year-old's transfer to a donor-advised fund.** The owner's age and the direct transfer are fine, but a donor-advised fund cannot receive a QCD, even though its sponsor is a public charity. Supporting organizations and most private foundations are excluded too.\n\n**A 75-year-old's withdrawal given to a food bank the next day.** The money passed through the owner's hands. A QCD must go from the trustee to the charity; a withdrawal that the owner then gives away is a taxable distribution followed by an ordinary gift, which earns at most a charitable deduction.\n\nThe stem says each amount is within the annual limit, so the dollar cap does not separate the choices.",
+      "followups": [
+        "Why is an exclusion better than a deduction here?",
+        "Can a QCD satisfy the year's RMD?",
+        "How does a QCD help a client who doesn't itemize?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00072.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes an IRA distribution a **qualified charitable distribution (QCD)**. A QCD lets an older IRA owner give straight from a traditional IRA: the amount is excluded from gross income rather than deducted, up to an annual limit per owner, and it counts toward the required minimum distribution. Because it is an exclusion, it helps even a client who takes the standard deduction, and it lowers AGI.\n\nThe tests are strict:\n\n1. **Age**: the owner is at least 70½ on the date of the distribution.\n2. **Direct transfer**: the IRA trustee pays the charity. Cash withdrawn and then given is a taxable distribution followed by an ordinary gift.\n3. **Eligible recipient**: a public charity, but not a donor-advised fund, a supporting organization, or most private foundations.\n4. **Limit**: within the annual cap.\n\n| Distribution | Age | Trustee pays the charity? | Recipient | QCD? |\n|---|---|---|---|---|\n| 69-year-old, to a church | Too young | Yes | Eligible | No |\n| 71-year-old, to a university | 70½ or older | Yes | Eligible | Yes |\n| 72-year-old, to a DAF | 70½ or older | Yes | Excluded | No |\n| 75-year-old, withdrawn and given | 70½ or older | No | Eligible | No |\n\nOnly the 71-year-old's transfer passes all of them. See [Qualified Charitable Distributions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#qualified-charitable-distributions).",
+      "followups": [
+        "How can a QCD protect the senior deduction?",
+        "What is the QCD limit per IRA owner?",
+        "Must the QCD come before the RMD is taken in cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00072.mcq-explain-choices": 1,
+    "MCQ-TCP-00072.mcq-concept": 1,
+    "MCQ-TCP-00072.mcq-remember": 1
+  }
+}

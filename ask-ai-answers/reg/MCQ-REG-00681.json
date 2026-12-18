@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00681",
+  "hash": "c9aad1021a4f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00681.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27,000: the $24,000 of office rent and the $3,000 employer's share of payroll taxes. The penalty, the club dues, and the federal income tax are not deductible.\n\n**$27,000.** This is the answer: $24,000 + $3,000. Both are ordinary and necessary business expenses. The payroll taxes are a tax Bear Co. owes as an employer on its employees' wages, a cost of running the business.\n\n**$28,500.** This adds the late-filing penalty: $27,000 + $1,500. Fines and penalties paid to a government are not deductible, on public policy grounds, even when they arise from running the business.\n\n**$31,000.** This adds the country club dues because Jamie entertains clients there: $27,000 + $4,000. Dues to country clubs and social clubs are specifically disallowed, whatever their business use.\n\n**$37,000.** This adds the estimated federal income tax payments: $27,000 + $10,000. Federal income tax is specifically disallowed, even when it is tax on business profit.\n\nThe contrast between the payroll taxes and the income tax is the heart of the question. Both are federal taxes paid because of the business, but only the employer's payroll taxes are a deductible business expense.",
+      "followups": [
+        "Is Jamie's own self-employment tax deductible on Schedule C?",
+        "Are dues to a professional association deductible?",
+        "Are political contributions deductible on Schedule C?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00681.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between ordinary and necessary business expenses and the expenses the Code never allows on Schedule C.\n\nThe starting rule is broad: expenses that are ordinary and necessary for the business are deductible. Then specific items are carved out, whatever their connection to the business:\n\n| Jamie's payment | Rule | Deducted |\n|---|---|---:|\n| Office rent | Ordinary and necessary | $24,000 |\n| Employer's share of payroll taxes on employees' wages | Ordinary and necessary | 3,000 |\n| Penalty paid to the state for late sales tax returns | Fines and penalties paid to a government: public policy | 0 |\n| Country club dues | Dues to country and social clubs: specifically disallowed | 0 |\n| Estimated federal income tax on Bear Co.'s profit | Federal income taxes: specifically disallowed | 0 |\n| Total | | $27,000 |\n\nThe penalty and the club dues show that a business connection is not enough. The penalty arose from running the business, and Jamie uses the club to meet clients, but both fall in categories the law disallows outright. Other members of the list include political contributions and most lobbying, bribes and kickbacks, commuting, and life insurance premiums when the owner or family is the beneficiary. See [Nondeductible Expenses](/reg/taxation-of-entities/sole-proprietorship#nondeductible-expenses).",
+      "followups": [
+        "Why are commuting costs nondeductible?",
+        "Are bribes and kickbacks ever deductible?",
+        "Can Jamie deduct life insurance premiums on her own life?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00681.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Office rent.** Ordinary and necessary: $24,000.\n2. **Employer's payroll taxes.** A business tax on employees' wages: $3,000.\n3. **Late-filing penalty to the state.** A penalty paid to a government: $0.\n4. **Country club dues.** Specifically disallowed: $0.\n5. **Estimated federal income tax.** Specifically disallowed: $0.\n6. **Total.** $24,000 + $3,000 = $27,000.\n\nOn the exam, check each item against the list of expenses that are never deductible before you ask whether it has a business purpose. A business reason does not rescue anything on that list.",
+      "followups": [
+        "What if Jamie paid a parking ticket on a sales call?",
+        "Are Jamie's own lunches at the office deductible?",
+        "What if Jamie paid lobbying costs for her industry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00681.mcq-explain-choices": 1,
+    "MCQ-REG-00681.mcq-concept": 1,
+    "MCQ-REG-00681.mcq-steps": 1
+  }
+}

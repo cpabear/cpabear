@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00106",
+  "hash": "69a51595bd8b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00106.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $192,000: current assets of $412,000 less current liabilities of $220,000.\n\n**$192,000.** This is the answer. Current assets are $50,000 + $200,000 + $150,000 + $12,000 = $412,000, with all of the installment receivables and only Year 3's half of the prepaid rent. Current liabilities are $90,000 + $100,000 + $30,000 = $220,000, including the demand note and the customer deposits. $412,000 - $220,000 = $192,000.\n\n**$204,000.** This counts all $24,000 of prepaid rent as current: ($412,000 + $12,000) - $220,000. The rent covers two years, $24,000 / 2 = $12,000 each. Only Year 3's $12,000 will be used up in the coming year; Year 4's $12,000 is a noncurrent asset.\n\n**$222,000.** This leaves out the customer deposits: $412,000 - $190,000. Cash received before goods are delivered is unearned revenue, and these goods will be delivered in Year 3, so the $30,000 is a current liability.\n\n**$292,000.** This classifies the demand note by when Kodiak expects to repay it, in Year 4: $412,000 - $120,000. A note payable on demand is current, because the bank can require payment at any time.\n\nTwo other facts are there to tempt. The $60,000 of installment receivables due after Year 3 is still current, because the receivables follow Kodiak's normal terms. And the $30,000 deferred tax liability is always noncurrent, so it stays out of working capital.",
+      "followups": [
+        "What would Kodiak's current ratio be?",
+        "What if the installment terms were unusual for Kodiak?",
+        "How would refinancing the demand note long-term change working capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00106.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question pulls together the chapter's classification rules to compute working capital, current assets minus current liabilities.\n\nWorking capital measures short-term liquidity, so each item's classification matters. Five rules decide this one:\n\n| Item | Rule | Current amount |\n|---|---|---:|\n| Cash | Current | $50,000 |\n| Installment receivables | Normal trade terms make them current in full | 200,000 |\n| Inventory | Current | 150,000 |\n| Prepaid rent, Year 3 and Year 4 | Current only for the part used up in the coming year | 12,000 |\n| **Current assets** | | **$412,000** |\n| Accounts payable | Current | $90,000 |\n| Demand note | Current, whatever the borrower expects | 100,000 |\n| Customer deposits | Unearned revenue for Year 3 deliveries | 30,000 |\n| Deferred tax liability | Always noncurrent | 0 |\n| **Current liabilities** | | **$220,000** |\n\nWorking capital is $412,000 - $220,000 = $192,000.\n\nEach rule asks the same question: will the item be turned into cash, used up, or settled within the coming year, or as part of the company's normal trade? Installment receivables on normal terms are part of that normal trade, a demand note can be called at any moment, and the second year of prepaid rent and the deferred tax liability fall outside the year. See [Working Capital and the Current Ratio](/far/financial-statement-presentation/balance-sheet#working-capital-and-the-current-ratio).",
+      "followups": [
+        "Why is a deferred tax liability always noncurrent?",
+        "What does a working capital of $192,000 tell a lender?",
+        "How would an overdraft at another bank change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00106.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the current assets.** Cash $50,000 + installment receivables $200,000 (all current, on normal terms) + inventory $150,000 = $400,000.\n2. **Split the prepaid rent.** $24,000 / 2 = $12,000 a year. Year 3's $12,000 is current: $400,000 + $12,000 = $412,000.\n3. **Add the current liabilities.** Accounts payable $90,000 + the demand note $100,000 (current, because the bank can call it at any time) = $190,000.\n4. **Add the customer deposits.** Unearned revenue for Year 3 deliveries: $190,000 + $30,000 = $220,000.\n5. **Leave out the deferred tax liability.** The $30,000 is always noncurrent.\n6. **Subtract.** $412,000 - $220,000 = $192,000.\n\nOn the exam, a working capital question is really a classification question. Classify every line first, then do the arithmetic once.",
+      "followups": [
+        "What if the customer deposits were for Year 4 deliveries?",
+        "How would buying inventory on account change working capital?",
+        "Where does the Year 4 rent go on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00106.mcq-explain-choices": 1,
+    "MCQ-FAR-00106.mcq-concept": 1,
+    "MCQ-FAR-00106.mcq-steps": 1
+  }
+}

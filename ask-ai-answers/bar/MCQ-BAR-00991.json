@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00991",
+  "hash": "2fc378331f53",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00991.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. With the department as the legal level of budgetary control, overspending is measured by department total against the final appropriation. Only parks spent more than its appropriation: $1,240,000 against $1,200,000.\n\n**$0.** This compares spending with appropriations for the general fund as a whole: total spending of $7,090,000 is under the $7,100,000 appropriated. Control is at the department level, so savings in roads and the sheriff's office cannot offset the overrun in parks.\n\n**$40,000.** This is the answer. Parks spent $930,000 + $310,000 = $1,240,000 against a final appropriation of $900,000 + $300,000 = $1,200,000, so it was $40,000 over. Roads spent $2,380,000 against $2,400,000, and the sheriff $3,470,000 against $3,500,000, so both stayed within their department totals.\n\n**$90,000.** This compares parks spending with the original appropriation: $1,240,000 - $1,150,000 = $90,000. Overspending is measured against the final appropriation, which includes the commission's $50,000 increase.\n\n**$120,000.** This adds every line that ran over: roads salaries $60,000, parks salaries $30,000, parks supplies $10,000, and sheriff supplies $20,000. Lines below the legal level can be overspent without a violation, as long as the department total stays within its appropriation.\n\nThe $40,000 excess of expenditures over appropriations is disclosed in the notes to RSI, and the variance is explained there if it is significant.",
+      "followups": [
+        "What if control were at the object class level?",
+        "How can management move money between salaries and supplies?",
+        "Would this violation also go in the notes to the basic statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00991.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the legal level of budgetary control, which decides whether spending over a budget line is a violation.\n\nThe idea: a budget lists many lines, but not every line is legally binding. The governing body picks the level it controls: the fund total, each department or function, or each object class within a department. Below that level, management may shift money between lines without the body's approval. At that level, spending may not exceed the appropriation, and only a budget amendment can raise it.\n\nThe rule: to decide whether a government overspent, find the legal level first, then compare actual spending on the budgetary basis with the final appropriation at that level.\n\n| Department | Final appropriation | Actual | Over (under) |\n|---|---:|---:|---:|\n| Roads | $2,400,000 | $2,380,000 | ($20,000) |\n| Parks | 1,200,000 | 1,240,000 | 40,000 |\n| Sheriff | 3,500,000 | 3,470,000 | (30,000) |\n| Total | $7,100,000 | $7,090,000 | ($10,000) |\n\nGrizzly County controls by department, so the parks overrun is a violation even though the fund as a whole came in $10,000 under. The roads salary overrun and the sheriff's supplies overrun are below the legal level, and each is absorbed within its own department. The excess at parks, $40,000, is disclosed in the notes to RSI. See [Legal Level of Budgetary Control](/bar/governmental-financial-statements/budgetary-comparison-reporting#legal-level-of-budgetary-control).",
+      "followups": [
+        "What if the county controlled only the fund total?",
+        "Does a budget amendment after year-end cure the overrun?",
+        "Who can move money between lines below the legal level?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00991.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the legal level.** It is the department, so add each department's lines and compare totals.\n2. **Total the final appropriations by department.**\n   - Roads: $1,800,000 + $600,000 = $2,400,000.\n   - Parks: $900,000 + $300,000 = $1,200,000, which already reflects the increase from $1,150,000.\n   - Sheriff: $3,000,000 + $500,000 = $3,500,000.\n3. **Total actual spending by department.**\n   - Roads: $1,860,000 + $520,000 = $2,380,000.\n   - Parks: $930,000 + $310,000 = $1,240,000.\n   - Sheriff: $2,950,000 + $520,000 = $3,470,000.\n4. **Compare each department.** Roads is $20,000 under, parks $40,000 over, and the sheriff $30,000 under.\n5. **Add only the overruns.** Savings in one department do not offset an overrun in another: $40,000.\n\nThe answer is $40,000.\n\nOn the exam, do the work at the legal level and nowhere else. Line-by-line totals and fund-wide totals both lead to wrong choices.",
+      "followups": [
+        "What would the answer be with control by object class?",
+        "Where is the $40,000 excess disclosed?",
+        "What if the commission had raised parks to $1,250,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00991.mcq-explain-choices": 1,
+    "MCQ-BAR-00991.mcq-concept": 1,
+    "MCQ-BAR-00991.mcq-steps": 1
+  }
+}

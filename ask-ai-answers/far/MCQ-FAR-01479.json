@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01479",
+  "hash": "a5bf1bc9b96e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01479.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,700. Grizzly depreciates each asset from the month it is placed in service through the month it is sold, so each asset bought, sold, or completed during the year gets only its months.\n\n**$35,200.** This takes no depreciation on the slicer because Grizzly sold it. Under Grizzly's policy the slicer is depreciated through May, the month of sale: $60,000 ÷ 10 × 5/12 = $2,500.\n\n**$36,500.** This depreciates only the $48,000 paid on the packaging line in Year 2, $800 for two months. When a project leaves construction in progress, its whole cost, including the $72,000 from Year 1, becomes the asset's cost: $120,000 ÷ 10 × 2/12 = $2,000.\n\n**$37,200.** This stops the slicer's depreciation at the end of April, four months, or $2,000. Grizzly's policy includes the month of sale, so the slicer gets five months.\n\n**$37,700.** This is the answer:\n\n| Asset | Computation | Depreciation |\n|---|---|---:|\n| Equipment held all year | Given | $30,000 |\n| Slicer | $60,000 ÷ 10 × 5/12 | 2,500 |\n| Van | $48,000 ÷ 5 × 4/12 | 3,200 |\n| Packaging line | $120,000 ÷ 10 × 2/12 | 2,000 |\n| Total | | $37,700 |\n\nThe $31,000 sale price does not affect depreciation. It enters only the gain or loss on the sale, measured against the slicer's book value at the end of May.",
+      "followups": [
+        "What gain or loss does Grizzly record on the slicer?",
+        "Why isn't construction in progress depreciated?",
+        "What if the van were placed in service on September 15?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01479.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a fixed asset register computes a year's depreciation when assets come and go.\n\nThe idea: depreciation spreads an asset's cost over the time it is in use. An asset in use for only part of the year gets only part of a year's depreciation. Grizzly counts months, so the question for each asset is how many months of Year 2 it was in service.\n\nThe rule: Grizzly uses straight-line depreciation with no salvage value, from the month an asset is placed in service through the month it is sold or retired. Nothing in construction in progress is depreciated. When a project is placed in service, its whole cost, including costs from earlier years, moves to its asset class, and depreciation begins that month.\n\nApplied here:\n\n- The slicer was in service January through May: $6,000 a year × 5/12 = $2,500.\n- The van was in service September through December: $9,600 a year × 4/12 = $3,200.\n- The packaging line cost $120,000 in all and was in service in November and December: $12,000 a year × 2/12 = $2,000.\n\nWith the $30,000 on equipment held all year, depreciation is $37,700. Reviewers recompute this line from the register and the source documents, because the ledger posts whatever the register computes.\n\nThe chapter applies the same policy to Grizzly's trucks, mixer, and warehouse addition in [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-3).",
+      "followups": [
+        "How does a register error flow into the ledger's depreciation?",
+        "What happens to depreciation after an impairment?",
+        "How does the slicer's sale appear in the rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01479.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with equipment held all year.** $30,000, as given.\n2. **Slicer, sold May 31.** $60,000 ÷ 10 = $6,000 a year; January to May is 5 months: $6,000 × 5/12 = $2,500.\n3. **Van, bought September 1.** $48,000 ÷ 5 = $9,600 a year; September to December is 4 months: $9,600 × 4/12 = $3,200.\n4. **Packaging line, in service November 1.** Cost is $72,000 + $48,000 = $120,000; $120,000 ÷ 10 = $12,000 a year; 2 months: $12,000 × 2/12 = $2,000.\n5. **Add.** $30,000 + $2,500 + $3,200 + $2,000 = $37,700.\n\nDepreciation expense is $37,700. On the exam, write down each asset's first and last month in service before computing anything.",
+      "followups": [
+        "When does depreciation on the packaging line begin?",
+        "What is the slicer's book value at the sale date?",
+        "How would a register missing the Year 1 costs change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01479.mcq-explain-choices": 1,
+    "MCQ-FAR-01479.mcq-concept": 1,
+    "MCQ-FAR-01479.mcq-steps": 1
+  }
+}

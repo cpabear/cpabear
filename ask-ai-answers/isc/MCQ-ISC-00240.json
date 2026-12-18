@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00240",
+  "hash": "23fdf4f73deb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00240.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2; $14,700. `CASE` tests its conditions in the order written and stops at the first true one. Every invoice more than 90 days past due is also more than 30, so it lands in Over 30, the Over 90 test is never reached, and only two bands appear.\n\n**2; $14,700.** This is the answer. Invoices 7102 (45 days, $3,000), 7103 (120 days, $8,000), 7105 (95 days, $2,200), and 7106 (60 days, $1,500) all pass `> 30` first: $3,000 + $8,000 + $2,200 + $1,500 = $14,700. The other three invoices fall to Current, $11,500, so the result has two rows.\n\n**2; $17,200.** This adds invoice 7104 ($2,500), as if `> 30` meant 30 days or more: $14,700 + $2,500 = $17,200. An invoice exactly 30 days past due fails `> 30` and falls to Current.\n\n**3; $4,500.** This sends each invoice to the band that fits it best, as if the Over 90 test came first. That would put 7103 and 7105 in Over 90 and leave $3,000 + $1,500 = $4,500 in Over 30. But `CASE` takes the first true condition in the order written, not the most specific one.\n\n**3; $14,700.** The total is right, but a band that no row reaches does not appear with a zero. `GROUP BY` forms groups only from rows that exist, so there is no Over 90 row.\n\nThe real damage is that the report hides $8,000 + $2,200 = $10,200 of the oldest balances inside a younger band. Writing the `> 90` test first fixes it: Over 90 $10,200, Over 30 $4,500, and Current $11,500.",
+      "followups": [
+        "How would I rewrite the CASE to fix the aging?",
+        "Do the bands reconcile to the total receivables?",
+        "What happens to a row with a NULL DaysPastDue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00240.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a `CASE` expression assigns each row to a category, and why the order of its tests matters.\n\nThe idea: `CASE` builds a category for each row that no column holds, here an age band. It reads its `WHEN` conditions from the top, returns the result of the **first** one that is true, and ignores the rest. If none is true, it returns the `ELSE` value. So when tests overlap, the earlier test wins, even if a later one fits better.\n\nIn this query, `> 30` is tested before `> 90`, and every number over 90 is also over 30:\n\n| Invoice | Days | First true test | Band |\n|---:|---:|---|---|\n| 7101 | 0 | None | Current |\n| 7102 | 45 | `> 30` | Over 30 |\n| 7103 | 120 | `> 30` | Over 30 |\n| 7104 | 30 | None, since 30 is not over 30 | Current |\n| 7105 | 95 | `> 30` | Over 30 |\n| 7106 | 60 | `> 30` | Over 30 |\n| 7107 | 20 | None | Current |\n\nOver 30 totals $3,000 + $8,000 + $2,200 + $1,500 = $14,700, and Current $5,000 + $2,500 + $4,000 = $11,500. No row reaches Over 90, and `GROUP BY` forms groups only from rows that exist, so the result has 2 rows. That is why the answer is 2; $14,700.\n\nThe chapter gives two checks for any `CASE`: read the bands for overlaps and gaps the objective does not intend, and reconcile the band totals to the table, $26,200 here. The totals reconcile, so the clue is the missing Over 90 band. Writing the narrowest test first fixes it. See [Grouping into Categories with CASE](/isc/data-management/sql-queries#grouping-into-categories-with-case).",
+      "followups": [
+        "What does CASE return when no WHEN is true?",
+        "How can SUM(CASE ...) show amounts side by side?",
+        "Why does an empty band not show as zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00240.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the CASE in order.** Each invoice goes to the first true test: `> 30` first, then `> 90`, else Current. Any invoice over 90 days is over 30 too, so it stops at Over 30.\n2. **Assign each invoice.** 7101 (0 days): Current. 7102 (45): Over 30. 7103 (120): Over 30. 7104 (30): Current, because 30 is not more than 30. 7105 (95): Over 30. 7106 (60): Over 30. 7107 (20): Current.\n3. **Total Over 30.** $3,000 + $8,000 + $2,200 + $1,500 = $14,700.\n4. **Total Current.** $5,000 + $2,500 + $4,000 = $11,500.\n5. **Count the bands that have rows.** Over 30 and Current. No invoice reaches Over 90, and `GROUP BY` makes no empty group, so the result has 2 rows.\n6. **Reconcile.** $14,700 + $11,500 = $26,200, the total of all seven balances.\n\nThe answer is 2; $14,700.\n\nOn the exam, check each `>` against the boundary values in the table, here exactly 30 days. And whenever an earlier `WHEN` is wider than a later one, the later one can never be reached.",
+      "followups": [
+        "What would Over 30 total with the > 90 test first?",
+        "What if invoice 7104 were 31 days past due?",
+        "How would >= 30 change the Current band?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00240.mcq-explain-choices": 1,
+    "MCQ-ISC-00240.mcq-concept": 1,
+    "MCQ-ISC-00240.mcq-steps": 1
+  }
+}

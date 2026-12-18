@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01165",
+  "hash": "84023061525f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01165.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $275,000. Cash collected before Polar performs is unearned revenue until it is earned, and a refundable deposit is a liability until it is refunded or forfeited, so Polar reports the unearned fees plus the deposits.\n\n**$25,000.** This counts only the key card deposits and treats all $300,000 of membership fees as revenue when the cash came in. Polar earns the fees as it gives members access to the club, at $25,000 a month over the 12-month memberships. Collecting the cash first does not make it revenue.\n\n**$250,000.** This counts only the unearned membership fees: $300,000 less the $50,000 earned in November and December. It leaves out the $25,000 of key card deposits. Polar expects to give the deposits back, not earn them, so they are a liability from the day they are received.\n\n**$275,000.** This is the answer: $250,000 of unearned membership fees plus $25,000 of refundable deposits. Both are current, because Polar will provide the remaining 10 months of access and refund the deposits by October 31, Year 2.\n\n**$325,000.** This treats all $300,000 of fees as unearned and adds the deposits. Polar provided two months of access by December 31, so $50,000 of the fees is revenue of Year 1 and is no longer owed.\n\n| Item | Liability at December 31, Year 1 |\n|---|---:|\n| Membership fees collected | $300,000 |\n| Less earned, November and December | (50,000) |\n| Unearned membership fees | 250,000 |\n| Key card deposits | 25,000 |\n| Total | $275,000 |\n\nThe $40,000 spent on advertising does not affect either liability.",
+      "followups": [
+        "What if a member never returns the key card?",
+        "How much of the unearned revenue is current?",
+        "What if the memberships ran two years instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01165.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two kinds of customer cash that a company may owe back. Cash received before the company performs is not revenue yet: the company owes the customer goods or services, or the money back. Cash received as a refundable deposit is not meant to become revenue at all: the company expects to return it.\n\nThe rules:\n\n- A **customer advance** is reported as unearned revenue (a contract liability under ASC 606) and moves to revenue as the company performs.\n- A **refundable deposit** is a liability from the day it is received until it is refunded or forfeited.\n- Either is current to the extent the company expects to settle it within one year or the operating cycle, whichever is longer.\n\nApplied to Polar: the 500 memberships brought in $300,000 for 12 months of access, or $25,000 a month. By December 31, Year 1, Polar has provided two months and earned $50,000, so $250,000 is still unearned. The key card deposits, 500 × $50 = $25,000, are owed back to members when they return the cards, so the full amount is a liability. Polar reports $250,000 + $25,000 = $275,000, all current, because it will perform and refund within the next 10 months.\n\nThe chapter's section on [Customer Advances and Refundable Deposits](/far/liabilities/current-liabilities-and-contingencies#customer-advances-and-refundable-deposits) works a similar example with two-year passes and explains how a forfeited deposit leaves the liability.",
+      "followups": [
+        "How is a forfeited deposit accounted for?",
+        "When would part of the unearned fees be noncurrent?",
+        "Is unearned revenue the same as a contract liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01165.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the membership cash.** 500 × $600 = $300,000.\n2. **Find the monthly revenue.** $300,000 ÷ 12 = $25,000 a month.\n3. **Count the months performed by year-end.** November and December: $25,000 × 2 = $50,000 earned.\n4. **Compute the unearned fees.** $300,000 - $50,000 = $250,000.\n5. **Add the refundable deposits.** 500 × $50 = $25,000, all still owed.\n6. **Total the liabilities.** $250,000 + $25,000 = $275,000.\n\nPolar reports $275,000. On the exam, sort each customer receipt first, as earned, unearned (an advance), or owed back (a deposit), and set aside facts like the advertising cost that touch neither.",
+      "followups": [
+        "What if Polar sold the memberships on December 1?",
+        "Would the deposits ever become revenue?",
+        "Which part would be noncurrent for three-year memberships?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01165.mcq-explain-choices": 1,
+    "MCQ-FAR-01165.mcq-concept": 1,
+    "MCQ-FAR-01165.mcq-steps": 1
+  }
+}

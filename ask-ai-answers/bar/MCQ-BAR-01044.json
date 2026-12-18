@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01044",
+  "hash": "bbd978e77351",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01044.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,120,000. Government-wide, the sale exchanges equipment with a book value of $500,000 - $320,000 = $180,000 for $120,000 of cash, so the reconciliation removes the $120,000 of proceeds and records a $60,000 loss, a net adjustment of -$180,000.\n\n**$1,800,000.** This subtracts the equipment's full $500,000 cost: $2,000,000 + $700,000 - $400,000 - $500,000. Only the book value leaves net position when the asset is sold. The $320,000 of accumulated depreciation was charged to expense in earlier years, so it already reduced net position then.\n\n**$2,120,000.** This is the answer: $2,000,000 + $700,000 capital outlay - $400,000 depreciation - $180,000 for the sale = $2,120,000. The -$180,000 is the $120,000 of proceeds removed plus the $60,000 loss.\n\n**$2,180,000.** This removes the $120,000 of proceeds but stops there: $2,000,000 + $700,000 - $400,000 - $120,000. It treats the sale as an even swap of cash for equipment. Polar gave up $180,000 of book value for $120,000, so the statement of activities also reports a $60,000 loss.\n\n**$2,240,000.** This records the $60,000 loss but leaves the $120,000 of proceeds in: $2,000,000 + $700,000 - $400,000 - $60,000. The proceeds raised fund balance as an other financing source, but government-wide they are not revenue: cash rises and equipment falls, and only the loss changes net position.",
+      "followups": [
+        "What if the equipment had sold for $250,000?",
+        "How would a sale with no proceeds be handled?",
+        "Where does the loss appear in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01044.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the reconciliation handles the sale of a capital asset, which the two views record very differently.\n\nThe governmental funds never recorded the equipment as an asset: Polar charged its cost to expenditures when it bought it. So when the equipment is sold, all the funds see is cash coming in, reported as an other financing source that raises fund balance by $120,000.\n\nGovernment-wide, the equipment has been carried at cost less accumulated depreciation. Selling it is an exchange: Polar gives up an asset carried at $500,000 - $320,000 = $180,000 and receives $120,000 of cash. Net position changes only by the difference, a $60,000 loss.\n\nThe rule: when an asset is sold, the proceeds are replaced by the gain or loss on its book value. The conversion worksheet removes the financing source and the equipment and records the loss:\n\n```journal\nDr. Other Financing Sources (Sale of Capital Assets)[ofs] 120,000\nDr. Accumulated Depreciation[ca] 320,000\nDr. Loss on Sale of Capital Assets[lo] 60,000\nCr. Capital Assets[a] 500,000\n```\n\nIn the reconciliation, that is -$120,000 - $60,000 = -$180,000, which equals the book value of the equipment sold. With the usual capital asset lines, $700,000 of capital outlay added back and $400,000 of depreciation subtracted, the change in net position is $2,000,000 + $700,000 - $400,000 - $180,000 = $2,120,000. See [The Conversion Adjustments](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#the-conversion-adjustments).",
+      "followups": [
+        "What if the sale had produced a gain instead?",
+        "Why is depreciation subtracted but capital outlay added back?",
+        "Does the sale change the balance sheet reconciliation too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01044.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the funds.** Net change in fund balances: $2,000,000.\n2. **Add back capital outlay.** The $700,000 bought assets, which are capitalized government-wide: $2,000,000 + $700,000 = $2,700,000.\n3. **Subtract depreciation.** It is an expense the funds never record: $2,700,000 - $400,000 = $2,300,000.\n4. **Find the equipment's book value.** $500,000 - $320,000 = $180,000.\n5. **Replace the proceeds with the loss.** Remove the $120,000 other financing source and record the loss of $180,000 - $120,000 = $60,000. Together: -$120,000 - $60,000 = -$180,000.\n6. **Finish.** $2,300,000 - $180,000 = $2,120,000.\n\nThe answer is $2,120,000.\n\nOn the exam, a shortcut: when a capital asset is sold, the reconciling item is always minus its book value, whatever the proceeds. The proceeds come out and the gain or loss goes in, and the two always net to the book value.",
+      "followups": [
+        "What if the equipment had been fully depreciated?",
+        "What worksheet entry records this sale?",
+        "How would a donated asset change the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01044.mcq-explain-choices": 1,
+    "MCQ-BAR-01044.mcq-concept": 1,
+    "MCQ-BAR-01044.mcq-steps": 1
+  }
+}

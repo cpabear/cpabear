@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01157",
+  "hash": "5d7a9647e7f8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01157.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"We were not required to verify the information provided by management.\" The compilation report states that the accountant did not audit or review the statements, was not required to verify the information management provided, and does not express an opinion, a conclusion, or any assurance.\n\n**Based on our compilation, we are not aware of any material modifications.** Not being aware of material modifications is a review conclusion, which gives limited assurance. A compilation report gives no conclusion or assurance of any kind.\n\n**Our procedures consisted mainly of reading the statements for obvious errors.** A compilation report does not describe procedures. The accountant does read the statements for obvious material misstatement, but the report says only that it did not audit or review them.\n\n**We were not required to verify the information provided by management.** This is the answer. It is one of the statements every compilation report makes, alongside the statements that the accountant did not audit or review the statements and expresses no opinion, conclusion, or assurance.\n\n**We are independent of Grizzly Inc., as this engagement requires.** Independence is not required for a compilation, and the report does not say that the accountant is independent. It mentions independence only when the accountant lacks it.\n\nThe facts that the CPA is independent, the disclosures are complete, and nothing obvious turned up describe a clean compilation: the report needs no statement on independence, no paragraph on omitted disclosures, and no paragraph on a departure.",
+      "followups": [
+        "Does a compilation report need a title?",
+        "What date goes on the compilation report?",
+        "What would the report add if Grizzly omitted the disclosures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01157.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the contents of a compilation report. The report is short because the engagement gives no assurance, and much of what it says is about what the accountant did not do. It must include:\n\n1. A statement that management is responsible for the financial statements\n2. Identification of the financial statements compiled\n3. A statement that the accountant performed the compilation in accordance with SSARSs\n4. A statement that the accountant did not audit or review the statements, was not required to verify the information provided by management, and does not express an opinion, a conclusion, or any assurance\n5. The accountant's or firm's signature, the city and state, and the date the accountant completed the compilation procedures\n\nA title is not required, and the report neither describes procedures nor gives a conclusion. It grows only when something calls for it: a statement that the accountant is not independent, a paragraph on management's election to omit substantially all disclosures, or a separate paragraph on a known departure.\n\nGrizzly's CPA is independent, the disclosures are complete, and no obvious misstatements turned up, so Grizzly gets the plain report. Of the four choices, only \"We were not required to verify the information provided by management\" belongs in it; the others come from a review report or describe things a compilation report leaves out. See [The Compilation Report](/aud/attestation-and-review-engagements/accounting-and-review-services#the-compilation-report).",
+      "followups": [
+        "What does a review report say that this one doesn't?",
+        "How does the report change if the CPA lacks independence?",
+        "Who is responsible for the compiled statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01157.mcq-explain-choices": 1,
+    "MCQ-AUD-01157.mcq-concept": 1,
+    "MCQ-AUD-01157.mcq-remember": 1
+  }
+}

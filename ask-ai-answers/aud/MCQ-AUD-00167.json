@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00167",
+  "hash": "36c31e60caf1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00167.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reporting its evaluation to the PCAOB on Form QC. QC 1000 follows the same risk-based design as SQMS 1, so most of the system looks the same under both. The difference is the filing: QC 1000 requires the firm to evaluate its system annually and report the results to the PCAOB on Form QC, while SQMS 1 requires the evaluation but no report to a regulator.\n\n**Setting quality objectives and assessing quality risks.** Both standards are risk-based. Each has the firm establish quality objectives, identify and assess quality risks, and design and implement responses through its risk assessment process.\n\n**A system with eight components, including monitoring.** QC 1000 has the same eight components as SQMS 1: two processes, the firm's risk assessment process and monitoring and remediation, and six others, from governance and leadership to information and communication.\n\n**An annual evaluation of whether the system is working.** SQMS 1 also requires an evaluation, at least annually, by the individual with ultimate responsibility for the system, of whether it provides reasonable assurance that its objectives are being achieved. The evaluation is common to both standards; only the report to the regulator is new.\n\n**Reporting its evaluation to the PCAOB on Form QC.** This is the answer. Form QC is the PCAOB's addition, and it applies to registered firms like Honeycomb & Hollow.",
+      "followups": [
+        "When does QC 1000 take effect?",
+        "Can firms choose their annual evaluation date under QC 1000?",
+        "Who must the firm tell about a negative SQMS 1 evaluation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00167.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the PCAOB's QC 1000 compares with the AICPA's SQMS 1.\n\nThe idea: the two standards were built on the same model, so a firm that audits both issuers and nonissuers finds the same structure under each. QC 1000, *A Firm's System of Quality Control*, replaces the PCAOB's interim quality control standards for registered firms and takes effect December 15, 2026.\n\n| Feature | SQMS 1 (AICPA) | QC 1000 (PCAOB) |\n|---|---|---|\n| Design | Risk-based: objectives, risks, responses | Same |\n| Components | Eight, two of them processes | The same eight |\n| Evaluation of the system | At least annually | Annually |\n| Report to a regulator | None | Results reported to the PCAOB on Form QC |\n\nApplied to Honeycomb & Hollow: because it audits issuers, it is registered with the PCAOB, so QC 1000 governs its system for its issuer audits once effective. Quality objectives and risks, the eight components, and the annual evaluation are all things SQMS 1 already requires. What QC 1000 adds is the Form QC report.\n\nOn the exam, the provisions of QC 1000 not affected by the September 2026 amendments are eligible for testing from January 1, 2027, and the amendments from July 12, 2027. See [The PCAOB's QC 1000](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-pcaobs-qc-1000).",
+      "followups": [
+        "What did the September 2026 amendments change?",
+        "What are the six components besides the two processes?",
+        "Which standards apply before QC 1000 takes effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00167.mcq-explain-choices": 1,
+    "MCQ-AUD-00167.mcq-concept": 1,
+    "MCQ-AUD-00167.mcq-remember": 1
+  }
+}

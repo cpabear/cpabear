@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01158",
+  "hash": "c28018ae1b0c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01158.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Panda needs another way to monitor the Phoenix data center. A review of a vendor's SOC report counts as monitoring only if the report covers the services the service organization actually uses.\n\n**The report supports Panda's reliance, since its opinion is unmodified.** The opinion covers Kingfisher's Dallas and Reno data centers. Panda's servers are in Phoenix, so the clean opinion and the absence of deviations say nothing about the controls Panda relies on. Coverage is the first thing a review that counts checks.\n\n**Kingfisher can come out of the description.** Whether a vendor is a subservice organization depends on whether its controls are necessary, with Panda's, to meet the commitments. Kingfisher's physical security in Phoenix still is, report or no report, so DC7 still applies and the CSOCs stay.\n\n**The Phoenix controls should be listed as CUECs.** CUECs are controls the system's design assumes user entities, Panda's customers, perform. Controls assumed at a vendor are CSOCs, and the lack of a report covering them does not change what they are.\n\n**Panda needs another way to monitor the Phoenix data center.** This is the answer. For Panda's purposes, Kingfisher has no SOC report, so Panda must use the other forms of monitoring the chapter lists: periodic site visits, questionnaires answered with supporting evidence, regular meetings to review performance against the service level agreement, testing by internal audit at the vendor, and watching outside sources such as complaints and news of incidents.\n\nThe 12-month period and the lack of deviations would matter only if the report covered Phoenix. Here they cannot help, because the report is about other buildings.",
+      "followups": [
+        "What else should a review of a SOC report check?",
+        "Would a contract clause on physical security be enough?",
+        "What if the report covered only three months of Panda's period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01158.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what makes a review of a vendor's SOC report a real monitoring control.\n\nA SOC report is evidence only about what it covers. If the report is about a different building, or a different period, reading it tells the service organization nothing about the vendor controls it actually relies on.\n\nThe rule: under either method, DC7 asks the description to cover the service organization's monitoring of each subservice organization. A review of the vendor's SOC report counts only if it checks that the report covers the services the service organization uses and enough of its period, reads the opinion and any deviations, evaluates the deviations and follows up on them, and confirms that the service organization performs the CUECs the report lists. When a vendor has no SOC report, monitoring takes other forms, such as site visits, questionnaires answered with supporting evidence, meetings to review performance against the service level agreement, testing by internal audit, and watching outside sources.\n\nApplied to Panda: Kingfisher's report covers Dallas and Reno, and Panda's servers are in Phoenix. The report fails the first check, so it gives Panda no basis for relying on the Phoenix controls, however clean the opinion. Panda is in the same position as a company whose vendor has no SOC report and must monitor the Phoenix data center in other ways. Kingfisher stays in the description as a carved-out subservice organization, with its CSOCs, because Panda still depends on its controls.\n\nSee [Monitoring a Subservice Organization](/isc/soc-engagements/the-system-description#monitoring-a-subservice-organization).",
+      "followups": [
+        "Which CUECs in Kingfisher's report would fall on Panda?",
+        "Would a questionnaire without evidence count as monitoring?",
+        "How should Panda describe its site visits in the description?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01158.mcq-explain-choices": 1,
+    "MCQ-ISC-01158.mcq-concept": 1
+  }
+}

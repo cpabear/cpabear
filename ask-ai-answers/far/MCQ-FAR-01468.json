@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01468",
+  "hash": "0d97b6c1c440",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01468.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. A rollforward rebuilt from source documents shows what the ledger should hold; a balancing figure for collections hides any difference instead of finding it.\n\n**$6,000.** This is the answer. From sources: $180,000 + $700,000 credit sales + $1,500 recovery reinstated - $640,000 collections on account - $12,000 credit memos - $5,000 write-offs = $224,500. The ledger shows $230,500, so it holds $6,000 that the sources do not support.\n\n**$7,500.** This leaves out the $1,500 recovery, ending at $223,000. When Panda reinstated the written-off account, it debited receivables and credited the allowance, and only then did the collection credit receivables. The reinstatement is an increase line, so leaving it out overstates the gap. The $7,500 is also the difference between the journal's collections and the staff's figure ($640,000 - $632,500), which is not the same thing as the unsupported amount.\n\n**$9,000.** This subtracts the recovery instead of adding it, ending at $221,500. Reinstatement adds the account back to receivables; only the collection that follows takes it off.\n\n**$56,000.** This subtracts the whole $690,000 cash receipts journal, ending at $174,500. The $35,000 of cash sales and the $15,000 of loan proceeds never passed through receivables. Only the $640,000 of collections on account belongs in the rollforward.\n\nThe staff's $632,500 was $7,500 below the journal's collections because it absorbed both the $6,000 the ledger cannot support and the $1,500 recovery the staff left out. Panda now investigates the $6,000 before deciding on any adjustment.",
+      "followups": [
+        "Where should Panda look first for the $6,000?",
+        "Why does reinstatement come before recording the collection?",
+        "What if the ledger were lower than the rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01468.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the main review finding in the receivables exercise: a rollforward that solves for collections proves nothing. In plain English, if you choose the collections figure that makes the schedule end at the ledger balance, the schedule will always agree, however wrong the ledger is. Any error is buried in the figure you solved for.\n\nThe rule: every rollforward line comes from a source. Collections on account come from the cash receipts journal, separated from cash sales and other receipts, and a recovery reinstated is its own increase line, because reinstatement debits receivables before the collection credits them. The rebuilt rollforward produces an ending balance to compare with the ledger, and the difference is where the investigation starts.\n\nFor Panda:\n\n| Line | Source | Amount |\n|---|---|---:|\n| Beginning balance | Audited Year 1 statements | $180,000 |\n| Credit sales | Sales journal | 700,000 |\n| Recovery reinstated | Collection records | 1,500 |\n| Collections on account | Cash receipts journal | (640,000) |\n| Credit memos | Credit memo register | (12,000) |\n| Write-offs | Approved write-off list | (5,000) |\n| Supported balance | | $224,500 |\n\nThe ledger shows $230,500, so $6,000 is unsupported. The staff's $632,500 absorbed that $6,000 and the $1,500 recovery.\n\nSee [Review Findings](/far/accounting-basics/reconciliations-and-rollforwards#review-findings-1).",
+      "followups": [
+        "What kinds of entries could explain the unsupported $6,000?",
+        "Why subtract only the collections on account?",
+        "How do recoveries affect the allowance rollforward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01468.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the agreed beginning balance.** $180,000.\n2. **Add the increases.** Credit sales: $180,000 + $700,000 = $880,000. Recovery reinstated: $880,000 + $1,500 = $881,500.\n3. **Subtract the decreases from their sources.** Collections on account only: $881,500 - $640,000 = $241,500. Credit memos: $241,500 - $12,000 = $229,500. Write-offs: $229,500 - $5,000 = $224,500.\n4. **Compare with the ledger.** $230,500 - $224,500 = $6,000.\n5. **Explain the staff's figure.** $640,000 - $632,500 = $7,500, which is the $6,000 unsupported plus the $1,500 recovery left out.\n\nThe ledger exceeds the supported balance by $6,000. On the exam, split the cash receipts journal before you subtract anything.",
+      "followups": [
+        "What if the recovery had not been reinstated first?",
+        "How would an unposted credit memo show up?",
+        "Should Panda adjust the ledger by $6,000 right away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01468.mcq-explain-choices": 1,
+    "MCQ-FAR-01468.mcq-concept": 1,
+    "MCQ-FAR-01468.mcq-steps": 1
+  }
+}

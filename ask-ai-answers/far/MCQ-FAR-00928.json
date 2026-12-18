@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00928",
+  "hash": "9eaf8f48abcd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00928.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Comparing late-December shipping log entries with sales invoices.\" The sale is missing from both the subledger and the ledger, so any procedure that compares or recomputes those records cannot see it. Only a record from outside the books can.\n\n**Comparing late-December shipping log entries with sales invoices.** This is the answer. The shipping log is a record outside the books. Tracing shipments near year-end to their invoices shows a December 31 shipment that was invoiced in January, which is a cutoff error.\n\n**Reconciling the subledger total to the receivables control account.** The sale is missing from both records, so they still agree. A reconciliation finds only differences between the records it compares.\n\n**Footing the aged trial balance and tracing its total to the ledger.** Footing confirms that the listed balances add up, and tracing confirms that they agree with the ledger. Neither can show a sale that was never listed.\n\n**Recomputing the allowance for credit losses on the corrected aging.** The allowance is computed on the receivables that were recorded. Recomputing it does not test whether every sale was recorded.\n\nThe direction of the comparison matters too. Starting from the shipments and looking for their invoices is what finds a sale left out; starting from the recorded invoices would only confirm sales already in the books.",
+      "followups": [
+        "What entry corrects the unrecorded December 31 sale?",
+        "What other outside records pair with reconciliations?",
+        "Would a customer confirmation have found this error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00928.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A reconciliation compares two records and explains every difference between them. It is powerful for errors that reach one record and not the other, and blind to errors that reach neither. The chapter's phrase for this is that agreement is not proof: if a transaction is missing from both records, or both put it in the wrong period, the two agree and both are wrong.\n\nPolar's December 31 shipment went FOB shipping point, so control passed to the customer that day, and the sale belongs in Year 2. But Polar recorded it in neither the subledger nor the ledger until January 5. Every procedure that works only with those two records will pass it by:\n\n- The subledger-to-ledger reconciliation finds no difference, because both lack the sale.\n- Footing the aging and tracing its total checks arithmetic and agreement, not completeness.\n- Recomputing the allowance works on the recorded balances.\n\nThat is why each reconciliation is paired with evidence from outside the books: the bank statement, the physical count, vendor statements, and shipping and receiving records around year-end. The review checklist puts it as one line: shipping records around year-end cover what both records may have missed. Comparing the shipping log's late-December entries with the sales invoices finds the shipment that has no December invoice.\n\nThe chapter's exam tip applies directly: a fact pattern that mentions shipping terms or shipping dates is pointing at cutoff. See [Review Checklist](/far/accounting-basics/reconciliations-and-rollforwards#review-checklist).",
+      "followups": [
+        "Why does FOB shipping point put the sale in Year 2?",
+        "What does a search for unrecorded liabilities do for payables?",
+        "How does this error affect Year 2 gross profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00928.mcq-explain-choices": 1,
+    "MCQ-FAR-00928.mcq-concept": 1,
+    "MCQ-FAR-00928.mcq-remember": 1
+  }
+}

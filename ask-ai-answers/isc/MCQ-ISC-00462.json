@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00462",
+  "hash": "ca3f1178eeca",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00462.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is network exploitation; segmentation that limits which systems can reach each other. The attacker is moving from the first foothold across the network to the payroll database server, and segmentation would have kept the workstation from reaching that server at all.\n\n**Network exploitation; segmentation that limits which systems can reach each other.** This is the answer. Network exploitation is moving through the network to reach other systems and the data the attacker wants, often called lateral movement. Scanning the network from the compromised workstation and signing in to the payroll server is exactly that. Because the server sits on the same network as every workstation, one compromised workstation reaches it; segmentation, with firewall rules that let only the systems that need the payroll server reach it, would limit the damage.\n\n**Escalation of privileges; segmentation that limits which systems can reach each other.** The control is right, but the stage is not. Escalation is moving from ordinary rights to administrator rights. The attacker here is moving sideways, to another system, with a captured password.\n\n**Gaining access; filtering of incoming email.** Gaining access happened earlier, with the phishing email, and email filtering might have stopped it. But the question asks about the stage now under way, and the attacker is already in.\n\n**Covering tracks; forwarding logs to a central server.** Covering tracks is deleting or altering evidence. Nothing in the stem suggests the attacker has touched the logs yet. Log forwarding preserves evidence; it does not limit how far an attacker can move.\n\nThe fact that the server shares a network with every workstation is the clue to the control. On a flat network, a single foothold reaches everything.",
+      "followups": [
+        "What does lateral movement mean in this context?",
+        "How do firewall rules support segmentation?",
+        "What would escalation of privileges look like here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00462.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the network exploitation stage of a cyber-attack and the control that limits it.\n\nThe blueprint's stages are reconnaissance, gaining access, escalation of privileges, maintaining access, network exploitation, and covering tracks. Network exploitation is the stage in which the attacker moves through the network from the first foothold to reach other systems and the data the attacker wants, then takes or damages it. It is often called lateral movement, because the attacker moves sideways from one system to the next rather than up to higher rights:\n\n| Direction of movement | Stage |\n|---|---|\n| Up, from an ordinary account to administrator rights | Escalation of privileges |\n| Sideways, from one system to another | Network exploitation |\n\nHow far an attacker can move sideways depends on the network's design. On a flat network, where every system can reach every other, one compromised workstation is a path to everything. Segmentation divides the network into parts, with firewall rules that let only the systems that need a server reach it, so a single foothold reaches only its own segment.\n\nAt Bear, the phishing email was gaining access. Scanning the network from that workstation and signing in to the payroll database server with a captured password is network exploitation. The server sits on the same network as every workstation, so nothing stood between the foothold and the payroll data. Segmentation that limits which systems can reach each other is the control that would have limited the damage at this stage. See [Stages of a Cyber-Attack](/isc/security/threats-and-attacks#stages-of-a-cyber-attack).",
+      "followups": [
+        "Which stage comes before network exploitation?",
+        "Why does detecting an attack earlier limit the damage?",
+        "How does segmentation also help against worms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00462.mcq-explain-choices": 1,
+    "MCQ-ISC-00462.mcq-concept": 1,
+    "MCQ-ISC-00462.mcq-remember": 1
+  }
+}

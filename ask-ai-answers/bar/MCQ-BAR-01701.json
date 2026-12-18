@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01701",
+  "hash": "a8b42e33e954",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01701.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Two statements, with a column for each fiduciary fund type. Fiduciary funds present a statement of fiduciary net position and a statement of changes in fiduciary net position, each with a column for each fund type.\n\n**A column for each fiduciary fund type.** This is the required format. Bear City's five funds fall into three types: pension (and other employee benefit) trust funds, which include both the pension and the OPEB trust funds; private-purpose trust funds; and custodial funds. Any fiduciary component units would be reported in the same statements.\n\n**A column for each major fiduciary fund.** This borrows the major fund rule from the governmental and enterprise fund statements, where each major fund gets its own column. Fiduciary funds are not sorted into major and nonmajor funds; they are presented by fund type.\n\n**One column for all fiduciary funds combined.** This loses the distinction between kinds of fiduciary activity. Pension resources held for retirees and taxes held for other governments are reported in separate fund type columns.\n\n**Three statements, including a statement of cash flows.** A statement of cash flows is part of the proprietary fund statements. Fiduciary funds present exactly two statements, and they use additions and deductions rather than revenues and expenses.",
+      "followups": [
+        "Where would a fiduciary component unit be reported?",
+        "Why are inflows called additions rather than revenues?",
+        "What line items appear under net position in these statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01701.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the format of the fiduciary fund financial statements. The idea: fiduciary resources belong to beneficiaries, so they get their own statements, with their own vocabulary, apart from the government's governmental and proprietary funds.\n\nThe rule:\n\n- Fiduciary funds present exactly two statements: the **statement of fiduciary net position** (assets, deferred outflows, liabilities, deferred inflows, and net position at the end of the period) and the **statement of changes in fiduciary net position** (additions and deductions during the period).\n- Each statement has a column for each fiduciary fund type: pension (and other employee benefit) trust funds, investment trust funds, private-purpose trust funds, and custodial funds.\n- Fiduciary component units are reported in the same statements, with the primary government's own fiduciary funds.\n- Inflows are additions and outflows are deductions, not revenues and expenses.\n\nApplied here, Bear City presents two statements. Its pension and OPEB trust funds fall in the pension (and other employee benefit) trust funds type, its two private-purpose trust funds in the private-purpose type, and its custodial fund in the custodial type. There is no statement of cash flows and no column for each major fund.\n\nSee [Required Financial Statements](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#required-financial-statements) for the typical line items in each statement.",
+      "followups": [
+        "How does the statement of changes reach ending net position?",
+        "What is net position called in a pension trust fund?",
+        "What are typical deductions in a pension trust fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01701.mcq-explain-choices": 1,
+    "MCQ-BAR-01701.mcq-concept": 1
+  }
+}

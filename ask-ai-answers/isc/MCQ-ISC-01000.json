@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01000",
+  "hash": "d1d180e59e2a",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01000.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Sun Bear may charge a reasonable fee or refuse to act on the requests. Responses to data subject requests are normally free, but a controller may charge a reasonable fee or refuse when a request is manifestly unfounded or excessive, for example because it is repetitive.\n\n**Sun Bear may charge a reasonable fee or refuse to act.** This is the answer. The customer has sent the same access request every week for three months after receiving a full answer, and nothing has changed. That is the repetitive pattern Article 12 treats as excessive. Sun Bear carries the burden: it must be able to show the requests are excessive.\n\n**Sun Bear must answer each request in full and free of charge within one month.** This states the normal rule but ignores its exception. One month and no fee apply to ordinary requests. Manifestly unfounded or excessive requests let the controller charge a reasonable fee or refuse.\n\n**Sun Bear may ignore the requests without replying.** Refusing is allowed here, but silence is not. A controller that decides not to act must tell the data subject within one month, give its reasons, and note that he may complain to a supervisory authority or seek a judicial remedy.\n\n**Ursa Cloud must answer the requests.** Ursa hosts the data, but it is a processor. The controller, Sun Bear, answers data subject requests. Ursa's duty under its Article 28 contract is to help Sun Bear respond, not to take over.\n\nThe January answer arriving within two weeks, free of charge, shows Sun Bear handled the first request properly. That is part of what makes the weekly repeats excessive.",
+      "followups": [
+        "What counts as a manifestly unfounded request?",
+        "When can Sun Bear extend the one-month deadline?",
+        "Must Sun Bear erase data whenever a customer asks?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01000.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the procedural rules in Article 12 for answering data subject requests, and the limit on requests that abuse the process.\n\nThe idea: the GDPR gives people rights over their data, such as access, rectification, and erasure, and it wants those rights to be cheap and quick to use. But it does not want a controller tied up answering the same request over and over.\n\nThe rule:\n\n- The controller acts on a request without undue delay and within one month of receiving it.\n- It may extend that by two further months where necessary, given the complexity and number of requests, if it tells the person of the extension and the reasons within the first month.\n- Responses are free of charge.\n- When a request is manifestly unfounded or excessive, for example because it is repetitive, the controller may charge a reasonable fee or refuse to act, and it must be able to show that the request is.\n- If it does not act, it tells the person within one month, with its reasons and a note that he may complain to a supervisory authority or go to court.\n\nApplied here: Sun Bear answered the first access request in full and for free. The customer then repeated the same request weekly for three months, with no change in his data. Those repeats are excessive, so Sun Bear may charge a reasonable fee or refuse, as long as it can show why and, if it refuses, tells him so within a month. Ursa, the processor, helps but does not answer.\n\nSee [Responding to Data Subject Requests](/isc/regulations-standards-and-frameworks#responding-to-data-subject-requests) in the chapter.",
+      "followups": [
+        "What if the customer's data had changed since January?",
+        "Does the right to erasure have similar limits?",
+        "What must the refusal letter tell the customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01000.mcq-explain-choices": 1,
+    "MCQ-ISC-01000.mcq-concept": 1
+  }
+}

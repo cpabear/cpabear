@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00911",
+  "hash": "3d21a2734d35",
+  "answers": [
+    {
+      "id": "MCQ-REG-00911.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"He may sit now but must reach 150 hours to be licensed.\" Sitting for the exam and earning a license are separate steps, and Theo's state sets a lower education bar for the first than for the second.\n\n**He may not sit until he has 150 hours.** This treats the license's education requirement as an exam requirement. Many states let candidates sit before they meet the full education requirement, and Theo's state lets them sit once they hold a bachelor's degree, which he has.\n\n**He may be licensed as soon as he passes.** Passing all four sections is only one of the three Es. The license also needs education and experience, and Theo has 120 of the 150 semester hours and has just started work.\n\n**He may be licensed once he passes and works for 2 years.** This applies the newer pathway, a bachelor's degree with an accounting concentration plus 2 years of experience. That route exists only in states that adopt it, and Theo's state has not. However long he works, his state requires 150 semester hours.\n\n**He may sit now but must reach 150 hours.** This is the answer. He may begin the exam with his bachelor's degree, but before he can be licensed he must also complete 150 - 120 = 30 more semester hours, pass all four sections within the board's credit window, and complete 1 year of supervised experience.\n\n| Step | What Theo's state requires | Theo now |\n|---|---|---|\n| Sit for the exam | A bachelor's degree | Met |\n| Education for the license | 150 semester hours | 120 hours |\n| Examination | All four sections within the credit window | Not started |\n| Experience | 1 year | Just started |\n\nWho pays for the review course is a detail the question does not use.",
+      "followups": [
+        "What if his state had adopted the newer pathway?",
+        "How long does Theo have to pass all four sections?",
+        "Can Theo call himself a CPA once he passes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00911.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the requirements for a CPA license and how they differ from the requirements to sit for the exam.\n\nThe idea: a license rests on three things, the \"three Es\": education, examination, and experience. Taking the exam is only one step toward the license, so a state can let candidates start the exam before they have all the education the license needs.\n\nThe rule: under the traditional pathway, a license requires 150 semester hours, including a bachelor's degree with required accounting and business courses; passing all four sections of the Uniform CPA Examination within the board's credit window; and typically 1 year of supervised experience. Under the newer pathway, for which the AICPA and NASBA approved model legislation in May 2025, a bachelor's degree with an accounting concentration is enough education, but the experience requirement is 2 years. The newer pathway applies only in states that adopt it. Separately, many states let candidates sit for the exam once they hold a bachelor's degree.\n\nApplied to Theo: his state has only the traditional pathway, so his license needs 150 semester hours, and he has 120. His state lets him sit with a bachelor's degree, so he may start the exam now. To be licensed, he must add 30 semester hours, pass all four sections, and complete a year of experience. Working 2 years would not substitute for the extra hours in his state.\n\nThe chapter's table of the two pathways is in [Licensing Requirements](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#licensing-requirements).",
+      "followups": [
+        "What is the credit window, and who sets it?",
+        "Does the newer pathway apply in every state?",
+        "What must a CPA do to keep the license active?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00911.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember the license as the **three Es: education, examination, and experience**. A license needs all three. Sitting for the exam needs only enough of the first E to get in the door, which in many states is a bachelor's degree.\n\nSo ask two questions of any licensing fact pattern:\n\n1. **Can the candidate sit?** Check the state's rule for sitting, often a bachelor's degree.\n2. **Can the candidate be licensed?** Check every E under the pathway the state offers: 150 hours plus about 1 year of experience, or, only where adopted, a bachelor's degree with an accounting concentration plus 2 years.\n\nTheo passes the first test today. He fails the second on education (120 of 150 hours) and on experience, and the 2-year route is closed because his state has not adopted it.",
+      "followups": [
+        "Which E does the newer pathway trade for more experience?",
+        "Do the three Es matter when a CPA moves states?",
+        "Is passing the exam enough to use the CPA title?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00911.mcq-explain-choices": 1,
+    "MCQ-REG-00911.mcq-concept": 1,
+    "MCQ-REG-00911.mcq-remember": 1
+  }
+}

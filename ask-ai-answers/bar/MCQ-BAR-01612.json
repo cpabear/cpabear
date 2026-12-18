@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01612",
+  "hash": "e6437e704fbc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01612.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. In a sales-type lease, interest accrues on the whole net investment, including the unguaranteed residual asset, so by the end of the lease the net investment has grown to the undiscounted residual Grizzly expects back.\n\n**$0.** This assumes the four payments pay off the whole net investment. The payments recover the lease receivable, $70,919, with interest. Sloth does not pay for the unguaranteed residual; Grizzly recovers it when the machine comes back.\n\n**$9,872.** This keeps the unguaranteed residual asset at its commencement amount, $12,000 × 0.822702. Interest at 5% accrues on that part of the net investment too, so it grows each year, back to about $12,000 after four years.\n\n**$12,000.** This is the answer. The net investment starts at $80,791 ($70,919 receivable plus $9,872 residual asset) and, after four years of 5% interest and four $20,000 payments, ends at about $12,000, which Grizzly reclassifies to the machine.\n\n**$12,800.** This depreciates the $64,000 cost for four of five years, $64,000 - 4 × $12,800, as if Grizzly had kept the machine on its books. That is operating lease accounting. In a sales-type lease, Grizzly derecognized the machine at commencement, and it comes back at the remaining net investment.\n\n| Year | Beginning | Interest (5%) | Payment | Ending |\n|---|---:|---:|---:|---:|\n| 1 | $80,791 | $4,040 | $20,000 | $64,831 |\n| 2 | $64,831 | $3,242 | $20,000 | $48,073 |\n| 3 | $48,073 | $2,404 | $20,000 | $30,477 |\n| 4 | $30,477 | $1,524 | $20,000 | $12,001 |\n\nThe $1 difference from $12,000 is rounding.",
+      "followups": [
+        "What entry records the machine's return?",
+        "How does the residual affect Grizzly's selling profit?",
+        "How much interest does Grizzly earn in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01612.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the unguaranteed residual in a sales-type lease and what happens to it over the lease.\n\nThe idea: when a lessor expects the asset back with value left in it, it has not sold that part. It records the present value of that expected residual as part of its net investment, and the residual earns interest like the rest, growing back to its full expected value by the time the asset returns.\n\nThe rule: the net investment in a sales-type lease is the lease receivable (the present value of the lease payments, including any guaranteed residual) plus the unguaranteed residual asset (the present value of the residual no one guarantees). Interest income accrues on the whole net investment with the effective interest method, so the residual asset grows to its undiscounted amount by the end of the lease. When the asset is returned, the lessor reclassifies the remaining net investment to the asset.\n\nApplied to Grizzly: the net investment starts at $70,919 + $9,872 = $80,791. The four $20,000 payments recover the receivable with interest, while interest on the residual part builds it from $9,872 to $12,000. After the last payment, the net investment is $12,000, the amount Grizzly reclassifies to the machine. In the chapter's example, Bear's $7,835 residual asset grows to $10,000 the same way.\n\nSee [Variation: An Unguaranteed Residual](/bar/technical-accounting-combinations-and-reporting/leases#variation-an-unguaranteed-residual).",
+      "followups": [
+        "Why is the residual left out of cost of goods sold?",
+        "How would a lessee-guaranteed residual change the net investment?",
+        "What is Grizzly's selling profit at commencement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01612.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Lease receivable.** $20,000 × 3.545951 = $70,919.\n2. **Unguaranteed residual asset.** $12,000 × 0.822702 = $9,872.\n3. **Net investment.** $70,919 + $9,872 = $80,791.\n4. **Roll it forward.** Each year, add 5% interest and subtract the $20,000 payment:\n   - Year 1: $80,791 + $4,040 - $20,000 = $64,831\n   - Year 2: $64,831 + $3,242 - $20,000 = $48,073\n   - Year 3: $48,073 + $2,404 - $20,000 = $30,477\n   - Year 4: $30,477 + $1,524 - $20,000 = $12,001\n5. **Reclassify.** About $12,000 (the $1 is rounding) moves from the net investment to the machine.\n\nThe answer is $12,000. On the exam, skip the table: when the estimate has not changed, the net investment ends at the undiscounted expected residual.",
+      "followups": [
+        "What is Grizzly's interest income for Year 2?",
+        "What if Sloth had guaranteed the $12,000 residual?",
+        "Would the answer change in a direct financing lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01612.mcq-explain-choices": 1,
+    "MCQ-BAR-01612.mcq-concept": 1,
+    "MCQ-BAR-01612.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00143",
+  "hash": "d4d5955cdd3f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00143.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Grizzly only. A guarantor of payment is liable as soon as the debtor defaults, just like a surety, while a guarantor of collection is liable only after the creditor has tried and failed to collect from the debtor.\n\n**Grizzly only.** This is the answer. Grizzly guaranteed payment, so Kodiak's default is all Polar Bank needs. The bank does not have to notify Grizzly of the default or sue Kodiak first.\n\n**Panda only.** This reverses the two kinds of guaranty. Panda guaranteed collection, which makes it the guarantor the bank reaches last, after it has tried to collect from Kodiak and failed.\n\n**Both Grizzly and Panda.** This treats every guarantor as primarily liable. Grizzly is, but Panda's promise depends on the bank's failure to collect from Kodiak, for example by obtaining a judgment it cannot collect. Kodiak has enough assets to pay, and the bank has not even tried, so that condition is far from met.\n\n**Neither, until the bank sues Kodiak.** This applies the guarantor-of-collection condition to both guarantors. Trying to collect from the debtor first matters only for Panda. And for Panda, filing suit is only a start: it becomes liable once the bank has tried and failed to collect, such as by obtaining a judgment it cannot collect.\n\nBoth guaranties are in writing, as the Statute of Frauds requires for a promise to answer for another's debt, so neither guarantor has a defense on that ground. The $90,000 amount does not affect the answer.",
+      "followups": [
+        "What makes a surety different from a guarantor of payment?",
+        "What if Kodiak had no assets to pay?",
+        "Can Grizzly recover from Kodiak after paying?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00143.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how quickly a creditor can turn to someone who promised to back another's debt. The answer depends on the promise.\n\nA surety (or co-maker) is primarily liable: the creditor may demand payment the moment the debtor defaults, without first trying to collect from the debtor or even notifying the surety. A guarantor promises to pay if the debtor does not, and the terms of the guaranty decide when that promise takes effect:\n\n| Promise | When the creditor can collect from it |\n|---|---|\n| Surety, or guarantor of payment | As soon as the debtor defaults, with no notice or suit first |\n| Guarantor of collection | Only after the creditor has tried and failed to collect from the debtor, such as by obtaining a judgment it cannot collect |\n\nApply it to the two guaranties. Grizzly guaranteed payment, so Kodiak's missed payment is enough, and Polar Bank's failure to sue Kodiak or notify Grizzly does not matter. Panda guaranteed collection, so it is liable only after the bank tries to collect from Kodiak and fails. Kodiak has enough assets to pay, and the bank has not tried, so Panda owes nothing yet.\n\nThat is why Polar Bank may collect from Grizzly only. Both promises are in writing, as the Statute of Frauds requires for a promise to answer for another's debt. See [Definitions](/reg/business-law/debtor-creditor-relationships#definitions).",
+      "followups": [
+        "What is the main purpose rule?",
+        "Must a creditor notify a surety of the default?",
+        "What if the bank won a judgment it couldn't collect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00143.mcq-explain-choices": 1,
+    "MCQ-REG-00143.mcq-concept": 1,
+    "MCQ-REG-00143.mcq-remember": 1
+  }
+}

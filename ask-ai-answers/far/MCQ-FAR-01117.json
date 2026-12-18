@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01117",
+  "hash": "05231c5c28f5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01117.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $185,000. Dollar-value LIFO measures each year's change in inventory at base-year prices, then prices each new layer at the index for the year it was added.\n\n**$185,000.** This is the answer. At base-year prices, inventory is $176,000 ÷ 1.10 = $160,000 at the end of Year 1 and $216,000 ÷ 1.20 = $180,000 at the end of Year 2. The layers are $150,000 at 1.00, $10,000 at 1.10 ($11,000), and $20,000 at 1.20 ($24,000), for $185,000.\n\n**$186,000.** This prices both new layers at the Year 2 index: $150,000 + $30,000 × 1.20. The Year 1 layer was added when the index was 1.10, and it keeps that index in every later year.\n\n**$201,000.** This takes the Year 1 balance of $161,000 and adds the $40,000 increase in inventory at year-end prices ($216,000 - $176,000), skipping the restatement to base-year prices. Part of the $40,000 is only higher prices. At base-year prices, quantities grew by $20,000, which is $24,000 at Year 2 prices.\n\n**$216,000.** This is inventory at current year-end prices, its current cost. Dollar-value LIFO keeps older layers at their older, lower price levels.\n\n| Layer | Base-year dollars | Index | LIFO cost |\n|---|---:|---:|---:|\n| Base | $150,000 | 1.00 | $150,000 |\n| Year 1 | 10,000 | 1.10 | 11,000 |\n| Year 2 | 20,000 | 1.20 | 24,000 |\n| Total | $180,000 | | $185,000 |",
+      "followups": [
+        "What if Year 2 inventory fell to $165,000 at base-year prices?",
+        "Why use a price index instead of counting units?",
+        "What is Bear's LIFO reserve at the end of Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01117.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests dollar-value LIFO, which measures LIFO layers in dollars with a price index instead of in units.\n\nThe idea: under LIFO, each year in which inventory grows adds a new layer, priced at that year's costs, on top of the older ones. Tracking layers unit by unit is impractical for thousands of products, so dollar-value LIFO asks one question each year: did the quantity of inventory grow, measured in base-year dollars? Dividing by the price index strips out the price change, so a rise in prices alone adds no layer.\n\nThe rule has three steps. Convert ending inventory to base-year prices by dividing by the year's index. Compare the result with the prior year's total at base-year prices to find any new layer. Then price each layer at the index for the year it was added.\n\nFor Bear, $176,000 ÷ 1.10 = $160,000, so Year 1 added a $10,000 layer, priced at $11,000. Then $216,000 ÷ 1.20 = $180,000, so Year 2 added a $20,000 layer, priced at $24,000. With the $150,000 base layer, inventory is $185,000.\n\nSee [LIFO Layers and Dollar-Value LIFO](/far/assets/inventory#lifo-layers-and-dollar-value-lifo).",
+      "followups": [
+        "What happens to the layers when inventory decreases?",
+        "What is a LIFO liquidation?",
+        "Does the LIFO conformity rule apply to Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01117.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Restate Year 1 to base-year prices.** $176,000 ÷ 1.10 = $160,000.\n2. **Find the Year 1 layer.** $160,000 - $150,000 = $10,000 at base-year prices.\n3. **Restate Year 2 to base-year prices.** $216,000 ÷ 1.20 = $180,000.\n4. **Find the Year 2 layer.** $180,000 - $160,000 = $20,000 at base-year prices.\n5. **Price each layer at its own year's index.** Base: $150,000 × 1.00 = $150,000. Year 1: $10,000 × 1.10 = $11,000. Year 2: $20,000 × 1.20 = $24,000.\n6. **Add the layers.** $150,000 + $11,000 + $24,000 = $185,000.\n\nInventory is $185,000. On the exam, build a small table of layers in base-year dollars before applying any index.",
+      "followups": [
+        "How would a decrease in Year 3 be priced?",
+        "What if the Year 2 index had been 1.08?",
+        "Why isn't the Year 1 layer repriced each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01117.mcq-explain-choices": 1,
+    "MCQ-FAR-01117.mcq-concept": 1,
+    "MCQ-FAR-01117.mcq-steps": 1
+  }
+}

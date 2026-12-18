@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01576",
+  "hash": "c99d44947bb5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01576.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that, with 90% confidence, fewer than 2% of entries lack approval. A discovery sample that turns up no deviations supports a conclusion, at the planned confidence level, that the deviation rate is below the critical rate.\n\n**With 90% confidence, fewer than 2%.** This is the answer. The sample of 114 is sized so that, if unapproved entries made up 2% or more of the 6,000, the sample would contain at least one with 90% probability. It contains none, so the auditor concludes, with 90% confidence, that the rate is below 2%.\n\n**With 90% confidence, fewer than 10%.** This uses the 10% risk as the rate. The 10% is the risk of failing to find a deviation when deviations occur at the critical rate or above, 1 minus the 90% confidence level. The rate in the conclusion is the 2% critical rate the auditor chose.\n\n**With 98% confidence, fewer than 2%.** This takes the confidence level as 1 minus the critical rate. Confidence and the critical rate are two separate judgments that size the sample. The auditor chose 90% confidence, and the conclusion carries that confidence, no more.\n\n**No entry was posted without approval.** A sample cannot prove that there are no deviations among the 5,886 entries the auditor did not examine. Discovery sampling supports only a conclusion that the rate is below the critical rate. To know that no entry lacks approval, the auditor would have to examine all of them.\n\n| Judgment | Polar's choice | Role |\n|---|---|---|\n| Confidence level | 90% | How sure the conclusion is |\n| Critical rate | 2% | The rate the conclusion is about |\n| Sample size | 114 | From the table, for 90% and 2% |",
+      "followups": [
+        "What if one unapproved entry had turned up?",
+        "How would 95% confidence change the sample size?",
+        "When is discovery sampling the right tool?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01576.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a discovery sample can and cannot conclude.\n\nThe idea: some deviations are so serious that even one matters, such as a journal entry posted without approval. The auditor does not need to estimate how often they happen; it needs to know whether they happen at any meaningful rate. Discovery sampling is built for that.\n\nThe rule: discovery sampling is a form of attribute sampling designed to find at least one deviation if deviations exist at or above a very low rate. It is used when the expected deviation rate is near zero and a single deviation would be significant. The sample size comes from the confidence level and the critical rate, the lowest rate of deviation the auditor wants to be nearly sure of catching. If the sample turns up no deviations, the auditor concludes, at the planned confidence level, that the rate is below the critical rate. If even one deviation appears, that conclusion is no longer possible, and the auditor typically stops sampling and investigates the deviation directly.\n\nApplied to Polar: at 90% confidence and a 2% critical rate, the table calls for 114 entries. If 2% or more of the 6,000 entries lacked approval, a random sample of 114 would contain at least one with 90% probability. None did, so the auditor concludes, with 90% confidence, that fewer than 2% lack approval. It cannot conclude that none do.\n\nSee [Discovery Sampling](/aud/audit-sampling/sampling-for-tests-of-controls#discovery-sampling).",
+      "followups": [
+        "How does the auditor choose the critical rate?",
+        "Does the 6,000-entry population change the sample size?",
+        "What if the auditor chose a 3% critical rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01576.mcq-explain-choices": 1,
+    "MCQ-AUD-01576.mcq-concept": 1
+  }
+}

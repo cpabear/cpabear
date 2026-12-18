@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01496",
+  "hash": "f2a15192d072",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01496.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Program development.\" Program development controls make sure new applications are tested before they go live, and Kodiak put a newly purchased payroll application into use without testing it.\n\n**Access controls.** These limit who can create, change, or delete data. Access to the payroll application is limited to payroll staff, so nothing in the facts points to an access problem.\n\n**Program development.** This is the answer. The application was new to Kodiak in April, and no one tested whether it calculated pay and withholdings correctly or whether employee balances carried over completely from the old system. Testing a new application before it goes live, including the balances it takes over from the system it replaces, is what program development controls are for.\n\n**Program change management.** This is the closest wrong answer. Change management covers changes to systems already in use, keeping them from corrupting data or altering processing logic. Kodiak did not change its existing payroll program; it replaced it with a new application that was never tested before going live.\n\n**IT operations.** These make sure batch jobs, interfaces, and backups run completely and correctly. The IT manager reviews the nightly processing logs, so the application's runs are monitored.\n\n| ITGC area | What it protects | Here |\n|---|---|---|\n| Access controls | Who can change data | Limited to payroll staff |\n| Program change management | Changes to existing systems | No change to an existing system |\n| IT operations | Jobs, interfaces, backups | Logs reviewed nightly |\n| Program development | Testing of new applications | Not tested before going live |",
+      "followups": [
+        "How should I respond to this deficiency in my payroll testing?",
+        "Would an untested update to the old system be change management?",
+        "Can I rely on payroll data from before April?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01496.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the four areas of IT general controls (ITGCs) and why each matters for the reliability of system data.\n\nIn plain English, data from a system is only as good as the controls over that system. If no one checked that a new program calculates correctly, the auditor has no basis for trusting what it produces.\n\nThe rule: the chapter names four ITGC areas.\n\n- **Access controls** limit who can create, change, or delete data.\n- **Program change management** keeps system changes from corrupting data or altering processing logic.\n- **IT operations** make sure batch jobs, interfaces, and backups run completely and correctly.\n- **Program development** makes sure new applications are tested before they go live.\n\nIf ITGCs are deficient, the auditor cannot rely on the affected data to the same degree. The options are to test the data more extensively, obtain it from another source, or rely less on data-dependent procedures and do more other substantive work.\n\nApplied to Kodiak: the payroll application was newly purchased and put into use in April without testing of its calculations or of the balances carried over from the old system. That is a program development deficiency. Access is limited and the nightly logs are reviewed, so the other areas are not the problem. For payroll data from April on, the auditor tests the data more extensively, such as recalculating pay for selected employees, or uses procedures that do not depend on the data.\n\nSee [IT General Controls Over Data-Generating Systems](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#it-general-controls-over-data-generating-systems) for the table of ITGC areas and an example.",
+      "followups": [
+        "What is an example of an IT operations deficiency?",
+        "How do effective ITGCs change my testing of system data?",
+        "Does a deficiency like this lead to a modified opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01496.mcq-explain-choices": 1,
+    "MCQ-AUD-01496.mcq-concept": 1
+  }
+}

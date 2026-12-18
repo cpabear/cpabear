@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00873",
+  "hash": "b58a038f21c2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00873.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000: transfers out of $200,000 to the housing authority and $700,000 to the capital projects fund, plus the $100,000 of the loan that will not be repaid.\n\n**$800,000.** This treats the $200,000 subsidy to the housing authority as an expenditure: $700,000 + $100,000. The housing authority is a blended component unit, reported as one of the city's funds, a special revenue fund. A subsidy to it is a payment from one fund to another with no repayment and no exchange, so it is a transfer out.\n\n**$900,000.** This treats the whole $300,000 to the parking fund as a loan: $200,000 + $700,000. The $100,000 the city does not expect to be repaid within a reasonable time is reported as a transfer. Only the other $200,000 is a receivable from the parking fund.\n\n**$1,000,000.** This is the answer: $200,000 + $700,000 + $100,000.\n\n**$1,500,000.** This adds the $500,000 subsidy to the transit authority: $1,000,000 + $500,000. A discretely presented component unit is not one of the city's funds, so flows to it are reported as if it were an outside party. The subsidy is an expenditure of the general fund, not a transfer.",
+      "followups": [
+        "What if the transit authority were a blended component unit?",
+        "How does the parking fund report the $100,000?",
+        "What entry records the loan to the parking fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00873.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which interfund payments are transfers, and how a component unit's presentation decides the answer for payments to it.\n\nA **transfer** is a flow between the government's own funds with no repayment and no exchange. The paying fund reports an other financing use, and the receiving fund an other financing source. Two related rules sort the rest of Bear City's payments:\n\n- **Component units.** A blended component unit is reported as one of the government's funds, so a subsidy to it is a transfer. A discretely presented component unit is not, so a subsidy to it is reported as if paid to an outside party: an expenditure.\n- **Loans not repaid.** A loan is a receivable in the lending fund, but the part not expected to be repaid within a reasonable time is reported as a transfer.\n\n| Payment | Classification | Other financing uses |\n|---|---|--:|\n| Transit authority subsidy (discretely presented), $500,000 | Expenditure | $0 |\n| Housing authority subsidy (blended), $200,000 | Transfer out | 200,000 |\n| Capital projects fund, no repayment, $700,000 | Transfer out | 700,000 |\n| Parking fund loan, part not repaid, $100,000 | Transfer out | 100,000 |\n| Parking fund loan, rest, $200,000 | Receivable | 0 |\n| Total | | $1,000,000 |\n\nSee [Interfund Activity in the Operating Statement](/bar/governmental-financial-statements/governmental-funds-financial-statements#interfund-activity-in-the-operating-statement).",
+      "followups": [
+        "Would a loan to the transit authority be an expenditure?",
+        "What does the capital projects fund report for the $700,000?",
+        "What does the general fund report as expenditures here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00873.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Transit authority subsidy, $500,000.** Discretely presented, so treated as an outside party: an expenditure, not an other financing use.\n2. **Housing authority subsidy, $200,000.** Blended and reported as a special revenue fund: a transfer out.\n3. **Capital projects fund, $700,000.** No repayment and no exchange: a transfer out.\n4. **Parking fund loan, $300,000.** Split it. The $100,000 not expected to be repaid within a reasonable time is a transfer out; the other $300,000 - $100,000 = $200,000 is a receivable.\n5. **Add the transfers out.** $200,000 + $700,000 + $100,000 = $1,000,000.\n\nThe answer is $1,000,000.\n\nOn the exam, for a payment to a component unit, find the words \"blended\" or \"discretely presented\" first. They alone decide between a transfer and an expenditure.",
+      "followups": [
+        "What does the general fund report as due from the parking fund?",
+        "What if the housing authority were discretely presented?",
+        "How do transfers show in the receiving funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00873.mcq-explain-choices": 1,
+    "MCQ-BAR-00873.mcq-concept": 1,
+    "MCQ-BAR-00873.mcq-steps": 1
+  }
+}

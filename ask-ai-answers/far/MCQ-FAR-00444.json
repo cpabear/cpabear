@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00444",
+  "hash": "0d6c7ce389fe",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00444.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,185. The bonds were outstanding for only three months of Year 1, October through December, which is half of the first semiannual period. Interest expense under the effective interest method is the carrying amount times the 4% half-year rate, times 3/6.\n\n**$10,500.** This is only the interest accrued at the 7% stated rate: $600,000 × 7% × 3/12 = $10,500. That is the interest payable at year-end, but Panda also amortizes the discount for the three months, which adds $685 of expense.\n\n**$11,185.** This is the answer: $559,229 × 4% × 3/6 = $11,185. Of that, $10,500 is interest payable and $685 amortizes the discount.\n\n**$12,000.** This applies the 8% yield to the $600,000 face amount: $600,000 × 8% × 3/12 = $12,000. The effective interest method applies the yield to the carrying amount, which is below face by the $40,771 discount.\n\n**$22,369.** This is a full six months of interest: $559,229 × 4% = $22,369. The first interest period runs to April 1, Year 2, and only October through December falls in Year 1.\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 11,185\nCr. Discount on bonds payable[cl] 685\nCr. Interest payable[l] 10,500\n```",
+      "followups": [
+        "How is the April 1, Year 2, payment recorded?",
+        "What is the carrying amount at December 31, Year 1?",
+        "What if Panda used straight-line amortization instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00444.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: the year-end accrual of bond interest and the effective interest method.\n\n**The accrual.** Panda's fiscal year ends December 31, three months into the first interest period, which runs from October 1 to April 1. Interest for October through December has been incurred, so Panda accrues it at year-end, along with three months of discount amortization.\n\n**The effective interest method.** Interest expense is the carrying amount times the market rate per period. The 8% yield is 4% per half-year, and three months is half a period. The cash side is the stated rate on face, and it is not paid until April 1, so it is credited to interest payable. The difference amortizes the discount.\n\n| Part | Computation | Amount |\n|---|---|--:|\n| Interest expense | $559,229 × 4% × 3/6 | $11,185 |\n| Interest payable | $600,000 × 7% × 3/12 | 10,500 |\n| Discount amortized | $11,185 - $10,500 | 685 |\n\nBecause the bonds sold at a discount, interest expense exceeds the stated interest, and the carrying amount rises to $559,229 + $685 = $559,914 at December 31, Year 1.\n\nThat is why the answer is $11,185. See [Year-End Accrual](/far/liabilities/long-term-liabilities-and-bonds#year-end-accrual).",
+      "followups": [
+        "Why is interest expense more than interest payable?",
+        "What if the bonds had been issued at a premium?",
+        "What if the fiscal year ended November 30?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00444.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the time in Year 1.** October 1 to December 31 is 3 months, half of the six-month interest period.\n2. **Find the market rate per period.** 8% ÷ 2 = 4%.\n3. **Compute interest expense.** $559,229 × 4% × 3/6 = $11,185.\n4. **Compute the accrued cash interest.** $600,000 × 7% × 3/12 = $10,500, credited to interest payable.\n5. **Find the amortization.** $11,185 - $10,500 = $685, credited to the discount.\n\nPanda reports $11,185 of interest expense for Year 1.\n\nOn the exam, when the year ends partway through an interest period, compute the full period's effective interest and take the fraction that falls in the year, here 3/6. Expense uses the carrying amount and the yield; the payable uses face and the stated rate.",
+      "followups": [
+        "What was the discount at issuance?",
+        "How much interest does Panda pay on April 1, Year 2?",
+        "Why is the yield applied to $559,229, not $600,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00444.mcq-explain-choices": 1,
+    "MCQ-FAR-00444.mcq-concept": 1,
+    "MCQ-FAR-00444.mcq-steps": 1
+  }
+}

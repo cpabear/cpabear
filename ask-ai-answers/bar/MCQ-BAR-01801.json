@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01801",
+  "hash": "c06144c640ee",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01801.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200,000. An impaired capital asset the government will no longer use is reported at the lower of its carrying amount or fair value, while an impairment the government can show is temporary is not written down.\n\n**$0.** This treats both closures as temporary. Oak School's closure is, but Polar will never use Elm School again. An impaired asset that will no longer be used is written down to the lower of its carrying amount or fair value.\n\n**$1,200,000.** Elm School is written down from its $4,000,000 carrying amount to its $2,800,000 fair value: $4,000,000 - $2,800,000 = $1,200,000. Oak School is not written down.\n\n**$2,300,000.** This also writes down Oak School by $3,000,000 - $1,900,000 = $1,100,000, for a total of $1,200,000 + $1,100,000. An impairment that the government can show will be temporary, such as a school closed until enrollment recovers, is not written down at all, however far its fair value has fallen.\n\n**$2,800,000.** This is Elm School's fair value, the new amount at which it is reported. The loss is the difference between the carrying amount and that fair value, not the fair value itself.\n\n| Building | Status | Measurement | Loss |\n|---|---|---|--:|\n| Elm School | Will not be used again | Lower of carrying amount or fair value | $1,200,000 |\n| Oak School | Temporary impairment | Not written down | $0 |\n\nThe $9,000,000 cost of building a school like Elm today is a distractor. Replacement cost enters only the restoration cost approach, which measures physical damage, and neither school was damaged.",
+      "followups": [
+        "How is an impairment from construction stoppage measured?",
+        "What measures a loss caused by a new law?",
+        "Where does the impairment loss appear in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01801.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how impairments are measured when the cause is not physical damage, and in particular the treatment of assets a government will stop using.\n\nThe idea: GASB 42 looks at service utility, how much good an asset can still do for the government. Closing a building is a change in the manner or duration of its use, and the measurement depends on whether the government is done with the building or only pausing.\n\nThe rules:\n\n- An impaired capital asset that the government **will no longer use** is reported at the **lower of its carrying amount or fair value**, the same measure used when construction stops.\n- An impairment that the government can show will be **temporary**, such as a school closed for a few years until enrollment recovers, is **not written down**.\n- Other causes use other approaches: the service units approach for laws, regulations, or technology that cut capacity, and the restoration cost approach for physical damage.\n\nApplied to Polar County: Elm School will never be used again, so it is written down from $4,000,000 to its $2,800,000 fair value, a $1,200,000 loss. Oak School's impairment is temporary, so it stays at $3,000,000, and its lower fair value is ignored.\n\nThese approaches are described in [Other Measurement Approaches](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#other-measurement-approaches).",
+      "followups": [
+        "What makes a decline in service utility an impairment?",
+        "How does the service units approach measure a loss?",
+        "When is an insurance recovery netted against the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01801.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each building by its situation.** Elm School will not be used again; Oak School's impairment is temporary.\n2. **Measure Elm School.** Lower of carrying amount or fair value: $2,800,000 is lower than $4,000,000.\n3. **Compute Elm's loss.** $4,000,000 - $2,800,000 = $1,200,000.\n4. **Measure Oak School.** A temporary impairment is not written down: loss $0.\n5. **Add the losses.** $1,200,000 + $0 = $1,200,000.\n6. **Ignore replacement cost.** The $9,000,000 matters only for physical damage.\n\nThe impairment loss is $1,200,000. On the exam, name the cause of each impairment first; the cause picks the measurement approach.",
+      "followups": [
+        "What if Elm's fair value exceeded its carrying amount?",
+        "How is the Elm School write-down recorded?",
+        "How would a flood-damaged school's loss be measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01801.mcq-explain-choices": 1,
+    "MCQ-BAR-01801.mcq-concept": 1,
+    "MCQ-BAR-01801.mcq-steps": 1
+  }
+}

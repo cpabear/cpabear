@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00131",
+  "hash": "ac6a17172390",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00131.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500 unfavorable. The flexible budget for 9,000 orders must include the larger forklift lease that volume above 8,000 orders requires.\n\n**$1,500 unfavorable.** This is the answer. Variable costs are 9,000 × $3 = $27,000, and the lease at 9,000 orders is $26,000, a flexible budget of $53,000. Actual costs of $54,500 exceed it by $1,500.\n\n**$3,500 unfavorable.** This flexes the $20,000 lease in proportion to volume, as if it were a variable cost: $20,000 × 9,000 ÷ 7,500 = $24,000, for a budget of $51,000. The lease is a step cost: it is $26,000 anywhere above 8,000 orders, up to 12,000.\n\n**$7,500 unfavorable.** This flexes only the variable costs and keeps the lease at $20,000, a budget of $47,000. At 9,000 orders the plan itself calls for the larger lease, so this charges the warehouse for $6,000 that the volume required.\n\n**$12,000 unfavorable.** This is the static budget variance: actual costs of $54,500 against the budget for 7,500 orders, 7,500 × $3 + $20,000 = $42,500.\n\nOf that $12,000, $10,500 is the cost of the 1,500 extra orders, $4,500 of variable cost (1,500 × $3) plus $6,000 for the added forklifts, which the warehouse's spending did not cause.",
+      "followups": [
+        "What is the relevant range for the forklift lease?",
+        "What if June volume had been 7,900 orders?",
+        "Where does the extra $6,000 of lease cost belong?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00131.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to flex a budget when a cost is fixed only within a range.\n\nA flexible budget formula of a fixed amount plus a rate per unit holds only within the **relevant range**. Many costs that look fixed are really **step costs**: they stay flat until volume passes a point, then jump, because the business needs another supervisor, shift, or leased machine. When actual volume crosses a step, the flexible budget must include the step that volume requires. Otherwise the flexible budget variance charges the manager for a cost the plan itself would have called for.\n\nPolar's warehouse crossed the step:\n\n| Budget | Variable costs | Forklift lease | Total |\n|---|---:|---:|---:|\n| Static (7,500 orders) | $22,500 | $20,000 | $42,500 |\n| Flexible (9,000 orders) | $27,000 | $26,000 | $53,000 |\n| Actual (9,000 orders) | | | $54,500 |\n\nThe flexible budget variance is $54,500 - $53,000 = $1,500 unfavorable, the only part of the $12,000 static budget gap that reflects how the warehouse spent. The other $10,500, including the $6,000 lease step, belongs to the difference between the flexible and static budgets, because the higher volume caused it. See [Step Costs in the Flexible Budget](/bar/business-analysis-historical/variance-analysis#step-costs-in-the-flexible-budget).",
+      "followups": [
+        "How do I spot a step cost in an exam question?",
+        "How does a step cost differ from a variable cost?",
+        "What if 9,000 orders needed a $30,000 lease instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00131.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the volume to flex to.** The warehouse shipped 9,000 orders.\n2. **Flex the variable costs.** 9,000 × $3 = $27,000.\n3. **Pick the lease step for that volume.** 9,000 orders is above 8,000 and within 12,000, so the lease is $26,000.\n4. **Total the flexible budget.** $27,000 + $26,000 = $53,000.\n5. **Compare with actual.** $54,500 - $53,000 = $1,500. Actual costs exceed the budget, so the variance is unfavorable.\n\nThe answer is $1,500 unfavorable.\n\nAs a check, the static budget is 7,500 × $3 + $20,000 = $42,500, a static budget variance of $12,000 unfavorable. Volume explains $10,500 of it: $4,500 of variable cost and $6,000 for the added forklifts.\n\nOn the exam, when a cost is given \"for up to\" some volume, check which side of the step the actual volume falls on before you flex anything. The 7,500 orders in the static budget sit on the lower step, which pulls toward the $20,000 lease.",
+      "followups": [
+        "What if actual costs had been $52,000?",
+        "How do I split the $12,000 static budget variance?",
+        "Why not flex the lease in proportion to orders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00131.mcq-explain-choices": 1,
+    "MCQ-BAR-00131.mcq-concept": 1,
+    "MCQ-BAR-00131.mcq-steps": 1
+  }
+}

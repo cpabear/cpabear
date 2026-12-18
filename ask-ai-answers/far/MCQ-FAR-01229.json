@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01229",
+  "hash": "14a95ea54947",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01229.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $7,900 gain. Before measuring the gain or loss on bonds retired between interest dates, the issuer brings the carrying amount up to date, and the accrued interest it pays the holders settles interest payable rather than adding to the price.\n\n**$4,600 loss.** This adds the $12,500 of accrued interest to the $510,000 price, for $522,500, and compares it with the $517,900 carrying amount. The accrued interest is a separate liability Kodiak is paying off, so it is not part of the reacquisition price.\n\n**$7,900 gain.** This is the answer. Interest expense for January through March is $520,000 × 4% × 3/6 = $10,400, and the coupon accrued is $500,000 × 10% × 3/12 = $12,500, so $2,100 of premium is amortized. The carrying amount falls to $517,900, which exceeds the $510,000 price (102% of face) by $7,900.\n\n**$10,000 gain.** This measures the gain against the $520,000 carrying amount at December 31, Year 3, skipping the three months of amortization. The carrying amount must be current on the retirement date.\n\n**$12,100 gain.** This moves the carrying amount the wrong way, adding the $2,100 of amortization as if the bonds carried a discount: $522,100 - $510,000. Amortizing a premium lowers the carrying amount toward face.\n\nThe gain is reported in income from continuing operations. Kodiak pays $522,500 in all, $510,000 for the bonds and $12,500 for the accrued interest.",
+      "followups": [
+        "What if Kodiak had retired only half of the bonds?",
+        "Why did Kodiak have a gain rather than a loss?",
+        "How would unamortized issue costs change the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01229.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the retirement of bonds between interest dates.\n\nThe idea: the gain or loss on an early retirement compares what the issuer pays for the bonds with their carrying amount on that date. Between interest dates, two things need attention. The books are out of date, since the last amortization was at the last interest date. And the holders expect the interest accrued since then, which is paid on top of the price.\n\nThe rule: first record interest expense and amortization from the last interest date to the retirement date, so the carrying amount is current. Then compare the reacquisition price with that carrying amount. The accrued interest paid to holders settles interest payable and is not part of the reacquisition price.\n\nFor Kodiak:\n\n- Interest expense, January through March: $520,000 × 4% × 3/6 = $10,400.\n- Accrued coupon: $500,000 × 10% × 3/12 = $12,500.\n- Premium amortized: $12,500 - $10,400 = $2,100, leaving a carrying amount of $517,900.\n- Price: $500,000 × 102% = $510,000.\n- Gain: $517,900 - $510,000 = $7,900.\n\nThe chapter works a discount example in [Retirements Between Interest Dates and Partial Retirements](/far/liabilities/long-term-liabilities-and-bonds#retirements-between-interest-dates-and-partial-retirements).",
+      "followups": [
+        "What journal entries record the retirement?",
+        "How is the gain reported in the income statement?",
+        "What if Kodiak had paid 105 for the bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01229.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Update interest expense.** $520,000 × 4% × 3/6 = $10,400 for January through March.\n2. **Accrued coupon.** $500,000 × 10% × 3/12 = $12,500.\n3. **Premium amortized.** $12,500 - $10,400 = $2,100.\n4. **Current carrying amount.** $520,000 - $2,100 = $517,900.\n5. **Reacquisition price.** $500,000 × 102% = $510,000, leaving out the $12,500 of accrued interest.\n6. **Gain or loss.** $517,900 - $510,000 = $7,900 gain.\n\nKodiak reports a $7,900 gain. On the exam, update the carrying amount first, and keep accrued interest out of the price.",
+      "followups": [
+        "What total cash does Kodiak pay on April 1?",
+        "What if the bonds had been bought back at 104?",
+        "How would a partial retirement change the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01229.mcq-explain-choices": 1,
+    "MCQ-FAR-01229.mcq-concept": 1,
+    "MCQ-FAR-01229.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00441",
+  "hash": "6ea7f5b6b17a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00441.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that its tests cover only the first three months of Bear's year. A Type 2 report supports reliance only for the period its tests cover, and this report overlaps Bear's Year 2 only from January 1 through March 31. The auditor plans to rely on the processor's controls for all of Year 2, so it needs other evidence for April through December, nine months.\n\n**Its tests cover only the first three months of Bear's year.** This is the answer. The report runs from October 1, Year 1, through March 31, Year 2. Only January through March falls in Bear's year ending December 31, Year 2, and by year-end nine months have passed since the last tests. The auditor might use the processor's next report if it is available in time, a bridge letter together with tests of Bear's own controls over the processor's output, or more substantive procedures.\n\n**It is a Type 2 report rather than a Type 1 report.** This has it backward. A Type 2 report is what reliance requires, because it includes tests of operating effectiveness. A Type 1 report includes none.\n\n**Its period includes three months of the prior year.** The months from Year 1, October through December, are simply not relevant to the Year 2 audit. They do not weaken the evidence for the months of Year 2 the report covers. The problem is the months missing at the end, not the extra months at the start.\n\n**It does not describe the tests the service auditor performed.** A Type 2 report does describe the service auditor's tests and results. That is what makes it useful for reliance.\n\nThe fact that the report shows no deviations is there to distract. It is good news about the months tested and says nothing about April through December.",
+      "followups": [
+        "What evidence could cover April through December?",
+        "Would a bridge letter alone be enough for nine months?",
+        "What if the report ran from July through June instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00441.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the timing part of using a SOC 1 Type 2 report: whether the report's period is appropriate for the audit.\n\nThe idea: a Type 2 report is evidence that controls operated effectively during the period the service auditor tested. It says nothing direct about months outside that period. So what matters is not how long the report period is, but how much of the user entity's year it overlaps.\n\nThe rule: in checking relevance and timing, the user auditor determines whether the report's period is appropriate for the audit. If the period does not cover all of the user entity's year, the auditor obtains evidence about the rest, for example through a bridge letter, procedures at the user entity, or more substantive procedures. How much it needs depends on the length of the gap, the risks, the reliance planned, and the user entity's own controls.\n\nLay Bear's report on a timeline:\n\n| Months | Tested in the report? | In Bear's Year 2? |\n|---|---|---|\n| October through December, Year 1 | Yes | No |\n| January through March, Year 2 | Yes | Yes |\n| April through December, Year 2 | No | Yes |\n\nOnly three months of Year 2 are tested, and nine are not, a long gap. Since the auditor plans to rely on the processor's controls for all of Year 2, the main limitation is that the tests cover only the first three months of Bear's year. See [Gap Periods and Bridge Letters](/aud/internal-control/soc-reports#gap-periods-and-bridge-letters).",
+      "followups": [
+        "How does a long gap change the evidence needed?",
+        "Could the processor's next SOC report fill the gap?",
+        "Does it matter how heavily the auditor relies on the controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00441.mcq-explain-choices": 1,
+    "MCQ-AUD-00441.mcq-concept": 1,
+    "MCQ-AUD-00441.mcq-remember": 1
+  }
+}

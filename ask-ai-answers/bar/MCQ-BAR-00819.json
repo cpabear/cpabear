@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00819",
+  "hash": "263f4f7803bc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00819.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. The plan pays the departing participants only their vested balances, $250,000 + $110,000 = $360,000, a deduction for benefits paid. The $40,000 nonvested balance is forfeited, but forfeited money stays in the plan, so it is neither an addition nor a deduction.\n\n**$250,000.** This pays out only the participants' own contributions and earnings and treats all the employer contributions as forfeited. The $110,000 of employer contributions is vested, so it belongs to the participants and is paid to them as benefits.\n\n**$320,000.** This deducts the $360,000 of vested balances and then counts the $40,000 forfeiture as an addition: $360,000 - $40,000. A forfeiture brings no new money into the plan. The $40,000 was already in net assets and simply stays there.\n\n**$360,000.** This is the answer: $250,000 of the participants' own contributions and earnings, in which participants are always fully vested, plus $110,000 of vested employer contributions and earnings.\n\n**$400,000.** This deducts the participants' whole balances. The $40,000 nonvested part is forfeited, not paid out, so it stays in the plan's net assets until it is used to reduce Grizzly's future contributions.",
+      "followups": [
+        "How will the $40,000 reduce Grizzly's future contributions?",
+        "What must the plan disclose about unused forfeitures?",
+        "Are participants ever not vested in their own contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00819.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests forfeitures in a defined contribution plan.\n\nThe idea: participants are always fully vested in their own contributions, but employer contributions often vest over several years of service. A participant who leaves before becoming fully vested **forfeits** the nonvested part of the account. That money does not go to the participant, and it does not go back to the employer either: it stays in the plan, to be used as the plan document says.\n\nThe rule: the departing participant's benefit paid is only the vested balance. A forfeiture is neither an addition nor a deduction, because no money enters or leaves the plan. Forfeitures not yet used at year-end remain in net assets, and the plan discloses the amount and how it will use them.\n\n| Part of the $400,000 | Treatment | Effect on net assets |\n|---|---|---|\n| Participants' own contributions and earnings, $250,000 | Paid out as benefits | Decrease |\n| Vested employer contributions and earnings, $110,000 | Paid out as benefits | Decrease |\n| Nonvested employer contributions and earnings, $40,000 | Forfeited, stays in the plan | None |\n\nSo net assets fall by $250,000 + $110,000 = $360,000. The $40,000 stays in the plan until it reduces Grizzly's future contributions. See [Forfeitures](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#forfeitures).",
+      "followups": [
+        "How does the plan report contributions reduced by forfeitures?",
+        "Can forfeitures pay plan administrative expenses?",
+        "Why doesn't a defined benefit plan have forfeitures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00819.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the balances by vesting.** Own contributions and earnings $250,000 (always vested), vested employer contributions and earnings $110,000, and nonvested employer contributions and earnings $40,000. Total: $400,000.\n2. **Find the benefits paid.** The plan pays the vested balances: $250,000 + $110,000 = $360,000, a deduction.\n3. **Treat the forfeiture.** The $40,000 nonvested balance stays in the plan, held to reduce Grizzly's future contributions. It is neither an addition nor a deduction.\n4. **Total the effect.** Net assets decrease by $360,000.\n\nThe answer is $360,000.\n\nOn the exam, ask where the money goes. Only money that leaves the plan, here the vested balances paid out, reduces net assets; a forfeiture stays behind.",
+      "followups": [
+        "What happens when Grizzly uses the forfeitures next year?",
+        "What if forfeitures were reallocated to the remaining participants?",
+        "Is a forfeiture ever reported as an addition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00819.mcq-explain-choices": 1,
+    "MCQ-BAR-00819.mcq-concept": 1,
+    "MCQ-BAR-00819.mcq-steps": 1
+  }
+}

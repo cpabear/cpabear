@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00547",
+  "hash": "09b16277507a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00547.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. Bear must wait to deduct the president's $40,000 bonus, because she owns more than 50% of Bear, and the $30,000 bonus paid April 1, 2027, because it is paid more than two and a half months after year-end. $40,000 + $30,000 = $70,000.\n\n**$0.** This deducts every accrued bonus in 2026. An accrual-method corporation deducts a year-end bonus in the year accrued only if it is paid within two and a half months after year-end, here by March 15, 2027, and the employee is not a related person.\n\n**$30,000.** This catches the bonus paid April 1 but deducts the president's bonus in 2026 because it was paid on February 1. Early payment does not help: under §267 a more-than-50% shareholder is a related person, so Bear deducts her bonus only when she includes it in income, in 2027.\n\n**$40,000.** This defers the president's bonus but misses the $30,000 paid April 1, after March 15, 2027. A bonus paid that late is deferred compensation, deductible when paid.\n\n**$70,000.** This is the answer. Bear deducts $130,000 for 2026: the $80,000 to unrelated employees and the sales manager's $50,000, both paid by March 15. A 30% owner is not a related person under §267, which requires more than 50% ownership, so her bonus follows the two-and-a-half-month rule like anyone else's.",
+      "followups": [
+        "What if the sales manager owned 51% of Bear?",
+        "Would paying the president in December 2026 help?",
+        "When is the April 1 bonus deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00547.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an accrual-method corporation deducts year-end bonuses, and the two rules that can push the deduction into the next year.\n\nIn plain English, an accrual-method corporation normally deducts an expense when it is fixed, even if it pays later. A bonus gets that treatment only if it is paid soon after year-end and the employee is not a controlling owner. Otherwise the deduction waits for the year the employee is paid.\n\nThe rules:\n\n1. **Two-and-a-half-month rule:** a bonus accrued at year-end is deductible that year only if it is paid within two and a half months after year-end, here by March 15, 2027. A later payment is deferred compensation, deductible when paid.\n2. **§267:** a bonus owed to a more-than-50% shareholder-employee who uses the cash method is deductible only when the shareholder includes it in income, however soon it is paid.\n\n| Bonus | Paid | Related person? | Deducted |\n|---|---|---|---|\n| Unrelated employees, $80,000 | March 10 | No | 2026 |\n| Sales manager (30%), $50,000 | March 1 | No | 2026 |\n| President (60%), $40,000 | February 1 | Yes | 2027 |\n| Unrelated employees, $30,000 | April 1 | No | 2027 |\n\nBear deducts $130,000 for 2026 and waits on $40,000 + $30,000 = $70,000. See [Timing Tools](/tcp/entity-tax-planning/tax-planning-for-c-corporations#timing-tools).",
+      "followups": [
+        "How do rate changes affect when to pay bonuses?",
+        "When exactly does Bear deduct the president's bonus?",
+        "How is a bonus under a §409A plan deducted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00547.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cutoff.** Two and a half months after December 31, 2026, is March 15, 2027.\n2. **Test each owner under §267.** Only the president owns more than 50% (60%), so only she is a related person. The sales manager's 30% does not qualify, and the two are not related to each other.\n3. **Defer the president's bonus.** $40,000 waits until she includes it in income, in 2027, even though it is paid February 1.\n4. **Check payment dates for the rest.** $80,000 (March 10) and $50,000 (March 1) are paid by March 15 and are deductible in 2026. $30,000 (April 1) is paid late and waits until 2027.\n5. **Add the deferred amounts.** $40,000 + $30,000 = $70,000.\n\nAnswer: $70,000. Bear deducts $80,000 + $50,000 = $130,000 for 2026.\n\nRun two tests on every accrued bonus: is the employee a more-than-50% owner, and is the bonus paid by March 15 for a calendar-year corporation? Failing either one defers the deduction.",
+      "followups": [
+        "What if the $30,000 were paid March 14, 2027?",
+        "What if the president owned exactly 50% of Bear?",
+        "When do the employees paid April 1 report their bonus?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00547.mcq-explain-choices": 1,
+    "MCQ-TCP-00547.mcq-concept": 1,
+    "MCQ-TCP-00547.mcq-steps": 1
+  }
+}

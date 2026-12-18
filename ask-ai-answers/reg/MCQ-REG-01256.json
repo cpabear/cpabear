@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01256",
+  "hash": "abc1f309a3a3",
+  "answers": [
+    {
+      "id": "MCQ-REG-01256.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is on Grizzly Partners' own Form 1065. A domestic LLC with one member and no election is a disregarded entity, and its income goes on its owner's return, whoever the owner is.\n\n**On a Form 1065 filed by Den Supply.** This counts Grizzly's three partners as Den Supply's members. Default classification looks only at the LLC's own members, and Den Supply has one: Grizzly Partners. Partnership treatment is the default only for an LLC with two or more members.\n\n**On a Form 1120 filed by Den Supply.** An LLC is taxed as a corporation only if it elects to be, on Form 8832 (or on Form 2553 for S status). Den Supply has filed neither, and having an entity as its only member does not make it a corporation.\n\n**On Schedule C of each partner's Form 1040.** Schedule C is where a disregarded LLC's business income goes when its single owner is an individual. Den Supply's owner is a partnership, so the income goes on the partnership's return first. Grizzly's partners are taxed on their shares, but through the K-1s Grizzly gives them, not on Schedule C.\n\n**On Grizzly Partners' own Form 1065.** This is the answer. Den Supply is ignored for federal income tax, so its $120,000 of net income is part of Grizzly's income, as if Den Supply were a division of Grizzly. Grizzly then allocates the income to its three partners on their K-1s.\n\nThe $50,000 distribution has no income tax effect. A disregarded entity and its owner are treated as one taxpayer, so cash moving between them is like cash moving between two of Grizzly's own bank accounts.",
+      "followups": [
+        "What if Den Supply had two members instead of one?",
+        "Does Den Supply still handle its own payroll taxes?",
+        "Could Den Supply elect S corporation status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01256.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the check-the-box default rules. An LLC is a legal form, not a tax system of its own, so the first step is always to find how it is classified.\n\nThe rule: a domestic LLC that makes no election is classified by its number of members. With one member, it is a disregarded entity, ignored for federal income tax, and its income and deductions go on the owner's return. With two or more, it is a partnership that files Form 1065 and gives each member a K-1. Who the member is does not change the count, but it does decide where a disregarded LLC's activity lands: on Schedule C, E, or F for an individual owner, and on the owner's own return, as if the LLC were a division, for a corporation or a partnership. The LLC still exists under state law, so it keeps its liability protection, and it is treated as a separate entity for some employment and excise taxes.\n\nApplied here: Den Supply has one member, Grizzly Partners, and filed neither Form 8832 nor Form 2553. It is disregarded, so its $120,000 of net income is reported on Grizzly's Form 1065. Grizzly's three partners are not Den Supply's members; they are taxed on their shares through Grizzly's K-1s.\n\nSee [Default classification rules](/reg/taxation-of-entities/limited-liability-company#default-classification-rules).",
+      "followups": [
+        "What changes if an individual owns Den Supply instead?",
+        "When is a disregarded entity treated as separate?",
+        "How would Den Supply elect to be taxed as a corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01256.mcq-explain-choices": 1,
+    "MCQ-REG-01256.mcq-concept": 1
+  }
+}

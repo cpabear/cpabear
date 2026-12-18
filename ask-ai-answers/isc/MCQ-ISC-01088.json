@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01088",
+  "hash": "82e35bc1d39e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01088.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a confidentiality failure with no privacy issue. The formula is sensitive business information that reached someone who should not have it, but it is not information about an identifiable person.\n\n**A confidentiality failure with no privacy issue.** This is the answer. Confidentiality protects any sensitive information from unauthorized disclosure, including trade secrets like a proprietary formula. Privacy protects information about identifiable people. The formula describes no one, so only confidentiality is involved.\n\n**A privacy failure, because the leak breaks a nondisclosure agreement.** This mixes up where the obligations come from. Contracts and nondisclosure agreements are the typical source of confidentiality obligations. Privacy obligations come mainly from laws and regulations, such as HIPAA and the GDPR, and from the entity's privacy notice. Breaking a nondisclosure agreement is a confidentiality matter.\n\n**A privacy failure, because the engineer is an identifiable person.** Privacy turns on what the information is about, not on who handles it. The engineer is identifiable, but the leaked formula says nothing about him or anyone else.\n\n**Both failures, because privacy depends on confidentiality.** The dependence runs one way. Personal data that leaks is a privacy problem, because privacy depends on confidentiality. But much confidential information, such as a formula, has nothing to do with privacy at all.\n\n| | Confidentiality | Privacy |\n|---|---|---|\n| Protects | Any sensitive information | Information about identifiable people |\n| Usual source of the obligation | Contracts, nondisclosure agreements, policies | Laws, regulations, the privacy notice |\n| Trust Services category | C1 | P1-P8 |\n\nA leak of customer records would have been both a confidentiality and a privacy failure.",
+      "followups": [
+        "Can a privacy failure happen without any data leaking?",
+        "Which laws commonly create privacy obligations?",
+        "Which SOC 2 criteria cover confidential information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01088.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between confidentiality and privacy.\n\nIn plain English, confidentiality is about keeping secrets secret: who may see a piece of sensitive information. Privacy is about people: how an organization collects, uses, keeps, shares, and disposes of information about them, and what rights they have over it.\n\nThe rule from the chapter compares them on several points:\n\n- **What is protected.** Confidentiality covers any sensitive information: trade secrets, financial data, plans, and personal data. Privacy covers information about identifiable people.\n- **Source of the obligation.** Confidentiality obligations usually come from contracts, nondisclosure agreements, and the entity's own policies. Privacy obligations come from laws and regulations and the entity's privacy notice.\n- **Trust Services category.** Confidentiality is C1; privacy is P1-P8.\n\nPrivacy depends on confidentiality, since leaked personal data has been mishandled, but privacy also covers notice, consent, limits on use, and individuals' rights. And much confidential information has nothing to do with privacy.\n\nApplied to Grizzly: the coating formula is a trade secret protected by nondisclosure agreements, and it contains no information about anyone. Emailing it to a competitor is an unauthorized disclosure of sensitive information, a confidentiality failure. With no personal information involved, there is no privacy issue.\n\nSee [Confidentiality and Privacy Compared](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#confidentiality-and-privacy-compared).",
+      "followups": [
+        "How can a company fail on privacy without a leak?",
+        "Why doesn't encryption solve every privacy problem?",
+        "Is employee payroll data a confidentiality or privacy concern?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01088.mcq-explain-choices": 1,
+    "MCQ-ISC-01088.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00071",
+  "hash": "11213c199289",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00071.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22. With idle capacity, the order adds only its variable manufacturing costs: $10 of direct materials, $8 of direct labor, and $4 of variable overhead.\n\n**$22.** This is the answer: $10 + $8 + $4 = $22. At $22 the order leaves operating income unchanged, and any higher price adds to it.\n\n**$25.** This adds the $3 commission. No commission would be paid on this order, so that cost would not be incurred and is not relevant.\n\n**$32.** This adds the $10 of fixed overhead allocated on normal volume. Grizzly's total fixed costs would not change, so the allocation only spreads costs Grizzly incurs anyway; the order does not add a dollar of them.\n\n**$35.** This is the full cost per table, $10 + $8 + $4 + $10 + $3 = $35. It includes both the allocated fixed overhead and the commission, and neither would change if Grizzly accepted the order.\n\nThe idle capacity is what makes the $22 floor work: the order uses capacity that would otherwise sit unused, and it does not affect regular sales, so Grizzly gives up nothing to fill it.",
+      "followups": [
+        "Would a commission on this order change the minimum price?",
+        "How much would the order add at a $26 price?",
+        "Why isn't allocated fixed overhead a relevant cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00071.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests relevant costs in a special-order decision. The test is the same one the chapter applies to every decision: a cost is relevant only if it differs between the alternatives, here accepting and rejecting the order.\n\n| Cost per table | Changes if Grizzly accepts? | Relevant? |\n|---|---|---|\n| Direct materials, $10 | Yes | Yes |\n| Direct labor, $8 | Yes | Yes |\n| Variable overhead, $4 | Yes | Yes |\n| Fixed overhead, $10 | No: total fixed costs unchanged | No |\n| Sales commission, $3 | No: none paid on this order | No |\n\nTwo facts in the stem keep the list this short. Grizzly has idle capacity, and the order would not affect its regular sales or fixed costs, so the order brings no new fixed costs and costs Grizzly no lost sales.\n\nThe $10 of fixed overhead is the classic trap. It is part of the full cost per table only because the cost system spreads the fixed total over normal volume. Making 2,000 more tables does not raise that total, so it costs Grizzly nothing. The lowest acceptable price is the incremental cost, $22, and each dollar of price above that adds $2,000 to operating income.",
+      "followups": [
+        "How is this like a make-or-buy decision?",
+        "What if the order needed a $6,000 special mold?",
+        "Why would a full-cost price mislead Grizzly here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00071.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the cost per table.** Direct materials $10, direct labor $8, variable overhead $4, fixed overhead $10, commission $3.\n2. **Drop the commission.** None would be paid on this order.\n3. **Drop the fixed overhead.** Total fixed costs would not change, and the idle capacity means the order needs no more of them.\n4. **Add what remains.** $10 + $8 + $4 = $22 a table.\n5. **Set the floor.** At $22 the order adds 2,000 × ($22 - $22) = $0 to operating income; any price above $22 increases it.\n\nThe answer is $22.\n\nOn the exam, \"idle capacity\" and \"would not affect regular sales or fixed costs\" tell you the floor is the variable cost of the order itself. Check each variable cost, too: a selling cost such as a commission counts only if this order would actually incur it.",
+      "followups": [
+        "What profit would a $28 price earn on the order?",
+        "What if Grizzly had to pay the commission?",
+        "What would the order add at the $35 full cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00071.mcq-explain-choices": 1,
+    "MCQ-BAR-00071.mcq-concept": 1,
+    "MCQ-BAR-00071.mcq-steps": 1
+  }
+}

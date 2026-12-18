@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00122",
+  "hash": "214d6ba660b8",
+  "answers": [
+    {
+      "id": "MCQ-REG-00122.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0, because Cub was already obligated to finish the warehouse. Under the common law preexisting duty rule, a promise to do what one is already bound to do is not consideration, so Polar's promise to pay $40,000 more does not bind it.\n\n**$0, because Cub was already obligated to finish the warehouse.** This is the answer. Cub's original contract already required it to build the warehouse for $500,000. When Polar promised $540,000, Cub took on no new duty in return: the same building, the same schedule, and nothing unforeseen. A modification that raises one party's price without any new duty for the other lacks consideration and is unenforceable.\n\n**$40,000, because Polar agreed to the increase in a signed writing.** A writing proves that a promise was made, but it does not supply consideration. The question is what Cub gave in exchange for the extra $40,000, and the answer is nothing new.\n\n**$40,000, because a good-faith modification needs no new consideration.** That is the UCC rule, and it covers only contracts for the sale of goods. Building a warehouse is a contract for services, so the common law applies, along with its preexisting duty rule.\n\n**$40,000, because Cub relied on Polar's promise by finishing the job.** Promissory estoppel requires reliance to the promisee's detriment. Finishing the warehouse was what Cub had to do anyway, so its reliance cost it nothing.\n\nPolar's need for the warehouse on time explains why it signed, but it gives Cub nothing to enforce. Cub recovers nothing beyond the $500,000 it was paid.",
+      "followups": [
+        "What if Cub had agreed to finish two weeks early?",
+        "How is past consideration different from a preexisting duty?",
+        "When does promissory estoppel enforce a promise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00122.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests consideration, and in particular the preexisting duty rule.\n\nConsideration is something of legal value bargained for in exchange: a legal detriment to the promisee or a legal benefit to the promisor. Courts do not ask whether the exchange was fair, only whether there was one. A party that promises to do what it already must do gives up nothing it was free to keep, so that promise is not consideration. Under the common law, then, a modification that raises one party's price without any new duty for the other is unenforceable.\n\nThe UCC treats modifications differently, so the first step is always to ask what kind of contract it is:\n\n| Contract | Law | Modification needs new consideration? |\n|---|---|---|\n| Services, real estate, employment | Common law | Yes |\n| Sale of goods | UCC Article 2 | No, if made in good faith |\n\nBuilding a warehouse is a service, so the common law governs. Cub's duty to finish for $500,000 existed before Polar's new promise, nothing unforeseen changed the job, and Cub took on nothing new. Polar's promise of $40,000 more has no consideration behind it. Putting it in a signed writing does not help, and promissory estoppel does not apply, because finishing a job Cub already owed is not detrimental reliance. Cub keeps the $500,000 and recovers $0 of the increase. See [Consideration](/reg/business-law/contracts#consideration).",
+      "followups": [
+        "Would the answer change for a contract to sell goods?",
+        "Do courts check whether the price was fair?",
+        "What counts as a legal detriment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00122.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the governing law.** A construction contract is for services, so the common law applies, not the UCC's rule for good-faith modifications.\n2. **Find what each side gave for the modification.** Polar promised $40,000 more. Cub promised to finish the warehouse, which its original $500,000 contract already required.\n3. **Test for consideration.** A preexisting duty is not consideration. Cub took on no new duty, and nothing unforeseen changed the job, so Polar's promise has no consideration behind it.\n4. **Check the other theories.** The signed writing proves the promise but does not supply consideration. Promissory estoppel needs reliance to Cub's detriment, and finishing a job it already owed is not a detriment.\n5. **Compute the recovery.** Enforceable price $500,000 - amount paid $500,000 = $0. Cub recovers none of the $40,000 increase.\n\nOn the exam, when a contract is modified, first ask whether it is for goods or for services. The same facts give opposite answers under the UCC and the common law.",
+      "followups": [
+        "Is Cub's threat to walk off the job duress?",
+        "What would count as consideration for a price increase?",
+        "Why doesn't the signed writing make Polar's promise binding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00122.mcq-explain-choices": 1,
+    "MCQ-REG-00122.mcq-concept": 1,
+    "MCQ-REG-00122.mcq-steps": 1
+  }
+}

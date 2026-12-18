@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00273",
+  "hash": "063ac1322902",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00273.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5; $4,200. A full outer join keeps every row of both tables: two matched orders, two shipments with no billing, and one billing with no shipment.\n\n**2; $3,500.** This is an inner join's result: only O-1 and O-2, which were both shipped and billed, $1,000 + $2,500 = $3,500. A full outer join also keeps the unmatched rows from each table.\n\n**3; $4,200.** This is a right join's result: every billing, O-1, O-2, and O-5, with its shipment where there is one, $1,000 + $2,500 + $700 = $4,200. It drops shipments 43 and 44, which were never billed.\n\n**4; $3,500.** This is a left join's result: every shipment, with its billing where there is one. It drops the bill for O-5, which has no shipment, so only $3,500 is billed.\n\n**5; $4,200.** This is the answer. O-1 and O-2 match; shipments 43 (O-3) and 44 (O-4) have NULL billing columns; billing O-5 has NULL shipment columns. That is 2 + 2 + 1 = 5 rows. `SUM(b.Amount)` adds $1,000 + $2,500 + $700 = $4,200 and skips the NULLs on the two unbilled shipments.\n\nEach unmatched row is an exception: O-3 and O-4 may be revenue never billed, and O-5 may be a bill for goods never shipped.",
+      "followups": [
+        "How would I list only the three exceptions?",
+        "Why might O-5 point to a fictitious sale?",
+        "What would COUNT(b.Amount) return here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00273.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how each join type counts rows, and how `SUM` treats the NULLs an outer join adds.\n\nThe join type decides which unmatched rows survive. `COUNT(*)` counts every row that survives, including rows filled with NULLs. `SUM` adds only the values that are not NULL, so the NULL billing columns add nothing.\n\n| Join | Orders kept | `COUNT(*)` | `SUM(b.Amount)` |\n|---|---|---:|---:|\n| Inner | O-1, O-2 | 2 | $3,500 |\n| Left (every shipment) | O-1, O-2, O-3, O-4 | 4 | $3,500 |\n| Right (every billing) | O-1, O-2, O-5 | 3 | $4,200 |\n| Full outer | O-1, O-2, O-3, O-4, O-5 | 5 | $4,200 |\n\nA two-way check, every shipment billed and every bill shipped, needs the unmatched rows from both sides, and only the full outer join keeps them. Here it returns 5 rows and $4,200. Adding `WHERE s.OrderRef IS NULL OR b.OrderRef IS NULL` would list just the three exceptions: O-3 and O-4 shipped but not billed, and O-5 billed but not shipped. See [Right and Full Outer Joins](/isc/data-management/sql-joins-and-query-review#right-and-full-outer-joins).",
+      "followups": [
+        "Why does the left join's SUM equal the inner join's?",
+        "Which join would a one-way billing check use?",
+        "Does COUNT(*) ever skip a row of NULLs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00273.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Match the tables on OrderRef.** O-1 and O-2 are in both tables: 2 matched rows.\n2. **Add the unmatched shipments.** O-3 (shipment 43) and O-4 (shipment 44) have no billing: 2 rows with NULL billing columns.\n3. **Add the unmatched billings.** O-5 has no shipment: 1 row with NULL shipment columns.\n4. **Count the rows.** 2 + 2 + 1 = 5.\n5. **Sum the billed amounts.** $1,000 + $2,500 + $700 = $4,200; the two NULLs are skipped.\n6. **Answer in the order asked.** RowsReturned, then Billed: 5; $4,200.\n\nOn the exam, remember that `COUNT(*)` includes the rows an outer join fills with NULLs, but `SUM` of a column ignores the NULLs.",
+      "followups": [
+        "What if O-3 had been billed for $800?",
+        "What would SUM(b.Amount) return with an inner join?",
+        "How many exceptions would the WHERE version list?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00273.mcq-explain-choices": 1,
+    "MCQ-ISC-00273.mcq-concept": 1,
+    "MCQ-ISC-00273.mcq-steps": 1
+  }
+}

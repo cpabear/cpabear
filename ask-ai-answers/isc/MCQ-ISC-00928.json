@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00928",
+  "hash": "fcb01d9bcce1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00928.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $114,500. The database runs only the code outside comments: everything after two hyphens on a line is ignored, and an alias such as OpenTotal only names the column.\n\n**$93,000.** This is the total of the open invoices of $9,500 or more: 5002 ($45,000), 5003 ($18,000), and 5005 ($30,000). It treats the status test as part of the query, perhaps because the alias says OpenTotal. But `-- AND Status = 'Open'` follows two hyphens, so it is a comment and never runs.\n\n**$105,000.** This leaves out invoice 5004, whose $9,500 sits exactly on the threshold. The operator is `>=`, which keeps amounts equal to 9500 as well as those above it.\n\n**$114,500.** This is the answer. Only `Amount >= 9500` is applied, so five invoices qualify whatever their status: $12,000 + $45,000 + $18,000 + $9,500 + $30,000 = $114,500.\n\n**$131,500.** This totals all eight invoices, as if the whole `WHERE` line were a comment. A comment starts at the two hyphens and runs to the end of the line, so the amount test written before them still filters the rows.\n\nThe data set does not match its label: it includes paid invoice 5001 ($12,000) and disputed invoice 5004 ($9,500), $21,500 that is not open. A reviewer reads the clauses the database actually runs, not the comments and aliases around them.",
+      "followups": [
+        "How do I fix the query to total only open invoices?",
+        "Can an alias ever filter the rows a query returns?",
+        "Why does ORDER BY never affect completeness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00928.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests reading a query the way the database does. A `SELECT` query is built from clauses, and only the clauses decide which rows come back. Two things that look meaningful do nothing to the rows:\n\n- **Comments.** Text after two hyphens (`--`) is a comment that the database ignores, up to the end of the line.\n- **Aliases.** `AS` gives a computed column a name, such as `SUM(Amount) AS OpenTotal`. The name labels the result; it does not filter it.\n\nSo the rule for a reviewer is to read the `WHERE` clause as the database runs it, and to treat comments and names as the author's intentions, which may not match the code.\n\nHere the `WHERE` line is `Amount >= 9500`, followed by a comment holding `AND Status = 'Open'`. The comment never runs, so the query keeps every invoice of $9,500 or more: 5001, 5002, 5003, 5004, and 5005, for $114,500. The alias still says OpenTotal, but the total includes paid invoice 5001 and disputed invoice 5004. That gap between label and content makes the data set irrelevant to a procedure on open invoices, and nothing in the output warns you.\n\nThe chapter lists these conventions in [The Basic Shape](/isc/data-management/sql-queries#the-basic-shape).",
+      "followups": [
+        "Are SQL keywords case-sensitive?",
+        "How does SELECT * differ from listing the columns?",
+        "What does SELECT DISTINCT do to the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00928.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate code from comments.** Everything after `--` on the `WHERE` line is a comment, so the only filter is `Amount >= 9500`.\n2. **Ignore the alias.** `AS OpenTotal` names the column; it does not limit the rows to open invoices.\n3. **Apply the filter to each invoice.** Keep amounts of $9,500 or more, including exactly $9,500: 5001 ($12,000), 5002 ($45,000), 5003 ($18,000), 5004 ($9,500), and 5005 ($30,000). Drop 5006 ($7,000), 5007 ($4,000), and 5008 ($6,000).\n4. **Add the kept amounts.** $12,000 + $45,000 + $18,000 + $9,500 + $30,000 = $114,500.\n\nThe query returns $114,500. On the exam, strike out comments first, then apply only the code that remains.",
+      "followups": [
+        "What would the total be with the status test active?",
+        "How much of the $114,500 is paid or disputed?",
+        "Would changing >= to > change the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00928.mcq-explain-choices": 1,
+    "MCQ-ISC-00928.mcq-concept": 1,
+    "MCQ-ISC-00928.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00258",
+  "hash": "9704ec441ded",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00258.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4. Plain `UNION` removes every duplicate row from the combined result, comparing all the selected columns, and the six payments form four different rows.\n\n**3.** This counts the three different vendors, as if `UNION` compared only the first column. It compares every selected column, VendorID and Amount together, so vendor 301's $8,200 and $3,100 stay separate rows.\n\n**4.** This is the answer. The six rows are 302 for $15,000, 301 for $8,200, 303 for $2,400, and 301 for $8,200 from North, and 302 for $15,000 and 301 for $3,100 from South. Keeping each different row once leaves 302 for $15,000, 301 for $8,200, 303 for $2,400, and 301 for $3,100.\n\n**5.** This removes the repeat between the tables (302 for $15,000) but keeps the one within NorthPayments (the second 301 for $8,200). `UNION` removes duplicates from the whole combined result, wherever they come from.\n\n**6.** This is the result of `UNION ALL`, which keeps every row from both queries.\n\nTwo real payments vanish from the population, so a total built on the result is $8,200 + $15,000 = $23,200 short. Whether they are duplicate payments or legitimate ones, the auditor needs to see them. `UNION ALL`, or selecting a payment ID with each row, keeps them.",
+      "followups": [
+        "Is the second $8,200 to vendor 301 a duplicate payment?",
+        "How would adding a payment ID change the UNION result?",
+        "What total would the UNION result show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00258.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between `UNION` and `UNION ALL`, a completeness trap when two populations are stacked.\n\nBoth stack the results of two queries one above the other. **`UNION ALL`** keeps every row. Plain **`UNION`** removes duplicate rows, as `DISTINCT` does, comparing every selected column, and it removes them from the whole combined result, including repeats within one table.\n\nThat is harmless when each row carries a unique identifier, such as a payment ID. Here the query selects only VendorID and Amount, which do not identify a payment, so separate payments look like duplicates:\n\n| Vendor and amount | Payments | Rows from `UNION ALL` | Rows from `UNION` |\n|---|---:|---:|---:|\n| 302, $15,000 | 2 (one North, one South) | 2 | 1 |\n| 301, $8,200 | 2 (both North) | 2 | 1 |\n| 303, $2,400 | 1 | 1 | 1 |\n| 301, $3,100 | 1 | 1 | 1 |\n| Total | 6 | 6 | 4 |\n\nSo `UNION` returns 4 rows, and $23,200 of real payments disappear. For a population, use `UNION ALL`, and reconcile the combined record count to the sum of the two sources' counts: 4 + 2 = 6. See [Stacking Results with UNION](/isc/data-management/sql-joins-and-query-review#stacking-results-with-union).",
+      "followups": [
+        "When is plain UNION safe to use?",
+        "Does UNION match columns by name or position?",
+        "How does UNION compare with SELECT DISTINCT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00258.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List every row from both queries.** North: 302 for $15,000; 301 for $8,200; 303 for $2,400; 301 for $8,200. South: 302 for $15,000; 301 for $3,100. That is 6 rows.\n2. **Compare whole rows.** `UNION` compares VendorID and Amount together, across both tables.\n3. **Find the repeats.** 301 for $8,200 appears twice, both in North. 302 for $15,000 appears twice, once in each table.\n4. **Keep each different row once.** 6 - 2 = 4 rows: 302 for $15,000; 301 for $8,200; 303 for $2,400; 301 for $3,100.\n5. **Measure the loss.** The rows removed total $8,200 + $15,000 = $23,200.\n\nOn the exam, read plain `UNION` as \"different rows across the whole result.\" Only `UNION ALL` returns as many rows as the two sources hold.",
+      "followups": [
+        "What would UNION ALL return for this query?",
+        "What if South's payment to 302 were $15,500?",
+        "How do I reconcile a union to its sources?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00258.mcq-explain-choices": 1,
+    "MCQ-ISC-00258.mcq-concept": 1,
+    "MCQ-ISC-00258.mcq-steps": 1
+  }
+}

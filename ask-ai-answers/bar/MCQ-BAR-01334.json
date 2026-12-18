@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01334",
+  "hash": "296a49dade60",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01334.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Coordination. A master budget ties the departments' plans together: the sales plan drives production, which drives purchasing.\n\n**Coordination.** This is the answer. Before Year 2, production worked from its own demand estimate and purchasing from last year's usage, so the two plans did not match, and the plant swung between shortages and overstocks. Building production from the sales budget and purchases from the production plan makes every department work from the same numbers. That linking of plans is coordination.\n\n**Control.** Control is measuring actual results against the budget during the period and acting on the differences. The change Panda made happens before the period starts and concerns how the plans are built, not how results are monitored.\n\n**Performance evaluation.** Performance evaluation uses variance analysis after the fact to judge how managers did. Nothing in the change compares actual results with the budget.\n\n**Planning.** Planning is the job of making management put numbers on its goals. Any budget involves planning, but Panda's departments were already making their own estimates. The problem was that those estimates came from different starting points and did not fit together, which is what coordination fixes.\n\nThe four jobs are easy to place in time: planning and coordination happen as the budget is built, control during the period, and performance evaluation after it.",
+      "followups": [
+        "Which budget is the starting point of the master budget?",
+        "How does a flexible budget help performance evaluation?",
+        "What are the three broad types of budgets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01334.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the four jobs a budget does at once: planning, coordination, control, and performance evaluation.\n\nIn plain English, a budget is more than a forecast. It makes management decide what it wants (planning), makes the parts of the organization plan from the same assumptions (coordination), gives a yardstick to watch results against during the year (control), and gives a basis for judging results afterward (performance evaluation, through variance analysis).\n\nCoordination is what the master budget's structure delivers. Its parts are linked in sequence: the sales budget drives the production budget, which drives the direct materials, direct labor, and overhead budgets, and all of them feed the cash budget. When each department plans from the budget before it, their plans fit together.\n\nPanda's problem was a coordination failure. Production planned from its own demand estimate and purchasing from the prior year's usage, so materials did not match production: short one month, overstocked the next. Building production from the sales budget and purchases from the production plan puts both departments on the same numbers. That is why coordination, rather than planning, control, or performance evaluation, is the job this change chiefly serves.\n\nSee [Budgeting Overview](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#budgeting-overview) and the sequence in [The Master Budget](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#the-master-budget).",
+      "followups": [
+        "How is materials to purchase computed from production needs?",
+        "What is the difference between control and performance evaluation?",
+        "Which budgets make up the financial budget?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01334.mcq-explain-choices": 1,
+    "MCQ-BAR-01334.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00741",
+  "hash": "575a718f1a8a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00741.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $96,000: the fundraising share of the mailing ($18,000), the gala invitations ($8,000), and the development director's salary ($70,000).\n\n**$96,000.** This is the answer. The mailing meets all three criteria, so its joint costs are allocated: 70% × $60,000 = $42,000 program and 30% × $60,000 = $18,000 fundraising. The invitations promote the gala, so they are fundraising, and the development director spends all her time soliciting gifts. $18,000 + $8,000 + $70,000 = $96,000.\n\n**$120,000.** This assigns the 70% educational share of the mailing to fundraising instead of to programs: $42,000 + $8,000 + $70,000 = $120,000. The 70% that relates to educational content is program expense, leaving 30% for fundraising.\n\n**$126,000.** This adds the $30,000 cost of the gala dinner and entertainment: $96,000 + $30,000. That is the cost of what the guests bought, reported as costs of direct benefits to donors, not as fundraising.\n\n**$138,000.** This charges the whole $60,000 mailing to fundraising: $60,000 + $8,000 + $70,000. Because the mailing meets the purpose, audience, and content criteria, its joint costs are allocated, and $42,000 is program expense.",
+      "followups": [
+        "What if the mailing failed the audience criterion?",
+        "Why are gala invitations fundraising but the dinner is not?",
+        "Where are costs of direct benefits to donors reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00741.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules about which costs count as fundraising expense.\n\n**Joint costs.** An activity that both educates and asks for money, like Grizzly's hiker mailing, may have its costs allocated between program services and fundraising only if it meets all three criteria: purpose, audience, and content. If it does, the costs are split by the share that relates to each. If any criterion fails, all of it is fundraising.\n\n**Special events.** At a gala, the cost of the dinner and entertainment is the cost of what guests bought. It is reported as costs of direct benefits to donors, not as fundraising. The costs of promoting the event, such as printed invitations, are fundraising, because they solicit the guests' payments.\n\n| Cost | Function | Fundraising |\n|---|---|---:|\n| Mailing, $60,000, 70% educational | $42,000 program, $18,000 fundraising | $18,000 |\n| Gala invitations | Fundraising | 8,000 |\n| Gala dinner and entertainment | Costs of direct benefits to donors | 0 |\n| Development director's salary | Fundraising | 70,000 |\n| Total | | $96,000 |\n\nThe development director's salary is the simplest item: soliciting gifts is fundraising, whatever natural class (salaries) the cost falls in. Fundraising expense is $96,000. See [Joint Cost Allocation](/far/specialized-reporting/not-for-profit-accounting#joint-cost-allocation).",
+      "followups": [
+        "How does the gala's ticket revenue get split?",
+        "What makes a mailing pass the content criterion?",
+        "How would the $42,000 appear in the statement of activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00741.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Allocate the mailing.** It meets all three criteria, so split it: program 70% × $60,000 = $42,000; fundraising 30% × $60,000 = $18,000.\n2. **Classify the invitations.** Promoting the gala is fundraising: $8,000.\n3. **Classify the dinner and entertainment.** These are costs of direct benefits to donors, not fundraising: $0 to fundraising.\n4. **Classify the development director.** Soliciting gifts full time is fundraising: $70,000.\n5. **Add.** $18,000 + $8,000 + $70,000 = $96,000.\n\nFundraising expense is $96,000.\n\nOn the exam, when a joint-cost percentage is given, read which function it describes. Here 70% is the educational share, so fundraising takes the remaining 30%. Also keep the costs of direct benefits to donors out of fundraising, even though the gala raises money: they are the cost of what the guests bought.",
+      "followups": [
+        "What is Grizzly's program expense from the mailing?",
+        "Would the dinner cost reduce special event revenue?",
+        "How would a 50% educational share change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00741.mcq-explain-choices": 1,
+    "MCQ-FAR-00741.mcq-concept": 1,
+    "MCQ-FAR-00741.mcq-steps": 1
+  }
+}

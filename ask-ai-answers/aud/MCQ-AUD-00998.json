@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00998",
+  "hash": "238ff8fb851a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00998.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no, because it did not audit the financial statements. An opinion on whether supplementary information is fairly stated in relation to the financial statements as a whole rests on the audit of those statements, using that audit's materiality and evidence, so only the auditor of the statements can give it.\n\n**Yes, because the schedule covers the same period as the statements.** Covering the same period is one condition, and Panda's Year 1 schedule meets it. But it is not the only one: the auditor giving the opinion must also have audited the financial statements.\n\n**Yes, if it applies the limited procedures used for RSI.** Limited procedures support no assurance and apply only to required supplementary information. They cannot support an \"in relation to\" opinion.\n\n**No, because it did not audit the financial statements.** This is the answer. Another CPA firm audited Panda's Year 1 statements. Honeycomb only prepares Panda's tax returns, so it has no audit to build on and cannot give the opinion.\n\n**No, because GAAP does not require Panda to present the schedule.** Not being required by GAAP is what makes the schedule supplementary information rather than RSI. It is no barrier to an \"in relation to\" opinion.\n\nThe other facts in the stem are there to look like conditions being met: the schedule comes from the same general ledger and covers the same period, and the statements received an unmodified opinion. Those conditions are satisfied, but they cannot make up for the missing audit.",
+      "followups": [
+        "Who could give an opinion on Panda's schedule?",
+        "What if the other firm's opinion had been adverse?",
+        "What other conditions must the schedule meet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00998.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the conditions for an \"in relation to\" opinion, and one in particular: who may give it. The idea: the opinion is not a stand-alone audit of the schedule. It borrows the materiality and evidence of the audit of the financial statements, so it can come only from the firm that did that audit.\n\nUnder AU-C 725, the auditor can report on supplementary information in relation to the financial statements as a whole only if:\n\n- the information is derived from, and relates directly to, the records used to prepare the statements, and covers the same period;\n- **the auditor audited the financial statements** and did not issue an adverse opinion or a disclaimer on them; and\n- the information accompanies the audited statements, or they are readily available.\n\nChecking Panda:\n\n| Condition | Met? |\n|---|---|\n| Same records (the general ledger) and same period (Year 1) | Yes |\n| Opinion on the statements not adverse or a disclaimer | Yes, it was unmodified |\n| The firm giving the opinion audited the statements | No: another firm did, and Honeycomb only prepares tax returns |\n\nBecause Honeycomb did not audit Panda's statements, it cannot give the opinion. See [Supplementary Information in Relation to the Financial Statements as a Whole](/aud/completing-the-audit-and-reporting/supplementary-information#supplementary-information-in-relation-to-the-financial-statements-as-a-whole).",
+      "followups": [
+        "What procedures would the auditor perform on the schedule?",
+        "Can the schedule be reported on in a separate report?",
+        "What makes the audited statements readily available?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00998.mcq-explain-choices": 1,
+    "MCQ-AUD-00998.mcq-concept": 1,
+    "MCQ-AUD-00998.mcq-remember": 1
+  }
+}

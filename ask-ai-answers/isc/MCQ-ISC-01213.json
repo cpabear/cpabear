@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01213",
+  "hash": "56f4a605827f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01213.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Investigate the cause and evaluate whether CC6.2 was still met.\" Finding deviations starts an evaluation; it does not settle the opinion by itself.\n\n**Investigate the cause and evaluate whether CC6.2 was still met.** This is the answer. The service auditor investigates the cause of each deviation, for example by checking whether all three late removals really fell during the April upgrade, and considers their effect on whether the criterion was met, taking into account other controls that address the same criterion. That evaluation shapes the opinion. Whatever it concludes, the results will state the extent of testing and the deviations: for 3 of the 40 terminations sampled, access was removed 2 to 4 days after termination.\n\n**Qualify the opinion for CC6.2.** This jumps to the end. A deviation does not automatically modify the opinion, and a Type 2 report often contains exceptions alongside an unmodified opinion. The service auditor qualifies only if, after evaluating all the evidence, it concludes that CC6.2 was not met and the effect is material but confined.\n\n**Omit the exceptions, since management explained them.** Every deviation is reported, factually and without minimizing it, even when there is an explanation and even when the criterion turns out to be met.\n\n**Ask management to write the results entry.** The results are the service auditor's own findings. Management's explanation and any response, such as a fix to the HR process, are management's statements. If management wants them in the report, they usually go in a separate section of other information, which the opinion does not cover.",
+      "followups": [
+        "How should the results entry for these exceptions be worded?",
+        "What if the late removals happened all year?",
+        "Can a fix after the period erase the deviations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01213.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the service auditor does after a test of controls finds exceptions.\n\nThe idea: an exception is a fact, and the results report it as one. What it means for the opinion is a separate judgment, made after the service auditor understands why the deviations happened and whether the criterion was still met.\n\nThe rule: when a test finds deviations, the results state how many items were tested and the number and nature of the deviations, factually and without minimizing them. The service auditor investigates the cause of each deviation and considers its effect on whether the criterion was met, considering all the evidence, including other controls that address the same criterion. That evaluation, not the existence of the exceptions, decides whether the opinion is modified. Management's explanations and responses are management's statements; they do not belong in the results and usually go in a separate section of other information.\n\nApplied here: Kodiak's test found 3 deviations in 40 terminations. The service auditor looks into management's explanation that all three happened during the April HR upgrade and weighs what the deviations mean for CC6.2. The results read: \"Exception noted: For 3 of the 40 terminations sampled, access was removed 2 to 4 days after termination.\" The opinion depends on the evaluation.\n\nSee [Results With and Without Exceptions](/isc/soc-engagements/reporting-on-soc-engagements#results-with-and-without-exceptions).",
+      "followups": [
+        "When does a deviation lead to a qualified opinion?",
+        "Where would Kodiak's response to the exceptions appear?",
+        "Does the service auditor read the other information section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01213.mcq-explain-choices": 1,
+    "MCQ-ISC-01213.mcq-concept": 1
+  }
+}

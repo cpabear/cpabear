@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00207",
+  "hash": "7917ba268b0f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00207.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 15 days; 55 days. The aging reads a stored DaysOutstanding that was last calculated on November 21, while the invoice's actual age runs from its date, November 6, to December 31.\n\n**15 days; 40 days.** The first figure is right, but 40 days measures from the last edit, November 21, to December 31: 9 days left in November + 31 in December = 40. An invoice's age runs from its invoice date, not from the day someone corrected the customer's address.\n\n**15 days; 55 days.** This is the answer. The program last recalculated the field on November 21, when the invoice was 21 - 6 = 15 days old, and nothing has changed it since, so the aging reads 15. The actual age at December 31 is the 24 days left in November (30 - 6) plus 31 in December: 24 + 31 = 55 days.\n\n**40 days; 55 days.** 40 days is how far the stored value has fallen behind, the time since it was last calculated. The aging does not compute anything; it reads the stored 15.\n\n**55 days; 55 days.** This assumes the stored field is current. The aging would show 55 only if it calculated the age itself or the field had been recalculated on December 31. It was last calculated on November 21.\n\nThe $9,000 amount does not enter either age; it shows what is at stake. At 55 days the invoice is past the 45-day cutoff, so it is past due, but the aging lists it as current.",
+      "followups": [
+        "How should the aging calculate each invoice's age?",
+        "Is a stored LineTotal the same kind of problem?",
+        "What other calendar-based fields go stale when stored?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00207.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second kind of calculated field the chapter describes: one calculated from the calendar.\n\nThe idea: some values change just because time passes. An invoice's days outstanding grows by one every day, without anyone touching the invoice. Stored in a field, such a value is right only on the day it is computed, and from then on it falls further behind.\n\nThe rule: normalization treats a calculated field as a fact stored a second time, and the cure is to calculate when reading. For an age, the query works out the days between InvoiceDate and the aging date every time it runs, so the result is always current.\n\nApplied to Kodiak's invoice 812:\n\n| Date | What happens | Stored DaysOutstanding | Actual age |\n|---|---|---:|---:|\n| November 21 | Address corrected, so the field is recalculated | 15 | 15 |\n| December 31 | Aging prepared; it reads the field | 15 | 55 |\n\nThe aging shows 15 days while the invoice is 55 days old, so the answer is 15 days; 55 days. The consequence matters for an auditor: the aging lists invoices more than 45 days old as past due, so a $9,000 past-due invoice appears as current. The chapter's own example has the same shape: an invoice dated November 1 and last edited November 11 shows 10 days on December 31, when it is 60 days old. See [Calculated Fields](/isc/data-management/normalization-and-database-review#calculated-fields).",
+      "followups": [
+        "How does a query calculate age from InvoiceDate?",
+        "Why is a stored calendar value right for only one day?",
+        "How would an auditor find other stale ages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00207.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what the aging reads.** It reads the stored DaysOutstanding, which the program recalculates only when the invoice is edited. The last edit was November 21.\n2. **Compute the stored value.** On November 21 the invoice was 21 - 6 = 15 days old. Nothing has recalculated it since, so the aging shows 15 days.\n3. **Compute the actual age at December 31.** Count from the invoice date, not the edit: days left in November, 30 - 6 = 24, plus December's 31 days, 24 + 31 = 55 days.\n4. **Compare with the cutoff.** The aging shows 15 days, but the invoice is 55 days old. Since 55 is more than 45, the $9,000 invoice is past due, yet the aging lists it as current.\n\nThe answer is 15 days; 55 days.\n\nOn the exam, ask two separate questions about a stored calculated field: when was it last calculated, and what date does the real calculation run from? Here the edit date answers the first and the invoice date the second; 40 days comes from mixing them up.",
+      "followups": [
+        "Does the 45-day cutoff count from the invoice date?",
+        "What query would compute each invoice's age correctly?",
+        "Which other invoices would an auditor expect to be misaged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00207.mcq-explain-choices": 1,
+    "MCQ-ISC-00207.mcq-concept": 1,
+    "MCQ-ISC-00207.mcq-steps": 1
+  }
+}

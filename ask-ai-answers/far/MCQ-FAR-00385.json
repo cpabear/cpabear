@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00385",
+  "hash": "6e25c0552692",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00385.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000; $90,000. Assertion and loss are both probable, so Polar accrues the minimum of a range with no best estimate and discloses the rest of the range above it.\n\n**$60,000; $90,000.** This is the answer. Polar accrues the $60,000 minimum and discloses that the loss could be up to $150,000 - $60,000 = $90,000 more.\n\n**$60,000; $150,000.** The accrual is right, but this discloses the top of the range as the excess. The disclosure is of the loss that could exceed the accrual: $150,000 - $60,000 = $90,000, not the full $150,000.\n\n**$105,000; $45,000.** This accrues the midpoint of the range, ($60,000 + $150,000) / 2 = $105,000, and discloses $150,000 - $105,000 = $45,000. With no best estimate, the accrual is the minimum, not the midpoint.\n\n**$150,000; $0.** This accrues the top of the range, leaving no excess to disclose. With no best estimate, Polar accrues the minimum and discloses the rest of the range.\n\nThe fact that no customer has made a claim yet does not prevent the accrual, because counsel expects claims to be asserted.",
+      "followups": [
+        "What if claims were unlikely to be asserted?",
+        "What if counsel named $100,000 as most likely?",
+        "What if the loss were only reasonably possible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00385.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question links the unasserted-claim test with the measurement of a range.\n\n**Step one: will a claim be asserted?** An unasserted claim, such as a defect customers have not yet noticed, is neither accrued nor disclosed unless assertion is probable. Counsel expects claims once owners notice the defect, so assertion is probable.\n\n**Step two: the usual test on the outcome.** Counsel expects Polar to lose, so the loss is probable, and the $60,000 to $150,000 range makes it reasonably estimable. Polar accrues.\n\n**Step three: measure the range.** With no amount in the range better than any other, Polar accrues the minimum. The note then describes the defect and gives the reasonably possible loss above the accrual, measured to the top of the range.\n\n| Item | Amount |\n|---|---|\n| Accrual (minimum of range) | $60,000 |\n| Top of range | $150,000 |\n| Reasonably possible loss in excess of accrual | $90,000 |\n\n```journal\nDec 31, Year 1\nDr. Loss from product defects[lo] 60,000\nCr. Estimated liability for product defects[l] 60,000\n```\n\nSo Polar accrues $60,000 and discloses up to $90,000 more. See [Unasserted Claims](/far/liabilities/contingencies-and-commitments#unasserted-claims).",
+      "followups": [
+        "Why must assertion be probable before anything is recorded?",
+        "Is the midpoint ever the right accrual?",
+        "What if an insurer had agreed to cover the claims?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00385.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check assertion.** Counsel says claims are probable of being asserted. Continue.\n2. **Check the outcome.** Counsel says Polar will probably lose, and gives a range, so the loss is probable and estimable. Accrue.\n3. **Pick the amount.** The range is $60,000 to $150,000 with no best estimate, so accrue the minimum: $60,000.\n4. **Compute the disclosed excess.** Top of range minus accrual: $150,000 - $60,000 = $90,000.\n5. **Answer in the order asked.** Accrue $60,000; disclose $90,000.\n\nOn the exam, check that the accrual and the disclosed excess add up to the top of the range: $60,000 + $90,000 = $150,000.",
+      "followups": [
+        "What if counsel's range were $60,000 to $200,000?",
+        "What journal entry records the $60,000 accrual?",
+        "What if Polar repaired some heaters before year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00385.mcq-explain-choices": 1,
+    "MCQ-FAR-00385.mcq-concept": 1,
+    "MCQ-FAR-00385.mcq-steps": 1
+  }
+}

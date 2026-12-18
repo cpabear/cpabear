@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00694",
+  "hash": "bd69b23873b4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00694.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Both receivables are in pounds, so each is a foreign currency transaction for Bear. The trade receivable produces a transaction loss in net income; the loan, of a long-term investment nature, sends its loss to OCI instead.\n\n**$0.** This eliminates the exchange losses along with the intercompany balances. The balances themselves are eliminated, but the exchange loss on one that will be settled is not, because the group really is exposed to the pound: Bear will collect pounds worth fewer dollars than when it made the sale.\n\n**$6,000.** This is the answer. The trade receivable arose on October 1 at $1.28 and is worth $1.25 at year-end: £200,000 × ($1.28 - $1.25) = $6,000 loss in net income. The loan's loss goes to OCI.\n\n**$10,000.** This measures the trade receivable's loss from January 1: £200,000 × ($1.30 - $1.25). The receivable did not exist until the sale on October 1, when the pound was worth $1.28, so it was exposed only from then.\n\n**$56,000.** This adds the loan's loss: £1,000,000 × ($1.30 - $1.25) = $50,000, plus $6,000. Bear neither plans nor expects repayment in the foreseeable future, so the loan is of a long-term investment nature, and its exchange gains and losses go to OCI with the translation adjustment.\n\nGrizzly's resale of the inventory before year-end is there to distract. It means no unrealized intercompany profit is left to eliminate, but it does not change the exchange loss. Grizzly itself has no exchange effect on either balance, since both are in its own functional currency.",
+      "followups": [
+        "Where does the loan's $50,000 loss appear?",
+        "What if the loan were due in Year 3?",
+        "Why aren't intercompany exchange losses eliminated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00694.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how exchange gains and losses on intercompany balances are reported in consolidation.\n\nThe idea: a balance denominated in pounds is an ordinary foreign currency transaction for Bear, whose functional currency is the dollar. Eliminating the receivable against Grizzly's payable removes the balance, but the exchange effect is real: when the trade receivable is collected, Bear gets pounds worth fewer dollars than on the day of the sale. So that transaction loss stays in consolidated net income.\n\nThe exception is a balance of a long-term investment nature, one whose settlement is not planned or anticipated in the foreseeable future. It works more like part of Bear's investment in Grizzly than like a receivable, so its exchange gains and losses go to OCI with the translation adjustment.\n\n| Balance | Nature | Loss | Reported in |\n|---|---|---|---|\n| Trade receivable, £200,000, from October 1 | Will be settled | £200,000 × ($1.28 - $1.25) = $6,000 | Net income |\n| Loan, £1,000,000, all year | Long-term investment | £1,000,000 × ($1.30 - $1.25) = $50,000 | OCI |\n\nBear records the trade receivable's loss at year-end:\n\n```journal\nDec 31, Year 2\nDr. Foreign currency transaction loss[lo] 6,000\nCr. Accounts receivable from Grizzly[a] 6,000\n```\n\nThe receivable is then $250,000, matching Grizzly's £200,000 payable translated at $1.25, so the two eliminate. Consolidated net income carries the $6,000 loss. See [Translation in the Consolidation Process](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#translation-in-the-consolidation-process).",
+      "followups": [
+        "Would a dollar-denominated loan create an exchange loss for anyone?",
+        "Is unrealized profit eliminated on this inventory sale?",
+        "How does the loan's loss reach consolidated equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00694.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find whose transaction it is.** Both balances are in pounds, Grizzly's functional currency, so only Bear, whose functional currency is the dollar, has exchange gains or losses.\n2. **Classify each balance.** The trade receivable is due January 30, Year 3, so it will be settled, and its loss goes to net income. The loan has no planned or expected repayment, so it is of a long-term investment nature, and its loss goes to OCI.\n3. **Measure the trade receivable's loss from the date it arose.** October 1 at $1.28 to December 31 at $1.25: £200,000 × $0.03 = $6,000.\n4. **Measure the loan's loss, for OCI.** £1,000,000 × ($1.30 - $1.25) = $50,000. It stays out of net income.\n5. **Add the net income items.** Only the trade receivable's $6,000.\n\nThe answer is $6,000.\n\nOn the exam, wording like \"neither plans nor expects repayment in the foreseeable future\" is the signal for a long-term investment nature. Without it, an intercompany exchange loss goes to net income.",
+      "followups": [
+        "What if the pound had risen to $1.35 instead?",
+        "Does Grizzly record any exchange loss on these balances?",
+        "What would change if the trade receivable were in dollars?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00694.mcq-explain-choices": 1,
+    "MCQ-BAR-00694.mcq-concept": 1,
+    "MCQ-BAR-00694.mcq-steps": 1
+  }
+}

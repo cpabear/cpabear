@@ -1,0 +1,202 @@
+/* Financial statement: set the way a statement is printed, not as a chapter
+   table. No fill and no rules between rows or columns. A centered heading
+   (company, statement, date) sits over the amounts; column headings have a
+   rule under them; a single rule marks a column about to be added and a
+   double rule a final total, each under its own column only. Amounts use
+   equal-width digits, a "$" hangs at the left of its column, and the closing
+   parenthesis of a negative amount hangs past the digits, so digits line up.
+
+   Width: like a journal entry, a statement takes its natural width, at least
+   36em, centered. Labels wrap at 24em, so amounts stay close to their labels, and a label that would overflow the
+   text column wraps sooner. A wide statement (more than three amount
+   columns, such as changes in equity) has narrower gaps and scrolls sideways
+   on a phone rather than squeezing its labels. Sizes are in em so the
+   statement follows the reader's text size. */
+
+.statement {
+  --statement-gap: 1.5em;
+
+  margin: 2em 0 2.5em;
+  overflow-x: auto;
+  color: var(--ifm-font-color-base);
+  /* A ledger, so it keeps the interface font rather than the body serif */
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.85em;
+  line-height: 1.45;
+}
+
+/* Infima and the chapter table rules in custom.css (.markdown table) give
+   every table a display of block, rules, stripes, cell padding, and smaller
+   header text. A statement resets all of them, with selectors that outrank
+   .markdown table th. src/clientModules/tableLayout.ts skips statements, so
+   they stay centered. */
+.statement .table {
+  display: table;
+  width: max-content;
+  min-width: min(36em, 100%);
+  max-width: 100%;
+  margin: 0 auto;
+  border: none;
+  border-collapse: collapse;
+}
+
+.statement .table tr {
+  border: none;
+  background: transparent;
+}
+
+.statement .table th,
+.statement .table td {
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+/* Heading: company and statement at 600, then the date or period, then any
+   unit line, such as "(In millions)", in a quieter gray. */
+.caption {
+  caption-side: top;
+  display: table-caption;
+  padding-bottom: 1em;
+  text-align: center;
+}
+
+.company,
+.title,
+.period,
+.note {
+  display: block;
+}
+
+.company,
+.title {
+  font-weight: 600;
+}
+
+.note {
+  color: var(--ifm-color-emphasis-700);
+  font-size: 0.92em;
+}
+
+/* Column headings sit on a rule, right-aligned over their amounts. Long
+   headings, such as "Accumulated other comprehensive income", wrap. */
+.statement .table .corner {
+  padding: 0;
+}
+
+.statement .table .columnHeading {
+  padding: 0 0 0.3em var(--statement-gap);
+  border-bottom: 1px solid currentColor;
+  font-weight: 600;
+  text-align: right;
+  vertical-align: bottom;
+  min-width: var(--statement-amount-width);
+  max-width: 9em;
+}
+
+/* Body rows */
+.statement .table .label,
+.statement .table .amountCell {
+  padding-top: 0.14em;
+  padding-bottom: 0.14em;
+  vertical-align: bottom;
+}
+
+/* Labels indent two levels' worth per step, and a label that wraps hangs
+   its later lines under its first word. */
+.statement .table .label {
+  padding-right: 0.5em;
+  padding-left: calc(var(--statement-level, 0) * 1.25em + 1em);
+  text-indent: -1em;
+  font-weight: 400;
+  text-align: left;
+  vertical-align: top;
+}
+
+/* A table cell ignores max-width, so the label's text sits in a block that
+   does not. */
+.labelText {
+  display: block;
+  max-width: 24em;
+}
+
+.statement .table .amountCell {
+  padding-right: 0;
+  padding-left: var(--statement-gap);
+  white-space: nowrap;
+  /* Equal-width digits, here and not in labels: Inter widens hyphens too */
+  font-variant-numeric: tabular-nums;
+}
+
+.statement .table .labelRow .label {
+  padding-top: 0.3em;
+}
+
+/* A centered section title, such as "Assets" */
+.statement .table .sectionTitle {
+  padding: 0.9em 0 0.35em;
+  font-weight: 600;
+  text-align: center;
+}
+
+.statement .table tbody tr:first-child .sectionTitle {
+  padding-top: 0.6em;
+}
+
+.statement .table .space td {
+  height: 0.7em;
+  padding: 0;
+}
+
+/* An amount fills its cell, so its rules run the column's full width. */
+.amount {
+  display: flex;
+  justify-content: flex-end;
+  min-width: var(--statement-amount-width);
+}
+
+.currency {
+  margin-right: auto;
+  padding-right: 0.25em;
+}
+
+/* Room for a closing parenthesis on every amount that has none, so digits
+   line up with those of negative amounts. Generated content is never
+   copied with the page's text. */
+.amount:not([data-negative]) .number::after {
+  content: ")";
+  visibility: hidden;
+}
+
+.single {
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 0.1em;
+}
+
+.double {
+  border-bottom: 3px double currentColor;
+  padding-bottom: 0.1em;
+}
+
+.wide {
+  --statement-gap: 0.9em;
+}
+
+/* Phones: a little smaller, with narrower gaps between columns. A wide
+   statement keeps its labels readable and scrolls instead. */
+@media (max-width: 768px) {
+  .statement {
+    --statement-gap: 0.75em;
+
+    font-size: 0.8em;
+  }
+
+  .wide .labelText {
+    min-width: 8em;
+  }
+
+  .statement .table .label {
+    padding-left: calc(var(--statement-level, 0) * 0.9em + 1em);
+  }
+}

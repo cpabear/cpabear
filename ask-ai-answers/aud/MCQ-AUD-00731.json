@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00731",
+  "hash": "0eb976d75408",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00731.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,600. A proper three-way match pays for what actually arrived, at the price that was authorized: 950 units × $8.00 = $7,600.\n\n**$7,600.** This is the answer. The receiving report limits the quantity to the 950 units that arrived in good condition, and the purchase order sets the price at $8.00, which purchasing confirms is the agreed price.\n\n**$7,790.** This gets the quantity right but uses the invoice price: 950 × $8.20 = $7,790. The invoice price disagrees with the purchase order, and in a three-way match any difference is resolved before payment. Here purchasing has resolved it in favor of $8.00.\n\n**$8,000.** This uses the right price but the ordered quantity: 1,000 × $8.00 = $8,000. Only 950 units arrived, and Bear owes nothing for the 50 units it never received.\n\n**$8,200.** This pays the invoice as billed, 1,000 × $8.20 = $8,200, skipping the match entirely. The invoice overstates both the quantity received and the agreed price.\n\nThe 1,200-unit requisition is there to distract. It is production's internal request that led to the order; it does not change what Bear ordered, received, or owes.",
+      "followups": [
+        "What should the clerk do about the $0.20 price difference?",
+        "How would Bear handle the 50 units not received?",
+        "Which department prepares the receiving report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00731.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three-way match, the central control in the expenditure cycle. Before an invoice is approved for payment, accounts payable compares three documents, each from a different source:\n\n| Document | What it shows | Bear's facts |\n|---|---|---|\n| Purchase order | What was authorized, at what price | 1,000 units at $8.00 |\n| Receiving report | What actually arrived | 950 units in good condition |\n| Vendor invoice | What the vendor is billing | 1,000 units at $8.20 |\n\nAll three must agree on items, quantities, and prices, and any difference is resolved before payment. The logic is that each document guards against a different overpayment. The purchase order stops payment at a price no one approved, and the receiving report stops payment for goods that never came. The invoice is the vendor's claim, so it is the document being tested, not the one that decides.\n\nApplied to Bear, the quantity comes from the receiving report and the price from the purchase order, which purchasing confirmed: 950 × $8.00 = $7,600. The requisition for 1,200 units is an internal request that comes before the order; it is not one of the three documents, and it does not change what Bear owes.\n\nThe chapter's own example works the same way: Bear orders 500 units at $10, receives 480, is billed for 500, and pays $4,800 for the units actually received. See [Controls in the Expenditure Cycle](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#controls-in-the-expenditure-cycle).",
+      "followups": [
+        "Why isn't the requisition part of the three-way match?",
+        "What if the receiving report showed damaged units?",
+        "Does the three-way match stop duplicate payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00731.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Line up the three documents.** Purchase order: 1,000 units at $8.00. Receiving report: 950 units. Invoice: 1,000 units at $8.20.\n2. **Take the quantity from the receiving report.** Bear pays only for what arrived in good condition: 950 units.\n3. **Take the price from the purchase order.** The invoice's $8.20 disagrees with the order, and purchasing confirms $8.00 is the agreed price, so the difference is resolved in favor of $8.00.\n4. **Compute the payment.** 950 × $8.00 = $7,600.\n5. **Set aside the requisition.** The 1,200-unit request is internal and comes before the order, so it plays no part.\n\nBear approves $7,600 for payment.\n\nOn the exam, each amount choice usually takes one figure from the wrong document. Match each part of the computation to its source: quantity from receiving, price from the purchase order, and the invoice only as the claim being checked.",
+      "followups": [
+        "What if the vendor insists $8.20 was the agreed price?",
+        "Who resolves differences found in the three-way match?",
+        "How does this match help the auditor test controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00731.mcq-explain-choices": 1,
+    "MCQ-AUD-00731.mcq-concept": 1,
+    "MCQ-AUD-00731.mcq-steps": 1
+  }
+}

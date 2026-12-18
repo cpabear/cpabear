@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01734",
+  "hash": "6a2374e54dc6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01734.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 11 balances. Every exception must be investigated and every nonresponse needs alternative procedures; only the replies that agree are settled.\n\n**2 balances.** This counts only the two differences the customers did not explain. It makes two mistakes: it accepts the other four customers' explanations at face value, and it ignores the five customers who never replied.\n\n**5 balances.** This counts only the nonresponses, as though a reply reporting a difference completed the procedure. A difference is an exception, and AU-C 505 requires the auditor to investigate every exception to see whether it indicates a misstatement.\n\n**7 balances.** This adds the five nonresponses to the two unexplained differences: 5 + 2 = 7. It still accepts the four explanations of payments mailed in late December. Those are probably timing differences, but the auditor confirms that with Bear's records of cash received and deposited after year-end. A customer's word that it mailed a check is not the evidence.\n\n**11 balances.** This is the answer: 6 exceptions + 5 nonresponses = 11. The 49 agreeing replies need nothing more.\n\n| Result | Count | Further work |\n|---|---:|---|\n| Agree with Bear's records | 49 | None |\n| Differences explained as payments in transit | 4 | Investigate with cash receipts after year-end |\n| Differences not explained | 2 | Investigate |\n| No reply | 5 | Alternative procedures |\n\nThe $4,800,000 listing total is background and does not change the count.",
+      "followups": [
+        "Which alternative procedures work best for nonresponses?",
+        "What if an exception turned out to be lapping?",
+        "How are unreturned negative requests treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01734.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor must do with each kind of confirmation result.\n\nThe idea: sending positive confirmation requests produces three kinds of results. Some customers agree, some report differences, and some never answer. Only the first group is finished. The other two still leave the auditor short of evidence about those balances.\n\nThe rule: a reply that agrees with the client's records settles that balance. A reply that reports a difference is an exception, and AU-C 505 requires the auditor to investigate every exception to determine whether it indicates a misstatement. Many turn out to be timing differences, but the auditor establishes that with the client's own documents, such as cash receipts and deposits after year-end, shipping records, and receiving reports. A positive request that is never returned provides no evidence, so for each nonresponse the auditor performs alternative procedures, such as examining cash received after year-end, shipping documents, and the signed customer order.\n\nApplied to Bear: 49 customers agreed, so those balances are settled. Six reported differences. Four of them look like payments in transit, but they are still exceptions to verify, and two are unexplained. Five customers did not reply even to second requests and need alternative procedures. That makes 6 + 5 = 11 balances needing further procedures.\n\nSee [Reading Sun Bear's Reply](/aud/completing-the-audit-and-reporting/sample-audit-letters#reading-sun-bears-reply) and [Confirmation Request](/aud/completing-the-audit-and-reporting/sample-audit-letters#confirmation-request).",
+      "followups": [
+        "How does the auditor tell timing differences from errors?",
+        "Can a customer send its reply to Bear instead?",
+        "What makes an exception a sign of fraud?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01734.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the 60 results.** 49 agree, 6 report differences, and 5 do not reply: 49 + 6 + 5 = 60.\n2. **Set aside the agreeing replies.** The 49 balances that agree are settled and need no further work.\n3. **Count the exceptions.** Every reply that reports a difference is investigated, including the 4 that look like payments in transit, which the auditor checks against cash received after year-end: 4 + 2 = 6.\n4. **Count the nonresponses.** Each of the 5 unanswered requests needs alternative procedures: 5.\n5. **Add them.** 6 + 5 = 11 balances.\n\nThe auditor performs further procedures on 11 balances. On the exam, sort confirmation results into agree, exception, and no reply, and remember that only the replies that agree are finished.",
+      "followups": [
+        "What if 10 customers had not replied?",
+        "Do agreeing replies ever need more work?",
+        "Which alternative procedure fits an unpaid balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01734.mcq-explain-choices": 1,
+    "MCQ-AUD-01734.mcq-concept": 1,
+    "MCQ-AUD-01734.mcq-steps": 1
+  }
+}

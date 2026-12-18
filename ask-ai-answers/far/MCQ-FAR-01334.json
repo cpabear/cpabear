@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01334",
+  "hash": "aa0a065bb044",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01334.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2.25. A parent's EPS is computed for its own common stockholders, so it starts from amounts attributable to the parent, and EPS from continuing operations uses income from continuing operations less preferred dividends.\n\n**$1.75.** This uses net income: $1,000,000 - $80,000 - $200,000 = $720,000, less $20,000 of preferred dividends, is $700,000, divided by 400,000 shares. That is basic EPS on net income. The question asks for continuing operations, which leaves out the $200,000 loss from discontinued operations; that loss gets its own per-share amount, a $0.50 loss.\n\n**$2.25.** This is the answer: ($1,000,000 - $80,000 - $20,000) ÷ 400,000 = $900,000 ÷ 400,000.\n\n**$2.30.** This leaves out the preferred dividends: $920,000 ÷ 400,000. Income available to common stockholders is after preferred dividends, so the $20,000 must be subtracted.\n\n**$2.45.** This leaves in the noncontrolling interest's share: ($1,000,000 - $20,000) ÷ 400,000. The $80,000 belongs to Polar's other owners, not to Bear's common stockholders.\n\nPolar's 100,000 shares are a distractor. They are not Bear's stock, so they never enter Bear's denominator.\n\n| EPS amount | Numerator | Per share |\n|---|---:|---:|\n| Continuing operations | $900,000 | $2.25 |\n| Discontinued operations | ($200,000) | ($0.50) |\n| Net income | $700,000 | $1.75 |",
+      "followups": [
+        "Does diluted EPS start from the same amount?",
+        "What if Polar caused part of the discontinued loss?",
+        "Why are Polar's shares left out of the denominator?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01334.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests EPS for a parent with a noncontrolling interest and discontinued operations.\n\nThe idea: EPS tells Bear's common stockholders what they earned per share. Income that belongs to Polar's other owners is not theirs, and Polar's shares are not their shares, so neither belongs in Bear's EPS.\n\nThe rule: the numerator starts from the amount attributable to the parent, not the consolidated amount, and the parent's preferred dividends are subtracted as usual. The denominator is the parent's own weighted-average common shares outstanding. When the income statement reports discontinued operations, each EPS amount is based on the amount attributable to the parent.\n\nApplied here: income from continuing operations attributable to Bear is $1,000,000 - $80,000 = $920,000. Less $20,000 of preferred dividends, $900,000 is available to common stockholders. Divided by Bear's 400,000 shares, basic EPS from continuing operations is $2.25. The discontinued loss, all Bear's, is a separate $0.50 loss per share, and EPS on net income is $1.75.\n\nSee [Earnings per Share](/far/special-topics-and-transactions/consolidated-financial-statements#earnings-per-share).",
+      "followups": [
+        "Why are preferred dividends subtracted from income attributable to Bear?",
+        "What if Bear issued more shares during the year?",
+        "How would EPS change if Bear owned all of Polar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01334.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from continuing operations attributable to Bear.** $1,000,000 - $80,000 = $920,000.\n2. **Subtract preferred dividends.** $920,000 - $20,000 = $900,000 available to common stockholders.\n3. **Use Bear's shares only.** 400,000 weighted-average common shares; Polar's 100,000 are not Bear's stock.\n4. **Divide.** $900,000 ÷ 400,000 = $2.25.\n5. **Keep discontinued operations separate.** The $200,000 loss is its own EPS line: $200,000 ÷ 400,000 = a $0.50 loss.\n\nBasic EPS from continuing operations is $2.25. On the exam, check three things in the numerator: attributable to the parent, after preferred dividends, and from the right line of the income statement.",
+      "followups": [
+        "What is basic EPS on net income here?",
+        "How is the discontinued operations EPS computed?",
+        "Why isn't consolidated income the starting point?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01334.mcq-explain-choices": 1,
+    "MCQ-FAR-01334.mcq-concept": 1,
+    "MCQ-FAR-01334.mcq-steps": 1
+  }
+}

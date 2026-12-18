@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00958",
+  "hash": "550e961af149",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00958.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $76,000. The DRD is computed once, on group totals: dividends from corporations outside the group get the usual 50% or 65% deduction, the taxable income limit is measured on CTI, and dividends between members are excluded rather than deducted.\n\n**$66,000.** This applies the taxable income limit as if Cub Supply filed alone: 50% × Cub Supply's $80,000 = $40,000 for the Polar dividend, plus $26,000 for the Grizzly dividend. In a consolidated return, the limit is measured on CTI, $1,500,000, which is far above the dividends, so no limit applies. This is one of the advantages of consolidating: a member with little income of its own gets the full DRD.\n\n**$76,000.** This is the answer. Cub Supply owns 10% of Polar, under 20%, so the Polar dividend gets 50%: $50,000. Bear Co. owns 25% of Grizzly, at least 20%, so the Grizzly dividend gets 65%: $26,000. $50,000 + $26,000 = $76,000.\n\n**$91,000.** This uses 65% for both dividends: 65% × $140,000. The 65% rate needs ownership of at least 20%. Cub Supply owns only 10% of Polar, and no other member owns any Polar stock, so the Polar dividend gets 50%.\n\n**$136,000.** This adds a 100% DRD for Kodiak Realty's $60,000 dividend to Bear Co. Dividends between members never reach the DRD: they are excluded from CTI in the intercompany adjustments. A deduction on top would take them out twice.",
+      "followups": [
+        "What if Cub Supply owned 20% of Polar?",
+        "Why are intercompany dividends excluded rather than deducted?",
+        "When would the CTI-based limit reduce the DRD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00958.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a consolidated group computes the dividends received deduction.\n\nThe idea: the DRD keeps corporate income from being taxed again each time it passes from one corporation to another. In a consolidated return, the group computes it once, as if the group were one corporation, and it applies only to dividends from outside the group, because dividends inside the group are not income to the group at all.\n\nThe rule: dividends from corporations outside the group get the usual DRD, 50% when the recipient owns less than 20% of the payer and 65% when it owns at least 20%. The DRD is one of the consolidated items computed in step 3 on group totals, so its taxable income limit is measured on CTI, not on the receiving member's own income. Intercompany dividends are excluded in step 2.\n\nApplied here: the Polar dividend gets 50% × $100,000 = $50,000, and the Grizzly dividend 65% × $40,000 = $26,000. Measured on CTI of $1,500,000, the taxable income limit does not bind, though Cub Supply alone, with $80,000 of income, would have been limited to $40,000 on the Polar dividend. Kodiak Realty's $60,000 dividend to Bear Co. is excluded and gets no DRD. The group's DRD is $76,000.\n\nSee [Items Computed for the Group as a Whole](/tcp/entity-tax-compliance/consolidated-returns#items-computed-for-the-group-as-a-whole).",
+      "followups": [
+        "Which other items are computed on group totals?",
+        "Is adjusted CTI computed before or after the DRD?",
+        "Does the Polar dividend count in Cub Supply's separate taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00958.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Remove the intercompany dividend.** Kodiak Realty's $60,000 dividend to Bear Co. is excluded in the intercompany adjustments and gets no DRD.\n2. **Rate the Polar dividend.** Cub Supply owns 10%, less than 20%: 50% × $100,000 = $50,000.\n3. **Rate the Grizzly dividend.** Bear Co. owns 25%, at least 20%: 65% × $40,000 = $26,000.\n4. **Test the limit on CTI.** CTI before the DRD is $1,500,000, far more than the dividends, so no limit applies. Cub Supply's own $80,000 is not the base.\n5. **Add.** $50,000 + $26,000 = $76,000.\n\nThe answer is $76,000. On the exam, sort dividends into inside and outside the group before you apply any DRD rate.",
+      "followups": [
+        "What would Cub Supply's DRD be filing alone?",
+        "What if the group's CTI were only $100,000?",
+        "When is a dividend from a member excluded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00958.mcq-explain-choices": 1,
+    "MCQ-TCP-00958.mcq-concept": 1,
+    "MCQ-TCP-00958.mcq-steps": 1
+  }
+}

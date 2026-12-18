@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00979",
+  "hash": "77898a4f0a41",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00979.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $452,700. A deferred intercompany gain changes the parent's basis in the year it is taken into account, and only the subsidiary's own income counts, not the parent's.\n\n**$402,700.** This leaves out Cub Supply's $50,000 gain. It is true that the gain did not change basis in 2026, the year of the sale to Bear Co., because it was deferred. But in 2027 Bear Co. sells the land outside the group, the matching rule takes Cub Supply's gain into account, and it becomes part of Cub Supply's 2027 taxable income included in CTI.\n\n**$422,700.** This adds Bear Co.'s own $20,000 gain in place of Cub Supply's $50,000. Bear Co.'s gain on the land is Bear Co.'s income. The investment adjustments to Bear Co.'s basis in Cub Supply follow Cub Supply's items only.\n\n**$452,700.** This is the answer: $350,000 + $80,000 + $50,000 - $27,300 = $452,700.\n\n**$480,000.** This leaves out the $27,300 of federal income tax allocated to Cub Supply. Allocated tax is a noncapital, nondeductible expense of the subsidiary and reduces the parent's basis.\n\n| Adjustment | Amount |\n|---|---:|\n| Basis at start of 2027 | $350,000 |\n| Cub Supply's other taxable income | $80,000 |\n| Cub Supply's gain taken into account in 2027 | $50,000 |\n| Federal income tax allocated to Cub Supply | ($27,300) |\n| Basis at end of 2027 | $452,700 |\n\nThe chapter's worked case makes the same point: Cub Supply's land gain increases Bear Co.'s basis in Cub Supply in the year it is taken into account, not the year of the intercompany sale.",
+      "followups": [
+        "What if Bear Co. still held the land at year end?",
+        "How would a dividend from Cub Supply change the basis?",
+        "What if Cub Supply left the group in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00979.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a deferred intercompany gain moves through the parent's stock basis.\n\n**The idea.** The parent's basis in a subsidiary's stock follows the subsidiary's income as the group taxes it. A gain the group has deferred has not been taxed yet, so it cannot be in basis yet. Once the group takes it into account, it is taxed and basis catches up.\n\n**The rule.** Basis increases for the subsidiary's taxable income included in CTI and decreases for its losses the group uses, its noncapital, nondeductible expenses (such as federal income tax allocated to it), and its distributions. A deferred intercompany gain changes basis only when it is taken into account.\n\n**Applied here.** Cub Supply sold land to Bear Co. in 2026 at a $50,000 gain, deferred, so Bear Co.'s basis did not move that year. In 2027, Bear Co. sells the land outside the group. That sale is Bear Co.'s corresponding item, so Cub Supply takes its $50,000 into account, and Bear Co.'s basis rises by it, along with Cub Supply's other $80,000 of income, and falls by the $27,300 of allocated tax: $350,000 + $80,000 + $50,000 - $27,300 = $452,700. Bear Co.'s own $20,000 gain belongs to Bear Co. and does not touch its basis in Cub Supply.\n\nSee [Basis in Subsidiary Stock](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#basis-in-subsidiary-stock).",
+      "followups": [
+        "What would the basis be at the end of 2026?",
+        "What if Cub Supply had sold the land at a loss?",
+        "How is tax allocated among the members?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00979.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the opening basis.** $350,000.\n2. **Add Cub Supply's taxable income.** Its other items: $80,000. Its deferred gain, taken into account in 2027 because Bear Co. sold the land outside the group: $50,000. Running total: $350,000 + $130,000 = $480,000.\n3. **Subtract allocated tax.** $480,000 - $27,300 = $452,700.\n4. **Ignore Bear Co.'s own items.** Bear Co.'s $20,000 gain is its own income and does not adjust its basis in Cub Supply.\n5. **Check distributions.** None.\n\nBasis is $452,700. On the exam, list each of the subsidiary's items for the year and ask in which year a deferred item is taken into account.",
+      "followups": [
+        "What if Cub Supply paid a $40,000 dividend?",
+        "How would a Cub Supply loss change the basis?",
+        "Why is the allocated tax subtracted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00979.mcq-explain-choices": 1,
+    "MCQ-TCP-00979.mcq-concept": 1,
+    "MCQ-TCP-00979.mcq-steps": 1
+  }
+}

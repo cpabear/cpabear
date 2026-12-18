@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00242",
+  "hash": "c60a78e9b871",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00242.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. Of the five items, only the dividends and the royalties are reached by the 30% tax on FDAP income: 30% × ($200,000 + $100,000) = $90,000. The bond interest is exempt portfolio interest, the bank deposit interest is exempt, and the stock gain is not FDAP income at all.\n\n**$90,000.** This is the answer. The dividends come from a U.S. corporation, and dividends have no exemption like the one for portfolio interest. The royalties are for a patent used in the United States, so they are U.S.-source FDAP income. With no treaty to lower the rate, the tax is 30% of the gross $300,000.\n\n**$102,000.** This adds 30% × $40,000 = $12,000 on the bank deposit interest. Interest on deposits with U.S. banks is exempt when it is paid to a foreign corporation and is not connected with a U.S. business.\n\n**$135,000.** This adds 30% × $150,000 = $45,000 on the bond interest. The bonds are in registered form, and Moon Bear Ltd. owns only 5% of Bear Co.'s voting stock, under the 10% line. It is not a bank lending in its ordinary course of business or a CFC, so the interest is exempt portfolio interest.\n\n**$180,000.** This adds 30% × $300,000 = $90,000 on the gain from the Grizzly stock. Gains from selling stock are not FDAP income, and a foreign corporation with no U.S. business pays no U.S. tax on them. Grizzly owns no real property, so the stock is not a U.S. real property interest and FIRPTA does not apply either.",
+      "followups": [
+        "What if Moon Bear Ltd. owned 10% of Bear Co.?",
+        "Would gain on U.S. land be taxed differently?",
+        "Could a treaty lower the 30% rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00242.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the 30% tax on a foreign corporation's U.S. investment income and the gaps in it.\n\nA foreign corporation with no U.S. trade or business pays U.S. tax only on its fixed, determinable, annual, or periodic (FDAP) income from U.S. sources, such as dividends, interest, rents, and royalties. The tax is 30% of the gross amount, with no deductions, and the U.S. payer collects it by withholding. A treaty may lower the rate, but Moon Bear Ltd.'s country has none.\n\nThree gaps matter here:\n\n| Item | Rule | Taxed? |\n|---|---|---|\n| Dividends from Bear Co. | U.S.-source FDAP income, no exemption | Yes |\n| Interest on registered bonds | Portfolio interest, exempt if the holder owns under 10% of the payer's voting stock and is not a bank lending in its business or a related CFC | No |\n| Interest on U.S. bank deposits | Exempt | No |\n| Royalties for a patent used in the United States | U.S.-source FDAP income | Yes |\n| Gain on stock | Not FDAP income; not a U.S. real property interest | No |\n\nThe tax is 30% × ($200,000 + $100,000) = $90,000. Real estate is the one kind of gain that still reaches a foreign corporation without a U.S. business, under FIRPTA. See [What the 30% Tax Does Not Reach](/tcp/entity-tax-compliance/c-corporations#what-the-30-tax-does-not-reach).",
+      "followups": [
+        "Who collects the 30% tax from Moon Bear Ltd.?",
+        "When is stock a U.S. real property interest?",
+        "Are rents taxed the same way as royalties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00242.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the framework.** Moon Bear Ltd. has no U.S. business and no treaty, so each U.S.-source FDAP item is taxed at 30% of its gross amount, unless an exemption applies.\n2. **Dividends.** Paid by a U.S. corporation, with no exemption: taxed on $200,000.\n3. **Bond interest.** Registered form, a 5% owner (under 10%), not a bank or CFC: exempt portfolio interest, $0.\n4. **Bank deposit interest.** Exempt: $0.\n5. **Royalties.** The patent is used in the United States, so the royalties are U.S.-source FDAP income: taxed on $100,000.\n6. **Stock gain.** Not FDAP income, not connected with a U.S. business, and Grizzly owns no real property: $0.\n7. **Compute the tax.** 30% × ($200,000 + $100,000) = $90,000.\n\nAnswer: $90,000.\n\nOn a list of a foreign corporation's U.S. items, strike the exempt interest and the stock gains first, then take 30% of what is left. Check the ownership percentage: at 10% or more, the bond interest would no longer be portfolio interest.",
+      "followups": [
+        "Does the portfolio interest exemption cover Treasury bonds?",
+        "What if the royalties were for a patent used abroad?",
+        "How is a foreign corporation's U.S. business income taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00242.mcq-explain-choices": 1,
+    "MCQ-TCP-00242.mcq-concept": 1,
+    "MCQ-TCP-00242.mcq-steps": 1
+  }
+}

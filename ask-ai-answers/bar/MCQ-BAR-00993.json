@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00993",
+  "hash": "39da3eab5d2f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00993.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $560,000. Start with the budgetary net change in fund balance and adjust for each difference between the budget and GAAP: $500,000 + $130,000 - $90,000 + $20,000 = $560,000.\n\n**$480,000.** This reverses both encumbrance adjustments: $500,000 - $130,000 + $90,000 + $20,000 = $480,000. Year-end encumbrances were charged as budgetary expenditures but are not GAAP expenditures, so they are added back. The goods received against last year's encumbrances are GAAP expenditures this year, though last year's budget charged them, so they are subtracted.\n\n**$560,000.** This is the answer: $500,000 + $130,000 of year-end encumbrances - $90,000 of goods received against beginning encumbrances + $20,000 increase in inventory = $560,000.\n\n**$650,000.** This leaves out the beginning encumbrances: $500,000 + $130,000 + $20,000 = $650,000. Goods ordered last year and received this year are GAAP expenditures this year, though this year's budget never charged them, so they lower the GAAP result by $90,000.\n\n**$740,000.** This adds back the beginning encumbrances along with the year-end ones: $500,000 + $130,000 + $90,000 + $20,000 = $740,000. The $90,000 was charged to last year's budget, not this year's, so there is nothing in this year's budgetary result to add back. It is a GAAP expenditure this year, so it is subtracted.",
+      "followups": [
+        "How would a decrease in inventory change the reconciliation?",
+        "Are the encumbrances reported anywhere in the GAAP statements?",
+        "Does the reconciliation require journal entries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00993.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to reconcile the budgetary net change in fund balance to the GAAP net change.\n\nThe idea: each adjustment answers one question. Did the budget charge something this year that GAAP does not treat as an expenditure this year? Then add it back. Did GAAP charge something this year that the budget did not? Then subtract it.\n\nThe rule, applied to Grizzly County:\n\n- **Year-end encumbrances.** Charged against this year's appropriations when the purchase orders were issued, but the goods have not arrived, so they are not GAAP expenditures. Add $130,000.\n- **Beginning encumbrances.** Charged to last year's budget, but the goods arrived this year, so they are GAAP expenditures this year. Subtract $90,000.\n- **Inventory increase.** The budget charges inventory when bought; the consumption method charges it when used. Purchases exceeded use by $20,000, so GAAP expenditures are $20,000 lower. Add $20,000.\n\n| Item | Amount |\n|---|---:|\n| Net change in fund balance (budgetary basis) | $500,000 |\n| Add: encumbrances outstanding at year-end | 130,000 |\n| Less: goods received against beginning encumbrances | (90,000) |\n| Add: increase in inventory (consumption method) | 20,000 |\n| Net change in fund balance (GAAP basis) | $560,000 |\n\nThe reconciliation is a schedule presented with the budgetary comparison, not a set of journal entries. That is why the answer is $560,000. See [Example Reconciliation](/bar/governmental-financial-statements/budgetary-comparison-reporting#example-reconciliation).",
+      "followups": [
+        "Where can the reconciliation be presented?",
+        "What if the budget did not charge encumbrances at all?",
+        "Which kind of budget-to-GAAP difference are encumbrances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00993.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the budgetary amount.** Net change in fund balance on the budgetary basis: $500,000.\n2. **Add year-end encumbrances.** The budget charged $130,000 of open purchase orders as expenditures; GAAP does not. $500,000 + $130,000 = $630,000.\n3. **Subtract goods received against beginning encumbrances.** The $90,000 was charged to last year's budget, but the goods arrived this year, so GAAP reports them as expenditures now. $630,000 - $90,000 = $540,000.\n4. **Add the inventory increase.** The budget charged all purchases; the consumption method charges only what was used, so GAAP expenditures are $20,000 lower. $540,000 + $20,000 = $560,000.\n\nThe answer is $560,000.\n\nOn the exam, ask which year each item hit under each basis. Year-end encumbrances hit the budget this year and GAAP when the goods arrive; beginning encumbrances hit the budget last year and GAAP this year. The signs follow from that.",
+      "followups": [
+        "What if inventory had decreased by $20,000?",
+        "Why is the inventory increase added rather than subtracted?",
+        "How would GAAP expenditures compare with budgetary expenditures here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00993.mcq-explain-choices": 1,
+    "MCQ-BAR-00993.mcq-concept": 1,
+    "MCQ-BAR-00993.mcq-steps": 1
+  }
+}

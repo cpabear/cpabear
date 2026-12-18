@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00604",
+  "hash": "7f9d27059787",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00604.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $40,000. The June 2027 distribution falls within the post-termination transition period and comes from AAA, tax-free. The March 2028 distribution comes after the period ends, so it is taxed under the C corporation rules as a dividend.\n\n**$0; $0.** This applies S corporation rules to both distributions, tax-free up to Riley's stock basis. The S rules survive the termination only during the transition period. Once it ends, Grizzly is simply a C corporation, and its distributions are dividends to the extent of E&P.\n\n**$0; $20,000.** This applies the $20,000 of AAA left after the June distribution ($70,000 - $50,000) to the 2028 distribution, so only the other $20,000 is a dividend. AAA shelters only cash distributions made during the transition period, which ended December 31, 2027. After that, leftover AAA no longer protects anything.\n\n**$0; $40,000.** This is the answer. The period runs until the later of 1 year after the last day of the last S year (December 31, 2027) or the due date of the last S return (March 15, 2027), so it ends December 31, 2027. The June distribution of $50,000 is within it and within both the $70,000 of AAA and Riley's $90,000 of basis, so it is tax-free. The March 2028 distribution of $40,000 falls after the period, and Grizzly's E&P covers it, so it is all dividend.\n\n**$50,000; $40,000.** This treats the June 2027 distribution as a dividend because Grizzly was a C corporation by then. A cash distribution during the transition period comes first from AAA, tax-free to the extent of stock basis, even though the S election has ended.\n\nThe June distribution reduced AAA to $20,000 and Riley's basis to $40,000. Distributing that remaining $20,000 of AAA by December 31, 2027, would have kept it tax-free too.",
+      "followups": [
+        "What if Grizzly's 2026 return had been extended?",
+        "What if the second distribution came in December 2027?",
+        "Can Riley still deduct suspended losses in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00604.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the post-termination transition period (PTTP) and what it does for distributions after an S election ends.\n\nIn plain English, AAA represents S corporation income that Riley has already been taxed on. When the election ends, the corporation becomes a C corporation with E&P, and without a grace period, every later distribution could be a dividend, taxing that income a second time. The PTTP gives the former shareholders a limited window to take their AAA out tax-free.\n\nThe rules:\n\n| Item | Rule |\n|---|---|\n| Length | Until the later of 1 year after the last day of the last S year, or the due date of the last S return including extensions |\n| Cash distributions during the PTTP | Come first from AAA, tax-free to the extent of stock basis |\n| After the PTTP | C corporation rules: dividends to the extent of E&P |\n\nFor Grizzly:\n\n| Distribution | Date | Inside the PTTP? | Dividend |\n|---|---|---|---:|\n| $50,000 | June 2027 | Yes, from AAA | $0 |\n| $40,000 | March 2028 | No | 40,000 |\n\nThe PTTP ended December 31, 2027, the later of that date and the March 15, 2027, due date. The second distribution missed it by a few months. Because the window is short, plan AAA distributions as soon as the election ends. See [The Post-Termination Transition Period](/tcp/entity-tax-planning/tax-planning-for-s-corporations#the-post-termination-transition-period).",
+      "followups": [
+        "Do noncash distributions qualify during the transition period?",
+        "How are suspended losses handled after termination?",
+        "Why does leftover AAA stop protecting distributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00604.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the last S year.** The revocation took effect January 1, 2027, so the last S year is 2026.\n2. **Find the end of the transition period.** The later of December 31, 2027 (1 year after the last S year) or March 15, 2027 (the return's due date, no extension): December 31, 2027.\n3. **Test the June 2027 distribution.** It is inside the period, so it comes from AAA first. $50,000 is within the $70,000 of AAA and Riley's $90,000 of basis. Dividend: $0.\n4. **Update AAA and basis.** AAA: $70,000 - $50,000 = $20,000. Basis: $90,000 - $50,000 = $40,000.\n5. **Test the March 2028 distribution.** It is after the period, so C corporation rules apply. E&P covers all $40,000. Dividend: $40,000.\n\nAnswer: $0; $40,000.\n\nDate each distribution against the end of the transition period before anything else. AAA left over after the period protects nothing.",
+      "followups": [
+        "What if the June distribution had been $80,000?",
+        "What if Grizzly's AAA had been $40,000?",
+        "How much AAA could Riley have taken tax-free in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00604.mcq-explain-choices": 1,
+    "MCQ-TCP-00604.mcq-concept": 1,
+    "MCQ-TCP-00604.mcq-steps": 1
+  }
+}

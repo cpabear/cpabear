@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01432",
+  "hash": "859788320271",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01432.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to test the exported data and recalculate the reserve independently. When the auditor will not rely on controls over a key spreadsheet, it reperforms the calculation, starting with the data that feeds it.\n\n**Accept the reserve, since the ERP's general IT controls are effective.** The ERP's controls protect the ERP. Once data is exported into a spreadsheet on a shared drive, it sits outside IT's change management and access controls, where anyone with access can change formulas and no one tracks who did. Assuming the ERP's controls extend to the spreadsheet leads here.\n\n**Have the accountant recheck the formulas and sign off.** A preparer reviewing his or her own work is not an independent check, and errors in logic the preparer built are the hardest for that person to see. Besides, the auditor has decided not to rely on controls, so the question is what the auditor does, not what Polar adds.\n\n**Test the exported data and recalculate the reserve independently.** This is the answer. The auditor confirms that the item-level data exported from the ERP is complete and accurate, then recalculates the reserve itself and compares the result with Polar's.\n\n**Inspect the file's properties for the date it was last changed.** A last-modified date tells when the file changed, not what changed or whether the formulas and data are right.",
+      "followups": [
+        "What controls would let the auditor rely on the spreadsheet?",
+        "How does the auditor test the completeness of exported data?",
+        "Are scripts and small databases treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01432.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the risks of end-user computing and the auditor's response when those risks are not controlled. The idea: spreadsheets often hold some of the most judgmental numbers in the financial statements, such as reserves, allocations, and fair values, yet they usually live outside the controls IT applies to its systems.\n\nThe rule: end-user computing means spreadsheets, small databases, scripts, and similar tools that business users build and maintain outside the formal IT environment. Their familiar risks are formulas changed without review, files anyone can edit, several versions in circulation, untested logic, and no record of who changed what. When an entity relies heavily on spreadsheets, the auditor evaluates controls over the key spreadsheets or reperforms the calculations.\n\nApplied to Polar: one accountant builds and maintains the obsolescence reserve spreadsheet, no one reviews the formulas, and the file is unprotected on a shared drive. The auditor has decided not to rely on any controls over it, so it reperforms: it tests that the data exported from the ERP is complete and accurate, then recalculates the reserve independently. The ERP's effective general IT controls support the data at its source, but they do not reach the spreadsheet's formulas.\n\nSee [Spreadsheets and Other End-User Computing](/aud/internal-control/information-technology-controls#spreadsheets-and-other-end-user-computing).",
+      "followups": [
+        "What would good controls over this spreadsheet look like?",
+        "Why is a self-review not an independent check?",
+        "How do spreadsheet risks affect the overall audit approach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01432.mcq-explain-choices": 1,
+    "MCQ-AUD-01432.mcq-concept": 1
+  }
+}

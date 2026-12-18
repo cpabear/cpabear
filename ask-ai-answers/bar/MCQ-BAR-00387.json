@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00387",
+  "hash": "04902e705287",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00387.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 11.22%: the net annual cost of factoring, $151,500, divided by the $1,350,000 the factor advances.\n\n**11.22%.** This is the answer. The fee is 2% × $12,000,000 = $240,000. The factor advances 90% of the $1,500,000 average balance, $1,350,000, and charges 9% on it: $121,500. Because the sale is without recourse, Polar closes its credit department ($90,000) and avoids its bad debts ($120,000), saving $210,000. Net cost: $240,000 + $121,500 - $210,000 = $151,500, and $151,500 ÷ $1,350,000 = 11.22%.\n\n**12.22%.** This charges interest on the full $1,500,000: 9% × $1,500,000 = $135,000, for a net cost of $165,000, and $165,000 ÷ $1,350,000 = 12.22%. The factor holds back a 10% reserve and charges interest only on the cash it advances.\n\n**20.11%.** This subtracts the credit department savings but not the bad debts: $240,000 + $121,500 - $90,000 = $271,500, and $271,500 ÷ $1,350,000 = 20.11%. Without recourse, the factor bears the credit losses, so Polar's $120,000 of bad debts goes away.\n\n**26.78%.** This leaves out both savings: $240,000 + $121,500 = $361,500, and $361,500 ÷ $1,350,000 = 26.78%. Without recourse, the factor takes over credit checking and bears the losses, so the $210,000 Polar no longer spends belongs in the net cost.\n\nThe reserve is not a cost: Polar receives it as customers pay.",
+      "followups": [
+        "Why isn't the 10% reserve counted as a cost?",
+        "What if Polar factored with recourse instead?",
+        "How does this compare with a bank line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00387.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the effective annual cost of factoring: what Polar pays for the money, net of what it saves, divided by the money it can actually use.\n\nFactoring sells receivables to a factor, which collects from the customers. Without recourse, the factor also bears the credit losses. So Polar pays a fee and interest, but it no longer needs a credit department and no longer suffers bad debts. The reserve the factor holds back is not a cost, because Polar gets it back as customers pay, but it does reduce the money Polar can use now.\n\n$$\\text{Effective annual cost} = \\frac{\\text{Fee} + \\text{Interest} - \\text{Savings}}{\\text{Amount advanced}}$$\n\n| Item | Annual amount |\n|---|---:|\n| Factoring fee (2% × $12,000,000 bought a year) | $240,000 |\n| Interest (9% × $1,350,000 advanced) | 121,500 |\n| Credit department costs saved | (90,000) |\n| Bad debts saved | (120,000) |\n| Net annual cost | $151,500 |\n\n$151,500 ÷ $1,350,000 = 11.22%. Note the two bases: the fee applies to all the receivables sold during the year, while the interest and the denominator use the cash advanced against the average balance. Leaving out the savings, a common error, would make factoring look far dearer than it is. Polar can then compare the 11.22% with the effective rate of a bank line. See [Financing with Receivables: Factoring Versus a Line of Credit](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#financing-with-receivables-factoring-versus-a-line-of-credit).",
+      "followups": [
+        "Why is the fee based on annual sales, not the balance?",
+        "How does pledging receivables differ from factoring?",
+        "When would factoring beat a cheaper bank line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00387.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fee.** 2% × $12,000,000 = $240,000.\n2. **Advance.** $1,500,000 × (1 - 10%) = $1,350,000.\n3. **Interest.** 9% × $1,350,000 = $121,500.\n4. **Savings.** Without recourse, Polar saves $90,000 + $120,000 = $210,000.\n5. **Net cost.** $240,000 + $121,500 - $210,000 = $151,500.\n6. **Rate.** $151,500 ÷ $1,350,000 = 11.22%.\n\nThe answer is 11.22%.\n\nOn the exam, check the recourse term before you subtract bad debts: without recourse they are a saving, and with recourse they stay with the seller.",
+      "followups": [
+        "What fee would bring the cost down to 9%?",
+        "Would a larger reserve raise the effective rate?",
+        "How do I handle a compensating balance on a line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00387.mcq-explain-choices": 1,
+    "MCQ-BAR-00387.mcq-concept": 1,
+    "MCQ-BAR-00387.mcq-steps": 1
+  }
+}

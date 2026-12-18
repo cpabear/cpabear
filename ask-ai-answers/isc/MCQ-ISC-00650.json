@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00650",
+  "hash": "63dc45afeb7f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00650.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is CC3.3, consideration of the potential for fraud. CC3.3 restates COSO's principle that the entity considers the potential for fraud in assessing risks to the achievement of its objectives, and that is the step Polar's risk assessment leaves out.\n\n**CC1.1, commitment to integrity and ethical values.** CC1.1 is part of the control environment. Fraud and ethics are related ideas, which is what makes this choice tempting, but a risk assessment that leaves out fraud falls under the risk assessment criteria, CC3, not the control environment.\n\n**CC3.2, identification and analysis of risk.** This is the closest wrong choice. Polar did identify and analyze risks: outside attackers, system failures, and vendor problems. Considering the potential for fraud is a separate criterion, so a risk assessment can cover CC3.2's ground and still miss CC3.3's.\n\n**CC3.3, consideration of the potential for fraud.** This is the answer. Polar's management did not consider employees altering customer data or managers overriding controls, the kinds of fraud CC3.3 asks the entity to weigh when it assesses risks.\n\n**CC4.1, ongoing and separate evaluations.** CC4.1 belongs to monitoring activities: evaluations of whether controls are present and functioning. The gap here is in the risk assessment itself, a step before any controls are monitored.\n\nIn a SOC 2® engagement, the service organization's risk assessment is itself evaluated under the common criteria, so the service auditor would go on to consider whether this gap means CC3.3 was not met.",
+      "followups": [
+        "What does CC3.4 on significant changes cover?",
+        "What fraud risks does the service auditor consider in planning?",
+        "How do CC1 through CC5 map to COSO's components?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00650.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a service organization's risk assessment is evaluated in a SOC 2® engagement.\n\nThe idea: management has to identify what could stop it from meeting its commitments and requirements before it can design controls against those threats. Fraud is an easy risk to overlook because it comes from inside: people who already have access, or managers who can override controls.\n\nThe rule: in SOC 2®, the risk assessment is itself evaluated under the common criteria on risk assessment, CC3, which restate COSO's risk assessment principles:\n\n| Criterion | Topic |\n|---|---|\n| CC3.1 | Specifying objectives |\n| CC3.2 | Identifying and analyzing risks |\n| CC3.3 | Considering the potential for fraud |\n| CC3.4 | Identifying and assessing significant changes |\n\nKeep this separate from the service auditor's own risk assessment, which also considers fraud risk, such as management misstating the description or personnel overriding controls. That is the auditor's planning; CC3.3 is a criterion the service organization is measured against.\n\nApplied to Polar: the risk assessment identifies outside attackers, system failures, and vendor problems, which is the ground CC3.2 covers. It never considers employees altering customer data or managers overriding controls. That missing step is the subject of CC3.3, so CC3.3 is the criterion most directly affected. See [Risk Assessment](/isc/soc-engagements/planning-and-performing-soc-engagements#risk-assessment).",
+      "followups": [
+        "How many of COSO's principles appear in the common criteria?",
+        "Which criterion would a missed platform move affect?",
+        "What does the control environment component cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00650.mcq-explain-choices": 1,
+    "MCQ-ISC-00650.mcq-concept": 1,
+    "MCQ-ISC-00650.mcq-remember": 1
+  }
+}

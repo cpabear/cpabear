@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00258",
+  "hash": "d0efc5161ee2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00258.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. In a liquidation, Sloth Security recognizes gain as if it sold each asset at FMV (§336): a $100,000 capital gain on the securities and $30,000 of ordinary income on the inventory. The $120,000 capital loss carryforward from 2023 is still within its 5-year carryforward period, so it offsets the $100,000 capital gain, but it cannot touch the ordinary income. Taxable income is $30,000.\n\n**$0.** This treats the liquidation as tax-free to the corporation. Nonrecognition applies only when a subsidiary liquidates into a corporate parent that owns at least 80% (§332 and §337). Alex is an individual, so Sloth Security recognizes its gains.\n\n**$10,000.** This lets the $20,000 of carryforward left after the securities gain offset part of the $30,000 of inventory income. A corporation's capital losses offset only capital gains, even in its final year, so that $20,000 has nothing to absorb.\n\n**$30,000.** This is the answer: $100,000 gain on the securities less $100,000 of the carryforward, plus $30,000 of ordinary income on the inventory ($80,000 - $50,000).\n\n**$130,000.** This ignores the capital loss carryforward. A 2023 loss can be carried forward 5 years, through 2028, so it is still available in 2026 against the securities gain.\n\nThe $20,000 of carryforward that remains unused is lost when Sloth Security goes out of existence. Alex separately recognizes a capital gain on his stock under §331, measured by the FMV of what he receives less his $100,000 basis.",
+      "followups": [
+        "What if Sloth Security's parent corporation owned all its stock?",
+        "What is Alex's basis in the securities he receives?",
+        "What if Alex's stock basis were $400,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00258.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the liquidation rules with the corporate capital loss rules.\n\nIn a complete liquidation to individual shareholders, the corporation is treated as if it sold each asset at FMV (§336) and recognizes gain and loss on each. The character of each gain follows the asset: investment securities produce capital gain, and inventory produces ordinary income. The shareholder separately treats what it receives as payment for its stock (§331).\n\nThe corporation's own tax attributes still apply in its final year, under their normal rules. A capital loss carryforward offsets only capital gains, and it can be used for 5 years after the loss year. A 2023 loss is usable through 2028, so it is available here.\n\n| Item | Character | Amount | Offset by carryforward | Taxable |\n|---|---|---:|---:|---:|\n| Securities ($250,000 - $150,000) | Capital gain | $100,000 | $100,000 | $0 |\n| Inventory ($80,000 - $50,000) | Ordinary income | 30,000 | 0 | 30,000 |\n| Total | | | | $30,000 |\n\nThe remaining $20,000 of carryforward has nowhere to go and expires with the corporation. A liquidation is often the last chance to use a capital loss, but only against capital gains. See [Liquidating Distributions](/tcp/entity-tax-compliance/c-corporations#liquidating-distributions).",
+      "followups": [
+        "How is Alex's gain on the stock computed?",
+        "When can a liquidating corporation recognize a loss?",
+        "Does an 80% parent pay tax on a subsidiary's liquidation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00258.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Is the liquidation taxable to the corporation?** The shareholder is an individual, so §332 and §337 do not apply. Sloth Security recognizes gain under §336.\n2. **Gain on the securities.** $250,000 - $150,000 = $100,000, capital gain.\n3. **Income on the inventory.** $80,000 - $50,000 = $30,000, ordinary income.\n4. **Is the carryforward still alive?** A 2023 capital loss carries forward 5 years, through 2028: yes.\n5. **Apply the carryforward.** It offsets capital gains only: $100,000 of the $120,000 is used against the securities gain.\n6. **Taxable income.** $100,000 - $100,000 + $30,000 = $30,000.\n\nAnswer: $30,000.\n\nIn a liquidation question, sort each asset's gain into capital or ordinary before applying any capital loss. The unused $20,000 is lost because the corporation goes out of existence.",
+      "followups": [
+        "What if the capital loss carryforward were from 2020?",
+        "What is Sloth Security's tax on the $30,000?",
+        "Is any of Alex's distribution a dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00258.mcq-explain-choices": 1,
+    "MCQ-TCP-00258.mcq-concept": 1,
+    "MCQ-TCP-00258.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00569",
+  "hash": "366c5e6b626d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00569.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000; $150,000. Kodiak recognizes gain on the land as if it sold it: $240,000 - $100,000 = $140,000. Riley owned 120 of 200 shares (60%) before and 60 of 140 (42.9%) after, less than 50% and less than 80% × 60% = 48%, so her redemption is substantially disproportionate and an exchange. Her basis in the 60 shares redeemed is $180,000 × 60/120 = $90,000, so her gain is $240,000 - $90,000 = $150,000.\n\n**$0; $150,000.** This treats the redemption as tax-free to Kodiak. A corporation that distributes appreciated property, in a redemption or otherwise, recognizes gain as if it had sold the property.\n\n**$140,000; $60,000.** This subtracts the $180,000 basis of all of Riley's shares: $240,000 - $180,000. Only the $90,000 basis of the 60 shares redeemed is recovered; the rest stays with the 60 shares she keeps.\n\n**$140,000; $150,000.** This is the answer. Riley takes the land at its $240,000 FMV.\n\n**$140,000; $240,000.** This treats Riley's whole $240,000 as gain. In an exchange, she recovers the basis of the shares redeemed before she has any gain.\n\nKodiak's ample E&P does not affect Riley once her redemption passes a §302(b) test.",
+      "followups": [
+        "What if the unrelated investor were Riley's mother?",
+        "How would Riley be taxed if the test failed?",
+        "Is Riley's gain capital or ordinary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00569.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: the corporation's gain on distributing appreciated property and the shareholder's exchange treatment in a substantially disproportionate redemption.\n\nIn plain English, a redemption paid in property has two taxpayers. The corporation is treated as selling the property, so it pays tax on any appreciation, whether the distribution is a dividend or a redemption. The shareholder is treated as selling stock if the redemption really shrinks her stake, and then she recovers the basis of the shares she gives up.\n\nThe rules:\n\n- A corporation that distributes appreciated property recognizes gain as if it sold it at FMV.\n- A redemption is an exchange if it is substantially disproportionate: afterward, the shareholder owns less than 50% of the vote and less than 80% of her former percentage.\n- In an exchange, the shareholder's gain is the amount received minus the basis of the shares redeemed.\n\n| Taxpayer | Amount realized | Basis | Gain |\n|---|---:|---:|---:|\n| Kodiak (the land) | $240,000 | $100,000 | $140,000 |\n| Riley (60 shares redeemed) | 240,000 | 90,000 | 150,000 |\n\nRiley goes from 60% to 42.9%, under both 50% and 48%, so her redemption qualifies. See [Stock Redemptions](/tcp/entity-tax-planning/tax-planning-for-c-corporations#stock-redemptions).",
+      "followups": [
+        "How is Riley's basis in the redeemed shares computed?",
+        "What if Kodiak paid cash instead of land?",
+        "What if the land were worth less than its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00569.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Kodiak's gain.** As if it sold the land: $240,000 - $100,000 = $140,000.\n2. **Riley's ownership before.** 120 of 200 = 60%.\n3. **Riley's ownership after.** 120 - 60 = 60 shares of 200 - 60 = 140 outstanding = 42.9%.\n4. **Test substantially disproportionate.** Below 50%: yes. Below 80% × 60% = 48%: yes. The redemption is an exchange.\n5. **Basis of the shares redeemed.** $180,000 × 60/120 = $90,000.\n6. **Riley's gain.** $240,000 - $90,000 = $150,000.\n7. **Answer in the order asked.** Kodiak first, then Riley: $140,000; $150,000.\n\nA redemption paid in property needs two separate computations. Kodiak's gain uses the land's basis; Riley's uses her stock basis.",
+      "followups": [
+        "What is Riley's basis in her remaining 60 shares?",
+        "What if Kodiak redeemed only 30 of Riley's shares?",
+        "What tax does Kodiak owe on its $140,000 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00569.mcq-explain-choices": 1,
+    "MCQ-TCP-00569.mcq-concept": 1,
+    "MCQ-TCP-00569.mcq-steps": 1
+  }
+}

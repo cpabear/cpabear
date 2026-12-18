@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01861",
+  "hash": "ba8d62d86a57",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01861.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate the significance of the threat. The GAGAS independence framework runs in a fixed order: identify threats, evaluate their significance, then apply safeguards as needed, and decline or withdraw only if safeguards cannot reduce a threat to an acceptable level.\n\n**Remove the senior from the engagement team.** Reassigning the senior is a safeguard, and safeguards are the third step. The mistake is jumping straight from identifying a threat to fixing it. A threat that the partner judges to be at an acceptable level needs no safeguard at all.\n\n**Evaluate the significance of the threat.** This is the answer. The partner has finished the first step by identifying the threat. The next step is to judge how significant it is, which decides whether any safeguard is needed.\n\n**Withdraw from the Grizzly County engagement.** Declining or withdrawing is the last resort, used only when safeguards cannot eliminate a threat or reduce it to an acceptable level. The mistake is treating every threat as fatal to independence. Nothing has been evaluated yet, and no safeguard has been tried.\n\n**Document the threat and proceed with no other step.** This treats identification as the whole framework. Recording a threat does not resolve it: the partner must still evaluate it and, if it is not at an acceptable level, apply safeguards.\n\nThe facts in the question, such as the spouse's clerical role, the road department's 8% share of expenditures, and the senior's three years on the engagement, are what the partner weighs in that evaluation.",
+      "followups": [
+        "What if safeguards cannot reduce the threat enough?",
+        "Can safeguards ever cure a management responsibility?",
+        "What are the five GAGAS ethical principles?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01861.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the GAGAS independence conceptual framework. In plain English: rather than relying only on a list of forbidden relationships, GAGAS has the auditor think through each situation in a set order, so that a real problem gets fixed and a minor one is not overtreated.\n\nThe rule has three steps, with a fallback:\n\n1. **Identify** threats to independence.\n2. **Evaluate** the significance of each threat.\n3. **Apply safeguards** to eliminate the threat or reduce it to an acceptable level.\n\nIf no safeguard can do that, the auditor declines the engagement or withdraws from it.\n\nApplied here: the partner has learned that a senior's spouse now works as an accounts payable clerk for Grizzly County and has identified that as a threat. That completes the first step. The second comes next: the partner weighs facts such as the spouse's clerical role, the size of the road department, and the senior's years on the audit to judge how significant the threat is. Only if the threat is not at an acceptable level does the partner move to safeguards, such as reassigning the senior, and only if safeguards cannot work does the firm withdraw.\n\nGAGAS is also stricter than the AICPA Code in places, especially for nonaudit services, where the auditor may never assume management responsibilities. The chapter covers both points in [Ethics and Independence](/aud/attestation-and-review-engagements/governmental-auditing#ethics-and-independence).",
+      "followups": [
+        "What must management do before the auditor provides a nonaudit service?",
+        "Is holding a client's assets a management responsibility?",
+        "How does GAGAS treat nonaudit services differently from the AICPA Code?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01861.mcq-explain-choices": 1,
+    "MCQ-AUD-01861.mcq-concept": 1
+  }
+}

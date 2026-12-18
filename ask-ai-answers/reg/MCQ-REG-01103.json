@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01103",
+  "hash": "0a6f35dab275",
+  "answers": [
+    {
+      "id": "MCQ-REG-01103.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,400. Income in respect of a decedent is income the decedent earned but had not received at death; it is taxed to whoever receives it and gets no step-up in basis.\n\n**$7,000.** This counts the final paycheck but leaves out the $400 of interest that accrued before Gus died. That interest was earned by Gus, even though the bank credited it in December, so it is income in respect of a decedent too.\n\n**$7,400.** This is the answer: the $7,000 final paycheck for work Gus did in April plus the $400 of interest that accrued before his death.\n\n**$8,200.** This counts all $1,200 of interest. The $800 that accrued after April 30 was earned by the estate on its own asset, so it is the estate's ordinary income, not income in respect of a decedent.\n\n**$37,400.** This adds the $30,000 by which the stock rose in value during Gus's life, as if it were income he had earned but not received. Inherited property takes a basis equal to its fair market value at death, $50,000, so that appreciation is never taxed. The estate's $52,000 - $50,000 = $2,000 gain on the July sale is its own capital gain, not income in respect of a decedent.\n\nThe June dividends are the estate's own income too: they were declared after Gus died.",
+      "followups": [
+        "What goes on Gus's final Form 1040?",
+        "Is the estate's stock gain long-term?",
+        "Can a surviving spouse file a joint return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01103.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests income in respect of a decedent (IRD). The idea is that a cash-method taxpayer's final return picks up only what was received before death, so the income he had earned but not yet collected needs a home: it is taxed to whoever receives it.\n\nThe rules:\n\n- The final Form 1040 covers January 1 through the date of death and includes only income actually or constructively received in that period.\n- Income the decedent had earned but not received, such as a final paycheck, interest accrued before death, or an IRA balance, is IRD. It is taxed to the estate or heir that receives it, keeps the character it would have had to the decedent, and gets no step-up in basis.\n- Property the decedent owned, by contrast, takes a basis equal to its fair market value at death.\n\nGus's estate receives two items he earned: the $7,000 April paycheck and the $400 of interest that accrued through April 30. Together they are $7,400 of IRD. The $800 of interest after his death and the June dividends are income the estate earned itself. The stock's $30,000 of appreciation during Gus's life disappears with the step-up to $50,000.\n\nSee [Income in the Year of Death](/reg/taxation-of-individuals/gross-income#income-in-the-year-of-death).",
+      "followups": [
+        "Who reports IRD if an heir receives it?",
+        "Are life insurance proceeds income in respect of a decedent?",
+        "Why does IRD get no step-up in basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01103.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Final paycheck.** Earned in April, received after death: IRD, $7,000.\n2. **Split the interest.** The $400 that accrued before death is IRD; the other $1,200 - $400 = $800 is the estate's own income.\n3. **Dividends.** Declared and paid in June, after death: estate income, not IRD.\n4. **Stock.** Basis steps up to $50,000; the $2,000 gain on the sale is the estate's capital gain, not IRD.\n5. **Add the IRD.** $7,000 + $400 = $7,400.\n\nThe answer is $7,400. On the exam, ask of each item whether Gus had earned it by the date of death but not yet received it.",
+      "followups": [
+        "What is the estate's total gross income?",
+        "What if Gus had used the accrual method?",
+        "How is an inherited IRA withdrawal taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01103.mcq-explain-choices": 1,
+    "MCQ-REG-01103.mcq-concept": 1,
+    "MCQ-REG-01103.mcq-steps": 1
+  }
+}

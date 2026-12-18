@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00706",
+  "hash": "646422d595d0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00706.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $152,000. With no principal market, Grizzly uses the most advantageous market, chosen after both transaction and transport costs. East leaves $75 a unit and West $74, so East is the most advantageous market, and fair value is East's price less transport costs only: ($80 - $4) × 2,000 = $152,000.\n\n**$150,000.** This deducts transaction costs as well as transport costs: ($80 - $1 - $4) × 2,000 = $150,000. Transaction costs help choose the market, but they are not deducted in measuring fair value, because they belong to the sale, not to the commodity.\n\n**$152,000.** This is the answer. East's net proceeds, $80 - $1 - $4 = $75, beat West's, $84 - $7 - $3 = $74, and fair value is East's $80 less the $4 transport cost, times 2,000 units.\n\n**$160,000.** This uses East's quoted price without deducting transport: $80 × 2,000 = $160,000. Location is a characteristic of the asset, so the cost to get the commodity to market comes out.\n\n**$162,000.** This picks West because its price less transport, $84 - $3 = $81, beats East's $80 - $4 = $76: $81 × 2,000 = $162,000. The most advantageous market is chosen after both kinds of costs, and West's $7 transaction cost makes it the worse market.\n\nThe $70 Grizzly paid for each unit is there to distract. It is a past entry price and plays no part in an exit-price measurement.",
+      "followups": [
+        "What if West's transaction cost were only $4?",
+        "Why is the $70 purchase price irrelevant here?",
+        "Does the most advantageous market apply to liabilities too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00706.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how to choose the market when there is no principal market, and which costs come out of that market's price.\n\n**Choosing the market.** If a principal market exists (the one with the greatest volume and level of activity), its price is used. Without one, fair value is measured in the **most advantageous market**, the one that maximizes the amount received for the asset after transaction costs and transport costs.\n\n**Measuring fair value in it.** The two costs then part ways:\n\n- **Transaction costs**, such as commissions, belong to the sale, not to the asset. They are used to choose the market but are not deducted from fair value.\n- **Transport costs** are deducted, because location is a characteristic of the asset.\n\nFor Grizzly:\n\n| Market | Price | Transaction costs | Transport costs | Net proceeds | Price less transport |\n|---|---:|---:|---:|---:|---:|\n| East | $80 | $1 | $4 | $75 | $76 |\n| West | $84 | $7 | $3 | $74 | $81 |\n\nEast has the higher net proceeds, so it is the most advantageous market, even though West's price less transport is higher. Fair value is East's $76 a unit × 2,000 = $152,000. See [Principal Market vs. Most Advantageous Market](/far/special-topics-and-transactions/fair-value-measurement#principal-market-vs-most-advantageous-market).",
+      "followups": [
+        "Why are transaction costs used to choose but not measure?",
+        "What makes a market the principal market?",
+        "Are transport costs deducted in a principal market too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00706.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for a principal market.** The stem says neither market is Grizzly's principal market, so find the most advantageous market.\n2. **Compute net proceeds in each market, after both costs.**\n   - East: $80 - $1 - $4 = $75\n   - West: $84 - $7 - $3 = $74\n3. **Pick the market.** East leaves more, $75 against $74, so it is the most advantageous market.\n4. **Measure fair value in East, deducting transport only.** $80 - $4 = $76 a unit. The $1 transaction cost is not deducted.\n5. **Multiply by the units.** $76 × 2,000 = $152,000.\n\nThe answer is $152,000. The $70 purchase price does not enter.\n\nOn the exam, do two different calculations: all costs to choose the market, transport costs only to measure fair value. Mixing them up is the usual mistake.",
+      "followups": [
+        "What would fair value be if West were principal?",
+        "Is the $1 transaction cost ever deducted?",
+        "Why does East win despite West's higher price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00706.mcq-explain-choices": 1,
+    "MCQ-FAR-00706.mcq-concept": 1,
+    "MCQ-FAR-00706.mcq-steps": 1
+  }
+}

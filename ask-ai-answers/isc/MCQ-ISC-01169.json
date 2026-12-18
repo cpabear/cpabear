@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01169",
+  "hash": "9854037e82ef",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01169.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the omission is likely material, given the breach's nature and the law involved. Materiality for a description is mostly qualitative: would the omission, alone or with others, influence the judgments of the report's users?\n\n**Immaterial, since only 5% of customers were affected.** This treats materiality as a percentage test. A description is mostly narrative, so no share of customers settles the question. A breach that exposed customer records is information users of a security report weigh heavily, whether it reached 150 customers or 1,500.\n\n**Immaterial, since Kodiak notified customers as the law required.** Notification is how the incident was handled, its disposition, which is one of the things DC4 asks the description to disclose. It is not a reason to leave the incident out. The other 2,850 customers and their auditors read the report, not the notices.\n\n**Not a misstatement, since the tests of controls will show it.** The results of tests report deviations in the controls the service auditor tested. They do not stand in for the description. DC4 requires the description itself to disclose the incident, with its nature, timing, extent, and disposition.\n\n**Likely material, given its nature and the law involved.** This is the answer. The breach came from a control failure (an unpatched server), exposed customer records, and triggered a legal duty to notify. Whether laws are involved is one of the qualitative factors in judging materiality, and the importance of the disclosure is another. Both point toward material.\n\nIf management refuses to add the incident, the service auditor modifies the opinion on the description: qualified if the effect is confined to the incident disclosures, adverse if it is pervasive.",
+      "followups": [
+        "What details should Kodiak's incident disclosure include?",
+        "Why is omitting encrypted backup site controls immaterial?",
+        "What if management deliberately removed the incident?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01169.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests materiality for a system description. Because the description is mostly narrative, materiality is mostly qualitative, not a numerical threshold.\n\nThe rule: a description misstatement is material if there is a substantial likelihood that it, alone or with others, would influence the judgments of the report's specified parties. Factors include the importance of the disclosure, whether the wording omits or distorts, whether deficiencies found in the controls contradict the description, whether laws are involved, and whether the misstatement was intentional. The SOC 2® guide's examples show the range: omitting the CSOCs for a carved-out vendor that runs the back office is material, while omitting physical controls over a site that stores encrypted backup tapes is not, because the encryption protects the data.\n\nApplied here: Kodiak's breach resulted from a control failure, an unpatched web server, so DC4 requires the description to disclose it. It exposed customer records, which goes to the heart of a security report, and state law required Kodiak to notify the customers affected. Two qualitative factors, the importance of the information and the involvement of law, point the same way, and the 5% figure does not override them. The omission is likely material. If management will not add it, the opinion on the description is modified: qualified if the effect is confined to the incident disclosures, adverse if it is pervasive.\n\nSee [Materiality and the Effect on the Report](/isc/soc-engagements/evaluating-the-system-description#materiality-and-the-effect-on-the-report).",
+      "followups": [
+        "When is a description misstatement pervasive?",
+        "Does intent make an omission more likely to be material?",
+        "Can several immaterial misstatements together be material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01169.mcq-explain-choices": 1,
+    "MCQ-ISC-01169.mcq-concept": 1
+  }
+}

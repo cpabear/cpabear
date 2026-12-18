@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01257",
+  "hash": "a5231c3b9fa0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01257.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Her independence in appearance.\" Independence has two sides: independence of mind, the auditor's actual objectivity, and independence in appearance, how the situation looks to a reasonable, informed third party. The facts say the first is intact and the second is in doubt.\n\n**Her independence of mind.** Independence of mind, sometimes called independence in fact, is the auditor's actual state of mind, free of influences that would compromise judgment. The partner is certain her judgment is unaffected, and the quality reviewer found her work objective, so nothing suggests she lacks it.\n\n**Her exercise of due care.** Due Care is the principle of following technical and ethical standards and keeping one's competence up to date. The question raises no doubt about the quality of her work.\n\n**The scope of services the firm offers Panda.** The Scope and Nature of Services principle asks members in public practice to consider all the principles when deciding which services to offer a client. No new service is being considered.\n\n**Her independence in appearance.** This is the answer. Independence in appearance means avoiding circumstances that would lead a reasonable, informed third party to conclude that the auditor's objectivity has been compromised. A long, close friendship with the client's CEO is such a circumstance, whatever the partner's actual state of mind.\n\nA practical note: because no specific rule addresses friendships, the firm would treat this one as a familiarity threat under the conceptual framework, judge its significance from the reasonable third party's point of view, and apply safeguards, such as moving the partner off the engagement, if they are needed.",
+      "followups": [
+        "Can an auditor be independent in fact but not appearance?",
+        "What safeguards could address this familiarity threat?",
+        "Which principle covers honesty and candor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01257.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two sides of independence that come with the Objectivity and Independence principle.\n\nThe idea: an audit opinion is useful only if users trust it. That trust needs two things. The auditor must actually be objective, and the circumstances must not make outsiders doubt it. An auditor who is honest in fact but whose situation looks compromised still weakens the trust the opinion relies on.\n\nThe rule: the Objectivity and Independence principle calls for members to be objective and free of conflicts of interest and, in public practice, independent when providing attest services. Independence has two parts:\n\n- **Independence of mind** (independence in fact): the auditor's actual state of mind, free of influences that would compromise judgment.\n- **Independence in appearance:** avoiding circumstances that would lead a reasonable, informed third party to conclude that objectivity has been compromised.\n\nApplied here: the partner's judgment is unaffected and her work was found objective, so her independence of mind is intact. But a reasonable, informed third party who knew of her long, close friendship with Panda's CEO might doubt her objectivity, so her independence in appearance is in question. The chapter makes the same point with stock: an auditor who is perfectly objective but owns shares in the client still lacks independence in appearance.\n\nThe six principles and the two sides of independence are in [The Six Principles](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#the-six-principles).",
+      "followups": [
+        "Are the six principles enforceable on their own?",
+        "Why does appearance matter if the auditor is objective?",
+        "How would the conceptual framework treat this friendship?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01257.mcq-explain-choices": 1,
+    "MCQ-AUD-01257.mcq-concept": 1
+  }
+}

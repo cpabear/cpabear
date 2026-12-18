@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00364",
+  "hash": "ef77e6103710",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00364.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Disclose the matter and the range of loss, but accrue no loss.\" Claims are probable of being asserted, so the matter is judged like any other loss contingency, and the loss is only reasonably possible.\n\n**Accrue $40,000 and disclose a possible additional loss of $80,000.** This is the treatment for a probable loss with no best estimate: accrue the $40,000 minimum and disclose up to $120,000 - $40,000 = $80,000 more. But the word probable in the question attaches to the assertion of claims, not to the outcome. Counsel calls the loss only reasonably possible, and a reasonably possible loss is disclosed, not accrued.\n\n**Disclose the matter and the range of loss, but accrue no loss.** This is the answer. Because assertion is probable, Polar applies the usual likelihood test to the outcome. A reasonably possible loss calls for disclosure of the nature of the matter and the $40,000 to $120,000 range, with no entry.\n\n**Disclose the matter, but omit the range so as not to invite claims.** The note must give an estimate of the possible loss or range, or say that no estimate can be made. Keeping unasserted claims out of view is a concern of the lawyer's letter to the auditor, not of the financial statements.\n\n**Neither accrue nor disclose the matter, because no claim has been made.** An unasserted claim is left out only when assertion is not probable. Counsel expects claims here, so the lack of a claim so far does not matter.",
+      "followups": [
+        "What if counsel thought claims were unlikely to be asserted?",
+        "What if the loss were probable once claims came?",
+        "How does the lawyer's letter handle unasserted claims?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00364.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "An **unasserted claim** is one no one has made yet, although the event behind it has already happened: a defect the company has found but customers have not, or an injury not yet reported. Because no one has complained, there is an extra question to ask first.\n\nThe test runs in two steps:\n\n1. **Is it probable that a claim will be asserted?** If not, the matter is neither accrued nor disclosed, even if a claim would probably succeed.\n2. **If assertion is probable, how likely is a loss?** Apply the usual test: accrue a probable, estimable loss; disclose a reasonably possible one, with an estimate or range.\n\n| Assertion probable? | Outcome | Treatment |\n|---|---|---|\n| No | Any | Neither accrue nor disclose |\n| Yes | Probable and estimable | Accrue |\n| Yes | Reasonably possible | Disclose |\n\nPolar's kettles pass the first step: counsel says claims are probable of being asserted. At the second step, an unfavorable outcome is only reasonably possible, with losses of $40,000 to $120,000. That puts Polar in the last row. It discloses the nature of the matter and the range and records no entry, which is the answer. See [Unasserted Claims](/far/liabilities/contingencies-and-commitments#unasserted-claims).",
+      "followups": [
+        "Why does assertion have to be probable first?",
+        "What would Polar accrue if the loss were probable?",
+        "Does disclosing the defect risk inviting lawsuits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00364.mcq-explain-choices": 1,
+    "MCQ-FAR-00364.mcq-concept": 1,
+    "MCQ-FAR-00364.mcq-remember": 1
+  }
+}

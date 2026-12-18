@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01264",
+  "hash": "fb842a75ebee",
+  "answers": [
+    {
+      "id": "MCQ-REG-01264.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $295,000. Taxable income before special deductions is gross income, including all dividends and interest received, less cost of goods sold and the ordinary deductions. The dividends-received deduction and the NOL deduction come after it.\n\n**$235,000.** This leaves the $60,000 of dividends received out of gross income. A corporation includes dividends in gross income in full. The relief for dividends from other corporations comes later, as the dividends-received deduction, a special deduction.\n\n**$245,000.** This deducts the $50,000 of dividends Panda paid to its own shareholders. Dividends paid are distributions of profits, not expenses, and a corporation never deducts them. That is the source of the second layer of tax on corporate profits.\n\n**$265,000.** This subtracts the dividends-received deduction, 50% × $60,000 = $30,000, because Panda owns less than 20% of the payer. The DRD is real, but it is a special deduction, so it comes after the line the question asks for.\n\n**$295,000.** This is the answer:\n\n| Step | Amount |\n|---|---:|\n| Sales | $1,200,000 |\n| Cost of goods sold | (700,000) |\n| Gross profit | 500,000 |\n| Dividends received | 60,000 |\n| Interest income | 15,000 |\n| Operating expenses | (280,000) |\n| Taxable income before special deductions | $295,000 |\n\nThe $40,000 NOL carryforward is also a special deduction, so it does not affect this subtotal either. Both special deductions reduce taxable income further, but the question stops before them.",
+      "followups": [
+        "What is Panda's final 2026 taxable income?",
+        "Why does a corporation include dividends in gross income at all?",
+        "How much of the $40,000 NOL can Panda deduct?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01264.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the structure of a C corporation's taxable income computation and where each item belongs in it.\n\nThe idea: a corporation starts like any business, with gross income less the costs of earning it, and then takes two special deductions that exist because it is a corporation. Keeping the layers straight is what lets you answer a question that stops partway down.\n\nThe chapter's formula runs:\n\n1. Gross income: sales, services, dividends, interest, rents, royalties, and gains\n2. Less cost of goods sold, giving gross profit\n3. Less ordinary deductions, such as compensation, rent, depreciation, bad debts, interest, taxes, and charitable contributions\n4. The result is **taxable income before special deductions**\n5. Less the special deductions: the dividends-received deduction and the NOL deduction\n6. The result is taxable income, taxed at 21%\n\nApplied to Panda: gross profit is $1,200,000 - $700,000 = $500,000. The $60,000 of dividends and the $15,000 of interest are gross income, and the $280,000 of operating expenses are ordinary deductions, so taxable income before special deductions is $500,000 + $60,000 + $15,000 - $280,000 = $295,000. The DRD on the dividends and the $40,000 NOL carryforward come only after that line. The $50,000 of dividends Panda paid never appears in the computation, because distributions to shareholders are not deductible.\n\nSee [The basic formula](/reg/taxation-of-entities/c-corporation#the-basic-formula) for the full layout.",
+      "followups": [
+        "Where do charitable contributions fit in the formula?",
+        "What DRD percentage applies to Panda's dividends?",
+        "Must Panda use the accrual method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01264.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find gross profit.** $1,200,000 of sales - $700,000 of cost of goods sold = $500,000.\n2. **Add the other gross income.** Dividends received and interest are included in full: $500,000 + $60,000 + $15,000 = $575,000.\n3. **Subtract the ordinary deductions.** $575,000 - $280,000 of operating expenses = $295,000.\n4. **Leave out what does not belong at this line.** The DRD (50% × $60,000 = $30,000) and the $40,000 NOL carryforward are special deductions, taken after this subtotal. The $50,000 of dividends paid is never deductible.\n\nTaxable income before special deductions is $295,000. On the exam, check where the question stops in the formula before you subtract anything.",
+      "followups": [
+        "Does the DRD limit apply to Panda's dividends?",
+        "How is the $40,000 NOL limited in 2026?",
+        "What tax would Panda pay on its final taxable income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01264.mcq-explain-choices": 1,
+    "MCQ-REG-01264.mcq-concept": 1,
+    "MCQ-REG-01264.mcq-steps": 1
+  }
+}

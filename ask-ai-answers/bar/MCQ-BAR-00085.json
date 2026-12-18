@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00085",
+  "hash": "dc2de2cba721",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00085.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,650. Under departmental rates, each department charges the job its own rate times the base the job used in that department.\n\n**$690.** This applies Cutting's $30 rate to the job's 8 labor hours in Cutting: 8 × $30 = $240, plus Finishing's $450. Cutting's rate is per machine hour, so it applies to the job's 40 machine hours there.\n\n**$1,216.** This uses a plantwide rate: $960,000 ÷ 30,000 total direct labor hours (6,000 in Cutting and 24,000 in Finishing) = $32, times all 38 of the job's labor hours. Panda applies overhead with departmental rates, and Job 88's heavy use of machines makes a plantwide labor hour rate undercharge it.\n\n**$1,650.** This is the answer. Cutting's rate is $600,000 ÷ 20,000 = $30 per machine hour, and Finishing's is $360,000 ÷ 24,000 = $15 per direct labor hour. Job 88 is charged (40 × $30) + (30 × $15) = $1,200 + $450 = $1,650.\n\n**$1,770.** This charges Finishing's $15 rate on the 8 labor hours in Cutting as well: $1,200 + (38 × $15) = $1,770. Each department's rate applies only to the base the job used in that department, and Cutting's overhead reaches the job through machine hours alone.\n\nThe $2,500 of direct materials is there to distract. It is traced to the job separately and plays no part in applying overhead.",
+      "followups": [
+        "When do departmental rates give better job costs?",
+        "Why does the plantwide rate undercharge Job 88?",
+        "How would service department costs change these rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00085.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests departmental overhead rates, and why a plant whose departments run on different drivers uses them.\n\nA plantwide rate spreads all overhead over one base, such as total direct labor hours. That works when overhead throughout the plant follows the same driver. Panda's departments do not: Cutting's overhead (equipment, power, maintenance) follows machine hours, while Finishing's follows labor hours. So Panda computes a rate for each production department, from that department's own estimated overhead and base, and charges each job at each department's rate for the base the job used there.\n\n| Department | Rate | Job 88 used | Overhead |\n|---|---|---:|---:|\n| Cutting | $600,000 ÷ 20,000 = $30 per machine hour | 40 machine hours | $1,200 |\n| Finishing | $360,000 ÷ 24,000 = $15 per labor hour | 30 labor hours | 450 |\n| **Total** | | | **$1,650** |\n\nThe 8 labor hours in Cutting carry no overhead of their own, because Cutting's rate is per machine hour.\n\nA plantwide rate of $960,000 ÷ 30,000 = $32 per labor hour would charge Job 88 only 38 × $32 = $1,216. The job uses much more machine time for its labor hours than Panda's average job, and only the departmental rates catch that. If every job used the departments in about the same proportions, the two approaches would give about the same cost. See [Plantwide and Departmental Rates](/bar/business-analysis-historical/costing-methods#plantwide-and-departmental-rates).",
+      "followups": [
+        "Would a job done mostly in Finishing be overcharged plantwide?",
+        "How does activity-based costing extend this idea?",
+        "When would a plantwide rate be good enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00085.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Cutting's rate on its base.** $600,000 ÷ 20,000 machine hours = $30 per machine hour.\n2. **Compute Finishing's rate on its base.** $360,000 ÷ 24,000 direct labor hours = $15 per direct labor hour.\n3. **Apply Cutting's rate to the job's machine hours in Cutting.** 40 × $30 = $1,200. The job's 8 labor hours in Cutting are not Cutting's base, so they carry no overhead.\n4. **Apply Finishing's rate to the job's labor hours in Finishing.** 30 × $15 = $450.\n5. **Add the departments.** $1,200 + $450 = $1,650.\n\nThe answer is $1,650.\n\nOn the exam, set up a small grid with the departments down the side and the job's hours across the top, then multiply only the cell that matches each department's base. Cutting's 6,000 expected labor hours and the job's $2,500 of materials are there for the wrong choices.",
+      "followups": [
+        "How would a plantwide rate be computed here?",
+        "What if Job 88 spent 60 labor hours in Finishing?",
+        "Why ignore the job's labor hours in Cutting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00085.mcq-explain-choices": 1,
+    "MCQ-BAR-00085.mcq-concept": 1,
+    "MCQ-BAR-00085.mcq-steps": 1
+  }
+}

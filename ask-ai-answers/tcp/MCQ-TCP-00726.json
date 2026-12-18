@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00726",
+  "hash": "77d09a545966",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00726.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000; $62,000. Since 2018, trading in a van is a sale of the old van for the trade-in allowance, followed by a purchase of the new van at its full price.\n\n**$0; $47,000.** This is the draft's treatment, a like-kind exchange that defers the gain and carries the old basis into the new van. Since 2018, §1031 covers only real property, so trading in a van is a taxable sale.\n\n**$15,000; $47,000.** This recognizes the gain but keeps the draft's carryover basis: $6,000 of old basis plus $41,000 of cash. Once the trade-in is a sale, the new van is a purchase, and its basis is its full $62,000 cost.\n\n**$15,000; $62,000.** This is the answer. The old van's adjusted basis is $50,000 - $44,000 = $6,000, and Bear sells it to the dealer for the $21,000 allowance: $21,000 - $6,000 = $15,000 of gain. The gain is less than the $44,000 of depreciation, so all of it is §1245 ordinary income. The new van costs $41,000 of cash plus the $21,000 allowance, or $62,000.\n\n**$21,000; $62,000.** This gets the basis right but treats the whole allowance as gain, as if the old van had no basis left. Its $6,000 of adjusted basis comes off first.\n\nThe two fixes go together. Adding the missing sale to the schedule also moves the new van onto the depreciation schedule at $62,000, so Bear depreciates $15,000 more cost than the draft would, the same amount as the gain.",
+      "followups": [
+        "Would trading in a building be treated the same way?",
+        "Where does the $15,000 of recapture go on Form 4797?",
+        "What other dispositions often miss the disposition schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00726.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two things a reviewer checks together: whether every disposition reached the schedule, and what a trade-in is after 2018.\n\nA disposition schedule is usually built from the book fixed-asset system's disposal report, and trade-ins are a classic gap: the old asset leaves through a purchase invoice, not a sale. So the completeness test runs from the other side, starting with every document that could show a disposition, including purchase invoices that show a trade-in allowance.\n\nThe rule: since 2018, §1031 covers only real property. Trading in a truck, van, or machine is a sale of the old asset for the allowance and a purchase of the new one at its full price.\n\n| Step | Bear's trade-in |\n|---|---:|\n| Old van's adjusted basis: $50,000 - $44,000 | $6,000 |\n| Amount realized: the trade-in allowance | $21,000 |\n| Gain, all §1245 recapture | $15,000 |\n| New van's basis: $41,000 cash + $21,000 allowance | $62,000 |\n\nThe draft's $47,000 is the carryover basis a like-kind exchange would give ($6,000 + $41,000). That basis and the missing gain are one error seen from two sides, so the answer is $15,000; $62,000. See [Completeness: Find Every Disposition](/tcp/property-transactions/how-to-review-asset-disposition-schedules#completeness-find-every-disposition).",
+      "followups": [
+        "How does the tax depreciation schedule reveal a missing trade-in?",
+        "Why is the whole gain ordinary income here?",
+        "Is a scrapped machine handled like this trade-in?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00726.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Treat the trade-in as a sale.** Since 2018, §1031 covers only real property, so Bear sells the old van to the dealer and buys the new one.\n2. **Find the old van's adjusted basis.** $50,000 cost - $44,000 of tax depreciation = $6,000.\n3. **Find the amount realized.** The dealer's $21,000 allowance is the price Bear received for the old van.\n4. **Compute the gain.** $21,000 - $6,000 = $15,000.\n5. **Characterize it.** The $15,000 gain is less than the $44,000 of depreciation, so all of it is §1245 ordinary income.\n6. **Find the new van's basis.** Its cost: $41,000 of cash + $21,000 allowance = $62,000, the dealer's price.\n7. **Answer in the order asked.** Gain first, then basis: $15,000; $62,000.\n\nWhen a draft records a new asset at the old basis plus cash, it has treated a purchase as a like-kind exchange. Look for the missing sale on the disposition schedule at the same time.",
+      "followups": [
+        "What if the dealer had allowed only $5,000?",
+        "Would §179 expensing on the old van change the recapture?",
+        "Does the trade-in gain go in Part III of Form 4797?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00726.mcq-explain-choices": 1,
+    "MCQ-TCP-00726.mcq-concept": 1,
+    "MCQ-TCP-00726.mcq-steps": 1
+  }
+}

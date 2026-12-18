@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00792",
+  "hash": "d4f50e72ec04",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00792.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"It provides all segment disclosures, including significant expenses.\" Under ASU 2023-07, a public entity with only one reportable segment must provide all of the segment disclosures.\n\n**It is exempt, because it has only one reportable segment.** A single-segment public entity is not exempt. The expanded requirements state expressly that it provides all of the segment disclosures, the new ones included.\n\n**It provides all segment disclosures, including significant expenses.** This is the answer. Grizzly's CODM receives monthly reports showing cost of sales and selling expenses separately, so those are significant segment expenses. Grizzly also discloses its measure of segment profit or loss (consolidated net income), other segment items, the CODM's title and position, and how the CODM uses the measure.\n\n**It provides only entity-wide disclosures, such as major customers.** Entity-wide disclosures, such as revenue by product, by geographic area, and from major customers, are required, but they are not enough. A single-segment entity also gives the segment disclosures themselves.\n\n**It discloses significant expenses annually but not in interim periods.** The significant expense and other segment item disclosures apply in interim periods as well as annually.",
+      "followups": [
+        "What are other segment items for a single-segment company?",
+        "Which entity-wide disclosures does Grizzly also make?",
+        "Must Grizzly disclose its CODM's title and position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00792.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how ASU 2023-07 applies to a public entity with a single reportable segment.\n\nThe idea: a company run as one business might seem to have nothing to add in a segment note, since its segment is the whole company. But the update's purpose is to show the major expenses the CODM watches, and that information is just as useful when there is one segment. So the update makes no exception.\n\nThe rule: a public entity with only one reportable segment must provide all of the segment disclosures, including the new ones. For Grizzly, that means:\n\n| Disclosure | Grizzly |\n|---|---|\n| Measure of segment profit or loss | Consolidated net income, the measure its CODM reviews |\n| Significant segment expenses | Cost of sales and selling expenses, regularly provided to the CODM |\n| Other segment items | The rest of the gap between revenue less those expenses and net income, described qualitatively |\n| CODM | The chief executive officer's title and position, and how the CODM uses the measure |\n| Timing | Annual and interim periods |\n\nThe entity-wide disclosures, such as revenue by product, by geographic area, and from major customers, still apply on top of these.\n\nGrizzly therefore gives every segment disclosure, with cost of sales and selling expenses as its significant expenses. That is why the answer is that it provides all segment disclosures, including significant expenses. See [Updated Requirements (ASU 2023-07)](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#updated-requirements-asu-2023-07).",
+      "followups": [
+        "What if the CODM used two measures of profit?",
+        "Does ASU 2023-07 change the 10% tests?",
+        "When is a customer a major customer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00792.mcq-explain-choices": 1,
+    "MCQ-BAR-00792.mcq-concept": 1,
+    "MCQ-BAR-00792.mcq-remember": 1
+  }
+}

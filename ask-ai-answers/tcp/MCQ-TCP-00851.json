@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00851",
+  "hash": "2ff95870da38",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00851.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,000. When a client expects a higher rate next year, the usual moves reverse: income belongs in this year and deductions in next year, and each move saves the rate difference on its own amount.\n\n**$500.** This counts only the deduction move. Paying the $5,000 estimate in January moves the deduction from the 22% year to the 32% year, worth $5,000 × 10% = $500. It leaves out the larger saving from converting in December.\n\n**$1,000.** This nets the two items, ($15,000 - $5,000) × 10%. Netting would make sense only if one move helped and the other hurt, but both help: the income moves into the lower-rate year and the deduction into the higher-rate year, so their savings add.\n\n**$1,500.** This counts only the conversion. Converting in December is taxed at 22% instead of 32%, saving $15,000 × 10% = $1,500. It leaves out the $500 from paying the estimate in January.\n\n**$2,000.** This is the answer: $1,500 from accelerating the income plus $500 from deferring the deduction.\n\n| Item | Usual plan | Reversed plan | Saving |\n|---|---|---|---:|\n| $15,000 conversion | January, 32%: $4,800 | December, 22%: $3,300 | $1,500 |\n| $5,000 state estimate | December, saves $1,100 | January, saves $1,600 | $500 |\n| Total | | | $2,000 |\n\nThe state estimate is deductible in the year paid. Paid in December, it counts in 2026 because Kendall reasonably expects to owe the tax; paid in January, it counts in 2027.",
+      "followups": [
+        "What if Kendall expected the same rate in both years?",
+        "Would the AMT change this advice?",
+        "What other income could Kendall pull into 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00851.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basic timing principle and when it reverses.\n\nThe idea: recognize income in the year it will be taxed at the lower effective rate, and take deductions in the year they save the most. Usually that means deferring income and accelerating deductions, since even at equal rates, tax paid a year later costs less. But a client who expects a **higher rate next year** (a promotion, a spouse returning to work, the end of start-up losses) should do the reverse: pull income into this year and push deductions into next year.\n\nEach move is worth the rate difference on its own amount, and moves that each put their item in the better year add up. For a cash-method taxpayer, a state estimate counts when paid, and a December payment of the fourth-quarter estimate is deductible this year if the tax is reasonably expected to be owed.\n\nKendall's start-up losses end in 2026, so the rate rises from 22% to 32%. Converting $15,000 in December instead of January saves $15,000 × 10% = $1,500. Paying the $5,000 estimate in January instead of December moves the deduction to the 32% year, saving $5,000 × 10% = $500. The reversed plan saves $2,000 over the two years.\n\nSee [Timing Income and Deductions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions).",
+      "followups": [
+        "Why does deferral help even when rates are equal?",
+        "How does a surviving spouse's filing status affect timing?",
+        "Can a cash-method taxpayer refuse a December payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00851.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the rate difference.** 32% in 2027 - 22% in 2026 = 10 percentage points.\n2. **Price the conversion both ways.** December: 22% × $15,000 = $3,300. January: 32% × $15,000 = $4,800. Converting in December saves $1,500.\n3. **Price the estimate both ways.** December: saves 22% × $5,000 = $1,100. January: saves 32% × $5,000 = $1,600. Paying in January saves $500 more.\n4. **Add the two savings.** $1,500 + $500 = $2,000.\n\nThe reversed plan lowers the two-year tax by $2,000. On the exam, price each move in both years separately, then add; never net income against deductions.",
+      "followups": [
+        "What if Kendall's rate stayed at 22% in 2027?",
+        "When is a December state estimate deductible?",
+        "Should Kendall also delay a December charitable gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00851.mcq-explain-choices": 1,
+    "MCQ-TCP-00851.mcq-concept": 1,
+    "MCQ-TCP-00851.mcq-steps": 1
+  }
+}

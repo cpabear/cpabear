@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01091",
+  "hash": "324fc2da47b2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01091.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,500,000. Unassigned is the residual: $6,000,000 - $200,000 nonspendable - $1,000,000 restricted - $800,000 committed - $500,000 assigned = $3,500,000. The minimum fund balance policy moves nothing out of it.\n\n**$500,000.** This also removes the policy's minimum, 10% × $30,000,000 = $3,000,000, as if the policy committed it: $3,500,000 - $3,000,000 = $500,000. A minimum fund balance policy sets a floor for the fund as a whole rather than setting money aside for a specific purpose, so it creates no classification of its own. The county describes it in the notes.\n\n**$3,500,000.** This is the answer. The inventory is nonspendable, the state grant is restricted by the grantor, the fire station amount is committed by board ordinance, and the finance director's earmark is assigned. Everything else, including the $3,000,000 floor, is unassigned.\n\n**$3,700,000.** This leaves the $200,000 of supplies inventory in unassigned: $3,500,000 + $200,000 = $3,700,000. Inventory is not in spendable form, so that part of fund balance is nonspendable.\n\n**$4,000,000.** This leaves the finance director's $500,000 earmark in unassigned: $3,500,000 + $500,000 = $4,000,000. An official the board has authorized can assign fund balance without an ordinance.",
+      "followups": [
+        "How would a committed stabilization amount change the answer?",
+        "What must the notes say about the minimum policy?",
+        "Why isn't the $3,000,000 floor reported as assigned?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01091.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two ideas together: unassigned fund balance is the residual, and a minimum fund balance policy is not a classification.\n\nThe idea: many governments want a cushion, such as fund balance of at least 10% of next year's spending. That policy describes how large the whole general fund should stay. It does not earmark any particular dollars for any particular purpose, so it gives no reason to pull money out of unassigned.\n\nThe rule: start with total fund balance, remove the nonspendable, restricted, committed, and assigned amounts, and what remains is unassigned. A minimum fund balance policy moves nothing out of unassigned fund balance; the government describes the policy in the notes instead.\n\n| Classification | Item | Amount |\n|---|---|--:|\n| Nonspendable | Supplies inventory | $200,000 |\n| Restricted | State public health grant | 1,000,000 |\n| Committed | Fire station, board ordinance | 800,000 |\n| Assigned | Finance director's earmark | 500,000 |\n| Unassigned | Residual | 3,500,000 |\n| Total | | $6,000,000 |\n\nThe policy's floor is 10% × $30,000,000 = $3,000,000. That $3,000,000 sits inside the $3,500,000 of unassigned fund balance, and the policy appears only in the note. See [Minimum Fund Balance Policies and Disclosures](/bar/governmental-transactions-and-items/fund-balances-and-components#minimum-fund-balance-policies-and-disclosures).",
+      "followups": [
+        "How is a minimum policy different from a stabilization arrangement?",
+        "What other fund balance disclosures does GASB 54 require?",
+        "Where does a rainy day amount with no conditions go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01091.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with total fund balance.** $6,000,000.\n2. **Remove nonspendable.** Supplies inventory is not in spendable form: $6,000,000 - $200,000 = $5,800,000.\n3. **Remove restricted.** The unspent state grant is restricted by the grantor: $5,800,000 - $1,000,000 = $4,800,000.\n4. **Remove committed.** The fire station amount was set aside by board ordinance: $4,800,000 - $800,000 = $4,000,000.\n5. **Remove assigned.** The finance director earmarked $500,000 under delegated authority: $4,000,000 - $500,000 = $3,500,000.\n6. **Leave the policy alone.** The minimum is 10% × $30,000,000 = $3,000,000, but it creates no classification, so nothing more comes out.\n\nThe answer is $3,500,000.\n\nOn the exam, when a stem with a minimum fund balance policy asks for unassigned, compute the floor only to spot the choice that subtracts it.",
+      "followups": [
+        "What if the board's ordinance committed the $3,000,000 instead?",
+        "What if the earmark had come from an unauthorized official?",
+        "How is unassigned fund balance used in other funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01091.mcq-explain-choices": 1,
+    "MCQ-BAR-01091.mcq-concept": 1,
+    "MCQ-BAR-01091.mcq-steps": 1
+  }
+}

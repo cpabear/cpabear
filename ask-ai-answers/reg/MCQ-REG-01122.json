@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01122",
+  "hash": "b1db5617b1c0",
+  "answers": [
+    {
+      "id": "MCQ-REG-01122.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000; $600. A taxpayer age 50 or older may contribute the annual limit plus the catch-up, but never more than his compensation, and any amount above his limit is an excess contribution.\n\n**$7,500; $1,100.** This forgets the catch-up. Without it, the limit would be $7,500, which is below Gus's wages, so the full $7,500 would be deductible and $8,600 - $7,500 = $1,100 would be excess. At 54, though, his dollar limit is $7,500 + $1,100 = $8,600.\n\n**$8,000; $0.** This gets the deduction right but treats the $600 above Gus's wages as a nondeductible contribution that builds basis. Nondeductible contributions are allowed only within the limit; a contribution above the taxpayer's compensation is an excess contribution.\n\n**$8,000; $600.** This is the answer. The limit is the lesser of $8,600 or his $8,000 of compensation, and all $8,000 is deductible because Gus is not an active participant. The remaining $8,600 - $8,000 = $600 is an excess contribution.\n\n**$8,600; $0.** This counts the pension as compensation, so the full $8,600 looks allowable. Pension income is not earned income, so only the $8,000 of wages supports a contribution.\n\nIf Gus leaves the $600 in the account, it carries a 6% excise tax of $36 for 2026, and again for each later year it remains.",
+      "followups": [
+        "How can Gus avoid the 6% excise tax?",
+        "What if Gus were an active participant in a plan?",
+        "Could Gus put the excess into a Roth IRA instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01122.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two ceilings on an IRA contribution and what happens to money above them. The annual dollar limit is the first ceiling, and compensation is the second: a taxpayer can never contribute more than he earned from working.\n\nThe rule: a taxpayer with earned income may contribute up to the annual limit ($7,500 for 2026), plus a catch-up at age 50 or older, but not more than his compensation for the year. A traditional IRA contribution is fully deductible when neither the taxpayer nor a spouse is an active participant in an employer plan. A contribution above the taxpayer's limit is an excess contribution: it is not deductible, and it carries a 6% excise tax for each year it remains in the IRA at year-end, unless it is withdrawn with its earnings by the due date of the return, including extensions.\n\nApplied to Gus: at 54 his dollar limit is $7,500 + $1,100 = $8,600. His compensation is only his $8,000 of wages, because pension income is not earned income. His limit is the lesser, $8,000, all of it deductible. The other $600 is an excess contribution.\n\nSee [IRA Contributions](/reg/taxation-of-individuals/adjustments-and-deductions#ira-contributions) and [Contribution Deadline and Excess Contributions](/reg/taxation-of-individuals/adjustments-and-deductions#contribution-deadline-and-excess-contributions).",
+      "followups": [
+        "When is the deadline for Gus's 2026 IRA contribution?",
+        "Do traditional and Roth IRAs share one limit?",
+        "Can a nonworking spouse contribute based on a spouse's wages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01122.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the dollar limit.** $7,500 + $1,100 catch-up (Gus is 54) = $8,600.\n2. **Find compensation.** Wages of $8,000. The $25,000 pension is not earned income.\n3. **Take the lesser.** The lesser of $8,600 or $8,000 = $8,000.\n4. **Check deductibility.** Gus is not an active participant, so all $8,000 is deductible.\n5. **Compute the excess.** $8,600 contributed - $8,000 allowed = $600.\n\nThe answer is $8,000; $600. On the exam, cap the contribution at the lesser of the dollar limit or earned income before looking at deductibility.",
+      "followups": [
+        "What excise tax applies if the $600 stays in?",
+        "What if Gus had $20,000 of wages instead?",
+        "Does interest income count as compensation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01122.mcq-explain-choices": 1,
+    "MCQ-REG-01122.mcq-concept": 1,
+    "MCQ-REG-01122.mcq-steps": 1
+  }
+}

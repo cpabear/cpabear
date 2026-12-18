@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00519",
+  "hash": "a07e8982fce1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00519.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. Kodiak has recognized $1,600,000 of revenue but billed $1,800,000, so it has billed $200,000 ahead of its performance.\n\n**$0.** This compares revenue ($1,600,000) with cash collected ($1,500,000). Revenue exceeds the cash, which would suggest a contract asset, not a liability. But the contract position compares revenue with billings, not collections. The billings not yet collected are a receivable.\n\n**$200,000.** This is the answer. Percent complete: $1,280,000 ÷ $3,200,000 = 40%. Revenue: 40% × $4,000,000 = $1,600,000. Billings exceed revenue by $1,800,000 - $1,600,000 = $200,000, so Kodiak owes $200,000 of performance for amounts already billed.\n\n**$300,000.** This is billings less collections: $1,800,000 - $1,500,000. Those uncollected billings are accounts receivable, because Kodiak has an unconditional right to the amounts it has billed.\n\n**$520,000.** This compares billings with costs incurred: $1,800,000 - $1,280,000. Costs measure progress, but under ASC 606 the contract position compares billings with revenue recognized.\n\nAt December 31, Year 1, Kodiak reports $300,000 of accounts receivable and a $200,000 contract liability.",
+      "followups": [
+        "When would Kodiak report a contract asset instead?",
+        "Why aren't collections part of the contract position?",
+        "What if Kodiak had billed only $1,500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00519.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a seller presents a contract on the balance sheet when revenue and billings run at different paces.\n\nThe idea: revenue tracks what Kodiak has done; billings track what it has asked to be paid. If it has billed more than it has earned, it owes the customer performance for the difference. If it has earned more than it has billed, it has a right to payment that still depends on finishing the work.\n\nThe rule:\n\n| Position | Meaning | Reported as |\n|---|---|---|\n| Revenue recognized exceeds billings | Earned but not yet billed | Contract asset |\n| Billings exceed revenue recognized | Billed but not yet earned | Contract liability |\n| Billings not yet collected | Unconditional right to payment | Accounts receivable |\n\nCollections never enter the contract asset or liability. They only reduce receivables.\n\nFor Kodiak:\n\n- Percent complete: $1,280,000 ÷ $3,200,000 = 40%\n- Revenue: 40% × $4,000,000 = $1,600,000\n- Billings less revenue: $1,800,000 - $1,600,000 = $200,000 contract liability\n- Billings less collections: $1,800,000 - $1,500,000 = $300,000 accounts receivable\n\nSo Kodiak reports a $200,000 contract liability. Polar's warehouse in the chapter's example shows the opposite case: there, revenue ran ahead of billings, and the difference was a contract asset. See [Example: Polar Inc. Builds a Warehouse](/bar/technical-accounting-assets-and-revenue/revenue-recognition#example-polar-inc-builds-a-warehouse).",
+      "followups": [
+        "How does a receivable differ from a contract asset?",
+        "What entry records Kodiak's billing of $1,800,000?",
+        "Do costs incurred ever affect the contract position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00519.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Percent complete.** $1,280,000 ÷ $3,200,000 = 40%.\n2. **Revenue to date.** 40% × $4,000,000 = $1,600,000.\n3. **Compare billings with revenue.** $1,800,000 - $1,600,000 = $200,000. Billings are higher, so this is a contract liability.\n4. **Handle collections separately.** $1,800,000 billed - $1,500,000 collected = $300,000 of accounts receivable.\n5. **Keep costs out of the comparison.** The $1,280,000 of costs only measures progress.\n6. **Report the balances.** At December 31, Year 1: accounts receivable of $300,000 and a contract liability of $200,000.\n\nThe answer is $200,000.\n\nOn the exam, line up three numbers: revenue, billings, and collections. Revenue against billings gives the contract asset or liability; billings against collections gives the receivable. Costs belong in neither comparison.",
+      "followups": [
+        "What if revenue had been $2,000,000?",
+        "What gross profit does Kodiak report for Year 1?",
+        "How does collecting the $300,000 change the balances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00519.mcq-explain-choices": 1,
+    "MCQ-BAR-00519.mcq-concept": 1,
+    "MCQ-BAR-00519.mcq-steps": 1
+  }
+}

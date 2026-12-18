@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00660",
+  "hash": "dafac55c73db",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00660.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $63,300. The translation adjustment is the balancing figure: the change in Kodiak's translated net assets that net income and dividends do not explain. Ending net assets are €600,000 + €90,000 - €30,000 = €660,000.\n\n**$60,000.** This is only the loss on the opening net assets: €600,000 × ($1.20 - $1.10) = $60,000. The year's income came in at $1.15 and lost $0.05 a euro by year-end, and the dividends went out at $1.14, so both change the adjustment too.\n\n**$63,300.** This is the answer. Opening net assets: €600,000 × $0.10 = a $60,000 loss. Income: €90,000 × ($1.15 - $1.10) = a $4,500 loss. Dividends: €30,000 × ($1.14 - $1.10) = a $1,200 gain, because those euros left before the last $0.04 of the fall. $60,000 + $4,500 - $1,200 = $63,300.\n\n**$64,500.** This leaves out the dividends: $60,000 + $4,500 = $64,500. The €30,000 paid out at $1.14 escaped the euro's drop to $1.10, which reduces the loss by $1,200.\n\n**$66,000.** This applies the full year's rate change to ending net assets: €660,000 × $0.10 = $66,000. Only the opening net assets were exposed for the whole year; the income arrived during the year, and the dividends left before year-end.\n\nThe $1.30 rate when the common stock was issued is there to distract. It fixes the stock's dollar amount in equity at the same figure at both ends of the year, so it does not change the year's adjustment.",
+      "followups": [
+        "Why do dividends reduce the translation loss here?",
+        "What would the adjustment be if the euro had strengthened?",
+        "How is the $1.30 rate used in Kodiak's balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00660.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the year's translation adjustment arises under the current rate method.\n\nThe idea: Bear Co. owns a pool of euros, Kodiak's net assets, and measures it in dollars. When the euro falls, the pool is worth fewer dollars even though nothing happened in euros. That loss of value, apart from what income added and dividends took out, is the translation adjustment, reported in OCI.\n\nThe rule: net assets are translated at the year-end rate, income at the average rate, and dividends at the declaration-date rate. The adjustment is the figure that makes the dollar amounts reconcile:\n\n| | Dollars |\n|---|--:|\n| Opening net assets, €600,000 × $1.20 | $720,000 |\n| Net income, €90,000 × $1.15 | 103,500 |\n| Dividends, €30,000 × $1.14 | (34,200) |\n| Translation adjustment (the plug) | (63,300) |\n| Ending net assets, €660,000 × $1.10 | $726,000 |\n\nThe direction makes sense: the euro weakened during the year, and Kodiak's net assets are positive, so the adjustment is a loss. You can confirm the amount by applying each rate change to the euros it touched: $60,000 on the opening net assets, plus $4,500 on the income, less $1,200 on the dividends that left early, for $63,300. See [Example: Bear Co. Translates Grizzly Ltd.](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#example-bear-co-translates-grizzly-ltd).",
+      "followups": [
+        "Where does the $63,300 loss accumulate on the balance sheet?",
+        "Why is the translation adjustment kept out of net income?",
+        "How does the year's loss change Kodiak's CTA balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00660.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find ending net assets in euros.** €600,000 + €90,000 - €30,000 = €660,000.\n2. **Translate ending net assets at the year-end rate.** €660,000 × $1.10 = $726,000.\n3. **Translate opening net assets at the January 1 rate.** €600,000 × $1.20 = $720,000.\n4. **Translate net income at the average rate.** €90,000 × $1.15 = $103,500.\n5. **Translate dividends at the declaration-date rate.** €30,000 × $1.14 = $34,200.\n6. **Solve for the plug.** $726,000 - $720,000 - $103,500 + $34,200 = -$63,300, a $63,300 loss.\n7. **Check by components.** €600,000 × $0.10 + €90,000 × $0.05 - €30,000 × $0.04 = $60,000 + $4,500 - $1,200 = $63,300.\n\nThe answer is $63,300.\n\nOn the exam, check the direction before you choose: a weaker foreign currency and positive net assets always give a translation loss.",
+      "followups": [
+        "Why does the common stock rate not matter here?",
+        "What if the dividends were paid at the year-end rate?",
+        "How would a 70% ownership change Bear's AOCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00660.mcq-explain-choices": 1,
+    "MCQ-BAR-00660.mcq-concept": 1,
+    "MCQ-BAR-00660.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00108",
+  "hash": "f24eab448aec",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00108.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is October 15, 2027. A SEP-IRA contribution, made as the employer, can be made until the due date of the return including extensions, and Marlowe has extended the 2026 Form 1040 to October 15, 2027.\n\n**December 31, 2026.** This treats the contribution like a 401(k) deferral, which must come out of pay by year end. An employer contribution to a SEP can be made after the year ends.\n\n**March 15, 2027.** This uses the due date of a partnership or S corporation return. Marlowe is a sole proprietor whose business is reported on Form 1040, so that return's due date controls.\n\n**April 15, 2027.** This is the deadline for traditional IRA and HSA contributions, which an extension does not change. Marlowe's return is extended, and a SEP contribution can be made until the due date including extensions.\n\n**October 15, 2027.** This is the answer. The extension makes October 15, 2027, the return's due date, so a contribution made by then is deductible for AGI on the 2026 return. That gives Marlowe time to size the contribution once the year's profit is known.",
+      "followups": [
+        "What if Marlowe had not requested an extension?",
+        "Is the SEP contribution deductible for AGI?",
+        "Why can't Marlowe's IRA contribution wait until October?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00108.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the deadline for a SEP-IRA contribution and how it differs from the other retirement and health account deadlines.\n\nThe idea: deadlines follow who makes the contribution. An employee's 401(k) deferral comes out of pay, so it must happen by December 31. An individual's contribution to a traditional IRA or an HSA can be made until April 15 of the next year, and an extension does not change that. A SEP-IRA contribution is an employer contribution, so it can be made until the due date of the employer's return, including extensions. For a sole proprietor, that return is Form 1040.\n\n| Contribution for 2026 | Deadline | Does an extension help? |\n|---|---|---|\n| 401(k) deferral | Withheld from pay by December 31, 2026 | No |\n| Traditional IRA or HSA | April 15, 2027 | No |\n| SEP-IRA | Due date of the return, including extensions | Yes |\n\nMarlowe requested the automatic extension of the 2026 Form 1040 to October 15, 2027, so a SEP contribution made by that date is deductible for AGI on the 2026 return. That is a useful planning feature: Marlowe can wait until the year's profit is known before deciding how much to put in. See [Planning Checklist](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#planning-checklist).",
+      "followups": [
+        "What if Marlowe's business were an S corporation?",
+        "Does the extension change the IRA deadline too?",
+        "Which 2026 moves must happen by December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00108.mcq-explain-choices": 1,
+    "MCQ-TCP-00108.mcq-concept": 1,
+    "MCQ-TCP-00108.mcq-remember": 1
+  }
+}

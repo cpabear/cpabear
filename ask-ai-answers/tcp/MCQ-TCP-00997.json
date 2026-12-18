@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00997",
+  "hash": "0817afa815f4",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00997.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000. Recourse debt follows the economic risk of loss, and nonrecourse debt is generally shared by profit ratios, so Blake is allocated half of the recourse loan and 40% of the nonrecourse note.\n\n**$100,000.** This counts only Blake's half of the recourse loan and leaves out the nonrecourse note. That is how the at-risk rules treat nonrecourse debt that is not qualified nonrecourse financing, but outside basis is different: every partnership liability increases some partner's basis, and nonrecourse debt is shared by profit ratios.\n\n**$120,000.** This shares both liabilities by Blake's 40% profit ratio, 40% × $300,000. Profit ratios are the rule for nonrecourse debt. A recourse liability goes to the partners who bear its economic risk of loss, and because Alex and Blake share losses equally, each bears half.\n\n**$130,000.** This reverses the two ratios: 40% × $200,000 = $80,000 of the recourse loan and 50% × $100,000 = $50,000 of the nonrecourse note. The ratio that matters for recourse debt is the one that says who would have to pay it, here the loss ratio.\n\n**$140,000.** This is the answer: 50% × $200,000 = $100,000 of the recourse loan plus 40% × $100,000 = $40,000 of the nonrecourse note.\n\n| Liability | Alex | Blake |\n|---|---|---|\n| Recourse loan (risk of loss, 50% each) | $100,000 | $100,000 |\n| Nonrecourse note (profits, 60% and 40%) | $60,000 | $40,000 |\n| **Increase in outside basis** | **$160,000** | **$140,000** |\n\nThe $14,000 of interest is a deduction that flows through to the partners; it does not change how the debt is shared.",
+      "followups": [
+        "How is a loan from a partner allocated?",
+        "Does the nonrecourse note increase Blake's amount at risk?",
+        "What happens to Blake's basis when Kodiak repays the loans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00997.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how partnership debt gets into each partner's outside basis. The idea: a partner's basis includes a share of what the partnership owes, because the partnership's borrowed money funds the losses and distributions that basis has to absorb. Who gets the share depends on who would have to repay the debt if the partnership could not.\n\nThe rule, from the chapter's table:\n\n- **Recourse debt** goes to the partners who bear the economic risk of loss, typically the general partners.\n- **Nonrecourse debt** goes to all partners, generally by their profit-sharing ratios, because no partner is personally liable.\n- **A loan from a partner** goes entirely to the lending partner.\n\nApplied to Kodiak: Alex and Blake share losses equally, so each bears half the risk of loss on the $200,000 recourse loan, $100,000 each. The $100,000 nonrecourse note is shared by profits, 60% to Alex and 40% to Blake, so Blake gets $40,000. Blake's outside basis rises by $100,000 + $40,000 = $140,000, and Alex's by $160,000. Each increase is treated as a cash contribution by that partner.\n\nSee [Partnership Liabilities and Partner Loans](/tcp/entity-tax-compliance/partnerships#partnership-liabilities-and-partner-loans).",
+      "followups": [
+        "Why can partners often deduct more loss than S corporation shareholders?",
+        "What if Alex alone bore the risk on the recourse loan?",
+        "Does qualified nonrecourse financing count as at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00997.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the liabilities.** The bank loan is recourse; the equipment note is nonrecourse.\n2. **Allocate the recourse loan by risk of loss.** Blake bears half: 50% × $200,000 = $100,000.\n3. **Allocate the nonrecourse note by profits.** Blake's profit share is 40%: 40% × $100,000 = $40,000.\n4. **Add them.** $100,000 + $40,000 = $140,000.\n5. **Check the total.** Alex gets $100,000 + $60,000 = $160,000, and $140,000 + $160,000 = $300,000, all of the debt.\n\nBlake's outside basis increases by $140,000. On the exam, write the loss ratio next to recourse debt and the profit ratio next to nonrecourse debt before multiplying.",
+      "followups": [
+        "What would Alex's basis increase be under these facts?",
+        "What if Blake were a limited partner instead?",
+        "How would repaying the note affect Blake's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00997.mcq-explain-choices": 1,
+    "MCQ-TCP-00997.mcq-concept": 1,
+    "MCQ-TCP-00997.mcq-steps": 1
+  }
+}

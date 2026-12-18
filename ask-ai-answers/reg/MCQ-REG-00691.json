@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00691",
+  "hash": "7e7f7b96e5ef",
+  "answers": [
+    {
+      "id": "MCQ-REG-00691.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. The dog-breeding activity showed a profit in 3 of the 5 years ending with 2026, which creates a presumption that it is engaged in for profit, and nothing rebuts it. So it is a business on Schedule C: Nora deducts all $12,000 of expenses against the $9,000 of income, and the $3,000 net loss offsets her other income.\n\n**$0.** This treats the activity as a hobby, whose expenses are not deductible. Profits in 2022, 2024, and 2025 are 3 of the last 5 years, which creates the presumption of a profit motive.\n\n**$3,000.** This deducts only the net loss. On Schedule C, all $12,000 of expenses is deducted against the $9,000 of income, and the result is the $3,000 net loss. The question asks for the expenses deducted, not the loss.\n\n**$9,000.** This limits the expenses to the activity's income, as if a hobby's expenses were allowed up to its income. A business's expenses are deductible in full, even when they create a loss, and today a hobby's are not deductible at all.\n\n**$12,000.** This is the answer. The loss is not restricted either: Nora materially participates, so the passive activity rules do not apply, and the question rules out the at-risk and excess business loss limits.",
+      "followups": [
+        "What if the activity had shown a profit in only 2 years?",
+        "What if the excess business loss limit applied?",
+        "Can other facts overcome the 3-of-5-year presumption?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00691.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between a business and a hobby, and why it matters so much.\n\n**Why it matters.** A business reports its income and deducts its expenses on Schedule C, even when they create a loss, and the loss can offset the owner's other income, subject to the at-risk limit, the passive activity rules, and the excess business loss limit. A hobby, an activity not engaged in for profit under §183, is taxed on its income with no deduction for its expenses at all.\n\n**How to tell.** Whether an activity is a business depends on nine factors, and a profit in 3 of the last 5 years creates a presumption that it is engaged in for profit.\n\n| Year | 2022 | 2023 | 2024 | 2025 | 2026 |\n|---|---|---|---|---|---|\n| Result | Profit | Loss | Profit | Profit | Loss |\n\nThree profit years out of five meets the test, and no other facts show a lack of profit motive, so the presumption stands. Nora's dog breeding is a business.\n\n**The result.** Nora reports $9,000 of income and deducts all $12,000 of expenses on Schedule C, for a $3,000 net loss. She materially participates, so the passive rules do not limit the loss, and the at-risk and excess business loss limits do not restrict her, so the loss offsets her $150,000 of other income. See [Losses and Hobby Activities](/reg/taxation-of-entities/sole-proprietorship#losses-and-hobby-activities).",
+      "followups": [
+        "What if Nora did not materially participate?",
+        "Does a loss year end the presumption?",
+        "How would the answer change if this were a hobby?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00691.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the profit years.** 2022, 2024, and 2025: 3 of the 5 years from 2022 through 2026.\n2. **Apply the presumption.** A profit in 3 of the last 5 years creates a presumption of a profit motive, and no other facts rebut it. The activity is a business.\n3. **Report on Schedule C.** Income $9,000, expenses $12,000: net loss $9,000 - $12,000 = ($3,000).\n4. **Check the loss limits.** Nora materially participates, so the passive rules do not apply, and the at-risk and excess business loss limits do not restrict her.\n5. **Answer.** All $12,000 of expenses is deductible, and the $3,000 loss offsets her other income.\n\nOn the exam, read what the question asks for. \"Expenses deducted\" ($12,000) and \"net loss\" ($3,000) are different numbers, and both are among the choices.",
+      "followups": [
+        "Would the result differ for a single-member LLC?",
+        "What if the expenses had been $8,000?",
+        "What if Nora's other income were only $2,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00691.mcq-explain-choices": 1,
+    "MCQ-REG-00691.mcq-concept": 1,
+    "MCQ-REG-00691.mcq-steps": 1
+  }
+}

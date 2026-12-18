@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00427",
+  "hash": "48ea1e9a1954",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00427.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 0.60; a necessity. Sales rose 600 ÷ 20,000 = 3% while income rose $4,000 ÷ $80,000 = 5%, so the income elasticity is 3% ÷ 5% = 0.60. A positive value below 1 marks a necessity.\n\n**0.60; a necessity.** This is the answer. The positive sign makes the notebooks a normal good: people buy more as they earn more. A value below 1 means demand grows more slowly than income, which makes them a necessity, so their sales should hold up relatively well in a recession.\n\n**0.60; an inferior good.** The value is right, but an inferior good has a negative income elasticity: its sales fall as incomes rise. Bear's notebook sales rose with income.\n\n**0.60; a luxury.** The value is right, but demand for a luxury grows faster than income, with an elasticity above 1. Notebook sales grew 3% while income grew 5%.\n\n**1.67; a luxury.** This flips the ratio: 5% ÷ 3% = 1.67. Income elasticity puts the change in quantity demanded on top. Once the ratio is flipped, a necessity looks like a luxury, so the label follows the mistake.\n\nThe $12 price is there to distract. It did not change, so it plays no part in the calculation.",
+      "followups": [
+        "How would notebook sales fare in a recession?",
+        "What income elasticity would make notebooks an inferior good?",
+        "Why does the size of the value matter, not just the sign?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00427.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests income elasticity of demand and what its size says about a product.\n\nThe idea: when buyers earn more, they buy more of most things, but not equally more. Groceries and utilities grow a little; resort travel and fine dining grow a lot. Some goods even lose sales as incomes rise. Income elasticity measures which kind of product a company sells, and so how hard a downturn will hit it.\n\nThe rule: income elasticity = % change in quantity demanded ÷ % change in income. The chapter classifies goods by its value:\n\n| Income elasticity | Type of good | Demand in a recession |\n|---|---|---|\n| Greater than 1 | Luxury | Falls by a larger percentage than incomes |\n| Between 0 and 1 | Necessity | Falls by a smaller percentage than incomes |\n| Less than 0 | Inferior | Rises |\n\nFor Bear's notebooks, income rose 5% and quantity rose 3%, so income elasticity is 3% ÷ 5% = 0.60. It is positive, so the notebooks are a normal good, and it is between 0 and 1, so they are a necessity. That is why the answer is 0.60; a necessity.\n\nThe planning use: on the same elasticity, if incomes fell 5% in a recession, Bear could expect notebook sales to fall only about 3%. Cub Entertainment's theme parks in the chapter, with an elasticity of 2.5, would be hit far harder. See [Necessities and Luxuries](/bar/business-analysis-prospective/economic-and-market-influences#necessities-and-luxuries).",
+      "followups": [
+        "Is every normal good a necessity?",
+        "How should a luxury seller plan for a recession?",
+        "What is an example of an inferior good?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00427.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the change in income.** ($84,000 - $80,000) ÷ $80,000 = $4,000 ÷ $80,000 = 5%.\n2. **Compute the change in quantity.** (20,600 - 20,000) ÷ 20,000 = 600 ÷ 20,000 = 3%.\n3. **Divide quantity by income.** 3% ÷ 5% = 0.60.\n4. **Classify by sign.** Positive, so the notebooks are a normal good, not an inferior one.\n5. **Classify by size.** Between 0 and 1, so they are a necessity, not a luxury.\n6. **Set aside the price.** The $12 did not change, so it does not enter.\n\nThe answer is 0.60; a necessity.\n\nOn the exam, classify in two steps: the sign separates normal goods from inferior ones, and comparing the value with 1 separates necessities from luxuries.",
+      "followups": [
+        "What if sales had risen to 21,200 notebooks?",
+        "What would an elasticity of exactly 1 mean?",
+        "How is cross-price elasticity computed differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00427.mcq-explain-choices": 1,
+    "MCQ-BAR-00427.mcq-concept": 1,
+    "MCQ-BAR-00427.mcq-steps": 1
+  }
+}

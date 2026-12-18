@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01154",
+  "hash": "1225ceaf15c6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01154.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,800,000. A pension plan not administered through a qualifying trust falls under GASB 73: Grizzly reports the total pension liability, discounted at the municipal bond rate, with nothing subtracted, and governmental activities report their 80% share.\n\n**$3,600,000.** This subtracts the $1,500,000 reserve: ($6,000,000 - $1,500,000) × 80%. Money set aside outside a qualifying trust is not plan assets, so it does not reduce the liability. The reserve is an asset of the county.\n\n**$4,000,000.** This uses the liability measured at the 7% expected return: $5,000,000 × 80%. With no qualifying trust, there are no plan assets whose return could justify that rate, so all benefit payments are discounted at the 20-year, tax-exempt AA municipal bond rate, 4%.\n\n**$4,800,000.** This is the answer: $6,000,000 × 80% = $4,800,000.\n\n**$6,000,000.** This reports the whole liability in governmental activities. The 20% attributable to the water utility, $6,000,000 × 20% = $1,200,000, is a proprietary liability, reported in the enterprise fund and in business-type activities.",
+      "followups": [
+        "How would the water utility report its $1,200,000 share?",
+        "What would make the reserve count as plan assets?",
+        "What if the municipal bond rate fell next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01154.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines three ideas: the pension rule for plans without a qualifying trust, the discount rate that goes with it, and the split between governmental and business-type activities.\n\n**No qualifying trust.** Most pension plans are administered through a trust that meets the three criteria: irrevocable contributions, assets dedicated to paying benefits, and assets legally protected from creditors. The few that are not fall under **GASB 73**. The employer reports the **total pension liability**, with no plan assets to subtract, just as for an OPEB plan not administered through a trust. A reserve the county keeps for the benefits stays the county's asset.\n\n**Discount rate.** Without plan assets, the blended rate has nothing to blend: all payments are discounted at the 20-year, tax-exempt municipal bond rate (AA/Aa or higher). That gives $6,000,000 here, not the $5,000,000 a 7% rate would give.\n\n**Which activities.** The liability is split by the share that belongs to each activity:\n\n| Activity | Share | Pension liability |\n|---|--:|--:|\n| Governmental activities | 80% | $4,800,000 |\n| Business-type activities (water utility) | 20% | 1,200,000 |\n| **Total pension liability** | | **$6,000,000** |\n\nSo governmental activities report $4,800,000. See [Recognition](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#recognition).",
+      "followups": [
+        "Which plans use the blended discount rate instead?",
+        "Does the general fund report any of this liability?",
+        "How is a non-trust OPEB plan measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01154.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the plan.** It is not administered through a trust meeting the GASB criteria, so GASB 73 applies: Grizzly reports the total pension liability.\n2. **Pick the measurement.** Without plan assets, the municipal bond rate applies to all periods: $6,000,000. The $5,000,000 figure at the 7% expected return does not apply.\n3. **Subtract nothing.** The $1,500,000 reserve is not plan assets; it stays on the county's books as an asset.\n4. **Take the governmental share.** $6,000,000 × 80% = $4,800,000.\n5. **Place the rest.** The water utility's 20%, $1,200,000, goes to the enterprise fund and business-type activities.\n\nThe answer is $4,800,000.\n\nOn the exam, a \"no qualifying trust\" fact settles two things before any arithmetic: the municipal bond rate for every period and no plan assets to subtract. Then apply any split between activities.",
+      "followups": [
+        "What amount goes into total indebtedness?",
+        "How does the county's reserve appear on its statements?",
+        "What would change if the plan had a qualifying trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01154.mcq-explain-choices": 1,
+    "MCQ-BAR-01154.mcq-concept": 1,
+    "MCQ-BAR-01154.mcq-steps": 1
+  }
+}

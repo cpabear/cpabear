@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00152",
+  "hash": "90edc9e9cb72",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00152.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Actual costs against the flexible budget for 22,000 units.\" To judge cost control, compare actual costs with what the actual volume should have cost.\n\n**Actual costs against the static budget for 20,000 units.** The static budget is 20,000 × $15 = $300,000, so this comparison charges the plant manager for the variable cost of 2,000 units that strong demand added. Of the $41,000 gap, 2,000 × $15 = $30,000 is that volume effect.\n\n**The flexible budget for 22,000 units against the static budget.** This difference, $330,000 - $300,000 = $30,000, is the variable cost that 2,000 extra units should cause. It measures volume and says nothing about how well the plant controlled costs.\n\n**Actual cost per unit against last year's actual cost per unit.** Last year's actual cost is history, not a standard, and it may carry last year's inefficiencies into the comparison. Cost control is judged against what this year's output should have cost.\n\n**Actual costs against the flexible budget for 22,000 units.** This is the answer. The flexible budget is 22,000 × $15 = $330,000, and actual costs of $341,000 exceed it by $11,000, unfavorable. That gap reflects spending and efficiency, not volume.\n\nSo the plant manager answers for $11,000 of the $41,000. The other $30,000 came with the extra sales.",
+      "followups": [
+        "Which standard cost variances would explain the $11,000?",
+        "What does the sales volume variance measure here?",
+        "What if the plant had made only 18,000 units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00152.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the core idea of the variance framework: the benchmark decides what a variance means.\n\nA **static budget** is set for the volume planned at the start of the period. When volume changes, variable costs should change with it, so comparing actual costs with the static budget blends two things: the cost of the extra or missing units, and how well the plant spent for the units it made. A **flexible budget** restates the budget for the volume actually achieved, using the budgeted cost behavior, and pulls the two apart:\n\n| Comparison | Sun Bear | Measures |\n|---|---|---|\n| Actual - flexible budget | $341,000 - $330,000 = $11,000 U | Spending and efficiency |\n| Flexible budget - static budget | $330,000 - $300,000 = $30,000 U | Volume |\n| Actual - static budget | $341,000 - $300,000 = $41,000 U | Both together |\n\nThe plant manager controls what each unit costs, not how many units customers buy. So cost control is judged against the flexible budget, 22,000 units × $15 = $330,000. The $11,000 overrun is the plant's to explain, and the materials, labor, and variable overhead variances would show where it came from. See [The Variance Framework](/bar/business-analysis-historical/variance-analysis#the-variance-framework).",
+      "followups": [
+        "How does a flexible budget treat fixed costs?",
+        "What would make the flexible budget variance favorable?",
+        "Why is last year's cost a poor benchmark?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00152.mcq-explain-choices": 1,
+    "MCQ-BAR-00152.mcq-concept": 1,
+    "MCQ-BAR-00152.mcq-remember": 1
+  }
+}

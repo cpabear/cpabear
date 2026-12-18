@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00064",
+  "hash": "c75aaebc6659",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00064.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $23,420: the $21,600 of interest paid during 2026, plus the $1,820 of December 2026 interest in the installment paid early on December 28.\n\n**$21,570.** This counts interest for the periods in 2026, as an accrual-method taxpayer would: $21,600 - $1,850 + $1,820. Bailey uses the cash method, so the $1,850 of December 2025 interest paid on January 1, 2026, is deductible in 2026, the year it was paid. Paying interest for a past period is not prepaying it.\n\n**$21,600.** This counts only the 12 payments made on their due dates. The January 1, 2027, installment was paid on December 28, 2026, and its $1,820 is interest for December 2026, a period within the year, so it is deductible in 2026.\n\n**$23,420.** This is the answer: $21,600 + $1,820. The principal in each installment is never deductible.\n\n**$25,235.** This also deducts the $1,815 in the February installment. That interest is for January 2027, so paying it in December is prepaying it, and a cash-method taxpayer deducts prepaid interest in the period it covers: 2027.\n\nMortgage interest is paid in arrears, so paying the next installment early moves one month of interest into the year, once. A second early installment covers next year's interest and stays in next year. The loan bought Bailey's home and is under the debt limit, so all the interest is qualified residence interest.",
+      "followups": [
+        "Why is the December 2025 interest deductible in 2026?",
+        "What if Bailey paid the February installment in January?",
+        "Does this help a client who takes the standard deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00064.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a cash-method taxpayer deducts mortgage interest. The general rule is simple: interest is deductible when paid. The exception is **prepaid interest**: interest paid in advance is deducted over the periods it covers, so paying next year's interest in December earns nothing this year.\n\nWhat makes mortgage payments tricky is that they are paid **in arrears**. The installment due on the first of a month covers the interest for the month before.\n\n| Interest | Covers | Paid | Deductible in |\n|---|---|---|---|\n| 12 installments, January 1 to December 1, 2026 ($21,600) | December 2025 to November 2026 | During 2026 | 2026 |\n| January 1, 2027, installment ($1,820) | December 2026 | December 28, 2026 | 2026 |\n| February 1, 2027, installment ($1,815) | January 2027 | December 28, 2026 | 2027 |\n\nInterest for an earlier period that is paid this year is deductible this year, because it was not paid in advance. Interest for a later period is prepaid. Bailey's 2026 deduction is $21,600 + $1,820 = $23,420.\n\nThe planning point: paying the January installment by December 31 moves one month of interest into the current year, once, and it helps only a client who itemizes. See [Prepaid Interest and Points](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#prepaid-interest-and-points).",
+      "followups": [
+        "Why can't Bailey prepay a whole year's interest?",
+        "How are points on a home purchase loan treated?",
+        "Can Bailey repeat this move next December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00064.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the payments made on schedule.** The 12 installments from January 1 through December 1, 2026, included $21,600 of interest, all paid in 2026. The $1,850 for December 2025 counts too: it was paid in 2026 for a past period, so it is not prepaid.\n2. **Look at the January 1, 2027, installment.** Paid December 28, 2026; its $1,820 of interest is for December 2026, a period within the year. Deductible in 2026.\n3. **Look at the February 1, 2027, installment.** Its $1,815 is for January 2027, so it is prepaid interest, deductible in 2027.\n4. **Drop the principal.** The $900 of principal in each early installment is never deductible.\n5. **Add.** $21,600 + $1,820 = $23,420.\n\nAnswer: $23,420.\n\nOn the exam, label each interest amount with the month it covers. Interest for past or current periods counts in the year paid; interest for future periods waits.",
+      "followups": [
+        "Is the $1,815 lost or only deferred?",
+        "Would the answer change for an accrual-method taxpayer?",
+        "What if Bailey paid only the January installment early?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00064.mcq-explain-choices": 1,
+    "MCQ-TCP-00064.mcq-concept": 1,
+    "MCQ-TCP-00064.mcq-steps": 1
+  }
+}

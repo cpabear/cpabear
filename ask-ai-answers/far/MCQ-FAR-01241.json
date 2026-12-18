@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01241",
+  "hash": "b75f690f9085",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01241.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no effect on stockholders' equity and a decrease in liabilities. A cash dividend reduces equity on the declaration date, when it becomes a liability; the payment only settles that liability.\n\n**No effect; decrease.** This is the answer. On January 10, Year 3, Bear debits dividends payable and credits cash for $200,000 (400,000 × $0.50). Assets and liabilities fall together, and equity does not change.\n\n**Decrease; no effect.** This records the dividend when it is paid, as if nothing happened at declaration. The board's declaration on December 1, Year 2, already debited retained earnings and credited dividends payable.\n\n**Decrease; decrease.** This charges retained earnings a second time. Retained earnings absorbed the $200,000 at declaration; the payment does not touch equity again.\n\n**No effect; no effect.** This treats the payment date like the record date. The record date, December 20, only fixes who will be paid and needs no entry, but the payment moves cash and clears the liability.\n\n| Date | Entry | Equity | Liabilities |\n|---|---|---|---|\n| Declaration, Dec 1, Year 2 | Debit retained earnings, credit dividends payable | Decrease | Increase |\n| Record, Dec 20, Year 2 | None | No effect | No effect |\n| Payment, Jan 10, Year 3 | Debit dividends payable, credit cash | No effect | Decrease |",
+      "followups": [
+        "What liability does Bear report at December 31, Year 2?",
+        "How would a property dividend change these entries?",
+        "Do treasury shares receive the dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01241.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a cash dividend affects the financial statements. A dividend is not owed until the board declares it, but once declared it is an obligation to stockholders, so the accounting hangs on the declaration date rather than the payment date.\n\nThe rule: three dates matter.\n\n- **Declaration date:** the board declares the dividend. Debit retained earnings and credit dividends payable. Equity falls and a liability arises.\n- **Record date:** determines which stockholders receive the dividend. No entry.\n- **Payment date:** cash is distributed. Debit dividends payable and credit cash. The liability is settled.\n\nApplied to Bear: on December 1, Year 2, the declaration reduced retained earnings and created $200,000 of dividends payable (400,000 × $0.50), which Bear reports as a liability at December 31, Year 2. On January 10, Year 3, the payment reduces cash and dividends payable by $200,000. Stockholders' equity was already reduced at declaration, so the payment has no effect on it, and total liabilities decrease.\n\nThe chapter lays out the three dates in [Cash Dividends](/far/equity/stockholders-equity#cash-dividends).",
+      "followups": [
+        "How is a stock dividend distributable reported before distribution?",
+        "When is a dividend liquidating rather than from earnings?",
+        "Are dividends in arrears a liability before declaration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01241.mcq-explain-choices": 1,
+    "MCQ-FAR-01241.mcq-concept": 1,
+    "MCQ-FAR-01241.mcq-remember": 1
+  }
+}

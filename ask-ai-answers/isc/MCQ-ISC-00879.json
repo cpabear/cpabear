@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00879",
+  "hash": "4357c37b8ec4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00879.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is so each address is updated in one place only. Operational databases are normalized so that each fact is stored, and updated, in one place.\n\n**So large queries can summarize years of orders quickly.** This is the goal of a data warehouse's design, which is often denormalized, as in a star schema, so that queries need fewer joins. Storing each address once and referring to it by key adds a join for any query that needs the address, so it does not make large summaries faster.\n\n**So each address is updated in one place only.** This is the answer. Grizzly's database serves many clerks entering and updating small transactions at once, the work of online transaction processing. Because the address sits in one row of the Customers table, a change touches one row, and no other copy can be left out of date.\n\n**So data from the ERP and CRM systems is combined.** Integrating data from many systems is the job of a data warehouse. An operational database holds mostly current data from the one system it serves.\n\n**So history is kept as data is loaded in batches.** Batch loads of historical data that users do not edit describe a warehouse. An operational database changes constantly, as transactions occur.\n\n| | Operational database (OLTP) | Data warehouse (OLAP) |\n|---|---|---|\n| Typical work | Many small inserts and updates | Large read-only queries |\n| Design | Normalized | Often denormalized, as in a star schema |\n| Data | Mostly current, from one system | Historical, integrated from many systems |\n| Changes | Constantly, as transactions occur | Loaded in batches |",
+      "followups": [
+        "Why should analysts not query the operational database directly?",
+        "Why can a warehouse accept repeated data?",
+        "How does a star schema reduce the number of joins?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00879.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why operational databases and data warehouses are designed differently.\n\nOperational databases are the databases behind the ERP, CRM, and other systems that run the business. They are built for online transaction processing (OLTP): many users entering and updating small transactions at the same time, such as one sales order or one payment, quickly and reliably. To keep those updates safe, their tables are normalized so that each fact is stored, and updated, in one place.\n\nData warehouses are built for online analytical processing (OLAP): fewer users running large read-only queries over historical data integrated from many systems. Their data is loaded in batches and not edited by users, so they can afford to repeat data, often in a denormalized star schema, to make queries faster.\n\nApplied to Grizzly: 150 clerks enter and update orders and payments at the same time, a classic OLTP workload. Storing each customer's address once, with orders referring to it by CustomerID, means that when a customer moves, one row changes, and no stale copy can remain anywhere else. The other choices describe a warehouse's goals: fast summaries of years of data, integration across systems, and history loaded in batches. The two years of orders the system keeps do not change the reason for the design.\n\nSee [Operational Databases and Data Warehouses](/isc/data-management#operational-databases-and-data-warehouses).",
+      "followups": [
+        "What happens when analysis runs on the operational database?",
+        "Why is a warehouse usually less current?",
+        "How does a star schema differ from a normalized design?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00879.mcq-explain-choices": 1,
+    "MCQ-ISC-00879.mcq-concept": 1
+  }
+}

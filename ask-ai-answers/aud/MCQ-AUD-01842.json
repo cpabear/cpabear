@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01842",
+  "hash": "5deb65f5659a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01842.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is February 9, Year 3. A compilation report is dated as of the date the accountant completed the compilation procedures, and Birch & Burrow finished reading the statements and the other required procedures that day.\n\n**December 31, Year 2.** This is the balance sheet date, the end of the period the statements cover. The report speaks as of the date the accountant finished its work, which comes weeks later.\n\n**January 20, Year 3.** This is when Polar's bookkeeper delivered the trial balance, the start of the work. On that date the accountant had not yet read the statements, so the compilation procedures were not complete.\n\n**February 9, Year 3.** This is the answer. The accountant completed the compilation procedures, including reading the statements to consider whether they are appropriate in form and free from obvious material misstatement, on this date, so the report carries it.\n\n**March 2, Year 3.** This is when Polar delivered the statements and the report to its bank. The report's date marks the end of the accountant's work, not the day the client hands the report to a user.\n\nManagement's election to omit substantially all disclosures adds a paragraph to the report saying so, but it has no effect on the date. The report also needs no title, unlike a review report, which must include the word \"independent\" in its title.",
+      "followups": [
+        "How is a review report's date set instead?",
+        "Who signs the compilation report, and what else appears there?",
+        "What if Polar's statements included all required disclosures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01842.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the elements of the compilation report, and in particular how it is dated.\n\nThe idea: a compilation report is short because the accountant gives no assurance. It tells users who is responsible for the statements, what the accountant did and did not do, and when the work ended.\n\nThe rule: the compilation report must include a statement that management is responsible for the financial statements, identification of the statements, a statement that the compilation was performed in accordance with SSARSs, and a statement that the accountant did not audit or review the statements, was not required to verify the information provided by management, and does not express an opinion, a conclusion, or any assurance. It ends with the accountant's or firm's signature, the city and state, and the date, which is the date the accountant completed the compilation procedures. A title is not required. If management elects to omit substantially all disclosures, the report adds a paragraph saying so.\n\nApplied to Polar: Birch & Burrow completed its compilation procedures on February 9, Year 3, so the report is dated February 9, Year 3. The balance sheet date, the date the trial balance arrived, and the date Polar sent the report to its bank are other events. Because Polar's management omitted substantially all disclosures, the report also includes the paragraph about that election.\n\nSee [The Compilation Report](/aud/attestation-and-review-engagements/accounting-and-review-services#the-compilation-report).",
+      "followups": [
+        "Does a compilation report need a title?",
+        "What changes in the report if the accountant is not independent?",
+        "Does a compilation report describe the procedures performed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01842.mcq-explain-choices": 1,
+    "MCQ-AUD-01842.mcq-concept": 1
+  }
+}

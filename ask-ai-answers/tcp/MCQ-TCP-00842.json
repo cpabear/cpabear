@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00842",
+  "hash": "dea57e329d19",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00842.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. The required annual payment is the lesser of 90% of the current year's tax or 100% of the prior year's (110% when prior-year AGI exceeded $150,000), and withholding counts toward it.\n\n**$6,000.** This is the answer. Ninety percent of the 2027 tax is $54,000. Because 2026 AGI was $400,000, the prior-year test is 110% × $80,000 = $88,000. The lesser is $54,000. Withholding of $30,000 covers part of it, leaving $24,000, or $6,000 a quarter.\n\n**$7,500.** This aims at the whole 2027 tax: ($60,000 - $30,000) ÷ 4 = $7,500. An individual needs only 90% of the current year's tax, $54,000, to meet the current-year test.\n\n**$13,500.** This divides the $54,000 required annual payment by four but forgets that the $30,000 of withholding counts toward it. Only the $24,000 not covered by withholding has to come from estimated payments.\n\n**$14,500.** This uses the 110% prior-year test: ($88,000 - $30,000) ÷ 4 = $14,500. Prior-year AGI over $150,000 raises the prior-year test from 100% to 110%; it does not force Taylor to use that test. The required annual payment is the lesser amount, and here the current-year test is lower.\n\nTaylor will still owe $60,000 - $30,000 - $24,000 = $6,000 with the 2027 return, but without a penalty. The catch in relying on the 90% test is that it rests on a projection: if 2027 income turns out higher, the installments may fall short.",
+      "followups": [
+        "What if Taylor's 2026 AGI had been $140,000?",
+        "When are the four installments due?",
+        "Could extra December withholding replace the quarterly payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00842.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the required annual payment for an individual's estimated tax, and in particular that the lesser of the two tests controls.\n\nThe idea: an individual whose withholding falls short must pay estimated tax during the year or owe a penalty that works like interest on each late installment. The safe harbors give two ways to know in advance how much is enough.\n\nThe rule: no penalty applies if the tax due after withholding is less than $1,000. Otherwise, the taxpayer must pay, through withholding and estimates, the lesser of\n\n- 90% of the current year's tax, or\n- 100% of the prior year's tax, or 110% if prior-year AGI exceeded $150,000 ($75,000 for married filing separately).\n\nEach installment is 25% of that amount, and withholding is treated as paid evenly through the year.\n\nFor Taylor, 2026 AGI of $400,000 makes the prior-year test 110% × $80,000 = $88,000. But 2027 income fell, so the current-year test is only 90% × $60,000 = $54,000, and the lesser controls. Withholding provides $30,000, so $24,000 must come from estimates, $6,000 a quarter. A falling-income year is when the current-year test pays off; a rising-income year is when the prior-year test does.\n\nSee [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
+      "followups": [
+        "How does the annualized method help with uneven income?",
+        "Does AMT count in the estimated tax computation?",
+        "What if tax due after withholding were under $1,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00842.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute 90% of the current year's tax.** 90% × $60,000 = $54,000.\n2. **Compute the prior-year test.** 2026 AGI of $400,000 exceeded $150,000, so use 110%: 110% × $80,000 = $88,000.\n3. **Take the lesser.** Required annual payment: $54,000.\n4. **Subtract withholding.** $54,000 - $30,000 = $24,000.\n5. **Divide into installments.** $24,000 ÷ 4 = $6,000.\n\nEach quarterly payment is $6,000. On the exam, compute both safe harbors every time and take the lesser, even for a high-income client.",
+      "followups": [
+        "What if the 2027 tax were $100,000 instead?",
+        "How much will Taylor owe with the 2027 return?",
+        "Is the penalty figured separately for each installment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00842.mcq-explain-choices": 1,
+    "MCQ-TCP-00842.mcq-concept": 1,
+    "MCQ-TCP-00842.mcq-steps": 1
+  }
+}

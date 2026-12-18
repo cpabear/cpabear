@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00934",
+  "hash": "ec737d1a82b4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00934.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,500. `COALESCE` returns the first of its arguments that is not NULL, and `SUM` ignores any row where the result is still NULL.\n\n**NULL.** This assumes shipment 3, which has neither cost, makes the whole total NULL. `COALESCE` does return NULL for shipment 3, since both of its arguments are NULL, but `SUM` skips NULLs and adds the other three results.\n\n**$1,700.** This adds only the actual costs, $1,200 + $500, as `SUM(ActualCost)` would. `COALESCE` falls back to the estimate when the actual cost is missing, so shipment 2 contributes its $800 estimate.\n\n**$2,400.** This takes the estimate wherever there is one: $1,000 + $800 + $600. `COALESCE` checks its arguments in the order written and stops at the first value present, so for shipments 1 and 4 the actual cost wins.\n\n**$2,500.** This is the answer. Shipment 1 gives $1,200 (actual), shipment 2 gives $800 (estimate), shipment 3 gives NULL, and shipment 4 gives $500 (actual): $1,200 + $800 + $500 = $2,500.\n\nThe total is right as SQL defines it, but incomplete as a freight figure: shipment 3 contributes nothing, and the result shows no sign of it. A reviewer would list the rows with `WHERE ActualCost IS NULL AND EstimatedCost IS NULL` and find out what shipment 3 cost.",
+      "followups": [
+        "What would COALESCE(ActualCost, EstimatedCost, 0) return here?",
+        "How do ISNULL and NVL compare with COALESCE?",
+        "Why does ActualCost + 100 return NULL for shipment 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00934.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests `COALESCE` and how a NULL that survives it behaves inside an aggregate. The idea: `COALESCE` lets you say \"use this value, and if it is missing, use that one instead.\"\n\nThe rules:\n\n- `COALESCE` returns the first of its arguments that is not NULL, checking them in the order written. If every argument is NULL, it returns NULL.\n- Aggregate functions other than `COUNT(*)`, including `SUM`, ignore NULLs, so a row whose value is NULL simply drops out of the total, with no error.\n- A replacement is only as good as what it means. The chapter's advice is to replace a NULL only when the replacement means what the procedure needs.\n\nApplied to Kodiak's shipments, `COALESCE(ActualCost, EstimatedCost)` prefers the carrier's bill and falls back to the estimate: shipment 1 gives $1,200, shipment 2 gives $800, shipment 4 gives $500, and shipment 3, with nothing recorded, gives NULL. `SUM` adds the three values and skips the NULL: $2,500.\n\nSo the query works as written, but the freight total silently leaves out shipment 3. Adding 0 as a third argument would hide the problem rather than solve it, because the shipment surely cost something. See [NULL in Calculations and COALESCE](/isc/data-management/sql-queries#null-in-calculations-and-coalesce).",
+      "followups": [
+        "When is replacing a NULL with zero appropriate?",
+        "How does AVG change when COALESCE turns NULL into 0?",
+        "How can I count shipments missing both costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00934.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Work out `COALESCE` row by row.** Take the actual cost if there is one, otherwise the estimate.\n   - Shipment 1: actual cost, $1,200.\n   - Shipment 2: actual cost NULL, so the estimate, $800.\n   - Shipment 3: both NULL, so NULL.\n   - Shipment 4: actual cost, $500.\n2. **Apply `SUM`, skipping NULLs.** $1,200 + $800 + $500 = $2,500. Shipment 3 drops out.\n3. **Check what was dropped.** One shipment has no cost of either kind, so the $2,500 understates freight by whatever shipment 3 cost.\n\nThe query returns $2,500. On the exam, compute the expression for each row first, then aggregate, remembering that `SUM` skips the NULL results.",
+      "followups": [
+        "What would SUM(EstimatedCost) return?",
+        "How would COUNT(*) and COUNT(ActualCost) differ here?",
+        "What if the two arguments were in the opposite order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00934.mcq-explain-choices": 1,
+    "MCQ-ISC-00934.mcq-concept": 1,
+    "MCQ-ISC-00934.mcq-steps": 1
+  }
+}

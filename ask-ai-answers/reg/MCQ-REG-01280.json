@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01280",
+  "hash": "eddbf9f05e55",
+  "answers": [
+    {
+      "id": "MCQ-REG-01280.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Ben for the QSST's share and the ESBT itself for the ESBT's share. For each kind of trust allowed to hold S stock, the Code names who is treated as the shareholder, and that decides who is taxed.\n\n**Ben; each of the three grandchildren.** The first half is right, but the second treats the ESBT as if it passed its income out to its beneficiaries the way a QSST does. The grandchildren matter for counting: each potential current beneficiary of an ESBT counts toward the 100-shareholder limit. The tax on the ESBT's share falls on the trust itself.\n\n**The QSST itself; the ESBT itself.** The second half is right, but a QSST is not taxed as a separate holder of the stock. Its one income beneficiary elects QSST treatment and reports the S corporation's items as if he owned the stock.\n\n**The QSST itself; each of the three grandchildren.** This reverses both rules. It taxes the QSST the way an ESBT is taxed and the ESBT's beneficiaries the way a QSST's beneficiary is taxed.\n\n**Ben; the ESBT itself.** This is the answer. Ben, the QSST's only income beneficiary, is a U.S. citizen who receives all of the trust's income currently and has elected, so he reports Panda's items on his own return. The ESBT, which has several possible beneficiaries and accumulates income, pays tax on its share of Panda's income at the highest rate that applies to trusts.\n\n| Trust | Treated as the shareholder | Who is taxed on the S income |\n|---|---|---|\n| QSST | The one income beneficiary | The beneficiary |\n| ESBT | The trust, with each potential current beneficiary counted toward the limit | The trust, at the highest rate for trusts |",
+      "followups": [
+        "How many shareholders do Panda's two trusts count as?",
+        "Could a nonresident alien be one of the ESBT's beneficiaries?",
+        "What happens to S stock a trust receives under a will?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01280.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how trusts that own S corporation stock are taxed. A trust is a separate taxpayer, so if any trust could hold S stock, the shareholder rules could be sidestepped. The Code allows only a few kinds of trust and, for each, says who is treated as the shareholder.\n\nThe two elective trusts work differently:\n\n- A **qualified subchapter S trust (QSST)** has one income beneficiary, a U.S. citizen or resident, and must distribute all of its income to that beneficiary currently. The beneficiary elects QSST treatment and reports the S corporation's items as if he or she owned the stock.\n- An **electing small business trust (ESBT)** suits a trust with several beneficiaries or one that accumulates income. Its trustee makes the election, and the trust itself pays tax on its share of the S corporation's income at the highest rate that applies to trusts. For the 100-shareholder limit, each potential current beneficiary counts.\n\nApplied to Panda: Ben is the QSST's only income beneficiary, a U.S. citizen, and has elected, so he is taxed on the QSST's share. The ESBT may pay income to any of three grandchildren and keeps what it does not pay out, the case an ESBT is built for, so the trust pays the tax on its share. The grandchildren count as three shareholders toward the limit, but the trust, not they, pays the tax on Panda's income.\n\nThe chapter's [Trusts as shareholders](/reg/taxation-of-entities/s-corporation#trusts-as-shareholders) section has a table of each trust and who is treated as the shareholder.",
+      "followups": [
+        "Who makes the ESBT election, the trustee or the beneficiaries?",
+        "Can a QSST have two income beneficiaries?",
+        "Is a revocable living trust an eligible shareholder?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01280.mcq-explain-choices": 1,
+    "MCQ-REG-01280.mcq-concept": 1
+  }
+}

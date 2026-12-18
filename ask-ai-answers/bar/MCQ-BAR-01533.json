@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01533",
+  "hash": "7b629b9fd79d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01533.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Bear would face a severe economic penalty for not repaying. Under ASC 730-20, the written terms do not settle a funding arrangement: Bear is presumed to owe the funds when surrounding conditions make it probable that it will repay regardless of the outcome.\n\n**Early stage of research.** This reverses one of the conditions. The presumption arises when the company had essentially completed the project before entering into the arrangement, because then the funders bear little real risk. Research at an early stage leaves the risk of failure with the funders.\n\n**Bear expects the adhesive to succeed.** Repayment that depends on success is the very arrangement in which the funders bear the risk. However likely success looks, repayment still depends on it, so this does not make repayment probable regardless of the outcome.\n\n**Severe economic penalty for not repaying.** This is the answer. A penalty serious enough that, in the normal course of business, Bear would probably choose to repay rather than bear it means the funders' risk is not genuine. Bear is presumed to have an obligation, which only substantial evidence to the contrary can overcome.\n\n**Repaid from royalties on adhesive sales.** Royalties are paid only if the adhesive sells, so they tie repayment to success and leave the risk with the investors. That fits an arrangement in which Bear performs R&D for the investors.\n\nIf the presumption applies, Bear records the $900,000 as a liability and charges its R&D costs to expense as incurred. The other conditions that create the presumption are an indicated intent to repay regardless of the outcome and a significant related party relationship with the funders.",
+      "followups": [
+        "What entry does Bear make when it receives the funds?",
+        "How is the arrangement accounted for if no presumption applies?",
+        "Can the presumption of repayment be overcome?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01533.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a company is presumed to repay R&D funding even though the agreement says it repays only if the project succeeds.\n\n**The idea.** In an R&D funding arrangement, the key question is who bears the risk that the project fails. If the company must repay regardless, the funding is a borrowing. If the funders are repaid only on success, the company is performing R&D for them. But a contract can say the funders bear the risk while the facts make repayment all but certain, so ASC 730-20 looks at substance.\n\n**The rule.** The company is presumed to have an obligation to repay when surrounding conditions make it probable that it will repay regardless of the outcome, such as when:\n\n1. it has indicated that it intends to repay all or part of the funds regardless of the outcome;\n2. it would suffer a severe economic penalty if it did not repay;\n3. a significant related party relationship exists with the funders when it enters into the arrangement; or\n4. it has essentially completed the project before entering into the arrangement.\n\nOnly substantial evidence to the contrary overcomes the presumption.\n\n**Applied here.** A severe economic penalty for not repaying would lead Bear to repay whatever happens, so Bear would record the $900,000 as a liability and expense its R&D costs as incurred. An early-stage project, Bear's own optimism, and repayment through royalties all leave the risk with the investors.\n\nSee [When Repayment Is Presumed](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#when-repayment-is-presumed).",
+      "followups": [
+        "What counts as a significant related party relationship?",
+        "What if Bear had essentially completed the adhesive already?",
+        "Are Bear's costs R&D expense if no presumption applies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01533.mcq-explain-choices": 1,
+    "MCQ-BAR-01533.mcq-concept": 1
+  }
+}

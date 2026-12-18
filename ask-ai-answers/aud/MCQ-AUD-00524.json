@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00524",
+  "hash": "bea6719b34c7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00524.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 50 days. Days' sales in receivables is year-end accounts receivable divided by average daily credit sales, and each year's receivables go with that same year's sales.\n\n**25 days.** This divides Year 1 receivables of $300,000 by Year 2 daily credit sales of $12,000. It mixes the years: the Year 2 ratio needs the receivables at December 31, Year 2.\n\n**30 days.** This is the Year 1 ratio: $3,650,000 ÷ 365 = $10,000 a day, and $300,000 ÷ $10,000 = 30 days. It is the right formula applied to the wrong year, though it is the figure the auditor compares Year 2 with.\n\n**50 days.** This is the answer. Year 2 average daily credit sales are $4,380,000 ÷ 365 = $12,000, and $600,000 ÷ $12,000 = 50 days.\n\n**60 days.** This divides Year 2 receivables of $600,000 by Year 1 daily credit sales of $10,000, mixing the years the other way.\n\nThe 35% gross margin is there to distract. The ratio uses only credit sales and receivables, so cost of goods sold and margin play no part.\n\nThe jump from 30 to 50 days is what matters in planning. Receivables doubled while credit sales rose only 20% ($4,380,000 ÷ $3,650,000 = 1.2), so customers are taking much longer to pay or some receivables may not be real. That points the auditor toward the existence and valuation of receivables and the occurrence of revenue.",
+      "followups": [
+        "How would fictitious credit sales change this ratio?",
+        "What if Grizzly had lengthened its credit terms in Year 2?",
+        "Which procedures respond to a rising days' sales ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00524.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests days' sales in receivables, one of the ratios that pays off in planning because the auditor knows which way a misstatement would push it.\n\nIn plain English, the ratio tells how many days of credit sales are still uncollected at year-end. The rule:\n\n- Average daily credit sales = credit sales ÷ 365\n- Days' sales in receivables = year-end accounts receivable ÷ average daily credit sales\n\nFictitious credit sales and accounts that will never be collected both swell receivables relative to sales, so the ratio rises. A rise with no change in credit terms or customers points the auditor toward the existence and valuation of receivables and the occurrence of revenue.\n\nGrizzly's figures:\n\n| Item | Year 1 | Year 2 |\n|---|---:|---:|\n| Credit sales | $3,650,000 | $4,380,000 |\n| Average daily credit sales | $10,000 | $12,000 |\n| Year-end accounts receivable | $300,000 | $600,000 |\n| Days' sales in receivables | 30 days | 50 days |\n\nReceivables doubled while credit sales grew 20%, so the ratio climbed from 30 to 50 days. At this stage the ratio does not prove a misstatement; it tells the auditor where to plan more work, such as confirmations, the allowance for credit losses, and revenue cutoff.\n\nThe answer is 50 days, Year 2 receivables over Year 2 daily credit sales. See [Ratios That Point to Misstatements](/aud/audit-evidence-and-procedures/analytical-procedures#ratios-that-point-to-misstatements).",
+      "followups": [
+        "How does inventory turnover point to misstatements?",
+        "Why use credit sales rather than total sales?",
+        "Is this ratio precise enough to be substantive evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00524.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the formula.** Days' sales in receivables = year-end accounts receivable ÷ average daily credit sales.\n2. **Compute Year 2 daily credit sales.** $4,380,000 ÷ 365 = $12,000 a day.\n3. **Take Year 2's year-end receivables.** The question says to use year-end receivables, so use $600,000 at December 31, Year 2, not an average of the two years.\n4. **Divide.** $600,000 ÷ $12,000 = 50 days.\n5. **Check against Year 1.** $3,650,000 ÷ 365 = $10,000, and $300,000 ÷ $10,000 = 30 days. The ratio rose by 20 days, which is the signal the auditor follows up.\n6. **Leave out the margin.** The 35% gross margin is not part of the ratio.\n\nThe answer is 50 days.\n\nOn the exam, pair each year's receivables with that same year's sales. Two of the wrong amounts, 25 and 60 days, come from crossing the years.",
+      "followups": [
+        "What would the ratio be using average receivables?",
+        "Does a rising ratio prove receivables are misstated?",
+        "Which assertions does a higher ratio point to?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00524.mcq-explain-choices": 1,
+    "MCQ-AUD-00524.mcq-concept": 1,
+    "MCQ-AUD-00524.mcq-steps": 1
+  }
+}

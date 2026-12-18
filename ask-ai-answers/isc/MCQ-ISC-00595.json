@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00595",
+  "hash": "d347c45af6e8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00595.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to select qualifying alerts from the SIEM and trace each to a ticket. To show that nothing went unrecorded, the CPA has to start from the population that should have been recorded and look for each item in the log.\n\n**Select tickets from the incident log and trace each to its SIEM alert.** This runs in the wrong direction for the question asked. Starting from the log shows that recorded incidents came from real alerts, so it tests whether what is in the log is valid. An alert that never became a ticket is not in the log, so it can never be selected this way.\n\n**Recompute the severity rating of each ticket.** This tests whether recorded incidents were classified correctly under the plan's severity criteria. Like the first choice, it works only on what is already in the log and cannot find incidents that were never recorded.\n\n**Ask the response team lead whether any qualifying alerts went unlogged.** Inquiry alone is weak evidence, and the person asked would not know about alerts that slipped past unnoticed. The CPA needs records showing that each qualifying alert reached the log.\n\n**Select qualifying alerts from the SIEM and trace each to a ticket.** This is the answer. The SIEM alerts that met the plan's incident criteria are the source population. Tracing each to the incident log tests completeness: an alert with no ticket is exactly the kind of gap the CPA is looking for. For any such alert, the CPA asks why, and whether the incident still received the response the plan requires.",
+      "followups": [
+        "What does tracing from the log to the alerts test?",
+        "What should the CPA do with an alert that has no ticket?",
+        "How does this test help when no incidents occurred?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00595.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the direction of a test decides what it can find.\n\nThe idea in plain English: a test cannot find something missing by looking only at what is there. If the question is whether every qualifying event was recorded, the test has to start outside the record, from the place the events come from, and check that each one made it in.\n\n| Direction | Starts from | Tests | Can find |\n|---|---|---|---|\n| Source to log | Qualifying SIEM alerts | Completeness: every qualifying alert was recorded | Alerts that never became tickets |\n| Log to source | Tickets in the incident log | Validity: every recorded incident is real | Tickets with no underlying alert |\n\nPolar's plan requires every SIEM alert that meets its incident criteria to be recorded as a ticket and classified by severity. The CPA wants evidence that no qualifying alert went unrecorded, which is a completeness question. So the CPA selects qualifying alerts from the SIEM, the source population, and traces each to a ticket in the incident log. Starting from the log, or recomputing the ratings of logged tickets, can only examine what was recorded, and inquiry alone is weak.\n\nThe same direction matters when an entity reports no incidents at all: an empty log may mean incidents went unrecognized or unrecorded, so the auditor confirms it by starting from the SIEM's alerts. See [Testing Whether the Entity Followed Its Plan](/isc/confidentiality-privacy-and-incident-response/incident-response#testing-whether-the-entity-followed-its-plan).",
+      "followups": [
+        "Which procedure tests whether incidents were classified correctly?",
+        "What if a qualifying alert has no ticket?",
+        "How does the auditor confirm an empty incident log?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00595.mcq-explain-choices": 1,
+    "MCQ-ISC-00595.mcq-concept": 1,
+    "MCQ-ISC-00595.mcq-remember": 1
+  }
+}

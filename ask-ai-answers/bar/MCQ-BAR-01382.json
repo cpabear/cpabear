@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01382",
+  "hash": "1b3309a15432",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01382.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $230,000. EBIT must cover the interest plus the pretax equivalent of the preferred dividends, which is the dividends divided by (1 - T).\n\n**$150,000.** This covers the interest only. At $150,000 of EBIT, pretax income and net income are zero, and nothing is left for the $60,000 of preferred dividends, which come ahead of anything for the common shareholders.\n\n**$195,000.** This adds $60,000 × 0.75 = $45,000 for the preferred dividends, which runs the tax adjustment the wrong way. Preferred dividends are paid from after-tax income, so covering them takes more pretax earnings than the dividends, not less.\n\n**$210,000.** This adds the $60,000 of preferred dividends as if they were deductible like interest. Check it: pretax income would be $210,000 - $150,000 = $60,000, tax $15,000, and net income $45,000, which falls $15,000 short of the dividends.\n\n**$230,000.** This is the answer. The pretax equivalent of the preferred dividends is $60,000 ÷ 0.75 = $80,000, so EBIT must cover $150,000 + $80,000 = $230,000. At that level, pretax income is $80,000, tax is $20,000, and net income of $60,000 exactly pays the preferred dividends, leaving zero for common.\n\nThis amount is where the denominator of the chapter's DFL formula with preferred stock, EBIT - interest - preferred dividends ÷ (1 - T), reaches zero. Below $230,000 of EBIT, EPS is negative. The 300,000 common shares do not affect it.",
+      "followups": [
+        "What is Sloth's DFL at EBIT of $460,000?",
+        "Why do preferred dividends add financial leverage?",
+        "What if Sloth's tax rate were 20%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01382.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests financial leverage with preferred stock, and in particular how to put preferred dividends on the same pretax footing as interest.\n\nThe idea: interest and preferred dividends are both fixed charges that come ahead of the common shareholders. They differ in where they fall in the income statement. Interest is deducted before income tax. Preferred dividends are paid out of after-tax income, so the company must first earn enough to pay its tax and still have the dividends left.\n\nThe rule: the pretax equivalent of preferred dividends is preferred dividends ÷ (1 - T). With a 25% tax rate, each $1 of preferred dividends needs $1.33 of pretax earnings. The chapter's DFL formula uses that amount: DFL = EBIT ÷ [EBIT - interest - preferred dividends ÷ (1 - T)].\n\nApplied to Sloth: the pretax equivalent of the $60,000 of preferred dividends is $60,000 ÷ 0.75 = $80,000. Earnings available to common shareholders are zero when EBIT just covers the fixed charges on a pretax basis: $150,000 + $80,000 = $230,000. That is the point at which the DFL denominator reaches zero, which is why leverage is so strong near it: a small change in EBIT there is a huge percentage change in EPS.\n\nSee [Financial Leverage with Preferred Stock](/bar/business-analysis-prospective/capital-structure#financial-leverage-with-preferred-stock).",
+      "followups": [
+        "How does the number of shares affect DFL?",
+        "Why is interest not grossed up the same way?",
+        "How does preferred stock compare with debt as a source?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01382.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the fixed charges.** Interest of $150,000, paid before tax, and preferred dividends of $60,000, paid after tax.\n2. **Gross up the preferred dividends.** $60,000 ÷ (1 - 0.25) = $60,000 ÷ 0.75 = $80,000 of pretax earnings.\n3. **Add the pretax charges.** $150,000 + $80,000 = $230,000.\n4. **Check with an income statement.** EBIT $230,000 - interest $150,000 = pretax income $80,000. Tax at 25% is $20,000, so net income is $60,000. Less preferred dividends of $60,000 leaves $0 for common.\n\nEBIT must be $230,000. On the exam, divide preferred dividends by (1 - T), never multiply, and prove the answer with a quick income statement.",
+      "followups": [
+        "What is Sloth's EPS at EBIT of $530,000?",
+        "How does this amount relate to the DFL formula?",
+        "What if Sloth had no preferred stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01382.mcq-explain-choices": 1,
+    "MCQ-BAR-01382.mcq-concept": 1,
+    "MCQ-BAR-01382.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01868",
+  "hash": "70eadee188e4",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01868.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $850,000. Bruin counts the direct grant and its expenditures under the state's subaward, because it is a subrecipient there, but not the fees from Bear County, because it is a contractor there.\n\n**$200,000.** This counts only the grant Bruin received directly from a federal agency. Federal awards also include awards received as a subrecipient through a pass-through entity, such as the state, so the $650,000 spent under the subaward counts too.\n\n**$500,000.** This reverses the two roles: $200,000 + $300,000. Under the state's subaward, Bruin selects the participants and must follow the program's compliance requirements, the marks of a subrecipient. Under Bear County's agreement, Bruin sells training services it provides to many organizations, the marks of a contractor. The subaward counts and the fees do not, not the other way around.\n\n**$850,000.** This is the answer: $200,000 + $650,000. The direct grant and the subrecipient expenditures are federal awards expended.\n\n**$1,150,000.** This adds the $300,000 of fees. Payments an organization earns as a contractor, selling goods or services under someone else's award, are not federal awards to it, even though the money started as a federal grant.\n\n| Activity | Bruin's role | Counts for Bruin? |\n|---|---|---|\n| Direct federal grant | Recipient | Yes, $200,000 |\n| State subaward | Subrecipient | Yes, $650,000 |\n| Bear County training fees | Contractor | No |\n\nWith $850,000 of federal awards expended, Bruin is below the $1,000,000 threshold and needs no single audit this year. Bear County, as the entity spending the grant, counts the $300,000 it paid Bruin as an expenditure of its own award.",
+      "followups": [
+        "Who decides whether Bruin is a subrecipient or a contractor?",
+        "Does the state count the $650,000 it passed to Bruin?",
+        "Can the form of the agreement settle the classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01868.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a subrecipient and a contractor, and what each counts toward the single audit threshold.\n\nThe idea: when federal money passes from one organization to another, it stays a federal award only if the receiving organization carries out part of the program. An organization that simply sells goods or services is paid for them, and the payment is ordinary revenue.\n\nThe rule: a subrecipient determines who is eligible, has its performance measured against the program's objectives, makes programmatic decisions, and must follow the program's compliance requirements. A contractor provides goods or services in its normal business, to many purchasers, in a competitive environment, and is not subject to the program's requirements. A subrecipient counts what it spends from the subaward as federal awards expended; a contractor counts nothing. The pass-through entity decides which it is, by the substance of the relationship, and one organization can be a subrecipient under one agreement and a contractor under another.\n\nApplied to Bruin: under the state's subaward it selects participants and follows the program's rules, so it is a subrecipient and its $650,000 counts. Under Bear County's agreement it sells training services it offers to many organizations, so it is a contractor and the $300,000 does not count. With the $200,000 direct grant, Bruin has $850,000 of federal awards expended, below the $1,000,000 threshold.\n\nSee [Subrecipients and Contractors](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#subrecipients-and-contractors).",
+      "followups": [
+        "Does Bear County count the fees it paid Bruin?",
+        "What if Bruin decided who qualified for Bear County's training?",
+        "Which characteristics mark a contractor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01868.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each source of federal money.** Direct grant $200,000; state subaward $650,000; training fees from Bear County $300,000.\n2. **Classify Bruin's role under each agreement.** Direct grant: recipient. State subaward: Bruin selects participants and follows the program's compliance requirements, so it is a subrecipient. Bear County fees: Bruin sells services it offers to many organizations, so it is a contractor.\n3. **Keep only the federal awards.** A recipient's and a subrecipient's expenditures count; a contractor's fees do not. Drop the $300,000.\n4. **Add.** $200,000 + $650,000 = $850,000.\n5. **Compare with the threshold.** $850,000 is below $1,000,000, so no single audit is required.\n\nFederal awards expended are $850,000. On the exam, classify the role under each agreement separately before adding anything.",
+      "followups": [
+        "What if $200,000 of the subaward were unspent at year-end?",
+        "How would food commodities from the state be valued?",
+        "How would Bruin count a federal loan program?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01868.mcq-explain-choices": 1,
+    "MCQ-AUD-01868.mcq-concept": 1,
+    "MCQ-AUD-01868.mcq-steps": 1
+  }
+}

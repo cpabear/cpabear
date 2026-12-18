@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01114",
+  "hash": "de8d011ace5b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01114.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Grizzly's statements follow the statutory accounting principles its state insurance department requires, and those principles expense policy acquisition costs immediately, so no asset for the commissions remains at December 31, Year 1.\n\n**$0.** This is the answer. A regulatory basis follows the rules the regulator sets, and statutory accounting principles differ from GAAP in the immediate expensing of policy acquisition costs. All $500,000 of commissions is expensed in Year 1.\n\n**$125,000.** This is the GAAP amortization for October through December: $500,000 × 3/12 = $125,000. It is an expense under GAAP, not an asset under either basis.\n\n**$375,000.** This is the unamortized balance GAAP would report: $500,000 - $125,000 = $375,000, or $500,000 × 9/12. It applies GAAP's deferral, the treatment the stem describes in detail, instead of the regulatory basis Grizzly actually follows.\n\n**$500,000.** This capitalizes the full amount and records no expense at all. Neither basis does that: GAAP would amortize three months' worth, and statutory accounting expenses the commissions when incurred.\n\nThe description of the GAAP treatment is the distraction. It is accurate, but Grizzly's statements are prepared on the regulator's basis, and the question asks what those statements report.",
+      "followups": [
+        "How else do statutory principles differ from GAAP?",
+        "Would the auditor's report on these statements restrict use?",
+        "What if Grizzly gave these statements to the public?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01114.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a regulatory basis means in practice: the statements follow the regulator's rules even where they differ from GAAP.\n\nA regulatory basis is one that a regulatory agency requires entities under its jurisdiction to use. The chapter's main example is insurance: state insurance regulators require insurers to file statements under statutory accounting principles, which differ from GAAP in areas such as the valuation of investments and the immediate expensing of policy acquisition costs. Commissions paid to agents to write new policies are acquisition costs, so statutory accounting does not carry them forward as an asset.\n\n| Basis | $500,000 of commissions paid October 1, Year 1 | Asset at December 31, Year 1 |\n|---|---|---|\n| Statutory (regulatory) | Expensed when incurred | $0 |\n| GAAP | Deferred and amortized over the one-year term: $500,000 × 3/12 = $125,000 expensed in Year 1 | $375,000 |\n\nGrizzly files with its state insurance department under the statutory accounting principles the department requires, so its statements follow the regulatory basis, and the GAAP treatment in the stem does not apply. The full $500,000 is expensed in Year 1, and the asset reported for the commissions is $0. See [Regulatory and Contractual Bases](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#regulatory-and-contractual-bases).",
+      "followups": [
+        "What makes a basis regulatory rather than contractual?",
+        "Do statutory statements need a Basis of Accounting paragraph?",
+        "Must the report describe the statements' purpose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01114.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the framework.** Grizzly files with its state insurance department under the statutory accounting principles the department requires. That is a regulatory basis, so the statements follow the regulator's rules, not GAAP.\n2. **Find the statutory treatment.** Statutory accounting principles expense policy acquisition costs immediately. Commissions paid to agents to write new policies are acquisition costs.\n3. **Apply it.** The $500,000 paid on October 1, Year 1, is expensed in Year 1. Nothing is deferred.\n4. **Read off the asset.** The asset for the commissions at December 31, Year 1, is $0.\n5. **Recognize the GAAP figures.** Under GAAP, three months of the one-year term have passed by December 31: $500,000 × 3/12 = $125,000 of amortization, leaving $500,000 - $125,000 = $375,000 deferred. Neither amount belongs in statutory-basis statements.\n\nGrizzly reports $0.\n\nOn the exam, name the framework before computing anything. A stem that spells out the GAAP treatment in detail is often inviting the wrong basis.",
+      "followups": [
+        "Does a regulatory basis change the audit procedures?",
+        "Which other entities use a regulatory basis?",
+        "How would a GAAP opinion on these statements read?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01114.mcq-explain-choices": 1,
+    "MCQ-AUD-01114.mcq-concept": 1,
+    "MCQ-AUD-01114.mcq-steps": 1
+  }
+}

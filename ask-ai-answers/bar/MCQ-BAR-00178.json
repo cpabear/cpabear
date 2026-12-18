@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00178",
+  "hash": "01cd02dbc7c5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00178.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,400 favorable. The sales price variance is (actual price - budgeted price) × actual quantity sold, computed for each product and added.\n\n**$8,400 favorable.** This is the answer. Granola: 100,000 × ($5.70 - $6.00) = $30,000 U. Trail mix: 96,000 × ($9.40 - $9.00) = $38,400 F. Net, $38,400 - $30,000 = $8,400 F.\n\n**$13,000 favorable.** This applies the price changes to the budgeted pounds: 90,000 × $0.30 = $27,000 U for granola and 100,000 × $0.40 = $40,000 F for trail mix. The price variance uses the quantities actually sold, since only those pounds earned the actual prices.\n\n**$30,000 unfavorable.** This is the granola price variance alone. Trail mix sold at $0.40 a pound above budget, a $38,400 favorable variance that more than offsets it.\n\n**$32,400 favorable.** This is the whole static budget variance for revenue: actual revenue of 100,000 × $5.70 + 96,000 × $9.40 = $1,472,400, against budgeted revenue of 90,000 × $6.00 + 100,000 × $9.00 = $1,440,000. It also includes the effect of the change in pounds sold.\n\nThe rest of that $32,400 is a volume variance measured in revenue: (100,000 - 90,000) × $6.00 + (96,000 - 100,000) × $9.00 = $60,000 F - $36,000 U = $24,000 F, and $8,400 + $24,000 = $32,400.",
+      "followups": [
+        "Why are budgeted prices used for the revenue volume variance?",
+        "Who usually answers for sales price variances?",
+        "How does a sales mix variance differ from a price variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00178.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the sales price variance across more than one product.\n\nThe sales price variance isolates the effect of charging a different price than budgeted. It applies the price difference to the units actually sold, because only those units earned the new price:\n\nSales price variance = (Actual price - Budgeted price) × Actual quantity sold\n\nWith several products, compute it for each and add. A positive result is favorable. Here the two products moved in opposite directions:\n\n| Product | (AP - BP) × actual pounds | Amount |\n|---|---|---:|\n| Granola | ($5.70 - $6.00) × 100,000 | $30,000 U |\n| Trail mix | ($9.40 - $9.00) × 96,000 | $38,400 F |\n| Total | | $8,400 F |\n\nThe price variance is one piece of the total revenue difference. Revenue beat the budget by $32,400 ($1,472,400 against $1,440,000); the price variance explains $8,400 of it, and the change in pounds sold, valued at budgeted prices, explains the other $24,000. So the sales price variance is $8,400 favorable. See [Sales Variances: Price, Volume, Mix, and Quantity](/bar/business-analysis-historical/mix-yield-and-sales-variances#sales-variances-price-volume-mix-and-quantity).",
+      "followups": [
+        "What is the sales volume variance in revenue terms?",
+        "Why use actual rather than budgeted pounds here?",
+        "How would the volume variance split into mix and quantity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00178.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find granola's price difference.** $5.70 - $6.00 = -$0.30 a pound.\n2. **Apply it to the actual granola pounds.** 100,000 × -$0.30 = -$30,000, unfavorable.\n3. **Find trail mix's price difference.** $9.40 - $9.00 = $0.40 a pound.\n4. **Apply it to the actual trail mix pounds.** 96,000 × $0.40 = $38,400, favorable.\n5. **Add.** $38,400 - $30,000 = $8,400 favorable.\n\nThe answer is $8,400 favorable.\n\nOn the exam, check against total revenue: actual $1,472,400 less budgeted $1,440,000 is $32,400 F. The price variance should be only part of it, with the volume variance at budgeted prices making up the other $24,000.",
+      "followups": [
+        "How is the $24,000 revenue volume variance computed?",
+        "Why don't the budgeted pounds enter the price variance?",
+        "What was trail mix's actual revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00178.mcq-explain-choices": 1,
+    "MCQ-BAR-00178.mcq-concept": 1,
+    "MCQ-BAR-00178.mcq-steps": 1
+  }
+}

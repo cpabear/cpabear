@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00143",
+  "hash": "a242bc5d7f7b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00143.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the significant deficiency, in writing, to those charged with governance. AU-C 265 requires written communication to those charged with governance of the significant deficiencies and material weaknesses identified during the audit, including those that management remediated during the audit.\n\n**Nothing, because management remediated the deficiency before year-end.** Remediation does not erase the deficiency. It existed from at least September until October, and those charged with governance need to know that it did. AU-C 265 expressly includes deficiencies remediated during the audit in the written communication.\n\n**The significant deficiency, in writing, to those charged with governance.** This is the answer. The auditor identified a significant deficiency during the audit, so it goes in writing to those charged with governance, and also in writing to management. The written communication is best made by the report release date and is due no later than 60 days after it.\n\n**The significant deficiency, orally, to management only.** Oral communication to management is enough only for lesser deficiencies, those important enough to merit management's attention but not significant deficiencies. A significant deficiency goes in writing to those charged with governance, and to management.\n\n**A written statement that no significant deficiencies existed at the end of the year.** The auditor may not issue a written communication stating that no significant deficiencies were identified, because the audit is not designed to find them all and such a statement could be read as assurance on internal control. Here one was identified, so the statement would also be beside the point.\n\nThe year-end testing that showed the revised control worked is the stem's distractor. It shows the fix held, which is good news, but it does not change the requirement to report what the auditor found.",
+      "followups": [
+        "What goes into the written deficiency communication?",
+        "Can the letter mention that the control was fixed?",
+        "How are lesser deficiencies communicated to management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00143.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which control deficiencies the auditor must communicate in writing, and to whom. In plain English, if the auditor finds a significant deficiency or material weakness at any point in the audit, those charged with governance get it in writing, even if it has since been fixed.\n\nUnder AU-C 265:\n\n- **Significant deficiencies and material weaknesses** identified during the audit are communicated **in writing to those charged with governance**. This includes those **remediated during the audit**, those discussed orally, and those reported in a prior year that remain uncorrected.\n- The same matters go **in writing to management**, unless communicating them directly to management would be inappropriate, for example when management is involved.\n- **Other deficiencies** important enough to merit management's attention go to management, orally or in writing.\n- The auditor may **not** issue a written communication stating that no significant deficiencies were identified.\n\nThe written communication is best made by the report release date and is due no later than 60 days after it.\n\nThe reason remediation does not matter is that the communication reports what the auditor found during the audit. A deficiency that existed for part of the year tells the board something about the reliability of controls in that period.\n\nAt Polar, the auditor found the weakness in journal entry review in September, management fixed it in October, and year-end work showed the new control worked. The significant deficiency was still identified during the audit, so it goes in writing to those charged with governance. See [Communicating Deficiencies](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#communicating-deficiencies).",
+      "followups": [
+        "When would the auditor skip telling management directly?",
+        "What if the deficiency had been found the prior year?",
+        "Must the letter say the audit wasn't designed to find deficiencies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00143.mcq-explain-choices": 1,
+    "MCQ-AUD-00143.mcq-concept": 1,
+    "MCQ-AUD-00143.mcq-remember": 1
+  }
+}

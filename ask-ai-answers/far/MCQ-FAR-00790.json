@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00790",
+  "hash": "7163e1a1a4cf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00790.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Custodial fund.\" The taxes belong to the Grizzly School District. The county only holds them until it remits them each month, and no trust agreement covers the money.\n\n**General fund.** The general fund reports the county's own resources that are not required to be reported elsewhere. These taxes are not the county's resources at all; they belong to the school district.\n\n**Private-purpose trust fund.** This is the closest distractor, because a private-purpose trust fund can benefit another government. But it requires a trust arrangement. Resources held for others outside a qualifying trust go in a custodial fund, and the question says no trust agreement covers the money.\n\n**Special revenue fund.** A special revenue fund reports the government's own revenue restricted to a purpose. The school district's taxes are not Grizzly County's revenue, restricted or otherwise.\n\n**Custodial fund.** This is the answer. A custodial fund is the fiduciary fund for resources held for other parties that are not held in a qualifying trust, such as taxes collected on behalf of other governments. Because it is a fiduciary fund, it appears only in the fiduciary fund statements, not in the county's government-wide statements.",
+      "followups": [
+        "What if a trust agreement covered the money?",
+        "Where does the custodial fund appear in the statements?",
+        "How does the county report its own share of the taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00790.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a government reports money it holds for someone else.\n\nStart with ownership. If the resources belong to the government, they go in a governmental or proprietary fund. If the government only holds them for others, they go in a **fiduciary fund**, and they are excluded from the government-wide statements, because they cannot be used for the government's own programs.\n\nThen ask whether a qualifying trust holds them. Each trust fund type covers a particular kind of trust arrangement: pension and other employee benefit trusts, the external portion of investment pools, and private-purpose trusts that benefit individuals, private organizations, or other governments. Resources held for others **outside** a qualifying trust go in a **custodial fund**.\n\n| Question | Grizzly County's facts | Result |\n|---|---|---|\n| Whose money is it? | The school district's | Fiduciary fund |\n| Is it held in a qualifying trust? | No trust agreement | Custodial fund |\n\nTaxes a county collects for a school district, holds briefly, and remits each month are the chapter's standard example of a custodial fund. The county never reports them as its own revenue, so they belong in none of its governmental funds, and they stay out of its government-wide statements. See [Choosing the Right Fund](/far/specialized-reporting/governmental-accounting#choosing-the-right-fund).",
+      "followups": [
+        "Why are fiduciary funds excluded from government-wide statements?",
+        "When would special assessment debt go in a custodial fund?",
+        "Is a pension trust also a fiduciary fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00790.mcq-explain-choices": 1,
+    "MCQ-FAR-00790.mcq-concept": 1,
+    "MCQ-FAR-00790.mcq-remember": 1
+  }
+}

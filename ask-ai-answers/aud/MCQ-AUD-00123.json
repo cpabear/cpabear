@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00123",
+  "hash": "e906bcb909a6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00123.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is March 10, Year 9. For an issuer, AS 1215 requires the firm to retain audit documentation for at least seven years from the report release date, the date the firm gave Polar permission to use the report: March 10, Year 2, plus seven years.\n\n**March 10, Year 7.** This applies the five-year minimum that AU-C 230 sets for nonissuer audits. The starting date is right, but Polar is an issuer, so AS 1215's seven years applies.\n\n**March 3, Year 9.** This counts seven years from the report date, March 3, Year 2. The report date marks when the firm had enough evidence for its opinion. The retention period runs from the report release date, March 10.\n\n**March 10, Year 9.** This is the answer: seven years from the March 10, Year 2, report release date.\n\n**March 20, Year 9.** This counts from the date the firm finished assembling the file. Finishing assembly does not start the retention period; the release date does. As a check on the facts, the firm met its assembly deadline: for an issuer the file must be complete within 14 days of release, by March 24, Year 2, and it was done on March 20.\n\nBoth of the issuer's documentation clocks, the 14-day assembly window and the 7-year retention period, start on the same day, the report release date. The other dates in the stem are there to tempt a count from the wrong starting point.",
+      "followups": [
+        "What does retention require beyond simply storing the file?",
+        "Can anything be deleted from Polar's file before Year 9?",
+        "Could a law require keeping the file even longer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00123.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how long an issuer's audit file must be kept and when the period starts. In plain English, after the file is locked, the firm must keep it intact long enough for inspectors, regulators, and courts to look at it.\n\nThe rule:\n\n| | Nonissuer (AU-C 230) | Issuer (AS 1215) |\n|---|---|---|\n| Documentation completion date | 60 days after release | 14 days after release |\n| Minimum retention period | 5 years from release | 7 years from release |\n\nBoth periods are measured from the **report release date**, the date the auditor grants the entity permission to use the report. Not the report date, and not the date the file was finished. Firms may keep files longer than the minimum, and laws or regulators may require them to. During retention, nothing may be deleted or discarded, and the firm's policies should keep the file confidential, protected from unauthorized change, and retrievable.\n\nPolar is an issuer. Its report release date is March 10, Year 2, so the documentation must be kept until at least March 10, Year 9. The file was due within 14 days of release, by March 24, Year 2, and the firm finished it on March 20, but that completion date plays no part in the retention count. See [Assembly and Retention](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#assembly-and-retention).",
+      "followups": [
+        "How would these dates change if Polar were a nonissuer?",
+        "When can superseded drafts still be discarded?",
+        "How must the firm protect an electronic file during retention?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00123.mcq-explain-choices": 1,
+    "MCQ-AUD-00123.mcq-concept": 1,
+    "MCQ-AUD-00123.mcq-remember": 1
+  }
+}

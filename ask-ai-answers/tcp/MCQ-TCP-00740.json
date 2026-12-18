@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00740",
+  "hash": "e3a882ca7246",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00740.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $145,000. Each asset's gain takes its own character, and a payment for a covenant not to compete is ordinary income to the seller.\n\n**$65,000.** This counts the inventory's $5,000 gain and the $60,000 covenant but treats the equipment's gain as §1231 gain. The $90,000 - $10,000 = $80,000 gain is less than the $100,000 of depreciation, so all of it is §1245 recapture.\n\n**$85,000.** This is the draft's treatment: the inventory's $5,000 plus the equipment's $80,000, with the covenant reported as capital gain alongside goodwill. A payment for agreeing not to compete pays Dakota to stay out of the business, which makes it ordinary income, even though the covenant is a Class VI asset in the allocation.\n\n**$140,000.** This counts the recapture and the covenant but leaves out the inventory's $20,000 - $15,000 = $5,000 gain. Inventory is not a capital asset, so its gain is ordinary.\n\n**$145,000.** This is the answer. Ordinary income totals $5,000 (inventory) + $80,000 (§1245 recapture) + $60,000 (covenant) = $145,000. Only the $280,000 gain on the goodwill Dakota built is long-term capital gain.",
+      "followups": [
+        "Why is a covenant payment ordinary income to the seller?",
+        "What if Dakota had bought her goodwill years ago?",
+        "Where does Dakota report the recapture on Form 4797?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00740.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests character in the sale of a whole business, and in particular the covenant not to compete.\n\nA business is sold asset by asset, each with its own gain and character. The trap here is the covenant. In the residual method's allocation, a covenant not to compete sits in Class VI with the other identifiable intangibles, right next to goodwill in Class VII, which makes it tempting to report the two together. But a payment for a covenant pays the seller to stay out of the business, so it is ordinary income, whatever class it sits in.\n\n| Item | Price | Basis | Gain | Character |\n|---|---:|---:|---:|---|\n| Inventory | $20,000 | $15,000 | $5,000 | Ordinary |\n| Equipment | 90,000 | 10,000 | 80,000 | §1245 recapture |\n| Covenant not to compete | 60,000 | 0 | 60,000 | Ordinary |\n| Goodwill Dakota built | 280,000 | 0 | 280,000 | Long-term capital gain |\n\nThe equipment's $80,000 gain is below its $100,000 of depreciation, so all of it is recapture. Ordinary income is $5,000 + $80,000 + $60,000 = $145,000, and only the goodwill's $280,000 is capital gain.\n\nA draft that reports the whole price less the whole basis as one capital gain gets almost every line wrong; this draft got all but the covenant right. The answer is $145,000. See [Selling a Whole Business](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-whole-business).",
+      "followups": [
+        "Which class does goodwill fall in under the residual method?",
+        "Does a written allocation bind Dakota and the buyer?",
+        "What if the equipment had sold for more than its cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00740.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each asset's price from the allocation.** Inventory $20,000, equipment $90,000, covenant $60,000, goodwill $280,000, for $450,000 in all.\n2. **Inventory.** $20,000 - $15,000 = $5,000, ordinary.\n3. **Equipment.** $90,000 - $10,000 = $80,000, less than the $100,000 of depreciation, so all §1245 ordinary income.\n4. **Covenant.** $60,000, ordinary income to Dakota.\n5. **Goodwill she built.** $280,000 - $0 = $280,000, long-term capital gain.\n6. **Total the ordinary income.** $5,000 + $80,000 + $60,000 = $145,000.\n\nAnswer: $145,000.\n\nWhen a business sale lists a covenant not to compete, pull it out of goodwill before totaling the capital gain.",
+      "followups": [
+        "What if the equipment had sold for $120,000?",
+        "How much long-term capital gain does Dakota report?",
+        "What if the covenant ran for only one year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00740.mcq-explain-choices": 1,
+    "MCQ-TCP-00740.mcq-concept": 1,
+    "MCQ-TCP-00740.mcq-steps": 1
+  }
+}

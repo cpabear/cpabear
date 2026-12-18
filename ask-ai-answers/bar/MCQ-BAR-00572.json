@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00572",
+  "hash": "1edba18da04e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00572.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a share-based liability award, remeasured at each reporting date. Two questions decide it: is the award in Topic 718, and if it is, is it equity or a liability?\n\n**A profit-sharing arrangement, accrued as the payout is earned.** Profit-sharing treatment under ASC 710 applies when the payout is based on an operating metric, such as net income, and the award can never be settled in equity. These phantom units pay cash equal to the fair value of Kodiak's equity units, so the payout is based on the price of the entity's equity, which puts them in Topic 718.\n\n**A share-based equity award, measured once at grant-date fair value.** Being in Topic 718 settles only which guidance applies; the award must still be classified. The units can never be settled in equity units, and Kodiak must pay cash, so they are a liability, not an equity award.\n\n**A share-based liability award, measured once at grant-date fair value.** The classification is right, but measuring once at the grant date is the rule for equity-classified awards. Kodiak will pay cash based on the value of its units at the sale date, so a liability award is remeasured at each reporting date until it is settled.\n\n**A share-based liability award, remeasured at each reporting date.** This is the answer. The cash payout is based on the price of Kodiak's equity, which makes the units a share-based payment, and settlement in cash makes them a liability, remeasured until settled.\n\nOne more point affects timing, not classification. The units pay only if Kodiak is sold, so the sale is a performance condition. Kodiak recognizes cost only once a sale is probable, which is generally not until it happens.",
+      "followups": [
+        "When would Kodiak start recognizing cost for these units?",
+        "What if the units could be settled in equity units instead?",
+        "How are cash-settled SARs remeasured each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00572.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the ASC 718 scope test and the classification that follows it, as ASU 2024-01 applies them to awards that partnerships and LLCs grant.\n\nThe idea: an LLC can pay a manager in ways that look alike but are accounted for differently. What matters is what the payout tracks. If it tracks the value of the entity's equity, the award is a share-based payment. If it tracks an operating result, such as net income, it is profit sharing.\n\nThe rule comes in two steps:\n\n1. **Scope.** An award is in Topic 718 if the holder receives an equity interest, or if its payout is based, at least in part, on the price of the entity's equity or may have to be settled in equity. Otherwise it falls under ASC 710, Compensation, General.\n2. **Classification.** An in-scope award the entity must, or can be required to, settle in cash or other assets is liability-classified, and it is remeasured at fair value at each reporting date until it is settled. An award settled in the entity's own equity is equity-classified and measured once, at grant-date fair value.\n\n| Phantom units that pay | Treatment |\n|---|---|\n| Cash equal to the fair value of equity units when the company is sold | Topic 718 liability award, remeasured each reporting date |\n| 1% of prior-year net income, with no share of sale proceeds | ASC 710 profit sharing, accrued as earned |\n\nKodiak's units pay cash equal to the fair value of its equity units at the sale date. Step 1 puts them in Topic 718, and step 2 makes them a liability, remeasured at each reporting date. Because they pay only on a sale, the sale is a performance condition, so Kodiak recognizes no cost until a sale is probable, which is generally when it happens. See [Profits Interests](/bar/technical-accounting-assets-and-revenue/stock-compensation#profits-interests).",
+      "followups": [
+        "How would Class B units with an equity interest be treated?",
+        "Can a nonpublic entity measure this liability at intrinsic value?",
+        "Why is a sale of the company a performance condition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00572.mcq-explain-choices": 2,
+    "MCQ-BAR-00572.mcq-concept": 2,
+    "MCQ-BAR-00572.mcq-remember": 2
+  }
+}

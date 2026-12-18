@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00097",
+  "hash": "958b907f468a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00097.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000: accounts payable, accrued interest, and the $120,000 of the Year 3 bonds that Panda will pay from operating cash.\n\n**$180,000.** This keeps all of the Year 3 bonds noncurrent because a sinking fund exists, counting only $150,000 + $30,000. The fund holds only $380,000. The other $500,000 - $380,000 = $120,000 will be paid from operating cash, a current asset, so that part is current.\n\n**$300,000.** This is the answer: $150,000 + $30,000 + $120,000 = $300,000. Debt due within a year is current to the extent it will be paid with current assets.\n\n**$560,000.** This reverses the split: $180,000 + $380,000. It treats the $380,000 to be paid from the sinking fund as current and the $120,000 to be paid from operating cash as noncurrent. The sinking fund is reported with investments and funds, not current assets, so the part it pays is the part that stays noncurrent.\n\n**$680,000.** This classifies all of the Year 3 bonds as current because they are due within a year: $180,000 + $500,000. The $380,000 to be paid from a fund that is not a current asset will not use working capital, so it stays a noncurrent liability.\n\nThe $800,000 of bonds due in Year 10 is noncurrent and in none of the totals.",
+      "followups": [
+        "What if the sinking fund held the full $500,000?",
+        "Where is the sinking fund reported on the balance sheet?",
+        "How would working capital look if the bonds were current?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00097.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exception for debt that will be paid from a noncurrent fund.\n\nThe current portion of long-term debt is current because it will be paid with current assets. The same reasoning runs the other way: debt due within the next year that will be paid from assets **not** classified as current, such as a bond sinking fund, stays a noncurrent liability. Paying it will not use up working capital, so reporting it as current would make the company look less liquid than it is.\n\nThe rule matches each piece of the debt to the asset that will pay it:\n\n| Part of the $500,000 due March 31, Year 3 | Paid from | Classification |\n|---|---|---|\n| $380,000 | Sinking fund (investments and funds) | Noncurrent |\n| $120,000 | Operating cash (current asset) | Current |\n\nPanda's current liabilities are the accounts payable, the accrued interest, and the $120,000 part of the bonds: $150,000 + $30,000 + $120,000 = $300,000. The fund stays with investments and funds, and the $380,000 it will retire stays with long-term liabilities, so both sides of the balance sheet treat the fund consistently.\n\nThe chapter's Kodiak Corp. example splits a $600,000 bond issue the same way when its fund holds only $450,000: $150,000 current and $450,000 noncurrent. See [Debt to Be Paid from a Sinking Fund](/far/financial-statement-presentation/balance-sheet#debt-to-be-paid-from-a-sinking-fund).",
+      "followups": [
+        "Why isn't the sinking fund a current asset?",
+        "How does this rule mirror the current portion of long-term debt?",
+        "What if Panda planned to refinance the $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00097.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Take the plainly current items.** Accounts payable $150,000 + accrued interest $30,000 = $180,000.\n2. **Find the debt due within a year.** The $500,000 of bonds due March 31, Year 3.\n3. **Split it by the asset that will pay it.** The sinking fund, a noncurrent asset, pays $380,000, so that part stays noncurrent. Operating cash pays the rest: $500,000 - $380,000 = $120,000, which is current.\n4. **Leave out the long-term bonds.** The $800,000 due in Year 10 is noncurrent.\n5. **Add.** $180,000 + $120,000 = $300,000.\n\nOn the exam, ask what pays each dollar of maturing debt: current assets make it current, and a noncurrent fund keeps it noncurrent.",
+      "followups": [
+        "What would total noncurrent liabilities be?",
+        "What if the fund were reported as a current asset?",
+        "How does the sinking fund affect Panda's current ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00097.mcq-explain-choices": 1,
+    "MCQ-FAR-00097.mcq-concept": 1,
+    "MCQ-FAR-00097.mcq-steps": 1
+  }
+}

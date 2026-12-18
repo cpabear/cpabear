@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00767",
+  "hash": "5dd01c0676fc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00767.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $244,000: the $260,000 lease receivable, less the $20,000 selling profit that is deferred, plus the $4,000 commission. The insurer's guarantee makes the lease direct financing, and a direct financing lease defers the profit and includes initial direct costs in the net investment.\n\n**$240,000.** This defers the selling profit but expenses the commission: $260,000 - $20,000. Expensing initial direct costs is the sales-type treatment when there is a selling profit. In a direct financing lease, initial direct costs are included in the net investment.\n\n**$244,000.** This is the answer: $260,000 - $20,000 + $4,000 = $244,000. The deferred profit and the commission both come into income over the lease term through the interest rate on the net investment.\n\n**$260,000.** This is the sales-type treatment, with the $20,000 selling profit recognized at commencement and the commission expensed. The lease meets none of the five sales-type criteria; it passes only the direct financing test, through the insurer's guarantee, so the profit is deferred.\n\n**$264,000.** This adds the commission but does not defer the $20,000 selling profit: $260,000 + $4,000. In a direct financing lease, the deferred profit reduces the net investment.",
+      "followups": [
+        "How does the deferred profit reach income over the term?",
+        "Is the insurer's guarantee part of the lease receivable?",
+        "Would a lessee guarantee change the classification?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00767.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a direct financing lease's net investment differs from a sales-type lease's.\n\nThe idea: a direct financing lease is accounted for like a sales-type lease, except that the lessor does not book a profit up front. Instead, the profit and the cost of arranging the lease both become part of the lessor's investment, and both come back through interest over the term.\n\nThe rules:\n\n- **Classification.** The insurer's guarantee does not count in the sales-type present value test but does count in the direct financing test. With collection probable, the lease is direct financing.\n- **Selling profit.** Deferred and included in the net investment (a loss would be recognized at once).\n- **Initial direct costs.** Included in the net investment.\n\n| Treatment | Sales-type | Direct financing |\n|---|---|---|\n| $20,000 selling profit | Recognized at commencement | Deferred, reduces the net investment |\n| $4,000 commission | Expensed (fair value differs from carrying amount) | Included in the net investment |\n| Net investment | $260,000 | $260,000 - $20,000 + $4,000 = $244,000 |\n\n```journal\nJan 1, Year 1\nDr. Net Investment in Lease[a] 244,000\nCr. Equipment[a] 240,000\nCr. Cash[a] 4,000\n```\n\nThe net investment is $244,000. See [Direct Financing Leases](/bar/technical-accounting-combinations-and-reporting/leases#direct-financing-leases).",
+      "followups": [
+        "When is a selling loss recognized in direct financing?",
+        "How would an operating lease treat the commission?",
+        "Does the deferral change the rate Kodiak earns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00767.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify.** No sales-type criterion is met, but with the insurer's guarantee the payments and residual are all of fair value, and collection is probable: direct financing.\n2. **Start from the lease receivable.** $260,000, the full fair value.\n3. **Defer the selling profit.** $260,000 - $240,000 = $20,000, subtracted: $240,000.\n4. **Add the commission.** $240,000 + $4,000 = $244,000.\n5. **Check.** The net investment equals the carrying amount plus the commission, $240,000 + $4,000, because the profit is deferred.\n\nThe answer is $244,000.\n\nOn the exam, when fair value is above carrying amount, a direct financing lease's net investment at commencement is simply what the lessor has put in: the asset's carrying amount plus initial direct costs.",
+      "followups": [
+        "What if fair value equaled carrying amount here?",
+        "How would the answer change for a sales-type lease?",
+        "What income does Kodiak report at commencement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00767.mcq-explain-choices": 1,
+    "MCQ-BAR-00767.mcq-concept": 1,
+    "MCQ-BAR-00767.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00016",
+  "hash": "81c35f1f8fd8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00016.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is marketing expense. Polar's policy has two tests, and a variance must pass both: more than $20,000, and more than 5% of the budgeted amount.\n\n| Line item | Variance | % of budget | Over $20,000? | Over 5%? |\n|---|---:|---:|---|---|\n| Sales revenue | $30,000 U | 0.75% | Yes | No |\n| Cost of goods sold | $25,000 U | 1.04% | Yes | No |\n| Marketing expense | $35,000 U | 11.7% | Yes | Yes |\n| Office supplies expense | $6,000 U | 50% | No | Yes |\n\n**Sales revenue.** The $30,000 shortfall ($4,000,000 - $3,970,000) clears the dollar test, but on a $4,000,000 budget it is only 0.75%. It fails the percentage test.\n\n**Cost of goods sold.** The $25,000 overrun clears the dollar test but is only $25,000 ÷ $2,400,000 = 1.04% of budget.\n\n**Marketing expense.** This is the answer. The $35,000 overrun is more than $20,000 and $35,000 ÷ $300,000 = 11.7% of budget. Polar would explain it with its direction and a likely cause, such as a campaign launched earlier than planned.\n\n**Office supplies expense.** The $6,000 overrun is 50% of the $12,000 budget, but it is far below $20,000. A large percentage on a small line item is not material in dollars.\n\nAll four variances are unfavorable: revenue fell short of budget, and each expense ran over it.",
+      "followups": [
+        "How do I label a variance favorable or unfavorable?",
+        "Why require both a dollar and a percentage test?",
+        "What makes a good variance explanation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00016.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an analyst decides which budget variances deserve attention.\n\nThe idea: almost every line in a budget comparison has some variance, and explaining all of them wastes effort. The chapter says to focus on variances that are **material in both dollar and percentage terms**, because each test alone misleads:\n\n- A dollar test alone flags small misses on the biggest lines. A $30,000 shortfall on $4,000,000 of revenue is ordinary noise.\n- A percentage test alone flags large swings on trivial lines. Office supplies ran 50% over budget, but by only $6,000.\n\nThe rule: Variance = Actual - Budget, labeled favorable if it raises income and unfavorable if it lowers it. Polar investigates a variance only if it exceeds both $20,000 and 5% of budget.\n\n| Line item | Dollar test | Percentage test |\n|---|---|---|\n| Sales revenue, $30,000 U | Pass | Fail (0.75%) |\n| Cost of goods sold, $25,000 U | Pass | Fail (1.04%) |\n| Marketing expense, $35,000 U | Pass | Pass (11.7%) |\n| Office supplies, $6,000 U | Fail | Pass (50%) |\n\nOnly marketing expense passes both, so it is the answer. The investigation should end in an explanation with a direction and a cause, such as \"marketing ran $35,000 over budget because a campaign launched early,\" not just \"marketing went up.\" See [Comparing Actual Results to Budget](/bar/business-analysis-historical/financial-statement-analysis#comparing-actual-results-to-budget).",
+      "followups": [
+        "What if Polar investigated a variance that passed either test?",
+        "Should linked variances be explained together?",
+        "Why is a revenue shortfall an unfavorable variance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00016.mcq-explain-choices": 1,
+    "MCQ-BAR-00016.mcq-concept": 1,
+    "MCQ-BAR-00016.mcq-remember": 1
+  }
+}

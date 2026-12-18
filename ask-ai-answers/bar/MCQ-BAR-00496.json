@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00496",
+  "hash": "d98c5da45e27",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00496.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. Annual amortization was $900,000 ÷ 6 = $150,000, so the carrying amount at December 31, Year 3, is $900,000 - $450,000 = $450,000. That exceeds the $390,000 of undiscounted cash flows, so the system is impaired and written down to its $300,000 fair value. The $300,000 becomes the new cost basis, amortized over the 3 remaining years: $300,000 ÷ 3 = $100,000.\n\n**$50,000.** This spreads the $300,000 new cost basis over the original 6-year life: $300,000 ÷ 6 = $50,000. After an impairment, the written-down amount is amortized over the remaining useful life, 3 years.\n\n**$100,000.** This is the answer: the new cost basis over the remaining 3 years.\n\n**$130,000.** This writes the system down to its undiscounted cash flows and amortizes that: $390,000 ÷ 3 = $130,000. Undiscounted cash flows only decide whether the asset is impaired; the loss is measured against fair value.\n\n**$150,000.** This continues the original amortization, as if there were no impairment. The $450,000 carrying amount exceeds the $390,000 of undiscounted cash flows, so the system fails the recoverability test and is written down.",
+      "followups": [
+        "What impairment loss does Bear recognize in Year 3?",
+        "Can the loss be reversed if cash flows improve?",
+        "Which events signal that software may be impaired?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00496.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to internal-use software after an impairment. The write-down resets the asset: from then on, the company amortizes the new, lower amount over the life that is left.\n\nThe rule: internal-use software in service is tested under the ASC 360 model when events suggest its carrying amount may not be recoverable, such as a significant change in how it is used. If the carrying amount exceeds the undiscounted future cash flows, the asset is impaired, and the loss is carrying amount minus fair value. The fair value becomes the new cost basis, amortized over the remaining useful life, and the loss is never reversed.\n\nBear's $450,000 carrying amount exceeds the $390,000 of undiscounted cash flows, so the system fails the recoverability test:\n\n| | Amount |\n|---|--:|\n| Capitalized cost | $900,000 |\n| Amortization for Years 1 to 3, $150,000 × 3 | (450,000) |\n| Carrying amount, December 31, Year 3 | $450,000 |\n| Less fair value, the new cost basis | (300,000) |\n| Impairment loss | $150,000 |\n| Year 4 amortization, $300,000 ÷ 3 | $100,000 |\n\nSee [Impairment and Abandonment](/bar/technical-accounting-assets-and-revenue/internally-developed-software#impairment-and-abandonment).",
+      "followups": [
+        "How does this differ from the NRV test for software sold?",
+        "What if undiscounted cash flows had been $500,000?",
+        "Where is the impairment loss reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00496.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Annual amortization before the impairment.** $900,000 ÷ 6 = $150,000.\n2. **Carrying amount at December 31, Year 3.** $900,000 - $150,000 × 3 = $450,000.\n3. **Recoverability test.** $450,000 exceeds undiscounted cash flows of $390,000, so the system is impaired.\n4. **Measure the loss.** $450,000 - fair value $300,000 = $150,000. The new cost basis is $300,000.\n5. **Year 4 amortization.** $300,000 ÷ 3 remaining years = $100,000.\n\nThe answer is $100,000.\n\nOn the exam, after any write-down, divide the new basis by the years left, not by the original life.",
+      "followups": [
+        "What entry records the impairment loss?",
+        "What is the carrying amount at the end of Year 4?",
+        "What if fair value had been $420,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00496.mcq-explain-choices": 1,
+    "MCQ-BAR-00496.mcq-concept": 1,
+    "MCQ-BAR-00496.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00510",
+  "hash": "982406be2863",
+  "answers": [
+    {
+      "id": "MCQ-REG-00510.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. With the qualified joint venture election, each spouse reports his or her share of the business, in proportion to ownership, on a separate Schedule C and Schedule SE: 40% × $90,000 = $36,000 for Joy.\n\n**$0.** This reports the whole business on one spouse's schedules, as if only Max ran it. The qualified joint venture election exists so that each spouse reports a share of the income, files a Schedule SE, and earns Social Security credit for that share.\n\n**$36,000.** This is the answer. Joy reports $36,000 on her own Schedule C and carries it to her own Schedule SE. Max reports the other 60% × $90,000 = $54,000 on his. Each then applies the 92.35% factor separately.\n\n**$45,000.** This splits the profit equally, $90,000 / 2. A qualified joint venture divides its income and expenses between the spouses in proportion to their ownership, here 60% and 40%. An even split fits only a business owned 50-50.\n\n**$48,000.** This adds Joy's $12,000 of wages from Polar Co. to her $36,000 share. Wages are not self-employment income, because Polar Co. withholds and pays Social Security and Medicare taxes on them. They would use up part of Joy's Social Security wage base on Schedule SE, but they are not net earnings from self-employment.\n\nThe facts that Max and Joy file jointly, own the shop alone, both work in it full time, and do not hold it through an LLC are the conditions for the election, and they meet each one.",
+      "followups": [
+        "What if Max and Joy owned the shop through an LLC?",
+        "What would happen without the election?",
+        "Would Joy's $36,000 count as QBI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00510.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the qualified joint venture election. A business that a married couple owns and runs together is generally a partnership, with a Form 1065 and a K-1 for each spouse. The election lets the couple skip the partnership return and report as two sole proprietors instead.\n\nThe couple can elect it under §761(f) if:\n\n- they file a joint return,\n- they are the business's only owners,\n- both materially participate in it, and\n- it is not held through a state law entity such as an LLC.\n\nWith the election, the business files no partnership return. Each spouse reports his or her share of its income and expenses, in proportion to ownership, on a separate Schedule C, and each files a Schedule SE, so each earns Social Security credit for that share.\n\n| Spouse | Ownership | Schedule C and SE |\n|---|---:|---:|\n| Max | 60% | $54,000 |\n| Joy | 40% | $36,000 |\n| Total | 100% | $90,000 |\n\nMax and Joy meet every condition, so Joy's net earnings from self-employment are 40% × $90,000 = $36,000. Her $12,000 of Polar Co. wages are not self-employment income. See [Spouses Who Own a Business Together](/reg/taxation-of-individuals/pass-through-entity-reporting#spouses-who-own-a-business-together).",
+      "followups": [
+        "Can spouses in a community property state skip Form 1065?",
+        "Why does each spouse's own Schedule SE matter?",
+        "What if only Max worked in the shop?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00510.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the election's conditions.** Max and Joy file jointly, are the only owners, both work in the shop full time, and do not hold it through an LLC or other state law entity. The election is valid.\n2. **Apply its effect.** No partnership return. Each spouse reports a share on a separate Schedule C and Schedule SE.\n3. **Divide by ownership.** Joy: 40% × $90,000 = $36,000. Max: 60% × $90,000 = $54,000.\n4. **Leave out the wages.** Joy's $12,000 from Polar Co. is not self-employment income.\n5. **Read what the question asks.** It wants the amount before the 92.35% factor: $36,000.\n\nThe answer is $36,000. On Schedule SE, Joy would then compute $36,000 × 92.35% = $33,246.\n\nOn the exam, when spouses split a business, use their ownership shares, not an even split, unless the question says they own it 50-50.",
+      "followups": [
+        "What if Joy owned 50% of the shop?",
+        "How do Joy's wages affect her Schedule SE?",
+        "What if the shop had a $30,000 loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00510.mcq-explain-choices": 1,
+    "MCQ-REG-00510.mcq-concept": 1,
+    "MCQ-REG-00510.mcq-steps": 1
+  }
+}

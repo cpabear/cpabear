@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00356",
+  "hash": "46b17d1d798c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00356.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an accounts payable clerk who can add vendors and release payments. It is the only user whose access combines incompatible duties, so one person could commit and conceal a fraud alone.\n\n**An accounts payable clerk who can add vendors and release payments.** This is the answer. Adding a vendor to the master file and paying vendors are incompatible duties. With both, the clerk could set up a fictitious vendor, perhaps with the clerk's own bank account, and release payments to it, and no one else would be involved at any step to notice. This is the textbook failure of segregation of incompatible access.\n\n**A purchasing agent who can create purchase orders but not approve them.** Creating purchase orders is the agent's job, and approval is left to someone else. That is ordinary access, and the split between creating and approving is a control in itself.\n\n**A sales manager who can view, but not change, customer credit limits.** Read-only access lets the manager see what the job requires without being able to change the limits. This is least privilege at work.\n\n**A payroll clerk who can enter hours but cannot change pay rates.** Entering hours is the clerk's job. Leaving pay rate changes to someone else separates incompatible duties: the clerk cannot both raise a rate and enter the hours paid at it.\n\nEach of the other three users has access limited to the job, with approvals or changes left to someone else. Only the clerk can carry a transaction from start to finish alone.",
+      "followups": [
+        "Who should maintain the vendor master file instead?",
+        "What would a periodic access review catch here?",
+        "Why is privileged access riskier than the clerk's access?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00356.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two principles of access management: **least privilege** and **segregation of incompatible access**.\n\nLeast privilege means each user receives only the access the job requires. Segregation of incompatible access means one user should not hold two kinds of access that, together, would let that person both commit an error or fraud and hide it. The chapter's own example is the one in this question: the same user should not be able to both create vendors and approve payments.\n\nAccess controls are where these principles live in an ERP system. Role-based permissions decide what each user can do, and periodic reviews, in which managers confirm that each user's access is still appropriate, catch access that should not be there.\n\nApply the two principles to each user:\n\n| User | Least privilege? | Incompatible access? |\n|---|---|---|\n| AP clerk: add vendors and release payments | No | Yes: create a payee and pay it |\n| Purchasing agent: create but not approve POs | Yes | No, approval is separate |\n| Sales manager: view but not change credit limits | Yes | No |\n| Payroll clerk: enter hours but not change rates | Yes | No, rate changes are separate |\n\nOnly the accounts payable clerk fails. With access to both the vendor master file and the payment function, the clerk could add a fictitious vendor and pay it with no one else in a position to notice. That combination should concern the auditor most. See [Managing Access](/aud/internal-control/information-technology-controls#managing-access).",
+      "followups": [
+        "How do role-based permissions enforce least privilege?",
+        "What if the clerk could only add vendors?",
+        "Could an administrator grant a user incompatible access?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00356.mcq-explain-choices": 1,
+    "MCQ-AUD-00356.mcq-concept": 1,
+    "MCQ-AUD-00356.mcq-remember": 1
+  }
+}

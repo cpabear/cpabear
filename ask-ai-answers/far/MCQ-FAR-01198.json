@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01198",
+  "hash": "fbecfbccd595",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01198.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. A guarantee issued for no fee is still recognized at the fair value of the stand-ready obligation, estimated here at $24,000, and that liability is reduced as Grizzly is released from risk.\n\n**$0.** This records nothing because Grizzly received no fee and default is remote. Neither fact excuses recognition. A guarantor always recognizes its stand-ready obligation at fair value at inception; with no fee to point to, it estimates the fair value, here as the $24,000 premium it would charge in a standalone, arm's-length transaction.\n\n**$9,000.** This is the part of the liability released to income so far, $24,000 × 18/48, rather than the part that remains. The balance sheet shows what is left: $24,000 - $9,000 = $15,000.\n\n**$12,000.** This reduces the liability for two full years, $24,000 × 24/48. The guarantee began on July 1, Year 1, so by December 31, Year 2, only 18 of its 48 months have passed: 6 in Year 1 and 12 in Year 2.\n\n**$15,000.** Grizzly recorded $24,000 at inception, debiting guarantee expense because it issued the guarantee on its own to an unrelated party for nothing in return. Straight-line release is $24,000 ÷ 48 = $500 a month, so 18 months release $9,000, leaving $15,000.\n\nGrizzly also discloses the guarantee, including the $800,000 maximum potential amount of future payments.",
+      "followups": [
+        "What if the guarantee were part of selling a business?",
+        "Why is the debit to expense here?",
+        "What if Panda were Grizzly's subsidiary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01198.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a guarantor recognizes a guarantee that carries no fee.\n\nThe idea: a guarantee is a real obligation whether or not anyone pays for it. If Grizzly gives one away, it has still taken on the duty to stand ready for four years, and its books should show that duty.\n\nThe rule (ASC 460):\n\n- At inception, the guarantor recognizes a liability for the **fair value** of its obligation to stand ready to perform, even when payment is remote.\n- With no fee, the guarantor **estimates** that fair value, for example as the premium it would charge to issue the same guarantee in a standalone, arm's-length transaction with an unrelated party.\n- The credit is always to the guarantee liability. The debit depends on how the guarantee arose: cash for a fee, part of the proceeds for a guarantee given in a sale, and **expense** for a standalone guarantee given to an unrelated party for nothing.\n- The liability is then reduced as the guarantor is released from risk.\n\nApplied to Grizzly: the guarantee was standalone and free, so Grizzly debits guarantee expense and credits guarantee liability for $24,000 on July 1, Year 1. Straight-line over 48 months releases $500 a month. By December 31, Year 2, 18 months have passed, releasing $9,000 and leaving a $15,000 liability.\n\nThe chapter's table of debits is in [Guarantees Issued Without a Separate Fee](/far/liabilities/contingencies-and-commitments#guarantees-issued-without-a-separate-fee).",
+      "followups": [
+        "How would a guarantee given in a sale affect the gain?",
+        "What does Grizzly disclose about the guarantee?",
+        "Is the maximum payment ever recorded as a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01198.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the initial liability.** No fee, so use the estimated standalone premium: $24,000 (debit guarantee expense, credit guarantee liability).\n2. **Find the monthly release.** $24,000 ÷ 48 months = $500.\n3. **Count the months.** July 1, Year 1, to December 31, Year 2: 6 + 12 = 18 months.\n4. **Compute the release.** 18 × $500 = $9,000.\n5. **Compute the balance.** $24,000 - $9,000 = $15,000.\n\nThe answer is $15,000. On the exam, when a guarantee starts mid-year, count months, not years, and make sure you report the balance left, not the amount released.",
+      "followups": [
+        "How much guarantee income does Grizzly report in Year 2?",
+        "What is the guarantee's net effect on Year 1 income?",
+        "What maximum payment does Grizzly disclose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01198.mcq-explain-choices": 1,
+    "MCQ-FAR-01198.mcq-concept": 1,
+    "MCQ-FAR-01198.mcq-steps": 1
+  }
+}

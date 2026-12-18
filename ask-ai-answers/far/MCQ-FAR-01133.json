@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01133",
+  "hash": "db4cec1c2193",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01133.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 15.0%; 6.0 years. Composite depreciation uses one rate for a group of similar assets: the rate is total annual depreciation over total cost, and the composite life is total depreciable base over total annual depreciation.\n\nFirst, each asset's annual straight-line depreciation: cameras, ($100,000 - $10,000) ÷ 3 = $30,000; alarm panels, ($150,000 - $30,000) ÷ 8 = $15,000; access-control systems, $150,000 ÷ 10 = $15,000. The total is $60,000.\n\n**15.0%; 6.0 years.** This is the answer. The rate is $60,000 ÷ $400,000 of total cost = 15%. The life is $360,000 of total depreciable base ÷ $60,000 = 6 years.\n\n**15.0%; 6.7 years.** The rate is right, but the life divides total cost by annual depreciation: $400,000 ÷ $60,000. Composite life measures how long it takes to depreciate the depreciable base, so salvage value comes out first.\n\n**15.0%; 7.0 years.** The rate is right, but the life is a simple average of 3, 8, and 10 years. The cameras have the shortest life but the largest annual charge, so an unweighted average overstates the group's life. Dividing the depreciable base by annual depreciation weights each asset correctly.\n\n**16.7%; 6.0 years.** The life is right, but the rate divides annual depreciation by the depreciable base, $60,000 ÷ $360,000. The composite rate is applied to cost, so it is computed on total cost.\n\n| Measure | Numerator | Denominator | Result |\n|---|---|---|---|\n| Composite rate | Annual depreciation, $60,000 | Total cost, $400,000 | 15% |\n| Composite life | Depreciable base, $360,000 | Annual depreciation, $60,000 | 6 years |",
+      "followups": [
+        "What happens when Sloth retires one camera early?",
+        "How does component depreciation differ from composite?",
+        "What depreciation results if Sloth adds a new camera?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01133.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two formulas behind composite (group) depreciation. Instead of tracking each asset's own depreciation, a company with many similar assets can depreciate the whole group with a single rate. The rate and the average life come from what the assets' individual depreciation would have been.\n\nThe rules:\n\n- **Composite rate** = total annual depreciation ÷ total cost.\n- **Composite life** = total depreciable base ÷ total annual depreciation.\n\nThe rate is applied to the group's cost each year, so it is based on cost. The life is how many years of the group's annual depreciation it takes to use up the depreciable base, cost less salvage value.\n\nFor Sloth, individual straight-line depreciation is $30,000 for the cameras, $15,000 for the alarm panels, and $15,000 for the access-control systems, or $60,000 a year. Total cost is $400,000 and total salvage value is $40,000, so the depreciable base is $360,000. The composite rate is $60,000 ÷ $400,000 = 15%, and the composite life is $360,000 ÷ $60,000 = 6 years.\n\nOne consequence of a single group rate: when one asset is retired, no gain or loss is recognized; the difference between its cost and any proceeds goes to accumulated depreciation.\n\nSee [Component and Composite Depreciation](/far/assets/property-plant-and-equipment#component-and-composite-depreciation).",
+      "followups": [
+        "Why is no gain or loss recognized on a retirement?",
+        "Is component depreciation required under U.S. GAAP?",
+        "How would Sloth record selling a camera for cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01133.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute each asset's annual depreciation.** Cameras: ($100,000 - $10,000) ÷ 3 = $30,000. Alarm panels: ($150,000 - $30,000) ÷ 8 = $15,000. Access-control systems: $150,000 ÷ 10 = $15,000.\n2. **Total the annual depreciation.** $30,000 + $15,000 + $15,000 = $60,000.\n3. **Total the cost and the depreciable base.** Cost: $400,000. Base: $90,000 + $120,000 + $150,000 = $360,000.\n4. **Compute the composite rate.** $60,000 ÷ $400,000 = 15%.\n5. **Compute the composite life.** $360,000 ÷ $60,000 = 6 years.\n\nThe answer is 15.0%; 6.0 years. On the exam, remember that the rate is per dollar of cost and the life is the years it takes to use up the base.",
+      "followups": [
+        "What is Sloth's annual depreciation on the group?",
+        "What if the cameras had no salvage value?",
+        "How does salvage value affect the composite rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01133.mcq-explain-choices": 1,
+    "MCQ-FAR-01133.mcq-concept": 1,
+    "MCQ-FAR-01133.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01140",
+  "hash": "84bb78b7c531",
+  "answers": [
+    {
+      "id": "MCQ-REG-01140.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. Qualified overtime compensation is only the premium the Fair Labor Standards Act requires, the \"half\" in time and a half. Overtime pay required only by a union contract, and any premium above the FLSA half-time amount, does not count.\n\n**$3,000.** This is the answer. The FLSA premium is half of Gabe's $30 regular rate, $15 an hour, for 200 hours: 200 × $15 = $3,000. It is under the $12,500 cap for a single filer, and his $90,000 of MAGI is below the $150,000 where the phase-down starts.\n\n**$6,000.** This counts the entire premium Gabe received above his regular rate: 200 × ($60 - $30) = $6,000. Half of that premium is the FLSA amount. The other half exists only because of the union contract, and premiums above the FLSA half-time amount do not qualify.\n\n**$9,000.** This counts the full time-and-a-half pay the FLSA requires: 200 × $45 = $9,000. That pay includes $6,000 at the regular rate, which is ordinary pay for the hours worked. Only the $15 premium is qualified.\n\n**$12,000.** This deducts all of the overtime pay. The deduction never covers the regular-rate part or a contract premium, so here it is only a quarter of what Gabe received.\n\n| Part of the $60 hourly pay | Per hour | For 200 hours | Qualified? |\n|---|--:|--:|---|\n| Regular rate | $30 | $6,000 | No |\n| FLSA half-time premium | $15 | $3,000 | Yes |\n| Extra premium under the union contract | $15 | $3,000 | No |\n\nAll $12,000 stays in gross income and is subject to Social Security and Medicare taxes.",
+      "followups": [
+        "What if Gabe's MAGI were $175,000?",
+        "Would a salaried manager exempt from the FLSA qualify?",
+        "How does the qualified tips deduction differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01140.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the deduction for qualified overtime compensation for 2025 through 2028. The idea: the law takes the extra pay that federal law requires for overtime out of taxable income, but nothing more.\n\nThe rules:\n\n- An employee may deduct up to **$12,500 ($25,000 MFJ)** of qualified overtime compensation.\n- Only the premium required by the FLSA counts: the \"half\" in time and a half. The regular rate paid for overtime hours does not count.\n- Overtime paid only because of state law, a union contract, or employer policy does not count, and neither does any premium above the FLSA half-time amount. An employee exempt from the FLSA overtime rules gets no deduction.\n- The deduction is reduced by $100 for every $1,000 of MAGI over $150,000 ($300,000 MFJ). The SSN must be on the return, and married taxpayers must file jointly.\n- The pay stays in gross income and subject to Social Security and Medicare taxes.\n\nApplied to Gabe: his union contract pays double time, $60 an hour, but the FLSA requires only time and a half. The FLSA premium is half of $30, or $15 an hour, so 200 hours give $3,000 of qualified overtime. The other $15 an hour comes from the contract and does not qualify. His $3,000 is under the cap, and his MAGI is below $150,000, so he deducts $3,000.\n\nSee [Qualified Tips and Qualified Overtime (2025-2028)](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-tips-and-qualified-overtime-2025-2028).",
+      "followups": [
+        "Is overtime required only by state law qualified?",
+        "Does the deduction reduce Gabe's payroll taxes?",
+        "What cap applies if Gabe marries and files jointly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01140.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the regular rate.** $30 an hour.\n2. **Find the FLSA premium per hour.** Half the regular rate: $30 × 50% = $15.\n3. **Multiply by the FLSA overtime hours.** 200 × $15 = $3,000.\n4. **Ignore the contract premium.** Double time adds another $15 an hour, but only the FLSA premium counts.\n5. **Check the cap.** $3,000 is under $12,500.\n6. **Check the phase-down.** MAGI of $90,000 is below $150,000, so there is no reduction.\n\nGabe deducts $3,000. On the exam, compute the premium as half the regular rate times the FLSA hours, whatever the employer actually pays.",
+      "followups": [
+        "What if 50 hours were overtime only under state law?",
+        "How would MAGI of $160,000 change the deduction?",
+        "Is the $3,000 still subject to income tax withholding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01140.mcq-explain-choices": 1,
+    "MCQ-REG-01140.mcq-concept": 1,
+    "MCQ-REG-01140.mcq-steps": 1
+  }
+}

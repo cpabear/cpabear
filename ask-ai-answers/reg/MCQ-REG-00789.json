@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00789",
+  "hash": "e42f1e0a0324",
+  "answers": [
+    {
+      "id": "MCQ-REG-00789.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000. With no accumulated E&P, the distribution is tax free up to Nora's stock basis, and basis is increased by the year's income before the distribution and reduced by the loss only after it: $65,000 - ($20,000 + $30,000) = $15,000.\n\n**$15,000.** This is the answer. Basis starts at $20,000, rises by the $30,000 of ordinary business income to $50,000, and then the $65,000 distribution takes it to zero. The $15,000 that exceeds basis is capital gain. The $5,000 capital loss comes off last, finds no basis, and is suspended.\n\n**$20,000.** This subtracts the $5,000 loss before the distribution: basis of $20,000 + $30,000 - $5,000 = $45,000, and $65,000 - $45,000 = $20,000. Stock basis is reduced by distributions before losses, so the loss does not shrink the tax-free amount.\n\n**$35,000.** This treats only the year's $30,000 of income as tax free: $65,000 - $30,000. With no accumulated E&P, a distribution is tax free up to the shareholder's entire stock basis, including the $20,000 she had at the start of the year.\n\n**$45,000.** This compares the distribution with Nora's basis at the start of the year: $65,000 - $20,000. Basis is increased by the year's income before a year-end distribution is applied, so the $30,000 of income adds to the tax-free amount.\n\nThe suspended $5,000 capital loss keeps its character and carries forward until Nora has basis to absorb it.",
+      "followups": [
+        "When can Nora deduct the suspended $5,000 loss?",
+        "Why do distributions come off basis before losses?",
+        "What if Kodiak had accumulated E&P from C years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00789.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules that work together: how distributions are taxed by an S corporation with no accumulated E&P, and the order of stock basis adjustments.\n\n**Distributions with no E&P.** A corporation that has always been an S corporation has never had earnings that escaped shareholder tax, so it skips the AAA and E&P layers. A distribution is a tax-free recovery of stock basis, and any amount beyond basis is capital gain, as if part of the stock had been sold.\n\n**Basis ordering.** Each year, stock basis is adjusted in this order:\n\n| Step | Adjustment |\n|---|---|\n| 1 | Increase for income, including separately stated and tax-exempt income |\n| 2 | Decrease for distributions, not below zero |\n| 3 | Decrease for nondeductible expenses, not below zero |\n| 4 | Decrease for losses and deductions, not below zero |\n\nBecause income comes first and losses last, the year's income protects distributions, and the year's losses cannot cut into the tax-free amount.\n\nFor Nora: $20,000 + $30,000 = $50,000 of basis meets the $65,000 distribution. The first $50,000 is tax free, and $65,000 - $50,000 = $15,000 is capital gain. Basis is then zero, so the $5,000 capital loss is suspended and carried forward. See [Distribution ordering when accumulated E&P exists](/reg/taxation-of-entities/s-corporation#distribution-ordering-when-accumulated-ep-exists).",
+      "followups": [
+        "How does the ordering change when there is accumulated E&P?",
+        "Does tax-exempt income protect a distribution the same way?",
+        "What if Nora had also lent Kodiak $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00789.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for accumulated E&P.** Kodiak has always been an S corporation and has none, so distributions are tax free up to stock basis, and any excess is capital gain.\n2. **Start with beginning basis.** $20,000.\n3. **Add the year's income first.** $20,000 + $30,000 = $50,000.\n4. **Apply the distribution next.** The $65,000 distribution is tax free up to $50,000, which brings basis to zero.\n5. **Compute the gain.** $65,000 - $50,000 = $15,000 of capital gain.\n6. **Apply the loss last.** Basis is zero, so the $5,000 capital loss cannot be deducted. It is suspended and carried forward.\n7. **Answer.** Nora recognizes $15,000 of capital gain.\n\nOn the exam, write the four basis steps in order (income, distributions, nondeductible expenses, losses) and run the numbers down the list. Applying a loss too early is the most common way to land on the wrong gain.",
+      "followups": [
+        "What if the distribution had been $45,000?",
+        "What if Kodiak had a $5,000 penalty instead of the loss?",
+        "What is Nora's stock basis at the end of 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00789.mcq-explain-choices": 1,
+    "MCQ-REG-00789.mcq-concept": 1,
+    "MCQ-REG-00789.mcq-steps": 1
+  }
+}

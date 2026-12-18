@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00174",
+  "hash": "781595df40c2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00174.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Disclose the fire, and state that substantial doubt exists.\" The fire is a nonrecognized subsequent event, so it is disclosed, not recorded. The going concern evaluation looks forward from the issuance date using what is known then, and the fire leaves Panda unable to repay loans due within that year.\n\n**Record the fire loss, and state that substantial doubt exists.** The going concern half is right, but the fire half is not. The plant was intact at December 31, Year 1, so the condition did not exist at the balance sheet date. The $6,000,000 loss belongs in Year 2, and the Year 1 statements disclose it with an estimate of its effect.\n\n**Disclose the fire, and state that substantial doubt exists.** This is the answer. The fire is disclosed as a nonrecognized subsequent event. The going concern evaluation covers obligations due within one year after the March 31, Year 2, issuance date, and the $5,000,000 of loans due in December, Year 2, falls inside it. With no approved plan to obtain financing, the doubt is not alleviated, so the notes state that substantial doubt exists, with the conditions, management's evaluation of them, and its plans.\n\n**Disclose the fire, with no going concern disclosure.** The fire half is right, but this treats the going concern evaluation as if it looked only at conditions at the balance sheet date. It covers conditions known or reasonably knowable when the statements are issued, including the fire.\n\n**Record the fire loss, and adopt the liquidation basis.** Both halves are wrong. The fire loss belongs in Year 2, and the liquidation basis applies only when liquidation is imminent. Panda still reports on the going concern basis.\n\nThe key is that the two rules look at different moments: recognition asks what existed at the balance sheet date, while going concern asks what is known at issuance.",
+      "followups": [
+        "What if management had an approved financing plan?",
+        "Why is the fire not recorded in Year 1?",
+        "What would the subsequent event note include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00174.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules that use the period after year-end differently: subsequent events and going concern.\n\n**Subsequent events (ASC 855).** An event after the balance sheet date but before issuance is recognized only if it gives evidence about a condition that existed at the balance sheet date. If the condition arose afterward, the entity discloses the nature of the event and an estimate of its effect without adjusting. Panda was sound at year-end, and the plant burned on February 15, Year 2, so the fire is disclosed, not recorded.\n\n**Going concern (ASC 205-40).** Management evaluates whether conditions and events raise substantial doubt about the entity's ability to continue as a going concern within one year after the date the statements are issued, using what is known or reasonably knowable at that date, including events after year-end. If the doubt is not alleviated by plans that are probable of being effectively implemented, the notes must state that substantial doubt exists.\n\n| Rule | Looks at | Panda's result |\n|---|---|---|\n| Subsequent events | Conditions at December 31, Year 1 | Fire arose later: disclose, do not record |\n| Going concern | What is known at March 31, Year 2, and obligations due through March 31, Year 3 | $5,000,000 of loans due December, Year 2, with no approved plan: state substantial doubt |\n\nSo the same fire is disclosed, not recorded, as a subsequent event, yet it still counts in the going concern evaluation. The statements remain on the going concern basis, because the liquidation basis applies only when liquidation is imminent. See [Going Concern](/far/financial-statement-presentation/notes-to-financial-statements#going-concern).",
+      "followups": [
+        "When must a plan be approved to alleviate doubt?",
+        "What if the fire had happened on December 30?",
+        "When does the liquidation basis apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00174.mcq-explain-choices": 1,
+    "MCQ-FAR-00174.mcq-concept": 1,
+    "MCQ-FAR-00174.mcq-remember": 1
+  }
+}

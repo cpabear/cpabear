@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01582",
+  "hash": "7551a0e44871",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01582.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $104,825. The upper misstatement limit is projected misstatement plus basic precision plus an incremental allowance, and each piece has its own rule.\n\n**$95,030.** This uses the $3,800 actually found ($2,000 + $1,200 + $600) instead of the projections, and bases the incremental allowance on those amounts too ($1,200 × 0.75 + $600 × 0.55 = $1,230). Customers Y and Z are smaller than the $30,000 interval, so each stands in for the whole interval it came from and is projected through its tainting percentage.\n\n**$99,500.** This gets projected misstatement ($9,500) and basic precision ($90,000) right but stops there. Each misstatement found in an item smaller than the interval adds uncertainty, which the incremental allowance covers. Leaving it out would wrongly bring the limit under the $100,000 tolerable misstatement.\n\n**$103,925.** This pairs the multipliers with the wrong projections: $1,500 × 0.75 + $6,000 × 0.55 = $4,425. The projections are ranked from largest to smallest, so the $6,000 takes the larger 0.75 multiplier.\n\n**$104,825.** This is the answer: $9,500 + $90,000 + $5,325. Customer X, at $45,000, is larger than the interval, so its $2,000 is used as found and gets no incremental allowance.\n\n| Customer | Tainting | Projected | Incremental allowance |\n|---|---|---:|---:|\n| X | Not applicable | $2,000 | None |\n| Y | 20% | $6,000 | $6,000 × 0.75 = $4,500 |\n| Z | 5% | $1,500 | $1,500 × 0.55 = $825 |",
+      "followups": [
+        "Why does Customer X get no incremental allowance?",
+        "What should the auditor do now that the limit exceeds $100,000?",
+        "What would the limit be if no misstatements were found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01582.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a PPS sample is evaluated: projecting each misstatement, then adding an allowance for sampling risk to reach the upper misstatement limit.\n\nThe idea: the misstatements found in a sample understate what is in the population, so each one is projected. Even the projection is only a point estimate, so the auditor adds a cushion for sampling risk and compares the total with tolerable misstatement.\n\nThe rule:\n\n1. For an item at least as large as the interval, the misstatement is used as found, because every dollar of it was tested.\n2. For an item smaller than the interval, the projection is the tainting percentage (misstatement ÷ recorded amount) times the interval.\n3. Basic precision is the reliability factor for zero misstatements times the interval.\n4. The incremental allowance ranks the projections of items smaller than the interval from largest to smallest and multiplies each by the increase in the reliability factor for one more misstatement, minus 1 (0.75, then 0.55, at 95%).\n5. Upper misstatement limit = projected misstatement + basic precision + incremental allowance.\n\nApplied to Grizzly: X's $2,000 is used as found, Y projects to 20% × $30,000 = $6,000, and Z to 5% × $30,000 = $1,500, for $9,500. Basic precision is 3.00 × $30,000 = $90,000, and the incremental allowance is $4,500 + $825 = $5,325. The limit, $104,825, exceeds the $100,000 tolerable misstatement, so the auditor cannot accept the balance as recorded at 95% confidence.\n\nSee [Evaluating a PPS Sample](/aud/audit-sampling/sampling-for-substantive-tests#evaluating-a-pps-sample).",
+      "followups": [
+        "Why is basic precision needed even with no misstatements?",
+        "What options does the auditor have when the limit is too high?",
+        "How did planning for expected misstatement leave room here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01582.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items by size.** Customer X ($45,000) is at least the $30,000 interval; Y ($6,000) and Z ($12,000) are smaller.\n2. **Project each misstatement.** X: $45,000 - $43,000 = $2,000, used as found. Y: $1,200 ÷ $6,000 = 20%, times $30,000 = $6,000. Z: $600 ÷ $12,000 = 5%, times $30,000 = $1,500. Total: $9,500.\n3. **Compute basic precision.** 3.00 × $30,000 = $90,000.\n4. **Find the multipliers.** 4.75 - 3.00 - 1 = 0.75, and 6.30 - 4.75 - 1 = 0.55.\n5. **Compute the incremental allowance.** Largest projection first: $6,000 × 0.75 = $4,500, then $1,500 × 0.55 = $825, for $5,325.\n6. **Add the pieces.** $9,500 + $90,000 + $5,325 = $104,825.\n\nThe upper misstatement limit is $104,825. On the exam, rank the projections before applying the multipliers, and leave items at least as large as the interval out of the allowance.",
+      "followups": [
+        "Would the auditor accept the balance at this limit?",
+        "What if Customer Y's balance were $35,000?",
+        "How would 90% confidence change basic precision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01582.mcq-explain-choices": 1,
+    "MCQ-AUD-01582.mcq-concept": 1,
+    "MCQ-AUD-01582.mcq-steps": 1
+  }
+}

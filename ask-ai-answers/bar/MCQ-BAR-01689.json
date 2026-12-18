@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01689",
+  "hash": "97516ee15885",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01689.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. A proprietary fund defers the difference between the reacquisition price and the old debt's net carrying amount and recognizes it in interest expense over the shorter of the old debt's remaining life or the new debt's life.\n\n**$20,000.** This measures the difference from the face amount: $5,240,000 - $5,000,000 = $240,000, divided by 12 years. The comparison is with the net carrying amount, the face amount adjusted for the unamortized discount: $5,000,000 - $120,000 = $4,880,000.\n\n**$24,000.** This uses the right difference, $360,000, but spreads it over the old bonds' remaining 15 years. The period is the shorter of the two lives, and the new bonds mature in 12 years.\n\n**$30,000.** This is the answer. The difference is $5,240,000 - $4,880,000 = $360,000, a deferred outflow because the fund paid more than the carrying amount. Spread over 12 years, it adds $30,000 to interest expense each year.\n\n**$360,000.** This recognizes the whole difference in Year 2, as a business would with a loss on extinguishment. GASB treats a refunding as replacing one borrowing with another, so the difference is deferred and recognized in interest expense over time.\n\nThe 3% rate on the new bonds sets their own interest cost and has no effect on the amortization of the deferred amount.",
+      "followups": [
+        "What deferred outflow remains at December 31, Year 2?",
+        "What if the price had been below the carrying amount?",
+        "Is the deferred outflow part of net investment in capital assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01689.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a proprietary fund reports the difference that arises when it refunds debt.\n\nThe idea: in a refunding, a fund issues new bonds and uses the proceeds to retire old ones, often to capture a lower interest rate. The price paid to retire the old bonds, the reacquisition price, rarely equals their net carrying amount. A business would report the difference at once as a gain or loss. GASB sees the refunding as one borrowing replacing another, so it spreads the difference over time as part of interest cost.\n\nThe rule: the difference is a deferred outflow of resources when the reacquisition price is higher than the net carrying amount, or a deferred inflow of resources when it is lower. It is recognized as a component of interest expense over the shorter of the remaining life of the old debt or the life of the new debt.\n\nApplied to Grizzly County's water fund: the old bonds' net carrying amount is $5,000,000 - $120,000 = $4,880,000. The fund paid $5,240,000, so it reports a $360,000 deferred outflow. The old bonds had 15 years left and the new bonds run 12, so the shorter period is 12 years, and $360,000 ÷ 12 = $30,000 is added to interest expense in Year 2.\n\nThe chapter's example, where the old bonds' remaining life is the shorter one, is in [Deferred Amounts From Debt Refundings](/bar/governmental-financial-statements/proprietary-funds-financial-statements#deferred-amounts-from-debt-refundings).",
+      "followups": [
+        "What journal entry records this refunding?",
+        "Do the government-wide statements treat refundings the same way?",
+        "How would a premium on the old bonds change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01689.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the old bonds' net carrying amount.** Face less unamortized discount: $5,000,000 - $120,000 = $4,880,000.\n2. **Compare it with the reacquisition price.** $5,240,000 - $4,880,000 = $360,000. The price is higher, so this is a deferred outflow.\n3. **Pick the amortization period.** The shorter of the old bonds' remaining 15 years and the new bonds' 12 years: 12 years.\n4. **Amortize straight-line.** $360,000 ÷ 12 = $30,000 added to interest expense for Year 2.\n\nThe answer is $30,000. On the exam, write down both lives and circle the shorter before you divide.",
+      "followups": [
+        "What is the deferred outflow balance after Year 2?",
+        "What if the new bonds matured in 20 years?",
+        "Where does the deferred outflow appear in net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01689.mcq-explain-choices": 1,
+    "MCQ-BAR-01689.mcq-concept": 1,
+    "MCQ-BAR-01689.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01827",
+  "hash": "3af52a672b5b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01827.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the measurement rules in the published protocol. In an attestation engagement, the criteria are the benchmarks used to measure or evaluate the subject matter, and the other three choices are the engagement's other building blocks.\n\n**Bear's greenhouse gas emissions.** This is the subject matter: the thing being reported on. The CPA's report tells users whether the emissions, as presented in Bear's statement of emissions, measure up against the benchmark. Mixing up what is measured with the yardstick used to measure it is the mistake behind this choice.\n\n**The measurement rules in the published protocol.** This is the answer. The protocol says what counts as an emission and how to measure it, so it is the benchmark. The CPA found the rules relevant, objective, measurable, and complete, and users can see them because the protocol is published, so the criteria are suitable and the engagement can proceed.\n\n**Management's written assertion.** This is the assertion: the responsible party's statement that the subject matter is presented in accordance with the criteria. It refers to the criteria but is not itself the benchmark.\n\n**Bear's management.** This is the responsible party, the party responsible for the subject matter. Management applied the criteria when it measured the emissions, but the party that applies a benchmark is not the benchmark.\n\n| Building block | In this engagement |\n|---|---|\n| Subject matter | Bear's Year 2 emissions |\n| Criteria | The protocol's measurement rules |\n| Responsible party | Bear's management |\n| Assertion | Management's written statement about the emissions |\n\nThe lenders' request explains why Bear wants the report, but it does not change any of these roles.",
+      "followups": [
+        "What makes criteria suitable for an attestation engagement?",
+        "What if the protocol were available only to Bear's lenders?",
+        "Does every attestation engagement need a written assertion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01827.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the vocabulary every attestation engagement shares. A CPA attests to something by measuring it against a benchmark, so you need to tell apart the thing measured, the benchmark, and the people and statements around them.\n\nThe rule: every attestation engagement measures a **subject matter** against **criteria**. The subject matter is what the report is about, such as an entity's emissions, its compliance with a contract, or a forecast. The criteria are the benchmarks used to measure or evaluate it. The **responsible party**, usually management, is responsible for the subject matter, and in many engagements it gives the practitioner a written **assertion** about it. The practitioner may accept the engagement only if the criteria are suitable (relevant, objective, measurable, and complete) and available to the intended users.\n\nApplied to Bear: the subject matter is Bear's Year 2 emissions, presented in its statement of emissions. The criteria are the protocol's measurement rules, which decide how each emission is counted. Bear's management is the responsible party, and its written statement that the statement of emissions follows the protocol is the assertion. Because the protocol is published and the CPA judged its rules relevant, objective, measurable, and complete, the criteria are suitable and the examination can go ahead.\n\nThe chapter's section on [The Building Blocks: Subject Matter, Criteria, and Assertions](/aud/attestation-and-review-engagements/attestation-engagements#the-building-blocks-subject-matter-criteria-and-assertions) gives more examples, including when a report must restrict its use.",
+      "followups": [
+        "Can a CPA examine emissions without management's assertion?",
+        "What would make the protocol's rules not objective?",
+        "When must an examination report restrict its use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01827.mcq-explain-choices": 1,
+    "MCQ-AUD-01827.mcq-concept": 1
+  }
+}

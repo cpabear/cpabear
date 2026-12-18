@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00401",
+  "hash": "c06655453119",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00401.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. A contribution followed within two years by a distribution to the same partner is presumed to be a disguised sale. Pat is treated as selling part of the land to Kodiak for the $60,000 of cash.\n\n**$0.** This treats the cash as an ordinary distribution and tests it against outside basis: $40,000 for the land + $30,000 of income = $70,000, which covers the $60,000. Because the transfers are presumed to be a sale, the cash is the price for part of the land, and the sale produces gain no matter how much outside basis Pat has.\n\n**$20,000.** This subtracts the land's whole $40,000 basis from the $60,000: $60,000 - $40,000. Pat sold only part of the land, so only that part's basis is recovered.\n\n**$36,000.** This is the answer. The fraction sold is the cash over the land's FMV: $60,000 / $100,000 = 60%. The basis of that part is 60% × $40,000 = $24,000, so the gain is $60,000 - $24,000 = $36,000.\n\n**$60,000.** This taxes all of the cash as if the land had no basis. Pat recovers the basis of the part she is treated as selling.\n\nPat contributed the other 40% of the land under §721, so her outside basis is 40% × $40,000 = $16,000, plus her $30,000 share of income, or $46,000. Kodiak's basis in the land is the $60,000 it paid for 60% plus the $16,000 carryover basis of the 40% contributed, or $76,000. The 30% interest does not enter the computation.",
+      "followups": [
+        "What if the cash came three years after the contribution?",
+        "How could Pat rebut the presumption?",
+        "What if the land were worth $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00401.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the disguised sale rule for a contribution followed by a distribution.\n\nA contribution of property to a partnership is normally tax-free, and a distribution of cash is tax-free up to outside basis. Put the two together within a short time and the result looks like a sale: Pat hands Kodiak land, Kodiak hands Pat cash. The Code treats it that way.\n\nThe rule: when a partner contributes property and the partnership distributes money or other property to that partner within two years, the transfers are presumed to be a sale of the property to the partnership unless the facts clearly show otherwise (§707(a)(2)(B)). The partner is treated as selling the fraction of the property that the cash bears to the property's FMV, recognizes gain on that part, and contributes only the rest.\n\n| | Sold (60%) | Contributed (40%) |\n|---|---:|---:|\n| FMV | $60,000 | $40,000 |\n| Basis | 24,000 | 16,000 |\n| Pat's result | $36,000 gain | $16,000 of outside basis |\n\nThe fraction is $60,000 / $100,000 = 60%. Pat's amount realized is the $60,000 of cash, and the basis of the part sold is 60% of $40,000. Because the cash is the price in a sale, outside basis never enters the gain computation, which is why testing the cash against Pat's outside basis gives the wrong result of no gain.\n\nSo Pat recognizes $36,000. See [Partner Outside Basis](/tcp/entity-tax-compliance/how-to-review-basis-schedules#partner-outside-basis).",
+      "followups": [
+        "What is Kodiak's basis in the land afterward?",
+        "Does the presumption apply if Kodiak distributed property instead?",
+        "How does a reviewer spot a disguised sale on a schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00401.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the timing.** Contribution in March 2026, cash in November 2026: within two years, and nothing rebuts the presumption, so the transfers are a disguised sale.\n2. **Find the fraction sold.** Cash $60,000 / land FMV $100,000 = 60%.\n3. **Find the basis of the part sold.** 60% × $40,000 = $24,000.\n4. **Compute the gain.** $60,000 - $24,000 = $36,000.\n5. **Treat the rest as a contribution.** 40% × $40,000 = $16,000 of basis carries over to Kodiak and into Pat's outside basis.\n6. **Finish outside basis.** $16,000 + $30,000 share of income = $46,000. The cash is the sale price, so it does not reduce outside basis.\n\nAnswer: $36,000.\n\nOn the exam, a contribution of property and a distribution to the same partner within two years is the signal. Do the sale computation first, and only then build outside basis from the part contributed.",
+      "followups": [
+        "What if Kodiak distributed $25,000 instead?",
+        "What would Pat's gain be if the land's basis were $80,000?",
+        "Why does Pat's share of income not shelter the cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00401.mcq-explain-choices": 1,
+    "MCQ-TCP-00401.mcq-concept": 1,
+    "MCQ-TCP-00401.mcq-steps": 1
+  }
+}

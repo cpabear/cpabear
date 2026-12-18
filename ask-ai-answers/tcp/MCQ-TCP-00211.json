@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00211",
+  "hash": "01fb62792979",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00211.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3.25%. Qualified dividends are taxed at the capital gain rate, here 15%, plus the 3.8% net investment income tax, a combined 18.8%.\n\n**2.57%.** This taxes the dividends at Quinn's 32% ordinary rate plus the NIIT: 4.0% × (1 - 0.358) = 2.57%. Qualified dividends are taxed at the capital gain rates, here 15%, not at ordinary rates.\n\n**3.25%.** This is the answer. 4.0% × (1 - 0.15 - 0.038) = 4.0% × 0.812 = 3.25%.\n\n**3.40%.** This leaves out the NIIT: 4.0% × (1 - 0.15) = 3.40%. Dividends are net investment income, so Quinn pays the 3.8% tax on them too.\n\n**4.00%.** This treats the dividends as tax-exempt, like municipal bond interest. Qualified dividends are taxed, though at a lower rate than interest.\n\nThe corporate bond is there for comparison, not for the computation asked. Its interest is ordinary income plus NIIT: 5.5% × (1 - 0.358) = 3.53%. The bond still yields more after tax, but by much less than the 1.5-point gap in pretax yields suggests.",
+      "followups": [
+        "How would nonqualified dividends change the yield?",
+        "What MAGI brings in the net investment income tax?",
+        "Why does the timing of tax on stock gains matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00211.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the after-tax return on an investment whose income is taxed at a preferential rate, and how the NIIT fits in.\n\nIn plain English, not all investment income is taxed alike. Interest on a corporate bond is ordinary income. Qualified dividends get the lower 0%, 15%, or 20% rates that apply to long-term gains. On top of either, high-income investors owe the 3.8% net investment income tax. To compare investments, apply to each yield the rates that actually reach its income.\n\nThe rule from the chapter: after-tax return = pretax return × (1 - marginal tax rate).\n\n| Income | Regular rate for Quinn | NIIT | Combined |\n|---|---:|---:|---:|\n| Qualified dividends | 15% | 3.8% | 18.8% |\n| Corporate bond interest | 32% | 3.8% | 35.8% |\n\n| Investment | After-tax yield |\n|---|---:|\n| Stock: 4.0% × (1 - 0.188) | 3.25% |\n| Bond: 5.5% × (1 - 0.358) | 3.53% |\n\nThe stock's after-tax yield is 3.25%. Its lower dividend rate narrows the bond's 1.5-point pretax lead to about 0.28 points after tax, though the bond still comes out ahead. See [Comparing Investments](/tcp/personal-financial-planning/#comparing-investments).",
+      "followups": [
+        "Does the NIIT apply to municipal bond interest?",
+        "What rates can apply to qualified dividends?",
+        "How is appreciation still held at death taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00211.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the rate on qualified dividends.** 15% for Quinn, not the 32% ordinary rate.\n2. **Add the NIIT.** Quinn owes it, and dividends are net investment income: 15% + 3.8% = 18.8%.\n3. **Find what Quinn keeps.** 1 - 0.188 = 0.812.\n4. **Compute the after-tax yield.** 4.0% × 0.812 = 3.248%, or 3.25%.\n5. **Compare with the bond, if you want.** 5.5% × (1 - 0.32 - 0.038) = 5.5% × 0.642 = 3.53%.\n\nAnswer: 3.25%.\n\nExam tip: list every tax that reaches the income before you multiply. The NIIT is easy to forget because it sits outside the regular rate schedule.",
+      "followups": [
+        "What if Quinn did not owe the NIIT?",
+        "What if Quinn's dividend rate were 20%?",
+        "What would the bond yield without the NIIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00211.mcq-explain-choices": 1,
+    "MCQ-TCP-00211.mcq-concept": 1,
+    "MCQ-TCP-00211.mcq-steps": 1
+  }
+}

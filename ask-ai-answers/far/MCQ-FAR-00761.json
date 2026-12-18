@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00761",
+  "hash": "2fbd07523d0b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00761.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $650,000. Only donors impose restrictions. Both endowments were restricted by their donors; the quasi-endowment was set aside by the board.\n\n**$400,000.** This leaves out the term endowment because its principal will be free for any use in ten years. Until the term ends, the donor's requirement to keep the cash invested is a restriction, so the $250,000 is with donor restrictions now.\n\n**$550,000.** This counts the quasi-endowment instead of the term endowment: $400,000 + $150,000. It gets both gifts wrong. A board designation never creates a donor restriction, while the term endowment is restricted by its donor.\n\n**$650,000.** This is the answer. The $250,000 term endowment and the $400,000 permanent endowment are both restricted by their donors: $250,000 + $400,000 = $650,000.\n\n**$800,000.** This also counts the quasi-endowment: $650,000 + $150,000. The board can undo its own designation, so the quasi-endowment stays in net assets without donor restrictions, where Bruin may show it as board-designated.\n\nThe gifts earned no return by year-end, so nothing else enters the restricted balance.",
+      "followups": [
+        "What happens to the term endowment after ten years?",
+        "How should Bruin show the quasi-endowment on the statement?",
+        "Is the endowment return also restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00761.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three kinds of endowment and which class of net assets each belongs to.\n\nIn plain English, an endowment is money set aside to be invested rather than spent. What matters for the class is *who* set it aside. A donor's requirement is a restriction; the board's decision is not, because the board can reverse it.\n\n| Endowment | Who sets it aside | Class | When it leaves the restricted class |\n|---|---|---|---|\n| Permanent | Donor, forever | With donor restrictions | The principal never does |\n| Term | Donor, for a period or until an event | With donor restrictions | When the term ends, unless the donor named a purpose for the principal |\n| Quasi | Board | Without donor restrictions | Never in the restricted class |\n\nA term endowment is restricted until its term ends, even though the principal will then be free. At that point the principal is released to net assets without donor restrictions, or, if the donor named a purpose, stays restricted until spent for it. Both kinds of donor endowment are kept apart from cash available for current use, and their return stays restricted until the board appropriates it.\n\nFor Bruin: $250,000 term + $400,000 permanent = $650,000 with donor restrictions. The $150,000 quasi-endowment is without donor restrictions. See [Term Endowments](/far/specialized-reporting/nfp-statement-of-financial-position#term-endowments).",
+      "followups": [
+        "Is a term endowment counted in available financial assets?",
+        "What if the donor named a purpose after the term?",
+        "Can the board release a quasi-endowment by a vote?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00761.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask who limited each gift.** That decides the class.\n2. **Term endowment, $250,000.** The donor requires it to be invested for ten years. That is a donor restriction until the term ends, so it is with donor restrictions.\n3. **Permanent endowment, $400,000.** The donor requires it to be held forever. With donor restrictions.\n4. **Quasi-endowment, $150,000.** The gift itself had no donor restrictions, and the board's designation does not create one. Without donor restrictions.\n5. **Check for investment return.** None was earned by year-end, so nothing more to add.\n6. **Add the restricted gifts.** $250,000 + $400,000 = $650,000.\n\nNet assets with donor restrictions are $650,000.\n\nOn the exam, \"quasi-endowment,\" \"board-designated,\" and \"set aside by the board\" all signal net assets without donor restrictions, however permanent the board makes it sound.",
+      "followups": [
+        "What entry releases the term endowment in Year 11?",
+        "What would net assets without donor restrictions include?",
+        "How is the term endowment's cash presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00761.mcq-explain-choices": 1,
+    "MCQ-FAR-00761.mcq-concept": 1,
+    "MCQ-FAR-00761.mcq-steps": 1
+  }
+}

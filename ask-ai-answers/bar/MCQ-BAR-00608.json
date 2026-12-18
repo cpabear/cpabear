@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00608",
+  "hash": "2bec68134d8c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00608.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,700,000. The consideration transferred is the acquisition-date fair value of everything Polar gives Kodiak's owners: $600,000 of cash, shares of 30,000 × $25 = $750,000, land at its $260,000 fair value, and the earn-out at its $90,000 fair value. $600,000 + $750,000 + $260,000 + $90,000 = $1,700,000.\n\n**$1,610,000.** This leaves out the $90,000 earn-out. Contingent consideration is part of the consideration transferred at its acquisition-date fair value, however uncertain the payment; the fair value already reflects the chance of paying.\n\n**$1,640,000.** This includes the land at its $200,000 carrying amount. Assets transferred are measured at fair value, $260,000, and the $60,000 difference is a gain in Polar's earnings.\n\n**$1,680,000.** This measures the shares net of the $20,000 of registration and issuance costs: $750,000 - $20,000 = $730,000. Those costs reduce additional paid-in capital, but the shares given for the business are still worth $750,000.\n\n**$1,700,000.** This is the answer.\n\nTwo amounts in the stem are not used: the $150,000 maximum earn-out, because the fair value already weighs the chance of paying it, and the $70,000 of legal and advisory fees, which is expensed.",
+      "followups": [
+        "How does Polar record the $60,000 gain on the land?",
+        "What if the earn-out were payable in a fixed number of shares?",
+        "What happens if the earn-out's fair value rises later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00608.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the consideration transferred when an acquirer pays with several kinds of consideration at once.\n\nThe idea: the consideration is the price of the business, so each thing Polar hands over counts at what it is worth on the acquisition date, not at what it cost Polar or what it might eventually cost.\n\n| Component | Measured at | Polar |\n|---|---|---:|\n| Cash | Amount paid | $600,000 |\n| Shares issued | Fair value: 30,000 × $25 | 750,000 |\n| Land transferred | Fair value | 260,000 |\n| Earn-out | Acquisition-date fair value | 90,000 |\n| Consideration transferred | | $1,700,000 |\n\nThree amounts sit outside the consideration:\n\n- **The gain on the land.** Transferring an asset at fair value is like selling it, so Polar recognizes a gain of $260,000 - $200,000 = $60,000 in earnings.\n- **Share registration and issuance costs.** The $20,000 reduces additional paid-in capital. The shares are recorded as $30,000 of common stock and $750,000 - $30,000 - $20,000 = $700,000 of net APIC.\n- **Legal and advisory fees.** The $70,000 is expensed as incurred.\n\nNone of them changes the $1,700,000 that goodwill is measured from. See [Example: Bear Co. Acquires Cub Entertainment](/bar/technical-accounting-combinations-and-reporting/business-combinations#example-bear-co-acquires-cub-entertainment).",
+      "followups": [
+        "Why is the land transfer treated like a sale?",
+        "How would a note to the sellers be measured?",
+        "What goodwill results if Kodiak's net assets are $1,500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00608.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cash.** $600,000.\n2. **Shares at fair value.** 30,000 × $25 = $750,000. The $20,000 of issuance costs reduces APIC, not this amount.\n3. **Land at fair value.** $260,000, not its $200,000 carrying amount. Polar also records a $60,000 gain.\n4. **Earn-out at fair value.** $90,000, not the $150,000 maximum.\n5. **Add them.** $600,000 + $750,000 + $260,000 + $90,000 = $1,700,000.\n6. **Leave out the fees.** The $70,000 of legal and advisory fees is expensed.\n\nThe answer is $1,700,000.\n\nOn the exam, every component of the consideration is at acquisition-date fair value. Carrying amounts, face amounts, maximum payouts, and amounts net of issuance costs are all traps.",
+      "followups": [
+        "What entry records the shares Polar issues?",
+        "Is the earn-out a liability or equity here?",
+        "Would the $70,000 be capitalized in an asset acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00608.mcq-explain-choices": 1,
+    "MCQ-BAR-00608.mcq-concept": 1,
+    "MCQ-BAR-00608.mcq-steps": 1
+  }
+}

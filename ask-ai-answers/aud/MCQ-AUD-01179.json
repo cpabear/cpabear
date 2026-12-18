@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01179",
+  "hash": "e31df77f7736",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01179.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an unmodified conclusion and a separate going concern section. When substantial doubt about going concern remains after management's plans and the statements disclose it adequately, AR-C 90 requires the review report to add a section headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern,\" which states that the conclusion is not modified.\n\n**An unmodified conclusion and an emphasis-of-matter paragraph.** The conclusion is right, but the paragraph is the wrong tool. An emphasis-of-matter paragraph is optional, for doubt that management's plans alleviate, and it is what a compilation may use. When the doubt remains in a review, AR-C 90 calls for the separate going concern section instead.\n\n**An unmodified conclusion and a separate going concern section.** This is the answer. Note 3 describes the conditions and plans adequately, so the statements do not depart from GAAP and the conclusion stays unmodified. The section draws attention to Note 3 and says that substantial doubt exists, with no conditional language.\n\n**A qualified conclusion that describes the going concern doubt.** A qualified conclusion responds to a departure from GAAP. Substantial doubt that is adequately disclosed is not a departure, so there is nothing to qualify. A modified conclusion would follow only if Note 3 were inadequate.\n\n**No review report until the doubt about Polar's future is resolved.** An uncertainty about the future does not stop the accountant from completing the review. A review report is withheld only when the review itself cannot be completed, for example when management refuses inquiries or will not provide the representation letter.\n\nThe three years of losses and the callable loan explain why the doubt exists. They do not change the reporting, because the doubt is adequately disclosed.",
+      "followups": [
+        "What if Note 3 did not adequately disclose the doubt?",
+        "When is an emphasis-of-matter paragraph used for going concern?",
+        "How would an audit report show the same doubt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01179.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a review report deals with substantial doubt about going concern. A review is not designed to find going concern problems, but the accountant cannot ignore signs of them. When information suggests the entity may not continue as a going concern for a reasonable period, the accountant asks management to consider the matter, including its plans and the need for disclosure, and then evaluates whether the statements disclose it adequately.\n\nWhat the report says depends on what the accountant concludes:\n\n| Conclusion | Review report |\n|---|---|\n| Substantial doubt remains and is adequately disclosed | Unmodified conclusion plus a required going concern section |\n| Management's plans alleviate the doubt, and the notes describe it adequately | Unmodified conclusion; an emphasis-of-matter paragraph is optional |\n| Disclosure is inadequate | A departure from GAAP: qualified or adverse conclusion |\n\nThe going concern section is headed \"Substantial Doubt About the Entity's Ability to Continue as a Going Concern.\" It draws attention to the note that describes the conditions and management's plans, says that substantial doubt exists, and states that the conclusion is not modified with respect to the matter. It is a pointer for readers, not a criticism of the statements.\n\nPolar's losses and loan default leave substantial doubt after management's plans, and Note 3 describes the conditions and plans adequately. The review found nothing else. So Birch & Burrow gives an unmodified conclusion and adds the going concern section pointing to Note 3. See [Going Concern in a Review Report](/aud/attestation-and-review-engagements/sample-accountant-reports#going-concern-in-a-review-report).",
+      "followups": [
+        "Is a going concern paragraph required in a compilation?",
+        "Must the accountant look for going concern problems in a review?",
+        "Can a review report have both a qualification and this section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01179.mcq-explain-choices": 2,
+    "MCQ-AUD-01179.mcq-concept": 2,
+    "MCQ-AUD-01179.mcq-remember": 2
+  }
+}

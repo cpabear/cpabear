@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00628",
+  "hash": "944c69e448fd",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00628.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. The appraisal is a measurement period adjustment: it is new information about the building's value on January 1, received within one year. Identifiable net assets fall to $1,000,000 - $60,000 = $940,000, and goodwill becomes ($900,000 + $280,000) - $940,000 = $240,000.\n\n**$120,000.** This moves goodwill the wrong way: $180,000 - $60,000. A lower value for an acquired asset decreases the identifiable net assets, so goodwill, the residual, increases.\n\n**$225,000.** This adds only Polar's 75% share of the adjustment: $180,000 + 75% × $60,000 = $225,000. Because the NCI is measured at a fixed fair value, goodwill is the whole residual, and the full $60,000 goes to goodwill.\n\n**$240,000.** This is the answer: $180,000 + $60,000.\n\n**$270,000.** This also adds the $30,000 fire loss: $240,000 + $30,000. The fire on November 1 happened after the acquisition date, so it is a loss in Year 1 earnings, not new information about January 1.",
+      "followups": [
+        "How does Polar record the fire loss?",
+        "What if the appraisal had arrived in February, Year 2?",
+        "Would the IFRS proportionate method change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00628.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the noncontrolling interest, measured at fair value, with a measurement period adjustment.\n\n**Goodwill with an NCI.** Polar records 100% of Kodiak's identifiable net assets and the NCI at fair value, so goodwill is the whole residual:\n\nGoodwill = consideration transferred + fair value of NCI - fair value of identifiable net assets = $900,000 + $280,000 - $1,000,000 = $180,000, provisionally.\n\nBecause the NCI enters that formula at a fixed fair value, any change in the identifiable net assets flows to goodwill dollar for dollar; it is not split by ownership.\n\n**The measurement period adjustment.** New information about facts that existed at the acquisition date, learned within one year, adjusts the provisional amount and goodwill. Events after the acquisition date go to earnings.\n\n| Event | About January 1 facts? | Treatment |\n|---|---|---|\n| May 1 appraisal: building worth $60,000 less | Yes | Building down, goodwill up $60,000 |\n| November 1 fire: $30,000 loss | No | Loss in Year 1 earnings |\n\n```journal\nMay 1, Year 1\nDr. Goodwill[a] 60,000\nCr. Building[a] 60,000\n```\n\nGoodwill is $180,000 + $60,000 = $240,000. See [Measurement Period Adjustments](/bar/technical-accounting-combinations-and-reporting/business-combinations#measurement-period-adjustments).",
+      "followups": [
+        "Does the adjustment change the NCI's balance?",
+        "What happens to depreciation on the building?",
+        "What if the appraisal showed the building was worth more?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00628.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm provisional goodwill.** ($900,000 + $280,000) - $1,000,000 = $180,000.\n2. **Classify the appraisal.** It shows the building's value on January 1 and arrives on May 1, within one year: a measurement period adjustment.\n3. **Adjust the identifiable net assets.** $1,000,000 - $60,000 = $940,000.\n4. **Recompute goodwill.** $1,180,000 - $940,000 = $240,000.\n5. **Classify the fire.** It happened after the acquisition date, so the $30,000 is a loss in earnings and leaves goodwill alone.\n\nThe answer is $240,000.\n\nOn the exam, with the NCI at fair value, a measurement period adjustment moves goodwill by its full amount, in the opposite direction from the asset.",
+      "followups": [
+        "What is Polar's own share of the revised goodwill?",
+        "What if the building were worth $200,000 more?",
+        "What if the fire had happened before January 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00628.mcq-explain-choices": 1,
+    "MCQ-BAR-00628.mcq-concept": 1,
+    "MCQ-BAR-00628.mcq-steps": 1
+  }
+}

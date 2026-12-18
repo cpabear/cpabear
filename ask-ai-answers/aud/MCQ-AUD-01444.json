@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01444",
+  "hash": "945d5c1475b0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01444.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to update the flowchart and evaluate the controls over phone orders. A walkthrough ends by comparing what the auditor saw with its documentation, and probing questions like \"What other kinds of orders come through here?\" exist to find the paths a single transaction does not show.\n\n**Update the flowchart and evaluate the controls over phone orders.** This is the answer. Phone orders take a different path: keyed straight into billing, with no credit check. The auditor adds the path to its flowchart, asks whether any other control addresses the risk that goods are sold on credit to customers who cannot pay, and considers the effect on the valuation of receivables. At about 15% of sales, the path is far from trivial.\n\n**Rely on the walkthrough of the standard sale for all types of orders.** One sample transaction shows one path. Phone orders follow another, so the standard sale says nothing about how they are handled. Relying on it would leave 15% of sales outside the understanding.\n\n**Test a sample of phone orders for evidence of the ERP's credit check.** The ERP's credit check never touches phone orders, which go straight to billing. There is no control there to test; the question is whether a control is missing.\n\n**Conclude that the credit check is not implemented for any of the orders.** The walkthrough showed the check holding an order over a customer's limit, so it is implemented for orders that pass through the ERP. The gap is limited to the orders that bypass it. Overgeneralizing from one exception is as much a mistake as ignoring it.",
+      "followups": [
+        "What steps make up a walkthrough?",
+        "Which assertion does a missing credit check affect?",
+        "What does the auditor document about the phone orders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01444.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the last steps of a walkthrough and the limits of following a single transaction.\n\nIn plain English, a walkthrough follows one typical transaction from start to finish. That shows one path well, but entities often have more than one path, and the other paths can skip controls. Comparing what you saw with your map, and asking about other kinds of transactions, is how you find them.\n\nThe rule: the walkthrough steps are to select a typical current-year transaction, start at origination, follow it step by step through each system and hand-off to the statements, corroborate each control point, **compare** what you saw with the entity's documentation and your flowchart and **update** them, and **record** the document numbers, the people spoken to, the procedures at each step, and the conclusion on each control. Probing questions such as \"What other kinds of orders come through here?\" reveal transaction types that one sample transaction cannot show.\n\nApplied to Kodiak: the standard sale confirmed the ERP's credit check. The clerk's answer revealed a second path, phone orders keyed straight into billing with no credit check, about 15% of sales. The auditor updates the flowchart to show it, then evaluates whether any control covers the risk of selling on credit to customers who cannot pay. If none does, the design has a gap affecting the valuation of receivables, while the credit check itself is still implemented for standard orders.\n\nSee [Steps and Probing Questions](/aud/internal-control/business-processes-and-walkthroughs#steps-and-probing-questions).",
+      "followups": [
+        "How does the auditor corroborate an automated credit check?",
+        "Should the walkthrough start from the ledger or the order?",
+        "What could go wrong in a sale without credit approval?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01444.mcq-explain-choices": 1,
+    "MCQ-AUD-01444.mcq-concept": 1
+  }
+}

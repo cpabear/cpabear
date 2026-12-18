@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00909",
+  "hash": "af459b9c7a61",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00909.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3. Each row must pass every constraint in the declaration, and three of the five fail one: a repeated TIN, a sales rep who does not exist, and a repeated primary key.\n\n**2.** This finds the repeated TIN on customer 312 and the repeated CustomerID 310 but misses customer 314. SalesRepID is a foreign key to SalesReps, and rep 11 is not there, so the database refuses the row. The mistake is reading the values without checking the parent table.\n\n**3.** This is the answer. Customer 312 is refused by `UNIQUE`, because 36-1234567 already belongs to customer 310. Customer 314 is refused by the foreign key. The second customer 310 is refused by the primary key. Customers 311 and 313 pass every constraint.\n\n**4.** This also refuses customer 311 for its NULL TIN. A `UNIQUE` constraint refuses repeated values, but NULL means unknown, and in most databases a `UNIQUE` field accepts any number of NULLs. TaxID has no `NOT NULL`, so nothing requires a TIN.\n\n**5.** This refuses every row, adding customer 311 for its NULL TIN and customer 313 for its zero credit limit. `CHECK (CreditLimit >= 0)` includes zero, so a limit of 0 passes.\n\n| Customer | Result | Deciding constraint |\n|---|---|---|\n| 311 | Accepted | NULL passes `UNIQUE` |\n| 312 | Refused | `UNIQUE` on TaxID |\n| 313 | Accepted | 0 meets `>= 0` |\n| 314 | Refused | Foreign key to SalesReps |\n| 310 | Refused | `PRIMARY KEY` |",
+      "followups": [
+        "Should TaxID also be declared NOT NULL?",
+        "Would a plain index on TaxID refuse customer 312?",
+        "What if Grizzly's database allowed only one NULL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00909.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to read a table declaration as a set of rules, each applied by one constraint, and check a row against all of them.\n\nGrizzly's declaration applies four:\n\n- **`PRIMARY KEY` on CustomerID** applies entity integrity: no two customers share a number, and none lacks one.\n- **`UNIQUE` on TaxID** keeps an alternate key unique. Unlike a primary key, it does not require a value, and in most databases it accepts any number of NULLs, because two unknowns are not treated as equal.\n- **`NOT NULL CHECK (CreditLimit >= 0)`** applies domain integrity: a limit is required and cannot be negative, but zero is allowed.\n- **`NOT NULL REFERENCES SalesReps`** applies referential integrity: every customer's rep must exist.\n\nRun each row through all four. Customer 311 has no TIN, which `UNIQUE` allows, and passes. Customer 312 repeats a TIN on file and is refused. Customer 313 has a zero limit, which `>= 0` allows, and passes. Customer 314 names rep 11, who is not in SalesReps, and is refused. The second 310 repeats a primary key and is refused. Three rows are refused.\n\nThe exercise also shows what the design does not do: it accepts a customer with no TIN. If the dictionary requires one, the declaration needs `TaxID VARCHAR(20) NOT NULL UNIQUE`. See [Constraints in the Schema](/isc/data-management/relational-databases#constraints-in-the-schema) and [Unique Keys, NULLs, and Indexes](/isc/data-management/relational-databases#unique-keys-nulls-and-indexes).",
+      "followups": [
+        "Which accounting error does each constraint type prevent?",
+        "Why can a UNIQUE field hold many NULLs?",
+        "How would an examiner test rows saved before these constraints?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00909.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the constraints.** CustomerID is the primary key; TaxID is `UNIQUE` but may be NULL; CreditLimit is required and must be 0 or more; SalesRepID is required and must exist in SalesReps, which holds reps 7 and 9.\n2. **Customer 311.** NULL TIN: allowed, since `UNIQUE` accepts NULLs. Limit 25000 is 0 or more. Rep 7 exists. Accepted.\n3. **Customer 312.** TIN 36-1234567 already belongs to customer 310. Refused.\n4. **Customer 313.** New TIN. Limit 0 meets `>= 0`. Rep 9 exists. Accepted.\n5. **Customer 314.** New TIN and a valid limit, but rep 11 is not in SalesReps. Refused.\n6. **Customer 310.** CustomerID 310 is already in use. Refused.\n7. **Count.** Refused: 312, 314, and 310, so 3 rows. Accepted: 311 and 313, so 2 rows.\n\nThe database refuses 3 rows. On the exam, check every row against every constraint, and watch the edges: a NULL in a `UNIQUE` field and a value equal to a `CHECK` boundary.",
+      "followups": [
+        "What if TaxID were declared NOT NULL UNIQUE?",
+        "What if the CHECK read CreditLimit > 0?",
+        "How would the result change with foreign key enforcement off?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00909.mcq-explain-choices": 1,
+    "MCQ-ISC-00909.mcq-concept": 1,
+    "MCQ-ISC-00909.mcq-steps": 1
+  }
+}

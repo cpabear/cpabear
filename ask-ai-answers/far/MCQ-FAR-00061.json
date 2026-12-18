@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00061",
+  "hash": "28474d1eb687",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00061.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $187,500. Income from continuing operations includes the earthquake loss, before tax, and is reported after income tax. The discontinued component and the unrealized gain stay out.\n\n**$187,500.** This is the answer. Pretax income from continuing operations is $2,000,000 - $1,200,000 - $400,000 - $50,000 - $100,000 = $250,000. Income tax expense is $250,000 × 25% = $62,500, leaving $187,500.\n\n**$217,500.** This adds the $40,000 unrealized gain on available-for-sale debt securities: ($250,000 + $40,000) × 75%. That gain is other comprehensive income, not part of net income.\n\n**$250,000.** This is income from continuing operations before income taxes. The subtotal the question asks for comes after its $62,500 of income tax expense.\n\n**$262,500.** This pulls the earthquake loss out and treats it like an extraordinary item, net of tax below continuing operations: ($250,000 + $100,000) × 75%. Unusual and infrequent items stay inside continuing operations, before tax.\n\nThe $80,000 loss from the discontinued component is reported below income from continuing operations, net of tax, at $80,000 × 75% = $60,000. Net income is $187,500 - $60,000 = $127,500.",
+      "followups": [
+        "How is the unrealized gain reported, net of tax?",
+        "What is Kodiak's comprehensive income for Year 2?",
+        "How would a single-step statement show the earthquake loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00061.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what sits inside income from continuing operations and what sits outside it.\n\nIncome from continuing operations is the result of the entity's ongoing activities after income tax but before any discontinued operations. Three boundaries decide this question:\n\n- **Unusual or infrequent items stay in.** GAAP has no extraordinary items, so the earthquake loss is part of income from continuing operations, reported before tax.\n- **Discontinued operations come after.** They are the one section of the income statement reported net of tax, below income from continuing operations.\n- **Other comprehensive income is outside net income altogether.** Unrealized gains and losses on available-for-sale debt securities go to other comprehensive income.\n\n| Kodiak Corp., Year 2 | Amount |\n|---|---:|\n| Revenues | $2,000,000 |\n| Cost of goods sold | (1,200,000) |\n| Operating expenses | (400,000) |\n| Interest expense | (50,000) |\n| Earthquake loss | (100,000) |\n| Income before income taxes | 250,000 |\n| Income tax expense (25%) | (62,500) |\n| **Income from continuing operations** | **187,500** |\n| Loss from discontinued operations, net of tax ($80,000 × 75%) | (60,000) |\n| **Net income** | **$127,500** |\n\nThe $40,000 gain, $30,000 net of tax, is reported in other comprehensive income. See [Income from Continuing Operations](/far/financial-statement-presentation/income-statement#income-from-continuing-operations).",
+      "followups": [
+        "Why are discontinued operations the only section net of tax?",
+        "Could the earthquake loss be disclosed in the notes instead?",
+        "How much income tax expense does Kodiak report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00061.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items.** Revenues, cost of goods sold, operating expenses, interest expense, and the earthquake loss are continuing operations. The discontinued component's loss goes below income from continuing operations. The unrealized gain on available-for-sale debt securities goes to other comprehensive income.\n2. **Compute pretax income from continuing operations.** $2,000,000 - $1,200,000 - $400,000 - $50,000 - $100,000 = $250,000.\n3. **Compute income tax expense.** $250,000 × 25% = $62,500.\n4. **Subtract.** $250,000 - $62,500 = $187,500.\n\nIncome from continuing operations: $187,500.\n\nOn the exam, when a stem lists items \"all before income taxes,\" sort them before taxing them. Each item's tax follows it: continuing items into income tax expense, discontinued items net of tax, and other comprehensive income items net of tax in other comprehensive income.",
+      "followups": [
+        "What is Kodiak's net income after the discontinued loss?",
+        "What if the earthquake loss were $200,000?",
+        "What if the discontinued component had a gain instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00061.mcq-explain-choices": 1,
+    "MCQ-FAR-00061.mcq-concept": 1,
+    "MCQ-FAR-00061.mcq-steps": 1
+  }
+}

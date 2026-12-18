@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00509",
+  "hash": "7afe141ab866",
+  "answers": [
+    {
+      "id": "MCQ-REG-00509.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Rita reports the disregarded LLC's business on Schedule C as if she ran it directly, and net profit is gross receipts less cost of goods sold and business expenses: $150,000 - $40,000 - $30,000 = $80,000.\n\n**$30,000.** This subtracts Rita's $50,000 of withdrawals: $80,000 - $50,000. Cash an owner takes out of a disregarded entity is not a business expense. It is Rita moving her own money, so it does not affect net profit.\n\n**$68,000.** This subtracts the $12,000 of estimated tax payments: $80,000 - $12,000. Federal income tax is Rita's personal liability, not an expense of the business, even when the LLC's account pays it. The payments are credited against her tax for the year instead.\n\n**$74,000.** This subtracts the $6,000 of health insurance premiums on Schedule C: $80,000 - $6,000. A self-employed owner's own health insurance may be deductible, but as an adjustment to income on Schedule 1, not as a business expense. That placement matters: it reduces her AGI but not her net profit or her self-employment income.\n\n**$80,000.** This is the answer. Gross receipts go on line 1, cost of goods sold on line 4, and the rent, supplies, and advertising in Part II. The $80,000 of net profit flows to Schedule 1 and to Schedule SE.\n\nAll three wrong choices make the same kind of mistake: they treat a personal item paid from the business account as a business expense.",
+      "followups": [
+        "How would Rita report a rental owned by the LLC?",
+        "Does the LLC file its own return?",
+        "Do Rita's withdrawals have any tax effect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00509.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a disregarded entity's business is reported. A single-member LLC that has not elected corporate status files no return of its own. Rita reports the business on her own Schedule C exactly as a sole proprietor would, and the net profit is subject to self-employment tax through Schedule SE.\n\nNet profit counts only the income and expenses of the business. What matters is what a payment was for, not which bank account it came from:\n\n| Item | Where it goes | Reduces net profit? |\n|---|---|---|\n| Gross receipts, $150,000 | Schedule C, line 1 | Adds to it |\n| Cost of goods sold, $40,000 | Schedule C, line 4 | Yes |\n| Rent, supplies, and advertising, $30,000 | Schedule C, Part II | Yes |\n| Withdrawals, $50,000 | Nowhere; the owner's own money | No |\n| Estimated federal income tax, $12,000 | Credited against Rita's tax | No |\n| Rita's own health insurance, $6,000 | Schedule 1, as an adjustment to income | No |\n\nNet profit is $150,000 - $40,000 - $30,000 = $80,000. It goes to Schedule 1 as income and to Schedule SE. Because the health insurance deduction is on Schedule 1 rather than Schedule C, it does not reduce her self-employment income. See [Disregarded Entities on Schedule C](/reg/taxation-of-individuals/pass-through-entity-reporting#disregarded-entities-on-schedule-c).",
+      "followups": [
+        "Would the health insurance reduce Rita's QBI?",
+        "What if Rita's LLC elected corporate status?",
+        "How does the net profit reach Form 1040?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00509.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with gross receipts.** $150,000 on Schedule C, line 1.\n2. **Subtract cost of goods sold.** $150,000 - $40,000 = $110,000 of gross profit.\n3. **Subtract business expenses.** The rent, supplies, and advertising are expenses of the furniture business: $110,000 - $30,000 = $80,000.\n4. **Sort out the personal items.** The $50,000 of withdrawals is not an expense. The $12,000 of estimated tax is a personal payment credited against Rita's tax. The $6,000 of health insurance is an adjustment on Schedule 1.\n5. **Report net profit.** $80,000, which flows to Schedule 1 and Schedule SE.\n\nThe answer is $80,000.\n\nOn the exam, when a disregarded entity's records list items paid from its account, ask of each one: would a sole proprietor deduct this as a cost of running the business? Withdrawals, income taxes, and the owner's own insurance fail that test.",
+      "followups": [
+        "What if Rita paid $8,000 of business insurance too?",
+        "What if the LLC had two members?",
+        "Where does Rita deduct the $6,000 of premiums?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00509.mcq-explain-choices": 1,
+    "MCQ-REG-00509.mcq-concept": 1,
+    "MCQ-REG-00509.mcq-steps": 1
+  }
+}

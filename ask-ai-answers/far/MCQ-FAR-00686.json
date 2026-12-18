@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00686",
+  "hash": "5fb1e782263c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00686.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. The bankruptcy confirms that the receivable was already impaired at year-end, and the allowance covers the part Kodiak does not expect to collect.\n\n**$0.** This treats the bankruptcy as a new event. The customer's difficulties began in the third quarter of Year 1, so the bankruptcy is evidence about a condition that existed at December 31, Year 1, a recognized subsequent event.\n\n**$20,000.** This is the amount Kodiak expects to recover, $80,000 × 25%. The allowance is for the part Kodiak does not expect to collect.\n\n**$60,000.** This is the answer. Kodiak expects to collect $80,000 × 25% = $20,000, so the allowance needs $80,000 - $20,000 = $60,000 for this customer.\n\n**$80,000.** This provides for the whole balance. The trustee expects creditors to recover 25%, so Kodiak provides only for the other 75%.\n\nThe $600,000 of other receivables and their $30,000 allowance are there to distract: that allowance is adequate, so it does not change.",
+      "followups": [
+        "What if the customer had failed because of a February fire?",
+        "What entry records the $60,000 increase?",
+        "What is Kodiak's total allowance after the adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00686.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a classic recognized subsequent event: a customer's bankruptcy that traces back to financial difficulty at year-end.\n\nThe test for any subsequent event is whether its cause existed at the balance sheet date. The customer's financial difficulties began in the third quarter of Year 1, so at December 31, Year 1, the receivable was already impaired. The February bankruptcy is better evidence of that, so it is a recognized (Type I) event, and Kodiak adjusts its Year 1 allowance. Had the customer failed because of something after year-end, such as a February fire, the bankruptcy would be nonrecognized and only disclosed.\n\nThe allowance covers what Kodiak does not expect to collect. The trustee expects unsecured creditors to receive 25%, so Kodiak expects $80,000 × 25% = $20,000 and provides for $80,000 - $20,000 = $60,000:\n\n```journal\nDec 31, Year 1\nDr. Credit loss expense[x] 60,000\nCr. Allowance for credit losses[ca] 60,000\n```\n\nThe other receivables are unaffected, so Kodiak's allowance rises from $30,000 to $90,000. See [Type I: Recognized Subsequent Events](/far/special-topics-and-transactions/subsequent-events#type-i-recognized-subsequent-events).",
+      "followups": [
+        "What net receivables does Kodiak report at year-end?",
+        "What if the bankruptcy came after the statements were issued?",
+        "How would Kodiak disclose a bankruptcy caused by a later fire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00686.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the bankruptcy.** The customer's difficulties began in the third quarter of Year 1, so the condition existed at year-end. The February 5 bankruptcy, before the March 1 issuance, is a recognized event.\n2. **Find the expected collection.** $80,000 × 25% = $20,000.\n3. **Find the expected loss.** $80,000 - $20,000 = $60,000.\n4. **Compare with what is already provided.** The allowance included nothing for this customer, so the full $60,000 is added.\n5. **Leave the rest alone.** The $30,000 allowance on the other $600,000 is adequate.\n\nThe increase is $60,000, recorded as credit loss expense in Year 1.\n\nOn the exam, a recovery percentage is what the creditor gets back. Provide for the rest.",
+      "followups": [
+        "What if the trustee expected a 40% recovery?",
+        "How does the adjustment affect Year 1 pretax income?",
+        "Why does it matter when the customer's troubles began?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00686.mcq-explain-choices": 1,
+    "MCQ-FAR-00686.mcq-concept": 1,
+    "MCQ-FAR-00686.mcq-steps": 1
+  }
+}

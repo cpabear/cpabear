@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01796",
+  "hash": "97fc23139375",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01796.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,050,000. Construction in progress holds the costs of a project not yet in service, recorded when the work is done, whether paid or not, and excluding interest.\n\n**$1,850,000.** This counts only the cash paid: $1,800,000 to the contractor and $50,000 to the architect. The government-wide statements use accrual accounting, so the $200,000 of retainage is a cost of work already completed. The county debits construction in progress and credits contracts payable (retained percentage) for it.\n\n**$2,000,000.** This includes the full contractor billing but leaves out the $50,000 of architect fees. Professional fees needed to design and build the station are part of its historical cost.\n\n**$2,050,000.** The $2,000,000 of work billed, retainage included, plus the $50,000 of architect fees: $2,000,000 + $50,000 = $2,050,000.\n\n**$2,130,000.** This adds the $80,000 of interest on the construction notes to the correct $2,050,000. Under GASB 89, interest incurred during construction is not capitalized. It is an expense in the government-wide statements, which is a key difference from FASB.\n\n```journal\nDr. Construction in Progress[a] 2,050,000\nCr. Cash[a] 1,850,000\nCr. Contracts Payable (Retained Percentage)[l] 200,000\n```\n\nThe station's 50-year useful life does not affect this answer. Construction in progress is not depreciated; depreciation starts only when the station is finished, reclassified to buildings, and placed in service.",
+      "followups": [
+        "What entry is made when the fire station is finished?",
+        "How does the capital projects fund record these costs?",
+        "Where is the interest on the construction notes reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01796.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what goes into construction in progress (CIP) in the government-wide statements.\n\nThe idea: while a project is being built, its costs pile up in CIP, an asset that is not depreciated because it is not yet serving anyone. When the project is placed in service, CIP is reclassified to the proper asset class, such as buildings, and depreciation begins.\n\nThe rules that shape the balance:\n\n- **Accrual basis.** Government-wide, a construction cost is recorded when the work is done. The summary entry is a debit to CIP and a credit to cash or contracts payable, so retainage the government owes for completed work is in CIP.\n- **Historical cost.** CIP includes the charges needed to build the asset, such as architect and engineering fees.\n- **No capitalized interest.** Under GASB 89, interest incurred during construction is an expense.\n\nApplied to Grizzly County: the contractor billed $2,000,000 for completed work, of which $200,000 is owed as retainage. Add the $50,000 of architect fees: CIP is $2,050,000. The $80,000 of interest is expensed, and the useful life will matter only once the station is in service.\n\nThe chapter's library example shows the full cycle in [Construction in Progress](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#construction-in-progress).",
+      "followups": [
+        "When does depreciation begin on a finished project?",
+        "Is construction in progress included in net capital assets?",
+        "What happens if construction stops for lack of funding?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01796.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the work done.** The contractor billed $2,000,000 for completed work. Use the billing, not the cash paid.\n2. **Keep the retainage in.** The $200,000 withheld is owed for completed work, so it stays in CIP as a cost, with a matching contracts payable.\n3. **Add other construction costs.** Architect fees: $2,000,000 + $50,000 = $2,050,000.\n4. **Leave out interest.** The $80,000 of interest on the notes is an expense under GASB 89.\n5. **Ignore the useful life.** CIP is not depreciated.\n\nConstruction in progress is $2,050,000. On the exam, build CIP from costs incurred, then strike out interest and anything that is not a cost of construction.",
+      "followups": [
+        "Can construction in progress be written down for impairment?",
+        "What if the station had been finished in December?",
+        "Would a building permit fee be included in CIP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01796.mcq-explain-choices": 1,
+    "MCQ-BAR-01796.mcq-concept": 1,
+    "MCQ-BAR-01796.mcq-steps": 1
+  }
+}

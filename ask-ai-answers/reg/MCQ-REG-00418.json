@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00418",
+  "hash": "35f018a12569",
+  "answers": [
+    {
+      "id": "MCQ-REG-00418.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000: the $50,000 guaranteed payment plus Ilsa's 20% share of the $100,000 of ordinary business income, 20% × $100,000 = $20,000.\n\n**$20,000.** This counts only Ilsa's share of the partnership's income and leaves out the guaranteed payment. A guaranteed payment for services is ordinary income to the partner, whether or not the partnership has income. Leaving it out is like counting an employee's share of profits but not her salary.\n\n**$70,000.** This is the answer. $50,000 + $20,000 = $70,000.\n\n**$80,000.** This takes 20% of the income before the guaranteed payments were deducted: 20% × ($100,000 + $50,000) = $30,000, plus $50,000. The $100,000 is already net of the guaranteed payment, so adding it back counts part of Ilsa's own payment twice.\n\n**$95,000.** This adds the $25,000 distribution: $70,000 + $25,000. A partner is taxed on her share of partnership income whether or not cash is distributed, and the distribution itself is not income; it reduces her basis.",
+      "followups": [
+        "Is Ilsa's guaranteed payment subject to self-employment tax?",
+        "Would Ilsa still report the payment if Grizzly had no income?",
+        "How does the $25,000 distribution affect her basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00418.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two pass-through rules: guaranteed payments and a partner's share of partnership income.\n\nA **guaranteed payment** is a partnership's payment to a partner for services or for the use of capital, fixed without regard to partnership income. It works much like a salary: the partnership deducts it in computing its ordinary business income, and the partner reports it as ordinary income, whether or not the partnership has income for the year. A guaranteed payment for services is also subject to self-employment tax.\n\nAfter that, the partner reports her **share** of the partnership's remaining income, whether or not any of it is distributed. Distributions are not income; they reduce the partner's basis.\n\n| Item | Ilsa's ordinary income |\n|---|---:|\n| Guaranteed payment for services | $50,000 |\n| 20% × $100,000 of ordinary business income (already after guaranteed payments) | 20,000 |\n| $25,000 cash distribution | Not income |\n| Total | $70,000 |\n\nThe phrase \"after deducting all guaranteed payments\" matters: the $100,000 is already net, so Ilsa's share is figured on $100,000, not $150,000. See [Guaranteed Payments From a Partnership](/reg/taxation-of-individuals/gross-income#guaranteed-payments-from-a-partnership).",
+      "followups": [
+        "Where does Ilsa report the guaranteed payment?",
+        "Can a guaranteed payment be for the use of capital?",
+        "Does a partner's capital gain keep its character too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00418.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Guaranteed payment.** A payment for services fixed without regard to partnership income is ordinary income to Ilsa, whether or not Grizzly has income: $50,000.\n2. **Check whether the partnership's income is net.** The question says the $100,000 is after deducting all guaranteed payments, so nothing is subtracted or added back.\n3. **Share of partnership income.** 20% × $100,000 = $20,000.\n4. **Distribution.** Ilsa is taxed on her share whether or not it is distributed, so the $25,000 is not income. It reduces her basis.\n5. **Add.** $50,000 + $20,000 = $70,000.\n\nOn the exam, read whether the partnership's income is stated before or after guaranteed payments. That decides whether you subtract the payment before taking the partner's share.",
+      "followups": [
+        "What if the $100,000 were before guaranteed payments?",
+        "What if Ilsa's share were 30%?",
+        "What if Grizzly distributed nothing to Ilsa?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00418.mcq-explain-choices": 1,
+    "MCQ-REG-00418.mcq-concept": 1,
+    "MCQ-REG-00418.mcq-steps": 1
+  }
+}

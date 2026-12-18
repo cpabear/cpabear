@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00726",
+  "hash": "55d38fa13848",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00726.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,000: nine months of free warehouse use at its fair rental value, 9 × $3,000 = $27,000, plus $10,000 of supplies.\n\n**$25,000.** This measures the use of the warehouse at Panda's depreciation for nine months, $20,000 × 9/12 = $15,000, plus the $10,000 of supplies. A contribution is measured at the fair value of what Grizzly receives, the rent it would otherwise pay. The donor's own costs do not measure the gift.\n\n**$37,000.** This is the answer. The use of facilities is a contributed nonfinancial asset recognized at fair rental value for the period used, April 1 through December 31, nine months: $27,000. The supplies are recognized at their $10,000 fair value. $27,000 + $10,000 = $37,000.\n\n**$46,000.** This recognizes a full year of rent: 12 × $3,000 = $36,000, plus $10,000. Grizzly used the warehouse only from April 1, so it received nine months of use in Year 1.\n\n**$49,000.** This adds the volunteers' time, 1,500 × $8 = $12,000, to $37,000. Services that need no specialized skills and do not create or enhance a nonfinancial asset are not recognized, whatever value Grizzly puts on them.\n\nPanda's $20,000 of annual depreciation is there to distract. Grizzly also records an equal $27,000 of rent expense and, because the supplies were used, $10,000 of supplies expense, so these gifts have no net effect on net assets.",
+      "followups": [
+        "How is the $27,000 rent expense assigned to functions?",
+        "Where do these gifts appear in the statement of activities?",
+        "What if comparable space rented for $2,500 a month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00726.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP measures gifts in kind, especially the use of someone else's property.\n\nThe idea: when a company lets an NFP occupy space rent-free, the NFP receives something it would otherwise pay for. So it recognizes contribution revenue for what it received, measured at fair rental value: the rent it would pay for the same space in an arm's-length lease. It records an equal rent expense, assigned to the functions that use the space. The donor's costs, such as depreciation and property taxes, do not measure the gift, because they say nothing about what the space is worth to a renter.\n\n| Gift | Rule | Amount |\n|---|---|---:|\n| Warehouse use, April 1 to December 31 | Fair rental value for the period used: 9 × $3,000 | $27,000 |\n| Veterinary supplies, used | Fair value | 10,000 |\n| Volunteers with no special skills | Not recognized: no special skill, no asset | 0 |\n| Contribution revenue | | $37,000 |\n\n```journal\nDr. Rent expense[x] 27,000\nCr. Contribution revenue (contributed use of facilities)[r] 27,000\n```\n\nBoth the use of facilities and the supplies are contributed nonfinancial assets, so they appear on a separate line in the statement of activities, apart from gifts of cash, and the notes break them down by category. See [Contributed Use of Facilities](/far/specialized-reporting/not-for-profit-accounting#contributed-use-of-facilities).",
+      "followups": [
+        "Why don't Panda's depreciation and taxes measure the gift?",
+        "What if Grizzly used the warehouse only for its programs?",
+        "What do the notes say about gifts in kind?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00726.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the months of use in Year 1.** April 1 through December 31 is 9 months.\n2. **Measure the use of facilities at fair rental value.** 9 × $3,000 = $27,000. Ignore Panda's depreciation; it measures the donor's cost, not the value Grizzly received.\n3. **Measure the supplies at fair value.** $10,000. They were used, so they also create $10,000 of expense.\n4. **Test the volunteers.** Feeding animals needs no specialized skills and creates no nonfinancial asset, so their 1,500 × $8 = $12,000 is not recognized.\n5. **Add.** $27,000 + $10,000 = $37,000.\n\nOn the exam, a donated use of space or equipment is measured at what the NFP would have paid for it, for the time it was used.",
+      "followups": [
+        "What would Year 2 revenue be if use continues all year?",
+        "Would skilled veterinary volunteers be recognized?",
+        "What if the supplies were still on hand at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00726.mcq-explain-choices": 1,
+    "MCQ-FAR-00726.mcq-concept": 1,
+    "MCQ-FAR-00726.mcq-steps": 1
+  }
+}

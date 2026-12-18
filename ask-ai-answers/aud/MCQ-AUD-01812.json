@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01812",
+  "hash": "890d5427019e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01812.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Independent Auditor's Review Report.\" The title shows that the report comes from an independent auditor and covers a review, and under AU-C 930 the reviewer is the entity's annual auditor.\n\n**Independent Accountant's Review Report.** This is the kind of title used for a review under the SSARSs, the standards a CPA follows when it is not the entity's auditor. Honeycomb & Hollow audits Polar's annual statements, so its review falls under AU-C 930, not the SSARSs.\n\n**Independent Auditor's Report.** This heads an audit report, which expresses an opinion that the statements are presented fairly. A review provides limited assurance and expresses a conclusion, so its title identifies it as a review report.\n\n**Report of Independent Registered Public Accounting Firm.** This is the title under AS 4105, the PCAOB's standard for reviews of an issuer's interim information. Polar is a nonissuer.\n\n**Independent Auditor's Review Report.** This is the answer. Under AU-C 930, the title includes the word independent and identifies the report as the auditor's review report.\n\n| Engagement | Standard | Title |\n|---|---|---|\n| Interim review by a nonissuer's auditor | AU-C 930 | Independent Auditor's Review Report |\n| Interim review of an issuer | AS 4105 | Report of Independent Registered Public Accounting Firm |\n| Audit of a nonissuer's annual statements | The SASs | Independent Auditor's Report |\n\nPolar's sending the report to its lender does not change the title.",
+      "followups": [
+        "What other elements must the review report include?",
+        "How is the review report dated?",
+        "Must the auditor be independent to issue a review report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01812.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the elements of the review report, starting with its title. The idea: a reader should be able to tell from the heading that the report comes from an independent auditor and covers a review, not an audit.\n\nThe rule: under AU-C 930, the review report includes:\n\n- a title that includes the word independent: \"Independent Auditor's Review Report\" (under AS 4105, \"Report of Independent Registered Public Accounting Firm\");\n- an addressee and an identification of the interim information reviewed;\n- a statement that management is responsible for the interim information;\n- a statement that the review was conducted under the applicable standards, consists principally of analytical procedures and inquiries, is substantially less in scope than an audit, and expresses no opinion;\n- the conclusion that the auditor is not aware of any material modifications that should be made; and\n- the firm's signature and the date the review procedures were completed.\n\nThe auditor must also be independent to issue the report.\n\nApplied to Polar: Honeycomb & Hollow audits Polar, a nonissuer, so the review is under AU-C 930 and the title is \"Independent Auditor's Review Report.\" The other titles belong to an audit report, an issuer's review, and a review by a CPA who is not the entity's auditor.\n\nSee [The Review Report](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#the-review-report).",
+      "followups": [
+        "What exactly does the conclusion paragraph say?",
+        "Why does the report say no opinion is expressed?",
+        "How does the report change for a departure from the framework?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01812.mcq-explain-choices": 1,
+    "MCQ-AUD-01812.mcq-concept": 1
+  }
+}

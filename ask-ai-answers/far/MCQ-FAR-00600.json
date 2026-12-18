@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00600",
+  "hash": "e61f6112ab3a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00600.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Adding inventory in a warehouse that last year's physical count overlooked.\" It is the only revision that fixes a fact Kodiak should have used when it prepared the Year 1 statements. The other three respond to information that arrived later, so they are changes in estimate, applied in Year 2 and later.\n\n**Increasing the warranty liability because claims ran above past experience.** Claims experience in Year 2 is new information. The Year 1 warranty estimate was based on the experience available then, so revising it is a change in estimate, recognized in Year 2 income.\n\n**Reducing the allowance after a customer paid a balance thought uncollectible.** The payment is a later event showing the allowance was too high. Revising an estimate for new information is a change in estimate.\n\n**Shortening a machine's useful life after a new engineering study.** The study is new information about how long the machine will last. The remaining book value is spread over the shorter remaining life, prospectively, with no restatement.\n\n**Adding inventory in a warehouse that last year's physical count overlooked.** This is the answer. The goods were on hand at December 31, Year 1, and should have been counted. Overlooking facts that existed when the statements were prepared is an error. Year 1 ending inventory was understated, so Year 1 cost of goods sold was overstated and income understated, and Kodiak restates Year 1.",
+      "followups": [
+        "How does Kodiak correct the overlooked inventory?",
+        "Does the inventory error reverse on its own in Year 2?",
+        "What if the engineering study had existed in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00600.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to tell a change in estimate from an error. Both change an amount reported earlier, but they are treated very differently.\n\n- A **change in estimate** comes from new information, more experience, or later events. The earlier estimate was made in good faith from the facts available, so it was not wrong. The revision goes into the current and future periods, and prior statements are not restated.\n- An **error** comes from a mathematical mistake, a misapplication of GAAP, or the oversight or misuse of facts that existed when the statements were prepared. The prior statements were wrong when issued, so they are restated.\n\nThe question to ask of each revision is: did the fact behind it exist, and was it available, when the Year 1 statements were prepared?\n\nYear 2 warranty claims, a Year 2 customer payment, and a new engineering study all arrived after Year 1, so each revision is a change in estimate. The overlooked warehouse is different: the goods sat there at December 31, Year 1, and a careful count would have found them. That is an oversight of existing facts, so Kodiak corrects it by restating Year 1. See [Change in Estimate or Error?](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#change-in-estimate-or-error)",
+      "followups": [
+        "Does an outcome different from the estimate mean an error?",
+        "How is an error reported in comparative statements?",
+        "What counts as a misapplication of GAAP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00600.mcq-explain-choices": 1,
+    "MCQ-FAR-00600.mcq-concept": 1,
+    "MCQ-FAR-00600.mcq-remember": 1
+  }
+}

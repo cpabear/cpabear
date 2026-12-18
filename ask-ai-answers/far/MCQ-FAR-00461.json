@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00461",
+  "hash": "9aec66965e44",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00461.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. Under the cost method, a shortfall on reissued treasury stock is charged first against APIC (Treasury Stock) from earlier reissuances above cost, and only the rest goes to retained earnings.\n\n**$0.** This charges the whole shortfall to the APIC from the original issuance of the stock. A shortfall can be charged to APIC only to the extent of earlier net gains on treasury stock transactions, here the $6,000 in APIC (Treasury Stock). The original issuance APIC is not available.\n\n**$4,000.** This is the answer. The first reissuance, 1,000 shares at $46 against a $40 cost, credits APIC (Treasury Stock) for 1,000 × $6 = $6,000. The second, 2,000 shares at $35, falls short of cost by 2,000 × $5 = $10,000. The $6,000 of APIC (Treasury Stock) absorbs the first part, and $10,000 - $6,000 = $4,000 goes to retained earnings.\n\n**$10,000.** This charges the whole $10,000 shortfall to retained earnings. It skips the $6,000 of APIC (Treasury Stock) created by the first reissuance, which absorbs the shortfall first.\n\n**$45,000.** This applies the par value method, which charges the excess of cost over the original issue price to retained earnings at reacquisition: 3,000 × ($40 - $25) = $45,000. Bear uses the cost method, so nothing is charged at reacquisition.\n\nThe $10 par and the $25 original issue price play no part under the cost method. The entry for the second reissuance:\n\n```journal\nDr. Cash[a] 70,000\nDr. APIC (Treasury Stock)[e] 6,000\nDr. Retained Earnings[e] 4,000\nCr. Treasury Stock[ce] 80,000\n```",
+      "followups": [
+        "What if the below-cost reissuance had come first?",
+        "Why is no loss reported in net income?",
+        "How would the par value method record the repurchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00461.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cost method for treasury stock, especially what happens when shares are reissued for less than they cost.\n\nThe idea: when a company buys back and resells its own shares, it is dealing with its owners, not carrying on its business, so these transactions never produce a gain or loss in income. Differences between cost and reissue price stay inside equity.\n\nThe cost method rules:\n\n- **Reacquisition:** debit Treasury Stock for the cost paid. Common Stock and APIC are not touched.\n- **Reissuance above cost:** credit Treasury Stock for cost and APIC (Treasury Stock) for the excess.\n- **Reissuance below cost:** charge the shortfall first against APIC (Treasury Stock), which is never debited below zero, then against retained earnings.\n\nBear's transactions, at a cost of $40 a share:\n\n| Transaction | Effect |\n|---|---|\n| Reacquire 3,000 at $40 | Treasury Stock debited $120,000 |\n| Reissue 1,000 at $46 | APIC (Treasury Stock) credited $6,000 |\n| Reissue 2,000 at $35 | $10,000 shortfall: $6,000 against APIC (Treasury Stock), $4,000 against retained earnings |\n\nSo retained earnings is charged $4,000. The order of the reissuances matters: the APIC from the first one is what shields retained earnings from part of the second. See [Cost Method](/far/equity/stockholders-equity#cost-method).",
+      "followups": [
+        "Can APIC (Treasury Stock) ever have a debit balance?",
+        "How is treasury stock presented under the cost method?",
+        "What happens if Bear retires the shares instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00461.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the reacquisition at cost.** 3,000 × $40 = $120,000, debited to Treasury Stock.\n2. **Record the first reissuance.** Proceeds: 1,000 × $46 = $46,000. Cost: 1,000 × $40 = $40,000. Excess: $6,000, credited to APIC (Treasury Stock).\n3. **Record the second reissuance.** Proceeds: 2,000 × $35 = $70,000. Cost: 2,000 × $40 = $80,000. Shortfall: $10,000.\n4. **Absorb the shortfall.** First against APIC (Treasury Stock), up to its $6,000 balance. The rest, $10,000 - $6,000 = $4,000, goes to retained earnings.\n\nBear charges $4,000 to retained earnings.\n\nOn the exam, work treasury stock transactions in date order and keep a running balance of APIC (Treasury Stock). If the below-cost reissuance came first, the whole shortfall would hit retained earnings, and a later excess over cost would still go to APIC (Treasury Stock), never back to retained earnings.",
+      "followups": [
+        "What if both reissuances were at $35?",
+        "How much does total equity rise from each reissuance?",
+        "How would the original issue price matter under the par value method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00461.mcq-explain-choices": 1,
+    "MCQ-FAR-00461.mcq-concept": 1,
+    "MCQ-FAR-00461.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01144",
+  "hash": "820ca72e55e3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01144.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $492,000; $12,000. A transfer between categories is recorded at fair value on the transfer date, and for a transfer from available-for-sale to held-to-maturity, the unrealized gain at that date stays in AOCI and is amortized over the remaining life as an adjustment of yield.\n\n**$480,000; $0.** This records the bonds at their amortized cost, since held-to-maturity bonds are carried at amortized cost, and wipes out the gain in AOCI. But the transfer itself is at fair value, and the gain is not reversed.\n\n**$487,000; $7,000.** This uses the fair value from the December 31, Year 1, balance sheet. Bear must first remeasure the bonds to the $492,000 fair value on July 1, recording the $5,000 rise in OCI, then transfer them.\n\n**$492,000; $0.** This records the transfer at fair value but takes the $12,000 gain out of AOCI into net income. That is the rule for a transfer into trading. For a transfer into held-to-maturity, the gain stays in AOCI.\n\n**$492,000; $12,000.** This is the answer. The bonds move at $492,000, and AOCI holds the $12,000 gain ($492,000 - $480,000): $7,000 from Year 1 and $5,000 from Year 2.\n\nAfter the transfer, two amortizations run side by side over the remaining four and a half years. The $12,000 premium in the new $492,000 carrying amount is amortized down to the $480,000 face amount, which lowers interest income, and the $12,000 in AOCI is amortized into interest income, which offsets it.",
+      "followups": [
+        "What if Bear had transferred the bonds into trading?",
+        "How is the AOCI gain amortized after the transfer?",
+        "What happens when held-to-maturity bonds move to available-for-sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01144.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests transfers of debt securities between categories, here from available-for-sale to held-to-maturity. The idea: classification follows intent, and when intent changes, the security moves to a new category. The transfer is recorded at fair value, and the question is where the unrealized gain or loss at that moment goes. The rule sends it where the new category would have put it.\n\nThe rule: a transfer is recorded at the security's fair value on the transfer date. Into trading, the gain or loss goes to net income at once; out of trading, it is already in net income; from held-to-maturity to available-for-sale, it goes to OCI; and from available-for-sale to held-to-maturity, it stays in AOCI and is amortized over the remaining life as an adjustment of yield.\n\nApplied to Bear: on July 1, Year 2, the bonds are first remeasured from $487,000 to their $492,000 fair value, adding $5,000 to OCI. They then move to held-to-maturity at $492,000. AOCI keeps the full $12,000 gain over the $480,000 amortized cost. Over the remaining life, the AOCI gain is amortized into interest income, offsetting the amortization of the $12,000 premium now in the bonds' carrying amount, so the two cancel in interest income.\n\nThe chapter's table in [Transfers Between Categories](/far/assets/investments#transfers-between-categories) lists all four kinds of transfer.",
+      "followups": [
+        "How is the AOCI gain shown in later balance sheets?",
+        "What if fair value had been below amortized cost?",
+        "Why is a transfer recorded at fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01144.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the transfer.** Available-for-sale to held-to-maturity: recorded at fair value, with the gain staying in AOCI.\n2. **Remeasure to the transfer-date fair value.** $492,000 - $487,000 = $5,000 more gain in OCI.\n3. **Record the bonds as held-to-maturity.** At the July 1 fair value, $492,000.\n4. **Compute AOCI.** Fair value less amortized cost: $492,000 - $480,000 = $12,000, which is $7,000 from Year 1 plus $5,000 from Year 2.\n5. **Plan the amortization.** The $12,000 in AOCI and the $12,000 premium are both amortized over the remaining four and a half years, and they offset in interest income.\n\nThe answer is $492,000; $12,000. On the exam, remeasure to the transfer-date fair value first, then ask where the new category sends the gain.",
+      "followups": [
+        "What entry records the transfer on July 1?",
+        "How would a transfer into trading change Year 2 net income?",
+        "Does this transfer affect Year 2 net income at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01144.mcq-explain-choices": 1,
+    "MCQ-FAR-01144.mcq-concept": 1,
+    "MCQ-FAR-01144.mcq-steps": 1
+  }
+}

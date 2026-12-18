@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01252",
+  "hash": "e4b9dc769b6d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01252.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Decrease; increase.\" ROI is a percentage, so a project that earns less than the division's current rate pulls it down. Residual income is a dollar amount, so any project that earns more than the minimum required return adds to it.\n\nFirst the numbers. Now, ROI is $900,000 ÷ $5,000,000 = 18.0%, and residual income is $900,000 - (10% × $5,000,000) = $400,000. With the project, ROI is $1,040,000 ÷ $6,000,000 = 17.3%, and residual income is $1,040,000 - (10% × $6,000,000) = $440,000. The project on its own earns $140,000 ÷ $1,000,000 = 14%.\n\n**Increase; increase.** Residual income does rise, but ROI does not. The project's 14% is below the division's 18%, so adding it lowers the division's rate.\n\n**Increase; decrease.** This reverses both effects. The 14% return is below the current 18% ROI, which lowers ROI, and above the 10% minimum, which raises residual income.\n\n**Decrease; decrease.** ROI does fall, but residual income rises. The project earns $140,000 against a minimum return of 10% × $1,000,000 = $100,000, so it adds $40,000 to residual income.\n\n**Decrease; increase.** This is the answer. ROI falls from 18.0% to 17.3%, and residual income rises from $400,000 to $440,000.\n\nThe sales of $7,500,000 are not needed. This conflict is the main argument for residual income: a manager judged on ROI might reject a project that earns more than Cub requires, because it dilutes the division's percentage.",
+      "followups": [
+        "What return would the project need to raise ROI?",
+        "How is economic value added related to residual income?",
+        "What are the division's margin and turnover now?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01252.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two ways to judge a division's performance, and why they can disagree.\n\n**Return on investment** is operating income ÷ average operating assets. It uses operating income, before interest and taxes, because a division manager controls operations but not how the company is financed or taxed. It splits into margin (operating income ÷ sales) times turnover (sales ÷ average operating assets).\n\n**Residual income** is operating income minus a minimum required return on average operating assets. It measures the same performance in dollars: how much the division earns above what the company requires on the assets it uses.\n\nThe two can point in opposite directions. ROI is an average, so adding anything that earns less than the current average lowers it. Residual income rises whenever a project earns more than the minimum rate, whatever the division's current ROI.\n\nFor Cub's Parks division, ROI is 18.0% and residual income is $400,000. The project earns 14%: below 18%, above 10%. With it, ROI falls to $1,040,000 ÷ $6,000,000 = 17.3%, while residual income rises to $1,040,000 - $600,000 = $440,000. A manager judged only on ROI has a reason to reject a project the company would want, which is why residual income is used alongside ROI.\n\nSee [Return on Investment and Residual Income](/bar/business-analysis-historical/financial-statement-analysis#return-on-investment-and-residual-income).",
+      "followups": [
+        "Why does ROI use operating income rather than net income?",
+        "How can a division raise ROI without more sales?",
+        "What is the residual income with a 15% minimum return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01252.mcq-explain-choices": 1,
+    "MCQ-BAR-01252.mcq-concept": 1
+  }
+}

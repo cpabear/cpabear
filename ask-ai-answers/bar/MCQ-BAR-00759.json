@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00759",
+  "hash": "757f0a070804",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00759.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $78,000: interest of $400,000 × 7% = $28,000 on the lease liability, plus amortization of the right-of-use asset over the eight-year lease term, $400,000 ÷ 8 = $50,000.\n\n**$66,987.** This is the single straight-line lease cost of an operating lease, equal to the level payment. A finance lease reports two expenses instead: interest on the liability and amortization of the right-of-use asset.\n\n**$68,000.** This amortizes the right-of-use asset over the machine's 10-year economic life: $400,000 ÷ 10 = $40,000, plus $28,000 of interest. A right-of-use asset is amortized over the economic life only when ownership transfers or a purchase option is reasonably certain to be exercised. Neither applies, so Grizzly uses the shorter eight-year lease term.\n\n**$73,311.** This computes interest after subtracting the first payment, as if it were made at commencement: ($400,000 - $66,987) × 7% = $23,311, plus $50,000. Grizzly pays at the end of each year, so Year 1 interest accrues on the full $400,000.\n\n**$78,000.** This is the answer: $28,000 + $50,000. The $66,987 payment covers the $28,000 of interest and reduces the liability by $38,987.\n\nThe lease is a finance lease because the eight-year term, including the renewal Grizzly is reasonably certain to exercise, is 8 ÷ 10 = 80% of the economic life.",
+      "followups": [
+        "What is the lease liability at the end of Year 1?",
+        "What if Grizzly were not reasonably certain to renew?",
+        "Would expense be lower in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00759.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a lessee reports a finance lease after commencement, and over what period it amortizes the right-of-use asset.\n\nThe idea: a finance lease is treated like buying the right to use the machine with borrowed money. The borrowing produces interest expense, and the right of use is used up over the time Grizzly will have it, producing amortization.\n\nThe rules:\n\n- Interest is the rate times the lease liability's balance at the start of the period; the rest of the payment reduces the liability.\n- The right-of-use asset is amortized straight-line over the lease term when ownership does not transfer and there is no purchase option the lessee is reasonably certain to exercise. When one of those applies, it is amortized over the asset's useful life instead.\n- The lease term includes renewal periods the lessee is reasonably certain to exercise.\n\n| Year 1 expense | Calculation | Amount |\n|---|---|--:|\n| Interest | $400,000 × 7% | $28,000 |\n| Amortization | $400,000 ÷ 8 | 50,000 |\n| Total | | $78,000 |\n\n```journal\nDec 31, Year 1\nDr. Interest Expense[x] 28,000\nDr. Lease Liability[l] 38,987\nCr. Cash[a] 66,987\n```\n\n```journal\nDec 31, Year 1\nDr. Amortization Expense (Right-of-Use Asset)[x] 50,000\nCr. Right-of-Use Asset[a] 50,000\n```\n\nTotal expense is $78,000. See [Example: Bear Co. Leases a Milling Machine](/bar/technical-accounting-combinations-and-reporting/leases#example-bear-co-leases-a-milling-machine).",
+      "followups": [
+        "How would an operating lease report the same payments?",
+        "Why is the renewal part of the lease term?",
+        "What if Grizzly had a reasonably certain purchase option?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00759.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the lease term.** Six years plus the two-year renewal Grizzly is reasonably certain to exercise: 8 years.\n2. **Confirm the classification.** 8 ÷ 10 = 80% of the economic life: a finance lease.\n3. **Compute interest.** Payments are at year-end, so interest accrues on the full $400,000: $400,000 × 7% = $28,000.\n4. **Pick the amortization period.** No ownership transfer and no purchase option, so use the lease term, 8 years.\n5. **Compute amortization.** $400,000 ÷ 8 = $50,000.\n6. **Total.** $28,000 + $50,000 = $78,000.\n\nThe answer is $78,000.\n\nOn the exam, amortize over the lease term unless the lessee will end up owning the asset. Ownership transfer or a reasonably certain purchase option switches it to the useful life.",
+      "followups": [
+        "What would Year 2 interest be?",
+        "How does the payment split between interest and principal?",
+        "What if the payments came at the start of each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00759.mcq-explain-choices": 1,
+    "MCQ-BAR-00759.mcq-concept": 1,
+    "MCQ-BAR-00759.mcq-steps": 1
+  }
+}

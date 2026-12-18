@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01602",
+  "hash": "7dde449b26ef",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01602.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as a reduction of revenue from the corn sales. In a cash flow hedge, amounts reclassified from AOCI are presented in the same income statement line as the hedged item, and Panda hedged a sale.\n\n**A loss on derivatives in other income and expense.** This presents the loss apart from the transaction it hedged. Hedge accounting reports the hedge's result with the hedged item, so the reclassified amount goes into the hedged item's line, not a separate derivatives line.\n\n**An increase in cost of goods sold.** Cost of goods sold is the line for a hedge of a forecasted purchase of inventory, as in the chapter's copper example. Panda's hedged item is a forecasted sale, which affects earnings through revenue.\n\n**A reduction of revenue from the corn sales.** This is right. The loss waits in AOCI until the hedged sale affects earnings, then is reclassified into revenue. Corn prices rose, so Panda's customers pay more, and the forward's loss offsets that extra revenue, leaving Panda with the price it locked in.\n\n**A reduction of retained earnings, bypassing net income.** Cash flow hedge amounts in AOCI are reclassified into earnings when the hedged transaction affects earnings. They do not go directly to retained earnings.\n\n| Hedged transaction | Line for the reclassified amount |\n|---|---|\n| Forecasted sale | Revenue |\n| Forecasted purchase of inventory | Cost of goods sold, as the inventory is sold |\n| Forecasted purchase of a machine | Depreciation expense, as the machine is depreciated |\n| Variable interest payments | Interest expense |",
+      "followups": [
+        "When exactly is the $30,000 reclassified?",
+        "What if corn prices had fallen instead?",
+        "How would the forward be reported without a hedge designation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01602.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests where cash flow hedge gains and losses end up in the income statement. A hedge exists to protect a particular transaction, so its result is reported with that transaction, at the time the transaction affects earnings.\n\nThe rule for a cash flow hedge:\n\n1. The derivative is carried at fair value.\n2. Its change in fair value goes to OCI and accumulates in AOCI.\n3. When the hedged transaction affects earnings, the amount is reclassified into earnings and presented in the same line as the hedged item.\n\nThe hedged item decides the line: interest expense for hedged interest payments, cost of goods sold for inventory purchases as the inventory is sold, depreciation for a machine as it is depreciated, and revenue for a forecasted sale.\n\nPanda hedged its probable sale of corn with a forward to sell corn. Corn prices rose, so the forward lost $30,000, which waited in AOCI. In Year 2, Panda sells the corn at the higher market price, and the sale affects earnings. The $30,000 is reclassified and presented as a reduction of revenue. Net, Panda's revenue reflects the price it locked in with the forward, which is what the hedge was for.\n\nSee [Cash Flow Hedges](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#cash-flow-hedges).",
+      "followups": [
+        "Why isn't an ineffective portion split out anymore?",
+        "How does a hedge of a forecasted purchase differ?",
+        "What if the corn sale became probable not to occur?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01602.mcq-explain-choices": 1,
+    "MCQ-BAR-01602.mcq-concept": 1
+  }
+}

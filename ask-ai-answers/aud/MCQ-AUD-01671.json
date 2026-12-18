@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01671",
+  "hash": "df9151c4f1dc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01671.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to consult legal counsel about its responsibilities. Under AU-C 585, an auditor whose omitted procedure impairs its support for a relied-on opinion promptly performs the omitted or alternative procedures, and when it cannot, it consults legal counsel.\n\n**Consult legal counsel.** This is the answer. The firm has already assessed the omission and concluded that it impairs its present ability to support the opinion, and Bear's lenders rely on the report. The next step would be to perform the omitted procedure or alternative procedures, but the new owners refuse access. When the work cannot be done, the auditor consults legal counsel about its responsibilities to the client, regulators, and the people relying on the report.\n\n**Follow the steps for subsequently discovered facts.** Those steps apply when the omitted or alternative procedures reveal facts that existed at the report date and would have affected the report. No procedures could be performed and no misstatement has come to light, so there is no discovered fact to respond to.\n\n**Reissue the report with a disclaimer of opinion.** A disclaimer answers a scope limitation in an engagement still under way. AU-C 585 does not call for replacing a released report; it calls for consulting counsel when the omitted work cannot be done.\n\n**Document the attempt and take no further action.** The firm cannot simply stop. Its opinion is unsupported, lenders are relying on it, and the inability to do the work is exactly the case in which the standard sends the auditor to legal counsel.",
+      "followups": [
+        "What if other procedures had covered the investment's valuation?",
+        "Must the firm review its other released audits for omissions?",
+        "What if the new work shows the investment was overvalued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01671.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests AU-C 585, *Consideration of Omitted Procedures After the Report Release Date* (AS 2901 for issuers).\n\nThe idea: a subsequently discovered fact is a problem with the statements. An omitted procedure is a problem with the auditor's own work: a procedure it considered necessary was never done, though nothing suggests the statements are wrong. The auditor has no duty to look for such omissions, but once it learns of one, it must decide whether its opinion still rests on enough evidence.\n\nThe rule, step by step:\n\n1. Assess the omitted procedure's importance to the auditor's present ability to support its opinion. Other procedures may make up for it, and if they do, nothing more is needed.\n2. If the omission impairs that support and people are relying, or likely to rely, on the report, promptly perform the omitted procedure or alternative procedures.\n3. If that work reveals facts that existed at the report date and would have affected the report, follow the requirements for subsequently discovered facts.\n4. If the auditor cannot perform the procedures, consult legal counsel about its responsibilities to the client, regulators, and the people relying on the report.\n\nApplied to Bear: nothing else covered the investment's valuation, so the support is impaired, and the lenders rely on the report, which leads to step 2. The new owners' refusal makes step 2 impossible, so the firm goes to step 4 and consults legal counsel.\n\nSee [Omitted Procedures Discovered After the Report Release Date](/aud/completing-the-audit-and-reporting/subsequent-events#omitted-procedures-discovered-after-the-report-release-date).",
+      "followups": [
+        "What if no one relied on the report any longer?",
+        "Can cash receipts after year-end make up for missing confirmations?",
+        "How do auditors usually learn of an omitted procedure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01671.mcq-explain-choices": 1,
+    "MCQ-AUD-01671.mcq-concept": 1
+  }
+}

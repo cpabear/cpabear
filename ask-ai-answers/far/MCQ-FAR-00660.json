@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00660",
+  "hash": "3e8cea98c475",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00660.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,500. The rates are indirect quotes, pesos per dollar, so divide the pesos by the year-end rate: 600,000 ÷ 16.0 = $37,500.\n\n**$24,000.** This moves the payable the wrong way. It cuts the recorded $30,000 by 20%, the fall in the quote from 20.0 to 16.0, as if fewer pesos per dollar meant a weaker peso. Fewer pesos per dollar means each peso is worth more dollars, so the payable rises.\n\n**$30,000.** This leaves the payable at the December 1 rate: 600,000 ÷ 20.0. A payable in pesos is a monetary item, remeasured at each balance sheet date.\n\n**$33,333.** This uses the January 31, Year 2, rate, when Kodiak pays: 600,000 ÷ 18.0. The payable is measured at the spot rate on the balance sheet date, and later changes belong to Year 2.\n\n**$37,500.** This is the answer: 600,000 ÷ 16.0. The peso has strengthened, so Kodiak needs more dollars to pay, and it reports a transaction loss of $37,500 - $30,000 = $7,500 in Year 1.\n\nThe fact that Kodiak used half of the supplies is there to distract: how much of the supplies has been used does not affect the payable.",
+      "followups": [
+        "What gain or loss does Kodiak report in Year 2?",
+        "How would the computation change with a direct quote?",
+        "How are the supplies Kodiak used measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00660.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two ideas at once: reading an indirect quote, and remeasuring a payable at the balance sheet date.\n\n**Quotes.** A direct quote gives dollars per unit of foreign currency; an indirect quote gives foreign currency units per dollar. To convert foreign currency to dollars, multiply by a direct quote or divide by an indirect quote. A falling indirect quote means the foreign currency has strengthened: at 20 pesos per dollar a peso is worth $1 ÷ 20 = $0.05, and at 16 pesos per dollar it is worth $1 ÷ 16 = $0.0625.\n\n**Remeasurement.** A payable denominated in a foreign currency is a monetary item. It is recorded at the spot rate on the transaction date, then remeasured to the spot rate at each balance sheet date, with the change reported as a transaction gain or loss in net income.\n\n| Date | Pesos per dollar | Payable |\n|---|---:|---:|\n| December 1, Year 1 | 20.0 | 600,000 ÷ 20.0 = $30,000 |\n| December 31, Year 1 | 16.0 | 600,000 ÷ 16.0 = $37,500 |\n\nThe peso strengthened, so the payable rose by $7,500, a transaction loss:\n\n```journal\nDec 31, Year 1\nDr. Foreign currency loss[lo] 7,500\nCr. Accounts payable[l] 7,500\n```\n\nThe supplies are nonmonetary, measured at the $30,000 recorded on December 1, so using half of them does not affect the payable. See [Direct and Indirect Quotes](/far/special-topics-and-transactions/foreign-currency-issues#direct-and-indirect-quotes).",
+      "followups": [
+        "Why does a falling indirect quote mean a stronger peso?",
+        "What entry does Kodiak make when it pays on January 31?",
+        "Would a receivable in pesos show a gain instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00660.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the quote.** Pesos per dollar is an indirect quote, so divide pesos by the rate to get dollars.\n2. **Record the payable on December 1.** 600,000 ÷ 20.0 = $30,000.\n3. **Pick the balance sheet rate.** The payable is remeasured at the December 31 spot rate, 16.0. The January 31 rate belongs to Year 2.\n4. **Remeasure.** 600,000 ÷ 16.0 = $37,500.\n5. **Check the direction.** The quote fell from 20.0 to 16.0, so a dollar buys fewer pesos: the peso strengthened. A stronger foreign currency makes a payable cost more dollars, so a rise to $37,500 makes sense, and the $7,500 increase is a transaction loss.\n\nOn the exam, if an indirect quote's direction feels confusing, convert it to dollars per unit first: 1 ÷ 16.0 = $0.0625 per peso, up from $0.05.",
+      "followups": [
+        "What if the year-end rate were 25.0 pesos per dollar?",
+        "How do I convert an indirect quote to a direct quote?",
+        "What is Kodiak's net gain or loss over both years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00660.mcq-explain-choices": 1,
+    "MCQ-FAR-00660.mcq-concept": 1,
+    "MCQ-FAR-00660.mcq-steps": 1
+  }
+}

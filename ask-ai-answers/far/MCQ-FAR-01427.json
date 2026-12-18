@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01427",
+  "hash": "47940e2a7340",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01427.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5.04. When a convertible security is converted during the year, the new shares enter basic EPS from the conversion date, and diluted EPS treats the conversion as if it had happened at the start of the year, covering the months before the actual conversion.\n\n**$4.59.** This adds all 30,000 conversion shares to the 222,500 weighted shares of basic EPS: $1,160,000 ÷ 252,500. Basic EPS already counts the new shares for the nine months after April 1, so adding 30,000 more counts those months twice. Diluted EPS adds only the three months before conversion, 7,500 shares.\n\n**$5.00.** This adds the 7,500 weighted shares but leaves the $10,000 dividend subtracted: $1,150,000 ÷ 230,000. Had the preferred been converted on January 1, there would have been no first-quarter dividend, so the if-converted method adds it back.\n\n**$5.04.** This is the answer: ($1,150,000 + $10,000) ÷ (222,500 + 7,500) = $1,160,000 ÷ 230,000. The conversion shares now count for the whole year, and the dividend is added back in full, with no tax adjustment, because preferred dividends are not tax-deductible.\n\n**$5.17.** This is basic EPS: ($1,160,000 - $10,000) ÷ (200,000 + 30,000 × 9/12) = $1,150,000 ÷ 222,500. It counts the new shares only from April 1. Diluted EPS also includes the preferred for the first three months, and the preferred is dilutive, at $10,000 ÷ 7,500 = $1.33 per incremental share.\n\nThe 25% tax rate is not used. It would matter only for interest on convertible bonds.",
+      "followups": [
+        "How would convertible bonds converted on April 1 differ?",
+        "What if options had been exercised on April 1 instead?",
+        "When would the converted preferred be antidilutive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01427.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests securities that are converted during the year.\n\nThe idea: once preferred stock is converted, the new common shares are actually outstanding, so basic EPS counts them from the conversion date. Diluted EPS asks a different question: what if the conversion had happened at the start of the year? For the months before the actual conversion, it adds the shares the preferred would have become and removes the dividend that would not have been paid.\n\nThe rule: when a convertible security is converted during the year, basic EPS includes the new shares from their issue date. Diluted EPS adds the conversion shares weighted for the period before conversion and adds back the preferred dividends (or after-tax interest) recognized in that period. Together with the shares already in basic EPS, the conversion shares count for the whole year. As always, the security is included only if it is dilutive.\n\nApplied to Panda: basic EPS is $1,150,000 ÷ 222,500 = $5.17, with the 30,000 new shares weighted for nine months. Diluted EPS adds back the $10,000 first-quarter dividend and adds 30,000 × 3/12 = 7,500 shares. The incremental $1.33 is below $5.17, so diluted EPS is $1,160,000 ÷ 230,000 = $5.04.\n\nSee [Securities Converted or Exercised During the Year](/far/specialized-reporting/public-company-reporting#securities-converted-or-exercised-during-the-year).",
+      "followups": [
+        "How are options exercised during the year treated?",
+        "What if the preferred had been converted on October 1?",
+        "Why is there no tax adjustment on preferred dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01427.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Basic numerator.** $1,160,000 - $10,000 first-quarter dividend = $1,150,000.\n2. **Basic denominator.** 200,000 + 30,000 × 9/12 = 200,000 + 22,500 = 222,500. Basic EPS: $1,150,000 ÷ 222,500 = $5.17.\n3. **Diluted numerator.** Add back the $10,000 dividend, with no tax effect: $1,160,000.\n4. **Diluted denominator.** Add the conversion shares for the three months before April 1: 30,000 × 3/12 = 7,500. Total: 222,500 + 7,500 = 230,000.\n5. **Test for dilution.** $10,000 ÷ 7,500 = $1.33, below $5.17, so include it.\n6. **Diluted EPS.** $1,160,000 ÷ 230,000 = $5.04.\n\nDiluted EPS is $5.04. On the exam, check that the conversion shares add up to a full year across basic and diluted: 22,500 + 7,500 = 30,000.",
+      "followups": [
+        "What if Panda had paid no first-quarter dividend?",
+        "How would bonds converted on April 1 change the numerator?",
+        "How many shares would diluted EPS add for an October conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01427.mcq-explain-choices": 1,
+    "MCQ-FAR-01427.mcq-concept": 1,
+    "MCQ-FAR-01427.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00589",
+  "hash": "0a884034e7a2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00589.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360; $760. A qualifying surviving spouse uses $200,000 for the additional Medicare tax but $250,000 for the net investment income tax, the one filing status where the two thresholds differ.\n\n**$0; $760.** This uses $250,000 for both taxes, so the $240,000 of wages escapes the Medicare tax. For the additional Medicare tax, a qualifying surviving spouse falls under \"all others,\" with a $200,000 threshold.\n\n**$0; $1,140.** This swaps the thresholds: $250,000 for the Medicare tax, and $200,000 for the NIIT, which makes the MAGI excess $70,000 and the tax 3.8% × the lesser $30,000 = $1,140. The additional Medicare tax uses $200,000 for her, and the NIIT uses $250,000.\n\n**$360; $760.** This is the answer. Additional Medicare tax: ($240,000 - $200,000) × 0.9% = $360, which Panda withholds. NIIT: MAGI of $270,000 exceeds $250,000 by $20,000, less than her $30,000 of net investment income, so 3.8% × $20,000 = $760.\n\n**$360; $1,140.** This gets the Medicare tax right but uses $200,000 for the NIIT, so the MAGI excess becomes $70,000 and the lesser amount the full $30,000: 3.8% × $30,000 = $1,140. A qualifying surviving spouse uses the $250,000 joint threshold for the NIIT.",
+      "followups": [
+        "What if Tess filed as head of household instead?",
+        "Does Panda withhold the full $360?",
+        "Are these thresholds indexed for inflation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00589.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one difference between the thresholds of the two surtaxes for high earners.\n\nThe additional 0.9% Medicare tax and the 3.8% net investment income tax have thresholds fixed by statute, and they match for every filing status but one:\n\n| Filing status | Additional Medicare tax | NIIT |\n|---|---:|---:|\n| Married filing jointly | $250,000 | $250,000 |\n| Qualifying surviving spouse | $200,000 | $250,000 |\n| Married filing separately | $125,000 | $125,000 |\n| Single and head of household | $200,000 | $200,000 |\n\nThe bases differ too. The 0.9% tax falls on wages and self-employment income above the threshold. The 3.8% tax falls on the lesser of net investment income or MAGI above the threshold.\n\nFor Tess:\n\n- **Additional Medicare tax:** ($240,000 - $200,000) × 0.9% = $360.\n- **NIIT:** the lesser of $30,000 of net investment income or $270,000 - $250,000 = $20,000, so 3.8% × $20,000 = $760.\n\nSee [Net Investment Income Tax (NIIT)](/reg/taxation-of-individuals/other-individual-taxes#net-investment-income-tax-niit).",
+      "followups": [
+        "Can Tess owe both surtaxes and regular tax?",
+        "Is municipal bond interest net investment income?",
+        "What if Tess's MAGI were $245,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00589.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the Medicare threshold.** A qualifying surviving spouse uses $200,000 for the additional Medicare tax.\n2. **Compute the additional Medicare tax.** ($240,000 - $200,000) × 0.9% = $40,000 × 0.9% = $360.\n3. **Pick the NIIT threshold.** A qualifying surviving spouse uses $250,000 for the NIIT.\n4. **Find MAGI above it.** $270,000 - $250,000 = $20,000.\n5. **Take the lesser.** Net investment income is $30,000, so the lesser is $20,000.\n6. **Compute the NIIT.** $20,000 × 3.8% = $760.\n7. **Answer in the order asked.** Additional Medicare tax first, then NIIT: $360; $760.\n\nOn \"respectively\" questions with two taxes, write each tax's threshold beside it before computing. The wrong choices here come from using one threshold for both.",
+      "followups": [
+        "What if Tess's wages were $190,000?",
+        "Which forms report each of these two taxes?",
+        "Would a $10,000 IRA distribution change her NIIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00589.mcq-explain-choices": 1,
+    "MCQ-REG-00589.mcq-concept": 1,
+    "MCQ-REG-00589.mcq-steps": 1
+  }
+}

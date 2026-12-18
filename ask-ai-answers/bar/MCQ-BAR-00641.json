@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00641",
+  "hash": "51cacc28e86b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00641.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Grizzly returns part of its equity to its investors.\" Whether an entity is a VIE is decided when a company first becomes involved with it and is reconsidered only when a specified event occurs. A return of equity to the investors is one of those events.\n\n**Grizzly's losses exceed expected losses and reduce its equity.** The chapter singles this out: losses that exceed the entity's expected losses and wear away its equity are not, by themselves, a reason to reconsider whether it is a VIE. Equity that shrinks through bad results has done its job of absorbing losses.\n\n**Bear prepares its next quarterly financial statements.** A reporting date matters only for the separate, ongoing reassessment of who the primary beneficiary is. Whether Grizzly is a VIE runs on a different schedule: only a specified event reopens it.\n\n**Grizzly's equity holders vote to replace its managers.** Using their votes to replace managers shows that the equity holders still have power over Grizzly. Losing that power would be a reconsideration event; exercising it is not.\n\n**Grizzly returns part of its equity to its investors.** This is the answer. A return of all or part of the equity investment leaves other interests, such as Bear's loans, exposed to Grizzly's expected losses, so the earlier conclusion that its equity at risk was sufficient may no longer hold. Bear must look at the question again.",
+      "followups": [
+        "What would make Bear reassess the primary beneficiary?",
+        "What if Grizzly took on riskier new assets?",
+        "Why don't large losses reopen the VIE question?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00641.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when the two VIE questions are revisited. They run on different schedules.\n\n**Is the entity a VIE?** This is decided when the reporting entity first becomes involved with it and reconsidered only when a specified event occurs:\n\n- The governing documents or contractual arrangements change in a way that changes the adequacy or characteristics of the equity at risk.\n- Some or all of the equity investment is returned to the investors, leaving other interests exposed to the entity's expected losses.\n- The entity takes on additional activities or assets that increase its expected losses.\n- The entity receives additional equity at risk, or curtails its activities in a way that reduces its expected losses.\n- The equity holders as a group lose the power to direct its most significant activities.\n\nLosses that exceed expected losses and reduce equity are not, by themselves, such an event.\n\n**Who is the primary beneficiary?** This is reassessed on an ongoing basis, because power and exposure can shift as facts change.\n\n| Question | When it is revisited |\n|---|---|\n| Is the entity a VIE? | Only when a specified event occurs |\n| Who is the primary beneficiary? | On an ongoing basis |\n\nBear concluded at the start that Grizzly had sufficient equity at risk. A return of equity to the investors shrinks that cushion by design and leaves other interests, Bear's loans among them, more exposed to Grizzly's expected losses, so Bear must reconsider. Bad results, a new quarter, and a vote that shows the equity holders still have power do not reopen the question. See [Reassessment and Presentation of a VIE](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#reassessment-and-presentation-of-a-vie).",
+      "followups": [
+        "Why are the two questions reassessed on different schedules?",
+        "What if the equity holders lost power to a manager?",
+        "How must a consolidated VIE's assets be presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00641.mcq-explain-choices": 1,
+    "MCQ-BAR-00641.mcq-concept": 1,
+    "MCQ-BAR-00641.mcq-remember": 1
+  }
+}

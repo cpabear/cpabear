@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00200",
+  "hash": "d25eebf90ebb",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00200.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. Bear sold the policy to Dana for value, and a sale to the insured's co-shareholder is not one of the exceptions, so Dana excludes only what she paid for the policy and the premiums she paid afterward.\n\n**$0.** This treats a co-shareholder like a partner of the insured. The exceptions cover transfers to the insured, to a partner of the insured, to a partnership in which the insured is a partner, and to a corporation in which the insured is a shareholder or officer. A transfer to another shareholder is not on the list, and Avery and Dana are not partners.\n\n**$350,000.** This is the answer. Dana excludes her $35,000 purchase price plus the $15,000 of premiums she paid afterward, $50,000 in all, and includes $400,000 - $50,000 = $350,000 as ordinary income.\n\n**$365,000.** This excludes only the $35,000 price: $400,000 - $35,000 = $365,000. Premiums the buyer pays after the transfer are excluded too.\n\n**$400,000.** This taxes the whole death benefit. Under the transfer-for-value rule, the buyer still excludes what it paid for the policy and the premiums it paid later.\n\nHad Bear sold the policy to Avery, or had Avery and Dana been partners in a partnership, the whole death benefit would have been tax-free.",
+      "followups": [
+        "How could Dana and Avery have avoided this result?",
+        "Why is the transfer-for-value rule needed at all?",
+        "Is Dana's $350,000 ordinary income or capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00200.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the transfer-for-value rule, the main exception to the tax-free treatment of life insurance death benefits.\n\nIn plain English, death benefits are normally income tax-free. But if anyone could buy a policy on someone else's life and collect the profit tax-free, policies would become investments in other people's deaths. So when a policy is sold, the buyer later excludes only what it put in, and the rest of the death benefit is ordinary income. Some transfers are exempt because they are not that kind of bet.\n\nThe rule from the chapter: when a policy is transferred for value, the buyer excludes what it paid plus the premiums it paid afterward. The rule does not apply to a transfer:\n\n- to the insured,\n- to a partner of the insured,\n- to a partnership in which the insured is a partner,\n- to a corporation in which the insured is a shareholder or officer,\n- or when the buyer's basis carries over from the seller, as in a gift.\n\nA sale to a **co-shareholder** of the insured is not on the list. That is exactly what happens when a corporation sells the policies it owns to its shareholders to fund a new cross-purchase agreement.\n\n| Dana | Amount |\n|---|---:|\n| Death benefit | $400,000 |\n| Less price paid for the policy | (35,000) |\n| Less premiums paid after the transfer | (15,000) |\n| Included in gross income | $350,000 |\n\nThe chapter's ways around it are to buy new policies, or to hold them through a partnership of the shareholders. See [Selling a Policy: The Transfer-for-Value Rule](/tcp/personal-financial-planning/#selling-a-policy-the-transfer-for-value-rule).",
+      "followups": [
+        "What is a cross-purchase agreement?",
+        "Why does a sale to the insured escape the rule?",
+        "How does Connelly affect corporate-owned policies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00200.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for a transfer for value.** Bear sold the policy to Dana for $35,000, so it was transferred for value.\n2. **Check the exceptions.** Dana is Avery's co-shareholder: not the insured, not his partner, not a partnership in which he is a partner, and not a corporation he owns. No exception applies.\n3. **Find what Dana can exclude.** Purchase price $35,000 + premiums paid after the transfer $15,000 = $50,000.\n4. **Compute the taxable amount.** $400,000 - $50,000 = $350,000 of ordinary income.\n\nAnswer: $350,000.\n\nExam tip: in a buy-sell question, look at who bought the policy from whom. A sale to a co-shareholder is the classic trap; a sale to the insured or the insured's partner is safe.",
+      "followups": [
+        "What if Bear had sold the policy to Avery instead?",
+        "What if Dana had paid $25,000 of premiums?",
+        "What if Avery and Dana were partners in a partnership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00200.mcq-explain-choices": 1,
+    "MCQ-TCP-00200.mcq-concept": 1,
+    "MCQ-TCP-00200.mcq-steps": 1
+  }
+}

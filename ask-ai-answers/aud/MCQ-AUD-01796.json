@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01796",
+  "hash": "3807cfbba5ef",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01796.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the departure from GAAP that the review report described. When a prior period was reviewed and the review report is not reissued, the auditor's other-matter paragraph summarizes that report, including any material modifications noted in it.\n\n**A qualified opinion on the Year 1 financial statements.** Honeycomb & Hollow audited only Year 2, so it has no basis for an opinion on Year 1, qualified or otherwise. The opinion covers only the current period, and the other-matter paragraph describes the service performed on Year 1 instead.\n\n**A statement that the accountant provided no assurance on Year 1.** This is the wording for a prior period that was compiled. A review provides limited assurance, so for a review the paragraph says instead that a review is substantially less in scope than an audit and does not result in an opinion.\n\n**The auditor's own conclusion about the Year 1 concentration disclosure.** The auditor reports what the review report said; it does not evaluate Year 1 and add a conclusion of its own. It did not audit Year 1, so it gives no assurance on Year 1 amounts or disclosures.\n\n**The departure from GAAP that the review report described.** This is the answer. The paragraph states the level of service performed in the prior period, the date of that report, any material modifications noted in it, and the statement about a review's scope. The review report's paragraph on the omitted concentration disclosure is a material modification, so the paragraph describes it.\n\nIn short, the paragraph tells readers what kind of report covers Year 1 and what that report flagged, and the opinion stays on Year 2.",
+      "followups": [
+        "What would the paragraph say if Year 1 were compiled?",
+        "How does this differ when a predecessor audited Year 1?",
+        "Does the auditor need evidence about opening balances here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01796.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an auditor's report on comparative statements handles a prior period that was reviewed rather than audited.\n\nIn plain English: readers see two years side by side, but only one was audited. The auditor's report has to make clear what level of service covered the other year and what that earlier report said, so readers do not assume both years carry the same assurance.\n\nThe rule: if the prior-period statements were reviewed or compiled rather than audited, the current audit report includes an other-matter paragraph that states:\n\n1. The level of service performed in the prior period.\n2. The date of that report.\n3. Any material modifications noted in it.\n4. For a review, that a review is substantially less in scope than an audit and does not result in an opinion; for a compilation, that the accountant did not provide any assurance.\n\nThe auditor's opinion covers only the current period.\n\nApplied to Bear: Year 1 was reviewed, and the review report disclosed a departure from GAAP, the omitted disclosure of a sales concentration. That departure is a material modification, so the other-matter paragraph describes it, along with the level of service, the February 20, Year 2, report date, and the statement about a review's scope. The opinion covers Year 2 only.\n\nSee [The Prior Period Was Not Audited](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#the-prior-period-was-not-audited).",
+      "followups": [
+        "What if the review report had no modifications?",
+        "Does the auditor's opinion ever cover a reviewed prior year?",
+        "Why is this an other-matter paragraph, not emphasis-of-matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01796.mcq-explain-choices": 1,
+    "MCQ-AUD-01796.mcq-concept": 1
+  }
+}

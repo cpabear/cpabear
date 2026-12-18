@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00447",
+  "hash": "09c24144d426",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00447.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($20,000). Buying costs 20,000 × $15 = $300,000 but frees space that earns $40,000 of rent, a net $260,000. Making costs 20,000 × $12 = $240,000 of variable cost. Buying is $260,000 - $240,000 = $20,000 worse.\n\n**($60,000).** This compares the $300,000 purchase price with the $240,000 variable cost of making but leaves out the $40,000 of rent. Using the space to make the part gives up that rent, an opportunity cost of making.\n\n**($20,000).** This is the answer. Once the rent is counted, buying still costs $20,000 a year more than making, so Grizzly should keep making the part.\n\n**$40,000.** This charges the making option with the $5 of allocated fixed overhead per unit: making at $240,000 + 20,000 × $5 = $340,000 against buying at $300,000. That overhead continues either way, so it is irrelevant. This choice also leaves out the rent.\n\n**$80,000.** This picks up the rent but also charges making with the $100,000 of fixed overhead: $340,000 - $260,000 = $80,000. Unavoidable costs do not differ between the alternatives, so they do not belong in the comparison.",
+      "followups": [
+        "What purchase price would make Grizzly indifferent?",
+        "What if half the fixed overhead could be avoided?",
+        "What if the freed space had no other use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00447.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests relevant costs in a make-or-buy decision, including the opportunity cost of the space the part uses.\n\nThe idea: only costs and benefits that differ between the alternatives matter. Allocated fixed overhead looks like a cost of making the part, but if it continues whether Grizzly makes the part or not, dropping the part saves none of it. The space, on the other hand, looks free because Grizzly already has it, but making the part there gives up rent another company would pay.\n\nThe rule: compare the relevant costs of each alternative, counting any benefit given up as an opportunity cost.\n\n| | Make | Buy |\n|---|---:|---:|\n| Variable cost (20,000 × $12) | $240,000 | |\n| Purchase price (20,000 × $15) | | $300,000 |\n| Rent from the freed space | | (40,000) |\n| Allocated fixed overhead ($100,000, continues) | Not relevant | Not relevant |\n| Net relevant cost | $240,000 | $260,000 |\n\nBuying costs $20,000 a year more than making, which is why the answer is a $20,000 disadvantage. Counting the rent as a cost of making instead gives the same result: $240,000 + $40,000 = $280,000 to make against $300,000 to buy. Either way, the chapter's point holds: make-or-buy decisions turn on the other uses of the factory space. See [Opportunity Cost](/bar/business-analysis-prospective/economic-and-market-influences#opportunity-cost).",
+      "followups": [
+        "Why is allocated overhead irrelevant if it continues?",
+        "When would buying the part be the better choice?",
+        "How is this like a special order at full capacity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00447.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cost to make.** 20,000 × $12 = $240,000 of variable cost.\n2. **Set aside the fixed overhead.** 20,000 × $5 = $100,000 continues either way, so it is irrelevant.\n3. **Find the cost to buy.** 20,000 × $15 = $300,000.\n4. **Credit buying with the rent.** $300,000 - $40,000 = $260,000 net.\n5. **Compare.** $240,000 - $260,000 = -$20,000. Buying is $20,000 worse.\n\nThe answer is ($20,000).\n\nA quick check per unit: the rent is $40,000 ÷ 20,000 = $2 a unit, so buying costs $15 - $2 = $13 a unit against $12 to make. That $1 difference × 20,000 units = $20,000.",
+      "followups": [
+        "What if the supplier cut its price to $13?",
+        "What if the rent were $70,000 a year?",
+        "What if Grizzly needed 30,000 parts a year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00447.mcq-explain-choices": 1,
+    "MCQ-BAR-00447.mcq-concept": 1,
+    "MCQ-BAR-00447.mcq-steps": 1
+  }
+}

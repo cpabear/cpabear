@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01765",
+  "hash": "cd3053692f2d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01765.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a material weakness, because together the two deficiencies could allow a material misstatement. AS 2201 has the auditor evaluate deficiencies in combination when they affect the same account, disclosure, relevant assertion, or component of internal control.\n\n**Two significant deficiencies, because each deficiency is evaluated on its own.** The auditor does evaluate each deficiency alone, and alone each is a significant deficiency. But it must also consider how the deficiencies interact. Both of Polar's deficiencies affect revenue cutoff, so they are evaluated together, and together they meet the test. Stopping at the separate evaluations is the mistake.\n\n**A material weakness, because together they could allow a material misstatement.** A material weakness is a deficiency, or a combination of deficiencies, that makes a material misstatement reasonably possible. With no compensating control, the two gaps in the cutoff controls make a material misstatement of revenue reasonably possible, so the combination is a material weakness even though each deficiency alone is less severe.\n\n**Two significant deficiencies, because the auditor's tests found no cutoff errors.** Severity depends on the likelihood and magnitude of what could go wrong, not on whether a misstatement actually occurred. Clean substantive tests are good news for the financial statements, but they do not lower the classification.\n\n**A material weakness, because every deficiency over revenue is presumed to be one.** The classification is right, but the reason is wrong. No rule makes every deficiency in revenue controls a material weakness. This mixes in the presumed risk of fraud in revenue recognition, which belongs to risk assessment. Polar's combination is a material weakness because of its likelihood and magnitude.\n\nIf the combined deficiencies still exist at year-end, the opinion on ICFR is adverse.",
+      "followups": [
+        "Which factors affect the likelihood of a misstatement?",
+        "When does a compensating control reduce severity?",
+        "How is magnitude judged for a possible understatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01765.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how deficiencies are evaluated in combination.\n\nThe idea: two small holes in the same fence can let through what neither would alone. When deficiencies affect the same area, their combined effect can be more severe than either one.\n\nThe rule: a material weakness is a deficiency, or a combination of deficiencies, such that there is a reasonable possibility that a material misstatement will not be prevented or detected on a timely basis. Among the likelihood factors AS 2201 lists are how a control interacts with other controls and how the deficiencies interact. Deficiencies that affect the same account, disclosure, relevant assertion, or component of internal control can together be a material weakness even if each alone is less severe. Severity depends on what could go wrong, not on whether a misstatement actually occurred, and a compensating control helps only if it is precise enough to catch a misstatement that could be material.\n\nApplied to Polar: the unmatched shipping documents and the missed review of late-quarter sales both affect revenue cutoff. Each alone is a significant deficiency, but together, with no compensating control, they make a material misstatement of revenue reasonably possible, so the combination is a material weakness. The clean substantive tests do not change the classification.\n\nThe chapter's section [Likelihood, Magnitude, and Compensating Controls](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#likelihood-magnitude-and-compensating-controls) lists the factors for likelihood and magnitude.",
+      "followups": [
+        "What if one deficiency affected payroll instead of revenue?",
+        "How must the auditor communicate this material weakness?",
+        "What is the prudent official consideration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01765.mcq-explain-choices": 1,
+    "MCQ-AUD-01765.mcq-concept": 1
+  }
+}

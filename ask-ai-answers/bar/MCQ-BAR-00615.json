@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00615",
+  "hash": "a6d424fc3ceb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00615.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. Before recognizing a bargain purchase gain, Panda must reassess whether it has identified every asset acquired and liability assumed. The reassessment adds a $30,000 trademark and a $40,000 warranty obligation, so identifiable net assets are $900,000 + $30,000 - $40,000 = $890,000, and the gain is $890,000 - $800,000 = $90,000.\n\n**$60,000.** This adds the warranty obligation but leaves out the trademark: $900,000 - $40,000 - $800,000. A registered trademark arises from legal rights, so it is recognized at fair value even though Kodiak never recorded it.\n\n**$90,000.** This is the answer.\n\n**$100,000.** This uses the first measurement, $900,000 - $800,000, and ignores what the reassessment found. The reassessment exists because a bargain may signal missed items, and the gain is only the excess that remains after it.\n\n**$130,000.** This adds the trademark but leaves out the warranty: $900,000 + $30,000 - $800,000. Liabilities assumed reduce the identifiable net assets, whether or not the acquiree recorded them.\n\nThe $20,000 of legal fees is expensed separately and does not affect the gain.",
+      "followups": [
+        "What if the reassessment had found no missed items?",
+        "Who gets the gain if there is a noncontrolling interest?",
+        "Could the reassessment turn the gain into goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00615.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reassessment an acquirer must perform before it recognizes a bargain purchase gain.\n\nThe idea: buyers rarely pay less than a business is worth. It can happen, for example when an owner must sell quickly, but an apparent bargain can also mean the acquirer has missed a liability or mismeasured an asset. So the standard makes the acquirer check its work before booking a gain.\n\nThe rule: when the identifiable net assets appear to exceed the consideration transferred plus the fair value of any NCI (and of any previously held interest), the acquirer must:\n\n1. reassess whether it has identified every asset acquired and every liability assumed, and\n2. review the procedures it used to measure them.\n\nIf an excess remains after that review, it is a gain in earnings on the acquisition date, attributed to the acquirer.\n\nPanda's reassessment finds items on both sides:\n\n| | Amount |\n|---|---:|\n| First measurement of identifiable net assets | $900,000 |\n| Add: registered trademark, never recorded | 30,000 |\n| Less: warranty obligation, never recorded | (40,000) |\n| Reassessed identifiable net assets | $890,000 |\n| Less: price paid | (800,000) |\n| Bargain purchase gain | $90,000 |\n\nThe trademark is recognized because it arises from legal rights; the warranty is a liability assumed, recorded or not. See [Bargain Purchase](/bar/technical-accounting-combinations-and-reporting/business-combinations#bargain-purchase).",
+      "followups": [
+        "What journal entry records this bargain purchase?",
+        "How did older standards handle an excess like this?",
+        "Are the legal fees part of the comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00615.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the first measurement.** $900,000 of identifiable net assets.\n2. **Add the missed asset.** The registered trademark: $900,000 + $30,000 = $930,000.\n3. **Subtract the missed liability.** The warranty obligation: $930,000 - $40,000 = $890,000.\n4. **Compare with the price.** $890,000 - $800,000 = $90,000.\n5. **Leave out the legal fees.** The $20,000 is expensed.\n\nThe answer is $90,000, recognized in earnings on May 1, Year 1.\n\nOn the exam, when a bargain purchase stem describes a reassessment, every item it turns up changes the gain: missed assets raise it, and missed liabilities lower it.",
+      "followups": [
+        "What if the warranty obligation were $120,000?",
+        "Is the trademark recognized even if Kodiak developed it?",
+        "Why are the legal fees kept out of the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00615.mcq-explain-choices": 1,
+    "MCQ-BAR-00615.mcq-concept": 1,
+    "MCQ-BAR-00615.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00663",
+  "hash": "78f6e9b484a9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00663.mcq-explain-choices.v3",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the sale must occur more than 5 years after the 2023 exchange. A home acquired in a §1031 exchange qualifies for the §121 exclusion only if it is sold more than 5 years after the exchange, on top of the usual ownership and use test.\n\n**Jordan must reinvest the proceeds in another home within 2 years.** This confuses §121 with §1033, which defers gain on an involuntary conversion only to the extent the proceeds are reinvested in replacement property. The §121 exclusion requires no reinvestment: the gain it covers is simply excluded.\n\n**Jordan must first report the gain deferred in the 2023 exchange.** The gain deferred in the exchange stays in the house's carryover basis. Nothing requires it to be reported separately or first; it is simply part of the gain when the house is sold.\n\n**Jordan must have lived in the house for at least 5 years.** This mixes up two different 5-year rules. The use test requires only that Jordan owned and used the house as a principal residence for 2 of the 5 years before the sale. The 5-year rule for exchanged homes measures time since the exchange, not time lived in the house.\n\n**The sale must occur more than 5 years after the 2023 exchange.** This is the answer. The rule keeps a taxpayer from deferring gain on a rental in a like-kind exchange and then excluding that gain by moving in. Jordan, who moved in during 2024, will meet the 2-of-5-years use test in 2026, but a sale qualifies only once more than 5 years have passed since the 2023 exchange, sometime in 2028. Until then, the whole gain on a sale is taxable. Even after that, the share of the gain allocated to the time Jordan rented the house out is gain from nonqualified use, which the exclusion does not cover.",
+      "followups": [
+        "How is the gain from nonqualified use computed?",
+        "What is the most gain Jordan, who is single, can exclude?",
+        "Does time after moving out count as nonqualified use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00663.mcq-concept.v3",
+      "preset": "mcq-concept",
+      "text": "This question tests how the §121 home sale exclusion interacts with a §1031 like-kind exchange.\n\nOn its own, §121 lets a taxpayer exclude up to $250,000 of gain on a principal residence ($500,000 on a joint return) if the taxpayer owned and used it as a principal residence for 2 of the 5 years before the sale. Section 1031 defers gain on an exchange of business or investment real property by carrying it into the basis of the property received.\n\nPut the two together and there is an obvious abuse: exchange a rental for another rental, deferring the gain, then move into the new property for 2 years and exclude the deferred gain along with the rest. The Code blocks this in two layers:\n\n| Rule | What it requires |\n|---|---|\n| 5-year rule for exchanged homes | A home acquired in a §1031 exchange qualifies only if sold more than 5 years after the exchange |\n| Nonqualified use | Even then, gain allocated to time after 2008 when the home was not the principal residence, such as rental years before moving in, is not excluded |\n\nThe nonqualified share is the nonqualified time divided by the whole time the home was owned.\n\nJordan exchanged into the house in 2023 and moved in during 2024. The use test will be met in 2026, but no sale qualifies until more than 5 years after the 2023 exchange, sometime in 2028. That holding requirement is the condition the question asks for, so it is the answer. See [A Framework for Reviewing Transactions](/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions).",
+      "followups": [
+        "How is the basis of the exchanged house figured?",
+        "What if Jordan had bought the rental house for cash?",
+        "How do §121 and §1033 combine for a destroyed home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00663.mcq-explain-choices": 3,
+    "MCQ-TCP-00663.mcq-concept": 3,
+    "MCQ-TCP-00663.mcq-remember": 2
+  }
+}

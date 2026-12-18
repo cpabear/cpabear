@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01147",
+  "hash": "b3983881f7e0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01147.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. Under §1033, the proceeds include the part of the award paid to the lender, and the replacement's cost includes money borrowed to buy it.\n\nKodiak's realized gain is $800,000 - $350,000 = $450,000.\n\n**$0.** This compares the $750,000 replacement with only the $500,000 Kodiak received in hand. But the $300,000 the state paid to the lender satisfied Kodiak's own debt, just as if Kodiak had received it and paid off the loan. The proceeds are $800,000, and the replacement fell short of them.\n\n**$50,000.** This is the answer. Total proceeds of $800,000 less the $750,000 cost of the replacement leaves $50,000 not reinvested, which is less than the $450,000 gain.\n\n**$250,000.** This traces the cash: Kodiak received $500,000 but put only $250,000 of its own money into the new warehouse. Section 1033 does not trace the proceeds. It compares total proceeds with the replacement's total cost, and the $500,000 Kodiak borrowed is part of that cost.\n\n**$300,000.** This treats the mortgage payoff as boot, the way liability relief works in a like-kind exchange. There is no netting of liabilities under §1033. The payoff is simply part of the proceeds that must be reinvested.\n\n| Item | Amount |\n|---|--:|\n| Proceeds ($300,000 to the lender + $500,000 to Kodiak) | $800,000 |\n| Cost of replacement ($250,000 cash + $500,000 borrowed) | $750,000 |\n| Proceeds not reinvested | $50,000 |\n| Recognized gain (lesser of $450,000 or $50,000) | $50,000 |",
+      "followups": [
+        "What is Kodiak's basis in the new warehouse?",
+        "What if Kodiak had borrowed $550,000 instead?",
+        "Why does a like-kind exchange treat mortgage relief differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01147.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as proceeds and what counts as cost when debt is involved in an involuntary conversion.\n\nThe idea in plain English: §1033 asks one question, whether the owner spent at least as much on the replacement as it received for the old property. It does not care where the money came from or where it went.\n\nThe rule has two halves. First, the amount realized is everything paid for the converted property, including any part the insurer or condemning authority sends straight to the owner's lender, because that payment satisfies the owner's debt. Second, the comparison is with the replacement's cost, which includes money borrowed to buy it. The owner does not have to trace the award into the new property, and unlike a like-kind exchange, there is no netting of liabilities.\n\nApplied to Kodiak: the proceeds are $300,000 + $500,000 = $800,000, so the realized gain is $800,000 - $350,000 = $450,000. The replacement cost $750,000, of which $500,000 was borrowed, and all of it counts. Kodiak fell $50,000 short of the proceeds, so it recognizes $50,000 and defers $400,000. Its basis in the new warehouse is $750,000 - $400,000 = $350,000. Had Kodiak borrowed another $50,000 and bought an $800,000 warehouse, it would have recognized nothing.\n\nThe chapter covers this in [Mortgages and Borrowed Money](/tcp/property-transactions/nontaxable-disposition-of-assets#mortgages-and-borrowed-money).",
+      "followups": [
+        "Can Kodiak spend the award on other debts and still defer?",
+        "How long does Kodiak have to buy the replacement?",
+        "Does the mortgage payoff change Kodiak's realized gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01147.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Total the proceeds.** $300,000 paid to the lender + $500,000 paid to Kodiak = $800,000.\n2. **Compute the realized gain.** $800,000 - $350,000 adjusted basis = $450,000.\n3. **Total the replacement's cost.** $250,000 cash + $500,000 borrowed = $750,000.\n4. **Find the proceeds not reinvested.** $800,000 - $750,000 = $50,000.\n5. **Compute the recognized gain.** The lesser of $450,000 or $50,000 is $50,000.\n6. **Finish with basis.** The deferred gain is $450,000 - $50,000 = $400,000, so basis is $750,000 - $400,000 = $350,000.\n\nKodiak recognizes $50,000. On the exam, total both sides in full, the lender payoff in the proceeds and the borrowing in the cost, before you compare them.",
+      "followups": [
+        "What if the state had paid all $800,000 to Kodiak?",
+        "Would the answer differ if a fire destroyed the warehouse?",
+        "When does Kodiak's replacement period end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01147.mcq-explain-choices": 2,
+    "MCQ-TCP-01147.mcq-concept": 2,
+    "MCQ-TCP-01147.mcq-steps": 2
+  }
+}

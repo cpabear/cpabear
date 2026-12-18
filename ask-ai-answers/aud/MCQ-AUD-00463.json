@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00463",
+  "hash": "cfa9bab322e1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00463.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Recalculation; examination of all items.\" The auditor checked the mathematical accuracy of the listing, which is recalculation, and the tool checked every one of the 12,000 lines, which is examining all items.\n\n**Reperformance; examination of all items.** The selection is right, but the procedure is not. Reperformance is the independent execution of a procedure or control the entity performed, such as redoing a reconciliation from the source records. Multiplying quantity by unit cost checks the arithmetic of a record the entity produced.\n\n**Recalculation; examination of all items.** This is the answer. Recalculation checks the mathematical accuracy of documents or records, manually or with automated tools. The tool recomputed extended cost for all 12,000 lines and the listing's total was agreed to the general ledger, so every item was examined and there is no sampling risk.\n\n**Recalculation; audit sampling.** The procedure is right, but nothing was sampled. Audit sampling applies a procedure to fewer than all the items and projects the results. Here every line was tested, so there is nothing to project.\n\n**Analytical procedure; examination of all items.** An analytical procedure compares a recorded amount with an expectation built from plausible relationships among data. Multiplying quantity by cost for each line does not build an expectation; it checks arithmetic.\n\nNote what the test does not cover. It confirms the listing's extensions and total, not the quantities or unit costs themselves, which the auditor tests with other procedures such as test counts and comparisons with vendor invoices.",
+      "followups": [
+        "How would the auditor test the unit costs themselves?",
+        "Why does examining all items leave no sampling risk?",
+        "When is a 100% examination worth doing by hand?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00463.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two classifications from the chapter: the **type of procedure** and the **means of selecting items**. They are separate questions, so take them one at a time.\n\n**What did the auditor do?** The seven types of procedures are inspection, observation, external confirmation, recalculation, reperformance, analytical procedures, and inquiry. **Recalculation** checks the mathematical accuracy of documents or records, manually or with automated tools. Multiplying quantity by unit cost and agreeing the total to the general ledger checks the listing's arithmetic, so it is recalculation.\n\n**Which items did it cover?** The three means of selection are all items, specific items, and audit sampling. Examining **all items** fits, among other cases, a calculation that a system performs repetitively, which an automated tool can recheck for every item at little extra cost. The tool covered all 12,000 lines, so this is examination of all items, with no sampling risk.\n\n| Question | Panda's test | Label |\n|---|---|---|\n| What was done? | Quantity × unit cost for each line; total agreed to the ledger | Recalculation |\n| How many items? | All 12,000 lines | Examination of all items |\n\nSo the procedure and the selection are, respectively, recalculation and examination of all items. The test proves the arithmetic, not the inputs: quantities and unit costs need their own evidence. See [Selecting Items for Testing](/aud/audit-evidence-and-procedures/audit-evidence#selecting-items-for-testing).",
+      "followups": [
+        "What are the other cases for examining all items?",
+        "How does recalculation differ from reperformance?",
+        "Which assertion does checking extensions support?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00463.mcq-explain-choices": 1,
+    "MCQ-AUD-00463.mcq-concept": 1,
+    "MCQ-AUD-00463.mcq-remember": 1
+  }
+}

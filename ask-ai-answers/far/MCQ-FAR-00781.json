@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00781",
+  "hash": "e7ec72d31c19",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00781.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,900,000. The government-wide statements report property taxes as revenue of the year for which they are levied, net of the amount not expected to be collected, with no availability test.\n\n**$5,750,000.** This applies the General Fund's 60-day availability test: $5,500,000 collected in Year 1 + $250,000 expected within 60 days = $5,750,000. That is the right amount for the General Fund, but the government-wide statements use the accrual basis, so the $150,000 expected later in Year 2 is also Year 1 revenue.\n\n**$5,900,000.** This is the answer: $6,000,000 levied for Year 1 - $100,000 not expected to be collected = $5,900,000. It is the same as $5,500,000 + $250,000 + $150,000, because on the accrual basis it does not matter when the cash arrives.\n\n**$6,000,000.** This is the gross levy. The $100,000 the county does not expect to collect goes to an allowance for uncollectible taxes and is never revenue.\n\n**$6,020,000.** This adds the $120,000 that owners paid in December toward the Year 2 levy: $5,900,000 + $120,000. Taxes collected before the year for which they are levied are not yet revenue in either view. At December 31, Year 1, they are a deferred inflow of resources, and they become revenue of Year 2.",
+      "followups": [
+        "Why is there no availability test government-wide?",
+        "How does the General Fund report the $150,000?",
+        "What entry records the $120,000 paid early?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00781.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Two rules decide this question, and only one of them differs between the two views.\n\n**Timing: the levy year.** Property taxes are revenue of the year for which they are levied, whenever the cash arrives. The governmental funds and the government-wide statements share this rule. So taxes paid before the levy year begins are not revenue yet in either view; both report them as a **deferred inflow of resources**.\n\n**Availability: funds only.** The governmental funds also require revenue to be available, which for property taxes means collected within the year or no more than 60 days after it. The government-wide statements use the accrual basis and have no availability test.\n\nGrizzly County's figures sort this way:\n\n| Portion | Government-wide | General Fund |\n|---|---|---|\n| $5,500,000 collected in Year 1 | Revenue | Revenue |\n| $250,000 expected within 60 days | Revenue | Revenue |\n| $150,000 expected later in Year 2 | Revenue | Deferred inflow |\n| $100,000 not expected to be collected | Allowance | Allowance |\n| $120,000 paid early on the Year 2 levy | Deferred inflow | Deferred inflow |\n| Year 1 revenue | $5,900,000 | $5,750,000 |\n\nThe early payment is recorded the same way in both views:\n\n```journal\nDr. Cash[a] 120,000\nCr. Deferred inflows of resources[di] 120,000\n```\n\nThe two deferred inflows are easy to confuse. Taxes paid early arise before the levy year and appear in both views; taxes not yet available arise after it and appear only in the funds. See [Property Taxes Collected in Advance](/far/specialized-reporting/governmental-accounting#property-taxes-collected-in-advance).",
+      "followups": [
+        "When does the $120,000 become revenue?",
+        "Are uncollectible taxes ever recognized as revenue?",
+        "How do the two views reconcile the $150,000 difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00781.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the statements.** The question asks about the government-wide statement of activities, which uses the economic resources focus and the accrual basis. There is no 60-day availability test.\n2. **Start with the Year 1 levy.** $6,000,000 of taxes levied for the fiscal year ended December 31, Year 1.\n3. **Subtract what will not be collected.** $6,000,000 - $100,000 = $5,900,000. The $100,000 goes to an allowance for uncollectible taxes.\n4. **Ignore when the cash arrives.** Check the collectible amount from its parts: $5,500,000 collected in Year 1 + $250,000 in the first 60 days + $150,000 later in Year 2 = $5,900,000. All of it is Year 1 revenue on the accrual basis.\n5. **Leave out the Year 2 levy.** The $120,000 paid in December belongs to the taxes levied for Year 2, so it is a deferred inflow of resources at December 31, Year 1.\n\nThe answer is $5,900,000.\n\nOn the exam, the 60-day split is a distractor when the question asks about the government-wide statements. Use it only for a governmental fund, where it would give $5,500,000 + $250,000 = $5,750,000.",
+      "followups": [
+        "How would the General Fund record this levy?",
+        "What if the county expected $200,000 to be uncollectible?",
+        "Where does the $120,000 appear on the statement of net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00781.mcq-explain-choices": 1,
+    "MCQ-FAR-00781.mcq-concept": 1,
+    "MCQ-FAR-00781.mcq-steps": 1
+  }
+}

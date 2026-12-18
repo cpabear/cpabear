@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00949",
+  "hash": "4d8bb45679b2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00949.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,600. Bear must indemnify Lee for the liability he incurred in carrying out the authorized sale and reimburse his authorized expenses, but it owes nothing for an expense it forbade or for a fee it already paid.\n\n**$600.** This reimburses the authorized travel but leaves Lee to bear the $5,000 he paid Polar. That liability arose from doing exactly what Bear authorized, selling the lumber on Bear's word that it was all Bear's, and Lee had no reason to know otherwise. Indemnification covers losses like this.\n\n**$5,600.** This is the answer: $5,000 of indemnification for the payment to Polar plus $600 of reimbursement for the authorized travel.\n\n**$6,500.** This adds the $900 rental car upgrade: $5,000 + $600 + $900 = $6,500. Reimbursement covers only authorized expenses, and Bear expressly told Lee not to buy the upgrade, so he bears it.\n\n**$6,600.** This adds the $1,000 fee again: $5,000 + $600 + $1,000 = $6,600. Bear has already paid the fee, so including it would pay Lee twice for the same services.\n\n| Item | Bear owes it? | Why |\n|---|---|---|\n| $5,000 paid to Polar | Yes | Indemnification: a loss from an authorized act |\n| $600 travel | Yes | Reimbursement: an authorized expense |\n| $900 upgrade | No | An expense Bear forbade |\n| $1,000 fee | No | Already paid |\n\nThe key distinction is between a loss the agent suffers by carrying out the principal's instructions in good faith, which the principal bears, and a loss the agent brings on itself, which the agent bears. Had Lee known that part of the lumber was Polar's, he would have borne the $5,000 himself.",
+      "followups": [
+        "What if Lee had known part of the lumber was Polar's?",
+        "Does Bear owe Lee anything for his own negligence?",
+        "When must an agent indemnify the principal instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00949.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the principal's duties to reimburse and indemnify. In plain English, an agent who does the principal's business should not end up paying for it. Whatever the agent spends or loses because it did what the principal asked, the principal must make good. What the agent loses through its own fault, or spends against instructions, stays with the agent.\n\nThe rule: reimbursement covers expenses the agent pays while acting within its actual authority. Indemnification covers losses and liabilities the agent incurs in carrying out authorized acts. Neither covers expenses the principal did not authorize, losses caused by the agent's own negligence, or acts the agent knew were unauthorized or illegal.\n\nApplied here: Bear authorized Lee to sell the lumber and told him it was all Bear's. Lee sold it in good faith and sent Bear the proceeds, so the $5,000 he paid Polar is a liability he incurred in carrying out an authorized act, and Bear must indemnify him. The $600 of travel was authorized, so Bear must reimburse it. The $900 upgrade was an expense Bear forbade, so Lee bears it, and the $1,000 fee has already been paid. Bear owes $5,000 + $600 = $5,600.\n\nSee [Reimbursement and Indemnification](/reg/business-law/agency#reimbursement-and-indemnification) for the chapter's rules and example.",
+      "followups": [
+        "What if Bear had never promised Lee a fee?",
+        "Must a principal indemnify an agent for negligent driving?",
+        "How does indemnification work with an undisclosed principal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00949.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item.** Ask whether it is a loss from an authorized act (indemnify), an authorized expense (reimburse), or neither.\n2. **The $5,000 paid to Polar.** Lee sold the lumber as Bear directed and had no reason to know part of it was Polar's. The liability came from an authorized act, so Bear indemnifies it: $5,000.\n3. **The $600 of travel.** Authorized, so Bear reimburses it: $600.\n4. **The $900 upgrade.** Bear told Lee not to buy it, so it is not reimbursable: $0.\n5. **The $1,000 fee.** Already paid, so nothing more is owed: $0.\n6. **Add what Bear owes.** $5,000 + $600 + $0 + $0 = $5,600.\n\nBear must pay Lee $5,600. On the exam, list every amount the agent paid, mark each as authorized or not, and cross off anything already settled before you add.",
+      "followups": [
+        "What if the upgrade had been authorized?",
+        "Would the answer change if Lee had driven negligently?",
+        "How would a $150 parking fine on the trip be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00949.mcq-explain-choices": 1,
+    "MCQ-REG-00949.mcq-concept": 1,
+    "MCQ-REG-00949.mcq-steps": 1
+  }
+}

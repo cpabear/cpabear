@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01554",
+  "hash": "1082455daa42",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01554.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is testing automated controls in Polar's complex revenue system. IT auditors bring specialized knowledge of information technology, and they are typically involved when systems are complex or automated application controls are tested.\n\n**Actuarial assumptions for the pension obligation.** Actuarial science is a field other than accounting or auditing, so this calls for an actuary, a specialist. An IT auditor's expertise is in systems, not pension measurement.\n\n**Confirming cash balances with three banks.** Confirmations are a standard substantive procedure. The engagement team sends and evaluates them without specialized IT knowledge.\n\n**Observing the physical inventory count.** Observation is also a standard procedure that the engagement team performs itself. Nothing about it calls for IT expertise.\n\n**Automated controls in a complex revenue system.** This is the answer. Testing automated application controls in a complex system is exactly where an IT auditor helps the team, often along with the IT general controls (access, program change, and IT operations) that the system relies on.\n\nBecause the IT auditor comes from Honeycomb, it is a member of the engagement team, directed, supervised, and reviewed like any other member, and subject to the firm's independence and quality management requirements. Polar's revenue level does not decide the matter; the complexity of the systems and the work to be done do.",
+      "followups": [
+        "How is an IT auditor's work supervised?",
+        "When must IT general controls be evaluated?",
+        "Must the IT auditor meet the firm's independence requirements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01554.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when the engagement team brings in an IT auditor.\n\nThe idea: much of accounting runs through systems, and some audit work needs a person who understands how those systems process and protect data. IT auditors are professionals with that specialized knowledge who help the engagement team understand and test IT.\n\nThey are typically involved when:\n\n- the entity's systems are complex,\n- IT general controls (access, program change, and IT operations) must be evaluated,\n- automated application controls are tested, or\n- data integrity or cybersecurity is a concern.\n\nIT auditors from the audit firm are members of the engagement team: their work is directed, supervised, and reviewed like any other member's, and they must meet the firm's independence and quality management requirements.\n\nApplied to Polar: testing automated controls in a complex revenue system meets two of the triggers at once. The pension assumptions call for an actuary, a specialist in a field other than accounting or auditing, and the bank confirmations and the inventory observation are standard procedures the team performs itself.\n\nSee [IT Auditors on the Engagement Team](/aud/audit-evidence-and-procedures/using-the-work-of-others#it-auditors-on-the-engagement-team).",
+      "followups": [
+        "Why does the team test access and change controls?",
+        "Can system-generated reports be relied on as audit evidence?",
+        "Does the auditor's report mention the IT auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01554.mcq-explain-choices": 1,
+    "MCQ-AUD-01554.mcq-concept": 1
+  }
+}

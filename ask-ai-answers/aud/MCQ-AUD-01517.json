@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01517",
+  "hash": "04c94756f4d6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01517.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tracing the deposit in transit to the January bank statement. The concern is a fictitious reconciling item, so the procedure must test that item, which is what testing the year-end bank reconciliation does.\n\n**Confirming the balance with the bank.** The bank would confirm the $1,180,000 it holds, and that amount is correct. A fictitious deposit in transit exists only on Bear's reconciliation, not in the bank's records, so a confirmation cannot reveal it.\n\n**Comparing interest income with average cash balances.** This substantive analytical procedure tests whether interest income is reasonable for the cash Bear held during the year. It is far too broad to detect a single $240,000 reconciling item listed at year-end.\n\n**Footing the December cash receipts journal.** Footing tests the journal's arithmetic and its agreement with the ledger. If receipts were recorded but never deposited, the journal would still foot and agree, so the shortage stays hidden.\n\n**Tracing the deposit in transit to the January bank statement.** This is the answer. A genuine deposit made at year-end reaches the bank within the first days of January. If the $240,000 never appears, the item is likely fictitious and Bear's cash is overstated. Without the deposit, the reconciliation would show $1,180,000 - $95,000 = $1,085,000, not the $1,325,000 in the ledger.",
+      "followups": [
+        "Which assertion does a bank confirmation mainly support?",
+        "What substantive analytical procedure applies to cash?",
+        "Why identify the assertion at risk first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01517.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests choosing the substantive procedure that most directly addresses the assertion at risk. The chapter's exam strategy: identify the assertion at risk first, then choose the procedure that addresses it most directly.\n\nFor cash, the chapter's tests of details are confirming bank balances and testing the year-end bank reconciliations, and its substantive analytical procedure compares interest income with average cash balances. Each answers a different question:\n\n- A bank confirmation supports the balance the bank holds.\n- Testing the reconciliation checks the items that bridge the bank's balance to the books, such as deposits in transit and outstanding checks.\n- The interest comparison tests whether a whole year's income is reasonable.\n\nApplied to Bear: the concern is that the $240,000 deposit in transit is fictitious, which would overstate cash, an existence concern. The bank's $1,180,000 is right, so the problem lies in the reconciliation. Tracing the deposit to the January bank statement tests it directly: a real deposit made on December 31 clears within days, and one that never clears signals a shortage. Without it, the adjusted bank balance would be $1,085,000, $240,000 below the ledger.\n\nThe chapter lists tests by account in [Examples by Account](/aud/audit-evidence-and-procedures/substantive-procedures#examples-by-account).",
+      "followups": [
+        "Which procedure tests completeness of accounts payable?",
+        "What procedure addresses valuation of receivables?",
+        "How would the auditor test the existence of inventory?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01517.mcq-explain-choices": 1,
+    "MCQ-AUD-01517.mcq-concept": 1
+  }
+}

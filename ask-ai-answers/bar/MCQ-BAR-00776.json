@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00776",
+  "hash": "98ae292486ad",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00776.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"On Form 8-K, under Item 1.05.\" A material cybersecurity incident is reported currently, within four business days after Panda determines that the incident is material.\n\n**On Form 8-K, under Item 1.05.** This is the answer. Form 8-K is the current report, for events investors need to hear about now rather than at the next periodic filing. The four-business-day clock runs from Panda's determination that the incident is material.\n\n**In its next Form 10-K, under Item 106.** Item 106 is the annual half of the cybersecurity rules. It describes Panda's processes for assessing and managing cybersecurity risk, the board's oversight, and management's role. It is about how the risk is managed, and a material incident cannot wait for the annual report.\n\n**In the risk factors section of its next Form 10-K.** Risk factors (Item 105) describe what makes an investment speculative or risky. An incident that has already happened and is material is reported currently on Form 8-K, not folded into a list of risks a year later.\n\n**In MD&A in its next quarterly report on Form 10-Q.** A periodic report is too late, even a quarterly one. The rules require a current report on Form 8-K for a material cybersecurity incident.",
+      "followups": [
+        "When does the four-business-day clock start?",
+        "What does Item 106 require in the 10-K?",
+        "Who oversees cybersecurity risk under Item 106?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00776.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two parts of the SEC's cybersecurity disclosure rules, adopted in 2023.\n\nThe idea: investors need two kinds of information about cybersecurity. Once a year, they need to know how the company manages the risk. And when something serious happens, they need to know right away, not months later.\n\nThe rules match each need to a different form:\n\n| Rule | Form | What is reported | When |\n|---|---|---|---|\n| Regulation S-K Item 106 | Form 10-K | Processes for assessing and managing cybersecurity risk, the board's oversight, and management's role | Annually |\n| Item 1.05 | Form 8-K | A material cybersecurity incident | Within four business days after the company determines the incident is material |\n\nPanda has already determined that its incident is material. That is an event, not a description of its risk management, so it belongs in a current report. Waiting for the next 10-K, under Item 106 or among the risk factors, or for the next 10-Q, would leave investors in the dark. That is why the answer is Form 8-K, under Item 1.05. See [Regulation S-K: Everything Around the Financial Statements](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#regulation-s-k-everything-around-the-financial-statements).",
+      "followups": [
+        "What do risk factors under Item 105 describe?",
+        "Which other Regulation S-K items were changed recently?",
+        "Does an immaterial incident require a Form 8-K?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00776.mcq-explain-choices": 1,
+    "MCQ-BAR-00776.mcq-concept": 1,
+    "MCQ-BAR-00776.mcq-remember": 1
+  }
+}

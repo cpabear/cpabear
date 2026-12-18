@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01527",
+  "hash": "81b37f10399d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01527.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. An item bought for R&D is capitalized if it has an alternative future use, and only its depreciation or amortization for the period is R&D expense; an item with no alternative future use is expensed in full when acquired.\n\n**$40,000.** This capitalizes the license and amortizes it over its 3-year term from July 1: $60,000 ÷ 3 × 6/12 = $10,000, plus $30,000 of depreciation. The license serves only the current project and has no alternative future use, so its full $60,000 cost is R&D expense when acquired. Its term does not matter.\n\n**$90,000.** This is the answer. The machine will move to the production line, an alternative future use in Grizzly's regular operations, so it is capitalized and reaches R&D only through depreciation: $480,000 ÷ 8 × 6/12 = $30,000 for July through December. Add the $60,000 license: $30,000 + $60,000 = $90,000.\n\n**$120,000.** This takes a full year of depreciation, $480,000 ÷ 8 = $60,000, plus the license. Grizzly bought the machine on July 1, so only six months of depreciation belong to Year 1.\n\n**$540,000.** This expenses the machine's full $480,000 cost because it is being used for research now. The test is not how the item is used today but whether it has another use, in other R&D projects or in regular operations. The machine does, so only its depreciation is R&D expense.\n\n| Item | Alternative future use? | Year 1 R&D expense |\n|---|---|---:|\n| Testing machine | Yes, the production line | $30,000 |\n| License | No | $60,000 |\n| Total | | $90,000 |",
+      "followups": [
+        "What if the machine stayed in research for its whole life?",
+        "Would a license usable in other projects be capitalized?",
+        "Are laboratory supplies on hand at year-end expensed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01527.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the alternative future use test, the most heavily tested idea in ASC 730.\n\n**The idea.** R&D is expensed because its benefits are uncertain. But a machine or license that will serve the company beyond one experiment has a benefit that does not depend on that experiment succeeding. ASC 730 lets such an item be an asset and charges R&D only for the part used up each period.\n\n**The rule.** An item acquired for R&D (materials, equipment, facilities, or intangibles purchased from others) has an alternative future use if the entity can use it in other R&D projects or in its regular operations. If it does, it is capitalized, and its depreciation or amortization for the period is R&D expense. If it does not, its full cost is R&D expense when acquired, even if it will physically last, or legally run, for years.\n\n**Applied here.** The testing machine will move to the production line after the project, so it has an alternative future use. Grizzly capitalizes it and charges depreciation for the six months it was used in Year 1: $480,000 ÷ 8 × 6/12 = $30,000. The license serves only the current project, so its full $60,000 is R&D expense when acquired, despite its 3-year term. Year 1 R&D expense from the two items is $90,000.\n\nSee [Materials, Equipment, Facilities, and Purchased Intangibles](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#materials-equipment-facilities-and-purchased-intangibles) for the decision diagram.",
+      "followups": [
+        "Is a laboratory building used for all research expensed?",
+        "How are materials bought for future projects treated?",
+        "Does equipment built for one experiment ever get depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01527.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each item by the alternative future use test.** The machine will move to the production line, so it has an alternative future use and is capitalized. The license serves only this project, so it has none.\n2. **Depreciate the machine for the months used in Year 1.** $480,000 ÷ 8 = $60,000 a year. July 1 to December 31 is 6 months: $60,000 × 6/12 = $30,000.\n3. **Expense the license in full.** $60,000, regardless of its 3-year term.\n4. **Add.** $30,000 + $60,000 = $90,000.\n\nR&D expense from the two items is $90,000. On the exam, test each item for an alternative future use before you look at its life, and check the acquisition date before you depreciate.",
+      "followups": [
+        "What if Grizzly bought the machine on January 1?",
+        "What carrying amount does the machine have at year-end?",
+        "How would a patent bought for one project be treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01527.mcq-explain-choices": 1,
+    "MCQ-BAR-01527.mcq-concept": 1,
+    "MCQ-BAR-01527.mcq-steps": 1
+  }
+}

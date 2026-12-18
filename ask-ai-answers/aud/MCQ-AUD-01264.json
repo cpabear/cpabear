@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01264",
+  "hash": "b0fc66395ae0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01264.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Document in writing its understanding with Polar about the service.\" With the client's part of the general requirements in place, the firm's remaining step before starting a nonattest service is to document its understanding with the client in writing.\n\n**Obtain preapproval from Polar's audit committee.** Audit committee preapproval of nonaudit services comes from SEC and PCAOB rules for audits of issuers. Polar is a nonissuer, and the AICPA Code does not require preapproval.\n\n**Document in writing its understanding with Polar.** This is the answer. Before performing a nonattest service for an attest client, the firm should document in writing its understanding with the client about the service and each party's responsibilities. The documentation shows that Polar, not the firm, holds the management responsibilities.\n\n**Staff the service with people who are not on the audit team.** The general requirements say nothing about separate staffing. They focus on who holds the management responsibilities, not on which people do the work.\n\n**Have a firm partner with suitable skill oversee the service for Polar.** This reverses the requirement. The client designates its own individual with suitable skill, knowledge, or experience, preferably within senior management, to oversee the service, evaluate its results, and accept responsibility for them. A firm partner overseeing the work on Polar's behalf would be performing a management responsibility, which would impair independence.\n\nPolar has already done what the client must do: it agreed to perform all management responsibilities and named its CFO, who has the needed skill, to oversee the work. What remains is the firm's written understanding and then, while it records the journal entries, not making decisions or authorizing transactions for Polar.",
+      "followups": [
+        "What should the written understanding cover?",
+        "What counts as a management responsibility?",
+        "What if the firm approved an entry while the CFO traveled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01264.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the general requirements for performing nonattest services for an attest client.\n\nThe idea: a firm can help an audit client with work such as bookkeeping, tax preparation, or consulting, but only if the client stays in charge. If the firm starts running the client's affairs, it ends up auditing its own decisions.\n\nThe rule: the firm may provide a nonattest service without impairing independence when:\n\n1. the client agrees to perform all management responsibilities related to the service;\n2. the client designates an individual with suitable skill, knowledge, or experience, preferably within senior management, to oversee the service, evaluate its adequacy and results, and accept responsibility for it; and\n3. the member does not assume management responsibilities, such as making decisions, authorizing transactions, or having custody of client assets.\n\nBefore performing the service, the firm should document in writing its understanding with the client about the service and each party's responsibilities.\n\nApplied to Polar: Polar has agreed to perform all management responsibilities, and its CFO has the skill to oversee the bookkeeping and accept responsibility for it. The firm's remaining step before starting is the written understanding. Audit committee preapproval is an issuer requirement, separate staffing is not required, and a firm partner cannot stand in as Polar's overseer. Once the work begins, the firm records entries Polar's CFO approves and does not approve transactions itself.\n\nThe requirements and the Kodiak Partners example are in [Nonattest Services](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#nonattest-services).",
+      "followups": [
+        "What if the firm approved invoices while the CFO traveled?",
+        "Which valuations would impair the firm's independence?",
+        "What does the revised tax services interpretation change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01264.mcq-explain-choices": 1,
+    "MCQ-AUD-01264.mcq-concept": 1
+  }
+}

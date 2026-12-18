@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00177",
+  "hash": "c20de02f2439",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00177.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the schema lacks the `NOT NULL` that the dictionary's rule requires. `UNIQUE` stops two vendors from sharing a TIN, but it does not require a TIN, and in most databases it accepts any number of NULLs.\n\n**The `UNIQUE` constraint was disabled when the 25 vendors were saved.** Nothing had to be disabled. In most databases, including SQLite, a `UNIQUE` field can hold many NULLs, because NULL means unknown and two unknowns are not treated as equal. The 25 vendors passed every constraint in the schema as written. (A few products, such as SQL Server, allow only one NULL, but the stem says Polar's database follows the usual rule.)\n\n**The 25 vendors break entity integrity, because a key field is NULL.** Entity integrity concerns the primary key, VendorID, and every vendor has one. TaxID is an alternate key, and nothing in the schema makes it required.\n\n**The schema lacks the `NOT NULL` that the dictionary's rule requires.** This is the answer. The dictionary says every vendor must have a TIN; the schema says only that no two TINs may match. That gap between dictionary and schema let 25 vendors through with no TIN.\n\n**The 25 vendors share one TaxID value, so `UNIQUE` should refuse them.** NULL is not a value that can be shared; it marks a missing one. Two NULLs are not equal, so they are not duplicates.\n\nPolar should obtain the 25 TINs, checking each against the existing vendors, because any of them could be a duplicate in disguise, and then declare `TaxID CHAR(10) NOT NULL UNIQUE`.",
+      "followups": [
+        "How does a primary key differ from a UNIQUE field?",
+        "Why could any of the 25 be a duplicate vendor?",
+        "What would SQL Server do with a second NULL TIN?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00177.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a primary key and a `UNIQUE` constraint, and how each treats NULL.\n\nBoth refuse duplicates, but they differ in two ways. A table has one primary key and can have any number of `UNIQUE` constraints. And a primary key can never be NULL, while a `UNIQUE` field can. In most databases a `UNIQUE` field can even hold many NULLs, because NULL means unknown, and one unknown is not equal to another, so they do not count as duplicates.\n\n| | Primary key | `UNIQUE` | `NOT NULL UNIQUE` |\n|---|---|---|---|\n| Refuses a repeated value | Yes | Yes | Yes |\n| Refuses a missing value | Yes | No | Yes |\n\nIn plain English, `UNIQUE` says \"no two alike,\" not \"everyone must have one.\" To get both, the field needs `NOT NULL` as well.\n\nPolar's TaxID has only `UNIQUE`. The dictionary requires a TIN for every vendor, but nothing in the schema says so. That is why 25 vendors were saved with no TIN while no TIN is shared: the constraint did exactly what it was declared to do. The finding is the gap between the dictionary and the schema, and the fix is `TaxID CHAR(10) NOT NULL UNIQUE`, after the 25 TINs are obtained and checked against the other vendors. See [Unique Keys, NULLs, and Indexes](/isc/data-management/relational-databases#unique-keys-nulls-and-indexes).",
+      "followups": [
+        "Does a plain index on TaxID refuse duplicates?",
+        "Is TaxID a candidate key if it can be NULL?",
+        "What should Polar do about the 25 vendors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00177.mcq-explain-choices": 1,
+    "MCQ-ISC-00177.mcq-concept": 1,
+    "MCQ-ISC-00177.mcq-remember": 1
+  }
+}

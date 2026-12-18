@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00498",
+  "hash": "c9d2d6dc4167",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00498.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,000. The $60,000 gain on the sale is allocated in the profit-and-loss ratio, and cash is then paid out according to the final capital balances.\n\n**$42,000.** This allocates the gain in the ratio of capital balances: Polar's $30,000 is 20% of the $150,000 total, so $30,000 + 20% × $60,000 = $42,000. Gains and losses on realization are allocated in the profit-and-loss ratio, which gives Polar 30%. ($42,000 is what Panda receives.)\n\n**$48,000.** This is the answer. The gain is $220,000 - $160,000 = $60,000, and Polar's 30% is $18,000. Polar's capital becomes $30,000 + $18,000 = $48,000, and after gains and losses are allocated, each partner receives its capital balance.\n\n**$50,000.** This shares the gain equally, $20,000 each: $30,000 + $20,000 = $50,000. Equal sharing is the rule only when the agreement is silent. Kodiak's agreement sets a 50:30:20 ratio, and that ratio governs gains on realization.\n\n**$63,000.** This distributes the cash in Polar's 30% profit-and-loss ratio: 30% × $210,000 = $63,000. The ratio is used once, to allocate the gain. After that, cash goes out according to the capital balances.\n\nCash to distribute is $40,000 + $220,000 - $50,000 = $210,000, which equals total capital after the gain, $150,000 + $60,000: Bear $120,000, Polar $48,000, and Panda $42,000.",
+      "followups": [
+        "What if the noncash assets sold for $100,000?",
+        "Why are the liabilities paid before the partners?",
+        "What entry records the sale of the noncash assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00498.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of steps in a partnership liquidation, and which ratio applies at each step.\n\nLiquidation always runs in this order:\n\n1. Sell the noncash assets (realization) and recognize the gain or loss.\n2. Allocate the gain or loss to the partners in the **profit-and-loss ratio**.\n3. Pay the liabilities to outside creditors.\n4. Distribute the remaining cash according to the **capital balances**.\n\nThe key point is the switch between steps 2 and 4. The profit-and-loss ratio is used once, to share the gain or loss. After that, each capital balance is exactly what that partner is owed, so the ratio no longer matters.\n\n| Partner | Capital before | Gain (50:30:20) | Cash received |\n|---|---:|---:|---:|\n| Bear | $90,000 | $30,000 | $120,000 |\n| Polar | 30,000 | 18,000 | 48,000 |\n| Panda | 30,000 | 12,000 | 42,000 |\n| Total | $150,000 | $60,000 | $210,000 |\n\nThe cash available, $40,000 + $220,000 - $50,000 = $210,000, equals total capital, as it must when no partner has a deficiency. Polar receives $48,000. See [A Simple Liquidation](/far/equity/partnerships#a-simple-liquidation).",
+      "followups": [
+        "What happens if a partner's balance turns negative?",
+        "Why doesn't the profit-and-loss ratio decide the cash?",
+        "What if the agreement were silent on sharing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00498.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gain on realization.** $220,000 - $160,000 = $60,000.\n2. **Allocate the gain 50:30:20.** Bear $30,000, Polar $18,000, Panda $12,000.\n3. **Update the capital balances.** Bear $90,000 + $30,000 = $120,000. Polar $30,000 + $18,000 = $48,000. Panda $30,000 + $12,000 = $42,000.\n4. **Compute the cash to distribute.** $40,000 + $220,000 - $50,000 of liabilities = $210,000.\n5. **Check that cash equals total capital.** $120,000 + $48,000 + $42,000 = $210,000.\n6. **Distribute by capital balances.** Polar receives $48,000.\n\nOn the exam, use the profit-and-loss ratio only for gains and losses. Once they are allocated, the answer is the partner's capital balance.",
+      "followups": [
+        "What entry distributes the cash to the partners?",
+        "What if the assets sold for only $40,000?",
+        "Is the gain allocated before the liabilities are paid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00498.mcq-explain-choices": 1,
+    "MCQ-FAR-00498.mcq-concept": 1,
+    "MCQ-FAR-00498.mcq-steps": 1
+  }
+}

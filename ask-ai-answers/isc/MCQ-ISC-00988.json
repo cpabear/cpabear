@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00988",
+  "hash": "47d78ed5bdc6",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00988.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Bear may give the auditors only the information the test needs.\" Auditing is a health care operation, so it needs no authorization, but the minimum necessary standard still limits what the auditors see.\n\n**Written authorization first.** This misses that auditing is one of the everyday uses the Privacy Rule permits without authorization. Treatment, payment, and health care operations need none, and health care operations include quality review, training, and auditing.\n\n**The entire files, because no authorization is needed.** This gets the first step right and stops there. The mistake is treating \"no authorization needed\" as \"no limit.\" The minimum necessary standard applies to uses for payment and health care operations, and none of its exceptions (disclosures to a provider for treatment, disclosures to the individual, authorized uses, disclosures to HHS, uses required by law) covers an internal audit. Diagnoses and treatment notes are more than the test needs.\n\n**Only the information the test needs.** This is the answer. The audit is permitted without authorization, and the minimum necessary standard narrows it to each claim's amount, dates of service, and billing codes.\n\n**Only a limited data set under a data use agreement.** A limited data set is one way to use or disclose PHI for research, public health, or health care operations without authorization, but it is an option, not a requirement. Bear may use identifiable PHI for its own operations, as long as it uses no more than the purpose needs.\n\nThe size of the sample, 200 claims, has no bearing on the answer.",
+      "followups": [
+        "Does minimum necessary apply when records go to a treating specialist?",
+        "Which uses of PHI need the patient's written authorization?",
+        "What must a data use agreement promise?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00988.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two Privacy Rule ideas that work together: what a covered entity may do without authorization, and how much PHI it may use when it does.\n\nThe idea: the Privacy Rule bars any use or disclosure of PHI that it does not permit or require, or that the individual has not authorized. It then permits the everyday work of health care without authorization, but expects the covered entity to use only what each task needs.\n\nThe rules:\n\n- **Treatment, payment, and health care operations** need no authorization. Health care operations include quality review, training, and auditing.\n- **Minimum necessary.** A use or disclosure of PHI is generally limited to the least information needed for its purpose. The exceptions are disclosures to a health care provider for treatment, disclosures to the individual, uses or disclosures the individual has authorized, disclosures to HHS, and uses or disclosures required by law. The standard does apply to payment and health care operations.\n\nApplied to Bear: its internal audit of claims processing is a health care operation, so the members need not authorize it. No exception to the minimum necessary standard covers an internal audit, so the standard applies. The test needs claim amounts, dates of service, and billing codes, not diagnoses and treatment notes, so Bear gives the auditors only those.\n\nThe chapter's section on [Permitted Uses and Disclosures](/isc/regulations-standards-and-frameworks#permitted-uses-and-disclosures) lists all six permitted situations and the minimum necessary exceptions.",
+      "followups": [
+        "Which disclosures does the Privacy Rule actually require?",
+        "When may a hospital list a patient in its directory?",
+        "Does marketing to patients need their authorization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00988.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember **TPO**: treatment, payment, and health care operations. These are the everyday uses and disclosures of PHI that need no authorization, and the \"O\" is broad: it covers quality review, training, and auditing, so Bear's internal audit falls within it.\n\nThen pair TPO with a second check. Of the three letters, only **T** escapes the minimum necessary standard, and only for disclosures to a provider treating the patient. **P** and **O** still get the least information that does the job. \"TPO needs no authorization; P and O still get the minimum\" sums up this question: no signatures needed, but the auditors get amounts, dates, and codes, not treatment notes.\n\nAnd mind the vocabulary: HIPAA speaks of an individual's authorization, not consent.",
+      "followups": [
+        "Does minimum necessary apply to disclosures to HHS?",
+        "Is quality review also a health care operation?",
+        "What uses of PHI fall outside TPO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00988.mcq-explain-choices": 1,
+    "MCQ-ISC-00988.mcq-concept": 1,
+    "MCQ-ISC-00988.mcq-remember": 1
+  }
+}

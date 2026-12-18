@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00721",
+  "hash": "d133dde2ec84",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00721.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $15,000 gain; $4,000 loss. In a cash flow hedge with time value excluded, the change in intrinsic value goes to OCI, and the excluded time value reaches earnings through amortization of its initial amount.\n\n**$0; $11,000 gain.** This reports the option's whole $11,000 increase in fair value ($19,000 - $8,000) in earnings, as if it were not a hedge. In a cash flow hedge, the change in intrinsic value goes to OCI.\n\n**$11,000 gain; $0.** This puts the whole $11,000 in OCI, as if time value were part of the hedge. Bear excluded time value from the effectiveness assessment, so its initial $8,000 is amortized into earnings over the option's life.\n\n**$15,000 gain; $0.** This gets OCI right but leaves out the time value amortization. Two of the option's four months fell in Year 1, so $8,000 × 2/4 = $4,000 is amortized into earnings.\n\n**$15,000 gain; $4,000 loss.** This is the answer. Intrinsic value rose from $0 to ($1.13 - $1.10) × €500,000 = $15,000, which goes to OCI. Earnings take $4,000 of time value amortization. The actual decline in time value, $8,000 - $4,000 = $4,000, equals the amortization, so no difference goes to OCI.\n\nTogether, OCI and earnings account for the option's $11,000 change in fair value: $15,000 - $4,000 = $11,000.",
+      "followups": [
+        "What if Bear recognized time value changes as they occur?",
+        "When is the $15,000 in AOCI reclassified to earnings?",
+        "What if the time value had fallen to $3,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00721.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an option's time value is handled when it is excluded from the assessment of a hedge's effectiveness.\n\nAn option's fair value has two parts: intrinsic value, what it would be worth if exercised now, and time value, the rest, which shrinks to zero by expiration. The hedged purchase has nothing that behaves like time value, so entities often exclude it from the effectiveness assessment. Then:\n\n- The change in **intrinsic value** is treated like any other hedging gain or loss: in a cash flow hedge, it goes to OCI.\n- The **excluded time value** reaches earnings. By default, its initial amount is amortized into earnings on a systematic and rational basis over the option's life, and any difference between that amortization and the actual change in time value goes to OCI. Alternatively, the entity may elect to recognize each change in time value in earnings as it occurs.\n\nBear's call, bought at the money on November 1:\n\n| | November 1 | December 31 | Change |\n|---|--:|--:|--:|\n| Intrinsic value | $0 | $15,000 | $15,000 |\n| Time value | 8,000 | 4,000 | (4,000) |\n| Fair value | $8,000 | $19,000 | $11,000 |\n\nStraight-line amortization for November and December is $8,000 × 2/4 = $4,000, to earnings. The actual decline in time value is also $4,000, so no difference goes to OCI. OCI gets the $15,000 gain in intrinsic value, and earnings get the $4,000 loss. See [Options: Intrinsic Value and Time Value](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#options-intrinsic-value-and-time-value).",
+      "followups": [
+        "Why exclude time value from the effectiveness assessment?",
+        "How would an undesignated option report this change?",
+        "What happens to the remaining $4,000 of time value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00721.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the change in intrinsic value.** At inception the option was at the money: $0. At December 31: ($1.13 - $1.10) × €500,000 = $15,000. The $15,000 increase goes to OCI.\n2. **Find the change in time value.** From $8,000 at inception (all of the premium) to $4,000 at year-end: a $4,000 decline.\n3. **Amortize the initial time value.** The option runs four months, November 1 to March 1, and two fell in Year 1: $8,000 × 2/4 = $4,000, a loss in earnings.\n4. **Send any difference to OCI.** Actual decline $4,000 - amortization $4,000 = $0.\n5. **Total OCI.** $15,000 + $0 = $15,000 gain.\n6. **Check.** $15,000 - $4,000 = $11,000, the option's change in fair value from $8,000 to $19,000.\n\nThe answer is $15,000 gain; $4,000 loss.\n\nOn the exam, amortization comes from the initial time value and the months elapsed. The year-end time value only tells you whether a difference goes to OCI.",
+      "followups": [
+        "What is the Year 2 amortization of time value?",
+        "What entry records the option's Year 1 changes?",
+        "How would a spot rate of $1.08 change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00721.mcq-explain-choices": 1,
+    "MCQ-BAR-00721.mcq-concept": 1,
+    "MCQ-BAR-00721.mcq-steps": 1
+  }
+}

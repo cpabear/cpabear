@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01245",
+  "hash": "d6f71cb557de",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01245.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. A stock split normally needs only a memo entry, because the par value per share falls in proportion. When the par value stays the same, the split is effected in the form of a dividend, and the par value of the new shares is transferred to common stock, as for a large stock dividend.\n\n**$0.** This treats the transaction as an ordinary split. That works only when the par value per share is cut in proportion, so total par is unchanged. Here par stays at $1, so the 200,000 new shares need $200,000 of par of their own.\n\n**$200,000.** This is the answer: 200,000 new shares × $1 par.\n\n**$400,000.** This is the par of all 400,000 shares outstanding after the split. The 200,000 old shares already carry their $200,000 of par in common stock; only the new shares add to it. The balance after the transfer is $400,000, but the amount transferred is $200,000.\n\n**$10,000,000.** This records the new shares at their $50 market price (200,000 × $50). A distribution of this size is likely to cut the market price per share, much like a split, so it is recorded at par value only.\n\n| | Ordinary 2-for-1 split | Split in the form of a dividend |\n|---|---|---|\n| Par per share | $1 becomes $0.50 | Stays $1 |\n| Shares outstanding | 200,000 becomes 400,000 | 200,000 becomes 400,000 |\n| Common stock | $200,000, unchanged | $200,000 becomes $400,000 |\n| Entry | Memo only | Par of new shares to common stock |",
+      "followups": [
+        "Which account is debited for the $200,000 transfer?",
+        "How would a 10% stock dividend be recorded here?",
+        "Does the split change total stockholders' equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01245.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between an ordinary stock split and a stock split effected in the form of a dividend. Both double the shares outstanding. What differs is the par value: whether each share's par is cut so total par stays the same, or par stays put and the new shares need par of their own.\n\nThe rule: an ordinary **stock split** increases the number of shares and reduces par per share in proportion, so total par does not change and only a memo entry is made. If the par value is **not** changed, the transaction is a stock split effected in the form of a dividend: the par value of the new shares is transferred to common stock, as for a large stock dividend. Fair value is not used.\n\nApplied to Panda: the board distributes one new share for each of the 200,000 shares outstanding, and par stays at $1. The 200,000 new shares carry 200,000 × $1 = $200,000 of par, which is transferred to common stock. Afterward, Panda has 400,000 shares outstanding and common stock of $400,000. Total stockholders' equity does not change, because no assets leave the company.\n\nThe chapter compares splits and dividends in [Stock Splits](/far/equity/stockholders-equity#stock-splits).",
+      "followups": [
+        "What entry records an ordinary 2-for-1 split?",
+        "How are new shares from a split treated for EPS?",
+        "When is a stock dividend considered large?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01245.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check what happens to par.** It stays at $1, so this is a split effected in the form of a dividend, not an ordinary split.\n2. **Count the new shares.** One for each of 200,000 shares held: 200,000 new shares.\n3. **Measure at par, as for a large stock dividend.** 200,000 × $1 = $200,000.\n4. **Ignore the market price.** The $50 price would matter only for a small stock dividend.\n5. **Check the balance.** Common stock goes from $200,000 to $400,000, which is 400,000 shares × $1.\n\nPanda transfers $200,000 to common stock. On the exam, look first at the par value: if it falls in proportion, record nothing; if it stays, transfer the new shares' par.",
+      "followups": [
+        "What if par were cut to $0.50 per share?",
+        "How many shares does Panda have after the split?",
+        "How would a 15% stock dividend be measured here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01245.mcq-explain-choices": 1,
+    "MCQ-FAR-01245.mcq-concept": 1,
+    "MCQ-FAR-01245.mcq-steps": 1
+  }
+}

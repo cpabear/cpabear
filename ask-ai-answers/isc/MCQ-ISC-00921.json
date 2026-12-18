@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00921",
+  "hash": "50b543e65a1b",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00921.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,650. Calculating each line from its current Quantity and UnitPrice gives 30 × $120 + 20 × $80 + 10 × $45 = $3,600 + $1,600 + $450 = $5,650.\n\n**$5,650.** This is the answer. The report now ignores the stored LineTotal and works out each line from the corrected quantity and price, so the clerk's corrections flow through.\n\n**$5,700.** This recalculates line 2 ($1,600) but keeps line 3's stored $500. That $500 was set when the line was first saved, before the price was corrected to $45. Calculated, line 3 is 10 × $45 = $450, so the total is $50 lower.\n\n**$6,050.** The mirror mistake: it recalculates line 3 ($450) but keeps line 2's stored $2,000, which reflects the quantity before the correction. Calculated, line 2 is 20 × $80 = $1,600.\n\n**$6,100.** This adds the stored LineTotal values, $3,600 + $2,000 + $500, which is exactly what the old report did. Two of those totals are stale, so this overstates the invoice by $450.\n\n| Line | Calculated | Stored | Difference |\n|---|---:|---:|---:|\n| 1 | $3,600 | $3,600 | $0 |\n| 2 | $1,600 | $2,000 | $400 |\n| 3 | $450 | $500 | $50 |\n| Total | $5,650 | $6,100 | $450 |\n\nA stored calculated field can drift from the values it came from; a value calculated when the report runs cannot.",
+      "followups": [
+        "Would a computed column have prevented the stale totals?",
+        "How could an auditor find every line with a wrong LineTotal?",
+        "Why is LineTotal a third normal form problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00921.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests calculated (derived) fields, values that can be worked out from other stored data.\n\nIn plain English, if a row stores both the ingredients and the result, the result is a second copy of a fact the row already holds. Change an ingredient without changing the result, and the row disagrees with itself.\n\nThe rule: LineTotal depends on Quantity and UnitPrice, two non-key fields, rather than on the key, the same kind of dependency third normal form removes. The cure is to calculate when reading: a query works out `Quantity * UnitPrice` every time it runs. Many databases also offer a computed (generated) column that the database maintains itself, so it cannot drift. Any other stored calculated value is deliberate redundancy, acceptable only if it is documented and reconciled.\n\nApplied to Grizzly: the billing program set LineTotal once, at the first save, and never again. The clerk later corrected line 2's quantity and line 3's price, so those lines' stored totals ($2,000 and $500) describe values that no longer exist. A report that reads LineTotal shows $6,100. A report that calculates from the current fields shows $3,600 + $1,600 + $450 = $5,650, and it stays right however often the lines are edited.\n\nSee [Calculated Fields](/isc/data-management/normalization-and-database-review#calculated-fields).",
+      "followups": [
+        "Why is a stored days-outstanding field even riskier?",
+        "When is storing a calculated total acceptable?",
+        "How would a reconciliation query catch these lines?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00921.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note what the report now does.** It ignores LineTotal and calculates Quantity × UnitPrice for each line.\n2. **Line 1.** 30 × $120 = $3,600.\n3. **Line 2.** 20 × $80 = $1,600 (the stored $2,000 is stale).\n4. **Line 3.** 10 × $45 = $450 (the stored $500 is stale).\n5. **Add the lines.** $3,600 + $1,600 + $450 = $5,650.\n6. **Compare with the old report.** The stored totals add to $3,600 + $2,000 + $500 = $6,100, so the old report overstated the invoice by $6,100 - $5,650 = $450.\n\nThe answer is $5,650. Exam habit: when a table shows both the inputs and a stored result, recompute every row rather than trusting the stored column.",
+      "followups": [
+        "What quantity does line 2's stored total imply?",
+        "Should Grizzly drop LineTotal or make it a computed column?",
+        "What would a query comparing LineTotal with Quantity times UnitPrice return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00921.mcq-explain-choices": 1,
+    "MCQ-ISC-00921.mcq-concept": 1,
+    "MCQ-ISC-00921.mcq-steps": 1
+  }
+}

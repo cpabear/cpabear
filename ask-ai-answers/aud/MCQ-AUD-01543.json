@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01543",
+  "hash": "ae5b52b4793a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01543.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a qualified opinion because of a scope limitation. An unreasonable refusal combined with alternative procedures that fail leaves the auditor without sufficient appropriate evidence, and the possible effects here are material but not pervasive.\n\n**An unmodified opinion, since the audit committee was informed.** Informing those charged with governance is required when a refusal is unreasonable, but it is a communication, not evidence. The auditor still lacks sufficient appropriate evidence about $1,800,000 of material balances, so it cannot express an unmodified opinion.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph points readers to a matter that is properly presented or disclosed in the financial statements. It does not fix a lack of evidence, and it is not a way to report a scope limitation.\n\n**A qualified opinion because of a scope limitation.** This is the answer. Management's refusal, together with alternative procedures that failed (no payments since year-end and no other sufficient evidence), is a scope limitation. Because the possible effects are material but not pervasive, the auditor qualifies the opinion.\n\n**A disclaimer of opinion because of a scope limitation.** A disclaimer applies when the possible effects of a scope limitation are both material and pervasive. The auditor judged these possible effects not pervasive, so a disclaimer goes too far.\n\n| Possible effects of a scope limitation | Opinion |\n|---|---|\n| Material, not pervasive | Qualified |\n| Material and pervasive | Disclaimer |",
+      "followups": [
+        "What if the alternative procedures had succeeded?",
+        "When is management's reason for refusing considered reasonable?",
+        "Does an unreasonable refusal raise the assessed fraud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01543.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when management refuses to allow a confirmation and the auditor cannot get the evidence another way.\n\nThe idea: management sometimes asks the auditor not to confirm a balance. Sometimes there is a good reason, such as a lawsuit with the customer, and sometimes there is not. Either way the auditor still needs evidence, and if the refusal keeps the auditor from getting it, the opinion has to say so.\n\nThe rule: when management refuses, the auditor:\n\n1. Asks why, and seeks evidence about whether the reason is valid and reasonable.\n2. Evaluates the implications for the assessed risk of material misstatement, including fraud risk, and for other procedures.\n3. Performs alternative procedures.\n\nIf the refusal is unreasonable, or alternative procedures cannot provide sufficient evidence, the auditor communicates with those charged with governance and considers the effect on the audit and the opinion. When alternative procedures fail, that usually means a scope limitation, which leads to a qualified opinion or a disclaimer.\n\nApplied to Grizzly: saying the customers \"dislike paperwork\" is not a reasonable reason, since confirmations are routine, so the auditor told the audit committee. With no payments since year-end, alternative procedures could not provide sufficient appropriate evidence about $1,800,000 of balances. That is a scope limitation, and because its possible effects are material but not pervasive, the opinion is qualified.\n\nSee [When Management Refuses to Allow a Confirmation](/aud/audit-evidence-and-procedures/external-confirmations#when-management-refuses-to-allow-a-confirmation).",
+      "followups": [
+        "What alternative procedures could the auditor try for these balances?",
+        "What if the refusal involved a pending lawsuit with the customer?",
+        "Must an unreasonable refusal always lead to a modified opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01543.mcq-explain-choices": 1,
+    "MCQ-AUD-01543.mcq-concept": 1
+  }
+}

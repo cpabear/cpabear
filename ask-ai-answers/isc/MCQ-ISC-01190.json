@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01190",
+  "hash": "5db9b67f338c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01190.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a test of one transaction dated outside the open period. An automated control is tested once for each condition it is meant to handle, and the duplicate test covered only one of the two.\n\n**None, since one test speaks for the whole period.** A test of one does speak for the period here, because the general IT controls over the job were effective, but only for the condition it tested. The date check is a separate condition, and nothing yet shows it works.\n\n**A test of one transaction dated outside the open period.** This is the answer. With change management (CC8.1) and logical access (CC6) effective all period, one test of each condition covers the whole period. Submitting an out-of-period transaction and observing the rejection completes the testing.\n\n**A random sample of 25 imported transactions across the period.** Twenty-five items is the sample for a manual control performed many times a day. An automated control does the same thing every time until someone changes it, so sampling adds little, and a random sample of imported transactions might contain no duplicates or out-of-period dates at all.\n\n**Repeating the duplicate test at points across the period.** Tests spread across the period are the fallback when the general IT controls did not operate effectively. Here they did, and repeating the duplicate test still leaves the date check untested.\n\nThe 4.2 million transactions do not matter: the volume an automated control handles does not drive how it is tested.",
+      "followups": [
+        "What if change management had failed for this job?",
+        "Why can't a sample of 25 replace the test of one?",
+        "Where are general IT control deviations reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01190.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the test of one. An automated control, unlike a person, does the same thing every time until someone changes it. So the service auditor does not sample its output. It tests the control once for each condition it is meant to handle and relies on the general IT controls to show that nothing changed during the period.\n\nThe rule has two parts:\n\n- **One test per condition.** A password setting is tested with a password one character too short; a termination job, with one recorded termination. A control that handles two conditions needs two tests.\n- **Effective general IT controls all period.** The single test speaks for the whole period only if changes to the control were authorized, tested, and approved (CC8.1) and only authorized people could make them (CC6). If those controls failed, the service auditor needs direct evidence about the rest of the period, such as the system's record of changes or tests spread across the period.\n\nPolar's import job handles two conditions: duplicate transaction IDs and dates outside the open period. The general IT controls were effective, so the duplicate test covers its condition for the whole year, but the date check still needs its own test. One out-of-period transaction, observed being rejected, completes the work.\n\nSee [Testing Automated Controls](/isc/soc-engagements/evaluating-soc-2-controls#testing-automated-controls).",
+      "followups": [
+        "What if someone changed the job's settings without approval?",
+        "Are general IT control deviations reported under the automated control?",
+        "How does a test of one differ from a walkthrough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01190.mcq-explain-choices": 1,
+    "MCQ-ISC-01190.mcq-concept": 1
+  }
+}

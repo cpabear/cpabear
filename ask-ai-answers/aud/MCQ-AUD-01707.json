@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01707",
+  "hash": "2332478e44d7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01707.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the matters communicated to the board that were most significant in the Year 2 audit. Under AU-C 701, key audit matters are the matters of most significance in the audit of the current period, in the auditor's professional judgment, selected from those communicated with those charged with governance.\n\n**Matters communicated to the board, most significant in the Year 2 audit.** This is the answer. It has both parts of the rule: the pool is the matters communicated with those charged with governance, here Bear's board, and the filter is what was of most significance in the current period's audit.\n\n**Matters most significant in Year 2, whether or not raised with the board.** This drops the pool. Key audit matters are selected from the matters communicated with those charged with governance, so a matter the auditor never raised with the board is not a candidate.\n\n**Matters most significant in the Year 1 and Year 2 audits.** This widens the period. Key audit matters come from the audit of the current period. The auditor also audited Year 1, but a matter that was most significant in that audit is not a key audit matter for Year 2 for that reason alone.\n\n**Matters that management identifies as most significant to users.** This hands the choice to management. The selection rests on the auditor's professional judgment about its own audit, not on management's view of what users need.\n\nKAMs are optional for nonissuers: the auditor reports them only when engaged to, as Bear has done, or when law or regulation requires it. Once engaged, the auditor selects them by this rule.",
+      "followups": [
+        "What must the report say about each key audit matter?",
+        "What if the auditor finds no key audit matters?",
+        "Are key audit matters reported with a disclaimer of opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01707.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how key audit matters are chosen. In plain English, KAMs tell readers which parts of this year's audit mattered most to the auditor. They are the nonissuer counterpart of the critical audit matters in issuer reports.\n\nThe rule comes from AU-C 701. Key audit matters are the matters that, in the auditor's professional judgment, were of most significance in the audit of the financial statements of the current period, selected from the matters communicated with those charged with governance. Unlike CAMs, they are optional: the auditor reports them only when engaged to, or when law or regulation requires it. For each, the report describes why the matter was considered one of the most significant, how it was addressed in the audit, and where it is disclosed in the statements, if applicable. If the auditor is engaged to report KAMs and concludes there are none, the report says so.\n\nApplied to Bear: Bear engaged the auditor to report KAMs, so the report includes the section. The auditor starts with the matters it communicated to Bear's board, the body charged with governance, and selects those of most significance in the Year 2 audit. Matters never raised with the board, matters that mattered only in the Year 1 audit, and management's own picks are not the basis.\n\nThe chapter's section [Key Audit Matters (Nonissuers)](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#key-audit-matters-nonissuers) compares KAMs with CAMs.",
+      "followups": [
+        "How do key audit matters differ from critical audit matters?",
+        "How is going concern handled when KAMs are reported?",
+        "Are key audit matters reported with an adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01707.mcq-explain-choices": 1,
+    "MCQ-AUD-01707.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00028",
+  "hash": "e8f2d2a350d8",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00028.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Monetary unit.\" Financial statements are expressed in a stable monetary unit and ignore changes in its purchasing power, so the warehouse stays at its $400,000 cost less accumulated depreciation even though general price levels have more than doubled.\n\n**Economic entity.** The economic entity assumption separates the business from its owners and other entities. It decides whose transactions are reported and says nothing about changes in purchasing power.\n\n**Going concern.** Going concern explains why Bear reports the warehouse at cost rather than at liquidation value. It does not explain why that cost is never restated for inflation. It is the tempting wrong answer because it is the other assumption tied to reporting at cost.\n\n**Periodicity.** Periodicity lets Bear divide its life into reporting periods, which is why the warehouse's cost is depreciated year by year. It does not explain why inflation is ignored.\n\n**Monetary unit.** This is the answer. The dollar is treated as a stable unit of measure, so dollars spent many years ago are carried and added up as if they were the same as today's dollars.",
+      "followups": [
+        "Why does going concern justify reporting at cost?",
+        "What does the periodicity assumption make possible?",
+        "How does the economic entity assumption apply to consolidations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00028.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the monetary unit assumption, one of the four assumptions that underlie financial reporting under GAAP:\n\n| Assumption | What it says |\n|---|---|\n| Economic entity | The business is separate from its owners and other entities |\n| Going concern | The entity will operate long enough to carry out its existing commitments |\n| Monetary unit | Statements are in a stable monetary unit and ignore changes in purchasing power |\n| Periodicity | The entity's life can be divided into artificial time periods |\n\nIn plain English, the monetary unit assumption treats a dollar as a dollar, whenever it was spent. A building bought decades ago stays at its original cost less accumulated depreciation, with no adjustment for inflation since.\n\nBear's warehouse is exactly that case. Its original $400,000 cost stays on the books, less accumulated depreciation, although general price levels have more than doubled since the purchase. Going concern explains why Bear uses cost rather than liquidation value, but only the monetary unit assumption explains why that cost is never adjusted for the change in the dollar's purchasing power. That is why the answer is monetary unit. See [Underlying Assumptions](/far/introduction-and-conceptual-framework/conceptual-framework#underlying-assumptions).",
+      "followups": [
+        "Why isn't the warehouse reported at fair value?",
+        "Which assumption requires dividing costs among periods?",
+        "What does substantial doubt about going concern mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00028.mcq-explain-choices": 1,
+    "MCQ-FAR-00028.mcq-concept": 1,
+    "MCQ-FAR-00028.mcq-remember": 1
+  }
+}

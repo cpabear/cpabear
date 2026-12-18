@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00146",
+  "hash": "99682b61e470",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00146.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,500 U. The two-way budget (controllable) variance is actual overhead minus the flexible budget for the standard hours allowed.\n\n**$4,500 U.** This is the answer. The flexible budget for 5,500 standard hours is $90,000 + 5,500 × $4 = $112,000, and actual overhead of $116,500 exceeds it by $4,500.\n\n**$6,300 U.** This compares actual overhead with overhead applied on actual hours. The fixed rate is $90,000 ÷ 6,000 = $15, so the combined rate is $19, and 5,800 × $19 = $110,200. The budget variance holds fixed overhead at its $90,000 budget and uses standard hours allowed.\n\n**$7,500 U.** This is the production volume variance, (6,000 - 5,500) × $15, or $112,000 - $104,500. It is the other half of the two-way analysis.\n\n**$12,000 U.** This is the total underapplied overhead: $116,500 less 5,500 × $19 = $104,500 applied. It is the sum of the budget and volume variances, $4,500 + $7,500.\n\nThe split of actual overhead into $24,000 variable and $92,500 fixed is not needed for two-way analysis; it is what four-way analysis would use. Three-way analysis would split the $4,500 into a spending variance of $116,500 - ($90,000 + 5,800 × $4) = $3,300 U and an efficiency variance of 300 extra hours × $4 = $1,200 U.",
+      "followups": [
+        "What would the four-way variances be here?",
+        "Why do the 5,800 actual hours not enter two-way analysis?",
+        "How do I get from two-way to three-way analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00146.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how two-way analysis groups the overhead variances.\n\nEvery overhead analysis explains the same total: actual overhead minus overhead applied to the standard hours allowed. The versions differ only in how finely they split it, and every version ends with the same production volume variance:\n\n| Analysis | Variances |\n|---|---|\n| Four-way | Variable spending, variable efficiency, fixed spending, volume |\n| Three-way | Spending (variable and fixed), efficiency, volume |\n| Two-way | Budget (controllable), volume |\n\nThe two-way **budget (controllable) variance** takes in everything except volume, so it is actual overhead minus the flexible budget for standard hours allowed. That flexible budget holds fixed overhead at its budget and flexes variable overhead to the standard hours.\n\nFor Grizzly:\n\n- Flexible budget for 5,500 standard hours: $90,000 + 5,500 × $4 = $112,000.\n- Budget variance: $116,500 - $112,000 = $4,500 U.\n- Applied: 5,500 × ($4 + $15) = $104,500. Volume variance: $112,000 - $104,500 = $7,500 U.\n- Total underapplied: $4,500 + $7,500 = $12,000 U.\n\nThe volume variance stands apart in every version because it reflects how much of the plant's capacity output used, not what was spent. See [Two-Way, Three-Way, and Four-Way Analysis](/bar/business-analysis-historical/variance-analysis#two-way-three-way-and-four-way-analysis).",
+      "followups": [
+        "What flexible budget does three-way spending use?",
+        "Why do all versions share the same volume variance?",
+        "How is the $15 fixed overhead rate set?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00146.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Fixed overhead rate.** $90,000 ÷ 6,000 hours = $15 per hour. Combined rate: $15 + $4 = $19.\n2. **Flexible budget for standard hours allowed.** $90,000 + 5,500 × $4 = $90,000 + $22,000 = $112,000.\n3. **Budget variance.** $116,500 - $112,000 = $4,500. Actual is higher, so unfavorable.\n4. **Check against the total.** Applied: 5,500 × $19 = $104,500. Underapplied: $116,500 - $104,500 = $12,000. Volume variance: $112,000 - $104,500 = $7,500 U, and $4,500 + $7,500 = $12,000.\n\nThe answer is $4,500 U.\n\nOn the exam, the two-way budget variance uses standard hours, and the three-way spending variance uses actual hours. Neither flexes fixed overhead.",
+      "followups": [
+        "What is the three-way spending variance here?",
+        "What is the variable overhead efficiency variance?",
+        "What if output had allowed 6,000 standard hours?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00146.mcq-explain-choices": 1,
+    "MCQ-BAR-00146.mcq-concept": 1,
+    "MCQ-BAR-00146.mcq-steps": 1
+  }
+}

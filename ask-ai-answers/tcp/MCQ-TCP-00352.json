@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00352",
+  "hash": "a52540c6d1f3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00352.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $50,000. Grizzly's gain on the land passes through first and increases AAA, so $30,000 of the $50,000 distribution comes from AAA tax-free and the other $20,000 comes from AE&P as a dividend. Sam takes the land at its FMV.\n\n**$0; $50,000.** This uses the rule for an S corporation with no AE&P: Sam's $80,000 stock basis covers the whole $50,000, so all of it would be tax-free. Grizzly still has $40,000 of AE&P from its C years, so the part of the distribution beyond AAA is a dividend before any of it can be a return of basis.\n\n**$20,000; $30,000.** The dividend is right, but this gives Sam Grizzly's $30,000 basis in the land, the carryover rule for a partnership distribution. A shareholder takes property distributed by a corporation at its FMV.\n\n**$20,000; $50,000.** This is the answer. Grizzly recognizes $50,000 - $30,000 = $20,000 of gain under §311(b). It passes through and raises AAA from $10,000 to $30,000 and Sam's stock basis from $60,000 to $80,000. The $50,000 distribution takes $30,000 from AAA, tax-free, reducing basis to $50,000, and the remaining $20,000 from AE&P as a dividend, which does not reduce basis. Sam's basis in the land is its $50,000 FMV.\n\n**$40,000; $50,000.** This leaves Grizzly's $20,000 gain out of AAA, so only the beginning $10,000 of AAA comes out tax-free and the other $40,000 comes from AE&P. The gain increases AAA, just as it increases stock basis, before the distribution is applied.\n\nThe 2016 election date is there for a reason: the S election took effect more than 5 years before 2026, so the built-in gains tax does not apply and the whole gain passes through. Sam also reports the $20,000 of passed-through gain, separately from the dividend.",
+      "followups": [
+        "How much AE&P does Grizzly have left afterward?",
+        "What if Grizzly elected to distribute AE&P first?",
+        "What if the land were worth less than its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00352.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules for S corporation distributions: how a distribution of property is measured, and the order in which distributions come out of a corporation that still has AE&P.\n\nIn plain English, an S corporation that hands out appreciated property is treated as selling it at FMV. The gain passes through to the shareholder and builds up both stock basis and AAA before the distribution comes out. Because Grizzly was once a C corporation, its distributions come out in layers: first AAA, income the shareholder has already been taxed on, then AE&P, C-year earnings never taxed to the shareholder, which are dividends.\n\n| Order | Source | Treatment |\n|---|---|---|\n| 1 | AAA | Tax-free to the extent of stock basis |\n| 2 | AE&P | Taxable dividend that does not reduce stock basis |\n| 3 | Remaining stock basis | Tax-free return of capital |\n| 4 | Any excess | Capital gain |\n\nApplied to Grizzly:\n\n- The land's $20,000 gain ($50,000 - $30,000) passes through, raising AAA to $30,000 and Sam's basis to $80,000. The election took effect more than 5 years ago, so no built-in gains tax applies.\n- The distribution is measured at the land's $50,000 FMV.\n- $30,000 comes from AAA, tax-free, and basis falls to $50,000.\n- $20,000 comes from AE&P as a dividend, leaving Grizzly $20,000 of AE&P.\n\nSam's basis in the land is its $50,000 FMV, so the answer is $20,000; $50,000. See [Distributions of Noncash Property](/tcp/entity-tax-compliance/s-corporations#distributions-of-noncash-property).",
+      "followups": [
+        "Why doesn't the dividend part reduce Sam's stock basis?",
+        "What if the election had taken effect in 2023?",
+        "Does tax-exempt income increase AAA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00352.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Grizzly's gain on the land.** FMV $50,000 - basis $30,000 = $20,000 (§311(b)). The S election took effect in 2016, more than 5 years ago, so there is no built-in gains tax.\n2. **Pass the gain through.** AAA: $10,000 + $20,000 = $30,000. Stock basis: $60,000 + $20,000 = $80,000.\n3. **Measure the distribution.** At the land's FMV: $50,000.\n4. **Take it from AAA first.** $30,000 is tax-free and reduces basis to $80,000 - $30,000 = $50,000.\n5. **Take the rest from AE&P.** $50,000 - $30,000 = $20,000 is a dividend. AE&P falls from $40,000 to $20,000, and stock basis stays at $50,000.\n6. **Find Sam's basis in the land.** Its FMV: $50,000.\n7. **Answer in the order asked.** Dividend, then land basis: $20,000; $50,000.\n\nApply the year's income, including the gain from the distribution itself, to AAA and stock basis before you apply the distribution. Skipping that step is what produces the $40,000 dividend.",
+      "followups": [
+        "What is Sam's stock basis at the end of 2026?",
+        "What if Grizzly had distributed $50,000 of cash instead?",
+        "How is the $20,000 passed-through gain taxed to Sam?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00352.mcq-explain-choices": 2,
+    "MCQ-TCP-00352.mcq-concept": 2,
+    "MCQ-TCP-00352.mcq-steps": 2
+  }
+}

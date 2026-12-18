@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01547",
+  "hash": "6169ffd16cc6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01547.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is confirming cash at the banks or directly accessing their records. AS 2310 requires this in an issuer audit, while current AICPA standards do not require confirming cash in a nonissuer audit.\n\n**Controlling the selection, sending, and receipt of the requests.** Both standards require the auditor to control the process. Under either one, the auditor sends requests directly and responses come directly back, so this does not set Polar's audit apart from Bear's.\n\n**Confirming cash at the banks or directly accessing their records.** This is the answer. AS 2310 requires the auditor of an issuer to confirm cash and cash equivalents held by third parties, or to obtain the evidence by directly accessing the information a knowledgeable external source holds. For Bear, current AICPA standards create a presumption only for accounts receivable. Bank confirmations are standard practice in a nonissuer audit, but they are not required. SAS 150 adds a cash requirement for nonissuers, but not until it takes effect.\n\n**Evaluating management's reasons for refusing to allow a request.** Both standards treat a refusal the same way: ask why, evaluate the reasons and the fraud risk, and perform alternative procedures, with a possible scope limitation if they fail.\n\n**Investigating each exception to learn whether it is a misstatement.** Investigating exceptions is part of evaluating responses under either standard, because not every exception is a misstatement.\n\n| Topic | PCAOB (issuers) | AICPA (nonissuers, current) |\n|---|---|---|\n| Cash held by third parties | Confirm or use direct access | No explicit requirement |\n| Accounts receivable | Confirm or use direct access | Presumed confirmed unless an exception applies |\n| Negative confirmations | Only with other procedures | Alone if all four conditions are met |\n\nThe electronic platform does not affect the answer: an intermediary leaves both auditors with the same responsibilities.",
+      "followups": [
+        "What does SAS 150 change for nonissuer confirmations?",
+        "How do the two standards treat negative confirmations differently?",
+        "Does the PCAOB allow a low-risk exception for receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01547.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the PCAOB and AICPA confirmation requirements differ.\n\nThe idea: the two sets of standards describe the same basic process, a written request the auditor controls and a reply that comes straight back, but they differ on which balances must be confirmed. The PCAOB's new AS 2310 goes further than the AICPA's current rules.\n\nThe rule: the main points compare like this:\n\n| Topic | PCAOB (AS 2310, issuers) | AICPA (AU-C 505 and AU-C 330, nonissuers) |\n|---|---|---|\n| Accounts receivable | Confirm or use direct access; if neither is feasible, other substantive procedures | Presumed confirmed unless immaterial, ineffective, or low risk with other procedures |\n| Cash held by third parties | Confirm or use direct access | No explicit requirement until SAS 150 takes effect |\n| Negative confirmations | Only with other substantive procedures | May stand alone if all four conditions are met |\n| Control of the process | Auditor controls | Auditor maintains control |\n| Management refusal | Evaluate reasons, fraud risk, scope | Same |\n\nApplied to Polar and Bear: both hold material cash at banks. Polar's auditor must confirm those balances or use direct access. Bear's auditor will very likely send bank confirmations anyway, since they are standard practice, but current AICPA standards do not require them. Control over requests, evaluation of refusals, and investigation of exceptions apply in both audits, so they do not separate the two.\n\nSee [AICPA and PCAOB Requirements Compared](/aud/audit-evidence-and-procedures/external-confirmations#aicpa-and-pcaob-requirements-compared).",
+      "followups": [
+        "When will the exam start testing SAS 150's cash requirement?",
+        "Why are bank confirmations standard practice even when not required?",
+        "When must Polar's auditor tell the audit committee about cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01547.mcq-explain-choices": 1,
+    "MCQ-AUD-01547.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01575",
+  "hash": "9876ed190ad7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01575.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4.00%. When the auditor extends a sample, the original and additional items are evaluated together as one sample: (3 + 1) ÷ (60 + 40) = 4 ÷ 100 = 4%.\n\n**2.50%.** This evaluates the 40 additional credit memos alone: 1 ÷ 40 = 2.5%. Setting aside the first 60 items and their 3 deviations would let the auditor keep testing until it got a result it liked, which is exactly what the rule forbids.\n\n**3.75%.** This averages the two rates, 3 ÷ 60 = 5% and 1 ÷ 40 = 2.5%, as if each group counted equally: (5% + 2.5%) ÷ 2 = 3.75%. The two groups are not separate samples to be averaged; they are one sample of 100 items, so the deviations and the items are added before dividing.\n\n**4.00%.** This is the answer. The combined sample has 4 deviations in 100 credit memos, a sample deviation rate of 4%. The auditor then finds the upper deviation rate for 4 deviations in 100 and compares it with the 5% tolerable rate.\n\n**5.00%.** This keeps only the original sample: 3 ÷ 60 = 5%. Once the auditor has examined more items, they are part of the evidence and are evaluated with the original ones.\n\nIf the upper deviation rate for the combined sample still exceeds 5%, the auditor reassesses control risk at a higher level, expands substantive procedures, looks for other controls that address the same risk, and evaluates the deviations as a control deficiency.",
+      "followups": [
+        "Why can't the auditor keep adding items until results pass?",
+        "What substantive work makes up for the lost reliance?",
+        "Could the auditor test another control instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01575.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor may do when a test of controls fails, and how an extended sample is evaluated.\n\nThe idea: when a sample's results are bad, it is tempting to test more items and hope the new ones look better. But the deviations already found are evidence. Throwing them away, or testing in rounds until one round passes, would let the result say whatever the auditor wanted.\n\nThe rule: if the upper deviation rate exceeds the tolerable rate, the auditor cannot rely on the control as planned. It reassesses control risk for the related assertions at a higher level, expands substantive procedures, looks for other controls that address the same risk, and evaluates the deviations as a control deficiency, which may need to be communicated to management and those charged with governance. An auditor whose initial sample fails may test more items, but the original and additional items must be evaluated together as one sample. It cannot discard the original deviations or keep adding items until the results look acceptable.\n\nApplied to Bear: the initial 60 credit memos had 3 deviations, and the auditor examined 40 more, finding 1. Evaluated together, that is 4 deviations in 100 items, a sample deviation rate of 4%. The auditor finds the upper deviation rate for those results and compares it with the 5% tolerable rate. If it still exceeds 5%, the responses above apply.\n\nSee [When the Control Fails](/aud/audit-sampling/sampling-for-tests-of-controls#when-the-control-fails).",
+      "followups": [
+        "How does losing reliance change the substantive sample?",
+        "Who hears about a control deficiency?",
+        "What if the combined upper rate is below 5%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01575.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Combine the deviations.** 3 in the original sample + 1 in the extension = 4 deviations.\n2. **Combine the items.** 60 original + 40 additional = 100 credit memos.\n3. **Compute one sample deviation rate.** 4 ÷ 100 = 4.00%.\n4. **Do not average the two rates.** Averaging 5% and 2.5% gives 3.75%, which treats 60 items and 40 items as if they weighed the same.\n5. **Carry the rate forward.** Find the upper deviation rate for 4 deviations in 100 and compare it with the 5% tolerable rate.\n\nThe sample deviation rate is 4.00%. On the exam, when a sample is extended, add deviations to deviations and items to items, then divide once.",
+      "followups": [
+        "What if the extension had found no deviations?",
+        "Does the 95% confidence level change the combined rate?",
+        "What happens if the combined result still fails?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01575.mcq-explain-choices": 1,
+    "MCQ-AUD-01575.mcq-concept": 1,
+    "MCQ-AUD-01575.mcq-steps": 1
+  }
+}

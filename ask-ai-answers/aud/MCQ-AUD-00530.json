@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00530",
+  "hash": "6d777998602d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00530.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is occupied room-nights times the average room rate, by hotel and by month. The target is demanding: $300,000 ÷ $60,000,000 = 0.5% of room revenue, so only a very precise expectation could detect it.\n\n**Total room revenue for the current year compared with the prior year's total.** A trend in annual totals is the least precise kind of analytical procedure. Ordinary changes in occupancy and rates from one year to the next can easily hide a misstatement of half of one percent.\n\n**Room revenue as a percentage of total revenue compared with the industry average.** Ratio analysis is more precise than a trend, but this ratio is built from annual totals and is too coarse for a $300,000 target. The industry average may also not fit Kodiak's own hotels and markets.\n\n**Annual room revenue compared with the budget prepared by Kodiak's sales staff.** A budget from the sales staff may be a stretch goal rather than a prediction, so the data are weak. And an annual comparison is not broken down at all.\n\n**Occupied room-nights times the average room rate, by hotel and by month.** This is the answer. Units times price is a reasonableness test, which gives moderate to high precision. Computing it for each of the 12 hotels for each month gives 12 × 12 = 144 expectations, which catch differences that annual totals would average away. And the room-nights and rates come from a reservation system whose controls the auditor tested, so the data are reliable.",
+      "followups": [
+        "How would a regression compare with this reasonableness test?",
+        "What threshold would the auditor set for this procedure?",
+        "Why do annual totals hide misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00530.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes an expectation precise. Precision is how close the expectation is likely to be to the correct amount. A more precise expectation can detect smaller misstatements, so it provides more assurance.\n\nThe chapter names four drivers of precision:\n\n- **Disaggregation:** monthly amounts by product line or location give a far more precise expectation than an annual total.\n- **Predictability** of the relationship.\n- **Reliability** of the data.\n- **Type** of procedure.\n\nOn type, the chapter ranks the four kinds of analytical procedure:\n\n| Type | Typical precision |\n|---|---|\n| Trend analysis | Lowest |\n| Ratio analysis | Low to moderate |\n| Reasonableness test | Moderate to high |\n| Regression analysis | Highest |\n\nKodiak's auditor needs to detect a $300,000 misstatement in $60,000,000 of revenue, which is 0.5%. A prior-year comparison, an industry ratio, and a sales-staff budget are all annual and coarse, and two of them rest on data that may not fit or may be a target rather than a prediction.\n\nRoom-nights times the average rate scores on every driver. It is a reasonableness test, room revenue follows occupancy and rates predictably, the data come from a reservation system with tested controls, and breaking it down by hotel and month yields 144 separate expectations. That is the one most likely to be precise enough. See [Step 3: Develop an Expectation](/aud/audit-evidence-and-procedures/analytical-procedures#step-3-develop-an-expectation).",
+      "followups": [
+        "Why does disaggregation make an expectation more precise?",
+        "What if the reservation system's controls were never tested?",
+        "How does precision relate to the threshold the auditor sets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00530.mcq-explain-choices": 1,
+    "MCQ-AUD-00530.mcq-concept": 1,
+    "MCQ-AUD-00530.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00712",
+  "hash": "53a1de035c70",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00712.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. Electing out of the installment method puts the entire gain in the year of sale, with the buyer's note counted in the amount realized.\n\n**$70,000.** This applies the installment method: the gross profit percentage is ($500,000 - $150,000) ÷ $500,000 = 70%, and 70% × $100,000 = $70,000. That is what Polar would recognize if it had not elected out. Electing out puts the whole gain in 2027.\n\n**$100,000.** This treats the cash received in 2027 as the gain. Electing out recognizes the entire gain, and the $400,000 note is part of the amount realized.\n\n**$230,000.** This subtracts the $120,000 capital loss carryover from the gain: $350,000 - $120,000 = $230,000. The carryover reduces Polar's net capital gain for the year, but the gain recognized on the sale is still $350,000.\n\n**$350,000.** This is the answer. The gain is $500,000 - $150,000 = $350,000, all recognized in 2027 even though $400,000 of the price will be paid later. Polar's expiring $120,000 carryover then offsets $120,000 of it.\n\nThe election makes sense because of the carryover. Under the installment method, Polar would recognize only $70,000 in 2027, and $120,000 - $70,000 = $50,000 of the carryover would expire unused. The principal Polar collects from 2028 on is a recovery of the note's basis, and the interest is taxed as it accrues.",
+      "followups": [
+        "How is the note's principal taxed when collected later?",
+        "Can Polar revoke the election next year?",
+        "Would electing out still help with no carryover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00712.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the election out of the installment method and when it is worth making.\n\nIn plain English, the installment method is automatic, but a seller can choose to report the whole gain now. Paying tax before the cash arrives sounds like a bad trade, but it makes sense when the gain is cheap to report this year: the seller has losses that would otherwise go unused, unusually low income, or expects higher rates later. The classic case is a C corporation, whose capital losses offset only capital gains and carry forward only 5 years.\n\nThe rules:\n\n1. The election is made by reporting the **full gain** on a timely filed return for the year of sale, including extensions. It can be revoked only with the IRS's consent.\n2. The buyer's **note counts in the amount realized**, so later principal payments are generally a tax-free recovery of the note's basis.\n3. Interest on the note is still taxed as it is received or accrued.\n\nPolar's comparison for 2027:\n\n| | Installment method | Election out |\n|---|---:|---:|\n| Gain recognized in 2027 | $70,000 | $350,000 |\n| Carryover used | 70,000 | 120,000 |\n| Carryover expiring unused | 50,000 | 0 |\n\nBy electing out, Polar recognizes all $350,000 in 2027 and uses its whole carryover against it. That is why the answer is $350,000. See [Electing Out of the Installment Method](/tcp/property-transactions/gains-and-losses-on-asset-disposition#electing-out-of-the-installment-method).",
+      "followups": [
+        "When else might a seller elect out?",
+        "Does the election change how interest on the note is taxed?",
+        "What deadline applies to the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00712.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gain.** $500,000 - $150,000 = $350,000.\n2. **Apply the election.** Polar elected out on its timely filed 2027 return, so the entire gain is recognized in 2027, and the $400,000 note counts in the amount realized.\n3. **Do not net the carryover against the sale.** The carryover reduces Polar's net capital gain, not the gain recognized on the land: $350,000.\n4. **See why it pays.** Installment method: 70% × $100,000 = $70,000 in 2027, leaving $120,000 - $70,000 = $50,000 of carryover to expire. Electing out uses all $120,000.\n\nAnswer: $350,000.\n\nRead what the question measures. \"Gain recognized on the sale\" is the gain before any capital loss carryover; the carryover enters only when you compute the corporation's net capital gain.",
+      "followups": [
+        "What is Polar's net capital gain for 2027?",
+        "What would Polar recognize in 2028 under the installment method?",
+        "What if Polar's carryover were $400,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00712.mcq-explain-choices": 1,
+    "MCQ-TCP-00712.mcq-concept": 1,
+    "MCQ-TCP-00712.mcq-steps": 1
+  }
+}

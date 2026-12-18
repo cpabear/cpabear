@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00730",
+  "hash": "0a07dde0f1e7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00730.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $236,000. The amount realized starts from the gross contract price, the figure Form 1099-S reports, and the selling costs reduce the gain once.\n\n**$56,000.** This is the draft's figure: $196,000 of cash to seller - $140,000 of basis. Cash to seller is the price after commissions and after Kodiak's own mortgage was paid off from the proceeds. The payoff is Kodiak repaying its own debt with sale proceeds, so it does not reduce the amount realized.\n\n**$80,000.** This subtracts the mortgage payoff from the price and leaves out the selling costs: $400,000 - $180,000 - $140,000. Both adjustments run the wrong way: the payoff should stay in the amount realized, and the $24,000 of costs should come out.\n\n**$212,000.** This subtracts the $24,000 of selling costs twice, once from the price ($376,000) and again as an addition to basis ($164,000): $376,000 - $164,000. The costs count once.\n\n**$236,000.** This is the answer. $400,000 - ($140,000 + $24,000) = $236,000. Form 4797 takes the $400,000 gross sales price, which ties to the Form 1099-S, and adds the selling expenses to basis in a separate column. The land was used in the business for ten years, so the gain is §1231 gain.",
+      "followups": [
+        "Would a mortgage the buyer assumed change the amount realized?",
+        "Where do selling expenses go on Form 4797?",
+        "What if Kodiak's basis came from the book records?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00730.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the accuracy pass on the amount realized side of the gain computation.\n\nThe amount realized is cash, the FMV of property received, and any liability the buyer assumes or takes the property subject to, minus selling expenses. A closing statement shows several totals, and the trap is copying the wrong one. \"Cash to seller\" is what is left after commissions and after any mortgage paid off from the proceeds. A mortgage paid at closing is the seller's own debt, repaid with money from the sale, so it does not reduce the amount realized, any more than a mortgage the buyer assumes would.\n\nForm 4797 starts from the gross sales price, which is what Form 1099-S reports, and adds selling expenses to basis in a separate column:\n\n| Kodiak's sale | Amount |\n|---|---:|\n| Gross sales price (ties to Form 1099-S) | $400,000 |\n| Adjusted basis | (140,000) |\n| Commissions and closing costs | (24,000) |\n| Gain | $236,000 |\n\nThe $180,000 payoff and the $196,000 of cash to seller appear nowhere in the computation. A reviewer who ties Form 4797, line 1a, to the Forms 1099-S on file catches this error. The gain is $236,000, a §1231 gain on land used in the business. See [Accuracy: Amount Realized and Adjusted Basis](/tcp/property-transactions/how-to-review-asset-disposition-schedules#accuracy-amount-realized-and-adjusted-basis).",
+      "followups": [
+        "How does an assumed mortgage show up on the closing statement?",
+        "Why must basis come from the tax records?",
+        "Would the gain differ if the land were investment property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00730.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the gross price.** The contract price is $400,000, which matches the Form 1099-S. Set aside the $196,000 of cash to seller.\n2. **Leave the mortgage payoff in.** The $180,000 repaid Kodiak's own debt from the proceeds; it does not reduce the price.\n3. **Add selling expenses to basis.** $140,000 + $24,000 = $164,000.\n4. **Compute the gain.** $400,000 - $164,000 = $236,000.\n5. **Characterize it.** Land used in the business for ten years: §1231 gain in Form 4797, Part I.\n\nAnswer: $236,000.\n\nOn the exam, a closing statement in an exhibit gives several totals. Start from the contract price and the Form 1099-S, then subtract only selling expenses and basis.",
+      "followups": [
+        "What if the buyer had assumed the $180,000 mortgage?",
+        "How would a validation check catch the draft's price?",
+        "What if Kodiak had held the land only six months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00730.mcq-explain-choices": 1,
+    "MCQ-TCP-00730.mcq-concept": 1,
+    "MCQ-TCP-00730.mcq-steps": 1
+  }
+}

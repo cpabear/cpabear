@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01501",
+  "hash": "55f03098fc44",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01501.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. When revised estimates show that a contract will lose money, the entire expected loss is recognized at once, in the year it first appears.\n\n**$0.** This treats the loss as something to recognize only when the contract is finished, or only as the costs are incurred. Neither is the rule. Once Grizzly's revised estimate of $3,200,000 exceeds the $3,000,000 price, the whole loss belongs in Year 1. Billings of $1,000,000 against costs of $960,000 might look like a small profit, but billings do not measure revenue.\n\n**$60,000.** This is the loss on the work done so far. Grizzly is 30% complete ($960,000 ÷ $3,200,000), so cost-to-cost revenue is 30% × $3,000,000 = $900,000, and $900,000 - $960,000 is a $60,000 loss. Stopping there spreads the rest of the loss over the remaining work, which the rule does not allow.\n\n**$140,000.** This is only the provision for the loss on the remaining work, $200,000 - $60,000. It forgets that the $60,000 loss on the work done is also part of Year 1's result. The two pieces together make up the year's gross loss.\n\n**$200,000.** The contract will lose $3,000,000 - $3,200,000 = $200,000, and all of it is recognized in Year 1. Grizzly recognized no gross profit in an earlier year, so there is nothing to reverse, and the year's gross loss equals the total expected loss.\n\n| Piece | Amount |\n|---|---:|\n| Revenue (30% × $3,000,000) | $900,000 |\n| Costs incurred | (960,000) |\n| Loss on work to date | (60,000) |\n| Provision for loss on remaining work | (140,000) |\n| Year 1 gross loss | ($200,000) |\n\nThe original $2,700,000 estimate and the $800,000 collected do not enter the computation.",
+      "followups": [
+        "What if Grizzly had recognized gross profit in an earlier year?",
+        "Why are billings ignored in measuring revenue?",
+        "Would a contract asset or liability arise here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01501.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to account for a construction-type contract that turns out to be a loss.\n\nThe idea: cost-to-cost spreads the profit on a profitable contract over its life, in step with the work. A loss gets no such smoothing. Once the seller knows a contract will lose money, pushing part of that loss into later years would overstate the current year's results, so the whole loss is recognized at once.\n\nThe rule: if revised estimates show that a construction-type or production-type contract will lose money overall, the entire expected loss is recognized immediately (ASC 605-35), not spread over the remaining work. In the year the loss first appears, the gross loss recognized is the total expected loss plus any gross profit recognized on the contract in earlier years, which is reversed.\n\nApplied to Grizzly: the revised total cost of $3,200,000 exceeds the $3,000,000 price, so the contract will lose $200,000. Revenue on the work done is 30% × $3,000,000 = $900,000 against $960,000 of costs, a $60,000 loss, and Grizzly adds a $140,000 provision for the loss on the remaining work. Because this is the contract's first year, there is no earlier gross profit to reverse, and the Year 1 gross loss is the full $200,000. Billings and collections affect neither revenue nor the loss.\n\nThe chapter works the profitable version of this kind of contract, and the rule for a loss that appears in a later year, in [Example: Polar Inc. Builds a Warehouse](/bar/technical-accounting-assets-and-revenue/revenue-recognition#example-polar-inc-builds-a-warehouse).",
+      "followups": [
+        "What if the loss first appeared in Year 2?",
+        "How does cost-to-cost revenue work on a profitable contract?",
+        "Which over-time criterion does building on customer land meet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01501.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the percent complete with the revised estimate.** $960,000 ÷ $3,200,000 = 30%.\n2. **Compute revenue to date.** 30% × $3,000,000 = $900,000.\n3. **Compare revenue with costs to date.** $900,000 - $960,000 = a $60,000 loss on the work done.\n4. **Check the whole contract.** $3,000,000 - $3,200,000 = a $200,000 expected loss. A loss means the entire amount is recognized now.\n5. **Add the provision for the rest.** $200,000 - $60,000 = $140,000 for the loss on the remaining work.\n6. **Reverse any earlier profit.** None was recognized, so nothing is added.\n\nYear 1 gross loss is $200,000. On the exam, compare the price with the latest estimate of total costs first: if costs are higher, the answer is the whole loss plus any profit already recognized.",
+      "followups": [
+        "What if Grizzly had recognized $100,000 of profit earlier?",
+        "Do billings change the Year 1 gross loss?",
+        "How is Year 2 revenue computed after a loss year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01501.mcq-explain-choices": 1,
+    "MCQ-BAR-01501.mcq-concept": 1,
+    "MCQ-BAR-01501.mcq-steps": 1
+  }
+}

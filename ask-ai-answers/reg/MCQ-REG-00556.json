@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00556",
+  "hash": "a74960397dfd",
+  "answers": [
+    {
+      "id": "MCQ-REG-00556.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,100. The $2,500 American opportunity credit splits into a $1,500 nonrefundable part, which wipes out the $890 tax, and a $1,000 refundable part, which is paid out along with the $1,100 withheld.\n\n**$1,100.** This treats the whole AOTC as nonrefundable: it erases the $890 tax and nothing more, so the refund is just the withholding. Forty percent of the AOTC, $1,000, is refundable and is paid out even with no tax left.\n\n**$1,210.** This applies the refundable $1,000 against the tax first: $1,000 - $890 leaves $110 to refund, plus the $1,100 withheld, and the nonrefundable $1,500 then has no tax to offset. The order runs the other way. Nonrefundable credits come off the tax first; refundable credits are treated like payments, alongside withholding.\n\n**$2,100.** This is the answer. The AOTC is 100% × $2,000 + 25% × $2,000 = $2,500. The nonrefundable 60%, $1,500, reduces the $890 tax to zero, and the unused $610 is lost. The refundable $1,000 and the $1,100 withheld are then payments against a tax of zero: $1,000 + $1,100 = $2,100.\n\n**$2,710.** This treats the whole $2,500 as refundable: $2,500 + $1,100 - $890 = $2,710. Only 40% of the AOTC is refundable; the $610 of the nonrefundable part above the tax is lost.\n\nVic's AGI of $25,000 is far below the $80,000 start of the single phase-out, so the credit is not reduced.",
+      "followups": [
+        "What if Vic's tax before credits were $2,000?",
+        "Does the lost $610 carry forward to next year?",
+        "Would the lifetime learning credit help Vic more?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00556.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between refundable and nonrefundable credits, and the order in which they apply.\n\nA **nonrefundable** credit can reduce the tax to zero but no further; anything left over is lost unless the credit has its own carryforward. A **refundable** credit is treated like a tax payment, so it is paid out even when it exceeds the tax. A credit that is partly refundable, such as the American opportunity credit, is split first: 40% refundable and 60% nonrefundable.\n\nThe order on the return:\n\n1. Tax before credits.\n2. Minus nonrefundable credits, but not below zero.\n3. Minus refundable credits and withholding, treated as payments. Anything below zero is refunded.\n\n| Line | Vic |\n|---|---:|\n| Tax before credits | $890 |\n| Nonrefundable AOTC (60% × $2,500 = $1,500), limited to the tax | (890) |\n| Tax after nonrefundable credits | $0 |\n| Refundable AOTC (40% × $2,500) | 1,000 |\n| Withholding | 1,100 |\n| Refund | $2,100 |\n\nThe $610 of nonrefundable credit that the tax could not absorb is lost. See [Refundable and Nonrefundable Credits](/reg/taxation-of-individuals/tax-computation-and-credits#refundable-and-nonrefundable-credits).",
+      "followups": [
+        "Which credits are fully refundable?",
+        "Does the adoption credit split the same way?",
+        "How is the premium tax credit reconciled on the return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00556.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the AOTC.** 100% of the first $2,000 of tuition plus 25% of the next $2,000: $2,000 + $500 = $2,500. AGI of $25,000 is below the phase-out, so there is no reduction.\n2. **Split it.** Refundable: 40% × $2,500 = $1,000. Nonrefundable: $2,500 - $1,000 = $1,500.\n3. **Apply the nonrefundable part to the tax.** $1,500 is more than the $890 tax, so the tax stops at $0, and $1,500 - $890 = $610 is lost.\n4. **Add the payments.** The refundable $1,000 plus the $1,100 withheld: $2,100.\n5. **Compute the refund.** $2,100 of payments against $0 of tax gives a $2,100 refund.\n\nOn the exam, run credits in order: nonrefundable credits against the tax first, then refundable credits and withholding as payments.",
+      "followups": [
+        "What if Vic paid only $3,000 of tuition?",
+        "How does the AOTC phase out for a single filer?",
+        "What if Vic had no tax withheld?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00556.mcq-explain-choices": 1,
+    "MCQ-REG-00556.mcq-concept": 1,
+    "MCQ-REG-00556.mcq-steps": 1
+  }
+}

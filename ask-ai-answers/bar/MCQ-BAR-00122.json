@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00122",
+  "hash": "35d58e7b1528",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00122.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,500. Batch-level costs depend on the number of batches, not units. Product Q now takes 12,000 ÷ 300 = 40 batches, and in batches of 1,200 it would take 12,000 ÷ 1,200 = 10. Each of the 30 batches saved removes $600 of setup cost and $150 of inspection cost: 30 × $750 = $22,500.\n\n**$0.** This treats all of the overhead as driven by volume. The units and machine hours stay the same, so machining is unchanged, but batch-level costs fall with the number of batches.\n\n**$18,000.** This counts only the setups saved, 30 × $600. Each batch also needs an inspection, another $150 of batch-level cost, so 30 × $150 = $4,500 more is saved.\n\n**$22,500.** This is the answer, as computed above.\n\n**$30,000.** This removes the batch-level cost of all 40 batches, 40 × $750. The 10 larger batches still need a setup and an inspection each, which keeps 10 × $750 = $7,500.\n\nThe machining rate is there to show what does not change: 12,000 × 0.25 × $20 = $60,000 of unit-level cost either way.",
+      "followups": [
+        "What is Product Q's total overhead under each plan?",
+        "Why doesn't machining cost change with batch size?",
+        "What would batches of 600 units save?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00122.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines ABC's cost hierarchy with its rates. Batch-level activities, such as setups and inspections, happen once per batch, whatever its size, so their cost follows the number of batches. Unit-level activities, such as machining, follow the number of units.\n\n| Product Q | Batches of 300 | Batches of 1,200 |\n|---|---:|---:|\n| Batches for 12,000 units | 40 | 10 |\n| Setups and inspections at $750 a batch | $30,000 | $7,500 |\n| Machining, 12,000 × 0.25 hours × $20 | 60,000 | 60,000 |\n| Total overhead | $90,000 | $67,500 |\n\nMaking the same 12,000 units in larger batches cuts the number of batches from 40 to 10, and the batch-level cost with it, from $30,000 to $7,500. Machining does not change, because the units and machine hours do not. Product Q's overhead falls by $90,000 - $67,500 = $22,500.\n\nThis is what a single volume-based rate hides. A rate per machine hour would charge Product Q the same overhead whatever its batch size, because its machine hours do not change. ABC shows that batch size drives a real part of the cost, which is why products made in small batches cost more than a volume-based rate suggests. See [Activity-Based Costing (ABC)](/bar/business-analysis-historical/activity-based-and-variable-costing#activity-based-costing-abc).",
+      "followups": [
+        "How is a setup different from a unit-level activity?",
+        "How would a machine hour rate charge these batches?",
+        "What if each batch needed two inspections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00122.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the current batches.** 12,000 ÷ 300 = 40.\n2. **Count the new batches.** 12,000 ÷ 1,200 = 10.\n3. **Find the batches saved.** 40 - 10 = 30.\n4. **Find the batch-level cost per batch.** One setup and one inspection: $600 + $150 = $750.\n5. **Compute the decrease.** 30 × $750 = $22,500.\n6. **Check the unit-level cost.** Machining is 12,000 × 0.25 × $20 = $60,000 under either plan, so it adds nothing to the change.\n\nThe answer is $22,500.\n\nOn the exam, sort each rate by level before computing: batch-level costs move with the number of batches, unit-level costs with the number of units, and only the costs whose driver changes belong in the answer.",
+      "followups": [
+        "How many batches would batches of 2,000 take?",
+        "What is Product Q's batch-level cost per unit now?",
+        "Would a product-sustaining cost change with batch size?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00122.mcq-explain-choices": 1,
+    "MCQ-BAR-00122.mcq-concept": 1,
+    "MCQ-BAR-00122.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01043",
+  "hash": "13f8f54403c2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01043.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $342,000. Installment receivables on a company's normal trade terms are current in full, while a receivable from an unusual transaction is current only for the part to be collected within 12 months.\n\n**$202,000.** This applies the 12-month test to the trade installment receivables and drops the $140,000 due after Year 3: $342,000 - $140,000. Selling furniture on 36-month terms is Bear's normal trade practice, so all $300,000 is part of its ordinary business and is current.\n\n**$300,000.** This keeps the trade installment receivables but treats the truck note and the employee loan as noncurrent in full because they did not come from sales to customers. Receivables from unusual transactions are not all noncurrent: the part due within 12 months is current. That is the $30,000 installment due July 1, Year 3, and $12,000 of the loan.\n\n**$342,000.** This is the answer: $300,000 of trade installment receivables + $30,000 of the truck note ($90,000 ÷ 3) + $12,000 of the employee loan (12 months × $1,000).\n\n**$414,000.** This treats every receivable as current in full, as if the installment rule covered them all: $300,000 + $90,000 + $24,000. The truck sale and the employee loan are outside Bear's ordinary business, so the $60,000 of the note due in Year 4 and Year 5 and the $12,000 of the loan due in Year 4 are noncurrent.\n\n| Receivable | Current | Noncurrent |\n|---|---:|---:|\n| Trade installment receivables | $300,000 | $0 |\n| Truck note | 30,000 | 60,000 |\n| Employee loan | 12,000 | 12,000 |\n| Total | $342,000 | $72,000 |",
+      "followups": [
+        "What if the employee loan were all due in Year 3?",
+        "How would a three-year prepaid insurance policy be split?",
+        "Is a loan to an affiliate treated like the employee loan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01043.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the one-year test applies to receivables that are collected over time.\n\n**The idea.** A company that sells on installment terms as its normal practice is running its ordinary business while it waits for those payments, so the receivables belong with its other operating assets, however long the terms. A loan to an employee or a note from selling a truck is a side transaction, so it is judged strictly by when the cash will come in.\n\n**The rule.** Installment receivables from customers are current in full, even when some payments are due more than a year away, as long as the terms match the company's normal trade practice. A receivable from an unusual transaction, such as a loan to an officer, an employee, or an affiliate, or the sale of a building or equipment, is current only for the part expected to be collected within 12 months.\n\n**Applied here.** Bear's $300,000 of trade installment receivables are on its normal 36-month terms, so all of it is current, including the $140,000 due after Year 3. The truck note is current only for the $30,000 installment due July 1, Year 3, and the employee loan only for the 12 payments due in Year 3, $12,000. Current receivables are $300,000 + $30,000 + $12,000 = $342,000, and the other $72,000 is noncurrent.\n\nSee [Installment Receivables and Long-Term Prepayments](/far/financial-statement-presentation/balance-sheet#installment-receivables-and-long-term-prepayments).",
+      "followups": [
+        "Why are prepaid expenses current if they never become cash?",
+        "What if Bear's installment terms were not its normal practice?",
+        "Where is the noncurrent part of the truck note reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01043.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the receivables.** The trade installment receivables are on Bear's normal terms. The truck note and the employee loan come from unusual transactions.\n2. **Trade installments: current in full.** $300,000, including the $140,000 due after Year 3.\n3. **Truck note: the installment due within 12 months.** $90,000 ÷ 3 = $30,000, due July 1, Year 3.\n4. **Employee loan: the payments due within 12 months.** 12 × $1,000 = $12,000 for January through December, Year 3.\n5. **Add.** $300,000 + $30,000 + $12,000 = $342,000.\n\nCurrent receivables are $342,000. On the exam, first ask where each receivable came from, then apply the 12-month test only to those from outside the normal business.",
+      "followups": [
+        "How much of the truck note is noncurrent?",
+        "Is an officer loan due in Year 3 current?",
+        "What if the trade receivables had 60-month terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01043.mcq-explain-choices": 1,
+    "MCQ-FAR-01043.mcq-concept": 1,
+    "MCQ-FAR-01043.mcq-steps": 1
+  }
+}

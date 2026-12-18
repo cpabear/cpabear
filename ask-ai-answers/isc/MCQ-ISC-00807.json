@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00807",
+  "hash": "2b581947b916",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00807.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Control objectives specified by management; the Trust Services Criteria.\" The two examinations differ first in what the controls are measured against, and \"respectively\" means the order matters.\n\n**Control objectives specified by management; the Trust Services Criteria.** This is the answer. A SOC 1® engagement evaluates controls against control objectives that the service organization's management specifies, which must be reasonable given the services that affect user entities' financial reporting. A SOC 2® engagement evaluates controls against the AICPA's Trust Services Criteria for security and any other categories in scope.\n\n**The Trust Services Criteria; control objectives specified by management.** The right two items in the wrong order. Management writes its own control objectives in SOC 1®; the Trust Services Criteria are the criteria for SOC 2®.\n\n**Control objectives specified by management; the AICPA's description criteria.** The first half is right. The description criteria in DC section 200 are real SOC 2® criteria, but they are the criteria for the description of the system, not for the controls. The controls themselves are evaluated against the Trust Services Criteria.\n\n**The 17 principles of the COSO framework; the Trust Services Criteria.** The second half is right. COSO's principles are restated within the SOC 2® common criteria, which is why they sound plausible here, but a SOC 1® report does not evaluate controls against them. It uses the control objectives management specifies.\n\nThis difference in criteria is why Kingfisher uses the reports for different jobs: its external auditor uses the SOC 1® report for controls relevant to financial reporting, and its IT governance team uses the SOC 2® report for security, availability, and confidentiality.",
+      "followups": [
+        "Can one provider issue both reports on the same system?",
+        "What makes a SOC 1® control objective reasonable?",
+        "Which standard governs a SOC 1® engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00807.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the criteria each kind of SOC examination uses.\n\nThe idea: an opinion on controls always measures them against something. In a SOC 1® engagement the yardstick is tailored: management writes control objectives that fit the services it provides to user entities, aimed at their financial reporting. In a SOC 2® engagement the yardstick is standard: the AICPA's Trust Services Criteria, the same for every service organization, for security and any other categories selected.\n\n| | SOC 1® | SOC 2® |\n|---|---|---|\n| Controls measured against | Control objectives specified by management, relevant to user entities' ICFR | The Trust Services Criteria (security, plus any other categories selected) |\n| Opinion on the description | Fairly presented | Presented in accordance with the description criteria |\n| Main users | User auditors and user entity management | User entities and other specified parties |\n| Supports a financial statement audit | Yes, directly | Not designed to |\n\nThe description row is the source of one distractor. A SOC 2® examination has two sets of criteria: the description criteria for the description of the system, and the Trust Services Criteria for the controls. The question asks about the controls.\n\nKingfisher receives both reports on its cloud ERP provider. In the SOC 1® report the provider's controls are evaluated against control objectives its management specifies; in the SOC 2® report, against the Trust Services Criteria. So the answer is \"Control objectives specified by management; the Trust Services Criteria.\" See [SOC 1® and SOC 2® Compared](/isc/soc-engagements/reporting-on-soc-engagements#soc-1-and-soc-2-compared).",
+      "followups": [
+        "Does a SOC 2® report support a financial statement audit?",
+        "Can a SOC 2® report add criteria beyond the TSC?",
+        "Which report would Kingfisher's external auditor rely on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00807.mcq-explain-choices": 1,
+    "MCQ-ISC-00807.mcq-concept": 1,
+    "MCQ-ISC-00807.mcq-remember": 1
+  }
+}

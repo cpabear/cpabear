@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00335",
+  "hash": "3eb313cc6235",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00335.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. The manager's sabbatical is unrestricted time off earned by past service, so Bear accrues its cost over the five-year service period: $90,000 × 4/12 = $30,000, or $6,000 a year, and $18,000 after three years. The engineer's leave pays for future research, so nothing is accrued for it.\n\n**$0.** This waits until the manager completes five years of service and can take the leave. A sabbatical with no duties is compensation for the years already worked, so the right accumulates and its cost is accrued as the service is rendered, even though the leave cannot be taken yet.\n\n**$18,000.** This is the answer: three of the five years of service have been worked, so 3 × $6,000 = $18,000.\n\n**$30,000.** This accrues all of the manager's sabbatical pay at once. The cost is spread over the five years of service that earn the leave, and only three have been worked by December 31, Year 3.\n\n**$40,500.** This also accrues $22,500 for the research engineer: $112,500 × 4/12 = $37,500, × 3/5 = $22,500. A leave granted only to do research that benefits Bear pays for that future work, not for past service. Bear recognizes that cost when the engineer takes the leave and does the research.",
+      "followups": [
+        "What entry does Bear record each year for the manager?",
+        "What if the sabbatical grew with longer service?",
+        "When does Bear expense the engineer's leave pay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00335.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a paid sabbatical is accrued in advance.\n\nIn plain English: the answer depends on what the leave pays for. If the employee can spend the months however they like, the pay is a reward for the years already worked. If the employee must do research or service for the employer during the leave, the pay is for that future work.\n\nThe rule (ASC 710-10):\n\n| Kind of sabbatical | What it pays for | Accounting |\n|---|---|---|\n| No duties during the leave | Past service | Treated as accumulating: accrued over the required service period, when the other compensated absence conditions are met and the benefit does not grow with more service |\n| Granted only for research or service that benefits the employer | Future work during the leave | Nothing accrued in advance; expensed as the work is done |\n\nApplied to Bear:\n\n- **Manager.** No duties, a fixed benefit, payment probable and estimable. Sabbatical pay is $90,000 × 4/12 = $30,000, accrued over five years at $6,000 a year. After three years the liability is $18,000.\n- **Research engineer.** The leave exists only so the engineer can do research for Bear's product development. Nothing is accrued before the leave.\n\n```journal\nDec 31, Year 3\nDr. Compensation expense[x] 6,000\nCr. Sabbatical liability[l] 6,000\n```\n\nThe sabbatical liability at December 31, Year 3, is $18,000. See [Sabbatical Leave](/far/liabilities/current-liabilities-and-contingencies#sabbatical-leave).",
+      "followups": [
+        "How does vesting differ from accumulating for a sabbatical?",
+        "What happens to the liability when the manager takes the leave?",
+        "What if the manager's leave required teaching duties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00335.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each leave.** The manager has no duties during the leave: it pays for past service, so accrue it. The engineer's leave is only for research benefiting Bear: it pays for future work, so accrue nothing.\n2. **Compute the manager's sabbatical pay.** $90,000 × 4/12 = $30,000.\n3. **Spread it over the service period.** $30,000 ÷ 5 years = $6,000 a year.\n4. **Count the years worked.** January 1, Year 1, through December 31, Year 3: 3 years.\n5. **Compute the liability.** 3 × $6,000 = $18,000.\n\nThe answer is $18,000. On the exam, decide first what the leave pays for. That one judgment separates the two employees, and the salaries are just arithmetic after it.",
+      "followups": [
+        "What would the liability be at December 31, Year 5?",
+        "What if the manager earned $120,000 a year?",
+        "Would the engineer's leave ever be accrued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00335.mcq-explain-choices": 1,
+    "MCQ-FAR-00335.mcq-concept": 1,
+    "MCQ-FAR-00335.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00587",
+  "hash": "00cd9b08b5d4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00587.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. Ada qualifies as a fisherman, so her current-year safe harbor is two-thirds of her 2026 tax, $18,000, which is less than 100% of her 2025 tax, $20,000.\n\n**$18,000.** This is the answer. At least two-thirds of her gross income comes from fishing, so the current-year safe harbor drops from 90% to two-thirds: $27,000 × 2/3 = $18,000. The prior-year safe harbor is 100% × $20,000 = $20,000. The lesser is $18,000, due in a single installment by January 15, 2027.\n\n**$20,000.** This is 100% of the prior year's tax. That is a valid safe harbor, but two-thirds of the current year's tax is lower, and Ada needs to meet only the lower one.\n\n**$22,000.** This applies the 110% rule because Ada's 2025 AGI exceeded $150,000: 110% × $20,000. That rule does not apply to farmers and fishermen.\n\n**$24,300.** This applies the general 90% current-year safe harbor: 90% × $27,000. For a farmer or fisherman, the current-year safe harbor is two-thirds.\n\nHer plan to file in April 2027 matters: had she filed and paid all of her tax by March 1, 2027, she would need no estimate at all.",
+      "followups": [
+        "What if only half of Ada's income came from fishing?",
+        "What if Ada's 2026 tax were $33,000?",
+        "Does a farmer use the same two-thirds test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00587.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the estimated tax rules for farmers and fishermen.\n\nFarmers and commercial fishermen often receive their income all at once, at harvest or at the end of a season, so the law gives them simpler rules. A taxpayer qualifies if at least two-thirds of his or her gross income for the current year or the prior year comes from farming or fishing.\n\n| Rule | Most taxpayers | Farmers and fishermen |\n|---|---|---|\n| Installments | Four | One, due January 15 of the next year |\n| Current-year safe harbor | 90% | Two-thirds |\n| Prior-year safe harbor | 100% | 100% |\n| 110% rule for high income | Applies | Does not apply |\n\nA qualifying farmer or fisherman also owes no penalty at all if he or she files the return and pays all of the tax by March 1 of the next year.\n\nAda's fishing income is 90% of her gross income, so she qualifies. Her required payment is the lesser of two-thirds × $27,000 = $18,000 or 100% × $20,000 = $20,000. She will not file by March 1, so she pays $18,000 by January 15, 2027, and owes the other $9,000 with her return, with no penalty. See [Farmers and Fishermen](/reg/taxation-of-individuals/other-individual-taxes#farmers-and-fishermen).",
+      "followups": [
+        "Can the two-thirds test use the prior year's income?",
+        "Does Ada's 2025 AGI matter at all here?",
+        "Is Ada's penalty figured like interest too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00587.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether Ada qualifies.** 90% of her gross income comes from fishing, at least two-thirds, so the farmer and fisherman rules apply.\n2. **Current-year safe harbor.** 2/3 × $27,000 = $18,000.\n3. **Prior-year safe harbor.** 100% × $20,000 = $20,000. The 110% rule does not apply to fishermen, even though her 2025 AGI exceeded $150,000.\n4. **Take the lesser.** $18,000.\n5. **Check the March 1 alternative.** She will not file until April, so she must make the payment.\n6. **Answer.** $18,000, in one installment by January 15, 2027.\n\nOnce a taxpayer qualifies as a farmer or fisherman, change three things at once: one installment, two-thirds instead of 90%, and no 110% rule.",
+      "followups": [
+        "What if Ada's 2025 tax had been $15,000?",
+        "Would a cattle rancher qualify the same way?",
+        "What happens if Ada misses the January 15 date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00587.mcq-explain-choices": 1,
+    "MCQ-REG-00587.mcq-concept": 1,
+    "MCQ-REG-00587.mcq-steps": 1
+  }
+}

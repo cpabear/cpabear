@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00373",
+  "hash": "da197c299aa3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00373.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. The two parcels carry $100,000 of Grizzly's basis but Sarah has only $60,000 to give them, so §732(c) cuts $40,000: first from the parcel with unrealized depreciation, then in proportion to the bases as reduced.\n\n**$24,000.** This splits Sarah's $60,000 by Grizzly's bases: $60,000 × $40,000 / $100,000 = $24,000. Before any proportional split, the decrease goes to properties whose basis exceeds FMV. Parcel 1 has $60,000 - $40,000 = $20,000 of unrealized depreciation, so it absorbs the first $20,000 of the cut.\n\n**$30,000.** This is the answer. Parcel 1 drops by $20,000 to its $40,000 FMV. The other $40,000 - $20,000 = $20,000 of the decrease is spread by the reduced bases, $40,000 and $40,000, so $10,000 each. Parcel 1 ends at $30,000 and Parcel 2 at $40,000 - $10,000 = $30,000.\n\n**$36,000.** This splits Sarah's $60,000 by the parcels' FMVs: $60,000 × $60,000 / $100,000 = $36,000. FMV is used only to spread the rest of an increase, which happens in a liquidation after unrealized appreciation is used up. A decrease is spread by basis.\n\n**$40,000.** This carries over Grizzly's basis in Parcel 2. Together the parcels cannot take more than Sarah's $60,000 outside basis, and with Grizzly's bases they would take $100,000, so their bases must come down.\n\nThe order moves basis toward value: Parcel 1's basis was $20,000 above its FMV, so that excess is cut before anything is shared.",
+      "followups": [
+        "How would the parcels be handled in a liquidating distribution?",
+        "What happens to Sarah's outside basis after this distribution?",
+        "What if both parcels had unrealized depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00373.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests §732(c), the rule for spreading a basis difference among several distributed properties.\n\nWhen a partner receives several properties other than cash, unrealized receivables, and inventory, each starts with the partnership's basis. If the partner's outside basis left for them is smaller than their total, the difference is a decrease, and it is spread in two steps:\n\n| Step | Decrease |\n|---|---|\n| First | Reduce properties with unrealized depreciation (basis above FMV), in proportion to it, but not below FMV |\n| Then | Spread any rest of the decrease in proportion to the bases as just reduced |\n\nAn increase, which happens only in a liquidation, works the other way: unrealized appreciation first, then FMVs.\n\nFor Sarah's two parcels:\n\n| | Parcel 1 | Parcel 2 | Total |\n|---|---:|---:|---:|\n| Grizzly's basis | $60,000 | $40,000 | $100,000 |\n| FMV | 40,000 | 60,000 | |\n| Cut to FMV (unrealized depreciation) | (20,000) | 0 | (20,000) |\n| Bases as reduced | $40,000 | $40,000 | $80,000 |\n| Rest of the decrease, by reduced basis | (10,000) | (10,000) | (20,000) |\n| Sarah's basis | $30,000 | $30,000 | $60,000 |\n\nSarah's basis in Parcel 2 is $30,000, and her outside basis falls to zero. See [Allocating Basis Among Several Properties](/tcp/entity-tax-compliance/partnerships#allocating-basis-among-several-properties).",
+      "followups": [
+        "What if Sarah's outside basis were $85,000?",
+        "How is an increase spread in a liquidation?",
+        "Why is Parcel 1 reduced first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00373.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total Grizzly's bases.** $60,000 + $40,000 = $100,000.\n2. **Find the decrease.** Sarah has $60,000 of outside basis and no cash comes first: $100,000 - $60,000 = $40,000.\n3. **Find unrealized depreciation.** Parcel 1: $60,000 - $40,000 = $20,000. Parcel 2 has none (FMV above basis).\n4. **Apply the first part of the decrease.** Reduce Parcel 1 by $20,000 to $40,000. Decrease left: $40,000 - $20,000 = $20,000.\n5. **Spread the rest by reduced bases.** Both are $40,000, so each takes half: $10,000.\n6. **Finish.** Parcel 2: $40,000 - $10,000 = $30,000. Check: $30,000 + $30,000 = $60,000, Sarah's whole outside basis.\n\nAnswer: $30,000.\n\nAfter a §732(c) allocation, add up the bases you assigned. They must equal the outside basis available, or a step was skipped.",
+      "followups": [
+        "What if Sarah's outside basis were $50,000?",
+        "What if Parcel 1's FMV were $55,000?",
+        "What if Grizzly also distributed $10,000 of cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00373.mcq-explain-choices": 1,
+    "MCQ-TCP-00373.mcq-concept": 1,
+    "MCQ-TCP-00373.mcq-steps": 1
+  }
+}

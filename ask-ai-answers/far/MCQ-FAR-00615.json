@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00615",
+  "hash": "4603a5b04e65",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00615.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Moving from the cash basis to GAAP is an error correction, so Panda records the accruals and deferrals its books left out and puts their net effect into opening retained earnings: $60,000 + $5,000 - $25,000 = $40,000.\n\n**$0.** This applies the accrual basis prospectively, as if it were a change in estimate. The cash basis is not GAAP, so moving to GAAP corrects an error, which adjusts opening retained earnings.\n\n**$30,000.** This treats the prepaid insurance as a liability: $60,000 - $25,000 - $5,000. Insurance paid for future coverage is an asset under the accrual basis, so it increases retained earnings.\n\n**$35,000.** This records the receivables and the wages but leaves out the $5,000 of prepaid insurance: $60,000 - $25,000. Under the cash basis, the premium was expensed when paid, so the unexpired part is missing from the books and must be added.\n\n**$40,000.** This is the answer. The receivables add $60,000 of assets for revenue earned but not collected. The prepaid insurance adds $5,000 of assets for coverage paid for but not yet used. The accrued wages add $25,000 of liabilities for expense incurred but not paid. Net assets, and so retained earnings, rise by $40,000.\n\nThe $45,000 of cash is there to distract. Cash is the same under both bases, so it needs no adjustment.\n\n```journal\nJan 1, Year 3\nDr. Accounts receivable[a] 60,000\nDr. Prepaid insurance[a] 5,000\nCr. Wages payable[l] 25,000\nCr. Retained earnings[e] 40,000\n```",
+      "followups": [
+        "Why isn't adopting the accrual basis a change in principle?",
+        "What if Panda presented Year 2 for comparison?",
+        "How would income taxes change this adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00615.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a company moves from the cash basis to GAAP, combining the error correction rules with the logic of accruals and deferrals.\n\nThe cash basis is not GAAP, so a change from it to the accrual basis is an **error correction**, not a change in accounting principle. Like any error correction, it is applied retrospectively: the cumulative effect on prior periods adjusts the beginning retained earnings of the earliest period presented.\n\nThe cumulative effect is whatever the accrual basis adds to or subtracts from net assets at that date. Cash is the same under both bases, so the difference comes entirely from items the cash basis never records:\n\n| Item missing from the cash-basis books | Accrual basis | Effect on retained earnings |\n|---|---|---|\n| Accounts receivable | Asset: revenue earned, not collected | +$60,000 |\n| Prepaid insurance | Asset: cost paid, not yet used | +$5,000 |\n| Accrued wages | Liability: expense incurred, not paid | -$25,000 |\n| Net | | +$40,000 |\n\nPanda presents only Year 3, so the $40,000 increases retained earnings at January 1, Year 3, and Year 3 is then reported on the accrual basis from that starting point. See [Error Corrections](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#error-corrections).",
+      "followups": [
+        "Which other items might a cash-basis company leave out?",
+        "What if Panda had unpaid utility bills at year-end?",
+        "Why doesn't cash need any adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00615.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the change.** The cash basis is not GAAP, so adopting the accrual basis is an error correction. The cumulative effect adjusts retained earnings at January 1, Year 3, the start of the only period presented.\n2. **Add the unrecorded assets.** Accounts receivable, $60,000, is revenue earned but not collected. Prepaid insurance, $5,000, is coverage paid for but not yet used, which the cash basis expensed when paid. Total: $65,000.\n3. **Subtract the unrecorded liabilities.** Accrued wages of $25,000 are expense incurred but not yet paid.\n4. **Compute the net effect.** $65,000 - $25,000 = $40,000.\n5. **Leave cash alone.** The $45,000 of cash is the same under both bases.\n\nRetained earnings at January 1, Year 3, increases by $40,000.\n\nOn the exam, treat a cash-to-accrual question as a set of missing adjustments: each asset the cash basis left out adds to retained earnings, and each liability subtracts.",
+      "followups": [
+        "What entry records the change on January 1, Year 3?",
+        "What if Panda also had unearned revenue at year-end?",
+        "How will this change affect Year 3 revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00615.mcq-explain-choices": 1,
+    "MCQ-FAR-00615.mcq-concept": 1,
+    "MCQ-FAR-00615.mcq-steps": 1
+  }
+}

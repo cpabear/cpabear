@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00479",
+  "hash": "0c5ba1dddecd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00479.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. A sale between a private foundation and a disqualified person is self-dealing at any price, so Sam owes 10% of the $300,000 amount involved and Pat owes 5%.\n\n**$0.** This treats a sale at fair market value as harmless, as it would be under the excess benefit rules of §4958, which tax only a benefit above the value received. Self-dealing under §4941 does not depend on the price: a sale between a private foundation and a disqualified person is self-dealing even at full fair market value.\n\n**$30,000.** This taxes only Sam: 10% × $300,000 = $30,000. A foundation manager who approves an act knowing it is self-dealing owes a tax too, 5% of the amount involved.\n\n**$45,000.** This is the answer. Sam owes 10% × $300,000 = $30,000. Pat owes 5% × $300,000 = $15,000, which is under the $20,000 limit per act. Together, $30,000 + $15,000 = $45,000.\n\n**$95,000.** This applies the excess benefit rates: 25% × $300,000 = $75,000 on Sam and 10%, limited to $20,000, on Pat. Those rates belong to §4958, for insiders of public charities. Self-dealing is taxed at 10% and 5%.\n\nThe independent appraisal and Sam's ten years of ownership are there to distract. The appraisal shows the price was fair, which would matter under the excess benefit rules but not here, and how long Sam held the land plays no part.",
+      "followups": [
+        "Who counts as a disqualified person for a private foundation?",
+        "Would paying Sam reasonable fees for services be self-dealing?",
+        "How would the answer change at a public charity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00479.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the self-dealing tax on private foundations (§4941), and how it differs from the excess benefit rules for public charities.\n\nA private foundation is usually funded by one family or company, so the Code does not try to judge whether each deal with an insider is fair. Instead, almost any transaction between the foundation and a **disqualified person**, such as a substantial contributor, a foundation manager, or a member of their families, is self-dealing: a sale, exchange, or lease of property, a loan, or the use of the foundation's assets. A fair price is no defense. The main exception is reasonable pay for services the foundation needs.\n\n| | Excess benefit (§4958) | Self-dealing (§4941) |\n|---|---|---|\n| Applies to | Public charities (and §501(c)(4) organizations) | Private foundations |\n| Transaction at a fair price | No tax | Still self-dealing |\n| Base | The excess benefit | The amount involved |\n| Initial tax on the insider | 25% | 10% |\n| Initial tax on a knowing manager | 10%, up to $20,000 | 5%, up to $20,000 |\n\nSam is a substantial contributor, so his sale of land to the foundation is self-dealing even at the appraised value. The amount involved is the $300,000 price. Sam owes 10% × $300,000 = $30,000, and Pat owes 5% × $300,000 = $15,000, under the limit, for a total of $45,000. See [Private Foundation Excise Taxes](/tcp/entity-tax-compliance/tax-exempt-organizations#private-foundation-excise-taxes).",
+      "followups": [
+        "What additional taxes apply if the sale is not corrected?",
+        "What if Pat had not known it was self-dealing?",
+        "Could Pat ever owe more than $20,000 on one sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00479.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the disqualified person.** Sam is a substantial contributor, so he is a disqualified person.\n2. **Classify the transaction.** A sale of property between a private foundation and a disqualified person is self-dealing, whatever the price. The appraisal does not matter.\n3. **Find the amount involved.** The $300,000 price.\n4. **Tax Sam.** 10% × $300,000 = $30,000.\n5. **Tax Pat.** Pat approved the purchase knowing it was self-dealing: 5% × $300,000 = $15,000.\n6. **Check Pat's limit.** The manager tax is limited to $20,000 per act, and $15,000 is under it.\n7. **Add.** $30,000 + $15,000 = $45,000.\n\nAnswer: $45,000.\n\nOn the exam, decide first whether the organization is a public charity or a private foundation. That one fact picks the rates, 25% and 10% or 10% and 5%, and decides whether a fair price matters.",
+      "followups": [
+        "What would Pat owe on a $500,000 sale?",
+        "Is leasing Sam's office to the foundation self-dealing?",
+        "Does Sam's ten-year holding period matter at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00479.mcq-explain-choices": 1,
+    "MCQ-TCP-00479.mcq-concept": 1,
+    "MCQ-TCP-00479.mcq-steps": 1
+  }
+}

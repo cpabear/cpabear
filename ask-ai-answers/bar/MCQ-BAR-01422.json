@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01422",
+  "hash": "005cd12ab805",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01422.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3.50. Under a conservative strategy, the seasonal peak is financed long term, the unused money sits in Treasury bills between peaks, and current assets stay at the peak level all year with no short-term debt.\n\n**2.00.** This is the ratio under the matching strategy. Matching would hold average current assets of $6,000,000 and borrow the average seasonal need of $1,000,000 short term: $6,000,000 ÷ ($2,000,000 + $1,000,000) = 2.00. The conservative plan borrows nothing short term and holds Treasury bills.\n\n**2.50.** This uses only the permanent current assets: $5,000,000 ÷ $2,000,000 = 2.50. It leaves out both the seasonal assets and the Treasury bills, which are current assets too.\n\n**3.00.** This counts the average seasonal assets, giving $6,000,000 ÷ $2,000,000 = 3.00, but leaves out the Treasury bills. The conservative plan borrows the full $2,000,000 for the whole year, so whatever the season does not use is still on hand, invested in bills.\n\n**3.50.** This is the answer. Seasonal assets plus Treasury bills are $0 + $2,000,000, $1,000,000 + $1,000,000, $2,000,000 + $0, and $1,000,000 + $1,000,000: $2,000,000 every quarter. Current assets are $5,000,000 + $2,000,000 = $7,000,000, and $7,000,000 ÷ $2,000,000 = 3.50.\n\nThe 8% and 4% rates do not enter the ratio. They show the cost of the cushion: Polar borrows at 8% to hold bills that earn 4%.",
+      "followups": [
+        "What is Polar's net interest cost on the seasonal funds?",
+        "What would working capital be under the conservative strategy?",
+        "Is a current ratio of 3.50 better than 2.00?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01422.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the conservative working capital strategy does to the balance sheet, and why it produces the highest current ratio of the three strategies.\n\nThe idea: a conservative company never wants to depend on the bank for its seasonal peak. It raises enough long-term money to cover the peak and keeps it all year. When the season does not need the money, it does not repay it; it parks it in Treasury bills. So the company always holds the peak amount, either as seasonal inventory and receivables or as bills.\n\nThe rule from the chapter's comparison: under the conservative strategy, permanent current assets and the whole seasonal peak are financed with long-term funds, the surplus is invested between peaks, and current assets stay constant. With no short-term borrowing, current liabilities are just payables and accruals. The result is the highest current ratio and working capital, the lowest refinancing risk, and the lowest return.\n\nApplied to Polar: the season needs $0, $1,000,000, $2,000,000, and $1,000,000, and Treasury bills fill the rest of the $2,000,000 each quarter. Current assets are $5,000,000 + $2,000,000 = $7,000,000 every quarter, and the current ratio is $7,000,000 ÷ $2,000,000 = 3.50, against 2.00 under matching. The price is interest: 8% paid on money that earns 4% between peaks.\n\nSee [Comparing the Three Strategies at Panda Industries](/bar/business-analysis-prospective/working-capital-management#comparing-the-three-strategies-at-panda-industries).",
+      "followups": [
+        "Why do Panda's conservative current assets stay at $14,000,000?",
+        "When does a conservative strategy make sense?",
+        "How does the aggressive strategy's current ratio compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01422.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the conservative plan's funds for the season.** It borrows the full peak, $2,000,000, long term for the whole year.\n2. **Find Treasury bills each quarter.** $2,000,000 minus the seasonal need: $2,000,000, $1,000,000, $0, and $1,000,000.\n3. **Find current assets each quarter.** Permanent $5,000,000 + seasonal assets + bills = $5,000,000 + $2,000,000 = $7,000,000 in every quarter, so the average is $7,000,000.\n4. **Find current liabilities.** There is no short-term borrowing, so only the $2,000,000 of payables and accruals.\n5. **Divide.** $7,000,000 ÷ $2,000,000 = 3.50.\n\nThe current ratio is 3.50. On the exam, remember that the conservative plan's unused funds stay on the balance sheet as Treasury bills.",
+      "followups": [
+        "What would the current ratio be under matching?",
+        "How much do the Treasury bills earn on average?",
+        "What if payables and accruals were $2,500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01422.mcq-explain-choices": 1,
+    "MCQ-BAR-01422.mcq-concept": 1,
+    "MCQ-BAR-01422.mcq-steps": 1
+  }
+}

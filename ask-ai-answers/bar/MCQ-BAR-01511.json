@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01511",
+  "hash": "e42ff87f5588",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01511.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. Compensation cost for an equity-classified award is its grant-date fair value, recognized over the requisite service period, which here starts on July 1, Year 1.\n\n**$0.** This waits until the options vest before recognizing anything. The employees earn the options by working, so cost is recognized as they provide service, starting on the grant date. Vesting ends the service period; it does not start the expense.\n\n**$12,000.** This is the answer. Total cost is 6,000 × $12 = $72,000. The requisite service period runs 36 months, from July 1, Year 1, to June 30, Year 4, so cost is $2,000 a month. Year 1 holds 6 of those months: $72,000 × 6/36 = $12,000.\n\n**$18,000.** This divides $72,000 by four because the service period touches four fiscal years, Years 1 through 4. Cost follows the time served, not the number of years touched: Year 1 and Year 4 each hold only 6 months of service.\n\n**$24,000.** This takes a full year's share, $72,000 / 3. That would be right for a grant on January 1, but the options were granted on July 1, so only half a year of service falls in Year 1.\n\nThe $34 share price on December 31 plays no part. An award settled in shares is measured once, at the grant date, and is not remeasured as the share price moves.\n\n| Year | Months of service | Cost |\n|---|--:|--:|\n| 1 | 6 | $12,000 |\n| 2 | 12 | $24,000 |\n| 3 | 12 | $24,000 |\n| 4 | 6 | $12,000 |\n| Total | 36 | $72,000 |",
+      "followups": [
+        "What entry does Panda record on December 31, Year 1?",
+        "How would a cash-settled award granted July 1 differ?",
+        "What if the options vested in equal yearly tranches?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01511.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two ideas from the framework: what an award costs and when that cost is recognized.\n\nIn plain English, stock options are pay for future work. The company puts a value on them on the day it grants them, then charges that value to expense a little at a time as the employees do the work that earns them.\n\nThe rules:\n\n- **Measurement.** An equity-classified award is measured at its fair value on the grant date, the date the employer and employee reach a mutual understanding of the key terms. It is not remeasured later.\n- **Recognition.** The cost is recognized over the requisite service period, the period the employee must work to earn the award, usually the vesting period.\n\nThe service period is measured from the grant date, not from the start of the fiscal year. Panda granted the options on July 1, Year 1, and they vest on June 30, Year 4, so the service period is 36 months. Total cost is 6,000 × $12 = $72,000, or $2,000 a month. Year 1 holds the 6 months from July through December, so Year 1 cost is $12,000. Years 2 and 3 each get $24,000, and Year 4 gets the last $12,000.\n\nThe $34 share price at year-end would matter only for an award that is remeasured, such as a liability award. See [The Framework](/bar/technical-accounting-assets-and-revenue/stock-compensation#the-framework) for the key terms.",
+      "followups": [
+        "How much cost does Panda recognize in Year 4?",
+        "Why isn't intrinsic value used to measure the options?",
+        "What if some employees were expected to leave?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01511.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total cost.** Grant-date fair value times the number of options: 6,000 × $12 = $72,000.\n2. **Find the requisite service period.** From the grant date, July 1, Year 1, to the vesting date, June 30, Year 4: 36 months.\n3. **Find the cost per month.** $72,000 / 36 = $2,000.\n4. **Count the months of service in Year 1.** July 1 to December 31 is 6 months.\n5. **Compute Year 1 cost.** 6 × $2,000 = $12,000.\n6. **Ignore the year-end share price.** The $34 price does not matter, because equity-classified options are measured once, at the grant date.\n\nYear 1 cost is $12,000. On the exam, when the grant date is not January 1, count the months of service from the grant date before you divide.",
+      "followups": [
+        "What is the cost for Year 2?",
+        "What if the options vested on December 31, Year 3?",
+        "How does the journal entry for Year 1 look?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01511.mcq-explain-choices": 1,
+    "MCQ-BAR-01511.mcq-concept": 1,
+    "MCQ-BAR-01511.mcq-steps": 1
+  }
+}

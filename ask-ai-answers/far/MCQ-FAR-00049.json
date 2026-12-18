@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00049",
+  "hash": "9db0ce8f3840",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00049.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $680,000. Under a periodic system, cost of goods sold is beginning inventory plus net purchases, less ending inventory.\n\n**$680,000.** This is the answer. Net purchases are $700,000 + $30,000 - $18,000 - $12,000 = $700,000. Cost of goods available for sale is $120,000 + $700,000 = $820,000, and cost of goods sold is $820,000 - $140,000 = $680,000.\n\n**$692,000.** This leaves the $12,000 of purchase discounts in purchases: $680,000 + $12,000. Discounts taken lower the cost of the goods bought, just as purchase returns and allowances do.\n\n**$705,000.** This adds the $25,000 of freight-out: $680,000 + $25,000. Freight-out is the cost of shipping goods to customers, a selling expense reported below gross profit. Only freight-in, the cost of bringing goods in, is part of inventory.\n\n**$720,000.** This reverses the two inventories, adding the ending balance and subtracting the beginning one: $140,000 + $700,000 - $120,000. Inventory still on hand at year-end has not been sold, so it is subtracted; beginning inventory was available to sell, so it is added.\n\nThe $9,000 of sales discounts is there to distract. Sales discounts reduce net sales, not cost of goods sold.",
+      "followups": [
+        "How do sales discounts affect gross profit?",
+        "Why is freight-in a cost of inventory?",
+        "How do purchase returns differ from sales returns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00049.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the periodic cost of goods sold calculation and which costs belong in it.\n\nUnder a periodic system, Kodiak does not record the cost of each sale as it happens. It works out cost of goods sold at year-end from what it started with, what it bought, and what is left:\n\nBeginning inventory + net purchases = cost of goods available for sale, and cost of goods available for sale - ending inventory = cost of goods sold.\n\n**Net purchases** is the full cost of acquiring the goods: purchases, plus freight-in, less purchase returns and allowances and purchase discounts. Two items in the list look related but belong elsewhere:\n\n- **Freight-out** is the cost of delivering goods to customers. It is a selling expense, below gross profit.\n- **Sales discounts** reduce sales revenue to arrive at net sales. They have nothing to do with what the goods cost.\n\n| Kodiak Corp., Year 2 | Amount |\n|---|---:|\n| Inventory, January 1 | $120,000 |\n| Net purchases ($700,000 + $30,000 - $18,000 - $12,000) | 700,000 |\n| Cost of goods available for sale | 820,000 |\n| Less: Inventory, December 31 | (140,000) |\n| **Cost of goods sold** | **$680,000** |\n\nSee [Net Sales and Cost of Goods Sold](/far/financial-statement-presentation/income-statement#net-sales-and-cost-of-goods-sold).",
+      "followups": [
+        "Where does freight-out appear on the income statement?",
+        "How are sales discounts reported in net sales?",
+        "What is cost of goods available for sale used for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00049.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute net purchases.** Purchases + freight-in - purchase returns and allowances - purchase discounts: $700,000 + $30,000 - $18,000 - $12,000 = $700,000.\n2. **Add beginning inventory.** $120,000 + $700,000 = $820,000 of goods available for sale.\n3. **Subtract ending inventory.** $820,000 - $140,000 = $680,000.\n4. **Set aside the rest.** Freight-out of $25,000 is a selling expense, and sales discounts of $9,000 reduce net sales. Neither is part of cost of goods sold.\n\nCost of goods sold: $680,000.\n\nOn the exam, freight-in follows the goods into inventory, while freight-out follows them out to the customer as a selling expense.",
+      "followups": [
+        "What if ending inventory were $160,000 instead?",
+        "Why is ending inventory subtracted rather than added?",
+        "Is freight-out ever part of cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00049.mcq-explain-choices": 1,
+    "MCQ-FAR-00049.mcq-concept": 1,
+    "MCQ-FAR-00049.mcq-steps": 1
+  }
+}

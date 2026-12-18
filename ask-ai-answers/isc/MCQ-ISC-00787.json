@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00787",
+  "hash": "169d491c98ea",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00787.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the report alone cannot support reducing control risk for payroll. Bear Co.'s opinion is conditioned on user entities reconciling payroll registers, and Grizzly stopped doing that in March.\n\n**Grizzly's auditor can rely on the report, since its opinion is unmodified.** An unmodified opinion tells Grizzly's auditor that Bear Co.'s controls achieved the control objectives if user entities applied the CUECs. It says nothing about whether Grizzly applied them. Here the condition failed, so the unmodified opinion does not carry over to Grizzly.\n\n**Bear Co.'s service auditor should modify its opinion for the unperformed CUEC.** The service auditor never evaluated CUECs, and one customer's lapse is not a problem with Bear Co.'s system. Grizzly's failure affects Grizzly's auditor, not Bear Co.'s report, which stays as issued for every other customer.\n\n**Bear Co.'s controls over payroll registers have a deficiency to report.** The gap is at Grizzly, the user entity. Bear Co.'s controls may operate exactly as described; they were designed on the assumption that each user entity reconciles the registers to its own general ledger. A user that skips its part does not create a deficiency at the service organization.\n\n**The report alone cannot support reducing control risk for payroll.** This is the answer. The controls in Bear Co.'s report achieve the related control objective only together with the user entity's reconciliation. Without it, Grizzly's auditor cannot use the report as planned. It obtains other evidence instead, such as more extensive substantive tests of payroll expense.\n\nThe rule behind all four choices: a user auditor relying on a SOC 1® report must obtain evidence that its client performs the CUECs relevant to the audit before it leans on the service organization's controls.",
+      "followups": [
+        "What substantive tests could replace reliance on the report?",
+        "Where in Bear Co.'s report is the CUEC listed?",
+        "Does Bear Co.'s service auditor ever test CUECs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00787.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a CUEC means for the user auditor, not for the service auditor.\n\nThe idea in plain English: Bear Co. processes Grizzly's payroll, but Bear Co. cannot see Grizzly's general ledger. So Bear Co.'s system assumes that each customer reconciles the payroll registers to its own ledger every pay period. That reconciliation is a complementary user entity control (CUEC). Bear Co.'s controls and the customer's reconciliation together achieve the control objective; neither does it alone.\n\nThe rule: a SOC 1® opinion is conditioned on user entities applying the complementary controls assumed in the system's design. So a user auditor who plans to rely on the report must obtain evidence that its client actually performs the CUECs relevant to the audit.\n\nEach party has its own piece:\n\n| Party | Responsibility |\n|---|---|\n| Bear Co. | Its own payroll controls, and listing the CUECs in its description |\n| Bear Co.'s service auditor | Tests Bear Co.'s controls; conditions the opinion on the CUECs without evaluating them |\n| Grizzly | Performs the CUECs, such as the reconciliation |\n| Grizzly's auditor | Obtains evidence that Grizzly performs them before relying on the report |\n\nGrizzly stopped reconciling in March, so for Grizzly the condition in the opinion is not met, and Bear Co.'s controls alone do not achieve the control objective. Bear Co.'s report is unaffected, but Grizzly's auditor cannot use it to reduce control risk as planned. That is why the answer is that the report alone cannot support reducing control risk for payroll. See [The Effect of CUECs on the Report](/isc/soc-engagements/reporting-on-soc-engagements#the-effect-of-cuecs-on-the-report).",
+      "followups": [
+        "Why doesn't Bear Co.'s report change because of Grizzly?",
+        "Do SOC 2® users have to check CUECs too?",
+        "What does \"conditioned\" mean in the opinion's wording?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00787.mcq-explain-choices": 1,
+    "MCQ-ISC-00787.mcq-concept": 1,
+    "MCQ-ISC-00787.mcq-remember": 1
+  }
+}

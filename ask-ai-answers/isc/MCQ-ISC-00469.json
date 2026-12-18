@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00469",
+  "hash": "ab7f3b6ce3e0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00469.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a host-based firewall. Polar wants the laptop itself to refuse incoming connections by IT's rules on any network, and controlling the traffic into and out of one device is exactly what a host-based firewall does.\n\n**Device encryption.** Encryption protects the data stored on a laptop if it is lost or stolen. Polar already has full-disk encryption, and it does nothing about connections reaching a laptop that is running and unlocked on a hotel network.\n\n**Endpoint detection and response (EDR).** EDR monitors a device continuously for suspicious behavior and can respond automatically to what it finds. It watches what happens on the laptop; it does not decide, by rule, which network connections may reach it in the first place.\n\n**Host-based firewall.** This is the answer. A host-based firewall controls the traffic into and out of the individual device. Because it runs on the laptop, IT's rules go wherever the laptop goes, so other devices on a public network cannot connect to it unless the rules allow.\n\n**Antivirus and anti-malware software.** Antivirus detects and removes malicious software using signatures and behavior analysis. It deals with malware that reaches the device, not with filtering incoming connections. Polar already runs it, too.\n\nThe stem's mention that the laptops already have antivirus and full-disk encryption is there to rule those two out: the question asks for the control Polar is missing, not one it has.",
+      "followups": [
+        "How does a host-based firewall differ from a network firewall?",
+        "When would Polar need mobile device management?",
+        "Does EDR replace antivirus software?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00469.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests endpoint security: the controls that protect each device on its own.\n\nA laptop in the office sits behind the corporate network's defenses: its firewalls, its intrusion prevention, its monitoring. A laptop in a hotel lobby has none of that. It shares a network with strangers, so whatever protects it has to travel with it. That is the job of endpoint security, which protects the individual devices (laptops, desktops, phones, and servers) that connect to the network. Each control has its own job:\n\n| Control | Purpose |\n|---|---|\n| Endpoint detection and response (EDR) | Monitors the device for suspicious behavior and can respond automatically |\n| Antivirus and anti-malware | Detects and removes malicious software |\n| Host-based firewall | Controls the traffic into and out of the device |\n| Device encryption | Protects stored data if the device is lost or stolen |\n| Mobile device management (MDM) | Enforces security settings on mobile devices and allows remote wipe |\n\nPolar's requirement has three parts: refuse incoming connections, follow rules IT sets, and do it wherever the laptop is. Only the host-based firewall decides by rule which traffic may reach the device, and because it runs on the laptop itself, its rules apply on every network the laptop joins. Encryption, antivirus, and EDR each protect against something else. So the control that meets Polar's need is a host-based firewall. See [Endpoint Security](/isc/security/mitigation#endpoint-security).",
+      "followups": [
+        "What does EDR do that antivirus does not?",
+        "Should a server have a host-based firewall too?",
+        "How does MDM's remote wipe protect company data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00469.mcq-explain-choices": 1,
+    "MCQ-ISC-00469.mcq-concept": 1,
+    "MCQ-ISC-00469.mcq-remember": 1
+  }
+}

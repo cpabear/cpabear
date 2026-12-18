@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01143",
+  "hash": "16c259b3376f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01143.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Read regulatory reports and minutes through March 6, Year 2.\" Subsequent events occur between the end of the period and the report date, so the procedures that find them look at that window.\n\n**Read internal audit reports issued through December 31, Year 1.** Reading internal audit reports is the right kind of procedure, but this window stops at the end of the period. Subsequent events happen after December 31, so the reading has to continue up to the report date.\n\n**Test how the controls operated in January and February, Year 2.** The opinion covers Year 1. Subsequent event procedures look for events that could significantly affect management's assertion about Year 1, not for evidence about how the controls operated in Year 2.\n\n**Plan to search for new facts for a year after March 6, Year 2.** The service auditor has no duty to look for facts after the report date. If such facts come to its attention, they are subsequently discovered facts, and it acts on them then.\n\n**Read regulatory reports and minutes through March 6, Year 2.** This is the answer. Along with asking management whether it knows of events in the window that could significantly affect its assertion, the service auditor reads internal audit and regulatory reports and minutes up to the report date.\n\n| Window | What it is | Service auditor's duty |\n|---|---|---|\n| January 1 to March 6, Year 2 | Subsequent events | Perform procedures to identify them |\n| After March 6, Year 2 | Subsequently discovered facts | No duty to search; act if they come to light |",
+      "followups": [
+        "How does a subsequent event affect the opinion?",
+        "What if a breach from November is found in January?",
+        "What if management won't disclose a significant later event?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01143.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the service auditor's responsibility for subsequent events and how it differs from its responsibility for subsequently discovered facts.\n\nThe idea: a SOC report is dated weeks or months after the period ends. Things can happen, or come to light, in that gap that users would want to know about, so the service auditor keeps looking until it dates its report. After that, it stops looking.\n\nThe rule: subsequent events occur between the end of the period and the date of the service auditor's report. The service auditor asks management whether it knows of any events in that window that could significantly affect its assertion, and performs other procedures such as reading internal audit and regulatory reports and minutes. Some subsequent events reveal conditions that existed during the period and may change the description or the opinion; others arise after the period and may need disclosure. Subsequently discovered facts become known after the report date; the service auditor has no duty to search for them but acts if they come to its attention.\n\nApplied here: the period ends December 31, Year 1, and the report will be dated March 6, Year 2. Reading regulatory reports and minutes through March 6 covers that window. Reading only through December 31 misses it, testing Year 2 operation addresses the wrong period, and searching after March 6 goes beyond the service auditor's duty.\n\nSee [Subsequent Events and Subsequently Discovered Facts](/isc/soc-engagements/planning-and-performing-soc-engagements#subsequent-events-and-subsequently-discovered-facts) in the chapter.",
+      "followups": [
+        "Which subsequent events change the opinion on the period?",
+        "What must the service auditor do with subsequently discovered facts?",
+        "Do management's representations cover events after the period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01143.mcq-explain-choices": 1,
+    "MCQ-ISC-01143.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00264",
+  "hash": "2b024abcdef6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00264.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000. When an available-for-sale bond's fair value falls below its amortized cost, and Polar neither intends to sell it nor is likely to be required to sell it before recovery, the decline is split: the credit loss goes to net income through an allowance, and the rest goes to OCI.\n\n**$0.** This sends the whole $60,000 decline to OCI, as if every change in an AFS security's fair value bypassed net income. The credit loss portion is the exception: it is recognized in net income through an allowance for credit losses.\n\n**$25,000.** This is the answer. Polar's cash flow analysis attributes $25,000 of the decline to credit losses. That is within the $500,000 - $440,000 = $60,000 by which fair value is below amortized cost, so the whole $25,000 is credit loss expense.\n\n**$35,000.** This is the noncredit portion of the decline, $60,000 - $25,000, caused by the rise in market interest rates. It goes to OCI as an unrealized loss. Choosing it reverses the split.\n\n**$60,000.** This recognizes the entire excess of amortized cost over fair value in net income. That happens only when Polar intends to sell the bonds, or more likely than not will be required to sell them, before it recovers their amortized cost, and the stem rules out both.\n\nThe entry:\n\n```journal\nDec 31, Year 2\nDr. Credit loss expense[x] 25,000\nDr. Unrealized loss on AFS (OCI)[oci] 35,000\nCr. Allowance for credit losses (AFS)[ca] 25,000\nCr. Investment in AFS securities[a] 35,000\n```\n\nThe bonds are reported at their $440,000 fair value.",
+      "followups": [
+        "Why is the allowance capped at the fall in fair value?",
+        "What if Polar intended to sell the bonds?",
+        "How does the $35,000 reach accumulated OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00264.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an available-for-sale debt security handles a decline in value that is partly a credit loss.\n\nAFS bonds are reported at fair value, and ordinary changes in fair value, such as those caused by market interest rates, go to OCI. A credit loss is different: it means Polar does not expect to collect all the cash the bonds promise, so that portion belongs in net income. Under ASC 326-30:\n\n- The credit portion of a decline is recognized in net income through an **allowance for credit losses**.\n- The allowance cannot exceed the amount by which fair value is below amortized cost, because Polar could always sell the bonds at fair value.\n- The remaining, noncredit portion goes to **OCI**.\n- If Polar intended to sell, or more likely than not would be required to sell, before recovering amortized cost, the whole excess would go to net income and no allowance would be recorded.\n\nFor Polar:\n\n| Portion | Amount | Where it goes |\n|---|---:|---|\n| Credit loss | $25,000 | Net income, through the allowance |\n| Rise in market interest rates | 35,000 | OCI |\n| Total decline ($500,000 - $440,000) | $60,000 | |\n\nThe $25,000 is within the $60,000 limit, so all of it is credit loss expense. That is why the answer is $25,000. See [Available-for-Sale Securities](/far/assets/investments#available-for-sale-securities).",
+      "followups": [
+        "What happens if the credit outlook improves next year?",
+        "How would held-to-maturity bonds record this credit loss?",
+        "How are credit losses on trading bonds handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00264.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the decline.** Polar bought the bonds at par in Year 2, so amortized cost is $500,000. Fair value is $440,000: $500,000 - $440,000 = $60,000.\n2. **Check whether all of it goes to net income.** Polar does not intend to sell and is not more likely than not to be required to sell before recovery, so the decline is split rather than recognized in full.\n3. **Take the credit portion.** Polar's cash flow analysis gives $25,000.\n4. **Apply the limit.** The allowance cannot exceed the $60,000 by which fair value is below amortized cost. $25,000 is within it.\n5. **Send the rest to OCI.** $60,000 - $25,000 = $35,000 is an unrealized loss in OCI.\n\nCredit loss expense for Year 2 is $25,000.\n\nOn the exam, read the intent-to-sell sentence first. It decides whether the decline is split or goes to net income in full.",
+      "followups": [
+        "What if the credit loss estimate were $70,000?",
+        "How are the bonds shown on the balance sheet?",
+        "What entry records the credit and noncredit portions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00264.mcq-explain-choices": 1,
+    "MCQ-FAR-00264.mcq-concept": 1,
+    "MCQ-FAR-00264.mcq-steps": 1
+  }
+}

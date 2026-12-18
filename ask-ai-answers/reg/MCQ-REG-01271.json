@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01271",
+  "hash": "d8dc6470aa31",
+  "answers": [
+    {
+      "id": "MCQ-REG-01271.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $159,000. The dividends-received deduction is 50% for ownership under 20%, 65% for 20% to less than 80%, and 100% for 80% or more, and each dividend gets the rate that matches Panda's stake in its payer.\n\n**$100,000.** This applies 50% to all $200,000 of dividends. The 50% rate is only for stakes under 20%. Panda's larger stakes in Bruin and Grizzly earn higher rates.\n\n**$124,000.** This applies 65% to Bruin's dividend: $65,000 + $39,000 + $20,000. Panda owns 85% of Bruin, which puts Bruin in its affiliated group, and dividends from a corporation owned 80% or more are deductible in full.\n\n**$150,000.** This applies 50% to Grizzly's dividend: $100,000 + $30,000 + $20,000. Panda owns 30% of Grizzly, which falls in the band from 20% to less than 80%, so the rate is 65%.\n\n**$159,000.** This is the answer:\n\n| Payer | Panda owns | DRD rate | Dividend | DRD |\n|---|---:|---:|---:|---:|\n| Bruin Co. | 85% | 100% | $100,000 | $100,000 |\n| Grizzly Inc. | 30% | 65% | 60,000 | 39,000 |\n| Den Corp. | 5% | 50% | 40,000 | 20,000 |\n| Total | | | $200,000 | $159,000 |\n\nThe question rules out the taxable income limit, so the tentative amounts are the deduction. Panda has also held each stock for years, so the holding period test is met.",
+      "followups": [
+        "How would the taxable income limit work here?",
+        "What if Panda owned exactly 20% of Den?",
+        "Do REIT dividends qualify for the DRD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01271.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the dividends-received deduction and how its percentage depends on ownership.\n\nThe idea: a corporation's profits are taxed when earned and again when its shareholders receive dividends. If a corporate shareholder were taxed in full on every dividend, profits moving through a chain of corporations would be taxed three or more times. The DRD removes most or all of that extra layer, and the more of the payer a corporation owns, the more it removes.\n\nThe rule, from the chapter:\n\n| Ownership of the paying corporation | DRD |\n|---|---:|\n| Less than 20% | 50% |\n| 20% to less than 80% | 65% |\n| 80% or more (affiliated group) | 100% |\n\nThe 50% and 65% deductions are also limited to that percentage of taxable income before the DRD, unless the full DRD creates or increases an NOL.\n\nApplied to Panda: Bruin is 85% owned, so its $100,000 dividend is deducted in full. Grizzly is 30% owned, so 65% × $60,000 = $39,000. Den is 5% owned, so 50% × $40,000 = $20,000. Panda's taxable income is large, so no limit applies, and the DRD is $159,000. Panda includes the full $200,000 of dividends in gross income and then deducts $159,000, so $41,000 of the dividends is taxed.\n\nSee [Dividends-received deduction](/reg/taxation-of-entities/c-corporation#dividends-received-deduction) for the table and worked examples of the limit.",
+      "followups": [
+        "When does the taxable income limit not apply?",
+        "Which dividends do not qualify for the DRD?",
+        "How long must Panda hold stock to qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01271.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Match each payer to its rate.** Bruin, 85% owned: 100%. Grizzly, 30%: 65%. Den, 5%: 50%.\n2. **Compute Bruin's DRD.** 100% × $100,000 = $100,000.\n3. **Compute Grizzly's DRD.** 65% × $60,000 = $39,000.\n4. **Compute Den's DRD.** 50% × $40,000 = $20,000.\n5. **Check the limit.** The question says taxable income is large enough that the limit does not apply.\n6. **Add.** $100,000 + $39,000 + $20,000 = $159,000.\n\nPanda's DRD is $159,000. On the exam, write the ownership percentage next to each dividend before applying any rate.",
+      "followups": [
+        "What if Panda's taxable income before the DRD were low?",
+        "How much of the dividends is actually taxed?",
+        "What if Panda held the Den shares for only 30 days?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01271.mcq-explain-choices": 1,
+    "MCQ-REG-01271.mcq-concept": 1,
+    "MCQ-REG-01271.mcq-steps": 1
+  }
+}

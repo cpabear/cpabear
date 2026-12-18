@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01656",
+  "hash": "75056adae33e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01656.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,400,000; $10,000,000. The general fund recognizes property taxes only when they are measurable and available, while the government-wide statements recognize them on the full accrual basis, in the year for which they are levied.\n\n**$9,000,000; $10,000,000.** The government-wide amount is right, but the general fund amount treats revenue as if it were on the cash basis. Under modified accrual, taxes collected within 60 days after year-end are available to pay this year's liabilities, so the $400,000 collected early in Year 3 is Year 2 revenue too.\n\n**$9,400,000; $9,400,000.** The general fund amount is right, but this applies the availability test to the government-wide statements as well. Those statements use the economic resources measurement focus and the full accrual basis, so revenue is recognized without regard to whether the cash arrives in time to pay this year's bills.\n\n**$9,400,000; $10,000,000.** This is the answer. The general fund recognizes $9,000,000 + $400,000 = $9,400,000 and reports the other $600,000 as a deferred inflow of resources. The government-wide statements recognize the full $10,000,000 levy, all of which the city expects to collect.\n\n**$10,000,000; $10,000,000.** The government-wide amount is right, but the general fund cannot recognize the $600,000 expected later in Year 3. It is measurable but not available, so the fund reports it as a deferred inflow of resources until it is collected.\n\n| Collection | General fund | Government-wide |\n|---|---|---|\n| During Year 2 | $9,000,000 | $9,000,000 |\n| Within 60 days after year-end | $400,000 | $400,000 |\n| Later in Year 3 | Deferred inflow | $600,000 |\n| Revenue | $9,400,000 | $10,000,000 |",
+      "followups": [
+        "Why does the government-wide statement ignore availability?",
+        "How do the two statements treat accrued interest on bonds?",
+        "How is a bond issuance reported in each?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01656.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between the two measurement focuses and bases of accounting, using property taxes.\n\nThe idea: a governmental fund asks whether resources are available to pay this year's bills, while the government-wide statements ask what the government became entitled to this year, much as a business would.\n\nThe rules:\n\n- **Governmental funds** use the current financial resources measurement focus and the modified accrual basis. Revenue is recognized when it is measurable and available. Here, Bear City treats property taxes as available if they are collected during the year or within 60 days after it.\n- **Government-wide statements** use the economic resources measurement focus and the full accrual basis. Revenue is recognized when earned or, for nonexchange revenues such as property taxes, when the recognition requirements are met: for property taxes, in the year for which they are levied, net of any amount not expected to be collected.\n\nApplied to Bear City: the general fund recognizes the $9,000,000 collected during Year 2 and the $400,000 collected in the first 60 days of Year 3, for $9,400,000. The $600,000 due later in Year 3 is a deferred inflow of resources in the fund. The government-wide statement of activities recognizes the whole $10,000,000 levy as Year 2 revenue.\n\nThe chapter's section on [Measurement Focus and Basis of Accounting](/bar/governmental-financial-statements/government-wide-financial-statements#measurement-focus-and-basis-of-accounting) compares the two treatments item by item.",
+      "followups": [
+        "How is a bond principal payment reported in each?",
+        "Why do governmental funds leave out capital assets?",
+        "How is a net pension liability reported in each?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01656.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **General fund: find the available taxes.** Collected in Year 2 plus collected within 60 days after year-end: $9,000,000 + $400,000 = $9,400,000.\n2. **General fund: defer the rest.** The $600,000 expected later in Year 3 is not available, so it is a deferred inflow of resources, not revenue.\n3. **Government-wide: recognize the levy.** On the full accrual basis, property taxes are revenue of the year for which they are levied, net of amounts not expected to be collected. Bear City expects to collect all of it: $10,000,000.\n4. **Pair the answers in order.** General fund first, government-wide second: $9,400,000; $10,000,000.\n\nOn the exam, check the order of a \"respectively\" question twice: the two amounts are easy to swap.",
+      "followups": [
+        "What would the general fund report as a deferred inflow?",
+        "What if only $300,000 came in within 60 days?",
+        "Does the 60-day rule apply in the government-wide statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01656.mcq-explain-choices": 1,
+    "MCQ-BAR-01656.mcq-concept": 1,
+    "MCQ-BAR-01656.mcq-steps": 1
+  }
+}

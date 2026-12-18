@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01287",
+  "hash": "c014e95d7add",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01287.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is contrary to EI 1000, because she subordinated her judgment. EI 1000, Integrity and Objectivity, requires firm personnel to act with integrity and objectivity, avoid conflicts of interest, and neither knowingly misrepresent facts nor subordinate their judgment to others.\n\n**Acceptable, because the partner is responsible.** The engagement partner does carry responsibility for the audit, but EI 1000 applies to all firm personnel. A senior who reaches a conclusion and then drops it because a supervisor said so has put someone else's judgment in place of her own. Rank does not excuse that.\n\n**Acceptable, because EI 1000 covers only conflicts of interest.** Avoiding conflicts of interest is one requirement in EI 1000, not the whole standard. It also requires integrity and objectivity more broadly, including not knowingly misrepresenting facts and not subordinating judgment.\n\n**Contrary, because she subordinated her judgment.** This is the answer. She concluded that the $2,400,000 warranty reserve needed more support, then signed off on it at the partner's direction without raising the matter further. That is the conduct the standard names.\n\n**Contrary only if management misstated on purpose.** Management's intent does not decide whether the senior met her own obligations. Her breach lies in how she handled her own conclusion, whatever the reserve turns out to be. The mistake is reading EI 1000 as concerned only with deliberate misstatement.\n\nEI 1000 replaces the PCAOB's interim ethics standard, ET 102, and takes effect the same day as the PCAOB's new quality control standard, QC 1000. The partner's time pressure and the size of the reserve do not change the analysis.",
+      "followups": [
+        "Which PCAOB standard did EI 1000 replace?",
+        "Does EI 1000 apply to staff as well as partners?",
+        "How does EI 1000 relate to QC 1000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01287.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests PCAOB EI 1000, Integrity and Objectivity. The idea is simple: an auditor's work is worth something only if the auditor is honest and reaches conclusions on the evidence. Pressure from management, from a client relationship, or from inside the firm cannot be allowed to replace that judgment.\n\nThe rule: EI 1000 requires firm personnel to act with integrity and objectivity, avoid conflicts of interest, and neither knowingly misrepresent facts nor subordinate their judgment to others. It replaces the PCAOB's interim ethics standard (ET 102) and takes effect the same day as QC 1000, the PCAOB's new quality control standard. It applies to firm personnel generally, not only to partners.\n\nApplied to Polar: the senior concluded that the $2,400,000 warranty reserve needed more support than management had given. When the engagement partner told her to accept it, she signed off without raising the matter further. She let another person's judgment override her own, which is what EI 1000 forbids. It does not matter that the partner outranks her, that the partner was under time pressure, or whether management meant to misstate the reserve: the breach is in how she handled her own conclusion.\n\nThe chapter's section on [PCAOB Ethics: EI 1000](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#pcaob-ethics-ei-1000) gives the standard's requirements and its timing.",
+      "followups": [
+        "When does EI 1000 take effect?",
+        "Does EI 1000 cover conflicts of interest too?",
+        "Which interim standard does EI 1000 replace?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01287.mcq-explain-choices": 1,
+    "MCQ-AUD-01287.mcq-concept": 1
+  }
+}

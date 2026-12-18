@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00937",
+  "hash": "c23764fe31c6",
+  "answers": [
+    {
+      "id": "MCQ-REG-00937.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Kodiak recovers nothing, because the CPA's error did not cause the penalties. A negligent CPA is liable only for the losses the breach causes, and no causation is a complete defense.\n\n**Recovers nothing, because the error did not cause the penalties.** This is the answer. The penalties came from late estimated tax payments that Kodiak's controller computed and paid. The CPA had no role in them, so even though the misclassification was a breach, it caused none of the $15,000 loss.\n\n**Recovers nothing, because a $4,000 error is too small to be a breach.** The result is right but the reason is wrong. The standard is reasonable competence, not a dollar threshold, and the facts say a reasonably competent practitioner would have caught the error. There was a breach; the CPA wins on causation, not on the size of the error.\n\n**Recovers $15,000 less its own share of fault.** This applies comparative negligence, which reduces a client's recovery when the client's fault and the CPA's both contributed to the loss. The CPA's error contributed nothing to these penalties, so there is no shared loss to divide. The client's-fault defense is aimed at a client who withheld information or supplied false information, which did not happen here.\n\n**Recovers the full $15,000.** This stops at breach. Negligence requires duty, breach, causation, and damages, and a breach that did not cause the loss does not make the CPA pay for it.\n\nThe defenses map onto the elements of the claim: no breach, no causation, the client's own fault, and the statute of limitations. Match the defense to the element the facts knock out.",
+      "followups": [
+        "What if Kodiak had given the CPA wrong payment figures?",
+        "Can Kodiak recover anything for the misclassification itself?",
+        "How does contributory negligence differ from comparative negligence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00937.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests causation and the defense of no causation. The idea: a CPA who makes a mistake is not liable for every loss the client suffers, only for the losses the mistake produced.\n\nNegligence has four elements: duty, breach, causation, and damages. Causation means the CPA's failure was the proximate cause of the client's loss. A CPA sued by a client typically raises one or more defenses:\n\n- **No breach:** the work met the standard of a reasonably competent practitioner.\n- **No causation:** the loss came from something other than the CPA's work.\n- **The client's own fault:** the client withheld information or supplied false information, which reduces or bars recovery depending on the state.\n- **Statute of limitations:** the claim was filed too late.\n\nHere, the CPA did breach the standard: a reasonably competent practitioner would have caught the misclassified repair. But the $15,000 of penalties came from Kodiak's late estimated tax payments, which its controller computed and paid without the CPA. Nothing the CPA did or failed to do on the return produced those penalties, so causation fails and Kodiak recovers nothing.\n\nFor the exam, look for the link between the error and the loss, not just for an error.\n\nSee [Defenses](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#defenses) and [Negligence](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#negligence) in the chapter.",
+      "followups": [
+        "What does proximate cause mean for a tax preparer?",
+        "When does a client's own fault bar recovery entirely?",
+        "What if the CPA had computed the estimated payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00937.mcq-explain-choices": 1,
+    "MCQ-REG-00937.mcq-concept": 1
+  }
+}

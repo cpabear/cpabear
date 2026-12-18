@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00510",
+  "hash": "bae838e89542",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00510.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 79. The policy covers 480 employees and 40 contractors, or 520 people, and 441 completed the course, so 520 - 441 = 79 did not.\n\n**19.** This relies on the training system's own population: 460 enrolled - 441 completions = 19. The system's report covers only enrolled users, so it misses everyone who was never enrolled: 20 employees and all 40 contractors.\n\n**39.** This compares the completions with HR's roster, 480 - 441 = 39, but leaves out the 40 contractors. The policy covers contractors too, so they belong in the required population.\n\n**60.** This counts only the people never enrolled: 480 - 460 = 20 employees, plus 40 contractors, is 60. It forgets the 19 enrolled users who did not finish.\n\n**79.** This is the answer. Non-completers are the 19 enrolled users who did not finish, plus 20 employees and 40 contractors who were never enrolled: 19 + 20 + 40 = 79. That equals the shortcut, 520 required - 441 completed = 79.\n\nThe fact that all 460 enrolled users are on HR's roster matters: it means no one who has left Kodiak is inflating the enrollment count. Measured properly, completion is 441 ÷ 520, or about 85%, not the 96% the system reports.",
+      "followups": [
+        "What if some enrolled users had already left Kodiak?",
+        "Where does the CPA get the list of contractors?",
+        "Why isn't the training system's report enough on its own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00510.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the population behind a completion rate.\n\nThe idea: a training system's completion report covers only the people enrolled in it. Someone HR never enrolled, or a contractor brought in outside HR, is not late on that report; he or she is not on it at all. So a report can show a high completion rate and still overstate how well the program reaches people.\n\nThe rule: before relying on a completion rate, the CPA tests the population. The CPA obtains an independent list of everyone the policy requires to be trained, usually HR's roster of active employees plus the contractor list kept by procurement or vendor management, and compares it name by name with the training system's enrollment. Anyone required but not enrolled has not completed the training, and anyone enrolled who has left drops out of the count. Completion is the number who completed divided by the number required, not the number enrolled.\n\nApplied to Kodiak:\n\n| Group | Required | Completed | Did not complete |\n|---|---:|---:|---:|\n| Enrolled employees | 460 | 441 | 19 |\n| Employees never enrolled | 20 | 0 | 20 |\n| Contractors, none enrolled | 40 | 0 | 40 |\n| Total | 520 | 441 | 79 |\n\nSo 79 people the policy requires to be trained did not complete it, and true completion is 441 ÷ 520, about 85%, against the 96% the system reports. See [Testing Completion Against the HR Roster](/isc/security/security-testing#testing-completion-against-the-hr-roster).",
+      "followups": [
+        "Is an 85% completion rate an operating deviation?",
+        "How would the CPA treat a former employee still enrolled?",
+        "What recommendation fits contractors never being enrolled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00510.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Build the required population from independent lists.** The policy covers all employees and contractors: 480 on HR's roster + 40 on vendor management's list = 520 people.\n\n2. **Compare enrollment with the required list.** All 460 enrolled users are on HR's roster, so no departed users need to be removed. Employees never enrolled: 480 - 460 = 20. Contractors enrolled: none, so all 40 were never enrolled.\n\n3. **Count enrolled users who did not finish.** 460 enrolled - 441 completed = 19.\n\n4. **Add up the non-completers.** 19 enrolled but not finished + 20 employees never enrolled + 40 contractors never enrolled = 79.\n\n5. **Check with the shortcut.** 520 required - 441 completed = 79. The two methods agree.\n\n6. **Restate the completion rate.** 441 ÷ 520 = about 85%, compared with 441 ÷ 460 = about 96% on the system's report.\n\nThe answer is 79.\n\nExam tip: whenever a question gives a system's report and a separate roster, the denominator is the people required to do something, not the people the system happens to list.",
+      "followups": [
+        "Why must the comparison be done name by name?",
+        "What would the answer be without the contractors?",
+        "Is this the same idea as tracing forward from HR's list?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00510.mcq-explain-choices": 1,
+    "MCQ-ISC-00510.mcq-concept": 1,
+    "MCQ-ISC-00510.mcq-steps": 1
+  }
+}

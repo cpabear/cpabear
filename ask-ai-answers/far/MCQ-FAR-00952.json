@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00952",
+  "hash": "a281210082a0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00952.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $515,000. Additions bought on account are paid when the invoices are paid, so cash paid is the additions adjusted for the change in what Bear owes the dealers.\n\n**$470,000.** This subtracts the $70,000 owed at year-end, $540,000 - $70,000, but leaves out the $45,000 owed at the start of the year. Bear paid that $45,000 in Year 2 on normal 30-day terms, so it is part of the year's cash paid.\n\n**$515,000.** This is the answer. Bear paid the $45,000 it owed at January 1 and $540,000 - $70,000 = $470,000 of this year's purchases: $45,000 + $470,000 = $515,000. Put another way, the additions less the $25,000 increase in the amount owed: $540,000 - $25,000.\n\n**$540,000.** This treats every addition as paid. The $70,000 still owed at year-end will be paid in Year 3.\n\n**$565,000.** This adds the $25,000 increase in the amount owed instead of subtracting it. A rising balance owed means Bear paid less than it bought, not more.\n\nThe $95,000 of depreciation is there to distract: it uses no cash and does not enter the computation of cash paid for property, plant, and equipment.",
+      "followups": [
+        "What if the amount owed had fallen during the year?",
+        "Why does depreciation not affect investing cash flows?",
+        "Where is the $70,000 owed reported on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00952.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between the additions line of a fixed asset rollforward and the cash paid for those additions.\n\nIn plain terms, an asset bought on account is an addition the day it arrives but a cash outflow only when the invoice is paid. So the year's cash paid includes last year's unpaid purchases, which were settled this year, and excludes this year's unpaid purchases, which will be settled next year.\n\nThe rule, as the chapter states it: cash paid for additions is the additions line, less noncash acquisitions, less any increase (or plus any decrease) in payables for PP&E during the year.\n\n| | Amount |\n|---|---:|\n| Additions | $540,000 |\n| Add: owed at January 1, paid this year | 45,000 |\n| Less: owed at December 31, not yet paid | (70,000) |\n| Cash paid for property, plant, and equipment | $515,000 |\n\nThe two middle lines together are the $25,000 increase in the amount owed. Bear acquired no assets for notes or stock, so there is no noncash adjustment.\n\nDepreciation reduces the net book value in the rollforward, but it is not a cash flow and has no place in the investing computation. See [Cash Flows From the Rollforward](/far/accounting-basics/reconciling-inventory-ppe-and-payables#cash-flows-from-the-rollforward).",
+      "followups": [
+        "What if one addition were bought with a note?",
+        "What if Bear had paid cash for every addition?",
+        "How would a trade-in of old equipment be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00952.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with additions.** $540,000, all bought on account.\n2. **Add what was owed at the start of the year.** Bear paid it in Year 2: $540,000 + $45,000 = $585,000.\n3. **Subtract what is still owed at year-end.** It will be paid in Year 3: $585,000 - $70,000 = $515,000.\n4. **Ignore depreciation.** The $95,000 uses no cash.\n\nThe answer is $515,000.\n\nA quick check: the amount owed rose by $25,000, so Bear paid $25,000 less than it bought, and $540,000 - $25,000 = $515,000.\n\nOn the exam, treat payables for equipment like accounts payable for inventory: a rising balance means less cash paid than purchased, and a falling balance means more.",
+      "followups": [
+        "What if Bear owed $30,000 at year-end instead?",
+        "What if Bear owed nothing at January 1?",
+        "Does the order of the adjustments matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00952.mcq-explain-choices": 1,
+    "MCQ-FAR-00952.mcq-concept": 1,
+    "MCQ-FAR-00952.mcq-steps": 1
+  }
+}

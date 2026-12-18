@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01006",
+  "hash": "97b3130cacef",
+  "answers": [
+    {
+      "id": "MCQ-REG-01006.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the lease stands, because it was fair to Grizzly when it was entered into. Under the RMBCA's safe harbor, a director's conflicting interest transaction cannot be set aside because of the director's interest if any one of three conditions is met, and fairness is one of them.\n\n**Set aside, because the qualified directors did not approve.** It is true that director approval fails here. Hal's own vote does not count, and without it the four qualified directors split 2 to 2, so a majority did not approve. The mistake is stopping there. The safe harbor needs only one of its three conditions, and the lease meets the third.\n\n**Stands, because it was fair to Grizzly.** This is the answer. The rent matches what other tenants pay for similar space, an independent appraisal confirms it, and the other terms are standard. A lease on those terms was fair to Grizzly when it was entered into, so it cannot be set aside because of Hal's interest.\n\n**Set aside, because the shareholders never voted.** Approval by a majority of the votes cast by qualified shares is one route into the safe harbor, not a requirement for every conflicting interest transaction. A fair transaction is protected without any vote.\n\n**Stands, because a majority of the full board approved.** The vote was 3 to 2, but one of the three was Hal. The interested director's vote does not count, so this approval, standing alone, would not protect the lease. The right reason for the result is fairness, not the board vote.\n\n| Condition | Met? |\n|---|---|\n| Majority of qualified directors, after disclosure | No, 2 to 2 |\n| Majority of votes cast by qualified shares, after disclosure | No vote taken |\n| Fair to Grizzly when entered into | Yes |",
+      "followups": [
+        "What if the rent had been 20% above market?",
+        "Which shares count as qualified shares?",
+        "Why doesn't the business judgment rule cover Hal's vote?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01006.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the RMBCA's safe harbor for a director's conflicting interest transaction. The idea is that a deal between a corporation and one of its directors is not bad in itself; a corporation may benefit from leasing a building a director owns. The law worries that the director used the position to get a deal the corporation should not have made, and it lets the deal stand when there is good reason to trust it.\n\nThe rule: the transaction cannot be set aside, and the director cannot be made to pay damages, because of the director's interest if **any one** of these is true:\n\n1. A majority of the **qualified directors** who voted approved it after the director disclosed the conflict and all material facts.\n2. A majority of the votes cast by **qualified shares** approved it after the same disclosure.\n3. The transaction was **fair** to the corporation when it was entered into.\n\nThe interested director's own vote, and any approval given without full disclosure, do not count.\n\nApplied to Grizzly: Hal disclosed fully, but without his vote the four qualified directors split 2 to 2, so the first route fails, and the shareholders never voted, so the second route was not used. The third route carries the deal: market rent confirmed by an independent appraisal, on standard terms, is fair to Grizzly. The lease stands.\n\nSee [Conflict-of-Interest Transactions](/reg/business-law/business-structures#conflict-of-interest-transactions).",
+      "followups": [
+        "What if Hal had hidden his ownership from the board?",
+        "What remedy does Grizzly have if the lease was unfair?",
+        "How many qualified directors must vote for approval?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01006.mcq-explain-choices": 1,
+    "MCQ-REG-01006.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00779",
+  "hash": "d45cccb447a2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00779.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The tags are embedded in the same HTML document that people read.\" That is what Inline XBRL means.\n\n**The tags are embedded in the same HTML document that people read.** This is the answer. Inline XBRL places the tags directly in the HTML filing, so Polar files one document that people read in a browser and software reads through its tags. Before Inline XBRL, a filer submitted a human-readable filing plus a separate XBRL exhibit.\n\n**Polar tags its financial statements but not its notes or cover page.** The SEC requires tagging of all three: the financial statements, the notes, and the cover page.\n\n**The tags come from a U.S. GAAP taxonomy that the SEC maintains.** The U.S. GAAP Financial Reporting Taxonomy is maintained by the FASB. The SEC requires filers to use it but does not maintain it.\n\n**The auditor's opinion on the financial statements covers the tags.** XBRL tagging is not covered by the auditor's opinion on the financial statements. The opinion is on the statements themselves, not on how they are tagged.",
+      "followups": [
+        "What happens when no standard taxonomy element fits?",
+        "What is a taxonomy in XBRL?",
+        "Why does XBRL make filings easier to compare?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00779.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what XBRL is and the key features of the SEC's tagging requirement.\n\nThe idea: a financial statement in HTML is easy for a person to read but hard for software, which sees only text. XBRL (eXtensible Business Reporting Language), an open, XML-based standard, attaches a tag to each amount that tells software what it is, such as Revenues or Assets. Tagged data are easier to find, compare across companies, and analyze, and nobody has to rekey the numbers by hand.\n\nThe key characteristics:\n\n| Feature | Rule |\n|---|---|\n| What is tagged | The financial statements, the notes, and the cover page |\n| Format | Inline XBRL: the tags sit in the HTML filing itself |\n| Source of tags | The U.S. GAAP Financial Reporting Taxonomy, maintained by the FASB |\n| Missing concepts | An extension element, used only when no standard element fits |\n| Assurance | Not covered by the auditor's opinion on the financial statements |\n\nInline XBRL is the feature this question turns on. Because the tags are embedded in the document people read, one filing serves both audiences: a person in a browser and software reading the tags. That is why the answer is that the tags are embedded in the same HTML document that people read. See [XBRL](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#xbrl).",
+      "followups": [
+        "What did filers submit before Inline XBRL?",
+        "What are dimensions in the taxonomy?",
+        "Who maintains the U.S. GAAP Financial Reporting Taxonomy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00779.mcq-explain-choices": 1,
+    "MCQ-BAR-00779.mcq-concept": 1,
+    "MCQ-BAR-00779.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01201",
+  "hash": "243c44a4afe4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01201.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the entry that reads \"Exception noted. For 1 of the 4 quarters tested, no restore test was performed. Inquiry indicated the engineer was on leave.\" A results entry states facts: what was tested, what went wrong, and why, as learned through inquiry.\n\n**Exception noted, 1 of the 4 quarters, engineer on leave.** This is the answer. It gives the extent of testing (all 4 quarters), the number and nature of the deviation (one quarter with no restore test), and the cause the service auditor learned through inquiry. Everything in it is fact, written in the service auditor's voice.\n\n**Minor exception noted.** \"Minor\" is a judgment that minimizes the deviation, and the entry gives no count of the quarters tested. Readers need the facts to weigh the exception themselves; significance is decided in the opinion.\n\n**Exception noted, but the August exercise covered that quarter.** The annual exercise is why the service auditor concluded that A1.3 was met, and that conclusion belongs only in the opinion. Saying in the results that another control made up for the miss mixes a conclusion into a statement of facts.\n\n**Exception noted, and a backup engineer has since been named.** Naming a backup engineer is management's fix, its own statement about what it did afterward. It does not change what happened during the period, so it belongs in management's response, in the other information section. This entry also omits the number of quarters tested.\n\n| What it says | Where it belongs |\n|---|---|\n| Quarters tested, the missed test, its cause | Results |\n| A1.3 was met because of the annual exercise | Opinion |\n| A backup engineer is now named | Management's response |",
+      "followups": [
+        "Why is A1.3 still met despite the missed quarter?",
+        "What would management's response in other information say?",
+        "Does the service auditor read management's response for consistency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01201.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a test result is written when a control had a deviation but the criterion was still met.\n\nThe idea: the results column tells readers exactly what the service auditor found, so they can judge it themselves. Conclusions and excuses go elsewhere.\n\nThe rule: with deviations, the results state the extent of testing, including the number of items tested, and the number and nature of the deviations, and it helps to give the cause where the service auditor has identified it. The entry does not call the exception minor, does not say that another control made up for it, and does not say the process has been fixed. Whether the criterion was met appears only in the opinion, and management's explanations and fixes go in its response, in a separate other information section.\n\nApplied to Panda: the quarterly restore test was skipped for July to September while the responsible engineer was on leave. The service auditor inspected all 4 quarters, so the entry reports 1 of 4 with no restore test and the cause from inquiry. The August disaster recovery exercise, which is in the description and was tested and found effective, restored all production databases in the same quarter, so A1.3 was met; that conclusion appears in the opinion. The new backup engineer is Panda's remediation, for management's response.\n\nThe chapter shows the full entry for Polar Inc. in [Case 2: Availability](/isc/soc-engagements/soc-2-control-cases#case-2-availability).",
+      "followups": [
+        "Why could the annual exercise stand in for the missed test?",
+        "What if nothing else had tested recovery that quarter?",
+        "How many quarters does the methodology normally sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01201.mcq-explain-choices": 1,
+    "MCQ-ISC-01201.mcq-concept": 1
+  }
+}

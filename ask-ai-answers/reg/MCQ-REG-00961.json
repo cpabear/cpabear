@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00961",
+  "hash": "fe73dad5d138",
+  "answers": [
+    {
+      "id": "MCQ-REG-00961.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the promise to pay the uncle's unpaid $6,000 of rent out of her own savings. An executor's promise to pay the estate's debts from the executor's own funds is one of the MY LEGS contracts that need a signed writing.\n\n**Lawyer's fee from the estate's funds.** The executor category covers only a promise to answer for the estate's debts personally, from the executor's own funds. Paying the estate's lawyer out of the estate's money is part of Dana's job as executor, not a personal promise, so no writing is needed.\n\n**Painter for $4,000 within a month.** This is a contract for services that can be performed within a year, so neither the one-year rule nor the goods rule applies. The $500 threshold is for sales of goods only.\n\n**The uncle's rent from her own savings.** This is the answer. The rent is a debt of the estate, and Dana promised to pay it from her own money. That is the E in MY LEGS, so the oral promise is unenforceable unless evidenced by a writing signed by Dana, the party against whom enforcement would be sought.\n\n**Lawn mower for $400.** A sale of goods needs a writing only at $500 or more. A used mower sold for $400 is below the threshold.\n\nThe key distinction is whose money. An executor who pays the estate's debts from the estate is doing her job; one who promises to pay them from her own pocket is answering for another's debt, and the Statute of Frauds asks for a writing.",
+      "followups": [
+        "Does a prenuptial agreement need to be in writing?",
+        "Who must sign the writing under the Statute of Frauds?",
+        "What is the main purpose rule for surety promises?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00961.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which contracts fall within the Statute of Frauds.\n\nThe idea: most contracts may be oral. A short list of contracts are unenforceable unless evidenced by a **writing signed by the party against whom enforcement is sought**.\n\nThe rule, remembered as **MY LEGS**:\n\n- **M**arriage: promises made in consideration of marriage\n- **Y**ear: contracts that cannot be performed within one year from the date they are made\n- **L**and: contracts to sell or transfer an interest in real property\n- **E**xecutor: an executor's promise to pay the estate's debts from the executor's own funds\n- **G**oods: sales of goods for $500 or more\n- **S**urety: a promise to pay the debt of another person\n\nApplied here: Dana's promise to pay her uncle's $6,000 of unpaid rent from her own savings is an executor's promise to pay an estate debt personally, so it needs a writing signed by Dana. Paying the lawyer from estate funds is not a personal promise. The painting is a service finished within a month. The lawn mower is goods, but for less than $500. Only the rent promise is unenforceable as an oral promise.\n\nSee [The Statute of Frauds](/reg/business-law/contracts#the-statute-of-frauds) for the full table and how the one-year rule works.",
+      "followups": [
+        "Does a lifetime employment contract need a writing?",
+        "When can an oral land contract be enforced?",
+        "Is a writing signed by only one party enough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00961.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Use **MY LEGS**, the contracts that need a signed writing: **M**arriage, **Y**ear (cannot be performed within one year), **L**and, **E**xecutor (paying the estate's debts from the executor's own funds), **G**oods of $500 or more, and **S**urety (paying another's debt).\n\nFor the E, ask one question: whose money? An executor paying estate debts from the estate is just doing the job, so no writing is needed. An executor promising to pay them from her own savings is answering for the estate's debt, so the promise needs a writing. That is Dana's promise about the uncle's rent.",
+      "followups": [
+        "What does the main purpose rule do to the surety category?",
+        "How does the one-year rule treat a contract \"for life\"?",
+        "Whose signature does the writing need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00961.mcq-explain-choices": 1,
+    "MCQ-REG-00961.mcq-concept": 1,
+    "MCQ-REG-00961.mcq-remember": 1
+  }
+}

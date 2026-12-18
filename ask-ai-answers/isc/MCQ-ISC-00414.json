@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00414",
+  "hash": "c287b6403c89",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00414.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is alignment goals, such as managed I&T-related risk. In COBIT 2019's goals cascade, enterprise goals translate into alignment goals, which state what I&T must deliver to support the business. The alignment goals then guide which governance and management objectives to emphasize.\n\n**Alignment goals, such as managed I&T-related risk.** This is the answer. Polar's board has ranked managed business risk, one of COBIT's 13 enterprise goals, as its most important. The next step down translates it into goals for I&T, such as managed I&T-related risk. From there, the CIO can see which objectives deserve the most attention.\n\n**Stakeholder drivers and needs, such as new regulations.** Drivers and needs start the cascade; they come before enterprise goals, not after. Polar has already moved past this step by ranking its enterprise goals. Going back to it would run the cascade in reverse.\n\n**Focus areas, such as cybersecurity and cloud computing.** Focus areas are topics addressed by collections of objectives and components. They are a separate way of adapting COBIT, not a step in the goals cascade.\n\n**Components, such as processes and organizational structures.** Components are what an enterprise uses to build its governance system and achieve its objectives. The cascade runs from needs to goals to objectives, and the step between enterprise goals and objectives is alignment goals.\n\nPolar's mix of in-house staff and cloud services is there to distract. It reflects a design factor, the sourcing model for IT, and does not change the order of the cascade.",
+      "followups": [
+        "What are the four steps of the goals cascade?",
+        "How are enterprise goals organized in COBIT?",
+        "Which objective would a compliance goal point to?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00414.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests COBIT 2019's goals cascade: how an enterprise moves from broad stakeholder needs to the specific objectives it should emphasize.\n\nThe idea: a need such as \"grow without breaking the law\" is too broad to tell an enterprise which of COBIT's 40 objectives matter most. The cascade narrows it in steps, first into business terms and then into technology terms.\n\n1. **Stakeholder drivers and needs.** Changes in strategy, regulation, or technology shape what stakeholders need.\n2. **Enterprise goals.** The needs become goals for the business. COBIT defines 13, organized by the four balanced scorecard dimensions (financial, customer, internal, and growth), such as managed business risk.\n3. **Alignment goals.** The enterprise goals become goals for I&T, stating what I&T must deliver to support the business. COBIT defines 13 of these too, such as managed I&T-related risk.\n4. **Governance and management objectives.** The enterprise gives priority to the objectives that serve its most important alignment goals.\n\nEnterprise goals are also one of the 11 design factors, so the cascade is one way an enterprise tailors its governance system.\n\nPolar's board has finished step 2 by ranking managed business risk first. The next translation is step 3: what must I&T deliver to support managed business risk? An alignment goal such as managed I&T-related risk. Only after that does the CIO choose which objectives to emphasize. See [The Goals Cascade](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#the-goals-cascade).",
+      "followups": [
+        "How does Bear Co.'s compliance example run through the cascade?",
+        "What drivers can start the cascade?",
+        "How do focus areas differ from the cascade?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00414.mcq-explain-choices": 1,
+    "MCQ-ISC-00414.mcq-concept": 1,
+    "MCQ-ISC-00414.mcq-remember": 1
+  }
+}

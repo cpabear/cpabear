@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00334",
+  "hash": "c506d95255b5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00334.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is share. A forward contract with the bank passes the effect of currency movements to a counterparty, and COSO lists hedging, with insurance and outsourcing, as ways to share a risk.\n\n**Accept.** Accepting means taking no action because the risk is already within appetite. Kodiak acted precisely because a sharp rise in the Canadian dollar could push the order's cost beyond the CFO's tolerance.\n\n**Avoid.** Avoiding means exiting the activity that creates the risk, such as buying from a domestic supplier instead. Kodiak kept the Canadian purchase, so it still owes 5,000,000 Canadian dollars.\n\n**Reduce.** Reducing means acting to lower a risk's likelihood or impact, usually inside the entity: strengthening controls or adding suppliers, for example. The forward does limit Kodiak's exposure, which makes this choice tempting, but it does so by moving the risk to another party, and COSO classifies hedging as sharing.\n\n**Share.** This is the answer. The bank takes the other side of the exchange at a fixed rate. If the Canadian dollar rises, the bank bears the cost; if it falls, Kodiak gives up the saving. The risk has not disappeared; the bank carries it. What Kodiak keeps is the residual risk, which the hedge brings back within its tolerance.",
+      "followups": [
+        "How would buying from a domestic supplier be avoidance?",
+        "What residual risk remains after the forward contract?",
+        "Is buying insurance also a share response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00334.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests COSO's five risk responses, and in particular where hedging fits among them.\n\nOnce a risk is assessed, management chooses a response that brings the residual risk within its appetite:\n\n| Response | What the entity does |\n|---|---|\n| Accept | Takes no action, because the risk is within appetite |\n| Avoid | Exits the activity that creates the risk |\n| Pursue | Accepts more risk to achieve better performance |\n| Reduce | Acts to lower the likelihood or impact |\n| Share | Transfers part of the risk to another party |\n\nSharing usually means insurance, hedging, or outsourcing. The risk does not vanish: a counterparty bears it in exchange for a premium or fee, or, in a forward contract, the gain the entity gives up if the rate moves in its favor.\n\nKodiak owes 5,000,000 Canadian dollars in six months. If the Canadian dollar rises, the order costs more in U.S. dollars, beyond the CFO's tolerance. Kodiak keeps the purchase, so it has not avoided the risk, and it has acted, so it has not accepted it. The forward contract fixes the rate by having the bank take the other side of the exchange, which transfers the currency risk to the bank. That is sharing. See [Risk Responses](/bar/business-analysis-prospective/risk-management#risk-responses).",
+      "followups": [
+        "When would COSO's pursue response fit?",
+        "What does Kodiak give up by using a forward?",
+        "How would a currency option differ from the forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00334.mcq-explain-choices": 1,
+    "MCQ-BAR-00334.mcq-concept": 1,
+    "MCQ-BAR-00334.mcq-remember": 1
+  }
+}

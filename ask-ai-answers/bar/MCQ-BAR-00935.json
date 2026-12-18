@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00935",
+  "hash": "bcfd383d50e6",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00935.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $26,000,000: ending net position less the year's net increase. ($30,000,000 - $600,000) - ($7,500,000 - $4,100,000) = $29,400,000 - $3,400,000 = $26,000,000.\n\n**$21,900,000.** This subtracts the year's additions from ending net position but does not add back the deductions: $29,400,000 - $7,500,000 = $21,900,000. Beginning net position is ending net position less the net increase of $3,400,000.\n\n**$26,000,000.** This is the answer. The two statements tie: beginning net position plus the net increase equals ending net position on the statement of fiduciary net position.\n\n**$26,600,000.** This starts from total assets: $30,000,000 - $3,400,000 = $26,600,000. Ending net position is assets less the $600,000 of liabilities, $29,400,000.\n\n**$32,800,000.** This adds the net increase to ending net position instead of subtracting it: $29,400,000 + $3,400,000 = $32,800,000.\n\nThe investments' $25,000,000 cost is there to distract. Total assets already include the investments at fair value, so no adjustment is needed.",
+      "followups": [
+        "How would a fair value decline affect the answer?",
+        "What would the statement of changes show at the bottom?",
+        "Why are the investments carried at fair value here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00935.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the two fiduciary statements tie together.\n\nThe idea: the statement of changes in fiduciary net position explains how net position moved during the year. It ends with the net increase or decrease, adds beginning net position, and arrives at ending net position, which must equal net position on the statement of fiduciary net position. Because the two statements tie, any one missing figure can be solved for.\n\nBeginning net position + additions - deductions = ending net position = assets - liabilities.\n\nFor Bear City's OPEB trust fund:\n\n| | Amount |\n|---|--:|\n| Total assets, June 30, Year 2 | $30,000,000 |\n| Less: total liabilities | (600,000) |\n| Net position restricted for OPEB, June 30, Year 2 | $29,400,000 |\n| Less: net increase ($7,500,000 - $4,100,000) | (3,400,000) |\n| Net position restricted for OPEB, July 1, Year 1 | $26,000,000 |\n\nTotal assets already include the investments at fair value, $28,000,000, so the $25,000,000 cost plays no part. See [Statement of Changes in Fiduciary Net Position](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#statement-of-changes-in-fiduciary-net-position).",
+      "followups": [
+        "What would a net decrease do to the calculation?",
+        "Which items count as OPEB fund additions?",
+        "How is ending net position labeled for a pension plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00935.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find ending net position.** Total assets $30,000,000 - total liabilities $600,000 = $29,400,000. The investments are already at fair value.\n2. **Find the net increase.** Additions $7,500,000 - deductions $4,100,000 = $3,400,000.\n3. **Work backward.** Beginning + net increase = ending, so beginning = $29,400,000 - $3,400,000 = $26,000,000.\n4. **Check forward.** $26,000,000 + $7,500,000 - $4,100,000 = $29,400,000.\n\nThe answer is $26,000,000.\n\nOn the exam, write the rollforward as one line and solve for the blank: beginning + additions - deductions = assets - liabilities.",
+      "followups": [
+        "What if deductions had exceeded additions?",
+        "What if liabilities had been $1,000,000 instead?",
+        "What are typical deductions for an OPEB trust fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00935.mcq-explain-choices": 1,
+    "MCQ-BAR-00935.mcq-concept": 1,
+    "MCQ-BAR-00935.mcq-steps": 1
+  }
+}

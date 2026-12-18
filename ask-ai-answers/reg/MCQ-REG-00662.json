@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00662",
+  "hash": "6c32e658f408",
+  "answers": [
+    {
+      "id": "MCQ-REG-00662.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($20,000); $70,000. Column (d) holds the tax deduction, which for bad debts is the $70,000 of specific accounts written off. The $20,000 by which that falls short of the $90,000 book expense is a temporary difference, so it goes in column (b) as a negative amount.\n\n**($20,000); $70,000.** This is the answer. Column (a) is $90,000, column (b) is ($20,000), column (c) is $0, and $90,000 - $20,000 + $0 = $70,000 in column (d).\n\n**$0; $70,000.** This gets the deduction right but puts the $20,000 in column (c), as if it were permanent. The rest of the allowance becomes deductible when those accounts are written off in later years, so the difference reverses. It is temporary and belongs in column (b).\n\n**$0; $90,000.** This deducts the book expense. For tax, a bad debt is deductible only when a specific account is written off, so the allowance method's estimate is not deductible, and column (d) is limited to the $70,000 written off.\n\n**$20,000; $110,000.** This gets the size right and the sign wrong: $90,000 + $20,000 = $110,000. In Part III, expenses are entered as positive amounts, so a difference that makes the tax deduction smaller than the book expense is negative.\n\nA corporation filing Schedule M-1 instead would simply add back the same $20,000.",
+      "followups": [
+        "What if write-offs had exceeded the book expense?",
+        "Does this difference create a deferred tax asset?",
+        "Where would the nondeductible half of meals go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00662.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how Schedule M-3 reports a single expense line. Unlike Schedule M-1, which shows only the net adjustment, Schedule M-3 splits every line into four columns:\n\n| Column | Holds | Polar's bad debt line |\n|---|---|---:|\n| (a) | Expense per the income statement | $90,000 |\n| (b) | Temporary difference | (20,000) |\n| (c) | Permanent difference | 0 |\n| (d) | Deduction per the tax return | 70,000 |\n\nColumn (a) + column (b) + column (c) = column (d).\n\nTwo rules fill in the line. First, the substance: on the books, the allowance method records an estimated expense; for tax, a bad debt is deductible only when a specific account is written off. So column (d) is the $70,000 written off. The $20,000 gap reverses when the remaining accounts are written off, so it is temporary and goes in column (b), not (c).\n\nSecond, the sign: Part III enters expenses as positive amounts, so a difference that makes the tax deduction smaller than the book expense is negative. Here the deduction is $20,000 smaller, so column (b) is ($20,000). See [Schedule M-3 Format](/reg/taxation-of-entities/book-tax-differences#schedule-m-3-format).",
+      "followups": [
+        "How would a nondeductible fine fill in the four columns?",
+        "When must a corporation file Schedule M-3?",
+        "How is book bad debt expense found from the allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00662.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Column (a): the book expense.** $90,000, from the income statement.\n2. **Column (d): the tax deduction.** Bad debts are deductible only when written off: $70,000.\n3. **Measure the difference.** $70,000 - $90,000 = ($20,000). It is negative because the tax deduction is smaller than the book expense.\n4. **Classify it.** The rest of the allowance becomes deductible when those accounts are written off, so the difference reverses: column (b) is ($20,000), and column (c) is $0.\n5. **Check the line.** $90,000 - $20,000 + $0 = $70,000.\n6. **Answer in the order asked.** Column (b), then column (d): ($20,000); $70,000.\n\nOn the exam, fill in columns (a) and (d) first. The difference is then (d) minus (a), which gives both its size and its sign; the only judgment left is whether it is temporary or permanent.",
+      "followups": [
+        "What would Polar's Schedule M-1 show for this line?",
+        "What if the difference were permanent instead?",
+        "How does warranty expense compare on Schedule M-3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00662.mcq-explain-choices": 1,
+    "MCQ-REG-00662.mcq-concept": 1,
+    "MCQ-REG-00662.mcq-steps": 1
+  }
+}

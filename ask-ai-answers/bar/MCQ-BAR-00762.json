@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00762",
+  "hash": "64c8bf9afb6d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00762.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $176,723; $166,514. Both start from the same present value of payments, $40,000 × 3.992710 = $159,708. Kodiak adds the full $25,000 guarantee, $25,000 × 0.680583 = $17,015. Sloth adds only the $10,000 it expects to owe, $10,000 × 0.680583 = $6,806.\n\n**$166,514; $166,514.** This has Kodiak include only the $10,000 shortfall Sloth expects to pay, as a lessee does. The lessor's lease receivable includes the full $25,000 guaranteed residual, because Kodiak expects to end up with $25,000 one way or another.\n\n**$169,917; $166,514.** This has Kodiak include the $15,000 expected value of the equipment instead of the $25,000 guarantee: $159,708 + $15,000 × 0.680583 = $159,708 + $10,209 = $169,917. Kodiak expects $15,000 from the equipment plus $10,000 from Sloth, $25,000 in total, all of it guaranteed.\n\n**$176,723; $166,514.** This is the answer. Kodiak: $159,708 + $17,015 = $176,723. Sloth: $159,708 + $6,806 = $166,514.\n\n**$176,723; $176,723.** This has Sloth include the full guarantee in its liability. A lessee's lease payments include only the amount probable of being owed under a residual value guarantee: $25,000 - $15,000 = $10,000.\n\nThe eight-year economic life matters for classification, not for these measurements.",
+      "followups": [
+        "Why is the difference exactly the PV of $15,000?",
+        "Which guarantee amount does Sloth use for classification?",
+        "What if both expected the equipment to be worth $30,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00762.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a residual value guarantee enters the lessor's and the lessee's numbers differently.\n\nThe idea: each party records what it expects to receive or pay. Kodiak expects to end the lease with $25,000 of value: whatever the equipment is worth, plus Sloth's top-up to $25,000. Sloth expects to hand back equipment worth $15,000 and pay the $10,000 difference; the equipment's own value is not something Sloth pays.\n\nThe rule: the lessor includes the **full guaranteed amount** in its lease receivable. The lessee includes in its lease payments only the amount **probable of being owed** under the guarantee. For classification, though, the lessee's present value test counts the full guaranteed amount, as the lessor's does.\n\n| Party | Residual amount included | Present value | Receivable or liability |\n|---|--:|--:|--:|\n| Kodiak (lessor) | $25,000 guaranteed | $17,015 | $159,708 + $17,015 = $176,723 |\n| Sloth (lessee) | $10,000 expected shortfall | $6,806 | $159,708 + $6,806 = $166,514 |\n\nThe $10,209 difference, $176,723 - $166,514, is the present value of the $15,000 the equipment itself is expected to be worth: Kodiak expects to recover it from the equipment, and Sloth does not expect to pay it. See [Residual Value Guarantees: Lessee Versus Lessor](/bar/technical-accounting-combinations-and-reporting/leases#residual-value-guarantees-lessee-versus-lessor).",
+      "followups": [
+        "What if the guarantee came from an insurer instead?",
+        "Does Kodiak record an unguaranteed residual asset here?",
+        "What if Sloth expected to owe nothing under the guarantee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00762.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Discount the payments (both parties).** $40,000 × 3.992710 = $159,708.\n2. **Kodiak's residual amount.** The full guarantee, $25,000: $25,000 × 0.680583 = $17,015.\n3. **Kodiak's lease receivable.** $159,708 + $17,015 = $176,723.\n4. **Sloth's residual amount.** Only what it expects to owe: $25,000 guaranteed - $15,000 expected value = $10,000. $10,000 × 0.680583 = $6,806.\n5. **Sloth's lease liability.** $159,708 + $6,806 = $166,514.\n6. **Check the gap.** $176,723 - $166,514 = $10,209, which equals $15,000 × 0.680583, the present value of the equipment's expected value.\n\nThe answer is $176,723; $166,514.\n\nOn the exam, a \"respectively\" question about a guarantee usually wants two different numbers. Compute the lessor's with the full guarantee and the lessee's with the shortfall.",
+      "followups": [
+        "What if the equipment were expected to be worth $25,000?",
+        "How much interest does Kodiak earn in Year 1?",
+        "What is Sloth's right-of-use asset at commencement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00762.mcq-explain-choices": 1,
+    "MCQ-BAR-00762.mcq-concept": 1,
+    "MCQ-BAR-00762.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01841",
+  "hash": "ff59bc4e184a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01841.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a description of the limitations on its usefulness. Kodiak's presentation rests on a hypothetical assumption, a contract management does not expect to win, so it is a projection, and a projection must identify its hypothetical assumptions and describe the limitations on its usefulness.\n\n**A compilation report that disclaims any assurance.** AR-C 70 governs the preparation of prospective information just as it governs historical statements, and a preparation engagement ends in no report. The statement on each page that no assurance is provided takes the report's place. A compilation report comes only from a compilation.\n\n**The CPA's assurance that the assumptions are reasonable.** An opinion on whether the assumptions provide a reasonable basis would come from an examination under the attestation standards. A preparation engagement provides no assurance of any kind, on the assumptions or on anything else.\n\n**A description of the limitations on its usefulness.** This is the answer. Beyond the summary of significant assumptions that every prospective presentation needs, a projection must identify the hypothetical assumptions (here, winning the $6,000,000 contract) and describe the limitations on the usefulness of the presentation, since it rests on something that may never happen.\n\n**A statement that the CPA is not independent.** The CPA's spouse is Kodiak's controller, so the CPA is not independent. But independence is not required in a preparation engagement, and a lack of it is never disclosed. A statement that the accountant is not independent belongs in a compilation report.",
+      "followups": [
+        "How would the requirements differ if this were a forecast?",
+        "Can the CPA leave out the summary of significant assumptions?",
+        "What makes a presentation a projection rather than a forecast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01841.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the preparation of prospective financial information under AR-C 70, and the difference between a forecast and a projection.\n\nThe idea: since SSARS 23, AR-C 70 covers budgets, forecasts, and projections as well as historical statements. Most of the rules carry over: no report, no assurance, no independence requirement, and a no-assurance statement on each page. Disclosure is different, because no reader can make sense of a forecast without knowing what it assumes.\n\nThe rule: a forecast presents the results management expects. A projection presents the results that would follow from one or more hypothetical assumptions, the \"what if\" case. The accountant may not prepare prospective financial information that leaves out the summary of significant assumptions. A projection must also identify the hypothetical assumptions and describe the limitations on the usefulness of the presentation.\n\nApplied to Kodiak: management does not expect to win the contract, so a presentation built on winning it is a projection, not a forecast. It already includes the summary of significant assumptions and the no-assurance statement on each page. It must also identify winning the contract as the hypothetical assumption and warn that, because it rests on an event that may not happen, it is not a presentation of expected results and may not be useful for other purposes. The CPA's spouse being Kodiak's controller does not matter, since independence is not required.\n\nSee [Preparing Prospective Financial Information](/aud/attestation-and-review-engagements/accounting-and-review-services#preparing-prospective-financial-information).",
+      "followups": [
+        "What should the CPA do if Kodiak refuses these disclosures?",
+        "Does a budget follow the same preparation rules?",
+        "Which assumptions belong in the summary of significant assumptions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01841.mcq-explain-choices": 1,
+    "MCQ-AUD-01841.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01104",
+  "hash": "ffaf6dccfc9f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01104.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Single; the joint returns are amended.\" An annulment holds that no valid marriage ever existed, so Kate is unmarried from the start, not just from the year of the decree.\n\n**Married filing separately; the joint returns stand.** This treats Kate as married because she was married for most of 2026. Marital status is tested on December 31, and on that date Kate is unmarried. The annulment also reaches back to the earlier years, so the joint returns cannot stand.\n\n**Single; the joint returns stand.** This gets the 2026 status right but treats the annulment like a divorce. A divorce makes a taxpayer unmarried only for the year it becomes final and the years after, so earlier joint returns stay as filed. An annulment is different: the marriage never existed, so the 2024 and 2025 joint returns were filed by two people who were never married.\n\n**Single; the joint returns are amended.** This is the answer. Kate is unmarried on December 31, 2026, and has no dependents, so single is her only status. The joint returns for 2024 and 2025 must be amended.\n\n**Head of household; the joint returns are amended.** The second half is right, but being unmarried is only one of the three head of household tests. Kate also needs a qualifying person in her home, and she has no dependents.\n\n| Event | Effect on marital status |\n|---|---|\n| Divorce final by December 31 | Unmarried for that year; earlier joint returns stand |\n| Annulment | Unmarried from the start; earlier joint returns must be amended |\n\nKate's $58,000 of wages plays no part in her filing status.",
+      "followups": [
+        "What if the divorce became final in January 2027 instead?",
+        "Could Kate file as head of household with a dependent?",
+        "How does an interlocutory decree affect marital status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01104.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how marital status is determined, and why an annulment is not the same as a divorce.\n\nThe idea is simple: filing status depends on whether the taxpayer is married, and the law looks at a single moment to decide. For a calendar-year taxpayer, that moment is December 31. A taxpayer married on that day is married for the whole year, even after a wedding on December 30. A taxpayer whose divorce or decree of separate maintenance is final by that day is unmarried for the whole year.\n\nAn annulment goes further. A decree of annulment holds that the marriage was never valid, so the taxpayer is treated as unmarried from the start. That reaches back into earlier years: joint returns filed while the couple thought they were married must be amended. A divorce, by contrast, ends a marriage that did exist, so joint returns for the years before it stand.\n\nApplied to Kate: the October 2026 annulment makes her unmarried on December 31, 2026, so she cannot file jointly or separately as a married person. With no dependents, she has no qualifying person for head of household, so she files as single. Because the marriage never existed, the 2024 and 2025 joint returns must be amended.\n\nThe chapter's table in [Determining Marital Status: The December 31 Rule](/reg/taxation-of-individuals/filing-status#determining-marital-status-the-december-31-rule) sets out each situation side by side.",
+      "followups": [
+        "Is a taxpayer legally separated on December 31 unmarried?",
+        "What filing status applies after a spouse dies during the year?",
+        "Does living apart all year make a taxpayer unmarried?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01104.mcq-explain-choices": 1,
+    "MCQ-REG-01104.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01104",
+  "hash": "603fdf4d8a55",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01104.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000. The fine is capped at its sub-limit, and then everything together is capped at the overall limit, because a sub-limit sits inside the limit rather than adding to it.\n\n**$900,000.** This pays the other losses but leaves the fine out entirely. The fine is insurable, and the policy covers fines up to the $250,000 sub-limit, so some of it is covered as long as the overall limit has room.\n\n**$1,000,000.** This is the answer. The capped fine and the other losses come to $250,000 + $900,000 = $1,150,000, which is more than the $1 million limit, so the insurer pays $1,000,000.\n\n**$1,150,000.** This caps the fine correctly at $250,000 but stops there, treating the sub-limit as extra coverage on top of the $1 million limit. A sub-limit is a cap within the limit, not an addition to it.\n\n**$1,200,000.** This pays the whole $300,000 fine on top of the $900,000 of other losses, ignoring both caps.\n\n| Step | Amount |\n|---|---:|\n| Other covered losses above the retention | $900,000 |\n| Fine, capped at the $250,000 sub-limit | $250,000 |\n| Total before the overall limit | $1,150,000 |\n| Insurer pays, capped at the $1 million limit | $1,000,000 |\n\nPolar bears $200,000 of the losses: $50,000 of the fine above the sub-limit and $150,000 above the overall limit, plus its retention. The $45,000 premium has no effect on the payment.",
+      "followups": [
+        "Are regulatory fines insurable everywhere?",
+        "Which coverage pays regulatory fines, first-party or third-party?",
+        "How does a retention differ from a sub-limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01104.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a sub-limit relates to a policy's overall limit.\n\nThe idea: a cyber policy's limit is the most it will pay for everything, and a sub-limit is a smaller cap for one kind of loss inside that ceiling. A sub-limit never adds room. It only narrows what the policy pays for the kind of loss it covers.\n\nThe rule from the chapter: a sub-limit caps what the policy pays for one kind of loss, such as ransom payments or regulatory fines, and it sits inside the overall limit rather than adding to it. The insurer pays the covered loss above the retention, up to the applicable sub-limit or limit, and the insured bears everything else.\n\nSo the caps apply in two layers:\n\n1. **Cap each kind of loss at its sub-limit.** Polar's $300,000 fine is more than the $250,000 sub-limit, so $250,000 counts.\n2. **Cap the total at the overall limit.** $900,000 + $250,000 = $1,150,000, more than the $1 million limit, so the insurer pays $1,000,000.\n\nPolar bears $200,000 beyond its retention. A candidate who treats the sub-limit as extra coverage gets $1,150,000, the most common mistake here. Limits like these are one reason insurance supplements a security program rather than replacing it: a serious incident can cost far more than the policy pays.\n\nSee [Retentions, Sub-limits, and Waiting Periods](/isc/confidentiality-privacy-and-incident-response/incident-response#retentions-sub-limits-and-waiting-periods) in the chapter.",
+      "followups": [
+        "What if the fine had been $200,000 instead?",
+        "How should Polar choose its limit and sub-limits?",
+        "Why are regulatory fines third-party coverage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01104.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the caps.** The overall limit is $1,000,000, and fines have a $250,000 sub-limit inside it.\n2. **Cap the fine.** The fine is $300,000, more than the $250,000 sub-limit, so $250,000 is covered.\n3. **Add the other covered losses.** $900,000 + $250,000 = $1,150,000.\n4. **Cap the total at the overall limit.** $1,150,000 is more than $1,000,000, so the insurer pays $1,000,000.\n5. **Ignore the premium.** The $45,000 premium does not change what the policy pays.\n\nThe insurer pays $1,000,000. On the exam, apply sub-limits first and the overall limit last, since a sub-limit never adds to the ceiling.",
+      "followups": [
+        "How much of the loss does Polar bear itself?",
+        "What if Polar's other losses were only $600,000?",
+        "Would a larger fine change what the insurer pays?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01104.mcq-explain-choices": 1,
+    "MCQ-ISC-01104.mcq-concept": 1,
+    "MCQ-ISC-01104.mcq-steps": 1
+  }
+}

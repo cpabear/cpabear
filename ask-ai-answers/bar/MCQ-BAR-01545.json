@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01545",
+  "hash": "2b1c10ac17c2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01545.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $525,000. When the tax bases carry over, the acquirer recognizes deferred tax liabilities and assets for the differences between the acquisition-date fair values and the tax bases, and these deferred taxes are part of the identifiable net assets.\n\n**$400,000.** This ignores deferred taxes: $2,000,000 - ($2,200,000 - $600,000). The fair value step-ups create temporary differences, and ASC 805-740 requires the acquirer to recognize their deferred taxes at the acquisition date.\n\n**$525,000.** This is the answer. The deferred tax liability on the assets is 25% × ($2,200,000 - $1,600,000) = $150,000. The deferred tax asset on the warranty liability is 25% × $100,000 = $25,000. Identifiable net assets are $2,200,000 - $600,000 - $150,000 + $25,000 = $1,475,000, and goodwill is $2,000,000 - $1,475,000 = $525,000.\n\n**$550,000.** This recognizes the $150,000 deferred tax liability but not the $25,000 deferred tax asset: $2,000,000 - $1,450,000. The warranty liability has a tax basis of zero, because warranty costs are deductible only when paid. Paying it will reduce future taxes, so it is a deductible temporary difference.\n\n**$575,000.** This treats the warranty difference as taxable, adding $25,000 to the deferred tax liability: 25% × $700,000 = $175,000, and $2,000,000 - $1,425,000. A liability whose settlement is deductible creates a deferred tax asset, not a liability.\n\nNo deferred tax is recognized on the goodwill itself, because it is not deductible; a deferred tax liability on it would raise goodwill, which would raise the liability, and so on.",
+      "followups": [
+        "Why is no deferred tax recognized on the goodwill?",
+        "What enacted rate is used for these deferred taxes?",
+        "Would goodwill change if the tax rate were 21%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01545.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests deferred taxes in a business combination, one of the items that follow their own standard rather than fair value.\n\nThe idea: when Panda buys Grizzly's shares, Grizzly's tax bases do not change, but its assets and liabilities go onto the consolidated books at fair value. The gaps between the two will reverse into taxable or deductible amounts later, and the price Panda paid reflects that.\n\nThe rules:\n\n- **Recognize deferred taxes at the acquisition date.** ASC 805-740 requires deferred tax liabilities and assets for the temporary differences between the fair values and the carryover tax bases, measured at the enacted tax rate, as part of the identifiable net assets.\n- **Goodwill absorbs them.** Goodwill is the residual, so a deferred tax liability raises goodwill and a deferred tax asset lowers it.\n- **One exception.** No deferred tax liability is recognized for goodwill whose amortization is not deductible.\n\nApplied to Panda: the assets' fair values exceed their tax bases by $600,000, a taxable difference, giving a $150,000 deferred tax liability. The warranty liability has a tax basis of zero, a $100,000 deductible difference, giving a $25,000 deferred tax asset, which Panda expects to realize. Identifiable net assets are $2,200,000 - $600,000 - $150,000 + $25,000 = $1,475,000, and goodwill is $2,000,000 - $1,475,000 = $525,000.\n\nThe chapter explains the rule and the goodwill exception in [Deferred Income Taxes](/bar/technical-accounting-combinations-and-reporting/business-combinations#deferred-income-taxes).",
+      "followups": [
+        "Why does a deferred tax liability increase goodwill?",
+        "What creates a taxable versus a deductible temporary difference?",
+        "How would a measurement period adjustment affect deferred taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01545.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the taxable difference on the assets.** $2,200,000 - $1,600,000 = $600,000. Deferred tax liability: 25% × $600,000 = $150,000.\n2. **Find the deductible difference on the liabilities.** The warranty liability is $100,000 with a tax basis of zero. Deferred tax asset: 25% × $100,000 = $25,000. The other liabilities have no difference.\n3. **Compute identifiable net assets.** $2,200,000 - $600,000 - $150,000 + $25,000 = $1,475,000.\n4. **Compute goodwill.** $2,000,000 - $1,475,000 = $525,000.\n5. **Skip deferred tax on goodwill.** It is not deductible, so none is recognized.\n\nGoodwill is $525,000. On the exam, list each asset and liability with its fair value and tax basis: an asset above its basis gives a deferred tax liability, and a liability above its basis gives a deferred tax asset.",
+      "followups": [
+        "What if the warranty liability had a $100,000 tax basis?",
+        "How would a 21% tax rate change goodwill?",
+        "Where do the deferred taxes appear in the acquisition entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01545.mcq-explain-choices": 1,
+    "MCQ-BAR-01545.mcq-concept": 1,
+    "MCQ-BAR-01545.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00609",
+  "hash": "c5d61f25d643",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00609.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000; $12,000. Section 704(c)(1)(C) decides that the built-in loss is Dana's alone, and §724 decides that it stays capital. The loss that arose while Kodiak held the land takes Kodiak's character and is shared.\n\n**$0; $52,000.** This gets Dana's total loss right but gives all of it the partnership's character. Kodiak is a dealer, so its own loss is ordinary, but §724 keeps a built-in loss on contributed capital loss property capital when the partnership disposes of it within 5 years. Kodiak sold within 2 years.\n\n**$40,000; $12,000.** This is the answer. Kodiak's tax loss is $190,000 - $120,000 = $70,000. The built-in loss at contribution is $190,000 - $150,000 = $40,000; it goes only to Dana, and because the land was a capital asset in her hands, it is a capital loss. The other $150,000 - $120,000 = $30,000 arose while Kodiak held the land for sale to customers, so it is ordinary and is shared: 40% × $30,000 = $12,000 to Dana and $18,000 to the other partners.\n\n**$40,000; $30,000.** This gets the capital loss right but gives Dana the entire later decline. Only the built-in loss is reserved for her. The $30,000 that arose in Kodiak's hands is shared under the 40/60 agreement, so her ordinary loss is $12,000.\n\n**$52,000; $0.** This treats all of Dana's loss as capital, as if the land kept its investment character for good. Section 724 reaches only the built-in loss. Beyond that, a capital asset's loss takes the partnership's character, and Kodiak held the land as inventory.\n\nThe other partners' $225,000 of cash only confirms Dana's 40% share; the two-year gap matters because it falls inside §724's 5-year window.",
+      "followups": [
+        "What if Kodiak had sold the land after 6 years?",
+        "How would §724 treat contributed inventory sold at a gain?",
+        "Should Dana have sold the land before contributing it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00609.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules that work together on contributed property. Section 704(c) decides **who** is taxed on a built-in gain or loss, and **§724** decides its **character**.\n\nThe idea behind §724 is to stop character shopping. Without it, a partner holding investment land at a loss could contribute it to a dealer partnership, let the partnership sell it, and turn a capital loss into an ordinary one. Section 724 ties the character to the property as it was in the contributor's hands:\n\n| Contributed property | Character of the partnership's gain or loss |\n|---|---|\n| Unrealized receivables | Ordinary, whenever disposed of |\n| Inventory items | Ordinary, if disposed of within 5 years |\n| Capital assets worth less than their basis | Capital loss, up to the built-in loss, if disposed of within 5 years |\n\nAny loss beyond the built-in loss takes the partnership's character. Applied to Kodiak's $70,000 loss:\n\n| Part of the loss | Who takes it | Character |\n|---|---|---|\n| Built-in loss, $190,000 - $150,000 = $40,000 | Dana alone | Capital (§724) |\n| Later decline, $150,000 - $120,000 = $30,000 | 40% Dana, 60% others | Ordinary (Kodiak is a dealer) |\n\nDana's share is $40,000 of capital loss and 40% × $30,000 = $12,000 of ordinary loss. See [Character of Contributed Property (§724)](/tcp/entity-tax-planning/tax-planning-for-partnerships#character-of-contributed-property-724).",
+      "followups": [
+        "Why does the later loss get Kodiak's character?",
+        "Does §724 ever make a built-in gain capital?",
+        "How long do contributed receivables stay ordinary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00609.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Kodiak's tax loss.** Kodiak took Dana's $190,000 basis: $120,000 - $190,000 = a $70,000 loss.\n2. **Find the built-in loss.** Basis $190,000 - FMV at contribution $150,000 = $40,000. Under §704(c)(1)(C), only Dana takes it.\n3. **Give the built-in loss its character.** The land was a capital asset to Dana, and Kodiak sold it within 5 years, so §724 makes the $40,000 a capital loss.\n4. **Find the later decline.** $150,000 - $120,000 = $30,000.\n5. **Give the later decline Kodiak's character.** Kodiak held the land for sale to customers, so the $30,000 is ordinary.\n6. **Share the later decline.** Dana 40% × $30,000 = $12,000; the other partners 60% × $30,000 = $18,000.\n7. **Answer in the order asked.** Capital first, then ordinary: $40,000; $12,000.\n\nAnswer: $40,000; $12,000.\n\nSplit the loss at the FMV on the contribution date before you think about character. The part below that FMV follows the contributor, in both who takes it and what kind of loss it is.",
+      "followups": [
+        "What if Kodiak had sold the land for $100,000?",
+        "What if the land were inventory in Dana's hands?",
+        "What is Dana's outside basis after the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00609.mcq-explain-choices": 1,
+    "MCQ-TCP-00609.mcq-concept": 1,
+    "MCQ-TCP-00609.mcq-steps": 1
+  }
+}

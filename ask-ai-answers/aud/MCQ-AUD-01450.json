@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01450",
+  "hash": "f1f62365f6f7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01450.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the walkthrough shows the match worked as designed in October, but not how it worked at other times. An automated control works the same way every time only while nobody can change its program or configuration, and Panda's general IT controls do not prevent that.\n\n**Worked as designed all year.** This applies the usual shortcut for automated controls without its condition. Seeing an automated control work once can stand for the whole period only when the ITGCs over access and program changes are effective. Panda's programmers can change the configuration in production with no approval or review, so the condition fails.\n\n**Not effectively designed because 2% is too wide.** This borrows the precision question from design and applies it to the wrong setting. A 2% tolerance is precise; a tolerance of 10% would be the weak one. The problem here is not the match's design but the controls that protect it.\n\n**Worked as designed in October, but not at other times.** This is the answer. The walkthrough is real evidence: the match exists, and it blocked a 5% price difference, so it is implemented. But with unapproved configuration changes possible, the tolerance could have been widened or the match switched off in other months, and one observation cannot show otherwise.\n\n**Nothing about it.** This overcorrects. Ineffective ITGCs do not erase what the auditor saw in October. They limit how far that evidence reaches in time.\n\nThe vendor count is a background fact. It does not change the analysis.",
+      "followups": [
+        "What evidence could cover the rest of the year?",
+        "Which ITGCs matter most for an automated control?",
+        "Would effective ITGCs let one test cover the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01450.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why an automated control is never more reliable than the general IT controls behind it.\n\nThe idea: a computer does the same thing every time it runs the same instructions. So if the auditor sees an automated control work once, it knows how the control works every time, as long as the instructions stay the same. The catch is that last clause. If someone can change the program or its settings, or get around it, one observation tells the auditor only about the moment it was made.\n\nThe rule: the general IT controls over access and program changes are what keep an automated control's logic and settings stable. With effective ITGCs, one test of an automated control can go a long way. With ineffective ITGCs, it cannot.\n\nApplied to Panda: the auditor saw the three-way match block an invoice priced 5% over its purchase order, so the match is implemented and was working in October. But programmers can change the ERP's configuration in production without approval, and no one reviews the changes. The 2% tolerance could have been 10% in March, or the match switched off in November, and the October walkthrough would not show it. The auditor needs other evidence about the rest of the year before drawing conclusions about it.\n\nSee [Automated and Manual Controls in the Flow](/aud/internal-control/controls-in-business-processes#automated-and-manual-controls-in-the-flow).",
+      "followups": [
+        "How is a manual control's reliability different?",
+        "What makes a tolerance setting precise enough?",
+        "Can a walkthrough ever serve as a test of operation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01450.mcq-explain-choices": 1,
+    "MCQ-AUD-01450.mcq-concept": 1
+  }
+}

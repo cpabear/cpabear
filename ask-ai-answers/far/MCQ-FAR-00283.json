@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00283",
+  "hash": "683ae2ccef0b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00283.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $34,400. Net income picks up interest on the bonds, the stock's dividends and change in fair value, and equity in Kodiak's earnings. It leaves out the available-for-sale bonds' fair value change, the held-to-maturity bonds' fair value, and the Kodiak dividends.\n\n**$34,400.** This is the answer:\n\n| Item | Amount |\n|---|---:|\n| Interest on held-to-maturity bonds ($190,000 × 6%) | $11,400 |\n| Interest on available-for-sale bonds | 4,000 |\n| Dividends on the stock | 2,000 |\n| Decline in the stock's fair value ($50,000 - $47,000) | (3,000) |\n| Equity in Kodiak's earnings (25% × $80,000) | 20,000 |\n| Total | $34,400 |\n\nThe held-to-maturity bonds were bought at a discount, so interest income is the carrying amount times the 6% yield, not the $10,000 of cash; the $1,400 difference is discount amortization.\n\n**$37,400.** This leaves the $3,000 decline in the stock's fair value out of net income, as if the stock were available-for-sale: $34,400 + $3,000. Equity securities without significant influence are measured at fair value through net income.\n\n**$40,400.** This adds the $106,000 - $100,000 = $6,000 rise in the available-for-sale bonds' fair value: $34,400 + $6,000. That unrealized gain goes to OCI.\n\n**$44,400.** This also counts Grizzly's 25% × $40,000 = $10,000 share of Kodiak's dividends as income: $34,400 + $10,000. Under the equity method, dividends reduce the investment, because Grizzly's share of Kodiak's earnings is already income.\n\nThe held-to-maturity bonds' $196,000 fair value is there to distract. They are carried at amortized cost, so their fair value plays no part.",
+      "followups": [
+        "What amount goes to Grizzly's OCI for Year 2?",
+        "What is the HTM bonds' carrying amount at year-end?",
+        "How much does the Kodiak investment change in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00283.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question pulls the chapter together: each kind of investment sends different things to net income.\n\n| Investment | In net income | Not in net income |\n|---|---|---|\n| Held-to-maturity bonds | Interest income at the effective rate | Changes in fair value |\n| Available-for-sale bonds | Interest income, and any credit losses | Other changes in fair value (to OCI) |\n| Equity securities, no significant influence | Dividends and every change in fair value | Nothing |\n| Equity method investment | Share of the investee's net income | Dividends (they reduce the investment) |\n\nFor Grizzly:\n\n- **HTM bonds:** interest income of $190,000 × 6% = $11,400. The bonds were bought at a discount, so income exceeds the $10,000 of cash by $1,400 of amortization. Their $196,000 fair value is ignored.\n- **AFS bonds:** $4,000 of interest. They were bought at par, so there is no amortization. The $6,000 rise in fair value goes to OCI.\n- **Stock:** $2,000 of dividends and a $3,000 decline in fair value, both in net income.\n- **Kodiak:** equity in earnings of 25% × $80,000 = $20,000. Grizzly's $10,000 of dividends reduces the investment.\n\nTotal: $11,400 + $4,000 + $2,000 - $3,000 + $20,000 = $34,400. See [Summary](/far/assets/investments#summary).",
+      "followups": [
+        "How would the stock be reported with significant influence?",
+        "What if the AFS bonds had a credit loss?",
+        "Why are Kodiak's dividends not income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00283.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **HTM bonds: interest at the effective rate.** $190,000 × 6% = $11,400. Cash is $200,000 × 5% = $10,000, and the $1,400 difference is discount amortization. Ignore the $196,000 fair value.\n2. **AFS bonds: interest only.** $4,000. The $6,000 rise in fair value goes to OCI.\n3. **Stock: dividends plus the change in fair value.** $2,000 + ($47,000 - $50,000) = $2,000 - $3,000 = -$1,000.\n4. **Kodiak: share of net income.** 25% × $80,000 = $20,000. The 25% × $40,000 = $10,000 of dividends reduces the investment.\n5. **Add them.** $11,400 + $4,000 - $1,000 + $20,000 = $34,400.\n\nGrizzly reports $34,400 in Year 2 net income from these investments.\n\nOn the exam, put each investment on its own line with its category before adding anything. Each wrong choice here adds one item that belongs elsewhere.",
+      "followups": [
+        "What is Grizzly's Year 2 comprehensive income from these investments?",
+        "Why isn't the HTM bonds' cash interest the income?",
+        "What if the stock had risen to $55,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00283.mcq-explain-choices": 1,
+    "MCQ-FAR-00283.mcq-concept": 1,
+    "MCQ-FAR-00283.mcq-steps": 1
+  }
+}

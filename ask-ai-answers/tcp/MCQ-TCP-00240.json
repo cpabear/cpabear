@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00240",
+  "hash": "eb1fa8e6bd32",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00240.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. Inventory Bear Co. produces is sourced where it is produced, and inventory it buys and resells is sourced where title passes.\n\nApplying the two rules: the Mexican-made goods are foreign ($300,000), the U.S.-bought goods sold with title passing in Japan are foreign ($200,000), the Korean goods sold with title passing in the United States are U.S. ($100,000), and the Ohio-made goods are U.S. ($250,000).\n\n**$200,000.** This counts only the Japanese sales. It sources the goods Bear Co. manufactures by the seller's residence, the rule for other personal property, which makes both factories' output U.S.-source. Inventory the seller produces is sourced where production takes place, so the Mexican goods are foreign-source.\n\n**$400,000.** This sources purchased inventory by where Bear Co. bought it: the Korean goods ($100,000) become foreign and the goods sold in Japan become U.S., so $300,000 + $100,000 = $400,000. Purchased inventory is sourced where title passes to the buyer.\n\n**$450,000.** This sources all the inventory by where title passes: Japan ($200,000) + Germany ($250,000) = $450,000. That rule is for purchased inventory only. Inventory Bear Co. produces is sourced where it is produced, so the Mexican goods are foreign and the Ohio goods are U.S., wherever title passes.\n\n**$500,000.** This is the answer: $300,000 of goods produced in Mexico + $200,000 of purchased goods with title passing in Japan = $500,000.",
+      "followups": [
+        "What if Bear Co. bought the Mexican goods instead?",
+        "How is a gain on other personal property sourced?",
+        "How does this sourcing affect Bear Co.'s FTC limitation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00240.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two source rules for inventory, which split on one question: did the seller make the goods or buy them?\n\n- **Purchased inventory** is sourced where **title passes** to the buyer.\n- **Inventory the seller produces** is sourced where **production** takes place, wherever title passes.\n\nBoth differ from the rule for other personal property, which is generally sourced by the seller's residence.\n\n| Sale | Made or bought? | Deciding fact | Source | Gross profit |\n|---|---|---|---|---:|\n| Mexican plant, title in U.S. | Made | Produced in Mexico | Foreign | $300,000 |\n| U.S. suppliers, title in Japan | Bought | Title passes in Japan | Foreign | 200,000 |\n| Korean supplier, title in U.S. | Bought | Title passes in U.S. | U.S. | 100,000 |\n| Ohio plant, title in Germany | Made | Produced in Ohio | U.S. | 250,000 |\n\nEach sale has one foreign fact and one U.S. fact, and the rule for its kind decides which one counts. The goods made in Mexico are foreign even though title passes in the United States, and the goods made in Ohio are U.S. even though they are sold in Germany. Foreign-source gross profit is $300,000 + $200,000 = $500,000. See [Sourcing of Income](/tcp/entity-tax-compliance/c-corporations#sourcing-of-income).",
+      "followups": [
+        "What if title to the Korean goods passed in Korea?",
+        "Where are installation services done in Germany sourced?",
+        "Why does a U.S. corporation care about foreign source?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00240.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each sale as made or bought.** Made: the Mexican plant's goods and the Ohio plant's goods. Bought: the goods from U.S. suppliers and from the Korean supplier.\n2. **Source the made goods by place of production.** Mexico: foreign, $300,000. Ohio: U.S., $250,000.\n3. **Source the bought goods by where title passes.** Japan: foreign, $200,000. United States: U.S., $100,000.\n4. **Add the foreign-source amounts.** $300,000 + $200,000 = $500,000.\n5. **Check the total.** U.S.-source is $250,000 + $100,000 = $350,000, and $500,000 + $350,000 = $850,000, the total gross profit.\n\nAnswer: $500,000.\n\nOn an inventory sourcing question, mark each row \"made\" or \"bought\" before you look at any country. That one label tells you which country matters.",
+      "followups": [
+        "How much of the gross profit is U.S.-source?",
+        "What if the Ohio goods were bought, not made?",
+        "How would the foreign tax credit use this figure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00240.mcq-explain-choices": 1,
+    "MCQ-TCP-00240.mcq-concept": 1,
+    "MCQ-TCP-00240.mcq-steps": 1
+  }
+}

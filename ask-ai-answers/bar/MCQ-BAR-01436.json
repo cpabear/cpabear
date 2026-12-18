@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01436",
+  "hash": "9b0b2c03c552",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01436.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 15 days. DSO on annual sales divides the year-end receivables by the year's average daily credit sales. When the year ends in a slow season, the year-end balance comes from below-average sales, so DSO reads low.\n\n**12 days.** This divides the $600,000 of receivables by total sales per day, $18,250,000 ÷ 365 = $50,000, which includes cash sales. Cash sales never create receivables, so DSO uses credit sales, $14,600,000 ÷ 365 = $40,000 a day.\n\n**15 days.** This is the answer. Customers pay in 30 days, so year-end receivables are the last 30 days' credit sales, $600,000. Divided by the year's average daily credit sales: $600,000 ÷ $40,000 = 15 days.\n\n**30 days.** This is how long customers actually take to pay, not what DSO on annual sales shows. Credit sales in the last month ran at only $20,000 a day, half the year's average, so the year-end balance is small relative to annual sales.\n\n**45 days.** This treats all $1,800,000 of credit sales in the last 90 days as still owed: $1,800,000 ÷ $40,000 = 45. Customers pay in 30 days, so sales from 31 to 90 days before year-end have already been collected.\n\nThe distortion runs both ways. A year that ends at the seasonal peak makes DSO look too high, and one that ends in the slow season, like Grizzly's, makes it look too low. In a seasonal business, compare receivables with the recent sales that produced them: $600,000 ÷ $20,000 = 30 days.",
+      "followups": [
+        "What if Grizzly's year ended at its seasonal peak?",
+        "What does an aging schedule show that DSO cannot?",
+        "Which receivables are past due under net 30 terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01436.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how seasonal sales distort days sales outstanding. DSO sums up in one number how long customers take to pay, but it can mislead when sales are uneven through the year.\n\nThe rule: DSO computed from a year-end balance divides receivables by the year's average daily sales, while the receivables come from the most recent sales. If the year ends at the seasonal peak, the balance is large relative to average sales, and DSO overstates the collection period even though no customer pays late. If the year ends in the slow season, DSO flatters collections. In a seasonal business, judge collections by comparing receivables with the recent sales that produced them.\n\nGrizzly's year ends in its slow season. Its credit customers pay in 30 days, so year-end receivables are the last 30 days' credit sales, $600,000. Its average daily credit sales for the year are $14,600,000 ÷ 365 = $40,000, so DSO reads $600,000 ÷ $40,000 = 15 days, half the true 30-day period. Measured against the last month's credit sales, $20,000 a day, the receivables equal 30 days, which is the truth. Cash sales stay out because they never become receivables.\n\nSee [Monitoring Receivables: Aging Schedules and Seasonal Sales](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#monitoring-receivables-aging-schedules-and-seasonal-sales).",
+      "followups": [
+        "How does an aging schedule help in a seasonal business?",
+        "Why do the oldest balances deserve the closest look?",
+        "How does DSO feed the cash conversion cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01436.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the right sales.** Receivables come from credit sales only: $14,600,000.\n2. **Average daily credit sales.** $14,600,000 ÷ 365 = $40,000.\n3. **Year-end balance.** Customers pay in 30 days, so the balance is the last 30 days' credit sales: $600,000.\n4. **DSO.** $600,000 ÷ $40,000 = 15 days.\n5. **Sanity check.** Last-month credit sales ran at $600,000 ÷ 30 = $20,000 a day, and $600,000 ÷ $20,000 = 30 days, the true collection period. DSO reads low because the year ended in the slow season.\n\nThe answer is 15 days. On the exam, ask which sales are still unpaid at year-end before dividing, and use credit sales only.",
+      "followups": [
+        "What DSO would a peak-season year-end show?",
+        "Why does DSO leave out cash sales?",
+        "How is the past-due share of receivables computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01436.mcq-explain-choices": 1,
+    "MCQ-BAR-01436.mcq-concept": 1,
+    "MCQ-BAR-01436.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00162",
+  "hash": "1c59bedd535a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00162.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. As a donee, the son takes Taylor's $100,000 carryover basis; as an heir, his basis steps up to the $500,000 FMV at her death.\n\n**$0.** This gives the son the same basis either way. A donee takes the donor's carryover basis, while an heir's basis becomes FMV at death. The two routes differ by the full built-in gain at Taylor's death.\n\n**$100,000.** This uses the land's $400,000 FMV at the date of the gift as the son's basis, so the gift route gives $500,000 - $400,000 = $100,000 of gain. A donee of appreciated property takes the donor's basis, not FMV. FMV at the gift date becomes the donee's basis only for figuring a loss on property worth less than the donor's basis.\n\n**$300,000.** This counts only the built-in gain at the date of the gift: $400,000 - $100,000. With a carryover basis, the son is also taxed on the $100,000 of growth after the gift, which a step-up at death would also have erased.\n\n**$400,000.** This is the answer. Gift: basis $100,000 (no gift tax is paid, so there is no increase), and gain is $500,000 - $100,000 = $400,000. Inheritance: basis $500,000, and gain is $500,000 - $500,000 = $0. The difference is $400,000.\n\nTaylor's estate will owe no estate tax, so moving the land's growth out of her estate saves nothing. The gift only costs her son the step-up.",
+      "followups": [
+        "When would giving the land now be the better plan?",
+        "What if Taylor had paid gift tax on the land?",
+        "Why does an heir get a stepped-up basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00162.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the trade-off between giving appreciated property during life and leaving it at death.\n\n- **Gift:** the donee takes the donor's **carryover basis**, so the built-in gain moves with the property and is taxed when the donee sells. The benefit is that the property's future growth leaves the donor's estate.\n- **Bequest:** the heir's basis becomes **FMV at death**, so the built-in gain is never taxed. The cost is that the property stays in the estate.\n\nWhich route is better depends on whether the estate will owe tax. If the estate is likely to exceed the basic exclusion amount, a gift of appreciating property can save estate tax at 40% on all future growth. If it will stay under the exclusion, there is no estate tax to save, and holding low-basis property until death usually saves more.\n\n| Route | Son's basis | Gain on a $500,000 sale |\n|---|---:|---:|\n| Gift in 2026 | $100,000 | $400,000 |\n| Inheritance in 2028 | 500,000 | 0 |\n| Extra gain from the gift | | $400,000 |\n\nTaylor's estate is well below the exclusion, so the gift saves no transfer tax and leaves her son with $400,000 more taxable gain. See [Giving Appreciated Property](/tcp/gift-taxation/#giving-appreciated-property).",
+      "followups": [
+        "How would a large taxable estate change the comparison?",
+        "Would a gift of cash avoid the lost step-up?",
+        "Does the son's gain basis ever use the gift-date value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00162.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the son's basis if he receives a gift.** Carryover basis: $100,000. Taylor pays no gift tax, so there is no increase.\n2. **Compute his gain on that route.** $500,000 - $100,000 = $400,000.\n3. **Find his basis if he inherits.** FMV at Taylor's death in 2028: $500,000.\n4. **Compute his gain on that route.** $500,000 - $500,000 = $0.\n5. **Compare.** $400,000 - $0 = $400,000 more gain with the gift.\n\nAnswer: $400,000.\n\nThe $400,000 FMV at the gift date is a distractor in a gain computation. When the property has appreciated, the donee's basis is the donor's basis, whatever the property was worth on the gift date.",
+      "followups": [
+        "How much income tax would the extra gain cost at 20%?",
+        "What if Taylor's estate were well above the exclusion?",
+        "What if the son sold the land for $350,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00162.mcq-explain-choices": 1,
+    "MCQ-TCP-00162.mcq-concept": 1,
+    "MCQ-TCP-00162.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00664",
+  "hash": "cf8e9a437c68",
+  "answers": [
+    {
+      "id": "MCQ-REG-00664.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is add back $15,000; temporary. Book warranty expense is the change in the liability plus the claims paid: $45,000 - $30,000 + $25,000 = $40,000. The return deducts warranty costs only when paid, $25,000, so Grizzly adds back $40,000 - $25,000 = $15,000.\n\n**Add back $15,000; permanent.** The amount is right, but the kind is wrong. The accrued costs not yet paid become deductible when Grizzly pays the claims, so the difference reverses in a later year. A difference that reverses is temporary.\n\n**Add back $15,000; temporary.** This is the answer. The books deduct $15,000 more than the return this year, and the return catches up as the remaining claims are paid. The difference gives rise to a deferred tax asset on the books.\n\n**Add back $40,000; temporary.** This adds back the entire book expense, as if warranty costs were never deductible this year. The $25,000 of claims paid during the year is deductible, so only the excess of the accrual over the payments is added back.\n\n**Subtract $15,000; temporary.** This gets the direction backward. When accruals exceed payments, the books deduct more than the return, so taxable income is higher than book income and the difference is added.\n\nA shortcut confirms the amount: the add-back equals the growth in the warranty liability, $45,000 - $30,000 = $15,000.",
+      "followups": [
+        "What if the warranty liability had fallen during the year?",
+        "Why does the warranty difference create a deferred tax asset?",
+        "What other trial balance accounts signal a temporary difference?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00664.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to find a book-tax difference from an adjusted trial balance, where the book expense is not always given directly.\n\nThe idea: for warranties, the books and the return differ only in timing. The books accrue warranty costs when products are sold; the return deducts them when the costs are paid. So the difference each year is the book expense minus the claims paid, and it reverses when the remaining claims are paid.\n\nWhen the trial balance shows the liability rather than the expense, rebuild the expense from the liability's activity:\n\n| Warranty liability | Amount |\n|---|---:|\n| Balance, January 1 | $30,000 |\n| Add: Expense accrued (the unknown) | 40,000 |\n| Less: Claims paid | (25,000) |\n| Balance, December 31 | $45,000 |\n\nThe expense is $45,000 - $30,000 + $25,000 = $40,000. The return deducts the $25,000 paid, so Grizzly adds back $15,000 on Schedule M-1, exactly the growth in the liability. Because the claims will be deductible once paid, the difference is temporary, and it gives rise to a deferred tax asset. The chapter's Salmon Entertainment example works the same way with the allowance for doubtful accounts. See [Reviewing a Trial Balance for Book-Tax Differences](/reg/taxation-of-entities/book-tax-differences#reviewing-a-trial-balance-for-book-tax-differences).",
+      "followups": [
+        "How is bad debt expense rebuilt from the allowance?",
+        "What if Grizzly had paid $50,000 of claims?",
+        "Which trial balance accounts point to permanent differences?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00664.mcq-explain-choices": 1,
+    "MCQ-REG-00664.mcq-concept": 1,
+    "MCQ-REG-00664.mcq-remember": 1
+  }
+}

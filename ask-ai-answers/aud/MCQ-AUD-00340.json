@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00340",
+  "hash": "20f1550742e5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00340.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is approving and removing users' access to the application. In a SaaS arrangement the provider runs the infrastructure, the platform, and the application, but the customer still decides who uses the application and what each user can do.\n\n**Approving and removing users' access.** This is the answer. Kodiak grants, changes, and removes its own users' access, because only Kodiak knows who works in its accounting department and what each person's job requires. The provider cannot know that a Kodiak clerk left last week. The auditor obtains its understanding of this control at Kodiak, as with any other application.\n\n**Backing up the databases and testing recovery.** The provider runs the infrastructure and the databases in its own data centers, so backup and recovery are its controls. They are the kind of controls the provider's SOC 1 report would cover.\n\n**Restricting physical access to the servers.** The servers sit in the provider's data centers, which Kodiak's people never enter. Physical security is the provider's responsibility.\n\n**Testing changes to the application's code before release.** The stem says the provider develops and releases all changes to the software, so change management over the code belongs to the provider and its SOC 1 report.\n\nThe SOC 1 Type 2 report in the stem is a clue to how the work splits. The auditor looks to that report for the controls the provider performs, and the one control left at Kodiak is the one the provider cannot perform for it.",
+      "followups": [
+        "Would the answer change under infrastructure as a service?",
+        "What configuration settings would Kodiak control in SaaS?",
+        "Who is responsible for the data Kodiak enters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00340.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a cloud arrangement divides general IT controls between the provider and the entity. Moving to the cloud shifts some controls to the provider, but never all of them.\n\nThe three common service models differ in how much the provider manages:\n\n| Model | The provider manages | The entity still manages |\n|---|---|---|\n| Infrastructure as a service (IaaS) | Data centers, servers, storage, and networks | Operating systems, databases, applications, user access, and data |\n| Platform as a service (PaaS) | The infrastructure plus the operating systems and other software applications run on | The applications it builds or installs, user access, and data |\n| Software as a service (SaaS) | The infrastructure, the platform, and the application itself | User access, configuration settings, and its own data |\n\nUser access appears in the last column of every row. Even when the provider does nearly everything, the entity decides who gets access and what each user can do, sets up the application's configuration, and remains responsible for the data it enters and the reports it uses.\n\nThe auditor's approach follows that split. For the controls the provider performs, such as physical security, backups, and changes to the application's code, the auditor usually looks to the provider's SOC 1 report. For the controls the entity keeps, it obtains an understanding at the entity.\n\nKodiak uses SaaS, and the provider hosts the application and releases all changes. That leaves Kodiak with access, configuration, and data, so approving and removing users' access is Kodiak's own control. See [Cloud Computing Arrangements](/aud/internal-control/information-technology-controls#cloud-computing-arrangements).",
+      "followups": [
+        "What does a SOC 1 Type 2 report give the auditor?",
+        "Under PaaS, who manages the operating system?",
+        "Why is a cloud provider treated as a service organization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00340.mcq-explain-choices": 1,
+    "MCQ-AUD-00340.mcq-concept": 1,
+    "MCQ-AUD-00340.mcq-remember": 1
+  }
+}

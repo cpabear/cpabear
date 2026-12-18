@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01432",
+  "hash": "af50a764fa18",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01432.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 45.0 days. Days in inventory compare average inventory with cost of goods sold, and here cost of goods sold must be built from purchases and the change in inventory first.\n\n**30.0 days.** This divides average inventory of $180,000 by net sales per day, $2,190,000 ÷ 365 = $6,000. Inventory is carried at cost, so comparing it with sales, which include the markup, mixes two different measures and understates the days.\n\n**40.0 days.** This uses ending inventory: $160,000 ÷ $4,000. Cost of goods sold builds up over the whole year, so the ratio uses the average of the beginning and ending balances, $180,000.\n\n**45.0 days.** Cost of goods sold is $200,000 + $1,420,000 - $160,000 = $1,460,000, or $1,460,000 ÷ 365 = $4,000 a day. Average inventory is ($200,000 + $160,000) ÷ 2 = $180,000, and $180,000 ÷ $4,000 = 45.0 days. Through the turnover: $1,460,000 ÷ $180,000 = 8.11 times, and 365 ÷ 8.11 = 45.0 days.\n\n**46.3 days.** This uses purchases in place of cost of goods sold: $1,420,000 ÷ 365 = $3,890 a day, and $180,000 ÷ $3,890 = 46.3. Purchases are what Kodiak bought, not what it sold. Because inventory fell by $40,000 during the year, Kodiak sold more than it bought, and cost of goods sold is $40,000 higher than purchases.",
+      "followups": [
+        "What was Kodiak's inventory turnover?",
+        "What if Kodiak's inventory had risen during the year?",
+        "How do days in inventory feed the cash conversion cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01432.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests days in inventory (DII), the average number of days a company holds inventory before selling it. Fewer days means inventory turns into sales, and eventually cash, faster.\n\nThe rule: days in inventory = 365 ÷ inventory turnover, where inventory turnover = cost of goods sold ÷ average inventory. Both parts are at cost, which is why the ratio uses cost of goods sold rather than sales. Equivalently, days in inventory = average inventory ÷ (cost of goods sold ÷ 365).\n\nThis question adds one step: cost of goods sold is not given, so it comes from the inventory equation. Beginning inventory plus purchases less ending inventory is $200,000 + $1,420,000 - $160,000 = $1,460,000. Then:\n\n- Cost of goods sold per day: $1,460,000 ÷ 365 = $4,000.\n- Average inventory: ($200,000 + $160,000) ÷ 2 = $180,000.\n- Days in inventory: $180,000 ÷ $4,000 = 45.0 days.\n\nKodiak holds its inventory about a month and a half before it sells. Net sales are not needed, since inventory is measured at cost.\n\nThe chapter covers the formula in [Days in Inventory (DII)](/far/specialized-reporting/financial-ratio-analysis#days-in-inventory-dii), built on [Inventory Turnover](/far/specialized-reporting/financial-ratio-analysis#inventory-turnover).",
+      "followups": [
+        "Why is inventory turnover based on cost of goods sold?",
+        "How would LIFO change Kodiak's days in inventory?",
+        "What does a falling days-in-inventory figure signal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01432.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Build cost of goods sold.** $200,000 + $1,420,000 - $160,000 = $1,460,000.\n2. **Find cost of goods sold per day.** $1,460,000 ÷ 365 = $4,000.\n3. **Average the inventory.** ($200,000 + $160,000) ÷ 2 = $180,000.\n4. **Divide.** $180,000 ÷ $4,000 = 45.0 days.\n5. **Check through the turnover.** $1,460,000 ÷ $180,000 = 8.11 times, and 365 ÷ 8.11 = 45.0 days.\n\nDays in inventory are 45.0. On the exam, when a question gives purchases instead of cost of goods sold, run the inventory equation first.",
+      "followups": [
+        "What if ending inventory had been $220,000?",
+        "Why are net sales not used in this ratio?",
+        "What if Kodiak bought $1,500,000 of goods instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01432.mcq-explain-choices": 1,
+    "MCQ-FAR-01432.mcq-concept": 1,
+    "MCQ-FAR-01432.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00930",
+  "hash": "64ea4d5c8dd2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00930.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Casey claimed 180% of the land's correct value, which is a substantial valuation misstatement (150% or more) but not a gross one (200% or more), so the penalty is 20% of the $30,000 underpayment.\n\n**$0.** This reads the test as requiring the value claimed to exceed the correct value by 150%, which would take a claim of $375,000 or more. The test is whether the value claimed is 150% or more of the correct value. $270,000 ÷ $150,000 = 180%, so the test is met.\n\n**$6,000.** This is the answer: 20% × $30,000. The misstatement is substantial, and the penalty applies to the underpayment of tax it caused.\n\n**$12,000.** This applies the 40% rate. The rate doubles only for a gross valuation misstatement, where the value claimed is 200% or more of the correct value. Casey would have had to claim $300,000 or more.\n\n**$24,000.** This takes 20% of the $120,000 by which Casey overstated the value. The accuracy-related penalty is a percentage of the underpayment of tax, not of the overstatement of value. The overstatement produced a $30,000 underpayment, and the penalty is 20% of that.\n\n| Value claimed as a share of the correct value | Penalty rate |\n|---|---|\n| Under 150% | No valuation misstatement penalty |\n| 150% to under 200% | 20% |\n| 200% or more | 40% |",
+      "followups": [
+        "Would the answer change if Casey had claimed $310,000?",
+        "What if Casey had reasonable cause and acted in good faith?",
+        "What records does a noncash gift over $5,000 need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00930.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the valuation misstatement ground of the accuracy-related penalty.\n\nThe idea: when a taxpayer claims a value or basis far above the correct figure, the tax it saves is penalized, and the bigger the exaggeration, the steeper the rate. Charitable gifts of property are a classic case, because the deduction rises with the value claimed.\n\nThe rule: the accuracy-related penalty under §6662 is 20% of the underpayment attributable to a substantial valuation misstatement, which occurs when the value or adjusted basis claimed for property is 150% or more of the correct amount. For a gross valuation misstatement, 200% or more, the rate doubles to 40%. The penalty is figured on the underpayment of tax, not on the overstated value. A taxpayer can avoid it by showing reasonable cause and good faith.\n\nApplied to Casey: she claimed $270,000 for land worth $150,000. $270,000 ÷ $150,000 = 180%, which is at least 150% but under 200%, so the misstatement is substantial, not gross. The overstatement caused a $30,000 underpayment, and Casey cannot show reasonable cause, so the penalty is 20% × $30,000 = $6,000.\n\nThe chapter's section on [Accuracy-Related Penalties (§6662)](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#accuracy-related-penalties-6662) lists every ground for the penalty.",
+      "followups": [
+        "What are the other grounds for the accuracy-related penalty?",
+        "What is the penalty for an overstated non-itemizer charitable deduction?",
+        "When is an individual's understatement substantial?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00930.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare the values.** Divide the value claimed by the correct value: $270,000 ÷ $150,000 = 180%.\n2. **Classify the misstatement.** 180% is at least 150%, so the misstatement is substantial. It is under 200%, so it is not gross.\n3. **Pick the rate.** A substantial valuation misstatement draws 20%.\n4. **Find the base.** The penalty applies to the underpayment of tax the misstatement caused, $30,000, not to the $120,000 overstatement of value.\n5. **Compute.** 20% × $30,000 = $6,000.\n\nThe answer is $6,000. On the exam, express the value claimed as a percentage of the correct value first; the 150% and 200% lines decide the rate.",
+      "followups": [
+        "What if the land's correct value were $130,000?",
+        "Does the penalty apply to an overstated adjusted basis?",
+        "Could Casey's penalty ever reach 75%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00930.mcq-explain-choices": 1,
+    "MCQ-REG-00930.mcq-concept": 1,
+    "MCQ-REG-00930.mcq-steps": 1
+  }
+}

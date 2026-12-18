@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01470",
+  "hash": "0a79c9556246",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01470.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a description of the tests of controls and their results. A Type 2 report adds tests of operating effectiveness over a period; everything else on the list appears in a Type 1 report too.\n\n**A description of the tests and results.** This is the answer. In a Type 2 engagement, the service auditor tests whether the controls operated effectively throughout the specified period, here January 1 through September 30, Year 2, and describes the tests and their results. A Type 1 report includes no tests, which is why it cannot support reliance on controls.\n\n**Management's written assertion.** Service organization management provides a written assertion in both types. In a Type 2 engagement the assertion also covers operating effectiveness, but the assertion itself is not new. The mistake is treating the assertion as a Type 2 feature.\n\n**Opinion on suitable design.** Both types report on whether management's description is fairly presented and the controls are suitably designed. A Type 1 report stops there, as of a specified date; a Type 2 report adds an opinion on whether the controls operated effectively.\n\n**List of complementary user entity controls.** The description of the system lists the controls the service organization assumes its customers perform, in both types. The custodian's controls were designed on that assumption whether or not anyone tests them.\n\n| Feature | Type 1 | Type 2 |\n|---|---|---|\n| Fair description and suitable design | Yes | Yes |\n| Operating effectiveness | No | Yes |\n| Period | As of a date | Throughout a period |\n| Tests and results described | No | Yes |",
+      "followups": [
+        "Can a Type 1 report ever support reliance on controls?",
+        "How does Kodiak's auditor cover October through December?",
+        "What happens if the tests show deviations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01470.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between Type 1 and Type 2 reports. In plain English: a Type 1 report says the controls are fairly described and well designed on one day. A Type 2 report also says they worked over a stretch of time, and shows how the service auditor found that out.\n\n**The rule.** A Type 1 report covers whether management's description of the system is fairly presented and the controls are suitably designed, as of a specified date, with no tests of controls. It helps the user auditor understand the controls but provides no evidence that they worked. A Type 2 report covers the same matters plus whether the controls operated effectively throughout a specified period. The service auditor tests operating effectiveness and describes the tests and results, which can support a control risk assessment below the maximum.\n\n**Applied here.** The custodian's earlier Type 1 reports already contained management's assertion, the service auditor's opinion on the description and design, and the description of the system with its complementary user entity controls. What the new Type 2 report adds is the service auditor's tests of operating effectiveness for January 1 through September 30, Year 2, and their results. Those are what let Kodiak's auditor rely on the custodian's controls for that period, once it also addresses the months after September 30.\n\nSee [Type 1 and Type 2 Reports](/aud/internal-control/soc-reports#type-1-and-type-2-reports).",
+      "followups": [
+        "How can a user auditor use a Type 1 report?",
+        "Do SOC 2 reports also come in two types?",
+        "Why is a SOC 2 Type 2 report no substitute here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01470.mcq-explain-choices": 1,
+    "MCQ-AUD-01470.mcq-concept": 1
+  }
+}

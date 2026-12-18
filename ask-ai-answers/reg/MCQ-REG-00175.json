@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00175",
+  "hash": "6450d1f365a9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00175.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $55,300. The trust fund recovery penalty equals 100% of the unpaid taxes Kodiak withheld from its employees: $40,000 of income tax plus $15,300 of the employees' Social Security and Medicare tax.\n\n**$15,300.** This counts only the employees' share of FICA. The federal income tax withheld from their wages is also held in trust for the government, so it belongs in the penalty too.\n\n**$40,000.** This counts only the withheld income tax. The employees' Social Security and Medicare tax was also taken out of their paychecks, so it is a trust fund tax as well.\n\n**$55,300.** This is the answer. Both withheld amounts are trust fund taxes: $40,000 + $15,300 = $55,300. The CFO is a responsible person, since he or she signed all of Kodiak's checks and had authority over its payments, and acted willfully by choosing to pay suppliers while knowing the taxes were unpaid. The penalty is personal, so the IRS can collect it from the CFO even though Kodiak has gone out of business.\n\n**$70,600.** This adds Kodiak's $15,300 matching share of FICA. The employer's own payroll taxes were never withheld from anyone, so they are not trust fund taxes. They remain debts of the corporation only.\n\nThe $840 of FUTA tax is left out for the same reason: FUTA is the employer's own tax, and nothing is withheld for it.",
+      "followups": [
+        "Could Kodiak's bookkeeper also be a responsible person?",
+        "What if the CFO did not know the taxes were unpaid?",
+        "Can the IRS collect the penalty from more than one person?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00175.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which payroll taxes the trust fund recovery penalty reaches and whom it reaches.\n\nWhen an employer withholds income tax and the employees' share of FICA from paychecks, that money belongs to the government. The employer holds it in trust until it is paid over. If it is not paid, the IRS can assess a penalty equal to 100% of the unpaid trust fund taxes against any person who meets two tests:\n\n- **Responsible person:** someone with authority over the business's payments, such as an owner, officer, or bookkeeper.\n- **Willful failure:** the person knew the taxes were unpaid and chose not to pay them.\n\nThe test for what counts is simple: was the tax taken out of an employee's pay?\n\n| Kodiak's unpaid item | Withheld from employees? | Trust fund tax? |\n|---|---|---|\n| Income tax withheld, $40,000 | Yes | Yes |\n| Employees' FICA, $15,300 | Yes | Yes |\n| Kodiak's matching FICA, $15,300 | No | No |\n| FUTA, $840 | No | No |\n\nThe CFO signed every check and paid suppliers instead of the IRS, so both tests are met. The penalty is $40,000 + $15,300 = $55,300, and because it is personal, Kodiak's failure does not protect the CFO. See [The Trust Fund Recovery Penalty](/reg/business-law/government-regulation-of-business#the-trust-fund-recovery-penalty).",
+      "followups": [
+        "Why is the employer's FICA match not held in trust?",
+        "Does the penalty apply if Kodiak is still operating?",
+        "What makes a failure to pay willful?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00175.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each unpaid item.** Ask whether it was withheld from employees' pay. The $40,000 of income tax and the $15,300 of employee FICA were. Kodiak's $15,300 match and the $840 of FUTA were not; they are the employer's own taxes.\n2. **Check the CFO against both tests.** Responsible person: the CFO signed all of Kodiak's checks. Willful: the CFO knew the taxes were unpaid and chose to pay suppliers. Both are met.\n3. **Add the trust fund taxes.** $40,000 + $15,300 = $55,300.\n4. **Apply the 100% rate.** The penalty equals the full unpaid trust fund amount: 100% × $55,300 = $55,300.\n5. **Note what is left.** The $15,300 match plus the $840 of FUTA, $16,140 in all, stays a debt of the corporation and is not part of the penalty.\n\nThe answer is $55,300.\n\nOn the exam, a trust fund question usually lists the employer's own taxes beside the withheld ones. Strike out anything that never came out of a paycheck before you add.",
+      "followups": [
+        "What if Kodiak had paid over the income tax withheld?",
+        "Does the penalty reach withheld additional Medicare tax?",
+        "Does the business's failure end the CFO's liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00175.mcq-explain-choices": 1,
+    "MCQ-REG-00175.mcq-concept": 1,
+    "MCQ-REG-00175.mcq-steps": 1
+  }
+}

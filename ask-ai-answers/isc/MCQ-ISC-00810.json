@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00810",
+  "hash": "151c23d3c430",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00810.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is unmodified, since carving out is not a scope limitation. The carve-out method defines what the examination covers. Kingfisher's controls sit outside that boundary by design, so leaving them untested is not a failure to obtain evidence.\n\n**Qualified, for a scope limitation over Kingfisher's controls.** A scope limitation is an inability to obtain sufficient appropriate evidence about the subject matter. Under the carve-out method, Kingfisher's controls are not part of the subject matter, so there is nothing about them the service auditor was supposed to examine and could not. There is no limitation to qualify for.\n\n**Disclaimed, since controls needed to meet the criteria were untested.** A disclaimer is for a scope limitation whose possible effects are pervasive. Excluding a subservice organization is a way of presenting the system, chosen by Bear Co.'s management, not a gap in the evidence. And Honeycomb & Hollow tested everything in scope, including Bear Co.'s monitoring of Kingfisher.\n\n**Unmodified, since carving out is not a scope limitation.** This is the answer. The report handles Kingfisher in three ways that are not modifications: the description identifies Kingfisher, describes its services, and lists the complementary subservice organization controls (CSOCs); the scope section states that Kingfisher's controls were excluded and not evaluated; and the opinion is conditioned on the CSOCs operating as assumed. With all of Bear Co.'s own controls meeting the criteria, the opinion is unmodified.\n\n**Adverse, since Kingfisher's controls are needed to meet the criteria.** An adverse opinion requires evidence that controls failed to meet the criteria, with pervasive effects. Being needed is not the same as failing, and nothing here shows a failure. The need is what the condition on the CSOCs addresses.\n\nUsers look to Kingfisher's own report for assurance about Kingfisher's controls.",
+      "followups": [
+        "What does the service auditor test about Kingfisher under carve-out?",
+        "Would the inclusive method change the opinion?",
+        "What would a real scope limitation look like here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00810.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question combines the carve-out method with the types of opinions. The point is the difference between a scope that is defined narrowly and a scope that is limited.\n\nThe idea: every SOC examination has a boundary, the system as management describes it. Under the carve-out method, Bear Co.'s management draws that boundary around its own controls and leaves Kingfisher's outside. The service auditor examines everything inside the boundary. A scope limitation is something else: the service auditor cannot get the evidence it needs about something inside the boundary, such as when records are destroyed.\n\n| | Carve-out exclusion | Scope limitation |\n|---|---|---|\n| What happens | The subservice organization's controls are outside the subject matter | Evidence about the subject matter cannot be obtained |\n| How the report shows it | Scope section states the exclusion; opinion conditioned on CSOCs | A paragraph before the opinion explains the limitation |\n| Opinion | Unmodified, if everything in scope meets the criteria | Qualified or disclaimer, depending on pervasiveness |\n\nBear Co. presents Kingfisher by the carve-out method, so Honeycomb & Hollow does not evaluate Kingfisher's controls. All of Bear Co.'s own controls, including its monitoring of Kingfisher, were tested and met the criteria. The exclusion is how the system is presented, not a gap in the evidence, so the opinion is unmodified, conditioned on the CSOCs. Bear Co.'s director can be told that leaving Kingfisher's controls untested does not modify the opinion; users get assurance about Kingfisher from its own report. See [Types of Opinions and Report Modifications](/isc/soc-engagements/reporting-on-soc-engagements#types-of-opinions-and-report-modifications).",
+      "followups": [
+        "Why is the carve-out method the more common one?",
+        "Does the condition on CSOCs appear in the opinion's wording?",
+        "What scope limitation would lead to a disclaimer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00810.mcq-explain-choices": 1,
+    "MCQ-ISC-00810.mcq-concept": 1,
+    "MCQ-ISC-00810.mcq-remember": 1
+  }
+}

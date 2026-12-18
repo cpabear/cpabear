@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00478",
+  "hash": "9ec03b398e29",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00478.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,919. Net investment income is $150,000 + $50,000 + $40,000 - $30,000 = $210,000, and the §4940 tax is 1.39% × $210,000 = $2,919.\n\n**$2,919.** This is the answer. The dividends, the interest, and the gain on stock held as an investment are investment income, and the investment management fees are an expense of producing it.\n\n**$3,336.** This leaves out the fees: 1.39% × $240,000 = $3,336. The expenses of producing investment income reduce net investment income.\n\n**$4,200.** This uses the 2% rate that applied before 2020: 2% × $210,000 = $4,200. The tax on a private foundation's net investment income is now a flat 1.39%.\n\n**$14,039.** This taxes the $800,000 of contributions too: 1.39% × ($800,000 + $210,000) = 1.39% × $1,010,000 = $14,039. Gifts a foundation receives are not investment income.\n\nThe $400,000 of grants to public charities is there to distract. The grants are how the foundation carries out its purpose. They do not reduce net investment income, though they count toward the roughly 5% the foundation must distribute each year.",
+      "followups": [
+        "What if the stock had been sold at a $40,000 loss?",
+        "How much must the foundation distribute each year?",
+        "Would a public charity owe this tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00478.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the §4940 excise tax on a private foundation's net investment income. Public charities do not pay it. A private foundation, usually funded by one family or company, pays it every year at a flat 1.39%.\n\nThe rule is mostly about what counts:\n\n| Item | In net investment income? |\n|---|---|\n| Interest, dividends, rents, and royalties | Yes: gross investment income |\n| Net gains on selling investment property | Yes; capital losses offset capital gains but not other income |\n| Expenses of producing the investment income | Deducted |\n| Contributions received | No |\n| Grants paid to charities | No; they count toward required distributions instead |\n\nFor the Bear Family Foundation:\n\n$150,000 dividends + $50,000 interest + $40,000 gain - $30,000 investment management fees = $210,000\n\nThe tax is 1.39% × $210,000 = $2,919. The $800,000 from the Bear family is a gift, not income from investments, and the $400,000 of grants is spending on the foundation's purpose, not an expense of earning investment income. See [Private Foundation Excise Taxes](/tcp/entity-tax-compliance/tax-exempt-organizations#private-foundation-excise-taxes).",
+      "followups": [
+        "What other excise taxes does a private foundation face?",
+        "What if the foundation also had a $15,000 capital loss?",
+        "How is self-dealing taxed at a private foundation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00478.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the investment income.** Dividends $150,000 + interest $50,000 + gain on investment stock $40,000 = $240,000.\n2. **Subtract the expenses of producing it.** $240,000 - $30,000 of investment management fees = $210,000 of net investment income.\n3. **Leave out what is not investment income.** The $800,000 of contributions is a gift, and the $400,000 of grants is charitable spending, not an investment expense.\n4. **Apply the rate.** 1.39% × $210,000 = $2,919.\n\nAnswer: $2,919.\n\nOn the exam, sort each line as income from investments, an expense of investing, or neither. The \"neither\" lines, gifts in and grants out, are usually the largest numbers in the table and the ones to leave out.",
+      "followups": [
+        "Do the grants help meet the 5% distribution rule?",
+        "Would rent from investment property count as investment income?",
+        "What if the fees had been $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00478.mcq-explain-choices": 1,
+    "MCQ-TCP-00478.mcq-concept": 1,
+    "MCQ-TCP-00478.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01272",
+  "hash": "f14ea9e62308",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01272.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $710,000. A cost is direct to a cost object if it can be traced to it economically and conveniently; whether it is fixed or variable does not matter.\n\n**$550,000.** This counts only the food ($310,000) and the hourly wages ($240,000), the costs that move with business. That mixes up two separate classifications: fixed versus variable describes behavior, while direct versus indirect describes traceability. The lease and the manager's salary are fixed, but they exist for Lakeside alone.\n\n**$620,000.** This leaves out the $90,000 lease, probably from the rule of thumb that rent is indirect. Rent is indirect when several cost objects share the space, like a factory used by several product lines. This lease covers only Lakeside's building, so it traces to Lakeside.\n\n**$640,000.** This leaves out the manager's $70,000 salary. A manager's salary is indirect to the meals the manager oversees, but it is direct to the unit the manager runs. Lakeside's manager runs only Lakeside.\n\n**$710,000.** This is the answer: $310,000 + $240,000 + $90,000 + $70,000. Every one of these costs exists because of Lakeside.\n\nThe two items left out, the $60,000 share of head office costs and the $25,000 share of the television campaign, support all three restaurants. Kodiak can only allocate them, so they are indirect costs of Lakeside. Lakeside's total costs, direct and indirect, are $795,000.",
+      "followups": [
+        "Would the manager's salary be direct to each menu item?",
+        "Why are allocated costs left out of segment margin?",
+        "Can a variable cost be indirect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01272.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests direct and indirect costs, which only make sense in relation to a cost object.\n\nThe idea: pick the thing you are costing, here one restaurant. Any cost that exists for that thing alone, and that you can trace to it without much effort, is direct. A cost shared with other cost objects has to be divided among them by some allocation, so it is indirect.\n\nThe rule: a direct cost can be traced to a specific cost object economically and conveniently; an indirect cost cannot, so it must be allocated. The same cost can be direct to one cost object and indirect to another. A department manager's salary is direct to the department and indirect to each product the department makes.\n\nApplied to Lakeside: the food, the staff wages, the lease of Lakeside's own building, and the salary of Lakeside's own manager all trace to the restaurant, for $310,000 + $240,000 + $90,000 + $70,000 = $710,000. Two of those costs are fixed, which does not change their classification. The head office costs and the television campaign serve all three restaurants, so the $85,000 charged to Lakeside is an allocation: indirect.\n\nThe chapter's section on [Direct and Indirect Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#direct-and-indirect-costs) gives more examples, and [Traceable and Common Fixed Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#traceable-and-common-fixed-costs) applies the idea to segment reporting.",
+      "followups": [
+        "What is the difference between traceable and common fixed costs?",
+        "Would Lakeside's lease be avoidable if it closed?",
+        "Is factory rent ever a direct cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01272.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the cost object.** It is the Lakeside restaurant, not a meal or the whole company.\n2. **Ask of each cost: does it exist for Lakeside alone?**\n   - Food and beverages served at Lakeside: yes, $310,000\n   - Wages of Lakeside's staff: yes, $240,000\n   - Lease of the Lakeside building: yes, $90,000\n   - Salary of Lakeside's manager: yes, $70,000\n   - Share of head office costs: no, shared by three restaurants\n   - Share of the television campaign: no, shared by three restaurants\n3. **Add the direct costs.** $310,000 + $240,000 + $90,000 + $70,000 = $710,000.\n4. **Check the total.** The indirect costs are $60,000 + $25,000 = $85,000, and $710,000 + $85,000 = $795,000, all the costs charged.\n\nLakeside's direct costs are $710,000. On the exam, watch for the words \"share of\" or \"allocated\": they signal an indirect cost.",
+      "followups": [
+        "Which of these costs are fixed and which are variable?",
+        "What if the cost object were a single meal?",
+        "How would Kodiak compute Lakeside's segment margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01272.mcq-explain-choices": 1,
+    "MCQ-BAR-01272.mcq-concept": 1,
+    "MCQ-BAR-01272.mcq-steps": 1
+  }
+}

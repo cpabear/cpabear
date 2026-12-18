@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01504",
+  "hash": "b0f53a7d88c5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01504.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $490,000. A change in the transaction price is allocated to the performance obligations on the same basis as at contract inception, and the part allocated to obligations already satisfied adjusts revenue in the period of the change.\n\n**$485,000.** This takes the whole $40,000 decrease out of Year 1 revenue. The $10,000 allocated to the maintenance covers two years, and only the half that relates to the year already performed is a Year 1 adjustment. The other $5,000 reduces revenue in Year 2 as that maintenance is provided.\n\n**$490,000.** Before the change, Year 1 revenue was $450,000 for the machine plus $75,000 for one year of maintenance, or $525,000. The $40,000 decrease is split 75% and 25%, the inception ratio: $30,000 to the machine, which comes out of revenue at once because the machine was delivered on January 1, and $10,000 to the maintenance, half of which relates to Year 1. $525,000 - $30,000 - $5,000 = $490,000.\n\n**$505,000.** This spreads the $40,000 evenly over the two years, $20,000 each, as if the whole change related to future service. The machine has already been delivered, so the $30,000 allocated to it reduces revenue in the period of the change rather than being deferred.\n\n**$525,000.** This keeps the inception estimate of $60,000. The estimate of variable consideration is updated at the end of each reporting period, and the effect on obligations already satisfied is recognized then.\n\nThe new standalone selling prices ($480,000 and $120,000) are a trap. Using them would give the machine 80% of the decrease, but ASC 606 does not reallocate for changes in standalone selling prices after inception.",
+      "followups": [
+        "What if the variable fee related only to the maintenance?",
+        "How would Kodiak compute its Year 2 revenue?",
+        "Why are the later standalone selling prices ignored?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01504.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a change in the transaction price after inception is allocated and recognized.\n\nThe idea: the allocation made at inception sets each obligation's share of the price for the life of the contract. When the estimate of variable consideration changes, the change is shared the same way, and whatever share belongs to work already done is caught up at once.\n\nThe rule: ASC 606 allocates a change in the transaction price to the performance obligations on the same basis as at contract inception, using the original standalone selling prices. The seller does not reallocate for changes in standalone selling prices after inception. The part allocated to an obligation already satisfied is recognized as revenue, or as a reduction of revenue, in the period the price changes. A change that relates entirely to one obligation goes entirely to that obligation instead.\n\nApplied to Kodiak: the $600,000 price was allocated 75% to the machine and 25% to the maintenance, and Year 1 revenue was on track to be $450,000 + $75,000 = $525,000. Lowering the fee estimate from $60,000 to $20,000 cuts the price by $40,000. Kodiak allocates $30,000 to the machine, already delivered, so it reduces Year 1 revenue in full, and $10,000 to the maintenance, half performed, so $5,000 reduces Year 1 revenue and $5,000 reduces Year 2's. Year 1 revenue is $490,000. The fee does not relate specifically to either promise, so the inception ratio applies.\n\nSee [Changes in the Transaction Price](/bar/technical-accounting-assets-and-revenue/revenue-recognition#changes-in-the-transaction-price).",
+      "followups": [
+        "What if the fee related only to the machine?",
+        "How is Year 2 maintenance revenue now computed?",
+        "When does the constraint limit variable consideration?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01504.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Allocate the original price.** The $600,000 equals the standalone selling prices: machine $450,000 (75%), maintenance $150,000 (25%).\n2. **Compute Year 1 revenue before the change.** $450,000 + $150,000 ÷ 2 = $525,000.\n3. **Measure the change.** $20,000 - $60,000 = a $40,000 decrease.\n4. **Allocate it at the inception ratio.** Machine: 75% × $40,000 = $30,000. Maintenance: 25% × $40,000 = $10,000.\n5. **Take out the part for satisfied work.** All $30,000 for the delivered machine, and half of the maintenance's $10,000, or $5,000.\n6. **Compute Year 1 revenue.** $525,000 - $30,000 - $5,000 = $490,000.\n\nYear 1 revenue is $490,000. On the exam, cross out any new standalone selling prices: a change in the price always uses the inception percentages.",
+      "followups": [
+        "How much maintenance revenue does Kodiak recognize in Year 2?",
+        "What if the estimate rose instead of fell?",
+        "What if the machine were delivered in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01504.mcq-explain-choices": 1,
+    "MCQ-BAR-01504.mcq-concept": 1,
+    "MCQ-BAR-01504.mcq-steps": 1
+  }
+}

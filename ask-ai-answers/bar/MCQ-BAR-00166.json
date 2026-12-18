@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00166",
+  "hash": "7754be8a2cf0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00166.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000 unfavorable. A price cut moves two variances at once: an unfavorable sales price variance on every unit sold and, if it works, a favorable sales volume variance on the extra units. Their net is the effect on contribution margin.\n\n**$12,000 unfavorable.** This is the answer. Price variance: ($37 - $40) × 24,000 = $72,000 U. Volume variance: (24,000 - 20,000) × ($40 - $25) = 4,000 × $15 = $60,000 F. Net, $12,000 U. As a check, contribution margin fell from 20,000 × $15 = $300,000 to 24,000 × $12 = $288,000.\n\n**$24,000 unfavorable.** This prices the 4,000 extra cabinets at the new contribution margin of $12, a volume variance of $48,000 F, against the $72,000 price variance. The $3 cut on those 4,000 cabinets is already in the price variance, which covers all 24,000 sold, so pricing them at $12 counts it twice. The volume variance uses the budgeted $15.\n\n**$72,000 unfavorable.** This is the sales price variance alone. It leaves out the $60,000 of budgeted contribution margin the 4,000 extra cabinets earned.\n\n**$88,000 favorable.** This is the change in revenue, from 20,000 × $40 = $800,000 to 24,000 × $37 = $888,000. Each extra cabinet also carries its $25 variable cost, so revenue overstates the effect on profit.\n\nFixed costs were as budgeted, so they do not change the comparison: contribution margin tells the whole story.",
+      "followups": [
+        "How many cabinets would the price cut need to break even?",
+        "What if fixed costs had risen to serve the extra volume?",
+        "Why does revenue overstate the gain from a price cut?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00166.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to judge a price cut, a decision that shows up in two variances pulling in opposite directions.\n\nLowering the price gives up margin on every unit sold, including the units the company would have sold anyway. In return it may win extra units, each earning a contribution margin. Whether the cut paid off depends on which effect is larger, and revenue alone cannot say, because each extra unit also brings its variable cost.\n\n- **Sales price variance** = (Actual price - Budgeted price) × Actual quantity: the margin given up on all units sold.\n- **Sales volume variance** = (Actual quantity - Budgeted quantity) × Budgeted CM per unit: the margin earned on the extra units.\n\n| Variance | Computation | Amount |\n|---|---|---:|\n| Sales price | ($37 - $40) × 24,000 | $72,000 U |\n| Sales volume | (24,000 - 20,000) × $15 | $60,000 F |\n| Net effect on contribution margin | | $12,000 U |\n\nThe volume variance uses the budgeted $15, not the new $12, because the price variance has already charged the $3 cut on every cabinet, the extra 4,000 included. Grizzly's revenue rose $88,000, yet contribution margin fell $12,000: the 4,000 cabinets won were not enough to make up for the $3 given up on all 24,000. See [Judging a Price Cut](/bar/business-analysis-historical/mix-yield-and-sales-variances#judging-a-price-cut).",
+      "followups": [
+        "When is a favorable sales price variance bad news?",
+        "Who should answer for the result of the price cut?",
+        "How would a price increase show up in these variances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00166.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the budgeted contribution margin.** $40 - $25 = $15 a cabinet.\n2. **Compute the sales price variance.** ($37 - $40) × 24,000 = -$72,000, unfavorable.\n3. **Compute the sales volume variance.** (24,000 - 20,000) × $15 = $60,000, favorable.\n4. **Net them.** $60,000 F - $72,000 U = $12,000 unfavorable.\n5. **Check with total contribution margin.** Budget: 20,000 × $15 = $300,000. Actual: 24,000 × ($37 - $25) = 24,000 × $12 = $288,000. The drop is $12,000.\n\nThe answer is $12,000 unfavorable.\n\nOn the exam, set aside the change in revenue ($888,000 against $800,000) when the question is about profit: it leaves out the $25 variable cost on each extra cabinet.",
+      "followups": [
+        "What if Grizzly had sold 26,000 cabinets?",
+        "What is the static budget variance in revenue?",
+        "Does the unchanged fixed cost matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00166.mcq-explain-choices": 1,
+    "MCQ-BAR-00166.mcq-concept": 1,
+    "MCQ-BAR-00166.mcq-steps": 1
+  }
+}

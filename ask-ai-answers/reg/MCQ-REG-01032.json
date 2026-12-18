@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01032",
+  "hash": "2a4caab8aef6",
+  "answers": [
+    {
+      "id": "MCQ-REG-01032.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $450,000. With a valid alternative valuation date election, every asset in the estate is valued at the earlier of 6 months after death or the date it is distributed or sold, and the heir's basis is that value.\n\n**$250,000.** This is the father's cost, a carryover basis. Carryover basis is the rule for gifts. Property acquired from a decedent takes a basis equal to its value for estate tax purposes.\n\n**$400,000.** This is the value at the date of death, as if the election applied only to the stock, which fell. The election cannot be made asset by asset: once elected, it applies to all of the estate's property, including the land, whose value rose.\n\n**$430,000.** This uses the value on the date of distribution. The distribution date matters only for property distributed or sold within 6 months after death. The land was distributed 9 months after death, so it is valued at the 6-month date.\n\n**$450,000.** This is the answer. The estate still held the land 6 months after the death, so its value then, $450,000, is its value for the estate and Jordan's basis.\n\n| Date | Land's value | Used? |\n|---|---:|---|\n| Death, February 2026 | $400,000 | No: the election was made |\n| 6 months after death | $450,000 | Yes |\n| Distribution, 9 months after death | $430,000 | No: after 6 months |\n\nJordan's holding period is long-term, as it is for all property acquired from a decedent.",
+      "followups": [
+        "What if the land had been distributed after 4 months?",
+        "When may an executor not elect the alternative valuation date?",
+        "Is inherited property always long-term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01032.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the **alternative valuation date**. Inherited property normally takes a basis equal to its fair market value at the date of death. The alternative valuation date lets an executor value the estate later instead, which helps when the estate's assets fall after death: a lower estate value means a lower estate tax. The heir's basis follows the value used for the estate.\n\nThe rule:\n\n- The executor may elect it only if it reduces **both** the value of the gross estate **and** the estate tax.\n- The election applies to **all** of the estate's property, not just the assets that fell.\n- Each asset is valued at the earlier of **6 months after death** or the date it is distributed or sold.\n\nApplied here: the stock's sharp decline makes the election reduce both the gross estate and the estate tax, so it is valid. Because it covers everything, the land is revalued too, even though it rose from $400,000 to $450,000. The estate still held the land 6 months after death and distributed it only at 9 months, so the 6-month value applies, and Jordan's basis is $450,000. The $430,000 value at distribution would matter only if the land had left the estate within the 6 months, and the father's $250,000 cost does not matter at all.\n\nSee [Alternative Valuation Date](/reg/property-transactions/determination-of-basis#alternative-valuation-date).",
+      "followups": [
+        "Why must the election reduce the estate tax too?",
+        "How would a sale by the estate change the valuation date?",
+        "What basis does a gift take compared with this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01032.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the election.** It reduces both the gross estate and the estate tax, so it is valid, and it applies to every asset, the land included.\n2. **Find the land's valuation date.** The earlier of 6 months after death or the distribution date. The distribution came at 9 months, so the 6-month date is earlier.\n3. **Take the value on that date.** $450,000.\n4. **Set the basis.** Jordan's basis equals the land's value for the estate: $450,000.\n\nThe answer is $450,000. On the exam, once the election is made, find each asset's own date: if it was distributed or sold within 6 months, use that date; otherwise, use 6 months after death.",
+      "followups": [
+        "What if the estate sold the land at 5 months?",
+        "Would Jordan's basis be $400,000 without the election?",
+        "Is the land's holding period long-term for Jordan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01032.mcq-explain-choices": 1,
+    "MCQ-REG-01032.mcq-concept": 1,
+    "MCQ-REG-01032.mcq-steps": 1
+  }
+}

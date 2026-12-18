@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01461",
+  "hash": "c43da66d9109",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01461.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to review April's manual entries to the control account. A difference that first appears in one month and stays the same points to one posting made in one record and not the other that month, and manual entries to the control account bypass the subledger.\n\n**Review April's manual entries to the control account.** This is the answer. Comparing the reconciliations shows when the difference first appeared: March agreed, and April did not. The control account's manual entries for that month are the first place to look, because they go straight to the ledger without a matching posting in any customer's account. A ledger that is higher fits a posting that reached the ledger and not the subledger.\n\n**Rerun both reports with matching dates and parameters.** Reports run on different days or with different parameters do produce differences, so checking them is a sound step when they might not match. Here the facts say both reports were run as of each month-end with the same parameters, so they are not the cause.\n\n**Confirm a sample of customers' balances as of December 31.** Confirmations compare the subledger with customers' own records, which is outside evidence about whether the balances are right. The difference here is between Panda's two internal records, and it arose in April, so a year-end confirmation does not target it.\n\n**Trace December's sales invoices to the customers' accounts.** The difference has been exactly $2,400 since April. An error in a later month's postings would have changed it, so December's invoices are not its source.\n\nThe $60,000 materiality figure does not change the approach: an unexplained difference is investigated until it is explained, not written off as a plug.",
+      "followups": [
+        "What does a difference divisible by 9 suggest?",
+        "When may a small residual be written off?",
+        "What if the difference grew each month instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01461.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to investigate a difference that has no explanation yet. An unexplained difference is not an answer; it is work not yet done, and a few clues narrow the search.\n\nThe chapter's clues:\n\n- A difference equal to a single transaction suggests a posting made in one record and not the other.\n- A difference equal to twice an item suggests a sign error.\n- A difference evenly divisible by 9 suggests a transposition.\n- Comparing this period's reconciliation with earlier ones shows when the difference first appeared, and the control account's manual entries for that period are the first place to look, because they bypass the subledger.\n- Reports run on different days, or with different parameters, will not agree.\n\nApplied to Panda: the reconciliations agreed through March, and from April on the ledger has exceeded the subledger by the same $2,400. A constant amount that appeared in one month points to one item posted in one record and not the other in April. Report timing is ruled out, because both reports were run as of each month-end with the same parameters. So the first procedure is to review the manual entries posted to the control account in April.\n\nMateriality of $60,000 does not end the matter. The chapter's rule is never to book a plug, and to judge a difference on more than its size.\n\nSee [Investigating an Unexplained Difference](/far/accounting-basics/reconciliations-and-rollforwards#investigating-an-unexplained-difference).",
+      "followups": [
+        "What if the difference were exactly twice an invoice?",
+        "Why are manual entries the first place to look?",
+        "When does an unexplained difference signal a control deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01461.mcq-explain-choices": 1,
+    "MCQ-FAR-01461.mcq-concept": 1,
+    "MCQ-FAR-01461.mcq-remember": 1
+  }
+}

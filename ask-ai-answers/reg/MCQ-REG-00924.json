@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00924",
+  "hash": "2fed757e937b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00924.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Panda avoids the substantial understatement penalty without disclosing the position. An undisclosed position needs substantial authority, and Panda's has it.\n\n**Avoids the penalty without disclosure.** This is the answer. Substantial authority is an objective test: the weight of the authorities supporting the position must be substantial compared with the weight of those against it. Panda's CPA concluded exactly that, so the item is left out of the understatement even if the IRS disallows it. It does not matter that the position is less likely than not to be sustained; substantial authority sits at roughly 40% on the ladder, below more likely than not.\n\n**Avoids the penalty only if disclosed on Form 8275.** Disclosure is what saves a position that has only a reasonable basis: it lowers the standard from substantial authority to reasonable basis. A position that already has substantial authority does not need it.\n\n**Avoids the penalty only if more likely than not.** More likely than not is the standard for tax shelters and reportable transactions. A taxpayer gets no reduction for a tax shelter item and needs this belief for the reasonable cause defense on a reportable transaction or a corporation's tax shelter item. Panda's deduction is neither.\n\n**Subject to the penalty unless it shows reasonable cause.** Reasonable cause and good faith is a separate defense for an item that is in the understatement. Panda's item never gets there, so it needs no defense.\n\n| Standard | Rough likelihood | What it supports |\n|---|---|---|\n| Reasonable basis | About 20% | A disclosed position |\n| Substantial authority | About 40% | An undisclosed position |\n| More likely than not | More than 50% | Tax shelters and reportable transactions |",
+      "followups": [
+        "What counts as authority for the substantial authority test?",
+        "Would disclosure protect a frivolous position?",
+        "What standard does the preparer need for this position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00924.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the ladder of standards for return positions and which rung an undisclosed position must reach.\n\nThe idea: a return position does not have to be a sure winner. The Code asks how strong its support is, and the stronger it is, the more protection the taxpayer gets if the IRS later disagrees. Disclosure can make up for a weaker position, but only to a point.\n\nThe rule: the standards, from lowest to highest, are not frivolous, reasonable basis (about 20%), substantial authority (about 40%), and more likely than not (more than 50%). The percentages are rules of thumb, not part of the regulations. For the substantial understatement penalty, an item is left out of the understatement if it has substantial authority, or if it is adequately disclosed and has a reasonable basis. Substantial authority is objective: it weighs the authorities for the position against those against it. More likely than not matters for tax shelters and reportable transactions.\n\nApplied to Panda: its CPA found that the authorities supporting the deduction are substantial compared with those against it, so the position has substantial authority. It is not a tax shelter item or a reportable transaction. The item is left out of the understatement, so Panda avoids the penalty without filing Form 8275, even though the deduction is less likely than not to be sustained.\n\nSee [Standards for Return Positions](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#standards-for-return-positions) and [Disclosing a Position](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#disclosing-a-position) in the chapter.",
+      "followups": [
+        "When should Panda use Form 8275-R instead of Form 8275?",
+        "Can disclosure help a tax shelter item?",
+        "Is substantial authority judged by the taxpayer's own beliefs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00924.mcq-explain-choices": 1,
+    "MCQ-REG-00924.mcq-concept": 1
+  }
+}

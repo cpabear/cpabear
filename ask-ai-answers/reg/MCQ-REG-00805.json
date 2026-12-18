@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00805",
+  "hash": "d0c844d6e938",
+  "answers": [
+    {
+      "id": "MCQ-REG-00805.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. Only Lin's wages bear Social Security and Medicare taxes. The $110,000 of ordinary business income that passes through to him, and its distribution, do not.\n\n**$0.** This treats every payment from an S corporation to its owner as free of employment taxes. Wages paid to a shareholder-employee are subject to Social Security and Medicare taxes like any employee's, and Lin's $90,000 is wages.\n\n**$90,000.** This is the answer. Panda's $200,000 of income before Lin's pay splits into $90,000 of wages, which bear payroll taxes, and $200,000 - $90,000 = $110,000 of ordinary business income, which passes through on his K-1 and is not self-employment income.\n\n**$110,000.** This taxes the pass-through income instead of the wages, reversing the rule. Ordinary business income that passes through to a shareholder is subject to income tax, but not to Social Security or Medicare tax, and distributing it does not change that.\n\n**$200,000.** This treats Lin like a sole proprietor, whose entire net earnings from the business are subject to self-employment tax. An S corporation's pass-through income is not self-employment income, so only the wage portion bears payroll taxes.\n\nThe $110,000 distribution is a distractor for the payroll tax question: it is tax free to the extent of Lin's stock basis and has no effect on employment taxes either way.",
+      "followups": [
+        "What if Lin's $90,000 salary were unreasonably low?",
+        "Does the $110,000 qualify for the QBI deduction?",
+        "How does the $110,000 distribution affect Lin's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00805.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the payroll tax advantage of an S corporation and why reasonable compensation matters.\n\nIn plain English: an S corporation owner who works in the business wears two hats. As an employee, he earns wages. As a shareholder, he receives the business's remaining income through the K-1. The two are taxed differently:\n\n| Income | Income tax | Social Security and Medicare |\n|---|---|---|\n| Wages (reasonable compensation) | Yes | Yes |\n| Ordinary business income passed through | Yes | No |\n| Distributions | Tax free to the extent of stock basis | No |\n\nFor Lin, Panda's $200,000 splits into $90,000 of wages and $110,000 of ordinary business income. Only the $90,000 is subject to Social Security and Medicare taxes. A sole proprietor with the same $200,000 would owe self-employment tax on all of it.\n\nThat gap is the payroll tax advantage that leads many closely held businesses to choose S status. It is also why the IRS insists that a shareholder who works for the corporation be paid reasonable compensation as W-2 wages before taking distributions: without that rule, an owner could pay himself nothing and avoid payroll taxes entirely. If the salary is too low, the IRS recharacterizes distributions as wages. See [When businesses choose an S corporation](/reg/taxation-of-entities/s-corporation#when-businesses-choose-an-s-corporation).",
+      "followups": [
+        "How does a partner's self-employment income compare?",
+        "When is an S corporation a poor fit for owners?",
+        "What other advantages does an S corporation offer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00805.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify Lin's two kinds of income from Panda.** Wages for his work and his share of ordinary business income as the sole shareholder.\n2. **Measure the wages.** $90,000, which is reasonable compensation.\n3. **Measure the pass-through income.** $200,000 - $90,000 = $110,000 of ordinary business income.\n4. **Apply payroll taxes to the wages only.** Wages to a shareholder-employee are subject to Social Security and Medicare taxes: $90,000.\n5. **Leave out the pass-through income and its distribution.** S corporation income passed through on a K-1 is not self-employment income, and the $110,000 distribution does not change that.\n6. **Answer.** $90,000 is subject to Social Security and Medicare taxes.\n\nOn the exam, when an S corporation question asks about payroll or self-employment taxes, find the wages and stop there. The rest of the owner's income, whether distributed or not, is outside the payroll tax base.",
+      "followups": [
+        "What if Panda paid Lin $120,000 of wages instead?",
+        "What if Panda were a sole proprietorship?",
+        "What if Lin did no work for Panda at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00805.mcq-explain-choices": 1,
+    "MCQ-REG-00805.mcq-concept": 1,
+    "MCQ-REG-00805.mcq-steps": 1
+  }
+}

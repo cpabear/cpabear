@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01369",
+  "hash": "d52992de12c3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01369.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"To reduce the risk that misstatements in total exceed materiality.\" Performance materiality is set below overall materiality so that the misstatements the audit misses, added to those left uncorrected, are unlikely to reach a material total.\n\n**Amount below which misstatements need not be accumulated.** That describes the clearly trivial amount. It is much smaller than either materiality amount, and it decides which misstatements the auditor tracks, not how the procedures are designed.\n\n**Reduce the risk that misstatements in total exceed materiality.** This is the answer. If Honeycomb designed every procedure to catch only misstatements as large as $400,000, several smaller ones could slip through and add up to a material total. Designing procedures around $300,000 leaves a $100,000 cushion for misstatements the audit does not detect.\n\n**Lower level for items users judge at smaller amounts.** That is materiality for particular items, such as related party transactions. It answers a different question, which items users care about at a smaller amount, and each such level gets its own performance materiality.\n\n**Amount used at the end to evaluate uncorrected misstatements.** That is overall materiality's job. Performance materiality is used to plan and perform procedures; overall materiality, $400,000 here, is used at the end to evaluate whether the uncorrected misstatements, taken together, are material.\n\nBear's effective controls and few past misstatements explain why performance materiality sits at 75% of overall materiality, the high end of the usual 50% to 75% range.",
+      "followups": [
+        "When would performance materiality be set closer to 50%?",
+        "How does tolerable misstatement relate to performance materiality?",
+        "What does AS 2105 use instead of performance materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01369.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the purpose of performance materiality.\n\nIn plain English, an audit does not find every misstatement. If the auditor aimed every test only at errors as large as overall materiality, several errors just under that size could go unnoticed and, together, add up to a material amount. Aiming the work at a smaller amount builds in a safety margin.\n\nThe rule: performance materiality is the amount (or amounts) set below overall materiality to reduce to an appropriately low level the probability that uncorrected and undetected misstatements, in total, exceed materiality. It is a matter of judgment, often roughly 50% to 75% of overall materiality, and it is set lower when prior audits found many misstatements, when more are expected, or when the auditor's understanding of the entity is limited, as in a first-year audit. Performance materiality is used to plan and perform procedures; overall materiality is used at the end to evaluate the uncorrected misstatements.\n\nApplied to Bear: overall materiality is $400,000 and performance materiality is $300,000, or 75%. Bear's effective controls and few past misstatements justify the high end of the range. Honeycomb designs its procedures around $300,000, which leaves a $100,000 cushion for misstatements the audit does not detect.\n\nSee [Performance Materiality](/aud/audit-planning-and-risk-assessment/materiality#performance-materiality) for the chapter's example.",
+      "followups": [
+        "Why is performance materiality lower in a first-year audit?",
+        "Is performance materiality used to evaluate misstatements at the end?",
+        "How does the clearly trivial amount differ from performance materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01369.mcq-explain-choices": 1,
+    "MCQ-AUD-01369.mcq-concept": 1
+  }
+}

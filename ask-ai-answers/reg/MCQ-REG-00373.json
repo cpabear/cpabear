@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00373",
+  "hash": "5f8a76799e1d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00373.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $194,296. The binding contract signed on November 15, 2024, makes the machine property acquired before January 20, 2025, so it gets the 20% bonus rate when placed in service in 2026. The provisions apply in order: Section 179 of $100,000, then 20% bonus depreciation on the remaining $300,000, or $60,000, then MACRS on the last $240,000: $240,000 × 14.29% = $34,296. Total: $100,000 + $60,000 + $34,296 = $194,296.\n\n**$194,296.** This is the answer, with each provision applied to the basis the one before it leaves.\n\n**$202,870.** This applies MACRS to $300,000 without first subtracting the $60,000 of bonus depreciation: $100,000 + $60,000 + $300,000 × 14.29% = $202,870. Bonus depreciation reduces the basis that MACRS depreciates.\n\n**$211,438.** This takes the 20% bonus on the full $400,000, $80,000, before Section 179, then $100,000 of Section 179 and MACRS on $220,000, $31,438. Section 179 comes first, and bonus depreciation applies only to the basis left after it.\n\n**$400,000.** This uses the 100% bonus rate because the machine was placed in service in 2026. Property bought under a written binding contract is acquired on the contract date, here before January 20, 2025, so the old phase-down rate of 20% applies.",
+      "followups": [
+        "What if the contract had been signed in February 2025?",
+        "What if Panda placed the machine in service in 2027?",
+        "Why elect Section 179 on a machine like this one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00373.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules: how a binding contract fixes the bonus depreciation rate, and the order in which Section 179, bonus depreciation, and MACRS apply.\n\n**The bonus rate.** Bonus depreciation is 100% for property acquired after January 19, 2025. Property bought under a written binding contract is acquired on the date the contract is signed, so a contract signed before January 20, 2025, leaves the property on the old phase-down: 40% if placed in service in 2025, 20% in 2026, and nothing after that. Panda's contract was signed November 15, 2024, so its machine gets 20%.\n\n**The order.** Each provision applies to the basis left by the one before it:\n\n| Step | Basis | Deduction |\n|---|---:|---:|\n| Section 179 elected | $400,000 | $100,000 |\n| Bonus depreciation, 20% | 300,000 | 60,000 |\n| MACRS, 14.29% | 240,000 | 34,296 |\n| Total | | $194,296 |\n\nThis is the same order the draft used for Kodiak Coffee's roasting line in the exercise, and the review confirmed it: a December 2024 binding contract, 20% bonus in 2026, and Section 179 first. The reduced bonus rate is also why Kodiak elected Section 179 for that asset rather than for property that already qualified for 100%. See [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "What if Panda had elected out of bonus for 7-year property?",
+        "Does the full Section 179 elected always reduce basis?",
+        "How would the mid-quarter convention change the MACRS step?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00373.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the bonus rate.** The binding contract was signed November 15, 2024, before January 20, 2025, so the machine is on the old phase-down: 20% when placed in service in 2026.\n2. **Apply Section 179 first.** $100,000, leaving $400,000 - $100,000 = $300,000.\n3. **Apply bonus depreciation next.** $300,000 × 20% = $60,000, leaving $300,000 - $60,000 = $240,000.\n4. **Apply MACRS last.** The machine is the only addition and went into service in June, so the half-year convention applies: $240,000 × 14.29% = $34,296.\n5. **Add.** $100,000 + $60,000 + $34,296 = $194,296.\n\nThe answer is $194,296. On the exam, write the basis down after each step, since each deduction is computed on what the step before it leaves.",
+      "followups": [
+        "What basis is left on the machine after 2026?",
+        "What bonus rate would a 2025 placement have gotten?",
+        "What if Panda had made no Section 179 election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00373.mcq-explain-choices": 1,
+    "MCQ-REG-00373.mcq-concept": 1,
+    "MCQ-REG-00373.mcq-steps": 1
+  }
+}

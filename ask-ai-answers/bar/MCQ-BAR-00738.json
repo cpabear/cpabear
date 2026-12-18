@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00738",
+  "hash": "2b1b4a4e4129",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00738.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. The lease term equals the machine's economic life, so the lease is sales-type, and its net investment is the lease receivable of $200,000 with no unguaranteed residual. Because there is a selling profit, the commission is expensed, not added.\n\n**$156,000.** This is the direct financing treatment: $200,000 - $50,000 deferred profit + $6,000 commission = $156,000. A direct financing lease defers the selling profit and includes initial direct costs in the net investment, but this lease meets the lease-term criterion, so it is sales-type.\n\n**$194,000.** This nets the commission against the receivable: $200,000 - $6,000. The commission is Kodiak's own cost of arranging the lease. It does not reduce what Panda owes, so it never comes off the receivable.\n\n**$200,000.** This is the answer. The net investment is the lease receivable, the $200,000 present value of the payments, plus the unguaranteed residual, which is zero here. Revenue of $200,000 less cost of goods sold of $150,000 gives a $50,000 selling profit, and because fair value ($200,000) differs from carrying amount ($150,000), the $6,000 commission is expensed at commencement.\n\n**$206,000.** This adds the commission to the net investment. Initial direct costs are deferred into a sales-type lease's net investment only when fair value equals carrying amount, that is, when there is no selling profit or loss. Here there is a $50,000 profit, so the $6,000 is expensed.",
+      "followups": [
+        "What if the machine's fair value equaled its $150,000 cost?",
+        "How much interest does Kodiak earn in Year 1?",
+        "Why is the commission expensed when there is a profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00738.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into a sales-type lease's net investment, and in particular what happens to initial direct costs.\n\nThe idea: in a sales-type lease, the lessor sells the asset on credit. The net investment is what the lessee owes it plus any part of the asset it expects to get back. A commission paid to land the deal is a cost of making the sale, and when the lessor books a sale with a profit, that cost is expensed right away, like a salesperson's commission on any sale.\n\nThe rule: the net investment is the lease receivable (the present value of the lease payments, including any guaranteed residual) plus the unguaranteed residual asset. Initial direct costs depend on the classification:\n\n| Classification | Initial direct costs |\n|---|---|\n| Sales-type, fair value differs from carrying amount | Expensed at commencement |\n| Sales-type, fair value equals carrying amount | Deferred, included in the net investment |\n| Direct financing | Included in the net investment |\n| Operating | Deferred and expensed over the lease term |\n\nKodiak's lease runs the machine's whole economic life, so it is sales-type, and fair value ($200,000) differs from cost ($150,000):\n\n```journal\nJan 1, Year 1\nDr. Net Investment in Lease[a] 200,000\nCr. Machinery Inventory[a] 150,000\nCr. Selling Profit on Lease[r] 50,000\n```\n\n```journal\nJan 1, Year 1\nDr. Commission Expense[x] 6,000\nCr. Cash[a] 6,000\n```\n\nThe net investment is $200,000. See [Sales-Type Leases](/bar/technical-accounting-combinations-and-reporting/leases#sales-type-leases).",
+      "followups": [
+        "What does Kodiak report as income in Year 1 overall?",
+        "Why is no unguaranteed residual recorded here?",
+        "How would a direct financing lease treat the commission?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00738.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the lease.** The five-year term equals the machine's five-year economic life, so the lease-term criterion is met: sales-type.\n2. **Measure the lease receivable.** The present value of the payments at the implicit rate is given: $200,000.\n3. **Measure the unguaranteed residual asset.** The expected residual value is zero, so there is none.\n4. **Add for the net investment.** $200,000 + $0 = $200,000.\n5. **Compute the selling profit.** Revenue $200,000 (the receivable, equal to fair value) less cost of goods sold $150,000 = $50,000.\n6. **Decide on the commission.** Fair value ($200,000) differs from carrying amount ($150,000), so the $6,000 is expensed at commencement and stays out of the net investment.\n\nThe answer is $200,000.\n\nOn the exam, check fair value against carrying amount before you touch initial direct costs. A difference means expense; equality means defer.",
+      "followups": [
+        "What is Kodiak's net effect on Year 1 income at commencement?",
+        "How would the answer change for a direct financing lease?",
+        "What if Kodiak expected a residual value of $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00738.mcq-explain-choices": 1,
+    "MCQ-BAR-00738.mcq-concept": 1,
+    "MCQ-BAR-00738.mcq-steps": 1
+  }
+}

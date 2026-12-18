@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00567",
+  "hash": "04de05d6f92e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00567.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is destruction, by shredding or disintegrating the media. Kingfisher needs one method that works on both solid-state drives and magnetic tapes, defeats laboratory recovery, and needs no prior encryption. Only destruction meets all three, and it suits media that will not be reused.\n\n**Clearing, by overwriting all of the stored data with zeros.** Clearing defeats ordinary recovery tools, not laboratory techniques, so it fails Kingfisher's standard on its own terms. Overwriting is also unreliable on solid-state drives, which spread data across spare memory blocks that ordinary overwriting cannot reach.\n\n**Crypto-shredding, by destroying the encryption keys.** Crypto-shredding makes data unreadable by destroying the keys for data that was always stored encrypted. Kingfisher's data was never encrypted, so there are no keys to destroy.\n\n**Degaussing, by exposing the media to a strong magnetic field.** Degaussing would erase the 60 magnetic backup tapes, but it does nothing to the 300 solid-state drives, which store data electronically. It fails the requirement of a single method for every item.\n\n**Destruction, by shredding or disintegrating the media.** This is the answer. Physical destruction defeats every recovery technique on every kind of media, solid-state and magnetic alike. Destroying the media costs Kingfisher nothing it needs, because it owns all of it and will reuse none of it. Kingfisher should document the destruction of each item.\n\nEach detail in the stem closes off one method: \"never encrypted\" rules out crypto-shredding, the solid-state drives rule out degaussing, and \"laboratory techniques\" rules out clearing.",
+      "followups": [
+        "What is the difference between purging and clearing?",
+        "When would crypto-shredding be the better choice?",
+        "Why does degaussing fail on solid-state drives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00567.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests NIST's three levels of media sanitization and the limits of each method.\n\nOrdinary deletion usually leaves data recoverable, so NIST's guidance on media sanitization (SP 800-88) describes three levels:\n\n| Level | What it achieves | Methods and their limits |\n|---|---|---|\n| Clear | Defeats ordinary recovery tools | Overwriting, which is unreliable on solid-state drives |\n| Purge | Defeats even laboratory recovery | Degaussing, which works only on magnetic media; cryptographic erase, which needs data encrypted from the start |\n| Destroy | Leaves nothing to recover | Shredding, disintegrating, or incinerating the media |\n\nWhatever the method, the organization should document the destruction.\n\nKingfisher has three constraints. The standard is laboratory techniques, which rules out clearing. The data was never encrypted, which rules out crypto-shredding. The media are mixed, solid-state drives and magnetic tapes, and degaussing works only on the tapes. Destruction meets all three: it works on any media and defeats any recovery technique. It also takes nothing Kingfisher needs, since Kingfisher owns every item and will reuse none of them. The answer is destruction, by shredding or disintegrating the media. See [Controls Over Confidential and Personal Data](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data).",
+      "followups": [
+        "Why is crypto-shredding often the only option in the cloud?",
+        "How should Kingfisher document the destruction?",
+        "When does a retention schedule call for disposal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00567.mcq-explain-choices": 1,
+    "MCQ-ISC-00567.mcq-concept": 1,
+    "MCQ-ISC-00567.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00680",
+  "hash": "53ab55e93555",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00680.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3.00. The January stock dividend is applied retroactively to Year 1 earnings per share (EPS), and the February sale of shares is not.\n\n**$2.64.** This also counts the 30,000 shares sold in February: $660,000 ÷ (220,000 + 30,000) = $660,000 ÷ 250,000. Selling shares after year-end is a new financing transaction that brings in resources, so it is disclosed but does not change the Year 1 share count.\n\n**$2.70.** This subtracts the common dividends from net income: ($660,000 - $66,000) ÷ 220,000 = $594,000 ÷ 220,000. Only preferred dividends reduce the income available to common shareholders, and Panda has no other equity securities. Dividends on common stock are a distribution of that income.\n\n**$3.00.** This is the answer. The 10% stock dividend is treated as if it had happened at the start of Year 1: 200,000 × 1.10 = 220,000 shares, and $660,000 ÷ 220,000 = $3.00.\n\n**$3.30.** This uses the 200,000 shares outstanding during Year 1: $660,000 ÷ 200,000. A stock dividend distributed before the statements are issued is reflected retroactively, so EPS uses the new share count.",
+      "followups": [
+        "Would a stock split after year-end be treated the same way?",
+        "Does the stock dividend change any Year 1 balance sheet amount?",
+        "How does Panda report the February share sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00680.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one nonrecognized subsequent event that still changes a number in the statements: a stock dividend or split.\n\nBoth of Panda's Year 2 events are nonrecognized (Type II). Neither tells Panda anything about its condition at December 31, Year 1, so neither is recorded in the Year 1 balance sheet or income statement, and both are disclosed.\n\nEPS is the exception. A stock dividend changes the number of shares without changing the company's resources: each shareholder owns the same share of the same company, cut into more pieces. To keep EPS comparable, the new share count is used for every period presented, including Year 1, as if the dividend had happened at the start of the year. That holds when the dividend comes after year-end but before the statements are issued.\n\nA sale of shares for cash is different. It brings in resources that Panda did not have in Year 1, so it does not restate Year 1's share count.\n\n| Year 2 event | Brings in resources? | Restates Year 1 EPS? |\n|---|---|---|\n| 10% stock dividend, January 20 | No | Yes |\n| Sale of 30,000 shares, February 15 | Yes | No |\n\nYear 1 basic EPS is $660,000 ÷ (200,000 × 1.10) = $660,000 ÷ 220,000 = $3.00. See [Classifying Events in Practice](/far/special-topics-and-transactions/subsequent-events#classifying-events-in-practice).",
+      "followups": [
+        "What would Year 1 EPS be after a 2-for-1 split?",
+        "Is the stock dividend recorded in Year 1 retained earnings?",
+        "Does a cash dividend after year-end restate EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00680.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $660,000. Panda has no preferred stock, so there are no preferred dividends to subtract, and the $66,000 of common dividends does not reduce the numerator.\n2. **Adjust the shares for the stock dividend.** It came before the statements were issued, so it applies retroactively: 200,000 × 1.10 = 220,000 shares.\n3. **Leave out the February share sale.** The 30,000 shares were sold for cash, a new financing transaction. They do not affect Year 1.\n4. **Divide.** $660,000 ÷ 220,000 = $3.00.\n\nOn the exam, ask whether a share change after year-end brought in resources. A stock dividend or split does not, so it restates EPS; a sale of shares for cash does, so it does not.",
+      "followups": [
+        "What if the stock dividend had been 20%?",
+        "Would the answer change if the dividend came after March 1?",
+        "How are common dividends treated in the EPS numerator?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00680.mcq-explain-choices": 1,
+    "MCQ-FAR-00680.mcq-concept": 1,
+    "MCQ-FAR-00680.mcq-steps": 1
+  }
+}

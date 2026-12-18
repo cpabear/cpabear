@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01439",
+  "hash": "1f45cef2a81b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01439.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 260 stoves. The reorder point equals normal demand during the lead time plus safety stock, so safety stock is whatever the reorder point holds beyond normal lead-time demand.\n\n**260 stoves.** This is the answer. Panda sells 20,000 ÷ 250 = 80 stoves a business day. Over the 8-day lead time, it expects to sell 80 × 8 = 640. The reorder point of 900 less 640 leaves 260 stoves of safety stock.\n\n**462 stoves.** This spreads annual sales over 365 days, about 54.8 stoves a day, so lead-time demand comes out near 438 and safety stock near 462. Panda sells on 250 business days, and the lead time is counted in business days, so daily usage is 80 stoves.\n\n**640 stoves.** This is normal demand during the lead time, the part of the reorder point that covers expected sales until the order arrives. Safety stock is the extra on top of it.\n\n**900 stoves.** This is the reorder point itself, the inventory level at which Panda orders. Most of it covers expected sales during the lead time; only 260 stoves are the cushion against higher demand.\n\nThe 2,000-stove order size does not enter: the EOQ sets how much Panda orders, while the reorder point sets when.",
+      "followups": [
+        "How should Panda decide how much safety stock to hold?",
+        "What if the lead time grew to 10 days?",
+        "What is the most inventory Panda expects to hold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01439.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reorder point, the inventory level at which to place the next order, and the safety stock built into it.\n\nAn order takes time to arrive, so a company must order while it still has enough on hand to cover sales until delivery. Because demand during that wait varies, it also keeps safety stock, extra inventory held against that uncertainty. The rule:\n\nReorder point = daily usage × lead time in days + safety stock\n\nSo safety stock = reorder point - daily usage × lead time in days.\n\nPanda sells 20,000 stoves over 250 business days, 80 a day, and the lead time is 8 business days, so normal demand during the lead time is 640 stoves. It reorders at 900, so 900 - 640 = 260 stoves are safety stock. When an order goes out, Panda expects to sell 640 stoves before it arrives and still have 260 on hand if demand runs as expected. The 2,000-stove EOQ tells Panda how much to order, not when, so it does not enter.\n\nSee [Reorder Point and Safety Stock](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#reorder-point-and-safety-stock).",
+      "followups": [
+        "How is the best level of safety stock chosen?",
+        "Why use business days rather than 365 days here?",
+        "How does just-in-time change the need for safety stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01439.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Daily usage.** 20,000 ÷ 250 business days = 80 stoves a day.\n2. **Normal demand during the lead time.** 80 × 8 days = 640 stoves.\n3. **Safety stock.** Reorder point less lead-time demand: 900 - 640 = 260 stoves.\n4. **Set the EOQ aside.** The 2,000-stove order size affects how much Panda orders, not when.\n\nThe answer is 260 stoves. On the exam, match the days in daily usage to the days in the lead time: business days with business days.",
+      "followups": [
+        "What reorder point would 400 stoves of safety stock need?",
+        "What if Panda's lead time were 6 business days?",
+        "How often will Panda place an order?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01439.mcq-explain-choices": 1,
+    "MCQ-BAR-01439.mcq-concept": 1,
+    "MCQ-BAR-01439.mcq-steps": 1
+  }
+}

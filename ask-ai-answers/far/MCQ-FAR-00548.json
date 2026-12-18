@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00548",
+  "hash": "a75efc4ae16d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00548.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The machine is built to Bear's design and has no other use to Polar.\" A lessee classifies a lease as a finance lease if it meets any one of the five OWNES criteria, and the specialized machine meets the S.\n\n**The lease term is seven years, and Bear has no option to renew.** Seven years is 7 ÷ 10 = 70% of the machine's remaining economic life. The economic life test needs a major part of that life, commonly read as 75% or more, so 70% falls short.\n\n**The machine is built to Bear's design and has no other use to Polar.** This is the answer. An asset so specialized that it has no alternative use to the lessor at the end of the lease meets the specialized asset criterion. Polar has no other use for the machine, so in substance Bear gets all of its value, as a buyer would. One criterion is enough.\n\n**The present value of the lease payments is $170,000.** That is $170,000 ÷ $200,000 = 85% of fair value. The 90% test needs substantially all of the fair value, commonly read as 90% or more, so 85% falls short.\n\n**Bear may buy the machine at the end of the lease at its fair value then.** The W criterion needs a purchase option the lessee is reasonably certain to exercise. An option priced at fair value gives Bear no economic reason to exercise it, since Bear would pay exactly what the machine is worth, so it does not meet the criterion.\n\nTitle stays with Polar, which rules out the O criterion, so each choice turns on one of the other four.",
+      "followups": [
+        "What if the lease term were eight years instead?",
+        "Would a bargain purchase price make this a finance lease?",
+        "How does a residual value guarantee affect the 90% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00548.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests lease classification. Both finance and operating leases put a right-of-use asset and a lease liability on the balance sheet; classification decides how the cost reaches the income statement. A lease is a finance lease when the lessee has, in substance, bought the asset. Each OWNES criterion asks that in a different way, and meeting any one is enough:\n\n| Letter | Criterion | Bear's facts |\n|---|---|---|\n| O | Ownership transfers by the end of the lease | No: title stays with Polar |\n| W | Purchase option the lessee is reasonably certain to exercise | No: a fair value option gives no reason to exercise |\n| N | PV of payments plus residual value guaranteed by the lessee ≥ 90% of fair value | No: $170,000 ÷ $200,000 = 85% |\n| E | Lease term ≥ 75% of remaining economic life | No: 7 ÷ 10 = 70% |\n| S | Asset so specialized it has no alternative use to the lessor | Yes |\n\nThe 90% and 75% figures are the commonly used readings of the standard's \"substantially all\" and \"major part.\" The specialized asset test looks at the end of the lease: if the lessor has no alternative use for the asset then, the lessee has had all of its value, just as an owner would.\n\nThat is why the machine built to Bear's design, with no other use to Polar, by itself makes the lease a finance lease. See [Classification: Finance vs. Operating Lease (OWNES)](/far/special-topics-and-transactions/lease-accounting#classification-finance-vs-operating-lease-ownes).",
+      "followups": [
+        "When is the economic life test skipped?",
+        "How does a finance lease's expense differ from an operating lease's?",
+        "Is an operating lease still on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00548.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "OWNES: if the lessee effectively owns the asset, it is a finance lease.\n\n- **O**wnership transfers\n- **W**ritten purchase option, reasonably certain to be exercised\n- **N**inety percent: PV of payments plus guaranteed residual ≥ 90% of fair value\n- **E**conomic life: term ≥ 75% of remaining life\n- **S**pecialized asset with no alternative use to the lessor\n\nAny one letter is enough.\n\nThe trap here is \"close enough.\" Seventy percent of the economic life and 85% of fair value sound large but miss the 75% and 90% thresholds, and a fair value purchase option sounds like the W but gives no reason to exercise. Only the specialized machine clears its test outright.",
+      "followups": [
+        "Why are 90% and 75% only commonly used thresholds?",
+        "Does a residual value guarantee count toward the 90%?",
+        "What happens if a lease meets none of the criteria?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00548.mcq-explain-choices": 1,
+    "MCQ-FAR-00548.mcq-concept": 1,
+    "MCQ-FAR-00548.mcq-remember": 1
+  }
+}

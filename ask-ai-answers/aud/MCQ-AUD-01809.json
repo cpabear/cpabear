@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01809",
+  "hash": "4c8befd1fe48",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01809.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $134,000. An analytical expectation for payroll should reflect both drivers that changed: more employees and higher pay per employee.\n\n**$134,000.** This is the answer. Payroll per employee in the prior-year quarter was $1,200,000 / 100 = $12,000. After the 5% raise it is $12,000 × 1.05 = $12,600. With 110 employees, the expectation is 110 × $12,600 = $1,386,000, and recorded payroll of $1,520,000 exceeds it by $134,000.\n\n**$140,000.** This adds the two changes, 10% more employees and a 5% raise, into one 15% increase: $1,200,000 × 1.15 = $1,380,000. The changes compound, 1.10 × 1.05 = 1.155, so the expectation is $1,386,000.\n\n**$200,000.** This updates headcount but not pay: 110 × $12,000 = $1,320,000. The raise took effect on July 1, the first day of the quarter, so it applies to the whole quarter.\n\n**$260,000.** This applies the raise but keeps the prior year's 100 employees: $1,200,000 × 1.05 = $1,260,000. Average headcount rose to 110, and the expectation must use it.\n\n| Expectation built from | Expected payroll | Excess of $1,520,000 |\n|---|---:|---:|\n| Headcount and raise, compounded | $1,386,000 | $134,000 |\n| Growth rates added (15%) | $1,380,000 | $140,000 |\n| Headcount only | $1,320,000 | $200,000 |\n| Raise only | $1,260,000 | $260,000 |\n\nThe 8% revenue growth does not drive payroll in this expectation. The $134,000 difference is what the auditor asks management to explain.",
+      "followups": [
+        "What if management's explanation does not fit what the auditor knows?",
+        "Must the auditor corroborate management's answer about payroll?",
+        "What other expected relationships might a review use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01809.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests analytical procedures, one of the core procedures in a review of interim financial information. The idea: the auditor forms an expectation of what an account should be, compares it with what was recorded, and asks about differences it did not expect.\n\nThe rule: the review rests on the auditor's understanding of the entity and its internal control, and its core procedures are analytical procedures and inquiries. Analytical procedures compare the interim information with the corresponding prior interim period and the immediately preceding period, with budgets or forecasts, and with expected relationships among accounts, such as gross margin or payroll expense to headcount. The auditor investigates unexpected results, mainly by asking management, and considers whether the answers are reasonable and consistent with what else it knows.\n\nApplied to Bear: the relationship is payroll per employee. The prior-year quarter gives $12,000 per employee, the 5% raise makes it $12,600, and average headcount of 110 gives an expectation of $1,386,000. Recorded payroll of $1,520,000 is $134,000 higher. That gap is the starting point for the auditor's inquiries, not a misstatement in itself: an explanation that fits the auditor's knowledge of Bear can resolve it, and one that does not leads to further procedures.\n\nSee [Procedures](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#procedures).",
+      "followups": [
+        "Is a difference from the expectation a misstatement by itself?",
+        "What other periods does a review compare the quarter with?",
+        "When must the auditor go beyond inquiry in a review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01809.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the prior-year rate.** Payroll per employee in the third quarter of Year 1: $1,200,000 / 100 = $12,000.\n2. **Apply the raise.** The 5% raise took effect July 1, the start of the quarter: $12,000 × 1.05 = $12,600.\n3. **Apply current headcount.** 110 × $12,600 = $1,386,000.\n4. **Compare with the recorded amount.** $1,520,000 - $1,386,000 = $134,000.\n5. **Set aside what does not drive payroll.** The 8% revenue growth plays no part in this expectation.\n\nRecorded payroll exceeds the expectation by $134,000. On the exam, build the expectation per unit first and then scale it, so that two changes compound instead of adding.",
+      "followups": [
+        "What if the raise took effect August 1 instead?",
+        "How would the auditor follow up on the $134,000?",
+        "What if average headcount had fallen to 90?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01809.mcq-explain-choices": 1,
+    "MCQ-AUD-01809.mcq-concept": 1,
+    "MCQ-AUD-01809.mcq-steps": 1
+  }
+}

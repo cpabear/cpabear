@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01371",
+  "hash": "d36e7aa52cb9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01371.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. A contribution is recognized when received or unconditionally promised, noncash gifts at fair value, and a restriction on use does not delay recognition, while a conditional promise waits.\n\n**$250,000.** This measures the land at the donor's $150,000 cost and adds the $100,000 kennel gift. Noncash contributions are recognized at fair value on the date of the gift, so the land is $400,000. The donor's cost does not matter.\n\n**$400,000.** This recognizes only the land and leaves out the $100,000 kennel gift, as if a restriction on use were a condition. The donor said only how the money must be used; there is no barrier and no right of return. The gift is unconditional and restricted, recognized now as revenue with donor restrictions.\n\n**$500,000.** This is the answer: the land at its $400,000 fair value plus the $100,000 cash gift.\n\n**$550,000.** This also counts the $50,000 promise tied to the zoning permit. The permit is a barrier, and the donor is released if Bear Haven does not get it by June 30, Year 2, so the promise is conditional. Bear Haven recognizes nothing until it obtains the permit and discloses the promise in the meantime.\n\n| Gift | Recognized in Year 1? | Amount |\n|---|---|---|\n| Land, no stipulations | Yes, at fair value, without donor restrictions | $400,000 |\n| Kennel cash gift | Yes, with donor restrictions | $100,000 |\n| Zoning promise | No, conditional | $0 |",
+      "followups": [
+        "When is the kennel gift released from restriction?",
+        "What if the zoning donor had paid part in advance?",
+        "Is a gift for scholarships conditional or restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01371.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the general rules for recognizing contributions.\n\n**The idea.** A contribution is a gift: the NFP gets assets and gives nothing of equal value back. The NFP records it when it has a real right to it, at what it is worth. Limits on how the money may be spent do not make the gift any less real; a hurdle the NFP must clear before it is entitled to anything does.\n\n**The rule.**\n\n- Cash contributions are recognized at the amount received, and noncash contributions at fair value on the date of the gift.\n- A promise is conditional only if it has both a barrier and a right of return or release. Conditional promises are not recognized until the condition is met.\n- A restriction on how the money may be used is not a condition. A gift \"for scholarships\" is unconditional and restricted.\n\n**Applied here.** The land is recognized at its $400,000 fair value, not the donor's $150,000 cost. The kennel gift is restricted but unconditional: $100,000 with donor restrictions. The zoning promise has a barrier and a right of release, so it waits. Contribution revenue is $500,000.\n\nSee [Contributions: General Rules](/far/specialized-reporting/not-for-profit-accounting#contributions-general-rules).",
+      "followups": [
+        "How does a cost-reimbursement grant meet its barrier?",
+        "When would a gift of land be restricted?",
+        "How is the conditional promise disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01371.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each item for a condition.** The land and the kennel gift have no barrier. The zoning promise has a barrier (the permit) and a right of release, so it is conditional.\n2. **Drop the conditional promise.** $0 in Year 1.\n3. **Measure the land at fair value.** $400,000; the donor's $150,000 cost is irrelevant.\n4. **Measure the cash gift at the amount received.** $100,000, restricted but unconditional.\n5. **Add the recognized gifts.** $400,000 + $100,000 = $500,000.\n\nContribution revenue is $500,000. On the exam, look for both a barrier and a right of return or release before calling anything conditional.",
+      "followups": [
+        "Which net asset class reports the land?",
+        "What entry records the kennel gift?",
+        "What happens when Bear Haven gets the zoning permit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01371.mcq-explain-choices": 1,
+    "MCQ-FAR-01371.mcq-concept": 1,
+    "MCQ-FAR-01371.mcq-steps": 1
+  }
+}

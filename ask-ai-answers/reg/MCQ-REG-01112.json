@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01112",
+  "hash": "59efd70a1eeb",
+  "answers": [
+    {
+      "id": "MCQ-REG-01112.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is his aunt, who lives in her own home. An aunt is a listed relative, and a listed relative passes the relationship or household test without living with the taxpayer.\n\n**His cousin, who lives in her own apartment.** Cousins are not among the relatives listed in §152(d)(2). A person who is not a listed relative can pass only through the household test, by living with the taxpayer all year as a member of the household. Ed's cousin lives elsewhere, so she fails.\n\n**His girlfriend, who moved in with him on March 1.** A girlfriend is not a relative, so she too needs the household test, which requires living with Ed for the entire year. She moved in on March 1, so she falls short. Had she lived with him all of 2026, she could have been his qualifying relative, though never his qualifying person for head of household.\n\n**His girlfriend's mother, who lives in her own home.** In-laws are listed relatives, but an in-law relationship comes only from marriage. Ed is not married to his girlfriend, so her mother is not related to him, and she does not live with him either.\n\n**His aunt, who lives in her own home.** This is the answer. Aunts and uncles are listed relatives. The stem says she is not anyone's qualifying child, her gross income is under $5,300, and Ed provides more than half of her support, so she meets every test.\n\n| Person | Listed relative? | Lives with Ed all year? | Passes? |\n|---|---|---|---|\n| Cousin | No | No | No |\n| Girlfriend | No | No (from March 1) | No |\n| Girlfriend's mother | No | No | No |\n| Aunt | Yes | Not needed | Yes |",
+      "followups": [
+        "Would the girlfriend qualify Ed for head of household?",
+        "What if no one gave the aunt over half her support?",
+        "Can a niece who lives elsewhere be a qualifying relative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01112.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the relationship or household test for a qualifying relative.\n\nThe idea: a qualifying relative is someone the taxpayer supports who is either family or, if not family, a full member of the taxpayer's household. Family members can live anywhere; outsiders must live with the taxpayer all year.\n\nThe qualifying relative tests are:\n\n1. **Not a qualifying child** of the taxpayer or of anyone else.\n2. **Relationship or household:** a relative listed in §152(d)(2) (children and descendants, siblings, parents and ancestors, stepparents, nieces, nephews, aunts, uncles, and in-laws), or any person who lives with the taxpayer all year as a member of the household.\n3. **Gross income** less than the exemption amount, $5,300 for 2026.\n4. **Support:** the taxpayer provides more than half of the person's total support.\n\nThe stem gives the first, third, and fourth tests for everyone, so the question turns on the second. Ed's aunt is a listed relative, so she passes even though she lives in her own home. His cousin is not a listed relative and does not live with him. His girlfriend is not a relative and lived with him only from March 1, not all year. His girlfriend's mother is not his in-law, because Ed is not married to her daughter, and she lives elsewhere.\n\nSee [Qualifying Relative](/reg/taxation-of-individuals/filing-status#qualifying-relative) for the multiple support agreement.",
+      "followups": [
+        "How does a multiple support agreement work?",
+        "What counts as gross income for the qualifying relative test?",
+        "Can a qualifying relative make Ed a head of household?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01112.mcq-explain-choices": 1,
+    "MCQ-REG-01112.mcq-concept": 1
+  }
+}

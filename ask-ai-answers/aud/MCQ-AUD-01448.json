@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01448",
+  "hash": "c1e58c39015f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01448.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask who decided the contract's accounting and who reviewed the entry. Nonroutine transactions bypass the routine process controls, so the auditor asks how each kind is identified, who decides the accounting, how the entry is prepared, and who reviews it.\n\n**Ask who decided its accounting and who reviewed the entry.** This is the answer. Polar's contract is unusual in size and nature: five years, a large upfront payment, and a right of return, recorded by a manual journal entry outside the billing system. The auditor needs to learn who chose the accounting, and whether anyone with the expertise and independence to challenge that choice reviewed the contract and the proposed entry before it posted. If no one did, a control over the riskiest revenue transaction of the year may be missing.\n\n**Rely on the order-to-cash walkthrough.** The contract produces revenue, but it never passed through the billing system. The routine controls the walkthrough examined never touched it, so their good design says nothing about it.\n\n**Walk a second routine sale through order to cash.** Another routine sale follows the same path as the first and would only confirm what the auditor already knows. It cannot show how a transaction recorded outside the billing system was handled.\n\n**Leave it out, since nonroutine transactions fall outside the understanding.** The opposite is true. Nonroutine transactions involve more management intervention, more manual handling, and more complex accounting, so they are more likely to be misstated. The auditor's understanding covers them, usually through the financial close and the controls over journal entries.",
+      "followups": [
+        "Why are nonroutine transactions more likely to be misstated?",
+        "How do journal entry controls relate to nonroutine transactions?",
+        "Who should review the accounting for the contract?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01448.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor deals with nonroutine transactions, which fall outside the processes a walkthrough examines.\n\nIn plain English, business processes are built for routine transactions: thousands of sales, purchases, and payroll runs that follow the same steps every day. A rare, unusual transaction, such as the sale of a building, a lawsuit settlement, or a contract with unusual terms, usually skips those steps and is recorded by hand. Its controls, if any, are somewhere else.\n\nThe rule: nonroutine transactions are unusual in size or nature, so they occur infrequently, and they are more likely to be misstated. They involve more management intervention in choosing the accounting, more manual handling of the data, and more complex calculations or accounting principles, and their nature can make effective controls hard to build. For each kind the entity had during the year, the auditor asks:\n\n1. How is it identified?\n2. Who decides the accounting?\n3. How is the entry prepared?\n4. Who reviews it?\n\nMost of the controls that answer these questions are part of the financial close and the controls over journal entries, such as a review of the supporting agreement and the proposed entry by someone with the expertise and independence to challenge it.\n\nApplied to Polar: the walkthrough of a routine sale tells the auditor nothing about the five-year contract, which was recorded by a manual entry the controller prepared outside billing. The auditor asks the four questions and looks for a review of the contract and the entry by someone able to challenge the accounting chosen.\n\nSee [Nonroutine Transactions](/aud/internal-control/business-processes-and-walkthroughs#nonroutine-transactions).",
+      "followups": [
+        "How does management override use nonroutine entries?",
+        "Which journal entry controls must every audit identify?",
+        "What makes a transaction nonroutine?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01448.mcq-explain-choices": 1,
+    "MCQ-AUD-01448.mcq-concept": 1
+  }
+}

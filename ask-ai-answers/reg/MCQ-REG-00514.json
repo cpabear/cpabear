@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00514",
+  "hash": "f6239b086db3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00514.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,000. Uma does not materially participate in Kodiak, so her $25,000 share of its loss is passive, and passive losses can offset only passive income. Her only passive income is the $8,000 from Grizzly: $25,000 - $8,000 = $17,000 suspended.\n\n**$0.** This treats the loss as nonpassive because Uma owns 30% of the stock. Ownership is not participation. Without material participation, the loss is passive however large her stake.\n\n**$13,000.** This lets the loss offset the $4,000 of dividends too: $25,000 - $8,000 - $4,000. Dividends are investment income, not passive income, so a passive loss cannot offset them, any more than it can offset wages.\n\n**$17,000.** This is the answer. Uma deducts $8,000 of the Kodiak loss against her passive income from Grizzly, a business she does not participate in either. The remaining $17,000 is suspended and carries forward until she has more passive income or disposes of her Kodiak stock.\n\n**$25,000.** This suspends the whole loss, overlooking the income from Grizzly. Uma is a limited partner who does not participate in Grizzly's business, so her $8,000 share is passive income, and the Kodiak loss may offset it.\n\nThe $90,000 of wages is a distractor: wages are nonpassive, so the loss cannot touch them. Basis and amount at risk are not a problem here, as the question says, so the passive activity rules are the limit that applies.",
+      "followups": [
+        "What if Uma worked full time at Kodiak?",
+        "Can a passive loss ever offset Uma's wages?",
+        "Why is the Grizzly income passive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00514.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a pass-through item is classified on the owner's return. Every K-1 item is passive or nonpassive under §469, and the label comes from the owner's involvement, not the entity's. Income or loss from a business is passive if the owner does not materially participate. Passive losses can offset only passive income.\n\nSort Uma's items:\n\n| Item | Amount | Classification |\n|---|---:|---|\n| Kodiak loss, no participation | ($25,000) | Passive loss |\n| Grizzly income, no participation | 8,000 | Passive income |\n| Wages | 90,000 | Nonpassive |\n| Dividends | 4,000 | Investment income, not passive |\n\nOwning 30% of Kodiak does not make Uma a participant; ownership and participation are different things. So the Kodiak loss is passive, and it can absorb only the $8,000 of passive income from Grizzly. The wages and dividends are out of reach.\n\nThat leaves $25,000 - $8,000 = $17,000 suspended for 2026. It carries forward until she has more passive income or disposes of her Kodiak stock.\n\nThe passive rules are one of several limits on a pass-through loss: basis and amount at risk come first, and the question says Uma has enough of both. See [Passive Activity Considerations](/reg/taxation-of-individuals/pass-through-entity-reporting#passive-activity-considerations).",
+      "followups": [
+        "Are rental activities passive even with participation?",
+        "Which comes first, basis limits or passive limits?",
+        "Is an S corporation loss classified like a partnership loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00514.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the Kodiak loss.** Uma does not work in the business, so she does not materially participate. Her 30% ownership does not change that. The $25,000 loss is passive.\n2. **Find her passive income.** Grizzly: she is a limited partner who does not participate, so her $8,000 share is passive income.\n3. **Set aside the nonpassive income.** The $90,000 of wages is nonpassive, and the $4,000 of dividends is investment income. Neither can absorb a passive loss.\n4. **Offset.** Deduct $8,000 of the Kodiak loss against the $8,000 of Grizzly income.\n5. **Find the suspended amount.** $25,000 - $8,000 = $17,000, carried forward.\n\nThe answer is $17,000.\n\nOn the exam, when a passive loss question lists several kinds of income, sort each one first: passive, nonpassive, or investment. Only the passive pile counts.",
+      "followups": [
+        "What if Grizzly had allocated Uma $30,000 of income?",
+        "What happens to the $17,000 if Uma sells her stock?",
+        "What if Uma also had a passive rental loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00514.mcq-explain-choices": 1,
+    "MCQ-REG-00514.mcq-concept": 1,
+    "MCQ-REG-00514.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01128",
+  "hash": "715ea97fa640",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01128.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is management's acceptance of its responsibilities for the service. Under the AICPA Code's general requirements for nonattest services, the firm documents its understanding with the client, and management's acceptance of its responsibilities is part of that understanding.\n\n**The controls the firm will design to close any gaps it finds.** Designing controls is a management responsibility. A firm that designed Kingfisher's controls would later examine its own work, a self-review threat, and its independence would be impaired. The firm recommends fixes; Kingfisher decides on them and builds them.\n\n**The opinion the firm expects to give in next year's examination.** A readiness assessment is advisory, not an attest engagement, so it ends in findings for management, not an opinion. The examination's opinion depends on testing that has not happened, so no understanding could promise it.\n\n**Management's acceptance of its responsibilities for the service.** This is the answer. The documented understanding covers the objectives of the service, the work to be performed, management's acceptance of its responsibilities, and the firm's responsibilities.\n\n**The firm staff who will operate the new controls until the examination.** Operating controls is a management responsibility too. Firm staff who ran Kingfisher's controls would be performing management functions for a future attest client and then testing their own work.\n\nKingfisher's head of infrastructure, with 15 years of data center experience, meets the requirement that management designate an individual with suitable skill, knowledge, or experience to oversee the service. That person evaluates the results, and Kingfisher accepts responsibility for them.",
+      "followups": [
+        "Who should oversee a readiness assessment for the client?",
+        "What does a readiness assessment deliver to management?",
+        "Can the firm configure a control it recommended?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01128.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the conditions under which a firm can perform a readiness assessment and later examine the same client.\n\nA readiness assessment is a rehearsal for a first SOC 2® examination: the firm compares the organization's controls with the Trust Services Criteria, points out gaps, and recommends fixes. It is advisory, so it ends in findings for management, not an opinion. The risk is that the firm drifts from advising into running the client's controls and then examines its own work.\n\nThe rule: the AICPA Code's general requirements for nonattest services apply. The firm must not assume any management responsibility, such as deciding which controls to adopt or designing, implementing, or operating them. It must be satisfied that management will assume all management responsibilities; oversee the service through an individual, preferably in senior management, with suitable skill, knowledge, or experience; evaluate the adequacy and results of the service; and accept responsibility for the results. The firm also documents its understanding with the client: the objectives of the service, the work to be performed, management's acceptance of its responsibilities, and the firm's responsibilities.\n\nApplied to Kingfisher: the head of infrastructure can oversee the assessment, and the firm documents its understanding, including management's acceptance of its responsibilities. Designing or operating controls, or promising an opinion, has no place in it.\n\nSee [Readiness Assessments](/isc/soc-engagements/planning-and-performing-soc-engagements#readiness-assessments).",
+      "followups": [
+        "What threat arises if the firm builds the recommended controls?",
+        "How does a readiness assessment differ from a Type 1 report?",
+        "Why must management evaluate the results of the service?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01128.mcq-explain-choices": 1,
+    "MCQ-ISC-01128.mcq-concept": 1
+  }
+}

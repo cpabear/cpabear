@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01498",
+  "hash": "ed7d781a34e6",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01498.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Tracing lessor payments in cash disbursements to the schedule.\" To find leases missing from the schedule, the auditor needs a starting point outside the schedule, and recurring payments to lessors are one.\n\n**Agreeing lease terms to the signed contracts.** This tests accuracy: whether the terms the tool extracted match the contracts. It starts from the schedule, so a lease the tool skipped can never be selected.\n\n**Comparing the schedule with the tool's run log.** This tests authenticity: whether anyone edited the schedule after the tool produced it. A lease the tool never processed is missing from the run log as well as the schedule, so the two agree.\n\n**Tracing lessor payments to the schedule.** This is the answer. Grizzly pays its lessors whether or not the tool read their contracts. Starting from the recurring payments in the cash disbursements records and looking for each lease on the schedule reveals leases that are missing, including ones whose poor scans or handwritten amendments the tool could not read.\n\n**Reviewing manual overrides and approvals.** This addresses susceptibility to management bias, by looking at how staff changed the tool's output and whether the changes push the liability in one direction. It concerns leases already on the schedule, not leases left off.\n\nThe auditor would pair the tracing with the other completeness procedure the chapter names: agreeing the number of contracts the tool processed to the contract repository and the tool's error log. The 7-year average lease term does not bear on the question.",
+      "followups": [
+        "How would the tool's error log help with completeness?",
+        "What if management edited the schedule after the tool ran?",
+        "Can effective controls over the tool reduce my testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01498.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the four attributes of reliable data apply to a schedule produced by an AI tool, here completeness.\n\nIn plain English, an AI tool that reads contracts can fail quietly. If it cannot read a contract, such as a poor scan or one with handwritten amendments, or if it was never given a contract, that lease simply does not appear, and nothing on the schedule shows the gap.\n\nThe rule: the auditor asks the same four questions as for any other schedule, plus one about the tool itself. For completeness, the risk is that the tool skips contracts it cannot read or was never given some contracts. The auditor agrees the number of contracts processed to the contract repository and the tool's error log, and traces recurring payments to lessors in the cash disbursements records to the schedule to find missing leases. Accuracy is tested by agreeing extracted terms to the signed contracts, authenticity by comparing the schedule with the tool's own output, and bias by reviewing prompts, settings, and overrides.\n\nApplied to Grizzly: some older contracts are poor scans and several have handwritten amendments, exactly the contracts a tool may skip. Tests that start from the schedule cannot find what is not on it. Tracing lessor payments from cash disbursements to the schedule starts from an independent record of leases that exist, so any payment without a matching lease points to a missing one.\n\nSee [Applying the Four Attributes to an AI-Generated Schedule](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#applying-the-four-attributes-to-an-ai-generated-schedule) for the full table of attributes and procedures.",
+      "followups": [
+        "What is a hallucination, and which attribute does it affect?",
+        "Which procedure addresses authenticity for this schedule?",
+        "When can the auditor test fewer contracts directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01498.mcq-explain-choices": 1,
+    "MCQ-AUD-01498.mcq-concept": 1
+  }
+}

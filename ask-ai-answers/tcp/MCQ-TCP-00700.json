@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00700",
+  "hash": "d0cf0304e13e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00700.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a long-term capital loss for 2027. Worthless stock is treated as sold for nothing on the last day of the year, which stretches Morgan's holding period past one year, and §1244 cannot help a shareholder who bought from another shareholder.\n\n**A short-term capital loss for 2027.** This measures the holding period from September 2026 to April 2027, when the shares became worthless, which is less than a year. The deemed sale date is December 31, 2027, not the date the company stopped operating, so Morgan held the shares more than one year.\n\n**An ordinary loss for 2027.** This applies §1244, which turns a loss on small business stock into an ordinary loss. Section 1244 helps only an original holder who acquired the shares directly from the corporation. Morgan bought hers from another shareholder.\n\n**No deductible loss until she sells.** This is the rule for a partial decline in value, which is not deductible until the stock is sold. Stock that becomes completely worthless produces a loss without a sale.\n\n**A long-term capital loss for 2027.** This is the answer. The shares are treated as sold for $0 on December 31, 2027, more than one year after the September 2026 purchase, so the $30,000 loss is long-term. Without §1244, it is capital.\n\nThat Morgan sells no stock in 2027 is there to rule out capital gains to absorb the loss. With none, she deducts $3,000 of it against ordinary income for 2027 and carries the rest forward.",
+      "followups": [
+        "How much of Morgan's loss is deductible in 2027?",
+        "What if Morgan had bought the shares from Honey directly?",
+        "How long does Morgan have to claim a refund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00700.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the worthless stock rule and how it interacts with §1244.\n\nIn plain English, an investor whose shares become completely worthless has lost the money even though nothing was sold. The Code supplies the missing sale: it treats the stock as sold for nothing on the last day of the taxable year in which it became worthless. That deemed date fixes both the year of the loss and the holding period.\n\nThe rules:\n\n1. Completely worthless stock is treated as **sold for $0 on the last day of the taxable year** it becomes worthless.\n2. The loss is a **capital loss** unless §1244 applies.\n3. Section 1244 applies only to an **original holder** who acquired the stock directly from the corporation.\n4. A **partial** decline in value is not deductible until the stock is sold.\n\nApplied to Morgan:\n\n| Question | Answer for Morgan |\n|---|---|\n| When is the deemed sale? | December 31, 2027 |\n| Holding period | September 2026 to December 31, 2027: more than one year |\n| §1244? | No: bought from another shareholder |\n| Result | $30,000 long-term capital loss for 2027 |\n\nA worthless securities loss also gets 7 years, rather than the usual 3, for a refund claim, because the year of worthlessness can be hard to pin down. The answer is a long-term capital loss for 2027. See [Worthless Stock](/tcp/property-transactions/gains-and-losses-on-asset-disposition#worthless-stock).",
+      "followups": [
+        "What if Honey's shares had only lost half their value?",
+        "When does a corporation get an ordinary loss on worthless stock?",
+        "Would it matter if Honey were an S corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00700.mcq-explain-choices": 1,
+    "MCQ-TCP-00700.mcq-concept": 1,
+    "MCQ-TCP-00700.mcq-remember": 1
+  }
+}

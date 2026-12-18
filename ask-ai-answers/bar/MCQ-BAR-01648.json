@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01648",
+  "hash": "47e1343076f2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01648.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is expected retirement ages of participants. Accumulated plan benefits are the benefits attributable to service to date, measured at their actuarial present value with assumptions about discount rates, mortality, retirement ages, and turnover.\n\n**Future salary increases.** These belong in the projected benefit obligation, which Bear uses in its own statements under ASC 715. The plan's accumulated plan benefits are based on service and pay to date. The mistake is carrying the sponsor's measure into the plan's statements, and it is one reason the two amounts usually differ.\n\n**Benefits from future years of service.** Accumulated means already earned. Benefits that service in later years will earn have not accumulated yet, so they are left out.\n\n**Fair value of the plan's investments.** Fair value measures the plan's assets, reported in the statement of net assets available for benefits. The obligation is measured on its own, from the benefits owed, and the two are then compared at the same date to show whether the plan is overfunded or underfunded. Mixing them up confuses the two sides of the funded status.\n\n**Expected retirement ages of participants.** This is the answer. Retirement ages decide when benefits start and how many payments are expected, so the actuary needs them, along with discount rates, mortality, and turnover, to turn the future benefits into a present value.",
+      "followups": [
+        "What are the three categories of accumulated plan benefits?",
+        "How does a lower discount rate affect accumulated plan benefits?",
+        "Why does the plan not report the projected benefit obligation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01648.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what accumulated plan benefits are and how they are measured.\n\nThe idea: a defined benefit plan promises future benefits, and its statements report how much of that promise employees have already earned. That amount, compared with the plan's net assets, shows whether the plan could pay what it owes so far.\n\nThe rule: accumulated plan benefits are the future benefits attributable to employees' service to date. They are measured at their actuarial present value, using assumptions about discount rates, mortality, retirement ages, and turnover, and reported in three categories: vested benefits of participants currently receiving payments, other vested benefits, and nonvested benefits. Benefits from future service are not included, and neither are future salary increases. The sponsor's projected benefit obligation under ASC 715 does include future salary increases, so it is a different and usually larger amount.\n\nApplied here: the actuary needs participants' expected retirement ages to estimate when benefits begin and how long they are paid. Future salary increases and future service would measure the sponsor's projected obligation or benefits not yet earned, and the fair value of investments measures the other side of the funded status, the plan's assets.\n\nThe chapter defines the measure in [Accumulated Plan Benefits (Defined Benefit Plans Only)](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#accumulated-plan-benefits-defined-benefit-plans-only).",
+      "followups": [
+        "How is the plan's funded status determined?",
+        "What changes accumulated plan benefits during the year?",
+        "Are nonvested benefits part of accumulated plan benefits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01648.mcq-explain-choices": 1,
+    "MCQ-BAR-01648.mcq-concept": 1
+  }
+}

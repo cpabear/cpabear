@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00692",
+  "hash": "7a5d55973e6a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00692.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is rights and obligations. Both findings go to whether Kodiak holds the rights to the receivables it reports. The $400,000 sold to a factor without recourse belongs to the factor, and the remaining receivables are subject to the bank's claim as collateral.\n\n**Existence.** The customers still owe these balances, so the receivables are real. The question is not whether they exist, but whether Kodiak, rather than the factor, holds them, and what claims the bank has on the rest.\n\n**Completeness.** Factoring and pledging do not leave any receivable unrecorded. Completeness asks whether all the receivables Kodiak holds are in the records, and neither arrangement bears on that.\n\n**Accuracy, valuation, and allocation.** This assertion concerns the amounts and collectibility of the receivables, tested with the aging schedule and cash collected after year-end. It does not address who owns them.\n\n**Rights and obligations.** This is the answer. Receivables sold without recourse are no longer Kodiak's assets and should not be reported as such. Pledged receivables remain Kodiak's but must be disclosed as collateral for the bank line.\n\nThe sources named in the stem, the factoring agreement, the loan agreement, and the bank confirmation, are the usual evidence for this assertion, along with minutes.",
+      "followups": [
+        "Should the factored receivables appear on Kodiak's balance sheet?",
+        "How must Kodiak disclose the pledged receivables?",
+        "What other receivable disclosures does the auditor check?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00692.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rights and obligations assertion for receivables. An entity reports a receivable as its asset only if it holds the right to collect it. Transactions that move that right to someone else, or give someone else a claim on it, bear on this assertion, not on whether the customer owes the money.\n\nThe chapter lists what the auditor checks in the notes and the balance sheet: receivables that have been pledged, factored, or sold (which also bear on the rights assertion), receivables from related parties, concentrations of credit risk, the revenue recognition policies, and the disaggregation of revenue and contract balances under ASC 606.\n\n| Finding | Whose receivable? | Reporting |\n|---|---|---|\n| $400,000 sold to a factor without recourse | The factor's | Not reported as Kodiak's asset |\n| Remaining receivables pledged for a bank line | Still Kodiak's | Reported, and disclosed as collateral |\n\nThe customers still owe both groups, so existence is not in question, and nothing went unrecorded. Valuation turns on collectibility, which neither arrangement changes. What changed is who holds the rights, and what claim the bank has, so the findings bear most directly on rights and obligations.\n\nAgreements, minutes, and bank confirmations are the usual sources of this evidence, which is how the auditor learned of both arrangements. See [Presentation and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#presentation-and-disclosure).",
+      "followups": [
+        "Why does a bank confirmation reveal pledged receivables?",
+        "Which assertion does confirming receivables mainly support?",
+        "How are concentrations of credit risk disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00692.mcq-explain-choices": 1,
+    "MCQ-AUD-00692.mcq-concept": 1,
+    "MCQ-AUD-00692.mcq-remember": 1
+  }
+}

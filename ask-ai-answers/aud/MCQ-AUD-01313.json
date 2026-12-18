@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01313",
+  "hash": "736afed9bacb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01313.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"It is acceptable, since one document may record several aspects of the audit.\" The experienced auditor standard is the same for every audit, but in a smaller, less complex audit the auditor may document efficiently, including by combining several aspects of the audit in one document with cross-references.\n\n**Acceptable, since one document may record several aspects.** This is the answer. The chapter names exactly the items in Kodiak's memo: the understanding of the entity and its internal control, the overall strategy and plan, materiality, the assessed risks, and the significant findings. Cross-references to the supporting workpapers let an experienced auditor trace each point to its evidence.\n\n**Acceptable only if the partner works alone.** This mixes up two separate points in the chapter. Working alone matters for a different reason: a sole practitioner has no team discussion to record, no instructions to staff, and no review by others to evidence. Combining planning matters in one memo does not depend on who did the work.\n\n**Not acceptable, since each matter needs its own workpaper.** The standards set what the file must show, not how many documents it takes. Documentation can be a memo, a schedule, a checklist, or a combination, as long as an experienced auditor could understand it.\n\n**Not acceptable, since a smaller audit needs the same amount.** The standard does not change with size, but the amount of documentation needed to meet it does. Documentation for a smaller, less complex entity is generally less extensive.\n\nKodiak's audit also has a staff accountant, so the file still needs evidence of the partner's review of the staff accountant's work.",
+      "followups": [
+        "What can a sole practitioner leave out of the file?",
+        "Must a smaller audit's file still explain significant judgments?",
+        "Does the combined memo still need review sign-offs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01313.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the documentation rules scale to a smaller audit.\n\n**The idea.** A small, simple entity has fewer transactions, fewer risks, and fewer hard judgments, so its audit produces less to record. The standards let the file shrink with the audit, but not below what an outsider needs to follow the work.\n\n**The rule.** The experienced auditor standard does not change with the size of the entity, but the amount of documentation it takes does. Documentation for a smaller, less complex entity is generally less extensive than for a larger one. The auditor may find it efficient to record several aspects of the audit in a single document, such as:\n\n- the understanding of the entity and its internal control;\n- the overall strategy and plan;\n- materiality;\n- the assessed risks; and\n- the significant findings,\n\nwith cross-references to the supporting workpapers. Separately, when the engagement partner performs all the work alone, documentation that serves only a team (records of team discussions, instructions to staff, and evidence of review by others) does not arise.\n\n**Applied here.** Kodiak is small and simple, and the partner's single memo covers exactly the matters the chapter lists, with cross-references to the support. That is acceptable. Because a staff accountant also worked on the audit, the team-related documentation, such as evidence of the partner's review, still applies.\n\nSee [Documentation in a Smaller Audit](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#documentation-in-a-smaller-audit).",
+      "followups": [
+        "Does the experienced auditor test change for a sole practitioner?",
+        "Why would a peer reviewer look at a small audit's file?",
+        "What must each test in the file still record?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01313.mcq-explain-choices": 1,
+    "MCQ-AUD-01313.mcq-concept": 1
+  }
+}

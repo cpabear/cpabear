@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00965",
+  "hash": "07263af6b9d9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00965.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the year Cub Supply takes its gain into account. The matching rule treats the members as divisions of one corporation by changing the timing of the seller's intercompany item, and nothing else about the amounts.\n\n**The year Cub Supply takes its gain into account.** This is the answer. Cub Supply's $100,000 gain ($250,000 - $150,000) is not reported in 2026. It waits until Kodiak Realty does something with the land that would have produced income for a single corporation, here a sale outside the group, or until the acceleration rule applies because the matching rule can no longer work.\n\n**Kodiak Realty's basis in the land.** The rule does not touch the buyer's basis. Kodiak Realty paid $250,000, and $250,000 is its basis. Consolidated financial statements would carry the land at the seller's $150,000 cost, but the tax rules reach the same result a different way: they leave the buyer's basis alone and defer the seller's gain.\n\n**The total gain the group reports on the land over time.** The total does not change. Cub Supply's $100,000 plus Kodiak Realty's later gain or loss always equals the outside price less $150,000, which is what a single corporation would have reported. The matching rule only moves Cub Supply's piece to the right year.\n\n**Whether Cub Supply's gain is ever taxed.** Deferral is not elimination. The gain comes back when the land leaves the group, or when either member leaves, so it is always taxed eventually.\n\nA useful way to keep this straight: on a tax return, the seller's gain is deferred and the buyer keeps its cost basis; in consolidated financial statements, the gain is eliminated and the asset goes back to the seller's cost.",
+      "followups": [
+        "What if Kodiak Realty sells the land for $230,000?",
+        "Does the matching rule ever change the character of the gain?",
+        "When does the acceleration rule take the gain into account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00965.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the matching rule actually does.\n\n**The idea.** Members of a consolidated group are treated as divisions of a single corporation. Moving land from one division to another is not a sale to anyone, so it should not trigger tax by itself. But the regulations do not pretend the sale never happened: the buyer still paid its price and still has that price as its basis.\n\n**The rule.** The seller, S, takes its intercompany item into account each year only to the extent needed to make up the difference between the buyer's corresponding item and the recomputed corresponding item, the amount the buyer would have reported if it had the seller's basis. For land, the buyer has no corresponding item until it sells outside the group, so the seller's whole gain waits until then. Holding periods are added together, and character is set as if the members were one corporation.\n\n**Applied here.** Cub Supply sells land with a $150,000 basis to Kodiak Realty for $250,000. Kodiak Realty's basis is $250,000. Cub Supply's $100,000 gain is real, will be taxed, and over the years the group's total equals what a single corporation would have reported. The only thing that changes is when Cub Supply takes its gain into account: in the year Kodiak Realty sells the land outside the group, not in 2026.\n\nThe chapter explains the rule in [The Matching Rule](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-matching-rule) and applies it to land in [Land and Other Property Held by the Group](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#land-and-other-property-held-by-the-group).",
+      "followups": [
+        "What is a recomputed corresponding item?",
+        "How does the rule work for depreciable property?",
+        "Is an intercompany loss deferred the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00965.mcq-explain-choices": 1,
+    "MCQ-TCP-00965.mcq-concept": 1
+  }
+}

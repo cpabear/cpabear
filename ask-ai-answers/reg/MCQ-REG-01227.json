@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01227",
+  "hash": "1d92c16284af",
+  "answers": [
+    {
+      "id": "MCQ-REG-01227.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $390,000. An installment sale creates a temporary difference: the books recognize the whole gain in the year of sale, and the return recognizes it as payments come in, so in each year of collection taxable income is higher than book income.\n\n**$310,000.** This subtracts $40,000, the direction that applies in the year of sale, when the books report more gain than the return. In 2026 the books report no gain, while the return reports $40,000, so the adjustment is an addition.\n\n**$350,000.** This makes no adjustment because the books show no gain in 2026. That is the trap: the gain was all on the 2025 books, but the return picks up its share of the gain with each payment, so 2026 taxable income includes $40,000 of gain that book income does not.\n\n**$390,000.** This is the answer. The gross profit percentage is $200,000 ÷ $500,000 = 40%, so the $100,000 installment carries 40% × $100,000 = $40,000 of gain. Add it to book income: $350,000 + $40,000 = $390,000.\n\n**$450,000.** This adds the whole $100,000 installment. Only part of each payment is gain; the rest, 60%, is a recovery of Grizzly's $300,000 basis and is not income.\n\nThe $16,000 of interest is income on both the books and the return, so it needs no adjustment.\n\n| Year | Book gain | Tax gain | M-1 adjustment |\n|---|---:|---:|---|\n| 2025 | $200,000 | $40,000 | Subtract $160,000 |\n| 2026 | $0 | $40,000 | Add $40,000 |\n| 2027 to 2029 | $0 | $40,000 a year | Add $40,000 a year |",
+      "followups": [
+        "What deferred tax did Grizzly record at the end of 2025?",
+        "Why does an installment sale create a deferred tax liability?",
+        "How is the gross profit percentage computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01227.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the chapter's exam traps: a temporary difference reverses, and the years of reversal need an adjustment too.\n\nAn installment sale is the classic case. Under GAAP, the books recognize the full gain when the sale is made. Under §453, the return recognizes gain as payments are received: each payment is part gain and part recovery of basis, in the ratio of gross profit to the contract price. So in the year of sale, taxable income is lower than book income and the difference is subtracted on Schedule M-1, creating a deferred tax liability. In each later year of collection, the return reports gain the books already recognized, so the difference is added.\n\nGrizzly's gross profit is $500,000 - $300,000 = $200,000, and its gross profit percentage is $200,000 ÷ $500,000 = 40%. In 2026 it collects $100,000, which carries $40,000 of gain. The books have no gain in 2026, so Grizzly adds $40,000 to its $350,000 of book income, for taxable income of $390,000. The interest is income on both the books and the return, so it creates no difference.\n\nThe chapter's list of [Common Exam Traps](/reg/taxation-of-entities/book-tax-differences#common-exam-traps) includes installment sales and depreciation, two temporary differences that reverse in later years.",
+      "followups": [
+        "How did Grizzly's 2025 Schedule M-1 treat this sale?",
+        "How does depreciation reverse in later years?",
+        "Is the installment gain a capital gain for Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01227.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gross profit.** $500,000 - $300,000 = $200,000.\n2. **Compute the gross profit percentage.** $200,000 ÷ $500,000 = 40%.\n3. **Find the 2026 tax gain.** 40% × $100,000 installment = $40,000.\n4. **Find the 2026 book gain.** $0: the books recognized all $200,000 in 2025.\n5. **Set the direction.** The tax gain exceeds the book gain, so add $40,000.\n6. **Leave the interest alone.** The $16,000 is income for both books and tax.\n7. **Compute taxable income.** $350,000 + $40,000 = $390,000.\n\nTaxable income is $390,000. On the exam, when a temporary difference started in an earlier year, ask whether this is a year it reverses.",
+      "followups": [
+        "What was the 2025 Schedule M-1 adjustment for this sale?",
+        "How much gain remains to be taxed after 2026?",
+        "Would a deferred tax asset or liability exist here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01227.mcq-explain-choices": 1,
+    "MCQ-REG-01227.mcq-concept": 1,
+    "MCQ-REG-01227.mcq-steps": 1
+  }
+}

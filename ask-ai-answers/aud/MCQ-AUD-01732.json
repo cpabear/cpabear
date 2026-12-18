@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01732",
+  "hash": "18d1cbf1d143",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01732.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is examining the shipping documents and Panda's signed orders. When a positive request goes unanswered and the customer has not paid, the documents showing that the sale took place are the best remaining evidence that the receivable exists.\n\n**Examining cash received after year-end.** This is usually the strongest alternative procedure, because a payment for the specific invoices shows the customer owed them. Here it is not available: Panda is on 90-day terms and has paid neither invoice, so there are no receipts to examine.\n\n**Tracing from the sales journal to the subledger.** Both records were created by Bear. Tracing from one to the other shows only that the invoices were posted consistently, which is what Bear recorded, not that a real customer received goods and owes for them.\n\n**Examining the shipping documents and Panda's signed orders.** This is the answer. The signed orders show that Panda asked for the tents, and the shipping documents show that the tents left Bear for Panda in December. Together they support a genuine sale and a genuine receivable at year-end.\n\n**Sending a negative request instead.** A negative request asks for a reply only if the customer disagrees. Panda has already ignored two positive requests, so its silence on a negative one would be read as agreement while proving nothing. Silence is weak evidence.\n\nThe 90-day terms explain why no cash has come in. They change which alternative procedure works, not the need for one.",
+      "followups": [
+        "When is cash received after year-end the best procedure?",
+        "Why must the auditor send the requests itself?",
+        "What if Panda replied with a different balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01732.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor does when a positive confirmation request goes unanswered.\n\nThe idea: a positive request asks the customer to reply in every case. When no reply comes, the auditor has learned nothing about the balance, so it must find the evidence another way. The question is which other evidence is still reliable.\n\nThe rule: for each nonresponse to a positive request, the auditor performs alternative procedures. The chapter lists examining cash received after year-end, shipping documents, and the signed customer order. Cash received after year-end for the specific invoices is strong evidence when it exists. When it does not, the auditor relies on documents that show the sale happened: the customer's signed order and the shipping records showing that the goods left for the customer. Records Bear created for itself, such as its sales journal and subledger, show what Bear recorded but not that a real customer owed the amount.\n\nApplied to Panda: two requests went unanswered, and the two December invoices are on 90-day terms, still unpaid at the end of fieldwork. Subsequent receipts are not available, so the auditor examines the shipping documents and Panda's signed orders for those invoices. A negative request would only turn Panda's continued silence into weak evidence.\n\nSee [Confirmation Request](/aud/completing-the-audit-and-reporting/sample-audit-letters#confirmation-request).",
+      "followups": [
+        "Does a returned positive request ever need further work?",
+        "When can negative requests be used alone?",
+        "Why is a blank confirmation form more reliable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01732.mcq-explain-choices": 1,
+    "MCQ-AUD-01732.mcq-concept": 1
+  }
+}

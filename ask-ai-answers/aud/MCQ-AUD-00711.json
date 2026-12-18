@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00711",
+  "hash": "7da57a3edbf8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00711.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to make sure no tags were added to or dropped from the final listing. Accounting for every tag number, used, unused, or voided, shows that the final listing includes all the tags from the count and none added afterward.\n\n**To confirm each counted item was priced at its correct cost.** Pricing is tested by vouching unit costs and recalculating quantity times price. A tag sequence says nothing about cost.\n\n**To verify goods held for others were excluded.** Goods held for others are identified and segregated during the count and checked against consignment records. Tag numbers do not show who owns the goods they describe.\n\n**To make sure no tags were added to or dropped from the final listing.** This is the answer. A missing tag number could mean counted goods never reached the listing, which would understate it. A tag added after the count could mean goods that were never counted, which would overstate it. Accounting for the full sequence supports both the completeness and the existence of the final listing, which the auditor then tests further by tracing test counts and recalculating quantity times price.\n\n**To test that count teams followed the written instructions.** Compliance with the instructions is evaluated during the count, by observing the teams at work. The tag sequence is checked afterward.",
+      "followups": [
+        "Why must unused and voided tags be accounted for too?",
+        "How does the auditor test the listing's accuracy afterward?",
+        "What should the written count instructions require?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00711.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the auditor's work after the count, which turns the observed count into evidence about the final inventory listing. The chapter splits the count work into three stages:\n\n1. **Before the count:** review management's written count instructions, such as prenumbered tags or count sheets, two-person teams, a plan for damaged and obsolete goods, and a halt to shipping and receiving.\n2. **During the count:** observe whether teams follow the instructions, make test counts, record the last receiving and shipping documents, and note damaged, obsolete, or slow-moving goods.\n3. **After the count:** trace the test counts to the final listing, account for all prenumbered tags (used, unused, and voided), and test the listing's accuracy by recalculating quantity times price and footing the totals.\n\nPrenumbered tags make the count a closed set. Once the auditor has accounted for every number in the sequence, nothing can quietly drop out of the listing, which would understate it, or be slipped in after the count, which would overstate it. That is the purpose of the tag check here: making sure no tags were added to or dropped from Polar's final listing, which supports both its completeness and its existence.\n\nPricing, the exclusion of goods held for others, and compliance with the count instructions are all tested too, but by other procedures at other stages. See [Observing the Physical Count](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#observing-the-physical-count).",
+      "followups": [
+        "Why are test counts traced to the final listing?",
+        "What does the auditor record at the count for cutoff?",
+        "Who takes the count, the auditor or management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00711.mcq-explain-choices": 1,
+    "MCQ-AUD-00711.mcq-concept": 1,
+    "MCQ-AUD-00711.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00984",
+  "hash": "dcb5f00d75d3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00984.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Wednesday, April 15, 2026. A new employer has no taxes in its lookback period, so it starts as a monthly depositor, and a monthly depositor deposits each month's taxes by the 15th day of the following month.\n\n**Monday, March 23, 2026.** This is the next business day after the Friday payday. The next-business-day rule applies only when an employer accumulates $100,000 or more of taxes on a single day, and Sun Bear never does.\n\n**Wednesday, March 25, 2026.** This is the semiweekly deadline for wages paid on a Wednesday, Thursday, or Friday. But the semiweekly schedule applies only to an employer that reported more than $50,000 for its lookback period. Sun Bear reported nothing for July 1, 2024, through June 30, 2025, because it did not exist yet.\n\n**Wednesday, April 15, 2026.** This is the answer. As a monthly depositor, Sun Bear deposits the taxes on all of its March wages by April 15.\n\n**Thursday, April 30, 2026.** This pays the taxes with the first-quarter Form 941. An employer may do that only when its taxes for the quarter total less than $2,500. Sun Bear's first-quarter taxes are $27,000, so it must deposit them.\n\n| Rule | Applies to Sun Bear? |\n|---|---|\n| Monthly schedule (lookback $50,000 or less) | Yes |\n| Semiweekly schedule (lookback over $50,000) | No |\n| $100,000 next-business-day rule | No |\n| Under $2,500 a quarter, pay with Form 941 | No |",
+      "followups": [
+        "When would Sun Bear become a semiweekly depositor?",
+        "Which period is the lookback period for 2027?",
+        "When must Sun Bear deposit its FUTA tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00984.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an employer's deposit schedule is set, and in particular where a brand-new employer starts.\n\nThe idea: an employer does not choose when to deposit the income tax it withholds and both shares of FICA. The schedule for each calendar year is set by how much the employer reported in the past, so bigger employers deposit more often.\n\nThe rule: the schedule for a year depends on the taxes reported for the lookback period, the 12 months ending on June 30 of the prior year. With $50,000 or less, the employer is a monthly depositor and deposits by the 15th day of the following month. With more than $50,000, it is a semiweekly depositor. Two rules override the schedule: $100,000 or more accumulated on any day must be deposited by the next business day, and an employer whose taxes for the quarter total less than $2,500 may pay them with its Form 941.\n\nApplied here: for 2026, the lookback period is July 1, 2024, through June 30, 2025. Sun Bear did not exist then, so it reported nothing and starts as a monthly depositor. It never reaches $100,000 in a day, and its $27,000 for the quarter is far above $2,500, so neither override applies. The taxes on its March 20 wages are due Wednesday, April 15, 2026.\n\nSee [Depositing Employment Taxes](/reg/business-law/government-regulation-of-business#depositing-employment-taxes).",
+      "followups": [
+        "What if Sun Bear accumulated $100,000 on one day?",
+        "When is a semiweekly deposit due for Monday wages?",
+        "Which taxes count toward the lookback period total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00984.mcq-explain-choices": 1,
+    "MCQ-REG-00984.mcq-concept": 1
+  }
+}

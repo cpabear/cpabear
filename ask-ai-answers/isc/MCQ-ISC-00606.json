@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00606",
+  "hash": "23f5b13657b8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00606.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is user auditor. Grizzly's CPA firm audits a user entity's financial statements and uses Bear Co.'s SOC 1® report as audit evidence, which is exactly what a user auditor does.\n\n**Service auditor.** The service auditor is the CPA that examines and reports on the service organization's system and controls: Honeycomb & Hollow, which Bear Co. engaged. Grizzly's firm only obtains and reads the report. Reading the tests of controls does not make a firm the one that performed them.\n\n**Subservice organization.** A subservice organization is a vendor of the service organization whose controls are needed, together with the service organization's, to achieve the objectives. That is Kingfisher Industries, which hosts Bear Co.'s payroll servers. A CPA firm that audits one of Bear Co.'s customers is not part of Bear Co.'s system at all.\n\n**User auditor.** This is the answer. A user auditor audits a user entity's financial statements and uses a SOC 1® report as audit evidence. Grizzly's firm reads the tests of controls in Bear Co.'s report to assess control risk over payroll in Grizzly's audit, which is that role exactly.\n\n**User entity.** The user entity is the service organization's customer: Grizzly itself. The firm that audits Grizzly is a separate party with its own role. The word \"user\" attaches to both Grizzly and its auditor, which is what makes this choice tempting, but the question asks about the auditor.\n\nMapped out, Bear Co. is the service organization, Grizzly the user entity, Kingfisher the subservice organization, Honeycomb & Hollow the service auditor, and Grizzly's own CPA firm the user auditor.",
+      "followups": [
+        "Why would Grizzly's auditor want a Type 2 report?",
+        "What makes Kingfisher a subservice organization rather than a user entity?",
+        "Could Honeycomb & Hollow also audit Grizzly's financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00606.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the five parties to a SOC engagement and which role each company or firm plays.\n\nA SOC report exists because many customers rely on one provider. Rather than have every customer's auditor inspect the provider, one CPA examines the provider's system, and everyone else reads the report. That arrangement has three companies and two CPA roles:\n\n| Party | Role | In this question |\n|---|---|---|\n| Service organization | Provides the services; its system and controls are the subject of the report | Bear Co. |\n| Subservice organization | A vendor whose controls are needed, together with the service organization's, to achieve the objectives | Kingfisher Industries |\n| User entity | A customer of the service organization | Grizzly Inc. |\n| Service auditor | Examines and reports on the service organization's system and controls | Honeycomb & Hollow LLP |\n| User auditor | Audits a user entity's financial statements and uses the SOC 1® report as audit evidence | Grizzly's CPA firm |\n\nThe rule for telling the two CPA roles apart: the service auditor produces the report, and the user auditor uses it. Grizzly's firm obtains Bear Co.'s SOC 1® report and reads its tests of controls to assess control risk over payroll in Grizzly's audit. It examines nothing at Bear Co. and issues no SOC report, so it is the user auditor. See [The Parties](/isc/soc-engagements/planning-and-performing-soc-engagements#the-parties).",
+      "followups": [
+        "What should a user auditor do about complementary user entity controls?",
+        "Who are the intended users of a SOC 1® report?",
+        "Can a subservice organization have its own SOC report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00606.mcq-explain-choices": 1,
+    "MCQ-ISC-00606.mcq-concept": 1,
+    "MCQ-ISC-00606.mcq-remember": 1
+  }
+}

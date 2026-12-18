@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01144",
+  "hash": "a8511ae9f1ad",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01144.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,000,000. Bear City can withdraw its contributions, so they are not irrevocable and the trust does not qualify. The plan is accounted for as one not administered through a trust: no plan assets are subtracted, and the liability is measured at the 20-year municipal bond rate.\n\n**$5,500,000.** This treats the plan as if the trust qualified: the blended-rate liability, $7,500,000, less the trust's $2,000,000. Both steps fail. A trust qualifies only if contributions are irrevocable, the assets are dedicated to the plan's benefits, and the assets are legally protected from creditors. Bear's trust meets the last two but not the first.\n\n**$7,000,000.** This gets the discount rate right but subtracts the trust's assets: $9,000,000 - $2,000,000. Assets in a trust that fails any of the three criteria are not plan assets, so they do not reduce the liability. The $2,000,000 is an asset of the city.\n\n**$7,500,000.** This uses the blended discount rate, which belongs to plans administered through a qualifying trust. A plan without one discounts all benefit payments at the 20-year, tax-exempt municipal bond rate (AA/Aa or higher), which gives $9,000,000.\n\n**$9,000,000.** This is the answer: the total OPEB liability measured with the municipal bond rate, with nothing subtracted.",
+      "followups": [
+        "What change would make Bear's trust qualify?",
+        "Where does the city report the $2,000,000 held in the trust?",
+        "Why is the municipal bond rate liability larger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01144.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the fork at the heart of GASB 75: whether an OPEB plan is administered through a qualifying trust.\n\nThe idea: assets count against the liability only if they truly belong to the plan. If the government can take the money back, it is still the government's money, so it cannot reduce what the government owes retirees. A trust qualifies only if all three criteria are met:\n\n1. Contributions are **irrevocable**.\n2. The assets are **dedicated** to providing OPEB.\n3. The assets are **legally protected** from creditors.\n\nBear City's trust fails the first, so the plan is accounted for as one not administered through a trust. That one failure changes two things at once:\n\n| | Qualifying trust | No qualifying trust (Bear City) |\n|---|---|---|\n| Liability reported | Net OPEB liability: total OPEB liability less fiduciary net position | Total OPEB liability, nothing subtracted |\n| Discount rate | Blended: expected return while assets last, then the municipal bond rate | 20-year, tax-exempt municipal bond rate for all periods |\n| Bear's result | Would be $7,500,000 - $2,000,000 = $5,500,000 | $9,000,000 |\n\nSo Bear reports $9,000,000, and the $2,000,000 in the trust stays on its books as an asset. See [OPEB Liabilities (GASB 75)](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#opeb-liabilities-gasb-75).",
+      "followups": [
+        "How does the city report benefit payments with no qualifying trust?",
+        "Does a non-trust plan have investment earnings differences to defer?",
+        "How do the governmental funds report this OPEB liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01144.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the trust against all three criteria.** Irrevocable: no, the city may withdraw its contributions. Dedicated: yes. Protected from creditors: yes. One failure is enough, so the trust does not qualify.\n2. **Pick the discount rate.** Without a qualifying trust, use the 20-year municipal bond rate for all periods. That measure of the total OPEB liability is $9,000,000; the $7,500,000 blended-rate figure does not apply.\n3. **Decide what to subtract.** Nothing. The $2,000,000 in the trust is not plan assets.\n4. **Report the liability.** $9,000,000.\n\nThe answer is $9,000,000.\n\nOn the exam, the trust test comes first. A failed criterion changes both the discount rate and the subtraction, so two of the wrong choices each get only one of them right.",
+      "followups": [
+        "What would Bear report if the trust qualified?",
+        "What is a pay-as-you-go OPEB plan?",
+        "How would a pension plan with this trust be accounted for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01144.mcq-explain-choices": 1,
+    "MCQ-BAR-01144.mcq-concept": 1,
+    "MCQ-BAR-01144.mcq-steps": 1
+  }
+}

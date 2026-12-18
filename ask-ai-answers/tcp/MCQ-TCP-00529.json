@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00529",
+  "hash": "92eb70e79b53",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00529.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000; $300,000. The 2021 §351 transfer gave both Polar's land and Taylor's stock the land's $100,000 basis, so the liquidation taxes the deferred gain to both of them, along with the later appreciation.\n\n**$0; $300,000.** This applies the partnership rule, under which the entity recognizes no gain on a liquidating distribution. A C corporation is taxed under §336 as if it sold the land, so Polar recognizes gain.\n\n**$100,000; $100,000.** This gives both the land and Taylor's stock a $300,000 FMV basis at formation, so only the $400,000 - $300,000 = $100,000 of later appreciation is taxed. Under §351, both took the land's $100,000 basis, so the $200,000 deferred then is taxed now.\n\n**$300,000; $100,000.** Polar's gain is right, but Taylor's is not. Her stock basis is the $100,000 basis of the land she transferred, not its $300,000 value at the time, so her gain is $400,000 - $100,000 = $300,000.\n\n**$300,000; $300,000.** This is the answer. Polar took a carryover basis of $100,000 in the land, so it recognizes $400,000 - $100,000 = $300,000 as if it sold the land, and its 21% tax, $63,000, uses up its cash. Taylor took a substituted basis of $100,000 in her stock, so receiving land worth $400,000 gives her a $300,000 capital gain.\n\nThe parking lot use is background. What matters is that a tax-free formation defers gain into two bases, the corporation's and the shareholder's, and a C corporation's liquidation taxes both: the $200,000 of appreciation deferred at formation is taxed twice, along with the $100,000 that arose later.",
+      "followups": [
+        "What basis does Taylor take in the land now?",
+        "What if Taylor's 2021 transfer had been to a partnership?",
+        "How would an S corporation's liquidation differ here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00529.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question ties together two parts of the chapter: a §351 formation defers gain, and a C corporation's liquidation taxes it, twice.\n\n**Formation.** A tax-free §351 exchange does not erase the gain in contributed property; it preserves it twice. The corporation takes a carryover basis in the property, and the shareholder takes a substituted basis in the stock, both equal to the shareholder's old basis in the property.\n\n**Liquidation.** A C corporation recognizes gain on each asset as if it sold it at FMV (§336), and each shareholder recognizes capital gain equal to the FMV received less stock basis (§331).\n\n| | Polar (the land) | Taylor (her stock) |\n|---|---:|---:|\n| Basis from the 2021 §351 exchange | $100,000 | $100,000 |\n| Value in the liquidation | $400,000 | $400,000 |\n| Gain recognized | $300,000 | $300,000 |\n\nEach gain is made up of the $200,000 that existed in 2021 and the $100,000 of appreciation since. Polar's $63,000 of tax (21% × $300,000) uses up its cash, so Taylor receives only the land. The answer is $300,000 for each. Compare a partnership, where the liquidation would tax nothing now and the gain would stay deferred in the land's basis. See [C Corporation](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation).",
+      "followups": [
+        "Why does §351 give both bases the old $100,000?",
+        "Is the liquidation tax-free if Taylor were a corporation?",
+        "Why is the $200,000 taxed twice, not once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00529.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Polar's basis in the land.** The 2021 transfer was tax-free under §351, so Polar took Taylor's $100,000 carryover basis.\n2. **Find Taylor's stock basis.** She took a substituted basis equal to the land's basis: $100,000.\n3. **Find Polar's gain.** It is taxed as if it sold the land at FMV: $400,000 - $100,000 = $300,000. Its tax, 21% × $300,000 = $63,000, uses up its $63,000 of cash.\n4. **Find what Taylor receives.** Land worth $400,000, and no cash.\n5. **Find Taylor's gain.** $400,000 - $100,000 = $300,000.\n6. **Answer in the order asked.** Polar, then Taylor: $300,000; $300,000.\n\nOn the exam, trace basis back through any tax-free formation before you compute a liquidation. A §351 exchange gives both the corporation and the shareholder the old basis, not the value at the time.",
+      "followups": [
+        "What is the total tax if Taylor pays 23.8%?",
+        "What if Polar had bought the land for $300,000?",
+        "What if Polar had kept $20,000 of cash after its tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00529.mcq-explain-choices": 1,
+    "MCQ-TCP-00529.mcq-concept": 1,
+    "MCQ-TCP-00529.mcq-steps": 1
+  }
+}

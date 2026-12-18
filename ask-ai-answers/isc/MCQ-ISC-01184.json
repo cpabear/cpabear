@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01184",
+  "hash": "2fe1ff1ee4d3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01184.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that all 3 tickets were handled in the same office. Deviations that cluster in one month, location, or employee point to a systematic cause, one that affects every item it touches.\n\n**All 3 tickets were handled in the same office.** This is the answer. Three deviations in 25 tickets, all from one of three offices, suggest something about that office: staff never trained on the procedure, a local practice of skipping the step, or a different ticket form. Whatever it is, it likely touched every reset that office handled, so the service auditor would identify that office's resets rather than extend a random sample.\n\n**The 3 tickets were handled by different technicians in different months.** Deviations spread across people and time show no common thread. That pattern fits separate one-time slips, an isolated cause, better than a systematic one.\n\n**The technicians said they forgot to record the verification.** Forgetting is human error, the kind of one-time cause that fits an isolated deviation. It is also inquiry, which the service auditor would corroborate rather than accept.\n\n**Bear has since made the verification field required in tickets.** A later fix says nothing about what caused the deviations during the period. It belongs in management's response, not in the evaluation of the cause.\n\nThe 4,600 resets in the period do not help decide the cause; they matter only as the population the sample came from.",
+      "followups": [
+        "What should the service auditor test if the cause is one office?",
+        "When is extending the sample by 15 items appropriate?",
+        "How do clustered deviations affect the results entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01184.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between isolated and systematic deviations, and the clues that point to each.\n\n**The idea.** Some failures are one-time accidents. Others come from a flaw that repeats wherever it applies. The two call for different responses, so the service auditor needs to know which it is facing.\n\n**The rule.** An isolated deviation has a one-time cause, such as a ticket closed by mistake; extending the sample and finding nothing more helps confirm it. A systematic deviation has a cause that affects every item it touches, such as a broken interface. More sampling adds little, so the service auditor identifies every affected item instead. Deviations that cluster in one month, location, or employee point to a systematic cause.\n\n**Applied here.** Bear's sample of 25 password resets found 3 with no recorded identity check. If all 3 came from one of Bear's three offices, that cluster points to something about the office that would affect every reset it handled. The service auditor would look for the cause there and examine that office's resets as a group. Deviations spread over different technicians and months, or explained as forgetting, fit an isolated cause instead, and a later fix tells nothing about the cause.\n\nSee [Isolated or Systematic](/isc/soc-engagements/evaluating-soc-2-controls#isolated-or-systematic).",
+      "followups": [
+        "Why does more random sampling add little for a systematic cause?",
+        "Can one deviation in 25 ever be systematic?",
+        "What does a cluster in one month usually suggest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01184.mcq-explain-choices": 1,
+    "MCQ-ISC-01184.mcq-concept": 1
+  }
+}

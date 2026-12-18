@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01765",
+  "hash": "ccd5d71cacfe",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01765.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,054,000. In the year of issuance, the reconciliation removes what the bonds added to fund balance, because government-wide the net proceeds are a liability: it subtracts the face amount and adds back the discount. It then subtracts the year's discount amortization, which increases interest expense. Issuance costs other than prepaid insurance are expensed on both bases, so they are not a reconciling item.\n\n**$934,000.** This subtracts the $60,000 discount along with the face amount, the treatment for a premium. A premium is an other financing source that raised fund balance; a discount is an other financing use that lowered it, so it is added back.\n\n**$1,054,000.** This is the answer: $4,000,000 - $3,000,000 + $60,000 - $6,000.\n\n**$1,060,000.** This handles the face amount and the discount but leaves out the $6,000 of amortization ($60,000 ÷ 10). Amortizing a discount makes interest expense $6,000 more than the interest expenditures the funds recorded.\n\n**$1,099,000.** This also adds back the $45,000 of underwriting and legal fees, as if they were deferred. GASB 65 requires the government-wide statements to expense issuance costs when incurred, just as the fund charged them as debt service expenditures. Only prepaid bond insurance is deferred.\n\n| Item | Fund | Government-wide | Reconciling item |\n|---|---|---|---|\n| Face amount | Other financing source | Liability | -$3,000,000 |\n| Discount | Other financing use | Reduces the liability | +$60,000 |\n| Amortization | None | Interest expense | -$6,000 |\n| Fees | Expenditure | Expense | None |",
+      "followups": [
+        "How would the answer change if the bonds sold at 102?",
+        "How is prepaid bond insurance handled in later years?",
+        "What is the bonds' carrying amount at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01765.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests bonds issued below face value with issuance costs. A governmental fund reports every piece of a bond issue as a flow: the face amount as an other financing source, a discount as an other financing use, and issuance costs as debt service expenditures. Government-wide, the face amount less the discount is a liability, the discount is amortized as extra interest expense, and issuance costs are expensed.\n\nThe rule: in the year of issuance, the reconciliation subtracts the face amount and adds back a discount (it would subtract a premium). In each year the discount is outstanding, it subtracts the amortization (a premium's amortization would be added). GASB 65 expenses issuance costs when incurred, so they are not reconciling items, except prepaid bond insurance, which is an asset government-wide.\n\nApplied to Polar County:\n\n- Discount: $3,000,000 × 2% = $60,000.\n- Amortization: $60,000 ÷ 10 = $6,000.\n- Change in net position: $4,000,000 - $3,000,000 + $60,000 - $6,000 = $1,054,000.\n\nThe $45,000 of fees reduced fund balance and net position alike, and the interest paid on December 31 was an expenditure and an expense of the same amount, so neither appears in the reconciliation. See [Premiums, Discounts, and Issuance Costs](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#premiums-discounts-and-issuance-costs).",
+      "followups": [
+        "What worksheet entry amortizes the discount?",
+        "How would accrued interest change the reconciliation?",
+        "Why is bond insurance treated differently from the fees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01765.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the net change in fund balances.** $4,000,000, which includes every bond flow.\n2. **Remove the face amount.** It was an other financing source but is a liability: $4,000,000 - $3,000,000 = $1,000,000.\n3. **Add back the discount.** $3,000,000 × (100% - 98%) = $60,000. It was an other financing use but reduces the debt government-wide: $1,000,000 + $60,000 = $1,060,000.\n4. **Subtract the discount amortization.** $60,000 ÷ 10 = $6,000 of extra interest expense: $1,060,000 - $6,000 = $1,054,000.\n5. **Leave the fees alone.** The $45,000 is an expense on both bases.\n\nThe change in net position is $1,054,000. On the exam, write each bond item with its sign before adding: a discount is added back at issuance and its amortization subtracted, the mirror image of a premium.",
+      "followups": [
+        "What would the change be if the bonds sold at 103?",
+        "What if $10,000 of the fees were bond insurance?",
+        "How would a July 1 issue date change the amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01765.mcq-explain-choices": 1,
+    "MCQ-BAR-01765.mcq-concept": 1,
+    "MCQ-BAR-01765.mcq-steps": 1
+  }
+}

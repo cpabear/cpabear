@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01166",
+  "hash": "9aabb2f8c7aa",
+  "answers": [
+    {
+      "id": "MCQ-REG-01166.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $57,000. An individual's NOL is not simply negative taxable income: §172(d) adds back deductions that are not real business losses, including a net capital loss and nonbusiness deductions above nonbusiness income.\n\n**$57,000.** This is the answer. Starting from taxable income of negative $74,600, add back the $3,000 capital loss deduction and the $14,600 by which the $16,100 standard deduction exceeds the $1,500 of interest. What is left, $57,000, equals the $75,000 business loss less the $18,000 of wages, which count as business income here.\n\n**$60,000.** This adjusts the standard deduction but keeps the $3,000 capital loss deduction in the loss: $74,600 - $14,600. The NOL computation allows no deduction for a net capital loss.\n\n**$71,600.** This adds back the capital loss but not the excess standard deduction: $74,600 - $3,000. The standard deduction is a nonbusiness deduction, allowed only up to nonbusiness income, here the $1,500 of interest.\n\n**$74,600.** This is the negative taxable income with no adjustments at all. Both the capital loss deduction and the $14,600 of excess standard deduction must be added back.\n\n| Item | Amount |\n|---|---:|\n| Taxable income | ($74,600) |\n| Add back capital loss deduction | 3,000 |\n| Add back standard deduction over interest ($16,100 - $1,500) | 14,600 |\n| NOL | ($57,000) |\n\nA quick check: with only a small amount of nonbusiness income, the NOL comes out to the business loss less business income such as wages.",
+      "followups": [
+        "Why do wages count as business income here?",
+        "What if Zoe had $20,000 of interest income?",
+        "Is the QBI deduction allowed in this computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01166.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an individual's net operating loss is computed. The idea is that an NOL should carry only real business losses to other years. Negative taxable income can include personal items, like the standard deduction, and capital losses that have their own limit, so the law strips those out.\n\nThe rule: §172(d) adjusts the computation. Nonbusiness deductions, including the standard deduction, are allowed only up to nonbusiness income, such as interest, dividends, and annuities, and any excess is added back. Wages count as business income, because working as an employee is a trade or business. No deduction is allowed for a net capital loss, for an NOL carried from another year, or for the QBI deduction.\n\nApplied to Zoe: her taxable income is $18,000 + $1,500 - $3,000 - $75,000 - $16,100, or negative $74,600. Add back the $3,000 capital loss deduction. Her standard deduction is allowed only up to her $1,500 of interest, so add back the other $14,600. Her NOL is $74,600 - $3,000 - $14,600 = $57,000, which equals her $75,000 business loss less her $18,000 of wages.\n\nThe chapter works a similar example in [Computing an Individual's NOL](/reg/taxation-of-individuals/loss-limitations#computing-an-individuals-nol).",
+      "followups": [
+        "How does this differ from the excess business loss rule?",
+        "Can Zoe carry the NOL back to 2024?",
+        "How much of the NOL can she use in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01166.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute taxable income.** $18,000 + $1,500 - $3,000 - $75,000 - $16,100 = negative $74,600.\n2. **Add back the capital loss deduction.** No deduction is allowed for a net capital loss: negative $74,600 + $3,000 = negative $71,600.\n3. **Limit nonbusiness deductions to nonbusiness income.** The standard deduction is allowed only up to the $1,500 of interest; the excess is $16,100 - $1,500 = $14,600.\n4. **Add back the excess.** Negative $71,600 + $14,600 = negative $57,000.\n5. **Check it.** The business loss less wages, which are business income: $75,000 - $18,000 = $57,000.\n\nThe answer is $57,000. On the exam, start from taxable income, add back the capital loss and the excess nonbusiness deductions, and confirm with the business loss less wages.",
+      "followups": [
+        "What if Zoe had no wages?",
+        "Would a capital gain change the add-back?",
+        "Is the NOL limited to 80% when it is used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01166.mcq-explain-choices": 1,
+    "MCQ-REG-01166.mcq-concept": 1,
+    "MCQ-REG-01166.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00771",
+  "hash": "974664fae8bb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00771.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $69,582. Without the election to combine components, Grizzly allocates the $36,000 payment between the lease and the maintenance by relative standalone price: $36,000 × $30,000 ÷ $40,000 = $27,000 to the lease, discounted as an ordinary annuity, $27,000 × 2.577097 = $69,582.\n\n**$69,582.** This is the answer. The standalone prices total $30,000 + $10,000 = $40,000, so the lease gets 75% of the $36,000 actually paid, $27,000 a year, and the maintenance gets $9,000. Only the lease component goes into the liability.\n\n**$75,148.** This uses the annuity due factor: $27,000 × 2.783265. That would fit payments at the start of each year. Grizzly pays at the end of each year, so the ordinary annuity factor applies.\n\n**$77,313.** This uses the forklift's $30,000 standalone price as the lease payment: $30,000 × 2.577097. Standalone prices set the proportions, not the amounts. The $36,000 actually paid is what gets allocated, and 75% of it is $27,000.\n\n**$92,775.** This treats the whole $36,000 as a lease payment: $36,000 × 2.577097. That is right only if Grizzly elects to combine lease and nonlease components for this class of asset. It has not, so the maintenance is separated out.\n\nThe $9,000 allocated to maintenance is expensed as Grizzly receives the service.",
+      "followups": [
+        "What would the liability be with the election?",
+        "How does Grizzly record the $9,000 of maintenance?",
+        "How would a CPI-linked payment change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00771.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a lessee separates a lease component from a nonlease component.\n\nThe idea: Grizzly's $36,000 buys two things, the use of the forklift and Polar's maintenance service. Only the first is a lease. The maintenance is an ordinary service, expensed as it is received. So the payment has to be split, and since the contract bundles them at a discount, the split uses each part's standalone price as the yardstick.\n\nThe rule: the lessee separates lease components (the right to use the asset) from nonlease components (services such as maintenance) and allocates the consideration on a relative standalone price basis. As a practical expedient, a lessee may instead elect, by class of asset, to treat each lease and its related services as a single lease component.\n\n| Component | Standalone price | Share | Allocated payment |\n|---|--:|--:|--:|\n| Use of the forklift | $30,000 | 75% | $27,000 |\n| Maintenance | 10,000 | 25% | 9,000 |\n| Total | $40,000 | 100% | $36,000 |\n\nThe lease liability is the present value of the lease component at the 8% incremental borrowing rate, because the implicit rate is not readily determinable: $27,000 × 2.577097 = $69,582. See [Interpreting a Lease Agreement (Lessee)](/bar/technical-accounting-combinations-and-reporting/leases#interpreting-a-lease-agreement-lessee).",
+      "followups": [
+        "What counts as a nonlease component?",
+        "What if the contract also had a sales-based fee?",
+        "What right-of-use asset does Grizzly record?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00771.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the election.** Grizzly has not elected to combine components, so separate the maintenance.\n2. **Total the standalone prices.** $30,000 + $10,000 = $40,000.\n3. **Allocate the actual payment.** Lease: $36,000 × $30,000 ÷ $40,000 = $27,000. Maintenance: $36,000 - $27,000 = $9,000.\n4. **Pick the rate and factor.** Implicit rate not readily determinable, so 8%. Payments at year-end for three years: 2.577097.\n5. **Discount.** $27,000 × 2.577097 = $69,582.\n\nThe answer is $69,582.\n\nOn the exam, allocate what is actually paid, not the standalone prices. Standalone prices only set the percentages.",
+      "followups": [
+        "What Year 1 interest accrues on the liability?",
+        "What if Grizzly paid at the start of each year?",
+        "What if maintenance's standalone price were $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00771.mcq-explain-choices": 1,
+    "MCQ-BAR-00771.mcq-concept": 1,
+    "MCQ-BAR-00771.mcq-steps": 1
+  }
+}

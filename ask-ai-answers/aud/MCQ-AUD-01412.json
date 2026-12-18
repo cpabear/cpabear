@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01412",
+  "hash": "3656d0283b5f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01412.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Test the operating effectiveness of the controls over revenue.\" When substantive procedures alone cannot provide sufficient appropriate evidence, the auditor must test controls, whether or not it would otherwise choose to rely on them.\n\n**Test the operating effectiveness.** Testing operating effectiveness is required in three situations: when the auditor plans to rely on controls to reduce substantive testing, when substantive procedures alone cannot provide sufficient appropriate evidence, and in an integrated audit. Polar's revenue is processed entirely by its systems with no paper documents, and the auditor has concluded that substantive procedures alone are not enough, so the second situation applies.\n\n**Design and implementation, and no more.** Evaluating the design of identified controls and determining that they are implemented is part of obtaining an understanding, which is required on every audit. It shows that a control exists and is being used, not that it worked throughout the period, which is the evidence the auditor needs here.\n\n**Only an understanding, because Polar is a nonissuer.** Being a nonissuer means there is no integrated audit, but it does not remove the requirement to test controls when substantive procedures alone fall short. That requirement applies to every audit.\n\n**Express an opinion on internal control.** An opinion on internal control over financial reporting is given in an integrated audit, such as for an issuer subject to SOX Section 404(b). Testing controls in a financial statement audit of a nonissuer supports the opinion on the financial statements, not a separate opinion on internal control.\n\nThe 200,000 customers explain why systems handle the sales, but the requirement comes from the auditor's conclusion about substantive procedures.",
+      "followups": [
+        "Why is inquiry alone not enough to confirm implementation?",
+        "What does \"placed in operation\" mean?",
+        "When does an issuer's auditor test controls over all assertions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01412.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between understanding internal control, which every audit requires, and testing operating effectiveness, which only some audits require.\n\nThe idea in plain English: on every audit, the auditor learns how the client's controls are built and checks that they exist, so it can see where misstatements are likely. Whether the auditor goes further and tests that the controls worked all year depends on the audit.\n\nThe rule: under AU-C 315 and PCAOB AS 2110, the auditor obtains an understanding of all five components on every audit, to identify and assess the risks of material misstatement and design further procedures. For controls that address risks at the assertion level, the auditor evaluates their design and determines whether they have been implemented. Testing operating effectiveness is required when the auditor plans to rely on controls to reduce substantive testing, when substantive procedures alone cannot provide sufficient appropriate evidence, or in an integrated audit.\n\n| Activity | When required |\n|---|---|\n| Understanding, including design and implementation | Every audit |\n| Testing operating effectiveness | Reliance, substantive procedures not enough, or an integrated audit |\n\nApplied to Polar: the auditor has concluded that substantive procedures alone cannot give enough evidence about the occurrence of revenue, which is processed entirely by systems. That requires testing operating effectiveness, even though Polar is a nonissuer and no opinion on internal control is given.\n\nThe chapter explains the distinction in [Why the Auditor Obtains an Understanding of Internal Control](/aud/internal-control/coso-framework#why-the-auditor-obtains-an-understanding-of-internal-control).",
+      "followups": [
+        "What procedures besides inquiry show a control is implemented?",
+        "Does the auditor need to understand general IT controls?",
+        "How does a missing control change the substantive procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01412.mcq-explain-choices": 1,
+    "MCQ-AUD-01412.mcq-concept": 1
+  }
+}

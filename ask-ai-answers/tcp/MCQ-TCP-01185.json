@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01185",
+  "hash": "d112eadadfa9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01185.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. A pickup used partly for business is two assets: the business part, with its own basis, depreciation, and deductible loss, and the personal part, whose loss is never deductible. Both the price and the original cost are split by the business-use percentage.\n\n**$0.** This assigns the whole $20,000 price to the business part: $20,000 - $15,000 is a $5,000 gain, so there is no loss. The price is split 60% and 40%, just as the cost is.\n\n**$3,000.** The business part's amount realized is 60% × $20,000 = $12,000, and its adjusted basis is 60% × $50,000 - $15,000 = $15,000, for a $3,000 deductible loss.\n\n**$15,000.** This is the draft's single line: $20,000 - $35,000. It deducts the personal part's $12,000 loss along with the business loss, and a loss on personal-use property is not deductible.\n\n**$23,000.** This splits the price but not the cost, comparing the business part's $12,000 with the whole truck's $35,000 basis. The cost must be split by the same 60%.\n\n| Part | Amount realized | Adjusted basis | Gain (loss) | Deductible? |\n|---|---:|---:|---:|---|\n| Business, 60% | $12,000 | $15,000 | ($3,000) | Yes |\n| Personal, 40% | $8,000 | $20,000 | ($12,000) | No |\n\nThe business's $85,000 net profit plays no part in the computation.",
+      "followups": [
+        "What if the business part had a gain instead?",
+        "Where does the business part's loss go on Form 4797?",
+        "Why can't the personal part's loss offset a business gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01185.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to report the sale of an asset used partly for business and partly for personal purposes.\n\nThe idea: the tax law treats a mixed-use asset as two assets. The business part earns depreciation and produces a deductible loss or taxable gain. The personal part is a capital asset whose gain is taxable but whose loss is never deductible. Reporting the sale on one line mixes the two, and the draft either nets a nondeductible personal loss against a business gain or, as here, deducts the personal loss outright.\n\nThe rule: split both the price and the original cost by the business-use percentage, and take the depreciation only from the business part.\n\nApplied to Jordan: the business part (60%) has an amount realized of $12,000 and an adjusted basis of $30,000 - $15,000 = $15,000, a $3,000 loss that is deductible as a §1231 loss in Form 4797, Part I. The personal part (40%) has an amount realized of $8,000 and a basis of $20,000, a $12,000 loss that is not deductible. The draft's single line, a $15,000 loss, overstated the deduction by $12,000.\n\nSee [Mixed-Use and Converted Property](/tcp/property-transactions/how-to-review-asset-disposition-schedules#mixed-use-and-converted-property).",
+      "followups": [
+        "How is a former home converted to a rental handled?",
+        "What if Jordan had sold the truck for $40,000?",
+        "Is a gain on the personal part ever taxable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01185.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the price.** Business 60% × $20,000 = $12,000; personal 40% × $20,000 = $8,000.\n2. **Split the cost.** Business 60% × $50,000 = $30,000; personal 40% × $50,000 = $20,000.\n3. **Take depreciation from the business part only.** $30,000 - $15,000 = $15,000 business basis.\n4. **Compute the business result.** $12,000 - $15,000 = $3,000 loss, deductible.\n5. **Compute the personal result.** $8,000 - $20,000 = $12,000 loss, not deductible.\n\nJordan deducts $3,000. On the exam, whenever an asset has personal use, split it into two assets before computing anything.",
+      "followups": [
+        "What if Jordan's business use had been 80%?",
+        "Would a gain on the business part be §1245 recapture?",
+        "How much did the draft's error overstate Jordan's deductions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01185.mcq-explain-choices": 1,
+    "MCQ-TCP-01185.mcq-concept": 1,
+    "MCQ-TCP-01185.mcq-steps": 1
+  }
+}

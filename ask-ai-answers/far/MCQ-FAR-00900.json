@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00900",
+  "hash": "a96edc59a2f4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00900.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Debit prepaid rent $9,000; credit rent expense $9,000.\" Grizzly charged the whole payment to rent expense, so the adjustment moves the unused part back to an asset.\n\n**Debit prepaid rent $9,000; credit rent expense $9,000.** This is the answer. The rent covers April 1, Year 1, through March 31, Year 2. Three months, January through March of Year 2, are still unused at December 31: $36,000 × 3/12 = $9,000. Moving them to prepaid rent leaves rent expense at $27,000 for the nine months used.\n\n**Debit prepaid rent $27,000; credit rent expense $27,000.** This moves the used rent, nine months, $36,000 × 9/12, back to the balance sheet. The used part is a Year 1 expense and should stay in rent expense; only the unused three months are an asset.\n\n**Debit rent expense $9,000; credit prepaid rent $9,000.** This has the right amount but runs the wrong way. Rent expense is $9,000 too high before the adjustment, so the entry must credit it.\n\n**Debit rent expense $27,000; credit prepaid rent $27,000.** This is the adjustment Grizzly would make had it debited the payment to prepaid rent: it would move the nine used months to expense. Grizzly charged expense instead, so the adjustment runs the other way.\n\nThe $39,000 renewal option is there to distract. It concerns a possible later rental period and does not affect Year 1.",
+      "followups": [
+        "What if Grizzly had debited prepaid rent on April 1?",
+        "What happens if Grizzly skips this adjustment?",
+        "How does the $9,000 reach expense in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00900.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a deferred expense recorded first as an expense, and how that choice flips the year-end adjustment.\n\nWhen a company pays in advance, the unused part at year-end is an asset, prepaid rent. Companies record the payment in one of two ways, and the adjustment moves amounts from wherever they were put to where they belong:\n\n| Payment first debited to | Year-end adjustment | Amount for Grizzly |\n|---|---|---|\n| Prepaid rent | Debit rent expense, credit prepaid rent, for the part used | $27,000 |\n| Rent expense | Debit prepaid rent, credit rent expense, for the part unused | $9,000 |\n\nBoth reach the same adjusted balances: rent expense of $27,000 for April through December ($36,000 × 9/12) and prepaid rent of $9,000 for January through March of Year 2 ($36,000 × 3/12).\n\nGrizzly debited rent expense on April 1, so at December 31 expense is too high by the unused $9,000. The adjustment debits prepaid rent and credits rent expense for $9,000. See [Why Adjusting Entries Matter](/far/accounting-basics/adjusting-journal-entries#why-adjusting-entries-matter).",
+      "followups": [
+        "How does this work for an advance credited to revenue?",
+        "Why do both methods give the same balances?",
+        "What if the rental period had started on October 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00900.mcq-explain-choices": 1,
+    "MCQ-FAR-00900.mcq-concept": 1,
+    "MCQ-FAR-00900.mcq-remember": 1
+  }
+}

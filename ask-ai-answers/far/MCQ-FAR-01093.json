@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01093",
+  "hash": "25af630d5c6a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01093.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,880,000. Under the indirect method, operating cash flow starts with net income, adds back noncash expenses, and adjusts for changes in working capital; payments to or for owners belong in financing.\n\n**$2,560,000.** This subtracts the $160,000 increase in accounts payable instead of adding it. A rising payable means Grizzly recorded costs it has not yet paid, so cash is higher than net income suggests, and the increase is added.\n\n**$2,600,000.** This leaves out the $280,000 of share-based compensation. The expense reduced net income, but Grizzly paid it with shares, not cash, so it is added back, like depreciation. Apple adds back $13.8 billion of it.\n\n**$2,790,000.** This subtracts the $90,000 paid to taxing authorities for withheld shares as if it were compensation. Withholding shares and paying the tax in cash is in substance a repurchase of the withheld shares, so the payment is a financing outflow, the first financing line on Apple's statement.\n\n**$2,880,000.** This is the answer: $2,400,000 + $350,000 + $280,000 - $190,000 - $120,000 + $160,000.\n\nThe $500,000 repurchase of common stock is a financing outflow too and does not touch operating activities.\n\n| Item | Effect |\n|---|---:|\n| Net income | $2,400,000 |\n| Depreciation and amortization | +350,000 |\n| Share-based compensation | +280,000 |\n| Increase in accounts receivable | -190,000 |\n| Increase in inventories | -120,000 |\n| Increase in accounts payable | +160,000 |\n| Net cash provided by operating activities | $2,880,000 |",
+      "followups": [
+        "What would Grizzly report in financing activities?",
+        "Why is share-based compensation added back?",
+        "How would a decrease in inventories change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01093.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the indirect method of reporting operating cash flows, with two items that Apple's statement makes prominent: share-based compensation and payments for shares withheld from employees' awards.\n\nNet income is measured on the accrual basis, so it includes expenses that used no cash and leaves out cash that has not yet been collected or paid. The indirect method starts with net income and adjusts it to the cash that operations actually produced.\n\nThe rules:\n\n- Add back noncash expenses, such as depreciation, amortization, and share-based compensation, which is paid in shares rather than cash.\n- Subtract increases in operating assets (receivables, inventories) and add increases in operating liabilities (payables).\n- Leave out cash paid to or for owners. Cash paid to a taxing authority for shares withheld from an employee's award is in substance a repurchase of those shares, so it is a financing outflow, like a share repurchase.\n\nApplied to Grizzly: $2,400,000 + $350,000 + $280,000 - $190,000 - $120,000 + $160,000 = $2,880,000. The $90,000 paid for withheld shares and the $500,000 repurchase go to financing.\n\nApple's statement shows both items: $13.8 billion of share-based compensation added back in operating activities, and payments for taxes related to net share settlement as its first financing line. See [Apple](/far/financial-statement-presentation/sample-financial-statements#apple).",
+      "followups": [
+        "Why does Apple show beginning cash at the top?",
+        "What other noncash expenses are added back?",
+        "Why does Apple show services revenue separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01093.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $2,400,000.\n2. **Add back noncash expenses.** Depreciation and amortization of $350,000 and share-based compensation of $280,000: $2,400,000 + $630,000 = $3,030,000.\n3. **Adjust for operating assets.** Subtract the increases in receivables and inventories: $3,030,000 - $190,000 - $120,000 = $2,720,000.\n4. **Adjust for operating liabilities.** Add the increase in accounts payable: $2,720,000 + $160,000 = $2,880,000.\n5. **Leave out financing items.** The $90,000 paid for withheld shares and the $500,000 repurchase are financing outflows.\n\nNet cash provided by operating activities is $2,880,000. On the exam, sort every payment to or for owners into financing before you build the operating section.",
+      "followups": [
+        "What would net cash used in financing be?",
+        "What if accounts payable had decreased by $160,000?",
+        "Is share-based compensation ever a financing activity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01093.mcq-explain-choices": 1,
+    "MCQ-FAR-01093.mcq-concept": 1,
+    "MCQ-FAR-01093.mcq-steps": 1
+  }
+}

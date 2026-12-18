@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01724",
+  "hash": "2c7b7f405f8f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01724.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $48,500,000 of total assets and $20,000,000 of total liabilities. The financial summary presents deferred outflows and deferred inflows of resources as elements of their own, so neither is added to assets or liabilities.\n\n**$8,500,000; $2,000,000.** These are only the other assets and the other liabilities. The summary does separate capital assets from other assets and long-term liabilities from other liabilities, but the separation happens within the totals. Total assets include the $40,000,000 of capital assets, and total liabilities include the $18,000,000 of long-term liabilities.\n\n**$48,500,000; $20,000,000.** This is the answer. Total assets are $8,500,000 + $40,000,000 = $48,500,000, and total liabilities are $18,000,000 + $2,000,000 = $20,000,000.\n\n**$48,500,000; $21,000,000.** This gets assets right but adds the $1,000,000 of deferred inflows related to pensions to liabilities. Deferred inflows of resources are a separate element of the statement of net position, presented after total liabilities.\n\n**$50,000,000; $21,000,000.** This makes the mistake on both sides: it adds the $1,500,000 of deferred outflows to assets and the $1,000,000 of deferred inflows to liabilities.\n\nHow the summary lays out Grizzly County's governmental activities:\n\n| Element | Amount |\n|---|---:|\n| Other assets | $8,500,000 |\n| Capital assets, net | 40,000,000 |\n| Total assets | 48,500,000 |\n| Deferred outflows of resources | 1,500,000 |\n| Long-term liabilities | 18,000,000 |\n| Other liabilities | 2,000,000 |\n| Total liabilities | 20,000,000 |\n| Deferred inflows of resources | 1,000,000 |\n| Net position | $29,000,000 |",
+      "followups": [
+        "How should the summary present net position?",
+        "What does the summary take from the statement of activities?",
+        "Does the summary show prior-year amounts beside these?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01724.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the financial summary in MD&A presents from the statement of net position. The idea: the financial summary gives readers a condensed, side-by-side view of the government-wide statements for the current and prior years, so they can see the big changes before reading the explanations.\n\nThe rule, under GASB 103, is that the summary presents these elements from the statement of net position, for governmental and business-type activities:\n\n- Total assets, separating capital assets from other assets.\n- Deferred outflows of resources.\n- Total liabilities, separating long-term liabilities from other liabilities.\n- Deferred inflows of resources.\n- Net position by component.\n\nTwo points decide this question. First, \"separating\" means showing capital assets and other assets on separate lines that add up to total assets, not leaving capital assets out. Second, deferred outflows and deferred inflows are elements of their own, not parts of assets or liabilities.\n\nApplied to Grizzly County: total assets are $8,500,000 of cash, investments, and receivables plus $40,000,000 of capital assets, or $48,500,000. Total liabilities are $18,000,000 long-term plus $2,000,000 other, or $20,000,000. The $1,500,000 of deferred outflows and $1,000,000 of deferred inflows appear on their own lines.\n\nThe chapter's section [Section 2: Financial Summary](/bar/governmental-financial-statements/managements-discussion-and-analysis#section-2-financial-summary) shows Panda City's condensed statement of net position in this format.",
+      "followups": [
+        "What are the components of net position?",
+        "Are business-type activities shown in separate columns?",
+        "Does the summary draw on the fund statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01724.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items into the five elements.** Assets: cash, investments, and receivables, and capital assets. Deferred outflows: the pension amount. Liabilities: long-term liabilities, and accounts payable and other current liabilities. Deferred inflows: the pension amount.\n2. **Add the assets.** $8,500,000 + $40,000,000 = $48,500,000. The summary shows the two parts on separate lines, but both count in the total.\n3. **Add the liabilities.** $18,000,000 + $2,000,000 = $20,000,000, again with long-term and other liabilities on separate lines.\n4. **Keep the deferred items out.** The $1,500,000 of deferred outflows and the $1,000,000 of deferred inflows are separate elements, so they change neither total.\n5. **Check with net position.** $48,500,000 + $1,500,000 - $20,000,000 - $1,000,000 = $29,000,000.\n\nTotal assets are $48,500,000 and total liabilities $20,000,000. On the exam, label every line as an asset, deferred outflow, liability, or deferred inflow before you add anything.",
+      "followups": [
+        "How would the summary split net position by component?",
+        "What if the county also had business-type activities?",
+        "Which statement of activities items go in the summary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01724.mcq-explain-choices": 1,
+    "MCQ-BAR-01724.mcq-concept": 1,
+    "MCQ-BAR-01724.mcq-steps": 1
+  }
+}

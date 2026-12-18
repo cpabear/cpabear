@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01058",
+  "hash": "595a84c85247",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01058.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,900,000. Add capital assets net of accumulated depreciation, then subtract the liabilities the funds leave out: the bonds at their carrying amount, net of the discount, the lease liability, and the accrued interest.\n\n**$9,400,000.** This subtracts the $250,000 discount as if it were added to the debt, like a premium: $4,000,000 + $17,000,000 - $10,250,000 - $1,200,000 - $150,000. A discount reduces the bonds' carrying amount to $10,000,000 - $250,000 = $9,750,000, so it is added in the reconciliation.\n\n**$9,900,000.** This is the answer: $4,000,000 + $17,000,000 capital assets, net - $9,750,000 bonds net of the discount - $1,200,000 lease liability - $150,000 accrued interest = $9,900,000.\n\n**$10,050,000.** This leaves out the accrued interest: $9,900,000 + $150,000. The funds record interest when it comes due, on January 1, Year 3, but the accrual basis records it as it is incurred, so it is a liability at December 31, Year 2.\n\n**$18,900,000.** This adds the capital assets at their $26,000,000 cost: $9,900,000 + $9,000,000. Net position includes them net of accumulated depreciation, $26,000,000 - $9,000,000 = $17,000,000.",
+      "followups": [
+        "How would a premium on these bonds change the answer?",
+        "Why don't the funds report the lease liability?",
+        "What worksheet entry amortizes the discount each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01058.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the balance sheet reconciliation with debt reported at its carrying amount.\n\nGovernmental funds report no long-term debt and no capital assets, so fund balance leaves out both. Government-wide, capital assets are reported net of accumulated depreciation, and bonds are reported at their carrying amount: face plus any unamortized premium, or face less any unamortized discount. A discount means the county received less than face, so the liability it carries today is smaller than the amount due at maturity, and it grows toward face as the discount is amortized.\n\n| Item | Government-wide | Reconciliation |\n|---|--:|---|\n| Capital assets, net: $26,000,000 - $9,000,000 | $17,000,000 | Add |\n| Bonds, net of discount: $10,000,000 - $250,000 | 9,750,000 | Subtract |\n| Lease liability | 1,200,000 | Subtract |\n| Accrued interest, not due until January 1, Year 3 | 150,000 | Subtract |\n\nThe accrued interest belongs here because the funds record interest only when it is due, while the accrual basis records it as it is incurred. The lease liability is long-term debt, like the bonds, so the funds leave it out too.\n\n$4,000,000 + $17,000,000 - $9,750,000 - $1,200,000 - $150,000 = $9,900,000. See [Example: Balance Sheet Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-balance-sheet-reconciliation).",
+      "followups": [
+        "What if the bonds had a $250,000 premium instead?",
+        "How does discount amortization affect next year's change in net position?",
+        "Why is accrued interest not a fund liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01058.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with total fund balances.** $4,000,000.\n2. **Add capital assets, net.** $26,000,000 - $9,000,000 = $17,000,000. Running total: $21,000,000.\n3. **Find the bonds' carrying amount.** Face less the discount: $10,000,000 - $250,000 = $9,750,000.\n4. **Total the liabilities.** Bonds $9,750,000 + lease liability $1,200,000 + accrued interest $150,000 = $11,100,000.\n5. **Subtract them.** $21,000,000 - $11,100,000 = $9,900,000.\n\nThe answer is $9,900,000.\n\nOn the exam, net the premium or discount into the bonds before you subtract: a premium makes the subtraction bigger, and a discount makes it smaller.",
+      "followups": [
+        "Where would deferred outflows for pensions fit here?",
+        "How did the funds report the discount when the bonds were issued?",
+        "What if the interest were due on December 31 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01058.mcq-explain-choices": 1,
+    "MCQ-BAR-01058.mcq-concept": 1,
+    "MCQ-BAR-01058.mcq-steps": 1
+  }
+}

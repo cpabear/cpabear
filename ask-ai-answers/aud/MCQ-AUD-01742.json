@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01742",
+  "hash": "f45ab8e6f859",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01742.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to communicate it in writing no later than May 15, Year 2. For a nonissuer, the written communication of significant deficiencies and material weaknesses is due no later than 60 days after the report release date, and an earlier oral communication does not replace it.\n\n**Nothing, because the January meeting communicated it.** AU-C 265 allows the auditor to tell management and those charged with governance orally about a material weakness that needs prompt action, as Honeycomb & Hollow did. But the requirement is a written communication, and the meeting does not satisfy it.\n\n**In writing by March 6, Year 2, the report date.** This borrows the issuer rule. Under AS 1305, the auditor of an issuer communicates these matters before the auditor's report is issued. For a nonissuer, the communication is best made by the report release date, but no rule ties it to the report date.\n\n**In writing by May 5, Year 2.** This counts 60 days from the wrong date. From March 6, the report date, 25 days remain in March, April adds 30, and 5 more reach May 5. The 60 days run from the release date.\n\n**In writing by May 15, Year 2.** This is the answer. From March 16, the release date, 15 days remain in March, April adds 30 for a total of 45, and 15 more reach May 15.\n\n| Date | What it is |\n|---|---|\n| January, Year 2 | Oral communication, allowed but not enough |\n| March 6, Year 2 | Report date |\n| March 16, Year 2 | Release date, where the 60 days start |\n| May 15, Year 2 | Last day for the written letter |",
+      "followups": [
+        "What must the written communication include?",
+        "How does the timing differ for an issuer?",
+        "How are lesser deficiencies communicated to management?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01742.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the form and timing of the auditor's communication of material weaknesses and significant deficiencies in a nonissuer audit.\n\nThe idea: some control problems are urgent, and the auditor may raise them in a meeting as soon as it finds them. But management and those charged with governance need a formal record of what the auditor found, so the standards require a written letter whether or not anyone heard about the problem earlier.\n\nThe rule: AU-C 265 requires significant deficiencies and material weaknesses to be communicated in writing to management and those charged with governance. The communication is best made by the report release date and must be made no later than 60 days after it. Material weaknesses that need prompt action may be communicated orally earlier, but the written letter is still required. For issuers, AS 1305 requires the communication before the auditor's report is issued.\n\nApplied to Bear: the January meeting with the CFO and the audit committee chair was a proper early warning, but not the required communication. The report is dated March 6 and released March 16, Year 2. Counting 60 days from the release date gives May 15, Year 2, so Honeycomb & Hollow must send the written letter by then, and ideally by March 16.\n\nSee [Communication of Internal Control Deficiencies](/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).",
+      "followups": [
+        "Can the auditor report that no significant deficiencies were found?",
+        "What restricted-use alert does the letter carry?",
+        "What does the letter say about management's written response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01742.mcq-explain-choices": 1,
+    "MCQ-AUD-01742.mcq-concept": 1
+  }
+}

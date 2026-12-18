@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00424",
+  "hash": "4a3e10ab32f5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00424.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the cloud company that processes Polar's sales and receivables. A provider's controls become part of Polar's system of internal control when the provider processes transactions that end up in Polar's financial statements. The test is not how important the service is to the business, but whether it touches Polar's accounting.\n\n**A cloud company that processes Polar's sales and receivables.** This is the answer. Polar's sales and receivables are processed in the provider's system, so the controls over that processing sit partly or entirely at the provider. Polar's auditor must understand them just as if they were Polar's own, and would usually do that through the provider's SOC 1 report.\n\n**A cleaning company that maintains Polar's offices and warehouses.** The cleaning company sends Polar invoices, and Polar records them through its own payables process like any other vendor's. Nothing in Polar's financial records passes through the cleaning company's hands.\n\n**An advertising agency that designs Polar's marketing campaigns.** The campaigns may matter a great deal to Polar's sales, but the agency processes none of Polar's transactions. Its fees run through Polar's own purchasing and payables controls.\n\n**A staffing agency that supplies temporary workers for Polar's warehouse.** This is the tempting one, because it sounds like payroll. But the agency only bills Polar for the workers it supplies. It does not process Polar's transactions or keep Polar's records, and Polar records the invoices through its own controls.\n\nThe three wrong choices are all ordinary vendors: they provide a service and send a bill. The cloud company is different because Polar's transactions flow through its system.",
+      "followups": [
+        "What if the staffing agency also ran Polar's payroll?",
+        "How does the auditor usually learn about the provider's controls?",
+        "Why can't the auditor just visit the cloud company?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00424.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an outside provider's controls become part of the audit. Outsourcing a process does not take it out of the entity's internal control. If a provider processes transactions that end up in the financial statements, the controls over that processing still matter to the audit; they just sit in someone else's building.\n\nThe rule, in AU-C 402 for nonissuers and AS 2601 for issuers: when a user entity outsources a process that is significant to its financial reporting, the controls over that process may sit partly or entirely at the service organization. The user auditor must understand them, and may need evidence that they worked, just as if they were the user entity's own controls.\n\n| Provider | Processes Polar's transactions or keeps its records? | Part of Polar's internal control for the audit? |\n|---|---|---|\n| Cloud company processing sales and receivables | Yes | Yes |\n| Cleaning company, advertising agency, staffing agency | No: each just bills Polar | No: they are ordinary vendors |\n\nThe vendors' invoices still matter, but they flow through Polar's own purchasing and payables controls, which the auditor deals with at Polar.\n\nVisiting every service organization would be impractical for both sides, so a service organization engages a service auditor once and gives the resulting SOC report to its customers and their auditors.\n\nSo the provider whose controls Polar's auditor must understand is the cloud company that processes Polar's sales and receivables. See [Why SOC Reports Matter](/aud/internal-control/soc-reports#why-soc-reports-matter).",
+      "followups": [
+        "What is a SOC 1 report, exactly?",
+        "What is the difference between a user auditor and a service auditor?",
+        "Does Polar's bank count as a service organization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00424.mcq-explain-choices": 1,
+    "MCQ-AUD-00424.mcq-concept": 1,
+    "MCQ-AUD-00424.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00382",
+  "hash": "a09a46199540",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00382.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A guarantee of a $2,000,000 bank loan of an unrelated distributor.\" A remote loss contingency is generally neither accrued nor disclosed, but guarantees of the debts of others are the exception: they are disclosed even when remote.\n\n**A pending suit by a former employee seeking $400,000 in back pay and damages.** A remote loss contingency needs neither accrual nor disclosure. The size of the plaintiff's demand does not change that.\n\n**A regulator's inquiry into Bear's past emissions reports.** Like other remote loss contingencies, a remote regulatory matter needs neither accrual nor disclosure.\n\n**A customer's threatened claim over a late delivery.** A threatened claim with only a remote chance of loss is treated like any other remote contingency: no entry and no disclosure.\n\n**A guarantee of a $2,000,000 bank loan of an unrelated distributor.** This is the answer. Bear discloses the guarantee's nature and term, the $2,000,000 maximum potential amount of future payments, and the carrying amount of its guarantee liability. Because the distributor is unrelated, Bear also carries a liability at fair value for its obligation to stand ready, though the question gives no amount for it.\n\nThe $400,000 demand is there to distract: a large claim with a remote chance of loss is still remote.",
+      "followups": [
+        "What other remote guarantees must be disclosed?",
+        "Would Bear disclose a guarantee of its subsidiary's loan?",
+        "What if the employee suit became reasonably possible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00382.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The decision framework for a loss contingency asks, in order:\n\n1. **Is a loss probable?** If so, and it can be reasonably estimated, accrue it; if it cannot be estimated, disclose it.\n2. **If not probable, is it reasonably possible?** If so, disclose it.\n3. **If remote, is it a guarantee of another's debt?** If so, disclose it. If not, record and disclose nothing.\n\nThe third step is the one this question tests. Guarantees of the indebtedness of others (including indirect guarantees), standby letters of credit, and guarantees to repurchase receivables that have been sold are disclosed even when the chance of paying is remote. The reason is that the guarantor has a real, ongoing exposure, and readers need to know its maximum size however unlikely payment looks.\n\n| Matter (all remote) | Accrue? | Disclose? |\n|---|---|---|\n| Employee suit | No | No |\n| Regulator's inquiry | No | No |\n| Threatened customer claim | No | No |\n| Guarantee of distributor's loan | Stand-ready liability at fair value | Yes |\n\nSo Bear must disclose only the guarantee, including its $2,000,000 maximum potential amount of future payments. See [Decision Framework for Loss Contingencies](/far/liabilities/contingencies-and-commitments#decision-framework-for-loss-contingencies).",
+      "followups": [
+        "What does the guarantee note have to include?",
+        "Is the guarantee liability measured at the $2,000,000?",
+        "What if the employee suit were probable but not estimable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00382.mcq-explain-choices": 1,
+    "MCQ-FAR-00382.mcq-concept": 1,
+    "MCQ-FAR-00382.mcq-remember": 1
+  }
+}

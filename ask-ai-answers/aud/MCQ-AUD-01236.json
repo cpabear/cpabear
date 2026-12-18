@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01236",
+  "hash": "d2ccebc7571e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01236.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to report a current-year finding on the misrepresentation. When the summary schedule of prior audit findings materially misrepresents the status of a prior finding, the auditor reports that as a current-year audit finding.\n\n**Report a current-year finding on the misrepresentation.** This is the answer. The county says last year's cash management finding was fully corrected, but the auditor's follow-up shows it still draws federal cash weeks before paying the related costs. A material misrepresentation of a prior finding's status becomes a finding in this year's schedule of findings and questioned costs.\n\n**Revise the summary schedule.** The auditee, not the auditor, prepares the summary schedule of prior audit findings. The auditor follows up on it and reports what it finds; it does not rewrite the county's document.\n\n**Prepare a corrective action plan for the county.** The auditee prepares a corrective action plan for each current-year finding. Writing it for the county would take over management's responsibility for fixing the problem.\n\n**Mention it only in a separate letter to management.** A material misrepresentation of a prior finding's status must be reported as a current-year finding, not left to an informal communication.\n\nThe continued early drawdowns matter twice: they make the schedule's claim false, and they bear on the cash management requirement in this year's compliance testing.",
+      "followups": [
+        "How does the auditor test cash management compliance?",
+        "What goes into the summary schedule of prior audit findings?",
+        "Does the county need a new corrective action plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01236.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the auditor's role with the auditee's summary schedule of prior audit findings. The auditee, not the auditor, prepares two documents about findings: the **summary schedule of prior audit findings**, which reports the status of findings from earlier audits, and a **corrective action plan** for each current-year finding. These are management's statements about what it has done and will do.\n\nThe auditor's job is to check those statements, not to write them:\n\n- The auditor **follows up** on prior findings.\n- If the summary schedule **materially misrepresents** the status of a prior finding, the auditor **reports that as a current-year finding**.\n\nAt Grizzly County, the schedule says last year's cash management finding was fully corrected. The auditor's follow-up shows the county still draws federal cash weeks before it pays the related costs, so the claim is materially wrong. The auditor does not fix the schedule or write the county's plan. It reports the misrepresentation as a finding in this year's schedule of findings and questioned costs, and the county prepares a corrective action plan for it.\n\nSo the auditor reports a current-year finding on the misrepresentation. See [The Auditee's Documents](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#the-auditees-documents).",
+      "followups": [
+        "What does the cash management requirement cover?",
+        "Which documents make up the reporting package?",
+        "Does the auditor sign the data collection form?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01236.mcq-explain-choices": 1,
+    "MCQ-AUD-01236.mcq-concept": 1,
+    "MCQ-AUD-01236.mcq-remember": 1
+  }
+}

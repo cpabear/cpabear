@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01562",
+  "hash": "6174f1cee2ad",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01562.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 197. In systematic selection the interval is the population divided by the sample size, 4,000 ÷ 50 = 80, and each selection is one interval past the one before, starting from the random start.\n\n**117.** This is the second invoice selected, not the third. The random start, invoice 37, is the first selection, so 37 + 80 = 117 is the second. The third is one more interval along.\n\n**197.** This is the answer. The selections run 37, 117, 197, and so on, so the third is 37 + 2 × 80 = 197. The 50th is 37 + 49 × 80 = 3,957, which stays within the 4,000 invoices.\n\n**240.** This multiplies the interval by 3 and leaves out the random start: 3 × 80 = 240. Every selection is counted from the starting invoice, so the start has to be added.\n\n**277.** This adds three intervals to the start, 37 + 3 × 80 = 277, which treats the random start as item zero. The start is itself the first invoice selected, so the third is only two intervals past it.\n\nThe $9,600,000 total does not enter the computation. Picking every nth dollar instead of every nth invoice would be monetary unit selection, which makes larger invoices more likely to be chosen. Because the start is random and no pattern in the numbering lines up with the interval, this systematic selection can support a statistical sample.",
+      "followups": [
+        "When can systematic selection be used in statistical sampling?",
+        "What goes wrong if the population has a pattern?",
+        "How does monetary unit selection differ from systematic selection?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01562.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests systematic selection, one of the ways to pick the items in a sample.\n\nThe idea: instead of drawing every item at random, the auditor picks a random place to start and then takes items at even steps through the population. The random start keeps the auditor from choosing which items land in the sample.\n\nThe rule: systematic selection takes every nth item after a random start. The step, or interval, is the population size divided by the sample size. With a random start it can be used in statistical sampling, but the auditor must make sure the population has no pattern that lines up with the interval. Other methods work differently: random selection gives every item an equal chance, monetary unit selection takes every nth dollar so larger items are more likely to be chosen, haphazard selection is for nonstatistical samples only, and block selection takes a contiguous group.\n\nApplied to Sloth: the interval is 4,000 ÷ 50 = 80. The random start, invoice 37, is the first selection; then 117; then 197. The auditor has checked that the invoice numbering has no pattern matching the interval, so the selection is sound. The $9,600,000 total would matter only for monetary unit selection.\n\nSee [Selection Methods](/aud/audit-sampling/audit-sampling-concepts#selection-methods).",
+      "followups": [
+        "Why is block selection rarely appropriate on its own?",
+        "Can haphazard selection support a statistical sample?",
+        "What interval would cause a weekly pattern problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01562.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the interval.** Population ÷ sample size = 4,000 ÷ 50 = 80.\n2. **Take the random start as the first selection.** Invoice 37.\n3. **Add one interval for each later selection.** Second: 37 + 80 = 117. Third: 117 + 80 = 197.\n4. **Check the end of the run.** The 50th selection is 37 + 49 × 80 = 3,957, inside the 4,000 invoices, so the interval works.\n5. **Ignore the dollar total.** The $9,600,000 matters only for monetary unit selection, which steps through dollars, not invoices.\n\nThe third invoice selected is 197. On the exam, count the random start as selection number one, so the kth item is the start plus (k - 1) intervals.",
+      "followups": [
+        "What if the auditor wanted a sample of 80 instead?",
+        "Is this sample statistical if the evaluation uses judgment?",
+        "How would monetary unit selection pick these invoices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01562.mcq-explain-choices": 1,
+    "MCQ-AUD-01562.mcq-concept": 1,
+    "MCQ-AUD-01562.mcq-steps": 1
+  }
+}

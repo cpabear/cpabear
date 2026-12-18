@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01832",
+  "hash": "a899f7d71ce1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01832.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4 differences. In an agreed-upon procedures engagement the practitioner reports all findings unless the engaging party agrees to a materiality limit, and the only limit Kodiak Bank agreed to is $50.\n\n**1 difference.** This uses the $500 threshold the CPA would apply in an audit of Polar, which leaves only the $1,900 difference. Audit materiality does not carry over: findings are filtered only by a limit the engaging party agrees to, and Kodiak Bank agreed to $50.\n\n**2 differences.** This uses the $200 limit Polar's management asked for, which leaves $310 and $1,900. Polar is the responsible party, not the engaging party, and Kodiak Bank did not agree to the higher limit, so it has no effect.\n\n**4 differences.** This is the answer. Only the $35 difference is below the agreed $50 limit. The report lists $85, $150, $310, and $1,900 and describes the $50 limit, so readers know what was left out.\n\n**5 differences.** This reports every difference, which would be right if no limit had been agreed. Kodiak Bank agreed in the engagement letter that differences under $50 need not be reported, so the $35 difference is left out.\n\n| Limit applied | Where it comes from | Differences listed |\n|---|---|---|\n| $500 | The CPA's audit materiality | 1 |\n| $200 | Polar's request, not agreed | 2 |\n| $50 | Kodiak Bank's agreement | 4 |\n| None | Ignores the agreed limit | 5 |",
+      "followups": [
+        "Must the report describe the $50 limit?",
+        "How should the CPA word each finding?",
+        "What if Kodiak Bank had agreed to $200?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01832.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how findings are reported in an agreed-upon procedures engagement and when a materiality limit may filter them.\n\nThe idea: in an audit, the auditor decides what is material. In an AUP engagement, users draw their own conclusions, so the CPA does not get to decide that a difference is too small to matter. Every finding goes in the report unless the party that engaged the CPA agreed in advance to leave small ones out.\n\nThe rule: the practitioner reports all the findings from the procedures. Materiality does not apply unless the engaging party agrees to a materiality limit. When it does, the limit is defined in advance (for example, differences under $100 are not reported), and the report describes the agreed-upon limit. Findings are stated as facts, never as an opinion or a judgment such as \"the balances appear reasonable\".\n\nApplied to Polar: Kodiak Bank, the engaging party, agreed to $50 in the engagement letter. Polar's later request for $200 never became an agreed limit, and the CPA's $500 audit materiality has no role. Only the $35 difference falls below $50, so the report lists four differences, $85, $150, $310, and $1,900, and describes the $50 limit.\n\nSee [Findings and Materiality Limits](/aud/attestation-and-review-engagements/attestation-engagements#findings-and-materiality-limits) for a worked example.",
+      "followups": [
+        "Why does audit materiality not apply to these findings?",
+        "Can the CPA call a difference insignificant in the report?",
+        "Who is the responsible party in this engagement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01832.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the engaging party.** Kodiak Bank engaged the CPA, so only a limit Kodiak Bank agrees to can filter the findings.\n2. **Find the agreed limit.** The engagement letter sets $50. Polar's $200 request was not agreed, and the CPA's $500 audit materiality does not apply to agreed-upon procedures findings.\n3. **Sort the differences against $50.** Below the limit: $35. At or above it: $85, $150, $310, and $1,900.\n4. **Count what is reported.** 5 differences - 1 below the limit = 4 differences.\n5. **Add the description.** The report also describes the $50 limit, so readers know what was left out.\n\nThe report lists 4 differences. On the exam, ask first who engaged the CPA: only that party's agreement turns a materiality limit on.",
+      "followups": [
+        "What if the $85 difference were $45 instead?",
+        "Does the $35 difference appear anywhere in the report?",
+        "How would the report describe the agreed limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01832.mcq-explain-choices": 1,
+    "MCQ-AUD-01832.mcq-concept": 1,
+    "MCQ-AUD-01832.mcq-steps": 1
+  }
+}

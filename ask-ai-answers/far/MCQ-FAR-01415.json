@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01415",
+  "hash": "ecc30267d4fd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01415.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $730 million. Public float is the market value of voting and nonvoting common equity held by nonaffiliates, measured on the last business day of the second fiscal quarter.\n\n**$730 million.** This is the answer. On June 30, Year 2, Kodiak's nonaffiliates held voting common stock worth $520 million and nonvoting common stock worth $210 million: $520 million + $210 million = $730 million. Both classes count, because the definition covers voting and nonvoting common equity.\n\n**$790 million.** This uses the market value at December 31, Year 2, the fiscal year-end. The SEC measures public float on the last business day of the second fiscal quarter, which for a company with a December 31 year-end is June 30. Later changes in the stock price do not change the float used for the year.\n\n**$820 million.** This adds the $90 million of nonconvertible preferred stock to the $730 million. Preferred stock is not common equity, so it is left out even though nonaffiliates hold it.\n\n**$880 million.** This adds the $150 million of common stock held by officers and directors. Officers and directors are affiliates, and public float counts only equity held by nonaffiliates.\n\n| Security | In public float? |\n|---|---|\n| Voting common, nonaffiliates | Yes |\n| Nonvoting common, nonaffiliates | Yes |\n| Common held by officers and directors | No, affiliates |\n| Preferred stock | No, not common equity |\n\nWith $730 million of public float, Kodiak is a large accelerated filer, and with revenue of about $400 million, it is not a smaller reporting company.",
+      "followups": [
+        "What filer category does $730 million of public float give?",
+        "How would revenue below $100 million change Kodiak's status?",
+        "Why does the filer category matter for the 10-K?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01415.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how public float is measured, the number that sorts SEC registrants into filer categories.\n\nThe idea: the SEC sizes a company by the value of the common stock in the hands of outside investors, not by everything it has issued. Shares held by insiders and senior securities such as preferred stock do not count, and the value is taken on one fixed date each year. The resulting category sets the company's filing deadlines and whether its auditor must attest to internal control.\n\nThe rule: public float is the market value of voting and nonvoting common equity held by nonaffiliates, measured on the last business day of the company's second fiscal quarter. A float of $700 million or more makes a large accelerated filer; $75 million or more but less than $700 million, an accelerated filer; and less than $75 million, a non-accelerated filer. Smaller reporting company status is a separate test: float below $250 million, or revenue below $100 million with float below $700 million.\n\nApplied to Kodiak: on June 30, Year 2, nonaffiliates held $520 million of voting common and $210 million of nonvoting common, so public float is $730 million. The $150 million held by officers and directors (affiliates), the $90 million of preferred stock (not common equity), and the $790 million year-end value (the wrong date) are all left out. At $730 million, Kodiak is a large accelerated filer.\n\nSee [Filer Categories](/far/specialized-reporting/public-company-reporting#filer-categories).",
+      "followups": [
+        "When does a company qualify as a smaller reporting company?",
+        "Does an accelerated filer need an auditor's ICFR attestation?",
+        "What are the 10-K deadlines for each filer category?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01415.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the measurement date.** Public float is measured on the last business day of the second fiscal quarter. Kodiak's fiscal year ends December 31, so the date is June 30, Year 2. Ignore the $790 million year-end value.\n2. **Keep only common equity.** Voting and nonvoting common stock both count. Drop the $90 million of preferred stock.\n3. **Keep only nonaffiliates.** Drop the $150 million held by officers and directors.\n4. **Add what is left.** $520 million + $210 million = $730 million.\n5. **Classify, if asked.** $730 million is at least $700 million, so Kodiak is a large accelerated filer. Revenue of about $400 million and float above $250 million rule out smaller reporting company status.\n\nPublic float is $730 million. On the exam, check three things for each line of a float table: the date, whether it is common equity, and whether an affiliate holds it.",
+      "followups": [
+        "What if Kodiak's June 30 float were $690 million?",
+        "How does revenue below $100 million change the category?",
+        "Which filer categories need an auditor's ICFR attestation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01415.mcq-explain-choices": 1,
+    "MCQ-FAR-01415.mcq-concept": 1,
+    "MCQ-FAR-01415.mcq-steps": 1
+  }
+}

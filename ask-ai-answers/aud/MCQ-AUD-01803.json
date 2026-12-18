@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01803",
+  "hash": "d72a49556d3f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01803.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to tell those charged with governance and request the correction. When management refuses to fix a material misstatement of the other information, the auditor's next step is to take the matter to those charged with governance.\n\n**Express a qualified opinion.** The balance sheet correctly shows $18 million of long-term debt; the letter to owners is what is wrong. A misstatement of the other information is not a misstatement of the financial statements, so it does not modify the opinion on them.\n\n**Withdraw as soon as management refuses.** Withdrawal, like withholding the report, is a possible response in more serious cases, but only after the auditor has gone to those charged with governance and the misstatement still stands. This choice skips a step.\n\n**Tell those charged with governance.** This is the answer. The sequence is: ask management to correct the other information; if management refuses, communicate the matter to those charged with governance and request the correction; only then, if it remains uncorrected, take further action.\n\n**Describe the misstatement in the Other Information section now.** That is the usual response if the letter is still wrong after those charged with governance have heard from the auditor. Doing it now skips their chance to have the letter fixed.\n\nTwo more points. The auditor also considers what management's refusal says about its integrity and the reliability of its other representations. And Kodiak's $140 million of total assets plays no part, since the stem already says the misstatement is material.",
+      "followups": [
+        "What if those charged with governance also refuse?",
+        "What if the balance sheet were wrong instead of the letter?",
+        "What if the misstated letter arrived after the report date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01803.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the order of the auditor's response when the other information, not the financial statements, is wrong.\n\nThe idea: the auditor gives the entity every chance to fix the problem before the report says anything about it. Each step goes one level higher.\n\nThe rule: when the auditor finds an apparent material inconsistency, it first discusses it with management and does what is needed to decide which document is wrong. If the other information is wrong:\n\n1. The auditor asks management to correct it.\n2. If management refuses, the auditor communicates the matter to those charged with governance and requests the correction.\n3. If it remains uncorrected, the auditor takes appropriate action: describing the uncorrected material misstatement in the Other Information section of the report or, in more serious cases, withholding the report or withdrawing from the engagement.\n\nAlong the way, the auditor considers what management's refusal says about its integrity and its other representations. If instead the financial statements are wrong, the matter is a misstatement of the statements and can lead to a modified opinion.\n\nApplied to Kodiak: the balance sheet, which is correct, shows $18 million of long-term debt, so the letter's claim that all debt was repaid is the misstatement. Honeycomb has already asked management, and management refused, so the next step is to tell those charged with governance and request the correction. The opinion is not modified.\n\nSee [Responding to a Problem](/aud/completing-the-audit-and-reporting/other-information-in-audited-documents#responding-to-a-problem).",
+      "followups": [
+        "When would the auditor withdraw rather than describe the misstatement?",
+        "How does the response differ for an issuer under AS 2710?",
+        "What if the auditor lacks expertise to judge a claim?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01803.mcq-explain-choices": 1,
+    "MCQ-AUD-01803.mcq-concept": 1
+  }
+}

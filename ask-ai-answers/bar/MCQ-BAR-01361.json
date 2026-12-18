@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01361",
+  "hash": "6d05c75c0b6b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01361.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $67,468. The flip value of an assumption is the value at which the NPV is exactly zero, holding everything else at base. For a cost like the service contract, it is the highest price the project can bear.\n\n**$27,468.** This is the room above the quote, not the price itself. The NPV of $78,095 spread over five years is $78,095 ÷ 3.790787 = $20,601 a year after tax, or $27,468 before tax. The contract could rise by that much, to $40,000 + $27,468 = $67,468.\n\n**$34,135.** This forgets the depreciation tax shield. It asks the after-tax savings net of the contract to cover the whole $131,899 needed each year: ($210,000 - contract) × 75% = $131,899 gives a contract of $34,135. Depreciation of $100,000 saves $25,000 of tax a year and covers part of that.\n\n**$60,601.** This finds the $20,601 of after-tax room a year and adds it to the quote as if it were a pre-tax amount. The contract is deductible, so each extra dollar of it costs only $0.75 after tax, and $20,601 of after-tax room allows $27,468 more of contract.\n\n**$67,468.** The machine must return $500,000 ÷ 3.790787 = $131,899 a year after tax. Subtract the $25,000 tax shield: the savings net of the contract must be $106,899 after tax, or $106,899 ÷ 0.75 = $142,532 before tax. With $210,000 of savings (7,000 × $30), the contract can cost $210,000 - $142,532 = $67,468.\n\nThe contract could rise about 69% above the quote before the decision flips, so for this machine the contract price is a minor risk.",
+      "followups": [
+        "What volume would make Panda's NPV zero?",
+        "Is the flip value for the discount rate the IRR?",
+        "Why gross up after-tax amounts by dividing by 0.75?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01361.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the flip value: the value of one assumption at which the NPV is exactly zero, with every other assumption at base.\n\nThe idea is to turn an abstract NPV into a question management can judge. Instead of saying the NPV is $78,095, the analyst can say the contract would have to cost more than about $67,500 a year before the machine stops earning Panda's 10% return. Management can compare that with what it expects to negotiate.\n\nThe rule: set the NPV to zero and solve for the one assumption. Here the annual after-tax cash flow must equal the investment divided by the annuity factor:\n\n($210,000 - contract) × 0.75 + $100,000 × 0.25 = $500,000 ÷ 3.790787 = $131,899\n\nApplied to Panda: the depreciation shield supplies $25,000, so the savings net of the contract must be $106,899 after tax, or $142,532 before tax. The labor savings are 7,000 × $30 = $210,000, so the contract can be as much as $210,000 - $142,532 = $67,468, about 69% above the $40,000 quote. In the chapter's Bear Co. analysis, the service contract was also the assumption with the most room, 43% above base.\n\nSee [Where the Decision Flips](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#where-the-decision-flips).",
+      "followups": [
+        "How do I find the flip value for volume?",
+        "Why is the discount rate's flip value the IRR?",
+        "Why is a flip value more useful than a 10% test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01361.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the annual cash flow needed.** $500,000 ÷ 3.790787 = $131,899 a year after tax.\n2. **Subtract the depreciation tax shield.** Depreciation is $500,000 ÷ 5 = $100,000, saving $25,000: $131,899 - $25,000 = $106,899.\n3. **Gross it up to before tax.** $106,899 ÷ 0.75 = $142,532 of savings net of the contract.\n4. **Find total labor savings.** 7,000 × $30 = $210,000.\n5. **Solve for the contract.** $210,000 - $142,532 = $67,468.\n6. **Check from the NPV.** $78,095 ÷ 3.790787 = $20,601 a year after tax, ÷ 0.75 = $27,468 before tax, and $40,000 + $27,468 = $67,468.\n\nThe highest contract price is about $67,468. On the exam, solve for the required after-tax cash flow first, then peel off the tax shield and gross up.",
+      "followups": [
+        "What if the contract were priced per unit instead?",
+        "What volume would make the NPV zero at $40,000?",
+        "How does a higher tax rate change the flip value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01361.mcq-explain-choices": 1,
+    "MCQ-BAR-01361.mcq-concept": 1,
+    "MCQ-BAR-01361.mcq-steps": 1
+  }
+}

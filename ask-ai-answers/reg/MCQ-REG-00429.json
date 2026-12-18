@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00429",
+  "hash": "b199bf086615",
+  "answers": [
+    {
+      "id": "MCQ-REG-00429.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. The costs of keeping up a home here are rent, utilities, food eaten in the home, and renter's insurance: $14,400 + $3,000 + $6,000 + $600 = $24,000.\n\n**$18,000.** This leaves out the food: $14,400 + $3,000 + $600 = $18,000. Food eaten in the home is one of the listed costs of keeping it up, along with rent, mortgage interest, property taxes, insurance, repairs, and utilities.\n\n**$24,000.** This is the answer. Rent, utilities, food eaten in the home, and renter's insurance are all costs of running the home, and they total $24,000.\n\n**$26,000.** This adds the $2,000 of clothing: $24,000 + $2,000 = $26,000. Clothing is a cost of supporting the people in the home, not of keeping up the home itself.\n\n**$31,500.** This counts every amount Lena paid: $24,000 + $2,000 + $4,000 + $1,500 = $31,500. Clothing, her son's tuition, and medical care are personal costs of the family members, and none of them is a cost of keeping up a home.\n\nThe test then asks whether Lena paid more than half of the $24,000, that is, more than $12,000. She paid all of it, so she meets that head of household requirement.",
+      "followups": [
+        "Would mortgage interest and property taxes count if she owned?",
+        "What if Lena's mother paid half the rent?",
+        "Does life insurance count as a cost of the home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00429.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the second head of household requirement: the taxpayer must pay more than half the cost of keeping up a home for the year.\n\nThe idea is that the head of the household is the person who pays to run it. So the test counts only the costs of running the home, not the personal expenses of the people who live there.\n\n| Costs of keeping up a home | Not costs of keeping up a home |\n|---|---|\n| Rent or mortgage interest | Clothing |\n| Property taxes | Education |\n| Insurance | Medical care |\n| Repairs | Vacations |\n| Utilities | Life insurance |\n| Food eaten in the home | |\n\nLena's rent ($14,400), utilities ($3,000), food eaten in the home ($6,000), and renter's insurance ($600) are in the left column, for a total of $24,000. Her clothing ($2,000), her son's tuition ($4,000), and the family's medical expenses ($1,500) are in the right column and are left out, even though they are real costs of supporting the family.\n\nSo the cost of keeping up the home is $24,000. Lena must pay more than half of it, more than $12,000; she pays all of it, and her dependent son lives with her, so she qualifies as head of household.\n\nNotice the contrast with the support test for dependents, which does count clothing, education, and medical care. The two tests measure different things: one the home, the other the person. See [3. Head of Household (HOH)](/reg/taxation-of-individuals/filing-status#3-head-of-household-hoh).",
+      "followups": [
+        "Why doesn't tuition count when it is for her son?",
+        "What if Lena paid exactly half of the costs?",
+        "Does clothing count toward a dependent's support?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00429.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item.** Ask of each one whether it is a cost of running the home or a personal expense of someone who lives there.\n2. **Keep the household costs.** Rent $14,400, utilities $3,000, food eaten in the home $6,000, and renter's insurance $600.\n3. **Drop the personal costs.** Clothing ($2,000), tuition ($4,000), and medical expenses ($1,500) are not costs of keeping up a home.\n4. **Add the household costs.** $14,400 + $3,000 + $6,000 + $600 = $24,000.\n5. **Check that the totals reconcile.** The dropped items are $2,000 + $4,000 + $1,500 = $7,500, and $24,000 + $7,500 = $31,500, the total Lena paid.\n6. **Apply the test.** Lena must pay more than half of $24,000, more than $12,000. She pays all of it.\n\nThe answer is $24,000.\n\nOn the exam, food is the item most often misplaced. It can feel like a personal expense, but food eaten in the home is a household cost, while clothing, which feels similar, is not.",
+      "followups": [
+        "What if her son's father paid $13,000 of these costs?",
+        "Would repairs to the apartment count?",
+        "How long must her son live with her?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00429.mcq-explain-choices": 1,
+    "MCQ-REG-00429.mcq-concept": 1,
+    "MCQ-REG-00429.mcq-steps": 1
+  }
+}

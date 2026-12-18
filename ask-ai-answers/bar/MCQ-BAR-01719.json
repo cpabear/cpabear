@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01719",
+  "hash": "7b7cf2fb5854",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01719.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. GASB 77 requires a government to disclose the gross reduction in its tax revenues from the abatement agreements it entered into. Abatements by other governments are disclosed separately, and a rate cut for everyone is not an abatement.\n\n**$400,000.** This is the answer. The Polar agreement is the county's own: the county promised to forgo taxes, and Polar promised to create 150 jobs. The gross reduction is $800,000 × 50% = $400,000.\n\n**$700,000.** This adds the $300,000 abated under the city's agreement. That abatement does reduce the county's tax revenues, but another government entered into it, so the county discloses it separately, with the city's name, the tax, and the gross reduction.\n\n**$1,600,000.** This adds the $1,200,000 rate cut. A cut that applies to every homeowner involves no agreement with a taxpayer and no promise from one, so it is not a tax abatement.\n\n**$1,900,000.** This adds both the city's abatement and the rate cut: $400,000 + $300,000 + $1,200,000. Neither belongs in the disclosure of the county's own agreements.\n\n| Item | Tax abatement? | How it is disclosed |\n|---|---|---|\n| Polar agreement | Yes, the county's own | Gross reduction of $400,000 |\n| City's agreement with the manufacturer | Yes, another government's | Separately, $300,000, with the city's name |\n| Rate cut for all homeowners | No | Not a tax abatement disclosure |",
+      "followups": [
+        "What else must the county disclose about the Polar agreement?",
+        "What if the state reimbursed part of the abated taxes?",
+        "Is a tax abatement shown on the face of the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01719.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the GASB 77 disclosure of tax abatements.\n\nGovernments often give up tax revenue to attract jobs or investment. An abatement leaves no line of its own in the statements, because the government simply reports less tax revenue, so the notes tell the reader what was given up.\n\nThe rule: a tax abatement is a reduction in tax revenues that results from an agreement in which a government promises to forgo taxes it would otherwise be entitled to, and an individual or entity promises to take a specific action afterward that benefits the government or its citizens. A rate cut that applies to every taxpayer is not one, because there is no agreement and no promise. For its own agreements, a government discloses the tax, the authority, the eligibility criteria, how the tax is reduced, any recapture provisions, and the recipients' commitments; the gross dollar amount, on an accrual basis, by which its tax revenues were reduced; amounts received from other governments for the forgone taxes; and its other commitments. It separately discloses abatements that other governments entered into that reduce its own tax revenues.\n\nApplied to Grizzly County, the Polar agreement reduces its revenues by $800,000 × 50% = $400,000. The city's $300,000 abatement is disclosed separately, and the $1,200,000 rate cut is not disclosed as an abatement at all.\n\nSee [Tax Abatements](/bar/governmental-financial-statements/notes-to-financial-statements#tax-abatements).",
+      "followups": [
+        "Why is a general rate cut not an abatement?",
+        "Must the county disclose recapture provisions?",
+        "How are amounts reimbursed by the state disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01719.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the county's own agreements.** The Polar agreement has both parts of an abatement: the county forgoes taxes, and Polar promises to create 150 jobs.\n2. **Compute the gross reduction.** $800,000 × 50% = $400,000.\n3. **Set aside another government's abatement.** The $300,000 abated under the city's agreement is disclosed separately, with the city's name.\n4. **Exclude the rate cut.** The $1,200,000 cut applies to all homeowners, with no agreement or promise, so it is not an abatement.\n\nThe answer is $400,000. On the exam, test each item for an agreement and a taxpayer's promise, then ask whose agreement it is.",
+      "followups": [
+        "What would the other-government disclosure include?",
+        "What if Polar fails to create the jobs?",
+        "Is the gross reduction measured on an accrual basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01719.mcq-explain-choices": 1,
+    "MCQ-BAR-01719.mcq-concept": 1,
+    "MCQ-BAR-01719.mcq-steps": 1
+  }
+}

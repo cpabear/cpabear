@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00786",
+  "hash": "541ccb40793e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00786.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. The base is the greater of the combined profits ($700,000) or the combined losses ($560,000), each taken separately, and 10% of $700,000 is $70,000.\n\n**$14,000.** This is 10% of the net combined result: $700,000 - $560,000 = $140,000. The test never uses the net amount. Netting lets the losses cancel the profits and shrinks the base, which would make even small segments look large.\n\n**$56,000.** This is 10% of the combined losses of $500,000 + $60,000 = $560,000. The base is the greater of combined profits and combined losses, and the profits, $700,000, are greater.\n\n**$70,000.** This is the answer. Combined profits are $400,000 + $200,000 + $80,000 + $20,000 = $700,000; combined losses are $500,000 + $60,000 = $560,000. The greater is $700,000, so the threshold is 10% × $700,000 = $70,000.\n\n**$126,000.** This is 10% of the sum of all six absolute amounts: $700,000 + $560,000 = $1,260,000. The test takes the greater of the two totals, not their sum.\n\nAt $70,000, Software, Hardware, Services (a $500,000 loss, compared in absolute amount), and Cloud meet the test. Training ($60,000) and Licensing ($20,000) do not, though either could still be reportable under the revenue or assets test.",
+      "followups": [
+        "Why is Services reportable despite its loss?",
+        "Could Licensing still be reportable some other way?",
+        "What if combined losses had exceeded combined profits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00786.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the profit or loss test sets its threshold.\n\nThe idea: the test asks whether a segment's result is large relative to the company's segments as a whole. Two features make that work when some segments lose money. First, each segment is measured by the absolute amount of its result, so a big loss counts as much as a big profit. Second, the base is not the net of profits and losses, which could be tiny if they nearly cancel. It is the larger of the two totals.\n\nThe rule: a segment is reportable under this test if the absolute amount of its profit or loss is at least 10% of the greater, in absolute amount, of (a) the combined profit of all segments that reported a profit, or (b) the combined loss of all segments that reported a loss.\n\n| | Segments | Total |\n|---|---|---|\n| Profits | Software, Hardware, Cloud, Licensing | $700,000 |\n| Losses | Services, Training | $560,000 |\n| Greater of the two | | $700,000 |\n| Threshold, 10% | | $70,000 |\n\nNet segment profit, $140,000, plays no role, which is the most common mistake on this test.\n\nSo Polar's threshold is 10% × $700,000 = $70,000, which is why the answer is $70,000. See [Example: Bear Co.'s Five Segments](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#example-bear-cos-five-segments).",
+      "followups": [
+        "How does the assets test set its threshold?",
+        "Does meeting this test alone make a segment reportable?",
+        "What profit measure is used for each segment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00786.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the segments by sign.** Profits: Software, Hardware, Cloud, Licensing. Losses: Services, Training.\n2. **Total the profits.** $400,000 + $200,000 + $80,000 + $20,000 = $700,000.\n3. **Total the losses.** $500,000 + $60,000 = $560,000.\n4. **Take the greater.** $700,000 is greater than $560,000.\n5. **Take 10%.** 10% × $700,000 = $70,000.\n6. **Apply it.** Compare each segment's absolute result with $70,000: Software, Hardware, Services, and Cloud meet it; Training and Licensing do not.\n\nThe answer is $70,000.\n\nOn the exam, never net the profits against the losses. Keep two separate totals and pick the bigger one.",
+      "followups": [
+        "What if Services had lost $800,000 instead?",
+        "Is Training's $60,000 loss compared as a negative number?",
+        "How does the chapter's Bear Co. example set this threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00786.mcq-explain-choices": 1,
+    "MCQ-BAR-00786.mcq-concept": 1,
+    "MCQ-BAR-00786.mcq-steps": 1
+  }
+}

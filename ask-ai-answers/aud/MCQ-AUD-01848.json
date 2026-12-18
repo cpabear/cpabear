@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01848",
+  "hash": "03f9a953c9f3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01848.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the statement that the accountant is required to be independent of the company. Compilation and review reports share much of their wording, but only a review requires independence, so only the review report says the accountant must be independent.\n\n**Management is responsible for the financial statements.** Both reports say this. The compilation report opens with it: \"Management is responsible for the accompanying financial statements of Panda Industries...\" The review report gives it a section of its own, Management's Responsibility for the Financial Statements, which also mentions internal control. The mistake is assuming that a one-paragraph compilation report skips management's role.\n\n**The accountant is required to be independent.** This is the answer. The review report states, \"We are required to be independent of Polar Inc. and to meet our other ethical responsibilities.\" A compilation does not require independence, so an independent accountant's compilation report says nothing about it. Independence comes up in a compilation report only when the accountant lacks it, in a sentence such as \"We are not independent with respect to Panda Industries.\"\n\n**The engagement was performed under the SSARSs.** Both reports cite the Statements on Standards for Accounting and Review Services promulgated by the Accounting and Review Services Committee of the AICPA. Compilations and reviews of a nonissuer's statements both fall under the SSARSs, in AR-C 80 and AR-C 90.\n\n**The accountant does not express an opinion.** Both reports say this too, in different words. The compilation report says the accountant does not \"express an opinion, a conclusion, nor provide any assurance.\" The review report says a review is substantially less in scope than an audit and \"Accordingly, we do not express such an opinion.\" The difference is that the review report then gives a conclusion, while the compilation report gives none.",
+      "followups": [
+        "Does a compilation report ever mention independence?",
+        "Why does a compilation report need no title?",
+        "What does a review report say about analytical procedures?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01848.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what sets a compilation report apart from a review report. Both are SSARS reports on a nonissuer's financial statements, but they give different levels of assurance, and the wording follows the assurance.\n\nThe idea in plain English: a compilation is help with presenting the statements, with no assurance and no independence requirement, so its report is a single paragraph that says what the accountant did not do. A review gives limited assurance, which only an independent accountant can give, so its report reads like a shortened audit report.\n\nThe rule: the compilation report states that management is responsible for the statements, identifies them, says the compilation was performed under the SSARSs, and says the accountant did not audit or review the statements, was not required to verify the information, and does not express an opinion, a conclusion, or any assurance. It needs no title and no addressee. The review report has a title with the word \"independent,\" an addressee, sections on management's and the accountant's responsibilities, a statement that the accountant is required to be independent and to meet other ethical requirements, and a negative-form conclusion.\n\nApplied here: Birch & Burrow is independent of both clients, so Panda's compilation report says nothing about independence, while Polar's review report states that the accountant is required to be independent of Polar. The statements on management's responsibility, the SSARSs, and the absence of an opinion appear in both.\n\nThe sample report and the description under it are in [Compilation Report](/aud/attestation-and-review-engagements/sample-accountant-reports#compilation-report).",
+      "followups": [
+        "What date does a compilation report carry?",
+        "Can an accountant who is not independent perform a review?",
+        "Why is a compilation report only one paragraph?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01848.mcq-explain-choices": 1,
+    "MCQ-AUD-01848.mcq-concept": 1
+  }
+}

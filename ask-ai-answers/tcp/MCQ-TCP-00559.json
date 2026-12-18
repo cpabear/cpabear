@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00559",
+  "hash": "69e0665e8a1c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00559.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Under §318, Sam owns his daughter's 20 shares, so he owns 70 of 100 (70%) before the redemption and 40 of 70 (57.1%) after it. That fails every §302(b) test, so the $150,000 is a §301 distribution: a dividend to the extent of Grizzly's $120,000 of E&P, then a $30,000 tax-free return of basis.\n\n**$0.** This counts only Sam's own shares: 20 of 70 (28.6%) afterward, which would be substantially disproportionate. Attribution from his daughter puts him at 40 of 70, still a majority.\n\n**$105,000.** This subtracts Sam's $45,000 basis from the $150,000, as if the redemption were a sale. When a redemption is treated as a distribution, the dividend is measured by E&P, not reduced by basis.\n\n**$120,000.** This is the answer. 57.1% is not less than 50%, nor less than 80% of 70% (56%), so the redemption is not substantially disproportionate. It is not a complete termination, and with a majority still in hand, Sam has no meaningful reduction.\n\n**$150,000.** This treats the whole payment as a dividend. A distribution is a dividend only to the extent of E&P; the other $150,000 - $120,000 = $30,000 is a tax-free return of basis.",
+      "followups": [
+        "What if Pat were Sam's sister instead?",
+        "How many shares must Grizzly redeem for exchange treatment?",
+        "Why doesn't Sam's basis reduce the dividend?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00559.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a stock redemption is a dividend, and how family attribution can turn an apparent sale into one.\n\nIn plain English, a redemption looks like a sale of stock back to the corporation. But if the shareholder's stake barely changes, it is in substance a dividend, and it is taxed as one. Attribution counts close family's shares as the shareholder's own, so a redemption that shrinks a shareholder's direct holdings may leave his family's control in place.\n\nThe rules:\n\n- Exchange treatment requires one of the §302(b) tests: substantially disproportionate (afterward, less than 50% of the vote and less than 80% of the former percentage), complete termination, or a meaningful reduction.\n- Ownership is measured after §318 attribution, which includes stock owned by children.\n- Otherwise the payment is a §301 distribution: a dividend to the extent of E&P, then a return of basis, then capital gain.\n\n| Sam, with attribution | Before | After |\n|---|---:|---:|\n| His own shares | 50 | 20 |\n| His daughter's shares | 20 | 20 |\n| Shares counted as his | 70 of 100 | 40 of 70 |\n| Percentage | 70% | 57.1% |\n\n57.1% is not below 50%, nor below 80% × 70% = 56%. The $150,000 is a $120,000 dividend and a $30,000 return of basis, and the $15,000 of the redeemed shares' basis left over moves to Sam's remaining shares. See [Stock Redemptions](/tcp/entity-tax-planning/tax-planning-for-c-corporations#stock-redemptions).",
+      "followups": [
+        "Could Sam waive family attribution here?",
+        "Which relatives does §318 attribute stock from?",
+        "How does a complete termination differ from this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00559.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply attribution.** Sam owns 50 directly plus his daughter's 20: 70 of 100, or 70%, before.\n2. **Ownership after.** 50 - 30 = 20 directly, plus 20 attributed: 40 of the 70 shares still outstanding = 57.1%.\n3. **Test substantially disproportionate.** It needs less than 50% and less than 80% × 70% = 56%. 57.1% fails both.\n4. **Test the others.** Not a complete termination, since Sam keeps shares; no meaningful reduction, since he keeps a majority.\n5. **Treat the payment as a §301 distribution.** Dividend to the extent of E&P: $120,000. The remaining $30,000 is a return of basis, within his $45,000 basis in the redeemed shares.\n\nAnswer: $120,000.\n\nApply attribution before any percentage test, and remember that the denominator shrinks: after the redemption, only 70 shares are outstanding.",
+      "followups": [
+        "What if Grizzly's E&P were $200,000?",
+        "What if Grizzly had redeemed 45 of Sam's shares?",
+        "Where does Sam's unused $15,000 of basis go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00559.mcq-explain-choices": 1,
+    "MCQ-TCP-00559.mcq-concept": 1,
+    "MCQ-TCP-00559.mcq-steps": 1
+  }
+}

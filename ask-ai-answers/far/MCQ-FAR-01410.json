@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01410",
+  "hash": "2858c98e1db6",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01410.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $444,000. Cost of goods sold comes from cash payments in two steps: adjust the cash paid for the change in payables to find purchases, then run purchases through inventory.\n\n**$420,000.** This subtracts the $12,000 increase in payables, giving purchases of $438,000. Payables grew because Panda received goods it has not yet paid for, so purchases are more than the cash paid, not less.\n\n**$432,000.** This skips the payables step and treats the $450,000 paid as purchases: $85,000 + $450,000 - $103,000. Purchases were $462,000, because Panda bought $12,000 more on credit than it paid off.\n\n**$444,000.** This is the answer. Purchases are $450,000 + $52,000 - $40,000 = $462,000, and cost of goods sold is $85,000 + $462,000 - $103,000 = $444,000.\n\n**$462,000.** This stops after the first step. Purchases are not cost of goods sold: inventory grew by $18,000, so that much of what Panda bought is still on hand at year-end.\n\n| Step | Computation | Result |\n|---|---|---|\n| Purchases | $450,000 + $52,000 - $40,000 | $462,000 |\n| Cost of goods sold | $85,000 + $462,000 - $103,000 | $444,000 |\n\nThe $120,000 paid for salaries and rent is an operating expense and stays out of cost of goods sold.",
+      "followups": [
+        "How would gross profit be computed if sales were given?",
+        "What if inventory had decreased instead?",
+        "Why are salaries not part of cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01410.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to find accrual cost of goods sold for a merchandiser whose records show only the cash paid to suppliers.\n\nThe idea: cash paid to suppliers is neither purchases nor cost of goods sold. Some of what Panda paid may settle last year's purchases, some of this year's purchases are still unpaid, and some of what it bought is still in inventory. Two adjustments separate those pieces.\n\nThe rule:\n\n1. Purchases = cash paid to suppliers + ending accounts payable - beginning accounts payable.\n2. Cost of goods sold = beginning inventory + purchases - ending inventory.\n\nApplied to Panda: payables rose from $40,000 to $52,000, so Panda bought $12,000 more than it paid for, and purchases were $450,000 + $12,000 = $462,000. Inventory rose from $85,000 to $103,000, so $18,000 of those purchases were not sold, and cost of goods sold was $85,000 + $462,000 - $103,000 = $444,000. The two changes pull in opposite directions here: rising payables push cost of goods sold above the cash paid, and rising inventory pulls it below. The salaries and rent are operating expenses.\n\nThe chapter works a similar case in [Cost of Goods Sold from Cash Payments](/far/specialized-reporting/modified-cash-basis#cost-of-goods-sold-from-cash-payments).",
+      "followups": [
+        "How does this step fit into converting net income?",
+        "What if payables had fallen during the year?",
+        "How is gross profit found from cash collected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01410.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find purchases.** Cash paid $450,000 + ending payables $52,000 - beginning payables $40,000 = $462,000.\n2. **Set up cost of goods sold.** Beginning inventory + purchases - ending inventory.\n3. **Plug in.** $85,000 + $462,000 = $547,000 of goods available for sale; $547,000 - $103,000 = $444,000.\n4. **Leave out operating costs.** The $120,000 for salaries and rent is not part of cost of goods sold.\n\nThe answer is $444,000. On the exam, always do purchases first, then inventory, and check that each change moves the answer the way the story says: unpaid purchases raise cost, unsold goods lower it.",
+      "followups": [
+        "What if inventory had fallen by $18,000 instead?",
+        "How would purchases change if payables had fallen?",
+        "What would cost of goods sold be on the cash basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01410.mcq-explain-choices": 1,
+    "MCQ-FAR-01410.mcq-concept": 1,
+    "MCQ-FAR-01410.mcq-steps": 1
+  }
+}

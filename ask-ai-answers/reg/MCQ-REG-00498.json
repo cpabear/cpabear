@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00498",
+  "hash": "ba3b39da836d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00498.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,900. The boat's loss is $9,000 - $2,000 = $7,000, and the home's is $20,000. The hurricane is one casualty event, so the $100 floor comes off once, and the 10% floor comes off the year's total: $27,000 - $100 - $5,000 = $21,900.\n\n**$16,800.** This applies both floors to each item separately: the boat, $7,000 - $100 - $5,000 = $1,900, and the home, $20,000 - $100 - $5,000 = $14,900, for $16,800. The $100 floor applies per casualty event, and the 10%-of-AGI floor applies once, to the total of the year's personal casualty losses.\n\n**$21,800.** This subtracts $100 for each item: $27,000 - $200 - $5,000 = $21,800. Damage to several items in one casualty is a single event, so the hurricane gets one $100 floor.\n\n**$21,900.** This is the answer. The boat's loss is the lesser of its $9,000 decline or $12,000 cost, less $2,000 of insurance: $7,000. The home's is the lesser of its $20,000 decline or $250,000 basis, uninsured: $20,000. Then $27,000 - $100 = $26,900, and $26,900 - 10% × $50,000 = $21,900.\n\n**$24,900.** This measures the boat's loss by its $12,000 cost: $12,000 - $2,000 + $20,000 - $100 - $5,000 = $24,900. The loss is the lesser of the decline in value or the adjusted basis, and the boat's $9,000 decline is less.",
+      "followups": [
+        "What if a separate storm damaged the boat later?",
+        "What if Sofia's insurance had covered the home?",
+        "What if the boat's cost were only $6,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00498.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the floors on personal casualty losses are counted when one disaster damages several items. The loss is computed in four steps, and they work at three different levels:\n\n| Step | Applies to |\n|---|---|\n| 1. Lesser of the decline in FMV or the adjusted basis | Each item |\n| 2. Less insurance and other reimbursements | Each item |\n| 3. Less $100 | Each casualty event |\n| 4. Less 10% of AGI | The year's total personal casualty losses |\n\nA single hurricane that damages a boat and a home is one event, so step 3 happens once. Step 4 happens once for the whole year, however many events there were.\n\n| Item | Loss | Insurance | Net |\n|---|---:|---:|---:|\n| Boat: lesser of $9,000 decline or $12,000 cost | $9,000 | (2,000) | $7,000 |\n| Home: lesser of $20,000 decline or $250,000 basis | 20,000 | 0 | 20,000 |\n| Total | | | $27,000 |\n\nThen $27,000 - $100 = $26,900, and $26,900 - $5,000 (10% × $50,000) = $21,900. The hurricane was in a federally declared disaster area, so the loss qualifies, and Sofia has chosen to deduct it for 2027 rather than the prior year. See [Casualty and Theft Losses](/reg/taxation-of-individuals/adjustments-and-deductions#casualty-and-theft-losses).",
+      "followups": [
+        "What counts as a single casualty event?",
+        "Would a business boat face these floors?",
+        "What if the hurricane had struck in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00498.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the boat's loss.** The lesser of the $9,000 decline or the $12,000 cost is $9,000. Less $2,000 of insurance: $7,000.\n2. **Measure the home's loss.** The lesser of the $20,000 decline or the $250,000 basis is $20,000. There is no insurance.\n3. **Total the event.** $7,000 + $20,000 = $27,000.\n4. **Subtract $100 once.** One hurricane is one event: $27,000 - $100 = $26,900.\n5. **Subtract 10% of AGI.** 10% × $50,000 = $5,000, and $26,900 - $5,000 = $21,900.\n\nThe answer is $21,900. On the exam, count events, not items, for the $100 floor, and take the 10% floor only after adding up every event's losses for the year.",
+      "followups": [
+        "What if Sofia's AGI were $100,000?",
+        "What if insurance had paid $15,000 for the home?",
+        "What if Sofia's 2026 AGI were $30,000 and she elected?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00498.mcq-explain-choices": 1,
+    "MCQ-REG-00498.mcq-concept": 1,
+    "MCQ-REG-00498.mcq-steps": 1
+  }
+}

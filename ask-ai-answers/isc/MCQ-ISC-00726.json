@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00726",
+  "hash": "bad35b004cbe",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00726.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the opinion on the description and the opinions on the controls. The never-performed scan creates two separate problems, and each reaches a different opinion.\n\n**The opinion on the description and the opinions on the controls.** This is the answer. First, the description states that a monthly vulnerability scan is performed when it never has been, a misstatement of fact, and management refuses to remove it. So the opinion on the description is modified, with a paragraph stating that the control was not implemented. Second, the service auditor evaluates whether the criteria are met without the scans, and CC7.1 is not. That is a design deficiency, which in a Type 2 report modifies the opinions on design and operating effectiveness.\n\n**The opinion on the description only, since the scan never existed.** The uncorrected misstatement does call for a modified opinion on the description. But removing or ignoring a described control does not end the analysis: the service auditor also asks whether the criteria are met without it. CC7.1 is not, which affects the opinions on the controls.\n\n**The opinions on the controls only, since the scan is a control.** The missing control does affect the opinions on the controls. But the description still claims the scans are performed, and management will not remove the claim, so the opinion on the description is modified as well.\n\n**None, since the missing scans are reported as deviations in the tests.** A deviation is an instance in which an implemented control did not operate as designed. A control that was never implemented cannot deviate; the description is wrong and the criterion is unmet.\n\nHad management removed the statement, only the opinions on the controls would be modified, and the corrected misstatement would leave no trace in the report.",
+      "followups": [
+        "What would the paragraph before the description opinion say?",
+        "Would the opinions be qualified or adverse here?",
+        "How did Polar's firewall review compare with this case?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00726.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one fact, a described control that was never performed, can lead to two separate modifications.\n\nThe idea: the description and the controls are judged against different criteria. A control that exists only in policy is a problem for both. In the description, it is a false statement. In the system, it is a gap: whatever the control was supposed to do, nothing does it.\n\nThe rule: a description that states or implies that a control has been implemented when it is not being performed is not presented in accordance with the description criteria. Management should remove the control. Whether or not it does, the service auditor then evaluates whether the criteria are met without the control, which may reveal a design deficiency.\n\n| Problem | Subject | Opinion modified |\n|---|---|---|\n| The description claims monthly scans that never ran, and management will not remove the claim | The description | The opinion on the description |\n| Without the scans, CC7.1 is not met: a design deficiency | The controls | The opinions on design and operating effectiveness |\n| Nothing | The tests of controls | No deviation is reported, because there was never a control to deviate from |\n\nThe chapter's Polar Inc. case had the same kind of finding: a quarterly firewall review written into policy in 2025 but never started. There management deleted it, and the team then judged whether CC6.6 was met without it. Had management refused, the chapter's table says the result would be a paragraph stating the control was not implemented, a modified opinion on the description, and a likely design deficiency. Kodiak's management refused, and CC7.1 is not met, so both sets of opinions are modified. See [Conclusions and Report Effect](/isc/soc-engagements/evaluating-the-system-description#conclusions-and-report-effect).",
+      "followups": [
+        "Why isn't the never-run scan an operating deviation?",
+        "What does CC7.1 cover?",
+        "What if another control met CC7.1 without the scans?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00726.mcq-explain-choices": 1,
+    "MCQ-ISC-00726.mcq-concept": 1,
+    "MCQ-ISC-00726.mcq-remember": 1
+  }
+}

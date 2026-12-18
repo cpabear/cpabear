@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00027",
+  "hash": "de99a7c9ef8e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00027.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The conditions, management's evaluation, and its plans.\" When management's plans alleviate substantial doubt, disclosure is still required. What changes is that the notes do not have to state that substantial doubt exists.\n\n**The conditions, management's evaluation, and its plans.** This is the answer. Under ASC 205-40, once conditions raise substantial doubt, the notes describe the principal conditions, management's evaluation of their significance, and the plans that alleviate the doubt. Panda's plans to sell a division and refinance its debt are probable of being effectively implemented and will alleviate the doubt, so this is the complete disclosure.\n\n**Nothing, because management's plans alleviate the substantial doubt.** Disclosure is required whenever conditions raise substantial doubt, whether or not the plans alleviate it. Only the content of the disclosure changes.\n\n**A statement that there is substantial doubt about Panda's ability to continue.** That explicit statement is required only when the plans do not alleviate the substantial doubt. Here they do.\n\n**The conditions alone, because plans are disclosed only if doubt remains.** Management's plans are part of the disclosure in both cases. When they alleviate the doubt, they are the very reason no explicit statement of substantial doubt is needed, so readers need to see them.",
+      "followups": [
+        "What must be true for management's plans to count?",
+        "How far ahead does the going concern evaluation look?",
+        "Does substantial doubt change the basis of accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00027.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the going concern assumption and the disclosures ASC 205-40 requires.\n\nGoing concern assumes the entity will keep operating long enough to carry out its existing commitments, which is why assets are reported at cost rather than at liquidation value. Management must evaluate whether there is substantial doubt about the entity's ability to continue as a going concern within one year after the date the financial statements are issued (or available to be issued). If substantial doubt exists, management considers whether its plans alleviate it.\n\nDisclosure is required either way; only its content differs:\n\n| Outcome | What the notes include |\n|---|---|\n| Plans alleviate the doubt | The principal conditions, management's evaluation of them, and the plans |\n| Plans do not alleviate the doubt | The same, plus an explicit statement that there is substantial doubt |\n\nPanda's management has identified conditions that raise substantial doubt. Its plans to sell a division and refinance its debt are probable of being effectively implemented and, once implemented, will alleviate the doubt. So Panda is in the first row: it discloses the conditions, management's evaluation, and the plans, with no statement of substantial doubt. See [Underlying Assumptions](/far/introduction-and-conceptual-framework/conceptual-framework#underlying-assumptions).",
+      "followups": [
+        "What does probable mean in the going concern evaluation?",
+        "Why does going concern justify reporting assets at cost?",
+        "Is the evaluation required for interim periods too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00027.mcq-explain-choices": 1,
+    "MCQ-FAR-00027.mcq-concept": 1,
+    "MCQ-FAR-00027.mcq-remember": 1
+  }
+}

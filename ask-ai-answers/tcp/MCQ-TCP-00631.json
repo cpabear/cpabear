@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00631",
+  "hash": "a6476fbddb90",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00631.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. Pat's distributive share raises her basis before the year-end distribution is tested against it, the guaranteed payment does not touch her basis, and cash beyond basis is capital gain.\n\n**$0.** This adds the guaranteed payment to Pat's basis: $20,000 + $50,000 + $30,000 = $100,000, which would cover the $70,000. A guaranteed payment is taxed like a salary. It is not part of the distributive share, so it does not increase outside basis.\n\n**$20,000.** This is the answer. Pat's basis rises by her $30,000 distributive share to $20,000 + $30,000 = $50,000 before the December 31 distribution. The $70,000 of cash exceeds that by $70,000 - $50,000 = $20,000, which is capital gain, and her basis falls to zero.\n\n**$50,000.** This tests the distribution against the January 1 basis alone: $70,000 - $20,000 = $50,000. Pat's $30,000 distributive share for 2026 increases her basis before the year-end distribution is applied.\n\n**$70,000.** This treats the whole distribution as gain. A cash distribution is tax-free to the extent of the partner's outside basis, and Pat has $50,000 of basis to absorb most of it.\n\nIn all, Pat reports $50,000 + $30,000 = $80,000 of ordinary income from Sun Bear and the $20,000 capital gain. The statement that her share of liabilities does not change rules out a deemed contribution or distribution.",
+      "followups": [
+        "What if Pat's share of liabilities had increased by $20,000?",
+        "Why does the guaranteed payment not increase Pat's basis?",
+        "What if the distribution had been $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00631.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three rules from the chapter: how a guaranteed payment differs from a distributive share, how distributions are tested against basis, and the order of the two within a year.\n\nIn plain English, Pat is taxed on two kinds of income from Sun Bear. The guaranteed payment is like a salary: ordinary income that never enters her capital account. The distributive share is her cut of the profit: ordinary income that also builds her basis, because she has been taxed on money that is still, in effect, her investment in the partnership. Basis is the amount she can take out tax-free.\n\n| Payment | Character to Pat | Effect on outside basis |\n|---|---|---|\n| Guaranteed payment, $50,000 | Ordinary income | None directly |\n| Distributive share, $30,000 | Ordinary income | Increases it |\n| Cash distribution, $70,000 | Tax-free up to basis; capital gain above it | Reduces it |\n\nThe distributive share counts first, so the year-end distribution meets the higher basis:\n\n| Pat's outside basis | Amount |\n|---|---:|\n| January 1, 2026 | $20,000 |\n| Plus distributive share | 30,000 |\n| Basis before the December 31 distribution | 50,000 |\n| Distribution | (70,000) |\n| Excess, capital gain | $20,000 |\n\nSee [Comparing Payment Types](/tcp/entity-tax-planning/tax-planning-for-partnerships#comparing-payment-types).",
+      "followups": [
+        "Why does the distributive share count before the distribution?",
+        "How could Pat have avoided the capital gain?",
+        "Is the $20,000 gain subject to self-employment tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00631.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning basis.** $20,000.\n2. **Add the distributive share.** $20,000 + $30,000 = $50,000.\n3. **Leave out the guaranteed payment.** The $50,000 is ordinary income but not a basis item.\n4. **Check liabilities.** No change, so no adjustment.\n5. **Test the distribution.** $70,000 - $50,000 = $20,000 in excess of basis.\n6. **Recognize the excess.** $20,000 of capital gain, and outside basis falls to zero.\n\nAnswer: $20,000.\n\nWhen a guaranteed payment and a distribution appear in the same stem, keep them on separate tracks: the guaranteed payment goes to income, and only the distributive share and the distribution go to the basis computation.",
+      "followups": [
+        "What if Pat's distributive share had been $60,000?",
+        "What if Pat's beginning basis were $45,000?",
+        "What is Pat's outside basis at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00631.mcq-explain-choices": 1,
+    "MCQ-TCP-00631.mcq-concept": 1,
+    "MCQ-TCP-00631.mcq-steps": 1
+  }
+}

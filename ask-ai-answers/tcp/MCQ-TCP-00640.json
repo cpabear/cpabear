@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00640",
+  "hash": "f2f0f009e274",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00640.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. The mortgage Dana assumes is boot received, and the $40,000 of cash Polar pays offsets it.\n\n**$110,000.** This is the answer. Polar's amount realized is the $590,000 distribution center plus $150,000 of mortgage relief, less the $40,000 of cash paid: $700,000. Its realized gain is $700,000 - $400,000 = $300,000. Net boot received is $150,000 - $40,000 = $110,000, and Polar recognizes the lesser of $110,000 or $300,000.\n\n**$150,000.** This counts all of the mortgage relief as boot. Liabilities the taxpayer is relieved of are offset by cash the taxpayer pays, and only the net relief counts as boot received.\n\n**$190,000.** This adds the $40,000 Polar paid to the $150,000 of relief. Cash paid is boot given, which reduces net boot received rather than adding to it.\n\n**$300,000.** This recognizes the whole realized gain, as if mortgage relief made the exchange taxable. A like-kind exchange is taxed only to the extent of net boot received.\n\nPolar defers $300,000 - $110,000 = $190,000, so its basis in the distribution center is $400,000 - $150,000 + $40,000 + $110,000 = $400,000, which is the $590,000 FMV less the $190,000 deferred gain.",
+      "followups": [
+        "What if Dana had paid Polar $40,000 instead?",
+        "What if the mortgage had been only $30,000?",
+        "Does Dana have boot when she assumes the mortgage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00640.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests liability relief as boot, and how cash paid offsets it.\n\nWhen the other party takes over the taxpayer's mortgage, the taxpayer is better off by that amount, just as if it had received cash and paid off the loan. So relief from a liability is boot received. But when the taxpayer also puts value back into the deal, by paying cash or taking on the other party's debt, the two are netted.\n\nThe rules:\n\n- Liabilities the taxpayer is relieved of are boot received.\n- They are offset by liabilities the taxpayer assumes and by cash the taxpayer pays.\n- Only net liability relief counts as boot received.\n- Cash the taxpayer receives is never offset by liabilities it assumes.\n\n| Polar | Amount |\n|---|---:|\n| Mortgage relief (boot received) | $150,000 |\n| Cash paid (boot given) | (40,000) |\n| Net boot received | $110,000 |\n| Realized gain: $590,000 + $150,000 - $40,000 - $400,000 | $300,000 |\n| Recognized gain: the lesser of the two | $110,000 |\n| Deferred gain | $190,000 |\n\nSo Polar recognizes $110,000, and the distribution center's basis stays at $400,000, its FMV less the deferred gain. The chapter's [Example 3: Liability Relief as Boot](/tcp/property-transactions/nontaxable-disposition-of-assets#example-3-liability-relief-as-boot) is the same exchange without the cash.",
+      "followups": [
+        "Why is mortgage relief treated like cash received?",
+        "What if Polar had also assumed a mortgage of Dana's?",
+        "How does Dana's side of the exchange net out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00640.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount realized.** $590,000 + $150,000 mortgage relief - $40,000 cash paid = $700,000.\n2. **Find the realized gain.** $700,000 - $400,000 = $300,000.\n3. **Net the boot.** Mortgage relief $150,000 - cash paid $40,000 = $110,000 of net boot received.\n4. **Find the recognized gain.** The lesser of $110,000 or $300,000 = $110,000.\n5. **Check with basis.** Deferred gain: $300,000 - $110,000 = $190,000. Basis: $400,000 - $150,000 + $40,000 + $110,000 = $400,000, which equals $590,000 - $190,000.\n\nAnswer: $110,000.\n\nList boot received and boot given in two columns before you compute anything. Cash paid and liabilities assumed go in the second column and come off the liability relief in the first.",
+      "followups": [
+        "What is Polar's holding period in the distribution center?",
+        "What if Polar had paid $150,000 of cash?",
+        "Would Polar recognize gain if Dana paid off the mortgage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00640.mcq-explain-choices": 1,
+    "MCQ-TCP-00640.mcq-concept": 1,
+    "MCQ-TCP-00640.mcq-steps": 1
+  }
+}

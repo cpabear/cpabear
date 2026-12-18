@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00391",
+  "hash": "b790f5c365d7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00391.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 60 days. Year-end receivables are the last 30 days' sales, $1,200,000, and DSO divides them by the year's average daily sales, $7,300,000 ÷ 365 = $20,000: $1,200,000 ÷ $20,000 = 60 days.\n\n**30 days.** This is how long customers actually take to pay. DSO does not measure that directly: it divides the year-end balance by average daily sales for the year, and the year-end balance reflects the seasonal peak.\n\n**40 days.** This divides the balance by the average daily sales of the last 90 days: $2,700,000 ÷ 90 = $30,000, and $1,200,000 ÷ $30,000 = 40 days. The question asks for DSO on annual sales, so the divisor is the year's average, $20,000 a day.\n\n**60 days.** This is the answer. Sales in the last month ran at $1,200,000 ÷ 30 = $40,000 a day, twice the annual average, so the year-end balance looks like 60 days of average sales even though no customer pays late.\n\n**135 days.** This treats all of the last 90 days' sales as unpaid: $2,700,000 ÷ $20,000 = 135 days. Customers pay in 30 days, so only the last 30 days' sales, $1,200,000, are still owed at year-end.",
+      "followups": [
+        "What if Sun Bear's year ended in its slow season?",
+        "How should an analyst judge collections in a seasonal business?",
+        "Would an aging schedule show any past-due balances here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00391.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why DSO can mislead when sales are seasonal.\n\nDSO divides receivables at one point in time by average daily sales for the whole year. But the receivables come from the most recent sales, not from an average day. If the year ends at a seasonal peak, the balance is large relative to an average day, and DSO overstates how long customers take. If the year ends in the slow season, DSO flatters collections.\n\nSun Bear's figures show the gap:\n\n| Measure | Daily sales used | Result |\n|---|---|---|\n| DSO on annual sales | $7,300,000 ÷ 365 = $20,000 | $1,200,000 ÷ $20,000 = 60 days |\n| Receivables against the sales that produced them | $1,200,000 ÷ 30 = $40,000 | $1,200,000 ÷ $40,000 = 30 days |\n\nCustomers pay in 30 days and none is late, so the year-end balance is exactly the last 30 days' sales. Because those sales ran at twice the annual rate, DSO reads 60 days, twice the real collection period. The question asks for DSO on annual sales, so the answer is 60 days, but nothing is wrong with collections. In a seasonal business, judge collections by comparing receivables with the recent sales that produced them. See [Monitoring Receivables: Aging Schedules and Seasonal Sales](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#monitoring-receivables-aging-schedules-and-seasonal-sales).",
+      "followups": [
+        "What would DSO be using last-quarter sales?",
+        "Why does the balance equal the last 30 days' sales?",
+        "How does a slow-season year-end flatter DSO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00391.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the year-end balance.** Customers pay in 30 days and none pays late, so the receivables are the last 30 days' sales: $1,200,000.\n2. **Find average daily sales for the year.** $7,300,000 ÷ 365 = $20,000.\n3. **Divide.** $1,200,000 ÷ $20,000 = 60 days.\n4. **Check against recent sales.** The last 30 days ran at $1,200,000 ÷ 30 = $40,000 a day, twice the average, which is why DSO is twice the 30-day collection period.\n\nThe answer is 60 days.\n\nOn the exam, use the divisor the question names. \"Using annual sales\" means the year's average daily sales, however uneven the year was, and the $2,700,000 of sales in the last 90 days is there to distract.",
+      "followups": [
+        "What if last-month sales matched the yearly average?",
+        "How do I spot a seasonal DSO question?",
+        "Does an aging schedule avoid this distortion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00391.mcq-explain-choices": 1,
+    "MCQ-BAR-00391.mcq-concept": 1,
+    "MCQ-BAR-00391.mcq-steps": 1
+  }
+}

@@ -1,0 +1,609 @@
+---
+uid: bar-deriving-government-wide-financial-statements
+---
+
+# Deriving Government-Wide Financial Statements and Reconciliation
+
+Most governments do not keep a second set of books for the government-wide statements. They keep their governmental funds on the modified accrual basis all year, then convert those fund balances to accrual-basis amounts at year-end. The conversion adds what the funds leave out (capital assets, long-term debt, accrued interest, long-term obligations to employees) and removes what the funds include but an accrual statement would not (capital outlay and debt principal recorded as expenditures, bond proceeds recorded as financing sources).
+
+The BAR blueprint asks you to prepare the conversion worksheet and the two required reconciliations: total fund balances to net position, and net change in fund balances to change in net position. This chapter explains why each adjustment is needed, then works through both reconciliations for one county and shows the worksheet entries behind them.
+
+---
+
+## Why Conversion Is Needed {/* #why-conversion-is-needed */}
+
+The two sets of statements answer different questions. Governmental funds report the **current financial resources** available to spend in the near term, on the **modified accrual** basis. The government-wide statements report all **economic resources** and obligations, on the **accrual** basis. (FAR covers these measurement focuses and bases; see [Governmental Accounting](../../far/specialized-reporting/governmental-accounting.md) for a refresher.)
+
+| Item | Governmental fund statements | Government-wide statements |
+|---|---|---|
+| Capital assets | Expenditure when acquired; no asset or depreciation | Capitalized and depreciated |
+| Long-term debt | Proceeds are an other financing source; principal paid is an expenditure | Liability; principal paid reduces the liability |
+| Interest | Expenditure when due | Expense as it accrues |
+| Bond premium or discount | Other financing source (premium) or use (discount) at issuance | Added to or subtracted from the debt and amortized |
+| Revenues | Recognized when measurable and available | Recognized when earned (or when eligibility requirements are met) |
+| Compensated absences, pensions, OPEB, claims | Expenditure only for amounts that have matured | Full liability and expense |
+
+<MultipleChoice id="MCQ-BAR-01043">
+
+Which of the following Year 2 items reduces the fund balance of Bear City's governmental funds but has no effect on the net position of its governmental activities?
+
+- [o] Principal repaid on general obligation bonds
+  > The funds report the repayment as a debt service expenditure. Government-wide, cash and the bond liability fall by the same amount, so net position does not change.
+- Proceeds of general obligation bonds issued in the year
+  > Bond proceeds are an other financing source, so they increase fund balance rather than reduce it. Government-wide, they add equal amounts of cash and liability.
+- Salaries paid to police officers during the year
+  > Salaries reduce both. They are an expenditure in the funds and an expense in the government-wide statements.
+- Depreciation of the city's fire trucks for the year
+  > This works the other way. Depreciation is an expense that reduces net position, but the funds record no capital assets or depreciation, so fund balance is unaffected.
+
+Governmental funds report flows of current financial resources, while the government-wide statements report all economic resources. Repaying principal uses current financial resources, so the funds report it as an expenditure. Government-wide, it only settles a liability: cash and bonds payable fall together, and net position is unchanged. That is why principal repayments are added back when the net change in fund balances is reconciled to the change in net position.
+
+</MultipleChoice>
+
+---
+
+## The Conversion Adjustments {/* #the-conversion-adjustments */}
+
+Every adjustment falls into one of four groups.
+
+**Capital assets.** Add the capital assets used in governmental activities, net of accumulated depreciation. For the year's activity, remove capital outlay expenditures and record depreciation expense instead. When an asset is sold, the funds record the cash proceeds as an other financing source; government-wide, the proceeds are replaced by a gain or loss on the asset's book value.
+
+**Long-term debt.** Add the bonds, notes, and lease liabilities. Remove bond proceeds (other financing sources) and replace them with the liability, and remove principal payments (expenditures) and reduce the liability. Accrue interest that is owed but not yet due, and amortize premiums and discounts as adjustments to interest expense.
+
+**Other accruals and deferrals.** Recognize revenue that was earned but is not yet "available," which the funds held in deferred inflows. Recognize the full liabilities for compensated absences, pensions, OPEB, and claims, along with the deferred outflows and inflows related to pensions and OPEB.
+
+**Internal service funds.** Most internal service funds mainly serve governmental departments, so their assets and liabilities are added to governmental activities. Their internal billings are eliminated, and any profit or loss they made on those billings is allocated back to the functions they charged, so that governmental expenses reflect actual cost.
+
+The worksheet also eliminates amounts due between governmental funds and transfers between them, because both sides sit inside governmental activities (see [Interfund Activity and Transfers](interfund-activity-and-transfers.md)). Each elimination removes equal amounts on both sides, so it changes the line items but not total net position, and it never appears as a line in the reconciliations below.
+
+<MultipleChoice id="MCQ-BAR-01044">
+
+Polar County's governmental funds report a net change in fund balances of \$2,000,000 for Year 2. That amount includes \$120,000 of proceeds, reported as an other financing source, from selling equipment used in governmental activities. The equipment had cost \$500,000 and had accumulated depreciation of \$320,000 when it was sold. Capital outlay expenditures for Year 2 were \$700,000, and depreciation expense was \$400,000. There are no other reconciling items. What amount should Polar report as the change in net position of governmental activities for Year 2?
+
+- \$1,800,000
+  > This subtracts the equipment's \$500,000 cost. Only its \$180,000 book value leaves net position; the \$320,000 of accumulated depreciation was already charged to expense in earlier years.
+- [o] \$2,120,000
+  > \$2,000,000 + \$700,000 capital outlay - \$400,000 depreciation - \$180,000 book value of the equipment sold (the \$120,000 of proceeds removed and a \$60,000 loss recognized).
+- \$2,180,000
+  > This removes the \$120,000 of proceeds but does not recognize the \$60,000 loss. Government-wide, the sale gives up equipment with a book value of \$180,000, more than the cash received.
+- \$2,240,000
+  > This recognizes the \$60,000 loss but leaves the \$120,000 of proceeds in. The proceeds are not revenue: government-wide, cash goes up and equipment goes down, and only the loss changes net position.
+
+The funds report the \$120,000 of proceeds as an other financing source. Government-wide, the sale exchanges equipment with a book value of \$500,000 - \$320,000 = \$180,000 for \$120,000 of cash, a \$60,000 loss. The reconciling item for the sale is therefore -\$180,000: remove the \$120,000 of proceeds and record the \$60,000 loss. With the usual adjustments for capital outlay and depreciation, \$2,000,000 + \$700,000 - \$400,000 - \$180,000 = \$2,120,000.
+
+</MultipleChoice>
+
+### Donated Capital Assets {/* #donated-capital-assets */}
+
+Governments often receive capital assets without paying for them. A developer builds the streets and storm drains in a new subdivision and deeds them to the city, or a family gives the county land for a park. No current financial resources change hands, so the governmental funds record nothing. The government-wide statements record the asset, because the government now controls an economic resource it will use to provide services.
+
+A donated capital asset is measured at its **acquisition value**: the price that would be paid to acquire an asset with equivalent service potential in an orderly market transaction on the date the government receives it. What the donor paid for it does not matter. The same amount is reported as revenue in the statement of activities, normally as capital grants and contributions of the function that will use the asset, and the asset is then depreciated like any other (unless it is land).
+
+Because the funds never see the donation, it adds to both reconciliations: the asset, net of depreciation, is part of the capital assets added to fund balance, and the donation revenue is added to the net change in fund balances.
+
+For example, a developer deeds Bear City streets that cost the developer \$700,000 to build and that have an acquisition value of \$900,000 when the city accepts them. The conversion worksheet records:
+
+```journal
+Dr. Capital Assets (Infrastructure)[a] 900,000
+Cr. Capital Grants and Contributions[r] 900,000
+```
+
+The city adds \$900,000 when it reconciles its net change in fund balances to its change in net position.
+
+<MultipleChoice id="MCQ-BAR-01045">
+
+Polar County's governmental funds report a net change in fund balances of \$1,200,000 for Year 2. Capital outlay expenditures were \$500,000, and depreciation expense was \$300,000. In December, a developer deeded the county a tract of land for a park, at no cost to the county. The developer had paid \$250,000 for the land, and its acquisition value when the county accepted it was \$400,000. There are no other reconciling items. What amount should Polar report as the change in net position of governmental activities for Year 2?
+
+- \$1,000,000
+  > This subtracts the donation, as if it were bond proceeds. Unlike borrowed money, a donated asset brings no liability with it, so it increases net position.
+- \$1,400,000
+  > This leaves out the donation because the funds recorded nothing. Government-wide, the county reports the land as a capital asset and the same amount as revenue.
+- \$1,650,000
+  > This measures the land at the developer's cost. A donated capital asset is measured at its acquisition value on the date the government receives it.
+- [o] \$1,800,000
+  > \$1,200,000 + \$500,000 capital outlay - \$300,000 depreciation + \$400,000 for the land at its acquisition value.
+
+The governmental funds record nothing for the land, because no current financial resources changed hands. Government-wide, the county records the land at its \$400,000 acquisition value and reports the same amount as capital grants and contributions, so the donation is added in the reconciliation. With the usual capital asset adjustments, \$1,200,000 + \$500,000 - \$300,000 + \$400,000 = \$1,800,000. Land is not depreciated, so the donation needs no depreciation adjustment, and the developer's \$250,000 cost plays no part.
+
+</MultipleChoice>
+
+### Premiums, Discounts, and Issuance Costs {/* #premiums-discounts-and-issuance-costs */}
+
+Bonds issued above or below face value, or with costs attached, need more than the single bond proceeds line.
+
+A governmental fund reports the face amount as an other financing source, a **premium** as a further other financing source, and a **discount** as an other financing use, so all three change fund balance in the year of issuance. Government-wide, a premium or discount is part of the debt: it is added to or subtracted from the bonds and amortized over their life as an adjustment of interest expense. The reconciliation therefore subtracts a premium along with the face amount (or adds back a discount) in the year of issuance, and in later years adds premium amortization (or subtracts discount amortization), as in Grizzly County's reconciliation below.
+
+**Issuance costs** behave differently. The fund reports underwriting, legal, and similar costs as debt service expenditures, and GASB 65 requires the government-wide statements to expense them when incurred as well. Both statements charge them in the same year, so they are not a reconciling item. The exception is **prepaid bond insurance**, which is reported government-wide as an asset and expensed over the life of the bonds: the fund's expenditure for it is added back, and its amortization is subtracted in later years.
+
+For example, Bear City issues \$5,000,000 of bonds at 102, paying \$60,000 of underwriting fees and \$20,000 for bond insurance. Fund balance rises by \$5,100,000 - \$80,000 = \$5,020,000. Government-wide, cash rises by \$5,020,000 and the insurance becomes a \$20,000 asset, while the bonds add \$5,100,000 of debt, so net position falls by the \$60,000 of fees. The reconciling items are -\$5,000,000 of proceeds, -\$100,000 of premium, and +\$20,000 of insurance.
+
+<MultipleChoice id="MCQ-BAR-01046">
+
+On January 1, Year 2, Kodiak County issued \$4,000,000 of 10-year general obligation bonds at 105. Interest is paid each December 31, and the county amortizes the premium by the straight-line method, which does not differ materially from the effective interest method. Kodiak's governmental funds report a net change in fund balances of \$5,000,000 for Year 2, which includes the bond proceeds and the year's interest expenditures. There are no other reconciling items. What amount should Kodiak report as the change in net position of governmental activities for Year 2?
+
+- \$780,000
+  > This subtracts the \$20,000 of amortization, as for a discount. Amortizing a premium reduces interest expense, so it increases the change in net position.
+- \$800,000
+  > This removes the face amount and the premium but leaves out a year of premium amortization, which makes government-wide interest expense \$20,000 less than the interest the funds paid.
+- [o] \$820,000
+  > \$5,000,000 - \$4,000,000 face amount - \$200,000 premium + \$20,000 of premium amortization.
+- \$1,000,000
+  > This removes only the face amount, treating the \$200,000 premium as revenue. Government-wide, the premium is part of the debt and is amortized as a reduction of interest expense.
+
+The funds reported both the \$4,000,000 face amount and the \$200,000 premium (\$4,000,000 × 5%) as other financing sources. Government-wide, both are debt, so both are subtracted. The premium is then amortized at \$200,000 ÷ 10 = \$20,000 a year, which makes interest expense \$20,000 less than the interest expenditures the funds recorded, so \$20,000 is added: \$5,000,000 - \$4,000,000 - \$200,000 + \$20,000 = \$820,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-BAR-01047">
+
+On June 30, Year 2, the last day of its fiscal year, Bear City issued \$2,000,000 of general obligation bonds at par. The city paid \$40,000 of underwriting and legal fees and \$15,000 for an insurance policy that guarantees the bonds' debt service over their 20-year life. Its governmental funds report a net change in fund balances of \$2,600,000 for the year, which includes the bond proceeds and the \$55,000 of issuance costs. There are no other reconciling items. What amount should Bear report as the change in net position of governmental activities for the year ended June 30, Year 2?
+
+- \$560,000
+  > This subtracts the \$40,000 of fees again, as though only the government-wide statements charged them. The funds already reported them as expenditures, so they are not a reconciling item.
+- \$600,000
+  > This treats the bond insurance like the other issuance costs. Prepaid insurance is reported government-wide as an asset and expensed over the life of the bonds, so the \$15,000 is added back.
+- [o] \$615,000
+  > \$2,600,000 - \$2,000,000 of bond proceeds + \$15,000 of bond insurance, which is an asset government-wide. The \$40,000 of fees is an expense on both bases.
+- \$655,000
+  > This adds back all of the issuance costs, as if they were deferred and amortized. GASB 65 requires issuance costs other than prepaid insurance to be expensed when incurred.
+
+Issuance costs reduce fund balance as debt service expenditures. Government-wide, GASB 65 expenses them when incurred too, except prepaid insurance, which is an asset expensed over the life of the debt. So the only reconciling items are the \$2,000,000 of proceeds, which are a liability government-wide, and the \$15,000 of insurance: \$2,600,000 - \$2,000,000 + \$15,000 = \$615,000. No interest or amortization arises in the year, because the bonds were issued on its last day.
+
+</MultipleChoice>
+
+---
+
+## Reconciling Fund Balance to Net Position {/* #reconciling-fund-balance-to-net-position */}
+
+GASB 34 requires a reconciliation from **total governmental fund balances** to **net position of governmental activities**, presented on the face of the governmental funds balance sheet or in a schedule right after it.
+
+### Example: Balance Sheet Reconciliation {/* #example-balance-sheet-reconciliation */}
+
+**Grizzly County: Reconciliation of the Governmental Funds Balance Sheet to the Statement of Net Position, June 30, 20X5**
+
+| Item | Amount |
+|---|--:|
+| **Total governmental fund balances** | **\$12,400,000** |
+| Capital assets used in governmental activities (cost \$85,000,000, less accumulated depreciation \$32,000,000) | 53,000,000 |
+| Deferred outflows of resources related to pensions | 2,100,000 |
+| Property taxes earned but not available (deferred inflows in the funds) | 860,000 |
+| Internal service fund net position | 1,230,000 |
+| Bonds payable | (28,000,000) |
+| Unamortized bond premium | (1,200,000) |
+| Accrued interest payable | (540,000) |
+| Compensated absences | (1,850,000) |
+| Net pension liability | (8,400,000) |
+| Deferred inflows of resources related to pensions | (3,600,000) |
+| **Net position of governmental activities** | **\$26,000,000** |
+
+The logic is simple: items that make fund balance **smaller** than net position (assets and deferred outflows the funds leave out) are **added**; items that make it **larger** (liabilities and deferred inflows the funds leave out) are **subtracted**. The property tax line is added because the funds reported that receivable with an offsetting deferred inflow, while the government-wide statements report the same amount as revenue already earned.
+
+Check the math: fund balances of \$12,400,000, plus \$57,190,000 of additions, less \$43,590,000 of subtractions, equals \$26,000,000.
+
+<MultipleChoice id="MCQ-BAR-01048">
+
+Polar County reports total governmental fund balances of \$8,500,000 at June 30, Year 2. Additional information about its governmental activities at that date:
+
+| Item | Amount |
+|---|--:|
+| Capital assets, at cost | \$50,000,000 |
+| Accumulated depreciation | 14,000,000 |
+| General obligation bonds payable | 20,000,000 |
+| Interest accrued on the bonds, not due until August 1, Year 2 | 300,000 |
+| Compensated absences, none of which has matured | 1,200,000 |
+| Property taxes receivable reported in the general fund with an offsetting deferred inflow, because they will not be collected within 60 days | 700,000 |
+| Amount the general fund owes a capital projects fund | 250,000 |
+
+What amount should Polar report as net position of governmental activities in its June 30, Year 2, government-wide statement of net position?
+
+- \$22,300,000
+  > This subtracts the \$700,000 of unavailable property taxes instead of adding it. The funds held that amount in deferred inflows, but government-wide it is revenue already earned, so it raises net position above fund balance.
+- [o] \$23,700,000
+  > \$8,500,000 + capital assets, net, of \$36,000,000 + unavailable property taxes of \$700,000 - bonds of \$20,000,000 - accrued interest of \$300,000 - compensated absences of \$1,200,000.
+- \$24,000,000
+  > This leaves out the accrued interest. The funds record interest only when it is due, but the accrual basis records it as it is incurred, so the \$300,000 is a liability at June 30.
+- \$37,700,000
+  > This adds the capital assets at cost. Net position includes them net of accumulated depreciation: \$50,000,000 - \$14,000,000 = \$36,000,000.
+
+Start with total fund balances. Add what the funds leave out that raises net position (capital assets net of accumulated depreciation, and revenue earned but not yet available), and subtract what lowers it (the bonds, the accrued interest, and the unmatured compensated absences): \$8,500,000 + \$36,000,000 + \$700,000 - \$20,000,000 - \$300,000 - \$1,200,000 = \$23,700,000. The \$250,000 is a payable in the general fund and a receivable in the capital projects fund. Both sides are inside governmental activities, so it is eliminated and does not change net position.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-BAR-01049">
+
+Kodiak County reports total governmental fund balances of \$6,500,000 at June 30, Year 2. Additional information about its governmental activities at that date:
+
+| Item | Amount |
+|---|--:|
+| Capital assets, net of accumulated depreciation | \$40,000,000 |
+| Bonds payable | 15,000,000 |
+| Unamortized premium on the bonds | 600,000 |
+| Net pension liability | 7,000,000 |
+| Deferred outflows of resources related to pensions | 1,500,000 |
+| Deferred inflows of resources related to pensions | 2,000,000 |
+| Net position of the internal service fund, which serves only governmental departments | 800,000 |
+| Year 2 billings by the internal service fund to governmental departments | 1,200,000 |
+
+What amount should Kodiak report as net position of governmental activities in its June 30, Year 2, government-wide statement of net position?
+
+- \$21,200,000
+  > This subtracts the deferred outflows related to pensions. Like an asset, a deferred outflow raises net position, so it is added to fund balance in the reconciliation.
+- \$23,400,000
+  > This leaves out the internal service fund. Because it mainly serves governmental departments, its net position is added to governmental activities.
+- [o] \$24,200,000
+  > \$6,500,000 + \$40,000,000 + \$1,500,000 + \$800,000 - \$15,000,000 - \$600,000 - \$7,000,000 - \$2,000,000.
+- \$24,800,000
+  > This leaves out the unamortized premium. Government-wide, a premium is added to the debt and amortized, so it is part of the liability at June 30.
+
+Add the items the funds leave out that raise net position: capital assets (\$40,000,000), deferred outflows related to pensions (\$1,500,000), and the internal service fund's net position (\$800,000). Subtract those that lower it: bonds (\$15,000,000), the unamortized premium (\$600,000), the net pension liability (\$7,000,000), and deferred inflows related to pensions (\$2,000,000). The result is \$24,200,000. The internal service fund's billings are eliminated in the statement of activities and do not affect net position.
+
+</MultipleChoice>
+
+### Deferred Inflows That Are Not Reconciling Items {/* #deferred-inflows-that-are-not-reconciling-items */}
+
+Not every deferred inflow in a governmental fund's balance sheet belongs in the reconciliation. The test is whether the government-wide statements report the item differently.
+
+**Unavailable revenue** does differ. A governmental fund recognizes revenue only when it is measurable and available, so taxes or grants receivable that will not be collected soon enough after year-end are offset by a deferred inflow. The accrual basis has no availability test, so the statement of activities has already reported the same amount as revenue, and the reconciliation adds it, as Grizzly County's does.
+
+Deferred inflows that arise because a **time requirement** has not been met are deferred on both bases. Property taxes are the usual case. GASB 33 recognizes property tax revenue in the period for which the taxes are levied, so taxes levied for next year and collected in advance are a deferred inflow in the fund and in the statement of net position alike. An item reported the same way on both sides needs no reconciling line.
+
+For example, at June 30 Kodiak County's general fund reports \$300,000 of deferred inflows for current-year taxes it does not expect to collect within the availability period, and \$500,000 for next year's taxes collected in advance. The reconciliation adds the \$300,000. The \$500,000 stays a deferred inflow in the statement of net position, so it is not a reconciling item.
+
+<MultipleChoice id="MCQ-BAR-01050">
+
+Polar County reports total governmental fund balances of \$5,000,000 at June 30, Year 2. Its general fund balance sheet at that date reports two deferred inflows of resources: \$400,000 for property taxes levied for the fiscal year ended June 30, Year 2, that the county does not expect to collect within 60 days, and \$650,000 for property taxes levied for the fiscal year beginning July 1, Year 2, that taxpayers paid in advance. Governmental activities also have capital assets costing \$32,000,000, with accumulated depreciation of \$12,000,000, and general obligation bonds payable of \$9,000,000. There are no other reconciling items. What amount should Polar report as net position of governmental activities in its June 30, Year 2, government-wide statement of net position?
+
+- [o] \$16,400,000
+  > \$5,000,000 + capital assets, net, of \$20,000,000 - bonds of \$9,000,000 + \$400,000 of unavailable revenue, which is revenue government-wide.
+- \$16,650,000
+  > This adds the advance collections instead of the unavailable revenue. Taxes levied for next year are a deferred inflow on both bases, while the uncollected current-year taxes are revenue government-wide.
+- \$17,050,000
+  > This adds both deferred inflows. Taxes levied for the next fiscal year have not met their time requirement, so they remain a deferred inflow in the statement of net position.
+- \$28,400,000
+  > This adds the capital assets at cost. Net position includes them net of accumulated depreciation, \$32,000,000 - \$12,000,000 = \$20,000,000.
+
+Start with total fund balances, add capital assets net of accumulated depreciation (\$20,000,000), and subtract the bonds. Of the two deferred inflows, only the unavailable revenue is a reconciling item: the government-wide statements have no availability test, so the \$400,000 is revenue already earned. The \$650,000 was levied for a later period, so GASB 33 defers it on both bases. \$5,000,000 + \$20,000,000 - \$9,000,000 + \$400,000 = \$16,400,000.
+
+</MultipleChoice>
+
+---
+
+## Reconciling the Change in Fund Balances to the Change in Net Position {/* #reconciling-the-change-in-fund-balances-to-the-change-in-net-position */}
+
+A parallel reconciliation converts the **net change in fund balances** for the year to the **change in net position** of governmental activities.
+
+### Example: Operating Statement Reconciliation {/* #example-operating-statement-reconciliation */}
+
+**Grizzly County: Reconciliation of the Statement of Revenues, Expenditures, and Changes in Fund Balances to the Statement of Activities, Year Ended June 30, 20X5**
+
+| Item | Amount |
+|---|--:|
+| **Net change in fund balances, total governmental funds** | **\$1,800,000** |
+| Capital outlay reported as expenditures | 6,200,000 |
+| Depreciation expense | (3,400,000) |
+| Book value of capital assets retired (no proceeds) | (250,000) |
+| Bond proceeds reported as an other financing source | (4,000,000) |
+| Principal repayments reported as expenditures | 2,800,000 |
+| Amortization of bond premium (reduces interest expense) | 120,000 |
+| Increase in accrued interest payable | (45,000) |
+| Increase in compensated absences liability | (180,000) |
+| Increase in net pension liability and related deferrals | (620,000) |
+| Increase in revenues earned but not available | 315,000 |
+| Net revenue of internal service funds | 150,000 |
+| **Change in net position of governmental activities** | **\$2,890,000** |
+
+Each line follows from the table at the top of the chapter. Capital outlay is added back because it is an expenditure but not an expense; depreciation is subtracted because it is an expense the funds never recorded. Bond proceeds are subtracted because they increase fund balance but are a liability, not revenue; principal payments are added back because they reduce a liability rather than being an expense. Premium amortization **increases** the change in net position because it reduces interest expense.
+
+:::tip[Exam Tip]
+
+Ask one question of every item: did it increase fund balance or net position more? If the funds recorded a decrease that is not an expense (capital outlay, debt principal), add it back. If the government-wide statements have an expense or liability increase the funds did not record (depreciation, accrued interest, compensated absences), subtract it.
+
+:::
+
+<MultipleChoice id="MCQ-BAR-01051">
+
+Kodiak County's governmental funds report a net change in fund balances of \$3,200,000 for Year 2. Other information about its governmental activities for Year 2:
+
+| Item | Amount |
+|---|--:|
+| Capital outlay reported as expenditures | \$3,000,000 |
+| Depreciation expense | 1,100,000 |
+| Proceeds of general obligation bonds issued | 2,500,000 |
+| Principal repaid on general obligation bonds | 900,000 |
+| Increase in interest accrued but not yet due | 60,000 |
+
+What amount should Kodiak report as the change in net position of governmental activities for Year 2?
+
+- \$440,000
+  > This subtracts depreciation but does not add back the \$3,000,000 of capital outlay. The outlay reduced fund balance, but government-wide it bought an asset and is not an expense.
+- \$1,640,000
+  > This subtracts the principal repayment instead of adding it back. The funds already charged the \$900,000 as an expenditure; government-wide it only reduces a liability.
+- \$2,540,000
+  > This leaves out the principal repayment. The funds charged it as an expenditure, but it is not an expense, so the \$900,000 must be added back.
+- [o] \$3,440,000
+  > \$3,200,000 + \$3,000,000 capital outlay - \$1,100,000 depreciation - \$2,500,000 bond proceeds + \$900,000 principal - \$60,000 accrued interest.
+
+Each reconciling item corrects something the funds treated differently from the accrual basis. Capital outlay (\$3,000,000) and principal repayments (\$900,000) reduced fund balance but are not expenses, so they are added back. Depreciation (\$1,100,000) and the increase in accrued interest (\$60,000) are expenses the funds never recorded, and the bond proceeds (\$2,500,000) increased fund balance but are a liability, not revenue, so all three are subtracted. \$3,200,000 + \$3,000,000 + \$900,000 - \$1,100,000 - \$60,000 - \$2,500,000 = \$3,440,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-BAR-01052">
+
+Bear City's governmental funds report a net change in fund balances of \$1,500,000 for Year 2. During the year, the compensated absences liability of its governmental activities decreased by \$90,000, because employees used, and were paid for, more leave than they earned. Property taxes receivable that the funds report with an offsetting deferred inflow, because they are earned but not yet available, decreased by \$120,000 as older taxes were collected. The General Fund also transferred \$200,000 to the debt service fund. There are no other reconciling items. What amount should Bear report as the change in net position of governmental activities for Year 2?
+
+- [o] \$1,470,000
+  > \$1,500,000 + \$90,000 for the decrease in compensated absences - \$120,000 for revenue the funds recognized this year that was earned in earlier years.
+- \$1,590,000
+  > This leaves out the change in unavailable revenue. The funds recognized \$120,000 of revenue in Year 2 that the government-wide statements recognized when it was earned, in earlier years.
+- \$1,670,000
+  > This adds back the transfer. A transfer between two governmental funds nets to zero in total fund balances and is eliminated government-wide, so it is not a reconciling item.
+- \$1,710,000
+  > This adds the decrease in unavailable revenue. An increase in revenue earned but not available is added, so a decrease is subtracted.
+
+Government-wide, compensated absences expense is the leave earned, while the funds record expenditures only for leave that has matured. Because employees used and were paid for more leave than they earned, fund expenditures exceeded the expense by \$90,000, which is added back. The \$120,000 of older property taxes became available and was recognized as revenue in the funds in Year 2, but the government-wide statements recognized it when it was earned, so it is subtracted. The transfer is inside governmental activities. \$1,500,000 + \$90,000 - \$120,000 = \$1,470,000.
+
+</MultipleChoice>
+
+### Pension Contributions and Pension Expense {/* #pension-contributions-and-pension-expense */}
+
+The pension line in Grizzly County's reconciliation compresses two different measures into one number. A governmental fund's pension expenditure is the employer's contribution for the year, plus any change in contributions due and unpaid. The statement of activities reports pension expense measured under GASB 68, which follows the net pension liability and its deferrals and does not depend on how much the government paid. The reconciling item is the difference:
+
+$$
+\text{Reconciling item} = \text{Contributions reported as expenditures} - \text{Pension expense}
+$$
+
+Many governments show it as two lines, adding back the contributions and subtracting pension expense. When pension expense exceeds the contributions, as it did for Grizzly County, the item reduces the change in net position. When the contributions exceed pension expense, which often happens after strong investment returns, it increases it.
+
+Contributions made after the measurement date do not change this. Government-wide they become a deferred outflow of resources rather than a reduction of the net pension liability, but they are still not pension expense, so the fund expenditure for them is still added back.
+
+For example, Bear City's general fund contributes \$1,200,000 to its pension plan, and pension expense under GASB 68 is \$1,500,000. The reconciliation subtracts \$300,000. Had pension expense been \$1,000,000, it would add \$200,000.
+
+<MultipleChoice id="MCQ-BAR-01053">
+
+Kodiak County's governmental funds report a net change in fund balances of \$2,400,000 for Year 2. The general fund's pension expenditures equal its required contributions of \$900,000, all paid during the year. After strong returns on plan investments, pension expense for the government-wide statements is \$650,000 for Year 2. Kodiak's net pension liability at year-end is \$6,000,000. There are no other reconciling items. What amount should Kodiak report as the change in net position of governmental activities for Year 2?
+
+- \$1,750,000
+  > This subtracts pension expense without adding back the contributions. The funds already charged \$900,000 for pensions, so subtracting \$650,000 more counts pension cost twice.
+- \$2,150,000
+  > This subtracts the \$250,000 difference. When contributions exceed pension expense, the funds charged more for pensions than the statement of activities does, so the difference is added.
+- \$2,400,000
+  > This makes no pension adjustment, as if the contributions were the pension expense. Government-wide, pension expense is measured under GASB 68, not by the amount paid.
+- [o] \$2,650,000
+  > \$2,400,000 + \$900,000 of contributions reported as expenditures - \$650,000 of pension expense.
+
+The funds report the \$900,000 contribution as the pension expenditure, while the statement of activities reports \$650,000 of pension expense under GASB 68. The reconciling item is the difference, \$900,000 - \$650,000 = \$250,000, and it is added because the funds charged more than the government-wide measure: \$2,400,000 + \$250,000 = \$2,650,000. The size of the net pension liability does not enter the calculation.
+
+</MultipleChoice>
+
+---
+
+## The Conversion Worksheet {/* #the-conversion-worksheet */}
+
+Many governments, and many exam simulations, use a worksheet. It starts with the governmental fund amounts, posts adjustments in journal-entry form, and ends with government-wide amounts. A typical layout has columns for the fund amounts, the capital asset adjustments, the long-term debt adjustments, other accrual adjustments, internal service fund adjustments, and the government-wide totals.
+
+The worksheet entries for Grizzly County's year are below. Each one turns a modified accrual amount into its accrual equivalent.
+
+**1. Capitalize current-year capital outlay.**
+
+```journal
+Dr. Capital Assets[a] 6,200,000
+Cr. Expenditures (Capital Outlay)[xp] 6,200,000
+```
+
+**2. Record depreciation expense.**
+
+```journal
+Dr. Depreciation Expense[x] 3,400,000
+Cr. Accumulated Depreciation[ca] 3,400,000
+```
+
+**3. Remove capital assets retired.** The assets cost \$650,000, had \$400,000 of accumulated depreciation, and were scrapped with no proceeds.
+
+```journal
+Dr. Accumulated Depreciation[ca] 400,000
+Dr. Loss on Disposal of Capital Assets[lo] 250,000
+Cr. Capital Assets[a] 650,000
+```
+
+**4. Replace bond proceeds with the liability.**
+
+```journal
+Dr. Other Financing Sources (Bond Proceeds)[ofs] 4,000,000
+Cr. Bonds Payable[l] 4,000,000
+```
+
+**5. Replace principal expenditures with a reduction of the liability.**
+
+```journal
+Dr. Bonds Payable[l] 2,800,000
+Cr. Expenditures (Debt Service, Principal)[xp] 2,800,000
+```
+
+**6. Accrue interest.**
+
+```journal
+Dr. Interest Expense[x] 45,000
+Cr. Accrued Interest Payable[l] 45,000
+```
+
+**7. Amortize bond premium.**
+
+```journal
+Dr. Premium on Bonds Payable[l] 120,000
+Cr. Interest Expense[x] 120,000
+```
+
+**8. Recognize revenue that was earned but not available.**
+
+```journal
+Dr. Deferred Inflows of Resources (Unavailable Revenue)[di] 315,000
+Cr. Property Tax Revenue[r] 315,000
+```
+
+**9. Accrue the increase in compensated absences.**
+
+```journal
+Dr. Compensated Absences Expense[x] 180,000
+Cr. Compensated Absences Payable[l] 180,000
+```
+
+The pension adjustment (\$620,000) and the internal service fund adjustment (\$150,000) are posted the same way, using the changes in the net pension liability, the related deferrals, and the internal service fund's balances.
+
+<MultipleChoice id="MCQ-BAR-01054">
+
+Bear City's debt service fund reported Year 2 expenditures of \$1,500,000 for bond principal and \$900,000 for interest that came due during the year. In its conversion worksheet, the city finds that interest accrued but not yet due was \$40,000 higher at the end of Year 2 than at the beginning, and that \$60,000 of the discount on its bonds should be amortized for the year. What amount should Bear report as interest expense on long-term debt in its Year 2 government-wide statement of activities?
+
+- \$880,000
+  > This subtracts the discount amortization, as if it were a premium. Amortizing a discount increases interest expense.
+- \$940,000
+  > This leaves out the discount amortization. Government-wide, the discount is subtracted from the debt and amortized as an adjustment to interest expense.
+- \$960,000
+  > This leaves out the accrued interest. The funds record interest when it is due, but the accrual basis records it as it is incurred, so the \$40,000 increase is added.
+- [o] \$1,000,000
+  > \$900,000 of interest that came due + \$40,000 increase in accrued interest + \$60,000 of discount amortization.
+
+The funds' interest expenditures of \$900,000 are converted to accrual-basis interest expense with two worksheet entries. The first accrues the \$40,000 increase in interest that is owed but not yet due. The second amortizes the discount, which increases interest expense (a premium would reduce it). \$900,000 + \$40,000 + \$60,000 = \$1,000,000. The \$1,500,000 of principal reduces bonds payable and is not an expense.
+
+</MultipleChoice>
+
+---
+
+## Internal Service Fund Adjustments {/* #internal-service-fund-adjustments */}
+
+Internal service funds are proprietary funds, but because they mainly serve governmental departments, they are reported with **governmental activities** in the government-wide statements. Three adjustments are needed:
+
+1. **Add** the internal service fund's assets and liabilities (its net position) to governmental activities.
+2. **Eliminate** the internal billings. The departments that were billed recorded the charges as expenditures, and the internal service fund recorded them as revenue; government-wide, both are removed so expenses are not counted twice.
+3. **Allocate** the internal service fund's net income or loss back to the functions it billed, in proportion to what it charged each one. A profit means the departments were overcharged, so their expenses are reduced; a loss means they were undercharged, so their expenses are increased. This is often called the look-back adjustment.
+
+After these steps, the expenses in the statement of activities reflect what the services actually cost: the internal service fund's own salaries, depreciation, and supplies, charged to the functions that used them.
+
+<MultipleChoice id="MCQ-BAR-01055">
+
+Grizzly County's fleet fund, an internal service fund, serves only governmental departments. In Year 2 it billed the public safety function \$600,000 and the public works function \$400,000, and its own costs of providing those services were \$900,000. Before any internal service fund adjustments, public works expenses, including the \$400,000 billed by the fleet fund, total \$5,000,000. What amount should Grizzly report as public works expenses in its Year 2 government-wide statement of activities?
+
+- \$4,600,000
+  > This removes the \$400,000 billing without charging public works any of the fleet fund's actual costs. The look-back adjustment leaves the function's share of those costs in its expenses.
+- \$4,900,000
+  > This assigns the fleet fund's whole \$100,000 profit to public works. The profit is allocated back in proportion to the billings, and public works received 40% of them.
+- [o] \$4,960,000
+  > The fleet fund made a \$100,000 profit on \$1,000,000 of billings. Public works' 40% share, \$40,000, reduces its expenses: \$5,000,000 - \$40,000.
+- \$5,000,000
+  > This leaves the billing as charged. Because the fleet fund's charges exceeded its costs, public works was overcharged, and the look-back adjustment reduces its expenses.
+
+Government-wide, the fleet fund's internal billings are eliminated and its profit or loss is allocated back to the functions it served, so each function's expenses reflect the actual cost of the services it used. The fund billed \$1,000,000 and spent \$900,000, a \$100,000 profit, which means the departments were overcharged. Allocated in proportion to the billings, public works' share is \$100,000 × 40% = \$40,000, so its expenses are \$5,000,000 - \$40,000 = \$4,960,000. Public safety's expenses fall by the other \$60,000.
+
+</MultipleChoice>
+
+---
+
+## Review Questions {/* #review-questions */}
+
+These questions review the whole chapter. Some combine rules from more than one section.
+
+<MultipleChoice id="MCQ-BAR-01056">
+
+On July 1, Year 2, Bear City's general fund bought a street sweeper for \$300,000 in cash. The sweeper has a 10-year useful life and no salvage value, and the city depreciates it by the straight-line method from the date of purchase. The city's fiscal year ends December 31. By what amounts does the purchase reduce the general fund's fund balance and the net position of governmental activities for Year 2, respectively?
+
+- \$15,000; \$15,000
+  > The fund balance amount treats the general fund as if it capitalized and depreciated the sweeper. A governmental fund reports the full cost as a capital outlay expenditure in the year of purchase.
+- [o] \$300,000; \$15,000
+  > The fund charges the full cost as capital outlay. Government-wide, the sweeper is an asset, and only six months of depreciation (\$300,000 ÷ 10 × 6/12) reduces net position.
+- \$300,000; \$30,000
+  > The net position amount charges a full year of depreciation. The sweeper was in service for only the last six months of Year 2.
+- \$300,000; \$300,000
+  > The net position amount treats the purchase as an expense. Government-wide, cash is exchanged for a capital asset of equal value, and only depreciation reduces net position.
+
+Governmental funds measure current financial resources, so spending \$300,000 of cash on the sweeper is a \$300,000 capital outlay expenditure, and fund balance falls by that amount. The government-wide statements measure economic resources: cash goes down and capital assets go up by the same amount, and net position falls only by depreciation, \$300,000 ÷ 10 × 6/12 = \$15,000. In the reconciliation, the \$300,000 of capital outlay is added back and the \$15,000 of depreciation is subtracted.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-BAR-01057">
+
+In December, Year 2, Bear City settled a lawsuit for \$500,000, payable \$100,000 on December 31, Year 2, and \$400,000 on March 1, Year 3. The December 31 installment had not been paid at year-end. The city's attorney believes it is reasonably possible, but not probable, that the city will lose a second lawsuit seeking \$250,000. In its reconciliation of total governmental fund balances to net position of governmental activities at December 31, Year 2, what amount should Bear City subtract for these lawsuits?
+
+- \$0
+  > This assumes the general fund reports the whole settlement as a liability. A governmental fund reports a claim only to the extent it has matured, so the installment due in Year 3 is left to the government-wide statements.
+- \$100,000
+  > This subtracts the installment that was due at year-end. That amount has matured, so the general fund already reports it as a liability, and fund balance already reflects it.
+- [o] \$400,000
+  > The installment due in Year 3 had not matured at year-end, so it is a general long-term liability that only the government-wide statements report.
+- \$500,000
+  > This subtracts the whole settlement. The \$100,000 that matured at year-end is already a fund liability, so subtracting it again counts it twice.
+
+The reconciliation subtracts liabilities that the governmental funds leave out. A governmental fund reports claims and judgments only to the extent they have matured, so the \$100,000 due on December 31 is a fund liability and is already reflected in fund balance. The \$400,000 due on March 1, Year 3, is reported only in the government-wide statements, so it is subtracted. The second lawsuit is not recognized on either basis, because a loss is not probable; it is disclosed instead.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-BAR-01058">
+
+Grizzly County reports total governmental fund balances of \$4,000,000 at December 31, Year 2. Additional information about its governmental activities at that date:
+
+| Item | Amount |
+|---|--:|
+| Capital assets, at cost | \$26,000,000 |
+| Accumulated depreciation | 9,000,000 |
+| General obligation bonds payable, at face | 10,000,000 |
+| Unamortized discount on the bonds | 250,000 |
+| Lease liability for office equipment | 1,200,000 |
+| Interest accrued on the bonds, not due until January 1, Year 3 | 150,000 |
+
+What amount should Grizzly report as net position of governmental activities in its December 31, Year 2, government-wide statement of net position?
+
+- \$9,400,000
+  > This subtracts the discount as if it were added to the debt, like a premium. A discount reduces the carrying amount of the bonds, so it is added in the reconciliation.
+- [o] \$9,900,000
+  > \$4,000,000 + \$17,000,000 of capital assets, net - \$9,750,000 of bonds net of the discount - \$1,200,000 lease liability - \$150,000 accrued interest.
+- \$10,050,000
+  > This leaves out the accrued interest. The funds record interest when it is due, but the accrual basis records it as it is incurred, so the \$150,000 is a liability at year-end.
+- \$18,900,000
+  > This adds the capital assets at cost. Net position includes them net of accumulated depreciation, \$26,000,000 - \$9,000,000 = \$17,000,000.
+
+Add capital assets net of accumulated depreciation (\$17,000,000). Subtract the bonds at their carrying amount (\$10,000,000 - \$250,000 = \$9,750,000), the lease liability, and the accrued interest, none of which the funds report. \$4,000,000 + \$17,000,000 - \$9,750,000 - \$1,200,000 - \$150,000 = \$9,900,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-BAR-01059">
+
+Grizzly County's governmental funds report a net change in fund balances of \$2,500,000 for Year 2. Other information about its governmental activities for Year 2:
+
+| Item | Amount |
+|---|--:|
+| Capital outlay reported as expenditures | \$1,800,000 |
+| Depreciation expense | 1,100,000 |
+| Cost of a building demolished during the year, with no proceeds | 900,000 |
+| Accumulated depreciation on the demolished building | 600,000 |
+| Amortization of the premium on general obligation bonds | 50,000 |
+| Increase in interest accrued but not yet due | 20,000 |
+
+What amount should Grizzly report as the change in net position of governmental activities for Year 2?
+
+- \$2,830,000
+  > This subtracts the premium amortization. Amortizing a premium reduces interest expense, so it increases the change in net position.
+- [o] \$2,930,000
+  > \$2,500,000 + \$1,800,000 - \$1,100,000 - \$300,000 book value of the building + \$50,000 premium amortization - \$20,000 accrued interest.
+- \$2,970,000
+  > This adds the increase in accrued interest. Interest that has accrued but is not yet due is an expense the funds did not record, so it is subtracted.
+- \$3,230,000
+  > This leaves out the demolition. The funds recorded nothing, because no resources came in or went out, but government-wide the building's \$300,000 book value is a loss.
+
+The demolition removes a building with a book value of \$900,000 - \$600,000 = \$300,000, a loss the funds never record, so it is subtracted. Capital outlay is added back and depreciation subtracted, the premium amortization is added because it reduces interest expense, and the increase in accrued interest is subtracted. \$2,500,000 + \$1,800,000 - \$1,100,000 - \$300,000 + \$50,000 - \$20,000 = \$2,930,000.
+
+</MultipleChoice>
+
+<MultipleChoice id="MCQ-BAR-01060">
+
+Bear City's fleet fund, an internal service fund, serves only governmental departments. In Year 2 it billed the public safety function \$300,000 and the public works function \$300,000, and its own costs of providing those services were \$640,000. Public safety's expenditures in the governmental funds for Year 2 were \$8,000,000, including the \$300,000 billed by the fleet fund and \$700,000 of capital outlay for police vehicles. Depreciation on public safety's capital assets for Year 2 was \$450,000. There are no other adjustments. What amount should Bear report as public safety expenses in its Year 2 government-wide statement of activities?
+
+- [o] \$7,770,000
+  > \$8,000,000 - \$700,000 capital outlay + \$450,000 depreciation + \$20,000, public safety's half of the fleet fund's \$40,000 loss.
+- \$7,790,000
+  > This charges public safety with the fleet fund's whole \$40,000 loss. The loss is allocated in proportion to the billings, and public safety received half of them.
+- \$8,020,000
+  > This keeps the \$700,000 of capital outlay as an expense and records no depreciation. Government-wide, the vehicles are capitalized, and depreciation is the expense.
+- \$8,470,000
+  > This adds depreciation without removing the \$700,000 of capital outlay. The outlay bought assets, so government-wide it is not an expense.
+
+Start with the funds' \$8,000,000. Remove the \$700,000 of capital outlay and add \$450,000 of depreciation. Then apply the look-back adjustment: the fleet fund billed \$600,000 for services that cost \$640,000, a \$40,000 loss, which means the departments were undercharged. Public safety received half of the billings, so its expenses rise by \$20,000. \$8,000,000 - \$700,000 + \$450,000 + \$20,000 = \$7,770,000.
+
+</MultipleChoice>

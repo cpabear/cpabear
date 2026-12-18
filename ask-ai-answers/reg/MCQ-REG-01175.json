@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01175",
+  "hash": "1ca76fdf7490",
+  "answers": [
+    {
+      "id": "MCQ-REG-01175.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. On a joint return, eligible expenses cannot exceed the lower-earning spouse's earned income, and a spouse with no earnings is treated as earning income only if he or she is a full-time student during at least five calendar months of the year (or is disabled).\n\n**$0.** This is the answer. Tara was enrolled full time for four months, September through December, so she does not count as a student. Her earned income is zero, which limits eligible expenses to zero.\n\n**$350.** This treats Tara as earning $250 for each of her four months of school: $1,000 × 35%. The deemed income applies only to a spouse who counts as a student, which takes full-time enrollment during at least five calendar months. Four months are not enough, so no month is deemed.\n\n**$1,050.** This applies 35% to the $3,000 limit for one child, as if only the dollar limit applied. Eligible expenses also cannot exceed the lower-earning spouse's earned income, and that limit is zero here.\n\n**$1,400.** This applies 35% to all $4,000 paid. It skips both limits: the $3,000 cap for one qualifying individual and the earned income limit.\n\nHad Tara also been enrolled full time in May, she would have had five months and been treated as earning $250 × 5 = $1,250, for a credit of $1,250 × 35% = $437.50. The five-month test is what separates no credit from some credit here. Kyle's wages put the couple's AGI of $85,000 in the 35% range, but a rate does not help when eligible expenses are zero.",
+      "followups": [
+        "What if Tara had been disabled instead of a student?",
+        "What if both spouses were students in the same month?",
+        "How much would Tara be deemed to earn with two children?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01175.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the rule for a spouse who is a full-time student or disabled.\n\nThe idea: on a joint return, eligible care expenses cannot exceed the earned income of the lower-earning spouse, because the credit is for care that lets both spouses work. A couple in which one spouse earns nothing would normally get no credit at all. The law makes an exception when that spouse is in school full time or cannot care for himself or herself, by treating the spouse as earning a set amount.\n\nThe rules:\n\n- For each month the spouse is a full-time student or disabled, he or she is treated as earning $250 with one qualifying individual, or $500 with two or more. These amounts are fixed by statute.\n- A spouse counts as a student only if enrolled full time during at least five calendar months of the year.\n- If both spouses are students or disabled in the same month, only one is treated as earning income for that month.\n- The deemed income only sets the earned income limit. The $3,000 and $6,000 limits and the rate still apply.\n\nApplied to Kyle and Tara: Tara was enrolled full time for four months, so she is not a student under the five-month test and is treated as earning nothing. The earned income limit is zero, so the couple's eligible expenses are zero and the credit is $0, despite the $4,000 they paid.\n\nThe chapter covers this rule in [A Spouse Who Is a Student or Disabled](/reg/taxation-of-individuals/tax-computation-and-credits#a-spouse-who-is-a-student-or-disabled).",
+      "followups": [
+        "What if Tara had worked part time instead?",
+        "How does the rule work for a disabled spouse?",
+        "Would five months of school produce a credit here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01175.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the limits on eligible expenses.** The smallest of the $4,000 paid, the $3,000 limit for one child, and the lower-earning spouse's earned income.\n2. **Find Tara's earned income.** She had no earnings, so check the student exception.\n3. **Apply the five-month test.** Full time from September through December is four calendar months, fewer than five, so she is not treated as a student.\n4. **Set her deemed income.** None: her earned income stays at $0.\n5. **Compute eligible expenses.** The smallest of $4,000, $3,000, and $0 is $0.\n6. **Compute the credit.** $0 × 35% = $0.\n\nThe credit is $0. On the exam, when one spouse has no earnings, count the months of full-time school or disability before anything else.",
+      "followups": [
+        "What if Tara had been a student for ten months?",
+        "What if they had two children instead of one?",
+        "Does Kyle's income affect the earned income limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01175.mcq-explain-choices": 1,
+    "MCQ-REG-01175.mcq-concept": 1,
+    "MCQ-REG-01175.mcq-steps": 1
+  }
+}

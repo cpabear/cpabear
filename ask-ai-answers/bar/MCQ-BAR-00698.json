@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00698",
+  "hash": "460207ec2b9c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00698.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $205,000. Under the temporal method, an expense that uses up a nonmonetary asset takes that asset's historical rate, and expenses paid in cash during the year take the average rate: $36,000 + $65,000 + $104,000 = $205,000.\n\n**$187,200.** This uses the $0.052 average rate for every expense: MXN 3,600,000 × $0.052. That is what translation does. Under remeasurement, insurance and depreciation follow the historical rates of the prepaid insurance and the equipment.\n\n**$192,000.** This remeasures depreciation at the average rate: MXN 1,000,000 × $0.052 = $52,000, plus $36,000 and $104,000. Depreciation follows the equipment's historical rate, $0.065.\n\n**$200,200.** This remeasures insurance at the average rate: MXN 600,000 × $0.052 = $31,200, plus $65,000 and $104,000. The insurance expense uses up prepaid insurance, a nonmonetary asset paid for on October 1, Year 1, so it takes that day's $0.060 rate.\n\n**$205,000.** This is the answer. Insurance: MXN 600,000 × $0.060 = $36,000. Depreciation: MXN 1,000,000 × $0.065 = $65,000. Other operating expenses: MXN 2,000,000 × $0.052 = $104,000.\n\nThe $0.050 year-end rate is there to distract. No expense takes it; it is for monetary items on the balance sheet.",
+      "followups": [
+        "Why does the prepaid insurance keep its Year 1 rate?",
+        "How would cost of goods sold be remeasured here?",
+        "What would translation report for these expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00698.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the temporal method remeasures expenses, which do not all take the average rate.\n\nThe idea: remeasurement aims for what Panda would have reported in dollar books. In dollar books, an expense that uses up an asset is that asset's dollar cost moving to the income statement. Prepaid insurance bought on October 1, Year 1, cost a fixed number of dollars then, and using it up in Year 2 expenses those same dollars. Equipment and depreciation work the same way. Only expenses paid in cash as they occur take the year's rates, approximated by the average.\n\n| Expense | Source | Rate | Dollars |\n|---|---|---|--:|\n| Insurance | Prepaid asset, paid October 1, Year 1 | $0.060 historical | $36,000 |\n| Depreciation | Equipment | $0.065 historical | 65,000 |\n| Other operating expenses | Cash paid evenly in Year 2 | $0.052 average | 104,000 |\n| Total | | | $205,000 |\n\nThis is the income statement side of the monetary and nonmonetary split: a nonmonetary asset keeps its historical rate on the balance sheet, and so does the expense it becomes. Translation would put every expense at the average rate, $187,200, which is why identifying the method matters. See [Remeasurement: The Temporal Method](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#remeasurement-the-temporal-method).",
+      "followups": [
+        "Does amortization of a patent follow a historical rate?",
+        "How is revenue collected in advance remeasured once earned?",
+        "Where is the remeasurement gain or loss reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00698.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the method.** Books in pesos, functional currency the dollar: remeasure with the temporal method.\n2. **Classify each expense by its source.** Insurance uses up prepaid insurance, a nonmonetary asset. Depreciation uses up equipment, also nonmonetary. Other operating expenses were paid in cash evenly during the year.\n3. **Remeasure insurance at the prepaid's rate.** MXN 600,000 × $0.060 = $36,000.\n4. **Remeasure depreciation at the equipment's rate.** MXN 1,000,000 × $0.065 = $65,000.\n5. **Remeasure other expenses at the average rate.** MXN 2,000,000 × $0.052 = $104,000.\n6. **Add.** $36,000 + $65,000 + $104,000 = $205,000.\n\nThe answer is $205,000.\n\nOn the exam, ask of each expense, \"Did this come from an asset on the balance sheet?\" If it did, use that asset's historical rate.",
+      "followups": [
+        "What if the policy had been paid during Year 2?",
+        "How does translation treat depreciation expense?",
+        "Why isn't the year-end rate used for any expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00698.mcq-explain-choices": 1,
+    "MCQ-BAR-00698.mcq-concept": 1,
+    "MCQ-BAR-00698.mcq-steps": 1
+  }
+}

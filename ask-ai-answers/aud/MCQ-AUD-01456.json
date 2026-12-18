@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01456",
+  "hash": "b84382b1c8ca",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01456.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the ERP's billing of confirmed shipments at order prices, dated at shipment. It addresses all three assertions the auditor wants to rely on, directly and precisely, and with effective general IT controls it is efficient to test.\n\n**The sales director's review of sales against budget.** A comparison of totals with budget is broad and imprecise. It would catch only large, sustained errors. A wrong price or a wrong date on individual invoices would rarely move the totals enough to notice. Choosing it mistakes breadth for precision.\n\n**The ERP's billing of confirmed shipments at order prices, dated at shipment.** This is the answer. Billing only confirmed shipments addresses occurrence, billing shipped quantities at order prices addresses accuracy, and dating each invoice at shipment addresses cutoff. It acts on every invoice, and because Kodiak's ITGCs are tested and effective, it may need only one test. One control covers what the auditor needs.\n\n**The billing supervisor's review of unbilled shipments.** This is a sound control, but over a different risk: shipments that were never billed, a completeness risk. It does nothing about invoices for goods not shipped or at the wrong price. Choosing it means not matching the control to the assertion.\n\n**The reconciliation of the subledger to the ledger.** A reconciliation finds differences between two records. A fictitious or mispriced invoice reaches both records the same way, so the two agree. It does not address occurrence, accuracy, or cutoff of individual sales.\n\nThe selection habits: prefer direct and precise controls, prefer controls that cover several assertions at once, and weigh the evidence each would need.",
+      "followups": [
+        "What if Kodiak's ITGCs were not effective?",
+        "Must the auditor also test redundant controls?",
+        "How many tests does a manual control need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01456.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor chooses which controls to test when the matrix shows several.\n\nThe idea: a risk and control matrix often maps more than one control to a risk, and the auditor does not test everything on it. It picks the controls its conclusion will rest on, often called key controls, and picks them for quality and efficiency.\n\nThe rule: under AS 2201, the auditor tests the controls important to its conclusion about whether the controls sufficiently address the assessed risk for each relevant assertion, and need not test redundant controls unless redundancy is itself a control objective. In a financial statement audit the same logic applies to the controls the auditor plans to rely on. Three habits guide the choice: prefer a control that addresses the risk directly and precisely; prefer one that covers several assertions or locations at once; and weigh the evidence each would need, since an automated control backed by effective general IT controls may need only one test while a manual control needs a sample across the period.\n\nApplied to Kodiak: the automated invoicing control addresses occurrence, accuracy, and cutoff on every invoice, and Kodiak's ITGCs are tested and effective. The budget review is imprecise, the unbilled-shipments review addresses completeness, and the reconciliation addresses none of the three. One test of the automated control, with the ITGCs behind it, supports the conclusion.\n\nSee [Choosing the Controls to Test](/aud/internal-control/controls-in-business-processes#choosing-the-controls-to-test).",
+      "followups": [
+        "When would the auditor test a redundant control?",
+        "Why is a budget review considered imprecise?",
+        "Which control would address completeness of revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01456.mcq-explain-choices": 1,
+    "MCQ-AUD-01456.mcq-concept": 1
+  }
+}

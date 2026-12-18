@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00194",
+  "hash": "cc7c2965c31f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00194.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000, Bear's established cash selling price. The note states no interest, so Bear splits it into a sale and a loan, and the cash price is the clearest evidence of what the machine sold for.\n\n**$120,000.** This is the answer. Bear regularly sells the machine for $120,000 in cash, which is what a customer pays without financing. The other $145,200 - $120,000 = $25,200 of the note is interest for two years of credit, earned over the note's life.\n\n**$126,000.** This adds the interest earned from July 1 to December 31, Year 2: $120,000 × 10% × 6/12 = $6,000, so $120,000 + $6,000 = $126,000. That $6,000 is income for Year 2, but it is interest income, not sales revenue.\n\n**$130,000.** This uses the list price. Bear regularly sells the machine for $120,000 in cash, so that is its cash selling price; a list price that customers do not actually pay is not evidence of what the machine sold for.\n\n**$145,200.** This records the note's face amount as revenue. The note includes two years of interest, which is recognized as interest income over time, not as part of the sale.\n\nThe $90,000 cost is there to distract. It goes to cost of goods sold and affects gross profit, $120,000 - $90,000 = $30,000, but not revenue. Bear records:\n\n```journal\nJul 1, Year 2\nDr. Notes receivable[a] 145,200\nCr. Sales revenue[r] 120,000\nCr. Discount on notes receivable[ca] 25,200\n```",
+      "followups": [
+        "How is the note's implicit rate of 10% found?",
+        "How much interest income does Bear report in Year 3?",
+        "What if Bear had no established cash price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00194.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to value a non-interest-bearing note received in a sale when the goods have an established cash price.\n\nThe idea in plain English: a note that states no interest still has interest built into it. A customer who signs a $145,200 note due in two years is paying for the machine and for two years of credit, so Bear has to split the note into a sale and a loan.\n\nThere are two ways to make the split. When the goods have no established cash price, Bear discounts the note at the market rate. When they do have one, the **cash selling price** is the better evidence: it is what the customer would have paid without financing, so it is the revenue, and everything the note adds above it is interest. (The general rule is to use the fair value of the goods or the market value of the note, whichever is more clearly determinable.)\n\nThe rate that discounts the note's payments to the cash price is the **implicit rate**, and it drives interest income under the effective interest method. For Bear:\n\n| Item | Amount |\n|---|---:|\n| Face of the note | $145,200 |\n| Sales revenue, the cash price | 120,000 |\n| Discount, interest over two years | 25,200 |\n\nThe implicit rate is 10%, because $120,000 × 1.10 × 1.10 = $145,200. Year 2 interest income for the half year is $120,000 × 10% × 6/12 = $6,000. The list price plays no part, because customers do not pay it. So revenue is $120,000. See [Using the Cash Price to Value a Note](/far/assets/cash-and-receivables#using-the-cash-price-to-value-a-note).",
+      "followups": [
+        "How is the unamortized discount shown on the balance sheet?",
+        "What if the note bore a market rate of interest?",
+        "Why is the cash price better evidence than discounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00194.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the financing.** The note states no interest and runs two years, so its face amount includes interest. Bear must split it into a sale and a loan.\n2. **Look for an established cash price.** Bear regularly sells the machine for $120,000 in cash. That is the clearest evidence of the sale price.\n3. **Ignore the list price.** $130,000 is not what customers pay, so it is not evidence of value.\n4. **Record revenue at the cash price.** Sales revenue is $120,000.\n5. **Treat the rest as interest.** $145,200 - $120,000 = $25,200 is a discount, earned as interest over the two years at the implicit rate of 10% ($120,000 × 1.10 × 1.10 = $145,200).\n6. **Keep the cost separate.** The $90,000 goes to cost of goods sold.\n\nOn the exam, \"regularly sells for\" signals an established cash price. When you see it, you do not need a present value factor at all.",
+      "followups": [
+        "What is Bear's gross profit on this sale?",
+        "What is the note's carrying amount at December 31, Year 2?",
+        "What if the note were due in one year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00194.mcq-explain-choices": 1,
+    "MCQ-FAR-00194.mcq-concept": 1,
+    "MCQ-FAR-00194.mcq-steps": 1
+  }
+}

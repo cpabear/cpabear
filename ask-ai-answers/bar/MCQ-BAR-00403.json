@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00403",
+  "hash": "c221acd40dd5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00403.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is trade credit from its suppliers. Accounts payable is spontaneous financing: when Polar buys more on credit, it owes its suppliers more, with no new agreement.\n\n**A draw on its revolving bank line.** A bank line provides pre-arranged capacity, but Polar must decide to draw on it, and it pays interest on what it draws. The financing does not appear on its own as purchases rise.\n\n**Commercial paper sold to investors.** Commercial paper must be issued, and only large companies with strong credit ratings can issue it. Each issue is a deliberate financing decision.\n\n**Trade credit from its suppliers.** This is the answer. If purchases rise 20% and Polar keeps paying on the same schedule, its accounts payable rise about 20% too, with no negotiation. Within the discount period, that credit is also free.\n\n**Factoring of its accounts receivable.** Factoring requires an agreement with a factor and charges fees and interest. It can grow with sales only after Polar arranges it, and it finances receivables, not purchases.",
+      "followups": [
+        "When does trade credit stop being free?",
+        "How do I compute the cost of skipping a discount?",
+        "Can Polar lengthen its payables without paying late?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00403.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes accounts payable spontaneous financing.\n\nWhen a company buys on credit, the supplier is in effect lending it the cost of the goods until the bill is paid. That loan grows on its own as purchases grow: buy 20% more on the same terms, pay on the same schedule, and payables rise about 20%, with no application, negotiation, or new contract. Every other source of short-term money needs a decision to arrange it or draw on it.\n\n| Source | How it grows |\n|---|---|\n| Trade credit (accounts payable) | Automatically, with purchases |\n| Bank line or revolving credit | Only when the company draws on it |\n| Commercial paper | Only when the company issues it, and only for large, highly rated companies |\n| Factoring | Only after an agreement with a factor |\n\nTrade credit is also free for a time. Under terms of 2/10, net 30, paying on day 10 costs nothing extra; only after that does skipping the discount turn it into an expensive loan. So the source that grows with Polar's higher purchases automatically is trade credit from its suppliers. See [Managing Payables](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#managing-payables).",
+      "followups": [
+        "Why is paying before day 10 a waste?",
+        "What does stretching payables cost?",
+        "How do larger payables affect the cash conversion cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00403.mcq-explain-choices": 1,
+    "MCQ-BAR-00403.mcq-concept": 1,
+    "MCQ-BAR-00403.mcq-remember": 1
+  }
+}

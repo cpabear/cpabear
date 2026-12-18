@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00154",
+  "hash": "3ef43e4dc3f7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00154.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is resources. Testing an AI tool before teams may use it, and limiting them to the approved version, are policies about one of the firm's technological resources, and technological resources belong to the resources component.\n\n**Resources.** This is the answer. The resources component covers human, technological, and intellectual resources, including those obtained from service providers. The firm sets quality objectives for obtaining, developing, and using its technology appropriately, and a tool that flags the wrong journal entries is a quality risk to those objectives. Testing the tool and allowing only the approved version are the firm's responses to that risk.\n\n**Engagement performance.** This component covers what happens on engagements: direction, supervision, and review, consultation, and resolving differences of opinion. The policies here are set once, at the firm level, and decide which tool every engagement may use. That is a decision about a firm resource, not about how a team carries out its work.\n\n**Information and communication.** This component is about getting quality-related information to the people who need it, inside and outside the firm. Telling teams which version is approved involves some communication, but the policies themselves are about whether the tool is fit to use.\n\n**Monitoring and remediation.** Monitoring checks whether the system as a whole works, mainly through inspections of completed engagements, and fixes what does not. Testing a tool before it is deployed comes before any engagement uses it, so it is a response within the resources component rather than a check on the system after the fact.",
+      "followups": [
+        "What counts as an intellectual resource under SQMS 1?",
+        "Which two components are processes rather than areas?",
+        "How does the engagement partner use firm-approved tools?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00154.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the eight components of a firm's system of quality management under SQMS 1, and how to place a firm policy in the right one.\n\nThink of the components as the parts of the firm a quality system has to cover. Two are processes that run through everything else: the firm's risk assessment process, which sets quality objectives, identifies quality risks, and designs responses, and the monitoring and remediation process, which checks whether the system works and fixes what does not. The other six are the areas in which the firm sets its quality objectives:\n\n| Component | What it covers |\n|---|---|\n| Governance and leadership | A culture that recognizes quality as essential |\n| Relevant ethical requirements | Independence and the other ethical requirements |\n| Acceptance and continuance | Which clients and engagements to take on and keep |\n| Engagement performance | Direction, supervision, and review; consultation; differences of opinion |\n| Resources | Human, technological, and intellectual resources |\n| Information and communication | Getting quality-related information to those who need it |\n\nTo place a policy, ask what it is about. Honeycomb & Hollow's policies are about a piece of technology: whether the AI tool flags the entries it is meant to flag, and which version teams may use. Audit software and analytics or AI tools are technological resources. The firm's quality objective is to obtain, develop, and use them appropriately, the quality risk is a tool that produces unreliable results, and testing and approval respond to that risk.\n\nSo the policies relate most directly to resources. See [Eight Components](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#eight-components).",
+      "followups": [
+        "What quality risks could come from a firm's human resources?",
+        "Does the PCAOB's QC 1000 use the same eight components?",
+        "What does governance and leadership require of firm leaders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00154.mcq-explain-choices": 1,
+    "MCQ-AUD-00154.mcq-concept": 1,
+    "MCQ-AUD-00154.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00502",
+  "hash": "1c70f0fc9eac",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00502.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Collecting substantially all of the price is not probable.\" The stem already gives three of Step 1's five criteria: the parties have approved the contract and are committed to it, each party's rights are identifiable, and the payment terms are identifiable. Collectibility is one of the two left, and it is the only fact offered that touches a criterion.\n\n**Grizzly has not yet paid any part of the price.** Payment is not a criterion. Most contracts are signed before any cash changes hands; a contract can exist before the customer pays anything.\n\n**The price includes a bonus for early delivery.** A bonus is variable consideration. Step 3 deals with it when Polar estimates the transaction price and applies the constraint. It does not keep a contract from existing.\n\n**The deal bundles the equipment with two years of on-site service.** Several promises in one contract are normal. Step 2 sorts them into performance obligations, but bundling has nothing to do with whether there is a contract in the first place.\n\n**Collecting substantially all of the price is not probable.** This is the answer. Step 1 requires that collection of substantially all of the consideration is probable. Until it is, there is no contract for the rest of the model to apply to, and any cash Polar receives is a liability until one of three specified events occurs.\n\nThe three wrong choices share a pattern: each is an ordinary feature of a contract that a later step handles, so each is a sign that a contract exists, not that one is missing.",
+      "followups": [
+        "What happens to cash Polar collects while collection is doubtful?",
+        "What does commercial substance mean for a contract?",
+        "Can an arrangement that fails Step 1 pass it later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00502.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests Step 1, the gate to the whole revenue model. ASC 606 applies only to a contract with a customer, so before asking how much revenue to recognize or when, the seller asks whether there is a contract at all.\n\nThe idea: a contract is worth accounting for under the model only if it creates enforceable rights and the seller expects to be paid for what it delivers. The rule lists five criteria, and all five must be met:\n\n1. The parties have approved the contract and are committed to it.\n2. Each party's rights are identifiable.\n3. The payment terms are identifiable.\n4. The contract has commercial substance.\n5. Collection of substantially all of the consideration is probable.\n\nPolar's contract meets the first three on its face. Of the four facts offered, only doubtful collection touches a criterion. The others are features that the later steps exist to handle:\n\n| Fact | Where it is dealt with |\n|---|---|\n| No payment yet | Nowhere: payment is not a criterion |\n| Bonus for early delivery | Step 3, the transaction price |\n| Equipment bundled with service | Step 2, the performance obligations |\n| Collection not probable | Step 1: no contract |\n\nWhen an arrangement fails Step 1, the seller keeps reassessing it, and any consideration it receives is a liability until one of three specified events occurs. That is why the answer is that collecting substantially all of the price is not probable. See [The Five-Step Model in Brief](/bar/technical-accounting-assets-and-revenue/revenue-recognition#the-five-step-model-in-brief).",
+      "followups": [
+        "How would Step 2 treat the equipment and the service?",
+        "How is the early-delivery bonus estimated?",
+        "Is collectibility reassessed after a contract starts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00502.mcq-explain-choices": 1,
+    "MCQ-BAR-00502.mcq-concept": 1,
+    "MCQ-BAR-00502.mcq-remember": 1
+  }
+}

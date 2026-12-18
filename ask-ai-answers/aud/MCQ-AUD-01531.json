@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01531",
+  "hash": "9fc550dca3f0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01531.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Using risk scores to pick stores for count observation. Prescriptive analytics answer \"What should we do about it?\", and this is the only use that ends in a decision about where to act.\n\n**Summarizing Year 2 count adjustments by store and month.** A summary of what already happened is descriptive analytics. It is useful for planning, and descriptive work is among the most common in audits today, but it recommends nothing.\n\n**Finding out why one store's count adjustments doubled.** Drilling into a change to find its cause is diagnostic analytics, which answers \"Why did it happen?\" The finding might shape the audit, but the analysis itself explains rather than prescribes.\n\n**Estimating each store's likely shrinkage at year-end.** An estimate of what is likely to happen is predictive analytics. This is the closest distractor, because risk scores are themselves predictions. The difference is the next step: a prediction says where shrinkage is likely, while a prescriptive analysis turns it into a course of action.\n\n**Using risk scores to pick stores for count observation.** This is the answer. The risk scores feed a decision about which stores the audit team should visit for the year-end counts, which is a recommendation of what to do. It mirrors the chapter's example of using risk scores by customer segment to decide where revenue testing should concentrate.\n\n| Category | Question it answers | Use at Bear Co. |\n|---|---|---|\n| Descriptive | What happened? | Summarizing count adjustments |\n| Diagnostic | Why did it happen? | Explaining one store's doubling |\n| Predictive | What is likely to happen? | Estimating year-end shrinkage |\n| Prescriptive | What should we do about it? | Choosing stores for count observation |",
+      "followups": [
+        "Which categories are most common in audits today?",
+        "How would predictive analytics help audit an estimate?",
+        "What makes an analysis diagnostic rather than descriptive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01531.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the four categories of data analytics and how to tell them apart.\n\nThe idea: analytics can look back or forward, and they can describe or recommend. Each category answers one question:\n\n- **Descriptive:** What happened?\n- **Diagnostic:** Why did it happen?\n- **Predictive:** What is likely to happen?\n- **Prescriptive:** What should we do about it?\n\nThe key to classifying a procedure is to ask what its output is. A summary is descriptive. An explanation of a change is diagnostic. An estimate of an outcome is predictive. A recommendation or decision is prescriptive.\n\nAt Bear Co., all four uses draw on the same store data, but their outputs differ. Summarizing count adjustments by store and month reports the past. Finding out why one store's adjustments doubled explains the past. Estimating each store's likely shrinkage forecasts an outcome. Using risk scores to pick stores for count observation decides where the audit team should act, so it is prescriptive. Prediction and prescription often work together, since the scores come first and the decision follows, which is why predictive is the tempting wrong answer.\n\nMost audit analytics in use today are descriptive or diagnostic, so prescriptive uses like this one stand out.\n\nSee [Four Categories of Analytics](/aud/audit-evidence-and-procedures/audit-data-analytics#four-categories-of-analytics).",
+      "followups": [
+        "Is modeling expected bad debts predictive or prescriptive?",
+        "How does diagnostic analytics shape the audit response?",
+        "Can one analysis fall into two categories?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01531.mcq-explain-choices": 1,
+    "MCQ-AUD-01531.mcq-concept": 1
+  }
+}

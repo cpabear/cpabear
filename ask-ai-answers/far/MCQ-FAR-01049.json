@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01049",
+  "hash": "2c5304708435",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01049.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,269,000. Stockholders' equity adds the contributed capital and retained earnings, then adjusts for accumulated other comprehensive income (a debit balance reduces equity) and subtracts treasury stock at cost.\n\n**$1,269,000.** This is the answer: preferred stock $100,000 + common stock $300,000 + APIC $450,000 + retained earnings $520,000 = $1,370,000, less the $35,000 accumulated other comprehensive loss and the $66,000 of treasury stock.\n\n**$1,304,000.** This leaves the accumulated other comprehensive loss out: $1,370,000 - $66,000. AOCI is a separate component of equity whether it holds gains or losses. Unrealized losses on AFS debt securities build up there, and a debit balance reduces total equity.\n\n**$1,339,000.** This adds the $35,000 as if AOCI had a credit balance: $1,370,000 + $35,000 - $66,000. The balance comes from unrealized losses, so it is a debit and is subtracted.\n\n**$1,401,000.** This adds the treasury stock: $1,370,000 - $35,000 + $66,000. Treasury stock is the cost of shares the company reacquired. It is deducted from equity, never added.\n\nThe share counts in the table (200,000 authorized, 60,000 issued, and 3,000 in treasury, so 57,000 outstanding) are disclosed for each class of stock but do not change any amount.",
+      "followups": [
+        "How many common shares are outstanding?",
+        "Where would noncontrolling interest appear in equity?",
+        "Is a declared stock dividend a liability or equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01049.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the stockholders' equity section adds up.\n\n**The idea.** Equity is the owners' residual claim: what is left of the assets after the liabilities. It is built from what owners put in (stock and additional paid-in capital), what the company kept (retained earnings), and gains and losses that bypass net income (accumulated other comprehensive income), less what the company spent buying back its own shares (treasury stock).\n\n**The rule.** The equity section typically includes preferred stock and common stock at par, additional paid-in capital, retained earnings, accumulated other comprehensive income, and treasury stock, which is subtracted at cost. AOCI can have a credit or a debit balance; unrealized losses on AFS debt securities produce a debit balance, which reduces equity. The number of shares authorized, issued, and outstanding is disclosed for each class.\n\n**Applied here.**\n\n| Component | Amount |\n|---|---:|\n| Preferred stock | $100,000 |\n| Common stock | 300,000 |\n| Additional paid-in capital | 450,000 |\n| Retained earnings | 520,000 |\n| Accumulated other comprehensive loss | (35,000) |\n| Less: Treasury stock, at cost | (66,000) |\n| Total stockholders' equity | $1,269,000 |\n\nSee [Stockholders' Equity](/far/financial-statement-presentation/balance-sheet#stockholders-equity).",
+      "followups": [
+        "What items make up accumulated other comprehensive income?",
+        "Why is treasury stock subtracted rather than added?",
+        "Is a cash dividend payable part of equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01049.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the paid-in capital.** Preferred $100,000 + common $300,000 + APIC $450,000 = $850,000.\n2. **Add retained earnings.** $850,000 + $520,000 = $1,370,000.\n3. **Subtract the accumulated other comprehensive loss.** It is a debit balance: $1,370,000 - $35,000 = $1,335,000.\n4. **Subtract treasury stock at cost.** $1,335,000 - $66,000 = $1,269,000.\n5. **Leave the share counts out of the total.** They are disclosed, not added.\n\nTotal stockholders' equity is $1,269,000. On the exam, mark the sign of each line before adding: AOCI can go either way, and treasury stock always subtracts.",
+      "followups": [
+        "What if AOCI had a $35,000 credit balance?",
+        "How is the number of outstanding shares found?",
+        "Where are cash dividends payable reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01049.mcq-explain-choices": 1,
+    "MCQ-FAR-01049.mcq-concept": 1,
+    "MCQ-FAR-01049.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01048",
+  "hash": "679f4f166762",
+  "answers": [
+    {
+      "id": "MCQ-REG-01048.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($1,500); long-term. A wash sale disallows the loss, but the loss is added to the basis of the replacement shares and the old shares' holding period tacks on, so the loss is recovered when the new shares are sold.\n\nFirst, the November sale: $7,000 - $10,000 = a $3,000 loss. Kenji bought identical shares 15 days later, inside the 30-day window, so the loss is disallowed and added to the new shares' basis: $7,500 + $3,000 = $10,500.\n\n**($1,500); long-term.** This is the answer. The February sale gives $9,000 - $10,500 = a $1,500 loss. The new shares' holding period includes the time Kenji held the old shares, from March 2022, so the loss is long-term.\n\n**($1,500); short-term.** This gets the basis right but counts only the 2 months from December 5, 2025, to February 10, 2026. In a wash sale, the holding period of the shares sold tacks on to the replacement shares.\n\n**($1,000); long-term.** This gives the new shares the old shares' $10,000 basis: $9,000 - $10,000. The new shares' basis is their own $7,500 cost plus the $3,000 disallowed loss.\n\n**$1,500; short-term.** This ignores the wash sale altogether, using the $7,500 cost as basis ($9,000 - $7,500) and starting the holding period on December 5. That would leave the $3,000 loss lost for good, but the wash sale rule only defers the loss; it does not take it away.\n\nKenji's $85,000 of other income does not affect the answer.",
+      "followups": [
+        "What if Kenji bought the new shares 45 days later?",
+        "Does the wash sale rule apply to gains?",
+        "Would buying call options trigger a wash sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01048.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a wash sale does to the replacement shares. The idea is that a taxpayer should not claim a loss while keeping essentially the same investment. So the Code disallows the loss for now but carries it into the new shares, where it is recovered later.\n\nThe rule: a wash sale occurs when a taxpayer sells stock or securities at a loss and buys substantially identical stock or securities within 30 days before or after the sale, a 61-day window. The loss is disallowed and added to the basis of the replacement shares, and the holding period of the shares sold tacks on to the replacement shares. The rule applies only to losses, and only to stock and securities.\n\nKenji sold Grizzly shares at a $3,000 loss on November 20, 2025, and bought identical shares 15 days later, so the loss was disallowed. His new shares have a basis of $7,500 + $3,000 = $10,500, and their holding period runs back to March 2022. When he sells them for $9,000, he has a $1,500 long-term capital loss. Compared with the $1,500 gain he would have had without the adjustment, the $3,000 disallowed loss is recovered on this sale.\n\nSee [Wash Sales](/reg/property-transactions/gains-and-losses#wash-sales).",
+      "followups": [
+        "How long is the wash sale window?",
+        "Does the wash sale rule apply to bitcoin?",
+        "What if Kenji bought the new shares before selling?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01048.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test the first sale.** $7,000 - $10,000 = a $3,000 loss. Identical shares bought 15 days later, within 30 days, make it a wash sale, so the loss is disallowed.\n2. **Adjust the new shares' basis.** $7,500 cost + $3,000 disallowed loss = $10,500.\n3. **Compute the February result.** $9,000 - $10,500 = ($1,500), a loss.\n4. **Set the holding period.** The old shares' holding period from March 2022 tacks on, so the new shares count as held well over a year: long-term.\n\nThe answer is ($1,500); long-term. On the exam, whenever replacement shares are sold, rebuild their basis and holding period before computing anything.",
+      "followups": [
+        "What if the new shares were sold for $12,000?",
+        "What if Kenji had sold the old shares at a gain?",
+        "Is the $1,500 loss subject to the $3,000 limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01048.mcq-explain-choices": 1,
+    "MCQ-REG-01048.mcq-concept": 1,
+    "MCQ-REG-01048.mcq-steps": 1
+  }
+}

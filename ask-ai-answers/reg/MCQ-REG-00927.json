@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00927",
+  "hash": "e77e04c614d2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00927.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Grizzly Inc. For a reportable transaction, the reasonable cause defense requires three things: adequate disclosure, at least substantial authority, and a reasonable belief that the position is more likely than not to be sustained. Grizzly is the only one with all three.\n\n**Bear Co.** Bear disclosed the transaction, but it had only a reasonable basis. For an ordinary item, disclosure plus a reasonable basis keeps the item out of the understatement. For a reportable transaction, the defense needs at least substantial authority, so Bear falls short.\n\n**Polar Inc.** Polar's position was strong: substantial authority and a reasonable belief that it would more likely than not be sustained. But a reportable transaction must also have been adequately disclosed, and Polar did not disclose it. That failure alone defeats the defense, and failing to disclose a reportable transaction on Form 8886 draws a separate penalty under §6707A.\n\n**Grizzly Inc.** This is the answer. Grizzly disclosed the transaction, had substantial authority, and reasonably believed its position was more likely than not to be sustained. Together with its good faith, that lets it show reasonable cause.\n\n**Panda Industries.** Panda disclosed and had substantial authority, but it did not reasonably believe its position was more likely than not to be sustained. Substantial authority is about 40% on the ladder of standards; the defense for a reportable transaction also asks for a belief above 50%.\n\n| Corporation | Disclosed? | Substantial authority? | Belief more likely than not? |\n|---|---|---|---|\n| Bear | Yes | No | Not stated |\n| Polar | No | Yes | Yes |\n| Grizzly | Yes | Yes | Yes |\n| Panda | Yes | Yes | No |",
+      "followups": [
+        "How does reasonable cause work for an ordinary item?",
+        "Can substantial authority protect a tax shelter item?",
+        "Does reasonable cause excuse the civil fraud penalty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00927.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reasonable cause and good faith defense, and the stricter version that applies to reportable transactions.\n\nThe idea: a taxpayer who tried in good faith to get its tax right should not be penalized just because the IRS disagrees. But reportable transactions, such as listed transactions the IRS has identified as tax avoidance schemes, carry more risk, so a taxpayer has to clear a higher bar to show that relying on its position was reasonable.\n\nThe rule: a taxpayer avoids the accuracy-related penalty by showing reasonable cause for the underpayment and that it acted in good faith. For most items, the IRS looks at the taxpayer's efforts to find the correct tax, the complexity of the issue, and reasonable reliance on a competent tax professional. For a reportable transaction, or a corporation's tax shelter item, the defense requires at least substantial authority and a reasonable belief that the position is more likely than not to be sustained, and a reportable transaction must also have been adequately disclosed.\n\nApplied here: all four corporations acted in good faith, so the question turns on the three added requirements. Bear lacks substantial authority, Polar did not disclose, and Panda lacked the more-likely-than-not belief. Only Grizzly meets all three, so only Grizzly can avoid the penalty through reasonable cause.\n\nThe chapter's section on [Reasonable Cause and Good Faith](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#reasonable-cause-and-good-faith) sets out the defense, and [Disclosing a Position](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#disclosing-a-position) covers Form 8886.",
+      "followups": [
+        "What form discloses a reportable transaction?",
+        "What standard does a preparer need for a tax shelter?",
+        "Is relying on a coworker's advice reasonable cause?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00927.mcq-explain-choices": 1,
+    "MCQ-REG-00927.mcq-concept": 1
+  }
+}

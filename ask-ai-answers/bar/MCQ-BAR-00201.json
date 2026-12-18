@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00201",
+  "hash": "13ada786b367",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00201.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; too high. Forecast error is actual minus forecast: -$20,000, -$30,000, +$10,000, and -$20,000. Mean absolute deviation averages the errors without their signs: ($20,000 + $30,000 + $10,000 + $20,000) ÷ 4 = $20,000. The errors are mostly negative, so actual sales fell short of the forecasts, which ran too high.\n\n**$15,000; too high.** This averages the errors with their signs: -$60,000 ÷ 4 = -$15,000. That measures bias, not accuracy. The third quarter's $10,000 underforecast offsets part of the other misses, so this understates the typical miss.\n\n**$20,000; too high.** This is the answer. MAD is $20,000, and the signed errors average -$15,000: three of the four forecasts exceeded actual sales, and on average the forecasts ran $15,000 a quarter too high.\n\n**$20,000; too low.** The size is right, but the direction is reversed. In three of the four quarters, actual sales were below the forecast, so the forecasts were too high, not too low.\n\n**$80,000; too high.** This is the total of the absolute errors for the four quarters. The mean absolute deviation divides that total by the number of periods, 4.",
+      "followups": [
+        "What would the mean absolute percentage error be here?",
+        "Can a forecast have a small MAD and still be biased?",
+        "How would I compare two forecasting methods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00201.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two measures of past forecast performance. Forecast error is actual minus forecast. Simply averaging the errors does not measure accuracy, because misses above and below cancel out. So two measures do different jobs:\n\n| Measure | Computation | What it shows |\n|---|---|---|\n| Mean absolute deviation (MAD) | Average of the errors without their signs | Accuracy: the typical size of a miss |\n| Bias | Average of the errors with their signs | Direction: whether forecasts lean one way |\n\nFor Panda:\n\n| Quarter | Error (actual - forecast) | Absolute error |\n|---|--:|--:|\n| First | -$20,000 | $20,000 |\n| Second | -30,000 | 30,000 |\n| Third | +10,000 | 10,000 |\n| Fourth | -20,000 | 20,000 |\n| Total | -$60,000 | $80,000 |\n| Average | -$15,000 | $20,000 |\n\nMAD is $20,000. The signed average of -$15,000 means actual sales fell short of the forecasts by $15,000 a quarter on average: the forecasts are biased upward. A consistent lean like this points to a systematic problem, such as an optimistic assumption, and a biased forecast can need correcting even when its MAD is small. See [Measuring Forecast Accuracy](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#measuring-forecast-accuracy).",
+      "followups": [
+        "What might make sales managers forecast too high?",
+        "What if the errors had alternated in sign?",
+        "How is MAPE different from MAD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00201.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute each error, actual minus forecast.** First: $500,000 - $520,000 = -$20,000. Second: $530,000 - $560,000 = -$30,000. Third: $550,000 - $540,000 = +$10,000. Fourth: $570,000 - $590,000 = -$20,000.\n2. **Drop the signs and add.** $20,000 + $30,000 + $10,000 + $20,000 = $80,000.\n3. **Divide by the number of periods.** $80,000 ÷ 4 = $20,000 MAD.\n4. **Keep the signs to find the bias.** -$20,000 - $30,000 + $10,000 - $20,000 = -$60,000, an average of -$15,000.\n5. **Read the direction.** A negative average error means actual sales fell below the forecasts, so the forecasts ran too high.\n\nThe answer is $20,000; too high.\n\nOn the exam, fix the sign convention first. With error defined as actual minus forecast, negative errors mean the forecasts were too high.",
+      "followups": [
+        "What if third-quarter actual sales were $530,000?",
+        "Does a lower MAD always mean a better method?",
+        "How would the bias change without the third quarter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00201.mcq-explain-choices": 1,
+    "MCQ-BAR-00201.mcq-concept": 1,
+    "MCQ-BAR-00201.mcq-steps": 1
+  }
+}

@@ -1,0 +1,267 @@
+/* Journal entry: a small ledger table with no fill. Like chapter tables, it
+   has 1px rules in the text color under the header, after each row, and
+   between columns, with open outer edges. The top rule runs only over the
+   Debit and Credit labels (see "Open corner").
+
+   Width: every journal shares a preferred width (38em, below) and grows
+   past it only when an account name or amount would otherwise wrap, up to
+   the full text column, where text finally wraps. 38em fits 86% of the
+   book's journals; the widest still fits the desktop text column. Journals
+   are centered, like chapter tables wider than half the column. Sizes are in
+   em so the journal follows the reader's text size. */
+
+.journalContainer {
+  --journal-amount-width: 7.5em;
+
+  margin-bottom: 2rem;
+  color: var(--ifm-font-color-base);
+  /* A ledger, so it keeps the interface font rather than the body serif */
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.85em;
+}
+
+.journalGrid {
+  display: grid;
+  width: max-content;
+  min-width: min(38em, 100%);
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* The account column takes the space left over. It may shrink below its
+   longest word, so a journal never overflows the column; see .accountCell. */
+.withDate {
+  grid-template-columns:
+    max-content minmax(0, 1fr)
+    repeat(2, minmax(var(--journal-amount-width), max-content));
+}
+
+.withoutDate {
+  grid-template-columns:
+    minmax(0, 1fr)
+    repeat(2, minmax(var(--journal-amount-width), max-content));
+}
+
+/* Cells and rules */
+.headerDate,
+.headerAccount,
+.headerAmount,
+.dateCell,
+.accountCell,
+.amountCell {
+  padding: 0.45em 0.75em;
+  border-right: 1px solid var(--ifm-font-color-base);
+  border-bottom: 1px solid var(--ifm-font-color-base);
+}
+
+.headerCredit,
+.amountCell.credit {
+  border-right: none;
+}
+
+.headerDate,
+.headerAccount,
+.headerAmount {
+  border-top: 1px solid var(--ifm-font-color-base);
+  font-weight: 600;
+}
+
+/* Open corner: the empty header cells over the date and account columns
+   have no top rule and no line between them, so Debit and Credit read as a
+   header over the amounts. The Debit label keeps the line on its left. The
+   rules stay transparent rather than removed, so the row heights match. */
+.headerDate,
+.headerAccount {
+  border-top-color: transparent;
+}
+
+.headerDate {
+  border-right-color: transparent;
+}
+
+/* Debit and Credit labels sit over the right edge of their amounts */
+.headerAmount {
+  text-align: right;
+}
+
+.dateCell {
+  white-space: nowrap;
+}
+
+/* Long words break, with a hyphen where the browser can, only when an
+   account column is too narrow for them (small phones) */
+.accountCell {
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}
+
+/* Credits are indented under debits */
+.accountCell.isDebitRow {
+  padding-left: 0.75em;
+}
+
+.accountCell.isCreditRow {
+  padding-left: 3.1em;
+}
+
+/* Account type. A faint dotted underline marks an account name that has a
+   type; the type appears just above the name on hover (mouse), on focus
+   (keyboard), or on tap (touch, toggled in index.tsx). The label is a small
+   box on the surface color with the journal's 1px rule, in em so it follows
+   the reader's text size. */
+.account {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  cursor: help;
+  text-decoration-line: underline;
+  text-decoration-style: dotted;
+  text-decoration-thickness: 1px;
+  text-decoration-color: color-mix(
+    in srgb,
+    var(--ifm-font-color-base) 45%,
+    transparent
+  );
+  text-underline-offset: 0.22em;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.account:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.accountType {
+  position: absolute;
+  bottom: calc(100% + 0.35em);
+  left: -0.5em;
+  z-index: 10;
+  padding: 0.2em 0.5em;
+  border: 1px solid var(--ifm-font-color-base);
+  border-radius: 0.3em;
+  background: var(--ifm-background-surface-color);
+  box-shadow: 0 0.15em 0.6em rgb(0 0 0 / 0.12);
+  color: var(--ifm-font-color-base);
+  font-size: 0.92em;
+  font-weight: 450;
+  line-height: 1.35;
+  /* One line, unless a long label would pass the edge of a narrow phone */
+  width: max-content;
+  max-width: min(20em, 75vw);
+  text-decoration: none;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition:
+    opacity 120ms ease,
+    visibility 120ms ease;
+}
+
+/* A line that names several accounts lists each with its type, names in a
+   quieter gray */
+.accountTypeList {
+  display: grid;
+  grid-template-columns: auto auto;
+  column-gap: 0.9em;
+  row-gap: 0.1em;
+  padding: 0.3em 0.6em;
+}
+
+.accountTypeName {
+  color: color-mix(in srgb, var(--ifm-font-color-base) 62%, transparent);
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.account:focus-visible .accountType,
+.account[data-open] .accountType {
+  opacity: 1;
+  visibility: visible;
+}
+
+@media (hover: hover) {
+  .account:hover {
+    text-decoration-color: currentColor;
+  }
+
+  .account:hover .accountType {
+    opacity: 1;
+    visibility: visible;
+  }
+}
+
+.account[data-dismissed] .accountType {
+  opacity: 0;
+  visibility: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .accountType {
+    transition: none;
+  }
+}
+
+.amountCell {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5em;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+/* The dollar sign on the first debit and first credit, kept quiet */
+.currencySymbol {
+  color: color-mix(in srgb, var(--ifm-font-color-base) 40%, transparent);
+}
+
+@media (max-width: 768px) {
+  /* Amount columns shrink toward their numbers, leaving more room for
+     account names on narrow screens */
+  .journalContainer {
+    --journal-amount-width: 5.5em;
+    font-size: 0.8em;
+  }
+
+  /* No date column on small screens */
+  .headerDate,
+  .dateCell {
+    display: none;
+  }
+
+  .withDate {
+    grid-template-columns:
+      minmax(0, 1fr)
+      repeat(2, minmax(var(--journal-amount-width), max-content));
+  }
+
+  /* Tighter cells and a smaller credit indent, so account names keep
+     whole words on narrow phones */
+  .headerAccount,
+  .headerAmount,
+  .accountCell,
+  .amountCell {
+    padding: 0.4em 0.5em;
+  }
+
+  .accountCell.isDebitRow {
+    padding-left: 0.5em;
+  }
+
+  .accountCell.isCreditRow {
+    padding-left: 1.6em;
+  }
+
+  .amountCell {
+    gap: 0.3em;
+  }
+}

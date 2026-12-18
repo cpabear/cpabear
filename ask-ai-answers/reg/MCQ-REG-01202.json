@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01202",
+  "hash": "e314b5c379aa",
+  "answers": [
+    {
+      "id": "MCQ-REG-01202.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $3,000 short-term gain. Shares received as a gift generally take the donor's basis and the donor's holding period, unlike inherited shares, which take their value at death and are always long-term.\n\n**$2,000; long-term.** This is the draft's treatment, and it applies both rules for inherited property: a basis equal to the value at the transfer, $9,000, and an automatic long-term holding period. Uma received the shares as a gift from a living donor, so neither rule applies.\n\n**$2,000; short-term.** This gets the holding period right but still uses the $9,000 value at the date of the gift as basis. The shares were worth more than Vic's $8,000 cost when he gave them, so Uma simply takes his $8,000 basis.\n\n**$3,000; long-term.** This uses the right basis but assumes gifted shares, like inherited ones, are long-term automatically. A donee's holding period includes the donor's, and Vic bought the shares only in March 2026, so the combined holding period is under a year.\n\n**$3,000; short-term.** This is the answer. Basis is $8,000, carried over from Vic, so the gain is $11,000 - $8,000 = $3,000. The holding period runs from Vic's purchase in March 2026 to Uma's sale in December 2026, less than a year, so the gain is short-term.\n\n| | Inherited shares | Gifted shares (worth more than the donor's basis) |\n|---|---|---|\n| Basis | Value at the date of death | Donor's basis |\n| Holding period | Always long-term | Donor's holding period carries over |",
+      "followups": [
+        "What if Vic had bought the shares in 2015?",
+        "What if Uma had inherited the shares instead?",
+        "How does Uma report the sale on Form 8949?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01202.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basis and holding period of shares received as a gift, and how they differ from inherited shares.\n\nThe idea: a gift does not reset the tax clock. The donor's unrealized gain moves to the donee along with the shares, so the donee steps into the donor's shoes, with the same basis and the same holding period. Inheritance works the other way: the decedent's gain disappears, the basis becomes the value at death, and the property is treated as long-term no matter how briefly it was held.\n\nThe rule: gifted shares generally take the donor's basis and holding period. Inherited shares take their fair market value at the date of death and are always long-term. The broker often does not know which rule applies, so the reviewer checks how the taxpayer acquired the shares before accepting the basis or the holding period on the draft.\n\nApplied to Uma: the shares were worth $9,000 when Vic gave them to her, more than his $8,000 cost, so she takes his $8,000 basis, and her gain is $11,000 - $8,000 = $3,000. Her holding period starts when Vic bought the shares in March 2026, so by the December 2026 sale she has held them less than a year, and the gain is short-term. The draft's $2,000 long-term gain applied the inheritance rules to a gift.\n\nSee [Sales Reported on Form 1099-B](/reg/taxation-of-individuals/how-to-review-form-1040#sales-reported-on-form-1099-b).",
+      "followups": [
+        "How would the answer change if Vic had died in May?",
+        "What does a blank basis on Form 1099-B mean?",
+        "When does a reviewer use code B on Form 8949?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01202.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify how Uma acquired the shares.** By gift from Vic, a living donor, so the gift rules apply.\n2. **Find her basis.** The value at the gift, $9,000, exceeds Vic's cost, so she takes his basis of $8,000.\n3. **Compute the gain.** $11,000 - $8,000 = $3,000.\n4. **Find the holding period.** Vic's holding period carries over: March 2026 to December 2026 is less than one year.\n5. **Classify the gain.** Short-term.\n\nThe answer is a $3,000 short-term gain. On the exam, first ask whether shares were inherited or gifted, because that one fact decides both basis and holding period.",
+      "followups": [
+        "What if Uma sold the shares in April 2027?",
+        "What if Vic had bought the shares in 2009?",
+        "What if the broker reported Vic's basis wrongly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01202.mcq-explain-choices": 1,
+    "MCQ-REG-01202.mcq-concept": 1,
+    "MCQ-REG-01202.mcq-steps": 1
+  }
+}

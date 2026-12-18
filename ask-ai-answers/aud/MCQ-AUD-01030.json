@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01030",
+  "hash": "8874921b7745",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01030.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is nothing more, if the discussion adequately informs her as owner. When everyone charged with governance also manages the entity, matters communicated to them as managers need not be repeated to them in their governance role, as long as the auditor is satisfied that the communication adequately informs them.\n\n**Repeat the findings to the owner in a separate governance meeting.** Cub's owner is the only person charged with governance, and she has already heard the findings as chief executive. Telling the same person the same thing again, in a different capacity, adds nothing.\n\n**Nothing more, if the discussion adequately informs her as owner.** This is the answer. AU-C 260 recognizes that in some entities everyone charged with governance is also involved in managing the entity. The one condition is that the auditor be satisfied that the communication with management adequately informs everyone it would otherwise communicate with in a governance capacity, here just the owner.\n\n**Send the findings in writing to Cub's bank, its principal lender.** The required communication is with those charged with governance. A lender is a user of the statements, not part of Cub's governance, and the auditor's findings are confidential. The bank's requirement for audited statements is there to distract; it does not make the bank a recipient of the auditor's communications.\n\n**Ask the owner to appoint an audit committee to receive them.** The standard adapts to the entity's governance structure. It does not require a small entity to create an audit committee so that the auditor has someone else to tell.",
+      "followups": [
+        "What if Cub had a board with outside members?",
+        "Who are those charged with governance in a small company?",
+        "Must the findings still be documented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01030.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests who receives the auditor's communications when the entity's governance and management are the same people.\n\nThe idea: **those charged with governance** are the people responsible for overseeing the entity's strategic direction and accountability, including financial reporting. In a public company that is usually the audit committee; in a small private company it may be the full board, or even the owner who also runs the business. The communication rules adapt to whoever that is.\n\nAU-C 260 addresses three situations about the recipient:\n\n| Situation | Rule |\n|---|---|\n| The auditor communicates with a subgroup, such as an audit committee | Determine whether the governing body as a whole also needs to hear the matter |\n| Everyone charged with governance also manages the entity | A matter communicated to them as managers need not be repeated to them in their governance role, if the auditor is satisfied they are adequately informed |\n| The auditor discusses a matter with management first | Usually sensible, but not when the matter concerns management's competence or integrity |\n\nCub has no board, and its sole owner is also its chief executive, so the second row applies. The engagement partner's discussion with her as chief executive reaches the only person charged with governance. Provided the auditor is satisfied it adequately informs her, nothing more is required, and the bank, as a user of the statements, is not a recipient. See [Who Receives the Communication](/aud/completing-the-audit-and-reporting/communications-with-audit-committees#who-receives-the-communication).",
+      "followups": [
+        "When should a matter go to the full board?",
+        "Why not discuss integrity concerns with management first?",
+        "What if the owner did not manage Cub herself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01030.mcq-explain-choices": 1,
+    "MCQ-AUD-01030.mcq-concept": 1,
+    "MCQ-AUD-01030.mcq-remember": 1
+  }
+}

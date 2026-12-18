@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00151",
+  "hash": "4fd77348abac",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00151.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is AssetTag. A primary key must pass two tests: it must be unique, and it must never be NULL. Only AssetTag passes both.\n\n**AssetTag.** This is the answer. Kodiak gives every asset its own tag when the asset is received, so every record has one and no two share one. The sample rows bear this out: FA-1001 through FA-1004, all different, none missing.\n\n**SerialNumber.** This passes the first test but fails the second. Serial numbers are unique where they exist, but the office furniture set has none, and its row shows NULL. A primary key can never be NULL, because a record with no identifier cannot be referred to. The serial number is still worth keeping as an ordinary field, since it is useful evidence that a recorded asset exists.\n\n**Description.** This fails the uniqueness test: FA-1001 and FA-1003 are both described as Forklift. A description says what kind of asset a record is, not which asset.\n\n**Location.** This fails uniqueness too: several assets can share a location, and assets move. A primary key must identify exactly one record.\n\nThe NULL in the sample rows is the clue to the question. It is there to show that the serial number, which looks like the most official identifier, cannot do the job for every record.",
+      "followups": [
+        "Could SerialNumber be declared UNIQUE despite its NULLs?",
+        "Is AssetTag a natural key or a surrogate key?",
+        "What would happen if two assets got the same tag?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00151.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two requirements of a primary key.\n\nA primary key is the field, or set of fields, whose value identifies exactly one record. That gives it two requirements:\n\n1. **Unique.** No two records may share a value, or a reference to that value could mean either one.\n2. **Never NULL.** Every record must have a value, because a record with no identifier cannot be referred to: nothing else in the database could point to it.\n\nTesting Kodiak's four fields against the rule:\n\n| Field | Unique? | Never NULL? |\n|---|---|---|\n| AssetTag | Yes: each asset gets its own tag | Yes: every asset is tagged on receipt |\n| SerialNumber | Yes, where it exists | No: furniture has none |\n| Description | No: two Forklifts | Yes |\n| Location | No: several assets per place | Yes |\n\nThe trap is SerialNumber, which is unique wherever it appears. But the second requirement applies to every record, and some assets have no serial number, so the field cannot identify all of them. It stays useful as an ordinary field, since a serial number is good evidence that a recorded asset exists.\n\nAssetTag is the only field that passes both tests, so it should be the primary key.",
+      "followups": [
+        "Which data integrity rule does a primary key enforce?",
+        "Could two fields together serve as the primary key?",
+        "Why does the furniture's NULL serial number matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00151.mcq-explain-choices": 1,
+    "MCQ-ISC-00151.mcq-concept": 1,
+    "MCQ-ISC-00151.mcq-remember": 1
+  }
+}

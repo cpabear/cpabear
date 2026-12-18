@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00993",
+  "hash": "034d7753a4c5",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00993.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Its website takes orders in German and ships to addresses in Germany.\" For an organization outside the EU, the GDPR applies when it offers goods or services to people in the EU, and the test is whether it targets them, not whether they can reach it.\n\n**Takes orders in German and ships to Germany.** This is the answer. A site in an EU language with the option to order in that language, and delivery to EU addresses, are the kinds of signs that show an organization is offering goods to people in the EU. With them, the GDPR applies to Kodiak's processing of those customers' data.\n\n**English-language website, priced in dollars, viewable from France.** The mistake is treating accessibility as targeting. Almost any website can be visited from the EU, and nothing here, such as euros, an EU language, or delivery to the EU, is aimed at people there.\n\n**German citizens who live in Texas.** The mistake is looking at citizenship. For an organization outside the EU, what matters is where the people are when they are offered the goods or monitored. Customers in Texas are not people in the EU, whatever their passports say.\n\n**Leather bought from tanneries in Italy.** The mistake is treating any business tie to the EU as enough. Buying from EU suppliers is not offering goods or services to people in the EU; the scope test looks at whom Kodiak sells to or monitors.\n\nThe GDPR has a second route for organizations outside the EU: monitoring the behavior of people in the EU, such as tracking and profiling them online. None of these facts involves monitoring.",
+      "followups": [
+        "What counts as monitoring people's behavior?",
+        "Does the GDPR apply to a company established in Dublin?",
+        "Must Kodiak now designate a representative in the EU?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00993.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The GDPR protects people in the EU, so it reaches organizations elsewhere that deliberately deal with them. An organization that merely exists on the internet, where anyone can find it, is not pulled in.\n\nThe rule: the GDPR applies to processing of personal data by:\n\n- an organization established in the EU, wherever the processing takes place; and\n- an organization outside the EU that offers goods or services to people who are in the EU, or that monitors their behavior there.\n\nTwo points settle most questions about the second branch. First, what matters is where the people are, not their citizenship. Second, a website that people in the EU can visit does not by itself mean the organization offers them goods. Signs that it does include prices in euros, a site in German or French with the option to order in that language, and delivery to EU addresses.\n\nApplied to Kodiak: with no presence in the EU, it is covered only if it offers goods to people there or monitors them. Taking orders in German and shipping to German addresses is offering goods to people in Germany, so that fact alone brings Kodiak's processing of those customers' data under the GDPR. An English site priced in dollars is merely accessible, German citizens in Texas are not in the EU, and buying leather from Italy is not offering anything to people there.\n\nSee [Scope](/isc/regulations-standards-and-frameworks#scope) for more examples of both branches.",
+      "followups": [
+        "Do U.S. servers keep a Dublin company outside the GDPR?",
+        "Is tracking users in Italy for ads monitoring?",
+        "Which articles of the GDPR does the exam cover?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00993.mcq-explain-choices": 1,
+    "MCQ-ISC-00993.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00025",
+  "hash": "a3e38e368c89",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00025.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $115. The child's $2,500 of interest is below the $2,700 kiddie tax threshold, so after the $1,350 standard deduction for a dependent, the rest is taxed at the child's own 10% rate.\n\n**$0.** This gives the child the $16,100 standard deduction for a single filer. A dependent with only unearned income gets a standard deduction of $1,350, so $2,500 - $1,350 = $1,150 is taxable.\n\n**$115.** This is the answer. Taxable income is $2,500 - $1,350 = $1,150, and 10% × $1,150 = $115. Net unearned income, the amount above $2,700, is zero, so none of the interest is taxed at Dana's rate.\n\n**$250.** This taxes all $2,500 at the child's 10% rate: 10% × $2,500 = $250. It leaves out the child's $1,350 standard deduction.\n\n**$368.** This taxes the $1,150 of taxable income at Dana's 32% rate: 32% × $1,150 = $368. The child is 17, so the kiddie tax could apply, but it reaches only unearned income above $2,700, and there is none.\n\nDana's 32% rate is there to distract. With the child's unearned income at or below $2,700, the parent's rate never enters the computation.",
+      "followups": [
+        "What if the child's interest were $4,000?",
+        "Could Dana report the interest on Dana's own return?",
+        "Would the answer change if the child were 19?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00025.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where the kiddie tax starts: only net unearned income, the amount above the threshold, is taxed at the parent's rate.\n\nThe idea: the kiddie tax does not tax all of a child's investment income at the parent's rate. A modest amount keeps the child's own treatment. The first layer is offset by the child's standard deduction, the second is taxed at the child's own rate, and only what lies above both is taxed at the parent's rate.\n\nFor 2026, each of the first two layers is $1,350:\n\n| Layer, 2026 | Child's interest | Treatment | Tax |\n|---|---:|---|---:|\n| First $1,350 | $1,350 | Standard deduction | $0 |\n| Next $1,350 | 1,150 | Child's 10% rate | 115 |\n| Above $2,700 | 0 | Dana's 32% rate | 0 |\n| Total | $2,500 | | $115 |\n\nA dependent whose income is all unearned gets a standard deduction of $1,350, not the $16,100 of a single filer. The child is 17, so the kiddie tax would reach any net unearned income, but there is none. That is why the answer is $115. Keeping a child's investment income at or below $2,700 keeps all of it at the child's own rates. See [Tax on a Child's Unearned Income (Kiddie Tax)](/tcp/individual-compliance-and-tax-planning/#tax-on-a-childs-unearned-income-kiddie-tax).",
+      "followups": [
+        "When does the kiddie tax stop applying as a child ages?",
+        "How would a 529 plan help avoid the kiddie tax?",
+        "Are a child's summer job wages ever taxed at Dana's rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00025.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Standard deduction.** A dependent with only unearned income: $1,350.\n2. **Taxable income.** $2,500 - $1,350 = $1,150.\n3. **Net unearned income.** Unearned income of $2,500 is below the $2,700 threshold, so net unearned income is zero. Nothing is taxed at Dana's rate.\n4. **Tax at the child's rate.** 10% × $1,150 = $115.\n\nAnswer: $115.\n\nBefore reaching for the parent's rate, compare unearned income with the threshold. If it is $2,700 or less for 2026, the kiddie tax computation stops there.",
+      "followups": [
+        "What if the interest had been $3,000?",
+        "Which form would the child file if the kiddie tax applied?",
+        "What are the layer amounts for 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00025.mcq-explain-choices": 1,
+    "MCQ-TCP-00025.mcq-concept": 1,
+    "MCQ-TCP-00025.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00372",
+  "hash": "32d9367a5e1f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00372.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000; $35,000. Alex received nothing but cash and inventory, and inventory cannot take more than Kodiak's basis, so the basis left over has nowhere to go and becomes a loss.\n\n**$0; $60,000.** This gives the inventory all of the $80,000 - $20,000 = $60,000 left after the cash, the way leftover basis goes to other property such as land. Inventory never takes more than the partnership's basis in it, $35,000, so it cannot absorb the extra $25,000.\n\n**$15,000; $45,000.** This gives the inventory its $45,000 FMV and treats the rest, $60,000 - $45,000 = $15,000, as the loss. A partner's basis in distributed inventory is limited to the partnership's $35,000 basis; FMV does not set it.\n\n**$25,000; $35,000.** This is the answer. Cash reduces Alex's basis to $60,000. The inventory takes Kodiak's $35,000 basis. The remaining $60,000 - $35,000 = $25,000 has no other property to go to, and because Alex received only cash and inventory, it is recognized as a loss. The loss is treated as a loss on the sale of his partnership interest, so it is a capital loss.\n\n**$45,000; $35,000.** This gets the inventory right but skips the cash: $80,000 - $35,000 = $45,000. The $20,000 of cash reduces outside basis first, before any basis is assigned to property.\n\nAlex's six years as a partner bear on whether his capital loss is long-term or short-term, not on its amount.",
+      "followups": [
+        "What if Kodiak had also distributed land to Alex?",
+        "Is gain ordinary if Alex later sells the inventory?",
+        "Why can a partner recognize a loss only in this case?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00372.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a partner can recognize a loss on a liquidating distribution.\n\nIn a liquidation, the partner's whole outside basis must be used. Cash comes out first, and unrealized receivables and inventory take the partnership's basis in them, never more, so that the ordinary income built into them is kept. If other property is in the distribution, it absorbs whatever basis remains. If there is none, the leftover basis has nowhere to go, and the partner recognizes it as a loss.\n\nThe rule:\n\n| Partner receives | Leftover basis |\n|---|---|\n| Cash, receivables, and inventory only | Recognized as a capital loss |\n| Any other property as well | Added to the basis of the other property; no loss |\n\nAlex received only cash and inventory:\n\n| Alex's outside basis | Amount |\n|---|---:|\n| Before the distribution | $80,000 |\n| Less cash | (20,000) |\n| Left after cash | $60,000 |\n| To inventory, at Kodiak's basis | (35,000) |\n| Leftover, recognized as a loss | $25,000 |\n\nSo Alex recognizes a $25,000 capital loss and takes the inventory at $35,000. Had Kodiak also distributed land, the $25,000 would have gone into the land's basis instead. See [Liquidating Distributions](/tcp/entity-tax-compliance/partnerships#liquidating-distributions).",
+      "followups": [
+        "Can a nonliquidating distribution ever produce a loss?",
+        "What if Kodiak had distributed receivables instead of inventory?",
+        "What if the cash had exceeded Alex's outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00372.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Subtract the cash.** $80,000 - $20,000 = $60,000. Kodiak has no liabilities, so there is no deemed cash.\n2. **Assign basis to the inventory.** Kodiak's $35,000 basis, no more; the $45,000 FMV does not count.\n3. **Find the leftover basis.** $60,000 - $35,000 = $25,000.\n4. **Look for other property.** Alex received only cash and inventory, so nothing can absorb the leftover basis.\n5. **Recognize the loss.** $25,000, treated as a loss on the sale of his partnership interest: a capital loss.\n6. **Answer in the order asked.** Loss, then the inventory's basis: $25,000; $35,000.\n\nAnswer: $25,000; $35,000.\n\nBefore deciding a liquidation's result, check what kinds of property came out. The same leftover basis is a loss with cash and inventory alone, and extra basis in land with land.",
+      "followups": [
+        "What if the inventory's basis were $70,000?",
+        "What if Alex's outside basis were $50,000?",
+        "What if the cash distributed were $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00372.mcq-explain-choices": 1,
+    "MCQ-TCP-00372.mcq-concept": 1,
+    "MCQ-TCP-00372.mcq-steps": 1
+  }
+}

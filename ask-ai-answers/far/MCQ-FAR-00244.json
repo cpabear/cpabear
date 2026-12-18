@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00244",
+  "hash": "96bf62ede47e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00244.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. Under composite depreciation, no gain or loss is recognized when an individual asset is retired. The difference between the asset's cost and the proceeds goes to accumulated depreciation.\n\n**$0.** This is the answer. The fleet shares one accumulated depreciation account, so Kodiak never tracks a book value for one truck, and there is nothing to measure a gain or loss against. Kodiak removes the truck's $40,000 cost, records the $12,000 of cash, and debits the $28,000 difference to accumulated depreciation:\n\n```journal\nJan 1, Year 3\nDr. Cash[a] 12,000\nDr. Accumulated depreciation[ca] 28,000\nCr. Trucks[a] 40,000\n```\n\n**$10,000.** This depreciates the truck on its own over its four-year life: ($40,000 - $4,000) / 4 = $9,000 a year, so two years leave $40,000 - $18,000 = $22,000, and $22,000 - $12,000 = $10,000. That is individual-asset accounting. Under the composite method, the truck has no separate book value.\n\n**$13,600.** This applies the 18% composite rate to the truck alone for two years: $40,000 × 18% × 2 = $14,400, leaving $25,600, and $25,600 - $12,000 = $13,600. The rate is for the group as a whole; it does not create a book value for one asset.\n\n**$28,000.** This is cost less proceeds, $40,000 - $12,000, with no allowance for depreciation at all. Under the composite method, that $28,000 is the debit to accumulated depreciation, not a loss.\n\nThe truck's own useful life and salvage value are there to distract. Under the composite method, they matter only in setting the group's rate, not in recording one truck's retirement.",
+      "followups": [
+        "How is a composite depreciation rate computed?",
+        "How does composite differ from component depreciation?",
+        "What if the truck had sold for $45,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00244.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **composite (group) depreciation**. The idea: instead of depreciating each truck separately, Kodiak treats the fleet as one asset and depreciates it with a single rate:\n\n- Composite rate = total annual depreciation / total cost\n- Composite life = total depreciable base / total annual depreciation\n\nBecause the whole fleet shares one accumulated depreciation account, no single truck has a book value of its own. Some trucks are retired early and some late, and the method lets those differences even out within the group rather than measuring each one.\n\nThat gives the rule for retirements: **no gain or loss** is recognized when an individual asset is retired. The asset's cost is removed, the proceeds are recorded, and the difference goes to accumulated depreciation.\n\nFor Kodiak's truck:\n\n```journal\nJan 1, Year 3\nDr. Cash[a] 12,000\nDr. Accumulated depreciation[ca] 28,000\nCr. Trucks[a] 40,000\n```\n\nThe truck's early retirement shows up in the group's accumulated depreciation, not as a loss on one truck. So Kodiak reports a loss of $0. See [Component and Composite Depreciation](/far/assets/property-plant-and-equipment#component-and-composite-depreciation).",
+      "followups": [
+        "How is the 18% composite rate derived?",
+        "When would component depreciation be used instead?",
+        "Does composite depreciation track any individual book values?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00244.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method.** Kodiak depreciates the fleet by the composite method, so individual trucks have no book value of their own.\n2. **Apply the rule.** No gain or loss is recognized when one asset in the group is retired.\n3. **Record the retirement.** Remove the truck's $40,000 cost and record the $12,000 of cash. The difference, $40,000 - $12,000 = $28,000, is debited to accumulated depreciation.\n4. **Ignore the truck's own estimates.** Its four-year life and $4,000 salvage value would matter only if Kodiak depreciated it separately.\n\nThe answer is $0.\n\nWhen a question says \"composite\" or \"group\" depreciation and asks for a gain or loss on one asset, the answer is $0. The computations behind the other choices are the trap.",
+      "followups": [
+        "What would the loss be under individual depreciation?",
+        "What journal entry records the fleet's annual depreciation?",
+        "How is composite life computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00244.mcq-explain-choices": 1,
+    "MCQ-FAR-00244.mcq-concept": 1,
+    "MCQ-FAR-00244.mcq-steps": 1
+  }
+}

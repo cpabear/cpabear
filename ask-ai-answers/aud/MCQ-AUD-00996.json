@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00996",
+  "hash": "594e4a5acedb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00996.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an \"in relation to\" opinion; read and consider. The combining statements are supplementary information the firm is engaged to report on, and the statistical section is other information in the annual report.\n\n**Part of the audit opinion; read and consider.** The second half is right, but the first is not. The combining statements break the nonmajor funds column out fund by fund, but they are not part of the basic financial statements, so the opinion on the statements does not cover them. They get a separate \"in relation to\" opinion.\n\n**Limited procedures; read and consider.** Limited procedures apply to RSI, such as the MD&A and the budgetary comparison schedule. The combining statements are not RSI; they are supplementary information the firm is engaged to report on.\n\n**An \"in relation to\" opinion; read and consider.** This is the answer. Under AU-C 725, the firm reports on whether the combining statements are fairly stated, in all material respects, in relation to the basic financial statements as a whole. The statistical section is not RSI and the firm is not engaged to report on it, but it appears in the annual report, so the firm reads it, considers whether it is materially inconsistent with the statements or the firm's knowledge, and gives no opinion.\n\n**An \"in relation to\" opinion; limited procedures.** The first half is right, but the statistical section is not required by the GASB as RSI, so limited procedures do not apply. It is other information.\n\nThe MD&A and the budgetary comparison schedule are RSI, but the question does not ask about them. They are there to make the limited procedures choices look relevant.",
+      "followups": [
+        "What does the firm do about the MD&A and budget schedule?",
+        "Why aren't the combining statements part of the basic statements?",
+        "Where does the report mention the statistical section?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00996.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the parts of a government's annual comprehensive financial report (ACFR) sort into categories. The idea: an ACFR holds the audited statements and all three other categories in one document, and the auditor's work on each part depends on its category.\n\n| ACFR content | Category | Auditor's work |\n|---|---|---|\n| Introductory section: letter of transmittal, organizational chart | Other information | Read and consider |\n| Basic financial statements and notes | Audited | Opinion on the statements |\n| MD&A, budgetary comparison schedules, pension and OPEB schedules | RSI | Limited procedures |\n| Combining and individual fund statements and schedules | Supplementary information | Usually an \"in relation to\" opinion |\n| Statistical section: ten-year trends, demographic and economic data | Other information | Read and consider |\n\nThe combining statements are the item candidates most often misplace. The basic fund statements show all the nonmajor funds together in one column; the combining statements break that column out fund by fund. They are presented with the basic statements but are neither part of them nor RSI.\n\nFor Bear City, the firm is engaged to report on the combining statements for nonmajor governmental funds, so it gives an \"in relation to\" opinion on them. The statistical section, with ten years of tax revenue data, is other information, so the firm reads and considers it. See [Sorting a Government's Annual Comprehensive Financial Report](/aud/completing-the-audit-and-reporting/supplementary-information#sorting-a-governments-annual-comprehensive-financial-report).",
+      "followups": [
+        "Where does the letter of transmittal fit in the ACFR?",
+        "How does the auditor's report describe each category?",
+        "What if a combining statement had revenue in the wrong fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00996.mcq-explain-choices": 1,
+    "MCQ-AUD-00996.mcq-concept": 1,
+    "MCQ-AUD-00996.mcq-remember": 1
+  }
+}

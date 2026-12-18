@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00234",
+  "hash": "da848a0fb16f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00234.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $500,000. Bear Co. owns at least 80% of Cub, so §332 makes the liquidation tax-free, and Bear Co. takes Cub's carryover basis in the assets.\n\n**$0; $500,000.** This is the answer. Under §332, Bear Co. recognizes no gain or loss on its Cub stock, and under §337 Cub recognizes none on distributing its assets to its parent. In exchange for that deferral, Bear Co. takes Cub's $500,000 basis in the assets, so the $900,000 - $500,000 = $400,000 of built-in gain is preserved for later.\n\n**$0; $700,000.** This carries Bear Co.'s stock basis over to the assets. In a §332 liquidation, the parent takes the subsidiary's basis in the assets, and its $700,000 basis in the Cub stock simply disappears.\n\n**$0; $900,000.** This gives Bear Co. an FMV basis, the rule for a shareholder in a taxable liquidation under §331. Because the liquidation is tax-free, the parent takes a carryover basis instead.\n\n**$200,000; $900,000.** This treats the liquidation as taxable to Bear Co. under §331: $900,000 received - $700,000 of stock basis = $200,000, with an FMV basis in the assets. A parent owning at least 80% of the vote and value recognizes no gain or loss.\n\nCub's $50,000 NOL carryforward does not change either amount. It passes to Bear Co. along with Cub's other tax attributes.",
+      "followups": [
+        "What if Bear Co. owned only 70% of Cub?",
+        "What if Cub's assets were worth less than their basis?",
+        "Can Bear Co. use Cub's $50,000 NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00234.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the liquidation of a subsidiary into its parent under **§332**, the main exception to the rule that liquidations are taxable.\n\nIn plain English, when a parent absorbs a subsidiary it controls, the assets are not leaving the corporate group. They move from one corporate pocket to another, so the law treats the move as tax-free and keeps the subsidiary's tax history intact.\n\n| | Taxable liquidation (§331 and §336) | Subsidiary liquidation (§332 and §337) |\n|---|---|---|\n| Applies when | Shareholders are individuals, or a corporate shareholder owns less than 80% | The parent owns at least 80% of the vote and value |\n| Distributing corporation | Gain and loss as if it sold each asset | No gain or loss |\n| Shareholder | Capital gain or loss: FMV received - stock basis | No gain or loss |\n| Shareholder's basis in the assets | FMV | The subsidiary's carryover basis |\n| Tax attributes, such as NOLs and E&P | End with the corporation | Pass to the parent |\n\nBear Co. owns all of Cub, so the right column applies. Bear Co. recognizes $0 and takes Cub's $500,000 basis, along with the $50,000 NOL. Its $700,000 basis in the Cub stock disappears, so the $200,000 by which it exceeds the asset basis is never deducted. See [Liquidating Distributions](/tcp/entity-tax-compliance/c-corporations#liquidating-distributions).",
+      "followups": [
+        "What happens to Cub's E&P after the liquidation?",
+        "When is the $400,000 built-in gain finally taxed?",
+        "Would §332 apply if Bear Co. owned exactly 80%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00234.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for §332.** Bear Co. owns 100% of Cub, at least 80% of the vote and value, so the liquidation is tax-free to both corporations.\n2. **Bear Co.'s gain.** Under §332, none: $0. The $900,000 received and the $700,000 stock basis never enter a gain computation.\n3. **Cub's gain.** Under §337, Cub recognizes none of the $400,000 built-in gain on distributing to its parent.\n4. **Bear Co.'s basis in the assets.** Carryover basis from Cub: $500,000.\n5. **Bear Co.'s stock basis.** The $700,000 disappears with the stock.\n6. **Attributes.** Bear Co. inherits Cub's $50,000 NOL.\n\nAnswer: $0; $500,000.\n\nWhen a parent liquidates an 80%-owned subsidiary, the parent's stock basis is a distractor. Look only at the subsidiary's basis in the assets.",
+      "followups": [
+        "What would the answer be under §331 instead?",
+        "What if Cub's asset basis were $800,000?",
+        "Why does Bear Co. take over Cub's NOL?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00234.mcq-explain-choices": 1,
+    "MCQ-TCP-00234.mcq-concept": 1,
+    "MCQ-TCP-00234.mcq-steps": 1
+  }
+}

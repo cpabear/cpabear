@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00663",
+  "hash": "2acdc22e3753",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00663.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $453,000. Items recognized evenly through the year take the weighted-average rate, but a gain recognized on one date takes that date's rate.\n\n**$453,000.** This is the answer. Income from operations of €1,000,000 - €700,000 = €300,000, at the $1.15 average rate, is $345,000. The €100,000 gain on the land, recognized on October 1, at the $1.08 rate on that date, is $108,000. $345,000 + $108,000 = $453,000.\n\n**$455,000.** This translates the gain at the year-end rate: $345,000 + €100,000 × $1.10 = $345,000 + $110,000 = $455,000. The year-end rate is for assets and liabilities. The gain was recognized on October 1, so it takes the rate on that date.\n\n**$460,000.** This translates the gain at the weighted-average rate along with everything else: €400,000 × $1.15 = $460,000. An average is only a practical stand-in for many items spread through the year. It does not fit a single gain on a single date.\n\n**$480,000.** This translates net income at the January 1 rate: €400,000 × $1.20 = $480,000. Revenues, expenses, gains, and losses take the rates when they are recognized, not the opening rate.",
+      "followups": [
+        "What rate would seasonal revenue take?",
+        "What rate applies to cash received for the land?",
+        "Does a loss on a single date work the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00663.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the rate for revenues, expenses, gains, and losses under the current rate method.\n\nThe rule is the rate on the date each item is recognized. Translating every sale and every expense at its own day's rate is impractical, so a weighted-average rate is allowed as a practical stand-in when items are spread across the period. The average is a shortcut for the rule, not a rule of its own, so it fits only items that occur evenly. It does not fit an item recognized on a single date, such as a gain on the sale of land, which takes the rate on that date. Revenue bunched into one season needs an average weighted to match its timing.\n\nApplied to Grizzly France:\n\n| Item | Euros | When recognized | Rate | Dollars |\n|---|--:|---|---|--:|\n| Revenues less expenses | €300,000 | Evenly during the year | $1.15 average | $345,000 |\n| Gain on sale of land | €100,000 | October 1 | $1.08 | $108,000 |\n| Net income | €400,000 | | | $453,000 |\n\nThe gain takes $1.08 because that is when it happened. Using the average would mix in rates from months when there was no gain at all. That is why $453,000 is the answer and not the $460,000 that one average rate gives.",
+      "followups": [
+        "How is a weighted average built for seasonal sales?",
+        "Why not use the October 1 rate for everything?",
+        "How does the gain flow into retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00663.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items by timing.** Revenues and expenses were recognized evenly; the gain on the land was recognized on October 1.\n2. **Translate the even items at the average rate.** €1,000,000 - €700,000 = €300,000, and €300,000 × $1.15 = $345,000.\n3. **Translate the gain at its own date's rate.** €100,000 × $1.08 = $108,000.\n4. **Add them.** $345,000 + $108,000 = $453,000.\n5. **Set aside the other rates.** The $1.20 January 1 rate and the $1.10 year-end rate do not apply to income items recognized during the year.\n\nThe answer is $453,000.\n\nOn the exam, scan the stem for an item with its own date. A rate given for that date is there to be used for it.",
+      "followups": [
+        "What if the land were sold on January 1?",
+        "How does the gain affect the year's translation adjustment?",
+        "Would revenue earned only in December use the average rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00663.mcq-explain-choices": 1,
+    "MCQ-BAR-00663.mcq-concept": 1,
+    "MCQ-BAR-00663.mcq-steps": 1
+  }
+}

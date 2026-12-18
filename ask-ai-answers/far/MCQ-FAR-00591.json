@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00591",
+  "hash": "87e563a90e63",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00591.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"An unrealized gain on equity securities, taxed when they are sold.\" A deferred tax liability comes from a temporary difference that will increase future taxable income.\n\n**An unrealized gain on equity securities, taxed when they are sold.** This is the answer. Equity securities are measured at fair value through net income, so the gain is book income now. It will be taxable only when Bear sells the securities, so in that later year taxable income will exceed book income: a future taxable amount, which creates a deferred tax liability.\n\n**An accrued lawsuit loss, deductible when the settlement is paid.** The loss is a book expense now and a tax deduction later. That is a future deductible amount, which creates a deferred tax asset.\n\n**Premiums on life insurance on its officers, with Bear as the beneficiary.** Premiums on a policy that names the company as beneficiary are never deductible. That is a permanent difference, which creates no deferred taxes; it only raises the effective tax rate.\n\n**Vacation pay accrued at year-end, deductible when it is paid.** Like the lawsuit loss, this is a book expense now and a tax deduction when paid, a future deductible amount, which creates a deferred tax asset.",
+      "followups": [
+        "How would the deferred tax on this gain be measured?",
+        "Would an AFS debt security gain be treated differently?",
+        "Why do accrued expenses create deferred tax assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00591.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to tell a deferred tax liability from a deferred tax asset, with a permanent difference mixed in.\n\nA temporary difference reverses later, and what it does then decides its type. If it will **increase** future taxable income, a future taxable amount, it creates a deferred tax liability, because tax has been put off to later years. If it will **decrease** future taxable income, a future deductible amount, it creates a deferred tax asset. A permanent difference never reverses and creates neither.\n\n| Item | Books | Tax | Creates |\n|---|---|---|---|\n| Unrealized gain on equity securities | Income now | Taxed when sold | DTL |\n| Accrued lawsuit loss | Expense now | Deducted when paid | DTA |\n| Accrued vacation pay | Expense now | Deducted when paid | DTA |\n| Life insurance premiums, company as beneficiary | Expense now | Never deducted | Neither |\n\nThe equity securities gain is the only item where book income runs ahead of taxable income. When Bear sells the securities, the tax return will pick up income the books reported years earlier, so Bear will pay that tax later. That postponed tax is a deferred tax liability, recorded now. See [Temporary Differences](/far/special-topics-and-transactions/accounting-for-income-taxes#temporary-differences).",
+      "followups": [
+        "Is an installment sale a deferred tax liability too?",
+        "What if the equity securities fell in value instead?",
+        "How is unearned rent classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00591.mcq-explain-choices": 1,
+    "MCQ-FAR-00591.mcq-concept": 1,
+    "MCQ-FAR-00591.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00459",
+  "hash": "7e6ed76a234d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00459.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. When goodwill and another asset of the reporting unit are tested at the same time, the other asset is tested first. The trade name's $200,000 loss lowers the unit's carrying amount to $4,900,000, which exceeds its $4,550,000 fair value by $350,000, less than the $700,000 of goodwill.\n\n**$0.** This compares the unit's fair value with its carrying amount excluding goodwill: $4,900,000 - $700,000 = $4,200,000, which is below the $4,550,000 fair value, so no loss appears. The goodwill test compares fair value with the unit's carrying amount including goodwill.\n\n**$350,000.** This is the answer. The trade name is written down from $700,000 to its $500,000 fair value, a $200,000 loss. The unit's carrying amount becomes $5,100,000 - $200,000 = $4,900,000, and $4,900,000 - $4,550,000 = $350,000 of goodwill impairment, well under the $700,000 cap.\n\n**$550,000.** This runs the goodwill test before the trade name test: $5,100,000 - $4,550,000 = $550,000. That counts the trade name's $200,000 decline in the goodwill loss, and then the trade name would be written down by the same $200,000 again. Testing the other asset first keeps a decline from being recognized twice.\n\n**$700,000.** This writes off all of the goodwill because the unit failed the test. The loss is the amount by which the unit's carrying amount exceeds its fair value, $350,000, and goodwill is only the cap.\n\nBear records both losses, leaving the trade name at $500,000 and goodwill at $350,000:\n\n```journal\nDr. Impairment Loss[lo] 200,000\nDr. Goodwill Impairment Loss[lo] 350,000\nCr. Trade Name[a] 200,000\nCr. Goodwill[a] 350,000\n```",
+      "followups": [
+        "What if the unit's fair value were $4,000,000?",
+        "Can the trade name's write-down be reversed later?",
+        "Would the qualitative assessment have changed the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00459.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how the goodwill test interacts with the test of another indefinite-lived asset in the same reporting unit.\n\nThe idea: each asset is tested at its own level. A trade name can be valued on its own, so it is tested by itself. Goodwill cannot, so it is tested through the reporting unit as a whole. If the unit test ran first, any drop in the trade name's value would show up in the unit's shortfall and be charged to goodwill, and then the trade name test would charge the same drop again. Testing the other asset first prevents that double count.\n\nThe rules:\n\n| Test | Level | Loss |\n|---|---|---|\n| Indefinite-lived intangible | Individual asset | Carrying amount - fair value, if positive |\n| Goodwill | Reporting unit, carrying amount including goodwill | Carrying amount - fair value, capped at goodwill |\n\nWhen other assets of the unit are tested at the same time as goodwill, they are tested first (ASC 350-20-35-31), and any impairment lowers the unit's carrying amount before the goodwill test runs.\n\nFor Bear Co.:\n\n1. Trade name: $700,000 - $500,000 = $200,000 loss.\n2. Unit carrying amount: $5,100,000 - $200,000 = $4,900,000.\n3. Goodwill: $4,900,000 - $4,550,000 = $350,000, below the $700,000 cap.\n\nTotal impairment is $550,000, split $200,000 to the trade name and $350,000 to goodwill. Testing goodwill first would have produced $750,000 in all. That is why the goodwill loss is $350,000. See [Example 2: Shortfall Exceeds Goodwill](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#example-2-shortfall-exceeds-goodwill).",
+      "followups": [
+        "Why can't goodwill be tested at the individual asset level?",
+        "How are the two losses presented in the income statement?",
+        "What if the trade name were a finite-lived intangible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00459.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Set the order.** The trade name and goodwill are tested on the same date, so the trade name goes first.\n2. **Test the trade name.** $700,000 carrying amount - $500,000 fair value = $200,000 impairment loss. Its new carrying amount is $500,000.\n3. **Update the unit's carrying amount.** $5,100,000 - $200,000 = $4,900,000, still including the $700,000 of goodwill.\n4. **Compare with the unit's fair value.** $4,900,000 - $4,550,000 = $350,000 shortfall.\n5. **Apply the cap.** The loss is the smaller of the $350,000 shortfall and the $700,000 of goodwill: $350,000. Goodwill falls to $350,000.\n\nThe answer is $350,000.\n\nOn the exam, when a stem gives fair values for both a reporting unit and an asset inside it, write down the asset first, then run the goodwill test on the reduced carrying amount.",
+      "followups": [
+        "What total impairment loss does Bear report this year?",
+        "What if the trade name's fair value were $800,000?",
+        "What is the reporting unit's carrying amount after both tests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00459.mcq-explain-choices": 2,
+    "MCQ-BAR-00459.mcq-concept": 2,
+    "MCQ-BAR-00459.mcq-steps": 2
+  }
+}

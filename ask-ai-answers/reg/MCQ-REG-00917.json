@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00917",
+  "hash": "12b31997df31",
+  "answers": [
+    {
+      "id": "MCQ-REG-00917.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"She may be licensed by reciprocity based on her experience.\" A CPA who moves her principal place of business needs a license from the new state, and the UAA approach gives her a route even when her original qualifications are not substantially equivalent.\n\n**Licensed by reciprocity based on her experience.** This is the answer. Under reciprocity, the new board licenses a CPA on the strength of the license she already holds. Besides substantial equivalence, many states, following the UAA, accept four years of experience within the ten years before the application. Quinn has six years, all within that window.\n\n**Must earn more semester hours.** This treats substantial equivalence as the only door. When the education behind the license falls short, the experience route still lets the board license her without more courses.\n\n**Must retake the CPA Exam.** Reciprocity rests on the license she holds, and a licensed CPA who moves does not retake the exam. The board's finding about her education does not change that.\n\n**May keep practicing in State B on her State A license.** The practice privilege covers practice only in states other than the CPA's principal place of business. Quinn's is now State B, so the privilege does not reach her work there, and she needs a State B license.\n\nHer job in Panda Industries' tax department, rather than in a CPA firm, does not change the analysis: to keep practicing as a CPA in State B, she needs that state's license.\n\nOnce licensed in State B, she may keep her State A license or let it lapse. Either way, she can serve clients in State A under its practice privilege, because her principal place of business is now in State B.",
+      "followups": [
+        "What if Quinn had been licensed for only two years?",
+        "Can Quinn let her State A license lapse?",
+        "Does the practice privilege require notice or fees?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00917.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a CPA must do when she moves her practice to another state, and how reciprocity works.\n\nThe idea: mobility is for crossing a state line to serve a client, not for moving. The state where a CPA has her principal place of business expects her to hold its own license. Reciprocity makes getting that license practical: the new board builds on the license she already has rather than starting her over.\n\nThe rule: the UAA ties mobility to the CPA's principal place of business, the office location she designates as her main place of practice, and the privilege covers practice only in other states. A CPA who relocates her principal place of business must get a license from the new state's board. The usual route is reciprocity: the board grants a license on the strength of the one she holds, without a new exam. It looks at whether her education, examination, and experience are substantially equivalent to its own requirements, and many states, following the UAA, also accept four years of experience within the ten years before the application.\n\nApplied to Quinn: her principal place of business is now State B, so she cannot practice there on mobility. State B's board finds her education not substantially equivalent, but its rules follow the UAA, and her six years of experience exceed the four-year alternative. She may be licensed by reciprocity without more education and without retaking the exam.\n\nThe rules and an example of a CPA moving from State A to State B are in [Moving to Another State](/reg/ethics-and-federal-tax-procedures/licensing-and-disciplinary-systems#moving-to-another-state).",
+      "followups": [
+        "What counts as a principal place of business?",
+        "Can Quinn still serve clients back in State A?",
+        "Does each state set its own deadline to apply?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00917.mcq-explain-choices": 1,
+    "MCQ-REG-00917.mcq-concept": 1
+  }
+}

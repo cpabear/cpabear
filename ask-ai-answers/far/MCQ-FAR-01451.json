@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01451",
+  "hash": "58e1bd9a9b9d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01451.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $80,000. Income summary collects every revenue, expense, gain, and loss account, and each contra-revenue account, so its balance before it is closed equals net income. Dividends and permanent accounts never pass through it.\n\n**$60,000.** This also closes dividends to income summary: $80,000 - $20,000. Dividends are temporary, but they are distributions to owners, not part of income, so they are closed directly to retained earnings.\n\n**$77,000.** This leaves out the $3,000 of interest income, perhaps because Grizzly reports it as other income, outside operations. Every income statement account is temporary and is closed, wherever it appears on the statement.\n\n**$80,000.** Closing sales revenue ($400,000) and interest income ($3,000) puts $403,000 of credits in income summary. Closing sales discounts ($5,000), cost of goods sold ($240,000), operating expenses ($70,000), and the loss ($8,000) puts in $323,000 of debits. The credit balance is $403,000 - $323,000 = $80,000, the year's net income.\n\n**$85,000.** This leaves out sales discounts. A contra-revenue account has a debit balance and is temporary too: closing it puts a $5,000 debit in income summary, which reduces the balance.\n\nAccumulated depreciation ($90,000) is a permanent balance sheet account, so it carries into Year 3 and is not closed.",
+      "followups": [
+        "What entry closes income summary to retained earnings?",
+        "How are dividends closed at year-end?",
+        "Which accounts appear in the post-closing trial balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01451.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests closing entries: which accounts are closed, and where. Revenue, expense, gain, and loss accounts measure one year's performance, so each must start the next year at zero. They are temporary accounts. Balance sheet accounts carry forward from year to year; they are permanent.\n\nThe rule: closing entries debit each revenue and gain account for its balance and credit each expense, loss, and contra-revenue account for its balance. When a company uses income summary, the other side of those entries goes there, so its balance after closing equals net income, and it is then closed to retained earnings. Dividends are temporary too, but they are closed directly to retained earnings, never through income summary, because they are distributions to owners, not part of income. Permanent accounts, including contra accounts such as accumulated depreciation, are not closed.\n\nApplied to Grizzly: income summary receives credits of $400,000 + $3,000 = $403,000 and debits of $5,000 + $240,000 + $70,000 + $8,000 = $323,000, for a credit balance of $80,000. The $20,000 of dividends goes straight to retained earnings, and the $90,000 of accumulated depreciation stays open.\n\nThe chapter's section on [Closing Entries](/far/accounting-basics/types-of-accounts#closing-entries) walks through a full example.",
+      "followups": [
+        "What if income summary had a debit balance?",
+        "Why is treasury stock not closed at year-end?",
+        "How do closing entries change retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01451.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the credit-balance temporary accounts.** Sales revenue of $400,000 + interest income of $3,000 = $403,000.\n2. **Total the debit-balance accounts that close to income summary.** Sales discounts of $5,000 + cost of goods sold of $240,000 + operating expenses of $70,000 + the loss of $8,000 = $323,000.\n3. **Net them.** $403,000 - $323,000 = $80,000, a credit balance.\n4. **Leave out dividends.** The $20,000 closes directly to retained earnings, not to income summary.\n5. **Leave out permanent accounts.** Accumulated depreciation is a balance sheet account and is not closed.\n\nThe answer is $80,000. On the exam, income summary's balance before it is closed equals net income, so compute net income from the income statement accounts and keep dividends out of it.",
+      "followups": [
+        "What if Grizzly did not use an income summary account?",
+        "What if Grizzly had a net loss instead?",
+        "How much did retained earnings change in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01451.mcq-explain-choices": 1,
+    "MCQ-FAR-01451.mcq-concept": 1,
+    "MCQ-FAR-01451.mcq-steps": 1
+  }
+}

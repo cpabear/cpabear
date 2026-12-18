@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00706",
+  "hash": "1fbfc15f55fd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00706.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. A mortgage the buyer assumes is not a payment when it does not exceed basis, so it comes out of the contract price, which raises the gross profit percentage to 75%.\n\n**$40,000.** This subtracts the mortgage from gross profit as well as from the contract price: ($300,000 - $100,000) ÷ $400,000 = 50%, and 50% × $80,000 = $40,000. Gross profit is the selling price less basis; only the contract price excludes the mortgage.\n\n**$48,000.** This divides the $300,000 gross profit by the $500,000 selling price, a 60% percentage, and applies it to the $80,000: $48,000. The contract price excludes a mortgage the buyer assumes, so the percentage is $300,000 ÷ $400,000 = 75%.\n\n**$60,000.** This is the answer. Gross profit is $500,000 - $200,000 = $300,000. The $100,000 mortgage does not exceed Kai's $200,000 basis, so it is not a payment, and the contract price is $500,000 - $100,000 = $400,000. The gross profit percentage is 75%, and Kai recognizes 75% × $80,000 = $60,000 in 2027.\n\n**$108,000.** This treats the assumed mortgage as a payment received at closing and uses the selling price: 60% × ($100,000 + $80,000) = $108,000. A mortgage the buyer assumes is a payment only to the extent it exceeds the seller's basis.\n\nKai will recognize 75% of each later $80,000 installment, $60,000 a year, for $300,000 in all, which equals the gross profit.",
+      "followups": [
+        "What if the mortgage had been $250,000?",
+        "Why isn't the assumed mortgage treated as cash received?",
+        "How much gain will Kai recognize in 2028?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00706.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a mortgage the buyer assumes fits into the installment method.\n\nIn plain English, when a buyer takes over the seller's mortgage, the seller is relieved of a debt but receives no cash for that part of the price. The installment method treats that relief as a recovery of basis, not as a payment, as long as the mortgage does not exceed basis. So the mortgage comes out of the contract price, the total the seller will actually collect, and the whole gross profit is spread over the cash payments.\n\nThe rules:\n\n1. **Gross profit** = selling price - adjusted basis (- selling expenses). The mortgage does not reduce it.\n2. **Contract price** = selling price - mortgage assumed (+ any excess of mortgage over basis).\n3. A mortgage assumed is **not a payment**, except for any part that exceeds basis.\n\nKai's sale:\n\n| Item | Amount |\n|---|---:|\n| Gross profit ($500,000 - $200,000) | $300,000 |\n| Contract price ($500,000 - $100,000) | $400,000 |\n| Gross profit percentage | 75% |\n| 2027 payment (cash at closing) | $80,000 |\n| 2027 gain | $60,000 |\n\nThe cash Kai will collect is $80,000 + $320,000 = $400,000, and 75% of it is $300,000, the full gross profit. That is why the answer is $60,000. See [Installment Sale with a Mortgage](/tcp/property-transactions/gains-and-losses-on-asset-disposition#installment-sale-with-a-mortgage).",
+      "followups": [
+        "What happens when the mortgage exceeds basis?",
+        "Do selling expenses change the contract price?",
+        "How is the interest on Kai's note taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00706.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute gross profit.** $500,000 - $200,000 = $300,000. No selling expenses.\n2. **Compare the mortgage with basis.** $100,000 does not exceed $200,000, so none of it is a payment.\n3. **Compute the contract price.** $500,000 - $100,000 = $400,000.\n4. **Compute the gross profit percentage.** $300,000 ÷ $400,000 = 75%.\n5. **Find the 2027 payments.** The $80,000 at closing. The note's installments start in 2028.\n6. **Compute the 2027 gain.** 75% × $80,000 = $60,000.\n\nAnswer: $60,000.\n\nThe mortgage appears in only one formula, the contract price. If a choice comes from subtracting it from gross profit too, or from adding it to payments, it is a distractor.",
+      "followups": [
+        "What if Kai elected out of the installment method?",
+        "What if there were $20,000 of selling expenses?",
+        "Would the answer change if the land were business property?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00706.mcq-explain-choices": 1,
+    "MCQ-TCP-00706.mcq-concept": 1,
+    "MCQ-TCP-00706.mcq-steps": 1
+  }
+}

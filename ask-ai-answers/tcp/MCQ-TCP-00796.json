@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00796",
+  "hash": "5977a89c3554",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00796.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0; $0. For §267, the partner rule gives Priya 55% of Grizzly, so her loss on the land is disallowed. For §1239, control is measured without the partner rule, so she owns only 20%, and her gain on the building stays §1231 gain.\n\n**$0; $0.** This is the answer. Priya owns Grizzly stock directly, so for §267 she is also treated as owning the 35% owned by Kendall, her partner: 20% + 35% = 55%, and the $30,000 loss on the land is disallowed. Section 1239 uses the §267(c) rules other than the partner rule, so for it she owns 20%, Grizzly is not her controlled entity, and none of the $100,000 gain is ordinary.\n\n**$0; $60,000.** This treats the depreciation as recaptured. A building depreciated straight-line has no §1250 recapture, so for an individual the $60,000 is unrecaptured §1250 gain, still part of the §1231 gain.\n\n**$0; $100,000.** This uses the partner rule for §1239 as well as §267. Control under §1239 is measured without the partner rule, so Priya's 20% does not make Grizzly her controlled entity.\n\n**$30,000; $0.** This ignores the partner rule for §267. Because Priya owns Grizzly stock herself, she is treated as owning her partner's stock, 55% in all, so the loss is disallowed.\n\nThe same buyer can be related to Priya for one rule and not the other, because the two rules count ownership differently.",
+      "followups": [
+        "What if Kendall were Priya's sister instead of her partner?",
+        "Can Grizzly use Priya's disallowed land loss later?",
+        "How is Priya's $100,000 gain on the building taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00796.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one difference between how §267 and §1239 count ownership: the partner rule.\n\nIn plain English, §267 casts a wide net when it asks whether a seller is related to a corporation. If the seller owns any of the stock directly, it also counts the stock her business partners own. Section 1239 borrows §267's attribution rules for measuring control but drops the partner rule, so a partner's shares do not count.\n\n| | §267 (loss disallowance) | §1239 (ordinary gain) |\n|---|---|---|\n| Family attribution | Yes | Yes |\n| Entity attribution | Yes | Yes |\n| Partner rule | Yes | No |\n| Priya's ownership of Grizzly | 20% + 35% = 55% | 20% |\n| Related? | Yes | No |\n\nApplied to the two assets:\n\n- **Land, $30,000 loss:** §267 applies, so the loss is disallowed. Priya deducts $0.\n- **Building, $100,000 gain:** §1239 does not apply, so the gain keeps its normal character. A straight-line building has no §1250 recapture for an individual, so the whole $100,000 is §1231 gain, of which $60,000 is unrecaptured §1250 gain. Ordinary income is $0.\n\nSo the answer is $0; $0. See [Related Persons Under §1239](/tcp/property-transactions/related-party-transactions#related-persons-under-1239).",
+      "followups": [
+        "Does entity attribution count for §1239 control?",
+        "What if Priya's son owned Kendall's 35%?",
+        "What basis does Grizzly take in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00796.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure Priya's ownership for §267.** 20% directly. She owns stock herself, so the partner rule adds Kendall's 35%: 55%.\n2. **Apply §267 to the land.** 55% is more than 50%, so Priya and Grizzly are related, and the $30,000 loss is disallowed. Deductible loss: $0.\n3. **Measure Priya's ownership for §1239.** Use the §267(c) rules without the partner rule: 20%. Kodiak owns no Grizzly stock, so there is no entity attribution to add.\n4. **Apply §1239 to the building.** 20% is not more than 50%, so Grizzly is not her controlled entity, and §1239 does not apply.\n5. **Characterize the building's gain normally.** Straight-line depreciation on a building leaves no §1250 recapture, so the $100,000 is §1231 gain, $60,000 of it unrecaptured §1250 gain. Ordinary income: $0.\n6. **Answer in the order asked.** $0; $0.\n\nWhen a question names a business partner who owns stock, count ownership twice: once with the partner rule for §267, and once without it for §1239.",
+      "followups": [
+        "What if Priya owned 30% of Grizzly directly?",
+        "Would Kendall's shares count if Priya owned no Grizzly stock?",
+        "What part of the gain is unrecaptured §1250 gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00796.mcq-explain-choices": 1,
+    "MCQ-TCP-00796.mcq-concept": 1,
+    "MCQ-TCP-00796.mcq-steps": 1
+  }
+}

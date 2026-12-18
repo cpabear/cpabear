@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00803",
+  "hash": "eb0f47fd7082",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00803.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the spouse of an investor that owns 12% of Polar's voting stock. A 12% holder is a principal owner, and the immediate family of a principal owner are related parties, because family members may influence or be influenced by the owner.\n\n**The brother of a 6% investor.** A principal owner holds more than 10% of the voting interests. A 6% holder is not one, so the holder's family members are not related parties on that account.\n\n**The spouse of a 12% investor.** This is the answer. 12% is more than 10%, so the investor is a principal owner, and the spouse is immediate family.\n\n**A distributor that sells 45% of Polar's products.** Heavy dependence on one distributor is a concentration, not a related party relationship. Nothing suggests the distributor can influence Polar's policies.\n\n**A supplier that employs the cousin of a warehouse clerk.** A warehouse clerk is neither management nor a principal owner, so the clerk's family ties do not make the supplier a related party.",
+      "followups": [
+        "Is the 12% investor itself a related party?",
+        "Are the families of officers related parties too?",
+        "What if the 6% investor also sat on the board?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00803.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two parts of ASC 850's definition together: principal owners and immediate families.\n\nRelated parties include principal owners, those owning more than 10% of the voting interests, and their immediate families; management and their immediate families; affiliates and equity method investees; trusts for the benefit of employees managed by management; and any other party that can significantly influence the entity's policies. Family members are included because they may influence or be influenced by the owner or manager.\n\nSo a family tie makes someone a related party only through a person who already is one:\n\n| Person | Link to Polar | Related? |\n|---|---|---|\n| Spouse of a 12% investor | Family of a principal owner (over 10%) | Yes |\n| Brother of a 6% investor | Family of a holder below the threshold | No |\n| A supplier employing a clerk's cousin | Family of an employee who is not management | No |\n| Distributor selling 45% of output | Concentration, not influence | No |\n\nThe spouse of the 12% investor is the related party. The others may matter a great deal to Polar, but importance alone does not make a party related. See [Who Is a Related Party](/aud/auditing-specific-accounts-and-transactions/auditing-related-parties#who-is-a-related-party).",
+      "followups": [
+        "What must Polar disclose about transactions with the spouse?",
+        "Can a large customer ever become a related party?",
+        "Which records show who owns more than 10%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00803.mcq-explain-choices": 1,
+    "MCQ-AUD-00803.mcq-concept": 1,
+    "MCQ-AUD-00803.mcq-remember": 1
+  }
+}

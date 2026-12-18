@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00724",
+  "hash": "725dccdafb34",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00724.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a production line idle since March because demand collapsed. An idle asset group, and the drop in demand behind it, suggests the assets may not recover their carrying amount, so the auditor evaluates management's impairment test as an accounting estimate.\n\n**Fully depreciated equipment still in regular use.** Fully depreciated equipment has no carrying amount left to impair. Its continued use may suggest that useful lives were too short, a depreciation question rather than an impairment one.\n\n**A rise in the market value of land held for a future plant.** Impairment indicators point to a decline in value. A higher market value gives no reason to doubt that the land's carrying amount can be recovered; the indicator is a significant drop in market value.\n\n**A production line idle since March because demand collapsed.** This is the answer. Idle plant is one of the chapter's impairment indicators, and the collapse in demand explains why the line is idle and casts doubt on the cash flows it can generate. The auditor evaluates management's test, including its forecasts and other significant assumptions.\n\n**A new warehouse built during the year within its approved budget.** A new asset completed within budget shows no sign of a decline in value. The auditor vouches the addition, but nothing calls for an impairment test.",
+      "followups": [
+        "How does the auditor evaluate management's impairment test?",
+        "What other facts count as impairment indicators?",
+        "What does fully depreciated equipment in use suggest instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00724.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when impairment comes into the PP&E audit. The auditor first considers whether impairment indicators exist, such as:\n\n- Idle plants\n- A significant drop in an asset's market value\n- Operating losses tied to a group of assets\n\nEach suggests that an asset's carrying amount may not be recoverable. When an indicator is present, the auditor evaluates management's impairment test as an accounting estimate: whether management ran the right test, whether its forecasts are credible against approved budgets, recent results, and management's plans, and whether its fair value is supported.\n\nThe common thread is a decline in value. Facts that point upward, or that say something about depreciation instead, are not indicators. Applied to Panda's four facts:\n\n- **The idle production line** is an indicator: idle plant, caused by a collapse in demand.\n- **Fully depreciated equipment in use** has nothing left to impair; it hints that useful lives were too short.\n- **A rise in the land's market value** points the wrong way.\n- **A new warehouse built within budget** shows no sign of decline.\n\nSo the idle line is what leads the auditor to evaluate management's impairment test. See [Impairment, Cutoff, and Disclosure](/aud/auditing-specific-accounts-and-transactions/auditing-property-plant-and-equipment#impairment-cutoff-and-disclosure).",
+      "followups": [
+        "What are the two steps of the impairment test?",
+        "How would the auditor judge management's cash flow forecasts?",
+        "What if management plans to close the idle line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00724.mcq-explain-choices": 1,
+    "MCQ-AUD-00724.mcq-concept": 1,
+    "MCQ-AUD-00724.mcq-remember": 1
+  }
+}

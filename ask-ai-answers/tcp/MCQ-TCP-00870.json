@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00870",
+  "hash": "033f3750d42e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00870.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $27,000 taxable and $9,000 of basis carried forward. Under the pro rata rule of §408(d)(2), all of Shawn's traditional, SEP, and SIMPLE IRAs are treated as one account, so each dollar converted carries the same share of basis.\n\nShawn's basis is $12,000, from two $6,000 nondeductible contributions. The basis share is the basis divided by the December 31 balance plus the year's conversions: $12,000 ÷ ($90,000 + $30,000) = 10%.\n\n**$18,000; $0.** This takes all the basis out first: $30,000 - $12,000. A conversion cannot pick its basis; the pro rata rule spreads basis over every dollar in Shawn's IRAs.\n\n**$27,000; $9,000.** This is the answer. 10% of $30,000, or $3,000, is nontaxable, so $27,000 is taxable, and $12,000 - $3,000 = $9,000 of basis remains for later conversions or distributions.\n\n**$28,500; $4,500.** This counts only the 2026 contribution as basis: $6,000 ÷ $120,000 = 5%, so $1,500 is nontaxable. Basis from the 2025 contribution is still basis; it carries forward on Form 8606 until recovered.\n\n**$30,000; $12,000.** This taxes the whole conversion, as if basis were recovered only later. Every conversion recovers its pro rata share of basis.\n\nThe $150,000 401(k) is left out of the calculation, because employer plans are not aggregated with IRAs.",
+      "followups": [
+        "How would rolling the IRA money into the 401(k) help?",
+        "Would my spouse's IRA count in this calculation?",
+        "What form tracks Shawn's remaining basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00870.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the pro rata rule for converting nondeductible IRA contributions, the move often called a backdoor Roth.\n\n**The idea.** A nondeductible contribution creates basis: money already taxed, which is not taxed again when it comes out. A client who converts only the nondeductible money hopes to pay no tax. But the law does not let the client choose which dollars move; it treats every converted dollar as part pretax money and part basis.\n\n**The rule.** Under §408(d)(2), all of the client's traditional, SEP, and SIMPLE IRAs are treated as one account. The share of each converted dollar that is basis equals the basis divided by the total of those IRAs' balances at December 31 of the conversion year, plus the year's distributions and conversions. Balances in a 401(k) or other employer plan, Roth IRAs, and a spouse's IRAs are left out. Unused basis carries forward on Form 8606.\n\n**Applied here.** Shawn's basis is $12,000. The denominator is the $90,000 year-end balance plus the $30,000 converted, or $120,000, so 10% of the conversion is nontaxable: $3,000. That leaves $27,000 taxable and $9,000 of basis for later. The 401(k) does not count. If the plan accepted roll-ins, moving pretax IRA money into it by December 31 would have shrunk the denominator and made more of the conversion nontaxable.\n\nSee [Converting Nondeductible IRA Contributions](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#converting-nondeductible-ira-contributions).",
+      "followups": [
+        "Why does the test use the December 31 balance?",
+        "Can after-tax basis be rolled into a 401(k)?",
+        "What if Shawn had converted only $6,000 this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00870.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the basis.** $6,000 for 2025 + $6,000 for 2026 = $12,000.\n2. **Build the denominator.** December 31 IRA balance plus the year's conversions: $90,000 + $30,000 = $120,000. Leave out the 401(k).\n3. **Find the basis share.** $12,000 ÷ $120,000 = 10%.\n4. **Split the conversion.** Nontaxable: 10% × $30,000 = $3,000. Taxable: $30,000 - $3,000 = $27,000.\n5. **Carry forward the rest.** $12,000 - $3,000 = $9,000 of basis.\n\nThe answer is $27,000; $9,000. On the exam, add the year's conversions back to the year-end balance, and count every year's basis.",
+      "followups": [
+        "What if Shawn also had a SEP-IRA worth $60,000?",
+        "How would a year-end roll-in to the 401(k) change this?",
+        "Is the $9,000 of basis ever taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00870.mcq-explain-choices": 1,
+    "MCQ-TCP-00870.mcq-concept": 1,
+    "MCQ-TCP-00870.mcq-steps": 1
+  }
+}

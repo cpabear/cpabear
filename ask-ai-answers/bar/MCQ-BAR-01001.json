@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01001",
+  "hash": "57e2eee5ef17",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01001.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"An unmodified opinion, with the omission described in the RSI section.\" RSI is required by GASB, but it is not part of the basic financial statements, so a gap in RSI does not touch the opinion on those statements. It is reported in a separate section of the auditor's report instead.\n\n**An unmodified opinion, with the omission described in the RSI section.** This is the answer. Honeycomb & Hollow has concluded that the basic financial statements are presented fairly, so the opinion stays unmodified. The RSI section of the report states that management has omitted information that GAAP requires and that the omission does not affect the opinion on the basic financial statements.\n\n**A qualified opinion, because GASB requires the omitted schedule.** This treats \"required\" as \"part of the statements.\" Omitting RSI is a departure from GAAP, but the opinion covers only the basic financial statements, and the pension schedule sits outside them.\n\n**An unmodified opinion, with no mention of the omitted schedule.** The opinion is right, but the silence is not. The auditor applies only limited procedures to RSI and expresses no opinion on it, yet the report still has an RSI section, and that section must say that the required schedule is missing.\n\n**An adverse opinion, because the report omits information that GAAP requires.** An adverse opinion responds to pervasive misstatements in the basic financial statements. Here the statements are presented fairly, and omitted RSI does not affect the opinion on them at all.",
+      "followups": [
+        "What procedures does the auditor apply to RSI?",
+        "What if the pension schedule were presented but wrong?",
+        "Is omitting MD&A treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01001.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where RSI stands relative to the audit opinion.\n\nRSI is information GASB requires but places outside the basic financial statements: MD&A before them, and the budgetary comparison, pension and OPEB schedules, and modified approach schedules after the notes. Because it is required, leaving it out is a departure from GAAP. Because it is not part of the basic financial statements, the auditor does not audit it.\n\n| Item | Auditor's work | Report |\n|---|---|---|\n| Basic financial statements | A full audit | An opinion |\n| RSI | Inquiries of management about how it was prepared, and comparison with the statements and with what the audit found | A separate RSI section; no opinion |\n\nWhen RSI is omitted or departs from GASB's requirements, the auditor describes the problem in the RSI section. The opinion on the basic financial statements is **not** modified.\n\nGrizzly County left out the 10-year schedule of changes in the net pension liability, a required pension schedule. The auditor has concluded that the basic financial statements are presented fairly, so the opinion is unmodified, and the RSI section states that the schedule was omitted and that the omission does not affect the opinion. See [Where RSI Fits](/bar/governmental-financial-statements/required-supplementary-information#where-rsi-fits).",
+      "followups": [
+        "Why isn't RSI simply audited like the statements?",
+        "Where does the pension schedule sit in the ACFR?",
+        "How does other supplementary information differ from RSI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01001.mcq-explain-choices": 1,
+    "MCQ-BAR-01001.mcq-concept": 1,
+    "MCQ-BAR-01001.mcq-remember": 1
+  }
+}

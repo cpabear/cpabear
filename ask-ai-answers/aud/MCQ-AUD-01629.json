@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01629",
+  "hash": "f0f78f164123",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01629.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is repairs at the original plant doubling in the fourth quarter. In analytical procedures on expenses, the auditor investigates the fluctuations that its understanding of the business does not explain; a change with a known cause is expected, not suspicious.\n\n**Rent rose from April by the rent on the new warehouse.** Panda began leasing a second warehouse in April, so higher rent from April on is exactly what the auditor expects. Rent is also predictable, so the auditor can recalculate it from the lease terms. The mistake is treating any change as a red flag.\n\n**Utilities peaked in the summer, as in Year 1.** A seasonal pattern that repeats the prior year's is what the auditor expects, and the new warehouse explains any rise in the level. Nothing here calls for further work.\n\n**Interest matched Year 1, with the same fixed-rate loan.** The same loan at a fixed rate should produce about the same interest each month. The result fits expectations.\n\n**Repairs at the original plant doubled in the fourth quarter.** This is the answer. Panda's operations did not change, and the new warehouse has nothing to do with the original plant, so nothing the auditor knows explains the jump. The auditor follows up by examining the large or unusual entries and vouching them to invoices and approvals. Possible causes include improvements that should have been capitalized, charges that belong to another period, or payments that are not legitimate.\n\nThe pattern to remember: a fluctuation the auditor can explain from the business supports the account; a fluctuation it cannot explain is where it looks harder.",
+      "followups": [
+        "What should the auditor do with the repairs entries it finds?",
+        "Which expenses are usually tested by recalculation?",
+        "How can data analytics find duplicate payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01629.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The concept is how auditors test expense accounts with analytical procedures. Most expenses are not tested one invoice at a time. Instead, the auditor forms an expectation from what it knows about the business and looks for results that do not fit.\n\nThe rule: the auditor compares each expense by month and against the prior year and the budget, and investigates fluctuations that its understanding of the business does not explain. Predictable expenses, such as rent under a lease or depreciation, are often tested by recalculation. The auditor also examines large or unusual entries, vouching them to invoices and approvals, and tests prepaid expenses and accrued liabilities together with the expenses they affect.\n\nApplied to Panda: the auditor knows operations were stable except for the new warehouse leased in April. That explains higher rent from April. Utilities following last year's seasonal pattern is expected. Steady interest on an unchanged fixed-rate loan is expected. Repairs doubling at the original plant in the fourth quarter has no explanation in anything the auditor knows, so it is the result to investigate. One possible cause is a capital expenditure charged to repairs, which would be a classification error.\n\nSee [Testing Expenses](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#testing-expenses).",
+      "followups": [
+        "Which assertion is at issue if capital expenditures were expensed?",
+        "How is rent expense tested by recalculation?",
+        "Why test prepaid expenses together with the related expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01629.mcq-explain-choices": 1,
+    "MCQ-AUD-01629.mcq-concept": 1
+  }
+}

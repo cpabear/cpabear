@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00456",
+  "hash": "36e2b4a24c04",
+  "answers": [
+    {
+      "id": "MCQ-REG-00456.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. The decree was entered in 2017, so qualifying alimony is deductible. But the $1,000 a month that drops off when the daughter turns 18 is treated as child support, so only $2,000 a month is alimony: $2,000 × 12 = $24,000.\n\n**$0.** This applies the rule for instruments executed after 2018, under which alimony is neither deductible nor taxable. Sam's decree was entered in 2017, and the payments meet the other tests (cash, former spouses living apart, an obligation that ends at the payee's death), so the alimony part is deductible.\n\n**$12,000.** This deducts the wrong part. $1,000 × 12 = $12,000 is the amount that ends when the daughter turns 18, and that is the part treated as child support. The $2,000 that continues after her 18th birthday is the alimony.\n\n**$24,000.** This is the answer. Of each $3,000 payment, $3,000 - $2,000 = $1,000 is child support and $2,000 is alimony. Sam deducts $24,000 as an adjustment, and his former spouse includes the same $24,000 in gross income.\n\n**$36,000.** This deducts every payment because the decree does not label any of it as child support. When a payment drops on a child-related event, the amount of the drop is treated as child support whatever the decree calls it, and child support is never deductible.",
+      "followups": [
+        "What if the decree had been entered in 2020?",
+        "How does Sam's former spouse report these payments?",
+        "What if a 2017 decree were modified later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00456.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two alimony rules that work together: the date rule, and the rule that recasts part of a payment as child support.\n\n**The date rule.** Whether alimony is deductible depends on when the divorce or separation instrument was executed.\n\n| Instrument executed | Payor | Payee |\n|---|---|---|\n| Before January 1, 2019 | Deductible (adjustment to income) | Included in gross income |\n| After December 31, 2018 | Not deductible | Not included in gross income |\n\n**The child support rule.** Child support is never deductible by the payor and never taxable to the payee, whenever the agreement was signed. The decree's label does not control: if a payment drops when a child-related event occurs, such as a child turning 18, the amount of the drop is treated as child support.\n\nSam's decree was entered in 2017, and his payments meet the other requirements: cash, former spouses living apart, and an obligation that ends at the payee's death. So the date rule allows a deduction for the alimony. The child support rule then splits each $3,000 payment. It falls to $2,000 when the daughter turns 18, so the $1,000 drop is child support, and the $2,000 that continues is alimony. Sam deducts $2,000 × 12 = $24,000, and his former spouse includes the same $24,000 in income. See [Alimony](/reg/taxation-of-individuals/adjustments-and-deductions#alimony).",
+      "followups": [
+        "Can alimony be paid in property instead of cash?",
+        "What if the decree said $1,000 was child support?",
+        "Is child support ever taxable to the recipient?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00456.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the date of the decree.** It was entered in 2017, before 2019, so qualifying alimony is deductible.\n2. **Check the other requirements.** Cash payments, former spouses living apart, and an obligation that ends at the former spouse's death: all met.\n3. **Find the child-related drop.** The payment falls from $3,000 to $2,000 a month when the daughter turns 18, so $3,000 - $2,000 = $1,000 a month is treated as child support, even though the decree does not call it that.\n4. **Find the monthly alimony.** $3,000 - $1,000 = $2,000.\n5. **Annualize.** $2,000 × 12 = $24,000.\n\nThe answer is $24,000. On the exam, when a payment changes on an event tied to a child, the amount of the change is child support, and the amount that keeps going is the alimony.",
+      "followups": [
+        "What if the payment dropped to $2,500 at age 18?",
+        "Why does a 2029 change affect the 2026 payments?",
+        "Is the child support part deductible by anyone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00456.mcq-explain-choices": 1,
+    "MCQ-REG-00456.mcq-concept": 1,
+    "MCQ-REG-00456.mcq-steps": 1
+  }
+}

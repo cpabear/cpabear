@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00154",
+  "hash": "fbb195b94836",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00154.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. Only the first lawsuit is both probable and reasonably estimable, and because no amount in its $200,000 to $500,000 range is a better estimate than any other, U.S. GAAP accrues the minimum.\n\n**$50,000.** This offsets the expected award against the loss: $200,000 - $150,000. A gain contingency is not recognized until it is realized, even when it is probable, and it never reduces an accrued loss. The two suits are separate matters with different rules.\n\n**$200,000.** This is the answer. The probable loss is accrued at the low end of the range, $200,000, and the notes disclose that it could be as much as $500,000. The reasonably possible $250,000 loss is disclosed only, and the probable award is not recorded.\n\n**$350,000.** This accrues the midpoint of the range: ($200,000 + $500,000) ÷ 2 = $350,000. That is the IFRS approach when every point in a range is equally likely. U.S. GAAP accrues the minimum when no amount in the range is a better estimate.\n\n**$450,000.** This also accrues the reasonably possible loss: $200,000 + $250,000. A loss that is reasonably possible but not probable is disclosed in the notes, not accrued.\n\nThe accrual Panda records:\n\n```journal\nDec 31, Year 2\nDr. Loss from litigation[lo] 200,000\nCr. Estimated liability from litigation[l] 200,000\n```\n\nThe notes then describe all three suits as the rules allow: the first with its range, the second as a reasonably possible loss of $250,000, and, if Panda chooses, the award, with care not to imply it will be realized.",
+      "followups": [
+        "What if counsel's best estimate were $400,000?",
+        "How should Panda word the disclosure of its probable award?",
+        "When would the reasonably possible suit need no disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00154.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the likelihood of a contingency decides whether it is accrued, disclosed, or left out.\n\nA contingency is an existing condition with an uncertain outcome that a future event will resolve, such as a pending lawsuit. The accounting is deliberately lopsided: losses are recognized as soon as they are probable and estimable, but gains wait until they are realized, so the statements do not count on money that may never arrive.\n\n| Likelihood | Loss contingency | Gain contingency |\n|---|---|---|\n| Probable | Accrue if reasonably estimable, and disclose | Do not accrue; may disclose, with care not to imply it will be realized |\n| Reasonably possible | Disclose only | Do not accrue; may disclose, with the same care |\n| Remote | No disclosure required (except guarantees) | Not disclosed |\n\nWhen a probable loss can be estimated only as a range, the accrual is the best estimate within the range. If no amount in the range is a better estimate than any other, U.S. GAAP accrues the minimum and discloses the range.\n\nApplied to Panda:\n\n- **First suit:** probable, with a $200,000 to $500,000 range and no best estimate, so accrue $200,000 and disclose that the loss could reach $500,000.\n- **Second suit:** reasonably possible, so disclose the $250,000 exposure and accrue nothing.\n- **Panda's own suit:** a probable gain of $150,000, so record nothing. It does not offset the accrued loss.\n\nThe accrued liability for loss contingencies is $200,000. See [Contingencies](/far/financial-statement-presentation/notes-to-financial-statements#contingencies).",
+      "followups": [
+        "Why are gain contingencies treated more cautiously than losses?",
+        "What must a reasonably possible loss disclosure say?",
+        "Which remote losses still have to be disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00154.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each matter by likelihood and direction.** First suit: probable loss. Second suit: reasonably possible loss. Panda's suit against the supplier: probable gain.\n2. **Accrue the probable, estimable loss.** The estimate is a range of $200,000 to $500,000 with no amount better than any other, so accrue the minimum: $200,000.\n3. **Disclose the reasonably possible loss.** The $250,000 is described in the notes, not accrued, so it adds nothing to the liability.\n4. **Leave out the gain.** A gain contingency is not recognized until realized, and the $150,000 award does not offset the accrued loss.\n5. **Total the accrual.** Only the first suit is accrued: $200,000. The notes add that the loss could be as much as $500,000.\n\nThe answer is $200,000.\n\nOn the exam, a range with \"no amount a better estimate\" means the minimum under U.S. GAAP. If the stem names a best estimate within the range, accrue that amount instead.",
+      "followups": [
+        "What if the first suit's loss were only reasonably possible?",
+        "What if no range could be estimated at all?",
+        "How much of the first suit's range is disclosed but not accrued?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00154.mcq-explain-choices": 1,
+    "MCQ-FAR-00154.mcq-concept": 1,
+    "MCQ-FAR-00154.mcq-steps": 1
+  }
+}

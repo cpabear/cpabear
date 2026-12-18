@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00633",
+  "hash": "554160ef3fdc",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00633.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Finite-lived intangibles are amortized; an indefinite-lived trademark and a public business entity's goodwill are not.\n\n**$20,000.** This amortizes only the customer list, $120,000 ÷ 6 = $20,000, as if the noncompete agreement were part of goodwill. A noncompete agreement arises from a contract, so it meets the contractual-legal criterion, is recognized separately, and is amortized over its 3-year life: $60,000 ÷ 3 = $20,000 a year.\n\n**$40,000.** This is the answer: $20,000 on the customer list plus $20,000 on the noncompete agreement. Year 2 falls within both lives.\n\n**$60,000.** This also amortizes the trademark over its 10-year registration term: $200,000 ÷ 10 = $20,000. A trademark that can be renewed at little cost and that Grizzly expects to use indefinitely has an indefinite life, so it is not amortized.\n\n**$70,000.** This also amortizes goodwill over 10 years: $300,000 ÷ 10 = $30,000. That is an alternative for private companies and not-for-profit entities. Grizzly is a public business entity, so its goodwill is tested for impairment and not amortized.",
+      "followups": [
+        "What would the Year 4 amortization on these items be?",
+        "Which criterion does the customer list meet?",
+        "How is the indefinite-lived trademark tested after the acquisition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00633.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which acquired intangibles are amortized after a business combination.\n\nAn asset is expensed the way it is used up. An intangible with a finite useful life is used up over that life, so it is amortized. An intangible with no foreseeable limit on its life is not used up on any schedule, so it is not amortized; it is tested for impairment instead.\n\n| Item | Life | Year 2 amortization |\n|---|---|---:|\n| Customer list | 6 years | $120,000 ÷ 6 = $20,000 |\n| Noncompete agreement | 3 years | $60,000 ÷ 3 = $20,000 |\n| Trademark, renewable at little cost, used indefinitely | Indefinite | $0 |\n| Goodwill, public business entity | Not amortized | $0 |\n| Total | | $40,000 |\n\nTwo points decide the question. A registration term is not the useful life when the trademark can be renewed at little cost and Grizzly expects to keep using it, so its life is indefinite. And goodwill is amortized only under the alternative for private companies and not-for-profit entities, which a public business entity cannot elect.\n\nThe noncompete agreement belongs in the table because it meets the contractual-legal criterion, so it is recognized apart from goodwill and amortized like any finite-lived intangible. See [Fair Value Adjustments in Later Years](/far/special-topics-and-transactions/business-combinations#fair-value-adjustments-in-later-years).",
+      "followups": [
+        "When would the trademark have a finite life?",
+        "Why is the noncompete agreement separate from goodwill?",
+        "Are these amortization entries made in the worksheet or Kodiak's books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00633.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items by life.** Finite: the customer list (6 years) and the noncompete agreement (3 years). Indefinite: the trademark. Goodwill: not amortized by a public business entity.\n2. **Amortize the customer list.** $120,000 ÷ 6 = $20,000 a year.\n3. **Amortize the noncompete agreement.** $60,000 ÷ 3 = $20,000 a year. Year 2 is within its 3-year life.\n4. **Skip the trademark and goodwill.** $0 for each, and no impairment was found.\n5. **Add.** $20,000 + $20,000 = $40,000.\n\nOn the exam, \"renewable at little cost\" is the clue to an indefinite-lived trademark, and \"public business entity\" is the clue that goodwill is not amortized.",
+      "followups": [
+        "How much of the customer list remains at December 31, Year 2?",
+        "What if Grizzly were a private company electing the goodwill alternative?",
+        "What would Year 4's amortization be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00633.mcq-explain-choices": 1,
+    "MCQ-FAR-00633.mcq-concept": 1,
+    "MCQ-FAR-00633.mcq-steps": 1
+  }
+}

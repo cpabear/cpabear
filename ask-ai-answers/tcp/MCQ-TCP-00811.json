@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00811",
+  "hash": "44960b568cb2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00811.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000; $15,000. Bear's loss on a sale to a member of its controlled group is deferred until the land leaves the group, and Kodiak recognizes its own loss, measured from its $240,000 cost.\n\n**$0; $15,000.** This applies the general rule, under which a disallowed loss is lost when the buyer later sells at a loss. Between members of a controlled group, the seller's loss is only deferred, and Bear recognizes it when the land leaves the group in 2027.\n\n**$0; $75,000.** This lets Kodiak add Bear's $60,000 loss to its own $15,000. A seller's loss can never increase the buyer's loss, and in a controlled group it stays with the seller.\n\n**$60,000; $0.** This treats Kodiak's own loss as disallowed because it bought the land from a related party. Kodiak sold to an unrelated buyer, so it recognizes its own loss in full.\n\n**$60,000; $15,000.** This is the answer. Bear's loss is $240,000 - $300,000 = ($60,000), deferred under §267(f) and recognized in 2027 when Kodiak sells outside the group. Kodiak's basis is its $240,000 cost, so it recognizes $225,000 - $240,000 = ($15,000).\n\nBetween them, the two corporations deduct $60,000 + $15,000 = $75,000, the whole drop from Bear's $300,000 basis to the $225,000 the group finally received.",
+      "followups": [
+        "What if Bear had sold to a 70% individual shareholder?",
+        "What if Kodiak still held the land at year-end?",
+        "What does Bear recognize for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00811.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question compares the controlled group rule with the general §267 rule when the buyer later sells at a loss.\n\nIn plain English, a related buyer who sells at a loss normally gets nothing from the seller's disallowed loss, and the seller never gets it back. Two corporations in the same controlled group are different. The seller's loss is not disallowed, only deferred, so it comes back to the seller when the property leaves the group, whatever happens on the buyer's sale.\n\n| Sale to | Seller's loss | When the buyer later sells at a loss |\n|---|---|---|\n| Other related party | Disallowed | The buyer deducts only its own loss; the seller's loss is gone |\n| Member of the same controlled group (§267(f)) | Deferred | The seller deducts its loss when the property leaves the group; the buyer deducts its own loss |\n\nApplied:\n\n- Bear's loss: $240,000 - $300,000 = ($60,000), deferred.\n- Kodiak's basis: its $240,000 cost.\n- Kodiak's 2027 sale: $225,000 - $240,000 = ($15,000), its own loss.\n- The land leaves the group in 2027, so Bear recognizes its $60,000.\n\nSo Bear recognizes $60,000 and Kodiak $15,000. Had the buyer been an individual who owns 70% of Bear, the $60,000 would have been disallowed, and with the buyer later selling at a loss, gone for good. See [The Basic Rule](/tcp/property-transactions/related-party-transactions#the-basic-rule).",
+      "followups": [
+        "What ownership puts two corporations in a controlled group?",
+        "What if Bear had sold directly to the unrelated buyer?",
+        "When exactly does Bear recognize the deferred loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00811.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule.** Bear and Kodiak are in the same controlled group, so §267(f) defers Bear's loss instead of disallowing it.\n2. **Compute Bear's loss on the 2026 sale.** $240,000 - $300,000 = ($60,000), deferred.\n3. **Set Kodiak's basis.** Its cost, $240,000.\n4. **Compute Kodiak's result on the 2027 sale.** $225,000 - $240,000 = ($15,000), Kodiak's own loss, recognized because the buyer is unrelated.\n5. **Release Bear's deferred loss.** The land leaves the group in 2027, so Bear recognizes its $60,000 then.\n6. **Answer in the order asked.** Bear $60,000; Kodiak $15,000.\n\nCheck: $60,000 + $15,000 = $75,000 = $300,000 - $225,000, the group's whole loss on the land.\n\nWhen both parties are corporations in one controlled group, keep the seller's loss with the seller and wait for the property to leave the group. The buyer works only from its own cost.",
+      "followups": [
+        "What if Kodiak sold the land for $250,000?",
+        "Would the result differ if Bear owned 40% of Kodiak?",
+        "Why does Kodiak's loss start from $240,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00811.mcq-explain-choices": 1,
+    "MCQ-TCP-00811.mcq-concept": 1,
+    "MCQ-TCP-00811.mcq-steps": 1
+  }
+}

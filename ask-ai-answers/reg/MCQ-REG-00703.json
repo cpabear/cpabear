@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00703",
+  "hash": "39de9299a437",
+  "answers": [
+    {
+      "id": "MCQ-REG-00703.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000: 20% of Sarah's $90,000 share of ordinary business income, the only item on her K-1 that is qualified business income.\n\n**$18,000.** This is the answer. Her QBI is the $90,000 share of ordinary business income: 20% × $90,000 = $18,000. Below the threshold, the deduction is the lesser of that amount and 20% of taxable income minus net capital gain, 20% × ($150,000 - $10,000) = $28,000. The lesser is $18,000.\n\n**$20,000.** This counts the $10,000 long-term capital gain as QBI: 20% × ($90,000 + $10,000) = $20,000. Capital gains are investment items, not qualified business income, even when they come through the partnership.\n\n**$26,000.** This counts the $40,000 guaranteed payment as QBI: 20% × ($90,000 + $40,000) = $26,000. Guaranteed payments are compensation for services and are excluded from QBI.\n\n**$28,000.** This is the overall limit, 20% × ($150,000 - $10,000), not the deduction. The deduction is the lesser of 20% of QBI and that limit, and 20% of QBI is lower here.\n\nBecause Sarah's taxable income is below the threshold, the W-2 wage and property limits do not apply, and Grizzly is not a specified service trade or business in any case.",
+      "followups": [
+        "Why is the guaranteed payment not QBI?",
+        "Where does Sarah claim the QBI deduction?",
+        "What K-1 information does the QBI computation use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00703.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as qualified business income when a partner computes the §199A deduction.\n\nThe idea: the QBI deduction lets an owner of a pass-through business deduct up to 20% of the business's profit. It is figured on each partner's own return, from K-1 information, and it rewards business profit, not pay for work or investment income. So a partner's guaranteed payments are not QBI, and neither are capital gains.\n\nBelow the threshold, where the W-2 wage and property limits do not apply, the deduction is the lesser of:\n\n- 20% of QBI, and\n- 20% of taxable income minus net capital gain.\n\nFor Sarah:\n\n| K-1 item | QBI? | Amount in QBI |\n|---|---|---:|\n| Share of ordinary business income | Yes | $90,000 |\n| Guaranteed payment for services | No | 0 |\n| Share of long-term capital gain | No | 0 |\n\n20% of QBI is 20% × $90,000 = $18,000. The overall limit is 20% × ($150,000 - $10,000) = $28,000. The lesser is $18,000, claimed on Sarah's own Form 1040, which is why it is the answer. See [Qualified business income (QBI) deduction](/reg/taxation-of-entities/general-partnership#qualified-business-income-qbi-deduction).",
+      "followups": [
+        "What if Sarah's taxable income were $80,000?",
+        "Is the QBI deduction permanent now?",
+        "Does Grizzly itself take any QBI deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00703.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick out the QBI.** Only Sarah's $90,000 share of ordinary business income. The $40,000 guaranteed payment is compensation, and the $10,000 capital gain is an investment item; neither is QBI.\n2. **Take 20% of QBI.** 20% × $90,000 = $18,000.\n3. **Compute the overall limit.** Taxable income minus net capital gain: $150,000 - $10,000 = $140,000. Then 20% × $140,000 = $28,000.\n4. **Check the other limits.** Her taxable income is below the threshold, so the W-2 wage and property limits do not apply.\n5. **Take the lesser.** $18,000 is less than $28,000, so her QBI deduction is $18,000.\n\nOn the exam, QBI questions often list a guaranteed payment and a capital gain beside the ordinary income. Strip both out before you multiply by 20%.",
+      "followups": [
+        "What if Sarah's QBI share were $150,000?",
+        "Is the $40,000 guaranteed payment subject to SE tax?",
+        "What limits apply above the taxable income threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00703.mcq-explain-choices": 1,
+    "MCQ-REG-00703.mcq-concept": 1,
+    "MCQ-REG-00703.mcq-steps": 1
+  }
+}

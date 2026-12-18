@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00676",
+  "hash": "a9a475922a86",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00676.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $216,000. Comprehensive income is net income plus OCI: $169,500 of translated net income plus a $46,500 translation gain.\n\n**$160,000.** This is the change in Grizzly Benelux's translated net assets: €1,000,000 × $1.15 - €900,000 × $1.10 = $1,150,000 - $990,000 = $160,000. That change is reduced by the dividends of €50,000 × $1.12 = $56,000. Dividends are distributions to the owner, not a reduction of comprehensive income: $216,000 - $56,000 = $160,000.\n\n**$169,500.** This is net income alone: €150,000 × $1.13 = $169,500. Comprehensive income also includes the translation adjustment reported in OCI.\n\n**$216,000.** This is the answer. The translation adjustment is the plug: $1,150,000 - $990,000 - $169,500 + $56,000 = $46,500, a gain. Comprehensive income is $169,500 + $46,500 = $216,000.\n\n**$217,500.** This leaves the dividends out of the translation adjustment. Without them, the adjustment would be €900,000 × $0.05 + €150,000 × $0.02 = $45,000 + $3,000 = $48,000, and $169,500 + $48,000 = $217,500. But the €50,000 left at $1.12, before the euro rose to $1.15, so those euros missed €50,000 × $0.03 = $1,500 of the gain.",
+      "followups": [
+        "How is the $46,500 split if Bear owned 80%?",
+        "Why do dividends affect the translation adjustment at all?",
+        "Why aren't dividends part of comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00676.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what comprehensive income from a translated subsidiary includes.\n\nThe idea: comprehensive income is every change in equity except transactions with owners. For a foreign subsidiary, that means its translated net income plus its translation adjustment in OCI. Dividends paid to Bear are a transaction with the owner, so they reduce net assets but not comprehensive income.\n\nThe rule: net income is translated at the average rate, dividends at the declaration-date rate, and net assets at the year-end rate. The translation adjustment is the figure that reconciles the change in translated net assets.\n\n| | Dollars |\n|---|--:|\n| Opening net assets, €900,000 × $1.10 | $990,000 |\n| Net income, €150,000 × $1.13 | 169,500 |\n| Translation adjustment (OCI) | 46,500 |\n| **Comprehensive income** | **216,000** |\n| Dividends, €50,000 × $1.12 | (56,000) |\n| Ending net assets, €1,000,000 × $1.15 | $1,150,000 |\n\nThe euro strengthened during the year, so the adjustment is a gain. By pieces: €900,000 × $0.05 = $45,000 on the opening net assets, plus €150,000 × $0.02 = $3,000 on the income, less €50,000 × $0.03 = $1,500 on the dividends paid out before the last rise: $46,500.\n\nThe table shows why the change in net assets ($160,000) is the wrong answer: it sits below the dividend line. Comprehensive income is the figure above it. See [Presenting the Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#presenting-the-translation-adjustment).",
+      "followups": [
+        "Is the translation gain shown net of tax?",
+        "How would a weakening euro change comprehensive income?",
+        "Where does the $46,500 accumulate on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00676.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Translate net income at the average rate.** €150,000 × $1.13 = $169,500.\n2. **Translate the net assets.** Ending: €1,000,000 × $1.15 = $1,150,000. Opening: €900,000 × $1.10 = $990,000.\n3. **Translate the dividends at the declaration-date rate.** €50,000 × $1.12 = $56,000.\n4. **Solve for the translation adjustment.** $1,150,000 - $990,000 - $169,500 + $56,000 = $46,500, a gain.\n5. **Add net income and OCI.** $169,500 + $46,500 = $216,000.\n6. **Check by components.** $45,000 + $3,000 - $1,500 = $46,500.\n\nThe answer is $216,000.\n\nOn the exam, add the dividends back when you reconcile net assets, but never count them in comprehensive income.",
+      "followups": [
+        "What if the dividends were paid at $1.15?",
+        "How do I check the adjustment by components?",
+        "What would comprehensive income be with no dividends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00676.mcq-explain-choices": 1,
+    "MCQ-BAR-00676.mcq-concept": 1,
+    "MCQ-BAR-00676.mcq-steps": 1
+  }
+}

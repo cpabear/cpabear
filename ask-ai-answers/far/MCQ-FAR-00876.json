@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00876",
+  "hash": "5445167e7cc0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00876.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4.0 times. Times interest earned is EBIT ÷ interest expense, and EBIT has to be rebuilt from the net profit margin:\n\n- Net income = 9% × $2,000,000 = $180,000.\n- Income before taxes = $180,000 ÷ (1 - 20%) = $225,000, because net income is what remains after a 20% tax.\n- EBIT = $225,000 + $75,000 of interest = $300,000.\n\nSo TIE = $300,000 ÷ $75,000 = 4.0 times.\n\n**2.4 times.** This divides net income by interest expense: $180,000 ÷ $75,000. Times interest earned uses EBIT, so income taxes and interest are added back first.\n\n**3.0 times.** This divides income before taxes by interest expense: $225,000 ÷ $75,000. EBIT is earnings before interest as well as taxes, so interest is added back too.\n\n**3.4 times.** This adds back interest but not income taxes: ($180,000 + $75,000) ÷ $75,000 = $255,000 ÷ $75,000. EBIT is earnings before taxes as well.\n\n**4.0 times.** This is the answer.\n\nA common slip in the tax step is to multiply instead of divide: $180,000 × 1.20 = $216,000 understates income before taxes. Taxes are 20% of income before taxes, not of net income, so divide net income by 0.80.",
+      "followups": [
+        "Why divide by 0.80 rather than multiply by 1.20?",
+        "How much income tax expense did Panda report?",
+        "What if interest expense were $100,000 with the same net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00876.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question links two sections: the net profit margin and the times interest earned ratio. TIE measures how many times operating profit covers interest:\n\nTIE = EBIT ÷ interest expense\n\nThe chapter's warning applies: EBIT is not net income. Net income is what is left after interest and taxes, so getting to EBIT means undoing both, in the reverse of the order the income statement applies them:\n\n| Step | Calculation | Result |\n|---|---|---:|\n| Net income | 9% × $2,000,000 | $180,000 |\n| Add back taxes: income before taxes | $180,000 ÷ (1 - 20%) | $225,000 |\n| Add back interest: EBIT | $225,000 + $75,000 | $300,000 |\n| TIE | $300,000 ÷ $75,000 | 4.0 times |\n\nThe tax step uses division because the 20% rate applies to income before taxes, not to net income. Net income is 80% of income before taxes, so income before taxes is net income ÷ 0.80. The tax is $225,000 × 20% = $45,000, and $225,000 - $45,000 = $180,000 confirms it.\n\nPanda's operating profit covers its interest 4.0 times; a higher number is safer. See [Times Interest Earned (TIE) Ratio](/far/specialized-reporting/financial-ratio-analysis#times-interest-earned-tie-ratio).",
+      "followups": [
+        "Why does TIE use earnings before interest and taxes?",
+        "What else would I need to compute Panda's EBITDA?",
+        "Is 4.0 times interest a comfortable cushion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00876.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net income.** 9% × $2,000,000 = $180,000.\n2. **Gross up for taxes.** Net income is 80% of income before taxes, so income before taxes = $180,000 ÷ 0.80 = $225,000. Check: tax of $225,000 × 20% = $45,000, and $225,000 - $45,000 = $180,000.\n3. **Add back interest.** EBIT = $225,000 + $75,000 = $300,000.\n4. **Divide by interest expense.** $300,000 ÷ $75,000 = 4.0 times.\n\nOn the exam, work from net income up the income statement: divide by (1 - tax rate) to remove taxes, then add back interest. Each wrong choice stops one step short or skips a step.",
+      "followups": [
+        "How would a 25% tax rate change the answer?",
+        "What if the margin were stated before taxes?",
+        "Does the order of adding back taxes and interest matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00876.mcq-explain-choices": 1,
+    "MCQ-FAR-00876.mcq-concept": 1,
+    "MCQ-FAR-00876.mcq-steps": 1
+  }
+}

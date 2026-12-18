@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00654",
+  "hash": "317de89b7a38",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00654.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Bear's profit on goods Polar still holds at year-end.\" Most eliminations remove equal amounts from revenue and expense, or touch only the balance sheet, so they leave net income unchanged. Only unrealized profit changes it.\n\n**Interest that Bear charged Polar on an intercompany loan.** The elimination removes Bear's interest revenue and Polar's interest expense in the same amount. Consolidated revenue and expense both fall, and net income does not change.\n\n**The balance Polar owes Bear for goods bought on credit.** Eliminating an intercompany receivable and payable affects only the balance sheet. No revenue or expense is involved, so net income does not change.\n\n**Sales by Bear to Polar of goods Polar resold during Year 2.** Eliminating the intercompany sale reduces sales and cost of goods sold by the same amount. Polar resold the goods to outside customers, so the group earned the whole profit in Year 2, and there is nothing to defer.\n\n**Bear's profit on goods Polar still holds at year-end.** This is the answer. The goods have not left the group, so the group has not earned this profit. Eliminating it increases consolidated cost of goods sold and reduces ending inventory, so consolidated net income is lower than the sum of the two companies' net incomes until Polar sells the goods to outsiders.\n\nThe stem rules out two other items on purpose. Under the cost method, eliminating dividend income from Polar would also lower consolidated net income, and so would depreciation of acquisition-date fair value adjustments. With no dividends and no adjustments, unrealized profit is the only elimination left that changes net income.",
+      "followups": [
+        "How does unrealized profit reverse in the next year?",
+        "Why would eliminating dividend income lower consolidated net income?",
+        "Does the noncontrolling interest bear this downstream elimination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00654.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The worksheet adds the two companies' statements and then removes everything that happened between them. Whether a removal changes net income depends on whether the transaction created profit for the group.\n\n| Elimination | What it removes | Effect on consolidated net income |\n|---|---|---|\n| Intercompany interest | Interest revenue and interest expense, equal amounts | None |\n| Intercompany receivable and payable | Balance sheet items only | None |\n| Intercompany sale of goods resold to outsiders | Sales and cost of goods sold, equal amounts | None |\n| Profit on goods still held by the buyer | Increases cost of goods sold, reduces inventory | Lower |\n\nThe first three remove equal amounts from both sides, or never reach the income statement. The group did earn the profit on goods resold to outsiders, and eliminating the sale only removes the double counting of the same goods.\n\nUnrealized profit is different. One company recorded a profit selling to the other, but from the group's point of view the goods have only moved within the group. That profit is removed, and it returns to consolidated income in the year the goods are sold to outsiders. In the chapter's downstream example, Bear sells goods costing $60,000 to Polar for $80,000 and Polar still holds 25% of them: eliminating the sale lowers sales and cost of goods sold by $80,000 each, and deferring ($80,000 - $60,000) × 25% = $5,000 lowers net income by $5,000. See [Intercompany Inventory Transactions](/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-inventory-transactions).",
+      "followups": [
+        "Do intercompany land sales also lower consolidated net income?",
+        "How do fair value adjustments affect consolidated net income?",
+        "Why doesn't the 80% ownership change the elimination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00654.mcq-explain-choices": 1,
+    "MCQ-FAR-00654.mcq-concept": 1,
+    "MCQ-FAR-00654.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00050",
+  "hash": "d0a83fb85ec4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00050.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $370,000. EBITDA must first be converted to cash flow from operations, $620,000, and then capital expenditures come out.\n\n**$270,000.** This also subtracts the $100,000 of dividends: $370,000 - $100,000 = $270,000. Dividends are paid out of free cash flow. They are a use of it, not part of computing it.\n\n**$370,000.** This is the answer. Operating cash flow is $900,000 - $70,000 of interest paid - $150,000 of taxes paid - $60,000 increase in working capital = $620,000. Free cash flow is $620,000 - $250,000 of capital expenditures = $370,000.\n\n**$430,000.** This skips the $60,000 increase in working capital: $900,000 - $70,000 - $150,000 - $250,000 = $430,000. EBITDA counts revenue when it is earned, but operating cash flow counts only what was collected, and most of the increase here is uncollected receivables.\n\n**$650,000.** This subtracts capital expenditures straight from EBITDA: $900,000 - $250,000 = $650,000. EBITDA is not operating cash flow. Under GAAP, interest and income taxes paid are operating cash outflows, and EBITDA adds both back. It also ignores the increase in working capital.\n\nEach wrong choice either skips part of the conversion or subtracts something that does not belong. Working from EBITDA to operating cash flow first, then to free cash flow, avoids all three.",
+      "followups": [
+        "Why are interest payments an operating cash outflow?",
+        "Is Cub's $100,000 dividend sustainable?",
+        "What if working capital had decreased by $60,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00050.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: EBITDA is not a measure of cash flow, and free cash flow starts from cash flow from operations.\n\nEBITDA is built from the income statement. To reach operating cash flow from it, three things have to come back in:\n\n- **Interest paid.** EBITDA adds back interest expense, but under GAAP the cash paid for interest is an operating outflow.\n- **Income taxes paid.** Same logic: EBITDA adds back taxes, but taxes paid are operating outflows.\n- **Changes in working capital.** EBITDA counts revenue when earned. An increase in receivables means some of it has not been collected.\n\nThen free cash flow subtracts capital expenditures:\n\n| Cub Entertainment, Year 2 | Amount |\n|---|---:|\n| EBITDA | $900,000 |\n| Less: interest paid | (70,000) |\n| Less: income taxes paid | (150,000) |\n| Less: increase in working capital | (60,000) |\n| Cash flow from operations | $620,000 |\n| Less: capital expenditures | (250,000) |\n| **Free cash flow** | **$370,000** |\n\nThe $100,000 of dividends comes out of free cash flow, not before it. Cub covers its dividend with $270,000 to spare, which is how the chapter suggests judging dividend sustainability. The answer is $370,000. See [Free Cash Flow (FCF)](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf).",
+      "followups": [
+        "Why does EBITDA overstate cash when receivables rise?",
+        "How would a lender use Cub's free cash flow?",
+        "When would EBITDA come close to operating cash flow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00050.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from EBITDA.** $900,000.\n2. **Subtract interest and taxes paid.** Both are operating cash outflows under GAAP: $900,000 - $70,000 - $150,000 = $680,000.\n3. **Subtract the increase in working capital.** Revenue earned but not yet collected: $680,000 - $60,000 = $620,000 of cash flow from operations.\n4. **Subtract capital expenditures.** $620,000 - $250,000 = $370,000.\n5. **Leave the dividends out.** The $100,000 is paid out of free cash flow, so it does not reduce it.\n\nThe answer is $370,000.\n\nOn the exam, when a question starts from EBITDA and asks for a cash measure, rebuild operating cash flow first. The stem's note that Cub had no other noncash items is the signal that interest, taxes, and working capital are the only adjustments.",
+      "followups": [
+        "What would free cash flow be if Cub paid no taxes?",
+        "How much is left after Cub pays its dividend?",
+        "Why is EBITDA not a substitute for operating cash flow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00050.mcq-explain-choices": 1,
+    "MCQ-BAR-00050.mcq-concept": 1,
+    "MCQ-BAR-00050.mcq-steps": 1
+  }
+}

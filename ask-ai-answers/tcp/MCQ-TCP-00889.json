@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00889",
+  "hash": "45c13d701e35",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00889.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $64,000. The excess business loss limit applies last, so it counts every business loss the earlier hurdles allowed for the year, including passive losses released by a disposition, and compares them with business income plus the threshold.\n\n**$0.** This uses the $512,000 threshold for joint filers, which would more than cover the losses. Peyton is single, so the threshold is $256,000.\n\n**$24,000.** This leaves out the $40,000 of Kodiak losses: $300,000 - $20,000 - $256,000. While suspended under §469 they stayed out of the computation, but the sale released them, and once allowed they are deductions from Kodiak's trade or business, so they count in 2026.\n\n**$56,000.** This treats the $8,000 of dividends as business income and subtracts them: $64,000 - $8,000. Dividends are portfolio income, not income from a trade or business, just as wages are not.\n\n**$64,000.** This is the answer. Business deductions are $300,000 + $40,000 = $340,000. Business income is the $20,000 from Polar Inc. The excess is $340,000 - $20,000 - $256,000 = $64,000.\n\nThe $64,000 becomes part of Peyton's NOL carryforward to 2027, where it can offset wages and other income, subject to the 80% limit.",
+      "followups": [
+        "How does the NOL carryforward work in 2027?",
+        "Do wages ever count as business income here?",
+        "What if the Kodiak sale produced a gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00889.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the excess business loss limit and its place at the end of the order of limits.\n\nThe idea: after the basis, at-risk, and passive hurdles, a noncorporate taxpayer's total business losses for the year can offset only a capped amount of nonbusiness income. The rest waits a year, as part of an NOL.\n\nThe rule, §461(l): the excess business loss is the amount by which total deductions from all trades or businesses exceed total business income and gains plus the threshold, $256,000 ($512,000 for joint filers) for 2026. Wages, interest, and dividends are not business income. Because the limit comes last, it counts only losses the earlier hurdles allowed: a passive loss stays out while suspended and enters the computation in the year it is allowed. The excess becomes part of the NOL carried to the next year.\n\nApplied to Peyton: the sole proprietorship's $300,000 loss cleared basis and at-risk, and Peyton materially participates, so it counts. The fully taxable sale of the whole Kodiak interest to an unrelated buyer released $40,000 of suspended losses, which are nonpassive in 2026 and also count. Business income is Polar Inc.'s $20,000; the $8,000 of dividends is not. The excess is $340,000 - $20,000 - $256,000 = $64,000.\n\nSee [Excess Business Loss Limitation (IRC §461(l))](/tcp/passive-activity-and-at-risk-loss-limitations#excess-business-loss-limitation-irc-461l).",
+      "followups": [
+        "Why is the 2026 threshold lower than 2025's?",
+        "Do spouses combine business losses on a joint return?",
+        "What is the threshold for 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00889.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the business deductions allowed in 2026.** Sole proprietorship loss, $300,000, plus Kodiak losses released by the sale, $40,000 = $340,000.\n2. **List the business income.** Polar Inc. ordinary income, $20,000. Dividends are portfolio income and stay out.\n3. **Net them.** $340,000 - $20,000 = $320,000 of net business loss.\n4. **Pick the threshold.** Peyton is single: $256,000.\n5. **Compute the excess.** $320,000 - $256,000 = $64,000.\n\nThe answer is $64,000. On the exam, ask of each loss whether an earlier hurdle allowed it this year before counting it.",
+      "followups": [
+        "How much of the loss offsets Peyton's other income in 2026?",
+        "What if Peyton were married filing jointly?",
+        "What if the Kodiak losses were still suspended?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00889.mcq-explain-choices": 1,
+    "MCQ-TCP-00889.mcq-concept": 1,
+    "MCQ-TCP-00889.mcq-steps": 1
+  }
+}

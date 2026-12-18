@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00724",
+  "hash": "b38709cc8778",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00724.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000. The estate resold the land within 2 years, but a resale after the death of either party is an exception to the second disposition rule, so Dana reports only the gain on the payment she actually received.\n\n**$0.** This treats the son's death as ending Dana's installment gain, as if the note had passed at death. The note passes at death only when the holder dies. Dana is alive and still holds the note, so each payment she receives brings gain.\n\n**$24,000.** This is the answer. Dana's gross profit percentage is ($200,000 - $80,000) ÷ $200,000 = 60%. The resale came after the buyer's death, so the second disposition rule does not apply, and Dana recognizes 60% × $40,000 = $24,000 on the April 2027 installment.\n\n**$40,000.** This treats the whole installment as gain. Only the 60% gross profit percentage of each payment is gain; the other 40% is a recovery of basis.\n\n**$96,000.** This applies the second disposition rule: the lesser of the $220,000 resale price or the $200,000 contract price, minus the $40,000 received in 2026, is $160,000, and 60% × $160,000 = $96,000. That would be right for a resale by a living son within 2 years. A resale after the death of either party is one of the rule's exceptions.\n\nDana will report $24,000 again as each of the remaining $40,000 installments arrives.",
+      "followups": [
+        "What if the son had resold the land before he died?",
+        "What other exceptions apply to the second disposition rule?",
+        "What if Dana had died instead of her son?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00724.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exceptions to the second disposition rule for related party installment sales.\n\nIn plain English, the second disposition rule stops a family from cashing out through a related buyer while the seller keeps deferring gain. It treats the seller as paid when the related buyer resells within 2 years. But some resales are not tax planning at all, and the rule leaves them alone. A resale after someone dies is the clearest case: the estate sells because the owner died, not to cash out a deferral.\n\nThe rules:\n\n1. If a related buyer resells within **2 years**, the seller is treated as receiving the lesser of the resale price or the contract price, minus payments already received.\n2. The exceptions are narrow: a resale **after the death of either party**, an **involuntary conversion**, or a showing that **neither sale had a principal purpose of avoiding tax**.\n3. Without an acceleration, the seller simply reports payments × gross profit percentage as they arrive.\n\n| | Rule applies (no exception) | Death exception (Dana's case) |\n|---|---|---|\n| Amount treated as received in 2027 | $200,000 - $40,000 = $160,000 | $40,000 actually received |\n| Gain at 60% | $96,000 | $24,000 |\n\nThe son died in January 2027, and his estate resold in June 2027, so the resale came after the buyer's death. That is why the answer is $24,000. See [Related Party Installment Sales](/tcp/property-transactions/gains-and-losses-on-asset-disposition#related-party-installment-sales).",
+      "followups": [
+        "Who counts as related for the second disposition rule?",
+        "What if the son had resold three years later?",
+        "Why does the rule use the lesser of the two prices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00724.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the gross profit percentage.** ($200,000 - $80,000) ÷ $200,000 = 60%.\n2. **Check for a second disposition.** The son's estate resold in June 2027, within 2 years of the April 2026 sale.\n3. **Check the exceptions.** The resale came after the death of a party, the son, so the second disposition rule does not apply.\n4. **Find the 2027 payments.** The $40,000 installment the estate paid on April 1, 2027.\n5. **Compute the 2027 gain.** 60% × $40,000 = $24,000.\n\nAnswer: $24,000.\n\nWhen a related party resale appears, check the exceptions before you compute the acceleration. A death, an involuntary conversion, or a showing of no tax-avoidance purpose turns the question back into a plain installment sale.",
+      "followups": [
+        "What gain would Dana report in 2028?",
+        "How much total gain will Dana report on the sale?",
+        "What if the estate had resold for $150,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00724.mcq-explain-choices": 1,
+    "MCQ-TCP-00724.mcq-concept": 1,
+    "MCQ-TCP-00724.mcq-steps": 1
+  }
+}

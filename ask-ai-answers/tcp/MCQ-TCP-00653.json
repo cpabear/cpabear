@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00653",
+  "hash": "98b513eea6cb",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00653.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a warehouse bought in 2028 to store Bear's inventory. Property destroyed by fire must be replaced with property similar or related in service or use, within 2 years after the close of the year in which gain is first realized.\n\n**An office building bought in 2027 for Bear's headquarters.** The timing is fine, and an office building is like kind to a warehouse. But the like-kind standard applies only to condemned business or investment real property. A building lost to fire needs a replacement that serves the same function, and a headquarters does not store inventory.\n\n**Machinery bought in 2027 for Bear's factory.** Reinvesting in other business property is not enough. Machinery does not do what the warehouse did, so it is not similar or related in service or use.\n\n**A warehouse bought in 2028 to store Bear's inventory.** This is the answer. It serves the same function as the warehouse that burned. Bear first realized its gain in 2026, when it received proceeds exceeding the warehouse's basis, so the replacement period runs to December 31, 2028.\n\n**A warehouse bought in 2029 to store Bear's inventory.** The property is right, but the timing is not. This uses the 3-year period that applies to condemned business real property. For a fire, the period ended December 31, 2028.",
+      "followups": [
+        "When did Bear's replacement period begin?",
+        "Does Bear have to spend all of the insurance proceeds?",
+        "What if the insurer had paid Bear in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00653.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the functional-use test for replacement property after a casualty.\n\nSection 1033 allows deferral because the owner did not choose to give up its property and is putting things back the way they were. So for most conversions, the replacement must do the same job as the property it replaces: it must be **similar or related in service or use**. Only condemned business or investment real property gets the broader like-kind standard that §1031 uses.\n\n| Replacement for the burned warehouse | Like kind to it? | Same function? | Qualifies after a fire? |\n|---|---|---|---|\n| Office building for headquarters | Yes | No | No |\n| Machinery for the factory | No | No | No |\n| Warehouse to store inventory | Yes | Yes | Yes |\n\nTiming is the second test. For a fire, the replacement period ends 2 years after the close of the first tax year in which gain is realized. Bear received its proceeds in 2026, so its deadline is December 31, 2028. The 2028 warehouse meets both tests; the 2029 warehouse fails on timing. See [Replacement Property Requirements](/tcp/property-transactions/nontaxable-disposition-of-assets#replacement-property-requirements).",
+      "followups": [
+        "When would the like-kind test apply instead?",
+        "Would a warehouse bought before the fire qualify?",
+        "How is Bear's basis in the new warehouse found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00653.mcq-explain-choices": 2,
+    "MCQ-TCP-00653.mcq-concept": 2,
+    "MCQ-TCP-00653.mcq-remember": 1
+  }
+}

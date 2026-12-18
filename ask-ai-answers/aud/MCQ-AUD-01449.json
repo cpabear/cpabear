@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01449",
+  "hash": "3d08370d3e65",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01449.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is verification. An edit check that compares an invoice with data the system already holds, such as the vendor master file and the invoices already entered, verifies the transaction before it is recorded.\n\n**Authorization and approval.** An authorization is a decision by someone with authority to let a transaction go ahead, such as the budget holder approving a requisition before a purchase order is issued. The edit checks make no such decision. They test the invoice's data, so calling them an approval confuses who decides with what is checked.\n\n**Physical or logical.** Grizzly does have a logical control here: only the vendor master team can add vendors. That restriction protects the vendor master file. It is a separate control from the edit check that uses the file, and mixing the two up leads to this choice.\n\n**Reconciliation.** A reconciliation compares two records after the fact, such as vendor statements with the payables subledger, and finds errors already recorded. The edit checks act on each invoice as it is entered, so they are preventive, not detective.\n\n**Verification.** This is the answer. Rejecting a duplicate invoice number and rejecting an invoice from an unknown vendor are both edit checks, the same family as the three-way match. Each compares the invoice with other data and stops it if it fails, so the error never reaches the records.\n\n| Control | Type | Preventive or detective |\n|---|---|---|\n| Duplicate and unknown-vendor edit checks | Verification | Preventive |\n| Only the vendor master team adds vendors | Logical | Preventive |\n| Vendor statements reconciled to the subledger | Reconciliation | Detective |",
+      "followups": [
+        "Is the three-way match also a verification control?",
+        "How does segregation of duties differ from a logical control?",
+        "Why does a sound process need detective controls too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01449.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the five kinds of transaction-level controls the blueprint names, and how to tell them apart.\n\nIn plain English, each kind answers a different question. An authorization asks whether someone with authority let the transaction happen. A verification asks whether the transaction's data agree with something else. A reconciliation asks, after the fact, whether two records agree. A physical or logical control asks who can get at the assets or the system. Segregation of duties asks whether one person holds incompatible jobs.\n\nThe rule: verifications include the three-way match and edit checks that reject unknown vendors and duplicate invoice numbers. They are usually preventive, because the transaction is stopped before it is recorded. Reconciliations are usually detective.\n\nApplied to Grizzly: the ERP compares each incoming invoice with the invoices already entered and with the vendor master file, and rejects it if it fails either test. That is a verification. The rule that only the vendor master team can add vendors is a logical control, and it matters because the unknown-vendor check is only as good as the file it checks against. A fictitious vendor added by an unauthorized user would pass the edit check.\n\nThe chapter's table of control types is in [Automated and Manual Controls in the Flow](/aud/internal-control/controls-in-business-processes#automated-and-manual-controls-in-the-flow).",
+      "followups": [
+        "Which control types are usually detective?",
+        "What is an IT-dependent manual control?",
+        "How do ITGCs support edit checks like these?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01449.mcq-explain-choices": 1,
+    "MCQ-AUD-01449.mcq-concept": 1
+  }
+}

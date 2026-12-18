@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00365",
+  "hash": "0e75da43691e",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00365.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. Pat received a capital interest, a share of Kodiak's existing capital, for services, so she has ordinary income equal to its FMV: 20% × $500,000.\n\n**$0.** This treats the interest as a profits interest, which is generally not taxed when received, or treats the exchange as a tax-free §721 contribution. Neither fits. Services are not property, so §721 does not cover them, and a fully vested 20% interest in capital is a capital interest, taxed on receipt.\n\n**$40,000.** This values the interest at 20% × $200,000 of adjusted basis. Basis is what Kodiak paid for its assets, not what Pat received. Her compensation is the value of the interest, measured by the assets' FMV.\n\n**$60,000.** This taxes Pat on 20% × ($500,000 - $200,000) = $60,000, her share of the assets' appreciation only. A capital interest gives her a share of all of the capital, basis and appreciation alike. If Kodiak liquidated right after she joined, she would walk away with 20% × $500,000 = $100,000.\n\n**$100,000.** This is the answer. The interest is worth 20% × $500,000 = $100,000, and Kodiak has no liabilities to change that. Pat reports $100,000 of ordinary income, and her outside basis starts at that amount.\n\nKodiak's expected $150,000 of 2026 income is there to distract. Pat shares in income as Kodiak earns it after she joins; it does not change the value she received on July 1.",
+      "followups": [
+        "How would a profits interest be taxed to Pat?",
+        "What is Pat's outside basis right after July 1?",
+        "How does Pat's share of Kodiak's 2026 income get allocated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00365.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when a partner receives a partnership interest for services rather than for cash or property.\n\nSection 721 makes contributions of **property** tax-free. Services are not property, so an interest received for them is compensation, and the question becomes what kind of interest it is:\n\n| Interest received for services | What it is | Tax when received |\n|---|---|---|\n| **Capital interest** | A share of the capital the partnership already has | Ordinary income equal to its FMV |\n| **Profits interest** | A share only of future profits and appreciation | Generally none |\n\nThe test for a capital interest is liquidation: if the partnership sold its assets at FMV and liquidated right after the partner joined, would the partner receive something? A capital interest says yes.\n\nPat received a fully vested 20% interest in capital and profits. If Kodiak liquidated on July 1, she would receive 20% of its $500,000 of assets, so she holds a capital interest worth $100,000. That is ordinary income to her for 2026, and it becomes her starting outside basis. The assets' $200,000 adjusted basis and Kodiak's expected income do not enter the computation. See [Services Performed by a Partner](/tcp/entity-tax-compliance/partnerships#services-performed-by-a-partner).",
+      "followups": [
+        "Why isn't a profits interest taxed when received?",
+        "Why doesn't §721 cover a contribution of services?",
+        "What if Kodiak had $100,000 of liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00365.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether §721 applies.** Pat contributed only services. Services are not property, so the interest is compensation.\n2. **Decide what kind of interest she received.** A fully vested 20% interest in capital and profits gives her a share of existing capital: a capital interest, taxed when received.\n3. **Measure its value.** Use FMV, not basis: 20% × $500,000 = $100,000. Kodiak has no liabilities to reduce the value of its capital.\n4. **Set aside the expected income.** The $150,000 Kodiak expects to earn for 2026 is allocated as it is earned and is not part of what Pat received on July 1.\n5. **Record the result.** Pat reports $100,000 of ordinary income, and her outside basis starts at $100,000.\n\nAnswer: $100,000.\n\nOn an interest-for-services question, ask first whether the partner would get anything in an immediate liquidation. Yes means a capital interest taxed at FMV; no means a profits interest.",
+      "followups": [
+        "What if the assets' FMV had been $800,000?",
+        "What if Pat received only a 20% profits interest?",
+        "What if Pat received a 10% capital interest instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00365.mcq-explain-choices": 1,
+    "MCQ-TCP-00365.mcq-concept": 1,
+    "MCQ-TCP-00365.mcq-steps": 1
+  }
+}

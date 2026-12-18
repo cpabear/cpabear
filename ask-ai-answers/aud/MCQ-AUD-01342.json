@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01342",
+  "hash": "5f018d7bfb4d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01342.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is deciding on continuance of the client relationship. At the start of every engagement, recurring ones included, the auditor decides whether to keep the client, and doubts about management's integrity go straight to that decision.\n\n**Establishing the terms of the engagement.** The terms, such as the objective and scope of the audit, management's responsibilities, and the form of the report, are agreed and documented in an engagement letter. That step assumes the firm is going ahead. It does not answer whether Honeycomb should keep a client whose CFO is charged with misleading lenders.\n\n**Deciding on continuance of the client relationship.** This is the answer. Procedures on acceptance or continuance ask whether anything about the client, above all management's integrity, would make the firm unwilling to proceed. A CFO charged with misleading lenders about sales is exactly that kind of issue.\n\n**Evaluating compliance with independence requirements.** Independence is about the firm and its people: their financial interests in Kodiak, their relationships with it, and other threats to their objectivity. The CFO's conduct says nothing about Honeycomb's independence. Mixing up the client's ethics with the auditor's ethics leads to this choice.\n\n**Setting materiality.** Materiality is a significant factor in the overall audit strategy, which comes after the three preliminary activities. It is not one of them.\n\nThe unchanged year-end and audit committee are background facts. They do not lessen the concern about management.",
+      "followups": [
+        "Are the preliminary activities repeated on every recurring audit?",
+        "How do these activities feed into the overall audit strategy?",
+        "What would be an independence issue at this stage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01342.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the preliminary engagement activities and what each one is for. Before planning in earnest, the auditor makes sure nothing would make it unwilling to do the audit.\n\nThe rule: at the start of each engagement, new or recurring, the auditor performs three preliminary activities:\n\n1. Procedures on the **acceptance or continuance** of the client relationship and the engagement\n2. An evaluation of compliance with **ethical requirements**, including independence\n3. Establishing an **understanding of the terms** of the engagement, documented in an engagement letter\n\nEach answers a different question. Continuance asks whether the firm should keep this client, and management's integrity is central to it. The ethics evaluation asks whether the firm and its people can do the work, for example whether they are independent. The terms set out what the engagement will be once the firm decides to go ahead.\n\nApplied to Kodiak: five years as Kodiak's auditor do not let Honeycomb skip these steps. A charge that the CFO misled lenders about sales raises doubt about management's integrity, which is the issue continuance procedures address. Only after Honeycomb decides to continue does it agree the terms and move on to the overall audit strategy, where it sets materiality.\n\nSee [Preliminary Engagement Activities](/aud/audit-planning-and-risk-assessment/planning-the-audit#preliminary-engagement-activities).",
+      "followups": [
+        "Why is materiality set in the strategy instead?",
+        "Does a first-year audit need more planning than this one?",
+        "What other issues could make the auditor unwilling to proceed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01342.mcq-explain-choices": 1,
+    "MCQ-AUD-01342.mcq-concept": 1
+  }
+}

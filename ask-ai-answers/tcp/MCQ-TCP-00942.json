@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00942",
+  "hash": "07401a90f71d",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00942.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $172,200. The branch profits tax is 30% of the dividend equivalent amount: the year's effectively connected E&P after U.S. tax, reduced by any increase in U.S. net equity or increased by any decrease.\n\n**$30,000.** This taxes only the $100,000 of earlier earnings the branch sent home (30% × $100,000). The base starts with the whole year's effectively connected E&P, $474,000, which is treated as leaving the branch unless it is reinvested there. The decrease in net equity is added to that amount, not used in place of it.\n\n**$112,200.** This subtracts the decrease: 30% × ($474,000 - $100,000). The adjustment runs the other way. An increase in U.S. net equity means earnings stayed in the branch, and it reduces the base. A decrease means earlier reinvested earnings left, and it adds to the base.\n\n**$142,200.** This ignores the change in net equity: 30% × $474,000. That would be right if net equity had not changed. Earnings reinvested in earlier years escaped the tax then, and they are taxed now that they have left the branch.\n\n**$172,200.** This is the answer: 30% × ($474,000 + $100,000) = 30% × $574,000.\n\nThe tax mirrors what the foreign parent of a U.S. subsidiary would pay: withholding tax on the dividends the subsidiary pays out. A branch that sends home all of this year's earnings plus $100,000 from earlier years has, in effect, paid a $574,000 dividend. Kodiak AG's total U.S. tax for the year is the $126,000 regular tax on its $600,000 of effectively connected income plus the $172,200 branch profits tax.",
+      "followups": [
+        "What if the branch's U.S. net equity had increased by $100,000?",
+        "How could a treaty change Kodiak AG's branch profits tax?",
+        "Does the branch profits tax apply to a U.S. subsidiary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00942.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the branch profits tax on a foreign corporation's U.S. branch.\n\nThe idea: a foreign corporation can do business in the United States through a U.S. subsidiary or through a branch. A subsidiary's profits are taxed twice: the subsidiary pays the 21% corporate tax, and its dividends to the foreign parent bear a 30% withholding tax unless a treaty reduces it. Without another rule, a branch would pay only the first tax. The branch profits tax, 30% unless a treaty reduces it, supplies the second.\n\nThe rule: the tax applies to the branch's dividend equivalent amount, which measures the earnings treated as leaving the branch. Start with effectively connected E&P for the year, after U.S. income tax. Subtract any increase in U.S. net equity, because those earnings were reinvested in U.S. branch assets. Add any decrease, because earnings reinvested in earlier years have now been taken out.\n\nHere, Kodiak AG's effectively connected E&P is $474,000 ($600,000 of income less $126,000 of U.S. tax), and its U.S. net equity fell by $100,000. The dividend equivalent amount is $474,000 + $100,000 = $574,000, and with no treaty the tax is 30% × $574,000 = $172,200.\n\nSee [A Foreign Corporation With U.S. Operations](/tcp/entity-tax-compliance/c-corporations#a-foreign-corporation-with-us-operations).",
+      "followups": [
+        "How is a foreign corporation's FDAP income taxed?",
+        "When does a treaty let the United States tax business profits?",
+        "What does an increase in U.S. net equity represent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00942.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with effectively connected E&P after U.S. tax.** $474,000, which is the $600,000 of income less 21% × $600,000 = $126,000 of tax.\n2. **Adjust for the change in U.S. net equity.** Net equity decreased by $100,000, so add it: $474,000 + $100,000 = $574,000. An increase would be subtracted.\n3. **Find the rate.** Kodiak AG's country has no treaty with the United States, so the rate is 30%.\n4. **Compute the tax.** 30% × $574,000 = $172,200.\n\nThe branch profits tax is $172,200. On the exam, remember the direction: money staying in the branch lowers the base, and money leaving it raises the base.",
+      "followups": [
+        "What is Kodiak AG's total U.S. tax for 2026?",
+        "How would a 5% treaty rate change the answer?",
+        "What if net equity had increased by $474,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00942.mcq-explain-choices": 1,
+    "MCQ-TCP-00942.mcq-concept": 1,
+    "MCQ-TCP-00942.mcq-steps": 1
+  }
+}

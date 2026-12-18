@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01732",
+  "hash": "cb62be5cce4e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01732.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the Library Fund. Besides the general fund, a budgetary comparison is required only for each major special revenue fund that has a legally adopted annual budget, and the Library Fund is the only fund in the list that meets every condition.\n\n**The Library Fund.** It is a special revenue fund, it is major, and it has a legally adopted annual budget. All three facts are needed, and all three are present, so Grizzly County presents a schedule for it as RSI.\n\n**The Tourism Fund.** It has a legally adopted annual budget but is nonmajor. Nonmajor special revenue funds do not require a comparison. The county may present one voluntarily, but that schedule is supplementary information outside RSI.\n\n**The Courthouse Fund.** Being major is not enough. The requirement covers only the general fund and major special revenue funds, and a capital projects fund is neither. Capital projects funds usually have project-length budgets, as this one does, so there is no annual budget to compare with in any case.\n\n**The Airport Fund.** An enterprise fund is a proprietary fund. Proprietary and fiduciary funds are not part of the required comparison, even when, like the Airport Fund, they are major and have a legally adopted annual budget.\n\n| Fund | Special revenue? | Major? | Annual budget? | Comparison required? |\n|---|---|---|---|---|\n| Library Fund | Yes | Yes | Yes | Yes |\n| Tourism Fund | Yes | No | Yes | No |\n| Courthouse Fund | No | Yes | No | No |\n| Airport Fund | No | Yes | Yes | No |\n\nSo the county presents two schedules as RSI: one for the general fund and one for the Library Fund.",
+      "followups": [
+        "What if the Library Fund had no annual budget?",
+        "Where would a voluntary Tourism Fund schedule go?",
+        "Does a major debt service fund need a comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01732.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which funds need a budgetary comparison schedule.\n\nThe idea is that the comparison covers a government's main operating funds that are run under an annual budget enacted into law. Those are the funds where readers most want to know whether the government spent as authorized, and they are the funds that have an annual budget to compare with.\n\nThe rule: budgetary comparison schedules are required for the **general fund** and for each **major special revenue fund** that has a **legally adopted annual budget**. Every condition counts. A nonmajor special revenue fund does not need one, though a government may present one voluntarily outside RSI. Capital projects funds, which usually have project-length budgets, debt service funds, and proprietary and fiduciary funds are outside the requirement.\n\nApplied to Grizzly County:\n\n- The general fund always needs a comparison.\n- The Library Fund is a major special revenue fund with a legally adopted annual budget, so it needs one.\n- The Tourism Fund is a special revenue fund with a budget, but it is nonmajor.\n- The Courthouse Fund is a capital projects fund with a project-length budget.\n- The Airport Fund is an enterprise fund, which is a proprietary fund.\n\nSo the county presents two schedules as RSI. The table and the warning in [Which Funds Require a Comparison](/bar/governmental-financial-statements/budgetary-comparison-reporting#which-funds-require-a-comparison) summarize the rule, and the [Decision Flow](/bar/governmental-financial-statements/budgetary-comparison-reporting#decision-flow) walks through it as two questions.",
+      "followups": [
+        "Does a voluntary schedule count as RSI?",
+        "What if the Tourism Fund were a major fund?",
+        "How must the required schedules be presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01732.mcq-explain-choices": 1,
+    "MCQ-BAR-01732.mcq-concept": 1
+  }
+}

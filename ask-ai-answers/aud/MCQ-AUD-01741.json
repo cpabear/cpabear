@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01741",
+  "hash": "67dbf0068bd9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01741.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a material weakness. A material misstatement that the entity's own controls failed to catch, found only by the auditor, shows a reasonable possibility that a material misstatement will not be prevented, or detected and corrected, on a timely basis.\n\n**A significant deficiency, because Polar corrected the misstatement.** The correction came only after the auditor found the error, so it shows that the control failed rather than worked. Correcting a misstatement afterward does not reduce the severity of the deficiency that let it through. A significant deficiency is less severe than a material weakness yet important enough to merit the attention of those charged with governance; this deficiency is worse than that.\n\n**A material weakness.** This is the answer. The cutoff review did not operate in the fourth quarter, and a material overstatement of sales reached year-end undetected. That fits the definition, and it matches the sample letter, where reconciliations that were not performed let material misstatements through and the auditor evaluated the deficiency as a material weakness.\n\n**A deficiency to discuss with management orally.** Deficiencies less severe than significant deficiencies, if they merit management's attention, can go to management orally or in writing. A deficiency that let a material misstatement through is far more severe and must be communicated in writing to management and those charged with governance.\n\n**No deficiency at all.** The deficiency is in the control, not in the final statements. Statements that are fairly stated only because the auditor found the error and Polar corrected it say nothing in favor of Polar's own controls.",
+      "followups": [
+        "When is the written communication due for a nonissuer?",
+        "How should the letter explain this weakness's potential effects?",
+        "Can the auditor report that no significant deficiencies exist?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01741.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor classifies a deficiency in the written communication of internal control matters.\n\nThe idea: the letter sorts problems in internal control by how bad they could be. The worst category, a material weakness, is for controls so weak that a material error could slip through and not be caught in time. A material error that actually slipped through, caught only by the auditor, is about the clearest sign of that.\n\nThe rule: the letter defines the categories. A deficiency exists when a control does not allow management or employees, in the normal course of their work, to prevent, or detect and correct, misstatements on a timely basis. A material weakness is a deficiency, or a combination of deficiencies, such that there is a reasonable possibility that a material misstatement of the financial statements will not be prevented, or detected and corrected, on a timely basis. A significant deficiency is less severe than a material weakness yet important enough to merit the attention of those charged with governance. Both must be communicated in writing to management and those charged with governance.\n\nApplied to Polar: the quarterly cutoff review did not operate, and the auditor's procedures found a material overstatement of sales that Polar's controls missed. Polar corrected it only after the auditor pointed it out. That is the pattern of the sample's reconciliation failure, which the auditor treats as a material weakness, so Polar's deficiency is reported as a material weakness.\n\nSee [Communication of Internal Control Deficiencies](/aud/completing-the-audit-and-reporting/sample-audit-letters#communication-of-internal-control-deficiencies).",
+      "followups": [
+        "Who receives the written communication of a material weakness?",
+        "What statements open the internal control letter?",
+        "Must the letter put a dollar amount on the weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01741.mcq-explain-choices": 1,
+    "MCQ-AUD-01741.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01052",
+  "hash": "17f07afbaa2b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01052.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,470,000. The decrease in compensated absences is added, the decrease in unavailable revenue is subtracted, and the transfer between governmental funds is not a reconciling item.\n\n**$1,470,000.** This is the answer: $1,500,000 + $90,000 - $120,000 = $1,470,000. Employees used, and were paid for, more leave than they earned, so the funds' expenditures (leave that matured and was paid) exceeded the government-wide expense (leave earned) by $90,000. And the funds recognized $120,000 of older property taxes as revenue in Year 2 that the government-wide statements recognized in earlier years, when it was earned.\n\n**$1,590,000.** This leaves out the change in unavailable revenue: $1,500,000 + $90,000. When older taxes are collected, they become available, and the funds recognize them as revenue in Year 2. The statement of activities recognized them when they were earned, in earlier years, so the $120,000 is subtracted.\n\n**$1,670,000.** This adds back the $200,000 transfer: $1,470,000 + $200,000. The General Fund's transfer out and the debt service fund's transfer in are both inside governmental activities. They net to zero in total fund balances and are eliminated government-wide, so there is nothing to reconcile.\n\n**$1,710,000.** This adds the decrease in unavailable revenue instead of subtracting it: $1,500,000 + $90,000 + $120,000. An increase in revenue earned but not available is added, because the funds have not yet recognized revenue the accrual basis already has. A decrease reverses that, so it is subtracted.",
+      "followups": [
+        "What if compensated absences had increased by $90,000?",
+        "What if the unavailable revenue had increased instead?",
+        "What worksheet entry records the compensated absences change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01052.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two accruals that moved in the less familiar direction, plus a transfer that never becomes a reconciling line.\n\n**Compensated absences.** Government-wide, the expense is the leave employees earn in the year. A governmental fund records expenditures only for leave that has matured, such as leave used and paid in the year. When employees use more leave than they earn, the liability shrinks, and the funds' expenditures exceed the expense. So a decrease in the liability is added; an increase, the usual case, is subtracted.\n\n**Unavailable revenue.** A fund recognizes property taxes when they are available; the accrual basis recognizes them when earned. When older taxes are collected, the fund recognizes revenue in Year 2 that the government-wide statements recognized years before. So a decrease in revenue earned but not available is subtracted; an increase is added.\n\n**Transfers between governmental funds.** The transfer out and the transfer in cancel in total fund balances and are eliminated government-wide, so a transfer never appears as a reconciling line.\n\n| Item | Change in Year 2 | Reconciliation |\n|---|---|---|\n| Compensated absences liability | Decreased $90,000 | Add $90,000 |\n| Revenue earned but not available | Decreased $120,000 | Subtract $120,000 |\n| Transfer, General Fund to debt service fund | $200,000 | None |\n\n$1,500,000 + $90,000 - $120,000 = $1,470,000. See [Example: Operating Statement Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-operating-statement-reconciliation).",
+      "followups": [
+        "Why does a decrease in a liability get added back?",
+        "Where does the transfer go on the conversion worksheet?",
+        "How do unmatured compensated absences appear in the funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01052.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the funds.** Net change in fund balances: $1,500,000.\n2. **Adjust for compensated absences.** The liability fell by $90,000, so the funds' expenditures (leave paid) exceeded the expense (leave earned) by $90,000. Add it: $1,500,000 + $90,000 = $1,590,000.\n3. **Adjust for unavailable revenue.** It fell by $120,000, which means the funds recognized $120,000 of revenue in Year 2 that the government-wide statements recognized in earlier years. Subtract it: $1,590,000 - $120,000 = $1,470,000.\n4. **Drop the transfer.** It moves resources between two governmental funds, so it nets to zero in total fund balances and is eliminated government-wide.\n\nThe answer is $1,470,000.\n\nOn the exam, watch the direction of each change. A decrease in a liability or in unavailable revenue flips the usual sign, so work out which view recorded more before you add or subtract.",
+      "followups": [
+        "How does the worksheet eliminate the $200,000 transfer?",
+        "Why do older taxes become revenue in the funds this year?",
+        "Would these items appear in the balance sheet reconciliation too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01052.mcq-explain-choices": 1,
+    "MCQ-BAR-01052.mcq-concept": 1,
+    "MCQ-BAR-01052.mcq-steps": 1
+  }
+}

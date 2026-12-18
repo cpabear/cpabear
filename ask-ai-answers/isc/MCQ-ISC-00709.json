@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00709",
+  "hash": "d167c6deb998",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00709.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the changes and the subservice disclosures are both incomplete. Moving the payroll servers from Kingfisher to Kodiak in March was a significant change during the period, and it also brought in a second subservice organization that the description never mentions.\n\n**Nothing is incomplete, since the change log shows no changes.** The change log is itself incomplete: it missed the move. The IT steering committee minutes are a record kept for another purpose, and they show a significant change the log did not capture. A description built from the log inherits the log's gap.\n\n**Only the subservice organization disclosures are incomplete.** Kodiak must be presented, along with Kingfisher for the months before March. But the move is also a significant change, and a Type 2 description must include its relevant details, so the changes disclosure falls short too.\n\n**Only the disclosure of significant changes during the period is incomplete.** The move must be described, but the description also presents Kingfisher as the only provider. AT-C 320.15 asks for the services performed by each subservice organization and whether the carve-out or inclusive method is used, with the CSOCs among the controls, so Kodiak's services, its method, and the CSOCs assumed there must be presented as well.\n\n**The changes and the subservice disclosures are both incomplete.** This is the answer. A Type 2 description covers the whole period, October 1, Year 1, to September 30, Year 2. It must give the relevant details of the March move, and it must present both providers: Kingfisher before the move and Kodiak after it, each with the method used and the CSOCs.",
+      "followups": [
+        "What should Bear Co.'s description say about the March move?",
+        "Which other records reveal providers missing from the vendor list?",
+        "Does Bear Co. need to monitor both hosting providers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00709.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one event can leave gaps in two parts of a SOC 1® Type 2 description, and how the service auditor finds them.\n\nThe idea: a Type 2 description covers a period, so it must present the system as it was throughout that period, not just at its end. When a service organization switches vendors midway, two things change at once: the system itself (a change), and who helps run it (the subservice organizations). And because the description was built from the change log, which missed the move, both gaps went unnoticed until the service auditor read a record kept for another purpose.\n\nThe rules for a SOC 1® description:\n\n- A Type 2 description must include relevant details of changes to the system during the period.\n- AT-C 320.15 asks for the services performed by any subservice organization and whether the carve-out or inclusive method is used, with the CSOCs among the specified controls (items 6 and 7).\n\n| Part of the period | Hosting provider | What the description must present |\n|---|---|---|\n| October, Year 1, to March, Year 2 | Kingfisher | Its services, the carve-out method, and the CSOCs |\n| March to September 30, Year 2 | Kodiak Corp. | Its services, the method used, and the CSOCs |\n| March, Year 2 | The move itself | The relevant details of the change |\n\nBear Co.'s draft has Kingfisher alone and no changes, so both the changes disclosure and the subservice disclosures are incomplete. Minutes of the board and IT steering committee are exactly the kind of record that reveals decisions on platforms and providers. See [Records That Reveal Incidents and Changes](/isc/soc-engagements/the-system-description#records-that-reveal-incidents-and-changes).",
+      "followups": [
+        "How would a SOC 2® description handle the same move?",
+        "Why did the change log miss the move?",
+        "What if Kodiak's controls were not needed for the objectives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00709.mcq-explain-choices": 1,
+    "MCQ-ISC-00709.mcq-concept": 1,
+    "MCQ-ISC-00709.mcq-remember": 1
+  }
+}

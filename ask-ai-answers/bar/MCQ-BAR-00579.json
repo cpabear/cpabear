@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00579",
+  "hash": "4f5c55245fb7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00579.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is designing molds that involve a new casting technology. Designing tools, jigs, molds, and dies is R&D when the design involves new technology; the other three activities support commercial production of products Kodiak already makes or has approved.\n\n**Designing a new factory to produce an approved pump model.** Designing, building, or starting up production facilities adds production capacity, not new knowledge. The only facilities that count as R&D are pilot plants and facilities used for a single R&D project, and a factory for an approved model is neither.\n\n**Making a seasonal design change to an existing pump.** Seasonal or periodic design changes and routine efforts to refine an existing product are sustaining engineering. They keep a current product up to date rather than create a new product or process.\n\n**Troubleshooting a breakdown on the production line.** Fixing breakdowns during commercial production is operations and maintenance. It restores a known process; it does not search for anything new.\n\n**Designing molds that involve a new casting technology.** This is the answer. Turning a new technology into the tools needed to use it is development work, so the cost is R&D expense. Had the molds been a routine design for existing technology, the work would be part of manufacturing instead.",
+      "followups": [
+        "What if the new factory were a pilot plant?",
+        "Would designing routine dies for an existing pump count?",
+        "How are the three excluded activities accounted for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00579.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the boundary of ASC 730: which activities count as R&D and which only look like it.\n\nThe idea: R&D creates something new, either new knowledge or a design for a new product or process, or a significant improvement to an existing one. Work that keeps an existing product line running, refines it routinely, or expands capacity to make it is part of operations, however technical it is.\n\nThe rule: ASC 730 lists designing tools, jigs, molds, and dies that involve **new technology** as a typical R&D activity. It excludes the routine design of such tools, and also:\n\n| Activity | Why it is not R&D |\n|---|---|\n| Designing or building production facilities (other than pilot plants and single-project R&D facilities) | Builds production capacity, not new knowledge |\n| Seasonal or periodic design changes to an existing product | Sustaining engineering |\n| Troubleshooting breakdowns during commercial production | Operations and maintenance |\n\nFor Kodiak, the molds are the one activity that applies a new technology. The factory is for a model already approved, the design change refines an existing pump, and the troubleshooting keeps the line running. So designing molds that involve a new casting technology is the answer. See [Costs That Are Not R&D](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#costs-that-are-not-rd).",
+      "followups": [
+        "Is engineering follow-through after production starts R&D?",
+        "What makes a tool design routine rather than new?",
+        "Is a facility used for one R&D project R&D?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00579.mcq-explain-choices": 1,
+    "MCQ-BAR-00579.mcq-concept": 1,
+    "MCQ-BAR-00579.mcq-remember": 1
+  }
+}

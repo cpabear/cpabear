@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01240",
+  "hash": "9ad24c04c089",
+  "answers": [
+    {
+      "id": "MCQ-REG-01240.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,000; long-term capital gain. Because a contribution is tax free, the partnership takes the partner's carryover basis in the property, and the partner's holding period carries over with it.\n\n**$4,000; short-term capital gain.** This treats the contribution as if Grizzly bought the land for its $50,000 fair market value on March 1, 2026: a new basis and a new holding period. A tax-free contribution gives Grizzly neither. It steps into Sarah's position.\n\n**$4,000; long-term capital gain.** The character is right, because the holding period does carry over, but the basis is wrong. Grizzly's basis is Sarah's $30,000 adjusted basis, not the $50,000 value, so the gain is not $54,000 - $50,000 = $4,000.\n\n**$24,000; short-term capital gain.** The amount is right, but this starts Grizzly's holding period on the contribution date, giving only five months. Sarah's four years of holding count toward Grizzly's, so Grizzly has held the land for more than a year.\n\n**$24,000; long-term capital gain.** This is the answer. The gain is $54,000 - $30,000 = $24,000, and with Sarah's holding period added to Grizzly's, it is long-term capital gain, separately stated on Schedule K.\n\nThe $20,000 of gain built into the land when Sarah contributed it ($50,000 - $30,000) was not taxed at the contribution. Carryover basis preserves it, so it is taxed when Grizzly sells.",
+      "followups": [
+        "What is Sarah's outside basis after the contribution?",
+        "What if the land had been subject to a mortgage?",
+        "Why doesn't Grizzly get a fair market value basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01240.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests **inside basis**: the partnership's basis in property a partner contributes.\n\n**The idea.** A contribution under §721 is tax free, but the gain built into the property does not disappear. The partnership steps into the partner's shoes: it takes the property with the partner's basis and the partner's holding period. Gain that was in the property when it was contributed is taxed later, when the partnership sells.\n\n**The rule.** The partnership's inside basis in contributed property is the partner's carryover basis, and the partner's holding period carries over as well.\n\n**Applied here.** Sarah's land had a $30,000 adjusted basis and a $50,000 value when she contributed it, so Grizzly's basis is $30,000. Grizzly sells for $54,000, a $24,000 gain: the $20,000 built in at the contribution plus $4,000 of appreciation while Grizzly held the land. Grizzly held the land only five months, but Sarah's four years count, so the gain is long-term capital gain. Capital gains get preferential rates and are netted with each partner's own capital items, so Grizzly reports the gain as a separately stated item.\n\nSee [Inside basis](/reg/taxation-of-entities/general-partnership#inside-basis).",
+      "followups": [
+        "How is inside basis different from outside basis?",
+        "Does Sarah's outside basis also start at $30,000?",
+        "What if Sarah had held the land for only six months?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01240.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Grizzly's basis in the land.** A §721 contribution gives the partnership the partner's carryover basis: $30,000. The $50,000 fair market value is not used.\n2. **Compute the gain.** $54,000 sale price - $30,000 basis = $24,000.\n3. **Find the holding period.** Sarah held the land four years, and her holding period carries over. Grizzly held it from March 1 to August 1, 2026, five months. Total: four years and five months, more than one year.\n4. **Classify the gain.** Land held as an investment for more than a year produces long-term capital gain, separately stated on Schedule K.\n\nAnswer: $24,000; long-term capital gain. Exam habit: when property arrives by tax-free contribution, carry over basis and holding period together.",
+      "followups": [
+        "What if Grizzly had sold the land for $45,000?",
+        "Does Sarah recognize any gain when she contributes the land?",
+        "Where does Grizzly report the gain on its return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01240.mcq-explain-choices": 1,
+    "MCQ-REG-01240.mcq-concept": 1,
+    "MCQ-REG-01240.mcq-steps": 1
+  }
+}

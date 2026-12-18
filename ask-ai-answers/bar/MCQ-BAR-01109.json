@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01109",
+  "hash": "f4c28b30e068",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01109.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000: $30,000 for the water rights over 40 years, including the renewal, and $30,000 for the timber rights over their 10-year term. The permanent easement has an indefinite useful life and is not amortized.\n\n**$30,000.** This amortizes only one of the rights. It treats the water rights as having an indefinite life because they can be renewed, leaving just the timber rights' $30,000. But the water rights can be renewed only once, so their life ends after 20 + 20 = 40 years. A life with a known end is finite, and the rights are amortized.\n\n**$45,000.** This counts the renewal period for the timber rights too: $300,000 ÷ 20 = $15,000, plus the water rights' $30,000. Renewing the timber rights requires paying the market price at the time of renewal, which is not a nominal outlay, so their useful life is the 10-year term.\n\n**$60,000.** This is the answer. Water rights: $1,200,000 ÷ 40 = $30,000. Timber rights: $300,000 ÷ 10 = $30,000. Easement: none. Total: $30,000 + $30,000 = $60,000.\n\n**$90,000.** This ignores the renewal period for the water rights: $1,200,000 ÷ 20 = $60,000, plus the timber rights' $30,000. The county plans to renew, the state routinely grants renewals, and the fee is nominal, so the renewal counts in the useful life.",
+      "followups": [
+        "What makes the easement's useful life indefinite?",
+        "What if the water rights could be renewed indefinitely?",
+        "How would amortization be recorded for the water rights?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01109.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how long an intangible asset's useful life is, and when it has none to amortize at all.\n\n**Indefinite lives.** Under GASB 51, an intangible asset has an indefinite useful life when no legal, contractual, regulatory, technological, or other factor limits it. A permanent right-of-way easement is the usual example, and it is not amortized.\n\n**Rights with a term.** An intangible asset that comes from a legal or contractual right has a useful life no longer than the term of the right. Renewal periods count only if there is evidence the government will seek renewal and be able to achieve it, and any outlays needed to renew are nominal compared with the service capacity the renewal provides. A right that can be renewed only by paying close to its market price does not qualify.\n\n| Asset | Life | Year 2 amortization |\n|---|---|--:|\n| Permanent easement | Indefinite: nothing limits it | $0 |\n| Water rights | 40 years: renewal counts (planned, routinely granted, nominal fee) | $1,200,000 ÷ 40 = 30,000 |\n| Timber rights | 10 years: renewal costs the market price | $300,000 ÷ 10 = 30,000 |\n| Total | | $60,000 |\n\nNote that a renewal option does not make a life indefinite. The water rights can be renewed once, so their life still ends after 40 years. Total amortization is $60,000. See [Intangible Assets With Indefinite Useful Lives](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#intangible-assets-with-indefinite-useful-lives).",
+      "followups": [
+        "What evidence shows a government will achieve renewal?",
+        "Is a lease asset an intangible asset too?",
+        "What if the state rarely granted water right renewals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01109.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **The easement.** Permanent, with no expiration: indefinite useful life, so no amortization.\n2. **The water rights' useful life.** The 20-year term plus one 20-year renewal, because the county plans to renew, the state routinely grants renewals, and the fee is nominal: 40 years.\n3. **The water rights' amortization.** $1,200,000 ÷ 40 = $30,000.\n4. **The timber rights' useful life.** Renewal requires paying the market price, which is not nominal, so only the 10-year term counts.\n5. **The timber rights' amortization.** $300,000 ÷ 10 = $30,000.\n6. **Add them.** $0 + $30,000 + $30,000 = $60,000.\n\nThe answer is $60,000.\n\nOn the exam, test each renewal on three points: will the government seek it, can it get it, and is the cost nominal? All three must hold before the renewal period counts.",
+      "followups": [
+        "What if the water rights were renewable for a market-price fee?",
+        "How are these assets shown in the capital asset note?",
+        "What is the water rights' carrying amount after Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01109.mcq-explain-choices": 1,
+    "MCQ-BAR-01109.mcq-concept": 1,
+    "MCQ-BAR-01109.mcq-steps": 1
+  }
+}

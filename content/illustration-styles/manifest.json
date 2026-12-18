@@ -1,0 +1,1148 @@
+{
+  "model": "gpt-image-2.5-flare",
+  "batch": "batch_6b1bc962993c81908e343ddf97d5b41e",
+  "made": "2026-12-11",
+  "settings": {
+    "size": "1024x1024",
+    "quality": "low",
+    "background": "transparent"
+  },
+  "common": "The picture will be shown on both a white page and a near-black page, so it contains no black, no white, no gray, and no dark outlines. The background is fully transparent: no paper, canvas, fabric, backdrop shape, frame, border, ground line, or cast shadow behind or under the subject. No text, letters, numbers, or words anywhere, including on the book pages and the coins. The subject is centered with even padding.",
+  "subjects": {
+    "brown-bear": "A friendly grown brown bear (warm brown fur, tan muzzle, dark nose) sitting at a wooden desk, studying an open textbook, with a stack of books and a desk lamp beside it.",
+    "polar-bear": "A friendly grown polar bear (creamy ivory fur with cool glacier-blue shading, dark nose) in a teal sweater or azure scarf, sitting at a wooden table beside a level balance scale with gold coins on one pan and an emerald book on the other.",
+    "bear": "A friendly bear sitting at a small desk, studying an open book, with a short stack of books and a desk lamp beside it.",
+    "scale": "A balance scale with its beam level: a small stack of coins on one pan and a closed book on the other."
+  },
+  "palettes": {
+    "glacier": {
+      "label": "Full color",
+      "colors": [
+        "#7c4728",
+        "#efeae0",
+        "#00ab4f",
+        "#009ff9",
+        "#00b0a2",
+        "#fef925",
+        "#ff5e55"
+      ],
+      "prompt": "Natural bear fur (warm brown and tan for the brown bear; creamy ivory and pale glacier blue for the polar bear) paired with the Glacier site palette for props and accents: green #00ab4f, azure #009ff9, teal #00b0a2, lemon #fef925, and coral red #ff5e55, on a transparent background."
+    },
+    "green": {
+      "label": "One color",
+      "colors": [
+        "#00ab4f"
+      ],
+      "prompt": "Palette: a single color, green #00ab4f, for every mark. Lighter tints of that same green are allowed where the medium needs a softer tone (a wash, a fill, a highlight), but nothing darker than #00ab4f and no other hue."
+    },
+    "trio": {
+      "label": "Three colors",
+      "colors": [
+        "#00ab4f",
+        "#b4efbf",
+        "#fef925"
+      ],
+      "prompt": "Palette: only three colors: green #00ab4f for lines and main shapes, pale mint #b4efbf for fills and soft tones, and lemon yellow #fef925 for a few small accents. Nothing darker than the green, and no other hue."
+    }
+  },
+  "styles": [
+    {
+      "slug": "pen-and-ink",
+      "label": "Pen and ink",
+      "prompt": "Pen and ink drawing: confident fine-nib lines with cross-hatching for the shading, like an illustration in a literary magazine.",
+      "images": [
+        {
+          "subject": "brown-bear",
+          "palette": "glacier",
+          "file": "pen-and-ink--brown-bear--glacier.webp",
+          "width": 680,
+          "height": 626,
+          "prompt": "Colored pen and ink editorial illustration: confident fine-nib dark ink lines with delicate cross-hatching, hand-tinted with translucent color washes. Subject: a friendly grown brown bear (warm brown fur, tan muzzle, dark nose) sitting at a wooden desk studying an open book, with a stack of books and a brass-and-yellow desk lamp beside it. Palette: natural warm brown and tan with Glacier accents: emerald green (#00ab4f), azure blue (#009ff9), teal (#00b0a2), lemon yellow (#fef925), and coral red (#ff5e55). Transparent background, no text."
+        },
+        {
+          "subject": "polar-bear",
+          "palette": "glacier",
+          "file": "pen-and-ink--polar-bear--glacier.webp",
+          "width": 768,
+          "height": 725,
+          "prompt": "Colored pen and ink editorial illustration: confident fine-nib dark slate-blue ink lines with delicate cross-hatching, hand-tinted with translucent color washes. Subject: a friendly grown polar bear (creamy ivory fur shaded with pale glacier blue) wearing an azure blue (#009ff9) scarf, sitting at a wooden table beside a level balance scale with gold coins (#fef925) on one pan and an emerald green (#00ab4f) book on the other, with a teal (#00b0a2) ledger and coral red (#ff5e55) fountain pen. Transparent background, no text."
+        },
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "pen-and-ink--bear--green.webp",
+          "width": 737,
+          "height": 768
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "pen-and-ink--bear--trio.webp",
+          "width": 763,
+          "height": 768
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "pen-and-ink--scale--green.webp",
+          "width": 768,
+          "height": 663
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "pen-and-ink--scale--trio.webp",
+          "width": 768,
+          "height": 674
+        }
+      ]
+    },
+    {
+      "slug": "risograph",
+      "label": "Risograph",
+      "prompt": "Risograph print: flat spot-color layers with visible grain, a slight misregistration between the layers, and halftone dot shading.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "risograph--bear--green.webp",
+          "width": 767,
+          "height": 768
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "risograph--bear--trio.webp",
+          "width": 768,
+          "height": 726
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "risograph--scale--green.webp",
+          "width": 768,
+          "height": 563
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "risograph--scale--trio.webp",
+          "width": 768,
+          "height": 586
+        }
+      ]
+    },
+    {
+      "slug": "watercolor",
+      "label": "Watercolor",
+      "prompt": "Loose watercolor painting: soft wet-in-wet washes, pigment pooling at the edges of each wash, and a few crisp brush accents.",
+      "images": [
+        {
+          "subject": "brown-bear",
+          "palette": "glacier",
+          "file": "watercolor--brown-bear--glacier.webp",
+          "width": 764,
+          "height": 661,
+          "prompt": "Pure loose watercolor painting with no ink outlines: soft wet-in-wet washes, visible translucent brush strokes, and natural pigment pooling along clean edges. Subject: a friendly grown brown bear (warm chestnut brown and raw sienna washes, creamy tan muzzle) sitting at a warm-wood desk studying an open book, with a stack of books and a desk lamp beside it. Palette: natural watercolor browns and tans with Glacier hues: emerald green (#00ab4f), azure blue (#009ff9), teal (#00b0a2), lemon yellow (#fef925), and coral red (#ff5e55). Transparent background, no text."
+        },
+        {
+          "subject": "polar-bear",
+          "palette": "glacier",
+          "file": "watercolor--polar-bear--glacier.webp",
+          "width": 768,
+          "height": 715,
+          "prompt": "Pure loose watercolor painting with no ink outlines: soft wet-in-wet washes, visible translucent brush strokes, and natural pigment pooling along clean edges. Subject: a friendly grown polar bear (warm ivory and cool glacier-blue washes with soft slate-blue outer edges) wearing a teal (#00b0a2) scarf, sitting at a wooden table examining a level balance scale with gold coins (#fef925) on one pan and an emerald green (#00ab4f) book on the other, with an azure (#009ff9) notebook and coral red (#ff5e55) mug. Transparent background, no text."
+        },
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "watercolor--bear--green.webp",
+          "width": 768,
+          "height": 687
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "watercolor--bear--trio.webp",
+          "width": 762,
+          "height": 768
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "watercolor--scale--green.webp",
+          "width": 768,
+          "height": 610
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "watercolor--scale--trio.webp",
+          "width": 768,
+          "height": 629
+        }
+      ]
+    },
+    {
+      "slug": "linocut",
+      "label": "Linocut",
+      "prompt": "Linocut block print: bold carved shapes, chunky gouge marks, and solid areas broken by carved texture lines.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "linocut--bear--green.webp",
+          "width": 768,
+          "height": 731
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "linocut--bear--trio.webp",
+          "width": 768,
+          "height": 724
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "linocut--scale--green.webp",
+          "width": 768,
+          "height": 666
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "linocut--scale--trio.webp",
+          "width": 768,
+          "height": 667
+        }
+      ]
+    },
+    {
+      "slug": "flat-vector",
+      "label": "Flat vector",
+      "prompt": "Flat vector illustration: simple geometric shapes with solid fills, no outlines, no gradients, and crisp edges.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "flat-vector--bear--green.webp",
+          "width": 768,
+          "height": 629
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "flat-vector--bear--trio.webp",
+          "width": 768,
+          "height": 663
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "flat-vector--scale--green.webp",
+          "width": 768,
+          "height": 503
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "flat-vector--scale--trio.webp",
+          "width": 768,
+          "height": 533
+        }
+      ]
+    },
+    {
+      "slug": "monoline",
+      "label": "Monoline",
+      "prompt": "Monoline line art: one even stroke weight throughout, rounded line caps, open shapes, and no fills.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "monoline--bear--green.webp",
+          "width": 768,
+          "height": 675
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "monoline--bear--trio.webp",
+          "width": 768,
+          "height": 689
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "monoline--scale--green.webp",
+          "width": 768,
+          "height": 581
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "monoline--scale--trio.webp",
+          "width": 768,
+          "height": 620
+        }
+      ]
+    },
+    {
+      "slug": "one-line",
+      "label": "One-line drawing",
+      "prompt": "Continuous one-line drawing: the whole picture drawn as a single unbroken, flowing line, minimal and elegant, with no fills.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "one-line--bear--green.webp",
+          "width": 768,
+          "height": 686
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "one-line--bear--trio.webp",
+          "width": 768,
+          "height": 749
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "one-line--scale--green.webp",
+          "width": 768,
+          "height": 623
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "one-line--scale--trio.webp",
+          "width": 768,
+          "height": 637
+        }
+      ]
+    },
+    {
+      "slug": "screen-print",
+      "label": "Screen print",
+      "prompt": "Screen print poster style: solid ink shapes, with the tones made of large round halftone dots.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "screen-print--bear--green.webp",
+          "width": 768,
+          "height": 732
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "screen-print--bear--trio.webp",
+          "width": 768,
+          "height": 697
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "screen-print--scale--green.webp",
+          "width": 768,
+          "height": 647
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "screen-print--scale--trio.webp",
+          "width": 768,
+          "height": 659
+        }
+      ]
+    },
+    {
+      "slug": "engraving",
+      "label": "Engraving",
+      "prompt": "Fine engraving, like an old banknote vignette or an etched book plate: tones built from closely spaced parallel lines and contour lines.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "engraving--bear--green.webp",
+          "width": 744,
+          "height": 768
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "engraving--bear--trio.webp",
+          "width": 768,
+          "height": 675
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "engraving--scale--green.webp",
+          "width": 768,
+          "height": 644
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "engraving--scale--trio.webp",
+          "width": 768,
+          "height": 701
+        }
+      ]
+    },
+    {
+      "slug": "colored-pencil",
+      "label": "Colored pencil",
+      "prompt": "Loose colored pencil sketch: light construction lines left in, soft directional shading strokes, and visible hand-drawn energy.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "colored-pencil--bear--green.webp",
+          "width": 767,
+          "height": 768
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "colored-pencil--bear--trio.webp",
+          "width": 768,
+          "height": 689
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "colored-pencil--scale--green.webp",
+          "width": 768,
+          "height": 660
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "colored-pencil--scale--trio.webp",
+          "width": 768,
+          "height": 629
+        }
+      ]
+    },
+    {
+      "slug": "crayon",
+      "label": "Crayon",
+      "prompt": "Wax crayon and oil pastel drawing: waxy, textured strokes, playful and a little childlike but tidy.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "crayon--bear--green.webp",
+          "width": 768,
+          "height": 729
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "crayon--bear--trio.webp",
+          "width": 768,
+          "height": 702
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "crayon--scale--green.webp",
+          "width": 768,
+          "height": 629
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "crayon--scale--trio.webp",
+          "width": 768,
+          "height": 627
+        }
+      ]
+    },
+    {
+      "slug": "gouache",
+      "label": "Gouache",
+      "prompt": "Gouache painting: opaque, matte areas of flat color with a soft brush texture, simple shapes, editorial style.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "gouache--bear--green.webp",
+          "width": 768,
+          "height": 745
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "gouache--bear--trio.webp",
+          "width": 768,
+          "height": 753
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "gouache--scale--green.webp",
+          "width": 768,
+          "height": 626
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "gouache--scale--trio.webp",
+          "width": 768,
+          "height": 611
+        }
+      ]
+    },
+    {
+      "slug": "paper-cut",
+      "label": "Paper cut-out",
+      "prompt": "Layered paper cut-out: shapes cut from colored paper and stacked in layers, with crisp cut edges and no shadows.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "paper-cut--bear--green.webp",
+          "width": 768,
+          "height": 699
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "paper-cut--bear--trio.webp",
+          "width": 768,
+          "height": 689
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "paper-cut--scale--green.webp",
+          "width": 768,
+          "height": 608
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "paper-cut--scale--trio.webp",
+          "width": 768,
+          "height": 643
+        }
+      ]
+    },
+    {
+      "slug": "isometric",
+      "label": "Isometric",
+      "prompt": "Isometric illustration: clean vector forms drawn on a 30-degree isometric grid, with simple flat shading on each face.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "isometric--bear--green.webp",
+          "width": 667,
+          "height": 768
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "isometric--bear--trio.webp",
+          "width": 645,
+          "height": 768
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "isometric--scale--green.webp",
+          "width": 768,
+          "height": 615
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "isometric--scale--trio.webp",
+          "width": 768,
+          "height": 597
+        }
+      ]
+    },
+    {
+      "slug": "technical",
+      "label": "Technical drawing",
+      "prompt": "Technical drawing: thin, precise lines with construction circles, center lines, and dimension lines with arrowheads but no numbers, like an engineer's draft.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "technical--bear--green.webp",
+          "width": 727,
+          "height": 768
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "technical--bear--trio.webp",
+          "width": 768,
+          "height": 724
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "technical--scale--green.webp",
+          "width": 768,
+          "height": 621
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "technical--scale--trio.webp",
+          "width": 768,
+          "height": 662
+        }
+      ]
+    },
+    {
+      "slug": "stipple",
+      "label": "Stippling",
+      "prompt": "Stippling: the whole picture rendered in dots of varying density, with no lines.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "stipple--bear--green.webp",
+          "width": 768,
+          "height": 735
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "stipple--bear--trio.webp",
+          "width": 768,
+          "height": 706
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "stipple--scale--green.webp",
+          "width": 768,
+          "height": 694
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "stipple--scale--trio.webp",
+          "width": 768,
+          "height": 622
+        }
+      ]
+    },
+    {
+      "slug": "mid-century",
+      "label": "Mid-century modern",
+      "prompt": "Mid-century modern editorial illustration, in the spirit of the 1950s: simplified angular shapes, dry-brush textured fills, and color blocks slightly offset from the line work.",
+      "images": [
+        {
+          "subject": "brown-bear",
+          "palette": "glacier",
+          "file": "mid-century--brown-bear--glacier.webp",
+          "width": 768,
+          "height": 747,
+          "prompt": "1950s mid-century modern editorial illustration: simplified geometric and angular shapes, flat dry-brush textured gouache fills, no black outlines. Subject: a friendly grown brown bear (warm sienna brown fur, tan muzzle, dark nose) sitting at a tapered-leg mid-century desk studying an open book, with a stack of books and a cone-shade desk lamp beside it. Palette: natural warm brown and tan with Glacier accents: emerald green (#00ab4f), azure blue (#009ff9), teal (#00b0a2), lemon yellow (#fef925), and coral red (#ff5e55). Transparent background, no text."
+        },
+        {
+          "subject": "polar-bear",
+          "palette": "glacier",
+          "file": "mid-century--polar-bear--glacier.webp",
+          "width": 768,
+          "height": 705,
+          "prompt": "1950s mid-century modern editorial illustration: simplified geometric and angular shapes, flat dry-brush textured gouache fills, no black outlines. Subject: a friendly grown polar bear (warm ivory fur with pale glacier-blue shadow planes, dark slate nose) wearing a geometric teal (#00b0a2) sweater, sitting at a tapered-leg wooden table examining a level balance scale with lemon-yellow (#fef925) coins on one pan and an emerald green (#00ab4f) book on the other, plus an azure (#009ff9) notebook and coral red (#ff5e55) pencil cup. Transparent background, no text."
+        },
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "mid-century--bear--green.webp",
+          "width": 764,
+          "height": 768
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "mid-century--bear--trio.webp",
+          "width": 759,
+          "height": 768
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "mid-century--scale--green.webp",
+          "width": 768,
+          "height": 565
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "mid-century--scale--trio.webp",
+          "width": 768,
+          "height": 642
+        }
+      ]
+    },
+    {
+      "slug": "bauhaus",
+      "label": "Bauhaus geometric",
+      "prompt": "Bauhaus geometric composition: the subject built only from circles, semicircles, rectangles, and triangles, bold and balanced.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "bauhaus--bear--green.webp",
+          "width": 768,
+          "height": 697
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "bauhaus--bear--trio.webp",
+          "width": 768,
+          "height": 707
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "bauhaus--scale--green.webp",
+          "width": 768,
+          "height": 604
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "bauhaus--scale--trio.webp",
+          "width": 768,
+          "height": 619
+        }
+      ]
+    },
+    {
+      "slug": "ink-brush",
+      "label": "Ink brush",
+      "prompt": "East Asian ink brush painting: expressive brush strokes with dry-brush texture and generous empty space.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "ink-brush--bear--green.webp",
+          "width": 768,
+          "height": 708
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "ink-brush--bear--trio.webp",
+          "width": 768,
+          "height": 702
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "ink-brush--scale--green.webp",
+          "width": 768,
+          "height": 650
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "ink-brush--scale--trio.webp",
+          "width": 768,
+          "height": 705
+        }
+      ]
+    },
+    {
+      "slug": "marker-doodle",
+      "label": "Marker doodle",
+      "prompt": "Hand-drawn marker doodle: friendly, slightly wobbly lines and simple shapes, like a sketchnote.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "marker-doodle--bear--green.webp",
+          "width": 768,
+          "height": 640
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "marker-doodle--bear--trio.webp",
+          "width": 768,
+          "height": 678
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "marker-doodle--scale--green.webp",
+          "width": 768,
+          "height": 581
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "marker-doodle--scale--trio.webp",
+          "width": 768,
+          "height": 573
+        }
+      ]
+    },
+    {
+      "slug": "embroidery",
+      "label": "Embroidery",
+      "prompt": "Embroidery: the picture stitched in thread, with satin stitch for the fills and backstitch for the outlines, visible thread texture, and no fabric showing.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "embroidery--bear--green.webp",
+          "width": 768,
+          "height": 767
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "embroidery--bear--trio.webp",
+          "width": 768,
+          "height": 716
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "embroidery--scale--green.webp",
+          "width": 768,
+          "height": 626
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "embroidery--scale--trio.webp",
+          "width": 768,
+          "height": 702
+        }
+      ]
+    },
+    {
+      "slug": "pixel-art",
+      "label": "Pixel art",
+      "prompt": "Pixel art: a crisp, low-resolution sprite with hard square pixels and no anti-aliasing.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "pixel-art--bear--green.webp",
+          "width": 750,
+          "height": 610
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "pixel-art--bear--trio.webp",
+          "width": 768,
+          "height": 573
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "pixel-art--scale--green.webp",
+          "width": 768,
+          "height": 576
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "pixel-art--scale--trio.webp",
+          "width": 768,
+          "height": 564
+        }
+      ]
+    },
+    {
+      "slug": "low-poly",
+      "label": "Low-poly",
+      "prompt": "Low-poly 3D: the subject built from flat-shaded triangular facets.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "low-poly--bear--green.webp",
+          "width": 768,
+          "height": 750
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "low-poly--bear--trio.webp",
+          "width": 748,
+          "height": 768
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "low-poly--scale--green.webp",
+          "width": 768,
+          "height": 689
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "low-poly--scale--trio.webp",
+          "width": 768,
+          "height": 728
+        }
+      ]
+    },
+    {
+      "slug": "stencil",
+      "label": "Stencil",
+      "prompt": "Spray-paint stencil: bold silhouette shapes with bridges between the cut areas and a soft overspray along the edges.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "stencil--bear--green.webp",
+          "width": 767,
+          "height": 756
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "stencil--bear--trio.webp",
+          "width": 768,
+          "height": 718
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "stencil--scale--green.webp",
+          "width": 768,
+          "height": 613
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "stencil--scale--trio.webp",
+          "width": 768,
+          "height": 681
+        }
+      ]
+    },
+    {
+      "slug": "clear-line",
+      "label": "Clear line",
+      "prompt": "Clear-line comic illustration: uniform, clean outlines and flat colors, with no hatching and no shading.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "clear-line--bear--green.webp",
+          "width": 768,
+          "height": 724
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "clear-line--bear--trio.webp",
+          "width": 768,
+          "height": 723
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "clear-line--scale--green.webp",
+          "width": 768,
+          "height": 633
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "clear-line--scale--trio.webp",
+          "width": 768,
+          "height": 501
+        }
+      ]
+    },
+    {
+      "slug": "origami",
+      "label": "Origami",
+      "prompt": "Origami: the subject folded from paper, with crisp creases and flat facets.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "origami--bear--green.webp",
+          "width": 768,
+          "height": 718
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "origami--bear--trio.webp",
+          "width": 768,
+          "height": 725
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "origami--scale--green.webp",
+          "width": 768,
+          "height": 552
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "origami--scale--trio.webp",
+          "width": 768,
+          "height": 624
+        }
+      ]
+    },
+    {
+      "slug": "clay",
+      "label": "Soft 3D clay",
+      "prompt": "Soft 3D clay render: rounded, matte, toy-like forms, with gentle shading made from lighter tints rather than darker shades.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "clay--bear--green.webp",
+          "width": 768,
+          "height": 731
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "clay--bear--trio.webp",
+          "width": 768,
+          "height": 734
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "clay--scale--green.webp",
+          "width": 768,
+          "height": 542
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "clay--scale--trio.webp",
+          "width": 768,
+          "height": 616
+        }
+      ]
+    },
+    {
+      "slug": "chalk",
+      "label": "Chalk",
+      "prompt": "Chalk drawing: dusty chalk strokes with soft, broken edges and smudged fills, with no board behind them.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "chalk--bear--green.webp",
+          "width": 768,
+          "height": 724
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "chalk--bear--trio.webp",
+          "width": 768,
+          "height": 765
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "chalk--scale--green.webp",
+          "width": 768,
+          "height": 626
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "chalk--scale--trio.webp",
+          "width": 768,
+          "height": 624
+        }
+      ]
+    },
+    {
+      "slug": "silhouette",
+      "label": "Cut silhouette",
+      "prompt": "Cut silhouette: each object one solid shape, with its details cut out as negative space, like a sign or an icon.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "silhouette--bear--green.webp",
+          "width": 768,
+          "height": 699
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "silhouette--bear--trio.webp",
+          "width": 768,
+          "height": 711
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "silhouette--scale--green.webp",
+          "width": 768,
+          "height": 638
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "silhouette--scale--trio.webp",
+          "width": 768,
+          "height": 622
+        }
+      ]
+    },
+    {
+      "slug": "gradient",
+      "label": "Soft gradient",
+      "prompt": "Modern vector illustration with soft gradients: smooth, rounded shapes, each shaded by a gentle gradient between the palette's colors and tints.",
+      "images": [
+        {
+          "subject": "bear",
+          "palette": "green",
+          "file": "gradient--bear--green.webp",
+          "width": 768,
+          "height": 736
+        },
+        {
+          "subject": "bear",
+          "palette": "trio",
+          "file": "gradient--bear--trio.webp",
+          "width": 768,
+          "height": 752
+        },
+        {
+          "subject": "scale",
+          "palette": "green",
+          "file": "gradient--scale--green.webp",
+          "width": 768,
+          "height": 553
+        },
+        {
+          "subject": "scale",
+          "palette": "trio",
+          "file": "gradient--scale--trio.webp",
+          "width": 768,
+          "height": 660
+        }
+      ]
+    }
+  ]
+}

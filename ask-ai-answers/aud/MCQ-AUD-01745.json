@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01745",
+  "hash": "50e3c834d0fc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01745.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in the Key Audit Matters section of the report. When the auditor reports key audit matters, a matter determined to be one of them is described there, not in an emphasis-of-matter paragraph.\n\n**Emphasis of Matter section that refers to Note 5.** This would be right if Bear had not engaged the auditor to communicate key audit matters. An emphasis-of-matter paragraph points to a matter that is appropriately disclosed and fundamental to users' understanding, but AU-C 706 allows one only for a matter that has not been determined to be a key audit matter. The acquisition has been, so this section is not used.\n\n**Key Audit Matters section.** This is the answer. Bear engaged Honeycomb & Hollow to communicate key audit matters, and the auditor determined that the acquisition, with the valuation of the intangible assets acquired, is one. The report describes it in that section.\n\n**Both sections.** The mistake is treating the two sections as layers that can cover the same matter. They are alternatives: a condition for an emphasis-of-matter paragraph is that the matter is not a key audit matter, so the acquisition is described once.\n\n**Other Matter section.** An other-matter paragraph is for a matter that is not presented or disclosed in the financial statements, such as a predecessor's audit of the prior year. The acquisition is disclosed in Note 5, so an other-matter paragraph is the wrong tool even apart from the key audit matter.\n\nThe $48 million price and the fact that the deal was Bear's largest explain why the matter is significant, but they do not change where it is reported.",
+      "followups": [
+        "What three things must an emphasis-of-matter paragraph contain?",
+        "Can an emphasis-of-matter paragraph make up for a missing disclosure?",
+        "What if Bear had not engaged the auditor for key audit matters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01745.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the conditions for an emphasis-of-matter paragraph, and in particular how it relates to key audit matters.\n\nIn plain English, an emphasis-of-matter paragraph is the auditor's way of saying \"read this note carefully\" without changing the opinion. It is meant for matters that are already properly disclosed and that users need in order to understand the statements. When the auditor also reports key audit matters, the report already has a section for the matters of most significance in the audit, and a matter in that section does not get a second treatment.\n\nThe rule under AU-C 706: an emphasis-of-matter paragraph refers to a matter that is appropriately presented or disclosed in the financial statements and, in the auditor's judgment, fundamental to users' understanding of them. It appears in a separate section with a heading that includes \"Emphasis of Matter,\" refers to the matter and the note, and states that the opinion is not modified with respect to it. It is used only for a matter that does not require a modified opinion and, when the auditor is reporting key audit matters, only for one that is not a key audit matter.\n\nApplied to Bear: the acquisition is appropriately disclosed in Note 5 and fundamental to users' understanding, so on its own it would qualify for emphasis. But Bear engaged Honeycomb & Hollow to communicate key audit matters, and the acquisition is one. The report therefore describes it in the key audit matters section, not in an Emphasis of Matter section.\n\nThe chapter sets out these conditions in [Emphasis-of-Matter Paragraphs (Nonissuers)](/aud/completing-the-audit-and-reporting/emphasis-of-matter-and-other-matter-paragraphs#emphasis-of-matter-paragraphs-nonissuers).",
+      "followups": [
+        "Does an emphasis-of-matter paragraph ever modify the opinion?",
+        "When must the auditor include an emphasis-of-matter paragraph?",
+        "How does an other-matter paragraph differ from emphasis of matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01745.mcq-explain-choices": 1,
+    "MCQ-AUD-01745.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01409",
+  "hash": "1fa0063f4139",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01409.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Preventive; detective.\" The controller's approval acts before an entry is posted, and the CFO's review acts after entries are posted.\n\n**Detective; detective.** This misreads the first control. The system will not post an entry over $50,000 until the controller approves it, so an improper entry is stopped before it reaches the records. That is preventive.\n\n**Detective; preventive.** This reverses the two controls. It would fit if the CFO reviewed entries before posting and the controller looked back at them afterward, but the facts say the opposite.\n\n**Preventive; detective.** The approval is a gate before posting, so it keeps improper entries from being recorded. The CFO's month-end review looks at entries already in the ledger and follows up on any she does not recognize, so it finds errors after the fact, in time to correct them.\n\n**Preventive; preventive.** This misreads the second control. A review of last month's entries cannot stop an entry from being recorded; it can only catch one that already was.\n\nThe two controls also cover different ground. The approval applies only to entries over $50,000, while the CFO's review covers every manual entry, so it can catch an improper entry of $50,000 or less that the approval never saw. That is one reason COSO expects a mix of preventive and detective controls. The 300 entries a year are background and do not affect the classification.",
+      "followups": [
+        "Why isn't a preventive control enough by itself?",
+        "Is a bank reconciliation preventive or detective?",
+        "Can an automated control be detective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01409.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between preventive and detective controls, which turns on timing.\n\nThe idea in plain English: some controls are gates that stop a problem from getting in; others are alarms that tell you a problem got in. A gate works before the fact, an alarm after it.\n\nThe rule: a **preventive** control is designed to stop an error or fraud before it occurs or is recorded, such as an approval before a payment or a system that refuses an unmatched invoice. A **detective** control is designed to find an error or fraud after it has occurred, in time to correct it, such as a bank reconciliation or a review of an exception report. The same kind of activity can fall on either side: a review before a payment is released is preventive, and a review of last month's payments is detective. COSO expects a mix of preventive and detective, manual and automated, chosen to fit the risks (Principle 10).\n\nApplied to Panda: the system holds any manual entry over $50,000 until the controller approves it, so that approval is preventive. The CFO reviews entries already posted during the month, so her review is detective. Together they cover more ground than either alone, since the CFO's review reaches the smaller entries the approval skips.\n\nThe chapter explains both kinds, with examples, in [Preventive and Detective Controls](/aud/internal-control/coso-framework#preventive-and-detective-controls).",
+      "followups": [
+        "What happens if no one follows up on a detective control?",
+        "Is segregation of duties preventive or detective?",
+        "How do manual and automated controls differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01409.mcq-explain-choices": 1,
+    "MCQ-AUD-01409.mcq-concept": 1
+  }
+}

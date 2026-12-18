@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01823",
+  "hash": "340c325ad498",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01823.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. A proprietary fund that buys services from another fund at prices equivalent to external exchange values reports an expense, just as if it bought them from an outsider. Transfers and loan repayments are not operating expenses.\n\n**$60,000.** This leaves out the motor pool's $90,000 charge for truck maintenance. Internal service fund billings are eliminated only when the government-wide statements are prepared, to keep the motor pool's costs from being counted twice. In the water utility's own fund statements, the maintenance is an operating expense like any other service it buys.\n\n**$90,000.** This leaves out the $60,000 paid to the general fund, perhaps treating any payment to the general fund as a transfer. The utility gets billing and collection services at an outside firm's rates, so it is an interfund service: revenue of the general fund and an expense of the utility.\n\n**$150,000.** This is the answer: $60,000 + $90,000, the two interfund services the utility bought.\n\n**$350,000.** This adds the $200,000 operating subsidy paid to the transit fund. The utility gets nothing in return and expects no repayment, so it is a transfer. Under GASB 103 a transfer is a noncapital subsidy, reported below operating income, not an operating expense.\n\nThe $100,000 loan repayment is not an expense at all. It reverses the original loan entry, reducing cash and the liability due to the general fund.\n\n| Outflow | Kind | Operating expense? |\n|---|---|---|\n| Billing services from the general fund | Interfund service | Yes, $60,000 |\n| Truck maintenance from the motor pool | Interfund service | Yes, $90,000 |\n| Subsidy to the transit fund | Transfer | No |\n| Loan repayment | Interfund loan | No |",
+      "followups": [
+        "How does the general fund record the billing services revenue?",
+        "Are motor pool billings eliminated in the statement of activities?",
+        "Would a city department buying water report an expenditure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01823.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests interfund services provided and used. The idea: when one fund sells goods or services to another at the prices an outsider would pay, the deal is a real exchange, so each fund reports it as if the other were an outsider.\n\nThe rule: interfund services provided and used are revenue in the selling fund and an expenditure (in a governmental fund) or an expense (in a proprietary fund) in the buying fund. That holds whichever fund sells, the general fund and internal service funds included. It does not cover transfers, which move resources with nothing in return, or loan repayments, which only settle a payable.\n\nApplied to the water utility, an enterprise fund:\n\n- The finance department's billing services at an outside firm's rates are an interfund service: $60,000 of expense.\n- The motor pool's truck maintenance is an interfund service: $90,000 of expense.\n- The subsidy to the transit fund is a transfer, a noncapital subsidy.\n- The loan repayment reduces the amount due to the general fund.\n\nOperating expenses for these items are $150,000. The utility's entry for the billing services:\n\n```journal\nDr. Billing Services Expense[x] 60,000\nCr. Cash[a] 60,000\n```\n\nThe chapter's section on [Interfund Services Provided and Used](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#interfund-services-provided-and-used) shows the entries in both funds.",
+      "followups": [
+        "How does the motor pool report its billing to the utility?",
+        "Is a payment in lieu of taxes ever an interfund service?",
+        "How does the transit fund report the subsidy it receives?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01823.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each outflow.** Billing services at an outside firm's rates: interfund service. Truck maintenance from the motor pool: interfund service. Subsidy to the transit fund with no repayment: transfer. Loan repayment: settles an interfund loan.\n2. **Keep the interfund services.** The buyer is a proprietary fund, so it reports each as an expense: $60,000 and $90,000.\n3. **Drop the transfer.** Under GASB 103 the $200,000 subsidy is a noncapital subsidy, reported below operating income.\n4. **Drop the loan repayment.** The $100,000 reduces cash and the amount due to the general fund. It is not an expense.\n5. **Add the operating expenses.** $60,000 + $90,000 = $150,000.\n\nThe answer is $150,000. On the exam, ask of each payment what the fund got for it: services at fair prices mean an expense, and nothing in return means a transfer.",
+      "followups": [
+        "Where does the subsidy appear in the utility's statement?",
+        "How would the transit fund report the $200,000?",
+        "What if the motor pool billed the police department instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01823.mcq-explain-choices": 1,
+    "MCQ-BAR-01823.mcq-concept": 1,
+    "MCQ-BAR-01823.mcq-steps": 1
+  }
+}

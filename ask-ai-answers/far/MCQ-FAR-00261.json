@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00261",
+  "hash": "759e5b071b21",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00261.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $975,000. The gross cost rollforward is the beginning balance, plus additions at cost, less the full cost of disposals.\n\nSorting the items: the new machine's cost is its $100,000 price plus $5,000 of freight, $105,000. The $40,000 overhaul extends useful life, so it is capitalized, here to the asset account. The $3,000 service contract is a prepaid expense, and the $12,000 of routine maintenance is expensed. The equipment sold leaves at its $70,000 cost.\n\n**$975,000.** This is the answer: $900,000 + $105,000 + $40,000 - $70,000 = $975,000.\n\n**$987,000.** This also adds the $12,000 of routine maintenance. Ordinary maintenance keeps equipment in normal operating condition and is expensed as incurred.\n\n**$1,025,000.** This removes only the $20,000 book value of the equipment sold ($70,000 - $50,000): $900,000 + $105,000 + $40,000 - $20,000. A disposal removes the asset's full cost from the gross cost column, and its $50,000 of accumulated depreciation from the accumulated depreciation column.\n\n**$1,045,000.** This leaves the equipment sold in the account: $900,000 + $105,000 + $40,000. A sold asset's full cost must come out of gross cost.\n\nThe $25,000 sale price is there to distract. The proceeds go to cash, and the $5,000 gain ($25,000 - $20,000) goes to the income statement; neither appears in the gross cost column.",
+      "followups": [
+        "What happens to the $50,000 of accumulated depreciation?",
+        "How is the $3,000 service contract recorded?",
+        "What if the overhaul had been debited to accumulated depreciation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00261.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **gross cost column of a PP&E rollforward**, and with it two earlier rules: what goes into an asset's cost, and which later costs are capitalized.\n\nThe rollforward pattern is beginning balance + additions - disposals = ending balance. Each item in Kodiak's list answers one question: is it an addition, a disposal, or not in the account at all?\n\n| Item | Treatment | Effect on gross cost |\n|---|---|---:|\n| Beginning balance | | $900,000 |\n| New machine: price and freight | Cost to acquire and ready for use | $105,000 |\n| Service contract | Prepaid expense | None |\n| Overhaul extending life, debited to the asset | Extraordinary repair, capitalized | $40,000 |\n| Routine maintenance | Expense | None |\n| Equipment sold | Disposal at full cost | ($70,000) |\n| Ending balance | | $975,000 |\n\nA disposal removes the asset's full **cost** from the gross cost column and its **accumulated depreciation** from the other column. The net effect is its book value, $20,000 here, but in the gross cost column the whole $70,000 comes out. The $25,000 of proceeds and the $5,000 gain go to cash and the income statement, not the rollforward.\n\nSo gross cost at December 31, Year 2, is $975,000. See [Rollforwards and Subledger Reconciliations](/far/assets/property-plant-and-equipment#rollforwards-and-subledger-reconciliations).",
+      "followups": [
+        "How does the accumulated depreciation column roll forward?",
+        "What journal entry records the equipment sale?",
+        "Why is freight part of the new machine's cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00261.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the beginning balance.** $900,000.\n2. **Add the new machine at its full cost.** $100,000 + $5,000 of freight = $105,000. Leave out the $3,000 service contract, a prepaid expense.\n3. **Add the overhaul.** It extends useful life and was debited to the asset: $40,000.\n4. **Leave out routine maintenance.** The $12,000 is expensed.\n5. **Subtract the cost of the equipment sold.** The full $70,000 cost, not its $20,000 book value.\n6. **Compute.** $900,000 + $105,000 + $40,000 - $70,000 = $975,000.\n\nThe answer is $975,000.\n\nIn a rollforward, keep the two columns apart. Gross cost moves only by the cost of what comes in and what goes out; book values and gains belong elsewhere.",
+      "followups": [
+        "What is the gain on the equipment sale?",
+        "What if the service contract were added by mistake?",
+        "How would net equipment be computed at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00261.mcq-explain-choices": 1,
+    "MCQ-FAR-00261.mcq-concept": 1,
+    "MCQ-FAR-00261.mcq-steps": 1
+  }
+}

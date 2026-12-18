@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00583",
+  "hash": "24b6ed47090c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00583.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. Dana's stock basis starts with her $120,000 basis in the land and is reduced by the $50,000 mortgage Cub assumes. The mortgage is less than her basis, so she recognizes no gain to add back.\n\n**$70,000.** This is the answer. Dana and Sam together own all of Cub's stock after the transfers, so §351 applies. A liability the corporation assumes is treated like cash received for basis purposes: $120,000 - $50,000 = $70,000. Because $50,000 does not exceed her $120,000 basis, there is no gain.\n\n**$95,000.** This adds back Dana's half of the mortgage, $70,000 + $25,000, the way a partner adds her share of partnership debt to her basis. A shareholder gets no stock basis for the corporation's debts, so the mortgage only reduces Dana's basis.\n\n**$120,000.** This ignores the mortgage and carries over the land's basis unchanged. When the corporation assumes a liability, the shareholder is relieved of it, and that reduces stock basis just as cash received would.\n\n**$150,000.** This is the land's FMV less the mortgage, $200,000 - $50,000, Dana's equity in it. In a §351 exchange, stock basis starts from the basis of the property contributed, not its value; the $80,000 of appreciation stays untaxed and is reflected in a lower basis.\n\nThat Dana took out the mortgage six years ago to buy the land shows it had a business purpose, so it is treated as an ordinary liability assumed, not as cash boot. Sam's $150,000 of cash matters only to show that the two transferors have 100% control. Cub's basis in the land is Dana's $120,000.",
+      "followups": [
+        "What if the mortgage had been $150,000?",
+        "What is Sam's basis in his Cub stock?",
+        "Why doesn't Cub's debt add to Dana's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00583.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a shareholder's stock basis after contributing mortgaged property to an S corporation.\n\nIn plain English, when a corporation takes over a shareholder's mortgage, the shareholder is relieved of a debt, much as if the corporation had handed her cash to pay it off. That relief comes out of her stock basis. And unlike a partnership, an S corporation's debts never flow back into its shareholders' basis.\n\nThe rules:\n\n- Under §351, a contribution of property for stock is tax-free when the transferors have 80% control.\n- Stock basis = basis of the property contributed + gain recognized - liabilities the corporation assumes.\n- Gain results only if the liabilities exceed the basis of the property contributed.\n- A shareholder gets **no basis** for the S corporation's debts.\n\n| Dana's stock basis | Amount |\n|---|---:|\n| Basis of the land contributed | $120,000 |\n| Gain recognized (mortgage does not exceed basis) | 0 |\n| Less: mortgage assumed by Cub | (50,000) |\n| Stock basis | $70,000 |\n\nIn a partnership, Dana would have added her $25,000 share of the debt back, for $95,000. In an S corporation she does not, which matters if Cub has early losses: Dana can deduct them only up to her $70,000 of stock basis plus any debt basis from loans she makes directly to Cub. See [Contributing Property](/tcp/entity-tax-planning/tax-planning-for-s-corporations#contributing-property).",
+      "followups": [
+        "How could Dana get basis for Cub's borrowing?",
+        "What is Cub's basis in the land?",
+        "When does a mortgage create gain on a contribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00583.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test §351.** Dana and Sam, both transferors, own 100% of Cub afterward, so the exchange is tax-free except for any excess liability.\n2. **Compare the mortgage with Dana's basis.** $50,000 mortgage is less than her $120,000 basis in the land, so no gain is recognized.\n3. **Start stock basis with the property's basis.** $120,000.\n4. **Add any gain recognized.** $0.\n5. **Subtract the liability assumed.** $120,000 - $50,000 = $70,000.\n6. **Add nothing for Cub's debt.** S corporation debt never adds to stock basis.\n\nAnswer: $70,000.\n\nUse the basis of the property, not its FMV, as the starting point. The $200,000 value is a distractor in a basis question.",
+      "followups": [
+        "What if Dana's basis in the land were $30,000?",
+        "What if the land were worth only $100,000?",
+        "How would Cub's first-year loss affect Dana?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00583.mcq-explain-choices": 1,
+    "MCQ-TCP-00583.mcq-concept": 1,
+    "MCQ-TCP-00583.mcq-steps": 1
+  }
+}

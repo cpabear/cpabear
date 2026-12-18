@@ -1,0 +1,2354 @@
+/*
+ * The home page (src/pages/index.tsx and the sections in this folder), after
+ * Dataslope's home page, written as plain CSS. Colors come from the
+ * `.landing` tokens and the book's palette in src/css/custom.css, so both
+ * color modes follow them. Type is Inter at weight 600 or lighter, with no
+ * capitals for labels.
+ */
+
+/* Page */
+
+:global(.landing).page {
+  --home-hairline: var(--cpab-hairline);
+  background: transparent;
+  overflow-x: clip;
+  font-family: var(--ifm-font-family-base);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* CSS animations stop while their part of the page is off screen
+   (AnimationPauseGate in shared.tsx). */
+.page [data-anims="paused"],
+.page [data-anims="paused"] * {
+  animation-play-state: paused !important;
+}
+
+.section {
+  padding-block: 3rem;
+}
+
+.heroSection {
+  padding: 2.5rem 1rem 3rem;
+}
+
+.beamSection {
+  padding: 4rem 1rem;
+}
+
+@media (min-width: 640px) {
+  .heroSection {
+    padding: 3.5rem 1.5rem 3rem;
+  }
+
+  .beamSection {
+    padding-inline: 1.5rem;
+  }
+}
+
+/* A section's heading and the line under it. */
+
+.sectionHeading {
+  max-width: 42rem;
+  margin: 0 auto 2.5rem;
+  text-align: center;
+}
+
+.sectionTitle,
+.faqTitle {
+  margin: 0;
+  color: var(--land-ink);
+  font-size: 2.25rem;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.sectionSubtitle {
+  margin: 2rem 0 0;
+  color: var(--land-ink);
+  font-size: 1rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+
+@media (min-width: 640px) {
+  .sectionTitle,
+  .faqTitle {
+    font-size: 3rem;
+  }
+
+  .sectionSubtitle {
+    font-size: 1.125rem;
+  }
+}
+
+/* Hero: two scrolling rows (HeroMarquee.tsx) */
+
+.marquee {
+  position: relative;
+  width: 100%;
+  max-width: 48rem;
+  margin-inline: auto;
+  padding-block: 0.5rem;
+  overflow: hidden;
+  user-select: none;
+  contain: paint;
+}
+
+.marqueeRow {
+  overflow: hidden;
+  padding-block: 0.25rem;
+  color: var(--land-ink);
+  font-size: 3rem;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+@media (min-width: 640px) {
+  .marqueeRow {
+    font-size: 3.75rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .marqueeRow {
+    font-size: 4.5rem;
+  }
+}
+
+.marqueeTrack {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.marqueeSegment {
+  display: flex;
+  flex-shrink: 0;
+}
+
+.marqueeQuiet {
+  color: var(--land-art);
+}
+
+/* Half the gap on each side, so where one copy of the row meets the next,
+   "Gift tax" and "Learn" sit the same 1.5rem apart as everything else. */
+.roster {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-inline: 0.75rem;
+}
+
+.rosterItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+/* The 3D bears stand 1.25em tall (90px at the widest), a little taller
+   than the words, since each image is trimmed to the bear and its props. */
+.rosterBear,
+.taglineBear {
+  flex-shrink: 0;
+  width: auto;
+  height: 1.25em;
+  -webkit-user-drag: none;
+}
+
+/* No margin of its own: the last bear's margin is the space before the
+   next copy's "Free", as between every other bear and word. */
+.tagline {
+  display: inline-flex;
+  align-items: center;
+}
+
+.taglineBear {
+  margin-inline: 0.75rem;
+}
+
+@media (min-width: 640px) {
+  .taglineBear {
+    margin-inline: 1rem;
+  }
+}
+
+.marqueeFadeLeft,
+.marqueeFadeRight {
+  position: absolute;
+  inset-block: 0;
+  width: 6rem;
+  pointer-events: none;
+}
+
+.marqueeFadeLeft {
+  left: 0;
+  background: linear-gradient(to right, var(--cpab-page-background), transparent);
+}
+
+.marqueeFadeRight {
+  right: 0;
+  background: linear-gradient(to left, var(--cpab-page-background), transparent);
+}
+
+/* Hero: the line under the rows. */
+
+.heroLine {
+  max-width: 36rem;
+  margin: 3.5rem auto 0;
+  text-align: center;
+  text-wrap: pretty;
+}
+
+.heroShiny {
+  max-width: none;
+  color: color-mix(in srgb, var(--land-ink-2) 90%, transparent);
+  font-size: 18px;
+  letter-spacing: -0.02em;
+}
+
+.heroHighlight {
+  color: var(--cpab-right);
+  -webkit-text-fill-color: var(--cpab-right);
+}
+
+/* Hero: the "try it" card (HeroInteractive.tsx) */
+
+.interactive {
+  position: relative;
+  width: 100%;
+  max-width: 48rem;
+  margin: 3rem auto 0;
+}
+
+.tabs {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem 0.25rem;
+  margin-bottom: 2.5rem;
+}
+
+@media (min-width: 640px) {
+  .tabs {
+    column-gap: 1.5rem;
+  }
+}
+
+.tab {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: none;
+  color: var(--land-ink-3);
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    color 0.15s,
+    translate 0.15s;
+}
+
+.tab:hover {
+  color: var(--land-ink);
+  translate: 0 -0.125rem;
+}
+
+.tab[data-active] {
+  color: var(--land-ink);
+  font-weight: 600;
+}
+
+.tabUnderline {
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  display: none;
+  width: 1.25rem;
+  height: 2px;
+  margin-inline: auto;
+  border-radius: 9999px;
+  background: currentColor;
+}
+
+@media (min-width: 640px) {
+  .tabUnderline {
+    display: block;
+  }
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.controlRow {
+  position: relative;
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+
+/* The numbered question buttons beside the section picker, as one
+   segmented row the trigger's height, after Dataslope's. The current
+   number is set in the link color. */
+.questionPicker {
+  display: inline-flex;
+  /* As tall as the section picker beside it, or 2.5rem on a row of its own */
+  align-self: stretch;
+  min-height: 2.5rem;
+  overflow: hidden;
+  border: 1px solid var(--land-line);
+  border-radius: 0.5rem;
+  background: var(--cpab-page-background);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
+}
+
+.questionPickerItem {
+  width: 2.5rem;
+  padding: 0;
+  border: none;
+  border-left: 1px solid var(--land-line);
+  background: transparent;
+  color: var(--ifm-color-emphasis-700);
+  font: 500 0.9375rem / 1 var(--ifm-font-family-base);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+  transition:
+    background-color var(--ifm-transition-fast),
+    color var(--ifm-transition-fast);
+}
+
+.questionPickerItem:first-child {
+  border-left: none;
+}
+
+.questionPickerItem:hover {
+  background: var(--ifm-color-emphasis-100);
+  color: var(--ifm-font-color-base);
+}
+
+.questionPickerItem[aria-current="true"],
+.questionPickerItem[aria-current="true"]:hover {
+  background: transparent;
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+}
+
+.questionPickerItem:focus-visible {
+  position: relative;
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: -2px;
+}
+
+/* The section picker, a Base UI Select */
+
+.picker {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  max-width: 100%;
+}
+
+/* The section's code before its name, at 600, in a column wide enough for
+   the widest code, so the names line up in the popup. */
+.pickerCode {
+  flex-shrink: 0;
+  min-width: 2.25rem;
+  font-weight: 600;
+}
+
+@media (min-width: 997px) {
+  .pickerCode {
+    min-width: 1.9rem;
+  }
+}
+
+.selectTrigger {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  min-width: 10rem;
+  max-width: min(100%, 24rem);
+  padding: 0.5rem 0.875rem;
+  border: 1px solid var(--land-line);
+  border-radius: 0.5rem;
+  background: var(--cpab-page-background);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
+  color: var(--land-ink);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.selectTrigger:hover,
+.selectTrigger:focus-visible {
+  border-color: var(--cpab-link-accent);
+  outline: none;
+}
+
+.selectValue {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--ifm-color-emphasis-500);
+  font-weight: 400;
+  text-align: left;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: color 0.15s;
+}
+
+[data-theme="dark"] .selectValue {
+  color: var(--ifm-color-emphasis-300);
+}
+
+.selectTrigger:hover .selectValue,
+.selectTrigger:focus-visible .selectValue {
+  color: var(--ifm-color-emphasis-700);
+}
+
+[data-theme="dark"] .selectTrigger:hover .selectValue,
+[data-theme="dark"] .selectTrigger:focus-visible .selectValue {
+  color: var(--ifm-color-emphasis-400);
+}
+
+.selectIcon {
+  display: flex;
+  color: var(--land-ink-3);
+}
+
+/* The popup is in a portal, outside the page's `.landing`, so the
+   positioner carries `landing` too (for the --land-* tokens), without its
+   fill. */
+:global(.landing).selectPositioner {
+  z-index: 50;
+  background: none;
+  outline: 0;
+}
+
+.selectPopup {
+  min-width: var(--anchor-width);
+  max-height: 60vh;
+  padding: 0.375rem;
+  overflow-y: auto;
+  border: 1px solid var(--cpab-hairline);
+  border-radius: 0.75rem;
+  background: var(--cpab-page-background);
+  box-shadow:
+    0 20px 25px -5px rgb(0 0 0 / 0.06),
+    0 8px 10px -6px rgb(0 0 0 / 0.06);
+  outline: none;
+  transform-origin: var(--transform-origin);
+  transition:
+    opacity 0.15s,
+    transform 0.15s;
+}
+
+[data-theme="dark"] .selectPopup {
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.4);
+}
+
+.selectPopup[data-starting-style],
+.selectPopup[data-ending-style] {
+  opacity: 0;
+  transform: scale(0.95);
+}
+
+.pickerName {
+  color: var(--ifm-color-emphasis-500);
+  font-weight: 400;
+  transition: color 0.15s;
+}
+
+[data-theme="dark"] .pickerName {
+  color: var(--ifm-color-emphasis-300);
+}
+
+.selectItem {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.5rem 0.625rem;
+  border-radius: 0.5rem;
+  color: var(--land-ink-2);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.875rem;
+  outline: none;
+  cursor: pointer;
+  transition: color 0.15s;
+}
+
+.selectItem[data-highlighted] {
+  color: var(--land-ink);
+}
+
+.selectItem[data-highlighted]:not([data-selected]) .pickerName {
+  color: var(--ifm-color-emphasis-700);
+}
+
+[data-theme="dark"] .selectItem[data-highlighted]:not([data-selected]) .pickerName {
+  color: var(--ifm-color-emphasis-400);
+}
+
+.selectItem[data-selected] {
+  color: var(--ifm-color-primary);
+}
+
+.selectItem[data-selected] .pickerName,
+[data-theme="dark"] .selectItem[data-selected] .pickerName {
+  color: var(--ifm-color-primary);
+}
+
+/* A soft ripple behind the question, sized from its shorter edge. */
+
+.rippleFrame {
+  position: relative;
+}
+
+.rippleBox {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 0;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+
+.rippleNoMask {
+  mask-image: none;
+}
+
+.rippleContent {
+  position: relative;
+  z-index: 10;
+}
+
+/* The striped shell: a hard offset shadow of thin diagonal stripes, down
+   and to the right of an opaque surface, as on Dataslope's cards. The
+   element inside must be opaque; the stripes show only in the offset. */
+
+.stripedShell {
+  --shell-offset: 6px;
+  --shell-color: color-mix(in srgb, #000 6%, transparent);
+  --shell-border: var(--home-hairline);
+  --shell-radius: 1rem;
+  position: relative;
+  isolation: isolate;
+}
+
+[data-theme="dark"] .stripedShell {
+  --shell-color: color-mix(in srgb, #fff 10%, transparent);
+}
+
+.stripedShell::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: var(--shell-offset) calc(-1 * var(--shell-offset)) calc(-1 * var(--shell-offset))
+    var(--shell-offset);
+  border: 1px solid var(--shell-border);
+  border-radius: var(--shell-radius);
+  background-color: var(--cpab-page-background);
+  background-image: repeating-linear-gradient(
+    45deg,
+    var(--shell-color) 0,
+    var(--shell-color) 1px,
+    transparent 1px,
+    transparent 4px
+  );
+  pointer-events: none;
+  transition: border-color 0.2s;
+}
+
+@media (max-width: 768px) {
+  .stripedShell {
+    --shell-offset: 5px;
+  }
+}
+
+/* On hover the stripes and their border take the link color. */
+.stripedShellHover:hover {
+  --shell-color: color-mix(in srgb, var(--cpab-link-accent) 40%, transparent);
+  --shell-border: var(--cpab-link-accent);
+}
+
+[data-theme="dark"] .stripedShellHover:hover {
+  --shell-color: color-mix(in srgb, var(--cpab-link-accent) 34%, transparent);
+}
+
+/* The question from the book, on a card. MultipleChoice and
+   PracticeQuestion are written for chapters, so the card resets what they
+   set for one: their margins, the line under a run of questions, and the
+   rule above an open-ended question. (The class is repeated to stay ahead
+   of their own rules, which find the last question of a run with
+   :not(:has()).) */
+
+.questionCard {
+  composes: stripedShell;
+  font-size: 1.0625rem;
+}
+
+.questionCard.questionCard.questionCard > * {
+  margin: 0;
+  padding: 1.25rem 1.5rem 1.5rem;
+  overflow: hidden;
+  border: 1px solid var(--home-hairline);
+  border-radius: 1rem;
+  background: var(--cpab-page-background);
+}
+
+.questionCard.questionCard.questionCard > *::after {
+  display: none;
+}
+
+/* On phones a choice's row reaches the card's edges, as it reaches the
+   screen's in a chapter. */
+@media (max-width: 996px) {
+  .questionCard.questionCard.questionCard > * {
+    padding-inline: var(--ifm-spacing-horizontal);
+  }
+}
+
+.questionCard p {
+  margin-bottom: 0.75em;
+}
+
+.questionCard table {
+  display: table;
+  margin: 0.75em 0;
+  border-collapse: collapse;
+  font-size: 0.9em;
+  font-variant-numeric: tabular-nums;
+}
+
+.questionCard tr,
+.questionCard tr:nth-child(2n) {
+  border: 0;
+  background: none;
+}
+
+.questionCard th,
+.questionCard td {
+  padding: 0.35em 0.75em;
+  border: 0;
+  border-bottom: 1px solid var(--land-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.questionCard th {
+  border-bottom-color: var(--land-ink);
+  font-weight: 600;
+}
+
+.problemCard {
+  font-family: var(--cpab-font-body);
+}
+
+/* All six sections, joined to the logo by beams (SectionsBeam.tsx) */
+
+.beamStage {
+  position: relative;
+  max-width: 54rem;
+  margin-inline: auto;
+}
+
+.flicker {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  mask-image: radial-gradient(ellipse at center, #fff, transparent 75%);
+}
+
+.beamStageInner {
+  position: relative;
+  z-index: 10;
+}
+
+.beamDiagram {
+  position: relative;
+  display: grid;
+  grid-template-areas:
+    "core hub"
+    "disciplines hub";
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  column-gap: 3.5rem;
+  row-gap: 2rem;
+  width: 100%;
+  margin-inline: auto;
+  padding: 1.5rem 0.5rem;
+  overflow: hidden;
+}
+
+/* With room for two sides, the core sections sit on the left of the logo
+   and the disciplines on the right. */
+@media (min-width: 640px) {
+  .beamDiagram {
+    display: flex;
+    justify-content: space-between;
+    height: 28rem;
+    padding: 0 1.5rem;
+  }
+}
+
+.beamColumn {
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 1.25rem;
+}
+
+.beamColumn[data-side="left"] {
+  grid-area: core;
+}
+
+.beamColumn[data-side="right"] {
+  grid-area: disciplines;
+}
+
+@media (min-width: 640px) {
+  .beamColumn {
+    gap: 3rem;
+  }
+
+  .beamColumn[data-side="right"] {
+    align-items: flex-start;
+  }
+}
+
+/* A section: its bear, in the text color, and its name. The name sits on
+   the outer side of the bear, away from the beams: on the left in one
+   column, and on each side's outer edge with two. */
+.beamNode,
+.beamNode:hover {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 1rem;
+  color: var(--land-ink);
+  text-decoration: none;
+}
+
+@media (min-width: 640px) {
+  .beamNode,
+  .beamNode:hover {
+    gap: 1.25rem;
+  }
+
+  .beamNode[data-side="right"] {
+    flex-direction: row;
+  }
+}
+
+.beamBearWrap {
+  position: relative;
+  z-index: 10;
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  transition: transform 0.2s;
+}
+
+@media (min-width: 640px) {
+  .beamBearWrap {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+}
+
+.beamNode:hover .beamBearWrap {
+  transform: translateY(-2px);
+}
+
+.beamBear {
+  display: block;
+  width: 100%;
+  height: 100%;
+  -webkit-user-drag: none;
+}
+
+/* Where a beam starts: a point just past the bear's inner edge. */
+.beamAnchor {
+  position: absolute;
+  top: 50%;
+  right: -0.375rem;
+  width: 0;
+  height: 0;
+}
+
+@media (min-width: 640px) {
+  .beamAnchor[data-side="right"] {
+    right: auto;
+    left: -0.375rem;
+  }
+}
+
+.beamLabel {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  max-width: 10.5rem;
+  text-align: right;
+}
+
+@media (min-width: 640px) {
+  .beamLabel {
+    width: 10rem;
+  }
+
+  .beamLabel[data-side="right"] {
+    align-items: flex-start;
+    text-align: left;
+  }
+}
+
+/* The name at 500, and under it the chapter count at the same size in a
+   quieter gray. */
+.beamName,
+.beamCount {
+  font-size: 0.875rem;
+  line-height: 1.3;
+}
+
+.beamName {
+  font-weight: 500;
+  text-wrap: balance;
+  transition: color 0.15s;
+}
+
+.beamNode:hover .beamName {
+  color: var(--ifm-color-primary);
+}
+
+.beamCount {
+  display: none;
+  margin-top: 0.25rem;
+  color: var(--land-ink-4);
+  font-weight: 400;
+}
+
+@media (min-width: 640px) {
+  .beamName,
+  .beamCount {
+    font-size: 0.9375rem;
+  }
+
+  .beamCount {
+    display: block;
+  }
+}
+
+/* The logo at the hub, bare like the bears, a little larger. It rides its
+   broomstick, bobbing and tilting a little, slowly. */
+.beamCenter {
+  position: relative;
+  z-index: 10;
+  grid-area: hub;
+  flex-shrink: 0;
+  width: 3.5rem;
+  height: 3.5rem;
+  color: var(--land-ink);
+}
+
+@media (min-width: 640px) {
+  .beamCenter {
+    width: 5.5rem;
+    height: 5.5rem;
+  }
+}
+
+.beamLogo {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  animation: beamHubFloat 5.5s ease-in-out infinite;
+  -webkit-user-drag: none;
+}
+
+@keyframes beamHubFloat {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  25% {
+    transform: translate(1px, -4px) rotate(-1.5deg);
+  }
+
+  50% {
+    transform: translate(0, -6px) rotate(0.5deg);
+  }
+
+  75% {
+    transform: translate(-1px, -2px) rotate(1.5deg);
+  }
+}
+
+/* The line that joins the two sides' beams, passing behind the bear: from
+   one hub anchor to the other, in the beams' own color and width. Only with
+   two sides; in one column every beam comes in from the left. */
+.beamHubLine {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .beamHubLine {
+    position: absolute;
+    top: 50%;
+    right: -0.5rem;
+    left: -0.5rem;
+    display: block;
+    height: 2px;
+    margin-top: -1px;
+    border-radius: 1px;
+    background: var(--land-line);
+  }
+}
+
+.beamHubAnchor {
+  position: absolute;
+  top: 50%;
+  width: 0;
+  height: 0;
+}
+
+.beamHubAnchor[data-side="left"] {
+  left: -0.5rem;
+}
+
+.beamHubAnchor[data-side="right"] {
+  right: -0.5rem;
+}
+
+/* The book at a glance, in a bento grid (StatsBento.tsx) */
+
+.bentoWrap {
+  width: 100%;
+  max-width: 64rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .bentoWrap {
+    padding-inline: 1.5rem;
+  }
+}
+
+.bentoGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.bentoWide,
+.bentoNarrow {
+  grid-column: span 3 / span 3;
+}
+
+@media (min-width: 1024px) {
+  .bentoWide {
+    grid-column: span 2 / span 2;
+  }
+
+  .bentoNarrow {
+    grid-column: span 1 / span 1;
+  }
+}
+
+.bentoBear,
+.bentoBearSmall {
+  width: 10rem;
+  height: 10rem;
+  margin-bottom: 0.75rem;
+  object-fit: contain;
+  object-position: left bottom;
+}
+
+@media (min-width: 1024px) {
+  .bentoBearSmall {
+    width: 140px;
+    height: 140px;
+  }
+}
+
+.bentoBackground {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.fadeDown {
+  mask-image: linear-gradient(to top, transparent 22%, #000 78%);
+}
+
+/* Chapters: a feed of the book's chapters */
+
+.chapterFeed {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.625rem;
+  width: min(20rem, 78%);
+}
+
+.chapterPill {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  margin: 0;
+  padding: 0.625rem 0.875rem;
+  border: 1px solid var(--home-hairline);
+  border-radius: 0.75rem;
+  background: color-mix(in srgb, var(--cpab-page-background) 90%, transparent);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
+  backdrop-filter: blur(8px);
+}
+
+.chapterPillBear {
+  flex-shrink: 0;
+  width: 2rem;
+  height: 2rem;
+  color: var(--land-ink);
+}
+
+.chapterPillBear path {
+  fill: currentColor;
+}
+
+.chapterPillText {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.chapterPillSection,
+.chapterPillTitle {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.chapterPillSection {
+  color: var(--land-ink-3);
+  font-size: 0.75rem;
+}
+
+.chapterPillTitle {
+  color: var(--land-ink);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+/* Ask AI: questions typed out in turn, in a quiet gray */
+
+.typingBox {
+  position: absolute;
+  top: 1.75rem;
+  right: 1rem;
+  left: 1.5rem;
+  color: var(--land-ink-3);
+  font-size: 1.5rem;
+  font-weight: 400;
+  text-align: right;
+}
+
+.typingText {
+  line-height: 1.375;
+  letter-spacing: -0.02em;
+}
+
+/* Practice questions: a rail of answers */
+
+.rail {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 15rem;
+}
+
+/* In the narrow card on desktop the rail slides right, past the bear,
+   and its labels run off the edge. */
+@media (min-width: 1024px) {
+  .rail {
+    transform: translateX(7.5rem);
+  }
+}
+
+.railBadge {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.625rem;
+  border-radius: 9999px;
+  background: var(--ifm-color-emphasis-100);
+  color: var(--land-ink-2);
+  font-size: 0.75rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  transition:
+    background 0.3s,
+    color 0.3s;
+}
+
+.railBadge[data-all] {
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+}
+
+.railRow {
+  display: flex;
+  align-items: stretch;
+  gap: 0.875rem;
+}
+
+.railTrack {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  align-items: center;
+  width: 34px;
+}
+
+.railNode {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin-top: 0.25rem;
+  border-radius: 9999px;
+  color: var(--cpab-on-accent);
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1;
+  transition: all 0.3s;
+}
+
+.railNode[data-state="pending"] {
+  border: 2.5px solid var(--land-line);
+  color: var(--land-ink-3);
+}
+
+.railNode[data-state="right"] {
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+}
+
+.railNode[data-state="wrong"] {
+  background: var(--cpab-wrong-accent);
+}
+
+.railLine {
+  flex: 1;
+  width: 3px;
+  min-height: 22px;
+  margin-block: 2px;
+  border-radius: 9999px;
+  background: var(--ifm-color-emphasis-200);
+  transition: background 0.3s;
+}
+
+.railLine[data-state="right"] {
+  background: var(--cpab-right-accent);
+}
+
+.railLine[data-state="wrong"] {
+  background: var(--cpab-wrong-accent);
+}
+
+.railLabel {
+  align-self: flex-start;
+  margin: 0.375rem 0 0.75rem;
+  color: var(--land-ink-2);
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.railLabel[data-state="pending"] {
+  color: var(--land-ink-3);
+}
+
+/* Journal entries: a lease, line by line. Infima styles every table, so
+   these rules undo its fills, stripes, and borders. */
+
+.journal {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  display: table;
+  width: min(26rem, 72%);
+  margin: 0;
+  border-collapse: collapse;
+  color: var(--land-ink);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.journal thead,
+.journal tr,
+.journal tr:nth-child(2n) {
+  border: 0;
+  background: none;
+}
+
+.journal th,
+.journal td {
+  padding: 0.375rem 0.5rem;
+  border: 0;
+}
+
+.journal th {
+  border-top: 1px solid var(--land-ink);
+}
+
+.journal td {
+  border-top: 1px solid color-mix(in srgb, var(--land-ink) 35%, transparent);
+}
+
+.journal th.journalCorner {
+  border-top: 0;
+}
+
+.journalAmountHead {
+  width: 5.5rem;
+  font-weight: 600;
+  text-align: right;
+}
+
+.journal th + th,
+.journal td + td {
+  border-left: 1px solid color-mix(in srgb, var(--land-ink) 35%, transparent);
+}
+
+.journalDate {
+  color: var(--land-ink-2);
+  font-weight: 500;
+}
+
+.journalAccount[data-side="Cr"] {
+  padding-left: 2rem;
+}
+
+.journalName {
+  position: relative;
+  display: inline-block;
+  text-decoration: underline dotted color-mix(in srgb, var(--land-ink) 40%, transparent);
+  text-underline-offset: 3px;
+}
+
+.journalType {
+  position: absolute;
+  bottom: calc(100% + 3px);
+  left: -2px;
+  padding: 0 6px;
+  border: 1px solid var(--land-ink);
+  border-radius: 4px;
+  background: var(--cpab-page-background);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  line-height: 1.6;
+  white-space: nowrap;
+  animation: home-pop 0.3s ease-out;
+}
+
+.journalAmount {
+  text-align: right;
+}
+
+.journalLine {
+  animation: home-line-in 0.35s ease-out;
+}
+
+/* Room above each line for its account's type label. */
+.journal .journalLine td {
+  padding-top: 1.6rem;
+}
+
+@keyframes home-line-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+}
+
+@keyframes home-pop {
+  from {
+    opacity: 0;
+    transform: translateY(3px);
+  }
+}
+
+/* A task-based simulation, in a window on a striped shell
+   (SimulationPreview.tsx) */
+
+.simulation {
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .simulation {
+    padding-inline: 1.5rem;
+  }
+}
+
+.simulationPicker {
+  display: flex;
+  justify-content: center;
+  margin: 2.5rem 0;
+}
+
+.simulation .stripedShell {
+  max-width: 72rem;
+  margin-inline: auto;
+}
+
+.window {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 480px;
+  max-height: 820px;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  border: 1px solid var(--home-hairline);
+  border-radius: 1rem;
+  background: var(--land-bg);
+  transition: border-color 0.2s;
+}
+
+[data-theme="dark"] .window {
+  background: var(--land-surface);
+}
+
+.stripedShellHover:hover .window {
+  border-color: var(--cpab-link-accent);
+}
+
+.windowChrome {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--home-hairline);
+  background: var(--cpab-page-background);
+}
+
+.windowDots {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.375rem;
+}
+
+.windowDots span {
+  width: 0.625rem;
+  height: 0.625rem;
+  border-radius: 9999px;
+  background: var(--cpab-danger-bar);
+}
+
+.windowDots span:nth-child(2) {
+  background: var(--cpab-highlight);
+}
+
+.windowDots span:nth-child(3) {
+  background: var(--cpab-tip-bar);
+}
+
+.windowTitle {
+  flex: 1;
+  min-width: 0;
+  margin-left: 0.5rem;
+  overflow: hidden;
+  color: var(--land-ink-3);
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  transition: color 0.2s;
+}
+
+.stripedShellHover:hover .windowTitle {
+  color: var(--ifm-color-primary);
+}
+
+.windowClose {
+  flex-shrink: 0;
+  padding: 0.25rem 0.5rem;
+  border: 0;
+  border-radius: 0.375rem;
+  background: none;
+  color: var(--land-ink-3);
+  font: inherit;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.windowClose:hover {
+  background: var(--ifm-color-emphasis-100);
+  color: var(--land-ink);
+}
+
+/* The closed window: lines that pulse like a simulation loading, behind
+   the bears and the button. */
+
+.facade {
+  position: relative;
+  flex: 1;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.facade:hover {
+  background: color-mix(in srgb, var(--ifm-color-primary) 3%, transparent);
+}
+
+.facadeLines {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  overflow: hidden;
+  opacity: 0.7;
+  mask-image: linear-gradient(to bottom, #000, transparent 85%);
+  transition: opacity 0.2s;
+}
+
+.facade:hover .facadeLines {
+  opacity: 1;
+}
+
+.facadeLine {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.facadeNumber {
+  width: 1.25rem;
+  color: color-mix(in srgb, var(--land-ink) 25%, transparent);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+  transition: color 0.2s;
+}
+
+.facade:hover .facadeNumber {
+  color: var(--ifm-color-primary);
+}
+
+.facadeBar {
+  height: 0.75rem;
+  border-radius: 0.25rem;
+  background: var(--ifm-color-emphasis-200);
+  animation: home-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  transition: background 0.2s;
+}
+
+.facade:hover .facadeBar {
+  background: color-mix(in srgb, var(--cpab-link-accent) 30%, transparent);
+}
+
+@keyframes home-pulse {
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.facadeCenter {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 1.5rem;
+}
+
+.facadeArt {
+  display: none;
+  width: min(72%, 400px);
+  height: auto;
+  margin-bottom: -1.75rem;
+  object-fit: contain;
+  opacity: 0.85;
+  pointer-events: none;
+  user-select: none;
+  transition: opacity 0.2s;
+}
+
+.facade:hover .facadeArt {
+  opacity: 1;
+}
+
+.facadeButton {
+  gap: 0.625rem;
+  padding: 0.75rem 1.5rem;
+  border-color: var(--land-line);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.05);
+  color: var(--land-ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition:
+    border-color 0.2s,
+    color 0.2s;
+}
+
+.facade:hover .facadeButton {
+  border-color: var(--cpab-link-accent);
+  color: var(--ifm-color-primary);
+}
+
+.facadeLong {
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .facadeArt {
+    display: block;
+  }
+
+  .facadeShort {
+    display: none;
+  }
+
+  .facadeLong {
+    display: inline;
+  }
+}
+
+/* The open window: a sample simulation */
+
+.tbs {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  background: var(--cpab-page-background);
+  color: var(--land-ink);
+  font-size: 0.875rem;
+}
+
+.tbsNotice {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.625rem 1rem;
+  border-bottom: 1px solid var(--home-hairline);
+  color: var(--land-ink-2);
+  font-size: 0.8125rem;
+}
+
+.tbsBadge {
+  padding: 0.0625rem 0.5rem;
+  border-radius: 9999px;
+  background: var(--cpab-highlight);
+  color: var(--cpab-highlight-text);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.tbsGrid {
+  display: grid;
+  flex: 1;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 900px) {
+  .tbsGrid {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  }
+}
+
+.tbsExhibits {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-bottom: 1px solid var(--home-hairline);
+}
+
+@media (min-width: 900px) {
+  .tbsExhibits {
+    border-right: 1px solid var(--home-hairline);
+    border-bottom: 0;
+  }
+}
+
+.tbsExhibitTabs {
+  display: flex;
+  gap: 0.25rem;
+  padding: 0.25rem 0.75rem 0;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--home-hairline);
+}
+
+.tbsExhibitTab {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  margin-bottom: -1px;
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--land-ink-3);
+  font: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tbsExhibitTab:hover,
+.tbsExhibitTab[data-active] {
+  color: var(--land-ink);
+}
+
+.tbsExhibitTab[data-active] {
+  border-bottom-color: var(--cpab-link-accent);
+}
+
+.tbsExhibitBody {
+  padding: 1rem 1.25rem;
+  font-family: var(--cpab-font-body);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+}
+
+.tbsExhibitBody p {
+  margin: 0 0 0.75rem;
+}
+
+.tbsTableWrap {
+  margin-top: 0.5rem;
+  overflow-x: auto;
+}
+
+.tbsTable {
+  display: table;
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+.tbsTable thead,
+.tbsTable tr,
+.tbsTable tr:nth-child(2n) {
+  border: 0;
+  background: none;
+}
+
+.tbsTable th,
+.tbsTable td {
+  padding: 0.4375rem 0.625rem;
+  border: 0;
+  border-bottom: 1px solid var(--land-line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.tbsTable th {
+  border-bottom-color: var(--land-ink);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.tbsTable th:first-child,
+.tbsTable td:first-child {
+  padding-left: 0;
+}
+
+.tbsResponse {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.tbsTitle {
+  margin: 0 0 0.25rem;
+  color: var(--land-ink);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.tbsInstructions {
+  margin: 0 0 1rem;
+  color: var(--land-ink-2);
+  line-height: 1.55;
+}
+
+.tbsRows {
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--home-hairline);
+  list-style: none;
+}
+
+.tbsRow {
+  margin: 0;
+  padding: 0.625rem 0;
+  border-bottom: 1px solid var(--home-hairline);
+}
+
+.tbsRowMain {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.tbsRowText {
+  min-width: 0;
+  line-height: 1.45;
+}
+
+.tbsRowLabel {
+  margin-right: 0.25rem;
+  font-weight: 600;
+}
+
+.tbsRowControl {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.tbsSelect {
+  min-width: 9.5rem;
+  padding: 0.375rem 0.5rem;
+  border: 1px solid var(--land-line);
+  border-radius: 0.375rem;
+  background: var(--cpab-page-background);
+  color: var(--land-ink);
+  font: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+
+[data-theme="dark"] .tbsSelect {
+  color-scheme: dark;
+}
+
+.tbsSelect:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+.tbsSelect:disabled {
+  opacity: 1;
+  cursor: default;
+}
+
+.tbsRow[data-state="right"] .tbsSelect {
+  border-color: var(--cpab-right-accent);
+}
+
+.tbsRow[data-state="wrong"] .tbsSelect {
+  border-color: var(--cpab-wrong-accent);
+}
+
+.tbsMark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.125rem;
+  height: 1.125rem;
+  border-radius: 9999px;
+  color: var(--cpab-on-accent);
+}
+
+.tbsMark[data-state="right"] {
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+}
+
+.tbsMark[data-state="wrong"] {
+  background: var(--cpab-wrong-accent);
+}
+
+.tbsWhy {
+  margin: 0.5rem 0 0;
+  padding-left: 0.75rem;
+  border-left: 2px solid var(--land-line);
+  color: var(--land-ink-2);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.tbsWhy strong {
+  color: var(--land-ink);
+}
+
+.tbsActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.tbsCheck {
+  padding: 0.5rem 1rem;
+  border: 0;
+  border-radius: 0.5rem;
+  background: var(--land-ink);
+  color: var(--cpab-page-background);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.tbsCheck:hover {
+  opacity: 0.88;
+}
+
+.tbsCheck:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.tbsScore {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.tbsReset {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.5rem;
+  border: 0;
+  border-radius: 0.375rem;
+  background: none;
+  color: var(--land-ink);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.tbsReset:hover {
+  background: var(--ifm-color-emphasis-100);
+}
+
+/* A line from the window down to a dot over the link. */
+
+.connector {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 0.5rem;
+}
+
+.connectorTrack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 6rem;
+}
+
+.connectorLine {
+  width: 1px;
+  height: 3rem;
+  background: var(--land-ink);
+  transition:
+    height 0.2s,
+    background-color 0.2s;
+}
+
+.connectorLine[data-hover] {
+  height: 4rem;
+  background: var(--cpab-link-accent);
+}
+
+.connectorDot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 9999px;
+  background: var(--land-ink);
+  transition: background-color 0.2s;
+}
+
+.connectorDot[data-hover] {
+  background: var(--cpab-link-accent);
+}
+
+.connectorLink,
+.connectorLink:hover {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  color: var(--land-ink);
+  font-size: 1.125rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.connectorLink:hover {
+  color: var(--ifm-color-primary);
+}
+
+.connectorArrow {
+  transition: transform 0.2s;
+}
+
+.connectorLink:hover .connectorArrow {
+  transform: translateX(0.25rem);
+}
+
+/* Pricing (Pricing.tsx) */
+
+.pricing {
+  width: 100%;
+  max-width: 64rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .pricing {
+    padding-inline: 1.5rem;
+  }
+}
+
+.assurances {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  margin: 0 0 2.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.assurance {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0.375rem 1rem 0.375rem 0.5rem;
+  border: 1px solid var(--home-hairline);
+  border-radius: 9999px;
+  background: var(--cpab-page-background);
+  color: var(--land-ink);
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.pricingStage {
+  position: relative;
+  margin-bottom: 10rem;
+}
+
+/* A band of tiles from under the table's top edge to past its bottom, the
+   full width of the window, fading out at its sides and its foot. */
+.pricingBackdrop {
+  position: absolute;
+  top: 72px;
+  bottom: -120px;
+  left: 50%;
+  width: 100vw;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0.7;
+  transform: translateX(-50%);
+  -webkit-mask-image:
+    linear-gradient(to right, transparent, #000 12%, #000 88%, transparent),
+    linear-gradient(to bottom, #000 calc(100% - 96px), transparent);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(to right, transparent, #000 12%, #000 88%, transparent),
+    linear-gradient(to bottom, #000 calc(100% - 96px), transparent);
+  mask-composite: intersect;
+}
+
+.pricingTable {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border: 1px solid var(--home-hairline);
+  border-radius: 1rem;
+  background: var(--cpab-page-background);
+}
+
+.plan {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1.5rem;
+}
+
+.plan + .plan {
+  border-top: 1px solid var(--home-hairline);
+}
+
+/* On desktop the plans' rows line up across the columns: each column is a
+   subgrid of the table's rows (heading, price, button, and one for each
+   feature), which Pricing.tsx counts into --plan-rows. */
+@media (min-width: 1024px) {
+  .pricingTable {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: repeat(var(--plan-rows), auto);
+    row-gap: 0.75rem;
+  }
+
+  .plan {
+    display: grid;
+    grid-row: 1 / span var(--plan-rows);
+    grid-template-rows: subgrid;
+    padding: 0 2rem;
+  }
+
+  .plan:nth-child(2) {
+    grid-column: 2;
+  }
+
+  .plan + .plan {
+    border-top: 0;
+    border-left: 1px solid var(--home-hairline);
+  }
+
+  .plan > :last-child {
+    padding-bottom: 2rem;
+  }
+}
+
+.planHead {
+  position: relative;
+}
+
+@media (min-width: 1024px) {
+  .planHead {
+    padding-top: 2rem;
+  }
+}
+
+.planTitleRow {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+}
+
+.planName {
+  margin: 0;
+  color: var(--land-ink);
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.planBadge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.125rem 0.625rem;
+  border-radius: 9999px;
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.planDescription {
+  max-width: calc(100% - 6rem);
+  margin: 0.25rem 0 0;
+  color: var(--land-ink-2);
+  font-size: 0.9375rem;
+}
+
+/* The bear overhangs the card's top edge on desktop, and sits at the
+   right of the heading on phones, out of the rows' way. */
+.planArt {
+  position: absolute;
+  top: 50%;
+  right: -0.5rem;
+  width: auto;
+  height: 5rem;
+  object-fit: contain;
+  pointer-events: none;
+  transform: translateY(-60%);
+}
+
+@media (min-width: 1024px) {
+  .planArt {
+    right: 0;
+    height: 112px;
+    transform: translateY(-50%);
+  }
+}
+
+.planPrice {
+  color: var(--land-ink);
+  font-size: 2.25rem;
+  font-weight: 500;
+  letter-spacing: -0.025em;
+}
+
+.planNote {
+  margin: 0.25rem 0 0;
+  color: var(--land-ink);
+  font-size: 15px;
+}
+
+.planCta,
+.planCta:hover {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin-block: 0.75rem;
+  padding: 0.625rem 1rem;
+  border-radius: 0.5rem;
+  background: var(--ifm-color-emphasis-200);
+  color: var(--land-ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.15s;
+}
+
+.planCta:hover {
+  background: var(--ifm-color-emphasis-300);
+}
+
+.planCtaMain,
+.planCtaMain:hover {
+  background: var(--land-ink);
+  color: var(--cpab-page-background);
+}
+
+.planCtaMain:hover {
+  background: color-mix(in srgb, var(--land-ink) 85%, var(--cpab-page-background));
+}
+
+.feature {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.feature[data-phone-hidden] {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .feature[data-phone-hidden] {
+    display: flex;
+  }
+
+  .feature[data-phone-only] {
+    display: none;
+  }
+}
+
+.featureMark {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.125rem;
+  border-radius: 9999px;
+  background: var(--cpab-wrong-accent);
+  color: var(--cpab-on-accent);
+}
+
+.featureMark[data-included="true"] {
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+}
+
+.assurance .featureMark {
+  margin-top: 0;
+}
+
+.featureText {
+  color: var(--land-ink);
+  font-size: 15px;
+  line-height: 1.625;
+}
+
+.featureNote {
+  display: block;
+  margin-top: 0.125rem;
+  color: var(--land-ink-3);
+  font-size: 13px;
+}
+
+.featureStrong {
+  font-weight: 600;
+}
+
+/* Frequently asked questions (Faq.tsx) */
+
+.faq {
+  width: 100%;
+  max-width: 48rem;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .faq {
+    padding-inline: 1.5rem;
+  }
+}
+
+.faqTitle {
+  margin-bottom: 4rem;
+  text-align: center;
+  scroll-margin-top: 5rem;
+}
+
+.faqList {
+  border-top: 1px solid var(--home-hairline);
+}
+
+.faqItem {
+  border-bottom: 1px solid var(--home-hairline);
+}
+
+.faqHeader {
+  margin: 0;
+  font-size: inherit;
+}
+
+.faqTrigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  padding: 1rem 0;
+  border: 0;
+  background: none;
+  color: var(--land-ink);
+  font: inherit;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  text-align: left;
+  cursor: pointer;
+}
+
+.faqTrigger:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.faqChevron {
+  flex-shrink: 0;
+  color: var(--land-ink-3);
+  transition: transform 0.2s;
+}
+
+.faqTrigger[data-panel-open] .faqChevron {
+  transform: rotate(180deg);
+}
+
+.faqPanel {
+  height: var(--accordion-panel-height);
+  overflow: hidden;
+  color: var(--land-ink-2);
+  transition: height 0.2s ease-out;
+}
+
+.faqPanel[data-starting-style],
+.faqPanel[data-ending-style] {
+  height: 0;
+}
+
+.faqAnswer {
+  margin: 0;
+  padding: 0 2rem 1rem 0;
+  line-height: 1.625;
+}
+
+/* Less motion */
+
+@media (prefers-reduced-motion: reduce) {
+  .facadeBar,
+  .journalLine,
+  .journalType,
+  .beamLogo {
+    animation: none;
+  }
+
+  .tab:hover {
+    translate: none;
+  }
+
+  .selectValue,
+  .pickerName,
+  .selectItem,
+  .faqPanel,
+  .faqChevron,
+  .connectorLine,
+  .connectorArrow {
+    transition: none;
+  }
+}

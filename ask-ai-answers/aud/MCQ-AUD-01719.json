@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01719",
+  "hash": "fcfccd037468",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01719.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a description of the omission and the omitted information. A missing required disclosure is a departure from GAAP, and under AU-C 705 the report supplies what management left out when that is practicable and the auditor has sufficient appropriate evidence about it.\n\n**A description without the information.** This is the right treatment only when including the information is not practicable: when management has not prepared the disclosures, or when they would be unduly voluminous for the report. Polar's management has drafted a one-paragraph note, and the firm has examined the lease, so neither exception applies.\n\n**A description and the omitted information.** This is the answer. The basis section describes the nature of the omission and gives the related party information, such as the chief executive's ownership of the partnership and the $45,000 monthly rent. The opinion is qualified because the omission is material but not pervasive.\n\n**A statement that evidence could not be obtained.** That is the language of a scope limitation. The firm has the evidence it needs; the problem is that a required disclosure is missing, which is a departure from GAAP.\n\n**A statement that the statements as a whole are misleading.** That is the conclusion of an adverse opinion, which fits a departure whose effects are pervasive. One omitted note that is material but not pervasive leaves the statements fairly presented except for that matter.\n\nCompare the issuer rule: under PCAOB standards, the auditor provides omitted information if it is reasonably obtainable from management's accounts and records and providing it does not make the auditor a preparer of financial information.",
+      "followups": [
+        "What if the disclosure would run to several pages?",
+        "Must the auditor prepare a missing statement of cash flows?",
+        "How does the PCAOB rule on omitted disclosures differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01719.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the report handles a required disclosure that management leaves out. The idea is that a missing disclosure misstates the financial statements just as a wrong amount does, so the auditor modifies the opinion, and where it reasonably can, the report fills the gap so users are not left without the information.\n\nThe rule for nonissuers comes from AU-C 705. A material omission leads to a qualified opinion, or to an adverse opinion if its effects are pervasive. The Basis for Qualified Opinion section describes the nature of the omitted information and includes the information itself when that is practicable and the auditor has sufficient appropriate evidence about it. It is not practicable when management has not prepared the disclosures or when they would be unduly voluminous for the report. Issuer reports follow a similar rule: the auditor provides the information if it is reasonably obtainable from management's accounts and records and providing it does not put the auditor in the position of a preparer.\n\nApplied to Polar: the related party lease is undisclosed, the omission is material but not pervasive, management has a short draft note ready, and the firm has examined the lease. Every condition is met, so the report qualifies the opinion and gives the related party information in the basis section.\n\nSee [Omitted Disclosures and Statements](/aud/completing-the-audit-and-reporting/sample-audit-reports#omitted-disclosures-and-statements).",
+      "followups": [
+        "What opinion follows an omitted statement of cash flows?",
+        "When would an omitted disclosure call for an adverse opinion?",
+        "Where does an issuer report give the omitted information?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01719.mcq-explain-choices": 1,
+    "MCQ-AUD-01719.mcq-concept": 1
+  }
+}

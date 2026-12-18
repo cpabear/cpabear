@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01368",
+  "hash": "eca46734c307",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01368.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $115,000. NFPs follow ASC 230: operating activities include fees for services, contributions without donor restrictions, contributions restricted for current operations, and interest, while gifts restricted to long-term purposes are financing and equipment purchases are investing.\n\n**$55,000.** This also subtracts the $60,000 van: $115,000 - $60,000. Buying equipment is an investing outflow for an NFP, just as for a business.\n\n**$65,000.** This leaves out the $50,000 of gifts for next year's vaccination program, treating every donor-restricted gift as a financing inflow. Only gifts restricted to long-term purposes, acquiring long-lived assets or adding to an endowment, move to financing. A gift for a program is restricted to current operations, so it is operating.\n\n**$115,000.** This is the answer: adoption fees $40,000 + unrestricted contributions $300,000 + program-restricted contributions $50,000 + interest $5,000 = $395,000, less $280,000 paid to employees and suppliers.\n\n**$215,000.** This keeps the $100,000 endowment gift in operating activities. A contribution a donor restricts to an endowment is a financing inflow, reported as proceeds from contributions restricted for endowment.\n\n| Item | Section |\n|---|---|\n| Adoption fees, unrestricted gifts, program gifts, interest | Operating |\n| Payments to employees and suppliers | Operating |\n| Van purchase | Investing |\n| Endowment gift | Financing |",
+      "followups": [
+        "How would the indirect method reach the same amount?",
+        "Is a board-designated building gift operating or financing?",
+        "Where does investment income restricted to an endowment go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01368.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an NFP classifies cash flows, with one rule that businesses do not have.\n\n**The idea.** An NFP's statement of cash flows looks like a business's. The twist is donor-restricted gifts. Money given to run programs this year or next is part of operations, but money a donor sets aside for a building or an endowment is more like long-term capital, so it is treated like borrowing: a financing inflow.\n\n**The rule.** NFPs follow ASC 230 and may use the direct or indirect method. Operating activities include cash from service recipients, contributions without donor restrictions, contributions restricted for current operations, and interest and dividends received. Investing includes purchases and sales of investments and equipment. Financing includes borrowing and contributions restricted by donors to long-term purposes: acquiring long-lived assets or adding to endowments.\n\n**Applied here.** Under the direct method, Bear Haven's operating receipts are the adoption fees, the unrestricted gifts, the vaccination-program gifts, and the interest: $395,000. Subtracting the $280,000 paid to employees and suppliers gives $115,000. The endowment gift is financing, and the van is investing.\n\nSee [Statement of Cash Flows](/far/specialized-reporting/not-for-profit-accounting#statement-of-cash-flows).",
+      "followups": [
+        "What are Bear Haven's net investing and financing cash flows?",
+        "How are donated securities sold right away classified?",
+        "Does a board designation ever make a gift financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01368.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item.**\n   - Adoption fees: operating.\n   - Unrestricted contributions: operating.\n   - Vaccination-program contributions: operating (restricted to current operations).\n   - Endowment gift: financing.\n   - Interest received: operating.\n   - Payments to employees and suppliers: operating.\n   - Van: investing.\n2. **Add operating receipts.** $40,000 + $300,000 + $50,000 + $5,000 = $395,000.\n3. **Subtract operating payments.** $395,000 - $280,000 = $115,000.\n4. **Place the rest.** The $100,000 endowment gift is a financing inflow, and the $60,000 van is an investing outflow.\n\nNet cash provided by operating activities is $115,000. On the exam, ask of every restricted gift whether the donor restricted it to a long-term purpose; only then is it financing.",
+      "followups": [
+        "What is net cash from financing activities here?",
+        "How does the indirect method treat the endowment gift?",
+        "Would a gift restricted to a building be operating?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01368.mcq-explain-choices": 1,
+    "MCQ-FAR-01368.mcq-concept": 1,
+    "MCQ-FAR-01368.mcq-steps": 1
+  }
+}

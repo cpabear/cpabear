@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00743",
+  "hash": "f18083f0b2fc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00743.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to defer it in the net investment and earn it as interest income. A direct financing lease is accounted for like a sales-type lease, with one difference: the lessor does not recognize a selling profit at commencement.\n\n**Recognize it as selling profit at commencement.** This is the sales-type treatment. Bear's lease meets none of the five sales-type criteria; it is direct financing only because of the insurer's guarantee, and a direct financing lease defers any selling profit.\n\n**Recognize it as lease income evenly over the lease term.** Even, straight-line lease income is the operating lease pattern. In a direct financing lease, the deferred profit comes into income through the interest rate on the net investment, so it follows the effective interest method: more in early years, when the balance is larger, and less later.\n\n**Never recognize it, since the equipment stays on Bear's books.** The equipment stays on the lessor's books only in an operating lease. In a direct financing lease, Bear derecognizes the equipment and records a net investment in the lease, and the $15,000 does reach income, just not at once.\n\n**Defer it in the net investment and earn it as interest income.** This is the answer. Bear records a net investment of $200,000 less the $15,000 deferred profit, or $185,000. Because the net investment is lower than the present value of what Bear will collect, the rate that amortizes it is higher than the rate implicit in the lease, and that higher interest carries the $15,000 into income over the term.\n\nHad fair value been below carrying amount, the selling loss would be recognized at commencement; only a profit is deferred.",
+      "followups": [
+        "What entry does Bear record at commencement?",
+        "Why is a selling loss not deferred too?",
+        "How would a lessee guarantee change Bear's accounting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00743.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one difference between a direct financing lease and a sales-type lease: what happens to the selling profit.\n\nThe idea: both classifications treat the lessor as having handed over the asset in exchange for a receivable, so both derecognize the asset and record a net investment. But a direct financing lease passes the classification test only with help from a third party's guarantee; the lessee has not effectively bought the asset. So the lessor does not book an up-front profit. It lets the profit come in as extra return over the lease.\n\nThe rule: in a direct financing lease, any selling profit is deferred and included in the net investment, so it comes into income over the lease term through the interest rate. A selling loss is recognized at commencement.\n\n| Classification | Asset | $15,000 profit |\n|---|---|---|\n| Sales-type | Derecognized | Recognized at commencement |\n| Direct financing | Derecognized | Deferred, earned as interest income over the term |\n| Operating | Kept and depreciated | No selling profit at all |\n\nBear's commencement entry carries the equipment's $185,000 carrying amount straight into the net investment:\n\n```journal\nDr. Net Investment in Lease[a] 185,000\nCr. Equipment[a] 185,000\n```\n\nThe net investment, $200,000 less the $15,000 deferred profit, is amortized at a rate higher than the implicit rate, so the $15,000 comes into income as part of interest income. See [Direct Financing Leases](/bar/technical-accounting-combinations-and-reporting/leases#direct-financing-leases).",
+      "followups": [
+        "How are initial direct costs treated in a direct financing lease?",
+        "What made this lease direct financing rather than sales-type?",
+        "Does total income over the lease differ between the two?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00743.mcq-explain-choices": 1,
+    "MCQ-BAR-00743.mcq-concept": 1,
+    "MCQ-BAR-00743.mcq-remember": 1
+  }
+}

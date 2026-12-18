@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01117",
+  "hash": "0207ea5c55ee",
+  "answers": [
+    {
+      "id": "MCQ-REG-01117.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350. Only an eligible educator, one who works at least 900 hours during the school year, gets the adjustment, and it is capped at $350 per eligible educator for 2026.\n\n**$350.** This is the answer. Lucy works 1,300 hours, so she qualifies and deducts the $350 cap. Ben is an aide, a qualifying job, but he works only 600 hours, so he gets nothing.\n\n**$500.** This deducts all of Lucy's spending as an adjustment. The adjustment stops at $350. Starting in 2026 the extra $150 is an itemized deduction, but the couple takes the standard deduction, so it does them no good.\n\n**$550.** This adds Ben's $200 to Lucy's $350. Being an aide is not enough: an aide must also work at least 900 hours during the school year, and Ben worked 600.\n\n**$700.** This deducts everything both spouses spent, ignoring both the cap and the hours test.\n\n| | Lucy | Ben |\n|---|---:|---:|\n| Hours worked | 1,300 | 600 |\n| Eligible educator? | Yes | No |\n| Amount spent | $500 | $200 |\n| Adjustment | $350 | $0 |",
+      "followups": [
+        "What if Ben had worked 950 hours instead?",
+        "Could Lucy deduct the extra $150 if they itemized?",
+        "Do coaches qualify for the educator adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01117.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the educator expense adjustment and who can claim it. Teachers often buy classroom supplies with their own money, and the Code lets them deduct a limited amount above the line, whether or not they itemize.\n\nThe rule: an eligible educator is a K-12 teacher, instructor, counselor, principal, or aide who works at least 900 hours during the school year. Each eligible educator may deduct unreimbursed classroom costs, such as books and supplies, up to an indexed cap ($350 for 2026). The cap is per educator, so two eligible spouses filing jointly can each claim it. Starting in 2026, costs above the cap are an itemized deduction, which helps only a taxpayer who itemizes.\n\nApplied here: Lucy is a full-time teacher with 1,300 hours, so she deducts $350 of her $500. Her other $150 would be itemized, but the couple takes the standard deduction. Ben's job as an aide qualifies in kind, but with 600 hours he falls short of the 900-hour test, so his $200 is not an adjustment. The couple deducts $350.\n\nSee [Educator Expenses](/reg/taxation-of-individuals/adjustments-and-deductions#educator-expenses).",
+      "followups": [
+        "Is the educator cap per return or per person?",
+        "What counts as an unreimbursed classroom expense?",
+        "Did the itemized layer exist before 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01117.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each spouse for eligibility.** Lucy is a teacher with 1,300 hours, at least 900: eligible. Ben is an aide with 600 hours, under 900: not eligible.\n2. **Apply the cap to each eligible educator.** Lucy: the lesser of $500 or $350 = $350. Ben: $0.\n3. **Deal with the excess.** Lucy's $500 - $350 = $150 could only be itemized, and the couple takes the standard deduction, so it gives no benefit.\n4. **Add the adjustments.** $350 + $0 = $350.\n\nThe answer is $350. On the exam, check the hours test and the cap for each spouse separately before adding.",
+      "followups": [
+        "What if both spouses had worked over 900 hours?",
+        "Would itemizing change the amount of the adjustment?",
+        "Can a principal claim the educator adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01117.mcq-explain-choices": 1,
+    "MCQ-REG-01117.mcq-concept": 1,
+    "MCQ-REG-01117.mcq-steps": 1
+  }
+}

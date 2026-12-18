@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01207",
+  "hash": "9dd74c34fb34",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01207.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"User entities approve payroll changes before sending them to Bear Co.\" A complementary user entity control (CUEC) is a control that the service organization's system assumes the user entities will perform, so the test is who performs the control.\n\n**Bear Co. reconciles each payroll run's totals.** Bear Co. performs this control itself. It is one of the service organization's own controls, stated in the description and tested by the service auditor, not a control assumed at user entities.\n\n**User entities approve payroll changes.** This is the answer. Bear Co. processes whatever changes the employers send, and its system assumes those changes were authorized. Only the employers can approve them, so the description lists the approval as a CUEC, the service auditor's report explains that it was not evaluated, and the opinion is conditioned on user entities applying it.\n\n**Kingfisher restricts physical access to the data center.** This is a control Bear Co. assumes its subservice organization performs. Under the carve-out method it is a complementary subservice organization control (CSOC), listed with the description of Kingfisher's services. CSOCs work like CUECs one level over, but they are a separate list.\n\n**User auditors test payroll expense.** A user auditor's substantive tests are audit procedures, not controls in Bear Co.'s system, so they do not appear in the description at all. What a user auditor must do about the CUECs is check that its client actually performs them.\n\n| Control | Performed by | Category |\n|---|---|---|\n| Reconciling payroll run totals | Bear Co. | Service organization control |\n| Approving payroll changes | Employers | CUEC |\n| Restricting data center access | Kingfisher | CSOC |",
+      "followups": [
+        "Does a long list of CUECs modify the opinion?",
+        "How does a user auditor check that its client performs CUECs?",
+        "What if Bear Co. used the inclusive method for Kingfisher?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01207.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a complementary user entity control (CUEC) is and where it fits in a SOC report.\n\nThe idea: a service organization's system is designed on assumptions about what its customers will do. A payroll processor can pay employees correctly only if the changes it receives are authorized, and it has no way to check that itself. Controls like that, which the system relies on but the user entities perform, are CUECs.\n\nThe rule: CUECs appear in three places. The description lists them, so users know what is expected of them. The service auditor's report explains that the description includes CUECs, that the service auditor did not evaluate them, and that the control objectives or criteria can be achieved only if user entities perform them. And the opinion is conditioned on user entities applying them. Their existence does not modify the opinion; their effect falls on users, who must check that they actually perform them.\n\nApplied here: approving payroll changes before sending them is done by the employers, so it is a CUEC. Bear Co.'s reconciliation is its own control, which the service auditor tests. Kingfisher's physical access control is a CSOC, the counterpart of a CUEC for a carved-out subservice organization. A user auditor's tests are audit procedures, not controls.\n\nThe chapter's section on [The Effect of CUECs on the Report](/isc/soc-engagements/reporting-on-soc-engagements#the-effect-of-cuecs-on-the-report) works through a Grizzly Inc. example with a payroll reconciliation CUEC.",
+      "followups": [
+        "What happens if a user entity skips a CUEC?",
+        "Where in the report are CUECs listed?",
+        "How are CSOCs different from CUECs in the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01207.mcq-explain-choices": 1,
+    "MCQ-ISC-01207.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00329",
+  "hash": "9c45960cda33",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00329.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tolerance. The CFO's 30% cap is a specific, measurable limit for one area, set by management to put the board's broad statement into practice.\n\n**Tolerance.** This is the answer. A tolerance is the acceptable range of variation in performance around a specific business objective. \"Variable-rate borrowing shall not exceed 30% of total debt\" is measurable, applies only to the treasury department's borrowing, and comes from management, not the board. It turns \"moderate risk\" into a number someone can be held to.\n\n**Risk appetite.** The risk appetite is the board's statement: \"We accept moderate risk in pursuit of steady revenue growth.\" It is broad and speaks for the entity as a whole. The CFO's limit sits one level below it, translating that appetite into a measure for one area.\n\n**Risk capacity.** This is the $40,000,000 loss Kodiak could absorb before it would have to abandon its strategy, the most risk it is able to bear. The 30% cap is a limit Kodiak chose, well inside that capacity, not a measure of what it could survive.\n\n**Inherent risk.** Inherent risk is the risk before management takes any action to change its likelihood or impact. It describes an exposure. The CFO's limit is a boundary management sets, not an exposure.\n\nThe stem names three levels on purpose, so each has to be placed: the board's statement is the appetite, the CFO's cap is a tolerance, and the $40,000,000 is the capacity that both must stay within.",
+      "followups": [
+        "Who sets the risk appetite, the board or management?",
+        "How does residual risk get compared with a tolerance?",
+        "Could a tolerance ever go beyond risk capacity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00329.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how COSO's ERM framework layers the limits on risk, from what the entity could survive down to what one department may do.\n\nThink of three nested boundaries. **Risk capacity** is the outer wall: the maximum amount of risk the entity is able to absorb in pursuing its strategy. **Risk appetite** is the board's broad choice, inside that wall, of the types and amount of risk the entity is willing to accept in pursuit of value. **Tolerances** are management's specific, measurable limits on variation around individual objectives, which put the appetite into practice.\n\n| Level | Who decides | Kodiak's example |\n|---|---|---|\n| Risk capacity | No one chooses it; it is what the entity can bear | A loss of up to $40,000,000 |\n| Risk appetite | The board | \"Moderate risk in pursuit of steady revenue growth\" |\n| Tolerance | Management | Variable-rate borrowing no more than 30% of total debt |\n\nThe CFO's limit has every mark of a tolerance: it is a number, it applies to one area (the treasury department's borrowing), and management set it to carry out the board's statement. Inherent and residual risk are a different kind of term: they measure an exposure before and after management responds, not a limit anyone sets.\n\nThat is why the answer is tolerance. See [Basic Risk Concepts](/bar/business-analysis-prospective/risk-management#basic-risk-concepts).",
+      "followups": [
+        "What is the difference between inherent and residual risk?",
+        "Can you give another example of a tolerance?",
+        "What happens when residual risk falls outside tolerance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00329.mcq-explain-choices": 1,
+    "MCQ-BAR-00329.mcq-concept": 1,
+    "MCQ-BAR-00329.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00823",
+  "hash": "e7910a270d09",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00823.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is endpoint detection and response (EDR) software. EDR tools watch a running device for malicious activity and respond to it, which is what Panda needs once the malware on the clerk's laptop is copying files.\n\n**Full-disk encryption.** Encryption protects the data when someone has the device but not the key, as after a theft. Here the malware runs inside the clerk's signed-in session, where the drive is already unlocked, so it reads the files just as she can. The mistake is applying a control for lost devices to an attack on a running one.\n\n**Endpoint detection and response software.** This is the answer. EDR is built to detect malicious activity on an endpoint, such as a program copying files and sending them to an outside server, and to respond, for example by stopping the program.\n\n**Automatic screen locking.** A screen lock protects an unattended session from someone at the keyboard. The malware is already running and does not need the keyboard.\n\n**An acceptable use policy.** A policy tells employees what is allowed, so it aims to prevent the mistake, but it does not detect or respond to anything. The clerk opened the attachment anyway, which is why a technical control has to catch what the policy did not.\n\n| Control | Risk it addresses |\n|---|---|\n| Device encryption | Data read from a lost or stolen device |\n| Screen locking | Someone using an unattended session |\n| Remote wipe through MDM | Data left on a lost device |\n| EDR | Malicious activity on a running device |\n| Acceptable use policy | Employees misusing devices |",
+      "followups": [
+        "Which control best protects a stolen laptop's data?",
+        "What does mobile device management software do?",
+        "Why are end-user devices an exit point for data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00823.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the controls over end-user devices and which risk each one addresses. End-user devices are the desktops, laptops, tablets, and phones employees use to reach the organization's systems. They are a frequent entry point for attacks, such as a phishing email opened on a laptop, and a frequent exit point for data, such as a lost phone or files copied to a personal account.\n\nTypical controls include device encryption, mobile device management (MDM) software, endpoint detection and response (EDR) tools, automatic screen locking, remote wipe, and an acceptable use policy. They are not interchangeable. Encryption and remote wipe protect the data on a device that someone else now holds. Screen locking protects a session left unattended. A policy sets expectations for employees. EDR watches the running device itself and responds when something malicious happens on it.\n\nApplied to Panda: the attack came in through an entry point, a phishing email, and the data is leaving through an exit point, a program sending vendor bank files to an outside server. The laptop's encryption, screen lock, and policy were all in place and did not help, because the clerk was signed in and the malware was running in her session. The control designed for this situation is EDR, which detects the malicious activity and responds to it.\n\nSee [End-User Devices](/isc/information-systems/it-infrastructure#end-user-devices).",
+      "followups": [
+        "How does remote wipe protect a lost phone?",
+        "Does an acceptable use policy count as a control?",
+        "Who secures employees' phones under a SaaS arrangement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00823.mcq-explain-choices": 1,
+    "MCQ-ISC-00823.mcq-concept": 1
+  }
+}

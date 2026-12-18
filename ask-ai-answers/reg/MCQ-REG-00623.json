@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00623",
+  "hash": "2d8f166e259f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00623.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,652. Royalties on Nell's own novels come from her trade or business as a writer, so they belong on Schedule C and are net earnings from self-employment: $40,000 × 92.35% = $36,940, and $36,940 × 15.3% = $5,652. The oil royalties come from property she holds as an investment and stay on Schedule E.\n\n**$0.** This is the draft's treatment, which treats every royalty as investment income on Schedule E. Royalties a writer earns on her own books come from her trade or business.\n\n**$5,652.** This is the answer: self-employment tax on the book royalties only.\n\n**$6,120.** This applies 15.3% to the full $40,000: $40,000 × 15.3%. Self-employment tax is figured on 92.35% of net earnings from self-employment, which here is $36,940.\n\n**$6,358.** This includes the $5,000 of oil royalties: $45,000 × 92.35% × 15.3%. Royalties from a mineral interest held as an investment belong on Schedule E and are not self-employment income.\n\nThe $3,000 of interest is there to distract: it is investment income on Schedule B, not self-employment income. Half of the self-employment tax, $5,652 ÷ 2 = $2,826, is an adjustment to income on Schedule 1.",
+      "followups": [
+        "What if Nell had bought the rights to another author's book?",
+        "How is depletion handled on the oil royalties?",
+        "Where does half of the self-employment tax go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00623.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where royalties belong, which decides whether they bear self-employment tax. Form 1099-MISC reports royalties in box 2, but the box does not decide the schedule. The activity behind the royalty does.\n\n| Royalty | Where it goes | Self-employment tax? |\n|---|---|---|\n| On a writer's, artist's, or inventor's own work | Schedule C, as income of the trade or business that created the work | Yes |\n| From oil, gas, and mineral interests, copyrights, and patents held as an investment | Schedule E, Part I, with depletion and other expenses | No |\n\nNell writes novels full time, so her $40,000 of book royalties come from her business. The $5,000 from the inherited oil well comes from property she holds as an investment.\n\nSelf-employment tax is figured on 92.35% of net earnings from self-employment: $40,000 × 92.35% = $36,940, and $36,940 × 15.3% = $5,652. Half of it, $2,826, is an adjustment to income. The oil royalties stay on Schedule E, and the $3,000 of interest goes on Schedule B; neither bears self-employment tax.\n\nSo the reviewer asks who created the work behind a royalty, not just which box it appears in. See [Rents and Royalties on Form 1099-MISC](/reg/taxation-of-individuals/how-to-review-form-1040#rents-and-royalties-on-form-1099-misc).",
+      "followups": [
+        "When does rental income go on Schedule C?",
+        "Where do Nell's oil royalties reach Form 1040?",
+        "What does box 1 of Form 1099-MISC report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00623.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the royalties.** Book royalties from Kodiak Press, $40,000: from Nell's own work as a full-time writer, so Schedule C. Oil royalties, $5,000: from an inherited mineral interest held as an investment, so Schedule E.\n2. **Find net profit.** She has no expenses: $40,000.\n3. **Compute net earnings from self-employment.** $40,000 × 92.35% = $36,940.\n4. **Apply the rate.** $36,940 × 15.3% = $5,652.\n5. **Leave out the rest.** The oil royalties and the $3,000 of interest are not self-employment income.\n\nHalf of the tax, $2,826, is an adjustment to income on Schedule 1.\n\nOn the exam, compute self-employment tax in two steps, 92.35% first and then 15.3%. Skipping the first step is what produces the $6,120 distractor.",
+      "followups": [
+        "What if Nell had $8,000 of writing expenses?",
+        "How does the correction change Nell's AGI?",
+        "Would royalties on a patent Nell invented bear SE tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00623.mcq-explain-choices": 1,
+    "MCQ-REG-00623.mcq-concept": 1,
+    "MCQ-REG-00623.mcq-steps": 1
+  }
+}

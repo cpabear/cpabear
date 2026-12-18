@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01159",
+  "hash": "fc8f60a11ab8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01159.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,070,000. Charges for services include every sale of water at standard rates, whether the customer is a resident or another city fund: $3,000,000 + $70,000 = $3,070,000.\n\n**$3,000,000.** This counts only outside customers. The $70,000 billed to the general fund is an interfund service provided and used: a sale between funds at prices equivalent to external exchange values. The utility reports it as revenue, just as it would a sale to a business, and the general fund reports an expenditure.\n\n**$3,070,000.** This is the answer. The $3,000,000 from residents and businesses and the $70,000 billed to the general fund at standard rates are both sales of the utility's water, so both are charges for services.\n\n**$3,085,000.** This adds the $15,000 repayment for the city hall repair: $3,070,000 + $15,000 = $3,085,000. That repayment is an interfund reimbursement. The utility paid a cost that belonged to the general fund, so when the general fund repays it, the utility reduces the repair expense it recorded. A reimbursement is never revenue to the fund that is repaid.\n\n**$3,320,000.** This adds the $250,000 operating subsidy: $3,070,000 + $250,000 = $3,320,000. The general fund gets no water for the subsidy and expects no repayment, so it is an interfund transfer. Under GASB 103, a proprietary fund reports a transfer in as a noncapital subsidy, below operating income, not among charges for services.",
+      "followups": [
+        "How does the general fund record the $70,000 water bill?",
+        "What entry does the utility make for the $15,000 repayment?",
+        "Where does the $250,000 subsidy appear in the utility's statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01159.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to sort interfund activity into GASB 34's four kinds, because the kind decides where each fund reports it.\n\nThe idea: each fund records its dealings with other funds as if they were with outsiders, so ask what an outsider deal would look like. An outside customer buying water at standard rates gives the utility revenue. Money handed over with nothing given in return is not a sale. And a fund that paid someone else's bill and gets repaid has only recovered its own cash.\n\n| Kind | Test | Water utility reports |\n|---|---|---|\n| Interfund service provided and used | Sale at prices equivalent to external exchange values | Revenue (charges for services) |\n| Interfund transfer | Nothing given in return, no repayment required | Noncapital subsidy (GASB 103) |\n| Interfund reimbursement | Repayment of a cost that belonged to another fund | Reduction of the expense it recorded |\n| Interfund loan | Repayment required | Due to other funds, a liability |\n\nApplied to the utility's inflows:\n\n- The $3,000,000 from residents and businesses is ordinary revenue.\n- The $70,000 billed to the general fund at standard rates is an interfund service, so it is revenue too.\n- The $250,000 operating subsidy is a transfer.\n- The $15,000 for the city hall repair is a reimbursement. The repair was a general fund cost, so the utility's repair expense comes down by $15,000.\n\nCharges for services are $3,000,000 + $70,000 = $3,070,000. See [Four Kinds of Interfund Activity](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#four-kinds-of-interfund-activity).",
+      "followups": [
+        "What separates a reimbursement from a transfer?",
+        "What if the general fund paid below standard rates?",
+        "When does an interfund loan become a transfer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01159.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each inflow.** Water sold to residents and businesses: a sale to outsiders. Water billed to the general fund at standard rates: an interfund service provided and used. The operating subsidy, with nothing given in return and no repayment: a transfer. The repayment for the city hall repair: a reimbursement.\n2. **Keep only the sales.** Charges for services are sales of the utility's water, so they include the outside sales and the interfund service.\n3. **Set aside the transfer.** The $250,000 is a noncapital subsidy under GASB 103, reported after operating income.\n4. **Set aside the reimbursement.** The $15,000 reduces the utility's repair expense, because the repair at city hall was the general fund's cost.\n5. **Add the sales.** $3,000,000 + $70,000 = $3,070,000.\n\nThe answer is $3,070,000.\n\nOn the exam, \"at standard rates\" or \"at external prices\" marks an interfund service, which is revenue to the seller like any other sale.",
+      "followups": [
+        "Does the $70,000 get eliminated in the government-wide statements?",
+        "How would the general fund report the subsidy it paid?",
+        "What is the utility's repair expense after the repayment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01159.mcq-explain-choices": 1,
+    "MCQ-BAR-01159.mcq-concept": 1,
+    "MCQ-BAR-01159.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00781",
+  "hash": "705f1abd5a81",
+  "answers": [
+    {
+      "id": "MCQ-REG-00781.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $240,000. The sale to a nonresident alien ends the S election on May 1, 2027, so the S short year runs from January 1 through April 30. With no election to close the books, the year's income is allocated pro rata by day: $730,000 × 120/365 = $240,000.\n\n**$240,000.** This is the answer. January through April has 31 + 28 + 31 + 30 = 120 days. $730,000 ÷ 365 = $2,000 a day, and 120 × $2,000 = $240,000, which passes through to the shareholders on the short S corporation return.\n\n**$300,000.** This uses the income the books show through April 30, the closing-of-the-books method. That method needs the consent of every affected shareholder, and none was given. The books must be closed without consent only when 50% or more of the stock is sold or exchanged during the year, and here only 5% changed hands. The $300,000 is there to distract.\n\n**$490,000.** This is the C short year's share: 245 days, May 1 through December 31, × $2,000 = $490,000. Polar is a C corporation from the day of the sale and pays corporate tax on this amount on its short C corporation return.\n\n**$730,000.** This passes the whole year's income through, as if the election ended on December 31. When a corporation fails an eligibility requirement, the election ends on the date of the disqualifying event: the S year ends the day before, and a C year begins that day.",
+      "followups": [
+        "What if 60% of the stock had been sold instead?",
+        "When can Polar elect S status again?",
+        "Could the IRS waive this termination?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00781.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how a corporation splits a year's income when its S election ends partway through the year.\n\nWhen an election ends because the corporation fails an eligibility requirement, such as a sale of stock to a nonresident alien, it ends on the date of the disqualifying event. The S year ends the day before, and a C year begins that day. The corporation files two short-year returns for one calendar year: the S return passes its income through to the shareholders, and the C return's income is taxed to the corporation.\n\nThe year's income is split between the two in one of two ways:\n\n| Method | When it applies |\n|---|---|\n| Pro rata by day | The default |\n| Actual closing of the books | Every affected shareholder consents, or 50% or more of the stock is sold or exchanged during the year (then it is required) |\n\nPolar's sale was on May 1, 2027, so the S short year is January 1 through April 30, 120 days, and the C short year is May 1 through December 31, 245 days. The shareholders did not consent to close the books, and only 5% of the stock changed hands, so closing is not required. The default applies: $730,000 × 120/365 = $240,000 for the S return, and $730,000 × 245/365 = $490,000 for the C return.\n\nThe $300,000 the books show through April 30 would matter only if the books were closed. See [Short years and the 5-year wait](/reg/taxation-of-entities/s-corporation#short-years-and-the-5-year-wait).",
+      "followups": [
+        "How is a voluntary revocation's effective date set?",
+        "Who must consent to closing the books?",
+        "What if the sale had been on July 1 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00781.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the termination date.** A nonresident alien is not an eligible shareholder, so the election ends on May 1, 2027, the date of the sale. The S short year ends April 30, and the C short year begins May 1.\n2. **Pick the allocation method.** The shareholders did not elect to close the books, and only 5% of the stock was sold, short of the 50% that would require a closing. Use the default: pro rata by day.\n3. **Count the S days.** January 31 + February 28 + March 31 + April 30 = 120 days. 2027 is not a leap year, so the year has 365 days.\n4. **Find the daily income.** $730,000 ÷ 365 = $2,000 a day.\n5. **Allocate to the S short year.** 120 × $2,000 = $240,000.\n6. **Check with the C short year.** 365 - 120 = 245 days, and 245 × $2,000 = $490,000. $240,000 + $490,000 = $730,000.\n\nPolar reports $240,000 of ordinary income on its short S corporation return.\n\nOn the exam, income \"the books show\" for the S period is a common distractor. Use it only when the books are closed, either by consent of every affected shareholder or because 50% or more of the stock changed hands.",
+      "followups": [
+        "What if the shareholders had elected to close the books?",
+        "Who pays tax on the $490,000?",
+        "Does a leap year change the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00781.mcq-explain-choices": 2,
+    "MCQ-REG-00781.mcq-concept": 2,
+    "MCQ-REG-00781.mcq-steps": 2
+  }
+}

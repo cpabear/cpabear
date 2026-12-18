@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00065",
+  "hash": "94fb0c2a034c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00065.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. Under Grizzly's definition, selling expenses are the costs of obtaining customer orders and delivering goods to customers.\n\n**$175,000.** This leaves out the $25,000 of freight-out: $200,000 - $25,000. Freight-out is the cost of delivering goods to customers, so it fits Grizzly's definition. Only freight-in is a cost of inventory.\n\n**$185,000.** This leaves out the $15,000 of depreciation on the delivery trucks: $200,000 - $15,000. Depreciation belongs to the function that uses the asset. The trucks deliver goods to customers, so their depreciation is a selling expense, and the expense disaggregation note then shows it as depreciation within that caption.\n\n**$200,000.** This is the answer: sales salaries and commissions of $120,000 + advertising of $40,000 + freight-out of $25,000 + depreciation on delivery trucks of $15,000 = $200,000.\n\n**$230,000.** This adds the $30,000 of freight-in: $200,000 + $30,000. Freight-in is part of the cost of inventory, and it reaches the income statement through cost of goods sold.\n\nThe officers' salaries of $90,000 and the interest expense of $20,000 are there to distract. Officers' salaries are administrative expenses, and interest is a nonoperating item.",
+      "followups": [
+        "Where would depreciation on the head office go?",
+        "How does Grizzly report the freight-in?",
+        "Must Grizzly also disclose its general and administrative total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00065.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: the expense disaggregation requirement to disclose total selling expenses, and the classification of costs as cost of goods sold, selling, administrative, or nonoperating.\n\nUnder ASU 2024-03, a public business entity discloses its total selling expenses and, in annual periods, how it defines selling expenses. The definition then drives the total. Grizzly's covers two activities: obtaining customer orders and delivering goods to customers. Each cost is classified by the function it serves:\n\n| Item | Function | Selling expense? |\n|---|---|---|\n| Sales salaries and commissions, $120,000 | Obtaining orders | Yes |\n| Advertising, $40,000 | Obtaining orders | Yes |\n| Freight-out, $25,000 | Delivering to customers | Yes |\n| Depreciation on delivery trucks, $15,000 | Delivering to customers | Yes |\n| Freight-in, $30,000 | Cost of inventory | No, cost of goods sold |\n| Officers' salaries, $90,000 | Running the company | No, administrative |\n| Interest expense, $20,000 | Financing | No, nonoperating |\n\nTotal selling expenses are $120,000 + $40,000 + $25,000 + $15,000 = $200,000.\n\nDepreciation is an expense by nature, one of the categories the disaggregation note breaks out, but in the functional captions it sits wherever the asset is used. The delivery trucks serve selling, so their depreciation is in selling expenses. See [Expense Disaggregation Disclosures (ASU 2024-03)](/far/financial-statement-presentation/income-statement#expense-disaggregation-disclosures-asu-2024-03).",
+      "followups": [
+        "Which five categories does the disaggregation note break out?",
+        "Does the disclosure change the face of the income statement?",
+        "Would a private company disclose total selling expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00065.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the definition.** Selling expenses are the costs of obtaining customer orders and delivering goods to customers.\n2. **Pick the costs of obtaining orders.** Sales salaries and commissions, $120,000, and advertising, $40,000.\n3. **Pick the costs of delivering goods.** Freight-out, $25,000, and depreciation on the delivery trucks, $15,000.\n4. **Add them.** $120,000 + $40,000 + $25,000 + $15,000 = $200,000.\n5. **Check what stays out.** Freight-in is in cost of goods sold, officers' salaries are administrative expenses, and interest expense is nonoperating.\n\nTotal selling expenses: $200,000.\n\nOn the exam, classify depreciation by what the asset does: delivery trucks support selling, office equipment supports administration, and factory machines are part of the cost of inventory.",
+      "followups": [
+        "What if Grizzly's definition left out delivery costs?",
+        "Is advertising always a selling expense?",
+        "Why is freight-out a selling expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00065.mcq-explain-choices": 1,
+    "MCQ-FAR-00065.mcq-concept": 1,
+    "MCQ-FAR-00065.mcq-steps": 1
+  }
+}

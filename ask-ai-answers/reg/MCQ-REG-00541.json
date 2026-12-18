@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00541",
+  "hash": "a62a5bc2038b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00541.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,500; $2,000. Hope's 30 days of personal use exceed 14, the greater of 14 days and 9 days (10% of 90), so she used the cabin as a residence, and she rented it for 15 days or more. Her rental expenses are therefore deductible only up to the $13,500 of rent, in a fixed order, and what does not fit carries forward. Interest and taxes of $4,000 and operating expenses of $6,500 use $10,500, leaving $3,000 for depreciation. She deducts $13,500 and carries forward $5,000 - $3,000 = $2,000 of depreciation.\n\n**$10,500; $5,000.** This deducts the interest, taxes, and operating expenses and then disallows all of the depreciation. Depreciation comes last, but it is allowed to the extent rental income remains, here $3,000.\n\n**$13,500; $0.** This applies the right limit but treats the $2,000 of depreciation that does not fit as lost. Expenses disallowed by the limit carry forward to the next year, where that year's rental income limits them again.\n\n**$13,500; $2,000.** This is the answer.\n\n**$15,500; $0.** This deducts all of the expenses, $4,000 + $6,500 + $5,000, treating the cabin as an ordinary rental with a $2,000 loss that Hope's $25,000 allowance would cover. A home used as a residence cannot produce a rental loss, and the passive activity rules, including the allowance, do not apply to it.\n\nHope's $80,000 modified AGI, her active participation, and her lack of passive income are distractors that point toward the passive rules. They would matter only if she had not used the cabin as a residence.",
+      "followups": [
+        "Can Hope itemize the personal share of her mortgage interest?",
+        "What if Hope had used the cabin for only 10 days?",
+        "How is the $2,000 carryforward used in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00541.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the deduction limit for a vacation home that the owner both uses and rents.\n\nThe idea is that a home the owner lives in part of the year is partly personal, so it should not generate a rental loss to shelter other income. If the owner used the home as a residence (personal use for more than the greater of 14 days or 10% of the days rented at a fair rental) and rented it for 15 days or more, the rent is included and the rental expenses are deductible only up to rental income. The excess carries forward.\n\nThe expenses allocated to the rental days come off in a fixed order:\n\n| Order | Expense | Hope's amount | Deducted | Carried forward |\n|---|---|---:|---:|---:|\n| 1 | Rental share of mortgage interest and property taxes | $4,000 | $4,000 | $0 |\n| 2 | Operating expenses (utilities, insurance, maintenance) | 6,500 | 6,500 | 0 |\n| 3 | Depreciation | 5,000 | 3,000 | 2,000 |\n| | Total | $15,500 | $13,500 | $2,000 |\n\nHope's 30 personal days exceed 14, the greater of 14 and 9 (10% of 90), so she used the cabin as a residence, and 90 rental days is well past 15. The deduction stops at the $13,500 of rent, and the $2,000 of depreciation that does not fit carries forward to 2027. The passive activity rules, including the $25,000 allowance, do not apply to such a home, which is why her modified AGI and active participation do not matter. See [Vacation Homes Rented Part of the Year](/reg/taxation-of-individuals/loss-limitations#vacation-homes-rented-part-of-the-year).",
+      "followups": [
+        "What if the rent had been only $9,000?",
+        "Do family members' days count as Hope's personal use?",
+        "What if Hope had rented the cabin for only 12 days?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00541.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for residence use.** 10% of 90 rental days is 9, and the greater of 14 and 9 is 14. Hope's 30 personal days exceed 14, so she used the cabin as a residence.\n2. **Check the rental days.** 90 days is 15 or more, so the rent is included and the expenses are limited to it.\n3. **Set the ceiling.** Rental income is $13,500.\n4. **Deduct interest and taxes first.** $13,500 - $4,000 = $9,500 left.\n5. **Deduct operating expenses next.** $9,500 - $6,500 = $3,000 left.\n6. **Deduct depreciation last, up to what remains.** $3,000 of the $5,000 is deducted.\n7. **Total and carry forward.** Deducted: $4,000 + $6,500 + $3,000 = $13,500. Carried forward: $5,000 - $3,000 = $2,000.\n\nThe answer is $13,500; $2,000.\n\nOn the exam, once a home is used as a residence and rented 15 days or more, set the passive activity facts in the stem aside. The rental expenses are capped at the rent, so the deductions can never exceed the rental income.",
+      "followups": [
+        "What if operating expenses had been $10,000?",
+        "Would the answer change if Hope's MAGI were $160,000?",
+        "Where does the personal share of property taxes go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00541.mcq-explain-choices": 1,
+    "MCQ-REG-00541.mcq-concept": 1,
+    "MCQ-REG-00541.mcq-steps": 1
+  }
+}

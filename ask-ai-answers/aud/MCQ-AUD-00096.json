@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00096",
+  "hash": "756993524d98",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00096.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a performance audit. An engagement to evaluate how well a government program achieves its goals, and to recommend improvements, is the GAGAS engagement called a performance audit.\n\n**A performance audit.** This is the answer. A performance audit examines how well a government program works, such as whether it achieves its goals, and it often includes recommendations. Bear County wants exactly that for its job-training program.\n\n**A financial audit.** A financial audit reports on the financial statements. Bear County's statements are already audited each year by another firm, and this engagement looks at a program's results, not at whether the statements are fairly presented.\n\n**A review of the county's financial statements.** A review gives limited assurance on financial statements. This engagement evaluates a program, not financial statements, so no review conclusion on the statements is involved.\n\n**A single audit under the Uniform Guidance.** A single audit covers the financial statements and compliance with the requirements of major federal programs. It asks whether the entity followed the rules, not whether a program achieves its goals, and nothing in the stem mentions federal awards.\n\nThe fact that another firm audits the county's statements does not change the answer; it only underlines that this engagement is not about the statements.",
+      "followups": [
+        "What are the three kinds of GAGAS engagements?",
+        "Who issues Government Auditing Standards?",
+        "When must an entity have a single audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00096.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the kinds of engagements Government Auditing Standards cover. GAAS deal with audits of financial statements. GAGAS, issued by the GAO, add requirements on top of the SASs and the SSAEs, and they reach further, to engagements that are not about financial statements at all.\n\nGAGAS cover three kinds of engagements:\n\n| GAGAS engagement | What it looks at |\n|---|---|\n| Financial audits | The financial statements |\n| Attestation engagements and reviews of financial statements | Subject matter or an assertion, or a review of the statements |\n| Performance audits | How well a government program works, such as whether it achieves its goals |\n\nThe way to classify an engagement is to ask what it looks at. If the subject is the financial statements, it is a financial audit or a review. If it is how well a program works, it is a performance audit, which often ends with recommendations for improvement. A single audit under the Uniform Guidance is different again: it covers the financial statements and compliance for major federal programs.\n\nBear County wants Honeycomb to evaluate how well its job-training program achieves its goals and to recommend improvements, and state law requires GAGAS. The subject is the program's performance, so this is a performance audit. See [Types of Audit Engagements](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#types-of-audit-engagements).",
+      "followups": [
+        "Do GAGAS add requirements to a GAAS financial audit?",
+        "What does a single audit test for major programs?",
+        "Is a city an issuer or a nonissuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00096.mcq-explain-choices": 1,
+    "MCQ-AUD-00096.mcq-concept": 1,
+    "MCQ-AUD-00096.mcq-remember": 1
+  }
+}

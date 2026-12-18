@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01277",
+  "hash": "bb50a158a152",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01277.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. A nonrefundable setup fee is an advance payment for the service, and when renewals carry no new fee and that option is a material right, the fee is recognized over the expected renewals.\n\nTotal fees: 200 × $300 = $60,000.\n\n**$10,000.** This is the answer. Customers are expected to stay 36 months, and Polar provided service for 6 months in Year 1, July through December: $60,000 × 6/36 = $10,000.\n\n**$15,000.** This recognizes fee revenue equal to the $15,000 setup cost, as if the setup work were a service delivered at cost. The setup transfers nothing to the customers, so the fees follow the payroll service, not the setup costs.\n\n**$30,000.** This spreads the fees over the one-year term: $60,000 × 6/12. That would be right if each renewal required a new fee. Here renewals carry no fee and the option is a material right, so the period is the expected three-year stay.\n\n**$60,000.** This recognizes all the fees when the accounts are set up. Setting up an account is not a performance obligation, so recognizing the fees then would report revenue before any payroll service was delivered.\n\n| Renewal pays the fee again? | Recognition period | Year 1 fee revenue |\n|---|---|---:|\n| Yes | One-year term | $30,000 |\n| No, and a material right | Expected three-year stay | $10,000 |\n\nThe remaining $50,000 is a contract liability at December 31, Year 1.",
+      "followups": [
+        "How are the $15,000 setup costs accounted for?",
+        "What is Polar's total Year 1 revenue including monthly fees?",
+        "What makes the renewal option a material right?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01277.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests nonrefundable upfront fees, such as setup, joining, or activation fees. The customer pays them once and cannot get them back, so it is tempting to recognize them at once. But the work they are tied to, like setting up an account, usually transfers nothing to the customer.\n\nThe rule: a nonrefundable upfront fee is treated as an advance payment for the future goods or services in the contract and recognized as those goods or services are provided. If the customer can renew without paying the fee again, and that option is a material right, the recognition period extends over the expected renewals; if each renewal requires a new fee, the period is the contract term. Setup costs are expensed, or capitalized if they meet the criteria for costs to fulfill a contract.\n\nPolar's 200 customers paid $60,000 of setup fees. They renew without a new fee, a material right, and are expected to stay three years, so the fees are recognized over 36 months. Service ran from July 1 to December 31, six months, so Year 1 revenue from the fees is $60,000 × 6/36 = $10,000, and $50,000 stays a contract liability.\n\nSee [Nonrefundable Upfront Fees](/far/special-topics-and-transactions/revenue-recognition#nonrefundable-upfront-fees).",
+      "followups": [
+        "What if customers paid the setup fee again on renewal?",
+        "Is the setup work ever a performance obligation?",
+        "Where does the unearned fee appear in the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01277.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the fees.** 200 × $300 = $60,000.\n2. **Decide the period.** Renewals carry no new fee and are a material right, so use the expected stay: 3 years = 36 months.\n3. **Count the months served in Year 1.** July 1 to December 31 = 6 months.\n4. **Compute fee revenue.** $60,000 × 6/36 = $10,000.\n5. **Find the liability.** $60,000 - $10,000 = $50,000 contract liability.\n6. **Set aside the distractors.** The $15,000 setup cost and the $100 monthly fee do not affect fee revenue.\n\nFee revenue is $10,000. On the exam, check whether renewals pay the fee again; that one fact sets the recognition period.",
+      "followups": [
+        "What is Polar's monthly service revenue for Year 1?",
+        "How much fee revenue would Year 2 include?",
+        "What if customers were expected to stay five years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01277.mcq-explain-choices": 1,
+    "MCQ-FAR-01277.mcq-concept": 1,
+    "MCQ-FAR-01277.mcq-steps": 1
+  }
+}

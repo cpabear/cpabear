@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01125",
+  "hash": "ff2cc9333184",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01125.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,400,000. Governmental activities report the general long-term liabilities: the police station bonds, the compensated absences of police and fire employees, and the governmental activities' share of the net pension liability.\n\n**$5,000,000.** This counts only the police station bonds. General long-term liabilities are more than bonds: the $600,000 of compensated absences and the $1,800,000 governmental share of the net pension liability belong to governmental activities too. That none of the compensated absences has matured keeps them out of the governmental funds, not out of the government-wide statements.\n\n**$7,400,000.** This is the answer: $5,000,000 + $600,000 + $1,800,000 = $7,400,000.\n\n**$7,800,000.** This adds the water utility's $400,000 share of the net pension liability: $7,400,000 + $400,000. That share belongs to business-type activities. It is a proprietary long-term liability, reported in the water enterprise fund and in the business-type activities column.\n\n**$9,400,000.** This adds the $2,000,000 of general obligation bonds issued for the water utility, on the reasoning that the city's full faith and credit backs them: $7,400,000 + $2,000,000. The category depends on which activity will repay the debt, not on how it is secured. Water charges will repay these bonds, so they are a liability of the enterprise fund and of business-type activities.\n\nThe $3,000,000 of water revenue bonds is proprietary on both counts, secured by and repaid from water revenues, and none of the choices includes it.",
+      "followups": [
+        "Where does the water utility report its revenue bonds?",
+        "When would the compensated absences appear in the general fund?",
+        "How is the net pension liability split between activities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01125.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a government sorts its long-term liabilities between governmental activities and business-type activities.\n\n**General long-term liabilities** belong to governmental activities: the debts of police, fire, roads, and general administration. They appear only in the government-wide statements. A governmental fund, which measures current financial resources, reports one only when an amount matures. **Proprietary long-term liabilities** belong to business-type activities and appear twice: in the proprietary fund's statement of net position and in the business-type activities column of the government-wide statements.\n\nThe rule that settles the hard cases is that the activity that will repay a debt decides its category, not the security behind it. General obligation bonds backed by the city's taxing power are still a water utility liability if water charges will repay them. A liability shared across the government, such as the net pension liability, is split by the share that belongs to each activity.\n\n| Liability | Category |\n|---|---|\n| Police station general obligation bonds | General |\n| Water expansion general obligation bonds, repaid from water charges | Proprietary |\n| Water utility revenue bonds | Proprietary |\n| Police and fire compensated absences | General |\n| Net pension liability, governmental share | General |\n| Net pension liability, water utility share | Proprietary |\n\nGovernmental activities report $5,000,000 + $600,000 + $1,800,000 = $7,400,000. The other $2,000,000 + $3,000,000 + $400,000 = $5,400,000 goes to business-type activities. See [General vs. Proprietary Long-Term Liabilities](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#general-vs-proprietary-long-term-liabilities).",
+      "followups": [
+        "Why don't governmental funds report the police station bonds?",
+        "What would make a bond installment a fund liability?",
+        "Are landfill obligations general or proprietary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01125.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask who repays each bond.** The police station bonds will be repaid from general resources, so they are general. The water expansion bonds will be repaid from water charges, and the revenue bonds from water revenues, so both are proprietary, whatever backs them.\n2. **Split the shared liability.** Of the net pension liability, $1,800,000 belongs to governmental activities and $400,000 to the water utility.\n3. **Include the other general liabilities.** The compensated absences of police and fire employees, $600,000, are general. That none has matured matters only for the governmental funds; government-wide, the whole amount is reported.\n4. **Add the governmental activities' amounts.** $5,000,000 + $600,000 + $1,800,000 = $7,400,000.\n\nThe answer is $7,400,000.\n\nOn the exam, \"to be repaid from\" an enterprise's charges sends the debt to that enterprise, even when the words \"general obligation\" are attached to it.",
+      "followups": [
+        "What total do business-type activities report here?",
+        "Would the water bonds appear in the enterprise fund's statements?",
+        "What is the typical security for revenue bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01125.mcq-explain-choices": 1,
+    "MCQ-BAR-01125.mcq-concept": 1,
+    "MCQ-BAR-01125.mcq-steps": 1
+  }
+}

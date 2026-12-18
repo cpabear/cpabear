@@ -1,0 +1,860 @@
+/* Multiple-choice question, copied from Dataslope's
+   MultipleChoiceQuestion.module.css (github.com/dataslope/dataslope, MIT).
+   The rules are Dataslope's; these things are adapted to the book:
+
+   - The card has no border, offset shadow, rule, or side padding, so the
+     question keeps the full text width on phones, and the choices' radios
+     line up with the chapter text. Once answered, the picked radio turns
+     into a check or an x, so there is no mark at the end of the row. The
+     picked choice's explanation opens with the verdict and ends with "Try
+     again", so there is no verdict banner or bottom action bar. Choices
+     take no fill on hover.
+   - Its green, red, and blue come from the book's palette (custom.css). Text
+     takes the deeper colors, which pass 4.5:1 in both modes: the link color
+     for the badge and a hovered choice, and the right and wrong colors
+     (--cpab-right and --cpab-wrong) for the verdict line. Shapes take the
+     brighter accents: the label and end lines and a hovered ring
+     (--cpab-link-accent), and the picked choice's mark and the bars beside
+     the explanations (--cpab-right-accent with --cpab-on-green, and
+     --cpab-wrong-accent with --cpab-on-accent). The rows' fills are
+     --cpab-right-fill and --cpab-wrong-fill.
+     Dataslope's grays and its lighter and darker tints of green and red
+     are written in place, from its app/brand.css.
+   - Fonts come from the book (Inter through --ifm-font-family-base), and the
+     question takes the page background in both modes.
+   - Font sizes are in em, so the question follows the reader's text size
+     (the reader settings slider). The card keeps Dataslope's proportions, scaled so the
+     question text is 15.4px beside 17px chapter text (the card itself is
+     about 14.4px); each size below is the original px value divided by its
+     parent's.
+   - The question has more space above and below than Dataslope's, so it
+     stands apart from the chapter text around it. */
+
+.card {
+  /* Semantic aliases, mirroring Dataslope's challenge card naming. */
+  /* The page background: Infima's is transparent in light mode. */
+  --mc-bg: transparent;
+  --mc-bg-subtle: #f9fafb;
+  --mc-border: #e5e7eb;
+  --mc-text: #111827;
+  --mc-text-muted: #9ca3af;
+  --mc-text-quiet: #6b7280; /* 4.8:1 on white, for small text that must be read */
+  --mc-ring: #9ca3af; /* the empty radio */
+
+  background: var(--mc-bg);
+  font-family: var(--ifm-font-family-base);
+  color: var(--mc-text);
+  /* The question text (.bodyMd, 15/14 of the card) is 15.4/17 of the
+     chapter text. */
+  font-size: calc(1em * 15.4 / 17 * 14 / 15);
+  line-height: 1.5;
+  letter-spacing: normal;
+  position: relative;
+}
+
+.cardShell {
+  margin: 2.5em 0 3em;
+}
+
+/* Hidden when the reader turns practice questions off in the reader
+   settings panel (src/components/ReaderSettings), unless a link points to
+   this question (its ID is the URL's #fragment). The setting is for the
+   chapters: a practice set (practice/, whose pages Docusaurus marks
+   plugin-id-practice) is nothing but questions, so they always show there. */
+:global([data-questions="hidden"]:not(.plugin-id-practice)) .cardShell:not(:target) {
+  display: none;
+}
+
+/* A link to the question lands with its label just below the navbar. */
+.cardShell {
+  scroll-margin-top: calc(var(--ifm-navbar-height) + 1rem);
+}
+
+/* The end of a run of questions: under the last question of each run (a
+   question alone is a run of one), a line like the label's, in the link
+   color fading out to the right, so the reader sees where the questions and
+   their explanations end without reading through them. Questions in a run
+   are siblings in the chapter, so the last is the one whose next sibling is
+   not a question. With questions hidden, a question a link points to shows
+   alone, so it takes the line too. */
+.cardShell:not(:has(+ .cardShell)),
+:global([data-questions="hidden"]:not(.plugin-id-practice)) .cardShell:target {
+  margin-bottom: 2.5em;
+}
+
+.cardShell:not(:has(+ .cardShell))::after,
+:global([data-questions="hidden"]:not(.plugin-id-practice)) .cardShell:target::after {
+  content: "";
+  display: block;
+  height: 1px;
+  margin-top: 3em;
+  background: linear-gradient(to right, var(--cpab-link-accent), transparent);
+}
+
+/* Header */
+
+.header {
+  padding: 12px 0 10px;
+}
+
+.headerLine {
+  display: flex;
+  /* The label, the line, and Ask AI are centered on one line. (A shared
+     baseline does not work here: the label and Ask AI open with an icon,
+     which sets their baseline at its bottom edge.) If they do not fit, at
+     a large text size on a narrow phone, Ask AI drops to a second row at
+     the right rather than run off the page and scroll it sideways. */
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.9286em; /* 13px */
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--ifm-color-primary);
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* The icon sits at the em box of the label rather than under it. */
+.badge svg {
+  width: 1em; /* 13px */
+  height: 1em;
+  flex-shrink: 0;
+}
+
+/* The line from the label to Ask AI: the link accent, fading out toward the
+   button. It takes no room of its own, so it never pushes the button to a
+   second row: it shows only in the space left over. */
+.headerRule {
+  flex: 1 1 0;
+  min-width: 0;
+  height: 1px;
+  background: linear-gradient(to right, var(--cpab-link-accent), transparent);
+}
+
+/* Ask AI, at the right of the label's row or of the row below it. */
+.headerEnd {
+  display: flex;
+  margin-inline-start: auto;
+}
+
+/* The question's ID, under the label: quiet text a reader can copy or cite
+   (in an errata report, say). The row has the label's font size, so its
+   indent (the icon's width and the gap after it) starts the ID where the
+   label's text starts. */
+.idLine {
+  font-size: 0.9286em; /* 13px, as .badge */
+  padding-inline-start: calc(1em + 5px);
+  margin-top: 1px;
+  line-height: 1.4;
+}
+
+.idText {
+  font-size: 0.9231em; /* 12px */
+  font-weight: 500;
+  /* Proportional figures: Inter's equal-width figures also widen the
+     hyphens, which spreads the ID apart. A pale gray, from custom.css. */
+  color: var(--cpab-question-id);
+  white-space: nowrap;
+  /* One click selects the whole ID, to copy it. */
+  user-select: all;
+}
+
+
+/* Question body */
+
+.body {
+  padding: 6px 0 12px;
+}
+
+.bodyMd {
+  font-size: 1.0714em; /* 15px */
+  line-height: 1.65;
+  color: var(--mc-text);
+}
+
+.bodyMd p {
+  margin: 0 0 10px;
+}
+
+.bodyMd p:last-child {
+  margin-bottom: 0;
+}
+
+.bodyMd strong {
+  color: var(--mc-text);
+  font-weight: 600;
+}
+
+.bodyMd em {
+  font-style: italic;
+}
+
+.bodyMd code {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.9em; /* 13.5px */
+  background: #f3f4f6;
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: #111827;
+}
+
+.bodyMd ul,
+.bodyMd ol {
+  padding-left: 22px;
+  margin: 8px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.bodyMd li + li {
+  margin-top: 0;
+}
+
+.bodyMd a {
+  color: var(--ifm-color-primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.bodyMd pre {
+  margin: 8px 0;
+  padding: 12px 14px;
+  background: var(--mc-bg-subtle);
+  border-radius: 5px;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.9em; /* 13.5px */
+  overflow-x: auto;
+}
+
+.bodyMd pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+}
+
+/* Choices */
+
+.choiceList {
+  margin: 0;
+  padding: 6px 0 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.choiceItem {
+  margin: 4px 0;
+}
+
+/* Each row reaches 12px past the text column on both sides, with that much
+   padding inside, so its dot lines up with the chapter text and the fill of
+   a right or wrong answer reaches into the margin. */
+.choice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-inline: -12px;
+  padding: 12px;
+  border-radius: 6px;
+  background: var(--mc-bg);
+  cursor: pointer;
+  transition: background 0.12s;
+  position: relative;
+}
+
+/* On phones the row reaches the edges of the screen, through the page's
+   side padding, with square corners. */
+@media (max-width: 996px) {
+  .choice {
+    margin-inline: calc(-1 * var(--ifm-spacing-horizontal));
+    padding-inline: var(--ifm-spacing-horizontal);
+    border-radius: 0;
+  }
+}
+
+/* Hovering a choice before answering turns its ring to the link accent and
+   its text to the link color, with no fill: color on a row means a right
+   or wrong answer.
+   Only where there is a mouse, so a tap does not leave a choice shaded. */
+@media (hover: hover) {
+  .choice:not([data-locked="true"]):hover .choiceInput {
+    box-shadow: inset 0 0 0 1.5px var(--cpab-link-accent);
+  }
+
+  .choice:not([data-locked="true"]):hover .choiceLabel {
+    color: var(--ifm-color-primary);
+  }
+}
+
+.choice[data-locked="true"] {
+  cursor: default;
+}
+
+/* Post-submit verdicts: a soft wash of the palette's right and wrong
+   fills, so the row reads as green or red without shouting. */
+.choice[data-verdict="correct-selected"],
+.choice[data-verdict="correct-missed"] {
+  background: color-mix(in srgb, var(--cpab-right-fill) 55%, var(--ifm-background-color));
+  box-shadow: none;
+}
+
+.choice[data-verdict="wrong-selected"] {
+  background: color-mix(in srgb, var(--cpab-wrong-fill) 55%, var(--ifm-background-color));
+  box-shadow: none;
+}
+
+/* The radio's slot is as wide as the mark it turns into once the reader
+   answers, so the text never moves. Its center sits halfway between the
+   middle of the first line's capitals and the middle of its lowercase
+   letters, where the eye puts the middle of a line of text: centered on
+   the line box, which in Inter is the capitals' middle, the text looks a
+   little low. */
+.choiceRadio {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 1.2857em; /* 18px */
+  height: 1.2857em;
+  margin-top: 0.2em;
+}
+
+/* A native radio input restyled as an empty ring, a little smaller than
+   the mark, so the browser's focus ring still works. */
+.choiceInput {
+  -webkit-appearance: none;
+  appearance: none;
+  font-size: inherit;
+  width: 1.1429em; /* 16px */
+  height: 1.1429em;
+  margin: 0;
+  cursor: inherit;
+  background: transparent;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1.5px var(--mc-ring);
+  transition: box-shadow 0.12s;
+}
+
+/* Picking a choice locks the question at once, so a checked ring shows
+   only for a moment before the mark covers it. */
+.choiceInput:checked {
+  box-shadow: inset 0 0 0 1.5px var(--mc-text);
+}
+
+/* Once answered, the rings of the choices that get no mark fade back. */
+.choice[data-locked="true"][data-verdict="neutral"] .choiceInput {
+  opacity: 0.6;
+}
+
+/* The choice, with Try again beside it on the picked row. */
+.choiceLabelRow {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.choiceLabel {
+  flex: 1;
+  min-width: 0;
+  color: var(--mc-text);
+  transition: color 0.12s;
+  font-size: 1.0357em; /* 14.5px */
+  line-height: 1.55;
+}
+
+.choiceLabel p {
+  margin: 0;
+}
+
+.choiceLabel p + p {
+  margin-top: 8px;
+}
+
+.choiceLabel code {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.931em; /* 13.5px */
+  background: #f3f4f6;
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: #111827;
+}
+
+/* Code blocks inside choice labels (multi-line answers). */
+.choiceLabel pre {
+  margin: 8px 0 0;
+  padding: 12px 14px;
+  background: var(--mc-bg-subtle);
+  border-radius: 5px;
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.931em; /* 13.5px */
+  overflow-x: auto;
+}
+
+/* No space above a block that opens the label. */
+.choiceLabel > :first-child {
+  margin-top: 0;
+}
+
+.choiceLabel > :last-child {
+  margin-bottom: 0;
+}
+
+.choiceLabel pre code {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: inherit;
+}
+
+/* The mark that takes the radio's place once the reader answers: a circle
+   that fills the slot, with a check or an x. The picked choice's is solid
+   green or red with a white glyph, and the right answer the reader missed
+   gets a pale green circle with a green check. It grows in from the ring's
+   size. */
+.choiceMark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  animation: mcMarkIn 0.16s ease-out;
+}
+
+.choiceMark svg {
+  width: 0.7857em; /* 11px */
+  height: 0.7857em;
+}
+
+@keyframes mcMarkIn {
+  from {
+    transform: scale(0.8889);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .choiceMark {
+    animation: none;
+  }
+}
+
+/* The picked choice's circle takes the bright accent, with white on green
+   and near black on red, in both modes. */
+.choice[data-verdict="correct-selected"] .choiceMark {
+  background: var(--cpab-right-accent);
+  color: var(--cpab-on-green);
+}
+
+.choice[data-verdict="wrong-selected"] .choiceMark {
+  background: var(--cpab-wrong-accent);
+  color: var(--cpab-on-accent);
+}
+
+.choice[data-verdict="correct-missed"] .choiceMark {
+  background: #c8f6d0;
+  color: #006e30;
+}
+
+/* Each choice's explanation: no card, only a 2px bar on its left (in the
+   right or wrong accent on a verdict row), so it sits on the row's own
+   fill. The bar runs down from the middle of the radio beside the verdict
+   and the explanation, and the text lines up with the choice's. The
+   radio's slot is 1.2857em of the choice's text, which is 1.3333em of the
+   explanation's, and the 10px gap follows it, so the slot's middle is
+   0.6667em + 10px to the left of the text. */
+.choiceExplanation {
+  --mc-bar: var(--mc-border);
+  margin-top: 8px;
+  font-size: 0.9643em; /* 13.5px */
+  line-height: 1.6;
+  color: #374151;
+}
+
+.choiceExplanationText {
+  position: relative;
+  padding: 2px 0;
+}
+
+.choiceExplanationText::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(-0.6667em - 11px);
+  width: 2px;
+  background: var(--mc-bar);
+}
+
+/* On the picked choice, the suggested questions follow the explanation,
+   and the bar stops short of them, fading out into the space above their
+   label. */
+.choice[data-verdict$="-selected"] .choiceExplanationText::before {
+  bottom: -14px;
+  background: linear-gradient(to bottom, var(--mc-bar) calc(100% - 28px), transparent);
+}
+
+.choiceExplanation p {
+  margin: 0 0 6px;
+}
+
+/* The verdict on the picked choice's explanation: its first line, in the
+   book's right or wrong color. */
+.verdict {
+  margin: 0 0 4px;
+  font-weight: 600;
+}
+
+.verdict[data-state="pass"] {
+  color: var(--cpab-right);
+}
+
+.verdict[data-state="fail"] {
+  color: var(--cpab-wrong);
+}
+
+.choiceExplanation p:last-child {
+  margin-bottom: 0;
+}
+
+/* "Try again", or "Reset question" after a right answer, in the top right
+   corner of the picked choice's row, on the baseline of the choice's first
+   line: a small text button in the text color with no border or fill,
+   which moves a little toward the quiet gray on hover. The negative
+   margins keep the line's height and line its label up with the row's
+   padding. */
+.retryBtn {
+  display: flex;
+  flex-shrink: 0;
+  width: fit-content;
+  align-items: center;
+  gap: 4px;
+  margin: -3px -8px -3px 0;
+  padding: 3px 8px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--mc-text);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.8571em; /* 12px */
+  font-weight: 500;
+  line-height: 1.5;
+  cursor: pointer;
+  transition: color 0.12s;
+}
+
+/* The icon turns back a little on hover, the way it points. */
+.retryBtn svg {
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+@media (hover: hover) {
+  .retryBtn:hover svg {
+    transform: rotate(-45deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .retryBtn svg {
+    transition: none;
+  }
+}
+
+.retryBtn:hover {
+  color: color-mix(in srgb, var(--mc-text) 70%, var(--mc-text-quiet));
+}
+
+.retryBtn:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+/* Suggested questions, under the reader's answer after its explanation,
+   under a label, then "Ask your own question". All in the text color, so
+   they sit on the answer's green or red fill: each a text button after an
+   arrow, that takes a faint wash of its own color on hover. One already
+   asked in this chat is gray. */
+.askPresets {
+  margin: 24px 0 2px;
+}
+
+.askPresetsLabel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+  color: var(--mc-text);
+  font-family: var(--ifm-font-family-base);
+  font-size: 0.9286em; /* 13px */
+  font-weight: 600;
+}
+
+/* The logo bear's hat, a 3D render in neutral grays
+   (static/img/ask-ai/hat.webp, 64 by 60 pixels, about twice its largest size),
+   so it reads on the green and red rows in both color modes. */
+.askPresetsHat {
+  width: 1.15em;
+  margin-right: 3px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.askPresetList {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin: 0 0 0 -8px;
+  padding: 0;
+  list-style: none;
+}
+
+.askPreset {
+  display: flex;
+  width: fit-content;
+  max-width: 100%;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 3px 8px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--mc-text);
+  font-family: var(--ifm-font-family-base);
+  font-size: 1em;
+  font-weight: 400;
+  line-height: 1.5;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    color 0.15s ease,
+    transform 0.15s ease;
+}
+
+/* No fill on hover: the question slides 3px to the right and its text
+   moves partway to the quiet gray, as Try again's does. */
+.askPreset:hover:not(:disabled):not([data-used]) {
+  color: color-mix(in srgb, var(--mc-text) 60%, var(--mc-text-quiet));
+  transform: translateX(3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .askPreset:hover:not(:disabled):not([data-used]) {
+    transform: none;
+  }
+}
+
+.askPreset:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.askPreset[data-used] {
+  color: var(--mc-text-quiet);
+  font-weight: 400;
+}
+
+.askPresetIcon {
+  width: 1em;
+  height: 1em;
+  margin-top: 0.25em;
+  flex-shrink: 0;
+}
+
+.askPreset:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 1px;
+}
+
+/* Inline code inside a neutral (unselected) explanation. The verdict
+   variants below override the colors on green and red rows. */
+.choiceExplanation code {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.9259em; /* 12.5px */
+  background: #f3f4f6;
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: #374151;
+}
+
+.choice[data-verdict="correct-selected"] .choiceExplanation,
+.choice[data-verdict="correct-missed"] .choiceExplanation {
+  --mc-bar: var(--cpab-right-accent);
+}
+
+.choice[data-verdict="wrong-selected"] .choiceExplanation {
+  --mc-bar: var(--cpab-wrong-accent);
+}
+
+/* In light mode, code inside green and red choice rows gets a tinted
+   background so it does not look out of place on the colored surface. */
+.choice[data-verdict="correct-selected"] .choiceLabel code,
+.choice[data-verdict="correct-missed"] .choiceLabel code {
+  background: #a9ecb6;
+  color: #006e30;
+}
+
+.choice[data-verdict="wrong-selected"] .choiceLabel code {
+  background: #ffcbc4;
+  color: #ad0010;
+}
+
+.choice[data-verdict="correct-selected"] .choiceExplanation code,
+.choice[data-verdict="correct-missed"] .choiceExplanation code {
+  background: #c8f6d0;
+  color: #006e30;
+}
+
+.choice[data-verdict="wrong-selected"] .choiceExplanation code {
+  background: #ffe0db;
+  color: #ad0010;
+}
+
+/* The explanation sits inside the choice body, after the label, so it
+   always lines up below a multi-line label. */
+.choiceContent {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Overall explanation */
+
+.overall {
+  padding: 8px 0 0;
+  background: var(--mc-bg);
+}
+
+.overallLabel {
+  font-size: 0.9286em; /* 13px */
+  font-weight: 500;
+  letter-spacing: 0;
+  text-transform: none;
+  color: var(--mc-text-muted);
+  margin-bottom: 8px;
+}
+
+.overallBody {
+  font-size: 1em; /* 14px */
+  line-height: 1.7;
+  color: #374151;
+}
+
+.overallBody p {
+  margin: 0 0 8px;
+}
+
+.overallBody p:last-child {
+  margin-bottom: 0;
+}
+
+.overallBody code {
+  font-family: var(--ifm-font-family-monospace);
+  font-size: 0.9643em; /* 13.5px */
+  background: #f3f4f6;
+  border: none;
+  border-radius: 4px;
+  padding: 1px 5px;
+  color: #111827;
+}
+
+/* Dark mode: re-bind the semantic --mc-* tokens to darker values and leave
+   the structural rules above untouched. */
+:global([data-theme="dark"]) .card {
+  /* The page background, so the card blends with the surrounding page. All
+     surface tokens mix with black so they stay neutral. */
+  --mc-bg: var(--ifm-background-color);
+  --mc-bg-subtle: color-mix(in srgb, var(--ifm-background-color) 85%, #000000);
+  --mc-border: #2e2e2e;
+  --mc-text: #e0e0e0;
+  --mc-text-muted: #808080;
+  --mc-text-quiet: #8c8c8c; /* 5.6:1 on the dark page */
+  --mc-ring: #6e6e6e;
+}
+
+:global([data-theme="dark"]) .choice[data-verdict="correct-selected"],
+:global([data-theme="dark"]) .choice[data-verdict="correct-missed"] {
+  background: color-mix(in srgb, var(--cpab-right-solid) 9%, transparent);
+}
+
+:global([data-theme="dark"]) .choice[data-verdict="wrong-selected"] {
+  background: color-mix(in srgb, var(--cpab-wrong-solid) 9%, transparent);
+}
+
+:global([data-theme="dark"]) .choiceLabel code,
+:global([data-theme="dark"]) .choiceExplanation code,
+:global([data-theme="dark"]) .bodyMd code,
+:global([data-theme="dark"]) .overallBody code {
+  background: #252525;
+  color: var(--mc-text);
+}
+
+:global([data-theme="dark"]) .bodyMd pre,
+:global([data-theme="dark"]) .choiceLabel pre {
+  background: #1a1a1a;
+}
+
+/* Code inside pre stays transparent, so it does not show the lighter inline
+   code background on top of the pre's. */
+:global([data-theme="dark"]) .bodyMd pre code,
+:global([data-theme="dark"]) .choiceLabel pre code {
+  background: transparent;
+}
+
+/* Marks: the missed right answer's circle is a translucent green. (The
+   picked choice's takes the accents, as in light mode.) */
+:global([data-theme="dark"]) .choice[data-verdict="correct-missed"] .choiceMark {
+  background: color-mix(in srgb, var(--cpab-right-solid) 25%, transparent);
+  color: var(--cpab-right);
+}
+
+/* Explanation text is white in dark mode so it stays legible on every
+   surface: the neutral background of the choices the reader did not pick,
+   and the tinted green and red verdict rows. */
+:global([data-theme="dark"]) .choiceExplanation {
+  color: #ffffff;
+}
+
+/* Inline code inside verdict explanations: a tint that blends with the dark
+   green or red surface instead of gray. */
+:global([data-theme="dark"])
+  .choice[data-verdict="correct-selected"]
+  .choiceExplanation
+  code,
+:global([data-theme="dark"])
+  .choice[data-verdict="correct-missed"]
+  .choiceExplanation
+  code {
+  background: color-mix(in srgb, var(--cpab-right-solid) 30%, transparent);
+  color: #a9ecb6;
+}
+
+:global([data-theme="dark"])
+  .choice[data-verdict="wrong-selected"]
+  .choiceExplanation
+  code {
+  background: color-mix(in srgb, var(--cpab-wrong-solid) 30%, transparent);
+  color: #ffcbc4;
+}
+
+/* Overall explanation text is white in dark mode. */
+:global([data-theme="dark"]) .overallBody {
+  color: #ffffff;
+}

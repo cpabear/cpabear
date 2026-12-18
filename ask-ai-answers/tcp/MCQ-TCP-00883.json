@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00883",
+  "hash": "94b4a3c37d18",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00883.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $11,000. Suspended passive losses carry forward indefinitely and join the next year's netting, where they offset that year's passive income. Only the net passive loss that remains is suspended again.\n\n**$0.** This leaves out the $18,000 carried from 2025 and nets only the 2026 results: $12,000 - $5,000 = a $7,000 net passive gain. The carryforward is a passive loss of Activity B in 2026, so it joins the netting and turns the result into a loss.\n\n**$6,000.** This nets the carryforward against Activity A's income, $18,000 - $12,000, but leaves out Activity B's $5,000 loss for 2026. Both the carryforward and the current loss are passive losses.\n\n**$8,000.** This lets the $3,000 of interest absorb part of the $11,000 net passive loss. Interest is portfolio income, which is never passive, so it cannot absorb a passive loss.\n\n**$11,000.** This is the answer. Passive losses are $18,000 + $5,000 = $23,000, passive income is $12,000, and $12,000 - $23,000 = ($11,000). It is suspended, assigned to Activity B, the only loss activity, and carried to 2027.\n\nThe $85,000 of wages plays no part: it is active income, and passive losses cannot offset it.",
+      "followups": [
+        "How is a suspended loss split between two loss activities?",
+        "What happens to Activity B's loss if Marlow sells it?",
+        "Does Activity A get any share of the suspended loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00883.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how passive income and losses are netted each year and how a suspended loss carries forward.\n\nThe idea: the passive rules do not destroy passive losses; they defer them. Each year, all passive income and losses are pooled. A net gain is taxed normally. A net loss waits, attached to the activities that produced it, until there is passive income to absorb it or the activity is sold.\n\nThe rule: passive income and losses from all of a taxpayer's passive activities are netted each year. A net passive loss is suspended and carried forward indefinitely, allocated among the activities that produced losses in proportion to their losses, and activities with net income get none of it. In the next year, the suspended loss joins that year's netting as a loss of the same activity.\n\nApplied to Marlow: the 2026 netting includes Activity B's $18,000 carryforward, Activity B's $5,000 loss for the year, and Activity A's $12,000 of income. The net is $12,000 - $18,000 - $5,000 = ($11,000). That $11,000 is suspended and assigned to Activity B, the only loss activity. The wages and interest stay outside the netting.\n\nSee [Netting Passive Gains and Losses](/tcp/passive-activity-and-at-risk-loss-limitations#netting-passive-gains-and-losses).",
+      "followups": [
+        "What if Activity A had a loss too?",
+        "Does a suspended passive loss ever expire?",
+        "How does the $25,000 allowance fit into this netting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00883.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Gather the passive losses.** Activity B's carryforward, $18,000, plus Activity B's 2026 loss, $5,000 = $23,000.\n2. **Gather the passive income.** Activity A, $12,000.\n3. **Leave out the other income.** Wages are active and interest is portfolio income, so neither enters the netting.\n4. **Net.** $12,000 - $23,000 = ($11,000), a net passive loss.\n5. **Allocate it.** Activity B is the only loss activity, so all $11,000 is assigned to it and carried to 2027.\n\nThe answer is $11,000. On the exam, add the prior-year carryforward to the current year's passive losses before netting.",
+      "followups": [
+        "How much of Activity B's loss did Marlow use in 2026?",
+        "What if Marlow had $25,000 of passive income instead?",
+        "Would selling Activity A release any suspended losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00883.mcq-explain-choices": 1,
+    "MCQ-TCP-00883.mcq-concept": 1,
+    "MCQ-TCP-00883.mcq-steps": 1
+  }
+}

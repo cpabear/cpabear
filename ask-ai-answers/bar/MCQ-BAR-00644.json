@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00644",
+  "hash": "53df60f47999",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00644.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700,000. Comprehensive income, like net income, is attributed between the parent and the NCI. Bear's share is its own $500,000 plus 80% of Sloth's $250,000 of comprehensive income: $500,000 + 80% × ($200,000 + $50,000) = $500,000 + $200,000 = $700,000.\n\n**$660,000.** This is net income attributable to Bear: $500,000 + 80% × $200,000 = $660,000. The question asks for comprehensive income, which also includes Bear's 80% share of Sloth's other comprehensive income, 80% × $50,000 = $40,000.\n\n**$700,000.** This is the answer: $660,000 of net income attributable to Bear plus its $40,000 share of Sloth's other comprehensive income.\n\n**$710,000.** This attributes all $50,000 of Sloth's other comprehensive income to Bear: $660,000 + $50,000 = $710,000. The NCI shares in OCI just as it shares in net income, so 20% × $50,000 = $10,000 belongs to it.\n\n**$750,000.** This is consolidated comprehensive income: $500,000 + $200,000 + $50,000 = $750,000. The NCI's 20% share of Sloth's comprehensive income, 20% × $250,000 = $50,000, is attributed to the NCI, not to Bear.",
+      "followups": [
+        "What is comprehensive income attributable to the NCI?",
+        "Where does the NCI appear on the balance sheet?",
+        "What if Bear had OCI of its own?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00644.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the last of the four things consolidating means: attributing both net income and comprehensive income between the parent and the noncontrolling interest.\n\nThe idea: the NCI owns 20% of Sloth, so it owns 20% of everything Sloth earns, whether the earnings go through net income or through other comprehensive income. Unrealized gains on Sloth's available-for-sale debt securities are Sloth's gains, shared by all of its owners.\n\nThe rule: the statement of comprehensive income shows comprehensive income attributable to the NCI and to the parent, just as the income statement does for net income.\n\n| | Total | NCI (20% of Sloth) | Bear Co. |\n|---|--:|--:|--:|\n| Bear's own net income | $500,000 | | $500,000 |\n| Sloth's net income | 200,000 | $40,000 | 160,000 |\n| Net income | $700,000 | $40,000 | $660,000 |\n| Sloth's OCI | 50,000 | 10,000 | 40,000 |\n| Comprehensive income | $750,000 | $50,000 | $700,000 |\n\nComprehensive income attributable to Bear Co. is $700,000: $660,000 of net income and $40,000 of other comprehensive income. See [Example: Attributing Net Income](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#example-attributing-net-income).",
+      "followups": [
+        "Would a translation adjustment be shared the same way?",
+        "What if Sloth reported an unrealized loss instead?",
+        "How does the income statement show the NCI's share?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00644.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with Bear's own results.** Net income of $500,000 and no OCI. All of it is Bear's.\n2. **Find Sloth's comprehensive income.** $200,000 + $50,000 = $250,000.\n3. **Take Bear's 80% share.** 80% × $250,000 = $200,000: $160,000 of net income and $40,000 of OCI.\n4. **Add.** $500,000 + $200,000 = $700,000.\n5. **Check from the top.** Consolidated comprehensive income is $500,000 + $250,000 = $750,000. Less the NCI's 20% × $250,000 = $50,000, that leaves $700,000.\n\nThe answer is $700,000.\n\nOn the exam, read the last words of the question. \"Net income attributable to\" and \"comprehensive income attributable to\" differ by the parent's share of OCI, and both amounts are usually among the choices.",
+      "followups": [
+        "What is net income attributable to the NCI here?",
+        "What if Bear owned 70% instead of 80%?",
+        "Does consolidated comprehensive income include all of Sloth's OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00644.mcq-explain-choices": 1,
+    "MCQ-BAR-00644.mcq-concept": 1,
+    "MCQ-BAR-00644.mcq-steps": 1
+  }
+}

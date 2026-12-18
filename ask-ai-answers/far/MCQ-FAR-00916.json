@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00916",
+  "hash": "af03954645b3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00916.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,060. Grizzly's entry records only book-side items: the bank's credits it has not recorded, the bank's charges, and its own error. $3,090 + $150 + $180 - $60 - $2,300 = $1,060.\n\n**$700.** This corrects the remittance error in the wrong direction: $3,090 + $150 - $180 - $60 - $2,300 = $700. Grizzly recorded a $530 remittance as $350, so it recorded $180 too little cash, and the correction adds $180.\n\n**$970.** This leaves out the $90 of interest the bank collected with the note: $3,000 + $150 + $180 - $60 - $2,300 = $970. Grizzly earned that interest, and the bank has deposited it, so it is a book-side addition.\n\n**$1,060.** This is the answer. Add the $3,090 collected on the note, the $150 of interest on the account, and the $180 understated remittance; subtract the $60 service charge and the $2,300 NSF check.\n\n**$1,860.** This adds the $800 the bank credited in error as if it were a collection for Grizzly: $1,060 + $800. The deposit belongs to another customer, so it is subtracted from the balance per bank, and Grizzly records nothing.\n\nThe $4,200 of deposits in transit and the $6,900 of outstanding checks are bank-side items, so they are not part of the entry either.\n\n```journal\nDec 31, Year 2\nDr. Cash[a] 1,060\nDr. Accounts receivable[a] 2,300\nDr. Bank service charge expense[x] 60\nCr. Note receivable[a] 3,000\nCr. Interest income[r] 240\nCr. Accounts receivable[a] 180\n```",
+      "followups": [
+        "Why is the $180 credited to accounts receivable?",
+        "Where does the $800 bank error go on the reconciliation?",
+        "Why is the NSF check debited to accounts receivable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00916.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A bank reconciliation has two sides, and only one of them leads to journal entries. Bank-side items are things the bank has not caught up on, or got wrong: deposits in transit, outstanding checks, and bank errors. Grizzly's books are right about them, so they need no entry. Book-side items are things the books have not recorded, or got wrong, and each one needs an entry.\n\n| Item | Side | Effect on book cash |\n|---|---|---|\n| Deposits in transit, $4,200 | Bank | None |\n| Outstanding checks, $6,900 | Bank | None |\n| Another customer's deposit, $800 | Bank (bank error) | None |\n| Note collected, $3,000 + $90 interest | Book | +$3,090 |\n| Interest on the account | Book | +$150 |\n| Remittance of $530 recorded as $350 | Book (Grizzly's error) | +$180 |\n| Service charge | Book | -$60 |\n| NSF check | Book | -$2,300 |\n\nThe net is $3,090 + $150 + $180 - $60 - $2,300 = $1,060. Each book-side item is recorded against the account it belongs to: the note's principal against note receivable, both interest amounts to interest income ($90 + $150 = $240), the remittance correction against accounts receivable, the NSF check back to accounts receivable because the customer still owes it, and the service charge to expense.\n\nThe trap is the bank's $800 error. It looks like a collection, but the money belongs to someone else, so Grizzly records nothing and asks the bank to reverse it. See [Corrected Reconciliation and Entry](/far/accounting-basics/reconciliations-and-rollforwards#corrected-reconciliation-and-entry).",
+      "followups": [
+        "What adjusted balance do both sides reach here?",
+        "How do I tell a bank error from a book error?",
+        "Why does the remittance error not need the bank's help?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00916.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set aside the bank-side items.** The $4,200 of deposits in transit, the $6,900 of outstanding checks, and the $800 deposit credited in error adjust the balance per bank, not the books.\n2. **Add the bank's credits Grizzly has not recorded.** The note and its interest, $3,090, plus interest on the account, $150: $3,090 + $150 = $3,240.\n3. **Correct Grizzly's own error.** The remittance was $530 but recorded as $350, so cash is $530 - $350 = $180 too low: $3,240 + $180 = $3,420.\n4. **Subtract the bank's charges.** The service charge and the NSF check: $3,420 - $60 - $2,300 = $1,060.\n5. **State the answer.** The adjusting entry increases cash by $1,060.\n\nOn the exam, for a transposed receipt or check, work out which way the books are off before you add or subtract: recorded too small a receipt means book cash is too low.",
+      "followups": [
+        "What if the remittance had been recorded as $620?",
+        "How is the note's $90 of interest recorded?",
+        "What would the adjusted bank balance look like?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00916.mcq-explain-choices": 1,
+    "MCQ-FAR-00916.mcq-concept": 1,
+    "MCQ-FAR-00916.mcq-steps": 1
+  }
+}

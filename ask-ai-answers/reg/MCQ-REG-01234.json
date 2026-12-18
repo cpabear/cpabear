@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01234",
+  "hash": "92fd691aa474",
+  "answers": [
+    {
+      "id": "MCQ-REG-01234.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $43,000. Ordinary and necessary business expenses are deductible on Schedule C, but personal expenses, political contributions, and fines paid to a government are not, whatever their connection to the business.\n\n**$43,000.** This is the answer: $40,000 of reasonable wages to Bear Co.'s employees and $3,000 of business liability insurance. Both are ordinary and necessary costs of running the studio.\n\n**$43,200.** This adds the $200 of parking tickets because Jamie got them while visiting clients. Fines and penalties paid to a government are disallowed on public policy grounds, even when they arise in the course of business.\n\n**$44,000.** This adds the $1,000 political action committee contribution because it supports candidates who favor small businesses like Bear Co. Political contributions and most lobbying costs are specifically disallowed, whatever business purpose they serve.\n\n**$45,000.** This adds the $2,000 of premiums on the policy on Jamie's life. Life insurance premiums are a personal expense when the owner or her family is the beneficiary, as Jamie's spouse is here. Contrast the business liability insurance, which protects Bear Co. and is deductible.\n\n| Item | Deductible? | Reason |\n|---|---|---|\n| Employee wages | Yes | Reasonable compensation |\n| Liability insurance | Yes | Ordinary and necessary |\n| Life insurance on Jamie | No | Personal expense |\n| PAC contribution | No | Specifically disallowed |\n| Parking tickets | No | Public policy |",
+      "followups": [
+        "Are dues to a professional association deductible?",
+        "Can Jamie deduct her estimated federal income tax payments?",
+        "Is the employer's share of payroll taxes deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01234.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between deductible business expenses and the expenses the tax law never allows on Schedule C. The idea: a sole proprietor deducts what it costs to run the business, but not what she spends on herself and her family, and not payments that public policy or the Code rules out.\n\nThe rule: expenses that are ordinary and necessary for the business are deductible, including reasonable wages and business insurance. Some expenses are never deductible: personal, living, and family expenses; federal income taxes; fines and penalties paid to a government; political contributions and most lobbying costs; bribes and kickbacks; dues to country and social clubs; commuting; and life insurance premiums when the owner or her family is the beneficiary.\n\nApplied to Jamie:\n\n- Wages of $40,000, reasonable for the work, and liability insurance of $3,000 are deductible.\n- The $2,000 of premiums on her own life, payable to her spouse, is a personal expense.\n- The $1,000 political action committee contribution is specifically disallowed.\n- The $200 of parking tickets are fines paid to a government.\n\nHer Schedule C deduction for these items is $40,000 + $3,000 = $43,000.\n\nThe chapter's full list is in [Nondeductible expenses](/reg/taxation-of-entities/sole-proprietorship#nondeductible-expenses).",
+      "followups": [
+        "Are country club dues deductible if Jamie meets clients there?",
+        "Can Jamie deduct her own health insurance premiums?",
+        "Are bribes paid to win a contract ever deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01234.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each payment.** Wages $40,000, liability insurance $3,000, life insurance $2,000, PAC contribution $1,000, parking tickets $200.\n2. **Keep the business costs.** Reasonable wages and liability insurance: $40,000 + $3,000 = $43,000.\n3. **Strike the personal expense.** Life insurance on Jamie, payable to her spouse: $0.\n4. **Strike the specifically disallowed item.** The political contribution: $0.\n5. **Strike the fines.** Parking tickets paid to a government: $0.\n\nJamie deducts $43,000. On the exam, check each item against the never-deductible list before adding anything, because those items often look like business costs.",
+      "followups": [
+        "Are the wages deductible if they are unreasonably high?",
+        "Is commuting to Bear Co.'s office deductible?",
+        "Can Jamie deduct country club dues used for client meetings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01234.mcq-explain-choices": 1,
+    "MCQ-REG-01234.mcq-concept": 1,
+    "MCQ-REG-01234.mcq-steps": 1
+  }
+}

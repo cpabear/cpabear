@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00704",
+  "hash": "32d637193f3a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00704.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is comparing carrying amounts with later selling prices, less costs to sell. Net realizable value is the expected selling price less the costs to complete and sell, and prices Grizzly actually obtains after year-end are direct evidence of it.\n\n**Comparing carrying amounts with later selling prices, less costs to sell.** This is the answer. If the discontinued circuit boards sell after year-end at a price that, less the costs to sell, falls below their carrying amount, the sale shows they are carried above net realizable value and need a write-down.\n\n**Vouching unit costs to vendor invoices.** This tests the other half of the measurement, cost. It shows Grizzly recorded what it paid, not that the goods can be sold for at least that amount.\n\n**Tracing test counts to the final inventory listing.** This supports the quantities in the listing, which bears on existence and the listing's accuracy. An accurate count of obsolete boards is still a count of obsolete boards.\n\n**Confirming quantities held at outside locations.** Confirmation addresses the existence and condition of goods held by others. It does not show what any goods are worth, and the discontinued boards were noted at Grizzly's own count.",
+      "followups": [
+        "What if the boards have not sold since year-end?",
+        "What other evidence supports an obsolescence write-down?",
+        "When does lower of cost or market apply instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00704.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor tests the valuation of inventory. Inventory is measured at the lower of cost and net realizable value (lower of cost or market for entities using LIFO or the retail method), so the auditor tests both halves:\n\n| Half | What it asks | How the auditor tests it |\n|---|---|---|\n| Cost | Is the inventory recorded at what it cost? | Vouch unit costs to vendor invoices, check the costing method, and for manufactured goods test how material, labor, and overhead are accumulated and allocated |\n| Net realizable value | Can the goods be sold for at least their carrying amount? | Compare carrying amounts with selling prices after year-end, less the costs to complete and sell |\n\nObsolete and slow-moving goods are the classic valuation risk. Observation at the count helps spot them, but it is not enough, so the auditor also inquires of management, production, and sales personnel about obsolete, damaged, or excess goods, and analyzes aging and turnover reports.\n\nGrizzly's circuit boards for a discontinued product line are exactly that kind of item. The question asks whether the goods are carried above net realizable value, so the best evidence is what they actually sell for after year-end, less the costs to sell. A sale below cost shows that a write-down is needed. Vouching costs, tracing test counts, and confirming outside quantities each test something else. See [Valuation](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#valuation).",
+      "followups": [
+        "How does an aging report help find obsolete goods?",
+        "What if management's obsolescence reserve looks too small?",
+        "How does the auditor test the overhead in manufactured goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00704.mcq-explain-choices": 1,
+    "MCQ-AUD-00704.mcq-concept": 1,
+    "MCQ-AUD-00704.mcq-remember": 1
+  }
+}

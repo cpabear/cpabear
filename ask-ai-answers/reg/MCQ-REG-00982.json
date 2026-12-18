@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00982",
+  "hash": "d71ba19e7e70",
+  "answers": [
+    {
+      "id": "MCQ-REG-00982.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $83,600; $92,600. Both measures start from all pay for employment, $95,000. A 401(k) deferral escapes income tax withholding but not FICA, while a cafeteria plan reduction for health coverage escapes both.\n\n**$83,600; $92,600.** This is the answer. Income tax withholding wages are $95,000 - $9,000 - $2,400 = $83,600. FICA wages are $95,000 - $2,400 = $92,600, because the $9,000 deferral stays subject to Social Security and Medicare tax.\n\n**$83,600; $95,000.** The first amount is right, but this keeps the $2,400 cafeteria plan salary reduction in FICA wages. Salary reductions for health coverage under a cafeteria plan are not FICA wages.\n\n**$83,600; $104,100.** This adds Bear's $4,500 401(k) match and the $7,000 of premiums Bear pays directly to FICA wages: $92,600 + $4,500 + $7,000. Employer contributions to a qualified retirement plan and employer-paid health premiums are not wages for either FICA or income tax withholding.\n\n**$92,600; $83,600.** This swaps the 401(k) rule. It treats the deferral as subject to income tax withholding but excluded from FICA, which is the reverse of the law.\n\n| Item | Income tax withholding | FICA |\n|---|---|---|\n| Salary and bonus, $95,000 | Included | Included |\n| 401(k) deferral, $9,000 | Excluded | Included |\n| Cafeteria plan reduction, $2,400 | Excluded | Excluded |\n| Employer match and premiums | Not wages | Not wages |",
+      "followups": [
+        "Does the 401(k) deferral count toward Social Security benefits?",
+        "Would the bonus change Bear's FUTA tax?",
+        "What FICA tax does Bear withhold from Ben?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00982.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the same paycheck can produce two different wage figures: one for income tax withholding and one for FICA.\n\nThe idea: wages is a broad term covering all pay for employment, in cash or in kind, including bonuses. A few benefits come out, but not always for both taxes. The one candidates most often miss is the 401(k) deferral. The employee puts off income tax on it, but Social Security and Medicare tax apply in the year it is earned, so it still builds the employee's future Social Security benefits.\n\nThe rule, from the chapter's table:\n\n- Elective deferrals to a 401(k) plan: subject to FICA, not to income tax withholding.\n- Salary reductions under a cafeteria plan for health coverage: subject to neither.\n- Employer contributions to a qualified retirement plan, such as a match: subject to neither.\n- Employer-paid health insurance premiums: subject to neither.\n\nApplied to Ben: his pay is $90,000 + $5,000 = $95,000. Income tax withholding wages drop both the $9,000 deferral and the $2,400 cafeteria reduction, leaving $83,600. FICA wages drop only the $2,400, leaving $92,600. Bear's $4,500 match and $7,000 of premiums never enter either figure.\n\nSee [Wages and Benefits Subject to FICA](/reg/business-law/government-regulation-of-business#wages-and-benefits-subject-to-fica).",
+      "followups": [
+        "Are bonuses and taxable fringe benefits FICA wages?",
+        "How much FICA does Bear withhold on $92,600?",
+        "Does Bear owe its own FICA on the 401(k) match?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00982.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the pay for employment.** Salary $90,000 + bonus $5,000 = $95,000.\n2. **Income tax withholding wages.** Subtract the 401(k) deferral and the cafeteria plan reduction: $95,000 - $9,000 - $2,400 = $83,600.\n3. **FICA wages.** Subtract only the cafeteria plan reduction: $95,000 - $2,400 = $92,600. The deferral stays in.\n4. **Leave out employer-funded amounts.** Bear's $4,500 match and its $7,000 of premiums are not wages for either purpose, so neither figure changes.\n5. **Check the wage base.** $92,600 is below $184,500, which would matter only if the question went on to compute the tax.\n\nThe answer is $83,600; $92,600. On the exam, build a two-column list, one column per tax, and decide each item separately: the 401(k) deferral is the item that differs.",
+      "followups": [
+        "What would Ben's Social Security and Medicare tax be?",
+        "Does the bonus also count for FUTA?",
+        "What if Ben deferred $20,000 instead of $9,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00982.mcq-explain-choices": 1,
+    "MCQ-REG-00982.mcq-concept": 1,
+    "MCQ-REG-00982.mcq-steps": 1
+  }
+}

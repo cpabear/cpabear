@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00239",
+  "hash": "3da63a541f32",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00239.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is one row: NULL, 3, 0, and $2,400. `GROUP BY` collects all three claims with no approver into one NULL group. `COUNT(*)` counts its rows, but `COUNT(ApproverID)` finds no values to count.\n\n**No row, because grouping drops NULL values.** That is how `WHERE` treats a comparison with NULL: the result is unknown, so the row is dropped. `GROUP BY` is different. It keeps the NULL rows and collects them into a group of their own.\n\n**Three rows, one for each of claims 62, 65, and 66.** This assumes each NULL forms its own group, because NULL never equals NULL in a comparison. For grouping, the rule is different: all NULLs in the grouping column are collected together, just as `DISTINCT` lists NULL once.\n\n**One row: NULL, 3, 0, and $2,400.** This is the answer. Claims 62, 65, and 66 form the NULL group. `COUNT(*)` counts its 3 rows. `COUNT(ApproverID)` counts only rows where ApproverID has a value, and none of them does, so it returns 0. `SUM(Amount)` adds $950 + $1,200 + $250 = $2,400.\n\n**One row: NULL, 3, 3, and $2,400.** The group is right, but `COUNT(ApproverID)` is not `COUNT(*)`. Counting a column skips NULLs, and every row in this group has a NULL ApproverID.\n\nThe full result has three rows: M12 (2 claims, $1,100), M15 (1 claim, $300), and NULL (3 claims, $2,400). The NULL row is the finding, $2,400 of claims paid with no approval recorded, and a reviewer should treat it as an exception, not as a blank line.",
+      "followups": [
+        "Where does the NULL group appear in a sorted result?",
+        "How would I list the three unapproved claims?",
+        "Do the three groups reconcile to the whole table?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00239.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how `GROUP BY` handles NULL in the grouping column, and how the two forms of `COUNT` differ inside a NULL group.\n\nThe idea: in a `WHERE` clause, a comparison with NULL is unknown, so rows with NULL tend to disappear. Grouping works the other way. When rows are grouped, all the rows with NULL in the grouping column go into **one** group, labeled NULL. (`DISTINCT` works the same way and lists NULL once.) So a summary by approver keeps the claims that have no approver, which is exactly what an auditor wants.\n\nInside that group, the usual aggregate rules apply:\n\n| Function | Counts or adds | NULL group result |\n|---|---|---:|\n| `COUNT(*)` | Rows | 3 |\n| `COUNT(ApproverID)` | Rows where ApproverID has a value | 0 |\n| `SUM(Amount)` | Amounts present | $2,400 |\n\nFor Panda's claims, the result has three rows: M12 (2 claims, 2 approved, $1,100), M15 (1, 1, $300), and NULL (3, 0, $2,400). That is why the answer is one row: NULL, 3, 0, and $2,400. The groups reconcile to the table: 6 claims and $3,800.\n\nThe NULL row is the finding. It says $2,400 of claims were paid without a recorded approval, and the 0 in the Approved column confirms it. A reviewer reading the summary should treat that row as an exception, not skip it as a blank line. See [NULLs in Groups](/isc/data-management/sql-queries#nulls-in-groups).",
+      "followups": [
+        "Why does WHERE ApproverID = NULL find nothing?",
+        "How does DISTINCT treat the NULL approvers?",
+        "What does COUNT(*) minus COUNT(ApproverID) tell a reviewer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00239.mcq-explain-choices": 1,
+    "MCQ-ISC-00239.mcq-concept": 1,
+    "MCQ-ISC-00239.mcq-remember": 1
+  }
+}

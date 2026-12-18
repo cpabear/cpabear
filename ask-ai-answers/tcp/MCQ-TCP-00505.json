@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00505",
+  "hash": "662847856a14",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00505.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000; $300,000. Riley borrowed against the land a week before the transfer for a personal purpose, so §357(b) treats the entire $100,000 liability as boot, and he recognizes $100,000 of his $200,000 realized gain.\n\n**$0; $200,000.** This applies the general rule: a corporation's assumption of a liability is not boot, and gain arises only if liabilities exceed basis under §357(c). The $100,000 mortgage is less than the $300,000 basis, so that rule alone would tax nothing and leave a $300,000 - $100,000 = $200,000 basis. But a liability assumed with no business purpose is boot in full under §357(b).\n\n**$100,000; $200,000.** The gain is right, but it is left out of basis. Stock basis is reduced by the $100,000 liability and increased by the $100,000 of gain recognized: $300,000 - $100,000 + $100,000 = $300,000.\n\n**$100,000; $300,000.** This is the answer. Riley owns all of Polar's stock, so §351 applies. His realized gain is $500,000 - $300,000 = $200,000. The tainted liability is $100,000 of boot, so he recognizes $100,000. His stock basis is $300,000 - $100,000 + $100,000 = $300,000, and Polar's basis in the land is $300,000 + $100,000 = $400,000.\n\n**$200,000; $500,000.** This treats the tainted liability as disqualifying the whole exchange, taxing all of the realized gain and giving the stock an FMV basis. Under §357(b), the liability becomes boot, but §351 still covers the rest of the exchange.\n\nThe 12 years Riley has owned the land bear only on the character of his gain, not on its amount.",
+      "followups": [
+        "What if the mortgage had financed improvements years ago?",
+        "Why does §351 still cover the rest of the exchange?",
+        "How does Polar figure its basis in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00505.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a corporation's assumption of a shareholder's liability is treated in a §351 exchange, and the exception for liabilities with no business purpose.\n\nIn plain English: when a corporation takes over a shareholder's debt, the shareholder is relieved of an obligation, which is economically like receiving cash. Section 351 generally ignores that, so ordinary business debt can move into a new corporation tax-free. But a shareholder could abuse the rule by borrowing against property, pocketing the cash, and having the corporation take on the loan. The law blocks that in two ways:\n\n| Rule | When it applies | Result |\n|---|---|---|\n| §357(c) | Liabilities assumed exceed the basis of the property transferred | The excess is gain |\n| §357(b) | The assumption has a tax-avoidance purpose or no business purpose | The entire liability is boot |\n\nRiley's case falls under §357(b): he borrowed $100,000 a week before the transfer and spent it on a vacation, so the loan has no business purpose. The whole $100,000 is boot. His realized gain is $500,000 - $300,000 = $200,000, and he recognizes the lesser of that gain and the boot, $100,000. Stock basis is $300,000 - $100,000 liability + $100,000 gain = $300,000. Section 357(c) does not add anything, because the liability is below his basis. See [C Corporation (§351)](/tcp/entity-tax-planning/formation-and-liquidation#c-corporation-351).",
+      "followups": [
+        "Is an assumed liability ever boot in a normal exchange?",
+        "What if the liability exceeded Riley's basis instead?",
+        "Why isn't the whole $200,000 gain taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00505.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check §351.** Riley receives all of Polar's stock, so he has control and §351 applies.\n2. **Find the realized gain.** Amount realized is the stock ($500,000 - $100,000 = $400,000) plus the $100,000 of liability relief, $500,000. Realized gain: $500,000 - $300,000 = $200,000.\n3. **Classify the liability.** Riley borrowed it a week before the transfer for a vacation, with no business purpose, so §357(b) makes all $100,000 boot.\n4. **Find the recognized gain.** The lesser of the $200,000 realized gain and the $100,000 boot: $100,000.\n5. **Find Riley's stock basis.** $300,000 - $100,000 liability + $100,000 gain = $300,000.\n\nAnswer: $100,000; $300,000.\n\nOn the exam, check the purpose of any liability first. A loan taken out just before the transfer and spent on something personal is the classic §357(b) fact, and it makes the whole liability boot, not just the excess over basis.",
+      "followups": [
+        "What if Riley also received $20,000 of cash?",
+        "What if Riley's basis in the land were $80,000?",
+        "Would the answer change if Polar were an S corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00505.mcq-explain-choices": 1,
+    "MCQ-TCP-00505.mcq-concept": 1,
+    "MCQ-TCP-00505.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01499",
+  "hash": "b932a8258346",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01499.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A $4,100 ledger entry that has stayed unmatched since March.\" Among reconciling items, the auditor pays attention to large or old items and to items that never seem to clear, and an entry unmatched since March is the clearest warning sign.\n\n**$48,000 deposit made December 31.** A deposit on the last day of the year that the bank credits two days later is a normal deposit in transit. The auditor traced it to the January statement, which supports it.\n\n**$85 service charge.** A charge the bank deducted that Bear has not yet recorded is a routine reconciling item. It is small, explained by the bank statement, and Bear records it.\n\n**$96,000 check written December 30.** Large items do get attention, and this one has been examined: it cleared the bank on January 6, within a week of year-end. A check that clears that quickly is a normal outstanding check, and its clearing supports it.\n\n**$4,100 ledger entry unmatched since March.** This is the answer. A timing difference clears within days or weeks. An entry the software has not matched since March is not a timing difference: it could be an error, a posting that belongs in another account, or a misappropriation being carried on the reconciliation to hide it. Its age matters more than its size, and the auditor investigates its source and support.\n\n| Item | Cleared? | Concern |\n|---|---|---|\n| $48,000 deposit in transit | Yes, January 2 | Low |\n| $85 service charge | Explained by the statement | Low |\n| $96,000 outstanding check | Yes, January 6 | Low once cleared |\n| $4,100 ledger entry | No, open since March | High |",
+      "followups": [
+        "How can matching tolerances hide differences in automated reconciliations?",
+        "Why agree the bank balance to a confirmation?",
+        "What if the $96,000 check had not cleared in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01499.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor evaluates a reconciliation produced by automation.\n\nIn plain English, reconciliation software matches items between two sources and reports only what it cannot match. The output looks clean, but a reconciliation is only as good as its matching rules, the two balances it starts from, and the reconciling items that remain. Those remaining items deserve a hard look, because an unexplained item that sits on the reconciliation month after month can hide an error or a theft.\n\nThe rule: the auditor reads the matching rules and tolerances, agrees each balance to a reliable source, such as a bank statement or confirmation the auditor obtains directly, rather than to figures someone typed in, and then examines the reconciling items that remain, paying attention to large or old items and to items that never seem to clear.\n\nApplied to Bear: the bank balance is agreed to a confirmation, so the starting point is reliable. Of the unmatched items, the deposit in transit and the $96,000 check cleared in early January, which supports them as timing differences, and the $85 service charge is a routine item explained by the bank statement. The $4,100 ledger entry has stayed unmatched since March. It has never cleared, so it is the item that most needs investigation, even though it is the second smallest.\n\nSee [Reconciliations Produced by Automation](/aud/audit-evidence-and-procedures/reliability-of-data-and-information#reconciliations-produced-by-automation) for the chapter's discussion of matching rules and a card sales example.",
+      "followups": [
+        "Why read the software's matching rules and tolerances?",
+        "What if treasury staff typed in the bank balance?",
+        "What pattern did the card sales example reveal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01499.mcq-explain-choices": 1,
+    "MCQ-AUD-01499.mcq-concept": 1
+  }
+}

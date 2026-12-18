@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00943",
+  "hash": "8e4cdf61ec26",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00943.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $75,000. Fixed, determinable, annual, or periodic (FDAP) income that is not effectively connected with a U.S. trade or business is taxed at 30% of the gross amount, with no deductions, unless a treaty reduces the rate.\n\n**$42,000.** This taxes the royalties the way effectively connected income is taxed, on a net basis at 21%: 21% × ($250,000 - $50,000). That treatment applies only to income from a U.S. trade or business. Sun Bear SA has none, so the royalties are FDAP income.\n\n**$52,500.** This applies the 21% corporate rate to the gross royalties: 21% × $250,000. The 21% rate belongs to effectively connected income. FDAP income bears a flat 30%.\n\n**$60,000.** This uses the right rate but subtracts the $50,000 of expenses first: 30% × $200,000. The FDAP tax is a gross-basis tax. It is collected by the U.S. payer through withholding, and the payer cannot know the recipient's expenses, so none are deducted.\n\n**$75,000.** This is the answer: 30% × $250,000. Polar withholds the tax from its royalty payments and pays it to the IRS.\n\n| Treatment | Base | Rate | Here |\n|---|---|---|---|\n| Effectively connected income | Net income | 21% | Not applicable |\n| FDAP income | Gross amount | 30% | $75,000 |\n\nThe royalties are U.S.-source because royalties are sourced where the property is used, and Polar uses the patent in its U.S. factories.",
+      "followups": [
+        "How would a treaty rate of 10% change the tax?",
+        "Would the royalties be taxed if the patent were used abroad?",
+        "What if Sun Bear SA had a U.S. trade or business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00943.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a foreign corporation's U.S. investment income is taxed when it has no U.S. business.\n\nA foreign corporation pays U.S. tax on two kinds of U.S. income, in two different ways. Income effectively connected with a U.S. trade or business (ECI) is taxed like a U.S. corporation's income: on a net basis, after deductions, at 21%. Fixed, determinable, annual, or periodic (FDAP) income, such as dividends, interest, rents, and royalties, that is not effectively connected is taxed at a flat 30% of the gross amount, and a treaty may reduce the rate. The tax is collected by withholding: the U.S. payer keeps 30% of each payment and sends it to the IRS. Because the payer cannot know the recipient's costs, the tax ignores them.\n\nSun Bear SA has no U.S. trade or business, so its royalties cannot be ECI. They are U.S.-source, because royalties are sourced where the property is used and Polar uses the patent in the United States. They are therefore FDAP income. The $50,000 spent to maintain the patent is a real cost, but it does not reduce the tax, and with no treaty the rate stays at 30%: 30% × $250,000 = $75,000.\n\nSee [A Foreign Corporation With U.S. Operations](/tcp/entity-tax-compliance/c-corporations#a-foreign-corporation-with-us-operations).",
+      "followups": [
+        "Which kinds of interest escape the 30% tax?",
+        "Is a foreign corporation's capital gain FDAP income?",
+        "How does a treaty decide whether business profits are taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00943.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Source the income.** Royalties are sourced where the property is used. The patent is used in U.S. factories, so the $250,000 is U.S.-source.\n2. **Decide ECI or FDAP.** Sun Bear SA has no U.S. trade or business, so the royalties are FDAP income.\n3. **Find the base.** FDAP income is taxed on the gross amount, $250,000. The $50,000 of expenses is not deducted.\n4. **Find the rate.** There is no treaty, so the rate is 30%.\n5. **Compute the tax.** 30% × $250,000 = $75,000, withheld by Polar.\n\nThe tax is $75,000. On the exam, decide ECI or FDAP before anything else: that one choice sets both the base and the rate.",
+      "followups": [
+        "What would the tax be if the royalties were ECI?",
+        "Why can't Sun Bear SA deduct its patent expenses?",
+        "How does the portfolio interest exemption differ from this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00943.mcq-explain-choices": 1,
+    "MCQ-TCP-00943.mcq-concept": 1,
+    "MCQ-TCP-00943.mcq-steps": 1
+  }
+}

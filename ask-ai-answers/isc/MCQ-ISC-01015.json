@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01015",
+  "hash": "7682a3407ddb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01015.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is sharing the risk. Under the NIST Privacy Framework, privacy notices and consent mechanisms are a way to share privacy risk with individuals.\n\n**Accepting the risk.** An organization accepts a risk when it decides that problems for individuals are minimal or unlikely, so the benefits outweigh the risks and further mitigation is not needed. Polar's assessment flagged a real problem, and Polar added a notice and consent before going ahead. That is not accepting the risk as it stands.\n\n**Avoiding the risk.** Avoiding means deciding that the risks outweigh the benefits and forgoing or ending the processing. Polar is going ahead with the feature, so it has not avoided the risk.\n\n**Sharing the risk.** This is the answer. The framework's response \"transfer or share\" uses contracts to transfer or share risk with other organizations, and privacy notices and consent mechanisms to share it with individuals. Polar explains the use in a clear notice and includes only wearers who agree, so each wearer decides, knowing how the data will be used.\n\n**Mitigating the risk.** Mitigating applies technical or policy measures that reduce the risk to an acceptable level, such as basing suggestions only on aggregated data. The mistake is to treat any added step as mitigation. Notice and consent do not change the processing itself; they let each wearer choose whether to take part.\n\nThe $150,000 is the benefit Polar weighed against the risk. It explains why Polar wants to go ahead, not which response it chose.",
+      "followups": [
+        "What makes a data action problematic?",
+        "How would a contract transfer privacy risk?",
+        "How does the Privacy Framework define privacy risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01015.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four ways the NIST Privacy Framework says an organization can respond to privacy risk.\n\n**The idea.** A privacy risk assessment looks for problematic data actions: operations on data that could cause an adverse effect for individuals, such as embarrassment, discrimination, or economic loss. Once it finds one, the organization weighs the benefits of the processing against the risks and decides what to do.\n\n**The rule.** The framework describes four responses:\n\n| Response | What it means |\n|---|---|\n| Mitigate | Apply technical or policy measures that reduce the risk to an acceptable level |\n| Transfer or share | Use contracts with other organizations, or privacy notices and consent mechanisms with individuals |\n| Avoid | Forgo or end the processing because the risks outweigh the benefits |\n| Accept | Go ahead because problems for individuals are minimal or unlikely |\n\n**Applied here.** Polar's assessment found that using heart-rate data for marketing could feel intrusive to wearers who never expected it. Polar did not drop the feature (avoid), did not go ahead as planned (accept), and did not change the processing to reduce the risk (mitigate). It explained the use in a clear notice and processed only the data of wearers who agreed. Notice and consent share the risk with individuals, so Polar chose to share it.\n\nSee [Privacy Risk Assessment](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#privacy-risk-assessment) for a worked example that shows mitigating, sharing, and avoiding.",
+      "followups": [
+        "What are some examples of data actions?",
+        "How can privacy problems become costs to the organization?",
+        "When would accepting a privacy risk be reasonable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01015.mcq-explain-choices": 1,
+    "MCQ-ISC-01015.mcq-concept": 1
+  }
+}

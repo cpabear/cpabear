@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00663",
+  "hash": "3de3414ba2e0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00663.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $460,000. A receivable denominated in francs is a monetary item, remeasured at the spot rate on the balance sheet date: 400,000 × $1.15 = $460,000.\n\n**$440,000.** This leaves the receivable at the November 20 rate: 400,000 × $1.10. A foreign currency receivable is remeasured at each balance sheet date, not left at its original amount.\n\n**$448,000.** This uses the February 15, Year 2, rate, when Kodiak collected: 400,000 × $1.12. Kodiak knew that rate before it issued its statements on March 10, but the receivable is measured at the spot rate on the balance sheet date. The later fall belongs to Year 2.\n\n**$460,000.** This is the answer: 400,000 × $1.15, a transaction gain of $460,000 - $440,000 = $20,000 for Year 1.\n\n**$464,000.** This uses the forward rate: 400,000 × $1.16. Monetary items are remeasured at the current spot rate, not at a rate for future delivery.\n\nThe issuance date and the forward rate are both there to distract. The franc's later fall to $1.12 is a $460,000 - $448,000 = $12,000 loss, reported in Year 2, when it occurred.",
+      "followups": [
+        "What entry does Kodiak record on February 15?",
+        "When would the forward rate matter?",
+        "Where is the $20,000 gain reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00663.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests remeasurement at the balance sheet date. A receivable or payable denominated in a foreign currency is a monetary item: its dollar value depends on the exchange rate. At each balance sheet date it is adjusted to the current spot rate, and the change is a transaction gain or loss in net income.\n\nTwo details trip candidates up here.\n\n**Which rate.** The spot rate on the balance sheet date, not a forward rate. The forward rate is a price for delivering francs later; it matters only for a forward contract.\n\n**Later information.** A rate change after the balance sheet date belongs to the year it happens. It does not adjust Year 1, even when Kodiak learns of it before issuing its statements.\n\n| Date | Rate | Receivable | Gain or loss |\n|---|---:|---:|---|\n| November 20, Year 1 | $1.10 | $440,000 | |\n| December 31, Year 1 | $1.15 | $460,000 | $20,000 gain in Year 1 |\n| February 15, Year 2 | $1.12 | $448,000 collected | $12,000 loss in Year 2 |\n\nSo the December 31, Year 1, balance sheet shows the receivable at $460,000. Over its whole life the receivable produced a net gain of $448,000 - $440,000 = $8,000, split between the two years. See [Balance Sheet Date](/far/special-topics-and-transactions/foreign-currency-issues#balance-sheet-date).",
+      "followups": [
+        "How would a payable in francs differ here?",
+        "Why doesn't the issuance date change the measurement?",
+        "What if the franc had weakened by December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00663.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the sale.** 400,000 × $1.10 = $440,000 on November 20.\n2. **Pick the balance sheet rate.** The spot rate on December 31, $1.15. The forward rate and the February rate are not used.\n3. **Remeasure.** 400,000 × $1.15 = $460,000.\n4. **Find the Year 1 gain.** $460,000 - $440,000 = $20,000, reported in Year 1 net income.\n5. **Place the later change.** The fall to $1.12 by February 15 is a loss of 400,000 × ($1.15 - $1.12) = $12,000 in Year 2, even though it happened before March 10.\n6. **Answer.** The receivable is $460,000.\n\nOn the exam, an issuance date in a foreign currency question is a signal to sort Year 1 from Year 2. Rate changes after year-end belong to the year in which they occur.",
+      "followups": [
+        "What if the year-end spot rate were $1.05?",
+        "What entry records the Year 1 gain?",
+        "What if Kodiak had collected before December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00663.mcq-explain-choices": 1,
+    "MCQ-FAR-00663.mcq-concept": 1,
+    "MCQ-FAR-00663.mcq-steps": 1
+  }
+}

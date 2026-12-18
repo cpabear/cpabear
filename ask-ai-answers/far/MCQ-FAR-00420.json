@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00420",
+  "hash": "c77dd4d78b10",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00420.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. The current portion of an installment note is the principal that will be repaid within the next year, which is the principal part of the Year 2 installment.\n\nFirst the Year 1 payment: interest was $464,100 × 10% = $46,410, so the $146,410 installment repaid $100,000 of principal and left $364,100.\n\n**$110,000.** This is the answer. Year 2 interest will be $364,100 × 10% = $36,410, so the Year 2 installment repays $146,410 - $36,410 = $110,000 of principal. That principal is due within one year of December 31, Year 1.\n\n**$121,367.** This divides the $364,100 balance evenly over the three installments left: $364,100 ÷ 3 = $121,367. The installments are equal, but the principal in each one is not: it grows as the balance, and the interest on it, falls.\n\n**$146,410.** This is the whole Year 2 installment. Its $36,410 of interest has not been incurred at December 31, Year 1, because interest accrues only as time passes in Year 2. Only the principal part is a liability now.\n\n**$254,100.** This is the noncurrent portion, the balance left after the Year 2 installment: $364,100 - $110,000 = $254,100.\n\nThe drop in the market rate to 8% is there to distract. The note is carried at amortized cost, and its interest is figured at the 10% rate at issuance, so a later change in market rates does not change the schedule or the classification.",
+      "followups": [
+        "How much would be current at December 31, Year 2?",
+        "What entry does Grizzly record for the Year 2 payment?",
+        "How does Grizzly show the two parts on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00420.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to split an installment note between current and noncurrent liabilities. A liability is current if it will be settled within the next year. For a note repaid in equal installments, the part due within the next year is the principal in the next installment, not the whole installment.\n\nThe reason is that a liability must already exist at the balance sheet date. The principal does: Grizzly has borrowed it. The interest inside the next installment does not, because interest is incurred only as time passes, and none of the Year 2 interest has been incurred at December 31, Year 1.\n\nSo at each balance sheet date:\n\n- **Current liability:** the principal part of the next year's installment.\n- **Noncurrent liability:** the rest of the carrying amount.\n\nFor Grizzly, the carrying amount after the Year 1 payment is $364,100. Year 2 interest will be $364,100 × 10% = $36,410, so the $146,410 Year 2 installment repays $110,000 of principal. Grizzly reports $110,000 as current and $254,100 as noncurrent, together $364,100.\n\nInterest is figured at the 10% rate at issuance. The note is carried at amortized cost, so the fall in market rates to 8% changes nothing. That is why the answer is $110,000. See [Installment Notes](/far/liabilities/long-term-liabilities-and-bonds#installment-notes).",
+      "followups": [
+        "Why doesn't the 8% market rate change the schedule?",
+        "What is Year 2 interest expense on the note?",
+        "How would a single payment at maturity be classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00420.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Year 1 interest.** $464,100 × 10% = $46,410.\n2. **Find the Year 1 principal repayment.** $146,410 - $46,410 = $100,000.\n3. **Find the balance at December 31, Year 1.** $464,100 - $100,000 = $364,100.\n4. **Find Year 2 interest.** $364,100 × 10% = $36,410. Use the 10% rate at issuance, not the 8% market rate.\n5. **Find the principal in the Year 2 installment.** $146,410 - $36,410 = $110,000. This is the current liability.\n6. **Find the noncurrent part.** $364,100 - $110,000 = $254,100.\n\nGrizzly reports $110,000 as a current liability.\n\nOn the exam, the current portion of an installment note is never the whole next payment. Strip out next year's interest first, and figure that interest at the rate the note was issued at, whatever the market rate has done since.",
+      "followups": [
+        "Why isn't next year's interest a liability yet?",
+        "What is the principal in the Year 3 installment?",
+        "What entry records the Year 1 installment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00420.mcq-explain-choices": 1,
+    "MCQ-FAR-00420.mcq-concept": 1,
+    "MCQ-FAR-00420.mcq-steps": 1
+  }
+}

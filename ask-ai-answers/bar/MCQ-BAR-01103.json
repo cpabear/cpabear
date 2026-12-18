@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01103",
+  "hash": "5c05148c3261",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01103.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000; $290,000. The donated painting is contribution revenue at its $250,000 acquisition value, with an equal program expense because it joins a noncapitalized collection, and the purchased sculpture is a $40,000 expense.\n\n**$0; $40,000.** This ignores the gift because the collection is not capitalized. Leaving a collection off the statement of net position does not leave its additions out of the statement of activities. A donated item is recognized as contribution revenue, with an equal program expense when it joins a noncapitalized collection.\n\n**$90,000; $130,000.** This measures the painting at the donor's cost: revenue of $90,000 and expense of $90,000 + $40,000 = $130,000. A donated item is measured at its acquisition value on the date of the gift, $250,000. What the donor paid does not matter.\n\n**$250,000; $40,000.** This records the gift as revenue but not the matching expense, as if the painting were capitalized. That treatment applies only to a capitalized collection, where a donated item becomes a capital asset. Polar chose not to capitalize its collection, so it recognizes an equal $250,000 program expense.\n\n**$250,000; $290,000.** This is the answer. For the painting:\n\n```journal\nDr. Culture and Recreation Expense[x] 250,000\nCr. Contribution Revenue[r] 250,000\n```\n\nThe sculpture is simply expensed when bought: $40,000. Total expense is $250,000 + $40,000 = $290,000.",
+      "followups": [
+        "What if Polar capitalized its collection instead?",
+        "How does the governmental fund report the $40,000 sculpture?",
+        "Why doesn't the donor's $90,000 cost matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01103.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a government accounts for additions to a collection it does not capitalize.\n\nThe idea: choosing not to capitalize a collection keeps it off the statement of net position, but the statement of activities still shows what the collection gained during the year. Purchases and gifts both appear.\n\nThe rules:\n\n- **A purchased item** for a noncapitalized collection is an expense in the government-wide statements, charged to the function that holds the collection, usually culture and recreation. (In the governmental fund that pays for it, it is an expenditure, as usual.)\n- **A donated item** is contribution revenue at its acquisition value on the date of the gift, as for any donated asset. Because it joins a noncapitalized collection, the government also recognizes a program expense equal to that revenue.\n\n| Addition | Revenue | Expense |\n|---|--:|--:|\n| Donated painting, at acquisition value | $250,000 | $250,000 |\n| Purchased sculpture | 0 | 40,000 |\n| Total | $250,000 | $290,000 |\n\nThe gift leaves net position unchanged, because its revenue and expense offset, but both appear in the statement of activities. The donor's $90,000 cost plays no part. If Polar capitalized its collection, the painting would instead be a capital asset at $250,000, with contribution revenue and no expense. See [Donated Items for Noncapitalized Collections](/bar/governmental-transactions-and-items/capital-assets-and-infrastructure#donated-items-for-noncapitalized-collections).",
+      "followups": [
+        "Why record revenue and expense that cancel out?",
+        "What three conditions allow a collection to stay uncapitalized?",
+        "How is acquisition value different from fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01103.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the gift.** Acquisition value on the date of the gift: $250,000. The donor's $90,000 cost is not used.\n2. **Record the revenue.** Contribution revenue of $250,000.\n3. **Record the matching expense.** The painting joins a noncapitalized collection, so a program expense equal to the revenue: $250,000.\n4. **Expense the purchase.** The sculpture, bought for the noncapitalized collection: $40,000.\n5. **Total each side.** Revenue: $250,000. Expense: $250,000 + $40,000 = $290,000.\n\nThe answer is $250,000; $290,000.\n\nOn the exam, a gift to a noncapitalized collection shows up twice in the statement of activities, once as revenue and once as expense. It changes net position by nothing; a purchase changes it by its cost.",
+      "followups": [
+        "What is the net effect on Polar's net position?",
+        "What if the painting's acquisition value were $60,000?",
+        "How would a capitalized collection change step 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01103.mcq-explain-choices": 1,
+    "MCQ-BAR-01103.mcq-concept": 1,
+    "MCQ-BAR-01103.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00318",
+  "hash": "4a91478738cd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00318.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $508,000. Bear Co.'s $20,000 loss on the sale to Cub Supply is deferred on the same terms as a profit would be: the 60% that matches goods Cub Supply resold is allowed in 2026, and the $8,000 on goods still in its inventory waits. Bear Co.'s separate figure deducted the full loss, so the deferred $8,000 is added back.\n\n**$492,000.** This subtracts the $8,000 as if it were deferred profit: $500,000 - $8,000. Deferring a loss has the opposite sign. The separate figure already deducts the whole loss, so deferring part of it puts that part back into income.\n\n**$500,000.** This allows the whole $20,000 loss now. An intercompany loss is not deductible just because the sale happened; it is deferred while the goods stay inside the group, exactly as a profit would be.\n\n**$508,000.** This is the answer. Loss: $100,000 - $80,000 = $20,000. Allowed in 2026: 60% × $20,000 = $12,000. Deferred: 40% × $20,000 = $8,000. CTI: $500,000 + $8,000 = $508,000.\n\n**$520,000.** This defers the whole $20,000 loss: $500,000 + $20,000. Cub Supply sold 60% of the goods to customers in 2026, so the group has realized the loss on those goods, and that part is taken into account now.\n\nThe fact that the $80,000 price was the goods' value confirms there is a real economic loss. It does not change the timing: inside the group, the loss follows the goods.",
+      "followups": [
+        "When does Bear Co. deduct the remaining $8,000?",
+        "Does Bear Co.'s loss change its basis in Cub Supply?",
+        "What is Cub Supply's cost of goods sold here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00318.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests an intercompany **loss** on inventory. The rule is the same as for profit, but the adjustment runs the other way, which is easy to miss.\n\nIn plain English, the group is one business that bought goods for $100,000 and has sold 60% of them to customers. It has a real loss only on the goods that left the group. Moving them to Cub Supply at $80,000 does not create a loss on the 40% still sitting in Cub Supply's warehouse.\n\nThe rules from the chapter: when one member sells inventory to another, S's item is deferred until B sells the goods to an outsider. An intercompany loss works the same way as a gain: it is deferred, then taken into account, and it is not disallowed.\n\n| Bear Co.'s $20,000 loss | Share | Amount | 2026 treatment | Adjustment to separate income |\n|---|---:|---:|---|---:|\n| Goods resold to customers | 60% | $12,000 | Deducted | $0 |\n| Goods in Cub Supply's inventory | 40% | $8,000 | Deferred | +$8,000 |\n\nBecause the $500,000 already deducts the whole loss, deferring $8,000 means adding it back: CTI is $508,000. With a profit, the deferral is subtracted; with a loss, it is added. See [Inventory](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#inventory).",
+      "followups": [
+        "How would land sold at a loss be treated?",
+        "What happens to the $8,000 if Cub Supply leaves the group?",
+        "How does this differ from a related party loss outside a group?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00318.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the intercompany item.** $80,000 - $100,000 = $20,000 loss.\n2. **Split it by what left the group.** 60% resold: 60% × $20,000 = $12,000 allowed. 40% still held: 40% × $20,000 = $8,000 deferred.\n3. **Find what the separate figure includes.** The $500,000 deducts the full $20,000.\n4. **Adjust for the deferral.** Remove the deferred part of the deduction by adding it back: +$8,000.\n5. **Compute CTI.** $500,000 + $8,000 = $508,000.\n\nAnswer: $508,000.\n\nBefore adjusting, ask what the separate-return figure already contains. A deferred gain comes out of income, and a deferred loss goes back in.",
+      "followups": [
+        "What if Cub Supply had resold only 25% of the goods?",
+        "What is 2027 CTI's adjustment when the rest sell?",
+        "What if Bear Co.'s figure had not deducted the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00318.mcq-explain-choices": 1,
+    "MCQ-TCP-00318.mcq-concept": 1,
+    "MCQ-TCP-00318.mcq-steps": 1
+  }
+}

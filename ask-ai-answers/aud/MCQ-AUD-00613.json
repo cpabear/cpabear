@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00613",
+  "hash": "e47a48f928b0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00613.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the division with a low assessed risk and a substantive analytical procedure that addresses existence. In a test of details, the acceptable risk of incorrect acceptance depends on how much other evidence the auditor has about the same assertion. Two things raise it: a lower assessed risk of material misstatement, and other substantive procedures directed at that assertion.\n\n**High assessed risk; analytical procedure for existence.** The analytical procedure helps, but a high assessed risk calls for a low risk of incorrect acceptance and a larger sample. This division has one factor in its favor and one against it.\n\n**Low assessed risk; analytical procedure for existence.** This is the answer. Both factors point the same way: the risk is low, and the analytical procedure shares the work of detecting misstatement in existence with the confirmations. This sample can carry the highest acceptable risk of incorrect acceptance, and so be the smallest.\n\n**Low assessed risk; no other procedure for existence.** The low risk helps, but the confirmations carry the whole load for existence, so the acceptable risk is lower than when an analytical procedure shares it.\n\n**Low assessed risk; analytical procedure for valuation.** A procedure aimed at valuation provides no evidence about existence, so it does not count. For the existence test, this division stands where the division with no other procedure stands.",
+      "followups": [
+        "Why does a high assessed risk lower the acceptable risk?",
+        "What confidence level matches a 20% acceptable risk?",
+        "Would a second test of details also count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00613.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor sets the acceptable risk of incorrect acceptance for a test of details. A confirmation sample is rarely the only evidence about an assertion. The more the other evidence already covers, the less the sample has to carry on its own, and the more risk of incorrect acceptance it can accept.\n\nTwo things drive the acceptable risk:\n\n| Factor | Acceptable risk of incorrect acceptance | Sample size |\n|---|---|---|\n| Higher assessed risk of material misstatement | Lower | Larger |\n| Other substantive procedures directed at the same assertion | Higher | Smaller |\n\nProcedures aimed at a different assertion do not count. In the chapter's example, a low assessed risk plus a precise substantive analytical procedure for the existence of Bear Co.'s receivables might allow a 20% risk of incorrect acceptance (80% confidence), while a high risk with confirmations as the only evidence would allow only 5% (95% confidence).\n\nAt Panda, only one division has both factors working for it: a low assessed risk and an analytical procedure aimed at existence. A high assessed risk pulls the acceptable risk down, and a valuation procedure does nothing for the existence test. So that division's sample can carry the highest acceptable risk of incorrect acceptance.\n\nTests of controls work differently: the sample is usually the main evidence that the control operated effectively, so auditors commonly accept only a 5% or 10% risk of assessing control risk too low. See [Setting the Acceptable Risk](/aud/audit-sampling/audit-sampling-concepts#setting-the-acceptable-risk).",
+      "followups": [
+        "How does the acceptable risk change the sample size?",
+        "Why do control tests accept so little risk?",
+        "What does an 80% confidence level mean here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00613.mcq-explain-choices": 1,
+    "MCQ-AUD-00613.mcq-concept": 1,
+    "MCQ-AUD-00613.mcq-remember": 1
+  }
+}

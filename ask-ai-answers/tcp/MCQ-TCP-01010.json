@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01010",
+  "hash": "0007d3a2ec29",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01010.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000 of ordinary income and a $32,000 capital loss. A seller's gain or loss is the amount realized less outside basis, and §751 carves out the part attributable to hot assets as ordinary income. The capital part is whatever is left, which can be a loss larger than the overall loss.\n\n**$0; $20,000.** This treats the whole $20,000 overall loss as capital, as if §751 applied only when there is a gain. It applies whenever the partnership has hot assets: Sam's share of the inventory's appreciation is ordinary income even though he loses money on the sale overall.\n\n**$12,000; $8,000.** This gets the ordinary income right but nets it against the loss: a $20,000 loss less $12,000. The ordinary income is carved out of the total result, so the capital part must make up the difference: a $20,000 overall loss is $12,000 of ordinary income plus a $32,000 capital loss.\n\n**$12,000; $32,000.** This is the answer. The amount realized is $70,000 + $30,000 = $100,000, the overall result is $100,000 - $120,000, a $20,000 loss, and $12,000 of it is §751 ordinary income, leaving a $32,000 capital loss.\n\n**$12,000; $62,000.** This leaves Sam's $30,000 share of liabilities out of the amount realized, so the overall loss becomes $70,000 - $120,000 = $50,000 and the capital loss $62,000. Being relieved of the liabilities is part of what Sam receives.\n\nThe split matters because the two parts are taxed differently: the $12,000 is ordinary income, while the $32,000 is a capital loss.",
+      "followups": [
+        "What counts as an unrealized receivable under §751?",
+        "Would depreciation recapture make part of the result ordinary?",
+        "What if the inventory's FMV equaled its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01010.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a seller of a partnership interest figures and characterizes the result. The idea: selling an interest is selling a capital asset, so the result is generally capital. But if part of the price reflects the partnership's ordinary income items, §751 makes that part ordinary, so a partner cannot turn ordinary income into capital gain by selling the interest instead of waiting for the partnership to sell its inventory.\n\nThe rule:\n\n- Gain or loss = amount realized - outside basis. The **amount realized** includes cash, the FMV of property received, and the seller's share of partnership liabilities.\n- Under **§751**, the part attributable to hot assets (unrealized receivables, including depreciation recapture, and inventory) is ordinary income. The rest is capital.\n\nSam's amount realized is $70,000 + $30,000 = $100,000, and his basis is $120,000, so overall he has a $20,000 loss. Kodiak's inventory has $40,000 of appreciation, and Sam's 30% share, $12,000, is ordinary income. The capital part is the rest: a $20,000 loss less $12,000 of ordinary income is a $32,000 capital loss. An overall loss and §751 income can come together, because the land has lost value while the inventory gained.\n\nSee [The Seller's Gain or Loss](/tcp/entity-tax-compliance/partnerships#the-sellers-gain-or-loss).",
+      "followups": [
+        "Why are liabilities part of the amount realized?",
+        "How would a §743(b) adjustment work for Pat here?",
+        "Does a §754 election change Sam's result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01010.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount realized.** $70,000 of cash + $30,000 of liabilities relieved = $100,000.\n2. **Find the overall result.** $100,000 - $120,000 = a $20,000 loss.\n3. **Find the §751 amount.** Inventory appreciation is $100,000 - $60,000 = $40,000, and Sam's 30% is $12,000 of ordinary income.\n4. **Find the capital part.** A $20,000 loss less $12,000 of ordinary income = a $32,000 capital loss.\n5. **Check.** $12,000 of income and a $32,000 loss net to a $20,000 loss.\n\nSam reports $12,000 of ordinary income and a $32,000 capital loss. On the exam, figure the §751 piece first and make the capital piece the plug.",
+      "followups": [
+        "How would a sale at a gain change the split?",
+        "What if Sam's share of profits were 40%?",
+        "What is Pat's outside basis after buying the interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01010.mcq-explain-choices": 1,
+    "MCQ-TCP-01010.mcq-concept": 1,
+    "MCQ-TCP-01010.mcq-steps": 1
+  }
+}

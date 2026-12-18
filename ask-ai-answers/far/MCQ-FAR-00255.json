@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00255",
+  "hash": "3176088900c5",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00255.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A machine idle for a few months during a slowdown.\" PP&E is tangible assets used in operations with a useful life longer than one year, and a temporarily idle machine is still held for use.\n\n**Land held as an investment until prices rise.** Land held for speculation is not used in operations, so it is reported with investments. Land is PP&E only when the business uses it, such as a plant site.\n\n**A warehouse classified as held for sale.** An asset held for sale is presented separately on the balance sheet, measured at the lower of its carrying amount or fair value less costs to sell, and no longer depreciated. It has left PP&E.\n\n**Machines that Bear manufactures to sell to customers.** Goods held for resale are inventory. The same kind of machine could be PP&E for a company that uses it, but Bear makes these to sell.\n\n**A machine idle for a few months during a slowdown.** This is the answer. A temporarily idle asset is not abandoned and not held for sale. It remains held for use, stays in PP&E, and Bear keeps depreciating it.\n\nThe common thread: classification depends on why Bear holds the asset, not on what kind of thing it is. Land, buildings, and machines can each end up in PP&E, investments, inventory, or held for sale.",
+      "followups": [
+        "How is a machine Bear plans to abandon classified?",
+        "What distinguishes PP&E from intangible assets?",
+        "Why is land in PP&E never depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00255.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what qualifies as **property, plant, and equipment**. The idea: PP&E is defined by how the business holds an asset, not by what the asset is. The same machine can be PP&E, inventory, or an asset held for sale, depending on its role.\n\nAn asset is PP&E when it meets all three tests:\n\n1. It is **used in operations**, not held for investment or resale.\n2. It has **physical substance**, which distinguishes it from intangible assets.\n3. It has a **useful life longer than one year** or one operating cycle.\n\nApplied to Bear's assets:\n\n| Asset | Used in operations? | Where it goes |\n|---|---|---|\n| Land held until prices rise | No, held for investment | Investments |\n| Warehouse held for sale | No, to be sold | Presented separately as held for sale |\n| Machines made for customers | No, held for resale | Inventory |\n| Machine idle for a few months | Yes, still held for use | PP&E |\n\nA temporarily idle asset, such as a machine shut down during a slowdown, is not treated as abandoned. It remains held for use, so it stays in PP&E and keeps being depreciated. So the idle machine is the only one Bear reports as PP&E. See [What Qualifies as PP&E](/far/assets/property-plant-and-equipment#what-qualifies-as-ppe).",
+      "followups": [
+        "How is the held-for-sale warehouse measured?",
+        "Would a machine Bear plans to scrap stay in PP&E?",
+        "Is land used as a plant site depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00255.mcq-explain-choices": 1,
+    "MCQ-FAR-00255.mcq-concept": 1,
+    "MCQ-FAR-00255.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00398",
+  "hash": "c7fa08b4088f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00398.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,100. The exclusion ratio is $84,000 ÷ ($500 × 12 × 17.5) = $84,000 ÷ $105,000 = 80%, so 20% of each payment is taxable. Rhea received 11 × $500 = $5,500 in 2026, and 20% × $5,500 = $1,100.\n\n**$1,100.** This is the answer. Of the $5,500 Rhea received in 2026, 80% ($4,400) returns her investment tax free and 20% ($1,100) is ordinary income. The same 80% applies to every payment until she has recovered the full $84,000.\n\n**$1,200.** This applies the 20% to 12 payments: 12 × $500 × 20% = $1,200. The annuity started on February 1, so Rhea received only 11 payments in 2026.\n\n**$4,400.** This is the excluded part: 80% × $5,500. The exclusion ratio gives the tax-free share; the taxable share is what is left, 20%.\n\n**$5,500.** This taxes every payment in full. Rhea bought the annuity with $84,000 of after-tax dollars, and part of each payment returns that investment.",
+      "followups": [
+        "What happens after Rhea recovers the full $84,000?",
+        "What if Rhea dies after five years of payments?",
+        "Do payments from an employer plan use the same ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00398.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the exclusion ratio for a commercial annuity.\n\nThe idea: Rhea paid $84,000 of after-tax money for the annuity. Each payment gives back a slice of that investment, which is not income, along with earnings, which are. The exclusion ratio sets the size of the tax-free slice, and it stays the same for every payment.\n\nExclusion ratio = investment in the contract ÷ expected return\n\nFor a life annuity, the expected return is the annual payment times the annuitant's life expectancy from the IRS tables:\n\n| Item | Computation | Amount |\n|---|---|---:|\n| Expected return | $500 × 12 × 17.5 | $105,000 |\n| Exclusion ratio | $84,000 ÷ $105,000 | 80% |\n| Payments received in 2026 | 11 × $500 | $5,500 |\n| Excluded | 80% × $5,500 | $4,400 |\n| Taxable | 20% × $5,500 | $1,100 |\n\nThe ratio holds until Rhea has recovered the full $84,000. If she outlives her life expectancy, every later payment is fully taxable. If she dies before recovering it and nothing more is payable, the unrecovered investment is deductible on her final return. See [Annuities and the Exclusion Ratio](/reg/taxation-of-individuals/gross-income#annuities-and-the-exclusion-ratio).",
+      "followups": [
+        "How is the expected return found for a life annuity?",
+        "What is the simplified method?",
+        "Is the taxable part of each payment ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00398.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the expected return.** For a life annuity, the annual payment times life expectancy: $500 × 12 × 17.5 years = $105,000.\n2. **Compute the exclusion ratio.** $84,000 ÷ $105,000 = 80%.\n3. **Count the payments received in 2026.** Starting February 1: 11 payments, 11 × $500 = $5,500.\n4. **Find the taxable share.** 100% - 80% = 20%, and 20% × $5,500 = $1,100.\n5. **Check.** Excluded: 80% × $5,500 = $4,400, and $4,400 + $1,100 = $5,500. Over the whole contract, if Rhea lives exactly 17.5 years, she receives $105,000 and excludes 80% of it, $84,000: her whole investment.\n\nOn the exam, use a full year's payments in the expected return, but split only the payments actually received in the year.",
+      "followups": [
+        "What will Rhea include in 2027, with 12 payments?",
+        "What if Rhea had paid $63,000 for the annuity?",
+        "What if her life expectancy were 14 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00398.mcq-explain-choices": 1,
+    "MCQ-REG-00398.mcq-concept": 1,
+    "MCQ-REG-00398.mcq-steps": 1
+  }
+}

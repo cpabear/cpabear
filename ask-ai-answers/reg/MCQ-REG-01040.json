@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01040",
+  "hash": "879cae36c87a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01040.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. A nonbusiness bad debt is a short-term capital loss, but only for a bona fide debt in which the lender has basis, and only in the year it becomes wholly worthless.\n\n**$0.** This treats the loan to Casey's friend as a long-term capital loss because it was outstanding from 2022 to 2026. The Code sets the character of a nonbusiness bad debt directly: it is a short-term capital loss however long the loan was held, so the loan's age does not matter.\n\n**$12,000.** This is the answer. The loan to Casey's friend was made under a signed note with interest, so it is a bona fide debt. Casey lent cash, so she has a $12,000 basis in it. It became wholly worthless in 2026, so she has a $12,000 short-term capital loss for 2026.\n\n**$16,000.** This adds the $4,000 of the former colleague's loan that Casey does not expect to collect ($6,000 - $2,000). A nonbusiness debt that is only partly worthless gives no deduction. Casey deducts that loan only if and when it becomes wholly worthless.\n\n**$20,000.** This adds the $8,000 of unpaid legal fees. Casey uses the cash method, so she never included the fees in income and has no basis in them. A bad debt deduction requires basis, so the unpaid fees give no deduction at all.\n\n| Item | Bona fide debt with basis? | Wholly worthless in 2026? | Short-term capital loss |\n|---|---|---|---:|\n| Unpaid legal fees | No basis | Yes | $0 |\n| Loan to friend | Yes | Yes | $12,000 |\n| Loan to former colleague | Yes | No, only partly | $0 |",
+      "followups": [
+        "What if the loan had really been a gift?",
+        "How would a business bad debt be treated instead?",
+        "Can Casey deduct all $12,000 against ordinary income this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01040.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests nonbusiness bad debts. The idea: when an individual lends money outside a business and the loan goes bad, the Code treats the loss like a loss on an investment, and it sets the character directly.\n\nThe rule: a nonbusiness bad debt of an individual is a short-term capital loss, however long the loan was outstanding. Two conditions come first. The loan must be a bona fide debt, with a real obligation to repay and a real expectation of repayment, and the lender must have basis in it. The deduction comes only in the year the debt becomes wholly worthless; a nonbusiness debt that is only partly worthless gives no deduction. A business bad debt, by contrast, is an ordinary loss and can be deducted when it is only partly worthless.\n\nThe $12,000 loan to Casey's friend meets every condition and became wholly worthless in 2026, so it is a $12,000 short-term capital loss, even though she made it in 2022. The loan to her former colleague is only partly worthless, so it gives nothing yet. The unpaid fees were never included in her income under the cash method, so she has no basis in them and nothing to deduct. The $12,000 then joins Casey's other capital gains and losses for netting, subject to the $3,000 limit on a net capital loss.\n\nSee [Nonbusiness Bad Debts](/reg/property-transactions/gains-and-losses#nonbusiness-bad-debts).",
+      "followups": [
+        "What if Casey used the accrual method for her fees?",
+        "When is a bad debt an ordinary loss?",
+        "How does the $3,000 limit apply to this loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01040.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check each item for basis.** Casey uses the cash method and never included the $8,000 of fees in income, so she has no basis in them: no deduction.\n2. **Check whether each loan is bona fide.** Both loans were made under signed notes with interest, so both are real debts.\n3. **Check for total worthlessness.** The friend's $12,000 loan became wholly worthless in 2026. The colleague's loan is only partly worthless, so it gives no deduction for 2026.\n4. **Set the character.** A nonbusiness bad debt is a short-term capital loss however long the loan was outstanding, so making the loan in 2022 does not make the loss long-term.\n5. **Total.** $12,000 of short-term capital loss.\n\nThe answer is $12,000. On the exam, run every bad debt through the same three checks: bona fide, basis, and wholly worthless.",
+      "followups": [
+        "What if the colleague's loan became wholly worthless in 2027?",
+        "Would a lending business treat these loans differently?",
+        "How much of the $12,000 can Casey deduct this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01040.mcq-explain-choices": 1,
+    "MCQ-REG-01040.mcq-concept": 1,
+    "MCQ-REG-01040.mcq-steps": 1
+  }
+}

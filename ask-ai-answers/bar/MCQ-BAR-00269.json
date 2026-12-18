@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00269",
+  "hash": "60b4c9d8d6c8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00269.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Interest is tax-deductible, and lenders rank ahead of owners.\" Those two facts together make bonds cheaper than preferred or common stock.\n\n**Interest is tax-deductible, and lenders rank ahead of owners.** This is the answer. Because interest is deductible, the government in effect pays part of it, so the after-tax cost is below the stated rate: at a 25% tax rate, a 6% bond costs 6% × (1 - 25%) = 4.5%. Preferred and common dividends get no deduction, because they are paid from after-tax income. And because lenders are paid before shareholders and have a claim on assets in liquidation, they take less risk and accept a lower return.\n\n**Bond interest can be skipped in a year when earnings fall short.** This has it backward. Interest is a mandatory payment, and missing one is a default. It is preferred and common dividends that the company has no legal obligation to pay. Fixed, mandatory payments make debt riskier for the company, not cheaper.\n\n**Bondholders accept less because they share in the company's growth.** Lenders receive fixed interest and get nothing extra when the company grows. Sharing in growth is what common shareholders do, and because they also bear the most risk, they require the highest return. That makes common equity the most expensive source, not the cheapest.\n\n**Each added dollar of debt lowers the risk of financial distress.** It works the other way. Each added dollar of debt raises the risk of financial distress, which eventually pushes up the cost of both debt and equity. That rising risk is the catch that keeps a company from financing everything with its cheapest source.",
+      "followups": [
+        "Why can't Cub finance the arena entirely with bonds?",
+        "Why is common equity the most expensive source?",
+        "How is the after-tax cost of debt computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00269.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why the three sources of capital cost different amounts, and why debt usually costs the least.\n\nA source's cost to the company is the return its providers demand, after any tax effect. Two things push the cost of debt down:\n\n- **Taxes.** Interest is deductible, so the government in effect pays part of it. Preferred and common dividends are not deductible; they come out of after-tax income.\n- **Risk to the investor.** Lenders are paid before shareholders and have a claim on assets in liquidation, so they accept a lower return. Common shareholders stand last, share in growth, and demand the most.\n\n| Component | Cost to the firm | Risk to the firm |\n|---|---|---|\n| Debt | Interest expense (tax-deductible) | Mandatory payments; default risk |\n| Preferred equity | Preferred dividends (not tax-deductible) | No legal obligation, but expected |\n| Common equity | Return required by shareholders | No fixed obligation; dilution risk |\n\nNotice the mirror image. The fixed, senior claim that makes debt cheap is also what makes it risky for the company: payments are mandatory, and each added dollar of debt raises the risk of financial distress, which eventually pushes up the cost of both debt and equity. That is why the optimal capital structure is not all debt but the mix that minimizes the weighted average cost of capital while keeping financial risk acceptable.\n\nFor Cub's arena, the bonds are the cheapest source because interest is tax-deductible and lenders rank ahead of owners. See [Sources of Capital](/bar/business-analysis-prospective/capital-structure#sources-of-capital).",
+      "followups": [
+        "Is preferred stock cheaper than common stock?",
+        "What does optimal capital structure mean?",
+        "How does financial distress raise the cost of equity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00269.mcq-explain-choices": 1,
+    "MCQ-BAR-00269.mcq-concept": 1,
+    "MCQ-BAR-00269.mcq-remember": 1
+  }
+}

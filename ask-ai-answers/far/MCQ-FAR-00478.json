@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00478",
+  "hash": "51b6132a03f9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00478.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As additional paid-in capital.\" Donated shares cost the corporation nothing, so receiving them takes only a memo entry, and the whole $45,000 from the resale is credited to APIC (Donated Capital).\n\n**As additional paid-in capital.** This is the answer. Grizzly gave up nothing for the shares, so there is no cost to compare the proceeds with. Reselling them is contributed capital from the new owners: 1,000 × $45 = $45,000 to APIC (Donated Capital), and total equity rises by the cash received.\n\n**As a gain in net income.** No gain or loss is ever recognized on transactions in a company's own shares, because they are transactions with owners.\n\n**As an increase in retained earnings.** Retained earnings comes from earnings. Treasury stock transactions can only charge it, never credit it, and the proceeds of a resale are contributed capital.\n\n**As common stock and additional paid-in capital.** This records the sale like a new issuance. The donated shares were issued long ago, and their $10 par is still in Common Stock, so none of the proceeds goes there.\n\nThe $40 market price on the donation date and the $15 original issue price are there to distract. Neither is used.\n\n```journal\nDr. Cash[a] 45,000\nCr. APIC (Donated Capital)[e] 45,000\n```",
+      "followups": [
+        "Why does receiving donated shares need only a memo entry?",
+        "How does the resale change total stockholders' equity?",
+        "What if Grizzly had bought the shares instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00478.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests donated treasury shares: shares a stockholder gives back to the corporation for nothing.\n\nThe idea: treasury stock under the cost method is carried at what the company paid for it. Donated shares cost nothing, so there is nothing to record when they arrive. When the company later sells them, the whole price is new capital from the buyer.\n\nThe rules:\n\n- **Donation:** memo entry only, because the corporation gives up nothing. Total equity does not change.\n- **Resale:** debit Cash and credit **APIC (Donated Capital)** for the full proceeds.\n- **No gain or loss:** transactions in a company's own shares are transactions with owners, so nothing goes to income, and retained earnings, which holds earnings, is never credited.\n\n| Event | Entry | Effect on total equity |\n|---|---|---|\n| Stockholder donates 1,000 shares | Memo only | None |\n| Grizzly resells them for $45 each | Dr. Cash, Cr. APIC (Donated Capital) $45,000 | Increases $45,000 |\n\nThe shares were never retired, so their par stays in Common Stock throughout. The resale is not a new issuance, and none of the $45,000 goes to Common Stock. See [Cost Method](/far/equity/stockholders-equity#cost-method).",
+      "followups": [
+        "Are donated shares outstanding while Grizzly holds them?",
+        "How is a purchased treasury share's resale recorded instead?",
+        "Does the original $15 issue price matter at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00478.mcq-explain-choices": 1,
+    "MCQ-FAR-00478.mcq-concept": 1,
+    "MCQ-FAR-00478.mcq-remember": 1
+  }
+}

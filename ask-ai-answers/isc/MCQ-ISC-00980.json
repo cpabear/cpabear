@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00980",
+  "hash": "78e9fb77c5b7",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00980.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that it is in effect a warning control with no review of overrides. A block that a user's role can override does not hold, and since no one reviews the overrides, the control lacks even the safeguard a warning needs.\n\n**A blocking control.** A blocking control, or hard stop, will not let the transaction go on until the condition is met. Grizzly's system stops a release only until a clerk types a reason and overrides it, so the controller's approval is never actually required.\n\n**In effect a warning control with no review.** A warning, or soft stop, lets the user acknowledge a message and carry on, which is exactly what the override allows. A warning is only as strong as the review of its overrides, which needs a log of who passed each one and an independent review of that log. Grizzly has no review, so an invoice over $25,000 could be paid with no approval at all.\n\n**A compensating control.** A compensating control is a different control that addresses the same risk, usually later in the process. This is the approval control itself, weakened by the override.\n\n**A detective control.** The stop acts before release, so it is meant to prevent. Nothing looks back to find releases made without approval, since no one reviews the overrides.\n\nThe fix is to remove the override from the clerks' roles, as in the Polar Inc. case.",
+      "followups": [
+        "When is a warning control better than a block?",
+        "How should overrides of a warning be reviewed?",
+        "How did Polar Inc.'s override problem show up?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00980.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between blocking and warning controls. When a control is configured in an ERP system, the designer chooses whether the system should block the transaction or only warn the user.\n\n- A **blocking control**, or hard stop, will not let the transaction go on until the condition is met, such as refusing to release a large invoice until the approval is recorded.\n- A **warning control**, or soft stop, shows a message the user can acknowledge before carrying on.\n\nA warning is only as strong as the review of its overrides: it needs a log of who passed each warning and when, and a regular review of that log by someone independent of the users who passed them. A block needs less follow-up, provided no one can get around it. A block that a user's role can override is, in effect, a warning without a review.\n\nGrizzly set up what looks like a block: no release over $25,000 without the controller's approval. But the clerks' role can override it by typing a reason, and no one reviews the overrides. So the control works like a warning, and an unreviewed one. The Polar Inc. case has the same flaw: clerks released 42 of 120 large invoices in October by override.\n\nSee [Blocking and Warning Controls](/isc/data-management/reconciling-and-improving-processes#blocking-and-warning-controls).",
+      "followups": [
+        "Who should review the overrides of a warning control?",
+        "What did Polar Inc. do to fix its override?",
+        "Why is a duplicate invoice check usually a warning?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00980.mcq-explain-choices": 1,
+    "MCQ-ISC-00980.mcq-concept": 1
+  }
+}

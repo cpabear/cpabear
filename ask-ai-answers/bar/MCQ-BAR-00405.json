@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00405",
+  "hash": "6359980286eb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00405.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $104,840. Taking the discount saves $146,000 a year, and paying 30 days sooner keeps $588,000 more drawn on the bank line, which costs $41,160 at 7%: $146,000 - $41,160 = $104,840.\n\nSun Bear buys $7,300,000 ÷ 365 = $20,000 of goods a day. With the 2% discount, it pays $20,000 × 98% = $19,600 a day.\n\n**$84,260.** This borrows 45 days of net purchases: 45 × $19,600 = $882,000, at a cost of $882,000 × 7% = $61,740, leaving $146,000 - $61,740 = $84,260. That would be right only if each payment moved from day 45 to the day of purchase. Sun Bear would pay on day 15, so each payment moves only 45 - 15 = 30 days earlier, and the first 15 days stay free trade credit.\n\n**$104,000.** This borrows the gross invoice amount: 30 × $20,000 = $600,000, at a cost of $42,000. Taking the discount means Sun Bear pays only the net amount, $19,600 a day, so the extra borrowing is 30 × $19,600 = $588,000.\n\n**$104,840.** This is the answer. The extra borrowing is $588,000, its interest is $588,000 × 7% = $41,160, and the gain is $146,000 - $41,160 = $104,840.\n\n**$146,000.** This is the discount alone, 2% × $7,300,000. It ignores the cost of paying sooner: the $588,000 of extra borrowing on the line costs interest.\n\nThe rule gives the same decision without the dollars: skipping the discount costs 0.02 ÷ 0.98 × 365 ÷ 30 = 24.83% a year, far above the 7% line.",
+      "followups": [
+        "What if Sun Bear paid on day 5 instead?",
+        "How does the compounded cost compare with 24.83%?",
+        "What if the bank line cost 30%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00405.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the cost of skipping a trade discount, measured in dollars.\n\nThe idea: under terms of 2/15, net 45, the first 15 days of credit are free. After that, a buyer that skips the discount pays 2% more to keep its money 30 days longer. That is a loan from the supplier, and an expensive one. If the buyer can borrow more cheaply, it should borrow and take the discount.\n\nThe rule, as a rate:\n\n$$\\text{Simple annual cost} = \\frac{d}{1 - d} \\times \\frac{365}{N - D}$$\n\nHere d is the 2% discount, N the 45-day net period, and D the 15-day discount period: 0.02 ÷ 0.98 × 365 ÷ 30 = 24.83%. The cost per period is 2 ÷ 98, not 2%, because Sun Bear gives up $2 to keep $98 longer.\n\nThe same comparison in dollars:\n\n| Item | Amount |\n|---|---:|\n| Discount saved, 2% × $7,300,000 | $146,000 |\n| Less interest at 7% on 30 days × $19,600 = $588,000 of extra borrowing | (41,160) |\n| Increase in annual pretax income | $104,840 |\n\nThe two views agree: $146,000 ÷ $588,000 = 24.83%, the cost of skipping the discount. Because Sun Bear can borrow at 7%, well below 24.83%, it should borrow to pay on day 15, and pretax income rises by $104,840. See [The Cost of Skipping a Trade Discount](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#the-cost-of-skipping-a-trade-discount).",
+      "followups": [
+        "Why is the cost per period 2 ÷ 98, not 2%?",
+        "How would a 360-day year change the result?",
+        "What does stretching payables past day 45 do to the cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00405.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find daily purchases.** $7,300,000 ÷ 365 = $20,000 a day.\n2. **Find the annual discount.** 2% × $7,300,000 = $146,000.\n3. **Find the daily net payment.** $20,000 × (1 - 0.02) = $19,600.\n4. **Count the days of acceleration.** Sun Bear now pays on day 45 and would pay on day 15: 45 - 15 = 30 days sooner.\n5. **Find the extra borrowing.** 30 × $19,600 = $588,000.\n6. **Find the interest on it.** $588,000 × 7% = $41,160.\n7. **Net the two.** $146,000 - $41,160 = $104,840.\n8. **Check with the rate.** 0.02 ÷ 0.98 × 365 ÷ 30 = 24.83%, and $146,000 ÷ $588,000 = 24.83%. Both are far above 7%, so taking the discount pays.\n\nThe answer is $104,840.\n\nOn the exam, count the days from the current payment day to the new one, not from the purchase date, and borrow the net amount, not the invoice amount.",
+      "followups": [
+        "How much would after-tax income rise at a 25% tax rate?",
+        "What if the terms were 1/15, net 45?",
+        "Why pay on day 15 rather than earlier?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00405.mcq-explain-choices": 2,
+    "MCQ-BAR-00405.mcq-concept": 2,
+    "MCQ-BAR-00405.mcq-steps": 2
+  }
+}

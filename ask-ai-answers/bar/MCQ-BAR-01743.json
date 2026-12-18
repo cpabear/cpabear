@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01743",
+  "hash": "ddd11f14ef71",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01743.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000. The original-to-final variance shows how much the budget itself changed, and a transfer between departments inside the general fund does not change the fund's total appropriations.\n\n**$80,000.** This is the other variance column: the final budget of $7,500,000 less budgetary-basis expenditures of $7,420,000. GASB 103 requires both columns, so the final-to-actual variance sits beside the original-to-final variance, not in place of it.\n\n**$220,000.** This compares budgetary-basis expenditures with the original budget: $7,420,000 - $7,200,000. Neither variance column compares actual spending with the original budget. The original-to-final column compares two budgets.\n\n**$300,000.** This is the answer. The supplemental appropriation raised total appropriations from $7,200,000 to $7,500,000, a $300,000 change.\n\n**$450,000.** This adds the $150,000 transfer as if it were new spending authority. The transfer raised the police department's appropriation and cut the parks department's by the same $150,000, so the general fund total did not move. Department lines in the schedule would show the transfer; the total would not.\n\n| Budget item | Total appropriations |\n|---|---|\n| Original budget | $7,200,000 |\n| Supplemental appropriation | +$300,000 |\n| Transfer, parks to police | $0 net |\n| Final budget | $7,500,000 |\n\nThe GAAP-basis figure of $7,360,000 plays no part in either variance; it appears only in the reconciliation to GAAP.",
+      "followups": [
+        "How would the parks department's line show the transfer?",
+        "What if the council had cut appropriations midyear?",
+        "When must an excess of expenditures over appropriations be disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01743.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the final budget includes and how the original-to-final variance is measured.\n\nThe idea: a budget changes during the year. Councils add money for emergencies, cut it when revenues fall short, and shift it between departments. The schedule keeps the original plan visible and shows how far the final plan moved from it.\n\nThe rule: the original budget is the first complete appropriated budget, as adopted. The final budget is the original adjusted for all legally authorized amendments and transfers during the year. Under GASB 103, the schedule must show the variance from original to final (final less original) and the variance from final to actual (actual on the budgetary basis less final), and significant variances are explained in the notes to RSI.\n\nApplied to Bear City: the $300,000 supplemental appropriation is an amendment that raises total general fund appropriations to $7,500,000. The $150,000 transfer is also legally authorized, but it moves appropriations from parks to police within the same fund, so it changes department lines without changing the total. The original-to-final variance for total appropriations is $7,500,000 - $7,200,000 = $300,000. Actual budgetary-basis spending of $7,420,000 was $80,000 under the final budget.\n\nSee [Budgetary Comparison Schedules](/bar/governmental-financial-statements/required-supplementary-information#budgetary-comparison-schedules) for the five columns.",
+      "followups": [
+        "How is the final-to-actual variance for revenues computed?",
+        "Why does the actual column use the budgetary basis?",
+        "What do the notes to RSI explain about variances?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01743.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the original budget.** Appropriations as adopted: $7,200,000.\n2. **Add amendments that change the total.** The supplemental appropriation: $7,200,000 + $300,000 = $7,500,000.\n3. **Test the transfer.** Parks loses $150,000 and police gains $150,000: -$150,000 + $150,000 = $0 change to the fund total.\n4. **Compute the original-to-final variance.** $7,500,000 - $7,200,000 = $300,000.\n5. **Keep the other column separate.** Final-to-actual is $7,500,000 - $7,420,000 = $80,000 under budget, which is not what the question asks. The $7,360,000 GAAP amount belongs only in the reconciliation.\n\nThe answer is $300,000. Exam habit: ask whether each budget change adds spending authority or only moves it between departments of the same fund.",
+      "followups": [
+        "Would a midyear cut make the variance negative?",
+        "How does the schedule show department-level changes?",
+        "Where are significant budget variances explained?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01743.mcq-explain-choices": 1,
+    "MCQ-BAR-01743.mcq-concept": 1,
+    "MCQ-BAR-01743.mcq-steps": 1
+  }
+}

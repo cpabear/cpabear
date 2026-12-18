@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00659",
+  "hash": "5476c96823b9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00659.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000 of gain on an amended 2026 return. Grizzly replaced the warehouse within the period but spent $60,000 less than the proceeds, and that gain belongs to 2026, the year it was realized.\n\n**No gain, because its 2026 election stands.** The election defers gain only to the extent the proceeds are reinvested. It does not protect the $500,000 - $440,000 = $60,000 that never went into replacement property.\n\n**$60,000 of gain on an amended 2026 return.** This is the answer. The realized gain is $500,000 - $200,000 = $300,000, all realized in 2026. The replacement period ends 2 years after the close of 2026, on December 31, 2028, so the 2028 purchase qualifies. Grizzly recognizes the lesser of $300,000 or the $60,000 not reinvested. Because the gain was realized in 2026 and the election was made on that year's return, Grizzly amends its 2026 return.\n\n**$60,000 of gain on its 2028 return.** The amount is right, but this taxes the shortfall in the year the plan fell short. Gain that should have been recognized is taxed in the year it was realized, not the year of the purchase.\n\n**$300,000 of gain on an amended 2026 return.** This treats the whole election as failed. Grizzly did replace the warehouse within the period, so only the part of the proceeds not reinvested is taxed, and $240,000 stays deferred.\n\nGrizzly's basis in the new warehouse is $440,000 - $240,000 = $200,000.",
+      "followups": [
+        "What if Grizzly had bought the replacement in 2029?",
+        "Why does the gain belong to 2026 rather than 2028?",
+        "What if Grizzly had spent $520,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00659.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when an owner elects §1033 before replacing the property and then falls short.\n\nThe election is made on the return for the year the gain is realized, often before the owner has bought anything. In effect, it is a promise to reinvest. If the owner later replaces the property at a cost below the proceeds, or fails to replace it within the period, the gain that should have been recognized is taxed in the year it was realized, not in the year the plan fell through. So the owner files an amended return for that year.\n\n| Grizzly | Amount |\n|---|---:|\n| Insurance proceeds, 2026 | $500,000 |\n| Adjusted basis | (200,000) |\n| Realized gain, 2026 | $300,000 |\n| Proceeds not reinvested: $500,000 - $440,000 | $60,000 |\n| Recognized on an amended 2026 return: the lesser of the two | $60,000 |\n| Deferred gain | $240,000 |\n\nThe 2028 purchase falls inside the replacement period, which ends December 31, 2028, so the election still defers the gain to the extent the proceeds were reinvested, and only the $60,000 shortfall is taxed.\n\nThe chapter's Kodiak Partners example works the same way: a 2026 election, a 2027 replacement that cost $30,000 less than the award, and an amended 2026 return reporting $30,000. See [Timing of the Replacement and the Election](/tcp/property-transactions/nontaxable-disposition-of-assets#timing-of-the-replacement-and-the-election).",
+      "followups": [
+        "What if Grizzly never bought a replacement?",
+        "Is the election made before or after replacing?",
+        "What is Grizzly's basis in the new warehouse?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00659.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the realized gain and its year.** $500,000 - $200,000 = $300,000, realized in 2026.\n2. **Check the replacement period.** For a flood, it ends 2 years after the close of 2026: December 31, 2028. The 2028 purchase is on time.\n3. **Find the proceeds not reinvested.** $500,000 - $440,000 = $60,000.\n4. **Find the recognized gain.** The lesser of $300,000 or $60,000 = $60,000.\n5. **Pick the return.** The gain belongs to 2026, the year it was realized, so Grizzly reports it on an amended 2026 return.\n6. **Find what stays deferred.** $300,000 - $60,000 = $240,000; basis $440,000 - $240,000 = $200,000.\n\nAnswer: $60,000 of gain on an amended 2026 return.\n\nUnder §1033, gain is always taxed in the year it was realized. A later shortfall reaches back to that year.",
+      "followups": [
+        "What if the flood had been a condemnation instead?",
+        "What if the replacement had cost exactly $500,000?",
+        "When does the new warehouse's holding period begin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00659.mcq-explain-choices": 2,
+    "MCQ-TCP-00659.mcq-concept": 2,
+    "MCQ-TCP-00659.mcq-steps": 2
+  }
+}

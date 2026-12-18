@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00802",
+  "hash": "043be017fa4e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00802.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the tests of controls and their results. A SOC 3® report covers the same system and criteria as the SOC 2® report but is written for general use, so it leaves out the detail that makes a SOC 2® report a restricted-use document, starting with the tests and results.\n\n**Management's written assertion about the controls.** Both reports include it. In a SOC 3® report, the assertion is a single statement that the controls were effective throughout the period, without the detail of a SOC 2® assertion.\n\n**The service auditor's opinion on the controls.** Both reports contain an opinion; without one, a SOC 3® report would give users no assurance at all. The SOC 3® opinion addresses whether the controls were effective, without the detail of a SOC 2® report.\n\n**A description of the boundaries of the system.** A SOC 3® report includes a brief description of the system and its boundaries, so readers know what the opinion is about. What it leaves out is the detailed description of a SOC 2® report, with its CUECs and subservice organization details.\n\n**The tests of controls and their results.** This is the answer. A SOC 2® Type 2 report describes each test of controls and its results, including any exceptions. Reading those entries well takes knowledge of the system, internal control, and the criteria, which is one reason a SOC 2® report is restricted to specified parties. A SOC 3® report, meant to be posted on a website for anyone to read, leaves them out.\n\nThe choice about boundaries is the one most likely to mislead, because \"description\" sounds like SOC 2® detail. A SOC 3® report keeps a brief description; it drops the detailed one.",
+      "followups": [
+        "Who is a SOC 3® report written for?",
+        "Does a SOC 3® report list the CUECs?",
+        "Why would Polar want both reports?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00802.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a SOC 3® report differs from a SOC 2® report on the same system.\n\nThe idea: a SOC 2® report is detailed enough that it is only meaningful to readers with knowledge of the service, the system, internal control, and the criteria, so its use is restricted. Readers without that background, such as investors or the general public, want only the bottom line. A SOC 3® report gives them that bottom line in a general-use form.\n\nThe rule: a SOC 3® report covers the same system and criteria as a SOC 2® report, but it is much shorter. It contains the service auditor's opinion, management's assertion, and a brief description of the system and its boundaries. It leaves out the detailed description of the system and the service auditor's description of tests of controls and results.\n\n| Element | SOC 2® Type 2 | SOC 3® |\n|---|---|---|\n| Service auditor's opinion | Yes | Yes |\n| Management's assertion | Yes | Yes, as a single statement |\n| Description of the system | Detailed, including CUECs and subservice organizations | Brief, with the system's boundaries |\n| Tests of controls and results | Yes | No |\n| Use | Restricted to specified parties | General use |\n\nPolar receives both reports from Honeycomb & Hollow on the same system for the same period. Three of the elements in the choices appear in both, in fuller or shorter form. Only the tests of controls and their results appear in the SOC 2® Type 2 report and not in the SOC 3® report. See [The Service Auditor's Report](/isc/soc-engagements/reporting-on-soc-engagements#the-service-auditors-report).",
+      "followups": [
+        "Where can Polar post its SOC 3® report?",
+        "Why is a SOC 2® report restricted in the first place?",
+        "What would a Type 1 SOC 2® report leave out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00802.mcq-explain-choices": 1,
+    "MCQ-ISC-00802.mcq-concept": 1,
+    "MCQ-ISC-00802.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01180",
+  "hash": "72793062bdf1",
+  "answers": [
+    {
+      "id": "MCQ-REG-01180.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,630. SE tax is figured per person on the combined results of all of the person's businesses, including a general partner's distributive share of partnership income, so the repair shop's loss offsets the partnership income.\n\n**$7,630.** This is the answer. Cole's net profit from all of his businesses is $72,000 - $18,000 = $54,000. Net earnings from self-employment are $54,000 × 92.35% = $49,869, all below the wage base, so the full 15.3% applies: $49,869 × 15.3% = $7,630.\n\n**$8,195.** This adds the $4,000 of dividends: ($54,000 + $4,000) × 92.35% × 15.3% = $8,195. Dividends are investment income. They are never self-employment income.\n\n**$8,262.** This skips the 92.35% factor and applies 15.3% to the full $54,000. SE tax is always computed on 92.35% of net earnings from self-employment.\n\n**$10,173.** This ignores the $18,000 loss and taxes only the partnership income: $72,000 × 92.35% × 15.3% = $10,173. A taxpayer with more than one business adds up the profit or loss of each, and a general partner's share of partnership income is one of them, so the loss reduces the earnings subject to SE tax.\n\nHalf of the $7,630, or $3,815, is Cole's adjustment to income on Schedule 1.",
+      "followups": [
+        "What if Cole also earned $150,000 of wages?",
+        "Could a spouse's business loss reduce Cole's SE tax?",
+        "What if the shop's loss were larger than the partnership income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01180.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how SE tax works for someone with more than one business. The idea is that SE tax belongs to the person, not to each business. It pays for one worker's Social Security and Medicare coverage, so it is measured on everything that worker earns from self-employment.\n\nThe rule: a taxpayer who runs more than one business adds up the net profit or loss of each, including a general partner's distributive share of partnership income or loss, and applies the 92.35% factor and the rates (12.4% up to the wage base, 2.9% on all of it) to the combined total. A loss from one business therefore reduces the SE tax on another. Investment income, such as dividends, is left out.\n\nFor Cole:\n\n- The partnership income of $72,000 less the repair shop's $18,000 loss gives $54,000.\n- $54,000 × 92.35% = $49,869 of net earnings.\n- With no wages, all of it is under the wage base: $49,869 × 15.3% = $7,630.\n\nThe combining rule stops at the individual. Spouses each file their own Schedule SE, even on a joint return, so one spouse's loss never reduces the other's SE tax. The chapter covers both cases in [Several Businesses and Self-Employed Spouses](/reg/taxation-of-individuals/other-individual-taxes#several-businesses-and-self-employed-spouses).",
+      "followups": [
+        "Does the $400 minimum apply to each business separately?",
+        "Why can't a spouse's business loss reduce my SE tax?",
+        "How does a spouse's loss affect a joint return's AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01180.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the self-employment income.** The general partner's share of $72,000 and the Schedule C loss of $18,000 count; the $4,000 of dividends does not.\n2. **Combine the businesses.** $72,000 - $18,000 = $54,000.\n3. **Apply the 92.35% factor.** $54,000 × 92.35% = $49,869.\n4. **Check the wage base.** Cole has no wages, and $49,869 is below $184,500, so the full 15.3% applies.\n5. **Compute SE tax.** $49,869 × 15.3% = $7,629.96, or $7,630.\n\nCole's SE tax is $7,630. On the exam, net all of one person's business results first, then apply 92.35%, then the rates.",
+      "followups": [
+        "What is Cole's deduction for half of SE tax?",
+        "What if Cole had $160,000 of wages too?",
+        "What if the shop's loss were $72,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01180.mcq-explain-choices": 1,
+    "MCQ-REG-01180.mcq-concept": 1,
+    "MCQ-REG-01180.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00182",
+  "hash": "c2c9174764bf",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00182.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is market share variance. The CFO wants only the part of the shortfall that came from losing customers to competitors, and the market share variance isolates the change in Polar's share of the market that actually existed.\n\n**Market size variance.** This measures the effect of the whole market shrinking, at Polar's budgeted share. That part of the shortfall came from fewer buyers overall, not from competitors.\n\n**Sales quantity variance.** This combines both causes of selling fewer units: the smaller market and any loss of share. It is the total the CFO wants to split, not the part that answers the question.\n\n**Market share variance.** This is the answer. It is (actual share - budgeted share) × actual market units × budgeted average contribution margin per unit. Holding the market at its actual size leaves only the change in share, which is customers won from or lost to competitors.\n\n**Sales mix variance.** This measures a shift in the proportions of products sold, not units lost to competitors. Polar's shortfall is in the number of units, so the mix variance does not address it.\n\nName the driver the question is about, then pick the variance that isolates it: competitors means share.",
+      "followups": [
+        "How is the market share variance computed?",
+        "Who controls the market size variance?",
+        "Can market share be favorable while quantity is unfavorable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00182.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the chapter's analysis method, choosing the variance that answers a manager's question, applied to the layers of sales variances.\n\nSales variances nest inside one another, and each split isolates one cause:\n\n| Variance | Isolates |\n|---|---|\n| Sales volume | Selling a different number of units, at budgeted margins |\n| Sales mix (part of volume) | Selling a different proportion of products |\n| Sales quantity (part of volume) | Selling more or fewer units in total, at the budgeted mix |\n| Market size (part of quantity) | The whole market growing or shrinking, at the budgeted share |\n| Market share (part of quantity) | Winning or losing share of the actual market |\n\nThe method is to name the driver the question is about, then choose the variance that isolates it and holds everything else at budget. Polar's shortfall in units is the sales quantity variance. The market shrank, so part of the shortfall would have happened even if Polar had kept every customer; that part is the market size variance. The CFO asks about losing customers to competitors, which is a loss of share. The market share variance, (actual share - budgeted share) × actual market units × budgeted average CM per unit, isolates exactly that. See [Market Size and Market Share Variances](/bar/business-analysis-historical/mix-yield-and-sales-variances#market-size-and-market-share-variances).",
+      "followups": [
+        "How would I compute the market size variance?",
+        "Which of these variances can management control most?",
+        "What if the shortfall came from a shift in product mix?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00182.mcq-explain-choices": 1,
+    "MCQ-BAR-00182.mcq-concept": 1,
+    "MCQ-BAR-00182.mcq-remember": 1
+  }
+}

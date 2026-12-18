@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01606",
+  "hash": "fca05b52449b",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01606.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $59,000. The allowance rollforward ties the year together: beginning allowance plus credit loss expense, less write-offs, plus recoveries, equals ending allowance. With every other figure known, the write-offs are what make it balance.\n\n**$47,000.** This subtracts the $6,000 of recoveries, treating them like write-offs: $70,000 + $58,000 - $6,000 - $75,000. A recovery reinstates an account written off earlier and puts the amount back into the allowance, so it adds to the allowance.\n\n**$53,000.** This leaves the recoveries out: $70,000 + $58,000 - $75,000. Because recoveries added $6,000 to the allowance, write-offs had to be $6,000 larger to bring it down to $75,000.\n\n**$58,000.** This assumes write-offs equal credit loss expense, which is how the direct write-off method works. Under the allowance method, expense is whatever amount brings the allowance to management's estimate of expected credit losses, and it need not equal the year's write-offs.\n\n**$59,000.** This is the answer: $70,000 + $58,000 + $6,000 - $75,000. Check it: $70,000 + $58,000 - $59,000 + $6,000 = $75,000.\n\nThe $1,240,000 of gross receivables does not enter the calculation. It matters for evaluating management's estimate, which the auditor has already accepted, but not for the rollforward.",
+      "followups": [
+        "What if recoveries were recorded as other income?",
+        "How does the auditor test the ending allowance?",
+        "Why does a write-off not change net receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01606.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the allowance rollforward. In plain English, the allowance starts the year at one balance, goes up with credit loss expense and recoveries, goes down with write-offs, and must end at management's estimate. If the auditor knows all but one piece, the missing piece follows.\n\nThe rule: beginning allowance + credit loss expense - write-offs + recoveries = ending allowance. A write-off removes an uncollectible account from both receivables and the allowance. A recovery, cash later collected on an account already written off, reinstates the account and puts the amount back into the allowance. The auditor agrees the beginning balance to last year's audited statements, vouches a sample of write-offs to their approval and to evidence that collection efforts failed, traces recoveries to the cash receipts records, evaluates the ending balance as an accounting estimate, and recalculates the expense. Anything that does not reconcile, such as write-offs charged directly to expense or recoveries recorded as income, shows up as a difference.\n\nApplied to Kodiak: $70,000 + $58,000 - write-offs + $6,000 = $75,000, so write-offs are $59,000. The auditor would expect the approved write-off records to support that total, and any gap needs an explanation.\n\nSee [Rolling the Allowance Forward](/aud/auditing-specific-accounts-and-transactions/auditing-receivables-and-revenue#rolling-the-allowance-forward).",
+      "followups": [
+        "Who should approve write-offs of customer accounts?",
+        "What can an expense that will not reconcile reveal?",
+        "How is the ending allowance evaluated as an estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01606.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the rollforward.** Beginning allowance + credit loss expense - write-offs + recoveries = ending allowance.\n2. **Fill in what you know.** $70,000 + $58,000 - write-offs + $6,000 = $75,000.\n3. **Add the known increases.** $70,000 + $58,000 + $6,000 = $134,000.\n4. **Solve for write-offs.** $134,000 - $75,000 = $59,000.\n5. **Check it.** $70,000 + $58,000 - $59,000 + $6,000 = $75,000.\n6. **Set aside what does not belong.** Gross receivables of $1,240,000 bear on the estimate, not on the rollforward.\n\nWrite-offs are $59,000. On the exam, write out the rollforward first, with recoveries as an addition, and solve for the one unknown.",
+      "followups": [
+        "What if Kodiak had recorded no recoveries?",
+        "How should the auditor test the recoveries?",
+        "What evidence supports an approved write-off?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01606.mcq-explain-choices": 1,
+    "MCQ-AUD-01606.mcq-concept": 1,
+    "MCQ-AUD-01606.mcq-steps": 1
+  }
+}

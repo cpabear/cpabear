@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01351",
+  "hash": "a81e26a0b382",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01351.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is valuation or allocation. Reviewing the aging and the collections after year-end, and comparing them with the allowance, tests whether receivables are stated at the amount Grizzly expects to collect.\n\n**Existence or occurrence.** Existence asks whether the recorded receivables are real amounts that customers owe. This procedure targets past-due accounts and compares their later collection with the allowance. The question it answers is how much will be collected, not whether the debts are real.\n\n**Completeness.** Completeness asks whether all amounts owed have been recorded. A completeness test would start from evidence outside the receivables listing, such as shipping documents, and trace it in. This procedure starts from recorded past-due balances.\n\n**Valuation or allocation.** This is the answer. Receivables are stated at the amount expected to be collected, after the allowance for credit losses. The aging shows which accounts are old, the later collections show which of them paid, and comparing the results with the $90,000 allowance tests whether it is adequate.\n\n**Rights and obligations.** Rights and obligations asks whether Grizzly owns its receivables or has sold or pledged them. Collectibility is a separate question.\n\nThe stem asks for the PCAOB grouping because Grizzly is an issuer. Under AICPA standards, the same assertion is called accuracy, valuation, and allocation.",
+      "followups": [
+        "Which procedure mainly tests existence of receivables?",
+        "How would the auditor test completeness of receivables?",
+        "How do the PCAOB and AICPA assertion groupings differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01351.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the valuation assertion and how a procedure maps to it.\n\nThe idea: a balance can be real, complete, and owned and still be overstated. Receivables are worth only what the company will collect, so the auditor tests whether the allowance for credit losses brings them down to that amount.\n\nThe rule: PCAOB standards (AS 1105) group the assertions into five: existence or occurrence, completeness, valuation or allocation, rights and obligations, and presentation and disclosure. AICPA standards under AU-C 315 use a longer list, where the same idea is accuracy, valuation, and allocation. For receivables, valuation means stating them at the amount expected to be collected, after the allowance.\n\nThe chapter's exam tip ties common procedures to assertions: confirming receivables mainly tests existence, searching for unrecorded liabilities mainly tests completeness of payables, and reviewing the aging and subsequent collections tests valuation.\n\nApplied to Grizzly: the auditor reviews the aging, checks which accounts more than 90 days past due were collected in January and February, and compares the results with the $90,000 allowance. That tells the auditor whether the $2,400,000 net balance will be collected, a valuation question.\n\nSee [Financial Statement Assertions](/aud/audit-planning-and-risk-assessment/planning-the-audit#financial-statement-assertions).",
+      "followups": [
+        "What does vouching test compared with tracing?",
+        "Which assertion does a receivables confirmation mainly test?",
+        "How does rights and obligations apply to pledged receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01351.mcq-explain-choices": 1,
+    "MCQ-AUD-01351.mcq-concept": 1
+  }
+}

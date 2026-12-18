@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01333",
+  "hash": "4dce3ab283ef",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01333.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $64,000; ($14,000). The noncontrolling interest takes its share of a subsidiary's adjusted loss just as it takes its share of income, even when the loss drives its balance below zero.\n\n**$50,000; $0.** This stops charging losses to the noncontrolling interest once its balance reaches zero and charges the rest of its share to Bear. Losses are attributed to the noncontrolling interest in full, so a deficit balance is possible.\n\n**$56,000; ($6,000).** This subtracts the $16,000 of depreciation from Polar's loss: 25% × ($240,000 - $16,000). The depreciation of the acquisition-date fair value adjustments is an extra expense of the group, so it makes the loss larger, not smaller.\n\n**$60,000; ($10,000).** This takes 25% of Polar's reported $240,000 loss and leaves out the $16,000 of depreciation on the fair value adjustments. The noncontrolling interest's share is based on Polar's loss after that depreciation.\n\n**$64,000; ($14,000).** This is the answer. Polar's adjusted loss is $240,000 + $16,000 = $256,000; the noncontrolling interest's 25% share is $64,000, and its balance falls from $50,000 to a deficit of $14,000.\n\nBear's $900,000 of income from its own operations belongs to Bear alone and does not affect the noncontrolling interest. The deficit balance is still reported within equity.",
+      "followups": [
+        "Where does a negative noncontrolling interest appear on the balance sheet?",
+        "What is consolidated net income for Year 2?",
+        "How would dividends to noncontrolling shareholders change the balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01333.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how losses are attributed to the noncontrolling interest.\n\nThe idea: the noncontrolling shareholders own 25% of Polar, so they bear 25% of Polar's results, good or bad. Their balance in equity is a running total of their share of what Polar has earned, less what it has paid them, and a run of losses can push it below zero.\n\nThe rule: the noncontrolling interest's share is its percentage of the subsidiary's net income or loss, adjusted for depreciation and amortization of the acquisition-date fair value adjustments and for unrealized profits on upstream sales. Its balance grows by its share of income and shrinks by its share of losses and by dividends paid to the noncontrolling shareholders. Losses are attributed this way even if they drive the balance below zero.\n\nApplied here: Polar's adjusted loss is $240,000 + $16,000 = $256,000. The noncontrolling interest's share is 25% × $256,000 = $64,000. Its balance goes from $50,000 to $50,000 - $64,000 = ($14,000), a deficit reported within equity.\n\nSee [Noncontrolling Interest in Net Income](/far/special-topics-and-transactions/consolidated-financial-statements#noncontrolling-interest-in-net-income).",
+      "followups": [
+        "How would an upstream sale change the noncontrolling interest's loss?",
+        "What if Polar had paid dividends during Year 2?",
+        "How is net income attributable to Bear computed here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01333.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Adjust Polar's result.** Add the fair value depreciation to the loss: $240,000 + $16,000 = $256,000.\n2. **Compute the noncontrolling interest's share.** 25% × $256,000 = $64,000 of net loss.\n3. **Roll the balance forward.** $50,000 - $64,000 = ($14,000). With no dividends, nothing else changes it.\n4. **Do not stop at zero.** The deficit stands, because losses are attributed in full.\n5. **Set aside Bear's income.** The $900,000 is Bear's own.\n\nThe answer is $64,000; ($14,000). On the exam, treat a loss exactly like income with a minus sign: same adjustments, same percentage, no floor at zero.",
+      "followups": [
+        "What is the net income attributable to Bear for Year 2?",
+        "What if Polar paid $20,000 of dividends?",
+        "How does an upstream sale change the computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01333.mcq-explain-choices": 1,
+    "MCQ-FAR-01333.mcq-concept": 1,
+    "MCQ-FAR-01333.mcq-steps": 1
+  }
+}

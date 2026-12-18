@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00261",
+  "hash": "f60786fa2692",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00261.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Tundra Supply and Fjord Tools. With the dashes removed, Tundra Supply's number has 8 characters and Fjord Tools' has 10, counting the space; Cub Consulting's NULL is not returned.\n\n**Tundra Supply only.** This assumes `REPLACE` also removed the space in Fjord Tools' number. `REPLACE(TaxID, '-', '')` replaces only the dash, so `36 7654321` keeps its space and is 10 characters long.\n\n**Tundra Supply and Fjord Tools.** This is the answer. After `REPLACE`, the lengths are 9 for Arctic Paper (361234567), 9 for Glacier Freight (no dash to remove), 8 for Tundra Supply (36555001, a digit short), and 10 for Fjord Tools (the space counts). Only 8 and 10 differ from 9.\n\n**Arctic Paper and Fjord Tools.** This measures the numbers without removing the dash: Arctic Paper's `36-1234567` is 10 characters, and Tundra Supply's `36-555001` is 9. `REPLACE` runs first, inside `LENGTH`.\n\n**Tundra Supply, Fjord Tools, and Cub Consulting.** This counts the missing TIN as malformed. The length of NULL is NULL, and NULL is not known to differ from 9, so the condition is unknown and Cub Consulting is not returned.\n\nThe vendor with no TIN at all is a bigger gap than a malformed one, and adding `OR TaxID IS NULL` catches it.",
+      "followups": [
+        "How would I also catch Cub Consulting?",
+        "How could the test reject the space in Fjord's number?",
+        "Why does Glacier Freight pass without a dash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00261.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a data-quality query built from string functions, and the NULL gap it leaves.\n\nA U.S. taxpayer identification number has nine digits. To test that, the query strips the dashes with `REPLACE(TaxID, '-', '')` and counts what is left with `LENGTH`. Functions work from the inside out, and each does only what it names: this `REPLACE` removes dashes and nothing else.\n\n| Vendor | TaxID | After `REPLACE` | `LENGTH` | `<> 9` |\n|---|---|---|---:|---|\n| Arctic Paper | 36-1234567 | 361234567 | 9 | False |\n| Glacier Freight | 361234568 | 361234568 | 9 | False |\n| Tundra Supply | 36-555001 | 36555001 | 8 | True |\n| Fjord Tools | 36 7654321 | 36 7654321 | 10 | True |\n| Cub Consulting | NULL | NULL | NULL | Unknown |\n\n`WHERE` keeps only rows whose condition is true, so the query returns Tundra Supply and Fjord Tools. Cub Consulting, with no TIN at all, slips through, because a function applied to NULL returns NULL. The chapter's version of this query adds `OR TaxID IS NULL` for exactly that reason, and a stricter test would also remove spaces or check that every remaining character is a digit. See [String Functions](/isc/data-management/sql-joins-and-query-review#string-functions).",
+      "followups": [
+        "Why does a function applied to NULL return NULL?",
+        "What does the chapter's Vendors version of this query return?",
+        "Is a nine-character TIN always a valid one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00261.mcq-explain-choices": 1,
+    "MCQ-ISC-00261.mcq-concept": 1,
+    "MCQ-ISC-00261.mcq-remember": 1
+  }
+}

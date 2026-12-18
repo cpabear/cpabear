@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00925",
+  "hash": "7250d65f6181",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00925.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $411,600. Correct the gross balance first, then compute the allowance on the corrected figure.\n\n**$403,760.** This applies the 2% rate to the ledger as it stands: $412,000 - 2% × $412,000 = $412,000 - $8,240 = $403,760. The ledger must first be corrected for the credit memo, the unsupported entry, and the missing sale.\n\n**$411,600.** This is the answer. Corrected receivables are $412,000 - $5,000 - $8,000 + $21,000 = $420,000. The allowance is 2% × $420,000 = $8,400, so net receivables are $420,000 - $8,400 = $411,600.\n\n**$417,000.** This corrects receivables but leaves the allowance at its unadjusted $3,000: $420,000 - $3,000. The allowance must be raised to its required balance, 2% of the corrected receivables.\n\n**$419,440.** This leaves the unsupported $8,000 entry in receivables: $428,000 - 2% × $428,000 = $428,000 - $8,560 = $419,440. An entry with no invoice or other support is reversed; it is not a receivable.\n\nThe $3,000 credit balance before adjustment affects credit loss expense, not the reported allowance: the expense is $8,400 - $3,000 = $5,400.",
+      "followups": [
+        "What entries correct the three errors?",
+        "What credit loss expense does Panda report for Year 2?",
+        "What if the unsupported entry turned out to be valid?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00925.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three of the chapter's ideas: classify each difference, correct the ledger where it is wrong, and carry the corrections downstream into the allowance.\n\nEach error is in the general ledger, so each needs an entry:\n\n| Item | Kind of difference | Effect on receivables |\n|---|---|---|\n| Approved credit memo that failed to post | Ledger error | -$5,000 |\n| Manual entry with no support | Ledger error, reversed | -$8,000 |\n| Sale shipped FOB shipping point December 30, recorded in January | Timing difference, cutoff wrong | +$21,000 |\n\nThe credit memo was approved, so the customer is entitled to it. The manual entry has no invoice behind it, so the receivable and the revenue it created are reversed. The sale shipped FOB shipping point, so control passed in Year 2, and the receivable belongs at December 31.\n\nCorrected gross receivables are $412,000 - $5,000 - $8,000 + $21,000 = $420,000.\n\nThen comes the downstream step. The required allowance is computed on the corrected balance: 2% × $420,000 = $8,400. The allowance's $3,000 credit balance before adjustment only tells Panda how much expense to record, $8,400 - $3,000 = $5,400. The reported allowance is the required $8,400, so net receivables are $420,000 - $8,400 = $411,600. See [Corrected Schedules and Entries](/far/accounting-basics/reconciliations-and-rollforwards#corrected-schedules-and-entries).",
+      "followups": [
+        "Why does the credit memo go to sales returns and allowances?",
+        "Would the subledger need any of these corrections?",
+        "How did the reviewer find the unrecorded sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00925.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Correct for the credit memo.** It was approved but never posted to the ledger: $412,000 - $5,000 = $407,000.\n2. **Reverse the unsupported entry.** No invoice or other support, so it is not a receivable: $407,000 - $8,000 = $399,000.\n3. **Add the unrecorded sale.** It shipped FOB shipping point on December 30, so it belongs in Year 2: $399,000 + $21,000 = $420,000.\n4. **Compute the required allowance.** 2% × $420,000 = $8,400.\n5. **Compute net receivables.** $420,000 - $8,400 = $411,600.\n\nThe $3,000 credit balance before adjustment does not enter the net figure. It only sets credit loss expense: $8,400 - $3,000 = $5,400.\n\nOn the exam, finish the gross balance before you apply a rate, and report the required allowance, not the balance before adjustment.",
+      "followups": [
+        "What if the sale had shipped FOB destination?",
+        "What is the journal entry for the allowance?",
+        "What if the allowance began with a debit balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00925.mcq-explain-choices": 1,
+    "MCQ-FAR-00925.mcq-concept": 1,
+    "MCQ-FAR-00925.mcq-steps": 1
+  }
+}

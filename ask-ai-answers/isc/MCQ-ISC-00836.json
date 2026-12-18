@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00836",
+  "hash": "9cb07f8a0fa1",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00836.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is links between related records. An electronic audit trail exists only if the system keeps four elements, and Bear's system keeps three of them but does not tie its invoices to the shipments they bill.\n\n**Unique identifiers for each transaction.** Bear's system already assigns a unique number to every document. Unique numbers identify each record, but they connect records only when related records carry each other's numbers, which Bear's invoices do not.\n\n**User IDs and timestamps on each entry.** Bear records who entered and approved each item and when. That answers who acted, but the auditor's problem is which shipment an invoice bills, and a user ID cannot answer that.\n\n**Links between related records.** This is the answer. For one sale, the audit trail should connect the sales order, the shipping document, the invoice, and the journal entry. Because Bear's invoices come from an uploaded spreadsheet and carry no sales order or shipping document number, the chain breaks between revenue and shipments. The auditor cannot tell whether each invoice bills a real shipment, or whether any shipment went unbilled.\n\n**Logs of changes made after entry.** Bear logs changes and blocks edits to posted entries, which protects records from alteration after the fact. Protected records are still unconnected records.\n\n| Element | Bear has it? |\n|---|---|\n| Unique identifier for each transaction | Yes |\n| Who entered and approved it, and when | Yes |\n| Links between related records | No |\n| Logs of changes after entry | Yes |",
+      "followups": [
+        "How should Bear correct a posted entry with an error?",
+        "Why must change logs be protected from alteration?",
+        "What did the audit trail look like in a paper system?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00836.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an audit trail needs in an electronic system. An audit trail lets anyone trace a reported amount back to the transactions behind it, and a transaction forward to where it was recorded and reported. In a paper system the trail was physical: source documents, journals, and ledgers. In an AIS it is electronic, and it exists only if the system is built to keep it.\n\nThe chapter names four elements:\n\n1. A unique identifier for each transaction, such as a document number the system assigns.\n2. A record of who entered and approved it and when, through user IDs and timestamps.\n3. Links between related records, such as the sales order, shipping document, invoice, and journal entry for one sale.\n4. Logs of any changes to data after entry.\n\nBear's ERP system has the first, second, and fourth. Its weak point is billing: invoices are created from a spreadsheet the clerk uploads, so they carry no sales order or shipping document number. Without that link, an auditor tracing revenue back to shipments, or shipments forward to invoices, hits a dead end. The gap closes when each invoice carries the number of the shipping document it bills.\n\nSee [The Audit Trail](/isc/information-systems/enterprise-and-accounting-information-systems#the-audit-trail).",
+      "followups": [
+        "Why should posted entries never be deleted?",
+        "How long should transaction logs be kept?",
+        "What design choice most often breaks the audit trail?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00836.mcq-explain-choices": 1,
+    "MCQ-ISC-00836.mcq-concept": 1
+  }
+}

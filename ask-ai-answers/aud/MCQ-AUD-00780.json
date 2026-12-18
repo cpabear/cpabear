@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00780",
+  "hash": "50a0270e0bbe",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00780.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that it asks the lawyer to confirm that it will advise Panda when one needs disclosure. The letter does not ask the lawyer to reveal unasserted claims that management has not listed. Instead, the lawyer confirms the client's understanding that whenever the lawyer concludes an unasserted claim requires disclosure, the lawyer will advise the client and consult with it about the disclosure.\n\n**Asks the lawyer to list each claim and estimate the loss.** Listing unasserted claims for the auditor could breach client confidentiality and invite a claim that no one has made yet. Lawyers will not do it, and the letter does not ask.\n\n**Asks the lawyer to confirm it will advise Panda when one needs disclosure.** This is the answer. The confirmation gives the auditor comfort that an unlisted claim needing disclosure would come to management's attention, without the lawyer revealing the claim.\n\n**Asks the lawyer to describe such claims to the auditor in confidence.** Telling the auditor, even in confidence, still takes confidential information outside the attorney-client relationship, which is exactly what the standard wording avoids.\n\n**Leaves them out, relying on management's representations.** Management's written representations do cover unasserted claims, but the letter addresses them too, through the lawyer's confirmation. Representations supplement the lawyer's response; they do not replace it.\n\nFor the unasserted claims management does list, the letter asks the lawyer to comment where the lawyer's views differ from management's.",
+      "followups": [
+        "Which unasserted claims does management list in the letter?",
+        "Why could naming an unasserted claim invite it?",
+        "What other items does the inquiry letter request?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00780.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the letter of audit inquiry handles unasserted claims, the claims no one has made yet.\n\nThe tension is confidentiality. The attorney-client privilege belongs to the client, and naming a possible claim to an outsider could breach it and prompt someone to assert the claim. So the letter handles unasserted claims in two layers:\n\n| Unasserted claims | What the letter does |\n|---|---|\n| Listed by management: probable of assertion, with at least a reasonable possibility of an unfavorable outcome if asserted | Asks the lawyer to comment where the lawyer's views differ from management's |\n| Known to the lawyer but not listed | Asks the lawyer to confirm the client's understanding that the lawyer will advise the client, and consult with it, whenever the lawyer concludes an unasserted claim requires disclosure |\n\nThe second layer never asks the lawyer to name a claim, to the auditor or to anyone else. What it gives the auditor is comfort that a claim needing disclosure would reach management, the party responsible for the disclosure.\n\nFor Panda, the unlisted claims are covered by that confirmation, so the letter asks the lawyer to confirm that it will advise Panda when one needs disclosure. See [What the Letter Contains](/aud/auditing-specific-accounts-and-transactions/litigation-claims-and-assessments#what-the-letter-contains).",
+      "followups": [
+        "When does an unasserted claim require disclosure?",
+        "How does the letter treat pending litigation differently?",
+        "What date should the lawyer's response be effective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00780.mcq-explain-choices": 1,
+    "MCQ-AUD-00780.mcq-concept": 1,
+    "MCQ-AUD-00780.mcq-remember": 1
+  }
+}

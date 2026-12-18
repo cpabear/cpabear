@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01069",
+  "hash": "435106a8ce1b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01069.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. The disclosure covers only restrictions the city created itself, through ordinances that impose a revenue and legally require it to be used for a purpose: the hotel tax ($300,000) and the 911 fee ($200,000).\n\n**$500,000.** This is the answer: $300,000 + $200,000 = $500,000. Both come from the city's own enabling legislation. The other three sources are restricted net position too, but they are restrictions imposed by others.\n\n**$900,000.** This adds the $400,000 debt service reserve: $500,000 + $400,000 = $900,000. A bond covenant is a restriction imposed by creditors, an external party, not by the city's own legislation.\n\n**$1,000,000.** This adds the $500,000 motor fuel tax: $500,000 + $500,000 = $1,000,000. That restriction comes from state law, the law of another government. It is restricted net position, but it is not the city's enabling legislation.\n\n**$2,200,000.** This is total restricted net position: $800,000 + $500,000 + $300,000 + $200,000 + $400,000 = $2,200,000. The disclosure is narrower: it covers only the portion restricted by the government's own enabling legislation.",
+      "followups": [
+        "Why does GASB single out enabling legislation for disclosure?",
+        "What if the state law had been a city ordinance?",
+        "Is the debt service reserve restricted net position at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01069.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the note disclosure for net position restricted by enabling legislation.\n\nThe idea: most restrictions come from someone outside the government, such as a grantor, a creditor, or another government's law. Enabling legislation is the one way a government can restrict resources by its own action. Because the restriction is self-made, readers are told how much of net position it covers.\n\nThe rule: enabling legislation authorizes the government to levy or charge for resources and requires that they be used only for the purposes it names, and that requirement must be legally enforceable by an external party. GASB 46 requires the notes to disclose the portion of total net position restricted by enabling legislation. Restrictions imposed by others are left out of that amount.\n\n| Source | Who imposed the restriction | In the disclosure? |\n|---|---|---|\n| Federal highway grant, $800,000 | Grantor | No |\n| Motor fuel tax, $500,000 | The state, another government | No |\n| Hotel tax, $300,000 | The city's own ordinance | Yes |\n| 911 fee, $200,000 | The city's own ordinance | Yes |\n| Debt service reserve, $400,000 | Creditors, by covenant | No |\n\nAll five, $2,200,000 in total, are restricted net position. Only the two the city created, $300,000 + $200,000 = $500,000, make up the disclosure. See [Restrictions From Enabling Legislation](/bar/governmental-transactions-and-items/net-position-and-components#restrictions-from-enabling-legislation).",
+      "followups": [
+        "What makes a restriction legally enforceable?",
+        "What if the city spent hotel tax money on something else?",
+        "Can a council resolution count as enabling legislation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01069.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the starting total.** Every source is restricted net position, with no related liabilities: $800,000 + $500,000 + $300,000 + $200,000 + $400,000 = $2,200,000.\n2. **Ask who imposed each restriction.** Grantor: an external party. State law: another government. Hotel tax ordinance: the city. 911 fee ordinance: the city. Bond covenant: creditors.\n3. **Keep only the city's own legislation.** The hotel tax and the 911 fee.\n4. **Add them.** $300,000 + $200,000 = $500,000.\n\nThe answer is $500,000.\n\nOn the exam, watch whose law it is. \"State law requires the city\" is another government's restriction, while \"the city ordinance levying it\" is enabling legislation.",
+      "followups": [
+        "What if the 911 fee restriction were found unenforceable?",
+        "How would a related liability change these amounts?",
+        "Is a grantor's restriction ever part of this disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01069.mcq-explain-choices": 1,
+    "MCQ-BAR-01069.mcq-concept": 1,
+    "MCQ-BAR-01069.mcq-steps": 1
+  }
+}

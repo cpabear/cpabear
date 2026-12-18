@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00025",
+  "hash": "03659f8257ac",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00025.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to take it to the controller's superiors, such as the CFO. She has already concluded that the controller's position would materially misstate the statements and has discussed it with the controller. The next step under the subordination of judgment interpretation is to take the matter to higher levels in the organization.\n\n**Resign now, so that she is not tied to the misstatement.** Whether to continue with the employer is something she considers at the last step, only if the matter is still unresolved after she has taken it to higher levels. Resigning now skips that step.\n\n**Report the matter at once to Kodiak's external auditor.** Communicating with third parties, such as regulators or the external accountant, is also part of the last step, considered only after escalation within the company fails.\n\n**Take it to the controller's superiors, such as the CFO.** This is the answer. When a discussion with the supervisor does not resolve a material misrepresentation, the member takes the matter to the appropriate higher levels, such as the supervisor's superior, senior management, or those charged with governance.\n\n**Accept the decision, since the controller is her direct supervisor.** Going along with accounting she believes is materially misleading would subordinate her judgment, which the Integrity and Objectivity Rule forbids. Being her supervisor does not make the controller's position acceptable.\n\nThe $5,000,000 of pretax income is there to support her conclusion: the $600,000 write-down is $600,000 ÷ $5,000,000 = 12% of pretax income. The question, though, turns on where she is in the sequence, not on the amount.",
+      "followups": [
+        "What should she consider if the CFO also refuses?",
+        "Should she document her concerns at this stage?",
+        "What if the controller's approach were an acceptable alternative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00025.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the subordination of judgment interpretation, which applies the Integrity and Objectivity Rule to members in business. A member who goes along with a supervisor's accounting that the member believes is materially wrong has subordinated his or her judgment, which the rule forbids. But the interpretation does not ask her to resign or go outside the company at the first disagreement. It sets out a sequence:\n\n1. **Consider** whether the supervisor's position is an acceptable alternative that does not materially misrepresent the facts. If it is, nothing further is required.\n2. **Discuss** the concerns with the supervisor, if the position would result in a material misrepresentation.\n3. **Escalate** to the appropriate higher levels, such as the supervisor's superior, senior management, or those charged with governance, if the difference is not resolved.\n4. **If it is still unresolved, consider** documenting the matter, whether to continue the relationship with the employer, whether there is any responsibility to communicate with third parties such as regulators or the external accountant, and whether to consult legal counsel.\n\nThe assistant controller at Kodiak has done the first two steps. She concluded that leaving the $600,000 write-down unrecorded would materially misstate the statements (it is 12% of the $5,000,000 of pretax income), and she has explained her concerns to the controller, who refuses. So she is at step 3: take the matter to the controller's superiors, such as the CFO. Resigning and contacting the external auditor belong to step 4. See [Members in Business: Disagreeing With a Supervisor](/aud/ethics-professional-responsibilities-and-general-principles/code-of-professional-conduct#members-in-business-disagreeing-with-a-supervisor).",
+      "followups": [
+        "Who counts as the appropriate higher levels in a company?",
+        "When should she think about consulting legal counsel?",
+        "Why isn't going along with the controller allowed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00025.mcq-explain-choices": 1,
+    "MCQ-AUD-00025.mcq-concept": 1,
+    "MCQ-AUD-00025.mcq-remember": 1
+  }
+}

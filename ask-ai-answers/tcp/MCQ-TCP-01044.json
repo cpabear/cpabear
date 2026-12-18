@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01044",
+  "hash": "4bbfe72d91f7",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01044.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. DNI starts from taxable income before the distribution deduction and adds back the exemption and any net capital loss deducted, because losses allocated to corpus stay out of DNI.\n\n**$31,000.** This subtracts the whole $5,000 loss from the interest less fees: $40,000 - $4,000 - $5,000. Only $3,000 is deductible for 2026, and DNI adds back even that, so the loss does not reduce DNI at all.\n\n**$32,900.** This is taxable income before the distribution deduction: $40,000 - $4,000 - $3,000 - $100. It is the starting point for DNI, not the answer. Two add-backs remain: the $100 exemption and the $3,000 capital loss.\n\n**$33,000.** This adds back the exemption but not the capital loss: $32,900 + $100. A net capital loss allocated to corpus is borne by the corpus, not by the income beneficiaries, so it stays out of DNI.\n\n**$36,000.** This is the answer: $32,900 + $100 + $3,000 = $36,000. It equals the $40,000 of interest less the $4,000 of deductible fees, which do reduce DNI whether they are charged to income or to corpus.\n\n| Step | Amount |\n|---|---:|\n| Taxable income before the distribution deduction | $32,900 |\n| Add: exemption | 100 |\n| Add: net capital loss deducted | 3,000 |\n| DNI | $36,000 |",
+      "followups": [
+        "What happens to the $2,000 of loss carried forward?",
+        "Would a capital gain allocated to corpus also stay out?",
+        "What is the trust's taxable income after the distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01044.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a capital loss enters the computation of distributable net income.\n\nDNI measures the income that is available to the income beneficiaries and can be carried out to them. Capital gains and losses allocated to corpus belong to the corpus, so they stay out of it: a gain allocated to corpus is subtracted, and a net capital loss the trust deducted is added back.\n\nThe rule starts from the trust's taxable income before the distribution deduction, then adds the exemption, adds tax-exempt interest net of its expenses, subtracts capital gains allocated to corpus, and adds any net capital loss deducted. Deductible expenses reduce DNI whether they are charged to income or to corpus.\n\nFor the Kodiak Family Trust, taxable income before the distribution deduction is $40,000 - $4,000 - $3,000 - $100 = $32,900. DNI adds back the $100 exemption and the $3,000 loss, for $36,000: the interest less the fees. The $20,000 distribution is less than DNI, so the trust deducts all of it and is taxed on $12,900.\n\nThe chapter's section on [Distributable Net Income](/tcp/entity-tax-compliance/trusts#distributable-net-income) sets out each step in a table.",
+      "followups": [
+        "Do trustee fees charged to corpus reduce DNI?",
+        "How does tax-exempt interest enter DNI?",
+        "When is a capital gain part of DNI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01044.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Deduct the fees.** $40,000 - $4,000 = $36,000.\n2. **Deduct the allowable capital loss.** Only $3,000 this year: $36,000 - $3,000 = $33,000.\n3. **Deduct the exemption.** Complex trust, $100: taxable income before the distribution deduction is $32,900.\n4. **Add back the exemption.** $32,900 + $100 = $33,000.\n5. **Add back the net capital loss deducted.** It was allocated to corpus: $33,000 + $3,000 = $36,000.\n6. **Check for other adjustments.** There is no tax-exempt interest and no capital gain, so DNI is $36,000.\n\nDNI is $36,000. On the exam, write out the DNI steps in order every time; the add-backs are where points are lost.",
+      "followups": [
+        "How much of the $20,000 does Sam report?",
+        "What is the trust's taxable income for 2026?",
+        "Can the trust use the $2,000 carryover next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01044.mcq-explain-choices": 1,
+    "MCQ-TCP-01044.mcq-concept": 1,
+    "MCQ-TCP-01044.mcq-steps": 1
+  }
+}

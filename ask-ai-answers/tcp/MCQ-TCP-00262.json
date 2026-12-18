@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00262",
+  "hash": "f271355564fc",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00262.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $105,000. Sourcing comes first. Services income is sourced where the work is done, so the $500,000 earned in Canada is foreign-source. Royalties are sourced where the property is used, so the $100,000 from the Mexican payer is U.S.-source. The limitation is $420,000 × $500,000 / $2,000,000 = $105,000, less than the $140,000 of Canadian tax paid.\n\n**$0.** This sources the services income by the customer's location. The customer is in the United States, but services income is sourced where the services are performed, here Canada. Sourced that way, Bear Co. would have no foreign-source income and so no credit at all.\n\n**$105,000.** This is the answer. Only the $500,000 of Canadian services income is foreign-source, and the limitation on it is below the $140,000 paid, so Bear Co. credits $105,000 and carries the other $35,000 back 1 year or forward 10.\n\n**$126,000.** This treats the royalties as foreign-source because the payer is Mexican: $420,000 × $600,000 / $2,000,000. Royalties are sourced where the property is used, and the patent is used only in the United States, so the royalties add nothing to the fraction.\n\n**$140,000.** This credits all of the Canadian tax. The credit cannot exceed the U.S. tax on foreign-source income, which is $105,000 here.\n\nThe facts are built to mislead in two directions: a U.S. customer for foreign work, and a foreign payer for U.S. use. In each case the rule looks past who pays to the one fact that sources the income.",
+      "followups": [
+        "What if the engineers did the work in the United States?",
+        "Where would interest from a Mexican company be sourced?",
+        "What happens to the $35,000 excess credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00262.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the sourcing rules with the foreign tax credit limitation, because the limitation depends on how much income is foreign-source.\n\nThe limitation caps the credit at the U.S. tax on foreign-source income:\n\n$$\\text{FTC limitation} = \\text{U.S. tax before credit} \\times \\frac{\\text{Foreign-source taxable income}}{\\text{Worldwide taxable income}}$$\n\nSo the numerator depends on sourcing, and each kind of income has one fact that decides its source:\n\n| Income | Sourced by | Here | Source |\n|---|---|---|---|\n| Services | Where the services are performed | Canada | Foreign |\n| Royalties | Where the property is used | United States | U.S. |\n| U.S. operations | | United States | U.S. |\n\nForeign-source taxable income is $500,000, a quarter of the $2,000,000 total, so the limitation is a quarter of $420,000: $105,000. Bear Co. paid $140,000, so it credits $105,000 and carries $35,000 back 1 year or forward 10.\n\nGetting sourcing wrong moves the limitation either way. Sourcing the services by the customer would wipe out the credit, and sourcing the royalties by the payer would inflate it. See [Sourcing of Income](/tcp/entity-tax-compliance/c-corporations#sourcing-of-income).",
+      "followups": [
+        "How is purchased inventory sourced?",
+        "How are dividends sourced?",
+        "Why does the limitation depend on foreign-source income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00262.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Source the services income.** Performed in Canada: $500,000 foreign-source.\n2. **Source the royalties.** The patent is used only in the United States: $100,000 U.S.-source, despite the Mexican payer.\n3. **Source the rest.** U.S. operations: $1,400,000 U.S.-source.\n4. **Limitation.** $420,000 × $500,000 / $2,000,000 = $105,000.\n5. **Credit.** The smaller of $140,000 paid and $105,000: $105,000.\n6. **Excess.** $140,000 - $105,000 = $35,000, carried back 1 year or forward 10.\n\nAnswer: $105,000.\n\nWith a flat 21% rate, the limitation is 21% of foreign-source taxable income: 21% × $500,000 = $105,000. On the exam, source every item before building the fraction; the customer's or payer's location is usually the distractor.",
+      "followups": [
+        "What if the patent were used in Mexico?",
+        "What if Canada's tax had been $90,000?",
+        "What is Bear Co.'s U.S. tax after the credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00262.mcq-explain-choices": 1,
+    "MCQ-TCP-00262.mcq-concept": 1,
+    "MCQ-TCP-00262.mcq-steps": 1
+  }
+}

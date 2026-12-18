@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01295",
+  "hash": "ee2dd8ac0637",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01295.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to decline the engagement, since a premise of the audit is missing. An audit rests on the premise that management, not the auditor, is responsible for the financial statements, for the internal control needed to prepare them, and for giving the auditor access to everything relevant. The auditor confirms that management accepts these responsibilities before accepting the engagement.\n\n**Decline the engagement.** This is the answer. Grizzly's CEO accepts responsibility for preparing the statements but not for internal control, so one part of the premise is missing. No law or regulation requires the firm to take the audit, so it should not accept it.\n\n**Take responsibility for Grizzly's internal control.** This tries to fill the gap by having the auditor do management's job. Internal control is management's responsibility, and the premise requires management to accept it. An auditor that takes on a client's internal control is also assuming a management responsibility, which impairs its independence.\n\n**Describe the CEO's refusal in the auditor's report.** Disclosure does not cure the problem. Management's acceptance of its responsibilities is not something to tell readers about afterward; it is a condition the auditor confirms before the engagement begins.\n\n**Qualify the opinion for a limitation on scope.** A modified opinion responds to problems that arise during an audit already accepted, such as missing evidence. Here the problem exists before acceptance, and the response to it is not to accept the audit at all.\n\nThe retirement of Grizzly's prior auditor is background only. It does not change what the firm must confirm before accepting.",
+      "followups": [
+        "What are management's three responsibilities in an audit?",
+        "Why must management, not the auditor, own internal control?",
+        "What level of assurance does an audit provide?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01295.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the premise on which every audit is built.\n\nThe idea: an audit is a check on someone else's work. The auditor enhances users' confidence in financial statements that management has prepared and stands behind. If management will not own the statements and the controls behind them, there is nothing for the auditor to check independently.\n\nThe rule: an audit is conducted on the premise that management, not the auditor, is responsible for:\n\n1. preparing the financial statements,\n2. the internal control needed to prepare them, and\n3. giving the auditor access to all information relevant to the statements.\n\nThe auditor confirms that management accepts these responsibilities before accepting the engagement. If management will not, the firm does not take the audit, unless a law or regulation requires it to.\n\nApplied here: Grizzly's CEO accepts the first responsibility but rejects the second, calling internal control the auditor's job. That leaves the premise incomplete. No law or regulation requires the firm to accept, so it should decline. Taking over the controls, disclosing the refusal, or qualifying the opinion would not supply what is missing, and taking over the controls would also impair the firm's independence.\n\nSee [What an Audit Is](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#what-an-audit-is).",
+      "followups": [
+        "What does an audit opinion actually say?",
+        "Why can't the auditor design the client's controls?",
+        "Is reasonable assurance the same as a guarantee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01295.mcq-explain-choices": 1,
+    "MCQ-AUD-01295.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00907",
+  "hash": "76a345a1779d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00907.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the return of an unmarried parent who files as head of household. The §6695(g) due diligence requirements cover the earned income credit, the child tax credit (with the additional child tax credit and the credit for other dependents), the American Opportunity credit, and head of household filing status.\n\n**Qualifying surviving spouse.** This filing status is favorable, like head of household, but it is not on the list. Of the filing statuses, only head of household triggers the due diligence rules. The mistake is assuming every special filing status is covered.\n\n**Child and dependent care credit.** This credit is outside the due diligence rules. The chapter names it as the example of a credit that carries no due diligence penalty. The mistake is confusing it with the child tax credit, which is covered.\n\n**Lifetime learning credit.** The education credit the rules cover is the American Opportunity credit. The lifetime learning credit is not on the list. The mistake is treating the two education credits alike.\n\n**Head of household.** This is the answer. A return that uses head of household status requires Morgan to complete Form 8867 and submit it with the return, keep a record of the computations, make and document reasonable inquiries when information looks incorrect, inconsistent, or incomplete, and keep those records for 3 years.\n\n| Item | Covered by §6695(g)? |\n|---|---|\n| Earned income credit | Yes |\n| Child tax credit, additional child tax credit, credit for other dependents | Yes |\n| American Opportunity credit | Yes |\n| Head of household status | Yes |\n| Child and dependent care credit, lifetime learning credit | No |\n| Qualifying surviving spouse status | No |",
+      "followups": [
+        "What is the penalty for each due diligence failure?",
+        "What must a preparer do when information seems inconsistent?",
+        "How long must the due diligence records be kept?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-REG-00907.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests which returns trigger the §6695(g) due diligence requirements.\n\nThe idea: a few tax benefits are claimed in error often enough that the law puts extra duties on the paid preparers who claim them: three credits tied to children, work, and education, and head of household filing status.\n\nThe rule: when a paid preparer prepares a return that claims the earned income credit, the child tax credit (including the additional child tax credit and the credit for other dependents), or the American Opportunity credit, or that uses head of household filing status, the preparer must:\n\n1. Complete Form 8867 and submit it with the return.\n2. Complete the worksheet for each credit or keep a record of the computation.\n3. Make reasonable inquiries when information appears incorrect, inconsistent, or incomplete, and document the questions and answers at the time.\n4. Keep these records for 3 years.\n\nThe penalty applies separately to each covered credit and to head of household status. Credits outside the list carry no due diligence penalty.\n\nApplied here, none of Morgan's returns claims a covered credit. Qualifying surviving spouse status, the child and dependent care credit, and the lifetime learning credit are not on the list. Only the head of household return triggers the requirements.\n\nSee [Due Diligence for Credits and Head of Household Status](/reg/ethics-and-federal-tax-procedures/ethics-and-responsibilities-in-tax-practice#due-diligence-for-credits-and-head-of-household-status).",
+      "followups": [
+        "Can one return draw more than one due diligence penalty?",
+        "Must Form 8867 be submitted with the return?",
+        "What does documenting an inquiry at the time mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00907.mcq-explain-choices": 2,
+    "MCQ-REG-00907.mcq-concept": 2
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00685",
+  "hash": "3e0a561fd56b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00685.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Under the temporal method, only the net monetary position is exposed, and each part of it is exposed from the day it arose: a $50,000 gain on the opening net liability, less a $10,000 loss on the euros added during the year.\n\n**$30,000.** This applies the full year's $0.10 fall to the ending net monetary liability: €500,000 - €200,000 = €300,000, and €300,000 × $0.10 = $30,000. But the €200,000 from operations came in gradually, at the $1.15 average, so it was exposed to only $0.05 of the fall, not $0.10.\n\n**$40,000.** This is the answer. The opening net monetary liability is €800,000 - €300,000 = €500,000. The euro fell from $1.20 to $1.10, so that debt costs €500,000 × $0.10 = $50,000 fewer dollars: a gain. The €200,000 added by operations arrived at the $1.15 average and fell to $1.10: €200,000 × $0.05 = $10,000 loss. $50,000 - $10,000 = $40,000 gain.\n\n**$50,000.** This counts only the gain on the opening net monetary liability. It leaves out the euros that operations added during the year, which lost $10,000 of dollar value before year-end.\n\n**$80,000.** This treats only the monetary liabilities as exposed: €800,000 × $0.10. Monetary assets take the current rate too, so the €300,000 of them lost value as the euro fell, offsetting part of the gain on the liabilities. The exposure is the net position.\n\nThe inventory of €250,000 and equipment of €600,000 are there to distract. They are nonmonetary, keep their historical rates, and cannot produce a remeasurement gain or loss.",
+      "followups": [
+        "What if Sloth had bought equipment during the year?",
+        "Why is the opening position exposed for the whole year?",
+        "What if the euro had risen instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00685.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to find a remeasurement gain or loss without building the whole balance sheet.\n\nThe idea: under the temporal method, nonmonetary items keep their historical rates, so the rate never changes their dollar amounts. Only monetary items, carried at the current rate, move. So the remeasurement gain or loss comes entirely from the net monetary position, monetary assets less monetary liabilities.\n\nThe rule: multiply each part of the net monetary position by the change in rate from the day it arose to year-end.\n\n| Source | Calculation | Effect |\n|---|---|--:|\n| Opening net monetary liability | -€500,000 × ($1.10 - $1.20) | $50,000 |\n| Net inflow from operations, evenly | €200,000 × ($1.10 - $1.15) | (10,000) |\n| Remeasurement gain | | $40,000 |\n\nThe opening position was there all year, so it bears the whole fall from $1.20 to $1.10, and a liability gains when the currency falls because it costs fewer dollars to settle. Operations brought in a net €200,000 evenly, so on average those euros arrived at $1.15 and lost $0.05 each by year-end. A purchase of equipment or inventory would have taken euros out of the position at its own date, but Sloth had none.\n\nThe net is a $40,000 gain in net income. The chapter's Panda example works the same kind of table, with a third line for equipment bought in October. See [Computing the Remeasurement Gain or Loss Directly](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#computing-the-remeasurement-gain-or-loss-directly).",
+      "followups": [
+        "How would a purchase of inventory change the table?",
+        "Why does a liability gain when the euro falls?",
+        "Does the equipment ever affect the remeasurement gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00685.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the opening net monetary position.** €300,000 - €800,000 = -€500,000, a net monetary liability.\n2. **Price the opening position's exposure.** It was held all year as the euro fell from $1.20 to $1.10: -€500,000 × ($1.10 - $1.20) = +$50,000, a gain.\n3. **Price the change from operations.** The net €200,000 came in evenly, at the $1.15 average: €200,000 × ($1.10 - $1.15) = -$10,000, a loss.\n4. **Check for other changes.** The stem says nothing else affects monetary items, so there are no more lines.\n5. **Add the pieces.** $50,000 - $10,000 = $40,000 gain.\n6. **Leave out the nonmonetary items.** The inventory and equipment keep historical rates and add nothing.\n\nThe answer is $40,000.\n\nOn the exam, write each line as amount × (ending rate - starting rate), with net liabilities as negative amounts. The sign of the result then tells you gain or loss without reasoning it out each time.",
+      "followups": [
+        "What is Sloth's ending net monetary position?",
+        "How would a December equipment purchase change the gain?",
+        "Does this shortcut also check a translation adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00685.mcq-explain-choices": 1,
+    "MCQ-BAR-00685.mcq-concept": 1,
+    "MCQ-BAR-00685.mcq-steps": 1
+  }
+}

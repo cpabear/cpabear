@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00349",
+  "hash": "ec96963b97ed",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00349.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,243: employer FICA of $54,000 × 7.65% = $4,131, FUTA of $12 on the new employee's last $2,000 below the $7,000 base, and SUTA of $100 on the new employee's last $5,000 below the $10,000 base.\n\n**$112.** This counts only the unemployment taxes, $12 + $100, as if FICA were only withheld from employees. Kodiak matches its employees' FICA, and that $4,131 is its own tax and part of payroll tax expense.\n\n**$4,131.** This assumes every employee has passed the unemployment wage bases, so only FICA is owed. The eight longtime employees have, with $66,000 each before December. But the new employee had earned only $5,000 before December, below both bases, so part of that employee's December pay is still subject to FUTA and SUTA.\n\n**$4,183.** This applies the $7,000 FUTA wage base to SUTA as well: SUTA of 2.0% × $2,000 = $40, for $4,131 + $12 + $40. The state's base is $10,000, so $10,000 - $5,000 = $5,000 of the new employee's December wages is subject to SUTA: $100.\n\n**$4,243.** This is the answer: $4,131 + $12 + $100.",
+      "followups": [
+        "What if the new employee had been hired December 1?",
+        "How much FICA is withheld from the employees?",
+        "Why do unemployment taxes shrink late in the year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00349.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests employer payroll taxes when some wages have passed the wage bases.\n\nIn plain English: the employer's Social Security tax applies to every dollar of wages until an employee reaches its wage base, and Medicare has no base at all. Unemployment taxes apply only to the first few thousand dollars of each employee's annual wages. Once an employee has earned past a base, that tax stops for the rest of the year. So late in the year, only new hires usually generate unemployment tax.\n\nThe rule: for each tax, the taxable amount is the smaller of the employee's wages for the period and what is left of the wage base (base minus wages already earned this year).\n\n| Tax | Who is still under the base | Taxable December wages | Tax |\n|---|---|---:|---:|\n| FICA, 7.65% | Everyone | $54,000 | $4,131 |\n| FUTA, 0.6% of first $7,000 | New employee only | $7,000 - $5,000 = $2,000 | 12 |\n| SUTA, 2.0% of first $10,000 | New employee only | $10,000 - $5,000 = $5,000 | 100 |\n| Payroll tax expense | | | $4,243 |\n\nThe eight longtime employees each earned $66,000 before December, far past both unemployment bases. The new employee earned $5,000 in November, so $2,000 of the new employee's $6,000 December pay is subject to FUTA and $5,000 to SUTA. See [Payroll Taxes and Deductions](/far/liabilities/current-liabilities-and-contingencies#payroll-taxes-and-deductions).",
+      "followups": [
+        "Does Medicare tax ever stop for high earners?",
+        "Why is SUTA's base different from FUTA's?",
+        "Are employee withholdings part of payroll tax expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00349.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total December wages.** 9 × $6,000 = $54,000.\n2. **Employer FICA.** No one has reached the Social Security base: $54,000 × 7.65% = $4,131.\n3. **Check the longtime employees against the unemployment bases.** Each earned $66,000 before December, past both the $7,000 and $10,000 bases. No FUTA or SUTA on their wages.\n4. **FUTA on the new employee.** Earned $5,000 before December, so $7,000 - $5,000 = $2,000 of December pay is taxable: $2,000 × 0.6% = $12.\n5. **SUTA on the new employee.** $10,000 - $5,000 = $5,000 of the new employee's $6,000 December pay is taxable: $5,000 × 2.0% = $100.\n6. **Add.** $4,131 + $12 + $100 = $4,243.\n\nThe answer is $4,243. On the exam, apply each wage base separately, employee by employee: taxable wages are the smaller of the period's pay and the base minus earnings to date.",
+      "followups": [
+        "What if the new employee had earned $8,000 before December?",
+        "What if a SUTA base of $7,000 applied instead?",
+        "What if an employee had reached the Social Security base?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00349.mcq-explain-choices": 1,
+    "MCQ-FAR-00349.mcq-concept": 1,
+    "MCQ-FAR-00349.mcq-steps": 1
+  }
+}

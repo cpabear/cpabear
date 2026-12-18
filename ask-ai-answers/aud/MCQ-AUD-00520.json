@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00520",
+  "hash": "2167102ae2dd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00520.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is tests of details, alone or combined with substantive analytical procedures. Under AU-C 330, when the response to a significant risk consists only of substantive procedures, as it does when the auditor does not test controls, those procedures must include tests of details.\n\n**Substantive analytical procedures alone, if the expectation is precise enough.** Precision makes an analytical procedure better, but it does not change the rule. When the response to a significant risk is substantive only, AU-C 330 requires tests of details, so analytical procedures alone are not enough, however precise.\n\n**No substantive procedures, since the controls' design was evaluated.** Evaluating design and implementation is part of risk assessment, and the auditor has decided not to test the controls' operation anyway. Substantive procedures that respond specifically to a significant risk are required in every case; even tested, effective controls could only reduce them.\n\n**Inquiry of management, documented in the written representations.** Inquiry and written representations are not the specific substantive response a significant risk requires. Management's word about whether the bill-and-hold criteria were met is the very thing at risk.\n\n**Tests of details, alone or combined with substantive analytical procedures.** This is the answer. For bill-and-hold sales, tests of details could include examining each customer's written request, inspecting the goods set aside, and confirming the terms with the customers. Analytical procedures may add to that evidence but cannot replace it.\n\nUnder PCAOB AS 2301, tests of details would be required even if the auditor had tested controls. Bear is a nonissuer, so the AICPA rule applies, and the decision not to test controls is what triggers the requirement.",
+      "followups": [
+        "What if the auditor had tested controls over bill-and-hold sales?",
+        "Why aren't analytical procedures enough for a significant risk?",
+        "Is inspecting the goods set aside a test of details?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00520.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the response to a significant risk when the auditor relies on substantive procedures alone.\n\nFor a significant risk, the standards set a floor under the auditor's response. Both the AICPA and the PCAOB require substantive procedures that respond specifically to each significant risk. They differ on when those procedures must include tests of details:\n\n| Response to the significant risk | AICPA (AU-C 330) | PCAOB (AS 2301) |\n|---|---|---|\n| Substantive procedures only | Tests of details required | Tests of details required |\n| Controls tested, plus substantive procedures | Tests of details not specifically required | Tests of details required |\n\nThe reasoning behind the AICPA's top row: without control evidence, all the assurance about a significant risk comes from substantive work, and analytical procedures, which compare a recorded amount with an expectation, are not direct enough to carry that alone.\n\nBear is a nonissuer, the risk is early revenue recognition on bill-and-hold sales, and the auditor has decided not to test controls. So the response is substantive only, and it must include tests of details, such as examining customers' written requests, inspecting the goods set aside, and confirming terms, alone or combined with analytical procedures. Analytical procedures alone, no procedures, or management's representations do not meet the requirement. See [Why Substantive Procedures Are Always Required](/aud/audit-evidence-and-procedures/substantive-procedures#why-substantive-procedures-are-always-required).",
+      "followups": [
+        "Does the closing process requirement apply here too?",
+        "Must Bear's auditor evaluate the controls' design anyway?",
+        "Would the rule change if Bear were an issuer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00520.mcq-explain-choices": 1,
+    "MCQ-AUD-00520.mcq-concept": 1,
+    "MCQ-AUD-00520.mcq-remember": 1
+  }
+}

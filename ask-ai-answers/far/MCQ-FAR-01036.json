@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01036",
+  "hash": "eb69f6ad675c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01036.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000. Comprehensive income is every change in equity from nonowner sources in the current period. It equals the change in total equity, less investments by owners, plus distributions to owners, less items that belong to earlier periods. OCI is what is left after net income.\n\n**$30,000.** This is the answer. The $320,000 increase in equity, less the $150,000 of stock issued, plus the $60,000 of dividends, less the $20,000 error correction, gives comprehensive income of $210,000. Net income is $180,000, so OCI is $30,000.\n\n**$50,000.** This leaves the $20,000 error correction in comprehensive income: $230,000 - $180,000. A correction of a prior period error adjusts beginning retained earnings; it belongs to Year 1, not to Year 2's comprehensive income.\n\n**$120,000.** This removes the error correction but not the owner transactions: $320,000 - $20,000 - $180,000. Issuing stock is an investment by owners, and declaring dividends is a distribution to owners. Both change equity, but neither is comprehensive income.\n\n**$210,000.** This is comprehensive income, the right first step, but the question asks for OCI. Comprehensive income is net income plus OCI, so OCI is $210,000 - $180,000.\n\nThe 2-for-1 stock split needs no adjustment: it changes the number of shares, not total equity.",
+      "followups": [
+        "How is a cumulative effect of an accounting change treated?",
+        "Why is a treasury stock purchase added back?",
+        "Does a stock dividend change comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01036.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the definition of comprehensive income as a change in equity. The FASB's conceptual framework defines comprehensive income as the change in a business's equity during a period from nonowner sources. Put simply, it is every change in equity except investments by owners and distributions to owners.\n\nThe definition gives a way to find comprehensive income from the balance sheet: start with the change in total equity, remove the owner transactions, and remove anything that changed equity without being part of the current period's results. A prior period error correction or the cumulative effect of a change in accounting principle adjusts beginning retained earnings, so it comes out too. A stock split or stock dividend does not change total equity and needs no adjustment.\n\nFor Panda:\n\n| Panda Industries, Year 2 | Amount |\n|---|---:|\n| Increase in total equity | $320,000 |\n| Less: common stock issued | (150,000) |\n| Add: cash dividends | 60,000 |\n| Less: error correction | (20,000) |\n| Comprehensive income | $210,000 |\n| Less: net income | (180,000) |\n| Other comprehensive income | $30,000 |\n\nSee [Comprehensive Income and the Change in Equity](/far/financial-statement-presentation/comprehensive-income#comprehensive-income-and-the-change-in-equity).",
+      "followups": [
+        "What if Panda had also bought treasury stock?",
+        "Why does the error correction come out of the change?",
+        "What items might make up Panda's $30,000 of OCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01036.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the change in total equity.** $1,820,000 - $1,500,000 = $320,000.\n2. **Remove the investment by owners.** $320,000 - $150,000 = $170,000.\n3. **Add back the distribution to owners.** $170,000 + $60,000 = $230,000.\n4. **Remove the prior period adjustment.** $230,000 - $20,000 = $210,000 of comprehensive income.\n5. **Ignore the stock split.** It does not change total equity.\n6. **Subtract net income.** $210,000 - $180,000 = $30,000.\n\nOCI is $30,000. On the exam, list every change in equity that is not from this period's nonowner activity, then reverse each one.",
+      "followups": [
+        "What if the error correction had reduced retained earnings?",
+        "How would a 10% stock dividend affect this calculation?",
+        "Can OCI be negative under this approach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01036.mcq-explain-choices": 1,
+    "MCQ-FAR-01036.mcq-concept": 1,
+    "MCQ-FAR-01036.mcq-steps": 1
+  }
+}

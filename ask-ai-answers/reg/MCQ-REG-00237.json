@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00237",
+  "hash": "2f44a5a4e212",
+  "answers": [
+    {
+      "id": "MCQ-REG-00237.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Grizzly's creditor, because the jackets are in Grizzly's possession. Grizzly, a retailer, took the jackets to resell them, so this is a sale or return, and goods held on sale or return are subject to the claims of the buyer's creditors while the buyer has them.\n\n**Polar, because title stays with the seller until the buyer approves the goods.** This is the rule for a sale on approval, in which a buyer takes goods to try them, usually as a consumer. A merchant taking goods to resell them makes a sale or return, and title passes to the buyer on delivery.\n\n**Polar, because Grizzly still had the right to return the unsold jackets.** The right to return is what makes this a sale or return, but it does not keep the jackets from Grizzly's creditors. Title passed to Grizzly on delivery and goes back to Polar only if the jackets are actually returned.\n\n**Polar, because Grizzly has not yet paid for any of the jackets.** Payment does not decide who holds title. Unless the parties agree otherwise, title passes on delivery, paid for or not.\n\n**Grizzly's creditor, because the jackets are in Grizzly's possession.** This is the answer. In a sale or return, title and risk pass to the buyer on delivery, and while the buyer holds the goods, its creditors can reach them. The sheriff seized the jackets before Grizzly sold or returned any, so the creditor prevails over Polar.\n\nThe 90-day return window does not change the result. It tells you this is a sale or return, but it does not delay the passing of title.",
+      "followups": [
+        "What if Grizzly had returned the jackets before the seizure?",
+        "Who bears the cost of returning unsold jackets?",
+        "What if Grizzly were a consumer trying one jacket?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00237.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between a sale on approval and a sale or return. Both let the buyer send goods back, so the difference lies in why the buyer took them.\n\nIn a **sale on approval**, the buyer takes the goods to try them, usually as a consumer. Until the buyer approves, the deal is not really done, so the seller keeps title and risk. In a **sale or return**, the buyer takes the goods to resell them, usually as a merchant. The sale is complete on delivery, with an option to undo it for unsold goods, so title and risk pass to the buyer at once.\n\n| Feature | Sale on approval | Sale or return |\n|---|---|---|\n| Purpose | The buyer tries the goods | The buyer resells the goods |\n| Title and risk | Stay with the seller until approval | Pass to the buyer on delivery |\n| Buyer's creditors | Cannot reach the goods before approval | Can reach the goods while the buyer holds them |\n| Return | At the seller's risk and expense | At the buyer's risk and expense |\n\nGrizzly is a clothing retailer, and the terms let it resell the jackets and return the unsold ones within 90 days. That is a sale or return. Title passed to Grizzly when Polar delivered, and Grizzly still held all 200 jackets when the sheriff seized them. So the jackets belong to Grizzly for its creditors' purposes, and the creditor has the better claim. See [Sale on Approval and Sale or Return](/reg/business-law/sales-article-of-the-ucc#sale-on-approval-and-sale-or-return).",
+      "followups": [
+        "Who bears the risk if the jackets burn at Grizzly's store?",
+        "Does using goods during a trial count as approval?",
+        "Does an FOB term change a sale on approval?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00237.mcq-explain-choices": 1,
+    "MCQ-REG-00237.mcq-concept": 1,
+    "MCQ-REG-00237.mcq-remember": 1
+  }
+}

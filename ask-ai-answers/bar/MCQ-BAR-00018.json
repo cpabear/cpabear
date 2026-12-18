@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00018",
+  "hash": "46dbd8361d14",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00018.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As an addition to net income in operating activities.\" Amortizing a bond discount increases interest expense, and so lowers net income, without using any cash. The indirect method adds it back, as it does depreciation.\n\n**As a financing outflow, with principal repayments.** No cash moves when the discount is amortized. The bonds' face amount becomes a financing outflow only when it is repaid at maturity.\n\n**As an operating outflow, with the interest paid.** The interest paid in cash is the coupon. The amortization is the part of interest expense that is not paid in cash during the year, so it cannot be an outflow.\n\n**As a deduction from net income in operating activities.** This is the treatment for a premium. Amortizing a premium makes interest expense smaller than the cash coupon, so net income overstates cash and the amortization is subtracted. A discount works the other way: interest expense is larger than the cash paid.\n\n**As an addition to net income in operating activities.** This is the answer. Interest expense = cash coupon + discount amortization. Net income reflects the full expense, but only the coupon left the business, so the amortization is added back.\n\nOver the bonds' life, the cash story is: the proceeds as a financing inflow at issue, the coupons as operating outflows each year, and the face amount as a financing outflow at maturity.",
+      "followups": [
+        "How would a premium's amortization be reported instead?",
+        "How does the bond issue affect Bear's debt-to-equity ratio?",
+        "What must the notes disclose about the bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00018.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a noncash part of an expense flows through the statement of cash flows under the indirect method.\n\nThe idea: when bonds are issued at a discount, the company receives less than the face amount but must repay the full face amount at maturity. The discount is extra borrowing cost, spread over the bonds' life as additional interest expense. So each year's interest expense has two parts: the cash coupon, which is paid now, and the discount amortization, which is not paid until the face amount is repaid.\n\nThe rule: under the indirect method, operating activities start from net income and remove the effects of noncash items. An expense that used no cash is added back. Discount amortization raised interest expense and lowered net income with no cash outflow, so it is added back to net income, the same way depreciation is.\n\n| Item | Statement of cash flows |\n|---|---|\n| Proceeds when the bonds are issued | Financing inflow |\n| Cash coupon each year | Operating outflow (interest paid) |\n| Discount amortization | Added to net income in operating activities |\n| Face amount at maturity | Financing outflow |\n\nFor example, if Bear issues $500,000 of bonds at 97 and receives $485,000, the $15,000 discount is amortized to interest expense over the bond term. Each year's share is a noncash expense, added back, so the answer is \"As an addition to net income in operating activities.\" A premium works the opposite way and is deducted. See [Impact of Transactions on Financial Statements](/bar/business-analysis-historical/financial-statement-analysis#impact-of-transactions-on-financial-statements).",
+      "followups": [
+        "What happens to the bonds' carrying amount as the discount amortizes?",
+        "How does the discount affect times interest earned?",
+        "How is the unamortized discount shown on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00018.mcq-explain-choices": 1,
+    "MCQ-BAR-00018.mcq-concept": 1,
+    "MCQ-BAR-00018.mcq-remember": 1
+  }
+}

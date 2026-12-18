@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00335",
+  "hash": "05bad0e5a5ad",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00335.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reviewing the provider's SOC 1® report. Outsourcing moves the work but not the responsibility, so Polar keeps the oversight, and evaluating the provider's controls through its SOC 1® report is part of it.\n\n**Keying each vendor invoice into the provider's system.** Entering the invoices is the work Polar is paying the provider $4.00 an invoice to do. Under the outsourcing option it leaves Polar's staff.\n\n**Matching each invoice to its purchase order and receipt.** Matching is also part of the outsourced work. The provider both enters and matches the invoices.\n\n**Reviewing the provider's SOC 1® report.** This is the answer. Polar keeps responsibility for the process, and accounts payable feeds its financial statements, so it evaluates the provider's controls through the SOC 1® report and performs the complementary user entity controls the report assumes. The outsourcing option budgets 240 hours a year of Polar's own time for this oversight: handling exceptions, maintaining the vendor master file, and reviewing the report.\n\n**Issuing the opinion in the provider's SOC 1® report.** The opinion belongs to the service auditor, an independent CPA firm the provider engages. Polar is a user of the report; it does not prepare it or give the opinion.\n\nThe 240 hours of oversight are part of the outsourcing option's annual cost: $72,000 of fees (18,000 invoices × $4.00) plus 240 × $40 = $9,600, for $81,600.",
+      "followups": [
+        "What complementary user entity controls would Polar perform?",
+        "Why did outsourcing save less than configuring the ERP?",
+        "Which type of SOC 1® report should Polar ask for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00335.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a company keeps when it outsources a process.\n\nIn plain English: outsourcing hands the day-to-day work to a service organization, but the company still owns the outcome. If the provider passes a fictitious invoice and Polar pays it, the loss and the misstatement are Polar's. So the company has to oversee the provider: check that its controls work, do the parts of the process the provider's controls depend on, and handle what the provider cannot.\n\nThe rule from the chapter: with outsourcing, the company keeps responsibility for the process. The controls it needs are due diligence and service levels, a SOC 1® Type 2 report, and the complementary user entity controls the report assumes.\n\nUnder the outsourcing option, the work divides this way:\n\n| Who | What they do |\n|---|---|\n| The provider | Enters and matches invoices at $4.00 each |\n| Polar's staff, about 240 hours a year | Resolve exceptions, maintain the vendor master file, review the provider's SOC 1® report and perform the user entity controls it assumes |\n| The provider's service auditor | Examines the provider's controls and issues the opinion in the SOC 1® report |\n\nSo keying and matching go to the provider, and the opinion comes from the service auditor. Reviewing the report stays with Polar, because Polar needs that evidence to rely on the provider's controls. The 240 hours also show up in the numbers: the outsourcing option's annual cost is $72,000 of fees plus 240 × $40 = $9,600, or $81,600, which is one reason it saves less than configuring the ERP. See [Comparing Costs and Benefits](/isc/data-management/reconciling-and-improving-processes#comparing-costs-and-benefits).",
+      "followups": [
+        "Why does Polar keep the vendor master file in-house?",
+        "What due diligence should come before choosing a provider?",
+        "How does a Type 2 report differ from a Type 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00335.mcq-explain-choices": 1,
+    "MCQ-ISC-00335.mcq-concept": 1,
+    "MCQ-ISC-00335.mcq-remember": 1
+  }
+}

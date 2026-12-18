@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01395",
+  "hash": "6413356651a9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01395.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is agreeing costs billed on its contracts to the federal cost accounting rules. Those rules determine how Bear allocates costs and recognizes revenue, so they have a direct effect, and compliance with them is tested like any other assertion.\n\n**Agreeing billed costs to the cost accounting rules.** This is the answer. The auditor selects costs Bear billed on its government contracts and agrees each one to the rules that say which costs are allowable and how they are allocated. That is a test of compliance with a direct-effect law, done as part of the procedures on contract revenue and costs.\n\n**Inspecting letters from the safety regulator.** Inspecting correspondence with regulators is one of the two specified procedures for other laws. The transportation safety rules govern how Bear runs its trucks; they do not determine any amount in the statements. The procedure helps identify noncompliance but does not test a direct-effect law.\n\n**Asking management about notices of safety violations.** Inquiry of management and those charged with governance is the other specified procedure for other laws. Again, the subject is the safety rules, not a direct-effect law.\n\n**Reading board minutes about a safety investigation.** Reading minutes is one of the ordinary procedures that can bring noncompliance to light. But the investigation concerns the safety rules, so this procedure is about other laws too.\n\nThe trap is that all four are real audit procedures. The question is which law each one addresses, and only the first addresses a law that decides amounts in Bear's statements. The 70% revenue share is background: it shows why the contract rules matter, but the classification would be the same at any share.",
+      "followups": [
+        "How would the auditor test compliance with payroll tax laws?",
+        "Are grant terms treated the same as contract cost rules?",
+        "What if the safety regulator had fined Bear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01395.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor's procedures differ for the two categories of laws.\n\nThe idea: when a law decides an amount, the auditor checks the amount against the law, as it would check any number in the statements. When a law only governs operations, the auditor uses a few targeted procedures and stays alert.\n\nThe rule:\n\n- **Direct-effect laws.** Compliance is tested like any other assertion, as part of the procedures on the affected amounts: recalculating income tax expense and payroll withholdings under the tax law, or testing whether costs charged to a government contract or grant are allowable under its terms.\n- **Other laws.** The specified procedures are inquiry of management and those charged with governance about compliance and inspection of correspondence with licensing and regulatory authorities. Reading minutes, inquiring of legal counsel, reading significant contracts, and obtaining written representations also help bring noncompliance to light.\n\nApplied to Bear: the federal cost accounting rules in its contracts decide how Bear allocates costs and recognizes revenue, so they are direct-effect rules. The auditor tests them by selecting billed costs and agreeing each one to the rules. The transportation safety rules are other laws. Inspecting the regulator's letters, asking management about violation notices, and reading minutes about a safety investigation are all appropriate, but they are procedures for other laws, not tests of a direct-effect law.\n\nSee [Procedures the Auditor Performs](/aud/audit-planning-and-risk-assessment/compliance-with-laws-and-regulations#procedures-the-auditor-performs).",
+      "followups": [
+        "Why does the auditor inquire of legal counsel?",
+        "What written representation does management give about noncompliance?",
+        "What signs of noncompliance should the auditor watch for?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01395.mcq-explain-choices": 1,
+    "MCQ-AUD-01395.mcq-concept": 1
+  }
+}

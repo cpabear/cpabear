@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01502",
+  "hash": "3bf8419f8c44",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01502.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is whether the report she reviews is complete and accurate. A review is only as good as the information it works from, so the auditor determines whether it needs evidence about the system report, through what AU-C 330 calls indirect controls.\n\n**Whether the report she reviews is complete and accurate.** This is the answer. The auditor's test showed that the controller acted on every item the reports listed. But if the report leaves out some slow-moving items, or shows the wrong cost or the wrong date of last sale, those items never reach the review. Evidence that the report is complete and accurate, such as tests of the IT general controls over it, closes that gap.\n\n**Whether she initialed each monthly report after reviewing it.** Initials show that someone looked at a report, not that the review would catch a misstatement. The auditor already has much better evidence: it traced every item to her documented decisions and the write-downs that followed. Initials would add nothing.\n\n**Whether her write-downs for the year total less than materiality.** The amount a review finds says nothing about whether it works. Precision is about whether the review would detect a misstatement that could be material, which depends on what triggers follow-up. This review looks at every item on the report, so the threshold is not the issue; the report is.\n\n**Whether the year-end physical count agrees with the ledger.** Comparing the count with the ledger is a substantive procedure for the existence of inventory. It is useful in its own right, but it gives no evidence about whether the controller's review of slow-moving items operated.\n\nThe $500,000 materiality and the $3,000,000 of items on a typical report do not change the answer.",
+      "followups": [
+        "What are indirect controls in a test of controls?",
+        "How would a review threshold above materiality affect reliance?",
+        "How could the auditor get evidence the report is complete?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01502.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to test a management review control, and why the report behind it matters.\n\nIn plain English: many controls are reviews, a manager looking over a report and acting on what it shows. Testing one means more than checking for a sign-off. The auditor needs to know that the reviewer acted on what the report showed, that the review is sharp enough to catch a material misstatement, and that the report itself can be trusted.\n\nThe rule from the chapter: to test a review, the auditor finds out what the reviewer looks for and what triggers follow-up, selects items that met those criteria, and inspects how they were investigated and resolved. It also judges whether the review is precise enough, measured against materiality. And because most reviews work from system reports, the auditor determines whether it needs evidence that the report is complete and accurate. AU-C 330 calls controls that the tested control depends on, such as IT general controls over the report, indirect controls.\n\nApplied to Panda: the auditor did the first part well, tracing every reported item to the controller's decisions and write-downs. The review covers every item on the report, so precision is not the gap. What remains is the report. A slow-moving item missing from it would never be reviewed, however carefully the controller works, so the auditor considers whether it needs evidence of the report's completeness and accuracy.\n\nSee [Testing Management Review Controls](/aud/audit-evidence-and-procedures/tests-of-controls#testing-management-review-controls).",
+      "followups": [
+        "Why isn't inspecting sign-offs enough for a review control?",
+        "How is a review's precision compared with materiality?",
+        "What if the IT general controls over the report were deficient?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01502.mcq-explain-choices": 1,
+    "MCQ-AUD-01502.mcq-concept": 1
+  }
+}

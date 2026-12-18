@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01287",
+  "hash": "ae74f6547ab3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01287.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is finance lease ROU assets in property and equipment, as the notes disclose. Lease balances may sit inside other line items as long as the notes say which ones and finance and operating balances never share a line.\n\n**Finance lease ROU assets in property and equipment.** A lessee either presents its finance lease and operating lease right-of-use assets separately on the balance sheet or discloses them in the notes. If it includes them in other line items, the notes name those line items. Finance lease assets in property and equipment, with that disclosure, meet the rule.\n\n**Finance and operating ROU assets combined in one line.** Disclosure does not cure this. A finance lease balance and an operating lease balance are never presented in the same line item.\n\n**The whole of next year's payments as current.** The current portion is the amount by which the liability will be reduced in the next 12 months: the principal part of next year's payments. The interest in them has not accrued yet, so it is not a liability at the balance sheet date.\n\n**Operating lease liabilities all noncurrent.** In a classified balance sheet, operating lease liabilities are split into current and noncurrent portions the same way as finance lease liabilities. Reporting a single straight-line cost does not change that.\n\n| Presentation | Permitted? |\n|---|---|\n| Lease balances inside other line items, named in the notes | Yes |\n| Finance and operating balances in the same line | No |\n| The whole of next year's payments as current | No |\n| Operating lease liabilities all noncurrent | No |",
+      "followups": [
+        "How is the current portion of a lease liability computed?",
+        "Must lease liabilities be kept apart from other debt?",
+        "What else do lessees disclose about their leases?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01287.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how leases are presented on the balance sheet. Finance leases and operating leases put the same kinds of balances on the balance sheet, but they behave differently, so readers need to tell them apart and see how much of each liability comes due soon.\n\nThe rules:\n\n- **Keep the two kinds apart.** A lessee either presents, or discloses in the notes, finance lease ROU assets and operating lease ROU assets separately from each other and from other assets, and its two kinds of lease liabilities the same way. If they are in other line items, the notes say which ones. A finance lease balance and an operating lease balance are never in the same line item.\n- **Split current and noncurrent.** In a classified balance sheet, a lease liability is split like other debt. The current portion is the principal to be repaid in the next 12 months, not the whole of next year's payments. Operating lease liabilities are split the same way.\n\nApplied to Grizzly: putting finance lease ROU assets in property and equipment is allowed, because the notes name that line item and no operating lease balance shares it. Combining the two kinds in one line, classifying the whole of next year's payments as current, and leaving operating lease liabilities all noncurrent each break one of these rules.\n\nThe chapter covers both rules in [Current and Noncurrent Portions](/far/special-topics-and-transactions/lease-accounting#current-and-noncurrent-portions).",
+      "followups": [
+        "How are lease payments classified in the cash flow statement?",
+        "What does the maturity analysis of lease liabilities show?",
+        "Why is next year's interest not a current liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01287.mcq-explain-choices": 1,
+    "MCQ-FAR-01287.mcq-concept": 1,
+    "MCQ-FAR-01287.mcq-remember": 1
+  }
+}

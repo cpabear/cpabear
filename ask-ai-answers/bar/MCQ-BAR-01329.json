@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01329",
+  "hash": "9929c5df31d9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01329.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the discount pays off only if it exceeds the carrying cost. Buying far ahead of need earns a favorable price variance, but the cost of carrying the extra inventory never appears in that variance.\n\n**Saved $30,000.** The price variance compares what Panda paid with the standard price on the resin bought, so it captures the discount. It does not capture what it costs to hold most of a year's supply for months: the rented overflow warehouse, insurance, the cash tied up that could earn a return or pay down debt, and the risk of damage. The true saving is $30,000 less those costs, and it may turn out to be negative.\n\n**Belongs to production.** Responsibility follows control. Purchasing decided to buy a year's supply at once, so the price variance, and the carrying cost that came with it, belong to purchasing. Production only uses the resin as it always has.\n\n**Discount pays off only if it exceeds the carrying cost.** This is the answer. Favorable is an arithmetic label. The decision is good only if the $30,000 discount is larger than the cost of storing and financing the extra resin, so management should weigh the two together rather than reward the variance alone.\n\n**Unfavorable, since paid early.** The price variance compares the price paid with the standard price, not when it was paid. Panda paid less than standard, so the variance is favorable. Paying early is a real cost, but it lives outside the variance, which is exactly the problem.\n\nThe stem says the resin is the same grade, so unlike a switch to cheaper material, there is no quality cost to add here.",
+      "followups": [
+        "What if the resin had been a lower grade?",
+        "What other favorable variances can signal problems?",
+        "Who should answer for the overflow warehouse rent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01329.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the idea that a favorable variance is not always good news.\n\nThe idea: favorable is an arithmetic label. It says actual cost was below standard, not that the company is better off. A variance measures only what it is built to measure, and a decision can save money inside the variance while costing more outside it.\n\nThe chapter lists several such cases. One is a favorable materials price variance from buying far ahead of need to get a discount: the price variance captures the discount, but the cost of carrying the extra inventory does not appear in the variance. Others include a favorable price variance from lower-grade material and a favorable fixed overhead spending variance from deferring maintenance.\n\nApplied to Panda: buying a year's supply of resin in January earned a 6% discount and a $30,000 favorable price variance. But Panda now holds months of resin it does not yet need. It pays rent for overflow warehouse space, ties up cash, and bears the risk of damage, and none of that shows in the price variance. The purchase is good only if the $30,000 exceeds those carrying costs. Since the resin is the same grade, there is no hidden quality cost here, but management still needs to weigh the whole decision rather than reward the variance.\n\nSee [Favorable Variances That Are Bad News](/bar/business-analysis-historical/mix-yield-and-sales-variances#favorable-variances-that-are-bad-news).",
+      "followups": [
+        "Why is deferred maintenance a misleading favorable variance?",
+        "Can a favorable production volume variance be bad news?",
+        "How should Panda judge its purchasing manager here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01329.mcq-explain-choices": 1,
+    "MCQ-BAR-01329.mcq-concept": 1
+  }
+}

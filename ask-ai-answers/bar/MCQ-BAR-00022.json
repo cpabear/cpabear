@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00022",
+  "hash": "45700fc3c4fc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00022.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2.00; 1.50. Every line of a common-size balance sheet is a percentage of the same base, total assets, so ratios between lines can be computed from the percentages alone.\n\n**0.50; 1.50.** The debt-to-equity half is right, but the current ratio is upside down: 20% ÷ 40% = 0.50. The current ratio puts current assets over current liabilities.\n\n**2.00; 0.60.** The current ratio is right, but 0.60 is the debt-to-assets ratio, total liabilities over total assets: 60% ÷ 100%. Debt-to-equity divides liabilities by stockholders' equity, which is 100% - 60% = 40% of total assets.\n\n**2.00; 0.67.** The current ratio is right, but this divides equity by liabilities: 40% ÷ 60% = 0.67. Liabilities go in the numerator.\n\n**2.00; 1.50.** This is the answer. Current ratio: 40% ÷ 20% = 2.00. Equity is 100% - 60% = 40% of total assets, so debt-to-equity is 60% ÷ 40% = 1.50.\n\nThe same percentages give the equity multiplier too: 100% ÷ 40% = 2.5, which is 1 + 1.50.",
+      "followups": [
+        "What is Panda's debt-to-assets ratio?",
+        "Can I compute ROE from a common-size balance sheet alone?",
+        "What base does a common-size income statement use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00022.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines vertical analysis with the liquidity and solvency ratios.\n\nThe idea: a common-size balance sheet expresses every line as a percentage of total assets. Because every line shares that base, the base cancels out of any ratio between two lines, so you can compute balance sheet ratios without knowing a single dollar amount. If total assets were $1,000,000, current assets would be $400,000 and current liabilities $200,000, and $400,000 ÷ $200,000 = 2.00, the same as 40% ÷ 20%.\n\nThe rules:\n\n| Ratio | Formula | Panda |\n|---|---|---:|\n| Current ratio | Current assets ÷ Current liabilities | 40% ÷ 20% = 2.00 |\n| Debt-to-equity | Total liabilities ÷ Stockholders' equity | 60% ÷ 40% = 1.50 |\n| Debt-to-assets | Total liabilities ÷ Total assets | 60% ÷ 100% = 0.60 |\n\nThe one figure the stem does not give is equity. Assets equal liabilities plus equity, so equity is 100% - 60% = 40% of total assets. With it, debt-to-equity is 1.50, and the answer is 2.00; 1.50.\n\nThe two ratios tell different stories. Panda looks comfortable in the near term, with current assets twice its current liabilities, but creditors finance 60% of its assets, so it carries a lot of leverage. See [Vertical Analysis (Common-Size Statements)](/bar/business-analysis-historical/financial-statement-analysis#vertical-analysis-common-size-statements).",
+      "followups": [
+        "What is Panda's equity multiplier from these percentages?",
+        "Why does the base cancel out of these ratios?",
+        "How would a common-size income statement show gross margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00022.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note the base.** Every line is a percentage of total assets, 100%.\n2. **Compute the current ratio.** Current assets ÷ current liabilities = 40% ÷ 20% = 2.00.\n3. **Find equity.** Assets = liabilities + equity, so equity = 100% - 60% = 40%.\n4. **Compute debt-to-equity.** Total liabilities ÷ equity = 60% ÷ 40% = 1.50.\n5. **Answer in the order asked.** Current ratio first, then debt-to-equity: 2.00; 1.50.\n6. **Check with dollars if unsure.** With total assets of $1,000,000: $400,000 ÷ $200,000 = 2.00, and $600,000 ÷ $400,000 = 1.50.\n\nThe answer is 2.00; 1.50.\n\nOn the exam, a solvency choice equal to the liabilities percentage (0.60) is the debt-to-assets ratio. Debt-to-equity needs the equity percentage, which you derive.",
+      "followups": [
+        "What is Panda's working capital as a share of assets?",
+        "How would noncurrent liabilities be computed here?",
+        "Can a common-size balance sheet give the quick ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00022.mcq-explain-choices": 1,
+    "MCQ-BAR-00022.mcq-concept": 1,
+    "MCQ-BAR-00022.mcq-steps": 1
+  }
+}

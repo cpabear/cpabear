@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00524",
+  "hash": "d45eb7c6d36f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00524.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 4. Measured from the scan that first reported each finding to a clean rescan, or to December 31 for a finding still open, findings 2, 3, 4, and 5 all took longer than 15 days.\n\n**2.** This accepts the closed tickets for findings 3 and 4 as evidence of a fix. On that basis, finding 3 would be fixed July 15, 8 days after July 7, and finding 4 on August 20, 9 days after August 11, both on time, leaving only findings 2 and 5. But later rescans still reported both vulnerabilities, so they were not fixed until a rescan came back clean: after 42 days and 35 days.\n\n**3.** This counts only the findings that were eventually fixed late, 2, 3, and 4, and leaves out finding 5. Finding 5 was still open at December 31, 41 days after November 20, well past its 15-day deadline. An open finding past its deadline is a deviation even though it has not been fixed.\n\n**4.** This is the answer:\n\n| Finding | Days to clean rescan, or open at year-end | Deviation? |\n|---|---:|---|\n| 1 | 11 (March 3 to 14) | No |\n| 2 | 21 (May 10 to 31) | Yes |\n| 3 | 42 (July 7 to August 18) | Yes |\n| 4 | 35 (August 11 to September 15) | Yes |\n| 5 | 41, still open | Yes |\n| 6 | 9, still open | No |\n\n**5.** This treats every finding open at year-end as a deviation. Finding 6 was first reported December 22 and had been open only 9 days at December 31. Its deadline, January 6 of the next year, had not yet arrived, so it is not a deviation for Year 1.",
+      "followups": [
+        "What if finding 5's risk had been accepted on day 10?",
+        "Why doesn't a closed ticket count as evidence of a fix?",
+        "Which criterion does timely remediation of scan findings support?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00524.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a CPA tests remediation deadlines for scan findings.\n\nThe idea: the CPA measures, for each finding, the time from the scan that first reported it to the evidence that it was fixed, and compares that with the policy's deadline for the finding's severity. Most of the work is deciding what counts as the start, what counts as the fix, and how to treat findings still open at the end of the period.\n\nThe chapter's three details that decide most cases:\n\n1. **The fix is a clean rescan, not a closed ticket.** A finding that still appears in scans after its ticket was closed has not been fixed, and the clock keeps running.\n2. **Open at period-end depends on the deadline.** A finding still open is a deviation if it is already past its deadline, and not one if its deadline has not arrived.\n3. **Risk acceptance counts only before the deadline.** A formal acceptance under the policy before the deadline is not a deviation; one signed after the deadline does not cure the late finding.\n\nApplied to Polar's six critical findings against 15 days: finding 1 took 11 days and passes. Finding 2 took 21 days. Findings 3 and 4 had tickets closed early, but rescans kept reporting them, so the clean rescans set the dates: 42 and 35 days. Finding 5 was open 41 days at year-end, past its deadline. Finding 6 was open 9 days, within it.\n\nSo the service auditor reports 4 operating deviations: findings 2, 3, 4, and 5. See [Testing Remediation Deadlines](/isc/security/security-testing#testing-remediation-deadlines).",
+      "followups": [
+        "What does the service auditor do after counting the deviations?",
+        "Are late fixes design deficiencies or operating deviations?",
+        "How should Polar change its ticket-closing process?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00524.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the rule.** Each finding is measured from the scan that first reported it to a clean rescan. A closed ticket does not count. The deadline is 15 days.\n\n2. **Finding 1.** March 3 to March 14 = 11 days. Within 15: no deviation.\n\n3. **Finding 2.** May 10 to May 31 = 21 days. Over 15: deviation.\n\n4. **Finding 3.** Ignore the ticket closed July 15, because rescans on July 21 and August 4 still reported it. July 7 to August 18: 24 days left in July (31 - 7) + 18 days in August = 42 days. Deviation.\n\n5. **Finding 4.** Ignore the ticket closed August 20, because the September 1 rescan still reported it. August 11 to September 15: 20 days left in August (31 - 11) + 15 days in September = 35 days. Deviation.\n\n6. **Finding 5.** Still open at December 31. November 20 to December 31: 10 days left in November (30 - 20) + 31 days in December = 41 days, past its deadline of December 5. Deviation.\n\n7. **Finding 6.** Still open at December 31. December 22 to December 31 = 9 days. Its deadline, January 6, has not arrived: no deviation.\n\n8. **Count.** Findings 2, 3, 4, and 5 = 4 operating deviations.\n\nExam tip: write the date gap for each finding before deciding anything, and cross out any ticket date that a later rescan contradicts.",
+      "followups": [
+        "How would a late risk acceptance change finding 5?",
+        "Why is finding 6 not a deviation for Year 1?",
+        "Does the count change if Polar used ticket dates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00524.mcq-explain-choices": 1,
+    "MCQ-ISC-00524.mcq-concept": 1,
+    "MCQ-ISC-00524.mcq-steps": 1
+  }
+}

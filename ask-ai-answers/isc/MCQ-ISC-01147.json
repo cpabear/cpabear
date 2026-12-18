@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01147",
+  "hash": "69489e77551e",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01147.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the control objectives are not reasonable, because they omit a service relevant to users. In SOC 1®, management writes its own control objectives, so the service auditor must judge whether they cover the services that affect user entities' financial statements.\n\n**As not reasonable, since they omit a service relevant to users.** This is the answer. Grizzly deposits payroll taxes and files returns for its 400 employers, and those services determine the tax expense and liabilities the employers report. A set of objectives that covers payroll calculation, logical access, and program changes but says nothing about taxes leaves out a service that matters to users' financial reporting. Grizzly should add an objective for the tax service, with the controls designed to achieve it.\n\n**As reasonable, since management selects its own control objectives.** Management does specify the objectives, but that is exactly why AT-C section 320 directs the service auditor to evaluate whether they are reasonable in the circumstances. Choosing them is not the same as choosing well.\n\n**As reasonable, if the tax service is listed among the services provided.** Naming the service in the description does not give it an objective. Without one, no controls over the deposits and filings are presented, and none are tested in the Type 2 examination.\n\n**As not reasonable, unless processing integrity criteria are added.** The conclusion is right, but the remedy borrows from SOC 2®. The Trust Services Criteria have no role in a SOC 1® description, which is built on control objectives. The fix is an objective for the tax service.\n\nWhether the control objectives are reasonable is one of four matters AT-C section 320 points the service auditor to in evaluating fair presentation, and the only one with no SOC 2® counterpart. The five-year relationship with the service auditor does not affect the answer.",
+      "followups": [
+        "What other matters does AT-C 320 point the service auditor to?",
+        "Why does SOC 2® have no reasonableness test for its criteria?",
+        "Must a Type 2 description include changes during the period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01147.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the service auditor's judgment about whether a SOC 1® description's control objectives are reasonable.\n\nThe idea: a SOC 1® description is built around control objectives that management writes itself. Because management chooses them, a set of objectives could leave out a service that matters to users, and the report would then cover less than users need. The service auditor's check is to ask whether the objectives, taken together, cover the services that affect user entities' financial statements.\n\nThe rule: in evaluating whether the description is fairly presented, AT-C section 320 points the service auditor to four matters: whether the control objectives are reasonable in the circumstances, whether the controls were implemented, whether CUECs and CSOCs are adequately described, and whether a subservice organization's services and the method used are adequately described. The first has no SOC 2® counterpart, because the SOC 2® criteria are fixed.\n\nApplied to Grizzly Inc.: Grizzly processes payroll and also deposits payroll taxes and files returns for its employers. Those tax services determine amounts in the employers' financial statements, yet the draft has no objective for them. The objectives are not reasonable in the circumstances until Grizzly adds one, with the controls designed to achieve it.\n\nSee [The SOC 1® Criteria in AT-C Section 320](/isc/soc-engagements/the-system-description#the-soc-1-criteria-in-at-c-section-320).",
+      "followups": [
+        "What are complementary subservice organization controls?",
+        "Must the description cover every report made for one client?",
+        "How does a SOC 1® description treat subservice organizations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01147.mcq-explain-choices": 1,
+    "MCQ-ISC-01147.mcq-concept": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00780",
+  "hash": "2e9d8e4de9c9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00780.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. Because Kodiak is an S corporation, the matching rule treats it as related to every shareholder, whatever the stake, and to everyone related to a shareholder. Only the office manager is outside that circle.\n\n**$12,000.** This is the answer. Riley (60%), Jordan (5%), and Jordan's daughter, a lineal descendant of a shareholder, are all related to Kodiak for the matching rule. Their $50,000 + $20,000 + $8,000 = $78,000 of bonuses is deductible in 2027, when they report it. The office manager owns no stock and is unrelated, and that bonus was fixed by year-end and paid within 2½ months, so Kodiak deducts $12,000 for 2026.\n\n**$20,000.** This defers the two shareholders' bonuses but deducts the daughter's $8,000 along with the office manager's $12,000. She owns no stock, but a person related to a shareholder under §267(b) is related to the S corporation too, and a child is family.\n\n**$40,000.** This applies the C corporation's more-than-50% test, so only Riley's $50,000 waits: $90,000 - $50,000 = $40,000. For an S corporation, any shareholder is related for the matching rule, however small the stake, so Jordan's 5% is enough, and the daughter is related through Jordan.\n\n**$90,000.** This deducts every bonus because all were paid on January 15, 2027, within 2½ months after year-end. That timing rule helps only employees who are not related to the corporation. For a related cash-method payee, the matching rule controls.",
+      "followups": [
+        "Would the answer change if Kodiak were a C corporation?",
+        "Is a shareholder's niece related to the S corporation?",
+        "Does the same rule apply to a personal service corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00780.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the special matching rule for S corporations in §267(e).\n\nIn plain English, an accrual-method S corporation could deduct a year-end bonus while a cash-method owner reports it only the next year. For the matching rule, the Code closes that gap broadly: the more-than-50% test that normally decides whether an owner and a corporation are related drops away.\n\nThe rules:\n\n- For the matching rule alone, an S corporation and **every** shareholder are related, whatever the size of the stake, counting shares owned directly or constructively.\n- Anyone related to a shareholder under §267(b), such as a shareholder's child, is related to the corporation too.\n- Employees who own no stock and are not related to a shareholder are unaffected: a bonus fixed by year-end and paid within 2½ months after it is deductible in the year it accrues.\n\n| Employee | Why | 2026 deduction |\n|---|---|---:|\n| Riley | Shareholder (60%) | $0 |\n| Jordan | Shareholder (5%) | 0 |\n| Jordan's daughter | Child of a shareholder | 0 |\n| Office manager | Owns no stock, unrelated | 12,000 |\n| Total | | $12,000 |\n\nThe $78,000 of bonuses to related employees is deducted in 2027, when they report it. Had Kodiak been a C corporation, only Riley would have been related, and Kodiak would have deducted $40,000 for 2026. See [The Matching Rule for S Corporations](/tcp/property-transactions/related-party-transactions#the-matching-rule-for-s-corporations).",
+      "followups": [
+        "Does the S corporation rule apply to losses on sales too?",
+        "What if the daughter were Jordan's niece instead?",
+        "Does a shareholder's spouse count as related to Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00780.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note the payer's type and method.** Kodiak is an accrual-method S corporation paying cash-method employees, so the §267(e) matching rule applies to anyone related to it.\n2. **Mark the shareholders.** Riley (60%) and Jordan (5%) own stock. For an S corporation, any stake makes a shareholder related: $50,000 + $20,000 = $70,000 deferred.\n3. **Mark people related to a shareholder.** Jordan's daughter is a lineal descendant of a shareholder, so she is related too: $8,000 deferred.\n4. **Test the rest under the normal timing rule.** The office manager owns no stock and is unrelated. The bonus was fixed on December 31, 2026, and paid on January 15, 2027, within 2½ months, so $12,000 is deductible for 2026.\n5. **Check the total.** $90,000 of bonuses - $78,000 deferred to 2027 = $12,000 for 2026.\n\nAnswer: $12,000.\n\nWhen the payer is an S corporation, skip the 50% arithmetic for the matching rule. Ask only whether the employee owns any stock or is related to someone who does.",
+      "followups": [
+        "When will Kodiak deduct the $78,000?",
+        "What if the office manager owned one share?",
+        "Is Jordan's daughter related under the C corporation test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00780.mcq-explain-choices": 1,
+    "MCQ-TCP-00780.mcq-concept": 1,
+    "MCQ-TCP-00780.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01027",
+  "hash": "723525c2d667",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01027.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. In Year 3, discontinued operations include the division's operating loss for the period and the loss on the sale, measured against the carrying amount after the Year 2 impairment, both net of tax.\n\n**$30,000.** This reports only the operating loss: $40,000 × 75%. The gain or loss on disposal is the second part of discontinued operations, so the $20,000 loss on the sale belongs here too.\n\n**$45,000.** This is the answer. The loss on the sale is $750,000 - $730,000 = $20,000. Adding the $40,000 operating loss gives $60,000 before tax, and the 25% tax benefit of $15,000 leaves $45,000.\n\n**$60,000.** This is the pretax total. Discontinued operations are reported net of tax.\n\n**$157,500.** This measures the loss on the sale from the $900,000 carrying amount before the impairment: $900,000 - $730,000 = $170,000, plus the $40,000 operating loss, times 75%. The $150,000 impairment was already reported in Year 2 and reduced the carrying amount to $750,000. Measuring from $900,000 counts it twice.\n\n| Year 3 item | Pretax | Net of 25% tax |\n|---|---:|---:|\n| Loss from operations | $40,000 | $30,000 |\n| Loss on sale ($750,000 - $730,000) | 20,000 | 15,000 |\n| Loss from discontinued operations | $60,000 | $45,000 |",
+      "followups": [
+        "How was the Year 2 impairment loss presented?",
+        "What if the division sold for $800,000 instead?",
+        "Must the loss on the sale appear on the face?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01027.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two parts of discontinued operations and how a write-down in one year affects the gain or loss on disposal the next.\n\nThe idea: once a component held for sale has been written down, its new carrying amount is the starting point for everything that follows. The impairment loss is reported once, in the year it is recognized, and the eventual sale produces only the difference between the proceeds and that written-down amount.\n\nThe rules:\n\n- The results of a discontinued operation have two parts, each reported net of tax: the income or loss from operations for the period, and the gain or loss on disposal, which includes any impairment loss recognized when the component is classified as held for sale.\n- A component held for sale is measured at the lower of its carrying amount or fair value less costs to sell.\n- The disposal gain or loss may be shown on the face of the income statement or disclosed in the notes.\n\nApplied to Polar: the Year 2 impairment of $150,000 brought the net assets to $750,000. In Year 3, the sale for $730,000 net of costs to sell produces a $20,000 loss. With the $40,000 operating loss, the pretax loss is $60,000, or $45,000 after the 25% tax benefit.\n\nSee [Measuring and Presenting the Results](/far/financial-statement-presentation/income-statement#measuring-and-presenting-the-results).",
+      "followups": [
+        "How would Year 2 look in Polar's comparative statements?",
+        "What if fair value rose before the sale?",
+        "Is depreciation recorded on the division in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01027.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the written-down carrying amount.** After the Year 2 impairment, the net assets were carried at $750,000.\n2. **Compute the loss on the sale.** $750,000 - $730,000 = $20,000.\n3. **Add the operating loss for Year 3.** $20,000 + $40,000 = $60,000 pretax.\n4. **Apply the tax benefit.** $60,000 × 25% = $15,000.\n5. **Net it.** $60,000 - $15,000 = $45,000.\n\nThe loss from discontinued operations, net of tax, is $45,000. On the exam, measure a disposal against the carrying amount on the date of sale, not the amount before earlier write-downs.",
+      "followups": [
+        "What was Polar's Year 2 impairment loss net of tax?",
+        "What if Polar had sold the division for $760,000?",
+        "Where would the $45,000 appear on the income statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01027.mcq-explain-choices": 1,
+    "MCQ-FAR-01027.mcq-concept": 1,
+    "MCQ-FAR-01027.mcq-steps": 1
+  }
+}

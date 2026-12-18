@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00674",
+  "hash": "584cd8fcecaf",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00674.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. For gains invested before 2027, the deferred gain is taxed no later than December 31, 2026, reduced by the 10% basis increase Riley earned by holding the investment 5 years.\n\n**$0.** This keeps the gain deferred until Riley sells. For gains invested before 2027, deferral ended on December 31, 2026, even without a sale.\n\n**$85,000.** This applies the 15% basis increase, which required holding the investment 7 years before December 31, 2026. June 2021 to December 31, 2026, is about 5 and a half years.\n\n**$90,000.** This is the answer. By June 2026, Riley had held the investment 5 years, so her basis rose by 10% × $100,000 = $10,000. On December 31, 2026, she includes $100,000 - $10,000 = $90,000.\n\n**$100,000.** This taxes the whole deferred gain and skips the 10% basis increase Riley earned by holding the investment 5 years before December 31, 2026.\n\nThe investment's $130,000 value is there to distract. It exceeds the deferred gain, so it does not limit the amount included. Its $30,000 of appreciation would be tax-free if Riley holds the investment for 10 years.",
+      "followups": [
+        "What if Riley had invested in June 2019?",
+        "What happens to the $30,000 of appreciation?",
+        "How do the rules differ for gains invested in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00674.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests the qualified opportunity fund rules for gains invested before 2027.\n\nFor those gains, deferral has a hard stop. The deferred gain is taxed at the earlier of a sale of the QOF investment or December 31, 2026. The longer the taxpayer held the investment before that date, the larger the basis increase, which reduces the gain included:\n\n| Held before December 31, 2026 | Basis increase |\n|---|---|\n| Less than 5 years | None |\n| At least 5 years | 10% of the deferred gain |\n| At least 7 years | 15% of the deferred gain |\n\nRiley invested in June 2021, so by December 31, 2026, she had held the investment about 5 and a half years: enough for 10%, not enough for 15%. Her basis increase is 10% × $100,000 = $10,000, and she includes $100,000 - $10,000 = $90,000 in 2026. The investment's $130,000 value exceeds the deferred gain, so it does not limit the amount included.\n\nThe 10-year rule still matters for her: if she keeps the investment 10 years, its appreciation is tax-free. See [Qualified Opportunity Fund Deferral](/tcp/property-transactions/nontaxable-disposition-of-assets#qualified-opportunity-fund-deferral).",
+      "followups": [
+        "Did Riley have to sell to trigger the gain?",
+        "When does Riley's 10-year holding period end?",
+        "What changes for gains invested after 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00674.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rules.** Riley invested in 2021, before 2027, so the deferred gain is taxed at the earlier of a sale or December 31, 2026. She has not sold, so December 31, 2026, controls.\n2. **Count the years held before that date.** June 2021 to December 31, 2026: about 5 and a half years. At least 5, less than 7.\n3. **Find the basis increase.** 10% × $100,000 = $10,000.\n4. **Find the amount included.** $100,000 - $10,000 = $90,000.\n5. **Check the investment's value.** $130,000 exceeds the deferred gain, so the value does not limit the amount.\n\nAnswer: $90,000.\n\nCount Riley's holding years only up to December 31, 2026. Time after that date earns no further basis increase on a pre-2027 gain.",
+      "followups": [
+        "What if Riley had invested in March 2022?",
+        "What if Riley had sold the investment in 2025?",
+        "Why doesn't the $130,000 value change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00674.mcq-explain-choices": 1,
+    "MCQ-TCP-00674.mcq-concept": 1,
+    "MCQ-TCP-00674.mcq-steps": 1
+  }
+}

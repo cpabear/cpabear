@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00275",
+  "hash": "39f9659d1f1d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00275.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,500,000. That is the break point: the total new capital whose common equity part uses up this year's retained earnings, $1,500,000 ÷ 0.60.\n\n**$900,000.** This multiplies retained earnings by the equity weight: $1,500,000 × 0.60 = $900,000. That is the common equity inside $1,500,000 of total capital, not the break point. The question asks how much total capital Panda can raise before the equity part needs more than $1,500,000, which means dividing by the weight, not multiplying.\n\n**$2,500,000.** This is the answer. Retained earnings available are $3,000,000 × (1 - 50%) = $1,500,000. Each dollar of new capital is 60% common equity, so retained earnings cover the equity for $1,500,000 ÷ 0.60 = $2,500,000 of total capital: $750,000 of debt, $250,000 of preferred stock, and $1,500,000 of retained earnings. Beyond that, Panda must issue new common stock, which costs more because of flotation costs, so its WACC steps up.\n\n**$3,750,000.** This divides by 40%, the combined weight of debt and preferred stock: $1,500,000 ÷ 0.40. Retained earnings fund only the common equity part of each dollar raised, which is 60%. Preferred stock is a separate source, not common equity.\n\n**$5,000,000.** This divides all of net income by the equity weight: $3,000,000 ÷ 0.60. Panda pays half of its net income as dividends, so only $1,500,000 is retained and available to fund new investment.\n\nThe 6% after-tax cost of debt is there to distract. It affects the level of WACC on each side of the break point, but not where the break point falls.",
+      "followups": [
+        "What would Panda's WACC be on each side of $2,500,000?",
+        "Could running out of cheaper debt create another break point?",
+        "Why does new common stock cost more than retained earnings?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00275.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the marginal cost of capital and its break point.\n\nThe idea: a company raises new capital in its target proportions, so every dollar it raises is part debt, part preferred stock, and part common equity. The common equity part comes first from retained earnings, which carry no flotation costs. Retained earnings are limited, though. Once this year's are used up, the equity part must come from newly issued shares, which cost more because the company nets the price less flotation costs. At that point WACC steps up. The level of total new capital where it happens is the break point:\n\n$$\\text{Break point} = \\frac{\\text{Retained earnings available}}{\\text{Equity weight in the target structure}}$$\n\nThe schedule of WACC at each level of new financing is the marginal cost of capital, and a project should be judged against the cost of the capital that will actually fund it.\n\nFor Panda:\n\n| Item | Amount |\n|---|--:|\n| Net income | $3,000,000 |\n| Less: dividends, 50% | (1,500,000) |\n| Retained earnings available | $1,500,000 |\n| Divided by the common equity weight | ÷ 0.60 |\n| Break point | $2,500,000 |\n\nAt $2,500,000 of new capital, the mix is $750,000 of debt (30%), $250,000 of preferred stock (10%), and $1,500,000 of common equity (60%), which uses up the retained earnings exactly. Every dollar beyond $2,500,000 needs new common stock, so WACC rises there. See [The Marginal Cost of Capital](/bar/business-analysis-prospective/capital-structure#the-marginal-cost-of-capital).",
+      "followups": [
+        "Which projects should be judged at the higher WACC?",
+        "How does flotation cost change the cost of new equity?",
+        "Why does WACC use market value weights?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00275.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the retained earnings available.** Net income less dividends: $3,000,000 × (1 - 50%) = $1,500,000.\n2. **Find the common equity weight.** The target structure is 30% debt, 10% preferred stock, and 60% common equity. Retained earnings fund only the common equity part, so the weight is 0.60. Preferred stock is not part of it.\n3. **Divide.** Break point = $1,500,000 ÷ 0.60 = $2,500,000.\n4. **Check the mix at the break point.** Debt: $2,500,000 × 30% = $750,000. Preferred stock: $2,500,000 × 10% = $250,000. Common equity: $2,500,000 × 60% = $1,500,000, exactly the retained earnings available.\n5. **Set aside what the formula does not use.** The 6% after-tax cost of debt changes how high WACC is, not where it steps up.\n\nThe answer is $2,500,000.\n\nOn the exam, check your break point by multiplying it by the equity weight. The result should equal the retained earnings available; if it does not, recheck the weight and whether you divided by it.",
+      "followups": [
+        "What if Panda paid out only 20% as dividends?",
+        "How do I find WACC beyond the break point?",
+        "What happens to the last $1,000,000 if Panda raises $3,500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00275.mcq-explain-choices": 2,
+    "MCQ-BAR-00275.mcq-concept": 2,
+    "MCQ-BAR-00275.mcq-steps": 2
+  }
+}

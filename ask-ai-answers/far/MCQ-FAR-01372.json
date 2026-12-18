@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01372",
+  "hash": "32095bf1c413",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01372.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $53,460. An unconditional pledge is recognized when made, at the present value of the expected cash when payments stretch beyond a year, and a pledge payable in later periods carries an implied time restriction.\n\n**$0.** This treats the pledge as without donor restrictions because the donor named no purpose. Cash due in later periods gives the pledge an implied time restriction, so the whole recognized amount is revenue with donor restrictions in Year 1.\n\n**$53,460.** This is the answer: $20,000 × 2.673012. The first installment is due a year after the promise and the others follow yearly, so the payments form an ordinary annuity.\n\n**$56,668.** This uses the annuity due factor: $20,000 × 2.833393. An annuity due assumes the first payment comes at once, on December 31, Year 1. Here the first payment is a year away.\n\n**$60,000.** This records the pledge at its face amount. Pledges due in more than one year are recorded at the present value of the estimated future cash flows.\n\nAfter Year 1, the $6,540 discount ($60,000 - $53,460) is accreted over Year 2 to Year 4 as additional contribution revenue, not interest income. Each installment is released from the time restriction as it comes due.",
+      "followups": [
+        "How much discount is accreted in Year 2?",
+        "What if Bear Haven expected 5% to be uncollectible?",
+        "When is each installment released from restriction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01372.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an NFP measures and classifies a multi-year pledge.\n\n**The idea.** A promise of $60,000 paid over three years is worth less today than $60,000 in hand, so the NFP records what the promise is worth now. And because the money cannot be spent until it arrives, the pledge is treated as restricted by time even if the donor said nothing about how to use it.\n\n**The rule.** An unconditional pledge is recognized as a receivable and revenue when it is made. Pledges due in more than one year are recorded at the present value of the estimated future cash flows, and the discount is later accreted as additional contribution revenue, not interest income. Cash due in a later period gives the pledge an implied time restriction, so it is revenue with donor restrictions.\n\n**Applied here.** Three $20,000 payments, the first a year after the promise, form an ordinary annuity: $20,000 × 2.673012 = $53,460. Bear Haven expects to collect it all, so no allowance is needed. The whole $53,460 is contribution revenue with donor restrictions for Year 1.\n\nSee [Unconditional Promises to Give (Pledges)](/far/specialized-reporting/not-for-profit-accounting#unconditional-promises-to-give-pledges).",
+      "followups": [
+        "How is the discount accreted in Year 2?",
+        "How is a pledge due within one year measured?",
+        "What journal entry records this pledge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01372.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the pledge is unconditional.** It is, so it is recognized when made, on December 31, Year 1.\n2. **Identify the timing of the cash.** Payments start one year after the promise: an ordinary annuity of three payments.\n3. **Compute the present value.** $20,000 × 2.673012 = $53,460.24, or $53,460.\n4. **Consider collectibility.** Bear Haven expects to collect it all, so there is no allowance.\n5. **Classify it.** The cash comes in later periods, so the pledge carries an implied time restriction: with donor restrictions.\n\nContribution revenue with donor restrictions is $53,460. On the exam, check whether the first payment is now or a period away before choosing an annuity factor.",
+      "followups": [
+        "What is the receivable's balance at the end of Year 2?",
+        "How would an uncollectible estimate change the entry?",
+        "Why is the accretion contribution revenue, not interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01372.mcq-explain-choices": 1,
+    "MCQ-FAR-01372.mcq-concept": 1,
+    "MCQ-FAR-01372.mcq-steps": 1
+  }
+}

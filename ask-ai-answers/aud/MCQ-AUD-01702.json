@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01702",
+  "hash": "ea2de95e394f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01702.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an unmodified opinion with no added paragraph. The opinion speaks to whether the statements present fairly in all material respects, and misstatements that are not material, alone or together, do not change that.\n\n**Unmodified opinion with no added paragraph.** This is the answer. Bear's uncorrected misstatements total $40,000 against materiality of $250,000, and the auditor has concluded that they are not material individually or in the aggregate. The auditor also has sufficient appropriate evidence for every account. With no material misstatement and no scope limitation, the report is clean.\n\n**Unmodified opinion with an emphasis-of-matter paragraph.** This treats the error as something readers must be warned about. An emphasis-of-matter paragraph directs readers to a matter that is appropriately presented or disclosed in the statements. An immaterial uncorrected error is not such a matter, so there is nothing to emphasize.\n\n**Unmodified opinion that states the uncorrected amount.** This reads the opinion as a statement that the figures are exact, so that any known difference must be reported. The opinion covers only material respects, and the report says nothing about misstatements below that line.\n\n**Qualified opinion.** This treats any known misstatement as a reason to qualify. A qualified opinion requires a misstatement that is material but not pervasive, or a scope limitation whose possible effects are material. A $40,000 error that the auditor has judged immaterial meets neither test.\n\nThe key phrase is \"present fairly, in all material respects,\" which is not the same as \"free of error.\" An unmodified opinion can sit on statements that still contain immaterial errors.",
+      "followups": [
+        "What if the uncorrected misstatements totaled $300,000?",
+        "How would a material but not pervasive misstatement change the report?",
+        "Why is the opinion based on reasonable assurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01702.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an unmodified opinion actually says. In plain English, a clean opinion tells readers that the statements are reliable in every respect that matters to their decisions. It does not promise that every number is exact.\n\nThe rule: an unmodified opinion states that the financial statements present fairly, in all material respects, the entity's financial position, results of operations, and cash flows in accordance with the applicable financial reporting framework. It rests on reasonable assurance, a high level of assurance but not a guarantee. The AICPA calls it \"unmodified\" and the PCAOB \"unqualified\"; both mean a clean opinion. The opinion is modified only when the statements are materially misstated or the auditor cannot obtain sufficient appropriate evidence.\n\nApplied to Bear: the uncorrected misstatements total $40,000, well below the $250,000 materiality for the statements as a whole, and the auditor has concluded that they are not material in the aggregate. The auditor has the evidence it needs for every account. Neither trigger for a modification exists, so the statements present fairly in all material respects even though they are not perfect. The report carries an unmodified opinion, with no paragraph added about the error.\n\nThe chapter's section [The Unmodified Opinion](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#the-unmodified-opinion) explains what the phrase does and does not say.",
+      "followups": [
+        "What level of assurance does an audit opinion provide?",
+        "When does a misstatement lead to a qualified opinion?",
+        "Can an issuer's unqualified opinion cover immaterial errors too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01702.mcq-explain-choices": 1,
+    "MCQ-AUD-01702.mcq-concept": 1
+  }
+}

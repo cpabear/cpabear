@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00055",
+  "hash": "2bf55f054921",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00055.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $135,000. Depreciation stops when a component is classified as held for sale, so Year 2 bears only six months of it, and the result is reported net of tax.\n\n**$45,000.** This deducts a full year's depreciation: ($1,800,000 - $1,500,000 - $240,000) × 75% = $45,000. Depreciation stopped on July 1, when the division was classified as held for sale, so only January through June, $120,000, is recorded.\n\n**$135,000.** This is the answer. Depreciation for January through June is $240,000 × 6/12 = $120,000. Pretax income from operations is $1,800,000 - $1,500,000 - $120,000 = $180,000, and after the 25% tax it is $180,000 × 75% = $135,000.\n\n**$180,000.** This is the pretax amount. The results of discontinued operations are reported net of tax.\n\n**$225,000.** This leaves out depreciation entirely: ($1,800,000 - $1,500,000) × 75% = $225,000. The division was held and used, and depreciated, from January through June.\n\nBecause fair value less costs to sell exceeded the carrying amount, there is no impairment loss to add.",
+      "followups": [
+        "What if fair value less costs to sell fell below carrying amount?",
+        "Does interest on the division's debt stop too?",
+        "Is head office overhead charged to the division included?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00055.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which costs go into the income or loss from operations of a discontinued component, and in particular when depreciation stops.\n\nOnce a component is classified as held for sale, the company expects to recover its cost by selling it, not by using it. Depreciation spreads the cost of an asset over its use, so it stops, and the assets are carried at the lower of carrying amount or fair value less costs to sell instead. Before that date, the component was held and used, and depreciation ran as usual.\n\nSo the division's results include depreciation up to the held-for-sale date and none after it:\n\n| Kodiak's software division, Year 2 | Amount |\n|---|---:|\n| Revenues | $1,800,000 |\n| Operating expenses other than depreciation | (1,500,000) |\n| Depreciation, January through June ($240,000 × 6/12) | (120,000) |\n| Pretax income from operations | 180,000 |\n| Income tax expense (25%) | (45,000) |\n| **Income from operations, net of tax** | **$135,000** |\n\nOnly depreciation and amortization stop. Interest and other expenses on the liabilities of the disposal group keep being accrued. Because fair value less costs to sell stayed above the carrying amount, there is no impairment loss. See [Depreciation, Interest, and Overhead](/far/financial-statement-presentation/income-statement#depreciation-interest-and-overhead).",
+      "followups": [
+        "Why does depreciation stop when an asset is held for sale?",
+        "Which interest is allocated to discontinued operations?",
+        "How are the division's results for earlier years shown?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00055.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find depreciation through the held-for-sale date.** The division was classified on July 1, so January through June: $240,000 × 6/12 = $120,000.\n2. **Compute pretax income from operations.** $1,800,000 - $1,500,000 - $120,000 = $180,000.\n3. **Check for an impairment loss.** Fair value less costs to sell exceeded the carrying amount throughout, so there is none.\n4. **Apply the tax.** $180,000 × 25% = $45,000 of tax, and $180,000 - $45,000 = $135,000.\n\nIncome from operations of the discontinued division, net of tax: $135,000.\n\nOn the exam, when a stem gives annual depreciation and a held-for-sale date during the year, prorate depreciation to that date and stop.",
+      "followups": [
+        "What if the division met the criteria on October 1?",
+        "Where is the $45,000 of tax reported?",
+        "What if the division were sold at a gain in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00055.mcq-explain-choices": 1,
+    "MCQ-FAR-00055.mcq-concept": 1,
+    "MCQ-FAR-00055.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00336",
+  "hash": "41e86d2f64fb",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00336.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,000; $10,000. Because Grizzly still has AE&P from its C years, the distribution comes out in layers: AAA, then AE&P, then remaining basis, then capital gain. The year's income goes into both AAA and stock basis before any of it is applied.\n\n**$0; $40,000.** This treats Grizzly as if it had no AE&P: $105,000 - $65,000 of basis = $40,000 of capital gain and no dividend. That is the rule for most S corporations, but when AE&P remains, the part of a distribution beyond AAA is a dividend first.\n\n**$30,000; $10,000.** This is the answer. Income raises AAA to $50,000 and basis to $65,000. The first $50,000 comes from AAA, tax-free, and leaves $15,000 of basis. The next $30,000 is a dividend that exhausts AE&P. The last $25,000 returns the remaining $15,000 of basis and produces $10,000 of capital gain.\n\n**$30,000; $25,000.** This reduces stock basis by the $30,000 dividend too, which wipes out the last $15,000 of basis and turns the whole final $25,000 into gain. The dividend layer is taxed to Sam, so it does not reduce his stock basis.\n\n**$30,000; $50,000.** This applies the distribution before the year's income, using beginning AAA of $10,000 and beginning basis of $25,000. After a $10,000 tax-free layer and the $30,000 dividend, the last $65,000 returns $15,000 of basis and leaves $50,000 of gain. Income increases AAA and basis before distributions are applied, so current-year income can come out tax-free.\n\nSam's stock basis ends at zero.",
+      "followups": [
+        "What if Grizzly elected to distribute AE&P first?",
+        "Why doesn't the dividend part reduce Sam's stock basis?",
+        "What would change if Grizzly had no AE&P?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00336.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of cash distributions from an S corporation that still has accumulated earnings and profits from its years as a C corporation.\n\nEach layer reflects whether the shareholders have already been taxed on the money. AAA tracks income taxed to them during the S years, so it comes out first and tax-free. AE&P was earned in C years and never taxed to them, so it comes out as a dividend. Only then does basis come back, and anything beyond basis is capital gain.\n\n| Order | Source | Sam's $105,000 | Treatment |\n|---|---|---:|---|\n| 1 | AAA ($10,000 + $40,000) | $50,000 | Tax-free; basis falls from $65,000 to $15,000 |\n| 2 | AE&P | 30,000 | Dividend; basis unchanged |\n| 3 | Remaining basis | 15,000 | Tax-free return of capital |\n| 4 | Excess | 10,000 | Capital gain |\n\nTwo details drive the numbers. First, the year's $40,000 of income increases both AAA and stock basis before the distribution is applied. Second, the dividend layer does not reduce stock basis, because Sam is taxed on it; that keeps $15,000 of basis for the third layer.\n\nSam reports a $30,000 dividend and $10,000 of capital gain. See [Cash Distributions](/tcp/entity-tax-compliance/s-corporations#cash-distributions).",
+      "followups": [
+        "What is AAA, and where is it reported?",
+        "Can Grizzly reverse the AAA and AE&P layers?",
+        "How does tax-exempt income affect AAA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00336.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the year's income first.** AAA: $10,000 + $40,000 = $50,000. Stock basis: $25,000 + $40,000 = $65,000.\n2. **Take the first layer from AAA.** $50,000 is tax-free and reduces basis to $65,000 - $50,000 = $15,000. Left to distribute: $105,000 - $50,000 = $55,000.\n3. **Take the second layer from AE&P.** $30,000 is a dividend. It exhausts AE&P and does not reduce basis. Left: $55,000 - $30,000 = $25,000.\n4. **Return the remaining basis.** $15,000 is tax-free, and basis falls to zero. Left: $25,000 - $15,000 = $10,000.\n5. **Tax the excess as capital gain.** $10,000.\n6. **Answer in the order asked.** Dividend, then capital gain: $30,000; $10,000.\n\nLay out the four layers as a ladder and work down it, keeping a running balance of what is left to distribute. The dividend rung is the one that leaves basis alone.",
+      "followups": [
+        "What if the distribution had been only $60,000?",
+        "What are Grizzly's AAA and AE&P after the distribution?",
+        "What if Sam's beginning basis had been $60,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00336.mcq-explain-choices": 1,
+    "MCQ-TCP-00336.mcq-concept": 1,
+    "MCQ-TCP-00336.mcq-steps": 1
+  }
+}

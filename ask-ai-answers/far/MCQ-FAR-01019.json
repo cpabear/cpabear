@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01019",
+  "hash": "2ea3cf82dbd7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01019.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $351,000. To go from accrual-basis expense to cash paid, run the chapter's cash-to-accrual formula backward: add the increase in prepaid expenses and add the decrease in accrued liabilities.\n\n**$329,000.** This reverses both adjustments: $340,000 - $5,000 - $6,000. It applies the cash-to-accrual signs to an accrual-to-cash problem. Here both changes mean Panda paid out more cash than it expensed.\n\n**$339,000.** This handles prepaid expenses correctly but subtracts the $6,000 decrease in accrued expenses: $340,000 + $5,000 - $6,000. A falling accrued balance means some Year 2 payments settled Year 1 expenses, so cash paid is higher than expense.\n\n**$341,000.** This handles accrued expenses correctly but subtracts the $5,000 increase in prepaid expenses: $340,000 - $5,000 + $6,000. A rising prepaid balance means Panda paid in Year 2 for costs of later periods, so cash paid is higher than expense.\n\n**$351,000.** This is the answer: $340,000 + $5,000 + $6,000.\n\n| Change | Meaning | Effect on cash paid |\n|---|---|---:|\n| Prepaid expenses up $5,000 | Paid now, expensed later | +$5,000 |\n| Accrued expenses down $6,000 | Paid now for last year's expense | +$6,000 |\n\nThe $520,000 of revenue does not enter the computation, and because none of the expenses is a noncash charge, there is nothing to take out.",
+      "followups": [
+        "How do I convert cash collections to accrual revenue?",
+        "What if prepaid expenses had decreased instead?",
+        "Why is the cash basis not GAAP?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01019.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Accrual-basis expense and cash paid differ only in timing. Prepaid expenses hold cash paid before the expense, and accrued liabilities hold expenses not yet paid. The changes in those two balances bridge the gap in either direction.\n\nThe rule: the chapter converts cash to accrual with expense = cash paid + increase in accrued liabilities - increase in prepaid expenses, and a decrease in either balance works the opposite way. Solving for cash gives cash paid = expense - increase in accrued liabilities + increase in prepaid expenses.\n\nApplied here: Panda's accrued expenses fell from $21,000 to $15,000, a $6,000 decrease, so Panda paid $6,000 more than its Year 2 expense to settle earlier accruals. Its prepaid expenses rose from $8,000 to $13,000, a $5,000 increase, so it paid another $5,000 for costs of later periods. Cash paid = $340,000 + $6,000 + $5,000 = $351,000.\n\nThe statement that none of the expenses is depreciation matters. A noncash charge would have to come out first, because no cash is ever paid for it.\n\nSee [Accrual Basis vs. Cash Basis](/far/introduction-and-conceptual-framework/conceptual-framework#accrual-basis-vs-cash-basis).",
+      "followups": [
+        "What does an increase in accrued liabilities mean?",
+        "How do unearned revenue changes affect accrual revenue?",
+        "How would depreciation change the cash paid computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01019.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with accrual expense.** $340,000.\n2. **Prepaid expenses.** $13,000 - $8,000 = $5,000 increase. Cash went out ahead of the expense, so add it: $345,000.\n3. **Accrued expenses payable.** $21,000 - $15,000 = $6,000 decrease. Cash paid off earlier accruals, so add it: $351,000.\n4. **Skip the noise.** The $520,000 of revenue is not needed, and there are no noncash expenses to remove.\n\nThe answer is $351,000. Exam habit: for each balance, ask whether cash left before or after the expense; a rising prepaid balance or a falling accrued balance means more cash out.",
+      "followups": [
+        "What if accrued expenses had increased by $6,000?",
+        "How do I find accrual expense from cash paid?",
+        "How would a $2,000 depreciation charge change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01019.mcq-explain-choices": 1,
+    "MCQ-FAR-01019.mcq-concept": 1,
+    "MCQ-FAR-01019.mcq-steps": 1
+  }
+}

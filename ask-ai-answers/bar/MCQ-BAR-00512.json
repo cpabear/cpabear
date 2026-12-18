@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00512",
+  "hash": "3ce84725429f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00512.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $950,000: $1,000,000 of sales less the $30,000 slotting fee and the $20,000 of the advertising payment above the service's fair value.\n\n**$910,000.** This deducts the whole $60,000 advertising payment along with the slotting fee: $1,000,000 - $30,000 - $60,000. The advertising is a distinct service that Bear could buy from others, so the part up to its $40,000 fair value is a purchase, reported as a selling expense. Only the $20,000 excess reduces revenue.\n\n**$950,000.** This is the answer: $1,000,000 - $30,000 - ($60,000 - $40,000) = $950,000.\n\n**$970,000.** This deducts the slotting fee but expenses the entire advertising payment. Bear receives only $40,000 of value for its $60,000. Paying a customer more than fair value for a service is in substance a price reduction, so the $20,000 excess reduces revenue.\n\n**$1,000,000.** This treats both payments as expenses. A slotting fee pays for shelf space, which is not a distinct good or service separate from the sale, so it reduces the transaction price. The advertising payment above fair value does too.\n\nEither way Bear's two payments cost it $90,000 in total. The question is only how that splits: $40,000 of selling expense and $50,000 of reduced revenue.",
+      "followups": [
+        "What if Bear could not estimate the advertising's fair value?",
+        "Is a coupon treated like the slotting fee?",
+        "What if the advertising were worth $70,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00512.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests consideration payable to a customer: cash, credits, coupons, or other value a seller pays to its customer.\n\nThe idea: when a seller pays its customer, it is usually handing back part of the price. Only when the seller buys something real from the customer, a distinct good or service like one it could buy from others, is the payment a purchase instead.\n\nThe rule: consideration payable to a customer reduces the transaction price unless it pays for a distinct good or service the customer provides to the seller. Even then, only the fair value of that good or service is a purchase. Any payment above fair value reduces the transaction price, and if the seller cannot estimate the fair value, the whole payment does.\n\n| Payment | Distinct service? | Purchase (expense) | Reduces revenue |\n|---|---|--:|--:|\n| Slotting fee, $30,000 | No | $0 | $30,000 |\n| Advertising, $60,000 | Yes, fair value $40,000 | 40,000 | 20,000 |\n| Total | | $40,000 | $50,000 |\n\nRevenue is $1,000,000 - $50,000 = $950,000, and the $40,000 of advertising is a selling expense.\n\nThe answer turns on two judgments: shelf space bought with a slotting fee is not a distinct service separate from the sale, and a payment above fair value is a price cut in disguise. That is why Bear's revenue is $950,000. See [Noncash Consideration and Consideration Payable to a Customer](/bar/technical-accounting-assets-and-revenue/revenue-recognition#noncash-consideration-and-consideration-payable-to-a-customer).",
+      "followups": [
+        "Why isn't shelf space a distinct service?",
+        "When is the reduction for a payment recognized?",
+        "How are shares granted to a customer treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00512.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the sales.** $1,000,000, all transferred to Polar in Year 1.\n2. **Classify the slotting fee.** Shelf space is not a distinct good or service, so the full $30,000 reduces revenue.\n3. **Classify the advertising.** It is a distinct service with a fair value of $40,000, so $40,000 is a selling expense.\n4. **Find the excess.** $60,000 - $40,000 = $20,000 paid above fair value reduces revenue.\n5. **Total the reductions.** $30,000 + $20,000 = $50,000.\n6. **Compute revenue.** $1,000,000 - $50,000 = $950,000.\n\nThe answer is $950,000.\n\nOn the exam, split every payment to a customer into two pieces: the fair value of any distinct good or service received, which is an expense, and everything else, which reduces revenue.",
+      "followups": [
+        "How much selling expense does Bear report?",
+        "What if the advertising were not a distinct service?",
+        "Would the answer change if Bear paid Polar in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00512.mcq-explain-choices": 1,
+    "MCQ-BAR-00512.mcq-concept": 1,
+    "MCQ-BAR-00512.mcq-steps": 1
+  }
+}

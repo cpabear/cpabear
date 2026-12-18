@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01803",
+  "hash": "c8f42c13d623",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01803.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,100,000. An enterprise fund reports every long-term liability that its own activity will repay, whatever secures it, including its share of the net pension liability.\n\n**$4,000,000.** This counts only the airport's revenue bonds. It misses two other proprietary liabilities: the general obligation bonds that landing fees will repay, and the airport's share of the net pension liability.\n\n**$4,600,000.** This adds the pension share but leaves out the $1,500,000 of terminal bonds, presumably because they are general obligation bonds backed by the county's full faith and credit. The activity that will repay a debt decides its category, not how the debt is secured. Landing fees will repay these bonds, so they belong to the airport.\n\n**$5,500,000.** This includes both kinds of bonds but leaves out the $600,000 pension share, as if net pension liabilities appeared only in the government-wide statements. A proprietary fund that participates in the plan reports its share of the net pension liability in its own statement of net position.\n\n**$6,100,000.** This is the answer: $4,000,000 + $1,500,000 + $600,000. The park bonds ($3,000,000) and the general government employees' compensated absences ($450,000) are general long-term liabilities. They appear only in the government-wide statement of net position, under governmental activities.\n\n| Liability | In the airport's statements? | Reason |\n|---|---|---|\n| Revenue bonds | Yes | Repaid from airport revenues |\n| Terminal bonds | Yes | Repaid from landing fees |\n| Airport's pension share | Yes | Proprietary funds report their share |\n| Park bonds | No | Repaid from property taxes |\n| General government compensated absences | No | Governmental activities |",
+      "followups": [
+        "Do the terminal bonds also appear in the government-wide statements?",
+        "What if property taxes repaid the terminal bonds instead?",
+        "Would the park bonds appear in any governmental fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01803.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the line between general and proprietary long-term liabilities. A general long-term liability belongs to governmental activities and is reported only in the government-wide statements, because governmental funds use the current financial resources measurement focus. A proprietary long-term liability belongs to business-type activities and is reported twice: in the proprietary fund's own statement of net position and in business-type activities in the government-wide statement of net position.\n\nThe rule that decides the category is which activity will repay the debt, not how it is secured. General obligation bonds backed by the government's full faith and credit are proprietary if an enterprise will repay them from its charges. Shared obligations follow the same logic: a proprietary fund that participates in a pension plan reports its own share of the net pension liability.\n\nApplied to the airport: the revenue bonds ($4,000,000), the terminal bonds that landing fees will repay ($1,500,000), and the airport's pension share ($600,000) are all proprietary, for $6,100,000. The park bonds and the general government's compensated absences belong to governmental activities, so they stay out of the airport's statements.\n\nSee [General vs. Proprietary Long-Term Liabilities](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#general-vs-proprietary-long-term-liabilities) for the side-by-side comparison.",
+      "followups": [
+        "When does a governmental fund report a long-term liability?",
+        "Are revenue bonds ever general long-term liabilities?",
+        "Where does an enterprise fund's landfill obligation go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01803.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the fund.** The airport is an enterprise fund, so its statement of net position reports its proprietary long-term liabilities.\n2. **Sort each liability by who repays it.** Revenue bonds: airport revenues, proprietary. Terminal bonds: landing fees, proprietary. Park bonds: property taxes, general. Compensated absences of general government employees: governmental activities, general.\n3. **Add the airport's share of shared liabilities.** Its share of the net pension liability, $600,000, is reported in the fund.\n4. **Add the proprietary items.** $4,000,000 + $1,500,000 + $600,000 = $6,100,000.\n\nThe airport reports $6,100,000. On the exam, ask of each debt \"whose revenues will repay it?\" before you look at how it is secured.",
+      "followups": [
+        "How much would governmental activities report for these items?",
+        "Does the airport report its own compensated absences too?",
+        "Would a county guarantee change where the revenue bonds go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01803.mcq-explain-choices": 1,
+    "MCQ-BAR-01803.mcq-concept": 1,
+    "MCQ-BAR-01803.mcq-steps": 1
+  }
+}

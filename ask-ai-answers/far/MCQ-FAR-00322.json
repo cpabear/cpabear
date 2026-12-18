@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00322",
+  "hash": "6b75d4bf917a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00322.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $320,000: the $300,000 of credit balances owed to vendors, plus the $20,000 of goods shipped FOB shipping point, which Kodiak owned and owed for at year-end.\n\n**$300,000.** This removes the debit balances correctly but leaves out the goods shipped FOB shipping point. Under FOB shipping point, title passes when the seller hands the goods to the carrier. The seller shipped on December 28, so Kodiak owns the goods and owes for them at December 31, even though they arrive January 3 and no invoice has been recorded.\n\n**$310,000.** This nets the debit balances against the payables: $300,000 - $10,000 + $20,000. Vendors that owe Kodiak refunds are not creditors, and one vendor's debit balance cannot offset what Kodiak owes other vendors. The $10,000 is reported separately as a current receivable.\n\n**$320,000.** This is the answer: $300,000 + $20,000. Accounts payable are the total of the credit balances, plus purchases for which title has passed.\n\n**$335,000.** This also adds the $15,000 shipped FOB destination. Under FOB destination, title passes when the goods arrive, on January 4, Year 2. At year-end they still belong to the seller, so Kodiak owes nothing for them.\n\nThe $290,000 balance in the control account, which agrees with the subledger, is a net figure. Agreement between the records does not make it the amount to report.",
+      "followups": [
+        "How does Kodiak report the $10,000 of debit balances?",
+        "What entry records the FOB shipping point goods?",
+        "What if the FOB destination goods arrived December 31?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00322.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two year-end items that change reported accounts payable even when the subledger and the ledger agree.\n\n**Goods in transit.** A buyer owes for goods once title passes, and the shipping terms say when:\n\n| Terms | Title passes | Goods in transit at year-end |\n|---|---|---|\n| FOB shipping point | When the seller ships | Buyer's goods and buyer's payable |\n| FOB destination | When the goods arrive | Seller's goods, no payable |\n\nKodiak's $20,000 shipment left the seller on December 28 FOB shipping point, so Kodiak records it in inventory and accounts payable at December 31. The $15,000 FOB destination shipment arrives January 4, Year 2, so it is a Year 2 purchase.\n\n**Vendor debit balances.** A debit balance arises when a company overpays a vendor, pays twice, or returns goods it has paid for. That vendor owes the company money, so it is not a creditor. Accounts payable are reported at the total of the credit balances, and the debit balances are reported separately as a current asset, such as other receivables. They are not netted, because a receivable from one vendor does not reduce what is owed to others.\n\nSo Kodiak reports accounts payable of $300,000 + $20,000 = $320,000 and a $10,000 receivable from the vendors it overpaid. See [Goods in Transit and Vendor Debit Balances](/far/liabilities/current-liabilities-and-contingencies#goods-in-transit-and-vendor-debit-balances).",
+      "followups": [
+        "Why can't debit balances offset other vendors' credit balances?",
+        "Who includes FOB destination goods in inventory at year-end?",
+        "How does a duplicate payment create a debit balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00322.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the credit balances, not the net balance.** The subledger's $290,000 is $300,000 of credit balances less $10,000 of debit balances. Accounts payable start at $300,000.\n2. **Set the debit balances aside.** The $10,000 owed back by overpaid vendors is a current receivable, reported separately.\n3. **Add goods shipped FOB shipping point before year-end.** Title passed on December 28, so add $20,000: $300,000 + $20,000 = $320,000.\n4. **Leave out goods shipped FOB destination.** Title passes on arrival, January 4, Year 2. Add nothing.\n5. **Answer.** Accounts payable at December 31, Year 1: $320,000.\n\nOn the exam, when a payables balance \"agrees with the subledger,\" check whether the subledger is net of debit balances. Gross them up first.",
+      "followups": [
+        "What if a vendor credit memo were also unrecorded?",
+        "What if the FOB shipping point goods were shipped January 2?",
+        "Is the vendor receivable current or noncurrent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00322.mcq-explain-choices": 1,
+    "MCQ-FAR-00322.mcq-concept": 1,
+    "MCQ-FAR-00322.mcq-steps": 1
+  }
+}

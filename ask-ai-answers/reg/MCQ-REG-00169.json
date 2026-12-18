@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00169",
+  "hash": "07935480e7e7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00169.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $55,000. Polar Bank never perfected, so its security interest is not effective against the trustee, and its $100,000 claim shares as a general unsecured claim: 55% × $100,000 = $55,000.\n\n**$0.** This treats the failure to perfect as wiping out the claim. The trustee can defeat an unperfected security interest in the equipment, but the $100,000 debt itself survives as a general unsecured claim, and it shares in what is left after the priority claims.\n\n**$55,000.** This is the answer. The estate has $50,000 + $100,000 = $150,000. Priority claims of $25,000 + $15,000 = $40,000 are paid first, leaving $110,000. General unsecured claims are Polar Bank's $100,000 plus $100,000 of trade claims, $200,000 in all, so each receives $110,000 / $200,000 = 55%. Polar Bank receives $55,000.\n\n**$70,000.** This treats Polar Bank as a secured creditor. It would then take the $50,000 from the equipment, and its $50,000 deficiency would share the $100,000 - $40,000 = $60,000 left for $150,000 of general claims, 40%, or $20,000 more. But an unperfected interest is not effective against the trustee, so Polar Bank has no claim to the equipment ahead of the others.\n\n**$75,000.** This shares all $150,000 among the general unsecured claims, $150,000 / $200,000 = 75%, and skips the priority claims. Administrative expenses and priority taxes are paid in full before general unsecured creditors receive anything.\n\nThe signed security agreement made Polar Bank's interest attach, so it was enforceable against Polar Co. itself. What it lacked was perfection, the step that makes an interest effective against third parties such as a bankruptcy trustee.",
+      "followups": [
+        "Would taking possession of the equipment have helped?",
+        "Why doesn't attachment alone protect Polar Bank?",
+        "Does Polar Co. still owe the unpaid $45,000 afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00169.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: what perfection does, and how a Chapter 7 trustee distributes the estate.\n\n**Perfection is what counts in bankruptcy.** Attachment makes a security interest enforceable against the debtor. Perfection makes it effective against third parties, including a bankruptcy trustee. Polar Bank's signed security agreement and loan made its interest attach, but it never filed a financing statement or took possession of the equipment, so the interest was unperfected. Against the trustee, Polar Bank is left with an unsecured claim for the full $100,000.\n\n**Then the estate is distributed in order.** Secured creditors are paid from their collateral, priority claims are paid in full, class by class, and general unsecured claims share what is left pro rata.\n\n| Step | Amount |\n|---|---:|\n| Estate: equipment $50,000 + other property $100,000 | $150,000 |\n| Less priority claims: administrative $25,000 + taxes $15,000 | $40,000 |\n| Left for general unsecured claims | $110,000 |\n| General unsecured claims: Polar Bank $100,000 + trade $100,000 | $200,000 |\n| Payout rate: $110,000 / $200,000 | 55% |\n\nPolar Bank receives 55% × $100,000 = $55,000, the same rate as the trade creditors, because without perfection the equipment is simply part of the estate. Had Polar Bank perfected, it would have taken the $50,000 from the equipment first. See [Perfection](/reg/business-law/debtor-creditor-relationships#perfection).",
+      "followups": [
+        "What does the trustee do with the equipment?",
+        "Who wins between an unperfected lender and a later filer?",
+        "Where do administrative expenses rank among priority claims?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00169.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide whether Polar Bank is secured.** It has a signed security agreement, so its interest attached, but it never filed or took possession. An unperfected interest is not effective against the trustee, so Polar Bank is a general unsecured creditor for $100,000.\n2. **Total the estate.** The equipment is simply estate property: $50,000 + $100,000 = $150,000.\n3. **Pay the priority claims.** Administrative expenses $25,000 + taxes $15,000 = $40,000, leaving $150,000 - $40,000 = $110,000.\n4. **Total the general unsecured claims.** Polar Bank $100,000 + trade $100,000 = $200,000.\n5. **Compute the payout rate.** $110,000 / $200,000 = 55%.\n6. **Compute Polar Bank's share.** 55% × $100,000 = $55,000.\n\nThe answer is $55,000.\n\nOn the exam, check perfection before you put any creditor at the top of a bankruptcy distribution. A security agreement alone does not make a creditor secured against the trustee.",
+      "followups": [
+        "What if administrative expenses had been $50,000?",
+        "Do priority taxes come before administrative expenses?",
+        "What if the trade claims were $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00169.mcq-explain-choices": 1,
+    "MCQ-REG-00169.mcq-concept": 1,
+    "MCQ-REG-00169.mcq-steps": 1
+  }
+}

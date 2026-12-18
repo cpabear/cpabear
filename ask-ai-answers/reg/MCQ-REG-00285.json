@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00285",
+  "hash": "ec7a72e772df",
+  "answers": [
+    {
+      "id": "MCQ-REG-00285.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,000; short-term. The shares were worth more than the father's basis at the date of the gift, so Taylor takes his $10,000 basis and recognizes $27,000 - $10,000 = $17,000. Because she uses the donor's basis, his holding period tacks on to hers, but the combined period runs only from March to December 2026, not more than a year, so the gain is short-term.\n\n**$2,000; long-term.** This applies the rules for inherited property: a basis equal to the $25,000 value at the transfer and an automatic long-term holding period. A gift carries over the donor's basis and holding period instead.\n\n**$2,000; short-term.** This uses the $25,000 value at the date of the gift as basis: $27,000 - $25,000. The value at the gift date becomes the basis only for a loss, and only when the property was worth less than the donor's basis. These shares had gained value, so Taylor takes her father's $10,000 basis.\n\n**$17,000; long-term.** This gets the gain right but treats gifted property as long-term automatically, which is the rule for inherited property. For a gift, the donor's holding period tacks on, and here his months plus Taylor's add up to less than a year.\n\n**$17,000; short-term.** This is the answer, as explained above.",
+      "followups": [
+        "What if Taylor had sold the shares in May 2027?",
+        "When does a donee's holding period start at the gift?",
+        "Would gift tax paid by her father change her basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00285.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two gift rules: carryover basis and the tacked holding period.\n\nWhen a gift is worth at least the donor's basis at the date of the gift, the donee takes the donor's adjusted basis. Because she uses his basis, his holding period tacks on to hers, so her holding period counts from when he acquired the property. Tacking is not the same as being long-term: the combined period still has to be more than a year.\n\nInherited property is the contrast. It takes a basis equal to its value at death and is always long-term, however briefly anyone held it.\n\n| | Gift worth at least the donor's basis | Inheritance |\n|---|---|---|\n| Basis | Donor's basis | Value at death |\n| Holding period | Donor's period tacks on | Always long-term |\n\nThe shares were worth $25,000 at the gift, more than her father's $10,000 basis, so Taylor's basis is $10,000 and her gain is $27,000 - $10,000 = $17,000. Her holding period starts with her father's in March 2026, and she sold in December 2026, less than a year later, so the gain is short-term. See [When FMV Is at Least the Donor's Basis](/reg/property-transactions/determination-of-basis#when-fmv-is-at-least-the-donors-basis).",
+      "followups": [
+        "What if the shares had been worth $8,000 at the gift?",
+        "Why does tacking depend on using the donor's basis?",
+        "How would the dual basis rule change the holding period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00285.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare the value at the gift date with the donor's basis.** $25,000 is more than $10,000, so Taylor takes the donor's basis.\n2. **Compute the gain.** $27,000 - $10,000 = $17,000.\n3. **Tack on the holding period.** Using the donor's basis means his holding period counts, starting in March 2026, when he bought the shares.\n4. **Measure it.** March 2026 to December 2026 is less than a year, so the gain is short-term.\n5. **Answer in the order asked.** Gain, then holding period: $17,000; short-term.\n\nOn the exam, tacking adds the donor's time but does not make a gain long-term by itself. Count the months from the donor's purchase.",
+      "followups": [
+        "What if the father had bought the shares in 2024?",
+        "What if Taylor had sold the shares for $8,000?",
+        "Is the result different if Taylor inherited the shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00285.mcq-explain-choices": 1,
+    "MCQ-REG-00285.mcq-concept": 1,
+    "MCQ-REG-00285.mcq-steps": 1
+  }
+}

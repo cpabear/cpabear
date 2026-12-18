@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00402",
+  "hash": "a504e38dd6bf",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00402.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Control 7, Continuous Vulnerability Management. Scanning every server and workstation monthly for missing patches and known flaws, ranking the findings by severity, and fixing each by a severity-based deadline is continuous assessment and remediation of vulnerabilities.\n\n**Control 4, Secure Configuration of Enterprise Assets and Software.** Control 4 sets and maintains secure configurations for devices and software, such as hardened settings and disabled services. It is close in spirit, since both keep systems in a secure state. But finding and fixing missing patches and known software flaws is vulnerability management.\n\n**Control 7, Continuous Vulnerability Management.** This is the answer. Control 7 calls for continuously assessing assets for vulnerabilities and remediating them. Grizzly's monthly automated scans do the assessing, and the severity rankings and deadlines track each finding to remediation.\n\n**Control 13, Network Monitoring and Defense.** Control 13 monitors network traffic and defends against threats as they happen, through traffic analysis, centralized alerts, and intrusion detection and prevention. It watches for attacks in progress; it does not scan systems for missing patches.\n\n**Control 18, Penetration Testing.** Control 18 describes the annual test by the outside firm, which simulates an attacker's methods to find and exploit weaknesses. That is why it appears in the stem. But the question asks about the monthly scans, not the annual test.\n\nThe yearly penetration test is a real CIS practice, included to make sure the question turns on the difference between finding known weaknesses and testing defenses the way an attacker would.",
+      "followups": [
+        "How does a penetration test go beyond a vulnerability scan?",
+        "Which Implementation Group would include these scans?",
+        "What does Control 4 cover in practice?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00402.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between two CIS Controls that both look for weaknesses: Control 7 and Control 18.\n\nThe idea: there are two ways to find out whether your defenses have holes. One is to check systematically for weaknesses that are already known, such as missing patches, and fix them on a schedule. The other is to act like an attacker and try to get in, which shows whether the weaknesses can actually be exploited.\n\n| Control | What it does | Grizzly's practice |\n|---|---|---|\n| **7, Continuous Vulnerability Management** | Continuously assesses assets for known vulnerabilities and remediates them | Monthly scans, severity rankings, deadlines |\n| **18, Penetration Testing** | Tests defenses by simulating an attacker's methods to find and exploit weaknesses | Annual test by an outside firm |\n\nControl 7 is a cycle: scan, rank, fix, and scan again. Control 18 is a test of whether an attack would succeed, and it reaches people and processes as well as technology. A mature program does both, as Grizzly does, but they are separate Controls.\n\nThe question asks only about the monthly scanning and remediation, so the answer is Control 7. Control 4 (secure configurations) and Control 13 (watching network traffic) protect systems too, but neither is about finding and fixing known flaws. See [CIS Controls v8.1](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#cis-controls-v81).",
+      "followups": [
+        "Do penetration testers target people as well as systems?",
+        "How do Controls 12 and 13 differ?",
+        "What does Control 4 do that Control 7 does not?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00402.mcq-explain-choices": 1,
+    "MCQ-ISC-00402.mcq-concept": 1,
+    "MCQ-ISC-00402.mcq-remember": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00020",
+  "hash": "c341136b6eed",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00020.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The two tend to move together.\" A scatter plot shows correlation: whether, and how closely, two variables move together. It cannot show that one causes the other.\n\n**The two tend to move together.** This is the answer. Months with more advertising tended to have higher sales, and that pattern is exactly what the plot establishes.\n\n**Advertising spending causes higher sales.** Correlation is not proof of cause. Both could rise for a third reason, such as a busy season in which Polar advertises more because demand is already high.\n\n**Cutting advertising would reduce sales.** This predicts what would happen if Polar changed its advertising, which depends on advertising driving sales. The plot does not establish that link, so it cannot support the prediction.\n\n**Higher sales cause Polar to advertise more.** This reverses the direction, but it is still a claim about cause. The plot shows only that the two move together, not which drives the other, or whether either does.\n\nThe 36 months of data make the pattern more credible as a correlation, but no amount of data turns a scatter plot into proof of cause. Before concluding that advertising drives sales, Polar's analyst would look for other explanations, such as seasonality, and for further evidence.",
+      "followups": [
+        "What statistic measures how closely two variables move together?",
+        "How could seasonality create this pattern?",
+        "What evidence would support advertising causing sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00020.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the outputs of data analytics can and cannot tell an analyst.\n\nThe idea: analytic tools find patterns, but a pattern is not an explanation. As the chapter puts it, analytics supports judgment; it does not replace it. A trend chart can show that revenue spikes every December, but the analyst still has to decide whether that is normal seasonality, channel stuffing, or a one-time event.\n\nThe rule for this question: a scatter plot of two variables shows **correlation**, how closely they move together, and the correlation coefficient measures how closely. Neither shows **causation**, that a change in one produces a change in the other. Concluding that takes more: a check for other explanations and further evidence.\n\n| Output | Examples | What it helps you see |\n|---|---|---|\n| Reports | Variance reports, aging schedules | Departures from plan; receivables at risk |\n| Visualizations | Trend line charts, scatter plots | Trends over time; correlations |\n| Statistical models | Regression analysis, anomaly detection | How a cost or revenue responds to a driver; unusual transactions |\n\nPolar's plot shows months with more advertising tending to have higher sales. That supports one conclusion: the two tend to move together, which is the answer. The causal claims in either direction, and the prediction about cutting advertising, all go beyond what the plot shows. A seasonal pattern could produce the same picture if Polar advertises more in months when demand is already high. See [Analytical Outputs](/bar/business-analysis-historical/financial-statement-analysis#analytical-outputs).",
+      "followups": [
+        "How would regression analysis add to the scatter plot?",
+        "What is channel stuffing, and how might a chart reveal it?",
+        "Which output helps spot unusual transactions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00020.mcq-explain-choices": 1,
+    "MCQ-BAR-00020.mcq-concept": 1,
+    "MCQ-BAR-00020.mcq-remember": 1
+  }
+}

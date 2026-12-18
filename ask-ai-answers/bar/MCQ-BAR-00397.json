@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00397",
+  "hash": "16aa1f154f81",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00397.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Just-in-time saves $210,000 a year on the $1,500,000 of inventory Polar no longer holds and costs $170,000 in higher prices, more frequent deliveries, and added stockouts.\n\n**($50,000).** This counts only the 8% cost of the money tied up, 8% × $1,500,000 = $120,000, against the $170,000 of added costs: $120,000 - $170,000 = -$50,000. It leaves out the storage, insurance, and shrinkage saved, 6% × $1,500,000 = $90,000.\n\n**$40,000.** This is the answer. Savings: $120,000 + $90,000 = $210,000. Costs: 0.4% × $20,000,000 = $80,000 of higher prices, $40,000 of ordering and delivery, and $50,000 of stockouts, $170,000 in all. $210,000 - $170,000 = $40,000.\n\n**$90,000.** This leaves out the $50,000 of added stockout costs: $210,000 - $80,000 - $40,000 = $90,000. With less inventory on hand, Polar runs short more often, and that is the main risk of just-in-time.\n\n**$120,000.** This leaves out the $80,000 price increase: $210,000 - $40,000 - $50,000 = $120,000. The 0.4% applies to all $20,000,000 of Polar's purchases, not just to the inventory it no longer holds.",
+      "followups": [
+        "Why does the price increase apply to all purchases?",
+        "How much cash does just-in-time free up here?",
+        "What if stockouts cost $100,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00397.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to weigh a just-in-time system: lower holding costs against higher prices, ordering costs, and supply risk.\n\nJust-in-time receives goods only as they are needed, so the company holds very little inventory. That frees cash and cuts the cost of holding: the return the money could earn, plus storage, insurance, and shrinkage. In exchange, suppliers often charge more for frequent small deliveries, the company places and receives more orders, and with almost no buffer it runs short more often.\n\nThe rule: net annual benefit = holding costs saved on the inventory removed - higher prices, added ordering costs, and added stockout costs.\n\n| Item | Annual amount |\n|---|---:|\n| Cost of money tied up, saved (8% × $1,500,000) | $120,000 |\n| Storage, insurance, and shrinkage saved (6% × $1,500,000) | 90,000 |\n| Higher prices (0.4% × $20,000,000) | (80,000) |\n| More frequent orders and deliveries | (40,000) |\n| Expected cost of added stockouts | (50,000) |\n| Net annual benefit | $40,000 |\n\nNote the two bases: the holding savings apply to the $1,500,000 drop in average inventory, while the price increase applies to all annual purchases. Just-in-time pays here and frees $1,500,000 of cash, but the margin is thin: stockouts $40,000 above the estimate would erase the benefit. That is why the decision turns on how reliable the suppliers are. See [Just-in-Time](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#just-in-time).",
+      "followups": [
+        "What conditions does just-in-time need to work?",
+        "How would just-in-time change Polar's days inventory outstanding?",
+        "Why is the stockout estimate the riskiest figure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00397.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cost of money saved.** 8% × $1,500,000 = $120,000.\n2. **Storage, insurance, and shrinkage saved.** 6% × $1,500,000 = $90,000.\n3. **Total savings.** $120,000 + $90,000 = $210,000.\n4. **Higher prices.** 0.4% × $20,000,000 = $80,000.\n5. **Total added costs.** $80,000 + $40,000 + $50,000 = $170,000.\n6. **Net.** $210,000 - $170,000 = $40,000 benefit.\n\nThe answer is $40,000.\n\nOn the exam, list every line before netting. A question like this has two savings and three costs, and each wrong choice drops one of them.",
+      "followups": [
+        "What stockout cost would make the change break even?",
+        "What if Polar's cost of capital were 10%?",
+        "How is just-in-time's cost per dollar of cash measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00397.mcq-explain-choices": 1,
+    "MCQ-BAR-00397.mcq-concept": 1,
+    "MCQ-BAR-00397.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01822",
+  "hash": "d54a4d84cf71",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01822.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000,000. A governmental fund reports bond proceeds as an other financing source and leaves the bonds off its balance sheet, while money it borrows from another fund is an interfund payable that stays on its balance sheet until it is repaid.\n\n**$0.** This treats the advance like the bond proceeds, as an other financing source. Interfund loans are reported only as interfund receivables and payables, never among other financing sources, however long their term. The capital projects fund owes the general fund $1,000,000.\n\n**$1,000,000.** This is the answer. The advance from the general fund is a liability of the capital projects fund. The bonds are general long-term debt, reported only in the government-wide statements.\n\n**$4,000,000.** This reverses the two rules: it puts the bonds on the fund's balance sheet and treats the advance as a source of financing. The bond proceeds raise fund balance by $4,000,000, and the advance raises it by nothing.\n\n**$5,000,000.** This reports both borrowings as fund liabilities. The advance is one, but the bonds are not: they are general long-term debt, which appears in the government-wide statement of net position instead.\n\nThe fund's entry for the two inflows:\n\n```journal\nDr. Cash[a] 5,000,000\nCr. Other Financing Sources (Bond Proceeds)[ofs] 4,000,000\nCr. Advance From General Fund[l] 1,000,000\n```\n\nThe $3,200,000 of construction is an expenditure and the $50,000 of interest is revenue. Both change fund balance, but neither changes these liabilities.",
+      "followups": [
+        "How does the advance affect the fund's fund balance?",
+        "What does the general fund report for the advance?",
+        "Why are the bonds left off the fund's balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01822.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a governmental fund borrowing from investors and borrowing from another fund. The idea: both bring in cash, but only one is treated as financing that the fund can spend without owing the fund anything back.\n\nThe rule: when a capital projects fund issues bonds, the proceeds are an other financing source, which raises fund balance, and the bonds are general long-term debt, reported only in the government-wide statements. When the fund borrows from the general fund instead, nothing goes to other financing sources. The borrowing fund records a liability, due to the general fund or, for a long-term loan, an advance from the general fund, and keeps it on its balance sheet until the loan is repaid, however many years that takes. Its fund balance does not change, because the cash it received is matched by the liability.\n\nApplied here: the $4,000,000 of bonds raises the fund's fund balance by $4,000,000 and puts no liability on its balance sheet. The $1,000,000 advance, repayable in Year 6, sits on the balance sheet as an advance from the general fund. Liabilities for the two borrowings are $1,000,000.\n\nThe chapter's section on [Borrowing From Another Fund vs. Issuing Bonds](/bar/governmental-transactions-and-items/interfund-activity-and-transfers#borrowing-from-another-fund-vs-issuing-bonds) works the same comparison with a $2,000,000 bond issue and a $600,000 advance.",
+      "followups": [
+        "What is the fund's net change in fund balance here?",
+        "Would a short-term loan from the general fund differ?",
+        "How does the general fund classify fund balance for the advance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01822.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the bonds.** Bonds issued for a governmental fund are general long-term debt. The fund reports the $4,000,000 of proceeds as an other financing source, and the bonds appear only in the government-wide statements. Fund liability: $0.\n2. **Classify the advance.** Money borrowed from the general fund is an interfund loan, reported only as an interfund payable. Repayable in Year 6, it is long-term, so it is an advance from the general fund. Fund liability: $1,000,000.\n3. **Set aside the other facts.** The $3,200,000 of construction is an expenditure, and the $50,000 of interest is revenue. They change fund balance, not these liabilities.\n4. **Add the liabilities.** $0 + $1,000,000 = $1,000,000.\n\nThe answer is $1,000,000. On the exam, ask who lent the money: investors mean an other financing source, and another fund means a liability.",
+      "followups": [
+        "What if the general fund's money needed no repayment?",
+        "How does the general fund record this advance?",
+        "How would the bond proceeds change fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01822.mcq-explain-choices": 1,
+    "MCQ-BAR-01822.mcq-concept": 1,
+    "MCQ-BAR-01822.mcq-steps": 1
+  }
+}

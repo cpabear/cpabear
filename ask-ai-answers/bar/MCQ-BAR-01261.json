@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01261",
+  "hash": "2d4f1953d0a2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01261.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3.30. Adjusted net income removes nonrecurring gains and losses at their after-tax amounts, and adjusted earnings per share divides the result by the weighted-average shares.\n\n**$3.00.** This is GAAP earnings per share: $900,000 ÷ 300,000 = $3.00. It is the starting point, but it makes neither adjustment Polar's definition calls for.\n\n**$3.30.** This is the answer. The lawsuit loss cut net income by $200,000 × 75% = $150,000, so it is added back. The warehouse gain raised net income by $80,000 × 75% = $60,000, so it is removed. Adjusted net income is $900,000 + $150,000 - $60,000 = $990,000, and $990,000 ÷ 300,000 = $3.30.\n\n**$3.40.** This adjusts at pretax amounts: $900,000 + $200,000 - $80,000 = $1,020,000, or $3.40 per share. Net income is an after-tax figure, so each item changed it only by its after-tax amount. The $200,000 loss also cut income tax by $50,000, so adding back the full $200,000 overstates its effect.\n\n**$3.50.** This adds back the after-tax loss of $150,000 but keeps the after-tax gain: $1,050,000 ÷ 300,000 = $3.50. Polar's definition excludes nonrecurring gains and losses alike. Removing only the item that hurt the result is a one-sided adjustment.\n\nThe $0.80 dividend per share plays no part in earnings per share.",
+      "followups": [
+        "How would core earnings differ from adjusted net income here?",
+        "Why multiply each item by 1 minus the tax rate?",
+        "Could Polar present free cash flow per share too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01261.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests adjusted net income, a non-GAAP measure that tries to show sustainable earning power as a bottom-line figure. It starts from GAAP net income and removes items that are not expected to recur, such as gains on asset sales, impairment charges, and litigation settlements. Because net income is an after-tax figure, each item comes out at its after-tax amount.\n\nThe rule:\n\n- A nonrecurring loss reduced net income by the pretax loss × (1 - tax rate), so add that amount back.\n- A nonrecurring gain raised net income by the pretax gain × (1 - tax rate), so subtract that amount.\n- Remove gains and losses alike, so the adjustments are not one-sided.\n\nFor Polar, at a 25% tax rate:\n\n| Item | Amount |\n|---|--:|\n| GAAP net income | $900,000 |\n| Add: lawsuit loss, after tax ($200,000 × 75%) | 150,000 |\n| Less: warehouse gain, after tax ($80,000 × 75%) | (60,000) |\n| Adjusted net income | $990,000 |\n\nDivided by 300,000 weighted-average shares, adjusted earnings per share is $3.30, against GAAP earnings per share of $3.00. The chapter's Kodiak Partners example in [Core Earnings and Adjusted Net Income](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#core-earnings-and-adjusted-net-income) works the same way.",
+      "followups": [
+        "What if Polar settled lawsuits every year?",
+        "Is adjusted earnings per share allowed in SEC filings?",
+        "Why not make the adjustments at their pretax amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01261.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the after-tax rate.** 1 - 25% = 75%.\n2. **Convert the loss.** $200,000 × 75% = $150,000 after tax. A loss reduced net income, so add it back.\n3. **Convert the gain.** $80,000 × 75% = $60,000 after tax. A gain raised net income, so subtract it.\n4. **Compute adjusted net income.** $900,000 + $150,000 - $60,000 = $990,000.\n5. **Divide by the weighted-average shares.** $990,000 ÷ 300,000 = $3.30.\n\nAdjusted earnings per share is $3.30. On the exam, tax-effect every adjustment to net income, and move gains and losses in opposite directions.",
+      "followups": [
+        "What is Polar's GAAP earnings per share?",
+        "How would a higher tax rate change the answer?",
+        "What if Polar excluded only the loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01261.mcq-explain-choices": 1,
+    "MCQ-BAR-01261.mcq-concept": 1,
+    "MCQ-BAR-01261.mcq-steps": 1
+  }
+}

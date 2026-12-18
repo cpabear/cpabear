@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00815",
+  "hash": "5aa6de1dd990",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00815.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $320,000. Convert both halves of gross profit to the accrual basis: sales of $925,000 less cost of goods sold of $605,000.\n\n**$295,000.** This uses the $900,000 collected as sales: $900,000 - $605,000. Receivables rose $25,000, from $70,000 to $95,000, so Grizzly's sales were $900,000 + $25,000 = $925,000, more than it collected.\n\n**$320,000.** This is the answer. Sales are $900,000 + $95,000 - $70,000 = $925,000. Purchases are $560,000 + $75,000 - $60,000 = $575,000, and cost of goods sold is $140,000 + $575,000 - $110,000 = $605,000. Gross profit is $925,000 - $605,000 = $320,000.\n\n**$335,000.** This uses the $560,000 paid to suppliers as purchases, so cost of goods sold becomes $140,000 + $560,000 - $110,000 = $590,000, and gross profit $925,000 - $590,000 = $335,000. Payables rose $15,000, so purchases were $575,000, more than the cash paid.\n\n**$380,000.** This subtracts the $30,000 decrease in inventory from purchases: $575,000 - $30,000 = $545,000, and $925,000 - $545,000 = $380,000. Selling down inventory adds the cost of goods bought earlier to cost of goods sold, so the decrease is added.",
+      "followups": [
+        "What if receivables had fallen by $25,000?",
+        "What would Grizzly's cash-basis gross profit be?",
+        "How would write-offs change Grizzly's sales figure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00815.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two conversions from the chapter: cash collected to accrual revenue, and cash paid to suppliers to accrual cost of goods sold. Gross profit is one less the other.\n\n**Sales.** Revenue earned is cash collected adjusted for receivables. An increase means sales were made but not yet collected, so it is added: $900,000 + $25,000 = $925,000.\n\n**Cost of goods sold.** Two steps. First, purchases are cash paid to suppliers adjusted for payables. An increase means goods were bought but not yet paid for, so it is added: $560,000 + $15,000 = $575,000. Then run purchases through inventory: $140,000 + $575,000 - $110,000 = $605,000. Inventory fell, so Grizzly sold goods it had bought in Year 1, which raises cost of goods sold above purchases.\n\n| Item | Cash | Adjustment | Accrual |\n|---|---:|---|---:|\n| Sales | $900,000 | +$25,000 increase in receivables | $925,000 |\n| Purchases | $560,000 | +$15,000 increase in payables | $575,000 |\n| Cost of goods sold | | Purchases + $30,000 decrease in inventory | $605,000 |\n\nGross profit = $925,000 - $605,000 = $320,000. See [Cost of Goods Sold from Cash Payments](/far/specialized-reporting/modified-cash-basis#cost-of-goods-sold-from-cash-payments).",
+      "followups": [
+        "How would I get accrual net income, not just gross profit?",
+        "Why does an inventory decrease raise cost of goods sold?",
+        "Would unearned revenue change the sales computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00815.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Convert sales.** Cash collected + ending receivables - beginning receivables: $900,000 + $95,000 - $70,000 = $925,000. Receivables rose, so sales exceeded collections.\n2. **Convert purchases.** Cash paid to suppliers + ending payables - beginning payables: $560,000 + $75,000 - $60,000 = $575,000. Payables rose, so purchases exceeded the cash paid.\n3. **Compute cost of goods sold.** Beginning inventory + purchases - ending inventory: $140,000 + $575,000 - $110,000 = $605,000. Inventory fell, so Grizzly sold more than it bought.\n4. **Compute gross profit.** $925,000 - $605,000 = $320,000.\n\nOn the exam, write sales, purchases, and cost of goods sold on separate lines. Each wrong choice here comes from skipping or flipping one adjustment, and separate lines make that easy to spot.",
+      "followups": [
+        "What if inventory had risen to $170,000?",
+        "What if payables had fallen instead of risen?",
+        "Can I find gross profit without computing purchases first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00815.mcq-explain-choices": 1,
+    "MCQ-FAR-00815.mcq-concept": 1,
+    "MCQ-FAR-00815.mcq-steps": 1
+  }
+}

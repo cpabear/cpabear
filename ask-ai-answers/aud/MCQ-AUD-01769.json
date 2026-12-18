@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01769",
+  "hash": "7d6bf10599f5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01769.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a statement that its auditor has issued an attestation report. That element of management's report applies only to a company whose auditor must attest to ICFR under Section 404(b), and Polar, a non-accelerated filer, is not one.\n\n**A statement of management's responsibility for adequate ICFR.** Required. Every public company's management report on ICFR must state management's responsibility for establishing and maintaining adequate ICFR. Section 404(a) applies to all public companies, whatever their filer status.\n\n**A statement that its auditor has issued an attestation report.** Not required for Polar. Section 404(b) requires the auditor to attest to ICFR only for accelerated and large accelerated filers. A non-accelerated filer gives management's assessment without an auditor's opinion on ICFR, so there is no attestation report to mention. The unmodified opinion on the financial statements is a different report.\n\n**A statement identifying the framework used to evaluate ICFR.** Required. Management must name the framework it used, such as the COSO framework, so readers know the criteria behind its conclusion.\n\n**Management's assessment of whether ICFR is effective at year-end.** Required. This is the heart of the report: management's assessment as of the end of the fiscal year, including a statement of whether ICFR is effective and disclosure of any material weakness it identified.\n\n| Element of management's report | Polar, a non-accelerated filer |\n|---|---|\n| Management's responsibility for ICFR | Required |\n| Framework used to evaluate ICFR | Required |\n| Assessment of effectiveness at year-end | Required |\n| Statement that the auditor issued an attestation report | Not required |\n\nWith no material weakness identified, Polar's management may conclude that ICFR is effective.",
+      "followups": [
+        "Can management call ICFR effective with a material weakness?",
+        "What if Polar became an accelerated filer next year?",
+        "May management describe corrective actions in its report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01769.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the required contents of management's report on ICFR, and how they depend on whether the auditor must attest.\n\nThe idea: every public company's management reports on its own internal control. Only larger companies also get an auditor's opinion on it, so only their management reports point to that opinion.\n\nThe rule: SEC rules (Regulation S-K, Item 308(a)) require management's report in every public company's annual report. It must include:\n\n1. a statement of management's responsibility for establishing and maintaining adequate ICFR;\n2. a statement identifying the framework used to evaluate ICFR, such as COSO;\n3. management's assessment of the effectiveness of ICFR as of fiscal year-end, including whether ICFR is effective and any material weakness; and\n4. for a company whose auditor must attest under Section 404(b), a statement that the registered public accounting firm has issued an attestation report on ICFR.\n\nSection 404(b) reaches only accelerated and large accelerated filers. Non-accelerated filers and emerging growth companies give management's assessment without an auditor's opinion on ICFR.\n\nApplied to Polar: as a non-accelerated filer, it must include the first three elements, but its auditor issues no report on ICFR, so the fourth does not apply. The unmodified opinion on its financial statements is a separate report and changes nothing.\n\nThe chapter's section [Management's Report on ICFR](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#managements-report-on-icfr) lists the four elements.",
+      "followups": [
+        "Which companies need an auditor's attestation on ICFR?",
+        "What if management found a material weakness at year-end?",
+        "Does management's assessment cover the year or year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01769.mcq-explain-choices": 1,
+    "MCQ-AUD-01769.mcq-concept": 1
+  }
+}

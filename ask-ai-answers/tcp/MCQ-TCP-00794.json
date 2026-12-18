@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00794",
+  "hash": "907d200e9b84",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00794.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. Panda and Polar are both controlled by Kai, so they are related persons under §1239, and the warehouse will be depreciable in Polar's hands. All of Panda's gain is ordinary income.\n\n**$40,000.** This is the §291 amount: 20% × $200,000 of depreciation. It is what a corporation would treat as ordinary on a sale of a straight-line building to an unrelated buyer. Here the buyer is related, and §1239 makes far more of the gain ordinary.\n\n**$70,000.** This applies the §291 percentage to the whole gain: 20% × $350,000. Section 291 uses 20% of the lesser of the gain or the depreciation, and in any case §1239 governs this sale.\n\n**$200,000.** This treats the depreciation as fully recaptured, as §1245 would for equipment. Section 1239 goes further: the $150,000 of appreciation above Panda's $500,000 cost is ordinary too.\n\n**$350,000.** This is the answer. Panda's adjusted basis is $500,000 - $200,000 = $300,000, so its gain is $650,000 - $300,000 = $350,000. Kai owns more than 50% of each corporation, so they are two entities controlled by the same person, which §1239 treats as related. Polar will depreciate the warehouse, so the whole $350,000 is ordinary income.\n\nWithout §1239, $40,000 would be ordinary under §291, and the other $310,000 would be §1231 gain.",
+      "followups": [
+        "What if Kai owned only 50% of Polar?",
+        "Would §1239 apply if Polar bought land instead?",
+        "Why isn't §1245 recapture enough to stop this sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00794.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests §1239, which turns all of the gain on a sale of depreciable property between related persons into ordinary income.\n\nIn plain English, without this rule an owner could sell an appreciated building to a company he controls, pay tax on a capital gain, and let the buyer depreciate the stepped-up basis against ordinary income. Section 1239 shuts that down by making the seller's whole gain ordinary.\n\nThe rule has three requirements:\n\n| Requirement | Here |\n|---|---|\n| A sale at a gain | $650,000 - ($500,000 - $200,000) = $350,000 gain |\n| Property depreciable by the buyer | Polar will depreciate the warehouse in its business |\n| Related persons under §1239 | Two entities controlled by the same person: Kai owns 80% of Panda and 70% of Polar |\n\nAll three are met, so the entire $350,000 is ordinary income, including the $150,000 of appreciation above Panda's cost. The usual recapture rules stop well short of that. Section 1245 recaptures depreciation but does not apply to a building, and §291, which applies to a corporation's sale of real property, would make only 20% × $200,000 = $40,000 ordinary, leaving $310,000 of §1231 gain.\n\nSo the answer is $350,000. See [The Rule](/tcp/property-transactions/related-party-transactions#the-rule).",
+      "followups": [
+        "Who counts as a controlled entity under §1239?",
+        "Does §1239 apply if the same sale produces a loss?",
+        "Would siblings selling a building to each other trigger §1239?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00794.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Panda's adjusted basis.** $500,000 cost - $200,000 depreciation = $300,000.\n2. **Compute the gain.** $650,000 - $300,000 = $350,000.\n3. **Test whether the parties are related under §1239.** Kai owns 80% of Panda and 70% of Polar, more than 50% of each, so both are his controlled entities. Two entities controlled by the same person are related.\n4. **Test the property.** Polar will depreciate the warehouse in its business, so it is depreciable in the buyer's hands. The land is not part of this sale.\n5. **Apply §1239.** All of the gain is ordinary: $350,000.\n6. **Compare it with the result without §1239.** Section 291 would make 20% × $200,000 = $40,000 ordinary, and $350,000 - $40,000 = $310,000 would be §1231 gain.\n\nAnswer: $350,000.\n\nBefore reaching for §1245, §1250, or §291, check whether the buyer is a related person who will depreciate the asset. If it is, §1239 makes the whole gain ordinary, and the recapture arithmetic drops out.",
+      "followups": [
+        "How much would be §1231 gain without §1239?",
+        "What if Kai owned 45% of Polar?",
+        "Could Panda report this gain on the installment method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00794.mcq-explain-choices": 1,
+    "MCQ-TCP-00794.mcq-concept": 1,
+    "MCQ-TCP-00794.mcq-steps": 1
+  }
+}

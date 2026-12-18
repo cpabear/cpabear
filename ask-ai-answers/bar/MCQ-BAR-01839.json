@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01839",
+  "hash": "5eff03becdcc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01839.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the case in which the county forwards the money in amounts the state sets. A government that receives a pass-through grant reports it as its own revenue unless it is only a cash conduit, with no administrative and no direct financial involvement.\n\n**Chooses which districts receive the money.** Choosing the secondary recipients is administrative involvement. The county is using judgment about who gets the grant, so it reports the grant as revenue when the eligibility requirements are met and its payments to the districts as expenditures (or expenses).\n\n**Monitors the districts' compliance.** Monitoring whether the secondary recipients meet the grant's terms is also administrative involvement, so the grant is the county's own revenue.\n\n**Must repay costs the state disallows.** Being liable for disallowed costs is direct financial involvement. The county bears financial risk on the grant, so it reports the grant as its own revenue, just as it would if it had to match the grant.\n\n**Forwards the money in amounts the state sets.** This is the answer. The county picks no one, monitors nothing, and bears no financial risk; it only transmits the state's money. That makes it a cash conduit, and it reports the money in a custodial fund, not as revenue.\n\n| County's role | Kind of involvement | Reporting |\n|---|---|---|\n| Chooses recipients | Administrative | Revenue and expenditures |\n| Monitors compliance | Administrative | Revenue and expenditures |\n| Liable for disallowed costs | Direct financial | Revenue and expenditures |\n| Only forwards the money | None | Custodial fund |",
+      "followups": [
+        "Does matching the grant make the county more than a conduit?",
+        "How are on-behalf payments different from pass-through grants?",
+        "How does the county report its payments to the districts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01839.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests GASB 24's rule for pass-through grants. When money flows through a government on its way to someone else, the question is whether the government takes part in the grant or only hands the money on.\n\nThe rule: a government that receives a pass-through grant generally reports it as its own, with revenue when the eligibility requirements are met and expenditures (or expenses) when it pays the secondary recipients. The exception is a cash conduit, a government that transmits the grantor's money with no administrative involvement, such as choosing the recipients or monitoring their compliance, and no direct financial involvement, such as matching the grant or being liable for disallowed costs. A cash conduit reports the money in a custodial fund, not as revenue.\n\nApplied to Grizzly County: choosing the districts and monitoring their compliance are administrative involvement, and repaying disallowed costs is direct financial involvement. Any one of them makes the grant the county's revenue. Only when the county forwards the money in amounts the state sets, with no other role, is it a cash conduit that reports the grant in a custodial fund.\n\nSee [Pass-Through Grants and On-Behalf Payments](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#pass-through-grants-and-on-behalf-payments).",
+      "followups": [
+        "What are on-behalf payments?",
+        "Is one form of involvement enough to report revenue?",
+        "When does the county recognize revenue on a pass-through grant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01839.mcq-explain-choices": 1,
+    "MCQ-BAR-01839.mcq-concept": 1
+  }
+}

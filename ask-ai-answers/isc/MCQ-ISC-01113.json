@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01113",
+  "hash": "0b75983fe0ef",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01113.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to make a bit-for-bit image and record its hash. A forensic image preserves the disk exactly, analysts work on copies of it, and the hash later shows that the image has not changed.\n\n**Have analysts open the files on the original disk.** Working on the original can change it and gives the opposing party grounds to argue that the evidence was altered. Analysts work on copies of the image, never the original.\n\n**Make a bit-for-bit image and record its hash.** This is the answer. Memory, the most volatile evidence, was captured before the shutdown, so the disk comes next. The forensic image is an exact copy of the whole disk, and its recorded hash lets Polar show later that the image is unchanged.\n\n**Copy the affected files to a shared folder for review.** Copying selected files is not an exact bit-for-bit copy of the whole disk. It captures only the files someone chose, so it can miss what the attacker left elsewhere, and it does not produce the verified image that evidence for a lawsuit needs.\n\n**Restore the disk from the night-before backup.** Restoring overwrites the disk before the evidence on it is collected. Recovery comes after containment and evidence collection, and the backup's age matters only to that later step.\n\n| Order | Evidence | Status at Polar |\n|---|---|---|\n| First | Memory | Captured before shutdown |\n| Next | Disk | Image it and record the hash |\n| Throughout | Chain of custody | Log every transfer of the disk and the image |",
+      "followups": [
+        "Why is memory captured before the server is shut down?",
+        "What does a chain-of-custody log record?",
+        "How does a hash show that an image is unchanged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01113.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a response team preserves evidence on a disk while still moving toward recovery.\n\nThe idea: the quickest ways to deal with a compromised machine, wiping it or restoring it, destroy what the team needs to learn how the attacker got in, and what the entity may need for a lawsuit, a regulator, an insurance claim, or a prosecution. The plan's documentation and evidence component sets out how to do both.\n\nThe rules from the chapter:\n\n- **Order of volatility.** Collect the most fleeting evidence first. Memory vanishes at shutdown, so responders capture it first and contain the machine by disconnecting it from the network.\n- **Forensic image and hash.** Next, make a forensic image of each disk, an exact bit-for-bit copy, and record its hash. Analysts work on copies of the image, and a matching hash later shows that the image has not changed since it was made.\n- **Chain of custody.** Record who collected each item, when and where, and everyone who has held it since, with the date and purpose of each transfer.\n\nApplied to Polar: the responder has already disconnected the server and captured its memory before shutting it down. The disk is next, and since Polar may sue the former contractor, the evidence must hold up in court. So the disk is imaged, the hash recorded, and analysts work on copies. Only after that does recovery from the backup begin.\n\nSee [Preserving Evidence](/isc/confidentiality-privacy-and-incident-response/incident-response#preserving-evidence) in the chapter.",
+      "followups": [
+        "What happens if the chain of custody has a gap?",
+        "Why not just pull the plug on a compromised server?",
+        "Who usually makes the forensic image?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01113.mcq-explain-choices": 1,
+    "MCQ-ISC-01113.mcq-concept": 1
+  }
+}

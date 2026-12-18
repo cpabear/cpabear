@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01350",
+  "hash": "5048c803c3c8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01350.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,200,000. With the mix stated as shares of revenue, the breakeven formula uses each product's contribution margin ratio weighted by its share of sales dollars.\n\n**$720,000.** This is only the tents' part of breakeven sales, 60% × $1,200,000. The question asks for total revenue, which also includes $480,000 of sleeping bags.\n\n**$1,107,692.** This swaps the weights: 40% × 30% + 60% × 45% = 39%, and $432,000 ÷ 39% = $1,107,692. Tents bring in 60% of revenue, so the tents' lower 30% ratio carries the larger weight. Swapping the weights overstates the blended ratio and understates breakeven.\n\n**$1,152,000.** This takes a simple average of the ratios, (30% + 45%) ÷ 2 = 37.5%, and $432,000 ÷ 37.5% = $1,152,000. A simple average treats the two products as equal sellers, but tents bring in more of the revenue at the lower ratio.\n\n**$1,200,000.** This is the answer. The weighted-average ratio is 60% × 30% + 40% × 45% = 18% + 18% = 36%, and $432,000 ÷ 36% = $1,200,000.\n\nA quick check confirms it: $720,000 of tents at 30% and $480,000 of sleeping bags at 45% each produce $216,000 of contribution margin, $432,000 in all, exactly the fixed costs. The 25% tax rate plays no part, because at breakeven there is no income to tax.",
+      "followups": [
+        "What if the mix were stated in units instead?",
+        "What happens to breakeven if tents' share of revenue rises?",
+        "What sales would Moon Bear need for a target profit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01350.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests breakeven in sales dollars for a company with more than one product. The idea: there is no single breakeven point until the mix is fixed, because each product keeps a different share of every sales dollar.\n\nThe rule: breakeven sales = fixed costs ÷ weighted-average contribution margin ratio, where the ratio is total contribution margin divided by total revenue at the planned mix. Because a CM ratio applies to sales dollars, the weights must be shares of revenue. When the mix is given in units, the chapter builds a bundle and divides its contribution margin by its revenue. Here the revenue shares are given, so the ratios can be weighted directly.\n\nApplied to Moon Bear: tents are 60% of revenue at a 30% ratio, and sleeping bags 40% at 45%. The weighted ratio is 0.60 × 30% + 0.40 × 45% = 36%. Breakeven sales are $432,000 ÷ 36% = $1,200,000, split $720,000 of tents and $480,000 of sleeping bags. A simple average of the ratios (37.5%) would understate breakeven, because it ignores that the lower-margin tents bring in most of the revenue.\n\nSee [Several Products and the Sales Mix](/bar/business-analysis-prospective/planning-techniques#several-products-and-the-sales-mix) for Bear Co.'s weighted-average ratio of 35.71%.",
+      "followups": [
+        "How does the composite unit method work?",
+        "How would a mix shift change breakeven sales?",
+        "How would I measure Moon Bear's margin of safety?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01350.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Note the weights.** The mix is given as shares of revenue: tents 60%, sleeping bags 40%.\n2. **Weight the ratios.** 0.60 × 30% = 18% and 0.40 × 45% = 18%, so the weighted-average CM ratio is 36%.\n3. **Divide fixed costs.** $432,000 ÷ 36% = $1,200,000.\n4. **Split and check.** Tents: 60% × $1,200,000 = $720,000, with CM of $216,000. Sleeping bags: $480,000, with CM of $216,000. Total CM of $432,000 equals fixed costs.\n5. **Ignore the tax rate.** There is no income to tax at breakeven.\n\nBreakeven sales are $1,200,000. On the exam, weight CM ratios by revenue shares, never by a simple average.",
+      "followups": [
+        "What sales would earn $90,000 before tax here?",
+        "How would I weight the ratios given a unit mix?",
+        "What if sleeping bags became 60% of revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01350.mcq-explain-choices": 1,
+    "MCQ-BAR-01350.mcq-concept": 1,
+    "MCQ-BAR-01350.mcq-steps": 1
+  }
+}

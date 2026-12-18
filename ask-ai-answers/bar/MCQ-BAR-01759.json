@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01759",
+  "hash": "0b9876849498",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01759.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a joint venture, reporting an investment.\" The three governments control the authority jointly, and each keeps an ongoing financial interest through its one-third share of the net position.\n\n**As a discretely presented component unit.** A one-third share of the net position is a right to the authority's resources, which is a financial benefit. But a benefit makes an organization a component unit only together with the appointment of a voting majority or fiscal dependency. Bear City appoints three of nine members and cannot control the authority alone.\n\n**As a related organization, disclosed in the notes.** A related organization is one whose board majority the primary government appoints without being financially accountable for it. Bear City appoints only a third of the board, so the authority cannot be its related organization.\n\n**As a joint venture, reporting an investment.** This is the answer. A joint venture is jointly controlled, and each participant keeps an ongoing financial interest or an ongoing financial responsibility; either is enough. The agreement gives each government an explicit one-third share of the net position, an equity interest, so Bear City reports that interest as an investment and describes the joint venture in the notes.\n\n**As a jointly governed organization, disclosed in the notes.** This is the trap. Because no government must fund deficits or repay debt, it is tempting to conclude that no one has a financial stake. But an ongoing financial interest counts as much as an ongoing financial responsibility, and the equity interest is one.\n\n| Category | Control | Ongoing financial interest or responsibility | Reporting |\n|---|---|---|---|\n| Joint venture | Joint | Yes | Investment for an equity interest, plus notes |\n| Jointly governed organization | Joint | No | Notes only |\n| Related organization | One government appoints a majority | Not financially accountable | Notes only |",
+      "followups": [
+        "How does Bear City measure its investment each year?",
+        "What if each government had to fund a third of deficits?",
+        "Why is the authority not a component unit of anyone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01759.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to tell a **joint venture** from a **jointly governed organization**, two kinds of organizations that several governments control together.\n\nThe idea: when no single government controls an organization, it is no one's component unit. What decides its reporting is whether the participants keep a financial stake. If they do, each reports its stake; if not, each just discloses its participation.\n\nThe rule: a joint venture is a legally separate organization that two or more participants jointly control, in which each participant keeps an **ongoing financial interest** (such as an equity interest in its net resources) or an **ongoing financial responsibility** (such as funding its deficits). A jointly governed organization is jointly controlled, but no participant has either. A participant's equity interest in a joint venture is reported as an investment, with note disclosure; participation in a jointly governed organization is disclosed in the notes only.\n\nApplied to the Grizzly Valley Landfill Authority: each of the three governments appoints three of nine board members, so control is joint and no government appoints a majority. No government must fund deficits or debt, so there is no ongoing financial responsibility. But the agreement gives each a one-third share of the net position, an explicit, measurable equity interest, which is an ongoing financial interest. That is enough: the authority is a joint venture, and Bear City reports its interest as an investment.\n\nSee [Related Organizations, Joint Ventures, and Jointly Governed Organizations](/bar/governmental-financial-statements/financial-reporting-entity#related-organizations-joint-ventures-and-jointly-governed-organizations).",
+      "followups": [
+        "Where does Bear City report its equity interest?",
+        "What makes an equity interest explicit and measurable?",
+        "Why is the authority not Bear City's related organization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01759.mcq-explain-choices": 1,
+    "MCQ-BAR-01759.mcq-concept": 1
+  }
+}

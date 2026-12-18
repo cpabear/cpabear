@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00771",
+  "hash": "25bd4a1d3d7d",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00771.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,600,000. Total net assets are total assets less total liabilities, and they split into just two classes. Whatever is not with donor restrictions is without donor restrictions.\n\n**$1,000,000.** This subtracts the $600,000 endowment a second time: $1,600,000 - $600,000. It treats perpetual restrictions as if they were a third class. The $900,000 of net assets with donor restrictions already includes the endowment.\n\n**$1,350,000.** This leaves out the board's reserve: $1,600,000 - $250,000. A board designation is an internal decision, so the reserve stays in net assets without donor restrictions, where Bruin may show it as board-designated.\n\n**$1,600,000.** This is the answer. Total net assets are $3,200,000 - $700,000 = $2,500,000. Less the $900,000 with donor restrictions: $2,500,000 - $900,000 = $1,600,000. The $250,000 board-designated reserve is part of this amount.\n\n**$2,500,000.** This is total net assets. It includes the $900,000 that donors have restricted, which is reported as the other class.\n\nBruin could show the class on the face as $1,350,000 undesignated plus $250,000 board-designated, the way Grizzly shows its land reserve, but the total without donor restrictions is $1,600,000 either way.",
+      "followups": [
+        "How would Bruin show the board-designated reserve?",
+        "Where does the endowment's detail get disclosed?",
+        "What does the face of the statement have to show?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00771.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the structure of net assets on an NFP's statement of financial position.\n\nIn plain English, net assets work like a business's equity: assets minus liabilities. The difference is how they are divided. There are exactly two classes, sorted by one question: has a donor restricted these resources?\n\nThe rules:\n\n- The statement reports total assets, total liabilities, and total net assets, with amounts for net assets **without donor restrictions** and **with donor restrictions**.\n- Net assets with donor restrictions include every kind of donor restriction: purpose, time, and perpetual endowments. There is no separate class for permanent restrictions.\n- Board designations are part of net assets without donor restrictions, because the board can reverse them. They may be shown on the face or in the notes.\n\nFor Bruin:\n\n| | Amount |\n|---|---:|\n| Total assets | $3,200,000 |\n| Total liabilities | (700,000) |\n| Total net assets | $2,500,000 |\n| With donor restrictions, including the $600,000 endowment | (900,000) |\n| Without donor restrictions, including the $250,000 board reserve | $1,600,000 |\n\nThe two distractors that land below $1,600,000 each pull out something that belongs in the without donor restrictions class or is already counted elsewhere. See [What the Statement Must Show](/far/specialized-reporting/nfp-statement-of-financial-position#what-the-statement-must-show).",
+      "followups": [
+        "Why is there no separate class for permanent endowments?",
+        "Can the board's reserve ever become donor-restricted?",
+        "How is the restricted $900,000 broken down in the notes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00771.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find total net assets.** $3,200,000 - $700,000 = $2,500,000.\n2. **Take out the restricted class.** Net assets with donor restrictions are $900,000. The $600,000 endowment is already inside that amount, so do not subtract it again.\n3. **Keep the board's reserve.** The $250,000 designation is an internal limit, so it stays in net assets without donor restrictions.\n4. **Compute the other class.** $2,500,000 - $900,000 = $1,600,000.\n\nNet assets without donor restrictions are $1,600,000, of which $250,000 is board-designated.\n\nOn the exam, an NFP has two classes of net assets, not three. When a question breaks out a perpetual endowment, check whether it is already inside the with donor restrictions total.",
+      "followups": [
+        "What is undesignated net assets without donor restrictions here?",
+        "How does Grizzly's statement present its two classes?",
+        "What if the board released its reserve?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00771.mcq-explain-choices": 1,
+    "MCQ-FAR-00771.mcq-concept": 1,
+    "MCQ-FAR-00771.mcq-steps": 1
+  }
+}

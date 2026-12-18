@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01517",
+  "hash": "f83e0268f0de",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01517.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. When the tax benefit of the deduction at settlement is smaller than the deferred tax asset, the shortfall is a tax deficiency, and it increases income tax expense in the period of settlement. It no longer goes to additional paid-in capital.\n\n**$0.** This puts the $5,000 shortfall in additional paid-in capital, which was the rule before the FASB simplified the accounting for share-based payments. Today both excess tax benefits and tax deficiencies go through income tax expense.\n\n**$5,000.** This is the answer. Bear recognized $60,000 of cost (5,000 × $12) and a $15,000 deferred tax asset at 25%. The deduction on exercise is the intrinsic value, ($48 - $40) × 5,000 = $40,000, a tax benefit of $10,000. Writing off the $15,000 asset against a $10,000 benefit leaves $5,000 of extra income tax expense.\n\n**$15,000.** This writes off the whole deferred tax asset with no offsetting benefit, which is what happens when options expire unexercised. Here the options were exercised and produced a $40,000 deduction, so $10,000 of the asset is realized.\n\n**$20,000.** This is the pretax shortfall, $60,000 - $40,000: the gap between the cost recognized and the deduction. The effect on income tax expense is the tax on that gap, $20,000 × 25% = $5,000.\n\n| Item | Amount |\n|---|--:|\n| Deferred tax asset written off | $15,000 |\n| Tax benefit of the deduction | (10,000) |\n| Increase in income tax expense | $5,000 |",
+      "followups": [
+        "What if the share price at exercise had been $60?",
+        "What happens to the deferred tax asset if options expire?",
+        "Why don't incentive stock options create a deferred tax asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01517.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the income tax effects of a nonqualified stock option, from the vesting period to exercise.\n\nThe idea: the company expenses the options as employees earn them, but the tax law gives the deduction later, when they exercise, and in a different amount. The company records the expected tax saving as a deferred tax asset along the way, then settles up when the real deduction arrives.\n\nThe rules:\n\n- Cost recognized for an award that ordinarily produces a deduction creates a deductible temporary difference. The deferred tax asset equals the cost recognized times the tax rate, and it is not adjusted for later changes in the share price.\n- At settlement, the actual tax benefit is compared with the deferred tax asset. A larger benefit is an excess tax benefit that reduces income tax expense. A smaller benefit, or an award that expires, leaves a tax deficiency that increases income tax expense. Neither goes to APIC.\n\nFor Bear, cost was 5,000 × $12 = $60,000, so the deferred tax asset reached $15,000. The share price rose only to $48, so the deduction at exercise is ($48 - $40) × 5,000 = $40,000, worth $10,000 in tax. The $5,000 by which the benefit falls short of the asset is a tax deficiency, and it increases Year 4 income tax expense.\n\nSee [Income Tax Effects](/bar/technical-accounting-assets-and-revenue/stock-compensation#income-tax-effects) for the chapter's excess tax benefit example.",
+      "followups": [
+        "How would an excess tax benefit be recorded instead?",
+        "What deduction does an RSU produce when it vests?",
+        "Why isn't the deferred tax asset adjusted for share prices?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01517.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cost recognized.** 5,000 × $12 = $60,000.\n2. **Find the deferred tax asset.** $60,000 × 25% = $15,000.\n3. **Find the deduction at exercise.** Intrinsic value: ($48 - $40) × 5,000 = $40,000.\n4. **Find the tax benefit of the deduction.** $40,000 × 25% = $10,000.\n5. **Compare.** The benefit is $5,000 less than the $15,000 asset it replaces, so there is a $5,000 tax deficiency.\n6. **Place it.** A tax deficiency increases income tax expense in the year of exercise, not APIC.\n\nIncome tax expense rises by $5,000. On the exam, compare the tax benefit with the deferred tax asset, or apply the tax rate to the gap between the cost and the deduction; both give the same answer.",
+      "followups": [
+        "What if the employees exercised at a $56 share price?",
+        "What if these were incentive stock options?",
+        "Does a tax deficiency ever reduce additional paid-in capital?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01517.mcq-explain-choices": 1,
+    "MCQ-BAR-01517.mcq-concept": 1,
+    "MCQ-BAR-01517.mcq-steps": 1
+  }
+}

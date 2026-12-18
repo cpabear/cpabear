@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00963",
+  "hash": "d16961068478",
+  "answers": [
+    {
+      "id": "MCQ-REG-00963.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is No; yes. Polar is an incidental beneficiary of Bear's contract with Cub and cannot enforce it, while Kodiak is an intended beneficiary of Grizzly's promise and, once its rights vested, can enforce it.\n\n**Yes; yes.** The second half is right, but Polar cannot enforce the paving contract. Bear hired Cub to repave Bear's own lot. Polar would benefit only because its customers use the same entrance, and nothing shows that Bear and Cub contracted for Polar's benefit. That makes Polar an incidental beneficiary.\n\n**Yes; no.** This reverses the two. The beneficiary the parties meant to benefit is Kodiak, whom Grizzly promised to pay directly, not Polar, whose gain is a side effect.\n\n**No; yes.** This is the answer. Polar is incidental, so it has no right to enforce Cub's promise; only Bear can sue Cub. Kodiak is intended: Grizzly promised Panda to pay the $20,000 price directly to Kodiak, the creditor Panda owed. Kodiak's rights vested when it learned of the promise and told Grizzly it would look to Grizzly for payment, so Kodiak may sue Grizzly.\n\n**No; no.** The first half is right, but this treats Kodiak as having no rights because it is not a party to the contract. An intended beneficiary is not a party either, yet it can enforce the contract once its rights vest.\n\n| Party | Why it benefits | Type | Can enforce? |\n|---|---|---|---|\n| Polar | Shares the entrance | Incidental | No |\n| Kodiak | Named payee of Grizzly's promise | Intended | Yes, once vested |",
+      "followups": [
+        "What does it mean for a beneficiary's rights to vest?",
+        "How is an assignment different from a beneficiary contract?",
+        "Could Bear sue Cub for failing to pave?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00963.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests which third parties can enforce a contract they are not part of.\n\nThe idea: a contract usually gives rights only to the parties who made it. When the parties make a contract for someone else's benefit, the law lets that person enforce it. But many people benefit from contracts by accident, and they get no rights.\n\nThe rule: an **intended beneficiary**, a person the contracting parties meant to benefit, can enforce the contract once the beneficiary's rights **vest**. An **incidental beneficiary**, who benefits only indirectly, cannot enforce it.\n\nApplied here: Bear hired Cub to repave Bear's parking lot. Polar would benefit because its customers share the entrance, but that benefit is a side effect; Bear and Cub contracted for Bear. Polar is an incidental beneficiary, so only Bear can sue Cub. Grizzly, by contrast, promised Panda to pay the $20,000 directly to Kodiak, the creditor Panda owed. The point of that promise was for Kodiak to be paid, so Kodiak is an intended beneficiary. Its rights vested when it learned of the promise and told Grizzly it would look to Grizzly, so Kodiak may sue Grizzly.\n\nThe chapter's example of a builder that must pay a materials vendor directly works the same way: see [Third-Party Beneficiaries](/reg/business-law/contracts#third-party-beneficiaries).",
+      "followups": [
+        "What does vesting mean for an intended beneficiary?",
+        "How does an assignment transfer rights to a third party?",
+        "Can contract duties be delegated to a third party?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00963.mcq-explain-choices": 1,
+    "MCQ-REG-00963.mcq-concept": 1
+  }
+}

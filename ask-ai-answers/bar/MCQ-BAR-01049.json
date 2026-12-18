@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01049",
+  "hash": "db195cf4b181",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01049.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,200,000. Add what the funds leave out that raises net position (capital assets, deferred outflows related to pensions, and the internal service fund's net position) and subtract what lowers it (the bonds, the premium, the net pension liability, and deferred inflows related to pensions).\n\n**$21,200,000.** This subtracts the $1,500,000 of deferred outflows related to pensions instead of adding it: $24,200,000 - $3,000,000. A deferred outflow of resources works like an asset in the statement of net position: it raises net position, so it is added to fund balance.\n\n**$23,400,000.** This leaves out the internal service fund's $800,000 of net position. An internal service fund that mainly serves governmental departments is reported with governmental activities, so its assets and liabilities, and therefore its net position, are added.\n\n**$24,200,000.** This is the answer: $6,500,000 + $40,000,000 + $1,500,000 + $800,000 - $15,000,000 - $600,000 - $7,000,000 - $2,000,000 = $24,200,000.\n\n**$24,800,000.** This leaves out the $600,000 unamortized premium. Government-wide, a premium is added to the bonds and amortized over their life, so at June 30 the bond liability is $15,000,000 + $600,000 = $15,600,000.\n\nThe $1,200,000 of internal service fund billings is there to distract. The worksheet eliminates the billings in the statement of activities, and they do not change net position at June 30.",
+      "followups": [
+        "Why does a deferred outflow increase net position?",
+        "What if the internal service fund mainly served enterprise funds?",
+        "How is the internal service fund's profit allocated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01049.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the balance sheet reconciliation when it includes pension amounts and an internal service fund.\n\nThe logic is one rule: items that make fund balance smaller than net position are added, and items that make it larger are subtracted. Governmental funds report only current financial resources, so they leave out capital assets, long-term debt, and the net pension liability with its deferrals. Each item left out moves fund balance toward net position by its own effect:\n\n| Item | What it is government-wide | Reconciliation |\n|---|---|---|\n| Capital assets, net, $40,000,000 | Asset | Add |\n| Deferred outflows related to pensions, $1,500,000 | Deferred outflow, which raises net position like an asset | Add |\n| Internal service fund net position, $800,000 | Its assets less its liabilities | Add |\n| Bonds, $15,000,000, and premium, $600,000 | Liability | Subtract |\n| Net pension liability, $7,000,000 | Liability | Subtract |\n| Deferred inflows related to pensions, $2,000,000 | Deferred inflow, which lowers net position like a liability | Subtract |\n\nThe internal service fund is a proprietary fund, but because it serves only governmental departments, it is reported with governmental activities, so its net position joins theirs. Its $1,200,000 of billings to departments is eliminated in the statement of activities and does not enter this reconciliation.\n\n$6,500,000 + $40,000,000 + $1,500,000 + $800,000 - $15,000,000 - $600,000 - $7,000,000 - $2,000,000 = $24,200,000. See [Example: Balance Sheet Reconciliation](/bar/governmental-transactions-and-items/deriving-government-wide-financial-statements#example-balance-sheet-reconciliation).",
+      "followups": [
+        "Does the general fund report any pension liability?",
+        "Is the internal service fund's net position ever subtracted?",
+        "How will premium amortization change next year's reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01049.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with total fund balances.** $6,500,000.\n2. **Add the items that raise net position.** Capital assets, net, $40,000,000 + deferred outflows related to pensions $1,500,000 + internal service fund net position $800,000 = $42,300,000.\n3. **Subtract the items that lower it.** Bonds $15,000,000 + unamortized premium $600,000 + net pension liability $7,000,000 + deferred inflows related to pensions $2,000,000 = $24,600,000.\n4. **Combine.** $6,500,000 + $42,300,000 - $24,600,000 = $24,200,000.\n5. **Set aside the billings.** The $1,200,000 billed to departments is eliminated in the statement of activities and is not a balance at June 30.\n\nThe answer is $24,200,000.\n\nOn the exam, treat deferred outflows like assets and deferred inflows like liabilities. A premium travels with the bonds and is subtracted with them; a discount reduces them.",
+      "followups": [
+        "What if the bonds had a $600,000 discount instead?",
+        "Why are the billings not a reconciling item?",
+        "What makes a deferred inflow different from a liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01049.mcq-explain-choices": 1,
+    "MCQ-BAR-01049.mcq-concept": 1,
+    "MCQ-BAR-01049.mcq-steps": 1
+  }
+}

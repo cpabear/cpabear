@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00958",
+  "hash": "79f97c9d2c84",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00958.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is document flowchart; system flowchart. The two kinds of flowchart differ in what they follow: a document flowchart follows documents among departments, and a system flowchart follows data through inputs, computer processing, files, and outputs.\n\n**System flowchart; document flowchart.** This reverses the two. Columns headed by departments, with copies of forms moving from column to column, are the mark of a document flowchart. Terminals, a program, master files, and printed output are the mark of a system flowchart.\n\n**Document flowchart; document flowchart.** The second flowchart does end in paychecks and reports, which are documents, but it is not built around them. It shows the payroll program and the files it reads and updates, which is a system flowchart's subject. Almost every system produces documents; what matters is what the chart follows.\n\n**Document flowchart; system flowchart.** This is the answer. The first chart has one column per department and follows each copy of the time card and payroll register until it is filed. The second shows inputs (time data entered at terminals), processing (the payroll program), files (the employee master and payroll files), and outputs (paychecks and reports).\n\n**System flowchart; system flowchart.** The first chart shows no computer processing or files at all. Following paper copies among Human Resources, Payroll, and Treasury is what a document flowchart does.\n\nMost flowcharts in audit files mix the two, so look for the feature that dominates: department columns point to a document flowchart, and a program with its files points to a system flowchart. The number of employees and the pay schedule do not affect the answer.",
+      "followups": [
+        "What does an offline file marked N mean?",
+        "Which flowchart symbol shows data keyed in by a person?",
+        "How is a manual operation drawn on a flowchart?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00958.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two main kinds of flowchart. A flowchart shows a process as steps connected by arrows, with the documents, records, and decisions along the way, but different flowcharts follow different things.\n\n- A **document flowchart** follows documents as they move among departments, usually drawn with one column per department. It shows who prepares each document, who receives each copy, and where each copy is filed.\n- A **system flowchart** shows the inputs, the computer processing, the files, and the outputs of a system. It follows data through the computer rather than paper through the office.\n\nMost flowcharts in audit files mix the two, as the chapter's flowchart of Polar's invoice matching does: a clerk keys each invoice (manual input), the ERP compares it with PO and receipt data (a computer process reading a database), and mismatches print on an exception report (a document).\n\nApplied to Grizzly: the first chart is laid out in columns for Human Resources, Payroll, and Treasury and follows copies of the time card and payroll register until they are filed, so it is a document flowchart. The second is built around the payroll program, the terminals that feed it, the files it reads and updates, and what it prints, so it is a system flowchart. An auditor would use the first to see which department holds each copy as evidence, and the second to see where the computer processes and stores the data.\n\nSee [Flowcharts](/isc/data-management/business-process-models#flowcharts).",
+      "followups": [
+        "What do arrows pointing back up a flowchart mean?",
+        "How does a flowchart show data kept in a database?",
+        "When would an auditor prefer a document flowchart?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00958.mcq-explain-choices": 1,
+    "MCQ-ISC-00958.mcq-concept": 1
+  }
+}

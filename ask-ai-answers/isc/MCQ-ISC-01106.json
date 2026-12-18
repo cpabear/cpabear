@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01106",
+  "hash": "a6a8af806e1d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01106.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is executive management. A typical plan gives executives the major business decisions during an incident, and the chapter's own example of one is shutting down a business system.\n\n**Incident commander.** The commander has overall authority during the incident and decides on escalation and resources, such as bringing in more staff or a forensic firm. Taking the ordering system offline for two days, at a cost of about $400,000 in sales, is a major business decision, which the plan gives to executives.\n\n**Response team lead.** The team lead directs the hands-on technical response. Here the lead has done that job by explaining what full containment requires. Deciding whether the business will accept that cost goes higher.\n\n**Executive management.** This is the answer. Executives receive briefings during the incident and make the major decisions, such as shutting down a business system. They weigh the lost sales against the risk of letting the attack spread, with technical advice from the team lead and legal advice from counsel.\n\n**Security and IT analysts.** The analysts investigate, contain, eradicate, and recover. They would carry out the shutdown if executives approve it, but they do not decide on it.\n\n| Role | Part in this decision |\n|---|---|\n| Response team lead | Explains what containment requires |\n| Legal counsel | Advises on notice duties and liability |\n| Executive management | Decides whether to shut the system down |\n| Security and IT analysts | Carry out the decision |\n\nAssigning these roles in advance is what keeps a team from debating who decides while the attack spreads.",
+      "followups": [
+        "When does human resources join the response team?",
+        "Why arrange outside specialists before an incident?",
+        "What does the communications role handle during an incident?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01106.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a typical incident response plan divides authority among roles.\n\nThe idea: in a crisis, people should not be working out who decides what. The plan assigns each role in advance, so that technical work, legal judgment, and business decisions each have an owner.\n\nThe chapter's roles:\n\n- **Incident commander:** overall authority during the incident; decides on escalation and resources.\n- **Response team lead:** directs the hands-on technical response.\n- **Security and IT analysts:** investigate, contain, eradicate, and recover.\n- **Legal counsel:** advises on notification duties, evidence preservation, and liability.\n- **Communications:** handles messages to customers, the media, and employees.\n- **Executive management:** receives briefings and makes major decisions, such as shutting down a business system.\n- **Human resources** and **outside specialists:** join as the incident requires.\n\nApplied to Grizzly: the team lead has identified what containment needs, counsel has advised on notice, and communications is ready. What remains is whether Grizzly will give up two days of online sales, about $400,000, to contain the attack fully. That is a major business decision, so it belongs to executive management. The commander's authority covers running the response, escalation, and resources, and the analysts carry out whatever executives decide.\n\nSee [Roles and Responsibilities](/isc/confidentiality-privacy-and-incident-response/incident-response#roles-and-responsibilities) in the chapter.",
+      "followups": [
+        "Who directs the analysts during containment?",
+        "When should the cyber insurer be told of this attack?",
+        "Who advises on preserving evidence for litigation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01106.mcq-explain-choices": 1,
+    "MCQ-ISC-01106.mcq-concept": 1
+  }
+}

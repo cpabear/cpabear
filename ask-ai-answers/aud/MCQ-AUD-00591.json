@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00591",
+  "hash": "f8690b8d0abd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00591.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400,000. SAS 149 requires the group auditor to set component performance materiality lower than group performance materiality, which is $675,000 here. Of the choices, only $400,000 is below it.\n\n**$400,000.** This is the answer. It is below the $675,000 group performance materiality, which leaves room for misstatements in this subsidiary and elsewhere in the group that could add up. Any amount below $675,000 could qualify; $400,000 is the only one offered.\n\n**$675,000.** This equals group performance materiality. The rule is lower than, not equal to, because misstatements that are small in each component can add up to a material amount for the group. That is aggregation risk.\n\n**$750,000.** This is 5% × $15,000,000 = $750,000, the materiality the component auditor would use in a stand-alone audit of the subsidiary. For the group audit, the group auditor sets component performance materiality with the group in mind, and $750,000 is above group performance materiality.\n\n**$900,000.** This is group materiality for the financial statements as a whole. Using it for one component would leave no room for misstatements anywhere else in the group.\n\nThe subsidiary's own pretax income and the $750,000 stand-alone figure are there to distract. They would drive materiality in a separate audit of the subsidiary, but not in the group audit.",
+      "followups": [
+        "Who sets component performance materiality, the group or component auditor?",
+        "What else does the group auditor tell component auditors?",
+        "What is aggregation risk in plain terms?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00591.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests component performance materiality in a group audit under SAS 149, and the aggregation risk behind it.\n\nThe idea: a group's financial statements combine the results of several components. If each component were audited with a threshold close to the group's, misstatements that are small in each component could go undetected everywhere and still add up to a material amount for the group. That is aggregation risk.\n\nThe rule: to address it, component performance materiality is set lower than group performance materiality. The group auditor sets it, with the group in mind, and communicates it to the component auditor, who performs the work for the group audit as a member of the engagement team.\n\n| Amount in the stem | What it is | Could it be component performance materiality? |\n|---|---|---|\n| $900,000 | Group materiality | No, it is above group performance materiality |\n| $750,000 | Materiality for a stand-alone audit of the subsidiary | No, it is above group performance materiality |\n| $675,000 | Group performance materiality | No, it must be lower, not equal |\n| $400,000 | An amount below group performance materiality | Yes |\n\nApplied to Cub: group performance materiality is $675,000, so component performance materiality for the subsidiary must be below $675,000. The subsidiary's own pretax income of $15,000,000 would drive materiality in a separate audit of the subsidiary, but not in the group audit. Of the choices, only $400,000 qualifies. See [Key Ideas in SAS 149](/aud/audit-evidence-and-procedures/using-the-work-of-others#key-ideas-in-sas-149).",
+      "followups": [
+        "What replaced the \"significant component\" idea in SAS 149?",
+        "Does the component auditor report misstatements back to the group?",
+        "When does SAS 149 become eligible for testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00591.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the rule.** Under SAS 149, component performance materiality must be lower than group performance materiality, to address aggregation risk.\n2. **Find group performance materiality.** The group engagement partner set it at $675,000. Group materiality, $900,000, is the higher amount for the statements as a whole and is not the benchmark here.\n3. **Set aside the stand-alone figure.** The subsidiary's pretax income gives 5% × $15,000,000 = $750,000, materiality for a separate audit of the subsidiary. The group auditor sets component performance materiality for the group audit, so this amount does not control.\n4. **Test each choice against $675,000.**\n   - $400,000 is less than $675,000, so it qualifies.\n   - $675,000 equals $675,000; it is not lower, so it fails.\n   - $750,000 is more than $675,000, so it fails.\n   - $900,000 is more than $675,000, so it fails.\n\nThe group auditor could set component performance materiality at $400,000.\n\nOn the exam, when a question asks which amount could be component performance materiality, find group performance materiality and pick the choice strictly below it. The component's own size is a distraction.",
+      "followups": [
+        "Why not set it equal to group performance materiality?",
+        "Does SAS 149 still use significant components?",
+        "Who communicates the amount to the component auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00591.mcq-explain-choices": 1,
+    "MCQ-AUD-00591.mcq-concept": 1,
+    "MCQ-AUD-00591.mcq-steps": 1
+  }
+}

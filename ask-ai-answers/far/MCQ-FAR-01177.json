@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01177",
+  "hash": "86147138a68b",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01177.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. Compensated absences are accrued when the rights vest or accumulate, with one exception: sick pay that accumulates but does not vest need not be accrued.\n\n**$9,000.** This accrues only rights that vest, the sick days paid in cash when an employee leaves. But the test is vest or accumulate. The unused vacation days carry forward to Year 2, so they accumulate, and vacation pay that accumulates must be accrued even if it is forfeited when an employee leaves.\n\n**$36,000.** This accrues the vacation days but leaves out the vesting sick days. The sick pay exception covers only sick pay that accumulates without vesting. Sick days that Panda must pay in cash when an employee leaves vest, so they must be accrued.\n\n**$45,000.** This is the answer: the $36,000 of accumulating vacation plus the $9,000 of vesting sick pay. Both relate to services already rendered, both vest or accumulate, and payment of both is probable and estimable.\n\n**$59,000.** This also accrues the $14,000 of sick days that carry forward but are forfeited when an employee leaves. Those days accumulate without vesting, the one case where accrual is permitted but not required, and Panda's policy is not to accrue them.\n\nThe $120,000 of vacation taken during Year 1 belongs in no total: it was paid with Year 1 wages, so nothing is owed for it.\n\n| Item | Vests or accumulates? | Must accrue? |\n|---|---|---|\n| Carryforward vacation | Accumulates | Yes |\n| Carryforward sick days | Accumulates only | No, optional |\n| Sick days paid on leaving | Vests | Yes |",
+      "followups": [
+        "What if the vacation days lapsed at year-end?",
+        "Why does sick pay get an exception that vacation does not?",
+        "What entry records Panda's vacation accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01177.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which paid time off an employer must accrue. Employees who have earned time off have, in effect, been paid partly in future days off, so the cost belongs to the period in which they earned it.\n\nThe rule, from ASC 710-10: accrue a liability for compensated absences when (1) the obligation relates to services already rendered, (2) the rights vest or accumulate, (3) payment is probable, and (4) the amount is reasonably estimable. Rights vest when the employer must pay for them even if the employee leaves; they accumulate when unused days carry forward to later periods. Sick pay has one exception: sick pay that accumulates but does not vest need not be accrued, though accrual is permitted.\n\nApplied to Panda: every item relates to Year 1 service and is probable and estimable. The carryforward vacation accumulates, and vacation gets no exception, so the $36,000 must be accrued even though it is lost if an employee leaves. Sick days paid in cash on leaving vest, so the $9,000 must be accrued. The $14,000 of carryforward sick days accumulates without vesting, so Panda may leave it out, as its policy does. The liability is $45,000. The $120,000 of vacation already taken was paid with wages.\n\nThe chapter's section on [Compensated Absences (Vacation and Sick Pay)](/far/liabilities/current-liabilities-and-contingencies#compensated-absences-vacation-and-sick-pay) lists the four conditions.",
+      "followups": [
+        "What is the difference between vesting and accumulating?",
+        "Could Panda choose to accrue the nonvesting sick days?",
+        "How is a sabbatical treated under these rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01177.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Drop what is already paid.** Vacation taken and paid in Year 1 ($120,000) is not owed.\n2. **Test each remaining item: does it vest or accumulate?** Carryforward vacation accumulates; carryforward sick days accumulate; sick days paid on leaving vest. All three pass.\n3. **Apply the sick pay exception.** Sick pay that accumulates but does not vest need not be accrued, and Panda does not accrue it: exclude the $14,000.\n4. **Add the rest.** $36,000 + $9,000 = $45,000.\n\nThe liability is $45,000. Exam habit: ask two questions of each item, \"Does it vest or accumulate?\" and \"Is it sick pay that only accumulates?\"",
+      "followups": [
+        "What if Panda's policy were to accrue all sick pay?",
+        "What if the vacation days lapsed on December 31?",
+        "What entry records the $45,000 accrual?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01177.mcq-explain-choices": 1,
+    "MCQ-FAR-01177.mcq-concept": 1,
+    "MCQ-FAR-01177.mcq-steps": 1
+  }
+}

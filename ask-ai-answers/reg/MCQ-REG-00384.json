@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00384",
+  "hash": "d4ac2033ac21",
+  "answers": [
+    {
+      "id": "MCQ-REG-00384.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,300. For an employer, an employee's personal use of a company car counts as qualified business use if its value is included in the employee's income, with withholding, and the employee is not a 5% owner or a related person. The sales manager owns no stock and is not related to any owner, and Polar includes the personal use in the manager's wages with withholding, so Polar's qualified business use is 100%. The car qualifies for bonus depreciation on $50,000, which the first-year cap holds to the full $20,300.\n\n**$2,000.** This treats business use as 40%, the manager's business miles alone, so the car falls to ADS: $50,000 × 40% × 10%. The manager's personal use also counts as qualified business use for Polar, because its value is reported as wages and the manager is neither an owner nor a related person.\n\n**$8,120.** This reduces the cap to 40%: $20,300 × 40%. With 100% qualified business use, the cap is not reduced.\n\n**$12,300.** This applies the cap for a car without bonus depreciation. Qualified business use is more than 50% and Polar did not elect out, so bonus depreciation applies and the higher cap controls.\n\n**$20,300.** This is the answer. Bonus depreciation on $50,000 is far more than the cap, so the cap controls, unreduced.\n\nThe contrast with the Kodiak exercise is the point: Kodiak's president owned all of its stock, so only the president's business miles counted.",
+      "followups": [
+        "What if the manager owned 10% of Polar's stock?",
+        "What if Polar had elected out of bonus depreciation?",
+        "Would a 6,500-pound vehicle change the deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00384.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what counts as qualified business use of a company car when an employee drives it.\n\nFor the more-than-50% test and the business-use percentage, an employer looks at its own use of the car. When an employee uses a company car for commuting or personal trips, that use counts as qualified business use for the employer if:\n\n- the value of the personal use is included in the employee's income, with withholding, and\n- the employee is not a 5% owner or a related person.\n\n| Driver | Personal use reported as wages | Qualified business use |\n|---|---|---|\n| Polar's sales manager: no stock, unrelated | Yes, with withholding | 100% |\n| Kodiak's president in the exercise: owns all the stock | Would not help | Business miles only, 70% |\n\nPolar's manager meets both conditions, so Polar's qualified business use is 100%. The sedan qualifies for bonus depreciation, and bonus on $50,000 runs into the first-year cap with bonus depreciation, $20,300, unreduced. Had the driver owned more than 5% of Polar, only the 40% of business miles would count, and the car would be limited to ADS straight-line. See [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution).",
+      "followups": [
+        "What if Polar did not report the personal use as wages?",
+        "Why was Kodiak's SUV limited to 70% business use?",
+        "Does the employee rule help a related person?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00384.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Polar's qualified business use.** The manager's 40% of business miles counts. The other 60%, commuting and personal driving, also counts, because its value is in the manager's wages with withholding and the manager is not a 5% owner or a related person. Total: 100%.\n2. **Apply the more-than-50% test.** 100% passes, so bonus depreciation applies; Polar did not elect out.\n3. **Compute bonus depreciation.** $50,000 × 100% = $50,000.\n4. **Apply the passenger automobile cap.** With bonus depreciation, $20,300, multiplied by 100% business use: $20,300.\n5. **Take the smaller.** $20,300 is less than $50,000, so the deduction is $20,300.\n\nThe answer is $20,300. On the exam, read who drives the car and whether the personal use is reported as wages before computing any percentage; those two facts decide whether the personal miles count.",
+      "followups": [
+        "How would 55% qualified business use change the deduction?",
+        "Where does Polar report the car's business use on Form 4562?",
+        "Is the manager taxed on the personal use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00384.mcq-explain-choices": 1,
+    "MCQ-REG-00384.mcq-concept": 1,
+    "MCQ-REG-00384.mcq-steps": 1
+  }
+}

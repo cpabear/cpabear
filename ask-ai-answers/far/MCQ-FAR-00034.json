@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00034",
+  "hash": "186160fecb4c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00034.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A premium paid in advance for a two-year insurance policy.\" The policy benefits two years without being tied to any particular revenue, so its cost is spread over the coverage period.\n\n**Sales commissions on merchandise sold during the year.** Commissions vary directly with the sales that earn them, so they are matched to that revenue by direct association (cause and effect), like cost of goods sold.\n\n**Salaries of the corporate accounting staff.** Administrative salaries have no direct link to particular revenue and no future benefit that can be allocated, so they are recognized immediately.\n\n**The cost of a television advertising campaign aired this year.** Advertising is expensed as incurred or when the advertising first takes place, because its future benefit cannot be reasonably measured or allocated. That is immediate recognition.\n\n**A premium paid in advance for a two-year insurance policy.** This is the answer. Bear records the payment as prepaid insurance, an asset, and allocates it to insurance expense over the two years of coverage, the same way equipment is depreciated over its useful life.",
+      "followups": [
+        "Why can't advertising be spread over future periods?",
+        "What entry records the insurance payment?",
+        "Is depreciation the same kind of allocation as insurance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00034.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three ways expenses are recognized under the matching principle.\n\nThe idea is that expenses belong in the same period as the revenues they help generate, so the income statement shows the cost of earning each period's revenue. How that is done depends on the link between the cost and revenue:\n\n| Approach | When used | Examples |\n|---|---|---|\n| Direct association (cause and effect) | A direct link exists between the cost and revenue | Cost of goods sold, sales commissions |\n| Systematic and rational allocation | The cost benefits multiple periods | Depreciation, prepaid insurance, prepaid rent |\n| Immediate recognition | The cost has no future benefit or cannot be reasonably allocated | Advertising, administrative salaries |\n\nBear's two-year premium benefits both years, but no particular sale causes it, so Bear records prepaid insurance and expenses it evenly over the coverage period. Each month of coverage takes one twenty-fourth of the premium as insurance expense, and the unexpired part stays on the balance sheet as an asset.\n\nThe other three costs fit the other rows. Commissions rise and fall with sales, so they are matched by direct association. Accounting salaries and advertising have no future benefit that can be reasonably allocated, so they are expensed immediately. That is why the answer is the insurance premium. See [Expense Recognition (Matching)](/far/introduction-and-conceptual-framework/conceptual-framework#expense-recognition-matching).",
+      "followups": [
+        "How does matching relate to the accrual basis?",
+        "Where does a trade show booth cost fit?",
+        "Why is a CEO's salary expensed immediately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00034.mcq-explain-choices": 1,
+    "MCQ-FAR-00034.mcq-concept": 1,
+    "MCQ-FAR-00034.mcq-remember": 1
+  }
+}

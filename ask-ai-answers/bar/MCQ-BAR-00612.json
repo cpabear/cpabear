@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00612",
+  "hash": "96fe7fcf0bdf",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00612.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in additional paid-in capital. Under pushdown accounting, Kodiak reports its net assets at Polar's new basis, $1,000,000, but the $100,000 bargain purchase gain is Polar's, not Kodiak's. An acquiree that applies pushdown accounting records the amount as an adjustment to additional paid-in capital.\n\n**In its income statement, as a gain.** This copies Polar's consolidated statements. Polar earned the gain by buying Kodiak for less than the fair value of its net assets. Kodiak bought nothing, so its own income statement reports no gain.\n\n**In other comprehensive income.** No standard sends a bargain purchase to other comprehensive income, in the acquirer's statements or the acquiree's.\n\n**As a reduction of its noncurrent assets.** Reducing the acquired noncurrent assets was how older standards handled an excess of fair value over cost. Under pushdown accounting, Kodiak reports its net assets at the $1,000,000 Polar recognized, not at a reduced amount.\n\n**In additional paid-in capital.** This is the answer.\n\nKodiak's $700,000 carrying amount is there to distract. It sets how far Kodiak's net assets are written up, $1,000,000 - $700,000 = $300,000, but not where the $100,000 goes.",
+      "followups": [
+        "How does Polar report the $100,000 in its own statements?",
+        "When must Kodiak elect pushdown accounting?",
+        "Can Kodiak later reverse the pushdown election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00612.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests pushdown accounting and the one place it parts from the acquirer's books when there is a bargain purchase.\n\nThe idea: after an acquisition, the acquiree often keeps issuing its own financial statements, for its lenders or other investors. Pushdown accounting carries the acquirer's new basis into those statements, so the acquiree's assets and liabilities show the amounts the acquirer recognized, along with any goodwill the acquirer recognized. The acquiree may elect it for each change-in-control event, in the reporting period in which the event occurs, and once it is applied to an event, the choice is irrevocable.\n\nTwo items do not follow the acquirer's books:\n\n| Item | Acquirer's consolidated statements | Acquiree's statements under pushdown |\n|---|---|---|\n| Bargain purchase | Gain in earnings | Adjustment to additional paid-in capital |\n| Acquirer's acquisition debt | Liability | Only if the acquiree is itself obligated on it |\n\nThe bargain was Polar's: it paid $900,000 for net assets worth $1,000,000. Kodiak's statements take on the $1,000,000 basis, but the $100,000 that Polar reports as a gain reaches Kodiak's equity directly, in additional paid-in capital, rather than through its income statement. See [Pushdown Accounting](/bar/technical-accounting-combinations-and-reporting/business-combinations#pushdown-accounting).",
+      "followups": [
+        "Would Kodiak report goodwill if Polar paid $1,200,000?",
+        "Does Polar's acquisition debt ever appear in Kodiak's statements?",
+        "Who uses an acquiree's separate financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00612.mcq-explain-choices": 1,
+    "MCQ-BAR-00612.mcq-concept": 1,
+    "MCQ-BAR-00612.mcq-remember": 1
+  }
+}

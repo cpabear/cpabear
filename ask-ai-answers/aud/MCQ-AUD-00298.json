@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00298",
+  "hash": "fd114673a2d7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00298.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the board appointing an audit committee of directors independent of management. The board's independence from management and its oversight of internal control is Principle 2, one of the five control environment principles.\n\n**Accounting reconciles each bank account every month.** A reconciliation is a control activity: an action, set by policies and procedures, that carries out management's directives to mitigate a risk. Reconciliations are one of the common types the chapter lists.\n\n**Management analyzes how a planned system conversion could affect its controls.** Identifying and assessing changes that could significantly affect internal control is Principle 9, in the risk assessment component.\n\n**The board appoints an audit committee of independent directors.** This is the answer. The control environment is the tone at the top: the standards, processes, and structures that every other component rests on. A board that is independent of management and oversees internal control through an independent audit committee is evidence of Principle 2.\n\n**Internal audit tests key financial controls each year and reports to the audit committee.** This is a separate evaluation of whether controls are present and functioning, part of the monitoring activities component. The audit committee receives the report, but the activity is internal audit's testing.\n\nEach wrong choice is a sound control; it simply belongs to a different component.",
+      "followups": [
+        "What are the other four control environment principles?",
+        "Why is the control environment called the foundation?",
+        "Which principle covers job descriptions and approval limits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00298.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what belongs in the control environment, the first of COSO's five components.\n\nThe control environment is the set of standards, processes, and structures that provide the basis for carrying out internal control across the organization. It is often called the tone at the top, and it is the foundation for every other component: a strong set of control activities will not last long under leaders who ignore them. Its five principles:\n\n| # | Principle |\n|---|---|\n| 1 | Commitment to integrity and ethical values |\n| 2 | Board independence from management and oversight of internal control |\n| 3 | Structures, reporting lines, and authorities and responsibilities |\n| 4 | Commitment to competent individuals |\n| 5 | Accountability for internal control responsibilities |\n\nWhat these have in common is that they concern the people and the organization (who leads, who oversees, who reports to whom, who is qualified, who answers for what), not specific procedures on transactions.\n\nApplied to Bear Co.'s four activities:\n\n- A monthly bank reconciliation is a control activity.\n- Analyzing how a system conversion could affect controls is risk assessment (Principle 9).\n- An annual test of key controls by internal audit is a separate evaluation, in monitoring.\n- An audit committee of directors independent of management is Principle 2.\n\nSo the board's appointment of an independent audit committee is the part of the control environment. See [Control Environment](/aud/internal-control/coso-framework#control-environment).",
+      "followups": [
+        "How does Principle 3 differ from Principle 5?",
+        "What does tone at the top look like in practice?",
+        "Why does the audit committee meet privately with the auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00298.mcq-explain-choices": 1,
+    "MCQ-AUD-00298.mcq-concept": 1,
+    "MCQ-AUD-00298.mcq-remember": 1
+  }
+}

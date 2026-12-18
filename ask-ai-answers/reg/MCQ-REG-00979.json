@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00979",
+  "hash": "40f6178cbc5b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00979.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that she hid jewelry worth $20,000 from the trustee. Concealing property is a ground for denying the discharge entirely, while the other facts at most keep one debt alive.\n\n**Past-due alimony.** Alimony is a domestic support obligation, and those are not dischargeable. But a nondischargeable debt survives on its own: Ava still owes the alimony, and she is discharged from her other debts.\n\n**A Chapter 7 discharge 10 years before filing.** A prior Chapter 7 discharge is a ground for denial only if it was received within the prior 8 years. Ten years is outside that period.\n\n**Hid jewelry from the trustee.** This is the answer. A court may deny a discharge entirely if the debtor concealed or destroyed property, made fraudulent transfers, or failed to explain a loss of assets. A debtor who hides assets from the trustee loses the fresh start, so every debt survives.\n\n**A loan obtained by lying about her income.** A debt obtained by fraud or false pretenses is not dischargeable, but, like the alimony, only that $9,000 debt survives.\n\n| Fact | Effect |\n|---|---|\n| Alimony owed | That debt survives |\n| Prior discharge 10 years ago | No effect |\n| Concealed property | Discharge denied entirely |\n| Loan obtained by fraud | That debt survives |",
+      "followups": [
+        "Would a discharge 6 years ago bar a new one?",
+        "Does a corporation get a Chapter 7 discharge?",
+        "Are student loans ever discharged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00979.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a debt that is not dischargeable and the denial of a discharge.\n\nThe idea: a Chapter 7 discharge releases an individual from personal liability for most debts that arose before the case. Some kinds of debt are too important or too blameworthy to wipe out, so they survive one by one. But a debtor who abuses the process loses the discharge altogether.\n\nThe rule: nondischargeable debts include domestic support obligations, most student loans, recent income taxes, debts obtained by fraud or false pretenses, debts for willful and malicious injury, fines and penalties owed to a government, and debts the debtor failed to list. A court may deny a discharge entirely if the debtor concealed or destroyed property, made fraudulent transfers, failed to explain a loss of assets, or received a Chapter 7 discharge within the prior 8 years.\n\nApplied here: the alimony and the loan obtained by lying are nondischargeable debts, so each survives while Ava's other debts are discharged. The earlier discharge, 10 years ago, falls outside the 8-year bar. Hiding jewelry from the trustee is concealment of property, so the court would deny the discharge entirely, and all of her debts would survive.\n\nSee [Discharge](/reg/business-law/debtor-creditor-relationships#discharge).",
+      "followups": [
+        "When are income taxes too recent to discharge?",
+        "Can Ava keep paying a debt she wants to keep?",
+        "What can the trustee do about property Ava gave away?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00979.mcq-explain-choices": 1,
+    "MCQ-REG-00979.mcq-concept": 1
+  }
+}

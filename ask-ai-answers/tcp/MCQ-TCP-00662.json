@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00662",
+  "hash": "ada7982cdb13",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00662.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. A destroyed principal residence is treated as sold, so the §121 exclusion comes first, and for §1033 the proceeds are reduced by the excluded gain.\n\n**$20,000.** This is the answer. Casey's realized gain is $650,000 - $200,000 = $450,000. She is single and owned and lived in the home for six years, so she excludes $250,000, leaving $200,000. For §1033, her proceeds are $650,000 - $250,000 = $400,000. She reinvested $380,000, so $20,000 was not reinvested, and she recognizes the lesser of $20,000 or $200,000.\n\n**$180,000.** This is the gain Casey defers, $200,000 - $20,000, not the gain she recognizes.\n\n**$200,000.** This applies the exclusion to the gain but not to the proceeds. Comparing the $380,000 reinvested with the full $650,000 leaves $270,000 not reinvested, more than the $200,000 of gain left, so all of it would be taxed. The proceeds are first reduced by the excluded gain, so Casey needs to reinvest only $400,000.\n\n**$270,000.** This applies §1033 alone: $650,000 - $380,000 = $270,000 not reinvested, less than the $450,000 realized gain. It skips the §121 exclusion, which applies because a destroyed principal residence is treated as sold.\n\nCasey defers $180,000, so her basis in the new home is $380,000 - $180,000 = $200,000.",
+      "followups": [
+        "Why is the exclusion applied before §1033?",
+        "How long does Casey have to buy the new home?",
+        "Is the excluded $250,000 ever taxed later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00662.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how the §121 home sale exclusion and §1033 work together when a principal residence is destroyed.\n\nTwo relief rules can apply to the same gain. A home that is destroyed or condemned is treated as sold, so §121 applies first and excludes up to $250,000 of gain ($500,000 on a joint return) for good. Then §1033 can defer what is left. Because the excluded gain is never taxed, the proceeds that must be reinvested are reduced by it: the owner needs to reinvest only the rest to defer the remaining gain.\n\n| Step | Computation | Amount |\n|---|---|---:|\n| Realized gain | $650,000 - $200,000 | $450,000 |\n| §121 exclusion (single) | | (250,000) |\n| Gain left | | $200,000 |\n| Proceeds for §1033 | $650,000 - $250,000 | $400,000 |\n| Not reinvested | $400,000 - $380,000 | $20,000 |\n| Recognized | Lesser of $200,000 or $20,000 | $20,000 |\n| Deferred | $200,000 - $20,000 | $180,000 |\n| Basis of new home | $380,000 - $180,000 | $200,000 |\n\nCasey met the ownership and use test with six years in the home, so the full $250,000 exclusion is available. See [A Framework for Reviewing Transactions](/tcp/property-transactions/nontaxable-disposition-of-assets#a-framework-for-reviewing-transactions).",
+      "followups": [
+        "What if Casey had filed a joint return?",
+        "What if the fire were in a federally declared disaster area?",
+        "Does Casey's old holding period carry over to the new home?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00662.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the realized gain.** $650,000 - $200,000 = $450,000.\n2. **Apply §121 first.** Casey is single and met the ownership and use test, so she excludes $250,000. Gain left: $450,000 - $250,000 = $200,000.\n3. **Reduce the proceeds for §1033.** $650,000 - $250,000 = $400,000.\n4. **Find the proceeds not reinvested.** $400,000 - $380,000 = $20,000.\n5. **Find the recognized gain.** The lesser of $200,000 or $20,000 = $20,000.\n6. **Find the deferred gain and basis.** $200,000 - $20,000 = $180,000 deferred; basis $380,000 - $180,000 = $200,000.\n\nAnswer: $20,000.\n\nTake the exclusion out twice: once from the gain and once from the proceeds. Forgetting the second subtraction gives $200,000.",
+      "followups": [
+        "What if Casey had spent $400,000 on the new home?",
+        "What if the home had been condemned instead of burned?",
+        "What if Casey's basis in the home had been $500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00662.mcq-explain-choices": 2,
+    "MCQ-TCP-00662.mcq-concept": 2,
+    "MCQ-TCP-00662.mcq-steps": 2
+  }
+}

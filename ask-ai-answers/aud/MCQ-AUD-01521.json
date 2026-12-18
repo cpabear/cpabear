@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01521",
+  "hash": "396a8e45e8d9",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01521.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Wages for a stable staff paid fixed hourly rates.\" Substantive analytical procedures work best for large volumes of transactions whose relationships are plausible and predictable over time.\n\n**Legal expense from two lawsuits.** Two settlements are a few unusual transactions. Their amounts depend on negotiations, not on any driver the auditor could use to predict them, so there is nothing reliable to build an expectation from. Examining the settlement agreements gives better evidence.\n\n**Long-term investments, three large purchases.** This is a balance sheet account, a snapshot at year-end, and three large purchases moved it. The chapter notes that balance sheet accounts often suit analytical procedures less well because a few unusual transactions can affect them. Examining the purchase documents gives better evidence.\n\n**Wages for a stable staff.** This is the answer. Wages arise from a large volume of similar transactions driven by headcount, hours, and rates. With a stable staff and fixed hourly rates, the relationship is plausible and predictable, so the auditor can build a precise expectation, such as hours worked times the hourly rate, month by month.\n\n**Gain on the sale of the only warehouse.** A one-time sale has no history and no driver. The gain comes from a single transaction, which the auditor tests directly from the sale documents.\n\nPerformance materiality of $250,000 is background: it helps set the threshold for a procedure, but it does not decide whether an account suits one.",
+      "followups": [
+        "Why are balance sheet accounts often less suitable?",
+        "Can analytical procedures alone address a significant risk?",
+        "How would I build an expectation for wages expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01521.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the first step of a substantive analytical procedure: deciding whether the procedure suits the account and the assertion.\n\nThe idea: an analytical procedure is only as good as the auditor's ability to predict the amount. Where an account is made of many similar transactions driven by something measurable, the auditor can predict it closely. Where it turns on a few unusual events, there is nothing to predict from.\n\nThe rule: analytical procedures work best for large volumes of transactions whose relationships are plausible and predictable over time. That is why they often suit income statement accounts, such as interest expense, payroll, and rental revenue, better than balance sheet accounts, which are snapshots that a few unusual transactions can affect. They are also rarely enough alone for a significant risk.\n\nApplied to Panda: wages for a stable staff paid fixed hourly rates come from a large volume of payroll transactions that follow headcount, hours, and rates, so they suit a substantive analytical procedure. The legal expense comes from two settlements, the investments moved with three large purchases, and the gain comes from one sale. Each turns on a few unusual transactions, so the auditor tests them with tests of details, such as examining the underlying agreements and documents.\n\nSee [Step 1: Determine Suitability](/aud/audit-evidence-and-procedures/analytical-procedures#step-1-determine-suitability).",
+      "followups": [
+        "Why do PCAOB standards require tests of details for significant risks?",
+        "What makes payroll data reliable enough for an expectation?",
+        "Can a balance sheet account ever suit an analytical procedure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01521.mcq-explain-choices": 1,
+    "MCQ-AUD-01521.mcq-concept": 1
+  }
+}

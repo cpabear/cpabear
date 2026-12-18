@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01137",
+  "hash": "be5e4a78c870",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01137.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Employers manage their users' accounts in the client portal.\" A complementary user entity control is one that Bear Co.'s management, in designing the system, assumed its user entities would perform, and the employers Bear Co. serves are its user entities.\n\n**Kingfisher restricts physical access to its data center.** Kingfisher is a carved-out subservice organization, a vendor of Bear Co. A control Bear Co. assumes Kingfisher performs is a complementary subservice organization control (CSOC), not a CUEC.\n\n**Employers manage their users' accounts in the client portal.** This is the answer. Bear Co.'s system depends on each employer granting and removing its own users' access. Bear Co. lists the control in its description so employers and their auditors know what is expected; the service auditor does not test it, because it operates at the employers.\n\n**Bear Co. encrypts payroll files.** Bear Co. performs this control itself. It is part of Bear Co.'s system and is tested by the service auditor.\n\n**Bear Co.'s vendor manager reviews Kingfisher's report.** This is also Bear Co.'s own control: its monitoring of Kingfisher under the carve-out method. The service auditor tests it.\n\n| Control | Performed by | Kind | Tested by the service auditor? |\n|---|---|---|---|\n| Physical access to the data center | Kingfisher | CSOC | No |\n| Portal account management | Employers | CUEC | No |\n| Encrypting payroll files | Bear Co. | Bear Co.'s own control | Yes |\n| Reviewing Kingfisher's report | Bear Co. | Bear Co.'s own control | Yes |",
+      "followups": [
+        "What happens if an employer does not manage its portal accounts?",
+        "Does a user auditor need to check CUECs?",
+        "Who decides which controls are CUECs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01137.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a complementary user entity control (CUEC) is and how it differs from the other controls in a description.\n\nThe idea: a service organization's controls rarely work alone. Its system is designed on the assumption that customers will do their part, such as managing who in their own organization can log in. Those customer-side controls are CUECs.\n\nThe rule: CUECs are controls that management, in designing the service organization's system, assumed user entities would implement, and that are necessary, along with the service organization's controls, to achieve the objectives. Management identifies them and lists them in the description. The service auditor does not test them, because they operate at the user entities; each user entity must actually perform them, and a user auditor relying on the report must consider whether its client does. Controls assumed at a subservice organization are a different thing: complementary subservice organization controls (CSOCs).\n\nApplied here: employers are Bear Co.'s user entities, so their management of their own users' portal accounts is a CUEC. Kingfisher is a carved-out subservice organization, so its physical access controls are CSOCs. Encrypting payroll files and reviewing Kingfisher's SOC 2® report are Bear Co.'s own controls, which the service auditor tests.\n\nSee [Complementary User Entity Controls (CUECs)](/isc/soc-engagements/planning-and-performing-soc-engagements#complementary-user-entity-controls-cuecs) in the chapter.",
+      "followups": [
+        "Who is responsible if an employer skips a CUEC?",
+        "What are some other typical CUECs?",
+        "Why doesn't the service auditor test CUECs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01137.mcq-explain-choices": 1,
+    "MCQ-ISC-01137.mcq-concept": 1
+  }
+}

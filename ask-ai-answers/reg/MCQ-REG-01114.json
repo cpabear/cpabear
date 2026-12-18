@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01114",
+  "hash": "55e789faa404",
+  "answers": [
+    {
+      "id": "MCQ-REG-01114.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $13,600. Total support is what is actually spent on Sid for necessities, with lodging at its fair rental value, and it includes what Sid spends on himself.\n\n**$10,000.** This counts only what Rex provides: $6,000 of lodging + $3,000 of food + $1,000 of transportation. That is Rex's share, which is then compared with total support. Total support also includes the $3,600 Sid spends on his own clothing, recreation, and medical care.\n\n**$13,600.** This is the answer: $6,000 + $3,000 + $1,000 + $3,600. Lodging is at its fair rental value, the car costs Rex pays are transportation, which is support, and Sid's own spending on necessities counts.\n\n**$14,000.** This adds the $400 of taxes withheld from Sid's wages. A person's own income and Social Security taxes are not support, even though they come out of his pay.\n\n**$15,000.** This counts all $5,000 of Sid's wages as support. Only the money he actually spends on his support counts. The $400 of taxes and the $1,000 he saves ($5,000 - $400 - $3,600) are left out.\n\n| Item | Support? | Amount |\n|---|---|---|\n| Room, at fair rental value (Rex) | Yes | $6,000 |\n| Food (Rex) | Yes | $3,000 |\n| Gas and car insurance (Rex) | Yes | $1,000 |\n| Clothing, recreation, medical care (Sid) | Yes | $3,600 |\n| Taxes withheld | No | $0 |\n| Savings | No | $0 |\n| Total support | | $13,600 |\n\nRex provides $10,000, more than half of $13,600, so Sid passes the support test for Rex.",
+      "followups": [
+        "How would a scholarship for Sid be treated?",
+        "What if Rex's actual cost for the room were $4,000?",
+        "Are life insurance premiums for Sid part of support?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01114.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what counts as support, the measure behind both dependency tests.\n\nThe idea: support is the money actually spent keeping a person going during the year, from any source. The taxpayer's share is then compared with that total. For a qualifying relative, the taxpayer must provide more than half; for a qualifying child, the child must not provide more than half.\n\nThe rules:\n\n- **What counts:** food, lodging, clothing, education, medical and dental care (including health insurance premiums), recreation, and transportation.\n- **Lodging** is measured at its fair rental value, not at the provider's actual costs.\n- **What does not count:** the person's own income and Social Security taxes, life insurance premiums, and funeral expenses.\n- **The person's own money** counts only if it is actually spent on support. Money put into savings is not support.\n\nApplied to Sid: Rex supplies a room worth $6,000 a year, $3,000 of food, and $1,000 of car costs, which are transportation. Sid's $5,000 of wages is not support as such. The $400 of taxes withheld is excluded, the $1,000 he saves is not spent on support, and the $3,600 he spends on clothing, recreation, and medical care counts. Total support is $13,600, and Rex's $10,000 is more than half. Sid is 21 and not a student, so he is not a qualifying child, but as Rex's nephew with $5,000 of gross income, under the $5,300 limit, he can be Rex's qualifying relative.\n\nSee [What Counts as Support](/reg/taxation-of-individuals/filing-status#what-counts-as-support) for how scholarships are treated.",
+      "followups": [
+        "How does a multiple support agreement split support?",
+        "Are Social Security benefits Sid saves counted as support?",
+        "What support test applies to a qualifying child?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01114.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Value the lodging at fair rental value.** Sid's room: $6,000.\n2. **Add what Rex spends on Sid's necessities.** Food $3,000 + gas and insurance $1,000 (transportation) = $4,000.\n3. **Find what Sid spends on his own support.** Of his $5,000 of wages, $400 goes to taxes and $1,000 to savings, neither of which is support. He spends $3,600 on clothing, recreation, and medical care.\n4. **Total the support.** $6,000 + $4,000 + $3,600 = $13,600.\n5. **Check Rex's share.** Rex provides $6,000 + $4,000 = $10,000. Half of $13,600 is $6,800, and $10,000 is more than that.\n\nSid's total support is $13,600. On the exam, list every source of support, then strike taxes, savings, and life insurance before adding.",
+      "followups": [
+        "What if Sid spent his savings on a vacation instead?",
+        "Are Sid's health insurance premiums part of support?",
+        "Does Rex pass if he provided exactly half?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01114.mcq-explain-choices": 1,
+    "MCQ-REG-01114.mcq-concept": 1,
+    "MCQ-REG-01114.mcq-steps": 1
+  }
+}

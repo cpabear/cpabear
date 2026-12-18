@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00313",
+  "hash": "bc2a7754f211",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00313.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $145,000. The net initial outlay is the new system's cost less the after-tax proceeds from selling the old one. The old system sells for $30,000, $20,000 below its $50,000 book value, and that deductible loss saves $20,000 × 25% = $5,000 of tax. So the old system brings in $35,000, and $180,000 - $35,000 = $145,000.\n\n**$130,000.** This subtracts the old system's $50,000 book value: $180,000 - $50,000. Book value is what the accounting records say the system is worth, not what Panda receives. Panda receives $30,000 in cash plus the $5,000 of tax the loss saves. Book value matters only through that tax effect.\n\n**$145,000.** This is the answer: $180,000 - $30,000 - $5,000.\n\n**$150,000.** This subtracts the $30,000 sale price but ignores taxes: $180,000 - $30,000. Selling below book value creates a $20,000 deductible loss, which lowers Panda's taxes by $5,000, a real cash saving at the start of the project.\n\n**$155,000.** This gets the tax effect backward: $180,000 - $30,000 + $5,000. That would be right if the sale produced a taxable gain, which costs tax. A sale below book value produces a loss, which saves tax.\n\nThe $12,000 consultant's fee is there to distract. Panda paid it last year, so it is sunk and stays out of the outlay.",
+      "followups": [
+        "What if the old system sold for $60,000?",
+        "Where does the old system's book value matter later?",
+        "Why does a loss on the sale save cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00313.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **initial outlay** in a replacement decision, and the one way a sunk book value still matters.\n\nThe idea: a replacement decision compares the cash flows of replacing with those of keeping. At the start, replacing costs the new system's price, but it also brings in cash from selling the old one. The net initial outlay is:\n\n$$\\text{Net outlay} = \\text{New cost} - \\text{Sale proceeds} \\pm \\text{Tax effect of the sale}$$\n\nBook value is a sunk cost: the money was spent when the old system was bought. It matters only because the gain or loss on the sale, the price less book value, is taxed. Selling below book value creates a deductible loss, which saves tax. Selling above it creates a taxable gain, which costs tax.\n\n| Item | Amount |\n|---|---:|\n| New system, installed | $180,000 |\n| Less: sale price of the old system | (30,000) |\n| Less: tax saved on the loss, ($50,000 - $30,000) × 25% | (5,000) |\n| Net initial outlay | $145,000 |\n\nThe consultant's $12,000 fee was paid last year, so it is sunk entirely and does not appear. See [Relevant Costs: Make, Buy, or Replace](/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace).",
+      "followups": [
+        "How would a gain on the sale change the outlay?",
+        "What annual cash flows follow the outlay?",
+        "Would added working capital belong in this outlay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00313.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the new system.** Cost installed: $180,000.\n2. **Compare the sale price with book value.** $30,000 - $50,000 = a $20,000 loss.\n3. **Find the tax effect.** A deductible loss saves tax: $20,000 × 25% = $5,000.\n4. **Find the after-tax proceeds.** $30,000 + $5,000 = $35,000.\n5. **Net them.** $180,000 - $35,000 = $145,000.\n6. **Leave out the sunk cost.** The $12,000 consultant's fee was paid last year and does not change with the decision.\n\nThe answer is $145,000.\n\nOn the exam, ask which side of book value the sale lands on. Below book value, the tax effect lowers the outlay; above it, the tax raises the outlay.",
+      "followups": [
+        "What if the old system sold for exactly $50,000?",
+        "How would a 30% tax rate change the outlay?",
+        "How does the new system's depreciation affect later cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00313.mcq-explain-choices": 1,
+    "MCQ-BAR-00313.mcq-concept": 1,
+    "MCQ-BAR-00313.mcq-steps": 1
+  }
+}

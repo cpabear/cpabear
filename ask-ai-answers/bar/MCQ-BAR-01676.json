@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01676",
+  "hash": "d5855c6efd07",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01676.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,710,000. The operating statement classifies current expenditures by function and reports debt service and capital outlay separately, so only the sheriff's day-to-day operating costs are current public safety expenditures.\n\n**$3,650,000.** This counts salaries and supplies but leaves out the $60,000 of vehicle maintenance billed by the internal service fund, as if a payment to another fund were a transfer. Services one fund buys from another at its normal rates are interfund services provided and used, reported as if the funds were outside parties. The maintenance is a public safety expenditure.\n\n**$3,710,000.** This is the answer: $3,400,000 of salaries and benefits, $250,000 of supplies, and $60,000 of maintenance.\n\n**$3,750,000.** This adds the $40,000 lease payment. A lease that is not short-term is treated like debt, so each payment is a debt service expenditure, split between principal and interest. It is still an expenditure, but it is classified as debt service, not public safety.\n\n**$3,890,000.** This adds the $180,000 of patrol vehicles. Purchases of capital assets are capital outlay expenditures, a classification of their own after debt service, not current expenditures of a function.\n\n| Item | Classification |\n|---|---|\n| Salaries and benefits, $3,400,000 | Current: public safety |\n| Supplies, $250,000 | Current: public safety |\n| Maintenance from the internal service fund, $60,000 | Current: public safety |\n| Lease payment, $40,000 | Debt service |\n| Patrol vehicles, $180,000 | Capital outlay |",
+      "followups": [
+        "How would the internal service fund report the $60,000?",
+        "What if the radio lease were for 10 months?",
+        "How are revenues classified on the operating statement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01676.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the statement of revenues, expenditures, and changes in fund balances classifies expenditures.\n\nThe idea: the operating statement groups spending so readers can see what the government spent running its programs, what it spent servicing debt, and what it spent on long-lived assets. The same department can generate all three.\n\nThe rule: expenditures are classified by function for current operations (general government, public safety, public works, health and welfare, culture and recreation, education), then debt service (principal and interest), then capital outlay (construction and equipment purchases). Two neighboring rules settle the borderline items here:\n\n- Payments on a lease that is not short-term are treated like payments on general long-term debt, so they are debt service.\n- Interfund services provided and used, such as maintenance bought from an internal service fund at its normal rates, are expenditures of the buying fund, as if bought from an outside party.\n\nApplied to Grizzly County's sheriff: salaries, supplies, and the internal service fund's maintenance are current public safety expenditures, $3,400,000 + $250,000 + $60,000 = $3,710,000. The patrol vehicles are capital outlay ($180,000), and the lease payment is debt service ($40,000). All five items are expenditures, $3,930,000 in total; only the classification differs.\n\nSee the expenditure classification table in [Statement of Revenues, Expenditures, and Changes in Fund Balances](/bar/governmental-financial-statements/governmental-funds-financial-statements#statement-of-revenues-expenditures-and-changes-in-fund-balances).",
+      "followups": [
+        "Where do bond issuance costs go on the operating statement?",
+        "In what order does the operating statement report its sections?",
+        "Where are unusual or infrequent items reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01676.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item by classification.** Salaries and benefits, supplies, and maintenance are current operating costs. The lease payment is debt service. The vehicles are capital outlay.\n2. **Check the interfund item.** Maintenance billed by the internal service fund at normal rates is an interfund service, so it is an expenditure of the function that used it, not a transfer.\n3. **Add the current public safety items.** $3,400,000 + $250,000 + $60,000 = $3,710,000.\n4. **Confirm the rest.** Debt service of $40,000 and capital outlay of $180,000 bring total expenditures to $3,930,000.\n\nCurrent public safety expenditures are $3,710,000. On the exam, classify each payment before you add anything.",
+      "followups": [
+        "How would the vehicles appear in the government-wide statements?",
+        "How was the radio lease reported at commencement?",
+        "How would a reimbursement from another fund change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01676.mcq-explain-choices": 1,
+    "MCQ-BAR-01676.mcq-concept": 1,
+    "MCQ-BAR-01676.mcq-steps": 1
+  }
+}

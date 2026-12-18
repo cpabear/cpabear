@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01141",
+  "hash": "e8d7912f1dca",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01141.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. The allowance for credit losses on an available-for-sale bond is remeasured each year, and when expected credit losses fall, the allowance is reduced and the recovery goes to net income.\n\n**$0.** This treats the Year 1 credit loss as permanent, as if the bonds had been written down. Polar recorded an allowance, not a write-down, and an allowance moves both ways: when the outlook improves, the reduction is a reversal of credit loss expense in net income.\n\n**$8,000.** This is the answer. The allowance falls from $12,000 to the $4,000 Polar now expects to lose, a reduction of $8,000. The new allowance is also within its limit, the $8,000 by which fair value ($492,000) is below amortized cost ($500,000).\n\n**$12,000.** This reverses the whole allowance because fair value rose. A rise in fair value does not erase credit losses: Polar still expects to lose $4,000, so $4,000 of the allowance stays.\n\n**$22,000.** This is the whole rise in fair value, from $470,000 to $492,000, sent to net income as for a trading security. For an available-for-sale bond, only the change in the allowance reaches net income. The other $14,000 is a noncredit change and goes to OCI.\n\n| Part of the $22,000 rise | Amount | Where it goes |\n|---|---:|---|\n| Lower allowance ($12,000 to $4,000) | $8,000 | Net income |\n| Smaller noncredit loss ($18,000 to $4,000) | 14,000 | OCI |\n| Total | $22,000 | |",
+      "followups": [
+        "What if the credit loss estimate had risen instead?",
+        "Why is the allowance limited to fair value's shortfall?",
+        "What happens if Polar decides to sell the bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01141.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an allowance for credit losses on available-for-sale bonds moves after it is first recorded. The idea: an allowance is an estimate, not a final write-off. When the outlook for collecting the bonds improves, the estimate comes down, and part of the earlier expense is reversed.\n\nThe rule: an available-for-sale debt security is reported at fair value. The part of a decline caused by credit losses goes to net income through an allowance, limited to the amount by which fair value is below amortized cost; the rest goes to OCI. If the credit outlook later improves, the allowance is reduced and the recovery goes to net income.\n\nApplied to Polar: at the end of Year 1, the $30,000 shortfall below the $500,000 amortized cost was split into a $12,000 allowance and an $18,000 loss in OCI. At the end of Year 2, the shortfall is $8,000 ($500,000 - $492,000), and Polar expects to lose $4,000. So:\n\n- The allowance falls to $4,000, an $8,000 reversal of credit loss expense in net income.\n- The noncredit loss in AOCI falls from $18,000 to $4,000, a $14,000 gain in OCI.\n\nThe bonds are reported at their $492,000 fair value. The chapter's section on [Available-for-Sale Securities](/far/assets/investments#available-for-sale-securities) sets out the allowance and its limit.",
+      "followups": [
+        "How is the allowance limit computed?",
+        "What if Polar intended to sell the bonds?",
+        "How do held-to-maturity bonds record credit losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01141.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the old allowance.** At December 31, Year 1, it was $12,000.\n2. **Find the new credit loss estimate.** At December 31, Year 2, Polar expects to lose $4,000.\n3. **Check the limit.** The allowance cannot exceed amortized cost less fair value: $500,000 - $492,000 = $8,000. The $4,000 estimate is within it.\n4. **Compute the change.** $12,000 - $4,000 = $8,000 decrease, a reversal of credit loss expense in net income.\n5. **Send the rest to OCI.** Fair value rose $22,000 ($492,000 - $470,000); $22,000 - $8,000 = $14,000 goes to OCI.\n\nThe answer is $8,000. On the exam, track the allowance and AOCI as two separate balances, and move each one to its new year-end amount.",
+      "followups": [
+        "What journal entry records the Year 2 changes?",
+        "What if the new estimate exceeded the $8,000 limit?",
+        "How would a trading bond report this recovery?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01141.mcq-explain-choices": 1,
+    "MCQ-FAR-01141.mcq-concept": 1,
+    "MCQ-FAR-01141.mcq-steps": 1
+  }
+}

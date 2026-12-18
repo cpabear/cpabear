@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00656",
+  "hash": "43a65910a950",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00656.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"the currency in which it mainly generates and spends cash.\" That is the definition of the functional currency: the currency of the primary economic environment in which the subsidiary operates. The stem names two other currencies, the one Polar Canada keeps its books in and the one Bear Co. reports in, and each has its own name.\n\n**The currency in which it mainly generates and spends cash.** This is the answer. Which currency that is for Polar Canada is judged from the indicators, and the stem gives none. It is often the Canadian dollar it keeps its books in, but not necessarily.\n\n**The currency in which it keeps its books.** That is the local currency, here the Canadian dollar. The local and functional currencies are usually the same, but not always: a subsidiary can keep its books in one currency while its business runs in another, as when it mainly sells the parent's products and is funded by the parent.\n\n**The currency in which Bear Co. presents its consolidated statements.** That is the reporting currency, the U.S. dollar. It becomes Polar Canada's functional currency only if the indicators point to the parent's currency. Separately, a subsidiary in a highly inflationary economy is remeasured as if the reporting currency were its functional currency, but that is an override, not the definition, and nothing in the stem suggests it.\n\n**The currency in which most of its borrowings are denominated.** Financing is only one of the indicators. Management weighs cash flows, sales prices, the sales market, expenses, financing, and intercompany transactions together, and no single indicator decides the question.",
+      "followups": [
+        "Which facts would point Polar Canada to the U.S. dollar?",
+        "What changes if its functional currency is the U.S. dollar?",
+        "Can Polar Canada's functional currency change later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00656.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference among the three currencies that can be involved when a parent consolidates a foreign subsidiary.\n\nThe idea: a subsidiary's records are kept in one currency and the group reports in another, but neither of those says what currency the business really runs on. The functional currency answers that question, and it is the one that decides the accounting method.\n\n| Currency | What it is | For Polar Canada |\n|---|---|---|\n| Local | The currency the subsidiary keeps its books in | Canadian dollar |\n| Functional | The currency of the primary economic environment in which it operates: the one it mainly generates and spends cash in | Judged from the indicators |\n| Reporting | The currency the consolidated statements are presented in | U.S. dollar |\n\nThe functional currency is a judgment, made from ASC 830's indicators: cash flows, sales prices, sales market, expenses, financing, and intercompany transactions. A subsidiary that is essentially a local business has a local functional currency. One that is an extension of the parent has the parent's currency.\n\nThe choice matters because it decides the method. If Polar Canada's functional currency is the Canadian dollar, its statements are translated under the current rate method, and the translation adjustment goes to OCI. If it is the U.S. dollar, they are remeasured under the temporal method, and the remeasurement gain or loss goes to net income.\n\nSo the definition, not the books or the parent's reporting, is the answer: the currency in which Polar Canada mainly generates and spends cash. See [Functional Currency](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#functional-currency).",
+      "followups": [
+        "What if the functional currency were a third currency?",
+        "Where does the translation adjustment end up?",
+        "How does the highly inflationary override work?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00656.mcq-explain-choices": 2,
+    "MCQ-BAR-00656.mcq-concept": 2,
+    "MCQ-BAR-00656.mcq-remember": 2
+  }
+}

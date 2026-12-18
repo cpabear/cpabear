@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00016",
+  "hash": "f27b59194630",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00016.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the AMT depreciation adjustment on equipment. It is a deferral item: it reverses in the asset's later years, so AMT it causes becomes a minimum tax credit.\n\n**The add-back of state and local income taxes.** State and local taxes are never deductible for AMT, so this is an exclusion item. It never reverses, and AMT it causes is a permanent cost.\n\n**The add-back of the standard deduction.** The standard deduction is permanently disallowed for AMT. That makes it an exclusion item too, so AMT it causes creates no credit.\n\n**Interest on private activity bonds issued in 2020.** This preference never reverses, because the interest is never taxed for regular tax. It is an exclusion item, and AMT it causes is not recovered.\n\n**The AMT depreciation adjustment on equipment.** This is the answer. AMT depreciation on some property is slower than regular depreciation, so AMTI is higher in the asset's early years. Both systems eventually recover the equipment's cost, so the adjustment turns negative in the later years. Because it changes only when income is taxed, AMT it causes becomes a credit against regular tax in later years.\n\nWhen AMT has both kinds of causes, the credit is measured by recomputing the AMT counting only the exclusion items. The credit is the actual AMT minus that amount.",
+      "followups": [
+        "Is the ISO bargain element a deferral item too?",
+        "Can the minimum tax credit ever create AMT?",
+        "What if all of Alex's AMT came from state taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00016.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which AMT creates a minimum tax credit.\n\nThe idea: some AMT items change only when income is taxed. Others change whether it is taxed at all. AMT from the first kind is tax paid early, so the law gives it back later as a credit. AMT from the second kind is the point of the AMT, so it is never recovered.\n\n| Kind | What it does | Examples | AMT it causes |\n|---|---|---|---|\n| Deferral item | Shifts income between years and reverses later | ISO bargain element, depreciation adjustment | Becomes a minimum tax credit |\n| Exclusion item | Permanently denies a deduction or exclusion | Standard deduction, state and local taxes, private activity bond interest | Never recovered |\n\nTo measure the credit, recompute the AMT counting only the exclusion items; the credit is the actual AMT minus that amount. It carries forward indefinitely and reduces regular tax in later years down to, but not below, the tentative minimum tax.\n\nThe depreciation adjustment is the only deferral item among the choices, so it is the answer. See [The Minimum Tax Credit](/tcp/individual-compliance-and-tax-planning/#the-minimum-tax-credit).",
+      "followups": [
+        "When can Alex use the credit?",
+        "Does selling ISO shares help use up the credit?",
+        "How is the credit measured when both kinds cause AMT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00016.mcq-explain-choices": 1,
+    "MCQ-TCP-00016.mcq-concept": 1,
+    "MCQ-TCP-00016.mcq-remember": 1
+  }
+}

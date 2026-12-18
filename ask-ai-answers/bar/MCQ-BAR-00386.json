@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00386",
+  "hash": "eb52e7fe4090",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00386.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($35,000), a decrease. The discounts cost $146,000 a year, and the carrying cost and bad debts they save come to only $67,200 + $43,800 = $111,000.\n\n**($181,000).** This charges the 2% discount on all sales: 2% × $14,600,000 = $292,000, so $111,000 - $292,000 = -$181,000. Only the customers who pay within 10 days take the discount, and they make half of sales: 2% × 50% × $14,600,000 = $146,000.\n\n**($78,800).** This counts the carrying cost saved but leaves out the lower bad debts: $67,200 - $146,000 = -$78,800. Bad debts fall from 1.2% to 0.9% of sales, saving 0.3% × $14,600,000 = $43,800 a year.\n\n**($35,000).** This is the answer. DSO falls to 0.5 × 10 + 0.5 × 50 = 30 days, so receivables fall from 50 × $40,000 = $2,000,000 to 30 × $40,000 = $1,200,000. The $800,000 decrease, at the 70% variable cost ratio, frees $560,000 of investment, worth $560,000 × 12% = $67,200 a year. Adding $43,800 of bad debts saved and subtracting $146,000 of discounts: $67,200 + $43,800 - $146,000 = -$35,000.\n\n**$111,000.** This counts the two savings but not the discounts themselves, which are the main cost of offering them.",
+      "followups": [
+        "What discount rate would let Grizzly break even?",
+        "Why is the new DSO a weighted average?",
+        "Does freeing $800,000 of cash change the decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00386.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to judge an early-payment discount: it pays only when what the company saves from faster collection exceeds the discounts customers take.\n\nA discount speeds up collections from the customers who take it. That shrinks receivables, freeing money that would otherwise cost the required return, and quicker payers tend to default less. Against those savings, the company gives up the discount on every sale paid within the discount period.\n\nBecause sales do not change, the analysis has three lines:\n\n- **Carrying cost saved:** the drop in receivables × the variable cost ratio × the required return.\n- **Bad debts saved:** current bad debts less new bad debts.\n- **Cost of discounts:** discount % × the share of sales that takes it × sales.\n\nDSO falls from 50 days to a weighted 0.5 × 10 + 0.5 × 50 = 30 days, and at $40,000 of sales a day, receivables drop by 20 × $40,000 = $800,000.\n\n| Item | Amount |\n|---|---:|\n| Carrying cost saved ($800,000 × 70% × 12%) | $67,200 |\n| Bad debts saved ($175,200 - $131,400) | 43,800 |\n| Cost of discounts (2% × 50% × $14,600,000) | (146,000) |\n| Change in pretax income | ($35,000) |\n\nThe new terms would free $800,000 of cash, but the savings fall $35,000 short of the discounts, so pretax income would fall. See [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
+      "followups": [
+        "What if 70% of sales took the discount?",
+        "What does skipping 2/10, net 45 cost a customer?",
+        "Why would the discount lower bad debts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00386.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Daily sales.** $14,600,000 ÷ 365 = $40,000.\n2. **New DSO.** Half pay on day 10 and half on day 50: 0.5 × 10 + 0.5 × 50 = 30 days.\n3. **Change in receivables.** Now: 50 × $40,000 = $2,000,000. After: 30 × $40,000 = $1,200,000. Decrease: $800,000.\n4. **Carrying cost saved.** $800,000 × 70% = $560,000 of investment, and $560,000 × 12% = $67,200.\n5. **Bad debts saved.** 1.2% × $14,600,000 = $175,200, and 0.9% × $14,600,000 = $131,400. Saving: $43,800.\n6. **Cost of discounts.** 2% × 50% × $14,600,000 = $146,000.\n7. **Net.** $67,200 + $43,800 - $146,000 = -$35,000.\n\nThe answer is ($35,000), a decrease in pretax income.\n\nOn the exam, apply the discount only to the share of sales that takes it, and weight DSO by the share of sales in each payment pattern.",
+      "followups": [
+        "What if customers took the discount but paid late?",
+        "How would a 1% discount change the result?",
+        "Why use 70% of the drop in receivables?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00386.mcq-explain-choices": 1,
+    "MCQ-BAR-00386.mcq-concept": 1,
+    "MCQ-BAR-00386.mcq-steps": 1
+  }
+}

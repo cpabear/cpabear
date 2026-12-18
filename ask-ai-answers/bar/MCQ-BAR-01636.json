@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01636",
+  "hash": "d0d314112a2c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01636.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the all other category. Segments too small to be reportable may be combined only if they share a majority of the five aggregation criteria, and Coolers and Planters share only two.\n\n**As two separate reportable segments.** Neither segment meets a 10% test, and the 75% test is already met at 88%, so nothing requires separate reporting. Management could choose to report a small segment separately if it believed the information would be useful, but Bear's management does not.\n\n**As one reportable segment, since their margins are similar.** Similar economic characteristics are necessary for combining small segments, but not sufficient. The segments must also share a majority of the five criteria, at least three. Coolers and Planters share production processes and regulatory environment, two of five. They differ in products (picnic coolers against garden planters), customers (sporting goods stores against landscaping contractors), and distribution (independent distributors against a sales force).\n\n**In the all other category.** This is the answer. With no combination allowed, no separate reporting elected, and no need to add segments for the 75% test, both segments go into all other.\n\n**Left out of the segment note entirely.** Operating segments that are not reportable do not disappear. They are combined and shown as all other, on a line of the reconciliations separate from the other reconciling items, and Bear describes the sources of the revenue in that category.\n\n| Criterion | Coolers | Planters | Same? |\n|---|---|---|---|\n| Products | Picnic coolers | Garden planters | No |\n| Production processes | Molded plastic | Molded plastic | Yes |\n| Customers | Sporting goods stores | Landscaping contractors | No |\n| Distribution | Independent distributors | Own sales force | No |\n| Regulation | Same | Same | Yes |",
+      "followups": [
+        "How would sharing three criteria change the answer?",
+        "Can the 75% test force a small segment to be reported?",
+        "How is all other shown in the reconciliation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01636.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens to operating segments that meet none of the 10% tests. They do not have to vanish into all other: ASC 280 gives two ways to show them, and both are optional.\n\n- **Report it separately** if management believes the information would be useful to readers.\n- **Combine small segments** into one reportable segment if they have similar economic characteristics and share a **majority** of the five aggregation criteria: products and services, production processes, type or class of customer, distribution methods, and regulatory environment.\n\nThis combining rule is looser than general aggregation, which requires similarity in **each** of the five, but it still needs a majority, three of five. The 75% test can also force a company to add segments when the reportable ones fall short. Whatever is left goes into all other, with a description of its sources of revenue, shown apart from the other reconciling items.\n\nCoolers and Planters have similar margins and share production processes and regulation, two of the five criteria. They differ in products, customers, and distribution, so they cannot be combined. Management does not want to report either separately, and the reportable segments already have 88% of consolidated revenue. Both go into all other.\n\nSee [Segments That Fall Below the Thresholds](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#segments-that-fall-below-the-thresholds).",
+      "followups": [
+        "Why is the majority standard looser than aggregation?",
+        "What disclosures accompany the all other category?",
+        "Could Bear report Coolers alone if management wanted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01636.mcq-explain-choices": 1,
+    "MCQ-BAR-01636.mcq-concept": 1
+  }
+}

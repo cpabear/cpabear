@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00291",
+  "hash": "e83d2ee11b98",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00291.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39,000. Bear adds the successful defense costs to the patent and amortizes the new carrying amount over the 6 years of useful life that remain.\n\n**$25,400.** This amortizes over the 12-year legal life: $240,000 ÷ 12 = $20,000 a year leaves $200,000 at January 1, Year 3, and ($200,000 + $54,000) ÷ 10 = $25,400. A patent is amortized over the shorter of its legal life and its useful life, which is 8 years.\n\n**$30,000.** This expenses the $54,000 of defense costs and keeps amortizing only the original cost: $240,000 ÷ 8 = $30,000. The legal costs of a successful patent defense are capitalized, because they protect a right that still has value.\n\n**$36,750.** This capitalizes the defense costs but amortizes them over a full 8 years: $30,000 + $54,000 ÷ 8 = $30,000 + $6,750 = $36,750. By January 1, Year 3, two years of the 8-year life have passed, so only 6 remain.\n\n**$39,000.** This is the answer. Amortization for Years 1 and 2 is $30,000 a year, leaving $240,000 - $60,000 = $180,000. Adding the $54,000 gives $234,000, and $234,000 ÷ 6 = $39,000.\n\nHad the defense failed, Bear would have expensed the $54,000 and written off the patent.",
+      "followups": [
+        "Why is the 12-year legal life ignored?",
+        "What if Bear had lost the infringement case?",
+        "How would a revised useful life change Year 3 amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00291.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules that work together: how long a patent is amortized, and what happens to the cost of successfully defending it.\n\n**The amortization period.** A finite-lived intangible is amortized over the shorter of its economic (useful) life and its legal life. Bear's patent had 12 years of legal life but only 8 years of expected benefit, so the period is 8 years, and the legal life plays no further part.\n\n**Successful defense costs.** Legal costs that successfully defend a patent are capitalized, because they protect a right that keeps producing benefits. They are added to the patent's carrying amount when they are paid, and the new total is amortized over the useful life that remains. No earlier year changes.\n\nApplied to Bear:\n\n| Step | Amount |\n|---|---:|\n| Cost | $240,000 |\n| Amortization, Years 1 and 2 ($240,000 ÷ 8 × 2) | (60,000) |\n| Carrying amount, January 1, Year 3 | 180,000 |\n| Defense costs capitalized | 54,000 |\n| New carrying amount | $234,000 |\n\nSix years of the 8-year life remain, so Year 3 amortization is $234,000 ÷ 6 = $39,000. See [Finite-Lived Intangibles: Amortization](/far/assets/intangible-assets#finite-lived-intangibles-amortization).",
+      "followups": [
+        "How would Bear record the defense costs?",
+        "Can a patent be amortized other than straight-line?",
+        "What if the useful life were longer than the legal life?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00291.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amortization period.** Shorter of the 12-year legal life and the 8-year useful life: 8 years.\n2. **Amortize Years 1 and 2.** $240,000 ÷ 8 = $30,000 a year. Two years: $60,000.\n3. **Find the carrying amount at January 1, Year 3.** $240,000 - $60,000 = $180,000.\n4. **Add the defense costs.** The defense succeeded, so the $54,000 is capitalized: $180,000 + $54,000 = $234,000.\n5. **Find the remaining life.** 8 years - 2 years used = 6 years. The estimate did not change.\n6. **Compute Year 3 amortization.** $234,000 ÷ 6 = $39,000.\n\nOn the exam, any amount added to an intangible partway through its life is spread over the remaining life only, never over the original life.",
+      "followups": [
+        "What is the carrying amount at the end of Year 3?",
+        "What if the defense costs were paid a year later?",
+        "Would a failed defense change Year 3 amortization?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00291.mcq-explain-choices": 1,
+    "MCQ-FAR-00291.mcq-concept": 1,
+    "MCQ-FAR-00291.mcq-steps": 1
+  }
+}

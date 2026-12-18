@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01150",
+  "hash": "081cbb2769e7",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01150.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no, since the draft omits information relevant to users. A SOC 2® description must not inadvertently or intentionally omit or distort information likely to be relevant to users' decisions, so management's good faith does not fix it.\n\n**Yes, since management did not intend to omit the Lisbon team.** DC section 200 treats an inadvertent omission the same as an intentional one. The test is whether the information is likely to be relevant to users' decisions, not why it is missing.\n\n**Yes, since access controls are tested separately from the description.** The tests of controls support the opinions on design and operating effectiveness. The description is a subject matter of its own, with its own opinion, and it must present the system actually implemented, including everyone who can reach customer data.\n\n**No, but only if the Lisbon access led to a system incident.** An incident would bring in DC4, but no incident is needed for the description to be wrong. As drafted, it tells users that fewer people can reach their data than actually can.\n\n**No, since it omits information relevant to users.** This is the answer. In a security examination, who has standing access to the production databases is plainly relevant. Grizzly should add the Lisbon engineers to the people who operate the system, with the access controls that apply to them. If management would not, the service auditor would consider modifying the opinion on the description.\n\nThe size of the Boston staff does not affect the answer.",
+      "followups": [
+        "Can an advertising claim appear in a SOC 2® description?",
+        "What if the description presents a control nobody performs?",
+        "Which personnel does the people component include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01150.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the general rule for when a SOC 2® description is presented in accordance with the description criteria.\n\nThe idea: the description is what users read to learn about the system, so it has to be a true picture. A gap misleads users just as much whether management left something out on purpose or by accident.\n\nThe rule: under DC section 200, a description is ordinarily presented in accordance with the description criteria when it (a) describes the system actually implemented, (b) includes information about each criterion, to the extent relevant, and (c) does not inadvertently or intentionally omit or distort information likely to be relevant to users' decisions. It is not in accordance if it states or implies that IT components exist when they do not, states or implies that controls are performed when they are not, or contains statements that cannot be objectively evaluated.\n\nApplied to Grizzly Inc.: the draft presents the people who operate the system as 35 staff in Boston, but 12 engineers in Lisbon also have standing access to the databases that hold customer data. In a security examination, who can reach customer data is plainly relevant, so the omission fails condition (c). The word \"inadvertently\" in the rule answers management's defense that the omission was an oversight.\n\nSee [The SOC 2® Description Criteria, One by One](/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one).",
+      "followups": [
+        "What if a draft mentions a standby site not yet built?",
+        "Does disclosing an incident cure the control failure behind it?",
+        "How specifically must Grizzly describe its access controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01150.mcq-explain-choices": 1,
+    "MCQ-ISC-01150.mcq-concept": 1
+  }
+}

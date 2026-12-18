@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00954",
+  "hash": "76aede2384b9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00954.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The bank, but not Lee.\" Death ends an ordinary agency by operation of law, but an agency coupled with an interest survives the principal's death.\n\n**The bank, but not Lee.** This is the answer. The bank holds a security interest in the trucks it is authorized to sell, so its authority is coupled with an interest. That kind of agency cannot be revoked by the principal and survives the principal's death or incapacity, so the bank may sell the trucks after the estate's default. Lee's authority to sell the printing press was an ordinary agency, and it ended when Morgan died.\n\n**Lee, but not the bank.** This reverses the rule. It treats the bank's power as an ordinary agency that died with Morgan and Lee's as one that survives. The opposite is true.\n\n**Both the bank and Lee.** Lee's agency ended with Morgan's death. His 5% commission is only compensation he hoped to earn; it gives him no property interest in the press itself, so his agency is not coupled with an interest.\n\n**Neither the bank nor Lee.** Death ends an ordinary agency, but an agency coupled with an interest is the exception. The bank's security interest in the trucks keeps its authority alive.\n\n| Agent | Interest in the subject matter? | Survives Morgan's death? |\n|---|---|---|\n| Polar Bank | Yes, a security interest in the trucks | Yes |\n| Lee | No, only a hoped-for commission | No |\n\nThe $60,000 loan and the $30,000 minimum price play no part in the analysis.",
+      "followups": [
+        "What else ends an agency by operation of law?",
+        "Could Morgan have revoked the bank's authority before she died?",
+        "Does a third party need notice when the principal dies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00954.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an agency ends by operation of law and the exception for an agency coupled with an interest. In plain English, an ordinary agent acts for the principal, so when the principal is gone, there is no one left to act for. An agent whose authority protects its own property interest is different: the authority exists for the agent's benefit, so the principal's death does not take it away.\n\nThe rule: an agency ends automatically on the death or incapacity of either party, the bankruptcy of the principal, the destruction of the subject matter, or a change in law that makes the agency illegal. An agency coupled with an interest, in which the agent holds a property interest in the subject matter, such as a lender authorized to sell its collateral, is the exception. The principal cannot revoke it, and it survives the principal's death or incapacity.\n\nApplied here: Polar Bank holds a security interest in Morgan's trucks along with written authority to sell them on default. Its authority is coupled with an interest, so it survives Morgan's death, and the bank may sell the trucks after the estate defaults. Lee's authority to sell the printing press was an ordinary agency, because his expected 5% commission is not a property interest in the press. It ended when Morgan died.\n\nSee [By Operation of Law](/reg/business-law/agency#by-operation-of-law) for the chapter's list of events that end an agency.",
+      "followups": [
+        "Does the principal's bankruptcy end an ordinary agency?",
+        "How is ending by operation of law different from revocation?",
+        "What if the printing press were destroyed in a fire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00954.mcq-explain-choices": 1,
+    "MCQ-REG-00954.mcq-concept": 1
+  }
+}

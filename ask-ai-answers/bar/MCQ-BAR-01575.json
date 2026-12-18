@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01575",
+  "hash": "356b8cca7e8d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01575.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $95,000. Only translation adjustments go to OCI, presented net of any tax effect, and a parent that intends to reinvest a subsidiary's earnings indefinitely records no deferred taxes on that investment.\n\n**$75,000.** This applies the 25% tax to both translation gains: $60,000 + $15,000. Bear intends to reinvest Brown Bear's earnings indefinitely and records no deferred taxes on that investment, so Brown Bear's $80,000 gain has no tax effect.\n\n**$95,000.** This is the answer. Brown Bear's $80,000 gain goes to OCI in full. Grizzly Canada's $20,000 gain carries deferred tax of $20,000 × 25% = $5,000, so it adds $15,000: $80,000 + $15,000 = $95,000.\n\n**$100,000.** This is the total before tax. Bear records deferred taxes on Grizzly Canada's translation adjustment, so OCI net of tax is $5,000 lower. Presenting OCI before tax is allowed only with the tax effect shown on its own line, and the question asks for the amount net of tax.\n\n**$107,000.** This adds the $12,000 transaction gain on the euro receivable to $95,000. Transaction gains and losses, like remeasurement gains and losses, go to net income. Only translation adjustments go to OCI.\n\n| Item | Where | Amount, net of tax |\n|---|---|--:|\n| Brown Bear translation gain | OCI | $80,000 |\n| Grizzly Canada translation gain | OCI | $15,000 |\n| Euro receivable transaction gain | Net income | Not in OCI |\n| **OCI, net of tax** | | **$95,000** |",
+      "followups": [
+        "How is the $5,000 tax shown in a before-tax presentation?",
+        "Where does the transaction gain appear in Bear's statements?",
+        "What happens to these amounts if Bear sells Grizzly Canada?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01575.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the translation adjustment is presented in comprehensive income, including its tax effect.\n\nThe idea in plain English: a translation gain or loss is an unrealized effect of exchange rates on a long-term investment, so it bypasses net income and goes to OCI. Like any OCI item, it is shown net of the related tax, or before tax with the tax on its own line. Whether there is any tax depends on the parent's plans for the subsidiary.\n\nThe rule: the translation adjustment is a component of OCI, and the cumulative amount sits in AOCI. It appears in a single continuous statement of comprehensive income or in a separate statement right after the income statement, net of tax or with the tax effect shown separately. Often there is no tax effect, because a parent that intends to reinvest the subsidiary's earnings indefinitely records no deferred taxes on its investment. Transaction gains and losses and remeasurement gains and losses go to net income.\n\nApplied here: Brown Bear's $80,000 translation gain goes to OCI with no tax, because Bear plans to reinvest its earnings indefinitely. Grizzly Canada's $20,000 gain carries $5,000 of deferred tax at 25%, so $15,000 goes to OCI. The $12,000 transaction gain on the euro receivable is in net income. OCI net of tax is $95,000.\n\nSee [Presenting the Translation Adjustment](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#presenting-the-translation-adjustment).",
+      "followups": [
+        "What do the notes show about the CTA each year?",
+        "Can the translation adjustment appear only in the equity statement?",
+        "Would a remeasurement gain go to OCI here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01575.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items by home.** The two translation adjustments go to OCI. The $12,000 transaction gain goes to net income.\n2. **Check the tax on Brown Bear.** Bear intends to reinvest Brown Bear's earnings indefinitely and records no deferred taxes, so its $80,000 gain enters OCI in full.\n3. **Tax Grizzly Canada's gain.** $20,000 × 25% = $5,000 of deferred tax, so $20,000 - $5,000 = $15,000 net.\n4. **Add the OCI items.** $80,000 + $15,000 = $95,000.\n\nOCI net of tax is $95,000. On the exam, sort every foreign currency item into net income or OCI before doing any arithmetic, then deal with taxes item by item.",
+      "followups": [
+        "What is OCI before tax, with the tax shown separately?",
+        "How would a Brown Bear translation loss change the answer?",
+        "Does the transaction gain carry a tax effect in net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01575.mcq-explain-choices": 1,
+    "MCQ-BAR-01575.mcq-concept": 1,
+    "MCQ-BAR-01575.mcq-steps": 1
+  }
+}

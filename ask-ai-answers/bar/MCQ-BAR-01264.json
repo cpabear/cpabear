@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01264",
+  "hash": "3486ba3f6b82",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01264.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to explain the change and consider recasting Years 1 and 2. The SEC staff's C&DIs say a measure that excludes a kind of charge this year that it did not exclude in earlier periods can be misleading, unless the company discloses the change and explains why. Depending on how significant the change is, the earlier periods may need to be recast.\n\n**Nothing more, since the reconciliation shows each adjustment.** Meeting the reconciliation, prominence, and purpose requirements does not make a measure acceptable by itself. A reader comparing Year 3 with Years 1 and 2 would see adjusted EBITDA rise partly because the definition changed, not because performance improved, unless Grizzly says so.\n\n**Describe the costs as non-recurring.** Grizzly incurred similar acquisition-related costs in Years 1 and 2, within the two years before Year 3. In a filing, Item 10(e) bars describing an item as non-recurring, infrequent, or unusual when a similar item occurred within the prior two years. A label would not fix the inconsistency between periods anyway.\n\n**Present Year 3 only, omitting Years 1 and 2.** Dropping the comparison hides the inconsistency instead of explaining it. The guidance points the other way: disclose the change and, if it is significant, present the earlier periods on the new basis.\n\n**Explain the change and consider recasting Years 1 and 2.** This is the answer. Grizzly may change what it excludes, but it should disclose the new definition and its reason. Because the change moves the measure by 6%, it should also consider recasting the earlier periods so all three years compare on the same basis.",
+      "followups": [
+        "What is a one-sided adjustment?",
+        "What counts as individually tailored accounting?",
+        "Could Grizzly simply keep its old definition instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01264.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the adjustments the SEC staff says can make a non-GAAP measure misleading. Regulation G bars a misleading non-GAAP measure anywhere, and the staff's Compliance and Disclosure Interpretations (C&DIs) describe adjustments that can make a measure misleading even when every adjustment is disclosed and reconciled.\n\nThe chapter groups them in two kinds. The first is **one-sided or inconsistent** adjustments: removing nonrecurring charges but keeping nonrecurring gains, or excluding a kind of charge this year that was not excluded in earlier periods. A change in what is excluded is acceptable only if the company discloses the change and explains why, and depending on how significant it is, the earlier periods may need to be recast. The second is **individually tailored accounting**, which changes how an amount is recognized or measured rather than leaving it out.\n\nGrizzly's plan is the inconsistent kind. Acquisition-related costs stayed in adjusted EBITDA in Years 1 and 2 but would come out in Year 3, raising the measure by 6%. Without an explanation, readers would take the increase for better performance. So Grizzly should disclose the change and its reason, and because the change moves the measure by 6%, consider recasting Years 1 and 2 on the new basis. It also may not call the costs non-recurring, because similar costs occurred within the prior two years.\n\nThe chapter explains both kinds in [Adjustments That Can Make a Measure Misleading](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#adjustments-that-can-make-a-measure-misleading).",
+      "followups": [
+        "How should Grizzly treat a nonrecurring gain in the same year?",
+        "Does the two-year look-back limit the adjustment or the label?",
+        "Why does presenting revenue net instead of gross mislead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01264.mcq-explain-choices": 1,
+    "MCQ-BAR-01264.mcq-concept": 1
+  }
+}

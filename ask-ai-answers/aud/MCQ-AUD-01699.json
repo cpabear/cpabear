@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01699",
+  "hash": "bc096fc7a4ca",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01699.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Honeycomb must have enough evidence to evaluate the conversion adjustments. A component that uses a different financial reporting framework from the group's can still be the subject of reference, but two conditions are added, and this is one of them.\n\n**Polar must adopt U.S. GAAP.** This treats a different framework as ruling out reference. Under SAS 149 it does not. The group auditor may make reference to a report on IFRS statements if the added conditions are met.\n\n**Opinion must be qualified for the difference in frameworks.** Making reference divides responsibility; it is not a modification of the opinion. When the conditions are met, the group opinion can be unmodified. The group report does say more than usual: it names Polar's framework and states that Honeycomb takes responsibility for the adjustments that convert Polar's statements to U.S. GAAP.\n\n**Enough evidence to evaluate the conversion adjustments.** This is right. Because Honeycomb takes responsibility for the adjustments that bring Polar's IFRS statements into the U.S. GAAP group statements, it must obtain enough evidence to evaluate them without being involved in Polar's audit. The other added condition is that IFRS's criteria for material items must be similar to U.S. GAAP's.\n\n**Report must name the other firm and present its report.** Naming is not required. A referred-to auditor is named only if it agrees and its report is presented with the group auditor's. Otherwise the report refers to other auditors without naming them.\n\nHoneycomb has already confirmed the usual conditions: independence, competence, an unrestricted report, and an audit under GAAS. Polar's 25% share is stated in the report but does not decide whether reference is allowed.",
+      "followups": [
+        "What does the group report say when it makes reference?",
+        "What if the other firm's report were restricted as to use?",
+        "What does the group auditor do when involving component auditors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01699.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests making reference to a referred-to auditor under SAS 149 when the component uses a different financial reporting framework from the group's.\n\nThe idea: in a group audit, the group auditor can either involve another firm in the group audit, directing and reviewing its work as part of the engagement team, or rely on that firm's own audit report on the component and make reference to it. Making reference divides responsibility, so the group auditor must be able to rely on the other report and stand behind everything it does not cover.\n\nThe rules: before making reference, the group auditor confirms that the referred-to auditor is independent and competent, that its report is not restricted as to use, and that its audit followed standards that permit reference, such as GAAS or PCAOB standards. When the component's framework differs from the group's, two more conditions apply: the component framework's criteria for material items must be similar to the group's, and the group auditor must obtain enough evidence to evaluate the conversion adjustments without being involved in the component audit. The group report then names the component's framework and states that the group auditor takes responsibility for those adjustments.\n\nApplied to Bear: Polar reports under IFRS and Bear under U.S. GAAP, and the usual conditions are met. Honeycomb may make reference if IFRS's criteria for material items are similar to U.S. GAAP's and it obtains enough evidence to evaluate the adjustments that convert Polar's statements to U.S. GAAP. The opinion is not modified, and the other firm is not named without its agreement.\n\nSee [Nonissuers Under SAS 149](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#nonissuers-under-sas-149).",
+      "followups": [
+        "Is a referred-to auditor part of the engagement team?",
+        "Why is component performance materiality set below group performance materiality?",
+        "Can reference be made to an audit under PCAOB standards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01699.mcq-explain-choices": 1,
+    "MCQ-AUD-01699.mcq-concept": 1
+  }
+}

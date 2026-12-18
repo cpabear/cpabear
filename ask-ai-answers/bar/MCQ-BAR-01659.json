@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01659",
+  "hash": "52d8790a8645",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01659.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000. Restricted net position is restricted assets reduced by the liabilities related to them, and the debt behind unspent restricted bond proceeds goes in the same component as the proceeds.\n\n**$600,000.** This is the answer. The $4,000,000 of unspent proceeds and the $4,000,000 of debt attributable to them both fall in restricted net position and offset to zero. The grant cash less the payable to be paid from it adds $700,000 - $100,000 = $600,000.\n\n**$700,000.** This treats the bond proceeds correctly but counts the grant cash gross. The $100,000 of housing payables will be paid from the grant cash, so they are related to the restricted asset and reduce restricted net position.\n\n**$4,600,000.** This nets the grant correctly but counts the $4,000,000 of restricted proceeds without the debt behind them. Debt whose proceeds are unspent is left out of net investment in capital assets and placed in the same component as the proceeds, so it offsets them in restricted net position.\n\n**$4,700,000.** This adds up the restricted assets, $4,000,000 + $700,000, with no liabilities at all. Restricted net position is never simply the total of the restricted assets.\n\nThe other $6,000,000 of bonds was spent on the courthouse, so it offsets the $6,000,000 of construction in progress in net investment in capital assets, which comes to zero.\n\n| Item | Component | Amount |\n|---|---|---|\n| Construction in progress less spent debt | Net investment in capital assets | $0 |\n| Unspent proceeds less related debt | Restricted | $0 |\n| Grant cash less related payables | Restricted | $600,000 |",
+      "followups": [
+        "What if the covenants did not restrict the unspent proceeds?",
+        "What happens as the courthouse proceeds are spent?",
+        "Would a payable from general resources reduce restricted net position?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01659.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how liabilities affect restricted net position.\n\nThe idea: restricted net position shows what is left of restricted resources after the obligations that will use them up. A restricted asset that will go to pay a liability is not available for the restricted purpose beyond that liability.\n\nThe rule, from GASB Statement No. 63: the restricted component is restricted assets reduced by the liabilities and deferred inflows of resources related to those assets. A liability relates to restricted assets if it arose from the same resource flow or will be paid with those assets. Separately, debt whose proceeds have not yet been spent on capital assets is excluded from net investment in capital assets and included in the same component as the unspent proceeds.\n\nApplied to Grizzly County:\n\n- The covenants restrict the $4,000,000 of unspent proceeds, so $4,000,000 of the bonds is subtracted within restricted net position. The two offset.\n- The housing grant cash of $700,000 will pay the $100,000 of housing payables, so it adds $600,000.\n- The $6,000,000 of spent proceeds is in construction in progress and offsets the other $6,000,000 of bonds in net investment in capital assets.\n\nRestricted net position is $600,000. See [Liabilities Related to Restricted Assets](/bar/governmental-financial-statements/government-wide-financial-statements#liabilities-related-to-restricted-assets) in the chapter.",
+      "followups": [
+        "Where would unrestricted bond proceeds and their debt go?",
+        "What constraints make net position restricted?",
+        "Does a debt service reserve count as restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01659.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the restricted assets.** Unspent bond proceeds of $4,000,000 and grant cash of $700,000.\n2. **Net the bond proceeds.** The covenants restrict them, so the $4,000,000 of debt attributable to them is subtracted in the same component: $4,000,000 - $4,000,000 = $0.\n3. **Net the grant.** The $100,000 of payables will be paid from the grant cash: $700,000 - $100,000 = $600,000.\n4. **Add the pieces.** $0 + $600,000 = $600,000.\n5. **Place the rest of the debt.** The $6,000,000 of spent proceeds offsets the construction in progress in net investment in capital assets.\n\nRestricted net position is $600,000. On the exam, pair every restricted asset with the liabilities that will be paid from it before adding anything.",
+      "followups": [
+        "What is net investment in capital assets here?",
+        "What if $1,000,000 more had been spent on construction?",
+        "Would general accounts payable change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01659.mcq-explain-choices": 1,
+    "MCQ-BAR-01659.mcq-concept": 1,
+    "MCQ-BAR-01659.mcq-steps": 1
+  }
+}

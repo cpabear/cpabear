@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01482",
+  "hash": "5746b7c52e36",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01482.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a user list the auditor obtains directly from the payroll system. It is documentary, original, and obtained directly by the auditor, and the standards' general guidance ranks each of those as more reliable.\n\n**The IT manager's oral description.** Oral evidence is less reliable than documentary evidence. It is also obtained indirectly: the auditor learns what the manager believes or says, not what the system shows. Inquiry like this rarely provides sufficient appropriate evidence on its own.\n\n**A spreadsheet the IT manager typed up.** This is documentary, but it is a transformed version of the system's data, obtained indirectly through the manager. Someone retyping a list can leave out a user by mistake, or on purpose if that user is the problem.\n\n**A user list the auditor obtains directly from the payroll system.** This is the answer. The evidence comes from the original source and reaches the auditor without passing through anyone who could change it. As with any information produced by the entity's system, the auditor still considers whether the list is accurate and complete.\n\n**A scanned copy e-mailed by the IT manager.** Copies, scans, and other transformed versions are less reliable than originals, and this one also reaches the auditor indirectly. A scan can be edited before it is sent.\n\n| Choice | Form | How obtained | Original or copy |\n|---|---|---|---|\n| Oral description | Oral | Indirectly | Not applicable |\n| Typed spreadsheet | Documentary | Indirectly | Transformed |\n| List from the system | Documentary | Directly | Original |\n| Scanned copy | Documentary | Indirectly | Copy |",
+      "followups": [
+        "Why are original documents more reliable than copies?",
+        "When is internally generated evidence considered more reliable?",
+        "What should the auditor do if a document looks altered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01482.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the **reliability** half of appropriateness: which evidence can be trusted most.\n\nThe idea: evidence is only as good as its path to the auditor. Every person it passes through, and every time it is retyped, copied, or told from memory, is a chance for it to change.\n\nThe rule: SAS 142 directs the auditor to consider attributes such as accuracy, completeness, authenticity, and susceptibility to management bias, along with the credibility of the source. The standards also give general guidance, each item subject to exceptions:\n\n- Evidence from an independent source outside the entity is more reliable than evidence generated inside it.\n- Internally generated evidence is more reliable when the related controls are effective.\n- Evidence obtained directly by the auditor is more reliable than evidence obtained indirectly or by inference.\n- Documentary evidence is more reliable than oral evidence.\n- Originals are more reliable than copies, scans, or other transformed versions.\n\nApplied to Sloth: all four choices describe the same information from inside the entity, so the source factor does not separate them. The other factors do. A user list the auditor obtains directly from the payroll system is documentary, original, and direct. The IT manager's oral description is oral and indirect; the typed spreadsheet is a transformed version obtained indirectly; the scan is a copy obtained indirectly. The list from the system wins on every count.\n\nSee [Appropriateness: Relevance and Reliability](/aud/audit-evidence-and-procedures/audit-evidence#appropriateness-relevance-and-reliability) for the full table.",
+      "followups": [
+        "Is an external confirmation always more reliable than internal records?",
+        "Does the auditor have to authenticate documents?",
+        "How does relevance differ from reliability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01482.mcq-explain-choices": 1,
+    "MCQ-AUD-01482.mcq-concept": 1
+  }
+}

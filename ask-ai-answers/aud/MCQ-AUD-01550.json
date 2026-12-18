@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01550",
+  "hash": "f3339e267e48",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01550.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is not to use her for direct assistance. AU-C 610 does not allow the external auditor to use an internal auditor who faces a significant threat to objectivity, and Honeycomb has concluded that her marriage to the controller is one.\n\n**Routine procedures with full review.** More review changes how closely Honeycomb supervises her, not the threat itself. The rule does not depend on which procedures she would perform: a significant threat rules her out.\n\n**Grizzly agreed she may follow instructions.** That written agreement is required before anyone provides direct assistance, and it protects the internal auditors from interference by the entity. It does nothing about a personal relationship that threatens one person's objectivity.\n\n**CIA designation and experience offset the threat.** Objectivity and competence are separate tests. An internal auditor must clear both, so strong competence cannot make up for a significant threat to objectivity.\n\n**Not use her.** This is the answer. Honeycomb leaves her out and may still use the other three internal auditors, whose objectivity and competence it has evaluated, under its direction, supervision, and review.\n\nThe evaluation for direct assistance is made person by person. One internal auditor's problem does not rule out the others, and the others' good standing does not rescue her.",
+      "followups": [
+        "What tasks are barred for internal auditors giving direct assistance?",
+        "Is direct assistance allowed under PCAOB standards?",
+        "What if she lacked competence instead of objectivity?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01550.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the external auditor evaluates individual internal auditors before using them to provide direct assistance.\n\nIn direct assistance, internal auditors perform audit procedures under the external auditor's direction, supervision, and review, much like members of the engagement team. Because they are the entity's employees, AU-C 610 adds safeguards:\n\n- The external auditor evaluates each internal auditor's objectivity and competence, and cannot use one who faces significant threats to objectivity or lacks the competence for the work.\n- The entity agrees in writing that the internal auditors may follow the external auditor's instructions without interference, and the internal auditors agree in writing to keep audit matters confidential and to report any threat to their objectivity.\n- Internal auditors may not perform procedures that involve significant judgments, that relate to higher assessed risks needing more than limited judgment, that relate to work they were involved in that internal audit has reported or will report, or that relate to the external auditor's decisions about using the function.\n\nApplied to Grizzly: the written agreements are in place, but the first safeguard fails for one person. Honeycomb has concluded that her marriage to the controller is a significant threat, so it cannot use her, whatever her credentials or the tasks it might give her. The other three can still help.\n\nSee [Direct Assistance](/aud/audit-evidence-and-procedures/using-the-work-of-others#direct-assistance).",
+      "followups": [
+        "How does direct assistance differ from using internal audit's work?",
+        "Can internal auditors evaluate an estimate under direct assistance?",
+        "Does direct assistance reduce Honeycomb's responsibility for the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01550.mcq-explain-choices": 1,
+    "MCQ-AUD-01550.mcq-concept": 1
+  }
+}

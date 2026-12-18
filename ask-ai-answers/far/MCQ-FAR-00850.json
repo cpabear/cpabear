@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00850",
+  "hash": "5c5c8023d6ef",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00850.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 30.0 days. Days sales outstanding is 365 divided by receivable turnover, and receivable turnover is net credit sales divided by average net accounts receivable. Average receivables are ($140,000 + $160,000) ÷ 2 = $150,000, so turnover is $1,825,000 ÷ $150,000 = 12.17 times, and DSO is 365 ÷ 12.17 = 30.0 days.\n\n**22.8 days.** This uses total net sales: $2,400,000 ÷ $150,000 = 16.0 times, and 365 ÷ 16.0 = 22.8 days. Cash sales never create receivables, so including them makes collection look faster than it is. Receivable turnover uses net credit sales.\n\n**28.0 days.** This uses beginning receivables: $1,825,000 ÷ $140,000 = 13.04 times, and 365 ÷ 13.04 = 28.0 days. Turnover compares a year's sales with the average balance during that year.\n\n**30.0 days.** This is the answer, using credit sales and the average balance.\n\n**32.0 days.** This uses ending receivables: $1,825,000 ÷ $160,000 = 11.41 times, and 365 ÷ 11.41 = 32.0 days. Again, the base is the average balance during the year, not the balance at one date.\n\nA shortcut gives the same answer: credit sales per day are $1,825,000 ÷ 365 = $5,000, and average receivables of $150,000 ÷ $5,000 = 30.0 days of sales waiting to be collected.",
+      "followups": [
+        "What if the question gave only total net sales?",
+        "Is a lower DSO always better?",
+        "How does DSO feed into the cash conversion cycle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00850.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Days sales outstanding measures how long, on average, a company waits to collect cash after a credit sale. It is built from receivable turnover:\n\n- **Receivable turnover** = net credit sales ÷ average net accounts receivable. It counts how many times during the year the receivables balance is collected and replaced.\n- **DSO** = 365 ÷ receivable turnover. It turns that count into days.\n\nTwo details in the formula matter. First, the numerator is **credit** sales, because cash sales never create a receivable. (The chapter's exam traps add that if a question gives only net sales, you use that.) Second, turnover compares a flow for the whole year with a balance, so it uses the **average** of the beginning and ending receivables.\n\nFor Grizzly, average receivables are ($140,000 + $160,000) ÷ 2 = $150,000. Turnover is $1,825,000 ÷ $150,000 = 12.17 times, and DSO is 365 ÷ 12.17 = 30.0 days. Put another way, Grizzly makes $5,000 of credit sales a day ($1,825,000 ÷ 365), and its average receivables equal 30 days of them.\n\nA lower DSO is better, because cash comes in sooner. See [Days Sales Outstanding (DSO)](/far/specialized-reporting/financial-ratio-analysis#days-sales-outstanding-dso).",
+      "followups": [
+        "What does a rising DSO suggest about collections?",
+        "Why does a higher receivable turnover mean faster collection?",
+        "Should receivables be measured net of the allowance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00850.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Choose the sales figure.** Use credit sales, $1,825,000. The $2,400,000 total includes cash sales, which never sit in receivables.\n2. **Average the receivables.** ($140,000 + $160,000) ÷ 2 = $150,000.\n3. **Compute receivable turnover.** $1,825,000 ÷ $150,000 = 12.17 times.\n4. **Convert to days.** 365 ÷ 12.17 = 30.0 days.\n5. **Check another way.** Credit sales per day are $1,825,000 ÷ 365 = $5,000, and $150,000 ÷ $5,000 = 30.0 days.\n\nOn the exam, the direct method in step 5 (average receivables ÷ credit sales per day) avoids rounding the turnover, which helps when the choices are close together, as 28.0, 30.0, and 32.0 are here.",
+      "followups": [
+        "What if ending receivables were $200,000?",
+        "How do I compute days in inventory the same way?",
+        "Why not use the ending receivables balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00850.mcq-explain-choices": 1,
+    "MCQ-FAR-00850.mcq-concept": 1,
+    "MCQ-FAR-00850.mcq-steps": 1
+  }
+}

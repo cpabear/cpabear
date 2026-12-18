@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01856",
+  "hash": "e8cbd48ec6a8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01856.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the assumptions provide a reasonable basis for the projection, given the hypothetical assumption. An examination of prospective financial statements gives an opinion on the presentation and on the assumptions, and for a projection that opinion takes the hypothetical assumption as given.\n\n**Building the second plant is a reasonable expectation.** The plant is a hypothetical assumption, a \"what if\" that Bear's board has not even approved. A projection exists to show what would happen if the plant were built, so the opinion does not judge whether it will be. It evaluates the other assumptions in light of it.\n\n**Nothing came to the firm's attention suggesting they are unreasonable.** This is negative assurance, the language of a review. Prospective financial statements may be examined, compiled, or the subject of agreed-upon procedures, but never reviewed, so no report on them uses this wording.\n\n**The projected results will be achieved if Bear builds the plant.** No practitioner promises prospective results. The report warns that there will usually be differences between projected and actual results, which may be material, and states that the practitioner has no responsibility to update the report for later events.\n\n**They provide a reasonable basis, given the hypothetical assumption.** This is the answer. The opinion states that the projection is presented in accordance with the AICPA's presentation guidelines and that the underlying assumptions provide a reasonable basis for management's projection, given the hypothetical assumption that the plant is built.\n\nBear's audited historical statements do not change the opinion's wording. The projection's limited use matters for distribution instead: it goes only to parties negotiating directly with Bear, such as First Den Bank.",
+      "followups": [
+        "How does a projection differ from a forecast?",
+        "Who may receive an examined projection?",
+        "Must the firm update its report if results fall short?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01856.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what an examination opinion on a projection says, and how it differs from a forecast opinion.\n\nThe idea: prospective financial statements look forward, so no one can vouch that they will come true. What a practitioner can examine is whether they are presented properly and whether the assumptions behind them hold up. A forecast uses the conditions management expects. A projection adds one or more hypothetical assumptions, \"what if\" scenarios such as building a plant, that need not be likely at all.\n\nThe rule: an examination under AT-C 305 and AT-C 205 gives an opinion with two parts: the prospective statements are presented, in all material respects, in accordance with the AICPA's presentation guidelines, and the underlying assumptions provide a reasonable basis for management's forecast. For a projection, the second part addresses whether the assumptions provide a reasonable basis given the hypothetical assumptions. The report adds a caveat that actual results usually differ, possibly materially, and states that the practitioner has no responsibility to update the report. A projection's use is limited to the parties negotiating directly with the responsible party, and no prospective statements may be reviewed.\n\nApplied to Bear: building the second plant is the hypothetical assumption. Honeycomb & Hollow's opinion says the underlying assumptions provide a reasonable basis for the projection, given that the plant is built. It does not say the plant will be built or that the results will be achieved.\n\nThe chapter covers forecasts and projections in [Examination Report on a Forecast](/aud/attestation-and-review-engagements/sample-accountant-reports#examination-report-on-a-forecast).",
+      "followups": [
+        "Can Bear show the projection to potential stock investors?",
+        "What caveat does the examination report add?",
+        "Can a forecast ever be reviewed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01856.mcq-explain-choices": 1,
+    "MCQ-AUD-01856.mcq-concept": 1
+  }
+}

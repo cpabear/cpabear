@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00974",
+  "hash": "0acf05b0d609",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00974.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to test the block's configuration and the IT general controls that keep it unchanged. A walkthrough shows that a control has been implemented, not that it operated throughout a period, and for an automated control the evidence for the whole period comes from its configuration plus the controls over changing it.\n\n**Trace a second unmatched invoice.** A second invoice is one more point in time. Two invoices say nothing about the rest of the year's 24,000, or about whether someone changed the setting between them.\n\n**Get the AP manager's written statement.** A statement that the block was never changed is inquiry. It may be sincere, but it is not evidence of how the configuration actually stood all year.\n\n**Rely on the walkthrough.** An automated control does work the same way every time, but only while its configuration stays the same. The walkthrough shows the block on one day in November; it does not show that no one turned it off or loosened it during the year.\n\n**Test its configuration and the IT general controls.** The configuration test shows that the system blocks every unmatched invoice. The IT general controls over change management and access show that no one could change the setting without approval. Together they support the conclusion that the block worked the same way all year.",
+      "followups": [
+        "What would the auditor test for a manual approval instead?",
+        "What should the auditor do after finding a deviation?",
+        "Can process mining show whether the block operated all year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00974.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the limit of a walkthrough. A walkthrough traces a transaction to show how a process works and whether a control has been implemented. It is a snapshot: it does not show that the control operated throughout a period. One invoice blocked in November says nothing about the other invoices that year.\n\nOperation over a period takes more evidence:\n\n- For a manual control, test a sample of transactions from across the period.\n- For an automated control, test the control itself along with the IT general controls, such as change management and access, that keep it from changing.\n\nAn automated control is consistent by nature, so if its configuration is right and nothing could change it without approval, it worked the same way on every transaction. That is why the IT general controls carry so much weight.\n\nAt Panda, the walkthrough confirmed that the ERP blocks an unmatched invoice, so the block is implemented. To conclude that it operated all year, the auditor tests the block's configuration and the IT general controls over it for the period. A second trace, the manager's written word, or the walkthrough alone cannot show what happened during the rest of the year.\n\nThe same idea runs the other way: a walkthrough that finds a deviation already shows the control failed at least once.\n\nSee [What a Walkthrough Does Not Show](/isc/data-management/reconciling-and-improving-processes#what-a-walkthrough-does-not-show).",
+      "followups": [
+        "Why does change management matter for an automated control?",
+        "What does a walkthrough that finds a deviation prove?",
+        "How does testing a sample differ from a walkthrough?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00974.mcq-explain-choices": 1,
+    "MCQ-ISC-00974.mcq-concept": 1
+  }
+}

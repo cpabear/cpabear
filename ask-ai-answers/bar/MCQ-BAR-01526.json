@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01526",
+  "hash": "bb58ed0c6a7c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01526.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to charge all of it to research and development expense. ASC 730 expenses R&D costs as incurred, however promising the project looks.\n\n**Capitalize and amortize over 5 years.** This tries to match the $600,000 with the $2,000,000 of inflows management expects. That is the reasoning ASC 730 rejects: the future benefit of any single R&D project is uncertain and hard to measure, so GAAP does not let a company capitalize R&D on the strength of a forecast, even a confident one.\n\n**Defer until commercial production begins.** No R&D cost waits for the outcome of the project. The costs belong to the period in which they are incurred, so Year 1 bears them whether production starts in Year 2 or never.\n\n**Expense research, capitalize prototypes.** This splits research from development and treats development as an asset. ASC 730 accounts for research and development the same way, and designing, building, and testing preproduction prototypes is one of the typical R&D activities. Prototypes come before commercial production, so they are R&D.\n\n**Charge all of it to R&D expense.** This is the answer. Both the laboratory research and the prototype work fall inside ASC 730, so the full $600,000 is R&D expense in Year 1, and Bear includes it in the total R&D cost it discloses for the period.\n\nThe $2,000,000 forecast and the 5-year horizon are facts the rule does not use. Only a few R&D-related items ever reach the balance sheet: items with an alternative future use, in-process R&D acquired in a business combination, and software costs capitalized under the software standards.",
+      "followups": [
+        "Which R&D-related items can appear on the balance sheet?",
+        "What makes an activity development rather than research?",
+        "How is a pilot plant treated under ASC 730?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01526.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the general rule of ASC 730: research and development costs are expensed as incurred.\n\n**The idea.** A company spends on R&D hoping for future products, but whether any single project will pay off is uncertain and hard to measure. Rather than let each company judge which projects deserve to be assets, GAAP takes a blunt approach and charges R&D to expense when the cost is incurred.\n\n**The rule.** Research is planned search or critical investigation aimed at discovering new knowledge. Development is turning research findings or other knowledge into a plan or design for a new product or process, or a significant improvement to an existing one. Both are accounted for the same way: expensed as incurred, with the total R&D cost charged to expense disclosed for each period presented. Only a few related items reach the balance sheet: items with an alternative future use, in-process R&D acquired in a business combination, and software costs capitalized under the software standards.\n\n**Applied here.** Bear's laboratory research is research, and designing, building, and testing preproduction prototypes is a typical development activity. Neither is one of the exceptions. Management's confidence and the $2,000,000 forecast do not change the rule, so the full $600,000 is R&D expense in Year 1.\n\nThe chapter's section on [The General Rule](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#the-general-rule) lists the typical R&D activities and the few items that reach the balance sheet.",
+      "followups": [
+        "Why are software costs after technological feasibility capitalized?",
+        "Must research and development costs be disclosed separately?",
+        "Is oil and gas exploration covered by ASC 730?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01526.mcq-explain-choices": 1,
+    "MCQ-BAR-01526.mcq-concept": 1
+  }
+}

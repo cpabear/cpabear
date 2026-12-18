@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00937",
+  "hash": "2077c7046191",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00937.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As one total for additions and one total for deductions.\" Custodial funds that normally hold resources for three months or less may report additions and deductions in total, as one line each, and the county's 15-day holding period qualifies.\n\n**As one total for additions and one total for deductions.** This is the answer. The fund still presents a statement of changes in fiduciary net position; the short holding period only lets it show less detail.\n\n**Only as assets and offsetting liabilities, with no such statement.** This was the old agency fund format. Since GASB 84, custodial funds present a statement of changes in fiduciary net position.\n\n**As revenues and expenditures in the county's general fund.** The sales taxes belong to the towns, not the county, so they are a fiduciary activity reported in a custodial fund, not the county's own revenues.\n\n**Only in the notes, without a statement of changes.** Custodial funds present a statement of changes, like the trust funds. The short holding period affects only how much detail it shows.",
+      "followups": [
+        "What if the county held collections for six months?",
+        "Can these taxes produce net position at year-end?",
+        "When would the county report a liability to the towns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00937.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a presentation option for custodial funds with fast-moving money.\n\nThe idea: since GASB 84, custodial funds present a statement of changes in fiduciary net position, like the trust funds. But some custodial activity is pure pass-through: taxes come in and go out within weeks. Listing every source and recipient adds little, so funds that hold resources only briefly may show less detail.\n\nThe rule: custodial funds that normally hold resources for **three months or less** may report additions and deductions **in total, as one line each**, rather than in detail. The statement itself is still required.\n\n| Normal holding period | Statement of changes |\n|---|---|\n| Three months or less | Required; additions and deductions may be one line each |\n| Longer than three months | Required, in detail |\n\nBear County normally remits each month's sales taxes within 15 days, well under three months, so it may show one total for additions and one for deductions. See [Custodial Fund Example](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#custodial-fund-example).",
+      "followups": [
+        "What did agency funds present before GASB 84?",
+        "Why aren't the sales taxes the county's revenue?",
+        "How are collections recorded in the custodial fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00937.mcq-explain-choices": 1,
+    "MCQ-BAR-00937.mcq-concept": 1,
+    "MCQ-BAR-00937.mcq-remember": 1
+  }
+}

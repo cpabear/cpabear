@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00241",
+  "hash": "27cfdfeb1473",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00241.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is in a NULL row, which totals $9,500. Invoice 5004's status, Disputed, matches neither `WHEN`, and the expression has no `ELSE`, so its category is NULL, and `GROUP BY` puts it in a NULL group of its own.\n\n**In the Unpaid row, which totals $119,500.** A disputed invoice has not been paid, so in plain English it belongs with the unpaid ones, and $110,000 + $9,500 = $119,500. But `CASE` tests for the exact value Open, and Disputed does not match it. The Unpaid row holds only the six open invoices, $110,000.\n\n**In the Collected row, which totals $21,500.** This assumes a row that fits no condition takes the last result listed, adding $9,500 to the paid invoice's $12,000. `CASE` does not fall back to its last `WHEN`; with no `ELSE`, such a row gets NULL.\n\n**Nowhere, because `CASE` drops rows that fit no `WHEN`.** `CASE` only computes a value for each row; it never removes rows, as `WHERE` does. A row that fits no condition stays in the result with a NULL category.\n\n**In a NULL row, which totals $9,500.** This is the answer. The result has three rows: Unpaid ($110,000), Collected ($12,000), and NULL ($9,500, invoice 5004).\n\nThe totals still reconcile to the table's $131,500, which is how a reviewer would spot the third row. But a report that labels only Unpaid and Collected leaves the disputed receivable out of both. Testing `Status IN ('Open', 'Disputed')` for Unpaid, or adding an `ELSE` that names the leftover rows, fixes the summary.",
+      "followups": [
+        "How would an ELSE change the third row's label?",
+        "How would IN ('Open', 'Disputed') change the Unpaid total?",
+        "Why does reconciling to $131,500 reveal the NULL row?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00241.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what `CASE` does with a row that meets none of its conditions.\n\nThe idea: `CASE` assigns a value to every row; it labels rows, it does not filter them. It tests its `WHEN` conditions in order and returns the result of the first true one. When none is true, it returns the `ELSE` value, and when there is no `ELSE`, it returns NULL. The row itself stays in the result either way. When the query then groups by the `CASE`, every row labeled NULL joins one NULL group, as NULLs always do in `GROUP BY`.\n\nApplied to Bear Co.'s invoices:\n\n| Status | Invoices | Category | Total |\n|---|---|---|---:|\n| Open | 5002, 5003, 5005, 5006, 5007, 5008 | Unpaid | $110,000 |\n| Paid | 5001 | Collected | $12,000 |\n| Disputed | 5004 | NULL: no `WHEN` matches, no `ELSE` | $9,500 |\n\nInvoice 5004 lands in a NULL row totaling $9,500, which is why that is the answer.\n\nThe risk for a reviewer is that the analyst plainly meant Unpaid to cover every invoice not yet collected, and a disputed invoice is exactly that. The summary as written splits it off into a row with no label, so a report built from the Unpaid and Collected lines leaves the disputed $9,500 out of both. The chapter's check catches it: reconcile the category totals to the table. $110,000 + $12,000 + $9,500 = $131,500, so the third row shows to anyone who adds. Testing `Status IN ('Open', 'Disputed')` for Unpaid, or adding an `ELSE`, fixes it. See [Grouping into Categories with CASE](/isc/data-management/sql-queries#grouping-into-categories-with-case).",
+      "followups": [
+        "How is CASE different from WHERE for unmatched rows?",
+        "How can SUM(CASE ...) total open and paid side by side?",
+        "Where would a NULL Status land in this summary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00241.mcq-explain-choices": 1,
+    "MCQ-ISC-00241.mcq-concept": 1,
+    "MCQ-ISC-00241.mcq-remember": 1
+  }
+}

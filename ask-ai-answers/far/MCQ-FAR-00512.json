@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00512",
+  "hash": "7c1d3e91510f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00512.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,500. Noncash consideration is measured at fair value at contract inception, 2,000 × $15 = $30,000, and Polar recognizes it as it performs: 9 of 12 months by December 31, Year 1.\n\n**$21,000.** This measures the contract at Polar's $28,000 standalone selling price: $28,000 × 9/12. The standalone selling price is used only when the fair value of the noncash consideration cannot be reasonably estimated. The shares had a known value of $15 each.\n\n**$22,500.** This is the answer: $30,000 × 9/12 = $22,500.\n\n**$27,000.** This measures the shares at their December 31 price: 2,000 × $18 × 9/12 = $27,000. The rise from $15 to $18 comes only from the form of the consideration, a share price, so it does not change the transaction price.\n\n**$30,000.** This recognizes the whole transaction price in Year 1. Polar performs evenly over a year that began April 1, so only April through December, 9 months, is done by year-end.\n\nBoth the $28,000 standalone selling price and the $18 year-end price are there to distract. Under ASU 2025-07, Polar applies this noncash consideration guidance, not the equity securities guidance, until its right to the shares is unconditional.",
+      "followups": [
+        "When would Polar use the $28,000 standalone selling price?",
+        "How does Polar account for the shares once received?",
+        "What if the shares had fallen to $12?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00512.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When a customer pays in goods, services, or shares instead of cash, the transaction price is the **fair value of that noncash consideration at contract inception**. If fair value cannot be reasonably estimated, the entity uses the standalone selling price of what it promised instead.\n\nOnce set, the price does not move with the value of the consideration. Later changes in fair value that come only from its form, such as a rise or fall in a share price, do not change the transaction price. That keeps revenue tied to what was bargained for when the contract began.\n\nASU 2025-07, eligible for testing January 1, 2027, adds that when an entity receives shares or share options as payment, it applies this guidance, not the derivatives guidance or the equity securities guidance, until its right to receive or keep the instruments is unconditional. Only then does it account for them as an investment.\n\nFor Polar:\n\n- Transaction price: 2,000 shares × $15 at inception = $30,000.\n- Pattern: Polar performs evenly over one year beginning April 1, Year 1.\n- Year 1 revenue: $30,000 × 9/12 = $22,500.\n\nThe $18 year-end price does not change the transaction price, and the $28,000 standalone selling price is not needed because the shares' fair value is known. See [Noncash Consideration](/far/special-topics-and-transactions/revenue-recognition#noncash-consideration).",
+      "followups": [
+        "What if the shares' fair value could not be estimated?",
+        "When does the investment guidance start applying to the shares?",
+        "Which other items make the transaction price differ from the stated price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00512.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the consideration.** Shares at fair value at contract inception: 2,000 × $15 = $30,000. That is the transaction price.\n2. **Set aside the other values.** The $18 year-end price is a later change from the form of the consideration, so it is ignored. The $28,000 standalone selling price is a fallback for when fair value cannot be reasonably estimated, and here it can be.\n3. **Measure progress.** Polar performs evenly over 12 months beginning April 1, Year 1. April through December is 9 months: 9/12.\n4. **Compute revenue.** $30,000 × 9/12 = $22,500.\n\nThe remaining $30,000 - $22,500 = $7,500 is recognized in Year 2 as Polar finishes the work.\n\nOn the exam, noncash questions often give two or three values for the same consideration. Take the fair value at inception, and use the standalone selling price only if the question says fair value cannot be reasonably estimated.",
+      "followups": [
+        "What revenue does Polar recognize in Year 2?",
+        "Would the answer change if the shares were received upfront?",
+        "How are the shares accounted for after Polar receives them?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00512.mcq-explain-choices": 1,
+    "MCQ-FAR-00512.mcq-concept": 1,
+    "MCQ-FAR-00512.mcq-steps": 1
+  }
+}

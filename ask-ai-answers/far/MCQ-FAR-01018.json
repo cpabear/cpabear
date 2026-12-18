@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01018",
+  "hash": "74eb2dfd0a72",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01018.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $436,000. Under direct association, costs linked to specific revenue are expensed in the same period as that revenue: here, cost of goods sold and the commissions on Year 2 sales.\n\n**$400,000.** This includes only cost of goods sold ($500,000 × 80%). Sales commissions also have a direct link to the sales that earn them, so the $36,000 of commissions on Year 2 sales is matched with that revenue.\n\n**$432,000.** This includes only the commissions paid in Year 2: 4% of the $800,000 of sales made before December, or $32,000. The $4,000 of December commissions was earned on Year 2 sales, so it is Year 2 expense even though Kodiak pays it in January, Year 3. Matching follows the revenue, not the cash.\n\n**$436,000.** This is the answer: $400,000 of cost of goods sold plus $36,000 of commissions (4% of $900,000).\n\n**$536,000.** This expenses all $500,000 of merchandise bought. Only the 80% sold is matched with Year 2 revenue; the other $100,000 stays in inventory, an asset, until it is sold.\n\n| Cost | Approach | Year 2 expense | In the answer? |\n|---|---|---:|---|\n| Cost of goods sold | Direct association | $400,000 | Yes |\n| Sales commissions | Direct association | 36,000 | Yes |\n| Advertising | Immediate recognition | 15,000 | No |\n\nThe $15,000 of advertising is a real Year 2 expense, but it is recognized immediately because it has no direct link to particular sales. It belongs to a different approach, so it is left out of the amount the question asks for.",
+      "followups": [
+        "Which costs are expensed through systematic and rational allocation?",
+        "Why is advertising expensed immediately?",
+        "How do unpaid commissions appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01018.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The income statement should show what it cost to earn each period's revenue. Some costs follow specific sales so closely that they belong in the same period as those sales, whenever they are paid.\n\nThe rule: expenses are recognized in the same period as the revenues they help generate, in one of three ways. Direct association (cause and effect) applies when there is a direct link between the cost and the revenue, as with cost of goods sold matched to sales revenue. Systematic and rational allocation applies when a cost benefits several periods, as with depreciation. Immediate recognition applies when a cost has no future benefit or cannot reasonably be allocated, as with advertising.\n\nApplied here: Kodiak sold 80% of the merchandise it bought, so cost of goods sold is $500,000 × 80% = $400,000, and the rest stays in inventory. Its commissions are 4% of each sale, so commissions on Year 2 sales are $900,000 × 4% = $36,000, including the $4,000 on December sales paid in January. Both are directly linked to Year 2 sales, for a total of $436,000. The $15,000 of advertising is expensed in Year 2 too, but through immediate recognition, not direct association.\n\nSee the table in [Expense Recognition (Matching)](/far/introduction-and-conceptual-framework/conceptual-framework#expense-recognition-matching).",
+      "followups": [
+        "How is depreciation an example of matching?",
+        "Why is a CEO's salary expensed immediately?",
+        "What if Kodiak prepaid next year's insurance in December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01018.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Cost of goods sold.** $500,000 × 80% = $400,000. The other $100,000 stays in inventory.\n2. **Commissions on Year 2 sales.** $900,000 × 4% = $36,000. The $4,000 on December sales counts, though it is paid in January.\n3. **Check the approach for each cost.** Both are directly linked to sales. Advertising is recognized immediately, so it is left out.\n4. **Add.** $400,000 + $36,000 = $436,000.\n\nThe answer is $436,000. Exam habit: match each cost to the period of the revenue it produced, and never let the payment date decide.",
+      "followups": [
+        "What is Kodiak's ending inventory?",
+        "What if Kodiak had sold 90% of the merchandise?",
+        "What entry records the unpaid December commissions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01018.mcq-explain-choices": 1,
+    "MCQ-FAR-01018.mcq-concept": 1,
+    "MCQ-FAR-01018.mcq-steps": 1
+  }
+}

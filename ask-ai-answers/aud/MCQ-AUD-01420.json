@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01420",
+  "hash": "f72b514d4ba3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01420.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. A roll-forward starts with the opening balance, adds the activity in the listing, and compares the result with the closing balance in the trial balance; the difference is activity the listing does not explain.\n\n**$300,000.** This is the net activity in the listing: $8,400,000 of debits less $8,100,000 of credits. It is one input to the roll-forward, not the shortfall. The question is how far that activity falls short of the change in the balance.\n\n**$360,000.** This is the answer. The listing rolls the account forward to $1,200,000 + $8,400,000 - $8,100,000 = $1,500,000. The trial balance shows $1,860,000, so $1,860,000 - $1,500,000 = $360,000 of net debit activity is missing from the listing, or the listing includes credits that never posted.\n\n**$660,000.** This is the whole change in the balance, $1,860,000 - $1,200,000. It treats the listing as if it contained no activity at all, ignoring the $300,000 of net debits it does contain.\n\n**$1,500,000.** This is the balance the listing produces, the middle step of the roll-forward. It still has to be compared with the trial balance to find the gap.\n\nPerformance materiality of $150,000 does not enter the computation. The point of the roll-forward is to show that the population is complete before the auditor selects from it, because an entry that is not in the listing can never be selected.",
+      "followups": [
+        "What should the auditor do after finding the difference?",
+        "Why is the entry listing treated as entity-produced information?",
+        "Which adjustments are recorded outside the general ledger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01420.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the completeness of the journal entry population, the step that has to come before any journal entry testing.\n\nThe idea: journal entry testing can find an inappropriate entry only if that entry is in the population the auditor selects from. Management that wants to hide an entry has every reason to keep it out of the listing the auditor receives, and the listing is information produced by the entity. So the auditor obtains evidence that the listing is complete before running any selection criteria.\n\nThe rule: a common test is a roll-forward. For each account, the auditor starts with the opening balance, adds the activity in the listing, and agrees the result to the closing balance in the trial balance. An account that does not roll forward means entries are missing from the listing, or the listing contains entries that never posted. The population is also wider than the general ledger: other adjustments made in preparing the financial statements, such as consolidating entries and top-side adjustments, belong in it too.\n\nApplied to Polar: $1,200,000 + $8,400,000 - $8,100,000 = $1,500,000, but the trial balance shows $1,860,000. The listing is $360,000 of net debits short. The auditor finds out why, obtains the missing entries, and adds them to the population before selecting entries to test.\n\nSee [Finding Every Entry and Adjustment](/aud/internal-control/limitations-of-controls-and-management-override#finding-every-entry-and-adjustment).",
+      "followups": [
+        "Why can't vouching entries test the listing's completeness?",
+        "Are top-side adjustments part of the population?",
+        "What does the auditor do with entries found missing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01420.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the opening balance.** Accounts receivable began the year at $1,200,000.\n2. **Add the debits in the listing.** $1,200,000 + $8,400,000 = $9,600,000.\n3. **Subtract the credits in the listing.** $9,600,000 - $8,100,000 = $1,500,000. This is the balance the listing explains.\n4. **Compare with the trial balance.** The closing balance is $1,860,000, so $1,860,000 - $1,500,000 = $360,000.\n5. **Read the difference.** The listing is short $360,000 of net debits: entries are missing from it, or it contains credits that never posted.\n\nThe listing falls $360,000 short. On the exam, set up the roll-forward as opening balance + debits - credits = closing balance, and ignore figures, such as performance materiality, that the computation does not use.",
+      "followups": [
+        "What if the rolled-forward balance exceeded the trial balance?",
+        "How does the auditor choose which entries to test next?",
+        "Why might an IT export leave out a batch of entries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01420.mcq-explain-choices": 1,
+    "MCQ-AUD-01420.mcq-concept": 1,
+    "MCQ-AUD-01420.mcq-steps": 1
+  }
+}

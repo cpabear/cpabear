@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00150",
+  "hash": "ada94f676eef",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00150.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $750,000. The disclosure lists the principal Bear must repay in each of the five years after the balance sheet date, Years 3 through 7: five note installments of $100,000 and the bonds' $250,000 face amount.\n\n**$650,000.** This leaves out the $100,000 installment due on December 31, Year 3: $750,000 - $100,000. That installment is the current portion of long-term debt, and the five-year schedule includes it. The first year of the schedule is the one that ties to the current portion on the balance sheet.\n\n**$740,000.** This uses the bonds' $240,000 carrying amount: $500,000 + $240,000. Maturities are the amounts Bear must repay, and on June 30, Year 5, it repays the bonds' face amount, $240,000 + $10,000 = $250,000. The unamortized discount is interest still to be recognized, not principal Bear can skip.\n\n**$750,000.** This is the answer. The note installments due in Years 3, 4, 5, 6, and 7 total 5 × $100,000 = $500,000, and the bonds add $250,000 in Year 5: $500,000 + $250,000 = $750,000.\n\n**$850,000.** This counts all six installments: $600,000 + $250,000. The sixth installment is due on December 31, Year 8, which falls after the five years following December 31, Year 2.\n\nThe $400,000 mortgage, due December 31, Year 10, is outside the window, so it is not in the five-year total. Bear's debt note would show it with the other debt, but not among the maturities for the next five years.",
+      "followups": [
+        "How much of this debt is a current liability?",
+        "Do I disclose maturities after the fifth year?",
+        "Why use face amount rather than carrying amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00150.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the debt maturity disclosure required by ASC 470.\n\nThe idea: the balance sheet splits debt into current and noncurrent, which tells readers only what is due within a year. The debt note goes further and shows how much principal falls due in each of the next five years, so readers can see when the entity will need cash for repayments.\n\nThe rule: the debt note describes each significant borrowing (its interest rate, maturity, collateral, and covenants) and shows the combined maturities of long-term debt for each of the five years after the balance sheet date. Maturities are the principal amounts due, so a bond counts at its face amount, not its carrying amount net of a discount.\n\nApplied to Bear's debt at December 31, Year 2:\n\n| Year | Note installments | Bonds | Total |\n|---|---:|---:|---:|\n| Year 3 | $100,000 | | $100,000 |\n| Year 4 | 100,000 | | 100,000 |\n| Year 5 | 100,000 | $250,000 | 350,000 |\n| Year 6 | 100,000 | | 100,000 |\n| Year 7 | 100,000 | | 100,000 |\n| Total | $500,000 | $250,000 | $750,000 |\n\nThe sixth installment (Year 8) and the mortgage (Year 10) fall after the window. The Year 3 amount, $100,000, must also equal the current portion of long-term debt on the balance sheet, one of the ties to check when reviewing notes against the statements. See [Long-Term Debt and Leases](/far/financial-statement-presentation/notes-to-financial-statements#long-term-debt-and-leases).",
+      "followups": [
+        "What else does the debt note describe for each borrowing?",
+        "How does a lessee's maturity analysis differ from this?",
+        "What if the debt note and current portion disagree?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00150.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the window.** The balance sheet date is December 31, Year 2, so the five years are Years 3 through 7.\n2. **Schedule the installment note.** Six installments of $100,000 begin December 31, Year 3, so they fall in Years 3, 4, 5, 6, 7, and 8. Five are inside the window: 5 × $100,000 = $500,000.\n3. **Schedule the bonds at face.** The bonds mature June 30, Year 5, inside the window. Bear repays the face amount, $240,000 + $10,000 = $250,000.\n4. **Schedule the mortgage.** It is due December 31, Year 10, outside the window, so it adds nothing.\n5. **Add them.** $500,000 + $250,000 = $750,000. By year: $100,000, $100,000, $350,000, $100,000, and $100,000.\n6. **Tie the first year.** The $100,000 due in Year 3 should equal the current portion of long-term debt on the balance sheet.\n\nOn the exam, gross up any bond reported net of a discount before you add it to a maturity schedule. Repayment is always at face.",
+      "followups": [
+        "What if the bonds were issued at a premium instead?",
+        "What if the bonds were due in Year 8 instead?",
+        "How much of the note is noncurrent at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00150.mcq-explain-choices": 1,
+    "MCQ-FAR-00150.mcq-concept": 1,
+    "MCQ-FAR-00150.mcq-steps": 1
+  }
+}

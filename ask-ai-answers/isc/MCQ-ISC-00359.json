@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00359",
+  "hash": "3c1d3f397d5f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00359.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is January 5, Year 2. Article 12 gives Sun Bear one month from receipt, extended by two further months, and Sun Bear met the conditions for the extension.\n\n**October 8, Year 1.** This is 72 hours after receipt, which is the GDPR's deadline for a controller to notify the supervisory authority of a breach. It has nothing to do with answering a data subject's request.\n\n**November 5, Year 1.** One month from receipt is the normal deadline, and it would apply if Sun Bear had not extended it. But the request is complex (six separate systems to search), and Sun Bear told the customer of the extension and its reasons on October 20, within the first month. The extension is valid, so the deadline moves.\n\n**December 5, Year 1.** This adds only one month to the normal deadline. Article 12 allows an extension of two further months, not one.\n\n**January 5, Year 2.** This is the answer. One month from October 5, Year 1, is November 5, Year 1. Two further months from there is January 5, Year 2. Sun Bear may take until then because the extension was necessary given the request's complexity and was announced, with reasons, within the first month.\n\nThat Ursa Cloud hosts two of the systems does not change the deadline. Sun Bear is the controller, so the deadline is its own, and as a processor Ursa must help Sun Bear respond.",
+      "followups": [
+        "What if Sun Bear announced the extension on November 10?",
+        "Can Sun Bear charge a fee for this request?",
+        "What must Sun Bear say if it decides not to act?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00359.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests Article 12's timing rules for answering data subject requests.\n\nThe idea: data subject rights would mean little if a controller could take as long as it liked to honor them. So the GDPR sets a clock, with some room for hard cases, and requires the controller to be open about using that room.\n\nThe rules:\n\n- Act on a request **without undue delay and in any event within one month** of receiving it.\n- Where necessary, taking into account the **complexity and number** of requests, extend that period by **two further months**.\n- Tell the data subject of the extension, **with the reasons for the delay, within the first month**.\n- Respond **free of charge**, unless a request is manifestly unfounded or excessive.\n\nApplied to Sun Bear:\n\n| Step | Date |\n|---|---|\n| Request received | October 5, Year 1 |\n| Extension and reasons sent to the customer (within the first month) | October 20, Year 1 |\n| Normal deadline: one month | November 5, Year 1 |\n| Extended deadline: two further months | January 5, Year 2 |\n\nSearching six separate systems makes the request complex, and Sun Bear explained the extension well inside the first month. Both conditions are met, so the latest date to respond is January 5, Year 2. Ursa's role as a processor hosting two systems changes nothing; it must help Sun Bear meet the deadline. See [Responding to Data Subject Requests](/isc/regulations-standards-and-frameworks/#responding-to-data-subject-requests).",
+      "followups": [
+        "What makes a request manifestly unfounded or excessive?",
+        "Does the deadline differ for an erasure request?",
+        "Must Ursa help Sun Bear answer the request?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00359.mcq-explain-choices": 1,
+    "MCQ-ISC-00359.mcq-concept": 1,
+    "MCQ-ISC-00359.mcq-remember": 1
+  }
+}

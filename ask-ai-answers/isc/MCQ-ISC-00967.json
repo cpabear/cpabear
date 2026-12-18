@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00967",
+  "hash": "858daedabdf4",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00967.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $72,000. Only the typing and the walking are non-value-adding; the approval is business value-adding, a control that stays in the process.\n\n**$6,000.** This is the right cost for the wrong period. 1,500 invoices a month at 6 minutes is 9,000 minutes, or 150 hours, which at $40 an hour is $6,000 a month. The question asks for a year.\n\n**$48,000.** This counts only the typing: 18,000 invoices × 4 minutes = 72,000 minutes, or 1,200 hours, at $40 = $48,000. Walking the printed invoice to the manager's office is moving documents from desk to desk, which is also non-value-adding.\n\n**$72,000.** This is the answer. The typing (4 minutes) and the walking (2 minutes) total 6 minutes an invoice. 18,000 invoices × 6 minutes = 108,000 minutes, or 1,800 hours, at $40 = $72,000.\n\n**$108,000.** This also counts the manager's 3-minute approval, for 9 minutes an invoice: 18,000 × 9 = 162,000 minutes, or 2,700 hours, at $40 = $108,000. An approval adds nothing the customer would notice, but it is needed to control the business, so it is business value-adding. It stays, though it can often be made cheaper, for example by keeping it in the system.\n\n| Step | Class | Minutes |\n|---|---|---:|\n| Type data already in the PDF | Non-value-adding | 4 |\n| Walk invoice to manager | Non-value-adding | 2 |\n| Manager approves | Business value-adding | 3 |\n\nThe $7.8 million value of the invoices plays no part in the cost of staff time.",
+      "followups": [
+        "Is the three-way match business value-adding?",
+        "Why is paying the vendor a value-adding step?",
+        "How should Polar respond to business value-adding steps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00967.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests value-added analysis: sorting a process's steps by whom they serve, then putting a cost on the waste.\n\nThe three classes:\n\n- A **value-adding** step does work the process's customer would pay for. In purchase to pay, that is buying what was needed and paying the right vendor the right amount on time.\n- A **business value-adding** step adds nothing the customer would notice but is needed to run or control the business, such as an approval, a three-way match, a reconciliation, or a step a law requires.\n- A **non-value-adding** step is neither: waiting, moving documents from desk to desk, keying data that already exists electronically, rework, and copies no one uses.\n\nThe response follows the class: eliminate non-value-adding steps; keep business value-adding steps but make them cheaper, usually by automating them; and keep value-adding steps but make them faster.\n\nApplied to Polar: typing data already in the vendor's PDF is non-value-adding (the invoice must be recorded, but not typed again), and so is walking the invoice to the manager. The manager's approval is business value-adding. The waste is 6 minutes an invoice, and over 18,000 invoices a year that is 1,800 hours, or $72,000 at $40 an hour. That figure is what eliminating those two steps could save, while the approval stays.\n\nSee [Value-Added Analysis](/isc/data-management/business-process-models#value-added-analysis).",
+      "followups": [
+        "How can a business value-adding step be made cheaper?",
+        "Is rework always non-value-adding?",
+        "Why not drop the approval to save its 3 minutes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00967.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each step.** Typing data already in the PDF is non-value-adding. Walking the invoice to the manager is moving documents, also non-value-adding. The manager's approval is a control, so it is business value-adding.\n2. **Add the non-value-adding minutes.** 4 + 2 = 6 minutes an invoice.\n3. **Find the annual volume.** 1,500 invoices × 12 months = 18,000 invoices.\n4. **Compute the annual minutes.** 18,000 × 6 = 108,000 minutes.\n5. **Convert to hours.** 108,000 ÷ 60 = 1,800 hours.\n6. **Apply the rate.** 1,800 × $40 = $72,000.\n\nThe annual cost is $72,000. On the exam, classify every step before you multiply, and check that the period matches the question: a month or a year.",
+      "followups": [
+        "How much would eliminating only the walking save a year?",
+        "What is the monthly cost of the typing alone?",
+        "What would the approval's 3 minutes cost a year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00967.mcq-explain-choices": 1,
+    "MCQ-ISC-00967.mcq-concept": 1,
+    "MCQ-ISC-00967.mcq-steps": 1
+  }
+}

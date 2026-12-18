@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00333",
+  "hash": "9034fdb110b3",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00333.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,000. Employees earned 40 × 12 = 480 vacation days and took 300, so 180 vested days remain: 180 × $250 = $45,000. The unused sick days accumulate but do not vest, and Grizzly has chosen not to accrue them.\n\n**$45,000.** This is the answer. Vested vacation pay meets all four conditions for accrual: it relates to services already rendered, the rights vest, payment is probable, and the amount can be estimated.\n\n**$67,500.** This also accrues the 90 unused sick days: 40 × 6 = 240 earned, less 150 taken, × $250 = $22,500, added to $45,000. Sick pay that accumulates but does not vest need not be accrued. Accrual is permitted, but Grizzly's policy is not to accrue it.\n\n**$75,000.** This values the 300 vacation days employees took: 300 × $250. Those days were paid as part of Year 2 wages. The liability is for days earned but not yet taken.\n\n**$120,000.** This accrues all 480 vacation days earned in Year 2, 480 × $250, without subtracting the 300 days already taken and paid.",
+      "followups": [
+        "What if the sick days vested instead?",
+        "What entry records the vacation accrual?",
+        "What if unused vacation days lapsed at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00333.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an employer must accrue a liability for compensated absences.\n\nIn plain English: employees who have earned paid days off have, in effect, been paid partly in future days off. If the employer will have to honor those days, it owes them now, and the cost belongs to the year the work was done.\n\nThe rule (ASC 710-10): accrue a liability for compensated absences when all four conditions are met:\n\n1. The obligation relates to services already rendered.\n2. The rights vest or accumulate.\n3. Payment is probable.\n4. The amount is reasonably estimable.\n\nRights **vest** when the employer must pay for them even if the employee leaves. They **accumulate** when unused days carry forward. Vacation pay that meets the conditions must be accrued. Sick pay that accumulates but does not vest is the exception: accrual is permitted but not required.\n\n| Benefit | Vests? | Accumulates? | Accrue? |\n|---|---|---|---|\n| Grizzly's vacation days | Yes | Yes | Required: 180 × $250 = $45,000 |\n| Grizzly's sick days | No | Yes | Permitted; Grizzly does not |\n\n```journal\nDec 31, Year 2\nDr. Vacation expense[x] 45,000\nCr. Vacation liability[l] 45,000\n```\n\nThe liability is $45,000. See [Compensated Absences (Vacation and Sick Pay)](/far/liabilities/current-liabilities-and-contingencies#compensated-absences-vacation-and-sick-pay).",
+      "followups": [
+        "What is the difference between vesting and accumulating?",
+        "Why does sick pay get an exception?",
+        "How is a paid sabbatical treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00333.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Vacation days earned.** 40 employees × 12 days = 480 days.\n2. **Vacation days unused.** 480 - 300 taken = 180 days. They vest, so they must be accrued.\n3. **Sick days unused.** 40 × 6 = 240 earned, less 150 taken = 90 days. They accumulate but do not vest, and Grizzly does not accrue such sick pay. Leave them out.\n4. **Value the vested days.** 180 × $250 = $45,000.\n\nThe answer is $45,000. On the exam, subtract the days already taken, since those were paid with the year's wages, and then ask of each kind of leave whether it vests. Sick pay that accumulates without vesting is the one optional accrual.",
+      "followups": [
+        "What would the liability be if Grizzly accrued sick pay?",
+        "What if employees had taken only 200 vacation days?",
+        "What if each employee earned 15 vacation days?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00333.mcq-explain-choices": 1,
+    "MCQ-FAR-00333.mcq-concept": 1,
+    "MCQ-FAR-00333.mcq-steps": 1
+  }
+}

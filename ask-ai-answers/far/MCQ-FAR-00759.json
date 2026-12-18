@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00759",
+  "hash": "e47d3bf64cbe",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00759.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $520,000. The gift and its return are with donor restrictions, and only the $20,000 that the board appropriated and Bruin spent on scholarships has been released.\n\n**$495,000.** This leaves out the $25,000 of net appreciation: $500,000 + $15,000 - $20,000. It treats the appreciation as if it went to other comprehensive income. An NFP has no other comprehensive income; appreciation is investment return in the statement of activities, and on a donor-restricted endowment it is with donor restrictions.\n\n**$500,000.** This counts only the gift. The return on a donor-restricted endowment also stays with donor restrictions, both because the donor limited it to scholarships and because endowment return stays restricted until the board appropriates it for spending.\n\n**$520,000.** This is the answer. The $500,000 gift, plus $15,000 of dividends and $25,000 of appreciation, less the $20,000 appropriated and spent on scholarships: $500,000 + $15,000 + $25,000 - $20,000 = $520,000.\n\n**$540,000.** This keeps the $20,000 spent on scholarships in the restricted class: $500,000 + $40,000. Once the board appropriated it and Bruin spent it for the donor's purpose, the restriction was met, so it is released to net assets without donor restrictions.\n\nThe $100,000 quasi-endowment is there to distract. It is a board designation, and only a donor can impose a restriction, so it stays in net assets without donor restrictions.",
+      "followups": [
+        "Why does endowment return stay restricted until appropriated?",
+        "How is the quasi-endowment reported on the statement?",
+        "What entry records the $20,000 release?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00759.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes up the net assets with donor restrictions of a permanent endowment.\n\nIn plain English, a permanent endowment is a gift the NFP must keep forever and invest, spending only what it earns, and only after the board approves the spending. So the restricted balance grows with the investment return and shrinks only when that return is appropriated and spent for the donor's purpose.\n\nThe rules:\n\n- A gift the donor requires to be held in perpetuity is a contribution with donor restrictions when it is received.\n- Its return, dividends and appreciation alike, is investment return in the statement of activities (an NFP has no other comprehensive income), and it stays with donor restrictions until the board appropriates it for spending.\n- When appropriated return is spent for the donor's purpose, here scholarships, that amount is released to net assets without donor restrictions.\n- A quasi-endowment is the board's own designation, so it stays without donor restrictions.\n\n| Endowment, Year 1 | Amount |\n|---|---:|\n| Gift | $500,000 |\n| Dividends | 15,000 |\n| Net appreciation | 25,000 |\n| Released: appropriated and spent on scholarships | (20,000) |\n| Net assets with donor restrictions, December 31 | $520,000 |\n\nSo the endowment's restricted balance is $520,000. See [Perpetual Endowment](/far/specialized-reporting/nfp-statement-of-financial-position#6-perpetual-endowment).",
+      "followups": [
+        "Can the $500,000 gift itself ever be spent?",
+        "How does a quasi-endowment differ from this endowment?",
+        "What if the board appropriated the return but spent nothing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00759.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the gift.** The donor requires it to be held as a permanent endowment, so $500,000 is with donor restrictions.\n2. **Add the investment return.** Dividends of $15,000 and net appreciation of $25,000, $40,000 in all. Endowment return stays with donor restrictions until appropriated.\n3. **Subtract the release.** The board appropriated $20,000, and Bruin spent it on scholarships, the donor's purpose, so $20,000 is released.\n4. **Set aside the quasi-endowment.** The board designated that $100,000, so it is without donor restrictions.\n5. **Total it.** $500,000 + $15,000 + $25,000 - $20,000 = $520,000.\n\nNet assets with donor restrictions for the endowment gift are $520,000.\n\nOn the exam, roll an endowment forward like any account: beginning balance, plus gifts and return, less releases for amounts appropriated and spent.",
+      "followups": [
+        "How would a term endowment's balance differ?",
+        "Where does the $20,000 release appear in the statement of activities?",
+        "How would the gift's cash be presented before investing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00759.mcq-explain-choices": 1,
+    "MCQ-FAR-00759.mcq-concept": 1,
+    "MCQ-FAR-00759.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00481",
+  "hash": "7e0e1cb235cc",
+  "answers": [
+    {
+      "id": "MCQ-REG-00481.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $61,800. Kim's $20,000 of winnings is in AGI in full, so AGI is $90,000. Her itemized deductions are her $12,000 of other deductions plus 90% × $18,000 = $16,200 of gambling losses, $28,200 in all, which beats the $16,100 standard deduction: $90,000 - $28,200 = $61,800.\n\n**$55,900.** This nets the losses against the winnings in AGI, $70,000 + ($20,000 - $18,000) = $72,000, then subtracts the standard deduction: $72,000 - $16,100 = $55,900. Gambling winnings are included in gross income in full, and the losses are an itemized deduction, never a reduction of income.\n\n**$57,700.** This takes the gambling losses on top of the standard deduction: $90,000 - $16,100 - $16,200 = $57,700. Gambling losses are deductible only by a taxpayer who itemizes, and itemizing means giving up the standard deduction.\n\n**$60,000.** This deducts all $18,000 of losses: $90,000 - $12,000 - $18,000 = $60,000. That was the rule through 2025. Starting in 2026, only 90% of wagering losses are deductible, still capped at winnings.\n\n**$61,800.** This is the answer. The 90% limit gives $16,200, which is under the $20,000 cap at winnings, and itemizing ($28,200) beats the standard deduction ($16,100).",
+      "followups": [
+        "What if Kim's losses had exceeded her winnings?",
+        "Can unused gambling losses carry over to 2027?",
+        "Does the 90% limit apply to professional gamblers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00481.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Gambling is lopsided on a tax return. Winnings are gross income in full. Losses come back only as an itemized deduction, and only up to the year's winnings; an excess cannot be carried to another year. Starting in 2026, OBBBA tightens the deduction further: only **90%** of wagering losses can be deducted, still capped at winnings. A gambler who exactly breaks even now has taxable income.\n\nFor Kim:\n\n| Item | Amount |\n|---|---:|\n| Wages | $70,000 |\n| Gambling winnings, in full | 20,000 |\n| AGI | $90,000 |\n| Other itemized deductions | $12,000 |\n| Gambling losses: lesser of 90% × $18,000 or $20,000 of winnings | 16,200 |\n| Total itemized deductions | $28,200 |\n\nBecause the losses are an itemized deduction, they help only if Kim itemizes, and she should: $28,200 is more than the $16,100 standard deduction. Her taxable income is $90,000 - $28,200 = $61,800. See [Gambling Losses](/reg/taxation-of-individuals/adjustments-and-deductions#gambling-losses).",
+      "followups": [
+        "Why does a break-even gambler now owe tax?",
+        "Do gambling losses lower AGI for the medical floor?",
+        "How did the rule work before 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00481.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute AGI.** Include the winnings in full: $70,000 + $20,000 = $90,000. Do not net the losses here.\n2. **Apply the 90% limit.** 90% × $18,000 = $16,200.\n3. **Apply the cap at winnings.** $16,200 is less than the $20,000 of winnings, so all $16,200 is deductible.\n4. **Total the itemized deductions.** $12,000 + $16,200 = $28,200.\n5. **Compare with the standard deduction.** $28,200 is more than $16,100, so Kim itemizes.\n6. **Compute taxable income.** $90,000 - $28,200 = $61,800.\n\nThe answer is $61,800. On the exam, keep winnings and losses on separate lines: winnings go into AGI, and losses go on Schedule A, where they are worth something only if itemizing beats the standard deduction.",
+      "followups": [
+        "What if Kim lost $25,000 instead?",
+        "What if Kim had no other itemized deductions?",
+        "Why can't Kim net her losses against winnings in AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00481.mcq-explain-choices": 1,
+    "MCQ-REG-00481.mcq-concept": 1,
+    "MCQ-REG-00481.mcq-steps": 1
+  }
+}

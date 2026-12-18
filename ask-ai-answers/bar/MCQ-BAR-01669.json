@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01669",
+  "hash": "16316c42d950",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01669.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,900,000. Under modified accrual, property tax revenue is the levy year's taxes that are available, plus any earlier taxes that become available during the year.\n\n**$7,650,000.** This is the Year 2 levy collected during Year 2 ($7,200,000) or within 60 days after it ($450,000). It misses the $250,000 of Year 1 taxes that were unavailable at December 31, Year 1. Unavailable revenue becomes revenue in the period it becomes available, and these taxes became available when the county collected them in April, Year 2.\n\n**$7,850,000.** This is the Year 2 levy net of the allowance, $8,000,000 - $150,000, the full accrual amount the government-wide statements report. The general fund uses modified accrual, so the $200,000 expected later in Year 3 is not yet available.\n\n**$7,900,000.** This is the answer: $7,200,000 + $450,000 = $7,650,000 of available Year 2 taxes, plus the $250,000 of Year 1 taxes that became available in Year 2.\n\n**$8,100,000.** This treats the $200,000 expected later in Year 3 as available. Taxes collected more than 60 days after year-end are not available at year-end; they stay a receivable offset by a deferred inflow of resources and become revenue in Year 3, when they are collected.\n\n| Amount | Year 2 revenue? |\n|---|---|\n| Year 2 levy collected during Year 2, $7,200,000 | Yes |\n| Year 2 levy collected within 60 days, $450,000 | Yes |\n| Year 2 levy expected later in Year 3, $200,000 | No: deferred inflow |\n| Year 1 taxes collected in April, Year 2, $250,000 | Yes: available in Year 2 |\n| Expected to be uncollectible, $150,000 | No |",
+      "followups": [
+        "How is the $200,000 shown on the Year 2 balance sheet?",
+        "Why did the government-wide statements count the Year 1 taxes earlier?",
+        "How do sales taxes meet the availability test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01669.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the availability criterion of modified accrual and what happens to taxes that miss it.\n\nThe idea: a governmental fund counts revenue only when the cash will be there in time to pay this period's bills. Taxes the government is owed but will collect too late are real, but they are not yet resources the fund can spend, so the fund waits.\n\nThe rule: revenue is recognized when it is both measurable and available. For property taxes, available means collected during the year for which they are levied or within 60 days after it. Taxes receivable that are not yet available are reported as deferred inflows of resources (unavailable revenue), and they become revenue in the period they become available. That second half is easy to forget: unavailable revenue is not lost, it moves into revenue later.\n\nApplied to Grizzly County:\n\n- Year 2 levy collected during Year 2 or within 60 days: $7,200,000 + $450,000 = $7,650,000, Year 2 revenue.\n- Year 2 levy expected later in Year 3: $200,000, a deferred inflow at December 31, Year 2.\n- Year 1 taxes deferred at December 31, Year 1, and collected in April, Year 2: $250,000, Year 2 revenue, because they became available in Year 2.\n\nYear 2 revenue is $7,650,000 + $250,000 = $7,900,000. The government-wide statements, on the full accrual basis, report the Year 2 levy net of the allowance, $7,850,000, and counted the Year 1 taxes in Year 1.\n\nThe chapter covers this in [Revenue Recognition](/bar/governmental-financial-statements/governmental-funds-financial-statements#revenue-recognition).",
+      "followups": [
+        "When does an expenditure-driven grant become revenue?",
+        "Why is unavailable revenue a deferred inflow, not a liability?",
+        "How does the reconciliation treat a change in unavailable revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01669.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the available part of the Year 2 levy.** Collected during Year 2 plus collected within 60 days: $7,200,000 + $450,000 = $7,650,000.\n2. **Set aside what is not available.** The $200,000 expected later in Year 3 is a deferred inflow of resources at year-end. The $150,000 expected to be uncollectible is never revenue.\n3. **Add earlier taxes that became available this year.** The $250,000 of Year 1 taxes deferred at December 31, Year 1, was collected in April, Year 2, so it is Year 2 revenue.\n4. **Add them up.** $7,650,000 + $250,000 = $7,900,000.\n\nYear 2 property tax revenue is $7,900,000. On the exam, check the opening deferred inflow too: taxes deferred last year become revenue when they are collected.",
+      "followups": [
+        "What deferred inflow remains at December 31, Year 2?",
+        "How does this differ from the government-wide revenue?",
+        "What if the Year 1 taxes were collected in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01669.mcq-explain-choices": 1,
+    "MCQ-BAR-01669.mcq-concept": 1,
+    "MCQ-BAR-01669.mcq-steps": 1
+  }
+}

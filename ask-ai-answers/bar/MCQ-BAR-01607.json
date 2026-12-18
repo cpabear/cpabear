@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01607",
+  "hash": "253610a3a230",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01607.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Direct financing; operating.\" The direct financing test counts a residual guaranteed by a third party only when that party is unrelated to the lessor, so the insurer's guarantee counts and the parent company's does not.\n\n**Direct financing; operating.** This is the answer. Neither lease meets a sales-type criterion: the term is 50% of the economic life, and the sales-type present value test counts only the payments and any residual guaranteed by the lessee, 80% of fair value. In the direct financing test, Lease X adds the unrelated insurer's guarantee, 80% + 15% = 95%, and collection is probable. Lease Y cannot add its guarantee, because Kodiak's parent is related to Kodiak, so it stays at 80% and is an operating lease.\n\n**Direct financing; direct financing.** This counts the parent company's guarantee as if any third party would do. The test counts a residual guaranteed by the lessee or by a third party unrelated to the lessor. A guarantee from Kodiak's own parent does not qualify.\n\n**Sales-type; operating.** This counts the insurer's guarantee in the sales-type present value test. That test counts only a residual guaranteed by the lessee, so Lease X stands at 80% there and fails. The insurer's guarantee matters only in the direct financing test.\n\n**Operating; operating.** This ignores every guarantee except the lessee's. That is right for the sales-type test but not for the direct financing test, which also counts an unrelated third party's guarantee and brings Lease X to 95%.\n\n| Guarantee from | Sales-type test | Direct financing test |\n|---|---|---|\n| The lessee | Counts | Counts |\n| A third party unrelated to the lessor | Does not count | Counts |\n| A party related to the lessor | Does not count | Does not count |",
+      "followups": [
+        "What if collection on Lease X were not probable?",
+        "What does a direct financing lease do with selling profit?",
+        "How would Kodiak account for Lease Y each year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01607.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the direct financing test, the second step of lessor classification, and whose residual value guarantee it counts.\n\nThe idea: a lessor that has not effectively sold the asset to the lessee may still have shed almost all of its risk in it. If someone outside the lessor guarantees what the asset will be worth when it comes back, the payments and the guarantee together return substantially all of the asset's value, and the lessor accounts for the lease as a financing.\n\nThe rule: when none of the five sales-type criteria is met, the lease is a direct financing lease if both of these hold:\n\n1. The present value of the lease payments plus any residual guaranteed by the lessee or any third party unrelated to the lessor is substantially all of fair value.\n2. Collection of the payments and any amount needed to satisfy a residual value guarantee is probable.\n\nOtherwise, it is an operating lease. The sales-type present value test, by contrast, counts only a residual guaranteed by the lessee.\n\nApplied here: both leases fail Step 1, with a 50% term and payments at 80% of fair value. For Lease X, the insurer is unrelated to Kodiak, so its 15% counts: 95%, with probable collection, so the lease is direct financing. For Lease Y, the guarantor is Kodiak's parent, a related party, so the guarantee does not count, and the lease stays at 80%: operating.\n\nSee [Step 2: The Direct Financing Test](/bar/technical-accounting-combinations-and-reporting/leases#step-2-the-direct-financing-test).",
+      "followups": [
+        "What if the lessee guaranteed Lease Y's residual instead?",
+        "How is a direct financing lease's net investment measured?",
+        "Can a direct financing lease have a selling loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01607.mcq-explain-choices": 1,
+    "MCQ-BAR-01607.mcq-concept": 1
+  }
+}

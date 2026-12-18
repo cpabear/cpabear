@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00089",
+  "hash": "c4cd28fc1744",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00089.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $509. A health FSA salary reduction is excluded from income and FICA wages, but Parker's wages stay above the Social Security wage base even after it, so the saving is income tax plus Medicare tax: (24% + 1.45%) × $2,000.\n\n**$480.** This counts only the income tax: 24% × $2,000. A salary reduction for a health FSA also escapes the 1.45% Medicare tax, another $29.\n\n**$509.** This is the answer. Income tax: 24% × $2,000 = $480. Medicare tax: 1.45% × $2,000 = $29. Total: $509, or 25.45% of the election.\n\n**$527.** This adds the 0.9% Additional Medicare Tax: $509 + 0.9% × $2,000 = $527. That tax applies only to a single filer's wages over $200,000, and Parker earns $195,000, so the reduction saves none of it.\n\n**$633.** This adds the 6.2% Social Security tax: $509 + $124 = $633. Social Security tax stops at the $184,500 wage base. Parker's wages are $195,000 - $2,000 = $193,000 even after the reduction, still above the base, so Social Security tax is the same either way.\n\nParker spent the whole $2,000 on eligible costs, so none of the election is forfeited.",
+      "followups": [
+        "What if Parker's salary were $150,000?",
+        "What happens to unspent FSA money at year end?",
+        "Does a 401(k) deferral save Medicare tax too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00089.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a health FSA saves. An FSA runs through payroll, so each dollar used is excluded from wages for income tax and for FICA. How much FICA it saves depends on where the employee's wages sit against two thresholds.\n\n| Tax | Rate | The reduction saves it when |\n|---|---:|---|\n| Income tax | Bracket rate | Always |\n| Social Security | 6.2% | Wages are below the wage base ($184,500 for 2026) |\n| Medicare | 1.45% | Always |\n| Additional Medicare Tax | 0.9% | Wages are over $200,000 (single filer) |\n\nFor an employee in the 24% bracket with wages below the wage base, a fully used election saves 24% + 6.2% + 1.45% = 31.65%. Once wages exceed the wage base even after the reduction, the Social Security part disappears, and a payroll reduction saves only the Medicare tax on top of income tax.\n\nParker's wages are $193,000 after the reduction, above $184,500, so Social Security tax does not change. They are also below $200,000, so the Additional Medicare Tax never applied. That leaves 24% + 1.45% = 25.45%, and 25.45% × $2,000 = $509. See [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
+      "followups": [
+        "What if Parker's wages straddled the wage base?",
+        "Can Parker carry unused FSA money into 2027?",
+        "What is the 2026 health FSA limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00089.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List what the reduction escapes.** A health FSA salary reduction is excluded from wages for income tax, Social Security, and Medicare.\n2. **Price the income tax.** 24% × $2,000 = $480.\n3. **Test Social Security.** Wages after the reduction: $195,000 - $2,000 = $193,000. That is above the $184,500 wage base, so Social Security tax is the same either way: $0 saved.\n4. **Price the Medicare tax.** 1.45% applies to all wages: 1.45% × $2,000 = $29.\n5. **Test the Additional Medicare Tax.** It applies to a single filer's wages over $200,000. Parker's $195,000 is below that, so $0 saved.\n6. **Add.** $480 + $29 = $509.\n\nAnswer: $509.\n\nBefore adding 6.2% for Social Security, compare the employee's wages after the reduction with the wage base.",
+      "followups": [
+        "How much would the FSA save at $100,000 of wages?",
+        "Would a $3,400 election change the answer's rate?",
+        "Why does the HSA payroll route save FICA too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00089.mcq-explain-choices": 1,
+    "MCQ-TCP-00089.mcq-concept": 1,
+    "MCQ-TCP-00089.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00884",
+  "hash": "5960587ba394",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00884.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. The self-rental rule turns net rental income from property rented to a business in which the owner materially participates into nonpassive income, but it does not touch a net loss. The warehouse loss stays passive and offsets passive income like any other passive loss.\n\n**$0.** This keeps the warehouse loss apart from Hollis's other passive activity, as if a self-rental loss could not net with anything. The loss is an ordinary passive loss, so it offsets the $6,000 of passive income from Kodiak.\n\n**$6,000.** This is the answer. The $15,000 warehouse loss nets with Kodiak's $6,000 of passive income, so $6,000 of the loss is deducted. The remaining $9,000 net passive loss would need the $25,000 allowance, which is gone at $170,000 of MAGI.\n\n**$9,000.** This is the part of the loss that stays suspended, $15,000 - $6,000, not the part deducted.\n\n**$15,000.** This treats the loss as nonpassive, as if the self-rental rule worked both ways because Hollis works full time at Polar Inc. The rule recharacterizes only net income. A net loss stays passive, and with MAGI above $150,000, no allowance covers what Kodiak's income does not absorb.\n\nHad the warehouse produced net income instead, the rule would have made it nonpassive, and it could not have absorbed any passive loss.",
+      "followups": [
+        "What if Hollis stopped working at Polar Inc.?",
+        "Does the self-rental rule apply to C corporations?",
+        "What if the warehouse had $15,000 of net income instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00884.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the self-rental rule and the one direction in which it works.\n\nThe idea: an owner with suspended passive losses could try to create passive income by renting a building to a business the owner runs. The business deducts the rent against nonpassive income, and the rent would be passive income that frees the losses. The self-rental rule shuts that down, but only for income.\n\nThe rule, Reg. §1.469-2(f)(6): net rental income from property rented for use in a trade or business in which the taxpayer materially participates is nonpassive. A net loss from the same rental stays passive. The rule applies whatever the form of the business and reaches only that property's net income.\n\nApplied to Hollis: Hollis works full time at Polar Inc., so the self-rental rule would apply to net income from the warehouse. But the warehouse has a $15,000 net loss, which stays passive. It nets with Kodiak's $6,000 of passive income, leaving a $9,000 net passive loss. Hollis's $170,000 of MAGI is past the $150,000 point where the $25,000 allowance ends, so the $9,000 is suspended. Hollis deducts $6,000.\n\nSee [Property Rented to the Owner's Business](/tcp/passive-activity-and-at-risk-loss-limitations#property-rented-to-the-owners-business).",
+      "followups": [
+        "Why does the rule treat income and losses differently?",
+        "Could Hollis use the allowance at a lower MAGI?",
+        "Does the rule reach Hollis's other rental properties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00884.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the warehouse result.** Hollis materially participates in Polar Inc., but the warehouse has a net loss, and the self-rental rule recharacterizes only net income. The $15,000 loss is passive.\n2. **Classify Kodiak.** Hollis is a limited partner who does not materially participate, so the $6,000 of income is passive.\n3. **Net.** $6,000 - $15,000 = a $9,000 net passive loss.\n4. **Check the allowance.** MAGI of $170,000 is above $150,000, so the $25,000 allowance is $0.\n5. **Find the deduction.** $15,000 loss - $9,000 suspended = $6,000 deducted.\n\nThe answer is $6,000. On the exam, apply the self-rental rule only when the rental shows net income.",
+      "followups": [
+        "What if Hollis's MAGI were $120,000?",
+        "When can Hollis use the $9,000 suspended loss?",
+        "How would $15,000 of net rent change the results?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00884.mcq-explain-choices": 1,
+    "MCQ-TCP-00884.mcq-concept": 1,
+    "MCQ-TCP-00884.mcq-steps": 1
+  }
+}

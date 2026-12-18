@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00352",
+  "hash": "4bd538642397",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00352.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $79,807. An increase in the estimated cash flows of an asset retirement obligation is a new layer of the obligation, so it is measured at the current credit-adjusted risk-free rate, 6%, over the 7 years left until reclamation: $120,000 × 0.665057 = $79,807.\n\n**$0.** This waits until the reclamation is performed. A revised estimate of the cash flows adjusts the obligation, and the asset retirement cost, in the period the estimate changes.\n\n**$67,007.** This discounts the increase over the mine's full 10-year life: $120,000 × 0.558395. At the beginning of Year 4, Years 1 through 3 have passed, and seven years remain, Years 4 through 10. Discount for 7 periods.\n\n**$70,019.** This discounts the increase at the original 8% rate: $120,000 × 0.583490. The original rate is the rule for a decrease. An increase adds a new layer to the obligation, measured at today's rate, 6%.\n\n**$79,807.** This is the answer: $120,000 × 0.665057, the 7-period factor at the current 6% rate.\n\nThe 10-period factors and the 8% column are there to tempt the two common mistakes, the wrong number of periods and the wrong rate.",
+      "followups": [
+        "What entry records the $79,807 increase?",
+        "How does the increase change depreciation from Year 4?",
+        "What if the estimate had decreased by $120,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00352.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This review question tests how a revised estimate changes an asset retirement obligation (ARO), and how that rule differs from the one for exit costs.\n\nIn plain English: Bear recorded its reclamation duty at the present value of the expected cost. New regulations make the job more expensive. The extra cost is a new piece of the obligation that Bear takes on now, so it is valued the way a new liability would be: at today's credit-adjusted risk-free rate, for the time left until reclamation.\n\nThe rule (ASC 410-20): the ARO and the asset retirement cost are adjusted together when the estimate changes. An **increase** is discounted at the **current** credit-adjusted risk-free rate. A **decrease** is discounted at the **original** rate used when the obligation was first recognized.\n\n| Revision | ARO (ASC 410-20) | Exit cost liability (ASC 420) |\n|---|---|---|\n| Increase | Current rate | Original rate |\n| Decrease | Original rate | Original rate |\n\nApplied to Bear: an increase, so 6%. Reclamation is due at the end of Year 10, and the revision comes at the beginning of Year 4, leaving 7 periods. $120,000 × 0.665057 = $79,807.\n\n```journal\nJan 1, Year 4\nDr. Mine (asset retirement cost)[a] 79,807\nCr. Asset retirement obligation[l] 79,807\n```\n\nBear depreciates the added cost over the remaining 7 years. See [Asset Retirement Obligations (ASC 410-20)](/far/liabilities/current-liabilities-and-contingencies#asset-retirement-obligations-asc-410-20).",
+      "followups": [
+        "Why do increases and decreases use different rates?",
+        "How is accretion computed after the new layer?",
+        "Is the increase ever recognized as an immediate expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00352.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide the direction.** The estimate rises by $120,000: an increase.\n2. **Pick the rate.** Increases use the current credit-adjusted risk-free rate: 6%.\n3. **Count the periods.** From the beginning of Year 4 to the end of Year 10: Years 4 through 10, or 7 periods.\n4. **Pick the factor.** Present value of $1, 7 periods, 6%: 0.665057.\n5. **Compute.** $120,000 × 0.665057 = $79,806.84, or $79,807.\n6. **Record it.** Increase both the ARO and the mine's asset retirement cost by $79,807.\n\nThe answer is $79,807. On the exam, get two things right before touching the factor table: the direction of the change sets the rate, and the time left from the revision date sets the periods.",
+      "followups": [
+        "What if the revision came at the beginning of Year 6?",
+        "What if the current rate had been 8% too?",
+        "How is a difference at settlement reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00352.mcq-explain-choices": 1,
+    "MCQ-FAR-00352.mcq-concept": 1,
+    "MCQ-FAR-00352.mcq-steps": 1
+  }
+}

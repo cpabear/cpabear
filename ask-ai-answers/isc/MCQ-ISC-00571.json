@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00571",
+  "hash": "c4feff897917",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00571.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the malware on a laptop that began sending files to an outside server. It is the only occurrence that actually compromises information, so it is the only one that has crossed from event to incident.\n\n**A firewall blocked a port scan.** This is an event worth logging, and nothing more. The scan was an attempt, but the firewall did what it was designed to do, and nothing was compromised. The chapter uses this exact case as its example of an event that is not an incident.\n\n**Malware sending files to an outside server.** This is the answer. Files leaving the network to an unknown server are an actual loss of confidentiality, which is what turns an event into an incident. Bear should escalate it under its severity criteria (impact, scope, sensitivity of the data, possible notification duties, and business impact). In the Trust Services Criteria's words, it is a security event that requires action to protect information assets.\n\n**An administrator signed in at night to apply a scheduled patch.** An unusual hour can make activity look suspicious, but this sign-in is authorized and planned. Without signs of misuse, it is an ordinary event.\n\n**An employee mistyped a password once, then signed in.** A single failed login followed by a successful one is routine, and the chapter lists a single failed login among its examples of events. It would be a different matter if thousands of failures were followed by a success from an unknown address, which points to an attack that has likely succeeded.\n\nThe test for each choice is the same: does it actually or imminently jeopardize the confidentiality, integrity, or availability of information or systems? Only the malware does.",
+      "followups": [
+        "What severity level would the malware incident likely get?",
+        "When would failed logins become an incident?",
+        "How does a SIEM find the few events that matter?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00571.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between a security event and a security incident.\n\nSecurity tools record a flood of occurrences, nearly all harmless. The chapter's two definitions sort them:\n\n| Term | Definition | Example |\n|---|---|---|\n| Security event | Any observable occurrence in a system or network that may be relevant to security | A firewall blocking a port scan, a single failed login |\n| Security incident | An event, or series of events, that actually or imminently jeopardizes the confidentiality, integrity, or availability of information or systems, or violates security policy | Customer data copied out of the network |\n\nEvery incident begins as one or more events, but few events become incidents. What makes the difference is harm, actual or imminent, to information or systems. An event where a control worked, or where the activity was authorized, threatens nothing.\n\nApply that to Bear's four occurrences. The blocked scan shows a control working. The night-time administrator sign-in is authorized activity at an odd hour. The single mistyped password is routine. Malware sending files to an outside server is different: data is leaving, so confidentiality is already compromised. That makes it an incident, and Bear's next step is to rate its severity and respond. The Trust Services Criteria reach the same place in their own words: an incident is a security event that requires action to protect information assets and resources. See [Security Events and Security Incidents](/isc/confidentiality-privacy-and-incident-response/incident-response#security-events-and-security-incidents).",
+      "followups": [
+        "How do the Trust Services Criteria define a security event?",
+        "What criteria decide whether an event is escalated?",
+        "Is every security incident also a data breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00571.mcq-explain-choices": 1,
+    "MCQ-ISC-00571.mcq-concept": 1,
+    "MCQ-ISC-00571.mcq-remember": 1
+  }
+}

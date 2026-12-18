@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00533",
+  "hash": "5b2b44df38ca",
+  "answers": [
+    {
+      "id": "MCQ-REG-00533.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Income from an activity not engaged in for profit is included in gross income, and its expenses are not deductible. Cost of goods sold is different: it is not a deduction but a reduction of gross receipts in figuring gross income. So Rowan's gross income is $9,000 of sales less $3,000 for the clay, glazes, and firing of the pieces sold: $6,000.\n\n**$0.** This subtracts every cost, $9,000 - $3,000 - $7,000, which leaves a $1,000 loss, and then reports nothing. Apart from cost of goods sold, a hobby's expenses are not deductible at all, so the booth fees and travel reduce nothing.\n\n**$2,000.** This subtracts the $7,000 of booth fees and travel instead of the $3,000 cost of goods sold. Only the cost of the goods sold reduces hobby gross income.\n\n**$6,000.** This is the answer: $9,000 - $3,000. The other $7,000 of expenses is simply lost.\n\n**$9,000.** This reports gross sales and ignores the cost of goods sold. That cost reduces gross receipts in computing gross income, even for a hobby.\n\nThe activity lost money overall, $9,000 - $3,000 - $7,000 = a $1,000 loss, yet it adds $6,000 to Rowan's income. That is the hobby rule's bite: the income is taxed, but expenses other than cost of goods sold produce no deduction.",
+      "followups": [
+        "Could Rowan prove the pottery activity is a business?",
+        "Where on the return does hobby income go?",
+        "What if Rowan had no cost of goods sold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00533.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a hobby, an activity not engaged in for profit, is taxed.\n\nIn plain English, the tax law will not let a taxpayer use a pastime's costs to shelter other income. Once an activity is a hobby, its gross income is fully taxable as other income on Schedule 1, and its expenses are not deductible at all. Before 2018 hobby expenses were miscellaneous itemized deductions subject to the 2% floor; that category was suspended for 2018 through 2025, and OBBBA eliminated it permanently.\n\nOne subtraction remains. For a hobby that sells goods, gross income is sales minus the cost of the goods sold, because that cost reduces gross receipts rather than being deducted.\n\n| Item | Treatment | Amount |\n|---|---|---:|\n| Sales | Gross receipts | $9,000 |\n| Clay, glazes, firing for pieces sold | Cost of goods sold, reduces receipts | (3,000) |\n| Gross income | Included on Schedule 1 | $6,000 |\n| Booth fees and travel | Hobby expense, not deductible | 0 |\n\nSo Rowan includes $6,000 in gross income and gets nothing for the $7,000 of booth fees and travel. See [Hobby Losses (§183)](/reg/taxation-of-individuals/loss-limitations#hobby-losses-183).",
+      "followups": [
+        "What factors show an activity is engaged in for profit?",
+        "When is an activity presumed to be engaged in for profit?",
+        "Were hobby expenses ever deductible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00533.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the activity is a hobby.** The question says it is not engaged in for profit, so the hobby rules apply.\n2. **Start with gross receipts.** Sales are $9,000.\n3. **Subtract cost of goods sold.** The clay, glazes, and firing for the pieces sold cost $3,000. That cost reduces receipts rather than being deducted: $9,000 - $3,000 = $6,000.\n4. **Look at the other expenses.** The $7,000 of booth fees and travel are hobby expenses, and hobby expenses are not deductible.\n5. **Report the result.** $6,000 goes into gross income as other income on Schedule 1.\n\nThe answer is $6,000.\n\nOn the exam, split a hobby's costs into two piles: the cost of the goods sold, which reduces receipts, and everything else, which is lost.",
+      "followups": [
+        "What if the booth fees and travel were only $1,000?",
+        "How would the answer change if pottery were Rowan's business?",
+        "Do profitable years help Rowan show a profit motive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00533.mcq-explain-choices": 1,
+    "MCQ-REG-00533.mcq-concept": 1,
+    "MCQ-REG-00533.mcq-steps": 1
+  }
+}

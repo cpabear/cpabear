@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01097",
+  "hash": "60e6f334e550",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01097.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000 in current assets and $45,000 in noncurrent assets. Restricted cash is reported apart from unrestricted cash and classified by when it will be used, and an overdraft may be offset only against an account at the same bank.\n\n**$60,000; $55,000.** This puts all of the restricted cash in noncurrent assets. A restriction alone does not make cash noncurrent. The $10,000 held by the trustee pays bond interest due March 1, Year 3, within a year, so it is a current asset.\n\n**$66,000; $45,000.** This gets the restricted cash right but nets the $4,000 Second Bank overdraft against the other balances. Panda has no positive balance at Second Bank, so the overdraft cannot be offset. It is a current liability.\n\n**$70,000; $45,000.** This is the answer. Current assets hold $60,000 of unrestricted cash plus $10,000 of restricted cash for the interest payment, shown on its own line. The $45,000 plant expansion fund will be spent in Year 4, so it is a noncurrent asset.\n\n**$115,000; $0.** This adds both restricted funds to current assets, the way the statement of cash flows includes restricted cash in its beginning and ending totals. The balance sheet works differently: material restricted cash is shown separately, and the plant fund is noncurrent.\n\n| Balance | Classification | Amount |\n|---|---|---:|\n| First Bank checking | Current asset: cash | $60,000 |\n| Trustee fund for March interest | Current asset: restricted cash | $10,000 |\n| Plant expansion fund | Noncurrent asset: restricted cash | $45,000 |\n| Second Bank overdraft | Current liability | $4,000 |",
+      "followups": [
+        "What would the statement of cash flows show as ending cash?",
+        "When can an overdraft be offset against another account?",
+        "How is a sinking fund for long-term bonds classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01097.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how restricted cash and bank overdrafts appear on the balance sheet.\n\nThe idea: cash set aside for a stated purpose is not free to pay ordinary bills, so readers need to see it apart from unrestricted cash. And money Panda owes a bank is a debt, which it can net only against money it holds at that same bank.\n\nThe rules:\n\n- Material restricted cash, such as cash for debt service, collateral, or plant expansion, is reported separately from unrestricted cash, as a current or noncurrent asset depending on when it will be used.\n- In the statement of cash flows, restricted cash is included with cash and cash equivalents in the beginning and ending balances.\n- A bank overdraft is generally a current liability. It may be offset against a positive balance at the same bank, never against an account at a different bank.\n\nApplied to Panda: the $60,000 at First Bank is unrestricted cash. The trustee's $10,000 pays interest due March 1, Year 3, so it is current restricted cash. The $45,000 plant fund will be used in Year 4, so it is noncurrent restricted cash. The Second Bank overdraft has nothing at Second Bank to offset it, so it is a $4,000 current liability. Current assets total $70,000 and noncurrent assets $45,000.\n\nSee [Restricted Cash and Overdrafts](/far/assets/cash-and-receivables#restricted-cash-and-overdrafts).",
+      "followups": [
+        "How would the statement of cash flows treat these balances?",
+        "When may an overdraft be netted against another account?",
+        "Is a legally restricted compensating balance cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01097.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort out the overdraft.** Panda has no other account at Second Bank, so the $4,000 overdraft cannot be offset. It is a current liability and stays out of assets.\n2. **Classify the unrestricted cash.** The First Bank checking account, $60,000, is a current asset.\n3. **Classify each restricted fund by when it will be used.** The trustee fund pays interest due March 1, Year 3, so it is current: $10,000. The plant expansion fund will be used in Year 4, so it is noncurrent: $45,000.\n4. **Add up current assets.** $60,000 + $10,000 = $70,000.\n5. **Add up noncurrent assets.** $45,000.\n6. **Answer.** $70,000; $45,000.\n\nExam habit: for every restricted balance, ask when the cash will be spent, and for every overdraft, ask whether the same bank holds a positive balance.",
+      "followups": [
+        "What if the plant expansion were planned for Year 3?",
+        "What total would the statement of cash flows report?",
+        "How would a First Bank overdraft be handled?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01097.mcq-explain-choices": 1,
+    "MCQ-FAR-01097.mcq-concept": 1,
+    "MCQ-FAR-01097.mcq-steps": 1
+  }
+}

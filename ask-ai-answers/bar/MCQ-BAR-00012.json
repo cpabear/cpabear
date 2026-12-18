@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00012",
+  "hash": "1790d552b796",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00012.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 22.5%. Use the three-component DuPont model: ROE = net profit margin × asset turnover × equity multiplier. The multiplier is 1 + debt-to-equity = 1 + 1.5 = 2.5, so ROE = 6% × 1.5 × 2.5 = 22.5%.\n\n**9.0%.** This is return on assets: 6% × 1.5. It stops before the equity multiplier, the leverage that turns a return on assets into a return on equity.\n\n**13.5%.** This uses the debt-to-equity ratio of 1.5 as the equity multiplier: 6% × 1.5 × 1.5. The multiplier is assets over equity, and assets include the equity itself as well as the liabilities: (1.5 + 1) ÷ 1 = 2.5.\n\n**15.0%.** This multiplies the margin by the right multiplier but drops asset turnover: 6% × 2.5. All three terms are needed, or revenue and assets do not cancel out.\n\n**22.5%.** This is the answer: 6% × 1.5 × 2.5 = 22.5%.\n\nThe 10% operating margin is there to distract. The three-component model starts from the net profit margin, which is after interest and taxes. The operating margin belongs to the five-component model, which would also need the tax and interest burdens.\n\nIn dollars: if revenue were $3,000,000, net income would be $180,000, average assets $2,000,000, average liabilities $1,200,000, and average equity $800,000. $180,000 ÷ $800,000 = 22.5%.",
+      "followups": [
+        "What is Polar's return on assets?",
+        "What if debt-to-equity were 0.8 instead?",
+        "How would I use the operating margin in the five-component model?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00012.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the three-component DuPont model and how leverage enters it when a question gives debt-to-equity instead of the equity multiplier.\n\nThe idea: ROE = net profit margin × asset turnover × equity multiplier. The first two terms multiply to return on assets, what the company earns on everything it uses. The equity multiplier scales that up to the owners' return, because the owners supply only part of the assets.\n\nThe rule for converting: assets equal liabilities plus equity, so\n\nEquity multiplier = Assets ÷ Equity = (Liabilities + Equity) ÷ Equity = 1 + Debt-to-equity\n\nPolar's average liabilities are 1.5 times its average equity, so its multiplier is 1 + 1.5 = 2.5: each dollar of equity supports $2.50 of assets.\n\n| Term | Polar |\n|---|---:|\n| Net profit margin | 6% |\n| Asset turnover | 1.5 |\n| Return on assets (6% × 1.5) | 9.0% |\n| Equity multiplier (1 + 1.5) | 2.5 |\n| ROE (9.0% × 2.5) | 22.5% |\n\nSo the answer is 22.5%. The 10% operating margin is not used. It is a term of the five-component model, which splits the net profit margin into the tax burden, the interest burden, and the operating margin. With the net profit margin given, the three-component model needs nothing more.",
+      "followups": [
+        "Why does the multiplier equal one plus debt-to-equity?",
+        "What are Polar's tax and interest burdens combined?",
+        "How does more debt raise ROE and risk together?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00012.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Write the model.** ROE = net profit margin × asset turnover × equity multiplier.\n2. **Take the margin and turnover as given.** Net profit margin 6%; asset turnover 1.5.\n3. **Convert debt-to-equity to the multiplier.** Liabilities are 1.5 times equity, so assets are 1.5 + 1 = 2.5 times equity. Equity multiplier = 2.5.\n4. **Multiply.** 6% × 1.5 × 2.5 = 22.5%.\n5. **Leave out the operating margin.** The net profit margin already reflects interest and taxes.\n6. **Check in dollars.** With revenue of $3,000,000, net income is $180,000, average assets $2,000,000, and average equity $2,000,000 ÷ 2.5 = $800,000. $180,000 ÷ $800,000 = 22.5%.\n\nThe answer is 22.5%.\n\nOn the exam, a stem that says liabilities are some multiple of equity is giving you debt-to-equity, not the multiplier. Add 1 before you multiply.",
+      "followups": [
+        "What equity multiplier goes with debt-to-equity of 0.8?",
+        "How would I check this answer with dollar amounts?",
+        "What would ROE be if asset turnover fell to 1.2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00012.mcq-explain-choices": 1,
+    "MCQ-BAR-00012.mcq-concept": 1,
+    "MCQ-BAR-00012.mcq-steps": 1
+  }
+}

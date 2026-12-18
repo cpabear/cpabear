@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01143",
+  "hash": "3abb98b32595",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01143.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a review, limited by Polar's reviewed statements. Under AT-C 310, the assurance on pro forma information cannot exceed the assurance on the historical statements it is built on, and for a business combination the test applies to each significant constituent part. The lowest level of assurance among them sets the limit.\n\n**A compilation, since Polar's statements were not audited.** Reviewed statements support more than a compilation, which gives no assurance at all. A compilation of pro forma information is also an SSARS engagement under AR-C 120, not an attestation engagement.\n\n**An examination, supported by Bear's audited statements.** This looks only at the acquirer. Polar is a significant business, so its statements count too, and they were only reviewed.\n\n**None until Polar's statements are audited.** Reviewed historical statements support a review of pro forma information. An audit of every significant part is needed only for an examination.\n\n**A review, limited by Polar's reviewed statements.** This is the answer. Bear's statements were audited and Polar's reviewed, so the lower of the two, a review, caps the assurance. The CPA may review the pro forma information but may not examine it.",
+      "followups": [
+        "What would Polar need for an examination to be possible?",
+        "What does a review report on pro forma information conclude?",
+        "Does the pro forma report cover Bear's historical results?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01143.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limit on assurance for pro forma financial information. Pro forma information shows the effects of a transaction, such as an acquisition, on historical statements as if it had occurred at an earlier date. It is built on those historical statements, so it can be no more reliable than they are. AT-C 310 turns that into a rule: a practitioner may examine or review pro forma information, but the assurance on it cannot exceed the assurance on the historical statements behind it.\n\n| Historical statements of the significant parts | Highest engagement on the pro forma information |\n|---|---|\n| All audited | Examination |\n| All audited or reviewed, at least one only reviewed | Review |\n\nFor a business combination the test applies to each significant constituent part, and the lowest level of assurance among them sets the limit. A compilation of pro forma information is possible too, but it is an SSARS engagement under AR-C 120 and gives no assurance.\n\nBear's Year 2 statements were audited, but Polar, a significant business, had its statements reviewed and not audited. Polar's review is the lower level, so it caps the assurance. The highest level available is a review, limited by Polar's reviewed statements. See [Pro Forma Financial Information](/aud/attestation-and-review-engagements/attestation-engagements#pro-forma-financial-information).",
+      "followups": [
+        "What three matters does a pro forma examination cover?",
+        "How is pro forma information different from a forecast?",
+        "Why can't the CPA rely on Bear's audit alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01143.mcq-explain-choices": 1,
+    "MCQ-AUD-01143.mcq-concept": 1,
+    "MCQ-AUD-01143.mcq-remember": 1
+  }
+}

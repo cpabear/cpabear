@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00929",
+  "hash": "29b52d44c56c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00929.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $0. After an ownership change, §382 limits the yearly use of pre-change NOLs, and if the new owners do not continue the old business (or use a significant part of its assets) for 2 years, that limitation drops to zero.\n\n**$0.** This is the answer. The new owner discontinued Grizzly's historic business and stopped using its assets three months after the change. With the continuity requirement failed, the §382 limitation for every post-change year is zero, so none of the $1,500,000 pre-change NOL can be deducted in 2027.\n\n**$180,000.** This is the ordinary annual §382 limitation: the $6,000,000 value of Grizzly's stock just before the change times the 3.0% long-term tax-exempt rate. It would cap the 2027 deduction if Grizzly had kept the old business going for 2 years. The stock value and rate set the limitation only while the business continues.\n\n**$560,000.** This applies the 80% limit, 80% × $700,000, and stops. The 80% limit applies to every post-2017 NOL, but after an ownership change §382 is a second, separate cap, and the tighter of the two controls. Here §382 allows nothing.\n\n**$700,000.** This deducts the NOL against all of 2027's income. Even without an ownership change, an NOL from 2024 could offset only 80% of taxable income. With the change, §382 limits it further.\n\nGrizzly's 2027 taxable income is therefore the full $700,000.",
+      "followups": [
+        "What if the new owner kept the business for 2 years?",
+        "How is the 3-year testing period measured?",
+        "Does unused §382 limitation carry forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00929.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests §382, the rule that stops a profitable buyer from acquiring a corporation just to use its losses.\n\nThe idea: an NOL belongs to the corporation, so a change in owners does not erase it. But if new owners could buy a loss corporation and use its NOLs freely, losses would become something to shop for. Section 382 lets the losses be used only at about the rate the old corporation could have earned on its own value, and not at all if the business itself is abandoned.\n\nThe rule:\n\n- An **ownership change** occurs when the ownership of one or more 5% shareholders increases by more than 50 percentage points over a 3-year testing period.\n- After the change, pre-change NOLs can be used each year only up to the **§382 limitation**: the stock's value just before the change times the long-term tax-exempt rate.\n- If the new owners do not continue the old business, or use a significant part of its assets, for 2 years after the change, the limitation is **zero**.\n\nApplied to Grizzly: the investor's 80% purchase is an ownership change. The normal limitation would be $6,000,000 × 3.0% = $180,000. But the new owner discontinued the historic business and stopped using its assets within months, so the limitation is zero, and Grizzly deducts nothing in 2027.\n\nThe chapter explains the rule in [Section 382: NOLs After an Ownership Change](/tcp/entity-tax-compliance/c-corporations#section-382-nols-after-an-ownership-change).",
+      "followups": [
+        "What counts as a 5% shareholder?",
+        "Which limit controls when §382 exceeds the 80% limit?",
+        "Does an increase of exactly 50 points cause a change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00929.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test for an ownership change.** The investor goes from 0% to 80%, more than 50 percentage points within 3 years. A change occurs.\n2. **Compute the normal §382 limitation.** $6,000,000 × 3.0% = $180,000 a year.\n3. **Check business continuity.** The new owner must continue the old business, or use a significant part of its assets, for 2 years. Grizzly stopped both in March 2027, so the limitation drops to $0.\n4. **Compare with the 80% limit.** 80% × $700,000 = $560,000. The deduction is the smallest of the two limits and the NOL: $0.\n5. **Conclude.** Grizzly deducts nothing in 2027, and its taxable income is $700,000.\n\nThe answer is $0. On the exam, check continuity before computing anything: if it fails, the stock value and rate do not matter.",
+      "followups": [
+        "What would the 2027 deduction be if Grizzly continued?",
+        "When does the 2-year continuity period start?",
+        "How does unused §382 limitation affect the next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00929.mcq-explain-choices": 1,
+    "MCQ-TCP-00929.mcq-concept": 1,
+    "MCQ-TCP-00929.mcq-steps": 1
+  }
+}

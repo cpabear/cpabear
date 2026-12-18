@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00593",
+  "hash": "4e1548adfeae",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00593.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,500. The NOL carryforward creates a deferred tax asset, and a valuation allowance cuts it back to the part that is more likely than not to be realized. The income tax benefit is that net amount.\n\n**$31,500.** This is the valuation allowance: the $150,000 not expected to be used, times 21%. It is the part of the deferred tax asset Bear does not expect to realize. The benefit is the part it does expect to realize.\n\n**$52,500.** This is the answer. The carryforward creates a deferred tax asset of $400,000 × 21% = $84,000. Only $250,000 of the loss is more likely than not to be used, so Bear records a valuation allowance for the tax effect of the other $150,000: $150,000 × 21% = $31,500. The benefit is $84,000 - $31,500 = $52,500, which is also $250,000 × 21%.\n\n**$84,000.** This recognizes the full deferred tax asset with no allowance. Bear's recent losses are negative evidence, and it concluded that $150,000 of the loss will more likely than not go unused, so that part must be reduced by an allowance.\n\n**$115,500.** This adds the valuation allowance to the benefit instead of deducting it: $84,000 + $31,500. The allowance reduces both the deferred tax asset and the benefit.\n\n```journal\nDec 31, Year 1\nDr. Deferred tax asset[a] 84,000\nCr. Valuation allowance[ca] 31,500\nCr. Income tax benefit[cx] 52,500\n```",
+      "followups": [
+        "What if Bear later expects to use the whole loss?",
+        "How much of a future year's income can this NOL offset?",
+        "Where does the valuation allowance appear on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00593.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: an NOL carryforward creates a deferred tax asset, and every deferred tax asset is tested for a valuation allowance.\n\nUnder current federal law, Bear's Year 1 loss cannot be carried back. It carries forward indefinitely to reduce taxable income in later years, so it will save tax later, and Bear records that future saving now as a deferred tax asset: $400,000 × 21% = $84,000. The offset is an income tax benefit, which turns Bear's pretax loss into a smaller loss after tax.\n\nBut a deferred tax asset counts only to the extent it is more likely than not (more than 50%) to be realized. Bear weighs the evidence. Its recent losses are negative evidence that is hard to overcome, and its projections support using only $250,000 of the loss. So Bear records a valuation allowance for the rest:\n\n| Piece | Computation | Amount |\n|---|---|--:|\n| Deferred tax asset for the full loss | $400,000 × 21% | $84,000 |\n| Valuation allowance | $150,000 × 21% | (31,500) |\n| Net deferred tax asset and income tax benefit | $250,000 × 21% | $52,500 |\n\nThe allowance is reassessed every period. If Bear's prospects improve, it reduces the allowance, and the reduction lowers income tax expense in that later year. See [Valuation Allowance](/far/special-topics-and-transactions/accounting-for-income-taxes#valuation-allowance).",
+      "followups": [
+        "What positive evidence could support a smaller allowance?",
+        "Why can't Bear carry the loss back to earlier years?",
+        "What sources of taxable income support realizing the asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00593.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the deferred tax asset for the carryforward.** $400,000 × 21% = $84,000.\n2. **Find the part not expected to be realized.** $400,000 - $250,000 = $150,000 of the loss is more likely than not to go unused.\n3. **Measure the valuation allowance.** $150,000 × 21% = $31,500.\n4. **Net them.** $84,000 - $31,500 = $52,500, the net deferred tax asset.\n5. **Identify the benefit.** Bear has no current tax in a loss year, so the whole income tax benefit is the change in the net deferred tax asset: $52,500.\n\nQuick check on the exam: the benefit equals the usable loss times the rate, $250,000 × 21% = $52,500.",
+      "followups": [
+        "What if Bear expected to use only $100,000 of the loss?",
+        "What journal entry records the benefit and the allowance?",
+        "How would Year 2 income of $300,000 be taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00593.mcq-explain-choices": 1,
+    "MCQ-FAR-00593.mcq-concept": 1,
+    "MCQ-FAR-00593.mcq-steps": 1
+  }
+}

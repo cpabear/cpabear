@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00344",
+  "hash": "b96b81cb121e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00344.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is high turnover among Panda's warehouse employees. All four choices are unfavorable, so the question turns on SWOT's other dimension: whether each factor comes from inside Panda or from its environment.\n\n**A recession that is reducing demand across the industry.** A recession is unfavorable, but it comes from the economy around Panda, not from Panda itself. External and unfavorable makes it a threat.\n\n**A competitor's new line of lower-priced products.** A competitor's action is outside Panda. It is external and unfavorable, a threat.\n\n**Proposed tariffs on the raw materials Panda imports.** Governments set tariffs, so they are part of Panda's environment. However directly they would raise Panda's costs, they are an external threat.\n\n**High turnover among Panda's warehouse employees.** This is the answer. Turnover is a condition inside Panda, in its own workforce, and it works against Panda. Internal and unfavorable makes it a weakness. The chapter lists high employee turnover as a standard example of a weakness.",
+      "followups": [
+        "What would count as one of Panda's strengths?",
+        "How would Panda turn these factors into strategies?",
+        "What makes changing customer preferences a threat?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00344.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a SWOT analysis sorts factors. SWOT stands for strengths, weaknesses, opportunities, and threats, and the four come from crossing two questions: does the factor describe the entity itself or its environment, and does it help or hurt?\n\n| | Favorable | Unfavorable |\n|---|---|---|\n| **Internal** (the entity itself) | Strengths | Weaknesses |\n| **External** (its environment) | Opportunities | Threats |\n\nThe rule: strengths and weaknesses are internal; opportunities and threats are external. A weakness must be both internal and unfavorable.\n\nApplying it to Panda: all four choices hurt Panda, so each is either a weakness or a threat, and the test is where each one comes from. A recession, a competitor's product line, and proposed tariffs all arise outside Panda, in the economy, the market, and government policy, so they are threats. High turnover among Panda's warehouse employees arises inside Panda, so it is the weakness.\n\nThe chapter's Sloth Security example makes the same split: its small sales team and its dependence on three key engineers are weaknesses, while large defense contractors entering cybersecurity are a threat. See [Worked Example: Sloth Security](/bar/business-analysis-prospective/risk-management#worked-example-sloth-security).",
+      "followups": [
+        "How does a TOWS matrix use these factors?",
+        "What were Sloth Security's strengths and opportunities?",
+        "How should a SWOT conclusion tie to specific factors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00344.mcq-explain-choices": 1,
+    "MCQ-BAR-00344.mcq-concept": 1,
+    "MCQ-BAR-00344.mcq-remember": 1
+  }
+}

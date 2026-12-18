@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01272",
+  "hash": "46800b66e7c7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01272.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to consider the report and seek other evidence, such as the renewed contract. AU-C 315 requires risk assessment procedures that are not biased toward obtaining corroborating evidence or toward excluding contradicting evidence.\n\n**Set the report aside.** This excludes evidence that may be contradictory, the second half of what the requirement forbids. Management disputing a piece of information is not a reason to drop it. Information that contradicts management's view is often the first sign of a risk.\n\n**Ask the CFO to state it in writing.** This leans toward corroboration. A written statement comes from the same source as the original explanation, so it cannot surface anything that contradicts it.\n\n**Consider the report and seek other evidence.** This is the unbiased response. The team keeps the analyst's report, a source outside the entity, in its risk assessment and looks for evidence that could confirm or contradict the CFO: the renewed contract itself and inquiries of Kodiak's sales staff, who deal with the customer directly.\n\n**Consider the report only if substantive tests find misstatements.** This gets the order backward. The risk assessment shapes the substantive tests, so a possible loss of 30% of sales belongs in it now. Waiting also means the tests may never be designed to find the problem.\n\nThe unchanged gross margin says nothing about whether the customer is leaving, so it does not settle the question.",
+      "followups": [
+        "What sources outside the entity can auditors use?",
+        "Why ask people outside the accounting function?",
+        "How does this requirement relate to confirmation bias?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01272.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the requirement that risk assessment procedures be designed without bias.\n\nThe idea: a team that has already decided where the risks are tends to look for information that confirms that picture. Skepticism is an attitude, but the standards also build it into how the auditor gathers information. AU-C 315 requires the auditor to design and perform risk assessment procedures in a manner that is not biased toward obtaining evidence that may be corroborative or toward excluding evidence that may be contradictory.\n\nIn practice, the auditor draws on more than one source, inside and outside the entity, rather than building the risk assessment around management's account of the business. Inquiries of people outside accounting, such as sales staff, and outside sources, such as industry data, analysts' reports, and news coverage, give a picture that management did not prepare.\n\nAt Kodiak, the analyst's report is an outside source that contradicts the CFO. Dropping it would exclude contradictory evidence, and asking the CFO to repeat the explanation in writing would only corroborate. The unbiased response is to weigh the report and look for evidence either way, such as the renewed contract and inquiries of the sales staff.\n\nSee [Risk Assessment Procedures Designed Without Bias](/aud/ethics-professional-responsibilities-and-general-principles/professional-skepticism-and-professional-judgment#risk-assessment-procedures-designed-without-bias) for the requirement and an example.",
+      "followups": [
+        "What if the renewed contract confirms the CFO's account?",
+        "Which standard sets this requirement for nonissuers?",
+        "What risks could losing a major customer create?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01272.mcq-explain-choices": 1,
+    "MCQ-AUD-01272.mcq-concept": 1,
+    "MCQ-AUD-01272.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01626",
+  "hash": "3bef8159d63e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01626.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that a vendor must report the amount owed, not just agree to a stated one. For payables the risk is understatement, so the confirmation is designed to make the vendor produce the amount from its own records, where an unrecorded invoice would show up.\n\n**A vendor must report the amount owed.** This is the answer. A request that states Grizzly's recorded balance and asks the vendor to agree invites a reply without checking. If Grizzly held back an invoice, its recorded balance is too low, and a careless vendor might sign anyway. A blank request makes the vendor look up what Grizzly owes, so an amount above Grizzly's records points to an unrecorded liability. For the 4 vendors with zero recorded balances, a stated request would only ask them to agree that Grizzly owes nothing, which is exactly where a held-back invoice would hide.\n\n**Vendors return blank requests more often.** The opposite is true. A blank request asks the vendor to do more work, so it tends to draw fewer replies. The manager accepts a lower response rate in exchange for more reliable replies. The mistake is assuming the benefit lies in the response rate.\n\n**Tests whether the recorded balances exist.** Existence is the main assertion for receivables, where the risk is overstatement. Payables confirmations address completeness. A vendor with a zero recorded balance has no balance whose existence could be tested, so this cannot be the reason.\n\n**May be mailed by Grizzly instead of the auditor.** The auditor controls every confirmation, sending the request and receiving the reply directly, whatever its form. A request that passed through Grizzly's hands could be altered or held back, which is the very weakness of vendor statements.\n\n| | Stated balance | Blank form |\n|---|---|---|\n| Vendor's task | Agree or disagree | Fill in the amount |\n| Drawback | Vendor may agree without checking | Fewer replies |\n| Usual use | Receivables (existence) | Payables (completeness) |",
+      "followups": [
+        "Why include vendors with zero balances in the sample?",
+        "When is confirming accounts payable most useful?",
+        "Where does the auditor get the list of vendors to confirm?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01626.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The concept is how a payables confirmation is designed, which mirrors a receivables confirmation. For receivables, the worry is that the client recorded too much, so the auditor asks customers about the balances recorded. For payables, the worry is that the client left bills out, so the auditor needs each vendor to say what it is owed from its own records.\n\nThe rule: confirming payables is not required, but when the auditor does it, the request addresses completeness. The auditor selects major and regular vendors, including those with small or zero recorded balances, from a list of all vendors used during the year, and the request usually asks the vendor to fill in the amount owed rather than stating the balance. The auditor sends the requests and receives the replies directly.\n\nApplied to Grizzly: the auditor suspects held-back invoices, so the recorded balances may be too low. A request stating those balances lets a vendor agree without checking, and the understated balance could come back confirmed. A blank request makes each vendor, including the 4 with zero balances, report what Grizzly owes. Any amount above the records points to an unrecorded liability. The trade-off is a lower response rate, because filling in an amount takes more effort.\n\nSee [Confirming Accounts Payable](/aud/auditing-specific-accounts-and-transactions/auditing-payables-and-expenses#confirming-accounts-payable).",
+      "followups": [
+        "Why are payables confirmed less often than receivables?",
+        "What evidence replaces confirmations when payables are not confirmed?",
+        "Why not select vendors from the year-end payables listing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01626.mcq-explain-choices": 1,
+    "MCQ-AUD-01626.mcq-concept": 1
+  }
+}

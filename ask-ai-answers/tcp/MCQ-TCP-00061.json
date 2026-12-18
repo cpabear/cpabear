@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00061",
+  "hash": "d4dca5cfb121",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00061.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,900. Postponing the sale moves the $1,500 gain out of 2026 and also brings MAGI back under $100,000, which restores $400 of car loan interest deduction.\n\n**$1,500.** This counts only the gain that moves to 2027. With the sale, MAGI of $101,200 is over the $100,000 threshold and the deduction shrinks; without it, MAGI is $99,700 and the full $3,000 is deductible. That restored deduction lowers taxable income too.\n\n**$1,700.** This treats the $1,200 over the threshold as one $1,000 step, cutting the deduction by $200. The reduction applies for each $1,000 or part of $1,000, so the extra $200 counts as a second step: $400 in all.\n\n**$1,740.** This reduces the deduction in proportion: 20% × $1,200 = $240, and $1,500 + $240 = $1,740. The phase-out works in whole $200 steps, not as a smooth percentage.\n\n**$1,900.** This is the answer. With the sale, MAGI exceeds $100,000 by $1,200, two steps, so the deduction falls by 2 × $200 = $400, to $2,600. Without the sale, MAGI is $101,200 - $1,500 = $99,700, and the full $3,000 is deductible. Taxable income falls by $1,500 + $400 = $1,900.\n\nBecause the phase-out falls in steps, $1,200 over the line costs as much deduction as $2,000 over it would. A small deferral that crosses a step can save far more than the tax on the income itself.",
+      "followups": [
+        "What if Kai's MAGI were $102,000 with the sale?",
+        "When does the car loan interest deduction end?",
+        "Would selling in December ever be the better move?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00061.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a phase-out that falls in steps rather than smoothly, and how that changes year-end timing.\n\nMost phase-outs shrink a benefit a little for each dollar of income. The car loan interest deduction instead falls by $200 for each $1,000, **or part of $1,000**, of MAGI over the threshold ($100,000 here). So the first dollar into a new $1,000 band costs the whole $200. At the edge of a step, a small amount of income can carry a very high effective rate.\n\n| | Sell in December | Sell in January |\n|---|---:|---:|\n| 2026 MAGI | $101,200 | $99,700 |\n| Over $100,000 | $1,200, two steps | None |\n| Car loan interest deduction | $2,600 | $3,000 |\n\nPostponing the sale lowers 2026 taxable income by the $1,500 gain plus the $400 of deduction it restores, $1,900. The planning point is to look for income that can be moved back across a threshold, because the saving can far exceed the tax on the income itself. The deduction applies only for 2025 through 2028, so this lever lasts only a few more years. See [Timing Income and Deductions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#timing-income-and-deductions).",
+      "followups": [
+        "How do the tips and overtime deductions phase out?",
+        "Is the gain still taxed when Kai sells in 2027?",
+        "Why does a step phase-out create such high effective rates?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00061.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **MAGI with the December sale.** $101,200, which is $1,200 over $100,000.\n2. **Count the steps.** $1,200 is one full $1,000 and part of another: 2 steps.\n3. **Reduce the deduction.** 2 × $200 = $400; $3,000 - $400 = $2,600.\n4. **MAGI without the sale.** $101,200 - $1,500 = $99,700, under the threshold, so the full $3,000 is deductible.\n5. **Change in taxable income.** Income falls by $1,500, and the deduction rises by $3,000 - $2,600 = $400: $1,500 + $400 = $1,900.\n\nAnswer: $1,900.\n\nOn the exam, \"or part of $1,000\" means rounding the excess up to the next whole step. Read the phase-out wording before dividing.",
+      "followups": [
+        "What would the $1,900 save at a 22% rate?",
+        "Does the deferred gain raise Kai's 2027 MAGI instead?",
+        "What if only $1,200 of the gain could be deferred?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00061.mcq-explain-choices": 1,
+    "MCQ-TCP-00061.mcq-concept": 1,
+    "MCQ-TCP-00061.mcq-steps": 1
+  }
+}

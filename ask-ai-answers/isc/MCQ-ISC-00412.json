@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00412",
+  "hash": "058820199afa",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00412.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is sourcing model for IT. The sourcing model describes where the enterprise gets its IT, and Panda gets almost all of its IT from outside: cloud services for accounting, payroll, and customer systems, and a managed service firm for its remaining servers.\n\n**Sourcing model for IT.** This is the answer. COBIT 2019's possible values for the sourcing model are outsourcing, cloud, insourced, or hybrid. Panda's cloud services and its managed service firm are a combination of cloud and outsourcing, so its reliance on providers is a fact about its sourcing model.\n\n**IT implementation methods.** This factor describes how the enterprise builds and changes its IT, with values such as agile, DevOps, traditional, or hybrid. It says nothing about who provides the IT, and the stem says nothing about how Panda builds or changes systems.\n\n**Role of IT.** The role of IT describes how important IT is to running and innovating the business, with values of support, factory, turnaround, or strategic. It does not describe where the IT comes from.\n\n**Technology adoption strategy.** This factor describes how quickly an enterprise takes up new technology, as a first mover, follower, or slow adopter. Panda's habit of adopting new technology only after competitors have proven it is a real fact about this design factor, which is why it is in the stem. But the question asks about Panda's reliance on cloud and managed service providers, not its pace of adoption.",
+      "followups": [
+        "Which adoption value fits Panda's wait-and-see habit?",
+        "How do design factors shape a governance system?",
+        "How many design factors does COBIT list?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00412.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests COBIT 2019's design factors, and in particular four that describe how an enterprise uses IT and are easy to mix up.\n\nThe idea: COBIT does not expect every enterprise to build the same governance system. Design factors are the factors that can influence the design of an enterprise's governance system and position it for success in its use of I&T. COBIT lists 11: enterprise strategy, enterprise goals, risk profile, I&T-related issues, threat landscape, compliance requirements, role of IT, sourcing model for IT, IT implementation methods, technology adoption strategy, and enterprise size.\n\n| Design factor | What it describes | Possible values |\n|---|---|---|\n| Role of IT | How important IT is to running and innovating the business | Support, factory, turnaround, or strategic |\n| **Sourcing model for IT** | Where the enterprise gets its IT | Outsourcing, cloud, insourced, or hybrid |\n| IT implementation methods | How the enterprise builds and changes its IT | Agile, DevOps, traditional, or hybrid |\n| Technology adoption strategy | How quickly it takes up new technology | First mover, follower, or slow adopter |\n\nPanda runs its accounting, payroll, and customer systems as cloud services from outside providers, and a managed service firm runs its remaining servers. Both facts answer \"where does Panda get its IT?\", which is the sourcing model. The stem's other fact, that Panda adopts technology only after competitors have proven it, belongs to a different factor, technology adoption strategy. So the design factor that describes Panda's reliance on providers is the sourcing model for IT. See [Design Factors and Focus Areas](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#design-factors-and-focus-areas).",
+      "followups": [
+        "Which principles refer to design factors?",
+        "What is a focus area in COBIT?",
+        "Which design factor would a switch to agile change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00412.mcq-explain-choices": 1,
+    "MCQ-ISC-00412.mcq-concept": 1,
+    "MCQ-ISC-00412.mcq-remember": 1
+  }
+}

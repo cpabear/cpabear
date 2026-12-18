@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00015",
+  "hash": "d1e21abb4a61",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00015.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. Residual income is operating income minus the minimum required return on average operating assets. The stem gives ratios, so rebuild the dollars first.\n\n**($60,000).** This subtracts the 10% required rate from the 8% operating margin and applies the difference to assets: (8% - 10%) × $3,000,000. The margin is a return on sales, not on assets. The return on assets is margin times turnover, 8% × 2.0 = 16%.\n\n**$180,000.** This is the answer. Sales are 2.0 × $3,000,000 = $6,000,000, so operating income is 8% × $6,000,000 = $480,000. The required return is 10% × $3,000,000 = $300,000. Residual income is $480,000 - $300,000 = $180,000.\n\n**$300,000.** This is the required return itself, the charge for using the division's assets. Residual income is what is left of operating income after that charge.\n\n**$480,000.** This is operating income before the charge. Residual income subtracts the minimum required return on average operating assets.\n\nThe 5% sales growth is there to distract. Residual income uses this year's operating income and assets; last year's sales do not enter.",
+      "followups": [
+        "What if the required rate rose to 12%?",
+        "When would ROI and residual income rank divisions differently?",
+        "How does economic value added differ from residual income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00015.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests residual income, which measures a division's performance in dollars rather than as a rate.\n\nThe idea: a division uses the company's assets, and those assets have a cost. Residual income charges the division a minimum required return on its average operating assets and asks how much operating income is left after that charge. A positive amount means the division earned more than the company requires.\n\nThe rule: Residual income = Operating income - (Minimum required rate × Average operating assets).\n\nThe question gives the drivers of ROI rather than dollars, so work back:\n\n| Step | Western division |\n|---|---:|\n| Sales: 2.0 × $3,000,000 | $6,000,000 |\n| Operating income: 8% × $6,000,000 | $480,000 |\n| Required return: 10% × $3,000,000 | (300,000) |\n| Residual income | $180,000 |\n\nSo the answer is $180,000. The same figure comes from the rates: ROI is 8% × 2.0 = 16%, and the division beats the 10% minimum by 6 points on $3,000,000 of assets, (16% - 10%) × $3,000,000 = $180,000.\n\nResidual income's advantage over ROI is that it rewards any project earning more than the minimum. A project returning 12% would raise this division's residual income, even though it would pull its 16% ROI down. See [Return on Investment and Residual Income](/bar/business-analysis-historical/financial-statement-analysis#return-on-investment-and-residual-income).",
+      "followups": [
+        "Why would a manager judged on ROI reject a 12% project?",
+        "What would residual income be at a 16% required rate?",
+        "Does residual income use operating income before interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00015.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find sales from the turnover.** Asset turnover = sales ÷ average operating assets, so sales = 2.0 × $3,000,000 = $6,000,000.\n2. **Find operating income from the margin.** 8% × $6,000,000 = $480,000.\n3. **Compute the required return.** 10% × $3,000,000 = $300,000.\n4. **Subtract.** $480,000 - $300,000 = $180,000.\n5. **Check with rates.** ROI = 8% × 2.0 = 16%; (16% - 10%) × $3,000,000 = $180,000.\n6. **Leave out the sales growth.** It describes the change from last year, not this year's results.\n\nThe answer is $180,000. A positive amount means the division earned more than Kodiak's 10% minimum.\n\nOn the exam, apply the required rate to assets, never to sales. Comparing it with the operating margin, a return on sales, produces the negative choice.",
+      "followups": [
+        "What is the Western division's ROI?",
+        "How would cutting operating assets change residual income?",
+        "Can residual income be negative when ROI is positive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00015.mcq-explain-choices": 1,
+    "MCQ-BAR-00015.mcq-concept": 1,
+    "MCQ-BAR-00015.mcq-steps": 1
+  }
+}

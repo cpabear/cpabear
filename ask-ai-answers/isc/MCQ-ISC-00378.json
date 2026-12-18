@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00378",
+  "hash": "c7ca2366860f",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00378.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the Commission within 72 hours, and the patients without undue delay. Grizzly Health is the controller for the Irish patients' data, and a breach that puts them at high risk triggers both GDPR notices.\n\n**The patients within 60 days of discovery, and the Commission at the same time.** This is HIPAA's pattern for a breach affecting 500 or more people: individuals within 60 days, with HHS notified at the same time. The GDPR sets its own deadlines, and neither one is 60 days.\n\n**The Commission within 72 hours, and no notice to the patients.** The 72-hour notice to the supervisory authority is right, but it is only half the duty. When a breach is likely to result in a high risk to individuals, the controller must also tell them. Exposed diagnoses put these patients at high risk.\n\n**The Commission within 72 hours, and the patients without undue delay.** This is the answer. A controller notifies the supervisory authority within 72 hours of becoming aware of a personal data breach, unless the breach is unlikely to result in a risk to individuals. Grizzly Health confirmed the breach at 2:00 p.m. on Tuesday, so the Data Protection Commission must hear by 2:00 p.m. on Friday. Because the risk is high, the patients must be told without undue delay.\n\n**The Commission within 72 hours, and the patients within 60 days.** Sixty days is HIPAA's outer limit for notifying individuals. The GDPR gives data subjects at high risk no fixed window; it requires notice without undue delay.\n\nTwo facts point elsewhere. Having no establishment in the EU does not take Grizzly Health outside the GDPR, because it offers its telehealth service to people in Ireland. And billing insurers electronically makes it a HIPAA covered entity, so HIPAA's breach notices apply separately, but they do not replace either GDPR notice.",
+      "followups": [
+        "Does Grizzly Health need an EU representative?",
+        "What if the records had been encrypted?",
+        "What would Ursa Cloud owe if it found the breach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00378.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests two GDPR rules together: whom the GDPR reaches, and what a controller must do after a personal data breach.\n\n**Scope.** The GDPR applies to an organization established in the EU, and also to one outside the EU that offers goods or services to people who are in the EU or monitors their behavior there. Grizzly Health has no EU office, but it markets telehealth consultations to patients in Ireland, so the GDPR covers their data, and Grizzly Health, which decides why and how that data is processed, is the controller.\n\n**Breach notification.** The GDPR assigns the duties by role and by risk:\n\n| Who | Notifies | When |\n|---|---|---|\n| Controller | The supervisory authority | Within 72 hours of becoming aware, unless the breach is unlikely to result in a risk to individuals |\n| Controller | The affected individuals | Without undue delay, when the risk to them is high |\n| Processor | The controller | Without undue delay |\n\n**Applied here.** Grizzly Health became aware at 2:00 p.m. on Tuesday, so its notice to Ireland's Data Protection Commission is due by 2:00 p.m. on Friday. An attacker read unencrypted diagnoses, which puts the 60 patients at high risk, so Grizzly Health must also tell them without undue delay. HIPAA's clock, notice to individuals within 60 days of discovery, runs separately because Grizzly Health is a covered entity, but it does not stand in for the GDPR's.\n\nThat is why the answer is the Commission within 72 hours and the patients without undue delay. The chapter follows the same hospital through a larger breach in [One Organization Under All Three](/isc/regulations-standards-and-frameworks/#one-organization-under-all-three).",
+      "followups": [
+        "What if the breach were unlikely to risk the patients?",
+        "How does HIPAA's media notice threshold work here?",
+        "Does the GDPR's 72 hours ever change to 96?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00378.mcq-explain-choices": 2,
+    "MCQ-ISC-00378.mcq-concept": 2,
+    "MCQ-ISC-00378.mcq-remember": 2
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01010",
+  "hash": "6e8f3e874a43",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01010.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is as no mitigation, because the review is too imprecise to catch a material misstatement. A compensating control reduces the severity of a deficiency only if it operates at a level of precision that would prevent or detect a misstatement that could be material.\n\n**As no mitigation, because it is too imprecise.** This is the answer. The CFO investigates only variances above $3 million, while materiality is $1 million. The threshold is $3,000,000 ÷ $1,000,000 = 3 times materiality, so a misstatement of purchases of $1 million, or even $2.9 million, could slip under it and never be investigated. The review cannot stand in for the missing three-way match.\n\n**As full mitigation, because a review by a senior officer always compensates.** Who performs a review does not decide whether it compensates. A CFO's review that looks only at large variances is no more precise than anyone else's.\n\n**As full mitigation, because the review was performed every month.** A control can operate faithfully every month and still be too coarse. Frequency does not make up for a threshold three times materiality.\n\n**As no mitigation, because only automated controls can compensate for manual ones.** This reaches the right conclusion for the wrong reason. Manual controls can compensate for other controls. The CFO's review fails because of its precision, not because a person performs it.\n\nWith no compensating control, the auditor evaluates the missing three-way match on its own likelihood and magnitude.",
+      "followups": [
+        "What threshold would make the CFO's review a compensating control?",
+        "How does the auditor judge the likelihood of a misstatement here?",
+        "Is a missing three-way match always a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01010.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a compensating control reduces the severity of a control deficiency.\n\nThe idea is that one control can cover for another, but only if it would actually catch what the failed control lets through. If the failed control could let a material misstatement in, the backup must be fine enough to catch a misstatement of that size.\n\nThe rule in AS 2201: the auditor considers compensating controls in evaluating whether a deficiency is a material weakness, but a compensating control has a mitigating effect only if it operates at a level of **precision** that would prevent or detect a misstatement that could be material. Who performs it, how often, and whether it is manual or automated do not substitute for precision.\n\nAt Grizzly, the three-way match of purchase orders, receiving reports, and vendor invoices was not performed for most of the year, so purchases could be misstated. The CFO's monthly review compares total operating expenses with budget and investigates only variances above $3 million. With materiality of $1 million, a material misstatement of purchases could sit well inside that threshold and never be investigated. The review is too imprecise, so it gives no mitigation, and the auditor judges the deficiency without it.\n\nThe chapter's Polar Inc. example in [Likelihood, Magnitude, and Compensating Controls](/aud/completing-the-audit-and-reporting/reporting-on-internal-control#likelihood-magnitude-and-compensating-controls) makes the same point with a $2 million threshold and $500,000 of materiality.",
+      "followups": [
+        "What makes a review control precise?",
+        "Do prudent officials factor into the severity judgment?",
+        "Would a $500,000 threshold have compensated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01010.mcq-explain-choices": 1,
+    "MCQ-AUD-01010.mcq-concept": 1,
+    "MCQ-AUD-01010.mcq-remember": 1
+  }
+}

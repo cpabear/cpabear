@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00138",
+  "hash": "41cb292f55a0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00138.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. At death, suspended passive losses are deductible on the final return only to the extent they exceed the step-up in basis: $50,000 - ($180,000 - $150,000) = $20,000.\n\n**$0.** This treats death like a gift, where the suspended losses are added to the basis of the interest and never deducted. At death, the losses in excess of the step-up are deductible.\n\n**$20,000.** This is the answer. The heir's basis steps up to the $180,000 fair market value, $30,000 above Morgan's $150,000 basis. That $30,000 of the losses is never deducted, and the other $50,000 - $30,000 = $20,000 is deductible on Morgan's final return against any type of income.\n\n**$30,000.** This is the step-up in basis, the part of the losses that is lost, not the part that is deductible.\n\n**$50,000.** This treats death as a fully taxable sale that releases every suspended loss. The heir's stepped-up basis already gives the benefit of $30,000 of them, so only the excess is deductible.\n\nBecause Morgan had no passive income in 2026, nothing absorbs the losses before the death rule applies.",
+      "followups": [
+        "What if the interest were worth $140,000 at death?",
+        "How would a gift of the interest differ?",
+        "Who gets the benefit of the $30,000 that is lost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00138.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to suspended passive losses when the owner dies.\n\nIn plain English, death is not a sale, but it does end the owner's investment, so the Code frees the losses, with an adjustment. The heir receives the interest with a basis stepped up to fair market value. That step-up is itself a tax benefit, a smaller gain or a larger loss when the heir sells, so the Code does not let the same dollars be deducted on the decedent's return too.\n\nThe rule: suspended losses are deductible on the decedent's final return only to the extent they exceed the step-up in basis.\n\n| Morgan | Amount |\n|---|---:|\n| Fair market value at death, the heir's basis | $180,000 |\n| Morgan's adjusted basis | 150,000 |\n| Step-up | $30,000 |\n| Suspended losses | $50,000 |\n| Less the step-up | (30,000) |\n| Deductible on the final return | $20,000 |\n\nCompare the other dispositions in the chapter: a fully taxable sale to an unrelated party releases everything, a gift adds the losses to the donee's basis and no one deducts them, and death falls in between. See [Disposition of a Passive Activity](/tcp/passive-activity-and-at-risk-loss-limitations/#disposition-of-a-passive-activity).",
+      "followups": [
+        "Against what income is the $20,000 deductible?",
+        "How does an installment sale release suspended losses?",
+        "What if Morgan had sold the interest just before death?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00138.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check for passive income first.** Morgan had none in 2026, so nothing absorbs the $50,000 before the rule for death applies.\n2. **Compute the step-up.** Fair market value at death $180,000 - Morgan's basis $150,000 = $30,000.\n3. **Compare with the suspended losses.** $50,000 exceeds the $30,000 step-up.\n4. **Compute the deductible part.** $50,000 - $30,000 = $20,000, deductible on Morgan's final return against any type of income.\n5. **Note what is lost.** The other $30,000 is never deducted; the heir's higher basis carries its benefit.\n\nAnswer: $20,000.\n\nOn the exam, keep the two directions apart: at death the step-up is subtracted from the losses, while on a gift the losses are added to basis.",
+      "followups": [
+        "What is the heir's basis in the interest?",
+        "What if the step-up were larger than the losses?",
+        "Would 2026 passive income have changed the result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00138.mcq-explain-choices": 1,
+    "MCQ-TCP-00138.mcq-concept": 1,
+    "MCQ-TCP-00138.mcq-steps": 1
+  }
+}

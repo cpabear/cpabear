@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01567",
+  "hash": "85bba340e59f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01567.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to count each unapproved invoice as one deviation, regardless of its amount. Attribute sampling judges each item yes or no and measures how often the control failed, not how many dollars were involved.\n\n**Count only the $48,000 invoice.** This treats the $1,200 invoice as too small to matter. But a test of controls asks whether the control was performed, and it was not performed on either invoice. A control that is skipped on small invoices is still a control that fails, and the auditor needs to know how often that happens.\n\n**Count each as one deviation.** This is the answer. Each item in the sample either was approved or was not. Both invoices were paid without approval, so the sample has 2 deviations, a sample deviation rate of 2 ÷ 60 = 3.3%. That rate leads to an upper deviation rate, which the auditor compares with the 6% tolerable rate.\n\n**Weight each deviation by its dollar amount.** Weighting items by dollars is how methods that measure misstatement work, such as probability-proportional-to-size sampling in a test of details. A test of controls measures a rate, so a deviation on a $1,200 invoice counts the same as one on a $48,000 invoice.\n\n**Project their $49,200 total to Bear's invoices.** Projecting a dollar amount to the population is how variables sampling evaluates a test of details. An unapproved invoice is not necessarily misstated at all: the deviation says the control did not operate, not that the amount is wrong.\n\nThe $36,000,000 of invoices and the dollar amounts of the two invoices do not enter the evaluation. Whether either payment was misstated is a question for substantive procedures.",
+      "followups": [
+        "What makes one deviation more serious than another?",
+        "When is variables sampling used instead of attribute sampling?",
+        "How would a missing invoice be treated in this sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01567.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what attribute sampling measures.\n\nThe idea: a test of controls asks whether a control worked, not whether an amount is right. So each item the auditor examines gets a yes or no answer: was the control performed as prescribed? The result is a count of failures, turned into a rate.\n\nThe rule: in an attribute sample, each item is evaluated on a yes/no basis, and the auditor cares about the rate of deviations, not the dollar amount of any misstatement that resulted. That is why attribute sampling is the method for tests of controls, while variables sampling, which measures dollars, is the method for tests of details. The auditor defines the deviation before testing, here an invoice paid without the required approval, and every item that meets the definition counts once.\n\nApplied to Bear: both the $1,200 invoice and the $48,000 invoice lack approval, so each is one deviation. The sample deviation rate is 2 ÷ 60 = 3.3%. The auditor then finds the upper deviation rate at its confidence level and compares it with the 6% tolerable rate. The dollar amounts, including the $36,000,000 of total invoices, play no part. Whether the payments themselves were misstated is a separate question, answered by substantive procedures.\n\nSee [How Attribute Sampling Works](/aud/audit-sampling/sampling-for-tests-of-controls#how-attribute-sampling-works).",
+      "followups": [
+        "What are the steps of an attribute sampling plan?",
+        "Why are automated controls rarely tested with a sample?",
+        "How is segregation of duties tested without sampling?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01567.mcq-explain-choices": 1,
+    "MCQ-AUD-01567.mcq-concept": 1
+  }
+}

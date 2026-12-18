@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00502",
+  "hash": "13346802ffd2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00502.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 8%. Four of the 50 invoices lack evidence of credit approval: 4 ÷ 50 = 8%. In a dual-purpose test, the control deviations and the monetary misstatements are evaluated separately, so the pricing errors do not enter the deviation rate.\n\n**4%.** This counts the two pricing errors instead of the missing approvals: 2 ÷ 50 = 4%. A wrong price is a monetary misstatement found by the test of details. The control being tested is credit approval before shipment, and its deviations are the invoices without approval.\n\n**8%.** This is the answer. The deviation rate counts the invoices where the control was not performed: 4 ÷ 50 = 8%. One of the four was also mispriced, but that does not change the control test; it was a deviation either way. The auditor compares 8% with the tolerable rate.\n\n**10%.** This counts every invoice with any exception: the 4 without approval plus the approved invoice billed at the wrong price, 5 ÷ 50 = 10%. That approved invoice passed the control test. Its pricing error is a misstatement, not a control deviation.\n\n**12%.** This adds the 4 missing approvals and the 2 pricing errors, 6 ÷ 50 = 12%. It mixes the two tests and counts the one invoice that had both problems twice.",
+      "followups": [
+        "How are the two pricing errors evaluated?",
+        "What if 8% exceeds the tolerable rate?",
+        "Why must a dual-purpose sample be large enough for both tests?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00502.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the results of a dual-purpose test are evaluated.\n\nA **dual-purpose test** uses one sample of transactions for two tests at once: a test of controls and a substantive test of details. At Panda, each of the 50 invoices is inspected for credit approval before shipment (the control) and agreed to the shipping document and customer order (the details). It saves work, but two rules apply:\n\n1. The sample must be large enough for both objectives.\n2. The results are evaluated separately. A missing approval is a control deviation; a wrong price is a monetary misstatement. One can occur without the other, and they have different consequences.\n\nSorting Panda's exceptions shows the separation:\n\n| Invoices | Control test | Test of details |\n|---|---|---|\n| 3 without approval, priced correctly | Deviation | No misstatement |\n| 1 without approval, mispriced | Deviation | Misstatement |\n| 1 approved, mispriced | No deviation | Misstatement |\n| Totals | 4 deviations | 2 misstatements |\n\nThe deviation rate is 4 ÷ 50 = 8%, which the auditor compares with the tolerable rate. The two pricing errors go to the evaluation of misstatements. And if the control test shows too many deviations, the auditor also reconsiders whether the planned substantive testing is still enough. See [Dual-Purpose Tests](/aud/audit-evidence-and-procedures/tests-of-controls#dual-purpose-tests).",
+      "followups": [
+        "Can a control work while the amount is still wrong?",
+        "Why not use two separate samples instead?",
+        "What might explain the four missing approvals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00502.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Name the two tests.** The control test asks whether a supervisor approved credit before shipment. The test of details asks whether the invoice amount agrees to the shipping document and customer order.\n2. **Find the control deviations.** Four invoices lack evidence of credit approval. Each is a deviation.\n3. **Set aside the pricing errors.** Two invoices were billed at the wrong price. Those are misstatements for the test of details. One of them is already among the four deviations, and the other was approved, so neither adds a deviation.\n4. **Compute the rate.** 4 ÷ 50 = 8%.\n5. **Know what comes next.** The auditor compares 8% with the tolerable rate for the control and evaluates the two pricing errors separately as misstatements.\n\nThe sample deviation rate is 8%.\n\nOn the exam, sort every exception in a dual-purpose question by asking one thing: was the control skipped, or was the amount wrong? Only the first counts toward the deviation rate.",
+      "followups": [
+        "What if two more invoices lacked approval but were priced correctly?",
+        "Does the approved but mispriced invoice reflect on the control?",
+        "What if the sample had been 40 invoices instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00502.mcq-explain-choices": 1,
+    "MCQ-AUD-00502.mcq-concept": 1,
+    "MCQ-AUD-00502.mcq-steps": 1
+  }
+}

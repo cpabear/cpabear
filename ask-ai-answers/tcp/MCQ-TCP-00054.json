@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00054",
+  "hash": "b7de0707ffad",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00054.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $29,000. Property worth less than its basis is deductible only at FMV, and the 0.5% floor, figured on AGI, comes off.\n\n**$29,000.** This is the answer. The stock is worth $30,000, less than its $45,000 basis, so the deduction is measured at FMV, $30,000. The floor is 0.5% × $200,000 = $1,000, so $30,000 - $1,000 = $29,000. The $15,000 built-in loss is never deducted.\n\n**$29,850.** This figures the floor on the gift: 0.5% × $30,000 = $150, and $30,000 - $150 = $29,850. The floor is 0.5% of the contribution base, which is generally AGI.\n\n**$30,000.** This measures the gift correctly but leaves out the 0.5% floor. Starting in 2026, itemized gifts are deductible only to the extent they exceed 0.5% of the contribution base.\n\n**$44,000.** This deducts the stock at its $45,000 basis, less $1,000. Property worth less than its basis is deductible only at FMV; a holding period of 4 years does not change that.\n\nTaylor had a better plan available: sell the stock, take the $15,000 capital loss, and give the $30,000 of cash. That gives the same $29,000 deduction plus a loss to use against other gains.",
+      "followups": [
+        "How could Taylor use the $15,000 capital loss?",
+        "Which AGI limit applies if Taylor gives cash instead?",
+        "What if the stock were worth $50,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00054.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests gifts of loss property, the mirror image of the chapter's advice to give appreciated stock.\n\nThe idea: a charitable deduction for property cannot exceed what the property is worth. Appreciated long-term property is deductible at its full value, which makes it the best thing to give. Property worth less than its basis is deductible only at that lower value, and the donor's built-in loss disappears, because the donor never sells it.\n\nThe chapter's two planning rules:\n\n- **Give appreciated long-term property.** The donor deducts full FMV and never pays tax on the appreciation.\n- **Sell loss property, then give the cash.** The donor deducts both the loss and the cash gift.\n\n| Taylor's options | Charitable deduction | Capital loss |\n|---|---|---|\n| Give the stock | $30,000 - $1,000 floor = $29,000 | None |\n| Sell it, then give $30,000 cash | $30,000 - $1,000 floor = $29,000 | $15,000 |\n\nThe floor is 0.5% × $200,000 = $1,000 under either plan, so it does not change the choice. Taylor gave the stock, so the deduction is $29,000 and the $15,000 loss is gone for good. See [Charitable Contributions of Noncash Property](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#charitable-contributions-of-noncash-property).",
+      "followups": [
+        "What if Taylor had held the stock only 6 months?",
+        "Is the 0.5% floor figured on all the year's gifts?",
+        "Why should a donor give appreciated stock instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00054.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compare value and basis.** FMV of $30,000 is below the $45,000 basis: loss property.\n2. **Measure the gift.** Loss property is deductible at FMV: $30,000. The $45,000 - $30,000 = $15,000 built-in loss is not deductible.\n3. **Check the AGI limits.** At $200,000 of AGI, a $30,000 gift is well within them.\n4. **Apply the 0.5% floor.** 0.5% × $200,000 = $1,000, and $30,000 - $1,000 = $29,000.\n\nAnswer: $29,000.\n\nBefore you measure a gift of property, compare FMV with basis. If FMV is lower, the deduction is FMV whatever the holding period, and the better plan was to sell first and give the cash.",
+      "followups": [
+        "What if Taylor's AGI were $400,000?",
+        "What if Taylor's gift were smaller than the floor?",
+        "What if Taylor's basis were $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00054.mcq-explain-choices": 1,
+    "MCQ-TCP-00054.mcq-concept": 1,
+    "MCQ-TCP-00054.mcq-steps": 1
+  }
+}

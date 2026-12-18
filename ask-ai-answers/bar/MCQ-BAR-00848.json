@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00848",
+  "hash": "888d3bdcbd82",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00848.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the vehicles and garage of its fleet internal service fund. Internal service funds are proprietary funds of the primary government, and their assets and liabilities are folded into the activities they mainly serve. The other three choices are fiduciary activities, which the government-wide statements never include.\n\n**The vehicles and garage of its fleet internal service fund.** This is the answer. The fleet fund's vehicles and garage are Bear City's own resources, used to serve its own departments. They are reported in the column of the activities the fund mainly serves, usually governmental activities.\n\n**The assets of its employees' pension plan, a fiduciary component unit.** A fiduciary component unit is reported only in the fiduciary fund statements. The plan's assets are held for its members and cannot pay for the city's programs, so they stay out of the government-wide statements.\n\n**Property taxes held in its custodial fund for school districts.** A custodial fund is a fiduciary fund. The taxes belong to the school districts, and Bear City only holds them for those districts, so they are not in the government-wide statements.\n\n**The school districts' share of its trust investment pool.** The external portion of an investment pool held in trust is reported in an investment trust fund, a fiduciary fund, so it too is left out.",
+      "followups": [
+        "Which column holds the fleet fund's assets?",
+        "How are amounts owed to a custodial fund reported?",
+        "Are discretely presented component units included?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00848.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the scope of the government-wide statements: what is in them and what is always left out.\n\nThe idea: the government-wide statements show what the government has to carry out its own programs. Anything it holds for someone else, such as pension plan members, other governments, or outside investors, is excluded, however closely the government manages it.\n\n| Activity | In the government-wide statements? |\n|---|---|\n| Governmental funds (general, special revenue, debt service, capital projects, permanent) | Yes, as governmental activities |\n| Enterprise funds | Yes, as business-type activities |\n| Internal service funds | Yes, folded into the activities they mainly serve |\n| Discretely presented component units | Yes, in their own columns |\n| Fiduciary funds (pension trust, investment trust, private-purpose trust, custodial) and fiduciary component units | No, never |\n\nThe fleet internal service fund is one of Bear City's proprietary funds, and its vehicles and garage serve the city's own departments, so they are included. The pension plan's assets, the custodial fund's taxes, and the school districts' share of the investment pool all belong to others, so they are reported only in the fiduciary fund statements. See [Activities Reported](/bar/governmental-financial-statements/government-wide-financial-statements#activities-reported).",
+      "followups": [
+        "What if the fleet fund mainly served enterprise funds?",
+        "Why are component units shown apart from the primary government?",
+        "Are the fleet fund's internal billings eliminated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00848.mcq-explain-choices": 1,
+    "MCQ-BAR-00848.mcq-concept": 1,
+    "MCQ-BAR-00848.mcq-remember": 1
+  }
+}

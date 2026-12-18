@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01094",
+  "hash": "9534d5ef8cc9",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01094.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,400. When rates are about to fall, prepaying expenses in December moves their deduction into the higher-rate year, but only prepayments that qualify for the 12-month rule move; the rest are capitalized and deducted over their coverage either way.\n\n**$2,400.** This is the answer. Paid December 15, 2026, the property premium covers January 1 through December 31, 2027, which ends within 12 months after the coverage begins and by the end of 2027, the year after payment. It is deducted in 2026 at 21% instead of in 2027 at 15%: 6% × $40,000 = $2,400.\n\n**$4,200.** This also moves the $30,000 liability premium into 2026. Its coverage runs to March 31, 2028, past the end of the year after payment, so a December payment is capitalized and deducted in 2027 and 2028 at 15%, the same rate as a January payment.\n\n**$5,640.** This moves all $94,000 into 2026. Besides the liability policy, the umbrella policy covers 18 months, more than 12, so it is capitalized whenever it is paid and deducted over 2027 and 2028.\n\n**$8,400.** This is 21% × $40,000, the whole tax value of the property deduction in 2026. Paying in January would still give a deduction in 2027, worth 15%, so prepaying gains only the 6-point difference.\n\n| Premium | Paid December 2026 | Paid January 2027 | Saving |\n|---|---|---|---|\n| Property | 2026, at 21% | 2027, at 15% | $2,400 |\n| Liability | 2027 and 2028, at 15% | 2027, at 15% | $0 |\n| Umbrella | 2027 and 2028, at 15% | 2027 and 2028, at 15% | $0 |",
+      "followups": [
+        "What if the rate were rising instead of falling?",
+        "Would a two-year property policy qualify for the rule?",
+        "Why must an accrual-method payment meet economic performance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01094.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the 12-month rule for prepaid expenses, used with the basic timing rule. The idea: a business can sometimes deduct next year's expenses this year by paying them in December, but only if the benefit is short and close at hand.\n\nThe rule (Reg. §1.263(a)-4(f)): a payment need not be capitalized if the right or benefit does not extend beyond the earlier of 12 months after the benefit begins or the end of the tax year after the year of payment. A payment that fails either limit is capitalized and deducted over the period it covers. An accrual-method payer must also meet economic performance, which insurance meets when paid. With rates about to fall, qualifying prepayments belong in December, so they are deducted at the higher rate.\n\nApplied to Panda: the property policy, paid December 15, 2026, runs through December 31, 2027, so it qualifies and moves its $40,000 deduction from a 15% year to a 21% year, saving $2,400. The liability policy runs into 2028 and the umbrella policy covers 18 months, so prepaying either one only capitalizes it, with deductions in 2027 and 2028 at 15%, the same result as paying in January.\n\nSee [Prepaid Expenses and the 12-Month Rule](/tcp/entity-tax-planning/tax-planning-for-c-corporations#prepaid-expenses-and-the-12-month-rule).",
+      "followups": [
+        "What if the property policy began February 1, 2027?",
+        "How is a capitalized premium deducted over its coverage?",
+        "When should a corporation delay paying expenses instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01094.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the limit for a December 15, 2026, payment.** The benefit must end by the earlier of 12 months after it begins or December 31, 2027.\n2. **Test each policy.** Property: ends December 31, 2027, so it qualifies. Liability: ends March 31, 2028, so it fails. Umbrella: 18 months, so it fails.\n3. **Find what moves.** Only the property premium moves from a 2027 deduction to a 2026 deduction. The other two are deducted in 2027 and 2028 at 15% whether paid in December or in January.\n4. **Compute the saving.** (21% - 15%) × $40,000 = 6% × $40,000 = $2,400.\n\nThe answer is $2,400. On the exam, test each prepayment against both limits before applying any rate difference.",
+      "followups": [
+        "How much of the umbrella premium is deducted in 2027?",
+        "When would a January payment of the liability premium be deducted?",
+        "Would a policy starting March 1, 2027, qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01094.mcq-explain-choices": 1,
+    "MCQ-TCP-01094.mcq-concept": 1,
+    "MCQ-TCP-01094.mcq-steps": 1
+  }
+}

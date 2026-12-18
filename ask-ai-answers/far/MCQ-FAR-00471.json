@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00471",
+  "hash": "179e7d9feef7",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00471.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $605,000. Start from the reported balance, add the prior period adjustment net of tax, then add net income and subtract dividends. The appropriation does not change the total.\n\n**$555,000.** This subtracts the $50,000 appropriation: $605,000 - $50,000 = $555,000. An appropriation restricts part of retained earnings for a purpose, but appropriated retained earnings is still part of total retained earnings. $555,000 is only the unappropriated part.\n\n**$590,000.** This omits the prior period adjustment: $500,000 + $120,000 - $30,000 = $590,000. Recording Year 2 depreciation twice understated Year 2 income, so correcting it increases beginning retained earnings.\n\n**$605,000.** This is the answer. The correction is $20,000 less 25% tax: $20,000 × 75% = $15,000. Then $500,000 + $15,000 + $120,000 - $30,000 = $605,000.\n\n**$610,000.** This adds the correction before tax: $500,000 + $20,000 + $120,000 - $30,000 = $610,000. Kodiak made the same error on its tax return, so correcting it also means $20,000 × 25% = $5,000 of additional Year 2 tax, and retained earnings rises by only $15,000.\n\n| Kodiak Corp. retained earnings, Year 3 | Amount |\n|---|---:|\n| Balance, January 1, as originally reported | $500,000 |\n| Correction of Year 2 depreciation error, net of $5,000 tax | 15,000 |\n| Balance, January 1, as adjusted | 515,000 |\n| Net income | 120,000 |\n| Cash dividends declared | (30,000) |\n| **Balance, December 31** | **$605,000** |",
+      "followups": [
+        "How is the $50,000 appropriation shown in the balance sheet?",
+        "Why is the correction an increase, not a decrease?",
+        "What entry records the correction of this error?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00471.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the retained earnings rollforward, with two items that are easy to mishandle: a prior period adjustment and an appropriation.\n\nThe rollforward is:\n\n$$\\text{Ending RE} = \\text{Beginning RE} + \\text{Net income} - \\text{Dividends declared} \\pm \\text{Prior period adjustments}$$\n\n**Prior period adjustment.** An error in previously issued statements is corrected, net of tax, in beginning retained earnings, not in current income. Kodiak recorded Year 2 depreciation twice, so Year 2 expense was $20,000 too high and income too low. Because the tax return had the same error, Kodiak also owes $20,000 × 25% = $5,000 more tax. Beginning retained earnings rises by $20,000 - $5,000 = $15,000:\n\n```journal\nDr. Accumulated Depreciation[ca] 20,000\nCr. Income Taxes Payable[l] 5,000\nCr. Retained Earnings[e] 15,000\n```\n\n**Appropriation.** A board may appropriate (restrict) part of retained earnings, here for a plant expansion. It sets aside no cash and is only a reclassification within retained earnings that tells readers those earnings are not available for dividends. Total retained earnings does not change.\n\nSo: $500,000 + $15,000 = $515,000 adjusted, plus $120,000 of net income, less $30,000 of dividends, is $605,000. Of that, $50,000 is appropriated and $555,000 unappropriated. See [Appropriations](/far/equity/stockholders-equity#appropriations).",
+      "followups": [
+        "Does an appropriation set aside cash for the expansion?",
+        "What if the tax return had deducted depreciation correctly?",
+        "Why do loan covenants lead to appropriations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00471.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the reported balance.** January 1, Year 3: $500,000.\n2. **Find the direction of the error.** Depreciation was recorded twice, so Year 2 expense was overstated and income understated by $20,000. The correction increases retained earnings.\n3. **Take out the tax.** The tax return had the same error, so Kodiak owes $20,000 × 25% = $5,000 more tax. Net correction: $20,000 - $5,000 = $15,000.\n4. **Adjust the beginning balance.** $500,000 + $15,000 = $515,000.\n5. **Add net income.** $515,000 + $120,000 = $635,000.\n6. **Subtract dividends declared.** $635,000 - $30,000 = $605,000.\n7. **Handle the appropriation.** It splits the total, $50,000 appropriated and $555,000 unappropriated, but does not reduce it.\n\nTotal retained earnings is $605,000.\n\nOn the exam, decide the direction of an error before its amount: overstated expense means understated past income, so the correction adds to retained earnings.",
+      "followups": [
+        "What if the error had understated Year 2 depreciation?",
+        "Is Year 3 net income affected by the correction?",
+        "How much is unappropriated at December 31, Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00471.mcq-explain-choices": 1,
+    "MCQ-FAR-00471.mcq-concept": 1,
+    "MCQ-FAR-00471.mcq-steps": 1
+  }
+}

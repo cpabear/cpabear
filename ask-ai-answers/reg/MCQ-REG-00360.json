@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00360",
+  "hash": "c06622f86576",
+  "answers": [
+    {
+      "id": "MCQ-REG-00360.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $17,000. Nonresidential real property uses the mid-month convention in the year of disposition, just as in the year it is placed in service, so the warehouse is treated as sold in the middle of September. A full year is $936,000 ÷ 39 = $24,000, and January through August plus half of September is 8.5 months: $24,000 × 8.5/12 = $17,000.\n\n**$12,000.** This applies the half-year convention: $24,000 × ½. Real property uses the mid-month convention in the year of sale.\n\n**$17,000.** This is the answer: eight full months before the month of sale, plus half of September, over 12.\n\n**$18,000.** This counts all of September, 9 months: $24,000 × 9/12. Under the mid-month convention, the month of sale counts as half a month.\n\n**$24,000.** This is a full year's depreciation. A building sold in September gets depreciation only through the middle of that month.\n\nThe 2015 placed-in-service date shows only that the building is well within its 39-year recovery period; it does not change the 2026 computation.",
+      "followups": [
+        "What if the warehouse were residential rental property?",
+        "How does this depreciation affect the gain on the sale?",
+        "What if Polar had sold it on September 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00360.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the mid-month convention in the year a building is sold.\n\nIn plain English, a building is treated as if it comes and goes at the middle of the month: it goes into service mid-month and comes out mid-month. So in the year of sale, it gets the full months before the month of sale, plus half of the month of sale.\n\nThe rule: residential rental and nonresidential real property use the mid-month convention both in the year placed in service and in the year of disposition. The year-of-sale deduction is a full year's straight-line amount × (full months before the month of sale + 0.5) ÷ 12.\n\n| Polar's warehouse | Amount |\n|---|---:|\n| Full year: $936,000 ÷ 39 | $24,000 |\n| Months: January through August, plus half of September | 8.5 |\n| 2026 depreciation: $24,000 × 8.5/12 | $17,000 |\n\nThe day within September does not matter; a sale on September 12 and one on September 30 both count September as half a month. A residential rental building sold in September would get the same 8.5 months, over 27.5 years instead of 39. See [Year of Disposition](/reg/property-transactions/how-to-review-a-depreciation-schedule#year-of-disposition).",
+      "followups": [
+        "How many months would a January sale give?",
+        "Does a building ever use the half-year convention?",
+        "Why is the land left out of the depreciable basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00360.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the convention.** A nonresidential building uses the mid-month convention in the year of sale.\n2. **Compute a full year.** $936,000 ÷ 39 = $24,000.\n3. **Count the months.** January through August is 8 full months. September, the month of sale, counts as half: 8 + 0.5 = 8.5 months.\n4. **Compute 2026 depreciation.** $24,000 × 8.5/12 = $17,000.\n\nThe answer is $17,000. On the exam, \"computing depreciation directly rather than from the IRS tables\" is the cue to work it as the full-year amount × months ÷ 12, as here.",
+      "followups": [
+        "What would a sale on March 30 give?",
+        "How would a 27.5-year building's deduction compare?",
+        "How does an asset on the half-year convention differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00360.mcq-explain-choices": 1,
+    "MCQ-REG-00360.mcq-concept": 1,
+    "MCQ-REG-00360.mcq-steps": 1
+  }
+}

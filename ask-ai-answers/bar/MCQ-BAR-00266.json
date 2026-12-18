@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00266",
+  "hash": "fecbbafd0b7f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00266.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $71,574. The regression forecast is 8,000 + 25 × 20 + 4 × 50 = 8,700 units, and at that volume the machine's annual after-tax cash flow is 8,700 × $16 × 75% + $80,000 × 25% = $104,400 + $20,000 = $124,400.\n\n**($4,242).** This discounts only the after-tax labor savings: $104,400 × 3.790787 - $400,000 = ($4,242). It leaves out the $20,000 of tax saved each year by depreciation: 25% of the $400,000 ÷ 5 = $80,000 of annual depreciation.\n\n**$71,574.** This is the answer. $124,400 × 3.790787 = $471,574, and $471,574 - $400,000 = $71,574.\n\n**$130,710.** This uses the sales team's forecast of 10,000 units: 10,000 × $16 × 75% + $20,000 = $140,000, and $140,000 × 3.790787 - $400,000 = $130,710. The question asks for the NPV at the regression forecast of 8,700 units.\n\n**$299,021.** This adds the full $80,000 of depreciation to the after-tax savings: ($104,400 + $80,000) × 3.790787 - $400,000 = $299,021. Depreciation is not a cash flow; only the $20,000 of tax it saves is.\n\nThe forecast starts from last year's 8,000 units because a regression with an intercept reproduces the total of the data it was fitted on, so the intercept of 60 does not enter the change. The gap between $71,574 and $130,710 shows how much the volume forecast matters.",
+      "followups": [
+        "Why doesn't the intercept of 60 enter the forecast?",
+        "How much NPV does each 100 units add?",
+        "Which forecast should Polar trust, and why?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00266.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: forecasting volume with a regression model, and valuing an investment with NPV at that forecast.\n\nThe idea: an NPV is only as good as the volume behind it. In the chapter's integrated case, Bear Co. uses its regression model to test the sales team's forecast, then values automation at the model's number. Polar does the same here.\n\nFirst, the forecast. A regression with an intercept reproduces the total of the data it was fitted on, so next year's total is last year's 8,000 units plus the predicted effect of the changes: 25 × 20 dealers + 4 × 50 (the $50,000 in thousands) = 500 + 200 = 700, for 8,700 units.\n\nSecond, the NPV. Only after-tax cash flows count, and depreciation counts only through the tax it saves:\n\n| Item | Amount |\n|---|---:|\n| Labor savings: 8,700 × $16 × 75% | $104,400 |\n| Depreciation tax shield: $80,000 × 25% | 20,000 |\n| Annual after-tax cash flow | $124,400 |\n| Present value: $124,400 × 3.790787 | $471,574 |\n| Less: investment | (400,000) |\n| NPV | $71,574 |\n\nAt the sales team's 10,000 units, the NPV would be $130,710, so the choice of forecast moves the answer by $59,136. That is why the chapter says to test the forecasting model before relying on the NPV: check the drivers' significance, the range of the data, and whether a coefficient could overstate cause and effect. The answer is $71,574. See [Integrated Case: Bear Co.'s Recommendation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#integrated-case-bear-cos-recommendation).",
+      "followups": [
+        "How does the model reproduce last year's total?",
+        "What would the NPV be at 7,000 units?",
+        "How did Bear Co. use its regression forecast in the integrated case?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00266.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Forecast next year's volume.** Start from last year's actual 8,000 units and add the effect of the changes: 25 × 20 dealers = 500 units, and 4 × 50 (advertising in thousands) = 200 units. Forecast: 8,000 + 500 + 200 = 8,700 units.\n2. **Compute the after-tax labor savings.** 8,700 × $16 = $139,200 before tax, and $139,200 × 75% = $104,400.\n3. **Compute the depreciation tax shield.** $400,000 ÷ 5 = $80,000 of depreciation, and $80,000 × 25% = $20,000.\n4. **Add them.** $104,400 + $20,000 = $124,400 of annual after-tax cash flow.\n5. **Discount.** $124,400 × 3.790787 = $471,574.\n6. **Subtract the investment.** $471,574 - $400,000 = $71,574.\n\nThe answer is $71,574.\n\nOn the exam, a long stem like this one holds two separate problems. Solve the forecast first, then carry only its result into the NPV, and set aside the competing forecast the stem offers.",
+      "followups": [
+        "At what volume would the machine's NPV be zero?",
+        "What if Polar added 10 dealers instead of 20?",
+        "Why is the advertising entered as 50?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00266.mcq-explain-choices": 1,
+    "MCQ-BAR-00266.mcq-concept": 1,
+    "MCQ-BAR-00266.mcq-steps": 1
+  }
+}

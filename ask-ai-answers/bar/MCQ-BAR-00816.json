@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00816",
+  "hash": "4ee1f9a2ba6b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00816.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $41,400,000. The statement of changes in accumulated plan benefits rolls the obligation forward with the items that change the benefits owed: $40,000,000 + $2,400,000 + $2,800,000 + $600,000 - $1,200,000 - $3,200,000 = $41,400,000.\n\n**$41,400,000.** This is the answer. Benefits accumulated, interest, and the plan amendment add $5,800,000. The higher discount rate lowers the present value of future benefits by $1,200,000, and paying $3,200,000 of benefits settles part of the obligation.\n\n**$43,800,000.** This treats the change in the discount rate as a $1,200,000 increase: $41,400,000 + $2,400,000. A higher discount rate lowers the present value of the same future payments, so it decreases the obligation.\n\n**$44,400,000.** This adds the $3,000,000 of employer contributions: $41,400,000 + $3,000,000. Contributions increase net assets available for benefits; they do not change the benefits owed.\n\n**$44,600,000.** This leaves out the $3,200,000 of benefits paid: $41,400,000 + $3,200,000. Paying benefits settles part of the obligation, so it reduces accumulated plan benefits as well as net assets.\n\nThe $4,000,000 of net appreciation is there to distract, like the contributions. Investment returns belong to the statement of changes in net assets available for benefits.",
+      "followups": [
+        "Why does interest increase the obligation each year?",
+        "What if the plan had lowered its discount rate?",
+        "Which changes must the plan show separately when significant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00816.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what goes into the statement of changes in accumulated plan benefits, as opposed to the statement of changes in net assets.\n\nThe idea: a defined benefit plan tracks two balances. Net assets are what the plan has; accumulated plan benefits are what it owes. Each has its own reconciliation, and an item belongs in the one it actually changes.\n\n| Item | Accumulated plan benefits | Net assets |\n|---|---|---|\n| Benefits accumulated | Increase | No effect |\n| Interest due to the decrease in the discount period | Increase | No effect |\n| Plan amendment granting higher benefits | Increase | No effect |\n| Higher discount rate assumption | Decrease | No effect |\n| Benefits paid | Decrease | Decrease |\n| Employer contributions | No effect | Increase |\n| Net appreciation in fair value | No effect | Increase |\n\nTwo items take a moment's thought. Interest increases the obligation because each year brings the payments a year closer, so less discounting applies. A higher discount rate works the other way: discounting the same future payments at a higher rate gives a smaller present value. At a minimum, the effects of plan amendments, changes in the nature of the plan, and changes in actuarial assumptions are shown when significant.\n\nFor Grizzly: $40,000,000 + $2,400,000 + $2,800,000 + $600,000 - $1,200,000 - $3,200,000 = $41,400,000. See [Example: Statement of Changes in Accumulated Plan Benefits](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#example-statement-of-changes-in-accumulated-plan-benefits).",
+      "followups": [
+        "How do the two statements of changes give the funded status?",
+        "Why do benefits paid appear on both statements?",
+        "What counts as a change in the nature of the plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00816.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the obligation at January 1.** $40,000,000.\n2. **Add the increases.** Benefits accumulated $2,400,000 + interest $2,800,000 + plan amendment $600,000 = $5,800,000. Running total: $40,000,000 + $5,800,000 = $45,800,000.\n3. **Give the assumption change its sign.** A higher discount rate lowers the present value of future benefits, so the $1,200,000 is a decrease: $45,800,000 - $1,200,000 = $44,600,000.\n4. **Subtract benefits paid.** $44,600,000 - $3,200,000 = $41,400,000.\n5. **Ignore the net asset items.** Employer contributions ($3,000,000) and net appreciation ($4,000,000) change net assets, not the obligation.\n\nThe answer is $41,400,000.\n\nOn the exam, an assumption change is often given without a sign. Work it out: a higher discount rate decreases the obligation, and a lower one increases it.",
+      "followups": [
+        "Where are the employer contributions reported?",
+        "Does a higher discount rate affect net assets at all?",
+        "What if the amendment had reduced benefits instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00816.mcq-explain-choices": 1,
+    "MCQ-BAR-00816.mcq-concept": 1,
+    "MCQ-BAR-00816.mcq-steps": 1
+  }
+}

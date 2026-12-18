@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00680",
+  "hash": "599ce8cb570a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00680.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $500,000. Pledged shares still belong to Grizzly, so all 10,000 are reported, and listed shares are measured at fair value as of the balance sheet date: 10,000 × $50 = $500,000. The pledge is disclosed.\n\n**$300,000.** This leaves out the 4,000 pledged shares: (10,000 - 4,000) × $50 = $300,000. Pledging shares as collateral for a loan restricts them but does not transfer ownership, so Grizzly still reports them and discloses the pledge.\n\n**$420,000.** This is Grizzly's cost: 10,000 × $42 = $420,000. Equity securities with a readily determinable fair value, such as these listed shares, are measured at fair value, not cost.\n\n**$500,000.** This is the answer: all 10,000 shares at the December 31 closing price of $50.\n\n**$560,000.** This uses the February 15 price: 10,000 × $56 = $560,000. Fair value is measured at the balance sheet date using conditions at that date, and a later price reflects later market conditions, even though it came before the report date.\n\nThe broker's confirmation does two jobs here: it supports existence of the 10,000 shares, and it reveals the pledge that must be disclosed.",
+      "followups": [
+        "Why don't pledged shares come off the balance sheet?",
+        "How does the auditor test the $50 closing price?",
+        "What if Grizzly kept the certificates in its own safe?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00680.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three points from the chapter's investments sections: what a custodian confirmation shows, whether pledged securities stay on the balance sheet, and the date at which fair value is measured.\n\n- **Existence and rights.** Most securities are held by a broker, so the auditor confirms the holdings with the custodian: the description and quantity of each security, and whether any are pledged or restricted. A pledge restricts the shares as collateral, but Grizzly still owns them, so they stay in the balance sheet and the pledge is disclosed.\n- **Measurement.** Listed shares are a Level 1 fair value: the auditor agrees the closing price to an independent source and recalculates quantity times price.\n- **Measurement date.** Fair value is evaluated as of the balance sheet date, using conditions that existed then. A price after year-end reflects later conditions and does not replace the year-end price.\n\nFor Grizzly:\n\n| Item | Amount used | Why |\n|---|---|---|\n| Shares | 10,000 | The 4,000 pledged shares are still Grizzly's |\n| Price | $50 | The December 31 closing price |\n| Reported amount | 10,000 × $50 = $500,000 | Fair value at the balance sheet date |\n\nCost of $42 a share and the February 15 price of $56 are both beside the point. See [Existence, Rights, and Classification](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#existence-rights-and-classification).",
+      "followups": [
+        "What else would a custodian confirmation report?",
+        "Why are listed shares a Level 1 measurement?",
+        "Is a pledge found anywhere besides the confirmation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00680.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the shares.** The broker confirms 10,000 shares. The 4,000 pledged as collateral are still Grizzly's, so all 10,000 count, and the pledge goes in the notes.\n2. **Pick the measurement basis.** Listed equity shares have a readily determinable fair value, so they are measured at fair value, not the $42 cost.\n3. **Pick the date.** Fair value is measured at the balance sheet date, so use the December 31 closing price of $50, not the February 15 price of $56.\n4. **Compute.** 10,000 × $50 = $500,000.\n\nGrizzly reports the shares at $500,000.\n\nOn the exam, a question like this hides one trap in each fact: the pledge (count everything owned), the cost (use fair value), and the later price (use the balance sheet date). Settle each before you multiply.",
+      "followups": [
+        "What if the price had fallen to $44 in February?",
+        "Why is cost not used for these shares?",
+        "Where does the pledge show up in the financial statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00680.mcq-explain-choices": 1,
+    "MCQ-AUD-00680.mcq-concept": 1,
+    "MCQ-AUD-00680.mcq-steps": 1
+  }
+}

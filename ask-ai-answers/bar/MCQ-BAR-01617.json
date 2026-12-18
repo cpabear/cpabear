@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01617",
+  "hash": "a77a8dae75d1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01617.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an operating lease for both Kodiak and Bear. An unrelated insurer's guarantee can make a lease direct financing for the lessor, but only if collection is probable, and it never counts in the five criteria that both parties apply.\n\n**Operating lease; operating lease.** This is the answer. No criterion is met: the term is 5 ÷ 12 = 42% of the van's life, and the payments, with nothing guaranteed by Bear, are 70% of fair value. Kodiak then tries the direct financing test. The insurer's guarantee lifts the present value to 96%, which is substantially all, but the test also requires probable collection, and Kodiak has concluded that collection is not probable. So Kodiak has an operating lease, and so does Bear.\n\n**Operating lease; finance lease.** This gets Kodiak right but counts the insurer's guarantee in Bear's present value test. A lessee counts only a residual it guarantees itself. Bear guarantees nothing, so its test stays at 70%.\n\n**Direct financing lease; operating lease.** This applies only the first half of the direct financing test. The 96% is enough, but both conditions must hold, and collection is not probable. This would be the answer if collection were probable.\n\n**Sales-type lease; finance lease.** This counts the insurer's guarantee in the five criteria. A third party's guarantee counts only in the lessor's direct financing test, so neither party meets the present value criterion at 70%.\n\n| Test | Counts the insurer's guarantee? | Result |\n|---|---|---|\n| Five criteria (both parties) | No | 70%, not met |\n| Direct financing (lessor only) | Yes | 96%, but collection not probable |",
+      "followups": [
+        "What if Bear itself had guaranteed the residual?",
+        "Why does a third-party guarantee help only the lessor?",
+        "How does Kodiak report income on an operating lease?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01617.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the lessor's three-step classification and how it can differ from the lessee's.\n\n**The idea.** A lessor has three categories: sales-type, direct financing, and operating. A lessee has two: finance and operating. Both apply the same five criteria first, but the lessor has a second test that the lessee does not, for leases in which a third party backs the residual.\n\n**The rule.** If any of the five criteria is met, the lessor has a sales-type lease (and the lessee usually a finance lease). The present value criterion counts only residuals guaranteed by the lessee. If none is met, the lessor has a direct financing lease when both conditions hold: the payments plus any residual guaranteed by the lessee or an unrelated third party are substantially all of fair value, and collection is probable. Otherwise, the lease is operating.\n\n**Applied here.** The term is 42% of the van's life and the payments are 70% of fair value, so no criterion is met for either party. The insurer's guarantee brings Kodiak's direct financing test to 96%, but collection is not probable, so Kodiak has an operating lease. Bear, which cannot count the insurer's guarantee, also has an operating lease.\n\nThe chapter's [Practice: Classify Three Leases](/bar/technical-accounting-combinations-and-reporting/leases#practice-classify-three-leases) shows a similar van lease, with probable collection, classified as direct financing.",
+      "followups": [
+        "What makes a lease sales-type rather than direct financing?",
+        "Can a lessee ever have a direct financing lease?",
+        "How would Kodiak's accounting differ under direct financing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01617.mcq-explain-choices": 1,
+    "MCQ-BAR-01617.mcq-concept": 1
+  }
+}

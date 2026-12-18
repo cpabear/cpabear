@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00564",
+  "hash": "d5cbf1773b8d",
+  "answers": [
+    {
+      "id": "MCQ-REG-00564.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000. Each child's $4,000 of tuition earns the full $2,500 American opportunity credit, $5,000 for both, and the couple's MAGI is $4,000 into the $20,000 joint phase-out range, which cuts the credit by 20%: $5,000 - $1,000 = $4,000.\n\n**$1,000.** This is the phase-out reduction, 20% × $5,000, not the credit that remains.\n\n**$1,280.** This computes the lifetime learning credit instead: 20% × $8,000 of tuition = $1,600, reduced by 20% to $1,280. Only one credit may be claimed for each student, and for eligible students the AOTC is larger.\n\n**$2,000.** This treats the AOTC as one credit per return, like the lifetime learning credit: $2,500 reduced by 20%. The AOTC is up to $2,500 for each eligible student.\n\n**$4,000.** This is the answer. Per child: 100% × $2,000 + 25% × $2,000 = $2,500, so $5,000 for two. MAGI of $164,000 is $4,000 into the $160,000 to $180,000 range: $4,000 ÷ $20,000 = 20%. $5,000 - 20% × $5,000 = $4,000.\n\nThe $9,000 of room and board for each child is there to distract: room and board are never qualified expenses.",
+      "followups": [
+        "What if their MAGI were $180,000?",
+        "Would books bought off campus count for the AOTC?",
+        "How much of the $4,000 can be refunded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00564.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two features of the American opportunity credit: it is figured per student, and it phases out over a MAGI range.\n\n**Per student.** The AOTC is 100% of the first $2,000 of qualified expenses plus 25% of the next $2,000, up to $2,500 for each eligible student. The lifetime learning credit is 20% of up to $10,000 per return, so a family with two students in their first four years usually does far better with the AOTC. Tuition counts; room and board do not.\n\n**Phase-out.** Both credits phase out between MAGI of $160,000 and $180,000 on a joint return, a range fixed by statute. The credit is reduced by the fraction of that $20,000 range the couple's MAGI has entered.\n\n| Step | Leo and Kim |\n|---|---:|\n| AOTC per child: $2,000 + 25% × $2,000 | $2,500 |\n| Two children | $5,000 |\n| Fraction of range entered: ($164,000 - $160,000) ÷ $20,000 | 20% |\n| Reduction: 20% × $5,000 | (1,000) |\n| Credit | $4,000 |\n\nOf the $4,000, 40% × $4,000 = $1,600 is refundable. See [Education Credits](/reg/taxation-of-individuals/tax-computation-and-credits#education-credits).",
+      "followups": [
+        "Can the couple claim both credits for one child?",
+        "What if a scholarship paid part of the tuition?",
+        "Are the education phase-out ranges indexed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00564.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify qualified expenses.** Tuition of $4,000 per child counts; the $9,000 of room and board does not.\n2. **Compute the AOTC per child.** 100% × $2,000 + 25% × $2,000 = $2,500.\n3. **Multiply by the students.** 2 × $2,500 = $5,000.\n4. **Measure the phase-out.** MAGI of $164,000 is $4,000 into the $20,000 range: $4,000 ÷ $20,000 = 20%.\n5. **Reduce the credit.** $5,000 × (100% - 20%) = $4,000.\n6. **Compare with the lifetime learning credit.** 20% × $8,000 = $1,600, reduced by 20% to $1,280. The AOTC is larger, so the couple claims it.\n\nOn phase-out questions, make sure the amount you choose is the credit left, not the reduction.",
+      "followups": [
+        "What if their MAGI were $175,000?",
+        "What if each child's tuition were $3,000?",
+        "What if one child were in a fifth year of college?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00564.mcq-explain-choices": 1,
+    "MCQ-REG-00564.mcq-concept": 1,
+    "MCQ-REG-00564.mcq-steps": 1
+  }
+}

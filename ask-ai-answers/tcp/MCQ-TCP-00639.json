@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00639",
+  "hash": "0f6f78d9ca89",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00639.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $420,000. Jordan receives $80,000 of boot, more than the $50,000 realized gain, so the whole gain is recognized, and the truck takes its own basis equal to its FMV.\n\n**$50,000; $370,000.** The gain is right, but this takes the truck's $50,000 out of the retail space's basis a second time: $420,000 - $50,000. The $80,000 of boot received in the formula already includes the truck, so $450,000 - $80,000 + $50,000 = $420,000 is the retail space's basis alone.\n\n**$50,000; $420,000.** This is the answer. Realized gain: $420,000 + $50,000 + $30,000 - $450,000 = $50,000. The truck and the cash are both boot, $80,000 in all, and recognized gain is the lesser of boot or realized gain, $50,000. The retail space's basis is $450,000 - $80,000 + $0 + $50,000 = $420,000.\n\n**$50,000; $470,000.** This puts all of the basis on the retail space: $450,000 - $30,000 + $50,000 = $470,000 is the total basis of everything Jordan received other than cash. The truck is non-like-kind property and takes a basis equal to its $50,000 FMV, so only $470,000 - $50,000 = $420,000 is left for the retail space.\n\n**$80,000; $450,000.** This recognizes all of the boot. Recognized gain is the lesser of the boot received or the realized gain, so it can never exceed the $50,000 the exchange produced.",
+      "followups": [
+        "How much of Jordan's gain is deferred here?",
+        "When does the pickup truck's holding period start?",
+        "Why does the truck take a basis equal to its FMV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00639.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how boot of two kinds, cash and other property, is taxed, and how basis is divided between the like-kind property and the boot.\n\nBoot is the part of an exchange that is not like-kind property. Jordan is taxed on gain to the extent of the boot, but never on more than the gain the exchange produced. Then each property received gets its own basis:\n\n- Recognized gain is the lesser of net boot received or realized gain.\n- Non-like-kind property received takes a basis equal to its FMV and starts a new holding period.\n- The like-kind property takes the old basis, less boot received, plus boot given and gain recognized, which equals its FMV less the deferred gain.\n\n| Jordan receives | Amount |\n|---|---:|\n| Retail space | $420,000 |\n| Pickup truck (boot) | 50,000 |\n| Cash (boot) | 30,000 |\n| Amount realized | $500,000 |\n| Adjusted basis of apartment building | (450,000) |\n| Realized gain | $50,000 |\n\nThe $80,000 of boot exceeds the $50,000 gain, so all $50,000 is recognized and nothing is deferred. With no deferred gain, the retail space's basis equals its $420,000 FMV, and the truck's equals its $50,000 FMV. So the answer is $50,000; $420,000. Compare the chapter's [Example 2: Cash Boot Received](/tcp/property-transactions/nontaxable-disposition-of-assets#example-2-cash-boot-received), where the gain is larger than the boot and part of it is deferred.",
+      "followups": [
+        "What if Jordan's basis had been $300,000?",
+        "Does the retail space keep the building's holding period?",
+        "Can boot received ever trigger a recognized loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00639.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the amount realized.** $420,000 + $50,000 + $30,000 = $500,000.\n2. **Find the realized gain.** $500,000 - $450,000 = $50,000.\n3. **Add up the boot.** Truck $50,000 + cash $30,000 = $80,000.\n4. **Find the recognized gain.** The lesser of $80,000 or $50,000 = $50,000. Deferred gain: $0.\n5. **Find the retail space's basis.** $450,000 - $80,000 + $0 + $50,000 = $420,000.\n6. **Give the truck its basis.** Its FMV, $50,000.\n7. **Check.** Retail space FMV $420,000 - $0 deferred gain = $420,000.\n\nAnswer: $50,000; $420,000.\n\nWhen the boot is larger than the realized gain, the shortcut is quick: all of the gain is recognized, and every property received takes its FMV as its basis.",
+      "followups": [
+        "Why isn't the pickup truck like-kind property?",
+        "What if the boot had been less than $50,000?",
+        "Is the formula's result the basis of all property received?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00639.mcq-explain-choices": 1,
+    "MCQ-TCP-00639.mcq-concept": 1,
+    "MCQ-TCP-00639.mcq-steps": 1
+  }
+}

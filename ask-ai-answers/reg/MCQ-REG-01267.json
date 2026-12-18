@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01267",
+  "hash": "97ba9ce5639f",
+  "answers": [
+    {
+      "id": "MCQ-REG-01267.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Business interest expense is deductible up to business interest income plus 30% of adjusted taxable income (ATI), and for tax years beginning after 2024, ATI is computed before depreciation, amortization, and depletion and without any NOL deduction.\n\n**$120,000.** This is the answer. ATI is $700,000 + $250,000 of depreciation + $50,000 of amortization = $1,000,000. The limit is 30% × $1,000,000 = $300,000. Kodiak deducts $300,000 of its $420,000 and carries $120,000 forward.\n\n**$135,000.** This adds back the depreciation but not the amortization: 30% × $950,000 = $285,000, leaving $135,000 disallowed. Amortization is added back along with depreciation and depletion, which is why ATI is roughly EBITDA.\n\n**$180,000.** This subtracts the $200,000 NOL carryforward in computing ATI: 30% × $800,000 = $240,000, leaving $180,000 disallowed. ATI is computed without NOL deductions, so the carryforward neither raises nor lowers the limit.\n\n**$210,000.** This computes ATI after depreciation and amortization: 30% × $700,000 = $210,000, leaving $210,000 disallowed. That was the rule for 2022 through 2024. For tax years beginning after 2024, ATI again adds back depreciation, amortization, and depletion.\n\n| ATI built from | ATI | Limit | Carryforward |\n|---|---:|---:|---:|\n| Before D&A, no NOL (the rule) | $1,000,000 | $300,000 | $120,000 |\n| Depreciation added back only | 950,000 | 285,000 | 135,000 |\n| NOL subtracted | 800,000 | 240,000 | 180,000 |\n| After D&A | 700,000 | 210,000 | 210,000 |\n\nKodiak cannot use the small business exemption, because its $60 million of average gross receipts is far above the $32 million threshold. The disallowed $120,000 carries forward indefinitely.",
+      "followups": [
+        "How is the $120,000 carryforward used in 2027?",
+        "What if Kodiak had $40,000 of business interest income?",
+        "Would a small business be subject to this limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01267.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the Section 163(j) limit on business interest expense and how adjusted taxable income is built.\n\nThe idea: the limit keeps a business from wiping out its taxable income with interest on heavy borrowing. It lets interest offset interest income plus a share of the business's operating earnings, measured before financing costs and before noncash write-offs.\n\nThe rule: deductible business interest = business interest income + 30% × ATI. ATI is taxable income computed **without** business interest expense and income, NOL deductions, and, for tax years beginning after 2024, **depreciation, amortization, and depletion**, which makes ATI roughly EBITDA. Interest disallowed in one year carries forward indefinitely. Corporations that meet the small business gross receipts test are exempt.\n\nApplied to Kodiak: average gross receipts of $60 million are above the $32 million threshold, so the limit applies. The $700,000 starting point is already before interest and the NOL deduction, but it is after $250,000 of depreciation and $50,000 of amortization, so ATI is $700,000 + $250,000 + $50,000 = $1,000,000. With no business interest income, the limit is 30% × $1,000,000 = $300,000. Kodiak deducts $300,000 of its $420,000 and carries $120,000 to 2027. The $200,000 NOL carryforward is deducted on its own and does not reduce ATI.\n\nSee [Business interest expense limitation](/reg/taxation-of-entities/c-corporation#business-interest-expense-limitation) for the formula and an example.",
+      "followups": [
+        "How is the small business gross receipts test applied?",
+        "How does ATI differ from taxable income?",
+        "Can disallowed business interest ever expire?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01267.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the exemption.** Average gross receipts of $60 million exceed the $32 million threshold, so the limit applies.\n2. **Build ATI.** Start with taxable income before interest and the NOL deduction, $700,000. Add back depreciation and amortization: $700,000 + $250,000 + $50,000 = $1,000,000. Do not subtract the NOL.\n3. **Compute the limit.** $0 of business interest income + 30% × $1,000,000 = $300,000.\n4. **Compare with the interest.** The $420,000 of business interest expense exceeds the $300,000 limit.\n5. **Find the carryforward.** $420,000 - $300,000 = $120,000, carried forward indefinitely.\n\nKodiak carries forward $120,000. On the exam, write ATI as a separate line and list every add-back before applying 30%.",
+      "followups": [
+        "What is Kodiak's NOL deduction for 2026?",
+        "What if Kodiak also had $30,000 of depletion?",
+        "How would business interest income change the limit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01267.mcq-explain-choices": 1,
+    "MCQ-REG-01267.mcq-concept": 1,
+    "MCQ-REG-01267.mcq-steps": 1
+  }
+}

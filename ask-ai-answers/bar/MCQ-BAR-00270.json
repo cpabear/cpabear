@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00270",
+  "hash": "e389a1117de4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00270.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5.25%. The cost of debt in WACC starts from the rate lenders require today, the 7% yield to maturity, and takes it after tax: 7% × (1 - 25%) = 5.25%.\n\n**5.25%.** This is the answer. The 7% yield to maturity is the market's current required return on Kodiak's debt, and it matches the rate Kodiak would pay on new bonds of the same risk issued at par. After tax, 7% × 0.75 = 5.25%.\n\n**5.92%.** This starts from the current yield: the $90 annual coupon on a $1,000 bond divided by its $1,140 price, or 7.89%. After tax, 7.89% × 0.75 = 5.92%. The current yield ignores the $140 premium that will disappear by maturity. The yield to maturity includes that loss, which is why it is lower.\n\n**6.75%.** This takes the 9% coupon after tax: 9% × 0.75 = 6.75%. The coupon reflects market rates when the bonds were issued. Rates have fallen since, which is why the bonds trade above par, and WACC needs what lenders require now.\n\n**7.00%.** This is the pre-tax yield. Interest is deductible, so the government in effect pays part of it, and the cost of debt is the yield times (1 - tax rate).\n\nThe 9% coupon is a historical fact about these bonds, and the price of 114 only confirms that rates have fallen. Once the yield to maturity is known, the only other input is the 25% tax rate.",
+      "followups": [
+        "What if the bonds traded below par instead?",
+        "Why does a premium make the yield lower than the coupon?",
+        "What if new bonds of the same risk would cost 7.5%?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00270.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which pre-tax rate goes into the after-tax cost of debt.\n\nThe cost of capital looks forward. It is the minimum return Kodiak must earn on new investments to satisfy the people who provide its funds, so the cost of debt is what lenders require today, not the coupon printed on bonds issued years ago. When market rates fall, older bonds with higher coupons trade above par, at a price that brings their yield down to the current market rate.\n\nThe rule: after-tax cost of debt = pre-tax rate × (1 - marginal tax rate), where the pre-tax rate is the market yield on the debt. The tax adjustment is there because interest is deductible.\n\nKodiak's three candidate rates:\n\n| Rate | What it measures | Use in WACC? |\n|---|---|---|\n| 9% coupon | Market rates when the bonds were issued | No |\n| 7.89% current yield ($90 ÷ $1,140) | This year's coupon on today's price, ignoring the premium that disappears by maturity | No |\n| 7% yield to maturity | The return lenders require today, the same as new debt at par | Yes |\n\nAfter tax, 7% × (1 - 25%) = 5.25%. The chapter's Bear Co. example makes the same point: if Bear's older 8% bonds trade at a price that yields 6%, its pre-tax cost of debt is still 6%, the rate it would pay to borrow now. See [Cost of Debt (After-Tax)](/bar/business-analysis-prospective/capital-structure#cost-of-debt-after-tax).",
+      "followups": [
+        "Should Kodiak weight its debt at market or book value?",
+        "Why doesn't preferred stock get a tax adjustment too?",
+        "How does the cost of debt feed into WACC?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00270.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the rate lenders require now.** The bonds yield 7% to maturity, and new bonds of the same risk would also be issued at 7%. That is the pre-tax cost of debt. The 9% coupon is historical.\n2. **Find the tax factor.** Interest is deductible, so multiply by (1 - tax rate): 1 - 25% = 0.75.\n3. **Compute.** 7% × 0.75 = 5.25%.\n4. **Rule out the distractors.** The coupon gives 9% × 0.75 = 6.75%. The current yield gives ($90 ÷ $1,140) × 0.75 = 7.89% × 0.75 = 5.92%. The yield alone, 7.00%, skips the tax step.\n\nThe answer is 5.25%.\n\nOn the exam, a bond trading above or below par tells you the coupon is stale. Find the yield to maturity, then take it after tax.",
+      "followups": [
+        "What would the answer be at a 21% tax rate?",
+        "How is the current yield different from yield to maturity?",
+        "Where does 5.25% go in the WACC formula?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00270.mcq-explain-choices": 1,
+    "MCQ-BAR-00270.mcq-concept": 1,
+    "MCQ-BAR-00270.mcq-steps": 1
+  }
+}

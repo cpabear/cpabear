@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00854",
+  "hash": "976fffcbbd31",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00854.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $52,000. The installment method spreads gain over the payments, but depreciation recapture is reported in full in the year of sale, whenever the cash arrives. Only the gain above the recapture is spread.\n\n**$2,000.** This applies the installment method correctly to the $10,000 of gain above recapture, 10% of the $20,000 received, but leaves out the recapture itself. The $50,000 of §1245 recapture is ordinary income in 2026 even though most of the price is paid in 2027.\n\n**$12,000.** This applies the installment method to the whole $60,000 gain: a 60% gross profit percentage times the $20,000 received. That would be right for land or other property with no recapture, but recapture can never be deferred.\n\n**$50,000.** This reports the recapture but none of the remaining gain. The $10,000 of gain above recapture is reported as payments come in, and 10% of the $20,000 received in 2026, $2,000, belongs in 2026.\n\n**$52,000.** This is the answer: $50,000 of recapture plus $2,000 of installment gain. The other $8,000 of gain is reported in 2027 with the $80,000 payment.\n\n| Piece | Amount | 2026 | 2027 |\n|---|---:|---:|---:|\n| §1245 recapture | $50,000 | $50,000 | $0 |\n| Gain above recapture | $10,000 | $2,000 | $8,000 |\n| Total gain | $60,000 | $52,000 | $8,000 |",
+      "followups": [
+        "How is the gross profit percentage computed with recapture?",
+        "What if Reese sold land instead of equipment?",
+        "Can Reese use the installment method for listed stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00854.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the installment method as a year-end deferral tool and its main limit: depreciation recapture.\n\nWhen a client sells property in December and at least one payment arrives after the year of sale, the installment method applies automatically unless the seller elects out. Each payment is part gain, at the gross profit percentage, so a December closing with most of the price due in January moves most of the gain into next year. That helps when next year's rate is lower, as Reese expects.\n\nThe method has limits. It does not apply to losses, inventory, or publicly traded stock. And depreciation recapture is taxed in the year of sale, whenever the cash arrives. Only the gain above the recapture is spread over the payments, and because the recapture has already been reported, it is added to basis in figuring the gross profit percentage, so it is not taxed twice.\n\nReese's equipment has an adjusted basis of $90,000 - $50,000 = $40,000, so the gain is $60,000. The first $50,000, equal to the depreciation taken, is §1245 recapture, all reported in 2026. The other $10,000 is spread: $10,000 ÷ $100,000 = 10% of each payment, or $2,000 of the 2026 payment. Reese reports $52,000 for 2026, so most of this gain cannot be deferred.\n\nSee [Deferring a Gain with an Installment Sale](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#deferring-a-gain-with-an-installment-sale).",
+      "followups": [
+        "What credit risk does an installment sale create?",
+        "Does the installment method apply to a sale at a loss?",
+        "How can an installment sale help near the NIIT threshold?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00854.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Adjusted basis.** $90,000 cost - $50,000 depreciation = $40,000.\n2. **Total gain.** $100,000 - $40,000 = $60,000.\n3. **Recapture.** The lesser of the $50,000 of depreciation or the $60,000 gain: $50,000, all reported in 2026.\n4. **Gain left for the installment method.** $60,000 - $50,000 = $10,000.\n5. **Gross profit percentage.** $10,000 ÷ $100,000 contract price = 10%.\n6. **Installment gain in 2026.** 10% × $20,000 = $2,000.\n7. **Total for 2026.** $50,000 + $2,000 = $52,000.\n\nReese reports $52,000 in 2026 and $8,000 in 2027. On the exam, take out recapture first, then spread only what is left.",
+      "followups": [
+        "What if Reese elected out of the installment method?",
+        "How much gain does Reese report in 2027?",
+        "How is the interest on the note taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00854.mcq-explain-choices": 1,
+    "MCQ-TCP-00854.mcq-concept": 1,
+    "MCQ-TCP-00854.mcq-steps": 1
+  }
+}

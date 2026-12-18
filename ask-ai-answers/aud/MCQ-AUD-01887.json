@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01887",
+  "hash": "7b9ada9ec7a3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01887.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a program manager who does not understand the grant terms. The auditor assesses the risk of material noncompliance for each applicable compliance requirement, and also asks whether any risk is pervasive because it could affect many requirements at once.\n\n**A complex matching requirement tracked on an unreviewed spreadsheet.** This is a high risk, both inherent (complexity) and control (no review), but it sits in one requirement: matching. The auditor responds with more testing of matching, such as a larger sample of cost-sharing entries. A high risk is not the same as a pervasive one.\n\n**A new eligibility rule that applies only to first-time applicants.** A new rule raises the inherent risk of noncompliance for eligibility, and only for some participants. It does not reach allowable costs, matching, or reporting.\n\n**A reporting clerk whose quarterly reports get no second review.** A missing review is a control weakness that raises control risk of noncompliance for the reporting requirement. The other requirements are untouched.\n\n**A program manager who does not understand the grant terms.** This is right. The manager's misunderstanding could lead to unallowable costs, ineligible participants, missed matching, and wrong reports all at once, so the risk could affect many requirements. That is what makes it pervasive.\n\n| Condition | Requirements affected |\n|---|---|\n| Matching spreadsheet | Matching |\n| New eligibility rule | Eligibility |\n| Unreviewed quarterly reports | Reporting |\n| Manager who misreads the grant | Many |\n\nA pervasive risk calls for a response across the program, not only in one area.",
+      "followups": [
+        "How does the auditor respond to a pervasive risk?",
+        "What is detection risk of noncompliance?",
+        "Is materiality set for the whole single audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01887.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor assesses the risk of material noncompliance in a compliance audit, and what makes a risk pervasive.\n\nThe idea: AU-C 935 carries the audit risk model over to compliance. Most risks attach to one compliance requirement, but some come from conditions that could cause noncompliance with many requirements at once. Those pervasive risks need a broader response.\n\nThe rule: the risk of material noncompliance combines inherent risk of noncompliance (how susceptible a requirement is to material noncompliance before considering controls) and control risk of noncompliance (the risk that internal control over compliance will not prevent, or detect and correct, that noncompliance on a timely basis). The auditor assesses these risks, whether due to fraud or error, for each applicable compliance requirement of each major program, and considers whether any are pervasive because they could affect many requirements. The higher the assessed risk, the lower the detection risk the auditor can accept, so the more extensive or persuasive its tests of compliance.\n\nApplied to Bruin's job-training program: the complex matching spreadsheet, the new eligibility rule, and the unreviewed quarterly reports each raise the risk for one requirement. A program manager who does not understand the grant terms could undermine allowable costs, eligibility, matching, and reporting together, so that risk is pervasive, and the auditor's response reaches across the program.\n\nSee [Assessing the Risk of Material Noncompliance](/aud/attestation-and-review-engagements/reporting-on-compliance#assessing-the-risk-of-material-noncompliance).",
+      "followups": [
+        "What is audit risk of noncompliance?",
+        "Does a low assessed risk allow smaller samples?",
+        "How does control risk differ from inherent risk of noncompliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01887.mcq-explain-choices": 1,
+    "MCQ-AUD-01887.mcq-concept": 1
+  }
+}

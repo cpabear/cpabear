@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01535",
+  "hash": "6679e385e2be",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01535.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $900,000; $0. In-process R&D acquired in a business combination is an identifiable intangible asset recognized at fair value, apart from goodwill, whether or not it has an alternative future use.\n\n**$900,000; $0.** This is the answer. Identifiable net assets at fair value are $3,200,000 + $500,000 + $1,400,000 = $5,100,000, and goodwill is $6,000,000 - $5,100,000 = $900,000. The project is capitalized, so nothing is R&D expense on the acquisition date.\n\n**$900,000; $1,400,000.** This gets goodwill right but then expenses the project because it has no alternative future use. That rule applies to in-process R&D bought in an asset acquisition. In a business combination, the project stays on the balance sheet as an indefinite-lived intangible until it is completed or abandoned.\n\n**$1,500,000; $0.** This uses the $2,600,000 carrying amount of Grizzly's tangible net assets: $6,000,000 - $2,600,000 - $500,000 - $1,400,000 = $1,500,000. Identifiable assets acquired in a business combination are measured at acquisition-date fair value, here $3,200,000.\n\n**$2,300,000; $0.** This leaves the project inside goodwill: $6,000,000 - $3,200,000 - $500,000 = $2,300,000. In-process R&D is an identifiable intangible asset and is recognized separately, even though Grizzly had never recorded it.\n\nThe acquisition entry follows the chapter's example:\n\n```journal\nDr. Tangible Net Assets[a] 3,200,000\nDr. Customer Relationships[a] 500,000\nDr. In-Process R&D[a] 1,400,000\nDr. Goodwill[a] 900,000\nCr. Cash[a] 6,000,000\n```",
+      "followups": [
+        "How would Polar account for the project if it is abandoned?",
+        "When does Polar start amortizing the project?",
+        "What if Polar bought only the drug rights from Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01535.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how in-process R&D fits into the accounting for a business combination.\n\n**The idea.** When one company buys another, it recognizes everything identifiable that it bought at fair value, and goodwill is whatever is left of the price. An unfinished research project is something identifiable the buyer paid for, so it gets its own line: not a place inside goodwill, and not an immediate expense.\n\n**The rule.** In a business combination, in-process R&D is recognized as an intangible asset at fair value, whether or not it has an alternative future use. It is classified as indefinite-lived until the project is completed (then amortized over its useful life) or abandoned (then written off), and it is tested for impairment at least annually in the meantime. Goodwill is the consideration less the fair value of the identifiable net assets, including the in-process R&D.\n\n**Applied here.** Polar recognizes Grizzly's tangible net assets at $3,200,000 (not their $2,600,000 carrying amount), the customer relationships at $500,000, and the drug project at $1,400,000, for $5,100,000 of identifiable net assets. Goodwill is $6,000,000 - $5,100,000 = $900,000, and no R&D expense arises on the acquisition date.\n\nThe chapter's [Example: Polar Inc. Acquires a Biotech Company](/bar/technical-accounting-assets-and-revenue/research-and-development-costs#example-polar-inc-acquires-a-biotech-company) shows the same computation and the entries that follow it.",
+      "followups": [
+        "How are costs to finish the drug project accounted for?",
+        "What if the deal were an asset acquisition instead?",
+        "How is the in-process R&D tested for impairment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01535.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the deal is a business combination.** Polar acquired 100% of Grizzly, so the in-process R&D is capitalized at fair value.\n2. **Measure identifiable net assets at fair value.** Tangible net assets $3,200,000 (ignore the $2,600,000 carrying amount) + customer relationships $500,000 + in-process R&D $1,400,000 = $5,100,000.\n3. **Compute goodwill.** $6,000,000 - $5,100,000 = $900,000.\n4. **Check R&D expense.** The project is an asset, so R&D expense on the acquisition date is $0.\n\nThe answer is $900,000; $0. On the exam, list every identifiable asset at fair value, including unrecorded intangibles like in-process R&D, before you subtract to find goodwill.",
+      "followups": [
+        "What entry records the drug's approval with a 10-year life?",
+        "What if the drug project is abandoned in Year 3?",
+        "Are the customer relationships amortized?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01535.mcq-explain-choices": 1,
+    "MCQ-BAR-01535.mcq-concept": 1,
+    "MCQ-BAR-01535.mcq-steps": 1
+  }
+}

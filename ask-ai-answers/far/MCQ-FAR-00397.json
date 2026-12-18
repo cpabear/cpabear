@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00397",
+  "hash": "f0e8b5f956f1",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00397.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $438,721. The lease liability is measured at the commencement date, January 1, Year 2, at the present value of the payments not yet paid, using the incremental borrowing rate on that date and the annuity due factor, because payments come at the start of each year.\n\n**$410,020.** This uses the 7% ordinary annuity factor: $100,000 × 4.100197 = $410,020. An ordinary annuity assumes payments at the end of each period. Kodiak pays each January 1, starting at commencement, so the annuity due factor applies.\n\n**$438,721.** This is the answer: $100,000 × 4.387211 = $438,721, with the right rate (7%, Kodiak's incremental borrowing rate at commencement) and the right factor (annuity due).\n\n**$442,721.** This adds the $4,000 of initial direct costs: $438,721 + $4,000. Initial direct costs are part of the right-of-use asset, not the lease liability. The right-of-use asset is $442,721.\n\n**$446,511.** This uses the 6% annuity due factor: $100,000 × 4.465106 = $446,511. That was Kodiak's rate on October 1, Year 1, when it signed. A lease is measured at commencement, with the incremental borrowing rate on that date.\n\nThe 6% ordinary annuity factor, 4.212364, is not used at all: it combines the wrong rate with the wrong timing.",
+      "followups": [
+        "How would Kodiak record the first payment?",
+        "Why are initial direct costs part of the asset?",
+        "What if the implicit rate were readily determinable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00397.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two things about measuring a lease signed before it commences: **when** it is measured and **with which rate**.\n\nA lessee recognizes its lease liability and right-of-use asset at the commencement date, the date the lessor makes the asset available. Kodiak signed on October 1, Year 1, but nothing is recorded until January 1, Year 2; at December 31, Year 1, the lease is a commitment. Everything is measured as of commencement, including the discount rate. When the rate implicit in the lease is not readily determinable, the lessee uses its incremental borrowing rate at commencement, here 7%, not the 6% in effect when it signed.\n\nThe lease liability is the present value of the lease payments not yet paid. The first payment is due on the commencement date itself, so the stream is an annuity due: $100,000 × 4.387211 = $438,721.\n\nThe right-of-use asset starts from the liability and adds initial direct costs:\n\n| Item | Amount |\n|---|---:|\n| Lease liability | $438,721 |\n| Initial direct costs | 4,000 |\n| Right-of-use asset | $442,721 |\n\nThe first $100,000 payment, made the same day, then reduces the liability to $338,721. The answer is $438,721. See [Leases Signed but Not Yet Commenced](/far/liabilities/commitments-and-warranties#leases-signed-but-not-yet-commenced).",
+      "followups": [
+        "What did Kodiak report about the lease at December 31, Year 1?",
+        "Why does an annuity due fit this lease?",
+        "How does the first payment change the liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00397.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the measurement date.** The lease commences January 1, Year 2, when the equipment is available. Measure as of that date, not October 1, Year 1.\n2. **Pick the rate.** The implicit rate is not readily determinable, so use the incremental borrowing rate at commencement: 7%.\n3. **Pick the factor.** Payments are due each January 1, starting at commencement, so they form an annuity due. The 7% annuity due factor for five periods is 4.387211.\n4. **Compute the liability.** $100,000 × 4.387211 = $438,721.\n5. **Leave out the initial direct costs.** The $4,000 goes into the right-of-use asset ($438,721 + $4,000 = $442,721), not the liability.\n\nThe answer is $438,721.\n\nOn the exam, a two-by-two factor table invites two errors at once: the wrong rate and the wrong timing. Settle the date first, then the timing, before you read the table.",
+      "followups": [
+        "What is the liability right after the first payment?",
+        "Why use the 7% rate instead of 6%?",
+        "How is the right-of-use asset measured here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00397.mcq-explain-choices": 1,
+    "MCQ-FAR-00397.mcq-concept": 1,
+    "MCQ-FAR-00397.mcq-steps": 1
+  }
+}

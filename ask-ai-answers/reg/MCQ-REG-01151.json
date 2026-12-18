@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01151",
+  "hash": "e4e98a52fd60",
+  "answers": [
+    {
+      "id": "MCQ-REG-01151.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. A loss from a business in which the owner does not materially participate is passive, and passive losses can offset only passive income. Rental income is passive regardless of participation, unless the owner is a real estate professional.\n\n**$0.** This lets Theo's $40,000 of Grizzly income absorb the whole loss. Theo works full time in Grizzly's business, so he materially participates, and its income is nonpassive. A passive loss cannot offset nonpassive income.\n\n**$3,000.** This lets the $2,000 of bond interest absorb part of the loss along with the rental income: $14,000 - $9,000 - $2,000. Interest is portfolio income, not passive income, so it cannot absorb a passive loss.\n\n**$5,000.** This is the answer. The Kodiak loss is passive because Theo does not work in its business. The only passive income it can offset is the $9,000 from Bear Lofts, a rental activity, so $14,000 - $9,000 = $5,000 is suspended.\n\n**$14,000.** This treats the Bear Lofts income as nonpassive, which leaves no passive income to absorb the loss. A rental activity is passive however much the owner participates, unless the owner is a real estate professional. Theo is not, so the rental income is passive and absorbs $9,000 of the loss.\n\n| Income | Classification | Absorbs the Kodiak loss? |\n|---|---|---|\n| Grizzly, $40,000 | Nonpassive (material participation) | No |\n| Bear Lofts, $9,000 | Passive (rental activity) | Yes |\n| Bond interest, $2,000 | Portfolio | No |",
+      "followups": [
+        "What happens to the suspended $5,000 next year?",
+        "Would the answer change if Theo worked full time at Kodiak?",
+        "Does owning 25% of Kodiak matter for passive treatment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01151.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how pass-through items are sorted into passive and nonpassive on the owner's return. A K-1 gives the owner the amounts, but the owner's own participation in each activity decides the classification.\n\nThe rule (§469): income or loss from a business is passive if the owner does not materially participate. Rental activities are generally passive regardless of participation, with an exception for real estate professionals. Passive losses can offset only passive income; they cannot offset wages, nonpassive business income, or portfolio income such as interest and dividends. A loss that cannot be used is suspended and carried forward.\n\nApplied to Theo: he does not work in Kodiak's business, so his $14,000 share of its loss is passive, however much stock he owns. His Grizzly income is nonpassive because he works there full time. His Bear Lofts income comes from a rental activity, and he is not a real estate professional, so it is passive. His bond interest is portfolio income. The loss offsets only the $9,000 of rental income, and $5,000 is suspended until he has more passive income or disposes of his Kodiak stock.\n\nSee [Passive Activity Considerations](/reg/taxation-of-individuals/pass-through-entity-reporting#passive-activity-considerations).",
+      "followups": [
+        "Could the suspended loss ever offset Grizzly income?",
+        "What changes if Theo were a real estate professional?",
+        "Is a limited partner's share of income usually passive?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01151.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the Kodiak loss.** Theo does not work in Kodiak's business, so the $14,000 loss is passive.\n2. **Classify each source of income.** Grizzly: nonpassive, since he works there full time. Bear Lofts: passive, because a rental activity is passive for an owner who is not a real estate professional. Bond interest: portfolio.\n3. **Total the passive income.** Only Bear Lofts: $9,000.\n4. **Offset.** The loss offsets passive income only: $14,000 - $9,000 = $5,000 left.\n5. **Suspend the rest.** The $5,000 carries forward until Theo has more passive income or disposes of his Kodiak stock.\n\nTheo's suspended loss is $5,000. On the exam, label every income line as passive, nonpassive, or portfolio before netting anything.",
+      "followups": [
+        "What if Bear Lofts had reported a loss instead?",
+        "How much of the Kodiak loss does Theo deduct for 2026?",
+        "Where does Theo report the Bear Lofts income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01151.mcq-explain-choices": 1,
+    "MCQ-REG-01151.mcq-concept": 1,
+    "MCQ-REG-01151.mcq-steps": 1
+  }
+}

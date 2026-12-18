@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01346",
+  "hash": "624e1658d35f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01346.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the partner must be sufficiently and appropriately involved throughout the engagement. Under AU-C 220, as revised by SAS 146, the engagement partner takes overall responsibility for managing and achieving quality, and that cannot be done by reading the report at the end.\n\n**Personally perform the procedures on significant risks.** No standard requires this. The partner may assign procedures, even on significant risks, to team members with the right skills. The mistake is reading \"responsible for\" as \"must do personally.\"\n\n**The manager may not review work the manager helped plan.** No such rule exists. Reviews are routinely assigned to more experienced team members, and a manager who planned the work is well placed to review it.\n\n**Sufficiently and appropriately involved throughout.** This is the answer. The partner may delegate tasks but not the responsibility for them. The partner remains responsible for the team having the competence and time it needs, for the direction, supervision, and review of its work, for consultation on difficult matters, and for being satisfied that sufficient appropriate evidence supports the conclusions and the report. A partner who first sees the report just before signing it meets none of these.\n\n**An engagement quality reviewer must approve the plan.** An engagement quality review evaluates the team's significant judgments and conclusions; it does not approve the audit plan. Where one is required, it still does not take over the partner's responsibilities.\n\nThe manager's five years on the audit do not change the answer. A team member's experience can affect how much supervision that person needs, but not whether the partner is involved.",
+      "followups": [
+        "Which partner responsibilities can be assigned to others?",
+        "What does PCAOB AS 1000 require of the engagement partner?",
+        "Does an engagement quality review reduce the partner's role?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01346.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the engagement partner's responsibility for the audit and its quality.\n\nThe idea: one person is accountable for the whole engagement. Others can do much of the work, but the partner cannot hand off the accountability.\n\nThe rule: under AU-C 220, as revised by SAS 146, the engagement partner takes **overall responsibility for managing and achieving quality** on the engagement and must be **sufficiently and appropriately involved throughout it**. PCAOB AS 1000 sets out the partner's responsibilities for issuer audits in similar terms. The partner's responsibilities include:\n\n- Making sure the team collectively has the competence, capabilities, and time to perform the audit\n- Directing, supervising, and reviewing the work of team members\n- Making sure consultation takes place on difficult or contentious matters\n- Being satisfied that sufficient appropriate evidence supports the conclusions and that the auditor's report is appropriate\n\nApplied to Grizzly: the partner plans to hand planning, direction, supervision, and review to the manager and to see only the draft report at the end. The partner may assign tasks to the manager, but involvement from start to finish is required. Without it, the partner cannot be satisfied about the team, the evidence, or the report. The manager's five years of experience do not substitute for the partner's involvement.\n\nSee [Engagement Partner Responsibilities](/aud/audit-planning-and-risk-assessment/planning-the-audit#engagement-partner-responsibilities).",
+      "followups": [
+        "Can the partner assign the review of working papers?",
+        "What should the partner do if a sample looks too small?",
+        "How does the partner handle a difference of opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01346.mcq-explain-choices": 1,
+    "MCQ-AUD-01346.mcq-concept": 1
+  }
+}

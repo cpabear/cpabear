@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01576",
+  "hash": "64a2334b1b67",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01576.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $264,500. The noncontrolling interest's share of the translation adjustment is attributed to it, like its share of net income, and both are carried in the NCI balance, which its dividends reduce.\n\n**$264,500.** This is the answer. The NCI begins at $250,000, adds its 25% of net income ($40,000), subtracts its 25% of the translation loss ($10,000), and subtracts its 25% of the dividends, £12,500 × $1.24 = $15,500: $250,000 + $40,000 - $10,000 - $15,500 = $264,500.\n\n**$274,500.** This leaves out the NCI's $10,000 share of the translation loss. The NCI bears its share of the exchange rate effect, so the loss reduces its balance. Only Bear's 75% belongs in Bear's AOCI; the NCI's 25% stays with the NCI.\n\n**$280,000.** This leaves out the dividends. Of the £50,000 that Spirit Bear paid, 25% went to the outside shareholders, and that $15,500 reduces the NCI balance. The 75% paid to Bear is intercompany and is eliminated.\n\n**$293,500.** This applies Bear's 75% instead of the NCI's 25%: $250,000 + $120,000 - $30,000 - $46,500. The NCI's share is the 25% that Bear does not own.\n\nThe average and year-end rates do not enter the calculation: the net income and translation adjustment are already in dollars, and the dividends take the $1.24 rate on the date they were declared and paid.",
+      "followups": [
+        "How much of the translation loss goes to Bear's AOCI?",
+        "What is comprehensive income attributable to the NCI here?",
+        "Does consolidated OCI show the full $40,000 loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01576.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a noncontrolling interest shares in a foreign subsidiary's translation adjustment.\n\nThe idea in plain English: outside shareholders own 25% of Spirit Bear, so they bear 25% of every exchange rate effect on its net assets, just as they get 25% of its earnings. The NCI balance on the consolidated balance sheet tracks their whole share of Spirit Bear's equity, including their share of the cumulative translation adjustment.\n\nThe rule: the NCI's share of the translation adjustment is attributed to it, just like its share of net income. The consolidated statement of comprehensive income shows the full translation adjustment in OCI, then splits net income and comprehensive income between the parent and the NCI. On the balance sheet, Bear's AOCI holds only Bear's share of the CTA; the NCI's share is part of the NCI balance. Dividends paid to the outside shareholders reduce the NCI.\n\nApplied here: the NCI's comprehensive income is 25% × ($160,000 - $40,000) = $30,000. Its dividends are 25% × £50,000 × $1.24 = $15,500. So the NCI rolls forward from $250,000 to $250,000 + $30,000 - $15,500 = $264,500.\n\nSee [When the Subsidiary Is Not Wholly Owned](/bar/technical-accounting-combinations-and-reporting/foreign-currency-translation#when-the-subsidiary-is-not-wholly-owned).",
+      "followups": [
+        "How much of the CTA sits in Bear's AOCI?",
+        "What comprehensive income from Spirit Bear is attributable to Bear?",
+        "Is the NCI always its share of translated net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01576.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the opening NCI.** $250,000.\n2. **Add the NCI's share of net income.** 25% × $160,000 = $40,000.\n3. **Subtract its share of the translation loss.** 25% × $40,000 = $10,000.\n4. **Translate the dividends at the payment-date rate.** £50,000 × $1.24 = $62,000.\n5. **Subtract the NCI's share of the dividends.** 25% × $62,000 = $15,500.\n6. **Roll forward.** $250,000 + $40,000 - $10,000 - $15,500 = $264,500.\n\nThe NCI is $264,500. On the exam, treat the NCI like a small equity account: opening balance, plus its share of comprehensive income, minus its dividends.",
+      "followups": [
+        "How would a translation gain change the NCI here?",
+        "What if the dividends were paid at a different rate?",
+        "How is the NCI shown in the statement of comprehensive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01576.mcq-explain-choices": 1,
+    "MCQ-BAR-01576.mcq-concept": 1,
+    "MCQ-BAR-01576.mcq-steps": 1
+  }
+}

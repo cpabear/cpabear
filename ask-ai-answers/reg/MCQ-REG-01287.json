@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01287",
+  "hash": "02353f368b1b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01287.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. With accumulated E&P, a distribution comes first from AAA and then from E&P as a dividend. In a year when losses and deductions exceed the items that increase AAA, the distribution is measured against AAA before that net negative adjustment.\n\n**$1,000.** This adds the $4,000 of tax-exempt interest to AAA before the distribution, as it would be added to stock basis, making AAA $29,000 and leaving only $1,000 for E&P. Tax-exempt income increases stock basis but has no effect on AAA.\n\n**$5,000.** This is the answer. Kodiak's only AAA adjustment besides the distribution is the $15,000 loss, so the year has a net negative adjustment of $15,000. AAA for the distribution is measured without it: $25,000. The first $25,000 is tax free, and the remaining $30,000 - $25,000 = $5,000 comes from E&P and is a dividend.\n\n**$20,000.** This subtracts the loss before applying the distribution: $25,000 - $15,000 = $10,000 of AAA, leaving $20,000 for E&P. The timing rule for a net loss year prevents exactly this: the loss comes off AAA after the distribution.\n\n**$30,000.** This takes the whole distribution from E&P first, the way a C corporation's distribution is a dividend to the extent of E&P. An S corporation with E&P distributes from AAA first.\n\nAfter the distribution, the loss takes AAA to $25,000 - $25,000 - $15,000 = ($15,000). Losses can push AAA below zero; distributions cannot.",
+      "followups": [
+        "What is Derek's stock basis at the end of 2026?",
+        "What if Kodiak had $20,000 of income instead of a loss?",
+        "How will a 2027 distribution be treated if AAA stays negative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01287.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a timing rule for the accumulated adjustments account (AAA) in a year with a net loss. AAA tracks income the shareholders have already been taxed on but have not yet received, and when the corporation has accumulated E&P from C corporation years, AAA decides whether a distribution is tax free or a dividend. Without a special rule, a loss in the year of a distribution would shrink AAA first and turn part of the distribution into a dividend, even though the shareholders were taxed on that income in earlier years.\n\nThe rule: in a year when losses and deductions (other than distributions) exceed the items that increase AAA, the excess is a net negative adjustment. In applying the year's distributions, AAA is measured before that adjustment. The loss comes off afterward and can take AAA below zero. Tax-exempt income never enters AAA.\n\nApplied to Kodiak: the only AAA adjustment other than the distribution is the $15,000 loss, so it is a net negative adjustment. AAA for the distribution is the $25,000 Kodiak had on January 1. The first $25,000 of the $30,000 distribution is tax free and reduces Derek's stock basis, and the other $5,000 comes from the $40,000 of E&P and is a dividend. AAA then ends the year at ($15,000).\n\nThe chapter explains the rule in [Computing AAA for the year](/reg/taxation-of-entities/s-corporation#computing-aaa-for-the-year).",
+      "followups": [
+        "Does the dividend part reduce Derek's stock basis?",
+        "Why does tax-exempt interest increase basis but not AAA?",
+        "Can a distribution itself make AAA negative?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01287.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the year's AAA adjustments.** The $15,000 loss reduces AAA. The $4,000 of tax-exempt interest has no effect.\n2. **Test for a net negative adjustment.** Reductions of $15,000 exceed increases of $0, so the year has a $15,000 net negative adjustment.\n3. **Measure AAA for the distribution without it.** AAA stays at the $25,000 it had on January 1.\n4. **Apply the distribution to AAA.** The first $25,000 of the $30,000 is tax free.\n5. **Apply the rest to E&P.** $30,000 - $25,000 = $5,000 comes from the $40,000 of E&P and is a dividend.\n6. **Finish AAA.** $25,000 - $25,000 - $15,000 = ($15,000).\n\nThe dividend is $5,000. On the exam, before you apply a distribution to AAA, check whether the year's losses exceed its income; if they do, take the loss off after the distribution.",
+      "followups": [
+        "How much accumulated E&P does Kodiak have left?",
+        "How does the dividend affect Derek's stock basis?",
+        "What if Kodiak had $15,000 of income instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01287.mcq-explain-choices": 1,
+    "MCQ-REG-01287.mcq-concept": 1,
+    "MCQ-REG-01287.mcq-steps": 1
+  }
+}

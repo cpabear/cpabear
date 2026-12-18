@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01674",
+  "hash": "935fd532f799",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01674.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Panda's chief executive and chief financial officers. In a Securities Act filing, the auditor obtains written representations near the effective date from officers and other executives responsible for financial and accounting matters.\n\n**The underwriters.** The underwriters sell the shares, but they are not responsible for Panda's financial reporting and are not the people who would know whether events have occurred since the report date. The representations come from Panda's own officers.\n\n**The outside lawyers.** The inquiry of legal counsel about litigation, claims, and assessments is a separate procedure. The representations about whether any events have occurred that affect the audited statements or should be disclosed come from the officers and executives responsible for financial and accounting matters.\n\n**The audit committee's independent directors.** Those charged with governance may be asked about subsequent events in an ordinary audit, but the representations the Securities Act procedures call for come from the officers and executives who run financial reporting.\n\n**Panda's chief executive and chief financial officers.** This is the answer. At or near the effective date, the auditor inquires of, and obtains written representations from, officers and other executives responsible for financial and accounting matters about whether any events have occurred, other than those already reflected or disclosed in the registration statement, that have a material effect on the audited statements or should be disclosed.\n\nThe auditor also reads the entire prospectus and other pertinent portions of the registration statement and performs its usual subsequent events procedures, all extended from the March 5 report date to the June 10 effective date.",
+      "followups": [
+        "What does a predecessor auditor do for the same filing?",
+        "Why does the effective date extend the auditor's search?",
+        "What if the procedures reveal an event needing adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01674.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the auditor's procedures when audited statements are included in a registration statement under the Securities Act of 1933.\n\nThe idea: in an ordinary audit, the search for subsequent events ends at the report date. A registration statement speaks as of its effective date, which can be months later, and the auditor can be liable for misleading statements as of that date unless it made a reasonable investigation. So the search is extended.\n\nThe rule (AS 4101 for issuers, AU-C 925 for nonissuers): the auditor extends its subsequent events procedures to the effective date, or as close to it as is reasonable and practicable. At or near that date, it performs the usual subsequent events procedures and also:\n\n- reads the entire prospectus and other pertinent portions of the registration statement; and\n- inquires of, and obtains written representations from, officers and other executives responsible for financial and accounting matters about whether any events have occurred, other than those already reflected or disclosed in the registration statement, that have a material effect on the audited statements or should be disclosed.\n\nApplied to Panda: the report is dated March 5, Year 2, and the registration statement is expected to become effective on June 10. The auditor's search now runs to June 10, and near that date it obtains written representations from the people responsible for financial and accounting matters, Panda's chief executive and chief financial officers.\n\nSee [Registration Statements Under the Securities Act of 1933](/aud/completing-the-audit-and-reporting/subsequent-events#registration-statements-under-the-securities-act-of-1933).",
+      "followups": [
+        "What is the predecessor auditor's duty in this filing?",
+        "Is this extended work an audit of the later period?",
+        "What if the offering closes after the effective date?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01674.mcq-explain-choices": 1,
+    "MCQ-AUD-01674.mcq-concept": 1
+  }
+}

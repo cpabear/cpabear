@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00219",
+  "hash": "353a11d06269",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00219.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the tables no longer show which customer each invoice is for. Moving CustomerName and CreditLimit to Customers was right; removing CustomerID from Invoices was not, because it was the only link between an invoice and its customer.\n\n**Nothing is lost, because each fact is now stored exactly once.** A foreign key is not a repeated fact; it is the link between the tables. Which customer an invoice belongs to is a fact about the invoice, and without CustomerID it is stored nowhere at all.\n\n**Nothing is lost, because a join on CustomerName rebuilds the link.** CustomerName moved to Customers, so Invoices no longer has it. The two tables now share no field, and there is nothing to join on.\n\n**The tables no longer show which customer each invoice is for.** This is the answer. Bear would still know its invoices and its customers, but not who owes what. No join can rebuild the original rows, so the split is not lossless.\n\n**Invoices now breaks entity integrity, because it lost a key field.** Entity integrity concerns the primary key, and InvoiceID is still the primary key, unique and never NULL. CustomerID was a foreign key; losing it breaks the link between the tables, not entity integrity.\n\nThe correct result keeps CustomerID in Invoices as a foreign key to Customers (CustomerID, CustomerName, CreditLimit).",
+      "followups": [
+        "Why isn't a repeated foreign key counted as redundancy?",
+        "What makes a split lossless?",
+        "Which integrity rule applies once CustomerID is back?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00219.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what normalization removes and what it must keep: it removes repeated facts, but it keeps the keys that link the tables.\n\nThe idea: third normal form moves a field that depends on another non-key field to a table of its own. In Bear's 2NF Invoices table, CustomerName and CreditLimit depend on CustomerID, so they move to Customers. CustomerID itself is different. It depends on InvoiceID, since each invoice is for one customer, so it is a fact about the invoice, and it stays.\n\nThe rule: the fix for a transitive dependency moves the dependent fields to a table keyed by the field they depend on, and leaves that field behind as a foreign key. A foreign key repeats by design and is not redundancy. The chapter's test of a good split is that it is lossless: joining the new tables on their keys rebuilds every original row.\n\n| Design | Invoices | Customers | Lossless? |\n|---|---|---|---|\n| Correct 3NF | InvoiceID, CustomerID | CustomerID, CustomerName, CreditLimit | Yes: join on CustomerID |\n| The developer's | InvoiceID | CustomerID, CustomerName, CreditLimit | No: no shared field to join on |\n\nApplied to Bear, the developer's design keeps both lists but cuts the line between them. That is why the answer is that the tables no longer show which customer each invoice is for. See [Third Normal Form](/isc/data-management/normalization-and-database-review#third-normal-form).",
+      "followups": [
+        "Which fields in InvoiceLines play the same linking role?",
+        "How can repetition be by design rather than redundancy?",
+        "What would an orphan invoice look like in the correct design?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00219.mcq-explain-choices": 1,
+    "MCQ-ISC-00219.mcq-concept": 1,
+    "MCQ-ISC-00219.mcq-remember": 1
+  }
+}

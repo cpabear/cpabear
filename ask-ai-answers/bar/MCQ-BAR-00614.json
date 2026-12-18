@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00614",
+  "hash": "9aab66412abb",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00614.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. A bargain purchase gain is the excess of the identifiable net assets at fair value over the consideration transferred plus the fair value of the noncontrolling interest: $800,000 - ($600,000 + $140,000) = $60,000. Polar has already reassessed its measurements, so it recognizes the gain in earnings on October 1, all of it attributed to Polar.\n\n**$0.** This treats the excess as something other than a gain, as older standards did by reducing the acquired noncurrent assets. Under ASC 805, an excess that remains after the reassessment is a gain in earnings.\n\n**$40,000.** This measures the noncontrolling interest at its 20% share of the identifiable net assets: 20% × $800,000 = $160,000, and $800,000 - ($600,000 + $160,000) = $40,000. IFRS permits that method, but U.S. GAAP measures the NCI at fair value, $140,000.\n\n**$60,000.** This is the answer.\n\n**$200,000.** This compares the net assets with the price alone: $800,000 - $600,000. Polar recognizes 100% of Kodiak's net assets, so the 20% it did not buy, the NCI at fair value, must be added to the consideration before the comparison.\n\nThe $25,000 of legal fees is expensed and does not touch the gain.",
+      "followups": [
+        "Does any of the gain go to the noncontrolling interest?",
+        "What if the NCI's fair value were $250,000?",
+        "Why must Polar reassess before recognizing the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00614.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the bargain purchase computation when the acquirer buys less than 100%.\n\nThe idea: a bargain purchase is the mirror image of goodwill. Polar records all of Kodiak's identifiable net assets, because it controls all of them, so it compares them with the value of all of Kodiak's equity: the 80% Polar paid for plus the 20% NCI at fair value. If the net assets are worth more than that total, the difference is a gain.\n\nThe rule: a bargain purchase occurs when the fair value of the identifiable net assets exceeds the consideration transferred plus the fair value of any NCI (and of any previously held interest). Because a bargain can also signal a valuation mistake, the acquirer must first reassess whether it has identified every asset and liability and review how it measured them. Any excess that remains is a gain in earnings on the acquisition date, attributed to the acquirer.\n\n| | Amount |\n|---|---:|\n| Identifiable net assets at fair value | $800,000 |\n| Consideration transferred | (600,000) |\n| Fair value of the 20% NCI | (140,000) |\n| Bargain purchase gain | $60,000 |\n\n```journal\nOct 1, Year 1\nDr. Identifiable net assets[a] 800,000\nCr. Cash[a] 600,000\nCr. Noncontrolling interest[e] 140,000\nCr. Gain on bargain purchase[g] 60,000\n```\n\nThe $25,000 of legal fees is expensed separately. See [Bargain Purchase](/bar/technical-accounting-combinations-and-reporting/business-combinations#bargain-purchase).",
+      "followups": [
+        "How is NCI measured under U.S. GAAP?",
+        "Where is the noncontrolling interest presented?",
+        "What if a reassessment found an unrecorded liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00614.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the pieces of Kodiak's equity.** Polar paid $600,000 for 80%. The 20% NCI has a fair value of $140,000.\n2. **Total them.** $600,000 + $140,000 = $740,000.\n3. **Compare with the identifiable net assets.** $800,000 - $740,000 = $60,000 excess.\n4. **Confirm the reassessment.** Polar has reassessed and confirmed the $800,000, so the excess is a gain.\n5. **Leave out the legal fees.** The $25,000 is expensed separately.\n\nThe answer is $60,000, recognized in earnings on October 1, Year 1, and attributed to Polar.\n\nOn the exam, in a partial acquisition always add the NCI at fair value before deciding whether the result is goodwill or a gain.",
+      "followups": [
+        "What if Polar had paid $700,000 instead?",
+        "How would IFRS measure this NCI?",
+        "How does a previously held interest change the test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00614.mcq-explain-choices": 1,
+    "MCQ-BAR-00614.mcq-concept": 1,
+    "MCQ-BAR-00614.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-01095",
+  "hash": "4d2da263966d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01095.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 6 years. A retention schedule keeps data long enough to meet every legal, regulatory, contractual, and business need, and no longer, so the longest need sets the period.\n\n**2 years.** This meets only the sales team's business need. Destroying invoices after two years would break the tax rules, which require six, and the customer contract, which requires three for that customer's invoices.\n\n**3 years.** This meets the contract and the business need, but it stops three years short of the tax requirement. A retention period has to satisfy every need that applies, including the law.\n\n**6 years.** This is the answer. Six years meets the tax rules and, because the needs run at the same time, also covers the contract's three years and the sales team's two. Keeping the invoices any longer would add storage cost and breach risk without serving any need.\n\n**11 years.** This adds the three periods together: 6 + 3 + 2 = 11. The needs are not consecutive; each runs from the same starting point, so they overlap rather than stack. Holding invoices five years past the last need is the over-retention the chapter warns against: every extra record is one more that can be breached.\n\nThe confidential classification affects how the invoices are protected while they are kept, such as encryption and access controls, but not how long they are kept. At the end of the six years, the invoices should be securely deleted with documentation, unless a legal hold applies.",
+      "followups": [
+        "What overrides a retention schedule during a lawsuit?",
+        "Which SOC 2 criterion covers disposing of confidential information?",
+        "How should invoices on solid-state drives be destroyed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01095.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a retention schedule sets the period for keeping data.\n\nIn plain English, an organization should keep each kind of record as long as someone legitimately needs it, and then get rid of it. Keeping it too briefly breaks laws and contracts; keeping it too long costs money and leaves more data to be stolen.\n\nThe rule from the chapter: a retention schedule sets how long each class of data is kept, long enough to meet legal, regulatory, contractual, and business needs, and no longer. Data kept past its purpose adds cost and risk without adding value. Privacy rules make the same point: the GDPR's storage limitation principle and privacy criterion P4 require personal information to be kept only as long as needed, and the confidentiality criteria expect confidential information to be protected during its retention period (C1.1) and destroyed when that period ends (C1.2).\n\nApplied to Kingfisher: three needs apply, tax rules (six years), a customer contract (three years), and trend analysis (two years). They all run from the same point, so they overlap, and the longest, six years, satisfies all three. Any shorter period breaks a requirement; any longer one adds risk for nothing. The invoices' confidential classification governs how they are protected while kept, not how long.\n\nSee [Controls Over Confidential and Personal Data](/isc/confidentiality-privacy-and-incident-response/confidentiality-and-privacy#controls-over-confidential-and-personal-data).",
+      "followups": [
+        "Why should data classification come before other controls?",
+        "What are NIST's three levels of media sanitization?",
+        "When is crypto-shredding the practical way to delete data?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01095.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List every need that applies.** Tax rules: 6 years. Customer contract: 3 years. Sales trend analysis: 2 years.\n2. **Check whether the needs stack or overlap.** Each runs from the same starting point, so they overlap.\n3. **Take the longest need.** The longest of 6, 3, and 2 years is 6 years.\n4. **Confirm it meets every need.** Six years covers the tax rules (6 ≥ 6), the contract (6 ≥ 3), and the business need (6 ≥ 2).\n5. **Stop there.** Any period past six years serves no need and adds cost and risk.\n\nThe schedule should keep the invoices for 6 years. On the exam, take the longest applicable need, never the sum, and set aside facts such as the classification, which affect how data is protected rather than how long it is kept.",
+      "followups": [
+        "What if a lawsuit involved the largest customer's invoices?",
+        "How does the GDPR's storage limitation principle apply here?",
+        "What documentation should accompany the invoices' deletion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01095.mcq-explain-choices": 1,
+    "MCQ-ISC-01095.mcq-concept": 1,
+    "MCQ-ISC-01095.mcq-steps": 1
+  }
+}

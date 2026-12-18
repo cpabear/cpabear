@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01254",
+  "hash": "8e32c2899a90",
+  "answers": [
+    {
+      "id": "MCQ-REG-01254.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the general partner with a 15% interest and modified AGI of $90,000. To deduct a rental real estate loss against wages, an individual must own at least 10% of the activity, actively participate in it, and have modified AGI low enough to keep some of the $25,000 allowance, and a limited partner can never qualify.\n\n**General partner, 15%, $90,000.** This is the answer. A general partner who owns at least 10% and takes part in management decisions, such as approving tenants and setting rents, actively participates. With modified AGI below $100,000, the full $25,000 allowance is available against wages.\n\n**General partner, 5%, $90,000.** This partner is involved and has low income, but owns less than 10% of the activity. Without the 10% interest, the allowance is not available, and the loss is passive like any other rental loss, offsetting only passive income.\n\n**General partner, 20%, $160,000.** This partner owns enough and actively participates, but the allowance phases out as modified AGI rises from $100,000 to $150,000. At $160,000, nothing is left, so the loss is suspended.\n\n**Limited partner, 30%, $70,000.** This partner has the largest interest and the lowest income, and still cannot use the allowance. The Code treats no interest as a limited partner as one in which the partner actively participates, whatever the partner's work or income.\n\n| Partner | At least 10%? | Active participation? | Below phase-out? |\n|---|---|---|---|\n| General, 15%, $90,000 | Yes | Yes | Yes |\n| General, 5%, $90,000 | No | Yes | Yes |\n| General, 20%, $160,000 | Yes | Yes | No |\n| Limited, 30%, $70,000 | Yes | No, by statute | Yes |",
+      "followups": [
+        "How much could the 20% partner deduct at $120,000 MAGI?",
+        "Is active participation the same as material participation?",
+        "What happens to the limited partner's suspended loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01254.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the $25,000 allowance for rental real estate and why a limited partner cannot use it.\n\nThe idea: rental activities are passive however much the owner works in them, so rental losses normally offset only passive income. The Code softens that for small landlords who own a real stake and are involved in decisions, letting them deduct some rental losses against wages. A limited partner, whose role is by design a passive investment, is left out.\n\nThe rule has four parts:\n\n- The individual owns at least 10% of the rental real estate activity.\n- The individual actively participates, for example by approving tenants and setting rents.\n- Up to $25,000 of rental losses a year may be deducted against nonpassive income, and the allowance phases out as modified AGI rises from $100,000 to $150,000.\n- No interest as a limited partner counts as one in which the partner actively participates, whatever the partner's involvement.\n\nApplied to Sun Bear's partners: every partner takes part in approving tenants and setting rents, so the question turns on the other conditions. The 5% general partner fails the 10% test. The 20% general partner's $160,000 of modified AGI is past the end of the phase-out. The 30% limited partner is barred by statute. Only the 15% general partner with $90,000 of modified AGI meets every condition.\n\nSee [Rental real estate and the $25,000 allowance](/reg/taxation-of-entities/limited-partnership#rental-real-estate-and-the-25000-allowance) in the chapter.",
+      "followups": [
+        "How does the phase-out work between $100,000 and $150,000?",
+        "Why does Congress exclude limited partners from the allowance?",
+        "Can a limited partner's rental loss offset passive income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01254.mcq-explain-choices": 1,
+    "MCQ-REG-01254.mcq-concept": 1
+  }
+}

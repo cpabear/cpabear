@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01052",
+  "hash": "c90f840bfd20",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01052.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000. Only purchases of investments that are not cash equivalents are investing outflows, and whether an investment is a cash equivalent depends on its maturity on the date Bear bought it.\n\n**$30,000.** This counts only the certificate of deposit and treats the one-year Treasury bill as a cash equivalent because it had two months left at year-end. The test looks at the maturity when Bear bought the bill, which was one year. An investment never turns into a cash equivalent as it nears maturity.\n\n**$90,000.** This is the answer. The four-month certificate of deposit ($30,000) and the one-year Treasury bill ($60,000) had maturities of more than three months when Bear bought them, so both purchases are investing outflows: $30,000 + $60,000 = $90,000.\n\n**$140,000.** This adds the $50,000 Treasury note because it was issued as a five-year note. Original maturity means the maturity to the entity holding the investment, measured from the date it buys it. Bear bought the note two months before it matured, so to Bear it is a cash equivalent.\n\n**$205,000.** This reports every purchase as investing. The statement explains cash, cash equivalents, and restricted cash together, so swapping cash for a cash equivalent is a move within that total, not a cash flow.\n\n| Investment | Treatment | Why |\n|---|---|---|\n| 60-day Treasury bill | Cash equivalent | Matures within three months of purchase |\n| Five-year Treasury note | Cash equivalent | Bought two months before it matured |\n| Four-month certificate of deposit | Investing, $30,000 | More than three months to maturity when bought |\n| One-year Treasury bill | Investing, $60,000 | More than three months to maturity when bought |\n| Money market fund shares | Cash equivalent | A standard cash equivalent |",
+      "followups": [
+        "How is moving cash into a restricted account reported?",
+        "What happens when the one-year Treasury bill matures?",
+        "Is commercial paper with a 45-day maturity a cash equivalent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01052.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what \"cash\" means in the statement of cash flows. The statement explains the change in cash, cash equivalents, and restricted cash as one total. Anything inside that total is treated as cash, so trading cash for a cash equivalent is not a cash flow at all; only purchases of investments outside the total are investing outflows.\n\nThe rule: a cash equivalent is a short-term, highly liquid investment with an original maturity of three months or less from the date the entity buys it, such as Treasury bills, commercial paper, and money market funds. Two points follow from \"from the date the entity buys it.\" A long-term note bought close to maturity can qualify, because its maturity to the buyer is short. And an investment bought with a longer maturity does not become a cash equivalent later as its maturity date approaches.\n\nApplied to Bear:\n\n- The 60-day Treasury bill, the five-year note bought two months before it matured, and the money market fund shares are cash equivalents, so buying them is not reported.\n- The four-month certificate of deposit had more than three months to run when bought: a $30,000 investing outflow.\n- The one-year Treasury bill had twelve months to run when bought, even though only two were left at year-end: a $60,000 investing outflow.\n\nInvesting outflows total $90,000. The chapter covers cash equivalents and restricted cash in [What the Statement Explains](/far/financial-statement-presentation/statement-of-cash-flows#what-the-statement-explains).",
+      "followups": [
+        "Why is a six-month certificate of deposit an investing outflow?",
+        "How does restricted cash fit into the statement's totals?",
+        "How does Bear disclose its cash equivalent policy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01052.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each purchase with its maturity when Bear bought it.** 60-day bill: 60 days. Treasury note: two months. Certificate of deposit: four months. One-year bill: twelve months. Money market fund: a cash equivalent.\n2. **Apply the three-month test at the purchase date.** The 60-day bill, the Treasury note, and the money market fund pass. Their $40,000 + $50,000 + $25,000 = $115,000 stays inside cash and cash equivalents and is not reported.\n3. **Ignore the time left at year-end.** The one-year bill's two remaining months on December 31 do not matter; it was a twelve-month investment when bought.\n4. **Add the purchases that fail the test.** $30,000 + $60,000 = $90,000.\n\nInvesting outflows are $90,000. Exam habit: for every short-term investment, write down its maturity on the day it was bought, not its term when issued or the time left at year-end.",
+      "followups": [
+        "What if the certificate of deposit matured in three months?",
+        "Would selling the one-year bill early be an investing inflow?",
+        "Where does interest earned on these investments go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01052.mcq-explain-choices": 1,
+    "MCQ-FAR-01052.mcq-concept": 1,
+    "MCQ-FAR-01052.mcq-steps": 1
+  }
+}

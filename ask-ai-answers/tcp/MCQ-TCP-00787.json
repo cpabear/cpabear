@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00787",
+  "hash": "1878578cff5c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00787.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the loss on bitcoin sold on an exchange and bought back four days later. Two different rules disallow the other three losses: the wash sale rule for the Polar stock bought back, and §267 for both sales to Drew's brother.\n\n**The loss on bitcoin sold on an exchange and bought back four days later.** This is the answer. The wash sale rule applies only to stock and securities, and under current law it does not reach digital assets, such as bitcoin, that are not securities. The buyer on the exchange is not related to Drew, so §267 does not apply either, and Drew recognizes the loss for 2026.\n\n**The loss on Polar stock sold on an exchange and bought back four days later.** Buying back identical stock within 30 days after the sale makes this a wash sale. The loss is disallowed and added to the basis of the new shares, and the old shares' holding period tacks on.\n\n**The loss on bitcoin sold to his brother at fair market value.** This treats digital assets as outside §267 because they are outside the wash sale rule. Section 267 applies to any property, and a brother is a related party, so the loss is disallowed.\n\n**The loss on Polar stock sold to his brother at fair market value.** A brother is family under §267, so the loss is disallowed even though the price was fair market value. The brother can use it only to reduce a gain if he later sells the stock at a gain.",
+      "followups": [
+        "What happens to the disallowed wash sale loss on Polar stock?",
+        "Can Drew's brother ever use the disallowed losses?",
+        "Would selling bitcoin to a cousin trigger §267?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00787.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two separate loss rules that are easy to blend: the related party rule of §267 and the wash sale rule of §1091.\n\nIn plain English, §267 looks at who buys the property, and the wash sale rule looks at what the seller buys back. Each catches a different kind of loss sale, and each covers different property.\n\n| | §267 | Wash sale (§1091) |\n|---|---|---|\n| Triggered by | A sale to a related party | Buying substantially identical stock or securities within 30 days before or after the sale |\n| Property covered | Any property | Stock and securities only; under current law, not digital assets that are not securities |\n| What happens to the loss | Disallowed; the buyer can use it only to reduce a later gain | Added to the basis of the new shares, with the old holding period tacked on |\n\nDrew's four losses:\n\n- Polar stock bought back on the exchange: a wash sale, disallowed.\n- Polar stock sold to his brother: §267, disallowed.\n- Bitcoin sold to his brother: §267 still applies, because it covers any property. Disallowed.\n- Bitcoin bought back on the exchange: not a wash sale, because bitcoin is not stock or a security, and the buyer on the exchange is not related. Recognized.\n\nSo only the loss on the bitcoin sold on the exchange counts for 2026. See [Three Possible Outcomes on a Later Sale](/tcp/property-transactions/related-party-transactions#three-possible-outcomes-on-a-later-sale).",
+      "followups": [
+        "What is the brother's basis in the bitcoin?",
+        "Could a bitcoin sale to Drew's wife produce a deductible loss?",
+        "How does a wash sale change the new shares' holding period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00787.mcq-explain-choices": 1,
+    "MCQ-TCP-00787.mcq-concept": 1,
+    "MCQ-TCP-00787.mcq-remember": 1
+  }
+}

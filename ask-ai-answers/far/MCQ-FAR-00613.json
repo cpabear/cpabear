@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00613",
+  "hash": "75e95d93fa84",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00613.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $511,250. Year 2 is restated as if FIFO had always been used, and Year 2's own effect is the growth in the inventory difference during Year 2, net of tax: ($55,000 - $40,000) × 75% = $11,250.\n\n**$511,250.** This is the answer. Under FIFO, Year 2 ending inventory is $55,000 higher, which lowers Year 2 cost of goods sold by $55,000. Year 2 beginning inventory is $40,000 higher, which raises it by $40,000. Net, cost of goods sold falls and pretax income rises by $15,000, or $15,000 × 75% = $11,250 after tax: $500,000 + $11,250 = $511,250.\n\n**$515,000.** This restates Year 2 for the $15,000 before tax. A retrospective restatement includes the related tax effect, so net income rises by $11,250.\n\n**$530,000.** This adds the $40,000 difference at December 31, Year 1, net of tax: $40,000 × 75% = $30,000. That is the effect on the years before Year 2, which adjusts retained earnings at January 1, Year 2, not Year 2 income.\n\n**$541,250.** This adds the after-tax difference at December 31, Year 2: $55,000 × 75% = $41,250. That is the cumulative effect of every year through Year 2. Year 2's own share is only the $15,000 by which the difference grew during the year.\n\nThe profit-sharing plan is there to distract. Payments based on reported income are an indirect effect of the change: they are not restated, and any effect on them is recognized in Year 3, the period of change.",
+      "followups": [
+        "How much does retained earnings at January 1, Year 2, change?",
+        "Why aren't the profit-sharing payments restated?",
+        "What if FIFO inventory had been lower than weighted-average?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00613.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what a retrospective restatement does to the income of a prior period presented.\n\nUnder retrospective application, each period presented is shown as if the new principle had always been used. For an inventory change, a year's restated income depends on two balances, because cost of goods sold is beginning inventory plus purchases less ending inventory:\n\n- A higher **ending** inventory lowers cost of goods sold and raises income.\n- A higher **beginning** inventory raises cost of goods sold and lowers income.\n\nSo a year's own effect is the change in the inventory difference during that year, and the difference at the start of the earliest year presented goes to opening retained earnings instead.\n\n| Date or period | FIFO above weighted-average | Where it goes |\n|---|--:|---|\n| December 31, Year 1 | $40,000 | Retained earnings, January 1, Year 2: +$30,000 after tax |\n| Growth during Year 2 | 15,000 | Year 2 net income: +$11,250 after tax |\n| December 31, Year 2 | $55,000 | The two together |\n\nRestated Year 2 net income is $500,000 + $11,250 = $511,250.\n\nOne more rule applies. **Indirect effects**, such as profit-sharing or royalty payments based on reported income, are recognized in the period of change and are not included in the restatement, so Grizzly does not recompute Year 2 profit sharing. See [Changes in Accounting Principle](/far/special-topics-and-transactions/accounting-changes-and-error-corrections#changes-in-accounting-principle).",
+      "followups": [
+        "What entry records the change on January 1, Year 3?",
+        "What does Grizzly disclose about this change?",
+        "How would a change to LIFO be handled instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00613.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 2 ending inventory effect.** FIFO ending inventory is $55,000 higher, so Year 2 cost of goods sold falls by $55,000.\n2. **Year 2 beginning inventory effect.** FIFO beginning inventory, the December 31, Year 1, balance, is $40,000 higher, so Year 2 cost of goods sold rises by $40,000.\n3. **Net effect on Year 2 pretax income.** $55,000 - $40,000 = $15,000 increase.\n4. **Tax effect.** $15,000 × 25% = $3,750, so net income rises by $15,000 - $3,750 = $11,250.\n5. **Restated Year 2 net income.** $500,000 + $11,250 = $511,250.\n6. **Set aside the profit sharing.** It is an indirect effect, not restated, and recognized in Year 3.\n\nOn the exam, a prior year's own restatement effect is the change in the difference during that year: ending difference less beginning difference, net of tax.",
+      "followups": [
+        "What if Grizzly presented only Year 3?",
+        "What would restated Year 2 income be at a 21% tax rate?",
+        "How is Year 3 beginning inventory reported under FIFO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00613.mcq-explain-choices": 1,
+    "MCQ-FAR-00613.mcq-concept": 1,
+    "MCQ-FAR-00613.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00318",
+  "hash": "89794a8770f7",
+  "answers": [
+    {
+      "id": "MCQ-REG-00318.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $19,200. The table rates apply to the unadjusted basis, $150,000 - $50,000 = $100,000, and 2027 is the equipment's third recovery year: $100,000 × 19.20% = $19,200.\n\n**$9,216.** This applies the third-year rate to the $48,000 of basis left after two years: $100,000 - $20,000 - $32,000 = $48,000, and $48,000 × 19.20% = $9,216. That counts the decline twice. The table rates already allow for it, so they apply to the same $100,000 every year.\n\n**$19,200.** This is the answer. The unadjusted basis is cost less the Section 179 deduction (Kodiak elected out of bonus depreciation, so there is none), and the third-year rate is 19.20%: $100,000 × 19.20% = $19,200. Computed directly, it is the 40% declining balance rate on the $48,000 not yet recovered: $48,000 × 40% = $19,200.\n\n**$28,800.** This applies the rate to the full $150,000 cost: $150,000 × 19.20%. The $50,000 expensed under Section 179 comes out of the basis before MACRS, so it is never depreciated a second time.\n\n**$32,000.** This uses the second-year rate: $100,000 × 32%. The recovery years count from the year the equipment went into service, whatever the month: 2025 is year 1, 2026 is year 2, and 2027 is year 3.",
+      "followups": [
+        "What if Kodiak had claimed bonus depreciation instead?",
+        "Why does 5-year property take six tax years?",
+        "When does the 5-year schedule switch to straight-line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00318.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the IRS percentage tables work. A table rate is each year's depreciation expressed as a percentage of the asset's starting basis. Because the table already reflects the shrinking balance, it is always applied to the same base.\n\nThat base is the **unadjusted basis**: cost less any Section 179 deduction and bonus depreciation, but not less earlier years' MACRS depreciation.\n\nFor Kodiak:\n\n- Unadjusted basis: $150,000 - $50,000 = $100,000. There is no bonus depreciation, because Kodiak elected out for 5-year property.\n- Recovery years: 2025 is year 1, 2026 year 2, and 2027 year 3.\n\n| Year | Rate | Depreciation |\n|---|---:|---:|\n| 2025 | 20.00% | $20,000 |\n| 2026 | 32.00% | 32,000 |\n| 2027 | 19.20% | 19,200 |\n\nThe direct method gets the same answer from the other direction. The 200% declining balance rate for 5-year property is 40%, and the basis not yet recovered at the start of 2027 is $100,000 - $20,000 - $32,000 = $48,000: $48,000 × 40% = $19,200. The two methods agree, which is the point: either the rate changes each year (the table) or the base shrinks (direct), never both. See [Depreciation After the First Year](/reg/property-transactions/cost-recovery-depreciation-and-amortization#depreciation-after-the-first-year).",
+      "followups": [
+        "What are the last three table rates for 5-year property?",
+        "How does bonus depreciation change the unadjusted basis?",
+        "How is the first-year rate of 20% derived?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00318.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the unadjusted basis.** Cost less Section 179 and bonus depreciation: $150,000 - $50,000 - $0 = $100,000.\n2. **Count the recovery years.** 2025 is year 1, 2026 is year 2, and 2027 is year 3.\n3. **Read the rate.** Year 3 for 5-year property under the half-year convention is 19.20%.\n4. **Apply it to the unadjusted basis.** $100,000 × 19.20% = $19,200. Do not first subtract the $20,000 and $32,000 of earlier depreciation.\n5. **Check it directly, if time allows.** $100,000 - $20,000 - $32,000 = $48,000 not yet recovered, and $48,000 × 40% = $19,200.\n\nThe answer is $19,200. On the exam, when a question hands you a table, the most common trap is a choice built by applying a later year's rate to a reduced basis. With a table, the basis stays put.",
+      "followups": [
+        "What would Kodiak deduct in 2028?",
+        "What was Kodiak's total deduction for 2025?",
+        "What if Kodiak had expensed $80,000 under Section 179?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00318.mcq-explain-choices": 1,
+    "MCQ-REG-00318.mcq-concept": 1,
+    "MCQ-REG-00318.mcq-steps": 1
+  }
+}

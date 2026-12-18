@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01328",
+  "hash": "c7e5f59deecf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01328.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000. In an upstream sale, Polar recorded the intercompany profit, so the noncontrolling interest's share is based on Polar's income adjusted for the profit realized from beginning inventory and deferred in ending inventory.\n\n**$38,000.** This reverses both adjustments: 25% × ($160,000 - $12,000 + $4,000) = 25% × $152,000. Profit in beginning inventory was deferred last year and is realized this year, so it is added; profit in ending inventory is deferred, so it is subtracted.\n\n**$39,000.** This subtracts the $4,000 in ending inventory but forgets the $12,000 in beginning inventory: 25% × $156,000. The $12,000 was eliminated in the Year 1 statements, and Bear sold those goods to outsiders in Year 2, so the group earns it in Year 2.\n\n**$40,000.** This is 25% of Polar's reported $160,000 with no adjustment, which would be right only if the sales were downstream. Polar is the seller, so its income includes the profit, and the noncontrolling interest shares in the adjustments.\n\n**$42,000.** This is the answer: 25% × ($160,000 + $12,000 - $4,000) = 25% × $168,000.\n\nTwo facts are distractors. The $90,000 of intercompany sales is eliminated against cost of goods sold, which changes no one's income. The $40,000 of dividends reduces the noncontrolling interest's balance, not its share of net income.",
+      "followups": [
+        "How much of the net $8,000 adjustment goes to Bear?",
+        "What is the elimination entry for the ending inventory profit?",
+        "How would the answer change if the sales were downstream?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01328.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how unrealized profit on upstream inventory sales affects the noncontrolling interest's share of income, across two years.\n\nThe idea: when a subsidiary sells to its parent, the profit is in the subsidiary's books. The noncontrolling interest owns part of the subsidiary, so it shares in deferring that profit until the goods leave the group, and in recognizing it when they do.\n\nThe rule: profit in ending inventory is deferred by increasing cost of goods sold. Profit deferred last year that is still in beginning inventory is realized this year, when the buyer sells the goods to outsiders, by reducing cost of goods sold. For an upstream sale, both adjustments change the subsidiary's adjusted net income, and the noncontrolling interest takes its percentage of the result.\n\nApplied here: Polar's reported income is $160,000. Add the $12,000 realized from Bear's beginning inventory and subtract the $4,000 deferred in ending inventory: $168,000. The noncontrolling interest's 25% share is $42,000. Had the sales been downstream, the adjustments would fall entirely on Bear, and the noncontrolling interest would take 25% of $160,000.\n\nSee [Upstream Sale (Subsidiary to Parent)](/far/special-topics-and-transactions/consolidated-financial-statements#upstream-sale-subsidiary-to-parent).",
+      "followups": [
+        "Why does beginning inventory profit reduce cost of goods sold?",
+        "How do Polar's dividends affect the noncontrolling interest's balance?",
+        "What if Bear still held the beginning inventory goods?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01328.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the direction.** Polar sells to Bear, so the sales are upstream and the noncontrolling interest shares the adjustments.\n2. **Start with Polar's reported income.** $160,000.\n3. **Add profit realized from beginning inventory.** Bear sold those goods to outsiders in Year 2: $160,000 + $12,000 = $172,000.\n4. **Subtract profit deferred in ending inventory.** $172,000 - $4,000 = $168,000.\n5. **Apply the noncontrolling percentage.** 25% × $168,000 = $42,000.\n6. **Set aside the rest.** The $90,000 of intercompany sales and the $40,000 of dividends do not change the share of income.\n\nNet income attributable to the noncontrolling interest is $42,000. On the exam, write a sign next to each inventory profit: beginning adds, ending subtracts.",
+      "followups": [
+        "How does this affect consolidated cost of goods sold?",
+        "What if the ending inventory profit were $15,000?",
+        "How much of the adjustment does Bear absorb?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01328.mcq-explain-choices": 1,
+    "MCQ-FAR-01328.mcq-concept": 1,
+    "MCQ-FAR-01328.mcq-steps": 1
+  }
+}

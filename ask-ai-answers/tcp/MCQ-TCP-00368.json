@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00368",
+  "hash": "20bb7f3c4991",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00368.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000; $0. The decrease in Sarah's share of liabilities is cash too, and with it the cash exceeds her basis, leaving nothing for the land.\n\n**$0; $0.** This gets the land right but treats the excess cash as tax-free. Sarah receives $25,000 of cash plus a $20,000 deemed cash distribution, $45,000 in all, against a $40,000 basis. Cash in excess of outside basis is gain: $45,000 - $40,000 = $5,000.\n\n**$0; $15,000.** This leaves out the $20,000 decrease in Sarah's share of Grizzly's liabilities. Counting only the $25,000 of cash, her basis would fall to $15,000 and the land would take it. But paying off the loan reduces her share of liabilities, which is treated as a cash distribution, so it comes out of basis too.\n\n**$5,000; $0.** This is the answer. Cash comes out first: $25,000 + $20,000 = $45,000, which exceeds her $40,000 basis by $5,000, recognized as gain. Her outside basis is then zero, and the land takes the lesser of Grizzly's $30,000 basis or her $0 remaining basis: $0.\n\n**$5,000; $30,000.** This gets the gain right but carries over Grizzly's $30,000 basis in the land. In a nonliquidating distribution, a partner's basis in distributed property can never exceed her outside basis remaining after cash, and Sarah has none left.\n\nThe land's $50,000 FMV is there to distract. A partner takes property at a carryover basis, limited by outside basis; FMV does not enter. The fact that Grizzly has no income or loss for the year keeps the basis at $40,000 when the distribution is tested.",
+      "followups": [
+        "Is Sarah's $5,000 gain capital or ordinary?",
+        "What happens to the land's lost $30,000 of basis?",
+        "What if the loan payoff happened the next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00368.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a nonliquidating distribution of cash and property when a decrease in the partner's share of liabilities is part of the cash.\n\nA distribution that does not end a partner's interest is usually tax-free; the partner just reduces outside basis. Gain arises only when cash exceeds basis, and the partner never recognizes a loss. \"Cash\" includes marketable securities and any decrease in the partner's share of partnership liabilities.\n\nThe order matters:\n\n1. Cash, including deemed cash from a liability decrease, reduces outside basis first. Any excess over basis is gain.\n2. Property then takes the **lesser of** the partnership's inside basis or the partner's outside basis left after the cash.\n\n| Sarah's outside basis | Amount |\n|---|---:|\n| Before the distribution | $40,000 |\n| Less cash distributed | (25,000) |\n| Less decrease in share of liabilities | (20,000) |\n| Shortfall, recognized as gain | ($5,000) |\n| Outside basis after the cash | $0 |\n| Basis in the land: lesser of $30,000 or $0 | $0 |\n\nSo Sarah recognizes $5,000 of gain and takes the land at a $0 basis. See [Nonliquidating Distributions](/tcp/entity-tax-compliance/partnerships#nonliquidating-distributions).",
+      "followups": [
+        "Why can't a partner recognize a loss here?",
+        "What if Grizzly had distributed only the land?",
+        "What would a §754 election do for Grizzly here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00368.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the deemed cash.** Paying off the loan reduces Sarah's share of Grizzly's liabilities by $20,000, treated as a cash distribution.\n2. **Total the cash.** $25,000 + $20,000 = $45,000.\n3. **Compare it with outside basis.** $45,000 - $40,000 = $5,000 more than basis, recognized as gain.\n4. **Set outside basis after the cash.** Zero; basis cannot go below zero.\n5. **Assign basis to the land.** The lesser of Grizzly's $30,000 inside basis or Sarah's $0 remaining outside basis: $0.\n6. **Answer in the order asked.** Gain, then the land's basis: $5,000; $0.\n\nAnswer: $5,000; $0.\n\nWhenever a distribution question mentions a change in the partner's share of liabilities, add it to the cash before you compare with basis. That line turns a tax-free distribution into a taxable one here.",
+      "followups": [
+        "What if Sarah's outside basis were $60,000?",
+        "What if the loan reduction were only $10,000?",
+        "What if Grizzly had $10,000 of income this year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00368.mcq-explain-choices": 1,
+    "MCQ-TCP-00368.mcq-concept": 1,
+    "MCQ-TCP-00368.mcq-steps": 1
+  }
+}

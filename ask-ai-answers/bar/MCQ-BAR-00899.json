@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00899",
+  "hash": "9acd10f72fc7",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00899.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $800,000. In the GASB 103 format, income before unusual or infrequent items includes the operating loss, the noncapital subsidy, and all other nonoperating items, including the capital grant: ($600,000) + $900,000 - $200,000 + $700,000 = $800,000.\n\n**$100,000.** This leaves out the $700,000 capital grant: ($600,000) + $900,000 - $200,000 = $100,000. That follows the superseded GASB 34 format, which listed capital contributions below \"income before contributions, transfers, and special and extraordinary items.\" Under GASB 103, capital contributions are other nonoperating revenues, so they come before this subtotal.\n\n**$300,000.** This stops at operating income (loss) and noncapital subsidies: ($600,000) + $900,000 = $300,000. The other nonoperating items, the $200,000 of interest and the $700,000 capital grant, follow that subtotal and come before income before unusual or infrequent items.\n\n**$400,000.** This also subtracts the $400,000 of flood damage: $800,000 - $400,000 = $400,000. That figure is the increase in fund net position. The flood, the first in the city's history, is infrequent in occurrence, so it is an unusual or infrequent item, reported separately after this subtotal.\n\n**$800,000.** This is the answer. Operating loss: $5,000,000 - $5,600,000 = ($600,000). Add the state operating grant, a noncapital subsidy because it keeps fares lower and the state gets nothing in return: $300,000. Then subtract interest expense, a financing item, and add the federal capital grant: $300,000 - $200,000 + $700,000 = $800,000.",
+      "followups": [
+        "Why is the state grant a noncapital subsidy?",
+        "What notes go with an unusual or infrequent item?",
+        "How would a transfer in for buses be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00899.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the order of captions GASB 103 requires in the statement of revenues, expenses, and changes in fund net position.\n\nThe idea: the statement peels away layers, from the fund's day-to-day business outward. First the operations, then the subsidies that keep its prices down, then everything else that is nonoperating, and finally the rare events that should not distort the picture of a normal year.\n\nThe required order, applied to the transit fund:\n\n| Caption | Transit fund |\n|---|--:|\n| Operating revenues | $5,000,000 |\n| Operating expenses | (5,600,000) |\n| **Operating income (loss)** | **(600,000)** |\n| Noncapital subsidies: state operating grant | 900,000 |\n| **Operating income (loss) and noncapital subsidies** | **300,000** |\n| Other nonoperating: interest expense | (200,000) |\n| Other nonoperating: federal capital grant | 700,000 |\n| **Income (loss) before unusual or infrequent items** | **800,000** |\n| Unusual or infrequent item: flood damage | (400,000) |\n| **Increase in fund net position** | **$400,000** |\n\nTwo pieces of GASB 103 decide this question. Capital contributions, such as capital grants, are now other nonoperating revenues, not a separate line further down as in the old GASB 34 format. And unusual or infrequent items replaced special and extraordinary items: a transaction that is unusual in nature **or** infrequent in occurrence, such as the city's first flood, is shown separately as the last flow before the change in net position.\n\nSee [The Required Format](/bar/governmental-financial-statements/proprietary-funds-financial-statements#the-required-format).",
+      "followups": [
+        "What does unusual or infrequent mean exactly?",
+        "Where would a transfer out to the General Fund go?",
+        "Where would a gain on selling old buses go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00899.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute operating income (loss).** $5,000,000 - $5,600,000 = ($600,000).\n2. **Add noncapital subsidies.** The state grant keeps fares lower and the state receives nothing in return, so it is a noncapital subsidy: ($600,000) + $900,000 = $300,000. This is operating income (loss) and noncapital subsidies.\n3. **Add the other nonoperating items.** Interest expense on the revenue bonds is a financing expense, and the federal capital grant is a capital contribution: $300,000 - $200,000 + $700,000 = $800,000.\n4. **Stop before the flood.** The uninsured flood damage is infrequent, the first flood in the city's history, so it is an unusual or infrequent item, reported after this subtotal.\n\nThe answer is $800,000.\n\nThe flood then brings the increase in fund net position to $800,000 - $400,000 = $400,000.\n\nOn the exam, sketch the four subtotals in order before placing any item. Most wrong choices in format questions are a correct subtotal from the wrong line.",
+      "followups": [
+        "Where does depreciation belong in this format?",
+        "Would a capital grant ever count as a noncapital subsidy?",
+        "Is interest expense ever an operating expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00899.mcq-explain-choices": 1,
+    "MCQ-BAR-00899.mcq-concept": 1,
+    "MCQ-BAR-00899.mcq-steps": 1
+  }
+}

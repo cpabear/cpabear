@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00154",
+  "hash": "6dc2280e7cd5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00154.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. The 529 election uses up the grandson's 2026 exclusion, and the trust gift is a future interest with no exclusion.\n\n**$41,000.** This gives the trust gift an annual exclusion: $60,000 - $19,000. The niece cannot use or enjoy the trust property for 10 years and has no right to withdraw it, so the gift is a future interest, which gets no exclusion. All $50,000 is taxable.\n\n**$50,000.** This lets the $10,000 birthday gift escape tax, as if it had an exclusion of its own. The 5-year election treats $95,000 ÷ 5 = $19,000 of the 529 contribution as a 2026 gift to the grandson, and that uses his entire $19,000 exclusion for the year. The birthday gift is fully taxable.\n\n**$60,000.** This is the answer. The 2026 slice of the 529 contribution, $19,000, is covered by the grandson's exclusion. The $10,000 birthday gift has no exclusion left, and the $50,000 trust gift never had one: $10,000 + $50,000 = $60,000.\n\n**$136,000.** This ignores the 5-year election and treats all $95,000 as a 2026 gift: $95,000 + $10,000 - $19,000 = $86,000 to the grandson, plus the $50,000 trust gift. The election spreads the contribution evenly over 2026 through 2030.",
+      "followups": [
+        "What happens to the 529 gifts in 2027 through 2030?",
+        "What if the niece's trust had a Crummey power?",
+        "Does Dana have to file Form 709 for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00154.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limits of the annual exclusion: it is allowed once per donee per year, and only for a present interest.\n\nA **present interest** means the donee can use, possess, or enjoy the property now. A trust that holds property for 10 years with no withdrawal right gives only a **future interest**, which gets no exclusion, so every dollar is taxable. A Crummey withdrawal power would have made it a present interest.\n\nA 529 plan contribution qualifies for the exclusion, and a donor can elect to treat a large contribution as made ratably over 5 years, using 5 years of exclusions at once. The election does not create extra exclusion. It assigns one slice to each year, so in each of those years the donee's exclusion is already spoken for.\n\n| Gift | 2026 amount | Exclusion | Taxable |\n|---|---:|---:|---:|\n| 529 slice to the grandson ($95,000 ÷ 5) | $19,000 | ($19,000) | $0 |\n| Birthday cash to the grandson | 10,000 | 0 | 10,000 |\n| Accumulation trust for the niece | 50,000 | 0 | 50,000 |\n| Total | | | $60,000 |\n\nThe grandson's exclusion is filled by the 529 slice, and the niece's trust never qualified, so Dana's taxable gifts are $60,000. See [The Annual Exclusion](/tcp/gift-taxation/#the-annual-exclusion).",
+      "followups": [
+        "What makes a trust gift a present interest?",
+        "Would paying the grandson's tuition directly use his exclusion?",
+        "Could a spouse's gift splitting help with the 529 plan?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00154.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spread the 529 contribution.** $95,000 ÷ 5 = $19,000 treated as a gift to the grandson in each of 2026 through 2030.\n2. **Apply the grandson's 2026 exclusion.** The $19,000 slice uses all of it: $19,000 - $19,000 = $0 taxable.\n3. **Add the birthday gift.** No exclusion is left for the grandson, so the $10,000 is fully taxable.\n4. **Classify the trust gift.** The niece waits 10 years and cannot withdraw anything: a future interest, with no exclusion. All $50,000 is taxable.\n5. **Total.** $0 + $10,000 + $50,000 = $60,000.\n\nAnswer: $60,000.\n\nOn the exam, treat each donee's exclusion as a single $19,000 bucket for the year. Once a 529 slice fills it, every other gift to that donee that year is taxable.",
+      "followups": [
+        "How much is taxable if Dana skipped the 5-year election?",
+        "What if the birthday gift went to the niece instead?",
+        "Why can't the niece's unused exclusion cover the trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00154.mcq-explain-choices": 1,
+    "MCQ-TCP-00154.mcq-concept": 1,
+    "MCQ-TCP-00154.mcq-steps": 1
+  }
+}

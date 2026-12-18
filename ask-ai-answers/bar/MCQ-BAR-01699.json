@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01699",
+  "hash": "43e0db4e6519",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01699.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Unclaimed property held in a trust for its owners. Private-purpose trust funds report trust arrangements, other than pension plans and investment pools, that benefit individuals, private organizations, or other governments.\n\n**Gifts held in a trust for county parks.** Donations are voluntary nonexchange transactions, which the GASB 84 fiduciary test excludes, and the earnings pay for the county's own parks. Calling the arrangement a trust does not make it fiduciary. Because only the earnings may be spent on the county's program, it belongs in a permanent fund.\n\n**Property taxes collected for school districts.** The taxes belong to the districts, so the activity is fiduciary, but they are not held in a qualifying trust. Fiduciary activities outside a trust go in a custodial fund. The mistake is treating every activity for others as a trust.\n\n**The school districts' share of the investment pool.** This is fiduciary and held in a trust, but it has its own fund type. The external portion of an investment pool the government operates goes in an investment trust fund.\n\n**Unclaimed property held in a trust.** Escheat property belongs to its owners, who may come forward to claim it, and here it is held in a trust for them. It is not a pension plan or an investment pool, so it falls in the trust fund that takes every other trust arrangement: the private-purpose trust fund.\n\n| Activity | Fund |\n|---|---|\n| Gifts for county parks, earnings only | Permanent fund |\n| Taxes for school districts, no trust | Custodial fund |\n| Districts' share of the pool, in trust | Investment trust fund |\n| Unclaimed property, in trust | Private-purpose trust fund |",
+      "followups": [
+        "Why are scholarship gifts no longer a private-purpose trust?",
+        "What replaced agency funds under GASB 84?",
+        "Where does the county's own share of the pool go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01699.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how fiduciary activities are sorted among the four fiduciary fund types. The idea: once an activity passes the fiduciary test, the fund depends on what the resources are and whether they are held in a qualifying trust.\n\nThe rule:\n\n- **Pension (and other employee benefit) trust funds** hold pension and OPEB plan resources in a qualifying trust.\n- **Investment trust funds** hold the external portion of an investment pool the government operates, in a trust.\n- **Private-purpose trust funds** hold every other trust arrangement that benefits individuals, private organizations, or other governments, such as escheat property held in trust for its owners.\n- **Custodial funds** take fiduciary activities that are not reported in one of the trust funds, such as taxes collected for other governments.\n\nTwo cautions. First, a trust alone does not make an activity fiduciary: donated resources come from voluntary nonexchange transactions, which GASB 84 excludes, so gifts whose earnings support the government's own programs go in a permanent fund. Second, the private-purpose trust fund takes the remaining trusts, not every remaining fiduciary activity; arrangements outside a trust go to the custodial fund.\n\nApplied here, only the unclaimed property is a trust arrangement for individuals that is neither a pension plan nor an investment pool, so it goes in the private-purpose trust fund.\n\nThe table in [Types of Fiduciary Funds](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#types-of-fiduciary-funds) lists each fund type with examples.",
+      "followups": [
+        "How did custodial funds change reporting from agency funds?",
+        "When would the pool's external share go in a custodial fund?",
+        "What makes a pension plan's trust a qualifying trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01699.mcq-explain-choices": 1,
+    "MCQ-BAR-01699.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-01088",
+  "hash": "0a1c999420c3",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01088.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Park fees that a council ordinance commits to parks provide most of its inflows.\" A special revenue fund is defined by its revenue, and its foundation must be a specific revenue source that is restricted or committed and expected to keep providing a substantial portion of its inflows.\n\n**Transfers from the general fund assigned by the finance director.** Assigned resources may flow into a special revenue fund once it exists, but they cannot be its foundation. An activity financed mainly by assigned general fund transfers belongs in the general fund.\n\n**Investment earnings the council intends to use for parks.** The council's intent, without formal action, makes the earnings assigned at most. That fails the same way: assigned resources cannot be the foundation.\n\n**A state grant restricted to park programs, which ends this year.** The restriction passes the first half of the test, but the source must also be expected to continue to provide a substantial portion of the fund's inflows. A grant ending this year cannot sustain the fund going forward.\n\n**Park fees that a council ordinance commits to parks.** This is the answer. The fees are a specific revenue source, and the ordinance is formal action of the council, the city's highest level of decision-making authority, so the fees are committed. They provide most of the inflows, and nothing suggests they will stop. Committed is enough; the revenue does not have to be restricted by an outside party.",
+      "followups": [
+        "Could the general fund transfers still flow into the parks fund?",
+        "What if the state grant were renewed each year?",
+        "Which purposes are excluded from special revenue funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01088.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the test a special revenue fund must pass to exist.\n\nThe idea: a special revenue fund is not just a convenient bucket for one department. GASB 54 lets a government set one up only when specific revenues are legally or formally tied to a purpose. Without that tie, the activity is simply part of the general fund.\n\nThe rule: one or more specific revenue sources that are **restricted or committed** to a purpose other than debt service or capital projects must be the fund's foundation, and they must be expected to continue to provide a **substantial portion** of its inflows. Other resources, such as investment earnings or general fund transfers, may also flow in if they are restricted, committed, or assigned to the purpose, but they cannot be the foundation.\n\n| Proposed foundation | Constraint | Continuing? | Qualifies? |\n|---|---|---|---|\n| General fund transfers assigned by the finance director | Assigned | Yes | No |\n| Investment earnings the council intends for parks | Assigned at most | Yes | No |\n| State grant for parks ending this year | Restricted | No | No |\n| Park fees committed by council ordinance | Committed | Yes | Yes |\n\nOnly the committed park fees meet both halves of the test, so the city may report its parks department in a special revenue fund when those fees provide most of the inflows. See [Special Revenue Funds](/bar/governmental-transactions-and-items/fund-balances-and-components#special-revenue-funds).",
+      "followups": [
+        "What happens if the committed fees later stop?",
+        "How would the park fees be classified in fund balance?",
+        "Is a state motor fuel tax a valid foundation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01088.mcq-explain-choices": 1,
+    "MCQ-BAR-01088.mcq-concept": 1,
+    "MCQ-BAR-01088.mcq-remember": 1
+  }
+}

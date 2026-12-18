@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00716",
+  "hash": "80209e2af23e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00716.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Dividends a donor requires Polar to add to an endowment.\" NFPs classify cash flows the way businesses do, with one addition: contributions and investment income that donors restrict to long-term purposes, acquiring long-lived assets or establishing or adding to an endowment, are financing inflows.\n\n**Dividends earned on investments that no donor has restricted.** These are operating inflows, the same as the interest and dividends a business receives. With no donor restriction, nothing moves them to financing.\n\n**Proceeds from selling investments held in the endowment.** Selling investments is an investing activity. Holding the investments in an endowment does not change that: the financing inflow happened when the endowment gift came in, and buying and selling its investments afterward is investing.\n\n**A cash gift restricted to next year's tutoring program.** A donor restriction alone does not make a gift financing. A program is a current operating purpose, even if the money will be spent next year, so this is an operating inflow. Only a restriction to a long-term purpose moves a gift to financing.\n\n**Dividends a donor requires Polar to add to an endowment.** This is the answer. The donor has restricted this investment income to increasing an endowment, a long-term purpose, so it is reported like the endowment gift itself: a financing inflow.",
+      "followups": [
+        "How is a gift restricted to buying equipment classified?",
+        "What if the board, not a donor, added dividends to the endowment?",
+        "Where do purchases of endowment investments go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00716.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP classifies cash receipts in its statement of cash flows. NFPs follow the same ASC 230 rules as businesses: operating, investing, and financing. The one NFP-specific rule covers donor-restricted receipts.\n\nThe idea: a business raises long-term capital by borrowing or issuing stock, both financing activities. An NFP has no stock, so gifts that donors restrict to building its long-term base, an endowment or a building, play a similar role and are financing inflows too. The rule covers both contributions and investment income that donors restrict to those purposes.\n\n| Receipt | Classification |\n|---|---|\n| Contributions without donor restrictions, or restricted to programs or current operations | Operating |\n| Interest and dividends with no donor restriction | Operating |\n| Sales and purchases of investments, endowment or not | Investing |\n| Contributions and investment income restricted by donors to long-lived assets or endowment | Financing |\n\nApplied to Polar: the unrestricted dividends are operating, the endowment investment sales are investing, and the gift for next year's tutoring program is operating, because a program is a current purpose however far ahead it runs. The dividends a donor requires Polar to add to an endowment are investment income restricted to a long-term purpose, so they are the financing inflow.\n\nOnly a donor's restriction counts. If Polar's board chose to add unrestricted dividends to an endowment, they would stay operating. See [Statement of Cash Flows](/far/specialized-reporting/not-for-profit-accounting#statement-of-cash-flows).",
+      "followups": [
+        "Is a gift restricted to a new building financing too?",
+        "How does the indirect method treat endowment gifts?",
+        "Where do proceeds from a bank loan go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00716.mcq-explain-choices": 1,
+    "MCQ-FAR-00716.mcq-concept": 1,
+    "MCQ-FAR-00716.mcq-remember": 1
+  }
+}

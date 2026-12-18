@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00455",
+  "hash": "5df8b21e1834",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00455.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reperformance. The auditor took the same records Sloth's accountant used, the June bank statement and the general ledger cash account, and independently prepared the reconciliation itself. Independently executing a procedure or control the entity performed is reperformance.\n\n**Inspection.** Inspection examines records, documents, or tangible assets. Reading the accountant's reconciliation, or looking for the controller's sign-off on it, would be inspection. The auditor did more than read it: it redid it.\n\n**Recalculation.** Recalculation checks the mathematical accuracy of a document or record, such as footing the accountant's reconciliation or checking its arithmetic. That works from the entity's document. Here the auditor built its own reconciliation from the source records, which goes beyond checking the math.\n\n**Reperformance.** This is the answer. Preparing the reconciliation from the bank statement and the ledger, then comparing it with Sloth's, is the auditor's independent execution of the entity's procedure.\n\n**Observation.** Observation is watching others perform a process, such as watching the accountant prepare the reconciliation. The auditor did the work itself rather than watching anyone.\n\nThe controller's approval is a detail that hints at a control, and that is fine: depending on its purpose, the same reperformance could test the reconciliation control or serve as a substantive test of the cash balance. The purpose does not change the type of procedure.",
+      "followups": [
+        "How would this differ as a test of controls versus substantive?",
+        "What makes inspection different from observation?",
+        "Can recalculation be done with data analytics tools?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00455.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the seven types of audit procedures, and in particular the line between recalculation and reperformance.\n\nThe standards list seven: inspection, observation, external confirmation, recalculation, reperformance, analytical procedures, and inquiry. Each can serve as a risk assessment procedure, a test of controls, or a substantive procedure, depending on its purpose, so the type describes what the auditor does, not why.\n\nFour of them are easy to blur when the subject is a reconciliation:\n\n| Procedure | What the auditor does with Sloth's bank reconciliation |\n|---|---|\n| Inspection | Reads the reconciliation or checks for the controller's approval |\n| Observation | Watches the accountant prepare it |\n| Recalculation | Foots it and checks its arithmetic |\n| Reperformance | Prepares its own reconciliation from the bank statement and the ledger |\n\nThe key difference is where the auditor starts. Recalculation starts from the entity's document and checks its math. Reperformance starts from the same inputs the entity used and carries out the procedure independently, so it tests the whole process, not just the totals.\n\nSloth's auditor obtained the June bank statement and the general ledger cash account, prepared the reconciliation independently, and compared it with the accountant's. That is reperformance. See [Audit Procedures for Obtaining Evidence](/aud/audit-evidence-and-procedures/audit-evidence#audit-procedures-for-obtaining-evidence).",
+      "followups": [
+        "Which of the seven procedures is weakest on its own?",
+        "When is an analytical procedure a substantive procedure?",
+        "What is an example of external confirmation for cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00455.mcq-explain-choices": 1,
+    "MCQ-AUD-00455.mcq-concept": 1,
+    "MCQ-AUD-00455.mcq-remember": 1
+  }
+}

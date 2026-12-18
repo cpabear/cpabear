@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00868",
+  "hash": "4ee46ac698db",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00868.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $100,000. EBITDA excludes interest, depreciation, and amortization, so what matters is how each classification reports the lease cost:\n\n- **Finance lease:** amortization of the right-of-use asset, $80,000, and interest on the lease liability, $32,000. EBITDA adds both back, so it stays at $1,000,000.\n- **Operating lease:** a single straight-line lease cost of $100,000, reported among operating expenses. It reduces EBITDA to $1,000,000 - $100,000 = $900,000.\n\nThe difference is $1,000,000 - $900,000 = $100,000.\n\n**$0.** This assumes the classification does not matter because both kinds of lease are on the balance sheet. They are, but they differ in the income statement: only the operating lease cost reduces EBITDA.\n\n**$20,000.** This compares the $100,000 operating lease cost with the $80,000 of amortization: $100,000 - $80,000. That is the difference in EBIT, not in EBITDA. EBITDA also adds back the amortization, so none of the finance lease's cost reduces it.\n\n**$68,000.** This deducts the $32,000 of interest from EBITDA under the finance lease: $100,000 - $32,000. EBITDA is earnings before interest, so the interest is added back too.\n\n**$100,000.** This is the answer.\n\nThe cash is identical either way: Grizzly pays $100,000 at the end of each year under both classifications. The $400,000 at commencement is background; it explains the $80,000 of amortization ($400,000 ÷ 5 years) but does not enter the comparison.",
+      "followups": [
+        "Why does an operating lease cost reduce EBITDA?",
+        "How does lease classification affect debt-to-EBITDA?",
+        "Why does EBITDA add back amortization at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00868.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Under ASC 842, both finance and operating leases go on the balance sheet, so they look alike in the leverage ratios. They still differ in the income statement, and that difference reaches EBITDA.\n\n- A **finance lease** produces amortization of the right-of-use asset and interest on the lease liability. EBITDA adds back both amortization and interest, so a finance lease does not reduce EBITDA at all.\n- An **operating lease** produces a single straight-line lease cost, reported among operating expenses. It is neither interest, depreciation, nor amortization, so the whole cost reduces EBITDA.\n\nFor Grizzly in Year 1:\n\n| | Finance lease | Operating lease |\n|---|---:|---:|\n| EBITDA before lease costs | $1,000,000 | $1,000,000 |\n| Lease costs that reduce EBITDA | 0 | (100,000) |\n| EBITDA | $1,000,000 | $900,000 |\n\nThe finance lease's $80,000 of amortization and $32,000 of interest sit below EBITDA. So EBITDA is $100,000 higher if the lease is a finance lease, even though Grizzly pays the same $100,000 in cash either way. Because lenders often cap debt-to-EBITDA in loan covenants, the classification can matter in practice. See [Leases and the Ratios](/far/specialized-reporting/financial-ratio-analysis#leases-and-the-ratios).",
+      "followups": [
+        "Do the two classifications affect debt-to-assets differently?",
+        "Which classification gives the higher EBIT, and by how much?",
+        "Would the EBITDA difference change in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00868.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from EBITDA before lease costs.** $1,000,000.\n2. **Finance lease.** Amortization of $80,000 and interest of $32,000 are both excluded from EBITDA, so EBITDA stays at $1,000,000.\n3. **Operating lease.** The $100,000 lease cost is an operating expense, so EBITDA is $1,000,000 - $100,000 = $900,000.\n4. **Compare.** $1,000,000 - $900,000 = $100,000 higher under the finance lease.\n5. **Note the cash.** Grizzly pays $100,000 at the end of the year either way; the difference is only in how the cost is labeled in the income statement.\n\nOn the exam, sort each lease cost by whether EBITDA's name covers it. Interest and amortization are covered; a single operating lease cost is not, so it reduces EBITDA in full.",
+      "followups": [
+        "What if the annual payments were $120,000 instead?",
+        "How does each classification affect Year 1 net income?",
+        "Why is the cash paid the same under both classifications?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00868.mcq-explain-choices": 1,
+    "MCQ-FAR-00868.mcq-concept": 1,
+    "MCQ-FAR-00868.mcq-steps": 1
+  }
+}

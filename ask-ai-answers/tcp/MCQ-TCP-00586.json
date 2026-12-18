@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00586",
+  "hash": "8845388b73e2",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00586.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,700. Distributing Land A is treated as a sale at FMV, which recognizes a $90,000 gain, of which $70,000 is built-in gain at conversion. Land B's loss is not recognized, so it offsets nothing, and 21% × $70,000 = $14,700.\n\n**$0.** This treats a distribution as outside the tax because nothing is sold. A distribution of appreciated property is treated as if the corporation sold it for its FMV, and within the recognition period that triggers the built-in gains tax just as a sale would.\n\n**$4,200.** This is 21% × $20,000, Land A's appreciation after conversion ($150,000 - $130,000). That is the part of the gain the tax does not reach. The built-in gain is the $130,000 - $60,000 = $70,000 that existed on January 1, 2024.\n\n**$10,500.** This is 21% × ($70,000 - $20,000), netting Land B's $20,000 loss ($50,000 basis - $30,000 FMV) against Land A's built-in gain. A loss on distributed property is never recognized, so there is no recognized built-in loss to offset.\n\n**$14,700.** This is the answer. Land A's gain is $150,000 - $60,000 = $90,000, and its recognized built-in gain is the lesser of that or its $70,000 built-in gain at conversion. $70,000 is within the $150,000 of NUBIG and the $300,000 of taxable income, so the tax is 21% × $70,000 = $14,700.\n\nThe distribution falls within the recognition period, 2024 through 2028. Had Panda sold Land B to an unrelated buyer and distributed the cash, its $20,000 loss would have been recognized, all of it within Land B's $25,000 built-in loss at conversion ($50,000 - $25,000), and the tax would have been 21% × $50,000 = $10,500.",
+      "followups": [
+        "What if Panda had bought Land B after conversion?",
+        "Do the shareholders report Land A's $90,000 gain?",
+        "What if Panda waited until 2029 to distribute?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00586.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: a distribution of property is taxed as a sale, and a recognized built-in loss must actually be recognized.\n\nIn plain English, an S corporation cannot dodge the built-in gains tax by handing appreciated assets to its shareholders instead of selling them. A distribution is treated as a sale at FMV, so within the recognition period it produces recognized built-in gain the same way. But the deemed-sale rule only works one way: a corporation recognizes gain on distributed property, never loss. A built-in loss asset that is distributed rather than sold produces no recognized built-in loss.\n\n| Parcel | Deemed sale at FMV | Built-in amount at conversion | Recognized for the tax |\n|---|---:|---:|---:|\n| Land A | $90,000 gain | $70,000 gain | $70,000 gain |\n| Land B | $20,000 loss | $25,000 loss | 0 (loss not recognized) |\n| Net recognized built-in gain | | | $70,000 |\n\nLand A is limited to its $70,000 built-in gain, because the other $20,000 of its gain arose after conversion. The $70,000 fits within the $150,000 of NUBIG and the $300,000 of taxable income, so the tax is 21% × $70,000 = $14,700.\n\nThe planning point: sell loss property and distribute the cash. A sale of Land B would have produced a recognized loss to set against Land A's gain. See [Distributing Property](/tcp/entity-tax-planning/tax-planning-for-s-corporations#distributing-property).",
+      "followups": [
+        "Why is a distributed loss never recognized?",
+        "What basis do the shareholders take in Land B?",
+        "How much NUBIG remains after this distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00586.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the recognition period.** Panda converted January 1, 2024, so the period runs through 2028. The 2026 distribution is inside it.\n2. **Treat Land A as sold at FMV.** $150,000 - $60,000 = $90,000 gain.\n3. **Find Land A's built-in gain at conversion.** $130,000 - $60,000 = $70,000. Recognized built-in gain is the lesser: $70,000.\n4. **Check Land B.** FMV $30,000 is below basis $50,000, but a loss on distributed property is not recognized. No recognized built-in loss.\n5. **Check the limits.** $70,000 is within the $150,000 of NUBIG and the $300,000 of taxable income, and there are no carryforwards.\n6. **Apply the rate.** 21% × $70,000 = $14,700.\n\nAnswer: $14,700.\n\nA distribution counts as a sale for gains only. Before netting a built-in loss, ask whether the loss was recognized at all.",
+      "followups": [
+        "What if Land A's FMV when distributed were $120,000?",
+        "What if Panda's taxable income were $50,000?",
+        "Does the built-in gains tax reduce the gain passed through?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00586.mcq-explain-choices": 1,
+    "MCQ-TCP-00586.mcq-concept": 1,
+    "MCQ-TCP-00586.mcq-steps": 1
+  }
+}

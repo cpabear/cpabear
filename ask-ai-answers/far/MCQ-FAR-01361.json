@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01361",
+  "hash": "96f6e3c8bf81",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01361.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,000. Under the fair value option, a liability's change in fair value goes to earnings, except the part caused by instrument-specific credit risk, which goes to other comprehensive income (OCI), whether it is a gain or a loss.\n\n**$0.** This reports the whole $50,000 loss in net income, as if the own-credit rule applied only when credit worsens. The rule covers any change caused by the entity's own credit standing, so the $35,000 from Bear's improved credit goes to OCI.\n\n**$15,000.** This swaps the two parts. The $15,000 caused by the decline in market interest rates is reported in net income; only the part caused by Bear's own credit goes to OCI.\n\n**$35,000.** This is the answer. When Bear's credit improves, its note is worth more to holders, so the liability rises. That $35,000 increase is a loss caused by instrument-specific credit risk, reported in OCI.\n\n**$50,000.** This sends the whole change to OCI. Under the fair value option, changes in fair value are reported in earnings, with only the own-credit part carved out.\n\n```journal\nDec 31, Year 2\nDr. Unrealized loss (fair value option)[lo] 15,000\nDr. Other comprehensive income, own credit risk[oci] 35,000\n    Cr. Notes payable[l] 50,000\n```",
+      "followups": [
+        "Why does improving credit create a loss on the note?",
+        "What if the note were a receivable from another company?",
+        "How would a decline in Bear's credit be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01361.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the fair value option for a liability, and the special treatment of changes in the entity's own credit risk.\n\nThe idea: the fair value of a liability reflects nonperformance risk, which includes the entity's own credit risk. When a company's credit gets worse, its debt is worth less to holders, so the liability's fair value falls and the company would report a gain. When its credit improves, the liability rises and the company would report a loss. Running those amounts through earnings would reward weakening credit, so the standard sends them elsewhere.\n\nThe rule: under ASC 825, an entity may elect to measure eligible financial assets and financial liabilities at fair value, with changes in fair value reported in earnings. For a liability, the part of the change caused by instrument-specific credit risk, the entity's own credit standing, is reported in other comprehensive income instead.\n\nApplied here: Bear's note rose $50,000. The $15,000 caused by lower market interest rates is a loss in net income. The $35,000 caused by Bear's improved credit is a loss in other comprehensive income.\n\nSee [Fair Value Option](/far/special-topics-and-transactions/fair-value-measurement#fair-value-option).",
+      "followups": [
+        "Can Bear revoke the fair value option election later?",
+        "Does the own-credit rule apply to assets?",
+        "When may an entity elect the fair value option?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01361.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total change.** $1,050,000 - $1,000,000 = $50,000 increase in the liability, a loss.\n2. **Split it by cause.** Own credit improvement: $35,000. Market interest rates: $15,000.\n3. **Route the market-rate part.** The $15,000 goes to net income as a loss.\n4. **Route the own-credit part.** The $35,000 goes to other comprehensive income as a loss.\n5. **Check.** $15,000 + $35,000 = $50,000, the whole increase in the note.\n\nBear reports a $35,000 loss in other comprehensive income. On the exam, for a fair value option liability, isolate the own-credit piece first and send it to OCI.",
+      "followups": [
+        "What journal entry records the Year 2 change?",
+        "What if Bear's credit had worsened instead?",
+        "How would a note receivable's change be reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01361.mcq-explain-choices": 1,
+    "MCQ-FAR-01361.mcq-concept": 1,
+    "MCQ-FAR-01361.mcq-steps": 1
+  }
+}

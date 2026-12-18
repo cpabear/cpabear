@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01343",
+  "hash": "651f6833f9cf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01343.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $12,000 gain. Each item's Year 2 effect runs from the later of its transaction date and the last balance sheet date, and its sign depends on whether it is a receivable or a payable.\n\n**$4,000 gain.** The receivable's $8,000 gain is right, but this treats the payable's change as a $4,000 loss. The euro fell from $1.14 to $1.10 after the purchase, so Panda needs €100,000 × $0.04 = $4,000 fewer dollars to pay. A weaker foreign currency is a gain on a payable.\n\n**$12,000 loss.** This flips both effects. The euro strengthened while the receivable was outstanding in Year 2, which is a gain for the holder of a receivable, and it weakened while the payable was outstanding, which is a gain for a debtor. Both items produced gains.\n\n**$12,000 gain.** This is the answer. The receivable, carried at €200,000 × $1.08 = $216,000 after the Year 1 remeasurement, was collected for €200,000 × $1.12 = $224,000, an $8,000 gain. The payable, recorded at €100,000 × $1.14 = $114,000, is remeasured to €100,000 × $1.10 = $110,000, a $4,000 gain. Together, $12,000.\n\n**$18,000 gain.** This measures the receivable's gain from the November 1, Year 1, rate: €200,000 × ($1.12 - $1.05) = $14,000. But Panda already reported €200,000 × ($1.08 - $1.05) = $6,000 of that in Year 1, when it remeasured the receivable at December 31. Counting it again in Year 2 overstates the gain.\n\n| Item | Starting rate | Ending rate | Year 2 effect |\n|---|---:|---:|---:|\n| Receivable | $1.08 (December 31, Year 1) | $1.12 (collection) | $8,000 gain |\n| Payable | $1.14 (purchase) | $1.10 (December 31, Year 2) | $4,000 gain |",
+      "followups": [
+        "What gain did Panda report on the receivable in Year 1?",
+        "Does the inventory's cost change when the euro weakens?",
+        "Where are these transaction gains reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01343.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the summary of exchange rate effects, and the habit of measuring each year's effect from the right starting point.\n\nThe idea: ask how many dollars the company will receive or pay. A stronger foreign currency means more dollars, which is good news for the holder of a receivable and bad news for a debtor. A weaker one reverses both.\n\nThe rule:\n\n| Situation | Foreign currency strengthens | Foreign currency weakens |\n|---|---|---|\n| Receivable | Gain | Loss |\n| Payable | Loss | Gain |\n\nThese gains and losses go in net income, not other comprehensive income. When a question asks about one year, measure each item from the rate at the later of its transaction date and the last balance sheet date, to the rate at settlement or at this year's balance sheet date.\n\nApplied to Panda: the receivable starts Year 2 at the December 31, Year 1, rate of $1.08 and is collected at $1.12. The euro strengthened on a receivable: a gain of €200,000 × $0.04 = $8,000. The payable starts at its September 1, Year 2, rate of $1.14 and ends at $1.10. The euro weakened on a payable: also a gain, €100,000 × $0.04 = $4,000. The net is a $12,000 gain.\n\nSee [Summary of Exchange Rate Effects](/far/special-topics-and-transactions/foreign-currency-issues#summary-of-exchange-rate-effects) in the chapter.",
+      "followups": [
+        "What if Panda had paid the supplier on December 31, Year 2?",
+        "How would these items appear in the Year 2 income statement?",
+        "What if the receivable had been collected in Year 3?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01343.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Receivable: find the starting rate.** It was outstanding at December 31, Year 1, so Year 2 starts at $1.08, not the $1.05 sale rate.\n2. **Receivable: compute the Year 2 change.** €200,000 × ($1.12 - $1.08) = $8,000. The euro strengthened on a receivable: a gain.\n3. **Payable: find the starting rate.** It arose on September 1, Year 2, at $1.14.\n4. **Payable: compute the change to year-end.** €100,000 × ($1.14 - $1.10) = $4,000. The euro weakened on a payable: a gain.\n5. **Net them.** $8,000 + $4,000 = $12,000 gain.\n\nPanda reports a net transaction gain of $12,000 in Year 2. On the exam, write each item's starting and ending rate before multiplying, and sign each change by asking whether more or fewer dollars will change hands.",
+      "followups": [
+        "What did Panda report on the receivable in Year 1?",
+        "How is the payable remeasured at December 31, Year 2?",
+        "What if the euro had risen to $1.18 by year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01343.mcq-explain-choices": 1,
+    "MCQ-FAR-01343.mcq-concept": 1,
+    "MCQ-FAR-01343.mcq-steps": 1
+  }
+}

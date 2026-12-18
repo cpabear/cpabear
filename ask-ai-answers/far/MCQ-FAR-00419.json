@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00419",
+  "hash": "b3547fbfafbf",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00419.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $22,464. Each installment first pays the interest on the balance outstanding during the year, and the rest repays principal, so Year 2 interest is 8% of the balance left after the first installment.\n\n**$19,867.** This subtracts the whole first installment from the loan, as if none of it were interest: ($405,800 - $157,464) × 8% = $248,336 × 8% = $19,867. Of the $157,464 paid in Year 1, $32,464 was interest, so principal fell by only $125,000.\n\n**$22,197.** This spreads total interest evenly over the three years. Total payments are 3 × $157,464 = $472,392, so total interest is $472,392 - $405,800 = $66,592, and $66,592 ÷ 3 = $22,197. Interest is the rate times the balance outstanding, and the balance falls every year, so interest is highest in Year 1 and lowest in Year 3.\n\n**$22,464.** This is the answer. Year 1 interest is $405,800 × 8% = $32,464, so the first installment repays $157,464 - $32,464 = $125,000 of principal and leaves $280,800. Year 2 interest is $280,800 × 8% = $22,464.\n\n**$32,464.** This is Year 1 interest, on the full $405,800. By Year 2 the balance is $125,000 lower, so interest is smaller.\n\nThe equipment's 10-year useful life is there to distract: it sets the equipment's depreciation, not the interest on the loan.\n\n```journal\nDec 31, Year 2\nDr. Interest expense[x] 22,464\nDr. Notes payable[l] 135,000\nCr. Cash[a] 157,464\n```",
+      "followups": [
+        "How much interest falls in Year 3?",
+        "How much of the loan is current after Year 1?",
+        "Why does the principal part of each installment grow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00419.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an installment note splits each payment between interest and principal. Like a car loan or a mortgage, the payment stays the same, but what it is made of changes. Interest is charged only on what is still owed, so as the balance falls, the interest part of each payment shrinks and the principal part grows.\n\nThe rule: interest for a period is the note's carrying amount at the start of the period times the market rate at issuance. The rest of the payment reduces principal.\n\nFor Kodiak, the schedule runs:\n\n| Year | Beginning balance | Payment | Interest (8%) | Principal | Ending balance |\n|---|--:|--:|--:|--:|--:|\n| 1 | $405,800 | $157,464 | $32,464 | $125,000 | $280,800 |\n| 2 | 280,800 | 157,464 | 22,464 | 135,000 | 145,800 |\n| 3 | 145,800 | 157,464 | 11,664 | 145,800 | 0 |\n\nYear 2 interest is the beginning balance of $280,800 times 8%, or $22,464. Averaging the total interest, or charging 8% on the original $405,800, ignores the falling balance. That is why the answer is $22,464. The same kind of schedule appears for Panda Industries in [Installment Notes](/far/liabilities/long-term-liabilities-and-bonds#installment-notes).",
+      "followups": [
+        "How much of the note is current at year-end, Year 2?",
+        "Why isn't the whole next installment a current liability?",
+        "What entry does Kodiak record for the Year 1 payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00419.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Year 1 interest.** $405,800 × 8% = $32,464.\n2. **Find the principal repaid in Year 1.** $157,464 - $32,464 = $125,000.\n3. **Find the balance at the start of Year 2.** $405,800 - $125,000 = $280,800.\n4. **Compute Year 2 interest.** $280,800 × 8% = $22,464.\n5. **Check the split.** The Year 2 installment repays $157,464 - $22,464 = $135,000 of principal, leaving $145,800. Year 3 interest on that is $11,664, and $145,800 + $11,664 = $157,464, exactly the last installment, so the schedule closes.\n\nKodiak's Year 2 interest expense is $22,464.\n\nOn the exam, build only as many rows of the schedule as the question needs, and set aside facts, such as the equipment's useful life, that belong to another account.",
+      "followups": [
+        "Why is interest based on the beginning balance?",
+        "How would the note appear on the Year 1 balance sheet?",
+        "What is the total interest over the loan's life?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00419.mcq-explain-choices": 1,
+    "MCQ-FAR-00419.mcq-concept": 1,
+    "MCQ-FAR-00419.mcq-steps": 1
+  }
+}

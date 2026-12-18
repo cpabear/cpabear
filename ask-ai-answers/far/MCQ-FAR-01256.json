@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01256",
+  "hash": "533bedc3452f",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01256.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $138,000. Under the bonus method, a payment to a withdrawing partner above its capital balance is a bonus charged to the remaining partners in their relative profit-and-loss ratio.\n\n**$138,000.** This is the answer. Grizzly receives $76,000 for a $60,000 capital balance, a $16,000 bonus. Bear and Polar share profits 20:60, or 1:3 between them, so Polar bears $12,000 and Bear $4,000. Polar's capital falls from $150,000 to $138,000.\n\n**$140,000.** This charges the bonus in the ratio of the remaining capital balances: Polar's $150,000 is 62.5% of the $240,000 that stays, so Polar bears $10,000. Capital balances do not govern how a bonus is shared; the profit-and-loss ratio does.\n\n**$140,400.** This uses Polar's 60% from the original three-way ratio, charging Polar $9,600. But Grizzly's 20% does not bear part of its own bonus. Between the two remaining partners the ratio is 20:60, so Polar's share is 60 ÷ 80 = 75%.\n\n**$198,000.** This is the goodwill method. The $16,000 premium is Grizzly's 20% of an implied $80,000 of goodwill, and Polar would be credited with 60% of it, $48,000. The partners use the bonus method, which records no goodwill and reduces the remaining partners' capital instead.\n\n| Ratio used | Polar's share of the $16,000 | Polar's capital |\n|---|---:|---:|\n| Relative profit-and-loss ratio, 75% | $12,000 | $138,000 |\n| Capital balances, 62.5% | 10,000 | 140,000 |\n| Original ratio, 60% | 9,600 | 140,400 |",
+      "followups": [
+        "What if Grizzly accepted only $50,000 for its interest?",
+        "How would the goodwill method record this withdrawal?",
+        "What if Polar bought Grizzly's interest personally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01256.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the bonus method for a partner's withdrawal. When a partnership pays a departing partner out of its own assets, the payment rarely equals that partner's capital balance. Under the bonus method, no new asset is recorded: the difference simply moves between capital accounts.\n\nThe rule: remove the withdrawing partner's capital, credit cash for the payment, and charge or credit the difference to the remaining partners in their relative profit-and-loss ratio. If the withdrawing partner is paid more than its capital, the remaining partners give it a bonus; if it is paid less, they receive one. Relative means the remaining partners' ratios compared only with each other.\n\nHere Grizzly is paid $76,000 for a $60,000 balance, so Bear and Polar give a $16,000 bonus. Their ratios are 20% and 60%, which relative to each other are 20:60, or 1:3. Polar bears three-fourths, $12,000, and Bear one-fourth, $4,000. Polar's capital drops from $150,000 to $138,000, and total capital falls by the $76,000 of cash paid out, from $300,000 to $224,000.\n\nThe chapter shows both directions of the bonus in [Withdrawal of a Partner](/far/equity/partnerships#withdrawal-of-a-partner).",
+      "followups": [
+        "How is implied goodwill computed for a withdrawing partner?",
+        "What entry records Grizzly's withdrawal here?",
+        "What if the partners shared profits equally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01256.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the bonus.** $76,000 paid - $60,000 capital = $16,000 bonus to Grizzly.\n2. **Find the remaining partners' relative ratio.** Bear 20 and Polar 60 out of 80: 1:3, or 25% and 75%.\n3. **Charge the bonus.** Polar: 75% × $16,000 = $12,000. Bear: 25% × $16,000 = $4,000.\n4. **Update Polar's capital.** $150,000 - $12,000 = $138,000.\n5. **Check the entry.** Debits of $60,000 + $4,000 + $12,000 = $76,000, the cash paid.\n\nPolar's capital is $138,000. Exam habit: when one partner leaves, rescale the others' ratios to add to 100% before you split anything.",
+      "followups": [
+        "What is Bear's capital after the withdrawal?",
+        "How would a $60,000 payout change the entry?",
+        "What total capital remains after Grizzly leaves?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01256.mcq-explain-choices": 1,
+    "MCQ-FAR-01256.mcq-concept": 1,
+    "MCQ-FAR-01256.mcq-steps": 1
+  }
+}

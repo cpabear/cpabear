@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01284",
+  "hash": "30f54be1a121",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01284.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the firm is not independent, because her payments track the firm's profits. Two separate conditions apply when someone leaves the firm for an issuer audit client, and the second reaches her even though she never worked on Polar's audit.\n\n**Independent, because she never worked on the audit.** That is true only of the first condition, the one-year cooling-off period, which looks at former members of the audit engagement team who take a financial reporting oversight role. The second condition applies to anyone who leaves for an accounting role or a financial reporting oversight role, whether or not he or she worked on the audit.\n\n**Independent, because an assistant controller has no oversight role.** The second condition covers accounting roles too. An assistant controller with more than minimal influence over the accounting records holds at least an accounting role, so the job title does not take her outside the rule.\n\n**Not independent, because her payments track the firm's profits.** This is the answer. A former partner in such a role must have no influence over the firm's operations or financial policies, no capital balance in the firm, and no financial arrangement with it other than regular payments of a fixed dollar amount, not dependent on the firm's revenues or profits, from a fully funded retirement plan or a rabbi trust. She meets the first two tests but fails the third: a payment of 1% of net profits ties her income to the firm's results.\n\n**Not independent until a year has passed.** The one-year period is the cooling-off rule for former team members, and she never was one. Waiting does not fix the problem; replacing the profit share with fixed payments from a fully funded plan would.\n\nHer 22 years with the firm and her work in the tax practice do not change the analysis.",
+      "followups": [
+        "What if she had been on Polar's audit team?",
+        "Which roles count as accounting roles?",
+        "How does the AICPA treat a partner who joins a client?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01284.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when someone leaves the firm to work for an issuer audit client. Two risks arise. A former team member may now be preparing the numbers the old colleagues audit, and a former partner who still depends on the firm financially may be tempted to lean on it, or the firm on her. The SEC handles these with two separate conditions.\n\n**Cooling-off.** When a member of the audit engagement team joins the issuer in a financial reporting oversight role, such as CFO or controller, the firm is not independent unless the person did not participate in the audit during the one-year period before audit procedures began for the period that includes the hiring date. People with 10 or fewer hours are excluded, except the lead and concurring partners.\n\n**Financial ties.** When anyone leaves the firm for an accounting role or a financial reporting oversight role at an audit client, worked on the audit or not, the firm is not independent unless the former partner, principal, shareholder, or professional employee has no influence over the firm's operations or financial policies, no capital balance, and no financial arrangement except regular payments of a fixed dollar amount, not dependent on revenues or profits, from a fully funded retirement plan or a rabbi trust.\n\nApplied to Polar: she never worked on the audit, so cooling-off does not apply. But she took an accounting role, and her payment equals 1% of the firm's net profits, so the second condition fails and the firm is not independent.\n\nThe chapter's section on [Employment Cooling-Off](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#employment-cooling-off) sets out both conditions.",
+      "followups": [
+        "Does the 10-hour exclusion apply to the concurring partner?",
+        "What payments may a former staff member keep receiving?",
+        "When does the one-year cooling-off period start?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01284.mcq-explain-choices": 1,
+    "MCQ-AUD-01284.mcq-concept": 1
+  }
+}

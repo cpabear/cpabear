@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00710",
+  "hash": "9117c95764cb",
+  "answers": [
+    {
+      "id": "MCQ-REG-00710.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000; $0. The $26,000 of cash exceeds Sarah's $20,000 basis by $6,000, which is gain, and with no basis left, the land takes a basis of zero.\n\n**$0; $0.** The land's basis is right, but this misses the gain. A current distribution is tax free only up to outside basis. Cash distributed in excess of basis is gain, and Sarah's $26,000 of cash exceeds her $20,000 basis.\n\n**$6,000; $0.** This is the answer. Cash reduces outside basis first, and $26,000 of cash more than uses up her $20,000 basis. The $26,000 - $20,000 = $6,000 excess is gain, treated as gain from the sale of her partnership interest, and her basis falls to zero. Distributed property then takes the partnership's basis, $18,000, but no more than the outside basis that remains, which is now zero. So the land's basis is $0.\n\n**$6,000; $18,000.** The gain is right, but this gives the land the partnership's full $18,000 basis. Distributed property cannot take more basis than the partner has left after the cash, and Sarah has none left.\n\n**$24,000; $18,000.** This counts the land as if it were cash, adding its $18,000 basis to the cash: $26,000 + $18,000 - $20,000 = $24,000. Only money distributed in excess of basis produces gain. The land does not trigger gain; it takes whatever basis remains.\n\nThe land's $30,000 fair market value plays no part in either amount.",
+      "followups": [
+        "What if the cash had been only $5,000?",
+        "Would a drop in Sarah's liability share count as cash?",
+        "How would a liquidating distribution change the land's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00710.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two rules for a current (nonliquidating) distribution: when it creates gain, and what basis distributed property takes.\n\nThe idea: a distribution is generally a tax-free return of the partner's investment, so it reduces outside basis instead of creating income. Gain arises only when the partner takes out more cash than her basis. Distributed property works differently: rather than create gain, it carries basis out of the partnership interest and into the asset.\n\nThe rules, applied in order:\n\n1. **Cash first.** Cash, including a deemed distribution from a decrease in the partner's share of liabilities, reduces outside basis. Cash in excess of basis is gain.\n2. **Then property.** Distributed property takes the partnership's basis, limited to the partner's outside basis remaining after the cash, and reduces outside basis by that amount.\n\nFor Sarah:\n\n| Step | Gain | Outside basis |\n|---|---:|---:|\n| Before the distribution | | $20,000 |\n| $26,000 of cash | $6,000 | 0 |\n| Land, partnership basis $18,000, limited to the $0 remaining | 0 | 0 |\n\nShe recognizes $6,000, treated as gain from the sale of her partnership interest, and her basis in the land is $0. The land's $30,000 fair market value plays no part. That is why the answer is $6,000; $0. See [Nonliquidating (current) distributions](/reg/taxation-of-entities/general-partnership#nonliquidating-current-distributions).",
+      "followups": [
+        "What if Grizzly had distributed only the land?",
+        "How does a decrease in liabilities count as cash?",
+        "When can a partner recognize a loss on a distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00710.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the cash first.** Sarah's basis is $20,000, and she receives $26,000 of cash.\n2. **Compute the gain.** Cash in excess of basis is gain: $26,000 - $20,000 = $6,000. Her basis falls to zero.\n3. **Find the land's basis.** The land takes the partnership's $18,000 basis, but no more than the outside basis left after the cash. That is $0, so the land's basis is $0.\n4. **Ignore the fair market value.** The $30,000 value affects neither the gain nor the basis.\n5. **Answer in the order asked.** Gain first, then the land's basis: $6,000; $0.\n\nOn the exam, work the cash against basis before you look at the property. The property takes only the basis that is left over.",
+      "followups": [
+        "What if the cash had been $14,000?",
+        "What if her liability share also fell by $3,000?",
+        "What is Sarah's outside basis after the distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00710.mcq-explain-choices": 1,
+    "MCQ-REG-00710.mcq-concept": 1,
+    "MCQ-REG-00710.mcq-steps": 1
+  }
+}

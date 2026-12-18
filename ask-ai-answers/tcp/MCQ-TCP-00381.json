@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00381",
+  "hash": "ccbd47496e58",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00381.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Kodiak continues, and its §754 election stays in effect. A partnership terminates only when no part of its business continues to be carried on by any of its partners in a partnership, and Kodiak's business goes on with three partners.\n\n**Kodiak terminates, and a new partnership starts a new tax year.** This is the old technical termination rule, under which a sale of 50% or more of the interests within 12 months ended the partnership. Alex and Blake sold 35% + 25% = 60%, which would have triggered it, but the Tax Cuts and Jobs Act repealed the rule for partnership tax years beginning after 2017.\n\n**Kodiak continues, but its tax year closes for all partners on March 1.** A sale closes the partnership's year only for the partners whose whole interests ended, Alex and Blake. The other two partners, and Pat, keep a year that runs to December 31.\n\n**Kodiak continues, but Pat needs a new §754 election to adjust basis.** A §754 election stays in effect for all later transfers until the IRS consents to revoke it. Kodiak has not terminated, so the existing election still applies, and Pat's purchase gives him a §743(b) adjustment.\n\n**Kodiak continues, and its §754 election stays in effect.** This is the answer. Kodiak's business continues in a partnership, so it does not terminate. Its calendar tax year, its §754 and other elections, and its depreciation schedules carry on unchanged.\n\nThat Pat was not a partner before does not change this. Bringing in a new partner, even one who buys 60%, does not end the partnership.",
+      "followups": [
+        "What if Pat later bought out the other two partners?",
+        "How are Alex's and Blake's 2026 incomes figured?",
+        "What happens to Kodiak's year when a partner dies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00381.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests when a partnership terminates for tax purposes, after the repeal of the technical termination rule.\n\nA partnership is a continuing entity: partners come and go, and the partnership goes on. Under §708(b)(1), it terminates only when **no part of its business continues** to be carried on by any of its partners in a partnership. That happens when it winds up its business, or when a single owner is left, since one person cannot be a partnership.\n\nBefore 2018, a second rule also ended a partnership: a sale of 50% or more of the interests within 12 months caused a \"technical termination,\" which closed the year and restarted elections and depreciation. The Tax Cuts and Jobs Act repealed it for partnership tax years beginning after 2017.\n\n| Effect of Alex's and Blake's sales | Result |\n|---|---|\n| Kodiak's existence | Continues; its business goes on with three partners |\n| Kodiak's tax year | Closes only for Alex and Blake, on March 1 |\n| §754 and other elections | Stay in effect |\n| Depreciation schedules | Continue unchanged |\n| Pat's purchase | §743(b) adjustment under the existing election |\n\nSo Kodiak continues, and its §754 election stays in effect. See [When a Partnership Terminates](/tcp/entity-tax-compliance/partnerships#when-a-partnership-terminates).",
+      "followups": [
+        "What did a technical termination do to depreciation?",
+        "How do Alex's and Blake's shares of income affect their gains?",
+        "What does Pat's §743(b) adjustment equal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00381.mcq-explain-choices": 2,
+    "MCQ-TCP-00381.mcq-concept": 2,
+    "MCQ-TCP-00381.mcq-remember": 1
+  }
+}

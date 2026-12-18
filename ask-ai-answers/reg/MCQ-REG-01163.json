@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01163",
+  "hash": "4d19dc3c1f0b",
+  "answers": [
+    {
+      "id": "MCQ-REG-01163.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,000. The wash sale rule disallows a loss only to the extent the shares are replaced, and it counts purchases by the taxpayer's spouse and by a corporation he controls as his own.\n\n**$3,000.** This is the loss on the 150 replaced shares, 150 × $20. That is the part of the loss that is disallowed, not the part that is allowed.\n\n**$5,000.** This is the answer. The loss is $8,000 on 400 shares, or $20 a share. Vic's wife bought 100 shares and Kodiak 50, all within 30 days, so 150 shares were replaced. The loss on the other 250 shares, 250 × $20 = $5,000, is allowed.\n\n**$6,000.** This counts the wife's 100 shares but not Kodiak's 50, so it allows the loss on 300 shares. A purchase by a corporation the taxpayer controls triggers the rule just as his own purchase does.\n\n**$8,000.** This allows the whole loss because Vic himself bought nothing. The rule looks beyond the taxpayer's own account: purchases by his spouse and by his controlled corporation count.\n\n| Buyer | Date | Days after sale | Shares |\n|---|---|---:|---:|\n| Vic's wife | November 18 | 15 | 100 |\n| Kodiak Corp. | November 24 | 21 | 50 |\n| Total replaced | | | 150 |\n\nVic's $15,000 long-term gain absorbs the allowed $5,000, so the $3,000 capital loss limit does not come into play.",
+      "followups": [
+        "What if Vic's wife had bought the shares on December 20?",
+        "What if Kodiak had bought Bear Co. stock instead?",
+        "What if Vic had bought the shares in his IRA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01163.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests two refinements of the wash sale rule: partial replacements and purchases by related buyers. The idea is that the rule aims at taxpayers who keep the same investment while claiming a loss, so it disallows only as much loss as matches the shares bought back, and it does not let a taxpayer avoid it by having his spouse or his company do the buying.\n\nThe rule: when fewer shares are bought back than were sold, the loss is split per share. The loss on the number of shares bought back is disallowed, and the loss on the rest is deductible. A purchase of substantially identical stock by the taxpayer's spouse, or by a corporation the taxpayer controls, triggers the rule just as his own purchase does.\n\nApplied to Vic: he sold 400 shares at an $8,000 loss, $20 a share. Within 30 days, his wife bought 100 shares and Kodiak, which he controls, bought 50, so 150 shares were replaced. The loss on those 150 shares, $3,000, is disallowed. The loss on the other 250 shares, $5,000, is allowed, and his $15,000 gain absorbs it.\n\nThe chapter covers both refinements in [Partial Replacements and Purchases by a Spouse](/reg/taxation-of-individuals/loss-limitations#partial-replacements-and-purchases-by-a-spouse).",
+      "followups": [
+        "Is a competitor's stock substantially identical?",
+        "What happens if replacement shares are bought in an IRA?",
+        "How much could Vic deduct with no capital gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01163.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the total loss.** $24,000 - $16,000 = $8,000.\n2. **Compute the loss per share.** $8,000 ÷ 400 = $20.\n3. **Count the replacement shares.** Purchases by Vic's wife (100 shares, 15 days later) and by his controlled corporation Kodiak (50 shares, 21 days later) both count: 150 shares.\n4. **Compute the disallowed part.** 150 × $20 = $3,000.\n5. **Compute the allowed part.** $8,000 - $3,000 = $5,000, the loss on the 250 shares not replaced.\n\nThe answer is $5,000. On the exam, work wash sales per share, and count every purchase within 30 days by the taxpayer, his spouse, or his controlled corporation.",
+      "followups": [
+        "What if Vic had sold only 200 shares?",
+        "What if his wife had bought 400 shares?",
+        "What if Kodiak bought its shares 35 days after the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01163.mcq-explain-choices": 1,
+    "MCQ-REG-01163.mcq-concept": 1,
+    "MCQ-REG-01163.mcq-steps": 1
+  }
+}

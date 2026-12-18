@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01130",
+  "hash": "53594c65d8b5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01130.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000. In an installment sale of a partnership interest, only the capital gain can be reported as payments are received; the §751 ordinary income from inventory and recapture is taxed in the year of sale.\n\n**$0.** This applies the installment method to the entire gain. The installment method can spread only the capital gain. The ordinary income attributable to hot assets is reported in full for 2026.\n\n**$10,000.** This spreads the $50,000 of ordinary income in proportion to the payments: $60,000 of $300,000, or one-fifth, received in 2026. Ordinary income from inventory and recapture is not eligible for installment reporting at all, so none of it waits for the later payments.\n\n**$20,000.** This reports the inventory income now but treats the $30,000 of §1245 recapture as deferrable. Depreciation recapture is also taxed in the year of sale, however the price is paid.\n\n**$50,000.** This is the answer: $20,000 from inventory plus $30,000 of recapture, all reported for 2026.\n\nThe rest of Morgan's gain, $300,000 - $150,000 - $50,000 = $100,000, is capital gain, which she reports as she collects the price from 2026 through 2030. The planning point is cash flow: she owes tax on $50,000 of ordinary income for 2026, plus part of the capital gain, while receiving only $60,000 that year.",
+      "followups": [
+        "How does Morgan report the $100,000 capital gain?",
+        "Would a §754 election help the buyer here?",
+        "What if Sun Bear had liabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01130.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests the installment method in a planned sale of a partnership interest.\n\nThe idea: a seller who takes a note instead of cash would like to pay tax as the cash arrives. The installment method allows that for capital gain, but the ordinary income that §751 carves out of the sale does not get the same deferral.\n\nThe rule: the capital gain on a sale of a partnership interest can be reported as payments are received. The §751 ordinary income from receivables, recapture, and inventory is taxed in the year of sale, whatever the payment terms.\n\nApplied here: Morgan's total gain is $300,000 - $150,000 = $150,000. Her share of the hot assets produces $20,000 of ordinary income from inventory and $30,000 from §1245 recapture, $50,000 in all, and that amount is taxed for 2026. The remaining $100,000 is capital gain, reported as the $60,000 at closing and the four $60,000 installments come in. Because she receives only $60,000 in 2026, Morgan should plan for the cash to pay the tax on the ordinary income.\n\nSee [Planning a Sale](/tcp/entity-tax-planning/tax-planning-for-partnerships#planning-a-sale).",
+      "followups": [
+        "Does collecting receivables before the sale help Morgan?",
+        "How do partnership liabilities affect the amount realized?",
+        "How would a §736 retirement compare with this sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-01130.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Total gain.** $300,000 - $150,000 = $150,000.\n2. **Ordinary income under §751.** Inventory $20,000 + §1245 recapture $30,000 = $50,000.\n3. **Capital gain.** $150,000 - $50,000 = $100,000.\n4. **Apply the installment method.** Only the $100,000 of capital gain is spread over the payments.\n5. **Year-of-sale ordinary income.** All $50,000 is reported for 2026, even though only $60,000 of the price arrives that year.\n6. **Ignore the timing of the note.** The four $60,000 installments affect only when the capital gain is reported.\n\nThe answer is $50,000. On the exam, split the gain into ordinary and capital first; the installment method touches only the capital part.",
+      "followups": [
+        "What if Morgan elected out of the installment method?",
+        "What if all of the price were paid at closing?",
+        "What if her share of recapture were $10,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01130.mcq-explain-choices": 2,
+    "MCQ-TCP-01130.mcq-concept": 2,
+    "MCQ-TCP-01130.mcq-steps": 2
+  }
+}

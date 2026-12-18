@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00552",
+  "hash": "a83a1cb2239f",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00552.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500; income tax expense. Grizzly's deduction at vesting is 3,000 × $50 = $150,000, a tax benefit of $150,000 × 25% = $37,500. The deferred tax asset it built up as it recognized cost is $120,000 × 25% = $30,000. The $7,500 difference is an excess tax benefit, and it reduces income tax expense.\n\n**$7,500; additional paid-in capital.** The amount is right, but the location follows the rule the FASB replaced when it simplified the accounting for share-based payments. Excess tax benefits and tax deficiencies now go to income tax expense, never to APIC.\n\n**$7,500; income tax expense.** This is the answer. The excess tax benefit is the tax effect of the deduction above the cost recognized: ($150,000 - $120,000) × 25% = $7,500, and it reduces income tax expense in Year 3.\n\n**$30,000; income tax expense.** This is the amount by which the deduction exceeds the cost recognized, $150,000 - $120,000 = $30,000, before applying the tax rate. The excess tax benefit is the tax effect of that difference, $30,000 × 25% = $7,500. (By coincidence, $30,000 is also the deferred tax asset.)\n\n**$37,500; income tax expense.** This treats the whole tax benefit of the deduction as excess. $30,000 of it was already recognized as the deferred tax asset over Years 1 to 3, so only the $7,500 above that is new.",
+      "followups": [
+        "What if the share price at vesting had been $30?",
+        "When does a nonqualified option produce its deduction?",
+        "Would incentive stock options give the same result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00552.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the tax effects of an award are settled when the actual deduction differs from the cost recognized.\n\nThe idea: during vesting, Grizzly books a deferred tax asset based on the compensation cost, because that is the deduction it expects. The real deduction is fixed only at settlement, for an RSU by the value of the shares delivered. If the shares have risen in value, the deduction is bigger than the cost, and the extra tax saving is an **excess tax benefit**. If they have fallen, or an option expires unexercised, the shortfall is a **tax deficiency**.\n\nThe rule: both go to income tax expense in the period of settlement. Neither goes to additional paid-in capital.\n\n| Item | Amount |\n|---|--:|\n| Deduction at vesting (3,000 × $50) | $150,000 |\n| Less: cost recognized (3,000 × $40) | 120,000 |\n| Excess deduction | $30,000 |\n| × tax rate | 25% |\n| Excess tax benefit | $7,500 |\n\nAnother way to see it: the deduction saves $150,000 × 25% = $37,500 of tax, and $30,000 of that saving was already recognized as the deferred tax asset during vesting. The remaining $7,500 reduces Grizzly's income tax expense in Year 3. See [Income Tax Effects](/bar/technical-accounting-assets-and-revenue/stock-compensation#income-tax-effects).",
+      "followups": [
+        "When is an RSU's tax deduction measured?",
+        "Is the deferred tax asset adjusted as the share price rises?",
+        "How would expired options affect income tax expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00552.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cost recognized.** 3,000 × $40 = $120,000, the grant-date share price times the RSUs.\n2. **Find the deferred tax asset at vesting.** $120,000 × 25% = $30,000.\n3. **Find the deduction.** The value of the shares delivered: 3,000 × $50 = $150,000.\n4. **Find its tax benefit.** $150,000 × 25% = $37,500.\n5. **Compute the excess.** $37,500 - $30,000 = $7,500.\n6. **Place it.** An excess tax benefit reduces income tax expense in the period of settlement, here Year 3.\n\nThe answer is $7,500; income tax expense.\n\nOn the exam, the excess tax benefit is always a tax amount: the deduction minus the cost recognized, times the rate. If a choice shows the pretax difference, it is a trap.",
+      "followups": [
+        "Why isn't the excess benefit recognized during vesting?",
+        "What entry records the Year 1 deferred tax asset?",
+        "Does the excess tax benefit raise net income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00552.mcq-explain-choices": 1,
+    "MCQ-BAR-00552.mcq-concept": 1,
+    "MCQ-BAR-00552.mcq-steps": 1
+  }
+}

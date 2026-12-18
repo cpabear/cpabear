@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00929",
+  "hash": "3f2ae3e5b15a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00929.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the section on the auditor's responsibilities for the audit. A qualified nonissuer report changes only what the qualification requires: the opinion, its heading, and the basis section. The responsibility sections are word for word the same as in the unmodified report.\n\n**The heading of the section that contains the opinion.** This changes. The unmodified report's first section is headed Opinion; in the qualified report it becomes Qualified Opinion.\n\n**The last sentence of the paragraph stating the audit followed GAAS.** This changes by one word. In the unmodified report the evidence provides \"a basis for our audit opinion\"; in the qualified report it provides \"a basis for our qualified audit opinion.\"\n\n**The sentence that expresses the opinion.** This changes too. It adds \"except for the effects of the matter described in the Basis for Qualified Opinion section of our report\" before \"the accompanying financial statements present fairly, in all material respects.\"\n\n**The section on the auditor's responsibilities for the audit.** This is the answer. The auditor's objectives, the meaning of reasonable assurance, the fraud and error sentence, the bulleted procedures, and the governance paragraph do not depend on what the auditor found. The audit was performed in the same way, so the description of the auditor's responsibilities is the same. The management section is also unchanged.",
+      "followups": [
+        "What does the Basis for Qualified Opinion section add?",
+        "Does the issuer qualified report change any section headings?",
+        "Which sections change in a nonissuer disclaimer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00929.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a principle that runs through all the sample reports: a modified report changes only what the modification requires, and leaves the rest of the standard report alone.\n\nFor a nonissuer qualified opinion caused by a misstatement, the chapter's highlighted sample shows four changes and nothing more:\n\n1. The first section's heading becomes **Qualified Opinion**.\n2. The opinion sentence adds \"**except for the effects of** the matter described in the Basis for Qualified Opinion section of our report.\"\n3. The basis section is renamed **Basis for Qualified Opinion** and opens with a paragraph that describes the departure and quantifies its effects.\n4. The GAAS paragraph ends with \"our **qualified** audit opinion.\"\n\nWhat does not change: the opening (\"We have audited\"), the statement that the audit followed GAAS, the independence statement, the Responsibilities of Management section, and the Auditor's Responsibilities section.\n\nThe reason is that the auditor's responsibilities describe the audit, not its outcome. Bear's audit was conducted under GAAS like any other; it simply found a misstatement management would not correct. So the section on the auditor's responsibilities stays exactly the same. See [Qualified Opinion: Material Misstatement](/aud/completing-the-audit-and-reporting/sample-audit-reports#qualified-opinion-material-misstatement).",
+      "followups": [
+        "How does the issuer qualified report differ from this one?",
+        "What does the basis section quantify for Bear's inventories?",
+        "Does a scope limitation change the same four things?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00929.mcq-explain-choices": 1,
+    "MCQ-AUD-00929.mcq-concept": 1,
+    "MCQ-AUD-00929.mcq-remember": 1
+  }
+}

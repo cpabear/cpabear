@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01176",
+  "hash": "6e0b39b2e58a",
+  "answers": [
+    {
+      "id": "MCQ-REG-01176.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500. The American opportunity credit is 100% of the first $2,000 of qualified expenses plus 25% of the next $2,000, and it phases out between $80,000 and $90,000 of MAGI for a single filer.\n\n**$600.** This is 40% of $1,500, the part of the credit that is refundable. Marco claims the whole $1,500; the refundable split only decides how much can be paid out if the credit exceeds his tax.\n\n**$1,000.** This is the phase-out reduction, 40% of $2,500, rather than the credit that remains after it. The credit is $2,500 - $1,000 = $1,500.\n\n**$1,380.** This leaves out the $800 of textbooks because Marco did not buy them from the university. For the AOTC, books and supplies count even if they are not bought from the school. Without them, expenses of $3,200 would give $2,000 + 25% × $1,200 = $2,300, and 60% of that is $1,380.\n\n**$1,500.** This is the answer. Qualified expenses are $3,200 + $800 = $4,000, which gives the full $2,500. MAGI of $84,000 is $4,000 into the $10,000 phase-out range, so 40% of the credit is lost: $2,500 × 60% = $1,500.\n\n| Step | Amount |\n|---|---:|\n| Qualified expenses | $4,000 |\n| Credit before the phase-out | $2,500 |\n| Phase-out fraction, $4,000 ÷ $10,000 | 40% |\n| Credit | $1,500 |\n| Refundable part, 40% | $600 |\n\nMarco qualifies even though he works full time: he is in his second year of postsecondary education, enrolled at least half time in a degree program, with no felony drug conviction.",
+      "followups": [
+        "Would Marco qualify for the lifetime learning credit instead?",
+        "What if his MAGI were $91,000?",
+        "Does the AOTC require full-time enrollment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01176.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the American opportunity credit: who qualifies, what expenses count, and how the phase-out works.\n\nIn plain English, the AOTC is the larger of the two education credits, aimed at the first four years of college. It is generous on the first dollars of expenses and then shrinks for higher-income taxpayers.\n\nThe rules:\n\n- **Amount.** 100% of the first $2,000 of qualified expenses plus 25% of the next $2,000, for up to $2,500 per student. Forty percent is refundable.\n- **Eligibility.** The first four years of postsecondary education, enrollment at least half time in a degree program, and no felony drug conviction.\n- **Expenses.** Tuition and required fees, plus books and supplies, which count even if they are not bought from the school.\n- **Phase-out.** Between $80,000 and $90,000 of MAGI for a single filer ($160,000 to $180,000 on a joint return), fixed by statute.\n\nApplied to Marco: he is a second-year student enrolled half time in a degree program, so he qualifies; working full time does not matter. His $3,200 of tuition and $800 of required books bought online give $4,000 of expenses and a $2,500 credit. His MAGI of $84,000 is 40% of the way through the $10,000 range, so the credit is cut by 40%, to $1,500.\n\nThe chapter compares the AOTC with the lifetime learning credit in [Education Credits](/reg/taxation-of-individuals/tax-computation-and-credits#education-credits).",
+      "followups": [
+        "How does the lifetime learning credit differ from the AOTC?",
+        "What identification numbers must the return show for the AOTC?",
+        "How is the AOTC split into refundable and nonrefundable parts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01176.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm eligibility.** Second year of postsecondary education, half time in a degree program, no felony drug conviction: Marco qualifies.\n2. **Total the qualified expenses.** Tuition $3,200 + required books $800 = $4,000. Books count wherever they are bought.\n3. **Compute the credit before the phase-out.** 100% × $2,000 + 25% × $2,000 = $2,000 + $500 = $2,500.\n4. **Find the phase-out fraction.** ($84,000 - $80,000) ÷ ($90,000 - $80,000) = $4,000 ÷ $10,000 = 40%.\n5. **Reduce the credit.** $2,500 × (1 - 40%) = $1,500.\n6. **Note the refundable part.** 40% × $1,500 = $600.\n\nMarco's AOTC is $1,500. On the exam, apply the phase-out fraction to the full credit and subtract the reduction, rather than stopping at the reduction.",
+      "followups": [
+        "What if his books cost $1,200 instead?",
+        "How would the phase-out work on a joint return?",
+        "What if Marco were in his fifth year of college?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01176.mcq-explain-choices": 1,
+    "MCQ-REG-01176.mcq-concept": 1,
+    "MCQ-REG-01176.mcq-steps": 1
+  }
+}

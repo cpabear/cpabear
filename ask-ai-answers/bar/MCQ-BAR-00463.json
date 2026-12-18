@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00463",
+  "hash": "9b3da780e081",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00463.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $910,000. Polar first tests the license for impairment, writing it down to its $1,040,000 fair value, then amortizes that amount over the 8 remaining years: $1,040,000 - $130,000 = $910,000.\n\n**$910,000.** This is the answer. Impairment: $1,200,000 - $1,040,000 = $160,000. Amortization for Year 4: $1,040,000 ÷ 8 = $130,000. Carrying amount at December 31, Year 4: $1,040,000 - $130,000 = $910,000.\n\n**$1,040,000.** This records the impairment but does not start amortizing. Once a regulation limits the license to 8 more years, its life is finite, and it is amortized prospectively from January 1, Year 4.\n\n**$1,050,000.** This amortizes the $1,200,000 carrying amount without testing first: $1,200,000 ÷ 8 = $150,000, and $1,200,000 - $150,000 = $1,050,000. When an indefinite life ends, the asset is first tested as an indefinite-lived asset, fair value against carrying amount.\n\n**$1,200,000.** This keeps the license unamortized and untested, as if it were still indefinite-lived. The useful life of an indefinite-lived intangible is reassessed each period, and a regulation that ends renewal makes this one finite.\n\nPolar's Year 4 income statement shows both charges: $160,000 + $130,000 = $290,000.",
+      "followups": [
+        "What if the license's fair value had been $1,300,000?",
+        "How is the license tested for impairment after Year 4?",
+        "What if renewal later became routine again?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00463.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens when an indefinite-lived intangible turns out to have a finite life.\n\nThe useful life of an indefinite-lived intangible is reassessed every period. Once something limits it, here a regulation that ends renewal after 8 more years, the asset becomes finite-lived and must be amortized. The rule sets the order:\n\n1. **Test first.** Test the asset for impairment with the indefinite-lived test: carrying amount against fair value.\n2. **Then amortize.** Amortize the new carrying amount prospectively over the remaining useful life.\n\nThe test writes the license down by $1,200,000 - $1,040,000 = $160,000:\n\n```journal\nJan 1, Year 4\nDr. Impairment Loss[lo] 160,000\nCr. Broadcast License[a] 160,000\n```\n\nAmortization then runs on the new $1,040,000 carrying amount, $1,040,000 ÷ 8 = $130,000 a year:\n\n```journal\nDec 31, Year 4\nDr. Amortization Expense[x] 130,000\nCr. Accumulated Amortization (Broadcast License)[ca] 130,000\n```\n\nThe license's carrying amount at December 31, Year 4, is $1,040,000 - $130,000 = $910,000, and the year's charges total $290,000. See [Reclassification From Indefinite to Finite Life](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#reclassification-from-indefinite-to-finite-life).",
+      "followups": [
+        "Is past amortization recorded for the years it was indefinite-lived?",
+        "Where do the two charges appear in the income statement?",
+        "What events besides regulation can end an indefinite life?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00463.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Spot the change in life.** The regulation limits the license to 8 more years with no renewal, so it is now finite-lived.\n2. **Test for impairment first.** $1,200,000 carrying amount - $1,040,000 fair value = $160,000 loss. New carrying amount: $1,040,000.\n3. **Amortize prospectively.** $1,040,000 ÷ 8 = $130,000 for Year 4.\n4. **Compute the year-end carrying amount.** $1,040,000 - $130,000 = $910,000.\n\nThe answer is $910,000.\n\nOn the exam, when an indefinite life ends, the order is always test, then amortize; amortizing the old carrying amount leads to the $1,050,000 trap.",
+      "followups": [
+        "What is the carrying amount at December 31, Year 5?",
+        "What total expense does Year 4 show for the license?",
+        "Would the order differ for a trademark?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00463.mcq-explain-choices": 1,
+    "MCQ-BAR-00463.mcq-concept": 1,
+    "MCQ-BAR-00463.mcq-steps": 1
+  }
+}

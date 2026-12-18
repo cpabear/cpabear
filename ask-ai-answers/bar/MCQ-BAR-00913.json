@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00913",
+  "hash": "a511a9083273",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00913.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Noncapital subsidy; noncapital financing activities.\" The grant keeps fares lower and the state receives nothing in return, so it is a noncapital subsidy in the operating statement, and operating grants received are noncapital financing cash flows.\n\n**Operating revenue; operating activities.** This treats the grant like fares. Under GASB 103, resources received from a party that gets no goods or services in return, and that keep the fund's fees lower than they would otherwise be, are subsidies, which are nonoperating. In the statement of cash flows, operating activities hold cash from customers and payments to employees and suppliers, not grants.\n\n**Noncapital subsidy; operating activities.** The first half is right. The second half takes the word \"operating\" in \"operating grant\" too literally. A proprietary fund's statement of cash flows puts operating grants and subsidies received in noncapital financing activities, not operating activities.\n\n**Noncapital subsidy; noncapital financing activities.** This is the answer. In the operating statement, the $900,000 is a noncapital subsidy, reported right after operating income and before the subtotal \"operating income (loss) and noncapital subsidies.\" In the statement of cash flows, it is a $900,000 noncapital financing inflow.\n\n**Other nonoperating revenue; capital and related financing activities.** This is the treatment of a capital grant: other nonoperating revenue in the operating statement and a capital and related financing inflow in the statement of cash flows. This grant is not restricted to capital purposes, so neither applies.",
+      "followups": [
+        "What if the grant were restricted to buying buses?",
+        "Where would a transfer in for operations go in each statement?",
+        "Why isn't the grant operating revenue like fares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00913.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one item, an unrestricted state grant that keeps fares down, is classified in two proprietary fund statements that use different category schemes.\n\nThe idea: GASB wants readers to see a business-type fund's performance on its own before outside support. So the grant is kept out of operating results in both statements. In the operating statement it appears as a subsidy just below operating income. In the statement of cash flows it is grouped with the other noncapital financing the fund receives from outside its operations.\n\nThe rules:\n\n- **Operating statement (GASB 103):** a subsidy is resources received from another party or fund that gets no goods or services in return and that keep the fund's fees lower than they would otherwise be. Subsidies for operations are noncapital subsidies, followed by the subtotal operating income (loss) and noncapital subsidies.\n- **Statement of cash flows (GASB 9):** noncapital financing activities include operating grants and subsidies received and transfers not for capital.\n\n| Kind of grant | Operating statement | Statement of cash flows |\n|---|---|---|\n| Not restricted to capital, keeps fares down | Noncapital subsidy | Noncapital financing |\n| Restricted to capital | Other nonoperating revenue | Capital and related financing |\n\nThe transit fund's $900,000 grant is in the first row. See [Operating and Nonoperating Items Under GASB 103](/bar/governmental-financial-statements/proprietary-funds-financial-statements#operating-and-nonoperating-items-under-gasb-103).",
+      "followups": [
+        "What other items count as noncapital subsidies?",
+        "Where does a capital contribution appear in the cash flow statement?",
+        "How does FASB classify an operating grant received?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00913.mcq-explain-choices": 1,
+    "MCQ-BAR-00913.mcq-concept": 1,
+    "MCQ-BAR-00913.mcq-remember": 1
+  }
+}

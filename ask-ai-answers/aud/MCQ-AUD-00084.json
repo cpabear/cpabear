@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00084",
+  "hash": "6788d09f3b3c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00084.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that whether the firm met GAAS depends on whether it used due care. An auditor is not a guarantor, so a misstatement discovered later does not, by itself, show either that the audit failed or that it succeeded.\n\n**The firm failed to meet GAAS, because its opinion turned out to be wrong.** This judges the audit by its outcome. A properly planned and performed audit can still miss a material misstatement, especially one concealed by collusion and forgery, as Kodiak's was.\n\n**The firm failed to meet GAAS, because it should have tested every purchase.** Testing samples rather than every transaction is one of the inherent limitations of an audit, not a departure from GAAS. And with forged invoices and forged confirmation replies behind the fictitious purchases, looking at more documents would not necessarily have exposed the fraud.\n\n**The firm met GAAS, because auditors are not responsible for detecting fraud.** The conclusion may or may not be true, but the reason is wrong. The auditor obtains reasonable assurance that the statements are free from material misstatement whether caused by error or fraud. Fraud is within the audit's scope; concealment is what limits the assurance.\n\n**Whether the firm met GAAS depends on whether it used due care.** This is the answer. The test is whether Honeycomb planned and performed the audit with due care. If it did, it met GAAS even though the fraud went undetected; if it did not, it failed to meet GAAS, whatever else is true.",
+      "followups": [
+        "What are the other inherent limitations of an audit?",
+        "Why does collusion make fraud so hard to detect?",
+        "Does the auditor's opinion certify every number?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00084.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why audit assurance is reasonable rather than absolute, and what follows from that.\n\nSeveral inherent limitations keep an audit short of certainty:\n\n- Financial reporting involves judgment, and many amounts are estimates.\n- The auditor tests samples rather than every transaction.\n- Management may withhold information.\n- Fraud can be concealed through collusion, forgery, or management override of controls.\n- An audit must be completed in a reasonable time and at a reasonable cost.\n\nThe practical consequence is that an auditor is not a guarantor. A properly planned and performed audit can still miss a material misstatement, especially one caused by a well-concealed fraud. So the standard for judging the auditor is the work, not the result: whether the audit was performed with due care.\n\nKodiak's fraud hits several limitations at once. The CFO colluded with two vendors, and the fictitious purchases were backed by forged invoices and forged confirmation replies, so evidence the auditor would normally rely on was itself false. That an inventory misstatement later surfaced does not show a failure, and it does not prove the audit was sound either. The deciding question is whether Honeycomb exercised due care, which is the answer. See [Why Assurance Is Reasonable, Not Absolute](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#why-assurance-is-reasonable-not-absolute).",
+      "followups": [
+        "Is fraud within the scope of a financial statement audit?",
+        "Can cost pressure justify skipping a needed procedure?",
+        "What does management override of controls mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00084.mcq-explain-choices": 1,
+    "MCQ-AUD-00084.mcq-concept": 1,
+    "MCQ-AUD-00084.mcq-remember": 1
+  }
+}

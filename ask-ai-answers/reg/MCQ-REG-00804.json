@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00804",
+  "hash": "682e32432f41",
+  "answers": [
+    {
+      "id": "MCQ-REG-00804.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000; $40,000. The $60,000 the IRS recharacterizes becomes deductible wages, so it reduces ordinary business income, and it is no longer a distribution.\n\n**$140,000; $40,000.** This is the answer. Bear deducts the $60,000 of wages: $200,000 - $60,000 = $140,000 of ordinary business income. The distributions fall by the same amount: $100,000 - $60,000 = $40,000.\n\n**$140,000; $100,000.** This deducts the wages but still counts the $60,000 as a distribution, so the same payment is treated as both. A payment recharacterized as wages is no longer a distribution; only the other $40,000 still is.\n\n**$200,000; $40,000.** This reclassifies the payment but does not deduct it. Wages paid to a shareholder-employee are deductible like any other employee's pay, so ordinary business income must fall by $60,000.\n\n**$200,000; $100,000.** This treats the recharacterization as affecting only payroll taxes, leaving the income and distribution figures as they were. The $60,000 is now wages for every purpose: deductible by Bear and taxed to Sarah as compensation rather than distributed.\n\nSarah's total income from Bear is unchanged: $60,000 of wages + $140,000 of pass-through income = $200,000. What changes is that the $60,000 of wages now bears Social Security and Medicare taxes, which is why the IRS pursues it.",
+      "followups": [
+        "Are the remaining $40,000 of distributions tax free?",
+        "How does the change affect Sarah's stock basis?",
+        "Would the change affect Sarah's QBI deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00804.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests reasonable compensation for S corporation shareholder-employees. An S corporation's ordinary business income and its distributions are not subject to payroll taxes, but wages are. An owner who works for the business could pay no salary and take everything as distributions, avoiding Social Security and Medicare taxes. So the rule requires a shareholder who works for the corporation to be paid reasonable compensation as W-2 wages before taking distributions.\n\nIf the IRS successfully challenges a salary that is too low, it recharacterizes distributions as wages. That changes three things at once:\n\n| Figure | As filed | Corrected |\n|---|---:|---:|\n| Wages to Sarah | $0 | $60,000 |\n| Ordinary business income | $200,000 | $140,000 |\n| Distributions to Sarah | $100,000 | $40,000 |\n\nThe wages are deductible by Bear, so ordinary business income falls by $60,000. The same $60,000 is no longer a distribution, so distributions fall by $60,000. Sarah's total income does not change, since she reports $60,000 of wages plus $140,000 of pass-through income, still $200,000 in total. The real change is that $60,000 now bears payroll taxes.\n\nSo the corrected figures are $140,000; $40,000. See [Compensation issues](/reg/taxation-of-entities/s-corporation#compensation-issues).",
+      "followups": [
+        "What if Sarah did not work for Bear at all?",
+        "How does Sarah report the $60,000 on her return?",
+        "What if Bear had paid Sarah $60,000 of salary originally?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00804.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the figures as filed.** Ordinary business income $200,000, distributions $100,000, wages to Sarah $0.\n2. **Reclassify the $60,000.** It moves from distributions to wages.\n3. **Deduct the wages.** Wages paid to a shareholder-employee are deductible: $200,000 - $60,000 = $140,000 of ordinary business income.\n4. **Reduce the distributions.** $100,000 - $60,000 = $40,000.\n5. **Check Sarah's total.** $60,000 of wages + $140,000 of pass-through income = $200,000, the same as before.\n6. **Answer in the order asked.** Ordinary business income, then distributions: $140,000; $40,000.\n\nOn the exam, a recharacterization moves the same dollars in two places: down in ordinary business income and down in distributions. Choices that change only one of them are the traps.",
+      "followups": [
+        "What if the IRS recharacterized all $100,000?",
+        "Who pays the payroll taxes on the $60,000?",
+        "Does the $140,000 of pass-through income bear payroll taxes?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00804.mcq-explain-choices": 1,
+    "MCQ-REG-00804.mcq-concept": 1,
+    "MCQ-REG-00804.mcq-steps": 1
+  }
+}

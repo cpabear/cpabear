@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00539",
+  "hash": "d4adae89ab98",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00539.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $590,000. Revenue on a sale with a significant financing component is the cash selling price, the present value of the payment. The practical expedient lets Panda skip the adjustment for customer X, whose payment is due one year after delivery.\n\n**$581,818.** This also discounts customer X's payment: $90,000 × 0.909091 = $81,818, plus $500,000. When payment and transfer are one year or less apart, the practical expedient lets Panda skip the adjustment, so customer X's machine is recognized at $90,000.\n\n**$590,000.** This is the answer. Customer X: $90,000. Customer Y: $605,000 × 0.826446 = $500,000 (rounded). $90,000 + $500,000 = $590,000.\n\n**$640,000.** This adds Year 1 interest on customer Y's receivable: 10% × $500,000 = $50,000. That interest is real, but it is interest income, reported separately from revenue from the sale of the machines.\n\n**$695,000.** This ignores customer Y's financing component: $90,000 + $605,000. Panda is lending to customer Y for two years, so revenue is the cash selling price, and the other $105,000 is interest income over the two years.\n\nCustomer Y's interest income is $50,000 in Year 1 and 10% × $550,000 = $55,000 in Year 2, bringing the receivable to $605,000. The one-period factor, 0.909091, is there to tempt a discount on customer X's payment, which needs none.",
+      "followups": [
+        "What entry records the sale to customer Y?",
+        "What if customer X paid 18 months after delivery?",
+        "How is the Year 2 interest income computed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00539.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "When the timing of payment gives either party a significant financing benefit, ASC 606 separates the sale from the loan. If the entity delivers first and the customer pays much later, the entity is the lender: revenue is the **cash selling price**, the present value of the payment, and the rest is **interest income** over the payment period. As a **practical expedient**, no adjustment is needed when payment and transfer are one year or less apart.\n\nPanda's two sales fall on either side of that line:\n\n| Customer | Payment timing | Adjust? | Revenue |\n|---|---|---|---:|\n| X | 1 year after delivery | No, practical expedient | $90,000 |\n| Y | 2 years after delivery | Yes: $605,000 × 0.826446 | $500,000 |\n\nCustomer Y's receivable then grows by interest at 10%:\n\n```journal\nDec 31, Year 1\nDr. Receivable[a] 50,000\nCr. Interest income[r] 50,000\n```\n\nIn Year 2, interest of 10% × $550,000 = $55,000 brings the receivable to $605,000, the amount collected. Revenue from the machines in Year 1 is $590,000, and the $50,000 of interest is reported separately as interest income. See [Significant Financing Component](/far/special-topics-and-transactions/revenue-recognition#significant-financing-component).",
+      "followups": [
+        "How does this differ when the customer pays in advance?",
+        "Why is customer X's payment not discounted at all?",
+        "What total interest does Panda earn from customer Y?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00539.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test customer X for the practical expedient.** Delivered January 1, Year 1, paid December 31, Year 1: one year or less apart. No adjustment, so revenue is $90,000.\n2. **Test customer Y.** Paid two years after delivery, with a significant financing component: discount the payment.\n3. **Pick the right factor.** Two periods at 10%: 0.826446.\n4. **Compute customer Y's revenue.** $605,000 × 0.826446 = $500,000 (rounded).\n5. **Add the two sales.** $90,000 + $500,000 = $590,000.\n6. **Keep interest separate.** Year 1 interest on customer Y's receivable is 10% × $500,000 = $50,000, reported as interest income, not as revenue from the machines.\n\nOn the exam, a question often gives both the one-period and two-period factors. Use each only where the timing calls for it, and skip discounting altogether for payments due within a year.",
+      "followups": [
+        "What is customer Y's receivable at December 31, Year 1?",
+        "What entry records collection of the $605,000?",
+        "Would the expedient apply to a 13-month payment term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00539.mcq-explain-choices": 1,
+    "MCQ-FAR-00539.mcq-concept": 1,
+    "MCQ-FAR-00539.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00038",
+  "hash": "d3fd21165b1d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00038.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is adjusted revenue that counts each subscription as earned when billed. It changes how revenue is recognized, which the SEC staff treats as individually tailored accounting.\n\n**Adjusted revenue that counts each subscription as earned when billed.** This is the answer. GAAP recognizes Bear's subscription revenue ratably over the three years. A measure that treats it as earned at billing replaces GAAP's recognition pattern with Bear's own. Changing a ratable pattern to recognition at billing is the C&DIs' first example of tailored accounting, and it can make a measure misleading however fully it is reconciled.\n\n**Adjusted EBITDA that excludes a restructuring charge.** Excluding a charge removes a whole GAAP amount and shows it in the reconciliation. It does not change how GAAP recognizes or measures anything. With an accurate label, and without calling the charge non-recurring if similar charges recur, it is a permitted adjustment.\n\n**Adjusted net income that excludes amortization of acquired intangibles.** This also removes a GAAP amount, a noncash expense, without changing how it is measured. The adjustment is common when it is reconciled and clearly labeled.\n\n**Free cash flow, defined as operating cash flow less capital expenditures.** This subtracts one GAAP amount from another. Each amount stays as GAAP recognizes and measures it.\n\nThe line to draw is between leaving an amount out and changing the accounting for it. Only the adjusted revenue measure crosses it.",
+      "followups": [
+        "What are the other examples of tailored accounting?",
+        "Does the concern apply outside SEC filings too?",
+        "Can a permitted adjustment still be one-sided and misleading?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00038.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the C&DIs' second kind of misleading adjustment: **individually tailored accounting**.\n\nA non-GAAP measure is allowed to add or remove amounts. It starts from a GAAP figure, takes whole items out or puts them back, and shows each one in the reconciliation, so a reader can rebuild the GAAP number. What it may not do is change how an amount is recognized or measured. At that point it is no longer adjusting GAAP; it is replacing GAAP with the company's own accounting method. The C&DIs give three examples:\n\n- Treating revenue that GAAP recognizes ratably over time as if it were earned when the customer is billed.\n- Presenting revenue net, as if the company were an agent, when GAAP requires it gross as the principal, or the reverse.\n- Switching revenue or expenses from the accrual basis to the cash basis.\n\nBear's adjusted revenue is the first example almost word for word. GAAP spreads each three-year subscription evenly over its term, and the measure would pull all of it into the period of billing. A reconciliation does not fix that, because the problem is the method, not missing disclosure.\n\nThe other three measures only exclude or subtract GAAP amounts, so they leave recognition and measurement as GAAP determines them. That is why the measure the staff would most likely object to is the adjusted revenue measure. See [Adjustments That Can Make a Measure Misleading](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#adjustments-that-can-make-a-measure-misleading).",
+      "followups": [
+        "Why doesn't a full reconciliation fix tailored accounting?",
+        "Is excluding amortization of intangibles always acceptable?",
+        "What if Bear presented cash-basis operating expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00038.mcq-explain-choices": 1,
+    "MCQ-BAR-00038.mcq-concept": 1,
+    "MCQ-BAR-00038.mcq-remember": 1
+  }
+}

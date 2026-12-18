@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00771",
+  "hash": "36928729323a",
+  "answers": [
+    {
+      "id": "MCQ-REG-00771.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $53,500. Under the alternative simplified method, Polar's research credit is $56,000, but the research credit is part of the general business credit, and that credit cannot exceed $63,000 - 25% × ($63,000 - $25,000) = $53,500 this year.\n\n**$28,000.** This uses the full three-year average as the base: 14% × ($600,000 - $400,000) = $28,000. The base is 50% of the average, $200,000.\n\n**$36,000.** This uses the 6% rate: 6% × $600,000. That rate applies only when the corporation had no qualified research expenses in one of the three preceding years. Polar had some in each of them, so the 14% rate applies.\n\n**$53,500.** This is the answer. The credit is 14% × ($600,000 - $200,000) = $56,000. The limit is Polar's $63,000 tax minus 25% of the $38,000 above $25,000, or $63,000 - $9,500 = $53,500. Polar uses $53,500, leaving $9,500 of tax, and carries the other $2,500 back 1 year and then forward up to 20 years.\n\n**$56,000.** This computes the credit correctly but stops before the limit. Because the research credit is a general business credit, the amount Polar may use is capped each year by its tax.\n\nThe $300,000 of taxable income only confirms the $63,000 of tax at 21%; the limit is computed from the tax, not the income.",
+      "followups": [
+        "What if Polar had no research expenses in 2024?",
+        "How is the $2,500 carryover used in later years?",
+        "Which other credits are part of the general business credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00771.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how the alternative simplified credit (ASC) measures the research credit, and how the general business credit limit caps what a corporation can use in one year.\n\n**The ASC.** The credit rewards research spending above a corporation's recent level. It is 14% of the current year's qualified research expenses (QREs) above a base of 50% of the average QREs for the three preceding years. If the corporation had no QREs in any one of those years, the credit is 6% of current QREs instead.\n\n**The limit.** The research credit falls under the general business credit, an umbrella for many business credits. Together they cannot exceed net income tax minus 25% of the net regular tax liability above $25,000. Polar has no other credits and no corporate AMT, so both figures are its $63,000 regular tax. Unused credits carry back 1 year and forward 20.\n\n| Step | Polar |\n|---|---:|\n| Base: 50% × $400,000 | $200,000 |\n| Credit: 14% × ($600,000 - $200,000) | 56,000 |\n| Limit: $63,000 - 25% × ($63,000 - $25,000) | 53,500 |\n| Credit used in 2026 | 53,500 |\n| Carried back 1 year, then forward | 2,500 |\n\nPolar had QREs in each of the three earlier years, so the 14% rate applies. The $56,000 it computes is more than the $53,500 the limit allows, so it uses $53,500. See [The alternative simplified credit](/reg/taxation-of-entities/c-corporation#the-alternative-simplified-credit).",
+      "followups": [
+        "What counts as a qualified research expense?",
+        "Can the credit ever wipe out all of the tax?",
+        "How does the foreign tax credit limit differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00771.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Check which ASC rate applies.** Polar had QREs in each of 2023 through 2025, so the rate is 14%, not 6%.\n2. **Compute the base.** 50% × $400,000 average = $200,000.\n3. **Compute the credit.** 14% × ($600,000 - $200,000) = 14% × $400,000 = $56,000.\n4. **Find the tax above $25,000.** $63,000 - $25,000 = $38,000.\n5. **Compute the limit.** 25% × $38,000 = $9,500, so the limit is $63,000 - $9,500 = $53,500. With no other credits and no corporate AMT, the $63,000 is both the net income tax and the net regular tax liability.\n6. **Compare.** The $56,000 credit is more than the $53,500 limit, so Polar uses $53,500 and pays $63,000 - $53,500 = $9,500 of tax.\n7. **Carry the rest.** $56,000 - $53,500 = $2,500 carries back 1 year, then forward up to 20 years.\n\nThe answer is $53,500. On the exam, when a question asks how much of a business credit a corporation may use, compute the credit and then apply the general business credit limit.",
+      "followups": [
+        "What if 2026 QREs had been only $300,000?",
+        "What if Polar's regular tax were only $20,000?",
+        "What if Polar also had a work opportunity credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00771.mcq-explain-choices": 2,
+    "MCQ-REG-00771.mcq-concept": 2,
+    "MCQ-REG-00771.mcq-steps": 2
+  }
+}

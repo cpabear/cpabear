@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00580",
+  "hash": "eefcb9bddc85",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00580.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Grizzly's CFO is a director and part owner of the platform's operator. Using an intermediary does not remove the auditor's responsibility for confirmations. The auditor evaluates the intermediary's controls, how it authenticates respondents, and whether it has any relationship with the entity that could compromise the responses, and this fact fails the last test.\n\n**The platform keeps a complete record of every request and response.** A complete audit trail is one of the platform's strengths. It helps the auditor show what was sent and received.\n\n**Grizzly's CFO is a director and part owner of the operator.** This is the answer. An operator partly owned and directed by Grizzly's CFO is not independent of Grizzly's management. Someone with influence over the platform could have both a reason and a way to intercept or alter the responses, so the auditor considers whether that could happen and may send its requests another way.\n\n**The platform authenticates each respondent before accepting a reply.** Authentication helps show that each reply came from the intended bank or customer, which supports reliability.\n\n**The service auditor issued a SOC report with an unmodified opinion.** An unmodified SOC report on the intermediary's controls supports the auditor's evaluation of the platform. It is the evidence the auditor would hope to find.\n\nThree of the facts are what the auditor looks for in a sound platform. Only the relationship with Grizzly's management cuts the other way.",
+      "followups": [
+        "What other ways could the auditor send the requests?",
+        "Does an unmodified SOC report settle every concern?",
+        "How does the auditor evaluate a platform's controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00580.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what the auditor evaluates about an intermediary that handles confirmations, and which finding undermines the evidence.\n\nA confirmation is persuasive because the information travels from a third party to the auditor without management having a chance to change it. When an electronic platform carries the requests and replies, the intermediary that runs it is part of that path. So the auditor evaluates:\n\n| What the auditor evaluates | A good sign | A concern |\n|---|---|---|\n| The intermediary's controls over the process | An unmodified SOC report | Weak controls |\n| How it authenticates respondents | Each respondent verified before a reply is accepted | Replies accepted without verification |\n| Its relationships with the entity | None | Ties that could compromise the responses |\n\nThe audit trail the platform keeps is a strength too, but controls and authentication count for less when the people who run the platform have ties to the client's management.\n\nApplied to Grizzly: the complete record, the authentication, and the clean SOC report are all good signs. But Grizzly's CFO is a director and part owner of the operator, so the platform is not independent of Grizzly's management. That relationship could compromise the responses, so it is the fact that most concerns the auditor, who considers whether responses could be intercepted or altered and may send its requests another way. See [Electronic Confirmations and Intermediaries](/aud/audit-evidence-and-procedures/external-confirmations#electronic-confirmations-and-intermediaries).",
+      "followups": [
+        "How does a SOC report help the auditor here?",
+        "Who is responsible for confirmations sent through a platform?",
+        "Would paper confirmations be an acceptable fallback here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00580.mcq-explain-choices": 1,
+    "MCQ-AUD-00580.mcq-concept": 1,
+    "MCQ-AUD-00580.mcq-remember": 1
+  }
+}

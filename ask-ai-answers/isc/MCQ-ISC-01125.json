@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01125",
+  "hash": "6bbb4ab559c8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01125.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is part (a), which should say that the description fairly presents the system. The wording of an assertion depends on the kind of report: a SOC 1® description fairly presents the system, and a SOC 2® description is presented in accordance with the description criteria.\n\n**Part (a), to say the description fairly presents the system.** This is the answer. A SOC 1® Type 2 assertion states that the description fairly presents the system as designed and implemented throughout the period. \"In accordance with the description criteria\" is the SOC 2® wording, which management has borrowed by mistake.\n\n**Part (b), to assert design only as of June 30, Year 2.** Design as of a single date belongs in a Type 1 assertion. A Type 2 assertion covers design throughout the period, as part (b) already does. The mistake is mixing up Type 1 and Type 2.\n\n**Part (c), to measure the controls against the Trust Services Criteria.** The Trust Services Criteria are the measuring stick in SOC 2® and SOC 3® engagements. A SOC 1® assertion measures controls against the control objectives, which is what part (c) already says. The mistake is applying the SOC 2® criteria to a SOC 1® engagement.\n\n**No part, since the draft follows the SOC 1® Type 2 wording.** The time frame and the three-part structure fit a Type 2 assertion, so the draft looks right at a glance. But part (a) uses the wording of a different report.\n\n| Report | The description... | Controls measured against |\n|---|---|---|\n| SOC 1® | Fairly presents the system | Control objectives |\n| SOC 2® | Is presented in accordance with the description criteria | Trust Services Criteria |",
+      "followups": [
+        "What does a SOC 3® assertion say?",
+        "What if management refuses to provide an assertion?",
+        "How does a Type 1 assertion differ from Type 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01125.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the wording of management's assertion in each kind of SOC report.\n\nManagement prepares the system description and gives the service auditor a written assertion about it and about its controls, and the service auditor's opinion addresses the same matters. Because the reports measure different things, their assertions use different words, and the wording shows which report and which type an assertion is for.\n\nThe rule has two parts. The kind of report sets the wording: a SOC 1® description fairly presents the system, and the controls achieve the control objectives; a SOC 2® description is presented in accordance with the description criteria, and the controls provide reasonable assurance that the service commitments and system requirements are achieved based on the applicable Trust Services Criteria. The type sets the time frame: Type 1 assertions speak as of a date and stop at design, and Type 2 assertions cover a period and add operating effectiveness.\n\nApplied to Kodiak: its engagement is SOC 1® Type 2. Parts (b) and (c) correctly cover design and operating effectiveness throughout the period, measured against the control objectives. Part (a) says the description is presented in accordance with the description criteria, which is SOC 2® wording. It should say that the description fairly presents the system as designed and implemented throughout the period.\n\nSee [Management's Assertions](/isc/soc-engagements/planning-and-performing-soc-engagements#managements-assertions).",
+      "followups": [
+        "Why is the assertion a precondition of the engagement?",
+        "What does a SOC 2® Type 1 assertion state?",
+        "Does the opinion address the same matters as the assertion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01125.mcq-explain-choices": 1,
+    "MCQ-ISC-01125.mcq-concept": 1
+  }
+}

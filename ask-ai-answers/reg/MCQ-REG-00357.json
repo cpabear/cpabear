@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00357",
+  "hash": "11c832b11e49",
+  "answers": [
+    {
+      "id": "MCQ-REG-00357.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Off-the-shelf software is depreciated straight-line over 36 months, beginning with the month it is placed in service: $27,000 ÷ 36 = $750 a month for May through December, 8 months, or $6,000.\n\n**$1,200.** This amortizes the software over 180 months as a Section 197 intangible: $27,000 ÷ 180 × 8. Off-the-shelf software is never a Section 197 intangible.\n\n**$5,400.** This treats the software as 5-year property, like the laptops, at the 20% first-year rate: $27,000 × 20%. Software is depreciated over 36 months, not under MACRS, even when it runs on MACRS equipment.\n\n**$6,000.** This is the answer. The software is bought under a nonexclusive license and installed without modification, so it is off-the-shelf software. Bear elected out of bonus depreciation for computer software and made no Section 179 election, so straight-line over 36 months is what remains.\n\n**$9,000.** This takes 12 months: $750 × 12. Depreciation begins with the month the software is placed in service, May, so 2026 gets 8 months.\n\nThe laptops are there to distract. They are 5-year MACRS property, but the software installed on them follows its own rule.",
+      "followups": [
+        "What if Bear had not elected out for software?",
+        "Can off-the-shelf software be expensed under Section 179?",
+        "When is software a Section 197 intangible?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00357.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how purchased software is recovered. Drafts often treat software as 5-year property, like the computer it runs on, which is wrong however the software was acquired.\n\n| Software | Treatment |\n|---|---|\n| Off-the-shelf software, however acquired, and other software bought on its own | Depreciated straight-line over 36 months, beginning with the month placed in service |\n| Other software acquired as part of buying a business | A Section 197 intangible, amortized over 180 months from the month acquired |\n\nOff-the-shelf software means software that is readily available to the general public, licensed on a nonexclusive basis, and not substantially modified. It is never a Section 197 intangible, even when it comes with the purchase of a business. Software depreciated over 36 months qualifies for bonus depreciation, and off-the-shelf software also qualifies for Section 179.\n\nBear's accounting software is off-the-shelf: bought under a nonexclusive license and installed without modification. Bear elected out of bonus depreciation for computer software, which is a class of its own for the election, and made no Section 179 election. That leaves 36-month straight-line from May: $27,000 ÷ 36 × 8 = $6,000. The laptops it runs on are 5-year MACRS property, but the software is not. See [Computer Software](/reg/property-transactions/how-to-review-a-depreciation-schedule#computer-software).",
+      "followups": [
+        "Does Bear's election out cover the new laptops too?",
+        "How is custom software from a business purchase treated?",
+        "What would 2027's depreciation on the software be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00357.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the software.** Bought under a nonexclusive license and installed without modification: off-the-shelf software. It is not a Section 197 intangible and not 5-year MACRS property.\n2. **Check the first-year options.** Bear elected out of bonus depreciation for computer software and made no Section 179 election, so neither applies.\n3. **Apply 36-month straight-line.** $27,000 ÷ 36 = $750 a month.\n4. **Count the months.** Depreciation begins with the month placed in service, May: May through December = 8 months.\n5. **Compute 2026 depreciation.** 8 × $750 = $6,000.\n\nThe answer is $6,000. On the exam, separate the software from the hardware it runs on: the laptops follow MACRS, and the software follows its own 36-month rule.",
+      "followups": [
+        "What if the software had gone into service in January?",
+        "Is there a half-year convention for software?",
+        "When will the software be fully depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00357.mcq-explain-choices": 1,
+    "MCQ-REG-00357.mcq-concept": 1,
+    "MCQ-REG-00357.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01840",
+  "hash": "1b6470d5c867",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01840.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000,000. Endowments are revenue when received, and the resulting net position is restricted for as long as the donor's requirement lasts. Only resources that must be held permanently are nonexpendable.\n\n**$0.** This treats the permanent endowment as a deferred inflow because the city may never spend the principal. Cash received before a time requirement is met is normally a deferred inflow, but endowments are the exception: GASB 33 has the government recognize them as revenue when received, with restricted net position.\n\n**$3,000,000.** This is the answer. The city must invest the $3,000,000 permanently, so the principal is restricted, nonexpendable net position.\n\n**$3,050,000.** This adds the $50,000 of earnings not yet spent ($120,000 - $70,000). The donor lets the city spend the earnings on park maintenance, so they are restricted but expendable.\n\n**$3,400,000.** This adds the $400,000 term endowment. It is revenue when received and restricted, but it may be spent once five years have passed, so it is expendable, not nonexpendable.\n\n| Item | Amount | Classification |\n|---|--:|---|\n| Permanent endowment principal | $3,000,000 | Restricted, nonexpendable |\n| Term endowment | 400,000 | Restricted, expendable |\n| Unspent earnings for park maintenance | 50,000 | Restricted, expendable |",
+      "followups": [
+        "How is a gift spendable only in Year 3 reported?",
+        "What revenue does Bear report from the two gifts?",
+        "How would donated land be measured instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01840.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how endowments are recognized and how their net position is classified. An endowment is a gift the donor wants kept, either permanently or for a stretch of time, so the city cannot spend it now. Even so, GASB 33 treats it as revenue right away.\n\nThe rule: cash received before a time requirement is met is normally a deferred inflow, but endowments are the exception. When a donor requires the government to hold resources permanently (a permanent endowment) or not to spend them until years have passed or an event has occurred (a term endowment), the government recognizes revenue when it receives them, provided all other eligibility requirements are met. The net position is restricted for as long as the donor's requirement lasts, and it is nonexpendable in the case of a permanent endowment's principal.\n\nApplied to Bear City: both gifts are revenue in Year 2, $3,400,000 in all. The $3,000,000 permanent endowment principal is restricted, nonexpendable. The $400,000 term endowment will be spendable after five years, so it is restricted, expendable, as are the $50,000 of earnings that remain to be spent on park maintenance.\n\nSee [Endowments and Donated Capital Assets](/bar/governmental-transactions-and-items/nonexchange-revenue-transactions#endowments-and-donated-capital-assets).",
+      "followups": [
+        "Why is a term endowment not a deferred inflow?",
+        "What happens when the term endowment's five years end?",
+        "What if the donor's gift had a matching contingency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01840.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Recognize both gifts as revenue.** Permanent and term endowments are revenue when received: $3,000,000 + $400,000 = $3,400,000.\n2. **Find what must be held permanently.** Only the $3,000,000 permanent endowment principal.\n3. **Classify the term endowment.** It may be spent after five years, so its $400,000 is restricted, expendable.\n4. **Classify the earnings.** $120,000 - $70,000 = $50,000 unspent, restricted to park maintenance and expendable.\n5. **Read off nonexpendable.** $3,000,000.\n\nRestricted net position, nonexpendable, is $3,000,000. On the exam, ask one question of each restricted amount: must it be held permanently? Only a yes makes it nonexpendable.",
+      "followups": [
+        "What is Bear's restricted, expendable net position?",
+        "What total revenue does Bear report from the gifts?",
+        "What if the permanent gift were spendable after 20 years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01840.mcq-explain-choices": 1,
+    "MCQ-BAR-01840.mcq-concept": 1,
+    "MCQ-BAR-01840.mcq-steps": 1
+  }
+}

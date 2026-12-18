@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00197",
+  "hash": "a227e6279549",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00197.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $56,000. External financing needed is the increase in assets that must grow with sales, less the increase in spontaneous liabilities, less the addition to retained earnings. Sales rise by $5,000,000 × 20% = $1,000,000, to $6,000,000, so the need is $300,000 - $100,000 - $144,000 = $56,000.\n\n**$56,000.** This is the answer. Current assets rise by 30% × $1,000,000 = $300,000. Payables and accruals rise by 10% × $1,000,000 = $100,000. Retained earnings grow by Year 2 net income of $6,000,000 × 4% = $240,000, less dividends of 40% × $240,000 = $96,000, or $144,000. Fixed assets do not grow, because Polar has spare capacity.\n\n**$80,000.** This bases the addition to retained earnings on Year 1 sales: $5,000,000 × 4% × 60% = $120,000, so $300,000 - $100,000 - $120,000 = $80,000. The earnings retained in Year 2 come from Year 2's projected sales.\n\n**$156,000.** This leaves out the $100,000 increase in payables and accruals: $300,000 - $144,000. Those liabilities grow with sales on their own and finance part of the new current assets.\n\n**$456,000.** This also grows fixed assets with sales. Fixed assets have run at $2,000,000 ÷ $5,000,000 = 40% of sales, and 40% × $1,000,000 = $400,000, so the need becomes $700,000 - $100,000 - $144,000 = $456,000. With spare capacity, Polar can support the higher sales with the plant it already has.",
+      "followups": [
+        "What if Polar paid no dividends in Year 2?",
+        "How might Polar raise the $56,000?",
+        "Why don't notes payable grow with sales?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00197.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the percentage-of-sales method and the external financing it reveals. When sales grow, some balance sheet items must grow with them. Part of that growth is financed automatically, by liabilities that rise with activity and by the earnings the company keeps. Whatever is left must come from outside, through borrowing or issuing stock.\n\nExternal financing needed = Increase in assets - Increase in spontaneous liabilities - Addition to retained earnings\n\nWhat grows with sales and what does not:\n\n| Item | Grows with sales? | Polar, Year 2 |\n|---|---|--:|\n| Current assets | Yes, at 30% of sales | +$300,000 |\n| Fixed assets | Only at full capacity | No change |\n| Payables and accruals | Yes, at 10% of sales | +$100,000 |\n| Retained earnings | By net income less dividends | +$144,000 |\n| Notes, bonds, and stock | Only if the plan changes them | No change |\n\nSo external financing needed is $300,000 - $100,000 - $144,000 = $56,000. Capacity is the big swing: at full capacity, fixed assets would also have to grow by $400,000, and the need would be $456,000. See [Projection Techniques: Pro Forma Financial Statements](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projection-techniques-pro-forma-financial-statements).",
+      "followups": [
+        "What are spontaneous liabilities, exactly?",
+        "How would slower collections change the financing need?",
+        "Where does the $56,000 show in the pro forma statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00197.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Project sales and the increase.** $5,000,000 × 1.20 = $6,000,000, an increase of $1,000,000.\n2. **Find the assets that must grow.** Current assets: 30% × $1,000,000 = $300,000. Fixed assets have spare capacity, so they stay at $2,000,000.\n3. **Find the spontaneous financing.** Payables and accruals: 10% × $1,000,000 = $100,000.\n4. **Find the addition to retained earnings.** Net income: $6,000,000 × 4% = $240,000. Dividends: 40% × $240,000 = $96,000. Retained: $240,000 - $96,000 = $144,000.\n5. **Compute external financing needed.** $300,000 - $100,000 - $144,000 = $56,000.\n\nThe answer is $56,000.\n\nOn the exam, apply the balance sheet percentages to the increase in sales, but the profit margin to the full projected sales. Retained earnings come from the whole year's profit, not just the growth.",
+      "followups": [
+        "What if the profit margin fell to 3%?",
+        "What if sales grew only 10%?",
+        "How would full capacity change each step?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00197.mcq-explain-choices": 1,
+    "MCQ-BAR-00197.mcq-concept": 1,
+    "MCQ-BAR-00197.mcq-steps": 1
+  }
+}

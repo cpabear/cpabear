@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01877",
+  "hash": "724335ac92a0",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01877.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an adverse opinion. The auditor found noncompliance and judged it material and pervasive to the program, and that combination calls for an adverse opinion on the rental assistance program.\n\n**Adverse opinion.** This is the answer. Benefits of $540,000 paid to ineligible households are 60% of the program's $900,000, and most households did not meet the income limits. Noncompliance that is material and pervasive to the program leads to an adverse opinion on that program.\n\n**Disclaimer of opinion.** A disclaimer answers a scope limitation: the auditor cannot obtain sufficient appropriate evidence and the possible effects are material and pervasive. Here the auditor got the evidence, through eligibility testing, and it shows noncompliance.\n\n**Qualified opinion.** A qualified opinion fits noncompliance that is material but not pervasive, such as a few unallowable charges in an otherwise compliant program. The auditor judged this noncompliance pervasive.\n\n**Unmodified opinion.** This compares $540,000 with the $2,800,000 materiality for the financial statements. In a single audit, materiality for compliance is judged against each major program separately, and $540,000 is most of this program.\n\n| Cause | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Noncompliance | Qualified | Adverse |\n| Unable to obtain evidence | Qualified | Disclaimer |\n\nEach major program gets its own opinion, so the other three programs' opinions depend on their own results.",
+      "followups": [
+        "How would the finding report the $540,000?",
+        "Would the other three programs' opinions change?",
+        "What if only $60,000 were paid to ineligible households?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01877.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests materiality in a compliance audit and how the type of modified opinion on a major program is chosen.\n\nThe idea: a single audit has two halves with two different yardsticks. Misstatements in the financial statements are judged against the statements as a whole, but noncompliance is judged against each major program on its own. An amount too small to matter to the entity can be most of a program.\n\nThe rule: the report on compliance gives a separate opinion on each major program. A modified opinion follows the same logic as an audit report. Noncompliance with a direct and material compliance requirement that is material but not pervasive to the program leads to a qualified opinion; material and pervasive, an adverse opinion. An inability to obtain sufficient appropriate evidence leads to a qualified opinion if the possible effects are material but not pervasive, and a disclaimer if they are pervasive.\n\nApplied to Bear County: the auditor's eligibility testing found $540,000 of benefits paid to ineligible households in a $900,000 program, 60% of it. That is far below the $2,800,000 materiality for the financial statements, but it is material to the program, and the auditor judged it pervasive. Because this is noncompliance found, not missing evidence, the rental assistance program receives an adverse opinion. The county's other three major programs keep opinions based on their own testing.\n\nSee [Materiality and Modified Compliance Opinions](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#materiality-and-modified-compliance-opinions).",
+      "followups": [
+        "When does a scope limitation lead to a disclaimer?",
+        "Is the $540,000 reported as questioned costs?",
+        "Does one program's adverse opinion affect the other programs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01877.mcq-explain-choices": 1,
+    "MCQ-AUD-01877.mcq-concept": 1
+  }
+}

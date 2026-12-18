@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01481",
+  "hash": "233841f99b7c",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01481.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,000. The ledger's cost is right, but its depreciation is posted from the register, so an error in the register's cost flows into the ledger's depreciation expense.\n\nThe register depreciated $320,000 for July through December: $320,000 ÷ 40 × 6/12 = $4,000, and that is what the ledger posted. Depreciation on the full $400,000 for the same six months is $400,000 ÷ 40 × 6/12 = $5,000.\n\n**$0.** This treats the omission as a register error only, since the ledger transferred the full $400,000 to buildings. The cost fix does belong in the register, but the depreciation the ledger posted came from that register and is $1,000 short.\n\n**$1,000.** This is the answer: $5,000 - $4,000. It is six months of depreciation on the missing $80,000: $80,000 ÷ 40 × 6/12.\n\n**$2,000.** This takes a full year on the $80,000 ($80,000 ÷ 40). The addition was placed in service on July 1, and nothing is depreciated while it sits in construction in progress, so the $80,000 gets six months, even though it was spent in Year 1.\n\n**$5,000.** This records the full Year 2 depreciation on the addition. The ledger already posted the register's $4,000, so adding $5,000 would charge $9,000 in all.\n\nThe $500,000 original warehouse plays no part, because the error does not touch its depreciation. The fix has two parts: in the register, add the $80,000 of Year 1 costs to the addition, with no ledger entry for the cost; in the ledger, record the missing depreciation.\n\n```journal\nDec 31, Year 2\nDr. Depreciation expense[x] 1,000\n    Cr. Accumulated depreciation[ca] 1,000\n```",
+      "followups": [
+        "What should the register charge on the addition in Year 3?",
+        "Why doesn't the $80,000 itself need a ledger entry?",
+        "What if the addition were still in construction in progress?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01481.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a register error can flow into the general ledger.\n\nThe idea: the fixed asset register is a subledger, but it is also the calculator. Grizzly's register computes depreciation every month, and the total is posted to the ledger. So an error in the register's cost does not stay in the register: the next depreciation run carries it into the ledger's expense and accumulated depreciation.\n\nThe rule: correct each error where it occurred, then follow it downstream. A register error is corrected in the register, with no ledger entry for the error itself. But if the register's depreciation was wrong, the ledger posted the wrong amount, and the ledger needs an entry for the difference. Construction in progress is not depreciated; when a project is placed in service, its whole cost moves to its class, and depreciation starts that month.\n\nApplied here: the ledger correctly moved $400,000 to buildings, but the register picked up only the $320,000 paid in Year 2. The register is corrected by adding the $80,000. Because the register depreciated only $320,000, the ledger posted $4,000 for July through December instead of $5,000, so it needs a $1,000 debit to depreciation expense and credit to accumulated depreciation.\n\nThe chapter finds the same error in Grizzly's warehouse addition in [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-3), where it calls for a $250 ledger entry.",
+      "followups": [
+        "What other register errors flow into the ledger?",
+        "How does the cost rollforward show the transfer?",
+        "Would a missing impairment in the register affect this year's ledger?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01481.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the addition's full cost.** $80,000 + $320,000 = $400,000.\n2. **Count the months in service.** July 1 to December 31: 6 months.\n3. **Compute correct depreciation.** $400,000 ÷ 40 × 6/12 = $5,000.\n4. **Compute what the register charged.** $320,000 ÷ 40 × 6/12 = $4,000, which the ledger posted.\n5. **Take the difference.** $5,000 - $4,000 = $1,000.\n\nGrizzly adds $1,000 to Year 2 depreciation expense in its ledger. On the exam, whenever a register error turns up, ask whether the ledger took any number from the register.",
+      "followups": [
+        "What journal entry records the $1,000?",
+        "Is the missing $80,000 a ledger or a register error?",
+        "What if the addition went into service on October 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01481.mcq-explain-choices": 1,
+    "MCQ-FAR-01481.mcq-concept": 1,
+    "MCQ-FAR-01481.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00466",
+  "hash": "930a99b32e6c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00466.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $300,000: the $1,200,000 price less the warehouse's $900,000 carrying amount, with no goodwill, because the warehouse is not a business.\n\n**($500,000).** This includes all $800,000 of the unit's goodwill in the warehouse's carrying amount: $1,200,000 - $900,000 - $800,000 = ($500,000). Goodwill goes with a disposal only when what is sold is a business, and even then only an allocated share.\n\n**$180,000.** This allocates goodwill by relative carrying amounts: $900,000 ÷ $6,000,000 = 15%, and 15% × $800,000 = $120,000, so $1,200,000 - $900,000 - $120,000 = $180,000. No goodwill goes with assets that are not a business, and an allocation to a business would use relative fair values anyway.\n\n**$220,000.** This applies the relative fair value rule for selling a business: 10% × $800,000 = $80,000, and $1,200,000 - $900,000 - $80,000 = $220,000. That rule applies only when a business is sold. The warehouse is a single asset, so no goodwill goes with it.\n\n**$300,000.** This is the answer. $1,200,000 - $900,000 = $300,000, and the unit keeps all $800,000 of its goodwill.\n\nThe unit's goodwill, its $6,000,000 of identifiable net assets, and the warehouse's 10% share of fair value are there to distract; none of them enters the gain.",
+      "followups": [
+        "What if the warehouse had sold for $700,000?",
+        "Would selling a whole product line be treated differently?",
+        "What entry records the warehouse sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00466.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first limit on the relative fair value rule for goodwill: only a business takes goodwill with it.\n\nWhen a business within a reporting unit is sold, part of the unit's goodwill goes with it, allocated by relative fair values. But goodwill is included in the carrying amount of what is sold only when what is sold is a business. Assets that are not a business, such as a single warehouse or a fleet of trucks, take no goodwill, even though they belong to a reporting unit that has goodwill. The gain or loss is the price less the assets' own carrying amount, and the unit keeps all its goodwill.\n\n| What is sold | Goodwill that goes with it |\n|---|---|\n| A business integrated into the unit | A share based on relative fair values |\n| A business never integrated into the unit | The goodwill acquired with it |\n| Assets that are not a business | None |\n\nGrizzly's warehouse is a single asset, so its 10% share of the unit's fair value does not matter. The gain is $1,200,000 - $900,000 = $300,000:\n\n```journal\nDr. Cash[a] 1,200,000\nCr. Warehouse, Net of Accumulated Depreciation[a] 900,000\nCr. Gain on Sale of Warehouse[g] 300,000\n```\n\nSee [When Goodwill Does Not Follow Relative Fair Values](/bar/technical-accounting-assets-and-revenue/indefinite-lived-intangible-assets#when-goodwill-does-not-follow-relative-fair-values).",
+      "followups": [
+        "When does a never-integrated business take its own goodwill?",
+        "Is a fleet of trucks treated like the warehouse?",
+        "Does the unit's goodwill still need annual testing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00466.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Ask what was sold.** A single warehouse, which is not a business.\n2. **Decide on goodwill.** Goodwill goes only with a business, so none is allocated to the warehouse. The 10% fair value share does not apply.\n3. **Compute the gain.** $1,200,000 - $900,000 = $300,000.\n4. **Check the unit.** It keeps all $800,000 of its goodwill.\n\nThe answer is $300,000.\n\nOn the exam, before allocating goodwill on any disposal, ask whether what was sold is a business; if it is not, the allocation step disappears.",
+      "followups": [
+        "What if Grizzly sold a business worth 10% of the unit?",
+        "What if the warehouse's carrying amount were $1,400,000?",
+        "Why does a business take goodwill but a warehouse not?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00466.mcq-explain-choices": 1,
+    "MCQ-BAR-00466.mcq-concept": 1,
+    "MCQ-BAR-00466.mcq-steps": 1
+  }
+}

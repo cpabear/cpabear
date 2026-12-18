@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01392",
+  "hash": "fa110145e1cf",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01392.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $95,000. A capital budgeting analysis uses incremental after-tax cash flows: cash revenues less cash expenses, after tax, plus the tax saved by depreciation.\n\n**$35,000.** This is the line's net income: ($240,000 - $130,000 - $60,000) × 70% = $35,000. Net income is after depreciation, which is not a cash outflow. Adding the $60,000 back gives the cash flow: $35,000 + $60,000 = $95,000.\n\n**$81,000.** This subtracts the $20,000 of allocated headquarters costs: ($110,000 - $20,000) × 70% + $18,000 = $81,000. Grizzly's total headquarters costs are the same with or without the line, so the allocation is not an incremental cash flow. Charging it to the line would understate the line's value.\n\n**$95,000.** This is the answer: ($240,000 - $130,000) × 70% + $60,000 × 30% = $77,000 + $18,000 = $95,000.\n\n**$137,000.** This adds the full $60,000 of depreciation to the $77,000 of after-tax cash income. That double counts: depreciation was never subtracted from the $110,000 of cash income, so there is nothing to add back. Only depreciation's tax effect, $60,000 × 30% = $18,000, belongs in the cash flow.\n\nTwo equivalent methods reach the right answer:\n\n| Method | Computation | Cash flow |\n|---|---|---:|\n| Cash income after tax plus tax shield | $77,000 + $18,000 | $95,000 |\n| Net income plus depreciation | $35,000 + $60,000 | $95,000 |",
+      "followups": [
+        "How would added working capital change the initial outlay?",
+        "What if the equipment had a salvage value?",
+        "When is an allocated cost relevant to a project?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01392.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to build a project's annual cash flow from income statement figures. NPV discounts cash, not accounting income, and only the cash that changes because of the project.\n\nTwo ideas do the work. First, depreciation is not a cash outflow, but it is deductible, so it lowers taxes. Its cash effect is the tax it saves, depreciation × tax rate. Second, only incremental cash flows count: costs the company incurs whether or not it takes the project, such as allocated headquarters costs, are left out.\n\nThe rule: annual after-tax cash flow = (cash revenues - cash expenses) × (1 - T) + depreciation × T.\n\nApplied to Grizzly:\n\n- Cash income: $240,000 - $130,000 = $110,000, or $110,000 × 70% = $77,000 after tax.\n- Depreciation: $300,000 ÷ 5 = $60,000, which saves $60,000 × 30% = $18,000 of tax.\n- Annual after-tax cash flow: $77,000 + $18,000 = $95,000.\n\nThe $20,000 of headquarters costs is an allocation of costs Grizzly pays anyway; the total does not change, so it is not incremental. The 12% required return comes in later, when the $95,000 a year is discounted along with the initial outlay.\n\nThe chapter's section on [Estimating the Cash Flows](/bar/business-analysis-prospective/investment-alternatives#estimating-the-cash-flows) shows the same computation both ways.",
+      "followups": [
+        "What belongs in a project's terminal cash flows?",
+        "What would the line's NPV be at 12%?",
+        "How does accelerated tax depreciation change these cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01392.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the incremental cash income.** $240,000 - $130,000 = $110,000. Leave out the $20,000 allocation, since total headquarters costs do not change.\n2. **Tax it.** $110,000 × (1 - 30%) = $77,000.\n3. **Compute depreciation.** $300,000 ÷ 5 = $60,000 a year.\n4. **Add the depreciation tax shield.** $60,000 × 30% = $18,000.\n5. **Total the annual cash flow.** $77,000 + $18,000 = $95,000.\n6. **Check with net income.** ($110,000 - $60,000) × 70% = $35,000, plus $60,000 of depreciation = $95,000.\n\nThe answer is $95,000. On the exam, cross out allocated and sunk costs before you compute anything, and remember that depreciation enters only through the tax it saves.",
+      "followups": [
+        "How would a 25% tax rate change the cash flow?",
+        "What if revenue rose $10,000 a year?",
+        "Is allocated overhead ever relevant to the decision?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01392.mcq-explain-choices": 1,
+    "MCQ-BAR-01392.mcq-concept": 1,
+    "MCQ-BAR-01392.mcq-steps": 1
+  }
+}

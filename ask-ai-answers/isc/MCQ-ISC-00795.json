@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00795",
+  "hash": "a56395edf113",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00795.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is reperformance of the comparison. The service auditor took the same two lists the identity team used and did the comparison itself, independently, which is what reperformance means.\n\n**Reperformance of the comparison.** This is the answer. Reperformance is performing the control independently. The control is a comparison of HR's terminated employees with active accounts, and the service auditor carried out that comparison for 5 sampled weeks, using both lists as of the date of the team's comparison, to see whether the team had missed anyone. The test performed column might read: \"Reperformed the comparison of terminated employees to active accounts for a sample of 5 weeks.\"\n\n**Inspection of the team's sign-offs.** Inspection is examining documents, records, or settings, such as the team's sign-offs on each weekly comparison. Inspecting sign-offs would show that someone said the comparison was done. The service auditor went further: it redid the work and checked the outcome.\n\n**Observation of the comparison.** Observation is watching the control being performed, such as sitting with the identity team while it runs the comparison. Here the service auditor worked without the team, after the fact, so it did not observe anything.\n\n**Inquiry of the identity team.** Inquiry is asking personnel how the control works. Nothing in the stem involves asking the team a question, and inquiry alone could never support a conclusion that the control operated.\n\nThe detail that makes inspection tempting is that the service auditor \"obtained both lists.\" Obtaining records is how reperformance starts, but the test is defined by what the service auditor did with them.",
+      "followups": [
+        "Why is reperformance stronger evidence than inspected sign-offs?",
+        "How would an exception from this test be described?",
+        "When is observation the only practical test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00795.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four kinds of tests of controls, and how to tell them apart by what the service auditor actually does.\n\n| Test | What the service auditor does | Example from the chapter |\n|---|---|---|\n| Inquiry | Asks personnel how the control works | Asked the security manager how access reviews are performed |\n| Observation | Watches the control being performed | Observed a quarterly access review meeting |\n| Inspection | Examines documents, records, or system settings | Inspected sign-offs for a sample of 25 access reviews |\n| Reperformance | Performs the control independently | Reperformed the comparison of terminated employees to active accounts |\n\nThe difference between inspection and reperformance is the one most often missed. Inspection looks at evidence that the control was performed, such as a signature or a ticket. Reperformance does the control over again and checks whether it reaches the right result. That gives more direct evidence: a sign-off shows that someone said the comparison was done, while reperformance shows whether any terminated employee's account was actually missed.\n\nPolar's identity team compares HR's terminated list with active accounts each week. For 5 sampled weeks, the service auditor obtained both lists as of the team's comparison date and ran the comparison itself, independently of the team. It neither watched the team, nor asked the team, nor merely looked at the team's sign-offs. It redid the control, so the test is reperformance of the comparison. See [What Each Entry Contains](/isc/soc-engagements/reporting-on-soc-engagements#what-each-entry-contains).",
+      "followups": [
+        "Does reperformance still need to be combined with inquiry?",
+        "What must the test performed column say about extent?",
+        "Which controls can't be reperformed after the fact?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00795.mcq-explain-choices": 1,
+    "MCQ-ISC-00795.mcq-concept": 1,
+    "MCQ-ISC-00795.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00987",
+  "hash": "1ee41360490c",
+  "answers": [
+    {
+      "id": "MCQ-REG-00987.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $5,355; $0. Ben is a statutory employee, so Panda treats him as an employee for FICA, and a statutory employee owes no self-employment tax on that pay.\n\n**$0; $9,891.** This treats Ben as an independent contractor, as the control test alone would. Panda would withhold nothing, and Ben would owe self-employment tax of $70,000 × 92.35% × 15.3% = $9,891. But a full-time traveling salesperson who takes orders from restaurants and hotels, works personally, has no substantial investment other than transportation, and has a continuing relationship with the business is a statutory employee, whatever the control test says.\n\n**$5,355; $0.** This is the answer. Panda withholds 7.65% × $70,000 = $5,355 of Social Security and Medicare tax, and Ben owes no self-employment tax on the commissions.\n\n**$5,355; $9,891.** The withholding is right, but this also charges self-employment tax. A statutory employee deducts his business expenses on Schedule C, which can make him look self-employed, but his pay is subject to FICA, not self-employment tax. Taxing it both ways would count Social Security and Medicare twice.\n\n**$10,710; $0.** This withholds both halves of FICA, 15.3% × $70,000, from Ben's pay. Panda withholds only the employee's 7.65% and pays a matching $5,355 of its own.\n\nPanda withholds no income tax from a statutory employee's pay, and it reports the commissions on a Form W-2 with the statutory employee box checked.",
+      "followups": [
+        "Which workers are statutory nonemployees instead?",
+        "Where does Ben deduct his car expenses?",
+        "Would a milk delivery driver be a statutory employee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00987.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests statutory employees: workers whom the Internal Revenue Code treats as employees for FICA even though the common law control test would make them independent contractors.\n\nThe idea: for a few kinds of workers, the Code settles the classification question by statute instead of leaving it to the control test. Statutory employees get a mixed treatment: employees for FICA, but in some ways like self-employed people.\n\nThe rule: statutory employees are full-time life insurance sales agents; full-time traveling or city salespeople who take orders for the business from retailers, wholesalers, restaurants, and similar customers; agent or commission drivers who distribute food, beverages other than milk, or laundry services; and certain home workers. Each must do the work personally, have no substantial investment other than transportation, and have a continuing relationship with the business. The business withholds and pays FICA but does not withhold income tax. The worker receives a Form W-2 with the statutory employee box checked, deducts business expenses on Schedule C, and owes no self-employment tax on that pay.\n\nApplied to Ben: he sells full time to restaurants and hotels, does the work himself, has only his car, and has worked for Panda for six years. He is a statutory employee. Panda withholds 7.65% × $70,000 = $5,355 and matches it, and Ben's self-employment tax on the commissions is $0.\n\nSee [Statutory Employees and Statutory Nonemployees](/reg/business-law/government-regulation-of-business#statutory-employees-and-statutory-nonemployees).",
+      "followups": [
+        "How is a licensed real estate agent treated?",
+        "What if Ben owned a large warehouse for the work?",
+        "Does Panda also pay its own share of FICA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00987.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify Ben.** He is a full-time traveling salesperson taking orders from restaurants and hotels, works personally, has no investment other than his car, and has a continuing relationship with Panda. He is a statutory employee, whatever the control test says.\n2. **Find what is withheld.** Statutory employees are employees for FICA, so Panda withholds 6.2% + 1.45% = 7.65%.\n3. **Compute the withholding.** 7.65% × $70,000 = $5,355. The commissions are below the $184,500 Social Security wage base, so the full rate applies.\n4. **Check self-employment tax.** A statutory employee owes no self-employment tax on that pay, so it is $0. The $70,000 × 92.35% × 15.3% = $9,891 computation would apply only to a contractor.\n5. **Leave out income tax.** Panda withholds none.\n\nThe answer is $5,355; $0. On the exam, check the statutory categories before applying the control test: the statute overrides it.",
+      "followups": [
+        "What is Panda's own share of FICA on Ben's pay?",
+        "Where does Ben deduct his travel expenses?",
+        "Would a part-time salesperson be a statutory employee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00987.mcq-explain-choices": 1,
+    "MCQ-REG-00987.mcq-concept": 1,
+    "MCQ-REG-00987.mcq-steps": 1
+  }
+}

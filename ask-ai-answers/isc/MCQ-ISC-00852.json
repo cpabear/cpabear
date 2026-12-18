@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00852",
+  "hash": "e9305cb15d86",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00852.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"6 hours; 12 hours.\" The recovery point objective (RPO) measures how much data the business can afford to lose, and the recovery time objective (RTO) how long it can wait for the function to come back; both come from the impact on the business.\n\n**6 hours; 8 hours.** The RPO is right, but 8 hours is what IT can do now, not what the business needs. The analysis sets objectives from the impact of a disruption, and the recovery design is then measured against them. Setting the RTO from current capability would hide any gap between the two.\n\n**6 hours; 12 hours.** Six hours of orders can be re-entered from the paper forms, so losing that much data is acceptable: the RPO is 6 hours. Customers accept a delay of up to 12 hours, the longest acceptable time to restore: the RTO is 12 hours.\n\n**6 hours; 96 hours.** Four days, or 96 hours, is when customers leave for good, the point where damage becomes severe or irreversible. That is the maximum tolerable downtime (MTD). The RTO can be no longer than the MTD and is usually shorter; here the facts set it at 12 hours.\n\n**12 hours; 6 hours.** This swaps the two objectives. The RPO is about data loss, measured in time; the RTO is about downtime. Re-entering 6 hours of orders is a limit on data loss, and the 12-hour customer tolerance is a limit on downtime.\n\n| Fact in the question | Metric | Value |\n|---|---|---|\n| Orders that can be re-entered | RPO | 6 hours |\n| Delay customers accept | RTO | 12 hours |\n| Customers leave for good | MTD | 96 hours |\n| IT's current restore time | Neither | 8 hours |\n\nIT's 8-hour restore meets the 12-hour RTO, a good sign, and the 6-hour RPO means the order system must be backed up or replicated at least every 6 hours.",
+      "followups": [
+        "How often must Polar back up to meet this RPO?",
+        "Can the RTO ever exceed the maximum tolerable downtime?",
+        "What recovery site would meet a 12-hour RTO?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00852.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "A business impact analysis asks two separate questions about each function: how much data can we afford to lose, and how long can we afford to be down? The answers become the recovery objectives that drive the backup and recovery design.\n\nThe rule, from the chapter's three BIA metrics:\n\n- **Recovery point objective (RPO):** the largest acceptable amount of data loss, measured in time. It sets how often data must be backed up or replicated.\n- **Recovery time objective (RTO):** the longest acceptable time to restore a function after a disruption.\n- **Maximum tolerable downtime (MTD):** the total time a function can be unavailable before the damage becomes severe or irreversible. The RTO can be no longer than the MTD and is usually set shorter.\n\nThe objectives come from the business impact, not from what IT can achieve today. IT's capability is what gets tested against them.\n\nApplied to Polar: because every order is also on paper, the team can re-enter up to 6 hours of lost orders, so the RPO is 6 hours. Customers accept up to 12 hours of delay, so the RTO is 12 hours. After 4 days customers leave for good, so the MTD is 96 hours, comfortably longer than the RTO. IT's current 8-hour restore meets the RTO, and Polar must also make sure backups run at least every 6 hours to meet the RPO.\n\nSee [Business Impact Analysis (BIA)](/isc/information-systems/availability#business-impact-analysis-bia).",
+      "followups": [
+        "What are the five steps of a business impact analysis?",
+        "Would nightly backups meet a 6-hour RPO?",
+        "Why is the RTO usually set shorter than the MTD?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00852.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the limit on data loss.** The team can re-enter up to 6 hours of lost orders from paper. Data loss measured in time is the RPO: 6 hours.\n2. **Find the acceptable downtime.** Customers accept up to 12 hours of delay. The longest acceptable time to restore is the RTO: 12 hours.\n3. **Set aside the MTD.** After 4 days, 4 × 24 = 96 hours, customers leave for good. That is the maximum tolerable downtime, the outer limit, not the RTO.\n4. **Set aside IT's capability.** The 8-hour restore is what IT can do now. It is tested against the RTO; it does not set it.\n5. **Check that the objectives fit.** An RTO of 12 hours is no longer than the MTD of 96 hours, so they are consistent.\n\nThe answer is 6 hours; 12 hours. On the exam, label each time in the stem as data loss, acceptable downtime, irreversible damage, or current capability before you choose.",
+      "followups": [
+        "Does IT's 8-hour restore meet the RTO?",
+        "What if customers accepted only a 4-hour delay?",
+        "How does the RPO affect the backup schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00852.mcq-explain-choices": 1,
+    "MCQ-ISC-00852.mcq-concept": 1,
+    "MCQ-ISC-00852.mcq-steps": 1
+  }
+}

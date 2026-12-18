@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01860",
+  "hash": "f14344af7201",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01860.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is SSARS plus GAGAS. Every type of GAGAS engagement except the performance audit builds on the AICPA standard for that kind of work, and the AICPA standard for a review of financial statements is SSARS.\n\n**GAAS plus GAGAS.** This is the combination for a financial audit, where GAGAS incorporates the AICPA's Statements on Auditing Standards by reference. Polar Foundation's grant calls for a review, which gives limited assurance and is not an audit, so GAAS does not govern it.\n\n**SSAEs plus GAGAS.** The attestation standards plus GAGAS govern examinations, reviews, and agreed-upon procedures on subject matter such as internal control, compliance, or performance measures. The mistake is treating every review as an attestation review. When the subject is the financial statements themselves, the AICPA standard is SSARS.\n\n**SSARS plus GAGAS.** This is the answer. The Statements on Standards for Accounting and Review Services govern reviews of financial statements, and GAGAS adds its own requirements on top, just as it does for GAAS in a financial audit.\n\n**GAGAS only.** Only performance audits follow GAGAS alone, because the AICPA has no standards for judging whether a government program is effective, efficient, and economical. A review of financial statements has an AICPA counterpart, so GAGAS builds on it rather than replacing it.\n\n| Engagement | Standards followed |\n|---|---|\n| Financial audit | GAAS plus GAGAS |\n| Attestation engagement | SSAEs plus GAGAS |\n| Review of financial statements | SSARS plus GAGAS |\n| Performance audit | GAGAS only |\n\nThe $400,000 grant amount has no bearing on which standards apply.",
+      "followups": [
+        "What does a GAGAS performance audit report include?",
+        "Does GAGAS apply when no federal awards are involved?",
+        "When would Polar Foundation need a single audit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01860.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how GAGAS relates to the AICPA's standards. GAGAS is not a standalone rulebook for most engagements. Where the AICPA already has standards for a kind of work, GAGAS incorporates them and adds its own requirements on top. Only where the AICPA has nothing does GAGAS stand alone.\n\nThe rule sorts GAGAS engagements into three types:\n\n- **Financial audits** follow GAAS plus GAGAS.\n- **Attestation engagements and reviews of financial statements** follow the AICPA's attestation standards (SSAEs) or SSARS, plus GAGAS. Examinations, reviews, and agreed-upon procedures on subject matter such as internal control or compliance use the SSAEs; a review of the financial statements themselves uses SSARS.\n- **Performance audits**, which ask whether a government program is effective, efficient, and economical, follow GAGAS only.\n\nApplied here: Polar Foundation's grant agreement requires a review of its financial statements in accordance with Government Auditing Standards. The grant agreement is what brings in GAGAS, since GAGAS applies whenever a law, regulation, contract, grant agreement, or policy requires it, even for a nonprofit. The engagement is a review, not an audit, and its subject is the financial statements, so the accountant follows SSARS plus GAGAS.\n\nThe chapter's table in [Types of GAGAS Engagements](/aud/attestation-and-review-engagements/governmental-auditing#types-of-gagas-engagements) lays out all three types side by side.",
+      "followups": [
+        "How does an attestation engagement differ from a performance audit?",
+        "Who issues Government Auditing Standards?",
+        "Can GAGAS be used together with PCAOB standards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01860.mcq-explain-choices": 1,
+    "MCQ-AUD-01860.mcq-concept": 1
+  }
+}

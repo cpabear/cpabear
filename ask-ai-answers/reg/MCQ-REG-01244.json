@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01244",
+  "hash": "8730480a2556",
+  "answers": [
+    {
+      "id": "MCQ-REG-01244.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $76,000. A guaranteed payment is compensation, deductible by the partnership and ordinary income to the partner, while a distribution is a withdrawal of income the partner is already taxed on.\n\n**$56,000.** This adds up the cash Morgan received: the $36,000 guaranteed payment and the $20,000 distribution. A partner is not taxed on cash withdrawals. He is taxed on his share of the partnership's income whether or not it is distributed, so his $40,000 share counts and the $20,000 distribution does not.\n\n**$76,000.** This is the answer. Morgan reports the $36,000 guaranteed payment plus 25% of the $160,000 of ordinary business income, $40,000: $36,000 + $40,000 = $76,000.\n\n**$85,000.** This adds the guaranteed payment back to ordinary business income ($160,000 + $36,000 = $196,000), takes 25% of that ($49,000), and then adds the $36,000 payment again. Polar deducts the payment, so the income the partners share is $160,000, and adding it back counts part of the payment twice.\n\n**$96,000.** This adds the $20,000 distribution to the $76,000 of income. The distribution is a draw against profits already included in Morgan's $40,000 share, so taxing it too would tax the same income twice. It reduces his outside basis instead.\n\n| Item | Deductible by Polar? | Income to Morgan? |\n|---|---|---|\n| Guaranteed payment, $36,000 | Yes | Yes |\n| Share of ordinary business income, $40,000 | Not applicable | Yes |\n| Distribution, $20,000 | No | No |",
+      "followups": [
+        "Is Morgan's guaranteed payment subject to self-employment tax?",
+        "How does the $20,000 distribution affect Morgan's basis?",
+        "What if Polar had a loss after the guaranteed payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01244.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a **guaranteed payment** and a **distribution**.\n\n**The idea.** A partnership can pay a partner in two ways. It can pay him a set amount for his work, as it would pay an outsider: that is compensation. Or it can hand him part of the profits he already owns: that is a withdrawal. Compensation is taxed when paid. A withdrawal is not, because the partner is taxed on his share of the profits as the partnership earns them.\n\n**The rule.** A guaranteed payment is a payment to a partner for services or for the use of capital, determined without regard to the partnership's income. The partnership deducts it in computing ordinary business income, and the partner reports it as ordinary income. A distribution is not deductible, is not separately taxed, and reduces outside basis. Each partner reports his share of partnership income whether or not cash is distributed.\n\n**Applied here.** Polar deducts Morgan's $36,000, and he reports it as income. His 25% share of the $160,000 of ordinary business income, $40,000, is taxed to him regardless of what he withdraws. The $20,000 draw comes out of income already taxed, so his total is $36,000 + $40,000 = $76,000.\n\nSee [Guaranteed payments](/reg/taxation-of-entities/general-partnership#guaranteed-payments).",
+      "followups": [
+        "Does a guaranteed payment change Morgan's outside basis?",
+        "Is a guaranteed payment qualified business income?",
+        "In which tax year does Morgan report a guaranteed payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01244.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Report the guaranteed payment.** It is ordinary income to Morgan: $36,000.\n2. **Find his share of ordinary business income.** The $160,000 is already after the guaranteed payment, so do not add it back: 25% × $160,000 = $40,000.\n3. **Leave the distribution out of income.** The $20,000 draw is a withdrawal of profits already counted in step 2; it reduces basis only.\n4. **Add the income items.** $36,000 + $40,000 = $76,000.\n\nAnswer: $76,000. Exam habit: check whether the stated income is before or after guaranteed payments before taking a partner's share.",
+      "followups": [
+        "What if the $160,000 were before the guaranteed payment?",
+        "How much of the $76,000 is self-employment income?",
+        "What if Morgan's distribution exceeded his basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01244.mcq-explain-choices": 1,
+    "MCQ-REG-01244.mcq-concept": 1,
+    "MCQ-REG-01244.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00259",
+  "hash": "aebd1b67b739",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00259.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is archived amounts under InvoiceID and archived IDs under Amount. `UNION ALL` matches columns by position, not by name, and because both columns are numeric, the query runs without complaint.\n\n**Archived amounts under InvoiceID and archived IDs under Amount.** This is the answer. The first column of each query forms the first column of the result, which takes its name, InvoiceID, from the first query. The archive's first column is Amount, so its amounts land under InvoiceID, and its invoice IDs land under Amount.\n\n**The rows of both tables, with each column matched by its name.** `UNION ALL` does not read column names when it stacks results. It lines up the first column with the first and the second with the second.\n\n**An error, because the second query lists its columns in another order.** The database checks only that both queries return the same number of columns with compatible data types. Two numeric columns in each query meet both conditions, so the query runs.\n\n**Only the current invoices, because the archived columns do not match.** `UNION ALL` never drops one query's rows over a mismatch. It either runs and stacks everything or fails with an error.\n\nThe damage is silent: a total of the Amount column would add archived invoice numbers to current amounts. Reading the column lists side by side, and reconciling the Amount total to the two sources, catches it.",
+      "followups": [
+        "When would a column mismatch cause an error instead?",
+        "Which query's names does the result use?",
+        "How would a control total expose this mistake?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00259.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how `UNION` and `UNION ALL` line up the columns of the two queries they stack.\n\nWhen two results are stacked, the database has to decide which column goes under which. It does it by **position**: the first column of the second query goes under the first column of the first query, whatever either is called, and the result takes its column names from the first query. The only checks are that both queries return the same number of columns and that their data types are compatible.\n\n| Result column | From Invoices | From ArchivedInvoices |\n|---|---|---|\n| InvoiceID | InvoiceID | Amount |\n| Amount | Amount | InvoiceID |\n\nHere both columns are numeric, so the types are compatible and nothing stops the query. The archive's amounts appear as invoice IDs, and its invoice IDs appear as amounts. That is why the answer is archived amounts under InvoiceID and archived IDs under Amount. The chapter's own example is the same slip with CustomerID and InvoiceID, both whole numbers. When you review a union, read the `SELECT` lists of every query side by side. See [Stacking Results with UNION](/isc/data-management/sql-joins-and-query-review#stacking-results-with-union).",
+      "followups": [
+        "How do I fix the second query's column order?",
+        "Does UNION ALL also remove duplicate rows?",
+        "What if the two queries had different column counts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00259.mcq-explain-choices": 1,
+    "MCQ-ISC-00259.mcq-concept": 1,
+    "MCQ-ISC-00259.mcq-remember": 1
+  }
+}

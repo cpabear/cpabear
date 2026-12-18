@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00981",
+  "hash": "68525609f6eb",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00981.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an order shipping somewhere other than the billing address. Warnings suit conditions where legitimate exceptions are common and a block would stop good work; conditions that should never go through call for a block.\n\n**An invoice released without its required approval.** If an invoice's amount requires approval, there is no legitimate reason to pay it without one. The system should block the release, and no user's role should be able to override the block.\n\n**A user approving a purchase order he entered himself.** Approval exists so that a second person checks the order. Self-approval defeats that purpose every time, so the system should prevent it.\n\n**A journal entry whose debits and credits do not agree.** An unbalanced entry is always an error. There is nothing legitimate to let through, so the system should refuse to post it.\n\n**An order shipping somewhere other than the billing address.** Many genuine orders ship to a job site, a branch, or a gift recipient. Blocking them would stop good business. A warning lets the clerk carry on while flagging the order, and because a warning is only as strong as the review of its overrides, each override is logged with who passed it and when, and someone independent of the order clerks reviews the log for orders that look like fraud.",
+      "followups": [
+        "What makes a block that users can override weak?",
+        "What should a log of warning overrides record?",
+        "Why might a duplicate invoice check be a warning?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00981.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when to configure an ERP control as a warning rather than a block. A blocking control, or hard stop, refuses to let a transaction go on until a condition is met. A warning control, or soft stop, shows a message the user can acknowledge and then carry on.\n\nWarnings have their place where legitimate exceptions are common and a block would stop good work. A duplicate check is a classic case, since a vendor may really send two invoices for the same amount on the same day. Where a condition should never go through, block it. Either way, the control needs support: a warning needs a log of overrides reviewed by someone independent of the users who passed them, and a block must be one no user's role can override.\n\nAt Bear, three of the conditions have no legitimate exceptions: an invoice released without its required approval, a user approving his own purchase order, and an unbalanced journal entry. Each should be blocked. An order shipping to an address other than the billing address is different, because customers often ship to job sites, other locations, or gift recipients. Blocking those would stop good work, so a warning fits, with each override logged and reviewed by someone independent of the order clerks.\n\nSee [Blocking and Warning Controls](/isc/data-management/reconciling-and-improving-processes#blocking-and-warning-controls).",
+      "followups": [
+        "Who should review the overrides of Bear's warnings?",
+        "What happens when a clerk's role can override a block?",
+        "Why does a block need less follow-up than a warning?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00981.mcq-explain-choices": 1,
+    "MCQ-ISC-00981.mcq-concept": 1
+  }
+}

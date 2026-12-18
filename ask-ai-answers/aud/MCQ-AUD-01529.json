@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01529",
+  "hash": "d8d242b6b5f2",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01529.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is A data dictionary describing each field. A data dictionary documents what each field holds and what its values mean, which is exactly what the auditor needs to read a coded status field.\n\n**Record counts and dollar totals for each code.** Control totals tell the auditor whether the extract is complete, and Grizzly's already agree with the system. Breaking them out by code would show how many orders carry each code, but a count says nothing about what a code means.\n\n**A histogram of how often each code appears.** A histogram shows the distribution of the codes. The auditor might guess that a rare code marks canceled orders, but that is an assumption. A test for canceled orders recorded as revenue that rests on a guessed code could miss the very items it is looking for.\n\n**A second extract in a different file format.** The file format affects how the data load into the analysis tool. A new format would hold the same codes 1 to 6 with the same unexplained meaning.\n\n**A data dictionary describing each field.** This is the answer. A data dictionary describes each field, its data type, and the meaning of its values, so it tells the auditor which ORD_STS code means canceled. With that, the auditor can filter the canceled orders and check whether any were recorded as revenue.\n\nA good data request asks for the dictionary along with the data, so that questions like this one are answered before the analysis starts.",
+      "followups": [
+        "What else should a data extraction request specify?",
+        "How do control totals show an extract is complete?",
+        "Why must transformed data still reconcile to control totals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01529.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a well-built data request includes and what each part is for.\n\nThe idea: when the auditor asks a client for data, the request should leave nothing to guess. A vague request produces a file the auditor cannot trust or cannot read.\n\nA good data extraction request specifies:\n\n- the source system and tables\n- the fields (attributes) needed and their data types\n- the period covered\n- the file format\n- the control totals (record counts and dollar totals) that should accompany the file\n\nA **data dictionary** describing each field helps the auditor interpret the data correctly.\n\nEach part answers a different question. Control totals answer \"Did I get everything?\" The data dictionary answers \"What does this field mean?\" At Grizzly, the first question is settled: 61,500 orders and $52.8 million agree with the system. The open question is the second one. The ORD_STS field holds codes 1 to 6, and only the data dictionary says which one marks a canceled order. Without it, a test for canceled orders recorded as revenue rests on a guess.\n\nSee [Requesting Data](/aud/audit-evidence-and-procedures/audit-data-analytics#requesting-data).",
+      "followups": [
+        "How is an extract tested for reliability after it arrives?",
+        "What does the transform stage of ETL involve?",
+        "Why should the request name the period covered?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01529.mcq-explain-choices": 1,
+    "MCQ-AUD-01529.mcq-concept": 1
+  }
+}

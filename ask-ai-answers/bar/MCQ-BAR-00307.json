@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00307",
+  "hash": "8bc6feb06865",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00307.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 24.00%. ARR divides average annual net income by the average investment. Depreciation is ($90,000 - $10,000) ÷ 4 = $20,000 a year, so net income is $32,000 - $20,000 = $12,000. The average investment is ($90,000 + $10,000) ÷ 2 = $50,000, and $12,000 ÷ $50,000 = 24%.\n\n**24.00%.** This is the answer, with income after depreciation on top and the average carrying amount on the bottom.\n\n**26.67%.** This leaves the salvage value out of the average investment: $12,000 ÷ ($90,000 ÷ 2) = $12,000 ÷ $45,000. Averaging $90,000 with zero assumes the equipment is depreciated all the way down. It is never carried below its $10,000 salvage value, so the average runs from $90,000 to $10,000.\n\n**30.00%.** This subtracts the salvage value: $12,000 ÷ [($90,000 - $10,000) ÷ 2] = $12,000 ÷ $40,000. That halves the depreciable base, which is what depreciation is figured on. The average investment is the average of the starting and ending carrying amounts, so the two are added.\n\n**64.00%.** This divides the $32,000 cash inflow by the average investment: $32,000 ÷ $50,000. ARR is an accounting measure, built on net income, so the $20,000 of annual depreciation comes off first.",
+      "followups": [
+        "Why does ARR use income rather than cash flows?",
+        "What if the equipment had no salvage value?",
+        "How would income taxes change the ARR?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00307.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the **accounting rate of return**, the one capital budgeting method in the chapter built on accounting income rather than cash.\n\nThe idea is a simple yield: how much income the investment earns each year compared with how much is tied up in it on average. Two definitions do the work:\n\n$$ARR = \\frac{\\text{Average Annual Net Income}}{\\text{Average Investment}}$$\n\n$$\\text{Average Investment} = \\frac{\\text{Initial Investment} + \\text{Salvage Value}}{2}$$\n\nThe numerator is income, so depreciation is an expense even though it is not a cash outflow. Here, straight-line depreciation is ($90,000 - $10,000) ÷ 4 = $20,000, and with no taxes, net income is $32,000 - $20,000 = $12,000.\n\nThe denominator averages the carrying amount at the start and at the end. Grizzly's equipment goes on the books at $90,000 and is depreciated down to its $10,000 salvage value, so the average is ($90,000 + $10,000) ÷ 2 = $50,000.\n\nARR = $12,000 ÷ $50,000 = 24%.\n\nARR is easy to compute from the accounting records, but it ignores the time value of money: income in Year 4 counts the same as income in Year 1. That is why it should not be the only basis for a decision. See [Accounting Rate of Return (ARR)](/bar/business-analysis-prospective/investment-alternatives#accounting-rate-of-return-arr).",
+      "followups": [
+        "Why is salvage added, not subtracted, in the average?",
+        "What are ARR's main weaknesses?",
+        "Should Grizzly accept the equipment on ARR alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00307.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find annual depreciation.** ($90,000 - $10,000) ÷ 4 = $20,000.\n2. **Find average annual net income.** Cash inflow less depreciation, with no taxes: $32,000 - $20,000 = $12,000.\n3. **Find the average investment.** Starting carrying amount plus ending carrying amount, over two: ($90,000 + $10,000) ÷ 2 = $50,000.\n4. **Divide.** $12,000 ÷ $50,000 = 24.00%.\n\nThe answer is 24.00%.\n\nOn the exam, salvage appears twice with opposite signs: it is subtracted to find depreciation and added to find the average investment. Mixing them up produces the 30.00% distractor.",
+      "followups": [
+        "What would ARR be on the initial investment instead?",
+        "What if Grizzly paid income tax at 25%?",
+        "Why does depreciation reduce ARR but not cash flow?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00307.mcq-explain-choices": 1,
+    "MCQ-BAR-00307.mcq-concept": 1,
+    "MCQ-BAR-00307.mcq-steps": 1
+  }
+}

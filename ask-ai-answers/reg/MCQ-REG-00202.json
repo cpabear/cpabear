@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00202",
+  "hash": "94c02b31170b",
+  "answers": [
+    {
+      "id": "MCQ-REG-00202.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $60,000. Ava is repaid her $20,000 loan as a creditor, and then she receives her $60,000 capital account less her $20,000 share of the loss on the sale, or $40,000. In total she receives $20,000 + $40,000 = $60,000.\n\n**$40,000.** This is Ava's capital account after the loss, and it stops there. It leaves out the $20,000 she lent Grizzly. A partner who lent money to the partnership is paid as a creditor in winding up, apart from her capital.\n\n**$56,000.** This allocates the $60,000 loss by capital balances. Ava's $60,000 is 40% of the $150,000 total capital, so she is charged 40% × $60,000 = $24,000, leaving $36,000, plus the $20,000 loan. Gains and losses on the sale go to the capital accounts in the profit and loss ratio, which is equal here, so each partner bears $20,000.\n\n**$60,000.** This is the answer. The assets sell for $260,000 - $200,000 = $60,000 less than book value, and each partner bears one-third, $20,000. Ava's capital falls to $60,000 - $20,000 = $40,000. The $200,000 pays the outside creditors $90,000 and Ava's loan $20,000, leaving $90,000, which exactly pays the capital accounts of $40,000, $30,000, and $20,000. Ava receives $20,000 + $40,000.\n\n**$80,000.** This pays Ava's loan and her capital account as it stood before the sale: $20,000 + $60,000. The $60,000 loss on the sale must be charged to the capital accounts before anyone is paid.",
+      "followups": [
+        "What if the assets sold for more than book value?",
+        "What if Cal's account ended in a deficit?",
+        "Is Ava's loan paid before or with outside creditors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00202.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a general partnership winds up after dissolution: the order of payment, and how a loss on selling the assets reaches the partners.\n\nIn plain English, the partnership turns its assets into cash, pays everyone it owes, and gives the partners what is left, measured by their capital accounts after the sale's gain or loss is charged to them.\n\nThe rule has three steps:\n\n1. **Allocate the gain or loss on the sale** to the capital accounts in the profit and loss ratio.\n2. **Pay creditors first,** including partners who lent money to the partnership.\n3. **Pay each partner the final balance of his or her capital account.** A partner whose account ends in a deficit must contribute that amount.\n\n| | Ava | Ben | Cal |\n|---|---:|---:|---:|\n| Capital before the sale | $60,000 | $50,000 | $40,000 |\n| Share of the $60,000 loss | (20,000) | (20,000) | (20,000) |\n| Capital after the sale | $40,000 | $30,000 | $20,000 |\n\nThe $200,000 from the sale pays the outside creditors $90,000 and Ava's loan $20,000, leaving $90,000, which matches the capital accounts exactly. Ava stands in two places: as a creditor she gets $20,000, and as a partner she gets $40,000, for $60,000 in all. See [Dissociation and Dissolution](/reg/business-law/business-structures#dissociation-and-dissolution).",
+      "followups": [
+        "What events cause a partnership to dissolve?",
+        "Does a partner's withdrawal always end the partnership?",
+        "What does winding up involve besides selling assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00202.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the gain or loss on the sale.** $200,000 - $260,000 = a $60,000 loss.\n2. **Charge the loss to capital in the loss-sharing ratio.** The partners share equally, so each bears $60,000 / 3 = $20,000. Ava's capital becomes $60,000 - $20,000 = $40,000; Ben's, $30,000; Cal's, $20,000.\n3. **Pay the creditors.** The outside creditors get $90,000 and Ava's loan gets $20,000, both as creditors: $200,000 - $90,000 - $20,000 = $90,000 left.\n4. **Check that the cash covers capital.** $40,000 + $30,000 + $20,000 = $90,000, so no partner has a deficit, and every account is paid in full.\n5. **Add Ava's two amounts.** $20,000 for the loan + $40,000 of capital = $60,000.\n\nAva receives $60,000.\n\nOn the exam, treat a partner's loan to the partnership as a separate line from her capital. Find it in the balance sheet and pay it with the creditors.",
+      "followups": [
+        "What if Ava bore half of every loss?",
+        "What if the assets had sold for only $140,000?",
+        "Why doesn't capital set the loss-sharing ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00202.mcq-explain-choices": 1,
+    "MCQ-REG-00202.mcq-concept": 1,
+    "MCQ-REG-00202.mcq-steps": 1
+  }
+}

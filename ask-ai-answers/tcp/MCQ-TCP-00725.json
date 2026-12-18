@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00725",
+  "hash": "3747683eeea1",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00725.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $75,000. A note that passes at death carries its deferred gain to the heir, so Kai reports 75% of each payment as gain, just as his father would have.\n\n**$0.** This gives the note a basis equal to its $200,000 value at death, the usual rule for inherited property. With that basis, the $100,000 payment would be a tax-free recovery of basis. But the gain deferred in an installment note is income in respect of a decedent, so the note gets no step-up and keeps his father's basis.\n\n**$25,000.** This reverses the two parts of the payment. The gross profit percentage is 75%, so 75% of the payment is gain and only 25% × $100,000 = $25,000 is a recovery of basis.\n\n**$75,000.** This is the answer. His father's gross profit was $400,000 - $100,000 = $300,000, and with no mortgage the contract price is the $400,000 selling price, so the gross profit percentage is $300,000 ÷ $400,000 = 75%. The death was not a disposition of the note, so no gain was accelerated onto his father's final return. Kai steps into his father's position: 75% × $100,000 = $75,000.\n\n**$100,000.** This treats the whole payment as income, as if the note had no basis at all. The note still carries his father's basis: the $200,000 unpaid balance less the $150,000 of gain still deferred, or $50,000. Each of the two remaining payments recovers $25,000 of it tax-free.\n\nThe note's $200,000 value at death is there to distract. It would matter only if the note took a stepped-up basis, and an installment note does not.",
+      "followups": [
+        "What if his father had given Kai the note in 2026?",
+        "How much gain does Kai report on the 2028 installment?",
+        "How is the interest on the note taxed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00725.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to the gain an installment sale defers when the seller dies holding the note.\n\nIn plain English, the deferred gain rides on the buyer's note. Most ways of parting with the note end the deferral: under §453B, selling, giving away, or canceling it triggers the deferred gain at once. Death is different. The note simply passes to the heir, who collects the payments and reports the gain as they arrive, at the same gross profit percentage the seller used.\n\nThe reason is that the deferred gain is **income in respect of a decedent**: income the decedent earned but had not yet reported. It is taxed to whoever collects it, so the note gets no step-up in basis to its value at death. That is the opposite of most inherited property, and the opposite of depreciation recapture, which a transfer at death wipes out.\n\n| Kai's father's sale | Amount |\n|---|---:|\n| Selling price (contract price, no mortgage) | $400,000 |\n| Basis | 100,000 |\n| Gross profit | $300,000 |\n| Gross profit percentage | 75% |\n\nHis father reported 75% of the closing payment and of the 2026 installment. Kai uses the same percentage: 75% × $100,000 = $75,000 in 2027, and the same on the last installment. The note's $200,000 value at death plays no part, which is why the answer is $75,000. See [Selling or Giving Away an Installment Note](/tcp/property-transactions/gains-and-losses-on-asset-disposition#selling-or-giving-away-an-installment-note).",
+      "followups": [
+        "What is the note's basis in Kai's hands?",
+        "What if Kai sold the note to a bank in 2027?",
+        "Does passing the note to a spouse also keep the deferral?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00725.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the gross profit.** $400,000 selling price - $100,000 basis = $300,000. There are no selling expenses.\n2. **Find the contract price.** The buyer assumed no mortgage, so the contract price is the $400,000 selling price.\n3. **Compute the gross profit percentage.** $300,000 ÷ $400,000 = 75%.\n4. **Decide what the death did.** Passing the note at death is not a disposition, so nothing was accelerated onto his father's final return. The deferred gain is income in respect of a decedent, so the note keeps his father's basis and gets no step-up.\n5. **Check the note's basis.** After the 2026 installment, the unpaid balance is $200,000, and its basis is $200,000 - 75% × $200,000 = $50,000. The $200,000 value at death is not used.\n6. **Apply the percentage to the 2027 payment.** 75% × $100,000 = $75,000 of gain, and the other $25,000 recovers basis.\n\nAnswer: $75,000.\n\nOn the exam, sort transfers of an installment note into two groups. Death, and a transfer to a spouse, carry the deferral over at the seller's gross profit percentage. A sale, gift, or cancellation triggers the deferred gain at once.",
+      "followups": [
+        "What would his father's final return show for this note?",
+        "What if his father had sold the note before he died?",
+        "How much total gain does the sale produce over all years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00725.mcq-explain-choices": 2,
+    "MCQ-TCP-00725.mcq-concept": 2,
+    "MCQ-TCP-00725.mcq-steps": 2
+  }
+}

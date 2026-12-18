@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00557",
+  "hash": "7498c5bbf97f",
+  "answers": [
+    {
+      "id": "MCQ-REG-00557.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,700. The two children under 17 bring $2,200 each, the 17-year-old brings the $500 credit for other dependents, and the $4,900 total shrinks by $50 for each $1,000, or part of $1,000, of MAGI over $400,000.\n\n**$3,700.** This is the answer. Tentative credits: 2 × $2,200 + $500 = $4,900. MAGI exceeds $400,000 by $23,500, which counts as 24 steps because a partial $1,000 counts as a full one: 24 × $50 = $1,200. $4,900 - $1,200 = $3,700.\n\n**$3,750.** This counts only 23 full $1,000 steps: 23 × $50 = $1,150, and $4,900 - $1,150 = $3,750. The reduction applies to each $1,000 \"or part,\" so the last $500 is a 24th step.\n\n**$4,900.** This skips the phase-out. On a joint return the credits shrink once MAGI passes $400,000, and Ken and Lucy are $23,500 over.\n\n**$5,400.** This treats the 17-year-old as a qualifying child: 3 × $2,200 = $6,600, less $1,200. The child tax credit requires a child under 17 at the end of the year. A 17-year-old dependent brings only the $500 credit for other dependents.",
+      "followups": [
+        "Is the credit for other dependents refundable?",
+        "What if their MAGI were $400,200?",
+        "Where does the phase-out start for a single parent?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00557.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests three rules of the child tax credit and the credit for other dependents.\n\n**Who counts.** The $2,200 child tax credit is for a qualifying child under 17 at the end of the year, with an SSN valid for employment. A dependent who misses the age test, such as a 17-year-old child, can still bring the $500 nonrefundable credit for other dependents.\n\n**The phase-out.** The combined credits shrink by $50 for each $1,000, or part of $1,000, of MAGI over $200,000, or $400,000 on a joint return. These thresholds are fixed by statute, not indexed.\n\n**Rounding.** \"Or part\" means any excess is rounded up to the next $1,000 before it is multiplied by $50.\n\n| Item | Ken and Lucy |\n|---|---:|\n| Children ages 4 and 10: 2 × $2,200 | $4,400 |\n| Child age 17: credit for other dependents | 500 |\n| Tentative credits | $4,900 |\n| Excess MAGI of $23,500, rounded up to 24 steps × $50 | (1,200) |\n| Credits allowed | $3,700 |\n\nSee [Child Tax Credit and Credit for Other Dependents](/reg/taxation-of-individuals/tax-computation-and-credits#child-tax-credit-and-credit-for-other-dependents).",
+      "followups": [
+        "How much of the child tax credit is refundable?",
+        "What SSN does a child need to qualify?",
+        "Does a dependent parent bring the $500 credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00557.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the children.** Ages 4 and 10 are under 17, so each is a qualifying child for the $2,200 credit. The child who is 17 at year-end brings only the $500 credit for other dependents.\n2. **Compute the tentative credits.** 2 × $2,200 + $500 = $4,900.\n3. **Find the excess MAGI.** $423,500 - $400,000 = $23,500, using the joint-return threshold.\n4. **Count the steps, rounding up.** $23,500 ÷ $1,000 = 23.5, which becomes 24 because each part of $1,000 counts.\n5. **Compute the reduction.** 24 × $50 = $1,200.\n6. **Subtract.** $4,900 - $1,200 = $3,700.\n\nPhase-out questions often turn on rounding, so check whether the rule counts \"each $1,000\" or \"each $1,000 or part of $1,000.\" Here the partial step is worth $50.",
+      "followups": [
+        "At what MAGI would their credits reach zero?",
+        "What if their MAGI were exactly $423,000?",
+        "Does the phase-out use AGI or modified AGI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00557.mcq-explain-choices": 1,
+    "MCQ-REG-00557.mcq-concept": 1,
+    "MCQ-REG-00557.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01131",
+  "hash": "55281f846409",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01131.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,863,837. Under the effective interest method, the discount amortization each year is interest expense at 5% of the carrying amount less the $200,000 of cash interest, and two years of it have raised the carrying amount from the issue price.\n\n**$4,822,702.** This is the carrying amount at the end of Year 1: $4,783,526 + $39,176. It stops a year early. Year 2's amortization of $41,135 raises the carrying amount again by December 31, Year 2.\n\n**$4,863,837.** This is the answer. Year 1: interest expense $4,783,526 × 5% = $239,176, cash $200,000, amortization $39,176, carrying amount $4,822,702. Year 2: interest expense $4,822,702 × 5% = $241,135, amortization $41,135, carrying amount $4,822,702 + $41,135 = $4,863,837.\n\n**$4,870,116.** This amortizes the discount straight-line. The discount is $5,000,000 - $4,783,526 = $216,474, or $43,295 a year over 5 years, and two years of that give $4,783,526 + $86,590 = $4,870,116. Under the effective interest method, discount amortization starts below the straight-line amount and grows each year, so after two years less of the discount has been amortized.\n\n**$5,000,000.** This is the face amount. Government-wide, bonds are carried at face less the unamortized discount, and the discount is not fully amortized until the bonds mature at the end of Year 5. At December 31, Year 2, $5,000,000 - $4,863,837 = $136,163 of it remains.",
+      "followups": [
+        "What is Grizzly's Year 2 interest expense on these bonds?",
+        "How is the unamortized discount shown on the statement of net position?",
+        "Would the carrying amount differ if the bonds sold at a premium?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01131.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the effective interest method moves a discounted bond's carrying amount toward face.\n\nThe idea: Grizzly borrowed $4,783,526 at a true cost of 5%, but the bonds pay only 4% of face in cash. The interest it owes each year but does not pay in cash is added to what it owes, so the carrying amount climbs toward the $5,000,000 it must repay at maturity.\n\nThe rule: interest expense is the carrying amount at the start of the period times the market rate at issuance. Cash interest is face times the stated rate. With a discount, expense exceeds the cash, and the difference is the discount amortization, which increases the carrying amount. Because the rate applies to a growing carrying amount, the amortization grows each year.\n\n| Year | Carrying amount, Jan 1 | Interest expense (5%) | Cash interest (4% of face) | Discount amortization | Carrying amount, Dec 31 |\n|---|--:|--:|--:|--:|--:|\n| 1 | $4,783,526 | $239,176 | $200,000 | $39,176 | $4,822,702 |\n| 2 | 4,822,702 | 241,135 | 200,000 | 41,135 | 4,863,837 |\n\nYear 2's government-wide entry:\n\n```journal\nDec 31, Year 2\nDr. Interest Expense[x] 241,135\nCr. Discount on Bonds Payable[cl] 41,135\nCr. Cash[a] 200,000\n```\n\nAt December 31, Year 2, Grizzly reports bonds payable of $5,000,000 less the unamortized discount of $136,163, a carrying amount of $4,863,837.",
+      "followups": [
+        "How would the capital projects fund have reported this discount?",
+        "What is Year 3's discount amortization?",
+        "Why does effective interest amortization start smaller than straight-line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01131.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the cash interest.** $5,000,000 × 4% = $200,000 each December 31.\n2. **Year 1 interest expense.** $4,783,526 × 5% = $239,176.\n3. **Year 1 amortization.** $239,176 - $200,000 = $39,176. Carrying amount: $4,783,526 + $39,176 = $4,822,702.\n4. **Year 2 interest expense.** $4,822,702 × 5% = $241,135.\n5. **Year 2 amortization.** $241,135 - $200,000 = $41,135. Carrying amount: $4,822,702 + $41,135 = $4,863,837.\n\nThe answer is $4,863,837.\n\nOn the exam, check the direction first: a discount's carrying amount rises toward face and a premium's falls toward it. The answer must lie between the issue price and face, and after two years it should sit below the straight-line figure.",
+      "followups": [
+        "When may a government use straight-line amortization instead?",
+        "How much discount remains unamortized at December 31, Year 2?",
+        "How would a premium change these steps?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01131.mcq-explain-choices": 1,
+    "MCQ-BAR-01131.mcq-concept": 1,
+    "MCQ-BAR-01131.mcq-steps": 1
+  }
+}

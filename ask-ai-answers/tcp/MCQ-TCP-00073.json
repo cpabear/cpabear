@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00073",
+  "hash": "a584f6a210ec",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00073.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. The QCD keeps $12,000 out of AGI, but the couple loses the $2,000 non-itemizer deduction the cash gift would have earned.\n\n**$10,000.** This is the answer. With the whole RMD in cash, AGI includes the $30,000, and the $12,000 cash gift earns the $2,000 non-itemizer deduction for a joint return. With the QCD, AGI includes only $18,000, and there is no cash gift left to deduct. Taxable income falls by $12,000 - $2,000 = $10,000.\n\n**$11,000.** This uses the $1,000 non-itemizer limit, which applies to filers other than married couples filing jointly. Glenn and Indy file jointly, so the cash gift would have earned $2,000.\n\n**$12,000.** This counts only the $12,000 excluded from income. It forgets that the cash alternative was not worth zero: giving cash would have earned a $2,000 deduction, which the QCD gives up.\n\n**$14,000.** This takes the $2,000 non-itemizer deduction on top of the QCD. No charitable deduction is allowed for an amount excluded as a QCD, so the same dollars cannot be both excluded and deducted.\n\nTheir MAGI is $120,000 with the cash RMD and $108,000 with the QCD, below the $150,000 point where the senior deductions start to shrink, so those deductions are the same either way. The QCD still satisfies Glenn's RMD.",
+      "followups": [
+        "What if their MAGI were $170,000 with the cash RMD?",
+        "Could Indy also make a QCD from Indy's own IRA?",
+        "What if the couple itemized instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00073.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a QCD beats a cash gift for a donor who takes the standard deduction. A QCD is an **exclusion**: the amount the IRA trustee pays straight to a public charity never enters gross income. A cash gift is a **deduction**, and for a couple who does not itemize, that deduction is capped at $2,000 on a joint return. So the comparison is the whole gift excluded against at most $2,000 deducted.\n\n| | RMD in cash, gift in cash | $12,000 QCD |\n|---|---:|---:|\n| IRA distribution in income | $30,000 | $18,000 |\n| Non-itemizer charitable deduction | $2,000 | $0 |\n| IRA income less the charitable deduction | $28,000 | $18,000 |\n\nTaxable income falls by $10,000. No charitable deduction is allowed for an excluded amount, so the $2,000 deduction is lost, but trading a $2,000 deduction for a $12,000 exclusion is a good trade.\n\nThe QCD also counts toward Glenn's RMD, and because it lowers AGI it can protect benefits tied to AGI. Here it changes none of them: MAGI stays below $150,000 either way, so the senior deductions are unaffected, and the couple has no Social Security benefits for a lower AGI to protect. See [Qualified Charitable Distributions](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#qualified-charitable-distributions).",
+      "followups": [
+        "When must the QCD happen relative to the RMD?",
+        "How would Social Security benefits change the saving?",
+        "What if Glenn sent the $12,000 to a donor-advised fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00073.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Baseline: RMD in cash, gift in cash.** AGI includes the full $30,000 RMD. The $12,000 cash gift to the church earns the non-itemizer deduction, capped at $2,000 on a joint return.\n2. **Alternative: a $12,000 QCD.** The trustee pays $12,000 to the church, which is excluded from income, and Glenn takes $18,000 in cash. No charitable deduction is allowed for the QCD, and there is no other gift.\n3. **Change in AGI.** $30,000 - $18,000 = $12,000 lower.\n4. **Change in deductions.** The $2,000 non-itemizer deduction is lost.\n5. **Net change in taxable income.** $12,000 - $2,000 = $10,000 lower.\n6. **Check the senior deductions.** MAGI is $120,000 or $108,000, below $150,000 either way, so they do not change.\n\nAnswer: $10,000.\n\nOn the exam, a QCD comparison nets two things: the exclusion gained and the charitable deduction given up.",
+      "followups": [
+        "What if they gave $1,500 a year instead?",
+        "Does the QCD satisfy all of Glenn's RMD?",
+        "What would a single donor give up instead of $2,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00073.mcq-explain-choices": 1,
+    "MCQ-TCP-00073.mcq-concept": 1,
+    "MCQ-TCP-00073.mcq-steps": 1
+  }
+}

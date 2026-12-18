@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01018",
+  "hash": "3fd5d9fa51ea",
+  "answers": [
+    {
+      "id": "MCQ-REG-01018.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Polar breached no warranty, because Kodiak did not rely on Polar to select the pump. Knowing the buyer's purpose is only part of the warranty of fitness; the buyer must also rely on the seller's judgment.\n\n**Fitness, Polar knew Kodiak's purpose.** This stops at the first element. The warranty of fitness for a particular purpose arises only if the seller has reason to know the buyer's particular purpose and that the buyer is relying on the seller's skill or judgment, and the buyer does rely. Kodiak's engineer insisted on Model 7 and ordered it by number, so there was no reliance.\n\n**Merchantability, Polar deals in pumps.** Polar, a pump dealer, did give a warranty of merchantability. But merchantable means fit for the ordinary purposes of such goods, and Model 7's ordinary use is pumping water, which it does well. Failing at an unusual job does not make it unmerchantable.\n\n**Express warranty from filling the order.** An express warranty needs an affirmation of fact, a promise, a description, or a sample. Filling an order without comment is none of these. The model number was a description, and Polar delivered the Model 7 that Kodiak ordered.\n\n**None, no reliance.** This is the answer. With no reliance there is no warranty of fitness, the warranty of merchantability is met, and Polar made no statement about sludge.\n\n| Warranty | Arose? | Breached? |\n|---|---|---|\n| Express | Only that the pump is a Model 7 | No |\n| Merchantability | Yes | No |\n| Fitness for a particular purpose | No, no reliance | No |",
+      "followups": [
+        "What if Polar's salesperson had recommended Model 7?",
+        "Can a non-merchant give a warranty of fitness?",
+        "How would Polar disclaim the warranty of fitness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01018.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the implied warranty of fitness for a particular purpose, and especially its reliance element.\n\n**The idea.** When a buyer explains a special need and leaves it to the seller to pick the right goods, the seller implicitly promises that its pick will do the job. When the buyer makes the choice itself, there is no such promise to imply.\n\n**The rule.** The warranty arises when:\n\n1. the seller has reason to know the buyer's particular purpose,\n2. the seller has reason to know the buyer is relying on the seller's skill or judgment to choose suitable goods, and\n3. the buyer does rely on it.\n\nAny seller, merchant or not, can give it. It is separate from the warranty of merchantability, which a merchant who deals in goods of the kind gives and which promises only fitness for ordinary purposes.\n\n**Applied here.** Polar knew Kodiak needed to pump thick sludge, so the first element is met. But Kodiak's engineer chose Model 7 herself and ordered it by model number, so Kodiak did not rely on Polar's judgment, and the warranty never arose. Polar did warrant merchantability, but Model 7 does its ordinary job, pumping water, well. Polar breached no warranty.\n\nSee [Implied Warranty of Fitness for a Particular Purpose](/reg/business-law/sales-article-of-the-ucc#implied-warranty-of-fitness-for-a-particular-purpose).",
+      "followups": [
+        "What makes goods merchantable?",
+        "Does \"as is\" disclaim the warranty of fitness?",
+        "Who besides Kodiak could sue for a breach of warranty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01018.mcq-explain-choices": 1,
+    "MCQ-REG-01018.mcq-concept": 1
+  }
+}

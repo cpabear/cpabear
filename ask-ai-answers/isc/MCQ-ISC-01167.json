@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01167",
+  "hash": "d8b0d36d558c",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01167.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is unmodified; qualified. Disclosure does not cure: disclosing an incident makes the description right, but the control failure behind it still bears on the opinion on operating effectiveness.\n\n**Unmodified; unmodified.** This treats the disclosure as if it fixed the control. It does not. The access removal control failed for 6 of the 40 departures sampled, the service auditor concluded the deviations are material, and the incident shows their effect. Material deviations call for a modified opinion on operating effectiveness, whatever the description says.\n\n**Qualified; unmodified.** This reverses the two opinions. The description meets the criteria: it discloses the incident under DC4 with its nature, timing, extent, and disposition, and is otherwise presented in accordance with the description criteria. What falls short is how the control operated.\n\n**Unmodified; qualified.** This is the answer. The description is presented in accordance with the description criteria, so the opinion on it is unmodified. The deviations are material, but not pervasive, so the opinion on operating effectiveness is qualified.\n\n**Qualified; qualified.** Disclosing an incident does not misstate the description; leaving it out would. A description that tells users about a real incident is doing what DC4 asks, so the opinion on it is not modified.\n\n| Subject of the opinion | What decides it here | Opinion |\n|---|---|---|\n| Description | Incident disclosed as DC4 requires; otherwise in accordance with the criteria | Unmodified |\n| Operating effectiveness | Access removal deviations, material but not pervasive | Qualified |\n\nThe two opinions answer different questions. An unmodified opinion on the description says nothing about whether the controls work.",
+      "followups": [
+        "Must every security event be disclosed under DC4?",
+        "Does an outage count as a system incident?",
+        "What details should a DC4 disclosure leave out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01167.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests a trap the chapter names: disclosure does not cure.\n\nA SOC 2® Type 2 report gives separate opinions on different subjects. One says whether the description is right. Another says whether the controls worked. A description can be entirely right about a control that did not work, and when it is, the two opinions differ.\n\nThe rule: DC4 requires the description to disclose system incidents that resulted from controls that were not suitably designed or operating effectively, or that otherwise caused a significant failure to meet a commitment or requirement, with the nature, timing, and extent (or effect) and disposition of each. Disclosing an incident makes the description right but does not cure the control failure behind it. The service auditor still evaluates whether the related criteria were met, and a disclosed incident often leads to a modified opinion on design or operating effectiveness.\n\nApplied to Bear Co.: the description discloses the incident properly and is otherwise presented in accordance with the description criteria, so the opinion on the description is unmodified. The access removal control failed for 6 of 40 departures, and the service auditor judged the deviations material, but not pervasive, so the opinion on operating effectiveness is qualified. The answer is unmodified; qualified.\n\nSee [Common Traps](/isc/soc-engagements/the-system-description#common-traps) and [DC4: System Incidents](/isc/soc-engagements/the-system-description#dc4-system-incidents).",
+      "followups": [
+        "Would the deviations alone require an incident disclosure?",
+        "How would omitting the incident affect the description opinion?",
+        "Does a disclosed incident affect the opinion on design?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01167.mcq-explain-choices": 1,
+    "MCQ-ISC-01167.mcq-concept": 1
+  }
+}

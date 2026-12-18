@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-TCP-00189",
+  "hash": "737469e2675a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00189.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the U.S. Treasury note yielding 5.0%. Each bond's after-tax yield depends on which taxes reach its interest, and Kai's combined rate is 24% + 6% = 30%.\n\n**A U.S. Treasury note yielding 5.0%.** This is the answer. Treasury interest is taxed federally, but states may not tax it: 5.0% × (1 - 0.24) = 3.80%, the highest of the four.\n\n**A corporate bond yielding 5.3%.** Corporate interest bears both taxes: 5.3% × (1 - 0.30) = 3.71%. Its higher stated yield wins only if the state tax is ignored (5.3% × 0.76 = 4.03%) or is wrongly applied to the Treasury note too (5.0% × 0.70 = 3.50%).\n\n**A municipal bond of Kai's state yielding 3.6%.** This bond is exempt at both levels, so it yields 3.60% after tax, but that is below the Treasury note's 3.80%.\n\n**A municipal bond of another state yielding 3.9%.** The interest is exempt from federal tax, but Kai's state taxes other states' municipal bond interest: 3.9% × (1 - 0.06) = 3.67%. It would yield 3.90% and beat the Treasury only if it were also free of state tax.\n\n| Bond | Taxes on its interest | After-tax yield |\n|---|---|---:|\n| Treasury | Federal only | 3.80% |\n| Corporate | Federal and state | 3.71% |\n| Out-of-state municipal | State only | 3.67% |\n| In-state municipal | Neither | 3.60% |",
+      "followups": [
+        "Would the net investment income tax change Kai's ranking?",
+        "Why can't states tax Treasury interest?",
+        "What is the in-state bond's tax-equivalent yield?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00189.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how federal and state taxes together rank bonds by after-tax yield.\n\nIn plain English, each kind of bond's interest is taxed by a different mix of governments, so a higher stated yield can lose after tax. To compare bonds, apply to each yield only the taxes that actually reach it.\n\nThe chapter's rules:\n\n- Federal law bars states from taxing interest on **U.S. Treasury securities**, so a Treasury is taxed at the federal rate alone.\n- Municipal bond interest is generally exempt from federal tax, and most states exempt their **own** municipal bonds but tax **other states'**. So an out-of-state municipal bond is taxed at the state rate alone, and an in-state one at neither.\n- **Corporate bond** interest is ordinary income taxed at both levels.\n\nAfter-tax yield = pretax yield × (1 - the rates that apply). For Kai, at 24% federal and 6% state:\n\n| Bond | Rates that apply | After-tax yield |\n|---|---|---:|\n| Treasury, 5.0% | 24% | 5.0% × 0.76 = 3.80% |\n| Corporate, 5.3% | 24% + 6% = 30% | 5.3% × 0.70 = 3.71% |\n| Out-of-state municipal, 3.9% | 6% | 3.9% × 0.94 = 3.67% |\n| In-state municipal, 3.6% | None | 3.60% |\n\nThe Treasury note wins because its fairly high yield bears only the federal tax. See [Comparing Investments](/tcp/personal-financial-planning/#comparing-investments).",
+      "followups": [
+        "How does the NIIT affect municipal bond interest?",
+        "What are the main risks of corporate bonds?",
+        "How do I compute a tax-equivalent yield?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00189.mcq-explain-choices": 1,
+    "MCQ-TCP-00189.mcq-concept": 1,
+    "MCQ-TCP-00189.mcq-remember": 1
+  }
+}

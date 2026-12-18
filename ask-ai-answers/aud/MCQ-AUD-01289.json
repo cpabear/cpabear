@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01289",
+  "hash": "8751290fd2e8",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01289.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the state auditor is elected directly by the state's voters. A structural threat comes from where an audit organization sits in a government, so the safeguards GAGAS recognizes for an external government audit organization are structural too: a different level of government, a different branch, or a head who is elected by the voters or appointed by, accountable to, and removable by the legislature.\n\n**Appointed by and reports to the governor.** The Department of Transportation is an executive branch agency, and the governor heads that branch. An auditor who answers to the governor sits in the same reporting line as the agency, which creates a structural threat instead of guarding against one.\n\n**Elected by the voters.** This is the answer. An elected state auditor answers to the voters, not to the executive whose agencies the office audits.\n\n**Department's director approves the budget.** Giving the audited agency's director power over the office's budget puts the office under the administrative direction of the entity it audits. That is the kind of placement that creates a structural threat.\n\n**Rotating staff every two years.** Rotation addresses a familiarity threat from long association. It does nothing about where the office sits in the government. The mistake is applying a safeguard for one threat category to another.\n\nThe office's size and its practice of publishing its reports do not bear on the structural question.",
+      "followups": [
+        "What is a bias threat under GAGAS?",
+        "How do GAGAS threats differ from the AICPA Code's?",
+        "Can an internal audit function face a structural threat?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01289.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the structural threat, one of the two threat categories GAGAS adds to the five it shares with the AICPA Code. Government auditors often work inside the government they audit. If the audit office reports to the official whose agencies it examines, its findings may be shaped by that relationship, however careful each auditor is.\n\nThe rule: a structural threat is the threat that an audit organization's placement within a government entity, together with the structure of the entity being audited, will affect its ability to perform work and report results objectively. Placing an audit function within the reporting line of the areas it audits creates one, and so does administrative direction by the audited entity's management. Structural threats are usually addressed by how the government is organized rather than by the auditor's own procedures. For an external government audit organization, GAGAS recognizes safeguards such as being at a different level of government, being in a different branch, or having a head who is elected by the voters or appointed by, accountable to, and removable by the legislature.\n\nApplied to the state: an elected state auditor does not answer to the governor, who heads the executive branch that includes the Department of Transportation. A governor-appointed auditor, or a budget the department's director approves, would create the threat instead. Staff rotation addresses familiarity, not structure.\n\nThe chapter's section on [Threats Under GAGAS](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#threats-under-gagas) gives the example of an elected city auditor.",
+      "followups": [
+        "Which AICPA threat categories does GAGAS replace?",
+        "What is an example of a bias threat?",
+        "How do legislative auditors avoid structural threats?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01289.mcq-explain-choices": 1,
+    "MCQ-AUD-01289.mcq-concept": 1
+  }
+}

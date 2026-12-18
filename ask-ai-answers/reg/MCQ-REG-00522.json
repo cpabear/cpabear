@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00522",
+  "hash": "b2b55341ae27",
+  "answers": [
+    {
+      "id": "MCQ-REG-00522.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,500, of which $500 is short-term. Dana's items net to an $8,000 net capital loss: a $2,000 net short-term loss ($1,000 - $3,000) and a $6,000 net long-term loss. Filing separately, she deducts only $1,500 against her wages, and that deduction comes out of the short-term loss first. That leaves $2,000 - $1,500 = $500 of short-term loss and the full $6,000 of long-term loss to carry forward.\n\n**$5,000, all long-term.** This deducts $3,000, the limit for other filers: $8,000 - $3,000 = $5,000, with the deduction absorbing the whole $2,000 short-term loss. A married taxpayer filing separately may deduct only $1,500 a year.\n\n**$6,500, of which $500 is short-term.** This is the answer. The total is $8,000 - $1,500 = $6,500, and because the deduction reduces the net short-term loss first, only $500 of the carryforward is short-term.\n\n**$6,500, of which $2,000 is short-term.** The total is right, but this takes the $1,500 deduction from the long-term loss and leaves the short-term loss untouched. When both groups end in a loss, the annual deduction absorbs the net short-term loss first.\n\n**$8,000, of which $2,000 is short-term.** This carries forward the whole net capital loss. Dana first deducts $1,500 of it against her wages in 2026; only the rest carries forward.\n\nThe $70,000 of wages matters only as the ordinary income the $1,500 offsets. The carryforward lasts indefinitely and keeps its character, so in 2027 the $500 joins the short-term group and the $6,000 the long-term group.",
+      "followups": [
+        "What if Dana's net short-term loss had been $1,000?",
+        "Can Dana carry any of this loss back to 2025?",
+        "How does the $500 short-term carryforward work in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00522.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules that work together: the annual limit on deducting a net capital loss, and the order in which that deduction uses up the two kinds of loss.\n\nIn plain English, capital losses can fully offset capital gains, but only a small amount of a net capital loss may offset ordinary income such as wages each year. The limit is $3,000 a year, or $1,500 for a married individual filing separately, and it is fixed by statute. Individuals cannot carry capital losses back; the excess carries forward indefinitely and keeps its short-term or long-term character.\n\nWhen both groups end in a loss, the deduction comes out of the net short-term loss first.\n\n| | Short-term | Long-term | Total |\n|---|---:|---:|---:|\n| Net loss for 2026 | $2,000 | $6,000 | $8,000 |\n| Deducted in 2026 | (1,500) | 0 | (1,500) |\n| Carryforward to 2027 | $500 | $6,000 | $6,500 |\n\nDana's $1,500 deduction fits entirely within her $2,000 short-term loss, so the short-term part shrinks to $500 and the long-term part is untouched. That is why the carryforward is $6,500, of which $500 is short-term. See [Annual Deduction Limit and Carryforward](/reg/taxation-of-individuals/loss-limitations#annual-deduction-limit-and-carryforward).",
+      "followups": [
+        "Why does the deduction use the short-term loss first?",
+        "How long can a capital loss carry forward?",
+        "What would a single filer carry forward here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00522.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Net the short-term group.** $1,000 - $3,000 = a $2,000 net short-term loss.\n2. **Net the long-term group.** There is one item: a $6,000 net long-term loss.\n3. **Combine.** Both groups end in a loss, so there is nothing to offset: $2,000 + $6,000 = an $8,000 net capital loss.\n4. **Find the annual limit.** Dana is married filing separately, so the limit is $1,500, not $3,000.\n5. **Take the deduction from the short-term loss first.** $2,000 - $1,500 = $500 of short-term loss left. The $6,000 long-term loss is untouched.\n6. **Total the carryforward.** $500 + $6,000 = $6,500, of which $500 is short-term.\n\nThe answer is $6,500, of which $500 is short-term.\n\nOn the exam, check the filing status before applying the $3,000 limit. \"Married filing separately\" halves it, and that one fact separates the answer from the $5,000 choice.",
+      "followups": [
+        "What if Dana also had a $4,000 long-term gain?",
+        "Does the carryforward expire if Dana never has gains?",
+        "How would a joint return change the deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00522.mcq-explain-choices": 1,
+    "MCQ-REG-00522.mcq-concept": 1,
+    "MCQ-REG-00522.mcq-steps": 1
+  }
+}

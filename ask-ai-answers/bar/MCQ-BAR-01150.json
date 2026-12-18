@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01150",
+  "hash": "2280c4715c88",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01150.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $968,850. The liability covers the vacation and sick leave expected to be used or paid, measured at the year-end rate, plus the employer's payroll taxes on it. The sick leave headed for pension credit is left out.\n\n**$581,310.** This leaves out the sick leave used as time off: 18,000 × $30 = $540,000, × 1.0765 = $581,310. That is the old GASB 16 rule, which accrued sick leave only if it would be paid at termination. Under GASB 101, sick leave that is more likely than not to be used as time off is a liability too.\n\n**$900,000.** This counts the right hours, (18,000 + 12,000) × $30, but leaves out salary-related payments. The liability includes the employer's Social Security and Medicare taxes directly and incrementally tied to paying the leave: $900,000 × 7.65% = $68,850.\n\n**$968,850.** This is the answer: 30,000 hours × $30 = $900,000, plus $68,850 of salary-related payments, or $900,000 × 1.0765 = $968,850.\n\n**$1,098,030.** This includes the 4,000 hours expected to become pension service credit: 34,000 × $30 = $1,020,000, × 1.0765 = $1,098,030. Leave that is more likely than not to be converted into defined benefit postemployment benefits is excluded from compensated absences, because it is part of the pension liability instead.",
+      "followups": [
+        "What if the sick leave became OPEB credit instead?",
+        "What would the general fund report for this leave?",
+        "Which rate applies if a raise starts next month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01150.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the full GASB 101 calculation: which leave to include, the rate to use, and the salary-related payments to add.\n\nThe idea: the liability is what the county expects to pay for leave employees have already earned, including the payroll taxes that will go with it, but not leave that will end up as a pension benefit, since the pension liability already covers that.\n\nThe rules:\n\n1. **Include** unused leave attributable to services already rendered that accumulates and is more likely than not to be used for time off or otherwise paid or settled. Sick leave used as time off counts, even if it is never paid at termination.\n2. **Exclude** leave more likely than not to be converted into defined benefit postemployment benefits, such as sick leave credited toward a pension.\n3. **Measure** at the pay rate as of the statement date, **plus salary-related payments** such as the employer's share of Social Security and Medicare taxes.\n\n| Component | Calculation | Amount |\n|---|---|--:|\n| Vacation | 18,000 hours × $30 | $540,000 |\n| Sick leave used as time off | 12,000 hours × $30 | 360,000 |\n| Sick leave converted to pension credit | Excluded | None |\n| Salary-related payments | $900,000 × 7.65% | 68,850 |\n| **Compensated absences liability** | | **$968,850** |\n\nSee [Example](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#example).",
+      "followups": [
+        "Why was sick leave excluded under the old GASB 16 rules?",
+        "Is the whole liability reported in the governmental funds?",
+        "What about leave used but not yet paid at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01150.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the hours.** Vacation, 18,000 hours, and sick leave used as time off, 12,000 hours, are in, because both are more likely than not to be used or paid. The 4,000 hours of sick leave converted into pension credit are out; the pension liability covers them.\n2. **Total the hours.** 18,000 + 12,000 = 30,000.\n3. **Measure at the year-end rate.** 30,000 × $30 = $900,000.\n4. **Add salary-related payments.** The employer's Social Security and Medicare taxes on paying the leave: $900,000 × 7.65% = $68,850.\n5. **Total.** $900,000 + $68,850 = $968,850.\n\nThe answer is $968,850.\n\nOn the exam, a one-step check is $900,000 × 1.0765. Each wrong choice adds or drops one group of hours or the taxes, so settle the hours before you multiply.",
+      "followups": [
+        "What if vacation were not paid at termination?",
+        "How much of this liability is due within one year?",
+        "Would parental leave approved for next year be included?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01150.mcq-explain-choices": 1,
+    "MCQ-BAR-01150.mcq-concept": 1,
+    "MCQ-BAR-01150.mcq-steps": 1
+  }
+}

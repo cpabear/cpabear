@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01034",
+  "hash": "6615c1e032f9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01034.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $856,000. Under the equity method, the investment account rises by the investor's share of the investee's net income and OCI, with each share keeping its character in the investor's own statements, and falls by the dividends the investor receives.\n\n**$820,000.** This subtracts all $60,000 of Panda's dividends: $800,000 + $100,000 - $20,000 - $60,000. Grizzly owns 40%, so it receives only $24,000, and only that amount returns part of its investment.\n\n**$856,000.** This is the answer: $800,000 + $100,000 - $20,000 - $24,000. Grizzly's 40% share of Panda's $250,000 net income increases the investment, and its 40% share of the $50,000 translation loss and the $24,000 of dividends it received decrease it.\n\n**$876,000.** This leaves out Grizzly's $20,000 share of Panda's translation loss: $800,000 + $100,000 - $24,000. The investor's share of the investee's OCI changes the investment account just as its share of net income does. Grizzly reports the $20,000 as a loss in its own OCI.\n\n**$880,000.** This leaves out the dividends: $800,000 + $100,000 - $20,000. Dividends from an equity method investee are not income. They return part of the investment, so they reduce the account.\n\nThe $910,000 fair value is a distractor. An equity method investment is not remeasured to fair value.",
+      "followups": [
+        "How does Grizzly record its share of Panda's translation loss?",
+        "Why are Panda's dividends not income to Grizzly?",
+        "Where does Grizzly report the $100,000 share of income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01034.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an equity method investor picks up its investee's OCI. The equity method gives the investor its slice of every change in the investee's equity from nonowner sources, and each slice keeps its character.\n\nThe rule: the investor's share of the investee's net income goes to its own net income, as equity in earnings, and its share of the investee's OCI goes to its own OCI. Both change the investment account. Dividends from the investee are neither: they return part of the investment, so they reduce the account and are not income.\n\nFor Grizzly, with 40% of Panda:\n\n```journal\nDr. Investment in Panda[a]                100,000\n    Cr. Equity in earnings of Panda[r]        100,000\nDr. Share of investee's OCI[oci]           20,000\n    Cr. Investment in Panda[a]                 20,000\nDr. Cash[a]                                24,000\n    Cr. Investment in Panda[a]                 24,000\n```\n\nThe investment goes from $800,000 to $800,000 + $100,000 - $20,000 - $24,000 = $856,000. Grizzly's net income includes $100,000, and its OCI includes a $20,000 loss, which then sits in its AOCI alongside its own OCI items. The $910,000 fair value plays no part.\n\nSee [An Equity Method Investee's OCI](/far/financial-statement-presentation/comprehensive-income#an-equity-method-investees-oci).",
+      "followups": [
+        "What is Grizzly's comprehensive income from the investment?",
+        "What if Panda's OCI were an AFS gain instead?",
+        "Does the translation loss stay in Grizzly's AOCI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01034.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the carrying amount.** $800,000 at January 1, Year 2.\n2. **Add the share of net income.** 40% × $250,000 = $100,000, so $800,000 + $100,000 = $900,000.\n3. **Subtract the share of the OCI loss.** 40% × $50,000 = $20,000, so $900,000 - $20,000 = $880,000.\n4. **Subtract the dividends received.** 40% × $60,000 = $24,000, so $880,000 - $24,000 = $856,000.\n5. **Ignore fair value.** The $910,000 is not used under the equity method.\n\nThe investment is $856,000. On the exam, take the investor's percentage of each investee amount before you add or subtract it.",
+      "followups": [
+        "How does the $20,000 loss appear in Grizzly's statements?",
+        "What if Panda paid no dividends in Year 2?",
+        "Why is the investment's fair value ignored here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01034.mcq-explain-choices": 1,
+    "MCQ-FAR-01034.mcq-concept": 1,
+    "MCQ-FAR-01034.mcq-steps": 1
+  }
+}

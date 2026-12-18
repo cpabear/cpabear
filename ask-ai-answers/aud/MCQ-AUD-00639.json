@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00639",
+  "hash": "1568a4e91ad7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00639.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 42. The formula in the AICPA's audit sampling guide divides the recorded amount of the population to be sampled by tolerable misstatement and multiplies the result by the assurance factor: ($3,600,000 - $1,200,000) ÷ $120,000 × 2.1 = 42.\n\n**20.** This stops at $2,400,000 ÷ $120,000 = 20 and leaves out the assurance factor. The factor carries the auditor's two risk assessments (the assessed risk of material misstatement and the risk that other substantive procedures aimed at the same assertion miss a material misstatement), so it cannot be dropped.\n\n**34.** This divides by performance materiality instead of tolerable misstatement: $2,400,000 ÷ $150,000 × 2.1 = 33.6, rounded up to 34. The sample is sized to the tolerable misstatement set for this test, $120,000, which is set at or below performance materiality. Performance materiality is in the stem to distract.\n\n**42.** This is the answer. The items over $50,000 are tested in full, so they are not part of the sample and come out of the population amount: $3,600,000 - $1,200,000 = $2,400,000. Then $2,400,000 ÷ $120,000 = 20, and 20 × 2.1 = 42 items, in addition to the large items examined in full.\n\n**63.** This leaves the $1,200,000 of large items in the population: $3,600,000 ÷ $120,000 × 2.1 = 63. Those items are examined in full, not sampled, so including them sizes the sample for dollars it will never draw from.",
+      "followups": [
+        "What assurance factor applies when both risks are at maximum?",
+        "Why should a nonstatistical sample match a statistical one in size?",
+        "Can the auditor adjust the formula's result with judgment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00639.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to size a nonstatistical sample for a test of details. A nonstatistical sample still needs a sensible size, and it should be about as large as a well-designed statistical sample for the same test. The AICPA's audit sampling guide offers a formula that ties the size to the same factors:\n\nSample size = Population recorded amount ÷ Tolerable misstatement × Assurance factor\n\nTwo details decide most questions:\n\n- **The population excludes the items tested in full.** Balances over a threshold are examined 100%, so they are not part of the sample, and their recorded amount comes out before dividing.\n- **The assurance factor reflects risk.** It comes from a table in the guide and reflects two judgments: the assessed risk of material misstatement, and the risk that other substantive procedures aimed at the same assertion fail to detect a material misstatement. It is 3.0 when both are at the maximum and falls to 1.0 when both are low.\n\nThe result is a guide rather than a rule, and the auditor can adjust it with judgment.\n\nFor Grizzly Industries, the population to be sampled is $3,600,000 - $1,200,000 = $2,400,000. Dividing by the $120,000 tolerable misstatement gives 20, and multiplying by the 2.1 assurance factor gives 42 items, in addition to the items over $50,000. Performance materiality does not enter the formula; tolerable misstatement for the test is set at or below it. See [Sizing a Nonstatistical Sample](/aud/audit-sampling/sampling-for-substantive-tests#sizing-a-nonstatistical-sample).",
+      "followups": [
+        "How are misstatements in the items tested in full treated?",
+        "What would a 3.0 assurance factor say about the risks?",
+        "Why does tolerable misstatement sit below performance materiality?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00639.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the population to be sampled.** The items over $50,000 are tested in full, so remove them: $3,600,000 - $1,200,000 = $2,400,000.\n2. **Pick the right threshold.** The formula uses the tolerable misstatement for this test, $120,000, not the $150,000 performance materiality.\n3. **Divide.** $2,400,000 ÷ $120,000 = 20.\n4. **Apply the assurance factor.** 20 × 2.1 = 42.\n5. **Round up if needed.** The result is already a whole number here. A fraction would be rounded up, as the chapter's 57.5 becomes 58.\n6. **Answer what was asked.** The question asks for the sample not counting the items tested in full, so the answer is 42. The items over $50,000 are examined in addition.\n\nThe sample should contain 42 items.\n\nOn the exam, cross out the items tested in full before you touch the formula. Leaving them in is the easiest way to go wrong here, and it gives 63.",
+      "followups": [
+        "What if the threshold for testing in full were lower?",
+        "How would a 3.0 assurance factor change the sample size?",
+        "Is the 42 a firm requirement or a starting point?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00639.mcq-explain-choices": 1,
+    "MCQ-AUD-00639.mcq-concept": 1,
+    "MCQ-AUD-00639.mcq-steps": 1
+  }
+}

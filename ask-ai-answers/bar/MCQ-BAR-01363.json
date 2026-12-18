@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01363",
+  "hash": "a9c664e15209",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01363.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $71,000; 35%. The expected NPV weights each scenario's NPV by its probability, and the probabilities of scenarios that cover every outcome must add up to 100%.\n\n**$19,000; 35%.** This leaves out strong growth because its probability was not recorded: -$25,000 - $10,000 + $54,000 = $19,000. The four scenarios cover every outcome, so strong growth takes the remaining 100% - 10% - 25% - 45% = 20%, adding 0.20 × $260,000 = $52,000.\n\n**$22,500; 35%.** This takes a simple average: (-$250,000 - $40,000 + $120,000 + $260,000) ÷ 4 = $22,500. That gives the severe recession the same weight as the base case, though the base case is four and a half times as likely.\n\n**$71,000; 10%.** The expected NPV is right, but this counts only the severe recession as a loss. The mild recession has an NPV of -$40,000, so it is a loss too, and the chance of a negative NPV is 10% + 25% = 35%.\n\n**$71,000; 35%.** The expected NPV is 0.10 × (-$250,000) + 0.25 × (-$40,000) + 0.45 × $120,000 + 0.20 × $260,000 = $71,000. Both recession scenarios have negative NPVs, with a combined probability of 35%.\n\n| Scenario | Probability | NPV | Weighted |\n|---|---:|---:|---:|\n| Severe recession | 10% | -$250,000 | -$25,000 |\n| Mild recession | 25% | -$40,000 | -$10,000 |\n| Base | 45% | $120,000 | $54,000 |\n| Strong growth | 20% | $260,000 | $52,000 |\n| Total | 100% | | $71,000 |\n\nThe pair together tells the story: the product line creates value on average, but more than one time in three it would lose value.",
+      "followups": [
+        "How would I measure the spread of these outcomes?",
+        "How reliable are scenario probabilities?",
+        "Is expected NPV the same as discounting expected cash flows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01363.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the probability-weighted expected value of a set of scenarios, and what it leaves out.\n\nThe idea: when management can put a probability on each scenario, it can combine them into one number, the average outcome it would get if it could make the same bet many times. But an expected value is an average, not a prediction. The product line will produce something like one of the four results, and the average hides how bad the bad ones are.\n\nThe rule: the expected NPV is the sum of each scenario's probability times its NPV, and the probabilities of scenarios that cover every outcome add up to 100%.\n\nFor Sun Bear, strong growth must have the remaining 20%. The expected NPV is -$25,000 - $10,000 + $54,000 + $52,000 = $71,000, so on average the line creates value. But the two recession scenarios both have negative NPVs, so there is a 35% chance of a loss, including a 10% chance of losing about $250,000 in present value. Whether Sun Bear can accept that is a judgment the numbers inform but do not make, and the probabilities themselves are estimates.\n\nSee [Probability-Weighted Expected Value](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#probability-weighted-expected-value).",
+      "followups": [
+        "What does the coefficient of variation add here?",
+        "Should Sun Bear reject a project with a 35% loss chance?",
+        "How would Monte Carlo simulation refine this estimate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01363.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the missing probability.** 100% - 10% - 25% - 45% = 20% for strong growth.\n2. **Weight each NPV.** 0.10 × -$250,000 = -$25,000; 0.25 × -$40,000 = -$10,000; 0.45 × $120,000 = $54,000; 0.20 × $260,000 = $52,000.\n3. **Add them.** -$25,000 - $10,000 + $54,000 + $52,000 = $71,000.\n4. **Find the scenarios with negative NPVs.** The severe recession and the mild recession.\n5. **Add their probabilities.** 10% + 25% = 35%.\n\nThe answer is $71,000; 35%. On the exam, check that the probabilities add up to 100% before weighting, and read every scenario's sign when asked about the chance of a loss.",
+      "followups": [
+        "What if strong growth were only 10% likely?",
+        "How do I compute the standard deviation here?",
+        "Would the expected NPV change with equal probabilities?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01363.mcq-explain-choices": 1,
+    "MCQ-BAR-01363.mcq-concept": 1,
+    "MCQ-BAR-01363.mcq-steps": 1
+  }
+}

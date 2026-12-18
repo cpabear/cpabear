@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00663",
+  "hash": "2b187665ae68",
+  "answers": [
+    {
+      "id": "MCQ-REG-00663.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is ($24,000); $24,000. Business meals with customers are 50% deductible, so column (d) is $24,000. The other $24,000 will never be deductible, so it is a permanent difference in column (c), entered as a negative amount.\n\n**($48,000); $0.** This disallows all of the meals, the treatment for entertainment. Business meals with customers remain 50% deductible; only entertainment is wholly nondeductible.\n\n**($24,000); $24,000.** This is the answer. Column (a) is $48,000, column (b) is $0, column (c) is ($24,000), and $48,000 + $0 - $24,000 = $24,000 in column (d).\n\n**$0; $24,000.** This gets the deduction right but leaves column (c) empty, which puts the $24,000 in column (b) as a temporary difference. The nondeductible half of meals never becomes deductible in any year, so it is permanent and belongs in column (c).\n\n**$0; $48,000.** This deducts all of the meals. Only 50% of business meals is deductible, so column (d) cannot equal the book expense.\n\nThe fact that all the meals were paid during the year rules out any timing question, so nothing belongs in column (b).",
+      "followups": [
+        "What if the $48,000 were for sporting event tickets?",
+        "How would the meals appear on Schedule M-1?",
+        "Does a permanent difference affect the effective tax rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00663.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where a permanent difference goes on Schedule M-3.\n\nSchedule M-3 reconciles each line in four columns, (a) + (b) + (c) = (d): the income statement amount, the temporary difference, the permanent difference, and the tax return amount. Splitting temporary from permanent is the point of the schedule, because only temporary differences reverse and create deferred taxes.\n\nMeals with customers are a classic permanent difference. The books expense 100%, but only 50% is ever deductible (§274), and the other half is lost for good. Expenses are entered in Part III as positive amounts, so a difference that makes the deduction smaller is negative.\n\n| Column | Grizzly's meals line |\n|---|---:|\n| (a) Income statement | $48,000 |\n| (b) Temporary difference | 0 |\n| (c) Permanent difference | (24,000) |\n| (d) Tax return | 24,000 |\n\nA nondeductible fine follows the same pattern, except that the whole expense goes in column (c), leaving $0 in column (d). For Grizzly's meals, column (c) is ($24,000) and column (d) is $24,000. See [Schedule M-3 Format](/reg/taxation-of-entities/book-tax-differences#schedule-m-3-format).",
+      "followups": [
+        "Which other permanent differences belong in column (c)?",
+        "Where would excess tax depreciation go on Schedule M-3?",
+        "Would a corporation with $8 million of assets report this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00663.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Column (a): the book expense.** $48,000 of meals with customers.\n2. **Column (d): the tax deduction.** Business meals are 50% deductible: 50% × $48,000 = $24,000.\n3. **Measure the difference.** $24,000 - $48,000 = ($24,000), negative because the deduction is smaller than the expense.\n4. **Classify it.** The disallowed half never becomes deductible, so it is permanent: column (c) is ($24,000), and column (b) is $0.\n5. **Check the line.** $48,000 + $0 - $24,000 = $24,000.\n6. **Answer in the order asked.** Column (c), then column (d): ($24,000); $24,000.\n\nOn the exam, ask one question to choose between columns (b) and (c): will this amount ever be deductible in another year? For the disallowed half of meals, the answer is no, so it is column (c).",
+      "followups": [
+        "What if half the meals were entertainment instead?",
+        "What does Schedule M-3 show that Schedule M-1 does not?",
+        "Are employer-provided on-site meals treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00663.mcq-explain-choices": 1,
+    "MCQ-REG-00663.mcq-concept": 1,
+    "MCQ-REG-00663.mcq-steps": 1
+  }
+}

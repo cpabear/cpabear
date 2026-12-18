@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01560",
+  "hash": "212f761ad4ab",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01560.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. A primary beneficiary that first consolidates a VIE that is a business applies the acquisition method: it measures the identifiable net assets and the noncontrolling interest at fair value and recognizes goodwill for the excess.\n\n**$0.** This applies the rule for a VIE that is not a business. In that case the primary beneficiary still measures everything at fair value but recognizes no goodwill, and the $70,000 excess would be a loss. Cub is a business, so the excess is goodwill.\n\n**$25,000.** This measures the noncontrolling interest at its 75% share of the identifiable net assets: 75% × $1,100,000 = $825,000, and $300,000 + $825,000 - $1,100,000 = $25,000. The noncontrolling interest is measured at its fair value, $870,000.\n\n**$70,000.** This is the answer: the $300,000 paid plus the $870,000 fair value of the noncontrolling interest is $1,170,000, which exceeds identifiable net assets at fair value, $5,000,000 - $3,900,000 = $1,100,000, by $70,000.\n\n**$220,000.** This uses the $4,850,000 carrying amount of the assets, so identifiable net assets are $950,000 and $1,170,000 - $950,000 = $220,000. The acquisition method measures identifiable assets and liabilities at fair value, so $150,000 of that excess belongs to the assets, not to goodwill.\n\nGrizzly consolidates all of Cub, even with 25% of the equity, because it is the primary beneficiary.",
+      "followups": [
+        "What if Cub were not a business?",
+        "Why does Grizzly consolidate Cub with only 25% of the equity?",
+        "How should Grizzly present the other investors' 75% interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01560.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a primary beneficiary first consolidates a VIE, and the difference between a VIE that is a business and one that is not.\n\nThe idea: becoming the primary beneficiary of a VIE is like gaining control of a subsidiary, so the first consolidation looks like an acquisition. Everything starts at fair value. What happens to any excess of the price plus the noncontrolling interest over the identifiable net assets depends on whether the VIE is a business.\n\nThe rule:\n\n- **A VIE that is a business:** apply the acquisition method. Measure the identifiable assets, liabilities, and noncontrolling interest at fair value, and recognize the excess as **goodwill**.\n- **A VIE that is not a business:** measure the same items at fair value, but recognize **no goodwill**; the difference is a gain or loss.\n\nEither way, the primary beneficiary consolidates all of the VIE's assets and liabilities, not a percentage of them, and presents the other parties' equity as a noncontrolling interest.\n\nApplied to Cub: identifiable net assets at fair value are $5,000,000 - $3,900,000 = $1,100,000. Grizzly paid $300,000, and the other investors' 75% is worth $870,000, for $1,170,000 in all. Because Cub is a business, the $70,000 excess is goodwill. The $4,850,000 carrying amount plays no part.\n\nSee [The Primary Beneficiary](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#the-primary-beneficiary).",
+      "followups": [
+        "What makes Grizzly the primary beneficiary here?",
+        "Can more than one party be Cub's primary beneficiary?",
+        "What do the other variable interest holders in Cub report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01560.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the VIE.** Cub is a business, so Grizzly applies the acquisition method, and any excess is goodwill.\n2. **Measure identifiable net assets at fair value.** $5,000,000 - $3,900,000 = $1,100,000. Ignore the $4,850,000 carrying amount.\n3. **Measure the noncontrolling interest at fair value.** Use $870,000, not 75% × $1,100,000 = $825,000.\n4. **Add the consideration.** $300,000 + $870,000 = $1,170,000.\n5. **Compute goodwill.** $1,170,000 - $1,100,000 = $70,000.\n\nGoodwill is $70,000. On the exam, first ask whether the VIE is a business: the same excess is goodwill for a business and a loss for a VIE that is not one.",
+      "followups": [
+        "What would Grizzly record if the excess were negative?",
+        "How would the answer change if Cub were not a business?",
+        "Why is the noncontrolling interest measured at fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01560.mcq-explain-choices": 1,
+    "MCQ-BAR-01560.mcq-concept": 1,
+    "MCQ-BAR-01560.mcq-steps": 1
+  }
+}

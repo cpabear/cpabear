@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00385",
+  "hash": "b5454b215b8c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00385.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $225,125. The added contribution margin of $456,250 is reduced by $118,625 of added bad debts and $112,500 of carrying cost on the larger investment in receivables.\n\n**$187,625.** This charges the 12% return on the full $1,250,000 increase in receivables: $1,250,000 × 12% = $150,000. Polar has invested only the variable cost of the goods it sold on credit, 75% of the balance, so the investment rises by $937,500 and the carrying cost is $937,500 × 12% = $112,500. Using $150,000 gives $456,250 - $118,625 - $150,000 = $187,625.\n\n**$225,125.** This is the answer. Sales rise 10%, or $1,825,000, adding $1,825,000 × 25% = $456,250 of contribution margin. Bad debts rise from 1% × $18,250,000 = $182,500 to 1.5% × $20,075,000 = $301,125, an increase of $118,625. Receivables rise from $1,500,000 to $2,750,000, and the $937,500 of added investment costs $112,500. $456,250 - $118,625 - $112,500 = $225,125.\n\n**$316,375.** This charges the 1.5% rate only on the new sales: 1.5% × $1,825,000 = $27,375, giving $456,250 - $27,375 - $112,500 = $316,375. The stem says bad debts rise to 1.5% of all sales, because longer terms and riskier customers affect the whole book of receivables, not only the new customers.\n\n**$337,625.** This leaves out the carrying cost: $456,250 - $118,625 = $337,625. Customers who pay in 50 days instead of 30 tie up more money, and that money has a cost at Polar's 12% required return.\n\nFixed costs do not change, so they play no part in the answer.",
+      "followups": [
+        "Why use the variable cost ratio for the investment?",
+        "What if the question charged 12% on the full balance?",
+        "Why don't fixed costs enter the analysis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00385.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the incremental analysis of a change in credit policy: a looser policy is worth making only if the profit it adds exceeds the costs it adds.\n\nLonger terms and riskier customers bring more sales. But they also slow collections from every customer, which ties up more money in receivables, and they raise the share of sales that goes bad. The analysis puts a price on each effect:\n\n1. **Incremental contribution margin:** the change in sales × the contribution margin ratio. Fixed costs do not change.\n2. **Change in bad debts:** new bad debts on all sales less the current bad debts.\n3. **Carrying cost of receivables:** the change in the investment in receivables × the required return. The investment is the balance × the variable cost ratio, because Polar has spent only the variable cost of what it sold.\n\nFor Polar, daily sales go from $18,250,000 ÷ 365 = $50,000 to $20,075,000 ÷ 365 = $55,000, so receivables go from 30 × $50,000 = $1,500,000 to 50 × $55,000 = $2,750,000.\n\n| Item | Amount |\n|---|---:|\n| Incremental contribution margin ($1,825,000 × 25%) | $456,250 |\n| Added bad debts ($301,125 - $182,500) | (118,625) |\n| Carrying cost ($1,250,000 × 75% × 12%) | (112,500) |\n| Change in pretax income | $225,125 |\n\nThe proposal pays, but bad debts and carrying cost take about half of the added margin, because both fall on all of Polar's sales, not just the new ones. See [Analyzing a Change in Credit Policy](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#analyzing-a-change-in-credit-policy).",
+      "followups": [
+        "How would a cash discount change this analysis?",
+        "What if the new customers also paid in 30 days?",
+        "Where would added collection costs fit in?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00385.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **New sales.** $18,250,000 × 10% = $1,825,000 added, for total sales of $20,075,000.\n2. **Contribution margin.** Variable costs are 75%, so the margin ratio is 25%: $1,825,000 × 25% = $456,250.\n3. **Bad debts on all sales.** Now: 1% × $18,250,000 = $182,500. After: 1.5% × $20,075,000 = $301,125. Increase: $118,625.\n4. **Receivables.** Daily sales: $18,250,000 ÷ 365 = $50,000 now, and $20,075,000 ÷ 365 = $55,000 after. Balances: 30 × $50,000 = $1,500,000 and 50 × $55,000 = $2,750,000. Increase: $1,250,000.\n5. **Carrying cost.** Investment: $1,250,000 × 75% = $937,500. Cost: $937,500 × 12% = $112,500.\n6. **Net.** $456,250 - $118,625 - $112,500 = $225,125.\n\nThe answer is $225,125.\n\nOn the exam, check whether the new bad debt rate covers all sales or only the new ones. Here \"1.5% of all sales\" decides it.",
+      "followups": [
+        "What DSO would make the proposal break even?",
+        "How do I turn DSO into a receivables balance?",
+        "What if bad debts rose to 2% instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00385.mcq-explain-choices": 1,
+    "MCQ-BAR-00385.mcq-concept": 1,
+    "MCQ-BAR-00385.mcq-steps": 1
+  }
+}

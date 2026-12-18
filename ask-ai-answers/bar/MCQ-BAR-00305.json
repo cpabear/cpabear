@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00305",
+  "hash": "bf9ed269474b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00305.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,369. The pumps last different lengths of time, so Polar compares their costs per year of service. Pump Y's costs have a present value of $80,000 + $6,000 × 4.355261 = $106,132, an equivalent annual cost of $106,132 ÷ 4.355261 = $24,369. Pump X's is $28,106, so Polar should choose Pump Y.\n\n**$18,369.** This spreads Pump Y's $80,000 price over its six years, $80,000 ÷ 4.355261 = $18,369, but leaves out its operating cost. The $6,000 a year is already a level annual amount, so it adds directly: $18,369 + $6,000 = $24,369.\n\n**$19,333.** This divides the price by the life in years, $80,000 ÷ 6 = $13,333, and adds the $6,000. That ignores interest. Spreading a cost paid today over later years must allow for the return Polar gives up on the money, so divide by the annuity factor, not the number of years.\n\n**$24,369.** This is the answer: Pump Y's equivalent annual cost, the lower of the two.\n\n**$28,106.** This is Pump X's equivalent annual cost, $69,895 ÷ 2.486852. It comes from choosing Pump X because its present value of costs, $50,000 + $8,000 × 2.486852 = $69,895, is lower than Pump Y's $106,132. That comparison is unfair: Pump X's costs cover three years and Pump Y's cover six. Per year of service, Pump Y costs $3,737 less.",
+      "followups": [
+        "What if Polar needed the pump for only three years?",
+        "How would salvage values change the comparison?",
+        "What is the equivalent annual annuity of a positive NPV?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00305.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to compare alternatives with **unequal lives**.\n\nComparing present values assumes both alternatives cover the same span of time. Polar will run the process indefinitely, replacing whichever pump it picks when it wears out. Pump Y's present value of costs looks higher mostly because it pays for six years of pumping, while Pump X's pays for three.\n\nThe fix is to turn each alternative's present value into a level amount per year of its own life. For alternatives that give the same benefits and differ only in cost, that amount is the **equivalent annual cost**:\n\n$$EAC = \\frac{\\text{PV of costs}}{\\text{Annuity factor for the alternative's life}}$$\n\nChoose the lower one.\n\n| | Pump X | Pump Y |\n|---|---:|---:|\n| Life | 3 years | 6 years |\n| PV of costs | $69,895 | $106,132 |\n| Annuity factor at 10% | 2.486852 | 4.355261 |\n| Equivalent annual cost | $28,106 | $24,369 |\n\nA replacement chain confirms it. Buying Pump X now and again in three years costs $69,895 + $69,895 × 0.751315 = $122,408 over six years, more than Pump Y's $106,132. So Polar should choose Pump Y, at an equivalent annual cost of $24,369. See [Mutually Exclusive Projects with Unequal Lives](/bar/business-analysis-prospective/investment-alternatives#mutually-exclusive-projects-with-unequal-lives).",
+      "followups": [
+        "When is comparing plain present values good enough?",
+        "How does an equivalent annual annuity work for NPVs?",
+        "Why choose the lower equivalent annual cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00305.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Pump X's present value of costs.** $50,000 + $8,000 × 2.486852 = $50,000 + $19,895 = $69,895.\n2. **Annualize it over three years.** $69,895 ÷ 2.486852 = $28,106.\n3. **Find Pump Y's present value of costs.** $80,000 + $6,000 × 4.355261 = $80,000 + $26,132 = $106,132.\n4. **Annualize it over six years.** $106,132 ÷ 4.355261 = $24,369.\n5. **Choose the lower cost.** Pump Y, by $28,106 - $24,369 = $3,737 a year.\n\nThe answer is $24,369.\n\nOn the exam, a shortcut saves time: when the operating cost is level, the equivalent annual cost is the price divided by the annuity factor, plus the annual cost. For Pump Y: $80,000 ÷ 4.355261 + $6,000 = $18,369 + $6,000 = $24,369.",
+      "followups": [
+        "Why does dividing by the annuity factor allow for interest?",
+        "What if Pump X cost $40,000 instead?",
+        "How would income taxes enter this comparison?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00305.mcq-explain-choices": 1,
+    "MCQ-BAR-00305.mcq-concept": 1,
+    "MCQ-BAR-00305.mcq-steps": 1
+  }
+}

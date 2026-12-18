@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00837",
+  "hash": "128445298360",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00837.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 216,250. Basic EPS counts the exercised shares from April 1. Diluted EPS adds the options' treasury stock method shares for January through March, computed at that period's $40 average price.\n\n**215,000.** This is the basic EPS denominator: 200,000 + 20,000 × 9/12 = 215,000. It counts the exercised shares only from April 1. Diluted EPS also includes the options for the three months before exercise, when they were outstanding and in the money.\n\n**216,250.** This is the answer. For January through March, the options' proceeds of 20,000 × $30 = $600,000 would buy back $600,000 ÷ $40 = 15,000 shares, leaving 20,000 - 15,000 = 5,000 incremental shares. Weighted for three months, that is 5,000 × 3/12 = 1,250. The denominator is 215,000 + 1,250 = 216,250.\n\n**217,000.** This uses the $50 price at December 31: $600,000 ÷ $50 = 12,000 shares bought back, 8,000 incremental, and 8,000 × 3/12 = 2,000, for 217,000. The treasury stock method uses the average market price for the period the options were outstanding, January through March.\n\n**220,000.** This counts the 5,000 incremental shares for the full year: 215,000 + 5,000. The options were outstanding only until April 1. After that, the 20,000 shares actually issued are already in the denominator.\n\nTwo facts are there to distract: the $50 year-end price and the $860,000 of net income. Options have no income effect, and the question asks only for the denominator.",
+      "followups": [
+        "What if the options were exercised on July 1?",
+        "What if the average price for January to March were $30?",
+        "Does the exercise change the numerator of diluted EPS?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00837.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests diluted EPS when options are **actually exercised** during the year.\n\n**The idea.** After exercise, the new shares are real and go into basic EPS from the exercise date. Before exercise, the options were potential shares. Diluted EPS covers that earlier stretch by including the options under the treasury stock method for the months they were outstanding.\n\n**The rule.** For an exercise during the year, diluted EPS adds the treasury stock method's incremental shares, **weighted for the period before exercise** and computed with the **average market price for that period**. As always, the options are included only if they are dilutive, meaning the exercise price is below that average price.\n\n**Applied to Bear:**\n\n| Period | What counts | Weighted shares |\n|---|---|---:|\n| All year | Original 200,000 shares | 200,000 |\n| April to December | 20,000 shares issued on exercise (× 9/12) | 15,000 |\n| Basic denominator | | 215,000 |\n| January to March | Options: 20,000 - ($600,000 ÷ $40) = 5,000 (× 3/12) | 1,250 |\n| Diluted denominator | | 216,250 |\n\nThe $30 exercise price is below the $40 average for January through March, so the options are dilutive for that period. See [Securities Converted or Exercised During the Year](/far/specialized-reporting/public-company-reporting#securities-converted-or-exercised-during-the-year).",
+      "followups": [
+        "How does a bond conversion during the year differ?",
+        "What is Bear's basic EPS for Year 2?",
+        "What if the options had expired unexercised on April 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00837.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the basic denominator.** 200,000 shares all year, plus 20,000 from April 1: 200,000 + 20,000 × 9/12 = 215,000.\n2. **Find the period before exercise.** January 1 to April 1: three months, with a $40 average price.\n3. **Check that the options are dilutive.** $30 exercise price is below the $40 average, so they are in the money.\n4. **Apply the treasury stock method.** Proceeds: 20,000 × $30 = $600,000. Shares bought back: $600,000 ÷ $40 = 15,000. Incremental shares: 20,000 - 15,000 = 5,000.\n5. **Weight for the period before exercise.** 5,000 × 3/12 = 1,250.\n6. **Add to the basic denominator.** 215,000 + 1,250 = 216,250.\n\nBear uses 216,250 shares as the denominator of diluted EPS.\n\nOn the exam, when options are exercised during the year, use the average price for the months before exercise, not for the year or at year-end.",
+      "followups": [
+        "What would diluted EPS be with this denominator?",
+        "What if only half the options had been exercised?",
+        "What if the exercise price were $36?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00837.mcq-explain-choices": 1,
+    "MCQ-FAR-00837.mcq-concept": 1,
+    "MCQ-FAR-00837.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00653",
+  "hash": "b63d92274472",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00653.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700,000. Bear controls Polar, so it consolidates all of Polar's inventory. Kodiak is only an equity method investee, so none of its inventory is consolidated: $500,000 + $200,000 = $700,000.\n\n**$620,000.** This includes only 60% of Polar's inventory: $500,000 + 60% × $200,000 = $500,000 + $120,000. A consolidated balance sheet includes 100% of a controlled subsidiary's assets. The noncontrolling interest's 40% share of Polar appears in equity, not as a cut to Polar's assets.\n\n**$672,500.** This adds each investee's inventory in proportion to Bear's ownership: $500,000 + 60% × $200,000 + 35% × $150,000 = $500,000 + $120,000 + $52,500. Neither investee is treated that way. Polar is consolidated in full, and Kodiak's inventory is not consolidated at all.\n\n**$700,000.** This is the answer. Owning 60% of Polar's voting stock gives Bear control, so Polar's $200,000 is added in full. Kodiak appears as a single investment balance, not line by line.\n\n**$850,000.** This also consolidates Kodiak: $500,000 + $200,000 + $150,000. A 35% interest gives Bear significant influence, not control, so Kodiak is accounted for by the equity method.",
+      "followups": [
+        "Where does Bear's investment in Kodiak appear?",
+        "What if Bear owned 55% of Kodiak?",
+        "How is the noncontrolling interest in Polar presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00653.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The ownership level decides how an investee reaches Bear's financial statements, and the methods differ in kind, not just in percentage. Consolidation brings in every line of a controlled company. The equity method brings in one line.\n\n| Ownership level | Method | What reaches Bear's balance sheet |\n|---|---|---|\n| More than 50% (control) | Consolidation | 100% of each asset and liability, with the noncontrolling interest in equity |\n| 20% to 50% (significant influence) | Equity method | One investment balance |\n| Less than 20% | Fair value (or the equity method if significant influence exists) | One investment balance |\n\nPolar, at 60%, is consolidated. Even though Bear owns only 60%, 100% of Polar's inventory is included, and the 40% that belongs to other owners is shown as the noncontrolling interest within equity.\n\nKodiak, at 35% with significant influence, is an equity method investee. None of its individual assets, including its $150,000 of inventory, appears in Bear's balance sheet; Bear reports one investment balance for Kodiak instead.\n\nNeither method adds an investee's assets in proportion to ownership. Consolidated inventory is $500,000 + $200,000 = $700,000. See [When Consolidation Is Required](/far/special-topics-and-transactions/consolidated-financial-statements#when-consolidation-is-required).",
+      "followups": [
+        "How would Bear's sales to Polar be handled in consolidation?",
+        "How does Bear's income reflect Kodiak's earnings?",
+        "Can a company be controlled without majority voting stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00653.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each investee.** Polar, 60%: control, so consolidate. Kodiak, 35% with significant influence: equity method.\n2. **Take all of Bear's inventory.** $500,000.\n3. **Add all of Polar's inventory.** Consolidation includes 100% of a subsidiary's assets, whatever the ownership: $500,000 + $200,000 = $700,000.\n4. **Leave Kodiak's inventory out.** An equity method investee is one investment balance, not line items.\n5. **Check for intercompany profit.** None of the companies holds goods bought from the others, so there is nothing to eliminate.\n\nConsolidated inventory is $700,000.\n\nOn the exam, classify every investee before touching any numbers. Then line items come from the parent and its controlled subsidiaries only, each at 100%.",
+      "followups": [
+        "What if Polar held $20,000 of profit on goods from Bear?",
+        "What would change if Bear owned exactly 50% of Polar?",
+        "Does the equity method ever apply below 20% ownership?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00653.mcq-explain-choices": 1,
+    "MCQ-FAR-00653.mcq-concept": 1,
+    "MCQ-FAR-00653.mcq-steps": 1
+  }
+}

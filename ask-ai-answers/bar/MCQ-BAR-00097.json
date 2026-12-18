@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00097",
+  "hash": "c56709ebe395",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00097.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,500. Normal spoilage is 2.5% of the 25,000 good units, 625 units, so the other 375 spoiled units are abnormal and are charged to a loss at $12.00 each.\n\n**$4,200.** This computes normal spoilage on all 26,000 units that reached inspection: 2.5% × 26,000 = 650 units, leaving 350 abnormal, or 350 × $12.00 = $4,200. Normal spoilage is stated as a percentage of the good units that pass inspection, 25,000.\n\n**$4,500.** This is the answer. Normal spoilage is 2.5% × 25,000 = 625 units. Abnormal spoilage is 1,000 - 625 = 375 units. Inspection is at the end, so each spoiled unit is complete and carries the full $12.00: 375 × $12.00 = $4,500.\n\n**$7,500.** This is the cost of the normal spoilage, 625 × $12.00. Normal spoilage is part of the cost of making good units, so it is added to the cost of the 25,000 units that passed. Only spoilage beyond the normal level is a loss.\n\n**$12,000.** This charges all 1,000 spoiled units to the loss: 1,000 × $12.00. The 625 units of normal spoilage are a cost of the good units and go with them.\n\nThe 3,000 units in ending work in process are there to distract. They have not reached inspection, so none of the spoilage cost goes to them.",
+      "followups": [
+        "How much cost goes with the 25,000 good units?",
+        "Why is abnormal spoilage a loss and not inventory?",
+        "What entry records the abnormal spoilage?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00097.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the split between normal and abnormal spoilage in process costing, and where each one's cost goes.\n\nSome units fail inspection. An efficient process always loses a few, and that **normal spoilage** is part of what good units cost to make, so its cost is added to the good units that pass inspection. Spoilage beyond that level, from a breakdown or careless work, is **abnormal spoilage**. It is not part of what a good unit should cost, so U.S. GAAP charges it to expense in the period as a loss rather than carrying it in inventory.\n\nTwo rules set the numbers:\n\n- Normal spoilage is usually stated as a percentage of the **good units** that pass inspection, not of all units inspected.\n- Spoiled units carry the work done on them up to the inspection point. With inspection at the end, they are complete.\n\n| Grizzly, March | Units | Cost at $12.00 | Goes to |\n|---|---:|---:|---|\n| Normal spoilage: 2.5% × 25,000 | 625 | $7,500 | Cost of the good units |\n| Abnormal spoilage: 1,000 - 625 | 375 | $4,500 | Loss from abnormal spoilage |\n\n```journal\nMarch 31, Year 2\nDr. Loss from Abnormal Spoilage[lo] 4,500\nCr. Work in Process (Finishing)[a] 4,500\n```\n\nUnits still in process at March 31 have not reached inspection, so they carry no spoilage cost. The loss is $4,500. See [Spoiled Units in Process Costing](/bar/business-analysis-historical/costing-methods#spoiled-units-in-process-costing).",
+      "followups": [
+        "How is the normal spoilage cost spread per good unit?",
+        "Why base normal spoilage on good units only?",
+        "Do spoiled units count in equivalent units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00097.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute normal spoilage on good units.** 2.5% × 25,000 = 625 units.\n2. **Find abnormal spoilage.** 1,000 spoiled - 625 normal = 375 units.\n3. **Find the cost of each spoiled unit.** Inspection is at the end, so each spoiled unit is complete and carries the full $12.00.\n4. **Cost the loss.** 375 × $12.00 = $4,500.\n5. **Set aside what does not matter.** The 3,000 units in ending work in process have not reached inspection, and the weighted average method is already reflected in the $12.00.\n\nThe answer is $4,500.\n\nOn the exam, check the base of the normal spoilage percentage. \"Of the good units\" and \"of the units inspected\" give different answers, and the question will have a choice for each.",
+      "followups": [
+        "What if normal spoilage were 4% of good units?",
+        "Where does the $4,500 appear in the financial statements?",
+        "Why does ending work in process get no spoilage cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00097.mcq-explain-choices": 1,
+    "MCQ-BAR-00097.mcq-concept": 1,
+    "MCQ-BAR-00097.mcq-steps": 1
+  }
+}

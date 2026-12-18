@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01105",
+  "hash": "1fd85011b943",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01105.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to ask management to correct the MD&A, without giving assurance on it. Under AS 4105, the auditor reads the other information in documents that contain the reviewed interim financial information, such as the MD&A in a Form 10-Q, and considers whether it is materially inconsistent with the interim information. When the interim statements are right and the other information is wrong, the first step is to ask management to correct it.\n\n**Ask management to correct the MD&A, without giving assurance on it.** This is the answer. Growth of 18% in the MD&A against 7% in the reviewed statements is a material inconsistency, and the reviewed statements are the correct figures. The auditor asks for the correction but does not corroborate or review the MD&A.\n\n**Nothing, because the review covers only the interim financial statements.** The review report covers only the interim statements, but AS 4105 still requires the auditor to read the other information in the filing and respond to a material inconsistency.\n\n**Review the MD&A as well and report a conclusion on it in the review report.** AS 4105 covers the interim financial information, not the MD&A. The auditor reads the MD&A for inconsistencies but performs no review of it and reports no conclusion on it. The review report does not mention it.\n\n**Add an exception for the MD&A to the conclusion in its review report.** An exception in the conclusion is for a departure from the framework in the interim financial information. The interim statements here are right; the error is in the MD&A.\n\nGrizzly's $84 million of revenue for the quarter is there to distract. The inconsistency is in the growth rates, and the auditor does not need the dollar amount to see it.",
+      "followups": [
+        "What if Grizzly's management refuses to fix the MD&A?",
+        "Does the review report mention the MD&A at all?",
+        "How is this like reading other information in a 10-K?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01105.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the auditor's duty for other information in a quarterly filing. A Form 10-Q holds more than the interim financial statements, and an MD&A that contradicts the reviewed statements would mislead the very readers the review serves.\n\nThe rule under AS 4105: the auditor reads the other information in documents containing the reviewed interim financial information and considers whether that information, or the manner of its presentation, is materially inconsistent with the interim financial information. If the auditor concludes that there is a material inconsistency, or becomes aware of a material misstatement of fact, the action it takes depends on its judgment, guided by the considerations AS 2710 sets out for annual reports. When the interim statements are right and the other information is wrong, the first step is to ask management to correct the other information. The auditor performs no procedures to corroborate the other information, gives no assurance on it, and does not mention it in the review report.\n\n| | Interim financial statements | MD&A in the 10-Q |\n|---|---|---|\n| Auditor's work | Review under AS 4105 | Reads it for material inconsistencies |\n| Covered by the review report? | Yes | No |\n\nGrizzly's MD&A says revenue grew 18%; the reviewed statements, which are right, show 7%. That is a material inconsistency, so the auditor asks management to correct the MD&A, without reviewing it or giving assurance on it. If management refused, the auditor would decide on further action using the AS 2710 considerations. See [Other Information in the Form 10-Q](/aud/completing-the-audit-and-reporting/review-of-interim-financial-information#other-information-in-the-form-10-q).",
+      "followups": [
+        "What actions does AS 2710 suggest if management refuses?",
+        "Does the auditor read the 10-Q before it is filed?",
+        "What is a material misstatement of fact in a 10-Q?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01105.mcq-explain-choices": 1,
+    "MCQ-AUD-01105.mcq-concept": 1,
+    "MCQ-AUD-01105.mcq-remember": 1
+  }
+}

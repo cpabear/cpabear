@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01332",
+  "hash": "0a6917747271",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01332.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $364,000. When an affiliate buys the group's bonds from outsiders, the group has in effect retired them, so their carrying amount comes out of consolidated debt.\n\n**$364,000.** This is the answer. Polar bought 30% of the issue ($150,000 ÷ $500,000), carried at 30% × $520,000 = $156,000. Consolidated bonds payable is $520,000 - $156,000 = $364,000, the carrying amount of the bonds still owed to outsiders.\n\n**$370,000.** This subtracts only the $150,000 face amount and leaves the whole $20,000 premium in place. The premium belongs to the whole issue, so 30% of it, $6,000, goes with the bonds retired, and the remaining premium is $14,000: $350,000 + $14,000 = $364,000.\n\n**$373,000.** This subtracts the $147,000 Polar paid. The price is the amount of Polar's investment in bonds, which is eliminated too, but the debt removed is the carrying amount of the bonds retired, $156,000. The $9,000 difference is a constructive gain in consolidated income.\n\n**$520,000.** This leaves all of Bear's bonds in place, because Bear still owes them legally. From the group's point of view, the bonds Polar holds are money the group owes itself, so they are eliminated.\n\nThe 6% interest rate and the 90% ownership do not affect the amount.",
+      "followups": [
+        "How is the $9,000 constructive gain computed?",
+        "What if Polar had paid $160,000 for the bonds?",
+        "What journal entry eliminates the bonds Polar holds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01332.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests intercompany bonds: what happens in consolidation when one affiliate buys another's bonds from outside investors.\n\nThe idea: once Polar holds Bear's bonds, the group owes that money to itself. From the group's point of view, the debt has been retired, even though Bear still owes it legally and Polar reports an investment.\n\nThe rule: the worksheet eliminates the bonds' carrying amount (face amount plus the related premium, or less the related discount) against the affiliate's investment in bonds. The difference between the carrying amount retired and the price paid is a constructive gain or loss on retirement, reported in consolidated income even though neither company recorded it.\n\nApplied here: Polar bought $150,000 of Bear's $500,000 issue, or 30%. The carrying amount of those bonds is 30% × $520,000 = $156,000, which includes $6,000 of the premium. The worksheet removes $156,000 from bonds payable and $147,000 from investments, and records a $9,000 constructive gain. The bonds still owed to outsiders are carried at $520,000 - $156,000 = $364,000.\n\nSee [Intercompany Bonds](/far/special-topics-and-transactions/consolidated-financial-statements#intercompany-bonds).",
+      "followups": [
+        "Why is a constructive gain reported if no one recorded it?",
+        "What if the bonds were carried at a discount?",
+        "Would the gain be different if Bear bought Polar's bonds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01332.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the share of the issue bought.** $150,000 ÷ $500,000 = 30%.\n2. **Find the carrying amount retired.** 30% × $520,000 = $156,000 ($150,000 face + $6,000 premium).\n3. **Remove it from bonds payable.** $520,000 - $156,000 = $364,000.\n4. **Compute the constructive gain as a check.** $156,000 - $147,000 = $9,000.\n\nConsolidated bonds payable is $364,000. The elimination:\n\n```journal\nDr. Bonds payable (Bear)[l] 150,000\nDr. Premium on bonds payable (Bear)[l] 6,000\n    Cr. Investment in bonds (Polar)[a] 147,000\n    Cr. Gain on constructive retirement[g] 9,000\n```\n\nOn the exam, retire the carrying amount, not the face amount or the price paid.",
+      "followups": [
+        "What if Polar had paid $160,000 instead?",
+        "How would a discount change the computation?",
+        "Which company's books record the constructive gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01332.mcq-explain-choices": 1,
+    "MCQ-FAR-01332.mcq-concept": 1,
+    "MCQ-FAR-01332.mcq-steps": 1
+  }
+}

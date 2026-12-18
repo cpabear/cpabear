@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00419",
+  "hash": "980b2f89e908",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00419.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000. Kim nets the $40,000 of debt Kodiak assumes against her $20,000 share of it as a partnership liability, and only the net $20,000 decrease is a deemed distribution of money, tested against her whole outside basis.\n\n**$3,000.** This is the answer. Her basis before the decrease is her $5,000 outside basis plus the land's $12,000 adjusted basis: $5,000 + $12,000 = $17,000. The net relief is $40,000 - $20,000 = $20,000, which exceeds $17,000 by $20,000 - $17,000 = $3,000. That is gain under §731(a), and her outside basis ends at zero.\n\n**$8,000.** This tests the net relief against the land's $12,000 basis alone: $20,000 - $12,000. The deemed distribution reduces Kim's whole outside basis, including the $5,000 she had before the contribution.\n\n**$20,000.** This taxes the whole net relief from the mortgage. A deemed distribution of money is gain only to the extent it exceeds outside basis.\n\n**$28,000.** This applies the S corporation rule of §357(c), comparing the whole mortgage with the land's basis: $40,000 - $12,000. A partner nets her share of the assumed debt against the relief and tests the result against her whole outside basis.\n\nThe land's $60,000 FMV is there to distract; a contribution brings in the property's adjusted basis, not its value. The facts that the mortgage is old and the contribution is not part of a disguised sale keep the transfer a plain contribution.",
+      "followups": [
+        "What if Kim's share of the mortgage were $30,000?",
+        "Is Kim's $3,000 gain capital or ordinary?",
+        "What if Kim had contributed the land to an S corporation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00419.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests a contribution of mortgaged property to a partnership, and why the result differs from the same contribution to a corporation.\n\nWhen a partnership assumes a partner's mortgage, two things happen at once. The partner is relieved of the whole debt, a deemed distribution of money. And she takes on a share of the same debt as a partnership liability, a deemed contribution of money. Only the net relief reduces her basis, and money in excess of outside basis is gain under §731(a).\n\n| Kim's outside basis | Amount |\n|---|---:|\n| Before the contribution | $5,000 |\n| Adjusted basis of the land | 12,000 |\n| Deemed distribution: mortgage assumed | (40,000) |\n| Deemed contribution: her share of the mortgage | 20,000 |\n| Basis before the gain | ($3,000) |\n| Gain under §731(a) | $3,000 |\n| Ending outside basis | $0 |\n\nBasis cannot go below zero, so the $3,000 shortfall is gain.\n\nContrast an S corporation. Under §357(c), if the liabilities a corporation assumes exceed the basis of the property contributed, the whole excess is gain, here $40,000 - $12,000 = $28,000. The partnership rule is gentler for two reasons: the partner keeps a share of the debt in her basis, and the relief is tested against her whole outside basis, not just the property's basis.\n\nSo Kim recognizes $3,000. See [Partnership Liabilities (§752)](/tcp/entity-tax-compliance/how-to-review-basis-schedules#partnership-liabilities-752).",
+      "followups": [
+        "What documents support a contribution of mortgaged property?",
+        "How does the K-1 report the deemed distribution?",
+        "Why does the disguised sale rule not apply here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00419.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with outside basis.** $5,000.\n2. **Add the land's adjusted basis.** $5,000 + $12,000 = $17,000.\n3. **Find the net relief.** Mortgage assumed $40,000 less Kim's $20,000 share as a partnership liability = $20,000.\n4. **Compare the net relief with basis.** $20,000 - $17,000 = $3,000 of gain under §731(a).\n5. **Set ending basis.** $17,000 - $17,000 = $0. Basis stops at zero.\n\nAnswer: $3,000.\n\nOn the exam, net the increase and the decrease from the same transaction before testing against basis. Testing the full $40,000 first and adding the $20,000 back after would overstate the gain.",
+      "followups": [
+        "What if Kim's outside basis began at $10,000?",
+        "What if Kodiak assumed only a $25,000 mortgage?",
+        "What if Kim's share of the mortgage were zero?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00419.mcq-explain-choices": 1,
+    "MCQ-TCP-00419.mcq-concept": 1,
+    "MCQ-TCP-00419.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01270",
+  "hash": "da2f1908ac2d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01270.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4.4 million for Bear and $4.8 million for Polar. Because each company writes its own definition of adjusted EBITDA, the analyst has to restate both on one definition, here one that treats stock-based compensation as an expense.\n\n**$4.4 million; $4.5 million.** Bear's figure is right, but Polar's deducts its $0.3 million of stock-based compensation a second time. Polar's definition does not exclude that expense, so its $4.8 million is already after it.\n\n**$4.4 million; $4.8 million.** This is the answer. Bear's $5.0 million left out $0.6 million of stock-based compensation, so on the analyst's basis it becomes $5.0 million - $0.6 million = $4.4 million. Polar's $4.8 million already treats the expense as a cost and needs no change.\n\n**$5.0 million; $4.8 million.** These are the reported figures. They share a name but not a definition, so comparing them directly makes Bear look $0.2 million ahead when, on a common basis, it is $0.4 million behind.\n\n**$5.0 million; $5.1 million.** This does put both companies on one basis, but it is Bear's basis, which excludes stock-based compensation: Polar's $4.8 million + $0.3 million = $5.1 million. The analyst chose the basis that treats the expense as a cost, so Bear's figure comes down rather than Polar's going up.\n\nRevenue of $40 million each is not needed for the amounts, though it would turn them into margins.",
+      "followups": [
+        "What are the two companies' adjusted EBITDA margins?",
+        "Why is stock-based compensation a real cost?",
+        "What other limitations do non-GAAP measures have?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01270.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the main limitations of non-GAAP measures: they have no standard definition. Each company decides what its adjusted EBITDA or adjusted net income excludes, so two measures with the same name can be built differently and cannot be compared at face value. A related limitation is that real costs get excluded: stock-based compensation consumes real resources, whatever label management gives it.\n\nThe rule for an analyst is to read each company's reconciliation, pick one definition, and restate both measures on it before comparing.\n\nFor Bear and Polar:\n\n| | Bear | Polar |\n|---|--:|--:|\n| Adjusted EBITDA as reported | $5.0 million | $4.8 million |\n| Less: stock-based compensation the definition excluded | (0.6) | 0.0 |\n| Adjusted EBITDA, stock-based compensation as an expense | $4.4 million | $4.8 million |\n\nAs reported, Bear looks $0.2 million ahead. On a common basis, Polar is $0.4 million ahead. The difference came from Bear's choice to exclude a recurring cost, not from better operations, which is the kind of management bias the chapter warns about.\n\nThe chapter lists the limitations in [Limitations of Non-GAAP Measures](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#limitations-of-non-gaap-measures).",
+      "followups": [
+        "Why do non-GAAP measures receive less audit scrutiny?",
+        "What does a recurring \"non-recurring\" charge signal?",
+        "Does EBITDA flatter capital-intensive companies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01270.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Choose the common basis.** Stock-based compensation is treated as an operating expense.\n2. **Restate Bear.** Bear's definition excluded $0.6 million, so deduct it: $5.0 million - $0.6 million = $4.4 million.\n3. **Restate Polar.** Polar's definition already deducts its $0.3 million, so it stays at $4.8 million.\n4. **Compare.** Polar's $4.8 million exceeds Bear's $4.4 million by $0.4 million, the reverse of Bear's reported $0.2 million lead.\n\nBear's adjusted EBITDA is $4.4 million and Polar's is $4.8 million. On the exam, read each company's definition before comparing measures that share a name.",
+      "followups": [
+        "What would the comparison show on Bear's basis instead?",
+        "What is each company's margin on the common basis?",
+        "Should restructuring charges be treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01270.mcq-explain-choices": 1,
+    "MCQ-BAR-01270.mcq-concept": 1,
+    "MCQ-BAR-01270.mcq-steps": 1
+  }
+}

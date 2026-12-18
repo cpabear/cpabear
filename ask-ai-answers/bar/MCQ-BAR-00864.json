@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00864",
+  "hash": "d1fb4cdf91dc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00864.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,000,000. Unassigned fund balance is the residual: $5,000,000 less the nonspendable, restricted, committed, and assigned amounts, which total $200,000 + $600,000 + $900,000 + $300,000 = $2,000,000.\n\n**$3,000,000.** This is the answer. Each of the four items is constrained in some way, so each comes out of total fund balance before what is left is unassigned: $5,000,000 - $2,000,000 = $3,000,000.\n\n**$3,200,000.** This leaves the $200,000 of supplies inventories in unassigned: $5,000,000 - $600,000 - $900,000 - $300,000. Inventories are not in spendable form, so that part of fund balance is nonspendable.\n\n**$3,300,000.** This leaves the finance director's $300,000 in unassigned, perhaps because no ordinance backs it: $3,000,000 + $300,000. Assigning fund balance does not need formal action by the council. An official to whom the governing body has delegated the authority can assign amounts to a purpose.\n\n**$3,900,000.** This leaves the $900,000 park amount in unassigned: $3,000,000 + $900,000. An ordinance of the city council, the highest decision-making authority, commits fund balance, and only another ordinance can remove the constraint.\n\nThe $600,000 grant is restricted because the grantor, an outside party, imposed the constraint; every choice already takes it out.",
+      "followups": [
+        "Could a special revenue fund report positive unassigned fund balance?",
+        "What if the council itself had earmarked the computer money?",
+        "How would a rainy-day reserve be classified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00864.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the GASB 54 fund balance classifications, which sort fund balance by how tightly its use is constrained and by who imposed the constraint.\n\nWork from the most constrained to the least:\n\n| Classification | Constrained by | Bear City's item | Amount |\n|---|---|---|--:|\n| Nonspendable | Not in spendable form, or must stay intact | Supplies inventories | $200,000 |\n| Restricted | Outside parties, constitution, or enabling legislation | State grant for public safety | 600,000 |\n| Committed | Formal action of the highest decision-making authority | Park money set aside by ordinance | 900,000 |\n| Assigned | Intent of the governing body or a delegated official | Computer upgrades | 300,000 |\n| Unassigned | Nothing: the residual | | 3,000,000 |\n| Total | | | $5,000,000 |\n\nThe two middle rungs are where candidates slip. Committed needs formal action, such as an ordinance, by the highest authority, and only the same kind of action removes it. Assigned needs only intent, and the council can delegate the authority to express that intent to an official such as the finance director.\n\nUnassigned is whatever is left: $5,000,000 - $2,000,000 = $3,000,000. Only the general fund reports a positive unassigned balance. See [Fund Balance Classifications](/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-classifications).",
+      "followups": [
+        "What makes the grant restricted rather than committed?",
+        "Can a capital projects fund report unassigned fund balance?",
+        "Where do prepaid items go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00864.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Nonspendable.** Supplies inventories are not in spendable form: $200,000.\n2. **Restricted.** The state grantor, an outside party, limited the grant to public safety: $600,000.\n3. **Committed.** The council, the highest decision-making authority, set aside the park money by ordinance: $900,000.\n4. **Assigned.** The finance director has delegated authority and intends the money for computers: $300,000.\n5. **Total the constrained amounts.** $200,000 + $600,000 + $900,000 + $300,000 = $2,000,000.\n6. **Find the residual.** $5,000,000 - $2,000,000 = $3,000,000 unassigned.\n\nThe answer is $3,000,000.\n\nOn the exam, classify every listed item before subtracting. Each wrong choice here comes from leaving one item in the residual.",
+      "followups": [
+        "What if the finance director had no delegated authority?",
+        "How could the council release the park money?",
+        "Would these classifications change in a special revenue fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00864.mcq-explain-choices": 1,
+    "MCQ-BAR-00864.mcq-concept": 1,
+    "MCQ-BAR-00864.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00375",
+  "hash": "470090c73d50",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00375.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. Under §735, gain on distributed inventory sold within 5 years of the distribution is ordinary, however the partner holds it; the land keeps capital character.\n\n**$0.** This takes the character of both sales from Jordan's investment purpose. That works for the land, but not for the inventory. Jordan sold it in 2028, within 5 years of the 2026 distribution, so all of his gain on it is ordinary.\n\n**$2,000.** This gives the inventory a $20,000 basis, its FMV at the distribution: $22,000 - $20,000 = $2,000. In a nonliquidating distribution, Jordan takes Kodiak's $12,000 basis, since his $100,000 outside basis easily covers both properties' $52,000 of inside basis.\n\n**$8,000.** This treats only the gain built in at the distribution, $20,000 - $12,000 = $8,000, as ordinary and the later $2,000 as capital. Section 735 makes all of the gain on inventory sold within 5 years ordinary, including appreciation after the distribution.\n\n**$10,000.** This is the answer. Jordan's basis in the inventory is Kodiak's $12,000, and his gain is $22,000 - $12,000 = $10,000, all ordinary because he sold within 5 years. His gain on the land, $75,000 - $40,000 = $35,000, is long-term capital gain, because his holding period includes Kodiak's six years.\n\nThe FMVs at the distribution are there to distract. In a nonliquidating distribution that basis covers, the partner takes the partnership's basis, and value at that date plays no part.",
+      "followups": [
+        "What if Jordan held the inventory until 2032?",
+        "What if the inventory were unrealized receivables?",
+        "What is Jordan's outside basis after the distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00375.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests §735, which keeps the character of ordinary income property after a partnership distributes it.\n\nA partner could otherwise turn ordinary income into capital gain by having the partnership distribute its inventory and then holding the inventory as an investment. Section 735 blocks that. Other property keeps its history too: the partner's holding period includes the partnership's.\n\n| Distributed property | Character when the partner sells |\n|---|---|\n| Unrealized receivables | Always ordinary |\n| Inventory | Ordinary if sold within 5 years of the distribution; after that, depends on how the partner holds it |\n| Other property | Holding period includes the partnership's |\n\nJordan's two sales in 2028:\n\n| | Inventory | Land |\n|---|---:|---:|\n| Sale price | $22,000 | $75,000 |\n| Basis (Kodiak's, carried over) | 12,000 | 40,000 |\n| Gain | $10,000 | $35,000 |\n| Character | Ordinary (within 5 years) | Long-term capital (Kodiak's six years tack) |\n\nSo Jordan reports $10,000 of ordinary income. The whole inventory gain is ordinary, the $8,000 built in at the distribution and the $2,000 that arose afterward alike. See [Character of Distributed Property (§735)](/tcp/entity-tax-compliance/partnerships#character-of-distributed-property-735).",
+      "followups": [
+        "How does §724 treat inventory contributed to a partnership?",
+        "Does a non-dealer partner change the 5-year rule?",
+        "Why does the land's holding period include Kodiak's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00375.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check that outside basis covers the property.** Jordan's $100,000 exceeds Kodiak's $12,000 + $40,000 = $52,000, and there is no cash, so each property takes Kodiak's basis.\n2. **Compute the inventory gain.** $22,000 - $12,000 = $10,000.\n3. **Decide its character.** Distributed in 2026, sold in 2028: within 5 years, so ordinary, even though Jordan is not a dealer.\n4. **Compute the land gain.** $75,000 - $40,000 = $35,000.\n5. **Decide its character.** Land is not inventory or a receivable, and Jordan's holding period includes Kodiak's six years, so the gain is long-term capital gain.\n6. **Total the ordinary income.** $10,000 from the inventory, $0 from the land.\n\nAnswer: $10,000.\n\nFor distributed inventory, check the calendar before the partner's purpose. Within 5 years, purpose does not matter.",
+      "followups": [
+        "What if the inventory sold for $9,000 in 2028?",
+        "What if Jordan's outside basis had been $30,000?",
+        "What if this had been a liquidating distribution?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00375.mcq-explain-choices": 1,
+    "MCQ-TCP-00375.mcq-concept": 1,
+    "MCQ-TCP-00375.mcq-steps": 1
+  }
+}

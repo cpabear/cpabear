@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01085",
+  "hash": "b91257a7bf36",
+  "answers": [
+    {
+      "id": "MCQ-REG-01085.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,880. An asset disposed of during its recovery period gets depreciation for the part of the year its convention allows, and under the half-year convention that is half of the year's normal amount.\n\n**$0.** This allows no depreciation in the year of sale. No depreciation applies only to an asset placed in service and disposed of in the same year. The servers have been in service since 2023, so 2026 still gets half a year.\n\n**$2,880.** This is the answer. The MACRS basis after bonus depreciation is $250,000 - $200,000 = $50,000. With 2023 as year 1, 2026 is year 4, at 11.52%, so a full year is $50,000 × 11.52% = $5,760, and half of it is $2,880.\n\n**$4,800.** This uses the third-year rate: $50,000 × 19.20% × ½. Counting from 2023, the year the servers were placed in service, 2024 is year 2, 2025 is year 3, and 2026 is year 4.\n\n**$5,760.** This is the draft's full year of depreciation. The half-year convention treats the servers as sold at the midpoint of 2026, so only half the year's amount is allowed, whatever month the sale took place.\n\nThe $30,000 sale price and the $250,000 original cost do not enter the 2026 depreciation. The correction does matter for the sale: adjusted basis falls by the depreciation allowed, so cutting 2026 depreciation by $2,880 raises the servers' adjusted basis by $2,880, and a gain figured from the draft's basis would fall by the same amount. In the exercise, Kodiak's roaster, sold in December, gets $40,000 × 12.49% × ½ = $2,498, half of the draft's $4,996.",
+      "followups": [
+        "What if Bear had sold the servers in December?",
+        "What if the servers were bought and sold in 2026?",
+        "How does the cost roll-forward reveal a missed disposal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01085.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests depreciation in the year an asset is disposed of, an error that often raises no message of its own.\n\nThe idea: a convention applies at both ends of an asset's life. The half-year convention treats every asset as placed in service at midyear, and it treats every disposal as happening at midyear too, so the year of sale gets half a year whatever month the sale took place.\n\nThe rule: an asset disposed of during its recovery period gets depreciation for the year of disposal, limited by its convention. Under the half-year convention, that is half of the full year's depreciation for its current recovery year. The exception is an asset placed in service and disposed of in the same year, which gets none. The asset then comes off the schedule, so ending cost agrees with the book register.\n\nApplied to Bear: the servers' MACRS basis is $250,000 - $200,000 = $50,000. They went into service in 2023, so 2026 is the fourth recovery year, at 11.52%. A full year would be $50,000 × 11.52% = $5,760, and the half-year convention allows $2,880. The draft's full year overstates the deduction by $2,880.\n\nKodiak's 2023 roaster shows the same error: the draft left it on the schedule after its December sale and claimed a full year, and the correction allows $40,000 × 12.49% × ½ = $2,498. See message 7 in the [Solution](/reg/property-transactions/reviewing-a-depreciation-schedule#solution) and the Disposals row of the [Summary](/reg/property-transactions/reviewing-a-depreciation-schedule#summary).",
+      "followups": [
+        "How did the software catch Kodiak's roaster sale?",
+        "Does the correction change the gain on Form 4797?",
+        "Why does the sale month not matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01085.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the MACRS basis.** $250,000 - $200,000 bonus depreciation = $50,000.\n2. **Count the recovery years.** 2023 is year 1, 2024 year 2, and 2025 year 3, so 2026 is year 4.\n3. **Find a full year's depreciation.** $50,000 × 11.52% = $5,760.\n4. **Apply the half-year convention for the sale.** $5,760 × ½ = $2,880.\n5. **Compare with the draft.** The draft's $5,760 is $2,880 too high.\n\nThe 2026 deduction is $2,880. Exam habit: for every disposal, compute the full year first, then take the share the convention allows.",
+      "followups": [
+        "What if the servers had been sold in 2027?",
+        "Does the sale month change the half-year share?",
+        "How does this correction affect the cost roll-forward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01085.mcq-explain-choices": 1,
+    "MCQ-REG-01085.mcq-concept": 1,
+    "MCQ-REG-01085.mcq-steps": 1
+  }
+}

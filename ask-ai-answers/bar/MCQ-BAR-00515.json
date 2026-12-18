@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00515",
+  "hash": "ceb098280f4c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00515.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,700,000: cumulative revenue at the end of Year 2 of 75% × $6,000,000 = $4,500,000, less the $1,800,000 recognized in Year 1.\n\n**$2,100,000.** This equals the costs incurred in Year 2: $3,600,000 - $1,500,000. Recognizing revenue only to the extent of costs is for an entity that cannot reasonably measure the outcome of its performance obligation. Grizzly can, and it measures progress with cost-to-cost.\n\n**$2,520,000.** This keeps the original $5,000,000 estimate: $3,600,000 ÷ $5,000,000 = 72%, × $6,000,000 = $4,320,000, less $1,800,000 = $2,520,000. Each period's percentage uses the latest estimate of total costs, here $4,800,000.\n\n**$2,625,000.** This applies the revised estimate to Year 2's costs alone: $2,100,000 ÷ $4,800,000 × $6,000,000 = $2,625,000. It misses the effect of the revised estimate on the work done in Year 1. Computing cumulative revenue and subtracting what was already recognized picks that up.\n\n**$2,700,000.** This is the answer. Year 1: $1,500,000 ÷ $5,000,000 = 30%, × $6,000,000 = $1,800,000. Year 2: $3,600,000 ÷ $4,800,000 = 75%, × $6,000,000 = $4,500,000 cumulative, less $1,800,000 = $2,700,000.\n\nThe billings of $2,000,000 and $4,000,000 are there to distract. They decide whether Grizzly reports a contract asset or a contract liability, not how much revenue it recognizes.",
+      "followups": [
+        "Does Grizzly report a contract asset or liability at Year 2's end?",
+        "Why is the distribution center recognized over time?",
+        "What if total costs rose above $6,000,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00515.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests measuring progress with cost-to-cost when the estimate of total costs changes.\n\nThe idea: for work done over time, revenue follows how far along the job is. Cost-to-cost uses costs as the yardstick, so the percent complete is costs spent so far over the total the seller now expects to spend. When the expected total changes, the percent complete changes for all the work done to date, and the current year absorbs the difference.\n\nThe rule:\n\n$$\\text{Cumulative revenue} = \\text{Transaction price} \\times \\frac{\\text{Costs incurred to date}}{\\text{Total estimated costs}}$$\n\nTotal estimated costs is always the latest estimate. Revenue for a year is cumulative revenue at year-end less revenue recognized in earlier years, and earlier years are not restated.\n\n| | Year 1 | Year 2 |\n|---|--:|--:|\n| Costs to date ÷ estimated total | $1,500,000 ÷ $5,000,000 | $3,600,000 ÷ $4,800,000 |\n| Percent complete | 30% | 75% |\n| Cumulative revenue (× $6,000,000) | $1,800,000 | $4,500,000 |\n| Revenue for the year | $1,800,000 | $2,700,000 |\n\nThe lower cost estimate in Year 2 means the work done in Year 1 was a bigger share of the job than first thought. Working cumulatively picks that up in Year 2, which is why Year 2 revenue is $2,700,000 rather than an amount based only on Year 2's costs. See [Measuring Progress](/bar/technical-accounting-assets-and-revenue/revenue-recognition#measuring-progress).",
+      "followups": [
+        "When is an output method better than cost-to-cost?",
+        "How do wasted costs affect the percentage?",
+        "What gross profit does Grizzly report for Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00515.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Year 1 percent complete.** $1,500,000 ÷ $5,000,000 = 30%.\n2. **Year 1 revenue.** 30% × $6,000,000 = $1,800,000.\n3. **Year 2 percent complete, with the latest estimate.** $3,600,000 ÷ $4,800,000 = 75%.\n4. **Cumulative revenue at the end of Year 2.** 75% × $6,000,000 = $4,500,000.\n5. **Subtract what was already recognized.** $4,500,000 - $1,800,000 = $2,700,000.\n6. **See what the new estimate did.** Under the old $5,000,000 estimate, Grizzly would be 72% complete. The lower estimate adds 75% - 72% = 3 points, or 3% × $6,000,000 = $180,000 of revenue, all of it in Year 2.\n7. **Ignore the billings.** They set the contract asset or liability, not revenue.\n\nThe answer is $2,700,000.\n\nOn the exam, always work cumulatively: percent complete to date, times the price, minus revenue recognized in earlier years. That handles a changed estimate automatically.",
+      "followups": [
+        "What if Year 2 costs to date were $4,000,000?",
+        "How much revenue remains for Year 3?",
+        "What entry records Year 2's revenue before billing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00515.mcq-explain-choices": 1,
+    "MCQ-BAR-00515.mcq-concept": 1,
+    "MCQ-BAR-00515.mcq-steps": 1
+  }
+}

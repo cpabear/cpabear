@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00866",
+  "hash": "a8a9ce5aa465",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00866.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500,000; $7,000,000. Only the sales tax reserve meets the committed criteria for a stabilization arrangement. The budget-gap reserve fails them and stays in unassigned.\n\n**$0; $8,500,000.** This leaves both reserves in unassigned: $9,000,000 - $100,000 - $400,000 = $8,500,000. A stabilization amount is committed when the highest decision-making authority sets it aside by formal action for specific circumstances that are not expected to occur routinely. The county board did that with the sales tax reserve: a drop of more than 15% is specific and not routine.\n\n**$1,500,000; $6,200,000.** This commits the sales tax reserve correctly but reports the $800,000 budget-gap reserve as assigned, taking it out of unassigned: $7,000,000 - $800,000 = $6,200,000. GASB 54 does not allow a stabilization amount that fails the committed criteria to be assigned. In the general fund it is unassigned.\n\n**$1,500,000; $7,000,000.** This is the answer. Committed is the $1,500,000 sales tax reserve. Unassigned is $9,000,000 - $100,000 nonspendable prepaid insurance - $1,500,000 committed - $400,000 assigned = $7,000,000, which includes the $800,000 budget-gap reserve.\n\n**$2,300,000; $6,200,000.** This commits both reserves because both were set aside by ordinance: $1,500,000 + $800,000 = $2,300,000. Formal action is necessary but not enough. A gap between budgeted expenditures and revenues arises routinely, so the $800,000 fails the second condition.",
+      "followups": [
+        "What must the notes say about stabilization arrangements?",
+        "Could state law make a rainy-day reserve restricted?",
+        "Why can't the $800,000 be assigned instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00866.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how GASB 54 classifies a stabilization arrangement, a rainy-day reserve.\n\nThe idea: setting money aside for emergencies looks like a commitment, but GASB 54 does not let routine budget-balancing money pass as constrained. So stabilization arrangements get no classification of their own. They are sorted like any other fund balance, with a stricter test for committed:\n\n| Test | Result |\n|---|---|\n| Constraint imposed by an outside party or enabling legislation | Restricted |\n| Formal action of the highest authority, **and** spending conditions that are specific and not expected to occur routinely | Committed |\n| Neither | Not assigned: unassigned in the general fund |\n\nApplied to Grizzly County's two reserves:\n\n| Reserve | Formal action? | Specific, non-routine trigger? | Classification |\n|---|---|---|---|\n| Sales tax drop of more than 15%, $1,500,000 | Yes | Yes | Committed |\n| Any budget gap, $800,000 | Yes | No, budget gaps are routine | Unassigned |\n\nWith $100,000 nonspendable (prepaid insurance) and $400,000 assigned by the finance director, unassigned fund balance is $9,000,000 - $100,000 - $1,500,000 - $400,000 = $7,000,000. The notes describe each arrangement: its authority, the requirements for adding to it, and the conditions for spending it. See [Stabilization Arrangements](/bar/governmental-financial-statements/governmental-funds-financial-statements#stabilization-arrangements).",
+      "followups": [
+        "What if the board could tap the $1,500,000 at its discretion?",
+        "Is prepaid insurance always nonspendable?",
+        "Does the $800,000 reserve still need a note disclosure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00866.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Nonspendable.** Prepaid insurance is not in spendable form: $100,000.\n2. **Test the sales tax reserve.** Set aside by ordinance of the highest authority: yes. Spending condition specific and not routine (a drop of more than 15%): yes. Committed: $1,500,000.\n3. **Test the budget-gap reserve.** Set aside by ordinance: yes. Condition not routine: no, budget gaps arise routinely. It fails, and a stabilization amount that fails cannot be assigned, so it stays in unassigned.\n4. **Assigned.** The finance director's payroll system amount, under delegated authority: $400,000.\n5. **Compute unassigned.** $9,000,000 - $100,000 - $1,500,000 - $400,000 = $7,000,000.\n6. **Answer in the order asked.** Committed, then unassigned: $1,500,000; $7,000,000.\n\nOn the exam, an ordinance alone does not commit a rainy-day reserve. Look at the spending trigger and ask whether it would happen in an ordinary year.",
+      "followups": [
+        "What if the ordinance allowed spending for any revenue shortfall?",
+        "How would a reserve for declared natural disasters be classified?",
+        "Would the answer change in a special revenue fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00866.mcq-explain-choices": 1,
+    "MCQ-BAR-00866.mcq-concept": 1,
+    "MCQ-BAR-00866.mcq-steps": 1
+  }
+}

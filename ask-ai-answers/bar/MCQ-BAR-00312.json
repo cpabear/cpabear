@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00312",
+  "hash": "a4fb5cf99c8c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00312.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $23.50. The highest price Polar can pay is what buying saves it: the avoidable costs of making the part, $6 + $9 + $4 + $2 = $21 per unit, plus the rent it gives up by making it, $50,000 ÷ 20,000 = $2.50 per unit. $21 + $2.50 = $23.50.\n\n**$19.00.** This counts only the variable costs: $6 + $9 + $4. Two more amounts belong in the cost of making. The $2 supervisor's salary disappears if Polar stops making the part, so it is avoidable. And making the part ties up space that could earn $50,000 a year in rent, an opportunity cost.\n\n**$21.00.** This counts every avoidable cost, $19 of variable cost plus the $2 salary, but leaves out the rent. Making the part means giving up $50,000 a year, or $2.50 per unit, so the true relevant cost of making is $23.50.\n\n**$23.50.** This is the answer. At that price, buying and making leave Polar's operating income the same. At the supplier's $22 price, buying saves $1.50 per unit, or $30,000 a year.\n\n**$27.00.** This is the full cost to make: $6 + $9 + $4 + $8. It includes $6 per unit of allocated plant cost that continues whether Polar makes or buys the part. A cost that does not change with the decision is not relevant to it.",
+      "followups": [
+        "What qualitative factors could still favor making the part?",
+        "What if the space could not be rented out?",
+        "Why is the allocated plant cost irrelevant?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00312.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **relevant costs** in a make-or-buy decision, including an opportunity cost.\n\nThe idea: only costs and revenues that differ between the choices matter. If Polar buys the part, it stops paying some costs and gains some income. Everything that stays the same either way is irrelevant, however it is labeled in the cost report.\n\nThe rule sorts each cost by one question: would it go away if Polar bought?\n\n| Cost per unit | Avoidable if Polar buys? | Relevant cost to make |\n|---|---|---:|\n| Direct materials | Yes | $6.00 |\n| Direct labor | Yes | 9.00 |\n| Variable overhead | Yes | 4.00 |\n| Supervisor's salary (fixed) | Yes, she would be let go | 2.00 |\n| Allocated plant cost (fixed) | No, it continues | 0.00 |\n| Rent given up ($50,000 ÷ 20,000) | Opportunity cost | 2.50 |\n| Total | | $23.50 |\n\nThe **opportunity cost** belongs in the comparison too. Making the part uses space that could earn $50,000 a year, so making costs Polar that rent.\n\nThe relevant cost to make, $23.50, is the **highest price** Polar could pay a supplier without lowering its operating income. At the $22 offer, buying wins by $1.50 a unit, before qualitative factors such as quality and reliability of supply. See [Relevant Costs: Make, Buy, or Replace](/bar/business-analysis-prospective/investment-alternatives#relevant-costs-make-buy-or-replace).",
+      "followups": [
+        "How do I tell avoidable from unavoidable fixed costs?",
+        "Is an opportunity cost ever recorded in the accounts?",
+        "What if the supervisor would be kept on another job?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00312.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List the avoidable costs per unit.** Direct materials $6 + direct labor $9 + variable overhead $4 + supervisor's salary $2 = $21.\n2. **Drop the unavoidable cost.** Of the $8 fixed overhead, $8 - $2 = $6 is allocated plant cost that continues either way.\n3. **Add the opportunity cost.** Rent given up by making: $50,000 ÷ 20,000 units = $2.50 per unit.\n4. **Find the break-even price.** $21 + $2.50 = $23.50 per unit.\n5. **Check in total.** Avoidable costs 20,000 × $21 = $420,000, plus $50,000 of rent = $470,000, and $470,000 ÷ 20,000 = $23.50.\n\nThe answer is $23.50.\n\nOn the exam, \"highest price\" questions are asking for the relevant cost to make. The supplier's $22 offer is not part of that computation; it only tells you that buying is the better choice.",
+      "followups": [
+        "How much does buying at $22 save each year?",
+        "What if Polar needed 25,000 units a year?",
+        "Why does a fixed salary count as relevant here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00312.mcq-explain-choices": 1,
+    "MCQ-BAR-00312.mcq-concept": 1,
+    "MCQ-BAR-00312.mcq-steps": 1
+  }
+}

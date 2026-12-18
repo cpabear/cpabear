@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00052",
+  "hash": "9b11a13d0f72",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00052.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $3,300. For a married person filing separately, the 110% prior-year test applies once prior-year AGI exceeds $75,000, so Parker's required annual payment is 110% of the 2026 tax.\n\n**$2,700.** This applies 90% to the 2026 tax: 90% × $12,000 = $10,800, or $2,700 a quarter. The 90% test belongs to the current year's tax; the prior-year test uses 100% or 110% of last year's.\n\n**$3,000.** This uses 100% of the 2026 tax: $12,000 ÷ 4 = $3,000. That would be right for a joint or single filer at $80,000 of AGI, but for a married person filing separately the 110% rule starts above $75,000, not $150,000.\n\n**$3,300.** This is the answer. 110% × $12,000 = $13,200, which is less than 90% × $20,000 = $18,000. The required annual payment is $13,200, and $13,200 ÷ 4 = $3,300 a quarter.\n\n**$4,500.** This uses 90% of the 2027 tax: $18,000 ÷ 4 = $4,500. The required annual payment is the lesser of that and the prior-year amount, $13,200.\n\nParker will owe the remaining $20,000 - $13,200 = $6,800 with the return, without a penalty. Estimated tax covers self-employment tax as well as income tax, which is why the $20,000 includes it.",
+      "followups": [
+        "What if Parker filed jointly with the same AGI?",
+        "Is the safe harbor lost if Parker skipped the 2026 return?",
+        "What if Parker's 2027 tax were only $14,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00052.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the prior-year safe harbor for a married person filing separately.\n\nThe idea: the prior-year safe harbor gives a fixed, known target, but higher-income taxpayers must pay a little more than last year's tax, 110% instead of 100%. The AGI line for \"higher income\" is $150,000, and $75,000 for married filing separately.\n\nThe rule: the required annual payment is the lesser of\n\n- 90% of the current year's tax, including self-employment tax, or\n- 100% of the prior year's tax, or 110% if prior-year AGI exceeded $150,000 ($75,000 for married filing separately).\n\n| Parker | Amount |\n|---|---:|\n| 90% of 2027 tax of $20,000 | $18,000 |\n| 110% of 2026 tax of $12,000 (2026 AGI $80,000, over $75,000) | 13,200 |\n| Required annual payment, the lesser | $13,200 |\n| Each installment, 25% | $3,300 |\n\nParker has no withholding, so all four installments are estimated payments, due April 15, June 15, and September 15, 2027, and January 15, 2028. The other $6,800 of 2027 tax is paid with the return, and the safe harbor keeps it free of penalty. See [Estimated Tax Payments](/tcp/individual-compliance-and-tax-planning/health-accounts-deductions-and-estimated-tax#estimated-tax-payments).",
+      "followups": [
+        "What if Parker's 2026 AGI had been $70,000?",
+        "Does the $1,000 threshold help Parker here?",
+        "Could Parker use the annualized method instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00052.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check whether estimates are needed at all.** Parker has no withholding and projects $20,000 of tax, far more than the $1,000 below which no penalty applies.\n2. **Compute 90% of the 2027 tax.** 90% × $20,000 = $18,000, self-employment tax included.\n3. **Pick the prior-year percentage.** Parker files separately, and 2026 AGI of $80,000 exceeded $75,000: 110%.\n4. **Compute the prior-year amount.** 110% × $12,000 = $13,200.\n5. **Take the lesser.** $13,200.\n6. **Divide into quarters.** $13,200 ÷ 4 = $3,300, due April 15, June 15, and September 15, 2027, and January 15, 2028.\n7. **Find what is left for the return.** $20,000 - $13,200 = $6,800, paid with the 2027 return without a penalty.\n\nAnswer: $3,300.\n\nCheck the filing status before you choose 100% or 110%. For married filing separately, the line is $75,000, not $150,000.",
+      "followups": [
+        "How much will Parker owe with the 2027 return?",
+        "What if Parker had $5,000 of withholding?",
+        "What if Parker's 2026 tax had been $20,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00052.mcq-explain-choices": 1,
+    "MCQ-TCP-00052.mcq-concept": 1,
+    "MCQ-TCP-00052.mcq-steps": 1
+  }
+}

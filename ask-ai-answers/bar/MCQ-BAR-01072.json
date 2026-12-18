@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01072",
+  "hash": "ee15f11ceb98",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01072.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600,000; $900,000. Receiving the grant raises restricted net position by $1,500,000. Spending $900,000 of it on capitalized bridge improvements moves that amount into net investment in capital assets and leaves $1,500,000 - $900,000 = $600,000 restricted.\n\n**$0; $900,000.** This treats the unspent $600,000 as unrestricted because the grant revenue has been recognized. Recognizing revenue does not lift the grantor's restriction. The cash still on hand may be used only for bridge repairs, so it stays in restricted net position.\n\n**$600,000; $900,000.** This is the answer. The $900,000 of improvements has no related debt, so the full amount is net investment in capital assets, and no depreciation has reduced it yet. The $600,000 of unspent grant cash, with no liabilities payable from it, is restricted.\n\n**$1,500,000; $0.** This leaves the bridge improvements in restricted net position. Once restricted resources are spent on capital assets, the amount leaves restricted net position and enters net investment in capital assets.\n\n**$1,500,000; $900,000.** This counts the $900,000 twice. The components together would total $2,400,000, but the grant raised total net position by only $1,500,000. The $900,000 leaves restricted net position as it enters net investment in capital assets.",
+      "followups": [
+        "What happens to these amounts when depreciation is recorded?",
+        "What if Polar had financed the repairs with bonds?",
+        "Would a time requirement change the Year 2 amounts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01072.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one transaction can move an amount from one component of net position to another without changing the total.\n\nThe idea: the components describe what net position is made of. Restricted cash is one kind of resource; a bridge the government owns outright is another. When the government spends restricted cash on a capital asset, it swaps one resource for the other, so the amount moves between components while total net position stays the same.\n\nThe rule: a restricted grant with all eligibility requirements met is revenue, and the cash it brings in is restricted net position. Spending it on improvements that are capitalized moves that amount from restricted net position to net investment in capital assets.\n\n```journal\nDr. Cash[a] 1,500,000\nCr. Grant Revenue[r] 1,500,000\n```\n\n```journal\nDr. Infrastructure (Bridges)[a] 900,000\nCr. Cash[a] 900,000\n```\n\n| | Restricted | Net investment in capital assets | Total |\n|---|--:|--:|--:|\n| Grant received | $1,500,000 | | $1,500,000 |\n| $900,000 spent on capitalized improvements | (900,000) | $900,000 | 0 |\n| December 31, Year 2 | $600,000 | $900,000 | $1,500,000 |\n\nThe two components together equal the $1,500,000 increase in total net position, which is the check that nothing was counted twice. See [A Restricted Grant](/bar/governmental-transactions-and-items/net-position-and-components#a-restricted-grant).",
+      "followups": [
+        "Why does the grant revenue not raise unrestricted net position?",
+        "What if $50,000 of grant payables were outstanding?",
+        "How does depreciation affect net investment later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01072.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Record the receipt.** The $1,500,000 grant is revenue, and the cash is restricted to bridge repairs: restricted net position rises by $1,500,000.\n2. **Record the spending.** $900,000 of restricted cash becomes capitalized infrastructure with no related debt: restricted net position falls by $900,000, and net investment in capital assets rises by $900,000.\n3. **Check for other adjustments.** No liabilities are payable from the grant, and no depreciation has been recorded, so nothing else changes either component.\n4. **Compute the balances.** Restricted: $1,500,000 - $900,000 = $600,000. Net investment in capital assets: $900,000.\n5. **Check the total.** $600,000 + $900,000 = $1,500,000, the increase in total net position.\n\nThe answer is $600,000; $900,000.\n\nOn the exam, a quick total check catches double counting: the changes in the components must add up to the change in total net position.",
+      "followups": [
+        "How would $100,000 of depreciation change the answer?",
+        "What if the improvements were repairs that were not capitalized?",
+        "Which component would bond-financed repairs affect?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01072.mcq-explain-choices": 1,
+    "MCQ-BAR-01072.mcq-concept": 1,
+    "MCQ-BAR-01072.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00701",
+  "hash": "7da6d684fb3c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00701.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $770,000. A rollforward starts with the counted inventory, adds purchases received after the count, and subtracts the cost of goods shipped: $800,000 + $150,000 - ($300,000 × 60%) = $770,000.\n\n**$650,000.** This subtracts December sales at their $300,000 selling price: $800,000 + $150,000 - $300,000. Inventory is carried at cost, so the rollforward subtracts the cost of the goods sold. With a 40% gross margin, cost is 60% of sales, $180,000.\n\n**$770,000.** This is the answer. The cost of December sales is $300,000 × 60% = $180,000, and $800,000 + $150,000 - $180,000 = $770,000.\n\n**$830,000.** This subtracts the gross profit, $300,000 × 40% = $120,000, instead of the cost of goods sold: $800,000 + $150,000 - $120,000. The 40% is the part of each sale kept as profit; the goods that left inventory cost the other 60%.\n\n**$950,000.** This adds the December purchases but ignores the goods shipped in December: $800,000 + $150,000. Those goods left inventory before year-end.\n\nThe $1,000,000 insured amount is there to distract. Insurance coverage says nothing about the quantities or cost on hand, and it does not enter the rollforward.",
+      "followups": [
+        "What if Panda's perpetual records showed a different year-end amount?",
+        "Why do effective controls matter when the count is early?",
+        "How does the auditor test the December purchases and shipments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00701.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an auditor carries an early count forward to year-end. A count before year-end saves time at the busiest point of the year, but it is only as good as the records that carry it to the balance sheet date. So whenever the count is early, AU-C 501 requires the auditor to obtain evidence that the changes in inventory between the count date and year-end were properly recorded.\n\nThe usual tool is a rollforward:\n\n**Inventory at the count + purchases received in the gap - cost of goods shipped in the gap = year-end inventory**\n\nEvery term is at cost, because inventory is carried at cost. When sales are given at selling price with a gross margin, the cost of goods sold is sales × (1 - gross margin). The auditor then vouches a sample of the purchases and shipments in the gap to receiving reports, shipping documents, and invoices, tests cutoff at both ends of the gap, and investigates any difference between the rollforward and the year-end records.\n\nAn early count suits Panda: the auditor observed it, the controls over receiving, shipping, and the perpetual records are effective, and the gap is one month. For December:\n\n- Cost of sales: $300,000 × (1 - 40%) = $180,000\n- Year-end inventory: $800,000 + $150,000 - $180,000 = $770,000\n\nThe insured amount plays no part. See [Rolling an Early Count Forward](/aud/auditing-specific-accounts-and-transactions/auditing-inventory-and-cost-of-sales#rolling-an-early-count-forward).",
+      "followups": [
+        "When should the auditor insist on a count at year-end?",
+        "What does testing cutoff at both ends of the gap mean?",
+        "How is a rollforward different from observing cycle counts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00701.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the count.** Panda counted $800,000 of inventory at cost on November 30, Year 1.\n2. **Add December purchases.** Goods received increase inventory: $800,000 + $150,000 = $950,000.\n3. **Convert December sales to cost.** The $300,000 is at selling price. With a 40% gross margin, cost is 60% of sales: $300,000 × 60% = $180,000.\n4. **Subtract the cost of goods shipped.** $950,000 - $180,000 = $770,000.\n5. **Ignore the insurance.** The $1,000,000 insured amount does not enter the rollforward.\n\nThe rollforward supports $770,000 of inventory at December 31, Year 1.\n\nOn the exam, when sales come with a gross margin, convert them to cost before subtracting. Every term in a rollforward is at cost.",
+      "followups": [
+        "What documents support the December shipments?",
+        "What if the rollforward and the records disagreed by $20,000?",
+        "Would a three-month gap change the auditor's approach?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00701.mcq-explain-choices": 1,
+    "MCQ-AUD-00701.mcq-concept": 1,
+    "MCQ-AUD-00701.mcq-steps": 1
+  }
+}

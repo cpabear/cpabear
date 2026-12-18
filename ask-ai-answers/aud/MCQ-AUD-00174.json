@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00174",
+  "hash": "ef0e49400a6d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00174.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the PCAOB's; the PCAOB's. Grizzly is an issuer, so its audit follows PCAOB standards: QC 1000 governs the firm's system of quality control for its issuer audits, and AS 1220 governs the engagement quality review of Grizzly's audit.\n\n**The PCAOB's; the PCAOB's.** This is the answer. Once effective, QC 1000 replaces the PCAOB's interim quality control standards as the standard for a registered firm's system of quality control, and AS 1220 requires an engagement quality review of every issuer audit. That the partners are AICPA members does not change which standards govern the issuer audits.\n\n**The PCAOB's; the AICPA's.** The first half is right. But the AICPA's engagement quality review standard, SQMS 2, covers engagements under the SASs, SSARSs, and SSAEs. Grizzly's audit is performed under PCAOB standards, so AS 1220 applies.\n\n**The AICPA's; the PCAOB's.** This assumes SQMS 1 covers all of an AICPA member firm's work. It covers the firm's engagements under AICPA standards, such as its nonissuer audits; for its issuer audits, QC 1000 applies.\n\n**The AICPA's and the PCAOB's; the AICPA's.** This mixes in the AICPA standards on both counts. SQMS 1 and SQMS 2 cover engagements under AICPA standards, such as the firm's nonissuer audits, not Grizzly's audit under PCAOB standards.\n\nThe partners' AICPA membership is there to distract. It brings AICPA obligations for the firm's other work, but it does not decide which standards govern an issuer audit.",
+      "followups": [
+        "Which standards govern the firm's nonissuer audits?",
+        "When does QC 1000 replace the interim standards?",
+        "Does AS 1220 also require reviews of interim reviews?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00174.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which standard-setter's quality standards apply when one firm audits both issuers and nonissuers.\n\nThe idea: the standards follow the engagement, not the firm or its people. A firm registered with the PCAOB whose partners are AICPA members does both kinds of work, and each kind carries its own rulebook.\n\n| Engagement | Firm's system | Engagement quality review |\n|---|---|---|\n| Issuer audit, such as Grizzly's | PCAOB QC 1000, replacing the interim quality control standards once effective | PCAOB AS 1220, required for every issuer audit |\n| Nonissuer engagements under the SASs, SSARSs, or SSAEs | AICPA SQMS 1 | AICPA SQMS 2, when law, regulation, or the firm's policies call for one |\n\nQC 1000 takes effect December 15, 2026, and follows the same risk-based design and eight components as SQMS 1, so the two systems look much alike in practice. The question asks which standards govern, not how they differ.\n\nApplied here: Grizzly is an issuer, so its audit is performed under PCAOB standards. For the issuer audits, the firm's system answers to QC 1000, and Grizzly's engagement quality review answers to AS 1220. The partners' AICPA membership matters for the firm's nonissuer work, not for this audit. So the answer is the PCAOB's; the PCAOB's. See [The PCAOB's QC 1000](/aud/ethics-professional-responsibilities-and-general-principles/quality-management#the-pcaobs-qc-1000).",
+      "followups": [
+        "What does QC 1000 add that SQMS 1 lacks?",
+        "How long must a former partner wait to review Grizzly's audit?",
+        "When does the exam start testing QC 1000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00174.mcq-explain-choices": 1,
+    "MCQ-AUD-00174.mcq-concept": 1,
+    "MCQ-AUD-00174.mcq-remember": 1
+  }
+}

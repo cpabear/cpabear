@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00604",
+  "hash": "25fa7734faac",
+  "answers": [
+    {
+      "id": "MCQ-REG-00604.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $24,300. Fay was 67 when payments began, so under the Simplified Method her tax-free amount is $63,000 ÷ 210 = $300 a month. She received nine payments in 2026, so 9 × $300 = $2,700 is excluded, and $27,000 - $2,700 = $24,300 is taxable.\n\n**$0.** This recovers all of Fay's after-tax contributions before taxing any payment, so her $27,000 of 2026 payments would all be tax free against her $63,000. The Simplified Method spreads the contributions in equal monthly amounts over the expected number of payments instead.\n\n**$23,400.** This excludes a full year of the monthly amount: 12 × $300 = $3,600, and $27,000 - $3,600 = $23,400. Fay's first payment came on April 1, so she received only nine payments in 2026, and she excludes $300 from each of the nine.\n\n**$24,300.** This is the answer. Age 67 falls in the 66-to-70 row of the single-life table, 210 payments, and only the nine payments of 2026 count.\n\n**$27,000.** This is the draft's figure, which copies box 1 because the payer left box 2a blank and checked \"taxable amount not determined.\" That taxes Fay's own after-tax money a second time.\n\nThe $20,000 of Social Security benefits is there to distract: it plays no part in how much of the pension is taxable.",
+      "followups": [
+        "What happens once Fay recovers all $63,000?",
+        "Which table applies to a joint and survivor annuity?",
+        "What if her pension rises next year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00604.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a retiree recovers after-tax contributions from a pension. A pension from a qualified employer plan is taxable except for the employee's own after-tax contributions, which were taxed when earned. Those come back a little at a time, not all at once.\n\nUnder the **Simplified Method**, the tax-free part of each monthly payment is the after-tax contributions divided by a number of expected payments set by age on the annuity starting date. For an annuity paid over one life:\n\n| Age when payments begin | Number of payments |\n|---|---:|\n| 55 or younger | 360 |\n| 56 to 60 | 310 |\n| 61 to 65 | 260 |\n| 66 to 70 | 210 |\n| 71 or older | 160 |\n\nThe tax-free amount stays the same each month, even if the pension later rises, until the whole investment is recovered; after that, every payment is fully taxable.\n\nFay was 67, so her number is 210, and $63,000 ÷ 210 = $300 a month is tax free. Nine payments arrived in 2026 (April through December), so $2,700 is excluded and $24,300 is taxable.\n\nThe review point is the Form 1099-R. Box 9b shows the $63,000 of after-tax contributions, and the payer left box 2a blank with \"taxable amount not determined\" checked. A draft that copies box 1 to the taxable line, as this one did, taxes the retiree's own money twice. The return should report $27,000 as the gross pension and $24,300 as the taxable amount. See [Pensions With After-Tax Contributions](/reg/taxation-of-individuals/how-to-review-form-1040#pensions-with-after-tax-contributions).",
+      "followups": [
+        "How long until Fay recovers her full $63,000?",
+        "What does box 9b of Form 1099-R show?",
+        "Would the answer differ if Fay had retired at 64?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00604.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the investment.** Box 9b shows $63,000 of after-tax contributions.\n2. **Find the age on the annuity starting date.** Fay was 67, and the annuity is for her life alone, so use the single-life table's 66-to-70 row: 210 payments.\n3. **Compute the monthly tax-free amount.** $63,000 ÷ 210 = $300.\n4. **Count the payments received in 2026.** April through December: 9.\n5. **Compute the excluded amount.** 9 × $300 = $2,700.\n6. **Compute the taxable amount.** $27,000 - $2,700 = $24,300.\n\nThe return shows $27,000 as the gross pension and $24,300 as the taxable amount. Fay will keep excluding $300 a month until all $63,000 has been recovered.\n\nOn the exam, count the payments actually received in the year. A first payment in April means nine, not twelve, and the $300 exclusion applies only to those nine.",
+      "followups": [
+        "What if Fay's first payment had come in January?",
+        "How much of Fay's investment remains after 2026?",
+        "Why don't Fay's Social Security benefits matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00604.mcq-explain-choices": 1,
+    "MCQ-REG-00604.mcq-concept": 1,
+    "MCQ-REG-00604.mcq-steps": 1
+  }
+}

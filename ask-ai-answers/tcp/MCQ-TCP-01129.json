@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01129",
+  "hash": "4dfebd4feedd",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01129.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,000. Section 751 makes the part of the gain attributable to hot assets ordinary income: unrealized receivables, which include depreciation recapture, and all inventory items.\n\n**$7,000.** This counts only the inventory ($45,000 - $38,000). Depreciation recapture under §1245 is treated as an unrealized receivable for §751, so the equipment's recapture is a hot asset too.\n\n**$30,000.** This counts the recapture but drops the inventory because it is worth only about 118% of its basis. The \"substantially appreciated\" test applies only to certain distributions. In a sale of an interest, every inventory item is a hot asset, so the $7,000 counts.\n\n**$37,000.** This is the answer: $7,000 from the inventory plus $30,000 of recapture on the equipment.\n\n**$47,000.** This uses the full $40,000 of depreciation taken ($60,000 cost - $20,000 basis) as the recapture. Section 1245 recapture is the lesser of the depreciation taken and the gain, and the equipment would produce only $50,000 - $20,000 = $30,000 of gain.\n\n| Asset | FMV | Basis | Gain | Ordinary under §751 |\n|---|---|---|---|---|\n| Cash | $30,000 | $30,000 | $0 | $0 |\n| Inventory | $45,000 | $38,000 | $7,000 | $7,000 |\n| Equipment | $50,000 | $20,000 | $30,000 | $30,000 |\n| Land | $55,000 | $42,000 | $13,000 | $0 |\n| Total | $180,000 | $130,000 | $50,000 | $37,000 |\n\nThe remaining $13,000 of Alex's $50,000 gain is capital gain.",
+      "followups": [
+        "What if Alex sold his interest at a loss?",
+        "Why are cash-method receivables hot assets?",
+        "How would a buyer benefit from a §754 election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01129.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests §751 hot assets in the sale of a partnership interest.\n\nThe idea: a partnership interest is a capital asset, but selling it should not turn the partnership's ordinary income into capital gain. If the partnership had sold its receivables, recapture property, or inventory, the partner would have had ordinary income, so the sale of the interest keeps that part ordinary.\n\nThe rule: the part of the gain attributable to hot assets is ordinary income. For a sale of an interest, hot assets are unrealized receivables, which include a cash-method partnership's receivables and depreciation recapture on §1245 and §1250 property, and all inventory items, whether or not they have appreciated. The rest of the gain is capital.\n\nApplied here: Alex's gain is $180,000 - $130,000 = $50,000. His share of the inventory carries $7,000 of gain. His share of the equipment would produce $30,000 of gain, all of it §1245 recapture, because the depreciation taken ($40,000) exceeds the gain. Those two items give $37,000 of ordinary income, and the $13,000 attributable to the land is capital gain.\n\nSee [Hot Assets (§751)](/tcp/entity-tax-planning/tax-planning-for-partnerships#hot-assets-751).",
+      "followups": [
+        "Can a sale at a loss still produce ordinary income?",
+        "Why doesn't the substantially appreciated test apply here?",
+        "How do partnership liabilities affect Alex's gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01129.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total gain.** $180,000 - $130,000 = $50,000.\n2. **Inventory.** $45,000 - $38,000 = $7,000 of ordinary income; all inventory counts in a sale.\n3. **Equipment gain.** $50,000 - $20,000 = $30,000.\n4. **Depreciation taken.** $60,000 - $20,000 = $40,000.\n5. **Recapture.** Lesser of the $30,000 gain or the $40,000 of depreciation: $30,000, an unrealized receivable.\n6. **Ordinary income.** $7,000 + $30,000 = $37,000. Capital gain: $50,000 - $37,000 = $13,000, the land's gain.\n\nThe answer is $37,000. On the exam, list each asset's gain and mark the hot ones before splitting the total.",
+      "followups": [
+        "What if Alex's share of Kodiak's liabilities were $40,000?",
+        "What if the inventory had a built-in loss?",
+        "Could an installment sale defer the ordinary income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01129.mcq-explain-choices": 1,
+    "MCQ-TCP-01129.mcq-concept": 1,
+    "MCQ-TCP-01129.mcq-steps": 1
+  }
+}

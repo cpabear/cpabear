@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00693",
+  "hash": "780c2c0837fa",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00693.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000. Goodwill from acquiring a foreign entity is an asset of that entity, kept in its functional currency, the pound, and translated at the current rate: £200,000 × $1.25 = $250,000.\n\n**$250,000.** This is the answer. At December 31, Year 2, the pound is worth $1.25, and goodwill is translated at that rate like Grizzly's other assets.\n\n**$256,000.** This uses the $1.28 average rate for Year 2: £200,000 × $1.28. The average rate is for income statement items; assets, goodwill included, are translated at the year-end rate.\n\n**$260,000.** This uses the $1.30 rate at December 31, Year 1: £200,000 × $1.30. That was the right amount a year earlier, but goodwill is translated again at each balance sheet date, so it moved with the pound during Year 2.\n\n**$280,000.** This keeps goodwill at the $1.40 acquisition-date rate, as if it were Bear's own dollar asset: £200,000 × $1.40. Goodwill and fair value adjustments from the acquisition belong to Grizzly, in pounds, and change in dollars with the rate.\n\nThe $30,000 drop from $280,000 is not an impairment loss. It has gone through OCI as part of the translation adjustments, $10,000 of it in Year 2 as the pound fell from $1.30 to $1.25.",
+      "followups": [
+        "What if Grizzly's functional currency were the U.S. dollar?",
+        "Why isn't the $30,000 decline an impairment loss?",
+        "How are fair value adjustments from the acquisition translated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00693.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests where goodwill from a foreign acquisition belongs for translation.\n\nThe idea: when Bear bought Grizzly, it paid for a business that earns pounds, and the goodwill is part of that business, just like Grizzly's equipment and receivables. So ASC 830 treats goodwill and the acquisition-date fair value adjustments as assets and liabilities of the foreign entity, kept in its functional currency. When Grizzly's statements are translated, goodwill goes along at the current rate.\n\n| Date | Rate | Goodwill in dollars |\n|---|---|--:|\n| Acquisition | $1.40 | $280,000 |\n| December 31, Year 1 | 1.30 | 260,000 |\n| December 31, Year 2 | 1.25 | 250,000 |\n\nEach year's change is part of the translation adjustment in OCI, not an impairment loss. The goodwill has not lost value in pounds; the pound has lost value in dollars. In Year 2, £200,000 × ($1.30 - $1.25) = $10,000 of the translation loss in OCI comes from goodwill.\n\nContrast a subsidiary whose functional currency is the dollar: it is remeasured, and its goodwill, a nonmonetary asset, keeps its historical dollar amount. Grizzly's functional currency is the pound, so its goodwill is translated: $250,000. See [Translation in the Consolidation Process](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#translation-in-the-consolidation-process).",
+      "followups": [
+        "How is depreciation of a fair value adjustment translated?",
+        "Does goodwill's part of the CTA stay in consolidated AOCI?",
+        "How much of the decline arose in Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00693.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method.** Grizzly's functional currency is the pound, so its statements are translated with the current rate method.\n2. **Place the goodwill.** Goodwill from acquiring a foreign entity is that entity's asset, kept in pounds: £200,000.\n3. **Pick the rate.** Assets are translated at the balance sheet date's rate: $1.25 at December 31, Year 2.\n4. **Translate.** £200,000 × $1.25 = $250,000.\n5. **Explain the change.** At acquisition, £200,000 × $1.40 = $280,000. The $30,000 decline is translation adjustment in OCI over the years since, $10,000 of it in Year 2 (£200,000 × $0.05). There is no impairment loss.\n\nThe answer is $250,000.\n\nOn the exam, do not mistake a translation decline for impairment: goodwill can fall in dollars with nothing wrong with the business.",
+      "followups": [
+        "What would goodwill be if the pound fell to $1.20?",
+        "Where does the Year 2 decline of $10,000 go?",
+        "Would Panda's goodwill be handled the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00693.mcq-explain-choices": 1,
+    "MCQ-BAR-00693.mcq-concept": 1,
+    "MCQ-BAR-00693.mcq-steps": 1
+  }
+}

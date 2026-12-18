@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00625",
+  "hash": "bd0559a6ed5d",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00625.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is lower; larger. The tolerable deviation rate is the highest rate of deviation the auditor can accept and still rely on the control at the planned level. The more the auditor relies on a control, and the more substantive testing that reliance replaces, the less deviation it can tolerate, and a lower tolerable rate requires a larger sample.\n\n**Higher; larger.** Heavier reliance calls for a lower tolerable rate, not a higher one. The two halves also do not fit together: a higher tolerable rate would mean a smaller sample, not a larger one.\n\n**Higher; smaller.** This reverses the link between reliance and the tolerable rate. It describes Control 2 compared with Control 1, not the other way around.\n\n**Lower; larger.** This is the answer. Bear plans to rely heavily on the three-way match so it can greatly reduce its substantive tests of accounts payable. Because so much rests on the control, the auditor can tolerate only a low deviation rate, and showing that the true rate is below that tighter limit takes a larger sample.\n\n**Lower; smaller.** The tolerable rate is right, but the sample moves the other way. To be confident that the true rate is below a lower limit, the auditor needs more evidence, not less.",
+      "followups": [
+        "What if the auditor planned no reliance on Control 2?",
+        "How does the expected deviation rate affect the sample?",
+        "When does the auditor set the tolerable rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00625.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how planned reliance sets the tolerable deviation rate, and how the tolerable rate drives sample size.\n\nThe **tolerable deviation rate** is the highest rate of deviation the auditor can accept and still rely on the control at the planned level. The auditor sets it before selecting the sample, based on how much reliance it plans to place on the control.\n\nThe chain runs like this:\n\n1. **More reliance** means the control replaces more substantive testing.\n2. So the auditor can tolerate **less deviation**: a lower tolerable rate.\n3. Showing that the true rate is below a lower limit takes **more evidence**: a larger sample.\n\nThe tolerable rate moves opposite to sample size. In the chapter's figures, at 95% confidence with no deviations expected, a 5% tolerable rate requires 59 items, and doubling it to 10% cuts the sample to 29. At the far end, if the auditor plans no reliance at all, the control is not tested.\n\nBear plans heavy reliance on the three-way match (Control 1), to greatly reduce its substantive tests of accounts payable, and only moderate reliance on the review of monthly sales reports (Control 2). So Control 1 gets a lower tolerable rate and a larger sample. See [Tolerable Deviation Rate](/aud/audit-sampling/sampling-for-tests-of-controls#tolerable-deviation-rate).",
+      "followups": [
+        "Which other factors drive attribute sample size?",
+        "How does the confidence level affect the sample?",
+        "Why does population size matter so little?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00625.mcq-explain-choices": 1,
+    "MCQ-AUD-00625.mcq-concept": 1,
+    "MCQ-AUD-00625.mcq-remember": 1
+  }
+}

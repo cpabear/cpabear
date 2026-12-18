@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01332",
+  "hash": "14916d10baf2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01332.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the materials price variance at use, $9,200 unfavorable. The question asks what the price increase added to the cost of the aluminum used, so the variance must isolate price and apply it to the pounds used.\n\n**Price variance at purchase, $10,000 unfavorable.** This is the variance Panda records: 25,000 pounds bought × ($6.40 - $6.00). It measures what the price increase cost on everything purchased, but 2,000 of those pounds are still in inventory. The controller asked only about the aluminum used in production.\n\n**Price variance at use, $9,000 unfavorable.** This applies the $0.40 increase to the 22,500 pounds allowed for the output. A price variance uses the actual quantity, here the 23,000 pounds used. Every pound used cost $0.40 more, including the 500 pounds above standard.\n\n**Price variance at use, $9,200 unfavorable.** This is the answer: 23,000 × ($6.40 - $6.00) = $9,200. It isolates the supplier's increase on exactly the aluminum that went into production.\n\n**Quantity variance, $3,000 unfavorable.** This is (23,000 - 22,500) × $6.00, the cost of using 500 pounds more than standard. It is priced at standard so the supplier's increase cannot leak into it, which makes it the right measure of production's usage and the wrong answer to a question about price.\n\nThe same logic decides who answers: the price variance belongs to purchasing, or to the standard itself if the increase is market-wide and lasting, while production answers for the $3,000 quantity variance.",
+      "followups": [
+        "Should Panda update its standard price for aluminum?",
+        "Who should answer for the $10,000 price variance?",
+        "Why record the price variance at purchase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01332.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the Analysis skill of working backward from a manager's question to the variance that answers it, here when a supplier raises its price.\n\nThe idea: name the cost driver the question is about, then choose the variance that isolates that driver and holds everything else at standard. A question about the price paid calls for a price variance; a question about how much input the output used calls for a quantity variance.\n\nThe rule: the materials price variance is actual quantity × (actual price - standard price), and the actual quantity can be the quantity purchased or the quantity used. Measured at purchase, it captures the price effect as soon as the material is bought; measured at use, it captures the price effect on what went into production. The quantity variance, (actual quantity used - standard quantity allowed) × standard price, is priced at standard so that price changes stay out of it.\n\nApplied to Panda: the controller wants to know how much the price increase added to the cost of the aluminum used. That is a price question about the pounds used, so the answer is the price variance at use, 23,000 × $0.40 = $9,200 unfavorable. Panda's books show $10,000 at purchase, which includes 2,000 pounds still on hand. The $3,000 quantity variance answers a different question: whether production used too much aluminum.\n\nSee [Case 1: A Supplier Raises Its Price](/bar/business-analysis-historical/mix-yield-and-sales-variances#case-1-a-supplier-raises-its-price).",
+      "followups": [
+        "Which variance shows whether crews worked faster?",
+        "What if Panda had bought only what it used?",
+        "Who answers for a market-wide price increase?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01332.mcq-explain-choices": 1,
+    "MCQ-BAR-01332.mcq-concept": 1
+  }
+}

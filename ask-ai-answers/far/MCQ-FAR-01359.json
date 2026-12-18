@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01359",
+  "hash": "9becec48cf42",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01359.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $310,000. Each measurement is classified in its entirety at the lowest level input that is significant to it, and an investment measured at net asset value (NAV) per share as a practical expedient is outside the hierarchy.\n\n**$250,000.** This counts only the corporate bonds and leaves out the swap, as if anything valued with a model were Level 3. The level depends on the inputs, not the technique. The swap's significant input, the SOFR yield curve, is observable, so it is Level 2.\n\n**$310,000.** This is the answer: the bonds ($250,000), priced from the quoted yields of similar bonds, and the swap ($60,000), valued with an observable yield curve. Both use observable inputs other than a Level 1 price.\n\n**$400,000.** This adds the $90,000 option because most of its inputs are observable. Classification follows the lowest-level input that is significant, not the majority. Grizzly's own volatility estimate is unobservable and significant, so the whole option measurement is Level 3.\n\n**$460,000.** This adds the $150,000 hedge fund interest. An investment measured at NAV per share as a practical expedient is not classified within the hierarchy at all.\n\n| Asset | Level |\n|---|---|\n| Listed common stock, $400,000 | Level 1 |\n| Corporate bonds, $250,000 | Level 2 |\n| Interest rate swap, $60,000 | Level 2 |\n| Private company shares, $300,000 | Level 3 |\n| Option with an internal volatility estimate, $90,000 | Level 3 |\n| Hedge fund interest at NAV, $150,000 | Not classified |",
+      "followups": [
+        "What would make the bonds a Level 1 measurement?",
+        "What if the volatility estimate were not significant?",
+        "Which funds qualify for the NAV practical expedient?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01359.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the fair value hierarchy: how a measurement is classified in Level 1, 2, or 3.\n\nThe idea: not every fair value is equally reliable. A price read off an exchange leaves little room for judgment; a model fed by management's own estimates leaves a lot. The hierarchy ranks measurements by the inputs behind them, so users can see how much judgment is involved.\n\nThe rule: Level 1 inputs are unadjusted quoted prices for identical items in active markets. Level 2 inputs are other observable inputs: quoted prices for similar items, prices in inactive markets, and market data such as yield curves and credit spreads. Level 3 inputs are unobservable. A measurement is classified in its entirety at the lowest level input that is significant to it, and the level depends on the inputs, not the technique. Investments measured at NAV per share as a practical expedient are not classified at all.\n\nApplied here: the listed stock is Level 1. The bonds (yields of similar bonds) and the swap (an observable yield curve) are Level 2: $250,000 + $60,000 = $310,000. The private company shares and the option rely on significant unobservable inputs, so they are Level 3, and the hedge fund interest is outside the hierarchy.\n\nSee [Fair Value Hierarchy](/far/special-topics-and-transactions/fair-value-measurement#fair-value-hierarchy).",
+      "followups": [
+        "Can a discounted cash flow model be Level 2?",
+        "What disclosures does a Level 3 measurement require?",
+        "Is a quoted price in an inactive market Level 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01359.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort by inputs, not technique.** For each asset, find the lowest-level input that is significant.\n2. **Listed stock.** An unadjusted quoted price for the identical item in an active market: Level 1.\n3. **Bonds.** Quoted yields of similar bonds, which are observable: Level 2, $250,000.\n4. **Swap.** A model, but its significant input is the observable SOFR yield curve: Level 2, $60,000.\n5. **Private shares and option.** Each rests on a significant unobservable input: Level 3.\n6. **Hedge fund at NAV.** A practical expedient: not in the hierarchy.\n7. **Add Level 2.** $250,000 + $60,000 = $310,000.\n\nLevel 2 totals $310,000. On the exam, remember that one significant unobservable input drags the whole measurement to Level 3.",
+      "followups": [
+        "What is Grizzly's total Level 3 amount?",
+        "Would an adjusted exchange price still be Level 1?",
+        "How does matrix pricing relate to Level 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01359.mcq-explain-choices": 1,
+    "MCQ-FAR-01359.mcq-concept": 1,
+    "MCQ-FAR-01359.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01311",
+  "hash": "4fcb625fad6d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01311.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $39,000. The Analysis of Net Income (Loss) adds Schedule K's income items, including guaranteed payments, and leaves out tax-exempt interest, so the first correction raises it by $45,000 and the second lowers it by $6,000.\n\n**$0.** This assumes both corrections only move amounts between lines of the same total, which would leave it unchanged. Neither does. The guaranteed payment was not on Schedule K at all, so reporting it adds a new income item, and the tax-exempt interest moves to line 18a, which is outside the total.\n\n**$39,000.** This is the answer: $45,000 - $6,000. Reporting Ben's guaranteed payment on Schedule K, lines 4a and 4c, adds $45,000 to the total. Moving the tax-exempt interest from line 5 to line 18a takes $6,000 out of it.\n\n**$45,000.** This fixes the guaranteed payment but treats the tax-exempt interest as staying inside the total. Line 18a is reported so the partners can adjust their basis, but it is not part of the net income total, because the interest is excluded from income. The draft's total was $6,000 too high, so correcting it lowers the total.\n\n**$51,000.** This adds $6,000 for the tax-exempt interest instead of subtracting it, as though reporting it on line 18a brought new income into the total. It was already counted as taxable interest on line 5, so excluding it reduces the total.\n\nNeither correction changes ordinary business income: the guaranteed payment stays deducted on line 10, and the interest was never on page 1. Both, though, change the total that Schedule M-1 reconciles to, which is why they show up in an M-1 difference.",
+      "followups": [
+        "Why is the guaranteed payment on both page 1 and Schedule K?",
+        "How do the partners treat their share of tax-exempt interest?",
+        "Which corrections leave the Analysis of Net Income unchanged?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01311.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the Analysis of Net Income (Loss) on Form 1065 includes, and so which corrections change it.\n\nThe idea: the analysis is the partnership's total of income less deductions from Schedule K, the figure Schedule M-1 reconciles book income to. It counts every item that is income or a deduction to the partners, whether it sits on page 1 or on Schedule K. It does not count items that are excluded from income, nondeductible expenses, or distributions.\n\nThe rule: guaranteed payments are deducted on page 1, line 10, and reported to the partner on Schedule K, line 4a, so the analysis adds them back as the partner's income. Tax-exempt interest is excluded from income (§103), so it belongs on line 18a, outside the total, although the partners still increase their basis by it.\n\nApplied to Kodiak: the draft deducted Ben's $45,000 guaranteed payment but left it off Schedule K, so the total was $45,000 too low. It also reported $6,000 of tax-exempt interest as taxable interest on line 5, so the total was $6,000 too high. Correcting both raises the total by $45,000 - $6,000 = $39,000, and ordinary business income does not move.\n\nThe Grizzly Partners exercise breaks down a larger Schedule M-1 difference the same way in its [Solution](/reg/taxation-of-entities/reviewing-forms-1120-s-and-1065#solution-1).",
+      "followups": [
+        "Do partner draws deducted on page 1 change the total?",
+        "How is a guaranteed payment allocated among the partners?",
+        "Why doesn't moving a land gain change the total?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01311.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Know what the total includes.** Schedule K income items, including guaranteed payments, less deduction items. Tax-exempt interest, nondeductible expenses, and distributions are outside it.\n2. **Fix the guaranteed payment.** It was deducted on line 10 but missing from Schedule K. Reporting it on lines 4a and 4c adds $45,000.\n3. **Fix the interest.** The $6,000 counted on line 5 moves to line 18a, outside the total, so subtract $6,000.\n4. **Net the changes.** $45,000 - $6,000 = $39,000.\n\nLine 1 increases by $39,000. On the exam, ask of each correction whether it brings an item into the total, takes one out, or only moves it within.",
+      "followups": [
+        "Does either correction change ordinary business income?",
+        "What if the interest had been taxable bank interest?",
+        "How does Schedule M-1 show the tax-exempt interest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01311.mcq-explain-choices": 1,
+    "MCQ-REG-01311.mcq-concept": 1,
+    "MCQ-REG-01311.mcq-steps": 1
+  }
+}

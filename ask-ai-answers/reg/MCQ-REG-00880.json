@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00880",
+  "hash": "f086f75797e5",
+  "answers": [
+    {
+      "id": "MCQ-REG-00880.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,100,000. State A apportions business income with its single sales factor, 20% × $5,000,000 = $1,000,000, and adds the $100,000 of nonbusiness dividends allocated to it as Panda's commercial domicile: $1,000,000 + $100,000 = $1,100,000.\n\n**$1,060,000.** This apportions the nonbusiness income along with the business income: 20% × ($5,000,000 + $100,000 + $200,000) = 20% × $5,300,000 = $1,060,000. Nonbusiness income is allocated to a single state, not apportioned.\n\n**$1,100,000.** This is the answer. Only the sales factor counts, so 20% of the $5,000,000 is apportioned to State A. The dividends go to State A, the commercial domicile, and the rent goes to State B, where the apartment building is located.\n\n**$1,300,000.** This also allocates the $200,000 of rent to State A, the commercial domicile: $1,000,000 + $100,000 + $200,000 = $1,300,000. Rent from real property is allocated to the state where the property is located, State B.\n\n**$1,933,333.** This weights the three factors equally: (50% + 40% + 20%) ÷ 3 × $5,000,000 = $1,833,333, plus the $100,000 of dividends. Under a single sales factor, property and payroll do not count.\n\nThe 50% property factor and 40% payroll factor are there to distract. They show how much State A gives up under a single sales factor: Panda's large in-state presence does not enter the formula.",
+      "followups": [
+        "What if Panda were commercially domiciled in State B?",
+        "Why do states adopt a single sales factor?",
+        "What if State A double-weighted the sales factor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00880.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two parts of the chapter: apportioning business income under a single sales factor, and allocating nonbusiness income under UDITPA.\n\nIn plain English, State A takes two pieces of Panda's income. It takes a formula share of the business income, and under a single sales factor that share is simply the sales ratio. Then it takes all of any nonbusiness income UDITPA assigns to it.\n\n| Piece | Rule | State A amount |\n|---|---|---:|\n| Business income, $5,000,000 | Apportioned by the sales factor alone: 20% | $1,000,000 |\n| Nonbusiness dividends, $100,000 | Allocated to the commercial domicile, State A | 100,000 |\n| Nonbusiness rent, $200,000 | Allocated to the state where the building is located, State B | 0 |\n| State A taxable income | | $1,100,000 |\n\nTwo shortcuts lead to wrong answers. One is averaging property, payroll, and sales when the state uses only sales. The other is sending all nonbusiness income to the commercial domicile, when rent from real property follows the property.\n\nSo State A taxable income is $1,000,000 + $100,000 = $1,100,000. See [Computing state taxable income](/reg/taxation-of-entities/state-and-local-taxation#computing-state-taxable-income).",
+      "followups": [
+        "Would State B apportion the rent with business income?",
+        "How is business income different from nonbusiness income?",
+        "How are sales of goods assigned to State A?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00880.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the income.** Business income $5,000,000; nonbusiness dividends $100,000; nonbusiness rent $200,000.\n2. **Pick the formula.** State A uses a single sales factor, so the percentage is the 20% sales factor. Property and payroll do not count.\n3. **Apportion the business income.** 20% × $5,000,000 = $1,000,000.\n4. **Allocate the dividends.** Nonbusiness dividends go to the commercial domicile, State A: $100,000.\n5. **Allocate the rent.** Rent from real property goes to the state where the property is located, State B: $0 to State A.\n6. **Add.** $1,000,000 + $100,000 = $1,100,000.\n\nThe answer is $1,100,000.\n\nOn the exam, a review question like this one tests two rules at once. Settle the formula first, then route each nonbusiness item on its own.",
+      "followups": [
+        "What if the apartment building were in State A?",
+        "What if Panda's sales factor were 30%?",
+        "What if the dividends were business income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00880.mcq-explain-choices": 1,
+    "MCQ-REG-00880.mcq-concept": 1,
+    "MCQ-REG-00880.mcq-steps": 1
+  }
+}

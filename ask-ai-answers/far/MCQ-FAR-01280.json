@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01280",
+  "hash": "b2a60ab191c0",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01280.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $265,379. Because Panda elected the practical expedient to combine lease and non-lease components, the whole $63,000 it pays each year, including the fixed amount for the lessor's property taxes, is a single lease payment.\n\n**$225,572.** This splits the $63,000 between the space and the maintenance by their standalone prices: $63,000 × $51,000 ÷ $60,000 = $53,550, and $53,550 × 4.212364 = $225,572. That is the right method without the practical expedient. Panda elected it for this class of asset, so it does not separate the maintenance.\n\n**$252,742.** This discounts only the $60,000 and leaves out the $3,000 for the lessor's property taxes. Costs of the lessor such as property taxes are not a separate component; a payment for them is part of the consideration in the contract. Under the expedient, all of it is a lease payment.\n\n**$265,379.** This is the answer: $63,000 × 4.212364 = $265,378.93, or $265,379.\n\n**$281,302.** This uses the annuity due factor: $63,000 × 4.465106. That factor is for payments at the start of each period. Panda pays at the end of each year, so the ordinary annuity factor applies.\n\n| Payment | Without the expedient | With the expedient |\n|---|---|---|\n| Space and maintenance, $60,000 | Split by standalone prices | All a lease payment |\n| Property taxes, $3,000 | Split with the rest | All a lease payment |",
+      "followups": [
+        "How would Panda account for the maintenance without the expedient?",
+        "Can Panda elect the expedient for one lease only?",
+        "Does combining the components change the right-of-use asset too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01280.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a lessee handles a contract that mixes a lease with services. Paying a landlord for space and for maintenance is buying two things: the right to use the space (a lease component) and a service (a non-lease component). The lessor's own costs, such as property taxes and insurance, are neither. They are not separate components, so payments for them are simply part of the consideration.\n\nThe rule: the general approach is to separate each lease component and allocate the consideration by relative standalone prices. As a practical expedient, a lessee may elect, by class of underlying asset, to combine lease and non-lease components into a single lease component. Then everything it pays under the contract counts as a lease payment.\n\nApplied to Panda: it elected the expedient, so the $60,000 for space and maintenance and the fixed $3,000 for property taxes are all lease payments, $63,000 a year. The payments come at year-end, so the lease liability is $63,000 × 4.212364 = $265,379. Without the expedient, Panda would have allocated only $53,550 of each payment to the lease and expensed the rest as the maintenance was received.\n\nThe chapter covers this in [Lease and Non-Lease Components](/far/special-topics-and-transactions/lease-accounting#lease-and-non-lease-components).",
+      "followups": [
+        "Is insurance paid to the lessor treated like property taxes?",
+        "What would the right-of-use asset be at commencement?",
+        "Is the expedient elected lease by lease or by class?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01280.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide what counts as a lease payment.** Panda elected the practical expedient, so the space and the maintenance are one lease component. The lessor's property taxes are not a separate component, so the $3,000 is part of the payment too: $60,000 + $3,000 = $63,000 a year.\n2. **Pick the factor.** Payments come at the end of each year, so use the ordinary annuity factor, 4.212364.\n3. **Discount.** $63,000 × 4.212364 = $265,378.93.\n4. **Round.** The lease liability is $265,379.\n\nThe standalone prices of $51,000 and $9,000 would matter only without the expedient. On the exam, check first whether the expedient was elected, then check the payment timing before choosing a factor.",
+      "followups": [
+        "What would the liability be without the expedient?",
+        "What is Panda's Year 1 interest on this liability?",
+        "How would payments at the start of each year change this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01280.mcq-explain-choices": 1,
+    "MCQ-FAR-01280.mcq-concept": 1,
+    "MCQ-FAR-01280.mcq-steps": 1
+  }
+}

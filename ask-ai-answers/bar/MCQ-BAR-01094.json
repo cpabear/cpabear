@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01094",
+  "hash": "788d73fe68ee",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01094.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $280,000. Committed fund balance must come down by the $250,000 spent, and nonspendable by the $30,000 drop in supplies, and both amounts move back to unassigned: $250,000 + $30,000 = $280,000.\n\n**$30,000.** This adjusts only the inventory, $80,000 - $50,000 = $30,000, and leaves committed fund balance at $600,000. The $250,000 spent on the design was closed to unassigned fund balance with the other expenditures, and that money is no longer committed, so committed must come down to $600,000 - $250,000 = $350,000.\n\n**$220,000.** This gets the direction of the inventory adjustment backward. It treats the drop in supplies as an increase in nonspendable, debiting unassigned $30,000, so the net credit is $250,000 - $30,000 = $220,000. Less inventory on hand means less nonspendable fund balance, so the $30,000 moves back to unassigned.\n\n**$250,000.** This adjusts only the committed balance. Nonspendable fund balance is a balance too, and it must also come down from $80,000 to the $50,000 of supplies on hand.\n\n**$280,000.** This is the answer. The entry:\n\n```journal\nDec 31, Year 2\nDr. Fund Balance (Committed)[e] 250,000\nDr. Fund Balance (Nonspendable)[e] 30,000\nCr. Fund Balance (Unassigned)[e] 280,000\n```\n\nTotal fund balance does not change; only its mix does.",
+      "followups": [
+        "Why were the design costs closed to unassigned first?",
+        "What if supplies had risen to $95,000?",
+        "Why does less inventory free up unassigned fund balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01094.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how classifications are brought up to date at year-end when the year's activity is closed to unassigned fund balance.\n\nThe idea: each classification is a balance, not a flow. At year-end, each must equal the amount that meets its definition on that date. Because Polar closes all its revenues and expenditures to unassigned, spending committed money first reduces unassigned, even though the money came from the committed pot. The year-end entry corrects that by moving the amount spent out of committed and back to unassigned. Inventory works the same way: nonspendable must match the supplies on hand.\n\nThe rule: a year-end reclassification moves only the difference between what each account already holds and what it should hold.\n\n| Classification | Beginning | Should be at December 31 | Change |\n|---|--:|--:|--:|\n| Committed | $600,000 | $600,000 - $250,000 = $350,000 | Down $250,000 |\n| Nonspendable | 80,000 | 50,000 | Down 30,000 |\n| Unassigned (from the adjustments) | | | Up $280,000 |\n\nBoth decreases are debits, and the matching credit goes to unassigned:\n\n```journal\nDec 31, Year 2\nDr. Fund Balance (Committed)[e] 250,000\nDr. Fund Balance (Nonspendable)[e] 30,000\nCr. Fund Balance (Unassigned)[e] 280,000\n```\n\nThe net credit to Fund Balance (Unassigned) is $280,000. See [Adjusting Classifications at Year-End](/bar/governmental-transactions-and-items/fund-balances-and-components#adjusting-classifications-at-year-end).",
+      "followups": [
+        "What entry would an increase in supplies require?",
+        "Does this entry change total fund balance?",
+        "How would the answer change if the board rescinded the rest?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01094.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the committed adjustment.** The $250,000 spent on the design was closed to unassigned, so committed must fall from $600,000 to $600,000 - $250,000 = $350,000. Debit Fund Balance (Committed) $250,000.\n2. **Find the nonspendable adjustment.** Supplies fell from $80,000 to $50,000, so nonspendable must fall by $80,000 - $50,000 = $30,000. Debit Fund Balance (Nonspendable) $30,000.\n3. **Check for other changes.** The board took no other action, so nothing else moves.\n4. **Net the credit to unassigned.** Both debits are balanced by a credit to Fund Balance (Unassigned): $250,000 + $30,000 = $280,000.\n\nThe answer is $280,000.\n\nOn the exam, set each classification's direction first: a balance that falls is debited and its amount goes to unassigned; a balance that rises is credited and its amount comes from unassigned.",
+      "followups": [
+        "What if the county spent only $100,000 on the design?",
+        "How would a $20,000 rise in supplies change the credit?",
+        "What is Polar's committed fund balance at December 31, Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01094.mcq-explain-choices": 1,
+    "MCQ-BAR-01094.mcq-concept": 1,
+    "MCQ-BAR-01094.mcq-steps": 1
+  }
+}

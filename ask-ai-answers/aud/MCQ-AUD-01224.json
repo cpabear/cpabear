@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01224",
+  "hash": "c58d3f9947f3",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01224.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is cash management. Comparing the dates Polar drew down federal funds with the dates it paid the related costs tests whether it minimizes the time it holds federal cash, which is the cash management requirement.\n\n**Allowable costs/cost principles.** This requirement asks whether the costs charged meet the federal cost principles: reasonable, allocable, and consistently treated. The procedure here does not look at what the costs were, only at when the cash came in compared with when it went out.\n\n**Cash management.** This is the answer. Federal funds should be drawn down in a way that minimizes the time federal cash is held. Holding the cash for several weeks before paying is the kind of noncompliance this procedure is designed to find, and the auditor evaluates it and, if it is material to the program, reports it.\n\n**Period of performance.** This requirement asks whether costs were incurred within the authorized period. It is tested by comparing the dates costs were incurred with the award's start and end dates, not with drawdown dates. Both procedures involve dates, which is what makes this choice tempting.\n\n**Reporting.** Reporting is tested by agreeing required financial and performance reports to the accounting records and checking that they were filed on time. Nothing in this procedure involves a report.",
+      "followups": [
+        "How many types of compliance requirements does the Supplement list?",
+        "Which requirement covers costs charged after the grant ended?",
+        "What happens if a program is not in the Supplement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01224.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the types of compliance requirements in the OMB Compliance Supplement and how a procedure maps to one of them. For each major program, the auditor tests compliance with the requirements that could have a direct and material effect on the program. The Supplement, updated each year, groups them into 12 types, and each audit procedure is aimed at one.\n\nFour types are easy to mix up, because their tests all work from the accounting records:\n\n| Requirement | What it covers | Typical test |\n|---|---|---|\n| Allowable costs/cost principles | Costs charged meet federal cost principles (reasonable, allocable, consistently treated) | Examine charged costs against the cost principles |\n| Cash management | Federal funds are drawn down in a way that minimizes the time federal cash is held | Compare drawdown dates with payment dates |\n| Period of performance | Costs are incurred within the authorized period | Compare the dates costs were incurred with the award's start and end dates |\n| Reporting | Required financial and performance reports are accurate and timely | Agree reports to the records and check filing dates |\n\nThe auditor's procedure compares when Polar received federal cash with when it paid the related costs, and finds that Polar often held the cash for several weeks. That is a question about how long federal cash sat unspent, so it tests cash management. What the auditor found is noncompliance to evaluate and, if it is material to the program, report. See [Compliance Requirements and the Compliance Supplement](/aud/attestation-and-review-engagements/uniform-guidance-for-single-audits#compliance-requirements-and-the-compliance-supplement).",
+      "followups": [
+        "Does every compliance requirement apply to every program?",
+        "How would the auditor test the eligibility requirement?",
+        "What does \"direct and material\" mean for a requirement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01224.mcq-explain-choices": 1,
+    "MCQ-AUD-01224.mcq-concept": 1,
+    "MCQ-AUD-01224.mcq-remember": 1
+  }
+}

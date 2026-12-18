@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00345",
+  "hash": "d24ecc979782",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00345.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $544,000. Kim's basis starts at her $400,000 cost and rises by the income allocated to her shares for the days she owned them, beginning the day after the purchase.\n\n**$400,000.** This stops at cost. The income allocated to Kim's shares for the rest of 2026 is taxed to her, so it increases her basis.\n\n**$544,000.** This is the answer. Polar earns $1,460,000 / 365 = $4,000 a day, and 250 of 1,000 shares carry a quarter of it, $1,000 a day. The seller owns the shares through August 9, so Kim's period runs from August 10 through December 31, 365 - 221 = 144 days. Her basis is $400,000 + $1,000 × 144 = $544,000.\n\n**$545,000.** This gives Kim the day of the purchase, 145 days. The seller is treated as owning the shares on the day of the sale, so Kim's period starts on August 10.\n\n**$765,000.** This allocates a full year of income to Kim's shares: $400,000 + $1,000 × 365. The income for the 221 days through August 9, $221,000, belongs to the seller and adjusts the seller's basis before the sale.\n\nPolar makes no distributions after August 9, so nothing reduces Kim's basis for 2026.",
+      "followups": [
+        "What if Polar had distributed cash to Kim in December?",
+        "How would closing the books change Kim's basis?",
+        "What income does the seller report for these shares?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00345.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the buyer's side of a mid-year sale of S corporation stock.\n\nA buyer starts with cost, like any purchaser. From then on, the buyer is a shareholder, so the items allocated to the shares for the days the buyer owns them adjust that basis in the usual way, and the buyer reports them from a K-1 for the year.\n\nThe rules:\n\n- Items are allocated per share, per day, unless the books are closed.\n- The seller is treated as owning the stock on the day of the sale, so the buyer's days begin **the day after** the sale.\n- The buyer's items adjust basis in the usual order: income up, then distributions, nondeductible expenses, and losses down.\n\n| Kim | Amount |\n|---|---:|\n| Cost of 250 shares | $400,000 |\n| Polar's income per day ($1,460,000 / 365) | $4,000 |\n| Kim's share per day (250 of 1,000 shares) | $1,000 |\n| Days owned (August 10 through December 31) | 144 |\n| Income allocated to Kim ($1,000 × 144) | $144,000 |\n| Basis at December 31, 2026 | $544,000 |\n\nKim's basis reflects only her own days; the income for days 1 through 221 belongs to the seller. The answer is $544,000. See [The Seller's and the Buyer's Basis](/tcp/entity-tax-compliance/s-corporations#the-sellers-and-the-buyers-basis).",
+      "followups": [
+        "Does Kim take over the seller's suspended losses?",
+        "What if the books had been closed on August 9?",
+        "How is the seller's basis adjusted before the sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00345.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with Kim's cost.** $400,000.\n2. **Find the daily income.** $1,460,000 / 365 = $4,000 a day.\n3. **Find the share for Kim's 250 shares.** 250 / 1,000 = 25%: $4,000 × 25% = $1,000 a day.\n4. **Count Kim's days.** The seller owns the shares through the sale date, August 9, the 221st day. Kim's days: 365 - 221 = 144.\n5. **Compute her income.** $1,000 × 144 = $144,000.\n6. **Adjust her basis.** No distributions after August 9: $400,000 + $144,000 = $544,000.\n\nAnswer: $544,000.\n\nFor a buyer, subtract the sale date's day number from 365; for a seller, use the day number itself. The sale day always goes to the seller.",
+      "followups": [
+        "What if Kim had bought her shares on the 300th day?",
+        "Would a December distribution to Kim reduce her basis?",
+        "What if Polar had a $365,000 loss for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00345.mcq-explain-choices": 1,
+    "MCQ-TCP-00345.mcq-concept": 1,
+    "MCQ-TCP-00345.mcq-steps": 1
+  }
+}

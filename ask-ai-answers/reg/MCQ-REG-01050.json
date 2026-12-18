@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01050",
+  "hash": "5b89579dd7cc",
+  "answers": [
+    {
+      "id": "MCQ-REG-01050.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 83.3%; 27.5 years. A building is residential rental property only if 80% or more of its gross rental income comes from dwelling units, and the fair rental value of a unit the owner lives in counts as rent from a dwelling unit.\n\n**41.7%; 39 years.** This puts the $50,000 rental value of Rosa's apartment in the total but not in the dwelling-unit rent: $50,000 ÷ $120,000. Her apartment is a dwelling unit, so its rental value belongs on both sides of the fraction.\n\n**66.7%; 39 years.** This measures floor space: two of the three equal floors are apartments. The test looks only at gross rental income for the year, so floor space does not matter.\n\n**71.4%; 39 years.** This leaves Rosa's own apartment out entirely: $50,000 ÷ ($20,000 + $50,000). The rule adds the fair rental value of the part the owner occupies, and that lifts the share above 80%.\n\n**83.3%; 27.5 years.** Dwelling-unit rent is the tenant's $50,000 plus the $50,000 rental value of Rosa's apartment, or $100,000, out of total gross rental income of $120,000. That is 83.3%, at least 80%, so the whole building is residential rental property, and the rented parts, the bakery's floor included, are depreciated over 27.5 years.\n\n| Source | Rent | From a dwelling unit? |\n|---|---:|---|\n| Bakery | $20,000 | No |\n| Second-floor apartment | $50,000 | Yes |\n| Rosa's apartment (fair rental value) | $50,000 | Yes |\n| Total | $120,000 | $100,000 from dwelling units |\n\nThe part Rosa lives in is personal-use property, so it is not depreciated, and the $300,000 of land never is.",
+      "followups": [
+        "What if the bakery paid $30,000 instead?",
+        "Would a motel pass the 80% test?",
+        "Why does floor space not matter for the test?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01050.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how MACRS classifies a building that mixes homes and a business. MACRS does not split such a building between two classes. It puts the whole building in one class, based on where the rent comes from.\n\nThe rule: a building is residential rental property, depreciated over 27.5 years, only if 80% or more of its gross rental income for the year is rent from dwelling units, meaning houses or apartments that provide living accommodations. Otherwise the whole building is nonresidential real property, depreciated over 39 years. Two details decide this question:\n\n- The test uses rent, not floor space.\n- If the owner lives in part of the building, the fair rental value of that part counts as rent from a dwelling unit.\n\nApplied to Rosa: the bakery pays $20,000, the tenant pays $50,000, and Rosa's own apartment has a fair rental value of $50,000. Gross rental income is $120,000, and $100,000 of it comes from the two apartments, or 83.3%. The building is residential rental property, so the rented parts, including the bakery's floor, use 27.5 years. Without the rental value of Rosa's apartment, the share would be only 71.4%, and the whole building would be 39-year property. The part she lives in is for her personal use and is not depreciated.\n\nThe chapter's section [Residential or Nonresidential: The 80% Test](/reg/property-transactions/cost-recovery-depreciation-and-amortization#residential-or-nonresidential-the-80-test) works an example with a restaurant below apartments.",
+      "followups": [
+        "How is a building with offices above shops classified?",
+        "What recovery period applies to a motel?",
+        "What method does residential rental property use?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01050.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each source of rent.** Bakery $20,000; second-floor apartment $50,000; Rosa's apartment at its fair rental value, $50,000.\n2. **Total the gross rental income.** $20,000 + $50,000 + $50,000 = $120,000.\n3. **Total the rent from dwelling units.** Both apartments are dwelling units, including the one Rosa lives in: $50,000 + $50,000 = $100,000.\n4. **Compute the share.** $100,000 ÷ $120,000 = 83.3%.\n5. **Compare it with 80%.** 83.3% is at least 80%, so the whole building is residential rental property.\n6. **Assign the recovery period.** Residential rental property is 27.5-year property, so the rented parts, the bakery's floor included, use 27.5 years. The floor space, the price, and the land play no part.\n\nThe answer is 83.3%; 27.5 years. On the exam, add the owner's fair rental value to both the dwelling-unit rent and the total before you compare with 80%.",
+      "followups": [
+        "What if Rosa moved out and left her apartment empty?",
+        "What convention applies to the building in its first year?",
+        "Would 80% exactly be enough to pass?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01050.mcq-explain-choices": 1,
+    "MCQ-REG-01050.mcq-concept": 1,
+    "MCQ-REG-01050.mcq-steps": 1
+  }
+}

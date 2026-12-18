@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01690",
+  "hash": "8b77b98574cd",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01690.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is no unqualified opinion, and ordinarily a disclaimer or withdrawal. Under AS 2805, a refusal to furnish written representations is a scope limitation that precludes an unqualified opinion and is ordinarily sufficient to cause the auditor to disclaim an opinion or withdraw.\n\n**No effect, since the procedures found nothing.** The auditor's subsequent events procedures and management's representation are different evidence, and the auditor needs both. Clean results do not cure the refusal, because the auditor cannot know what management is aware of but declined to state. The refusal is a limitation on the scope of the audit.\n\n**An adverse opinion.** An adverse opinion responds to misstatements that are material and pervasive. Nothing here shows a misstatement. A refusal limits the evidence the auditor has, which is a scope matter: it leads to a disclaimer or withdrawal, or sometimes a qualified opinion.\n\n**No unqualified opinion, and ordinarily a disclaimer or withdrawal.** This is the answer: it is the result AS 2805 describes. The auditor also discusses the refusal with management and reconsiders management's integrity and its reliance on the other representations.\n\n**A qualified opinion at most.** AS 2805 does allow a qualified opinion when, given the representation and the circumstances of the refusal, the auditor concludes one is appropriate. But that is the exception. The ordinary result is a disclaimer or withdrawal, so a qualified opinion is not a ceiling.\n\nThe $75,000,000 of total assets is background and does not affect the answer. For a nonissuer, AU-C 580 reaches a similar place: refusing a representation other than those about management's responsibilities may lead to a qualified opinion or a disclaimer.",
+      "followups": [
+        "What if Polar refused the responsibility representations instead?",
+        "How does AU-C 580 treat this refusal for a nonissuer?",
+        "What does the auditor discuss with management after a refusal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01690.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what happens when an issuer's management refuses a requested representation.\n\nThe idea: written representations are not sufficient on their own, but they are necessary. When management will not put something in writing, the auditor has lost evidence it needs and has reason to question management's candor. That combination rules out a clean opinion and usually any opinion at all.\n\nThe rule: when management does not provide a requested representation, the auditor discusses the matter with management, reevaluates management's integrity and the reliability of other representations and evidence, and determines the effect on the opinion. Under AS 2805, a refusal is a scope limitation that precludes an unqualified opinion and is ordinarily sufficient to cause the auditor to disclaim an opinion or withdraw, although, depending on the representation and the circumstances, the auditor may conclude that a qualified opinion is appropriate. For nonissuers, AU-C 580 requires a disclaimer or withdrawal when management refuses the representations about its responsibilities, and leaves other refusals to the auditor's judgment, with a qualified opinion or a disclaimer as the possible results.\n\nApplied to Polar: management refused the subsequent events representation. The auditor's own procedures found nothing, but that does not replace the representation. So the auditor cannot give an unqualified opinion, and ordinarily disclaims or withdraws.\n\nSee [Refusal to Provide Representations](/aud/completing-the-audit-and-reporting/written-representations#refusal-to-provide-representations).",
+      "followups": [
+        "When might a qualified opinion be appropriate instead?",
+        "Does a refusal in an integrated audit work differently?",
+        "Why do responsibility representations call for a disclaimer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01690.mcq-explain-choices": 1,
+    "MCQ-AUD-01690.mcq-concept": 1
+  }
+}

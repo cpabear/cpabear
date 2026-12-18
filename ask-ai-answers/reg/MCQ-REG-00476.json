@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00476",
+  "hash": "11c8ebd40ac4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00476.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $37,500. The mortgage is acquisition debt incurred after December 15, 2017, so interest is deductible on only $750,000 of the $1,200,000 average balance: $60,000 × 750/1,200 = $37,500. The home equity loan interest is personal interest.\n\n**$37,500.** This is the answer. Ben and Carla's acquisition debt exceeds the limit, so only a proportionate share of the interest is deductible: $750,000 ÷ $1,200,000 = 62.5%, and $60,000 × 62.5% = $37,500.\n\n**$40,500.** This adds the $3,000 of home equity loan interest: $37,500 + $3,000. The loan is secured by the home, but its proceeds bought a car. A home equity loan produces qualified residence interest only when its proceeds buy, build, or substantially improve the home that secures it. Nor does the interest qualify for the car loan interest deduction, which requires a loan secured by a first lien on the vehicle.\n\n**$50,000.** This uses the older $1,000,000 limit: $60,000 × 1,000/1,200 = $50,000. That limit applies only to acquisition debt incurred on or before December 15, 2017. Ben and Carla borrowed in 2022.\n\n**$60,000.** This deducts all of the mortgage interest, as if the whole balance were within the limit. Interest is deductible on no more than $750,000 of acquisition debt incurred after December 15, 2017.",
+      "followups": [
+        "What if they had bought the home in 2016?",
+        "What if the home equity loan paid for a new kitchen?",
+        "How is the limit set on separate returns?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00476.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the limit on qualified residence interest. Interest on personal borrowing is generally not deductible, but the Code makes an exception for debt that buys a home. The exception is capped, and it covers only debt that buys or improves the home securing it.\n\nThe rule has two parts:\n\n- **What qualifies.** Acquisition indebtedness: debt secured by a qualified residence (the main home and one other home) and incurred to buy, build, or substantially improve that residence. A home equity loan qualifies only if its proceeds are used that way.\n- **How much.** Interest on up to $750,000 of acquisition debt ($375,000 MFS) incurred after December 15, 2017. Debt incurred on or before that date keeps the $1,000,000 limit. When the debt exceeds the limit, the deductible interest is interest × ($750,000 ÷ average balance of the debt).\n\n| Debt | Acquisition debt? | Deductible interest |\n|---|---|---:|\n| 2022 mortgage, $1,200,000 average balance | Yes, but over the limit | $60,000 × 750/1,200 = $37,500 |\n| $50,000 home equity loan used for a car | No | $0 |\n\nBeing secured by the home is not enough for the home equity loan: its proceeds bought a car, so its $3,000 is nondeductible personal interest. That leaves $37,500. See [Qualified Residence Interest](/reg/taxation-of-individuals/adjustments-and-deductions#qualified-residence-interest).",
+      "followups": [
+        "How are points on the mortgage deducted?",
+        "Are mortgage insurance premiums deductible as interest?",
+        "What makes a car loan eligible for its own deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00476.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify each debt.** The 2022 mortgage bought the main home and is secured by it: acquisition debt. The home equity loan bought a car: not acquisition debt, so its $3,000 of interest is personal interest and drops out.\n2. **Find the limit.** The mortgage was incurred after December 15, 2017, so the limit is $750,000 of debt.\n3. **Compare the balance with the limit.** The average balance of $1,200,000 exceeds $750,000, so only part of the interest is deductible.\n4. **Compute the deductible fraction.** $750,000 ÷ $1,200,000 = 62.5%.\n5. **Apply it to the interest.** $60,000 × 62.5% = $37,500.\n\nThe answer is $37,500. On the exam, check the date the debt was incurred before choosing between the $750,000 and $1,000,000 limits, and put the average balance of the debt in the fraction.",
+      "followups": [
+        "What if the average balance were $900,000?",
+        "Would interest on a vacation home mortgage count too?",
+        "What would the limit be if they filed separately?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00476.mcq-explain-choices": 1,
+    "MCQ-REG-00476.mcq-concept": 1,
+    "MCQ-REG-00476.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00995",
+  "hash": "6974e3234fdc",
+  "answers": [
+    {
+      "id": "MCQ-REG-00995.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $40,000. Under RUPA, when the partnership agreement is silent, partners share profits equally, whatever each contributed, and a partner gets no salary for working in the business.\n\n**$20,000.** This divides the profit in proportion to capital. Ava contributed $20,000 of the $120,000 total, or one-sixth, and one-sixth of $120,000 is $20,000. Capital sets the sharing ratio only if the partners agree to it. A limited partnership's default does follow contributions, which is why this mistake is common, but Grizzly is a general partnership.\n\n**$40,000.** This is the answer. With no agreement on salaries or profit sharing, Ava gets no salary and one-third of the profit: $120,000 ÷ 3 = $40,000.\n\n**$60,000.** This pays Ava the $30,000 salary she asked for and then splits the remaining $90,000 three ways: $30,000 + $30,000 = $60,000. The mistake is the salary. Under RUPA, a partner is not paid for working in the business, except for winding it up, unless the partners agree otherwise. Working full time does not change that.\n\n**$70,000.** This makes two errors: it gives Ava a $30,000 salary and then a full one-third of the $120,000 ($40,000), as if paying the salary did not reduce the profit to be divided. Even if a salary were owed, the arithmetic could not work that way, and here no salary is owed at all.\n\nAva's extra work is a reason for the partners to agree on a salary in their partnership agreement, not a basis for one under the default rules.",
+      "followups": [
+        "What if the agreement set a 20%, 50%, 30% profit ratio?",
+        "How would losses be shared under these same facts?",
+        "When can a general partner be paid for services?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00995.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests RUPA's default rules for dividing a general partnership's profit. The idea is that partners are co-owners, not employees. Unless they agree otherwise, the law treats them as equals: one share of profit each, and no paycheck for working in their own business.\n\nThe rules:\n\n- **Profits and losses** are shared equally, regardless of the capital each partner contributed. If the agreement sets a profit ratio but is silent on losses, losses follow the profit ratio.\n- **Compensation:** a partner receives no salary, except for winding up the business.\n- The agreement can change both, and most real agreements do.\n\nGrizzly's agreement says nothing about salaries or profit sharing, so both defaults apply. Ava's $20,000 contribution, smaller than Ben's and Cal's, does not shrink her share, and her full-time work does not earn her a salary. The $120,000 profit is split three ways, $40,000 each.\n\nTwo neighboring rules explain the distractors. A limited partnership's default under RULPA follows contributions, which would give Ava one-sixth; and a salary, if the partners had agreed to one, would come off the top before the rest is divided. Neither applies to Grizzly.\n\nSee [Formation and Operation](/reg/business-law/business-structures#formation-and-operation) for the full table of RUPA's default rules.",
+      "followups": [
+        "Can Ava get paid for winding up the business?",
+        "Does a new partner share profits equally by default?",
+        "What if the agreement covered profits but not losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00995.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the agreement.** It says nothing about salaries or profit sharing, so RUPA's default rules apply.\n2. **Apply the salary rule.** A partner gets no salary except for winding up the business. Ava's $30,000 request is not owed, so her salary is $0.\n3. **Apply the profit-sharing rule.** Profits are shared equally, regardless of capital. Grizzly has three partners, so each gets one-third.\n4. **Compute Ava's share.** $120,000 ÷ 3 = $40,000.\n5. **Set aside the unused facts.** The capital contributions ($20,000, $60,000, and $40,000) and the hours each partner works do not affect the default.\n\nAva is entitled to $40,000. On the exam, check the agreement for each item (salary, profit ratio, loss ratio) and apply the default only where it is silent.",
+      "followups": [
+        "How would an agreed $30,000 salary change Ava's share?",
+        "What if Grizzly had a $60,000 loss instead?",
+        "Could a majority of partners vote to pay Ava a salary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00995.mcq-explain-choices": 1,
+    "MCQ-REG-00995.mcq-concept": 1,
+    "MCQ-REG-00995.mcq-steps": 1
+  }
+}

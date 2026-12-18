@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00304",
+  "hash": "835140869787",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00304.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the owner reviews the bank statements and approves all payments. When an entity is too small to separate duties, it relies on compensating controls, and the usual one is an owner or manager who is independent of the bookkeeping, reviews the bank activity, and approves disbursements.\n\n**The owner reviews the bank statements and approves all payments.** This is the answer. The owner is a second person outside the bookkeeping. Reviewing the bank statements can reveal missing deposits or unusual items, and approving every payment stops improper disbursements before they go out.\n\n**The bookkeeper reconciles the bank account weekly instead of monthly.** More frequent reconciliations by the same person add no independent check. A bookkeeper who diverted a receipt could hide it in a weekly reconciliation as easily as in a monthly one.\n\n**The bookkeeper signs the company's code of conduct every year.** A signed code supports the control environment, but it gives no one a way to detect a theft the bookkeeper has concealed.\n\n**The external auditor counts the cash on hand at year-end.** The external auditor is not part of Honey's internal control. And a year-end count shows only the cash on hand that day; it does not reveal receipts diverted during the year.\n\nThe problem is that one person has custody of the receipts and also keeps the records, so the fix has to bring in someone else.",
+      "followups": [
+        "Why does the owner count as independent of the bookkeeping?",
+        "Which of the bookkeeper's duties are incompatible?",
+        "Which duties should be split if Honey hires a second person?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00304.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests compensating controls: what a small entity does when it cannot separate incompatible duties.\n\nSegregation of duties separates authorization, recordkeeping, and custody of assets so that no one person can both commit and conceal an error or fraud. A small company may not have enough people to do that. Honey's bookkeeper receives and deposits the checks (custody), records cash receipts (recordkeeping), and reconciles the bank account, which is supposed to be the check on both. A diverted check could be hidden in the records, and the reconciliation would not reveal it, because the person reconciling is the person who hid it.\n\nWhen duties cannot be separated, the entity relies on compensating controls. The chapter's example is an owner who reviews every bank statement and approves every disbursement. What makes it work is independence: the owner is not part of the bookkeeping, so the review is a genuine second look, and the owner's approval stands between the bookkeeper and any payment going out.\n\nMeasured against that, the other choices fall short. A weekly reconciliation is still the bookkeeper checking the bookkeeper. A code of conduct sets expectations but detects nothing. And the external auditor's year-end count is not one of Honey's controls and covers a single day.\n\nSo the best compensating control is the owner's review of the bank statements and approval of all payments. See [Segregation of Duties](/aud/internal-control/coso-framework#segregation-of-duties).",
+      "followups": [
+        "Why is the bookkeeper's own reconciliation weak here?",
+        "Which three functions does segregation of duties separate?",
+        "Is a code of conduct part of the control environment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00304.mcq-explain-choices": 1,
+    "MCQ-AUD-00304.mcq-concept": 1,
+    "MCQ-AUD-00304.mcq-remember": 1
+  }
+}

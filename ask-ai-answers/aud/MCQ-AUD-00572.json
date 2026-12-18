@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00572",
+  "hash": "fd243f645abc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00572.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to seek evidence about the reason, then perform alternative procedures. A request not to confirm a balance is not a scope limitation in itself. AU-C 505 requires the auditor to ask why, seek evidence that the reason is valid and reasonable, evaluate the implications for the assessed risks of material misstatement (including fraud) and for the other planned procedures, and perform alternative procedures.\n\n**A qualified opinion because of the scope limitation.** This jumps to the end. A refusal leads to a scope limitation only if alternative procedures cannot provide sufficient appropriate evidence, and the auditor has not tried them yet. Even an unreasonable refusal does not by itself limit the scope of the audit when alternative procedures succeed.\n\n**Seek evidence about the reason, then alternative procedures.** This is the answer. A lawsuit over the very invoices that make up the balance, with counsel asking that all contact with Kodiak go through lawyers, is a common, reasonable reason, and the auditor can corroborate it, for example by inspecting the court filings. It then weighs what the refusal means for the risks it assessed and gathers evidence about the receivable another way, such as from the contracts and shipping documents behind the disputed invoices. Because Grizzly is suing Kodiak over the balance, there is also a valuation question, which the auditor addresses through the legal letter and an evaluation of collectibility.\n\n**Send the request anyway.** Controlling the confirmation process means the auditor selects the items and sends and receives the requests itself, so management cannot intercept or alter them. It does not mean overriding management's request without evaluating it.\n\n**Withdraw from the engagement.** Withdrawal is far too severe for a refusal with a plausible reason the auditor can verify. The auditor evaluates the reason and seeks other evidence first.",
+      "followups": [
+        "What if the court filings did not support management's reason?",
+        "Which alternative procedures work for a disputed receivable?",
+        "When does the auditor tell those charged with governance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00572.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor responds when management asks it not to confirm a balance.\n\nThe idea is that a refusal is something to evaluate, not an automatic limit on the audit. Management may have a good reason, or it may be hiding something, so the auditor finds out which and still gets the evidence another way.\n\nUnder AU-C 505, the auditor must:\n\n1. **Ask why**, and seek evidence about whether the reason is valid and reasonable.\n2. **Evaluate the implications** for the assessed risk of material misstatement, including the risk of fraud, and for the other procedures planned.\n3. **Perform alternative procedures** to obtain relevant and reliable evidence.\n\nWhat follows depends on two separate questions, whether the reason holds up and whether the alternative procedures work:\n\n| Situation | Result |\n|---|---|\n| Reasonable refusal, alternative procedures succeed | The audit goes on with the alternative evidence |\n| Unreasonable refusal, alternative procedures succeed | Communicate with those charged with governance; not a scope limitation by itself |\n| Alternative procedures fail | Communicate with those charged with governance; usually a scope limitation, leading to a qualified opinion or a disclaimer |\n\nApplied to Grizzly, a lawsuit over the invoices in the Kodiak balance, with counsel asking that all contact go through lawyers, is a common, reasonable reason that court filings can corroborate. So the auditor verifies it, weighs the risk, and turns to alternative procedures. The lawsuit also raises a valuation question, handled through the legal letter and an evaluation of collectibility. See [When Management Refuses to Allow a Confirmation](/aud/audit-evidence-and-procedures/external-confirmations#when-management-refuses-to-allow-a-confirmation).",
+      "followups": [
+        "Why is fraud risk part of evaluating the refusal?",
+        "Does the PCAOB treat a refusal the same way?",
+        "Can the client mail confirmation requests for the auditor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00572.mcq-explain-choices": 2,
+    "MCQ-AUD-00572.mcq-concept": 2,
+    "MCQ-AUD-00572.mcq-remember": 2
+  }
+}

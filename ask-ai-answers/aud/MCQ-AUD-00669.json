@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00669",
+  "hash": "feb7bd247dd1",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00669.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Polar's audited financial statements and the report on them. Bear's share of earnings is 30% of Polar's net income, so the evidence for it has to come from Polar's financial statements. The auditor reads Polar's audited statements and the other firm's report and decides whether they are satisfactory for this purpose.\n\n**Polar's audited financial statements and the report on them.** This is the answer. The statements give Polar's Year 1 net income, and the unmodified opinion from another firm supports it. Because Polar has the same year-end as Bear, there is no gap between the two year-ends to evaluate.\n\n**The quoted market price of Polar's shares.** A market price is evidence of fair value. Under the equity method, Bear adjusts the investment for its share of Polar's earnings, and the share price does not measure what Polar earned. The fact that Polar's shares trade on an exchange is there to distract.\n\n**A confirmation from Polar of the shares Bear owns.** Confirming the shares supports existence and the 30% ownership, which Bear needs to apply the equity method. But it says nothing about how much Polar earned.\n\n**A written representation from Bear's management.** A representation from the investor's own management is internal evidence about someone else's results. It cannot replace evidence from the investee's financial statements.",
+      "followups": [
+        "What if Polar's statements had not been audited?",
+        "What if Polar's year-end differed from Bear's?",
+        "Does the auditor test the carrying amount against net assets?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00669.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Under the equity method, the investor records its share of the investee's earnings. So the number the auditor needs to support, Bear's share of Polar's income, is built from Polar's own results, and the best evidence for it is Polar's financial statements.\n\nThe chapter's rule for an equity method investment:\n\n- **Read the investee's audited statements** and the auditor's report on them, and decide whether they are satisfactory for this purpose.\n- **Evaluate any difference between the two year-ends.**\n- **Obtain evidence for any material difference** between the investment's carrying amount and the investor's share of the investee's net assets.\n- **If the investee's statements are unaudited, or the report is not satisfactory,** the auditor, or another auditor, performs procedures on the investee's financial information.\n\nFor nonissuers, AU-C 600, as revised by SAS 149, sets out these requirements, because an equity method investee is treated as a component of the group.\n\nApplied to Bear: Polar's Year 1 statements were audited by another firm with an unmodified opinion, and the year-ends match, so the auditor reads those statements and the report and uses them as the primary evidence for 30% of Polar's earnings. The market price speaks to fair value, the share confirmation to existence and ownership, and Bear management's representation is not evidence from Polar at all. See [Equity Method Investments](/aud/auditing-specific-accounts-and-transactions/auditing-cash-and-investments#equity-method-investments).",
+      "followups": [
+        "Why is an equity method investee treated as a component?",
+        "What if the other firm's opinion had been qualified?",
+        "How does the auditor handle different year-ends?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00669.mcq-explain-choices": 1,
+    "MCQ-AUD-00669.mcq-concept": 1,
+    "MCQ-AUD-00669.mcq-remember": 1
+  }
+}

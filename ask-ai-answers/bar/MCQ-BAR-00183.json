@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00183",
+  "hash": "3315316e6139",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00183.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is scrubbing. The analyst tests each order line against business rules (a quantity cannot be negative, and an order cannot ship before it is placed) and sends the exceptions to the people who can resolve them. Validating data against business rules and resolving the anomalies is scrubbing.\n\n**Cleaning.** Cleaning removes duplicate records, corrects known errors, and standardizes formats, such as eliminating duplicate invoice records. Here the analyst is not tidying records she already knows are wrong. She is testing every line against rules to find the ones that cannot be right, and having the sales team resolve them.\n\n**Enriching.** Enriching adds outside data, such as CPI figures or an industry benchmark, to the internal records. Nothing from outside Panda is being added; every line comes from its own ERP system.\n\n**Scrubbing.** This is the answer. A negative quantity and a ship date earlier than the order date break Panda's business rules. Flagging those lines and resolving them before the data feeds the sales budget is scrubbing.\n\n**Structuring.** Structuring puts data into a consistent, analyzable format, such as converting free-text dates to YYYY-MM-DD. The ship-date check involves dates, which makes this choice tempting, but the analyst is testing whether the dates make sense, not changing how they are recorded.\n\nExporting the 36 months of orders is a different step, collecting, and it comes before the one the question asks about.",
+      "followups": [
+        "Which step would remove duplicate order lines?",
+        "What would enriching add to a sales budget?",
+        "How do bad lines distort the variance analysis later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00183.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the steps that turn raw data into something a budget can rely on. A budget is only as good as its data. Duplicate transactions, miscoded accounts, or impossible values flow into the sales forecast, every budget built on it, and later the variance analysis: garbage in, garbage out.\n\nThe chapter lists five steps:\n\n| Step | What it does | Example |\n|---|---|---|\n| Collecting | Gathers data from internal and external sources | Exporting 36 months of sales from the ERP system |\n| Cleaning | Removes duplicates, corrects errors, standardizes formats | Eliminating duplicate invoice records |\n| Scrubbing | Validates data against business rules and resolves anomalies | Flagging negative unit quantities for review |\n| Structuring | Organizes data into a consistent, analyzable format | Converting free-text dates to YYYY-MM-DD |\n| Enriching | Adds external benchmarks or indices to internal data | Appending CPI data for inflation-adjusted projections |\n\nPanda's analyst performs two of them. Exporting the orders is collecting. Checking each line against rules about what values are possible, then sending the exceptions to the sales team, who know the facts, is scrubbing. The mark of scrubbing is that pairing: a rule a record can break, and a resolution for every record that breaks it. That is why the answer is scrubbing. See [Data Transformation for Budgeting](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#data-transformation-for-budgeting).",
+      "followups": [
+        "Is the ERP export itself a transformation step?",
+        "How do structured and unstructured data differ?",
+        "Why transform data before building the sales forecast?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00183.mcq-explain-choices": 1,
+    "MCQ-BAR-00183.mcq-concept": 1,
+    "MCQ-BAR-00183.mcq-remember": 1
+  }
+}

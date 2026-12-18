@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00425",
+  "hash": "c598c08023a8",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00425.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is CIS Controls v8.1; NIST SP 800-53, Revision 5. The CIS Controls group their safeguards into Implementation Groups IG1, IG2, and IG3, and SP 800-53 scales through control baselines, published in SP 800-53B, that organizations then tailor.\n\n**CIS Controls v8.1; NIST SP 800-53, Revision 5.** This is the answer, in the right order. Implementation Groups let an organization start with IG1's essential hygiene and add the IG2 and IG3 safeguards as its risks grow. SP 800-53, a comprehensive catalog, offers baselines as starting points, which organizations tailor to their systems, including by setting organization-defined parameters.\n\n**CIS Controls v8.1; COBIT 2019.** The first half is right. But COBIT is a governance framework, not a control source, and it adapts the governance system through design factors and focus areas, not control baselines.\n\n**NIST CSF 2.0; NIST SP 800-53, Revision 5.** The second half is right. But the CSF has no Implementation Groups. It scales through its Tiers and its Current and Target Profiles, and it describes outcomes rather than supplying controls.\n\n**NIST SP 800-53, Revision 5; CIS Controls v8.1.** This names the right two frameworks in reverse. Implementation Groups belong to the CIS Controls, and baselines and tailoring to SP 800-53. \"Respectively\" makes the order part of the answer.",
+      "followups": [
+        "How does the CSF scale to an organization?",
+        "What does IG1 contain?",
+        "Where does SP 800-53 publish its baselines?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00425.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how each of the chapter's frameworks scales to fit organizations of different sizes and risks.\n\nThe idea: no single set of controls fits every organization. Each framework has a built-in way to scale, and the method follows from what kind of framework it is.\n\n| Framework | Level | How it scales |\n|---|---|---|\n| NIST CSF 2.0 | Outcomes | Tiers 1 to 4; Current and Target Profiles |\n| NIST Privacy Framework | Outcomes | Implementation Tiers; Profiles |\n| **NIST SP 800-53 Rev. 5** | Controls | **Baselines (in SP 800-53B) and tailoring** |\n| **CIS Controls v8.1** | Controls | **Implementation Groups IG1 to IG3** |\n| COBIT 2019 | Governance | Design factors tailor the governance system |\n\nThe two control sources scale in opposite directions. The CIS Controls are a short, prioritized list, so they scale up: an organization starts with IG1's essential cyber hygiene and adds the IG2 and IG3 safeguards as its environment grows more complex and its data more sensitive. SP 800-53 is a comprehensive catalog, so it scales by selection: Revision 5 moved the control baselines to SP 800-53B as starting points, and each organization tailors them to its systems and risk tolerance, including by setting organization-defined parameters.\n\nBear asks which framework scales through Implementation Groups (the CIS Controls) and which through baselines and tailoring (SP 800-53), in that order. See [How the Frameworks Fit Together](/isc/regulations-standards-and-frameworks/nist-cis-and-cobit#how-the-frameworks-fit-together).",
+      "followups": [
+        "Why is SP 800-53 called a catalog rather than a list?",
+        "What marks an organization as IG3?",
+        "How do the CIS Controls map to CSF 2.0?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00425.mcq-explain-choices": 1,
+    "MCQ-ISC-00425.mcq-concept": 1,
+    "MCQ-ISC-00425.mcq-remember": 1
+  }
+}

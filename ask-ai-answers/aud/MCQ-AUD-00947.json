@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00947",
+  "hash": "ad2dbf302a6a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00947.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the paragraph setting a $20,000 floor for exceptions. That paragraph is an optional convenience, while each numbered item in the choices comes from an AU-C section that requires it.\n\n**The paragraph setting a $20,000 floor for exceptions.** This is the answer. The paragraph says that immaterial matters less than $20,000 collectively are not considered exceptions that require disclosure for the purpose of the representations. It spares management from listing trivial exceptions, and it says itself that the amount is not necessarily indicative of what would require adjustment or disclosure in the financial statements. It does not change what counts as material, and no standard requires it, so the firm may drop it.\n\n**Item 6, on events after the date of the financial statements.** Required. The AU-C section on subsequent events requires a representation that all events after the date of the financial statements for which U.S. GAAP requires adjustment or disclosure have been adjusted or disclosed. It is also why the letter is dated as of the report date.\n\n**Item 7, on uncorrected misstatements, with the attached list.** Required. The AU-C section on evaluating misstatements requires management to represent that the effects of uncorrected misstatements are immaterial, individually and in the aggregate, with a list of them attached.\n\n**Item 16, on related parties and their transactions.** Required. The AU-C section on related parties requires management to represent that it has disclosed the identity of its related parties and all related party relationships and transactions of which it is aware.\n\nDropping the floor would only mean that management's representations apply without a size cutoff for exceptions; the letter would still meet GAAS.",
+      "followups": [
+        "Which representations does AU-C 580 itself require?",
+        "Why must uncorrected misstatements be listed in the letter?",
+        "Can the auditor add representations beyond the sample's sixteen?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00947.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which parts of the representation letter the auditing standards require and which are conveniences.\n\nThe representation letter puts in writing what management has told the auditor. Its required items come from two places:\n\n- **AU-C 580 itself** requires the representations about management's responsibilities on every audit: items 1, 2, 9, and 10 in the sample (preparing the statements, internal control, providing access and information, and recording all transactions).\n- **Other AU-C sections** require their own representations: fraud, accounting estimates, related parties, subsequent events, uncorrected misstatements, and litigation. These are the sample's other numbered items, and the auditor adds others as the audit requires, such as management's plans when there is substantial doubt about going concern.\n\nSome wording in the sample is not required. The paragraph that treats immaterial matters less than $20,000 collectively as not exceptions is optional. It spares management from listing trivial exceptions, and it says the amount is not necessarily indicative of what would require adjustment or disclosure, so it does not change what counts as material for the financial statements.\n\nApply that to Bear's CFO's request. Item 6 (subsequent events), item 7 (uncorrected misstatements with the attached list), and item 16 (related parties) each come from an AU-C section that requires them. The $20,000 floor comes from no requirement, so it is the only part the firm could leave out and still meet GAAS. See [Management Representation Letter](/aud/completing-the-audit-and-reporting/sample-audit-letters#management-representation-letter).",
+      "followups": [
+        "What happens if management refuses items 1, 2, 9, or 10?",
+        "How is \"material\" defined in the representation letter?",
+        "Are the issuer representations under AS 2805 similar?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00947.mcq-explain-choices": 1,
+    "MCQ-AUD-00947.mcq-concept": 1,
+    "MCQ-AUD-00947.mcq-remember": 1
+  }
+}

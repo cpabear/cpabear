@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00324",
+  "hash": "d9981bcf3450",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00324.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4,000; $5,000. Interest accrues with time, so each year bears the interest for the months the note was outstanding in it: four months in Year 1 and five in Year 2.\n\n**$0; $9,000.** This waits to record interest until it is paid at maturity. The four months from September 1 to December 31 have passed, so Kodiak owes $120,000 × 10% × 4/12 = $4,000 at year-end, an expense and a liability of Year 1.\n\n**$3,000; $6,000.** This counts three months of interest in Year 1, as if the note had been signed October 1. September, October, November, and December are four months.\n\n**$4,000; $5,000.** This is the answer. Year 1 accrues $120,000 × 10% × 4/12 = $4,000. Year 2 has the other five months, January through May: $120,000 × 10% × 5/12 = $5,000.\n\n**$4,000; $9,000.** This gets the accrual right but then expenses all nine months when the note is paid, counting the Year 1 interest twice. The $4,000 accrued in Year 1 is debited to interest payable at maturity, so only $5,000 is Year 2 expense.\n\nThe total interest on the note is $120,000 × 10% × 9/12 = $9,000, and $4,000 + $5,000 = $9,000.",
+      "followups": [
+        "What entry does Kodiak make on December 31, Year 1?",
+        "How much cash does Kodiak pay on June 1?",
+        "Is the note a current liability at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00324.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests accrued interest on a note that pays all its interest at maturity.\n\nIn plain English: interest is the price of using money over time. Kodiak uses the bank's money from September 1, so the cost builds up month by month, whether or not any cash has been paid. At each balance sheet date, Kodiak records the interest for the time that has passed as an expense and a liability.\n\nThe rule:\n\nAccrued interest = Principal × Annual rate × Months outstanding / 12\n\nApplied to Kodiak's nine-month note, signed September 1, Year 1:\n\n| Period | Months | Interest |\n|---|---:|---:|\n| Year 1: September through December | 4 | $4,000 |\n| Year 2: January through May | 5 | 5,000 |\n| Total | 9 | $9,000 |\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 4,000\nCr. Interest payable[l] 4,000\n```\n\nAt maturity, the accrued interest is paid off, and only the Year 2 months are new expense:\n\n```journal\nJun 1, Year 2\nDr. Notes payable[l] 120,000\nDr. Interest payable[l] 4,000\nDr. Interest expense[x] 5,000\nCr. Cash[a] 129,000\n```\n\nSo interest payable at December 31, Year 1, is $4,000, and Year 2 interest expense is $5,000. See [Notes Payable and Accrued Interest](/far/liabilities/current-liabilities-and-contingencies#notes-payable-and-accrued-interest).",
+      "followups": [
+        "What if Kodiak's fiscal year ended October 31?",
+        "How would a note that states no interest differ?",
+        "Is the accrued interest part of the note's principal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00324.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the total interest.** $120,000 × 10% × 9/12 = $9,000.\n2. **Count the Year 1 months.** September 1 to December 31: September, October, November, December, 4 months.\n3. **Compute interest payable at December 31, Year 1.** $120,000 × 10% × 4/12 = $4,000. No interest has been paid, so all of it is payable.\n4. **Count the Year 2 months.** January 1 to June 1: January through May, 5 months.\n5. **Compute Year 2 interest expense.** $120,000 × 10% × 5/12 = $5,000. Check: $9,000 - $4,000 = $5,000.\n6. **Answer in the order asked.** Interest payable, then Year 2 expense: $4,000; $5,000.\n\nOn the exam, count months by listing them. A note signed on the first of a month earns that whole month.",
+      "followups": [
+        "What if the note were signed on November 1?",
+        "What if interest were paid every three months?",
+        "Where does interest payable go on the balance sheet?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00324.mcq-explain-choices": 1,
+    "MCQ-FAR-00324.mcq-concept": 1,
+    "MCQ-FAR-00324.mcq-steps": 1
+  }
+}

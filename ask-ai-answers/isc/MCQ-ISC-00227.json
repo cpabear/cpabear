@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00227",
+  "hash": "11100a5f78fc",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00227.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $36,000. `AND` is evaluated before `OR`, so SQL reads the condition as `CustomerID = 101 OR (CustomerID = 103 AND Status = 'Open')`: every invoice of customer 101, whatever its status, plus customer 103's open invoices.\n\n**$24,000.** This is the total the analyst wanted: open invoices 5003 ($18,000) and 5008 ($6,000). It applies the status test to both customers, as if the two customer conditions were in parentheses. Without them, the status test attaches only to customer 103.\n\n**$33,500.** This attaches the status test to the wrong customer: customer 101's open invoice ($18,000) plus both of customer 103's invoices ($9,500 + $6,000). `AND` joins only the conditions on either side of it, `CustomerID = 103` and `Status = 'Open'`, so it is customer 103's invoices that are filtered by status, and customer 101 that keeps everything.\n\n**$36,000.** This is the answer. Both of customer 101's invoices qualify, paid invoice 5001 ($12,000) and open invoice 5003 ($18,000). Of customer 103's two invoices, only open invoice 5008 ($6,000) does; disputed invoice 5004 fails the status test. $12,000 + $18,000 + $6,000 = $36,000.\n\n**$45,500.** This totals every invoice of both customers, $12,000 + $18,000 + $9,500 + $6,000, ignoring the status test altogether.\n\nThe result is not just larger than intended; it is the wrong population, because paid invoice 5001 has slipped into a total of open invoices. `WHERE CustomerID IN (101, 103) AND Status = 'Open'`, or parentheses around the two customer conditions, returns the $24,000 the analyst wanted.",
+      "followups": [
+        "How does IN make the customer test safer here?",
+        "Where does NOT fall in the order of evaluation?",
+        "What did the chapter's open-or-disputed example return?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00227.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests operator precedence in a `WHERE` clause: SQL applies `AND` before `OR`, just as arithmetic does multiplication before addition.\n\nIn plain English, \"customer 101 or customer 103 and open\" sounds like a list of customers followed by one status test. SQL does not read it that way. `AND` binds the two conditions on either side of it first, and `OR` then joins what is left:\n\n```sql\nWHERE CustomerID = 101 OR (CustomerID = 103 AND Status = 'Open')\n```\n\nSo the status test reaches only customer 103. Customer 101 is kept whatever its status.\n\nApplied to Bear Co.'s invoices for the two customers:\n\n| Invoice | Customer | Status | Amount | Kept? |\n|---:|---:|---|---:|---|\n| 5001 | 101 | Paid | $12,000 | Yes, any 101 invoice |\n| 5003 | 101 | Open | $18,000 | Yes |\n| 5004 | 103 | Disputed | $9,500 | No, not open |\n| 5008 | 103 | Open | $6,000 | Yes |\n\nThe total is $12,000 + $18,000 + $6,000 = $36,000, which is why that is the answer. The danger for an auditor is that the query runs without error and returns a plausible number. The paid invoice inside a total of open invoices shows only to someone who works out what the clause really says. Whenever `AND` and `OR` are mixed without parentheses, rewrite the condition with the parentheses SQL adds, or use `IN (101, 103)` for the list of customers. See [Comparison and Logical Operators](/isc/data-management/sql-queries#comparison-and-logical-operators).",
+      "followups": [
+        "How does NOT fit into the order of operators?",
+        "Why is IN safer than a chain of ORs?",
+        "What if the two customer conditions were swapped?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00227.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the parentheses SQL adds.** `AND` comes before `OR`, so the condition is `CustomerID = 101 OR (CustomerID = 103 AND Status = 'Open')`.\n2. **Take customer 101.** Its part of the condition has no status test, so both invoices count: 5001 ($12,000, Paid) and 5003 ($18,000, Open). Subtotal: $12,000 + $18,000 = $30,000.\n3. **Take customer 103.** Only open invoices count. Invoice 5004 ($9,500) is Disputed and drops out; invoice 5008 ($6,000) is Open and stays. Subtotal: $6,000.\n4. **Check the other customers.** Invoices of customers 102, 104, and 199 meet neither part of the condition.\n5. **Add.** $30,000 + $6,000 = $36,000.\n\nThe answer is $36,000.\n\nOn the exam, when a `WHERE` mixes `AND` and `OR`, write in the parentheses before you look at any rows. The total the analyst intended, here $24,000, is usually among the choices to catch anyone who reads the condition as plain English.",
+      "followups": [
+        "What would the total be with parentheses around the customers?",
+        "How would I rewrite this condition with IN?",
+        "Why does disputed invoice 5004 drop out?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00227.mcq-explain-choices": 1,
+    "MCQ-ISC-00227.mcq-concept": 1,
+    "MCQ-ISC-00227.mcq-steps": 1
+  }
+}

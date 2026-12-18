@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01414",
+  "hash": "ac3e0a5d8a91",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01414.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the controller's comparison of a mailroom list of checks with each deposit. It is a compensating control, and whether compensating controls exist is one of the things the auditor weighs in judging how a weakness affects the risk of material misstatement.\n\n**15 years with no known problems.** Trust is not a control. A long-serving cashier who both deposits checks and posts receipts still has the opportunity to take a check and hide it by adjusting a customer's account. A clean history may simply mean that nothing has been caught.\n\n**Collections are most of Polar's cash receipts.** This points the wrong way. The more cash that passes through the incompatible duties, the more significant the weakness is to the financial statements and the larger the possible misstatement.\n\n**Financial pressure from personal debts.** This also raises the risk. The weakness gives the cashier an opportunity for fraud, and personal debts add an incentive to use it.\n\n**Mailroom list compared with each deposit.** This is the answer. Someone other than the cashier lists the checks as they arrive, and the controller compares that list with what was actually deposited. If the cashier kept a check, the deposit would fall short of the list and the difference would surface. That independent check makes it less likely that the weakness leads to an undetected misstatement, so the auditor can assess a lower risk.\n\nThe auditor's four questions about a weakness are: do compensating controls exist, how significant is the weakness to the financial statements, how likely is it to lead to a misstatement, and does it create an opportunity for fraud? Only the mailroom comparison answers any of them in a way that lowers the risk.",
+      "followups": [
+        "When does a weakness become a financial statement level risk?",
+        "How do small entities compensate for limited segregation of duties?",
+        "Which assertions does this kind of weakness affect most?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01414.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the auditor judges the effect of a control weakness on the risk of material misstatement.\n\nThe idea: a weakness does not raise risk by a fixed amount. How much it matters depends on what surrounds it. A gap in segregation of duties that another control covers is far less dangerous than the same gap with nothing behind it.\n\nThe rule: in assessing the effect of a limitation in internal control, the auditor considers:\n\n1. whether compensating controls exist;\n2. how significant the weakness is to the financial statements;\n3. how likely it is to lead to a misstatement; and\n4. whether it creates an opportunity for fraud.\n\nSpecific weaknesses like this one raise the risk for particular assertions, while pervasive weaknesses, such as a poor tone at the top, raise it at the financial statement level.\n\nApplied to Polar: a cashier who both deposits checks and posts receipts holds incompatible duties, which creates an opportunity to take receipts and hide the theft in customers' accounts. The controller's comparison of an independent mailroom list with each deposit is a compensating control, because it would expose a missing check. That lowers the assessed risk. The other facts either leave the risk where it was (long service is not a control) or raise it (a large volume of collections makes the weakness more significant, and personal debts add an incentive).\n\nSee [Effect on the Risk of Material Misstatement](/aud/internal-control/limitations-of-controls-and-management-override#effect-on-the-risk-of-material-misstatement).",
+      "followups": [
+        "How does a weak tone at the top affect the risk assessment?",
+        "Why is an owner's review at a small company not enough?",
+        "What makes a weakness pervasive rather than assertion-specific?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01414.mcq-explain-choices": 1,
+    "MCQ-AUD-01414.mcq-concept": 1
+  }
+}

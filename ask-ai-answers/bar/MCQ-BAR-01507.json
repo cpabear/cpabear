@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01507",
+  "hash": "6838a919d1e2",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01507.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Kodiak buys tickets in advance and cannot return unsold ones. A seller is the principal when it controls the good or service before it passes to the customer, and bearing inventory risk is one of the three indicators of that control.\n\n**Processes each customer's credit card payment.** Collecting the full price from the customer is common for agents too. An online marketplace that is only an agent still runs the payment and then sends the seller its share. Handling the cash says nothing about who controls the tickets.\n\n**Holds the cash for 30 days before paying promoters.** How long Kodiak keeps the money before passing it on is a payment term between Kodiak and the promoters. It may help Kodiak's cash flow, but it does not give Kodiak control of the tickets before the customer gets them.\n\n**Lists tickets at prices the promoters set.** Discretion in setting the price is one of the indicators of control, and in this fact the promoters have it, not Kodiak. This points the other way, toward Kodiak's being an agent that reports only its fee.\n\n**Buys tickets in advance and cannot return unsold ones.** Once Kodiak has committed to the tickets, it bears the loss if they do not sell. That is inventory risk before transfer, and it shows that Kodiak obtains control of the tickets before reselling them. A principal reports revenue gross, at the full price the customer pays.\n\n| Indicator | Points to the principal when |\n|---|---|\n| Primary responsibility | The seller is responsible for fulfilling the promise |\n| Inventory risk | The seller bears the risk before or after transfer |\n| Pricing discretion | The seller sets the price |",
+      "followups": [
+        "How would Kodiak report a $100 ticket as an agent?",
+        "Does brief physical possession make a seller the principal?",
+        "What if Kodiak also handled refunds and complaints?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01507.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the principal-or-agent decision.\n\nThe idea: when another party is involved in getting a good or service to the customer, the seller has to decide whether it is selling that good or service itself or only arranging for someone else to sell it. The answer decides whether revenue is the full price or only a fee, which can change reported revenue many times over without changing profit.\n\nThe rule: the seller is the principal if it controls the good or service before it passes to the customer, and then it reports revenue gross, at the full price the customer pays. It is an agent if it arranges for another party to provide the good or service, and then it reports revenue net, at its fee or commission. Three indicators help decide control: primary responsibility for fulfilling the promise, inventory risk before and after transfer, and discretion in setting the price. Brief physical possession does not by itself establish control.\n\nApplied to Kodiak: committing to buy tickets in advance with no right to return unsold ones gives Kodiak inventory risk, the clearest sign among the four facts that it controls the tickets before customers buy them. Processing credit cards and holding cash before paying promoters are mechanics of payment that an agent could perform just as well, and prices set by the promoters point toward Kodiak's being an agent.\n\nSee [Principal or Agent](/bar/technical-accounting-assets-and-revenue/revenue-recognition#principal-or-agent).",
+      "followups": [
+        "How does gross or net reporting affect gross margin?",
+        "What does an agent report as revenue on a $200 ticket?",
+        "Who is primarily responsible for fulfilling a concert ticket sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01507.mcq-explain-choices": 1,
+    "MCQ-BAR-01507.mcq-concept": 1
+  }
+}

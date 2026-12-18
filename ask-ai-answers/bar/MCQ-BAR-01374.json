@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01374",
+  "hash": "8137235a3594",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01374.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $45,489. Pricing the contract per unit turns a fixed cost into a variable one, so when volume falls below the point where the two prices are equal, the per-unit price costs less, and the saving is worth its after-tax present value.\n\n**$0.** The two prices cost the same only at the budgeted 9,000 units: 9,000 × $8 = $72,000. At 7,000 units, the per-unit price is 7,000 × $8 = $56,000, which is $16,000 a year less than the fixed price.\n\n**$12,000.** This is the right after-tax saving, $16,000 × 75%, but for one year only. The saving recurs in each of the five years, so it must be multiplied by the annuity factor.\n\n**$45,489.** The per-unit price saves $16,000 a year before tax, or $12,000 after tax, and $12,000 × 3.790787 = $45,489. Nothing else differs between the two prices: the investment, the labor saving, and depreciation are the same.\n\n**$60,653.** This discounts the $16,000 pre-tax saving: $16,000 × 3.790787. The contract is a deductible expense, so a lower contract cost also means a smaller tax deduction, and only $12,000 a year reaches cash flow.\n\nThe result shows why the chapter's controller recommends the per-unit price: it costs the same in the base case and cushions the NPV in a bad year, lowering operating leverage where it matters most. Above 9,000 units, the fixed price would be cheaper, so Grizzly gives up a little upside for less downside.",
+      "followups": [
+        "How does the per-unit price change the flip volume?",
+        "How does it change Grizzly's degree of operating leverage?",
+        "What if volume rose to 11,000 units instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01374.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the integrated case's choice between a fixed and a per-unit service price, and what changing a cost structure does to risk.\n\nThe idea: a fixed cost is the same in good years and bad. Turning it into a variable cost, priced per unit, means it falls when volume falls. If the two prices cost the same at the budgeted volume, the base-case NPV does not change, but the downside does: in a bad year the variable price costs less, so the NPV holds up better, and the flip point falls.\n\nThe rule: compare the alternatives by their differences only. Here the only difference is the contract cost, so the change in NPV is the annual difference in contract cost, after tax, times the annuity factor.\n\nFor Grizzly, at 7,000 units the per-unit price costs 7,000 × $8 = $56,000 against $72,000 for the fixed price. The $16,000 a year saved before tax is $12,000 after tax, worth $12,000 × 3.790787 = $45,489 of NPV. The chapter's Bear Co. case works the same way: at 7,500 coolers, the per-cooler price improved its NPV from ($102,459) to ($38,490), and it lowered the flip point from 8,701 to 8,145 coolers. Above the equal-cost volume the fixed price would be cheaper, so the per-unit price trades a little upside for less risk.\n\nSee [Integrated Case: Bear Co.'s Recommendation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#integrated-case-bear-cos-recommendation).",
+      "followups": [
+        "How does the per-unit price affect breakeven volume?",
+        "Why does a variable cost lower operating leverage?",
+        "What should the final recommendation say about the downside?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01374.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the per-unit contract cost at 7,000 units.** 7,000 × $8 = $56,000.\n2. **Find the pre-tax difference.** $72,000 - $56,000 = $16,000 a year saved.\n3. **Take out tax.** $16,000 × 75% = $12,000 a year.\n4. **Discount over five years.** $12,000 × 3.790787 = $45,489.\n5. **Confirm nothing else changes.** The investment, the $30 labor saving, and depreciation are the same under either price.\n\nThe per-unit price raises the NPV by $45,489. On the exam, when two alternatives share most of their cash flows, discount only the difference.",
+      "followups": [
+        "How much would the fixed price win at 11,000 units?",
+        "At what volume do the two prices cost the same?",
+        "What is the line's NPV at 7,000 units?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01374.mcq-explain-choices": 1,
+    "MCQ-BAR-01374.mcq-concept": 1,
+    "MCQ-BAR-01374.mcq-steps": 1
+  }
+}

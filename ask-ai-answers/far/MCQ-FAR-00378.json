@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00378",
+  "hash": "c3f1f703ead4",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00378.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $120,000. Only the supplier settlement was realized in Year 1; the other two suits were still gain contingencies at December 31, Year 1.\n\n**$0.** This treats every suit as a gain contingency. The supplier suit was settled in November, Year 1, and the cash collected in December, so that gain was realized and is recognized in Year 1.\n\n**$120,000.** This is the answer. The supplier settlement is the only gain realized in Year 1. The verdict that can still be appealed and the February settlement were gain contingencies at year-end.\n\n**$320,000.** This adds the February 10, Year 2, settlement: $120,000 + $200,000. A gain contingency resolved after year-end is recognized when it is realized, in Year 2. Polar discloses it as a subsequent event but does not reach back to Year 1, even though it came before the March 5 issuance date.\n\n**$620,000.** This adds the jury verdict: $120,000 + $500,000. A verdict that can still be overturned on appeal is not realized, however strong Polar's case looks. The competitor did appeal in January, which confirms the gain was still uncertain.\n\nPolar may disclose the verdict, with care not to overstate the likelihood of collecting.",
+      "followups": [
+        "Why doesn't the February settlement adjust Year 1?",
+        "When will Polar recognize the $500,000 verdict?",
+        "How would a February loss settlement be treated differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00378.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Gain contingencies are never accrued. A gain is recognized only when it is **realized**, typically when a court judgment is final or a settlement is reached. Until then, a probable or reasonably possible gain may be disclosed, with care not to mislead readers about its likelihood.\n\nThis rule also changes how evidence after year-end works. For a loss, a settlement before the statements are issued is evidence of the year-end loss and can set the accrual. For a gain, a settlement after year-end is the moment the gain is realized, so it belongs to the new year. Unlike evidence about a loss, a settlement after year-end does not reach back to the year-end statements.\n\n| Suit | Status at December 31, Year 1 | Year 1 gain |\n|---|---|---|\n| Supplier | Settled in November, cash in December | $120,000 |\n| Competitor | Jury verdict, open to appeal | $0; disclose |\n| Former distributor | Unsettled until February 10, Year 2 | $0; disclose as a subsequent event |\n\nA jury verdict that the defendant can still appeal is not final, so the competitor suit is still a gain contingency. The distributor settlement realizes a gain in Year 2. Only the supplier settlement is a Year 1 gain: $120,000. See [Gain Contingencies](/far/liabilities/contingencies-and-commitments#gain-contingencies).",
+      "followups": [
+        "Why can loss evidence reach back but gain evidence cannot?",
+        "What should Polar's note about the verdict say?",
+        "Would a settlement in December with cash in January count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00378.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Test each suit for realization at December 31, Year 1.** A gain is realized when a judgment is final or a settlement is reached.\n2. **Supplier suit.** Settled in November, Year 1, with cash in December. Realized: $120,000.\n3. **Competitor suit.** A jury verdict in December, Year 1, that can still be appealed is not final. Not realized: $0. (The January appeal shows the risk was real.)\n4. **Former distributor suit.** Settled February 10, Year 2. Not realized at year-end: $0 in Year 1, a gain in Year 2, disclosed as a subsequent event.\n5. **Do not use the issuance window to pull gains back.** The March 5 issuance date matters for measuring losses, not for recognizing gains.\n6. **Add.** $120,000 + $0 + $0 = $120,000.\n\nOn the exam, a table of lawsuits usually mixes realized and unrealized items. Ask of each one \"Was it final by year-end?\" and count only those that were.",
+      "followups": [
+        "What if the competitor had dropped its appeal in January?",
+        "What if the supplier cash had arrived in January?",
+        "How much of the verdict can Polar disclose?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00378.mcq-explain-choices": 1,
+    "MCQ-FAR-00378.mcq-concept": 1,
+    "MCQ-FAR-00378.mcq-steps": 1
+  }
+}

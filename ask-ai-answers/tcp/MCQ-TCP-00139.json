@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00139",
+  "hash": "1b08cb1a86a3",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00139.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $42,000. A gift adds the suspended losses to the basis of the interest, and the gift rules then limit the donee's basis for figuring a loss to the lower fair market value.\n\n**$30,000; $30,000.** This ignores the suspended losses. Under §469(j)(6), no one deducts them on a gift; they are added to the basis of the interest immediately before the transfer, so the basis is $30,000 + $20,000 = $50,000.\n\n**$42,000; $42,000.** This uses fair market value for both, which is the rule for inherited property. A donee takes the donor's basis, limited to fair market value only for figuring a loss.\n\n**$50,000; $42,000.** This is the answer. The niece's basis for figuring a gain is the increased carryover basis, $50,000. Because the interest's $42,000 value is less than $50,000, her basis for figuring a loss is $42,000.\n\n**$50,000; $50,000.** This ignores the loss rule for gifts under §1015. When the value at the time of the gift is less than the donor's basis, the donee's basis for figuring a loss is that value.\n\nThe cost of that rule: if the niece later sells for $36,000, she has a $6,000 loss, and $50,000 - $42,000 = $8,000 of Parker's suspended losses never produces a deduction for anyone.",
+      "followups": [
+        "What if the niece sells the interest for $45,000?",
+        "Can Parker deduct any of the $20,000?",
+        "How does a gift compare with passing at death?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00139.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what happens to suspended passive losses when the owner gives the interest away, and how the general gift basis rules cap the benefit.\n\nIn plain English, a gift is not a sale, so the donor never deducts the losses. They are not simply erased, though: they are folded into the interest's basis, so the donee pays less tax on a later gain. But the gift rules limit a donee's basis for a loss to the value at the time of the gift, so when the interest is worth less than the increased basis, part of the benefit goes unused.\n\nThe rules:\n\n- Under §469(j)(6), suspended losses are added to the basis of the interest immediately before the gift. The donee starts from the donor's adjusted basis plus those losses.\n- Under §1015, if the fair market value at the time of the gift is less than that increased basis, the donee's basis for figuring a loss is the fair market value. The basis for figuring a gain stays at the increased amount.\n\n| Parker's interest | Amount |\n|---|---:|\n| Adjusted basis | $30,000 |\n| Suspended losses added | 20,000 |\n| Basis for figuring a gain | $50,000 |\n| Fair market value at the gift, basis for figuring a loss | $42,000 |\n\nSo the niece's bases are $50,000 and $42,000. A later sale at a price between the two produces neither gain nor loss. When an activity has lost value, as this one has, a gift can waste suspended losses that a fully taxable sale to an unrelated buyer would have released. See [The Donee's Basis After a Gift](/tcp/passive-activity-and-at-risk-loss-limitations/#the-donees-basis-after-a-gift).",
+      "followups": [
+        "What if the interest were worth $60,000 at the gift?",
+        "Would a sale to an unrelated buyer have been better?",
+        "Why do suspended losses increase the basis at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00139.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Add the suspended losses to basis.** $30,000 + $20,000 = $50,000, the basis immediately before the gift.\n2. **Set the basis for figuring a gain.** The niece takes the increased carryover basis: $50,000.\n3. **Compare fair market value with that basis.** $42,000 is less than $50,000.\n4. **Set the basis for figuring a loss.** The lower fair market value: $42,000.\n5. **Test the result with a sale.** At $38,000, the niece uses the $42,000 loss basis: a $4,000 loss. At $58,000, she uses the $50,000 gain basis: an $8,000 gain.\n6. **Answer in the order asked.** Gain first, then loss: $50,000; $42,000.\n\nOn the exam, a gift whose value is below the donor's basis needs two bases. Write both down before you look at the choices.",
+      "followups": [
+        "What if Parker had no suspended losses?",
+        "What if the interest were worth only $25,000?",
+        "Does the niece ever get to deduct Parker's losses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00139.mcq-explain-choices": 1,
+    "MCQ-TCP-00139.mcq-concept": 1,
+    "MCQ-TCP-00139.mcq-steps": 1
+  }
+}

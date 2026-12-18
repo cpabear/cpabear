@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00086",
+  "hash": "acae208e273a",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00086.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $102,000. The direct method allocates each service department's costs only to the production departments, in proportion to their own use, and ignores the service Maintenance and IT give each other.\n\n**$88,800.** This divides by each service department's total usage, including the other service department's. Fabrication's share of Maintenance becomes 2,700 ÷ 5,000 = 54%, or $64,800, and of IT 60 ÷ 200 = 30%, or $24,000. Under the direct method, the 500 hours for IT and the 40 tickets from Maintenance stay out of the base, so all $200,000 reaches production.\n\n**$102,000.** This is the answer. Maintenance: 2,700 ÷ (2,700 + 1,800) = 60% of $120,000 = $72,000. IT: 60 ÷ (60 + 100) = 37.5% of $80,000 = $30,000. Fabrication gets $72,000 + $30,000 = $102,000.\n\n**$105,600.** This is the step-down method, starting with IT. IT sends 40 ÷ 200 = 20% of $80,000, or $16,000, to Maintenance and 30%, or $24,000, to Fabrication; Maintenance then allocates its $136,000 at 60%, or $81,600. That gives $24,000 + $81,600 = $105,600. Sun Bear uses the direct method.\n\n**$120,000.** This applies Fabrication's 60% share of maintenance hours to both departments' costs: 60% × $200,000. Each service department is allocated on its own base, and Fabrication sent only 37.5% of the production departments' help desk tickets.",
+      "followups": [
+        "How much does Finishing receive under the direct method?",
+        "Why are service department costs allocated at all?",
+        "What does the reciprocal method do differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00086.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the direct method of allocating service department costs.\n\nService departments, such as Maintenance and IT, support production but never touch a job. Their costs are still product costs, so before computing departmental overhead rates, a plant allocates them to the production departments on a base that reflects the service used: maintenance hours for Maintenance, help desk tickets for IT.\n\nService departments also serve each other, and the methods differ in how they handle that:\n\n| Method | Service between service departments |\n|---|---|\n| Direct | Ignored: each service department allocates only to production |\n| Step-down | Recognized one way: allocated in sequence, and nothing comes back |\n| Reciprocal | Fully recognized, with simultaneous equations |\n\nUnder the direct method, the base is the production departments' usage alone. Maintenance's 500 hours for IT and the 40 tickets Maintenance sent to IT drop out:\n\n| Service department | Fabrication's share | Allocated to Fabrication |\n|---|---|---:|\n| Maintenance, $120,000 | 2,700 of 4,500 hours, 60% | $72,000 |\n| IT, $80,000 | 60 of 160 tickets, 37.5% | 30,000 |\n| **Total** | | **$102,000** |\n\nFinishing receives the rest, $48,000 + $50,000 = $98,000, so all $200,000 reaches production. Fabrication's total is $102,000. See [Allocating Service Department Costs](/bar/business-analysis-historical/costing-methods#allocating-service-department-costs).",
+      "followups": [
+        "How would Sun Bear choose which department goes first in step-down?",
+        "How do these allocations reach individual jobs?",
+        "Does the method change the total cost reaching production?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00086.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Drop service between service departments.** The direct method ignores Maintenance's 500 hours for IT and the 40 tickets Maintenance sent to IT.\n2. **Find Fabrication's share of Maintenance.** Production hours are 2,700 + 1,800 = 4,500. Fabrication's share is 2,700 ÷ 4,500 = 60%, and 60% × $120,000 = $72,000.\n3. **Find Fabrication's share of IT.** Production tickets are 60 + 100 = 160. Fabrication's share is 60 ÷ 160 = 37.5%, and 37.5% × $80,000 = $30,000.\n4. **Add the two.** $72,000 + $30,000 = $102,000.\n5. **Check.** Finishing gets 40% × $120,000 = $48,000 and 62.5% × $80,000 = $50,000, or $98,000, and $102,000 + $98,000 = $200,000, every dollar of service cost.\n\nThe answer is $102,000.\n\nOn the exam, a quick check for the direct method is that the production departments' allocations add up to the service departments' total costs. If they come up short, a service department's usage crept into a denominator.",
+      "followups": [
+        "What would Fabrication get under step-down, Maintenance first?",
+        "How does this allocation affect Fabrication's overhead rate?",
+        "Why are tickets a sensible base for IT costs?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00086.mcq-explain-choices": 1,
+    "MCQ-BAR-00086.mcq-concept": 1,
+    "MCQ-BAR-00086.mcq-steps": 1
+  }
+}

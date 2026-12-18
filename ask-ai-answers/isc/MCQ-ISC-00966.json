@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00966",
+  "hash": "cbdc7181b8d0",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00966.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to set approval limits so managers approve small invoices. Many flows converging on one person is a bottleneck, and one typical fix is to route work by rules, which here keeps every invoice approved while taking most of them off the controller's desk.\n\n**Drop the approval of invoices under $1,000.** Approval is a control, a business value-adding step. Dropping it to save time trades a small cost for a large risk, when the bottleneck can be relieved without removing the control at all.\n\n**Add a fourth AP clerk to record invoices faster.** The clerks are not the bottleneck; the controller is. Adding capacity anywhere other than the bottleneck adds nothing to the output. More invoices recorded sooner would only lengthen the queue in front of the controller.\n\n**Set approval limits so managers approve small invoices.** This is the answer. Routing the 70% of invoices under $1,000 to managers, within their limits, cuts the controller's queue from about 2,000 invoices a month to about 600. Every invoice is still approved, by someone with authority for its amount, and the six-day wait, with the lost discounts, should shrink.\n\n**Have the controller approve invoices in a weekly batch.** A batch step is itself a sign of waiting on the chapter's checklist. Holding invoices for a weekly batch would make most of them wait longer, not shorter.\n\n| Change | Effect on the bottleneck | Effect on control |\n|---|---|---|\n| Drop small approvals | Relieved | Control removed |\n| Fourth clerk | Queue grows | Unchanged |\n| Approval limits | Relieved | Kept |\n| Weekly batch | Waiting grows | Unchanged |",
+      "followups": [
+        "How would cycle time show this bottleneck in numbers?",
+        "Why is an approval business value-adding?",
+        "What else relieves a bottleneck besides routing by rules?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00966.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests spotting a bottleneck on a process model and choosing the fix that keeps the controls. The idea: when every item must pass through one person or step, work piles up there, and everything waits.\n\nOn the chapter's checklist, **bottlenecks and waiting** show on the diagram where many flows converge on one step or person, or where work queues for a batch. The typical improvements are to add capacity, automate, or route work by rules. The fix must not create a new problem: an approval is a control, and dropping it to save time trades a small cost for a large risk.\n\nApplied to Grizzly: the BPMN diagram shows every invoice, from three clerks' lanes, converging on one activity in the controller's lane, whatever its amount. That is the sign of a bottleneck, and the six-day wait and lost early-payment discounts are its cost. Routing by rules fits: with approval limits, managers approve the 70% of invoices under $1,000, about 1,400 a month, and the controller approves only the 600 larger ones. Every invoice is still approved by someone with authority for its amount. Adding clerks would feed the controller faster, and a weekly batch would add a wait.\n\nThe checklist is in [Reading a Model for Improvements](/isc/data-management/business-process-models#reading-a-model-for-improvements), and [Cycle Time and Capacity](/isc/data-management/business-process-models#cycle-time-and-capacity) shows how to measure a bottleneck.",
+      "followups": [
+        "How does a single point of failure differ from a bottleneck?",
+        "Could automation also shorten the controller's queue?",
+        "Which lane pattern signals a segregation of duties problem?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00966.mcq-explain-choices": 1,
+    "MCQ-ISC-00966.mcq-concept": 1
+  }
+}

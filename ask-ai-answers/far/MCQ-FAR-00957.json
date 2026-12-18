@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00957",
+  "hash": "25c11a10b854",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00957.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,300. A liability belongs in Year 1 when Bear received the goods or services, or took title to them, by December 31, whenever the invoice arrives. Of the five items, two meet that test and are not yet recorded: the December electricity, $1,800, and the inventory received December 31, $5,500.\n\n**$7,300.** This is the answer: $1,800 + $5,500. The electricity was used in December, so it is a Year 1 expense and liability even though the bill came January 8. The inventory was received on December 31 with no invoice, so it is a goods-received-not-invoiced accrual.\n\n**$10,300.** This adds the $3,000 of January consulting. The services were performed January 2 to 9, Year 2, so they are a Year 2 expense, even though the bill arrived while the search was under way.\n\n**$11,500.** This adds the $4,200 supplies invoice, which is already recorded, though in the wrong vendor's account. That is a subledger error, fixed by moving the invoice to the right vendor with no ledger entry; recording it again would count it twice.\n\n**$14,300.** This adds the $7,000 of goods shipped FOB destination. Title passed when they arrived on January 3, so they are a Year 2 purchase and not a Year 1 liability.\n\nBear's entry:\n\n```journal\nDec 31, Year 1\nDr. Utilities expense[x] 1,800\nDr. Inventory[a] 5,500\nCr. Accrued liabilities[l] 7,300\n```",
+      "followups": [
+        "How should Bear fix the supplies invoice in the subledger?",
+        "What if the FOB destination goods arrived December 31?",
+        "Why does the electricity count when billed in January?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00957.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what makes an item an unrecorded liability at year-end. Two conditions must both hold:\n\n1. **The obligation existed at December 31.** Bear received the goods or services, or took title to them, by year-end. The invoice date does not matter: a bill that arrives in January for December electricity is a December liability.\n2. **It is not already recorded.** An invoice already in the books, even in the wrong place, is not unrecorded. Recording it again would double count it.\n\nApplying both tests:\n\n| Item | Obligation at December 31? | Already recorded? | Add? |\n|---|---|---|---|\n| FOB destination goods, received January 3 | No, title passed on arrival | No | No |\n| December electricity | Yes | No | $1,800 |\n| Supplies invoice in another vendor's account | Yes | Yes | No |\n| Inventory received December 31, no invoice | Yes | No | $5,500 |\n| Consulting performed January 2 to 9 | No, services in Year 2 | No | No |\n\nThe total to add is $1,800 + $5,500 = $7,300. The misposted supplies invoice still needs fixing, by moving it to the right vendor's account in the subledger, but that changes no ledger balance.\n\nThis is the same reasoning the chapter uses in Grizzly's search, where the Ursa Legal bill for December services was accrued and the Cub Nut invoice for goods shipped in January was left out. See [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-4).",
+      "followups": [
+        "What procedures would turn up the December electricity bill?",
+        "Is the inventory received December 31 a payable or an accrual?",
+        "How do I check whether an invoice is already recorded?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00957.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set the test.** For each item, ask two questions: did Bear receive the goods or services, or take title, by December 31? Is it already recorded?\n2. **Goods shipped FOB destination, received January 3.** Title passed on arrival, in Year 2. Not a Year 1 liability: $0.\n3. **December electricity, billed January 8.** Used in December and not recorded: $1,800.\n4. **Supplies invoice posted to another vendor.** Already recorded, just in the wrong account: $0, and move it in the subledger.\n5. **Inventory received December 31, no invoice.** Received in Year 1 and not recorded: $5,500.\n6. **Consulting performed January 2 to 9.** Services in Year 2: $0.\n7. **Add the items.** $1,800 + $5,500 = $7,300.\n\nOn the exam, a search for unrecorded liabilities question mixes items from both sides of year-end with items already in the books. Date each one by when goods or services were received, then strike anything already recorded.",
+      "followups": [
+        "What if the consulting were performed December 28 to 31?",
+        "What entry records the two accruals?",
+        "What if the supplies invoice were never posted at all?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00957.mcq-explain-choices": 1,
+    "MCQ-FAR-00957.mcq-concept": 1,
+    "MCQ-FAR-00957.mcq-steps": 1
+  }
+}

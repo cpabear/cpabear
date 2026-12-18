@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00767",
+  "hash": "3a0320c3ea74",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00767.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $47,620. In a classified statement, the current portion of a multi-year pledge is the present value of the installment due within the next year.\n\n**$47,620.** This is the answer. Only the Year 2 installment will be collected within a year, and it is measured at present value like the rest of the pledge: $50,000 × 0.9524 = $47,620.\n\n**$50,000.** This is the undiscounted installment. A pledge collected over several years is measured at the present value of the cash Bruin expects to receive, and that includes the part due within a year. The split into current and noncurrent comes after the measurement.\n\n**$88,540.** This is the noncurrent portion, the present value of the installments due in Years 3 and 4: $50,000 × 0.9070 = $45,350 and $50,000 × 0.8638 = $43,190, or $88,540. Those installments will not be collected within a year.\n\n**$136,160.** This is the present value of the whole pledge: $47,620 + $88,540 = $136,160. Bruin classifies its assets, so the part not collected within a year is noncurrent.\n\nThe whole $136,160 is in net assets with donor restrictions, both for the literacy program and because the cash arrives in later years. Bruin expects to collect the full amount, so there is no allowance.",
+      "followups": [
+        "How would an unclassified statement show this pledge?",
+        "What if Bruin expected to collect only 95%?",
+        "How does the current portion change in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00767.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a multi-year pledge is split when an NFP chooses a classified statement of financial position.\n\nIn plain English, most NFPs list assets by how near they are to cash, with no current and noncurrent subtotals. An NFP that does classify must decide how much of a pledge it will collect within the next year. The amount it reports for that part is the part's present value, because the whole pledge is measured at present value first.\n\nThe rules:\n\n- A pledge collected over several years is measured at the present value of the cash the NFP expects to receive.\n- In a classified statement, the present value of the installments due within one year is current, and the rest is noncurrent.\n\nFor Panda's pledge to Bruin:\n\n| Installment due | Amount | Factor | Present value | Classification |\n|---|---:|---:|---:|---|\n| December 31, Year 2 | $50,000 | 0.9524 | $47,620 | Current |\n| December 31, Year 3 | 50,000 | 0.9070 | 45,350 | Noncurrent |\n| December 31, Year 4 | 50,000 | 0.8638 | 43,190 | Noncurrent |\n| Total | $150,000 | | $136,160 | |\n\nSo the current portion is $47,620. The chapter makes the same split for Grizzly: had it classified its statement, the present value of the 2027 installment, $95,000 × 0.9524 = $90,478, would be current and the other $168,226 noncurrent. See [The Finished Statement](/far/specialized-reporting/nfp-statement-of-financial-position#the-finished-statement).",
+      "followups": [
+        "Must an NFP classify its assets as current and noncurrent?",
+        "Is the current portion counted in the liquidity note?",
+        "How is the discount on this pledge reported in Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00767.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the installment due within a year.** The balance sheet date is December 31, Year 1, so only the $50,000 due December 31, Year 2, is collected within a year.\n2. **Check the collection rate.** Bruin expects to collect the full amount, so no allowance is needed.\n3. **Measure that installment at present value.** It is due in one year: $50,000 × 0.9524 = $47,620.\n4. **Check the rest.** The Year 3 and Year 4 installments are worth $50,000 × 0.9070 = $45,350 and $50,000 × 0.8638 = $43,190, or $88,540, all noncurrent. The whole pledge is $47,620 + $88,540 = $136,160.\n\nThe current portion of pledges receivable is $47,620.\n\nOn the exam, measure first and classify second. The current portion of a discounted receivable is the present value of what is due within a year, never its face amount.",
+      "followups": [
+        "What entry records the pledge on December 31, Year 1?",
+        "What if the first installment were due immediately?",
+        "Which class of net assets holds the pledge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00767.mcq-explain-choices": 1,
+    "MCQ-FAR-00767.mcq-concept": 1,
+    "MCQ-FAR-00767.mcq-steps": 1
+  }
+}

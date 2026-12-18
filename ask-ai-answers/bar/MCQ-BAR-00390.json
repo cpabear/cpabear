@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00390",
+  "hash": "ac5f2cddc1dc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00390.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 33.3%. Under net 30 terms, every balance more than 30 days old is past due: $350,000 + $175,000 + $175,000 = $700,000, and $700,000 ÷ $2,100,000 = 33.3%.\n\n**8.3%.** This counts only the balances over 90 days old: $175,000 ÷ $2,100,000 = 8.3%. Those are the likeliest to become bad debts, but a balance is past due as soon as it passes the 30-day terms.\n\n**16.7%.** This counts only the balances over 60 days old: ($175,000 + $175,000) ÷ $2,100,000 = 16.7%. It leaves out the 31-60 day column, which is also past due under net 30 terms.\n\n**33.3%.** This is the answer. The three columns older than 30 days total $700,000, one-third of the $2,100,000 balance.\n\n**66.7%.** This is the share that is current: $1,400,000 ÷ $2,100,000 = 66.7%. Those balances are still within the 30-day terms.\n\nThe DSO of 42 is not needed to answer. It suggests customers take about 12 days beyond terms on average, but only the aging schedule shows how the late balances are spread.",
+      "followups": [
+        "What does a DSO of 42 say about Polar's customers?",
+        "Which balances deserve the closest look for collectibility?",
+        "Why can DSO mislead in a seasonal business?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00390.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an aging schedule shows the condition of receivables, and how to read it against the credit terms.\n\nDSO sums up collections in one number. An aging schedule shows the detail, sorting receivables by how long they have been outstanding. Read against the terms, it tells the credit manager how much is late and how late. A growing share in the older columns warns of slow payers before DSO moves much, and the oldest balances are the likeliest to become bad debts.\n\nThe rule: under net 30 terms, every balance more than 30 days old is past due. For Polar:\n\n| Age | Amount | Status |\n|---|---:|---|\n| 0-30 days | $1,400,000 | Current |\n| 31-60 days | 350,000 | Past due |\n| 61-90 days | 175,000 | Past due |\n| Over 90 days | 175,000 | Past due |\n| Total | $2,100,000 | |\n\nPast due: $700,000 ÷ $2,100,000 = 33.3%. The DSO of 42 days tells the same story in summary, about 12 days beyond terms on average, but it cannot show that $175,000 is more than 90 days old, the balance that deserves the closest look. See [Monitoring Receivables: Aging Schedules and Seasonal Sales](/bar/business-analysis-prospective/managing-receivables-inventory-and-payables#monitoring-receivables-aging-schedules-and-seasonal-sales).",
+      "followups": [
+        "What warning signs should Polar watch for over time?",
+        "What if Polar's terms were net 60?",
+        "How would tighter collection policy show in this schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00390.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Read the terms.** Net 30, so any balance more than 30 days old is past due.\n2. **Pick the columns.** 31-60 days, 61-90 days, and over 90 days.\n3. **Add them.** $350,000 + $175,000 + $175,000 = $700,000.\n4. **Divide by the total.** $700,000 ÷ $2,100,000 = 33.3%.\n5. **Set aside the DSO.** The DSO of 42 summarizes collections but cannot split the balance into current and past due, so it plays no part.\n\nThe answer is 33.3%.\n\nOn the exam, let the credit terms set the cutoff. Under net 60 terms, the 31-60 day column would be current, and only the last two columns, 16.7%, would be past due.",
+      "followups": [
+        "What share is more than 60 days past due?",
+        "Why is the DSO given if it isn't needed?",
+        "What does a growing over-90 column signal?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00390.mcq-explain-choices": 1,
+    "MCQ-BAR-00390.mcq-concept": 1,
+    "MCQ-BAR-00390.mcq-steps": 1
+  }
+}

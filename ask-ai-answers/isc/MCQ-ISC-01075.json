@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01075",
+  "hash": "81333f601fec",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01075.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Keep the finding open until a review under the new tool can be tested. A finding stays open until there is evidence that the fix works, and a quarterly control cannot show that until a quarter has passed under the new process.\n\n**Keep the finding open until a review under the new tool can be tested.** The tool went live on November 1. The third-quarter review was due October 30, before that, so the first review the tool governs covers the fourth quarter, which ends December 31, and is due 30 days later, on January 30. On December 10 no review has been performed under the tool, so there is nothing to retest. The auditors keep the finding open and plan to test the fourth-quarter reviews once they are due.\n\n**Close the finding, since the tool's configuration shows the fix is in place.** The configuration shows that assignments, reminders, and escalation are set up. When the fix is itself a setting, inspecting the changed configuration can be the retest. Here the control is the managers' review, so the evidence has to be reviews actually completed under the tool.\n\n**Close the finding after the managers complete reviews for the skipped quarters.** Making up the missed reviews corrects the condition the report found. The cause was that nothing reminded managers, and evidence that the cause is fixed must come from reviews performed after the fix.\n\n**Report it as a repeat finding and escalate it.** A repeat finding is one that turns up again in a later assessment, which suggests that the earlier response did not address the cause. Here no retest has failed; the fix simply cannot be tested yet.",
+      "followups": [
+        "What if the fourth-quarter retest finds a late review?",
+        "How many reviews should the retest examine?",
+        "Who usually tracks findings until they are closed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01075.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests when a finding can be closed after management says it has been fixed.\n\nThe idea: management's statement, or a ticket marked closed, is where follow-up starts, not where it ends. Whoever tracks findings, often internal audit or the security team, closes an item only on evidence that the fix works.\n\nThe rule: the evidence usually comes from a retest, such as rescanning a system, inspecting a changed configuration, or testing instances of a control. The retest looks at what happened after the fix, and at enough instances to show the fixed control operating. A control that operates quarterly cannot be retested until at least one quarter has passed under the new process. If a retest fails, the finding stays open with a note that the fix did not work, and a finding that turns up again in a later assessment is reported as a repeat finding and escalated.\n\nApplied to Grizzly: the cause of the finding was that nothing reminded managers when reviews were due. The new tool, live on November 1, addresses that cause on paper. But the third-quarter review was already due on October 30, so the first review under the tool covers the fourth quarter and is not due until January 30. On December 10 there is no instance to test, so the auditors keep the finding open and test the fourth-quarter reviews after they are due.\n\nSee [Following Up on Findings](/isc/security/security-testing#following-up-on-findings).",
+      "followups": [
+        "When is inspecting a configuration enough to close a finding?",
+        "What makes a finding a repeat finding?",
+        "Can management accept the risk instead of fixing it?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01075.mcq-explain-choices": 1,
+    "MCQ-ISC-01075.mcq-concept": 1
+  }
+}

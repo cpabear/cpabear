@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00342",
+  "hash": "9c828203a425",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00342.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $10,000. Kodiak's gain on the land passes through and raises Pat's basis first. Then her amount realized is the FMV of what she receives less the mortgage she takes the land subject to.\n\n**$10,000.** This is the answer. Kodiak's gain is $150,000 - $90,000 = $60,000, which raises Pat's basis from $40,000 to $100,000. She realizes $10,000 + $150,000 - $50,000 = $110,000, so her capital gain on the stock is $110,000 - $100,000 = $10,000.\n\n**$60,000.** This ignores the mortgage: $160,000 - $100,000 = $60,000. Pat takes the land subject to the $50,000 mortgage and will be the one to pay it, so it reduces what she receives for her stock.\n\n**$70,000.** This gets the amount realized right but leaves the pass-through gain out of basis: $110,000 - $40,000 = $70,000. The $60,000 gain passes through and increases her basis before she measures her gain on the stock. (That $70,000 is what she is taxed on in total, the pass-through gain and the gain on the stock together.)\n\n**$110,000.** This adds the mortgage to the amount realized, as if Pat were relieved of it: $160,000 + $50,000 = $210,000, less $100,000 of basis. Relief from a liability adds to the amount realized; taking one on subtracts from it, and Pat takes this one on.\n\nPat's basis in the land is its full $150,000 FMV, since the mortgage is part of what she paid for it. The mortgage is less than the land's FMV, so it does not change Kodiak's gain.",
+      "followups": [
+        "What if the mortgage had exceeded the land's FMV?",
+        "Why does Pat take the land at its full FMV?",
+        "Is Kodiak's $60,000 gain capital or ordinary?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00342.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a liability on distributed property enters a liquidation, at both levels.\n\nIn plain English, a shareholder who takes property subject to a mortgage gets the property but also the bill. So the mortgage reduces what the shareholder receives for the stock. At the corporate level, the property is still treated as sold at FMV.\n\nThe rules:\n\n- **Corporate level.** The property is treated as sold at FMV, and if the shareholder assumes the liability or takes the property subject to it, the FMV is treated as no less than the liability (§336(b)). Kodiak's land is worth $150,000, more than the $50,000 mortgage, so FMV governs.\n- **Shareholder level.** The amount realized is the FMV of the money and property received minus the liabilities the shareholder assumes or takes the property subject to (§331).\n- **Property's basis.** The full FMV, since the liability is part of what the shareholder paid for it.\n\n| Pat | Amount |\n|---|---:|\n| Stock basis | $40,000 |\n| Plus Kodiak's gain ($150,000 - $90,000) | 60,000 |\n| Adjusted stock basis | $100,000 |\n| Cash and land ($10,000 + $150,000) | $160,000 |\n| Less mortgage taken subject to | (50,000) |\n| Amount realized | $110,000 |\n| Capital gain on the stock ($110,000 - $100,000) | $10,000 |\n\nIn all, Pat is taxed on $70,000: the $110,000 of net value received less her original $40,000 basis. See [Liabilities in a Liquidation](/tcp/entity-tax-compliance/s-corporations#liabilities-in-a-liquidation).",
+      "followups": [
+        "When does the §336(b) floor change the corporation's gain?",
+        "Would assuming the mortgage personally change anything?",
+        "What if the land were worth less than its basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00342.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Kodiak's gain.** The land is treated as sold at FMV: $150,000 - $90,000 = $60,000. The mortgage is below FMV, so the §336(b) floor does not apply.\n2. **Pass the gain through.** Pat's stock basis: $40,000 + $60,000 = $100,000.\n3. **Total the FMV received.** $10,000 of cash + $150,000 of land = $160,000.\n4. **Subtract the liability Pat takes on.** $160,000 - $50,000 = $110,000 amount realized.\n5. **Compute the gain on the stock.** $110,000 - $100,000 = $10,000 capital gain.\n6. **Check the total.** $60,000 + $10,000 = $70,000, equal to the $110,000 of net value received less Pat's original $40,000 basis.\n\nAnswer: $10,000.\n\nAsk which way the liability moves. One the shareholder takes on reduces her amount realized; one she is relieved of would increase it.",
+      "followups": [
+        "What if Pat's stock basis had been $120,000?",
+        "What basis does Pat take in the land?",
+        "Must Pat attach Form 7203 for 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00342.mcq-explain-choices": 1,
+    "MCQ-TCP-00342.mcq-concept": 1,
+    "MCQ-TCP-00342.mcq-steps": 1
+  }
+}

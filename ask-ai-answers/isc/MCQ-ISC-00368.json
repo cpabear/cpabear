@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00368",
+  "hash": "d8e059d77401",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00368.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to monitor Ursa's PCI DSS compliance status at least once every 12 months. Outsourcing the checkout page does not outsource Kodiak's responsibility, and Requirement 12.8 calls for a program to monitor each service provider's compliance status at least once every 12 months.\n\n**Nothing more, because Ursa's compliance makes Kodiak's online sales compliant.** This is the CFO's view, and PCI DSS rejects it in so many words: using a compliant service provider does not make an entity compliant and does not remove its responsibility for its own compliance. Kodiak must still manage Ursa under Requirement 12.8.\n\n**Monitor Ursa's PCI DSS compliance status at least once every 12 months.** This is the answer. Monitoring is one of the duties Requirement 12.8 places on Kodiak, and Ursa's current Attestation of Compliance is the usual evidence. Kodiak checks a fresh one each year.\n\n**Inspect Ursa's data centers on site at least once every 12 months.** Kodiak must monitor Ursa's compliance status each year, not audit Ursa's facilities itself. Ursa shows its compliance through its own annual assessment and its Attestation of Compliance.\n\n**Get the PCI Security Standards Council's approval before engaging Ursa.** The Council does not approve service providers for merchants. Before engaging Ursa, Kodiak itself must follow an established process that includes due diligence.\n\nThe blog Ursa also hosts is there to distract. It handles no card data; it is the checkout page that makes Ursa a service provider Kodiak must manage.",
+      "followups": [
+        "What else must Kodiak's agreement with Ursa include?",
+        "What does Requirement 12.9 require of Ursa?",
+        "What is an Attestation of Compliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00368.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how PCI DSS handles third-party service providers (TPSPs): outsourcing the work does not outsource the responsibility.\n\nThe idea: a merchant that hands its checkout page to a host still owns the risk to its customers' card data. If the host is careless, the merchant's customers lose. So PCI DSS keeps the merchant responsible for managing the provider, while the provider has matching duties of its own.\n\n**The merchant's duties (Requirement 12.8)** for every TPSP with which it shares account data, or that could affect the security of that data:\n\n1. Keep a list of those TPSPs, describing the services each provides.\n2. Keep written agreements in which each TPSP acknowledges its responsibility for the security of the account data it handles.\n3. Follow an established process, including due diligence, before engaging a TPSP.\n4. Monitor each TPSP's PCI DSS compliance status at least once every 12 months.\n5. Record which requirements each TPSP manages, which the entity manages, and which they share.\n\n**The provider's duties (Requirement 12.9):** acknowledge that responsibility to customers in writing, and give them information about its compliance status and responsibilities when they ask. A provider can show its compliance through its own annual assessment and its Attestation of Compliance.\n\nKodiak's CFO thinks Ursa's compliance settles everything. It does not; Kodiak must carry out all five duties, and of the four choices, the one the requirement actually states is the annual monitoring of Ursa's compliance status. See [Managing Third-Party Service Providers](/isc/regulations-standards-and-frameworks/#managing-third-party-service-providers).",
+      "followups": [
+        "Who manages which requirements between Kodiak and Ursa?",
+        "Could Ursa's services be reviewed in Kodiak's own assessment instead?",
+        "Does the blog hosting bring Ursa under Requirement 12.8?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00368.mcq-explain-choices": 1,
+    "MCQ-ISC-00368.mcq-concept": 1,
+    "MCQ-ISC-00368.mcq-remember": 1
+  }
+}

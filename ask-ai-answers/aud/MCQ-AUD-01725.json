@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01725",
+  "hash": "51a3f77d901c",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01725.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the effects of not consolidating have not been determined. When the effects of a misstatement cannot practicably be quantified, the report says so instead of supplying numbers.\n\n**The effects have not been determined.** This is the answer. Measuring the effects of consolidation would mean preparing consolidated statements, and management has not done so. The sample adverse report on Cub Credit Corp. closes its basis section with the same statement: \"The effects on the financial statements of the failure to consolidate have not been determined.\"\n\n**The firm could not obtain evidence.** That would describe a scope limitation. The firm has the evidence it needs: it knows Polar controls the subsidiary and that GAAP requires consolidation. Only the amounts are unknown, and unknown amounts are not missing evidence.\n\n**Consolidated amounts the firm computed.** Working out consolidated balances would put the firm in the position of preparing financial information, which is management's job. The report describes the departure; when management has not measured the effects, it says so rather than supplying them.\n\n**Nothing about the effects.** An adverse opinion does not excuse the basis section from addressing the effects. The section must describe the matter, and when the effects are not quantified, it must say that they have not been determined.\n\nNote what the unknown amounts do not change: the opinion is still adverse, not a disclaimer, because the auditor knows the statements are misstated and that the misstatement is pervasive. The report still says the evidence obtained is sufficient and appropriate to provide a basis for its adverse opinion.",
+      "followups": [
+        "Why isn't this a disclaimer if the effects are unknown?",
+        "What phrase drops out of the adverse opinion sentence?",
+        "Are key audit matters reported with an adverse opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01725.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the basis section of a modified report handles effects that cannot be measured. The idea: users should learn as much as the auditor can responsibly tell them. If the effects are known, the report states them. If they are not, the report says so plainly, without guessing and without doing management's accounting.\n\nThe rule from AU-C 705: when a misstatement relates to specific amounts, the basis section describes it and quantifies its financial effects, unless that is not practicable, in which case it says so. This applies to qualified and adverse opinions alike.\n\nThe Cub Credit Corp. sample shows the pattern. The basis section explains that Bear has not consolidated a wholly owned subsidiary it controls, that GAAP requires consolidation, and that many elements of the statements would have been materially affected. It ends: \"The effects on the financial statements of the failure to consolidate have not been determined.\"\n\nApplied to Polar: consolidation would change receivables, debt, revenue, expenses, and cash flows, and only consolidated statements would show by how much. Management has not prepared them, and the firm should not prepare them itself. So the basis section describes the departure and says the effects have not been determined. The opinion remains adverse, because the auditor knows the statements are pervasively misstated.\n\nSee [Adverse Opinion](/aud/completing-the-audit-and-reporting/sample-audit-reports#adverse-opinion).",
+      "followups": [
+        "How does the issuer version word the adverse opinion?",
+        "What if the effects were material but not pervasive?",
+        "Does the adverse report keep the responsibilities sections?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01725.mcq-explain-choices": 1,
+    "MCQ-AUD-01725.mcq-concept": 1
+  }
+}

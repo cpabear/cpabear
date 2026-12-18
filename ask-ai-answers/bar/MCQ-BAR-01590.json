@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01590",
+  "hash": "7dbcefe7f11c",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01590.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $840,000. When a parent buys a foreign subsidiary, the spot rate on the acquisition date becomes the historical rate for the subsidiary's equity that is eliminated against the parent's investment.\n\n**$772,000.** This translates the common stock at the $0.95 rate when Sun Bear Italia issued it, and the retained earnings at the acquisition rate: €400,000 × $0.95 + €350,000 × $1.12 = $380,000 + $392,000. The issue rate belongs to a time before Bear owned the company. From the group's point of view, all of the acquired equity came into the group on April 1.\n\n**$810,000.** This uses the $1.08 year-end rate: €750,000 × $1.08. Equity is translated at historical rates, not the current rate. The change in the dollar amount of the net assets after the acquisition date goes to the translation adjustment in OCI.\n\n**$825,000.** This uses the $1.10 average rate for April through December: €750,000 × $1.10. That rate is for the income earned after the acquisition, not for the equity Bear bought.\n\n**$840,000.** This is the answer: (€400,000 + €350,000) × $1.12 = €750,000 × $1.12. With the assets and liabilities at fair value and no goodwill, the net assets Bear acquired are also $840,000 at that rate, and the elimination works from the same acquisition-date amount.",
+      "followups": [
+        "How is Sun Bear Italia's post-acquisition income translated?",
+        "When does the translation adjustment for Sun Bear Italia start?",
+        "How would goodwill from this acquisition be translated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01590.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the acquisition date resets the starting point when a parent buys a foreign subsidiary during the year.\n\nThe idea: rate changes before the parent owned the subsidiary are not part of the group's history. From the group's point of view, the subsidiary's net assets, and the equity that stands behind them, came into the group on the acquisition date, at that day's exchange rate.\n\nThe rule: the subsidiary's identifiable net assets, fair value adjustments, and goodwill are translated at the spot rate on the acquisition date, and that rate becomes the historical rate for the equity eliminated against the parent's investment. Only income earned after the acquisition enters consolidated net income, at the average rate for that part of the year, and the consolidated CTA for the subsidiary starts at zero on the acquisition date.\n\nApplied here: Sun Bear Italia's equity at April 1 is €400,000 of common stock plus €350,000 of retained earnings, €750,000 in all. At the $1.12 spot rate on April 1, it is $840,000. The $0.95 rate when the stock was first issued does not matter to Bear's consolidation, and the $1.10 average and $1.08 year-end rates are for post-acquisition income and the year-end balance sheet.\n\nSee [A Subsidiary Acquired During the Year](/bar/technical-accounting-combinations-and-reporting/foreign-currency-remeasurement-and-consolidation#a-subsidiary-acquired-during-the-year).",
+      "followups": [
+        "How much of Sun Bear Italia's Year 2 income is consolidated?",
+        "How is the year's translation adjustment computed?",
+        "Is income earned before April 1 part of consolidated income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01590.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the acquisition-date equity.** Common stock of €400,000 plus retained earnings of €350,000 = €750,000.\n2. **Pick the rate.** For a purchased subsidiary, the historical rate for its equity is the spot rate on the acquisition date: $1.12.\n3. **Translate.** €750,000 × $1.12 = $840,000.\n4. **Set aside the other rates.** The $0.95 issue rate predates Bear's ownership. The $1.10 average is for income after April 1, and the $1.08 year-end rate is for the year-end net assets.\n\nThe equity eliminated is $840,000. Exam habit: for a purchased subsidiary, treat the acquisition date as day one for every rate.",
+      "followups": [
+        "How would the year-end net assets be translated?",
+        "Where does the difference between the two amounts go?",
+        "Would a 70% acquisition change the rate used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01590.mcq-explain-choices": 1,
+    "MCQ-BAR-01590.mcq-concept": 1,
+    "MCQ-BAR-01590.mcq-steps": 1
+  }
+}

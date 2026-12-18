@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00635",
+  "hash": "d66a412b4fae",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00635.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Approving Cub's annual operating and capital budgets.\" A majority owner is presumed to control, and only substantive participating rights held by the noncontrolling owners overcome the presumption. The other three rights are protective.\n\n**Approving Cub's annual operating and capital budgets.** This is the answer. Budgets set the significant financial and operating decisions made in the ordinary course of business. If the investor's approval is needed, Grizzly cannot run Cub alone, so its 65% does not give it control. Grizzly does not consolidate Cub and would usually apply the equity method instead.\n\n**Approving any sale of substantially all of Cub's assets.** This is a protective right. Selling substantially all of the assets is a fundamental change outside the ordinary course of business, and the right lets the investor guard its stake against it without giving it any say in running Cub.\n\n**Approving amendments to Cub's articles of incorporation.** Also protective. Changing the charter is a fundamental change to the company, not an everyday operating decision, so the right does not prevent Grizzly from consolidating.\n\n**Approving any new issue or repurchase of Cub's shares.** Also protective. It keeps the investor's stake from being diluted or reshaped without its consent, but it does not let the investor take part in Cub's ordinary-course decisions.\n\nIf the investor held all three protective rights, Grizzly would still consolidate Cub. Only the budget approval right prevents consolidation, and only if it is substantive: a right that is very unlikely to be exercised, because of its cost or other barriers, is ignored.",
+      "followups": [
+        "Would approving the managers' pay prevent consolidation too?",
+        "What makes a participating right nonsubstantive?",
+        "How would Grizzly account for Cub instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00635.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between protective rights and substantive participating rights, which decides whether a majority owner really controls.\n\nOwning more than 50% of the votes creates a presumption of control. Rights held by the noncontrolling owners can overcome it, but only rights that reach into running the business.\n\n| Kind of right | What it lets the minority do | Examples | Effect on the majority owner |\n|---|---|---|---|\n| Protective | Block fundamental changes that could hurt its investment | Charter amendments, a sale of significant assets outside the ordinary course, a merger or liquidation, issuing or repurchasing equity | Still consolidates |\n| Substantive participating | Block or take part in significant ordinary-course decisions | Selecting, firing, and paying management; approving the operating and capital budgets | Does not consolidate; usually the equity method |\n\nOf the four rights in the question, three concern fundamental changes to Cub: selling substantially all its assets, amending its charter, and issuing or repurchasing its shares. They guard the investor's 35% but leave Grizzly running the business. Approving the annual operating and capital budgets is different. Budgets are how a company makes its everyday financial and operating decisions, so the investor would share in running Cub. That right alone overcomes the presumption that Grizzly's 65% gives it control. See [Participating and Protective Rights](/bar/technical-accounting-combinations-and-reporting/consolidated-financial-statements#participating-and-protective-rights).",
+      "followups": [
+        "Is approving a merger protective or participating?",
+        "Does approving pricing with Grizzly count as protective?",
+        "Can a 51% owner lose control through participating rights?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00635.mcq-explain-choices": 1,
+    "MCQ-BAR-00635.mcq-concept": 1,
+    "MCQ-BAR-00635.mcq-remember": 1
+  }
+}

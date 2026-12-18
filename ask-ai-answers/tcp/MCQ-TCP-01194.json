@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01194",
+  "hash": "3237a7bd269a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01194.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $14,000. A casualty loss on business property that is only damaged is the lesser of its decline in FMV or its adjusted basis, reduced by insurance, including a claim still pending at year-end when recovery is reasonably expected.\n\n**$14,000.** This is the answer. The truck's value fell $42,000 - $18,000 = $24,000, less than its $30,000 basis, so the loss starts at $24,000. Kodiak reasonably expected to recover $10,000 at December 31, so the 2026 loss is $24,000 - $10,000 = $14,000.\n\n**$20,000.** This starts from the $30,000 adjusted basis and subtracts the $10,000 of insurance. Adjusted basis is the starting point only when business property is stolen or completely destroyed. The truck was damaged, so the smaller decline in value controls.\n\n**$24,000.** This is the draft's figure. It measures the loss correctly but ignores the pending claim because the insurer did not pay until February 2027. A reimbursement that is reasonably expected at year-end reduces the loss in the year of the casualty, and any difference when the claim settles goes on the return for the year it settles.\n\n**$30,000.** This deducts the whole adjusted basis and ignores the insurance, as if the truck had been destroyed and was uninsured. Neither is true here.\n\nA business casualty loss also has no $100 floor and no 10%-of-AGI limit, so the $14,000 goes on Form 4684, Section B, in full.",
+      "followups": [
+        "What if the insurer later pays $12,000 instead?",
+        "What if the storm had completely destroyed the truck?",
+        "What if the insurance had exceeded the truck's basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01194.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a reviewer measures a casualty loss on business property from the insurance file.\n\nThe idea: a casualty loss is the hit to property the business owns, capped at what the business still has invested in it, and reduced by whatever the insurer covers.\n\nTwo rules set the loss on business property. Property that is only damaged has a loss equal to the lesser of its decline in FMV or its adjusted basis. Property that is stolen or completely destroyed has a loss equal to its adjusted basis, less any salvage value, even if its value had fallen below basis. Either way, insurance and other reimbursements reduce the loss, including a claim still pending at year-end if recovery is reasonably expected. Any difference when the claim settles goes on the return for the year it settles. There is no $100 floor and no 10%-of-AGI limit.\n\nApplied here: the truck was damaged, not destroyed, so the loss starts at the lesser of the $24,000 decline in value or the $30,000 basis. At December 31, 2026, Kodiak reasonably expected $10,000 from its insurer, which reduces the 2026 loss to $14,000, even though the check came in February 2027. The reviewer finds both figures in the insurance file: the appraisal for the values before and after, and the claim for the expected recovery.\n\nSee [Casualties and Thefts on Form 4684](/tcp/property-transactions/how-to-review-asset-disposition-schedules#casualties-and-thefts-on-form-4684).",
+      "followups": [
+        "How is a casualty gain on depreciable property reported?",
+        "Can Kodiak defer a casualty gain under §1033?",
+        "Where does a net business casualty loss go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01194.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide damaged or destroyed.** The truck was damaged, so the loss starts from the lesser of the decline in FMV or the adjusted basis.\n2. **Compute the decline in FMV.** $42,000 - $18,000 = $24,000.\n3. **Compare with adjusted basis.** The lesser of $24,000 or $30,000 is $24,000.\n4. **Subtract reimbursements.** Kodiak reasonably expected $10,000 at year-end: $24,000 - $10,000 = $14,000.\n5. **Check for limits.** Business property has no $100 floor and no 10%-of-AGI limit.\n\nThe answer is $14,000. On the exam, settle damaged versus destroyed first, because it decides whether the loss starts from the decline in value or from basis.",
+      "followups": [
+        "What if the decline in FMV had exceeded the basis?",
+        "What if Kodiak never expected to recover anything?",
+        "What if the insurer paid only $6,000 in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01194.mcq-explain-choices": 1,
+    "MCQ-TCP-01194.mcq-concept": 1,
+    "MCQ-TCP-01194.mcq-steps": 1
+  }
+}

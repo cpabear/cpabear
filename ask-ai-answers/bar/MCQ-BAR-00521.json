@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00521",
+  "hash": "bdf5d72a0dab",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00521.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $43,200. Bear regularly sells B and C together for $72,000, a $28,000 discount from their $100,000 of standalone selling prices, and sells A alone at full price. That is observable evidence that the contract's whole $28,000 discount belongs to B and C. So A gets $40,000, and B gets $72,000 × ($60,000 ÷ $100,000) = $43,200.\n\n**$32,000.** This puts the whole $28,000 discount on product B: $60,000 - $28,000. The evidence ties the discount to B and C as a pair, so it is shared between them in proportion to their standalone selling prices.\n\n**$36,000.** This splits the $72,000 for B and C equally. The split follows standalone selling prices, and B's $60,000 is larger than C's $40,000, so B takes 60%, not half.\n\n**$43,200.** This is the answer: $72,000 × 60% = $43,200. C gets $72,000 × 40% = $28,800, and A gets $40,000. Check: $40,000 + $43,200 + $28,800 = $112,000.\n\n**$48,000.** This is the default allocation, which spreads the discount over all three products: $112,000 × ($60,000 ÷ $140,000) = $48,000. The default applies absent evidence otherwise. Here Bear's own pricing shows the discount belongs to B and C only.",
+      "followups": [
+        "What if Bear sold B and C together for $80,000?",
+        "Why does A keep its full standalone selling price?",
+        "What if Bear had no history of bundling B and C?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00521.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a bundle discount can be allocated to only some of the performance obligations.\n\nThe idea: a discount normally belongs to the whole bundle, so every item absorbs its share. But if the seller's own pricing shows that the discount comes from a particular group of items, the discount stays with that group.\n\nThe rule: the transaction price is allocated in proportion to standalone selling prices, which spreads any discount across all the obligations. A discount is allocated to only some of them when observable evidence shows it belongs to them, for example because the seller regularly sells those items as a discounted bundle on their own.\n\n| Product | SSP | Default: discount on all three | With evidence: discount on B and C |\n|---|--:|--:|--:|\n| A | $40,000 | $32,000 | $40,000 |\n| B | 60,000 | 48,000 | 43,200 |\n| C | 40,000 | 32,000 | 28,800 |\n| Total | $140,000 | $112,000 | $112,000 |\n\nThe evidence here is a match. The contract's discount is $140,000 - $112,000 = $28,000. Bear regularly sells B and C together for $72,000, a discount of $100,000 - $72,000 = $28,000, exactly the same, and regularly sells A alone at full price. So A takes its $40,000, and the remaining $72,000 is split between B and C by their standalone selling prices, 60% and 40%. That is why B's allocation is $43,200. See [Allocating a Bundle Discount](/bar/technical-accounting-assets-and-revenue/revenue-recognition#allocating-a-bundle-discount).",
+      "followups": [
+        "How is a later change in the price allocated?",
+        "Can variable consideration go to just one product?",
+        "What counts as observable evidence for a discount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00521.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the contract discount.** SSPs: $40,000 + $60,000 + $40,000 = $140,000. Discount: $140,000 - $112,000 = $28,000.\n2. **Look for observable evidence.** B and C sell together for $72,000. Their SSPs total $60,000 + $40,000 = $100,000, so that bundle's discount is $28,000. A sells alone at full price.\n3. **Match the discounts.** The contract's $28,000 equals the B-and-C discount, so all of it goes to B and C.\n4. **Allocate to A.** $40,000, its full standalone selling price.\n5. **Split the rest.** $112,000 - $40,000 = $72,000 for B and C. B's share: $60,000 ÷ $100,000 = 60%.\n6. **Compute B.** $72,000 × 60% = $43,200.\n\nThe answer is $43,200.\n\nOn the exam, when a stem says what the seller \"regularly sells together\" for a price, compute that group's discount and compare it with the contract's. A match is the evidence that keeps the discount with the group.",
+      "followups": [
+        "What amount is allocated to product C?",
+        "What would B get if no bundle evidence existed?",
+        "How would Bear record revenue if A were delivered first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00521.mcq-explain-choices": 1,
+    "MCQ-BAR-00521.mcq-concept": 1,
+    "MCQ-BAR-00521.mcq-steps": 1
+  }
+}

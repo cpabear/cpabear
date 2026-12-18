@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00756",
+  "hash": "fb5e2e0b2531",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00756.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $180,000. S corporation stock is a capital asset with no look-through for recapture or inventory, so the whole gain is long-term capital gain.\n\n**$100,000.** This is the draft's treatment, which applies a §751-style split to S corporation stock: $180,000 - $70,000 - $10,000. The hot asset rule applies to partnership interests, not to stock.\n\n**$110,000.** This makes the corporation's potential recapture ordinary: $180,000 - $70,000. Recapture on Cub Supply's assets is taxed only when the corporation sells them and passes the ordinary income through.\n\n**$170,000.** This makes Hayden's share of the inventory gain ordinary: $180,000 - $10,000. The corporation's inventory does not change the character of a gain on its stock.\n\n**$180,000.** This is the answer. Hayden's gain is $300,000 - $120,000 = $180,000. Stock is a capital asset, and nothing like §751 applies to S corporation stock for recapture or inventory, so all $180,000 is long-term capital gain on Form 8949, since she held the stock six years.\n\nThe recapture and inventory figures are there to pull a reviewer into the partnership rule. The recapture stays inside Cub Supply and reaches its owners as ordinary income only when Cub Supply sells the assets.",
+      "followups": [
+        "What if Cub Supply were a partnership instead?",
+        "Where does Hayden report the gain?",
+        "Does the result change if Hayden sold only half her stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00756.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the difference between selling a partnership interest and selling S corporation stock.\n\nBoth kinds of entity pass their income through to their owners, but the interests are treated differently on a sale:\n\n| Interest sold | Look-through? | Character of the gain |\n|---|---|---|\n| Partnership interest | Yes, §751 | Share of hot asset income (unrealized receivables, including §1245 recapture, and inventory) is ordinary; the rest is capital |\n| S corporation stock | No | All capital gain, however much recapture or inventory appreciation the corporation holds |\n\nS corporation stock is a capital asset like other stock. Recapture inside the corporation is taxed only when the corporation sells the assets and passes the ordinary income through to its owners.\n\nHayden's gain is $300,000 - $120,000 = $180,000. The $70,000 of potential recapture and the $10,000 of inventory gain would matter for a partner selling a partnership interest, but not for a shareholder selling S corporation stock. All $180,000 is long-term capital gain on Form 8949.\n\nA draft that applies §751 to S corporation stock, or misses it on a partnership interest, gets the character wrong. The answer is $180,000. See [Selling a Partnership Interest or S Corporation Stock](/tcp/property-transactions/how-to-review-asset-disposition-schedules#selling-a-partnership-interest-or-s-corporation-stock).",
+      "followups": [
+        "What if Hayden had held the stock eight months?",
+        "How does §751 define unrealized receivables?",
+        "Would a C corporation's stock be treated the same way?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00756.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the interest sold.** Stock of an S corporation, a capital asset.\n2. **Compute the gain.** $300,000 - $120,000 = $180,000.\n3. **Check for a look-through.** Section 751 applies to partnership interests only. S corporation stock has none for recapture or inventory, so the $70,000 and $10,000 figures do not change the character.\n4. **Set the holding period.** Six years: long-term.\n5. **Answer.** $180,000 of long-term capital gain on Form 8949.\n\nWhen a question gives hot asset figures, check the kind of entity first. For S corporation stock, they are distractors.",
+      "followups": [
+        "Who reports the recapture when Cub Supply sells its assets?",
+        "How would a reviewer catch the draft's error?",
+        "Is any part of this sale reported on Form 4797?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00756.mcq-explain-choices": 2,
+    "MCQ-TCP-00756.mcq-concept": 2,
+    "MCQ-TCP-00756.mcq-steps": 2
+  }
+}

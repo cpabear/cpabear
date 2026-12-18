@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01815",
+  "hash": "466dd5f72352",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01815.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000,000; $350,000. Kodiak reports its total OPEB liability as of the measurement date, and the benefits it paid after that date are deferred outflows of resources.\n\n**$5,500,000; $350,000.** This subtracts the $500,000 general fund reserve from the liability. Only plan assets held in a trust that meets all three criteria (irrevocable, dedicated, and legally protected) reduce the liability. Money the county sets aside in its own reserve is simply an asset of the county.\n\n**$5,650,000; $0.** This subtracts the $350,000 of benefits paid from the liability. In a plan with no trust, benefit payments do reduce the total OPEB liability, but the liability reported at June 30, Year 2, is the one measured at June 30, Year 1. Payments made after that date reduce the liability at the next measurement date; until then, they are deferred outflows.\n\n**$6,000,000; $0.** This keeps the liability right but treats the payments as OPEB expense. Benefit payments in a plan with no trust are not OPEB expense, and because these came after the measurement date, they are reported as deferred outflows of resources.\n\n**$6,000,000; $350,000.** This is the answer: the total OPEB liability measured at June 30, Year 1, and the $350,000 of benefits paid during fiscal Year 2 as deferred outflows.\n\nThe same timing rule applies to a plan administered through a trust, where the employer's contributions to the trust after the measurement date are the deferred outflows.",
+      "followups": [
+        "What discount rate measures this total OPEB liability?",
+        "What are the general fund's OPEB expenditures for fiscal Year 2?",
+        "How would a qualifying trust change the liability reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01815.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an employer reports an OPEB plan that is not administered through a trust, and what happens to payments made after the measurement date. Many governments pay retiree health benefits from the general fund as they come due. With no qualifying trust, there are no plan assets, so the employer reports the total OPEB liability, discounted at the 20-year, tax-exempt municipal bond rate.\n\nTwo rules decide the numbers. First, the liability is reported as measured at the measurement date, which may be as early as the end of the prior fiscal year. Second, for a plan with no trust, benefit payments made after the measurement date are deferred outflows of resources; they reduce the liability at the next measurement date. Money set aside outside a qualifying trust never offsets the liability.\n\nApplied to Kodiak: the measurement date is June 30, Year 1, so the liability reported at June 30, Year 2, is $6,000,000. The $350,000 of benefits paid during fiscal Year 2 is a deferred outflow. The $500,000 reserve is an ordinary asset of the county.\n\nSee [OPEB Liabilities (GASB 75)](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#opeb-liabilities-gasb-75) for the comparison of trust and non-trust plans.",
+      "followups": [
+        "What three criteria must an OPEB trust meet?",
+        "How does a trust plan's discount rate differ?",
+        "When may a small plan use the alternative measurement method?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01815.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Classify the plan.** No trust, so Kodiak reports the total OPEB liability, with no plan assets to subtract.\n2. **Take the liability as of the measurement date.** June 30, Year 1: $6,000,000.\n3. **Leave the reserve out.** The $500,000 is held outside a qualifying trust, so it does not reduce the liability.\n4. **Place the payments made after the measurement date.** The $350,000 paid during fiscal Year 2 is a deferred outflow of resources.\n\nThe answer is $6,000,000; $350,000. On the exam, compare each payment's date with the measurement date before deciding where it goes.",
+      "followups": [
+        "What happens to the deferred outflow next year?",
+        "What if Kodiak measured the liability at June 30, Year 2?",
+        "Would the reserve count if held in a qualifying trust?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01815.mcq-explain-choices": 1,
+    "MCQ-BAR-01815.mcq-concept": 1,
+    "MCQ-BAR-01815.mcq-steps": 1
+  }
+}

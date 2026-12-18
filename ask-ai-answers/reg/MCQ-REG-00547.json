@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00547",
+  "hash": "7d9562ac15ee",
+  "answers": [
+    {
+      "id": "MCQ-REG-00547.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $68,000. The hurdles apply in order. The $50,000 limited partnership loss is passive, and with no passive income it is suspended at the third hurdle, so it never reaches the excess business loss limit. The fourth hurdle nets the couple's business income and losses: $600,000 - $20,000 = $580,000. The excess over the $512,000 joint threshold, $580,000 - $512,000 = $68,000, is disallowed for 2026.\n\n**$68,000.** This is the answer: the combined net business loss less the joint threshold.\n\n**$88,000.** This leaves out Lia's $20,000 of S corporation income: $600,000 - $512,000. The limit applies to the net of all business income and losses on the return, and Lia's S corporation income, from a business in which she materially participates, is business income.\n\n**$118,000.** This counts the $50,000 passive loss: $600,000 + $50,000 - $20,000 - $512,000. The passive activity rules suspend that loss at the third hurdle, so it is not part of this year's excess business loss computation.\n\n**$324,000.** This uses the $256,000 threshold for other filers: $580,000 - $256,000. A joint return uses the $512,000 threshold.\n\nThe $700,000 of wages and investment income is a distractor. Neither counts as business income for this limit; they are what the $512,000 of allowed business loss offsets. The $68,000 carries forward as part of the couple's NOL.",
+      "followups": [
+        "What happens to the suspended $50,000 passive loss?",
+        "What if Lia's S corporation had a $20,000 loss?",
+        "How is the $68,000 used in 2027?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00547.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines the order of the four hurdles with the excess business loss limit.\n\nThe hurdles run in order: basis, at risk, passive activity, and excess business loss. A loss stopped at one hurdle never reaches the next one that year. So before computing an excess business loss, take out any loss the passive rules suspend.\n\nThe fourth hurdle then combines all of the taxpayer's business deductions and business income and gains. If the net business loss exceeds the threshold, the excess is disallowed and becomes part of the NOL carryforward. For 2026 the threshold is $256,000, or $512,000 on a joint return. Wages and investment income do not count as business income.\n\n| Item | Result at hurdle 3 | Counted at hurdle 4 |\n|---|---|---:|\n| Gus's sole proprietorship loss | Nonpassive | $600,000 |\n| Lia's S corporation income | Nonpassive | (20,000) |\n| Limited partnership loss | Passive, suspended | 0 |\n| Net business loss | | $580,000 |\n| Less the joint threshold | | (512,000) |\n| Excess business loss | | $68,000 |\n\nThe $50,000 passive loss waits for passive income or a disposition, and the $68,000 excess carries forward as part of the couple's NOL. See [Hurdle 4: Excess Business Loss (§461(l))](/reg/taxation-of-individuals/loss-limitations#hurdle-4-excess-business-loss-461l).",
+      "followups": [
+        "What is the joint threshold for 2027?",
+        "Does the 80% limit apply when the NOL is used?",
+        "What threshold would apply if Gus filed single?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00547.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Run the passive test first.** The $50,000 limited partnership loss is passive, and the couple has no passive income, so it is suspended at the third hurdle and drops out of this year's computation.\n2. **List the business items that remain.** Gus's $600,000 loss and Lia's $20,000 of income, each from a business in which that spouse materially participates.\n3. **Leave out nonbusiness income.** The $700,000 of wages and investment income does not count.\n4. **Net the business items.** $600,000 - $20,000 = a $580,000 net business loss.\n5. **Apply the joint threshold.** $580,000 - $512,000 = $68,000.\n\nThe answer is $68,000, which carries forward as part of the couple's NOL.\n\nOn the exam, apply the hurdles in order even when the question asks only about the last one. A loss the passive rules stop is never part of that year's excess business loss.",
+      "followups": [
+        "What if Gus's loss had been $500,000?",
+        "Which hurdle would stop a loss above Gus's basis?",
+        "How do wages count in the couple's NOL computation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00547.mcq-explain-choices": 1,
+    "MCQ-REG-00547.mcq-concept": 1,
+    "MCQ-REG-00547.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00417",
+  "hash": "80ff96906da5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00417.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000; $5,000. Cub's gain on the land passes through first and raises stock basis, the land comes out at its FMV, and the nondeductible expenses and the loss then fall on debt basis.\n\n**$8,000; $5,000.** This is the answer. Cub's gain is $40,000 - $25,000 = $15,000, which raises stock basis to $20,000 + $15,000 = $35,000. The distribution reduces stock basis by the land's $40,000 FMV, so $40,000 - $35,000 = $5,000 is capital gain and stock basis is zero. The $2,000 of nondeductible expenses reduces debt basis from $10,000 to $8,000, and the $30,000 loss can use that $8,000.\n\n**$8,000; $20,000.** This leaves out Cub's $15,000 gain on the land, so the distribution meets only $20,000 of stock basis: $40,000 - $20,000 = $20,000. Cub's gain passes through and increases stock basis before the distribution reduces it.\n\n**$10,000; $5,000.** This lets the nondeductible expenses stop at zero stock basis, leaving all $10,000 of debt basis for the loss. Once stock basis is gone, nondeductible expenses reduce debt basis, just as losses do. Only distributions never reach debt basis.\n\n**$18,000; $0.** This reduces stock basis by Cub's $25,000 basis in the land instead of its FMV: $35,000 - $25,000 = $10,000, less $2,000 of nondeductible expenses, leaves $8,000 of stock basis plus $10,000 of debt basis for the loss. A distribution of property reduces stock basis by its FMV.\n\nThe other $30,000 - $8,000 = $22,000 of loss is suspended, and Kim's basis in the land is its $40,000 FMV.",
+      "followups": [
+        "What if Kim had made the election for losses first?",
+        "What if Cub's basis in the land were $40,000?",
+        "How would a later net increase restore Kim's debt basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00417.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines three S corporation basis rules: the order of the adjustments, a distribution of appreciated property, and what debt basis absorbs.\n\n**Property distributions.** When an S corporation distributes appreciated property, it recognizes gain as if it had sold the property (§311(b)). That gain passes through first and increases stock basis. Then the distribution reduces stock basis at the property's FMV, and the shareholder takes the property at FMV.\n\n**The order.** Increases, then distributions, then nondeductible expenses, then losses, unless the shareholder elects to put losses ahead of nondeductible expenses.\n\n**Debt basis.** Nondeductible expenses, losses, and deductions reduce debt basis once stock basis is zero. Distributions never do; any excess over stock basis is capital gain.\n\n| Step | Kim's 2026 | Stock basis | Debt basis |\n|---|---|---:|---:|\n| | Beginning | $20,000 | $10,000 |\n| 1 | Cub's §311(b) gain | 35,000 | 10,000 |\n| 2 | Land at $40,000 FMV ($5,000 gain) | 0 | 10,000 |\n| 3 | Nondeductible expenses, $2,000 | 0 | 8,000 |\n| 4 | Loss: $8,000 of $30,000 allowed | 0 | 0 |\n\nThe distribution exceeds stock basis by $5,000, which is gain, and it cannot touch debt basis. The nondeductible expenses can, so they take $2,000 of debt basis before the loss arrives.\n\nSo Kim deducts $8,000 and recognizes $5,000. See [S Corporation Stock Basis](/tcp/entity-tax-compliance/how-to-review-basis-schedules#s-corporation-stock-basis).",
+      "followups": [
+        "Why does the land reduce basis at FMV, not Cub's basis?",
+        "How does the K-1 report the land distribution?",
+        "When can Kim use the $22,000 suspended loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00417.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute Cub's gain on the land.** $40,000 FMV - $25,000 basis = $15,000.\n2. **Add it to stock basis.** $20,000 + $15,000 = $35,000.\n3. **Apply the distribution at FMV.** $40,000 against $35,000: stock basis falls to zero and $40,000 - $35,000 = $5,000 is capital gain. Debt basis stays at $10,000.\n4. **Apply the nondeductible expenses.** No election, so they come before the loss. Stock basis is zero, so they reduce debt basis: $10,000 - $2,000 = $8,000.\n5. **Apply the loss.** $8,000 of debt basis is left, so $8,000 of the $30,000 loss is allowed, and $22,000 is suspended.\n6. **Answer in the order asked.** Loss deductible, then gain: $8,000; $5,000.\n\nAnswer: $8,000; $5,000.\n\nOn a property distribution, write two lines before the distribution: the corporation's gain as an increase, then the property at FMV as a decrease. Skipping either one produces a wrong choice.",
+      "followups": [
+        "What if Cub's loss were only $5,000?",
+        "What if Kim had no debt basis?",
+        "What is Kim's debt basis at year-end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00417.mcq-explain-choices": 1,
+    "MCQ-TCP-00417.mcq-concept": 1,
+    "MCQ-TCP-00417.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01070",
+  "hash": "c907e482ba39",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01070.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Repeated simulation failures get no follow-up. A falling overall click rate can hide a small group that keeps failing, and Illini does nothing about that group.\n\n**Not all personnel complete the required training.** Every employee completed this year's course, so participation is not the problem.\n\n**Training content is not updated for new tactics.** Illini adds recent attack examples to the course each year. Content that falls behind current tactics, such as convincing AI-generated phishing, is a real deficiency, but it is not Illini's.\n\n**Completion and simulation results are not tracked.** Illini tracks simulation results by employee. That tracking is how it can see that the same 14 people clicked in all four simulations, so tracking is working.\n\n**Repeated simulation failures get no follow-up.** This is the deficiency. The same 14 employees clicked every time, and clicking leads to no extra training, no word from a manager, and nothing else. Repeat clickers are the people most likely to fall for a real attack, so leaving them alone keeps Illini exposed even as its overall rate improves.\n\nThe fix is follow-up that escalates: short targeted training after a click, then a conversation with the employee's manager when failures repeat.",
+      "followups": [
+        "Does a falling click rate prove the program is working?",
+        "Is missing follow-up a design problem or an operating problem?",
+        "What extra training would finance staff need?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01070.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the common deficiencies in security awareness programs and how to recognize each one from the facts.\n\nThe chapter lists five:\n\n| Deficiency | Why it matters |\n|---|---|\n| Not all personnel complete training | Untrained people are easier targets for social engineering |\n| Content is not updated | People do not recognize new tactics |\n| One-size-fits-all content | Role-specific risks, such as payment fraud, go unaddressed |\n| No follow-up on repeated simulation failures | Repeat clickers keep putting the entity at risk |\n| No tracking of completion or results | The entity cannot show that the program operates |\n\nThe idea behind the follow-up deficiency is that a program's averages can look good while a few people remain the weak point. An attacker needs only one click. A program that simulates phishing but does nothing when the same people fail again and again has found its risk and left it in place.\n\nIllini's facts rule out the other deficiencies one by one: everyone completed the course, recent attack examples are added every year, and results are tracked by employee. The overall click rate fell from 11% to 6%, but the same 14 employees clicked in every simulation, and clicking has no consequence. That is the follow-up gap.\n\nSee [Common Deficiencies](/isc/security/security-testing#common-deficiencies).",
+      "followups": [
+        "What evidence shows that training actually changes behavior?",
+        "How should Illini follow up with its repeat clickers?",
+        "Why is one-size-fits-all content a deficiency?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01070.mcq-explain-choices": 1,
+    "MCQ-ISC-01070.mcq-concept": 1
+  }
+}

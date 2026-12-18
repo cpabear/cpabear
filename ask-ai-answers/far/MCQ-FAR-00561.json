@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00561",
+  "hash": "e3e894b50eef",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00561.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $150,000. Leasehold improvements are amortized over the shorter of their useful life and the remaining lease term, and the lease term here leaves out the renewal.\n\n**$150,000.** This is the answer. The lease term is the 8-year noncancelable period, because Bear is not reasonably certain to renew. On January 1, Year 3, 6 years of it remain, shorter than the improvements' 15-year life. $180,000 ÷ 6 = $30,000 a year, so after Year 3 the carrying amount is $180,000 - $30,000 = $150,000.\n\n**$157,500.** This amortizes over the lease's full 8-year term: $180,000 ÷ 8 = $22,500. Bear made the improvements two years into the lease, so only 6 years of the term remain to use them.\n\n**$163,636.** This adds the 5-year renewal to the 6 remaining years: $180,000 ÷ 11 = $16,364. The renewal is not reasonably certain, so it is not part of the lease term.\n\n**$168,000.** This amortizes over the 15-year useful life: $180,000 ÷ 15 = $12,000. That period applies to a lease between entities under common control. Bear's landlord is unrelated, so the shorter of the useful life and the remaining lease term applies.",
+      "followups": [
+        "What if Bear were reasonably certain to renew?",
+        "How would a common control lease change the answer?",
+        "Are leasehold improvements part of the ROU asset?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00561.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how long leasehold improvements are amortized. Improvements a lessee makes to leased property, such as a store build-out, are useful to the lessee only while the lease runs. So their cost is normally spread over the shorter of their useful life and the remaining lease term.\n\nThe rule has two refinements:\n\n- **Lease term** means the lease term as defined for the lease itself: the noncancelable period plus renewals the lessee is reasonably certain to exercise. A renewal that is not reasonably certain does not extend it.\n- **Common control exception.** In a lease between entities under common control, such as two companies owned by the same parent, the lessee amortizes improvements over their useful life to the common control group, regardless of the lease term, for as long as it controls the use of the leased asset.\n\n| Amortization period | Applies when |\n|---|---|\n| Shorter of useful life and remaining lease term | The landlord is unrelated (Bear's case) |\n| Useful life to the common control group | The lease is between entities under common control |\n\nFor Bear, the term is 8 years, 6 remain on January 1, Year 3, and 6 is shorter than 15. $180,000 ÷ 6 = $30,000 a year, so the carrying amount at December 31, Year 3, is $150,000. See [Leasehold Improvements and Common Control Leases](/far/special-topics-and-transactions/lease-accounting#leasehold-improvements-and-common-control-leases).",
+      "followups": [
+        "What if a common control lessee stops controlling the asset?",
+        "How does a tenant improvement allowance affect improvements?",
+        "What other relief does ASU 2023-01 give private companies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00561.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the lease term.** The 8-year noncancelable period. The renewal is not reasonably certain, so it is left out.\n2. **Find the remaining term when the improvements are made.** The lease began January 1, Year 1, and the improvements came January 1, Year 3: 8 - 2 = 6 years remain.\n3. **Compare with the useful life.** The landlord is unrelated, so use the shorter of 6 years and 15 years: 6 years.\n4. **Annual amortization.** $180,000 ÷ 6 = $30,000.\n5. **Carrying amount after one year.** $180,000 - $30,000 = $150,000.\n\nThe carrying amount at December 31, Year 3, is $150,000.\n\nOn the exam, count the remaining term from the date of the improvements, not from the start of the lease.",
+      "followups": [
+        "What is the carrying amount at the end of Year 5?",
+        "What if the improvements' useful life were only 5 years?",
+        "When does a renewal option become part of the lease term?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00561.mcq-explain-choices": 1,
+    "MCQ-FAR-00561.mcq-concept": 1,
+    "MCQ-FAR-00561.mcq-steps": 1
+  }
+}

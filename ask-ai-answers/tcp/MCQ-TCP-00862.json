@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00862",
+  "hash": "c7dee2a74f2c",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00862.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,500. A loss is worth the tax rate on the income it ends up offsetting, and the netting rules decide what that is.\n\nShort-term losses net first against short-term gains, and long-term losses against long-term gains. Only a net loss left in one group crosses over to the other. Emerson has no short-term gains, so Fund Z's short-term loss crosses over to the long-term side.\n\n**$0.** This assumes a short-term loss can offset only short-term gains. A net short-term loss does cross over and offsets a net long-term gain.\n\n**$1,050.** This applies the $3,000 limit, as if the loss could offset only $3,000 of ordinary income at 35%. That limit applies only to a net capital loss for the year. Here the $25,000 long-term gain absorbs all $10,000 of the loss, and Emerson still has a $15,000 net gain.\n\n**$1,500.** This is the answer. The $10,000 loss reduces the long-term gain from $25,000 to $15,000, and that gain would have been taxed at 15%: 15% × $10,000 = $1,500.\n\n**$3,500.** This prices the loss at the 35% ordinary rate because it is short-term. A short-term loss saves the ordinary rate only when short-term gains remain to absorb it; here the only gain is long-term.\n\nA loss's own holding period matters only through what it offsets. Had Emerson also realized a $10,000 short-term gain earlier in the year, the same sale would have saved $3,500.",
+      "followups": [
+        "What if Emerson also had a $10,000 short-term gain?",
+        "Can a long-term loss ever offset short-term gains?",
+        "Would holding Fund Z past one year change anything?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00862.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the netting rules for capital gains and losses and how they set the value of a harvested loss.\n\n**The idea.** A harvested loss saves tax only by removing income that would have been taxed. Which income it removes depends on the netting order, not on the loss's own label. A short-term loss can end up removing a long-term gain, and then it saves only the capital gain rate.\n\n**The rule.** Short-term losses net first against short-term gains, and long-term losses against long-term gains. Only a net loss left in one group crosses over to offset a net gain in the other. A short-term loss is worth the ordinary rate as long as short-term gains remain to absorb it; a long-term loss is worth the capital gain rate as long as long-term gains remain. After netting, a net capital loss offsets up to $3,000 of ordinary income, and the rest carries forward.\n\n**Applied here.** Emerson has a $25,000 long-term gain and no short-term gains. Fund Z's $10,000 short-term loss has nothing to net against in its own group, so it crosses over and reduces the long-term gain to $15,000. That gain is taxed at 15%, so the loss saves 15% × $10,000 = $1,500, not 35%. No net capital loss remains, so the $3,000 limit never comes into play.\n\nSee [Which Loss to Harvest](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#which-loss-to-harvest).",
+      "followups": [
+        "When does the $3,000 ordinary income limit apply?",
+        "How does the NIIT change the value of a harvested loss?",
+        "Which loss should I harvest when both gain types exist?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00862.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort by holding period.** Fund Z was held five months, so its $10,000 loss is short-term. The $25,000 gain is long-term.\n2. **Net within each group.** Short-term: no gains, so a $10,000 net short-term loss. Long-term: a $25,000 net gain.\n3. **Cross over the net loss.** $25,000 - $10,000 = $15,000 net long-term gain.\n4. **Price the gain removed.** The loss removed $10,000 of gain taxed at 15%: 15% × $10,000 = $1,500.\n5. **Check the $3,000 limit.** There is no net capital loss, so the limit does not apply.\n\nThe sale saves $1,500. On the exam, net within each group before you price a loss, and price it at the rate of the gain it actually removes.",
+      "followups": [
+        "What would a $30,000 short-term loss save?",
+        "How is a carried-forward loss characterized next year?",
+        "What if Emerson were subject to the NIIT?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00862.mcq-explain-choices": 1,
+    "MCQ-TCP-00862.mcq-concept": 1,
+    "MCQ-TCP-00862.mcq-steps": 1
+  }
+}

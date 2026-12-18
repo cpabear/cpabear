@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00376",
+  "hash": "7138189ce32d",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00376.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $70,000. The two investments have to be compared after tax. The commercial paper earns $2,000,000 × 4.4% = $88,000 before tax, or $88,000 × (1 - 25%) = $66,000 after tax. The municipal notes earn $2,000,000 × 3.5% = $70,000, all of it free of federal income tax. The notes are the better investment, and they earn $70,000.\n\n**$66,000.** This is the commercial paper's after-tax income. Choosing by pretax yield (4.4% against 3.5%) picks the commercial paper, but after tax it earns $4,000 less than the notes.\n\n**$70,000.** This is the answer: the municipal notes' tax-exempt income, which beats the commercial paper's $66,000.\n\n**$88,000.** This is the commercial paper's pretax interest. Polar pays 25% tax on it, leaving $66,000.\n\n**$93,333.** This is the taxable income that would match the notes after tax: $70,000 ÷ (1 - 25%) = $93,333. Grossing up is a way to compare yields, but Polar actually earns $70,000; no one pays it $93,333.\n\nThe bank line's 7% rate is there to distract. Polar has nothing drawn on the line, so repaying it is not a use for the cash.",
+      "followups": [
+        "At what tax rate would the two investments tie?",
+        "Why compare instruments of similar risk and maturity?",
+        "What is the notes' taxable-equivalent yield?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00376.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to compare short-term investments that are taxed differently.\n\nThe idea: what matters is what Polar keeps. Interest on commercial paper is fully taxable, so a quarter of it goes to tax. Interest on most municipal securities, issued by state and local governments, is exempt from federal income tax, so Polar keeps all of it. A tax-exempt instrument can therefore yield less and still earn more.\n\nThe rule: put the two yields on the same footing, either way, where t is the tax rate:\n\n$$\\text{After-tax yield} = \\text{Taxable yield} \\times (1 - t)$$\n\n$$\\text{Taxable-equivalent yield} = \\frac{\\text{Tax-exempt yield}}{1 - t}$$\n\n| Comparison | Commercial paper | Municipal notes |\n|---|---:|---:|\n| After-tax yield | 4.4% × 0.75 = 3.3% | 3.5% |\n| Taxable-equivalent yield | 4.4% | 3.5% ÷ 0.75 = 4.67% |\n| After-tax income on $2,000,000 | $66,000 | $70,000 |\n\nBoth comparisons pick the municipal notes. The notes come out ahead at any tax rate above 1 - 3.5 ÷ 4.4, about 20.5%, and Polar's rate is 25%.\n\nThe comparison is fair only because the stem says the two are of similar risk and maturity. A higher yield is often pay for more risk, and for surplus cash, safety and liquidity come first. That is why the answer is $70,000. See [Comparing After-Tax Yields](/bar/business-analysis-prospective/working-capital-management#comparing-after-tax-yields).",
+      "followups": [
+        "What if Polar's tax rate were 20%?",
+        "Are money market funds taxable or tax-exempt?",
+        "Why doesn't the 7% bank line matter here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00376.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Commercial paper, pretax.** $2,000,000 × 4.4% = $88,000.\n2. **Commercial paper, after tax.** $88,000 × (1 - 25%) = $66,000.\n3. **Municipal notes.** $2,000,000 × 3.5% = $70,000, exempt from federal income tax, so $70,000 after tax.\n4. **Pick the better one.** $70,000 is more than $66,000, so Polar buys the notes.\n5. **Check with yields.** The notes' taxable-equivalent yield is 3.5% ÷ 0.75 = 4.67%, above the commercial paper's 4.4%.\n\nThe answer is $70,000.\n\nThe bank line's 7% does not enter, because Polar has nothing drawn on it to repay. On the exam, a grossed-up amount like $93,333 is a yardstick for comparing yields, not income anyone receives.",
+      "followups": [
+        "What if the commercial paper yielded 5%?",
+        "What if Polar had $2,000,000 drawn on its line?",
+        "How does a tax-exempt money market fund fit in?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00376.mcq-explain-choices": 1,
+    "MCQ-BAR-00376.mcq-concept": 1,
+    "MCQ-BAR-00376.mcq-steps": 1
+  }
+}

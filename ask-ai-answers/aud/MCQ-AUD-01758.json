@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01758",
+  "hash": "e9be2f36e19a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01758.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is May 12, Year 2. A separate report on supplementary information is dated no earlier than the date the auditor completed its procedures on the information.\n\n**February 26, Year 2.** This is the date of the report on the financial statements. The separate report refers to that report and its date, but it covers work done later, on the schedule. Dating it February 26 would claim the firm had finished work it had not yet started.\n\n**March 31, Year 2.** This is when Panda posted the audited statements on its website, which makes them readily available, as an \"in relation to\" opinion on a schedule issued separately requires. That date tells whether the opinion is possible, not when the firm finished its procedures.\n\n**May 12, Year 2.** This is the answer. The firm completed its procedures on the schedule that day, and the separate report may not be dated before it.\n\n**May 29, Year 2.** This is the date Panda will send the schedule and the report to the supplier, and the date by which management represents that the audited statements will be readily available. The report may not be dated earlier than May 12, but nothing makes it wait until the schedule is issued.\n\n| Date | Event | Role in the separate report |\n|---|---|---|\n| February 26, Year 2 | Report on the financial statements | Referred to in the separate report |\n| March 31, Year 2 | Statements posted on the website | Makes them readily available |\n| May 12, Year 2 | Procedures on the schedule completed | Earliest date of the separate report |\n| May 29, Year 2 | Schedule and report issued | Deadline for readily available statements |",
+      "followups": [
+        "What else must the separate report say about the audit?",
+        "What representation does management give about the statements?",
+        "What if Panda had only offered to mail the statements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01758.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a separate report on supplementary information is put together and dated. In plain English: when a schedule travels without the financial statements, the auditor's report on it has to point back to the audit it rests on, but its date reflects the extra work on the schedule.\n\n**The rule.** The auditor may report on supplementary information in a separate report instead of an other-matter paragraph. The opinion is still \"in relation to the financial statements as a whole,\" so the statements must be readily available: a user can obtain them without any further action by the entity, as with statements posted on its website. Management represents in writing that it will make the audited statements readily available to the intended users no later than the date it issues the supplementary information and the auditor's report on it. The separate report states that the auditor audited the statements, refers to its report on them with that report's date, the nature of the opinion, and any modification, and is dated no earlier than the date the auditor completed its procedures on the supplementary information.\n\n**Applied here.** Panda's statements were readily available from March 31, when they went up on its website. The separate report refers to the February 26 report and its unmodified opinion. The firm finished its procedures on the schedule on May 12, so that is the earliest date the report may carry.\n\nSee [Reporting Separately From the Financial Statements](/aud/completing-the-audit-and-reporting/supplementary-information#reporting-separately-from-the-financial-statements).",
+      "followups": [
+        "Are statements sent only on request readily available?",
+        "What if the opinion on the statements had been qualified?",
+        "Could the firm report in an other-matter paragraph instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01758.mcq-explain-choices": 1,
+    "MCQ-AUD-01758.mcq-concept": 1
+  }
+}

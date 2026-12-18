@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00878",
+  "hash": "17906bf68a31",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00878.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $55,000. The amount at risk is what Logan could actually lose: the cash put in, plus borrowed amounts backed by Logan's personal liability or by Logan's property outside the activity, up to that property's fair market value.\n\n**$37,000.** This counts the pledged stock at its $12,000 adjusted basis: $25,000 + $12,000. Adjusted basis is the measure for property contributed to the activity. A loan secured by property that is not used in the activity is at risk up to the property's fair market value, here $30,000.\n\n**$55,000.** This is the answer. The $25,000 of cash is at risk. The $40,000 stock-secured loan is nonrecourse, but if it goes unpaid, Logan loses the stock, so it is at risk up to the stock's $30,000 value. $25,000 + $30,000 = $55,000.\n\n**$65,000.** This counts the whole $40,000 stock-secured loan: $25,000 + $40,000. Logan cannot lose more than the stock itself, so the loan counts only up to the stock's $30,000 fair market value.\n\n**$90,000.** This counts every dollar borrowed, including the $50,000 equipment loan, which would put more than the whole loss at risk. The equipment loan is nonrecourse and secured only by property used in the business, so the lender's only remedy is the equipment, and Logan has nothing more to lose. Qualified nonrecourse financing is an exception for real estate only.\n\nOf the $90,000 loss, $55,000 clears §465 and $35,000 is suspended until Logan's amount at risk increases.",
+      "followups": [
+        "What if Logan personally guaranteed the equipment loan?",
+        "How would a bank mortgage on business real estate count?",
+        "When can Logan use the suspended $35,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00878.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The at-risk rules limit a loss to the amount the taxpayer could actually lose in the activity. Money put in counts. Money borrowed counts only if the taxpayer is on the hook for it, either personally or through other property the lender could take.\n\nThe rule in §465: the amount at risk includes cash contributed, the adjusted basis of property contributed, debt for which the taxpayer is personally liable, and debt secured by the taxpayer's property not used in the activity, up to that property's fair market value. Nonrecourse debt secured only by the activity's own property is not at risk, except qualified nonrecourse financing on real estate. The loss allowed is limited to the amount at risk at year end, and the excess is carried forward in the same activity.\n\nApplied to Logan:\n\n| Item | At risk |\n|---|---|\n| Cash contributed | $25,000 |\n| Loan secured by Panda stock, limited to its $30,000 value | $30,000 |\n| Nonrecourse equipment loan | $0 |\n| Total | $55,000 |\n\nSo $55,000 of the $90,000 loss clears the at-risk limit, and $35,000 is suspended. Because Logan works full time in the business, the passive rules do not limit the $55,000. See [At-Risk Rules (IRC §465)](/tcp/passive-activity-and-at-risk-loss-limitations#at-risk-rules-irc-465).",
+      "followups": [
+        "Does contributed property count at basis or value?",
+        "Why does real estate debt get an exception?",
+        "Do the at-risk rules apply to C corporations?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00878.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with cash.** Logan contributed $25,000 of cash, all of it at risk.\n2. **Test the stock-secured loan.** It is nonrecourse but secured by property outside the business, so it counts up to the stock's fair market value: the lesser of $40,000 and $30,000, or $30,000. The stock's $12,000 basis does not matter.\n3. **Test the equipment loan.** It is nonrecourse, secured only by business property, and not real estate financing, so it adds $0.\n4. **Total the amount at risk.** $25,000 + $30,000 + $0 = $55,000.\n5. **Compare with the loss.** The loss allowed is the lesser of the $90,000 loss and the $55,000 at risk: $55,000. The other $90,000 - $55,000 = $35,000 is suspended.\n\nThe answer is $55,000. On the exam, list each source of money and ask of each: who loses if the business fails?",
+      "followups": [
+        "What happens to the $35,000 next year?",
+        "Would repaying the stock-secured loan change the amount at risk?",
+        "What if the stock were worth $50,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00878.mcq-explain-choices": 1,
+    "MCQ-TCP-00878.mcq-concept": 1,
+    "MCQ-TCP-00878.mcq-steps": 1
+  }
+}

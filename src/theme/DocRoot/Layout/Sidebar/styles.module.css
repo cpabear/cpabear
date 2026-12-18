@@ -1,0 +1,165 @@
+/* Docusaurus's own sidebar column (copied from @docusaurus/theme-classic,
+   which sets --doc-sidebar-width here too; custom.css sets it for this book),
+   then the folded sidebar beside Ask AI. */
+
+.docSidebarContainer {
+  display: none;
+}
+
+@media (min-width: 997px) {
+  .docSidebarContainer {
+    display: block;
+    width: var(--doc-sidebar-width);
+    margin-top: calc(-1 * var(--ifm-navbar-height));
+    border-right: 1px solid var(--ifm-toc-border-color);
+    will-change: width;
+    transition: width var(--ifm-transition-fast) ease;
+    clip-path: inset(0);
+  }
+
+  .docSidebarContainerHidden {
+    width: 30px;
+    cursor: pointer;
+  }
+
+  .sidebarViewport {
+    top: 0;
+    position: sticky;
+    height: 100%;
+    max-height: 100vh;
+  }
+
+  /* The navbar hides on scroll, and Docusaurus keeps a copy of the logo at
+     the top of the sidebar, under the navbar, to show in its place. The book
+     leaves the logo out and keeps the navbar's room as padding instead, which
+     goes while the navbar is hidden, so the chapter links rise into its
+     place, sliding up with the navbar, and come back down when it returns.
+     Docusaurus shows the logo with display: flex !important from its own
+     cascade layer, which an !important here cannot beat, so it is folded to
+     no height instead. */
+  .sidebarViewport [class*="sidebarLogo"] {
+    visibility: hidden;
+    min-height: 0;
+    max-height: 0;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  .sidebarViewport > div {
+    padding-top: var(--ifm-navbar-height);
+    transition: padding-top var(--ifm-transition-fast) ease;
+  }
+
+  :global(html):has(:global(.navbar)[class*="navbarHidden"]) .sidebarViewport > div {
+    padding-top: 0;
+  }
+
+  /* Folded beside Ask AI: a rail as wide as --doc-sidebar-rail-width
+     (custom.css), holding one button that sticks just under the navbar. The
+     clip is lifted, so the sidebar can slide out past the rail. */
+  .folded {
+    flex-shrink: 0;
+    width: var(--doc-sidebar-rail-width);
+    clip-path: none;
+  }
+
+  /* The rail starts under the navbar (the column's negative top margin), so
+     its padding clears the navbar, and it lets clicks through to the navbar
+     where the two overlap. Stuck, it follows the navbar's bottom edge
+     (--ask-ai-top, from Ask AI's panel), so its button rises with the panel
+     and the slid-out sidebar when the navbar scrolls away. It sits above the
+     slid-out sidebar, so the same button puts the sidebar away, and below
+     the navbar. */
+  .rail {
+    position: sticky;
+    top: calc(var(--ask-ai-top, var(--ifm-navbar-height)) - var(--ifm-navbar-height));
+    z-index: calc(var(--ifm-z-index-fixed) - 1);
+    display: flex;
+    justify-content: center;
+    padding-top: calc(var(--ifm-navbar-height) + 0.75rem);
+    pointer-events: none;
+  }
+
+  /* A 2rem round icon button, like the navbar's. */
+  .railButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--ifm-navbar-link-color);
+    cursor: pointer;
+    pointer-events: auto;
+    transition: background-color var(--ifm-transition-fast);
+  }
+
+  .railButton svg {
+    width: 1.25rem;
+    height: 1.25rem;
+  }
+
+  .railButton:hover,
+  .railButton[aria-expanded="true"] {
+    background: var(--ifm-color-emphasis-200);
+  }
+
+  .railButton:focus-visible {
+    outline: 2px solid var(--ifm-color-primary);
+    outline-offset: 2px;
+  }
+
+  /* The sidebar, slid out over the page from the left edge: from the navbar
+     down, on the page background, with a hairline and a soft shadow on its
+     right, like the reader settings panel that also floats over a chapter.
+     Its top leaves room for the rail's button. Hidden, it stays in the page
+     for the sidebar's own scripts but is out of reach. */
+  .slideOut {
+    position: fixed;
+    top: var(--ask-ai-top, var(--ifm-navbar-height));
+    bottom: 0;
+    left: 0;
+    z-index: calc(var(--ifm-z-index-fixed) - 2);
+    width: var(--doc-sidebar-width);
+    height: auto;
+    max-height: none;
+    padding-top: calc(0.75rem + 2rem + 0.5rem);
+    border-right: 1px solid var(--cpab-hairline);
+    background: var(--cpab-page-background);
+    box-shadow: var(--ifm-global-shadow-md);
+    visibility: hidden;
+    opacity: 0;
+    transform: translateX(-0.75rem);
+    transition:
+      opacity var(--ifm-transition-fast) ease,
+      transform var(--ifm-transition-fast) ease,
+      visibility var(--ifm-transition-fast);
+  }
+
+  .slideOutShown {
+    visibility: visible;
+    opacity: 1;
+    transform: none;
+  }
+
+  /* Inside it, the sidebar fills the height with no room kept for the navbar
+     or the announcement bar: the slid-out sidebar itself starts under the
+     navbar. */
+  :global(html) .sidebarViewport.slideOut > div {
+    padding-top: 0;
+    transition: none;
+  }
+
+  .slideOut nav {
+    margin-bottom: 0;
+  }
+}
+
+@media (min-width: 997px) and (prefers-reduced-motion: reduce) {
+  .slideOut {
+    transform: none;
+  }
+}

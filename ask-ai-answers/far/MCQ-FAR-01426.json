@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01426",
+  "hash": "adf2fe5763ae",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01426.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $4.08. Potentially dilutive securities are added one at a time, from the lowest incremental EPS to the highest, and each is compared with EPS as it stands after the more dilutive ones are in, not with basic EPS.\n\n**$4.08.** This is the answer. The options ($0 per incremental share) go first: $1,000,000 ÷ 220,000 = $4.55. The bonds ($1.50) go next: $1,060,000 ÷ 260,000 = $4.08. The preferred stock ($4.50) would raise EPS from $4.08, so it is antidilutive and excluded.\n\n**$4.11.** This includes all three securities: $1,150,000 ÷ 280,000. It treats the preferred stock as dilutive because its $4.50 is below basic EPS of $5.00. But by the time the preferred is tested, EPS has fallen to $4.08, and adding a security at $4.50 per share raises it to $4.11.\n\n**$4.42.** This includes only the bonds: $1,060,000 ÷ 240,000. Tried one at a time against basic EPS, the bonds lower EPS the most, but diluted EPS does not stop at the single best security. Every security that lowers EPS stays in, so the options are included as well.\n\n**$5.00.** This is basic EPS, $1,000,000 ÷ 200,000, with no securities included. The options and the bonds both lower EPS, so diluted EPS must be below $5.00.\n\n| Order | Security | Incremental EPS | EPS after adding |\n|---|---|---:|---:|\n| 1 | Options | $0.00 | $4.55 |\n| 2 | Bonds | $1.50 | $4.08 |\n| 3 | Preferred stock | $4.50 | $4.11, antidilutive |",
+      "followups": [
+        "What if Polar had a loss from continuing operations?",
+        "How would Polar disclose the excluded preferred stock?",
+        "Why rank the securities by incremental EPS first?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01426.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests antidilution and the order in which potentially dilutive securities are tested.\n\nThe idea: diluted EPS shows the maximum potential dilution of earnings. A security that would raise EPS (or reduce a loss per share) is antidilutive and left out. Whether a security dilutes depends on the EPS it is compared with, and that EPS falls as more dilutive securities are added, so the order matters.\n\nThe rule: compute each security's incremental EPS, the increase in the numerator divided by the increase in the denominator. Rank the securities from most dilutive to least dilutive (lowest incremental EPS first), and add them one at a time. Stop when the next security would raise EPS.\n\nApplied to Polar: basic EPS is $5.00. The incremental amounts are options $0, bonds $1.50, and preferred stock $4.50. Adding the options lowers EPS to $4.55, and adding the bonds lowers it to $4.08. The preferred stock's $4.50 is below basic EPS but above $4.08, so adding it would raise EPS to $4.11. It is antidilutive, and diluted EPS is $4.08.\n\nSee [Antidilution](/far/specialized-reporting/public-company-reporting#antidilution).",
+      "followups": [
+        "Are options always the most dilutive security?",
+        "What is the control number in the antidilution test?",
+        "Must Polar disclose the excluded preferred stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01426.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Basic EPS.** $1,000,000 ÷ 200,000 = $5.00.\n2. **Incremental EPS for each security.** Preferred stock: $90,000 ÷ 20,000 = $4.50. Bonds: $60,000 ÷ 40,000 = $1.50. Options: $0 ÷ 20,000 = $0.\n3. **Rank, lowest first.** Options, bonds, preferred stock.\n4. **Add the options.** $1,000,000 ÷ 220,000 = $4.55. Lower, so keep them.\n5. **Add the bonds.** $1,060,000 ÷ 260,000 = $4.08. Lower, so keep them.\n6. **Test the preferred stock.** $4.50 is above $4.08. Adding it gives $1,150,000 ÷ 280,000 = $4.11, higher, so leave it out.\n\nDiluted EPS is $4.08. On the exam, compare each security with the running EPS, not with basic EPS.",
+      "followups": [
+        "What if the preferred stock added only $70,000?",
+        "How are the options' incremental shares computed?",
+        "What if the bonds had been issued at midyear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01426.mcq-explain-choices": 1,
+    "MCQ-FAR-01426.mcq-concept": 1,
+    "MCQ-FAR-01426.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00897",
+  "hash": "02c15766f22a",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00897.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the term that passes anything left to the grandson at 21, or to his estate if he dies sooner. With it, the trust meets all three §2503(c) tests, so the $15,000 is a present interest within the $19,000 annual exclusion.\n\n**Passes at 25, or to his estate.** The trust must pay what is left to the child at 21. Holding it until 25 fails that test, so the transfer would be a future interest, and all $15,000 would be a taxable gift.\n\n**Passes at 21, or to his sister.** This gets the age right but fails the third test. If the child dies before 21, the property must go to the child's estate, or as the child appoints. Sending it to a sibling fails that test.\n\n**Stays in trust until 30, with income paid to him.** The property itself must pass to the child at 21. Paying him the income after 21 is not enough, so the trust fails the second test.\n\n**Passes at 21, or to his estate.** This is the answer. Morgan's trust already lets the trustee spend income and principal for the grandson before 21, and these terms meet the other two tests.\n\n| §2503(c) test | Morgan's trust with these terms |\n|---|---|\n| Trustee may spend the property and income for the child before 21 | Yes, already in the trust |\n| Anything left passes to the child at 21 | Yes |\n| If the child dies before 21, it goes to the child's estate or as the child appoints | Yes |\n\nA gift to a custodian under the Uniform Transfers to Minors Act, or a trust with a Crummey withdrawal power, would have reached the same result by a different route.",
+      "followups": [
+        "Why is a custodial account a present interest?",
+        "When would a Crummey trust be the better choice?",
+        "What if the trust paid out to him at 30 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00897.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a gift in trust for a young child can still qualify for the annual exclusion.\n\nThe idea: the annual exclusion applies only to present interests, gifts the donee can use or enjoy now. A trust that simply holds property until a child is older gives the child only a future interest, so the gift would be fully taxable. Yet donors rarely want a young child controlling property. The law offers three ways around the problem: a custodian under the Uniform Transfers to Minors Act, a §2503(c) trust, and a trust with a Crummey withdrawal power.\n\nThe rule for a §2503(c) trust has three parts: the trustee may spend the property and its income for the child before 21; anything left passes to the child at 21; and if the child dies before 21, the property goes to the child's estate or as the child appoints. A trust that meets all three is treated as a present interest even though the child cannot reach the property yet.\n\nApplied to Morgan: her trust already allows spending for the grandson before 21 and gives him no withdrawal right, so it must rely on §2503(c). Adding terms that pass anything left to him at 21, or to his estate if he dies sooner, completes the tests. The $15,000 then falls within the $19,000 exclusion, and there is no taxable gift. Any of the other terms leaves the transfer a future interest.\n\nSee [Gifts to Minors](/tcp/gift-taxation#gifts-to-minors).",
+      "followups": [
+        "How does a Crummey power make a trust gift qualify?",
+        "What happens to a trust that pays out at 30?",
+        "Does a custodial gift let the child control the money?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00897.mcq-explain-choices": 1,
+    "MCQ-TCP-00897.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00672",
+  "hash": "58dacb6c17e2",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00672.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the statement implies a component that does not exist. A description must present the system actually implemented, and Bear Co. has no standby site: it has a lease and a plan.\n\n**As acceptable, since the lease for the Denver site is signed.** A signed lease is not a standby site. Nothing is installed in Denver and no data is replicated there, so the statement describes infrastructure that does not exist during the period.\n\n**As acceptable if the description gives the planned start date.** Plans for the future are not part of the system during the period, so adding a start date does not fix the statement. Management could describe its plans in a separate section of other information, which the opinion does not cover, but the statement must come out of the description.\n\n**As implying a component that does not exist.** This is the answer. DC section 200 says a description is not presented in accordance with the description criteria if it states or implies that IT components exist when they do not. The Denver site, and the nightly replication to it, are a plan, not a component of the system.\n\n**As an operating deviation in the replication control.** A deviation is an instance in which an implemented control did not operate as designed. Replication to Denver was never implemented, so there is no control to deviate. The problem is in the description, not in the operation of a control.\n\nOnce the statement comes out, the service auditor evaluates whether the availability criteria are met without a standby site. If management refused to remove it, the opinion on the description would be modified.",
+      "followups": [
+        "Where could Bear Co. describe its Denver plans instead?",
+        "Would the missing standby site affect the availability opinion?",
+        "What if replication started halfway through the period?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00672.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first requirement of a SOC 2® description: it presents the system actually implemented.\n\nThe idea: users read the description as a statement of fact about the system during the period. A sentence saying data \"is replicated each night to a standby site\" tells them Bear Co. can recover if its primary data center fails. If no standby site exists, users would rely on a recovery capability that is not there, and the service auditor's opinion would seem to back it.\n\nThe rule: DC section 200 says a description is not presented in accordance with the description criteria if it states or implies that IT components exist when they do not, states or implies that controls are performed when they are not, or contains claims that cannot be objectively evaluated. It helps to keep a description problem apart from a control problem:\n\n| | Description misstatement | Operating deviation |\n|---|---|---|\n| What happened | The description presents something that is not part of the system | A control that is part of the system failed to operate as designed in some instance |\n| Bear Co.'s case | Denver is leased but empty; replication has never run | Would require replication to have been implemented and then missed a night |\n| What it affects | The opinion on the description | The opinion on operating effectiveness |\n\nBear Co. has signed a lease and planned replication for next year, so the standby site is a plan. The statement implies a component that does not exist, and Bear Co. should remove it, perhaps describing its plans in other information instead. The service auditor then considers whether the availability criteria are met without the site. See [The SOC 2® Description Criteria, One by One](/isc/soc-engagements/the-system-description#the-soc-2-description-criteria-one-by-one).",
+      "followups": [
+        "What is other information in a SOC 2® report?",
+        "Does the same rule apply to controls not performed?",
+        "What makes a statement impossible to evaluate objectively?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00672.mcq-explain-choices": 1,
+    "MCQ-ISC-00672.mcq-concept": 1,
+    "MCQ-ISC-00672.mcq-remember": 1
+  }
+}

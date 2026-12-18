@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01058",
+  "hash": "d14a166387bd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01058.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $50,000. Only cash paid at the purchase or soon after it is an investing outflow. When the seller finances the rest over a longer term, the later principal payments repay debt and are financing outflows.\n\n**$50,000; $50,000.** This is the answer. The $50,000 paid on July 1 is the investing outflow for the machine. The $50,000 of principal paid on December 31 repays the three-year note to the manufacturer, a financing outflow.\n\n**$50,000; $59,000.** This adds the $9,000 of interest to financing. Under U.S. GAAP, interest paid is an operating outflow, even when the debt is financing and even when the lender is the seller of the machine.\n\n**$100,000; $0.** This treats the December principal payment as more of the machine's purchase price. Payments to the seller count as investing only when made at the purchase or soon after it. The manufacturer financed the balance over three years, so the note is debt and paying its principal is financing.\n\n**$200,000; $50,000.** This reports the machine's full $200,000 cost as an investing outflow, as if the note were cash. No cash moved for the $150,000 financed by the note on July 1; that part is a noncash investing and financing activity, disclosed if significant.\n\n| Cash flow or item | Amount | Where it goes |\n|---|---:|---|\n| Payment at purchase | $50,000 | Investing |\n| Principal on the note | 50,000 | Financing |\n| Interest on the note | 9,000 | Operating |\n| Machine financed by the note | 150,000 | Noncash disclosure |",
+      "followups": [
+        "How is the $20,000 of depreciation reported?",
+        "What if the manufacturer's invoice were due in 30 days?",
+        "How should Kodiak disclose the $150,000 note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01058.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how cash flows for equipment bought partly on credit are classified. The idea: the statement reports cash when it moves and classifies it by what the payment really is. Paying for the machine at the time of purchase is buying a long-term asset. Paying off a loan later, even a loan from the seller, is repaying debt.\n\nThe rule from the chapter: an amount owed to an equipment vendor is not an operating liability. When the entity pays the vendor at the purchase or soon after it, the payment is an investing outflow. When the seller instead finances the purchase over a longer term, the later principal payments are financing outflows, as with a mortgage note given to the seller of a building. The financed part of the purchase moves no cash and is a noncash investing and financing activity, disclosed if significant. Interest paid on the note is operating, like all interest paid.\n\nApplied to Kodiak:\n\n- July 1: $50,000 paid in cash, an investing outflow. The $150,000 note is disclosed as noncash.\n- December 31: $50,000 of principal, a financing outflow, and $9,000 of interest, an operating outflow.\n- The $20,000 of depreciation is a noncash add-back in operating activities.\n\nSo Kodiak reports $50,000 in investing and $50,000 in financing. The chapter covers this in [Payables for Equipment](/far/financial-statement-presentation/statement-of-cash-flows#payables-for-equipment).",
+      "followups": [
+        "Why is an equipment payable left out of working capital adjustments?",
+        "How is a building bought with a seller mortgage reported?",
+        "Is equipment acquired under a finance lease disclosed too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01058.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Split the purchase into cash and credit.** $200,000 cost = $50,000 cash + $150,000 note.\n2. **Classify the cash at purchase.** The $50,000 paid on July 1 is an investing outflow.\n3. **Set aside the note.** The $150,000 financed by the manufacturer moved no cash; disclose it as a noncash investing and financing activity.\n4. **Split the December payment.** $59,000 paid = $50,000 principal + $9,000 interest.\n5. **Classify each part.** Principal on seller financing over three years: $50,000 financing. Interest: $9,000 operating.\n6. **Leave depreciation in operating.** The $20,000 is a noncash adjustment to net income.\n\nInvesting $50,000; financing $50,000. Exam habit: for any purchase on credit, ask how long the seller is financing it; payment at or soon after the purchase is investing, and principal on longer-term seller financing is financing.",
+      "followups": [
+        "What if Kodiak had paid the whole $200,000 in cash?",
+        "How does the indirect method treat the note at year-end?",
+        "Where is the $9,000 of interest disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01058.mcq-explain-choices": 1,
+    "MCQ-FAR-01058.mcq-concept": 1,
+    "MCQ-FAR-01058.mcq-steps": 1
+  }
+}

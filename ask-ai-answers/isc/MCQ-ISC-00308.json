@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00308",
+  "hash": "c073767e4025",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00308.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to trace an actual over-limit order through the ERP and inspect its approval. A walkthrough confirms a description by looking at what really happened to a real transaction, not by collecting more descriptions.\n\n**Trace an actual over-limit order through the ERP and inspect its approval.** This is the answer. A real order that would have taken a customer over its limit shows whether the system actually blocked it, whether the credit manager's approval was recorded in the system before the order was released, and who released it. That is observation and inspection, the evidence of what actually happens.\n\n**Ask the credit manager to describe the approval process in the same detail.** A second person's account corroborates the first, but it is still inquiry. The chapter's point is that people describe a process the way it is supposed to work, so two matching descriptions can both be wrong about what the system does.\n\n**Read the narrative to see whether it describes the block in the same way.** The narrative is the documentation the walkthrough is reconciling. If the supervisor's description agrees with it, that only shows that the description and the documentation agree with each other. Neither has been compared with the system.\n\n**Obtain a signed statement from the supervisor that the block works.** A signature makes the inquiry formal and written, but it is still her word. It adds no evidence of how the ERP behaves with a real order.\n\nEven the traced order shows only that the block and approval have been implemented. Whether the block worked all year takes more testing, such as testing the system's configuration and the IT general controls that keep it from changing.",
+      "followups": [
+        "How would the auditor test the block over the whole year?",
+        "What would make the credit block a control gap?",
+        "Why aren't two matching descriptions good enough evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00308.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a walkthrough cannot rest on inquiry alone.\n\nThe idea in plain English: people asked how a process works tend to describe how it is supposed to work. Shortcuts, overrides, and workarounds rarely come up in the description. So a walkthrough pairs each question with evidence: the reviewer watches the step or inspects the document, screen, log, or approval it leaves behind.\n\nThe chapter's walkthrough has four parts: list each step, document, system, and control the documentation describes; select a real transaction (or one for each significant variation) and trace it from initiation through processing, recording, and reporting; at each step, ask the person what they do and inspect the evidence; and compare what was observed with the documentation, recording every difference and its cause.\n\n| Kind of evidence | Example here | Shows what actually happens? |\n|---|---|---|\n| Inquiry, spoken or written | The supervisor's or credit manager's description, a signed statement | No |\n| The documentation itself | The narrative | No, it is what is being tested |\n| Tracing and inspection | A real over-limit order, its block, approval, and release in the ERP | Yes |\n\nApplied to Panda Industries, the supervisor has described an automated block with an approval in the system. The only choice that tests her description against reality is tracing an actual over-limit order and inspecting the approval and who released it. That confirms the control has been implemented. It does not show the control operated all year. See [The Walkthrough](/isc/data-management/reconciling-and-improving-processes#the-walkthrough).",
+      "followups": [
+        "What does a reconciliation table record for each difference?",
+        "When should a walkthrough trace more than one transaction?",
+        "What if the ERP released the order with no approval?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00308.mcq-explain-choices": 1,
+    "MCQ-ISC-00308.mcq-concept": 1,
+    "MCQ-ISC-00308.mcq-remember": 1
+  }
+}

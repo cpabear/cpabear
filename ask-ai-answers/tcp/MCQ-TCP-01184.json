@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01184",
+  "hash": "9938b1a5e4d6",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01184.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $8,000. A donee takes the donor's basis, but when the property was worth less than that basis at the time of the gift, a loss is measured from the lower value under the dual basis rule.\n\n**$0.** This applies the result for a price between the two bases. A sale between the basis for loss ($70,000) and the basis for gain ($90,000) produces neither gain nor loss, but Morgan's $62,000 price is below both, so she has a loss.\n\n**$8,000.** Morgan's basis for a loss is the $70,000 value at the gift, so her loss is $70,000 - $62,000 = $8,000.\n\n**$20,000.** This is the $90,000 - $70,000 decline while her uncle owned the land. The dual basis rule keeps exactly that decline from passing to Morgan; her loss is only the decline after the gift.\n\n**$28,000.** This is the draft's loss, measured from her uncle's $90,000 basis. Using the donor's basis for a loss would let the uncle's unrealized loss be deducted by someone else, which the rule prevents.\n\n| Sale price | Basis used | Result |\n|---|---|---|\n| Above $90,000 | $90,000 | Gain |\n| $70,000 to $90,000 | None | No gain or loss |\n| Below $70,000 | $70,000 | Loss |\n\nNo gift tax was paid, so no basis increase for gift tax comes into play.",
+      "followups": [
+        "What if Morgan had sold the land for $95,000?",
+        "How does a gift's holding period work for the donee?",
+        "How is inherited property's basis different from a gift's?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01184.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the basis a donee uses when gifted property is sold, and the dual basis rule for property that had lost value before the gift.\n\nThe idea: a gift passes the donor's history to the donee. The donee generally takes over the donor's adjusted basis and holding period, so the donor's unrealized gain is taxed when the donee sells. But the law does not let a donor shift an unrealized loss to someone else to deduct.\n\nThe rule: the donee takes the donor's adjusted basis. If the property was worth less than the donor's basis at the time of the gift, a loss is measured from that lower value. A gain is still measured from the donor's basis, and a price between the two gives neither gain nor loss.\n\nApplied to Morgan: her uncle's basis was $90,000 and the land was worth $70,000 at the gift. She sold for $62,000, below both figures, so she has a loss measured from $70,000: $8,000, a capital loss on Form 8949 because she held the land as an investment. The draft used the uncle's $90,000 basis and overstated the loss by the $20,000 decline that occurred while he owned the land.\n\nSee [Inherited and Gifted Property](/tcp/property-transactions/how-to-review-asset-disposition-schedules#inherited-and-gifted-property).",
+      "followups": [
+        "What if Morgan's uncle had died and left her the land?",
+        "What records should a reviewer request for gifted property?",
+        "What if Morgan sold the land for $80,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01184.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the donor's basis.** $90,000.\n2. **Compare it with the value at the gift.** $70,000 is lower, so the dual basis rule applies.\n3. **Set both bases.** Basis for gain is $90,000; basis for loss is $70,000.\n4. **Place the price.** $62,000 is below both, so the sale is a loss measured from $70,000.\n5. **Compute.** $70,000 - $62,000 = $8,000 loss.\n\nMorgan reports an $8,000 capital loss. On the exam, when gifted property was worth less than the donor's basis at the gift, set out both bases before computing, then see where the price falls.",
+      "followups": [
+        "What if the price had been between the two bases?",
+        "How would the answer change if the land were inherited?",
+        "What if the land had been worth $95,000 at the gift?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01184.mcq-explain-choices": 1,
+    "MCQ-TCP-01184.mcq-concept": 1,
+    "MCQ-TCP-01184.mcq-steps": 1
+  }
+}

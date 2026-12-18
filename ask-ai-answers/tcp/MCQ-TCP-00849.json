@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00849",
+  "hash": "ea1970f90a41",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00849.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,650. The conversion is taxed at the 24% bracket rate and also costs part of the child tax credit, because it pushes MAGI over the $400,000 phase-out threshold.\n\n**$250.** This is the credit the conversion takes away: MAGI rises to $405,000, $5,000 over the threshold, and 5 × $50 = $250. But the $10,000 converted is itself taxable income, at 24%.\n\n**$2,400.** This prices the conversion at the bracket rate alone, 24% × $10,000. It misses the phase-out: the part of the conversion above $400,000 of MAGI also shrinks the credit.\n\n**$2,460.** This treats the $250 of lost credit as if it were a lost deduction, worth 24% × $250 = $60. A credit reduces tax dollar for dollar, so losing $250 of credit adds the full $250 of tax.\n\n**$2,650.** This is the answer: $2,400 of tax on the conversion plus $250 of lost credit. The effective marginal rate on the conversion is 26.5%.\n\nNote that the reduction depends on how far MAGI goes past $400,000, not on the size of the whole conversion: only the last $5,000 of it is above the threshold. The reduction also applies to the family's total credit, not to each child's credit separately. A Roth conversion is not net investment income, and the couple has no investment income, so the NIIT does not apply.",
+      "followups": [
+        "What if their MAGI were already $420,000?",
+        "Would converting only $5,000 avoid the credit reduction?",
+        "What is the effective rate in the SALT phase-down zone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00849.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the effective marginal rate when extra income also shrinks a credit.\n\nMany benefits shrink as income rises, so one more dollar of income can cost more than the bracket rate: it is taxed, and it also takes away part of a deduction or credit. The effective marginal rate is the change in total tax divided by the change in income, and the reliable way to find it is to run the projection with and without the extra income.\n\nFor the child tax credit, the chapter's table lists the interaction for a 2026 joint return: above $400,000 of MAGI, each extra $1,000 of income cuts the credit by $50. A credit comes straight off the tax, so each lost dollar of credit is a full dollar of tax, not a dollar of deduction worth the bracket rate.\n\nHere, Sage and Emery are at $395,000 of MAGI, so the first $5,000 of the conversion costs only 24%. The last $5,000 lifts MAGI to $405,000, which cuts the credit by 5 × $50 = $250. Taxable income rises from $362,800 to $372,800, all in the 24% bracket, so the conversion adds $2,400 of tax plus $250 of lost credit, $2,650 in all, a 26.5% effective rate.\n\nSee [The Marginal Rate That Matters](/tcp/individual-compliance-and-tax-planning/year-end-tax-planning#the-marginal-rate-that-matters).",
+      "followups": [
+        "How does the SALT cap phase-down raise the marginal rate?",
+        "When does the NIIT apply to income other than investment income?",
+        "Why run the projection twice instead of using the bracket rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00849.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find taxable income before the move.** $395,000 - $32,200 = $362,800, in the 24% bracket.\n2. **Add the conversion.** $362,800 + $10,000 = $372,800, still below $403,550, so the conversion is taxed at 24%: 24% × $10,000 = $2,400.\n3. **Check the credit phase-out.** MAGI rises from $395,000 to $405,000, which is $405,000 - $400,000 = $5,000 over the threshold.\n4. **Compute the credit lost.** $5,000 ÷ $1,000 = 5, and 5 × $50 = $250. The credit falls from 2 × $2,200 = $4,400 to $4,150.\n5. **Add.** $2,400 + $250 = $2,650.\n\nThe conversion adds $2,650 of tax after credits. On the exam, measure a phase-out from the threshold, not from the start of the extra income.",
+      "followups": [
+        "How much of the conversion fits below $400,000 of MAGI?",
+        "What is the effective rate on the last $5,000 converted?",
+        "Does the NIIT ever reach a Roth conversion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00849.mcq-explain-choices": 1,
+    "MCQ-TCP-00849.mcq-concept": 1,
+    "MCQ-TCP-00849.mcq-steps": 1
+  }
+}

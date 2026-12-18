@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00935",
+  "hash": "b9e2f9d23da6",
+  "answers": [
+    {
+      "id": "MCQ-REG-00935.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,000. Negligence damages are the loss the CPA's breach caused: what Bear paid that it would not have paid if the work had been done properly.\n\n**$5,000.** This refunds the fee. Bear would have paid the CPA's fee even if the election had been made, so the fee is not a loss the negligence caused. Negligence compensates the client's actual loss, not the price of the service.\n\n**$18,000.** This is the answer. Had the CPA made the election, Bear would have kept its deductions and owed $18,000 less tax. That extra tax exists only because the CPA fell short of the standard of a reasonably competent practitioner, so it is the loss the breach caused.\n\n**$23,000.** This adds the $5,000 fee to the $18,000 of extra tax. The extra tax is recoverable, but the fee is not, because Bear would have paid it in any event.\n\n**$58,000.** This treats all of Bear's tax as damages. Bear owed $58,000 - $18,000 = $40,000 whether or not the election was made, so only the $18,000 increase came from the negligence.\n\n| Item | Would Bear have paid it with proper work? | Recoverable |\n|---|---|---|\n| $40,000 of tax owed anyway | Yes | No |\n| $18,000 of extra tax | No | Yes |\n| $5,000 fee | Yes | No |\n\nThe test for every item is the same: would Bear have paid it if the CPA had done the work properly?",
+      "followups": [
+        "What if the election was a close judgment call?",
+        "Could Bear sue for breach of contract instead?",
+        "Which elements must Bear prove to win in negligence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00935.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what damages a client can recover in negligence. The idea is simple: negligence law puts the client where it would have been if the CPA had done the work properly, no better and no worse.\n\nThe client must prove four elements: duty, breach, causation, and damages. The standard is reasonable competence, not perfection. Damages are the actual loss the breach caused, so the test for any amount is whether the client would have paid it anyway.\n\nThat test sorts out the three amounts in Bear's case:\n\n- **Tax owed anyway.** Bear owed $40,000 whether or not the election was made. The CPA did not cause it, so it is not recoverable.\n- **Extra tax.** Bear paid $18,000 more because the CPA failed to make an election the facts clearly called for. A reasonably competent practitioner would have made it, so the CPA breached the standard and caused this loss.\n- **The fee.** Bear would have paid the $5,000 fee for properly done work too, so the negligence did not cause it.\n\nBear recovers $18,000. Compare a missed filing deadline: there the client recovers the penalties but not the tax itself, because it owed the tax anyway. Here the extra tax is recoverable because it would not exist without the error.\n\nThe chapter's section on [Negligence](/reg/ethics-and-federal-tax-procedures/legal-duties-and-responsibilities#negligence) works through a similar missed election.",
+      "followups": [
+        "Does ignoring Circular 230 help prove a breach?",
+        "What if Bear had withheld facts the CPA needed?",
+        "How do contract damages differ from negligence damages?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00935.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the claim.** The CPA owed Bear reasonable care and breached it by missing an election the facts clearly called for. The open question is damages.\n2. **Split the tax.** The return showed $58,000 of tax, including the $18,000 caused by the missed election. Tax owed anyway: $58,000 - $18,000 = $40,000.\n3. **Test each amount.** Ask whether Bear would have paid it if the work had been done properly:\n   - $40,000 of tax: yes, so not recoverable.\n   - $18,000 of extra tax: no, so recoverable.\n   - $5,000 fee: yes, so not recoverable.\n4. **Add the recoverable amounts.** $18,000 + $0 + $0 = $18,000.\n\nBear recovers $18,000. On the exam, run every amount in the facts through one question: would the client have paid this anyway?",
+      "followups": [
+        "How would 25% client fault change the recovery?",
+        "Is the fee ever recoverable as damages?",
+        "What if the IRS also charged Bear a penalty?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00935.mcq-explain-choices": 1,
+    "MCQ-REG-00935.mcq-concept": 1,
+    "MCQ-REG-00935.mcq-steps": 1
+  }
+}

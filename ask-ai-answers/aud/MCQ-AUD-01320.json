@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01320",
+  "hash": "0683dcf9b79f",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01320.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"It must be retained by, or accessible to, the Boston office.\" Under AS 1215, the office that issues the auditor's report is responsible for the documentation supporting it, and documentation of work by other auditors, including other offices of the same firm, must be retained by or accessible to that office.\n\n**Stays with the Vancouver office, which alone answers for it.** The Vancouver office performed the work, but the Boston office issues the report that relies on it. The PCAOB puts responsibility for the supporting documentation on the issuing office, so the work cannot sit out of its reach.\n\n**Retained by, or accessible to, the Boston office.** This is the answer. The Boston office must have the documentation or be able to get it, and it must obtain and retain specified documentation of the other auditors' work. This is one of the requirements the PCAOB adds beyond AU-C 230.\n\n**May be discarded once Boston releases its report.** Release starts the clocks; it does not end them. For an issuer, the file must be complete within 14 days of release and retained for 7 years from release, and nothing may be discarded after the documentation completion date.\n\n**Need not exist, since both offices are one firm.** AS 1215 treats auditors in other offices of the same firm as other auditors for this purpose. Their work supports Grizzly's report and must be documented like any other work.\n\nThe subsidiary's share of consolidated assets explains why the Boston team relies on the Vancouver work; the question is where the documentation of that work must be.",
+      "followups": [
+        "What is an engagement completion document?",
+        "How does the PCAOB treat work the file does not show?",
+        "How long must Grizzly's audit documentation be kept?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01320.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one of the PCAOB's documentation requirements that goes beyond AU-C 230: documentation of work performed by other auditors.\n\n**The idea.** In a group audit, parts of the work are often done by people outside the team that issues the report, such as another office of the same firm. The office that issues the report stands behind all of it, so it needs the record of that work within reach.\n\n**The rule.** Under AS 1215, the office issuing the auditor's report must obtain and retain specified documentation of work performed by other auditors, or have access to it. Other auditors include other offices of the same firm as well as affiliated and unaffiliated firms. The other PCAOB additions are the 14-day completion and 7-year retention rules, the presumption that undocumented work was not performed unless persuasive other evidence shows it was, and an engagement completion document identifying all significant findings or issues.\n\n**Applied here.** Boston issues Grizzly's report and uses the Vancouver office's work on the Canadian subsidiary. The documentation of that work must be retained by or accessible to Boston, and like the rest of the file it is kept for at least 7 years from the report release date.\n\nSee [PCAOB Requirements Beyond AU-C 230](/aud/ethics-professional-responsibilities-and-general-principles/engagement-documentation#pcaob-requirements-beyond-au-c-230).",
+      "followups": [
+        "What must an engagement completion document contain?",
+        "Can oral explanations overcome the PCAOB's documentation presumption?",
+        "When must Grizzly's final audit file be complete?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01320.mcq-explain-choices": 1,
+    "MCQ-AUD-01320.mcq-concept": 1
+  }
+}

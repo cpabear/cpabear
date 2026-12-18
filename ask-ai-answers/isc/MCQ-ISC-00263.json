@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00263",
+  "hash": "51a0872910f7",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00263.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is data control; logical access and segregation of duties. `GRANT` and `REVOKE` are the data control commands, and removing a user's right to change customer records is a logical access control.\n\n**Data definition; change management over the database structure.** Data definition commands are `CREATE`, `ALTER`, and `DROP`, which change tables, columns, and constraints. `REVOKE` changes who may act on the Customers table, not the table itself.\n\n**Data manipulation; approval of direct changes to production data.** Data manipulation commands are `INSERT`, `UPDATE`, and `DELETE`, which change rows. The statement names `UPDATE`, but only as the right being taken away; it changes no data.\n\n**Data query; confidentiality of the data users can read.** `SELECT` is the data query command, and its concern is who can read what. This statement removes a right to change data, not a right to read it.\n\n**Data control; logical access and segregation of duties.** This is the answer. After the statement, the sales clerk can no longer update Customers. That limits the clerk's access to what the job needs, and it keeps the person who records sales from changing customer records such as credit limits, which another function approves.",
+      "followups": [
+        "What statement would give the clerk read-only access?",
+        "Who should be allowed to run REVOKE?",
+        "Why do credit limits need separate approval?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00263.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the four categories of SQL commands and the control concern that goes with each.\n\n`SELECT` only reads. The other commands change data, change the database's structure, or change who may do either, so they are a controls topic as much as a syntax topic.\n\n| Category | Commands | What they do | Control concern |\n|---|---|---|---|\n| Data query | `SELECT` | Reads data | Confidentiality: who can read what |\n| Data manipulation (DML) | `INSERT`, `UPDATE`, `DELETE` | Add, change, or remove rows | Restricting, approving, and logging direct changes |\n| Data definition (DDL) | `CREATE`, `ALTER`, `DROP` | Create, change, or remove tables, columns, and constraints | Change management |\n| Data control (DCL) | `GRANT`, `REVOKE` | Give or remove access rights | Logical access and segregation of duties |\n\n`REVOKE UPDATE ON Customers FROM sales_clerk` takes away the sales clerk's right to update Customers. It is a data control command, so it supports logical access. It also supports segregation of duties: a clerk who records sales should not be able to change the customer records, such as credit limits, that govern those sales. That is why the answer is data control; logical access and segregation of duties. See [Commands That Change Data or Structure](/isc/data-management/sql-joins-and-query-review#commands-that-change-data-or-structure).",
+      "followups": [
+        "Why do direct UPDATE statements bypass application controls?",
+        "Which category does CREATE TABLE fall into?",
+        "How does change management apply to ALTER TABLE?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00263.mcq-explain-choices": 1,
+    "MCQ-ISC-00263.mcq-concept": 1,
+    "MCQ-ISC-00263.mcq-remember": 1
+  }
+}

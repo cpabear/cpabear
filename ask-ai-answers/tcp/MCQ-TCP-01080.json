@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01080",
+  "hash": "72d81691cd52",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01080.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $260,000; $50,000. A shareholder in a corporate liquidation takes property at FMV, because the gain has been recognized. A partner in a partnership liquidation takes the outside basis left after the cash, because the gain is deferred.\n\n**$70,000; $70,000.** This carries over the entity's $70,000 basis in both cases. A carryover basis is the rule for a parent in a §332 liquidation, not for an individual shareholder, and a partner in a liquidation takes the outside basis left, not the partnership's inside basis.\n\n**$240,000; $50,000.** The partnership half is right, but this applies the partnership's method to the S corporation too: $90,000 + $190,000 pass-through - $40,000 cash = $240,000. A shareholder's stock basis matters only for figuring gain on the stock; the land itself takes its $260,000 FMV.\n\n**$260,000; $50,000.** This is the answer. As an S corporation, the business recognizes $190,000 of gain on Kim's parcel, which passes through and is taxed, so the land comes to her at FMV. As a partnership, nothing is taxed: her $90,000 basis less $40,000 of cash leaves $50,000 for the land.\n\n**$260,000; $70,000.** The S corporation half is right, but this gives the partner the partnership's inside basis. In a liquidation, the partner's remaining outside basis, $50,000, becomes the land's basis, whatever the partnership's basis was.\n\nThe difference in basis mirrors the difference in tax. Kim's $210,000 of appreciation ($300,000 received - $90,000 basis) is taxed now in the S corporation ($190,000 passed through + $20,000 on the stock) and deferred in the partnership ($260,000 value - $50,000 basis).",
+      "followups": [
+        "What tax would Kim pay now under each entity?",
+        "What if the business were a C corporation instead?",
+        "What if Kim's cash had exceeded her outside basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01080.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests one row of the liquidation comparison: the owner's basis in property received. The idea: basis records how much of the property's value has already been taxed. When a liquidation taxes the appreciation, the owner gets a fresh FMV basis. When it defers the appreciation, the owner gets a lower basis that keeps the untaxed gain in the property.\n\nThe rules: in a C or S corporation liquidation, the corporation recognizes gain on distributed property as if it sold it, and the shareholder takes the property at FMV. In an S corporation, the gain passes through and raises stock basis before the shareholder figures gain on the stock, so the appreciation is taxed once. In a partnership liquidation, no one recognizes gain unless cash exceeds outside basis, and the partner's remaining outside basis becomes the basis of the property.\n\nApplied here: as an S corporation, Kim's half of the $380,000 gain, $190,000, passes through and raises her stock basis to $280,000; she receives $300,000 and recognizes $20,000 more. Her parcel's basis is its $260,000 FMV. As a partnership, her $40,000 of cash reduces her $90,000 basis to $50,000, which becomes the parcel's basis, and she recognizes nothing.\n\nSee [Comparing Liquidations](/tcp/entity-tax-planning/formation-and-liquidation#comparing-liquidations) for the full side-by-side table.",
+      "followups": [
+        "Which entity gives the lowest total tax now?",
+        "What special rule applies to a recently converted S corporation?",
+        "How do liabilities change the partnership result?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01080.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **S corporation, entity gain.** Each parcel: $260,000 - $70,000 = $190,000. Kim's half of the $380,000 total: $190,000.\n2. **S corporation, stock basis and gain.** $90,000 + $190,000 = $280,000. She receives $40,000 + $260,000 = $300,000, so $20,000 more gain.\n3. **S corporation, land basis.** FMV: $260,000.\n4. **Partnership, gain.** Cash of $40,000 is less than outside basis of $90,000, so none.\n5. **Partnership, land basis.** $90,000 - $40,000 = $50,000.\n6. **Check.** The $210,000 of appreciation is taxed now in the S corporation and deferred in the partnership: $260,000 - $50,000 = $210,000.\n\nThe answer is $260,000; $50,000. On the exam, remember that corporations give an FMV basis and partnerships give whatever outside basis is left.",
+      "followups": [
+        "How much tax does Kim pay now as an S shareholder?",
+        "What if the business had once been a C corporation?",
+        "Would a C corporation change Kim's basis in the land?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01080.mcq-explain-choices": 1,
+    "MCQ-TCP-01080.mcq-concept": 1,
+    "MCQ-TCP-01080.mcq-steps": 1
+  }
+}

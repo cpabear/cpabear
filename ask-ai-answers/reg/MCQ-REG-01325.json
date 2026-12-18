@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01325",
+  "hash": "6036355d2656",
+  "answers": [
+    {
+      "id": "MCQ-REG-01325.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the interest is allocated to State A, where Kodiak's business is managed. Interest on an investment unrelated to the business is nonbusiness income, and UDITPA allocates nonbusiness interest and dividends to the state of commercial domicile.\n\n**State D, where it is incorporated.** This confuses the state of incorporation with the commercial domicile. Commercial domicile is the principal place from which the business is directed or managed. Kodiak has no operations in State D, and incorporating there does not make State D its domicile.\n\n**State A, where its business is managed.** This is the answer. Kodiak's officers direct and manage it from headquarters in State A, so State A is the commercial domicile and receives all $50,000 of the nonbusiness interest.\n\n**State B, where most of its employees work.** Where employees work matters for the payroll factor, which helps apportion business income. It does not decide where nonbusiness interest goes. Having the only factory and most of the payroll does not make State B the domicile.\n\n**Apportioned among the states.** Only business income is apportioned by formula. The bonds are an investment unrelated to Kodiak's business, so the interest is nonbusiness income, assigned entirely to one state rather than divided.\n\n| Nonbusiness item | Allocated to |\n|---|---|\n| Rents and royalties from real property, and gains on its sale | State where the property is located |\n| Interest and dividends | State of commercial domicile |",
+      "followups": [
+        "Where would rent from a State D building be allocated?",
+        "What if Kodiak earned interest on installment sales to customers?",
+        "Would nonbusiness dividends follow the same rule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01325.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between allocation and apportionment, and where nonbusiness interest goes.\n\nThe idea: some income is earned through activity in many states, so it is fair to divide it among them. Other income has nothing to do with the business's operations, so it is assigned to the one state with the closest tie to it. For investment income like interest, that tie is the place the company is run from.\n\nThe rule: under UDITPA, business income arises from transactions in the regular course of the business, including income from property that is integral to the business, and it is apportioned by formula. Nonbusiness income is everything else, and it is allocated entirely to one state. Rents and royalties from real property, and gains on its sale, go to the state where the property is located. Nonbusiness interest and dividends go to the state of commercial domicile, the principal place from which the business is directed or managed.\n\nApplied to Kodiak: the bonds are an investment unrelated to its business, so the $50,000 of interest is nonbusiness income and is not apportioned. Kodiak's officers direct and manage it from State A, so State A is the commercial domicile and gets all of the interest. State D is only the state of incorporation, and State B, with the factory and most of the employees, matters for the apportionment factors, not for this allocation.\n\nSee [Allocation vs. Apportionment](/reg/taxation-of-entities/state-and-local-taxation#allocation-vs-apportionment).",
+      "followups": [
+        "How is a gain on investment land allocated?",
+        "When is a gain on selling property business income?",
+        "Would nonbusiness dividends go to State A too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01325.mcq-explain-choices": 1,
+    "MCQ-REG-01325.mcq-concept": 1
+  }
+}

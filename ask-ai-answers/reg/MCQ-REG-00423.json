@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00423",
+  "hash": "6af45b7c3162",
+  "answers": [
+    {
+      "id": "MCQ-REG-00423.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000; $3,000. The inherited IRA withdrawal is ordinary income to Lars as income in respect of a decedent, and the inherited stock has a basis equal to its $40,000 value at death, so its sale produces a $43,000 - $40,000 = $3,000 long-term gain.\n\n**$0; $3,000.** This treats the IRA withdrawal as part of an excluded inheritance. An IRA balance is income in respect of a decedent: income the mother had earned but never received, taxed to whoever receives it with the character it would have had to her. A withdrawal from a traditional IRA funded only with deductible contributions is ordinary income.\n\n**$20,000; $3,000.** This is the answer. Ordinary income: the $20,000 withdrawal. Capital gain: $43,000 - $40,000 = $3,000, long-term because inherited property is automatically long-term, even though Lars held the stock for only two months.\n\n**$20,000; $33,000.** This uses the mother's $10,000 cost as the stock's basis, the carryover rule for gifts: $43,000 - $10,000. Inherited property takes a basis equal to its fair market value at the date of death.\n\n**$120,000; $3,000.** This adds the $100,000 of life insurance to ordinary income. Life insurance paid because of the insured's death is excluded under §101.",
+      "followups": [
+        "What if Lars had sold the stock for $38,000?",
+        "Why doesn't the inherited IRA get a step-up in basis?",
+        "What if his mother had given him the stock before she died?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00423.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests three different results for what an heir receives when someone dies.\n\n| What Lars received | Rule | Result |\n|---|---|---|\n| Inherited stock | Basis is fair market value at death; holding period automatically long-term | $43,000 - $40,000 = $3,000 long-term gain |\n| Inherited traditional IRA | Income in respect of a decedent (IRD): taxed to the recipient, same character, no step-up | $20,000 of ordinary income |\n| Life insurance proceeds | Excluded under §101 | $0 |\n\nThe idea behind the split: inherited property itself is excluded, and its basis steps up to fair market value at death, so the $40,000 - $10,000 = $30,000 of growth during the mother's life is never taxed as gain. IRD is different. The IRA holds income the mother had earned but never received, on which no one has paid tax. If it were stepped up and excluded like the stock, that income would escape tax entirely, so it keeps its character and is taxed to whoever receives it, as ordinary income.\n\nLars reports $20,000 of ordinary income and $3,000 of long-term capital gain. See [Income in the Year of Death](/reg/taxation-of-individuals/gross-income#income-in-the-year-of-death).",
+      "followups": [
+        "Is a final paycheck paid after death also IRD?",
+        "How is an inheritance different from a gift for basis?",
+        "Does the mother's final return include the IRA balance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00423.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Stock basis.** Inherited property takes its fair market value at death: $40,000. Set aside the mother's $10,000 cost.\n2. **Stock gain.** $43,000 - $40,000 = $3,000.\n3. **Holding period.** Inherited property is automatically long-term, so the $3,000 is long-term even though Lars held the stock two months.\n4. **IRA withdrawal.** IRD, with no step-up. The mother made only deductible contributions, so all $20,000 is ordinary income to Lars.\n5. **Life insurance.** Excluded under §101: $0.\n6. **Answer in the order asked.** Ordinary income first, then long-term capital gain: $20,000; $3,000.\n\nOn the exam, sort each item an heir receives into property (stepped-up basis), IRD (taxed as it would have been to the decedent), or life insurance (excluded).",
+      "followups": [
+        "What if the stock had been worth $45,000 at death?",
+        "What if Lars had withdrawn $35,000 from the IRA?",
+        "What if his mother had made nondeductible IRA contributions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00423.mcq-explain-choices": 1,
+    "MCQ-REG-00423.mcq-concept": 1,
+    "MCQ-REG-00423.mcq-steps": 1
+  }
+}

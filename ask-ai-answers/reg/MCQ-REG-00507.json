@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00507",
+  "hash": "f460e94611b9",
+  "answers": [
+    {
+      "id": "MCQ-REG-00507.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $42,000. Kodiak deducts the $50,000 guaranteed payment, which turns its $30,000 of income into a $20,000 loss. Ravi reports the full payment and his 40% share of the loss: $50,000 - $8,000 = $42,000.\n\n**$12,000.** This is 40% × $30,000, which treats the guaranteed payment as a distribution of profits. A guaranteed payment is determined without regard to partnership income. It is income to Ravi and a deduction to the partnership, so Ravi's share of the partnership's result is figured after it, and the payment itself is reported too.\n\n**$42,000.** This is the answer. Kodiak's ordinary business income is $30,000 - $50,000 = a $20,000 loss. Ravi's share is 40% × $20,000 = an $8,000 loss, which offsets the $50,000 payment: $50,000 - $8,000 = $42,000. He has enough basis and amount at risk to deduct the loss, and he works full time in the business, so it is not a passive loss either.\n\n**$50,000.** This reports the guaranteed payment but not the loss that the payment creates. Once Kodiak deducts the payment, it has an ordinary loss, and 40% of it is Ravi's.\n\n**$62,000.** This adds 40% of the $30,000 of income before the payment: $50,000 + $12,000. That counts the same dollars twice. The partnership deducts the payment, so there is no $30,000 of income left to share, only a $20,000 loss.\n\nA check: the other partners report the remaining 60% × $20,000 = $12,000 of the loss, and $42,000 - $12,000 = $30,000, the partnership's income before the payment. As a general partner, Ravi has all $42,000 as self-employment income.",
+      "followups": [
+        "Would the loss be passive if Ravi didn't work there?",
+        "Where does Ravi report the guaranteed payment?",
+        "What if Ravi were a limited partner?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00507.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a guaranteed payment works on both sides of a partnership. A guaranteed payment is a payment to a partner for services or for the use of capital that is determined without regard to partnership income. It works much like a salary: the partnership deducts it, and the partner reports it as income whether or not the partnership has any profit.\n\n| Party | Treatment |\n|---|---|\n| Partner | Ordinary income on Schedule E; a payment for services is also self-employment income |\n| Partnership | Deductible in computing ordinary business income |\n\nBecause the partnership deducts the payment before it figures ordinary business income, a large guaranteed payment can turn a profit into a loss. The partner who receives the payment then reports both the full payment and his share of that loss.\n\nKodiak earned $30,000 before paying Ravi $50,000, so its ordinary business income is a $20,000 loss. Ravi's 40% share is an $8,000 loss. He reports:\n\n| Item | Amount |\n|---|---:|\n| Guaranteed payment | $50,000 |\n| Share of ordinary loss (40% × $20,000) | (8,000) |\n| Net ordinary income from Kodiak | $42,000 |\n\nHe has enough basis and amount at risk, so the full loss is deductible. See [Guaranteed Payments](/reg/taxation-of-individuals/pass-through-entity-reporting#guaranteed-payments).",
+      "followups": [
+        "How is a guaranteed payment different from a distribution?",
+        "Can a guaranteed payment be for the use of capital?",
+        "In which year does Ravi report the guaranteed payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00507.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the guaranteed payment.** Ravi's $50,000 is for services and is fixed without regard to partnership income, so it is a guaranteed payment.\n2. **Deduct it at the partnership level.** Ordinary business income before the payment is $30,000: $30,000 - $50,000 = a $20,000 ordinary loss.\n3. **Allocate the loss.** Ravi's 40% share: 40% × $20,000 = an $8,000 loss.\n4. **Check the loss limits.** The question says Ravi has enough basis and amount at risk, and he works full time in the business, so the loss is deductible now.\n5. **Combine.** Guaranteed payment of $50,000 less his $8,000 share of the loss: $50,000 - $8,000 = $42,000.\n\nThe answer is $42,000.\n\nOn the exam, when a question gives income \"before\" the guaranteed payment, subtract the payment first and allocate what is left. Then add the payment back on the partner's side, in full.",
+      "followups": [
+        "What if the guaranteed payment had been $20,000?",
+        "How much of the loss do the other partners report?",
+        "What if Kodiak earned $80,000 before the payment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00507.mcq-explain-choices": 1,
+    "MCQ-REG-00507.mcq-concept": 1,
+    "MCQ-REG-00507.mcq-steps": 1
+  }
+}

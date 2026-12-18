@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00403",
+  "hash": "a8aa86e6c174",
+  "answers": [
+    {
+      "id": "MCQ-REG-00403.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $400; $3,000. The staking rewards are $400 of ordinary income, and spending units with a $2,000 basis on a $5,000 television is a $3,000 long-term capital gain. The other two transactions are not taxable events.\n\n**$0; $3,000.** This gets the gain right but defers the staking rewards until the units are sold. Staking rewards are ordinary income at their fair market value when Marcus gains control of them.\n\n**$0; $3,400.** This treats the $400 of staking rewards as capital gain: $3,000 + $400. Rewards are ordinary income when received. Only a later sale or exchange of those units produces capital gain or loss, measured from their $400 basis.\n\n**$400; $0.** This gets the rewards right but treats spending the units as a purchase rather than a disposition. Because a digital asset is property, using it to buy goods is a taxable disposition, just like selling it for dollars: $5,000 - $2,000 = $3,000.\n\n**$400; $3,000.** This is the answer. The gain is long-term because Marcus bought the units in 2024 and held them more than a year.\n\nThe $10,000 purchase and the $7,000 transfer to his own wallet are there to distract. Buying a digital asset with dollars and moving it between one's own wallets are not taxable events.",
+      "followups": [
+        "What if Marcus had held the spent units only six months?",
+        "How does Marcus report the television transaction?",
+        "Is a hard-fork airdrop taxed like staking rewards?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00403.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one rule that explains most digital asset results: the IRS treats a digital asset as **property**, not currency.\n\nThat rule sorts transactions into three kinds:\n\n| Kind | Examples | Result |\n|---|---|---|\n| Receiving units as income | Wages, staking or mining rewards, hard-fork airdrops | Ordinary income at fair market value when control is gained; that value becomes basis |\n| Disposing of units | Selling for dollars, exchanging for another digital asset, spending on goods or services | Gain or loss: amount realized - basis |\n| Neither | Buying with dollars, holding, moving between one's own wallets | Not taxable |\n\nSpending units on a television is like trading stock for a television: Marcus gives up property worth more than its basis, so he realizes a gain. The amount realized is the value of what he receives.\n\nFor Marcus:\n\n- **Staking rewards:** $400 of ordinary income, and a $400 basis in those units.\n- **Television:** $5,000 - $2,000 = $3,000 gain, long-term because the units were bought in 2024.\n- **Cash purchase and wallet transfer:** nothing to report.\n\nHe reports $400 of ordinary income and $3,000 of capital gain. See [Digital Assets](/reg/taxation-of-individuals/gross-income#digital-assets).",
+      "followups": [
+        "Can a digital asset exchange qualify as a like-kind exchange?",
+        "What does Form 1099-DA report?",
+        "Can an NFT be taxed at the collectibles rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00403.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Staking rewards.** Ordinary income at fair market value when Marcus gains control: $400. His basis in those units is $400.\n2. **Units spent on the television.** A disposition. Amount realized $5,000 (the television's value) - basis $2,000 = $3,000 gain.\n3. **Classify that gain.** Bought in 2024, spent in 2026: held more than one year, so long-term capital gain.\n4. **Units bought with cash.** A purchase, not a disposition: nothing to report. His basis in them is $10,000.\n5. **Units moved to his own wallet.** Not a disposition: nothing to report.\n6. **Answer in the order asked.** Ordinary income first, then capital gain: $400; $3,000.\n\nOn the exam, ask of each digital asset transaction whether the taxpayer received units as income, gave units up, or did neither.",
+      "followups": [
+        "What if Marcus later sells the reward units for $600?",
+        "What if the spent units had been bought in 2026?",
+        "What is Marcus's basis in the units bought with cash?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00403.mcq-explain-choices": 1,
+    "MCQ-REG-00403.mcq-concept": 1,
+    "MCQ-REG-00403.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01061",
+  "hash": "420572df3e1d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01061.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is preventive; detective. An intrusion prevention system blocks traffic that matches an attack pattern before it does harm, and an intrusion detection system only raises an alert, so the two fall on opposite sides of the line between stopping an event and finding it.\n\n**Preventive; detective.** This is the answer. The IPS stops the attack from reaching its target, which is the purpose of a preventive control. The IDS discovers an attack during or after it, which is the purpose of a detective control.\n\n**Preventive; corrective.** The IPS is classified correctly. The mistake is treating the IDS as if it responded to the attack. It does not limit damage or restore operations; it alerts. What the security team does after the alert, such as isolating an infected machine, is a separate, corrective control.\n\n**Preventive; preventive.** The IPS is right again, but an IDS blocks nothing. Seeing an attack is not the same as stopping it, so the IDS cannot be preventive.\n\n**Detective; detective.** This treats the IPS like the IDS because both inspect traffic against attack signatures, here the very same library. Spotting the pattern is how an IPS works, but its purpose is to block what it spots, and a control is classified by its main purpose.\n\nThe shared signature library and the one-hour response time are there to tempt you into thinking the two systems do the same job. They recognize attacks the same way; they differ in what they do next.",
+      "followups": [
+        "Why is anti-malware software preventive, detective, and corrective?",
+        "Are patches preventive or corrective controls?",
+        "Is security awareness training a preventive control?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01061.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the classification of controls by when they act relative to a security event.\n\nIn plain English: some controls try to stop a bad event, some notice it when it happens, and some clean up afterward. Two tools that recognize attacks the same way can sit in different classes, depending on what they do with what they see.\n\nThe rule:\n\n| Control type | Purpose | Timing |\n|---|---|---|\n| Preventive | Stop the event from happening | Before |\n| Detective | Discover that an event is happening or has happened | During or after |\n| Corrective | Limit the damage and restore normal operations | After |\n\nWhen a control plays more than one role, classify it by its main purpose.\n\nApplied to Kingfisher: the intrusion prevention system sits at the internet gateway and blocks traffic that matches an attack signature, so its main purpose is to stop the attack. It is preventive. The intrusion detection system on the internal network watches traffic and alerts the security team, so its main purpose is to find the attack. It is detective. That both use the same signature library does not matter; the classification turns on blocking versus alerting. Isolating a machine after an alert would be a separate, corrective control.\n\nThe chapter's section on [Preventive, Detective, and Corrective Controls](/isc/security/mitigation#preventive-detective-and-corrective-controls) has a table that classifies a dozen common controls.",
+      "followups": [
+        "How is log analysis in a SIEM classified?",
+        "Why is encryption a preventive control?",
+        "Is restoring from backups detective or corrective?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01061.mcq-explain-choices": 1,
+    "MCQ-ISC-01061.mcq-concept": 1
+  }
+}

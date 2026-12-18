@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01705",
+  "hash": "c8f1d4be9f21",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01705.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Debit cash; credit contributions receivable. Under the accrual basis, the addition was recognized when the contribution became due at June 30, Year 1, so collecting it later only swaps one asset for another.\n\n**Debit cash; credit employer contributions.** This records the $800,000 as an addition a second time. It was already an employer contribution of the year ended June 30, Year 1, recorded with a receivable. Crediting employer contributions again would overstate the additions of the year ending June 30, Year 2.\n\n**Debit cash; credit contributions receivable.** This is the answer. The fund holds $800,000 of cash in place of the $800,000 receivable, and neither additions nor net position change.\n\n**Debit cash; credit net position.** Net position changes only through the additions and deductions on the statement of changes, which are closed into it. Here there is no change to record at all: the contribution increased net position in the prior year, when it was an addition.\n\n**No entry.** The reasoning about the addition is sound, but the fund's assets changed. Without an entry, the receivable would stay on the books and the cash would go unrecorded.\n\nThe $300,000 of July contributions is separate: it is an addition of the year ending June 30, Year 2.",
+      "followups": [
+        "What entry recorded the receivable at June 30, Year 1?",
+        "How does the general fund report this contribution?",
+        "When are employer contributions recognized as additions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01705.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the accrual basis in a pension trust fund's journal entries. The idea: an addition is recognized when it is earned, which for an employer contribution is when it becomes legally due, not when the cash arrives. Collecting a receivable afterward is not a second addition.\n\nThe rule: fiduciary funds use the economic resources measurement focus and the accrual basis. Contributions legally due at year-end are recorded as additions with a contributions receivable. When the cash comes in, the fund debits cash and credits the receivable.\n\nApplied here, at June 30, Year 1, the fund recorded:\n\n```journal\nDr. Contributions Receivable[a] 800,000\n    Cr. Employer Contributions[add] 800,000\n```\n\nOn July 20, Year 1, it records only the collection:\n\n```journal\nDr. Cash[a] 800,000\n    Cr. Contributions Receivable[a] 800,000\n```\n\nThe $300,000 of contributions for July is new: it is recorded as an addition of the year ending June 30, Year 2, with a debit to cash.\n\nThe chapter's [Summary Journal Entries](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#summary-journal-entries) show contributions received partly in cash and partly as a receivable.",
+      "followups": [
+        "How are accrued interest and fair value changes recorded?",
+        "What entry records benefits still payable at year-end?",
+        "Which accounts are additions in a pension trust fund?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01705.mcq-explain-choices": 1,
+    "MCQ-BAR-01705.mcq-concept": 1
+  }
+}

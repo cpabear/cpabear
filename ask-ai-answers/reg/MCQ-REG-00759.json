@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00759",
+  "hash": "e1bf33433dc0",
+  "answers": [
+    {
+      "id": "MCQ-REG-00759.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $85,000. The general business credit cannot exceed the corporation's net income tax minus 25% of the part of its net regular tax liability above $25,000: $105,000 - 25% × ($105,000 - $25,000) = $105,000 - $20,000 = $85,000. That is less than the $90,000 available, so Polar uses $85,000.\n\n**$20,000.** This is the reduction, 25% × $80,000, not the credit allowed. The credit is the tax minus that reduction. (It also happens to be the tax Polar still owes after the credit, which makes it look familiar.)\n\n**$78,750.** This reduces the tax by 25% of the whole $105,000: $105,000 - $26,250 = $78,750. The 25% applies only to the tax above $25,000.\n\n**$80,000.** This lets the credit offset only the tax above $25,000: $105,000 - $25,000. The limit is the tax minus 25% of that excess, which leaves more room for the credit.\n\n**$85,000.** This is the answer. Polar uses $85,000 of its $90,000 of credits, owes $105,000 - $85,000 = $20,000 of tax, and carries the other $5,000 back 1 year and then forward up to 20 years.\n\nThe facts that Polar is not subject to the corporate alternative minimum tax and has no foreign tax credit keep the computation simple: net income tax is the $105,000 regular tax, and the tentative minimum tax plays no part. That most of the credits come from the research credit does not matter, because all of them fall under the same general business credit limit.",
+      "followups": [
+        "What happens to the $5,000 of unused credit?",
+        "What if Polar's tax were only $25,000?",
+        "Which credits fall under the general business credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00759.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the annual limit on the general business credit.\n\nThe general business credit is an umbrella for many business credits, including the research credit, the work opportunity credit, the low-income housing credit, and the employer credits for child care and paid family leave. Credits reduce tax dollar for dollar, but the law does not let them wipe out a large corporation's tax entirely. The limit:\n\nLimit = net income tax - 25% × (net regular tax liability - $25,000)\n\n(or minus the tentative minimum tax, if that is larger, which is rare outside the largest corporations). Unused credits carry back 1 year and forward 20.\n\n| Step | Polar |\n|---|---:|\n| Net income tax | $105,000 |\n| Tax above $25,000 | 80,000 |\n| Reduction: 25% × $80,000 | 20,000 |\n| Limit: $105,000 - $20,000 | 85,000 |\n| Credits available | 90,000 |\n| Credit used: the lesser | $85,000 |\n\nThe first $25,000 of tax can be fully offset, and above that only 75% can be. Polar uses $85,000, pays $20,000 of tax, and carries $5,000 back and forward. See [Tax credits](/reg/taxation-of-entities/c-corporation#tax-credits).",
+      "followups": [
+        "How does the foreign tax credit limit differ?",
+        "What if the tentative minimum tax were larger?",
+        "Is the research credit part of the general business credit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00759.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find net income tax.** Polar has no foreign tax credit and no corporate alternative minimum tax, so it is the $105,000 regular tax.\n2. **Find the tax above $25,000.** $105,000 - $25,000 = $80,000.\n3. **Compute the reduction.** 25% × $80,000 = $20,000.\n4. **Compute the limit.** $105,000 - $20,000 = $85,000.\n5. **Compare with the credits available.** $90,000 is more than $85,000, so Polar uses $85,000.\n6. **Track what is left.** $90,000 - $85,000 = $5,000 carries back 1 year and forward 20. Tax due is $105,000 - $85,000 = $20,000.\n\nOn the exam, a quick check: when this limit binds and the tentative minimum tax plays no part, the tax left to pay equals 25% of the tax above $25,000, here $20,000.",
+      "followups": [
+        "What if Polar had only $60,000 of credits?",
+        "What if Polar's regular tax were $205,000?",
+        "What is the limit for a tax of $45,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00759.mcq-explain-choices": 1,
+    "MCQ-REG-00759.mcq-concept": 1,
+    "MCQ-REG-00759.mcq-steps": 1
+  }
+}

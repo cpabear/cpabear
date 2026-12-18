@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01124",
+  "hash": "f9be195a19f2",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01124.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $337,000. The tank is recorded at every cost needed to acquire it and get it ready for use, plus the present value of the legally required removal cost.\n\n**$300,000.** This is the net price, freight, and installation: $270,000 + $8,000 + $22,000. It leaves out the asset retirement obligation (ARO). Because state law requires Grizzly to remove the tank, the present value of that cost is added to the tank, with a liability for the same amount.\n\n**$337,000.** This is the answer: ($300,000 - $30,000) + $8,000 + $22,000 + $37,000. The trade discount reduces the purchase price, freight and installation are directly attributable costs, and the ARO enters at its present value.\n\n**$367,000.** This starts from the $300,000 list price. The purchase price is the invoice amount less trade and cash discounts, so the starting point is $270,000.\n\n**$390,000.** This adds the $90,000 Grizzly expects to spend in 15 years instead of its $37,000 present value. An ARO is measured at present value, because a payment due 15 years from now costs far less than its face amount today.\n\nNone of the choices includes the $4,000 of insurance. It covers Year 2, after the tank is in use, so it is an expense of Year 2, not a cost of getting the tank ready.\n\n| Item | In the cost? | Amount |\n|---|---|---:|\n| List price less trade discount | Yes | $270,000 |\n| Freight | Yes | 8,000 |\n| Installation | Yes | 22,000 |\n| ARO at present value | Yes | 37,000 |\n| Insurance for Year 2 | No | |\n| Cost of the tank | | $337,000 |",
+      "followups": [
+        "Would a cash discount also reduce the tank's cost?",
+        "Are test runs before use part of the cost?",
+        "Is the ARO part of the tank's depreciable cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01124.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what goes into the cost of PP&E. An asset's cost is everything the company had to spend to acquire it and make it ready for its intended use. Costs that meet that test are capitalized; costs that do not, such as operating costs after the asset is running, are expensed.\n\nThe rule lists the parts:\n\n- **Purchase price**, net of trade and cash discounts.\n- **Directly attributable costs**, such as freight, installation, testing, and legal fees.\n- **Asset retirement obligations (AROs).** When the law requires the company to remove the asset or restore the site later, the present value of that future cost is added to the asset, with a liability for the same amount.\n\nFor Grizzly, the purchase price is $300,000 - $30,000 = $270,000. Freight ($8,000) and installation with its concrete base ($22,000) were needed to get the tank working. State law requires removal, so the ARO is recorded at its $37,000 present value, not the $90,000 that will be paid in 15 years. The total is $337,000. The $4,000 of insurance covers a period after the tank is in service, so it is an expense of Year 2.\n\n```journal\nDr. Storage tank[a] 337,000\n    Cr. Cash[a] 300,000\n    Cr. Asset retirement obligation[l] 37,000\n```\n\nThe chapter lists these cost components in [Initial Measurement: Historical Cost](/far/assets/property-plant-and-equipment#initial-measurement-historical-cost).",
+      "followups": [
+        "Why is the ARO recorded at present value?",
+        "What if Grizzly's workers damaged the tank during installation?",
+        "How is a maintenance contract on new equipment treated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01124.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the purchase price.** List price less the trade discount: $300,000 - $30,000 = $270,000.\n2. **Add the costs to get the tank ready.** Freight and installation: $270,000 + $8,000 + $22,000 = $300,000.\n3. **Add the ARO at present value.** The law requires removal, so add the $37,000 present value, not the $90,000 undiscounted cost: $300,000 + $37,000 = $337,000.\n4. **Leave out period costs.** The $4,000 of insurance for Year 2 is an expense, not part of the tank.\n\nThe cost of the tank is $337,000. On the exam, run each item through one test: was it needed to acquire the asset and get it ready for use?",
+      "followups": [
+        "What entry records the asset retirement obligation?",
+        "What if removal were optional rather than legally required?",
+        "How would a cash discount change the cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01124.mcq-explain-choices": 1,
+    "MCQ-FAR-01124.mcq-concept": 1,
+    "MCQ-FAR-01124.mcq-steps": 1
+  }
+}

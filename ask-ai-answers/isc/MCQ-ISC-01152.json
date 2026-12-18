@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01152",
+  "hash": "f7906217f525",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01152.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is infrastructure and people. DC3 sorts a system into five components, and each item goes where its nature puts it, not where its job points.\n\n**Software; people.** The analysts are people, but the virtual servers are not software. DC3 defines infrastructure as physical and virtual resources, so a virtual server is infrastructure, like the physical host it runs on. Software is the application programs and system software, such as the claims application and the operating systems running on the servers.\n\n**Software; procedures.** This makes two mistakes. The virtual servers are infrastructure, and the analysts are people. Their monitoring of alerts is a procedure, but they are the personnel who perform it.\n\n**Infrastructure; people.** This is the answer. Virtual servers are virtual resources, which DC3 places in infrastructure along with data centers, servers, networks, and cloud environments. The analysts are personnel in the security of the system, which is what the people component covers.\n\n**Infrastructure; procedures.** The servers are right, but the analysts are people. Procedures are the automated and manual procedures, such as incident response and access provisioning, that people carry out.\n\n| Component | What it covers | In Panda's system |\n|---|---|---|\n| Infrastructure | Physical and virtual resources | Physical hosts, virtual servers |\n| Software | Application programs and system software | Claims application, operating systems |\n| People | Personnel in governance, operations, security, and use | Security analysts |\n| Procedures | Automated and manual procedures | Alert monitoring |\n| Data | Information used and supported by the system | Claims data and output |\n\nThe categories in scope and the size of the team do not affect the answer.",
+      "followups": [
+        "Are security tools like a SIEM inside the boundaries?",
+        "Which functions may lie outside the system's boundaries?",
+        "As which component are payroll registers presented?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01152.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the five system components that DC3 asks a SOC 2® description to present.\n\nThe idea: a system is more than its application. It runs on hardware, is operated by people following procedures, and handles data. DC3 makes the description name all five parts, and together they mark the system's boundaries.\n\nThe rule: DC3's components are:\n\n- **Infrastructure:** physical and virtual resources, such as data centers, servers, storage, networks, and cloud environments.\n- **Software:** application programs and system software, such as the application, operating systems, databases, and utilities.\n- **People:** personnel in governance, operations, security, and use of the system.\n- **Procedures:** automated and manual procedures, such as change management, incident response, and access provisioning.\n- **Data:** information used and supported by the system, such as transaction streams, files, databases, and output.\n\nApplied to Panda Industries: a virtual server is a virtual resource, so it is infrastructure, even though software creates it. The four security analysts are personnel in the security of the system, so they are people. The alert monitoring they perform is a procedure, which is the usual source of confusion: an item goes with what it is, not with what it does.\n\nSee [DC3: System Components and Boundaries](/isc/soc-engagements/the-system-description#dc3-system-components-and-boundaries).",
+      "followups": [
+        "How are the system's boundaries defined under DC3?",
+        "What changes in the boundaries when confidentiality is in scope?",
+        "When must the description say a function is outside?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01152.mcq-explain-choices": 1,
+    "MCQ-ISC-01152.mcq-concept": 1
+  }
+}

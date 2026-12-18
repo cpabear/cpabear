@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00895",
+  "hash": "0ddef7fe276e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00895.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an adverse opinion. The statements are materially misstated and the effects are pervasive, so the statements as a whole are misleading, and the auditor states that they do not present fairly.\n\n**An unmodified opinion with an emphasis-of-matter paragraph.** An emphasis-of-matter paragraph points readers to a matter that is properly presented in the statements. It cannot cure misstatements that management refuses to correct.\n\n**A qualified opinion.** A qualified opinion fits misstatements that are material but confined to specific items. Polar's three misstatements together reach most of the major captions, so their effect is not confined; it is pervasive.\n\n**An adverse opinion.** This is the answer. The problem is a misstatement, since the auditor has the evidence and Polar will not correct what it found. And the effect is pervasive: an unconsolidated subsidiary, unrecorded liabilities, and revenue overstated in every segment run through most of the statements.\n\n**A disclaimer of opinion.** A disclaimer is for an evidence problem. The stem says the auditor obtained sufficient appropriate evidence for its conclusions; the problem is what the statements say, not what the auditor could find out.\n\nThese facts mirror the section's Cub Entertainment example of an adverse opinion: failing to consolidate a material subsidiary, omitting significant liabilities, and overstating revenue across segments.",
+      "followups": [
+        "What would make these misstatements call for a qualified opinion?",
+        "What does the opinion section of an adverse report say?",
+        "Must the basis section describe all three misstatements?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00895.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the choice of opinion when the statements are wrong. Two questions place any problem in the grid:\n\n1. **What is the problem?** A misstatement (a departure from the framework), or an inability to obtain sufficient appropriate evidence (a scope limitation).\n2. **How big is it?** Material but not pervasive, or material and pervasive.\n\n| | Material, not pervasive | Material and pervasive |\n|---|---|---|\n| Misstatement | Qualified (\"except for\") | Adverse |\n| Unable to obtain evidence | Qualified (\"except for\") | Disclaimer |\n\nA qualified opinion says the statements are fairly presented except for the effects of the matter described. An adverse opinion says they do not present fairly. It is reserved for misstatements so material and widespread that the statements as a whole are misleading.\n\nPolar's auditor obtained sufficient appropriate evidence, and Polar refuses to correct what it found, so the problem is a misstatement: the top row. The three misstatements together affect most of the major captions, so the effect is not confined to specific items: the right column. A material and pervasive misstatement gives an adverse opinion. An emphasis-of-matter paragraph is never a fix for an uncorrected misstatement, since it can point only to a matter that is properly presented. See [When the Statements Are Misstated](/aud/completing-the-audit-and-reporting/audit-reports-unmodified-and-modified-opinions#when-the-statements-are-misstated).",
+      "followups": [
+        "Why can't an emphasis paragraph fix a misstatement?",
+        "Must the auditor warn the audit committee before issuing it?",
+        "When would facts like these lead to a disclaimer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00895.mcq-explain-choices": 1,
+    "MCQ-AUD-00895.mcq-concept": 1,
+    "MCQ-AUD-00895.mcq-remember": 1
+  }
+}

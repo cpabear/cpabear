@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01818",
+  "hash": "328a1a8cb69a",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01818.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $212,000. A modified cash basis reports revenues when collected and expenses when paid, except for the modest modifications the entity adopts, here capitalizing equipment and depreciating it.\n\n**$140,000.** This treats the $90,000 equipment purchase as an expense paid: $640,000 - $410,000 - $90,000. That is what the pure cash basis would do. Panda's modification capitalizes the equipment, so only one year's depreciation reaches the statement.\n\n**$212,000.** This is the answer: $640,000 collected - $410,000 of operating expenses paid - $18,000 of depreciation ($90,000 / 5 years) = $212,000.\n\n**$230,000.** This capitalizes the equipment but forgets to depreciate it: $640,000 - $410,000. The modification spreads the cost over the five-year life; it does not leave the cost out of expenses altogether.\n\n**$272,000.** This starts from the $700,000 billed instead of the $640,000 collected: $700,000 - $410,000 - $18,000. Billings are accrual-basis revenue. Recording revenue when earned, with receivables, is not a modest modification: it would turn the statements into accrual-basis statements.\n\n| Item | Treatment on Panda's basis | Effect |\n|---|---|---|\n| Collections | Revenue | $640,000 |\n| Operating expenses paid | Expense | ($410,000) |\n| Equipment purchase | Capitalized | None |\n| Depreciation, $90,000 / 5 | Expense | ($18,000) |\n| Billings and unpaid vendor bills | Not recorded | None |\n| Excess of revenues over expenses | | $212,000 |\n\nThe $25,000 of unpaid vendor bills is a payable, which this basis does not record, so it affects none of the choices.",
+      "followups": [
+        "Which other modifications to the cash basis are acceptable?",
+        "How should Panda title its modified cash basis statements?",
+        "What if Panda also recorded its unpaid vendor bills?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01818.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a modified cash basis measures results. The idea: start from cash, then allow only a few accrual-style items that have substantial support in practice.\n\nUnder the pure cash basis there are no receivables, payables, accruals, or deferrals; the statements show cash received and cash paid. A modified cash basis adds a few accrual-basis items, such as capitalizing and depreciating property and recording long-term debt. The modifications have to stay modest. Once an entity starts recording revenue when earned, receivables, payables, and allowances, it is on the accrual basis, and its statements would be judged against GAAP.\n\nPanda's only modification is to capitalize equipment and depreciate it by the straight-line method:\n\n- Revenue is what was collected, $640,000, not the $700,000 billed.\n- Operating expenses are what was paid, $410,000. The $25,000 of unpaid vendor bills is a payable, which the basis does not record.\n- The $90,000 of equipment is an asset, and Year 2 depreciation is $90,000 / 5 = $18,000.\n\nThe excess of revenues over expenses is $640,000 - $410,000 - $18,000 = $212,000.\n\nThe chapter's section on the [Cash Basis](/aud/completing-the-audit-and-reporting/special-purpose-frameworks#cash-basis) explains which modifications are acceptable and where a modified cash basis ends.",
+      "followups": [
+        "Can a modified cash basis record long-term debt?",
+        "When does a modified cash basis become the accrual basis?",
+        "What disclosures should Panda give for its equipment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01818.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the basis and its modification.** Modified cash basis; the only modification is capitalizing equipment and depreciating it straight-line.\n2. **Revenue: use collections.** Revenue is the $640,000 collected. Ignore the $700,000 billed.\n3. **Expenses: use cash paid.** Operating expenses paid are $410,000. Ignore the $25,000 of unpaid vendor bills.\n4. **Equipment: capitalize, then depreciate.** $90,000 / 5 years = $18,000 for Year 2, a full year because Panda bought it on January 2.\n5. **Compute the excess.** $640,000 - $410,000 - $18,000 = $212,000.\n\nThe excess of revenues over expenses is $212,000. On the exam, mark each fact as cash, modification, or accrual; only the first two reach a modified cash basis statement.",
+      "followups": [
+        "How would the pure cash basis treat the equipment?",
+        "Where does the equipment appear in Panda's statements?",
+        "What if Panda bought the equipment on July 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01818.mcq-explain-choices": 1,
+    "MCQ-AUD-01818.mcq-concept": 1,
+    "MCQ-AUD-01818.mcq-steps": 1
+  }
+}

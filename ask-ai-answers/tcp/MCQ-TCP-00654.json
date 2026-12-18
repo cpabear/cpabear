@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00654",
+  "hash": "53d3f0d90bff",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00654.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $110,000. Polar reinvested more than the insurance proceeds, so its entire $120,000 gain is deferred, and the replacement's $230,000 cost is reduced by it.\n\n**$110,000.** This is the answer. Polar's realized gain is $200,000 - $80,000 = $120,000. It spent $230,000, more than the $200,000 it received, so no proceeds are left unreinvested and no gain is recognized. The basis is $230,000 - $120,000 = $110,000, which is also the old $80,000 basis plus the $30,000 of new money Polar added.\n\n**$120,000.** This is the deferred gain itself, not the basis. The deferred gain is subtracted from the replacement's cost.\n\n**$200,000.** This gives the machine a basis equal to the insurance proceeds. Basis is the replacement's cost less the deferred gain, and Polar paid $30,000 more than the proceeds.\n\n**$230,000.** This is the machine's cost, which would be its basis only if Polar had not elected §1033 and had paid tax on the whole $120,000 gain.\n\nThe four years of use matter only for the holding period, which tacks onto the replacement because the gain is deferred. And because the new machine is also §1245 property, the deferral covers the depreciation recapture in the gain too.",
+      "followups": [
+        "What if Polar had spent only $170,000?",
+        "What happens to the deferred gain when Polar sells the machine?",
+        "Would a delivery truck qualify as the replacement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00654.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests the gain and basis rules for an involuntary conversion when the owner reinvests all of the proceeds.\n\nSection 1033 compares the proceeds with the cost of the replacement. If the owner puts all of the money back into similar property, and more, it has cashed out nothing, so nothing is taxed. The gain is not forgiven: it waits in the lower basis of the new property, to be taxed when that property is sold.\n\nThe rules:\n\n$$\\text{Recognized gain} = \\min(\\text{Realized gain},\\ \\text{Proceeds not reinvested})$$\n\n$$\\text{Basis of replacement} = \\text{Cost} - \\text{Deferred gain}$$\n\n| Polar | Amount |\n|---|---:|\n| Insurance proceeds | $200,000 |\n| Adjusted basis of old machine | (80,000) |\n| Realized gain | $120,000 |\n| Proceeds not reinvested: $200,000 - $230,000, not below zero | $0 |\n| Recognized gain | $0 |\n| Deferred gain | $120,000 |\n| Basis: $230,000 - $120,000 | $110,000 |\n\nA second way to see the basis: the old machine's $80,000 basis plus the $30,000 of Polar's own money spent beyond the proceeds. Either way, the new machine's basis is $110,000. See [Gain Recognition and Basis](/tcp/property-transactions/nontaxable-disposition-of-assets#gain-recognition-and-basis).",
+      "followups": [
+        "How would partial reinvestment change the basis?",
+        "Does the old machine's holding period carry over?",
+        "When does Polar's replacement period end?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00654.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Find the realized gain.** $200,000 - $80,000 = $120,000.\n2. **Find the proceeds not reinvested.** $200,000 - $230,000 is below zero, so $0.\n3. **Find the recognized gain.** The lesser of $120,000 or $0 = $0.\n4. **Find the deferred gain.** $120,000 - $0 = $120,000.\n5. **Find the basis.** $230,000 cost - $120,000 deferred gain = $110,000.\n6. **Check.** $80,000 old basis + $30,000 spent beyond the proceeds = $110,000.\n7. **Note the side effects.** Because gain is deferred, the old machine's holding period tacks on, and because both machines are §1245 property, the deferral covers the depreciation recapture as well.\n\nAnswer: $110,000.\n\nUnder §1033, start the basis computation from the replacement's cost, not from the old basis. The cross-check from the old basis catches a slip.",
+      "followups": [
+        "What if the replacement had cost exactly $200,000?",
+        "Why does the basis start from cost under §1033?",
+        "What if Polar had not made the election?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00654.mcq-explain-choices": 2,
+    "MCQ-TCP-00654.mcq-concept": 2,
+    "MCQ-TCP-00654.mcq-steps": 2
+  }
+}

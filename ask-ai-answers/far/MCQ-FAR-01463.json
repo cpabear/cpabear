@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01463",
+  "hash": "5e580f55e518",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01463.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a deposit in transit on both the October and November lists. A deposit in transit should appear among the first deposits on the next statement; one carried from month to month may not exist, and an inflated deposit in transit is a common way to hide a cash shortage.\n\n**A deposit recorded November 30 that the bank credited December 1.** This is an ordinary deposit in transit. Bear recorded it on the last day of the month, and the bank credited it the next day, among the first deposits on the December statement. That is how a timing difference should clear.\n\n**A check written November 27 that the bank paid December 4.** This is an ordinary outstanding check. It was written near month-end and cleared within days, so the outstanding check list is working as it should.\n\n**An NSF customer check recorded after the statement arrived.** A returned check is a book-side item that Bear learns about from the bank statement, like a service charge or interest. Recording it after the statement arrives is the normal response: Bear debits the customer's receivable and credits cash, because the customer still owes the money.\n\n**A deposit in transit on both the October and November lists.** This is the answer. A real deposit reaches the bank within a day or two. One that has not cleared after a month may never have been made, and listing it adds a fictitious amount to the bank side of the reconciliation, so the adjusted balance per bank covers cash that is missing. Bear should find out what the deposit was and why it never reached the bank.",
+      "followups": [
+        "How does an inflated deposit in transit hide a shortage?",
+        "What makes an outstanding check stale?",
+        "How do deposits in transit roll forward month to month?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01463.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what the proof of cash says about deposits in transit, and what it means when one does not clear. In plain English, a deposit in transit is cash the company has recorded and taken to the bank but the bank has not yet credited. It should clear within a day or two.\n\nThe rule from the chapter: the list of deposits in transit rolls forward like an account. Beginning deposits in transit plus receipts per books, less the company's own deposits credited by the bank, equals ending deposits in transit. Each deposit in transit at month-end should appear among the first deposits on the next statement. A deposit in transit that does not, or one carried from month to month, is a warning sign, because an inflated deposit in transit is a common way to hide a cash shortage.\n\nWhy it works as a hiding place: a deposit in transit is added to the balance per bank. If cash has gone missing, the books exceed the bank, and listing a deposit that was never made closes the gap on paper.\n\nApplied to Bear: the November 30 deposit credited December 1, the check paid December 4, and the NSF check recorded from the statement are all normal. The deposit carried on both the October and November lists has not cleared in more than a month, so it is the one to investigate.\n\nSee [Proof of Cash](/far/accounting-basics/reconciliations-and-rollforwards#proof-of-cash).",
+      "followups": [
+        "What other unexplained cash differences may signal theft?",
+        "How would a proof of cash expose this deposit?",
+        "Which of these items need entries in Bear's books?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01463.mcq-explain-choices": 1,
+    "MCQ-FAR-01463.mcq-concept": 1,
+    "MCQ-FAR-01463.mcq-remember": 1
+  }
+}

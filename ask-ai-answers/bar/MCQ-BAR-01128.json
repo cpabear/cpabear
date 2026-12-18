@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01128",
+  "hash": "87311a3a09d5",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01128.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,000; $500,000. The general fund reports only the claims that have matured, while the government-wide liability includes every probable, estimable claim plus the claim adjustment expenses tied to specific claims.\n\n**$50,000; $500,000.** This is the answer. The fund reports the $50,000 of claims settled and due. Government-wide, the liability is $50,000 + $300,000 + $120,000 + $30,000 = $500,000. The outside attorneys' fees count because they are claim adjustment expenses that are specific and incremental to particular claims.\n\n**$50,000; $540,000.** This gets the fund right but adds the $40,000 of risk management salaries to the government-wide liability: $500,000 + $40,000. Claim adjustment costs that are not specific to particular claims may be included but need not be, and Bear's policy is to leave them out.\n\n**$350,000; $500,000.** This puts all of the reported claims in the fund: $50,000 + $300,000. A reported claim is not a matured claim. Only the $50,000 that has been settled and is due will be paid from current financial resources; the other $300,000 is a general long-term liability, reported only government-wide.\n\n**$500,000; $500,000.** This reports the whole liability in the fund, as if the general fund used accrual accounting. A governmental fund reports only the amount that has matured and will be paid with current financial resources, so $450,000 of the liability appears only in the government-wide statements.",
+      "followups": [
+        "What if Bear used an internal service fund for risk management?",
+        "Why may the risk management salaries be left out?",
+        "How are claims incurred but not reported estimated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01128.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two things at once: what goes into a self-insured government's claims liability, and how much of it a governmental fund reports.\n\n**Measurement.** The liability covers every claim that is probable and reasonably estimable, including claims **incurred but not reported (IBNR)**, since the injuries have already happened. It also includes **claim adjustment expenses** that are specific and incremental to particular claims, such as outside attorneys' fees for defending them. Other claim adjustment costs, such as the risk management staff's salaries, may be included but need not be.\n\n**Reporting.** The government-wide statements, and any proprietary fund, report the whole liability. A governmental fund reports only the claims that have matured: settlements and judgments due and payable at year-end.\n\n| Item | Government-wide | General fund |\n|---|--:|--:|\n| Claims settled and due | $50,000 | $50,000 |\n| Other reported claims | 300,000 | None |\n| Claims incurred but not reported | 120,000 | None |\n| Outside attorneys' fees for specific claims | 30,000 | None |\n| Risk management salaries (excluded by policy) | None | None |\n| **Claims liability** | **$500,000** | **$50,000** |\n\nSo the answer is $50,000 in the general fund and $500,000 government-wide. The $450,000 difference is a general long-term liability. See [Claims and Judgments](/bar/governmental-transactions-and-items/general-and-proprietary-long-term-liabilities#claims-and-judgments).",
+      "followups": [
+        "When do the other reported claims become fund liabilities?",
+        "Would a proprietary fund report the whole $500,000?",
+        "What if the city's policy included the risk management salaries?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01128.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the claims themselves.** Settled and due, $50,000, plus other reported claims, $300,000, plus claims incurred but not reported, $120,000: $470,000.\n2. **Add claim adjustment expenses tied to specific claims.** The outside attorneys' fees are specific and incremental to open claims: $470,000 + $30,000 = $500,000.\n3. **Decide on the general claim costs.** The risk management salaries are optional, and Bear's policy leaves them out: $0.\n4. **That is the government-wide liability.** $500,000.\n5. **Pick out what has matured for the fund.** Only the claims settled and due for payment: $50,000.\n\nThe answer is $50,000; $500,000.\n\nOn the exam, solve each half of a \"respectively\" question on its own. Here one wrong choice shares the right fund amount and two share the right government-wide amount, so only both halves together point to one choice.",
+      "followups": [
+        "How would the general fund record the $50,000 of matured claims?",
+        "Does the general fund report an expenditure for the IBNR claims?",
+        "How does a range of estimates affect the claims liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01128.mcq-explain-choices": 1,
+    "MCQ-BAR-01128.mcq-concept": 1,
+    "MCQ-BAR-01128.mcq-steps": 1
+  }
+}

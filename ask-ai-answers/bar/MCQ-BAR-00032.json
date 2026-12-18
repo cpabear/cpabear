@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00032",
+  "hash": "6433ccad5ca0",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00032.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $350,000. Under Kodiak's definition, free cash flow is cash flow from operations less capital expenditures, and nothing else comes out.\n\n**$200,000.** This subtracts capital expenditures from net income: $410,000 - $210,000 = $200,000. Free cash flow starts from cash flow from operations, which has already adjusted net income for noncash items and changes in working capital.\n\n**$230,000.** This also subtracts the distributions to partners: $350,000 - $120,000 = $230,000. Distributions are paid out of free cash flow. They are a use of it, not part of computing it.\n\n**$260,000.** This also subtracts the debt repayment: $350,000 - $90,000 = $260,000. Free cash flow is the cash available to lenders and owners, so repaying a lender is a use of free cash flow, just like a distribution.\n\n**$350,000.** This is the answer: $560,000 of cash flow from operations less $210,000 of capital expenditures.\n\nAfter both uses, Kodiak has $350,000 - $90,000 - $120,000 = $140,000 left. That figure is useful for judging whether the distributions can be sustained, but it is not free cash flow. Net income is there to distract: the formula never touches it.",
+      "followups": [
+        "Is $120,000 of distributions sustainable for Kodiak?",
+        "Why isn't debt repayment subtracted in free cash flow?",
+        "How is free cash flow used in valuation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00032.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Free cash flow answers one question: after the business pays for the capital spending it needs to maintain and expand its assets, how much cash is left for the people who financed it?\n\nThe formula is short:\n\n$$\n\\text{FCF} = \\text{Cash Flow from Operations} - \\text{Capital Expenditures}\n$$\n\nTwo things about it matter for this question. First, it starts from cash flow from operations, not net income, because net income includes noncash items and ignores changes in working capital. Second, it stops after capital expenditures. Payments to lenders and owners, such as debt repayments and distributions, come out of free cash flow. They are what free cash flow is available for.\n\n| Kodiak, Year 2 | Amount |\n|---|---:|\n| Cash flow from operations | $560,000 |\n| Less: capital expenditures | (210,000) |\n| **Free cash flow** | **$350,000** |\n| Less: repayment of long-term debt | (90,000) |\n| Less: distributions to partners | (120,000) |\n| Cash left after paying lenders and owners | $140,000 |\n\nThe answer is $350,000. The lower part of the table shows how an analyst uses free cash flow: comparing it with distributions is how the chapter judges whether payouts can be sustained. See [Free Cash Flow (FCF)](/bar/business-analysis-historical/non-financial-and-non-gaap-measures#free-cash-flow-fcf).",
+      "followups": [
+        "Why does free cash flow start from operating cash flow?",
+        "What if Kodiak's capital spending were mostly for expansion?",
+        "How does free cash flow differ from EBITDA?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00032.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Use Kodiak's definition.** Free cash flow = cash flow from operations - capital expenditures.\n2. **Find the starting point.** Cash flow from operations is $560,000. Net income of $410,000 is not the starting point.\n3. **Subtract capital expenditures.** $560,000 - $210,000 = $350,000.\n4. **Leave out payments to lenders and owners.** The $90,000 debt repayment and the $120,000 of distributions are paid out of free cash flow, so they are not subtracted.\n\nThe answer is $350,000.\n\nOn the exam, list every amount in the table and sort it before computing: starting point, capital spending, or a use of free cash flow. Here three of the five amounts do not enter the formula.",
+      "followups": [
+        "How much cash is left after the distributions and repayment?",
+        "Is free cash flow a GAAP measure?",
+        "What does free cash flow tell a lender about Kodiak?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00032.mcq-explain-choices": 1,
+    "MCQ-BAR-00032.mcq-concept": 1,
+    "MCQ-BAR-00032.mcq-steps": 1
+  }
+}

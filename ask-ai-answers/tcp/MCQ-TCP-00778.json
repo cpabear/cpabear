@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00778",
+  "hash": "0f3e8297c6e5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00778.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $21,000; $50,000. The machine's casualty loss is the decline in value less the insurance, and a net casualty loss is ordinary, so it stays out of the main §1231 netting.\n\n**$0; $29,000.** This measures the loss correctly but puts it in the main §1231 netting: $50,000 - $21,000 = $29,000. Casualty gains and losses on business property held more than one year are netted among themselves first, and only a net casualty gain joins the §1231 netting. A net casualty loss is ordinary.\n\n**$21,000; $50,000.** This is the answer. The machine was only damaged, so its loss is the lesser of the decline in FMV ($45,000 - $20,000 = $25,000) or its $30,000 adjusted basis, $25,000, less the $4,000 of insurance: $21,000. With no casualty gains, the $21,000 net casualty loss is ordinary, reported on Form 4684, Section B, and carried to Form 4797, Part II. The land's $50,000 gain is the only §1231 item, and with no §1231 losses in 2021 through 2025, it is a $50,000 net §1231 gain, long-term capital gain.\n\n**$25,000; $50,000.** This leaves out the insurance. A casualty loss is reduced by any reimbursement received: $25,000 - $4,000 = $21,000.\n\n**$26,000; $50,000.** This measures the loss from basis, $30,000 - $4,000, as for business property that is destroyed. For property that is only damaged, the decline in value is used when it is less than basis.\n\nThe $45,000 value before the storm matters only to measure the $25,000 decline. In any case, the loss before insurance cannot exceed the machine's adjusted basis.",
+      "followups": [
+        "What if the storm had destroyed the machine?",
+        "Where does the net casualty loss go on Form 4797?",
+        "Would a 2023 §1231 loss change the land gain's character?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00778.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question tests two rules for a casualty to business property: how the loss on damaged property is measured, and where casualties sit in the §1231 netting.\n\nIn plain English, a storm that damages a machine costs the owner the value the machine lost, but never more than the owner's investment in it, and less whatever the insurer pays back. The tax law also nets casualties apart from the other §1231 items: a net casualty loss is simply ordinary, and only a net casualty gain joins the main §1231 netting.\n\nThe rules:\n\n1. **Damaged property:** the loss is the lesser of the decline in FMV or the adjusted basis, less any reimbursement. (For business property that is destroyed, the loss is the adjusted basis less any reimbursement.)\n2. **Casualty netting comes first.** Casualty gains and losses on business property held more than one year are netted among themselves. A net loss is ordinary; a net gain joins the §1231 netting.\n3. **§1231 netting and the lookback** then apply to the other §1231 items.\n\n| Skyler's items | Amount |\n|---|---:|\n| Decline in FMV ($45,000 - $20,000) | $25,000 |\n| Lesser of the decline or the $30,000 basis | $25,000 |\n| Less insurance | (4,000) |\n| Net casualty loss, ordinary | $21,000 |\n| Net §1231 gain (land only, no lookback) | $50,000 |\n\nSo Skyler reports a $21,000 ordinary loss and a $50,000 net §1231 gain. Keeping the casualty out of the main netting lets the loss offset ordinary income in full while the land's gain stays long-term capital gain. The [Review Checklist](/tcp/property-transactions/reviewing-asset-disposition-schedules#review-checklist) sets the order: casualty netting, then §1231 netting, then the lookback.",
+      "followups": [
+        "What if the land had been sold at a $10,000 loss?",
+        "How would a casualty gain on the machine be netted?",
+        "What if the machine's FMV had fallen by $35,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00778.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Measure the decline in value.** $45,000 - $20,000 = $25,000.\n2. **Compare it with adjusted basis.** The machine was only damaged, so the loss before insurance is the lesser of $25,000 or $30,000: $25,000.\n3. **Subtract the insurance.** $25,000 - $4,000 = $21,000 casualty loss, on Form 4684, Section B.\n4. **Net the casualties.** There are no casualty gains, so the net casualty loss is $21,000. A net casualty loss is ordinary: it goes to Form 4797, Part II, not into the §1231 netting.\n5. **Net the §1231 items.** Only the land's $50,000 gain remains.\n6. **Apply the lookback.** No §1231 losses in 2021 through 2025, so the $50,000 net §1231 gain is long-term capital gain.\n7. **Answer in the order asked.** Ordinary loss first, then net §1231 gain: $21,000; $50,000.\n\nOn the exam, net casualties before you net §1231 items. A casualty loss put into the §1231 netting shrinks a capital gain when the loss should have been ordinary.",
+      "followups": [
+        "Does the $50,000 land gain go on Schedule D?",
+        "What if the insurer had paid $25,000?",
+        "How does Panda's forklift casualty differ from this one?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00778.mcq-explain-choices": 2,
+    "MCQ-TCP-00778.mcq-concept": 2,
+    "MCQ-TCP-00778.mcq-steps": 2
+  }
+}

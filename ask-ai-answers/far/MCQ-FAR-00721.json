@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00721",
+  "hash": "dab75abf403e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00721.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $76,000: the unconditional pledge, recognized net of the 5% Bruin expects not to collect, $80,000 × 95%.\n\n**$0.** This treats the pledge as without donor restrictions because the donor named no purpose. A pledge whose cash is due in a later period carries an implied time restriction: the money cannot be spent until it arrives in Year 2. So the pledge is revenue with donor restrictions.\n\n**$76,000.** This is the answer. An unconditional pledge is recognized as a receivable and revenue when it is made, net of estimated uncollectible amounts: $80,000 - ($80,000 × 5%) = $80,000 - $4,000 = $76,000. Its implied time restriction makes it with donor restrictions.\n\n**$80,000.** This records the pledge at its face amount. The pledge is recognized net of the $4,000 Bruin does not expect to collect.\n\n**$126,000.** This adds the $50,000 matching promise: $76,000 + $50,000. That promise has a barrier (raising $100,000 of matching gifts) and a right of release if Bruin fails, so it is conditional and is not recognized until Bruin meets the match.\n\nThe $30,000 cash gift is revenue too, but it is without donor restrictions, so it does not belong in this answer.\n\n```journal\nNov 15, Year 1\nDr. Pledges receivable[a] 80,000\nCr. Allowance for uncollectible pledges[ca] 4,000\nCr. Contribution revenue (with donor restrictions)[r] 76,000\n```",
+      "followups": [
+        "When is the pledge's time restriction released?",
+        "Would a pledge due in three years be discounted?",
+        "What happens if Bruin raises the matching gifts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00721.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an NFP recognizes and classifies promises to give.\n\n**Recognition depends on whether the promise is conditional.** An unconditional pledge is recognized as a receivable and contribution revenue when it is made, even though the cash comes later, net of estimated uncollectible amounts. A conditional promise, one with both a barrier and a right of return or release, is not recognized until the barrier is overcome.\n\n**Classification depends on restrictions, including implied ones.** A donor who names no purpose has still imposed a restriction if the cash is due in a later period. The NFP cannot spend money it will not receive until next year, so the pledge carries an implied time restriction and is reported as with donor restrictions. It is released when the time passes.\n\n| Item | Recognized in Year 1? | Class |\n|---|---|---|\n| Pledge payable March 1, Year 2 | Yes, $76,000 net | With donor restrictions (implied time) |\n| Matching promise | No, conditional | None yet |\n| Cash gift, no restrictions | Yes, $30,000 | Without donor restrictions |\n\nSo contribution revenue with donor restrictions is $80,000 × 95% = $76,000. When the pledge comes due in Year 2, Bruin releases the amount to net assets without donor restrictions. See [Unconditional Promises to Give (Pledges)](/far/specialized-reporting/not-for-profit-accounting#unconditional-promises-to-give-pledges).",
+      "followups": [
+        "Why isn't the pledge revenue without donor restrictions?",
+        "Can an oral pledge be recognized as revenue?",
+        "How is a conditional promise disclosed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00721.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort each item.** The pledge is unconditional (no barrier). The matching promise has a barrier and a right of release, so it is conditional. The cash gift has no restrictions.\n2. **Drop the conditional promise.** It is not recognized until Bruin raises the $100,000 of matching gifts.\n3. **Measure the pledge.** Recognize it net of expected uncollectibles: $80,000 × 5% = $4,000, and $80,000 - $4,000 = $76,000.\n4. **Classify the pledge.** Its cash is due March 1, Year 2, a later period, so it carries an implied time restriction: with donor restrictions.\n5. **Classify the cash gift.** The $30,000 is without donor restrictions, so it is excluded.\n6. **Answer.** Contribution revenue with donor restrictions is $76,000.\n\nOn the exam, \"no stipulation about its use\" does not mean without donor restrictions when the cash is due later. Check the due date before you classify a pledge.",
+      "followups": [
+        "What is Bruin's total contribution revenue for Year 1?",
+        "How would collection in Year 2 be recorded?",
+        "What if the pledge were due December 15, Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00721.mcq-explain-choices": 1,
+    "MCQ-FAR-00721.mcq-concept": 1,
+    "MCQ-FAR-00721.mcq-steps": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00490",
+  "hash": "98338b972db5",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00490.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is observing the employees as they open the mail and record the receipts. A control that leaves no documentation is tested by watching it performed, together with inquiry.\n\n**Observing the employees.** This is the answer. The separation of duties leaves no documentary evidence, so there is nothing to inspect and no result to reperform. Watching shows that one employee opened the mail and listed the checks while a different employee recorded them. Observation covers only the moment observed, and people tend to follow procedures more carefully while the auditor is watching, so the auditor may observe on more than one occasion.\n\n**Inspecting the daily check listings for the preparer's initials.** Inspection suits controls that leave evidence, but these initials are evidence of the wrong thing. They show who prepared the listing, not that a different person recorded the receipts. The control is about two people doing two jobs, and one person's initials cannot show that the second job went to someone else.\n\n**Reperforming the posting of listed checks to customer accounts.** Reperformance tests whether the postings came out right, which is a question about accuracy. It says nothing about who performed each duty, so it cannot show that the duties were separated.\n\n**Asking each employee to describe the other's duties.** This is more inquiry. The stem already combines the test with inquiry, and inquiry alone is never sufficient to test operating effectiveness, however many people are asked. Two employees describing each other's jobs is still their word, not evidence of what they do.",
+      "followups": [
+        "How often should the auditor observe the mail opening?",
+        "Why does observation give weak evidence about other dates?",
+        "Which controls are best tested by inspection instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00490.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the auditor matches the procedure to the evidence a control leaves behind.\n\nThere are four procedures for testing controls, and they differ in strength and in what they suit:\n\n| Procedure | Strength | Best used for |\n|---|---|---|\n| Inquiry | Weakest; never sufficient alone | Understanding the control; always combined with another procedure |\n| Observation | Moderate; point in time only | Controls that leave no documentation |\n| Inspection | Strong | Controls that leave evidence: signatures, approvals, reviewed reconciliations |\n| Reperformance | Strongest | Calculations, reconciliations, and automated controls |\n\nThe rule is to use the procedure that can actually reach the control. Inspection needs a document that records the control. Reperformance needs a result the auditor can produce independently. A control that leaves neither has to be watched.\n\nSegregation of duties is the classic example. Kodiak's separation of cash receipts duties leaves no documentary evidence, so the auditor combines inquiry with observation: it watches one employee open the mail and list the checks and another record them. The initials on the listing show only who prepared it, and reperforming the postings tests their accuracy, not who made them.\n\nObservation has a known weakness: it is good evidence for the moment observed and weak for any other time, because people behave better when watched. That is why the auditor may observe more than once. See [Observation](/aud/audit-evidence-and-procedures/tests-of-controls#observation).",
+      "followups": [
+        "Why is reperformance the strongest test of a control?",
+        "Can inspection ever show that duties were separated?",
+        "What does inquiry add if it is never sufficient alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00490.mcq-explain-choices": 1,
+    "MCQ-AUD-00490.mcq-concept": 1,
+    "MCQ-AUD-00490.mcq-remember": 1
+  }
+}

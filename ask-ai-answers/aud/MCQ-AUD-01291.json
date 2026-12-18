@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01291",
+  "hash": "36835627eb60",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01291.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the company whose policies a Miami tax partner controls. Under the DOL's rules, members of the firm are all partners and shareholder employees wherever they work, professional employees who participate in the audit or work in an office that participates in a significant portion of it, the firm's own employee benefit plans, and any entity whose policies any of these can control.\n\n**Miami tax senior who prepares Grizzly's return.** Preparing the sponsor's corporate return is a separate professional service, which the DOL allows. It is not participation in the plan's audit, and the Miami office takes no part in the audit, so she is not a member. The mistake is treating any work for the sponsor as work on the audit.\n\n**Miami audit manager on other clients.** A manager is a professional employee, not a partner. Professional employees are members only by working on the audit or by being in an office that takes a significant part in it, and the Miami office does not.\n\n**Company controlled by a Miami audit senior.** An entity is a member only when members of the firm can control its operating, financial, or accounting policies. The audit senior is not a member, so the company is not either.\n\n**Company controlled by a Miami tax partner.** This is the answer. Every partner is a member, wherever he or she works and whatever his or her practice, so a company the partner controls is a member too. Its shares in Grizzly, the plan sponsor, are a direct financial interest during the period covered by the financial statements.\n\nCompare the SEC's covered persons: a partner outside the lead partner's office is covered only through the team, the chain of command, or ten or more hours of nonaudit services. The DOL reaches every partner.",
+      "followups": [
+        "Are the firm's own retirement plans members of the firm?",
+        "How does the DOL decide which office someone belongs to?",
+        "Would a Chicago staff accountant's shares impair independence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01291.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who is a member of the firm under the Department of Labor's rules. The DOL's prohibitions reach the accountant, the firm, and any member of the firm, so the definition decides whose holdings and connections count.\n\nThe rule defines members broadly:\n\n- all partners and shareholder employees of the firm, wherever they work and whether or not they have anything to do with the plan;\n- professional employees who participate in the audit, or who work in an office of the firm that participates in a significant portion of the audit;\n- the firm's own employee benefit plans; and\n- any entity whose operating, financial, or accounting policies any of these people or plans can control, alone or together.\n\nAn office is a reasonably distinct subgroup of the firm whose people generally serve the same clients or work on the same kinds of matters, so substance, not street address, decides which office someone belongs to.\n\nApplied to Grizzly's plan: the Chicago office performs the audit and the Miami office has no part in it. The Miami tax partner is a member simply by being a partner, so a company that partner controls is a member too, and its Grizzly shares impair independence. The Miami tax senior, the Miami audit manager, and the Miami audit senior are professional employees outside the audit and its office, so they are not members, and neither is a company one of them controls.\n\nThe chapter's section on [Who Is a Member of the Firm](/aud/ethics-professional-responsibilities-and-general-principles/sec-pcaob-and-other-independence-rules#who-is-a-member-of-the-firm) compares this with the SEC's covered persons.",
+      "followups": [
+        "How does the SEC treat a partner in another office?",
+        "Can a member hold a mutual fund owning sponsor stock?",
+        "Could a new auditor's partner keep publicly traded sponsor stock?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01291.mcq-explain-choices": 1,
+    "MCQ-AUD-01291.mcq-concept": 1
+  }
+}

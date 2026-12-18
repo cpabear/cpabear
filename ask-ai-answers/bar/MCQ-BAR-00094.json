@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00094",
+  "hash": "586d27fefdcc",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00094.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 5,000; 3,000. Transferred-in cost is treated like a material added at the start of Freezing's process, so every gallon in process has all of it, while conversion follows the 60% completion.\n\n**0; 3,000.** This leaves out transferred-in cost, as if it belonged only to the Mixing Department. The mix brings its Mixing cost with it into Freezing, where it counts like a material.\n\n**3,000; 3,000.** This applies the 60% to transferred-in cost as well. The mix arrives complete, at the start of Freezing's process, so every gallon in process holds a full equivalent unit of it: 5,000.\n\n**5,000; 3,000.** This is the answer. Transferred-in: 5,000 × 100% = 5,000. Conversion: 5,000 × 60% = 3,000.\n\n**5,000; 5,000.** This gets transferred-in cost right but counts the gallons as fully converted. They are 60% of the way through Freezing's process, so they hold 5,000 × 60% = 3,000 equivalent units of conversion.\n\nThe costs per equivalent unit, $15.00 and $6.00, and the FIFO method are not needed to count ending work in process: both methods count ending inventory the same way. At July's costs, ending work in process would be (5,000 × $15.00) + (3,000 × $6.00) = $93,000.",
+      "followups": [
+        "What if Freezing also added a material halfway through?",
+        "How does Freezing record the cost received from Mixing?",
+        "Does FIFO count ending work in process differently?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00094.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests transferred-in cost: how a later department in a process treats the cost of the units it receives from the department before it.\n\nWhen Mixing finishes a gallon of ice cream mix, the gallon moves to Freezing with its Mixing cost attached. That cost is debited to Freezing's Work in Process and becomes **transferred-in cost**. From Freezing's point of view, it is like a material added at the very start of the process: a gallon cannot enter Freezing without it. So in Freezing:\n\n- Every gallon in process has 100% of its transferred-in cost.\n- Conversion is counted by the share of Freezing's own work done.\n- Transferred-in cost and conversion are counted separately, like materials and conversion in the first department.\n\n| July 31 work in process, 5,000 gallons | Equivalent units | Cost per unit | Cost |\n|---|---:|---:|---:|\n| Transferred-in (100%) | 5,000 | $15.00 | $75,000 |\n| Conversion (60%) | 3,000 | 6.00 | 18,000 |\n| **Ending work in process** | | | **$93,000** |\n\nThe 60% describes Freezing's own work only. It says nothing about the mix, which arrived complete from Mixing. Equivalent units of transferred-in cost and of conversion are therefore 5,000 and 3,000. See [FIFO](/bar/business-analysis-historical/costing-methods#fifo).",
+      "followups": [
+        "Is transferred-in cost ever less than 100% complete?",
+        "What happens to Freezing's cost when gallons are finished?",
+        "Why is Mixing's cost treated like a material?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00094.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the inputs in Freezing.** Transferred-in cost, which arrives at the start, and Freezing's own conversion, added evenly.\n2. **Count transferred-in equivalent units.** Every gallon in process entered with its full transferred-in cost: 5,000 × 100% = 5,000.\n3. **Count conversion equivalent units.** The gallons are 60% through Freezing's process: 5,000 × 60% = 3,000.\n4. **Put them in the order asked.** Transferred-in first, conversion second: 5,000; 3,000.\n\nThe answer is 5,000; 3,000.\n\nThe costs per equivalent unit and the FIFO method are not needed here, because ending work in process is counted the same way under both methods. On the exam, whenever a department receives units from another, add a transferred-in column and fill it at 100%.",
+      "followups": [
+        "What is the cost of Freezing's ending work in process?",
+        "What would change if Freezing used weighted average?",
+        "How would spoilage in Freezing affect these counts?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00094.mcq-explain-choices": 1,
+    "MCQ-BAR-00094.mcq-concept": 1,
+    "MCQ-BAR-00094.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00290",
+  "hash": "642b9fc62391",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00290.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $144,000. In an asset acquisition, Kodiak records the assets at cost, including the legal fees, and allocates that cost by relative fair value.\n\n**$120,000.** This records the equipment at its full $120,000 fair value and gives the patent what is left of the $240,000 cost. Neither asset is recorded at fair value in an asset acquisition. The whole cost is split between them in proportion to their fair values.\n\n**$144,000.** This is the answer. Total cost is $230,000 + $10,000 = $240,000. The patent's share of the total fair value is $180,000 ÷ $300,000 = 60%, so the patent costs $240,000 × 60% = $144,000, and the equipment $96,000.\n\n**$148,000.** This allocates only the $230,000 price ($230,000 × 60% = $138,000) and then adds all $10,000 of legal fees to the patent. The fees were paid to acquire both assets, so they belong in the total cost being allocated.\n\n**$180,000.** This records the patent at its fair value, as in a business combination. In an asset acquisition, assets are recorded at cost, and Kodiak paid $60,000 less than the assets' total fair value. That difference is spread over the two assets, not recognized as a gain.\n\nThe entry:\n\n```journal\nMar 1, Year 2\nDr. Patent[a] 144,000\nDr. Equipment[a] 96,000\nCr. Cash[a] 240,000\n```",
+      "followups": [
+        "How would this differ in a business combination?",
+        "Is the patent amortized from $144,000 or $180,000?",
+        "Why do the legal fees go into the total cost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00290.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to record an intangible bought together with other assets in a deal that is not a business combination: an asset acquisition.\n\nThe idea: Kodiak paid one price for a bundle. Each asset needs its own cost, so the price has to be split, and the fair values tell how much of the bundle each asset represents. But what goes on the books is still what Kodiak paid, not what the assets are worth.\n\nThe rules for an asset acquisition:\n\n- Assets are recorded at **cost**, which includes direct costs of the acquisition such as legal fees.\n- The total cost is allocated in proportion to the assets' **relative fair values**.\n- No goodwill and no gain arise. If the price is above or below total fair value, the allocation spreads the difference over the assets.\n\nA business combination works differently:\n\n| | Asset acquisition | Business combination |\n|---|---|---|\n| Identifiable assets recorded at | Allocated cost | Fair value |\n| Transaction costs | Part of cost | Expensed |\n| Price above fair value of net assets | Spread over the assets | Goodwill |\n\nFor Kodiak, cost is $230,000 + $10,000 = $240,000, and the patent is $180,000 ÷ $300,000 = 60% of total fair value, so its cost is $240,000 × 60% = $144,000. Kodiak paid $60,000 less than total fair value, and the allocation absorbs that, which is why the patent is recorded below its $180,000 fair value. See [Intangibles Bought with Other Assets](/far/assets/intangible-assets#intangibles-bought-with-other-assets).",
+      "followups": [
+        "What if Kodiak had paid $330,000 for both assets?",
+        "How is the patent amortized after the purchase?",
+        "Why does an asset acquisition never create goodwill?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00290.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Confirm the type of purchase.** The stem says it is not a business combination, so this is an asset acquisition: record cost, allocate by relative fair value, and recognize no goodwill or gain.\n2. **Find the total cost.** Price plus direct costs: $230,000 + $10,000 = $240,000.\n3. **Find the total fair value.** $180,000 + $120,000 = $300,000.\n4. **Compute the patent's share.** $180,000 ÷ $300,000 = 60%.\n5. **Allocate the cost.** Patent: $240,000 × 60% = $144,000. Equipment: $240,000 × 40% = $96,000. Check: $144,000 + $96,000 = $240,000.\n\nThe patent's cost is $144,000.\n\nOn the exam, add the transaction costs to the price before you allocate. Allocating the price first and attaching the fees to one asset is a common slip.",
+      "followups": [
+        "How would a business combination change the patent's amount?",
+        "What is Year 2 amortization if the patent lasts 10 years?",
+        "What if the legal fees had been $40,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00290.mcq-explain-choices": 1,
+    "MCQ-FAR-00290.mcq-concept": 1,
+    "MCQ-FAR-00290.mcq-steps": 1
+  }
+}

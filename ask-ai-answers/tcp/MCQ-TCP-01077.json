@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01077",
+  "hash": "2e94871846df",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01077.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $108,000; $102,000. An S corporation's gain on distributing property passes through to all of its shareholders in proportion to their stock, keeps its character, and raises their stock basis before they figure their own gain on the stock.\n\n**$0; $210,000.** This counts only the shareholder level: $300,000 received - $90,000 basis = $210,000 of capital gain. But Polar recognizes $180,000 of gain on distributing the equipment, as if it sold it, and that gain passes through first, as ordinary income.\n\n**$108,000; $102,000.** This is the answer. Polar's $180,000 gain is all §1245 recapture, because the $280,000 of depreciation taken exceeds it. Jordan's 60% share is $108,000 of ordinary income. His basis rises to $198,000, and $300,000 - $198,000 = $102,000 of capital gain on the stock.\n\n**$108,000; $210,000.** The ordinary income is right, but this forgets that the pass-through raises Jordan's stock basis. Without that step, the same $108,000 would be taxed twice, once as ordinary income and again as capital gain.\n\n**$180,000; $30,000.** This assigns all of Polar's gain to Jordan because he took the equipment. Pass-through items are allocated by stock ownership, so Riley reports 40% of the gain, $72,000, even though he received only cash.\n\nJordan's total, $108,000 + $102,000 = $210,000, equals his overall economic gain ($300,000 - $90,000). It is taxed once, but in two characters.",
+      "followups": [
+        "How is Riley taxed on receiving the cash?",
+        "What if the gain were more than the depreciation taken?",
+        "Why does the pass-through raise Jordan's stock basis?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01077.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an S corporation's liquidation produces one level of tax but can split the character of the gain. The corporation is treated as selling what it distributes, but instead of paying tax itself, it passes the gain through to its shareholders. Each shareholder's stock basis rises by the gain passed through, so when the shareholder then compares what he receives with his stock basis, the same appreciation is not taxed again.\n\nThe rules: an S corporation recognizes gain on distributed property as if it sold it at FMV. The gain keeps its character, so depreciation recapture is ordinary income. It passes through to the shareholders in proportion to their stock, not to whoever receives the asset. Each shareholder then recognizes capital gain or loss equal to what he receives less his stock basis after the pass-through.\n\nApplied here: Polar's gain on the equipment is $300,000 - $120,000 = $180,000, all §1245 recapture because $280,000 of depreciation was taken. Jordan owns 60%, so he reports $108,000 of ordinary income, and his basis rises from $90,000 to $198,000. He receives $300,000 of equipment and recognizes $102,000 of capital gain. Riley reports the other $72,000 of ordinary income even though he took cash.\n\nSee [S Corporation](/tcp/entity-tax-planning/formation-and-liquidation#s-corporation-1) for more on the split in character.",
+      "followups": [
+        "Could the stock produce a capital loss instead?",
+        "What would change if Polar had once been a C corporation?",
+        "What is Jordan's basis in the equipment afterward?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01077.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Polar's gain.** $300,000 FMV - $120,000 adjusted basis = $180,000.\n2. **Its character.** Depreciation taken is $400,000 - $120,000 = $280,000. The gain is less, so all $180,000 is §1245 recapture, ordinary income.\n3. **Jordan's share.** The gain passes through by stock ownership: 60% × $180,000 = $108,000 of ordinary income.\n4. **New stock basis.** $90,000 + $108,000 = $198,000.\n5. **Gain on the stock.** $300,000 received - $198,000 = $102,000 of capital gain.\n6. **Check.** $108,000 + $102,000 = $210,000, which equals $300,000 - $90,000.\n\nThe answer is $108,000; $102,000. On the exam, always run the pass-through and the basis increase before the stock computation.",
+      "followups": [
+        "What ordinary income does Riley report?",
+        "How would the answer change if Polar were a partnership?",
+        "What if Jordan's stock basis were $250,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01077.mcq-explain-choices": 1,
+    "MCQ-TCP-01077.mcq-concept": 1,
+    "MCQ-TCP-01077.mcq-steps": 1
+  }
+}

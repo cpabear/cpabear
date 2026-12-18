@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01134",
+  "hash": "a9e2d69c7799",
+  "answers": [
+    {
+      "id": "MCQ-REG-01134.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,000. Investment interest is deductible only up to net investment income, and qualified dividends and net long-term capital gain count only to the extent the taxpayer elects to give up their lower rates. The election can cover just the amount needed.\n\n**$6,000.** This is the answer. Without an election, net investment income is $2,000 of taxable interest plus $1,000 of nonqualified dividends, or $3,000. To cover $9,000 of interest, Nell needs $9,000 - $3,000 = $6,000 more, so she elects $6,000.\n\n**$7,000.** This treats the nonqualified dividends like qualified ones, leaving them out until elected: $9,000 - $2,000 = $7,000. Nonqualified dividends are taxed at ordinary rates already, so they count as investment income automatically. Only qualified dividends and net long-term capital gain need the election.\n\n**$9,000.** This elects an amount equal to all of the interest, as if nothing counted without an election. The $3,000 of taxable interest and nonqualified dividends already supports $3,000 of the deduction.\n\n**$16,000.** This elects all $6,000 of qualified dividends and all $10,000 of net long-term capital gain, as if the election were all or nothing. Electing more than needed gives up the lower rate on income without adding any deduction, since the deduction cannot exceed the $9,000 of interest paid.\n\nThe $800 of municipal bond interest is tax-exempt, so it is not investment income and plays no part.",
+      "followups": [
+        "What if Nell makes no election at all?",
+        "How long can disallowed investment interest carry forward?",
+        "Is investment interest an itemized deduction or an adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01134.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the limit on investment interest and the election that can raise it. The idea: interest on money borrowed to buy investments is a cost of earning investment income, so the deduction is capped at that income. Income that already gets a tax break does not count unless the taxpayer gives up the break.\n\nThe rules:\n\n- Investment interest is an itemized deduction, allowed only up to **net investment income**. Any excess carries forward indefinitely.\n- Net investment income includes taxable interest, nonqualified dividends, and short-term capital gains on investments.\n- **Qualified dividends and net long-term capital gain are left out** unless the taxpayer elects to have them taxed at ordinary rates. The election can cover just the amount needed.\n\nApplied to Nell: her taxable interest ($2,000) and nonqualified dividends ($1,000) give $3,000 of net investment income without any election, so $6,000 of her $9,000 of interest would carry forward. By electing to treat $6,000 of her $16,000 of qualified dividends and gains as ordinary income, she raises net investment income to $9,000 and deducts all of the interest now. The tradeoff is that the $6,000 loses its preferential rate. Her tax-exempt municipal bond interest is not investment income.\n\nSee [Investment Interest](/reg/taxation-of-individuals/adjustments-and-deductions#investment-interest).",
+      "followups": [
+        "When is the election worth giving up the lower rate?",
+        "Do short-term capital gains count without an election?",
+        "What happens to interest that exceeds net investment income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01134.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List investment income that counts automatically.** Taxable interest $2,000 + nonqualified dividends $1,000 = $3,000.\n2. **Leave out tax-exempt income.** The $800 of municipal bond interest is not investment income.\n3. **Set aside the election items.** Qualified dividends ($6,000) and net long-term capital gain ($10,000) count only if elected.\n4. **Find the shortfall.** Interest $9,000 - automatic income $3,000 = $6,000.\n5. **Elect the shortfall.** Electing $6,000 raises net investment income to $9,000, so all of the interest is deductible.\n\nThe smallest election is $6,000. On the exam, count what qualifies on its own first, then elect only the gap.",
+      "followups": [
+        "What if Nell's interest were only $2,500?",
+        "How much would carry forward with no election?",
+        "What if she also had $1,000 of short-term capital gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01134.mcq-explain-choices": 1,
+    "MCQ-REG-01134.mcq-concept": 1,
+    "MCQ-REG-01134.mcq-steps": 1
+  }
+}

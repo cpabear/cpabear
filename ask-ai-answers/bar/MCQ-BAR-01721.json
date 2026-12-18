@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01721",
+  "hash": "e9f2136c9726",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01721.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a statement of cash flows. A special-purpose government engaged only in business-type activities presents only the statements required for enterprise funds, after its MD&A.\n\n**A statement of cash flows.** This is the answer. The enterprise fund statements are a statement of net position; a statement of revenues, expenses, and changes in fund net position; and a statement of cash flows. The transit district presents all three, with notes, preceded by MD&A and followed by any other RSI.\n\n**A statement of activities.** This is a government-wide statement that a general-purpose government, such as a city or county, presents. The mistake is assuming every government presents government-wide statements. A government engaged only in business-type activities presents the enterprise fund statements instead, and its operating statement is the statement of revenues, expenses, and changes in fund net position.\n\n**A balance sheet for governmental funds.** Governmental fund statements report governmental activities on the current financial resources focus. The district has no governmental activities, so it has no governmental funds to report.\n\n**A statement of revenues, expenditures, and changes in fund balances.** This is the operating statement of governmental funds, and the word \"expenditures\" gives it away. The district reports expenses, not expenditures, in its statement of revenues, expenses, and changes in fund net position.\n\n| Statement | Presented by the district? |\n|---|---|\n| Statement of net position | Yes |\n| Statement of revenues, expenses, and changes in fund net position | Yes |\n| Statement of cash flows | Yes |\n| Statement of activities | No |\n| Governmental fund balance sheet and operating statement | No |",
+      "followups": [
+        "Where does the district's MD&A appear in its report?",
+        "Why must special-purpose governments present MD&A at all?",
+        "How does a city's MD&A treat a component unit's report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01721.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a special-purpose government presents when it engages only in business-type activities. The idea: MD&A is required of special-purpose governments as well as of general-purpose governments such as cities and counties, but the statements it introduces depend on the kind of government.\n\nThe rule: a special-purpose government engaged only in business-type activities, such as a water authority or a transit district, presents only the statements required for enterprise funds:\n\n1. A statement of net position.\n2. A statement of revenues, expenses, and changes in fund net position.\n3. A statement of cash flows.\n\nNotes follow the statements. MD&A comes first, as RSI, and any other RSI comes after the notes. There is no statement of activities and there are no governmental fund statements, because there are no governmental activities to report.\n\nApplied to the Polar Transit District: it runs bus and light rail service financed mainly by fares, a business-type activity, so it reports like an enterprise fund. Of the four choices, only the statement of cash flows is among its basic financial statements.\n\nA separately issued report like this one is also what a city's MD&A can point readers to when it discusses a component unit. The chapter covers both in [Component Units and Special-Purpose Governments](/bar/governmental-financial-statements/managements-discussion-and-analysis#component-units-and-special-purpose-governments).",
+      "followups": [
+        "When should a city's MD&A discuss a component unit?",
+        "Is the district's MD&A covered by the audit opinion?",
+        "Where does other RSI appear in the district's report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01721.mcq-explain-choices": 1,
+    "MCQ-BAR-01721.mcq-concept": 1
+  }
+}

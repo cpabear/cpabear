@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00448",
+  "hash": "a0b67b147ac9",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00448.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a shared responsibility gap. Grizzly assumed the provider backed up its data, the contract made backups Grizzly's job, and so nobody took them.\n\n**A shared responsibility gap.** This is the answer. Under the shared responsibility model, the provider secures the cloud infrastructure and the customer secures what it puts there. For infrastructure as a service, the customer's part usually includes its own data, configurations, and backups. A gap opens when each side assumes the other has a task, which is exactly what happened: when the order database was deleted, there was no backup to restore.\n\n**Account hijacking by an outside attacker.** Account hijacking is an attacker using stolen cloud administrator credentials to take control of the environment. There was no attacker here. The deletion was an accident by Grizzly's own administrator.\n\n**Insecure application programming interfaces.** Insecure APIs are the interfaces used to manage cloud services, with flaws an attacker can exploit. No interface was exploited. The problem was that no one was taking backups.\n\n**Multi-tenancy in the provider's infrastructure.** The multi-tenancy risk is that a failure in the provider's isolation exposes one customer's data to another. Nothing crossed between customers; Grizzly lost its own data to its own mistake.\n\nThe accidental deletion is what exposed the gap, but it is not the risk the question asks about. Accidents happen; the gap is why there was nothing to recover from. The remedy is to read the contract and the provider's documentation, assign each responsibility to an owner, and confirm that the customer's own tasks are actually performed.",
+      "followups": [
+        "What does the customer secure under infrastructure as a service?",
+        "Is a public storage bucket also the customer's responsibility?",
+        "What does the provider's SOC report tell Grizzly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00448.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the shared responsibility model and the gap that opens when its lines are not drawn clearly.\n\nWhen an organization moves to the cloud, security is split. The provider secures the cloud infrastructure; the customer secures what it puts there. Where the line falls depends on the service, and for infrastructure as a service, where the customer rents virtual servers, the customer's part usually includes its own data, configurations, and backups.\n\nA **shared responsibility gap** opens when each side assumes the other is doing a task, so nobody does it. It heads the chapter's list of cloud risks, and it is easy to fall into: moving to the cloud can feel like handing over everything, but much stays with the customer.\n\n| Cloud risk | What goes wrong |\n|---|---|\n| Shared responsibility gap | Each side assumes the other secures something |\n| Misconfiguration | Storage left readable or settings left at insecure defaults |\n| Account hijacking | Stolen administrator credentials give an attacker control |\n| Multi-tenancy | A failure in the provider's isolation exposes one customer's data to another |\n\nGrizzly's IT staff assumed the provider backed up the order system's data, but the contract made backups Grizzly's job. When an administrator accidentally deleted the database, no backup existed. No attacker, no exploited interface, and no other customer was involved. The failure was a task that neither side performed, which is a shared responsibility gap. The remedy is to read the contract, assign each responsibility to an owner, and confirm the customer's tasks are done. See [Cloud Environments](/isc/security/threats-and-attacks#cloud-environments).",
+      "followups": [
+        "How can Grizzly confirm its backup duties are performed?",
+        "Who fixes a storage bucket left open to the public?",
+        "Why does data location count as a cloud risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00448.mcq-explain-choices": 1,
+    "MCQ-ISC-00448.mcq-concept": 1,
+    "MCQ-ISC-00448.mcq-remember": 1
+  }
+}

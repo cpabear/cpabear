@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00533",
+  "hash": "54df0ce1c86e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00533.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $360,000. The heavy customization combines the license and the implementation into one performance obligation, allocated $600,000 + $300,000 = $900,000 and recognized over time: $900,000 × 40% = $360,000.\n\n**$360,000.** This is the answer. The PCS is a separate obligation that begins when the customized software goes live in Year 2, so it adds nothing for Year 1.\n\n**$400,000.** This applies 40% to the whole $1,000,000 price. The PCS is distinct, with its own $100,000 allocation, and it has not begun, so none of it is earned in Year 1.\n\n**$720,000.** This treats the license as a distinct license of functional IP, recognized when delivered on October 1 ($600,000), plus 40% of the implementation ($300,000 × 40% = $120,000). Because the implementation significantly customizes the software, the license is not distinct. It is part of the combined obligation and follows that obligation's pattern.\n\n**$900,000.** This recognizes the whole combined obligation when the license is delivered. A license that is not distinct does not get the point-in-time treatment of functional IP. The combined obligation meets an over-time criterion, since the customized software has no alternative use to Bear and Bear has a right to payment for its work to date, so it is recognized as the work progresses.\n\nThe price equals the sum of the standalone selling prices, $1,000,000, so there is no discount to allocate.",
+      "followups": [
+        "What if the implementation were only routine setup?",
+        "When does Bear start recognizing the PCS revenue?",
+        "What if the price were $900,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00533.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules from different parts of the chapter: counting performance obligations, and the license rules.\n\nThe idea: the license rules (functional IP at a point in time, symbolic IP over time) apply only to a license that stands on its own. When a license comes bundled with work that reshapes it, the customer is not buying the software as it is; it is buying the customized system. The license becomes an input, and the combined obligation follows the general over-time tests.\n\nThe rules:\n\n1. A promise is a separate performance obligation only if it is capable of being distinct and separately identifiable. Implementation that significantly customizes the software fails the second test, so the license and implementation are one obligation. Standard PCS stays distinct.\n2. A license that is not distinct is combined with the other promises, and the combined obligation follows the over-time or point-in-time criteria.\n\n| Obligation | Allocated | Pattern | Year 1 revenue |\n|---|--:|---|--:|\n| Customized software (license and implementation) | $900,000 | Over time, cost-to-cost, 40% complete | $360,000 |\n| PCS | $100,000 | Over time, from go-live in Year 2 | $0 |\n| Total | $1,000,000 | | $360,000 |\n\nThe combined obligation is satisfied over time because the customized software has no alternative use to Bear and Bear has an enforceable right to payment for its work to date. The October 1 delivery of the license is not a revenue event on its own. That is why Year 1 revenue is $360,000. See [Licenses of Intellectual Property](/bar/technical-accounting-assets-and-revenue/revenue-recognition#licenses-of-intellectual-property).",
+      "followups": [
+        "Why is the PCS a separate obligation?",
+        "What if Bear had no right to payment for work to date?",
+        "How does a combined obligation differ from a distinct license?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00533.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the obligations.** The implementation significantly customizes the software, so the license and implementation are one obligation. The PCS is distinct. Two obligations.\n2. **Allocate the price.** Standalone selling prices: $600,000 + $300,000 + $100,000 = $1,000,000, equal to the price. Combined obligation: $600,000 + $300,000 = $900,000. PCS: $100,000.\n3. **Time the combined obligation.** No alternative use and a right to payment for work to date: over time, using cost-to-cost.\n4. **Apply progress.** $900,000 × 40% = $360,000.\n5. **Time the PCS.** It begins at go-live in Year 2: $0 for Year 1.\n6. **Total.** $360,000 + $0 = $360,000.\n\nThe answer is $360,000.\n\nOn the exam, decide whether a license is distinct before applying any license rule. If it is not, the license's delivery date does not matter on its own.",
+      "followups": [
+        "What revenue would Bear report if the work were 70% complete?",
+        "What if the license were delivered in Year 2 instead?",
+        "How would a $50,000 discount be allocated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00533.mcq-explain-choices": 1,
+    "MCQ-BAR-00533.mcq-concept": 1,
+    "MCQ-BAR-00533.mcq-steps": 1
+  }
+}

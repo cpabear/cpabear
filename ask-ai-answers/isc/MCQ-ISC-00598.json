@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00598",
+  "hash": "7da1e3e19d0d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00598.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the costs of investigating the intrusion that began in January. Cyber policies commonly exclude incidents that began before the policy started, and this intrusion began two months before the March 1 start date, even though Grizzly found it in May.\n\n**Costs of investigating the January intrusion.** This is the answer. The exclusion turns on when the incident began, not when it was discovered. The intruder has been in the network since January, Year 2, and the policy started March 1, Year 2, so the investigation costs fall under the common exclusion for incidents that began before the policy.\n\n**Forensic costs after ransomware in June.** Forensic investigation is a standard first-party cost, and this incident began in June, after the policy took effect. Nothing in the stem points to an exclusion.\n\n**Settlements of customer lawsuits over a breach in July.** Defending and settling lawsuits by customers is the core of third-party coverage, and this breach occurred during the policy period.\n\n**Income lost during an outage in August.** Business interruption losses are first-party coverage, and the attack occurred during the policy period. A waiting period might reduce what is paid, but that is not an exclusion.\n\nThe May discovery date is the trap. It falls inside the policy period, which makes the January intrusion look covered. But the incident began before the policy did, and a policy bought after an attacker is already inside does not cover that attack. Each other choice describes a standard coverage applied to an incident that began during the policy period.",
+      "followups": [
+        "What other exclusions do cyber policies commonly contain?",
+        "What if Grizzly let a required control lapse?",
+        "What do first-party and third-party coverage each pay?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00598.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests what cyber insurance covers and the common exclusions that limit it.\n\nCyber insurance transfers part of an incident's financial impact to the insurer, but only within the policy's terms. Its coverage has two parts:\n\n- **First-party coverage** pays the insured's own losses, such as forensic investigation, notification, data restoration, and business interruption.\n- **Third-party coverage** pays claims by others, such as customer lawsuits, regulatory defense costs and insurable fines, and payment card assessments.\n\nPolicies then commonly **exclude**:\n\n- acts of war (and, in many policies, certain state-backed attacks);\n- incidents that began before the policy started;\n- losses caused by failing to maintain security controls the policy requires;\n- intentional acts by the insured; and\n- failures of infrastructure such as power grids.\n\nThe exclusion for prior incidents keeps an organization from buying insurance after an attacker is already inside. It looks at when the incident began, not when it was found.\n\nGrizzly bought its policy on March 1, Year 2. The June ransomware, the July breach, and the August outage all began during the policy period, and each loss is a standard type of coverage: forensic costs and lost income are first-party, and lawsuit settlements are third-party. The intrusion found in May began in January, before the policy started, so the cost of investigating it is the loss most likely excluded. See [Cyber Insurance](/isc/confidentiality-privacy-and-incident-response/incident-response#cyber-insurance).",
+      "followups": [
+        "Why do insurers exclude incidents that began before coverage?",
+        "How do required controls affect a covered claim?",
+        "Do policies cover ransom payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00598.mcq-explain-choices": 1,
+    "MCQ-ISC-00598.mcq-concept": 1,
+    "MCQ-ISC-00598.mcq-remember": 1
+  }
+}

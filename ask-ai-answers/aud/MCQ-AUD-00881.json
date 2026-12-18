@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00881",
+  "hash": "dae0442aa32e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00881.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is qualified on the balance sheet and qualified on the income statement. Two separate problems combine, and each statement takes the opinion that the problems touching it call for.\n\n**Unmodified; qualified.** This would be right if the only problem were the opening inventory, which affects the income statement but not the year-end balance sheet. The uncorrected $140,000 overstatement of accounts receivable misstates the balance sheet too.\n\n**Qualified; qualified.** This is the answer. The $140,000 overstatement exceeds the $100,000 materiality and is not pervasive, so it calls for a qualified opinion on each statement it misstates: the balance sheet, through receivables, and the income statement, through revenue. The unverified opening inventory affects Year 2 cost of sales, and its possible effects are material but not pervasive, which is a second reason to qualify the opinion on the income statement.\n\n**Qualified; disclaimer.** A disclaimer calls for possible effects of a scope limitation that are pervasive. The facts say the effects on the income statement are not pervasive, even taken together.\n\n**Adverse; qualified.** An adverse opinion is for misstatements that are material and pervasive. Management's refusal to correct a misstatement that is material but not pervasive leads to a qualified opinion.\n\nKodiak's $9 million of revenue is not needed. The comparison that matters is the $140,000 misstatement against the $100,000 materiality.",
+      "followups": [
+        "What if management had corrected the receivables error?",
+        "When would the income statement get a disclaimer?",
+        "Does the opening inventory affect the cash flow statement too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00881.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: the auditor evaluates uncorrected misstatements in forming the opinion, and the report covers each statement, with opinions that need not match.\n\nWork it one statement at a time, asking which problems touch that statement and how severe each is:\n\n| Problem | Balance sheet, December 31, Year 2 | Income statement, Year 2 |\n|---|---|---|\n| Opening inventory not verified (scope limitation; material, not pervasive) | No effect: ending balances are supported | Affects cost of sales |\n| $140,000 uncorrected overstatement of receivables and revenue (misstatement; material, not pervasive) | Receivables overstated | Revenue overstated |\n| Opinion | Qualified | Qualified |\n\nOpening inventory flows into cost of sales but not into the ending balance sheet, which is why, alone, it would leave the balance sheet unmodified. The uncorrected misstatement is different: $140,000 is above the $100,000 materiality, and it sits in both statements, because overstating revenue on account also overstates receivables.\n\nSeverity then picks the opinion. A misstatement that is material but not pervasive calls for a qualified opinion, not an adverse one, and a scope limitation whose possible effects are material but not pervasive calls for a qualified opinion, not a disclaimer. Since neither problem is pervasive, alone or together, both opinions are qualified. See [Different Opinions on Different Statements](/aud/completing-the-audit-and-reporting/forming-an-opinion-and-reporting#different-opinions-on-different-statements).",
+      "followups": [
+        "Is a qualified opinion on both statements a piecemeal opinion?",
+        "Why does the revenue error reach the balance sheet?",
+        "How are uncorrected misstatements weighed in forming the opinion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00881.mcq-explain-choices": 1,
+    "MCQ-AUD-00881.mcq-concept": 1,
+    "MCQ-AUD-00881.mcq-remember": 1
+  }
+}

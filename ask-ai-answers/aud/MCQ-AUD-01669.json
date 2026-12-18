@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01669",
+  "hash": "de90dafaed47",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01669.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to release the report with its original date of March 4. When a fact comes to light before release, the auditor first determines whether the statements need revision, and redating, dual dating, and a modified opinion all depend on that answer.\n\n**Release the report with its original date.** This is the answer. Ursa's bankruptcy confirms a condition that existed at year-end, but Bear's allowance already covered the full $120,000 balance and its note already describes the default. The statements need no revision, so the report goes out as dated.\n\n**Dual date the report for the bankruptcy.** Dual dating gives a later date to a matter that management revised after the report date. Bear has nothing to revise, so there is no note or amount to carry a second date.\n\n**Redate the report March 10.** A single later date is the other way to date a report on revised statements. Without a revision, redating would only extend the auditor's responsibility for all subsequent events to March 10 and add work for nothing.\n\n**Qualify the opinion.** A modified opinion before release is the response when management refuses a revision the auditor believes is necessary. The full balance is already reserved, so nothing is misstated.\n\nThe order of the steps is what matters: discuss the matter with management, determine whether the statements need revision, and only if they do, ask how management will address it and decide how to date the report.",
+      "followups": [
+        "What if Bear's allowance covered only half the balance?",
+        "How does the auditor date the report after a revision?",
+        "What if this came to light after the report was released?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01669.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the auditor's steps when a fact comes to light after the report date but before the report release date, the date the auditor gives the entity permission to use the report.\n\nThe idea: not every new fact changes the statements. The auditor's first job is to find out whether this one does, and every later step follows from that answer.\n\nThe rule: the auditor (1) discusses the matter with management and, when appropriate, those charged with governance; (2) determines whether the financial statements need revision; and (3) if they do, asks how management intends to address the matter. If management revises, the auditor performs procedures on the revision and either dates the report as of a later date or dual dates it. If management refuses a revision the auditor believes is necessary, the auditor modifies the opinion before releasing the report.\n\nApplied to Bear: Ursa stopped paying in October, Year 1, so its bankruptcy confirms a year-end condition. But Bear's year-end allowance already covered the whole $120,000, and its note already describes the default. The statements are right as they stand, so step (2) ends the matter: no revision, nothing to redate or dual date, and no misstatement to qualify for. The auditor releases the report dated March 4.\n\nSee [Before the Report Is Released](/aud/completing-the-audit-and-reporting/subsequent-events#before-the-report-is-released).",
+      "followups": [
+        "What opinion follows if management refuses a needed revision?",
+        "Does a recognized event always change the statements?",
+        "What is a subsequently discovered fact?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01669.mcq-explain-choices": 1,
+    "MCQ-AUD-01669.mcq-concept": 1
+  }
+}

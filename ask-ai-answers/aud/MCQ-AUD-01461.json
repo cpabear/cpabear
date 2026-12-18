@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01461",
+  "hash": "6a6608c93241",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01461.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that reliance would require testing a sample of entries across the year. The controller's approval is a manual control, so one walkthrough supports design and implementation, not operation for the year.\n\n**The walkthrough supports operating effectiveness for the year.** This extension is available only for an automated control backed by effective general IT controls, because an automated control works the same way every time. Kodiak's ITGCs are effective, which tempts this choice, but the approval is done by a person. October's three entries show only that she approved entries in October.\n\n**Control risk can now be assessed below the maximum.** Design and implementation support the risk assessment and the design of further procedures. They do not support reliance. Control risk stays at the maximum until operating effectiveness is tested.\n\n**No further work is needed because the ERP requires it.** The ERP routes each entry to the controller, so no entry posts without her approval. But the control is her review of each entry, a manual judgment. Whether she examined each one with care throughout the year is a question of operation that the routing cannot answer.\n\n**Reliance would require testing a sample of entries across the year.** This is the answer. A good conclusion says what the result means for the plan. For a manual control seen once, that means a sample of entries from across the period of reliance before the auditor can rely on it, with control risk at the maximum until then.\n\nThe contrast with an automated control is the point of the question.",
+      "followups": [
+        "How does the conclusion read for an automated control?",
+        "What must the conclusion include besides the plan effect?",
+        "Why must journal entry controls always be identified?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01461.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what a documented conclusion on a control says about the audit plan, and how that differs for manual and automated controls.\n\nThe idea: concluding that a control is effectively designed and implemented is not the end of the story. The conclusion should also say what the auditor can and cannot do with it. For some controls, the walkthrough goes a long way; for others, it is only a start.\n\nThe rule: AU-C 315 requires the auditor to document its evaluation of design and its determination of implementation for each identified control. A good conclusion names the control and the risk and assertion it addresses, states the procedures and documents examined, gives the result, and says what it means for the audit plan. For an automated control, if the general IT controls are tested and effective, the walkthrough can also support operating effectiveness for the year. For a manual control, reliance requires testing a sample of occurrences across the period.\n\nApplied to Kodiak: the controller's approval of manual revenue entries is manual, even though the ERP routes the entries to her. The auditor inspected three October entries, which supports design and implementation. Effective ITGCs do not change the nature of her review. So the conclusion says that reliance would require a sample of entries across the year, and that control risk stays at the maximum until that test is done.\n\nSee [Documenting the Conclusion](/aud/internal-control/controls-in-business-processes#documenting-the-conclusion).",
+      "followups": [
+        "How many controls need a documented conclusion?",
+        "What makes documentation clear to an experienced auditor?",
+        "Can a manual control ever be tested only once?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01461.mcq-explain-choices": 1,
+    "MCQ-AUD-01461.mcq-concept": 1
+  }
+}

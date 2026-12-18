@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-00177",
+  "hash": "94753e7d8ab9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00177.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"As a change in accounting principle, applied retrospectively.\" Which qualifying investments an entity treats as cash equivalents is a policy, a choice among acceptable principles, and a change in it is made by restating the earlier years presented.\n\n**As a change in accounting principle, applied retrospectively.** This is the answer. Under ASC 230, each entity decides which short-term, highly liquid investments that meet the definition it treats as cash equivalents, and it discloses that policy. Moving from one acceptable policy to another is a change in accounting principle, and Polar can justify it as preferable. Polar restates its Year 1 balance sheet and statement of cash flows to include the qualifying Treasury bills in cash and cash equivalents, so both years are on the same basis, and it describes the change in the notes.\n\n**As a change in accounting principle, applied prospectively.** This names the right kind of change but the wrong method. Applying it only from Year 2 forward would leave the comparative statements on two different definitions of cash and cash equivalents. The change is made by restating Year 1.\n\n**As a change in accounting estimate, applied prospectively.** A change in estimate revises a judgment about an uncertain amount, such as a useful life or an expected loss rate. Deciding which qualifying investments count as cash equivalents is a choice of policy, not an estimate, so prospective treatment does not apply.\n\n**As a correction of an error in the previously issued Year 1 statements.** An error correction fixes something that was wrong. Polar's old policy was acceptable, since GAAP lets each entity choose which qualifying investments to treat as cash equivalents, so nothing in Year 1 was an error.",
+      "followups": [
+        "What disclosure does Polar make about its new policy?",
+        "Could Polar's policy include a six-month certificate of deposit?",
+        "Why might a company exclude Treasury bills from cash equivalents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00177.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the cash equivalents policy and how a change in it is reported.\n\nThe three-month test sets the outer limit of what may be a cash equivalent, but it does not force every qualifying investment into the line. Under ASC 230, each entity sets a **policy** for which short-term, highly liquid investments that meet the definition it treats as cash equivalents, and it discloses that policy. A company that trades Treasury bills for a return might call them short-term investments, while one that parks spare cash in the same bills for a few weeks might call them cash equivalents. A policy can narrow the category but never widen it.\n\nBecause the policy is a choice among acceptable principles, changing it is a **change in accounting principle**. Like any voluntary change, it must be justified as preferable, and it is applied **retrospectively**: the earlier years presented are restated so every year shows cash and cash equivalents on the same basis.\n\nFor Polar, that means:\n\n- the Year 1 balance sheet is restated to include the qualifying Treasury bills in cash and cash equivalents rather than short-term investments;\n- the Year 1 statement of cash flows is restated to match, since its beginning and ending balances change;\n- the notes describe the change.\n\nSo the answer is a change in accounting principle, applied retrospectively. It is not a change in estimate, because no estimate of an uncertain amount was revised, and not an error correction, because the old policy was acceptable. See [The Cash Equivalents Policy](/far/assets/cash-and-receivables#the-cash-equivalents-policy).",
+      "followups": [
+        "Can a policy treat a five-month note as a cash equivalent?",
+        "Why must the earlier year's cash flow statement be restated?",
+        "How does Polar's Year 1 cash total change?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00177.mcq-explain-choices": 1,
+    "MCQ-FAR-00177.mcq-concept": 1,
+    "MCQ-FAR-00177.mcq-remember": 1
+  }
+}

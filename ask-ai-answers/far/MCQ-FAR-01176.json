@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-01176",
+  "hash": "54a345b94964",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01176.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $106,025. Net pay is gross pay less everything withheld from employees. The employer's own payroll taxes are paid on top of wages and never reduce the employees' pay.\n\n**$94,550.** This subtracts Grizzly's matching FICA of $11,475 as well as the employees' FICA. The match is an added cost Grizzly pays from its own funds, recorded as payroll tax expense. It does not come out of employees' paychecks.\n\n**$106,025.** This is the answer: $150,000 less $22,000 of federal income tax, $6,000 of state income tax, $4,500 of health insurance premiums, and $11,475 of employee FICA ($150,000 × 7.65%).\n\n**$110,525.** This forgets the $4,500 of health insurance premiums. Withholdings are not limited to taxes: premiums deducted from pay also reduce the cash employees receive, and Grizzly owes them to the insurer until it pays them.\n\n**$117,500.** This forgets the employee FICA of $11,475. FICA is shared: employees pay 7.65% through withholding, and the employer matches it. Leaving out the employee half treats FICA as if it were only an employer tax.\n\n| Item | Reduces net pay? | Grizzly's expense? |\n|---|---|---|\n| Income taxes withheld | Yes | No, part of wages |\n| Employee FICA | Yes | No, part of wages |\n| Health insurance withheld | Yes | No, part of wages |\n| Employer FICA, FUTA, SUTA | No | Yes, payroll tax expense |\n\nFUTA ($900) and SUTA ($3,000) are employer taxes, so they do not affect net pay at all.",
+      "followups": [
+        "What is Grizzly's payroll tax expense for January?",
+        "What total payroll liabilities does Grizzly report before remitting?",
+        "What happens to FUTA once wages pass $7,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01176.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the line between employee withholdings and employer payroll taxes. Withholdings are part of the employee's gross pay: the employer keeps them back and passes them on, acting as an agent. Employer taxes are an extra cost on top of gross pay.\n\nThe rule: gross wages are wages expense. Amounts withheld, such as income taxes, the employee's share of FICA, and insurance premiums, are credited to liabilities, and the rest is paid to employees as net pay. Separately, the employer records payroll tax expense for its matching FICA, FUTA, and SUTA, and credits those to liabilities too.\n\nApplied to Grizzly: employee FICA is $150,000 × 7.65% = $11,475. Withholdings total $22,000 + $6,000 + $4,500 + $11,475 = $43,975, so net pay is $150,000 - $43,975 = $106,025. Grizzly's own taxes, matching FICA of $11,475, FUTA of $900 (0.6%), and SUTA of $3,000 (2.0%), total $15,375 of payroll tax expense. They are owed to the government, but they do not change what employees take home.\n\nThe chapter's section on [Payroll Taxes and Deductions](/far/liabilities/current-liabilities-and-contingencies#payroll-taxes-and-deductions) shows both entries side by side.",
+      "followups": [
+        "What entry records Grizzly's employer payroll taxes?",
+        "Why do withholdings create liabilities but no extra expense?",
+        "Does Medicare tax have a wage base?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01176.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute employee FICA.** $150,000 × 7.65% = $11,475.\n2. **Add up the withholdings.** $22,000 + $6,000 + $4,500 + $11,475 = $43,975.\n3. **Subtract them from gross pay.** $150,000 - $43,975 = $106,025.\n4. **Leave out the employer's taxes.** Matching FICA ($11,475), FUTA ($150,000 × 0.6% = $900), and SUTA ($150,000 × 2.0% = $3,000) are Grizzly's own cost and do not reduce pay.\n\nNet pay is $106,025. Exam habit: sort every payroll item into \"comes out of the employee's pay\" or \"employer pays on top\" before computing anything.",
+      "followups": [
+        "What is the total cost of this payroll to Grizzly?",
+        "How much does Grizzly owe the government after paying wages?",
+        "Where do the withheld health insurance premiums go?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01176.mcq-explain-choices": 1,
+    "MCQ-FAR-01176.mcq-concept": 1,
+    "MCQ-FAR-01176.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00196",
+  "hash": "c4c7e641d2db",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00196.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. A qualified scholarship is tax-free to a degree candidate only to the extent it pays tuition, required fees, books, supplies, and equipment, and pay for services the student must perform is always taxable.\n\n**$5,000.** This taxes only the teaching stipend. The $7,000 of the scholarship for room and board is also taxable, because room and board is not a qualified expense for the exclusion.\n\n**$7,000.** This taxes only the room and board and treats the $5,000 stipend as part of the scholarship. Payment for teaching or research the student must perform is taxable compensation, even when every student in the program must do it.\n\n**$12,000.** This is the answer. The $7,000 for room and board plus the $5,000 stipend for required teaching = $12,000. The $12,000 for tuition and required fees and the $1,000 for required books, $13,000 in all, are excluded.\n\n**$13,000.** This also taxes the $1,000 for books: $12,000 + $1,000 = $13,000. Books, supplies, and equipment required for the courses are qualified expenses, so a scholarship that pays them is tax-free.",
+      "followups": [
+        "How does a scholarship affect Dana's education credits?",
+        "Would room and board count for a 529 plan?",
+        "Can a scholarship help avoid the 529 additional tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00196.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which parts of a scholarship are tax-free under the qualified scholarship exclusion.\n\nIn plain English, a scholarship is tax-free only to the extent it pays the direct costs of studying: what a student must pay to enroll and take the courses. Living costs are not covered, because everyone has to eat and live somewhere. And money paid for work, even work the school requires, is pay, not a scholarship.\n\nThe rule from the chapter: a **qualified scholarship** or grant is tax-free to a degree candidate to the extent it pays tuition, required fees, books, supplies, and equipment. Amounts for room, board, and travel are taxable, and so are payments for teaching or research services the student must perform.\n\n| Dana's 2026 amounts | Received | Tax-free | Taxable |\n|---|---:|---:|---:|\n| Tuition and required fees | $12,000 | $12,000 | $0 |\n| Required books | 1,000 | 1,000 | 0 |\n| Room and board | 7,000 | 0 | 7,000 |\n| Teaching assistant stipend | 5,000 | 0 | 5,000 |\n| Total | $25,000 | $13,000 | $12,000 |\n\nThe stipend is taxable even though every student in the program must teach: a requirement does not turn pay for services into a scholarship. So Dana includes $12,000. See [Grants and Scholarships](/tcp/personal-financial-planning/#grants-and-scholarships).",
+      "followups": [
+        "Are grants taxed the same way as scholarships?",
+        "Does a tax-free scholarship reduce AOTC expenses?",
+        "Why isn't 529 money stranded by a scholarship?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00196.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the scholarship by what it pays.** Tuition and required fees $12,000, required books $1,000, room and board $7,000.\n2. **Exclude the qualified parts.** $12,000 + $1,000 = $13,000 is tax-free.\n3. **Include the room and board.** $7,000 is taxable.\n4. **Treat the stipend as pay.** The $5,000 is for teaching the university requires, so it is taxable compensation.\n5. **Add the taxable parts.** $7,000 + $5,000 = $12,000.\n\nAnswer: $12,000.\n\nExam tip: sort every scholarship dollar into \"costs of the courses\" and \"everything else.\" Books count when the courses require them; room, board, travel, and pay for services never do.",
+      "followups": [
+        "How much of Dana's $20,000 scholarship is tax-free?",
+        "Would travel money in the scholarship be taxable?",
+        "What if the stipend paid for required research instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00196.mcq-explain-choices": 1,
+    "MCQ-TCP-00196.mcq-concept": 1,
+    "MCQ-TCP-00196.mcq-steps": 1
+  }
+}

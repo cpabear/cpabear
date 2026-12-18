@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00509",
+  "hash": "e6c674894aed",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00509.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $250,000, the base fee for Year 1. The constraint keeps the incentive fee out of the transaction price, which is therefore the $500,000 base fee for two years, earned evenly.\n\n**$250,000.** This is the answer. The incentive fee depends on the fund's market return, which is highly volatile and outside Kodiak's influence; the uncertainty lasts until the end of Year 2; and the possible outcomes run from $0 to $400,000 or more. Kodiak cannot conclude that a significant reversal probably will not occur, so the fee is excluded until the uncertainty resolves.\n\n**$350,000.** This includes the expected value of the fee, $400,000 × 50% + $0 × 50% = $200,000, and recognizes half of the total: ($500,000 + $200,000) × 50% = $350,000. Estimating the fee is only the first step. The constraint then excludes it.\n\n**$450,000.** This includes the fee as measured at December 31, Year 1, and recognizes half of the total: ($500,000 + $400,000) × 50% = $450,000. A snapshot at the end of Year 1 says nothing certain about the two-year return, and the fee can still fall to zero.\n\n**$650,000.** This adds the whole $400,000 snapshot to the Year 1 base fee: $250,000 + $400,000. The fee is measured over the full two years and not known until the end of Year 2. Until then it is variable consideration subject to the constraint.\n\nThe 50% probabilities invite an estimate, but here no estimate of the fee survives the constraint.",
+      "followups": [
+        "When does Kodiak recognize the incentive fee?",
+        "What if the fee were based on Kodiak's own cost savings?",
+        "Could part of the fee ever pass the constraint early?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00509.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the constraint on variable consideration, the second filter after the estimate.\n\nThe idea: revenue should not be recognized now only to be taken back later. So even after a seller estimates a variable fee, it includes only as much as it is confident will stick.\n\nThe rule: variable consideration enters the transaction price only to the extent it is probable that a significant reversal of cumulative revenue will not occur once the uncertainty is resolved. The risk of a reversal is higher when:\n\n- the amount depends on factors outside the entity's influence, such as market prices or weather\n- the uncertainty will last a long time\n- the entity has limited experience with similar contracts\n- the range of possible outcomes is broad\n\nKodiak's incentive fee shows three of these at once: it depends on volatile market prices, it will not be known until the end of Year 2, and it could be anything from $0 to well above $400,000. A fee based on a fund's market return is the standard case that fails the constraint.\n\nSo the transaction price is the $500,000 base fee. Kodiak provides the service evenly over two years, so Year 1 revenue is $500,000 × 1/2 = $250,000. Kodiak reassesses the constraint at each reporting date and adds the incentive fee when the uncertainty is resolved. That is why the answer is $250,000. See [The Constraint](/bar/technical-accounting-assets-and-revenue/revenue-recognition#the-constraint).",
+      "followups": [
+        "How is the incentive fee recognized once it is known?",
+        "Does a strong track record overcome market-price uncertainty?",
+        "What does \"significant reversal of cumulative revenue\" mean?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00509.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the fixed and variable parts.** Base fee: $250,000 × 2 years = $500,000. Incentive fee: 20% of the return above the benchmark over two years, variable.\n2. **Apply the constraint to the incentive fee.** It depends on volatile market prices outside Kodiak's influence, it is not known until the end of Year 2, and it ranges from $0 upward. A significant reversal could occur, so the fee is excluded.\n3. **Set the transaction price.** $500,000, the base fee only.\n4. **Measure progress.** Kodiak provides the service evenly over two years, so Year 1 is half of the work.\n5. **Compute Year 1 revenue.** $500,000 × 1/2 = $250,000.\n\nThe answer is $250,000.\n\nOn the exam, a fee tied to market returns, a share price, or a commodity price is almost always constrained until it is known. Do not let an amount \"measured at year-end\" pull it into revenue early.",
+      "followups": [
+        "What if the fee were measured and paid each year?",
+        "How would a 90% chance of the fee change this?",
+        "What entry records Year 1's base fee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00509.mcq-explain-choices": 1,
+    "MCQ-BAR-00509.mcq-concept": 1,
+    "MCQ-BAR-00509.mcq-steps": 1
+  }
+}

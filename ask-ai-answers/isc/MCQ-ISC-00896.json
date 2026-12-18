@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-00896",
+  "hash": "1c4616540280",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00896.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the application assigns numbers and voided invoices stay, marked Void. A system-assigned key is unique, not gapless, so a policy that every number be accounted for needs numbering the application controls and records that are never deleted.\n\n**An identity column; voids kept.** The voids are handled properly, but in most databases an identity column uses up a number whenever an insert fails or is rolled back. An invoice refused by a `CHECK` constraint leaves a gap with nothing deleted behind it, and each such gap has to be explained with evidence.\n\n**A database sequence; voids kept.** A sequence works like an identity column: a number once handed out is not used again, even if the insert fails. Some databases also set aside a block of numbers in memory and skip the unused ones after a restart. Gaps still appear.\n\n**The application assigns numbers; voids deleted.** The numbering is controlled, but deleting a voided invoice removes the record that accounts for its number. The gap it leaves looks exactly like a deleted invoice, which is what the completeness test is looking for.\n\n**The application assigns numbers; voids kept as Void.** This is the answer. The application assigns each number under its own control, so the sequence does not depend on failed inserts or restarts, and every voided invoice stays in the table, so the record itself accounts for its number.",
+      "followups": [
+        "How should an auditor explain a gap in identity numbers?",
+        "Why is a gap a lead and not proof of deletion?",
+        "How do I count the unexplained numbers in a range?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00896.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests why system-assigned numbers have gaps, and how a design can account for every number.\n\nAuditors test a sequence of document numbers for completeness: list the gaps, then account for each missing number. Databases usually assign surrogate keys from an identity column or a sequence, which gives each new row the next number. In most databases a number once handed out is never used again, even if the insert then fails or is rolled back, and some skip a block of cached numbers after the server restarts. So a system-assigned key is unique, not gapless, and each gap must be explained with evidence, such as the database's error log.\n\nThe rule: where policy requires every number to be accounted for, the application assigns document numbers under its own control, and a voided invoice stays in the table marked Void rather than being deleted, so the record itself accounts for its number.\n\nApplied to Panda: an identity column or a sequence would produce gaps with nothing behind them, whatever Panda does with voids. Application numbering with deleted voids would leave gaps too, each looking like a deleted invoice. Only application numbering with voids kept meets the policy, and it makes the completeness test simple: every number in the range should be in the table.\n\nSee [Gaps in System-Assigned Numbers](/isc/data-management/relational-databases#gaps-in-system-assigned-numbers).",
+      "followups": [
+        "What evidence explains a gap left by a failed insert?",
+        "Why should voided invoices never be deleted?",
+        "How would I test a range of 100 invoice numbers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00896.mcq-explain-choices": 1,
+    "MCQ-ISC-00896.mcq-concept": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-00967",
+  "hash": "7f48a8ad8296",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00967.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is long-term capital gain; long-term capital gain. Character and holding period are set as if Kodiak Realty and Bear Co. were divisions of one corporation, so their holding periods are added together.\n\n**Short-term; short-term.** This uses each member's own holding period: Kodiak Realty held the land from February 1 to September 1, 2026, seven months, and Bear Co. from September 1, 2026, to May 1, 2027, eight months. Neither alone is more than a year, but the regulations aggregate them.\n\n**Short-term; long-term.** This tacks Kodiak Realty's holding period onto Bear Co.'s, but leaves Kodiak Realty's own gain short-term. The redetermination works both ways: Kodiak Realty's deferred gain is taken into account in 2027 with the character it would have had inside a single corporation that sold land held for fifteen months.\n\n**Ordinary income; long-term.** This borrows the rule for depreciable property, where the seller's gain is taken into account as ordinary income because it offsets the buyer's ordinary depreciation. Land is not depreciated. A single corporation holding land as an investment, with no dealer activity, would have a capital gain.\n\n**Long-term; long-term.** This is the answer. Treated as one corporation, the group held the land from February 1, 2026, to May 1, 2027, more than a year, and as an investment, so both Kodiak Realty's $40,000 and Bear Co.'s $25,000 are long-term capital gain.\n\nThe two together, $65,000, equal what a single corporation would have reported: $365,000 - $300,000, all long-term.",
+      "followups": [
+        "When does Kodiak Realty take its $40,000 into account?",
+        "What if Kodiak Realty were a dealer in land?",
+        "Is Bear Co.'s basis in the land $300,000 or $340,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00967.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the matching rule sets the character of intercompany items.\n\n**The idea.** The regulations treat members as divisions of a single corporation. A single corporation that bought land on February 1, 2026, and sold it on May 1, 2027, would have held it for more than a year, however many of its divisions handled it along the way.\n\n**The rule.** The matching rule changes the timing of the seller's item, and it also sets the character of both members' items on a single-corporation basis. The holding periods of the seller and the buyer are added together. Whether property is a capital asset depends on how the group as a whole holds it: if the seller is a dealer, for example, the buyer's later gain may be ordinary even though the buyer held the property as an investment.\n\n**Applied here.** Kodiak Realty held the land seven months before selling it to Bear Co., and Bear Co. held it eight more months before selling outside the group. Kodiak Realty's $40,000 gain is deferred in 2026 and taken into account in 2027 when Bear Co. sells. Counting the two holding periods together, the land was held fifteen months, and neither member is a dealer, so Kodiak Realty's $40,000 and Bear Co.'s $25,000 are both long-term capital gain.\n\nThe chapter covers this in [The Matching Rule](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#the-matching-rule), and its worked case applies it in [2027: The Land Leaves the Group](/tcp/entity-tax-compliance/intercompany-transactions-in-consolidated-returns#2027-the-land-leaves-the-group).",
+      "followups": [
+        "Why is gain on depreciable property sold between members ordinary?",
+        "Would an intercompany loss on the land also be long-term?",
+        "What does the group report in 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00967.mcq-explain-choices": 1,
+    "MCQ-TCP-00967.mcq-concept": 1
+  }
+}

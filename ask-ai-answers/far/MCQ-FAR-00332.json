@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00332",
+  "hash": "c6882e4b5f27",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00332.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $30,750. Payroll tax expense is the employer's own taxes: matching FICA of $300,000 × 7.65% = $22,950, FUTA of $300,000 × 0.6% = $1,800, and SUTA of $300,000 × 2.0% = $6,000.\n\n**$7,800.** This counts only the unemployment taxes, $1,800 + $6,000, as if FICA were only withheld from employees. Sloth matches the employees' FICA, and that $22,950 is its own tax and part of payroll tax expense.\n\n**$22,950.** This counts only the employer's FICA. FUTA and SUTA are paid by the employer alone, so they are payroll tax expense as well.\n\n**$26,400.** This leaves out the employer's Medicare tax: $300,000 × 6.2% = $18,600 of Social Security plus $7,800 of unemployment taxes. The employer matches the employees' Medicare tax too, so its FICA is 7.65% of wages, not 6.2%.\n\n**$30,750.** This is the answer: $22,950 + $1,800 + $6,000.\n\nThe $45,000 of federal income tax withheld is there to distract. Withholdings, including the employees' $22,950 of FICA, come out of the $300,000 of gross wages already expensed. Sloth owes them until it remits them, but they add no expense.",
+      "followups": [
+        "What total payroll liabilities does Sloth owe for January?",
+        "How much net pay do the employees receive?",
+        "When does FUTA stop applying to an employee?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00332.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which payroll taxes are the employer's expense.\n\nIn plain English: some payroll taxes come out of the employee's paycheck, and some come out of the employer's pocket. Only the second kind is payroll tax expense. The first kind is part of wages, which the employer has already expensed in full at the gross amount.\n\n| Category | Paid by | Examples | Payroll tax expense? |\n|---|---|---|---|\n| Employee withholdings | Deducted from employee pay | Income tax, employee FICA | No |\n| Employer taxes | Additional cost to employer | Matching FICA, FUTA, SUTA | Yes |\n\nFICA has two parts, Social Security at 6.2% and Medicare at 1.45%, and the employer matches both, so its share is 7.65% of wages until an employee reaches the Social Security wage base.\n\nSloth's employer taxes for January:\n\n```journal\nJan 31, Year 2\nDr. Payroll tax expense[x] 30,750\nCr. FICA taxes payable[l] 22,950\nCr. FUTA taxes payable[l] 1,800\nCr. SUTA taxes payable[l] 6,000\n```\n\nThe $45,000 of income tax and the $22,950 of employee FICA withheld are liabilities too, but they are part of the $300,000 of wages expense. Payroll tax expense is $30,750. See [Payroll Taxes and Deductions](/far/liabilities/current-liabilities-and-contingencies#payroll-taxes-and-deductions).",
+      "followups": [
+        "What entry records the gross payroll and withholdings?",
+        "Why are withholdings liabilities but not expenses?",
+        "Does Medicare tax have a wage base?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00332.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Set aside the withholdings.** Income tax withheld ($45,000) and employee FICA are part of gross wages, not payroll tax expense.\n2. **Employer Social Security.** $300,000 × 6.2% = $18,600.\n3. **Employer Medicare.** $300,000 × 1.45% = $4,350. Employer FICA: $18,600 + $4,350 = $22,950.\n4. **FUTA.** No one has reached the wage base: $300,000 × 0.6% = $1,800.\n5. **SUTA.** $300,000 × 2.0% = $6,000.\n6. **Add the employer's taxes.** $22,950 + $1,800 + $6,000 = $30,750.\n\nThe answer is $30,750. On the exam, use 7.65% for the employer's FICA, not 6.2%: the employer matches Medicare as well as Social Security. FUTA and SUTA have no employee share, so they are entirely employer expense.",
+      "followups": [
+        "What would expense be in December, past the FUTA base?",
+        "What if SUTA's rate were 3.0%?",
+        "How much FICA is withheld from employees here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00332.mcq-explain-choices": 1,
+    "MCQ-FAR-00332.mcq-concept": 1,
+    "MCQ-FAR-00332.mcq-steps": 1
+  }
+}

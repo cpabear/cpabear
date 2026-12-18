@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-01114",
+  "hash": "5ff30381e0bf",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01114.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a $40,000 dividend from the cash and a $30,000 maximum deemed dividend. Making the deemed dividend election also makes AE&P come first for the year's actual distributions, and the deemed dividend can use only the AE&P they leave.\n\n**$0; $30,000.** This takes the cash out of AAA, as under the default order, yet still subtracts it from the AE&P available for the deemed dividend. The two cannot both be true: the election puts AE&P first, so the cash is a $40,000 dividend, and that is why only $30,000 is left.\n\n**$0; $70,000.** This keeps the default order for the cash, so none of it is a dividend and all $70,000 of AE&P is left for the deemed dividend. Making the deemed dividend election also counts as making the §1368(e)(3) election, so the cash comes out of AE&P first.\n\n**$40,000; $30,000.** This is the answer. The $40,000 of cash comes from AE&P and is a dividend, $20,000 to each shareholder. The deemed dividend can be as large as year-end AE&P, $70,000, less the $40,000 actually distributed: $30,000.\n\n**$40,000; $70,000.** This makes the cash a dividend but forgets that it used up AE&P. The deemed dividend cannot exceed AE&P at year-end less the AE&P actually distributed during the year, so a $70,000 deemed dividend would distribute the same AE&P twice.\n\n| Shareholder | Cash dividend | Deemed dividend | Total dividend | Basis change |\n|---|---:|---:|---:|---:|\n| Alex | $20,000 | $15,000 | $35,000 | +$15,000 |\n| Dana | 20,000 | 15,000 | 35,000 | +15,000 |\n\nThe cash dividend does not reduce basis, and the deemed contribution adds $15,000 to each shareholder's basis. Bear's AAA stays at $100,000, and its AE&P is gone.",
+      "followups": [
+        "Why would Bear purge AE&P instead of keeping it?",
+        "Do both shareholders have to consent?",
+        "Can Bear still distribute its AAA tax-free later?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01114.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the limits of the deemed dividend election. The idea: an S corporation that wants to get rid of AE&P, to escape the §1375 tax and the risk of termination, may not have the cash to pay it out. The deemed dividend lets it distribute AE&P on paper: the shareholders are treated as receiving it and immediately contributing it back.\n\nThe rules (Reg. §1.1368-1(f)(3)):\n\n- **Consent.** Every shareholder treated as receiving the dividend must consent.\n- **Amount.** The deemed dividend can be as large as AE&P at year-end, less any AE&P actually distributed during the year.\n- **Ordering.** Making the election also counts as electing to distribute AE&P first for the year's actual distributions.\n- **Effects.** Each shareholder reports dividend income and adds the same amount to stock basis; AAA does not change.\n\nApplied to Bear: because the election puts AE&P first, the $40,000 of cash paid during the year is a dividend and uses $40,000 of AE&P. Only $30,000 is left, so that is the largest deemed dividend. Each shareholder reports $35,000 of dividends in all and adds $15,000 to basis, and Bear ends the year with no AE&P and its $100,000 of AAA intact.\n\nThe chapter covers the election in [The Deemed Dividend Election](/tcp/entity-tax-planning/tax-planning-for-s-corporations#the-deemed-dividend-election).",
+      "followups": [
+        "How does the deemed dividend change stock basis?",
+        "What if Bear had made no cash distributions?",
+        "Is this better than the §1368(e)(3) election alone?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01114.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Apply the ordering that comes with the election.** The deemed dividend election also puts AE&P first, so the $40,000 of cash comes from AE&P.\n2. **Find the cash dividend.** $40,000, or $20,000 to each shareholder.\n3. **Find the AE&P left.** $70,000 - $40,000 = $30,000.\n4. **Set the deemed dividend limit.** Year-end AE&P less AE&P actually distributed: $30,000.\n5. **Split it by ownership.** $15,000 to each shareholder, who adds it to stock basis.\n\nThe answer is $40,000 and $30,000. On the exam, run the actual distributions through AE&P first, then size the deemed dividend from what is left.",
+      "followups": [
+        "What is each shareholder's total dividend income?",
+        "Does the deemed dividend reduce Bear's AAA?",
+        "What if AE&P were only $35,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01114.mcq-explain-choices": 1,
+    "MCQ-TCP-01114.mcq-concept": 1,
+    "MCQ-TCP-01114.mcq-steps": 1
+  }
+}

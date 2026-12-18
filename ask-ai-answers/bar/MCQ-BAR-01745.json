@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01745",
+  "hash": "34b979a121e8",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01745.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $2,740,000. Plan fiduciary net position is the plan's assets available for benefits, so it rises with everything paid into the plan or earned on its assets and falls with everything paid out.\n\n**$1,840,000.** This leaves out the $900,000 of employee contributions. Employees' contributions go into the plan just as the employer's do, so they increase plan fiduciary net position. The rule that counts only the employer's contributions belongs to the schedule of employer contributions, not this schedule.\n\n**$2,740,000.** This is the answer: $2,300,000 + $900,000 + $2,700,000 - $3,100,000 - $60,000.\n\n**$2,800,000.** This leaves out the $60,000 of administrative expense. The plan pays its administrative costs from its own assets, so they reduce plan fiduciary net position. They do not touch the total pension liability.\n\n**$5,840,000.** This leaves out the $3,100,000 of benefit payments. Paying benefits uses plan assets, so the payments reduce plan fiduciary net position. They also reduce the total pension liability, which is why they appear in both halves of the schedule.\n\n| Item | Total pension liability | Plan fiduciary net position |\n|---|---|---|\n| Service cost, interest | Increase | No effect |\n| Employer and employee contributions | No effect | Increase |\n| Net investment income | No effect | Increase |\n| Benefit payments | Decrease | Decrease |\n| Administrative expense | No effect | Decrease |\n\nService cost and interest, the first two items in the question, change only the total pension liability.",
+      "followups": [
+        "How is the net pension liability computed from both halves?",
+        "Why did the chapter example's funded ratio fall in Year 2?",
+        "What does a change of assumptions affect in the schedule?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01745.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the schedule of changes in the net pension liability is built from its two halves.\n\nThe idea: the net pension liability is what the government has promised (the total pension liability) less what the plan has set aside to pay it (plan fiduciary net position). The schedule rolls each half forward for the year, so readers can see why the gap grew or shrank.\n\nThe rule: the total pension liability changes for service cost, interest, changes of benefit terms, differences between expected and actual experience, changes of assumptions, and benefit payments. Plan fiduciary net position changes for employer contributions, employee contributions, net investment income, benefit payments, and administrative expense. Benefit payments appear in both halves, because paying a benefit settles part of the liability and uses plan assets. The net pension liability is the ending total pension liability less ending plan fiduciary net position.\n\nApplied to Bear City: the plan's side rises by $2,300,000 + $900,000 + $2,700,000 = $5,900,000 and falls by $3,100,000 + $60,000 = $3,160,000, a net change of $2,740,000. The $2,600,000 of service cost and $3,900,000 of interest belong to the liability side.\n\nThe chapter's [Example: Schedule of Changes in Net Pension Liability (Three Years Accumulated)](/bar/governmental-financial-statements/required-supplementary-information#example-schedule-of-changes-in-net-pension-liability-three-years-accumulated) shows both halves for three years.",
+      "followups": [
+        "What is the net change in total pension liability here?",
+        "How is the funded ratio calculated?",
+        "Why do benefit payments appear in both halves?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01745.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the items.** Service cost and interest belong to the total pension liability; set them aside. The other five items change plan fiduciary net position.\n2. **Add the inflows.** Employer contributions, employee contributions, and net investment income: $2,300,000 + $900,000 + $2,700,000 = $5,900,000.\n3. **Add the outflows.** Benefit payments and administrative expense: $3,100,000 + $60,000 = $3,160,000.\n4. **Net them.** $5,900,000 - $3,160,000 = $2,740,000.\n\nThe net change in plan fiduciary net position is $2,740,000. Exam habit: before adding anything, mark each line as liability side or asset side, and remember that benefit payments go on both.",
+      "followups": [
+        "What if net investment income were a loss?",
+        "How does this change feed into the net pension liability?",
+        "Which ratio in this schedule uses covered payroll?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01745.mcq-explain-choices": 1,
+    "MCQ-BAR-01745.mcq-concept": 1,
+    "MCQ-BAR-01745.mcq-steps": 1
+  }
+}

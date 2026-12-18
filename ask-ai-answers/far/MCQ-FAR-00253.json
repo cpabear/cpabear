@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00253",
+  "hash": "601511c019ef",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00253.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $84,000. A machine to be abandoned stays held for use until it stops being used, and committing to abandon it early is a change in estimate: the carrying amount at the date of the change is spread over the shorter remaining life.\n\nThrough Year 3, depreciation was $240,000 / 10 = $24,000 a year, so the carrying amount at January 1, Year 4, is $240,000 - $72,000 = $168,000. The machine will be used through December 31, Year 5, two more years.\n\n**$0.** This stops depreciation, as if the machine were held for sale. Nothing will be sold, so the machine cannot be held for sale; it stays held for use, and is depreciated, until Panda stops using it.\n\n**$24,000.** This keeps the original 10-year life. Once Panda commits to stop using the machine at the end of Year 5, its remaining useful life is two years, and depreciation is revised to match.\n\n**$48,000.** This divides the original $240,000 cost by the new total life of five years. A change in estimate is applied prospectively: the $168,000 carrying amount at January 1, Year 4, is spread over the remaining two years, and Years 1 through 3 are not restated.\n\n**$84,000.** This is the answer: $168,000 / 2 = $84,000 for each of Years 4 and 5. The carrying amount reaches zero on December 31, Year 5, the day Panda stops using the machine.\n\nNo impairment loss arises, because the undiscounted cash flows from using the machine through Year 5 exceed its carrying amount.",
+      "followups": [
+        "How is a temporarily idle machine treated instead?",
+        "What if the machine had a $20,000 salvage value at abandonment?",
+        "Why can't an asset to be abandoned be held for sale?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00253.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how to account for an asset that will be **abandoned** before the end of its original life. The idea: a machine that will be scrapped cannot be classified as held for sale, because nothing will be sold. It keeps working for the company until it is retired, so it stays **held for use**, keeps being depreciated, and is tested for impairment like any other asset in use.\n\nWhat changes is its useful life. When a company commits to abandon an asset early, it revises its depreciation for the shorter life, so the asset reaches its salvage value, often zero, on the date it stops being used. That is a **change in estimate**, applied prospectively: the carrying amount at the date of the change is spread over the remaining life, and earlier years are left alone.\n\nFor Panda:\n\n| Item | Amount |\n|---|---:|\n| Cost | $240,000 |\n| Depreciation, Years 1 to 3 ($24,000 × 3) | ($72,000) |\n| Carrying amount, January 1, Year 4 | $168,000 |\n| Remaining life | 2 years |\n| Depreciation for each of Years 4 and 5 | $84,000 |\n\nPanda also checks for impairment: its undiscounted cash flows from using the machine exceed $168,000, so no loss is recognized. Year 4 depreciation is $84,000. See [Assets to Be Abandoned](/far/assets/property-plant-and-equipment#assets-to-be-abandoned).",
+      "followups": [
+        "What if the cash flows were below the carrying amount?",
+        "When is the machine treated as disposed of?",
+        "How does a temporarily idle asset differ?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00253.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the original annual depreciation.** $240,000 / 10 = $24,000.\n2. **Find the carrying amount at the change.** Years 1 to 3: $24,000 × 3 = $72,000, so $240,000 - $72,000 = $168,000.\n3. **Find the remaining life.** Panda will use the machine through December 31, Year 5: two years, Year 4 and Year 5.\n4. **Check for impairment.** Undiscounted cash flows exceed the carrying amount, so there is no write-down.\n5. **Revise depreciation prospectively.** ($168,000 - $0 salvage) / 2 = $84,000 a year.\n\nThe answer is $84,000.\n\nFor any change in useful life, start from book value at the date of the change and divide by the years remaining. Never go back to the original cost.",
+      "followups": [
+        "What is the carrying amount at December 31, Year 4?",
+        "What entry records the machine when it is abandoned?",
+        "Is this a change in estimate or in principle?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00253.mcq-explain-choices": 1,
+    "MCQ-FAR-00253.mcq-concept": 1,
+    "MCQ-FAR-00253.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01433",
+  "hash": "c69299009e53",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01433.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is matches based on incomplete invoice data. An AI tool's outputs depend on the quality and completeness of the data it uses, and after the acquisition, part of the data the tool needs is in a system it does not read.\n\n**A model retrained without change management.** This is a real AI risk, but it arises when a model is changed or retrained outside formal change management. The stem says no one has changed or retrained the tool.\n\n**Matches based on incomplete invoice data.** This is the answer. Payments from the label's customers now arrive in Panda's main bank account, but their open invoices sit in the label's separate billing system. The tool cannot match a payment to an invoice it never sees, so those payments may go unmatched or be applied to the wrong invoices.\n\n**Bias carried over from the training data.** Bias is a pattern a model learned from the data it was trained on, which can skew its outputs. The issue here is not a learned pattern: a whole set of open invoices is missing from the data the tool reads.\n\n**Unauthorized changes to the tool's settings.** That is an access risk. Access to the tool is well controlled, and nothing suggests anyone changed it.\n\nThe lesson: a tool that has not changed can still start producing wrong outputs when the data around it changes.",
+      "followups": [
+        "How should management review the tool's matches?",
+        "What controls apply when the model is retrained?",
+        "How does the auditor evaluate AI-generated information as evidence?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01433.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the distinctive risks of AI tools in financial reporting. The idea: for the auditor, an AI tool is another IT application, so the usual questions apply: what does it do, what could go wrong, and which controls address it. Some of the answers, though, are specific to AI.\n\nThe rule: the chapter lists these distinctive risks:\n\n- outputs depend on the **quality and completeness of the data** the tool uses;\n- a model can be **changed or retrained** without formal change management;\n- some outputs are **hard to explain**, and some are **wrong** while looking authoritative; and\n- a model can carry **bias** from the data it learned from.\n\nThe controls follow the general IT control pattern (restricted access to models and data, change management over models, and monitoring of performance), plus management review of the tool's outputs before they are recorded.\n\nApplied to Panda Records: nothing about the tool changed, and access to it is well controlled, which rules out the change management and access risks. What changed is the data. The acquired label's customers pay into Panda's main account, but their invoices are in a system the tool does not read, so the tool's matches now rest on incomplete data. Panda needs to bring those invoices into the tool's data or handle the label's payments another way, and its review of the tool's output should watch for misapplied payments.\n\nSee [Artificial Intelligence and Other Emerging Technologies](/aud/internal-control/information-technology-controls#artificial-intelligence-and-other-emerging-technologies).",
+      "followups": [
+        "Which assertion is at risk if payments are misapplied?",
+        "Why does retraining a model count as a program change?",
+        "What makes AI outputs hard for management to review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01433.mcq-explain-choices": 1,
+    "MCQ-AUD-01433.mcq-concept": 1
+  }
+}

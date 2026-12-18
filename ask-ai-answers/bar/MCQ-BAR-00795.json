@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00795",
+  "hash": "9cae098e7886",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00795.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $1,650,000. The reconciliation starts with the reportable segments' total profit, adds all other, and applies each reconciling item: $2,400,000 + $150,000 - $300,000 - $500,000 - $100,000 = $1,650,000.\n\n**$1,230,000.** This also subtracts the $420,000 of income tax expense: $1,650,000 - $420,000 = $1,230,000. That would reconcile toward net income, but the reconciliation ends with consolidated income before income taxes.\n\n**$1,500,000.** This leaves out the $150,000 earned by the operating segments that are not reportable: $1,650,000 - $150,000 = $1,500,000. The all other category is part of the reconciliation, on its own line.\n\n**$1,650,000.** This is the answer. Total segment profit of $2,400,000 plus $150,000 from all other, less interest of $300,000, unallocated corporate expenses of $500,000, and the $100,000 elimination of intersegment profit in inventory.\n\n**$1,750,000.** This skips the elimination of the $100,000 of intersegment profit still in ending inventory: $1,650,000 + $100,000 = $1,750,000. Segment profit includes that profit, but consolidated income does not, because the inventory has not yet been sold outside the company.\n\nThe $600,000 of depreciation is there to distract. It is already deducted in segment operating profit, so it is not a reconciling item.",
+      "followups": [
+        "Why is intersegment profit in inventory eliminated?",
+        "What would the reconciliation of segment assets include?",
+        "Is all other always shown on its own line?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00795.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the reconciliation of segment profit to consolidated income.\n\nThe idea: segment profit is measured the way the CODM sees it, and the CODM's measure often leaves things out, such as interest and corporate overhead, or includes things consolidation removes, such as profit on sales between segments. The reconciliation walks from the segments' total to the consolidated figure, one labeled item at a time.\n\nThe rule: the company reconciles the reportable segments' total profit or loss to consolidated income before income taxes and discontinued operations, identifying and describing each significant reconciling item. The all other category appears on its own line, separate from the other reconciling items.\n\n| Reconciliation of segment profit | Amount |\n|---|---:|\n| Total profit of reportable segments | $2,400,000 |\n| All other | 150,000 |\n| Interest expense | (300,000) |\n| Unallocated corporate expenses | (500,000) |\n| Elimination of intersegment profit in inventory | (100,000) |\n| Consolidated income before income taxes | $1,650,000 |\n\nTwo amounts in the stem are not on this table. Depreciation of $600,000 is already inside segment operating profit. Income tax expense of $420,000 falls below the line the reconciliation ends on.\n\nThe table lands at $1,650,000, which is why that is the answer. See [Measuring and Reconciling Segment Amounts](/bar/technical-accounting-combinations-and-reporting/public-company-reporting-topics#measuring-and-reconciling-segment-amounts).",
+      "followups": [
+        "Would depreciation be reconciling if the CODM's measure excluded it?",
+        "Must Grizzly describe each reconciling item?",
+        "What other amounts are reconciled to consolidated totals?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00795.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with the reportable segments.** Total segment operating profit: $2,400,000.\n2. **Add all other.** $2,400,000 + $150,000 = $2,550,000.\n3. **Subtract what the CODM's measure leaves out.** Interest: $2,550,000 - $300,000 = $2,250,000. Unallocated corporate expenses: $2,250,000 - $500,000 = $1,750,000.\n4. **Apply the consolidation elimination.** Intersegment profit in ending inventory: $1,750,000 - $100,000 = $1,650,000.\n5. **Leave out what does not belong.** Depreciation of $600,000 is already deducted in segment profit. Income tax expense of $420,000 is below the amount being reconciled to.\n\nThe answer is $1,650,000.\n\nOn the exam, find the last line of the reconciliation first. It ends at consolidated income before income taxes, so stop before taxes.",
+      "followups": [
+        "What if the intersegment profit elimination were $250,000?",
+        "What if all other had a $150,000 loss instead?",
+        "How much would Grizzly's net income be?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00795.mcq-explain-choices": 1,
+    "MCQ-BAR-00795.mcq-concept": 1,
+    "MCQ-BAR-00795.mcq-steps": 1
+  }
+}

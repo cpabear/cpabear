@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01232",
+  "hash": "477359e8f8d4",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01232.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,500,000, the final appropriations: the original $7,200,000 plus the $300,000 amendment. The closing entry reverses the original budget and every amendment.\n\n**$7,200,000.** This reverses only the original budget. The $300,000 amendment was recorded as its own credit to Appropriations, so the account's balance is $7,500,000, and the closing entry must reverse all of it.\n\n**$7,350,000.** This is actual expenditures, which are closed separately to fund balance with the other actual accounts. The budgetary closing entry reverses the budget amounts, not what was spent.\n\n**$7,410,000.** This closes only the appropriations used by expenditures and open purchase orders: $7,350,000 + $60,000 = $7,410,000. The closing entry reverses the whole final appropriation, used or not. The open orders are handled through the encumbrance accounts.\n\n**$7,500,000.** This is the answer. Appropriations carries a credit balance of $7,200,000 + $300,000 = $7,500,000, so the closing entry debits it $7,500,000. Budgetary Fund Balance, with a credit balance of $7,800,000 - $7,500,000 = $300,000 (the final planned surplus), is also debited:\n\n```journal\nDec 31, Year 2\nDr. Appropriations[bud] 7,500,000\nDr. Budgetary Fund Balance[bud] 300,000\nCr. Estimated Revenues[bud] 7,800,000\n```",
+      "followups": [
+        "What entry closes the actual expenditures?",
+        "What happens to the $60,000 of open orders?",
+        "What if the amendment had also raised estimated revenues?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01232.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how the budgetary accounts are closed at year-end.\n\nThe idea: the budgetary accounts hold the year's plan, not anything that happened. Once the year is over, the plan has served its purpose, so the government takes it off the books by reversing it. Whatever was credited in the budget entries is debited, and the reverse, so every budgetary account ends at zero. Because the plan includes every amendment, the reversal uses the final amounts.\n\nThe rule: at year-end, close the budgetary accounts by reversing the original budget and all amendments. Actual revenues and expenditures are closed separately to fund balance. Open purchase orders are handled through the encumbrance accounts.\n\nGrizzly's budgetary accounts at year-end:\n\n| Account | Original | Amendment | Final balance |\n|---|--:|--:|--:|\n| Estimated Revenues (debit) | $7,800,000 | $0 | $7,800,000 |\n| Appropriations (credit) | 7,200,000 | 300,000 | 7,500,000 |\n| Budgetary Fund Balance (credit) | 600,000 | (300,000) | 300,000 |\n\nThe closing entry reverses each final balance:\n\n```journal\nDec 31, Year 2\nDr. Appropriations[bud] 7,500,000\nDr. Budgetary Fund Balance[bud] 300,000\nCr. Estimated Revenues[bud] 7,800,000\n```\n\nAppropriations is debited $7,500,000. Actual expenditures of $7,350,000 never enter this entry. See [Closing the Budgetary Accounts](/bar/governmental-transactions-and-items/budgetary-accounting-and-encumbrances#closing-the-budgetary-accounts).",
+      "followups": [
+        "Does this closing entry change reported fund balance?",
+        "How was the $300,000 amendment recorded?",
+        "What if the budget had a planned deficit?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01232.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the original appropriations.** $7,200,000.\n2. **Add every amendment.** The board raised appropriations by $300,000: $7,200,000 + $300,000 = $7,500,000.\n3. **Reverse the final balance.** Appropriations has a credit balance, so the closing entry debits it $7,500,000.\n4. **Ignore the actual figures.** The $7,350,000 of expenditures and $60,000 of open orders are closed or handled in other entries.\n5. **Check the entry balances.** Estimated revenues of $7,800,000 are credited. The planned surplus is $7,800,000 - $7,500,000 = $300,000, debited to Budgetary Fund Balance. Debits of $7,500,000 + $300,000 = $7,800,000 equal the credit.\n\nThe answer is $7,500,000.\n\nOn the exam, the budgetary closing entry uses only budget numbers, original plus amendments. Any actual amount in the stem belongs to a different entry.",
+      "followups": [
+        "What if the board had cut appropriations by $100,000?",
+        "Did the county overspend its final appropriations?",
+        "Why is the planned surplus debited in the closing entry?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01232.mcq-explain-choices": 1,
+    "MCQ-BAR-01232.mcq-concept": 1,
+    "MCQ-BAR-01232.mcq-steps": 1
+  }
+}

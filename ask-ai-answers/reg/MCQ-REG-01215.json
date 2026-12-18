@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01215",
+  "hash": "db6be7178e0d",
+  "answers": [
+    {
+      "id": "MCQ-REG-01215.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is elective deferrals to a 401(k) plan. Amounts left out of box 1 already get their tax benefit through the exclusion, so deducting them again counts the same dollars twice.\n\n**State income tax withheld.** Withholding is paid out of wages, and box 1 includes it. The tax is deductible only as an itemized deduction for state and local taxes on Schedule A, within the cap, so deducting it there is not a double count.\n\n**Elective deferrals to a 401(k) plan.** This is the answer. Pretax deferrals, shown in box 12 with code D, are left out of box 1 wages. Form 1040 has no deduction for them, so any deduction a preparer enters for them counts them twice. The same is true of employer contributions to an HSA, shown with code W.\n\n**Deposits to an HSA from the employee's own account.** These come from wages already taxed in box 1, so they are not excluded. The employee deducts them on Form 8889 and Schedule 1, as Owen deducted the $3,000 he deposited himself in Exercise 1, as long as total contributions stay within the annual limit.\n\n**Contributions to a traditional IRA.** These also come from taxed wages. They are deductible on Schedule 1 when the rules for active participants and MAGI allow, and any nondeductible part goes on Form 8606 as basis.\n\nThe check is simple: compare each adjustment on Schedule 1 with the box 12 codes on every Form W-2, and remove any deduction for an amount that is already out of box 1.",
+      "followups": [
+        "Where does Form W-2 report 401(k) deferrals?",
+        "Why can't Owen deduct Polar's HSA contributions?",
+        "How does active participant status affect the IRA deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01215.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests double counting in the adjustments, one of the checks in a Form 1040 review. Some amounts are excluded from wages before they reach box 1 of Form W-2. The exclusion is their tax benefit, so the return must not deduct them again.\n\nThe rule: box 1 wages leave out pretax 401(k) deferrals (box 12, code D) and employer contributions to an HSA, including pretax contributions made through a cafeteria plan (box 12, code W). Amounts the employee pays from wages already in box 1 are different. A personal HSA deposit and a traditional IRA contribution are adjustments on Schedule 1, subject to their own limits, and state income tax withheld is an itemized deduction on Schedule A.\n\nApplied here: only the 401(k) deferrals are already out of box 1, so a deduction for them would count them twice. The other three amounts are in box 1, and deducting them under their own rules is correct.\n\nExercise 1 shows the same error with the HSA: the draft deducted Polar Inc.'s $4,000 employer contribution along with Owen's own $3,000, and only the $3,000 was deductible. The [Review Checklist](/reg/taxation-of-individuals/reviewing-form-1040#review-checklist) lists this check as \"Look for double counting in the adjustments.\"",
+      "followups": [
+        "What does box 12, code W report?",
+        "How did the HSA error change Nina and Owen's AGI?",
+        "What limits apply to an employee's own HSA deposits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01215.mcq-explain-choices": 1,
+    "MCQ-REG-01215.mcq-concept": 1
+  }
+}

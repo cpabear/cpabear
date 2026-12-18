@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00713",
+  "hash": "52a9ce0da6d2",
+  "answers": [
+    {
+      "id": "MCQ-REG-00713.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $54,000: the guaranteed payments for Cub's tax year from November 1, 2025, through October 31, 2026, the partnership year that ends within Casey's 2026 tax year.\n\n**$54,000.** This is the answer. A guaranteed payment is included in the partner's tax year in which the partnership's tax year ends. Cub's year ending October 31, 2026, ends in Casey's calendar year 2026, so Casey reports all of that year's payments: November 2025 through April 2026 at $4,000 (6 × $4,000 = $24,000) and May through October 2026 at $5,000 (6 × $5,000 = $30,000). $24,000 + $30,000 = $54,000.\n\n**$56,000.** This counts the payments received during calendar 2026: January through April at $4,000 (4 × $4,000 = $16,000) and May through December at $5,000 (8 × $5,000 = $40,000). Guaranteed payments follow the partnership's tax year, not the dates Casey received them.\n\n**$60,000.** This is 12 × $5,000, the payments for Cub's tax year that begins November 1, 2026. That year ends October 31, 2027, so its payments go on Casey's 2027 return.\n\n**$64,000.** This counts every payment from November 2025 through December 2026: $24,000 + 8 × $5,000. The November and December 2026 payments belong to Cub's tax year ending October 31, 2027.",
+      "followups": [
+        "When is Cub's Form 1065 for this year due?",
+        "Is Casey's guaranteed payment self-employment income?",
+        "In which year does Cub deduct these payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00713.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the timing rule for guaranteed payments when a partner and the partnership use different tax years.\n\nThe idea: guaranteed payments reach the partner through the partnership's return and the K-1, which cover the partnership's own tax year. So the payments for a partnership year all go on the partner's return for the year in which that partnership year ends, no matter when the cash arrived.\n\nThe rule: a guaranteed payment is included in the partner's tax year in which the partnership's tax year ends.\n\n| Cub's tax year | Ends in | Payments for that year | Casey reports on |\n|---|---|---|---|\n| Nov. 1, 2025, to Oct. 31, 2026 | 2026 | 6 × $4,000 + 6 × $5,000 = $54,000 | 2026 return |\n| Nov. 1, 2026, to Oct. 31, 2027 | 2027 | Include November and December 2026 | 2027 return |\n\nSo Casey's 2026 return picks up the payments for November 2025 through October 2026 and leaves out the November and December 2026 payments, even though Casey received them in 2026. The raise on May 1 splits the partnership year into six months at each rate. That is why the answer is $54,000. See [Guaranteed payments](/reg/taxation-of-entities/general-partnership#guaranteed-payments).",
+      "followups": [
+        "What if Cub used a calendar tax year?",
+        "How does Cub treat the payments on its own return?",
+        "Are guaranteed payments income even if Cub has a loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00713.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find Cub's tax year that ends in 2026.** November 1, 2025, through October 31, 2026.\n2. **Apply the timing rule.** Casey reports the guaranteed payments for that partnership year on the 2026 return, whenever they were received.\n3. **Count the months at $4,000.** November 2025 through April 2026 is 6 months: 6 × $4,000 = $24,000.\n4. **Count the months at $5,000.** May through October 2026 is 6 months: 6 × $5,000 = $30,000.\n5. **Add them.** $24,000 + $30,000 = $54,000.\n6. **Leave out November and December 2026.** Those payments belong to Cub's year ending October 31, 2027, and go on Casey's 2027 return.\n\nOn the exam, draw the partnership's fiscal year as a 12-month bar and mark the raise on it. Count only the months inside the bar.",
+      "followups": [
+        "What if the raise had started March 1, 2026?",
+        "What would Casey report for 2027 at $5,000 a month?",
+        "Is the guaranteed payment qualified business income for Casey?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00713.mcq-explain-choices": 1,
+    "MCQ-REG-00713.mcq-concept": 1,
+    "MCQ-REG-00713.mcq-steps": 1
+  }
+}

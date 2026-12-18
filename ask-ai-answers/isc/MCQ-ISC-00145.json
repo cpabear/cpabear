@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-ISC-00145",
+  "hash": "b6c9adc45044",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00145.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that Amount is stored as text, so values are compared character by character. A `VARCHAR` field holds text, and text sorts the way a dictionary does: by the first character, then the second, and so on, not by the size of the number.\n\n**Amount is stored as text, so values are compared character by character.** This is the answer. Comparing first characters, \"900\" starts with 9, \"4500\" with 4, and \"12000\" with 1. In descending order 9 comes before 4, and 4 before 1, so the sort runs \"900\", \"4500\", \"12000\", exactly the reverse of the amounts' real order. Stored in a numeric type, $12,000 would come first.\n\n**Amount has no `CHECK` constraint, so values outside the allowed range were saved.** A `CHECK` constraint limits which values may be saved. It has nothing to do with how saved values are compared or sorted, and nothing in the stem suggests that $900, $4,500, or $12,000 is out of range.\n\n**The table has no primary key, so the rows came back in no particular order.** The analyst sorted on Amount, and `ORDER BY` decides the order of the result whatever keys the table has. A missing primary key allows duplicate or missing identifiers, not a missorted list.\n\n**`DESC` is ignored on text fields, so the rows were sorted in ascending order.** `DESC` works on text as it does on numbers. And an ascending sort of these text values would put \"12000\" first, since 1 is the lowest first character, not \"900\".\n\nThe fix is the type, not the sort: amounts belong in an exact decimal type such as `DECIMAL(12, 2)`.",
+      "followups": [
+        "How would dates stored as text sort?",
+        "Why not store amounts as FLOAT instead?",
+        "Would a filter for payments over $5,000 also fail?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00145.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a field's data type is the first data integrity rule.\n\nThe idea: a database treats a value according to the type its field declares. A numeric type compares values by size. A text type, such as `VARCHAR`, compares them one character at a time from the left, the way words are put in alphabetical order. Digits stored as text still look like numbers on the screen, but every sort, comparison, and filter treats them as words.\n\nThe chapter shows the result with Bear Co.'s invoice amounts: stored as text, the largest would appear to be $9,500, and a list sorted from largest to smallest would run 9500, 7000, 6000, 45000. The same thing happens at Kodiak:\n\n| Stored as | Descending order |\n|---|---|\n| Text | \"900\", \"4500\", \"12000\" (by first character: 9, 4, 1) |\n| A number | 12,000, 4,500, 900 (by value) |\n\nSo the first row is $900 because Amount is stored as text, so values are compared character by character. The sort did what it was told; the type is wrong. Every report built on the field inherits the problem, such as a list of the largest payments or a filter for payments over a threshold. Amounts belong in an exact decimal type such as `DECIMAL(12, 2)`, which also avoids the approximation of a floating-point type. See [Data Types](/isc/data-management/relational-databases#data-types).",
+      "followups": [
+        "What does DECIMAL(12, 2) mean exactly?",
+        "Why would text dates put December after January?",
+        "Should ZIP codes be stored as numbers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00145.mcq-explain-choices": 1,
+    "MCQ-ISC-00145.mcq-concept": 1,
+    "MCQ-ISC-00145.mcq-remember": 1
+  }
+}

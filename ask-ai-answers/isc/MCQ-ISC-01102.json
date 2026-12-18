@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-ISC-01102",
+  "hash": "359a3ce11e6d",
+  "answers": [
+    {
+      "id": "MCQ-ISC-01102.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the legal costs of defending a state regulator's investigation. Third-party coverage pays claims that others make against the insured, and regulatory defense costs are one of them.\n\n**Credit monitoring that Kodiak offers.** The customers benefit from the monitoring, which makes it tempting to call it third-party. But Kodiak decides to offer it and pays for it as part of its own response, so it is a first-party cost, listed in the chapter with notification and data restoration.\n\n**Outside counsel's advice on notice laws.** Legal advice to Kodiak during its response is a first-party cost. Kodiak is buying advice for itself, and no one has made a claim against it. Contrast this with the cost of defending a regulator's investigation, which answers a claim.\n\n**Fees of the forensic firm.** Forensic investigation is the first item on the first-party list: Kodiak's own expense to learn how the attackers got in and what they took.\n\n**Legal costs of defending a state regulator's investigation.** This is the answer. The regulator is an outside party pursuing Kodiak, and the chapter lists regulatory defense costs, along with lawsuits, insurable regulatory fines, and payment card assessments, under third-party coverage.\n\n| Coverage | Pays for | In this question |\n|---|---|---|\n| First-party | The insured's own losses | Credit monitoring, counsel's advice, forensics |\n| Third-party | Claims by others | Defending the regulator's investigation |\n\nThe test to apply is who is making the demand, not who benefits from the spending. All four costs remain subject to the $3 million limit and any sub-limits.",
+      "followups": [
+        "Are regulatory fines always covered by cyber insurance?",
+        "What exclusions do cyber policies commonly contain?",
+        "Is lost income from an outage first-party or third-party?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-01102.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the two halves of a cyber insurance policy and how to sort a cost between them.\n\nCyber insurance does not prevent incidents. It transfers part of an incident's financial impact to the insurer, which mitigates the cost of an incident that does occur. Policies split that coverage in two:\n\n- **First-party coverage** pays the insured's own losses: forensic investigation, legal advice, notifying affected people, credit monitoring, restoring data, business interruption losses, crisis communications, and in some policies ransom payments where lawful.\n- **Third-party coverage** pays claims by others: defending and settling lawsuits by customers and others, regulatory defense costs, regulatory fines where insurable, and payment card assessments.\n\nThe sorting question is whether the cost is Kodiak's own spending on its response or a demand someone else makes against Kodiak. Credit monitoring and counsel's advice are easy to misplace, because customers benefit from the first and lawyers are involved in both. But Kodiak chooses to buy both for its own response, so they are first-party. The regulator's investigation is a claim against Kodiak, so the cost of defending it is third-party.\n\nBoth kinds of coverage share the policy's terms: the $3 million limit, any sub-limits and retention, the exclusions, and conditions such as required controls. See [Cyber Insurance](/isc/confidentiality-privacy-and-incident-response/incident-response#cyber-insurance) in the chapter.",
+      "followups": [
+        "What happens if Kodiak lets a required control lapse?",
+        "Why should the response plan include the insurer's notice terms?",
+        "Do policies cover incidents that began before the policy?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-01102.mcq-explain-choices": 1,
+    "MCQ-ISC-01102.mcq-concept": 1
+  }
+}

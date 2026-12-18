@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00924",
+  "hash": "4dcf2d6f80fd",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00924.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $12,000. Roll the allowance forward to its balance before adjustment, compute the required balance on the corrected aging, and the expense is what it takes to get from one to the other.\n\n**$12,000.** This is the answer. Before adjustment, the allowance is $9,000 - $12,000 + $2,000 = $1,000 debit. The corrected aging requires $12,500 - 30% × $5,000 = $12,500 - $1,500 = $11,000. Moving from a $1,000 debit to an $11,000 credit takes $11,000 + $1,000 = $12,000 of expense.\n\n**$13,500.** This uses the aging as run: $12,500 + $1,000. The duplicate invoice adds $1,500 to the required allowance, so the allowance must be computed on the corrected aging.\n\n**$14,000.** This leaves out the recovery. Without it, the balance before adjustment is $9,000 - $12,000 = $3,000 debit, and $11,000 + $3,000 = $14,000. Reinstating the account credits the allowance by $2,000, which reduces the expense needed.\n\n**$16,000.** This subtracts the recovery as if it were another write-off: $9,000 - $12,000 - $2,000 = $5,000 debit, and $11,000 + $5,000 = $16,000. Reinstating a written-off account debits receivables and credits the allowance, so it increases the allowance.\n\n```journal\nDec 31, Year 2\nDr. Credit loss expense[x] 12,000\nCr. Allowance for credit losses[ca] 12,000\n```",
+      "followups": [
+        "What is Polar's net receivable after this adjustment?",
+        "What if the duplicate invoice were in a current bucket?",
+        "Why does a debit balance before adjustment raise the expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00924.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "Two ideas combine here. First, under the allowance method, credit loss expense is not computed directly. The aging sets the allowance's required balance, and the expense is whatever brings the allowance from its balance before adjustment to that required balance. Second, the aging has to be right. A subledger error, such as an invoice listed twice, has a downstream effect: it inflates the aging and so the required allowance. The chapter's checklist puts it plainly: the allowance is recomputed on the corrected aging.\n\n| Allowance for credit losses | Amount |\n|---|---:|\n| Beginning balance, credit | $9,000 |\n| Less: write-offs | (12,000) |\n| Add: recovery reinstated | 2,000 |\n| Balance before adjustment | $1,000 debit |\n| Required balance, corrected aging | $11,000 credit |\n| Credit loss expense | $12,000 |\n\nThe recovery adds to the allowance because reinstating the account debits receivables and credits the allowance before the cash is recorded. The duplicate $5,000 invoice sits in the over-90-days bucket at 30%, so removing it lowers the required balance by $1,500, from $12,500 to $11,000.\n\nBecause the allowance starts from a debit balance, the expense must first cover that $1,000 and then build the $11,000 credit, so the expense is $12,000. Polar's own exercise in the chapter works the same way: a $1,000 debit balance before adjustment and a required balance from the corrected aging. See [Corrected Schedules and Entries](/far/accounting-basics/reconciliations-and-rollforwards#corrected-schedules-and-entries).",
+      "followups": [
+        "How should Polar fix the duplicate in the subledger?",
+        "Why does a recovery go through receivables first?",
+        "What if the allowance had a credit balance before adjustment?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00924.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Roll the allowance forward.** $9,000 credit - $12,000 of write-offs + $2,000 recovery = -$1,000, a $1,000 debit balance before adjustment.\n2. **Find the error in the aging.** The $5,000 invoice is listed twice in the over-90-days bucket, which carries a 30% rate: 30% × $5,000 = $1,500 of excess allowance.\n3. **Correct the required balance.** $12,500 - $1,500 = $11,000 credit.\n4. **Compute the expense.** To go from a $1,000 debit to an $11,000 credit: $11,000 + $1,000 = $12,000.\n5. **Record it.** Debit credit loss expense $12,000; credit allowance for credit losses $12,000.\n\nOn the exam, always find the allowance's balance before adjustment and note whether it is a debit or a credit. A debit balance is added to the required balance; a credit balance is subtracted.",
+      "followups": [
+        "What if the aging had been correct as run?",
+        "How would two recoveries of $2,000 change the expense?",
+        "How would a missed recovery change the expense?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00924.mcq-explain-choices": 1,
+    "MCQ-FAR-00924.mcq-concept": 1,
+    "MCQ-FAR-00924.mcq-steps": 1
+  }
+}

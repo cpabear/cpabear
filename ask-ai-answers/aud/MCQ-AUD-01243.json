@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01243",
+  "hash": "bf9be9249ede",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01243.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a disclaimer of opinion. The CPA cannot obtain sufficient appropriate evidence for ten of the twelve months, and it concludes that the possible effects of undetected noncompliance could be both material and pervasive, which calls for a disclaimer.\n\n**An unmodified opinion, based on the two months tested.** Two months of clean results do not give reasonable assurance about a full year when ten months cannot be tested. An unmodified opinion requires sufficient appropriate evidence about the whole period.\n\n**A qualified opinion, because of the scope limitation.** A qualified opinion fits a scope limitation whose possible effects are material but not pervasive. The CPA concluded they could be both, so a qualification would understate the gap.\n\n**An adverse opinion, since compliance cannot be shown.** An adverse opinion requires evidence of material and pervasive noncompliance. A lack of evidence is a scope limitation, not proof that Polar failed to comply.\n\n**A disclaimer of opinion.** This is the answer. Compliance opinions follow the same logic as audit opinions: an inability to obtain sufficient appropriate evidence leads to a qualified opinion when the possible effects are material but not pervasive, and to a disclaimer when they could be material and pervasive.\n\nManagement's written assertion that Polar complied is there to distract. The CPA requests it in every examination, but it does not supply the missing evidence.",
+      "followups": [
+        "When does found noncompliance lead to an adverse opinion?",
+        "What if only two months of records were lost?",
+        "Does the CPA report on the assertion or on compliance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01243.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a scope limitation affects the opinion in an AT-C 315 examination of compliance. Compliance opinions follow the same logic as audit opinions: the type depends on whether the problem is noncompliance the practitioner found or evidence it could not get, and on how widespread the effects are.\n\n| Situation | Opinion |\n|---|---|\n| The entity complied in all material respects (immaterial exceptions do not matter) | Unmodified |\n| Material noncompliance that is not pervasive | Qualified |\n| Material and pervasive noncompliance | Adverse |\n| The practitioner cannot obtain sufficient appropriate evidence | Qualified or disclaimer |\n\nThe last row splits the same way as the noncompliance rows: a qualified opinion when the possible effects are material but not pervasive, and a disclaimer when they could be material and pervasive.\n\nAt Polar, the fire destroyed the records for ten of the twelve months, and no other evidence exists. The two months tested were clean, but they cannot support an opinion on a full year. This is not noncompliance the CPA found, so an adverse opinion does not fit. It is a scope limitation whose possible effects the CPA judged could be material and pervasive. Management's written assertion is required, but it is not evidence that fills the gap.\n\nSo the CPA disclaims an opinion. See [Modified Opinions on Compliance](/aud/attestation-and-review-engagements/reporting-on-compliance#modified-opinions-on-compliance).",
+      "followups": [
+        "How does an adverse compliance opinion read?",
+        "When does the CPA report directly on compliance?",
+        "Would a qualified opinion fit if one month were lost?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01243.mcq-explain-choices": 1,
+    "MCQ-AUD-01243.mcq-concept": 1,
+    "MCQ-AUD-01243.mcq-remember": 1
+  }
+}

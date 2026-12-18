@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00442",
+  "hash": "89abbefd246e",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00442.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $16,021. The note's 2% rate is unreasonably low, and neither the machine's fair value nor the note's market value can be determined, so Bear imputes its 10% borrowing rate and records the note at its present value. Interest expense is 10% of that carrying amount.\n\nPresent value at 10%: the face is worth $200,000 × 0.751315 = $150,263, and the three $4,000 interest payments ($200,000 × 2%) are worth $4,000 × 2.486852 = $9,947. The note is recorded at $160,210, a discount of $39,790.\n\n**$4,000.** This is only the 2% interest paid in cash, as if the note were recorded at face value. A note with an unreasonably low rate is recorded at its present value, and interest expense is the market rate times that amount.\n\n**$15,026.** This applies 10% to the present value of the face amount alone: $150,263 × 10% = $15,026. The note's present value also includes the three $4,000 interest payments, worth $9,947.\n\n**$16,021.** This is the answer: $160,210 × 10% = $16,021. Of that, $4,000 is paid in cash and $12,021 amortizes the discount.\n\n**$20,000.** This applies 10% to the $200,000 face amount. The effective interest method applies the rate to the note's carrying amount, which starts at its present value.\n\n```journal\nDec 31, Year 1\nDr. Interest expense[x] 16,021\nCr. Discount on notes payable[cl] 12,021\nCr. Cash[a] 4,000\n```",
+      "followups": [
+        "At what amount does Bear record the machine?",
+        "What is the note's carrying amount after Year 1?",
+        "What if the machine had a cash price of $165,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00442.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two ideas from the chapter: recording a note with an unreasonably low interest rate, and the effective interest method.\n\n**Measuring the note.** A 2% note is far below what a lender would charge Bear, so its face overstates the machine's cost. The rule sets an order: use the fair value of the property or the market value of the note, whichever is more clearly determinable; only if neither can be determined, impute a rate close to what an independent lender would charge and record the note's present value. Here the machine has no established cash price and the note has no market value, so Bear imputes its 10% incremental borrowing rate.\n\n| Cash flow | Computation | Present value |\n|---|---|--:|\n| Face at maturity | $200,000 × 0.751315 | $150,263 |\n| Three $4,000 interest payments | $4,000 × 2.486852 | 9,947 |\n| Note and machine | | $160,210 |\n\n**Measuring interest.** Under the effective interest method, interest expense is the carrying amount at the start of the period times the imputed rate: $160,210 × 10% = $16,021. Bear pays $4,000 in cash, and the other $12,021 amortizes the $39,790 discount, raising the note's carrying amount toward $200,000 at maturity.\n\nThat is why the answer is $16,021. See [Noninterest-Bearing Notes](/far/liabilities/long-term-liabilities-and-bonds#noninterest-bearing-notes).",
+      "followups": [
+        "Why can't Bear simply record the machine at $200,000?",
+        "What would Year 2 interest expense be?",
+        "When would a cash price override the 10% rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00442.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Decide how to measure the note.** The 2% rate is unreasonably low. With no cash price and no market value for the note, impute the 10% borrowing rate.\n2. **Find the cash interest.** $200,000 × 2% = $4,000 a year.\n3. **Value the face amount.** $200,000 × 0.751315 = $150,263.\n4. **Value the interest payments.** $4,000 × 2.486852 = $9,947.\n5. **Add for the note's present value.** $150,263 + $9,947 = $160,210. The discount is $200,000 - $160,210 = $39,790.\n6. **Compute Year 1 interest expense.** $160,210 × 10% = $16,021.\n7. **Split it.** $4,000 is paid in cash, and $16,021 - $4,000 = $12,021 amortizes the discount.\n\nBear reports $16,021 of interest expense for Year 1.\n\nOn the exam, a low-rate note has two cash flows to discount, the face and the interest payments. Leaving out the annuity is the most common slip.",
+      "followups": [
+        "How much discount remains after Year 1?",
+        "What entry records the purchase on January 1?",
+        "How does the discount change interest expense over time?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00442.mcq-explain-choices": 1,
+    "MCQ-FAR-00442.mcq-concept": 1,
+    "MCQ-FAR-00442.mcq-steps": 1
+  }
+}

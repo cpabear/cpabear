@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-00620",
+  "hash": "2d4849cbd860",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00620.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 3.3%. Each attribute is evaluated on its own, so the approval attribute counts only the vouchers that lack approval: 2 ÷ 60 = 3.3%.\n\n**3.3%.** This is the answer. Two vouchers lack the controller's approval, and 2 ÷ 60 = 3.3%. One of the two also lacks a receiving report, but that does not change its count for approval: it is one approval deviation and, separately, one receiving report deviation.\n\n**5.0%.** This is the rate for the receiving report attribute: 3 ÷ 60 = 5.0%. The approval attribute has its own count.\n\n**6.7%.** This counts every voucher with any deviation: 2 + 3 - 1 = 4 vouchers, and 4 ÷ 60 = 6.7%. A missing receiving report is not a deviation from the approval control.\n\n**8.3%.** This adds the deviations for both attributes: 2 + 3 = 5, and 5 ÷ 60 = 8.3%. The attributes are evaluated separately, each with its own rate compared with its own tolerable rate.\n\nThe voucher that lacks both is in the stem to distract: it is a deviation for each attribute, counted once in each.",
+      "followups": [
+        "Can the receiving report attribute fail while approval passes?",
+        "Why is the voucher missing both counted in each attribute?",
+        "How does 3.3% lead to an upper deviation rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00620.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how one sample serves several attributes. Pulling documents is the costly part of a test of controls, so auditors often examine one sample for several controls at once. Each control is a separate **attribute**, and the auditor plans and evaluates each one on its own.\n\nThe rule: the auditor counts the deviations for each attribute separately, computes a separate sample deviation rate and upper deviation rate for each, and compares each with that attribute's own tolerable rate. A document that fails two attributes is a deviation for each of them, and one attribute can pass while another fails.\n\n| Attribute | Deviations in 60 vouchers | Sample deviation rate |\n|---|---:|---:|\n| Controller's approval | 2 | 2 ÷ 60 = 3.3% |\n| Receiving report attached | 3 | 3 ÷ 60 = 5.0% |\n\nThe voucher that lacks both counts once in each row. Mixing the rows, by adding them or by counting every voucher with any problem, would produce a rate that describes no control in particular.\n\nSo the approval attribute's sample deviation rate is 3.3%. That rate then leads to its own upper deviation rate, which the auditor compares with the approval attribute's tolerable rate. See [Testing Several Attributes With One Sample](/aud/audit-sampling/sampling-for-tests-of-controls#testing-several-attributes-with-one-sample).",
+      "followups": [
+        "How large must one sample be for several attributes?",
+        "Do both attributes need the same tolerable rate?",
+        "Why examine one sample for several controls?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00620.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Pick the attribute.** The question asks about the controller's approval only.\n2. **Count its deviations.** Two vouchers lack approval. The voucher that also lacks a receiving report is still one approval deviation; its missing receiving report belongs to the other attribute.\n3. **Divide by the sample size.** 2 ÷ 60 = 0.0333, or 3.3%.\n4. **Check the other figures.** The receiving report rate is 3 ÷ 60 = 5.0%, the vouchers with any deviation give (2 + 3 - 1) ÷ 60 = 4 ÷ 60 = 6.7%, and adding both attributes gives 5 ÷ 60 = 8.3%. None of these is the approval rate.\n\nThe sample deviation rate for the approval attribute is 3.3%.\n\nOn the exam, a document that fails two attributes is a deviation in each. Count one attribute at a time and ignore the others.",
+      "followups": [
+        "What is the next step after the sample deviation rate?",
+        "What if a selected voucher had been properly voided?",
+        "How is the upper deviation rate found?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00620.mcq-explain-choices": 1,
+    "MCQ-AUD-00620.mcq-concept": 1,
+    "MCQ-AUD-00620.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00462",
+  "hash": "cc55d24dad75",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00462.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $29,900. Until Sam's death the trust was a grantor trust, so the $6,000 of interest paid before then belongs on Sam's final Form 1040. After his death the trust is a separate taxpayer, and because its trustee may accumulate income, it is a complex trust with a $100 exemption.\n\n**$29,400.** This uses the $600 exemption of an estate: $30,000 - $600. A revocable trust is treated as part of the decedent's estate, and uses the estate's exemption, only with a §645 election. Sam's executor and the trustee did not make one.\n\n**$29,700.** This uses the $300 exemption of a simple trust: $30,000 - $300. A simple trust's instrument must require all of its income to be distributed currently. This trust's trustee may accumulate income for the grandchildren, so it is complex.\n\n**$29,900.** This is the answer: the $30,000 earned after Sam's death, with no distribution deduction because nothing was distributed, less the $100 exemption.\n\n**$35,900.** This includes the $6,000 of interest paid before Sam's death: $36,000 - $100. While Sam was alive he could revoke the trust, so its income was taxed to him, and that $6,000 goes on his final individual return.",
+      "followups": [
+        "What if the trustee had distributed $10,000 to the grandchildren?",
+        "How long would a §645 election have lasted?",
+        "What fiscal year could the estate have used?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00462.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "This question follows a revocable trust through its grantor's death, which changes who is taxed and under which rules.\n\n| Period | Status | Who reports the income |\n|---|---|---|\n| Before March 1, 2026 | Grantor trust: Sam could revoke it | Sam, on his final Form 1040 |\n| From March 1, 2026 | Irrevocable, a separate taxpayer | The trust, on Form 1041 |\n\nAt death a revocable trust becomes irrevocable and is classified as simple or complex under its terms. This trust's terms let the trustee accumulate income, so it is complex, with a $100 exemption, whatever it does with the income.\n\nThe §645 election would have let the trust be treated as part of Sam's estate for income tax purposes, with the estate's $600 exemption and the option of a fiscal year. Without the election, the trust uses its own exemption and files for the period from Sam's death through December 31, 2026.\n\n| Item | Amount |\n|---|---:|\n| Interest after Sam's death | $30,000 |\n| Distribution deduction | 0 |\n| Exemption, complex trust | (100) |\n| Taxable income | $29,900 |\n\nSee [The §645 Election](/tcp/entity-tax-compliance/trusts#the-645-election).",
+      "followups": [
+        "What basis do the bonds take at Sam's death?",
+        "At what rates is the trust's $29,900 taxed?",
+        "When is the trust's 2026 Form 1041 due?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-TCP-00462.mcq-steps.v2",
+      "preset": "mcq-steps",
+      "text": "1. **Split the year at Sam's death.** Before March 1, 2026, Sam could revoke the trust, so it was a grantor trust. The $6,000 of interest paid then goes on his final Form 1040.\n2. **Identify the trust's income.** From Sam's death through December 31, 2026, the bonds paid $30,000.\n3. **Check for a §645 election.** None was made, so the trust is taxed as a trust, not as part of the estate. No $600 exemption.\n4. **Classify the trust.** The trustee may accumulate income for the grandchildren, so it is complex: $100 exemption.\n5. **Apply the distribution deduction.** The trustee distributed nothing, so the deduction is $0.\n6. **Compute taxable income.** $30,000 - $0 - $100 = $29,900.\n\nThe answer is $29,900.\n\nThree facts set a trust's exemption, so check them in order: a §645 election gives $600, an instrument that requires all income to be paid out gives $300, and anything else gives $100.",
+      "followups": [
+        "What if the terms required all income to be paid out?",
+        "How could the 65-day election help this trust?",
+        "When must the §645 election be made?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00462.mcq-explain-choices": 2,
+    "MCQ-TCP-00462.mcq-concept": 2,
+    "MCQ-TCP-00462.mcq-steps": 2
+  }
+}

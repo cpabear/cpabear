@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00114",
+  "hash": "6de6ea32a24f",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00114.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $220. Noel's unused balance is $3,000 - $2,100 = $900. The plan's carryover lets up to $680 of it pay for 2027 expenses, and the rest, $900 - $680 = $220, is forfeited.\n\n**$0.** This assumes every unused dollar carries over. The carryover is capped at $680 for 2026 amounts, and anything above it is forfeited.\n\n**$220.** This is the answer: $900 unused - $680 carried over = $220 forfeited.\n\n**$680.** This is the amount that carries over to 2027, not the amount forfeited. It stays available for Noel's eligible 2027 expenses.\n\n**$900.** This forfeits the whole unused balance, the result for a plan with no carryover or grace period. Noel's plan carries over up to $680.\n\nA plan may offer a grace period of up to two and a half months or a carryover. Noel's plan has only the carryover, so a December check of the balance was the last chance to spend the $220 on eligible costs.",
+      "followups": [
+        "What if Noel's plan had a grace period instead?",
+        "What is the health FSA limit for 2027?",
+        "What could Noel have spent the $220 on?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00114.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the use-it-or-lose-it rule for a health FSA and its two exceptions.\n\nThe idea: a health FSA lets an employee set aside pay, free of income tax and FICA, to cover medical costs. In return, money elected for a plan year and not spent on eligible costs is generally forfeited. A plan can soften that in one of two ways:\n\n| Plan feature | How it works |\n|---|---|\n| Grace period | Up to two and a half months after the plan year to incur expenses against the old balance |\n| Carryover | Up to a set amount of unused balance ($680 from 2026) rolls into the next plan year |\n| Neither | Every unused dollar is forfeited |\n\nNoel's plan has no grace period and the largest carryover allowed for 2026, $680. Noel elected $3,000 and was reimbursed for $2,100, leaving $900. The first $680 carries over to pay for 2027 expenses; the $220 above the cap is forfeited.\n\nThat is why the chapter says to check the balance in December, while there is still time to spend it on eligible costs. Noel's $220 also shows the cost of overestimating an election: each dollar used saves income tax and FICA, but a dollar forfeited is lost in full. See [Retirement and Health Accounts](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#retirement-and-health-accounts).",
+      "followups": [
+        "How should Noel size the 2027 election?",
+        "What if Noel had spent only $2,500?",
+        "How much tax does each FSA dollar used save?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00114.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the unused balance.** Election $3,000 - reimbursed $2,100 = $900.\n2. **Check for a grace period.** None, so no 2027 expenses can be charged against the 2026 balance that way.\n3. **Apply the carryover cap.** Up to $680 carries over to 2027.\n4. **Forfeit the rest.** $900 - $680 = $220.\n5. **Keep the carryover in view.** The $680 is not lost: it pays for Noel's eligible 2027 expenses. Only the $220 above the cap is gone, along with the income tax and FICA it would have saved.\n\nAnswer: $220.\n\nFSA questions often ask for the amount forfeited but list the carryover as a choice. Compute both, then match the one the question names.",
+      "followups": [
+        "What if Noel's plan had no carryover?",
+        "When can Noel use the carried-over $680?",
+        "What if Noel's election had been $2,800?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00114.mcq-explain-choices": 1,
+    "MCQ-TCP-00114.mcq-concept": 1,
+    "MCQ-TCP-00114.mcq-steps": 1
+  }
+}

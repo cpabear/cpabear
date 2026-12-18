@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01364",
+  "hash": "e0fc604136ae",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01364.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.60. The coefficient of variation is the standard deviation divided by the expected value: the risk carried for each dollar of expected NPV.\n\n**0.63.** This turns the ratio upside down: $50,000 ÷ $80,000. That is expected NPV per dollar of risk. The CV puts the standard deviation on top, so a higher CV means more risk per dollar.\n\n**1.12.** This measures spread by weighting the differences from the expected NPV without squaring them: 0.2 × $140,000 + 0.6 × $10,000 + 0.2 × $110,000 = $56,000, then $56,000 ÷ $50,000. The standard deviation squares each difference, weights the squares, adds them, and takes the square root, which gives more weight to large misses.\n\n**1.33.** This divides the $80,000 standard deviation by the base-case NPV of $60,000. The CV divides by the expected NPV, $50,000, which weighs all three outcomes by their probabilities.\n\n**1.60.** The differences from $50,000 are -$140,000, $10,000, and $110,000. In thousands, the weighted squares are 0.2 × 19,600 + 0.6 × 100 + 0.2 × 12,100 = 6,400, whose square root is 80. The standard deviation is $80,000, and $80,000 ÷ $50,000 = 1.60.\n\nThe $1,200,000 cost does not enter: it is already reflected in the NPVs. A CV of 1.60 means the center carries $1.60 of standard deviation for every dollar of expected NPV, a figure Moon Bear can compare with the CVs of larger or smaller projects.",
+      "followups": [
+        "When should I use the CV instead of the standard deviation?",
+        "Is a project with a lower CV always better?",
+        "How would a fourth scenario change the calculation?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01364.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to measure the risk in a set of scenario outcomes and compare it across projects of different sizes.\n\nThe idea: an expected value says nothing about how widely the outcomes spread around it, and that spread is the risk. The standard deviation measures it in dollars. But a big project naturally swings more in dollars than a small one, so to compare projects of different sizes, divide the spread by the expected value. That ratio, the coefficient of variation, is the risk carried for each dollar of expected NPV.\n\nThe rules:\n\n- Standard deviation: square each outcome's difference from the expected value, weight the squares by their probabilities, add them, and take the square root.\n- Coefficient of variation = standard deviation ÷ expected value. The lower CV offers less risk per dollar.\n\nFor Moon Bear, the outcomes differ from the $50,000 expected NPV by -$140,000, $10,000, and $110,000. The weighted squares, in thousands, are 3,920 + 60 + 2,420 = 6,400, so the standard deviation is $80,000 and the CV is $80,000 ÷ $50,000 = 1.60. The chapter's Bear Co. automation has a CV of 1.68, so the two carry similar risk per dollar of expected NPV even though their sizes differ.\n\nSee [Measuring Dispersion: Standard Deviation and the Coefficient of Variation](/bar/business-analysis-prospective/sensitivity-scenarios-and-predictive-analytics#measuring-dispersion-standard-deviation-and-the-coefficient-of-variation).",
+      "followups": [
+        "Why square the differences instead of averaging them?",
+        "Does a lower CV always mean the better project?",
+        "What does Monte Carlo simulation add to this?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01364.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the expected NPV.** 0.2 × -$90,000 + 0.6 × $60,000 + 0.2 × $160,000 = $50,000, as given.\n2. **Find each difference.** -$90,000 - $50,000 = -$140,000; $60,000 - $50,000 = $10,000; $160,000 - $50,000 = $110,000.\n3. **Square them, in thousands.** 19,600; 100; 12,100.\n4. **Weight by probability.** 0.2 × 19,600 = 3,920; 0.6 × 100 = 60; 0.2 × 12,100 = 2,420.\n5. **Add and take the square root.** 3,920 + 60 + 2,420 = 6,400; the square root is 80, so the standard deviation is $80,000.\n6. **Divide by the expected NPV.** $80,000 ÷ $50,000 = 1.60.\n\nThe CV is 1.60. On the exam, work in thousands to keep the squares small, and remember that the standard deviation goes on top.",
+      "followups": [
+        "How would I compare this center with a smaller project?",
+        "What if the probabilities were 25%, 50%, and 25%?",
+        "Why is the $1,200,000 cost not needed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01364.mcq-explain-choices": 1,
+    "MCQ-BAR-01364.mcq-concept": 1,
+    "MCQ-BAR-01364.mcq-steps": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01795",
+  "hash": "335b19cbe7d7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01795.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the nature of the predecessor's emphasis-of-matter paragraph. When the predecessor's report is not reissued, the successor's other-matter paragraph summarizes that report for readers, including any emphasis-of-matter or other-matter paragraph it contained.\n\n**The name of the predecessor firm.** This is the detail the successor leaves out. The successor does not name the predecessor unless the predecessor's practice was acquired by or merged with the successor's, and the question rules that out.\n\n**The nature of the predecessor's emphasis-of-matter paragraph.** This is the answer. The other-matter paragraph states that other auditors audited Year 1, the date of their report, the type of opinion, the reasons if it was modified, and, when the predecessor's report included an emphasis-of-matter or other-matter paragraph, its nature. Polar's readers learn that the predecessor drew attention to the lease adoption.\n\n**The successor's agreement with the predecessor's opinion.** Honeycomb & Hollow did not audit Year 1, so it has no basis to agree or disagree. Its paragraph reports what the predecessor said, and its own opinion covers only Year 2.\n\n**A description of the predecessor's audit procedures.** The paragraph describes the predecessor's report, not its audit. The successor does not describe the predecessor's work in its report or base its opinion on it.\n\nEverything in the paragraph describes the predecessor's report: that it exists, its date, its opinion, the reasons for any modification, and any added paragraphs. Nothing in it is the successor's own view of Year 1.",
+      "followups": [
+        "What if the predecessor's opinion on Year 1 was qualified?",
+        "When may the successor name the predecessor firm?",
+        "What changes if the predecessor reissues its report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01795.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how a successor reports on comparative statements when a predecessor audited the prior period and does not reissue its report.\n\nIn plain English: readers see two years of statements, but the successor audited only one. Since the predecessor's report is not printed alongside, the successor tells readers that another firm audited the prior year and what that firm's report said, without taking responsibility for it.\n\nThe rule: the successor includes an other-matter paragraph stating that the prior-period statements were audited by another auditor, the date of that report, the type of opinion, and, if the opinion was modified, the reasons. If the predecessor's report included an emphasis-of-matter or other-matter paragraph, the successor's paragraph also describes its nature. The successor does not name the predecessor unless the predecessor's practice was acquired by or merged with the successor's. If the predecessor's report is reissued instead, both reports appear.\n\nApplied to Polar: the predecessor's unmodified report, dated March 10, Year 2, included an emphasis-of-matter paragraph about the adoption of the new lease standard. The successor's other-matter paragraph gives that date and the unmodified opinion and describes the emphasis on the lease adoption. It does not name the predecessor, describe its work, or express a view on Year 1.\n\nSee [A Predecessor Audited the Prior Period](/aud/completing-the-audit-and-reporting/comparative-statements-and-consistency#a-predecessor-audited-the-prior-period).",
+      "followups": [
+        "What does the predecessor do before reissuing its report?",
+        "Who asks the predecessor to reissue its report?",
+        "What if Year 1 was restated after the predecessor's report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01795.mcq-explain-choices": 1,
+    "MCQ-AUD-01795.mcq-concept": 1
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01474",
+  "hash": "34ba113f6461",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01474.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Add the tents to the perpetual records, with no ledger entry.\" When two records disagree, the one that matches the source documents is right, and only an error in the general ledger calls for a ledger entry.\n\n**Reverse the purchase in the ledger.** This fixes the wrong record. The receiving report shows the tents arrived on December 12, Sloth Bear's invoice shows Kodiak owes $4,200, and the count found the tents. The ledger and the payables subledger match all three. Reversing the purchase would make the ledger wrong too, understating inventory and accounts payable by $4,200 each.\n\n**Write the difference off as shrinkage.** Shrinkage is goods that are missing. These tents are in the warehouse and were counted. Writing them off would understate inventory and overstate cost of goods sold by $4,200.\n\n**Add the tents to the perpetual records, with no ledger entry.** This is the answer. The warehouse missed the receipt, so the perpetual records, a subledger, are wrong. A subledger error is corrected in the subledger. The ledger already has the right balance, so it needs nothing.\n\n**Treat it as a timing difference.** A timing difference is an item recorded correctly in one place that will reach the other record later, such as a payment in transit. This receipt happened in mid-December and was never entered in the perpetual records. They will not catch up on their own.\n\nThere is also a reason to fix the records before comparing them with the count. Left at $260,000, the records would be $4,200 below the goods counted, and that gap would hide up to $4,200 of real shrinkage.",
+      "followups": [
+        "What if the ledger had missed the receipt instead?",
+        "How do I tell a timing difference from an error?",
+        "Should the payables subledger be checked for the invoice too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01474.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to decide which record to fix when the perpetual records and the general ledger disagree.\n\nThe idea: a reconciliation compares two records of the same thing, but neither one is automatically right. The perpetual records are a subledger, kept item by item by the warehouse. The ledger's inventory account is posted from purchase invoices, debit memos, and cost of sales. When the two differ, the evidence decides, not which record is more detailed or more official.\n\nThe rule: the record that matches the source documents is right, whichever it is. An error in the general ledger gets a journal entry. An error in a subledger is corrected in the subledger, with no ledger entry.\n\nApplied here: the receiving report, Sloth Bear's invoice, and the count all show that Kodiak received the tents in December and owns them. The ledger and the payables subledger recorded the purchase. Only the perpetual records missed it. So the perpetual records are corrected by adding the $4,200 receipt, and the ledger stays as it is.\n\nThis is the mirror image of the debit memo in the Kodiak exercise, where the warehouse removed returned stoves but the ledger never recorded the return. There, the perpetual records were right and the ledger needed the entry. The chapter's [Review Findings](/far/accounting-basics/reconciling-inventory-ppe-and-payables#review-findings-2) for Kodiak walk through that comparison.",
+      "followups": [
+        "What entry would the ledger need for an unrecorded debit memo?",
+        "Why compare the perpetual records with the ledger before the count?",
+        "Can the payables subledger be wrong while the ledger is right?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01474.mcq-explain-choices": 1,
+    "MCQ-FAR-01474.mcq-concept": 1,
+    "MCQ-FAR-01474.mcq-remember": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00976",
+  "hash": "ac6b2ba4bb07",
+  "answers": [
+    {
+      "id": "MCQ-REG-00976.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $23,000. Only claims that are unsecured, not contingent, and not subject to a genuine dispute count toward the minimum, and for a secured claim only the part above the collateral's value counts.\n\n**$23,000.** This is the answer. Polar Bank's $50,000 loan is secured by equipment worth $35,000, so only $50,000 - $35,000 = $15,000 counts. Grizzly's $8,000 invoice is unsecured and undisputed, so it counts in full. $15,000 + $8,000 = $23,000.\n\n**$28,000.** This adds Panda's $5,000. Bear owes Panda nothing unless the other company defaults on its loan, so Panda's claim is contingent, and contingent claims do not count.\n\n**$32,000.** This adds Kodiak's $9,000. Bear genuinely disputes the amount of that invoice, and a claim subject to a genuine dispute does not count.\n\n**$58,000.** This counts Polar Bank's whole $50,000 claim plus Grizzly's $8,000. A secured creditor is protected by its collateral, so only the unsecured part of its claim, the amount above the collateral's value, counts.\n\nThe $23,000 that counts exceeds the $21,050 minimum, so the petition meets the dollar test. Because Bear has only 9 creditors, fewer than 12, the number of petitioners is not an issue: even one creditor holding that much could have filed alone.",
+      "followups": [
+        "How many creditors must join if Bear has 15 creditors?",
+        "Can creditors file an involuntary Chapter 13 petition against Bear?",
+        "Does Bear have to be insolvent for an involuntary petition?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00976.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests what creditors need to file an involuntary bankruptcy petition.\n\nThe idea: an involuntary petition forces a debtor into bankruptcy, so the Bankruptcy Code makes sure the creditors pushing for it have real, present, unprotected money at stake. A claim that is covered by collateral, depends on something that may never happen, or is genuinely disputed does not count.\n\nThe rule: an involuntary petition is available only under Chapters 7 and 11, against a debtor that is generally failing to pay its debts as they come due. If the debtor has 12 or more creditors, at least 3 must join; with fewer than 12, 1 or more may file. Either way, the petitioners' claims must total at least the minimum, $21,050 for cases filed on or after April 1, 2025. The claims that count must be unsecured (only the part above the collateral's value), not contingent, and not subject to a genuine dispute.\n\nApplied here: Polar Bank's claim counts for the $15,000 above its $35,000 of collateral, and Grizzly's $8,000 counts in full. Kodiak's disputed claim and Panda's contingent claim do not count. The total, $23,000, clears the minimum, and with only 9 creditors, a single qualifying creditor would have been enough.\n\nSee [Starting a Case](/reg/business-law/debtor-creditor-relationships#starting-a-case).",
+      "followups": [
+        "Can an involuntary petition be filed against a farmer?",
+        "Does a voluntary petition require the debtor to be insolvent?",
+        "What happens to creditor lawsuits once the petition is filed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00976.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Count the unsecured part of the secured claim.** Polar Bank: $50,000 - $35,000 = $15,000.\n2. **Drop the disputed claim.** Kodiak's $9,000 is genuinely disputed, so none of it counts.\n3. **Drop the contingent claim.** Panda's $5,000 depends on a default that has not happened, so none of it counts.\n4. **Count the undisputed unsecured claim.** Grizzly: $8,000.\n5. **Add.** $15,000 + $8,000 = $23,000.\n6. **Check the tests.** $23,000 is at least $21,050, and with 9 creditors, fewer than 12, the number of petitioners is enough.\n\nThe answer is $23,000. On the exam, run every petitioning claim through three filters, unsecured, noncontingent, and undisputed, before adding.",
+      "followups": [
+        "What if Bear had 14 creditors instead of 9?",
+        "Would the petition fail if Polar's collateral were worth $45,000?",
+        "Could Bear file a voluntary petition instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00976.mcq-explain-choices": 1,
+    "MCQ-REG-00976.mcq-concept": 1,
+    "MCQ-REG-00976.mcq-steps": 1
+  }
+}

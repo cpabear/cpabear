@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-AUD-01408",
+  "hash": "ada6080d2bda",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01408.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is endorsing each check \"For deposit only\" before the deposit. It is part of the custody the cashier already has, so it adds no conflicting duty.\n\n**Posting payments to the subsidiary ledger.** This is recordkeeping. A cashier who handles the checks and also keeps the customer accounts could keep one customer's payment and hide it by crediting that account with a later customer's payment (lapping). Today another employee posts the payments, and that separation is what protects Bear.\n\n**Approving write-offs.** This is authorization. A cashier who could approve write-offs could pocket a customer's payment and then write off the customer's balance, so no one would ever ask about it.\n\n**Reconciling the bank statement.** The bank reconciliation is an independent check on the cash the cashier handles. If the cashier prepared it, a missing deposit could be explained away in the reconciling items, and the check would no longer be independent.\n\n**Endorsing each check \"For deposit only.\"** A restrictive endorsement is part of handling the checks the cashier already has custody of. It makes a stolen check harder to cash and gives the cashier no access to the records and no power to authorize anything.\n\n| Duty | Function | Combined with custody |\n|---|---|---|\n| Posting payments | Recordkeeping | Theft hidden in the records |\n| Approving write-offs | Authorization | Theft hidden by a write-off |\n| Reconciling the bank | Independent check | Theft hidden in reconciling items |\n| Endorsing checks | Custody | No new conflict |",
+      "followups": [
+        "What is lapping, and how is it concealed?",
+        "What if Bear were too small to separate these duties?",
+        "Which purchasing duties should be kept apart?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01408.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests segregation of duties: which duties one person can safely combine.\n\nThe idea in plain English: fraud usually takes two steps, taking something and hiding it. If one person can do both, nothing stops them. If the steps belong to different people, a theft needs collusion, which is much harder to arrange.\n\nThe rule: segregation of duties keeps any one person from being able to both commit and conceal an error or fraud. Three functions should be separated: **authorization** of transactions, **recordkeeping**, and **custody** of the related assets. When an entity is too small to separate them, it relies on compensating controls, such as an owner who reviews every bank statement and approves every disbursement.\n\nApplied to Bear: the cashier has custody of customer checks. A duty that adds recordkeeping (posting payments), authorization (approving write-offs), or the independent check on cash (the bank reconciliation) would let the cashier take a check and cover it up alone. Restrictively endorsing the checks stays within custody and makes the checks harder to steal, so it is the one duty that fits.\n\nOn questions like this, label each duty as authorization, recordkeeping, or custody, then look for the choice that stays within the function the employee already has.\n\nThe chapter covers the three functions and compensating controls in [Segregation of Duties](/aud/internal-control/coso-framework#segregation-of-duties).",
+      "followups": [
+        "What compensating controls work in a very small company?",
+        "Why is the bank reconciliation an independent check?",
+        "How does collusion get around segregation of duties?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01408.mcq-remember.v1",
+      "preset": "mcq-remember",
+      "text": "Remember **ARC**: **A**uthorization, **R**ecordkeeping, and **C**ustody. Each function belongs to a different person, so no one can both commit a fraud and conceal it.\n\nTo use it, label every duty in the question with one letter. The cashier is already **C**, holding the checks. Posting payments is **R**, and approving write-offs is **A**, so either would give the cashier a second letter. The bank reconciliation is the check on **C**, so the cashier would be checking their own custody. Endorsing checks \"For deposit only\" is still **C**, so it adds no new letter.\n\nThe rule of thumb: one person, one letter.",
+      "followups": [
+        "Which letter does approving a purchase order fall under?",
+        "Does receiving goods at the warehouse count as custody?",
+        "What if one person must hold two letters?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01408.mcq-explain-choices": 1,
+    "MCQ-AUD-01408.mcq-concept": 1,
+    "MCQ-AUD-01408.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01402",
+  "hash": "7619dd9fabaf",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01402.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"The holder may exercise only at expiration.\" The basic Black-Scholes model values a European-style option, and its other assumptions concern how the stock price behaves and how markets work.\n\n**Normal distribution.** The model assumes that stock prices follow a lognormal distribution, not a normal one. A lognormal price can rise without limit but never falls below zero, which fits a share of stock. A normal distribution would allow negative prices.\n\n**Changing volatility.** The basic model holds volatility constant over the option's life, and the risk-free rate as well.\n\n**Exercise only at expiration.** This is the answer. The model was built for European-style options, which can be exercised only on the expiration date. An American option, which can be exercised earlier, needs adjustments or a different model.\n\n**Transaction costs.** The model assumes frictionless markets, where buying and selling the stock costs nothing. Real markets have transaction costs, but the basic model sets them aside.\n\nBear's $40 stock price and 30% volatility are inputs to the model, not assumptions. On the exam, inputs are tested by how a change moves the option's value; assumptions are tested by which conditions the model takes as given.\n\n| Feature | Basic Black-Scholes assumption |\n|---|---|\n| Exercise | Only at expiration (European-style) |\n| Stock prices | Lognormal distribution |\n| Volatility and risk-free rate | Constant |\n| Markets | Frictionless |",
+      "followups": [
+        "How does higher volatility affect a call's value?",
+        "Why do dividends lower a call option's value?",
+        "Which inputs move calls and puts in opposite directions?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01402.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the assumptions behind the Black-Scholes option pricing model. The model estimates what an option is worth from a handful of inputs: the stock price, the exercise price, the time to expiration, the risk-free rate, the stock's volatility, and expected dividends. To get from those inputs to a single value, it makes simplifying assumptions about the option and the market.\n\nThe basic model assumes that:\n\n- The option is European-style: it can be exercised only at expiration.\n- Stock prices follow a lognormal distribution.\n- Volatility and the risk-free rate stay constant over the option's life.\n- Markets are frictionless.\n\nApplied to Bear: of the four statements, only exercise at expiration matches the model. The model assumes a lognormal, not normal, distribution of prices; constant, not changing, volatility; and no transaction costs. Bear's $40 stock price and 30% volatility are simply inputs it would feed into the model.\n\nThe exam does not ask you to solve the formula. It asks about these assumptions and about the direction of each input's effect: for a call, a higher stock price, more time, a higher risk-free rate, and higher volatility raise the value, while a higher exercise price and higher dividends lower it. The same inputs drive the fair value of employee stock options.\n\nThe chapter's section on [Black-Scholes Option Pricing Model](/bar/business-analysis-prospective/investment-alternatives#black-scholes-option-pricing-model) has the full table of inputs.",
+      "followups": [
+        "What is the difference between intrinsic value and time value?",
+        "How does the risk-free rate affect a put's value?",
+        "Why does volatility raise both call and put values?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01402.mcq-explain-choices": 1,
+    "MCQ-BAR-01402.mcq-concept": 1
+  }
+}

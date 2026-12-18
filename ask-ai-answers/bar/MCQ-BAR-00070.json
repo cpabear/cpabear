@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00070",
+  "hash": "62cf2c30a661",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00070.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is glue used in small amounts on all products. Cost behavior (fixed or variable) and traceability (direct or indirect) are separate classifications, so the answer must pass both tests: it rises with production, and it is not practical to trace to any one line.\n\n**Wood that becomes part of each chair.** Wood rises with the number of chairs made, so it is variable, but it can be traced to the chairs, so it is a direct cost of the chair line. It passes one test and fails the other.\n\n**Salary of the factory's plant manager.** The salary supports all three lines, so it is indirect to each, but it is fixed: it does not change with the number of units made.\n\n**Rent on a machine that only one product uses.** This fails both tests. The rent does not change with volume, so it is fixed, and it belongs to the one line that uses the machine, so it is direct to that line.\n\n**Glue used in small amounts on all products.** This is the answer. Glue use rises with production, so it is variable. But tracing small amounts of glue to chairs, tables, and desks is not worth the effort, so it is treated as an indirect cost, an indirect material allocated with overhead.",
+      "followups": [
+        "Why is it acceptable not to trace the glue?",
+        "Can a fixed cost be direct to a product line?",
+        "How is an indirect material assigned to products?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00070.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests two classifications that are easy to merge into one. **Cost behavior** asks how a cost's total responds to activity: fixed or variable. **Traceability** asks whether a cost can be traced to a cost object economically and conveniently: direct or indirect. The two are independent, so every combination exists, and Panda's four choices fill all four boxes.\n\n| | Direct to a product line | Indirect to each line |\n|---|---|---|\n| Variable | Wood in each chair | Glue used on all products |\n| Fixed | Rent on a machine only one product uses | Plant manager's salary |\n\nThe glue sits in the box the question asks for. It increases with the number of units made, so it is variable. But it is used in small amounts across every product, and measuring how much went into each chair, table, and desk would cost more than the information is worth. The chapter's definition turns on that point: a direct cost is one that can be traced \"economically and conveniently.\" A cost that fails that test is treated as indirect and allocated with overhead, even though it is variable.\n\nMany candidates assume variable means direct and fixed means indirect. Wood and the plant manager's salary fit that assumption; the machine rent and the glue break it. See [Direct and Indirect Costs](/bar/business-analysis-historical/managerial-and-cost-accounting#direct-and-indirect-costs).",
+      "followups": [
+        "What does \"economically and conveniently\" mean in practice?",
+        "Is the plant manager's salary direct to the factory?",
+        "How do these classifications feed into segment margin?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00070.mcq-explain-choices": 1,
+    "MCQ-BAR-00070.mcq-concept": 1,
+    "MCQ-BAR-00070.mcq-remember": 1
+  }
+}

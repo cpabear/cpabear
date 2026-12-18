@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00631",
+  "hash": "32591f9bee92",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00631.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is determining whether any wire transfers lacked authorization. Discovery sampling is a form of attribute sampling designed to find at least one deviation if deviations exist at or above a very low rate. It fits when the expected deviation rate is near zero and a single deviation would be significant.\n\n**Estimating the rate of missing approvals on purchase orders.** Estimating a deviation rate to compare with a tolerable rate is ordinary attribute sampling. Discovery sampling does not estimate a rate; it asks whether a critical deviation occurs at all.\n\n**Estimating the dollar misstatement in inventory pricing.** Dollar amounts call for variables sampling, such as PPS or classical variables sampling. Discovery sampling, like other attribute methods, asks whether something happened, not how many dollars are wrong.\n\n**Determining whether any wire transfers lacked authorization.** This is the answer. An unauthorized wire transfer is expected to be rare, and even one would be significant. The sample is sized so that, if unauthorized transfers occurred at or above the critical rate, at least one would almost certainly appear. Finding none supports the conclusion that the rate is below the critical rate; finding one leads the auditor to investigate.\n\n**Testing a control with an expected deviation rate of about 4%.** Discovery sampling assumes an expected rate near zero. A control expected to fail 4% of the time would produce deviations in almost any sample, so a method built to find one deviation would add nothing.",
+      "followups": [
+        "How is a discovery sample sized?",
+        "What does the auditor do if one transfer is unauthorized?",
+        "What is a critical rate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00631.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when discovery sampling is the right tool. Ordinary attribute sampling asks how often a control fails and whether that rate is low enough to rely on. Discovery sampling asks a sharper question: does this happen at all? It suits deviations so serious that one is too many.\n\nThe rule: discovery sampling is a form of attribute sampling used when the expected deviation rate is near zero and a single deviation would be significant, as with fraud or unauthorized transactions. The auditor sizes the sample so that, if the deviation rate were at or above a critical rate, the sample would almost certainly contain at least one deviation.\n\n| Result | What follows |\n|---|---|\n| No deviations | At the planned confidence level, the rate is below the critical rate |\n| Even one deviation | That conclusion is no longer possible; the auditor typically stops sampling and investigates |\n\nApplied to Polar's four procedures: estimating the rate of missing approvals is ordinary attribute sampling, estimating dollar misstatement in inventory pricing is variables sampling, and a control expected to fail 4% of the time is far from the near-zero rate discovery sampling assumes. Unauthorized wire transfers fit exactly: they should not happen, and even one would matter. See [Discovery Sampling](/aud/audit-sampling/sampling-for-tests-of-controls#discovery-sampling).",
+      "followups": [
+        "How does the critical rate differ from a tolerable rate?",
+        "Can discovery sampling be used to look for fraud?",
+        "Does population size affect a discovery sample?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00631.mcq-explain-choices": 1,
+    "MCQ-AUD-00631.mcq-concept": 1,
+    "MCQ-AUD-00631.mcq-remember": 1
+  }
+}

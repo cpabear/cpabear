@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-00919",
+  "hash": "8c0986b7b089",
+  "answers": [
+    {
+      "id": "MCQ-REG-00919.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the senior deduction claimed without Taylor's correct Social Security number. The IRS may assess directly, through a math error notice, only for the mathematical or clerical errors the Code lists, and a missing or incorrect Social Security number on a claim for the senior deduction is one of them.\n\n**Travel deduction without adequate records.** Whether Taylor can substantiate a deduction is a question of fact. The IRS has to examine it, and if she disagrees, the normal deficiency procedures apply: a 30-day letter, a possible Appeals conference, and a statutory notice of deficiency before any assessment.\n\n**Donated land she overvalued.** The value of property is also a factual dispute. It is not a mathematical or clerical error, so the IRS must examine the return and use the deficiency procedures before it assesses any tax.\n\n**Senior deduction without her correct Social Security number.** This is the answer. OBBBA added a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions to the errors the IRS may treat as mathematical or clerical. The IRS may assess the corrected tax directly and send a math error notice.\n\n**Receipt left out of income, citing a court case.** Whether a receipt is taxable is a question of law that Taylor may contest. The IRS must issue a statutory notice of deficiency, which lets her petition the Tax Court before the tax is assessed.\n\nEven for a math error, Taylor is not stuck with the assessment. She has 60 days from the notice to ask the IRS to abate it, and if she does, the IRS must switch to the normal deficiency procedures.",
+      "followups": [
+        "What happens if Taylor misses the 60-day abatement window?",
+        "Which credits need an identification number to avoid a math error?",
+        "What must a math error notice now explain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00919.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the math error exception to the deficiency procedures. Normally the IRS cannot assess additional income tax until it has sent a statutory notice of deficiency, which gives the taxpayer a chance to go to the Tax Court first. For simple mistakes, that process would be wasteful, so the Code lets the IRS fix them directly.\n\nThe rule: for a mathematical or clerical error, the IRS may assess the corrected tax and send a math error notice. The taxpayer has 60 days to ask the IRS to abate the assessment, and if the taxpayer does, the IRS must follow the normal deficiency procedures. The Code lists which errors count. Leaving off a correct identification number that a credit requires has long been one, and OBBBA added a missing or incorrect Social Security number on a claim for the new senior, tips, and overtime deductions. A 2025 law also requires each notice to explain the error in plain language and state the abatement deadline, for notices sent after November 25, 2026.\n\nApplied to Taylor: the senior deduction claimed without her correct Social Security number is on the list, so the IRS may assess directly. The other three problems, an unsubstantiated deduction, a disputed value, and a disputed question of whether a receipt is taxable, call for judgment about facts or law. For those, the IRS must examine the return and issue a statutory notice of deficiency before it assesses.\n\nThe chapter's section on [Math Error Notices](/reg/ethics-and-federal-tax-procedures/federal-tax-procedures#math-error-notices) covers the rule and the recent changes.",
+      "followups": [
+        "Does a math error notice let Taylor petition the Tax Court?",
+        "How is a math error notice different from an audit?",
+        "Which new OBBBA deductions need a Social Security number?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00919.mcq-explain-choices": 1,
+    "MCQ-REG-00919.mcq-concept": 1
+  }
+}

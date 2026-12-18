@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01712",
+  "hash": "4d7c213c9829",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01712.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to assess the bridges' condition at least every three years. That is one of the four requirements for using the modified approach, along with an up-to-date inventory, an annual estimate of preservation costs, and documentation that the assets are preserved at or above the condition level the government has set.\n\n**At least every three years.** This is the answer. Condition assessments need not be annual, but they must be done at least every three years, and the results of the last three assessments are reported as RSI.\n\n**Once in every fiscal year.** This confuses the assessment with the cost estimate. The county must estimate each year what it will cost to preserve the bridges at its condition level, but the condition assessments themselves are required only at least every three years.\n\n**A condition level GASB prescribes.** GASB sets no condition level. The county establishes its own level and documents that the bridges are being preserved at or above it.\n\n**Capitalize preservation costs.** This reverses the accounting. Under the modified approach, the costs of preserving the bridges at the established level are expensed in place of depreciation. Only additions and improvements, such as a new lane that adds capacity, are capitalized.\n\nThe other facts in the question, 40 bridges with a historical cost of $120,000,000, do not affect the requirements. The county already meets the inventory requirement; the question asks which other requirement it must meet.",
+      "followups": [
+        "Where is the modified approach election disclosed?",
+        "Is adding a lane to a bridge expensed or capitalized?",
+        "Which modified approach schedules are RSI?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01712.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the requirements a government must meet to report infrastructure under the modified approach.\n\nRoads, bridges, and similar networks can last indefinitely if they are maintained. The modified approach lets a government show that by reporting what it spends to keep the network in good condition, instead of a depreciation charge. In return, GASB requires evidence that the network really is being preserved.\n\nA government may elect the modified approach for an infrastructure network or subsystem if it:\n\n1. keeps an up-to-date inventory of the assets,\n2. assesses their condition at least every three years,\n3. estimates each year the cost to preserve them at a condition level it has set, and\n4. documents that they are being preserved at or above that level.\n\nPreservation costs are then expensed, only additions and improvements are capitalized, and no depreciation is recorded.\n\nApplied to Grizzly County, the inventory is already in place. The county must also set its own condition level, assess the bridges at least every three years, estimate the preservation cost every year, and show that the bridges stay at or above its level. A condition assessment every year is more than the rule requires.\n\nIn the notes, the election is described in the accounting policies note, while the last three condition assessments and five years of estimated and actual preservation spending are RSI. See [The Modified Approach](/bar/governmental-financial-statements/notes-to-financial-statements#the-modified-approach).",
+      "followups": [
+        "Are condition assessment results in the notes or RSI?",
+        "How many years of preservation spending are reported?",
+        "Who decides the condition level for the bridges?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01712.mcq-explain-choices": 1,
+    "MCQ-BAR-01712.mcq-concept": 1
+  }
+}

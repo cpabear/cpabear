@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00592",
+  "hash": "3b9d9901ee2e",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00592.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is that the report makes no reference to the Canadian firm or its work. Under AU-C 600 as revised by SAS 149, a component auditor performs work on a component for the group audit as a member of the engagement team. The group engagement partner directs, supervises, and reviews that work and takes full responsibility, so the report does not mention it.\n\n**States that another auditor audited the subsidiary and gives its share of the group.** That is making reference, which is available only for a referred-to auditor: a firm that has audited the component's financial statements, issued its own report, and is not on the engagement team. The Canadian firm is on the team.\n\n**Names the Canadian firm, with its permission.** A firm is named only when the group auditor makes reference to its audit, with its permission, and its report is presented too. A component auditor on the engagement team is not named at all.\n\n**Makes no reference to the Canadian firm or its work.** This is the answer. The partner evaluated the firm's competence and independence, sent written instructions, and reviews its key workpapers, which is how a group engagement partner works with a component auditor on the team. The report says nothing about it.\n\n**Describes the firm's work in an other-matter paragraph.** An other-matter paragraph is not a way to credit a member of the engagement team or share responsibility with it. The report says nothing about the component auditor.\n\nThe facts about the partner's evaluation, instructions, and review are what identify the Canadian firm as a component auditor rather than a referred-to auditor.",
+      "followups": [
+        "What would the partner need in order to make reference instead?",
+        "Does the partner still evaluate the component auditor's independence?",
+        "How did the old AU-C 600 treat component auditors?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00592.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two ways a group auditor can work with another auditor, and what each means for the report.\n\n| Approach | Who | Effect on the report |\n|---|---|---|\n| Being involved in the work of component auditors (formerly \"assuming responsibility\") | A component auditor, a member of the engagement team | No mention; the group engagement partner takes full responsibility |\n| Making reference to the audit of a referred-to auditor | A firm that audited the component's financial statements and is not on the engagement team | States that part of the group was audited by another auditor and gives its size; the opinion on that part rests on that auditor's report |\n\nUnder SAS 149, a component auditor performs audit work on a component for the group audit and is part of the engagement team. Like any team member, it works under the group engagement partner's direction, supervision, and review. The partner evaluates its competence, capabilities, independence, and compliance with ethical requirements, communicates the work required, and determines how much of its work to review. Because the partner takes full responsibility, the report does not mention the component auditor. Making reference is the only way to divide responsibility, and it applies only to a referred-to auditor.\n\nApplied to Panda: the Canadian firm performs work on the subsidiary for the group audit, and the partner evaluates it, sends written instructions, and reviews its key workpapers. That is a component auditor on the engagement team, so the report makes no reference to the firm or its work. See [Two Ways to Work With Another Auditor](/aud/audit-evidence-and-procedures/using-the-work-of-others#two-ways-to-work-with-another-auditor).",
+      "followups": [
+        "When is making reference available to the group auditor?",
+        "How much of a component auditor's work must be reviewed?",
+        "What does PCAOB AS 1206 allow for issuers?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00592.mcq-explain-choices": 1,
+    "MCQ-AUD-00592.mcq-concept": 1,
+    "MCQ-AUD-00592.mcq-remember": 1
+  }
+}

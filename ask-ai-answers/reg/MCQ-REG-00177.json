@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-REG-00177",
+  "hash": "5b4800824ca4",
+  "answers": [
+    {
+      "id": "MCQ-REG-00177.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is May 13; semiweekly for the rest of 2026 and all of 2027. Grizzly's $110,000 liability triggers the $100,000 next-business-day rule, and a monthly depositor that triggers it becomes a semiweekly depositor.\n\n**May 13; monthly for the rest of 2026.** The deposit date is right, but the schedule is not. A monthly depositor that accumulates $100,000 or more on any day becomes a semiweekly depositor for the rest of that year and all of the next.\n\n**June 15; monthly for the rest of 2026.** This applies the monthly schedule, under which May taxes would be due by the 15th of the following month. Any employer that accumulates $100,000 or more of taxes on a single day must deposit them by the next business day, whatever its schedule, and the schedule change is missed as well.\n\n**May 13; semiweekly for the rest of 2026 and all of 2027.** This is the answer. The $110,000 arose on Tuesday, May 12, so it must be deposited by the next business day, Wednesday, May 13. Reaching $100,000 makes Grizzly a semiweekly depositor from the next day, for the rest of 2026 and for 2027.\n\n**May 15; semiweekly for the rest of 2026 and all of 2027.** This gets the new schedule right but applies the semiweekly deadline for wages paid on a Tuesday, the following Friday. The $100,000 rule overrides both schedules and requires deposit by the next business day.\n\nThe annual bonuses are not a separate issue. They are wages like any other pay, and the withheld income tax and FICA on them count toward the $110,000.",
+      "followups": [
+        "What deposit schedule applies to Grizzly in 2028?",
+        "What if Grizzly's liability that day were $95,000?",
+        "How does a semiweekly depositor handle wages paid Tuesday?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00177.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the one deposit rule that overrides an employer's usual schedule.\n\nNormally an employer deposits withheld income tax and FICA on a monthly or semiweekly schedule, set by its lookback period. But a large liability cannot wait: an employer that accumulates **$100,000 or more** of these taxes on any day must deposit them by the **next business day**. The rule has two effects:\n\n| Effect | When it applies | For Grizzly |\n|---|---|---|\n| Next-business-day deposit | Any employer, on either schedule | The $110,000 from Tuesday, May 12, is due Wednesday, May 13 |\n| Change of schedule | A monthly depositor that triggers the rule | Semiweekly for the rest of 2026 and all of 2027 |\n\nThe schedule change makes sense: an employer that can run up $100,000 of payroll taxes in one day is too large to wait a month between deposits.\n\nSo Grizzly deposits by May 13 and follows the semiweekly schedule from then through the end of 2027. A two-part question like this one needs both halves right; the deposit date alone does not settle it. See [Depositing Employment Taxes](/reg/business-law/government-regulation-of-business#depositing-employment-taxes).",
+      "followups": [
+        "How is an employer's usual deposit schedule set?",
+        "What are the semiweekly deposit deadlines?",
+        "Can a small employer skip deposits altogether?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00177.mcq-explain-choices": 1,
+    "MCQ-REG-00177.mcq-concept": 1,
+    "MCQ-REG-00177.mcq-remember": 1
+  }
+}

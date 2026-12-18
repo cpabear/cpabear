@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00256",
+  "hash": "81470ae2c45a",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00256.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $18,750. First allocate the lump-sum price by relative fair values to find the building's cost, then depreciate that cost for the six months Polar owned the building in Year 2.\n\nThe building's share of the fair values is $1,200,000 / ($400,000 + $1,200,000) = 3/4, so its cost is 3/4 × $1,500,000 = $1,125,000. The land gets $375,000.\n\n**$18,750.** This is the answer: $1,125,000 / 30 = $37,500 a year, × 6/12 = $18,750 for July through December.\n\n**$20,000.** This depreciates the building's $1,200,000 appraised value: $1,200,000 / 30 × 6/12. In a lump-sum purchase, the appraisals only set the proportions; each asset is recorded at its share of the $1,500,000 Polar actually paid.\n\n**$25,000.** This depreciates the whole $1,500,000 price: $1,500,000 / 30 × 6/12. Part of the price is for the land, which is not depreciated, so the price must be allocated first.\n\n**$37,500.** This is a full year of depreciation on the building's $1,125,000 cost. Polar bought the building on July 1, so Year 2 includes only six months.\n\nThe seller's $700,000 carrying amount for the building is there to distract. The allocation uses fair values, not the seller's book values.",
+      "followups": [
+        "What journal entry records the purchase on July 1?",
+        "What if Polar used double-declining balance instead?",
+        "Why is the land never depreciated?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00256.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question combines two rules: how to find the cost of each asset in a **basket purchase**, and how to depreciate an asset bought **partway through the year**.\n\n**Basket purchase.** When one price buys several assets, the total cost is allocated by relative fair values. That matters here because land is not depreciated (its useful life is unlimited), while the building is:\n\n| Asset | Fair value | Share | Allocated cost |\n|---|---:|---:|---:|\n| Land | $400,000 | 1/4 | $375,000 |\n| Building | $1,200,000 | 3/4 | $1,125,000 |\n| Total | $1,600,000 | | $1,500,000 |\n\n**Partial-year depreciation.** When an asset is placed in service during the year, the first year gets a full year's charge times the fraction of the year it was in service. Straight-line over 30 years gives $1,125,000 / 30 = $37,500 a year. Polar owned the building from July through December, so Year 2 depreciation is $37,500 × 6/12 = $18,750.\n\nNeither the building's $1,200,000 appraisal nor the seller's $700,000 carrying amount is its cost. Polar's cost is the building's share of what Polar paid. See [Basket (Lump-Sum) Purchases](/far/assets/property-plant-and-equipment#basket-lump-sum-purchases).",
+      "followups": [
+        "What will Year 3 depreciation on the building be?",
+        "How would closing costs on the purchase be handled?",
+        "What if the appraisals had totaled exactly $1,500,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00256.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Total the fair values.** $400,000 + $1,200,000 = $1,600,000.\n2. **Allocate the price to the building.** $1,500,000 × $1,200,000 / $1,600,000 = $1,125,000.\n3. **Compute a full year's depreciation.** $1,125,000 / 30 = $37,500, with no salvage value.\n4. **Prorate for Year 2.** July 1 to December 31 is six months: $37,500 × 6/12 = $18,750.\n5. **Ignore the seller's carrying amount.** The $700,000 plays no part.\n\nThe answer is $18,750.\n\nWhen a question buys land and a building together, allocate before you depreciate. A choice built on the whole price is usually waiting.",
+      "followups": [
+        "What is the building's book value at December 31, Year 2?",
+        "What if Polar had bought the property on October 1?",
+        "Why isn't the building recorded at its appraised value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00256.mcq-explain-choices": 1,
+    "MCQ-FAR-00256.mcq-concept": 1,
+    "MCQ-FAR-00256.mcq-steps": 1
+  }
+}

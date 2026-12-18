@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00779",
+  "hash": "6e5f0667b1af",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00779.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $7,600,000: the taxes collected during Year 1 plus those expected within 60 days after year-end. Under modified accrual, property tax revenue must be measurable and available, and for property taxes \"available\" means collected within the year or no more than 60 days after it.\n\n**$7,300,000.** This counts only the cash collected by December 31, as the cash basis would. The $300,000 expected in the first 60 days of Year 2 is also available, so it is Year 1 revenue too.\n\n**$7,600,000.** This is the answer: $7,300,000 collected in Year 1 + $300,000 expected within 60 days = $7,600,000.\n\n**$7,850,000.** This is all the collectible taxes, $8,000,000 - $150,000 = $7,850,000, which is the revenue the government-wide statements report on the accrual basis. The General Fund applies the availability test, and the $250,000 expected between March and June, Year 2, arrives more than 60 days after year-end. It is a deferred inflow of resources until it becomes available in Year 2.\n\n**$8,000,000.** This is the gross levy. The $150,000 the county does not expect to collect goes to an allowance for uncollectible taxes and is never revenue, in the General Fund or government-wide.\n\nThe General Fund records the levy this way:\n\n```journal\nDr. Property taxes receivable[a] 8,000,000\nCr. Allowance for uncollectible taxes[ca] 150,000\nCr. Property tax revenue[r] 7,600,000\nCr. Deferred inflows of resources[di] 250,000\n```",
+      "followups": [
+        "What happens to the $250,000 deferred inflow in Year 2?",
+        "Does the 60-day rule apply to sales taxes?",
+        "Why is the uncollectible amount never revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00779.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a governmental fund recognizes property tax revenue under the modified accrual basis.\n\nUnder modified accrual, revenue is recognized when it is **measurable and available**. Available means collectible within the current period or soon enough afterward to pay the period's liabilities. A governmental fund measures current financial resources, so it counts only taxes that turn into spendable cash in time to pay this year's bills. For property taxes, \"soon enough\" is fixed at no more than **60 days** after year-end. Taxes collected later are not available at year-end, so they are reported as a **deferred inflow of resources**, and amounts not expected to be collected go to an allowance.\n\nGrizzly County's $8,000,000 levy sorts this way:\n\n| Portion | Amount | General Fund treatment |\n|---|---:|---|\n| Collected during Year 1 | $7,300,000 | Revenue |\n| Expected within 60 days after year-end | $300,000 | Revenue |\n| Expected March to June, Year 2 | $250,000 | Deferred inflow of resources |\n| Not expected to be collected | $150,000 | Allowance for uncollectible taxes |\n\nSo Year 1 revenue is $7,300,000 + $300,000 = $7,600,000. The $250,000 becomes revenue in Year 2, when it is collected and available.\n\nThe government-wide statements have no availability test. There, Grizzly County reports all $7,850,000 of collectible taxes as Year 1 revenue, and the $250,000 difference is one of the items that reconcile the two views. See [Modified Accrual in Practice](/far/specialized-reporting/governmental-accounting#modified-accrual-in-practice).",
+      "followups": [
+        "How do the government-wide statements report this levy?",
+        "Why does a governmental fund need an availability test?",
+        "What if taxes for Year 2 were paid in December?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00779.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the basis.** The question asks about the General Fund, a governmental fund, so it uses modified accrual: property tax revenue must be measurable and available, meaning collected within the year or no more than 60 days after it.\n2. **Remove what will never be collected.** $8,000,000 - $150,000 = $7,850,000 of collectible taxes. The $150,000 goes to an allowance.\n3. **Apply the 60-day test.** Collected by December 31: $7,300,000. Expected within the first 60 days of Year 2: $300,000. Both are available.\n4. **Add the available amounts.** $7,300,000 + $300,000 = $7,600,000 of Year 1 revenue.\n5. **Defer the rest.** $7,850,000 - $7,600,000 = $250,000, the taxes expected between March and June, is a deferred inflow of resources at year-end.\n6. **Check the total.** $7,600,000 + $250,000 + $150,000 = $8,000,000, the full levy.\n\nThe answer is $7,600,000.\n\nOn the exam, check which statements the question names before you compute. The General Fund applies the 60-day test, and the government-wide statements do not, so the same facts give $7,850,000 there.",
+      "followups": [
+        "What if $400,000 were expected within the 60 days?",
+        "Where does the allowance for uncollectible taxes appear?",
+        "Why 60 days rather than a full year?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00779.mcq-explain-choices": 1,
+    "MCQ-FAR-00779.mcq-concept": 1,
+    "MCQ-FAR-00779.mcq-steps": 1
+  }
+}

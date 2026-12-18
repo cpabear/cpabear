@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00243",
+  "hash": "7dcd0a03fc00",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00243.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $33,600. Double-declining balance (DDB) applies twice the straight-line rate to the beginning book value, ignoring salvage value, and the first year is prorated for the months in service.\n\nThe DDB rate is 2 × 1/5 = 40%. The machine was in service for nine months of Year 1, April through December.\n\n**$21,600.** This is straight-line depreciation: ($120,000 - $12,000) / 5 = $21,600. Kodiak uses DDB, which charges more in the early years.\n\n**$28,800.** This takes a full year of DDB in Year 1: $120,000 × 40% = $48,000, leaving $72,000, and $72,000 × 40% = $28,800. The machine was in service for only nine months of Year 1, so Year 1 depreciation is $36,000, and Year 2 starts from a higher book value.\n\n**$30,240.** This subtracts salvage value before applying the rate. Year 1 becomes $108,000 × 40% × 9/12 = $32,400, and Year 2 becomes ($108,000 - $32,400) × 40% = $30,240. The declining balance rate applies to the full book value; salvage value only sets the floor the book value cannot go below.\n\n**$33,600.** This is the answer. Year 1: $120,000 × 40% × 9/12 = $36,000. Book value at January 1, Year 2: $120,000 - $36,000 = $84,000. Year 2: $84,000 × 40% = $33,600.\n\nBook value at the end of Year 2 is $84,000 - $33,600 = $50,400, well above the $12,000 salvage value, so the floor does not limit the charge yet.",
+      "followups": [
+        "When does the salvage value floor start to matter?",
+        "What is Year 3 depreciation under DDB?",
+        "Why does DDB ignore salvage value in each year's charge?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00243.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests **double-declining-balance (DDB)** depreciation with a partial first year.\n\nThe idea: DDB is an accelerated method. It applies a constant rate to a shrinking balance, so the charge falls each year. The rate is double the straight-line rate: 2 × 1 / useful life.\n\nThe rules from the chapter:\n\n- The rate applies to **beginning book value**, cost less accumulated depreciation, not to cost less salvage value. Salvage value is ignored in computing each year's charge, but the asset is never depreciated below it.\n- When an asset is placed in service during the year, the first year gets a full year's charge times the fraction of the year it was in service. Every later year applies the full rate to the book value at the start of that year.\n\nFor Kodiak's machine, the rate is 2 × 1/5 = 40%:\n\n| Year | Beginning book value | Computation | Depreciation |\n|---|---:|---|---:|\n| 1 (9 months) | $120,000 | $120,000 × 40% × 9/12 | $36,000 |\n| 2 | $84,000 | $84,000 × 40% | $33,600 |\n\nBook value at the end of Year 2 is $50,400, still well above the $12,000 salvage value, so no limit applies. Year 2 depreciation is $33,600. See [Comparing the Methods](/far/assets/property-plant-and-equipment#comparing-the-methods).",
+      "followups": [
+        "Why isn't Year 2 also prorated?",
+        "How does the salvage floor limit the final year's charge?",
+        "Do all methods depreciate the same total amount?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00243.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the DDB rate.** 2 × 1/5 = 40%.\n2. **Count the months in Year 1.** April 1 to December 31: 9 months.\n3. **Compute Year 1.** $120,000 × 40% × 9/12 = $36,000. Do not subtract salvage value.\n4. **Find book value at the start of Year 2.** $120,000 - $36,000 = $84,000.\n5. **Compute Year 2.** A full year at the full rate: $84,000 × 40% = $33,600.\n6. **Check the floor.** Ending book value is $84,000 - $33,600 = $50,400, above the $12,000 salvage value, so no limit applies.\n\nThe answer is $33,600.\n\nUnder DDB, prorate only the first year. After that, apply the full rate to whatever book value is left at the start of each year.",
+      "followups": [
+        "What if the machine were bought on October 1?",
+        "What would straight-line give for Year 1?",
+        "How much is accumulated depreciation at the end of Year 2?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00243.mcq-explain-choices": 1,
+    "MCQ-FAR-00243.mcq-concept": 1,
+    "MCQ-FAR-00243.mcq-steps": 1
+  }
+}

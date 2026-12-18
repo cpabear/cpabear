@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-REG-01141",
+  "hash": "757cdde1f428",
+  "answers": [
+    {
+      "id": "MCQ-REG-01141.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the 2026 loan for a new SUV assembled in Ohio. For 2025 through 2028, interest on a loan used to buy a new personal vehicle is deductible if the loan was incurred after 2024 and is secured by a first lien, and the vehicle's final assembly occurred in the United States.\n\n**2024 loan, new SUV, assembled in Ohio.** The vehicle qualifies, but the loan does not. Only debt incurred after 2024 counts, so interest on a loan taken out in 2024 stays nondeductible personal interest even though it is paid in 2026.\n\n**2026 loan, new SUV, assembled in Mexico.** The loan's timing is fine, but the vehicle's final assembly must occur in the United States. An SUV assembled in Mexico does not qualify.\n\n**2026 loan, used SUV, assembled in Ohio.** The vehicle must be new, with its original use beginning with the taxpayer. Used vehicles do not qualify, even when they were assembled in the United States.\n\n**2026 loan, new SUV, assembled in Ohio.** This is the answer. The loan was incurred after 2024 and is secured by a first lien, the SUV is new and under 14,000 pounds, its final assembly occurred in the United States, and it is used only for personal purposes. Its interest is deductible up to $10,000 a year, whether or not the owner itemizes, and the VIN must be on the return.\n\n| Loan | Incurred after 2024? | New? | Assembled in the U.S.? | Qualifies? |\n|---|---|---|---|---|\n| 2024, new, Ohio | No | Yes | Yes | No |\n| 2026, new, Mexico | Yes | Yes | No | No |\n| 2026, used, Ohio | Yes | No | Yes | No |\n| 2026, new, Ohio | Yes | Yes | Yes | Yes |",
+      "followups": [
+        "How is the deduction reduced at higher MAGI?",
+        "Would payments on a leased SUV qualify?",
+        "Does the deduction require itemizing?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01141.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests who can take the car loan interest deduction for 2025 through 2028. The idea: personal interest is normally not deductible, but for four years the law carves out interest on loans for new, American-assembled vehicles bought for personal use.\n\nThe rules:\n\n- Up to **$10,000** a year of interest on a loan used to buy a **new** vehicle for personal use is deductible.\n- The loan must be **incurred after 2024** and secured by a **first lien** on the vehicle.\n- The vehicle must be a car, minivan, van, SUV, pickup, or motorcycle under 14,000 pounds, with **final assembly in the United States**, and its original use must begin with the taxpayer.\n- Leases, used vehicles, and commercial vehicles do not qualify, and the VIN must be on the return.\n- The deduction is reduced by $200 for each $1,000 (or part of $1,000) of MAGI over $100,000 ($200,000 MFJ), and it is available with or without itemizing.\n\nApplied to the four loans: each is secured by a first lien on a personal SUV under 14,000 pounds. The 2024 loan fails the timing test, the SUV assembled in Mexico fails the assembly test, and the used SUV fails the original-use test. Only the 2026 loan for a new SUV assembled in Ohio passes every test, so only its interest is deductible. Interest on the other three is nondeductible personal interest.\n\nSee [Car Loan Interest (2025-2028)](/reg/taxation-of-individuals/adjustments-and-deductions#car-loan-interest-2025-2028).",
+      "followups": [
+        "What if the qualifying owner's MAGI were $105,500?",
+        "Does a home equity loan used to buy a car qualify?",
+        "Can a pickup used in a business qualify?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01141.mcq-explain-choices": 1,
+    "MCQ-REG-01141.mcq-concept": 1
+  }
+}

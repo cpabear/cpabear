@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01760",
+  "hash": "7f29f0a28007",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01760.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to give an opinion in relation to the statements as a whole. The schedule is not required by the accounting framework, and the firm is engaged to report on it, so AU-C 725 applies.\n\n**Give an opinion in relation to the statements as a whole.** This is the answer. The firm performs procedures in addition to the audit, such as reconciling the aging to the receivables records, at the materiality for the financial statements as a whole, and reports whether the schedule is fairly stated, in all material respects, in relation to the statements as a whole.\n\n**Apply limited procedures, with no opinion or assurance.** This treats the bank's requirement as making the schedule RSI. Only information that a designated accounting standard setter, such as the FASB or the GASB, requires to accompany the statements is RSI. A lender's requirement in a loan agreement does not count, however firm it is.\n\n**Read it for material inconsistency.** Reading and considering applies to other information that the auditor is not engaged to report on. Kodiak's engagement letter asks the firm to report on the schedule, so the firm gives an opinion on it.\n\n**Audit it as a separate element, at its own materiality.** This mistakes the engagement for an audit of the schedule standing alone. An \"in relation to\" opinion uses the materiality for the financial statements as a whole and does not call for procedures as extensive as a stand-alone opinion would.\n\n| Question | Answer for the aging schedule |\n|---|---|\n| Required by the accounting standard setter? | No, only by the bank |\n| Auditor engaged to report on it? | Yes |\n| Result | AU-C 725: \"in relation to\" opinion |\n\nKodiak's $2,400,000 of receivables does not affect the category.",
+      "followups": [
+        "What if the engagement letter didn't mention the schedule?",
+        "Would errors in the schedule change the opinion on the statements?",
+        "How does the firm report if the bank wants a separate report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01760.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to sort information that comes with audited statements into the chapter's three categories. In plain English: what the auditor must do depends on who requires the information and whether the auditor agreed to report on it, not on how important the information looks.\n\n**The rule.** Ask two questions in order. Is the information required by the accounting standard setter? If so, it is RSI: limited procedures (inquire, compare, obtain representations), no assurance, and for nonissuers an other-matter paragraph. If not, was the auditor engaged to report on it? If so, AU-C 725 applies: procedures in addition to the audit, such as reconciling to the records, and an opinion on whether it is fairly stated in relation to the financial statements as a whole, in an other-matter paragraph or a separate report. If not, and it appears in the annual report, it is other information to read and consider. None of the three affects the opinion on the financial statements.\n\n**Applied here.** Kodiak's aging schedule is required by its bank, not by GAAP, so the answer to the first question is no: a lender's requirement does not make information RSI. The engagement letter asks the firm to report on it, so the answer to the second question is yes. The firm applies AU-C 725 and gives an \"in relation to\" opinion.\n\nSee [Comparing the Three Categories](/aud/completing-the-audit-and-reporting/supplementary-information#comparing-the-three-categories).",
+      "followups": [
+        "What if the schedule appeared only in Kodiak's annual report?",
+        "What if the FASB required the aging schedule instead?",
+        "Can the firm report on the schedule in a separate report?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01760.mcq-explain-choices": 1,
+    "MCQ-AUD-01760.mcq-concept": 1
+  }
+}

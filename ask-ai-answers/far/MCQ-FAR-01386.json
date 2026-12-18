@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-FAR-01386",
+  "hash": "a9cd4e603f48",
+  "answers": [
+    {
+      "id": "MCQ-FAR-01386.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is the term requiring Bruin to open a reading center by June 30, Year 2, or return the advance. A promise is conditional only when it has both a barrier and a right of return or release, and only then is cash received ahead of time a refundable advance.\n\n**Open a reading center or return the advance.** This is the answer. Opening the center by a set date is a barrier Bruin must overcome, and the duty to return the money is a right of return. Until Bruin opens the center, none of the grant is revenue: the $40,000 is a liability, and the unpaid $60,000 is disclosed in the notes as a conditional promise.\n\n**Spend the whole grant on adult literacy in Year 2.** This limits how and when Bruin may use the money, which is a donor restriction. A restriction changes the class of net assets, not the timing of the revenue. The whole $100,000 would be revenue with donor restrictions when promised, and nothing would be a liability.\n\n**Pay the rest in two installments.** Payment dates in later years create an implied time restriction, not a condition. The promise is unconditional, so the $100,000 is revenue now; the $60,000 still to be paid is a receivable with donor restrictions until it is collected.\n\n**Board vote to hold the grant as a van reserve.** A board designation is an internal decision the board can reverse. It neither delays the revenue nor creates a restriction, so the grant stays in net assets without donor restrictions, perhaps labeled board-designated.\n\n| Term | What it is | The $40,000 received |\n|---|---|---|\n| Open the center or return the advance | Condition | Refundable advance, a liability |\n| Spend on literacy in Year 2 | Purpose and time restriction | Revenue with donor restrictions |\n| Installments in later years | Time restriction on the unpaid part | Revenue |\n| Board reserve | Designation | Revenue without donor restrictions |",
+      "followups": [
+        "What happens when Bruin opens the reading center?",
+        "How is the unpaid $60,000 disclosed?",
+        "Can a promise be both conditional and restricted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-FAR-01386.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the difference between a conditional promise and a restricted one, which decides whether cash received is revenue or a liability.\n\nThe idea: a donor who says \"I will pay only if you achieve this, and you must give the money back if you do not\" has not yet committed. Until the NFP achieves it, the money is not really the NFP's. A donor who says \"use this for literacy\" has committed and only limits how the money is used.\n\nThe rule (ASC 958-605-25): a promise is conditional when it contains both\n\n- a **barrier** the NFP must overcome, such as opening a center or earning accreditation by a set date, and\n- a **right of return** of assets transferred, or a **right of release** from the promise.\n\nNothing is revenue until the barrier is overcome. Cash received before then is a **refundable advance**, a liability, and the unpaid part is disclosed, not recorded. Restrictions and board designations affect only the class of net assets.\n\nApplied to Bruin: only the reading center term has both parts, so only it makes the $40,000 a refundable advance:\n\n```journal\nDr. Cash[a] 40,000\n    Cr. Refundable advance[l] 40,000\n```\n\nThis mirrors Grizzly's grant from Kodiak Foundation, where accreditation by a set date plus a duty to return the advance made the $60,000 received a refundable advance.\n\nSee [4. Conditional Grant Received in Advance](/far/specialized-reporting/nfp-statement-of-financial-position#4-conditional-grant-received-in-advance).",
+      "followups": [
+        "What if the barrier came with no right of return?",
+        "How does the advance change once the center opens?",
+        "Where does Bruin disclose the unpaid $60,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-01386.mcq-explain-choices": 1,
+    "MCQ-FAR-01386.mcq-concept": 1,
+    "MCQ-FAR-01386.mcq-remember": 1
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-BAR-01408",
+  "hash": "a2b7ebfe708b",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01408.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is Reduce. Bear keeps the warehouse and the exposure but acts inside the company to lower the likelihood and impact of theft, which is the reduce response in COSO's ERM framework.\n\n**Accept.** Accepting means taking no action because the risk is already within appetite. Bear's assessment found the exposure was above its tolerance, and Bear acted, so it did not accept the risk as it stood.\n\n**Reduce.** This is the answer. Cameras and badge access make theft less likely, and monthly cycle counts help Bear find losses sooner, which limits their size. Acting to lower a risk's likelihood or impact is reducing it, like Polar's stronger controls over cash disbursements in the chapter.\n\n**Avoid.** Avoiding means exiting the activity that creates the risk. Bear would have to close the warehouse and stop holding inventory there. It kept the warehouse, so the exposure still exists.\n\n**Share.** Sharing transfers part of the risk to another party through insurance, hedging, or outsourcing, in exchange for a premium or fee. Bear left its insurance coverage unchanged and brought in no counterparty, so it still bears the risk itself.\n\nAfter the response, the theft risk that remains is residual risk. Bear compares it with its tolerance to decide whether the new controls are enough or whether it should also share part of the risk, for example by adding insurance coverage.",
+      "followups": [
+        "What is the difference between reduce and share?",
+        "When would pursue be the right response?",
+        "How is residual risk compared with tolerance?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01408.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the five risk responses in COSO's ERM framework and how to tell them apart.\n\nThe idea: once a risk is assessed and prioritized, management decides what to do about it. Each response changes the exposure in a different way: leaving it alone, exiting it, taking on more, shrinking it, or passing part of it to someone else.\n\nThe rule, COSO's five responses:\n\n| Response | What it does |\n|---|---|\n| Accept | Take no action, because the risk is within appetite |\n| Avoid | Exit the activity that creates the risk |\n| Pursue | Accept more risk to achieve better performance |\n| Reduce | Act to lower the likelihood or impact |\n| Share | Transfer part of the risk to another party |\n\nA quick test is to ask two questions. Does the entity keep the activity? If not, it avoided the risk. If it does, does someone else now bear part of the loss? If so, it shared the risk; if the entity acted on its own to make the loss less likely or smaller, it reduced it.\n\nApplied to Bear: it keeps the warehouse, so it did not avoid the risk. Its insurance is unchanged, so no one new bears the loss. Cameras, access limits, and cycle counts lower the likelihood and size of theft losses, so the response is reduce. Because the exposure had exceeded tolerance, accepting it as it stood was not an option.\n\nThe chapter's [Risk Responses](/bar/business-analysis-prospective/risk-management#risk-responses) section gives an example of each response.",
+      "followups": [
+        "Is buying a hedge sharing or reducing?",
+        "Why might Bear combine reducing with sharing?",
+        "What is the residual risk after Bear's response?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01408.mcq-explain-choices": 1,
+    "MCQ-BAR-01408.mcq-concept": 1
+  }
+}

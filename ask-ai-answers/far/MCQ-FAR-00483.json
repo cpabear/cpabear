@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00483",
+  "hash": "18d44efb0156",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00483.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $200,000. A partner's capital account rises with contributions, measured at fair value, and with the partner's share of net income, and it falls with drawings.\n\n**$192,000.** This records the equipment at Polar's $22,000 cost: $150,000 + $22,000 + $45,000 - $25,000 = $192,000. The partnership records a contributed asset at its fair value on the date of contribution, $30,000, so Polar's capital rises by $30,000. What Polar paid for the equipment does not matter on the partnership's books.\n\n**$200,000.** This is the answer: $150,000 + $30,000 + $45,000 - $25,000 = $200,000. Beginning capital, plus the contribution at fair value, plus the share of net income, less drawings.\n\n**$220,000.** This adds the $20,000 salary allowance on top of the $45,000 share of net income. A salary allowance is a step in dividing net income, not a separate amount, so it is already inside the $45,000.\n\n**$225,000.** This leaves out the drawings: $150,000 + $30,000 + $45,000 = $225,000. The $25,000 withdrawal is debited to Polar's drawing account, which is closed to Polar's capital account at year-end and reduces it.\n\nThe $12,000 of personal income tax is there to distract. A partnership is not a separate taxable entity: its income passes through to the partners, who pay the tax on their own returns, so Polar's tax never touches Kodiak's books or Polar's capital account.",
+      "followups": [
+        "What if Kodiak had paid Polar's tax for it?",
+        "How is the drawing account closed at year-end?",
+        "Why is the equipment recorded at fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00483.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a partner's capital account changes over a year. A partnership has no common stock or retained earnings. Each partner's stake is one capital account, and everything that changes the stake flows through it:\n\n$$\\text{Ending capital} = \\text{Beginning capital} + \\text{Contributions} + \\text{Share of income} - \\text{Drawings} - \\text{Share of losses}$$\n\nThree rules set the amounts:\n\n- **Contributions at fair value.** An asset a partner contributes is recorded at its fair value on the date of contribution. Polar's equipment adds $30,000, not its $22,000 cost.\n- **Share of income, as allocated.** Salary allowances and interest on capital are steps in dividing net income, not extra amounts. Polar's $45,000 share already includes the $20,000 salary allowance.\n- **Drawings reduce capital.** Withdrawals go to a drawing account during the year, which is closed to capital at year-end.\n\nIncome tax is not in the formula at all. Partnerships are not separate taxable entities: income passes through to the partners, who report it on their own returns. The $12,000 is Polar's personal tax and stays off the partnership's books.\n\n| Item | Polar's capital |\n|---|---:|\n| Beginning balance | $150,000 |\n| Equipment, at fair value | 30,000 |\n| Share of net income | 45,000 |\n| Drawings | (25,000) |\n| Ending balance | $200,000 |\n\nThat is why the answer is $200,000. See [Capital Accounts and Taxation](/far/equity/partnerships#capital-accounts-and-taxation).",
+      "followups": [
+        "Why don't partnership statements show income tax expense?",
+        "How does a loan from Polar differ from a contribution?",
+        "What if Polar's share were a $10,000 loss instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00483.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with beginning capital.** $150,000 at January 1, Year 2.\n2. **Add the contribution at fair value.** The equipment goes on the partnership's books at its $30,000 fair value, so Polar's capital rises by $30,000. Its $22,000 cost to Polar is not used.\n3. **Add the share of net income.** $45,000. The $20,000 salary allowance is part of that share, so do not add it again.\n4. **Subtract drawings.** The $25,000 cash withdrawal is closed to capital at year-end.\n5. **Leave out the income tax.** The $12,000 is Polar's personal tax on its share. The partnership pays no income tax and records none.\n6. **Compute ending capital.** $150,000 + $30,000 + $45,000 - $25,000 = $200,000.\n\nOn the exam, sort each fact in a capital account question into the formula's lines (contributions, share of income or loss, drawings) and set aside anything that fits none of them.",
+      "followups": [
+        "What if Kodiak assumed a note on the equipment?",
+        "Does a salary allowance reduce Kodiak's net income?",
+        "What entry closes Polar's drawing account?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00483.mcq-explain-choices": 1,
+    "MCQ-FAR-00483.mcq-concept": 1,
+    "MCQ-FAR-00483.mcq-steps": 1
+  }
+}

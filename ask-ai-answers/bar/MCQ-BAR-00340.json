@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00340",
+  "hash": "64c06531b825",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00340.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $520,000. Polar pays 7.5% on the loan, receives 1.5% under the cap, and paid a $40,000 premium: $600,000 - $120,000 + $40,000 = $520,000, or 6.5% of $8,000,000.\n\n**$480,000.** This nets the cap payment against the loan interest, $600,000 - $120,000, but leaves out the $40,000 premium. The premium is part of what the protection cost Polar.\n\n**$520,000.** This is the answer. Loan interest: (6% + 1.5%) × $8,000,000 = $600,000. Cap payment received: (6% - 4.5%) × $8,000,000 = $120,000. Net: $600,000 - $120,000 + $40,000 = $520,000.\n\n**$640,000.** This adds the premium, $600,000 + $40,000, but leaves out what Polar receives. SOFR ended 1.5 percentage points above the 4.5% cap rate, so the cap pays Polar $120,000.\n\n**$760,000.** This treats the cap payment as a cost: $600,000 + $120,000 + $40,000. Polar bought the cap, so when SOFR rises above 4.5%, the seller pays Polar the difference.\n\nThe 4% SOFR on the day Polar bought the cap is there to distract. Only SOFR for the year, 6%, sets the loan rate and the cap payment.",
+      "followups": [
+        "What would Polar pay if SOFR fell to 3%?",
+        "Why doesn't the 4% SOFR at purchase matter?",
+        "How does a cap differ from a swap?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00340.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how an interest rate cap limits a borrower's cost. A cap is an option on a rate. The borrower pays a premium, and for each period in which the reference rate is above the cap rate, the seller pays the borrower the difference times the notional amount. The borrower keeps the benefit if rates fall, and its cost has a ceiling if they rise. That flexibility is what the premium buys; a swap would fix the rate and give up the benefit of falling rates.\n\nThe rule: add every rate the borrower pays, including the premium, and subtract every rate it receives.\n\n| Item | Rate | Amount |\n|---|---:|---:|\n| Loan interest (6% + 1.5%) | 7.5% | $600,000 |\n| Received under the cap (6% - 4.5%) | (1.5%) | (120,000) |\n| Premium ($40,000 ÷ $8,000,000) | 0.5% | 40,000 |\n| Net cost | 6.5% | $520,000 |\n\nWith SOFR above the cap rate, Polar's cost sits at its ceiling: cap rate 4.5% + spread 1.5% + premium 0.5% = 6.5%. However high SOFR goes, Polar pays no more. Had SOFR fallen to 3% instead, the cap would pay nothing and Polar would pay 3% + 1.5% + 0.5% = 5%. See [Interest Rate Caps and Collars](/bar/business-analysis-prospective/risk-management#interest-rate-caps-and-collars).",
+      "followups": [
+        "How would a collar change Polar's cost?",
+        "Who pays when SOFR is below the cap rate?",
+        "Why does a cap cost a premium when a swap doesn't?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00340.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the loan interest.** SOFR 6% + 1.5% = 7.5%; 7.5% × $8,000,000 = $600,000.\n2. **Check whether the cap pays.** SOFR of 6% is above the 4.5% cap rate, so the cap pays the difference: 6% - 4.5% = 1.5%.\n3. **Compute the cap payment.** 1.5% × $8,000,000 = $120,000, received by Polar.\n4. **Add the premium.** $40,000, paid by Polar for the protection.\n5. **Net it all.** $600,000 - $120,000 + $40,000 = $520,000, or 6.5% of $8,000,000.\n\nThe answer is $520,000.\n\nOn the exam, ask who bought the option. The buyer pays the premium and receives the payout. The SOFR on the day the cap was bought plays no part.",
+      "followups": [
+        "What if SOFR had been exactly 4.5%?",
+        "How is the premium expressed as a rate?",
+        "What is an interest rate floor?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00340.mcq-explain-choices": 1,
+    "MCQ-BAR-00340.mcq-concept": 1,
+    "MCQ-BAR-00340.mcq-steps": 1
+  }
+}

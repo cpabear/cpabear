@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-ISC-00917",
+  "hash": "022c9b288bd3",
+  "answers": [
+    {
+      "id": "MCQ-ISC-00917.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 26; 1. In the single table, Polar's address is stored on every one of its rows, and Polar has 26 rows, one per line. In third normal form, the address is a fact about the customer, stored once in Customers.\n\n**8; 1.** This counts Polar's orders instead of its rows. The single table has one row for each product on each order, so the address sits on all 26 lines, not on 8 order headers. The second number is right.\n\n**26; 1.** This is the answer. Changing the address in the old table means editing 26 rows, and missing any one leaves an update anomaly: two addresses for one customer. After normalizing to third normal form, the address lives in Polar's single row in Customers.\n\n**26; 8.** The first number is right, but the second stops at second normal form. Removing the partial dependencies puts the customer's fields in an Orders table keyed by the order, so they would still repeat on Polar's 8 orders. Third normal form removes that transitive dependency (order to customer ID to address) by moving the address to Customers.\n\n**26; 26.** This treats one row per line as the finished design. That table is only in first normal form: every field holds one value, but every customer fact still repeats on every line.\n\n| Design | Where the address sits | Rows to change |\n|---|---|---:|\n| Single table (1NF) | Every line | 26 |\n| Second normal form | Every order | 8 |\n| Third normal form | Customers | 1 |\n\nThe $41,600 of sales has no effect on the count.",
+      "followups": [
+        "What insert anomaly does Panda's single table have?",
+        "What delete anomaly could Panda's single table cause?",
+        "Why does second normal form leave the address on Orders?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00917.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the update anomaly, the first of the three problems that come from storing one fact in several places, and how normalization cures it.\n\nIn plain English: if the same fact is written down many times, every copy must change when the fact changes. Miss one, and the data gives two answers to one question. That is an **update anomaly**. Its companions are the **insert anomaly** (a fact cannot be recorded until an unrelated fact exists) and the **delete anomaly** (removing one fact destroys another).\n\nThe rule behind the cure: normalization organizes fields into tables so that each fact is stored in exactly one place. A customer's address depends on the customer alone, so in third normal form it belongs in a Customers table keyed by the customer's ID, and orders carry the customer ID as a foreign key.\n\nApplied to Panda: the single table repeats Polar's address on each of its 26 order lines, so the move takes 26 edits, with the risk of missing some, just as Bear Co.'s old spreadsheet ended up with two credit limits for Polar Inc. After normalizing, the address is one field in one row of Customers, and one change reaches every order.\n\nSee [Anomalies: Why Normalize](/isc/data-management/normalization-and-database-review#anomalies-why-normalize) and [Third Normal Form](/isc/data-management/normalization-and-database-review#third-normal-form).",
+      "followups": [
+        "Could a new customer be added to Panda's single table?",
+        "How do foreign keys avoid repeating the customer's details?",
+        "Is a customer ID repeated on each order redundant too?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-ISC-00917.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find what the single table repeats.** One row per product per order, with the address on every row, so Polar's address appears once per line.\n2. **Count Polar's rows in the single table.** 26 lines, so 26 rows to change. The 8 orders do not matter here, because an order is not a row in this table.\n3. **Find where the address lives in third normal form.** The address depends on the customer alone. Second normal form would leave it on Orders (8 rows); third normal form moves it to Customers, keyed by customer ID.\n4. **Count rows in the normalized design.** Polar has one row in Customers: 1 row to change.\n5. **Set aside the sales figure.** The $41,600 does not affect the count.\n\nThe answer is 26; 1. Exam habit: before counting rows, ask what one row of each table represents.",
+      "followups": [
+        "How many rows would change in second normal form?",
+        "What if Panda's table had one row per order?",
+        "Does normalization reduce the total number of rows?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-ISC-00917.mcq-explain-choices": 1,
+    "MCQ-ISC-00917.mcq-concept": 1,
+    "MCQ-ISC-00917.mcq-steps": 1
+  }
+}

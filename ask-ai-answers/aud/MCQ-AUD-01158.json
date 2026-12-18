@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-01158",
+  "hash": "716ba9017ccb",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01158.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to state that the CPA is not independent, without giving reasons. An accountant who is not independent may still perform a compilation, but the report must include a statement such as \"We are not independent with respect to Kodiak Corp.\" Describing the reasons is optional.\n\n**Decline the engagement, because the CPA is not independent.** Independence is required for a review, not a compilation. A CPA who is not independent may compile statements if the report discloses the lack of independence.\n\n**State that the CPA is not independent, without giving reasons.** This is the answer. The statement that the CPA is not independent is required; the explanation is not.\n\n**State that the CPA is not independent because of the spouse's stock.** The CPA need not give reasons, but a CPA who chooses to give any must describe all of them. This statement gives one reason and leaves out the loan from Kodiak.\n\n**Omit any mention of independence, since a compilation does not require it.** A compilation does not require independence, but it does require the report to disclose a lack of independence.\n\nThe bank's receipt of the statements does not change the rule. A review, which requires independence, would not be possible for this CPA.",
+      "followups": [
+        "What if the CPA wanted to explain both reasons?",
+        "Could this CPA prepare Kodiak's statements instead?",
+        "Why can't this CPA perform a review?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-01158.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests how a compilation handles a lack of independence. Independence sits at a different place on each rung of the SSARS ladder:\n\n| Engagement | Independence required? | If the accountant is not independent |\n|---|---|---|\n| Preparation | No | Nothing is disclosed; there is no report |\n| Compilation | No | The report states it |\n| Review | Yes | The accountant cannot perform the review |\n\nFor a compilation, the rule has two parts. The report must state that the accountant is not independent, for example \"We are not independent with respect to Kodiak Corp.\" The accountant may, but need not, explain why. If the accountant chooses to give reasons, all of the reasons must be described, so a reader does not get a partial picture.\n\nKodiak's CPA is not independent for two reasons: the spouse owns 10% of Kodiak's stock, and the CPA has a loan from Kodiak. The CPA can still compile the statements. The simplest report that complies states that the CPA is not independent, without giving reasons. Naming only the spouse's stock would describe one reason of two, which is not allowed. See [Independence in a Compilation](/aud/attestation-and-review-engagements/accounting-and-review-services#independence-in-a-compilation).",
+      "followups": [
+        "What wording does the independence statement use?",
+        "Would the spouse's stock alone impair independence?",
+        "What else must a compilation report include?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01158.mcq-explain-choices": 1,
+    "MCQ-AUD-01158.mcq-concept": 1,
+    "MCQ-AUD-01158.mcq-remember": 1
+  }
+}

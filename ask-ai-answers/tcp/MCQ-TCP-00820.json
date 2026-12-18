@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00820",
+  "hash": "b0103f2291ea",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00820.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $25,000; $13,000. An ISO's bargain element is never taxed for regular tax, so the regular basis is the exercise price, but it was added to AMTI at exercise, so the AMT basis is the stock's value at exercise.\n\n**$13,000; $13,000.** This uses the $64 value at exercise as the basis for both taxes. That is the basis rule for a nonqualified option, where the bargain element is taxed as wages at exercise. Blake's ISO exercise produced no regular income, so the regular basis stays at the $40 exercise price.\n\n**$13,000; $25,000.** This swaps the two bases: the $64 value for regular tax and the $40 price for AMT. It is the other way around, because the AMT is the tax that already counted the $12,000 bargain element in 2024.\n\n**$25,000; $13,000.** This is the answer. For regular tax, ($90 - $40) × 500 = $25,000, all long-term capital gain because Blake held the shares more than 2 years after the grant and more than 1 year after the exercise. For AMT, ($90 - $64) × 500 = $13,000.\n\n**$25,000; $25,000.** This uses the exercise price as the AMT basis too, as if the 2024 adjustment never happened. The $12,000 added to AMTI in 2024 raised the AMT basis, so counting it again in 2026 would tax it twice for AMT.\n\n| | Regular tax | AMT |\n|---|---|---|\n| Amount realized | $45,000 | $45,000 |\n| Basis | $20,000 | $32,000 |\n| Gain | $25,000 | $13,000 |\n\nThe $12,000 difference is a negative AMT adjustment in 2026, which reverses the positive adjustment from 2024.",
+      "followups": [
+        "What if Blake had sold the shares in 2025 instead?",
+        "Does the negative adjustment free up minimum tax credit?",
+        "How would a nonqualified option change both gains?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00820.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how an ISO is taxed at sale when the shares were held long enough, and why the two taxes see different gains.\n\nThe idea: an ISO gets no regular tax at grant or exercise, so for regular tax the employee's only investment in the shares is the price paid. The AMT is different. It counts the bargain element as income in the year of exercise, so for AMT the employee has already been taxed on that amount and has a higher basis.\n\nThe rule: a sale more than 2 years after the grant and more than 1 year after the exercise is a qualifying disposition. The whole gain over the exercise price is long-term capital gain for regular tax. For AMT, basis includes the bargain element, so the AMT gain is smaller, and the difference is a negative adjustment in the year of sale.\n\nApplied to Blake: the grant was May 1, 2023, the exercise June 1, 2024, and the sale August 1, 2026, so both holding periods are met. The regular gain is $45,000 - $20,000 = $25,000. The 2024 bargain element was ($64 - $40) × 500 = $12,000, so the AMT basis is $32,000 and the AMT gain is $13,000. The $12,000 negative adjustment in 2026 offsets the positive one from 2024.\n\nThe chapter's table and example in [Incentive Stock Options (ISOs)](/tcp/individual-compliance-and-tax-planning#incentive-stock-options-isos) follow an ISO through each event.",
+      "followups": [
+        "What happens to the AMT if the sale is disqualifying?",
+        "Why is the ISO bargain element a deferral item?",
+        "When is the bargain element ordinary income instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00820.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Check the holding periods.** Grant May 1, 2023, exercise June 1, 2024, sale August 1, 2026: more than 2 years after the grant and more than 1 year after the exercise, so the sale is qualifying.\n2. **Find the amount realized.** 500 × $90 = $45,000.\n3. **Find the regular basis.** No income at grant or exercise, so basis is the price paid: 500 × $40 = $20,000.\n4. **Compute the regular gain.** $45,000 - $20,000 = $25,000 of long-term capital gain.\n5. **Find the AMT basis.** The bargain element, ($64 - $40) × 500 = $12,000, was added to AMTI in 2024, so the AMT basis is $20,000 + $12,000 = $32,000.\n6. **Compute the AMT gain.** $45,000 - $32,000 = $13,000, a $12,000 negative adjustment for 2026.\n\nThe answer is $25,000; $13,000. On the exam, keep two basis columns for ISO stock, one for each tax, from the year of exercise on.",
+      "followups": [
+        "What if Blake sold for less than $64 per share?",
+        "How is the AMT basis tracked across years?",
+        "Would the result differ if the sale were in 2025?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00820.mcq-explain-choices": 1,
+    "MCQ-TCP-00820.mcq-concept": 1,
+    "MCQ-TCP-00820.mcq-steps": 1
+  }
+}

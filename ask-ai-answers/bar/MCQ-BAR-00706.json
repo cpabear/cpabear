@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00706",
+  "hash": "88bc0ec660e9",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00706.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"A note payable at amortized cost whose interest is indexed to gold prices.\" It is the only one that meets all three conditions for bifurcation.\n\n**A note payable whose interest rises and falls with Bear's own annual sales.** The sales feature is not an ordinary interest rate feature, but it fails the third condition. A separate contract based on one party's own sales would fall within a scope exception from ASC 815, so it would not be a derivative on its own, and nothing is separated.\n\n**A note payable whose interest resets each quarter to SOFR plus 2%.** This fails the first condition. A variable interest rate on a debt host is an ordinary interest feature, clearly and closely related to the host.\n\n**A bond investment indexed to the S&P 500, carried under the fair value option.** Equity-indexed interest is not clearly and closely related to a debt host, so the first condition is met. But the whole bond is already remeasured at fair value through earnings, so the second condition fails: the feature's changes in value already reach earnings, and there is nothing to separate.\n\n**A note payable at amortized cost whose interest is indexed to gold prices.** This is the answer. Commodity-indexed interest is not clearly and closely related to a debt host, the note is carried at amortized cost rather than at fair value through earnings, and a freestanding contract paying on gold prices would be a derivative. Bear separates the feature and carries it at fair value, with the host note at amortized cost.\n\nEach wrong choice fails a different condition, which is how the exam checks whether you know all three.",
+      "followups": [
+        "How is the host note measured after bifurcation?",
+        "Could Bear elect fair value for the whole gold-indexed note?",
+        "Why is SOFR interest clearly and closely related to debt?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00706.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an embedded derivative must be bifurcated: separated from its host contract and carried at fair value as if it were a freestanding derivative.\n\nThe idea: some notes and bonds carry a feature whose cash flows behave like a derivative. Left inside a note carried at amortized cost, the feature's swings in value would never show. Bifurcation pulls it out and puts it at fair value. But it is required only if all three conditions are met:\n\n1. The feature is **not clearly and closely related** to the host. Equity- or commodity-indexed interest on a debt host is not; an ordinary interest rate feature usually is.\n2. The hybrid is **not already remeasured at fair value through earnings**.\n3. A separate instrument with the same terms **would be a derivative**, which brings in the scope exceptions.\n\nThe chapter's decision tree stops at the first condition that fails:\n\n| Contract | Condition 1 | Condition 2 | Condition 3 | Bifurcate? |\n|---|---|---|---|---|\n| Note tied to Bear's own sales | Met | Met | Fails: scope exception | No |\n| Note at SOFR plus 2% | Fails | Not reached | Not reached | No |\n| S&P 500 bond under the fair value option | Met | Fails | Not reached | No |\n| Gold-indexed note at amortized cost | Met | Met | Met | Yes |\n\nOnly the gold-indexed note gets through all three, so Bear separates the gold feature and carries it at fair value, with changes in earnings. See [Freestanding and Embedded Derivatives](/bar/technical-accounting-combinations-and-reporting/derivatives-and-hedge-accounting#freestanding-and-embedded-derivatives).",
+      "followups": [
+        "How is the hybrid's price split between host and derivative?",
+        "What makes interest \"clearly and closely related\" to a debt host?",
+        "Can an entity avoid bifurcation by electing fair value?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00706.mcq-explain-choices": 1,
+    "MCQ-BAR-00706.mcq-concept": 1,
+    "MCQ-BAR-00706.mcq-remember": 1
+  }
+}

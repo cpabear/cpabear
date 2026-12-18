@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-BAR-00826",
+  "hash": "d7c012f07b58",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00826.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is \"Overfunded by $1,900,000.\" The funded status changes by the change in net assets less the change in accumulated plan benefits. Net assets rose $2,000,000 and accumulated plan benefits rose $1,100,000, so the $1,000,000 surplus grew by $900,000, to $1,900,000.\n\n**Underfunded by $500,000.** This leaves benefits paid out of the change in accumulated plan benefits: $1,500,000 + $1,700,000 + $300,000 = $3,500,000, and $1,000,000 + $2,000,000 - $3,500,000 = -$500,000. Paying benefits settles part of the obligation, so it reduces accumulated plan benefits as well as net assets.\n\n**Overfunded by $1,600,000.** This also deducts the $300,000 plan amendment from net assets, making their increase $1,700,000: $1,000,000 + $1,700,000 - $1,100,000 = $1,600,000. An amendment changes the benefits owed; it uses none of the plan's assets.\n\n**Overfunded by $1,900,000.** This is the answer. Net assets: $2,000,000 + $2,600,000 - $2,400,000 - $200,000 = $2,000,000 increase. Accumulated plan benefits: $1,500,000 + $1,700,000 + $300,000 - $2,400,000 = $1,100,000 increase. Funded status: $1,000,000 + $2,000,000 - $1,100,000 = $1,900,000 overfunded.\n\n**Overfunded by $3,000,000.** This adds the increase in net assets but ignores the increase in accumulated plan benefits: $1,000,000 + $2,000,000. The obligation changed during the year too.",
+      "followups": [
+        "Why don't benefits paid change the funded status?",
+        "Which statements show the two changes for the year?",
+        "What would a higher discount rate do here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00826.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the funded status of a defined benefit plan and which items move it.\n\nThe idea: the funded status is net assets available for benefits minus the actuarial present value of accumulated plan benefits, at the same date. Each side has its own statement of changes, so the change in the funded status is the change in net assets less the change in the obligation.\n\n| Item | Net assets | Accumulated plan benefits | Funded status |\n|---|---:|---:|---:|\n| Employer contributions | +2,000,000 | | +2,000,000 |\n| Investment income | +2,600,000 | | +2,600,000 |\n| Administrative expenses | -200,000 | | -200,000 |\n| Benefits accumulated | | +1,500,000 | -1,500,000 |\n| Interest | | +1,700,000 | -1,700,000 |\n| Plan amendment | | +300,000 | -300,000 |\n| Benefits paid | -2,400,000 | -2,400,000 | 0 |\n| Change for Year 3 | +2,000,000 | +1,100,000 | +900,000 |\n\nBenefits paid are the item to notice: they reduce both sides by the same $2,400,000, so they leave the funded status unchanged. The plan amendment is the reverse case: it touches only the obligation.\n\nThe plan began Year 3 overfunded by $1,000,000 and ends it overfunded by $1,000,000 + $900,000 = $1,900,000. See [Accumulated Plan Benefits (Defined Benefit Plans Only)](/bar/technical-accounting-combinations-and-reporting/employee-benefit-plans#accumulated-plan-benefits-defined-benefit-plans-only).",
+      "followups": [
+        "What would make the plan underfunded at year-end?",
+        "How do changes in actuarial assumptions affect the funded status?",
+        "Does a defined contribution plan have a funded status?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00826.mcq-explain-choices": 1,
+    "MCQ-BAR-00826.mcq-concept": 1,
+    "MCQ-BAR-00826.mcq-remember": 1
+  }
+}

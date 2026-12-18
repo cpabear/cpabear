@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01643",
+  "hash": "1a6a888476fc",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01643.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to evaluate whether management's failure is a deficiency in internal control. When management has not addressed estimation uncertainty, AU-C 540 adds this step to asking management to do more and developing the auditor's own estimate or range.\n\n**Evaluate whether the failure is a control deficiency.** This is the answer. A company that books whatever its model produces, without asking how different the outcome could be or disclosing the uncertainty, may have a weakness in its process for making estimates. The auditor evaluates whether that is a deficiency in internal control and, if it is, communicates it as AU-C 265 requires.\n\n**Withdraw from the engagement.** Management's refusal does not end the audit. The standard tells the auditor what to do next: develop its own point estimate or range and use it to evaluate the reserve. Withdrawal is not one of the steps.\n\n**Qualify the opinion for a scope limitation.** A scope limitation means the auditor cannot obtain sufficient appropriate evidence. Here the auditor has developed its own range, so its evidence is not limited. Any effect on the opinion would come from a misstatement the range reveals, if that misstatement is material.\n\n**Propose adjusting the reserve to the midpoint.** The midpoint has no special status. If Kodiak's amount lies inside the auditor's range, it is reasonable; if it lies outside, the misstatement runs to the nearest end of the range.\n\nThe three steps, in order: ask management to address the uncertainty and evaluate its response; develop the auditor's own point estimate or range to the extent the response falls short; and evaluate whether there is a deficiency in internal control.",
+      "followups": [
+        "What can management do to address estimation uncertainty?",
+        "How is the misstatement measured if the auditor uses a point estimate?",
+        "Is a missing disclosure of uncertainty itself a misstatement?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01643.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests what the auditor does when management has not dealt with the uncertainty in its own estimate.\n\nThe idea: management is expected to understand how uncertain each estimate is and to respond in two ways, by choosing a point estimate that suits the range of possible outcomes and by disclosing the uncertainty when the framework calls for it. Booking a single model output, with no look at other outcomes and no disclosure, does neither.\n\nThe rule in AU-C 540 has three steps:\n\n1. **Ask management to do more**: perform further procedures to understand the uncertainty, reconsider its point estimate, or consider more disclosure, and then evaluate the response.\n2. **Develop the auditor's own point estimate or range**, where it can, to the extent the response still does not address the uncertainty.\n3. **Evaluate whether management's failure is a deficiency in internal control** and, if so, communicate it as AU-C 265 requires.\n\nKodiak's auditor asked, management declined, and the auditor built its own range. The first two steps are done, so the step left is the third: evaluating the possible deficiency. The range then measures any misstatement, which runs to the nearest end if Kodiak's amount falls outside it. That inventory is Kodiak's largest asset raises the stakes but does not change the steps.\n\nSee [When Management Has Not Addressed Estimation Uncertainty](/aud/auditing-specific-accounts-and-transactions/auditing-accounting-estimates#when-management-has-not-addressed-estimation-uncertainty).",
+      "followups": [
+        "What if the evidence supported an auditor's point estimate instead?",
+        "Why does the auditor ask management before building a range?",
+        "How would the missing disclosure affect the auditor's conclusion?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01643.mcq-explain-choices": 2,
+    "MCQ-AUD-01643.mcq-concept": 2
+  }
+}

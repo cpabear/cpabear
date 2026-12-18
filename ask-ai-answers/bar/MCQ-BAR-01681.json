@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01681",
+  "hash": "c8d6151ca228",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01681.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $9,300,000. The reconciliation starts with total fund balances and adds or subtracts what the current financial resources focus leaves out of the funds.\n\n**$8,100,000.** This reverses the signs on the pension deferrals: it subtracts the $1,500,000 of deferred outflows and adds the $900,000 of deferred inflows. Deferred outflows work like assets and increase net position, while deferred inflows work like liabilities and decrease it. Reversing both moves the answer by $1,200,000.\n\n**$8,700,000.** This leaves out the pension deferrals entirely. The funds do not report them, because they go with the net pension liability, so both are reconciling items. Their net effect is $1,500,000 - $900,000 = $600,000 added.\n\n**$9,300,000.** This is the answer: $8,000,000 + $32,000,000 of net capital assets + $1,500,000 - $25,000,000 - $6,000,000 - $300,000 - $900,000.\n\n**$9,600,000.** This leaves out the $300,000 of accrued interest. Interest on long-term debt is not recorded in the funds until it is due, May 1, Year 3, but the government-wide statements accrue it, so it is subtracted.\n\n| Reconciling item | Amount |\n|---|--:|\n| Total fund balances | $8,000,000 |\n| Capital assets, net ($50,000,000 - $18,000,000) | 32,000,000 |\n| Bonds payable | (25,000,000) |\n| Accrued interest | (300,000) |\n| Net pension liability | (6,000,000) |\n| Pension deferred outflows | 1,500,000 |\n| Pension deferred inflows | (900,000) |\n| Net position | $9,300,000 |",
+      "followups": [
+        "Why is unavailable revenue added in this reconciliation?",
+        "How is the internal service fund's net position treated?",
+        "Which compensated absences are reconciling items?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01681.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the reconciliation of total governmental fund balances to the net position of governmental activities.\n\nThe idea: the funds and the government-wide statements measure different things. The funds report only current financial resources; the government-wide statements report all economic resources on the full accrual basis. The reconciliation adds back what the funds leave out and subtracts the obligations they do not record.\n\nThe rule, from the chapter's list of reconciling items:\n\n- **Add** capital assets, net of accumulated depreciation.\n- **Subtract** long-term liabilities: bonds, notes, compensated absences, the net pension liability.\n- **Add** deferred outflows and **subtract** deferred inflows related to pensions and OPEB.\n- **Add** unavailable revenue, which full accrual recognizes.\n- **Add** internal service fund net position.\n- **Subtract** accrued interest on long-term debt, which the funds do not record until due.\n\nApplied to Bear City: start at $8,000,000. Add net capital assets of $50,000,000 - $18,000,000 = $32,000,000 and the $1,500,000 of pension deferred outflows. Subtract the $25,000,000 of bonds, the $6,000,000 net pension liability, the $300,000 of interest accrued but not due, and the $900,000 of pension deferred inflows. Net position is $8,000,000 + $32,000,000 + $1,500,000 - $25,000,000 - $6,000,000 - $300,000 - $900,000 = $9,300,000.\n\nSee [Fund Balance to Net Position](/bar/governmental-financial-statements/governmental-funds-financial-statements#fund-balance-to-net-position) for the full list and Bear City's example.",
+      "followups": [
+        "How is an increase in accrued interest reconciled?",
+        "Where does the reconciliation appear in the statements?",
+        "Why is the accrued interest not a fund liability?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01681.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with total fund balances.** $8,000,000.\n2. **Add net capital assets.** $50,000,000 - $18,000,000 = $32,000,000; running total $40,000,000.\n3. **Subtract long-term liabilities.** Bonds of $25,000,000 and the net pension liability of $6,000,000: $40,000,000 - $31,000,000 = $9,000,000.\n4. **Subtract interest accrued but not due.** $9,000,000 - $300,000 = $8,700,000.\n5. **Add pension deferred outflows, subtract deferred inflows.** $8,700,000 + $1,500,000 - $900,000 = $9,300,000.\n\nNet position is $9,300,000. On the exam, sign deferred outflows like assets and deferred inflows like liabilities.",
+      "followups": [
+        "What if the funds also had $200,000 of unavailable revenue?",
+        "How would an internal service fund change the answer?",
+        "Why are the pension deferrals left out of the funds?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01681.mcq-explain-choices": 1,
+    "MCQ-BAR-01681.mcq-concept": 1,
+    "MCQ-BAR-01681.mcq-steps": 1
+  }
+}

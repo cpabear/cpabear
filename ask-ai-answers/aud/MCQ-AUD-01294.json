@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-AUD-01294",
+  "hash": "fc1a1355fbf7",
+  "answers": [
+    {
+      "id": "MCQ-AUD-01294.mcq-explain-choices.v2",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is an other auditing publication, presumed appropriate. AU-C 200 ranks auditing guidance in three tiers: the SASs, interpretive publications, and other auditing publications. Audit Risk Alerts sit in the third tier, and staff review gives them a presumption that they are appropriate, not a higher tier.\n\n**An auditing standard.** Only the SASs, codified as AU-C sections, are auditing standards. The AICPA publishes many things that are not standards, and an Audit Risk Alert is one of them. This choice confuses the publisher with the authority.\n\n**An interpretive publication.** Interpretive publications are auditing interpretations of the SASs, exhibits to the SASs, the auditing guidance in AICPA Audit and Accounting Guides, and AICPA auditing Statements of Position. Audit Risk Alerts are not on that list. The staff review is a tempting clue, but it earns an other auditing publication a presumption, not interpretive status.\n\n**An other auditing publication, presumed appropriate.** This is the answer. Other auditing publications, such as Audit Risk Alerts, journal articles, textbooks, and checklists, have no authoritative status. Before using their guidance, the auditor judges whether it is relevant and appropriate to the audit. Those the AICPA publishes after review by its Audit and Attest Standards staff are presumed to be appropriate.\n\n**An other auditing publication the team may not use.** This gets the tier right but the consequence wrong. Having no authority does not put a publication off limits. Other auditing publications may help the auditor understand and apply GAAS, and this alert, being staff-reviewed, is presumed appropriate.\n\n| Tier | Examples | Weight |\n|---|---|---|\n| Auditing standards | SASs (AU-C sections) | Must comply |\n| Interpretive publications | Interpretations, Audit and Accounting Guide auditing guidance, auditing SOPs | Should consider |\n| Other auditing publications | Audit Risk Alerts, articles, textbooks, checklists | No authority; use if relevant and appropriate |\n\nPolar's 9% sales growth plays no part.",
+      "followups": [
+        "Must the auditor document not following an Audit and Accounting Guide?",
+        "Is a firm's own audit program authoritative?",
+        "Is a journal article presumed to be appropriate?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    },
+    {
+      "id": "MCQ-AUD-01294.mcq-concept.v2",
+      "preset": "mcq-concept",
+      "text": "The question tests how much weight different kinds of auditing guidance carry for an auditor of a nonissuer.\n\nThe idea: auditors read far more than the standards themselves, and AU-C 200 sorts that reading into tiers so the auditor knows what must be followed, what should be considered, and what is merely helpful.\n\nThe rule has three tiers:\n\n- **Auditing standards**: the SASs, codified as AU-C sections, which the auditor must comply with.\n- **Interpretive publications**: auditing interpretations, exhibits to the SASs, the auditing guidance in AICPA Audit and Accounting Guides, and AICPA auditing Statements of Position. They are not standards but are issued under the ASB's authority, so the auditor should consider the applicable ones, and documents how it met GAAS when it does not apply their guidance.\n- **Other auditing publications**, with no authoritative status: other AICPA auditing publications such as Audit Risk Alerts, journal articles, continuing education materials, textbooks, audit programs, and checklists. The auditor judges whether their guidance is relevant and appropriate before using it. Those the AICPA publishes after review by its Audit and Attest Standards staff are presumed to be appropriate.\n\nApplied here: Polar's engagement team is reading an Audit Risk Alert, which belongs to the third tier. Because the Audit and Attest Standards staff reviewed it, it is presumed to be appropriate. It is still neither a standard nor an interpretive publication, and the team may use it.\n\nSee [Interpretive Publications and Other Auditing Publications](/aud/ethics-professional-responsibilities-and-general-principles/nature-and-scope-of-engagements#interpretive-publications-and-other-auditing-publications).",
+      "followups": [
+        "How do Audit and Accounting Guides differ from Audit Risk Alerts?",
+        "Does a presumption of appropriateness make guidance mandatory?",
+        "Can the team use an approach from a textbook?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-18"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-01294.mcq-explain-choices": 2,
+    "MCQ-AUD-01294.mcq-concept": 2
+  }
+}

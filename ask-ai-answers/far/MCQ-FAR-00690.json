@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-FAR-00690",
+  "hash": "3bbe04d5e5e9",
+  "answers": [
+    {
+      "id": "MCQ-FAR-00690.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $29,000. Fair value is the price Panda would receive in an orderly sale in its principal market: 500 × $58 = $29,000. Each of the other three prices fails one feature of the definition.\n\n**$22,500.** This uses the forced liquidation price: 500 × $45 = $22,500. Fair value assumes an orderly transaction, one with normal exposure to the market before the measurement date. A forced sale or liquidation price is not fair value.\n\n**$29,000.** This is the answer. The $58 is an exit price (what Panda would receive to sell), from an orderly transaction, in the principal market, and set by market participants rather than by Panda: 500 × $58 = $29,000.\n\n**$31,000.** This uses the price Panda would pay to buy the units: 500 × $62 = $31,000. That is an entry price. Fair value is the price received to sell an asset, not the price paid to acquire it.\n\n**$33,000.** This uses the value of the units to Panda in its own products: 500 × $66 = $33,000. Fair value is market-based, not entity-specific, so what Panda itself plans to do with the units does not matter.",
+      "followups": [
+        "Who counts as a market participant?",
+        "What if Panda had no principal market?",
+        "Would transport costs reduce the $58 price?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00690.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the definition of fair value in ASC 820: the price that would be received to sell an asset or paid to transfer a liability in an orderly transaction between market participants at the measurement date.\n\nThree features of that definition do most of the work:\n\n| Feature | What it rules out | Panda's price it rules out |\n|---|---|---|\n| Exit price | What the entity would pay to buy the asset | $62 purchase price |\n| Orderly transaction | Forced sales and liquidations | $45 liquidation price |\n| Market-based | The entity's own use or plans | $66 value in Panda's products |\n\nThe idea behind all three is that fair value should not depend on who holds the asset. A buying price, a fire-sale price, or Panda's private value in its own production would each tie the number to Panda's circumstances. Instead, fair value uses the assumptions of market participants: buyers and sellers in the principal market who are independent of the entity, knowledgeable, and able and willing to transact.\n\nThe one price that passes all three tests is $58, what Panda would receive in an orderly sale in its principal market. So fair value is 500 × $58 = $29,000. See [What Fair Value Means](/far/special-topics-and-transactions/fair-value-measurement#what-fair-value-means).",
+      "followups": [
+        "When does the price paid equal fair value?",
+        "Does Panda's intent to use the units ever matter?",
+        "How is a liability's fair value measured?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    },
+    {
+      "id": "MCQ-FAR-00690.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start from the definition.** Fair value is the price received to sell the asset, in an orderly transaction between market participants, at the measurement date.\n2. **Rule out the entry price.** $62 is what Panda would pay to buy the units. Fair value is an exit price, so $62 is out.\n3. **Rule out the forced sale.** $45 is a liquidation price. Fair value assumes an orderly transaction, so $45 is out.\n4. **Rule out the entity-specific value.** $66 is what the units are worth to Panda in its own products. Fair value uses market participants' assumptions, so $66 is out.\n5. **Price the units.** The orderly sale price in the principal market remains: 500 × $58 = $29,000.\n\nThe answer is $29,000.\n\nOn the exam, when a question lists several prices, test each against the three features (exit, orderly, market-based) and expect only one to survive.",
+      "followups": [
+        "Would the answer change if Panda planned to sell the units?",
+        "How would transaction costs affect this measurement?",
+        "What makes a transaction orderly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-10"
+    }
+  ],
+  "versions": {
+    "MCQ-FAR-00690.mcq-explain-choices": 1,
+    "MCQ-FAR-00690.mcq-concept": 1,
+    "MCQ-FAR-00690.mcq-steps": 1
+  }
+}

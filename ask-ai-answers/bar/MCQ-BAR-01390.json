@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01390",
+  "hash": "d1373890bbd1",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01390.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $50,091. A loan is the present value of its payments, so the level payment is the amount borrowed divided by the present value factor for an ordinary annuity.\n\n**$40,000.** This divides $200,000 by five and leaves out interest. Five payments of $40,000 would only return the principal; the bank also earns 8% a year on the unpaid balance.\n\n**$46,381.** This divides $200,000 by 3.992710 × 1.08 = 4.312127, the factor for an annuity due. That conversion is for payments at the beginning of each period. Bear pays at the end of each year, so the payments form an ordinary annuity, and multiplying the factor by 1.08 understates each payment.\n\n**$50,091.** This is the answer: $200,000 ÷ 3.992710 = $50,091. Five payments of that amount, discounted at 8%, are worth exactly the $200,000 the bank lends.\n\n**$58,773.** This grows $200,000 for five years, $200,000 × 1.469328 = $293,866, and divides by five. That charges compound interest on the full $200,000 for all five years, as if Bear repaid nothing until the end. Each payment repays part of the principal, so interest is charged on a shrinking balance, and the payments are smaller.\n\n| Approach | Divide $200,000 by | Payment |\n|---|---:|---:|\n| No interest | 5 | $40,000 |\n| Annuity due | 4.312127 | $46,381 |\n| Ordinary annuity | 3.992710 | $50,091 |",
+      "followups": [
+        "What total interest does Bear pay over the five years?",
+        "What if Bear paid at the start of each year?",
+        "Why is the present value of $1 factor wrong here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01390.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests annuities: a series of equal payments at regular intervals. A loan repaid in level installments is an annuity, and the bank lends exactly the present value of the payments at the loan's interest rate. So the payment can be found by working the present value formula backward.\n\nFor an ordinary annuity, with payments at the end of each period:\n\n- Present value = payment × present value of an ordinary annuity of $1 factor\n- So payment = present value ÷ factor\n\nAn annuity due, with payments at the beginning of each period, discounts each payment one period less, so its factor is the ordinary annuity factor times (1 + r).\n\nApplied to Bear: the bank lends $200,000, the payments come at the end of each year for five years, and the rate is 8%. The five-period ordinary annuity factor is 3.992710, so each payment is $200,000 ÷ 3.992710 = $50,091. Bear pays 5 × $50,091 = $250,455 in all, and the $50,455 above the amount borrowed is interest on the balance outstanding each year. The present value of $1 and future value of $1 factors apply to a single sum and play no part here.\n\nThe chapter's section on [Annuities](/bar/business-analysis-prospective/investment-alternatives#annuities) explains ordinary annuities and annuities due.",
+      "followups": [
+        "What if the loan were repaid over four years?",
+        "How is an annuity due different from an ordinary annuity?",
+        "Why does the loan equal the present value of the payments?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01390.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the pattern.** Five equal payments at the end of each year: an ordinary annuity.\n2. **Set the loan equal to the present value of the payments.** $200,000 = payment × 3.992710.\n3. **Solve for the payment.** $200,000 ÷ 3.992710 = $50,091.\n4. **Check the timing.** Payments at the end of each year need no annuity due adjustment.\n5. **Sanity check.** Five payments total 5 × $50,091 = $250,455, more than $200,000 because they include interest, and each is more than $200,000 ÷ 5 = $40,000.\n\nThe answer is $50,091. On the exam, decide first whether the payments come at the start or the end of each period, then divide by the matching factor.",
+      "followups": [
+        "What would each payment be at 10% interest?",
+        "How much of the first payment is interest?",
+        "Why not divide the loan's future value by five?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01390.mcq-explain-choices": 1,
+    "MCQ-BAR-01390.mcq-concept": 1,
+    "MCQ-BAR-01390.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00207",
+  "hash": "bb7a8b21395e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00207.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 1.50. Current assets are 30% × $6,000,000 = $1,800,000. Current liabilities are the payables and accruals, 12% × $6,000,000 = $720,000, plus the $480,000 note, which stays at its planned amount: $1,200,000. So $1,800,000 ÷ $1,200,000 = 1.50.\n\n**0.67.** This divides current liabilities by current assets, $1,200,000 ÷ $1,800,000, inverting the ratio. The current ratio puts current assets on top.\n\n**1.39.** This grows the note payable with sales, by 20%, to $576,000, so current liabilities become $720,000 + $576,000 = $1,296,000, and $1,800,000 ÷ $1,296,000 = 1.39. A note payable is a financing decision, not a spontaneous liability; it stays at $480,000 unless the plan changes it.\n\n**1.50.** This is the answer. The analyst would then compare it with Bear's history, its industry, and any covenant minimum.\n\n**2.50.** This leaves out the note payable: $1,800,000 ÷ $720,000. A note due within a year is a current liability even though it does not grow with sales.\n\nThe $2,000,000 of long-term debt is there to distract. It is not a current liability and does not enter the ratio.",
+      "followups": [
+        "What if Bear planned to repay half the note?",
+        "Why do payables grow with sales but notes don't?",
+        "What was Bear's current ratio at the end of Year 1?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00207.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests which balance sheet items move with sales under the percentage-of-sales method, and then reads a ratio from the projection.\n\nThe method projects the items that rise with sales at their historical percentage of sales: receivables and inventory (here, current assets as a group), fixed assets if the company is at full capacity, and the accounts payable and accrued liabilities that grow on their own as activity rises, the spontaneous liabilities. Notes payable, bonds, and stock stay where they are unless the plan changes them.\n\n| Item | Treatment | Projected |\n|---|---|--:|\n| Current assets | 30% of $6,000,000 | $1,800,000 |\n| Payables and accruals | 12% of $6,000,000 | 720,000 |\n| Note payable, due within a year | Held at its planned amount | 480,000 |\n| Current liabilities | | $1,200,000 |\n| Long-term debt | Not current | Excluded |\n\nThe note is the subtle item. It is current, because it is due within a year, so it belongs in current liabilities. But it is not spontaneous, because it does not rise with sales, so it stays at $480,000.\n\nThe current ratio is $1,800,000 ÷ $1,200,000 = 1.50. See [Projection Techniques: Pro Forma Financial Statements](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projection-techniques-pro-forma-financial-statements).",
+      "followups": [
+        "Which items stay fixed under the percentage-of-sales method?",
+        "What would projected working capital be?",
+        "How could turnover ratios project current assets more precisely?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00207.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Project current assets.** 30% × $6,000,000 = $1,800,000.\n2. **Project the spontaneous liabilities.** 12% × $6,000,000 = $720,000.\n3. **Add the note at its planned amount.** $480,000: current, because it is due within a year, but not tied to sales.\n4. **Total current liabilities.** $720,000 + $480,000 = $1,200,000.\n5. **Compute the current ratio.** $1,800,000 ÷ $1,200,000 = 1.50.\n6. **Leave out the long-term debt.** It is not a current liability.\n\nThe answer is 1.50.\n\nOn the exam, sort every liability twice: is it current, and does it grow with sales? A short-term bank note is current but not spontaneous.",
+      "followups": [
+        "What if payables ran at 15% of sales?",
+        "Would a covenant minimum of 1.5 be met?",
+        "How would new long-term borrowing change the ratio?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00207.mcq-explain-choices": 1,
+    "MCQ-BAR-00207.mcq-concept": 1,
+    "MCQ-BAR-00207.mcq-steps": 1
+  }
+}

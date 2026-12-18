@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00832",
+  "hash": "89e28c3cf2c5",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00832.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $140,000. The housing exclusion is figured first, and the foreign earned income exclusion is then limited to foreign earned income minus the housing exclusion, so the two together can never exceed the salary.\n\n**$132,900.** This claims only the foreign earned income exclusion. Skyler's $35,000 of housing costs is above the $21,264 base amount, so Skyler also has a housing exclusion. With it, the whole salary is excluded.\n\n**$140,000.** This is the answer. The housing exclusion is $35,000 - $21,264 = $13,736. The earned income exclusion is the lesser of $132,900 or $140,000 - $13,736 = $126,264. Together: $13,736 + $126,264 = $140,000.\n\n**$146,636.** This adds the $13,736 housing exclusion to the full $132,900 maximum. That would exclude more than Skyler earned. The earned income exclusion is limited to foreign earned income minus the housing exclusion.\n\n**$167,900.** This adds all $35,000 of housing costs to the full $132,900. Only costs above the base amount (16% of the maximum) can be excluded, and the total is still limited to the salary.\n\n| Step | Amount |\n|---|---|\n| Housing expenses (under the $39,870 limit) | $35,000 |\n| Less: base amount (16% × $132,900) | (21,264) |\n| Housing exclusion | $13,736 |\n| Earned income exclusion: lesser of $132,900 or $140,000 - $13,736 | $126,264 |\n| Total excluded | $140,000 |\n\nThe $2,000 of interest is not earned income and stays taxable.",
+      "followups": [
+        "What if Skyler's rent and utilities were $45,000?",
+        "How would a self-employed taxpayer claim the housing amount?",
+        "Are domestic help costs housing expenses?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00832.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the foreign housing exclusion and how it combines with the foreign earned income exclusion.\n\nThe idea: housing abroad often costs more than at home, so §911 lets a qualifying taxpayer exclude reasonable housing costs above a base amount, on top of the earned income exclusion. The two exclusions together cannot exceed what the taxpayer earned abroad.\n\nThe rule: the base amount is 16% of the maximum exclusion ($21,264 for 2026), and expenses count only up to 30% of the maximum ($39,870), unless the IRS raises the limit for a high-cost city. Housing expenses include rent, utilities other than telephone, insurance, and furniture rental. An employee excludes the housing amount; a self-employed taxpayer deducts it. The housing exclusion is figured first, and the earned income exclusion is then limited to foreign earned income minus the housing exclusion.\n\nApplied to Skyler: $35,000 of rent and utilities is under the $39,870 limit, so the housing exclusion is $35,000 - $21,264 = $13,736. The earned income exclusion is then the lesser of $132,900 or $140,000 - $13,736 = $126,264. Together they exclude $140,000, the whole salary.\n\nSee [The Foreign Housing Exclusion](/tcp/individual-compliance-and-tax-planning#the-foreign-housing-exclusion).",
+      "followups": [
+        "What is the most a housing exclusion can be for 2026?",
+        "How are the base and limit prorated for a partial year?",
+        "What if Skyler bought a home instead of renting?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00832.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Compute the base amount.** 16% × $132,900 = $21,264.\n2. **Compute the expense limit.** 30% × $132,900 = $39,870; Skyler's $35,000 is under it.\n3. **Compute the housing exclusion.** $35,000 - $21,264 = $13,736.\n4. **Limit the earned income exclusion.** The lesser of $132,900 or $140,000 - $13,736 = $126,264.\n5. **Add the two exclusions.** $13,736 + $126,264 = $140,000.\n6. **Check against the salary.** $140,000 equals the salary, so nothing more can be excluded; the $2,000 of interest stays taxable.\n\nThe answer is $140,000. On the exam, figure housing first, then cap the earned income exclusion by what is left of the salary.",
+      "followups": [
+        "What if Skyler's salary were $200,000?",
+        "How does the stacking rule apply to both exclusions?",
+        "Which housing costs do not count?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00832.mcq-explain-choices": 1,
+    "MCQ-TCP-00832.mcq-concept": 1,
+    "MCQ-TCP-00832.mcq-steps": 1
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-01182",
+  "hash": "90965373a0c3",
+  "answers": [
+    {
+      "id": "MCQ-REG-01182.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $630. A self-employment loss is ignored for the additional Medicare tax: it does not reduce the wages measured against the threshold, so Lou's wages alone are compared with the $250,000 joint threshold.\n\n**$180.** This subtracts Ana's $50,000 loss from Lou's wages: ($320,000 - $50,000 - $250,000) × 0.9% = $180. The tax combines wages and self-employment income in one direction only. Self-employment income above zero is added, but a loss is ignored.\n\n**$630.** This is the answer. Lou's wages exceed the $250,000 joint threshold by $70,000, and $70,000 × 0.9% = $630. Ana's loss does not change it.\n\n**$738.** This adds the $12,000 of interest: ($332,000 - $250,000) × 0.9% = $738. The additional Medicare tax applies only to wages and self-employment income. Interest is investment income, which matters for the net investment income tax.\n\n**$1,080.** This is what Grizzly withheld, 0.9% of Lou's wages above $200,000. Withholding uses the $200,000 line whatever the filing status, so it overstates the tax of a couple filing jointly.\n\nOn their return, Lou and Ana report $630 of additional Medicare tax on Form 8959 and claim the $1,080 withheld as a payment, so the extra $450 goes against the rest of their tax. Ana's loss still reduces their AGI for income tax.",
+      "followups": [
+        "What if Lou and Ana filed separately?",
+        "What if Ana had a $50,000 profit instead?",
+        "Is the additional Medicare tax part of the SE tax deduction?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01182.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the additional Medicare tax treats a self-employment loss. The idea: this 0.9% tax falls on earned income above a threshold, and the law adds self-employment income to wages but never lets a self-employment loss pull wages down.\n\nThe rule from the chapter:\n\n- The threshold ($250,000 on a joint return) is first reduced by wages, though not below zero.\n- Self-employment income above what is left bears the tax.\n- A self-employment loss is ignored. It does not reduce the wages measured against the threshold.\n\nOn a joint return, the couple's combined wages and self-employment income are measured against $250,000. Here, the only wages are Lou's $320,000, and Ana's only self-employment result is a $50,000 loss, which counts as zero. So the tax is ($320,000 - $250,000) × 0.9% = $630. The interest is not earned income and stays out.\n\nGrizzly withheld $1,080 because an employer withholds on all wages above $200,000, whatever the filing status. The couple claims that as a payment, and Form 8959 sets the tax at $630. The loss still reduces their AGI for income tax; it just does nothing for this tax.\n\nSee [Self-Employment Losses and the Threshold](/reg/taxation-of-individuals/other-individual-taxes#self-employment-losses-and-the-threshold).",
+      "followups": [
+        "Why does withholding exceed the tax on a joint return?",
+        "Does Ana owe any SE tax with a loss?",
+        "What if Lou earned $240,000 instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-01182.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the threshold.** Joint return: $250,000.\n2. **List the earned income.** Lou's wages are $320,000. Ana's self-employment result is a $50,000 loss, which counts as zero.\n3. **Leave out investment income.** The $12,000 of interest is not wages or self-employment income.\n4. **Find the excess.** $320,000 - $250,000 = $70,000.\n5. **Compute the tax.** $70,000 × 0.9% = $630.\n6. **Compare with withholding.** Grizzly withheld 0.9% × ($320,000 - $200,000) = $1,080, which the couple claims as a payment.\n\nThe tax is $630. On the exam, set any self-employment loss to zero before measuring earnings against the threshold.",
+      "followups": [
+        "How much of the $1,080 is excess withholding?",
+        "What if Ana's business showed a $40,000 profit?",
+        "Does the interest bring any net investment income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-01182.mcq-explain-choices": 1,
+    "MCQ-REG-01182.mcq-concept": 1,
+    "MCQ-REG-01182.mcq-steps": 1
+  }
+}

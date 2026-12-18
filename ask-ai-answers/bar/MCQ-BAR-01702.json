@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01702",
+  "hash": "531523637080",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01702.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $35,400,000. Net position on the statement of fiduciary net position is assets less liabilities at year-end; in a trial balance taken before closing, the net position account still shows the beginning balance.\n\n**$31,000,000.** This reads the net position account straight from the trial balance. That account still holds the July 1, Year 1, balance, because the year's additions of $7,300,000 and deductions of $2,900,000 have not yet been closed into it.\n\n**$31,900,000.** This measures investments at their $30,500,000 cost: $1,200,000 + $30,500,000 + $600,000 - $400,000. Fiduciary funds generally report investments at fair value, $34,000,000, and the trial balance already carries them at fair value.\n\n**$35,400,000.** This is the answer. Assets are $1,200,000 + $34,000,000 + $600,000 = $35,800,000, and liabilities are $150,000 + $250,000 = $400,000, so net position is $35,400,000.\n\n**$35,800,000.** This is total assets. It forgets to subtract the accounts payable and benefits payable, which are claims on the plan's assets now.\n\nThe two statements tie, which makes a quick check:\n\n| Statement of changes | Amount |\n|---|--:|\n| Beginning net position | $31,000,000 |\n| Additions ($2,800,000 + $1,400,000 + $3,100,000) | 7,300,000 |\n| Deductions ($2,500,000 + $200,000 + $200,000) | (2,900,000) |\n| Ending net position | $35,400,000 |",
+      "followups": [
+        "Why does the trial balance show beginning net position?",
+        "Why is the employer's receivable an asset of the plan?",
+        "How do I check that the two statements tie?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01702.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how the statement of fiduciary net position is prepared from a trial balance. The idea: the statement is a snapshot at year-end of what the plan owns, what it owes now, and the difference, which is held for its members.\n\nThe rule: sort the trial balance. Asset and liability accounts go to the statement of fiduciary net position, and addition and deduction accounts go to the statement of changes. Net position restricted for pensions is total assets less total liabilities, with investments generally at fair value and receivables included under the accrual basis. In a trial balance prepared before closing, the net position account is the beginning balance; the statement of changes adds the net increase to it, and the result must equal net position on the statement of fiduciary net position.\n\nApplied here: assets are cash of $1,200,000, investments at fair value of $34,000,000, and contributions receivable of $600,000, for $35,800,000. Liabilities are $150,000 + $250,000 = $400,000. Net position restricted for pensions is $35,400,000. The check: beginning net position of $31,000,000 plus additions of $7,300,000 less deductions of $2,900,000 is also $35,400,000. The investments' $30,500,000 cost plays no part.\n\nThe chapter works through the same steps in [Statement of Fiduciary Net Position](/bar/governmental-financial-statements/fiduciary-funds-financial-statements#statement-of-fiduciary-net-position).",
+      "followups": [
+        "What is net position called in an OPEB trust fund?",
+        "Does the plan report its net pension liability here?",
+        "Can fiduciary funds report deferred outflows of resources?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01702.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Separate the accounts.** Assets and liabilities go to the statement of fiduciary net position. Additions, deductions, and the beginning net position go to the statement of changes.\n2. **Total the assets at fair value.** $1,200,000 + $34,000,000 + $600,000 = $35,800,000. Ignore the $30,500,000 cost.\n3. **Total the liabilities.** $150,000 + $250,000 = $400,000.\n4. **Compute net position.** $35,800,000 - $400,000 = $35,400,000.\n5. **Check the tie.** Additions are $2,800,000 + $1,400,000 + $3,100,000 = $7,300,000; deductions are $2,500,000 + $200,000 + $200,000 = $2,900,000. $31,000,000 + $7,300,000 - $2,900,000 = $35,400,000.\n\nNet position restricted for pensions is $35,400,000. On the exam, never take ending net position from a pre-closing trial balance; that account is the beginning balance.",
+      "followups": [
+        "What would net position be if investments were at cost?",
+        "How is the net increase in fiduciary net position computed?",
+        "Where is the benefits payable balance reported?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01702.mcq-explain-choices": 1,
+    "MCQ-BAR-01702.mcq-concept": 1,
+    "MCQ-BAR-01702.mcq-steps": 1
+  }
+}

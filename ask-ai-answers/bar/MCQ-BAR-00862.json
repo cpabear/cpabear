@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00862",
+  "hash": "2f31b8eb3129",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00862.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $650,000: the $400,000 five-year note and the $250,000 transfer in. The tax anticipation notes are a fund liability, not a financing source.\n\n**$250,000.** This counts the transfer in but leaves out the five-year note, as if it were a liability of the general fund. Long-term borrowing is reported only government-wide, so in the fund the $400,000 of note proceeds is an other financing source.\n\n**$400,000.** This counts the five-year note but leaves out the transfer in. A transfer from another fund, with no repayment and no exchange, is an other financing source in the receiving fund, not revenue.\n\n**$650,000.** This is the answer: $400,000 + $250,000.\n\n**$1,250,000.** This adds the $600,000 of tax anticipation note proceeds: $650,000 + $600,000. Tax anticipation notes are short-term and repaid from the fund's own current resources, so they are a fund liability. Issuing them increased cash and notes payable, and repaying them in September reduced both.\n\nThe $600,000 repayment and the $18,000 of interest are there to distract. Neither is a financing item: the repayment only reduces notes payable, and the interest is a debt service expenditure.",
+      "followups": [
+        "What entries record the tax anticipation notes?",
+        "How would bond anticipation notes be treated?",
+        "Where does the $18,000 of interest appear?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00862.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests why a governmental fund treats short-term and long-term borrowing differently.\n\nA governmental fund reports only current financial resources and the liabilities that will be paid from them. **Long-term debt** will be repaid over years, from future resources, so it is not a fund liability. It is reported only government-wide, and the cash the fund receives shows up as an **other financing source**. **Short-term debt**, such as a tax anticipation note, will be repaid from the fund's current resources, often within months, so it is a **fund liability**, and the cash received is not a financing source at all.\n\n| Transaction | General fund treatment |\n|---|---|\n| Tax anticipation notes issued, $600,000 | Cash and notes payable both increase |\n| Tax anticipation notes repaid, $600,000 | Cash and notes payable both decrease |\n| Interest on the notes, $18,000 | Expenditure |\n| Five-year note, $400,000 | Other financing source |\n| Transfer in, $250,000 | Other financing source |\n\nThe tax anticipation notes in entries:\n\n```journal\nMarch, Year 2\nDr. Cash[a] 600,000\nCr. Tax Anticipation Notes Payable[l] 600,000\n```\n\n```journal\nSeptember, Year 2\nDr. Tax Anticipation Notes Payable[l] 600,000\nDr. Expenditures: Interest[xp] 18,000\nCr. Cash[a] 618,000\n```\n\nOther financing sources are $400,000 + $250,000 = $650,000. See [Short-Term Notes](/bar/governmental-financial-statements/governmental-funds-financial-statements#short-term-notes).",
+      "followups": [
+        "Why isn't the five-year note a fund liability?",
+        "What if the notes were still unpaid at year-end?",
+        "Is a transfer in ever reported as revenue?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00862.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Sort the borrowings by term.** The tax anticipation notes run six months and are repaid from the fund's own resources: short-term, a fund liability. The five-year note is long-term: reported only government-wide.\n2. **Drop the short-term notes.** Their $600,000 of proceeds and $600,000 repayment change only cash and notes payable. The $18,000 of interest is an expenditure, not a financing item.\n3. **Count the long-term note.** Its $400,000 of proceeds is an other financing source.\n4. **Count the transfer.** The $250,000 transfer in is an other financing source.\n5. **Add.** $400,000 + $250,000 = $650,000.\n\nThe answer is $650,000.\n\nOn the exam, check the term of every borrowing first. Short-term notes are balance sheet items in the fund; only long-term borrowing passes through other financing sources.",
+      "followups": [
+        "What if the tax anticipation notes ran 18 months?",
+        "How does the special revenue fund report the transfer?",
+        "How do governmental activities report the five-year note?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00862.mcq-explain-choices": 1,
+    "MCQ-BAR-00862.mcq-concept": 1,
+    "MCQ-BAR-00862.mcq-steps": 1
+  }
+}

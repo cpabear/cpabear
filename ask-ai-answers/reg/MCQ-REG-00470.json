@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00470",
+  "hash": "ad43a85e8d78",
+  "answers": [
+    {
+      "id": "MCQ-REG-00470.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $6,400. Gina uses the cash method, so she deducts state income tax in the year she pays it, whatever year it is for. In 2026 she paid $5,000 through withholding, the $800 fourth-quarter estimate for 2025 in January, and the $600 balance due with her 2025 return: $5,000 + $800 + $600 = $6,400.\n\n**$5,600.** This leaves out the January 2026 estimated payment because it was for 2025: $5,000 + $600. The payment was made in 2026, so it is deducted in 2026.\n\n**$5,800.** This leaves out the $600 balance due paid with the 2025 return: $5,000 + $800. That was paid in April 2026, so it is a 2026 deduction too.\n\n**$5,900.** This counts the tax for 2026 rather than the tax paid in 2026: $5,000 withheld plus the $900 fourth-quarter estimate for 2026. That estimate was paid on January 15, 2027, so it is deducted in 2027.\n\n**$6,400.** This is the answer. All three payments were made during 2026. The total is well under the $40,400 SALT cap, and her $120,000 of MAGI is far below the phase-down threshold.",
+      "followups": [
+        "How is a refund of 2025 state tax treated?",
+        "Does the same paid-when rule apply to property taxes?",
+        "What if her 2025 balance due had been $2,000?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00470.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when an individual deducts state income tax.\n\nMost individuals use the cash method, so a tax is deducted in the year it is paid, not the year it is for. For state and local income tax, a year's deduction is made up of:\n\n- tax withheld from wages during the year,\n- estimated payments made during the year, including a fourth-quarter estimate for the prior year paid in January, and\n- any balance due for the prior year paid with that year's return.\n\nAn estimate for this year paid in January of next year is deducted next year.\n\n| Gina's payment | Paid | Deducted in |\n|---|---|---|\n| $5,000 withheld from wages | During 2026 | 2026 |\n| $800 fourth-quarter estimate for 2025 | January 15, 2026 | 2026 |\n| $600 balance due with the 2025 return | April 15, 2026 | 2026 |\n| $900 fourth-quarter estimate for 2026 | January 15, 2027 | 2027 |\n\nHer 2026 deduction is $5,000 + $800 + $600 = $6,400, subject to the SALT cap, which does not bind here. See [When Taxes Are Deductible](/reg/taxation-of-individuals/adjustments-and-deductions#when-taxes-are-deductible).",
+      "followups": [
+        "How is property tax split in the year a home is sold?",
+        "Does the SALT cap apply to these payments?",
+        "Can Gina choose sales tax instead of income tax?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00470.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **List each payment with the date it was paid.** Withholding: $5,000 during 2026. Fourth-quarter 2025 estimate: $800 on January 15, 2026. Balance due with the 2025 return: $600 on April 15, 2026. Fourth-quarter 2026 estimate: $900 on January 15, 2027.\n2. **Keep the payments made in 2026.** The first three. The year the tax was for does not matter.\n3. **Move the January 2027 payment out.** The $900 is a 2027 deduction.\n4. **Add.** $5,000 + $800 + $600 = $6,400.\n5. **Check the SALT cap.** $6,400 is far under $40,400, and Gina's MAGI is below the phase-down threshold.\n\nThe answer is $6,400. On the exam, look at the date each payment was made, not the year the tax was for.",
+      "followups": [
+        "What if Gina's employer had withheld $7,000 instead?",
+        "What will Gina's 2027 deduction include?",
+        "What if she paid the last estimate on December 31, 2026?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00470.mcq-explain-choices": 1,
+    "MCQ-REG-00470.mcq-concept": 1,
+    "MCQ-REG-00470.mcq-steps": 1
+  }
+}

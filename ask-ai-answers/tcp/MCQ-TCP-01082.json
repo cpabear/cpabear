@@ -1,0 +1,34 @@
+{
+  "question": "MCQ-TCP-01082",
+  "hash": "aca5148ae0f0",
+  "answers": [
+    {
+      "id": "MCQ-TCP-01082.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is a C corporation. Three facts point to it: the profits will be reinvested for years, the investor needs preferred stock, and the founders expect to sell at a large gain, which only C corporation stock can shelter under §1202.\n\n**An S corporation.** It fails on eligibility before taxes even enter. A partnership, such as the venture fund, cannot own S corporation stock, and preferred stock would be a second class of stock. Even if it could be formed, stock issued while a corporation is an S corporation never qualifies for §1202, and the owners would pay tax each year on profits they reinvest.\n\n**An LLC taxed as a partnership.** It gives limited liability and accepts any investor, with special allocations for a preferred return. But reinvested profits pass through and are taxed to the members each year, and an LLC interest is not stock, so the founders' gain on a sale cannot qualify for §1202.\n\n**A limited partnership.** It has the same tax problems as the LLC, plus a liability problem: at least one general partner is personally liable, and the founders want limited liability.\n\n**A C corporation.** This is the answer. A C corporation can have any kind of shareholder and more than one class of stock, profits kept in the business bear only the 21% rate while the second tax is deferred, and its stock can be qualified small business stock. For stock acquired after July 4, 2025, the founders can exclude 50% of their gain after 3 years, 75% after 4, and 100% after 5, up to the per-company limit.",
+      "followups": [
+        "What if the founders planned to sell within two years?",
+        "Could an LLC incorporate later to get §1202 treatment?",
+        "What if the business expected losses in its early years?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-01082.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests how to match a client's facts to an entity. No entity is best for everyone; each fits a pattern. The chapter's planning table pairs common situations with the usual choice, and a question usually gives two or three clues that point the same way.\n\nThe patterns: a startup with early losses and heavy borrowing fits a partnership or LLC; a profitable service business with active owners fits an S corporation; foreign or corporate investors rule out an S corporation; and a business reinvesting most of its profits for years, one needing more than one class of equity, one planning a public offering, and founders expecting to sell their stock at a large gain after 3 to 5 years all point to a C corporation.\n\nApplied here, every clue points to a C corporation. Reinvested profits bear only the 21% corporate rate, with the second tax deferred. The venture fund is a partnership and wants preferred stock, and either fact rules out an S corporation. The planned sale in about six years makes §1202 valuable: only stock issued by a C corporation can qualify, and for stock acquired after July 4, 2025, the exclusion reaches 100% of the gain, up to the per-company limit, after 5 years. A pass-through would tax the founders on reinvested profits every year and give no exclusion on the sale.\n\nSee [When to Choose Each Entity](/tcp/entity-tax-planning/formation-and-liquidation#when-to-choose-each-entity).",
+      "followups": [
+        "Which entity fits a startup expecting losses and heavy borrowing?",
+        "Why does an S corporation suit active owners?",
+        "How does the accumulated earnings tax affect reinvested profits?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-01082.mcq-explain-choices": 1,
+    "MCQ-TCP-01082.mcq-concept": 1
+  }
+}

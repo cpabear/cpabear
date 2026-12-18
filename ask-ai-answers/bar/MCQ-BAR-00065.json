@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-00065",
+  "hash": "8386d13ed9ae",
+  "answers": [
+    {
+      "id": "MCQ-BAR-00065.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $700,000. The sales commission rises with every stove sold, so it is a variable cost, and the contribution margin is $50 - $15 - $5 = $30, a CM ratio of 60%.\n\n**$600,000.** This leaves out the 10% commission, so the contribution margin is $50 - $15 = $35 and the CM ratio 70%: $420,000 ÷ 0.70 = $600,000. The commission is paid on each sale, so it belongs with the variable costs.\n\n**$700,000.** This is the answer. The commission is 10% × $50 = $5 a stove, so variable cost is $15 + $5 = $20 and the contribution margin $30. The CM ratio is $30 ÷ $50 = 60%, and breakeven is $420,000 ÷ 0.60 = $700,000.\n\n**$800,000.** This adds the $60,000 target operating income to fixed costs: ($420,000 + $60,000) ÷ 0.60 = $800,000. That is the sales needed to earn the target. At breakeven, operating income is zero.\n\n**$1,050,000.** This divides fixed costs by the variable cost ratio, $20 ÷ $50 = 40%, instead of the 60% CM ratio: $420,000 ÷ 0.40 = $1,050,000.\n\nThe target operating income is there to distract; it matters only when a question asks for the sales needed to earn it.",
+      "followups": [
+        "What is Grizzly's breakeven point in units?",
+        "How many stoves would earn the $60,000 target?",
+        "What if the commission were a fixed salary instead?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00065.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the breakeven point in sales dollars, and what counts as a variable cost in finding it.\n\nThe idea: each sale brings in a contribution margin, what is left of the price after every cost the sale itself causes. The contribution margin goes first to cover fixed costs, and once they are covered, the business breaks even. The CM ratio says how many cents of each sales dollar are available for that.\n\nThe rule:\n\n- CM ratio = CM per unit ÷ Selling price\n- Breakeven (dollars) = Total fixed costs ÷ CM ratio\n\nEvery cost that varies with sales goes into the contribution margin, whether it is a manufacturing cost or not. Grizzly's 10% commission is a selling cost, but it is paid on each stove, so it is variable: 10% × $50 = $5.\n\n| Per stove | Amount |\n|---|---:|\n| Selling price | $50 |\n| Variable manufacturing cost | (15) |\n| Sales commission | (5) |\n| Contribution margin | $30 |\n\nThe CM ratio is $30 ÷ $50 = 60%, so breakeven sales are $420,000 ÷ 0.60 = $700,000. In units, $420,000 ÷ $30 = 14,000 stoves, and 14,000 × $50 = $700,000. The $60,000 target plays no part, because breakeven is the point where operating income is zero. See [Cost-Volume-Profit (CVP) Analysis](/bar/business-analysis-historical/managerial-and-cost-accounting#cost-volume-profit-cvp-analysis).",
+      "followups": [
+        "When should I use the CM ratio instead of CM per unit?",
+        "How do the CM ratio and variable cost ratio relate?",
+        "What does the margin of safety measure?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-00065.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the commission per stove.** 10% × $50 = $5.\n2. **Total the variable costs.** $15 + $5 = $20 a stove.\n3. **Compute the contribution margin.** $50 - $20 = $30 a stove.\n4. **Compute the CM ratio.** $30 ÷ $50 = 60%.\n5. **Divide fixed costs by the CM ratio.** $420,000 ÷ 0.60 = $700,000.\n6. **Check in units.** $420,000 ÷ $30 = 14,000 stoves, and 14,000 × $50 = $700,000.\n\nThe answer is $700,000.\n\nLeave the $60,000 target aside; it belongs to a different question. On the exam, a commission stated as a percentage of sales is a variable cost that is easy to miss, because it sits among selling expenses rather than manufacturing costs.",
+      "followups": [
+        "What sales dollars would earn the $60,000 target?",
+        "What if the commission rose to 20% of the price?",
+        "How would I find breakeven in units directly?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-00065.mcq-explain-choices": 1,
+    "MCQ-BAR-00065.mcq-concept": 1,
+    "MCQ-BAR-00065.mcq-steps": 1
+  }
+}

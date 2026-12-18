@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01203",
+  "hash": "9381fc0e074e",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01203.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $90,000; $20,000. Under the purchase method, every dollar of supplies bought is an expenditure when bought, and the significant inventory on hand at year-end is reported as an asset with an equal amount of nonspendable fund balance.\n\n**$82,000; $20,000.** The expenditure amount is the supplies used: $12,000 + $90,000 - $20,000 = $82,000. That is what the consumption method reports, and what the government-wide statements report as expense. Under the purchase method, the fund's expenditure is the $90,000 bought, however much was used.\n\n**$90,000; $0.** The expenditure is right, but this leaves the inventory off the balance sheet. Polar reports its significant supplies inventory, and under the purchase method that inventory is offset by nonspendable fund balance, because supplies on hand are not in spendable form.\n\n**$90,000; $8,000.** This uses the year's increase in inventory, $20,000 - $12,000 = $8,000, as the balance. The $8,000 is the amount of the year-end entry that brings inventory and nonspendable fund balance from $12,000 up to $20,000. The balance reported at December 31 is the full $20,000 on hand.\n\n**$90,000; $20,000.** This is the answer. Purchases of $90,000 are charged to expenditures during the year. At year-end, the fund raises its inventory and nonspendable fund balance by the increase:\n\n```journal\nDec 31, Year 2\nDr. Inventory of Supplies[a] 8,000\nCr. Fund Balance (Nonspendable)[e] 8,000\n```\n\nThat leaves both at $20,000. The entry goes to fund balance directly, not to expenditures, which is why the purchase method's expenditure stays at $90,000.",
+      "followups": [
+        "What would the consumption method's journal entries be here?",
+        "What if supplies on hand had fallen during the year?",
+        "What expense do the government-wide statements report for supplies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01203.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the two methods a governmental fund may use for supplies, and what they change.\n\nThe **purchase method** treats supplies as spent when bought: each purchase is debited to expenditures. The **consumption method** treats them as an asset until used: purchases go to inventory, and only the supplies used become expenditures. Either way, significant inventory on hand at year-end is an asset, and an equal amount of fund balance is nonspendable, because supplies cannot be spent.\n\nSo the methods differ in **when** the expenditure appears, not in the balance sheet. For Polar:\n\n| | Purchase method | Consumption method |\n|---|--:|--:|\n| Year 2 expenditures | $90,000 (bought) | $82,000 (used) |\n| Supplies inventory, December 31 | $20,000 | $20,000 |\n| Nonspendable fund balance | $20,000 | $20,000 |\n\nUnder the purchase method, the change in inventory, $20,000 - $12,000 = $8,000, is recorded in inventory and nonspendable fund balance, not in expenditures. The government-wide statements always use consumption, so governmental activities report $82,000 of supplies expense whichever method the fund uses.\n\nPolar uses the purchase method, so it reports $90,000 of expenditures and $20,000 of nonspendable fund balance. See [Supplies and Prepaid Items: Purchase vs. Consumption Method](/bar/governmental-transactions-and-items/expenditures-and-expenses#supplies-and-prepaid-items-purchase-vs-consumption-method).",
+      "followups": [
+        "Why is inventory classified as nonspendable fund balance?",
+        "Is a small supplies inventory ever left off the balance sheet?",
+        "How does the conversion adjust for purchase-method supplies?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01203.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Identify the method.** Polar uses the purchase method and reports its significant inventory.\n2. **Find the expenditure.** Under the purchase method, it is everything bought: $90,000. Beginning and ending inventory do not change it.\n3. **Find the year-end inventory.** $20,000 on hand at December 31, Year 2.\n4. **Find nonspendable fund balance.** It equals the inventory on hand: $20,000.\n5. **Record the change.** Inventory rose by $20,000 - $12,000 = $8,000, so the year-end entry debits inventory and credits nonspendable fund balance for $8,000, bringing both from $12,000 to $20,000.\n6. **Check against the other method.** The consumption method would report supplies used: $12,000 + $90,000 - $20,000 = $82,000, with the same $20,000 balance sheet.\n\nThe answer is $90,000; $20,000.\n\nOn the exam, under the purchase method the inventory figures matter only for the balance sheet. Under the consumption method they decide the expenditure.",
+      "followups": [
+        "What if Polar used the consumption method instead?",
+        "Why isn't the $8,000 increase an expenditure reduction?",
+        "How does government-wide expense differ from $90,000 here?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01203.mcq-explain-choices": 1,
+    "MCQ-BAR-01203.mcq-concept": 1,
+    "MCQ-BAR-01203.mcq-steps": 1
+  }
+}

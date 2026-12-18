@@ -1,0 +1,35 @@
+{
+  "question": "MCQ-AUD-00152",
+  "hash": "76aebf72a186",
+  "answers": [
+    {
+      "id": "MCQ-AUD-00152.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is to tell the audit committee now and include it in the written communication. Under AU-C 265, the written communication of significant deficiencies and material weaknesses is best made by the report release date and is due no later than 60 days after it, but that deadline is an outer limit. A serious problem found during interim work, especially one that exposes the entity to loss, is communicated right away, and it still goes in the written communication.\n\n**Wait and include it in the written communication after the audit.** This treats the 60-day deadline as a target. It is a ceiling. Waiting from September until after a March release would leave the committee unaware for months of a weakness that lets one clerk send wires of any amount.\n\n**Tell the audit committee now and include it in the written communication.** This is the answer. Prompt communication lets the committee act on the risk of loss, and the material weakness still appears in the written communication to those charged with governance and management that AU-C 265 requires.\n\n**Tell the audit committee now, which makes a written communication unnecessary.** Material weaknesses must be communicated in writing even when they were discussed orally. The early warning adds to the written communication; it does not replace it.\n\n**Tell management now so it can fix the control before the committee is told.** Material weaknesses identified in the audit go to those charged with governance even if management remediates them during the audit, and an urgent one is not held back while management acts. Fixing the control would not remove it from the written communication either.\n\nThe facts about Polar's December year-end and March release date set up the long wait the wrong answer would create. The risk of loss is what makes the wait unacceptable.",
+      "followups": [
+        "What is the latest date for Polar's written communication?",
+        "Must the written communication also go to management?",
+        "What if Polar fixes the wire control in October?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-AUD-00152.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the timing of deficiency communications when a serious problem turns up early. In plain English, the formal letter has a deadline, but the deadline is the latest the auditor may wait, not a reason to wait.\n\nThe rules:\n\n- Under AU-C 265, significant deficiencies and material weaknesses are communicated **in writing** to those charged with governance and to management. The communication is best made by the report release date and due **no later than 60 days** after it.\n- That deadline is **a ceiling, not a target**. If the auditor finds a serious problem during interim work, especially one that exposes the entity to loss, it communicates the problem right away.\n- An early oral communication **does not replace** the written one. The matter is still included in the written communication, even if management remediates it during the audit.\n\nThe chapter's Kodiak example is the same pattern: during October interim testing, the team finds that a single employee can release wire transfers of any size without a second approval, and the engagement partner tells the audit committee immediately rather than waiting for the year-end letter.\n\nAt Polar, the treasury clerk can initiate and release wires of any amount without a second approval, and the auditor judges it a material weakness with a significant risk of loss. It is September, and the release date is expected in March. So the auditor tells the audit committee now and also includes the material weakness in the written communication after the audit. See [Timing](/aud/ethics-professional-responsibilities-and-general-principles/communication-with-management-and-governance#timing).",
+      "followups": [
+        "How fast must fraud involving management be communicated?",
+        "Would an issuer's deadline be any different?",
+        "What makes the wire problem a material weakness?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-AUD-00152.mcq-explain-choices": 1,
+    "MCQ-AUD-00152.mcq-concept": 1,
+    "MCQ-AUD-00152.mcq-remember": 1
+  }
+}

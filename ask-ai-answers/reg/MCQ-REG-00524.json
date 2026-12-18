@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-REG-00524",
+  "hash": "5251fec264b3",
+  "answers": [
+    {
+      "id": "MCQ-REG-00524.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $20,000. A partner's basis includes his share of all partnership liabilities, recourse and nonrecourse. Eli's basis is $10,000 + 25% × $60,000 + 25% × $20,000 = $10,000 + $15,000 + $5,000 = $30,000, so $30,000 of the $50,000 loss clears the basis hurdle and $50,000 - $30,000 = $20,000 is suspended.\n\n**$0.** This adds all $80,000 of partnership liabilities to Eli's basis, giving $90,000, enough to cover the whole loss. A partner adds only his share of the liabilities, here 25%.\n\n**$20,000.** This is the answer. Both loans count toward basis at Eli's 25% share, for a basis of $30,000.\n\n**$25,000.** This counts only Eli's share of the recourse bank loan: $10,000 + $15,000 = $25,000 of basis, leaving $25,000 suspended. That is the amount at risk, the next hurdle, where nonrecourse debt drops out. For basis, his $5,000 share of the nonrecourse loan counts too.\n\n**$40,000.** This counts no liabilities at all: $50,000 - $10,000. That is the rule for an S corporation shareholder who has made no loans to the corporation. A partner's basis includes his share of all partnership liabilities.\n\nEli works full time in the business, so he materially participates and the passive rules will not limit the loss. The at-risk hurdle will still trim it: of the $30,000 that clears basis, only $25,000 is at risk, because his $5,000 share of the nonrecourse loan is not.",
+      "followups": [
+        "How much of Eli's loss clears the at-risk hurdle?",
+        "What if Panda were an S corporation instead?",
+        "What restores basis so the $20,000 can be deducted?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00524.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests the first hurdle, basis, and the main way a partner's basis differs from an S corporation shareholder's.\n\nAn owner cannot deduct losses greater than his tax basis in the entity, and basis cannot go below zero. A partner's basis includes his share of all partnership liabilities, recourse and nonrecourse. An S corporation shareholder gets debt basis only from loans he makes directly to the corporation, not from the corporation's own borrowing.\n\n| Owner | Basis includes |\n|---|---|\n| Partner | Outside basis plus a share of all partnership liabilities |\n| S corporation shareholder | Stock basis plus debt basis from his own direct loans |\n\nApply it to Eli:\n\n| Part of basis | Amount |\n|---|---:|\n| Contributions and earlier results | $10,000 |\n| 25% of the $60,000 recourse bank loan | 15,000 |\n| 25% of the $20,000 nonrecourse equipment loan | 5,000 |\n| Basis | $30,000 |\n\nHis $50,000 share of the loss exceeds that basis by $20,000, which is suspended until he has new basis. The nonrecourse loan matters again at the next hurdle: it is in basis but not in the amount at risk, so only $25,000 of the $30,000 clears the at-risk rules. See [Hurdle 1: Basis](/reg/taxation-of-individuals/loss-limitations#hurdle-1-basis).",
+      "followups": [
+        "Does guaranteeing an S corporation's loan create basis?",
+        "Can a partner's basis ever go below zero?",
+        "Why is nonrecourse debt left out of the amount at risk?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-REG-00524.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with basis before liabilities.** $10,000 from contributions and earlier years.\n2. **Add Eli's share of the recourse loan.** 25% × $60,000 = $15,000.\n3. **Add his share of the nonrecourse loan.** 25% × $20,000 = $5,000. For basis, a partner counts recourse and nonrecourse debt alike.\n4. **Total basis.** $10,000 + $15,000 + $5,000 = $30,000.\n5. **Compare with the loss.** $50,000 - $30,000 = $20,000 is suspended under the basis limit, and $30,000 moves on to the at-risk test.\n\nThe answer is $20,000.\n\nOn the exam, keep the two hurdles' debt rules apart. Basis counts a partner's share of all liabilities; the amount at risk drops ordinary nonrecourse debt. The $25,000 choice is what applying the at-risk rule one hurdle too early produces.",
+      "followups": [
+        "What if Eli's share of the loss were $25,000?",
+        "How long can the suspended $20,000 carry forward?",
+        "Would the passive rules limit Eli's loss?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-REG-00524.mcq-explain-choices": 1,
+    "MCQ-REG-00524.mcq-concept": 1,
+    "MCQ-REG-00524.mcq-steps": 1
+  }
+}

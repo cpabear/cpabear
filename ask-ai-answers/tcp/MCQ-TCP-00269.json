@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00269",
+  "hash": "dc7d55b57b94",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00269.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is 2026 and 2027. For its first two consolidated return years, a group may pay estimated tax either on a consolidated basis or member by member. Once it has filed consolidated returns for two consecutive years, it must pay as a single corporation.\n\n**No year.** This requires consolidated payments from the start. The regulations give a new group a choice for its first two consolidated return years.\n\n**2026 only.** This ends the choice after the first year. The choice covers both of the first two consolidated return years, 2026 and 2027.\n\n**2026 and 2027.** This is the answer. These are the group's first two consolidated return years. Having filed consolidated returns for both, the group must make consolidated estimated tax payments from 2028 on.\n\n**2026, 2027, and 2028.** This adds a third year. The two consecutive consolidated returns are for 2026 and 2027, so 2028 is the first year that must be paid on a consolidated basis, and it stays that way until the group returns to separate returns.\n\nPanda Retail's 2025 loss and its expected 2026 income are there to distract. The rule turns only on how many consecutive consolidated returns the group has filed, not on any member's results.",
+      "followups": [
+        "What changes if the group later returns to separate returns?",
+        "Where does Form 851 show each member's estimated payments?",
+        "Does the group extend its return with one Form 7004?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00269.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "This question tests when a consolidated group must start paying estimated tax as a single corporation.\n\nThe idea: a group that has just begun filing consolidated returns gets a short transition. For two years it may keep paying estimated tax the old way, member by member, or switch to paying as one. Once it has filed two consecutive consolidated returns, it is treated as a single corporation for estimated tax too.\n\nThe rule: for its first two consolidated return years, a group may pay estimated tax either on a consolidated basis or member by member. Once it has filed consolidated returns for two consecutive years, it must pay estimated tax as if it were a single corporation for each later year, until it returns to separate returns.\n\n| Year | Consolidated return year | Estimated tax |\n|---|---|---|\n| 2026 | First | Either way |\n| 2027 | Second | Either way |\n| 2028 and later | Third and later | Consolidated basis |\n\nThe Panda group files its first consolidated return for 2026 and keeps filing them, so it may pay member by member for 2026 and 2027. Panda Retail's 2025 loss plays no part, since the rule counts consolidated years, not results. See [Extensions and Estimated Tax](/tcp/entity-tax-compliance/consolidated-returns#extensions-and-estimated-tax).",
+      "followups": [
+        "Why does the regulation allow member-by-member payments at first?",
+        "What if the group had first consolidated in 2025?",
+        "Can Panda Retail's 2025 loss offset the group's 2026 income?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00269.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the first consolidated return year.** The members filed separately through 2025, so 2026 is the first.\n2. **Count two years from there.** The first two consolidated return years are 2026 and 2027. In each, the group may pay estimated tax on a consolidated basis or member by member.\n3. **Find the first year that must be consolidated.** After consolidated returns for two consecutive years, 2026 and 2027, the group pays as a single corporation from 2028 on.\n4. **Set aside the distracting facts.** Panda Retail's 2025 loss and expected 2026 income do not change the count.\n\nThe group may pay member by member for 2026 and 2027.\n\nOn the exam, start the count with the first consolidated return, and remember that the choice lasts two years, not one.",
+      "followups": [
+        "How long does the consolidated payment requirement last?",
+        "When is the group's 2026 return due if extended?",
+        "What other rules treat the group as one taxpayer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00269.mcq-explain-choices": 1,
+    "MCQ-TCP-00269.mcq-concept": 1,
+    "MCQ-TCP-00269.mcq-steps": 1
+  }
+}

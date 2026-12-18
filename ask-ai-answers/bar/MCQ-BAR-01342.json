@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-BAR-01342",
+  "hash": "6a7c21131c87",
+  "answers": [
+    {
+      "id": "MCQ-BAR-01342.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $520,000. Operating cash flow on a projected statement of cash flows starts with projected net income, adds back depreciation, and adjusts for the changes in working capital on the projected balance sheet.\n\n**$400,000.** This adjusts for working capital but leaves out the depreciation add-back: $500,000 - $80,000 - $50,000 + $30,000 = $400,000. Depreciation reduced net income without using cash, so it is added back.\n\n**$520,000.** This is the answer: $500,000 + $120,000 - $80,000 - $50,000 + $30,000 = $520,000.\n\n**$620,000.** This adds back depreciation but ignores the working capital changes: $500,000 + $120,000 = $620,000. As the business grows, more receivables and inventory tie up cash, while more payables supply it, and the projection must show both.\n\n**$720,000.** This reverses the signs of the working capital changes: $500,000 + $120,000 + $80,000 + $50,000 - $30,000 = $720,000. An increase in an asset such as receivables or inventory uses cash; an increase in a liability such as payables provides it.\n\n| Item | Effect on operating cash flow |\n|---|--:|\n| Net income | $500,000 |\n| Depreciation | +$120,000 |\n| Increase in receivables | -$80,000 |\n| Increase in inventory | -$50,000 |\n| Increase in payables | +$30,000 |\n| Operating cash flow | $520,000 |\n\nThe $200,000 of capital spending belongs in investing activities and the $100,000 of dividends in financing activities, so neither changes the answer.",
+      "followups": [
+        "How would faster collections change operating cash flow?",
+        "Where do the dividends appear in the projected cash flows?",
+        "How does capital spending affect external financing needed?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01342.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the last of the four steps in building pro forma statements: deriving the cash flows from the projected income statement and the changes in the projected balance sheet.\n\nThe idea: a projected income statement shows profit, but profit is not cash. Some expenses, such as depreciation, use no cash, and growth ties cash up in receivables and inventory while suppliers' credit frees some. To know whether the plan pays for itself, the analyst converts projected net income to projected cash.\n\nThe rule for operating activities: start with net income, add back noncash expenses such as depreciation, subtract increases in operating assets such as receivables and inventory, and add increases in operating liabilities such as accounts payable. Decreases work the other way. Capital spending goes to investing activities, and dividends and borrowing to financing activities.\n\nApplied to Polar: $500,000 of net income plus $120,000 of depreciation is $620,000. The $80,000 rise in receivables and $50,000 rise in inventory use $130,000, and the $30,000 rise in payables supplies $30,000. Operating cash flow is $520,000. The $200,000 of capital spending and $100,000 of dividends appear in the other two sections. Together, the three sections tell the analyst whether the plan needs outside financing, which links this step to the external financing needed.\n\nSee [Projection Techniques: Pro Forma Financial Statements](/bar/business-analysis-prospective/budgeting-forecasting-and-projection#projection-techniques-pro-forma-financial-statements).",
+      "followups": [
+        "How is external financing needed computed?",
+        "Which balance sheet items grow spontaneously with sales?",
+        "Why must every pro forma assumption be traceable?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-BAR-01342.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Start with net income.** $500,000.\n2. **Add back depreciation.** $500,000 + $120,000 = $620,000.\n3. **Subtract increases in operating assets.** Receivables and inventory: $620,000 - $80,000 - $50,000 = $490,000.\n4. **Add the increase in payables.** $490,000 + $30,000 = $520,000.\n5. **Leave out investing and financing items.** Capital spending ($200,000) is investing; dividends ($100,000) are financing.\n\nProjected operating cash flow is $520,000. On the exam, remember the sign rule: an increase in an asset uses cash, and an increase in a liability provides it.",
+      "followups": [
+        "What is Polar's projected net change in cash?",
+        "What if inventory fell by $50,000 instead?",
+        "How would a $40,000 drop in payables change the answer?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-BAR-01342.mcq-explain-choices": 1,
+    "MCQ-BAR-01342.mcq-concept": 1,
+    "MCQ-BAR-01342.mcq-steps": 1
+  }
+}

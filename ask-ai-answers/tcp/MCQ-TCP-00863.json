@@ -1,0 +1,47 @@
+{
+  "question": "MCQ-TCP-00863",
+  "hash": "98947da09511",
+  "answers": [
+    {
+      "id": "MCQ-TCP-00863.mcq-explain-choices.v1",
+      "preset": "mcq-explain-choices",
+      "text": "The answer is $600. The daughter takes her parents' basis and holding period, so her gain is long-term, and it is taxed at her own rates, stacked on top of her ordinary income.\n\nHer gain is $20,000 - $8,000 = $12,000. Her wages put her taxable income at $41,450 before the sale, so the gain runs from $41,450 to $53,450.\n\n**$0.** This reasons that since her taxable income before the sale is below $49,450, the whole gain is tax-free. The gain itself fills the band, and the last $4,000 of it lands above $49,450.\n\n**$600.** This is the answer. The first $8,000 of gain fills the 0% band ($49,450 - $41,450), and the other $4,000 is taxed at 15%: $600.\n\n**$1,800.** This taxes the whole $12,000 at 15%, ignoring the 0% band. Her income is low enough that two-thirds of the gain fits in it.\n\n**$2,256.** This is 18.8% of $12,000, what Harper and Jules would have paid had they sold the shares themselves. After a gift, the gain belongs to the daughter and is taxed at her rates. Her MAGI is far below the $200,000 single NIIT threshold, so the 3.8% does not follow the shares.\n\nThe gift still saves the family $2,256 - $600 = $1,656. At 26 and not a student, she is outside the kiddie tax, so her own rates apply.",
+      "followups": [
+        "What if the parents had held the shares only six months?",
+        "How large a gift would keep the whole gain at 0%?",
+        "Does the daughter owe the NIIT on the gain?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00863.mcq-concept.v1",
+      "preset": "mcq-concept",
+      "text": "The question tests the strategy of giving appreciated shares to a family member in a lower bracket, who then sells them.\n\n**The idea.** A parent who pays 15% plus the 3.8% NIIT on long-term gains can sometimes shift a gain to an adult child who pays 0%. A gift is not a sale, so the parent recognizes nothing, and the child's sale is taxed at the child's rates.\n\n**The rule.** The recipient takes the donor's basis (carryover basis) and adds the donor's holding period, so shares the donor held more than a year produce a long-term gain even if the recipient sells them at once. The gain stacks on top of the recipient's ordinary income, and only the part that stays within the 0% band ($49,450 of taxable income for a single filer in 2026) is tax-free. The kiddie tax, gifts above the annual exclusion, and the need for a real gift all limit the strategy.\n\n**Applied here.** The daughter's basis is $8,000, and her holding period reaches back six years, so her $12,000 gain is long-term. Her taxable income of $41,450 leaves $8,000 of room in the band, so $8,000 of gain is taxed at 0% and $4,000 at 15%, or $600. That compares with $2,256 had the parents sold. Shares with $8,000 or less of gain would have been entirely tax-free.\n\nSee [Gifts of Appreciated Shares to Family](/tcp/individual-compliance-and-tax-planning/year-end-planning-for-investments-and-retirement#gifts-of-appreciated-shares-to-family).",
+      "followups": [
+        "Which children would the kiddie tax reach in this plan?",
+        "When does a gift of shares need a gift tax return?",
+        "Can the daughter give the sale proceeds back to her parents?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    },
+    {
+      "id": "MCQ-TCP-00863.mcq-steps.v1",
+      "preset": "mcq-steps",
+      "text": "1. **Find the daughter's basis and holding period.** She takes the $8,000 basis and adds the parents' six years, so the gain is long-term.\n2. **Compute the gain.** $20,000 - $8,000 = $12,000.\n3. **Stack it on her ordinary income.** The gain runs from $41,450 to $53,450 of taxable income.\n4. **Split at the band's end.** $49,450 - $41,450 = $8,000 at 0%; $12,000 - $8,000 = $4,000 above.\n5. **Tax the excess.** 15% × $4,000 = $600.\n6. **Check the NIIT and the kiddie tax.** Her MAGI is far under $200,000, and at 26 and not a student, the kiddie tax does not apply.\n\nShe owes $600. On the exam, carry over the donor's basis and holding period, then stack the gain on the recipient's income, not the donor's.",
+      "followups": [
+        "What would the parents have paid on this sale?",
+        "What if her taxable income were $30,000?",
+        "Does she owe tax on receiving the gift itself?"
+      ],
+      "model": "claude-code",
+      "written": "2026-12-11"
+    }
+  ],
+  "versions": {
+    "MCQ-TCP-00863.mcq-explain-choices": 1,
+    "MCQ-TCP-00863.mcq-concept": 1,
+    "MCQ-TCP-00863.mcq-steps": 1
+  }
+}
